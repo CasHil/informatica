@@ -7,6 +7,7 @@
 | **Eindtermen** | D2 (werking van gegeven programmacomponenten uitleggen en ze aanpassen na evaluatie), A1 (ontwerpen en ontwikkelen: testen of een programma aan de eisen voldoet) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
+| **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | D2.2 Debuggen: soorten fouten en een aanpak |
 | **Volgende les** | D2.4 Andermans code aanpassen |
 | **Voorkennis** | een eis die te testen is, en een test met een invoer en een verwachte uitkomst (D1.9); voor elke tak één test (D1.9); een functie los testen door hem aan te roepen met waarden waarvan je de uitkomst kent (D1.19); tests opschrijven vóór je uitvoert, met een gewoon geval en een randgeval (D1.23); na een verandering alle tests opnieuw doen (D1.24); vergelijkingen met `==`, `>` en `>=` geven `True` of `False` (D1.5); `//` (D1.4); de drie soorten fouten, verwacht tegenover gekregen, naspelen en inperken (D2.2); code lezen en sporen (D2.1) |

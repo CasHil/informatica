@@ -7,6 +7,7 @@
 | **Eindtermen** | D1 (programmacomponenten ontwikkelen in een programmeertaal), A5 (hulpmiddelen gebruiken: een editor en de foutmeldingen van Python) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
+| **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | S.2 Van probleem naar stappenplan |
 | **Volgende les** | D1.2 Variabelen: een naam voor een waarde |
 | **Voorkennis** | een stappenplan is een rij exacte opdrachten in een vaste volgorde, en een robot voert precies uit wat er staat (S.2). De leerlingen hebben nog nooit geprogrammeerd. |

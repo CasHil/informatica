@@ -1,0 +1,336 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "F4.1 De mens als zwakke plek"
+info: Informatica havo/vwo, domein F Interactie, subdomein F4 Security.
+layout: cover
+transition: fade
+---
+
+# De mens als zwakke plek
+
+Social engineering herkennen
+
+<!--
+Les F4.1. Vorige les: F3.3 (gemak tegen vrijheid). Volgende les: F4.2 (afspraken en gewoontes).
+Klaarleggen: wisbordjes en stiften, werkblad F4.1 (één per leerling, met de zes berichten op de eerste pagina), exit-tickets.
+Alle berichten in deze les zijn verzonnen. De adressen eindigen op example.nl en de bedrijven bestaan niet.
+-->
+
+---
+
+# Welk nepbericht kreeg jij weleens?
+
+Schrijf op je wisbordje: waar kwam het binnen? Mail, app, sms, telefoon of nooit.
+
+<!--
+VOORKENNIS (0:00 tot 0:04). Iedereen schrijft, op mijn teken tegelijk omhoog.
+Tel hardop: hoeveel mail, hoeveel app, hoeveel telefoon, hoeveel nooit. De meeste klassen hebben bijna allemaal iets gezien.
+Vraag aan twee leerlingen: "Hoe wist je dat het nep was?" Schrijf hun woorden op het bord; ze komen straks terug.
+Wie "nooit" schrijft: "Dan heb je ze misschien niet herkend." Zeg niets over hoe het werkt, dat ontdekken ze zo.
+-->
+
+---
+
+# Zes berichten. Echt of nep?
+
+Werkblad opdracht 1. In tweetallen. Zet bij elk bericht E of N en schrijf bij elke N één woord: waarom.
+
+<Timer :minuten="3" />
+
+<!--
+ONTDEKKEN (0:04 tot 0:07). Ik zeg niet hoeveel er nep zijn en niets over trucs.
+Tweetallen, drie minuten, de timer start ik zelf. Loop rond en luister: welke woorden gebruiken ze? "Haast", "raar adres", "te mooi"?
+Schrijf drie goede woorden op het bord voor het klassengesprek.
+-->
+
+---
+clicks: 1
+---
+
+# Bericht 1: echt of nep?
+
+<Berichtkaart :nr="1" />
+
+<!--
+ONTDEKKEN (0:07 tot 0:14, zes berichten in zes minuten, dus een minuut per bericht).
+Eerst iedereen op het wisbordje: E of N, tegelijk omhoog. Tel. Vraag een twijfelaar: "Waarom?"
+Dan klikken: het oordeel en alle aanwijzingen verschijnen. Noem de hefbomen nog NIET, dat doet de matrix straks.
+Een leerling mag zelf een stukje aantikken. Niet langer dan een minuut per bericht.
+-->
+
+---
+clicks: 1
+---
+
+# Bericht 2: echt of nep?
+
+<Berichtkaart :nr="2" />
+
+<!--
+ONTDEKKEN. Dit is een echt bericht, met een link en een tijdslimiet. Veel leerlingen zeggen nep omdat er een link in staat.
+Vraag: "Wat is hier anders dan bij bericht 1?" Antwoord: Yara vroeg er zelf om, afzender en link horen bij elkaar, er is geen dreigement.
+Dit bericht is belangrijk: een link is geen bewijs, en een tijdslimiet ook niet.
+-->
+
+---
+clicks: 1
+---
+
+# Bericht 3: echt of nep?
+
+<Berichtkaart :nr="3" />
+
+<!--
+ONTDEKKEN. Een chat aan een ouder. Vraag: "Wie heeft deze truc weleens gezien of ervan gehoord?"
+Let op wat er gebeurt: de aanvaller doet alsof hij iemand is van wie je houdt. Er is niets gehackt.
+-->
+
+---
+clicks: 1
+---
+
+# Bericht 4: echt of nep?
+
+<Berichtkaart :nr="4" />
+
+<!--
+ONTDEKKEN. Een echt bericht zonder enige druk. Laat zien dat "echt" ook gewoon saai kan zijn.
+Vraag: "Wat mist er in dit bericht?" Antwoord: haast, dreiging, een prijs, een vraag om geld of een code.
+-->
+
+---
+clicks: 1
+---
+
+# Bericht 5: echt of nep?
+
+<Berichtkaart :nr="5" />
+
+<!--
+ONTDEKKEN. Een telefoongesprek, hier als tekst. Het is een script dat aan een opa of oma wordt voorgelezen.
+Vraag: "Wat doet dit gesprek met je hoofd?" Laat ze het gevoel noemen: schrik, haast, ontzag.
+-->
+
+---
+clicks: 1
+---
+
+# Bericht 6: echt of nep?
+
+<Berichtkaart :nr="6" />
+
+<!--
+ONTDEKKEN. Een bericht waarin niets bedreigend is, maar het is wel te mooi om waar te zijn.
+Vraag: "Welk gevoel wil dit bericht bij jou oproepen?" Blijdschap, en daarna haast.
+Na dit bericht: "Welke woorden of gevoelens kwamen steeds terug in de neppe?" Neem twee antwoorden op en ga naar de matrix.
+-->
+
+---
+clicks: 6
+---
+
+# Wat hebben de neppe berichten gemeen?
+
+<HefboomMatrix />
+
+<!--
+ONTDEKKEN (0:12 tot 0:14). Eerst vragen, dan klikken. Voor klik 1 vraag ik: "Wat denk je: welke kolom heeft de meeste stippen?"
+Klik 1 tot en met 5: één kolom per klik. Zeg bij elke kolom de naam en laat een leerling een zin uit een bericht noemen die erbij hoort.
+Haast zit in alle vier de neppe berichten. De naam voor zo'n gevoel dat iemand bij jou oproept is een hefboom.
+Klik 6: de echte mail met de tijdslimiet (lege ring). Ook echte berichten zetten soms druk. Dus druk is een alarm, geen bewijs.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Hefbomen in een bericht aanwijzen
+- Veilig reageren: stop, controleer, meld
+- Uitleggen waarom schaamte melden in de weg zit
+
+</Stagger>
+
+<!--
+DOELEN (0:14 tot 0:15). De doelen staan na de ontdekking, omdat de hefbomen er anders al te veel van weggeven.
+Waarom: bijna elke inbraak begint niet met een slim programma maar met iemand die iets aanklikt. Wie dat herkent, kan het stoppen.
+Eén zin over wat we NIET doen: we leren geen berichten bedenken die mensen misleiden. We leren ze herkennen en melden.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Overhalen in plaats van inbreken heet <Marker>social engineering</Marker>
+
+<!--
+UITLEG stap 1 (0:15 tot 0:17). Eén nieuw idee: de aanvaller richt zich op de mens, niet op de techniek.
+"Een aanvaller kan een slot proberen te kraken. Of hij kan jou vragen de deur open te doen. Wat kost minder moeite?"
+De vijf hefbomen uit de matrix: haast, autoriteit, angst, beloning, vertrouwdheid. Elke hefboom hoort bij een gevoel. Het gevoel is waar jij op let.
+-->
+
+---
+clicks: 1
+---
+
+# "Doe mee en win een nieuwe telefoon!" Welke hefboom?
+
+<Keuze :opties="['Angst', 'Beloning', 'Autoriteit', 'Vertrouwdheid']" :goed="1" />
+
+<!--
+CONTROLE 1 (0:17 tot 0:18). Doel 1. Wisbordjes, tegelijk omhoog.
+Goed: B (beloning). Wie A kiest, denkt aan het dreigement dat vaak volgt; dat is een andere zin.
+Wie C of D kiest, leest te veel in de afzender in plaats van in de zin zelf. Bij minder dan 80% goed: nog twee zinnen noemen ("Dit is de directeur", "Ik ben het, je oma") en per zin de hefboom laten kiezen.
+-->
+
+---
+clicks: 3
+---
+
+# Wat doe je bij druk? Stop, controleer, meld
+
+<Stagger :at="1">
+
+1. Stop: klik niet en geef niets
+2. Controleer: kies een andere weg
+3. Meld: vertel het meteen
+
+</Stagger>
+
+<!--
+UITLEG stap 2 (0:18 tot 0:20). Eén nieuw idee: je reageert niet op het bericht zelf, maar via een andere weg.
+Stop: niet klikken, niet terugbellen op het nummer in het bericht, geen code, geen wachtwoord.
+Controleer: zelf de site of app openen, de persoon bellen op een nummer dat je al had, of het aan iemand vragen.
+Meld: aan je mentor of ICT-beheer op school, thuis aan een ouder. Wat er misgaat als je het niet meldt, zie je zo.
+Nog niet: er komt geen techniek bij (filters, spamfilter). Dat is wat de aanvaller niet tegenhoudt; hier gaat het om jou.
+-->
+
+---
+clicks: 5
+---
+
+# Bericht 1 opnieuw: wat denk ik?
+
+<Berichtkaart :nr="1" modus="stap" namen />
+
+<!--
+VOORDOEN (0:20 tot 0:25). Eén klik per aanwijzing. Ik zeg elke keer: voel, noem de hefboom, controleer. Letterlijk:
+Klik 1 (afzender): "Het gevoel eerst: ik schrik een beetje, want ik wacht inderdaad op een pakket. Nu kijk ik naar de afzender: PakketPunt, maar het adres zegt pakket-bezorging. Dat klopt niet bij elkaar."
+Klik 2 (Beste klant): "Ze kennen mijn naam niet. Dit gaat naar heel veel mensen tegelijk."
+Klik 3 (binnen 2 uur): "Dit is de hefboom haast. Mijn hartslag gaat omhoog, en dat is precies de bedoeling. Als ik dat voel, stop ik."
+Klik 4 (boete): "Hefboom angst: ik raak iets kwijt. Twee hefbomen in één bericht, dat is veel."
+Klik 5 (link): "Ik klik niet. Ik controleer via een andere weg: ik open zelf de app van de bezorger en kijk of er een pakket is. Dan meld ik het: mail doorsturen aan ICT-beheer en daarna verwijderen."
+Vraag aan het eind: "Welke stap was stop? Controleer? Meld?"
+-->
+
+---
+clicks: 1
+---
+
+# Chat van "de rector": koop snel cadeaukaarten. Wat nu?
+
+<Keuze :opties="['Snel doen, want het is de rector', 'Doorsturen naar vrienden', 'Bellen of op school vragen, en melden', 'Negeren en niemand iets vertellen']" :goed="2" />
+
+<!--
+CONTROLE 2 (0:25 tot 0:26). Doel 2. Wisbordjes.
+Goed: C (controleer via een andere weg en meld). Wie A kiest, gaat mee in de hefboom autoriteit en haast.
+Wie B kiest, verspreidt het zonder te controleren. Wie D kiest, stopt wel, maar meldt niet: de volgende krijgt hetzelfde bericht.
+Minder dan 80% goed: terug naar slide 14, de drie woorden. Laat een leerling ze in eigen woorden zeggen.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Wie zich schaamt, <Marker>meldt niet</Marker>
+
+<!--
+UITLEG stap 3 (0:26 tot 0:28). Eén nieuw idee: melden telt ook als je al geklikt hebt.
+"Stel, je klikte. Wat doe je? Veel mensen doen niets, omdat ze zich schamen. En dan is de aanvaller de enige die het weet."
+Een aanvaller wil juist dat jij zwijgt: hoe langer niemand het weet, hoe meer schade. Een snelle melding houdt de schade klein.
+De les voor een school of club: niemand mag een straf krijgen voor een melding. Dat zie je terug in F4.2 (meldcultuur).
+-->
+
+---
+clicks: 1
+---
+
+# Sam klikte op een nepbericht. Wat is nu slim?
+
+<Keuze :opties="['Zeggen en het wachtwoord wijzigen', 'Wachten of er iets gebeurt', 'Het bericht verwijderen en zwijgen', 'Een ander de schuld geven']" :goed="0" />
+
+<!--
+CONTROLE 3 (0:28 tot 0:29). Doel 3. Wisbordjes.
+Goed: A. Wie B of C kiest, laat de aanvaller tijd: leg uit dat schaamte het enige is wat de aanvaller helpt.
+Wie D kiest, maakt het erger: een melding hoort over wat er gebeurde, niet over wie schuld heeft.
+Minder dan 80% goed: vraag waarom "zwijgen" voor de aanvaller een cadeau is, en doe de vraag opnieuw met een andere uitkomst.
+-->
+
+---
+clicks: 1
+---
+
+# Bericht 7: wat zie je?
+
+<Berichtkaart :nr="7" />
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:34). Werkblad opdracht 2.
+Ik doe (1 min): ik lees het bericht hardop voor en vraag: "Wat voel ik?" Dan zeggen we de drie woorden.
+Wij doen (2 min): in tweetallen schrijven ze op het werkblad bij opdracht 2: welke hefbomen en wat doe je.
+Jij doet (1 min): CONTROLE 4 op het wisbordje, tegelijk omhoog: schrijf de hefbomen (kort, gescheiden door komma's) en één woord voor je eerste stap.
+Goed: vertrouwdheid, angst en haast; eerste stap: stop (of controleer via Daan zelf, op school of via bellen).
+Dan klikken: het oordeel (nep) en de aanwijzingen. Wie "autoriteit" schrijft, verwart het met vertrouwdheid: een vriend heeft geen titel, wel jouw vertrouwen.
+Minder dan 80% goed: opdracht 3a samen doen voor ze zelfstandig werken.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Havo: opdracht 3 (twee berichten) en 4
+- Vwo: opdracht 3a, 4 en 5
+- Klaar? Opdracht 6
+
+<Timer :minuten="11" />
+
+<!--
+ZELFSTANDIG WERKEN (0:34 tot 0:45). Alleen starten als controle 3 en 4 goed gingen.
+Ik loop eerst langs de leerlingen die bij controle 4 twijfelden.
+Opdracht 6 is huiswerk (ongeveer 10 minuten). Computer is niet nodig.
+Als de les uitloopt: opdracht 5 wordt huiswerk.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Welke hefbomen zie je in dit bericht? (op het briefje)
+2. Wat doe je als eerste, en wat daarna?
+3. Waarom zeggen mensen niets na een misser?
+
+<!--
+EXIT-TICKET (0:45 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Het bericht staat op het briefje:
+"Hoi, met de helpdesk. Je account is gehackt. Geef me nu je wachtwoord, dan herstel ik het."
+Antwoorden: 1 autoriteit, angst en haast; 2 niet antwoorden (stop), de helpdesk zelf bellen of op school langsgaan (controleer), meld het bij ICT-beheer; 3 schaamte en bang voor straf, dus de aanvaller heeft meer tijd.
+Na de les sorteer ik de briefjes op vraag 2. Dat bepaalt hoe ik F4.2 begin.
+-->
+
+---
+layout: end
+---
+
+# Wie alleen let op, verliest vroeg of laat
+
+Volgende les: afspraken die helpen
+
+<!--
+AFSLUITING (0:49). Vooruitblik op F4.2. Niemand kan altijd opletten. Hoe zorg je ervoor dat een club niet van één klik afhangt?
+-->

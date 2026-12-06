@@ -1,0 +1,368 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "B3.3 Automaten die invoer herkennen"
+info: Informatica havo/vwo, domein B Grondslagen, subdomein B3 Automaten.
+layout: cover
+transition: fade
+---
+
+# Ja of nee?
+
+Automaten die invoer herkennen
+
+<!--
+Les B3.3. Vorige les: B3.2 Eindige automaten tekenen en lezen. Volgende les: B3.4 Van automaat naar programma.
+Klaarleggen: wisbordjes en stiften, werkblad B3.3 (één per leerling), exit-tickets.
+Let op: slide 3 bedien je in het venster dat de klas ziet. De geheime regel: het aantal a's moet even zijn (b doet niets).
+-->
+
+---
+clicks: 1
+---
+
+# 3 toestanden, symbolen a en b. Hoeveel overgangen?
+
+<Keuze :opties="['5', '8', '9', '6']" :goed="3" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit B3.2: elke toestand heeft per symbool precies één overgang.
+3 keer 2 is 6. Wie 5 kiest, telt de pijlen in een tekening in plaats van de overgangen. Wie 9 kiest, vermenigvuldigt toestanden met toestanden.
+Vraag erbij: "Wat gebeurt er als een overgang ontbreekt?" De automaat zit vast.
+-->
+
+---
+layout: default
+---
+
+# Ik heb een geheime automaat
+
+Noem een woord van a en b. Hij zegt ja of nee.
+
+<Automaat
+  bedien
+  uitslag
+  :uitslag-tekst="['Ja', 'Nee']"
+  :plaatje-stap="99"
+  :toestanden="[
+    { id: 'even', x: 200, y: 120, begin: true, eind: true },
+    { id: 'oneven', x: 560, y: 120 },
+  ]"
+  :overgangen="[
+    { van: 'even', naar: 'oneven', label: 'a' },
+    { van: 'oneven', naar: 'even', label: 'a' },
+    { van: 'even', naar: 'even', label: 'b', lus: 'boven' },
+    { van: 'oneven', naar: 'oneven', label: 'b', lus: 'boven' },
+  ]"
+  :hoogte="250" />
+
+<!--
+ONTDEKKEN (0:03 tot 0:09). Bedien in het venster dat de klas ziet. Het plaatje is nog verborgen; alleen de strook en het antwoord zijn zichtbaar.
+De klas noemt woorden, ik tik ze met de knoppen a en b in. Ik leg niets uit.
+Handige reeks: ab (nee), aa (ja), b (ja), a (nee), aba (ja), baab (ja), bbb (ja).
+Na vier of vijf woorden: "Wie weet de regel?" Laat ze eerst voorspellen met slide 4. Regel: het aantal a's is even.
+Het plaatje komt pas op slide 5. De knoppen werken niet met klikken.
+-->
+
+---
+clicks: 1
+---
+
+# Zegt hij ja op baabab?
+
+<Keuze :opties="['Ja', 'Nee']" :goed="1" />
+
+<!--
+ONTDEKKEN (0:09 tot 0:11). Voorspelling zonder plaatje. b-a-a-b-a-b heeft drie a's: oneven, dus nee.
+Wie ja kiest, telt de lengte (zes tekens, even) in plaats van de a's. Vraag: "Waarom is de lengte niet de regel?" (ab is nee en ook even lang).
+Daarna naar slide 5: nu laat ik zien hoe de machine het doet.
+-->
+
+---
+clicks: 1
+---
+
+# Eindig je in de dubbele cirkel? Dan ja
+
+<Automaat
+  :toestanden="[
+    { id: 'even', x: 200, y: 120, begin: true, eind: $clicks >= 1 },
+    { id: 'oneven', x: 560, y: 120 },
+  ]"
+  :overgangen="[
+    { van: 'even', naar: 'oneven', label: 'a' },
+    { van: 'oneven', naar: 'even', label: 'a' },
+    { van: 'even', naar: 'even', label: 'b', lus: 'boven' },
+    { van: 'oneven', naar: 'oneven', label: 'b', lus: 'boven' },
+  ]"
+  :hoogte="250" />
+
+<!--
+NAAM GEVEN (0:11 tot 0:13). Eerst het plaatje zonder dubbele cirkel: twee toestanden, even en oneven (het geheugen uit B3.1: "even of oneven", niet "hoeveel").
+Vraag: "Welke toestand hoort bij ja?" De klas zegt even.
+Klik: die toestand krijgt een tweede ring. Dat is een eindtoestand. Een woord dat in een eindtoestand eindigt, krijgt ja.
+Zeg het woord eindtoestand en laat de klas het herhalen. De namen accepteren en afwijzen komen op slide 7.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Beslissen of een automaat een woord accepteert
+- In woorden zeggen wat hij accepteert
+- Eindtoestanden kiezen voor een gegeven regel
+
+</Stagger>
+
+<!--
+DOELEN (0:13 tot 0:14). De doelen komen na het spel: de leerlingen hebben de geheime regel zelf gevonden.
+Waarom dit ertoe doet: een wachtwoordcontrole, een e-mailcheck en een zoekopdracht zeggen allemaal ja of nee over je invoer. Zo'n controle is vaak een automaat.
+-->
+
+---
+clicks: 4
+---
+
+# Volg het woord baab
+
+<Automaat
+  :toestanden="[
+    { id: 'even', x: 200, y: 120, begin: true, eind: true },
+    { id: 'oneven', x: 560, y: 120 },
+  ]"
+  :overgangen="[
+    { van: 'even', naar: 'oneven', label: 'a' },
+    { van: 'oneven', naar: 'even', label: 'a' },
+    { van: 'even', naar: 'even', label: 'b', lus: 'boven' },
+    { van: 'oneven', naar: 'oneven', label: 'b', lus: 'boven' },
+  ]"
+  invoer="baab"
+  uitslag
+  :hoogte="250" />
+
+<!--
+VOORDOEN, hardop denken (0:14 tot 0:17). Eén klik per symbool, dezelfde drie zinnen als vorige les:
+"Waar staat mijn vinger?" "Wat is het volgende symbool?" "Welke pijl heeft dat label?"
+Daar komt één zin bij, aan het eind: "Het woord is op. In welke toestand sta ik? Is dat een eindtoestand?"
+Klik 1: "Vinger op even. B. De lus met b: ik blijf op even." Klik 2: "A: naar oneven." Klik 3: "A: terug naar even." Klik 4: "B: lus, even."
+"Het woord is op. Ik sta in even, en dat is een eindtoestand. De automaat accepteert het woord." Zeg het woord accepteert, en dat het geaccepteerd of afgewezen kan worden.
+-->
+
+---
+clicks: 5
+---
+
+# Volg het woord baaba
+
+<Automaat
+  :toestanden="[
+    { id: 'even', x: 200, y: 120, begin: true, eind: true },
+    { id: 'oneven', x: 560, y: 120 },
+  ]"
+  :overgangen="[
+    { van: 'even', naar: 'oneven', label: 'a' },
+    { van: 'oneven', naar: 'even', label: 'a' },
+    { van: 'even', naar: 'even', label: 'b', lus: 'boven' },
+    { van: 'oneven', naar: 'oneven', label: 'b', lus: 'boven' },
+  ]"
+  invoer="baaba"
+  uitslag
+  :hoogte="250" />
+
+<!--
+VOORDOEN, hardop denken (0:17 tot 0:19). Nu een woord dat niet past. Eén klik per symbool; de klas zegt de toestand voor ik klik (vanaf klik 2).
+b: even. a: oneven. a: even. b: even. a: oneven. "Het woord is op. Ik sta in oneven. Dat is geen eindtoestand. De automaat wijst het woord af."
+Benadruk: tussendoor was ik twee keer in even; dat telt niet, alleen waar je eindigt.
+-->
+
+---
+clicks: 1
+---
+
+# Wat doet hij met abbaab?
+
+<Automaat
+  :toestanden="[
+    { id: 'even', x: 200, y: 105, begin: true, eind: true },
+    { id: 'oneven', x: 560, y: 105 },
+  ]"
+  :overgangen="[
+    { van: 'even', naar: 'oneven', label: 'a' },
+    { van: 'oneven', naar: 'even', label: 'a' },
+    { van: 'even', naar: 'even', label: 'b', lus: 'boven' },
+    { van: 'oneven', naar: 'oneven', label: 'b', lus: 'boven' },
+  ]"
+  :hoogte="185" />
+
+<Keuze :opties="['Afgewezen: hij eindigt in oneven', 'Geaccepteerd: hij komt langs even', 'Geaccepteerd: hij begint in even', 'Hij zit vast']" :goed="0" />
+
+<!--
+CONTROLE 1 (0:19 tot 0:21). Doel 1. Weg: a (oneven), b, b (oneven), a (even), a (oneven), b (oneven). Drie a's, dus afgewezen.
+Wie B kiest, kijkt of hij tussendoor in even is: dat telt niet, alleen het eind. Wie C kiest, verwart begin en eind.
+Wie D kiest: er is voor a en b in elke toestand een pijl.
+Minder dan 80% goed: nog een woord, nu in tweetallen, met de vinger.
+-->
+
+---
+clicks: 1
+---
+
+# Zelfde plaatje, andere eindtoestand
+
+<Automaat
+  :toestanden="[
+    { id: 'even', x: 200, y: 120, begin: true, eind: $clicks < 1 },
+    { id: 'oneven', x: 560, y: 120, eind: $clicks >= 1 },
+  ]"
+  :overgangen="[
+    { van: 'even', naar: 'oneven', label: 'a' },
+    { van: 'oneven', naar: 'even', label: 'a' },
+    { van: 'even', naar: 'even', label: 'b', lus: 'boven' },
+    { van: 'oneven', naar: 'oneven', label: 'b', lus: 'boven' },
+  ]"
+  invoer="baab"
+  :lees="-4"
+  uitslag
+  :hoogte="250" />
+
+<!--
+UITLEG stap 2 (0:21 tot 0:24). Eén nieuw idee: de eindtoestanden bepalen welke woorden je accepteert. Alle woorden die een automaat accepteert, vormen samen wat hij herkent.
+Klik 0: baab is geaccepteerd (even is eindtoestand). Klik 1: de ring verhuist naar oneven; hetzelfde woord, nu afgewezen.
+Vraag: "Welke woorden accepteert hij nu?" Alle woorden met een oneven aantal a's.
+Het lege woord: geen enkel symbool, dus je blijft in de begintoestand. In de eerste versie wordt het geaccepteerd (even is eindtoestand), in de tweede niet. Dat is een voorbeeld dat leerlingen vaak vergeten.
+-->
+
+---
+clicks: 1
+---
+
+# Welke woorden accepteert hij nu?
+
+<Keuze :opties="['Een even aantal a\'s', 'Woorden die op a eindigen', 'Een oneven aantal a\'s', 'Alle woorden']" :goed="2" />
+
+<!--
+CONTROLE 2 (0:24 tot 0:26). Doel 2. Verwijs naar het plaatje van slide 10, klik 1: de ring staat om oneven.
+Wie A kiest, kijkt naar de oude eindtoestand. Wie B kiest, denkt dat de laatste letter telt; vraag: "Waarom accepteert hij 'ab' wel (oneven aantal a's)?" (eindigt op b).
+Wie D kiest, ziet niet dat de ring één toestand omcirkelt.
+Minder dan 80% goed: terug naar slide 10 en vijf woorden samen doen.
+-->
+
+---
+clicks: 2
+---
+
+# Zet de ring waar hij hoort
+
+<Automaat
+  :toestanden="[
+    { id: 'niet b', x: 200, y: 120, begin: true, eind: $clicks === 2 },
+    { id: 'b', x: 560, y: 120, eind: $clicks === 1 },
+  ]"
+  :overgangen="[
+    { van: 'niet b', naar: 'niet b', label: 'a', lus: 'boven' },
+    { van: 'niet b', naar: 'b', label: 'b' },
+    { van: 'b', naar: 'niet b', label: 'a' },
+    { van: 'b', naar: 'b', label: 'b', lus: 'boven' },
+  ]"
+  invoer="aab"
+  :lees="-3"
+  uitslag
+  :hoogte="250" />
+
+<!--
+BEGELEIDE INOEFENING (0:26 tot 0:32). Werkblad opdracht 1. De machine onthoudt alleen: was het laatste symbool een b? Eerst zonder ring.
+Ik doe (voor de klik): "Wil ik woorden die op b eindigen? Dan moet de ring staan waar de machine zegt: het laatste was een b. Dat is b." Klik 1: ring om b. Test: "aab" geaccepteerd, "aba" afgewezen (hoofdrekenen), en het lege woord: afgewezen, want niet b.
+Wij doen (klik 2): "Wil ik woorden die niet op b eindigen?" De klas zegt de ring: om niet b. Test: aab is nu afgewezen. Vraag: "En het lege woord?" Geaccepteerd: het eindigt niet op b.
+Jij doet: werkblad 1c (woorden die op a eindigen) lees dit zelf af; het lege woord is dan een valkuil (zie lesplan).
+-->
+
+---
+clicks: 1
+---
+
+# Precies één a. Welke toestand krijgt de ring?
+
+<Automaat
+  :toestanden="[
+    { id: 'nul', x: 200, y: 105, begin: true },
+    { id: 'een', x: 480, y: 105 },
+    { id: 'meer', x: 760, y: 105 },
+  ]"
+  :overgangen="[
+    { van: 'nul', naar: 'nul', label: 'b', lus: 'boven' },
+    { van: 'nul', naar: 'een', label: 'a' },
+    { van: 'een', naar: 'een', label: 'b', lus: 'boven' },
+    { van: 'een', naar: 'meer', label: 'a' },
+    { van: 'meer', naar: 'meer', label: 'a, b', lus: 'boven' },
+  ]"
+  :hoogte="185" />
+
+<Keuze :opties="['nul', 'een', 'meer', 'nul en meer']" :goed="1" />
+
+<!--
+CONTROLE 3 (0:32 tot 0:34). Doel 3, zonder mijn hulp. De toestanden tellen de a's: nul, één, meer dan één. Woorden met precies één a eindigen in een.
+Wie A kiest, wil "geen a". Wie C kiest, wil "minstens twee a's". Wie D kiest: vraag welk woord je dan accepteert (aab? ja, maar ook aa).
+Alleen verder met zelfstandig werken als dit goed gaat. Anders eerst opdracht 1c klassikaal.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Havo: opdracht 2, 3 en 4
+- Vwo: opdracht 3 en 5
+- Vond je opdracht 1 lastig? Maak hem af
+
+<Timer :minuten="11" />
+
+<!--
+ZELFSTANDIG WERKEN (0:34 tot 0:45). Alleen starten als controle 2 en 3 goed gingen.
+Ik loop rond en begin bij de leerlingen die bij de wisbordjes twijfelden. Geen computer nodig.
+Opdracht 2 en 4 zijn voor vwo huiswerk. Klaar? Opdracht 6.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+<Automaat
+  :toestanden="[
+    { id: 'start', x: 150, y: 90, begin: true },
+    { id: 'b', x: 430, y: 90 },
+    { id: 'bb', x: 710, y: 90, eind: true },
+  ]"
+  :overgangen="[
+    { van: 'start', naar: 'start', label: 'a', lus: 'boven' },
+    { van: 'start', naar: 'b', label: 'b' },
+    { van: 'b', naar: 'start', label: 'a' },
+    { van: 'b', naar: 'bb', label: 'b' },
+    { van: 'bb', naar: 'bb', label: 'a, b', lus: 'boven' },
+  ]"
+  :hoogte="170" />
+
+1. Accepteert hij abbaab?
+2. Welke woorden accepteert hij?
+3. Een lamp (uit, zacht, fel) moet ja zeggen als hij brandt. Welke ringen?
+
+<!--
+EXIT-TICKET (0:45 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+Antwoorden: 1 ja: start, start, b, bb, bb, bb, bb (a b b a a b): geaccepteerd (doel 1). 2 woorden met twee b's achter elkaar (doel 2).
+3 zacht en fel (doel 3; uit niet). Ik sorteer de briefjes op vraag 3 en begin B3.4 met een voorbeeld.
+-->
+
+---
+layout: end
+---
+
+# Hoe bouw je dit als programma?
+
+Volgende les: van automaat naar programma
+
+<!--
+AFSLUITING (0:49). Vooruitblik op B3.4. Een automaat die ja of nee zegt over een woord kan een programma worden. Dat is de volgende les.
+-->

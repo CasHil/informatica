@@ -1,0 +1,95 @@
+# Antwoorden B4.4: Reguliere expressies
+
+Alle patronen zijn met `re.fullmatch` in Python 3.13 getest en alle uitkomsten zijn nagerekend. De automaten van de slides zijn met een programma vergeleken met hun patroon, voor alle woorden tot en met zeven tekens.
+
+## Opdracht 1
+
+**b.** `[1-9][0-9][0-9][0-9] ?[A-Z][A-Z]`
+
+Veelgemaakte fouten:
+
+- `[1-9][0-9]+ ?[A-Z][A-Z]`: dan past ook 12345 AB, want de plus staat voor één of meer.
+- spatie vergeten: dan past 1234 AB niet. Met ` ?` mag de spatie er zijn of niet.
+- `[A-z]` in plaats van `[A-Z]`: dan passen ook kleine letters (en een paar andere tekens).
+
+Korter kan ook, met `{3}` en `{2}` (het getal tussen accolades zegt hoe vaak): `[1-9][0-9]{3} ?[A-Z]{2}`. Dat is niet geleerd; wie het kent, mag het gebruiken.
+
+Voor wie doorvraagt: de echte postcode gebruikt SA, SD en SS niet. Een patroon dat die drie uitsluit, is `[1-9][0-9][0-9][0-9] ?([A-RT-Z][A-Z]|S[BCE-RT-Z])`: de eerste letter is geen S, of het is een S met daarna geen A, D of S. Getest: 1234 SA, 1234 SD en 1234 SS passen niet; 1234 SB, 1234 AS en 1234 ST wel. (nakijken: de uitgesloten combinaties bij een officiële bron.)
+
+## Opdracht 2
+
+| patroon | woord | past? |
+| --- | --- | --- |
+| `ab*` | a | ja |
+| `ab*` | abb | ja |
+| `ab*` | ba | nee |
+| `ab*` | b | nee |
+| `(ab)+` | abab | ja |
+| `(ab)+` | aba | nee |
+| `(ab)+` | ab | ja |
+| `(ab)+` | (leeg woord) | nee |
+| `[a-c][0-9]?` | a | ja |
+| `[a-c][0-9]?` | c7 | ja |
+| `[a-c][0-9]?` | d3 | nee |
+| `[a-c][0-9]?` | a77 | nee |
+
+Waarom: `ab*` is een a met nul of meer b's erachter. `(ab)+` is ab, één of meer keer; aba heeft een a over. `[a-c][0-9]?` is één teken uit a, b, c en eventueel één cijfer; d valt buiten a tot en met c en a77 heeft twee cijfers.
+
+## Opdracht 3
+
+**a.**
+
+| patroon | woord | uitkomst |
+| --- | --- | --- |
+| `ab*` | abbb | True |
+| `ab*` | ba | False |
+| `[0-9]+` | 12a | False |
+| `ja\|nee` | nee | True |
+| `(ha)+` | hahah | False |
+| `a+b+` | aab | True |
+
+**b.**
+
+| woord | uitkomst |
+| --- | --- |
+| `1234 AB` | True |
+| `1234AB` | True |
+| `0123 AB` | False |
+| `1234 A` | False |
+| `12345 AB` | False |
+| `1234 ab` | False |
+
+Een correct patroon geeft deze zes uitkomsten. Als er een afwijkt, ligt het meestal aan de spatie, aan `[A-Z]` of aan een plus waar een vast aantal cijfers hoort.
+
+## Opdracht 4
+
+**a.** `(ha)+!?`
+
+**b.** `[0-9][0-9]?:[0-5][0-9]`. Test: 9:05 en 12:30 passen; 9:5, 123:00, 12:60 en 12:3 niet.
+
+**c.** `(ja|nee)!*`. Zonder haakjes (`ja|nee!*`) zou het ja of nee met uitroeptekens zijn: dan past ja!! niet.
+
+**d.** `[0-9]+(,[0-9][0-9])?`. Test: 12, 12,50 en 7,05 passen; 12,5 en ,50 niet.
+
+**e.** `[1-9][0-9]*|0+`. De nonzerodigit wordt `[1-9]`, `digit*` wordt `[0-9]*`, en `"0"+` wordt `0+`: in een patroon staan letterlijke tekens zonder aanhalingstekens. Test: 0, 000, 700 en 7 passen; 007 en 0042 niet. Dat is precies wat Python zelf als getal toelaat.
+
+## Opdracht 5
+
+**a.**
+
+- `ab*`: q0 (begin, geen eindtoestand) met een pijl a naar q1. q1 is eindtoestand en heeft een lus voor b. q0 heeft geen pijl voor b.
+- `(ab)+`: q0 met een pijl a naar q1, q1 met een pijl b naar q2. q2 is eindtoestand en heeft een pijl a terug naar q1. Zo past abab: q0, q1, q2, q1, q2.
+
+**b.** `a(a|b)*b`: een a, dan nul of meer keer a of b, dan een b. Ook goed: `a[ab]*b`. Het patroon zegt: begint met a, eindigt op b. De automaat: q1 (na de eerste a) herhaalt a of b, en gaat bij een b naar de eindtoestand q2. Komt er in q2 een a, dan terug naar q1.
+
+## Opdracht 6
+
+**a.** `a*b*` komt het dichtst bij, maar past ook bij aab, abb en a, die niet bij a<sup>n</sup>b<sup>n</sup> horen. Een patroon dat telt hoeveel a's er waren, bestaat niet.
+
+**b.** Elk patroon is een automaat (slide 13 en 14). Een eindige automaat heeft een eindig geheugen en kan niet tellen zonder grens (B3.5, duivenhokargument). Dus kan geen patroon a<sup>n</sup>b<sup>n</sup> beschrijven. Daarvoor is iets sterkers nodig, zoals een grammatica (B4.5).
+
+## Exit-ticket
+
+1. `ab*`. Ook goed: `ab?b?` en `a|ab|abb` (die passen bij precies de drie genoemde woorden; `ab*` past ook bij abbb en langer, en dat mag). Fout: `ab+` (past niet bij a), `a*b*` (past wel bij b, dat niet mag).
+2. Bij `ab*`: q0 met een pijl a naar q1; q1 is een eindtoestand met een lus voor b. q0 is geen eindtoestand en heeft geen pijl voor b. Bij `ab?b?` of `a|ab|abb`: q0 met a naar q1, q1 met b naar q2, q2 met b naar q3; q1, q2 en q3 zijn eindtoestanden.
+3. Eigen antwoord.

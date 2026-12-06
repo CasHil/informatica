@@ -7,6 +7,7 @@
 | **Eindtermen** | D1 (programmacomponenten ontwikkelen in een imperatieve taal: tekst teken voor teken verwerken), C3 (gegevens representeren: een tekst is een rij tekens met een index) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
+| **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | D1.14 Door een lijst lopen |
 | **Volgende les** | D1.16 Dictionaries: opzoeken op naam |
 | **Voorkennis** | tekst tussen aanhalingstekens, het type `str`, tekst aan tekst plakken met `+`, `int()` (D1.1, D1.3); een lijst met een index vanaf 0, `len()`, de laatste index is `len - 1`, een element veranderen, de `IndexError` (D1.13); `append()` aanroepen met een punt achter de lijst (D1.13); door een lijst lopen met `for`, tellen met een `if` in de lus, een vakje vóór de lus klaarzetten (D1.14); een totaal opbouwen met `totaal = totaal + i` (D1.8); `if`, `elif`, `else` (D1.5, D1.6); een `TypeError` lezen (D1.3) |

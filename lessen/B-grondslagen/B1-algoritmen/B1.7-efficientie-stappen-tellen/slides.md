@@ -1,0 +1,255 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "B1.7 Efficiëntie: stappen tellen"
+info: Informatica havo/vwo, domein B Grondslagen, subdomein B1 Algoritmen.
+layout: cover
+transition: fade
+---
+
+# Hoe groeit het werk?
+
+Efficiëntie: stappen tellen
+
+<!--
+Les B1.7. Vorige les: merge sort (B1.6). Volgende les: correctheid (B1.8).
+Klaarleggen: wisbordjes en stiften, werkblad B1.7 (één per leerling), exit-tickets, rekenmachines.
+Het bestand verdubbelproef.py staat klaar in de digitale leeromgeving (huiswerk).
+-->
+
+---
+clicks: 1
+---
+
+# Binair zoeken in 1000 getallen: hoogstens 10. En in 2000?
+
+Hoeveel vergelijkingen hoogstens? Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['11', '12', '20', '2000']" :goed="0" />
+
+<!--
+VOORKENNIS (0:00 tot 0:04). Ophalen uit B1.3. Iedereen schrijft, tegelijk omhoog, dan klikken.
+Goed is A: één halvering extra maakt 2000 weer 1000.
+Wie C kiest, denkt lineair. Wie D kiest, verwart het met lineair zoeken. Wie B kiest, koppelt verdubbelen nog niet aan precies één halvering.
+Vervolgvraag: "En lineair zoeken, van 1000 naar 2000?" Schrijf op het bord: binair +1, lineair × 2.
+-->
+
+---
+clicks: 3
+---
+
+# Drie geheime algoritmen. Wat staat er bij 160?
+
+<Verdubbeltabel />
+
+<!--
+ONTDEKKEN (0:04 tot 0:11). Tweetallen, drie minuten: "Voorspel de kolom n = 160. Schrijf erbij hoe je dat deed."
+Nog geen woorden als lineair of kwadratisch. Hulpvragen: "Wat gebeurt er met A als n verdubbelt? Deel eens 190 door 45." "Lijkt C op iets wat je kent?"
+Klik 1: de kolom 160. Wie zat in de buurt? Hoe deed je het?
+Klik 2: wat verdubbelen doet: × 4, × 2, + 1.
+"Welke algoritmen ken je die zo groeien?" C is binair zoeken, B lineair zoeken. A: wie herkent 45 of 28? Klik 3: de namen.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Verdubbel n en kijk wat het <Marker>werk</Marker> doet
+
+<!--
+ONTDEKKEN (0:11 tot 0:12). De ontdekking in één zin. Dit heet een verdubbelproef.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Stappen in een verdubbeltabel zetten
+- Zien hoe het werk groeit, en waarom
+- Voorspellen wie wint bij grote n
+
+</Stagger>
+
+<!--
+DOELEN (0:12 tot 0:13). Waarom dit ertoe doet: de hoeveelheid gegevens groeit harder dan computers sneller worden. Met een verdubbelproef zie je aankomen wat er bij een miljoen getallen gebeurt, zonder een uur te wachten.
+Dit is de belofte uit B1.3: een slimmer idee levert meer op dan een snellere computer.
+-->
+
+---
+
+# Seconden zeggen iets over de computer
+
+Sam laat selection sort 1000 getallen sorteren: 2 seconden. Noor doet hetzelfde op haar oude laptop: 6 seconden.
+
+Wie heeft het snellere algoritme?
+
+<!--
+UITLEG stap 1 (0:13 tot 0:15). Mondeling, een paar leerlingen.
+Antwoord: hetzelfde algoritme. De seconden zeggen iets over de laptop.
+"Daarom tellen we stappen: vergelijkingen. Die zijn op elke computer hetzelfde: 499 500, bij Sam en bij Noor."
+Loopt de les uit: sla deze slide over en zeg deze zin bij het raadsel.
+-->
+
+---
+clicks: 4
+---
+
+# Twee keer zo breed, twee keer zo hoog
+
+<Driehoek />
+
+<!--
+VOORDOEN, hardop denken (0:15 tot 0:21). Eerst: "B is twee keer zoveel, dat snap je. Maar waarom is A vier keer zoveel?"
+Klik 0: elke stip is één vergelijking, elke rij één ronde. 7, 6, 5 ... samen 28.
+Klik 1: 16 getallen. Twee keer zo breed, en twee keer zoveel rondes: twee keer zo hoog. 120.
+Klik 2: onderin precies de driehoek van 8. Klik 3: rechtsboven nog een.
+Klik 4: het vierkant 8 × 8 = 64, ruim twee driehoeken. Samen ongeveer vier.
+De naam: vier keer zoveel bij twee keer zo groot heet kwadratisch, zoals de oppervlakte van een vierkant. Twee keer zoveel heet lineair.
+Vwo, één zin: 28 is 8 × 7 / 2, in het algemeen n(n − 1)/2, ongeveer de helft van n².
+-->
+
+---
+clicks: 1
+---
+
+# Selection sort: 1000 getallen, ongeveer 500 000. En 2000?
+
+Ongeveer hoeveel vergelijkingen? Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['500 001', '1 000 000', '2 000 000', '4 000 000']" :goed="2" />
+
+<!--
+CONTROLE 1 (0:21 tot 0:23), doel 2. Wisbordjes, tegelijk omhoog.
+Goed is C: × 4. Precies is het 1 999 000.
+Wie B kiest, denkt lineair: dit is de fout om te vangen. Terug naar de driehoek, klik 1 en 4.
+Wie A kiest, denkt aan binair zoeken. Wie D kiest, doet × 4 twee keer.
+-->
+
+---
+clicks: 4
+---
+
+# Bij grote n wint de langzaamste groei
+
+<Groeigrafiek />
+
+<!--
+UITLEG stap 3 (0:23 tot 0:28). Beide assen lopen tot 1000 en staan vast. Voor elke klik: "Waar gaat deze lijn heen? Wijs maar aan."
+Klik 1, binair zoeken: zo plat dat je hem bijna niet ziet.
+Klik 2, lineair zoeken: een rechte lijn, bij 1000 getallen 1000.
+Klik 3, selection sort: eerst voorspellen. Bij 45 getallen 990 vergelijkingen, bij 46 al 1035: uit beeld.
+Klik 4: bij n = 1000 zou de grafiek 500 keer zo hoog moeten zijn.
+Slotzin: "Een snellere computer schuift de lijn een beetje, maar verandert de vorm niet."
+-->
+
+---
+clicks: 1
+---
+
+# X doet 50, 100, 200, 400 stappen. Hoe groeit X?
+
+Bij n = 10, 20, 40 en 80. Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['zoals binair zoeken', 'lineair', 'kwadratisch', 'dat kun je niet zeggen']" :goed="1" />
+
+<!--
+CONTROLE 2 (0:28 tot 0:30), doel 2. Wisbordjes, tegelijk omhoog.
+Goed is B: elke verdubbeling van n geeft × 2.
+Wie C kiest, kijkt naar de verschillen (+50, +100, +200) in plaats van te delen. Wie A kiest, ziet alleen dat er steeds iets bij komt. Wie D kiest, denkt dat je een formule nodig hebt.
+Minder dan 80% goed: op het bord delen: 100 / 50, 200 / 100.
+-->
+
+---
+clicks: 1
+---
+
+# Samen: maak de verdubbeltabel af
+
+Werkblad opdracht 1. Verdubbel steeds vanuit de eerste kolom.
+
+| n | 100 | 200 | 400 | 800 |
+| --- | --- | --- | --- | --- |
+| lineair zoeken | 100 | | | |
+| binair zoeken | 7 | | | |
+| insertion sort, ergste geval | 4950 | | | |
+
+<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Insertion sort, ergste geval, bij n = 800: ongeveer hoeveel? Schrijf het op je wisbordje.
+
+</div>
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 3 (0:30 tot 0:36), doel 1. Lineair zoeken doe ik voor op het bord: 100, 200, 400, 800.
+Binair zoeken in tweetallen: 7, 8, 9, 10. Insertion sort alleen: 4950, dan steeds × 4.
+Na klikken op het wisbordje. Goed: ongeveer 317 000 (alles tussen 300 000 en 320 000). Precies is het 319 600.
+Rond 39 600: × 2 gebruikt. Rond 4953: binair gedacht.
+Minder dan 80% goed: de rij samen op het bord, met de pijlen × 4.
+-->
+
+---
+clicks: 1
+---
+
+# K begint hoger dan L. Wie wint bij n = 80?
+
+K: 100 stappen bij n = 10, groeit lineair. L: 30 stappen bij n = 10, groeit kwadratisch.
+
+<Keuze :opties="['K', 'L', 'even veel', 'hangt af van de computer']" :goed="0" />
+
+<!--
+CONTROLE 4 (0:36 tot 0:38), doel 3. Wisbordjes, tegelijk omhoog. Rekenen mag op het bordje.
+Goed is A. K: 100, 200, 400, 800. L: 30, 120, 480, 1920. Bij n = 20 is L nog zuiniger, vanaf n = 40 niet meer.
+Wie B kiest, kijkt alleen naar het begin. Wie D kiest: terug naar Sam en Noor.
+Minder dan 80% goed: de twee rijen samen op het bord verdubbelen.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Havo: opdracht 2, 3 en 4
+- Vwo: opdracht 2, 4 en 5
+- Klaar? Opdracht 7
+
+<Timer :minuten="9" />
+
+<!--
+ZELFSTANDIG WERKEN (0:38 tot 0:47). Alleen starten als controle 3 en 4 goed gingen. Op papier, rekenmachine mag.
+Ik loop eerst langs wie bij controle 4 antwoord B koos.
+Havo maakt van opdracht 3 a tot en met d; 3e is huiswerk.
+Huiswerk havo: opdracht 3e en 6a (ongeveer 20 minuten). Vwo: opdracht 3, 6a en 6b (ongeveer 30 minuten).
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Lineair zoeken in 500: 500 stappen, binair: 9. En bij 1000 en 2000?
+2. Selection sort: 4950 stappen bij n = 100. Ongeveer hoeveel bij 200? Waarom?
+3. K: 300 stappen bij n = 10, lineair. L: 20, kwadratisch. Wie wint bij n = 320?
+
+<!--
+EXIT-TICKET (0:47 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+Antwoorden: 1000 en 2000; 10 en 11. Ongeveer 19 800 (precies 19 900), kwadratisch: twee keer zoveel rondes en elke ronde twee keer zo lang. K: 9600 tegen 20 480.
+Ik sorteer op vraag 3: wie L kiest, kijkt nog naar het begin in plaats van naar de groei.
+-->
+
+---
+layout: end
+---
+
+# Snel is mooi. Maar klopt het ook?
+
+Volgende les: correctheid
+
+<!--
+AFSLUITING (0:49). Eerst de vraag van B1.6 afsluiten: "En bij een miljoen? Selection sort ruim 8 minuten, merge sort twee honderdste seconde." (opdracht 3)
+Vooruitblik op B1.8: we weten hoe snel een algoritme is. Maar geeft het ook altijd het goede antwoord, voor elke rij?
+-->

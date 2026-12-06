@@ -7,6 +7,7 @@
 | **Eindtermen** | D1 (programmacomponenten ontwikkelen in een imperatieve taal: een werkend programma uitbreiden en zo structureren dat anderen het kunnen begrijpen), A1 (ontwerpen en ontwikkelen: in stappen bouwen, testen en het resultaat verbeteren), A3 (samenwerken: het werk van een ander tweetal testen en bruikbare feedback geven) |
 | **Niveau** | havo en vwo, met eigen basiseisen voor het programma |
 | **Duur** | 50 minuten; les 3 van een practicum van vier lessen (D1.22 tot en met D1.25) |
+| **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | D1.23 Practicum eigen programma: de kern bouwen en testen |
 | **Volgende les** | D1.25 Practicum eigen programma: afronden, presenteren en terugkijken |
 | **Voorkennis** | de eigen kern met tests (D1.23); de eigen lijst met uitbreidingen (D1.22); tests vooraf opschrijven, randgeval, zoekgebied (D1.23); de vijf vragen voor leesbare code en opknappen zonder dat de uitvoer verandert (D1.20); `.lower()` geeft een nieuwe tekst terug (D1.15, D1.16) |

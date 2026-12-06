@@ -1,0 +1,339 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "F3.3 Gemak tegen vrijheid, een dilemma"
+info: Informatica havo/vwo, domein F Interactie, subdomein F3 Privacy.
+layout: cover
+transition: fade
+---
+
+# Gemak tegen vrijheid
+
+Een dilemma
+
+<!--
+Les F3.3. Vorige les: F3.2 (de AVG). Volgende les in het curriculum: F4.1 (de mens als zwakke plek).
+Klaarleggen: wisbordjes en stiften, werkblad F3.3 (één per leerling), exit-tickets, bord voor staafjes.
+Geen computer nodig. Het Lindehof, het systeem en alle personen zijn verzonnen.
+-->
+
+---
+clicks: 1
+---
+
+# Hoe heet de reden die een bedrijf nodig heeft?
+
+Uit F3.2. Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Toestemming', 'Rectificatie', 'Grondslag', 'Profiel']" :goed="2" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit F3.2. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken.
+Goed: C. Wie A kiest, noemt één grondslag: toestemming is er één van, naast een overeenkomst en een wet. Wie B kiest, noemt een recht. Wie D kiest, haalt F3.1 erbij.
+Was vraag 2 van het exit-ticket van F3.2 slecht, dan is dit het extra voorbeeld.
+Daarna: "Een bedrijf mag iets omdat het een reden heeft. Is het dan ook goed?" Twee antwoorden, niet beantwoorden.
+-->
+
+---
+layout: statement
+---
+
+# Het Lindehof wil een slimme deur
+
+Ik laat vijf stappen zien. Na elke stap schrijf je J of N.
+
+<!--
+ONTDEKKEN (0:03 tot 0:04). Het Lindehof is verzonnen. Werkvorm: bij elke stap schrijf je J (doe ik mee) of N (hier stop ik) op werkblad opdracht 1. Eerst schrijven, dan op mijn teken tegelijk omhoog.
+Niet vooraf zeggen wat het is of wat de wet zegt.
+-->
+
+---
+clicks: 4
+---
+
+# Tot welke stap doe jij mee?
+
+<Trap />
+
+<!--
+ONTDEKKEN (0:04 tot 0:11). Bedien deze slide in het venster dat de klas ziet. Werkblad opdracht 1.
+Klik 0 (trede 1, camera): "J of N?" Wisbordje omhoog. Ik tel de N's en zet een staafje op het bord.
+Klik 1 (trede 2, gezichtsherkenning): zelfde. Klik 2 (trede 3, aankomst genoteerd, ouders krijgen een bericht). Klik 3 (trede 4, camera's in de gangen). Klik 4 (trede 5, het systeem leest je gezicht).
+Geen discussie tot alle vijf er zijn. Daarna: "Waar stopte de eerste? Waar de laatste? Dezelfde feiten, andere grens. Hoe kan dat?" Twee of drie antwoorden, zonder oordeel.
+Laat op de kolommen "School wint" en "Jij levert in" letten: wie won wat, wie leverde wat in.
+Achtergrond voor mijzelf: de AI-verordening verbiedt emoties afleiden van mensen op school, behalve om medische of veiligheidsredenen. nakijken: artikel 5 lid 1 onder f, geldend sinds 2 februari 2025. Zeg het pas na de les als iemand ernaar vraagt.
+-->
+
+---
+layout: statement
+---
+
+# Een dilemma: twee goede dingen botsen
+
+Veiligheid en gemak tegen privacy en vrijheid.
+
+<!--
+ONTDEKKEN (0:11 tot 0:12). Het woord "dilemma" komt nu. De ontdekking in één zin: bij dezelfde feiten stopt de een eerder dan de ander, en toch heeft niemand slechte bedoelingen. Dat is wat een dilemma is.
+Zeg: "Vandaag leer je er netjes over redeneren. Zo'n keuze maken jullie straks als burger, en misschien als bouwer."
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Zeggen wie wat wil in een dilemma
+- Een argument voor en tegen geven
+- Je keuze onderbouwen
+
+</Stagger>
+
+<!--
+DOELEN (0:12 tot 0:13). Ze komen na de ontdekking. Doel 1: belanghebbenden en waarden. Doel 2: argument voor en tegen, plus een voorwaarde. Doel 3: eigen keuze met het sterkste tegenargument (vwo: ook langs drie lenzen).
+Waarom dit ertoe doet: de wet zegt wat mag, niet wat goed is. Wie later een systeem bouwt of kiest, moet kunnen uitleggen wie wint, wie inlevert en waarom dat te verantwoorden is.
+-->
+
+---
+clicks: 4
+---
+
+# Wie wil wat? En waarom?
+
+<div class="wi">
+
+<div class="wi-kop"><span>Wie</span><span>Wil</span><span>Waarde</span></div>
+<div v-click="1" class="wi-rij"><span>De school</span><span>Geen vreemden binnen</span><b>Veiligheid</b></div>
+<div v-click="2" class="wi-rij"><span>De leerling</span><span>Zijn gezicht niet in een bestand</span><b>Privacy</b></div>
+<div v-click="3" class="wi-rij"><span>De ouders</span><span>Weten dat hun kind aankomt</span><b>Zorg</b></div>
+<div v-click="4" class="wi-rij"><span>De leverancier</span><span>Het systeem verkopen</span><b>Winst</b></div>
+
+</div>
+
+<style>
+.wi { display: flex; flex-direction: column; gap: 10px; }
+.wi-kop, .wi-rij { display: grid; grid-template-columns: 200px 1fr 200px; gap: 14px; align-items: center; }
+.wi-kop { font-size: 18px; font-weight: 900; color: var(--c-moss); }
+.wi-rij { background: #EDE5D0; border-radius: 6px; padding: 12px 18px; font-size: 24px; line-height: 1.2; }
+.wi-rij b { color: var(--c-forest); font-size: 26px; }
+</style>
+
+<!--
+UITLEG stap 1 (0:13 tot 0:15). Eén nieuw idee: een belanghebbende is iemand die iets wint of inlevert, en achter wat hij wil zit een waarde (iets wat hij belangrijk vindt). Voorspel eerst: "Wie heeft er belang bij de gezichtsdeur?" Drie of vier namen voor de eerste klik.
+Klik 1: de school. Klik 2: de leerling. Klik 3: de ouders. Klik 4: de leverancier.
+Het kan ook anders: de leerling wil misschien ook veiligheid (een slimme deur beschermt ook jou). Een waarde hoort niet vast bij één persoon.
+Wat er niet bij komt: een volledige lijst waarden of belanghebbenden.
+-->
+
+---
+clicks: 1
+---
+
+# Ouders willen een bericht bij te laat. Welke waarde?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Privacy', 'Veiligheid', 'Winst', 'Vrijheid']" :goed="1" />
+
+<!--
+CONTROLE 1 (0:15 tot 0:17), doel 1. Wisbordjes, tegelijk omhoog.
+Goed: B. Ouders willen weten dat hun kind veilig is aangekomen. "Zorg" mag ook, het staat alleen niet bij de keuzes.
+Wie A kiest, noemt wat de leerling inlevert, niet wat de ouder wil. Wie C kiest, denkt dat alles om geld draait. Wie D kiest, noemt de waarde van de leerling.
+Minder dan 80% goed: slide 7 opnieuw: bij elke rij "wat wil deze persoon, en waarom?"
+-->
+
+---
+clicks: 4
+---
+
+# Elk argument hoort bij iemand
+
+<div class="vd">
+
+<div class="vd-rij" v-click="1"><b>Ik kies</b> de school. Waarde: veiligheid.</div>
+<div class="vd-rij vd-zeker" v-click="2"><b>Ik zeg:</b> de deur is goed, <b>want</b> vreemden komen er niet in.</div>
+<div class="vd-rij" v-click="3"><b>Ik kies</b> de leerling. Waarde: privacy.</div>
+<div class="vd-rij vd-zeker" v-click="4"><b>Ik zeg:</b> de deur is slecht, <b>want</b> je gezicht is geen wachtwoord. Lekt het, dan kun je het niet veranderen.</div>
+
+</div>
+
+<style>
+.vd { display: flex; flex-direction: column; gap: 14px; }
+.vd-rij { background: #EDE5D0; border-radius: 6px; padding: 12px 18px; font-size: 24px; line-height: 1.3; }
+.vd-zeker { background: var(--c-sunflower); color: var(--c-ink); }
+</style>
+
+<!--
+VOORDOEN, hardop denken (0:17 tot 0:21). Eén klik per denkstap, dezelfde drie zinnen: "Ik kies ...", "Ik zeg ...", "Want ..."
+Klik 1: "Ik kies de school. Wat wil de school? Veiligheid: geen vreemden binnen. Dat is haar waarde."
+Klik 2: "Ik zeg: de gezichtsdeur is goed, want vreemden komen er niet in. De deur kent alleen leerlingen. Dat is een argument: een bewering plus een reden. Zonder 'want' is het een mening."
+Klik 3: "Nu kies ik de leerling. Wat wil de leerling? Privacy: ik wil niet dat mijn gezicht in een bestand staat."
+Klik 4: "Ik zeg: de gezichtsdeur is slecht, want je gezicht is geen wachtwoord. Lekt het bestand, dan kun je je gezicht niet veranderen. Dat is mijn tegenargument."
+Benoem: ik heb nog niet gekozen. Elke belanghebbende heeft een argument. Pas daarna weeg ik. Vanaf klik 3 zegt de klas de drie zinnen zelf.
+-->
+
+---
+clicks: 1
+---
+
+# Welke zin is een argument tegen de gezichtsdeur?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Ik vind het gewoon niks', 'Het is nieuw en dus eng', 'Alle scholen doen het', 'Een gelekt gezicht kun je niet vervangen']" :goed="3" />
+
+<!--
+CONTROLE 2 (0:21 tot 0:22), doel 2. Wisbordjes, tegelijk omhoog.
+Goed: D. Het is een bewering met een reden: het risico blijft.
+Wie A kiest, geeft een mening zonder reden. Wie B kiest, noemt een gevoel ("eng"), geen reden. Wie C kiest, geeft een argument voor, geen tegen (en "iedereen doet het" is zwak).
+Vraag bij A tot C: "Waarom?" Tot er een reden staat.
+Minder dan 80% goed: slide 9, klik 4: bewering plus reden.
+-->
+
+---
+clicks: 3
+---
+
+# Drie vragen maken een dilemma kleiner
+
+<Stagger :at="1">
+
+- Is het nodig voor het doel?
+- Kan het minder ingrijpend?
+- Kan ik nee zeggen zonder nadeel?
+
+</Stagger>
+
+<!--
+UITLEG stap 3 (0:22 tot 0:24). Eén nieuw idee: je kiest niet alleen "ja" of "nee": je kunt voorwaarden stellen.
+Klik 1: nodig voor het doel. "Wil de school alleen weten wie binnen is? Dan is een gezicht misschien te veel."
+Klik 2: minder ingrijpend. Een pasje doet hetzelfde, zonder je gezicht. Dit is het idee achter dataminimalisatie (nakijken: AVG artikel 5 lid 1 onder c): niet meer gegevens dan nodig.
+Klik 3: nee kunnen zeggen. Uit F3.2: toestemming moet vrij zijn. Op school is nee zeggen lastig, want je wilt gewoon naar binnen. Dat telt mee.
+Achtergrond, alleen voor mijzelf: gezichtsherkenning om iemand te identificeren is in de AVG een bijzondere categorie, met een verbod en uitzonderingen. Nederland heeft er een eigen regel bij. nakijken: AVG artikel 9 en UAVG artikel 29, en wat de AP erover schrijft op autoriteitpersoonsgegevens.nl. Zeg nooit uit mijn hoofd "het mag" of "het mag niet".
+Wat er niet bij komt: een volledige juridische toets.
+-->
+
+---
+clicks: 1
+---
+
+# Een pasje kan ook. Welke vraag stelt dat?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Kan het minder ingrijpend?', 'Is het goedkoper?', 'Wie heeft het bedacht?', 'Is het nieuw?']" :goed="0" />
+
+<!--
+CONTROLE 3 (0:24 tot 0:26), doel 2. Wisbordjes, tegelijk omhoog.
+Goed: A. Een pasje bereikt hetzelfde doel met minder gegevens.
+Wie B, C of D kiest, stelt een vraag die niets met de ingreep zelf te maken heeft (prijs, bedenker, nieuw).
+Minder dan 80% goed: slide 11 opnieuw, met het pasje als voorbeeld bij klik 2.
+-->
+
+---
+clicks: 3
+---
+
+# Drie lenzen om een keuze te bekijken
+
+<Stagger :at="1">
+
+- Gevolgen: wat gebeurt er, voor wie?
+- Plichten en rechten: welke regel geldt?
+- Deugden: wat doet een goed mens?
+
+</Stagger>
+
+<!--
+UITLEG stap 4 (0:26 tot 0:28). Eén nieuw idee: dezelfde keuze kun je met drie vragen bekijken. Dit is de ethische analyse (A4). Havo ziet de lenzen en benoemt ze bij controle 4; vwo past ze toe bij opdracht 5.
+Klik 1: gevolgen. "Tel wat er gebeurt: wie wint, wie verliest, hoeveel." Voorbeeld: de deur bespaart pasjes, maar iedereen laat zijn gezicht achter.
+Klik 2: plichten en rechten. "Er is een regel of recht, ook als het niet handig is." Voorbeeld: je hebt recht op je privéleven; de school heeft een zorgplicht.
+Klik 3: deugden. "Wat zou een eerlijk, zorgzaam, verstandig mens doen?" Voorbeeld: een school die je vertrouwt, filmt je niet in elke gang.
+Voor mijzelf: de drie heten gevolgenethiek, plichtethiek en deugdethiek. nakijken: gebruik de termen van de eigen methode. Ik noem de namen niet in de les.
+Wat er niet bij komt: de stromingen en hun bedenkers.
+-->
+
+---
+clicks: 1
+---
+
+# "Het mag niet, want je hebt recht op je gezicht."
+
+Welke lens is dit? Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Gevolgen', 'Plichten en rechten', 'Deugden', 'Geen van de drie']" :goed="1" />
+
+<!--
+CONTROLE 4 (0:28 tot 0:30), doel 3. Wisbordjes, tegelijk omhoog.
+Goed: B. Er wordt een recht genoemd, geen uitkomst of eigenschap.
+Wie A kiest, kijkt naar uitkomsten; die worden hier niet genoemd. Wie C kiest, denkt dat een recht een eigenschap van een mens is. Wie D kiest, begrijpt de zin niet: lees hem voor.
+Minder dan 80% goed: slide 13: bij elke lens één voorbeeldzin voorlezen en de klas laten raden.
+Havo mag hier stoppen met de lenzen; vwo gebruikt ze zo meteen.
+-->
+
+---
+clicks: 1
+---
+
+# Samen: de schoolapp deelt je locatie
+
+Werkblad opdracht 3. Mentor en ouders zien waar je bent, van 7:30 tot 17:00.
+
+<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Schrijf één voorwaarde op je wisbordje die het dilemma kleiner maakt.
+
+</div>
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:36), doel 2. Ik doe 3a voor met de drie zinnen: de belanghebbenden (leerling, ouders, mentor) en hun waarden (vrijheid en privacy; zorg; zorg en overzicht). Wij doen 3b: één argument voor en één tegen, in tweetallen, daarna klassikaal. Jij doet 3c alleen.
+Controle 5: de voorwaarde op het wisbordje, dan klikken voor de vraag. Goede antwoorden: "alleen op het schoolterrein", "alleen in schooltijd", "de leerling kan het uitzetten", "gegevens na 24 uur wissen", "alleen met toestemming van de leerling".
+Geen voorwaarde: "het mag niet" of "ouders betalen". Vraag: "Welke van de drie vragen van slide 11 beantwoordt jouw voorwaarde?"
+Minder dan 80% goed: opdracht 3c klassikaal.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Havo: opdracht 2 en 4
+- Vwo: opdracht 5a en 5b
+- Opdracht 3 nog niet klaar? Maak die af
+
+<Timer :minuten="9" />
+
+<!--
+ZELFSTANDIG WERKEN (0:36 tot 0:45). Alleen starten als controle 3 en 5 goed gingen. Anders eerst opdracht 3c klassikaal en korter zelfstandig werken.
+Havo: opdracht 2 (3 min), opdracht 4 (5 min). Vwo: 5a en 5b (8 min). Opdracht 5c, 5d en opdracht 6 zijn huiswerk.
+Ik loop rond en begin bij wie bij controle 3 of 5 twijfelde. Bij vwo vraag ik: "Welke lens geeft het andere antwoord?"
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Twee belanghebbenden bij de gezichtsdeur, met hun waarde
+2. Eén argument voor en één tegen
+3. Wat kies je, en met welke voorwaarde?
+4. Wat snap je nog niet helemaal?
+
+<!--
+EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Vraag 1 hoort bij doel 1, vraag 2 bij doel 2, vraag 3 bij doel 3 (vwo: ook welke lens).
+Antwoorden: 1 bijvoorbeeld school (veiligheid) en leerling (privacy). 2 voor: vreemden komen er niet in, want de deur kent alleen leerlingen; tegen: een gelekt gezicht kun je niet vervangen. Argument heeft altijd een reden. 3 een keuze met een reden en een voorwaarde uit slide 11 (alleen een pasje, alleen met toestemming, gegevens snel wissen).
+Ik sorteer de briefjes na de les op vraag 2: zit er een reden bij?
+-->
+
+---
+layout: end
+---
+
+# En als iemand anders je gegevens wil?
+
+Volgende les: de mens als zwakke plek
+
+<!--
+AFSLUITING (0:49). Vooruitblik op F4.1: tot nu toe wilde de school de gegevens. Wat als iemand ze met een smoes wil hebben? Dat is social engineering. Ik beloof geen vast slot voor vandaag terug.
+-->

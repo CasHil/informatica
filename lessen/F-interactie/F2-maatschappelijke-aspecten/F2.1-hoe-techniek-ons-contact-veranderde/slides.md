@@ -1,0 +1,325 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "F2.1 Hoe techniek ons contact veranderde"
+info: Informatica havo/vwo, domein F Interactie, subdomein F2 Maatschappelijke aspecten.
+layout: cover
+transition: fade
+---
+
+# Van brief tot videobellen
+
+Hoe techniek ons contact veranderde
+
+<!--
+Les F2.1. Vorige les: F1.3 (een interface beoordelen). Volgende les: F2.2 (aandacht, algoritmen en sociale media).
+Klaarleggen: per tweetal één kaartenset (werkblad, deel A, geknipt), wisbordjes en stiften, werkblad F2.1 (één per leerling), exit-tickets.
+-->
+
+---
+
+# Hoe liet je gisteren iemand weten dat je later was?
+
+Schrijf het middel op je wisbordje.
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Iedereen schrijft één middel (bellen, appen, sms, niets gezegd ...) en steekt op mijn teken tegelijk op.
+Ik turf op het bord per middel. Verwacht: chat en bellen domineren, brief en telegram komt niet voor.
+Vraag: "Wat deed jouw ouder of grootouder vroeger?" Dat wordt de rode draad: elk middel kwam ergens vandaan.
+Geen goed of fout. Wie niets op heeft, krijgt de beurt bij het turven.
+-->
+
+---
+
+# Welk middel kwam het eerst?
+
+Zes middelen: brief, telegram, telefoon, sms, chat en videobellen.
+
+Leg de zes kaarten met je buurman of buurvrouw op volgorde van opkomst.
+
+<!--
+ONTDEKKEN ronde 1 (0:03 tot 0:06). Deel de kaartensets uit (werkblad deel A). De kaarten hebben nog geen jaartal.
+Ze gokken: dat mag. Laat ze hun volgorde onderaan het werkblad (opdracht A1) opschrijven voor ik klik.
+Ik zeg nog niets over snelheid, bereik of blijvendheid.
+-->
+
+---
+clicks: 1
+---
+
+# Zo kwamen ze na elkaar
+
+<Tijdlijn />
+
+<!--
+ONTDEKKEN ronde 1, onthulling (0:06 tot 0:07). Bij klik 0 staan de namen door elkaar. Voor de klik: "Hoeveel kaarten stonden bij jullie op de goede plek?" (handen).
+Klik: de namen schuiven op plek, het jaartal verschijnt.
+Zeg erbij: jaartallen zijn bij benadering. Het gaat om de volgorde en de afstanden: van brief naar telegram duurde het eeuwen, van sms naar videobellen een paar jaar.
+Chat en videobellen zijn vanaf de jaren negentig op de computer; op de telefoon rond 2010. Zie lesplan, Materiaal.
+-->
+
+---
+
+# Leg de kaarten nog drie keer
+
+| Vraag | 1 | 2 | 3 |
+| --- | --- | --- | --- |
+| Snelheid: hoe lang duurt het? | dagen | uren | seconden |
+| Bereik: wie bereik je? | één huis | één persoon | een groep |
+| Blijvendheid: wat blijft er? | niets | bij jullie | ook bij bedrijf |
+
+<!--
+ONTDEKKEN ronde 2 (0:07 tot 0:13). Per vraag leggen de tweetallen de kaarten in een rij van laag naar hoog (werkblad opdracht A2).
+Kaarten met hetzelfde niveau leggen ze onder elkaar. Ze schrijven per kaart een cijfer 1, 2 of 3 in de tabel.
+Loop rond en luister: "Waarom leg je telefoon hier?" Ik geef geen antwoorden. De tijdlijn onthult ze straks.
+Vragen die helpen: "Wat staat er op de kaart waaruit je dat haalt?" "Wat verandert er als de ander niet thuis is?"
+Na ongeveer 5 minuten: "Zet je vinger op de rij die jou verraste." Dan door naar de doelen.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Zes middelen beschrijven met snelheid, bereik en blijvendheid
+- Dezelfde drie vragen op een nieuw middel toepassen
+- Een gevolg voor onze omgang uitleggen
+
+</Stagger>
+
+<!--
+DOELEN (0:13 tot 0:14). Ze hebben net zelf kaarten gelegd, dus de drie vragen zijn al bekend. Nu krijgen ze namen: snelheid, bereik, blijvendheid.
+Waarom dit ertoe doet: elk nieuw middel dat jij gebruikt, verandert iets aan hoe mensen met elkaar omgaan. Wie de drie vragen kan stellen, ziet dat bij het volgende middel ook.
+Doel 1 wordt gecontroleerd bij CONTROLE 1 tot 3, doel 3 bij CONTROLE 4, doel 2 bij CONTROLE 5. Alle drie komen terug in het exit-ticket.
+-->
+
+---
+clicks: 1
+---
+
+# Na de telefoon werd het niet sneller
+
+<Tijdlijn :vanaf="1" />
+
+<!--
+UITLEG stap 1, snelheid (0:14 tot 0:16). Eén nieuw idee: snelheid is hoe lang het duurt voor de ander het heeft.
+Voor de klik: "Wat vond jullie rij snelheid?" Klik: de rij verschijnt. Brief dagen, telegram uren, daarna alles seconden.
+Zeg hardop: "De balk groeit twee keer en dan blijft hij staan. Sneller dan seconden kan contact niet worden."
+Wat er niet bij komt: waarom de telefoon live is en sms niet. Dat zit in blijvendheid.
+-->
+
+---
+clicks: 1
+---
+
+# Welke stap maakte contact voor het laatst veel sneller?
+
+<Keuze :opties="['Brief naar telegram', 'Telegram naar telefoon', 'Telefoon naar sms', 'Sms naar chat']" :goed="1" />
+
+<!--
+CONTROLE 1 (0:16 tot 0:17). Wisbordjes, tegelijk omhoog, dan klikken.
+Goed: B. Daarna wordt het niet meer merkbaar sneller (seconden).
+Wie A kiest, leest de rij verkeerd: brief naar telegram was ook een sprong, maar niet de laatste.
+Wie C of D kiest, denkt dat nieuwer ook sneller is. Terug naar de balken: alles na de telefoon heeft dezelfde hoogte.
+Minder dan 80% goed: de rij nog een keer samen lezen.
+-->
+
+---
+clicks: 1
+---
+
+# Bereik groeide pas laat
+
+<Tijdlijn :vanaf="2" />
+
+<!--
+UITLEG stap 2, bereik (0:17 tot 0:19). Eén nieuw idee: bereik is wie je kunt bereiken, en met hoeveel mensen tegelijk.
+Drie niveaus: een huis (brief, telegram, telefoon: je belde de gang, niet de persoon), een persoon (sms: waar hij ook is), een groep (chat, videobellen).
+Zeg hardop: "Bij de telefoon pakt een ouder op. Bij sms ben jij het zelf. Dat is een groot verschil, ook al is de snelheid gelijk."
+Wat er niet bij komt: wat een groep met de omgang doet. Dat komt bij stap 4.
+-->
+
+---
+clicks: 1
+---
+
+# Welk middel had eerst een groep als ontvanger?
+
+<Keuze :opties="['Telefoon', 'Sms', 'Chat', 'Telegram']" :goed="2" />
+
+<!--
+CONTROLE 2 (0:19 tot 0:20). Wisbordjes, tegelijk omhoog, dan klikken.
+Goed: C (op de kaarten). Wie B kiest, verwart "persoon" met "groep": sms is één ontvanger.
+Wie A kiest, denkt aan een conferentiegesprek: terecht, maar dat was geen gewoon gebruik. Op de kaarten is chat de eerste.
+Minder dan 80% goed: de drie niveaus van bereik nog eens noemen, met een voorbeeld per niveau.
+-->
+
+---
+clicks: 1
+---
+
+# Blijvendheid ging op en neer
+
+<Tijdlijn :vanaf="3" />
+
+<!--
+UITLEG stap 3, blijvendheid (0:20 tot 0:22). Eén nieuw idee: blijvendheid is wat er na afloop over is, en bij wie.
+Niveau 1: niets (telefoon, videobellen: live, tenzij iemand opneemt). Niveau 2: bij jullie tweeën (papier, telefoon). Niveau 3: ook bij een bedrijf, en doorsturen kan.
+Zeg hardop: "Kijk naar de derde rij. Hij gaat omlaag bij de telefoon, omhoog bij chat, weer omlaag bij videobellen. Vragen: waarom?"
+Antwoord uit de klas ophalen: bellen gebeurt live, schrijven laat altijd iets achter.
+Wie bewaart het en wat doen ze ermee? Dat hoort bij de lessen over privacy. Hier alleen: bij chat is er een derde partij.
+-->
+
+---
+clicks: 1
+---
+
+# Welke twee middelen laten niets achter?
+
+<Keuze :opties="['Telefoon en videobellen', 'Sms en chat', 'Brief en telegram', 'Telefoon en sms']" :goed="0" />
+
+<!--
+CONTROLE 3 (0:22 tot 0:23). Wisbordjes, tegelijk omhoog, dan klikken.
+Goed: A. Wie B kiest, draait het om: die twee laten juist veel achter.
+Wie D kiest, vergeet dat een sms in je telefoon blijft staan.
+Nuance voor wie ernaar vraagt: ook een gesprek kan worden opgenomen. Dan is het niveau 3. Het niveau hangt af van wat mensen doen, niet alleen van de techniek.
+Minder dan 80% goed: kaarten van telefoon en sms naast elkaar leggen en de laatste regel lezen.
+-->
+
+---
+clicks: 1
+---
+
+# Techniek maakt iets mogelijk, mensen maken er gewoontes van
+
+- Mobiel: je belt Sam, niet zijn huis
+- Sms en chat: afspraken bijstellen onderweg
+- Gelezen-vinkjes: je ziet wie niet antwoordt
+
+<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Wat de techniek kan, staat vast. Wat mensen ervan vinden, is te bespreken.
+
+</div>
+
+<!--
+UITLEG stap 4, omgang (0:23 tot 0:25). Eén nieuw idee: een nieuw middel verandert de omgang, en twee dingen moet je uit elkaar houden: wat de techniek mogelijk maakt en wat mensen ervan maken.
+Per voorbeeld: "Wat kan de techniek nu?" (een persoon bellen, onderweg aanpassen, zien dat iets gelezen is) en "Wat doen mensen daarmee?" (verwachten dat je snel antwoordt, boos zijn bij een vinkje zonder antwoord).
+Klik: de zin onderaan. Het tweede deel is geen feit maar een gesprek. Ik zeg niet dat techniek mensen "verandert": mensen kiezen en passen aan, en soms bedenken ze zelf iets (afspraken in de klas over de groepsapp).
+Wat er niet bij komt: de vraag of dat goed of slecht is. Dat komt in F2.2.
+-->
+
+---
+clicks: 1
+---
+
+# Welke zin zegt alleen wat de techniek kan?
+
+<Keuze :opties="['Door chat zijn mensen minder aardig.', 'Vroeger was contact echter.', 'Bellen is beleefder dan appen.', 'Een groepschat laat dertig mensen tegelijk een bericht lezen.']" :goed="3" />
+
+<!--
+CONTROLE 4 (0:25 tot 0:26). Wisbordjes, tegelijk omhoog, dan klikken.
+Goed: D. A, B en C zijn meningen of beweringen over mensen: daar kun je over praten, maar de techniek zegt het niet.
+Wie A kiest, ziet geen verschil tussen "kan" en "gebeurt". Vraag: "Hoe zou je dat meten?" (en: zou het bij iedereen gelden?)
+Minder dan 80% goed: nog twee zinnen op het bord laten sorteren in kan of vinden.
+-->
+
+---
+clicks: 4
+---
+
+# Een spraakbericht: wat veranderde er?
+
+<Voorspel :breed="260" :rijen="[
+  { code: 'Snelheid', uit: '3', bij: 'seconden, net als chat' },
+  { code: 'Bereik', uit: '2', bij: 'één persoon (Sam)' },
+  { code: 'Blijvendheid', uit: '3', bij: 'bij jullie en het bedrijf' },
+]" />
+
+<div v-click="4" class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Je stem, maar de ander hoeft er niet bij te zijn.
+
+</div>
+
+<!--
+VOORDOEN, hardop denken (0:26 tot 0:30). Voor elke klik zegt de klas het cijfer, ik denk hardop mee.
+Klik 1: "Snelheid. Noor spreekt in, het bericht is binnen seconden bij Sam. Dat is niveau 3, net als chat."
+Klik 2: "Bereik. Dit gaat naar Sam, één persoon, waar hij ook is. Niveau 2. In een groepsapp was het 3."
+Klik 3: "Blijvendheid. Het staat in de app, bij Sam en bij Noor, en bij het bedrijf. Sam kan het morgen nog eens horen. Niveau 3, en anders dan bij de telefoon."
+Klik 4: "Wat is nu nieuw? Het is de stem van de telefoon met de blijvendheid van een brief. Sam hoeft er niet bij te zijn."
+Zeg erbij: ik stel steeds dezelfde drie vragen, in dezelfde volgorde. Dat doen jullie zo ook.
+-->
+
+---
+clicks: 1
+---
+
+# Jouw beurt: e-mail
+
+Schrijf drie cijfers op je wisbordje: snelheid, bereik, blijvendheid.
+
+<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+3, 3, 3. Toch voelt e-mail anders dan chat. Waarom?
+
+</div>
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:35). Eerst in tweetallen een minuut overleggen, dan wisbordje.
+Goed: 3, 3, 3 (seconden tot minuten, naar een adres dat bij een persoon hoort, bij een groep kan het ook, bewaard bij jou, de ander en de aanbieder).
+Wie 2 bij snelheid schrijft, denkt aan wachten op antwoord: het bericht is er wel in seconden.
+Wie 1 bij bereik schrijft, denkt aan een adres als een huisadres. Een e-mailadres hoort bij een persoon.
+Klik: de vraag waarom het toch anders voelt. Mogelijke antwoorden: formeler, minder snel een antwoord verwacht, andere gewoontes. Dat is stap 4: gewoontes, niet techniek.
+Wie nog 3 van de 3 niet haalt, doet in het zelfstandig werk eerst opdracht B1 samen met mij. Minder dan 80% goed: nog een middel op het bord (voicemail).
+Opmerking: e-mail is al 1971 uitgevonden maar werd pas in de jaren negentig gewoon. Een uitvinding is nog geen gebruik. Dat is historisch perspectief.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Havo: opdracht B1, B2 en B3
+- Vwo: opdracht B3 en B4
+- Begin met B1 als e-mail lastig was
+
+<Timer :minuten="11" />
+
+<!--
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Alleen starten als controle 4 en 5 goed gingen.
+Ik loop eerst langs de tweetallen die bij controle 5 twijfelden.
+Havo: B1 3 min, B2 3 min, B3 4 min, plus 1 minuut beginnen. Vwo: B3 4 min, B4 6 min, plus 1 minuut beginnen; B2 is huiswerk. Huiswerk: wat niet af is, ongeveer 10 minuten.
+Klaar? Opdracht C op het werkblad.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Waar ging blijvendheid omlaag, en waarom?
+2. Een bericht verdwijnt na een uur. Geef de drie cijfers.
+3. Geef een voorbeeld van een nieuwe gewoonte: kan of vinden?
+
+<!--
+EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+Vraag 1 (doel 1): bij de telefoon en bij videobellen, omdat het live gebeurt en er niets overblijft.
+Vraag 2 (doel 2): snelheid 3, bereik 2 of 3 (eis: reden), blijvendheid 1 mits niemand een schermafbeelding maakt, anders 3. Goed is: een cijfer met een reden.
+Vraag 3 (doel 3): een voorbeeld van een gewoonte, met erbij of het wat de techniek kan is of wat mensen ervan maken.
+Ik sorteer de briefjes na de les op vraag 3. Dat bepaalt of F2.2 begint met een extra voorbeeld van "kan" tegenover "gebeurt".
+-->
+
+---
+layout: end
+---
+
+# Eén bericht aan duizenden?
+
+Volgende les: wat kiest een feed voor jou?
+
+<!--
+AFSLUITING (0:49). Vooruitblik op F2.2. Bij chat werd de ontvanger een groep. Wat als de ontvanger duizenden mensen zijn, en een programma bepaalt wie wat ziet?
+-->

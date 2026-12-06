@@ -7,6 +7,7 @@
 | **Eindtermen** | D1 (programmacomponenten ontwikkelen in een imperatieve taal: herhaling over de elementen van een lijst, met de vaste patronen tellen, optellen en het grootste zoeken) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
+| **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | D1.13 Lijsten: veel waarden onder één naam |
 | **Volgende les** | D1.15 Tekst als rij tekens |
 | **Voorkennis** | een lijst maken, een element opvragen en veranderen met een index, `len()`, de laatste index is `len - 1`, `append()` (D1.13); `for` met `range()`, een totaal dat vóór de lus op 0 staat en elke ronde groeit (D1.8); de spoortabel (D1.7); `if` met een vergelijking (D1.5); `/` geeft een kommagetal, `%` (D1.4); een parameter krijgt de waarde, er loopt geen draadje terug (D1.12). Voor vwo, opdracht 5: functies met parameters en `return` (D1.11) en twee namen voor één lijst (D1.13, opdracht 5) |

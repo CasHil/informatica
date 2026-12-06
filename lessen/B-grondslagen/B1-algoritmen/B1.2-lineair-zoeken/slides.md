@@ -1,0 +1,324 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "B1.2 Lineair zoeken"
+info: Informatica havo/vwo, domein B Grondslagen, subdomein B1 Algoritmen.
+layout: cover
+transition: fade
+---
+
+# Eén voor één
+
+Lineair zoeken
+
+<!--
+VOORAF. Les B1.2. Vorige les: wat is een algoritme (B1.1). Volgende les: binair zoeken (B1.3).
+Klaarleggen: wisbordjes en stiften, werkblad B1.2 (één per leerling), briefjes voor het exit-ticket. Geen computers nodig.
+Exit-ticket B1.1 op vraag 1 slecht? Dan een minuut extra voor de vervolgvraag bij slide 2; ronde 3 van het kaartspel vervalt.
+-->
+
+---
+clicks: 1
+---
+
+# Draai de kaarten één voor één om tot je de 7 ziet
+
+Is dit een algoritme? Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Ja, het is een algoritme', 'Nee, omdraaien is niet precies', 'Nee, zonder 7 gaat het mis', 'Nee, het werkt alleen voor de 7']" :goed="2" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit B1.1: de drie eisen.
+Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed is C: het moet voor elke invoer werken, ook voor een rij zonder 7. Dan zijn de kaarten op en staat er niet wat je doet: er komt geen uitvoer.
+Wie A kiest, test alleen het gewone geval. "En als er geen 7 ligt?" Het randgeval uit D2.3.
+Wie B kiest: omdraaien is precies genoeg. Wie D kiest: dat het plan alleen de 7 zoekt, is geen fout; een plan voor elk doel maken we straks.
+Mondeling: "Hoe maak je het af?" Zijn de kaarten op, dan zeg je: hij zit er niet in. Dat zinnetje komt straks terug.
+-->
+
+---
+
+# Zoek het getal in zo weinig mogelijk kaarten
+
+<ZoekKaarten />
+
+<!--
+ONTDEKKEN (0:03 tot 0:11). Bedien deze slide in het venster dat de klas ziet. De klas roept welke kaart om moet.
+Ronde 1: zoek 58 (plek 11). Ik draai om wat ze roepen en tel hardop.
+Ronde 2: zoek 44. Zit er NIET in; dat zeg ik niet. "Wanneer mag je zeggen dat hij er niet in zit?" Pas als alle zestien om zijn. "Hoe zorg je dat je er geen overslaat?" Van links naar rechts.
+Ronde 3: zoek 8, met de knop Van voor naar achter. Plek 3, vier kaarten. (Vervalt als de les uitloopt.)
+Daarna: "Is er een slimmere manier?" Midden beginnen? "Wat weet je als in het midden 50 ligt?" Niets. "Hoeveel kaarten met pech?" Alle zestien.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Zonder volgorde helpt alleen: <Marker>één voor één</Marker>
+
+<!--
+ONTDEKKEN (0:11 tot 0:12). De zin van de klas. Nu de naam: lineair zoeken. Je loopt langs een lijn, van voor naar achter.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Lineair zoeken uitvoeren, ook als het mislukt
+- Vergelijkingen tellen: beste en ergste geval
+- Voorspellen hoe het werk groeit
+
+</Stagger>
+
+<!--
+DOELEN (0:12 tot 0:13). De doelen komen bewust na het kaartspel.
+Waarom: zoeken is wat een computer het vaakst doet. Lineair zoeken werkt altijd, ook als de lijst door elkaar staat. Door vergelijkingen te tellen meet je voor het eerst hoeveel werk een algoritme doet. Dat getal heb je volgende les nodig.
+-->
+
+---
+clicks: 7
+---
+
+# Eén wijzer loopt van voor naar achter
+
+<LineairSpoor />
+
+<!--
+UITLEG stap 1 en VOORDOEN, hardop denken (0:13 tot 0:18).
+Eerst één keer: "De nummers onder de vakjes zijn de plekken. Plek en index betekenen hetzelfde: in D1 zeiden we index, hier zeggen we meestal plek."
+Bij elke klik dezelfde drie vragen: "Welke plek is aan de beurt?" "Wat staat daar?" "Is het mijn doel?" Elke keer kijken is één vergelijking.
+Klik 2: "Ik ga niet springen: de rij staat door elkaar, 8 zegt niets over de rest."
+Vanaf klik 3 zegt de klas mee. Klik 7: gevonden op plek 6, zeven vergelijkingen: de plek plus één.
+Na klik 7: "En als ik 45 had gezocht?" Alle tien, en dan pas weet ik dat hij er niet in zit.
+-->
+
+---
+clicks: 1
+---
+
+# 63 staat op plek 4. Hoeveel vergelijkingen?
+
+`27  8  41  15  63  4  36  52  19  70`
+
+<Keuze :opties="['4', '5', '10', '1']" :goed="1" />
+
+<!--
+CONTROLE 1 (0:18 tot 0:20). Doel 2. Wisbordjes, tegelijk omhoog.
+Goed is B: plek 0, 1, 2, 3 en 4 zijn vijf vergelijkingen.
+Wie A kiest, telt de plek. De plekken beginnen bij 0, dus het zijn er één meer.
+Wie C kiest, denkt dat lineair zoeken na de vondst doorloopt. Wie D kiest, denkt dat je direct naar plek 4 kunt kijken.
+Minder dan 80% goed: terug naar de vorige slide, klik 1 tot en met 5, hardop meetellen.
+-->
+
+---
+clicks: 4
+---
+
+# Lineair zoeken in Python
+
+```python {all|2|3|4|5}{lines:true}
+def lineair_zoeken(lijst, doel):
+    for i in range(len(lijst)):
+        if lijst[i] == doel:
+            return i
+    return -1
+```
+
+<!--
+UITLEG stap 2 (0:20 tot 0:22). Bij elke klik: "Welke zin van net is dit?"
+Klik 1, regel 2: welke plek is aan de beurt? Alle plekken, van 0 tot en met len - 1. De lus over de indexen uit D1.14: we hebben de plek nodig, want die geven we terug.
+Klik 2, regel 3: is het mijn doel? Eén vergelijking.
+Klik 3, regel 4: gevonden. return stopt de functie meteen, ook midden in de lus. Voor de meesten is dat nieuw.
+Klik 4, regel 5: staat NA de lus. Hier kom je alleen als alle plekken geweest zijn. -1 is de afspraak voor "zit er niet in": een echte plek is nooit -1.
+-->
+
+---
+clicks: 11
+---
+
+# Wat als het doel er niet in zit?
+
+<LijstSpoor :code="codeN" :stappen="stappenN" />
+
+<script setup>
+const codeN = `def lineair_zoeken(lijst, doel):
+    for i in range(len(lijst)):
+        if lijst[i] == doel:
+            return i
+    return -1
+
+rij = [12, 7, 30]
+print(lineair_zoeken(rij, 9))`
+const stappenN = [
+  { regel: 7, rijen: { rij: [12, 7, 30] }, zeg: 'Een lijst met drie getallen. Ik zoek 9.' },
+  { regel: 8, rijen: { lijst: [12, 7, 30] }, vars: { doel: 9 }, zeg: 'De aanroep: lijst krijgt de rij, doel krijgt 9.' },
+  { regel: 2, vars: { i: 0 }, zeg: 'Welke plek is aan de beurt? Plek 0.' },
+  { regel: 3, wijs: { lijst: 0 }, zeg: 'Is lijst[0] gelijk aan 9? 12 is niet 9. Geen return.' },
+  { regel: 2, vars: { i: 1 }, zeg: 'Volgende plek: 1.' },
+  { regel: 3, wijs: { lijst: 1 }, zeg: '7 is niet 9.' },
+  { regel: 2, vars: { i: 2 }, zeg: 'Volgende plek: 2.' },
+  { regel: 3, wijs: { lijst: 2 }, zeg: '30 is niet 9.' },
+  { regel: 2, zeg: 'Nog een plek? range(3) is op. De lus is klaar.' },
+  { regel: 5, zeg: 'Pas nu regel 5: return -1. Drie vergelijkingen, en 9 zit er niet in.' },
+  { regel: 8, uit: '-1', zeg: 'De print laat -1 zien.' },
+]
+</script>
+
+<!--
+UITLEG stap 2, vervolg (0:22 tot 0:25). Eerst voorspellen, hardop: "Wat print dit?"
+Bij klik 2: lijst is de parameter. Het beeld toont hem als eigen rij; het is dezelfde rij onder de naam van de functie.
+Dan klikken. Klik 9 en 10 zijn waar het om gaat: pas als de lus helemaal klaar is, komt regel 5.
+"Regel 5 staat tegen de rand van de for, niet in de if. Stond hij in de lus, wat dan?" Dan gaf de functie al na plek 0 op.
+Loopt de les uit: snel doorklikken, alleen klik 9 tot en met 11 vertellen.
+-->
+
+---
+clicks: 1
+---
+
+# Wat geeft deze aanroep terug?
+
+```python
+lineair_zoeken([5, 8, 5, 2], 5)
+```
+
+<Keuze :opties="['0', '2', '[0, 2]', '-1']" :goed="0" />
+
+<!--
+CONTROLE 2 (0:25 tot 0:27). Doel 1. Wisbordjes, tegelijk omhoog.
+Goed is A: op plek 0 staat al een 5, en return stopt de functie meteen.
+Wie B kiest, denkt dat de lus doorloopt en de laatste vondst onthoudt. Wie C kiest, denkt dat de functie alle plekken verzamelt (dat doet vwo in opdracht 4). Wie D kiest, denkt dat twee keer hetzelfde getal een fout is.
+Minder dan 80% goed: terug naar de code: "Wat doet return midden in de lus?"
+-->
+
+---
+clicks: 1
+---
+
+# Samen: drie keer zoeken op het werkblad
+
+Opdracht 1. Vul per plek de tabel in en tel de vergelijkingen.
+
+`23  8  41  15  8  62  37  4  50  19`
+
+<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+1c: wat geeft de functie terug, en na hoeveel vergelijkingen?
+
+</div>
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 3 (0:27 tot 0:32). 1a (zoek 15) vul ik op het bord in, de klas zegt voor: plek 3, vier vergelijkingen. 1b (zoek 37) in tweetallen: plek 6, zeven. 1c (zoek 30) alleen.
+Klik: op het wisbordje de uitvoer en het aantal bij 1c. Goed: -1 na 10 vergelijkingen.
+Wie 9 schrijft, telt de laatste plek niet mee. Wie geen -1 schrijft, vergeet de uitvoer.
+Minder dan 80% goed: 1c samen op het bord, zelfstandig werken inkorten.
+-->
+
+---
+clicks: 3
+---
+
+# Hoeveel vergelijkingen? Dat hangt van de plek af
+
+<Stagger :at="1">
+
+- Doel op plek 0: 1, het beste geval
+- Doel op plek p: p + 1
+- Doel achteraan of afwezig: n, het ergste geval
+
+</Stagger>
+
+<p class="les-bijschrift">n is het aantal elementen in de lijst.</p>
+
+<!--
+UITLEG stap 3 (0:32 tot 0:34). De klas zegt voor, dan klik ik.
+Klik 2: op plek 6 dus 7, zoals bij de wijzer.
+Klik 3: "Bij het ergste geval reken je met pech. Dan weet je zeker dat het nooit langer duurt."
+Bewust niet: het gemiddelde geval (vwo, opdracht 5).
+-->
+
+---
+clicks: 4
+---
+
+# Hoe groeit het ergste geval?
+
+<Voorspel :rijen="[
+  { code: '10 elementen', uit: '10', bij: 'vergelijkingen' },
+  { code: '100 elementen', uit: '100', bij: 'vergelijkingen' },
+  { code: '1000 elementen', uit: '1000', bij: 'vergelijkingen' },
+  { code: '2000 elementen', uit: '2000', bij: 'vergelijkingen' },
+]" :breed="290" />
+
+<!--
+UITLEG stap 4 (0:34 tot 0:36). Per regel eerst voorspellen, dan klikken.
+Na de laatste: "Wat valt je op?" Het ergste geval groeit even hard als de lijst. Twee keer zo lang, twee keer zoveel.
+"Dat heet lineair. Daar komt de naam ook vandaan."
+-->
+
+---
+clicks: 1
+---
+
+# 300 namen: hoogstens 300 vergelijkingen. En 900 namen?
+
+<Keuze :opties="['301', '600', '900', '90 000']" :goed="2" />
+
+<!--
+CONTROLE 4 (0:36 tot 0:38). Doel 3. Wisbordjes, tegelijk omhoog.
+Goed is C: drie keer zo lang, drie keer zoveel.
+Wie A of B kiest, ziet dat het meer wordt maar rekent niet met drie keer zo lang.
+Wie D kiest, vermenigvuldigt 300 met 300. "Kijk je elke naam één keer of vaker?"
+Minder dan 80% goed: terug naar de vorige slide. "Hoeveel keer zo lang? Dus hoeveel keer zoveel?"
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Havo: opdracht 2, dan 3a en 3b
+- Vwo: opdracht 2d, 3a, 3b en 4
+- Klaar? Opdracht 6
+
+<Timer :minuten="8" />
+
+<!--
+ZELFSTANDIG WERKEN (0:38 tot 0:46). Alleen starten als controle 3 en 4 goed gingen.
+Alles op papier. Opdracht 3c is huiswerk op de computer, voor vwo ook opdracht 5.
+Ik loop eerst langs wie twijfelde. Veel gezien: de plek tellen in plaats van de vergelijkingen, en bij opdracht 4 de return in de lus laten staan. "Wanneer stopt de functie?"
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+`[14, 3, 22, 9, 3, 17]`
+
+1. Je zoekt 17. Uitvoer? Hoeveel vergelijkingen?
+2. 1000 elementen: ergste geval? Wanneer gebeurt dat?
+3. Wat snap je nog niet helemaal?
+
+<!--
+EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+1: 5, na zes vergelijkingen. (doel 1 en 2)
+2: 1000, als het doel achteraan staat of er niet in zit. (doel 2 en 3)
+Ik sorteer op vraag 2: B1.3 opent met bijna dezelfde vraag. Wie 500 schreef, denkt aan het gemiddelde.
+-->
+
+---
+layout: end
+---
+
+# En als de rij op volgorde staat?
+
+Volgende les: binair zoeken
+
+<!--
+AFSLUITING (0:49). Lineair zoeken kijkt nooit naar de volgorde. Maar de namen in je contacten staan op alfabet. Kan het dan sneller? Ik laat de vraag open.
+-->

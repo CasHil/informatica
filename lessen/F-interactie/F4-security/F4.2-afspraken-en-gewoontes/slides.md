@@ -1,0 +1,303 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "F4.2 Afspraken en gewoontes als beveiliging"
+info: Informatica havo/vwo, domein F Interactie, subdomein F4 Security.
+layout: cover
+transition: fade
+---
+
+# Afspraken die werken
+
+Mensen en techniek samen
+
+<!--
+Les F4.2. Vorige les: F4.1 (social engineering). Volgende les in de kaart: P.1 (eindproject). Deze les belooft daar niets over.
+Klaarleggen: wisbordjes en stiften, werkblad F4.2 (één per leerling), exit-tickets.
+Vooraf: kijk bij de exit-tickets van F4.1 (vraag 2) of de klas "stop, controleer, meld" nog kent.
+-->
+
+---
+
+# Noem een hefboom en een technische maatregel
+
+Schrijf beide op je wisbordje. Eén uit F4.1, één uit E2.
+
+<!--
+VOORKENNIS (0:00 tot 0:04). Iedereen schrijft, op mijn teken tegelijk omhoog.
+Goed uit F4.1: haast, autoriteit, angst, beloning, vertrouwdheid. Goed uit E2: versleuteling, hash, tweestapsverificatie, update, back-up, toegangsbeheer, logbestand (afhankelijk van wat E2 behandelde; zie Aanname in het lesplan).
+Vraag aan twee leerlingen: "En hoe hangen die twee samen?" Antwoord: een aanvaller omzeilt de techniek via de mens. Dat is het punt van vandaag, aan de andere kant: wat doet een club eraan?
+Wie niets kan noemen uit E2: dat is een signaal voor slide 7, daar komt de techniek terug.
+-->
+
+---
+
+# Fotoclub: één account, acht leden
+
+- 16 tekens met een symbool
+- Elke maand een nieuw wachtwoord
+- Nooit opschrijven
+
+Hoeveel van de acht volgen dit na een half jaar? Schrijf een getal van 0 tot 8.
+
+<!--
+ONTDEKKEN (0:04 tot 0:07). Ik lees de situatie voor: een schoolclub deelt één account bij een fotoservice, en de voorzitter bedacht drie regels.
+Iedereen schrijft een getal op het wisbordje, tegelijk omhoog. Ik schrijf de getallen op het bord.
+Vraag: "Wat doet iemand die het niet volhoudt?" Neem twee antwoorden op. Nog niets weggeven.
+-->
+
+---
+clicks: 5
+---
+
+# Welke weg kiest een lid met haast?
+
+<MinsteWeerstand />
+
+<!--
+ONTDEKKEN (0:07 tot 0:11). Eén klik per weg. Voorspellen voor klik 3: "Welke weg nemen de meeste leden na een week?"
+Klik 1: de weg volgens de regel: zes stappen, en elke maand opnieuw. Klik 2: de omweg met het geeltje: drie stappen.
+Stem op het wisbordje: regel of geeltje, voor ik klik. Klik 3: de omweg wint, de regel bestaat nog wel, maar niemand volgt hem.
+Klik 4: een wachtwoordmanager: twee stappen. Klik 5: nu is veilig ook het makkelijkst. Dat is de ontdekking: leden zijn niet lui of slecht, mensen nemen de weg met de minste moeite.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# De veilige weg moet de <Marker>makkelijkste</Marker> zijn
+
+<!--
+ONTDEKKEN (0:11 tot 0:12). De ontdekking in één zin. Een regel die tegen onze natuur ingaat (gemak, haast, vergeten), verliest.
+Een goede afspraak maakt het veilige pad het gemakkelijke pad, en laat de techniek het zware werk doen.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Bij een afspraak de techniek noemen
+- Uitleggen waarom een zware regel mislukt
+- Vijf afspraken voor een club schrijven
+
+</Stagger>
+
+<!--
+DOELEN (0:12 tot 0:13). Waarom: techniek alleen beschermt niet, en afspraken zonder techniek ook niet. Wie beide kent, kan een club of bedrijf echt beveiligen.
+De doelen staan na de ontdekking, zodat de klas de kernzin zelf vond.
+We behandelen zes afspraken, in drie stappen van twee. Bij elk paar: wat doet de techniek, wat doet de afspraak.
+-->
+
+---
+clicks: 2
+---
+
+# Elke afspraak heeft een techniek als partner
+
+<Koppel :stap="1" />
+
+<!--
+UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: een afspraak en een techniek steunen elkaar. Eerst voorspellen: lees links de afspraak en vraag "Welke techniek uit E2 hoort hierbij?" Wisbordjes of mondeling.
+Klik 1: wachtwoordmanager en tweestapsverificatie. De techniek doet de stap; de afspraak zorgt dat iedereen hem aanzet. Zonder afspraak staat hij uit.
+Klik 2: updatebeleid. Een update dicht een bekend gat; de afspraak zorgt dat hij gedaan wordt.
+Nog niet: hoe je zo'n afspraak schrijft. Dat komt bij slide 13.
+-->
+
+---
+clicks: 1
+---
+
+# Iedereen zet tweestapsverificatie uit. Wat gebeurt er?
+
+<Keuze :opties="['De wachtwoorden worden hashes', 'Eén gestolen wachtwoord is genoeg', 'De site wordt trager', 'De updates stoppen']" :goed="1" />
+
+<!--
+CONTROLE 1 (0:16 tot 0:17). Doel 1. Wisbordjes, tegelijk omhoog.
+Goed: B. Wie A kiest, haalt twee dingen door elkaar: een hash beschermt de opgeslagen wachtwoorden, niet het inloggen.
+Wie C of D kiest, ziet de verbinding tussen afspraak en techniek niet. Terug naar slide 7, klik 1.
+Minder dan 80% goed: nog één voorbeeld, nu met updates: "wat gebeurt er als niemand updatet?"
+-->
+
+---
+clicks: 2
+---
+
+# Afspraken beperken wat één mens kan misdoen
+
+<Koppel :stap="2" />
+
+<!--
+UITLEG stap 2 (0:17 tot 0:20). Eén nieuw idee: je beperkt de schade van één persoon of één fout. Voorspel eerst de techniek.
+Klik 1: vierogenprincipe. Het systeem laat een betaling alleen door als een tweede persoon goedkeurt. Koppel aan F4.1: een nepbericht van "de voorzitter" werkt dan niet in je eentje.
+Klik 2: minste rechten. Accounts met rollen: een nieuw lid kan foto's plaatsen, niet het account verwijderen. Als een account gekaapt wordt, is de schade klein.
+-->
+
+---
+clicks: 1
+---
+
+# Alleen Noor mag leden toevoegen. Welke afspraak?
+
+<Keuze :opties="['Vierogenprincipe', 'Incidentplan', 'Minste rechten', 'Updatebeleid']" :goed="2" />
+
+<!--
+CONTROLE 2 (0:20 tot 0:21). Doel 1. Wisbordjes.
+Goed: C. Wie A kiest, ziet "meer dan één persoon", maar hier heeft één persoon een recht en de rest niet. Bij vierogen moeten twee mensen tekenen.
+Wie B of D kiest, kent de namen van de afspraken nog niet. Terug naar slide 9 en laat de klas de afspraak in eigen woorden zeggen.
+Minder dan 80% goed: zeg: "Wie heeft welk recht?" als hulp bij het onderscheid met vierogen.
+-->
+
+---
+clicks: 2
+---
+
+# Als het misgaat, helpen afspraken en logboeken
+
+<Koppel :stap="3" />
+
+<!--
+UITLEG stap 3 (0:21 tot 0:24). Eén nieuw idee: je regelt vooraf wat er gebeurt als het mis is.
+Klik 1: meldcultuur. Het logbestand laat zien wat er gebeurde; een melding vertelt waarom en wanneer. Koppel aan F4.1: wie zich schaamt, meldt niet (de derde stap van "stop, controleer, meld"). De afspraak is "zonder straf".
+Klik 2: incidentplan. Eén A4: wie belt wie, welk wachtwoord wijzig je eerst, waar staat de back-up. De techniek (back-up) herstelt; de afspraak zorgt dat iemand weet wat te doen.
+-->
+
+---
+clicks: 1
+---
+
+# Een lid meldt: ik klikte op een nepmail
+
+<Keuze :opties="['Niets doen, het valt vast mee', 'De naam noemen in de groepsapp', 'Het lid de toegang ontzeggen', 'Bedanken en het incidentplan volgen']" :goed="3" />
+
+<!--
+CONTROLE 3 (0:24 tot 0:25). Doel 1 en 2. Wisbordjes. Vraag: "Wat is de beste reactie van de club?"
+Goed: D. Wie A kiest, maakt het lek groter. Wie B of C kiest, straft de melding: de volgende meldt niet.
+Minder dan 80% goed: terug naar slide 11, klik 1. Vraag: "Wat wil je dat iemand de volgende keer doet?"
+-->
+
+---
+clicks: 4
+---
+
+# Wat maakt een afspraak goed?
+
+<Stagger :at="1">
+
+- Concreet: wie, wat en wanneer
+- Makkelijker dan de omweg
+- Een techniek steunt hem
+- Meldingen worden niet gestraft
+
+</Stagger>
+
+<!--
+UITLEG stap 4 (0:25 tot 0:27). Eén nieuw idee: vier vragen om een afspraak te toetsen. Ik geef ze nu en pas ze op de volgende slide toe.
+Concreet: "iedereen moet veilig zijn" is geen afspraak. Makkelijker dan de omweg: de les van slide 4. Techniek: uit stap 1 tot 3. Zonder straf: uit F4.1.
+-->
+
+---
+clicks: 4
+---
+
+# Van wens naar afspraak
+
+Wens: "Gebruik sterke wachtwoorden."
+
+<v-clicks>
+
+- Concreet: het wachtwoord staat in de manager
+- Makkelijk: de club betaalt de manager
+- Techniek: tweestapsverificatie staat aan
+- Zonder straf: kwijt? Meld het de penningmeester
+
+</v-clicks>
+
+<!--
+VOORDOEN, hardop denken (0:27 tot 0:29). Ik pas de vier vragen toe op één wens. Letterlijk:
+Voor klik 1: "Gebruik sterke wachtwoorden. Is dat concreet? Nee. Wie doet wat, wanneer? Dat weet ik niet."
+Klik 1: "Concreet: het wachtwoord van de club staat in de wachtwoordmanager, en elk lid heeft daar toegang toe."
+Klik 2: "Is het makkelijker dan de omweg? Een geeltje is makkelijk. Dus de club betaalt de manager, en nieuwe leden regelen het op hun eerste avond. Dan is dit de makkelijkste weg."
+Klik 3: "Welke techniek steunt het? Tweestapsverificatie. Dus ook die zet de club aan."
+Klik 4: "En wat als iemand het kwijtraakt of op een nepmail klikt? Dan meldt hij het bij de penningmeester, en er volgt geen straf."
+Samen: "Nu heb ik één afspraak: Het clubwachtwoord staat alleen in de wachtwoordmanager van de club. Nieuwe leden regelen die op hun eerste avond. Tweestapsverificatie staat aan. Wie het kwijtraakt of op een nepmail klikt, meldt dat bij de penningmeester, zonder straf."
+-->
+
+---
+clicks: 1
+---
+
+# Welke afspraak is de beste voor het clubaccount?
+
+<Keuze :opties="['Het clubwachtwoord staat in de manager, nieuwe leden regelen dat op hun eerste avond', 'Iedereen kiest een sterk wachtwoord', 'Elke week een nieuw wachtwoord', 'Het wachtwoord hangt op het prikbord']" :goed="0" />
+
+<!--
+CONTROLE 4 (0:29 tot 0:30). Doel 2 en 3. Wisbordjes, tegelijk omhoog.
+Goed: A. Het is concreet (wie, wat, wanneer), makkelijk, gesteund door techniek en dwingt niemand tot een omweg.
+Wie B kiest, kiest een wens zonder wie, wat en wanneer. Wie C kiest, kiest een zware regel die de omweg uitlokt (slide 4). Wie D kiest, heeft het makkelijk gemaakt, maar niet veilig.
+Minder dan 80% goed: neem de vier vragen van slide 13 bij elk antwoord door.
+-->
+
+---
+
+# Samen: een afspraak over meldingen
+
+Werkblad opdracht 1. Schrijf in tweetallen één afspraak. Toets hem met de vier vragen.
+
+<Timer :minuten="3" />
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:34). Ik doe het voor bij slide 14. Wij doen het nu: in tweetallen schrijven ze één afspraak over meldingen voor de Fotoclub (wat meld je, aan wie, hoe snel, wat gebeurt er daarna).
+Na 3 minuten houdt elk tweetal de afspraak omhoog op het wisbordje (CONTROLE 5: schrijf-en-toon). Ik loop de rij langs en kijk: wie, wat, wanneer, zonder straf? Ik lees er twee hardop voor en vraag de klas: "Welke van de vier vragen ontbreekt?"
+Goed: een afspraak als "Wie iets raars ziet (mail, bericht, telefoon), meldt het dezelfde dag bij de voorzitter; de voorzitter zegt dank en straft niet."
+Veelgemaakte fouten: "meld alles" (niet concreet), geen tijd, geen persoon. Minder dan 80% goed: nog één afspraak klassikaal met de vier vragen.
+-->
+
+---
+
+# Nu jij: vijf afspraken voor de club
+
+- Havo: opdracht 2 met zinsbouw
+- Vwo: opdracht 2 en 2b
+- Klaar? Opdracht 5
+
+<Timer :minuten="11" />
+
+<!--
+ZELFSTANDIG WERKEN (0:34 tot 0:45). Alleen starten als controle 4 en 5 goed gingen.
+Havo: kies vijf van de zes afspraken uit de les, schrijf per afspraak wie, wat en wanneer en noteer de techniek. Ongeveer twee minuten per afspraak, plus een minuut opstarten.
+Vwo: dezelfde vijf, zonder zinsbouw, en daarna 2b: voor twee afspraken de omweg die mensen zullen kiezen en hoe je de veilige weg makkelijker maakt.
+Opdracht 3 en 4 zijn huiswerk. Ik loop eerst langs de leerlingen die bij controle 5 twijfelden.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Noem een afspraak, haar techniek en wat zonder de afspraak misgaat
+2. "Wijzig je wachtwoord elke week": waarom mislukt dat?
+3. Schrijf één afspraak die aan drie van de vier vragen voldoet
+
+<!--
+EXIT-TICKET (0:45 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+Antwoorden: 1 bijvoorbeeld updatebeleid, updates dichten kwetsbaarheden, zonder afspraak blijven de gaten open (doel 1). 2 Het is zwaar en mensen kiezen de omweg, bijvoorbeeld Wachtwoord1, Wachtwoord2 of een geeltje; beter is een wachtwoordmanager met één sterk wachtwoord (doel 2). 3 Een concrete afspraak met wie, wat, wanneer en een techniek (doel 3).
+Na de les sorteer ik de briefjes op vraag 3.
+-->
+
+---
+layout: end
+---
+
+# Techniek en afspraken zijn samen sterk
+
+Dat was het domein Interactie
+
+<!--
+AFSLUITING (0:49). Techniek zonder afspraken wordt omzeild, afspraken zonder techniek worden vergeten. Een club die beide heeft, hangt niet af van één klik of één persoon.
+Geen vooruitblik op een volgende les: de kaart noemt daarna het eindproject (P.1), en daar bouwt deze les niets op voor.
+-->

@@ -7,6 +7,7 @@
 | **Eindtermen** | D1 (programmacomponenten ontwikkelen in een imperatieve taal: rekenen met expressies) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
+| **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | D1.3 Invoer en datatypes |
 | **Volgende les** | D1.5 Keuzes maken met if en else |
 | **Voorkennis** | variabelen als vakjes, `x = x + 1` met "eerst rechts uitrekenen" (D1.2); `input()` geeft tekst, de types `str`, `int` en `float`, omzetten met `int()` en `float()`, `+` telt getallen op (D1.3); de rekenvolgorde uit de wiskundeles (onderbouw) |

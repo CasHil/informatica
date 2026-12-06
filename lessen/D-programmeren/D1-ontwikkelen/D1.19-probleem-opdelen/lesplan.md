@@ -7,6 +7,7 @@
 | **Eindtermen** | D1 (programmacomponenten ontwikkelen in een imperatieve taal, met abstractie en zo gestructureerd dat anderen ze kunnen begrijpen: een programma opbouwen uit functies), A1 (ontwerpen en ontwikkelen: een ontwerp maken, in stappen bouwen en testen) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
+| **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | D1.18 Bestanden lezen en schrijven |
 | **Volgende les** | D1.20 Leesbare code: namen, commentaar, opbouw |
 | **Voorkennis** | functies definiëren en aanroepen (D1.10); parameters, argumenten, `return`, `print` tegenover `return` en `None` (D1.11); een functie krijgt zijn gegevens via parameters en geeft zijn uitkomst terug, die je bij de aanroep opvangt (D1.12); eisen, bouwen in fasen, een test heeft een invoer en een verwachte uitkomst (D1.9); `NameError` (D1.2). een lijst maken en `len()` (D1.13); met `for cijfer in cijfers:` door een lijst lopen, een totaal uitrekenen en tellen met een `if` in de lus (D1.14). Alleen in het voorbeeld op de slides en in de extra opdrachten: een lijst van dictionaries (D1.16, D1.17) en een tekst als rij tekens (D1.15) |

@@ -1,0 +1,267 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "E2.1 Wat kan er misgaan? Bedreigingen"
+info: Informatica havo/vwo, domein E Architectuur, subdomein E2 Security.
+layout: cover
+transition: fade
+---
+
+# Wat kan er misgaan?
+
+Bedreigingen
+
+<!--
+Les E2.1. Vorige les: E1.9 (een app ontleden in lagen). Volgende les: E2.2 (versleuteling).
+Klaarleggen: wisbordjes en stiften, werkblad E2.1 (één per leerling, opdracht 0 met de zes gevallen), exit-tickets.
+-->
+
+---
+clicks: 1
+---
+
+# Een telefoon valt op de grond en het scherm is stuk. Welke laag?
+
+<Keuze :opties="['De fysieke laag', 'De logische laag', 'De toepassingslaag']" :goed="0" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). CONTROLE 1. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed: A. De hardware is stuk. Wie B of C kiest, denkt aan wat de telefoon draait en niet aan waar hij van gemaakt is.
+Mondelinge vervolgvragen: "En een app die vastloopt?" (toepassingslaag). "En het besturingssysteem dat een pakketje doorgeeft?" (logische laag).
+Minder dan 80% goed: teken de drie lagen op het bord en laat de klas er telefoononderdelen in zetten, voor je verder gaat.
+-->
+
+---
+layout: statement
+build: lines
+clicks: 1
+---
+
+# Zes keer ging er iets mis
+
+Maak in tweetallen groepen. Geef elke groep een naam.
+
+<!--
+ONTDEKKEN (0:03 tot 0:07). De zes gevallen staan op het werkblad (opdracht 0). Ik lees ze kort voor.
+Opdracht: "Welke gevallen horen bij elkaar? Maak groepen en geef elke groep een naam." Vier minuten, in tweetallen, op papier.
+Ik zeg niets over geheim, juist of bereikbaar. Loop rond en noteer welke groepsnamen ik hoor: die gebruik ik straks.
+-->
+
+---
+clicks: 2
+---
+
+# Wat gaat er telkens mis?
+
+<Gevallen />
+
+<!--
+ONTDEKKEN (0:07 tot 0:11). Bedien deze slide in het venster dat de klas ziet.
+Stadium 0: de zes gevallen door elkaar. Eerst twee of drie tweetallen hun groepen laten noemen, met hun eigen woorden. Schrijf die woorden op het bord.
+Klik 1: de kaartjes schuiven in drie groepen. Vraag: "Klopt dit met jullie groepen? Wat hebben de twee kaartjes in een kolom gemeen?"
+Klik 2: de namen. Vraag eerst wat de klas zelf zou noemen, daarna de vakterm.
+Vertrouwelijkheid: iemand ziet iets wat hij niet mag zien. Integriteit: iets is veranderd. Beschikbaarheid: je komt er niet meer bij.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Zien welke eigenschap in gevaar is
+- Zeggen in welke laag het gevaar zit
+- Beide in één zin noemen bij een nieuw geval
+
+</Stagger>
+
+<!--
+DOELEN (0:11 tot 0:12). De doelen komen bewust na het sorteren: de klas heeft de drie eigenschappen dan zelf gevonden.
+Waarom dit ertoe doet: je kunt niets beveiligen als je niet weet wat er mis kan gaan. Elke maatregel in de volgende lessen is een antwoord op een van deze gevallen.
+-->
+
+---
+clicks: 3
+---
+
+# Drie dingen moeten kloppen
+
+<Stagger :at="1">
+
+- Vertrouwelijkheid: alleen wie het mag, ziet het
+- Integriteit: gegevens kloppen en blijven heel
+- Beschikbaarheid: erbij kunnen als het nodig is
+
+</Stagger>
+
+<!--
+UITLEG stap 1 (0:12 tot 0:13). Eén nieuw idee: de drie eigenschappen. Per klik één eigenschap, met het kaartje van net erbij: "Welk kaartje was dit?"
+Ezelsbruggetje (zeg ik): BIV, Beschikbaarheid, Integriteit, Vertrouwelijkheid. In het Engels heet het de CIA-driehoek. Dat hoeven ze niet te kennen.
+Bewust nog niet: hoe je ze beschermt. Dat komt in E2.2 en E2.3.
+-->
+
+---
+clicks: 1
+---
+
+# Een leerling kopieert stiekem het toetsbestand. De docent kan er nog bij. Wat is geraakt?
+
+<Keuze :opties="['Beschikbaarheid', 'Vertrouwelijkheid', 'Integriteit', 'Alle drie']" :goed="1" />
+
+<!--
+CONTROLE 2 (0:13 tot 0:15). Wisbordjes, tegelijk omhoog.
+Goed: B. Het bestand is niet veranderd (niet C) en de docent komt er nog bij (niet A), maar iemand ziet wat hij niet mag zien.
+Wie A kiest: "gestolen" voelt als "kwijt", maar een kopie laat het origineel staan. Vraag: "Kan de docent het bestand nog openen?"
+Wie D kiest: vraag per eigenschap "wat is hier veranderd?" en "kan hij er nog bij?"
+Minder dan 80% goed: nog twee kaartjes van slide 4 hardop als vraag: "welke eigenschap?", pas daarna door.
+-->
+
+---
+clicks: 3
+---
+
+# Bij elk geval hoort een laag
+
+<Gevallen :begin="2" />
+
+<!--
+UITLEG stap 2 en VOORDOEN (0:15 tot 0:21). Eén nieuw idee: bij elk geval hoort een laag, waar de zwakke plek zit. Bedien in het venster dat de klas ziet.
+Voor de eerste klik: "Zet de zes kaartjes op de drie lagen." Een minuut denken, daarna klikken.
+Hardop denken bij kaartje "usb-stick": "Waar zit de zwakke plek? In het ding zelf: je kunt hem pakken. Dus de fysieke laag. Welke eigenschap? Vertrouwelijkheid."
+Bij "open wifi": "Er gaat een pakketje door de lucht. Wie meeluistert, ziet het. Dat is het netwerk, dus de logische laag."
+Bij "4 wordt 8": "De zwakke plek zit in het programma zelf dat het cijfer opslaat: de toepassingslaag."
+Klik 1: de kaartjes staan op de lagen. Klik 2: vier lege vakjes. Vraag: "Bestaat dit ook? Bedenk een geval." Eén minuut, in tweetallen.
+Klik 3: onze voorbeelden. Zeg erbij dat elk vakje gevuld kan worden.
+-->
+
+---
+clicks: 1
+---
+
+# Kat trekt de stekker uit de server van de webshop. Wat en waar?
+
+<Keuze :opties="['Fysieke laag, vertrouwelijkheid', 'Logische laag, beschikbaarheid', 'Fysieke laag, beschikbaarheid', 'Toepassingslaag, beschikbaarheid']" :goed="2" />
+
+<!--
+CONTROLE 3 (0:21 tot 0:23). Wisbordjes: laag en eigenschap in één antwoord.
+Goed: C. De stekker is hardware (fysiek) en de webshop is niet meer te bereiken (beschikbaarheid).
+Wie B kiest: de laag klopt niet, de pakketjes zijn niet het probleem, de server krijgt geen stroom. Vraag: "Wat zou je aanraken om het te herstellen?"
+Wie A kiest: de eigenschap klopt niet. Vraag: "Ziet er iemand iets wat hij niet mag zien?"
+Wie D kiest: de app zelf is in orde, hij heeft alleen geen stroom.
+-->
+
+---
+clicks: 4
+---
+
+# Vier namen voor bedreigingen
+
+<Stagger :at="1">
+
+- Diefstal of verlies: fysieke laag
+- Afluisteren van pakketjes: logische laag
+- Overbelasting door nepverkeer: logische laag
+- Misbruik van een fout in een app: toepassingslaag
+
+</Stagger>
+
+<!--
+UITLEG stap 3 (0:23 tot 0:24). Eén nieuw idee: de bedreigingen hebben namen. Bij elke klik wijs ik het kaartje van slide 8 aan.
+Overbelasting met nepverkeer heet ook DDoS: veel computers vragen tegelijk iets, zodat de echte bezoekers er niet meer tussen komen. Alleen de naam, geen techniek.
+Bewust nog niet: malware. Dat is de volgende slide, omdat die in meer dan één vakje past.
+-->
+
+---
+clicks: 1
+---
+
+# Een virus kopieert wachtwoorden, wijzigt bestanden en sluit je buiten. Wat is geraakt?
+
+<Keuze :opties="['Alleen vertrouwelijkheid', 'Alleen beschikbaarheid', 'Vertrouwelijkheid en beschikbaarheid', 'Alle drie']" :goed="3" />
+
+<!--
+CONTROLE 4 (0:24 tot 0:25). Eén bedreiging kan meer dan één eigenschap raken. Dat is het enige nieuwe: schadelijke programma's heten samen malware.
+Goed: D. Kopiëren raakt vertrouwelijkheid, wijzigen raakt integriteit, buitensluiten raakt beschikbaarheid.
+Wie A, B of C kiest, kijkt naar één woord in de zin. Laat per werkwoord (kopieert, wijzigt, sluit buiten) de eigenschap noemen.
+-->
+
+---
+layout: default
+class: cols-2-slide
+---
+
+# Samen: drie gevallen, werkblad opdracht 1
+
+Per geval: welke eigenschap en welke laag?
+
+<div class="cols-2">
+<div>
+
+**Ik doe**
+
+Bij een stroomstoring ligt het schoolnetwerk een uur plat.
+
+</div>
+<div>
+
+**Wij doen, daarna jij**
+
+Een hacker verandert de openingstijden op de site van een sportschool.
+
+Een schadelijk programma versleutelt alle bestanden van de bibliotheek.
+
+</div>
+</div>
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 5 (0:25 tot 0:31). Ik doe het eerste geval voor op het bord en zeg hardop: "Wat is er mis? Kan niemand erbij: beschikbaarheid. Waar zit de zwakke plek? De stroom is hardware: fysieke laag."
+Tweede geval doen we samen: de klas zegt voor, ik schrijf. Antwoord: integriteit, toepassingslaag.
+Derde geval alleen (jij doet): op het wisbordje twee woorden, eigenschap en laag. Tegelijk omhoog. Antwoord: beschikbaarheid, logische laag (malware in het besturingssysteem).
+Wie fysieke laag schrijft: de computers zelf zijn heel, het programma is het probleem. Wie vertrouwelijkheid schrijft: lezen de daders mee? Nee, ze sluiten buiten.
+Minder dan 80% goed: opdracht 1 nog een keer met een ander geval uit het werkblad (opdracht 2, geval G), daarna pas zelfstandig werken.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Havo: opdracht 2 en 3
+- Vwo: opdracht 2 en 4
+- Klaar? Begin aan het huiswerk
+
+<Timer :minuten="13" />
+
+<!--
+ZELFSTANDIG WERKEN (0:31 tot 0:44). Alleen starten als controle 5 goed ging.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Een computer is niet nodig.
+Huiswerk: opdracht 5 (alle leerlingen, ongeveer 10 minuten); vwo ook opdracht 4c (ongeveer 4 minuten).
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Een leerling leest alle e-mailadressen in het beheerdersscherm. Welke eigenschap?
+2. Een server staat in de kelder. Bij hoogwater is hij weg. Welke laag, welke eigenschap?
+3. Wat snap je nog niet helemaal?
+
+<!--
+EXIT-TICKET (0:44 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+Antwoorden: 1 vertrouwelijkheid (doel 1; toepassingslaag als je de laag wilt vragen). 2 fysieke laag, beschikbaarheid (doel 2 en 3).
+Ik sorteer de briefjes na de les op vraag 2. Veel fout bij de laag: begin E2.2 met één minuut lagen ophalen.
+-->
+
+---
+layout: end
+---
+
+# Hoe houd je pakketjes geheim?
+
+Volgende les: versleuteling
+
+<!--
+AFSLUITING (0:49 tot 0:50). Vooruitblik op E2.2. Op open wifi kan een vreemde meekijken. Je hebt geen invloed op de wifi, wel op wat er in het pakketje zit.
+-->

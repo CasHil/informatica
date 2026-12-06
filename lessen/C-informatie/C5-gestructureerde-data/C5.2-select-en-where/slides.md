@@ -1,0 +1,394 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "C5.2 Vragen stellen met SELECT en WHERE"
+info: Informatica havo/vwo, domein C Informatie, subdomein C5 Gestructureerde data.
+layout: cover
+transition: fade
+---
+
+# Hoe stel je een tabel een vraag?
+
+SELECT en WHERE
+
+<!--
+Les C5.2. Vorige les: C5.1 (tabellen en hun verbanden). Volgende les: C5.3 (sorteren, tellen en groeperen).
+Klaarleggen: wisbordjes en stiften, werkblad C5.2 (één per leerling, met de drie tabellen erop), exit-tickets.
+Computers: de leerlingen starten ze pas bij het zelfstandig werken (slide 16). Zet `vraag.py` en `schooldb.sql` vooraf in één map die de leerlingen kunnen openen, en test dat op een schoolcomputer.
+Alle namen en cijfers zijn verzonnen.
+-->
+
+---
+clicks: 1
+---
+
+# Waar zoek je op wie leerling_id 3 is?
+
+In de tabel cijfers staat een cijfer met leerling_id 3.
+
+<Keuze :opties="['In cijfers, kolom cijfer_id', 'In vakken, kolom vak_id', 'In leerlingen, kolom klas', 'In leerlingen, kolom leerling_id']" :goed="3" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit C5.1: een verwijzing zoek je op in de primaire sleutel van de andere tabel.
+Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed: D. leerling_id in cijfers verwijst naar de primaire sleutel leerling_id in leerlingen.
+Wie A kiest, zoekt in dezelfde tabel waar de verwijzing staat. Wie B kiest, zoekt in de verkeerde tabel (vak_id is een andere verwijzing). Wie C kiest, zoekt in de verkeerde kolom.
+Zeg erna: "Vorige les lazen we in tabellen. Vandaag stellen we er zelf vragen aan, in een taal die een computer snapt."
+-->
+
+---
+clicks: 3
+---
+
+# Welke vraag hoort bij deze markering?
+
+<script setup lang="ts">
+import { leerlingen } from './schooldata'
+const stappen = [
+  {},
+  { rij: [0, 4, 7], kol: ['voornaam', 'klas'], zeg: 'Schrijf de vraag op, in gewone woorden.' },
+  { kol: ['voornaam', 'klas'], zeg: 'Eén deel van de vraag: welke kolommen?' },
+  { rij: [0, 4, 7], zeg: 'Het andere deel: welke rijen?' },
+]
+</script>
+
+<TabelSpoor :tabel="leerlingen" :stappen="stappen" />
+
+<!--
+ONTDEKKEN (0:03 tot 0:09). Werkblad opdracht 1. Eerst voorspellen, dan kijken.
+Klik 0: de tabel leerlingen. Zeg: "Straks licht er iets op. Dat is het antwoord op een vraag. Jullie bedenken de vraag."
+Klik 1: de gele cellen. In tweetallen 1 minuut: schrijf de vraag in gewone woorden. Laat twee of drie vragen horen. Goed: "Voornaam en klas van de leerlingen uit Zeist."
+Klik 2: de kolommen alleen. Klik 3: de rijen alleen. Vraag: "Waaruit bestaat de vraag? Hoeveel delen heeft ze?" Twee: welke kolommen, welke rijen.
+Noem nog geen SELECT of WHERE. Vraag die helpt: "Wat staat er in de vraag over kolommen, en wat over rijen?"
+-->
+
+---
+layout: statement
+build: lines
+---
+
+# Elke vraag kiest kolommen en rijen
+
+<!--
+ONTDEKKEN (0:09). De ontdekking in één zin, gezegd door een leerling. Daarna krijgt elk deel een naam in een taal die de computer snapt: SQL.
+Zeg: "Een computer begrijpt 'voornaam en klas van de leerlingen uit Zeist' niet. Hij wil een vaste vorm."
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- SELECT, FROM en WHERE aanwijzen en uitleggen
+- Een vraag vertalen in een zoekopdracht
+- Voorspellen wat een zoekopdracht oplevert
+
+</Stagger>
+
+<!--
+DOELEN (0:09 tot 0:10). De doelen komen bewust na de ontdekking.
+Waarom dit ertoe doet: bijna elke app vraagt zo aan een database om gegevens. Wie de vraag goed vertaalt, krijgt precies de gegevens die hij wil, niet te veel en niet te weinig.
+Doel 1 wordt gecontroleerd bij controle 1 en 2. Doel 3 bij controle 3 en bij opdracht 4 van het werkblad. Doel 2 bij controle 4 en in het exit-ticket.
+-->
+
+---
+clicks: 3
+---
+
+# SELECT kiest de kolommen, FROM de tabel
+
+<script setup lang="ts">
+import { leerlingen } from './schooldata'
+const sql = ['SELECT voornaam, klas', 'FROM leerlingen']
+const stappen = [
+  {},
+  { regel: [1], zeg: 'FROM: uit welke tabel. Alle rijen doen mee.' },
+  { regel: [0], kol: ['voornaam', 'klas'], zeg: 'SELECT: welke kolommen je wilt zien.' },
+  { regel: [0], sql: ['SELECT *', 'FROM leerlingen'], kol: ['leerling_id', 'voornaam', 'klas', 'woonplaats'], zeg: 'De ster betekent: alle kolommen.' },
+]
+</script>
+
+<TabelSpoor :tabel="leerlingen" :sql="sql" :stappen="stappen" />
+
+<!--
+UITLEG stap 1 (0:10 tot 0:13). Eén nieuw idee: de eerste twee regels van een zoekopdracht (query): welke tabel, welke kolommen.
+Zeg: "Zo'n vraag aan een database heet een zoekopdracht, of in het Engels query. De taal heet SQL. Wij gebruiken SQLite."
+Klik 1: "FROM leerlingen: de gegevens komen uit de tabel leerlingen." Klik 2: "SELECT voornaam, klas: alleen die twee kolommen. De rest blijft weg." Klik 3: "SELECT met een ster: alle kolommen."
+Merk op: de zoekopdracht begint met SELECT, maar je denkt eerst aan FROM. Daar komen we terug bij het voordoen.
+Niet erbij: WHERE, meer dan één tabel, namen geven aan kolommen.
+-->
+
+---
+clicks: 1
+---
+
+# Welke zoekopdracht geeft alleen de woonplaatsen?
+
+<Keuze :opties="['SELECT * FROM leerlingen', 'SELECT woonplaats FROM vakken', 'SELECT woonplaats FROM leerlingen', 'FROM leerlingen SELECT woonplaats']" :goed="2" />
+
+<!--
+CONTROLE 1 (0:13 tot 0:14). Doel 1. Wisbordjes, tegelijk omhoog, dan klikken.
+Goed: C. De woonplaats staat in leerlingen, en SELECT noemt alleen de kolom woonplaats.
+Wie A kiest, denkt dat de ster één kolom is: het zijn alle kolommen. Wie B kiest, kiest de verkeerde tabel (woonplaats staat niet in vakken). Wie D kiest, zet FROM voor SELECT: de volgorde ligt vast.
+Minder dan 80% goed: slide 6 nog eens, klik 1 en 2, en vraag bij A en B "welke kolommen komen er dan?".
+-->
+
+---
+clicks: 3
+---
+
+# WHERE kiest de rijen
+
+<script setup lang="ts">
+import { leerlingen } from './schooldata'
+const kort = ['SELECT voornaam, klas', 'FROM leerlingen']
+const lang = ['SELECT voornaam, klas', 'FROM leerlingen', "WHERE woonplaats = 'Zeist'"]
+const stappen = [
+  { sql: kort, kol: ['voornaam', 'klas'] },
+  { sql: lang, regel: [2], kol: ['voornaam', 'klas'], zeg: "WHERE: een voorwaarde. Elke rij wordt gecontroleerd." },
+  { sql: lang, regel: [2], rij: [0, 4, 7], zeg: "Alleen de rijen waar de voorwaarde klopt blijven over." },
+  { sql: lang, regel: [0, 1, 2], rij: [0, 4, 7], kol: ['voornaam', 'klas'], uit: { kolommen: ['voornaam', 'klas'], rijen: [['Sam', '4H'], ['Milan', '4H'], ['Fenna', '4V']] }, zeg: 'Het resultaat: 3 rijen, 2 kolommen.' },
+]
+</script>
+
+<TabelSpoor :tabel="leerlingen" :stappen="stappen" />
+
+<!--
+UITLEG stap 2 (0:14 tot 0:17). Eén nieuw idee: WHERE kiest de rijen met een voorwaarde.
+Klik 0: de vorige slide, het eindpunt. Zeg: "Dit gaf alle acht de rijen."
+Klik 1: "WHERE woonplaats = 'Zeist'. Voor elke rij vraagt de computer: klopt dit?" Klik 2: "Sam ja, Noor nee, Daan nee ... Milan ja, Fenna ja." Klik 3: het resultaat.
+Let op: WHERE kijkt naar woonplaats, maar SELECT laat woonplaats niet eens zien. Je mag in WHERE een kolom gebruiken die je niet selecteert.
+Tekst staat tussen enkele aanhalingstekens ('Zeist'), een enkel gelijkteken is "is gelijk aan". In Python is dat ==: niet door elkaar halen.
+Hoofdletters tellen mee: 'zeist' vindt niemand. De zoekopdracht eindigt met een puntkomma als je er meer dan één tegelijk typt; bij vraag.py mag hij ook weg.
+Niet erbij: vergelijken met getallen en AND: dat komt op de volgende slides.
+-->
+
+---
+clicks: 1
+---
+
+# Hoeveel rijen geeft deze zoekopdracht?
+
+```sql
+SELECT * FROM leerlingen
+WHERE klas = '4V';
+```
+
+<Keuze :opties="['4', '8', '3', '0']" :goed="0" />
+
+<!--
+CONTROLE 2 (0:17 tot 0:18). Doel 1. Tabel leerlingen op het werkblad. Wisbordjes, tegelijk omhoog.
+Goed: A (4): Noor, Yara, Lotte en Fenna zitten in 4V.
+Wie B kiest, vergeet dat WHERE rijen weghaalt. Wie C kiest, telt de rijen van Zeist of 4H (leest de voorwaarde niet). Wie D kiest, denkt dat '4V' niet bestaat of dat de aanhalingstekens een fout zijn.
+Minder dan 80% goed: slide 8 klik 2, loop de rijen van leerlingen één voor één langs: klopt de voorwaarde?
+-->
+
+---
+clicks: 2
+---
+
+# Een voorwaarde vergelijkt met een waarde
+
+<script setup lang="ts">
+import { cijfers } from './schooldata'
+const stappen = [
+  { sql: ['SELECT *', 'FROM cijfers', 'WHERE cijfer < 5.5'], regel: [2], rij: [6, 11, 16, 23], zeg: 'Een getal staat zonder aanhalingstekens. Hier: 4 rijen.' },
+  { sql: ['SELECT *', 'FROM cijfers', 'WHERE cijfer >= 8'], regel: [2], rij: [2, 3, 4, 10, 14, 15, 21, 22], zeg: '8 of hoger: 8 rijen. Ook <= en > bestaan.' },
+  { sql: ['SELECT *', 'FROM cijfers', 'WHERE vak_id <> 1'], regel: [2], rij: [1, 2, 4, 5, 7, 8, 10, 12, 13, 15, 16, 17, 22, 23], zeg: '<> betekent: is niet gelijk aan. 14 rijen.' },
+]
+</script>
+
+<TabelSpoor :tabel="cijfers" :toon="['cijfer_id', 'vak_id', 'cijfer']" :blokken="3" :stappen="stappen" />
+
+<!--
+UITLEG stap 3 (0:18 tot 0:20). Eén nieuw idee: de voorwaarde mag ook een getal vergelijken, met = < > <= >= en <>.
+Klik 0: "cijfer < 5.5: de onvoldoendes. Hoeveel? Tel de gele rijen." Voorspel eerst in tweetallen, dan klikken. Klik 1: "8 of hoger." Klik 2: "<> is: niet gelijk aan." (SQLite begrijpt ook !=.)
+Regel om op te schrijven: tekst tussen enkele aanhalingstekens, getallen zonder. Vraag: "Waarom 'Zeist' met aanhalingstekens en 5.5 zonder?" Tekst is geen getal.
+De tabel cijfers heeft vijf kolommen; hier zie je er drie (leerling_id en datum vallen weg om ruimte te maken). De cijfers hebben een punt als decimaalteken, geen komma.
+Niet erbij: AND, OR, NOT, LIKE, BETWEEN.
+-->
+
+---
+clicks: 2
+---
+
+# AND eist dat beide voorwaarden kloppen
+
+<script setup lang="ts">
+import { leerlingen } from './schooldata'
+const een = ['SELECT voornaam', 'FROM leerlingen', "WHERE woonplaats = 'Zeist'"]
+const twee = ['SELECT voornaam', 'FROM leerlingen', "WHERE woonplaats = 'Zeist'", "  AND klas = '4H'"]
+const stappen = [
+  { sql: een, regel: [2], rij: [0, 4, 7], kol: ['voornaam'], zeg: 'Eerst alleen Zeist: Sam, Milan en Fenna.' },
+  { sql: twee, regel: [3], rij: [0, 4, 7], kol: ['voornaam'], zeg: 'AND voegt een tweede voorwaarde toe. Een rij moet aan allebei voldoen.' },
+  { sql: twee, regel: [2, 3], rij: [0, 4], kol: ['voornaam'], uit: { kolommen: ['voornaam'], rijen: [['Sam'], ['Milan']] }, zeg: 'Fenna zit in 4V: zij valt af.' },
+]
+</script>
+
+<TabelSpoor :tabel="leerlingen" :stappen="stappen" />
+
+<!--
+UITLEG stap 4 (0:20 tot 0:23). Eén nieuw idee: AND voegt een voorwaarde toe; de rij moet aan beide voldoen.
+Klik 0: de gele rijen van Zeist. Voorspel: "Welke van de drie valt af als er bij komt: klas is 4H?" Klik 1: de tweede voorwaarde. Klik 2: Fenna valt af.
+Zeg: "Meer voorwaarden betekent minder rijen." (AND maakt het resultaat kleiner of gelijk.)
+Niet erbij: OR en haakjes (alleen vwo, werkblad opdracht 6).
+-->
+
+---
+clicks: 1
+---
+
+# Welke voornamen geeft deze zoekopdracht?
+
+```sql
+SELECT voornaam FROM leerlingen
+WHERE klas = '4V' AND woonplaats = 'Bunnik';
+```
+
+<Keuze :opties="['Yara en Ravi', 'Alleen Yara', 'Noor, Yara, Lotte en Fenna', 'Niemand']" :goed="1" />
+
+<!--
+CONTROLE 3 (0:23 tot 0:24). Doel 3: voorspellen wat een zoekopdracht oplevert. Wisbordjes, tegelijk omhoog.
+Goed: B. Yara zit in 4V en woont in Bunnik. Ravi woont in Bunnik maar zit in 4H.
+Wie A kiest, leest AND als "of": alle leerlingen uit Bunnik. Wie C kiest, leest alleen de eerste voorwaarde (alle 4V). Wie D kiest, denkt dat er geen rij aan beide voldoet.
+Minder dan 80% goed: slide 11 nog eens; laat per leerling uit de tabel zeggen: klas 4V? woont in Bunnik? Beide ja? Dan telt hij mee.
+-->
+
+---
+clicks: 4
+---
+
+# Van vraag naar zoekopdracht, hardop
+
+Vraag: cijfer_id en cijfer van Informatica (vak_id 3), 8 of hoger.
+
+<script setup lang="ts">
+import { cijfers } from './schooldata'
+const vak3 = [2, 5, 8, 10, 13, 17, 22, 23]
+const hoog = [2, 10, 22]
+const stappen = [
+  {},
+  { sql: ['SELECT ...', 'FROM cijfers'], regel: [1], zeg: 'Eerst de tabel: de cijfers staan in cijfers.' },
+  { sql: ['SELECT ...', 'FROM cijfers', 'WHERE vak_id = 3'], regel: [2], rij: vak3, zeg: 'Dan de rijen: vak_id 3 is Informatica. 8 rijen.' },
+  { sql: ['SELECT ...', 'FROM cijfers', 'WHERE vak_id = 3', '  AND cijfer >= 8'], regel: [3], rij: hoog, zeg: 'Nog een voorwaarde: 8 of hoger. 3 rijen.' },
+  { sql: ['SELECT cijfer_id, cijfer', 'FROM cijfers', 'WHERE vak_id = 3', '  AND cijfer >= 8'], regel: [0], rij: hoog, kol: ['cijfer_id', 'cijfer'], uit: { kolommen: ['cijfer_id', 'cijfer'], rijen: [[3, '8.0'], [11, '9.5'], [23, '8.5']] }, zeg: 'Als laatste de kolommen: alleen cijfer_id en cijfer.' },
+]
+</script>
+
+<TabelSpoor :tabel="cijfers" :toon="['cijfer_id', 'vak_id', 'cijfer']" :blokken="4" :stappen="stappen" />
+
+<!--
+VOORDOEN, hardop denken (0:24 tot 0:29). Eén klik per denkstap. Ik denk in een andere volgorde dan ik schrijf.
+Klik 1: "Ik begin niet bij SELECT. Eerst: uit welke tabel? Het gaat om cijfers, dus FROM cijfers."
+Klik 2: "Dan: welke rijen? Alleen Informatica. In de tabel vakken is dat vak_id 3, dus WHERE vak_id = 3. Ik tel acht rijen."
+Klik 3: "Nog een eis: 8 of hoger. Dat is een tweede voorwaarde, dus AND cijfer >= 8. Nu drie rijen: 3, 11 en 23."
+Klik 4: "Als laatste: welke kolommen wil ik zien? Alleen cijfer_id en cijfer. Dat schrijf ik bovenaan bij SELECT."
+Zeg daarna de drie vragen die ik elke keer stel: welke tabel (FROM), welke rijen (WHERE), welke kolommen (SELECT). Ik schrijf SELECT eerst op, maar ik denk er het laatst aan.
+Controleer: "Waarom staat vak_id 3 in de zoekopdracht en niet het woord Informatica?" In cijfers staat alleen het nummer; de naam staat in vakken. Samen opzoeken komt later (JOIN, C5.4).
+-->
+
+---
+clicks: 3
+---
+
+# Samen: de onvoldoendes
+
+Vraag: cijfer_id, vak_id en cijfer van alle cijfers onder 5.5.
+
+<script setup lang="ts">
+import { cijfers } from './schooldata'
+const onv = [6, 11, 16, 23]
+const stappen = [
+  {},
+  { sql: ['SELECT ...', 'FROM cijfers'], regel: [1], zeg: 'Welke tabel?' },
+  { sql: ['SELECT ...', 'FROM cijfers', 'WHERE cijfer < 5.5'], regel: [2], rij: onv, zeg: 'Welke rijen?' },
+  { sql: ['SELECT cijfer_id, vak_id, cijfer', 'FROM cijfers', 'WHERE cijfer < 5.5'], regel: [0], rij: onv, kol: ['cijfer_id', 'vak_id', 'cijfer'], uit: { kolommen: ['cijfer_id', 'vak_id', 'cijfer'], rijen: [[7, 1, '4.5'], [12, 1, '5.0'], [17, 2, '4.0'], [24, 3, '5.0']] }, zeg: 'Welke kolommen? Het resultaat: 4 rijen.' },
+]
+</script>
+
+<TabelSpoor :tabel="cijfers" :toon="['cijfer_id', 'vak_id', 'cijfer']" :blokken="4" :stappen="stappen" />
+
+<!--
+BEGELEIDE INOEFENING, wij doen (0:29 tot 0:32). Werkblad opdracht 2a. De klas zegt, ik klik.
+Klik 1: de klas antwoordt: "Welke tabel?" Klik 2: "Welke rijen? Welke voorwaarde?" Laat een leerling het vergelijkteken zeggen (<, niet <=: 5.5 is een voldoende). Klik 3: "Welke kolommen?" Het resultaat staat er.
+De klas zegt de drie vragen mee: tabel, rijen, kolommen. Een leerling schrijft de zoekopdracht uit het hoofd op het bord, voor klik 3.
+Vraag bij het resultaat: "Welk vak komt twee keer voor?" Vak 1 (Wiskunde): twee onvoldoendes.
+-->
+
+---
+clicks: 1
+---
+
+# Nu jij: schrijf de zoekopdracht
+
+Voornaam en klas van de leerlingen uit Utrecht die in 4V zitten.
+
+<script setup lang="ts">
+import { leerlingen } from './schooldata'
+const stappen = [
+  {},
+  { sql: ['SELECT voornaam, klas', 'FROM leerlingen', "WHERE woonplaats = 'Utrecht'", "  AND klas = '4V'"], regel: [0, 1, 2, 3], rij: [1, 5], kol: ['voornaam', 'klas'], uit: { kolommen: ['voornaam', 'klas'], rijen: [['Noor', '4V'], ['Lotte', '4V']] } },
+]
+</script>
+
+<TabelSpoor :tabel="leerlingen" :stappen="stappen" />
+
+<!--
+CONTROLE 4 (0:32 tot 0:35). Doel 2: een vraag vertalen. Werkblad opdracht 2b. Iedereen schrijft de hele zoekopdracht op het wisbordje, 90 seconden, zonder te kijken. Op mijn teken tegelijk omhoog. Dan klik.
+Goed: SELECT voornaam, klas FROM leerlingen WHERE woonplaats = 'Utrecht' AND klas = '4V'. Resultaat: Noor en Lotte. Het mag in één regel, volgorde van de voorwaarden mag wisselen.
+Fouten: SELECT * (te veel kolommen), WHERE ... OR (verkeerd woord), woonplaats = Utrecht zonder aanhalingstekens, == in plaats van =, de voorwaarden in twee WHERE's, FROM weg of in de verkeerde volgorde.
+Minder dan 80% goed: doe nog één vraag samen met de drie vragen (tabel, rijen, kolommen): "Voornaam van de leerlingen uit 4H die in Zeist wonen." Pas dan het zelfstandig werken.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Iedereen: opdracht 3 op papier, dan opdracht 4 op de computer
+- Havo: opdracht 5a en 5b
+- Vwo: opdracht 6a en 6b
+
+<Timer :minuten="11" />
+
+<!--
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Alleen starten als controle 3 en 4 goed gingen; anders eerst "Voornaam van de leerlingen uit 4H die in Zeist wonen" klassikaal en korter werken.
+Zeg: "Zet je computer nu aan en open vraag.py. Begin ondertussen met opdracht 3 op papier." Opstarten kost zo'n 3 minuten.
+Begroting: opdracht 3 vijf minuten (papier, computer start ondertussen), opdracht 4 vier minuten (invoeren en vergelijken), opdracht 5 of 6 twee minuten.
+Valt de computer uit: opdracht 4 doe ik klassikaal op het scherm, de leerlingen schrijven de uitvoer op.
+Ik loop eerst langs de leerlingen die bij controle 4 twijfelden. Wat niet af is: huiswerk.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Welk deel kiest de kolommen en welk deel de rijen?
+2. Schrijf de voornamen van alle leerlingen uit 4H.
+3. Hoeveel rijen geeft deze zoekopdracht?
+
+```sql
+SELECT * FROM cijfers
+WHERE vak_id = 2 AND cijfer > 7;
+```
+
+<!--
+EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Plus: "Wat snap je nog niet helemaal?"
+Antwoorden: 1. SELECT kiest de kolommen, WHERE de rijen (doel 1). 2. SELECT voornaam FROM leerlingen WHERE klas = '4H'; (doel 2). 3. 2 rijen: cijfer_id 5 (9.0) en 16 (8.0) (doel 3). Wie 3 antwoordt, telt 7.0 mee: 7 is niet groter dan 7.
+Na de les sorteer ik de briefjes op vraag 2. Bij veel fouten begin ik C5.3 met één vertaalvraag samen.
+-->
+
+---
+layout: end
+---
+
+# Hoeveel? In welke volgorde? Per groep?
+
+Volgende les: sorteren, tellen en groeperen
+
+<!--
+AFSLUITING (0:49). Vooruitblik op C5.3: tot nu toe kreeg je rijen terug in de volgorde van de tabel en moest je ze zelf tellen. De volgende les laat de database sorteren, tellen en per groep tellen.
+-->

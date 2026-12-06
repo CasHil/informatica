@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 0 900 290" width="720" height="232" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1E3A2B"/></marker></defs>
+<rect x="-20" y="0" width="900" height="290" fill="#F5EFE0"/>
+<path d="M 48 120 L 106 120" fill="none" stroke="#1E3A2B" stroke-width="3" marker-end="url(#k)"/>
+<path d="M 188.00126996161958 132.48613155881787 Q 290.0 166.0 388.19860304221845 133.73474471469964" fill="none" stroke="#1E3A2B" stroke-width="3" marker-end="url(#k)"/>
+<text x="289.0499682509595" y="171.5552190683794" font-size="22" font-weight="700" fill="#3F6A4B" text-anchor="middle" dominant-baseline="central">raak</text>
+<path d="M 391.9987300383804 107.51386844118213 Q 290.0 74.0 191.80139695778155 106.26525528530034" fill="none" stroke="#1E3A2B" stroke-width="3" marker-end="url(#k)"/>
+<text x="290.9500317490405" y="68.44478093162061" font-size="22" font-weight="700" fill="#3F6A4B" text-anchor="middle" dominant-baseline="central">genees</text>
+<path d="M 126.7585935785078 87.44486173349864 C 111.05816576913497 27.893900599711486, 188.94183423086506 27.893900599711486, 175.56554706364142 84.18934790684851" fill="none" stroke="#1E3A2B" stroke-width="3" marker-end="url(#k)"/>
+<text x="150.0" y="24.0" font-size="22" font-weight="700" fill="#3F6A4B" text-anchor="middle" dominant-baseline="central">genees</text>
+<path d="M 182.5493388482694 143.24952774876385 Q 430.0 320.0 674.1957272669036 145.57448052364023" fill="none" stroke="#1E3A2B" stroke-width="3" marker-end="url(#k)"/>
+<text x="429.1862665287932" y="254.20600206810101" font-size="22" font-weight="700" fill="#3F6A4B" text-anchor="middle" dominant-baseline="central">raak</text>
+<path d="M 470.0 120.0 Q 570.0 120.0 666.0 120.0" fill="none" stroke="#1E3A2B" stroke-width="3" marker-end="url(#k)"/>
+<text x="569.0" y="98.0" font-size="22" font-weight="700" fill="#3F6A4B" text-anchor="middle" dominant-baseline="central">raak</text>
+<path d="M 686.7585935785078 87.44486173349864 C 671.0581657691349 27.893900599711486, 748.9418342308651 27.893900599711486, 735.5655470636415 84.18934790684851" fill="none" stroke="#1E3A2B" stroke-width="3" marker-end="url(#k)"/>
+<text x="710.0" y="24.0" font-size="22" font-weight="700" fill="#3F6A4B" text-anchor="middle" dominant-baseline="central">raak, genees</text>
+<circle cx="150" cy="120" r="40" fill="#F5EFE0" stroke="#1E3A2B" stroke-width="3.5"/>
+<text x="150" y="120" font-size="18" font-weight="800" fill="#1B1F1C" text-anchor="middle" dominant-baseline="central">gezond</text>
+<circle cx="430" cy="120" r="40" fill="#F5EFE0" stroke="#1E3A2B" stroke-width="3.5"/>
+<text x="430" y="120" font-size="18" font-weight="800" fill="#1B1F1C" text-anchor="middle" dominant-baseline="central">gewond</text>
+<circle cx="710" cy="120" r="40" fill="#F5EFE0" stroke="#1E3A2B" stroke-width="3.5"/>
+<text x="710" y="120" font-size="22" font-weight="800" fill="#1B1F1C" text-anchor="middle" dominant-baseline="central">dood</text>
+</svg>

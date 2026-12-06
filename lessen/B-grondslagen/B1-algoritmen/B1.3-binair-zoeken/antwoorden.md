@@ -46,7 +46,7 @@ Ronde 5 is er niet.
 
 **c.** `laag` is groter dan `hoog`: er is geen plek meer over waar 60 kan staan. In de code is de voorwaarde `laag <= hoog` dan niet meer waar, de lus stopt en de functie geeft -1 terug.
 
-**d.** 15. Lineair zoeken uit B1.2 bekijkt elk item. Een leerling die opmerkt dat je in een gesorteerde lijst al bij 72 kunt stoppen (11 vergelijkingen), heeft een goed punt: geef daar een compliment voor.
+**d.** 15. Lineair zoeken uit B1.2 bekijkt elk element. Een leerling die opmerkt dat je in een gesorteerde lijst al bij 72 kunt stoppen (11 vergelijkingen), heeft een goed punt: geef daar een compliment voor.
 
 ## Opdracht 3
 
@@ -59,7 +59,7 @@ Ronde 5 is er niet.
 | 500 | 500 | 9 | 500, 250, 125, 62, 31, 15, 7, 3, 1 |
 | 1 000 000 | 1 000 000 | 20 | twintig keer |
 
-Veelgemaakte fout: de laatste stap niet meetellen (3, 5, 8 en 19). Ook als er nog één item over is, moet je dat item bekijken.
+Veelgemaakte fout: de laatste stap niet meetellen (3, 5, 8 en 19). Ook als er nog één element over is, moet je dat element bekijken.
 
 **b.** Lineair: 1 000 000 erbij. Binair: 1 erbij (21 in totaal).
 
@@ -85,7 +85,7 @@ Punten om op te letten: de leerling noemt dat de lijst gesorteerd is, en dat het
    | 6 | 13 | 14 | 13 | 95 |
 
 2. Vanaf ronde 5 verandert er niets meer: (13 + 14) // 2 = 13, en `laag` wordt weer 13. De lus stopt nooit. Bij 23 gaat het goed omdat het doel gevonden wordt voordat `laag` en `hoog` naast elkaar staan.
-3. Eén voorbeeld dat goed gaat, bewijst niet dat de code klopt. Test ook de randen: het eerste item, het laatste item en een getal dat er niet in zit.
+3. Eén voorbeeld dat goed gaat, bewijst niet dat de code klopt. Test ook de randen: het eerste element, het laatste element en een getal dat er niet in zit.
 
 **c.** Eén mogelijke oplossing:
 
@@ -118,7 +118,7 @@ Uitvoer met de grote lijst: `(999999, 20)` en `(-1, 20)`. Beide zoektochten zijn
 | 15 | ongeveer 3,9 | 4 | 4 |
 | 500 | ongeveer 8,97 | 9 | 9 |
 
-**b.** Precies k. Bij 2ᵏ − 1 items blijven er na het bekijken van het midden aan beide kanten evenveel items over, namelijk 2ᵏ⁻¹ − 1. Dat is weer een lengte van dezelfde vorm. Zo ga je van 15 naar 7 naar 3 naar 1.
+**b.** Precies k. Bij 2ᵏ − 1 elementen blijven er na het bekijken van het midden aan beide kanten evenveel elementen over, namelijk 2ᵏ⁻¹ − 1. Dat is weer een lengte van dezelfde vorm. Zo ga je van 15 naar 7 naar 3 naar 1.
 
 **c.**
 
@@ -129,7 +129,7 @@ Uitvoer met de grote lijst: `(999999, 20)` en `(-1, 20)`. Beide zoektochten zijn
 **d.** Bijvoorbeeld:
 
 - De lijst is niet gesorteerd en je zoekt maar één keer. Eerst sorteren kost meer dan één keer alles aflopen.
-- De lijst is heel kort. Bij vijf items scheelt het niets en is lineair zoeken eenvoudiger.
+- De lijst is heel kort. Bij vijf elementen scheelt het niets en is lineair zoeken eenvoudiger.
 
 Ook goed: de gegevens komen één voor één binnen en je kunt niet naar het midden springen.
 

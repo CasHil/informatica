@@ -7,6 +7,7 @@
 | **Eindtermen** | D1 (programmacomponenten ontwikkelen in een imperatieve taal: herhaling en keuze combineren), A1 (ontwerpen en ontwikkelen: eisen opstellen, een ontwerp maken, in stappen bouwen en testen) |
 | **Niveau** | havo en vwo, met een eigen eindpunt: havo tot en met fase 3, vwo tot en met fase 4 (fase 5 is extra) |
 | **Duur** | 50 minuten |
+| **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | D1.8 Herhalen met for en range |
 | **Volgende les** | D1.10 Functies: een stuk code een naam geven |
 | **Voorkennis** | `input()` met `int()` (D1.3); `if`, `elif`, `else` en vergelijkingen (D1.5); `and` (D1.6); `while` met een voorwaarde, een lus met invoer, een oneindige lus stoppen (D1.7); kiezen tussen `for` en `while`, een vakje dat vóór de lus een startwaarde krijgt en in de lus groeit (D1.8); een probleem opdelen in stappen (S.2) |

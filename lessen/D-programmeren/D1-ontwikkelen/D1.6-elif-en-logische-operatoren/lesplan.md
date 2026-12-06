@@ -7,6 +7,7 @@
 | **Eindtermen** | D1 (programmacomponenten ontwikkelen in een imperatieve taal: keuzes met meer takken en samengestelde voorwaarden) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
+| **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | D1.5 Keuzes maken met if en else |
 | **Volgende les** | D1.7 Herhalen met while |
 | **Voorkennis** | vergelijkingen met `==`, `!=`, `<`, `>`, `<=`, `>=` geven `True` of `False`; `if` en `else` met een ingesprongen blok; de inspringing bepaalt wat bij een blok hoort (D1.5); `input()`, `int()` en `float()` (D1.3); een expressie wordt eerst één waarde (D1.4) |

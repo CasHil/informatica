@@ -9,7 +9,7 @@ A lesson is a folder that contains slides.md. For each lesson it checks:
   1. the folder is named <code>-<slug> and holds slides.md, lesplan.md, werkblad.md
      and antwoorden.md;
   2. lesplan.md has the fixed headings from lesmodel.md, in order, and a header table
-     with Code, Eindtermen, Niveau and Duur;
+     with Code, Eindtermen, Niveau, Duur and Gemaakt door;
   3. the lesson code is listed in curriculum.md, and every eindterm named in the
      lesplan header (A1, B1, G2, ...) appears in curriculum.md;
   4. slides.md points at the theme and addon with paths that exist, every slide has
@@ -38,7 +38,7 @@ HEADINGS = [
     "## Misconcepties",
     "## Materiaal",
 ]
-HEADER_ROWS = ["Code", "Eindtermen", "Niveau", "Duur"]
+HEADER_ROWS = ["Code", "Eindtermen", "Niveau", "Duur", "Gemaakt door"]
 CODE_RE = re.compile(r"^([A-Z]{1,2}\d?\.\d+)-[a-z0-9-]+$")
 LINK_RE = re.compile(r"(?<!!)\[[^\]]*\]\(([^)\s]+)\)")
 EINDTERM_RE = re.compile(r"\b([A-R]\d{1,2})\b")

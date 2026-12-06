@@ -1,0 +1,263 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "F1.2 Tien vuistregels voor een interface"
+info: Informatica havo/vwo, domein F Interactie, subdomein F1 Usability.
+layout: cover
+transition: fade
+---
+
+# Tien vuistregels
+
+Voor een interface die werkt
+
+<!--
+Les F1.2. Vorige les: F1.1 Goed en slecht ontwerp herkennen. Volgende les: F1.3 Een interface beoordelen en verbeteren.
+Klaarleggen: wisbordjes en stiften, werkblad F1.2 (één per leerling, met de vuistregelkaart achterop), briefjes voor het exit-ticket. Geen computers nodig.
+-->
+
+---
+clicks: 1
+---
+
+# Een scherm heeft vier knoppen zonder tekst. Welke vraag?
+
+Denk aan de drie vragen van vorige les. Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Wat kan ik hier doen?', 'Wat gebeurt er nu?', 'Wat als ik iets fout doe?']" :goed="0" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit F1.1. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed is A: je ziet niet wat je kunt doen. Wie B kiest, verwart het met "niets gebeurt na een tik". Wie C kiest, denkt aan een fout na een actie; hier is nog niets gedaan.
+Vervolgvraag: "Wat waren de drie voorbeelden van vorige les?" (formulier, pictogrammen, deur). Brug: "Drie vragen is een ruwe sortering. Vandaag sorteren jullie zelf, en daarna vergelijken we met een onderzoeker."
+-->
+
+---
+
+# Sorteer deze tien problemen in groepjes
+
+<Problemen />
+
+<!--
+ONTDEKKEN (0:03 tot 0:09). Dit zijn de problemen uit de drie voorbeelden van F1.1. Nog zonder namen of regels.
+Opdracht (werkblad, opdracht 1): in tweetallen groepjes maken van problemen die op elkaar lijken. Je bepaalt zelf het aantal groepjes. Geef elk groepje een naam. Twee minuten alleen denken, vier minuten samen.
+Daarna vraag ik per tweetal met een vingerstem: hoeveel groepjes heb je? Ik schrijf de aantallen op het bord. Vraag twee tweetallen hun groepjes en namen te noemen. Verschillen zijn goed: dat is het punt.
+Loop rond. Welke problemen leggen ze bij elkaar? Typische groepjes: "het zegt niet wat er gebeurt" (A, E), "je kunt niet terug" (F), "te veel dingen" (G, C), "moeilijk te onthouden" (H, J).
+Ik zeg niets over de tien regels.
+-->
+
+---
+layout: statement
+---
+
+# Nielsen deed hetzelfde met 249 echte problemen
+
+Zijn tien groepen heten vuistregels
+
+<!--
+ONTDEKKEN afsluiten (0:09 tot 0:11). De ontdekking krijgt een naam. Jakob Nielsen, een onderzoeker naar bruikbaarheid, vergeleek in 1994 bestaande lijsten met regels met een verzameling van 249 echte problemen uit onderzoek naar interfaces. Hij zocht welke regels de meeste problemen verklaarden. Zijn tien vuistregels, ook heuristieken genoemd, zijn het resultaat. nakijken: bron en getal staan in het lesplan onder Materiaal.
+Zeg: "Jullie groepjes zijn niet fout. Er zijn meerdere goede manieren om te groeperen. Zijn tien is een goede, omdat er zoveel onderzoek achter zit."
+Bron en jaar staan in het lesplan onder Materiaal.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Bij een probleem de vuistregel noemen
+- Een eigen voorbeeld en verbetering geven
+- Uitleggen waarom het vuistregels heten
+
+</Stagger>
+
+<!--
+DOELEN (0:11 tot 0:12). De doelen komen bewust na het groeperen: jullie hebben zelf een eigen indeling gemaakt voor je mijn indeling zag.
+Waarom dit ertoe doet: in F1.3 beoordelen jullie een complete interface. Met tien namen kun je problemen zoeken, noteren en met elkaar bespreken. Zonder namen blijft het bij "het is raar".
+-->
+
+---
+
+# Een vuistregel is de naam van een soort probleem
+
+Eerst zie je het probleem. Dan zoek je de regel.
+
+<!--
+UITLEG stap 1 (0:12 tot 0:13). Eén nieuw idee: de regel is een etiket op een soort probleem, geen opdracht om uit het hoofd te leren.
+Zeg: "We lopen de tien in drie rondes langs, steeds met een voorbeeld dat jullie al kennen. Ronde 1 doe ik voor, ronde 2 doen we samen, ronde 3 doen jullie. Per regel eerst het probleem: noem de regel als je hem weet. Dan de naam."
+Op het werkblad staat de vuistregelkaart; de nummers zijn die van Nielsen.
+-->
+
+---
+clicks: 4
+---
+
+# Ronde 1: de deur
+
+<Tien groep="deur" />
+
+<!--
+VOORDOEN, hardop denken (0:13 tot 0:16). Per regel twee kliks: eerst het probleem (de klas schrijft nog niets), dan de naam van de regel.
+Klik 1: "Het handvat is een staaf. In de echte wereld pak je een staaf en trek je. Maar deze deur moet je duwen. Het probleem zit niet in mij: de vorm praat een andere taal dan wat de deur doet. Welk soort probleem is dat? De taal van de gebruiker wordt niet gesproken."
+Klik 2: regel 2, Spreek de taal van de gebruiker. "Taal is hier niet alleen woorden. Het zijn ook vormen en gewoontes uit de echte wereld."
+Klik 3: "Er staat wel een bordje 'duwen'. Maar het is klein en tussen vier stickers. Het belangrijke verdwijnt tussen het onbelangrijke. Dit is een ander soort probleem dan het handvat: niet 'het zegt iets verkeerds', maar 'er staat te veel'."
+Klik 4: regel 8, Houd het eenvoudig. "Eenvoudig is niet minder kunnen. Het is alles weglaten wat niet helpt, zodat wat wel helpt opvalt."
+Zeg erbij: de deur past ook bij een andere regel, "Doe overal hetzelfde" (alle deuren met een staaf gaan naar je toe). Een probleem mag twee regels hebben als je de keuze kunt uitleggen.
+Bewust niet: de vakwoorden affordance en signifier; die vallen buiten deze les.
+-->
+
+---
+clicks: 1
+---
+
+# Een wasmachine heeft een knop "Prog 7". Welke regel?
+
+<Keuze :opties="['Doe overal hetzelfde', 'Spreek de taal van de gebruiker', 'Voorkom fouten', 'Laat zien wat er gebeurt']" :goed="1" />
+
+<!--
+CONTROLE 1 (0:16 tot 0:17). Doel 1. Wisbordjes, tegelijk omhoog. Daarna pas klikken.
+Goed is B: "Prog 7" is een woord van de maker, niet van de gebruiker. Wie A kiest, kijkt naar andere knoppen; vraag of die er hetzelfde uitzien. Wie C kiest, denkt aan een fout die nog niet gemaakt is. Wie D kiest, ziet geen actie: er is nog niets gedrukt.
+Minder dan 80% goed: nog één voorbeeld: een trein-app die vraagt om je "origin station".
+-->
+
+---
+clicks: 8
+---
+
+# Ronde 2: het formulier
+
+<Tien groep="formulier" />
+
+<!--
+BEGELEIDE INOEFENING (0:17 tot 0:22). Wij doen. Bij de eerste klik van elke regel (het probleem) schrijft iedereen het nummer van de regel op het wisbordje, de tweetallen overleggen 10 seconden, daarna op mijn teken omhoog. Dan klik ik: nummer en naam.
+Probleem 1 (drie seconden niets): regel 1. Probleem 2 (Wissen wist alles): regel 3. Probleem 3 (elke datum mag): regel 5. Probleem 4 ("Fout 17"): regel 9.
+Let op het verschil tussen 5 en 9: 5 gaat over de fout voorkomen, 9 over wat je zegt als hij toch gemaakt is. Vraag: "Welke van de twee had het formulier moeten doen? Allebei."
+Als veel leerlingen 3 en 5 verwarren: bij 3 kun je terug na een fout, bij 5 komt de fout niet eens voor.
+-->
+
+---
+clicks: 1
+---
+
+# Je kunt "min 1 broodje" bestellen. Welke regel?
+
+<Keuze :opties="['Laat zien wat er gebeurt', 'Laat de gebruiker de baas zijn', 'Voorkom fouten', 'Help bij fouten']" :goed="2" />
+
+<!--
+CONTROLE 2 (0:22 tot 0:23). Doel 1. Wisbordjes, tegelijk omhoog.
+Goed is C: de app had "min 1" niet moeten toelaten. Wie D kiest, denkt aan de melding achteraf; die komt pas als de fout al is gemaakt. Wie B kiest, denkt aan terug kunnen; hier is er nog niets gedaan om terug te draaien.
+Minder dan 80% goed: nog één voorbeeld: een datumveld dat 31 februari toelaat.
+-->
+
+---
+clicks: 8
+---
+
+# Ronde 3: de pictogrammen
+
+<Tien groep="pictogrammen" />
+
+<!--
+BEGELEIDE INOEFENING, jij doet (0:23 tot 0:28). Nu zonder mijn hulp bij de eerste klik: iedereen schrijft het nummer op het wisbordje voor ik klik, tweetallen overleggen niet.
+Probleem 1 (twee gelijke kruisjes): regel 4. Probleem 2 (zes pictogrammen zonder naam): regel 6. Probleem 3 (vier tikken, elke keer): regel 7. Probleem 4 (pdf van 212 pagina's): regel 10.
+Let op regel 6: onthouden. Wie 1 of 8 kiest, kijkt naar wat er op het scherm staat in plaats van wat de gebruiker moet onthouden.
+Regel 7 is voor experts: een beginner heeft geen last van vier tikken. Experts wel, elke dag.
+-->
+
+---
+clicks: 1
+---
+
+# De terugknop zit steeds op een andere plek. Welke regel?
+
+<Keuze :opties="['Doe overal hetzelfde', 'Houd het eenvoudig', 'Wees snel voor experts', 'Geef hulp waar het nodig is']" :goed="0" />
+
+<!--
+CONTROLE 3 (0:28 tot 0:29). Doel 1. Wisbordjes, tegelijk omhoog.
+Goed is A. Wie C kiest, denkt dat de knop op een vaste plek een sneltoets is; het gaat om voorspelbaarheid voor iedereen. Wie B kiest, ziet dat het scherm rommelig kan zijn, maar het probleem is dat dezelfde knop steeds anders staat.
+Minder dan 80% goed: vergelijk met het formulier: Verzenden zit in elk formulier links.
+-->
+
+---
+
+# De tien op een rij
+
+<Problemen namen />
+
+<!--
+SAMENVATTING (0:29 tot 0:30). De tien regels, genummerd zoals in de bron. De klas ziet de lijst een halve minuut en zegt hardop de nummers van de regels die ze het lastigst vinden.
+Zeg: "Je hoeft ze niet uit je hoofd te kennen. Op de vuistregelkaart achterop je werkblad staan ze met uitleg, en die heb je ook volgende les. Wel moet je bij elk probleem snel de goede kunnen vinden."
+-->
+
+---
+
+# Een regel is geen wet: soms botsen er twee
+
+Een vraag bij elke actie voorkomt fouten. Maar experts worden er traag van.
+
+<!--
+UITLEG stap 2 (0:30 tot 0:31). Eén nieuw idee: vuistregels zijn hulpmiddelen. Ze helpen problemen te vinden, ze beslissen niet.
+Zeg: "Een bevestigingsvraag bij elke actie volgt regel 5. Maar experts willen snel zijn, regel 7. Dan kies jij, met de gebruiker en de taak in je hoofd: bij verwijderen een vraag, bij openen niet."
+Een vuistregel is een regel die in de meeste gevallen klopt. Een wet klopt altijd. Daarom heet het vuistregel.
+-->
+
+---
+clicks: 1
+---
+
+# Hulp bij elk veld maakt het scherm druk. Welke regels botsen?
+
+<Keuze :opties="['Voorkom fouten en Help bij fouten', 'Houd het eenvoudig en Geef hulp waar het nodig is', 'Laat zien wat er gebeurt en Doe overal hetzelfde', 'Spreek de taal van de gebruiker en Laat herkennen']" :goed="1" />
+
+<!--
+CONTROLE 4 (0:31 tot 0:32). Doel 3. Wisbordjes, tegelijk omhoog.
+Goed is B: regel 8 (eenvoudig) botst met regel 10 (hulp). Wie A kiest, ziet geen botsing: die twee regels helpen elkaar (voorkomen en herstellen). Wie C of D kiest, kiest twee regels die samen horen.
+Als veel leerlingen A kiezen: laat zien dat de meeste regels niet botsen en wat botst, juist als ze allebei goed bedoeld zijn.
+Vraag: "Wat kies je, en waarom?" Een goede keuze noemt de gebruiker: een nieuwkomer heeft de hulp nodig.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Havo: opdracht 3 (a tot en met f) en 4
+- Vwo: opdracht 3 en 5
+- Klaar? Opdracht 6
+
+<Timer :minuten="13" />
+
+<!--
+ZELFSTANDIG WERKEN (0:32 tot 0:45). Alleen starten als controle 1 tot en met 3 goed gingen. Anders eerst opdracht 3a en 3b klassikaal.
+Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
+Havo: opdracht 3a tot en met 3f (6 minuten) en opdracht 4 (6 minuten). Vwo: opdracht 3 (6 minuten, alleen het nummer) en opdracht 5 (6 minuten). Elk 1 minuut overgang. De rest is huiswerk.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Een app toont na Opslaan niets. Welke regel?
+2. Geef een eigen voorbeeld bij regel 5 en een verbetering.
+3. Waarom heten het vuistregels en geen wetten?
+
+<!--
+EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+Antwoord 1: regel 1, laat zien wat er gebeurt. Antwoord 2: een voorbeeld waarin het ontwerp een fout toelaat, met een verbetering die de fout onmogelijk maakt of vooraf om bevestiging vraagt. Antwoord 3: ze helpen problemen te vinden maar zijn geen wetten; twee regels kunnen botsen en dan kies je met de gebruiker in gedachten.
+Ik sorteer de briefjes op vraag 2. Dat bepaalt of ik F1.3 begin met een extra voorbeeld bij regel 5 en 9.
+-->
+
+---
+layout: end
+---
+
+# Kun jij een interface beoordelen?
+
+Volgende les: beoordelen en verbeteren
+
+<!--
+AFSLUITING (0:49). Vooruitblik op F1.3: een complete interface, jullie zoeken de problemen met de tien regels en geven elk probleem een cijfer voor hoe erg het is.
+-->

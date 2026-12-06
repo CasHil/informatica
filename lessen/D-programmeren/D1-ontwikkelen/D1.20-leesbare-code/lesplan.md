@@ -7,6 +7,7 @@
 | **Eindtermen** | D1 (programmacomponenten ontwikkelen in een imperatieve taal, zo gestructureerd dat anderen ze kunnen begrijpen: betekenisvolle namen, commentaar en een vaste opbouw) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
+| **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | D1.19 Een groot probleem opdelen |
 | **Volgende les** | D1.21 Bibliotheken gebruiken |
 | **Voorkennis** | commentaar met `#` (D1.1); variabelen als vakjes, regels voor namen en `NameError` (D1.2); `if` (D1.5); functies, parameters en `return` (D1.10, D1.11); een functie leest liever geen vakjes van het hoofdprogramma (D1.12); de functiekaart (naam, erin, eruit) en het hoofdprogramma (D1.19). een lijst maken (D1.13) en er met `for` doorheen lopen, tellen met een `if` in de lus (D1.14); de lijst heet in het meervoud en de lusvariabele in het enkelvoud (D1.17); alleen in opdracht 5: een lijst van dictionaries (D1.17) |

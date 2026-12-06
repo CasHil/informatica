@@ -1,0 +1,145 @@
+[
+  {
+    "voornaam": "Sam",
+    "klas": "4H",
+    "cijfers": [
+      {
+        "vak": "Wiskunde",
+        "cijfer": 6.5
+      },
+      {
+        "vak": "Engels",
+        "cijfer": 7.0
+      },
+      {
+        "vak": "Informatica",
+        "cijfer": 8.0
+      },
+      {
+        "vak": "Wiskunde",
+        "cijfer": 7.5
+      }
+    ]
+  },
+  {
+    "voornaam": "Noor",
+    "klas": "4V",
+    "cijfers": [
+      {
+        "vak": "Wiskunde",
+        "cijfer": 8.5
+      },
+      {
+        "vak": "Engels",
+        "cijfer": 9.0
+      },
+      {
+        "vak": "Informatica",
+        "cijfer": 7.5
+      },
+      {
+        "vak": "Informatica",
+        "cijfer": 8.5
+      }
+    ]
+  },
+  {
+    "voornaam": "Daan",
+    "klas": "4H",
+    "cijfers": [
+      {
+        "vak": "Wiskunde",
+        "cijfer": 4.5
+      },
+      {
+        "vak": "Engels",
+        "cijfer": 6.0
+      },
+      {
+        "vak": "Informatica",
+        "cijfer": 7.0
+      },
+      {
+        "vak": "Wiskunde",
+        "cijfer": 6.0
+      }
+    ]
+  },
+  {
+    "voornaam": "Yara",
+    "klas": "4V",
+    "cijfers": [
+      {
+        "vak": "Wiskunde",
+        "cijfer": 7.5
+      },
+      {
+        "vak": "Informatica",
+        "cijfer": 9.5
+      }
+    ]
+  },
+  {
+    "voornaam": "Milan",
+    "klas": "4H",
+    "cijfers": [
+      {
+        "vak": "Wiskunde",
+        "cijfer": 5.0
+      },
+      {
+        "vak": "Engels",
+        "cijfer": 5.5
+      },
+      {
+        "vak": "Informatica",
+        "cijfer": 6.5
+      },
+      {
+        "vak": "Wiskunde",
+        "cijfer": 5.5
+      }
+    ]
+  },
+  {
+    "voornaam": "Lotte",
+    "klas": "4V",
+    "cijfers": [
+      {
+        "vak": "Wiskunde",
+        "cijfer": 9.0
+      },
+      {
+        "vak": "Engels",
+        "cijfer": 8.0
+      },
+      {
+        "vak": "Wiskunde",
+        "cijfer": 8.0
+      }
+    ]
+  },
+  {
+    "voornaam": "Ravi",
+    "klas": "4H",
+    "cijfers": [
+      {
+        "vak": "Engels",
+        "cijfer": 4.0
+      },
+      {
+        "vak": "Informatica",
+        "cijfer": 6.0
+      },
+      {
+        "vak": "Informatica",
+        "cijfer": 5.0
+      }
+    ]
+  },
+  {
+    "voornaam": "Fenna",
+    "klas": "4V",
+    "cijfers": []
+  }
+]

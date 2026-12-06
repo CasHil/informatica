@@ -1,0 +1,72 @@
+# Antwoorden F1.2: Tien vuistregels voor een interface
+
+## Ophaalvraag (slide 2)
+
+A (Wat kan ik hier doen?). Bij vier knoppen zonder tekst zie je niet wat je kunt doen.
+
+## Opdracht 1: sorteren
+
+Er is geen vast goed antwoord; het gaat om een indeling die de leerling kan verdedigen. Veelvoorkomende groepjes: "het zegt niet wat er gebeurt" (A, E), "je kunt niet terug" (F), "te veel of te ingewikkeld" (C, G), "moeilijk te onthouden" (H, J), "ziet er hetzelfde uit maar doet iets anders" (B, D). Een indeling met bijvoorbeeld 3 tot 6 groepjes is gebruikelijk. Gaat het mis: de groepjes hebben geen naam, of het zijn tien groepjes van één.
+
+## Opdracht 2 en de rondes
+
+| Letter | Regel | Naam |
+| --- | --- | --- |
+| A | 1 | Laat zien wat er gebeurt |
+| B | 4 | Doe overal hetzelfde |
+| C | 10 | Geef hulp waar het nodig is |
+| D | 2 | Spreek de taal van de gebruiker |
+| E | 9 | Help bij fouten |
+| F | 3 | Laat de gebruiker de baas zijn |
+| G | 8 | Houd het eenvoudig |
+| H | 6 | Laat herkennen, niet onthouden |
+| I | 5 | Voorkom fouten |
+| J | 7 | Wees snel voor experts |
+
+Grensgevallen: D past ook onder 4 (alle staaf-handvatten gaan naar je toe); E past ook onder 1 (de melding laat zien wat er gebeurt, maar zegt niet wat je kunt doen); F past ook onder 5 (een vraag vooraf had het kunnen voorkomen); H past ook onder 10. Een leerling die dit goed uitlegt, heeft het goed.
+
+## Controlemomenten
+
+| Moment | Goed antwoord |
+| --- | --- |
+| 1 (slide 8) | B, Spreek de taal van de gebruiker. "Prog 7" is een woord van de maker. |
+| 2 (slide 10) | C, Voorkom fouten. De app had "min 1" niet moeten toelaten. |
+| 3 (slide 12) | A, Doe overal hetzelfde. Dezelfde knop staat steeds ergens anders. |
+| 4 (slide 15) | B, Houd het eenvoudig (8) en Geef hulp waar het nodig is (10). Hulp bij elk veld maakt het scherm druk. |
+
+## Opdracht 3
+
+| Probleem | Regel | Reden |
+| --- | --- | --- |
+| a | 1 | Na Start laat de machine niet zien dat hij loopt. |
+| b | 3 | Je kunt een per ongeluk gedane actie niet terugdraaien. |
+| c | 5 | Het formulier had een negatief aantal niet moeten toelaten. |
+| d | 4 | Dezelfde knop heeft steeds een andere naam. |
+| e | 9 | De melding zegt niet wat er mis is of wat je kunt doen. Ook 1 en 2 zijn verdedigbaar: een code is geen taal van de gebruiker. |
+| f | 6 | Je moet iets onthouden wat het ontwerp had kunnen laten zien. |
+
+## Opdracht 4
+
+**a en b.** Eigen voorbeeld. Eisen: het probleem in drie delen, en een verbetering die de fout voorkomt (veld dat alleen cijfers aanneemt, datumkiezer in plaats van een tekstveld, de knop uitgeschakeld zolang er iets ontbreekt) of die vooraf bevestiging vraagt. Veelgemaakte fout: de verbetering is een foutmelding achteraf; dat is regel 9 en niet regel 5.
+
+**c.** Voorbeeld probleem a (wasmachine): een lampje en een piep na Start. Voorbeeld probleem e (routeplanner): "Ik vond geen route. Controleer of je start en bestemming bestaan, of kies een ander tijdstip."
+
+## Opdracht 5 (vwo in de les, havo huiswerk)
+
+**a.** Een vraag bij elke actie volgt regel 5 (voorkom fouten), en schaadt regel 7 (wees snel voor experts) en regel 8 (houd het eenvoudig).
+
+**b.** (i) Het verwijderen van je account: wel een vraag. De gevolgen zijn groot en niet terug te draaien, en regel 5 weegt dan zwaarder dan snelheid. (ii) Een bericht openen: geen vraag. Er kan niets misgaan en een vraag zou elke keer tijd kosten. Een goed antwoord noemt de gebruiker en de gevolgen.
+
+**c.** Bijvoorbeeld regel 8 (houd het eenvoudig) tegenover regel 10 (geef hulp): hulp bij elk veld maakt het scherm druk. Of regel 6 (laat herkennen) tegenover regel 8: alle opties tonen is rommelig. Elk geldig paar met uitleg is goed.
+
+## Opdracht 6
+
+Eigen antwoorden. Controleer dat de drie delen er staan (wat deed ik, wat verwachtte ik, wat gebeurde er) en dat de regel past bij het probleem.
+
+## Exit-ticket
+
+1. Regel 1, Laat zien wat er gebeurt. Na Opslaan zie je niet dat het gelukt is.
+2. Eigen voorbeeld met een verbetering die de fout onmogelijk maakt of vooraf om bevestiging vraagt (regel 5).
+3. Een vuistregel geldt meestal en helpt problemen te vinden. Een wet geldt altijd. Twee regels kunnen botsen; dan kiest de ontwerper met de gebruiker en de taak in gedachten.
+
+Veelgemaakte fouten: bij vraag 2 een foutmelding achteraf als verbetering; bij vraag 3 "omdat het advies is" zonder het botsen te noemen.

@@ -1,0 +1,50 @@
+[
+  {
+    "leerling_id": 1,
+    "voornaam": "Sam",
+    "klas": "4H",
+    "woonplaats": "Zeist"
+  },
+  {
+    "leerling_id": 2,
+    "voornaam": "Noor",
+    "klas": "4V",
+    "woonplaats": "Utrecht"
+  },
+  {
+    "leerling_id": 3,
+    "voornaam": "Daan",
+    "klas": "4H",
+    "woonplaats": "Utrecht"
+  },
+  {
+    "leerling_id": 4,
+    "voornaam": "Yara",
+    "klas": "4V",
+    "woonplaats": "Bunnik"
+  },
+  {
+    "leerling_id": 5,
+    "voornaam": "Milan",
+    "klas": "4H",
+    "woonplaats": "Zeist"
+  },
+  {
+    "leerling_id": 6,
+    "voornaam": "Lotte",
+    "klas": "4V",
+    "woonplaats": "Utrecht"
+  },
+  {
+    "leerling_id": 7,
+    "voornaam": "Ravi",
+    "klas": "4H",
+    "woonplaats": "Bunnik"
+  },
+  {
+    "leerling_id": 8,
+    "voornaam": "Fenna",
+    "klas": "4V",
+    "woonplaats": "Zeist"
+  }
+]

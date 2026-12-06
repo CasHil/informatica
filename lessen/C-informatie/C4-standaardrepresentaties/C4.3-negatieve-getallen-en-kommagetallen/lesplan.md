@@ -1,0 +1,207 @@
+# Lesplan C4.3: Negatieve getallen en kommagetallen
+
+| | |
+| --- | --- |
+| **Code** | C4.3 |
+| **Domein** | C Informatie, subdomein C4 Standaardrepresentaties |
+| **Eindtermen** | C4 (standaardrepresentaties van getallen gebruiken en aan elkaar relateren), D1 (programmacode schrijven: kommagetallen vergelijken) |
+| **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
+| **Duur** | 50 minuten |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Vorige les** | C4.2 Hexadecimaal en omrekenen |
+| **Volgende les** | C4.4 Tekst: van ASCII tot Unicode |
+| **Voorkennis** | binair, bit, byte en `2 ** n` getallen in n bits (C4.1), `float` en de afrondverschillen in D1.3 en D1.4, `round()` en tests (D2.3) |
+
+Aanname over de buren: ik neem aan dat C4.4 tot en met C4.6 laten zien dat tekst, beeld en geluid ook rijen bytes zijn en dat ze geen negatieve getallen of floats nodig hebben. Ik doe in deze les dus alleen gehele getallen met min-teken in 8 bits en kommagetallen als idee. De opbouw van een echte `float` (teken, exponent, mantisse volgens IEEE 754) laat ik bewust weg: dat is niet nodig voor het examenprogramma op havo-niveau en past niet in de les. C4.7 en C4.8 kunnen op de byte uit deze les bouwen. Ik neem aan dat de `float` en de afrondverschillen uit D1.3 en D1.4 bekend zijn en dat D2.3 de `round()` in de test van `gemiddelde(0.1, 0.2)` heeft laten zien: deze les maakt de belofte uit die lessen waar.
+
+## Leerdoelen
+
+Aan het eind van deze les kan de leerling:
+
+1. een byte omzetten naar een getal met min-teken (-128 tot en met 127) en een getal tussen -128 en 127 schrijven als byte, met twee-complement;
+2. in eigen woorden uitleggen waarom een computer sommige kommagetallen, zoals 0,1, niet precies kan bewaren en waarom `0.1 + 0.2` daardoor niet precies `0.3` is;
+3. twee kommagetallen in Python veilig vergelijken met `round()` of met een marge, in plaats van met `==`.
+
+Waarom dit ertoe doet: een teller die ineens negatief wordt of een uitkomst die net niet klopt, lijkt een programmeerfout, maar het is een gevolg van hoe bits getallen opslaan. Wie dat weet, herkent de fout en schrijft code die er niet in trapt.
+
+De doelen komen op slide 5, na het terugtellen van de teller. Dat is een bewuste keuze: de leerlingen vinden eerst zelf dat 11111111 als -1 werkt. Doel 2 is bewust vaag geformuleerd, zodat het resultaat van de kommagetallen een verrassing blijft.
+
+## Lesverloop in één oogopslag
+
+| Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
+| --- | --- | --- | --- | --- |
+| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over 8 bits, wisbordjes | Schrijft een letter, steekt het bordje op |
+| 0:03 | Ontdekken deel 1 | 3, 4 | Laat de teller van 0 aftellen, geeft het idee een naam | Voorspelt de stand, zegt wat 11111111 betekent |
+| 0:08 | Leerdoelen | 5 | Benoemt de drie doelen en het waarom | Luistert |
+| 0:09 | Uitleg stap 1 en voordoen | 6, 7 | Leest 11111101, daarna wisbordvraag | Zegt de zin mee, schrijft een letter |
+| 0:13 | Uitleg stap 2 en voordoen | 8, 9 | Schrijft -5, daarna wisbordvraag | Zegt de stappen mee, schrijft een letter |
+| 0:18 | Uitleg stap 3 | 10 | Laat de teller omklappen na 127 | Voorspelt, zegt het bereik |
+| 0:20 | Begeleide inoefening | 11 | 1a op het bord, 1b in tweetallen, 1c op wisbordje | Werkblad opdracht 1 |
+| 0:23 | Ontdekken deel 2 | 12, 13 | Laat 0.1 + 0.2 voorspellen, bedient de kaarten met breuken | Voorspelt, probeert 0,3 te maken |
+| 0:28 | Uitleg stap 4 | 14, 15 | Laat de vaste komma zien, wisbordvraag | Schrijft een letter |
+| 0:31 | Uitleg stap 5 | 16, 17 | Laat zien dat 1/3 en 1/10 nooit ophouden | Zegt wat er na het afkappen overblijft |
+| 0:34 | Uitleg stap 6 | 18, 19 | Laat zien hoe je veilig vergelijkt, wisbordvraag | Voorspelt, schrijft een letter |
+| 0:37 | Zelfstandig werken | 20 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
+| 0:46 | Afsluiting | 21, 22 | Exit-ticket, vooruitblik | Vult briefje in |
+
+De tijden tellen op tot 50 minuten: 3 + 5 + 1 + 4 + 5 + 2 + 3 + 5 + 3 + 3 + 3 + 9 + 4 = 50. Dit is een volle les met twee delen. Het tempo is hoog, vooral rond het omschakelen op 0:23.
+
+Loopt de les uit: sla stap 3 (slide 10, het bereik van een byte) over en laat het bereik terugkomen in opdracht 2c; sla slide 14 en 15 (vaste komma) over en ga van slide 13 direct naar slide 16 (de controle op slide 15 vervalt dan, doel 2 wordt in het exit-ticket gecontroleerd). Het zelfstandig werken kort ik in tot opdracht 2 en 5a. Controle 3, controle 5 en het exit-ticket sla ik nooit over.
+
+## Voorkennis activeren
+
+**Slide 2, 3 minuten.** Eén ophaalvraag uit C4.1: hoeveel getallen passen in 8 bits? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
+
+- Goed antwoord: C (256), want 2 ** 8.
+- Wie A (8) kiest, telt de bits.
+- Wie B (64) kiest, rekent 8 keer 8.
+- Wie D (255) kiest, noemt het grootste getal.
+- Vervolgvraag, mondeling: "Wat is het grootste getal in één byte?" 255. Zeg: vandaag gaat de helft van die 256 getallen iets anders betekenen.
+
+## Uitleg in kleine stappen
+
+Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leerling doet.
+
+| Stap | Slide | Het ene nieuwe idee | Wat er niet bij komt |
+| --- | --- | --- | --- |
+| 0 | 3, 4 | Een teller die onder 0 komt, wikkelt rond: 11111111 werkt als -1 (zelf ontdekt) | Nog geen -128 en geen regels |
+| 1 | 6 | Lezen: de eerste plek is -128 in plaats van +128 | Nog niet schrijven |
+| 2 | 8 | Schrijven: n gewoon, alle bits omdraaien, er 1 bijtellen | Waarom het werkt (vwo, opdracht 6) |
+| 3 | 10 | Een byte met min-teken gaat van -128 tot en met 127; erboven klapt hij om | Geen andere manieren om negatieve getallen op te slaan |
+| 4 | 14 | Een vaste komma: kaarten van een half, een kwart, ... achter de komma | Geen verschuivende komma, geen IEEE 754 |
+| 5 | 16, 17 | 1/10 is in bits een eindeloze breuk; een computer bewaart een vast aantal bits en kapt af | Niet hoe de bits van een `float` zijn ingedeeld (teken, exponent, mantisse) |
+| 6 | 18 | Vergelijk kommagetallen met `round()` of een marge, en reken geld in hele centen | Geen `math.isclose`, geen `decimal` |
+
+Stap 4 en 5 samen vormen het antwoord op de belofte uit D1.4. De verschuivende komma van Python noem ik op slide 16 één zin lang (de komma staat niet vast, het aantal bits wel) en niet meer.
+
+**Ontdekken deel 1 (slide 3 en 4, 5 minuten).**
+
+1. Slide 3 (4 minuten). Vóór ik klik laat ik voorspellen: de teller staat op 00000000 en telt af. Ik klik vijf keer. Bij klik 1 zeg ik dat het net een kilometerteller van een auto is die achteruit rijdt. Vanaf klik 4 vraag ik: "Welk getal zou dit moeten zijn?" Klik 5 laat de kolom met min-teken zien: -1, -2, -3, -4, -5.
+2. Slide 4 (1 minuut). De naam: een byte met een 1 vooraan is negatief, van 10000000 (-128) tot 01111111 (127). De formele naam is twee-complement. Ik zeg dat het voor elke lengte werkt.
+
+Ik zeg tot klik 5 niets over -128 of over "de eerste bit is een min-teken". Vragen die helpen: "Wat staat er na 11111110?", "Wat moet 11111111 plus 1 geven?"
+
+**Ontdekken deel 2 (slide 12 en 13, 5 minuten).**
+
+1. Slide 12 (2 minuten). Iedereen voorspelt op een briefje wat `print(0.1 + 0.2)` en `print(0.1 + 0.2 == 0.3)` geven. Dan klik ik. De meesten zeggen 0.3 en True. De uitkomst is 0.30000000000000004 en False. Ik herinner aan D1.4 (3.3333333333333335) en D2.3 (de test van `gemiddelde(0.1, 0.2)`).
+2. Slide 13 (3 minuten). Ik bedien de kaarten van een half tot 1/256 in het venster dat de klas ziet. De klas maakt eerst 0,75 en 0,625: dat lukt precies. Dan 0,3 (werkblad opdracht 3, in tweetallen, twee minuten): "Kom zo dichtbij als je kunt. Lukt het precies?" Ik klik "Zo dichtbij mogelijk": 0,30078125.
+
+Ik zeg tot het einde van slide 13 niet waarom. Vraag die helpt: "Wat als er nog meer kaarten bij komen?" (dichterbij, maar niet precies).
+
+## Voordoen (hardop denken)
+
+**Slide 6, 3 minuten.** 11111101 lezen. Eén klik per bit, dus acht klikken. Ik zeg bij elke bit dezelfde zin: "Is er een 1? Dan telt de plek mee."
+
+| Klik | Wat ik zeg |
+| --- | --- |
+| 1 | "De eerste plek is niet plus 128, maar min 128. Er staat een 1. Dus ik begin op min 128." |
+| 2 | "Een 1 bij 64: dat telt mee. Min 128 plus 64 is min 64." |
+| 3 | "Een 1 bij 32: min 64 plus 32 is min 32." |
+| 4 | "Een 1 bij 16: min 32 plus 16 is min 16." |
+| 5 | "Een 1 bij 8: min 16 plus 8 is min 8." |
+| 6 | "Een 1 bij 4: min 8 plus 4 is min 4." |
+| 7 | "Een 0 bij 2: telt niet mee. Nog steeds min 4." |
+| 8 | "Een 1 bij 1: min 4 plus 1 is min 3. Dus 11111101 is -3, zoals op de teller." |
+
+Vanaf klik 4 zegt de klas de zin mee.
+
+**Slide 8, 4 minuten.** -5 schrijven. Eén klik per stap.
+
+| Klik | Wat ik zeg |
+| --- | --- |
+| 0 | "Ik wil -5. Ik schrijf eerst 5 gewoon op, met acht bits: 00000101." |
+| 1 | "Nu draai ik elke bit om: een 0 wordt een 1 en een 1 wordt een 0. Dat is 11111010." |
+| 2 | "Dan tel ik er 1 bij: 11111010 plus 1 is 11111011. Dat is -5." |
+| 3 | "Ik controleer altijd: min 128 plus 64 plus 32 plus 16 plus 8 plus 2 plus 1. Dat is min 5. Het klopt." |
+
+Ik zeg expliciet: dit is een recept, het waarom komt bij de vwo-opdracht. Wel laat ik 5 + (-5) zien: 00000101 + 11111011 geeft 100000000, de negende bit valt weg, er blijft 00000000 over.
+
+## Begeleide inoefening en controle van begrip
+
+Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+
+| Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 7 | Welk getal is 11110000? | C (-16) | 1 | Terug naar slide 6, nog een keer met 11110000, klas zegt de zin mee |
+| 2 | 9 | Hoe schrijf je -6 als byte? | A (11111010) | 1 | Nog één voorbeeld op het bord: -3 (11111101), teruglezen |
+| 3 | 11 | Schrijf -20 als byte (wisbordje, schrijven) | 11101100 | 1 | Nog één voorbeeld op het bord: -9; zelfstandig werken beperken tot opdracht 2 |
+| 4 | 15 | Welk getal maak je precies met kaarten van halven? | C (0,375) | 2 | Slide 13 nog een keer met doel 0,625 en 0,3 |
+| 5 | 19 | Welke vergelijking is veilig? | B (`round(0.1 + 0.2, 2) == 0.3`) | 3 | Slide 18 nog een keer, daarna samen `0.1 * 3 == 0.3` veilig maken |
+
+**Begeleide inoefening (slide 11, 3 minuten), werkblad opdracht 1.**
+
+- 1a (11111110): ik schrijf de optelling op het bord, de klas zegt voor (ik doe, jullie helpen). Antwoord -2.
+- 1b (10110000): in tweetallen (wij doen). Antwoord -80.
+- 1c (-20): alleen (jij doet). Daarna op het wisbordje, klik op de slide voor het antwoord (11101100).
+
+Wat de foute antwoorden betekenen:
+
+- Moment 1, antwoord A (240): de leerling leest het als een gewoon getal. Vraag: "Welke plek is de eerste?" Antwoord B (-112): de leerling ziet de 1 als min-teken en leest de rest gewoon (1110000 is 112). Antwoord D (-15): rekenfout of één te laag.
+- Moment 2, antwoord B (11111001): de leerling draait om maar vergeet er 1 bij te tellen. Antwoord C (10000110): de leerling zet alleen een 1 voor 6, dan geeft 6 + (-6) geen 0. Antwoord D (00000110): het min-teken vergeten.
+- Moment 3, antwoord 11101011: 1 niet bijgeteld. Antwoord 10010100: alleen een 1 voor 00010100. Antwoord 00010100: min-teken vergeten.
+- Moment 4, antwoord A (0,3), B (0,1) of D (0,2): de leerling denkt dat een kort getal precies past. Laat zien dat het halven zijn.
+- Moment 5, antwoord A: rechtstreeks vergelijken is False. Antwoord C: `int` kapt af op een heel getal. Antwoord D: `is` vergelijkt geen waarden maar of het hetzelfde object is.
+
+## Zelfstandig werken
+
+**Slide 20, 9 minuten.** Alleen starten als moment 3 goed ging en moment 4 en 5 ook. Anders eerst opdracht 1c klassikaal en iedereen doet alleen opdracht 2.
+
+| Opdracht | Inhoud | Havo | Vwo |
+| --- | --- | --- | --- |
+| 2a | Vier bytes lezen (2 minuten) | in de les | overslaan |
+| 2b | Vier getallen schrijven (havo 3 minuten, vwo 2 minuten voor -100 en 100) | in de les | in de les |
+| 2c | Kleinste en grootste getal (1 minuut) | in de les | overslaan |
+| 2d | Teller op 127 plus 1 (1 minuut) | in de les | overslaan |
+| 4 | Welke getallen passen precies, en 6,75 (a en b 1,5 minuut, c 1 minuut) | in de les | geen |
+| 5a | Vier vergelijkingen voorspellen (1,5 minuut) | in de les | in de les |
+| 5b en 5c | Veilig vergelijken, geld in centen | huiswerk | in de les voor b (1 minuut), c huiswerk |
+| 6a en 6b | Optellen laat 5 + (-5) nul geven, en waarom het omdraaien werkt (4 minuten) | geen | in de les |
+| 6c en 6d | Bereik van 16 en 32 bits, 0,1 in bits met verdubbelen | geen | huiswerk |
+| 7 | Python: `format(..., ".20f")`, `bijna_gelijk` (computer starten kost al twee minuten) | huiswerk | huiswerk |
+| 8 | Een score die omklapt | extra | extra |
+
+Haalbaarheid: havo doet 2a tot en met 2d (7 minuten) en 5a (1,5 minuut): dat past in negen minuten met 4a als eerste die vervalt (dan huiswerk). Vwo doet 2b (2 minuten), 5a en 5b (2,5 minuten) en 6a en 6b (4 minuten). Opdracht 3 (de kaarten) is al in de les gedaan als ontdekking op slide 13.
+
+Huiswerk: havo ongeveer 15 minuten (opdracht 4, 5b, 5c en opdracht 7a en 7b), vwo ongeveer 20 minuten (opdracht 5c, 6c, 6d en opdracht 7).
+
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel zie: het min-teken vergeten bij het schrijven, en "alle bits omdraaien" zonder de 1 erbij.
+
+## Afsluiting (exit-ticket)
+
+**Slide 21, 3 minuten.** Vier vragen op een briefje, naam erop, inleveren bij de deur. Onderaan schrijven ze wat ze nog niet snappen.
+
+1. Zet 11110110 om naar een getal. (doel 1; antwoord: -10)
+2. Schrijf -9 als byte. (doel 1; antwoord: 11110111)
+3. Waarom is 0.1 + 0.2 niet precies 0.3? (doel 2; antwoord: 0,1 is in bits een eindeloze breuk, de computer bewaart een vast aantal bits en kapt af)
+4. Hoe vergelijk je kommagetallen veilig? (doel 3; antwoord: afronden met `round()` of kijken of het verschil heel klein is)
+
+Na de les sorteer ik de briefjes op vraag 3. Dat bepaalt de start van C4.4: wie hier niets schrijft, krijgt de uitleg van slide 16 nog een keer.
+
+Slide 22 is de vooruitblik (1 minuut): we hebben getallen in bits gezet, maar een tekst is ook een rij getallen. Hoeveel bits heeft een letter minstens nodig? Dat is de volgende les, C4.4.
+
+## Differentiatie havo/vwo
+
+- **Havo:** bytes lezen en schrijven met het recept (omdraaien en 1 erbij), het bereik -128 tot en met 127, uitleggen waarom 0,1 niet past met een eindeloze breuk en vergelijken met `round()`. Geen bewijs, geen IEEE 754.
+- **Vwo:** daarnaast waarom het recept werkt (opdracht 6a en 6b: n plus omgedraaid is 255), het bereik van 16 en 32 bits, 0,1 in bits met herhaald verdubbelen (opdracht 6d), en vergelijken met een marge.
+- **Sneller klaar (beide):** opdracht 8, een score die omklapt.
+- **Meer steun nodig:** opdracht 1b en 1c hebben de plekken -128, 64, ... voorgedrukt. Wie vastloopt bij schrijven, legt eerst 20 gewoon neer met de kaarten uit C4.1.
+
+## Misconcepties
+
+| Misconceptie | Hoe je hem herkent | Wat helpt |
+| --- | --- | --- |
+| De eerste bit is alleen een min-teken, de rest is het getal | Antwoord B bij moment 1 (-112) | Slide 6: de eerste plek telt -128, de rest telt gewoon |
+| Alle bits omdraaien is genoeg | Antwoord B bij moment 2, 11101011 bij moment 3 | Slide 8, klik 2: de 1 erbij; laat 5 + (-5) zien |
+| Een byte kan elk getal opslaan | Antwoord "geen probleem" bij opdracht 2d en 8 | Slide 10: na 127 komt -128 |
+| Een computer rekent met kommagetallen fout | Zegt "Python heeft een bug" | Slide 16 en 17: een vast aantal bits, het getal wordt afgekapt |
+| Kleine getallen passen altijd precies | Antwoord A, B of D bij moment 4 | Alleen breuken met een macht van 2 onder de streep passen |
+| `==` is genoeg bij kommagetallen | Antwoord A bij moment 5 | Slide 12 en 18: eerst afronden of een marge |
+
+## Materiaal
+
+- Deck: `slides.md` in deze map (`npm run les -- C4.3` vanuit `tooling/projects/informatica`).
+- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- Wisbordjes en stiften, briefjes voor het exit-ticket en voor de voorspelling op slide 12.
+- Computers met Python (bijvoorbeeld Thonny) voor opdracht 7, mag thuis. Alle uitvoer in de les is nagelopen met Python 3.13: `0.30000000000000004` voor `0.1 + 0.2` en `0.10000000000000000555` voor `format(0.1, ".20f")`. Dit geldt voor elke Python 3 op een gewone computer (64 bits float). Er staan geen foutmeldingen in deze les.
+- Slide 13 en 14 zijn interactief (de kaarten klik je zelf open en dicht) en hangen niet aan het kliknummer. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave. Slide 3, 6, 8, 10 en 16 hangen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.
+- In de uitleg schrijf ik komma's (0,1), in code staat een punt (0.1), zoals Python het wil. Zeg dat expliciet bij slide 12.

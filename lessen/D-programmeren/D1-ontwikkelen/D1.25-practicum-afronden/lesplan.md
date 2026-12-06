@@ -7,6 +7,7 @@
 | **Eindtermen** | D1 (programmacomponenten ontwikkelen in een imperatieve taal: een werkend, leesbaar programma opleveren), A1 (ontwerpen en ontwikkelen: het resultaat toetsen aan de eisen en terugkijken op het proces), A3 (samenwerken: het eigen werk aan anderen presenteren, feedback geven en terugkijken op de samenwerking) |
 | **Niveau** | havo en vwo, met eigen basiseisen voor het programma |
 | **Duur** | 50 minuten; les 4 van een practicum van vier lessen (D1.22 tot en met D1.25) |
+| **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | D1.24 Practicum eigen programma: uitbreiden en opknappen |
 | **Volgende les** | Vwo: D1.26 Klassen en objecten. Havo gaat verder met D2.1 Code lezen: voorspel de uitvoer |
 | **Voorkennis** | het eigen programma met kern, uitbreiding en tests (D1.23, D1.24); de eigen eisenlijst (D1.22); alle tests opnieuw na een verandering, en een melding in drie delen (D1.24); de functiekaart: naam, erin, eruit (D1.19) |

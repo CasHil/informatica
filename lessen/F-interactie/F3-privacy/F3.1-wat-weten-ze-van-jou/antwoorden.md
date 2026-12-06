@@ -1,0 +1,66 @@
+# Antwoorden F3.1: Wat weten ze van jou?
+
+## Opdracht 1: Daan
+
+De uitkomst is een eigen oordeel; er is geen goed of fout. Verwacht bij laag 1 een 1 of 2, bij laag 2 een 2 tot 4, bij laag 3 een 3 tot 5. Goede zinnen:
+
+| laag | voorbeeld van een zin |
+| --- | --- |
+| 1 Rooster | "Hij zit op het Lindehof, heeft woensdag eerder vrij." |
+| 2 Plekken erbij | "Hij woont in Oostwijk, sport woensdagavond en is vrijdagavond ver weg." |
+| 3 Aankopen erbij | "Hij voetbalt, heeft waarschijnlijk een blessure en gaat naar een concert." |
+
+**Wat viel je op?** De cijfers worden hoger terwijl elke laag op zichzelf weinig onthult: samen zeggen ze meer dan apart. Goed antwoord noemt dat het profiel groeit door combineren, niet door één gevoelig gegeven.
+
+## Opdracht 2: Yara
+
+| Ik zie | Dus | Hoe zeker? |
+| --- | --- | --- |
+| Station Noord, elke werkdag om 7:41 | Ze reist op werkdagen met de trein richting Noord, waarschijnlijk naar school of werk | zeker of waarschijnlijk |
+| Bibliotheek, elke dinsdag om 16:00 | Ze leert of werkt daar op dinsdag, of haalt boeken | waarschijnlijk |
+| Supermarkt, zondag: glutenvrij brood | Iemand in haar huis eet glutenvrij | gok (het hoeft Yara niet te zijn) |
+
+Het minst zeker is regel 3. Het brood kan voor iemand anders zijn, en één aankoop zegt weinig. Let op: ook als het klopt, gaat het over gezondheid, en dat is gevoelig.
+
+## Opdracht 3 (havo)
+
+**a.** Voorbeelden (andere goede antwoorden tellen mee als ze wie, wat en gevolg noemen):
+
+| Wie | Wat kan die ermee? | Fijn of vervelend? |
+| --- | --- | --- |
+| Een webwinkel | Reclame voor glutenvrije producten of treinabonnementen sturen | Beide: handig als het klopt, vervelend als je het niet wilde of als iemand meekijkt |
+| Een onbekende | Weten wanneer ze onderweg is en wanneer ze op dinsdag in de bibliotheek zit | Vervelend: ze is te volgen |
+| Een werkgever | Een oordeel vormen over haar gezondheid of reistijd | Vervelend: een gok over gezondheid kan een kans kosten |
+
+**b.** Eigen keuze. Een goede uitleg noemt een gevolg ("dat zegt iets over gezondheid"), niet alleen "dat vind ik privé".
+
+**c.** De gok is regel 3 (glutenvrij). Als een werkgever of verzekeraar denkt dat Yara een aandoening heeft terwijl het brood voor iemand anders was, wordt ze beoordeeld op iets wat niet klopt, en ze weet het niet eens.
+
+## Opdracht 4 (vwo)
+
+**a.** Gebruikers 1, 2, 4 en 6 (vier van de zes).
+
+**b.** Gebruikers 1 en 2 (station op maandag, sporthal op woensdag).
+
+**c.** Gebruiker 2: die is op dinsdag om 16:00 in de bibliotheek (1 zat op school). Drie gegevens zijn genoeg.
+
+**d.** Het klopt niet. Zonder naam kan een profiel toch bij één persoon horen: een paar plekken met tijden zijn samen bijna uniek. "Geen naam" is nog niet "anoniem".
+
+**e.** Bijvoorbeeld: plekken minder precies maken (alleen de wijk), tijden afronden op een dagdeel, of gegevens van veel mensen samenvoegen. Kosten: je kunt minder goed zien wie wanneer waar was, dus bruikbaarheid voor het bedrijf gaat omlaag. Beide richtingen goed als de afweging genoemd wordt.
+
+## Opdracht 5
+
+Geen vaste antwoorden. Voorbeelden van sporen: de OV-chipkaart, een bezorgde maaltijd, een zoekopdracht, de schoolpas, een camera bij de supermarkt, een foto met locatie. Een goede vwo-conclusie combineert twee sporen (bijvoorbeeld pas bij de deur plus fietskaart: wanneer ben je thuis).
+
+## Exit-ticket
+
+1. Een profiel is wat je afleidt uit gegevens die je bij elkaar zet. Voorbeeld: "Daan is vrijdagavond niet thuis".
+2. Bijvoorbeeld: een adverteerder (gerichte reclame), een onbekende (weten wanneer niemand thuis is), een verzekeraar of werkgever (oordeel).
+3. De plekken en tijden wijzen samen naar één huisadres of één persoon, ook zonder naam.
+4. Eigen antwoord; sorteer de briefjes op vraag 3.
+
+## Veelgemaakte fouten
+
+- "Een profiel is een los gegeven" (verwart afgeleid met opgeschreven).
+- Alle conclusies even zeker noemen. Vraag: "Hoe zeker ben je?"
+- "Geen naam is anoniem": opdracht 4d.

@@ -1,0 +1,355 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "B2.1 Rij of keten"
+info: Informatica havo/vwo, domein B Grondslagen, subdomein B2 Datastructuren.
+layout: cover
+transition: fade
+---
+
+# Rij of keten
+
+Twee manieren om namen te bewaren
+
+<!--
+Les B2.1. Vorige les: efficiëntie, stappen tellen (B1.7) en de lijst uit D1.13. Volgende les: stapel en wachtrij (B2.2).
+Klaarleggen: wisbordjes en stiften, werkblad B2.1 (één per leerling), exit-tickets.
+-->
+
+---
+clicks: 1
+---
+
+# Wat print dit programma?
+
+```python
+lijst = ["Sam", "Noor", "Daan", "Eva", "Lars"]
+print(lijst[len(lijst) - 1])
+```
+
+<Keuze :opties="['Eva', 'Lars', 'Sam', 'Een foutmelding']" :goed="1" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.13: index, len en het laatste element. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna klikken.
+Goed is B: len is 5, de laatste index is 4, dat is Lars.
+Wie A kiest, telt vanaf 1 of vergeet de min één. Wie C kiest, weet niet wat de index doet. Wie D kiest, gebruikt len(lijst) als index: die bestaat niet (IndexError).
+Zeg erbij: "Python springt hier in één keer naar vakje 4. Onthoud dat, het komt zo terug."
+-->
+
+---
+clicks: 2
+---
+
+# Yara dringt voor. Hoeveel namen schuiven op?
+
+<RijKeten taak="voorin" toon="rij" />
+
+<!--
+ONTDEKKEN (0:03 tot 0:05). Eerst voorspellen: de rij heeft vijf vakjes en een leeg zesde vakje. Yara moet in vakje 0.
+Iedereen schrijft een getal op het wisbordje en steekt tegelijk op. Dan pas klikken.
+Klik 1: iedereen schuift één vakje op, van achteren naar voren. Zeg: "Dat zijn vijf stappen: vijf namen die verhuizen."
+Klik 2: Yara op vakje 0. Zes stappen. Ik zeg nog niets over een keten.
+-->
+
+---
+layout: statement
+---
+
+# Kan Yara voorin zonder dat iemand opschuift?
+
+Bedenk het met je buur. Teken het.
+
+<!--
+ONTDEKKEN (0:05 tot 0:07). Tweetallen, twee minuten, tekenen op papier of wisbordje. Ik loop rond en luister.
+Vragen die helpen: "Wat als elke naam een briefje heeft met wie er na hem komt?" Alleen als niemand er zelf op komt.
+Veel tweetallen bedenken pijlen of briefjes. Laat één tweetal tekenen op het bord voor de volgende slide.
+-->
+
+---
+clicks: 2
+---
+
+# Elke naam weet alleen wie er na hem komt
+
+<RijKeten taak="voorin" toon="beide" :vanaf="2" />
+
+<!--
+ONTDEKKEN (0:07 tot 0:09). De rij is al klaar: zes stappen. Vergelijk met wat het tweetal tekende.
+Klik 1: Yara is een nieuwe knoop. Hij wijst naar Sam. Eén stap. Sam, Noor, Daan, Eva en Lars staan nog precies waar ze stonden.
+Klik 2: de kop wijst nu naar Yara. Twee stappen. Vraag: "Zes tegen twee. En als de rij 1000 lang is?"
+-->
+
+---
+clicks: 6
+---
+
+# Zoek het vijfde element: hoeveel stappen?
+
+<RijKeten taak="opvragen" toon="beide" />
+
+<!--
+ONTDEKKEN (0:09 tot 0:12). Eerst voorspellen: iedereen schrijft twee getallen op het wisbordje, rij en keten.
+Klik 1: de rij springt naar vakje 4. Eén stap. Klik 2 tot en met 6: de keten loopt knoop voor knoop, de klas telt hardop mee. Vijf stappen.
+Wie bij de keten 4 schreef, telt de wijzers in plaats van de knopen. Laat zien: je bekijkt elke knoop onderweg, ook de eerste.
+Vraag: "Wie wint nu?" De rij wint hier, de keten won net. Dat is de ontdekking van de volgende slide.
+-->
+
+---
+layout: statement
+---
+
+# Wat de ene snel kan, doet de andere traag
+
+De rij heet **array**. De keten heet **gekoppelde lijst**.
+
+<!--
+ONTDEKKEN (0:12 tot 0:13). De ontdekking in één zin, net door de klas gezien: de rij is snel bij opvragen, de keten is snel bij voorin invoegen.
+Nu krijgen de twee hun vakterm. Een Python-lijst is een array, geen keten: dat is waarom lijst[4] zo snel is.
+Een leerling zegt de ontdekking in eigen woorden voor ik verder ga.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Een keten tekenen en erin invoegen
+- Stappen tellen in een rij en een keten
+- Kiezen tussen rij en keten, met reden
+
+</Stagger>
+
+<!--
+DOELEN (0:13 tot 0:14). Waarom dit ertoe doet: elke app bewaart rijen gegevens, en de keuze hoe je ze bewaart bepaalt of de app snel blijft bij 100 of bij 100 000 namen.
+Eindterm B2: datastructuren vergelijken op elegantie en efficiëntie. Vandaag vergelijken we twee. Elke les hierna in B2 komt met zo'n vergelijking.
+-->
+
+---
+clicks: 4
+---
+
+# Een keten bestaat uit knopen en wijzers
+
+<RijKeten taak="namen" toon="keten" />
+
+<!--
+UITLEG stap 1 (0:14 tot 0:16). Eén nieuw idee: de bouwstenen van een keten. Bij elke klik één woord.
+Klik 1: een knoop is een naam met een wijzer. Klik 2: de wijzer wijst naar de volgende knoop. Klik 3: de kop is de enige plek die je kent: van daar begin je altijd.
+Klik 4: de laatste knoop heeft geen volgende. Dat tekenen we met een kruis. In Python heet dat None (D1.11).
+Er komt bewust nog niet bij: verwijderen, dubbel gekoppelde ketens, de kop en de staart.
+-->
+
+---
+clicks: 1
+---
+
+# Hoeveel knopen bekijk je om Eva te vinden?
+
+`kop → Sam → Noor → Daan → Eva → Lars`
+
+Je hebt alleen de kop. Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['1', '3', '4', '5']" :goed="2" />
+
+<!--
+CONTROLE 1 (0:16 tot 0:17), doel 1 en 2. Wisbordjes, tegelijk omhoog.
+Goed is C: Sam, Noor, Daan, Eva. Eva is de vierde knoop, dus vier knopen bekijken.
+Wie B kiest, telt de wijzers (drie) en vergeet de laatste knoop zelf te bekijken. Wie A kiest, denkt aan een rij: één sprong. Wie D kiest, loopt te ver: Lars hoef je niet te bekijken.
+Minder dan 80% goed: terug naar slide 6, klik 2 tot en met 6 opnieuw, de klas telt hardop mee.
+-->
+
+---
+clicks: 6
+---
+
+# Mila invoegen na Noor: eerst zoeken, dan twee wijzers
+
+<RijKeten taak="midden" toon="beide" />
+
+<!--
+VOORDOEN, hardop denken (0:17 tot 0:21). Eén klik per denkstap. Ik zeg wat ik denk, de klas telt mee.
+Klik 1: "Eerst de rij. Mila moet in vakje 2. Daar staat Daan. Dus Lars schuift op, dan Eva, dan Daan. Altijd van achteren beginnen, anders overschrijf ik iemand. Drie stappen."
+Klik 2: "Nu is vakje 2 vrij. Mila erin. Vier stappen."
+Klik 3: "Nu de keten. Ik heb alleen de kop. Waar moet Mila achter? Achter Noor. Ik begin bij Sam. Stap 1."
+Klik 4: "Dit is Noor. Hier moet ik zijn. Stap 2."
+Klik 5: "Eerst een nieuwe knoop voor Mila. Haar wijzer wijst naar Daan, want die komt na haar. Stap 3."
+Klik 6: "Pas nu laat ik Noor naar Mila wijzen. Stap 4. Let op: de volgorde. Eerst Mila naar Daan, dan Noor naar Mila."
+Slot: "Vier tegen vier. In het midden is er geen winnaar. De rij moet opschuiven, de keten moet zoeken."
+-->
+
+---
+clicks: 1
+---
+
+# Wat gaat mis als Noor eerst naar Mila wijst?
+
+<Keuze :opties="['De rest van de keten is kwijt', 'Mila wijst naar Noor', 'Niets, de volgorde maakt niet uit', 'De kop wijst naar Mila']" :goed="0" />
+
+<!--
+CONTROLE 2 (0:21 tot 0:22), doel 1. Wisbordjes, tegelijk omhoog.
+Goed is A: de wijzer van Noor was de enige plek die Daan kende. Als die wijst naar Mila voordat Mila naar Daan wijst, kan niemand Daan, Eva en Lars nog vinden.
+Wie C kiest, ziet de wijzers als losse dingen: laat de klas het op papier proberen met één potlood.
+Wie B of D kiest, leest de vraag niet precies: terug naar klik 5 en 6 van de vorige slide.
+Minder dan 80% goed: nog één keer klik 5 en 6, deze keer in omgekeerde volgorde, en laat de klas zeggen wat er gebeurt.
+-->
+
+---
+clicks: 2
+---
+
+# In Python is een wijzer een vakjesnummer
+
+```python {all|1-6|8-12}{lines:true}
+geheugen = [
+    {"naam": "Sam",  "volgende": 2},
+    {"naam": "Daan", "volgende": 3},
+    {"naam": "Noor", "volgende": 1},
+    {"naam": "Eva",  "volgende": None},
+]
+kop = 0
+def pak(geheugen, kop, index):
+    plek = kop
+    for stap in range(index):
+        plek = geheugen[plek]["volgende"]
+    return geheugen[plek]["naam"]
+```
+
+<!--
+UITLEG stap 2 (0:22 tot 0:25). Eén nieuw idee: hoe je een keten in Python namaakt, zonder klassen. De lijst geheugen is het geheugen: elk vakje is een knoop.
+Klik 1 (regel 1 tot 6): "Sam staat in vakje 0, en zijn wijzer is 2. Kijk in vakje 2: Noor. Noor wijst naar 1: Daan. Daan wijst naar 3: Eva. Eva wijst naar None: het einde." Teken de pijlen mee op het bord. De volgorde in de keten is niet de volgorde in het geheugen.
+Klik 2 (regel 8 tot 12): "pak loopt index keer één wijzer langs. pak(geheugen, 0, 3) begint bij vakje 0, gaat naar 2, naar 1, naar 3. Daar staat Eva."
+Vraag mondeling: "Wat geeft pak(geheugen, 0, 2)?" Daan. Dat is een mondelinge vraag, geen controlemoment: antwoord Daan.
+Dit is een model, geen echte Python-keten: Python heeft zelf geen gekoppelde lijst. Voor vwo: wie D1.26 heeft gehad, kan dit ook als klasse Knoop (werkblad opdracht 5c).
+-->
+
+---
+clicks: 6
+---
+
+# Wat kost het bij 1000 namen?
+
+<KostenTabel :kolommen="['Rij', 'Keten']" :rijen="[
+  { taak: 'index 500 opvragen', waarden: ['1', '501'] },
+  { taak: 'voorin invoegen', waarden: ['1001', '2'] },
+  { taak: 'achteraan toevoegen', waarden: ['1', '1002'] },
+]" />
+
+<!--
+UITLEG stap 3 (0:25 tot 0:28). Eén nieuw idee: dezelfde taken, nu bij n = 1000. Telregels: een vakje of knoop bekijken is een stap, een element verplaatsen is een stap, een nieuwe knoop maken of een wijzer aanpassen is een stap.
+Voor elke klik: de klas schrijft het getal op het wisbordje, dan pas klikken. Dat is het vooruitkijken van B1.7.
+Rij: index 500 opvragen is één stap. Keten: de 501 knopen van de eerste tot en met die met index 500.
+Rij voorin: 1000 verplaatsen en één neerzetten: 1001. Keten voorin: twee stappen, hoe lang de keten ook is.
+Achteraan: Python doet append in ongeveer één stap, af en toe moet Python alles naar een grotere plek kopiëren (vwo-opdracht 6). Keten achteraan: 1000 knopen bekijken, een nieuwe knoop, één wijzer: 1002.
+Dit is het eindterm-B2-moment: wie wint hangt af van de taak. Er is geen beste structuur, er is een beste structuur voor deze taak.
+-->
+
+---
+clicks: 1
+---
+
+# Rij van 1000: voorin invoegen kost 1001. En bij 2000?
+
+<Keuze :opties="['1002', '1001', '4002', '2001']" :goed="3" />
+
+<!--
+CONTROLE 3 (0:28 tot 0:29), doel 2. Wisbordjes, tegelijk omhoog. Dit is de verdubbelproef van B1.7 op een nieuwe situatie.
+Goed is D: n + 1 stappen, dus twee keer zo lang is twee keer zoveel (2001). Het werk groeit lineair.
+Wie A kiest, denkt "er komt één stap bij" zoals bij binair zoeken. Wie B kiest, denkt dat het gelijk blijft (dat geldt voor de keten, niet voor de rij). Wie C kiest, denkt kwadratisch.
+Minder dan 80% goed: teken een rij van 4 en een rij van 8 op het bord en tel de verplaatsingen.
+-->
+
+---
+clicks: 1
+---
+
+# Nieuwste bericht voorin, je leest de eerste tien
+
+1000 berichten. Welke structuur kies je? Schrijf de letter.
+
+<Keuze :opties="['Rij: opvragen is één stap', 'Keten: voorin invoegen is twee stappen', 'Allebei even duur', 'Keten: opvragen is één stap']" :goed="1" />
+
+<!--
+CONTROLE 4 (0:29 tot 0:31), doel 3. Wisbordjes, tegelijk omhoog.
+Goed is B. Een nieuw bericht voorin kost bij een rij 1001 stappen, bij een keten 2. De tien nieuwste lezen kost bij een keten 10 stappen.
+Wie A kiest, kijkt naar één taak (opvragen) en vergeet de andere taak die steeds terugkomt.
+Wie C kiest, telt niet: laat de stappen van het invoegen uitschrijven. Wie D kiest, denkt dat je in een keten kunt springen: dat kan alleen in een rij (slide 6).
+Een slimme leerling zegt: "Zet de nieuwste achteraan in de rij." Klopt: dan is append één stap. Zeg: "Slim: dan gebruik je de rij aan de kant waar hij snel is. Daar gaat de volgende les over."
+-->
+
+---
+layout: default
+clicks: 1
+---
+
+# Samen: opdracht 1 op het werkblad
+
+Keten: `kop → Sam → Noor → Daan → Eva → Lars`
+
+- 1a Index 3 opvragen: hoeveel stappen?
+- 1b Yara voorin: hoeveel stappen, rij en keten?
+- 1c Mo achteraan: hoeveel stappen, rij en keten?
+
+<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Opdracht 1c: rij 1, keten 7.
+
+</div>
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:36). Telregels staan bovenaan het werkblad.
+Opdracht 1a, ik doe: bij de rij is het één stap, bij de keten vier (Sam, Noor, Daan, Eva). Ik zeg het hardop en teken de pijlen.
+Opdracht 1b, wij doen: in tweetallen, twee minuten. Rij 6 (vijf verplaatsingen en Yara neerzetten), keten 2.
+Opdracht 1c, jij doet: alleen. Na twee minuten op het wisbordje: rij en keten (controle 5). Pas dan klikken. Rij 1 (er is nog een leeg vakje), keten 7 (vijf knopen bekijken, een nieuwe knoop, de wijzer van Lars).
+Wie bij de keten 2 schrijft, vergeet dat je eerst het einde moet vinden. Wie 5 of 6 schrijft, bekijkt de knopen wel, maar vergeet de nieuwe knoop of de wijzer van Lars.
+Minder dan 80% goed: opdracht 1c samen op het bord uitschrijven voor het zelfstandig werken begint.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Havo: opdracht 2, 3 en 4a
+- Vwo: opdracht 2, 3 en 5a en 5b
+- Klaar? Opdracht 7 (computer)
+
+<Timer :minuten="10" />
+
+<!--
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 3, 4 en 5 goed gingen. Ging controle 5 slecht: eerst opdracht 1c klassikaal, en opdracht 3 wordt voor havo huiswerk.
+Begroting: opdracht 2 duurt 4 minuten, opdracht 3 3 minuten, opdracht 4a 3 minuten (havo). Vwo: 2 duurt 3, 3 duurt 2, 5a en 5b samen 5 minuten.
+Ik loop eerst langs de leerlingen die bij controle 2 of 3 twijfelden. Opdracht 4b is huiswerk, voor vwo ook 4a en 6. Opdracht 5c is extra. Opdracht 7 heeft een computer nodig.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Teken Yara voorin: `kop → Sam → Noor`
+2. 500 namen, voorin invoegen: stappen in rij en keten?
+3. Index 300 opvragen: rij of keten, en waarom?
+
+Schrijf onderaan wat je nog niet snapt.
+
+<!--
+EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+Vraag 1 (doel 1): een nieuwe knoop Yara met een wijzer naar Sam, en de kop die naar Yara wijst. Sam en Noor veranderen niet.
+Vraag 2 (doel 2): rij 501 (500 verplaatsen en één neerzetten), keten 2. De leerling noemt beide.
+Vraag 3 (doel 3), er wordt nooit ingevoegd: de rij, want opvragen is één stap en in een keten zijn het er 301.
+Ik sorteer de briefjes na de les op vraag 2: wie 2 bij de rij schrijft, past de ketenregel toe op de rij, en wie 501 bij de keten schrijft, andersom.
+-->
+
+---
+layout: end
+---
+
+# Wie pakt het bovenste bord?
+
+Volgende les: stapel en wachtrij
+
+<!--
+AFSLUITING (0:49 tot 0:50). Vooruitblik op B2.2. Een rij en een keten laten je overal bij. Soms is dat te veel: een stapel borden pak je alleen van boven. Wat levert die beperking op?
+-->

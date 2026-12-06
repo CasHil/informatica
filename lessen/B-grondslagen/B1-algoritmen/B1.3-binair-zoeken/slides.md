@@ -21,7 +21,7 @@ Klaarleggen: wisbordjes en stiften, werkblad B1.3 (één per leerling), exit-tic
 clicks: 1
 ---
 
-# Hoeveel vergelijkingen kost lineair zoeken in 1000 items?
+# Hoeveel vergelijkingen kost lineair zoeken in 1000 elementen?
 
 In het ergste geval. Schrijf de letter op je wisbordje.
 
@@ -144,7 +144,7 @@ clicks: 8
 VOORDOEN, hardop denken (0:16 tot 0:22). Eén klik per denkstap, ik lees mijn gedachte voor en vul aan.
 Zeg steeds dezelfde drie zinnen: "Waar is het midden?" "Wat staat daar?" "Welke helft valt af?"
 Benoem dat midden zelf ook afvalt (laag = midden + 1). Delen en naar beneden afronden komt terug op de volgende slide.
-Bij klik 8: vier vergelijkingen voor vijftien items. Lineair waren het er negen geweest (37 staat op plek 8).
+Bij klik 8: vier vergelijkingen voor vijftien elementen. Lineair waren het er negen geweest (37 staat op plek 8).
 -->
 
 ---
@@ -275,7 +275,7 @@ Opdracht 4c is huiswerk (computer nodig). Klaar? Opdracht 6.
 # Laat zien wat je meeneemt
 
 1. Waarom moet de lijst gesorteerd zijn?
-2. Een lijst heeft 100 items. Hoeveel vergelijkingen hoogstens?
+2. Een lijst heeft 100 elementen. Hoeveel vergelijkingen hoogstens?
 3. Wat snap je nog niet helemaal?
 
 <!--

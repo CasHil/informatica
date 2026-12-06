@@ -1,0 +1,297 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "C2.1 Welke gegevens zitten er in deze situatie?"
+info: Informatica havo/vwo, domein C Informatie, subdomein C2 Identificeren.
+layout: cover
+transition: fade
+---
+
+# Welke gegevens zitten erin?
+
+Gegevens vinden in een situatie
+
+<!--
+Les C2.1. Vorige les: C1.1 Gegevens, informatie en doelen. Volgende les: C3.1 Dezelfde gegevens, andere vorm.
+Klaarleggen: wisbordjes en stiften, werkblad C2.1 (één per leerling, de tekst van opdracht 1 staat bovenaan), exit-tickets.
+Geen computer nodig.
+-->
+
+---
+clicks: 1
+---
+
+# Je zoekt je chatbericht van gisteren. Welk doel?
+
+Uit C1.1. Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Bewaren', 'Terugvinden', 'Besturen', 'Samenvatten']" :goed="1" />
+
+<!--
+VOORKENNIS (0:00 tot 0:04). Ophalen uit C1.1: de vier doelen.
+Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken.
+Goed: B. Wie A kiest, denkt aan het opslaan van het bericht; de zin gaat over het zoeken van één bericht. Wie D kiest, verwart zoeken met tellen.
+Zeg erbij: vorige les kregen jullie de gegevens kant en klaar in een tabel. Vandaag niet.
+Dan: "Een app heeft gegevens nodig om dit te doen. Waar komen die vandaan? Uit de situatie. Vandaag zoeken we ze."
+-->
+
+---
+layout: statement
+---
+
+# Noor leent om 8:15 fiets 14 van school
+
+Om 16:40 brengt ze hem terug. De band is lek.
+
+<!--
+ONTDEKKEN (0:04 tot 0:09). Werkblad opdracht 1 heeft dezelfde tekst.
+Stap A (2 minuten, alleen): onderstreep elk gegeven in de tekst. Hoeveel vind je?
+Stap B (3 minuten, tweetallen): vergelijk. Zet bij elk gegeven: bij wie of wat hoort het? Schrijf het op.
+Ik loop rond en kijk naar 8:15 en 16:40. Bij wie hoort dat? Noor? De fiets? Laat leerlingen hardop twijfelen en zeg niet wat goed is.
+-->
+
+---
+clicks: 3
+---
+
+# Bij wie of wat hoort elk gegeven?
+
+<SituatieKaarten
+  tekst="‹a|Noor› leent om ‹b|8:15› ‹c|fiets 14› van school. Om ‹d|16:40› brengt ze hem terug. De band is ‹e|lek›."
+  :kaarten="[
+    { titel: 'Leerling', vanaf: 1, rijen: [{ k: 'naam', w: 'Noor', id: 'a', nodig: false }] },
+    { titel: 'Fiets', vanaf: 1, rijen: [{ k: 'nummer', w: '14', id: 'c' }, { k: 'band', w: 'lek', id: 'e', nodig: false }] },
+    { titel: 'Lening', vanaf: 2, rijen: [{ k: 'weg om', w: '8:15', id: 'b' }, { k: 'terug om', w: '16:40', id: 'd' }, { k: 'wie', w: 'Noor', nodig: false }, { k: 'welke fiets', w: '14' }] },
+  ]"
+  :nodigAt="3" doel="Welke fietsen zijn nu uit?" />
+
+<!--
+ONTDEKKEN (0:09 tot 0:11). Eerst vraag ik wat de tweetallen hebben. Daarna klik ik.
+Klik 1: Noor en de fiets krijgen een kaart. Drie gegevens passen. Twee blijven stippellijn: 8:15 en 16:40.
+Vraag voor klik 2: "Bij wie hoort 8:15? Bij Noor? Bij de fiets?" Het hoort bij geen van beide. Het hoort bij het lenen zelf.
+Klik 2: er komt een derde kaart: de lening. Die heeft zelf gegevens, en wijst naar Noor en naar fiets 14.
+Klik 3: het doel verandert wat je nodig hebt. Voor "Welke fietsen zijn nu uit?" zijn de tijden en het fietsnummer nodig. Het grijze kan blijven liggen.
+Zeg niets over sleutels of tabellen. Dat is later.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Ook een <Marker>gebeurtenis</Marker> is een ding met gegevens
+
+<!--
+ONTDEKKEN (0:11 tot 0:12). De ontdekking in één zin: een lening is een ding, net als een leerling of een fiets.
+Een ding is iets waar je gegevens van wilt bijhouden: een persoon, een voorwerp of een gebeurtenis.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Dingen in een situatie aanwijzen
+- Bij elk ding de gegevens zetten
+- Kiezen welke gegevens je nodig hebt
+
+</Stagger>
+
+<!--
+DOELEN (0:12 tot 0:13). De doelen komen na de ontdekking: de leerlingen hebben net zelf drie dingen gevonden.
+Waarom dit ertoe doet: voordat je een programma of database bouwt, moet je weten wat er bijgehouden moet worden. Wie dingen mist, mist later gegevens.
+In de context van een echte situatie (school, bibliotheek, sportclub) werk je met wat daar echt gebeurt, niet met wat handig is voor jouw programma.
+Elk doel komt terug in een controle en in het exit-ticket.
+-->
+
+---
+clicks: 1
+---
+
+# Zoek eerst: wie of wat komt er voor?
+
+<SituatieKaarten
+  tekst="Daan leent boek 207 uit de schoolbieb op maandag. Hij moet het vrijdag inleveren. De kaft is gescheurd."
+  :kaarten="[
+    { titel: 'Leerling', vanaf: 1, rijen: [] },
+    { titel: 'Boek', vanaf: 1, rijen: [] },
+    { titel: 'Uitlening', vanaf: 1, rijen: [] },
+  ]" />
+
+<!--
+UITLEG stap 1 en voordoen (0:13 tot 0:17). Eén nieuw idee: zoek de dingen. Nog geen gegevens zetten.
+Voor de klik zeg ik hardop: "Ik lees de zin en zoek wie of wat er voorkomt. Daan: dat is een leerling. Boek 207: een boek. En maandag en vrijdag horen bij geen van beide, dus er is ook een uitlening."
+Ik lees de zin nog een keer en vraag: "Heb ik iets gemist? Een school, een bieb?" De bieb is de plek, niet iets waar we hier gegevens van bijhouden. Dat is een keuze. Ik zeg ook dat ik die keuze maak.
+Klik: de drie kaarten verschijnen, nog leeg. Op de volgende slide vullen we ze.
+Niet in deze les: of de bieb een eigen kaart krijgt in een programma. Dat hangt af van het doel.
+-->
+
+---
+clicks: 1
+---
+
+# Sam reserveert om 18:30 een tafel bij de pizzeria
+
+Waar hoort 18:30 bij?
+
+<Keuze :opties="['Sam', 'De tafel', 'De reservering', 'De pizzeria']" :goed="2" />
+
+<!--
+CONTROLE 1 (0:17 tot 0:19). Wisbordjes, tegelijk omhoog. Doel 1.
+Goed: C. De tijd hoort bij de gebeurtenis, de reservering.
+Wie A kiest, plakt elk gegeven op de persoon. Vraag: "Is Sam 18:30?"
+Wie B kiest, plakt het op het voorwerp. Dezelfde vraag voor de tafel.
+Wie D kiest: de pizzeria is er elke dag, ook zonder reservering.
+Minder dan 80% goed: nog één situatie hardop: "Yara leent een bal voor de gymles van donderdag."
+-->
+
+---
+clicks: 3
+---
+
+# Elk gegeven hoort bij één ding
+
+<SituatieKaarten
+  tekst="‹a|Daan› leent ‹b|boek 207› uit de schoolbieb op ‹c|maandag›. Hij moet het ‹d|vrijdag› inleveren. De kaft is ‹e|gescheurd›."
+  :kaarten="[
+    { titel: 'Leerling', vanaf: 1, rijen: [{ k: 'naam', w: 'Daan', id: 'a' }] },
+    { titel: 'Boek', vanaf: 2, rijen: [{ k: 'nummer', w: '207', id: 'b' }, { k: 'kaft', w: 'gescheurd', id: 'e' }] },
+    { titel: 'Uitlening', vanaf: 3, rijen: [{ k: 'uitgeleend', w: 'maandag', id: 'c' }, { k: 'inleveren', w: 'vrijdag', id: 'd' }, { k: 'wie', w: 'Daan' }, { k: 'welk boek', w: '207' }] },
+  ]" />
+
+<!--
+UITLEG stap 2 en voordoen (0:19 tot 0:23). Eén nieuw idee: bij elk gegeven vraag je "van wie of wat is dit?".
+Per klik een kaart. Zeg hardop bij elk gegeven: "Daan: de naam van de leerling. Boek 207: het nummer van het boek. Gescheurd: hoort dat bij Daan? Nee. Bij de uitlening? Nee, het boek was ook gescheurd bij iemand anders. Dus bij het boek."
+Klik 3: "Maandag en vrijdag horen bij de uitlening. En de uitlening wijst naar wie en welk boek, zodat je weet bij wie en bij welk boek ze horen."
+Elk gegeven in de tekst heeft nu een kaart: de stippellijnen zijn weg. Dat is mijn controle: staat er nog een stippellijn, dan heb ik iets gemist.
+Niet in deze les: hoe je de verwijzing "wie: Daan" precies opslaat.
+-->
+
+---
+clicks: 1
+---
+
+# Welk gegeven hoort bij het boek?
+
+Niet bij de uitlening.
+
+<Keuze :opties="['Uitleendatum', 'Titel', 'Terugbrengdatum', 'Naam van de lener']" :goed="1" />
+
+<!--
+CONTROLE 2 (0:23 tot 0:25). Wisbordjes, tegelijk omhoog. Doel 2.
+Goed: B. De titel verandert niet als iemand anders het boek leent.
+Wie A of C kiest, plakt een gegeven van de gebeurtenis op het voorwerp. Test: "Als Sam het boek morgen leent, blijft dit dan hetzelfde?"
+Wie D kiest, plakt iets van de persoon op het boek.
+Minder dan 80% goed: de test van de vorige slide nog twee keer hardop op andere gegevens.
+-->
+
+---
+clicks: 4
+---
+
+# Het doel bepaalt wat je nodig hebt
+
+<SituatieKaarten
+  tekst="‹a|Daan› leent ‹b|boek 207› uit de schoolbieb op ‹c|maandag›. Hij moet het ‹d|vrijdag› inleveren. De kaft is ‹e|gescheurd›."
+  :kaarten="[
+    { titel: 'Leerling', vanaf: 1, rijen: [{ k: 'naam', w: 'Daan', id: 'a' }] },
+    { titel: 'Boek', vanaf: 1, rijen: [{ k: 'nummer', w: '207', id: 'b', nodig: false }, { k: 'kaft', w: 'gescheurd', id: 'e', nodig: false }] },
+    { titel: 'Uitlening', vanaf: 1, rijen: [{ k: 'uitgeleend', w: 'maandag', id: 'c', nodig: false }, { k: 'inleveren', w: 'vrijdag', id: 'd' }, { k: 'wie', w: 'Daan' }, { k: 'welk boek', w: '207', nodig: false }, { k: 'terug op', w: '', mist: true }] },
+  ]"
+  :nodigAt="4" doel="Welke leerlingen zijn te laat?" />
+
+<!--
+UITLEG stap 3 en voordoen (0:25 tot 0:28). Eén nieuw idee: het doel bepaalt welke gegevens je nodig hebt.
+Alle gegevens staan er al; klik 4 laat het doel zien. Hardop: "Het doel is: welke leerlingen zijn te laat? Wat heb ik nodig? Wie het is: Daan. Tot wanneer hij het moest inleveren: vrijdag. Het boeknummer en de kaft heb ik hiervoor niet nodig. Ze zijn grijs."
+Dan: "Maar ik mis iets. Om te weten of hij te laat is, moet ik weten wanneer hij het terugbracht. Dat staat niet in de situatie. Ik zet een vraagteken: dat gegeven moet het systeem nog gaan vastleggen."
+Zo vind je ook gegevens die er nog niet zijn.
+Niet in deze les: of je alles wat in de situatie staat ook mag bewaren. Dat is een ander vraagstuk.
+-->
+
+---
+clicks: 1
+---
+
+# Je bestelt nieuwe banden voor lekke fietsen
+
+Welke twee gegevens heb je nodig?
+
+<Keuze :opties="['Fietsnummer en soort schade', 'Naam van de lener en klas', 'Tijd van uitlenen en terugbrengen', 'Klas en soort schade']" :goed="0" />
+
+<!--
+CONTROLE 3 (0:28 tot 0:30). Wisbordjes, tegelijk omhoog. Doel 3.
+Goed: A. Welke fiets, en wat is er kapot.
+Wie B of C kiest, kijkt niet naar het doel maar naar wat er in de situatie staat. Vraag: "Welke vraag beantwoordt de beheerder met dit gegeven?"
+Wie D kiest, heeft de helft goed: de klas hoort bij de lener, niet bij de schade.
+Minder dan 80% goed: de doelvraag "welke vraag beantwoordt dit gegeven?" nog twee keer hardop.
+-->
+
+---
+clicks: 2
+---
+
+# Samen: opdracht 2, Yara reserveert een zaal
+
+<SituatieKaarten
+  tekst="‹a|Yara› reserveert ‹b|zaal 2› voor ‹c|vrijdag 14:00›. Ze betaalt ‹d|15 euro›."
+  :kaarten="[
+    { titel: 'Persoon', vanaf: 1, rijen: [{ k: 'naam', w: 'Yara', id: 'a', nodig: false }] },
+    { titel: 'Zaal', vanaf: 1, rijen: [{ k: 'nummer', w: '2', id: 'b' }] },
+    { titel: 'Reservering', vanaf: 1, rijen: [{ k: 'voor', w: 'vrijdag 14:00', id: 'c' }, { k: 'prijs', w: '15 euro', id: 'd', nodig: false }, { k: 'door', w: 'Yara', nodig: false }, { k: 'zaal', w: '2' }] },
+  ]"
+  :nodigAt="2" doel="Welke zalen zijn vrijdag om 14:00 bezet?" />
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:35). Werkblad opdracht 2. Het antwoord staat verborgen tot de klik.
+Ik doe stap 1 voor: "Wie of wat komt voor? Yara, zaal 2, en de reservering."
+Wij doen stap 2: de klas zegt bij elk gegeven bij welk ding het hoort. Het bedrag? Bij de reservering.
+Jij doet stap 3 alleen: welke gegevens heb je nodig voor het doel "Welke zalen zijn vrijdag om 14:00 bezet?". Wisbordje: schrijf twee gegevens. Tegelijk omhoog.
+Klik 1: de drie kaarten. Klik 2: het doel en de gedimde gegevens. Goed: zaalnummer en "vrijdag 14:00".
+Minder dan 80% goed: eerst opdracht 2c samen, daarna pas zelfstandig.
+-->
+
+---
+
+# Nu jij: werk alleen verder
+
+- Havo: opdracht 3 en 4
+- Vwo: opdracht 3 en 5
+- Klaar? Opdracht 6
+
+<Timer :minuten="11" />
+
+<!--
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Alleen starten als controle 4 goed ging.
+Begroting: opdracht 3 ongeveer 5 minuten, opdracht 4 ongeveer 6 minuten, opdracht 5 ongeveer 8 minuten.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat niet af is: huiswerk.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Wat is bij het lenen van een boek de gebeurtenis, en welk gegeven hoort erbij?
+2. Waar hoort "kaft gescheurd" bij: leerling, boek of uitlening?
+3. Doel: weten wie te laat is. Noem één gegeven dat je nodig hebt.
+
+<!--
+EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Doelen 1, 2 en 3.
+Antwoorden: 1 de uitlening, met bijvoorbeeld de uitleendatum. 2 boek. 3 de inleverdatum (of de datum waarop het boek terugkwam).
+Ik sorteer de briefjes na de les op vraag 1. Bij veel foute antwoorden begin ik C3.1 met één extra situatie.
+-->
+
+---
+layout: end
+---
+
+# Eén kaart per ding
+
+Volgende les: dezelfde gegevens, andere vorm
+
+<!--
+AFSLUITING (0:49 tot 0:50). Vooruitblik op C3.1: elke kaart van vandaag is een dictionary, zoals in D1.17. Maar er zijn meer manieren om dezelfde gegevens in Python op te schrijven.
+-->

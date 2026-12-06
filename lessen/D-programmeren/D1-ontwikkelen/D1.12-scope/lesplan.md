@@ -7,6 +7,7 @@
 | **Eindtermen** | D1 (programmacomponenten ontwikkelen in een imperatieve taal, met abstractie en zo gestructureerd dat anderen ze kunnen begrijpen: functies die alleen via parameters en return met de rest van het programma praten) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken en een korte eigen instructie voor vwo |
 | **Duur** | 50 minuten |
+| **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | D1.11 Parameters en return |
 | **Volgende les** | D1.13 Lijsten: veel waarden onder één naam |
 | **Voorkennis** | variabelen als vakjes, eerst rechts uitrekenen en dan links bewaren, een waarde kopiëren maakt geen draadje tussen vakjes (D1.2); `NameError` bij een naam die Python niet kent (D1.2); functies definiëren en aanroepen, de bladwijzer (D1.10); parameters, argumenten, `return`, de aanroep wordt vervangen door de waarde, `print` tegenover `return` (D1.11); het spel "raad het getal" (D1.9, alleen in opdracht 7) |

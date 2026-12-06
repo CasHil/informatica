@@ -93,9 +93,9 @@ Eindtermen: **D1 Ontwikkelen** (programmacomponenten ontwikkelen in een imperati
 | D2.1 | [Code lezen: voorspel de uitvoer](lessen/D-programmeren/D2-inspecteren/D2.1-code-lezen/lesplan.md) | D2 | hv |
 | D2.2 | [Debuggen: soorten fouten en een aanpak](lessen/D-programmeren/D2-inspecteren/D2.2-debuggen/lesplan.md) | D2 | hv |
 | D2.3 | [Testen: testgevallen en randen](lessen/D-programmeren/D2-inspecteren/D2.3-testen/lesplan.md) | D2 | hv |
-| D2.4 | Andermans code aanpassen | D2 | hv |
-| D2.5 | Herschrijven: zelfde gedrag, betere code | D2 | hv |
-| D2.6 | Elkaars code beoordelen | D2, A3 | hv |
+| D2.4 | [Andermans code aanpassen](lessen/D-programmeren/D2-inspecteren/D2.4-andermans-code-aanpassen/lesplan.md) | D2 | hv |
+| D2.5 | [Herschrijven: zelfde gedrag, betere code](lessen/D-programmeren/D2-inspecteren/D2.5-herschrijven/lesplan.md) | D2 | hv |
+| D2.6 | [Elkaars code beoordelen](lessen/D-programmeren/D2-inspecteren/D2.6-elkaars-code-beoordelen/lesplan.md) | D2, A3 | hv |
 
 ### B: Grondslagen (havo 22 lessen, vwo 26)
 
@@ -103,32 +103,32 @@ Eindtermen: **B1 Algoritmen** (een oplossingsrichting uitwerken tot een algoritm
 
 | Code | Les | Eindtermen | Niveau |
 | --- | --- | --- | --- |
-| B1.1 | Wat is een algoritme? | B1 | hv |
-| B1.2 | Lineair zoeken | B1 | hv |
+| B1.1 | [Wat is een algoritme?](lessen/B-grondslagen/B1-algoritmen/B1.1-wat-is-een-algoritme/lesplan.md) | B1 | hv |
+| B1.2 | [Lineair zoeken](lessen/B-grondslagen/B1-algoritmen/B1.2-lineair-zoeken/lesplan.md) | B1 | hv |
 | B1.3 | [Binair zoeken](lessen/B-grondslagen/B1-algoritmen/B1.3-binair-zoeken/lesplan.md) | B1, D2 | hv |
-| B1.4 | Sorteren: waarom en hoe | B1 | hv |
-| B1.5 | Twee sorteeralgoritmen vergelijken | B1 | hv |
-| B1.6 | Verdeel en heers: merge sort | B1 | hv |
-| B1.7 | Efficiëntie: stappen tellen | B1 | hv |
-| B1.8 | Correctheid: klopt het altijd? | B1 | hv |
-| B1.9 | De kortste route: een algoritme op een graaf | B1, B2 | hv |
-| B1.10 | Groei vergelijken: van lineair tot exponentieel | B1 | v |
-| B2.1 | Rij of keten: array en gekoppelde lijst | B2 | hv |
-| B2.2 | Stapel en wachtrij | B2 | hv |
-| B2.3 | Bomen | B2 | hv |
-| B2.4 | Grafen | B2 | hv |
-| B2.5 | De juiste datastructuur kiezen | B2, C3 | hv |
-| B2.6 | De hashtabel: direct op de goede plek | B2 | v |
-| B3.1 | Toestanden en overgangen | B3 | hv |
-| B3.2 | Eindige automaten tekenen en lezen | B3 | hv |
-| B3.3 | Automaten die invoer herkennen | B3 | hv |
-| B3.4 | Van automaat naar programma | B3, D1 | hv |
-| B3.5 | Wat een eindige automaat niet kan | B3 | v |
-| B4.1 | Een taal met regels: wat is een grammatica? | B4 | hv |
-| B4.2 | Afleiden en ontleedbomen | B4 | hv |
-| B4.3 | Syntaxdiagrammen en BNF | B4 | hv |
-| B4.4 | Reguliere expressies | B4, B3 | hv |
-| B4.5 | Grammatica en automaat: twee kanten van één taal | B4, B3 | v |
+| B1.4 | [Sorteren: waarom en hoe](lessen/B-grondslagen/B1-algoritmen/B1.4-sorteren-waarom-en-hoe/lesplan.md) | B1 | hv |
+| B1.5 | [Twee sorteeralgoritmen vergelijken](lessen/B-grondslagen/B1-algoritmen/B1.5-twee-sorteeralgoritmen-vergelijken/lesplan.md) | B1 | hv |
+| B1.6 | [Verdeel en heers: merge sort](lessen/B-grondslagen/B1-algoritmen/B1.6-merge-sort/lesplan.md) | B1 | hv |
+| B1.7 | [Efficiëntie: stappen tellen](lessen/B-grondslagen/B1-algoritmen/B1.7-efficientie-stappen-tellen/lesplan.md) | B1 | hv |
+| B1.8 | [Correctheid: klopt het altijd?](lessen/B-grondslagen/B1-algoritmen/B1.8-correctheid/lesplan.md) | B1 | hv |
+| B1.9 | [De kortste route: een algoritme op een graaf](lessen/B-grondslagen/B1-algoritmen/B1.9-de-kortste-route/lesplan.md) | B1, B2 | hv |
+| B1.10 | [Groei vergelijken: van lineair tot exponentieel](lessen/B-grondslagen/B1-algoritmen/B1.10-groei-vergelijken/lesplan.md) | B1 | v |
+| B2.1 | [Rij of keten: array en gekoppelde lijst](lessen/B-grondslagen/B2-datastructuren/B2.1-rij-of-keten/lesplan.md) | B2 | hv |
+| B2.2 | [Stapel en wachtrij](lessen/B-grondslagen/B2-datastructuren/B2.2-stapel-en-wachtrij/lesplan.md) | B2 | hv |
+| B2.3 | [Bomen](lessen/B-grondslagen/B2-datastructuren/B2.3-bomen/lesplan.md) | B2 | hv |
+| B2.4 | [Grafen](lessen/B-grondslagen/B2-datastructuren/B2.4-grafen/lesplan.md) | B2 | hv |
+| B2.5 | [De juiste datastructuur kiezen](lessen/B-grondslagen/B2-datastructuren/B2.5-de-juiste-datastructuur-kiezen/lesplan.md) | B2, C3 | hv |
+| B2.6 | [De hashtabel: direct op de goede plek](lessen/B-grondslagen/B2-datastructuren/B2.6-de-hashtabel/lesplan.md) | B2 | v |
+| B3.1 | [Toestanden en overgangen](lessen/B-grondslagen/B3-automaten/B3.1-toestanden-en-overgangen/lesplan.md) | B3 | hv |
+| B3.2 | [Eindige automaten tekenen en lezen](lessen/B-grondslagen/B3-automaten/B3.2-eindige-automaten-tekenen-en-lezen/lesplan.md) | B3 | hv |
+| B3.3 | [Automaten die invoer herkennen](lessen/B-grondslagen/B3-automaten/B3.3-automaten-die-invoer-herkennen/lesplan.md) | B3 | hv |
+| B3.4 | [Van automaat naar programma](lessen/B-grondslagen/B3-automaten/B3.4-van-automaat-naar-programma/lesplan.md) | B3, D1 | hv |
+| B3.5 | [Wat een eindige automaat niet kan](lessen/B-grondslagen/B3-automaten/B3.5-wat-een-automaat-niet-kan/lesplan.md) | B3 | v |
+| B4.1 | [Een taal met regels: wat is een grammatica?](lessen/B-grondslagen/B4-grammaticas/B4.1-een-taal-met-regels/lesplan.md) | B4 | hv |
+| B4.2 | [Afleiden en ontleedbomen](lessen/B-grondslagen/B4-grammaticas/B4.2-afleiden-en-ontleedbomen/lesplan.md) | B4 | hv |
+| B4.3 | [Syntaxdiagrammen en BNF](lessen/B-grondslagen/B4-grammaticas/B4.3-syntaxdiagrammen-en-bnf/lesplan.md) | B4 | hv |
+| B4.4 | [Reguliere expressies](lessen/B-grondslagen/B4-grammaticas/B4.4-reguliere-expressies/lesplan.md) | B4, B3 | hv |
+| B4.5 | [Grammatica en automaat: twee kanten van één taal](lessen/B-grondslagen/B4-grammaticas/B4.5-grammatica-en-automaat/lesplan.md) | B4, B3 | v |
 
 ### C: Informatie (18 lessen)
 
@@ -136,24 +136,24 @@ Eindtermen: **C1 Doelstellingen** (doelen van informatie- en gegevensverwerking 
 
 | Code | Les | Eindtermen | Niveau |
 | --- | --- | --- | --- |
-| C1.1 | Gegevens, informatie en waarvoor je ze verwerkt | C1 | hv |
-| C2.1 | Welke gegevens zitten er in deze situatie? | C2, A6 | hv |
-| C3.1 | Dezelfde gegevens, andere vorm | C3 | hv |
-| C3.2 | Representaties vergelijken | C3, B2 | hv |
-| C4.1 | Tellen met twee cijfers | C4 | hv |
-| C4.2 | Hexadecimaal en omrekenen | C4 | hv |
-| C4.3 | Negatieve getallen en kommagetallen | C4 | hv |
-| C4.4 | Tekst: van ASCII tot Unicode | C4 | hv |
-| C4.5 | Beeld: pixels en kleur | C4 | hv |
-| C4.6 | Geluid: meten wat je hoort | C4 | hv |
-| C4.7 | Compressie: kleiner zonder verlies, en met | C4 | hv |
-| C4.8 | Fouten ontdekken en herstellen | C4 | hv |
-| C5.1 | Tabellen en hun verbanden | C5, C3 | hv |
-| C5.2 | Vragen stellen met SELECT en WHERE | C5 | hv |
-| C5.3 | Sorteren, tellen en groeperen | C5 | hv |
-| C5.4 | Tabellen combineren met JOIN | C5 | hv |
-| C5.5 | Practicum: van vraag naar query | C5, C1 | hv |
-| C5.6 | Gestructureerde data buiten de database: CSV, JSON, XML | C5, C3 | hv |
+| C1.1 | [Gegevens, informatie en waarvoor je ze verwerkt](lessen/C-informatie/C1-doelstellingen/C1.1-gegevens-informatie-en-doelen/lesplan.md) | C1 | hv |
+| C2.1 | [Welke gegevens zitten er in deze situatie?](lessen/C-informatie/C2-identificeren/C2.1-welke-gegevens-zitten-erin/lesplan.md) | C2, A6 | hv |
+| C3.1 | [Dezelfde gegevens, andere vorm](lessen/C-informatie/C3-representeren/C3.1-dezelfde-gegevens-andere-vorm/lesplan.md) | C3 | hv |
+| C3.2 | [Representaties vergelijken](lessen/C-informatie/C3-representeren/C3.2-representaties-vergelijken/lesplan.md) | C3, B2 | hv |
+| C4.1 | [Tellen met twee cijfers](lessen/C-informatie/C4-standaardrepresentaties/C4.1-tellen-met-twee-cijfers/lesplan.md) | C4 | hv |
+| C4.2 | [Hexadecimaal en omrekenen](lessen/C-informatie/C4-standaardrepresentaties/C4.2-hexadecimaal-en-omrekenen/lesplan.md) | C4 | hv |
+| C4.3 | [Negatieve getallen en kommagetallen](lessen/C-informatie/C4-standaardrepresentaties/C4.3-negatieve-getallen-en-kommagetallen/lesplan.md) | C4 | hv |
+| C4.4 | [Tekst: van ASCII tot Unicode](lessen/C-informatie/C4-standaardrepresentaties/C4.4-tekst-van-ascii-tot-unicode/lesplan.md) | C4 | hv |
+| C4.5 | [Beeld: pixels en kleur](lessen/C-informatie/C4-standaardrepresentaties/C4.5-beeld-pixels-en-kleur/lesplan.md) | C4 | hv |
+| C4.6 | [Geluid: meten wat je hoort](lessen/C-informatie/C4-standaardrepresentaties/C4.6-geluid-meten-wat-je-hoort/lesplan.md) | C4 | hv |
+| C4.7 | [Compressie: kleiner zonder verlies, en met](lessen/C-informatie/C4-standaardrepresentaties/C4.7-compressie/lesplan.md) | C4 | hv |
+| C4.8 | [Fouten ontdekken en herstellen](lessen/C-informatie/C4-standaardrepresentaties/C4.8-fouten-ontdekken-en-herstellen/lesplan.md) | C4 | hv |
+| C5.1 | [Tabellen en hun verbanden](lessen/C-informatie/C5-gestructureerde-data/C5.1-tabellen-en-verbanden/lesplan.md) | C5, C3 | hv |
+| C5.2 | [Vragen stellen met SELECT en WHERE](lessen/C-informatie/C5-gestructureerde-data/C5.2-select-en-where/lesplan.md) | C5 | hv |
+| C5.3 | [Sorteren, tellen en groeperen](lessen/C-informatie/C5-gestructureerde-data/C5.3-sorteren-tellen-groeperen/lesplan.md) | C5 | hv |
+| C5.4 | [Tabellen combineren met JOIN](lessen/C-informatie/C5-gestructureerde-data/C5.4-tabellen-combineren-met-join/lesplan.md) | C5 | hv |
+| C5.5 | [Practicum: van vraag naar query](lessen/C-informatie/C5-gestructureerde-data/C5.5-practicum-van-vraag-naar-query/lesplan.md) | C5, C1 | hv |
+| C5.6 | [Gestructureerde data buiten de database: CSV, JSON, XML](lessen/C-informatie/C5-gestructureerde-data/C5.6-csv-json-xml/lesplan.md) | C5, C3 | hv |
 
 ### E: Architectuur (12 lessen)
 
@@ -161,18 +161,18 @@ Eindtermen: **E1 Decompositie** (structuur en werking van digitale artefacten ui
 
 | Code | Les | Eindtermen | Niveau |
 | --- | --- | --- | --- |
-| E1.1 | Een computer in lagen | E1 | hv |
-| E1.2 | Processor en geheugen | E1 | hv |
-| E1.3 | Ophalen en uitvoeren: de processor stap voor stap | E1 | hv |
-| E1.4 | Het besturingssysteem | E1 | hv |
-| E1.5 | Van broncode naar machinecode | E1 | hv |
-| E1.6 | Hoe komt een bericht aan? Pakketjes en lagen | E1 | hv |
-| E1.7 | Het internet: adressen, namen en routes | E1 | hv |
-| E1.8 | Het web: client, server en HTTP | E1 | hv |
-| E1.9 | Een app ontleden in lagen | E1, A2 | hv |
-| E2.1 | Wat kan er misgaan? Bedreigingen | E2 | hv |
-| E2.2 | Versleuteling | E2 | hv |
-| E2.3 | Wachtwoorden, hashes en andere technische maatregelen | E2 | hv |
+| E1.1 | [Een computer in lagen](lessen/E-architectuur/E1-decompositie/E1.1-een-computer-in-lagen/lesplan.md) | E1 | hv |
+| E1.2 | [Processor en geheugen](lessen/E-architectuur/E1-decompositie/E1.2-processor-en-geheugen/lesplan.md) | E1 | hv |
+| E1.3 | [Ophalen en uitvoeren: de processor stap voor stap](lessen/E-architectuur/E1-decompositie/E1.3-ophalen-en-uitvoeren/lesplan.md) | E1 | hv |
+| E1.4 | [Het besturingssysteem](lessen/E-architectuur/E1-decompositie/E1.4-het-besturingssysteem/lesplan.md) | E1 | hv |
+| E1.5 | [Van broncode naar machinecode](lessen/E-architectuur/E1-decompositie/E1.5-van-broncode-naar-machinecode/lesplan.md) | E1 | hv |
+| E1.6 | [Hoe komt een bericht aan? Pakketjes en lagen](lessen/E-architectuur/E1-decompositie/E1.6-pakketjes-en-lagen/lesplan.md) | E1 | hv |
+| E1.7 | [Het internet: adressen, namen en routes](lessen/E-architectuur/E1-decompositie/E1.7-adressen-namen-en-routes/lesplan.md) | E1 | hv |
+| E1.8 | [Het web: client, server en HTTP](lessen/E-architectuur/E1-decompositie/E1.8-het-web-client-server-http/lesplan.md) | E1 | hv |
+| E1.9 | [Een app ontleden in lagen](lessen/E-architectuur/E1-decompositie/E1.9-een-app-ontleden-in-lagen/lesplan.md) | E1, A2 | hv |
+| E2.1 | [Wat kan er misgaan? Bedreigingen](lessen/E-architectuur/E2-security/E2.1-wat-kan-er-misgaan/lesplan.md) | E2 | hv |
+| E2.2 | [Versleuteling](lessen/E-architectuur/E2-security/E2.2-versleuteling/lesplan.md) | E2 | hv |
+| E2.3 | [Wachtwoorden, hashes en andere technische maatregelen](lessen/E-architectuur/E2-security/E2.3-wachtwoorden-hashes-maatregelen/lesplan.md) | E2 | hv |
 
 ### F: Interactie (10 lessen)
 
@@ -180,16 +180,16 @@ Eindtermen: **F1 Usability** (gebruikersinterfaces evalueren met heuristieken en
 
 | Code | Les | Eindtermen | Niveau |
 | --- | --- | --- | --- |
-| F1.1 | Goed en slecht ontwerp herkennen | F1 | hv |
-| F1.2 | Tien vuistregels voor een interface | F1 | hv |
-| F1.3 | Een interface beoordelen en verbeteren | F1, A1 | hv |
-| F2.1 | Hoe techniek ons contact veranderde | F2 | hv |
-| F2.2 | Aandacht, algoritmen en sociale media | F2, A4 | hv |
-| F3.1 | Wat weten ze van jou? | F3 | hv |
-| F3.2 | Jouw rechten: de AVG | F3 | hv |
-| F3.3 | Gemak tegen vrijheid: een dilemma | F3, A4 | hv (vwo: ethische analyse) |
-| F4.1 | De mens als zwakke plek: social engineering | F4 | hv |
-| F4.2 | Afspraken en gewoontes als beveiliging | F4, E2 | hv |
+| F1.1 | [Goed en slecht ontwerp herkennen](lessen/F-interactie/F1-usability/F1.1-goed-en-slecht-ontwerp/lesplan.md) | F1 | hv |
+| F1.2 | [Tien vuistregels voor een interface](lessen/F-interactie/F1-usability/F1.2-tien-vuistregels/lesplan.md) | F1 | hv |
+| F1.3 | [Een interface beoordelen en verbeteren](lessen/F-interactie/F1-usability/F1.3-interface-beoordelen/lesplan.md) | F1, A1 | hv |
+| F2.1 | [Hoe techniek ons contact veranderde](lessen/F-interactie/F2-maatschappelijke-aspecten/F2.1-hoe-techniek-ons-contact-veranderde/lesplan.md) | F2 | hv |
+| F2.2 | [Aandacht, algoritmen en sociale media](lessen/F-interactie/F2-maatschappelijke-aspecten/F2.2-aandacht-algoritmen-en-sociale-media/lesplan.md) | F2, A4 | hv |
+| F3.1 | [Wat weten ze van jou?](lessen/F-interactie/F3-privacy/F3.1-wat-weten-ze-van-jou/lesplan.md) | F3 | hv |
+| F3.2 | [Jouw rechten: de AVG](lessen/F-interactie/F3-privacy/F3.2-jouw-rechten-de-avg/lesplan.md) | F3 | hv |
+| F3.3 | [Gemak tegen vrijheid: een dilemma](lessen/F-interactie/F3-privacy/F3.3-gemak-tegen-vrijheid/lesplan.md) | F3, A4 | hv (vwo: ethische analyse) |
+| F4.1 | [De mens als zwakke plek: social engineering](lessen/F-interactie/F4-security/F4.1-de-mens-als-zwakke-plek/lesplan.md) | F4 | hv |
+| F4.2 | [Afspraken en gewoontes als beveiliging](lessen/F-interactie/F4-security/F4.2-afspraken-en-gewoontes/lesplan.md) | F4, E2 | hv |
 
 ### P: Eindproject kern (12 lessen)
 

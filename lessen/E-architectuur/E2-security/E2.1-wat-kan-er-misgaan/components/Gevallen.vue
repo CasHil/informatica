@@ -1,0 +1,153 @@
+<script setup lang="ts">
+/**
+ * Zes gevallen waarin iets misging, in drie stadia die elk één klik verder zijn.
+ * Stadium 0: door elkaar. 1: in drie groepen. 2: groepen met hun naam
+ * (vertrouwelijkheid, integriteit, beschikbaarheid). 3: dezelfde kaartjes op de drie lagen.
+ * 4: de lege vakjes tonen een vraagteken. 5: de lege vakjes krijgen een voorbeeld.
+ *
+ * Het beeld hangt alleen af van het stadium, dus terug klikken en springen werkt.
+ * `begin` is het stadium bij klik 0; de slide krijgt `clicks:` gelijk aan het aantal
+ * stadia dat nog volgt. Slide A: begin 0, clicks 2. Slide B: begin 2, clicks 3.
+ */
+import { computed } from 'vue'
+import { useSlideContext } from '@slidev/client'
+
+const props = withDefaults(defineProps<{ begin?: number }>(), { begin: 0 })
+
+type Eig = 0 | 1 | 2 // 0 vertrouwelijkheid, 1 integriteit, 2 beschikbaarheid
+type Laag = 0 | 1 | 2 // 0 toepassingslaag, 1 logische laag, 2 fysieke laag
+
+interface Kaart { tekst: string; eig: Eig; laag: Laag; volg: number; leeg?: boolean }
+
+/** `volg` is de plek in het eerste, door elkaar gegooide beeld (0 tot en met 5). */
+const kaarten: Kaart[] = [
+  { tekst: 'Een vinder leest de klaslijst op een usb-stick', eig: 0, laag: 2, volg: 4 },
+  { tekst: 'Op open wifi ziet een vreemde Noors sites', eig: 0, laag: 1, volg: 1 },
+  { tekst: 'Een 4 wordt een 8 in het cijferprogramma', eig: 1, laag: 0, volg: 3 },
+  { tekst: 'Een trui kost 1 euro in plaats van 49', eig: 1, laag: 0, volg: 0 },
+  { tekst: 'Na een lekkage doet de server niet meer mee', eig: 2, laag: 2, volg: 2 },
+  { tekst: 'De ticketsite valt om: te veel bezoekers', eig: 2, laag: 1, volg: 5 },
+  { tekst: 'Een vreemde prikt een eigen stick in de kassa', eig: 1, laag: 2, volg: 6, leeg: true },
+  { tekst: 'Een pakketje wordt onderweg veranderd', eig: 1, laag: 1, volg: 7, leeg: true },
+  { tekst: 'Door een fout ziet Sam andermans gegevens', eig: 0, laag: 0, volg: 8, leeg: true },
+  { tekst: 'Een fout in de app laat hem steeds vastlopen', eig: 2, laag: 0, volg: 9, leeg: true },
+]
+
+const koppen = [
+  { naam: 'vertrouwelijkheid', sub: 'geheim blijven' },
+  { naam: 'integriteit', sub: 'juist en onveranderd' },
+  { naam: 'beschikbaarheid', sub: 'erbij kunnen' },
+]
+const lagen = ['toepassingslaag', 'logische laag', 'fysieke laag']
+
+const { $clicks } = useSlideContext()
+const stadium = computed(() => Math.min(5, props.begin + ($clicks.value ?? 0)))
+
+const KAART_H = 52
+const KOP_H = 62
+const RIJ_H = 110
+
+/** Hoeveelste kaart binnen hetzelfde vak (twee kaartjes delen één vak). */
+function binnenVak(k: Kaart, vak: (x: Kaart) => string) {
+  return kaarten.filter(x => !x.leeg && vak(x) === vak(k) && kaarten.indexOf(x) < kaarten.indexOf(k)).length
+}
+
+function stijl(k: Kaart) {
+  const s = stadium.value
+  if (k.leeg) {
+    const zichtbaar = s >= 4
+    const x = 160 + k.eig * 240
+    const y = KOP_H + k.laag * RIJ_H
+    return { left: `${x}px`, top: `${y}px`, width: '230px', height: `${KAART_H}px`, opacity: zichtbaar ? 1 : 0 }
+  }
+  if (s === 0) {
+    const i = k.volg
+    return { left: `${(i % 3) * 300}px`, top: `${20 + Math.floor(i / 3) * 90}px`, width: '280px', height: `${KAART_H}px`, opacity: 1 }
+  }
+  if (s <= 2) {
+    const n = binnenVak(k, x => String(x.eig))
+    return { left: `${k.eig * 300}px`, top: `${KOP_H + n * 66}px`, width: '280px', height: `${KAART_H}px`, opacity: 1 }
+  }
+  const n = binnenVak(k, x => `${x.eig}-${x.laag}`)
+  return { left: `${160 + k.eig * 240}px`, top: `${KOP_H + k.laag * RIJ_H + n * (KAART_H + 4)}px`, width: '230px', height: `${KAART_H}px`, opacity: 1 }
+}
+
+function kopStijl(i: number) {
+  const s = stadium.value
+  const x = s >= 3 ? 160 + i * 240 : i * 300
+  return { left: `${x}px`, width: s >= 3 ? '230px' : '280px', opacity: s >= 2 ? 1 : 0 }
+}
+</script>
+
+<template>
+  <div class="gv" :style="{ height: `${KOP_H + 3 * RIJ_H}px` }">
+    <div v-for="(kop, i) in koppen" :key="kop.naam" class="gv-kop" :style="kopStijl(i)">
+      <b>{{ kop.naam }}</b>
+      <span>{{ kop.sub }}</span>
+    </div>
+    <div
+      v-for="(l, i) in lagen"
+      :key="l"
+      class="gv-laag"
+      :style="{ top: `${KOP_H + i * RIJ_H}px`, opacity: stadium >= 3 ? 1 : 0 }"
+    >
+      {{ l }}
+    </div>
+    <div
+      v-for="(k, i) in kaarten"
+      :key="i"
+      class="gv-kaart"
+      :class="{ 'is-leeg': k.leeg, 'is-vraag': k.leeg && stadium === 4 }"
+      :style="stijl(k)"
+    >
+      <span v-if="k.leeg && stadium === 4" class="gv-vraagteken">?</span>
+      <span v-else>{{ k.tekst }}</span>
+    </div>
+  </div>
+</template>
+
+<style>
+.gv { position: relative; width: 880px; margin-top: 6px; }
+.gv-kop {
+  position: absolute;
+  top: 0;
+  height: 56px;
+  display: flex;
+  flex-direction: column;
+  transition: left 0.6s cubic-bezier(0.65, 0, 0.35, 1), width 0.6s ease, opacity 0.4s ease;
+}
+.gv-kop b { font-size: 23px; color: var(--c-forest); line-height: 1.15; }
+.gv-kop span { font-size: 18px; color: var(--c-moss); line-height: 1.2; }
+.gv-laag {
+  position: absolute;
+  left: 0;
+  width: 150px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--c-forest);
+  transition: opacity 0.4s ease;
+}
+.gv-kaart {
+  position: absolute;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  padding: 4px 10px;
+  background: var(--c-sage);
+  color: var(--c-ink);
+  border-radius: var(--r-sm);
+  font-size: 18px;
+  line-height: 1.2;
+  transition: left 0.7s cubic-bezier(0.65, 0, 0.35, 1), top 0.7s cubic-bezier(0.65, 0, 0.35, 1),
+    width 0.7s ease, opacity 0.4s ease;
+}
+.gv-kaart.is-leeg {
+  background: transparent;
+  box-shadow: inset 0 0 0 2px var(--c-moss);
+}
+.gv-kaart.is-vraag { justify-content: center; }
+.gv-vraagteken { font-size: 30px; font-weight: 900; color: var(--c-moss); }
+</style>

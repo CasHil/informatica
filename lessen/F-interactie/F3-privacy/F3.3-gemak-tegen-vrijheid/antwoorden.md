@@ -1,0 +1,81 @@
+# Antwoorden F3.3: Gemak tegen vrijheid, een dilemma
+
+Bronnen: AVG (Verordening (EU) 2016/679), UAVG, AI-verordening (Verordening (EU) 2024/1689), autoriteitpersoonsgegevens.nl. nakijken: de wettelijke verwijzingen zijn uit het geheugen opgeschreven, ik kon de bronnen niet openen. Het leerwerk (opdracht 1 tot en met 6) hangt er niet van af.
+
+## Opdracht 1
+
+Geen goed of fout. Verwacht dat de klas verspreid stopt: weinigen bij stap 1, meer bij 2 en 3, de meeste bij 4 en 5. Goed antwoord op de slotvraag noemt wat de leerling inlevert (je gezicht, wie je bent, met wie je loopt) of wat hij wint (geen pasje, veiligheid). Het gaat om het inzicht dat dezelfde feiten verschillende grenzen opleveren.
+
+## Opdracht 2
+
+| belanghebbende | waarde | argument | voor/tegen |
+| --- | --- | --- | --- |
+| De ouders | zorg of veiligheid | De deur is goed, want ze weten dat hun kind is aangekomen. | voor |
+| De leverancier | winst | De deur is goed, want de school betaalt voor het systeem. Of tegen: het bedrijf krijgt veel gezichtsgegevens, dus bij een lek is de schade groot. | voor (of tegen, met reden) |
+
+Een argument met "want" en een reden is goed, ook als de klas het oneens is over de uitkomst. Let op: de leverancier is een belanghebbende met een eigen belang; dat is geen fout van de leerling.
+
+## Opdracht 3
+
+**a.** Voorbeeld:
+
+| belanghebbende | waarde |
+| --- | --- |
+| De leerling | vrijheid en privacy |
+| De ouders | zorg (weten dat hun kind veilig is) |
+| De mentor | zorg en overzicht (zien wie ontbreekt) |
+
+Ook goed: de school (veiligheid), de leverancier van de app (winst).
+
+**b.** Voor: "De app is goed, want ouders weten dat hun kind veilig is aangekomen." Tegen: "De app is slecht, want je wordt de hele dag gevolgd, ook als je niets verkeerds doet." Elke andere bewering met een reden is goed.
+
+**c.** Voorbeelden van goede voorwaarden: alleen op het schoolterrein; alleen in schooltijd; de leerling kan het uitzetten (nee kunnen zeggen); gegevens na 24 uur wissen (minder ingrijpend); alleen met toestemming van de leerling. Geen voorwaarde: "het mag niet" of "ouders betalen". Bij de vraag hoort bijvoorbeeld: "alleen op het schoolterrein" beantwoordt "is het nodig?" (buiten school is het niet nodig voor het doel); "uitzetten" beantwoordt "kan ik nee zeggen?"; "gegevens wissen" beantwoordt "minder ingrijpend?".
+
+## Opdracht 4 (havo)
+
+Eigen keuze; het gaat om de onderbouwing. Een goed antwoord heeft:
+
+- **a.** Een keuze (invoeren, niet, of met voorwaarden).
+- **b.** Een argument met "want".
+- **c.** Een tegenargument van een andere belanghebbende (niet van jezelf).
+- **d.** Een antwoord op dat tegenargument. Het mag de gebruikte voorwaarde zijn: "daarom stel ik de voorwaarde dat het alleen op het schoolterrein werkt".
+- **e.** Minstens twee voorwaarden, bijvoorbeeld uit 3c.
+
+Veelgemaakte fout: de leerling kiest "niet invoeren" en noemt het tegenargument van zijn eigen kant. Vraag dan: "Wie zou het niet met je eens zijn, en waarom?"
+
+## Opdracht 5 (vwo)
+
+**a.** Voorbeeld voor de camera's in de gangen:
+
+| lens | mogelijke analyse | uitkomst |
+| --- | --- | --- |
+| Gevolgen | Voordeel: bij een ontruiming of incident is snel te zien waar iedereen is. Nadeel: alle leerlingen worden elke dag gevolgd; ze zien met wie je loopt; sommigen gaan zich anders gedragen. Het voordeel komt zelden voor, het nadeel elke dag. | nee, of alleen zonder opslag en zonder gezichten |
+| Plichten en rechten | Leerlingen hebben recht op privacy en vrije omgang. De school heeft een zorgplicht voor veiligheid, maar die eist niet dat iedereen voortdurend wordt gevolgd. | nee (de zorgplicht rechtvaardigt dit niet) |
+| Deugden | Een school die vertrouwen wil geven en zorgzaam is, volgt leerlingen niet in elke gang. Permanent volgen toont wantrouwen. | nee, of het hangt af van hoe de school het uitlegt en begrenst |
+
+Andere goede uitkomsten tellen mee als ze een reden noemen. Een leerling kan bij "gevolgen" ook "ja" kiezen als er veel incidenten zijn; dan moet hij dat met cijfers of een voorbeeld onderbouwen.
+
+**b.** Goed antwoord: noemt of de lenzen tot dezelfde uitkomst leiden en waarom niet. Voorbeeld: "Gevolgen kan ja zeggen als er veel incidenten zijn, plichten en rechten blijft nee zeggen omdat een recht niet wegvalt door een groter voordeel. Ik vind rechten het zwaarst, want dan hangt privacy niet af van een rekensom." Een leerling die één lens kiest en de keuze onderbouwt, heeft het goed.
+
+**c.** Wat de wet toestaat is niet hetzelfde als wat goed is. Voorbeeld met de gevolgen-lens: "Een wet kan iets toestaan wat tot veel schade leidt." Met de deugden-lens: "Een eerlijke school doet meer dan het minimum." Met plichten en rechten: "De wet kan een recht inperken dat je toch zou moeten beschermen."
+
+**d.** Voorbeelden van vragen: Wie heeft hier nadeel van? Zou ik het goed vinden als dit bij mij gebeurde? Is er een regel of wet die dit verbiedt (nakijken: de AI-verordening verbiedt emoties afleiden op school, behalve om medische of veiligheidsredenen, art. 5 lid 1 onder f)? Wat doe je als de antwoorden niet bevallen: uitleggen waarom je het niet wilt, een alternatief voorstellen, of het niet bouwen. Het gaat om het eigen handelen: een leerling die "dat is mijn baan niet" schrijft, mist het punt van A4.
+
+## Opdracht 6
+
+Geen vaste antwoorden. Een goed antwoord noemt twee belanghebbenden met waarde (bijvoorbeeld de kantine: gemak en snelheid; de leerling: privacy), een argument voor en een tegen met "want" (tegen: je gezicht is geen wachtwoord), een keuze en minstens één voorwaarde (bijvoorbeeld: ook met een pas kunnen betalen, gegevens niet langer bewaren dan nodig). Vwo: bij twee lenzen noemt de leerling of ze hetzelfde antwoord geven.
+
+## Exit-ticket
+
+1. Bijvoorbeeld school (veiligheid) en leerling (privacy); ook ouders (zorg) of leverancier (winst).
+2. Voor: vreemden komen er niet in, want de deur kent alleen leerlingen. Tegen: een gelekt gezicht kun je niet vervangen. Een argument heeft altijd een reden.
+3. Een keuze met een reden en een voorwaarde (alleen een pasje, alleen met toestemming, gegevens snel wissen). Vwo noemt ook de lens.
+4. Eigen antwoord; sorteer op vraag 2.
+
+## Veelgemaakte fouten
+
+- Een mening zonder reden als argument.
+- "Voor" hoort bij veiligheid en "tegen" bij privacy: ook een leerling kan veiligheid willen.
+- Een voorwaarde noemen die eigenlijk "nee" is.
+- Wat de wet toestaat gelijkstellen aan wat goed is.
+- Vwo: de drie lenzen als drie keer hetzelfde antwoord invullen.

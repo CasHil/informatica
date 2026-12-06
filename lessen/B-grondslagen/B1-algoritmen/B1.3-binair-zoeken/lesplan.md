@@ -7,6 +7,7 @@
 | **Eindtermen** | B1 (standaardalgoritme herkennen en gebruiken, efficiëntie onderzoeken), D2 (programmacode lezen en aanpassen) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
+| **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | B1.2 Lineair zoeken |
 | **Volgende les** | B1.4 Sorteren: waarom en hoe |
 | **Voorkennis** | lijsten en indexen (D1.13), `while` (D1.7), functies met return (D1.10, D1.11), lineair zoeken dat de hele lijst afloopt en het begrip "ergste geval" (B1.2) |
@@ -15,9 +16,9 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. binair zoeken met de hand uitvoeren op een gesorteerde lijst van hoogstens 15 items, en per ronde `laag`, `hoog` en `midden` noteren;
+1. binair zoeken met de hand uitvoeren op een gesorteerde lijst van hoogstens 15 elementen, en per ronde `laag`, `hoog` en `midden` noteren;
 2. in eigen woorden uitleggen waarom binair zoeken alleen werkt op een gesorteerde lijst;
-3. voor een lijst van n items het grootste aantal vergelijkingen voorspellen door te halveren (vwo: met ⌊log₂ n⌋ + 1), en dat vergelijken met lineair zoeken.
+3. voor een lijst van n elementen het grootste aantal vergelijkingen voorspellen door te halveren (vwo: met ⌊log₂ n⌋ + 1), en dat vergelijken met lineair zoeken.
 
 Waarom dit ertoe doet: bijna elke zoekfunctie in een app, database of zoekmachine leunt op dit idee. Het is ook het eerste algoritme waarbij leerlingen zien dat een slimmer idee meer oplevert dan een snellere computer.
 
@@ -43,7 +44,7 @@ Loopt de les uit: sla 8 miljard op slide 13 over en kort het zelfstandig werken 
 
 ## Voorkennis activeren
 
-**Slide 2, 4 minuten.** Eén ophaalvraag uit B1.2: hoeveel vergelijkingen kost lineair zoeken in 1000 items in het ergste geval? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
+**Slide 2, 4 minuten.** Eén ophaalvraag uit B1.2: hoeveel vergelijkingen kost lineair zoeken in 1000 elementen in het ergste geval? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
 
 - Goed antwoord: C (1000).
 - Wie B (500) kiest, denkt aan het gemiddelde geval. Benoem het verschil tussen gemiddeld en ergste geval.
@@ -154,7 +155,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 4a 
 **Slide 16, 4 minuten.** Drie vragen op een briefje, naam erop, inleveren bij de deur:
 
 1. Waarom moet de lijst gesorteerd zijn? (doel 2)
-2. Een lijst heeft 100 items. Hoeveel vergelijkingen hoogstens? (doel 3, antwoord: 7)
+2. Een lijst heeft 100 elementen. Hoeveel vergelijkingen hoogstens? (doel 3, antwoord: 7)
 3. Wat snap je nog niet helemaal?
 
 Na de les sorteer ik de briefjes op vraag 2. Dat bepaalt de start van B1.4: bij veel foute antwoorden begin ik daar met één extra halveeropgave.

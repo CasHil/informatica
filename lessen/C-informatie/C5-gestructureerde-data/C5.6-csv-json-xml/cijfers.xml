@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<leerlingen>
+  <leerling>
+    <voornaam>Sam</voornaam>
+    <klas>4H</klas>
+    <cijfers>
+      <cijfer vak="Wiskunde">6.5</cijfer>
+      <cijfer vak="Engels">7.0</cijfer>
+      <cijfer vak="Informatica">8.0</cijfer>
+      <cijfer vak="Wiskunde">7.5</cijfer>
+    </cijfers>
+  </leerling>
+  <leerling>
+    <voornaam>Noor</voornaam>
+    <klas>4V</klas>
+    <cijfers>
+      <cijfer vak="Wiskunde">8.5</cijfer>
+      <cijfer vak="Engels">9.0</cijfer>
+      <cijfer vak="Informatica">7.5</cijfer>
+      <cijfer vak="Informatica">8.5</cijfer>
+    </cijfers>
+  </leerling>
+  <leerling>
+    <voornaam>Daan</voornaam>
+    <klas>4H</klas>
+    <cijfers>
+      <cijfer vak="Wiskunde">4.5</cijfer>
+      <cijfer vak="Engels">6.0</cijfer>
+      <cijfer vak="Informatica">7.0</cijfer>
+      <cijfer vak="Wiskunde">6.0</cijfer>
+    </cijfers>
+  </leerling>
+  <leerling>
+    <voornaam>Yara</voornaam>
+    <klas>4V</klas>
+    <cijfers>
+      <cijfer vak="Wiskunde">7.5</cijfer>
+      <cijfer vak="Informatica">9.5</cijfer>
+    </cijfers>
+  </leerling>
+  <leerling>
+    <voornaam>Milan</voornaam>
+    <klas>4H</klas>
+    <cijfers>
+      <cijfer vak="Wiskunde">5.0</cijfer>
+      <cijfer vak="Engels">5.5</cijfer>
+      <cijfer vak="Informatica">6.5</cijfer>
+      <cijfer vak="Wiskunde">5.5</cijfer>
+    </cijfers>
+  </leerling>
+  <leerling>
+    <voornaam>Lotte</voornaam>
+    <klas>4V</klas>
+    <cijfers>
+      <cijfer vak="Wiskunde">9.0</cijfer>
+      <cijfer vak="Engels">8.0</cijfer>
+      <cijfer vak="Wiskunde">8.0</cijfer>
+    </cijfers>
+  </leerling>
+  <leerling>
+    <voornaam>Ravi</voornaam>
+    <klas>4H</klas>
+    <cijfers>
+      <cijfer vak="Engels">4.0</cijfer>
+      <cijfer vak="Informatica">6.0</cijfer>
+      <cijfer vak="Informatica">5.0</cijfer>
+    </cijfers>
+  </leerling>
+  <leerling>
+    <voornaam>Fenna</voornaam>
+    <klas>4V</klas>
+    <cijfers />
+  </leerling>
+</leerlingen>

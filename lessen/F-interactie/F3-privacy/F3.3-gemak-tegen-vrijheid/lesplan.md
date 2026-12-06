@@ -1,0 +1,179 @@
+# Lesplan F3.3: Gemak tegen vrijheid, een dilemma
+
+| | |
+| --- | --- |
+| **Code** | F3.3 |
+| **Domein** | F Interactie, subdomein F3 Privacy; A Vaardigheden, A4 ethisch handelen |
+| **Eindtermen** | F3 (redeneren over de gevolgen voor persoonlijke vrijheid), A4 (ethisch handelen; vwo: het eigen handelen kritisch analyseren aan de hand van ethische dilemma's) |
+| **Niveau** | havo en vwo; vwo voegt een ethische analyse met drie lenzen toe |
+| **Duur** | 50 minuten |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Vorige les** | F3.2 Jouw rechten: de AVG |
+| **Volgende les** | F4.1 De mens als zwakke plek: social engineering |
+| **Voorkennis** | profiel en "een nummer zonder naam kan herleidbaar zijn" ([F3.1](../F3.1-wat-weten-ze-van-jou/lesplan.md)); persoonsgegeven, grondslag, toestemming en de rechten uit de AVG ([F3.2](../F3.2-jouw-rechten-de-avg/lesplan.md)) |
+
+**Aanname:** F3.1 en F3.2 zijn gegeven. F3.2 sloot af met de vraag "Mag de school je gezicht scannen?" en beloofde in F3.3 een dilemma waarin gemak en vrijheid worden gewogen; deze les lost dat in. F3.1 (opdracht 4e) en F3.2 (opdracht 5) gaven al een voorproef van het afwegen. De les is op papier, zonder computer. De school (het Lindehof), het systeem en alle personen zijn verzonnen. Ik leun niet op F2.2 en F4.1.
+
+## Leerdoelen
+
+Aan het eind van deze les kan de leerling:
+
+1. in een dilemma de belanghebbenden noemen en bij elk de waarde die hij belangrijk vindt;
+2. bij een maatregel een argument voor en een argument tegen geven, en een voorwaarde bedenken die het dilemma kleiner maakt;
+3. een eigen keuze onderbouwen met een argument en het sterkste tegenargument (vwo: ook de keuze langs drie ethische lenzen bekijken).
+
+Waarom dit ertoe doet: de wet zegt wat mag, niet wat goed is. Wie later een systeem bouwt of kiest, moet kunnen uitleggen wie er wint, wie er inlevert en waarom dat te verantwoorden is.
+
+De doelen komen op slide 6, na het trapspel. Dat is bewust: de leerlingen merken eerst zelf dat klasgenoten bij dezelfde feiten een andere grens trekken. Daarna krijgt het een naam.
+
+## Lesverloop in één oogopslag
+
+| Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
+| --- | --- | --- | --- | --- |
+| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over F3.2, wisbordjes | Schrijft een letter, steekt op |
+| 0:03 | Ontdekken | 3, 4, 5 | Laat vijf treden van een slimme deur zien | Kiest per trede ja of nee, ziet waar de klas stopt |
+| 0:12 | Leerdoelen | 6 | Benoemt de doelen en het waarom | Luistert |
+| 0:13 | Uitleg stap 1 en controle 1 | 7, 8 | Belanghebbenden en waarden | Kiest de waarde |
+| 0:17 | Voordoen, stap 2 en controle 2 | 9, 10 | Denkt hardop: voor en tegen | Kijkt, kiest het argument |
+| 0:22 | Uitleg stap 3 en controle 3 | 11, 12 | Drie vragen die het dilemma kleiner maken | Kiest de vraag |
+| 0:26 | Uitleg stap 4 en controle 4 | 13, 14 | Drie ethische lenzen | Kiest de lens |
+| 0:30 | Begeleide inoefening, controle 5 | 15 | Ik doe, wij doen, jij doet met de schoolapp | Werkblad opdracht 3 |
+| 0:36 | Zelfstandig werken | 16 | Loopt rond | Werkblad, eigen route |
+| 0:45 | Afsluiting | 17, 18 | Exit-ticket, vooruitblik | Vult briefje in |
+
+Tijd: 3 + 9 + 1 + 4 + 5 + 4 + 4 + 6 + 9 + 4 + 1 = 50 minuten.
+
+Loopt de les uit: sla stap 4 (slide 13 en 14, de lenzen) over en geef ze alleen aan vwo bij opdracht 5 op papier uit; havo merkt er niets van. Daarna vervalt de rest van opdracht 3. Sla het exit-ticket nooit over.
+
+## Voorkennis activeren
+
+**Slide 2, 3 minuten.** Eén ophaalvraag uit F3.2: "Hoe heet de reden die een bedrijf nodig heeft om gegevens te gebruiken?" Iedereen schrijft een letter, op mijn teken steken ze tegelijk op.
+
+- Goed antwoord: C (grondslag).
+- Wie A kiest (toestemming), noemt één van de redenen: dat is de meest gemaakte fout uit F3.2. Zeg: "Toestemming is één grondslag, naast een overeenkomst en een wet."
+- Wie B kiest (rectificatie), noemt een recht, geen reden.
+- Wie D kiest (profiel), haalt F3.1 erbij: dat is wat je afleidt.
+
+Zijn de exit-tickets van F3.2 slecht uitgevallen op vraag 2, dan gebruik ik deze vraag als het extra voorbeeld dat F3.2 beloofde. Daarna: "Een bedrijf mag iets omdat het een reden heeft. Is het dan ook goed?" Twee antwoorden, niet beantwoorden: dat komt straks.
+
+## Uitleg in kleine stappen
+
+| Stap | Slide | Het ene nieuwe idee | Wat er niet bij komt |
+| --- | --- | --- | --- |
+| 0 | 3, 4, 5 | Bij dezelfde feiten trekt de een de grens elders: een dilemma (zelf ontdekt) | Wie gelijk heeft |
+| 1 | 7, 8 | Belanghebbende en de waarde achter wat hij wil | Alle waarden, een volledige lijst |
+| 2 | 9, 10 | Een argument is een bewering met een reden, en hoort bij iemand | Weerleggen en tegenargumenten ordenen |
+| 3 | 11, 12 | Drie vragen maken een dilemma kleiner: nodig, minder ingrijpend, nee kunnen zeggen | Een volledige juridische toets |
+| 4 | 13, 14 | Drie lenzen: gevolgen, plichten en rechten, deugden | De namen van de stromingen |
+
+**Ontdekken (slide 3 tot en met 5, 9 minuten).**
+
+1. Slide 3: "Het Lindehof (verzonnen) wil een slimme deur. Ik laat vijf stappen zien. Bij elke stap schrijf je J (doe ik mee) of N (stop ik hier) op je werkblad bij opdracht 1." Eerst schrijven, dan kijken.
+2. Slide 4, klik 0 tot en met 4: ik laat steeds één trede erbij komen. Na elke trede schrijven ze J of N, steken het wisbordje op, en ik tel de N's op het bord (een staafje per trede). Per trede ongeveer een minuut.
+3. Ik laat ze niet discussiëren tot alle vijf getoond zijn. Daarna: "Waar stopte de eerste? Waar de laatste? Dezelfde feiten, andere grens. Hoe kan dat?" Twee of drie antwoorden: ze noemen zelf privacy, veiligheid, vertrouwen.
+4. Slide 5: "Dit is een dilemma: twee goede dingen botsen." Het woord komt pas nu.
+
+Ik zeg tot slide 5 niets over belanghebbenden of waarden. Vragen die helpen: "Wat won de school hier? Wat leverde jij in?"
+
+## Voordoen (hardop denken)
+
+**Slide 9, 4 minuten.** Dezelfde maatregel (trede 2, de gezichtsdeur), twee kanten. Ik gebruik steeds dezelfde drie zinnen: "Ik kies ...", "Ik zeg ...", "Want ...".
+
+| Klik | Wat ik zeg |
+| --- | --- |
+| 1 | "Ik kies de school. Wat wil de school? Veiligheid: geen vreemden binnen. Dat is haar waarde." |
+| 2 | "Ik zeg: de gezichtsdeur is goed, want vreemden komen er niet in. De deur kent alleen leerlingen. Dat is een argument: een bewering plus een reden." |
+| 3 | "Nu kies ik de leerling. Wat wil de leerling? Privacy: ik wil niet dat mijn gezicht in een bestand staat." |
+| 4 | "Ik zeg: de gezichtsdeur is slecht, want je gezicht is geen wachtwoord. Lekt het bestand, dan kun je je gezicht niet veranderen. Dat is mijn tegenargument." |
+
+Ik benoem: ik heb nog niet gekozen. Een argument hoort bij iemand, en elke belanghebbende heeft er een. Pas daarna weeg ik. Vanaf klik 3 laat ik de klas de drie zinnen zelf zeggen.
+
+## Begeleide inoefening en controle van begrip
+
+Vijf controlemomenten. Elk moment: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+
+| Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 8 | Ouders willen een bericht als hun kind te laat is. Welke waarde zit erachter? | B (veiligheid) | 1 | Slide 7 opnieuw: bij elke rij vragen "wat wil deze persoon, en waarom?" |
+| 2 | 10 | Welke zin is een argument tegen de gezichtsdeur? | D (een gelekt gezicht kun je niet vervangen) | 2 | Slide 9, klik 4: bewering plus reden. Vraag bij A tot C: "Waarom?" |
+| 3 | 12 | Een pasje kan ook. Welke vraag stelt dat? | A (kan het minder ingrijpend?) | 2 | Slide 11 opnieuw, met het pasje als voorbeeld |
+| 4 | 14 | "Het mag niet, want je hebt recht op je gezicht." Welke lens? | B (plichten en rechten) | 3 | Slide 13: bij elke lens één voorbeeldzin voorlezen en laten raden |
+| 5 | 15 | Eén voorwaarde voor de locatie-app op het wisbordje | zie hieronder | 2 | Opdracht 3c klassikaal |
+
+**Begeleide inoefening (slide 15, 6 minuten), werkblad opdracht 3.** De schoolapp deelt je locatie met mentor en ouders, van 7:30 tot 17:00 (verzonnen).
+
+- Ik doe: de belanghebbenden en de waarden (3a), met de drie zinnen.
+- Wij doen: één argument voor en één tegen (3b), in tweetallen, daarna klassikaal.
+- Jij doet: een voorwaarde die het dilemma kleiner maakt (3c). Controle 5.
+
+Controle 5, goede antwoorden: "alleen op het schoolterrein", "alleen in schooltijd", "jij kunt het uitzetten", "de gegevens worden na 24 uur gewist", "alleen met jouw toestemming". Geen voorwaarde: "het mag niet" of "ouders betalen". Dat is stoppen, geen voorwaarde. Ik vraag: "Welke van de drie vragen van slide 11 beantwoordt jouw voorwaarde?"
+
+Wat de foute antwoorden betekenen:
+
+- Moment 1, antwoord A: de leerling noemt wat de leerling inlevert, niet wat de ouder wil.
+- Moment 1, antwoord C: de leerling denkt dat alles om geld draait.
+- Moment 1, antwoord D: vrijheid is een waarde van de leerling, niet van de ouder.
+- Moment 2, antwoord A, B of C: de leerling geeft een mening of een feit zonder reden. Vraag: "Waarom is dat erg?"
+- Moment 3, antwoord B, C of D: de leerling stelt een vraag die niets met de ingreep te maken heeft (prijs, bedenker, nieuw).
+- Moment 4, antwoord A: de leerling kijkt naar de uitkomst; die is hier niet genoemd, het gaat om een recht. Antwoord C: hij denkt dat een recht een eigenschap van een mens is.
+- Moment 4, antwoord D: "geen van de drie" als de leerling de zin niet begrijpt; lees hem voor.
+
+## Zelfstandig werken
+
+**Slide 16, 9 minuten.** Alleen starten als moment 3 en 5 goed gingen. Anders eerst opdracht 3c klassikaal en het zelfstandig werken inkorten. Werkblad en pen volstaan; geen computer.
+
+| Opdracht | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- |
+| 3 (rest) | Opdracht 3c afmaken | afmaken | afmaken | 1 |
+| 2 | De gezichtsdeur: ouders en leverancier | in de les | overslaan | 3 |
+| 4 | Kies zelf en onderbouw (4a tot en met 4e) | in de les | overslaan | 5 |
+| 5a, 5b | Ethische analyse van trede 4: drie lenzen en eigen keuze | extra | in de les | 8 |
+| 5c, 5d | De wet tegenover goed, en jij als bouwer | extra | huiswerk | 8 |
+| 6 | De kantine betaalt met gezichten | huiswerk | huiswerk | 10 |
+
+Huiswerk: opdracht 6 voor iedereen, ongeveer 10 minuten, niet inleveren. Vwo ook 5c en 5d: ongeveer 8 minuten extra. Havo maakt opdracht 4e af als dat niet lukte: ongeveer 2 minuten extra.
+
+## Afsluiting (exit-ticket)
+
+**Slide 17, 4 minuten.** Briefje met naam, inleveren bij de deur.
+
+1. Noem twee belanghebbenden bij de gezichtsdeur en bij elk de waarde. (doel 1)
+2. Geef één argument voor en één tegen de gezichtsdeur. (doel 2)
+3. Wat kies je, en welke voorwaarde zet je erbij? Vwo: welke lens gebruik je? (doel 3)
+4. Wat snap je nog niet helemaal?
+
+Ik sorteer de briefjes na de les op vraag 2. Ontbreekt bij veel leerlingen de reden bij het argument, dan geef ik de klas dat terug in mijn eigen planning; F4.1 heeft er geen vast slot voor.
+
+Slide 18 is de vooruitblik: wat als niet de school maar iemand anders je gegevens wil hebben? Dat is F4.1.
+
+## Differentiatie havo/vwo
+
+- **Havo:** belanghebbenden, waarden, argumenten voor en tegen, voorwaarden, en een eigen keuze met het sterkste tegenargument (opdracht 3 en 4). De lenzen krijgen ze op slide 13 te zien en benoemen ze bij controle 4; ze hoeven ze niet toe te passen.
+- **Vwo:** opdracht 5 past de drie lenzen toe op één maatregel en laat zien dat de uitkomsten kunnen verschillen. Vwo analyseert ook het eigen handelen (A4): wat doe jij als je het systeem moet bouwen of aanzetten (5d).
+- **Sneller klaar (beide):** opdracht 6 alvast beginnen.
+- **Meer steun nodig:** opdracht 3 klassikaal; de drie zinnen ("Ik kies, ik zeg, want") staan op slide 9 en op het werkblad.
+
+## Misconcepties
+
+| Misconceptie | Hoe je hem herkent | Wat helpt |
+| --- | --- | --- |
+| In een dilemma is er één goed antwoord dat je moet raden | "Wat is nu het juiste?" | Slide 4: de klas stopt op verschillende plekken met dezelfde feiten; een keuze moet onderbouwd zijn |
+| Wat mag volgens de wet, is ook goed | "Het mag toch?" | Opdracht 5c; vraag: "Mag het, en is het goed?" |
+| Een mening is een argument | Antwoord A of B bij moment 2 | "Waarom?" tot er een reden staat |
+| Privacy is altijd tegen en veiligheid altijd voor | Alle tegenargumenten gaan over privacy | Slide 7: ook de leerling kan veiligheid willen (een slimme deur beschermt ook jou) |
+| De drie lenzen geven altijd hetzelfde antwoord | Vwo schrijft drie keer "nee" | Opdracht 5b: zoek bij elke lens een reden die ja kan opleveren |
+| Een voorwaarde is hetzelfde als weigeren | Antwoord "het mag niet" bij controle 5 | Slide 11: een voorwaarde maakt het kleiner, hij stopt het niet |
+
+## Materiaal
+
+- Deck: `slides.md` in deze map (`npm run les -- F3.3` vanuit `tooling/projects/informatica`). Slide 4 is een klik-aangedreven onderdeel (`components/Trap.vue`): bedien hem in het venster dat de klas ziet.
+- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- Wisbordjes, briefjes voor het exit-ticket, bord voor de staafjes (waar stopt de klas).
+- **Bronnen** (ik kon ze vanuit mijn sessie niet openen; alles hieronder staat uit eigen kennis): de AVG, Verordening (EU) 2016/679, op eur-lex.europa.eu; autoriteitpersoonsgegevens.nl; de Uitvoeringswet AVG (UAVG); de AI-verordening, Verordening (EU) 2024/1689.
+- **nakijken** voor je het zegt (de les werkt ook zonder deze feiten; ze staan alleen in de sprekersnotities):
+  - dat biometrische gegevens die een persoon uniek identificeren, een bijzondere categorie zijn waarvoor een verbod geldt met uitzonderingen (AVG art. 9 lid 1 en 2);
+  - dat de UAVG biometrische gegevens voor identificatie alleen toestaat als dat nodig is voor authenticatie of beveiliging (UAVG art. 29, uit eigen kennis) en wat de AP over gezichtsherkenning op scholen schrijft;
+  - dat de AI-verordening het afleiden van emoties van mensen op school verbiedt, behalve om medische of veiligheidsredenen (artikel 5 lid 1 onder f), sinds 2 februari 2025;
+  - dat dataminimalisatie (AVG art. 5 lid 1 onder c) de basis is voor de vraag "kan het minder ingrijpend?".
+- De drie ethische lenzen zijn standaard begrippen uit de ethiek (gevolgen, plichten en rechten, deugden). De namen van de stromingen (gevolgenethiek of utilisme, plichtethiek, deugdethiek) staan alleen in de sprekersnotities. nakijken: gebruik de termen van je eigen methode als die afwijken.
+- Alle gegevens, scholen en personen in de les zijn verzonnen. Er staat geen echt incident in.

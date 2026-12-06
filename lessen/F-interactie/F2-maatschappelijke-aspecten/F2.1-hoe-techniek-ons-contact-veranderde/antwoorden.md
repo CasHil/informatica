@@ -1,0 +1,80 @@
+# Antwoorden F2.1: Hoe techniek ons contact veranderde
+
+## Deel A
+
+**A1.** Goed: brief, telegram, telefoon, sms, chat, videobellen. Alle volgordes zijn een prima gok. Verbazing hoort erbij: veel leerlingen zetten sms vóór de telefoon of videobellen vóór chat.
+
+**A2.** Cijfers per kaart (de kaart zelf geeft het antwoord):
+
+| Kaart | Snelheid | Bereik | Blijvendheid |
+| --- | --- | --- | --- |
+| 1 Brief | 1 (dagen) | 1 (één huis) | 2 (bij jullie) |
+| 2 Telegram | 2 (minuten tot uren) | 1 (het huis van Sam) | 2 (het papier blijft in huis) |
+| 3 Telefoon | 3 (seconden) | 1 (het huis, niet de persoon) | 1 (niets bewaard) |
+| 4 Sms | 3 | 2 (de persoon, waar hij ook is) | 2 (op beide telefoons) |
+| 5 Chat | 3 | 3 (een groep) | 3 (ook bij het bedrijf, doorsturen kan) |
+| 6 Videobellen | 3 | 3 (meer mensen in één gesprek) | 1 (tenzij iemand opneemt) |
+
+De drie rijen hebben een eigen vorm:
+
+- Snelheid: 1, 2, 3, 3, 3, 3. Na de telefoon stijgt hij niet meer.
+- Bereik: 1, 1, 1, 2, 3, 3. Hij groeit pas laat.
+- Blijvendheid: 2, 2, 1, 2, 3, 1. Hij gaat op en neer, omdat bellen live gebeurt en schrijven altijd iets achterlaat.
+
+Wat verbaasde je: eigen antwoord. Een goed antwoord noemt een concrete rij, bijvoorbeeld "dat snelheid na de telefoon gelijk blijft".
+
+Veelgemaakte fouten:
+
+- Telegram bij snelheid op 3. De kaart zegt "minuten tot uren", er is een bode nodig.
+- Telefoon bij bereik op 2. Noor belt het huis, niet de persoon. Dat verandert pas bij de mobiele telefoon (sms).
+- Chat bij blijvendheid op 2. Let op "ook op de computers van het bedrijf".
+- Videobellen bij blijvendheid op 3 omdat opnemen kan. Op de kaart staat "als niemand een opname start": niveau 1. Wie 3 wil geven, moet erbij zeggen dat het van mensen afhangt. Dat is ook een goed antwoord.
+
+## Deel B
+
+**B1.** Snelheid 3, bereik 3, blijvendheid 3. Een eigen verschil is goed als het een gewoonte noemt, bijvoorbeeld: e-mail is formeler, je verwacht niet meteen antwoord, je schrijft een onderwerp erboven. Dat is wat mensen ervan maken (V). Dat een e-mail een onderwerpregel heeft, kan de techniek (K).
+
+**B2.**
+
+| Zin | K of V |
+| --- | --- |
+| Een gelezen-vinkje laat zien dat je bericht is bekeken. | K |
+| Wie niet binnen een uur antwoordt, is onbeleefd. | V |
+| Een groepschat kan honderden leden hebben. | K |
+| In een groepschat zeg je minder wat je echt denkt. | V (een bewering over mensen die je kunt onderzoeken) |
+| Wie het huisnummer belt, weet niet wie opneemt. | K |
+
+Fout die je vaak ziet: "In een groepschat zeg je minder wat je echt denkt" als K. Vraag: "Kan de techniek dat laten zien, of moet je mensen vragen?"
+
+**B3.** Voorbeeldantwoorden, de cijfers kunnen met reden anders zijn.
+
+- a. Verdwijnend bericht: snelheid 3 (binnen seconden bij de ander). Bereik 2 of 3 (één persoon of een groep, afhankelijk van waar je het stuurt). Blijvendheid: 1 als niemand een schermafbeelding maakt, 3 als iemand dat wel doet. Een goed antwoord noemt dat de ontvanger het kan bewaren. Gewoonte: mensen sturen sneller iets losjes omdat ze denken dat het weg is (V). Het is geen garantie.
+- b. Live-uitzending: snelheid 3. Bereik 3 (een groep, mogelijk heel groot). Blijvendheid 1 tijdens de uitzending, 3 als de opname wordt bewaard of doorgestuurd. Gewoonte: kijkers reageren tijdens het kijken (V). Dat reacties zichtbaar zijn voor de maker, is K.
+
+Beoordeling: drie cijfers met reden, en een gewoonte met K of V erbij.
+
+**B4 (vwo).**
+
+1. Bijvoorbeeld: hoeveel tijd jongeren met elkaar praten, bij een groep met en zonder smartphone, en op meerdere momenten (voor en na het krijgen van de telefoon). Ook: wat ze zelf zeggen en wat een logboek of meting laat zien.
+2. Bijvoorbeeld: leeftijd (oudere jongeren praten minder met ouders), andere vrije tijd, andere drukte, een verandering op school.
+3. Een klein verband zegt dat de twee samen voorkomen, maar weinig. Het zegt niet dat het een de oorzaak van het ander is, en het zegt niet dat het voor iedereen geldt. Zie ook lesplan, Materiaal: wat onderzoek hierover vindt, is omstreden.
+
+## Deel C
+
+Eigen antwoord. Een goed antwoord noemt een vraag die ontbreekt, bijvoorbeeld "Wie ziet het nog meer?", "Wat gebeurt er met wat ik stuur?" of "Kan ik het terughalen?". Een middel dat bij alle drie niveau 3 heeft, is bijvoorbeeld een openbaar bericht dat iedereen kan doorsturen.
+
+## Exit-ticket
+
+1. Bij de telefoon en bij videobellen, omdat het live gebeurt en er niets overblijft (tenzij iemand opneemt).
+2. Verdwijnend bericht: snelheid 3, bereik 2 of 3 (met reden), blijvendheid 1 mits niemand een schermafbeelding maakt, anders 3. Goed is een cijfer met een reden.
+3. Een voorbeeld met erbij of het "kan" of "vinden" is. Bijvoorbeeld: "Gelezen-vinkjes: je ziet dat iemand je bericht las (kan). Mensen vinden het onbeleefd als je dan niet antwoordt (vinden)."
+
+## Quiz op de slides
+
+| Moment | Goed |
+| --- | --- |
+| Controle 1 | B (telegram naar telefoon) |
+| Controle 2 | C (chat) |
+| Controle 3 | A (telefoon en videobellen) |
+| Controle 4 | D (een groepschat laat dertig mensen tegelijk een bericht lezen) |
+| Controle 5 | 3, 3, 3 |

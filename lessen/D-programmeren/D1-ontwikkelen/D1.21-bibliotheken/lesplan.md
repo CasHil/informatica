@@ -7,6 +7,7 @@
 | **Eindtermen** | D1 (programmacomponenten ontwikkelen in een imperatieve taal, met gebruik van bestaande componenten: functies uit de standaardbibliotheek), A5 (informatica-instrumentarium: documentatie raadplegen en bestaande bibliotheken inzetten) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
+| **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | D1.20 Leesbare code: namen, commentaar, opbouw |
 | **Volgende les** | D1.22 Practicum: een eigen programma in vier lessen (les 1) |
 | **Voorkennis** | functies van Python zelf gebruiken (`print`, `input`, `int`, `range`; D1.1 tot en met D1.8); `NameError` (D1.2); `random.randint` als gegeven regel in het raadspel (D1.9); `range(1, 6)` stopt vóór de 6 (D1.8); `return`, een uitkomst opvangen, `None` (D1.11, D1.12); de functiekaart: naam, erin, eruit (D1.19); de vaste opbouw: constanten, functies, hoofdprogramma (D1.20). een lijst maken en printen, `len()`, en `append`: eerst de lijst, dan een punt, dan wat de lijst moet doen; `append` verandert de lijst zelf en geeft niets terug (D1.13) |

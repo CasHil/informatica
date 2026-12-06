@@ -1,0 +1,202 @@
+# Lesplan F2.2: Aandacht, algoritmen en sociale media
+
+| | |
+| --- | --- |
+| **Code** | F2.2 |
+| **Domein** | F Interactie, subdomein F2 Maatschappelijke aspecten |
+| **Eindtermen** | F2 (de invloed van informatica op sociale interactie en persoonlijke levenssfeer herkennen en in historisch perspectief plaatsen), A4 (ethisch handelen: een ethische vraag met argumenten voor en tegen) |
+| **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken (vwo: eigen handelen kritisch analyseren) |
+| **Duur** | 50 minuten |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Vorige les** | F2.1 Hoe techniek ons contact veranderde |
+| **Volgende les** | F3.1 Wat weten ze van jou? (gebouwd door een ander; deze les belooft daar niets van) |
+| **Voorkennis** | F2.1: de drie vragen snelheid, bereik en blijvendheid, en het onderscheid tussen wat de techniek kan en wat mensen ervan vinden of maken. Verder alleen ervaring met een feed |
+
+## Leerdoelen
+
+Aan het eind van deze les kan de leerling:
+
+1. uitleggen waarom een app die gratis is, stuurt op kijktijd, en wat dat doet met wat je ziet (lus, doel, verdienmodel);
+2. van een uitspraak over filterbubbels aangeven of hij te toetsen is, en bij een toetsbare uitspraak zeggen wat je zou meten;
+3. een eigen standpunt over een ethische vraag verdedigen met een argument ervoor en een argument ertegen, en het sterkste argument van de andere kant noemen.
+
+Waarom dit ertoe doet: bijna iedereen in de klas gebruikt dagelijks een feed. Wie weet wat zo'n feed optimaliseert, weet beter waarom hij ziet wat hij ziet. En wie een betwiste bewering kan toetsen, trapt er minder snel in, aan welke kant ook.
+
+De doelen komen op slide 7, na de simulatie: de klas heeft dan zelf gezien wat een doel met een feed doet. Ik geef het daarna een naam.
+
+Historisch perspectief (F2): kranten en televisie verdienden ook aan aandacht van het publiek. Het nieuwe is hoe precies en hoe snel een feed per persoon stuurt. Dat zeg ik bij stap 2 en bij de vooruitblik op de tegenargumenten.
+
+## Lesverloop in één oogopslag
+
+Tijden: 3 + 2 + 3 + 3 + 1 + 1 + 2 + 2 + 1 + 3 + 2 + 2 + 3 + 2 + 3 + 2 + 1 + 9 + 4 + 1 = **50 minuten**.
+
+| Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
+| --- | --- | --- | --- | --- |
+| 0:00 | Voorkennis activeren | 2 | Ophaalvraag uit F2.1, wisbordjes | Schrijft een letter, steekt op |
+| 0:03 | Ontdekken: voorspellen | 3 | Vraagt hoeveel past bij de keuze, telt de verdeling | Schrijft een letter |
+| 0:05 | Ontdekken: doel kijktijd | 4 | Klikt acht rondes, vraagt wat groeit en krimpt | Kijkt, zegt wat er gebeurt |
+| 0:08 | Ontdekken: doel jouw keuze | 5 | Zelfde feed, ander doel; vergelijkt de twee slides | Voorspelt, vergelijkt |
+| 0:11 | Naam geven | 6 | "Wat je optimaliseert, krijg je" | Zegt de zin mee |
+| 0:12 | Leerdoelen | 7 | Benoemt doelen en waarom | Luistert |
+| 0:13 | Uitleg stap 1 | 8 | De lus in vier stappen | Zegt wat er na stap 4 gebeurt |
+| 0:15 | Controle 1 | 9 | Wisbordvraag | Schrijft een letter |
+| 0:17 | Uitleg stap 2 | 10 | Verdienmodel | Luistert, zegt voorbeelden |
+| 0:18 | Voordoen | 11 | Rekent hardop de opbrengst uit | Zegt het getal vóór elke klik |
+| 0:21 | Controle 2 | 12 | Wisbordsom | Rekent, schrijft |
+| 0:23 | Uitleg stap 3 | 13 | Filterbubbel als claim | Noemt een meting |
+| 0:25 | Uitleg stap 3, twee kanten | 14 | Ervoor en ertegen, gelijk | Luistert, vraagt |
+| 0:28 | Controle 3 | 15 | Wisbordvraag: toetsbaar of mening | Schrijft een letter |
+| 0:30 | Voordoen A4 | 16 | Denkt hardop over een snoepwinkel | Zegt de vragen mee |
+| 0:33 | Controle 4, A4 | 17 | Standpunt vooraf, J, V of N | Schrijft en steekt op |
+| 0:35 | Controle 5 | 18 | Argument voor of tegen | Schrijft een letter |
+| 0:36 | Zelfstandig werken | 19 | Loopt rond, vraagt naar het sterkste tegenargument | Werkblad, eigen route |
+| 0:45 | Afsluiting | 20 | Exit-ticket | Vult briefje in |
+| 0:49 | Vooruitblik | 21 | Eén zin | Luistert |
+
+Loopt de les uit: laat het voordoen met de snoepwinkel (slide 16) vervallen en laat de klas in plaats daarvan de vier vragen van slide 16 lezen (1 minuut gewonnen), en kort het zelfstandig werken in tot 6 minuten: havo doet dan alleen opdracht 1 en 2, vwo alleen opdracht 4. Sla het exit-ticket nooit over.
+
+## Voorkennis activeren
+
+**Slide 2, 3 minuten.** Ophaalvraag uit F2.1: bij welk middel bewaart een bedrijf een kopie? Iedereen schrijft een letter en steekt op mijn teken tegelijk op.
+
+- Goed: C (chat). F2.1 noemde dat blijvendheid niveau 3.
+- Wie B (sms) kiest, denkt aan de sms op de telefoon: dat is bij jullie, niet bij een bedrijf. Herhaal de drie niveaus van blijvendheid (niets, bij jullie, ook bij een bedrijf).
+- Wie A of D kiest, leest de cijfers van F2.1 niet terug. Pak de kaarten van F2.1 erbij.
+- Brug: "Bij chat ziet een bedrijf wat er gebeurt. Vandaag: wat doet een bedrijf met wat het ziet?" Wat dat bedrijf mag bewaren en wat jij daarover te zeggen hebt, is geen onderwerp van vandaag.
+
+## Uitleg in kleine stappen
+
+Elke stap heeft één nieuw idee. Tussen de stappen zit een controle.
+
+| Stap | Slide | Het ene nieuwe idee | Wat er niet bij komt |
+| --- | --- | --- | --- |
+| 0 | 3 tot 6 | Een doel stuurt wat je ziet, en twee doelen geven twee heel verschillende feeds (zelf ontdekt) | Nog geen namen, geen geld |
+| 1 | 8 | Een aanbeveling is een lus: tonen, meten, meer van wat scoort | Hoe zo'n systeem technisch leert |
+| 2 | 10 | Waarom kijktijd het doel is: adverteerders betalen voor aandacht | Echte bedragen, wat een bedrijf met gegevens mag |
+| 3 | 13, 14 | Een filterbubbel is een claim waar onderzoekers het over oneens zijn | Wie gelijk heeft: dat leg ik bewust niet vast |
+| 4 | 16, 17 | Een ethische vraag heeft argumenten voor en tegen, en geen vast antwoord | Wat de wet precies eist (alleen als feit genoemd) |
+
+**Ontdekken (slide 3 tot en met 6, 9 minuten).**
+
+1. Slide 3 (2 minuten): "Je koos muziek en koken. De app leert acht rondes, met één doel: zo lang mogelijk kijken. Hoeveel van je feed past nog bij je keuze?" Wisbordjes, ik tel de verdeling zonder te klikken. De meeste leerlingen kiezen A of B. Ik zeg niets.
+2. Slide 4 (3 minuten): bedien de simulatie in het venster dat de klas ziet. Eén klik is één ronde van tien berichten. Per klik vraag ik: "Welke balk groeit? Welke krimpt? Wat doet het grote getal?" De klas ziet Ophef groeien van 17% naar 63% en het deel dat bij de keuze past zakken van 33% naar 26%. Het goede antwoord bij slide 3 is dus D (een kwart).
+3. Slide 5 (3 minuten): vóór de klikken vraag ik: "Zelfde feed, zelfde jij, ander doel: wat gaat er nu groeien?" Na acht rondes past 98% bij de keuze en is de kijktijd 20 seconden, tegen 26% passend en 25 seconden bij het eerste doel. De klas zegt de twee slides naast elkaar. Optioneel: tik op Ophef om het als interesse te kiezen. Dan liggen de twee doelen dicht bij elkaar. Dat is de beste vraag voor wie vooruit is: "Wanneer vallen de twee doelen samen?"
+4. Slide 6 (1 minuut): "Wat je optimaliseert, krijg je." De klas heeft dit zelf gezegd; het woord optimaliseren geef ik nu.
+
+Het model is een speelgoedmodel. Ik zeg dat letterlijk: "De aanname erin is dat berichten met veel ophef iedereen langer vasthouden. Of dat in het echt zo is, is onderzocht en niet overal gevonden. Dit laat zien wat een doel kan doen, niet wat een echte app doet." Het onderscheid tussen kan en vinden uit F2.1 komt hier terug.
+
+## Voordoen (hardop denken)
+
+**Slide 11, 3 minuten.** De opbrengst van tien minuten langer kijken. De getallen zijn verzonnen: elke 30 seconden een advertentie, 0,2 cent per advertentie. De klas zegt vóór elke klik het getal. Wat ik hardop zeg:
+
+| Klik | Wat ik zeg |
+| --- | --- |
+| 1 | "Een uur is zestig minuten. Elke halve minuut een advertentie. Zestig gedeeld door een half is 120 advertenties." |
+| 2 | "120 keer 0,2 cent is 24 cent. Dat verdient de app aan jou op een dag, bij een uur kijken." |
+| 3 | "Nu kijk ik tien minuten langer. Tien minuten is twintig advertenties, 20 keer 0,2 is 4 cent. Dat lijkt niets." |
+| 4 | "Maar het zijn er een miljoen. 4 cent keer een miljoen is 40 000 euro, elke dag. Daarom wil een app dat jij blijft." |
+
+Controle van de som: 60 gedeeld door 0,5 is 120. 120 keer 0,2 is 24. 20 keer 0,2 is 4. 4 cent keer 1 000 000 is 4 000 000 cent, dus 40 000 euro. Ik zeg erbij: de bedragen zijn verzonnen; echte bedragen verschillen per app en per land.
+
+**Slide 16, 3 minuten (A4).** Een ander voorbeeld, zodat de klas het denkpatroon leert zonder dat ik mijn mening over feeds geef: "Mag een snoepwinkel snoep bij de kassa zetten?" Vier vragen, één klik per vraag:
+
+| Klik | Wat ik zeg |
+| --- | --- |
+| 1 | "Wie raakt het? De klant, vooral kinderen met zakgeld. De winkel. De ouder die nee moet zeggen." |
+| 2 | "Sterkste argument ervoor: het is een winkel, niemand dwingt je iets te kopen, en de klant kan weglopen." |
+| 3 | "Sterkste argument ertegen: een kind kan zich niet goed verdedigen tegen een prikkel op ooghoogte, en de winkel weet dat." |
+| 4 | "Wat weet ik niet? Of kinderen er echt meer door kopen. Dat kan ik meten. Mijn standpunt hangt daar deels van af." |
+
+Ik zeg erbij: ik heb hier geen goed antwoord. Een goed standpunt noemt het beste argument van de andere kant en zegt waarom het mij toch niet overtuigt, of wat mij wel kan overtuigen.
+
+## Begeleide inoefening en controle van begrip
+
+Vijf controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje en ga ik pas verder als ongeveer 80% het goed heeft. Ik doe voor (slide 11 en 16), wij doen samen (de som op slide 12 en het sorteren van argumenten op slide 18), jij doet (het werkblad).
+
+| Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 9 | De app meet kijktijd. Je kijkt kort naar een bericht. Wat doet de feed? | B (laat er minder van zien) | 1 | Terug naar slide 8 en de lus stap voor stap met een getal erbij |
+| 2 | 12 | Gebruikers kijken 5 minuten langer. Wat verdient de app extra? | C (2 cent) | 1 | Nog één som op het bord: 3 minuten langer (6 advertenties, 1,2 cent) |
+| 3 | 15 | Welke zin kun je met onderzoek toetsen? | B (wie veel scrolt, ziet minder verschillende onderwerpen) | 2 | Twee zinnen op het bord: één te meten, één mening, de klas sorteert |
+| 4 | 17 | Standpunt: J, V (ja onder voorwaarden) of N | geen goed antwoord; ik tel | 3 | Als iedereen hetzelfde kiest, speel ik de andere kant (zie hieronder) |
+| 5 | 18 | Welk argument pleit tegen optimaliseren op kijktijd? | D (jongeren kunnen de gevolgen minder goed overzien) | 3 | De werkbladkaarten V1 en T1 samen sorteren op voor en tegen |
+
+Wat de foute antwoorden betekenen:
+
+- Moment 1, antwoord C (meer): de leerling draait de lus om. Antwoord D: de leerling denkt dat de app naar de mening vraagt; dat is het andere doel van slide 5. Antwoord A: de leerling denkt dat het bericht wordt gewist, terwijl alleen de feed verandert.
+- Moment 2, antwoord A (1 cent): de leerling rekent 5 advertenties in plaats van 10. Antwoord B (10 cent): de leerling rekent 1 cent per advertentie. Antwoord D (20 cent): de leerling rekent 100 advertenties.
+- Moment 3, antwoord C (filterbubbels zijn gevaarlijk): de leerling ziet een bewering over de wereld, maar "gevaarlijk" is niet gemeten zonder te zeggen voor wie en hoe. Antwoord A of D (hoort): een mening of een norm.
+- Moment 4: ik beoordeel niet het standpunt. Als meer dan 80% hetzelfde kiest, speel ik de andere kant: "Dan ga ik het tegendeel verdedigen. Wat is mijn beste argument?" De klas vult aan.
+- Moment 5, antwoord A, B of C: dat zijn argumenten voor. Antwoord C is zelf een betwiste claim (kijktijd laat soms juist zien wat je vasthoudt, niet wat je wilt). Vraag: "Wie zegt dit, en wat zou de andere kant antwoorden?"
+
+**A4: de ethische vraag.** De vraag op slide 17 is: "Mag een app standaard je kijktijd optimaliseren?" Er is geen goed antwoord en ik zeg niet welk standpunt ik heb. Ik wil twee dingen zien: een reden bij het standpunt, en het sterkste argument van de andere kant. Aan het eind (exit-ticket vraag 3) schrijft iedereen het standpunt opnieuw op, zelfde of veranderd. Het gaat om de reden, niet om de kant. Wat de wet nu zegt, noem ik als feit en niet als antwoord: de Europese Digital Services Act eist van de grootste platforms dat ze ook een feed aanbieden die niet op je profiel is gebaseerd (nakijken: artikel 38). Dat beantwoordt de vraag niet: een optie aanbieden is iets anders dan een standaard kiezen.
+
+## Zelfstandig werken
+
+**Slide 19, 9 minuten.** Alleen starten als moment 5 goed ging. Zo niet, sorteer eerst de kaarten V1 en T1 klassikaal (2 minuten) en kort het zelfstandig werken in.
+
+| Opdracht | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- |
+| 1 | Je standpunt en het sterkste argument dat het steunt | in de les | in de les | 2 (vwo samen met 2: 4) |
+| 2 | Het sterkste argument van de andere kant en wat jou nog niet overtuigt | in de les | in de les | 2 |
+| 3 | Twee uitspraken toetsbaar maken | in de les | huiswerk | 4 |
+| 4 | Eigen handelen kritisch analyseren: jij als ontwerper en als gebruiker | overslaan | in de les | 5 |
+| 5 | Een derde doel voor de feed bedenken en voorspellen | extra | extra | 5, zelf |
+
+Havo: 1 minuut pakken en beginnen, plus opdracht 1, 2 en 3 (8 minuten) is 9. Vwo: opdracht 1 en 2 samen 4 minuten inclusief beginnen, plus opdracht 4 (5 minuten) is 9. Het werkblad pakken en beginnen kost tijd: reken niet meer in.
+
+Ik loop eerst langs wie bij moment 5 twijfelde. Ik vraag bij elk standpunt: "Wat is het sterkste argument van de andere kant?" Opdracht 1 tot en met 4 kunnen op papier; geen computer nodig.
+
+**Huiswerk:** havo wat niet af is, ongeveer 4 minuten. Vwo opdracht 3, ongeveer 4 minuten. Opdracht 5 is vrijwillig, 5 minuten.
+
+## Afsluiting (exit-ticket)
+
+**Slide 20, 4 minuten.** Drie vragen op een briefje, naam erop, inleveren bij de deur:
+
+1. De app stuurt op kijktijd. Wat verandert er in je feed, en waarom wil de app dat? (doel 1)
+2. Is "sociale media sluiten ons op" een feit? Hoe toets je het? (doel 2)
+3. Mijn standpunt nu, met een argument ervoor en een argument ertegen. (doel 3; zelfde of veranderd t.o.v. moment 4)
+
+Goed bij vraag 1: de feed laat meer zien van wat het langst vasthoudt; de app verdient aan elke advertentie die je ziet. Goed bij vraag 2: het is een claim, geen feit; je toetst met een meting (bijvoorbeeld het aantal verschillende onderwerpen dat mensen zien, voor en na) en onderzoekers zijn het erover oneens. Vraag 3: geen goed standpunt, wel een met reden en met het sterkste argument van de andere kant. Ik beoordeel alleen de redenering.
+
+Na de les sorteer ik de briefjes op vraag 1 en 2. Veel fouten bij vraag 2 betekent dat de volgende les in een andere reeks (privacy) met één extra voorbeeld van "te meten" tegenover "mening" begint. Slide 21 is de vooruitblik: de app weet wat jij kijkt omdat hij het meet. Wat bedrijven van jou weten, is het onderwerp van een volgende reeks.
+
+## Differentiatie havo/vwo
+
+- **Havo:** toepassen en beargumenteren: het doel van een feed uitleggen, een uitspraak toetsbaar maken (opdracht 3) en een standpunt met een argument ervoor en ertegen (opdracht 1 en 2). Geen eigen-handelenanalyse.
+- **Vwo:** opdracht 4 gaat een stap verder: de leerling analyseert zijn eigen handelen kritisch (A4), eerst als ontwerper met een lastige opdracht en dan als gebruiker. Opdracht 3 doen ze thuis.
+- **Sneller klaar (beide):** opdracht 5, een derde doel voor de feed bedenken en voorspellen wat er gebeurt.
+- **Meer steun nodig:** de kaarten V1 en T1 eerst met mij sorteren; opdracht 1 en 2 met de zinsstarters van het werkblad.
+
+## Misconcepties
+
+| Misconceptie | Hoe je hem herkent | Wat helpt |
+| --- | --- | --- |
+| De app toont wat ik leuk vind | "Hij weet wat ik wil" | Slide 4 en 5: kijktijd en keuze zijn twee doelen met twee uitkomsten |
+| Een feed is neutraal, hij laat gewoon alles zien | Verbaasd bij slide 4 | De balken van de simulatie: elk doel kiest |
+| De simulatie bewijst dat filterbubbels bestaan | "Zie je wel" na slide 4 | Kan tegenover vinden uit F2.1: het model laat zien dat het kan, niet dat het gebeurt |
+| Een filterbubbel is een feit (of: een mythe) | Stellige zin, aan welke kant ook | Slide 14: beide kanten, "wat zou je moeten meten?" |
+| Gratis betekent zonder prijs | "De app kost niets" | Slide 10 en 11: de prijs is aandacht, en die verdient geld |
+| Een ethische vraag heeft een goed antwoord, en de docent weet het | Vraagt "wat vindt u?" | Ik zeg: geen goed antwoord; ik beoordeel redenen, niet kanten |
+| Wie het sterkste tegenargument noemt, geeft zijn standpunt op | Leerling weigert tegenargumenten | Een standpunt wordt sterker als het het beste tegenargument kent |
+
+## Materiaal
+
+- Deck: `slides.md` in deze map (`npm run les -- F2.2` vanuit `tooling/projects/informatica`).
+- [Werkblad](werkblad.md), één per leerling, met de argumentkaarten (deel A), en de [antwoorden](antwoorden.md).
+- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Slide 4 en 5 gebruiken `<Feed>`: de klas bedient niets, de docent bedient. Het beeld hangt af van het kliknummer, het gekozen doel en de gekozen interesses (knoppen en namen in het beeld). Klik in het venster dat de klas ziet, niet in de presentatorweergave. Als je springt, zet je het doel eerst weer op de juiste knop.
+- Speelgoedmodel: `components/feedModel.js`. Acht rondes, zes onderwerpen, vaste getallen. Alles is verzonnen en geen model van een echt platform. Het model heeft de aanname dat berichten met ophef iedereen langer vasthouden; dat staat in de code als een hogere kijktijd voor Ophef.
+
+**Bronnen en jaartallen** (geraadpleegd op 6 december 2026; ik heb ze hier niet in een primaire bron kunnen nalopen, dus elke regel hieronder is "nakijken" tot jij hem hebt gecontroleerd):
+
+- Het begrip filterbubbel komt uit een boek van Eli Pariser uit 2011. Nakijken: titel en jaar.
+- Ervoor: een studie uit 2016 (Flaxman, Goel en Rao, in Public Opinion Quarterly) vond dat gebruikers van sociale media en zoekmachines in hun nieuws verder uit elkaar liggen, maar ook meer andere standpunten tegenkomen. Beide kanten staan dus in dezelfde studie. Nakijken: precieze conclusies.
+- Ertegen: een artikel uit 2018 (Dubois en Blank, in Information, Communication & Society) vond dat de meeste mensen uit veel bronnen putten en dat de echokamer overdreven wordt. Nakijken.
+- Ertegen, grote proef: de reeks onderzoeken uit 2023 rond de Amerikaanse verkiezingen van 2020 (o.a. in Science en Nature, met toestemming van Meta) veranderde bij een deel van de gebruikers de volgorde van de feed en vond na enkele maanden geen meetbare verandering in standpunten. Dat is één land, één periode, en de bedrijven hadden de gegevens. Nakijken: namen, jaren en conclusies voordat je ze noemt.
+- Een betwiste claim in de les: berichten met veel ophef houden iedereen langer vast. Onderzoek hierover is gemengd. Nakijken: gebruik haar niet als feit; ons model heeft haar als aanname.
+- De Digital Services Act (Verordening (EU) 2022/2065) eist van zeer grote platforms een optie die niet op profilering is gebaseerd. Nakijken: artikel 38 en welke platforms zeer groot zijn.
+- Alle bedragen en percentages in de simulatie en de som zijn verzonnen. Echte bedragen verschillen en veranderen; ik noem er geen.
+- Geen echte personen en geen echte platformnamen: de klas ziet "de app" en verzonnen namen (Sam, Noor).
+
+**Wat anders is op oudere versies van Python of Slidev:** niet van toepassing: deze les heeft geen code.

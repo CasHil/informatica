@@ -7,6 +7,7 @@
 | **Eindtermen** | A2 (informatica als perspectief: een probleem bekijken met de bril van de informatica) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
+| **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | geen, dit is de eerste les informatica |
 | **Volgende les** | S.2 Van probleem naar stappenplan |
 | **Voorkennis** | geen informatica. Wel: puzzels en raadsels uit het dagelijks leven, en een eigen beeld van wat informatica is |

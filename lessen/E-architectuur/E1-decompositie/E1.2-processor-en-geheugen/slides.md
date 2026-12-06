@@ -1,0 +1,273 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "E1.2 Processor en geheugen"
+info: Informatica havo/vwo, domein E Architectuur, subdomein E1 Decompositie.
+layout: cover
+transition: fade
+---
+
+# Processor en geheugen
+
+Wie rekent, wie onthoudt?
+
+<!--
+Les E1.2. Vorige les: E1.1 Een computer in lagen. Volgende les: E1.3 Ophalen en uitvoeren.
+Klaarleggen: wisbordjes en stiften, werkblad E1.2 (één per leerling), exit-tickets.
+Woorden uit E1.1 die ik gebruik: fysieke laag, logische laag, toepassingslaag. Vandaag zitten we in de fysieke laag.
+-->
+
+---
+clicks: 1
+---
+
+# In welke laag zit het werkgeheugen?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['In de fysieke laag', 'In de logische laag', 'In de toepassingslaag', 'In alle drie']" :goed="0" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit E1.1. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken.
+Goed: A. Het werkgeheugen is een chip die je kunt aanraken.
+Wie B kiest, rekent het geheugen tot de software, misschien door D1.2 (variabelen in het geheugen). Het geheugen zelf is hardware; het besturingssysteem regelt hoe het gebruikt wordt.
+Mondeling vervolg: "In D1.2 zat x = 5 in het geheugen. Vandaag openen we dat geheugen en kijken we hoe de processor erbij komt."
+-->
+
+---
+layout: statement
+---
+
+# Jij bent de processor
+
+Ik ben het geheugen
+
+<!--
+ONTDEKKEN (0:03 tot 0:04). Regels hardop, niet op de slide:
+"Jij mag alleen getallen opvragen bij mij. Ik zeg niet uit mezelf wat er in mijn kluisjes zit. Je hebt twee handen: in elke hand past één getal. Rekenen mag je zelf, in je hoofd of op papier. Schrijf je vragen aan mij op, in volgorde."
+Bewust nog geen woorden als adres, inhoud, lezen of schrijven. De leerlingen verzinnen hun eigen manier om te vragen.
+-->
+
+---
+
+# Tel kluisje 0 tot en met 3 op
+
+Bewaar het totaal in kluisje 9.
+
+<Kluisjes />
+
+<!--
+ONTDEKKEN (0:04 tot 0:12). Bedien deze slide in het venster dat de klas ziet. De kluisjes zijn dicht; de getallen staan in de lijst onderaan het onderdeel (14, 9, 23, 6 in kluisje 0 tot en met 3; totaal 52).
+Drie minuten: tweetallen schrijven hun vragen op (werkblad opdracht 1). Ze kiezen zelf hoe ze het geheugen aanspreken.
+Daarna één tweetal voorlezen en ik voer hun vragen uit: LEES (klik op het kluisje), later SCHRIJF (zet de knop op SCHRIJF, typ het getal, klik op kluisje 9). Zo zien we of de lijst klopt.
+Vragen: "Hoe wist ik welk getal je wilde?" (met het nummer) "Hoeveel keer moest je mij iets vragen?" (vijf: vier keer lezen, één keer schrijven). "Wie had er minder nodig?"
+Een leerling zegt in eigen woorden wat het geheugen deed en wat de processor deed. Verwacht: de processor rekende, het geheugen bewaarde en gaf alleen antwoord op een nummer.
+-->
+
+---
+
+# Elk vakje heeft een adres en een inhoud
+
+<Geheugenreis kaal />
+
+<!--
+UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: in het geheugen heet het nummer van een vakje het adres, en het getal erin de inhoud. Dit zijn jullie nummers van net.
+Koppel aan eerder werk: in D1.2 gaf Python een vakje een naam (x, score). Het geheugen zelf kent alleen nummers; Python houdt bij welke naam bij welk nummer hoort. Een lijst in D1.13 is hetzelfde idee: de index is het nummer van het vakje.
+Eén vakje bewaart één byte (C4.1): een getal van 0 tot en met 255. Grotere getallen gebruiken meer vakjes naast elkaar. Bewust niet: hoe dat precies gaat.
+Zeg: "Het adres zeg ik tegen het geheugen. De inhoud krijg ik terug."
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Zeggen wat processor, werkgeheugen en opslag doen
+- Opdrachten met adres en inhoud uitvoeren
+- Uitleggen waarom niet-opgeslagen werk verdwijnt
+
+</Stagger>
+
+<!--
+DOELEN (0:14 tot 0:15). De doelen komen bewust na het kluisjesspel.
+Waarom dit ertoe doet: wie weet wat waar staat, snapt waarom een computer langzaam wordt als het werkgeheugen vol is, en waarom je werk kwijt kunt raken.
+Doel 1 komt terug bij controle 3 en in het exit-ticket, doel 2 bij controle 1, 2 en 4, doel 3 bij controle 3 en in het exit-ticket.
+-->
+
+---
+clicks: 1
+---
+
+# LEES 3 geeft 7. Wat is die 3?
+
+<Keuze :opties="['De inhoud', 'Het adres', 'De uitkomst', 'Een register']" :goed="1" />
+
+<!--
+CONTROLE 1 (0:15 tot 0:17). Wisbordjes, tegelijk omhoog. Doel 2.
+Goed: B. De 3 zeg je tegen het geheugen: dat is het adres. De 7 krijg je terug: dat is de inhoud.
+Wie A kiest, draait adres en inhoud om: terug naar slide 5, "het nummer eronder is het adres".
+Wie C kiest, denkt dat 3 het resultaat is van een berekening. Er wordt niets uitgerekend: het geheugen zoekt het vakje.
+Wie D kiest, vindt een woord dat hij niet kent (register komt op de volgende slide): geen probleem, maar de vraag was wat de 3 is.
+Minder dan 80% goed: nog één voorbeeld op het bord: "LEES 5 geeft 1. Wat is 5, wat is 1?"
+-->
+
+---
+clicks: 7
+---
+
+# De processor vraagt, het geheugen antwoordt
+
+<Geheugenreis />
+
+<!--
+VOORDOEN (0:17 tot 0:22). Eén klik per denkstap. Voor klik 2 voorspellen: "Wat komt er terug uit vakje 3?" (7, zie het vakje).
+Beginstand: "We rekenen 7 + 5 en willen de uitkomst bewaren op adres 6. De processor heeft zelf twee vakjes, A en B. Dat zijn registers: razendsnel, maar er passen er maar een paar."
+Klik 1: "LEES 3. Ik stuur het adres 3 naar het geheugen."
+Klik 2: "Het geheugen stuurt de inhoud terug: 7. Die staat nu in A. Kijk: in vakje 3 staat nog steeds 7. Lezen maakt niets kapot."
+Klik 3: "LEES 4. Weer een adres naar het geheugen."
+Klik 4: "5 komt terug in B. Het geheugen heeft niets gerekend."
+Klik 5: "A = A + B. Dit doet de processor zelf, in zijn eigen vakjes. Er gaat niets naar het geheugen. 12 in A."
+Klik 6: "SCHRIJF A naar 6. Nu stuur ik twee dingen: het adres en de inhoud."
+Klik 7: "Vakje 6 is overschreven: de oude 9 is weg. Schrijven wist wat er stond. Lezen niet."
+Zeg elke keer dezelfde zin: "Ik zeg een adres. Ik krijg een inhoud." (lezen) en "Ik zeg een adres en een inhoud." (schrijven).
+-->
+
+---
+clicks: 1
+---
+
+# Na LEES 3 staat in vakje 3 …
+
+<Keuze :opties="['niets meer: het is gelezen', 'een 0', 'nog steeds 7', 'het adres 3']" :goed="2" />
+
+<!--
+CONTROLE 2 (0:22 tot 0:24). Doel 2.
+Goed: C. Lezen kopieert de inhoud, het vakje blijft zoals het was. Schrijven overschrijft.
+Wie A kiest, denkt dat een getal "wordt meegenomen". Terug naar klik 2: het vakje 3 had na het lezen nog steeds 7.
+Wie B kiest, verwart lezen met wissen.
+Wie D kiest, verwart adres en inhoud.
+Minder dan 80% goed: klik 1 en 2 van slide 8 nog eens, nu met de vraag "wat staat er nu in vakje 3?" bij elke klik.
+-->
+
+---
+clicks: 4
+---
+
+# Het werkgeheugen vergeet, de opslag onthoudt
+
+<StroomUit />
+
+<!--
+UITLEG stap 2 (0:24 tot 0:27). Eén nieuw idee: er zijn twee soorten geheugen met een verschillende taak. Het werkgeheugen is snel en wordt leeg als de stroom uitvalt. De opslag (een SSD of harde schijf) is langzamer en bewaart alles voor altijd. Bij klik 4 voorspel ik eerst: "Wat is er na de stroomuitval nog?"
+Klik 1: "Je start Word. Het programma staat in de opslag, maar de processor werkt met het werkgeheugen. Dus er gaat een kopie naartoe."
+Klik 2: "Je opent je verslag: ook een kopie."
+Klik 3: "Je typt een nieuwe alinea. Die staat alleen in het werkgeheugen, de opslag heeft de oude versie nog. Daarom moet je op Opslaan klikken."
+Klik 4: "De stroom valt uit. Het werkgeheugen is leeg. Wat je niet had opgeslagen, is weg. In de opslag staat nog de oude versie."
+Woordgebruik: in de winkel heet de opslag vaak "geheugen" ("128 GB geheugen"). In dit vak zeggen we: werkgeheugen en opslag.
+Bewust niet: hoe een SSD of RAM-chip werkt, en de tussenvormen (cache). De opslag is trager dan het werkgeheugen; een getal noem ik niet.
+-->
+
+---
+clicks: 1
+---
+
+# De stroom valt uit. Wat ben je kwijt?
+
+<Keuze :opties="['niets: de computer onthoudt alles', 'je hele verslag, ook de oude versie', 'het programma Word', 'wat je nog niet had opgeslagen']" :goed="3" />
+
+<!--
+CONTROLE 3 (0:27 tot 0:29). Doel 1 en doel 3.
+Goed: D. Het werkgeheugen is leeg; de opslag houdt de oude versie.
+Wie A kiest, weet niet dat er twee soorten geheugen zijn. Terug naar slide 10, klik 3.
+Wie B kiest, denkt dat alles weg is. De opslag blijft bewaard zonder stroom.
+Wie C kiest, denkt dat Word zelf verdwijnt. Word staat in de opslag en komt weer in het werkgeheugen bij de volgende start.
+Vervolgvraag mondeling, doel 1: "Welk onderdeel rekende, welk onderdeel bewaarde tijdelijk, welk bewaarde blijvend?" (processor, werkgeheugen, opslag).
+-->
+
+---
+layout: default
+---
+
+# Samen: voer de opdrachten uit
+
+```text {lines:true}
+LEES 1 naar A
+LEES 2 naar B
+A = A + B
+SCHRIJF A naar 3
+LEES 0 naar B
+A = A - B
+SCHRIJF A naar 6
+```
+
+Begin: adres 0 tot en met 7 bevat 4, 9, 2, 0, 8, 1, 5, 3.
+
+<!--
+BEGELEIDE INOEFENING (0:29 tot 0:34). Werkblad opdracht 2: een tabel met de opdrachten en kolommen A, B en wat er in het geheugen verandert.
+Ik doe de eerste twee: "LEES 1: adres 1 bevat 9, dus A is 9. LEES 2: adres 2 bevat 2, dus B is 2."
+Wij doen de volgende twee: de klas zegt A na regel 3 (11) en wat er in vakje 3 komt (11).
+Jij doet de laatste drie alleen. Daarna controle 4 op de volgende slide.
+Antwoord: A = 7, B = 4, geheugen na afloop 4, 9, 2, 11, 8, 1, 7, 3.
+-->
+
+---
+clicks: 1
+---
+
+# Wat staat er op adres 6 na afloop?
+
+<Keuze :opties="['7', '5', '4', '11']" :goed="0" />
+
+<!--
+CONTROLE 4 (0:34 tot 0:35). Doel 2. Wisbordjes, tegelijk omhoog.
+Goed: A (7). Eerst A = 11 min 4 = 7, dan SCHRIJF A naar 6.
+Wie B kiest, bedoelt wat er oorspronkelijk stond: de SCHRIJF is vergeten. Wie C kiest, neemt B in plaats van A. Wie D kiest, neemt de uitkomst van de eerste SCHRIJF (op adres 3).
+Minder dan 80% goed: de tabel samen afmaken, regel voor regel, voor zelfstandig werken begint.
+-->
+
+---
+
+# Nu jij: werk alleen verder
+
+- Havo: opdracht 3 en 4
+- Vwo: opdracht 4 en 5
+- Klaar? Opdracht 6
+
+<Timer :minuten="10" />
+
+<!--
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 3 en 4 goed gingen.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Havo: opdracht 3 ongeveer 4 minuten, opdracht 4 ongeveer 4 minuten. Vwo: opdracht 4 ongeveer 3, opdracht 5 ongeveer 6 minuten.
+Opdracht 6 is huiswerk en heeft een computer met Python nodig.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Wat doet de processor? Wat doet het werkgeheugen? Wat doet de opslag?
+2. Voer uit: LEES 2 naar A (adres 2 bevat 8), A = A + A, SCHRIJF A naar 5. Wat staat op 5?
+3. Je typt een verslag en de stroom valt uit. Wat is weg?
+4. Wat snap je nog niet helemaal?
+
+<!--
+EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+Antwoorden: 1 de processor rekent en voert opdrachten uit, het werkgeheugen bewaart tijdelijk wat nu gebruikt wordt, de opslag bewaart blijvend (doel 1). 2 A is 8, daarna 16, dus 16 op adres 5 (doel 2). 3 alles wat je niet had opgeslagen (doel 3).
+Ik sorteer de briefjes na de les op vraag 2: wie 8 of 10 schrijft, mist het rekenen of het schrijven.
+-->
+
+---
+layout: end
+---
+
+# Wie zegt de processor wat hij moet doen?
+
+Volgende les: ophalen en uitvoeren
+
+<!--
+AFSLUITING (0:49 tot 0:50). Vooruitblik op E1.3. Vandaag gaf ik de opdrachten: LEES, SCHRIJF, A = A + B. Een echte processor krijgt die opdrachten niet van mij, maar uit het geheugen. Volgende les spelen we zelf de processor die dat doet.
+-->

@@ -1,0 +1,287 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "F1.3 Een interface beoordelen en verbeteren"
+info: Informatica havo/vwo, domein F Interactie, subdomein F1 Usability.
+layout: cover
+transition: fade
+---
+
+# Beoordeel een interface
+
+Vind de problemen, geef ze een cijfer
+
+<!--
+Les F1.3. Vorige les: F1.2 Tien vuistregels voor een interface. Volgende les in de volgorde van curriculum.md: F2.1; die gaat over iets anders en leunt hier niet op.
+Klaarleggen: wisbordjes en stiften, werkblad F1.3 (één per leerling, met de plaat van Pauzehap erop en de vuistregelkaart van F1.2 achterop), briefjes voor het exit-ticket, de rubric (staat op het werkblad). Geen computers voor de leerlingen; ik bedien Pauzehap op het scherm dat de klas ziet.
+-->
+
+---
+clicks: 1
+---
+
+# Alles wissen, zonder terug. Welke vuistregel?
+
+Schrijf het nummer of de letter op je wisbordje. De vuistregelkaart mag erbij.
+
+<Keuze :opties="['Laat zien wat er gebeurt', 'Houd het eenvoudig', 'Laat de gebruiker de baas zijn', 'Wees snel voor experts']" :goed="2" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit F1.2. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed is C (regel 3): wie per ongeluk iets doet, moet eruit kunnen. Wie A kiest, denkt aan "wat gebeurt er": maar hier gaat het om terug kunnen. Wie B kiest, kijkt naar het scherm, niet naar de actie. Wie D kiest, verwart terug kunnen met snel zijn.
+Vervolgvraag: "Welke regel past bij 'Fout 17'?" (regel 9). Brug: "Vorige les zochten we de regel bij een probleem dat al gegeven was. Vandaag zoeken jullie zelf de problemen in een hele app."
+-->
+
+---
+
+# Bestel een tosti en haal hem om 10:25 op
+
+<Pauzehap modus="live" />
+
+<!--
+ONTDEKKEN (0:03 tot 0:06). Pauzehap is een verzonnen bestel-app van een schoolkantine. Een leerling komt naar voren en doet de taak op het scherm dat de klas ziet. De klas kijkt mee en zegt nog niets. Ik leg uit: de app is bewust niet af.
+Wat er gebeurt: Voeg toe laat niets zien (Mand blijft 0 tot je de mand opent). Op het scherm Afhalen werkt alleen 10:25 met een dubbele punt; typt de leerling 10.25 dan staat er "Fout E-12" en is het veld leeg. Op Betalen staat alleen een knop; een tweede tik betaalt nog een keer ("Afgeschreven" loopt op).
+Laat de leerling gerust op Mand legen tikken. Zeg er niets over.
+Als de leerling alles goed doet (typt 10:25 meteen): vraag nog een keer te proberen "zoals iemand die haast heeft".
+-->
+
+---
+
+# Zoek alleen: hoeveel problemen vind je?
+
+Gebruik de plaat op je werkblad. Schrijf elk probleem in een korte regel.
+
+<Timer :minuten="3" />
+
+<!--
+ONTDEKKEN (0:06 tot 0:09). Stil, alleen. Niet overleggen. Op de plaat staan de vier schermen met onder elk scherm wat er gebeurt als je tikt. Werkblad, opdracht 1: noteer elk probleem in een korte regel, nog niet meer.
+Ik loop rond en kijk wie weinig vindt. Aan het eind: iedereen telt zijn problemen. Vingerstem: wie vond er 1 tot 2, 3 tot 4, 5 of meer? Ik schrijf de getallen op het bord.
+-->
+
+---
+clicks: 8
+---
+
+# Dit zaten er in
+
+<Pauzehap modus="onthul" />
+
+<!--
+ONTDEKKEN (0:09 tot 0:12). Per klik één probleem, met de regel erbij. Voor de eerste klik: "Hoeveel zijn het er volgens jullie?" Dan klikken; na elk probleem: "Wie van jullie had deze?" Handen omhoog, ik tel mee op het bord.
+Zeg bij de laatste klik: "Acht. Wie vond ze allemaal?" Niemand. "Wie van jullie samen?" Dan: "Eén beoordelaar mist veel. Een groep vindt meer." Dat is het eerste idee van vandaag.
+De acht, met de regel: 1 Voeg toe geeft geen teken (regel 1). 2 Namen als M-3 (regel 2). 3 De reclamebalk (regel 8). 4 Hulp is een pdf (regel 10). 5 Mand legen zonder vraag (regel 3). 6 Fout E-12 en het veld leeg (regel 9). 7 Geen overzicht bij Betalen (regel 6). 8 Betaal schrijft meteen af, ook twee keer (regel 5).
+Regel 4 en regel 7 zijn niet overtreden: de Terug-knop staat overal links boven en "Zelfde als gisteren" is de snelle weg voor experts. Zeg dat: een beoordeling zegt ook wat goed gaat.
+-->
+
+---
+layout: statement
+---
+
+# Welke twee los je eerst op?
+
+Kies met je buurman of buurvrouw
+
+<!--
+ONTDEKKEN afsluiten (0:12 tot 0:13). Tweetallen kiezen in 30 seconden twee van de acht. Dan een stemronde: ik noem de acht nummers, handen omhoog bij elk. Er komt geen eenduidig antwoord uit; dat is de bedoeling.
+Vraag twee leerlingen met een verschillende keuze waarom. Zij zeggen "dit gebeurt vaker", "dit kost geld", "dit is lastig maar kan je omzeilen". Schrijf die woorden op het bord: ze komen straks terug op slide 10.
+Brug: "We hebben een gezamenlijke maat nodig. Dat is vandaag het tweede idee."
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Problemen noteren in drie delen met regel
+- De ernst van een probleem bepalen
+- Een verbetering schetsen die het oplost
+
+</Stagger>
+
+<!--
+DOELEN (0:13 tot 0:14). De doelen komen bewust na het zoeken: jullie hebben zelf gezien dat een beoordelaar niet alles vindt en dat je niet weet welk probleem eerst moet.
+Waarom dit ertoe doet: een ontwerper heeft weinig tijd en geld. Een goede beoordeling zegt welk probleem er is, hoe erg het is en hoe het beter kan. Dat is het begin van een beter ontwerp. Je maakt aan het eind van de les een eigen beoordeling die ik nakijk met een rubric; die staat op het werkblad.
+-->
+
+---
+
+# Beoordeel eerst alleen, leg dan samen
+
+Zo vind je meer. Dit heet een <Marker>heuristische evaluatie</Marker>.
+
+<!--
+UITLEG stap 1 (0:14 tot 0:15). Eén nieuw idee: de werkwijze. Elke beoordelaar loopt de interface alleen door met de tien vuistregels, schrijft elk probleem op in drie delen (wat deed ik, wat verwachtte ik, wat gebeurde er) en noemt de regel. Pas daarna leg je de lijsten samen.
+Zeg: "Een heuristiek is wat jullie vorige les vuistregel noemden. Een evaluatie is een beoordeling. Dus: een beoordeling met vuistregels. Jullie deden net precies dat, zonder de naam."
+Waarom alleen eerst: anders zeggen anderen wat jij vindt en vind je minder. Nielsen en Landauer rekenden uit dat een enkele beoordelaar maar een deel van de problemen vindt en dat enkele beoordelaars samen het meeste vinden. nakijken: de getallen staan niet op de slides; zie Materiaal.
+Bewust niet: formele rapporten, het aantal beoordelaars uitrekenen.
+-->
+
+---
+clicks: 1
+---
+
+# Welke melding is bruikbaar voor de ontwerper?
+
+<Keuze :opties="['Mand legen is slecht ontworpen', 'Ik tikte op Mand legen, verwachtte een vraag, de mand was meteen leeg. Regel 3', 'Ik vind de kleuren niet mooi', 'Regel 3 is overtreden']" :goed="1" />
+
+<!--
+CONTROLE 1 (0:15 tot 0:16). Doel 1. Wisbordjes, tegelijk omhoog. Daarna pas klikken.
+Goed is B: wat ik deed, wat ik verwachtte, wat er gebeurde, en de regel. A is een oordeel zonder reden. C is smaak. D noemt de regel maar niet wat er gebeurde: de ontwerper weet dan niet wat er mis is.
+Minder dan 80% goed: samen A ombouwen tot drie delen met regel, voor de les doorgaat.
+-->
+
+---
+clicks: 3
+---
+
+# Ernst hangt af van drie vragen
+
+<Stagger :at="1">
+
+- Hoe vaak komt het voor?
+- Hoe erg is het gevolg?
+- Kun je het omzeilen?
+
+</Stagger>
+
+<!--
+UITLEG stap 2 (0:16 tot 0:17). Eén nieuw idee: de ernst van een probleem bepaal je met drie vragen. Per klik één vraag. Koppel aan de woorden op het bord van slide 6: "dit gebeurt vaker" is vraag 1, "dit kost geld" is vraag 2, "dit kan je omzeilen" is vraag 3.
+Zeg: "Alle drie tellen. Iets wat altijd gebeurt maar niemand stoort, is niet ernstig. Iets wat bijna nooit gebeurt maar alles kapotmaakt, kan het wel zijn."
+Bewust niet: formules of een rekenregel; jullie wegen de drie vragen en kiezen een cijfer.
+-->
+
+---
+clicks: 4
+---
+
+# Geef elk probleem een cijfer van 1 tot 4
+
+<Stagger :at="1">
+
+- 1 Cosmetisch: zie je, hindert niet
+- 2 Klein: hindert, taak lukt wel
+- 3 Groot: taak mislukt of kost veel
+- 4 Ramp: schade aan geld of gegevens
+
+</Stagger>
+
+<!--
+UITLEG stap 3 (0:17 tot 0:18). Eén nieuw idee: de schaal. Per klik één cijfer. Geef bij elk cijfer één voorbeeld uit Pauzehap: 1: de reclamebalk. 2: Voeg toe laat niets zien (je kunt het later nog zien in de mand). 3: Mand legen zonder vraag. 4: dubbel betalen.
+Zeg: "Bij twijfel tussen twee cijfers kies je het hoogste en schrijf je waarom. Het gaat niet om het juiste getal, het gaat om de redenering."
+De schaal is een vereenvoudiging van de schaal van 0 tot 4 van Nielsen (0 = geen probleem). Zie Materiaal.
+-->
+
+---
+clicks: 9
+---
+
+# Ik bepaal de ernst hardop
+
+<Ernst modus="voordoen" :ids="[0, 1]" />
+
+<!--
+VOORDOEN, hardop denken (0:18 tot 0:21). Twee problemen. Negen klikken: klik 1 tot 4 bij het eerste probleem, klik 5 wisselt naar het tweede, klik 6 tot 9 bij het tweede.
+Voor klik 1: "Een app verwijdert je account bij één tik, zonder vraag en zonder terug. Ik vraag me drie dingen af, een voor een."
+Klik 1: "Hoe vaak? Zelden, alleen als je verkeerd tikt. Dat klinkt niet erg, maar ik tel nog niet."
+Klik 2: "Hoe erg? Al je gegevens zijn weg. Dat is het ergste wat een gebruiker kan overkomen."
+Klik 3: "Te omzeilen? Nee, er is niets om te herstellen."
+Klik 4: "Alle drie samen: zelden, maar het gevolg is groot en niet te herstellen. Ik geef een 4. Het mag zeldzaam zijn, het is een ramp."
+Klik 5: "Nu een ander probleem: op elk scherm staat de datum in een iets ander lettertype."
+Klik 6: "Hoe vaak? Altijd, bij iedereen. Dat lijkt ernstig." Klik 7: "Hoe erg? Niemand raakt in de war." Klik 8: "Te omzeilen? Dat hoeft niet, je kunt alles gewoon doen." Klik 9: "Ik geef een 1. Het komt vaak voor, maar het stoort niemand. Vaak is niet hetzelfde als erg."
+Vraag na afloop: "Wat leerden we van de twee samen?" (Vaak is niet hetzelfde als erg, en zeldzaam is niet hetzelfde als onbelangrijk.)
+-->
+
+---
+clicks: 5
+---
+
+# Jullie geven de ernst
+
+<Ernst modus="oefen" :ids="[2, 4, 3]" />
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 2, 3, 4 (0:21 tot 0:25). Doel 2. Per probleem: het probleem staat er (klik 0, 2, 4). Iedereen schrijft 1, 2, 3 of 4 op het wisbordje en steekt tegelijk op. Dan klik ik: de drie antwoorden en het cijfer verschijnen.
+Controle 2, probleem Terug/Vorige: 1. Wie 2 kiest, ziet dat het "even stoort"; maar je vindt de knop toch, dus niets is erger. Wie 3 of 4 kiest, telt het aantal mensen dat het ziet als ernst.
+Controle 3, afspraak op een gesloten dag: 3. Wie 2 kiest, ziet de omweg maar niet dat de afspraak mislukt. Wie 4 kiest, overschat: er is geen schade, je plant opnieuw.
+Controle 4, rooster dat acht seconden laadt: 2. Wie 3 kiest, telt de frequentie te zwaar; er mislukt niets. Wie 1 kiest, vindt acht seconden niet storend; elke dag acht seconden bij elke leerling hindert wel.
+Goed binnen één cijfer verschil is bijna altijd verdedigbaar: vraag bij elk twijfelgeval naar de drie vragen. Minder dan 80% goed op controle 3: opnieuw de schaal met een voorbeeld uit Pauzehap (Mand legen) voordat ze alleen werken.
+-->
+
+---
+clicks: 3
+---
+
+# Los het probleem zelf op
+
+<Pauzehap modus="beter" />
+
+<!--
+UITLEG stap 4 en voordoen (0:25 tot 0:28). Eén nieuw idee: een verbetering heeft drie delen, en zij lost het probleem op zelf, niet een ander probleem.
+Voor de eerste klik: "Dit is het ergste probleem van Pauzehap: Betaal schrijft meteen af, ook twee keer. Wat zou jij veranderen? Zeg het aan je buurman." Dan:
+Klik 1: "Mijn eerste gedachte: ik laat zien wat je betaalt. Overzicht, totaal en het bedrag op de knop. Dat lost regel 6 en het gevoel van onzekerheid op."
+Klik 2: "Mijn tweede gedachte: na de eerste tik moet de knop uit. Dat is het eigenlijke probleem: dubbel betalen. Nu staat er Betaald en de knop doet niets meer."
+Klik 3: "Mijn schets heeft drie delen: het probleem, wat ik verander, en wat de gebruiker ziet. Dat schrijf ik bij elke schets."
+Zeg: "Een grotere knop of een andere kleur zou het probleem niet oplossen. Een verbetering moet het probleem zelf wegnemen."
+-->
+
+---
+clicks: 1
+---
+
+# Mand legen wist alles zonder vraag. Welke verbetering?
+
+<Keuze :opties="['Maak de knop Mand legen groter', 'Zet de knop Mand legen bovenaan', 'Schrijf een handleiding over de mand', 'Vraag eerst om bevestiging, of geef een knop Ongedaan maken']" :goed="3" />
+
+<!--
+CONTROLE 5 (0:28 tot 0:29). Doel 3. Wisbordjes, tegelijk omhoog. Daarna pas klikken.
+Goed is D: de verbetering neemt het probleem zelf weg (terug kunnen of eerst vragen). A en B maken de knop makkelijker te vinden of te raken en schaden meer; C legt het probleem bij de gebruiker.
+Minder dan 80% goed: nog één voorbeeld voor het alleen werken: "Fout E-12": wat is een verbetering die het probleem oplost? Een melding die zegt wat er mis is en laat de tekst staan.
+-->
+
+---
+
+# Nu jij: beoordeel Pauzehap
+
+- Havo: 4 problemen en 1 schets
+- Vwo: 5 problemen en 1 schets
+- Klaar? Controleer met de rubric
+- Niet af? Huiswerk, inleveren volgende les
+
+<Timer :minuten="15" />
+
+<!--
+ZELFSTANDIG WERKEN (0:29 tot 0:44). Alleen starten als controle 1 en 5 en minstens twee van de controles 2 tot 4 goed gingen. Zo niet: eerst opdracht 2a samen met de klas doen en de tijd inkorten tot 12 minuten.
+Geen computer nodig. Ik loop rond en kijk eerst bij de leerlingen die twijfelden. Havo: opdracht 2 (7 minuten), opdracht 3 (6 minuten), zelfcheck (1 minuut), overgang (1). Vwo: opdracht 2 met motivering bij de ernst (8 minuten), opdracht 3 (6), zelfcheck (1).
+Wat niet af is, is huiswerk: ongeveer 10 minuten voor havo, 8 minuten extra voor vwo (opdracht 5). Het werkblad wordt ingeleverd en beoordeeld met de rubric.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Pauzehap laat je twee keer betalen: schrijf het in drie delen met de regel.
+2. Een lettertype verschilt licht op elk scherm: welke ernst, en waarom?
+3. Hulp is een pdf van 64 pagina's: geef een verbetering.
+
+<!--
+EXIT-TICKET (0:44 tot 0:48). Op een briefje, naam erop, inleveren bij de deur.
+Vraag 1 meet doel 1: "Ik tikte twee keer op Betaal, ik verwachtte één keer betalen, ik betaalde twee keer. Regel 5." Vraag 2 meet doel 2: 1, want het komt vaak voor maar hindert niet, en je kunt alles doen. Vraag 3 meet doel 3: een verbetering die het probleem zelf oplost: korte hulp op het scherm waar je bent, doorzoekbaar, bij de taak.
+Ik sorteer de briefjes op vraag 2 en vraag 3. Een kwart of meer dat bij vraag 2 een hoog cijfer geeft omdat "iedereen het ziet", mis ik de drie vragen: bespreek die opnieuw bij het nakijken.
+-->
+
+---
+layout: end
+---
+
+# Kijk anders naar elk scherm
+
+Lever je werkblad in bij de deur
+
+<!--
+AFSLUITING (0:48 tot 0:50). Werkblad inleveren: ook wat niet af is, met op de rand wat je thuis nog doet. Wie niet af is, levert het volgende les in.
+Zeg: "Jullie kunnen vanaf nu elk scherm beoordelen: zoek de problemen alleen, geef ze een cijfer en bedenk een verbetering die het probleem zelf wegneemt. Gebruik het bij je eigen project."
+-->

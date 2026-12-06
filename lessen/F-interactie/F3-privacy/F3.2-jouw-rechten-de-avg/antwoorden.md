@@ -1,0 +1,74 @@
+# Antwoorden F3.2: Jouw rechten, de AVG
+
+Bronnen: AVG (Verordening (EU) 2016/679) en autoriteitpersoonsgegevens.nl. nakijken: de artikelnummers en termijnen hieronder zijn uit het geheugen opgeschreven, ik kon de bronnen niet openen.
+
+## Opdracht 1
+
+| situatie | goede wens | recht |
+| --- | --- | --- |
+| 1 | Ik wil zien wat ze van me hebben | Inzage (art. 15) |
+| 2 | Ik wil het laten verbeteren | Rectificatie (art. 16) |
+| 3 | Ik wil dat het weg is | Vergetelheid (art. 17) |
+| 4 | Ik wil het meenemen | Dataportabiliteit (art. 20) |
+| 5 | Ik wil dat ze ophouden | Bezwaar (art. 21) |
+
+Alle wensen in eigen woorden zijn goed. Bij 4 kan een leerling "weg" schrijven: de wens is meenemen, niet verwijderen. Bij 5 is bezwaar tegen direct marketing (reclame) een recht waarop het bedrijf niet kan terugvallen op een afweging. nakijken.
+
+## Opdracht 2
+
+| gegeven | P of N | * |
+| --- | --- | --- |
+| Noors voornaam en klas | P | |
+| Het aantal vermiste fietsen vorige maand: 14 | N | |
+| Een foto van Daan met zijn naam eronder | P | |
+| Het gemiddelde cijfer van klas 4A: 6,4 | N | |
+| Een zoekgeschiedenis van een account dat bij Yara hoort | P | |
+| Het tijdstip waarop de bel gaat | N | |
+| Een ziektemelding van Sam bij school | P | * (gezondheid) |
+| De vingerafdruk waarmee Noor haar kluisje opent | P | * (biometrisch) |
+
+Toelichting: een groepsgemiddelde of een aantal zegt niets over één herkenbaar persoon. Een zoekgeschiedenis is een persoonsgegeven zodra je de persoon erachter kunt vinden (zie F3.1: een nummer zonder naam kan toch herleidbaar zijn). Gezondheid is een bijzondere categorie (art. 9). Biometrische gegevens, gebruikt om iemand uniek te herkennen, ook (art. 9, lid 1). nakijken.
+
+## Opdracht 3
+
+| situatie | reden |
+| --- | --- |
+| Pakket naar je adres | een overeenkomst uitvoeren |
+| Facturen zeven jaar bewaren | een wet (nakijken: zeven jaar is de fiscale bewaartermijn) |
+| Meldingen na zelf aanvinken | toestemming |
+
+## Opdracht 4
+
+**a.** Bijvoorbeeld: "Onderwerp: verzoek om inzage (artikel 15 AVG). Ik ben Noor. Mijn account is noor@example.org."
+
+**b.** Bijvoorbeeld: "Ik wil een kopie van alle persoonsgegevens die u van mij hebt. Ik wil ook weten waarvoor u ze gebruikt, met wie u ze deelt, hoe lang u ze bewaart en waar ze vandaan komen." De kopie en minstens vier van de vijf vragen: een kopie, waarvoor, met wie gedeeld, hoe lang bewaard, waar vandaan. Mag ook noemen: of er geautomatiseerd wordt besloten (art. 15 lid 1 sub h), maar dat komt niet op de slide.
+
+**c.** Een kopie van haar identiteitsbewijs, met BSN en pasfoto afgeschermd (nakijken: AP-advies). Termijn: binnen een maand (art. 12 lid 3).
+
+**d.** Een herinnering sturen en daarna een klacht indienen bij de Autoriteit Persoonsgegevens. Noor kan ook naar de rechter. Het bedrijf mocht de termijn hooguit met twee maanden verlengen (dus tot drie maanden), en alleen als het dat binnen de eerste maand meldde. Zonder bericht binnen de maand was het al te laat. nakijken: art. 12 lid 3.
+
+## Opdracht 5 (vwo)
+
+**a.** Redelijk. Het recht op vergetelheid heeft grenzen: als het bedrijf een andere grondslag heeft voor een gegeven, zoals een wet die bewaren eist, hoeft het niet te wissen (art. 17 lid 3). De factuur mag dus blijven, de nieuwsbrief en het klantprofiel hebben die grondslag niet meer als Noor zich afmeldt. nakijken: de zeven jaar (fiscale bewaarplicht) en de uitzonderingen in art. 17 lid 3.
+
+**b.** Wel: nieuwsbrief en klantprofiel (reclame) wissen. Niet: de factuur zolang de wet bewaren eist.
+
+**c.** Bijvoorbeeld: een wet eist bewaren (belastinggegevens, medisch dossier), je gegevens zijn nodig voor een rechtszaak, of je hebt iets gepubliceerd waar iemand anders recht op heeft (vrijheid van meningsuiting). Eén goed voorbeeld is genoeg.
+
+## Opdracht 6
+
+Eigen onderzoek. Goed antwoord: noemt de verantwoordelijke, minstens één grondslag (bijvoorbeeld overeenkomst of toestemming) en waar je inzage vraagt. Is de tekst onduidelijk, dan is dat zelf een bevinding.
+
+## Exit-ticket
+
+1. Recht op vergetelheid (wissen, art. 17).
+2. Een reden uit de wet om gegevens te gebruiken: overeenkomst, wet of toestemming.
+3. Twee van: wie je bent; de kopie; waarvoor, met wie, hoe lang, waar vandaan; bewijs van identiteit; termijn.
+4. Eigen antwoord; sorteer op vraag 2.
+
+## Veelgemaakte fouten
+
+- "Alles mag alleen met toestemming": toestemming is één van meerdere redenen.
+- "Een recht is absoluut": vergetelheid en portabiliteit hebben voorwaarden.
+- "De AVG geldt alleen voor grote bedrijven": ze geldt voor elke organisatie, ook een sportclub of school. nakijken: uitzondering voor zuiver persoonlijk gebruik.
+- Inzage en wissen verwisselen: inzage kijkt, wissen haalt weg.

@@ -1,0 +1,67 @@
+# Antwoorden F1.1: Goed en slecht ontwerp herkennen
+
+## Ophaalvraag (slide 2)
+
+B. `int("dertien")` geeft een ValueError en het programma stopt. Antwoord op de vervolgvraag: de gebruiker typte iets wat het programma niet verwachtte, maar het programma zei niet wat het wel wilde. Dat is een keuze van de maker. Op slide 8 wordt dit teruggehaald.
+
+## Opdracht 1: voorbeelden van goede antwoorden
+
+Er zijn veel goede antwoorden; het gaat om eigen woorden en om wat de leerling echt zag.
+
+| Voorbeeld | Wat ging er mis? | Wat dacht je? |
+| --- | --- | --- |
+| Het formulier | Ik typte een datum, tikte op Verzenden en er gebeurde niets. Daarna stond er "Fout 17" en was alles weg. | Is het kapot? Wat moet ik veranderen? |
+| De pictogrammen | Ik wist niet wat de prullenbak deed. Hij verwijderde de notitie niet, maar zette hem in het Archief. De twee kruisjes lijken op elkaar maar doen iets anders. | Ik dacht dat het verwijderen was. |
+| De deur | De deur had een handvat dat je pakt om te trekken, maar je moest duwen. Het bordje was klein. | Ik dacht dat ik moest trekken. |
+
+Een antwoord als "het is verwarrend" is nog geen klacht. Vraag: "Wat deed je, wat verwachtte je, wat gebeurde er?"
+
+## Controlemomenten
+
+| Moment | Goed antwoord |
+| --- | --- |
+| 1 (slide 9) | C, het ontwerp geeft het verkeerde signaal |
+| 2 (slide 12) | Klacht 3 (Wissen): kolom 3. Klacht 4 (welk pictogram wat doet): kolom 1. Klacht 5 (prullenbak archiveert): kolom 2, of kolom 1 met de uitleg dat het pictogram niet zegt wat het doet. Klacht 6 (datum die niet kan): kolom 3 |
+| 3 (slide 13) | B, Wat gebeurt er nu? |
+| 4 (slide 15) | D |
+
+## Opdracht 2
+
+| Klacht | Vraag | Uitleg |
+| --- | --- | --- |
+| a | 1 | Je ziet niet wat je met de knoppen kunt doen. |
+| b | 2 | Je deed iets (pas insteken) en het ontwerp laat niet zien wat er gebeurt. |
+| c | 3 | Een grote actie zonder vraag vooraf en zonder terug. |
+| d | 1 | Je ziet niet welke knop bij welke pit hoort. Dit gaat over wat je kunt doen. |
+| e | 2 | De melding vertelt niet wat er gebeurd is. Ook 3 is goed als de leerling uitlegt dat je niet weet hoe je het herstelt. |
+| f | 3 | Het ontwerp had de fout kunnen voorkomen door gesloten dagen niet te laten kiezen. |
+
+## Opdracht 3
+
+Er zijn meer goede antwoorden. Voorbeelden:
+
+| Ontwerp | Klacht in drie delen | Vraag | Verbetering |
+| --- | --- | --- | --- |
+| A | Ik drukte op Start, ik verwachtte een lampje of geluid, er gebeurde niets zichtbaars. Of: ik wilde stoppen en drukte per ongeluk op Start. | 2 of 3 | Een lampje en een piep na Start, en Stop duidelijk anders van vorm en kleur dan Start. |
+| B | Ik typte mijn wachtwoord met een typfout, ik verwachtte het opnieuw te mogen proberen, het hele formulier was leeg en er stond alleen "Ongeldig". | 3 | Laat de naam staan en zeg wat er fout is: "Wachtwoord klopt niet. Probeer het opnieuw." |
+| C | Ik wilde een kaartje kopen, ik verwachtte dat de automaat alles zou vragen, ik moest een nummer van een kaart naast de automaat intikken. | 1 | Toon de zones op het scherm of laat de automaat de zone zelf uitrekenen uit de bestemming. |
+
+## Opdracht 4 (vwo)
+
+**a.** Eigen antwoord. Controleer dat de leerling alle drie vragen beantwoordt. Voorbeeld deurklink: wat kan ik doen (de vorm zegt: omlaag duwen), wat gebeurt er (de deur klikt open, je voelt het), wat als ik iets fout doe (niets kapot, je laat los).
+
+**b.** Een goed antwoord zegt dat een goed ontwerp je niet laat nadenken over het ontwerp, maar over je taak. Je merkt het pas als het niet werkt. Een leerling die het oneens is en dat uitlegt (bijvoorbeeld "een goed ontwerp kan ook opvallen en mooi zijn") is ook goed, als die de drie vragen niet vergeet.
+
+**c.** Mogelijke redenen: de maker kent zijn eigen ontwerp te goed en ziet niet wat een nieuwe gebruiker niet ziet; het is niet met echte gebruikers geprobeerd; er was weinig tijd of geld; een ander doel (reclame) kreeg voorrang; niemand merkt het als maar een deel van de gebruikers er last van heeft.
+
+## Opdracht 5
+
+Eigen antwoorden. Let op: bij de klacht staan alle drie delen, en het gaat over het ontwerp, niet over de gebruiker.
+
+## Exit-ticket
+
+1. Voorbeeld: "Ik trok aan het handvat, ik verwachtte dat de deur zou opengaan, er gebeurde niets. Het moest duwen." Alle drie delen moeten erin zitten.
+2. Aan het ontwerp. Het handvat nodigt uit om te trekken, en bijna iedereen trekt. Een enkele gebruiker kan een fout maken, veel gebruikers die dezelfde fout maken zeggen iets over het ontwerp.
+3. Wat gebeurt er nu? Ik deed iets (opslaan) en het ontwerp laat niet zien wat er gebeurde.
+
+Veelgemaakte fouten: bij vraag 1 alleen "het werkt niet" of "het is slecht"; bij vraag 2 "de gebruiker moet beter opletten".

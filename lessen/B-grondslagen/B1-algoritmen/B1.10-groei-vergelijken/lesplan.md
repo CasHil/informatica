@@ -1,0 +1,175 @@
+# Lesplan B1.10: Groei vergelijken, van lineair tot exponentieel
+
+| | |
+| --- | --- |
+| **Code** | B1.10 |
+| **Domein** | B Grondslagen, subdomein B1 Algoritmen |
+| **Eindtermen** | B1 (efficiëntie van algoritmen onderzoeken en vergelijken: groeiklassen van lineair tot exponentieel, de betekenis van de O-notatie) |
+| **Niveau** | alleen vwo, met een eigen route bij het zelfstandig werken (basis en verdieping) |
+| **Duur** | 50 minuten |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet (een review door Claude Fable 5.2 is halverwege afgebroken) |
+| **Vorige les** | B1.9 De kortste route: een algoritme op een graaf |
+| **Volgende les** | B2.1 Rij of keten |
+| **Voorkennis** | stappen tellen en de verdubbelproef: bij n verdubbelen wordt het werk bij n² vier keer zo groot, bij binair zoeken komt er één stap bij (B1.7); de namen O(n), O(n²) en O(log n) als namen (B1.7); een kleiner algoritme kan een snellere computer verslaan (B1.3); het aantal routes in een ruitenketen verdubbelt per ruit (B1.9, opdracht 5); machten van 2 en 2¹⁰ ongeveer 1000 (wiskunde) |
+
+**Aanname over B2.x.** Deze les gebruikt niets uit B2. De slotslide kondigt B2.1 aan met één zin ("hoe je gegevens opslaat, bepaalt hoe snel een algoritme is"); dat is een vooruitblik, geen belofte over de inhoud van B2.1.
+
+**Aansluiting op eerdere lessen.** B1.7 heeft de leerlingen niets beloofd, maar liet twee dingen bewust liggen voor deze les: wat de O-notatie precies betekent (vwo kent O(n), O(n²) en O(log n) alleen als namen, uit B1.7 opdracht 5c) en groei die sneller gaat dan kwadratisch. Dat zijn slide 3 tot en met 9 (exponentieel) en slide 11 en 13 (O). Volgens de voorgestelde volgorde in curriculum.md valt deze les in leerjaar 5 en B1.7 in leerjaar 4: de verdubbelproef haal ik daarom op slide 2 echt op, niet alleen aan. B1.9 kondigde voor vwo aan dat deze les uitrekent hoe snel "alles proberen" groeit: opdracht 6 (cadeaus) is dezelfde som (2ⁿ combinaties), en slide 5 sluit aan op "alle routes proberen is geen optie".
+
+Woorden in deze les: **exponentieel**, **polynomiaal**, **groeiklasse**, **O-notatie**, **vaste factor c**, **grens n₀**. De naam exponentieel komt pas na de ontdekking.
+
+## Leerdoelen
+
+Aan het eind van deze les kan de leerling:
+
+1. uitrekenen hoe groot n mag zijn bij een gegeven tijd en aantal stappen per seconde, en wat een snellere computer oplevert bij n, n², n³ en 2ⁿ;
+2. groeiklassen ordenen (n, n², n³, 2ⁿ) en een stappenformule in O-notatie schrijven door de grootste term te houden en de vaste factor weg te laten;
+3. uitleggen wat "is O(n²)" precies zegt (vaste factor c en grens n₀) en waarom een O(n²)-algoritme bij kleine n beter kan zijn dan een O(n)-algoritme.
+
+Waarom dit ertoe doet: dit is de taal waarin informatici zeggen of een algoritme bruikbaar is voor grote invoer. Exponentiële algoritmen zijn bij n = 60 al onbruikbaar, ook op de snelste computer.
+
+De doelen komen op slide 6, na de ontdekking: de leerlingen vinden zelf dat duizend keer sneller bij 2ⁿ maar tien erbij geeft.
+
+## Lesverloop in één oogopslag
+
+| Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
+| --- | --- | --- | --- | --- |
+| 0:00 | Voorkennis activeren | 2 | Wisbordvraag over de verdubbelproef | Schrijft een letter, steekt op |
+| 0:03 | Ontdekken | 3, 4, 5 | De wachttijd-puzzel, voorspellen voor elke klik | Voorspelt n, rekent in tweetallen |
+| 0:12 | Leerdoelen | 6 | Benoemt de drie doelen en het waarom | Luistert |
+| 0:13 | Uitleg stap 1, controle 1 | 7, 8 | Eén n erbij is twee keer zoveel; wisbordvraag | Rekent n = 42 uit |
+| 0:16 | Uitleg stap 2, controle 2 | 9, 10 | De groeigrafiek: 2ⁿ wint van elke macht | Wijst aan, steekt op |
+| 0:21 | Uitleg stap 3 (voordoen), controle 3 | 11, 12 | Denkt hardop bij 3n² + 5n + 20 | Kijkt, zegt mee, steekt op |
+| 0:27 | Uitleg stap 4, controle 4 | 13, 14 | Wat O precies zegt: c en n₀ | Rekent n = 7, 8 en 9 na, steekt op |
+| 0:32 | Begeleide inoefening, controle 5 | 15 | Opdracht 1 op het bord, daarna loslaten | Werkblad opdracht 1 |
+| 0:37 | Zelfstandig werken | 16 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
+| 0:45 | Afsluiting | 17, 18 | Exit-ticket, vooruitblik | Vult briefje in |
+
+Tijdsom: 3 + 9 + 1 + 3 + 5 + 6 + 5 + 5 + 8 + 5 = 50 minuten (ontdekken 9: slide 3 en 4 elk vier, slide 5 één; slide 7 twee en controle 1 één; slide 9 vier en controle 2 één; slide 11 vijf en controle 3 één; slide 13 vier en controle 4 één; exit-ticket 4 en vooruitblik 1).
+
+Loopt de les uit: op slide 4 laat ik alleen de rij 2ⁿ voorspellen en klik ik de andere drie door (scheelt 2 minuten), en bij opdracht 1 doe ik alleen rij a en c. Scheelt dat te weinig, dan kort ik het zelfstandig werken in tot 6 minuten; opdracht 3 wordt dan voor de basisroute huiswerk. Slide 13, controle 4 en het exit-ticket sla ik nooit over: daar zit doel 3. Controle 1 en 5 ook niet: daar zit doel 1.
+
+## Voorkennis activeren
+
+**Slide 2, 3 minuten.** Eén ophaalvraag uit B1.7: de stappen 5, 20, 80, 320 bij n = 10, 20, 40, 80. Hoe groeit het? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
+
+- Goed antwoord: C (kwadratisch). Bij elke verdubbeling van n worden de stappen vier keer zo groot.
+- Wie B kiest, ziet dat het meer wordt maar deelt niet: 20 / 5 is 4, niet 2. Wie A kiest, ziet "er komt steeds iets bij"; bij binair zoeken komt er steeds één bij, hier steeds meer. Wie D kiest, denkt dat je een formule nodig hebt; de verdubbelproef is juist de manier zonder formule.
+- Vervolg, mondeling: "In B1.7 verdubbelden we n. Vandaag doen we iets anders: n + 1." Meer niet zeggen.
+
+## Uitleg in kleine stappen
+
+Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leerling doet.
+
+| Stap | Slide | Het ene nieuwe idee | Wat er niet bij komt |
+| --- | --- | --- | --- |
+| 0 | 3, 4, 5 | Bij 2ⁿ geeft een 1000 keer snellere computer maar 10 erbij (zelf ontdekt) | Nog geen namen |
+| 1 | 7 | Exponentieel: één n erbij is twee keer zoveel werk | Geen andere grondtallen (3ⁿ), geen n! |
+| 2 | 9 | Op den duur wint 2ⁿ van elke macht van n (polynomiaal) | Geen bewijs; n = 59 alleen als rekenvoorbeeld |
+| 3 | 11 | O-notatie als regel: houd de grootste term, laat de factor weg | Nog geen definitie |
+| 4 | 13 | Wat O precies zegt: vaste factor c en grens n₀ | Geen Ω of Θ; geen eigenschappen van O |
+
+Bewust niet in deze les: P en NP, Ω en Θ, het oplossen van recurrente betrekkingen en het meten van echte programma's (alleen opdracht 7 doet dat).
+
+**Ontdekken (slide 3, 4 en 5, 9 minuten).**
+
+1. Slide 3, 4 minuten: "Een computer doet 1 miljard stappen per seconde. Een algoritme doet n, n², n³ of 2ⁿ stappen. Hoe groot mag n zijn bij 1 seconde?" Voor elke klik schrijven tweetallen een getal op; ik laat een paar leerlingen hardop gokken. Klik 1: n is 1 miljard. Klik 2: n² geeft 31 622. Klik 3: n³ geeft 1000. Klik 4: 2ⁿ geeft 29. Bijna iedereen gokt veel te hoog. Vraag: "Waarom zo klein?" 2¹⁰ is ongeveer 1000, dus 2³⁰ is ongeveer 10⁹ (2²⁹ ≤ 10⁹ < 2³⁰).
+2. Slide 4, 4 minuten: dezelfde vraag voor een computer die 1000 keer zo snel is. Voorspellen voor elke klik. n wordt × 1000, n² wordt × 32, n³ wordt × 10, en 2ⁿ gaat van 29 naar 39: tien erbij. Vraag: "Kopen jullie een computer van 1000 keer zo snel voor dit algoritme?"
+3. Slide 5, 1 minuut: de ontdekking in één zin: duizend keer sneller geeft bij 2ⁿ maar 10 erbij. Een slimmer algoritme wint van een snellere computer. Dit kennen ze uit B1.3 en B1.7; nu zien ze het in zijn sterkste vorm. De naam exponentieel komt op slide 7, de naam polynomiaal op slide 9.
+
+## Voordoen (hardop denken)
+
+**Slide 11, 5 minuten.** Een algoritme doet 3n² + 5n + 20 stappen. Ik stel mezelf steeds twee vragen: "Welke term wint bij grote n?" "Wat doet de rest?"
+
+| Klik | Wat ik zeg |
+| --- | --- |
+| 1 | "n = 10: 3n² is 300, de rest is 70. Totaal 370, ongeveer 3,7 keer n²." |
+| 2 | "n = 100: 3n² is bijna alles. Totaal gedeeld door n² is 3,05." |
+| 3 | "n = 1000: 3,005." |
+| 4 | "n = 10 000: 3,0005. De 5n en de 20 worden steeds onbelangrijker. De 3 blijft: die is een vaste factor." |
+
+Dan de regel: houd de grootste term en laat de vaste factor weg; 3n² + 5n + 20 is O(n²). Een vaste factor verandert niet wat verdubbelen doet, en dat was wat we wilden weten. Vergelijk B1.7, opdracht 5c: daar lieten we de "/ 2" in n(n − 1)/2 al weg; nu weten we waarom.
+
+**Slide 13, 4 minuten.** Ik denk hardop verder: "Net zag ik: het totaal is ongeveer 3 keer n². Is het ook hoogstens 3 keer n²? Nee: er komt altijd 5n + 20 bij. Dan neem ik een iets grotere factor: 4. Is het hoogstens 4 keer n²? Dat reken ik na." De klas rekent n = 7 na op het wisbordje (202 tegen 196: nog te veel), dan n = 8 en n = 9 (252 tegen 256, 308 tegen 324); na elke som klik ik. "Vanaf 8 blijft het eronder, want n² groeit harder dan 5n + 20." Klik 4 geeft de zin: er is een vaste factor c en een grens n₀, en vanaf n₀ zijn het hoogstens c · n² stappen. Hier c = 4 en n₀ = 8; een ander paar mag ook (c = 5 en n₀ = 5, opdracht 4b).
+
+## Begeleide inoefening en controle van begrip
+
+Vijf controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje en ga ik pas verder als ongeveer 80% het goed heeft.
+
+| Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 8 | 2ⁿ kost bij n = 40 18 minuten; hoe lang bij n = 42? | A (73 minuten) | 1 | Slide 7, klik 1 en 2: één erbij is twee keer zoveel |
+| 2 | 10 | Welk algoritme groeit bij grote n het snelst? | B (2ⁿ) | 2 | Slide 9, klik 4 terug: wat gebeurt er na n = 10? |
+| 3 | 12 | 5n³ + 40n² + 100: welke O-notatie? | D (O(n³)) | 2 | Slide 11, klik 4 terug: wat blijft over bij grote n? |
+| 4 | 14 | P: 100n, Q: n². Wanneer heeft Q meer stappen? | A (200) | 3 | n = 10, 50, 100, 200 samen op het bord uitschrijven |
+| 5 | 15 | 2ⁿ kost bij n = 40 18 minuten. Computer 1024 keer zo snel: tot welke n? | 50 | 1 | Slide 7 terug: de rij 30, 31, 40, 50 |
+
+Wat de foute antwoorden betekenen:
+
+- Moment 1: antwoord B (20 minuten) is lineair denken (2 minuten erbij). Antwoord C (37 minuten) is één keer verdubbelen. Antwoord D (146 minuten) is te veel verdubbelen.
+- Moment 2: antwoord C (n¹⁰) kijkt naar kleine n; n¹⁰ is pas bij n = 59 verslagen. Antwoord D laat zich leiden door de grote factor 5000. Antwoord A kiest de grootste constante.
+- Moment 3: antwoord A (O(n²)) kiest de term met de grootste factor (40). Antwoord B (O(n⁵)) telt de machten op (3 + 2). Antwoord C (O(2ⁿ)) kiest het meest dramatische.
+- Moment 4: antwoord B (100) is het gelijkspel: bij n = 100 zijn P en Q gelijk, Q heeft niet méér. Antwoord C en D zien niet dat Q bij kleine n minder heeft.
+- Moment 5: wie 1024 · 40 schrijft, denkt lineair. Wie 41 of 42 schrijft, telt niet door: 1024 is tien verdubbelingen.
+
+**Begeleide inoefening (slide 15, 4 minuten), werkblad opdracht 1.** Rij a doe ik op het bord (ik doe): grootste term 5n³, factor weg: O(n³). Rij b in tweetallen (wij doen): O(n²). Rij c alleen (jij doet): O(2ⁿ), want 2ⁿ wint van n⁵. Daarna klik op slide 15 en antwoordt iedereen op het wisbordje op opdracht 1d: 1024 is tien verdubbelingen, dus n = 50.
+
+## Zelfstandig werken
+
+**Slide 16, 8 minuten.** Alleen starten als controle 3, 4 en 5 goed gingen. Anders doe ik opdracht 3a klassikaal en wordt de rest huiswerk.
+
+| Opdracht | Inhoud | Basis | Verdieping | Minuten |
+| --- | --- | --- | --- | --- |
+| 2 | Wachttijden n² en 2ⁿ invullen; een 1 000 000 keer snellere computer | in de les | niet | 4 |
+| 3 | Schrijf in O-notatie, waarom de factor weg mag | in de les | alleen 3a, in de les | basis 4; verdieping 2 |
+| 4 | Wat O precies zegt: c en n₀ | niet | a en b in de les, c huiswerk | 3 |
+| 5 | n¹⁰ tegenover 2ⁿ, vanaf n = 59 | niet | a in de les, b huiswerk | 3 |
+| 6 | Cadeaus kiezen: 2ⁿ combinaties | huiswerk | huiswerk | 10 |
+| 7 | Python: `rugzak.py` draaien en voorspellen | extra | extra | 15 |
+
+Wat in acht minuten past. Basis: het werkblad klaarleggen (1 minuut), opdracht 2a en 2b (3 minuten) en opdracht 3 (4 minuten); 2c wordt huiswerk. Verdieping: opdracht 3a (2 minuten), 4a en 4b (3 minuten) en 5a (3 minuten). Alles gaat op papier, met een rekenmachine.
+
+Huiswerk basis: opdracht 2c, wat van opdracht 3 niet af is en opdracht 6, ongeveer 15 minuten. Huiswerk verdieping: opdracht 4c, 5b en 6, ongeveer 20 minuten. Opdracht 7 is extra en vraagt een computer: ongeveer 15 minuten, opstarten meegeteld.
+
+Ik loop eerst langs de leerlingen die bij controle 4 antwoord B of C hadden.
+
+## Afsluiting (exit-ticket)
+
+**Slide 17, 4 minuten.** Drie vragen op een briefje, naam erop, inleveren bij de deur:
+
+1. Computer 1000 keer zo snel: wat levert dat op bij 2ⁿ en bij n²? (doel 1; ongeveer 10 erbij, en n wordt ongeveer 32 keer zo groot)
+2. Zet n², 2ⁿ, n en n³ op groei. 7n³ + 100n is O(?) (doel 2; n, n², n³, 2ⁿ; O(n³))
+3. Wat zegt "is O(n²)"? Waarom wint O(n) niet bij elke n? (doel 3; vanaf een zekere n hoogstens een vaste factor keer n²; bij kleine n kan een O(n²)-algoritme minder stappen doen, zoals n² tegenover 100n bij n < 100)
+
+Na de les sorteer ik de briefjes op vraag 3. Wie schrijft dat O(n) altijd wint, mist dat O alleen iets zegt over grote n.
+
+**Slide 18, 1 minuut.** Vooruitblik: B2.1 Rij of keten. Hoe je gegevens opslaat, bepaalt hoe snel een algoritme is.
+
+## Differentiatie havo/vwo
+
+Deze les is alleen voor vwo; de differentiatie zit in het zelfstandig werken.
+
+- **Basis:** het rekenen met de wachttijden (opdracht 2) en de regel van de O-notatie (opdracht 3). Het idee exponentieel komt volledig aan bod; de definitie met c en n₀ hoeven ze niet zelf te gebruiken.
+- **Verdieping:** de definitie van O met c en n₀ (opdracht 4), en 2ⁿ tegenover n¹⁰ (opdracht 5). Opdracht 4c bevat de vraag of O een bovengrens is: n² is ook O(n³) en O(n² + n), en binair zoeken is ook O(n), maar we noemen de kleinste klasse die past. De strakke klasse noemen we in de les steeds de kleinste.
+- **Sneller klaar (beide):** opdracht 6 op papier (het is ook huiswerk); thuis opdracht 7 met `rugzak.py`.
+- **Meer steun nodig:** opdracht 1 met rij a en b ingevuld; opdracht 2 alleen de kolom n² en de rij n = 40.
+
+## Misconcepties
+
+| Misconceptie | Hoe je hem herkent | Wat helpt |
+| --- | --- | --- |
+| Een snellere computer lost een traag algoritme op | Wil bij 2ⁿ gewoon een betere computer kopen | Slide 4: ×1000 geeft maar +10 |
+| Een grote macht (n¹⁰) is erger dan exponentieel | Kiest n¹⁰ bij controle 2 | Slide 9 en opdracht 5: vanaf n = 59 wint 2ⁿ |
+| De term met de grootste factor wint | Kiest 40n² boven 5n³ | Slide 11: kijk bij grote n, de factor verdwijnt |
+| O(n²) is altijd sneller dan O(n) bij gelijke n | "n² is sneller, want kleiner" of omgekeerd | Controle 4: 100n tegenover n² bij n < 100 |
+| De macht van n optellen bij sommen | n² + n³ wordt O(n⁵) | Houd de grootste term, niet het product |
+| O is een gelijkheid | "Dit is precies O(n²)" | Slide 13: O is een bovengrens met c en n₀ |
+
+## Materiaal
+
+- Deck: `slides.md` in deze map (`npm run les -- B1.10` vanuit `tooling/projects/informatica`).
+- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachines.
+- Bron voor slide 7 en opdracht 6c: de leeftijd van het heelal is ongeveer 13,8 miljard jaar (afgerond uit de metingen van de Planck-satelliet; **nakijken:** niet online gecontroleerd bij het nalopen van deze les). Daarmee is 2¹⁰⁰ stappen, ongeveer 4 · 10¹³ jaar, ongeveer 2900 keer de leeftijd van het heelal.
+- Het bestand [`rugzak.py`](rugzak.py) voor opdracht 7 (extra): het telt alle combinaties van n cadeaus (2ⁿ) en meet de tijd voor n = 10 tot en met 16. Klaarzetten in de digitale leeromgeving; het draait op elke Python 3-omgeving. Er komen geen foutmeldingen voor in deze les, dus er is geen verschil tussen Python-versies. De tijden hangen af van de computer: meet vooraf zelf n = 16 en pas het getal 0,09 in opdracht 7a aan als het bij jou veel scheelt.
+- Slide 3 en 4 gebruiken `Wacht`, slide 7 `Exp`, slide 9 `Groei` en slide 11 `Term`, allemaal uit de map `components/` van deze les; slide 13 gebruikt `Voorspel` uit de gedeelde addon. Alles hangt aan het kliknummer: vooruit, terug en direct springen geven hetzelfde beeld.

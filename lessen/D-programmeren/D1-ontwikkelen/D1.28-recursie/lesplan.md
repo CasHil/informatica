@@ -7,6 +7,7 @@
 | **Eindtermen** | D1 (programmacomponenten ontwikkelen in een imperatieve taal, met abstractie: een functie die zichzelf aanroept), B1 (een oplossingsrichting uitwerken tot een algoritme: een probleem oplossen met een kleinere versie van hetzelfde probleem, en die aanpak vergelijken met herhalen in een lus) |
 | **Niveau** | alleen vwo; havo slaat deze les over. In het zelfstandig werken is er een basisroute en een verdiepingsroute |
 | **Duur** | 50 minuten |
+| **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | D1.27 Objecten laten samenwerken |
 | **Volgende les** | D2.1 Code lezen: voorspel de uitvoer |
 | **Voorkennis** | functies met parameters en `return`; de aanroep wordt vervangen door de waarde die terugkomt (D1.11); bij elke aanroep een kader met tijdelijke vakjes en een bladwijzer op de regel van de aanroep; een functie die een functie aanroept geeft een stapel kaders, het bovenste verdwijnt het eerst (D1.12, de vwo-instructie op slide 17 en opdracht 5, met in 5d de functie `aftellen` als vooruitblik); `if` (D1.5); `for` met `range` en een totaal opbouwen (D1.8); een lijst en een lus over een lijst (D1.13, D1.14); `type()` (D1.3, alleen in opdracht 5) |

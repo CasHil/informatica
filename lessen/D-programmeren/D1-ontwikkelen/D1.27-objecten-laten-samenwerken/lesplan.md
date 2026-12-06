@@ -7,6 +7,7 @@
 | **Eindtermen** | D1 (programmacomponenten ontwikkelen in een imperatieve taal, met abstractie: een programma opbouwen uit klassen waarvan de objecten elkaar gebruiken) |
 | **Niveau** | alleen vwo; havo slaat deze les over. In het zelfstandig werken is er een basisroute en een verdiepingsroute |
 | **Duur** | 50 minuten |
+| **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | D1.26 Klassen en objecten |
 | **Volgende les** | D1.28 Recursie: een functie die zichzelf aanroept |
 | **Voorkennis** | een klasse met `__init__`, attributen en methoden schrijven, een object maken, en zeggen welk object `self` is: het object voor de punt (D1.26); de klasse `Speler` met `raak` en `leeft` (D1.26, slide 10 en opdracht 1a); een object tekenen als kaart met naamkaartjes (D1.26); het naamkaartje: twee namen aan hetzelfde ding (vwo-opdracht 5 van D1.13, opdracht 6 van D1.17); een lijst met `append`, een index en een `for`-lus (D1.13, D1.14); twee paar haken van links naar rechts lezen, "eerst de kaart, dan de sleutel" (D1.17); het kader van een functie en de bladwijzer bij de aanroep (D1.12) |

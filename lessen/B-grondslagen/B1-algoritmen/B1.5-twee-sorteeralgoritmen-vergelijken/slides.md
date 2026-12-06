@@ -1,0 +1,275 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "B1.5 Twee sorteeralgoritmen vergelijken"
+info: Informatica havo/vwo, domein B Grondslagen, subdomein B1 Algoritmen.
+layout: cover
+transition: fade
+---
+
+# Wie sorteert sneller?
+
+Twee sorteeralgoritmen vergelijken
+
+<!--
+Les B1.5. Vorige les: sorteren en selection sort (B1.4). Volgende les: merge sort (B1.6).
+Klaarleggen: per tweetal een geschudde stapel kaartjes 1 tot en met 8, wisbordjes en stiften, werkblad B1.5 (één per leerling), exit-tickets.
+Het bestand sorteertellen.py staat klaar in de digitale leeromgeving (huiswerk).
+-->
+
+---
+clicks: 1
+---
+
+# Rij 5 3 8 1 6. Hoe ziet hij eruit na ronde 1?
+
+Selection sort (sorteren door selectie). Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['1 5 3 8 6', '1 3 8 5 6', '3 5 1 6 8', '1 3 5 6 8']" :goed="1" />
+
+<!--
+VOORKENNIS (0:00 tot 0:04). Ophalen uit B1.4. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed is B: het kleinste getal is 1, dat wisselt met de 5 vooraan.
+Wie A kiest, schuift alles op in plaats van te wisselen: "Dat is een andere manier. Daar komen we zo op."
+Wie C kiest, ruilt buren. Wie D kiest, doet alles in één keer.
+Vervolgvraag: "Hoeveel vergelijkingen kostte het om zeker te weten dat 1 de kleinste is?" Vier. Schrijf op het bord: ronde 1, 4 vergelijkingen.
+-->
+
+---
+
+# Houd je rij na elke kaart gesorteerd
+
+- Pak de bovenste kaart van je stapel
+- Leg hem meteen op zijn plek
+- Je maatje zegt hardop wat je doet
+- Daarna wisselen jullie
+
+<!--
+ONTDEKKEN (0:04 tot 0:10). Per tweetal een geschudde, dichte stapel van 8 kaartjes.
+Drie minuten. Ik loop rond en luister. Nog geen naam noemen.
+Vragen die helpen: "Waar begin je te kijken als er een kaart bij komt?" "Moet je de kaarten links nog bekijken als je de plek al weet?"
+Klassikaal: "Wat deed je met een nieuwe kaart?" Schrijf de woorden van een leerling op het bord.
+Dan: "Is dit hetzelfde als vorige les?" Nee: daar zocht je het kleinste in de rest. Hier pak je wat er komt en zoek je de plek in het deel dat al klaar is.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Pak de volgende kaart en schuif hem naar <Marker>zijn plek</Marker>
+
+<!--
+ONTDEKKEN (0:10 tot 0:11). De ontdekking in één zin. Nu krijgt het een naam: insertion sort, in het Nederlands sorteren door invoegen. Beide namen op het bord, net als bij selection sort in B1.4.
+Zo sorteren veel mensen de kaarten in hun hand bij een kaartspel.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Insertion sort stap voor stap uitvoeren
+- Vergelijkingen en wissels tellen
+- Kiezen welk algoritme past bij een rij
+
+</Stagger>
+
+<!--
+DOELEN (0:11 tot 0:12). De doelen komen bewust na het kaartspel: de leerlingen hebben insertion sort al zelf bedacht.
+Waarom dit ertoe doet: "welk sorteeralgoritme is het snelst?" heeft geen vast antwoord. Het hangt af van wat je sorteert. Wie telt in plaats van gokt, kan dat zelf uitzoeken.
+-->
+
+---
+clicks: 12
+---
+
+# Laat de kaart zakken tot de buurman kleiner is
+
+<InvoegSpoor />
+
+<!--
+VOORDOEN, hardop denken (0:12 tot 0:18). Eerst afspreken wat ik tel: "Een vergelijking is twee getallen bekijken en zeggen welke groter is. Een wissel is twee kaarten ruilen van plek."
+Elke ronde dezelfde twee zinnen: "Ik pak de volgende kaart." en "Is de buurman links groter?" Ja: wissel. Nee: ligt goed, ronde klaar.
+Klik 5: "Ik hoef de 3 niet meer te bekijken: links van de 5 is alles nog kleiner."
+Vanaf klik 6 zegt de klas "wissel" of "ligt goed" voor ik klik.
+Klik 12: zeven vergelijkingen, vijf wissels. Selection sort deed op deze rij 10 vergelijkingen en 3 wissels (op het bord). "Is dat altijd zo? Dat zoeken we uit."
+-->
+
+---
+clicks: 1
+---
+
+# Rij 6 3 8 2 5 4. Hoe ziet hij eruit na ronde 3?
+
+Insertion sort. Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['3 6 8 2 5 4', '2 3 8 6 5 4', '2 3 6 8 5 4', '2 3 4 5 6 8']" :goed="2" />
+
+<!--
+CONTROLE 1 (0:18 tot 0:20), doel 1. Wisbordjes, tegelijk omhoog. Daarna klikken.
+Goed is C. Ronde 1: 3 6 8 2 5 4. Ronde 2: de 8 ligt goed. Ronde 3: de 2 zakt helemaal naar voren.
+Wie A kiest, telt de rondes verkeerd: ronde 1 pakt de tweede kaart.
+Wie B kiest, doet selection sort: "Pak je het kleinste, of de volgende?"
+Wie D kiest, sorteert alles in één keer.
+Minder dan 80% goed: ronde 1 tot en met 3 samen met kaarten vooraan.
+-->
+
+---
+clicks: 7
+---
+
+# De rij is al gesorteerd. Wie is eerder klaar?
+
+<Wedstrijd :rij="[1, 2, 3, 4, 5, 6, 7, 8]" />
+
+<!--
+UITLEG stap 2 (0:20 tot 0:24). Eerst voorspellen, handen omhoog: wie is eerder klaar, of doen ze evenveel? Eén klik is één ronde voor allebei.
+Klik 1: "Selection sort weet niet dat de 1 al vooraan staat. Hij moet alle zeven anderen bekijken. Insertion sort pakt de 2, vraagt één keer: is 1 groter? Nee. Klaar."
+Klik 2 tot en met 7: de klas voorspelt de tellers. Eindstand 28 en 0 tegen 7 en 0.
+Slotzin: "Selection sort merkt niet dat de rij al klaar is. Hij doet altijd hetzelfde zoekwerk." Dat is het antwoord op opdracht 2b van B1.4.
+Nul wissels: een kaart die al goed ligt, wisselen we niet met zichzelf, net als in B1.4.
+-->
+
+---
+clicks: 7
+---
+
+# En als de rij precies omgekeerd staat?
+
+<Wedstrijd :rij="[8, 7, 6, 5, 4, 3, 2, 1]" />
+
+<!--
+UITLEG stap 2 (0:24 tot 0:27). Weer eerst voorspellen. Dit gaat sneller dan de vorige slide.
+Klik 1: insertion sort laat de 7 helemaal naar voren zakken.
+Klik 4: "Bij selection sort staat na vier rondes alles al goed, maar hij blijft zoeken."
+Eindstand: selection sort 28 en 4, insertion sort 28 en 28.
+Slotzin: "Nu is insertion sort niet sneller. En hij wisselt veel vaker: elke kaart moet langs alle anderen."
+Loopt de les uit: klik 1 tot en met 3, dan "en zo gaat het door", en de eindstand noemen.
+-->
+
+---
+clicks: 1
+---
+
+# Selection sort op 6 gesorteerde getallen: hoeveel vergelijkingen?
+
+<Keuze :opties="['15', '5', '0', '36']" :goed="0" />
+
+<!--
+CONTROLE 2 (0:27 tot 0:29), doel 2. Wisbordjes, tegelijk omhoog.
+Goed is A: 5 + 4 + 3 + 2 + 1 = 15. Selection sort zoekt elke ronde de hele rest af, ook als de rij al klaar is.
+Wie B kiest, geeft het antwoord van insertion sort. Wie C kiest, denkt dat het algoritme ziet dat de rij klaar is. Wie D kiest, rekent 6 × 6.
+Minder dan 80% goed: terug naar slide 8 en 5 + 4 + 3 + 2 + 1 op het bord uitschrijven.
+-->
+
+---
+clicks: 1
+---
+
+# De invoer bepaalt hoeveel werk insertion sort heeft
+
+| 8 getallen | selection sort | insertion sort |
+| --- | --- | --- |
+| gesorteerd | 28 vergelijkingen, 0 wissels | 7 vergelijkingen, 0 wissels |
+| omgekeerd | 28 vergelijkingen, 4 wissels | 28 vergelijkingen, 28 wissels |
+| 5 2 7 1 8 3 6 4 | <span v-click>28 vergelijkingen, 5 wissels</span> | <span v-click="1">18 vergelijkingen, 13 wissels</span> |
+
+<!--
+UITLEG stap 3 (0:29 tot 0:32). Voor ik klik: "Wat doet selection sort op de derde rij?" De klas zegt: 28. Dan klikken.
+Ophalen uit B1.2: "Bij lineair zoeken had je een beste en een ergste geval. Wat was dat?" Dan: "Bij sorteren werkt het net zo. Het beste geval is de rij met het minste werk. Voor insertion sort is dat een gesorteerde rij."
+"Het ergste geval is de rij met het meeste werk. Voor insertion sort is dat een omgekeerde rij."
+"Bij selection sort zijn beste en ergste geval voor vergelijkingen gelijk: altijd 28."
+-->
+
+---
+clicks: 1
+---
+
+# 1000 gesorteerde namen, één erbij. Wat is het snelst?
+
+De nieuwe naam komt achteraan. Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['selection sort', 'insertion sort', 'even snel', 'hangt af van de naam']" :goed="1" />
+
+<!--
+CONTROLE 3 (0:32 tot 0:34), doel 3. Wisbordjes, tegelijk omhoog.
+Goed is B. Insertion sort: alle oude namen liggen meteen goed, één vergelijking per ronde. Alleen de nieuwe naam zakt een stuk. Samen hoogstens 1999. Selection sort: meer dan 500 000.
+Wie A kiest, onthoudt dat selection sort weinig wissels doet, maar hier is het zoeken het werk.
+Wie C kiest, denkt dat het werk alleen van de lengte afhangt: terug naar de tabel.
+Wie D kiest, heeft half gelijk: hoe ver de naam zakt, hangt van de naam af. Maar insertion sort is altijd sneller.
+-->
+
+---
+clicks: 1
+---
+
+# Samen: insertion sort op het werkblad
+
+Opdracht 1. Schrijf na elke ronde de rij op en tel mee.
+
+<p class="rij-groot">4  7  2  9  5  1</p>
+
+<style>
+.slidev-layout p.rij-groot { font-size: 40px; font-weight: 700; word-spacing: 0.5em; margin: 18px 0; }
+</style>
+
+<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Hoeveel vergelijkingen en wissels in totaal? Schrijf allebei op je wisbordje.
+
+</div>
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 4 (0:34 tot 0:39), doel 1 en 2. Ronde 1 doe ik voor op het bord: "Ik pak de 7. Is 4 groter? Nee: ligt goed. Eén vergelijking, nul wissels."
+Ronde 2 en 3 in tweetallen, ronde 4 en 5 alleen. Daarna klikken: totaal op het wisbordje.
+Goed: 12 vergelijkingen, 9 wissels.
+Wie 11 heeft, vergat een vergelijking die "nee" opleverde. Ook "nee" is een vergelijking.
+Minder dan 80% goed: ronde 4 en 5 samen op het bord.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Havo: opdracht 2, dan opdracht 3
+- Vwo: opdracht 3, dan 4a tot en met 4c
+- Kaartjes mogen op tafel blijven
+
+<Timer :minuten="8" />
+
+<!--
+ZELFSTANDIG WERKEN (0:39 tot 0:47). Alleen starten als controle 3 en 4 goed gingen.
+Ik loop eerst langs wie bij controle 1 of 4 twijfelde.
+Huiswerk havo: opdracht 5 (ongeveer 15 minuten). Vwo: 4d en opdracht 5 (ongeveer 20 minuten). Opdracht 6 is extra.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Voer insertion sort uit op 4 1 3 2. Schrijf de rij na elke ronde.
+2. Hoeveel vergelijkingen en wissels deed je?
+3. Een rij van 1000 staat al op volgorde. Welk algoritme is sneller? Waarom?
+
+<!--
+EXIT-TICKET (0:47 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+Antwoorden: 1 4 3 2, dan 1 3 4 2, dan 1 2 3 4. Zes vergelijkingen, vier wissels. Insertion sort: elke kaart ligt meteen goed (999 tegen 499 500).
+Na de les sorteer ik op vraag 3: wie "even snel" schrijft, heeft doel 3 nog niet.
+-->
+
+---
+layout: end
+---
+
+# Kan het met veel minder?
+
+Volgende les: verdeel en heers
+
+<!--
+AFSLUITING (0:49). Vooruitblik op B1.6. Op een omgekeerde rij doen allebei 28 vergelijkingen. Kan het met veel minder? Neem je kaartjes de volgende les weer mee, of lever ze in bij mij.
+-->

@@ -1,0 +1,189 @@
+# Lesplan E1.1: Een computer in lagen
+
+| | |
+| --- | --- |
+| **Code** | E1.1 |
+| **Domein** | E Architectuur, subdomein E1 Decompositie |
+| **Eindtermen** | E1 (structuur en werking van digitale artefacten uitleggen met de lagen fysiek, logisch en toepassing, hun componenten en de interactie daartussen) |
+| **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
+| **Duur** | 50 minuten |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Vorige les** | geen (eerste les van domein E) |
+| **Volgende les** | E1.2 Processor en geheugen |
+| **Voorkennis** | een variabele is een vakje in het geheugen (D1.2); een programma is tekst die de computer uitvoert (D1.1) |
+
+**Aanname over de buren.** Deze les legt de woorden vast die elke les van E1 en E2 gebruikt: **fysieke laag, logische laag, toepassingslaag**. De andere bouwers van E1.4 tot en met E1.9 en E2 zijn gevraagd precies deze woorden te gebruiken. Ik neem aan dat E1.4 uitlegt wat het besturingssysteem doet, dat E1.5 het vertalen van broncode behandelt, en dat E1.6 tot en met E1.8 het netwerk behandelen met een eigen indeling in lagen. Ik zeg in deze les alleen dat er "andere indelingen in lagen" bestaan en laat het daarbij. Ik neem ook aan dat de leerlingen nog nooit iets over processor of geheugen hebben gehad in dit vak; ze kennen de woorden uit het dagelijks leven en uit D1.2 (geheugen).
+
+## Leerdoelen
+
+Aan het eind van deze les kan de leerling:
+
+1. voorbeelden van onderdelen en software indelen in de fysieke laag, de logische laag en de toepassingslaag, en zeggen waarom;
+2. uitleggen hoe een actie (opslaan in Word) door de drie lagen gaat: de vraag gaat omlaag, het antwoord omhoog, en elke laag praat alleen met zijn buren;
+3. bij een verandering (een nieuwe app, een update, meer geheugen) zeggen welke laag verandert en welke niet.
+
+Waarom dit ertoe doet: een computer, een telefoon of een pinautomaat is te groot om in één keer te begrijpen. Wie het apparaat in lagen kan ophakken, weet bij een storing waar hij moet zoeken, en bij een verbetering wat hij moet vervangen. Dit is ook de taal waarmee de rest van het domein een app, een netwerk en een beveiligingsprobleem beschrijft.
+
+De doelen komen op slide 6, na de stapel. Dat is een bewuste keuze: de leerlingen vinden de lagen eerst zelf, daarna geef ik ze een naam en zeg ik wat ze ermee gaan kunnen.
+
+## Lesverloop in één oogopslag
+
+| Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
+| --- | --- | --- | --- | --- |
+| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over variabele en geheugen, wisbordjes | Schrijft een letter, steekt op |
+| 0:03 | Ontdekken | 3, 4 | Deelt kaartjes uit, laat de stapels onthullen | Legt in tweetallen twaalf kaartjes in een stapel, zegt waarom |
+| 0:12 | De namen | 5 | Geeft de drie lagen hun naam | Schrijft de drie woorden op |
+| 0:14 | Leerdoelen | 6 | Benoemt de doelen en het waarom | Luistert |
+| 0:15 | Uitleg stap 1, controle 1 | 7 | Wisbordvraag over de camera-app | Schrijft, steekt op |
+| 0:17 | Voordoen, uitleg stap 2 | 8 | Speelt Opslaan door de lagen, denkt hardop | Voorspelt, zegt mee welke laag |
+| 0:23 | Controle 2 | 9 | Wisbordvraag | Schrijft, steekt op |
+| 0:25 | Uitleg stap 3, controle 3 | 10, 11 | Laat zien dat één laag vervangen kan worden | Schrijft, steekt op |
+| 0:29 | Begeleide inoefening, controle 4 | 12 | Ik doe 1 en 2, wij doen 3 en 4 | Werkblad opdracht 2, laatste twee alleen |
+| 0:35 | Zelfstandig werken | 13 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
+| 0:45 | Afsluiting | 14, 15 | Exit-ticket, vooruitblik | Vult briefje in |
+
+De tijden tellen op tot 50 minuten: 3 + 9 + 2 + 1 + 2 + 6 + 2 + 4 + 6 + 10 + 4 + 1 = 50.
+
+**Loopt de les uit:** laat slide 10 vervallen en doe de vraag van slide 11 direct na slide 9; de les erna hoort dan één minuut extra uitleg over "een laag vervangen". Kort daarna het zelfstandig werken in tot opdracht 3 (havo) of opdracht 4 (vwo). Sla controle 2 en het exit-ticket nooit over.
+
+## Voorkennis activeren
+
+**Slide 2, 3 minuten.** Eén ophaalvraag uit D1.2: waar staat `x = 5` in de computer? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
+
+- Goed antwoord: B (in het geheugen).
+- Wie A kiest, verwart wat je ziet met wat er bewaard wordt. `print` laat de waarde zien, het geheugen bewaart hem.
+- Wie C kiest, denkt aan het toetsenbord als plek. Het toetsenbord is invoer; de waarde moet daarna ergens bewaard worden.
+- Wie D kiest, ziet Python als plek. Python is een programma dat draait; de 5 staat in het geheugen.
+- Vervolgvraag, mondeling: "Is het geheugen iets wat je kunt vastpakken?" Ja, het is een chip. Daar open ik mee: een computer bestaat uit onderdelen die je kunt aanraken, en uit software die er niet te pakken is.
+
+## Uitleg in kleine stappen
+
+Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leerling doet.
+
+| Stap | Slide | Het ene nieuwe idee | Wat er niet bij komt |
+| --- | --- | --- | --- |
+| 0 | 3, 4 | Wat onderaan ligt, heeft niets anders nodig (zelf ontdekt) | Nog geen namen |
+| 1 | 5, 7 | Drie lagen: fysiek, logisch, toepassing, met hun namen | Wat het besturingssysteem precies doet (E1.4) |
+| 2 | 8 | Een vraag gaat omlaag, het antwoord omhoog, en elke laag praat alleen met zijn buren | Hoe de opslagchip bits schrijft |
+| 3 | 10 | Eén laag vervangen betekent: de andere lagen blijven werken | Wat er misgaat als de nieuwe laag niet past |
+
+**Ontdekken (slide 3 en 4, 9 minuten).**
+
+1. Slide 3: ik deel per tweetal een set van twaalf kaartjes uit (werkblad, bijlage) en zeg alleen de regel: "Onderaan ligt wat niets anders nodig heeft. Bovenaan ligt wat alles eronder nodig heeft. Je mag rijen maken." Drie minuten.
+2. Ik loop rond en vraag: "Heeft Minecraft Windows nodig, of Windows Minecraft?" en "Wat heeft Windows zelf nodig om te kunnen draaien?" Ik noem de woorden hardware, software en laag niet.
+3. Twee tweetallen laten hun stapel zien en zeggen waarom. Verwacht: sommigen maken twee rijen (onderdelen en programma's), anderen vier. Beide zijn bruikbaar.
+4. Slide 4: ik klik de drie rijen open, van onderaf: klik 1 onderdelen die je kunt aanraken, klik 2 de rij daarboven, klik 3 de bovenste rij. Bij elke rij vraag ik: "Waarom ligt dit onder dat?" Een leerling zegt de drie rijen in eigen woorden.
+5. Wie twee rijen had, vraag ik: "Wat is het verschil tussen Windows en WhatsApp?" Windows regelt de onderdelen en laat andere programma's draaien. WhatsApp doet iets voor jou. Zo komt de middelste rij.
+
+De kaartjes: Processor, Scherm, Accu, Werkgeheugen (onderste rij); Windows, Android, iOS, Stuurprogramma printer (middelste rij); WhatsApp, Minecraft, Camera-app, Thonny (bovenste rij).
+
+**De namen (slide 5, 2 minuten).** Ik lees de stapel van onder naar boven voor en geef de woorden. De omschrijvingen zijn bewust kort:
+
+- **fysieke laag:** alles wat je kunt aanraken: processor, geheugen, opslag, scherm, camera, accu;
+- **logische laag:** de software die de onderdelen aanstuurt en beheert: het besturingssysteem en de stuurprogramma's;
+- **toepassingslaag:** de programma's waar jij zelf mee werkt: apps, spelletjes, jouw eigen Python-programma's.
+
+Ik zeg erbij dat "stuurprogramma" een klein programma is dat weet hoe één onderdeel bediend wordt (ook wel *driver*). De leerlingen schrijven de drie woorden op, want ze komen in elke les van dit blok terug.
+
+## Voordoen (hardop denken)
+
+**Slide 8, 6 minuten.** Ik speel "Opslaan in Word" door de lagen. Eén klik per denkstap. Voor klik 2 vraag ik: "Praat Word nu rechtstreeks met de opslagchip?" Twee leerlingen gokken. Dan klik ik.
+
+Wat ik hardop zeg per klik (klik 0 is de beginstand):
+
+| Klik | Wat ik zeg |
+| --- | --- |
+| 0 | "Ik typ een werkstuk in Word. Alles wat je nu ziet, gebeurt in de toepassingslaag." |
+| 1 | "Ik klik op Opslaan. Word weet dat dit bestand bewaard moet worden. Maar Word weet niet hoe een opslagchip werkt." |
+| 2 | "Dus Word vraagt het aan de laag eronder: het besturingssysteem. Dat is de logische laag. De vraag gaat omlaag." |
+| 3 | "Het besturingssysteem weet hoe deze chip werkt en stuurt hem aan. Nu zijn we bij de fysieke laag." |
+| 4 | "De chip schrijft de bits. Alleen hier verandert er echt iets in een onderdeel dat je kunt aanraken." |
+| 5 | "Het antwoord gaat omhoog: gelukt. Eerst naar de logische laag." |
+| 6 | "Dan naar Word. Word laat zien: opgeslagen. Jij hebt van al die lagen niets gemerkt." |
+
+Vanaf klik 3 vraag ik de klas steeds: "In welke laag zijn we nu?" Ik zeg bij klik 2 en 6 dezelfde zin: "Elke laag praat alleen met de laag onder zich en de laag boven zich." Ik benoem expliciet dat Word nooit rechtstreeks met de chip praat.
+
+## Begeleide inoefening en controle van begrip
+
+Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+
+| Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 7 | In welke laag zit de camera-app? | C (toepassingslaag) | 1 | Twee voorbeelden op het bord (Spotify, de accu), dan opnieuw |
+| 2 | 9 | Welke software praat met de opslagchip? | B (het besturingssysteem) | 2 | De reis van slide 8 nog eens afspelen, de klas noemt bij elke klik de laag |
+| 3 | 11 | Een snellere processor: welke laag verandert? | A (de fysieke laag) | 3 | Slide 10 herhalen en bij elk voorbeeld vragen "wat blijft hetzelfde?" |
+| 4 | 12 | Nummer 5 en nummer 3 van de pinautomaat: welke laag? | beide logische laag | 1 | Opdracht 3 niet alleen laten doen, eerst samen de reis van de pinpas bekijken |
+
+Wat de foute antwoorden betekenen:
+
+- Moment 1, antwoord A: de leerling verwart de camera met de camera-app. De camera is het onderdeel, de app het programma dat hem gebruikt.
+- Moment 1, antwoord B: de leerling rekent alle software tot de logische laag. Vraag: "Werkt de camera-app direct met de camera, of via iets anders?"
+- Moment 2, antwoord A: de leerling slaat de logische laag over. Terug naar de reis: "Waar ging de vraag naartoe na Word?"
+- Moment 2, antwoord C: de leerling bedoelt de gebruiker. Jij zit boven de toepassingslaag en praat alleen met de app.
+- Moment 2, antwoord D: het scherm is een onderdeel, geen software.
+- Moment 3, antwoord D: de leerling denkt dat alles meeverandert. Vraag: "Moet je WhatsApp opnieuw installeren?" Nee, de app werkt gewoon sneller.
+- Moment 3, antwoord B: het besturingssysteem gebruikt de processor, maar de processor zelf is een onderdeel.
+- Moment 4, "fysiek" bij het stuurprogramma van de kaartlezer: de leerling ziet de naam "kaartlezer" en denkt aan het onderdeel. Het stuurprogramma is software.
+
+**Begeleide inoefening (slide 12, 6 minuten), werkblad opdracht 2.** Een pinautomaat in drie lagen, zes onderdelen.
+
+- Ik doe nummer 1 en 2 voor: "Een toetsenpaneel kan ik aanraken, dus fysieke laag." "Een menu waar de klant mee werkt: toepassingslaag."
+- Wij doen nummer 3 en 4: de klas zegt de laag, ik schrijf op het bord. Bij nummer 3: "Het stuurprogramma is software die de kaartlezer aanstuurt, dus logische laag."
+- Jij doet nummer 5 en 6 alleen. Daarna controle 4, schrijven en tonen: nummer 5 en nummer 3.
+
+## Zelfstandig werken
+
+**Slide 13, 10 minuten.** Alleen starten als controle 3 en 4 goed gingen. Anders eerst opdracht 2 klassikaal afmaken en de tijd inkorten.
+
+| Opdracht | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- |
+| 3 | De reis van een foto door de lagen (zes stappen ordenen en de laag erbij) | in de les | overslaan | 4 |
+| 4 | Welke laag verandert? (zes situaties) | in de les | in de les | 5 havo, 4 vwo |
+| 5 | Redeneren: waarom lagen werken en wat ze kosten | extra | in de les | 5 |
+| 6 | Een eigen apparaat in lagen | huiswerk | huiswerk | 10 |
+
+In de tabel is opstarten meegeteld: de opdrachten zijn op papier, dus er is geen computer nodig. Havo: opdracht 3 en 4 in de les (9 minuten, 1 minuut ruimte). Vwo: opdracht 4 (4 minuten) en 5 (5 minuten), 1 minuut ruimte. Wie sneller klaar is, begint aan opdracht 6.
+
+**Huiswerk:** opdracht 6, ongeveer 10 minuten, voor beide routes. Havo: wat in de les niet af kwam van opdracht 4 erbij (hoogstens 3 minuten). Vwo: wat niet af kwam van opdracht 5 erbij (hoogstens 4 minuten).
+
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+
+## Afsluiting (exit-ticket)
+
+**Slide 14, 4 minuten.** Vier vragen op een briefje, naam erop, inleveren bij de deur:
+
+1. Noem een voorbeeld uit elke laag (doel 1; bijvoorbeeld processor, Android, WhatsApp).
+2. Word slaat een bestand op. Welke laag zit tussen Word en de opslagchip? (doel 2; de logische laag, het besturingssysteem)
+3. Je koopt meer opslag. Welke laag verandert? (doel 3; de fysieke laag)
+4. Wat snap je nog niet helemaal?
+
+Na de les sorteer ik de briefjes op vraag 2. Bij veel foute antwoorden leg ik de reis aan het begin van E1.2 in één minuut opnieuw uit.
+
+Slide 15 is de vooruitblik: we hebben in de fysieke laag een blokje "processor" gezien zonder erin te kijken. Volgende les kijken we erin (E1.2).
+
+## Differentiatie havo/vwo
+
+- **Havo:** indelen in lagen en de reis van een actie volgen (opdracht 3 en 4). Geen vragen over waarom lagen bestaan of wat ze kosten.
+- **Vwo:** dezelfde kern, maar in opdracht 5 redeneren: waarom WhatsApp op honderden verschillende telefoons werkt zonder dat de makers elke telefoon kennen (de logische laag verbergt de verschillen), waarom er een versie per besturingssysteem is, en wat het nadeel van extra lagen is.
+- **Sneller klaar (beide):** opdracht 6, een apparaat naar keuze in lagen verdelen.
+- **Meer steun nodig:** opdracht 2 nog eens, met de woorden van slide 5 erbij; of bij opdracht 3 eerst alleen de laag zoeken en daarna de volgorde.
+
+## Misconcepties
+
+| Misconceptie | Hoe je hem herkent | Wat helpt |
+| --- | --- | --- |
+| Software is één blok | Leerling rekent alles wat geen onderdeel is tot "software" en ziet geen verschil tussen Windows en WhatsApp | Slide 4: "Heeft WhatsApp Windows nodig, of Windows WhatsApp?" |
+| Een app praat rechtstreeks met de hardware | Antwoord A bij controle 2 | Slide 8: Word vraagt het besturingssysteem, nooit de chip |
+| Een app en het onderdeel dat hij gebruikt zijn hetzelfde | Antwoord A bij controle 1 (camera en camera-app) | Onderdeel en programma naast elkaar op het bord |
+| Een verandering in één laag verandert alles | Antwoord D bij controle 3 | Slide 10: "Wat blijft hetzelfde?" |
+| Lagen zijn plaatsen in de computer | Leerling zoekt de logische laag "ergens in" het apparaat | Zeg het zo: lagen zijn een manier om te denken en te beschrijven, niet een plek |
+
+## Materiaal
+
+- Deck: `slides.md` in deze map (`npm run les -- E1.1` vanuit `tooling/projects/informatica`).
+- [Werkblad](werkblad.md), één per leerling (met kaartjes in de bijlage), en de [antwoorden](antwoorden.md).
+- Per tweetal een set van twaalf kaartjes, uit de bijlage van het werkblad geknipt. Vooraf te knippen; reken op vijf minuten voorbereiding.
+- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Geen computer nodig.
+- Bron voor de drie lagen: de eindterm E1 in het examenprogramma informatica havo/vwo (examenblad.nl, examenjaar 2026), zoals weergegeven in `curriculum.md`. **nakijken:** de letterlijke omschrijving van elke laag in het examenprogramma of in de SLO-handreiking; ik kon de pdf niet letterlijk lezen. De omschrijvingen in deze les zijn mijn uitwerking: fysiek is wat je kunt aanraken, logisch is software die de onderdelen aanstuurt, toepassing is wat de gebruiker zelf gebruikt.
+- Slide 4 en slide 8 hangen aan het kliknummer, dus terugklikken en direct springen werken.

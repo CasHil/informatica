@@ -1,0 +1,178 @@
+# Werkblad C5.2: Vragen stellen met SELECT en WHERE
+
+Naam: ............................................  Klas: ..............
+
+Alle namen en cijfers zijn verzonnen. Bij de opdrachten gebruik je deze drie tabellen. Het zijn dezelfde als vorige les.
+
+**leerlingen**
+
+| leerling_id | voornaam | klas | woonplaats |
+| --- | --- | --- | --- |
+| 1 | Sam | 4H | Zeist |
+| 2 | Noor | 4V | Utrecht |
+| 3 | Daan | 4H | Utrecht |
+| 4 | Yara | 4V | Bunnik |
+| 5 | Milan | 4H | Zeist |
+| 6 | Lotte | 4V | Utrecht |
+| 7 | Ravi | 4H | Bunnik |
+| 8 | Fenna | 4V | Zeist |
+
+**vakken**
+
+| vak_id | naam | docent |
+| --- | --- | --- |
+| 1 | Wiskunde | Smit |
+| 2 | Engels | Bakker |
+| 3 | Informatica | Visser |
+| 4 | Biologie | Mulder |
+
+**cijfers**
+
+| cijfer_id | leerling_id | vak_id | cijfer | datum |
+| --- | --- | --- | --- | --- |
+| 1 | 1 | 1 | 6.5 | 2026-09-18 |
+| 2 | 1 | 2 | 7.0 | 2026-09-25 |
+| 3 | 1 | 3 | 8.0 | 2026-10-02 |
+| 4 | 2 | 1 | 8.5 | 2026-09-18 |
+| 5 | 2 | 2 | 9.0 | 2026-09-25 |
+| 6 | 2 | 3 | 7.5 | 2026-10-02 |
+| 7 | 3 | 1 | 4.5 | 2026-09-18 |
+| 8 | 3 | 2 | 6.0 | 2026-09-25 |
+| 9 | 3 | 3 | 7.0 | 2026-10-02 |
+| 10 | 4 | 1 | 7.5 | 2026-09-18 |
+| 11 | 4 | 3 | 9.5 | 2026-10-02 |
+| 12 | 5 | 1 | 5.0 | 2026-09-18 |
+| 13 | 5 | 2 | 5.5 | 2026-09-25 |
+| 14 | 5 | 3 | 6.5 | 2026-10-02 |
+| 15 | 6 | 1 | 9.0 | 2026-09-18 |
+| 16 | 6 | 2 | 8.0 | 2026-09-25 |
+| 17 | 7 | 2 | 4.0 | 2026-09-25 |
+| 18 | 7 | 3 | 6.0 | 2026-10-02 |
+| 19 | 1 | 1 | 7.5 | 2026-11-06 |
+| 20 | 3 | 1 | 6.0 | 2026-11-06 |
+| 21 | 5 | 1 | 5.5 | 2026-11-06 |
+| 22 | 6 | 1 | 8.0 | 2026-11-06 |
+| 23 | 2 | 3 | 8.5 | 2026-11-13 |
+| 24 | 7 | 3 | 5.0 | 2026-11-13 |
+
+Een zoekopdracht heeft deze vorm. Let op de aanhalingstekens: tekst staat tussen enkele aanhalingstekens, een getal niet.
+
+```sql
+SELECT kolommen
+FROM tabel
+WHERE voorwaarde;
+```
+
+Drie vragen bij elke vertaling: welke tabel (FROM)? welke rijen (WHERE)? welke kolommen (SELECT)?
+
+## Opdracht 1: welke vraag hoort bij de markering? (samen)
+
+Op het scherm licht een stuk van de tabel leerlingen op: de kolommen voornaam en klas, bij de leerlingen uit Zeist.
+
+**a.** Schrijf de vraag in gewone woorden op.
+
+........................................................................................................
+
+**b.** Welke kolommen kiest de vraag? Welke rijen?
+
+**c.** Bedenk zelf een vraag over de tabel vakken. Welke kolommen en welke rijen kiest jouw vraag?
+
+## Opdracht 2: van vraag naar zoekopdracht (samen, daarna alleen)
+
+**a.** (wij doen) Geef cijfer_id, vak_id en cijfer van alle cijfers onder 5.5.
+
+```sql
+SELECT ...........................
+FROM ..............................
+WHERE .............................;
+```
+
+**b.** (jij doet) Geef voornaam en klas van de leerlingen uit Utrecht die in 4V zitten. Schrijf de hele zoekopdracht op je wisbordje en hier:
+
+........................................................................................................
+
+## Opdracht 3: zoekopdrachten schrijven (iedereen, op papier)
+
+Schrijf de hele zoekopdracht en voorspel hoeveel rijen hij geeft. Controleer het straks in opdracht 4.
+
+| | Vraag | Jouw zoekopdracht | Voorspeld aantal rijen |
+| --- | --- | --- | --- |
+| a | Alle kolommen van de leerlingen uit Bunnik | | |
+| b | De naam en de docent van alle vakken | | |
+| c | cijfer_id en cijfer van alle cijfers van leerling 7 | | |
+| d | De voornamen van de leerlingen uit 4H die in Zeist wonen | | |
+
+## Opdracht 4: uitvoeren en controleren (iedereen, computer)
+
+Start `vraag.py` (of de browsertool met `schooldb.sql`).
+
+**a.** Voer 3a tot en met 3d uit. Klopte je voorspelling? Zo niet: wat had je anders moeten lezen?
+
+**b.** Maak met opzet twee fouten en schrijf de melding op.
+
+| Wat je typt | Melding of resultaat |
+| --- | --- |
+| `SELEKT * FROM leerlingen;` | |
+| `SELECT * FROM leerlingen WHERE woonplaats = Zeist;` | |
+| `SELECT * FROM leerlingen WHERE woonplaats = 'zeist';` | |
+
+Leg bij elk uit wat de oorzaak is.
+
+## Opdracht 5: zelf zoekopdrachten maken (havo)
+
+**a.** cijfer_id en cijfer van alle cijfers voor Engels (vak_id 2) van 8 of hoger.
+
+**b.** Alle kolommen van de cijfers van na 31 oktober. De datum staat als tekst, jaar-maand-dag: `'2026-10-31'`. Waarom werkt `>` bij zo'n datum?
+
+*Huiswerk of extra:*
+
+**c.** Alle kolommen van de cijfers van leerling 3 die lager dan 6 zijn.
+
+**d.** De voornamen van de leerlingen die niet in Zeist wonen. Gebruik `<>`.
+
+## Opdracht 6: OR en haakjes (vwo)
+
+Met `OR` is het genoeg dat één van de twee voorwaarden klopt.
+
+**a.** De voornamen van de leerlingen die in 4V zitten of in Bunnik wonen. Voorspel eerst het aantal rijen.
+
+**b.** Voorspel bij beide zoekopdrachten hoeveel rijen er komen en welke voornamen. Voer ze daarna uit.
+
+```sql
+SELECT voornaam FROM leerlingen
+WHERE klas = '4V' OR woonplaats = 'Bunnik' AND voornaam = 'Ravi';
+
+SELECT voornaam FROM leerlingen
+WHERE (klas = '4V' OR woonplaats = 'Bunnik') AND voornaam = 'Ravi';
+```
+
+Wat doen de haakjes? Welke regel volgt hieruit?
+
+*Huiswerk of extra:*
+
+**c.** Alle kolommen van de cijfers voor Wiskunde (vak_id 1) of Informatica (vak_id 3) die onvoldoende zijn (onder 5.5). Schrijf de zoekopdracht met haakjes. Hoeveel rijen? Hoeveel rijen krijg je als je de haakjes weglaat, en waarom?
+
+## Opdracht 7: dezelfde vraag in Python (huiswerk, computer)
+
+Zet `schooldata.py` en `schooldb.sql` in dezelfde map als je programma. Met `lees_tabel` krijg je een tabel als lijst van dictionaries (D1.17).
+
+```python
+from schooldata import lees_tabel
+
+leerlingen = lees_tabel("leerlingen")
+cijfers = lees_tabel("cijfers")
+```
+
+**a.** Schrijf een lus die de voornamen print van de leerlingen uit 4H die in Zeist wonen. Vergelijk met je antwoord op 3d.
+
+**b.** Schrijf een lus die van alle cijfers onder 5.5 het cijfer_id en het cijfer print. Vergelijk met het resultaat van 2a.
+
+**c.** (vwo) Doe hetzelfde als 6b (tweede zoekopdracht, met haakjes) in Python met `and`, `or` en haakjes. Vul daarna in:
+
+| SQL | Python |
+| --- | --- |
+| `=` | |
+| `<>` | |
+| `AND` | |
+| `FROM leerlingen` | |
+| `SELECT voornaam` | |

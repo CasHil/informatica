@@ -7,6 +7,7 @@
 | **Eindtermen** | D1 (programmacomponenten ontwikkelen in een imperatieve taal: een eigen programma met functies, een lijst of dictionary, herhaling en keuze), A1 (ontwerpen en ontwikkelen: eisen opstellen, een ontwerp maken, plannen), A3 (samenwerken: in een tweetal taken verdelen en afspraken maken) |
 | **Niveau** | havo en vwo, met eigen basiseisen voor het programma |
 | **Duur** | 50 minuten; les 1 van een practicum van vier lessen (D1.22 tot en met D1.25) |
+| **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | D1.21 Bibliotheken gebruiken |
 | **Volgende les** | D1.23 Practicum eigen programma: de kern bouwen en testen |
 | **Voorkennis** | eisen opschrijven voordat er code is, bouwen in fasen, een test heeft een invoer en een verwachte uitkomst (D1.9); functies, parameters en `return` (D1.10 tot en met D1.12); lijsten en lussen over een lijst (D1.13, D1.14); dictionaries en een lijst van dictionaries (D1.16, D1.17); tekstbestanden (D1.18); opdelen in deeltaken, de functiekaart, eerst het hoofdprogramma met voorlopige versies (D1.19); de vijf vragen voor leesbare code (D1.20); `random` en `math` met de kaart (D1.21) |

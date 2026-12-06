@@ -7,6 +7,7 @@
 | **Eindtermen** | D1 (programmacomponenten ontwikkelen in een programmeertaal) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
+| **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | D1.1 Je eerste programma: opdrachten in volgorde |
 | **Volgende les** | D1.3 Invoer en datatypes |
 | **Voorkennis** | een programma loopt van boven naar beneden, `print` met tekst tussen aanhalingstekens en met een komma tussen stukken tekst, commentaar met `#`, een foutmelding lezen (regelnummer, laatste regel) en de startroutine in de editor (alles D1.1) |

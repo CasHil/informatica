@@ -7,6 +7,7 @@
 | **Eindtermen** | D2 (structuur en werking van gegeven programmacomponenten uitleggen, en ze aanpassen na evaluatie), A5 (hulpmiddelen gebruiken: de foutmeldingen van Python) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
+| **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | D2.1 Code lezen: voorspel de uitvoer |
 | **Volgende les** | D2.3 Testen: testgevallen en randen |
 | **Voorkennis** | een foutmelding lezen in drie stappen: regelnummer, pijltje, laatste regel (D1.1); `NameError` (D1.2), `TypeError` en `input()` geeft tekst (D1.3), `IndexError` (D1.13), `KeyError` (D1.16); een test heeft een invoer en een verwachte uitkomst (D1.9, D1.19); het zoekgebied: een fout zit in wat nieuw is sinds het programma voor het laatst werkte (D1.23); een melding van een fout heeft drie delen: wat ik deed, wat ik verwachtte, wat er gebeurde (D1.24); functies die elkaar aanroepen en de bladwijzer bij de aanroep (D1.10, D1.11); het hoger-of-lagerspel (D1.9); eerst kijken, dan sporen, dan benoemen (D2.1) |

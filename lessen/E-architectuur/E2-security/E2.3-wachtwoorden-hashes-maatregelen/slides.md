@@ -1,0 +1,380 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "E2.3 Wachtwoorden, hashes en andere technische maatregelen"
+info: Informatica havo/vwo, domein E Architectuur, subdomein E2 Security.
+layout: cover
+transition: fade
+---
+
+# Een gelekte database
+
+Wachtwoorden, hashes en meer
+
+<!--
+Les E2.3. Vorige les: E2.2 (versleuteling). Dit is de laatste les van E2.
+Klaarleggen: wisbordjes en stiften, werkblad E2.3 (één per leerling, met opdracht 0), exit-tickets, rekenmachine. Leerlingen pakken hun huiswerk van E2.1 (opdracht 5, eigen ideeën tegen zes bedreigingen) erbij.
+-->
+
+---
+clicks: 1
+---
+
+# Noor wil Sam iets sturen dat alleen hij leest. Wat gebruikt ze?
+
+<Keuze :opties="['Haar eigen private sleutel', 'De private sleutel van Sam', 'De publieke sleutel van Sam', 'Geen sleutel']" :goed="2" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). CONTROLE 1. Ophalen uit E2.2: het open slot. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed: C. Het open slot van Sam is de publieke sleutel; alleen Sam heeft de private sleutel.
+Wie B kiest, wisselt publiek en privé om: de private sleutel verlaat Sam nooit. Wie A kiest, vergeet dat Sam het kistje open moet krijgen.
+Mondeling: "In welke laag zit de meeluisteraar?" (logische laag). Minder dan 80% goed: slide 12 van E2.2 in gedachten: het slot, het kistje, de sleutel.
+Overgang: "Onderweg is het veilig. Maar wat gebeurt er met je wachtwoord als het bij de site is aangekomen?"
+-->
+
+---
+layout: statement
+build: lines
+---
+
+# Een webshop is gehackt
+
+De database staat online. Kijk wat erin staat.
+
+<!--
+ONTDEKKEN (0:03 tot 0:04). Alles hier is verzonnen: de webshop, de gebruikers, de wachtwoorden.
+Zeg: "Iemand heeft de database van een webshop gekopieerd en online gezet. Dit is een stukje ervan." Volgende slide.
+-->
+
+---
+clicks: 2
+---
+
+# Wat weet je nu over de wachtwoorden?
+
+<Lek />
+
+<!--
+ONTDEKKEN (0:04 tot 0:07). Bedien met klikken. Eerst laat ik de tabel zonder klik staan en vraag in tweetallen, 1 minuut: "Wat valt je op? Wat kun je lezen?"
+Verwacht: je kunt geen wachtwoord lezen; de codes zijn even lang; twee gebruikers hebben dezelfde code.
+Klik 1: Sam en Daan lichten op. Vraag: "Wat zegt dat over hun wachtwoord?" (hetzelfde). Vraag: "En wat kun je niet zien?" (wat het wachtwoord is).
+Klik 2: de vraag. "Als er niet staat wat het wachtwoord is, hoe weet de site dan dat jij het goede intypt?" Laat twee gokken komen, ga naar de volgende slide.
+Ik zeg het woord hash nog niet.
+-->
+
+---
+clicks: 5
+---
+
+# Wat komt er uit de machine?
+
+<div class="vs-ruim"><Voorspel :breed="330" :rijen="[
+  { code: 'pizza', uit: '9ed1515819de', bij: '' },
+  { code: 'pizza', uit: '9ed1515819de', bij: 'dezelfde invoer' },
+  { code: 'Pizza', uit: 'f12958816a49', bij: 'één hoofdletter' },
+  { code: 'pizza1', uit: '9aadd0e12af6', bij: 'één teken erbij' },
+  { code: 'Een lang bericht', uit: '7bc7da55232a', bij: 'even lang' },
+]" /></div>
+
+<style>
+.vs-ruim :deep(.vs-rij) { grid-template-columns: var(--vs-breed) 36px 240px 1fr; }
+</style>
+
+<!--
+ONTDEKKEN (0:07 tot 0:10). Eerst voorspellen, dan klikken. Dit is de machine die Sams wachtwoord in de database veranderde. We laten de eerste 12 van 64 tekens zien.
+Per rij: "Wat komt eruit?" Klas schrijft een gok, ik klik. Klik 1: pizza geeft 9ed1515819de. Klik 2: nog een keer pizza: precies hetzelfde (dat zagen we bij Sam en Daan). Klik 3: Pizza met hoofdletter: totaal anders, hoewel bijna hetzelfde. Klik 4: één teken erbij: weer totaal anders. Klik 5: een lange zin: toch even lange uitkomst.
+Vragen: "Kun je uit 9ed1515819de zien dat het pizza was?" (nee) "Kun je zien dat het dicht bij pizza ligt?" (nee). Zeg nog niets over de naam.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Uitleggen hoe een site je wachtwoord veilig bewaart
+- Voorspellen hoe lang raden van een wachtwoord duurt
+- Bij een bedreiging een maatregel en de laag noemen
+
+</Stagger>
+
+<!--
+DOELEN (0:10 tot 0:11). De doelen komen na de ontdekking: de klas heeft zelf gezien dat er geen wachtwoord in de database staat.
+Waarom dit ertoe doet: bijna elke site slaat wachtwoorden op, en bijna elke site lekt weleens. Hoe goed het is bewaard, bepaalt of jouw wachtwoord er na het lek nog veilig is.
+Goed om te zeggen: alle maatregelen van vandaag horen bij een bedreiging uit E2.1 en bij een laag. Het eindterm-woord is "relateren aan architectuurelementen": dat doen we met de lagen.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Een hash is een <Marker>vingerafdruk</Marker> van een tekst
+
+Zelfde tekst, zelfde hash. Terugrekenen kan niet.
+
+<!--
+UITLEG stap 1 (0:11 tot 0:12). Eén nieuw idee: de naam hash en wat hij kan. De machine van de vorige slide is een hashfunctie. De uitkomst is de hash.
+Drie eigenschappen, elk te zien in de vorige slide: zelfde invoer geeft zelfde hash; een kleine verandering geeft een heel andere hash; je kunt niet terugrekenen van hash naar tekst. Dat laatste is bewust zo gebouwd.
+De hash die we gebruiken heet SHA-256, 64 tekens lang. De naam hoeven ze niet te onthouden.
+Bewust nog niet: hoe de machine vanbinnen werkt.
+-->
+
+---
+clicks: 4
+---
+
+# Zo controleert een site je wachtwoord
+
+<Inloggen />
+
+<!--
+UITLEG stap 1 en VOORDOEN (0:12 tot 0:15). Eerst voorspellen: "Wat bewaart de site, als hij het wachtwoord niet bewaart?" (de hash). Dan per klik hardop denken:
+Klik 0: "In de database staat alleen de hash van Sams wachtwoord. Het wachtwoord zelf staat er niet."
+Klik 1: "Sam typt zijn wachtwoord in. Het gaat via HTTPS naar de server (E2.2)."
+Klik 2: "De server doet met wat Sam typte dezelfde machine: hij maakt er een hash van."
+Klik 3: "Ik leg de twee hashes naast elkaar. Gelijk? Dan heeft Sam hetzelfde getypt als toen hij zijn wachtwoord koos. De server hoeft het wachtwoord nergens te lezen."
+Klik 4: "Typt iemand Pizza met een hoofdletter? Andere hash, geweigerd."
+Zeg: de site bewaart dus de vingerafdruk, niet het wachtwoord. Als de database lekt, ligt er geen wachtwoord op straat.
+-->
+
+---
+clicks: 4
+---
+
+# Dezelfde machine in Python
+
+<script setup>
+const code = `import hashlib
+t = "pizza".encode()
+uit = hashlib.sha256(t).hexdigest()
+print(uit[:12])`
+const stappen = [
+  { regel: 1, zeg: 'Haal de bibliotheek hashlib erbij, net als random.' },
+  { regel: 2, vars: { t: '"pizza".encode()' }, zeg: 'Dit is het wachtwoord dat Sam typt, als bytes. Het is verzonnen.' },
+  { regel: 3, vars: { uit: '"9ed1515819de..."' }, zeg: 'De machine maakt de hash: 64 tekens. Hier staan er 12.' },
+  { regel: 4, uit: '9ed1515819de', zeg: 'Laat alleen de eerste 12 tekens zien.' },
+]
+</script>
+
+<CodeSpoor :code="code" :stappen="stappen" />
+
+<!--
+UITLEG stap 1, code (0:15 tot 0:16). Eén klik per regel. Dit is geen nieuwe stof, alleen dezelfde machine in een programma.
+`.encode()` en `.hexdigest()` zijn recepten: Python wil tekst eerst als bytes en laat de uitkomst als hexadecimale tekst zien (C4.2). Ik leg ze niet uit, zoals `import random` in D1.9. Alleen: "Zo krijg je de hash van de vorige slides."
+Python wil de tekst eerst als bytes (`.encode()`); de uitkomst heet hier `uit`.
+Op het werkblad (opdracht 5, thuis of op een computer) typen ze dit zelf over.
+-->
+
+---
+clicks: 1
+---
+
+# Sam krijgt een mail met zijn wachtwoord erin. Wat zegt dat?
+
+<Keuze :opties="['De site bewaart het wachtwoord zelf, niet alleen de hash', 'De site rekent de hash terug naar het wachtwoord', 'Dat doen alle sites met een hash', 'Het zout verraadt het wachtwoord']" :goed="0" />
+
+<!--
+CONTROLE 2 (0:16 tot 0:17). Doel 1. Wisbordjes, tegelijk omhoog.
+Goed: A. Uit een hash kun je niet terugrekenen. Kan de site het wachtwoord mailen, dan heeft hij het bewaard. Dat is dus onveilig bewaard.
+Wie B kiest, gelooft dat een hash terug te rekenen is: terug naar slide 7, "terugrekenen kan niet".
+Wie C kiest, denkt dat een hash een soort versleuteling is die je kunt ontsleutelen. Versleutelen (E2.2) kan terug, een hash niet.
+Wie D kiest, haalt zout erbij, dat komt pas op de volgende slide.
+Minder dan 80% goed: slide 8, klik 3, en vraag: "Waar zou de server het wachtwoord vandaan halen om het te mailen?"
+-->
+
+---
+clicks: 3
+---
+
+# Zelfde wachtwoord, zelfde hash. Wat nu?
+
+<Zout />
+
+<!--
+UITLEG stap 2 (0:17 tot 0:20). Eén nieuw idee: zout. Terug naar de gelekte tabel: Sam en Daan hadden dezelfde hash. Eerst: "Wat is het probleem hiermee?" (wie het ene wachtwoord vindt, kent het andere; en wie een korte lijst bekende wachtwoorden afgaat, vindt in één keer alle gebruikers met dat wachtwoord).
+Klik 1: "Elke gebruiker krijgt bij het kiezen van een wachtwoord een willekeurig stukje tekst, het zout."
+Klik 2: "De site maakt de hash van zout plus wachtwoord. Sam en Daan hebben nog steeds hetzelfde wachtwoord, maar een andere hash."
+Klik 3: "Het zout staat gewoon in de database. Het hoeft niet geheim te zijn: het zorgt ervoor dat elke hash er anders uitziet. Bij het inloggen plakt de site het zout van die gebruiker voor wat je typt, en doet dan hetzelfde als op slide 8."
+Bewust nog niet: peper, trage hashes (dat noem ik alleen bij vwo).
+-->
+
+---
+clicks: 1
+---
+
+# Noor en Yara kiezen allebei welkom. De site gebruikt zout.
+
+<Keuze :opties="['Twee dezelfde hashes', 'Twee verschillende hashes', 'Geen hashes', 'Twee dezelfde zouten']" :goed="1" />
+
+<!--
+CONTROLE 3 (0:20 tot 0:21). Doel 1. Wisbordjes.
+Goed: B. Elke gebruiker heeft een eigen zout, dus de hash van zout plus welkom verschilt.
+Wie A kiest, bedoelt de situatie zonder zout (slide 4). Wie D kiest, ziet niet dat het zout juist per gebruiker verschilt.
+Wie C kiest, denkt dat zout de hash vervangt.
+Minder dan 80% goed: de Zout-slide opnieuw van klik 0 naar klik 2, en vraag steeds: "Wat verandert er in de hash?"
+-->
+
+---
+clicks: 4
+---
+
+# Hoe lang duurt raden? Voorspel
+
+<div class="vs-ruim2"><Voorspel :breed="430" :rijen="[
+  { code: '8 kleine letters', uit: '21 seconden', bij: '' },
+  { code: '8 tekens, alle soorten', uit: '7 dagen', bij: '' },
+  { code: '12 kleine letters', uit: '110 dagen', bij: '' },
+  { code: '16 kleine letters', uit: '138 000 jaar', bij: '' },
+]" /></div>
+
+<style>
+.vs-ruim2 :deep(.vs-rij) { grid-template-columns: var(--vs-breed) 36px 250px 1fr; }
+</style>
+
+<div class="les-bijschrift">Aanname: 10 miljard pogingen per seconde, tegen een hash zonder zout.</div>
+
+<!--
+UITLEG stap 3 (0:21 tot 0:24). Eén nieuw idee: je kunt uitrekenen hoe lang raden duurt. Eerst voorspellen: "Een computer probeert alle wachtwoorden van deze soort. Hoe lang duurt het?" Per rij een gok op een briefje, dan klikken.
+Reken per rij voor op het bord: 26^8 = 208 827 064 576, gedeeld door 10^10 per seconde is 21 seconden. 94^8 is ongeveer 6,1 · 10^15: 609 569 seconden is ongeveer 7 dagen. 26^12 is ongeveer 9,5 · 10^16: 110 dagen. 26^16 is ongeveer 4,4 · 10^22: ongeveer 138 000 jaar.
+Wat valt op: elke letter erbij maakt het 26 keer zoveel. Lengte wint van ingewikkeld. Net als in E2.2: de sleutelruimte is de bescherming.
+Eerlijk: dit klopt alleen als je het wachtwoord willekeurig kiest. Een woord uit een woordenboek of een naam staat op een lijst en is veel sneller te raden. Hoe je een wachtwoord kiest en bewaart, is een gewoonte, geen techniek (F4).
+Vwo: echte sites gebruiken een trage hashfunctie, zodat 10 miljard pogingen per seconde niet haalbaar zijn. Dat staat op het werkblad (opdracht 3d).
+Loopt de les uit: laat de rijen sneller komen, zet de rest als opdracht 3 op het werkblad.
+-->
+
+---
+clicks: 1
+---
+
+# Welk wachtwoord kost de meeste tijd om te raden?
+
+<Keuze :opties="['8 kleine letters', '10 kleine letters', '8 tekens, alle soorten', '12 kleine letters']" :goed="3" />
+
+<!--
+CONTROLE 4 (0:24 tot 0:26). Doel 2. Wisbordjes. Willekeurig gekozen, dezelfde snelheid.
+Goed: D. 26^12 = 9,5 · 10^16, tegen 94^8 = 6,1 · 10^15 voor 8 tekens van alle soorten, 26^10 = 1,4 · 10^14 en 26^8 = 2,1 · 10^11.
+Wie C kiest, denkt dat meer soorten tekens altijd wint. Vraag: "Hoeveel mogelijkheden heeft 12 kleine letters? En 8 tekens uit 94?" Reken met de rekenmachine.
+Wie A of B kiest, kijkt niet naar de lengte: elke letter erbij maakt het 26 keer zoveel.
+Minder dan 80% goed: nog een voorbeeld op het bord: 9 kleine letters tegen 6 tekens van alle soorten (26^9 = 5,4 · 10^12 tegen 94^6 = 6,9 · 10^11).
+-->
+
+---
+clicks: 2
+---
+
+# Vier maatregelen en hun laag
+
+<Maatregelen />
+
+<!--
+UITLEG stap 4 (0:26 tot 0:30). Eén nieuw idee: bij elke bedreiging uit E2.1 hoort een maatregel in een laag. Klik 0: vier kaartjes door elkaar. Eerst voorspellen: "Welke laag?" Eén minuut in tweetallen. Per kaartje, in één zin:
+Tweede stap: naast je wachtwoord een tweede bewijs dat je het bent, zoals een code op je telefoon. Gaat het wachtwoord toch verloren, dan is er nog de tweede stap.
+Updates: de maker van een programma of besturingssysteem repareert een fout. Een fout is een zwakke plek (E2.1: misbruik van een fout).
+Firewall: een filter dat pakketjes tegenhoudt volgens regels, bijvoorbeeld van adressen die er niet bij horen.
+Back-up: een kopie op een ander apparaat of een andere plek, zodat je niet alles kwijt bent.
+Klik 1: de kaartjes gaan op hun laag. "Waar zit de zwakke plek? Daar zet je de maatregel." Updates zitten in de toepassingslaag voor een app; voor een besturingssysteem is het de logische laag. Firewall filtert pakketjes: logische laag. Back-up: een kopie is hardware op een andere plek: fysieke laag. Tweede stap: het inloggen is onderdeel van de app: toepassingslaag.
+Klik 2: tegen welke bedreiging helpt elk. Een firewall houdt nepverkeer deels tegen, maar tegen een echte overbelasting is meer nodig (meer servers).
+Bewust nog niet: VPN, antivirus, inbraakdetectie. Een bedreiging kan door meer dan één maatregel worden opgevangen.
+-->
+
+---
+clicks: 1
+---
+
+# Een fout in de app laat iemand andermans cijfers zien. Wat past?
+
+<Keuze :opties="['Een back-up', 'Een firewall', 'Een update', 'Een tweede stap bij het inloggen']" :goed="2" />
+
+<!--
+CONTROLE 5 (0:30 tot 0:32). Doel 3. Wisbordjes. Antwoord in één letter.
+Goed: C. De oorzaak is een fout in het programma: de maker moet hem repareren, dat komt als update. Toepassingslaag.
+Wie A kiest, denkt dat een back-up de fout wegneemt: het is een kopie, geen reparatie. Wie B kiest, denkt dat de fout van buiten komt als pakketje: hier zit de fout in de app zelf.
+Wie D kiest, bedoelt dat de inlog beter moet: iemand die ingelogd is, ziet door de fout toch andermans cijfers.
+Daarna vraag ik: "In welke laag zit de zwakke plek?" (toepassingslaag).
+Minder dan 80% goed: slide 15 klik 2, en lees steeds "tegen ..." hardop.
+-->
+
+---
+layout: default
+class: cols-2-slide
+---
+
+# Samen: welke maatregel hoort bij welke laag?
+
+Je huiswerk van E2.1 (opdracht 5) erbij. Maatregel en laag.
+
+<div class="cols-2">
+<div>
+
+**Ik doe**
+
+Meekijken op open wifi.
+
+</div>
+<div>
+
+**Wij doen, daarna jij**
+
+Een virus versleutelt alle bestanden.
+
+Water in de serverruimte.
+
+</div>
+</div>
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 6 (0:32 tot 0:36). Werkblad opdracht 1. Vooraf: "Pak je ideeën van het huiswerk. Wie had het al?" Wie het huiswerk niet heeft, werkt mee vanaf dit scherm.
+Ik doe: "Meekijken op open wifi. Wat is de zwakke plek? De pakketjes onderweg: logische laag. Welke maatregel? Versleutelen, HTTPS (E2.2)." Schrijf maatregel en laag op het bord.
+Wij doen: "Een virus versleutelt alle bestanden." Klas zegt voor, ik schrijf. Antwoord: updates (de fout dichten die het virus gebruikte, toepassings- of logische laag) en een back-up (een kopie op een andere plek: fysieke laag). Eén bedreiging, twee maatregelen in twee lagen. Zeg dat expliciet.
+Jij doet (CONTROLE 6): "Water in de serverruimte." Wisbordje, twee woorden: maatregel en laag. Tegelijk omhoog. Antwoord: back-up op een andere plek, fysieke laag.
+Wie "updates" schrijft: updates repareren fouten, ze halen geen water uit de serverruimte. Wie "firewall" schrijft: pakketjes zijn hier niet het probleem.
+Minder dan 80% goed: nog een geval op het bord, bijvoorbeeld een gestolen laptop zonder schijfversleuteling (versleutelen, fysieke laag), voor ik de klas zelfstandig laat werken.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Havo: opdracht 2, 3 en 4
+- Vwo: opdracht 3 en 4
+- Computer? Opdracht 5 is huiswerk
+
+<Timer :minuten="10" />
+
+<!--
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 6 goed ging.
+Eerste minuut: opstarten, opdracht opzoeken. Havo: opdracht 2 (2 minuten), 3a tot en met 3c (4 minuten), 4 (3 minuten). Vwo: opdracht 3a tot en met 3d (5 minuten), 4 (4 minuten). Rekenmachine mag.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Geen computer nodig in de les.
+Huiswerk: opdracht 5 (computer, ongeveer 15 minuten, beide routes). Vwo ook 5e (ongeveer 5 minuten).
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Waarom bewaart een site een hash en niet het wachtwoord? Hoe controleert hij je login?
+2. Je wachtwoord krijgt één letter erbij. Hoeveel keer meer pogingen?
+3. De harde schijf van de server brandt af. Maatregel en laag?
+4. Wat snap je nog niet helemaal?
+
+<!--
+EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+Antwoorden: 1 een hash is niet terug te rekenen, dus bij een lek ligt er geen wachtwoord op straat; de site hasht wat je typt en vergelijkt met de hash in de database (doel 1). 2 26 keer zoveel (doel 2). 3 een back-up op een andere plek, fysieke laag (doel 3).
+Ik sorteer de briefjes op vraag 3. Veel fouten: begin de volgende les over beveiliging met één minuut lagen en maatregelen.
+-->
+
+---
+layout: end
+---
+
+# Beveiliging is meer dan techniek
+
+Wat nog ontbreekt: de mens
+
+<!--
+AFSLUITING (0:49 tot 0:50). Vooruitblik. Alle maatregelen van vandaag zijn techniek. Een slot werkt alleen als mensen het gebruiken: afspraken en gewoontes horen er ook bij. Dat komt later in het vak (domein F); in deze les doen we dat niet.
+-->

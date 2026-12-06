@@ -7,6 +7,7 @@
 | **Eindtermen** | D1 (programmacomponenten ontwikkelen in een imperatieve taal: samengestelde gegevens bewaren en doorlopen), C3 (gegevens representeren in een geschikte datastructuur: een lijst van dictionaries als tabel) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
+| **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | D1.16 Dictionaries: opzoeken op naam |
 | **Volgende les** | D1.18 Bestanden lezen en schrijven |
 | **Voorkennis** | een dictionary schrijven, opzoeken met een sleutel, een waarde veranderen of een paar toevoegen met een toekenning, `KeyError` en `in` (D1.16); een lijst maken, een element opzoeken met zijn index (vanaf 0), `append`, `len` (D1.13); met `for` door een lijst lopen (D1.14); een totaal opbouwen in een lus (D1.8); `if` met `==` en `>=` (D1.5); functies met parameters en `return` (D1.11, alleen in opdracht 5 en 7) |

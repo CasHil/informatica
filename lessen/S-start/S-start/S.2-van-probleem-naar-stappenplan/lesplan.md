@@ -7,6 +7,7 @@
 | **Eindtermen** | A2 (informatica als perspectief: een probleem opdelen en precies beschrijven), B1 (een oplossingsrichting uitwerken tot precieze stappen, de aanloop naar het algoritme) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
+| **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | S.1 Wat is informatica? Een probleem oplossen zonder computer |
 | **Volgende les** | D1.1 Je eerste programma: opdrachten in volgorde |
 | **Voorkennis** | uit S.1: een computer lost een puzzel op door vaste stappen te volgen, zonder hem te snappen. Van buiten school: een routebeschrijving of recept volgen, de vakjes van zeeslag (A1, B3) |

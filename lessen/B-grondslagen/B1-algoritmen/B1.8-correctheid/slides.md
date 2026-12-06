@@ -1,0 +1,400 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "B1.8 Correctheid: klopt het altijd?"
+info: Informatica havo/vwo, domein B Grondslagen, subdomein B1 Algoritmen.
+layout: cover
+transition: fade
+---
+
+# Klopt het altijd?
+
+Correctheid
+
+<!--
+Les B1.8. Vorige les: efficiëntie, stappen tellen (B1.7). Volgende les: de kortste route (B1.9).
+Klaarleggen: wisbordjes en stiften, werkblad B1.8 (één per leerling), exit-tickets.
+Slide 4 is interactief: typ de lijsten in die de klas noemt, in het venster dat de klas ziet.
+-->
+
+---
+clicks: 1
+---
+
+# Gratis bezorging vanaf 25 euro. Welk paar test de rand?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['10 en 50', '24 en 25', '25 en 26', '0 en 100']" :goed="1" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit D2.3: een randgeval is een paar, aan elke kant van de grens één.
+Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Wie C kiest, blijft aan één kant (beide gratis). Wie A of D kiest, noemt twee gewone waarden of twee uitersten.
+Vervolgvraag mondeling: "Waarom test je niet gewoon alle bedragen?" Dat is straks de vraag van de les.
+-->
+
+---
+layout: statement
+build: lines
+clicks: 1
+---
+
+# Ik bouwde een sorteerprogramma. Maak het stuk.
+
+Jij kiest de lijst. Hij sorteert.
+
+<!--
+ONTDEKKEN (0:03 tot 0:04). Zeg niets over hoe het programma werkt. Het is een zwarte doos.
+"Ik beloof: dit sorteert elke lijst met hele getallen van klein naar groot. Jullie mogen lijsten bedenken. Wie ontmaskert het?"
+Regel: jullie zeggen eerst wat eruit moet komen, dan voer ik uit.
+-->
+
+---
+
+# Welke lijst laat het programma falen?
+
+<ZwarteDoos />
+
+<!--
+ONTDEKKEN (0:04 tot 0:09). Bedien deze slide in het venster dat de klas ziet. Typ de lijst die de klas roept.
+Voor elke test: "Wat verwacht je?" Dan pas op Enter. Zet elke lijst die klopt op het bord als een groen streepje.
+Bijna iedereen kiest lijsten met allemaal verschillende getallen. Die slagen allemaal. Laat de klas vijf of zes lijsten proberen.
+Stokt het na zes slagende lijsten: "Welk soort lijst hebben we nog niet geprobeerd?" Niet meer verklappen.
+Zodra iemand een dubbel getal noemt (zoals 3 1 3 of 4 4 7): laat het falen zien. Vraag: "Waarom zaten jullie er eerst niet op?"
+Nog niet uitleggen wat er mis is: dat doen we na de doelen.
+-->
+
+---
+clicks: 3
+---
+
+# Kun je alle lijsten testen?
+
+<AlleLijsten />
+
+<!--
+ONTDEKKEN (0:09 tot 0:11). Eerst voorspellen: "Hoeveel verschillende lijsten zijn er van 5 getallen, elk van 1 tot 10?" Laat ze gokken.
+Klik 1: 100 000. Jij met één test per seconde: 28 uur. Een computer met een miljoen tests per seconde: een tiende seconde.
+Klik 2: 10 getallen: 10 miljard lijsten. Computer: bijna 3 uur. Klik 3: 20 getallen: een 1 met 20 nullen. Computer: 3 miljoen jaar.
+"Eén getal erbij is tien keer zoveel lijsten." Conclusie: alle lijsten testen kan niet. Maar je moet toch zeker weten dat het klopt?
+Vraag: hoe dan? Laat ze twee seconden stil zijn. Dat is het doel van deze les.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Fouten vinden met slimme testlijsten
+- Uitleggen waarom slagende tests niets bewijzen
+- Redeneren dat selection sort altijd klopt
+
+</Stagger>
+
+<!--
+DOELEN (0:11 tot 0:12). Bewust na het spel: de leerlingen hebben net zelf gemerkt dat testen niet genoeg is.
+Waarom dit ertoe doet: een algoritme dat in een pinautomaat, een vliegtuig of een medische app draait, moet voor elke invoer kloppen. Je kunt niet alles testen.
+Doel 1 controleer ik bij controle 2 en 5, doel 2 bij controle 1, doel 3 bij controle 3 en 4 en in het exit-ticket.
+-->
+
+---
+clicks: 11
+---
+
+# Waarom ging [3, 1, 3] mis?
+
+<script setup>
+const code = `lijst = [3, 1, 3]
+uitkomst = [0] * len(lijst)
+for getal in lijst:
+    plek = 0
+    for ander in lijst:
+        if ander < getal:
+            plek = plek + 1
+    uitkomst[plek] = getal
+print(uitkomst)`
+const stappen = [
+  { regel: 1, rijen: { lijst: [3, 1, 3] }, zeg: 'Het tegenvoorbeeld heeft twee keer de 3.' },
+  { regel: 2, rijen: { uitkomst: [0, 0, 0] }, zeg: 'Drie plekken, vol nullen. [0] * 3 maakt [0, 0, 0].' },
+  { regel: 4, vars: { getal: 3, plek: 0 }, zeg: 'Eerste getal: 3. Hoeveel getallen zijn kleiner?' },
+  { regel: 7, vars: { plek: 1 }, zeg: 'Alleen de 1. Dus de 3 hoort op plek 1.' },
+  { regel: 8, rijen: { uitkomst: [0, 3, 0] }, wijs: { uitkomst: 1 }, zeg: 'De 3 gaat naar plek 1.' },
+  { regel: 4, vars: { getal: 1, plek: 0 }, zeg: 'Tweede getal: 1. Niemand is kleiner.' },
+  { regel: 8, rijen: { uitkomst: [1, 3, 0] }, wijs: { uitkomst: 0 }, zeg: 'De 1 gaat naar plek 0.' },
+  { regel: 4, vars: { getal: 3, plek: 0 }, zeg: 'Derde getal: weer een 3.' },
+  { regel: 7, vars: { plek: 1 }, zeg: 'Weer is alleen de 1 kleiner. Weer plek 1.' },
+  { regel: 8, rijen: { uitkomst: [1, 3, 0] }, wijs: { uitkomst: 1 }, zeg: 'Plek 1 is bezet. De tweede 3 gaat er overheen. Plek 2 blijft leeg.' },
+  { regel: 9, uit: '[1, 3, 0]', zeg: 'Een 3 is weg en er staat een 0 bij.' },
+]
+</script>
+
+<LijstSpoor :code="code" :stappen="stappen" :vak="62" />
+
+<!--
+VOORDOEN, hardop denken (0:12 tot 0:15). Eerst de uitleg van het programma in één zin: elk getal gaat naar de plek "hoeveel getallen zijn kleiner dan ik".
+Nieuw: [0] * len(lijst) maakt een lijst met evenveel nullen (zeg het één keer). Verder is alles bekend.
+Ik denk hardop, in drie vragen die ik elke keer stel: "Waar gaat dit getal heen?" "Is die plek al bezet?" "Wat gebeurt er dan?"
+Klik 3 en 4: "Eerste getal 3. Hoeveel zijn kleiner? Alleen de 1. Plek 1." Klik 5: de 3 gaat naar plek 1. Klik 6 en 7: de 1 gaat naar plek 0.
+Klik 8 tot 10: "Weer een 3. Weer plek 1. Maar die plek is bezet. De tweede 3 gaat er overheen." Klik 11: de uitvoer.
+Zeg erbij: bij verschillende getallen krijgt elk getal een eigen aantal kleinere getallen, dus een eigen plek. Daarom klopte het zo lang.
+Dit is ook de les: een tegenvoorbeeld laat je naspelen, zoals in D2.2.
+-->
+
+---
+clicks: 1
+---
+
+# Het programma slaagt voor 1000 lijsten. Wat weet je?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Het klopt voor elke lijst', 'Er zit geen fout meer in', 'Het klopt voor deze 1000 lijsten', 'Het is bewezen']" :goed="2" />
+
+<!--
+CONTROLE 1 (0:15 tot 0:16), doel 2. Wisbordjes, tegelijk omhoog.
+Goed is C: je weet alleen iets over de lijsten die je hebt getest.
+Wie A of D kiest, denkt dat veel tests samen een bewijs zijn. Terug naar slide 5: bij 20 getallen test je een druppel in de zee.
+Wie B kiest, denkt dat de tests alle fouten opruimen: jullie eerste zes lijsten slaagden ook, en toch zat er een fout in.
+Mondeling erachteraan: "En als één lijst faalt?" Dan weet je zeker dat het fout is. Dat heet een tegenvoorbeeld.
+Minder dan 80% goed: slide 4 nog eens, met de lijsten zonder dubbele getallen.
+-->
+
+---
+clicks: 6
+---
+
+# Zes soorten lijsten test je altijd
+
+Wat geeft `plaats_sorteer` terug? Zeg het voor je klikt.
+
+<Voorspel :rijen="[
+  { code: '[]', uit: '[]', bij: 'leeg' },
+  { code: '[7]', uit: '[7]', bij: 'één getal' },
+  { code: '[1, 2, 3]', uit: '[1, 2, 3]', bij: 'al gesorteerd' },
+  { code: '[3, 2, 1]', uit: '[1, 2, 3]', bij: 'omgekeerd' },
+  { code: '[4, 4, 7]', uit: '[4, 0, 7]', bij: 'dubbele getallen' },
+  { code: '[5, 5, 5]', uit: '[5, 0, 0]', bij: 'allemaal gelijk' },
+]" :breed="190" />
+
+<style>
+:deep(.vs) { gap: 6px; margin-top: 8px; }
+:deep(.vs-rij) { grid-template-columns: 190px 36px 210px 1fr !important; }
+:deep(.vs-uit) { height: 44px; }
+:deep(.vs-code) { font-size: 28px !important; }
+</style>
+
+<!--
+UITLEG stap 2 (0:16 tot 0:18). Eén nieuw idee: lijsten hebben vaste randsoorten, net als getallen bij D2.3 een grens hadden. `plaats_sorteer` is de naam van het programma uit de zwarte doos (slide 7 als functie).
+Per rij: de klas zegt of schrijft de uitvoer, dan klik. Vraag: "Welke soort ving de fout?" Dubbele getallen, en allemaal gelijk.
+"Waren jullie eerste zes lijsten ook al van deze soorten?" Nee: allemaal door elkaar en verschillend.
+De lege lijst: wat is de uitkomst volgens de eis? Een lege lijst is al gesorteerd. Zeg dat expliciet, het is een keuze van de eis.
+Bewust niet: tekst in de lijst, negatieve getallen of lijsten van miljoenen getallen.
+-->
+
+---
+clicks: 1
+class: code-compact
+---
+
+# Welke lijst ontmaskert deze functie?
+
+```python
+def grootste_getal(lijst):
+    grootste = 0
+    for getal in lijst:
+        if getal > grootste:
+            grootste = getal
+    return grootste
+```
+
+<Keuze :opties="['[3, 8, 5]', '[-4, -2, -9]', '[1, 2, 3]', '[0, 0, 0]']" :goed="1" />
+
+<!--
+CONTROLE 2 (0:18 tot 0:20), doel 1. Wisbordjes, tegelijk omhoog. Eis: geef het grootste getal van een lijst.
+Goed is B: bij alleen negatieve getallen blijft grootste op 0 staan. De functie geeft 0, de eis wil -2.
+Wie A of C kiest, kiest een gewone lijst. Wie D kiest, ziet dat 0 de startwaarde is, maar 0 is hier ook het juiste antwoord: de fout zie je niet.
+Hier haal ik de lijst uit de code (waar kan het misgaan?). Het verwachte antwoord haal ik nog steeds uit de eis, niet uit de code.
+Minder dan 80% goed: de startwaarde samen naspelen met [-4, -2, -9].
+-->
+
+---
+clicks: 9
+---
+
+# Wat blijft na elke ronde waar?
+
+<RondeSpoor />
+
+<!--
+UITLEG stap 3 (0:20 tot 0:24). Eén nieuw idee: een zin die na elke ronde waar blijft. Voor klik 1: "Dit is selection sort uit B1.4."
+Voorspellen voor elke wissel: "Welke getallen staan er na ronde 2 vooraan?" Laat ze het hardop zeggen, dan klikken.
+Twee klikken per ronde: eerst de kleinste van de rest (geel), dan de wissel. Vooraan wordt donkergroen.
+Na klik 2: "Wat is er nu waar?" Laat een leerling het zeggen. Na klik 4 en 6 weer. Naar klik 8 toe: "Wat verandert er in de zin?" Het getal.
+Klik 4: de 2 staat al op plek 1, er is niets te wisselen. De zin blijft toch waar.
+Klik 9: er is geen ronde 5. Het laatste getal is vanzelf het grootste. De naam: invariant.
+-->
+
+---
+clicks: 3
+---
+
+# Waarom blijft de zin waar?
+
+**Na ronde k staan de k kleinste vooraan, op volgorde.**
+
+<Stagger :at="1">
+
+- Vooraf: nul kleinste vooraan. Dat klopt.
+- Ronde: de kleinste van de rest erbij.
+- Einde: het laatste getal is het grootste.
+
+</Stagger>
+
+<!--
+VOORDOEN, hardop denken (0:24 tot 0:26). Ik redeneer in drie stappen, elke keer met dezelfde vraag: "Klopt de zin nog?"
+Klik 1: "Vóór ronde 1 staat er niets vooraan. Nul kleinste vooraan: dat klopt, want niets is niets."
+Klik 2: "Stel dat de zin klopt na ronde k. In ronde k + 1 zoek ik de kleinste van de rest. Alles vooraan is kleiner of gelijk aan alles in de rest, dus de kleinste van de rest is de volgende in de rij. Ik zet hem erachter. Nu staan er k + 1 kleinste vooraan."
+Klik 3: "Na ronde n - 1 staan n - 1 kleinste vooraan, op volgorde. Het ene getal dat overblijft, is dan het grootste en staat achteraan. Gesorteerd. En het stopt, want er zijn maar n - 1 rondes."
+Dit gaat voor elke lijst, ook voor lijsten met dubbele getallen en voor de lege lijst. Het is geen test, het is een redenering.
+-->
+
+---
+clicks: 1
+---
+
+# Wat staat na ronde 3 vooraan?
+
+Selection sort op `9 4 7 1 6 3`. Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['9 4 7', '1 4 7', '1 3 7', '1 3 4']" :goed="3" />
+
+<!--
+CONTROLE 3 (0:26 tot 0:27), doel 3. Wisbordjes, tegelijk omhoog.
+Goed is D: de drie kleinste zijn 1, 3 en 4, op volgorde. (Na ronde 3 staat de rij als 1 3 4 9 6 7.)
+Wie A kiest, neemt de eerste drie getallen van de beginrij: de zin is nog niet gebruikt. Wie B kiest, geeft de stand na ronde 1 (1 4 7).
+Wie C kiest, geeft de stand na ronde 2 (1 3 7): een ronde te vroeg gestopt.
+Minder dan 80% goed: slide 11 terug naar klik 6, de zin hardop invullen.
+-->
+
+---
+clicks: 1
+class: code-compact
+---
+
+# In welke ronde klopt de zin niet meer?
+
+Een foute versie van selection sort op 5 3 4 1 2.
+
+```text
+begin     5 3 4 1 2
+ronde 1   1 3 4 5 2
+ronde 2   3 1 4 5 2
+ronde 3   3 4 1 5 2
+```
+
+<Keuze :opties="['in geen enkele ronde', 'ronde 1', 'ronde 2', 'ronde 3']" :goed="2" />
+
+<!--
+CONTROLE 4 (0:27 tot 0:29), doel 3. Wisbordjes, tegelijk omhoog. De zin: na ronde k staan de k kleinste vooraan.
+Goed is C: na ronde 1 staat de 1 vooraan (klopt). Na ronde 2 moeten 1 en 2 vooraan staan, maar daar staan 3 en 1.
+Wie B kiest, kijkt of de rij gesorteerd is in plaats van de zin te controleren (na ronde 1 klopt de zin wel).
+Wie D kiest, ziet dat het erg fout is, maar dat de fout al in ronde 2 ontstond.
+Wie A kiest, snapt de zin nog niet: terug naar slide 11, klik 6.
+Dit is de fout uit werkblad opdracht 4: de kleinste wordt over de hele lijst gezocht, in plaats van alleen in de rest. De zin laat zien WANNEER het misgaat.
+Minder dan 80% goed: samen ronde voor ronde de zin invullen.
+-->
+
+---
+clicks: 6
+---
+
+# Samen: ontmasker drie versies
+
+<script setup>
+const T = (t, s, kreeg) => ({ t, s, kreeg })
+const open = [
+  T('is_gesorteerd([2, 5, 9]) == True', 'open'),
+  T('is_gesorteerd([9, 2, 5]) == False', 'open'),
+  T('is_gesorteerd([]) == True', 'open'),
+  T('is_gesorteerd([7]) == True', 'open'),
+  T('is_gesorteerd([4, 4, 7]) == True', 'open'),
+  T('is_gesorteerd([1, 3, 2]) == False', 'open'),
+]
+const ok = (...i) => open.map((t, n) => ({ ...t, s: i.includes(n) ? 'fout' : 'goed' }))
+const A = 'def is_gesorteerd(lijst):\n    for i in range(len(lijst) - 2):\n        if lijst[i] > lijst[i + 1]:\n            return False\n    return True'
+const C = 'def is_gesorteerd(lijst):\n    for i in range(len(lijst) - 1):\n        if lijst[i] >= lijst[i + 1]:\n            return False\n    return True'
+const D = 'def is_gesorteerd(lijst):\n    vorige = lijst[0]\n    for getal in lijst:\n        if getal < vorige:\n            return False\n        vorige = getal\n    return True'
+const B = 'def is_gesorteerd(lijst):\n    for i in range(len(lijst) - 1):\n        if lijst[i] > lijst[i + 1]:\n            return False\n    return True'
+const resA = ok(5).map((t, n) => n === 5 ? { ...t, kreeg: 'True' } : t)
+const resC = ok(4).map((t, n) => n === 4 ? { ...t, kreeg: 'False' } : t)
+const resD = ok(2).map((t, n) => n === 2 ? { ...t, kreeg: 'IndexError' } : t)
+const standen = [
+  { code: A, tests: open, zeg: 'Versie A: welke rij van jouw tabel vangt hem?' },
+  { code: A, tests: resA, zeg: 'Versie A kijkt niet naar het laatste paar.' },
+  { code: C, tests: open, zeg: 'Versie C: welke rij vangt hem?' },
+  { code: C, tests: resC, zeg: 'Versie C vindt gelijke buren fout.' },
+  { code: D, tests: open, zeg: 'Versie D: welke rij vangt hem?' },
+  { code: D, tests: resD, zeg: 'Versie D kijkt naar lijst[0] van een lege lijst.' },
+  { code: B, tests: ok(), zeg: 'Versie B slaagt voor alle zes rijen.' },
+]
+</script>
+
+<Vangnet :standen="standen" kop="Jullie zes rijen" :maat="17" />
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 5 (0:29 tot 0:34), doel 1. Werkblad opdracht 1: de eis is "geen getal is kleiner dan het getal ervoor".
+Rij 1 vul ik op het bord in, de klas zegt voor (ik doe). Rij 2 en 3 in tweetallen (wij doen). Rij 4 tot en met 6 alleen (jij doet).
+Dan voor elke versie dezelfde vraag, voor ik klik: "Welke rij van jouw tabel vangt deze versie? Schrijf het rijnummer op je wisbordje en steek op." Dan klik ik.
+Goed: versie A rij 6 (laatste paar verkeerd), versie C rij 5 (dubbele getallen), versie D rij 3 (leeg). Elke versie wordt door precies één rij gevangen.
+Klik 6: versie B klopt voor alle zes. "Betekent dat dat B altijd klopt?" Nee: dat weten we pas met een redenering. Dat is opdracht 5 en 6 voor vwo.
+Wie bij versie C geen rij heeft die hem vangt: de soort "dubbele getallen" ontbreekt in de tabel. Laat hem die soort nu toevoegen.
+Minder dan 80% goed bij versie A: het verschil tussen range(len(lijst) - 2) en range(len(lijst) - 1) samen op het bord uitschrijven.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Havo: opdracht 2, 3a en 4a
+- Vwo: opdracht 2b en 2c, 3b, 5a en 5b
+- Klaar? Opdracht 7a en 7b op papier
+
+<Timer :minuten="11" />
+
+<!--
+ZELFSTANDIG WERKEN (0:34 tot 0:45). Alleen starten als controle 3, 4 en 5 goed gingen. Alles op papier; opdracht 7 voer je thuis uit op de computer.
+Ik loop eerst langs wie bij controle 3 of 4 een foute letter koos.
+Huiswerk havo: opdracht 3b, 4b en 7 (ongeveer 25 minuten). Vwo: opdracht 3a, 4a, 5c, 6 en 7 (ongeveer 40 minuten); 5d is extra.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Een functie slaagt voor 50 tests. Is hij goed?
+2. Noem drie soorten lijsten die je altijd test
+3. Selection sort op 8 3 6 1. Wat staat na ronde 2 vooraan?
+
+<!--
+EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+Antwoorden. 1: niet zeker (doel 2): je weet alleen iets over die 50 lijsten; één tegenvoorbeeld is genoeg om te zeggen dat het fout is.
+2: bijvoorbeeld leeg, één getal, dubbele getallen, al gesorteerd, omgekeerd, allemaal gelijk (doel 1). 3: 1 en 3, en de zin: na ronde 2 staan de 2 kleinste vooraan (doel 3).
+Ik sorteer de briefjes na de les op vraag 1: wie "ja" schrijft, denkt nog dat tests bewijzen.
+-->
+
+---
+layout: end
+---
+
+# Kiest hij altijd de kortste weg?
+
+Volgende les: de kortste route
+
+<!--
+AFSLUITING (0:49). Vooruitblik op B1.9: een routeplanner die bij elke kruising de kortste weg neemt. Klopt dat altijd? Zoek een tegenvoorbeeld op een kaart.
+-->

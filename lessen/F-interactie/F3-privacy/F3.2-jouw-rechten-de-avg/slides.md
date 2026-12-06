@@ -1,0 +1,359 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "F3.2 Jouw rechten: de AVG"
+info: Informatica havo/vwo, domein F Interactie, subdomein F3 Privacy.
+layout: cover
+transition: fade
+---
+
+# Jouw rechten
+
+De AVG
+
+<!--
+Les F3.2. Vorige les: F3.1 (wat weten ze van jou?). Volgende les: F3.3 (gemak tegen vrijheid).
+Klaarleggen: wisbordjes en stiften, werkblad F3.2 (één per leerling), exit-tickets.
+Geen computer nodig. Alle personen en bedrijven zijn verzonnen.
+-->
+
+---
+clicks: 1
+---
+
+# Hoe heet wat je uit gegevens afleidt?
+
+Uit F3.1. Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Een profiel', 'Een gebeurtenis', 'Een kaart', 'Een wachtwoord']" :goed="0" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit F3.1. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken.
+Goed: A. Wie B kiest, haalt C2.1 erbij (een gebeurtenis is een ding); wie C kiest, bedoelt de verzameling gegevens, niet wat je eruit afleidt.
+Vervolgvraag mondeling: "Wie had van de week een gedachte over wat een bedrijf van jou weet?" Eén of twee antwoorden.
+Zeg erbij: "Vandaag: wat mag jij daar zelf aan doen?"
+-->
+
+---
+layout: statement
+---
+
+# Vijf situaties. Wat zou jij willen eisen?
+
+<!--
+ONTDEKKEN (0:03 tot 0:04). Werkblad opdracht 1 heeft dezelfde vijf situaties.
+Uitleg van de werkvorm: ik laat steeds één situatie zien. Jullie schrijven in één zin wat je zou willen kunnen eisen van het bedrijf. Daarna laat ik zien wat er in de wet staat. Eerst schrijven, dan kijken.
+-->
+
+---
+clicks: 5
+---
+
+# Wat zou jij hier willen eisen?
+
+<RechtenSpoor />
+
+<!--
+ONTDEKKEN (0:04 tot 0:11). Bedien deze slide in het venster dat de klas ziet. Per situatie: leerlingen schrijven één zin op het werkblad (kolom "wat wil jij eisen?"), dan klik ik.
+Rij 1: "Ik wil kunnen zien wat ze van me hebben." Klik: Inzage, artikel 15.
+Rij 2: "Ik wil het laten verbeteren." Klik: Rectificatie, artikel 16.
+Rij 3: "Ik wil dat het weg is." Klik: Vergetelheid, artikel 17. Zeg erbij dat dit recht grenzen heeft (bewaarplicht).
+Rij 4: "Ik wil het meenemen." Klik: Dataportabiliteit, artikel 20. Alleen voor gegevens die jij zelf gaf.
+Rij 5: "Ik wil dat ze ophouden." Klik: Bezwaar, artikel 21.
+Wie een recht al zelf bedacht heeft, laat ik de naam zeggen voor ik klik. De namen zijn lastig: ze krijgen ze door te raden en daarna te zien, niet door ze te leren.
+-->
+
+---
+layout: statement
+---
+
+# Dit zijn rechten, vastgelegd in de AVG
+
+Sinds 25 mei 2018 in de hele EU.
+
+<!--
+ONTDEKKEN (0:11). De ontdekking in één zin: jullie wensen stonden al in de wet. De AVG is de Algemene verordening gegevensbescherming (Engels: GDPR). De Autoriteit Persoonsgegevens houdt in Nederland toezicht.
+nakijken: de datum 25 mei 2018 (toepassing van Verordening (EU) 2016/679).
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Bij een situatie het recht noemen
+- Uitleggen wanneer een bedrijf je gegevens mag gebruiken
+- Een inzageverzoek schrijven
+
+</Stagger>
+
+<!--
+DOELEN (0:11 tot 0:12). Ze komen na de ontdekking, zodat de rechten van de leerlingen zelf zijn.
+Waarom dit ertoe doet: iedereen laat gegevens achter. Wie zijn rechten kent, kan er iets mee: vragen wat er is, laten verbeteren, stoppen.
+-->
+
+---
+clicks: 1
+---
+
+# Je sportclub heeft je mailadres fout. Welk recht?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Inzage', 'Rectificatie', 'Vergetelheid', 'Bezwaar']" :goed="1" />
+
+<!--
+CONTROLE 1 (0:12 tot 0:14), doel 1. Wisbordjes, tegelijk omhoog.
+Goed: B. Rectificatie is verbeteren.
+Wie A kiest, wil eerst weten wat er staat: terecht, maar het mailadres weet je al. Wie C kiest, wil de gegevens weg: dat kan, maar het gaat hier om één fout.
+Wie D kiest, verwart verbeteren met stoppen.
+Minder dan 80% goed: slide 4 weer en bij elke rij de wens van de leerlingen noemen.
+-->
+
+---
+layout: statement
+---
+
+# Een persoonsgegeven zegt iets over een herkenbare persoon
+
+<!--
+UITLEG stap 1 (0:14 tot 0:16). Eén nieuw idee: wat valt onder de AVG. Naam, adres, foto, telefoonnummer, ook een nummer als je de persoon erachter kunt vinden (F3.1, 4827 en het nachtadres).
+Bijzonder gevoelig (artikel 9): gezondheid, afkomst, geloof, politieke voorkeur, biometrie voor identificatie (zoals een vingerafdruk of gezichtsscan). Dat zeg ik hardop maar zet het niet op de slide.
+Wat er niet bij komt: de bijzondere categorieën in detail.
+-->
+
+---
+clicks: 1
+---
+
+# Welke is een persoonsgegeven?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Aantal lege flesjes in de kantine', 'Gemiddelde reistijd van alle leerlingen', 'Telefoonnummer van Noor in de klassenapp', 'Aantal bezoekers van de bieb gisteren']" :goed="2" />
+
+<!--
+CONTROLE 2 (0:16 tot 0:17), doel 2. Wisbordjes, tegelijk omhoog.
+Goed: C. Een telefoonnummer hoort bij een herkenbaar iemand.
+Wie A, B of D kiest, kiest een getal over een groep of een ding: er staat geen persoon achter. Vraag: "Wie is dit?"
+Minder dan 80% goed: werkblad opdracht 2 klassikaal beginnen, drie regels.
+-->
+
+---
+clicks: 3
+---
+
+# Een bedrijf heeft een goede reden nodig
+
+<Stagger :at="1">
+
+- Een overeenkomst uitvoeren: het pakket bezorgen
+- Een wet: facturen bewaren voor de belasting
+- Jouw toestemming
+
+</Stagger>
+
+<!--
+UITLEG stap 2 (0:17 tot 0:19). Eén nieuw idee: de grondslag. Zonder zo'n reden mag een organisatie je gegevens niet gebruiken (artikel 6). Er zijn er zes; ik laat er drie zien, de rest heet gerechtvaardigd belang, vitale belangen en publieke taak.
+Het woord "grondslag" schrijf ik op het bord. "Eerst de reden, dan pas de gegevens."
+Wat er niet bij komt: de afweging bij gerechtvaardigd belang.
+-->
+
+---
+clicks: 1
+---
+
+# Een webshop gebruikt je adres om te bezorgen. Welke reden?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Toestemming', 'Een overeenkomst uitvoeren', 'Een wet', 'Geen reden nodig']" :goed="1" />
+
+<!--
+CONTROLE 3 (0:19 tot 0:20), doel 2. Wisbordjes, tegelijk omhoog.
+Goed: B. Je hebt iets besteld; zonder adres kan het niet geleverd worden.
+Wie A kiest, denkt dat alles toestemming is. Dat is de meest gemaakte fout: laat zien dat toestemming alleen nodig is als er geen andere reden is.
+Wie D kiest, denkt dat een bedrijf gegevens mag gebruiken zonder reden. Terug naar de vorige slide.
+-->
+
+---
+layout: statement
+---
+
+# Toestemming moet vrij en duidelijk zijn, en terug te nemen
+
+Online diensten onder de 16: een ouder geeft toestemming.
+
+<!--
+UITLEG stap 3 (0:20 tot 0:22). Eén nieuw idee: wat toestemming waard is. Vrij: je mag weigeren zonder dat je iets verliest wat er niet mee te maken heeft. Duidelijk: je weet waarvoor, en je zet zelf een vinkje. Terug te nemen: intrekken moet even makkelijk zijn als geven.
+Leeftijd: de AVG zegt 16 jaar, maar lidstaten mogen verlagen tot 13. Nederland houdt 16 aan. Dat geldt voor diensten die rechtstreeks aan kinderen worden aangeboden en op toestemming draaien. Veel van jullie zijn 15 of 16: "Wie is er jarig geweest dit schooljaar?" Het gaat om de toestemming, niet om hoe je de app gebruikt.
+nakijken: de leeftijd 16 in Nederland (Uitvoeringswet AVG, artikel 5) en de reikwijdte van "diensten van de informatiemaatschappij" (AVG artikel 8). Controleer ook of jouw school de AP-uitleg over kinderen gebruikt.
+Wat er niet bij komt: wanneer een kind zelf inzage mag vragen. nakijken.
+-->
+
+---
+clicks: 1
+---
+
+# Welke is geldige toestemming?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Een vakje dat al is aangevinkt', 'Doorscrollen op de site', 'Niets doen en niets zeggen', 'Zelf aanvinken, met uitleg waarvoor, en later intrekken']" :goed="3" />
+
+<!--
+CONTROLE 4 (0:22 tot 0:23), doel 2. Wisbordjes, tegelijk omhoog.
+Goed: D. Wie A kiest, ziet niet dat een voorgevinkt vakje geen eigen keuze is. Wie B of C kiest, denkt dat niets zeggen ook een ja is: de wet vraagt een duidelijke handeling.
+Minder dan 80% goed: nog één voorbeeld: "Stel, een app laat je kiezen tussen 'Accepteren' en 'Meer opties'. Is dat even makkelijk als nee zeggen?"
+-->
+
+---
+clicks: 4
+---
+
+# Een inzageverzoek: vier stappen
+
+<Stagger :at="1">
+
+- Schrijf naar de organisatie
+- Vraag wat je wilt weten
+- Laat zien wie je bent
+- Wacht hoogstens een maand
+
+</Stagger>
+
+<!--
+UITLEG stap 4 (0:23 tot 0:25). Eén nieuw idee: de vorm van het verzoek.
+Klik 1: een privacyverklaring op de site vertelt waar je moet zijn (vaak een e-mail van de privacyfunctionaris of een formulier).
+Klik 2: wat je vraagt volgt uit artikel 15: een kopie, waarvoor ze het gebruiken, met wie ze het delen, hoe lang ze het bewaren, waar het vandaan komt.
+Klik 3: ze mogen vragen wie je bent, zodat niet iemand anders jouw gegevens opvraagt. Een kopie van je identiteitsbewijs kan; BSN en pasfoto kun je afschermen. nakijken: dat de AP dit adviseert.
+Klik 4: een maand, en bij veel verzoeken of een ingewikkeld verzoek mag het verlengd worden met twee maanden (artikel 12). Het is gratis. nakijken.
+-->
+
+---
+layout: statement
+---
+
+# Geen antwoord? Ga naar de Autoriteit Persoonsgegevens
+
+De toezichthouder in Nederland. Bij een klacht onderzoekt zij het.
+
+<!--
+UITLEG stap 5 (0:25 tot 0:26). Kort. De AP (autoriteitpersoonsgegevens.nl) houdt toezicht, behandelt klachten en kan boetes opleggen. Je kunt ook naar de rechter. De AP heeft een voorbeeldbrief voor een inzageverzoek. nakijken: dat die brief er nog staat en wat de AP over kinderen zegt.
+Zeg niet te veel: de boetes (tot 20 miljoen euro of 4% van de wereldwijde omzet) kunnen genoemd worden voor wie vraagt. nakijken: bedragen, artikel 83.
+-->
+
+---
+clicks: 5
+---
+
+# Zo schrijf je het verzoek
+
+<div class="brief">
+
+<div v-click="1" class="brief-r"><b>Onderwerp:</b> Verzoek om inzage (artikel 15 AVG)</div>
+<div v-click="2" class="brief-r">Ik ben Noor. Mijn account is noor@example.org.</div>
+<div v-click="3" class="brief-r">Ik wil een kopie van mijn gegevens. En: waarvoor, met wie gedeeld, hoe lang bewaard, waar vandaan?</div>
+<div v-click="4" class="brief-r">Ik stuur een kopie van mijn identiteitsbewijs mee, BSN en pasfoto zijn afgeschermd.</div>
+<div v-click="5" class="brief-r">Ik verwacht binnen een maand antwoord. Met vriendelijke groet, Noor</div>
+
+</div>
+
+<style>
+.brief { display: flex; flex-direction: column; gap: 10px; }
+.brief-r { background: #EDE5D0; border-radius: 6px; padding: 10px 16px; font-size: 22px; line-height: 1.3; }
+</style>
+
+<!--
+VOORDOEN, hardop denken (0:26 tot 0:30). Eén klik per onderdeel. Het bedrijf is verzonnen (Webwinkel Zonnebloem BV). Ik denk steeds: wat moet de lezer weten om dit te kunnen uitvoeren?
+Klik 1: "Eerst zeg ik wat dit is. In het onderwerp staat 'inzage' en het artikel, dan weet de lezer meteen bij welke afdeling het hoort."
+Klik 2: "Dan wie ik ben. Ze moeten mijn gegevens kunnen vinden, dus het adres van mijn account."
+Klik 3: "Nu de kern: wat ik wil. Een kopie, en vier vragen. Ik schrijf ze uit, anders krijg ik alleen een bestand en geen uitleg."
+Klik 4: "Ze mogen vragen of ik echt ben wie ik zeg. Ik stuur een kopie van mijn identiteitsbewijs en schaaf er het BSN en de pasfoto af, die hebben ze niet nodig."
+Klik 5: "Tot slot de termijn. Ik noem de maand, zodat ze weten dat ik het weet."
+Benoem: de brief volgt de vier stappen van de vorige slide.
+-->
+
+---
+clicks: 1
+---
+
+# Hoeveel tijd heeft het bedrijf om te antwoorden?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['24 uur', 'Een week', 'Een maand', 'Een jaar']" :goed="2" />
+
+<!--
+CONTROLE 5 (0:30 tot 0:31), doel 3. Wisbordjes, tegelijk omhoog.
+Goed: C. Wie B kiest, verwart het met een kort verzoek; wie D kiest, denkt aan de bewaartermijn van gegevens.
+Zeg erbij: bij ingewikkelde of veel verzoeken kan het met twee maanden verlengd worden, het bedrijf moet dat dan wel melden.
+Minder dan 80% goed: slide 14 weer, klik 4.
+-->
+
+---
+clicks: 1
+---
+
+# Samen: schrijf het verzoek voor Noor
+
+Werkblad opdracht 4. Noor kreeg na een aankoop reclame die ze niet snapt.
+
+<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Schrijf op je wisbordje de eerste zin van het onderdeel "Wat wil ik".
+
+</div>
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 6 (0:31 tot 0:36), doel 3. Ik doe de aanhef en het onderwerp voor op het bord (Webwinkel Zonnebloem BV is verzonnen). Wij doen "wie ik ben" samen. Jij doet "wat wil ik" alleen.
+Na het alleen schrijven op het wisbordje: de eerste zin van "wat wil ik". Ik loop langs en kijk of een kopie en minstens twee van de vragen erin staan: waarvoor, met wie gedeeld, hoe lang bewaard, waar vandaan.
+Fout: alleen "wat hebt u van mij?" zonder kopie of vragen: dan krijgt Noor mogelijk een kaal bestand. Fout: geen artikel of onderwerp: dat is minder erg, het bedrijf begrijpt het toch.
+Minder dan 80% goed: opdracht 4b klassikaal doen.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Havo: opdracht 2 en 3
+- Vwo: opdracht 2 (alleen de gevoelige), dan 5
+- Opdracht 4 nog niet klaar? Maak die af
+
+<Timer :minuten="8" />
+
+<!--
+ZELFSTANDIG WERKEN (0:36 tot 0:44). Alleen starten als controle 5 en 6 goed gingen. Anders eerst opdracht 4b klassikaal en het zelfstandig werken inkorten.
+Ik loop rond en begin bij wie bij controle 5 of 6 twijfelde. Opdracht 6 is huiswerk (computer of telefoon nodig).
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Welk recht gebruik je om gegevens te laten weghalen?
+2. Wat is een grondslag? Noem er één
+3. Noem twee onderdelen van een inzageverzoek
+4. Wat snap je nog niet helemaal?
+
+<!--
+EXIT-TICKET (0:44 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Vraag 1 hoort bij doel 1, vraag 2 bij doel 2, vraag 3 bij doel 3.
+Antwoorden: 1 vergetelheid (wissen, artikel 17). 2 een reden uit de wet voor het gebruik van gegevens; voorbeelden: overeenkomst, wet, toestemming. 3 bijvoorbeeld: wie je bent, wat je vraagt (kopie, waarvoor, met wie, hoe lang, waar vandaan), bewijs van identiteit, termijn.
+Ik sorteer de briefjes op vraag 2. Bij veel fouten begin ik F3.3 met één voorbeeld extra.
+-->
+
+---
+layout: end
+---
+
+# Mag de school je gezicht scannen?
+
+Volgende les: gemak tegen vrijheid
+
+<!--
+AFSLUITING (0:49). Vooruitblik op F3.3: een dilemma. Wat de wet toestaat is niet altijd wat je wilt. Jullie wegen gemak tegen vrijheid.
+-->

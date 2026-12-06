@@ -1,0 +1,317 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "C5.4 Tabellen combineren met JOIN"
+info: Informatica havo/vwo, domein C Informatie, subdomein C5 Gestructureerde data.
+layout: cover
+transition: fade
+---
+
+# Tabellen combineren
+
+JOIN
+
+<!--
+Les C5.4. Vorige les: C5.3 Sorteren, tellen en groeperen. Volgende les: C5.5 Practicum: van vraag naar query.
+Klaarleggen: wisbordjes en stiften, werkblad C5.4 (één per leerling, opdracht 1 staat bovenaan), exit-tickets.
+De database is schooldb.sql (dezelfde als in C5.1 tot en met C5.3). Voor het zelfstandig werken is papier de norm; een computer is voor thuis.
+-->
+
+---
+clicks: 1
+---
+
+# Hoeveel rijen geeft deze query?
+
+```sql
+SELECT * FROM cijfers
+WHERE cijfer < 5.5;
+```
+
+<Keuze :opties="['3', '5', '24', '4']" :goed="3" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit C5.2: SELECT met WHERE. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed: D (4). Wie B (5) kiest, leest < als "kleiner dan of gelijk aan": 5,5 staat er ook in, maar die telt niet mee.
+Wie C (24) kiest, vergeet dat WHERE rijen weghaalt: alle 24 cijfers staan in de tabel.
+Wie A (3) heeft een rij gemist: laat de tabel op het werkblad zien en tel samen (4,5 en 5,0 en 4,0 en 5,0).
+Dan: "Deze vier rijen gebruiken we nu."
+-->
+
+---
+
+# Wie haalde deze onvoldoendes, en bij welk vak?
+
+| cijfer_id | leerling_id | vak_id | cijfer |
+| --- | --- | --- | --- |
+| 7 | 3 | 1 | 4,5 |
+| 12 | 5 | 1 | 5,0 |
+| 17 | 7 | 2 | 4,0 |
+| 24 | 7 | 3 | 5,0 |
+
+Zoek het uit met de andere tabellen. Werkblad, opdracht 1.
+
+<!--
+ONTDEKKEN (0:03 tot 0:08). Tweetallen, 5 minuten, op papier. Op het werkblad staan ook de tabellen leerlingen en vakken.
+Opdracht: schrijf bij elk van de vier cijfers de voornaam en de naam van het vak. Ik zeg niets over JOIN.
+Loop rond en kijk hoe leerlingen zoeken: ze zetten hun vinger op leerling_id en zoeken dat getal in de andere tabel. Dat is precies wat ik straks wil laten zien.
+Vragen die helpen: "Waar zoek je Daan?" "Hoe weet je dat het Daan is?" "Waarom staat Ravi twee keer in je antwoord?"
+Verwacht: Daan Wiskunde, Milan Wiskunde, Ravi Engels, Ravi Informatica.
+-->
+
+---
+clicks: 4
+---
+
+# Zo zocht je: elke rij zoekt zijn partner
+
+<JoinSpoor />
+
+<!--
+ONTDEKKEN (0:08 tot 0:11). Eerst een leerling laten zeggen hoe hij zocht, dan klikken. Eén klik per rij van cijfers.
+Voor elke klik: "Wie is de partner van deze rij in leerlingen? En in vakken?" De klas wijst, ik klik, de gele rijen laten het zien.
+Klik 1: leerling_id 3 is Daan, vak_id 1 is Wiskunde. Klik 2: Milan, Wiskunde. Klik 3: Ravi, Engels. Klik 4: Ravi, Informatica.
+Benoem dat Ravi twee partners-rijen krijgt omdat hij twee onvoldoendes heeft. Dat is geen fout: er is één resultaatrij per cijfer.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Rijen met <Marker>dezelfde sleutel</Marker> horen bij elkaar
+
+<!--
+ONTDEKKEN (0:11). De ontdekking in één zin, net door de klas gedaan: leerling_id in cijfers is dezelfde sleutel als leerling_id in leerlingen.
+Dat is de verwijzing uit C5.1: de waarde in cijfers wijst naar de primaire sleutel in leerlingen. Nu krijgt het zoeken van net een naam: JOIN.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Twee of drie tabellen koppelen met JOIN
+- Uitleggen wat de regel na ON doet
+- Voorspellen welke rijen een JOIN geeft
+
+</Stagger>
+
+<!--
+DOELEN (0:11 tot 0:12). Ze staan bewust na het zoeken met de hand: de klas heeft het idee zelf gevonden.
+Waarom dit ertoe doet: gegevens staan in een database verspreid over tabellen. Bijna elke vraag aan een database (een webwinkel, een school, een app) heeft er twee of meer nodig.
+Doel 3 laat zich het best zien met één verrassing straks: een leerling die in het resultaat ontbreekt.
+-->
+
+---
+
+# Zo schrijf je het zoeken op als query
+
+```sql {all|2|3-4|1|5}{lines:true}
+SELECT leerlingen.voornaam, cijfers.cijfer
+FROM cijfers
+JOIN leerlingen
+  ON cijfers.leerling_id = leerlingen.leerling_id
+WHERE cijfers.cijfer < 5.5;
+```
+
+<!--
+UITLEG stap 1 en VOORDOEN (0:12 tot 0:17). Eén nieuw idee: JOIN ... ON. Eén klik per denkstap.
+Klik 1 (alles): "Dit is de vraag van net: de voornaam erbij, bij de cijfers onder een 5,5."
+Klik 2 (regel 2): "Ik begin bij de tabel waar ik mee start: cijfers. Daar staan de cijfers."
+Klik 3 (regel 3 en 4): "Ik haal er leerlingen bij met JOIN. Maar welke rij hoort bij welke? Dat zeg ik na ON: de leerling_id in cijfers moet gelijk zijn aan de leerling_id in leerlingen. Dat is wat jullie net met je vinger deden."
+Klik 4 (regel 1): "Nu mag ik kolommen uit allebei de tabellen kiezen. Ik schrijf er de tabelnaam voor, want leerling_id bestaat in twee tabellen."
+Klik 5 (regel 5): "WHERE doet wat het al deed: alleen de onvoldoendes."
+Bewust nog niet: de tweede JOIN (volgende stap) en wat er gebeurt met rijen zonder partner.
+-->
+
+---
+clicks: 1
+---
+
+# Wat komt er na ON?
+
+```sql
+SELECT leerlingen.voornaam, cijfers.cijfer
+FROM cijfers
+JOIN leerlingen
+  ON ...
+```
+
+<Keuze :opties="['cijfers.cijfer = leerlingen.klas', 'cijfers.leerling_id = leerlingen.leerling_id', 'leerlingen.voornaam = cijfers.cijfer_id', 'cijfers.cijfer_id = leerlingen.leerling_id']" :goed="1" />
+
+<!--
+CONTROLE 1 (0:17 tot 0:19). Doel 2. Wisbordjes, tegelijk omhoog, dan klikken.
+Goed: B. De verwijzing in cijfers is gelijk aan de primaire sleutel in leerlingen.
+Wie A of C kiest, laat de sleutels los en vergelijkt kolommen die niets met elkaar te maken hebben. Terug naar de gele rijen van slide 4: "Waarmee zocht je Daan?"
+Wie D kiest, pakt twee sleutels van verschillende dingen: cijfer_id is het nummer van het cijfer, niet van de leerling. Vraag: "Welk nummer zegt wie het cijfer haalde?"
+Minder dan 80% goed: slide 4 nog eens, nu met de vraag "welke twee kolommen hebben dezelfde waarde in de gele rijen?"
+-->
+
+---
+
+# Een derde tabel: nog een JOIN erbij
+
+```sql {all|4-5|2|1}{lines:true}
+SELECT leerlingen.voornaam, vakken.naam, cijfers.cijfer
+FROM cijfers
+JOIN leerlingen ON cijfers.leerling_id = leerlingen.leerling_id
+JOIN vakken ON cijfers.vak_id = vakken.vak_id
+WHERE cijfers.cijfer < 5.5;
+```
+
+<!--
+UITLEG stap 2 (0:19 tot 0:22). Eén nieuw idee: nog een JOIN met hetzelfde patroon. Geen nieuwe regel.
+Klik 1: "Dit is de volledige vraag: voornaam, vak en cijfer. Het is weer de query van de zoektocht van net."
+Klik 2 (regel 4): "Ik wil ook de naam van het vak. Dat staat in vakken. Zelfde patroon: JOIN, dan ON. Dit keer is de verwijzing vak_id, want cijfers kent het vak alleen met een nummer."
+Klik 3 (regel 2): "cijfers blijft het startpunt: de tabel in het midden, waar beide nummers staan."
+Klik 4 (regel 1): "En in SELECT kies ik uit alle drie."
+Resultaat op het bord zetten: Daan Wiskunde 4,5; Milan Wiskunde 5,0; Ravi Engels 4,0; Ravi Informatica 5,0. Dezelfde rijen als op slide 4.
+-->
+
+---
+clicks: 1
+---
+
+# Je wilt de vaknaam bij elk cijfer. Wat is de ON-regel?
+
+```sql
+FROM cijfers
+JOIN vakken
+  ON ...
+```
+
+<Keuze :opties="['leerlingen.klas = vakken.docent', 'cijfers.cijfer = vakken.vak_id', 'cijfers.vak_id = vakken.vak_id', 'vakken.naam = leerlingen.voornaam']" :goed="2" />
+
+<!--
+CONTROLE 2 (0:22 tot 0:23). Doel 1 en 2. Wisbordjes, dan klikken.
+Goed: C. Zelfde patroon als bij leerlingen: de verwijzing (vak_id in cijfers) gelijk aan de primaire sleutel (vak_id in vakken).
+Wie B kiest, vergelijkt een cijfer met een nummer. Beide kolommen zijn getallen, maar ze betekenen iets anders: dat vindt de database niet erg, de uitkomst is gewoon fout.
+Wie A of D kiest, mist het idee van de sleutel. Terug naar slide 4, klik 3: "Welk getal in cijfers verwijst naar vakken?"
+-->
+
+---
+clicks: 1
+---
+
+# Hoeveel rijen telt dit resultaat? Er zijn 8 leerlingen.
+
+```sql
+SELECT leerlingen.voornaam, COUNT(*) AS aantal
+FROM leerlingen
+JOIN cijfers
+  ON cijfers.leerling_id = leerlingen.leerling_id
+GROUP BY leerlingen.voornaam;
+```
+
+<Keuze :opties="['7', '8', '24', '4']" :goed="0" />
+
+<!--
+CONTROLE 3 (0:23 tot 0:26). Doel 3. Eerst voorspellen: veel leerlingen zeggen 8. Zet de wisbordjes omhoog, tel de letters, dan pas klikken.
+Goed: A (7). Fenna heeft nog geen cijfers. Er is geen cijfers-rij met leerling_id 8, dus er is geen paar, en dus geen resultaatrij.
+Wie B kiest, ziet de leerlingentabel en negeert de JOIN. Wie C kiest, telt alle cijfers. Wie D kiest, telt de vakken.
+Vraag na de klik: "Waar is Fenna gebleven?" en laat een leerling het zeggen in eigen woorden.
+Dit is een verrassing, geen fout: een JOIN houdt alleen rijen met een partner. Slide 12 zegt het.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Een JOIN houdt alleen rijen <Marker>met een partner</Marker>
+
+<!--
+UITLEG stap 3 (0:26). Het nieuwe idee in één zin: een rij zonder partner valt weg. Dit heet een inner join; JOIN is hetzelfde als INNER JOIN.
+Havo: dit is de stof. Havo hoeft de volgende slide alleen te volgen. Wat een inner join kost: een leerling zonder cijfers (of een vak zonder cijfers) ontbreekt in het antwoord.
+Vwo: de volgende slide is voor jullie.
+-->
+
+---
+
+# Vwo: met LEFT JOIN blijft Fenna staan
+
+```sql {all|2-4|1}{lines:true}
+SELECT leerlingen.voornaam, COUNT(cijfers.cijfer_id) AS aantal
+FROM leerlingen
+LEFT JOIN cijfers
+  ON cijfers.leerling_id = leerlingen.leerling_id
+GROUP BY leerlingen.voornaam;
+```
+
+Fenna krijgt 0. Met `COUNT(*)` kreeg ze 1.
+
+<!--
+UITLEG stap 3, vwo (0:26 tot 0:29). Havo kijkt mee en gaat met opdracht 2 en 3 verder; LEFT JOIN is geen havostof.
+Klik 1 (regel 2 tot 4): "LEFT JOIN: alle rijen van de tabel links (leerlingen), ook zonder partner. De rij zonder partner krijgt lege waarden voor de kolommen van cijfers."
+Klik 2 (regel 1): "Daarom tel ik cijfers.cijfer_id: die is leeg bij Fenna, en COUNT van een kolom telt lege waarden niet. COUNT(*) telt de rij zelf, en dan krijgt Fenna 1."
+Resultaat: 8 rijen, Fenna 0. Havo: zeg dat het bestaat en dat het er is voor als je ook de leerlingen zonder cijfers wilt zien.
+-->
+
+---
+clicks: 1
+---
+
+# Samen: hoeveel rijen geeft 2c op het werkblad?
+
+Welke docent, welk vak en welk cijfer hoort bij Ravi?
+
+<Keuze :opties="['2', '3', '4', '8']" :goed="1" />
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:35). Werkblad opdracht 2.
+2a ik doe: de cijfers van Noor met de vaknaam. Ik schrijf de query op het bord en zeg de zinnen van slide 7 en 9 hardop.
+2b wij doen: Informatica-cijfers met voornaam, hoogste cijfer bovenaan. De klas zegt de regels voor; ik schrijf.
+2c jij doet: alleen, op papier, 2 minuten. Dan op het wisbordje: hoeveel rijen verwacht je? Dan klikken.
+Goed: B (3). Ravi heeft drie cijfers: Engels 4,0 en twee keer Informatica. Eén resultaatrij per cijfer.
+Wie 2 zegt, telt alleen de onvoldoendes of de vakken. Wie 8 zegt, telt de leerlingen of mist de ON-regel (zie opdracht 3b).
+Minder dan 80% goed: 2c samen op het bord opbouwen voor ik de klas loslaat.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Havo: opdracht 3a, 3b, 4a en 4b
+- Vwo: opdracht 3b, 3c, 5a en 5b
+- Klaar? Dan 4c of 5c
+- Thuis: probeer alles op de computer
+
+<Timer :minuten="11" />
+
+<!--
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Alleen starten als controle 4 goed ging. Anders eerst 2c klassikaal op het bord.
+Op papier. Een computer opstarten kost zo drie minuten: dat is huiswerk, met de database van C5.1 tot en met C5.3.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Maak af: `FROM cijfers JOIN vakken ON ...`
+2. Wat doet de regel na ON?
+3. Zit Fenna, zonder cijfers, in een JOIN?
+4. Wat snap je nog niet helemaal?
+
+<!--
+EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+1 is doel 1: cijfers.vak_id = vakken.vak_id. 2 is doel 2: de regel zegt welke rijen bij elkaar horen: de sleutel in de ene tabel is gelijk aan de sleutel in de andere. 3 is doel 3: nee, ze heeft geen partner. Vwo: en met LEFT JOIN wel. Ik zeg erbij dat ze bij vraag 3 ook uitleggen waarom.
+Ik sorteer de briefjes op vraag 3. Veel foute antwoorden: begin het practicum met één voorbeeld waarbij een JOIN rijen laat verdwijnen.
+-->
+
+---
+layout: end
+---
+
+# Nu bedenk je de vraag zelf
+
+Volgende les: een practicum
+
+<!--
+AFSLUITING (0:49). Vooruitblik op C5.5. Tot nu toe kreeg je de vraag. In het practicum krijg je een vraag in gewone woorden, op een grotere database, en bedenk je zelf welke tabellen en welke query erbij horen.
+-->

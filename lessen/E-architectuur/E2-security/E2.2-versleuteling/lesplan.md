@@ -1,0 +1,182 @@
+# Lesplan E2.2: Versleuteling
+
+| | |
+| --- | --- |
+| **Code** | E2.2 |
+| **Domein** | E Architectuur, subdomein E2 Security |
+| **Eindtermen** | E2 (enkele bedreigingen en veelgebruikte technische maatregelen benoemen en relateren aan architectuurelementen: hier versleuteling tegen afluisteren in de logische laag) |
+| **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
+| **Duur** | 50 minuten |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Vorige les** | E2.1 Wat kan er misgaan? Bedreigingen |
+| **Volgende les** | E2.3 Wachtwoorden, hashes en andere technische maatregelen |
+| **Voorkennis** | de drie eigenschappen vertrouwelijkheid, integriteit en beschikbaarheid en de drie lagen met de bedreiging afluisteren in de logische laag (E2.1); een pakketje reist via meerdere computers (E1.6); client en server (E1.8); rest bij deling, `%` (D1.4) |
+
+**Aanname over E1 en E2.1.** Ik neem aan dat E1.8 het woord HTTP heeft ingevoerd en dat leerlingen weten dat een browser een server om een pagina vraagt. Voor HTTPS zeg ik alleen: HTTP met versleuteling erbij. Zoals in E2.1 zit de meeluisteraar in de logische laag (de pakketjes onderweg); het versleutelen en ontsleutelen gebeurt bij de browser en de server, dus in de toepassingslaag. Dat zeg ik zo in de les en op het werkblad (opdracht 3b).
+
+## Leerdoelen
+
+Aan het eind van deze les kan de leerling:
+
+1. een bericht met een Caesar-sleutel versleutelen en ontsleutelen, en uitleggen waarom 25 sleutels te weinig is;
+2. uitleggen waarom het afspreken van een sleutel met een vreemde moeilijk is, en hoe een open slot (publieke sleutel) en een eigen sleutel (private sleutel) dat oplossen;
+3. op een schets van HTTPS aanwijzen wat een meeluisteraar op open wifi ziet en in welke laag hij zit.
+
+Waarom dit ertoe doet: elke keer dat je inlogt, betaalt of een chat opent, reizen je gegevens over computers van anderen. Versleuteling is de reden dat meekijken dan niets oplevert. Het is de technische maatregel bij de bedreiging afluisteren uit E2.1.
+
+De doelen komen op slide 7, na het raadspel. Dat is bewust: de klas vindt eerst zelf dat het geheim in de sleutel zit en niet in de methode.
+
+## Lesverloop in één oogopslag
+
+| Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
+| --- | --- | --- | --- | --- |
+| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over afluisteren (controle 1) | Schrijft een letter, steekt op |
+| 0:03 | Ontdekken | 3, 4, 5 | Caesar-briefje, daarna een onderschept briefje, dan de schijf | Versleutelt, ruilt, kraakt een briefje in tweetallen |
+| 0:12 | Uitleg stap 1 | 6 | De sleutel is het geheim, niet de methode | Luistert, zegt het na |
+| 0:13 | Leerdoelen | 7 | Noemt de doelen en het waarom | Luistert |
+| 0:14 | Controle van begrip | 8 | Wisbordvraag (controle 2) | Schrijft, steekt op |
+| 0:15 | Uitleg stap 2 | 9 | Voorspelrij: hoeveel sleutels zijn genoeg | Schrijft een gok, kijkt |
+| 0:18 | Uitleg stap 3 | 10, 11 | Het sleutelprobleem, wisbordvraag (controle 3) | Denkt in tweetallen, schrijft, steekt op |
+| 0:21 | Voordoen, uitleg stap 4 | 12, 13, 14 | Het hangslot, de twee namen, wisbordvraag (controle 4) | Voorspelt, schrijft, steekt op |
+| 0:29 | Uitleg stap 5 | 15, 16 | HTTPS in één beeld, wisbordvraag (controle 5) | Voorspelt, schrijft, steekt op |
+| 0:33 | Begeleide inoefening | 17 | Ik doe, wij doen, jij doet (controle 6) | Werkblad opdracht 1 |
+| 0:37 | Zelfstandig werken | 18, 19 | Loopt rond, begint bij de twijfelaars; vwo-uitleg op slide 19 | Werkblad, eigen route |
+| 0:45 | Afsluiting | 20, 21 | Exit-ticket, vooruitblik | Vult briefje in |
+
+Tijdsom: 3 + 9 + 1 + 1 + 1 + 3 + 3 + 8 + 4 + 4 + 8 + 4 + 1 = 50 minuten (de minuten staan in de sprekersnotities per slide).
+
+**Loopt de les uit:** slide 9 (hoeveel sleutels zijn genoeg) vervalt; de rekenopdracht staat op het werkblad (opdracht 6, huiswerk). Daarna kort ik het zelfstandig werken in tot opdracht 3a tot en met 3c. De vwo-slide en het exit-ticket gaan nooit weg.
+
+## Voorkennis activeren
+
+**Slide 2, 3 minuten (controle 1).** Een vreemde leest mee op open wifi: welke eigenschap? Iedereen schrijft een letter en steekt op mijn teken tegelijk op.
+
+- Goed antwoord: C, vertrouwelijkheid.
+- Wie A kiest, denkt dat meelezen het bericht blokkeert. Wie B kiest: er is niets veranderd.
+- Vervolgvraag, mondeling: "In welke laag zit het meekijken?" (logische laag, de pakketjes onderweg). "Wat kun je eraan doen, zonder de wifi te veranderen?" Laat twee antwoorden komen en zeg: vandaag.
+
+## Uitleg in kleine stappen
+
+Elke stap brengt één nieuw idee. Tussen de stappen doet de leerling iets.
+
+| Stap | Slide | Het ene nieuwe idee | Wat er niet bij komt |
+| --- | --- | --- | --- |
+| 0 | 3, 4, 5 | Een geheimschrift kraak je door de sleutel te vinden (zelf ontdekt) | Nog geen namen |
+| 1 | 6 | De sleutel is het geheim, niet de methode; één sleutel voor versleutelen en ontsleutelen | Nog niet waarom 25 sleutels te weinig zijn |
+| 2 | 9 | Hoe meer sleutels, hoe langer proberen duurt (voorspelrij) | Geen AES van binnen |
+| 3 | 10, 11 | Het sleutelprobleem: hoe spreek je een sleutel af met een vreemde | Nog geen oplossing |
+| 4 | 12, 13 | Publieke en private sleutel (hangslot) | Niet hoe zo'n slot in getallen werkt; dat is alleen vwo |
+| 5 | 15 | HTTPS is HTTP met dit slot, plus een snelle sessiesleutel | Geen certificaten, geen TLS-details |
+
+Stap 2 is de laagste prioriteit: bij uitlopen vervalt hij (zie boven). Vijf stappen is veel voor één les; daarom houdt elke stap één slide en één controle.
+
+**Ontdekken (slide 3 tot en met 5, 9 minuten).**
+
+1. Slide 3, 3 minuten: iedereen kiest een woord van hoogstens zes letters (geen echte naam of wachtwoord), schuift elke letter 3 plekken op met de alfabetstrook van het werkblad, en ruilt met de buurman of buurvrouw. Die ontsleutelt. Ik zeg: "Het lukte omdat je wist dat het 3 was."
+2. Slide 4, 4 minuten: een onderschept briefje (`DL LALU WPGGH IPQ ZHT`) zonder de sleutel. De klas is de juf en kraakt het in tweetallen. Wie vastloopt: "Welke letter komt het vaakst voor, en welke letter is in het Nederlands het vaakst?" (L en E, dus 7). Antwoord: WE ETEN PIZZA BIJ SAM.
+3. Slide 5, 2 minuten: `CijferSchijf`. Ik klik "Sleutel plus 1" en de klas zegt telkens leesbaar of niet. Daarna "Probeer alle 25": een computer doet dit in een fractie van een seconde.
+
+Vragen die helpen: "Wat moest de juf weten?" (niet de methode, wel het getal), "Hoeveel pogingen zijn er hoogstens?" (25).
+
+## Voordoen (hardop denken)
+
+**Slide 12, 5 minuten (hangslot).** Eerst voorspellen: "Hoe kan Noor Sam iets sturen dat alleen Sam open kan maken, zonder dat ze iets geheims afspreken?" Dertig seconden denken, dan één klik per denkstap.
+
+| Klik | Wat ik zeg |
+| --- | --- |
+| 0 | "Sam heeft een slot en een sleutel. De sleutel blijft bij hem, altijd." |
+| 1 | "Sam stuurt het open slot naar Noor. De meeluisteraar ziet het slot ook. Wat kan hij ermee? Niets: een open slot sluit alleen af." |
+| 2 | "Noor stopt haar bericht in een kistje en klikt het slot dicht. Nu kan zelfs Noor het niet meer open krijgen." |
+| 3 | "Het kistje reist. De meeluisteraar ziet het kistje, maar hij heeft Sams sleutel niet." |
+| 4 | "Sam gebruikt zijn sleutel. Alleen Sam kan het open maken." |
+
+**Slide 15, 3 minuten (HTTPS).** Eerst voorspellen bij klik 0: "Wat ziet de meeluisteraar bij gewoon HTTP?" (alles, ook het wachtwoord, hier een verzonnen wachtwoord). Per klik: "De server geeft zijn open slot. De browser verzint een sessiesleutel, doet hem in een kistje en stuurt het. De server opent het. Nu hebben beide dezelfde sleutel en gaat alles versleuteld." Waarom niet het slot voor alles: een sessiesleutel is veel sneller. Het slotje in de adresbalk betekent HTTPS.
+
+## Begeleide inoefening en controle van begrip
+
+Zes controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+
+| Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 2 | Vreemde leest mee op open wifi: welke eigenschap? | C (vertrouwelijkheid) | voorkennis | Kaartjes van E2.1 slide 4 hardop herhalen |
+| 2 | 8 | Sleutel 4: wat wordt BAL? | A (FEP) | 1 | Nog één woord op het bord met de alfabetstrook |
+| 3 | 11 | Wie heeft het sleutelprobleem? | C (jij en een webshop) | 2 | Vraag: "Kun je de sleutel in de pauze afspreken?" |
+| 4 | 14 | Wat mag de meeluisteraar zien zonder dat het onveilig wordt? | B (het open slot) | 2 | Slide 12 terug naar klik 0; de klas zegt voor wat hij ziet |
+| 5 | 16 | Open wifi, HTTPS: wat ziet de meeluisteraar? | D (dat je met een server praat) | 3 | Slide 15, klik 0 naast klik 4 |
+| 6 | 17 | `OSQ REEV HI OERXMRI` met sleutel 4: eerste twee woorden | KOM NAAR | 1 | Nog één woord op het bord, daarna pas zelfstandig |
+
+Wat de foute antwoorden betekenen:
+
+- Moment 1, A: de leerling denkt dat meelezen het bericht blokkeert. B: er is niets veranderd.
+- Moment 2, B (XWH): de leerling schuift terug in plaats van vooruit (ontsleutelt). C (CBM) is sleutel 1; D (EDO) is sleutel 3, de sleutel van het eerste briefje.
+- Moment 3, A of B: bij mensen die elkaar zien kun je de sleutel afspreken. D: "het is opgelost" klopt, maar met het idee van de volgende slides.
+- Moment 4, A: private en publieke sleutel zijn verwisseld. C: het bericht zonder kistje is niet veilig. D: de leerling denkt dat alles geheim moet zijn; het slot is juist openbaar.
+- Moment 5, A of C: de leerling denkt dat HTTPS alleen het wachtwoord beschermt of dat de inhoud nog te zien is. B: de naam van de pagina; dat hangt af van de uitvoering, de eerlijke vereenvoudiging is "dat je met een server praat".
+- Moment 6: wie het eerste woord fout heeft, schuift de verkeerde kant op of telt een letter mis.
+
+**Begeleide inoefening (slide 17, 4 minuten), werkblad opdracht 1.**
+
+- Ik doe: `RTWLJS` ontsleutelen met sleutel 5. Ik zeg: "Ontsleutelen is terug schuiven, want de sleutel is met vooruit schuiven gemaakt. R min 5 is M, T min 5 is O." Antwoord MORGEN.
+- Wij doen: `GEHEIM` versleutelen met sleutel 3. De klas zegt de letters voor, ik schrijf. Antwoord JHKHLP.
+- Jij doet (controle 6): op het wisbordje de eerste twee woorden van `OSQ REEV HI OERXMRI` met sleutel 4. Antwoord KOM NAAR (DE KANTINE).
+
+## Zelfstandig werken
+
+**Slide 18, 8 minuten.** Alleen starten als controle 6 goed ging. Anders eerst nog een woord op het bord en het zelfstandig werken inkorten tot opdracht 3a tot en met 3c. Geen computer in de les.
+
+| Opdracht | Inhoud | Havo | Vwo | Tijd |
+| --- | --- | --- | --- | --- |
+| 2a tot en met 2c | Een briefje kraken met letterfrequentie | in de les | overslaan | 4 minuten |
+| 2d | Zelf een briefje maken en laten kraken | extra | overslaan | |
+| 3a tot en met 3c | HTTP en HTTPS: wat ziet de meeluisteraar, laag, bedreiging | in de les | in de les | 3 minuten |
+| 3d | Gestolen laptop met versleutelde schijf | huiswerk | huiswerk | 3 minuten |
+| 4a en 4b | Een sleutel afspreken met getallen (Daan en Yara) | niet | in de les | 4 minuten |
+| 4c en 4d | De meeluisteraar vindt het geheim; waarom werkt dat bij echte getallen niet | niet | huiswerk | 10 minuten |
+| 5 | Caesar in Python | huiswerk | huiswerk | 15 minuten |
+| 6 | Hoeveel sleutels? Rekenen met machten | huiswerk | huiswerk | 10 minuten |
+
+De eerste minuut gaat op aan opstarten (opdracht opzoeken, alfabetstrook pakken). Havo: 1 + 4 + 3 = 8. Vwo: 1 + 3 + 4 = 8. Voor de vwo-groep sta ik de eerste twee minuten bij slide 19 (`DhSpoor`) voor de uitleg; havo begint dan zelf met opdracht 2.
+
+**Huiswerk:** opdracht 5 (computer, ongeveer 15 minuten) en 6 (ongeveer 10 minuten) voor beide routes; 3d ongeveer 3 minuten. Vwo erbij: 4c en 4d (ongeveer 10 minuten). Havo totaal ongeveer 28 minuten, vwo ongeveer 38 minuten. Vanwege het volume kies ik: opdracht 6 mag vervallen als opdracht 5 niet af is.
+
+## Afsluiting (exit-ticket)
+
+**Slide 20, 4 minuten.** Vier vragen op een briefje, naam erop, inleveren bij de deur:
+
+1. Waarom is een Caesar-code met 25 sleutels niet veilig? (doel 1; een computer probeert ze alle 25 in een fractie van een seconde)
+2. Welke sleutel stuurt Sam wel en welke nooit? (doel 2; de publieke wel, de private nooit)
+3. Wat ziet een meeluisteraar op open wifi bij HTTPS? Welke eigenschap en laag? (doel 3; onleesbare tekens en dat je met een server praat; vertrouwelijkheid, logische laag)
+4. Wat snap je nog niet helemaal?
+
+Na de les sorteer ik de briefjes op vraag 3. Bij veel fouten begin ik E2.3 met één minuut HTTPS en de laag.
+
+Slide 21 is de vooruitblik: een site moet je wachtwoord kunnen controleren. Moet hij het dan ook bewaren? Dat is E2.3.
+
+## Differentiatie havo/vwo
+
+- **Havo:** een Caesar-briefje kraken met letterfrequentie (opdracht 2), HTTP en HTTPS vergelijken en de laag benoemen (opdracht 3). Het hangslot is een beeld; geen getallen.
+- **Vwo:** een toy-Diffie-Hellman met getallen onder de 30 (opdracht 4, slide 19): twee mensen spreken openlijk een gedeeld getal af terwijl een meeluisteraar alles hoort. Het gedeelde getal komt uit door (g^a)^b = (g^b)^a. Bij p = 23 is het geheim te vinden door te proberen; bij echte getallen niet. Dit is het idee achter het sleutelpaar, geen volledige uitleg van RSA of TLS.
+- **Sneller klaar (beide):** opdracht 2d of een begin met opdracht 5.
+- **Meer steun nodig:** opdracht 1 nog een keer met de alfabetstrook, letter voor letter.
+
+## Misconcepties
+
+| Misconceptie | Hoe je hem herkent | Wat helpt |
+| --- | --- | --- |
+| De methode moet geheim blijven | "Maar dan weet iedereen hoe het werkt" | Slide 6: iedereen kent de methode, alleen de sleutel is geheim |
+| Een ingewikkelde methode is veilig | Een leerling wil het alfabet door elkaar husselen | De schijf probeert alle 25; vraag: hoeveel sleutels heeft husselen? Zo kom je bij de sleutelruimte |
+| Versleutelen betekent dat niemand weet dat je communiceert | Moment 5, antwoord B | "Het pakketje gaat nog steeds naar die server; alleen de inhoud is onleesbaar" |
+| De private sleutel mag je delen met wie je vertrouwt | Moment 4, antwoord A | "Het slot is voor iedereen, de sleutel voor jou" |
+| HTTPS beschermt je ook tegen een slechte site | Opmerking bij de afsluiting | HTTPS maakt de verbinding vertrouwelijk, niet de site goed |
+| Versleuteling zit in de logische laag | Antwoord bij opdracht 3b | Het bedreigingsgebied (de meeluisteraar) zit in de logische laag; ver- en ontsleutelen gebeurt bij browser en server |
+
+## Materiaal
+
+- Deck: `slides.md` in deze map (`npm run les -- E2.2` vanuit `tooling/projects/informatica`).
+- [Werkblad](werkblad.md), één per leerling met alfabetstrook, en de [antwoorden](antwoorden.md).
+- Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachine voor vwo.
+- Opdracht 5 en 6: computer met Python (mag thuis). In de les is geen computer nodig.
+- Slide 5, 12, 15 en 19 zijn visueel. Slide 12, 15 en 19 zijn kliksgestuurd en dus terug te klikken; slide 5 (`CijferSchijf`) bedien je in het venster dat de klas ziet, niet in de presentatorweergave.
+- Alle berichten, wachtwoorden en namen zijn verzonnen. Er zijn geen echte gegevens gebruikt.
+- Feiten bij slide 9: DES gebruikt een sleutel van 56 bit; in 1998 is DES met speciale hardware in enkele dagen gekraakt (bron: gangbaar in leerboeken over cryptografie, nakijken: precieze tijd van die machine). AES gebruikt sleutels van 128, 192 of 256 bit (standaard van het Amerikaanse NIST, 2001). De snelheid van 1 biljoen sleutels per seconde is een rekenhulp, geen meting.
+- HTTPS in dit deck is vereenvoudigd: de sleutel gaat in een kistje, terwijl moderne TLS 1.3 de sleutel met een Diffie-Hellman-uitwisseling afspreekt (zoals op slide 19). Certificaten (hoe de browser weet dat het slot echt van de site is) blijven weg; wel noem ik dat het slotje in de adresbalk HTTPS betekent.
