@@ -1,0 +1,190 @@
+#!/usr/bin/env python3
+"""Check every lesson in tooling/projects/informatica/lessen against the lesson model.
+
+Run from anywhere: python3 tooling/projects/informatica/scripts/check_lessen.py
+Exits 1 and lists every problem. Standard library only, runs in well under a second,
+so it can be a step in the single "Checks" CI job.
+
+A lesson is a folder that contains slides.md. For each lesson it checks:
+  1. the folder is named <code>-<slug> and holds slides.md, lesplan.md, werkblad.md
+     and antwoorden.md;
+  2. lesplan.md has the fixed headings from lesmodel.md, in order, and a header table
+     with Code, Eindtermen, Niveau and Duur;
+  3. the lesson code is listed in curriculum.md, and every eindterm named in the
+     lesplan header (A1, B1, G2, ...) appears in curriculum.md;
+  4. slides.md points at the theme and addon with paths that exist, every slide has
+     speaker notes, and a slide that uses <Keuze> sets `clicks:`;
+  5. relative Markdown links in the lesson's .md files point at existing files.
+"""
+
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+LESSEN = ROOT / "lessen"
+
+REQUIRED_FILES = ["slides.md", "lesplan.md", "werkblad.md", "antwoorden.md"]
+HEADINGS = [
+    "## Leerdoelen",
+    "## Lesverloop in één oogopslag",
+    "## Voorkennis activeren",
+    "## Uitleg in kleine stappen",
+    "## Voordoen (hardop denken)",
+    "## Begeleide inoefening en controle van begrip",
+    "## Zelfstandig werken",
+    "## Afsluiting (exit-ticket)",
+    "## Differentiatie havo/vwo",
+    "## Misconcepties",
+    "## Materiaal",
+]
+HEADER_ROWS = ["Code", "Eindtermen", "Niveau", "Duur"]
+CODE_RE = re.compile(r"^([A-Z]{1,2}\d?\.\d+)-[a-z0-9-]+$")
+LINK_RE = re.compile(r"(?<!!)\[[^\]]*\]\(([^)\s]+)\)")
+EINDTERM_RE = re.compile(r"\b([A-R]\d{1,2})\b")
+
+
+def header_value(text: str, row: str):
+    m = re.search(rf"^\|\s*\*\*{row}\*\*\s*\|(.*)\|\s*$", text, re.M)
+    return m.group(1).strip() if m else None
+
+
+def split_slides(text: str):
+    """Split a Slidev file into (frontmatter, body) per slide."""
+    lines = text.split("\n")
+    slides, i, in_fence = [], 0, False
+    front, body = [], []
+    # headmatter
+    if lines and lines[0].strip() == "---":
+        i = 1
+        while i < len(lines) and lines[i].strip() != "---":
+            front.append(lines[i])
+            i += 1
+        i += 1
+    while i < len(lines):
+        line = lines[i]
+        if line.lstrip().startswith("```"):
+            in_fence = not in_fence
+        if not in_fence and line.strip() == "---":
+            slides.append(("\n".join(front), "\n".join(body)))
+            front, body = [], []
+            # optional per-slide frontmatter: key lines up to the next ---
+            j = i + 1
+            block = []
+            while j < len(lines) and lines[j].strip() not in ("---", ""):
+                block.append(lines[j])
+                j += 1
+            if j < len(lines) and lines[j].strip() == "---" and block and all(
+                re.match(r"^[\w-]+:|^\s+", b) for b in block
+            ):
+                front = block
+                i = j + 1
+                continue
+            i += 1
+            continue
+        body.append(line)
+        i += 1
+    slides.append(("\n".join(front), "\n".join(body)))
+    return slides
+
+
+def check_lesson(folder: Path, curriculum: str, problems: list):
+    rel = folder.relative_to(ROOT).as_posix()
+
+    def bad(msg):
+        problems.append(f"{rel}: {msg}")
+
+    m = CODE_RE.match(folder.name)
+    if not m:
+        bad("map heet niet <code>-<naam>, bijvoorbeeld B1.3-binair-zoeken")
+        return
+    code = m.group(1)
+
+    for name in REQUIRED_FILES:
+        if not (folder / name).is_file():
+            bad(f"{name} ontbreekt")
+    if not re.search(rf"^\|\s*{re.escape(code)}\s*\|", curriculum, re.M):
+        bad(f"lescode {code} staat niet in curriculum.md")
+
+    lesplan = folder / "lesplan.md"
+    if lesplan.is_file():
+        text = lesplan.read_text(encoding="utf-8")
+        pos = -1
+        for h in HEADINGS:
+            found = re.search(rf"^{re.escape(h)}\s*$", text, re.M)
+            if not found:
+                bad(f"lesplan.md mist de kop '{h}'")
+            elif found.start() < pos:
+                bad(f"lesplan.md: kop '{h}' staat niet op de vaste plek")
+            else:
+                pos = found.start()
+        for row in HEADER_ROWS:
+            if header_value(text, row) is None:
+                bad(f"lesplan.md mist de rij '{row}' in de koptabel")
+        if (header_value(text, "Code") or code) != code:
+            bad("lesplan.md: de code in de koptabel is anders dan de mapnaam")
+        for term in EINDTERM_RE.findall(header_value(text, "Eindtermen") or ""):
+            if not re.search(rf"\*\*{term}\b", curriculum):
+                bad(f"lesplan.md noemt eindterm {term}, die staat niet in curriculum.md")
+
+    slides = folder / "slides.md"
+    if slides.is_file():
+        text = slides.read_text(encoding="utf-8")
+        parts = split_slides(text)
+        head = parts[0][0]
+        theme = re.search(r"^theme:\s*(\S+)", head, re.M)
+        if not theme or not (folder / theme.group(1)).is_dir():
+            bad("slides.md: het pad bij 'theme:' bestaat niet")
+        addons = re.findall(r"^\s+-\s+(\.\S+)", head, re.M)
+        # Slidev resolves a relative addon from the parent of the lesson folder,
+        # so it needs one "../" less than the theme path.
+        if not addons or not all((folder.parent / a).is_dir() for a in addons):
+            bad("slides.md: het pad bij 'addons:' bestaat niet")
+        for n, (front, body) in enumerate(parts, 1):
+            if "<!--" not in body:
+                bad(f"slides.md: slide {n} heeft geen sprekersnotities")
+            if "<Keuze" in body and not re.search(r"^clicks:\s*\d+", front, re.M):
+                bad(f"slides.md: slide {n} gebruikt <Keuze> zonder 'clicks:'")
+
+    for md in folder.glob("*.md"):
+        in_fence = False
+        for lineno, line in enumerate(md.read_text(encoding="utf-8").splitlines(), 1):
+            if line.lstrip().startswith("```"):
+                in_fence = not in_fence
+            if in_fence:
+                continue
+            for target in LINK_RE.findall(line):
+                if re.match(r"^(https?:|mailto:|#)", target):
+                    continue
+                if not (md.parent / target.split("#")[0]).exists():
+                    bad(f"{md.name}:{lineno}: link naar '{target}' bestaat niet")
+
+
+def main():
+    curriculum_path = ROOT / "curriculum.md"
+    curriculum = curriculum_path.read_text(encoding="utf-8")
+    problems = []
+    lessons = sorted(p.parent for p in LESSEN.rglob("slides.md") if "node_modules" not in p.parts)
+    for folder in lessons:
+        check_lesson(folder, curriculum, problems)
+    # Links in the project's own docs.
+    for md in [curriculum_path, ROOT / "lesmodel.md", ROOT / "README.md"]:
+        if not md.is_file():
+            continue
+        for lineno, line in enumerate(md.read_text(encoding="utf-8").splitlines(), 1):
+            for target in LINK_RE.findall(line):
+                if re.match(r"^(https?:|mailto:|#)", target):
+                    continue
+                if not (md.parent / target.split("#")[0]).exists():
+                    problems.append(f"{md.name}:{lineno}: link naar '{target}' bestaat niet")
+    if problems:
+        print(f"{len(problems)} probleem/problemen in {len(lessons)} les(sen):")
+        for p in problems:
+            print("  " + p)
+        return 1
+    print(f"ok: {len(lessons)} les(sen) gecontroleerd")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

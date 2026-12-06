@@ -1,0 +1,65 @@
+# Agent Guidelines: Informatica havo/vwo
+
+A complete, ready-to-teach Dutch computer science (informatica) curriculum for havo and vwo: one Slidev deck, lesson plan, worksheet and answer key per lesson. Casper is a qualified informatica teacher; these are his lessons.
+
+## Language rule
+
+- Talk to Casper in English.
+- Everything a teacher or student sees is **Dutch**: slides, speaker notes, lesson plans, worksheets, answers, `curriculum.md`, `lesmodel.md`, component labels. Code identifiers in lesson code are Dutch too (`laag`, `hoog`, `lijst`).
+- This file and code comments in scripts are English.
+
+## Read first
+
+1. [`lesmodel.md`](lesmodel.md): the lesson model. Six principles of explicit instruction plus 3Blue1Brown-style discovery, the fixed lesson-plan headings and the reviewer checklist. **Every lesson follows it.**
+2. [`curriculum.md`](curriculum.md): the map of all 258 lessons with codes, eindtermen, level (havo/vwo) and status. Sources and open questions are at the top.
+3. The exemplar: [`lessen/B-grondslagen/B1-algoritmen/B1.3-binair-zoeken/`](lessen/B-grondslagen/B1-algoritmen/B1.3-binair-zoeken/lesplan.md). Copy its structure, depth and tone.
+
+## Layout
+
+| Path | What |
+| --- | --- |
+| `curriculum.md`, `lesmodel.md` | Map and lesson model |
+| `lessen/<domein>/<unit>/<code>-<naam>/` | One lesson: `slides.md`, `lesplan.md`, `werkblad.md`, `antwoorden.md`, optional `components/` |
+| `addon/` | Slidev addon shared by all decks: `<Keuze>` (mini-whiteboard multiple choice), `<Timer>`, lesson CSS |
+| `scripts/les.mjs` | Run, build or export one lesson with the single shared Slidev install |
+| `scripts/kiek.mjs` | Screenshot every slide of a lesson and report browser errors, Vue warnings and overflow |
+| `scripts/check_lessen.py` | Structure check; a step in the "Checks" CI job |
+
+Decks use Casper's brand theme from `../slidev-brand/theme` (colours, font, layouts `cover`, `default`, `statement`, `divider`, `end`, components `Marker`, `Stagger`, `Stat`). Read `../slidev-brand/DESIGN.md`. Lesson decks differ from talk decks in three ways, on purpose:
+
+- Motion budget: a lesson may animate as often as the explanation needs. The rule that stays: motion explains an order, a change or a relation, never decorates.
+- Code and interactive components are allowed on slides. The 30-word limit applies to prose, not to code or a visualisation.
+- A headline may be a question ("Hoe weinig vakjes kun je openen?"), because discovery starts with one.
+
+Everything else in DESIGN.md holds: brand colours only, one idea per slide, headline of at most 10 words, lists of at most 4 items, no cards, kickers, footers or dashes.
+
+## Run it
+
+```bash
+cd tooling/projects/informatica
+npm install                              # once
+(cd ../slidev-brand/theme && npm install) # once, for gsap
+npm run les -- B1.3                      # dev server for one lesson
+npm run bouw -- B1.3                     # static site in dist/B1.3/
+npm run pdf -- B1.3                      # PDF in dist/B1.3.pdf
+npm run check                            # structure check
+node scripts/kiek.mjs B1.3               # screenshot every slide (click 0 and last click) into dist/shots/B1.3/, report errors
+```
+
+In frontmatter the theme path is relative to the lesson folder (`../../../../../slidev-brand/theme`), but Slidev resolves a relative addon from the folder above it (`../../../addon`). Copy both lines from the exemplar.
+
+## Building a lesson
+
+1. Take the next lesson from `curriculum.md`. Read the lessons before and after it so the prior knowledge is real.
+2. Write the lesson plan first (goals, the one discovery, the chunks, the think-aloud lines, the checks for understanding with what wrong answers mean). Slides come last.
+3. Give the lesson at least one visual that carries the idea: a click-driven animation whose state is a pure function of `$clicks` (see `BinairSpoor.vue`), or an interactive demo the teacher drives (see `ZoekDemo.vue`). Lesson-specific components go in the lesson's `components/`; move one to `addon/components/` when a second lesson needs it.
+4. Run every piece of code and recompute every answer before writing it into `antwoorden.md`. Screenshot every slide state and look at it.
+5. Set the lesson's status in `curriculum.md` and link its `lesplan.md`.
+6. Have a reviewer go through the checklist in `lesmodel.md` against the lesson and `curriculum.md`.
+
+## Rules
+
+- Facts that change (eindtermen, exam rules, laws such as the AVG) come from official sources (examenblad.nl, slo.nl, rijksoverheid.nl), with source and date in `curriculum.md` or the lesson plan.
+- No real student names or data in examples.
+- CI: only `scripts/check_lessen.py` runs in CI (standard library, under a second). Never build decks in CI; the repo stays inside the free Actions minutes.
+- `dist/`, `node_modules/` and `.slidev/` are ignored by the root `.gitignore`.

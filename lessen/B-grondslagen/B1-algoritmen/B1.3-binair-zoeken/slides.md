@@ -1,0 +1,296 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "B1.3 Binair zoeken"
+info: Informatica havo/vwo, domein B Grondslagen, subdomein B1 Algoritmen.
+layout: cover
+transition: fade
+---
+
+# Slim zoeken
+
+Binair zoeken
+
+<!--
+Les B1.3. Vorige les: lineair zoeken (B1.2). Volgende les: sorteren (B1.4).
+Klaarleggen: wisbordjes en stiften, werkblad B1.3 (één per leerling), exit-tickets.
+-->
+
+---
+clicks: 1
+---
+
+# Hoeveel vergelijkingen kost lineair zoeken in 1000 items?
+
+In het ergste geval. Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['10', '500', '1000', '1 000 000']" :goed="2" />
+
+<!--
+VOORKENNIS (0:00 tot 0:04). Ophalen uit B1.2.
+Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Wie B kiest, denkt aan het gemiddelde geval: benoem het verschil.
+Vervolgvraag mondeling: "En als de lijst tien keer zo lang wordt?" (tien keer zoveel).
+-->
+
+---
+layout: statement
+build: lines
+clicks: 1
+---
+
+# Ik heb een getal onder de 100 in gedachten
+
+Jij mag alleen vragen: is het hoger of lager dan …?
+
+<!--
+ONTDEKKEN (0:04 tot 0:07). Eerst één ronde klassikaal met mijn getal, turf de vragen op het bord.
+Dan in tweetallen één ronde. Opdracht: "Tel je vragen. Wie heeft de minste nodig?"
+Ik zeg nog niets over halveren. Loop rond en luister welke strategie leerlingen kiezen.
+-->
+
+---
+
+# In hoe weinig vakjes vind je het getal?
+
+<ZoekDemo />
+
+<!--
+ONTDEKKEN (0:07 tot 0:12). Bedien deze slide in het venster dat de klas ziet.
+De rij is gesorteerd, van klein naar groot. De klas zegt welk vakje open moet.
+Ronde 1: laat ze vrij kiezen. Ronde 2 (Nieuwe ronde): zet "Toon wat wegvalt" aan en vraag "Kan het met minder?"
+Vraag door: "Waarom dat vakje?" "Wat weet je nu over alles links ervan?"
+Daarna "Speel lineair af" en "Speel binair af" op dezelfde rij: laat het verschil in de teller zien.
+Voor ik naar de volgende slide ga: een leerling zegt de strategie in eigen woorden.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Elke vraag gooit <Marker>de helft</Marker> weg
+
+<!--
+(0:12) De ontdekking in één zin, net door een leerling gezegd. Nu krijgt het een naam: binair zoeken.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Binair zoeken stap voor stap uitvoeren
+- Uitleggen waarom de lijst gesorteerd moet zijn
+- Het grootste aantal vergelijkingen voorspellen
+
+</Stagger>
+
+<!--
+DOELEN (0:12 tot 0:13). De doelen komen bewust na het spel: de leerlingen hebben het idee dan al zelf gevonden.
+Waarom dit ertoe doet: elke zoekfunctie in een app, database of zoekmachine leunt op dit idee.
+-->
+
+---
+layout: default
+class: cols-2-slide
+---
+
+# Zonder volgorde weet je niet wat wegvalt
+
+Je zoekt 23. Je kijkt in het midden en ziet 14.
+
+<div class="cols-2">
+<div>
+
+**Gesorteerd**
+
+`3  7  11  14  19  23  28`
+
+14 is te klein, dus links kan weg.
+
+</div>
+<div v-click>
+
+**Door elkaar**
+
+`19  3  28  14  7  23  11`
+
+14 is te klein. En nu?
+
+</div>
+</div>
+
+<!--
+UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: de voorwaarde.
+Voor de klik, CONTROLE 1 op het wisbordje: "Kan binair zoeken op een rij die door elkaar staat? Ja of nee, en één woord waarom."
+Dan klikken: rechts kan 23 overal staan, links en rechts van 14.
+Vraag: "Waar gebruik jij dit al?" Woordenboek, contactenlijst, bladzijde zoeken in een boek.
+-->
+
+---
+clicks: 8
+---
+
+# Twee wijzers bewaken het stuk, één kijkt in het midden
+
+<BinairSpoor />
+
+<!--
+VOORDOEN, hardop denken (0:16 tot 0:22). Eén klik per denkstap, ik lees mijn gedachte voor en vul aan.
+Zeg steeds dezelfde drie zinnen: "Waar is het midden?" "Wat staat daar?" "Welke helft valt af?"
+Benoem dat midden zelf ook afvalt (laag = midden + 1). Delen en naar beneden afronden komt terug op de volgende slide.
+Bij klik 8: vier vergelijkingen voor vijftien items. Lineair waren het er negen geweest (37 staat op plek 8).
+-->
+
+---
+clicks: 1
+---
+
+# laag = 0 en hoog = 9. Wat is midden?
+
+<Keuze :opties="['4', '4,5', '5', '9']" :goed="0" />
+
+<!--
+CONTROLE 2 (0:22 tot 0:23). Wisbordjes, tegelijk omhoog.
+(0 + 9) // 2 = 4. Een plek in een lijst is altijd een heel getal, en // kapt altijd naar beneden af.
+Wie C kiest, rondt 4,5 gewoon af.
+Minder dan 80% goed: nog één voorbeeld op het bord (laag = 5, hoog = 8) voor ik verder ga.
+-->
+
+---
+clicks: 1
+---
+
+# Op midden staat 20, je zoekt 35. Wat verandert?
+
+<Keuze :opties="['laag = midden', 'laag = midden + 1', 'hoog = midden − 1', 'hoog = midden']" :goed="1" />
+
+<!--
+CONTROLE 3 (0:23 tot 0:25). 20 is te klein, dus de linkerhelft en midden zelf vallen af.
+Wie A kiest, snapt de richting maar vergeet dat midden al bekeken is: laat zien dat de lus dan kan blijven hangen.
+Wie C of D kiest, draait de richting om: terug naar de rij met wijzers.
+-->
+
+---
+class: code-compact
+---
+
+# Dezelfde stappen, nu in Python
+
+```python {all|2-3|4-5|6-7|8-11|12}
+def binair_zoeken(lijst, doel):
+    laag = 0
+    hoog = len(lijst) - 1
+    while laag <= hoog:
+        midden = (laag + hoog) // 2
+        if lijst[midden] == doel:
+            return midden
+        elif lijst[midden] < doel:
+            laag = midden + 1
+        else:
+            hoog = midden - 1
+    return -1
+```
+
+<!--
+UITLEG stap 2 (0:25 tot 0:29). Elke regel hoort bij een zin die ik net hardop zei. Per klik wijs ik terug naar de wijzers.
+Eén ding is nieuw, bij de laatste klik: wat als het getal er niet in zit? Dat doe ik voor op het bord.
+Rij 3 7 11 14 19 23 28, ik zoek 20. Midden 3: 14, te klein, laag = 4. Midden 5: 23, te groot, hoog = 4. Midden 4: 19, te klein, laag = 5.
+"Nu is laag 5 en hoog 4. Laag is hoog voorbijgelopen: er is geen vakje meer over. Dus 20 zit er niet in, en de functie geeft -1 terug."
+-->
+
+---
+clicks: 1
+---
+
+# Samen: zoek 23 op het werkblad
+
+Opdracht 1. Vul per ronde laag, hoog en midden in.
+
+`2  5  8  12  16  23  38  45  46  56  72  81  90  95  99`
+
+<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Hoeveel vergelijkingen had je nodig? Schrijf het getal op je wisbordje.
+
+</div>
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:34). Ronde 1 vul ik op het bord in, de klas zegt voor. Ronde 2 in tweetallen, ronde 3 alleen.
+Na ronde 3 op het wisbordje: laag, hoog en midden van die ronde (4, 6, 5). Daarna klikken: het aantal vergelijkingen (3).
+Wie 4 schrijft, zoekt door na de vondst. Wie 2 schrijft, telt de ronde waarin je het vindt niet mee.
+Minder dan 80% goed: opdracht 1b samen doen.
+-->
+
+---
+
+# Hoeveel keer kun je halveren?
+
+<Halveren />
+
+<!--
+UITLEG stap 3 (0:34 tot 0:36). Bedien deze slide in het venster dat de klas ziet. Eerst voorspellen, dan klikken.
+Elke balk is wat er nog over is als ik in het midden kijk. Het aantal balken is het aantal vergelijkingen.
+"De lijst is 1000 lang. Hoeveel vergelijkingen?" Laat ze gokken, klik dan 1000. Daarna 1 miljoen. 8 miljard (alle mensen op aarde) alleen als er tijd is.
+Havo: tel hoe vaak je kunt halveren tot er één over is, plus die laatste. Vwo: dat is ⌊log₂ n⌋ + 1.
+-->
+
+---
+clicks: 1
+---
+
+# De lijst wordt twee keer zo lang. Hoeveel vergelijkingen erbij?
+
+<Keuze :opties="['1', '2', 'Twee keer zoveel', 'De helft erbij']" :goed="0" />
+
+<!--
+CONTROLE 5 (0:36 tot 0:37). Eén extra halvering maakt de dubbele lijst weer even lang als de oude.
+Wie C kiest, denkt nog lineair: terug naar de balken, vergelijk 1000 en 1 miljoen.
+Wie B kiest, ziet dat het weinig is, maar koppelt verdubbelen nog niet aan één extra halvering.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Havo: opdracht 2 en 3, dan 4a en 4b
+- Vwo: opdracht 3, 4b en 5
+- Vond je 1a lastig? Begin met 1b
+
+<Timer :minuten="9" />
+
+<!--
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Alleen starten als controle 4 en 5 goed gingen.
+Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
+Opdracht 4c is huiswerk (computer nodig). Klaar? Opdracht 6.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Waarom moet de lijst gesorteerd zijn?
+2. Een lijst heeft 100 items. Hoeveel vergelijkingen hoogstens?
+3. Wat snap je nog niet helemaal?
+
+<!--
+EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+Antwoord vraag 2: 7 (100, 50, 25, 12, 6, 3, 1). Ik sorteer de briefjes na de les op vraag 2: dat bepaalt de start van B1.4.
+-->
+
+---
+layout: end
+---
+
+# Wie sorteert de lijst?
+
+Volgende les: sorteren
+
+<!--
+(0:49) Vooruitblik op B1.4. Binair zoeken is snel, maar iemand moet eerst de volgorde maken. Wat kost dat?
+-->
