@@ -80,6 +80,7 @@ Een les is klaar als alle punten kloppen.
 - [ ] De goede antwoorden van opeenvolgende `<Keuze>`-vragen hebben niet steeds dezelfde letter.
 - [ ] Elk leerdoel is na de uitleg gecontroleerd met een moment waarbij iedereen antwoordt of in het exit-ticket. Een voorspelling vóór de uitleg telt niet.
 - [ ] Zelfstandig werken begint pas na een controlemoment, en het lesplan zegt wat je doet als dat tegenvalt.
+- [ ] De minuten van het zelfstandig werken zijn per opdracht en per route begroot, met opstarten van de computer meegeteld.
 
 **Ontdekken en beeld**
 
@@ -99,6 +100,7 @@ Een les is klaar als alle punten kloppen.
 
 - [ ] Nederlands, korte zinnen, "je" en "jij" voor de leerling.
 - [ ] Elke slide is één bewering of één vraag. De koptekst is een zin van hoogstens tien woorden.
+- [ ] Een slide die naar "regel N" verwijst, toont regelnummers bij de code.
 - [ ] De tijden in het lesplan tellen op tot de lesduur.
 - [ ] De controlemomenten hebben in de sprekersnotities hetzelfde nummer als in het lesplan.
 - [ ] Het lesplan zegt wat vervalt als de les uitloopt, en hoeveel huiswerk elke route ongeveer is.

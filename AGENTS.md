@@ -20,7 +20,7 @@ A complete, ready-to-teach Dutch computer science (informatica) curriculum for h
 | --- | --- |
 | `curriculum.md`, `lesmodel.md` | Map and lesson model |
 | `lessen/<domein>/<unit>/<code>-<naam>/` | One lesson: `slides.md`, `lesplan.md`, `werkblad.md`, `antwoorden.md`, optional `components/` |
-| `addon/` | Slidev addon shared by all decks: `<Keuze>` (mini-whiteboard multiple choice), `<Timer>`, `<CodeSpoor>` (run a program step by step: current line, memory boxes, output), `<GeheugenSpoor>` (the same for programs with functions: a bookmark on the calling line and a temporary frame of boxes per call), `<Voorspel>` (predict-then-reveal rows), `<LijstSpoor>` (code next to a list or text as a row of indexed boxes), lesson CSS. Usage is in each file's header comment |
+| `addon/` | Slidev addon shared by all decks: `<Keuze>` (mini-whiteboard multiple choice), `<Timer>`, `<CodeSpoor>` (run a program step by step: current line, memory boxes, output), `<GeheugenSpoor>` (the same for programs with functions: a bookmark on the calling line and a temporary frame of boxes per call), `<Voorspel>` (predict-then-reveal rows), `<LijstSpoor>` (code next to a list or text as a row of indexed boxes), `<ObjectSpoor>` (code next to objects with their attributes), `<Route>` (the milestones of a multi-lesson practicum), lesson CSS. Usage is in each file's header comment |
 | `scripts/les.mjs` | Run, build or export one lesson with the single shared Slidev install |
 | `scripts/kiek.mjs` | Screenshot every slide of a lesson and report browser errors, Vue warnings and overflow |
 | `scripts/check_lessen.py` | Structure check; a step in the "Checks" CI job |

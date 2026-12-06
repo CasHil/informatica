@@ -1,0 +1,170 @@
+# Werkblad D1.22: Practicum eigen programma, het ontwerp
+
+Naam: ............................................  Klas: ..............  Partner: ............................................
+
+**Bewaar dit werkblad.** Je gebruikt het vier lessen en levert het in les 4 in, samen met je programma.
+
+## De opdracht
+
+Je bouwt in vier lessen een eigen programma in Python. Je werkt in een tweetal aan één programma. Alleen werken mag alleen als je dat met je docent hebt afgesproken; de eisen zijn dan dezelfde. Het programma werkt met tekst: `input` en `print`.
+
+| Les | Wat je doet | Mijlpaal: dit laat je zien |
+| --- | --- | --- |
+| 1 (vandaag) | Idee, eisen en ontwerp | 1: het ontwerp is goedgekeurd |
+| 2 | De kern bouwen en testen | 2: het geraamte draait. 3: de kern werkt |
+| 3 | Uitbreiden en opknappen | 4: één uitbreiding werkt en alle tests zijn opnieuw gedaan |
+| 4 | Afronden, presenteren en terugkijken | 5: ingeleverd en gedemonstreerd |
+
+**Zo werk je samen.** De **typer** typt. De **meelezer** leest het ontwerp voor, bedenkt de test en let op fouten. Na elke functie wissel je. Ieder typt minstens één functie van de kern. Aan het eind van elke les hebben jullie allebei het programma.
+
+## Basiseisen
+
+Elk programma, welk idee je ook kiest, voldoet aan deze eisen.
+
+| | Havo | Vwo |
+| --- | --- | --- |
+| Functies | minstens drie eigen functies | minstens vier eigen functies |
+| | minstens twee functies hebben een parameter, minstens twee geven iets terug met `return` | hetzelfde |
+| Gegevens | een lijst of een dictionary | een lijst van dictionaries |
+| Herhaling en keuze | een lus en een `if` | hetzelfde |
+| Extra | een tekstbestand of een bibliotheek (`random`, `math`) | een tekstbestand lezen of schrijven |
+| Uitbreidingen | minstens één | minstens twee |
+| Leesbaar | de vijf vragen van D1.20 | hetzelfde |
+
+## Zo word je beoordeeld
+
+| Onderdeel | Telt voor | Samen of alleen |
+| --- | --- | --- |
+| Eisen en ontwerp (dit werkblad) | 15% | samen |
+| De kern werkt en het programma voldoet aan de basiseisen | 25% | samen |
+| Uitbreidingen | 10% | samen |
+| Testen | 10% | samen |
+| Leesbare code | 10% | samen |
+| Samenwerken: planning, logboek, feedback aan een ander tweetal | 10% | alleen |
+| Je eigen code uitleggen | 15% | alleen |
+| Demo en terugblik | 5% | alleen |
+
+## Eigen werk
+
+1. Hulp vragen om iets te **begrijpen** mag altijd: aan je docent, een klasgenoot, de documentatie. Of je daarvoor ook een AI-hulp mag gebruiken, hoor je van je docent.
+2. Code van iemand anders of van een AI-hulp neem je **niet** over. Vind je ergens een kort stukje dat je wilt gebruiken (hoogstens vijf regels), dan zet je in je logboek waar het vandaan komt.
+3. Je moet **elke regel** van je programma kunnen uitleggen, ook de regels die je partner typte. Bij mijlpaal 3 en 4 stelt je docent jou een vraag over een regel. Wat je niet kunt uitleggen, telt niet mee.
+
+## Het menu
+
+Kies één idee, of bedenk een eigen idee. De uitleenlijst uit de les mag je niet kiezen.
+
+| | Idee | Een kern zou kunnen zijn | Ideeën voor uitbreidingen |
+| --- | --- | --- | --- |
+| 1 | **Woordjes overhoren.** Het programma overhoort woorden uit een andere taal. | alle woorden vragen, goed of fout zeggen, de score en een oordeel geven | willekeurige volgorde, foute woorden nog een keer, hoofdletters maken niet uit, woorden uit een bestand |
+| 2 | **Cijferoverzicht.** Je houdt je cijfers per vak bij. | een cijfer toevoegen, alle cijfers tonen, het gemiddelde geven | onvoldoendes tellen, gemiddelde van één vak, bewaren in een bestand, "wat moet ik halen?" |
+| 3 | **Kantinekassa.** De kassa rekent een bestelling af. | producten en aantallen vragen tot de klant klaar is, het totaal en een bon tonen | korting, een onbekend product weigeren, de bon in een bestand, de omzet van de dag |
+| 4 | **Stembus.** De klas kiest uit een paar mogelijkheden. | de mogelijkheden tonen, stemmen tot er gestopt wordt, de winnaar geven | een ongeldige stem weigeren, de hele uitslag tonen, gelijkspel melden, de uitslag bewaren |
+| 5 | **Dobbelspel.** Gooi zo vaak je durft: bij een 1 ben je de punten van je beurt kwijt. | één speler: gooien tot je stopt of 1 gooit, punten optellen tot het doel is gehaald | de computer speelt mee, een record in een bestand, alle worpen tonen |
+| 6 | **Tekstavontuur.** De speler kiest zijn weg door een verhaal. | drie plekken, op elke plek een keuze, een rugzak met voorwerpen, winnen of verliezen | levens of punten, toeval, meer plekken, de afloop bewaren |
+| 7 | **Eigen idee.** | drie eisen, in één les te bouwen | |
+
+Een eigen idee wordt goedgekeurd als het antwoord op alle drie de vragen ja is: Werkt het met alleen tekst? Is de kern in één les te bouwen? Heb je een lijst of een dictionary nodig?
+
+## Stap 1: ons idee
+
+Wij maken: ............................................................................
+
+Voor wie is het, en wat heeft die eraan? ............................................................................
+
+## Stap 2: de eisen
+
+Een eis begint met "Het programma" en je kunt hem testen. De **kern** is klein en doet al iets nuttigs. Een **uitbreiding** maakt het beter, maar het programma werkt ook zonder.
+
+**De kern** (drie eisen, hoogstens vier)
+
+| nr | Het programma … | Test: wat typ ik, en wat moet ik dan zien? |
+| --- | --- | --- |
+| K1 | | |
+| K2 | | |
+| K3 | | |
+| K4 | | |
+
+**Uitbreidingen** (minstens twee, in de volgorde waarin je ze wilt bouwen)
+
+| nr | Het programma … |
+| --- | --- |
+| U1 | |
+| U2 | |
+| U3 | |
+
+Idee en kern goedgekeurd: ............
+
+## Stap 3: de gegevens
+
+Wat moet het programma onthouden? Kies de structuur en schrijf **één voorbeeld** helemaal uit, met echte waarden.
+
+- Eén ding met een paar eigenschappen die een naam hebben: een dictionary.
+- Veel dingen van dezelfde soort: een lijst.
+- Veel dingen met elk een paar eigenschappen: een lijst van dictionaries.
+
+Onze structuur: ............................................................................
+
+Ons voorbeeld:
+
+```text
+
+
+
+```
+
+## Stap 4: de deeltaken
+
+Teken de boom. Bovenaan staat je programma. Daaronder de deeltaken; elke deeltaak begint met een werkwoord en doet één ding. Schrijf erbij welke deeltaak in het hoofdprogramma blijft.
+
+```text
+
+
+
+
+
+```
+
+## Stap 5: de functiekaarten
+
+| naam van de functie | erin (parameters) | eruit (return) | bij welke eis? | wie typt hem? |
+| --- | --- | --- | --- | --- |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+
+Komt er niets uit een functie omdat hij alleen iets laat zien, schrijf dan: niets, laat zien.
+
+## Stap 6: het planningsblad
+
+Vul vandaag de kolom "ons plan" in. De andere kolommen vul je elke les aan het eind in.
+
+| Les | Mijlpaal | Ons plan: wat is af aan het eind van de les? | Echt af? | Zo niet: wat doen we, en wanneer? |
+| --- | --- | --- | --- | --- |
+| 1 | 1: ontwerp goedgekeurd | | | |
+| 2 | 2: geraamte draait | | | |
+| 2 | 3: kern werkt | | | |
+| 3 | 4: uitbreiding werkt | | | |
+| 4 | 5: ingeleverd, demo | | | |
+
+**Afspraken**
+
+- Zo krijgen we aan het eind van elke les allebei het programma: ............................................................................
+- Is één van ons ziek, dan: ............................................................................
+- Wat we thuis doen, en wie: ............................................................................
+
+Mijlpaal 1, ontwerp goedgekeurd: ............
+
+## Logboek les 1 (ieder voor zich)
+
+Wat heb ik vandaag gedaan? ............................................................................
+
+Wat deed mijn partner? ............................................................................
+
+Hulp of bronnen die ik heb gebruikt: ............................................................................
+
+## Huiswerk
+
+Maak het ontwerp af (stap 3 tot en met 6). Schrijf bij elke kern-eis een test in de tabel van stap 2. Vwo: schrijf bij één kern-eis ook een randgeval op, bijvoorbeeld een lege lijst of een naam die niet voorkomt. Typen mag nog niet.

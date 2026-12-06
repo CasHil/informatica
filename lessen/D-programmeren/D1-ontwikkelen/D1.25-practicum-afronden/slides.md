@@ -1,0 +1,221 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "D1.25 Practicum eigen programma: afronden, presenteren en terugkijken"
+info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
+layout: cover
+transition: fade
+---
+
+# Afronden en laten zien
+
+Practicum in vier lessen. Les 4: inleveren, demo en terugblik
+
+<!--
+VOORAF. Les D1.25, de laatste van vier practicumlessen. Vorige les: uitbreiden en opknappen (D1.24). Hierna: vwo D1.26 klassen en objecten, havo D2.1 code lezen.
+Klaarleggen: werkblad D1.25 (één per leerling), wisbordjes en stiften, mijn lijst voor de regelvragen, de indeling van de groepen voor de demoronde (drie tweetallen per groep).
+De inleverplek staat klaar. Het eindprogramma van de uitleenlijst (antwoorden) staat klaar in de editor op het grote scherm, voor slide 9.
+De leerlingen hebben alle werkbladen bij zich en leveren ze aan het eind in.
+-->
+
+---
+clicks: 1
+---
+
+# Vlak voor het inleveren verander je één regel. En dan?
+
+<Keuze :opties="['Meteen inleveren', 'Alleen die regel testen', 'Alle tests opnieuw doen', 'Je partner laten kijken']" :goed="2" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.24.
+Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed is C: iets nieuws kan iets ouds breken, ook als het één regel is.
+Wie A kiest, levert iets in waarvan hij niet weet of het nog werkt. Wie B kiest, maakt de fout van vorige les: de nieuwe test goed, een oude niet meer. Wie D kiest: goed idee, maar kijken is geen test.
+Vervolgvraag: "Waar staan je tests?" Op het werkblad van D1.24, stap 4.
+Brug: "Vandaag lever je in. Hoe weet je dat je programma doet wat je beloofd hebt? Kijk mee met het mijne."
+-->
+
+---
+clicks: 3
+---
+
+# Alle tests zijn goed. Is het af?
+
+<Eindbalans />
+
+<!--
+ONTDEKKEN en VOORDOEN, hardop denken (0:03 tot 0:06). CONTROLE 1, zonder norm. Mijn uitleenlijst na les 3: vijf eisen, bij elke eis de test, alles goed.
+"Voor ik inlever, gebruik ik hem één keer echt. Noor brengt de rekenmachine terug: a, 1. Dan vraag ik hoeveel Noor nog heeft: p, Noor. Schrijf op: wat moet er staan, en wat denk jij dat er staat?" Alleen, één minuut. Bordjes omhoog. Dan pas klikken.
+Klik 1: er staat 2. Het moet 1 zijn.
+Voor klik 2: "Alle tests waren goed. Hoe kan dit?" Klik 2: geen test deed afvinken en daarna tellen. Eis K3 is niet gehaald.
+Klik 3, hardop: "Ik heb nog tien minuten. Herstellen is één regel. Maar dan ben ik niet klaar: test 7 erbij, afvinken en dan tellen, en alle zeven opnieuw. Had ik twee minuten, dan schreef ik: bekend gebrek, een afgevinkt spul telt nog mee. Dat kost minder dan een fout die ik verzwijg."
+-->
+
+---
+layout: statement
+---
+
+# Af is: elke eis bewezen, of eerlijk gemeld
+
+Dat lijstje heet de eindbalans.
+
+<!--
+ONTDEKKEN, de naam (0:06 tot 0:07). Bij elke eis staat de test die hem bewijst, of er staat wat er niet aan klopt.
+Tests bewijzen alleen wat je getest hebt. Daarom gebruik je je programma voor het inleveren één keer echt, zoals een gebruiker.
+Een bekend gebrek dat je opschrijft, laat zien dat je weet wat je programma doet. Dat telt voor je.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Een eindbalans maken van je programma
+- Een demo geven van twee minuten
+- Terugkijken met een concreet moment
+
+</Stagger>
+
+<!--
+DOELEN (0:07 tot 0:07.30).
+Waarom dit ertoe doet: een programma is pas af als een ander kan zien wat het doet en erop kan vertrouwen. En de werkwijze van deze vier lessen gebruik je weer bij elk volgend programma.
+-->
+
+---
+
+# Vandaag: mijlpaal 5
+
+<Route :nu="4" />
+
+<!--
+DE ROUTE (0:07.30 tot 0:08). Les 4. Mijlpaal 5: ingeleverd en gedemonstreerd.
+De volgorde vandaag: twaalf minuten afronden en inleveren, dan de demo's in groepen, dan kijk je alleen terug op papier.
+Wie mijlpaal 4 nog niet heeft: ik kom tijdens het afronden langs.
+-->
+
+---
+clicks: 1
+---
+
+# Vijf minuten voor inleveren vind je een fout. Wat nu?
+
+<Keuze :opties="['Snel herstellen en inleveren', 'Opschrijven als bekend gebrek', 'De eis van je lijst halen', 'Niets zeggen']" :goed="1" />
+
+<!--
+CONTROLE 2 (0:08 tot 0:10). Wisbordjes, tegelijk omhoog.
+Goed is B. In vijf minuten haal je herstellen en alle tests opnieuw niet.
+Wie A kiest: een reparatie zonder tests kan iets anders breken. Wie C kiest: dan klopt de lijst met het programma, maar niet met wat je hebt afgesproken. Wie D kiest: ik vind het bij het nakijken, en dan telt het zwaarder.
+Vervolgvraag: "En met een kwartier?" Herstellen, een test erbij, alle tests opnieuw.
+Minder dan 80% goed: slide 3 terug, klik 3.
+-->
+
+---
+
+# Rond af en lever in
+
+1. Maak je eindbalans
+2. Gebruik je programma één keer echt
+3. Herstel met alle tests, of meld
+4. Lever in en bereid je demo voor
+
+<Timer :minuten="12" />
+
+<!--
+PRACTICUM, afronden (0:10 tot 0:22). Werkblad stap 1 tot en met 5. Geen nieuwe uitbreidingen.
+Ik teken mijlpaal 4 af bij wie dat nog moet, met een regelvraag aan elk van de twee. Ook wie op mijn lijst nog een regelvraag mist, bevraag ik nu.
+Een eindbalans met overal "goed" zonder test: "Laat me de test van deze eis zien."
+Een lege lijst met bekende gebreken: "Wat gebeurt er als ik hier een letter typ?"
+Om 0:20: "Nog twee minuten. Niets meer veranderen. Inleveren, en je demo voorbereiden."
+Om 0:22: handen van het toetsenbord. Wat je in de demo laat zien, is wat je hebt ingeleverd.
+-->
+
+---
+
+# Een demo van twee minuten
+
+1. Voor wie is het, wat kan het?
+2. Laat het zien met je proef
+3. Leg één functie uit
+4. Zeg wat nog niet werkt
+
+<!--
+VOORDOEN (0:22 tot 0:25). Uitleg stap 1. Ik geef eerst zelf een demo van anderhalve minuut, met de uitleenlijst op het grote scherm. Dan pas wijs ik naar de lijst.
+1: "Ik leen vaak spullen uit en weet dan niet meer aan wie. Het programma houdt bij wie wat heeft, telt per persoon en vinkt af wat terug is."
+2: Ik typ wat ik heb voorbereid: l, dan a, 1, weer l, dan p, noor. "De rekenmachine is terug, en Noor, met een kleine letter, heeft er nog één."
+3: tel_spullen. "Erin de lijst en een naam, eruit een getal. Hij telt alleen wat bij die naam hoort en nog niet terug is."
+4: "Een letter waar een nummer moet: dan stopt het programma. En de lijst wordt nog niet bewaard."
+"Wat deed ik achter elkaar?" De klas noemt de vier onderdelen. "Wat deed ik niet?" De code voorlezen, en ter plekke bedenken wat ik typ.
+Jullie zijn met zijn tweeën: de een laat zien, de ander legt de functie uit.
+-->
+
+---
+clicks: 1
+---
+
+# Waarmee begin je je demo?
+
+<Keuze :opties="['Met de code, van boven naar beneden', 'Met wat er misging', 'Met de moeilijkste functie', 'Met voor wie het is en wat het kan']" :goed="3" />
+
+<!--
+CONTROLE 3 (0:25 tot 0:27). De vorige slide is uit beeld. Wisbordjes, tegelijk omhoog.
+Goed is D: de kijker moet eerst weten wat het programma doet.
+Wie A kiest, leest code voor aan iemand die nog niet weet waar het over gaat. Wie B of C kiest: dat komt later, bij onderdeel 3 en 4.
+Vervolgvraag: "Wat typ je bij onderdeel 2?" Wat je hebt voorbereid: de proef van je werkblad.
+Minder dan 80% goed: de vier onderdelen nog een keer, een leerling zegt bij elk waarom.
+-->
+
+---
+
+# Demoronde: drie tweetallen per groep
+
+1. Demo: twee minuten
+2. Vragen van de kijkers: één minuut
+3. Kijkers schrijven een top en een tip
+4. Wissel: het volgende tweetal
+
+<Timer :minuten="5" />
+
+<!--
+DEMORONDE (0:27 tot 0:42). CONTROLE 4: elke kijker schrijft bij elke demo een top en een tip op het eigen werkblad. Drie rondes van vijf minuten; ik zet de klok elke ronde opnieuw.
+De groepen staan op het bord. Beide leerlingen van een tweetal doen een onderdeel.
+Ik loop langs de vijf groepen en zie van elk tweetal ongeveer een minuut. Ik let op: laten ze het programma werken, en klopt de uitleg van de functie met de code?
+Na ronde 1 lees ik één goede tip voor als voorbeeld: een tip zegt wat je zag en wat je verwacht had.
+"Leuk gedaan" is geen top. "Kan beter" is geen tip.
+-->
+
+---
+
+# Kijk terug, alleen en op papier
+
+1. Wat werkt, wat niet? Je bewijs?
+2. Leg een functie van je partner uit
+3. Samenwerken: wat spreek je anders af?
+4. Wat doe je volgende keer anders?
+
+<!--
+TERUGKIJKEN, het EXIT-TICKET (0:42 tot 0:48). Het reflectieformulier op het werkblad. Alleen, in stilte. Ook in een tweetal schrijf je je eigen formulier.
+1) Moet kloppen met je eindbalans.
+2) Wat gaat erin, wat komt eruit, wat doet hij. Werkte je alleen, kies dan de functie waar je het meest tevreden over bent.
+3) Wat deed jij, wat deed je partner.
+4) Noem het moment in deze vier lessen waar je dat hebt geleerd. "Beter plannen" is geen antwoord; "toen de test van Noor ineens 0 gaf" wel.
+Onderaan teken je de verklaring: dit is ons eigen werk, en ik kan elke regel uitleggen.
+Geen huiswerk. Wie niet klaar is, levert het formulier morgen in.
+-->
+
+---
+layout: end
+---
+
+# Van een idee naar een programma dat werkt
+
+Kern, tests, één ding tegelijk
+
+<!--
+AFSLUITING (0:48 tot 0:50). De werkbladen van alle vier de lessen komen per tweetal op een stapel bij mij.
+"Vier lessen geleden hadden jullie een idee. Nu is er een programma dat werkt, met tests die het bewijzen. Kern, tests, één ding tegelijk: dat doe je bij elk volgend programma weer zo."
+Het cijfer volgt als ik alles heb nagekeken met het beoordelingsmodel dat op het werkblad van les 1 staat.
+-->

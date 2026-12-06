@@ -1,0 +1,240 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "D1.23 Practicum eigen programma: de kern bouwen en testen"
+info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
+layout: cover
+transition: fade
+---
+
+# De kern bouwen
+
+Practicum in vier lessen. Les 2: de kern bouwen en testen
+
+<!--
+VOORAF. Les D1.23, de tweede van vier practicumlessen. Vorige les: idee, eisen en ontwerp (D1.22). Volgende les: uitbreiden en opknappen (D1.24).
+Klaarleggen: werkblad D1.23 (één per leerling), wisbordjes en stiften, briefjes voor het exit-ticket, mijn lijst voor de regelvragen. De leerlingen hebben hun werkblad van D1.22 bij zich.
+Eén computer met Python per tweetal (bijvoorbeeld Thonny). Het geraamte van de uitleenlijst (antwoorden) staat klaar in de editor op het grote scherm.
+-->
+
+---
+clicks: 1
+---
+
+# Er moet een getal uit komen. Welke voorlopige versie?
+
+<Keuze :opties="['<code>print(0)</code>', '<code>return 0</code>', '<code>return</code>', '<code>return &quot;nog niet af&quot;</code>']" :goed="1" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.19. De kaart: tel_spullen, erin de lijst en een naam, eruit een getal.
+Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed is B: een voorlopige versie geeft iets terug van de soort die de kaart belooft.
+Wie A kiest, haalt print en return door elkaar: de functie geeft None terug. Wie C kiest: een kale return geeft ook None.
+Wie D kiest, kent de regel van D1.19 maar las de kaart niet: er moet een getal uit komen.
+Vervolgvraag: "En toon_lijst, waar niets uit komt?" Die print dat hij nog niet af is.
+Brug: "Vandaag doe je dit voor je eigen functiekaarten. Over tien minuten draait je programma."
+-->
+
+---
+clicks: 3
+---
+
+# Dezelfde fout. Wie vindt hem het eerst?
+
+<Zoekgebied />
+
+<!--
+ONTDEKKEN (0:03 tot 0:07). CONTROLE 1, zonder norm. Finn en Yara bouwen allebei de uitleenlijst. In de proefgegevens heeft Noor twee spullen; het scherm zegt 1.
+Finn typte alles en voerde één keer uit. Yara voerde uit na elke functie; alles werkte, tot ze tel_spullen typte. De blokken zijn stukken van het programma.
+"Hoeveel regels moet Finn nalezen? En Yara? Schrijf twee getallen op." Alleen, één minuut. Bordjes omhoog. Dan pas klikken.
+Klik 1: bij Finn alles, 31 regels. Hij weet van geen enkel stuk of het werkt.
+Klik 2: bij Yara alleen tel_spullen, 6 regels.
+Voor klik 3 zegt een leerling in eigen woorden waarom. Klik 3: de naam. Het zoekgebied is wat nieuw is sinds de laatste keer dat het werkte.
+"Wat moet Finn doen om zijn zoekgebied kleiner te maken?"
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Je geraamte laten draaien, met proefgegevens
+- Een functie afmaken en los testen
+- Bij een fout het zoekgebied aanwijzen
+
+</Stagger>
+
+<!--
+DOELEN (0:07 tot 0:07.30).
+Waarom dit ertoe doet: je eigen programma is groter dan alles wat je tot nu toe bouwde, en er is geen antwoordblad. Wie na elke functie test, zoekt een fout in zes regels en niet in dertig. Dat bepaalt of je kern vandaag af komt.
+-->
+
+---
+
+# Vandaag: mijlpaal 2 en 3
+
+<Route :nu="2" />
+
+<!--
+DE ROUTE (0:07.30 tot 0:08). Les 2. Mijlpaal 2: het geraamte draait. Een buurtweetal tekent af. Mijlpaal 3: de kern werkt. Die teken ik af, en ik stel jullie allebei een vraag over een regel.
+Wie mijlpaal 1 nog niet heeft: ik kom zo langs terwijl je het geraamte typt.
+-->
+
+---
+
+# Zet proefgegevens in je programma
+
+```python
+# proefgegevens: zo typ ik niet bij elke test alles opnieuw
+spullen = [
+    {"wat": "rekenmachine", "wie": "Noor"},
+    {"wat": "oplader", "wie": "Daan"},
+    {"wat": "boek", "wie": "Noor"},
+]
+```
+
+<!--
+VOORDOEN, hardop denken (0:08 tot 0:09.30). Uitleg stap 1. Eerst in de editor: mijn geraamte, het hoofdprogramma met het menu en drie voorlopige versies. Uitvoeren, l en p kiezen. "Het draait. Het doet nog niets nuttigs."
+Dan de slide. "Voor toon_lijst heb ik spullen in de lijst nodig. Moet ik die bij elke test opnieuw intypen? Daar heb ik geen zin in. Ik zet een vaste lijst in mijn programma: proefgegevens."
+"Ik kies ze slim. Noor heeft twee spullen, Daan één, en Sam staat er niet in. Dan kan ik drie dingen testen zonder iets te typen."
+De proefgegevens staan in het hoofdprogramma, boven het menu.
+-->
+
+---
+clicks: 4
+---
+
+# Schrijf de tests op voor je uitvoert
+
+<FunctieTest />
+
+<!--
+VOORDOEN, hardop denken (0:09.30 tot 0:14). Uitleg stap 2. Ik heb tel_spullen getypt.
+Stand 0: "Voer ik nu het hele programma uit en kijk ik of het goed voelt? Nee. Eerst opschrijven wat ik verwacht."
+Klik 1: "Een gewoon geval: Noor heeft er twee. Dan de randen. Iemand die niets heeft: Sam. Wat verwacht ik?" Klas: 0. "En een lege lijst: ook 0. Zo'n test op de rand heet een randgeval."
+Klik 2: "Nu pas uitvoeren, met drie regels print onder mijn proefgegevens. Noor: 1, fout. Sam: 0. Lege lijst: None, ook fout."
+Voor klik 3: "Waar zoek ik?" Klik 3: "De rest werkte al, dus in deze zes regels. None: de functie eindigt zonder return. Bij een lege lijst doet de lus niets, dus mijn return staat in de lus. En bij Noor gaat hij na het eerste spul al terug. Eén oorzaak: regel 6 staat te ver naar rechts."
+Klik 4: "Return onder de lus. Alle drie de tests opnieuw: 2, 0, 0. Aankruisen, het hele programma uitvoeren, bewaren."
+-->
+
+---
+clicks: 1
+---
+
+# Welke test is een randgeval?
+
+<Keuze :opties="['<code>gemiddelde([6, 8])</code>', '<code>gemiddelde([7, 7, 7])</code>', '<code>gemiddelde([])</code>', '<code>gemiddelde([5, 9])</code>']" :goed="2" />
+
+<!--
+CONTROLE 2 (0:14 tot 0:15.30). Wisbordjes, tegelijk omhoog. De functie gemiddelde(cijfers) geeft het gemiddelde van een lijst cijfers.
+Goed is C: de lege lijst zit op de rand van wat kan.
+Wie A, B of D kiest, ziet een randgeval als "een andere invoer". Dat zijn alle drie gewone gevallen.
+Vervolgvraag: "Wat gebeurt er bij gemiddelde([])?" Delen door 0: een ZeroDivisionError. Dat wil je weten voor je gebruiker het ontdekt.
+Minder dan 80% goed: slide 7 terug, klik 1. "Wat is de gekste lijst die je kunt bedenken?"
+-->
+
+---
+clicks: 1
+---
+
+# Na functie vier klopt de uitvoer niet. Waar zoek je?
+
+<Keuze :opties="['In de vierde functie', 'In het hoofdprogramma', 'In de eerste functie', 'Van boven naar beneden']" :goed="0" />
+
+<!--
+CONTROLE 3 (0:15.30 tot 0:17). Wisbordjes, tegelijk omhoog. Drie functies waren af en getest. De vierde is net getypt.
+Goed is A: dat is het zoekgebied.
+Wie B kiest, zoekt waar hij de fout ziet. Wie C kiest, zoekt waar het programma begint. Wie D kiest, doet wat Finn moest doen.
+Vervolgvraag: "En als het daar niet zit?" Dan in de regel die de vierde functie aanroept.
+Minder dan 80% goed: slide 3 terug, klik 2.
+-->
+
+---
+
+# Laat je geraamte draaien
+
+1. Typ het hoofdprogramma
+2. Geef elke functie een voorlopige versie
+3. Zet er proefgegevens in
+4. Laat een buurtweetal aftekenen
+
+<Timer :minuten="13" />
+
+<!--
+PRACTICUM, deel 1 (0:17 tot 0:30). Werkblad stap 1 tot en met 3. De functiekaarten van D1.22 liggen naast het toetsenbord. De meelezer leest ze voor.
+Mijlpaal 2 tekent een buurtweetal af dat zelf een draaiend geraamte heeft. De drie punten staan op het werkblad.
+Ik teken nu de ontwerpen af die vorige les nog niet goedgekeurd waren (mijlpaal 1), en begin bij de tweetallen van wie de exit-tickets van D1.22 niet overeenkwamen.
+Om 0:24: wie nog geen draaiend hoofdprogramma heeft, help ik eerst. Meestal een NameError: er ontbreekt een voorlopige versie.
+Wie meteen een functie helemaal uitschrijft: "Draait je hoofdprogramma al?"
+-->
+
+---
+clicks: 1
+---
+
+# Welke functie maak je het eerst af?
+
+<Keuze :opties="['De moeilijkste', 'Een die je los kunt testen', 'De langste', 'Het maakt niet uit']" :goed="1" />
+
+<!--
+CONTROLE 4 (0:30 tot 0:32). Handen van het toetsenbord. Wisbordjes, tegelijk omhoog.
+Goed is B: zoals geef_oordeel in D1.19. Je weet meteen of hij werkt, en vaak heeft een andere functie hem nodig.
+Wie A kiest, zit lang zonder iets wat werkt. Wie C of D kiest: de volgorde maakt uit.
+Vervolgvraag: "Wat schrijf je op voordat je uitvoert?" De tests: een gewoon geval en een randgeval.
+Minder dan 80% goed: D1.19 ophalen. geef_oordeel kon je testen met getallen waarvan je de uitkomst al wist.
+-->
+
+---
+
+# Maak de kern af, één functie tegelijk
+
+1. Schrijf eerst de tests op
+2. Maak één functie af
+3. Test los, dan het hele programma
+4. Kern af? Steek je hand op
+
+<Timer :minuten="14" />
+
+<!--
+PRACTICUM, deel 2 (0:32 tot 0:46). Werkblad stap 4 en 5. Na elke functie wisselen typer en meelezer.
+Mijlpaal 3: ik kijk naar de tests op het werkblad, laat er twee uitvoeren, en stel elk van de twee een regelvraag over een functie die de ander typte. De vragen staan in de antwoorden.
+Veel gezien: testen door het menu door te klikken. "Welke uitkomst had je vooraf opgeschreven?"
+Een fout na veel nieuwe regels: "Wanneer werkte het voor het laatst? Wat kwam er sindsdien bij?"
+Ik geef geen code. Ik wijs naar de functiekaart of naar de test.
+Om 0:44: "Bewaar een kopie met de naam van vandaag. Stuur het programma naar je partner. Schrijf je logboek."
+Niet af? Mijlpaal 3 kan ook aan het begin van volgende les.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. De voorlopige versie van één functie
+2. Twee tests: gewoon geval en randgeval
+3. Nieuwe functie, foute uitvoer. Waar zoek je?
+4. Wat is af en getest?
+
+<!--
+EXIT-TICKET (0:46 tot 0:50). Eerst bewaren en doorsturen. Dan op een briefje, alleen, naam erop, inleveren bij de deur.
+1) De goede naam, de goede parameters, en een return van de soort die de kaart belooft.
+2) Bij elke test staat wat je verwacht. Een randgeval zit op de rand: leeg, niets, precies op de grens.
+3) In de nieuwe functie: de rest werkte al en is niet veranderd.
+Huiswerk: de kern afmaken en alle tests invullen, ongeveer 25 minuten. Wie mijlpaal 3 heeft, is klaar. Wie thuis iets verandert, stuurt het programma naar zijn partner. Nog geen uitbreidingen.
+-->
+
+---
+layout: end
+---
+
+# Je kern werkt. Wat komt erbij?
+
+Volgende les: uitbreiden zonder iets te breken
+
+<!--
+AFSLUITING (0:50). Vooruitblik op D1.24. Volgende les bouw je je eerste uitbreiding. Dan blijkt dat iets nieuws iets ouds kan breken, en test een ander tweetal jouw programma.
+Neem beide werkbladen mee.
+-->
