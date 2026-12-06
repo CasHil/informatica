@@ -1,0 +1,367 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "D1.16 Dictionaries: opzoeken op naam"
+info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
+layout: cover
+transition: fade
+---
+
+# Opzoeken op naam
+
+Dictionaries
+
+<!--
+VOORAF. Les D1.16. Vorige les: tekst als rij tekens (D1.15). Volgende les: een lijst van dictionaries (D1.17).
+Klaarleggen: wisbordjes en stiften, werkblad D1.16 (één per leerling), briefjes voor het exit-ticket. Computers met Python (bijvoorbeeld Thonny) voor het zelfstandig werken.
+-->
+
+---
+clicks: 1
+---
+
+# Wat zet dit programma op het scherm?
+
+```python
+namen = ["Sam", "Noor", "Daan", "Yara"]
+print(namen[2])
+```
+
+<Keuze :opties="['Noor', 'Daan', 'Yara', 'Een foutmelding']" :goed="1" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.13: een element opvragen met zijn index, en de index begint bij 0.
+Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed is B. Wie A kiest, telt vanaf 1. Wie C kiest, telt vanaf 0 maar telt één te ver. Wie D kiest, denkt dat index 2 niet bestaat of dat er een naam tussen de haken moet.
+Vervolgvraag, mondeling: "Welke index heeft Yara?" Index 3. "Hoe weet je dat?" Je moet de lijst aflopen en tellen. Dat tellen heb ik zo nodig.
+-->
+
+---
+clicks: 4
+---
+
+# Welk cijfer heeft Daan?
+
+<TweeLijsten />
+
+<!--
+ONTDEKKEN (0:03 tot 0:07). Twee lijsten: op dezelfde index staan de naam en het cijfer van één leerling.
+Voor de eerste klik, op het wisbordje: "Welk cijfer heeft Daan? En hoeveel stappen kostte het je om dat te vinden?" Antwoord: 5.5, in twee stappen.
+Klik 1 en 2: de twee stappen. Eerst de index zoeken in namen, dan met die index naar cijfers.
+Klik 3: Noor gaat van school. Iemand haalt haar naam weg en vergeet de andere lijst. De namen schuiven op.
+Voor klik 4, op het wisbordje: "Welk cijfer geeft het programma nu voor Daan?" Dan klikken: 8.0. Dat is het cijfer van Noor.
+Ik vraag: "Het programma geeft geen foutmelding. Waarom is dat juist erg?" Niemand merkt dat het fout gaat.
+-->
+
+---
+clicks: 1
+---
+
+# Hoe schrijf jij dit op papier op?
+
+Zo dat een naam en zijn cijfer nooit uit elkaar raken. Schrijf het op je wisbordje.
+
+<div v-click>
+
+```text
+Sam:  6.5
+Noor: 8.0
+Daan: 5.5
+Yara: 7.0
+```
+
+</div>
+
+<!--
+ONTDEKKEN (0:07 tot 0:10). Tweetallen, één minuut, op het wisbordje. Ik zeg niets over Python.
+Ik loop rond. Bijna iedereen schrijft de naam en het cijfer naast elkaar, met een streepje, een dubbele punt of een pijl ertussen.
+Twee bordjes laat ik aan de klas zien. Vraag: "Wat is hier anders dan bij de twee lijsten?" Het cijfer staat bij de naam zelf, niet bij een index.
+Vraag: "Noor gaat weg. Wat streep je door?" Eén regel, en de rest blijft kloppen. "Hoe zoek je Daan op?" In één stap: je zoekt zijn naam.
+Dan klikken: zo ziet het er bij de meesten uit. Python kan dit bijna letterlijk zo opschrijven.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Bewaar elke waarde bij zijn <Marker>eigen naam</Marker>
+
+<!--
+ONTDEKKEN (0:10 tot 0:11). De ontdekking in één zin, net door de klas op de bordjes gezet. Nu de namen.
+Zo'n structuur heet in Python een dictionary, Engels voor woordenboek: je zoekt een woord op en vindt wat erbij hoort.
+De naam waarop je zoekt, heet de sleutel. Wat erbij hoort, heet de waarde. Samen zijn ze een paar.
+In een lijst zoek je met een index. In een dictionary zoek je met een sleutel.
+Dit is het antwoord op de vraag waarmee D1.15 eindigde: een telefoonnummer zoek je niet op nummer, maar op naam.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Een dictionary maken en erin opzoeken
+- Een paar veranderen en toevoegen
+- Een KeyError uitleggen en voorkomen
+
+</Stagger>
+
+<!--
+DOELEN (0:11 tot 0:12). De doelen komen bewust na de ontdekking: de leerlingen hebben de dictionary dan zelf al op hun bordje geschreven.
+Waarom dit ertoe doet: heel veel gegevens zoek je op naam op, niet op index. De prijs van een product, het nummer van een contact, de punten van een speler. Met een dictionary kan dat in één stap, en de naam en de waarde raken nooit uit elkaar.
+-->
+
+---
+clicks: 4
+---
+
+<script setup>
+const cijfers4 = [['Sam', '6.5'], ['Noor', '8.0'], ['Daan', '5.5'], ['Yara', '7.0']]
+const stappenA = [
+  { code: 'cijfers = {"Sam": 6.5, "Noor": 8.0, "Daan": 5.5, "Yara": 7.0}', paren: cijfers4, zeg: 'Accolades. Elk paar is een sleutel, een dubbele punt en een waarde. Tussen de paren staan komma\'s.' },
+  { code: 'print(cijfers["Daan"])', zoek: 'Daan', zeg: 'Tussen de rechte haken staat geen index, maar een sleutel. Ik zoek het laatje Daan.' },
+  { zoek: 'Daan', uit: '5.5', zeg: 'In dat laatje zit 5.5. Eén stap, en ik hoef niet te weten waar het laatje staat.' },
+  { code: 'print(cijfers["Sam"])', zeg: 'Voorspel: wat komt er nu op het scherm?' },
+  { zoek: 'Sam', uit: '6.5', zeg: 'Welke sleutel staat er tussen de haken? Sam. Wat zit er in dat laatje? 6.5.' },
+]
+</script>
+
+# Opzoeken doe je met de sleutel
+
+<Ladekast :stappen="stappenA" />
+
+<!--
+UITLEG stap 1 en VOORDOEN, hardop denken (0:12 tot 0:16). Eén nieuw idee: zo schrijf je een dictionary, en zo zoek je erin op.
+Het beeld: elk paar is een laatje. Op het laatje staat de sleutel, erin zit de waarde.
+Klik 0: de schrijfwijze. Ik wijs aan: accolades, sleutel, dubbele punt, waarde, komma. De sleutel is hier tekst, dus met aanhalingstekens.
+Klik 1 en 2: opzoeken. Bij elke opzoeking twee vragen hardop: "Welke sleutel staat er tussen de haken?" "Wat zit er in dat laatje?"
+Klik 3: de klas zegt de uitkomst voor ik klik.
+Vergelijk met de lijst: namen[2] zoekt met een index, cijfers["Daan"] zoekt met een sleutel. De haken zijn dezelfde.
+Bewust nog niet: iets veranderen. Dat is de volgende stap.
+-->
+
+---
+clicks: 1
+---
+
+# Wat zet dit programma op het scherm?
+
+```python
+prijzen = {"cola": 2.5, "thee": 2.0, "tosti": 3.5}
+print(prijzen["thee"])
+```
+
+<Keuze :opties="['2.0', 'thee', '2.5', 'Een foutmelding']" :goed="0" />
+
+<!--
+CONTROLE 1 (0:16 tot 0:18). Wisbordjes, tegelijk omhoog. Doel 1.
+Goed is A: de sleutel is thee, de waarde die erbij hoort is 2.0.
+Wie B kiest, denkt dat je de sleutel terugkrijgt. Wie C kiest, pakt de eerste waarde en kijkt niet naar de sleutel.
+Wie D kiest, verwacht een getal tussen de haken, zoals bij een lijst.
+Minder dan 80% goed: terug naar de laatjes, en samen de twee vragen stellen bij prijzen["tosti"].
+-->
+
+---
+clicks: 5
+---
+
+<script setup>
+const voor = [['Sam', '6.5'], ['Noor', '8.0'], ['Daan', '5.5'], ['Yara', '7.0']]
+const naDaan = [['Sam', '6.5'], ['Noor', '8.0'], ['Daan', '6.0'], ['Yara', '7.0']]
+const naTess = [['Sam', '6.5'], ['Noor', '8.0'], ['Daan', '6.0'], ['Yara', '7.0'], ['Tess', '7.5']]
+const stappenB = [
+  { code: 'cijfers["Daan"] = 6.0', paren: voor, zeg: 'Daan heeft een herkansing gemaakt. Voorspel: wat gebeurt er met de laatjes?' },
+  { zoek: 'Daan', zeg: 'Bestaat de sleutel Daan al? Ja.' },
+  { paren: naDaan, nieuw: 'Daan', zeg: 'Dan komt de nieuwe waarde in de plaats van de oude. De 5.5 is weg.' },
+  { code: 'cijfers["Tess"] = 7.5', zoek: 'Tess', zeg: 'Tess is nieuw in de klas. Bestaat de sleutel Tess al? Nee.' },
+  { paren: naTess, nieuw: 'Tess', zeg: 'Dan maakt Python een nieuw paar: sleutel Tess, waarde 7.5.' },
+  { code: 'print(cijfers["Tess"])', zoek: 'Tess', uit: '7.5', zeg: 'Een sleutel komt maar één keer voor. Toekennen is dus: veranderen of toevoegen.' },
+]
+</script>
+
+# Toekennen: veranderen of toevoegen
+
+<Ladekast :stappen="stappenB" />
+
+<!--
+UITLEG stap 2 en VOORDOEN, hardop denken (0:18 tot 0:22). Eén nieuw idee: met = geef je een sleutel een waarde. Bestaat de sleutel al, dan verandert de waarde. Bestaat hij niet, dan komt er een paar bij.
+Bij elke toekenning stel ik hardop dezelfde vraag: "Bestaat de sleutel al?"
+Klik 0: de klas voorspelt. Klik 1 en 2: Daan bestaat, de waarde wordt vervangen.
+Voor klik 3: "En als de sleutel er niet is?" Laat ze gokken: een fout, of een nieuw laatje. Klik 3 en 4: een nieuw paar.
+Klik 5: opzoeken werkt meteen.
+Dezelfde regel als bij een vakje (D1.2): eerst rechts uitrekenen, dan bewaren. Alleen is het vakje nu een laatje met een sleutel.
+Bewust nog niet: een paar weghalen. Dat staat op het werkblad bij opdracht 7.
+-->
+
+---
+clicks: 1
+---
+
+# Hoe ziet speler er na deze regels uit?
+
+```python
+speler = {"naam": "Noor", "levens": 3}
+speler["levens"] = 2
+speler["punten"] = 10
+```
+
+<Keuze :opties="['3 paren, levens is 2', '4 paren, twee keer levens', '3 paren, levens is 5', 'Een foutmelding']" :goed="0" />
+
+<!--
+CONTROLE 2 (0:22 tot 0:24). Wisbordjes, tegelijk omhoog. Doel 2.
+Goed is A: levens bestond al en wordt 2, punten is nieuw. Samen naam, levens en punten.
+Wie B kiest, denkt dat een toekenning altijd een paar toevoegt. Een sleutel komt maar één keer voor.
+Wie C kiest, telt 3 en 2 op: er staat geen plus, de oude waarde verdwijnt.
+Wie D kiest, denkt dat je een sleutel die niet bestaat niet mag toekennen. Dat mag juist wel.
+Let op wat hier anders is dan bij de cijfers: deze dictionary beschrijft één ding, een speler. De sleutels zijn zijn eigenschappen. Ik benoem dat in één zin. Volgende les bouwen we daarop verder.
+Minder dan 80% goed: terug naar de vorige slide, klik 1 tot en met 4 opnieuw.
+-->
+
+---
+clicks: 4
+---
+
+<script setup>
+const vijf = [['Sam', '6.5'], ['Noor', '8.0'], ['Daan', '6.0'], ['Yara', '7.0'], ['Tess', '7.5']]
+const codeIn = `if "Finn" in cijfers:
+    print(cijfers["Finn"])
+else:
+    print("Finn staat er niet in")`
+const stappenC = [
+  { code: 'print(cijfers["Finn"])', paren: vijf, zeg: 'Finn zit niet in deze klas. Voorspel: wat doet Python?' },
+  { zoek: 'Finn', zeg: 'Ik zoek het laatje Finn. Sam, Noor, Daan, Yara, Tess. Het is er niet.' },
+  { zoek: 'Finn', fout: 'KeyError: \'Finn\'', zeg: 'Python stopt met een KeyError. Key betekent sleutel: deze sleutel bestaat niet.' },
+  { code: codeIn, regel: 1, zoek: 'Finn', wis: true, zeg: 'Daarom vraag ik het eerst. Zit de sleutel Finn in cijfers? Het antwoord is True of False. Hier: False.' },
+  { regel: 4, uit: 'Finn staat er niet in', zeg: 'Dus het blok onder else. Geen fout, en het programma loopt gewoon door.' },
+]
+</script>
+
+# En als de sleutel niet bestaat?
+
+<Ladekast :stappen="stappenC" />
+
+<!--
+UITLEG stap 3 en VOORDOEN, hardop denken (0:24 tot 0:28). Eén nieuw idee: opzoeken met een sleutel die niet bestaat geeft een KeyError, en met in vraag je eerst of de sleutel er is.
+Klik 0: iedereen schrijft een voorspelling op het wisbordje. Veel leerlingen verwachten 0, niets, of een nieuw laatje (dat gebeurde net bij Tess). Dit is een voorspelling, geen controle.
+Klik 1 en 2: de KeyError. Ik lees de fout zoals in D1.1: de laatste regel zegt wat er mis is, en noemt de sleutel.
+De link met D1.13: een index die niet bestaat gaf een IndexError. Een sleutel die niet bestaat geeft een KeyError. Hetzelfde soort fout.
+Het verschil met de vorige slide zeg ik hardop: "Toekennen aan een sleutel die er niet is, mag: dan komt hij erbij. Opzoeken met een sleutel die er niet is, mag niet."
+Klik 3 en 4: in. Het woord in kennen ze uit de for-regel (D1.14); hier stelt het een vraag met True of False als antwoord, net als == of <.
+Let op: in kijkt naar de sleutels, niet naar de waarden. Dat komt terug in opdracht 2d.
+-->
+
+---
+clicks: 1
+---
+
+# Wat zet dit programma op het scherm?
+
+```python
+punten = {"Sam": 12, "Noor": 9}
+if "Daan" in punten:
+    print(punten["Daan"])
+else:
+    print("onbekend")
+```
+
+<Keuze :opties="['onbekend', '0', 'KeyError', 'Daan']" :goed="0" />
+
+<!--
+CONTROLE 3 (0:28 tot 0:30). Wisbordjes, tegelijk omhoog. Doel 3.
+Goed is A: de sleutel Daan zit er niet in, de voorwaarde is False, dus het blok onder else.
+Wie C kiest, ziet niet dat regel 3 wordt overgeslagen: de vraag met in voorkomt de fout juist.
+Wie B kiest, denkt dat een sleutel die er niet is de waarde 0 heeft. Wie D kiest, leest de voorwaarde als een opdracht om Daan te printen.
+Vervolgvraag, mondeling: "Ik haal de if en de else weg en laat alleen regel 3 staan. Wat gebeurt er?" Een KeyError.
+Minder dan 80% goed: het programma regel voor regel naspelen op het bord, met de laatjes erbij.
+-->
+
+---
+clicks: 1
+---
+
+# Samen: de voorraad van de kantine
+
+Werkblad opdracht 1. Schrijf na elke stap op hoe de dictionary eruitziet.
+
+```python
+voorraad = {"appel": 12, "banaan": 7, "koek": 20}
+```
+
+<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Opdracht 1c: schrijf de uitvoer op je wisbordje.
+
+</div>
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:36). Op papier.
+1a: ik teken de laatjes op het bord en vul in, de klas zegt voor (ik doe, jullie helpen). Bij elke regel de vraag: "Bestaat de sleutel al?"
+1b: in tweetallen (wij doen). Let op de regel met appel: eerst rechts uitrekenen (12 - 1), dan bewaren.
+1c: alleen (jij doet). Dan klikken en op het wisbordje: de uitvoer.
+Goed: 10 11. peer zit er niet in, dus het blok onder else maakt het paar. appel is 11 sinds opdracht 1b.
+Wie "KeyError" schrijft, denkt dat voorraad["peer"] = 10 een opzoeking is. Wie "10 12" schrijft, vergeet de verandering uit 1b. Wie alleen "10" schrijft, leest de laatste regel als deel van het else-blok.
+Minder dan 80% goed: 1c samen op het bord, daarna pas zelfstandig werken.
+-->
+
+---
+
+# Nu jij: werk verder op het werkblad
+
+- Havo: opdracht 2, dan 3a en 3b
+- Vwo: opdracht 3, dan 5a en 5b
+- Klaar? Opdracht 7
+
+<Timer :minuten="10" />
+
+<!--
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 3 en 4 goed gingen.
+Opdracht 2 en 5a zijn op papier. Opdracht 3 en 5b zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Veel gezien: ronde haken in plaats van rechte, de aanhalingstekens om de sleutel vergeten (dan zoekt Python een variabele: NameError), en een hoofdletter die niet klopt.
+Huiswerk havo, ongeveer 20 minuten: 3c en 4. Huiswerk vwo, ongeveer 25 minuten: 4, 5c en 6.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+<div class="cols-2">
+<div>
+
+1. Hoe ziet `punten` er nu uit?
+2. `punten["Yara"]` opzoeken: wat gaat er mis, en hoe voorkom je dat?
+3. De prijs per product: lijst of dictionary?
+4. Wat snap je nog niet?
+
+</div>
+<div>
+
+```python
+punten = {"Sam": 3, "Noor": 5}
+punten["Sam"] = 4
+punten["Daan"] = 1
+```
+
+</div>
+</div>
+
+<!--
+EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+Antwoorden: 1) {"Sam": 4, "Noor": 5, "Daan": 1}: Sam is veranderd, Daan is erbij gekomen. 2) Een KeyError, want de sleutel Yara bestaat niet. Voorkomen: eerst vragen met if "Yara" in punten. 3) Een dictionary: je zoekt op de naam van het product, niet met een index.
+Ik sorteer de briefjes na de les op vraag 1. Wie twee keer Sam opschrijft, krijgt bij de start van D1.17 de ophaalvraag met extra uitleg.
+-->
+
+---
+layout: end
+---
+
+# En als je van elke leerling meer wilt weten?
+
+Volgende les: een lijst van dictionaries
+
+<!--
+AFSLUITING (0:49). Vooruitblik op D1.17. Bij een naam hoort nu één waarde. Maar een leerling heeft ook een klas, en een speler heeft levens en punten. Volgende les: dictionaries in een lijst.
+-->

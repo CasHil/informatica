@@ -43,7 +43,7 @@ Het woord "scope" gebruik ik in de les één keer, als vakterm bij de woorden lo
 
 Optelling: 3 + 8 + 1 + 5 + 2 + 4 + 2 + 5 + 6 + 10 + 4 = 50 minuten.
 
-Loopt de les uit: sla de samenvatting van slide 14 over (dezelfde drie regels staan op het werkblad) en laat de vwo-instructie van slide 17 vervallen. Vwo maakt dan net als havo opdracht 2 en 3; slide 17 en opdracht 5 schuiven naar de start van D1.13. Stap 3 (slide 12 en 13) en het exit-ticket sla ik nooit over.
+Loopt de les uit: sla de samenvatting van slide 14 over (dezelfde drie regels staan op het werkblad) en laat de vwo-instructie van slide 17 vervallen. Vwo maakt dan net als havo opdracht 2 en 3; slide 17 en opdracht 5 schuiven naar het zelfstandig werken van D1.13 (het lesplan van D1.13 houdt daar rekening mee). Stap 3 (slide 12 en 13) en het exit-ticket sla ik nooit over.
 
 ## Voorkennis activeren
 

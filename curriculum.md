@@ -74,15 +74,15 @@ Eindtermen: **D1 Ontwikkelen** (programmacomponenten ontwikkelen in een imperati
 | D1.10 | [Functies: een stuk code een naam geven](lessen/D-programmeren/D1-ontwikkelen/D1.10-functies/lesplan.md) | D1 | hv |
 | D1.11 | [Parameters en return](lessen/D-programmeren/D1-ontwikkelen/D1.11-parameters-en-return/lesplan.md) | D1 | hv |
 | D1.12 | [Wat een functie wel en niet kan zien (scope)](lessen/D-programmeren/D1-ontwikkelen/D1.12-scope/lesplan.md) | D1 | hv |
-| D1.13 | Lijsten: veel waarden onder één naam | D1, B2, C3 | hv |
-| D1.14 | Door een lijst lopen | D1 | hv |
-| D1.15 | Tekst als rij tekens | D1, C3 | hv |
-| D1.16 | Dictionaries: opzoeken op naam | D1, B2, C3 | hv |
-| D1.17 | Structuren in elkaar: een lijst van dictionaries | D1, C3 | hv |
-| D1.18 | Bestanden lezen en schrijven | D1 | hv |
-| D1.19 | Een groot probleem opdelen | D1, A1 | hv |
-| D1.20 | Leesbare code: namen, commentaar, opbouw | D1 | hv |
-| D1.21 | Bibliotheken gebruiken | D1, A5 | hv |
+| D1.13 | [Lijsten: veel waarden onder één naam](lessen/D-programmeren/D1-ontwikkelen/D1.13-lijsten/lesplan.md) | D1, B2, C3 | hv |
+| D1.14 | [Door een lijst lopen](lessen/D-programmeren/D1-ontwikkelen/D1.14-door-een-lijst-lopen/lesplan.md) | D1 | hv |
+| D1.15 | [Tekst als rij tekens](lessen/D-programmeren/D1-ontwikkelen/D1.15-tekst-als-rij-tekens/lesplan.md) | D1, C3 | hv |
+| D1.16 | [Dictionaries: opzoeken op naam](lessen/D-programmeren/D1-ontwikkelen/D1.16-dictionaries/lesplan.md) | D1, B2, C3 | hv |
+| D1.17 | [Structuren in elkaar: een lijst van dictionaries](lessen/D-programmeren/D1-ontwikkelen/D1.17-lijst-van-dictionaries/lesplan.md) | D1, C3 | hv |
+| D1.18 | [Bestanden lezen en schrijven](lessen/D-programmeren/D1-ontwikkelen/D1.18-bestanden/lesplan.md) | D1 | hv |
+| D1.19 | [Een groot probleem opdelen](lessen/D-programmeren/D1-ontwikkelen/D1.19-probleem-opdelen/lesplan.md) | D1, A1 | hv |
+| D1.20 | [Leesbare code: namen, commentaar, opbouw](lessen/D-programmeren/D1-ontwikkelen/D1.20-leesbare-code/lesplan.md) | D1 | hv |
+| D1.21 | [Bibliotheken gebruiken](lessen/D-programmeren/D1-ontwikkelen/D1.21-bibliotheken/lesplan.md) | D1, A5 | hv |
 | D1.22 tot D1.25 | Practicum: een eigen programma in vier lessen | D1, A1, A3 | hv |
 | D1.26 | Klassen en objecten | D1 | v |
 | D1.27 | Objecten laten samenwerken | D1 | v |

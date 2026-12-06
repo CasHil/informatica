@@ -77,6 +77,7 @@ Een les is klaar als alle punten kloppen.
 - [ ] Elke uitlegstap heeft één nieuw idee. Er staan nooit twee nieuwe begrippen op één slide.
 - [ ] Het voordoen heeft uitgeschreven hardop-denkzinnen.
 - [ ] Er zijn minstens drie controlemomenten waarbij iedereen antwoordt, met de goede antwoorden, de betekenis van foute antwoorden en een vervolgactie.
+- [ ] De goede antwoorden van opeenvolgende `<Keuze>`-vragen hebben niet steeds dezelfde letter.
 - [ ] Elk leerdoel is na de uitleg gecontroleerd met een moment waarbij iedereen antwoordt of in het exit-ticket. Een voorspelling vóór de uitleg telt niet.
 - [ ] Zelfstandig werken begint pas na een controlemoment, en het lesplan zegt wat je doet als dat tegenvalt.
 
