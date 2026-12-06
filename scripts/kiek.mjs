@@ -2,7 +2,7 @@
 // Screenshot every slide of one lesson, at click 0 and at its last click, and report
 // browser errors and Vue warnings. Starts its own dev server on a free port.
 //   node scripts/kiek.mjs B1.3            -> dist/shots/B1.3/<slide>-<click>.png
-//   node scripts/kiek.mjs B1.3 8:0,3,8    -> only these slide:click states
+//   node scripts/kiek.mjs B1.3 8:0,3,8    -> only these slide:click states (other PNGs are kept)
 // Look at every PNG afterwards: a deck that builds can still look wrong.
 import { spawn } from 'node:child_process'
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync } from 'node:fs'
@@ -112,7 +112,7 @@ catch {
   ({ chromium } = createRequire(import.meta.url)('playwright'))
 }
 const out = join(root, 'dist', 'shots', code)
-rmSync(out, { recursive: true, force: true })
+if (!wens.length) rmSync(out, { recursive: true, force: true })
 mkdirSync(out, { recursive: true })
 const browser = await chromium.launch()
 const page = await browser.newPage({ viewport: { width: 960, height: 540 } })

@@ -39,6 +39,8 @@ De doelen komen op slide 6, na het raadspel. Dat is een bewuste keuze: de leerli
 | 0:37 | Zelfstandig werken | 15 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:46 | Afsluiting | 16, 17 | Exit-ticket, vooruitblik | Vult briefje in |
 
+Loopt de les uit: sla 8 miljard op slide 13 over en kort het zelfstandig werken in; opdracht 4 wordt dan helemaal huiswerk. Sla het exit-ticket nooit over.
+
 ## Voorkennis activeren
 
 **Slide 2, 4 minuten.** Eén ophaalvraag uit B1.2: hoeveel vergelijkingen kost lineair zoeken in 1000 items in het ergste geval? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.

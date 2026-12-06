@@ -20,7 +20,7 @@ A complete, ready-to-teach Dutch computer science (informatica) curriculum for h
 | --- | --- |
 | `curriculum.md`, `lesmodel.md` | Map and lesson model |
 | `lessen/<domein>/<unit>/<code>-<naam>/` | One lesson: `slides.md`, `lesplan.md`, `werkblad.md`, `antwoorden.md`, optional `components/` |
-| `addon/` | Slidev addon shared by all decks: `<Keuze>` (mini-whiteboard multiple choice), `<Timer>`, lesson CSS |
+| `addon/` | Slidev addon shared by all decks: `<Keuze>` (mini-whiteboard multiple choice), `<Timer>`, `<CodeSpoor>` (run a program step by step: current line, memory boxes, output), `<GeheugenSpoor>` (the same for programs with functions: a bookmark on the calling line and a temporary frame of boxes per call), `<Voorspel>` (predict-then-reveal rows), lesson CSS. Usage is in each file's header comment |
 | `scripts/les.mjs` | Run, build or export one lesson with the single shared Slidev install |
 | `scripts/kiek.mjs` | Screenshot every slide of a lesson and report browser errors, Vue warnings and overflow |
 | `scripts/check_lessen.py` | Structure check; a step in the "Checks" CI job |
@@ -61,5 +61,6 @@ In frontmatter the theme path is relative to the lesson folder (`../../../../../
 
 - Facts that change (eindtermen, exam rules, laws such as the AVG) come from official sources (examenblad.nl, slo.nl, rijksoverheid.nl), with source and date in `curriculum.md` or the lesson plan.
 - No real student names or data in examples.
+- Python: the course assumes Python 3.11 or newer; error messages on slides and in answers are the 3.11+ wording. A lesson that shows an error message says in its lesson plan (Materiaal) what differs on older versions.
 - CI: only `scripts/check_lessen.py` runs in CI (standard library, under a second). Never build decks in CI; the repo stays inside the free Actions minutes.
 - `dist/`, `node_modules/` and `.slidev/` are ignored by the root `.gitignore`.

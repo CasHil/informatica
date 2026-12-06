@@ -2,7 +2,7 @@
 
 Deze kaart verdeelt het hele examenprogramma informatica (havo en vwo, sinds 2019) over lessen van 50 minuten. Elke les krijgt een eigen map met deck, lesplan, werkblad en antwoorden volgens [lesmodel.md](lesmodel.md).
 
-Status per les: ✅ klaar, 🔨 in de maak, leeg = nog te maken.
+Een les waarvan de titel een link is, is gebouwd. Lessen zonder link moeten nog gemaakt worden. `python3 scripts/status.py` werkt de links bij.
 
 ## Bronnen
 
@@ -53,8 +53,8 @@ Programmeren staat vooraan omdat B, C5 en de meeste keuzethema's erop bouwen.
 
 | Code | Les | Eindtermen | Niveau |
 | --- | --- | --- | --- |
-| S.1 | Wat is informatica? Een probleem oplossen zonder computer | A2 | hv |
-| S.2 | Van probleem naar stappenplan | A2, B1 | hv |
+| S.1 | [Wat is informatica? Een probleem oplossen zonder computer](lessen/S-start/S-start/S.1-wat-is-informatica/lesplan.md) | A2 | hv |
+| S.2 | [Van probleem naar stappenplan](lessen/S-start/S-start/S.2-van-probleem-naar-stappenplan/lesplan.md) | A2, B1 | hv |
 
 ### D: Programmeren (havo 31 lessen, vwo 34)
 
@@ -62,18 +62,18 @@ Eindtermen: **D1 Ontwikkelen** (programmacomponenten ontwikkelen in een imperati
 
 | Code | Les | Eindtermen | Niveau |
 | --- | --- | --- | --- |
-| D1.1 | Je eerste programma: opdrachten in volgorde | D1, A5 | hv |
-| D1.2 | Variabelen: een naam voor een waarde | D1 | hv |
-| D1.3 | Invoer en datatypes | D1 | hv |
-| D1.4 | Rekenen en expressies | D1 | hv |
-| D1.5 | Keuzes maken met if en else | D1 | hv |
-| D1.6 | Meer keuzes: elif, and, or, not | D1 | hv |
-| D1.7 | Herhalen met while | D1 | hv |
-| D1.8 | Herhalen met for en range | D1 | hv |
-| D1.9 | Practicum: lussen en keuzes in één spel | D1, A1 | hv |
-| D1.10 | Functies: een stuk code een naam geven | D1 | hv |
-| D1.11 | Parameters en return | D1 | hv |
-| D1.12 | Wat een functie wel en niet kan zien (scope) | D1 | hv |
+| D1.1 | [Je eerste programma: opdrachten in volgorde](lessen/D-programmeren/D1-ontwikkelen/D1.1-eerste-programma/lesplan.md) | D1, A5 | hv |
+| D1.2 | [Variabelen: een naam voor een waarde](lessen/D-programmeren/D1-ontwikkelen/D1.2-variabelen/lesplan.md) | D1 | hv |
+| D1.3 | [Invoer en datatypes](lessen/D-programmeren/D1-ontwikkelen/D1.3-invoer-en-datatypes/lesplan.md) | D1 | hv |
+| D1.4 | [Rekenen en expressies](lessen/D-programmeren/D1-ontwikkelen/D1.4-rekenen-en-expressies/lesplan.md) | D1 | hv |
+| D1.5 | [Keuzes maken met if en else](lessen/D-programmeren/D1-ontwikkelen/D1.5-if-en-else/lesplan.md) | D1 | hv |
+| D1.6 | [Meer keuzes: elif, and, or, not](lessen/D-programmeren/D1-ontwikkelen/D1.6-elif-en-logische-operatoren/lesplan.md) | D1 | hv |
+| D1.7 | [Herhalen met while](lessen/D-programmeren/D1-ontwikkelen/D1.7-while/lesplan.md) | D1 | hv |
+| D1.8 | [Herhalen met for en range](lessen/D-programmeren/D1-ontwikkelen/D1.8-for-en-range/lesplan.md) | D1 | hv |
+| D1.9 | [Practicum: lussen en keuzes in één spel](lessen/D-programmeren/D1-ontwikkelen/D1.9-practicum-raadspel/lesplan.md) | D1, A1 | hv |
+| D1.10 | [Functies: een stuk code een naam geven](lessen/D-programmeren/D1-ontwikkelen/D1.10-functies/lesplan.md) | D1 | hv |
+| D1.11 | [Parameters en return](lessen/D-programmeren/D1-ontwikkelen/D1.11-parameters-en-return/lesplan.md) | D1 | hv |
+| D1.12 | [Wat een functie wel en niet kan zien (scope)](lessen/D-programmeren/D1-ontwikkelen/D1.12-scope/lesplan.md) | D1 | hv |
 | D1.13 | Lijsten: veel waarden onder één naam | D1, B2, C3 | hv |
 | D1.14 | Door een lijst lopen | D1 | hv |
 | D1.15 | Tekst als rij tekens | D1, C3 | hv |
@@ -98,34 +98,34 @@ Eindtermen: **D1 Ontwikkelen** (programmacomponenten ontwikkelen in een imperati
 
 Eindtermen: **B1 Algoritmen** (een oplossingsrichting uitwerken tot een algoritme, standaardalgoritmen herkennen en gebruiken, correctheid en efficiëntie onderzoeken), **B2 Datastructuren** (abstracte datastructuren vergelijken op elegantie en efficiëntie), **B3 Automaten** (eindige automaten gebruiken om algoritmen te karakteriseren), **B4 Grammatica's** (grammatica's gebruiken om talen te beschrijven).
 
-| Code | Les | Eindtermen | Niveau | Status |
-| --- | --- | --- | --- | --- |
-| B1.1 | Wat is een algoritme? | B1 | hv | |
-| B1.2 | Lineair zoeken | B1 | hv | |
-| B1.3 | [Binair zoeken](lessen/B-grondslagen/B1-algoritmen/B1.3-binair-zoeken/lesplan.md) | B1, D2 | hv | ✅ |
-| B1.4 | Sorteren: waarom en hoe | B1 | hv | |
-| B1.5 | Twee sorteeralgoritmen vergelijken | B1 | hv | |
-| B1.6 | Verdeel en heers: merge sort | B1 | hv | |
-| B1.7 | Efficiëntie: stappen tellen | B1 | hv | |
-| B1.8 | Correctheid: klopt het altijd? | B1 | hv | |
-| B1.9 | De kortste route: een algoritme op een graaf | B1, B2 | hv | |
-| B1.10 | Groei vergelijken: van lineair tot exponentieel | B1 | v | |
-| B2.1 | Rij of keten: array en gekoppelde lijst | B2 | hv | |
-| B2.2 | Stapel en wachtrij | B2 | hv | |
-| B2.3 | Bomen | B2 | hv | |
-| B2.4 | Grafen | B2 | hv | |
-| B2.5 | De juiste datastructuur kiezen | B2, C3 | hv | |
-| B2.6 | De hashtabel: direct op de goede plek | B2 | v | |
-| B3.1 | Toestanden en overgangen | B3 | hv | |
-| B3.2 | Eindige automaten tekenen en lezen | B3 | hv | |
-| B3.3 | Automaten die invoer herkennen | B3 | hv | |
-| B3.4 | Van automaat naar programma | B3, D1 | hv | |
-| B3.5 | Wat een eindige automaat niet kan | B3 | v | |
-| B4.1 | Een taal met regels: wat is een grammatica? | B4 | hv | |
-| B4.2 | Afleiden en ontleedbomen | B4 | hv | |
-| B4.3 | Syntaxdiagrammen en BNF | B4 | hv | |
-| B4.4 | Reguliere expressies | B4, B3 | hv | |
-| B4.5 | Grammatica en automaat: twee kanten van één taal | B4, B3 | v | |
+| Code | Les | Eindtermen | Niveau |
+| --- | --- | --- | --- |
+| B1.1 | Wat is een algoritme? | B1 | hv |
+| B1.2 | Lineair zoeken | B1 | hv |
+| B1.3 | [Binair zoeken](lessen/B-grondslagen/B1-algoritmen/B1.3-binair-zoeken/lesplan.md) | B1, D2 | hv |
+| B1.4 | Sorteren: waarom en hoe | B1 | hv |
+| B1.5 | Twee sorteeralgoritmen vergelijken | B1 | hv |
+| B1.6 | Verdeel en heers: merge sort | B1 | hv |
+| B1.7 | Efficiëntie: stappen tellen | B1 | hv |
+| B1.8 | Correctheid: klopt het altijd? | B1 | hv |
+| B1.9 | De kortste route: een algoritme op een graaf | B1, B2 | hv |
+| B1.10 | Groei vergelijken: van lineair tot exponentieel | B1 | v |
+| B2.1 | Rij of keten: array en gekoppelde lijst | B2 | hv |
+| B2.2 | Stapel en wachtrij | B2 | hv |
+| B2.3 | Bomen | B2 | hv |
+| B2.4 | Grafen | B2 | hv |
+| B2.5 | De juiste datastructuur kiezen | B2, C3 | hv |
+| B2.6 | De hashtabel: direct op de goede plek | B2 | v |
+| B3.1 | Toestanden en overgangen | B3 | hv |
+| B3.2 | Eindige automaten tekenen en lezen | B3 | hv |
+| B3.3 | Automaten die invoer herkennen | B3 | hv |
+| B3.4 | Van automaat naar programma | B3, D1 | hv |
+| B3.5 | Wat een eindige automaat niet kan | B3 | v |
+| B4.1 | Een taal met regels: wat is een grammatica? | B4 | hv |
+| B4.2 | Afleiden en ontleedbomen | B4 | hv |
+| B4.3 | Syntaxdiagrammen en BNF | B4 | hv |
+| B4.4 | Reguliere expressies | B4, B3 | hv |
+| B4.5 | Grammatica en automaat: twee kanten van één taal | B4, B3 | v |
 
 ### C: Informatie (18 lessen)
 

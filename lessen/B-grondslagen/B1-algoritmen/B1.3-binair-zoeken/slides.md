@@ -73,7 +73,7 @@ build: words
 # Elke vraag gooit <Marker>de helft</Marker> weg
 
 <!--
-(0:12) De ontdekking in één zin, net door een leerling gezegd. Nu krijgt het een naam: binair zoeken.
+ONTDEKKEN (0:12). De ontdekking in één zin, net door een leerling gezegd. Nu krijgt het een naam: binair zoeken.
 -->
 
 ---
@@ -292,5 +292,5 @@ layout: end
 Volgende les: sorteren
 
 <!--
-(0:49) Vooruitblik op B1.4. Binair zoeken is snel, maar iemand moet eerst de volgorde maken. Wat kost dat?
+AFSLUITING (0:49). Vooruitblik op B1.4. Binair zoeken is snel, maar iemand moet eerst de volgorde maken. Wat kost dat?
 -->

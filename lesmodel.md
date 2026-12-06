@@ -47,6 +47,8 @@ Het lesplan heeft altijd deze koppen, in deze volgorde:
 10. `## Misconcepties`
 11. `## Materiaal`
 
+Onder `## Zelfstandig werken` staat ook wat huiswerk is en hoe lang dat ongeveer duurt, en onder `## Lesverloop in één oogopslag` wat vervalt als de les uitloopt. De controlemomenten zijn genummerd; de sprekersnotities gebruiken dezelfde nummers.
+
 Bovenaan staat een tabel met code, domein, eindtermen, niveau, duur, vorige en volgende les en voorkennis. `scripts/check_lessen.py` controleert dit.
 
 ## Tijdsverdeling van een les van 50 minuten
@@ -75,6 +77,7 @@ Een les is klaar als alle punten kloppen.
 - [ ] Elke uitlegstap heeft één nieuw idee. Er staan nooit twee nieuwe begrippen op één slide.
 - [ ] Het voordoen heeft uitgeschreven hardop-denkzinnen.
 - [ ] Er zijn minstens drie controlemomenten waarbij iedereen antwoordt, met de goede antwoorden, de betekenis van foute antwoorden en een vervolgactie.
+- [ ] Elk leerdoel is na de uitleg gecontroleerd met een moment waarbij iedereen antwoordt of in het exit-ticket. Een voorspelling vóór de uitleg telt niet.
 - [ ] Zelfstandig werken begint pas na een controlemoment, en het lesplan zegt wat je doet als dat tegenvalt.
 
 **Ontdekken en beeld**
@@ -89,9 +92,12 @@ Een les is klaar als alle punten kloppen.
 - [ ] Alles is vakinhoudelijk juist. Code is uitgevoerd, antwoorden zijn nagerekend.
 - [ ] Het verschil tussen havo en vwo is benoemd.
 - [ ] De les sluit aan op de vorige en de volgende les in `curriculum.md`.
+- [ ] Wat de les belooft over de volgende les (bespreken, aftekenen, terugkomen op) staat ook echt in het lesplan van die les.
 
 **Vorm**
 
 - [ ] Nederlands, korte zinnen, "je" en "jij" voor de leerling.
 - [ ] Elke slide is één bewering of één vraag. De koptekst is een zin van hoogstens tien woorden.
 - [ ] De tijden in het lesplan tellen op tot de lesduur.
+- [ ] De controlemomenten hebben in de sprekersnotities hetzelfde nummer als in het lesplan.
+- [ ] Het lesplan zegt wat vervalt als de les uitloopt, en hoeveel huiswerk elke route ongeveer is.

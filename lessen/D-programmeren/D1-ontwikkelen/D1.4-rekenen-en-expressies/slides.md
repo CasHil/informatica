@@ -1,0 +1,345 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "D1.4 Rekenen en expressies"
+info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
+layout: cover
+transition: fade
+---
+
+# Rekenen met Python
+
+Rekenen en expressies
+
+<!--
+VOORAF. Les D1.4. Vorige les: invoer en datatypes (D1.3). Volgende les: keuzes maken met if en else (D1.5).
+Klaarleggen: wisbordjes en stiften, werkblad D1.4 (één per leerling), briefjes voor het exit-ticket. Computers met Python (bijvoorbeeld Thonny) voor het zelfstandig werken.
+-->
+
+---
+clicks: 1
+---
+
+# Je typt 7. Wat komt er op het scherm?
+
+```python
+tekst = input("Getal? ")
+getal = int(tekst)
+dubbel = getal + getal
+print(dubbel)
+```
+
+<Keuze :opties="['77', '14', '7 7', 'een foutmelding']" :goed="1" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.3: input() geeft tekst, int() maakt er een getal van.
+Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Wie A kiest, slaat regel 2 over: zonder int() was het 77 geweest. Vraag: "Welk type zit er in getal?"
+Brug: "We kunnen nu getallen vragen, maar alleen nog optellen. Vandaag de rest van de rekenmachine."
+-->
+
+---
+layout: statement
+---
+
+# Een filmmarathon duurt 200 minuten
+
+Hoeveel uur en hoeveel minuten is dat? Schrijf het op je wisbordje.
+
+<!--
+ONTDEKKEN (0:03 tot 0:05). Uit het hoofd, alleen, dertig seconden. Dan tegelijk omhoog: 3 uur en 20 minuten.
+Ik vraag twee leerlingen: "Hoe heb je dat gedaan?" Ik luister naar: "60 past er drie keer in", "180, en dan heb je er nog 20 over".
+Ik schrijf hun woorden op het bord: "hoe vaak past het" en "wat blijft over". Nog geen tekens.
+-->
+
+---
+clicks: 1
+---
+
+# Python deelt 200 door 60
+
+```python
+print(200 / 60)
+```
+
+<div v-click>
+
+```text
+3.3333333333333335
+```
+
+Het klopt. Maar is dit het antwoord dat jij gaf?
+
+</div>
+
+<!--
+ONTDEKKEN (0:05 tot 0:07). Eerst voorspellen: "Wat komt er op het scherm?" Veel leerlingen zeggen 3, of 3,2 (3 uur 20).
+Klik. Delen schrijf je in Python met een schuine streep. De uitkomst is een kommagetal.
+"3,33 uur. Hoeveel minuten is dat laatste stukje? Niet 33." Niemand zegt "de film duurt 3,33 uur".
+De gewone deling geeft dus niet wat jullie in je hoofd deden. Wat deden jullie dan wel?
+De 5 aan het eind is een afrondverschil van de computer. Daar ga ik nu niet op in.
+-->
+
+---
+clicks: 6
+---
+
+# Hoe vaak past 60 in 200?
+
+<Verdeel :totaal="200" :per="60" groep="uur" eenheid="minuten" />
+
+<!--
+ONTDEKKEN (0:07 tot 0:11). Dit is wat de leerlingen in hun hoofd deden, nu als beeld. Eerst voorspellen, dan klikken.
+Klik 1, 2, 3: steeds een heel uur eraf. Ik vraag na elke klik: "Past er nog een in?"
+Klik 4: 20 over. Daar past geen heel uur meer in. Twee antwoorden dus: 3 hele keren, en 20 over.
+Nu pas de namen. Klik 5: "hoe vaak past het" schrijf je in Python met twee schuine strepen: 200 // 60 is 3.
+Klik 6: "wat blijft over" schrijf je met een procentteken: 200 % 60 is 20. Dat heet de rest. Het heeft niets met procenten te maken.
+Vraag: "Waar ken je dit van?" Delen met rest van de basisschool: 200 : 60 = 3 rest 20.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- De uitkomst van een som in Python voorspellen
+- Een som in de goede volgorde uitrekenen
+- Verdelen in hele keren en een rest
+
+</Stagger>
+
+<!--
+DOELEN (0:11 tot 0:12). De doelen komen bewust na de puzzel: de leerlingen hebben // en % dan al zelf nodig gehad.
+Waarom dit ertoe doet: elk programma rekent. Een prijs met korting, een score, de tijd die nog over is. Python rekent precies volgens vaste regels. Wie die regels kent, schrijft sommen die doen wat hij bedoelt.
+-->
+
+---
+clicks: 1
+---
+
+# Wat zijn 17 // 5 en 17 % 5?
+
+Je verdeelt 17 snoepjes over zakjes van 5.
+
+<Keuze :opties="['3 en 2', '3.4 en 0', '2 en 3', '3 en 5']" :goed="0" />
+
+<!--
+CONTROLE 1 (0:12 tot 0:14). Wisbordjes, tegelijk omhoog.
+Goed is A: 5 past 3 keer in 17 (dat is 15), en er blijven 2 over. Drie volle zakjes, twee snoepjes los.
+Wie B kiest, deelt gewoon: dat is 17 / 5.
+Wie C kiest, haalt de twee tekens door elkaar.
+Wie D kiest, weet wat // doet maar niet wat de rest is.
+Minder dan 80% goed: nog een keer met een balk op het bord, 14 // 4 en 14 % 4 (3 en 2).
+-->
+
+---
+clicks: 4
+---
+
+# Wat komt eruit? Voorspel eerst
+
+<Voorspel :rijen="[
+  { code: '7 / 2', uit: '3.5', bij: 'gewoon delen' },
+  { code: '6 / 2', uit: '3.0', bij: 'ook dit is een kommagetal' },
+  { code: '7 // 2', uit: '3', bij: 'hele keren, een heel getal' },
+  { code: '7 % 2', uit: '1', bij: 'de rest' },
+]" />
+
+<!--
+UITLEG stap 2 en CONTROLE 2 (0:14 tot 0:17). Eén nieuw idee: delen met één schuine streep geeft altijd een kommagetal (float).
+Per rij: de klas schrijft de voorspelling op, omhoog, dan klikken.
+De verrassing zit in rij 2: 6 / 2 is 3.0, niet 3. Vraag: "Welk type is 3.0?" Een float, dat weten ze uit D1.3.
+Regel om te onthouden: / geeft altijd een float, ook als het precies uitkomt. // geeft bij hele getallen een int.
+Had minder dan 80% rij 2 goed? Dan één extra som op het wisbordje voor ik doorga: wat print print(10 / 5)? Goed is 2.0, met een punt.
+Bewust nog niet: negatieve getallen bij // en %, delen door nul.
+-->
+
+---
+clicks: 3
+---
+
+# Keer is één sterretje, een macht twee
+
+<Voorspel :rijen="[
+  { code: '6 * 7', uit: '42', bij: '6 keer 7' },
+  { code: '3 ** 2', uit: '9', bij: '3 tot de macht 2: 3 keer 3' },
+  { code: '2 ** 3', uit: '8', bij: '2 keer 2 keer 2' },
+]" />
+
+<!--
+UITLEG stap 3, de tekens (0:17 tot 0:19). Geen nieuw idee, twee nieuwe tekens. Op het toetsenbord staat geen maalteken: keer is een sterretje.
+De klas zegt de uitkomst hardop, dan klik ik.
+Let op bij 2 ** 3: dat is niet 2 keer 3. Wie 6 zegt, verwart macht met keer.
+Min is gewoon het streepje. Daarmee hebben we alle zeven tekens: + - * / // % **.
+-->
+
+---
+clicks: 4
+---
+
+# Is 2 + 3 * 4 nu 20 of 14?
+
+<Uitrekenen expressie="2 + 3 * 4" />
+
+<!--
+UITLEG stap 3 en CONTROLE 3 (0:19 tot 0:22). Eén nieuw idee: Python rekent niet van links naar rechts, maar in een vaste volgorde.
+Eerst kiezen op het wisbordje: 20 of 14? Tegelijk omhoog. Ik turf.
+Klik 1: het stuk dat eerst aan de beurt is, licht op. "Welk stuk rekent Python eerst uit?" 3 * 4, want keer gaat voor plus.
+Klik 2: het stuk is vervangen door zijn uitkomst. De som is korter geworden: 2 + 12.
+Klik 3 en 4: nog één som over, 14.
+Dit kennen ze van wiskunde. Python houdt zich aan dezelfde afspraak.
+-->
+
+---
+
+# Python rekent in een vaste volgorde
+
+1. Haakjes `( )`
+2. Machten `**`
+3. Keer en delen `*` `/` `//` `%`
+4. Plus en min `+` `-`
+
+Even sterk? Dan van links naar rechts.
+
+<!--
+UITLEG stap 3, de regel (0:22 tot 0:23). De regel van net, nu compleet. Dit is dezelfde volgorde als bij wiskunde.
+Nieuw is alleen dat // en % bij keer en delen horen.
+Deze slide staat ook op het werkblad. Ik laat hem niet uit het hoofd leren: bij twijfel zet je haakjes.
+-->
+
+---
+clicks: 6
+---
+
+# Klopt dit gemiddelde van 7, 8 en 6?
+
+<Uitrekenen expressie="7 + 8 + 6 / 3" />
+
+<!--
+VOORDOEN, hardop denken (0:23 tot 0:25). Eén klik per denkstap. De zinnen staan in het lesplan.
+Ik zeg bij elke stap dezelfde twee zinnen: "Welk teken is het sterkst?" en "Wat komt ervoor in de plaats?"
+Na klik 6 staat er 17.0. "Kan het gemiddelde van 7, 8 en 6 een 17 zijn?" Nee. Python deed precies wat er stond: alleen de 6 is door 3 gedeeld.
+"Wat moet er anders?" Laat een leerling het zeggen: eerst alles optellen, dan pas delen.
+-->
+
+---
+clicks: 6
+---
+
+# Met haakjes bepaal jij de volgorde
+
+<Uitrekenen expressie="(7 + 8 + 6) / 3" />
+
+<!--
+VOORDOEN, hardop denken (0:25 tot 0:27). Dezelfde som met haakjes. Vanaf klik 3 zegt de klas de twee zinnen mee.
+Haakjes gaan voor alles. Binnen de haakjes gelden de gewone regels: hier twee keer plus, dus van links naar rechts.
+Klik 4: de haakjes verdwijnen zodra er nog maar één getal tussen staat.
+Klik 6: 7.0. Een kommagetal, want er is gedeeld met /.
+-->
+
+---
+clicks: 1
+---
+
+# Wat is de uitkomst van 10 - 4 / 2?
+
+<Keuze :opties="['3.0', '8.0', '8', '3']" :goed="1" />
+
+<!--
+CONTROLE 4 (0:27 tot 0:28). Wisbordjes, tegelijk omhoog.
+Goed is B: eerst 4 / 2 = 2.0, dan 10 - 2.0 = 8.0.
+Wie A kiest, rekent van links naar rechts: (10 - 4) / 2.
+Wie C kiest, heeft de volgorde goed maar vergeet dat / een kommagetal geeft.
+Wie D kiest, maakt beide fouten.
+Minder dan 80% goed: 10 - 4 / 2 samen op het bord uitschrijven, regel voor regel zoals op de vorige slides.
+-->
+
+---
+clicks: 5
+---
+
+# Een expressie wordt altijd eerst één waarde
+
+<Uitrekenen expressie="minuten // 60" :vars="{ minuten: 200 }" doel="uren" />
+
+<!--
+UITLEG stap 4 (0:28 tot 0:31). Eén nieuw idee, en een nieuw woord. Een expressie is een stukje code dat Python uitrekent tot één waarde: 2 + 3 * 4, minuten // 60, maar ook alleen 14.
+In het vakje minuten zit 200. Voorspel: wat zit er straks in het vakje uren?
+Klik 1 en 2: Python kijkt eerst in het vakje en zet de waarde op de plek van de naam.
+Klik 3 en 4: dan rekent hij de som uit tot er één waarde over is.
+Klik 5: nu pas gaat die waarde het vakje in. In het vakje zit 3, niet de som.
+Dit zagen we al bij x = x + 1 in D1.2: eerst rechts uitrekenen. Het geldt overal waar een expressie staat, ook tussen de haakjes van print().
+-->
+
+---
+clicks: 1
+---
+
+# Samen: reken uit zoals Python
+
+Werkblad opdracht 1. Elke stap op een nieuwe regel.
+
+<div style="font-family: var(--f-mono); font-size: 32px; font-weight: 700; margin-top: 24px">1 + 2 ** 3 / 4</div>
+
+<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink); margin-top: 24px">
+
+Opdracht 1d: schrijf de uitkomst op je wisbordje.
+
+</div>
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:36). Op papier.
+1a (20 - 4 * 3) schrijf ik op het bord uit, de klas zegt voor. 1b en 1c in tweetallen. 1d alleen: dat is de som op deze slide.
+Dan klikken en op het wisbordje: de uitkomst van 1d. Goed: 3.0 (eerst 2 ** 3 = 8, dan 8 / 4 = 2.0, dan 1 + 2.0).
+Wie 3 schrijft, vergeet dat / een kommagetal geeft. Wie 6.75 schrijft, rekent van links naar rechts. Wie 2.5 schrijft, leest ** als keer.
+Minder dan 80% goed: 1d samen op het bord, daarna pas zelfstandig werken.
+-->
+
+---
+
+# Nu jij: werk verder op het werkblad
+
+- Havo: opdracht 2, 3 en 4
+- Vwo: opdracht 3, 4 en 5a
+- Klaar? Opdracht 7 of 8
+- Huiswerk: je route afmaken en opdracht 6
+
+<Timer :minuten="10" />
+
+<!--
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 4 en 5 goed gingen.
+Opdracht 3 is op de computer: het programma van de filmmarathon. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Veel gezien: / gebruiken waar // moet, en int() vergeten bij de invoer.
+Huiswerk: havo maakt opdracht 4 af, vwo opdracht 5b en 5c. Opdracht 6 is voor iedereen. Opdracht 7 en 8 zijn extra.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Wat is de uitkomst van `3 + 4 * 2`? En van `(3 + 4) * 2`?
+2. Wat print `print(9 / 3)`? En `print(9 // 2, 9 % 2)`?
+3. Een film duurt 135 minuten. Schrijf de expressie voor de hele uren en die voor de minuten die overblijven.
+4. Wat snap je nog niet helemaal?
+
+<!--
+EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+Antwoorden: 1) 11 en 14. 2) 3.0, en 4 1. 3) 135 // 60 (dat is 2) en 135 % 60 (dat is 15).
+Ik sorteer de briefjes na de les op vraag 3: dat bepaalt de start van D1.5.
+-->
+
+---
+layout: end
+---
+
+# En als je programma moet kiezen?
+
+Volgende les: if en else
+
+<!--
+AFSLUITING (0:49). Vooruitblik op D1.5. Je programma kan nu vragen en rekenen, maar doet altijd hetzelfde. Volgende les laat je het kiezen: is het getal even of oneven? Daar heb je de rest van vandaag voor nodig.
+-->

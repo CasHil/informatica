@@ -65,3 +65,22 @@
   font-weight: 700;
   color: var(--c-forest);
 }
+
+/* Tabellen op een slide: ruim, zonder lijnenraster. */
+.slidev-layout table {
+  border-collapse: collapse;
+  font-size: 22px;
+  margin-top: 18px;
+}
+.slidev-layout th,
+.slidev-layout td {
+  text-align: left;
+  padding: 8px 28px 8px 0;
+  border: 0;
+  border-bottom: 1px solid var(--c-sage);
+}
+.slidev-layout th {
+  font-weight: 700;
+  color: var(--c-forest);
+  border-bottom: 2px solid var(--c-forest);
+}
