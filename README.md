@@ -18,3 +18,8 @@ npm run les -- B1.3                       # opent het deck in de browser
 In het deck: pijltje rechts voor de volgende klik, `o` voor het overzicht, en de presentatorweergave met notities staat op `/presenter`. De sprekersnotities zeggen per slide welke fase het is en hoe laat je daar ongeveer bent.
 
 `npm run pdf -- B1.3` maakt een pdf van het deck, `npm run bouw -- B1.3` een website die je zonder internet kunt openen. Het werkblad en de antwoorden zijn Markdown; print ze vanuit je editor of zet ze om naar pdf.
+
+## De site
+
+`npm run site` bouwt alle lessen als website in `dist/site/` (open daarna `dist/site/index.html` via een lokale server, bijvoorbeeld `npx serve dist/site`). `npm run publiceer` zet hem op Cloudflare Pages. Zie `AGENTS.md`, kopje "Public site".
+

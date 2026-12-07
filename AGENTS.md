@@ -25,6 +25,9 @@ A complete, ready-to-teach Dutch computer science (informatica) curriculum for h
 | `scripts/les.mjs` | Run, build or export one lesson with the single shared Slidev install |
 | `scripts/kiek.mjs` | Screenshot every slide of a lesson and report browser errors, Vue warnings and overflow |
 | `scripts/check_lessen.py` | Structure check; a step in the "Checks" CI job |
+| `scripts/site.mjs`, `site-dia.mjs`, `site.css`, `site.json` | The public site (informatica.cashil.dev): domain and lesson pages, worksheet PDFs and all decks in `dist/site/` |
+| `scripts/publiceer.mjs` | Build the site from main and deploy it to Cloudflare Pages |
+| `scripts/nakijken.py`, `feitencheck/` | List the `nakijken:` notes; the fact-check brief and its reports (`rapport-<domein>.jsonl`) |
 
 Decks use Casper's brand theme from `../slidev-brand/theme` (colours, font, layouts `cover`, `default`, `statement`, `divider`, `end`, components `Marker`, `Stagger`, `Stat`). Read `../slidev-brand/DESIGN.md`. Lesson decks differ from talk decks in three ways, on purpose:
 
@@ -48,6 +51,20 @@ node scripts/kiek.mjs B1.3               # screenshot every slide (click 0 and l
 ```
 
 In frontmatter the theme path is relative to the lesson folder (`../../../../../slidev-brand/theme`), but Slidev resolves a relative addon from the folder above it (`../../../addon`). Copy both lines from the exemplar.
+
+## Public site
+
+`npm run site` builds `dist/site/` for informatica.cashil.dev (about 6 minutes from scratch, seconds when little changed):
+
+- `/`: the domains of `curriculum.md` (kern, keuzethema groep 1 and 2); `/domein/<letter>/`: the units and lessons of one domain; `/les/<code>/` and `/les/<code>/werkblad/`: the lesson plan and worksheet as pages, the lesson's other files, and `werkblad-<code>.pdf` (printed by Chromium from the worksheet page); `/dia/<code>/`: the deck; `/lesmodel/`, `/bronnen/`.
+- Pages follow cashil.dev's DESIGN.md (cream, indigo, sunflower; Bricolage Grotesque and Figtree, self-hosted from `@fontsource`). Decks keep the slidev-brand theme.
+- It reads the lessons and never changes them. Each deck is built by `scripts/site-dia.mjs` from a temporary `.site-slides.md` next to `slides.md`, with hash routing (no redirect rules) and all JavaScript in one bundle, so all decks stay far under the 20,000-file limit of Cloudflare Pages (about 3,000 files now).
+- Decks and PDFs are cached (`dist/site-cache.json`, `dist/site-pdf/`) and only rebuilt when their input changed. `--alleen B1.3,D1.5`, `--zonder-dia`, `--zonder-pdf`, `--opnieuw` and `--taken N` are for quick runs. Internal links are checked; the build fails on a broken link.
+- Casper's `[open: …]` markers are left out of the pages.
+
+`site.json` holds Casper's choices (7 December 2026): no answer keys (`antwoorden: false`), licence CC BY-NC-SA 4.0, `nakijken: markeer` (each `nakijken:` note shows as "nog niet gecontroleerd" until the fact check has removed them). Decks on the site always use the free Nunito instead of the theme's Museo Sans Rounded: Casper may not share Museo, so the build fails if a Museo file or font name ends up in `dist/site/`.
+
+`npm run publiceer` deploys to production, only from a clean main that matches origin/main. `--voorbeeld` deploys a preview instead, `--droog` only builds. It needs `npx wrangler login` once on the machine, and Chromium for Playwright (`npx playwright install chromium`, already there if `kiek.mjs` works). Builds run locally, never in GitHub Actions or a Cloudflare build: the repo is private and the free minutes are spent. Going live and DNS changes need Casper's go.
 
 ## Building a lesson
 

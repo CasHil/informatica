@@ -1,0 +1,630 @@
+#!/usr/bin/env node
+// Build the public lesson site into dist/site/ (deploy with scripts/publiceer.mjs).
+//   node scripts/site.mjs                 all lessons; decks are rebuilt only when a lesson,
+//                                         the addon, the theme or the options changed
+//   node scripts/site.mjs --alleen B1.3,D1.5   only these lessons (for a quick look)
+//   node scripts/site.mjs --zonder-dia    skip the Slidev decks
+//   node scripts/site.mjs --zonder-pdf    skip the worksheet PDFs
+//   node scripts/site.mjs --opnieuw       ignore the deck cache
+//   node scripts/site.mjs --taken 4       number of deck builds at once
+// Options live in site.json: answer keys on/off, how `nakijken:` notes show, the font
+// and the licence. Lessons are read, never changed; each deck is built from a temporary
+// copy `.site-slides.md` next to its slides.md so relative theme and addon paths still work.
+import { spawn } from 'node:child_process'
+import { createHash } from 'node:crypto'
+import {
+  copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync,
+} from 'node:fs'
+import { createRequire } from 'node:module'
+import { cpus } from 'node:os'
+import { basename, dirname, extname, join, posix, relative, resolve, sep } from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
+const require = createRequire(join(root, 'package.json'))
+const MarkdownIt = require('markdown-it')
+const config = JSON.parse(readFileSync(join(root, 'site.json'), 'utf8'))
+const uit = join(root, 'dist', 'site')
+const cachePad = join(root, 'dist', 'site-cache.json')
+const theme = resolve(root, '..', 'slidev-brand', 'theme')
+const addon = join(root, 'addon')
+// Bump when the deck build or its post-processing changes, so cached decks are rebuilt.
+const DIA_VERSIE = 3
+
+const args = process.argv.slice(2)
+const optie = (naam) => {
+  const i = args.indexOf(naam)
+  return i >= 0 ? args[i + 1] : undefined
+}
+const alleen = optie('--alleen')?.split(',').map((s) => s.trim()).filter(Boolean)
+const zonderDia = args.includes('--zonder-dia')
+const zonderPdf = args.includes('--zonder-pdf')
+const opnieuw = args.includes('--opnieuw')
+const taken = Number(optie('--taken')) || Math.max(1, Math.min(6, Math.floor(cpus().length / 2)))
+
+// One updating line on a terminal, a line per 25 items in a log.
+const voortgang = (klaar, start) => {
+  const tekst = `  ${klaar} klaar, ${Math.round((Date.now() - start) / 1000)} s`
+  if (process.stdout.isTTY) process.stdout.write(`\r${tekst}`)
+  else if (klaar % 25 === 0) console.log(tekst)
+}
+const posixPad = (p) => p.split(sep).join('/')
+const esc = (s) => String(s)
+  .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
+
+// ---------- lessons and the curriculum map ----------
+
+function vindLessen(dir, lijst = []) {
+  for (const naam of readdirSync(dir).sort()) {
+    const pad = join(dir, naam)
+    if (naam === 'node_modules' || !statSync(pad).isDirectory()) continue
+    if (existsSync(join(pad, 'slides.md'))) lijst.push({ code: naam.split('-')[0], map: pad })
+    else vindLessen(pad, lijst)
+  }
+  return lijst
+}
+
+const lessen = vindLessen(join(root, 'lessen'))
+const perCode = new Map(lessen.map((l) => [l.code, l]))
+const perMap = new Map(lessen.map((l) => [l.map, l]))
+
+// "B1-algoritmen" -> "B1 Algoritmen": the unit name comes from the lesson's parent folder.
+function unitVan(les) {
+  const [code, ...rest] = basename(dirname(les.map)).split('-')
+  const naam = rest.join(' ')
+  return { code, naam: naam ? naam[0].toUpperCase() + naam.slice(1) : '' }
+}
+
+// Domains of curriculum.md in order: kern (### headings), then keuzethema's (#### headings
+// under "### Groep 1" and "### Groep 2"). A domain's slug and letter come from its lesson
+// codes, so "P: User experience" (codes UX) does not collide with the eindproject P.
+function leesCurriculum() {
+  const domeinen = []
+  let groep = null
+  let domein = null
+  for (const regel of readFileSync(join(root, 'curriculum.md'), 'utf8').split('\n')) {
+    const h = regel.match(/^(#{2,4}) (.*)$/)
+    if (h) {
+      domein = null
+      if (h[1] === '##') groep = /kernprogramma/i.test(h[2]) ? 'kern' : /keuzethema/i.test(h[2]) ? 'keuze' : null
+      else if (groep && /^Groep (\d)/.test(h[2])) groep = `keuze${h[2].match(/^Groep (\d)/)[1]}`
+      else if (groep) {
+        const m = h[2].match(/^[A-Z]+: (.*?)(?: \((.*)\))?$/)
+        if (m) {
+          domein = { naam: m[1], groep, intro: [], rijen: [] }
+          domeinen.push(domein)
+        }
+      }
+      continue
+    }
+    if (!domein) continue
+    const cellen = regel.split('|').slice(1, -1).map((c) => c.trim())
+    if (cellen.length >= 3 && perCode.has(cellen[0])) {
+      domein.rijen.push({ code: cellen[0], titel: cellen[1].replace(/^\[(.*)\]\(.*\)$/, '$1'), niveau: cellen[cellen.length - 1] })
+    } else if (!regel.startsWith('|') && !domein.rijen.length) domein.intro.push(regel)
+  }
+  for (const d of domeinen) {
+    d.letter = d.rijen[0]?.code.match(/^[A-Z]+/)[0] ?? '?'
+    d.slug = d.letter.toLowerCase()
+    d.intro = d.intro.join('\n').trim()
+  }
+  return domeinen.filter((d) => d.rijen.length)
+}
+
+const domeinen = leesCurriculum()
+const volgorde = []
+const info = new Map()
+for (const d of domeinen) {
+  for (const r of d.rijen) {
+    if (info.has(r.code)) continue
+    volgorde.push(r.code)
+    info.set(r.code, { ...r, domein: d, unit: unitVan(perCode.get(r.code)) })
+  }
+}
+const zonderDomein = lessen.filter((l) => !info.has(l.code)).map((l) => l.code)
+if (zonderDomein.length) console.warn(`lessen die niet in curriculum.md staan (niet op de site): ${zonderDomein.join(', ')}`)
+const opSite = lessen.filter((l) => info.has(l.code))
+const niveauTekst = (n) => ({ hv: 'havo en vwo', h: 'havo', v: 'vwo' })[n] ?? n
+const telNiveau = (rijen, letter) => rijen.filter((r) => r.niveau.split(' ')[0].includes(letter)).length
+
+// ---------- `nakijken:` notes ----------
+
+const NAKIJKEN = /\*\*nakijken:\*\*|\bnakijken:/g
+function nakijkenHtml(md) {
+  if (config.nakijken !== 'markeer') return md
+  return md.replace(NAKIJKEN, '<span class="nakijken">nog niet gecontroleerd:</span>')
+}
+function nakijkenNotities(md) {
+  if (config.nakijken !== 'markeer') return md
+  return md.replace(NAKIJKEN, 'NOG NIET GECONTROLEERD:')
+}
+const telNakijken = (md) => (md.match(NAKIJKEN) || []).length
+
+// ---------- Markdown to HTML, with links rewritten to site paths ----------
+
+const TOEGESTAAN = new Set(['sup', 'sub', 'br', 'b', 'i', 'em', 'strong', 'span', 'div', 'p', 'a',
+  'details', 'summary', 'kbd', 'small', 'u', 'img', 'table', 'thead', 'tbody', 'tr', 'td', 'th',
+  'ul', 'ol', 'li', 'code', 'pre', 'mark', 'hr'])
+const md = new MarkdownIt({ html: true, linkify: false, typographer: false })
+const veiligeHtml = (html) => html.replace(/<\/?([a-zA-Z][\w-]*)[^>]*>/g, (tag, naam) =>
+  TOEGESTAAN.has(naam.toLowerCase()) && !/\son\w+=/i.test(tag) ? tag : esc(tag))
+md.renderer.rules.html_inline = (t, i) => veiligeHtml(t[i].content)
+md.renderer.rules.html_block = (t, i) => veiligeHtml(t[i].content)
+md.renderer.rules.table_open = () => '<div class="tabel"><table>\n'
+md.renderer.rules.table_close = () => '</table></div>\n'
+const standaardLink = md.renderer.rules.link_open ?? ((t, i, o, e, s) => s.renderToken(t, i, o))
+md.renderer.rules.link_open = (tokens, i, opties, env, self) => {
+  const href = tokens[i].attrGet('href')
+  const doel = siteLink(href, env)
+  env.stapel.push(doel === null)
+  if (doel === null) return ''
+  tokens[i].attrSet('href', doel)
+  if (/^https?:/.test(doel)) tokens[i].attrSet('rel', 'noopener')
+  return standaardLink(tokens, i, opties, env, self)
+}
+md.renderer.rules.link_close = (tokens, i, opties, env, self) =>
+  (env.stapel.pop() ? '' : self.renderToken(tokens, i, opties))
+md.renderer.rules.image = (tokens, i, opties, env, self) => {
+  const doel = siteLink(tokens[i].attrGet('src'), env)
+  if (doel === null) return esc(tokens[i].content)
+  tokens[i].attrSet('src', doel)
+  tokens[i].attrSet('loading', 'lazy')
+  return self.renderToken(tokens, i, opties)
+}
+
+const kopieer = new Map() // site path -> source file
+const pdfs = [] // lesson codes with a worksheet
+const ontbrekend = []
+
+// Map a link in a Markdown file to a site path; null drops the link and keeps its text.
+function siteLink(href, env) {
+  if (!href || /^(https?:|mailto:|#)/.test(href)) return href
+  if (/^[a-z]+:/i.test(href)) return null
+  const [padDeel, anker] = href.split('#')
+  const frag = anker ? `#${anker}` : ''
+  const doel = resolve(dirname(env.bestand), decodeURI(padDeel))
+  if (!doel.startsWith(root + sep)) return null
+  const rel = posixPad(relative(root, doel))
+  const vast = { 'curriculum.md': '/#domeinen', 'lesmodel.md': '/lesmodel/', 'bronnen.md': '/bronnen/', 'README.md': '/' }
+  if (vast[rel]) return vast[rel] + (vast[rel].includes('#') ? '' : frag)
+  if (!rel.startsWith('lessen/')) return null
+  let map = doel
+  while (map.startsWith(join(root, 'lessen')) && !perMap.has(map)) map = dirname(map)
+  const les = perMap.get(map)
+  if (!les) return null
+  const binnen = posixPad(relative(les.map, doel))
+  const pagina = {
+    '': `/les/${les.code}/`, 'lesplan.md': `/les/${les.code}/`, 'werkblad.md': `/les/${les.code}/werkblad/`,
+    'slides.md': `/dia/${les.code}/`,
+    'antwoorden.md': config.antwoorden ? `/les/${les.code}/antwoorden/` : null,
+  }
+  if (binnen in pagina) return pagina[binnen] === null ? null : pagina[binnen] + frag
+  if (binnen.startsWith('components/') || binnen.endsWith('.vue')) return null
+  if (!existsSync(doel) || statSync(doel).isDirectory()) {
+    ontbrekend.push(`${posixPad(relative(root, env.bestand))}: ${href}`)
+    return null
+  }
+  const sitePad = `/les/${les.code}/${binnen}`
+  kopieer.set(sitePad, doel)
+  return sitePad + frag
+}
+
+// Casper's own `[open: ...]` markers are notes to himself, not for readers.
+const zonderOpen = (tekst) => tekst.replace(/\s*\*\*\[open:[^\]]*\]\*\*/g, '').replace(/\s*\[open:[^\]]*\]/g, '')
+const render = (tekst, bestand) => md.render(nakijkenHtml(zonderOpen(tekst)), { bestand, stapel: [] })
+
+// ---------- page shell ----------
+
+const CSS_VERSIE = createHash('sha256').update(readFileSync(join(root, 'scripts', 'site.css'))).update(readFileSync(fileURLToPath(import.meta.url))).digest('hex').slice(0, 8)
+const lic = config.licentie
+const licentieZin = `Gedeeld onder <a rel="license" href="${esc(lic.url)}">${esc(lic.naam)}</a>: gebruiken, aanpassen en delen mag, met naamsvermelding${/NC/.test(lic.naam) ? ', niet commercieel' : ''}${/SA/.test(lic.naam) ? ' en onder dezelfde licentie' : ''}.`
+
+function pagina({ titel, inhoud, klasse = '', beschrijving = '' }) {
+  return `<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(titel)}</title>
+${beschrijving ? `<meta name="description" content="${esc(beschrijving)}">\n` : ''}<link rel="preload" href="/fonts/bricolage-grotesque-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css?v=${CSS_VERSIE}">
+</head>
+<body class="${klasse}">
+<header class="kop"><a class="merk" href="/">Informatica</a><a class="thuis" href="https://cashil.dev">cashil.dev</a></header>
+<main>
+${inhoud}
+</main>
+<footer class="voet">
+<p>Lessen van <a href="https://cashil.dev">Casper Hildebrand</a>. ${licentieZin}</p>
+</footer>
+</body>
+</html>
+`
+}
+
+function schrijf(sitePad, html) {
+  const doel = join(uit, ...sitePad.split('/').filter(Boolean), sitePad.endsWith('/') ? 'index.html' : '')
+  mkdirSync(dirname(doel), { recursive: true })
+  writeFileSync(doel, html)
+}
+
+const anker = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
+const lessenTekst = (n) => `${n} ${n === 1 ? 'les' : 'lessen'}`
+function aantallen(rijen) {
+  const h = telNiveau(rijen, 'h')
+  const v = telNiveau(rijen, 'v')
+  return h === v ? `${lessenTekst(rijen.length)}, havo en vwo` : `havo ${h} lessen, vwo ${v}`
+}
+const lesRij = (r) => `<li><a href="/les/${r.code}/"><span class="code">${esc(r.code)}</span><span class="naam">${esc(r.titel)}</span>${r.niveau.startsWith('hv') ? '' : `<span class="niveau">${esc(niveauTekst(r.niveau.split(' ')[0]))}</span>`}</a></li>`
+
+// ---------- lesson pages ----------
+
+const werkbladPdf = (code) => `/les/${code}/werkblad-${code}.pdf`
+
+function lesPaginas(les) {
+  const { code, map } = les
+  const i = info.get(code)
+  const plek = volgorde.indexOf(code)
+  const vorige = volgorde[plek - 1]
+  const volgende = volgorde[plek + 1]
+  const delen = [
+    ['lesplan', 'Lesplan', 'lesplan.md', `/les/${code}/`],
+    ['werkblad', 'Werkblad', 'werkblad.md', `/les/${code}/werkblad/`],
+    ...(config.antwoorden ? [['antwoorden', 'Antwoorden', 'antwoorden.md', `/les/${code}/antwoorden/`]] : []),
+  ].filter(([, , bestand]) => existsSync(join(map, bestand)))
+  const extra = readdirSync(map).filter((n) => statSync(join(map, n)).isFile() && !/\.(md|vue)$/.test(n) && !n.startsWith('.'))
+  for (const n of extra) kopieer.set(`/les/${code}/${n}`, join(map, n))
+  const heeftWerkblad = delen.some(([s]) => s === 'werkblad')
+  if (heeftWerkblad) pdfs.push(code)
+
+  for (const [sleutel, label, bestand, sitePad] of delen) {
+    const tekst = readFileSync(join(map, bestand), 'utf8')
+    const n = telNakijken(tekst)
+    const tabs = delen.map(([s, l, , p]) => (s === sleutel
+      ? `<span aria-current="page">${l}</span>` : `<a href="${p}">${l}</a>`)).join('')
+    const melding = n && config.nakijken === 'markeer'
+      ? `<p class="melding">Op deze pagina ${n === 1 ? 'staat één bewering' : `staan ${n} beweringen`} die nog niet met een bron ${n === 1 ? 'is' : 'zijn'} gecontroleerd. Ze zijn <span class="nakijken">gemarkeerd</span>.</p>` : ''
+    const bestanden = sleutel === 'lesplan' && extra.length
+      ? `<section class="bestanden"><h2>Bestanden bij deze les</h2><ul class="lijst">${extra.map((f) => `<li><a href="/les/${code}/${encodeURI(f)}" download><span class="naam">${esc(f)}</span></a></li>`).join('')}</ul></section>` : ''
+    const buur = (c, pijl) => (c ? `<a href="/les/${c}/">${pijl === '←' ? '← ' : ''}<span class="code">${esc(c)}</span> ${esc(info.get(c).titel)}${pijl === '→' ? ' →' : ''}</a>` : '<span></span>')
+    const inhoud = `<section class="paneel les">
+<p class="pad"><a href="/domein/${i.domein.slug}/">${esc(i.domein.letter)} ${esc(i.domein.naam)}</a> <span aria-hidden="true">/</span> ${esc(i.unit.code)} ${esc(i.unit.naam)}</p>
+<h1><span class="code">${esc(code)}</span> ${esc(i.titel)}</h1>
+<p class="feiten">${esc(niveauTekst(i.niveau.split(' ')[0]))}, 50 minuten</p>
+<div class="acties"><a class="knop vol" href="/dia/${code}/">Dia's openen</a>${heeftWerkblad ? `<a class="knop rand" href="${werkbladPdf(code)}" download>Werkblad als pdf</a>` : ''}</div>
+</section>
+<nav class="tabs" aria-label="Onderdelen van de les">${tabs}</nav>
+${melding}
+<article class="tekst">
+${render(tekst, join(map, bestand))}
+</article>
+${bestanden}
+<nav class="buren">${buur(vorige, '←')}${buur(volgende, '→')}</nav>`
+    schrijf(sitePad, pagina({
+      titel: `${code} ${i.titel}: ${label.toLowerCase()} | ${config.titel}`,
+      beschrijving: `${label} bij les ${code} ${i.titel}, informatica ${niveauTekst(i.niveau.split(' ')[0])}.`,
+      klasse: sleutel,
+      inhoud,
+    }))
+  }
+}
+
+// ---------- home, domains, lesmodel and bronnen ----------
+
+function domeinRij(d) {
+  return `<li><a href="/domein/${d.slug}/"><span class="letter">${esc(d.letter)}</span><span class="naam">${esc(d.naam)}<small>${aantallen(d.rijen)}</small></span><span class="pijl" aria-hidden="true">→</span></a></li>`
+}
+
+function voorpagina() {
+  const kern = domeinen.filter((d) => d.groep === 'kern')
+  const g1 = domeinen.filter((d) => d.groep === 'keuze1')
+  const g2 = domeinen.filter((d) => d.groep === 'keuze2')
+  const inhoud = `<section class="paneel held">
+<h1>Informatica voor havo en vwo</h1>
+<p class="lead">${volgorde.length} lessen voor het hele examenprogramma, met per les een interactief deck, een lesplan en een werkblad.</p>
+<div class="acties"><a class="knop vol" href="#domeinen">Naar de lessen</a><a class="knop rand" href="/lesmodel/">Zo werken de lessen</a></div>
+</section>
+<section id="domeinen" class="blok">
+<h2>Kernprogramma</h2>
+<p class="onder">Verplicht voor iedereen.</p>
+<ul class="domeinen">${kern.map(domeinRij).join('')}</ul>
+</section>
+<section class="blok">
+<h2>Keuzethema's</h2>
+<p class="onder">Havo kiest er twee, één uit elke groep. Vwo kiest er vier, met minstens één uit elke groep.</p>
+<h3>Groep 1</h3>
+<ul class="domeinen">${g1.map(domeinRij).join('')}</ul>
+<h3>Groep 2</h3>
+<ul class="domeinen">${g2.map(domeinRij).join('')}</ul>
+</section>
+<section class="blok over">
+<h2>Over deze lessen</h2>
+<p>Elke les duurt 50 minuten en volgt hetzelfde <a href="/lesmodel/">lesmodel</a>: leerlingen ontdekken eerst zelf het idee, daarna volgt uitleg in kleine stappen, met controle van begrip op wisbordjes. Het lesplan zegt per fase wat je doet en wat een fout antwoord betekent.</p>
+<p>De lessen zijn gemaakt met hulp van AI (Claude). Bovenaan elk lesplan staat welk model de les bouwde en nakeek.${config.nakijken === 'markeer' ? ' Feiten die nog niet met een bron zijn gecontroleerd, zijn gemarkeerd.' : ''}${config.antwoorden ? '' : ' De antwoorden staan niet op deze site, zodat je de werkbladen ook als huiswerk kunt geven.'} Werkvormen van anderen, zoals Informatica Unplugged, staan bij <a href="/bronnen/">Bronnen</a>.</p>
+<p>In een deck ga je met het pijltje naar rechts naar de volgende stap. Met <kbd>o</kbd> zie je alle dia's, en de presentatorweergave met notities open je via het menu linksonder.</p>
+</section>`
+  schrijf('/', pagina({ titel: `${config.titel}: alle lessen`, beschrijving: `${volgorde.length} lessen informatica voor havo en vwo, met decks, lesplannen en werkbladen.`, klasse: 'home', inhoud }))
+
+  for (const d of domeinen) {
+    const units = []
+    for (const r of d.rijen) {
+      const u = info.get(r.code).unit
+      if (!units.length || units.at(-1).code !== u.code) units.push({ ...u, rijen: [] })
+      units.at(-1).rijen.push(r)
+    }
+    const intro = d.intro ? `<div class="tekst intro">${render(d.intro, join(root, 'curriculum.md'))}</div>` : ''
+    const inhoud = `<section class="paneel">
+<p class="pad"><a href="/">Alle domeinen</a></p>
+<h1><span class="code">${esc(d.letter)}</span> ${esc(d.naam)}</h1>
+<p class="feiten">${d.groep === 'kern' ? 'Kernprogramma' : `Keuzethema, groep ${d.groep.slice(-1)}`}, ${aantallen(d.rijen)}</p>
+</section>
+${intro}
+${units.map((u) => `<section class="blok"><h2>${esc(u.code)} ${esc(u.naam)}</h2><ul class="lijst">${u.rijen.map(lesRij).join('')}</ul></section>`).join('\n')}`
+    schrijf(`/domein/${d.slug}/`, pagina({ titel: `${d.letter} ${d.naam} | ${config.titel}`, beschrijving: `Lessen informatica, domein ${d.letter} ${d.naam}: ${aantallen(d.rijen)}.`, klasse: 'domein', inhoud }))
+  }
+
+  for (const [bestand, pad, titel] of [['lesmodel.md', '/lesmodel/', 'Lesmodel'], ['bronnen.md', '/bronnen/', 'Bronnen']]) {
+    const tekst = readFileSync(join(root, bestand), 'utf8')
+    schrijf(pad, pagina({ titel: `${titel} | ${config.titel}`, inhoud: `<article class="tekst los">${render(tekst, join(root, bestand))}</article>` }))
+  }
+  schrijf('/404.html', pagina({ titel: `Niet gevonden | ${config.titel}`, inhoud: '<section class="paneel"><h1>Deze pagina bestaat niet</h1><div class="acties"><a class="knop vol" href="/">Naar alle lessen</a></div></section>' }))
+}
+
+// ---------- fonts, CSS and headers ----------
+
+// The site uses cashil.dev's type (Bricolage Grotesque for headings, Figtree for text).
+// Decks keep their own theme, except the font: Museo Sans Rounded may not be shared, so every
+// deck gets the free Nunito (OFL) instead, and the build fails if a Museo file slips through.
+const SITE_FONTS = [
+  ['Bricolage Grotesque', 800, '@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-800-normal.woff2'],
+  ['Figtree', 400, '@fontsource/figtree/files/figtree-latin-400-normal.woff2'],
+  ['Figtree', 600, '@fontsource/figtree/files/figtree-latin-600-normal.woff2'],
+  ['Figtree', 700, '@fontsource/figtree/files/figtree-latin-700-normal.woff2'],
+]
+const diaFont = { familie: 'Nunito', bestand: (g) => require.resolve(`@fontsource/nunito/files/nunito-latin-${g}-normal.woff2`) }
+
+function stijl() {
+  mkdirSync(join(uit, 'fonts'), { recursive: true })
+  const faces = SITE_FONTS.map(([familie, g, mod]) => {
+    const naam = `${anker(familie)}-${g}.woff2`
+    copyFileSync(require.resolve(mod), join(uit, 'fonts', naam))
+    return `@font-face{font-family:"${familie}";font-weight:${g};font-display:swap;src:url(/fonts/${naam}) format("woff2")}`
+  })
+  for (const g of [300, 700, 900]) copyFileSync(diaFont.bestand(g), join(uit, 'fonts', `${anker(diaFont.familie)}-${g}.woff2`))
+  writeFileSync(join(uit, 'site.css'), `${faces.join('\n')}\n${readFileSync(join(root, 'scripts', 'site.css'), 'utf8')}`)
+  writeFileSync(join(uit, '_headers'), `/dia/*/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n/fonts/*\n  Cache-Control: public, max-age=31536000, immutable\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n`)
+  writeFileSync(join(uit, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${config.domein}/sitemap.xml\n`)
+  const urls = ['/', '/lesmodel/', '/bronnen/', ...domeinen.map((d) => `/domein/${d.slug}/`), ...volgorde.flatMap((c) => [`/les/${c}/`, `/les/${c}/werkblad/`])]
+  writeFileSync(join(uit, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${config.domein}${u}</loc></url>`).join('\n')}\n</urlset>\n`)
+}
+
+// ---------- decks ----------
+
+function hashMap(dir, h) {
+  for (const naam of readdirSync(dir).sort()) {
+    if (naam === 'node_modules' || naam === '.slidev' || naam === '.site-slides.md' || naam === 'dist') continue
+    const pad = join(dir, naam)
+    if (statSync(pad).isDirectory()) hashMap(pad, h)
+    else h.update(posixPad(relative(root, pad))).update(readFileSync(pad))
+  }
+  return h
+}
+const gedeeld = hashMap(addon, hashMap(theme, createHash('sha256')))
+  .update(readFileSync(join(root, 'package-lock.json')))
+  .update(JSON.stringify({ DIA_VERSIE, n: config.nakijken }))
+  .digest('hex')
+const diaHash = (les) => hashMap(les.map, createHash('sha256').update(gedeeld)).digest('hex')
+
+function bouwDia(les) {
+  const tijdelijk = join(les.map, '.site-slides.md')
+  writeFileSync(tijdelijk, nakijkenNotities(readFileSync(join(les.map, 'slides.md'), 'utf8')))
+  const doel = join(uit, 'dia', les.code)
+  rmSync(doel, { recursive: true, force: true })
+  return new Promise((klaar) => {
+    const p = spawn(process.execPath, [join(root, 'scripts', 'site-dia.mjs'), tijdelijk, doel, `/dia/${les.code}/`], { cwd: root, stdio: ['ignore', 'pipe', 'pipe'] })
+    let log = ''
+    p.stdout.on('data', (d) => { log += d })
+    p.stderr.on('data', (d) => { log += d })
+    p.on('close', (status) => {
+      rmSync(tijdelijk, { force: true })
+      if (status === 0) {
+        rmSync(join(doel, '_redirects'), { force: true })
+        vervangFont(doel)
+      }
+      klaar({ ok: status === 0, log })
+    })
+  })
+}
+
+// Swap the theme's Museo Sans Rounded files in a built deck for the configured font.
+function vervangFont(doel) {
+  const assets = join(doel, 'assets')
+  const oud = readdirSync(assets).filter((n) => /^museo-sans-rounded-\d+-.*\.otf$/.test(n))
+  for (const n of readdirSync(assets).filter((n) => n.endsWith('.css'))) {
+    let css = readFileSync(join(assets, n), 'utf8')
+    let veranderd = false
+    for (const o of oud) {
+      const g = o.match(/^museo-sans-rounded-(\d+)-/)[1]
+      if (!css.includes(o)) continue
+      veranderd = true
+      css = css.split(o).join(`../../../fonts/${anker(diaFont.familie)}-${g}.woff2`)
+    }
+    if (veranderd || /Museo Sans Rounded/.test(css)) {
+      writeFileSync(join(assets, n), css.replace(/format\(["']?opentype["']?\)/g, 'format("woff2")').replace(/Museo Sans Rounded/g, diaFont.familie))
+    }
+  }
+  for (const o of oud) rmSync(join(assets, o))
+  // The theme's font name also sits in the deck config in the JavaScript bundle.
+  for (const n of readdirSync(assets).filter((n) => n.endsWith('.js'))) {
+    const js = readFileSync(join(assets, n), 'utf8')
+    if (js.includes('Museo Sans Rounded')) writeFileSync(join(assets, n), js.replace(/Museo Sans Rounded/g, diaFont.familie))
+  }
+}
+
+async function bouwDias(selectie) {
+  const alles = existsSync(cachePad) ? JSON.parse(readFileSync(cachePad, 'utf8')) : {}
+  const cache = opnieuw ? {} : (alles.dia ?? {})
+  alles.dia = cache
+  const werk = []
+  for (const les of selectie) {
+    const h = diaHash(les)
+    if (cache[les.code] === h && existsSync(join(uit, 'dia', les.code, 'index.html'))) continue
+    werk.push({ les, h })
+  }
+  console.log(`decks: ${werk.length} te bouwen, ${selectie.length - werk.length} ongewijzigd (${taken} tegelijk)`)
+  const fouten = []
+  let klaar = 0
+  const start = Date.now()
+  async function werker() {
+    while (werk.length) {
+      const { les, h } = werk.shift()
+      const r = await bouwDia(les)
+      klaar += 1
+      if (r.ok) cache[les.code] = h
+      else {
+        delete cache[les.code]
+        fouten.push(les.code)
+        console.error(`\n${les.code} mislukt:\n${r.log.split('\n').slice(-25).join('\n')}`)
+      }
+      voortgang(klaar, start)
+      writeFileSync(cachePad, JSON.stringify(alles, null, 1))
+    }
+  }
+  await Promise.all(Array.from({ length: taken }, werker))
+  if (klaar && process.stdout.isTTY) process.stdout.write('\n')
+  return fouten
+}
+
+// ---------- worksheet PDFs ----------
+
+// Print every worksheet page to /les/<code>/werkblad-<code>.pdf with Chromium, through a
+// small local server so the page's absolute links and fonts load. PDFs are cached in
+// dist/site-pdf/ by a hash of the page's HTML.
+async function maakPdfs() {
+  const map = join(root, 'dist', 'site-pdf')
+  mkdirSync(map, { recursive: true })
+  const cache = existsSync(cachePad) ? JSON.parse(readFileSync(cachePad, 'utf8')) : {}
+  cache.pdf ??= {}
+  const werk = []
+  for (const code of pdfs) {
+    const html = readFileSync(join(uit, 'les', code, 'werkblad', 'index.html'))
+    const h = createHash('sha256').update(html).update(readFileSync(join(uit, 'site.css'))).digest('hex')
+    const bestand = join(map, `${code}.pdf`)
+    if (!opnieuw && cache.pdf[code] === h && existsSync(bestand)) continue
+    werk.push({ code, h, bestand })
+  }
+  console.log(`pdf's: ${werk.length} te maken, ${pdfs.length - werk.length} ongewijzigd`)
+  if (werk.length) {
+    const { createServer } = await import('node:http')
+    const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.woff2': 'font/woff2', '.svg': 'image/svg+xml', '.png': 'image/png' }
+    const server = createServer((req, res) => {
+      let pad = join(uit, ...decodeURI(req.url.split('?')[0]).split('/').filter(Boolean))
+      if (existsSync(pad) && statSync(pad).isDirectory()) pad = join(pad, 'index.html')
+      if (!pad.startsWith(uit) || !existsSync(pad)) { res.writeHead(404).end(); return }
+      res.writeHead(200, { 'content-type': types[extname(pad)] ?? 'application/octet-stream' }).end(readFileSync(pad))
+    })
+    await new Promise((r) => server.listen(0, '127.0.0.1', r))
+    const basis = `http://127.0.0.1:${server.address().port}`
+    let chromium
+    try {
+      ({ chromium } = require('playwright-chromium'))
+      await (await chromium.launch()).close()
+    } catch {
+      ({ chromium } = createRequire(import.meta.url)('playwright'))
+    }
+    const browser = await chromium.launch()
+    const voet = (code) => `<div style="font: 8px Figtree, sans-serif; color: #5F5D84; width: 100%; padding: 0 14mm; display: flex; justify-content: space-between;"><span>${esc(code)} ${esc(info.get(code).titel)} · ${esc(config.domein.replace(/^https?:\/\//, ''))} · ${esc(lic.naam)}</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>`
+    const start = Date.now()
+    let klaar = 0
+    async function werker() {
+      const page = await browser.newPage()
+      while (werk.length) {
+        const { code, h, bestand } = werk.shift()
+        await page.goto(`${basis}/les/${code}/werkblad/`, { waitUntil: 'networkidle' })
+        await page.evaluate(() => document.fonts.ready)
+        await page.pdf({
+          path: bestand, format: 'A4', printBackground: true, displayHeaderFooter: true,
+          headerTemplate: '<span></span>', footerTemplate: voet(code),
+          margin: { top: '14mm', bottom: '16mm', left: '14mm', right: '14mm' },
+        })
+        cache.pdf[code] = h
+        klaar += 1
+        voortgang(klaar, start)
+      }
+      await page.close()
+    }
+    await Promise.all(Array.from({ length: taken }, werker))
+    if (process.stdout.isTTY) process.stdout.write('\n')
+    await browser.close()
+    server.close()
+    const nu = existsSync(cachePad) ? JSON.parse(readFileSync(cachePad, 'utf8')) : {}
+    writeFileSync(cachePad, JSON.stringify({ ...nu, pdf: cache.pdf }, null, 1))
+  }
+  for (const code of pdfs) copyFileSync(join(map, `${code}.pdf`), join(uit, ...werkbladPdf(code).split('/').filter(Boolean)))
+}
+
+// ---------- checks ----------
+
+// Every internal href and src in the generated pages must point at a file in dist/site.
+function controleerLinks() {
+  const fout = []
+  const pagina_s = []
+  const loop = (dir) => {
+    for (const n of readdirSync(dir)) {
+      const p = join(dir, n)
+      if (statSync(p).isDirectory()) { if (!(dir === join(uit, 'dia'))) loop(p) } else if (n.endsWith('.html')) pagina_s.push(p)
+    }
+  }
+  loop(uit)
+  for (const p of pagina_s) {
+    const html = readFileSync(p, 'utf8')
+    for (const [, url] of html.matchAll(/(?:href|src)="(\/[^"#?]*)/g)) {
+      const pad = join(uit, ...url.split('/').filter(Boolean).map(decodeURI))
+      const ok = url.endsWith('/') ? existsSync(join(pad, 'index.html')) || (zonderDia && url.startsWith('/dia/')) : existsSync(pad) || (zonderPdf && url.endsWith('.pdf'))
+      if (!ok) fout.push(`${posixPad(relative(uit, p))} -> ${url}`)
+    }
+  }
+  return fout
+}
+
+// ---------- main ----------
+
+const selectie = alleen ? alleen.map((c) => perCode.get(c) ?? (console.error(`onbekende les ${c}`), process.exit(1))) : lessen
+mkdirSync(uit, { recursive: true })
+for (const n of readdirSync(uit)) if (n !== 'dia') rmSync(join(uit, n), { recursive: true, force: true })
+if (!alleen && existsSync(join(uit, 'dia'))) {
+  for (const n of readdirSync(join(uit, 'dia'))) if (!perCode.has(n)) rmSync(join(uit, 'dia', n), { recursive: true, force: true })
+}
+
+stijl()
+voorpagina()
+for (const les of opSite) lesPaginas(les)
+for (const [sitePad, bron] of kopieer) {
+  const doel = join(uit, ...sitePad.split('/').filter(Boolean))
+  mkdirSync(dirname(doel), { recursive: true })
+  copyFileSync(bron, doel)
+}
+console.log(`pagina's: ${opSite.length} lessen, ${domeinen.length} domeinen, ${kopieer.size} bestanden`)
+
+if (!zonderPdf) await maakPdfs()
+const fouten = zonderDia ? [] : await bouwDias(selectie)
+const kapot = controleerLinks().filter((r) => !alleen || !/-> \/dia\//.test(r))
+let telling = 0
+const tel = (d) => { for (const n of readdirSync(d)) { const p = join(d, n); if (statSync(p).isDirectory()) tel(p); else telling += 1 } }
+tel(uit)
+console.log(`site: ${telling} bestanden in ${posixPad(relative(root, uit))}`)
+const museo = []
+const zoekMuseo = (d) => {
+  for (const n of readdirSync(d)) {
+    const p = join(d, n)
+    if (statSync(p).isDirectory()) zoekMuseo(p)
+    else if (/museo/i.test(n) || (/\.(css|js|html)$/.test(n) && /museo/i.test(readFileSync(p, 'utf8')))) museo.push(posixPad(relative(uit, p)))
+  }
+}
+zoekMuseo(uit)
+if (museo.length) console.error(`Museo Sans Rounded mag niet gedeeld worden, maar staat nog in:\n  ${museo.slice(0, 20).join('\n  ')}`)
+if (ontbrekend.length) console.warn(`links naar bestanden die niet bestaan (weggelaten):\n  ${ontbrekend.join('\n  ')}`)
+if (kapot.length) console.error(`kapotte links:\n  ${kapot.slice(0, 40).join('\n  ')}${kapot.length > 40 ? `\n  ... en ${kapot.length - 40} meer` : ''}`)
+if (telling > 20000) console.error('meer dan 20.000 bestanden: Cloudflare Pages (gratis) weigert de upload')
+if (fouten.length) console.error(`decks mislukt: ${fouten.join(', ')}`)
+process.exit(fouten.length || kapot.length || museo.length || telling > 20000 ? 1 : 0)

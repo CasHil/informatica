@@ -7,12 +7,18 @@
     "les": "node scripts/les.mjs dev",
     "bouw": "node scripts/les.mjs build",
     "pdf": "node scripts/les.mjs export",
-    "check": "python3 scripts/check_lessen.py"
+    "check": "python3 scripts/check_lessen.py",
+    "site": "node scripts/site.mjs",
+    "publiceer": "node scripts/publiceer.mjs"
   },
   "dependencies": {
     "@slidev/cli": "53.1.0"
   },
   "devDependencies": {
+    "@fontsource/bricolage-grotesque": "^5.3.1",
+    "@fontsource/figtree": "^5.3.1",
+    "@fontsource/nunito": "^5.3.1",
+    "markdown-it": "^14.3.3",
     "playwright-chromium": "1.65.0"
   }
 }
