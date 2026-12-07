@@ -7,12 +7,12 @@
 | **Eindtermen** | E1 (structuur en werking van digitale artefacten uitleggen met de lagen fysiek, logisch en toepassing, hun componenten en de interactie daartussen) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | E1.4 Het besturingssysteem |
 | **Volgende les** | E1.6 Hoe komt een bericht aan? Pakketjes en lagen |
-| **Voorkennis** | de processor voert instructies uit, één tegelijk (E1.2, E1.3), de kleine machine met een paar instructies (E1.3), het besturingssysteem als software tussen programma en hardware (E1.4), Python schrijven en draaien (D1) |
+| **Voorkennis** | de processor voert instructies uit, één tegelijk (E1.2, E1.3), de kleine machine met LAAD, TEL, AFTREK en BEWAAR op celnummers (E1.3), het besturingssysteem als software tussen programma en hardware (E1.4), Python schrijven en draaien (D1) |
 
-**Aanname over E1.1 tot en met E1.3.** Die lessen worden tegelijk met deze gebouwd. Ik neem aan dat E1.3 een kleine machine heeft met een rekenvakje (een plek voor een tussenresultaat), een geheugen met genummerde vakjes, en instructies waarmee je een getal laadt, optelt en bewaart, en dat de leerlingen ophalen, decoderen en uitvoeren kunnen navertellen. Ik gebruik in deze les zes instructies: `LAAD n` (zet een getal in het rekenvakje), `HAAL a` (zet de inhoud van vakje a in het rekenvakje), `TEL n`, `AFTREK n`, `BEWAAR a` (zet het rekenvakje in vakje a) en `TOON a` (laat vakje a zien). Heet in E1.3 iets anders of heeft de machine andere instructies, pas dan de namen op slide 7 en 16 en in het werkblad aan; de redenering blijft hetzelfde. Ik neem ook aan dat E1.1 de lagen fysieke laag, logische laag en toepassingslaag heeft ingevoerd. Deze les gebruikt ze niet nieuw: de vertaler (compiler of interpreter) is zelf een programma in de logische laag.
+**Aansluiting op E1.1 tot en met E1.3.** E1.3 heeft de kleine machine met een accumulator A, een geheugen van cellen en de opdrachten LAAD, TEL, AFTREK, BEWAAR, SPRING en STOP; daar is het getal bij een opdracht altijd een celnummer (`LAAD 8` zet de inhoud van cel 8 in A). In deze les zijn twee dingen anders, en dat zeg ik hardop op slide 7. Eén: een `#` voor een getal betekent het getal zelf (`LAAD #3` zet 3 in A, `TEL #1` telt 1 op). Zonder `#` blijft het een celnummer, zoals in E1.3. Twee: `TOON a` laat een cel op het scherm zien. SPRING en STOP komen in deze les niet voor. De lagen uit E1.1 gebruik ik niet nieuw: de vertaler (compiler of interpreter) is zelf een programma in de logische laag, het besturingssysteem uit E1.4.
 
 ## Leerdoelen
 
@@ -70,7 +70,7 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 
 **Ontdekken (slide 3 tot en met 5, 9 minuten).** Het rollenspel, in groepjes van drie.
 
-1. Rollen: **programmeur** (heeft het programma), **vertaler** (heeft het vertaalblad met patronen en kaartjes) en **processor** (heeft een geheugenblaadje met vakje 0 en 1 en een rekenvakje, en voert alleen kaartjes uit). De processor snapt geen Python.
+1. Rollen: **programmeur** (heeft het programma), **vertaler** (heeft het vertaalblad met patronen en kaartjes) en **processor** (heeft een geheugenblaadje met cel 0 en 1 en een vakje A, en voert alleen kaartjes uit). De processor snapt geen Python.
 2. Het programma, drie regels met een vergeten haakje in regel 3:
 
 ```python
@@ -79,7 +79,7 @@ b = a + 1
 print(b
 ```
 
-3. **Ronde 1 (3 minuten), de vertaler naast de processor.** De programmeur geeft één regel tegelijk. De vertaler zoekt het patroon op, schrijft de kaartjes en geeft ze één voor één aan de processor, die uitvoert en bijhoudt. Dan de volgende regel. Bij regel 3 vindt de vertaler geen patroon. De processor heeft dan al vakje 0 en 1 gevuld, maar er is niets getoond. De groepjes turven hoeveel regels er zijn vertaald (3, de derde is mislukt).
+3. **Ronde 1 (3 minuten), de vertaler naast de processor.** De programmeur geeft één regel tegelijk. De vertaler zoekt het patroon op, schrijft de kaartjes en geeft ze één voor één aan de processor, die uitvoert en bijhoudt. Dan de volgende regel. Bij regel 3 vindt de vertaler geen patroon. De processor heeft dan al cel 0 en 1 gevuld, maar er is niets getoond. De groepjes turven hoeveel regels er zijn vertaald (3, de derde is mislukt).
 4. **Ronde 2 (4 minuten), eerst alles vertalen.** Zelfde programma. De vertaler vertaalt alle regels vooraf op een strook papier en loopt bij regel 3 vast. De programmeur herstelt het haakje, de vertaler maakt de strook af. De processor krijgt de strook en voert hem twee keer uit (geheugenblaadje tussendoor wissen). Hij heeft de vertaler niet meer nodig; die zit achterover. De groepjes turven: 3 vertaalde regels.
 5. **Nabespreking (slide 5).** "Wat was het verschil?" Verwacht: de fout was in ronde 2 eerder te zien, er was nog niets uitgevoerd; de vertaler hoefde één keer te werken. Dan: "Stel dat het programma duizend keer moet draaien: wat is dan handiger?"
 
@@ -119,12 +119,12 @@ Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Draait machinecode ook op een andere soort processor? | D (nee, de broncode moet opnieuw vertaald) | 1 | Slide 7 nog een keer, bij elke klik vragen: voor welke processor? |
 | 2 | 12 | Regel 3 heeft een fout. Waar zie je die vóór de eerste regel draait? | A (bij de compiler) | 2 | Slide 9 nog een keer, tel mee hoeveel regels de interpreter al heeft uitgevoerd |
-| 3 | 14 | Python ziet fouten voordat regel 1 draait. Wat volgt? | B (eerst alles vertalen, dan uitvoeren) | 3 | Demo van slide 13 herhalen en vragen: wat is vertaald, wat is uitgevoerd? |
+| 3 | 14 | Wat doet Python met je tekst voordat regel 1 draait? | B (eerst alles vertalen, dan uitvoeren) | 3 | Demo van slide 13 herhalen en vragen: wat is vertaald, wat is uitgevoerd? |
 | 4 | 16 | `x = 9 - 4`, `y = x + 1`, `print(y)`: wat laat `TOON 1` zien? | 6 | 1 en 2 | Regel 2 nog eens hardop, dan pas opdracht 1b |
 
 **Begeleide inoefening (slide 16, 5 minuten), werkblad opdracht 1a.**
 
-- Ik doe regel 1: "x = 9 - 4. Eerst LAAD 9, dan AFTREK 4, dan BEWAAR 0, want x is vakje 0."
+- Ik doe regel 1: "x = 9 - 4. Eerst LAAD #9, dan AFTREK #4, dan BEWAAR 0, want x is cel 0. Het getal krijgt een hekje, de 0 is een celnummer."
 - Wij doen regel 2: de klas zegt voor, ik schrijf.
 - Jij doet regel 3 en de uitvoering op het wisbordje: wat laat `TOON 1` zien? Daarna klik ik het antwoord.
 - Als koppeling naar doel 2: "Het programma draait 10 keer. Hoeveel regels vertaalt de interpreter? En de compiler?" (30 en 3)
@@ -134,7 +134,7 @@ Wat de foute antwoorden betekenen:
 - Moment 1, antwoord A: denkt dat machinecode universeel is; B: verwart geheugen met instructies (E1.2); C: heeft deels gelijk (een ander besturingssysteem eist ook een ander formaat), maar de processor is de eerste voorwaarde.
 - Moment 2, antwoord B: draait het om; de interpreter had regel 1 en 2 al uitgevoerd. Antwoord C: kijkt niet naar het moment van vertalen. Antwoord D: denkt dat fouten pas bij het draaien zichtbaar zijn.
 - Moment 3, antwoord A: vergeet dat een interpreter de bytecode nog moet uitvoeren, er komt geen machinecode voor de processor uit. Antwoord C: past niet bij wat de demo liet zien. Antwoord D: denkt dat Python direct op de processor draait.
-- Moment 4, antwoord 5: de leerling toont vakje 0 in plaats van vakje 1, of vergeet `TEL 1`. Antwoord 4: de leerling begint met x = 5 en vergeet de laatste optelling te onthouden. Bij antwoord 9 of 8: AFTREK en TEL door elkaar.
+- Moment 4, antwoord 5: de leerling toont cel 0 in plaats van cel 1, of vergeet `TEL #1`. Antwoord 4: de leerling begint met x = 5 en vergeet de laatste optelling te onthouden. Bij antwoord 9 of 8: AFTREK en TEL door elkaar.
 
 ## Zelfstandig werken
 
@@ -146,12 +146,12 @@ Wat de foute antwoorden betekenen:
 | 1c | Terugvertalen: van kaartjes naar Python | extra | extra | 3 |
 | 2 | Tellen: hoeveel regels vertalen interpreter en compiler? | in de les | in de les | 3 |
 | 3 | Een vertaalwijze kiezen en beargumenteren | in de les | in de les | havo 4, vwo 3 |
-| 4 | Bytecode lezen en waarom Python dat doet | extra | in de les | 5 |
+| 4 | Bytecode lezen en waarom Python dat doet (vwo: a tot en met c in de les, d thuis) | extra | in de les | 5 |
 | 5 | `dis` en de twee foutbestanden zelf uitproberen (computer) | huiswerk | huiswerk | 10 (thuis) |
 
 Telt per route: havo 4 + 3 + 4 = 11 minuten; vwo 3 + 3 + 5 = 11 minuten.
 
-**Huiswerk:** havo opdracht 5 (ongeveer 10 minuten, computer nodig, plus wat in de les niet af kwam); vwo opdracht 5 en wat van opdracht 4 niet af is (ongeveer 15 minuten).
+**Huiswerk:** havo opdracht 5 (ongeveer 10 minuten, computer nodig, plus wat in de les niet af kwam); vwo opdracht 5, 4d en wat van opdracht 4 niet af is (ongeveer 15 minuten).
 
 ## Afsluiting (exit-ticket)
 
@@ -189,18 +189,18 @@ Slide 19 is de vooruitblik: de volgende les gaat over wat er gebeurt als een ber
 - Deck: `slides.md` in deze map (`npm run les -- E1.5` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Per groepje van drie: het vertaalblad hieronder, een geheugenblaadje (twee vakjes en een rekenvakje), strookjes papier voor de kaartjes en het programma van drie regels.
+- Per groepje van drie: het vertaalblad hieronder, een geheugenblaadje (twee cellen en een vakje A), strookjes papier voor de kaartjes en het programma van drie regels.
 
 | Python | Kaartjes |
 | --- | --- |
-| `x = n + m` (twee getallen) | LAAD n, TEL m, BEWAAR (vakje van x) |
-| `x = n - m` | LAAD n, AFTREK m, BEWAAR (vakje van x) |
-| `y = x + n` (variabele plus getal) | HAAL (vakje van x), TEL n, BEWAAR (vakje van y) |
-| `y = x - n` | HAAL (vakje van x), AFTREK n, BEWAAR (vakje van y) |
-| `print(x)` | TOON (vakje van x) |
+| `x = n + m` (twee getallen) | LAAD #n, TEL #m, BEWAAR (cel van x) |
+| `x = n - m` | LAAD #n, AFTREK #m, BEWAAR (cel van x) |
+| `y = x + n` (variabele plus getal) | LAAD (cel van x), TEL #n, BEWAAR (cel van y) |
+| `y = x - n` | LAAD (cel van x), AFTREK #n, BEWAAR (cel van y) |
+| `print(x)` | TOON (cel van x) |
 
-  In het spel is `a` vakje 0 en `b` vakje 1. In de slides en op het werkblad is `x` of `p` vakje 0 en `y` of `q` vakje 1.
+  In het spel is `a` cel 0 en `b` cel 1. In de slides en op het werkblad is `x` of `p` cel 0 en `y` of `q` cel 1.
 - Voor de demo op slide 13: Python 3.11 of nieuwer met de module `dis` (zit in Python), een bestand met drie regels en een bestand met de variant `pritn`. Controleer vooraf dat de computer de uitvoer van `dis.dis` goed laat zien (Thonny toont die in de Shell).
-- Wat verschilt per Python-versie. De melding `SyntaxError: '(' was never closed` staat in 3.10 en nieuwer; in 3.9 en ouder staat er `SyntaxError: unexpected EOF while parsing`. De `NameError: name 'pritn' is not defined. Did you mean: 'print'?` heeft de suggestie vanaf 3.10. De uitvoer van `dis.dis` verschilt per versie (3.11 en 3.12 hebben op elke regel ook een positie en een `RESUME`, 3.13 voegt twee `LOAD_FAST`-instructies soms samen); de ingekorte vier instructies van `b = a + 1` zijn in 3.11, 3.12 en 3.13 gelijk. Gecontroleerd met Python 3.11, 3.12 en 3.13.
+- Wat verschilt per Python-versie. De melding `SyntaxError: '(' was never closed` staat in 3.10 en nieuwer; in 3.9 en ouder staat er `SyntaxError: unexpected EOF while parsing`. De `NameError: name 'pritn' is not defined. Did you mean: 'print'?` heeft de suggestie vanaf 3.10. De uitvoer van `dis.dis` verschilt per versie (3.11 en 3.12 tonen links ook de positie 0, 2, 4, 6, 10, 12, 14; 3.13 laat die weg; alle drie beginnen met `RESUME`, en 3.13 voegt twee opeenvolgende `LOAD_FAST`-instructies soms samen tot `LOAD_FAST_LOAD_FAST`); de ingekorte vier instructies van `b = a + 1` zijn in 3.11, 3.12 en 3.13 gelijk. Gecontroleerd met Python 3.11, 3.12 en 3.13 (7 december 2026).
 - Feiten voor de docent: C, C++ en Rust worden meestal gecompileerd naar machinecode; Java vertaalt naar bytecode voor de Java Virtual Machine; telefoons hebben meestal een ARM-processor, oudere laptops en veel desktops een x86-64-processor, nieuwere Macs ook ARM. nakijken: of het schoolnetwerk een van deze voorbeelden in de les nuttig maakt (Thonny op school is meestal CPython).
 - Slide 7, 9, 10 en 13 zijn click-driven (`<Vertaal>` en `<Vertaling>`): klik in het venster dat de klas ziet; terug en springen werkt.

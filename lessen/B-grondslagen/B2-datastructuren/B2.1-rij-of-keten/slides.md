@@ -203,7 +203,7 @@ clicks: 2
 
 # In Python is een wijzer een vakjesnummer
 
-```python {all|1-6|8-12}{lines:true}
+```python {all|1-7|8-12}{lines:true}
 geheugen = [
     {"naam": "Sam",  "volgende": 2},
     {"naam": "Daan", "volgende": 3},
@@ -220,7 +220,7 @@ def pak(geheugen, kop, index):
 
 <!--
 UITLEG stap 2 (0:22 tot 0:25). Eén nieuw idee: hoe je een keten in Python namaakt, zonder klassen. De lijst geheugen is het geheugen: elk vakje is een knoop.
-Klik 1 (regel 1 tot 6): "Sam staat in vakje 0, en zijn wijzer is 2. Kijk in vakje 2: Noor. Noor wijst naar 1: Daan. Daan wijst naar 3: Eva. Eva wijst naar None: het einde." Teken de pijlen mee op het bord. De volgorde in de keten is niet de volgorde in het geheugen.
+Klik 1 (regel 1 tot 7): "Sam staat in vakje 0, en zijn wijzer is 2. Kijk in vakje 2: Noor. Noor wijst naar 1: Daan. Daan wijst naar 3: Eva. Eva wijst naar None: het einde." Teken de pijlen mee op het bord. De volgorde in de keten is niet de volgorde in het geheugen.
 Klik 2 (regel 8 tot 12): "pak loopt index keer één wijzer langs. pak(geheugen, 0, 3) begint bij vakje 0, gaat naar 2, naar 1, naar 3. Daar staat Eva."
 Vraag mondeling: "Wat geeft pak(geheugen, 0, 2)?" Daan. Dat is een mondelinge vraag, geen controlemoment: antwoord Daan.
 Dit is een model, geen echte Python-keten: Python heeft zelf geen gekoppelde lijst. Voor vwo: wie D1.26 heeft gehad, kan dit ook als klasse Knoop (werkblad opdracht 5c).
@@ -289,9 +289,9 @@ clicks: 1
 
 Keten: `kop → Sam → Noor → Daan → Eva → Lars`
 
-- 1a Index 3 opvragen: hoeveel stappen?
-- 1b Yara voorin: hoeveel stappen, rij en keten?
-- 1c Mo achteraan: hoeveel stappen, rij en keten?
+- 1a Index 3 opvragen: rij en keten?
+- 1b Yara voorin: rij en keten?
+- 1c Mo achteraan: rij en keten?
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -329,15 +329,15 @@ Ik loop eerst langs de leerlingen die bij controle 2 of 3 twijfelden. Opdracht 4
 # Laat zien wat je meeneemt
 
 1. Teken Yara voorin: `kop → Sam → Noor`
-2. 500 namen, voorin invoegen: stappen in rij en keten?
-3. Index 300 opvragen: rij of keten, en waarom?
+2. Voorin invoegen bij 500 namen: rij en keten?
+3. Index 300 opvragen: rij of keten, waarom?
 
 Schrijf onderaan wat je nog niet snapt.
 
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Vraag 1 (doel 1): een nieuwe knoop Yara met een wijzer naar Sam, en de kop die naar Yara wijst. Sam en Noor veranderen niet.
-Vraag 2 (doel 2): rij 501 (500 verplaatsen en één neerzetten), keten 2. De leerling noemt beide.
+Vraag 2 (doel 2), voluit: hoeveel stappen kost een nieuwe naam voorin bij 500 namen, in de rij en in de keten? Rij 501 (500 verplaatsen en één neerzetten), keten 2. De leerling noemt beide.
 Vraag 3 (doel 3), er wordt nooit ingevoegd: de rij, want opvragen is één stap en in een keten zijn het er 301.
 Ik sorteer de briefjes na de les op vraag 2: wie 2 bij de rij schrijft, past de ketenregel toe op de rij, en wie 501 bij de keten schrijft, andersom.
 -->

@@ -141,7 +141,7 @@ CONTROLE 1 (0:17 tot 0:18), doel 1. Wisbordjes, tegelijk omhoog.
 Wie A kiest, denkt dat één processor twee dingen tegelijk kan: terug naar de slide met de beurten, klik 1 tot 3 nog een keer.
 Wie C kiest, verwart geheugen met processor (E1.2): het geheugen bewaart, de processor rekent.
 Wie D kiest, ziet dat er steeds maar één werkt, maar vergeet dat het wisselen heel snel gaat.
-Minder dan 80% goed: nog één keer de beurten laten zien met alleen Muziek en Chat.
+Minder dan 80% goed: slide 8 nog een keer, klik 1 tot 3; de klas zegt bij elke klik wie de processor heeft en wie wacht.
 -->
 
 ---
@@ -154,8 +154,8 @@ clicks: 4
 
 <!--
 UITLEG stap 2 (0:18 tot 0:20). Eén nieuw idee: eigen geheugen. Dit is wat de klas in ronde 2 zag.
-Klik 1 en 2: "Het besturingssysteem verdeelt de vakjes." Klik 3: voorspel eerst: "Wat doet het besturingssysteem als Spel in een vakje van Chat schrijft?" Dan pas klikken.
-Klik 4: het besturingssysteem stopt Spel, de vakjes zijn weer vrij. Chat merkt niets. Dit is waarom één programma dat crasht niet de hele computer meeneemt.
+Klik 1 en 2: "Het besturingssysteem verdeelt de vakjes: drie per programma, net als de beheerder in ronde 2." Klik 3: voorspel eerst: "Wat doet het besturingssysteem als Spel in een vakje van Chat schrijft?" Dan pas klikken.
+Klik 4: het besturingssysteem stopt Spel, de vakjes 7 tot 9 zijn weer vrij. Chat merkt niets. Dit is waarom één programma dat crasht niet de hele computer meeneemt.
 Nog niet erbij: virtueel geheugen, hoeveel geheugen een programma krijgt.
 -->
 

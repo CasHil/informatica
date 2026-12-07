@@ -7,7 +7,7 @@
 | **Eindtermen** | F3 (redeneren over de gevolgen van informatica voor persoonlijke vrijheid) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | F2.2 Aandacht, algoritmen en sociale media |
 | **Volgende les** | F3.2 Jouw rechten: de AVG |
 | **Voorkennis** | ding, gebeurtenis, gegeven en "een kaart per ding" ([C2.1](../../../C-informatie/C2-identificeren/C2.1-welke-gegevens-zitten-erin/lesplan.md)) |
@@ -107,13 +107,12 @@ Vier controlemomenten. Elk moment: iedereen antwoordt tegelijk op een wisbordje,
 
 Wat de foute antwoorden betekenen:
 
-- Moment 1, antwoord A of C: de leerling wijst een los gegeven aan, dat staat letterlijk in een laag.
-- Moment 1, antwoord D: de leerling ziet dat het uit de nachtkolom komt, maar mist dat het een zeker feit is en geen profiel. Dat verschil bespreken we bij het voordoen.
+- Moment 1, antwoord A, C of D: de leerling wijst een los gegeven aan, dat staat letterlijk in een laag (4 havo, zalf, uit om 12:30).
 - Moment 2, antwoord A: een onschuldig gevolg; de vraag ging over wat riskant kan zijn.
 - Moment 2, antwoord B of C: de leerling haalt gegevens erbij die niet in de kaart staan.
 - Moment 3, antwoord B: de leerling denkt dat "geen naam" hetzelfde is als "anoniem".
 - Moment 3, antwoord C of D: de leerling haalt beveiliging of politie erbij en bedoelt wie erbij mag, niet wat erin zit.
-- Moment 4, antwoord 1 of 2: de leerling noemt iets onzeker omdat hij het niet kan controleren, niet omdat het weinig bewijs heeft.
+- Moment 4, antwoord 1 of 2: de leerling noemt iets onzeker omdat hij het niet kan controleren, niet omdat het weinig bewijs heeft (een vaste tijd elke werkdag is veel bewijs).
 
 ## Zelfstandig werken
 
@@ -139,7 +138,7 @@ Huiswerk: opdracht 5 voor iedereen, ongeveer 10 minuten, niet inleveren. Vwo ook
 3. Waarom is een nummer zonder naam niet altijd anoniem? (doel 3)
 4. Wat snap je nog niet helemaal?
 
-Ik sorteer de briefjes na de les op vraag 3. Bij veel foute antwoorden begin ik F3.2 met één extra voorbeeld.
+Ik sorteer de briefjes na de les op vraag 3. Bij veel foute antwoorden begin ik F3.2 met één extra voorbeeld. Op slide 16 staan de vragen korter; de volledige tekst staat hierboven en in de sprekersnotities.
 
 Slide 17 is de vooruitblik: mag een bedrijf dit allemaal zomaar? Dat is F3.2.
 

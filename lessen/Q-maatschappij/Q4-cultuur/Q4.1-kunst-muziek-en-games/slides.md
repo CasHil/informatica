@@ -1,0 +1,323 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "Q4.1 Kunst, muziek en games in een digitale wereld"
+info: Informatica havo/vwo, keuzethema Q Maatschappij, subdomein Q4 Cultuur.
+layout: cover
+transition: fade
+---
+
+# Wie bepaalt wat we mooi vinden?
+
+Kunst, muziek en games
+
+<!--
+Les Q4.1. Vorige les: Q3.2 (onderzoek: werkt deze maatregel?). Volgende les: Q4.2 (eindopdracht: een onderbouwd standpunt). Kern: F2.2 (aandacht en algoritmen).
+Klaarleggen: wisbordjes en stiften, werkblad Q4.1 (één per leerling, met de zes stellingen), exit-tickets, mijn lijst om mijlpaal 1 af te tekenen. Geen computer nodig. Alle nummers, apps en personen zijn verzonnen.
+Deze les opent het eindopdracht-traject van thema Q: in het laatste deel kiezen de leerlingen hun stelling (mijlpaal 1). Q4.2 sluit het thema af.
+-->
+
+---
+clicks: 1
+---
+
+# Waar stuurt een gratis app vaak op?
+
+Uit F2.2. Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Het aantal vrienden', 'De kijktijd', 'Het aantal foto’s', 'De snelheid van de app']" :goed="1" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit F2.2. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed is B. Wie A of C kiest, noemt iets wat een app laat zien, niet iets waar hij op stuurt. Wie D kiest, noemt kwaliteit, geen doel.
+Brug: "Een feed stuurt op kijktijd. Vandaag gaat het over muziek, kunst en games: wat doet zo'n lijst met wat mensen maken en kiezen?" Eén antwoord, niet uitwerken.
+-->
+
+---
+layout: statement
+---
+
+# Acht nummers, even goed. Veertig luisteraars.
+
+Wat denk je dat het populairste nummer krijgt?
+
+<!--
+ONTDEKKEN (0:03 tot 0:05). De nummers bestaan niet. Veertig luisteraars kiezen na elkaar één nummer; alle acht zijn even goed. Eerst voorspellen, op het wisbordje, twee keer:
+Voorspelling 1: ze zien niet wat anderen kiezen. Hoeveel luisteraars (van de veertig) krijgt het populairste nummer? Een getal van 1 tot 40. Gemiddeld per nummer is het 5.
+Voorspelling 2: ze zien wel hoeveel luisteraars elk nummer al heeft. Hoeveel krijgt het populairste nummer dan?
+Ik tel de getallen op het bord (twee kolommen). Nog niet klikken, nog niets zeggen over de uitkomst.
+-->
+
+---
+
+# Wat doen luisteraars als ze de tellers zien?
+
+<Hitlijst />
+
+<!--
+ONTDEKKEN (0:05 tot 0:11). Bedien deze slide in het venster dat de klas ziet. Het is een model: een luisteraar kiest een nummer, en bij "met zicht" is de kans op een nummer groter naarmate het al meer luisteraars heeft.
+Eerst de knop "Zonder te zien wat anderen kiezen": wereld 1 (het populairste nummer krijgt 7). "Nog een wereld": wereld 2 geeft 7, wereld 3 geeft 8. Geen nummer is duidelijk de baas. Vergelijk met de voorspellingen.
+Dan "Met zicht op de tellers": wereld 1 (het populairste nummer krijgt 14, nummer 7), wereld 2 (15, nummer 3), wereld 3 (14, nummer 2). Elke wereld krijgt een andere winnaar, met veel meer luisteraars, en andere nummers krijgen niets.
+Vragen die helpen: "Welk nummer won? Was dat het beste? Waarom dit nummer en niet het andere?" en "Wat gebeurt er met nummer 6 in wereld 2?" (nul luisteraars).
+Mijn controle met python3: gemiddeld over 40.000 werelden krijgt de winnaar zonder zicht 8,4 luisteraars en met zicht 14,4. Het verschil tussen de winnaar en het gemiddelde (5) is dus ook zonder zicht al groot: toeval.
+Ik zeg tot de volgende slide niets over "populair wordt populairder".
+-->
+
+---
+layout: statement
+---
+
+# Populair wordt populairder
+
+Een nummer dat gezien wordt, wordt gekozen.
+
+<!--
+ONTDEKKEN, de naam (0:11 tot 0:12). De klas heeft het zelf gezien: bij gelijke nummers kiest een winnaar zich los zodra mensen elkaars keuzes zien, en elke wereld heeft een andere winnaar. Dat is de ontdekking.
+Een zin voor mijzelf: dit is het idee van het MusicLab-experiment van Salganik, Dodds en Watts (Science, 2006): ruim 14.000 deelnemers, 48 onbekende nummers, meerdere gescheiden werelden; in de werelden waar je zag wat anderen downloadden, was de ongelijkheid groter en was het minder voorspelbaar welk nummer won. nakijken: tijdschrift, jaar en getallen. In de echte wereld speelt kwaliteit ook mee; dit is een model, geen meting.
+Zeg: "Dat is een model: het bewijst niet dat het zo gaat, het laat zien wat er kan gebeuren. Dat weet je sinds Q3.2: een voorbeeld of model laat zien wat kan gebeuren, het meet niet hoe het echt gaat."
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Zeggen waar techniek ingrijpt: maken, verspreiden, kiezen
+- Uitleggen waarom populair populairder wordt
+- Een effect afwegen: erbij, weg, voor wie
+
+</Stagger>
+
+<!--
+DOELEN (0:12 tot 0:13). Eén klik per doel. Ze komen na de ontdekking, anders verklap ik de lus.
+Doel 1: controle 1 en exit-ticket vraag 1. Doel 2: controle 2 en exit-ticket vraag 2. Doel 3: controle 3 en 4 en exit-ticket vraag 3.
+Waarom dit ertoe doet: wat we mooi vinden, spelen en luisteren, wordt mede bepaald door lijsten en aanbevelingen. Wie dat kan uitleggen, kan er een standpunt over innemen. En dat doe je in Q4.2: de eindopdracht van dit thema.
+-->
+
+---
+clicks: 3
+---
+
+# Techniek grijpt op drie plekken in
+
+<div class="pl">
+<div v-click="1" class="pl-rij"><b>Maken</b><span>wie en hoe iets gemaakt wordt</span><i>een nummer in een uur, een beeld uit een tekstregel, een eigen level</i></div>
+<div v-click="2" class="pl-rij"><b>Verspreiden</b><span>hoe het bij mensen komt</span><i>streaming, een app store, een portfolio online</i></div>
+<div v-click="3" class="pl-rij"><b>Kiezen</b><span>wat jij te zien en horen krijgt</span><i>hitlijsten, aanbevelingen, “nieuw voor jou”</i></div>
+</div>
+
+<style>
+.pl { display: flex; flex-direction: column; gap: 14px; margin-top: 8px; }
+.pl-rij { display: grid; grid-template-columns: 190px 1fr; gap: 4px 22px; background: #EDE5D0; border-radius: var(--r-sm); padding: 14px 20px; align-items: baseline; }
+.pl-rij b { font-size: 30px; color: var(--c-forest); grid-row: span 2; }
+.pl-rij span { font-size: 22px; color: var(--c-moss); font-weight: 700; }
+.pl-rij i { font-size: 24px; font-style: normal; line-height: 1.2; }
+</style>
+
+<!--
+UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: techniek grijpt op drie plekken in cultuur in. Voorspel eerst: "Noem een manier waarop techniek muziek verandert." Ik sorteer drie antwoorden bij de drie plekken, daarna klik ik.
+Klik 1: maken. Muziek: iedereen kan met een laptop een nummer maken. Kunst: beeldgeneratoren maken een beeld uit een tekstregel. Games: gratis programma's om een spel te bouwen, spelers die levels of aanpassingen (mods) maken.
+Klik 2: verspreiden. Muziek: streaming. Kunst: een portfolio of een social feed. Games: een app store of een platform met eigen winkels. Het verschil met kiezen: verspreiden gaat over of het werk bij mensen kán komen, kiezen over wat zij te zien krijgen.
+Klik 3: kiezen. Dat is waar de hitlijst van daarnet zit. Elke plek heeft winnaars en verliezers; dat komt bij stap 3.
+Wat er niet bij komt: de volledige geschiedenis (cd, radio, platenlabels), auteursrecht (Q2.1). Zeg: "Dat is een andere les."
+-->
+
+---
+clicks: 1
+---
+
+# Iemand maakt in een uur een nummer. Waar grijpt techniek in?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Maken', 'Verspreiden', 'Kiezen', 'Geen van de drie']" :goed="0" />
+
+<!--
+CONTROLE 1 (0:16 tot 0:18), doel 1. Wisbordjes, tegelijk omhoog.
+Goed is A: het gaat over hoe snel en door wie iets wordt gemaakt. Wie B kiest, denkt aan "het nummer komt online": dat is verspreiden, maar de vraag gaat over het maken. Wie C kiest, denkt aan aanbevelingen: die komen later. Wie D kiest, ziet de drie plekken niet.
+Minder dan 80% goed: slide 7 opnieuw en een extra voorbeeld: "De app toont je elke dag nieuwe nummers" (kiezen).
+-->
+
+---
+clicks: 4
+---
+
+# Waarom wordt populair populairder?
+
+<Lus />
+
+<!--
+UITLEG stap 2 en VOORDOEN (0:18 tot 0:23). Eén nieuw idee: populair wordt populairder is een lus (F2.2: lus, doel). Eén klik per denkstap. Vaste zinnen: "Wat gebeurt er eerst?" "Wat betekent dat voor de volgende?" "Waar komt het terug?"
+Klik 0: "Een nummer krijgt luisteraars. Eén is genoeg om te beginnen."
+Klik 1: "Wat betekent dat voor de lijst? Het stijgt in de lijst: tellers tellen luisteraars."
+Klik 2: "En wat betekent dat voor de volgende luisteraar? Meer mensen zien het. Dat is de plek waar zicht erbij komt."
+Klik 3: "Waar komt het terug? Meer mensen zien het, dus meer mensen kiezen het. Het krijgt nog meer luisteraars. Dat is de lus: de uitkomst is weer de eerste stap. Het gaat steeds sneller."
+Klik 4: "En nu de andere kant: een nummer met weinig luisteraars zakt, niemand ziet het, het krijgt nog minder luisteraars. Dat is wat nummer 6 in wereld 2 overkwam. Het nummer was even goed."
+Benoem: de lus is niet "slecht" of "goed". Hij is een eigenschap van lijsten waarin iedereen de tellers ziet. Vanaf klik 3 zegt de klas de drie zinnen zelf.
+-->
+
+---
+clicks: 1
+---
+
+# Met zicht op de tellers: wat klopt?
+
+Acht even goede nummers. Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Het beste nummer wint altijd', 'Het eerste nummer wint altijd', 'Elke wereld krijgt een andere winnaar', 'Alle nummers krijgen evenveel']" :goed="2" />
+
+<!--
+CONTROLE 2 (0:23 tot 0:25), doel 2. Wisbordjes, tegelijk omhoog.
+Goed is C. Wie A kiest, denkt dat kwaliteit het altijd wint; hier zijn de nummers even goed, en in echte lijsten speelt kwaliteit mee, maar niet alleen. Wie B kiest, denkt dat de volgorde beslist; de eerste luisteraar heeft er invloed op, maar niet het eerste nummer. Wie D kiest, ziet de lus niet.
+Minder dan 80% goed: terug naar slide 4, "met zicht", wereld 1 tot 3: wie won, en kwam dat door het nummer?
+Daarna: "Wat betekent dit voor een maker die een nieuw nummer uitbrengt?" (hij heeft vroege luisteraars nodig). Dat is een effect voor een groep: bij stap 3 vragen we: voor wie?
+-->
+
+---
+clicks: 3
+---
+
+# Drie vragen bij een effect op cultuur
+
+<div class="af">
+<div v-click="1" class="af-rij"><b>Wat komt erbij?</b><span>bijna alle muziek altijd binnen handbereik</span></div>
+<div v-click="2" class="af-rij"><b>Wat verdwijnt?</b><span>de plaat of cd die je koopt en bezit</span></div>
+<div v-click="3" class="af-rij af-nu"><b>Voor wie?</b><span>luisteraars krijgen keus, nieuwe makers moeten opvallen</span></div>
+</div>
+
+<style>
+.af { display: flex; flex-direction: column; gap: 14px; margin-top: 8px; }
+.af-rij { display: grid; grid-template-columns: 300px 1fr; gap: 22px; background: #EDE5D0; border-radius: var(--r-sm); padding: 16px 22px; align-items: baseline; }
+.af-rij b { font-size: 28px; color: var(--c-forest); }
+.af-rij span { font-size: 24px; line-height: 1.2; }
+.af-nu { background: var(--c-sunflower); color: var(--c-ink); }
+</style>
+
+<!--
+UITLEG stap 3 en VOORDOEN (0:25 tot 0:29). Eén nieuw idee: bij een effect op cultuur vraag je drie dingen; het derde, "voor wie", laat zien dat het effect verschilt per groep. Voorbeeld: streaming. Vaste zinnen: "Wat komt erbij?" "Wat verdwijnt?" "Voor wie is dat zo?"
+Klik 1: "Wat komt erbij? Bijna alle muziek, altijd, in één app."
+Klik 2: "Wat verdwijnt? Iets wat je koopt en bezit: de plaat of de cd. Dat is een verandering, geen oordeel: sommigen missen het, anderen niet."
+Klik 3: "Voor wie? Luisteraars krijgen veel meer keus. Makers van nieuwe muziek moeten opvallen in een lijst, en daar werkt populair-wordt-populairder tegen hen. Zie je dat het derde antwoord verschilt per groep? Daarom is het geen 'goed' of 'slecht', het is een afweging."
+Achtergrond voor mijzelf: wat artiesten per beluisterd nummer verdienen verschilt per dienst en per afspraak. nakijken: noem geen bedragen. Wat er niet bij komt: een oordeel of een totaalbalans; die schrijft de leerling zelf in Q4.2.
+-->
+
+---
+clicks: 1
+---
+
+# Welke zin onderbouwt zijn bewering?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Streaming is slecht voor muziek', 'Iedereen weet dat streaming slecht is', 'Muziek was vroeger beter', 'Nieuwe makers vallen minder op, want de populairste nummers krijgen de meeste luisteraars']" :goed="3" />
+
+<!--
+CONTROLE 3 (0:29 tot 0:31), doel 3. Wisbordjes, tegelijk omhoog.
+Goed is D: een bewering met een reden ("want") die je kunt nakijken (en die in de lus zat). Wie A kiest, geeft een mening zonder reden. Wie B kiest, verwijst naar "iedereen" (geen bewijs). Wie C kiest, geeft een vroeger-was-beter: dat is een mening over smaak.
+Minder dan 80% goed: vraag bij elke zin: "Waarom?" Een bewering krijgt pas kracht als er een reden bij staat die een ander kan nakijken. Dat is wat de eindopdracht vraagt.
+-->
+
+---
+clicks: 3
+---
+
+# Samen: een beeld uit een tekstregel
+
+Een beeldgenerator maakt in seconden een beeld. Drie vragen, drie klikken.
+
+<div class="bg">
+<div v-click="1" class="bg-rij"><b>Ik doe</b><span>Wat komt erbij?</span></div>
+<div v-click="2" class="bg-rij"><b>Wij doen</b><span>Wat verdwijnt?</span></div>
+<div v-click="3" class="bg-rij bg-nu"><b>Jij doet</b><span>Voor wie? Schrijf op je wisbordje.</span></div>
+</div>
+
+<style>
+.bg { display: flex; flex-direction: column; gap: 10px; margin-top: 10px; }
+.bg-rij { display: grid; grid-template-columns: 190px 1fr; gap: 18px; background: #EDE5D0; border-radius: var(--r-sm); padding: 12px 20px; font-size: 24px; align-items: baseline; }
+.bg-rij b { font-size: 26px; color: var(--c-forest); }
+.bg-nu { background: var(--c-sunflower); color: var(--c-ink); }
+</style>
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 4 (0:31 tot 0:36), doel 3. Werkblad opdracht 2. Ik doe, wij doen, jij doet.
+Klik 1, ik doe: "Wat komt erbij? Iedereen kan in seconden een beeld maken, ook wie niet kan tekenen." Klik 2, wij doen: "Wat verdwijnt?" Een tweetal zegt het: opdrachten voor wie beelden tekent (dat is een verwachting, geen feit: zeg dat); het idee dat een beeld handwerk is; de tijd die het maken kost. Klik 3, jij doet: "Voor wie?" Wisbordje, tegelijk omhoog.
+Goede antwoorden: wie niet kan tekenen (wint), kleine makers van een spel (winnen), illustratoren (kunnen werk verliezen), mensen die een stijl hebben (wiens werk gebruikt kan zijn). Geen antwoord: "iedereen" (dat is geen groep). Vraag: "Voor wie niet?"
+Achtergrond voor mijzelf: er zijn rechtszaken en discussies over beeldgeneratoren en auteursrecht (Q2.1 gaat over auteursrecht en licenties). nakijken: noem geen uitspraken uit mijn hoofd; zeg dat de rechter hier nog over beslist.
+Minder dan 80% goed: opdracht 2c klassikaal, en het zelfstandig werken korter. Bij "iedereen": "Wie wint? Wie verliest?"
+-->
+
+---
+
+# Zo loopt de eindopdracht
+
+<Planning :nu="1" />
+
+<!--
+UITLEG eindopdracht (0:36 tot 0:37). Deze slide staat stil. Q4.2 is de eindopdracht van thema Q: een onderbouwd standpunt, een brief van ongeveer een kantje. Vandaag mijlpaal 1: een stelling, de invalshoeken en de kernvraag. Thuis mijlpaal 2: per invalshoek een feit met bron en jaar. In Q4.2 schrijft ieder zijn standpunt (mijlpaal 3 en 4). Ik teken mijlpaal 1 af terwijl jullie werken; mijlpaal 2 controleer ik aan het begin van Q4.2. Het beoordelingsmodel (rubric) krijgen jullie bij Q4.2.
+Havo: drie invalshoeken. Vwo: vier.
+-->
+
+---
+
+# Kies je stelling
+
+| | Stelling | Past bij |
+| --- | --- | --- |
+| a | Aanbevelingen maken onze smaak armer | cultuur, privacy |
+| b | Apps horen standaard niets te delen | privacy, recht |
+| c | AI-beelden schaden kunstenaars meer dan ze helpen | cultuur, recht |
+| d | Loot boxes verbieden voor jongeren onder 18 | recht, cultuur |
+| e | Scholen mogen gezichtsherkenning gebruiken | privacy, recht |
+| f | Streamingdiensten moeten kleine artiesten meer betalen | cultuur, maatschappij |
+
+<!--
+ZELFSTANDIG WERKEN, deel 1 (0:37 tot 0:38). De zes stellingen staan ook op het werkblad (opdracht 3). Ik leg uit dat elke stelling meerdere invalshoeken heeft: maatschappij (wie wint en verliest en de keten met "dus", wat gebeurt er over tien jaar, Q1), recht (wat mag, is er toestemming, wie betaalt schade, Q2), privacy (welk gegeven, welke maatregel, wat is het gat, Q3) en cultuur (wat komt erbij, wat verdwijnt, voor wie, Q4). De kolom "past bij" is een tip, geen voorschrift.
+De stelling is een keuze: je neemt een standpunt in (voor of tegen), en je mag van mening veranderen als je ontdekt dat het bewijs anders wijst. Havo: drie invalshoeken, vwo: vier.
+Loot boxes (stelling d): in Nederland en België is hier discussie en soms wetgeving over. nakijken: de stand van zaken per land en de regels als een leerling dit kiest; zoek het op bij rijksoverheid.nl en laat de leerling bronnen met jaar noteren.
+-->
+
+---
+
+# Nu jij: kies en schrijf op het werkblad
+
+- Kies een stelling en een standpunt
+- Kies de invalshoeken: havo drie, vwo vier
+- Schrijf je kernvraag en één bewering met reden
+
+<Timer :minuten="8" />
+
+<!--
+ZELFSTANDIG WERKEN, deel 2 (0:38 tot 0:46). Alleen starten als controle 3 en 4 goed gingen. Anders eerst opdracht 2c klassikaal en korter zelfstandig werken.
+Opdracht 3 op het werkblad. 8 minuten: stelling kiezen (1), standpunt voor of tegen (1), invalshoeken (2), kernvraag (2), eerste bewering met reden (2). Mijlpaal 1 teken ik af als alles erop staat. Ik loop langs wie klaar is en laat de bewering en de reden hardop voorlezen.
+Opdracht 4 is het huiswerk (mijlpaal 2): per invalshoek één feit met bron en jaar, ongeveer 20 minuten voor havo (drie invalshoeken) en ongeveer 25 voor vwo (vier). Bronnen: rijksoverheid.nl, autoriteitpersoonsgegevens.nl, een krant met datum. Wat niet af is, is huiswerk.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Maken, verspreiden of kiezen? Noem een voorbeeld
+2. Waarom wordt populair populairder?
+3. Streaming: wat erbij, wat weg, voor wie?
+4. Wat is je stelling?
+
+<!--
+EXIT-TICKET (0:46 tot 0:50). Briefje met naam, inleveren bij de deur. Vraag 1 (doel 1): elk voorbeeld bij de juiste plek (nummer in een uur = maken; streaming = verspreiden; aanbeveling = kiezen). Vraag 2 (doel 2): een lus: een nummer dat gezien wordt, wordt gekozen, en wordt dan nog zichtbaarder. Vraag 3 (doel 3): erbij (bijna alle muziek), weg (de cd of plaat), voor wie (luisteraars winnen keus; nieuwe makers moeten opvallen). Vraag 4: de stelling uit de lijst (a tot en met f) en voor of tegen.
+Ik sorteer de briefjes na de les op vraag 2 en 3 en kijk naar vraag 4: bij leerlingen die geen stelling hebben, praat ik in de pauze.
+-->
+
+---
+layout: end
+---
+
+# Wat zeg jij erover?
+
+Volgende les: eindopdracht
+
+<!--
+AFSLUITING. Vooruitblik op Q4.2: de eindopdracht, een onderbouwd standpunt. Ik breng mijn lijst met afgetekende mijlpalen mee; wie mijlpaal 1 nog niet heeft, tekent in de eerste minuten van Q4.2 af. Het beoordelingsmodel krijgen ze dan.
+-->

@@ -1,0 +1,310 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "G1.1 Hoe hard groeit het werk?"
+info: Informatica havo/vwo, keuzethema G Algoritmiek, berekenbaarheid en logica, subdomein G1 Complexiteit.
+layout: cover
+transition: fade
+---
+
+# Hoe hard groeit het werk?
+
+Complexiteit van algoritmen
+
+<!--
+Les G1.1, de eerste les van thema G. Vorige les: B1.7 (stappen tellen) en voor vwo B1.10. Volgende les: G1.2 Algoritmen vergelijken op groei.
+Klaarleggen: wisbordjes en stiften, werkblad G1.1 (één per leerling), exit-tickets, rekenmachines.
+-->
+
+---
+clicks: 1
+---
+
+# Bij n = 100 zijn het 10 000 stappen
+
+Een algoritme groeit kwadratisch en doet bij n = 100 ongeveer 10 000 stappen. Ongeveer hoeveel stappen bij n = 300?
+
+<Keuze :opties="['30 000', '60 000', '90 000', '900 000']" :goed="2" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit B1.7: kwadratisch betekent n keer zo groot, n² keer zo groot. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed: C. Drie keer zo breed en drie keer zo hoog is negen keer zoveel (de driehoek van B1.7).
+A: de leerling denkt lineair. B: de leerling telt 3 + 3 of rekent zes keer. D: een nul te veel.
+Vwo-leerlingen kennen ook O(n²) uit B1.10: "Wat zegt O(n²) hier?" Hoogstens ongeveer c keer n² stappen. Meer niet; vandaag komt de notatie niet terug.
+-->
+
+---
+layout: statement
+---
+
+# Hoeveel handdrukken? Hoeveel teams?
+
+n spelers. Iedereen schudt iedereen de hand. Een team is een groepje van 0 tot en met n spelers.
+
+<!--
+ONTDEKKEN (0:03 tot 0:06). Tweetallen, 3 minuten. Opdracht: "Neem n = 3: Sam, Noor en Daan. Tel de handdrukken. Schrijf alle teams op, ook het lege team en het team met allemaal." Daarna n = 4.
+Verwacht: n = 3 geeft 3 handdrukken en 8 teams (leeg, S, N, D, SN, SD, ND, SND). n = 4 geeft 6 en 16.
+Ik zeg nog niets over groei. Loop rond: wie telt teams systematisch? Vraag: "Hoe weet je dat je er geen mist?"
+-->
+
+---
+clicks: 5
+---
+
+# Wat valt op als er een speler bij komt?
+
+<TelDuo />
+
+<!--
+ONTDEKKEN (0:06 tot 0:10). Eén klik is één speler erbij, van n = 2 tot n = 7. Voor elke klik laat ik de klas eerst voorspellen: "Hoeveel handdrukken, hoeveel teams?" op het wisbordje, zonder dat ik ze nakijk.
+Handdrukken: 1, 3, 6, 10, 15, 21. Er komt steeds één meer bij dan de vorige keer. Teams: 4, 8, 16, 32, 64, 128. Steeds twee keer zoveel.
+Vraag aan de klas: "Waarom verdubbelt het aantal teams?" Antwoord: elk bestaand team kan de nieuwe speler wel of niet bevatten.
+Zeg het patroon in hun woorden na, maar nog zonder de woorden kwadratisch of exponentieel.
+-->
+
+---
+clicks: 4
+---
+
+# En bij n = 10? En bij n = 30?
+
+<Voorspel :rijen="[
+  { code: 'handdrukken, n = 10', uit: '45' },
+  { code: 'teams, n = 10', uit: '1024' },
+  { code: 'handdrukken, n = 30', uit: '435' },
+  { code: 'teams, n = 30', uit: '1 073 741 824' },
+]" :breed="400" />
+
+<style>
+:deep(.vs-rij) { grid-template-columns: var(--vs-breed) 36px 330px 1fr !important; }
+</style>
+
+<!--
+ONTDEKKEN (0:10 tot 0:12). Voor elke klik schrijft iedereen een getal op het wisbordje. Ik kijk niet na, ik laat ze gokken en klik dan.
+Verwacht: bij n = 10 zitten bijna alle gokken dicht bij 45 en 1024 of er ver onder. Bij n = 30 gokken de meesten teams te laag. Een klas heeft ongeveer 30 leerlingen: 435 handdrukken doe je in een pauze, een miljard teams niet.
+Vraag: "Stel dat een computer één team per seconde bekijkt. Hoe lang duurt het voor n = 30?" Meer dan 34 jaar. Houd de vraag open; slide 13 beantwoordt hem.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Het ene werk groeit rustig, het andere <Marker>ontploft</Marker>
+
+<!--
+ONTDEKKEN (0:12). De ontdekking in één zin. Nu krijgen beide soorten een naam. Dit is het thema van de komende lessen: welk werk is te hard voor een computer, ook de snelste?
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Uit een tabel zien hoe het werk groeit
+- Uitleggen wat complexiteit en exponentieel zijn
+- Bepalen of een algoritme haalbaar is
+
+</Stagger>
+
+<!--
+DOELEN (0:13). Waarom dit ertoe doet: voor elk programma dat met veel gegevens werkt, bepaalt de groei of het over een seconde klaar is of nooit. De komende lessen gaan over problemen waar dat echt misgaat.
+Controle: doel 1 bij controle 2 en 4, doel 2 bij controle 1 en het exit-ticket, doel 3 bij controle 3 en het exit-ticket.
+-->
+
+---
+layout: default
+---
+
+# Complexiteit is hoe het werk groeit met n
+
+Van een algoritme: hoe het aantal stappen in het ergste geval groeit als n groter wordt. Met n bedoelen we de omvang van de invoer.
+
+<!--
+UITLEG stap 1 (0:14 tot 0:16). Eén nieuw idee: het woord complexiteit. Het is geen nieuwe techniek: het is wat jullie in B1.7 deden, nu met een naam.
+Koppel aan de ontdekking: "Een algoritme dat alle paren langsloopt, doet n(n − 1)/2 stappen. Een algoritme dat alle teams langsloopt, doet 2ⁿ stappen. Dat zijn hun complexiteiten."
+Benoem: het gaat om het algoritme, niet om het probleem. Voor één probleem kunnen er snelle en trage algoritmen zijn (lineair en binair zoeken in B1.3). Of een probleem zelf moeilijk is, komt in G1.3.
+Waarom het ergste geval: zoals in B1.2, daar kun je op rekenen.
+-->
+
+---
+clicks: 2
+class: cols-2-slide
+---
+
+# Polynomiaal of exponentieel: dat is het verschil
+
+<div class="cols-2">
+<div v-click>
+
+**Polynomiaal**
+
+n, n², n³: n staat onderaan, de macht staat vast
+
+</div>
+<div v-click>
+
+**Exponentieel**
+
+2ⁿ: n staat in de macht
+
+</div>
+</div>
+
+<!--
+UITLEG stap 1 (0:16 tot 0:17). Eén klik per kolom. Polynomiaal: n tot een vaste macht (en sommen daarvan, zoals 3n² + 5n). Exponentieel: een vast getal, zoals 2, tot de macht n. Het verschil zit in waar n staat.
+Handdrukken is polynomiaal (kwadratisch), teams is exponentieel. Alle voorbeelden die je tot nu toe zag (lineair, kwadratisch, binair zoeken) zijn polynomiaal of beter.
+Vwo: dit zijn dezelfde twee soorten waar B1.10 de naam O(nᵏ) en O(2ⁿ) aan gaf. Benoem het even.
+Nog niet: n log n, n! en andere soorten. Die komen in G1.2 en G1.3.
+-->
+
+---
+clicks: 1
+---
+
+# Welke teller is exponentieel?
+
+<Keuze :opties="['n³', '2ⁿ', 'n(n − 1) / 2', '1000 n']" :goed="1" />
+
+<!--
+CONTROLE 1 (0:17 tot 0:18). Doel 2. Wisbordjes, tegelijk omhoog.
+Goed: B. Alleen bij 2ⁿ staat n in de macht.
+A: n³ heeft een macht, maar n staat onderaan: polynomiaal. C: kwadratisch, ook polynomiaal. D: een grote factor maakt het niet exponentieel, het blijft lineair.
+Minder dan 80% goed: slide 9 terug, en bij elke optie vragen: "Waar staat n?"
+-->
+
+---
+clicks: 3
+---
+
+# Twee proefjes laten de groei zien
+
+<Proefjes />
+
+<!--
+VOORDOEN (0:18 tot 0:24). Hardop denken, één klik per denkstap. Eerst voorspellen voor je klikt.
+Klik 0: "Vier geheime algoritmen. Ik weet alleen hoeveel stappen ze doen bij n = 10. Ik wil weten hoe het werk groeit. Ik doe twee proefjes. Proefje 1: n twee keer zo groot."
+Klik 1: "20 en dan 40. Ik deel elk nieuw getal door het oude. A: 100 gedeeld door 50 is 2, en 200 gedeeld door 100 ook 2. B: 4 en 4. C: 8 en 8. D: 1024, en dan 1 048 576. Dat is niet steeds dezelfde factor, hij wordt zelf steeds groter. Mijn regel: kijk of de factor gelijk blijft."
+Klik 2: "Proefje 2: n maar één erbij, 11. A: 55 gedeeld door 50 is 1,1. B: 1,21. C: 1,331. Een beetje meer. D: 2048 gedeeld door 1024 is precies 2. Eén erbij en het werk verdubbelt, bij elke n."
+Klik 3: "A, B en C: bij verdubbelen blijft de factor gelijk en één erbij valt mee. Polynomiaal. D: bij elke n erbij verdubbelt het werk. Exponentieel."
+Eerlijk zeggen: vier getallen bewijzen niets, ze laten een patroon zien dat bij de formule hoort. De formule bewijst het (vwo-opdracht 4).
+-->
+
+---
+clicks: 1
+---
+
+# Wat voor groei is Q?
+
+Algoritme Q doet 800, 1600 en 3200 stappen bij n = 10, 11 en 12.
+
+<Keuze :opties="['Lineair', 'Kwadratisch', 'Exponentieel', 'Kubisch']" :goed="2" />
+
+<!--
+CONTROLE 2 (0:24 tot 0:25). Doel 1. Wisbordjes.
+Goed: C. Elke n erbij is twee keer zoveel: proefje 2 met constante factor 2.
+A: de leerling ziet "twee keer zoveel" en denkt aan verdubbelen van n, niet aan één erbij. Vraag: "Wat is hier verdubbeld, n of de stappen?"
+B en D: de leerling raadt een polynomiale naam. Laat 800 × 2 × 2 × 2 doorrekenen tot n = 20.
+Minder dan 80% goed: slide 11 klik 2 terug en de twee proefjes naast elkaar zetten.
+-->
+
+---
+clicks: 7
+---
+
+# Wanneer is werk niet meer haalbaar?
+
+Haalbaar: klaar binnen een dag.
+
+<Tijdmuur />
+
+<!--
+UITLEG stap 3 (0:25 tot 0:30). Eén nieuw idee: haalbaar is klaar binnen een dag. Zeg het woord haalbaar hardop bij de gele lijn. De computer doet 1 miljard stappen per seconde. De as is logaritmisch: elk streepje is tien keer zoveel tijd. De gele lijn is één dag.
+Voor elke klik: "Haalt een balk de gele lijn? Welke?" Wijs aan. n = 10 tot 30: alles ver links. n = 40: 2ⁿ is 18 minuten. n = 50: 13 dagen, voorbij de dag. n = 60: 36 jaar. n = 80: 38 miljoen jaar. n = 100: ongeveer 2900 keer de leeftijd van het heelal.
+Terug naar slide 5: n = 30 spelers, een team per seconde: 34 jaar. Met een miljard teams per seconde duurt n = 30 maar ruim een seconde; n = 60 zou al 36 jaar duren.
+Zeg: n² en n³ blijven bij n = 100 hooguit een milliseconde. Een snellere computer verandert hier weinig aan: elk ding dat 1000 keer sneller is, geeft bij 2ⁿ maar 10 erbij (vwo kent dit uit B1.10; havo: zie opdracht 3 van het werkblad).
+-->
+
+---
+clicks: 1
+---
+
+# Tot welke n kan het binnen een dag?
+
+Het 2ⁿ-algoritme duurt bij n = 40 achttien minuten.
+
+<Keuze :opties="['n = 46', 'n = 120', 'n = 41', 'n = 50']" :goed="0" />
+
+<!--
+CONTROLE 3 (0:30 tot 0:31). Doel 3. Wisbordjes. Een dag is 1440 minuten. Elke n erbij verdubbelt: 18, 36, 72, 144, 288, 576, 1152 (n = 46, ongeveer 19 uur; zonder afronden 19,5 uur), 2304 (n = 47, ruim een dag).
+Goed: A. Laat een leerling de verdubbelrij hardop doen.
+B: de leerling rekent lineair: 18 minuten erbij per n. C: de leerling stopt na één verdubbeling. D: de leerling onthoudt dat n = 50 al 13 dagen is en kiest dat getal.
+Minder dan 80% goed: rij op het bord verdubbelen, en het zelfstandig werken begint met opdracht 2 klassikaal.
+-->
+
+---
+clicks: 1
+---
+
+# Wat voor groei is dit?
+
+| n = 10 | n = 11 | n = 20 |
+| --- | --- | --- |
+| 5120 | 10 240 | 5 242 880 |
+
+<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Exponentieel: één n erbij is twee keer zoveel, en verdubbelen is × 1024.
+
+</div>
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 4 (0:31 tot 0:36). Werkblad opdracht 1. 1a doe ik voor (ik doe): "Ik deel 140 door 70 en 280 door 140: beide 2. Eén erbij: 77 gedeeld door 70 is 1,1. Dus polynomiaal, zelfs lineair." 1b in tweetallen (wij doen). 1c alleen (jij doet).
+Na 1c, op het wisbordje, voor ik klik: "Polynomiaal of exponentieel? En met welke factor groeit het van n = 10 naar n = 11?" Goed: exponentieel, × 2 (5 · 2ⁿ).
+Fout: polynomiaal, na delen van 5 242 880 door 10 240 en dan niet doorzien dat de factor zelf groeit: terug naar slide 11, rij D. Fout: × 1,1: de leerling kijkt naar het verschil, niet naar de factor.
+Minder dan 80% goed: opdracht 1c nog een keer samen, en het zelfstandig werken wordt korter (alleen opdracht 2).
+-->
+
+---
+
+# Nu jij: werk alleen verder
+
+- Havo: opdracht 2, dan 3a en 3b
+- Vwo: opdracht 2, dan 4a en 4b
+- Snel klaar? Havo 3c, vwo 4c
+
+<Timer :minuten="10" />
+
+<!--
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 3 en 4 goed gingen. Alles gaat op papier, rekenmachine mag. Een dag is 86 400 seconden, een jaar ongeveer 31 miljoen.
+Ik loop eerst langs de leerlingen die bij controle 3 of 4 twijfelden. Huiswerk: opdracht 6 (Python, 15 minuten), voor vwo ook 4c en 5.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. n = 5, 6, 7: 32, 64, 128 stappen. Welke groei? Hoeveel bij n = 10?
+2. Wat is exponentieel, in je eigen woorden?
+3. n² of 2ⁿ stappen, 10⁹ per seconde, n = 100 000. Haalbaar in een dag?
+
+<!--
+EXIT-TICKET (0:46 tot 0:50). Briefje, naam erop, inleveren bij de deur. Vraag 1 is doel 1 (exponentieel, n = 10: 1024), vraag 2 is doel 2, vraag 3 is doel 3 (n² wel: 10 seconden; 2ⁿ niet: al bij n = 60 is het 36 jaar).
+Na de les sorteer ik op vraag 2. Wie "heel snel" of "heel groot" schrijft, heeft de naam nog niet gekoppeld aan "n staat in de macht". Die leerlingen krijgen aan het begin van G1.2 de ophaalvraag over het verschil.
+-->
+
+---
+layout: end
+---
+
+# Wat kost slimmer rekenen?
+
+Volgende les: algoritmen vergelijken op groei
+
+<!--
+AFSLUITING (0:49). Vooruitblik op G1.2: twee algoritmen voor dezelfde taak, en welke je kiest. De groei bepaalt dat meer dan hoe snel de computer is.
+-->

@@ -7,7 +7,7 @@
 | **Eindtermen** | C4 (standaardrepresentaties van getallen gebruiken en aan elkaar relateren) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | C3.2 Representaties vergelijken |
 | **Volgende les** | C4.2 Hexadecimaal en omrekenen |
 | **Voorkennis** | de waarde van een plek in een gewoon getal (onderbouw wiskunde), `**` voor machten (D1.4), `int()` en tekst tussen aanhalingstekens (D1.3) |
@@ -125,11 +125,11 @@ Wat de foute antwoorden betekenen:
 - Moment 1, antwoord A (3): de leerling telt het aantal enen. De plek bepaalt de waarde, niet het aantal.
 - Moment 1, antwoord B (11): de leerling leest van rechts naar links (1011 is 11).
 - Moment 1, antwoord D (1101): de leerling leest het als een gewoon getal. Vraag: "Welke kaarten liggen open?"
-- Moment 2, antwoord A (10101): de leerling past 16 goed toe maar slaat de kaart van 8 over (dat is 21).
+- Moment 2, antwoord A (10101): de leerling zet de laatste 1 bij de kaart van 1 in plaats van bij die van 2 (dat is 21).
 - Moment 2, antwoord C (11010): de leerling zet de 8 open waar de 4 hoort (dat is 26).
 - Moment 2, antwoord D (01101): de leerling schrijft de kaarten van rechts naar links op (dat is 13).
 - Moment 3, antwoord B (36): de leerling rekent 6 keer 6, de macht omgedraaid. Antwoord C (12): 6 keer 2. Antwoord D (128): 2 tot de macht 7, een bit te veel.
-- Moment 4, antwoord 10101 (21): de leerling slaat de kaart van 8 over, vijf cijfers voor zes kaarten. Antwoord 100100 (36): de leerling laat de laatste 1 vallen terwijl er nog 1 bij moest.
+- Moment 4, antwoord 10101 (21): de leerling laat een 0 weg, vijf cijfers voor zes kaarten. Antwoord 100100 (36): de leerling laat de laatste 1 vallen terwijl er nog 1 bij moest.
 
 ## Zelfstandig werken
 
@@ -141,14 +141,14 @@ Wat de foute antwoorden betekenen:
 | 3b | Omzetten naar binair: havo 9, 20, 45 (4 minuten), vwo 45, 100, 200 (3 minuten) | in de les | in de les |
 | 3c | Sam denkt dat meer enen een groter getal is (1 minuut) | in de les | overslaan |
 | 4 | Bits en bytes: aantallen en grootste getal (2 minuten voor a tot en met c) | in de les | in de les |
-| 4d | Honderd levels: hoeveel bits (1 minuut) | extra | in de les |
+| 4d | Honderd levels: hoeveel bits (1 minuut) | extra | huiswerk |
 | 6 | Delen door 2 met `//` en `%` (4 minuten voor a en b) | geen | in de les, c en d thuis |
 | 5 | Python controleert (computer starten kost zelf al twee minuten) | huiswerk | huiswerk |
 | 7 | Tellen op je vingers | extra | extra |
 
 Haalbaarheid: havo doet 3a, 3b, 3c en 4a tot en met 4c in ongeveer negen minuten. Vwo doet 3a (1 minuut), 3b (3 minuten), 4 (2 minuten) en 6a en 6b (3 minuten). Opdracht 5 vraagt een computer en is daarom voor beide routes huiswerk.
 
-Huiswerk: havo ongeveer 15 minuten (opdracht 3b afmaken, opdracht 5), vwo ongeveer 20 minuten (opdracht 5 en 6c en 6d).
+Huiswerk: havo ongeveer 15 minuten (opdracht 3b afmaken, opdracht 5), vwo ongeveer 20 minuten (opdracht 4d, 5, 6c en 6d).
 
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel zie: het aantal enen tellen in plaats van de plekken optellen, en de nul bij een dichte kaart vergeten bij het opschrijven.
 

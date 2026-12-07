@@ -80,7 +80,7 @@ Het zijn 2, 2 × 2, 2 ** 4, 2 ** 8 en 2 ** 24. Elke bit erbij verdubbelt het aan
 | (255, 0, 255) | magenta, een roze/paars (rood en blauw) |
 | (50, 50, 50) | donkergrijs (alle drie gelijk is grijs, en 50 is weinig) |
 
-Veelgemaakte fout: (255, 0, 255) als "groen" (het deel dat 0 is is groen, het deel dat vol is is rood en blauw).
+Veelgemaakte fout: (255, 0, 255) als "groen" lezen. Het middelste getal is groen, en dat is 0: het groene lampje staat uit. Rood en blauw samen geven magenta.
 
 **d.** (vwo) Een kleur is drie bytes: één voor rood, één voor groen en één voor blauw. Een byte is 8 bits, dus 3 × 8 = **24 bits**. Per lampje 256 niveaus, dus 256 × 256 × 256 = 2 ** 24 = **16 777 216 kleuren**.
 

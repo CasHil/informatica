@@ -7,7 +7,7 @@
 | **Eindtermen** | B3 (eindige automaten gebruiken om algoritmen te karakteriseren: de eerste stap, toestanden en overgangen) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | B2.5 De juiste datastructuur kiezen (vwo: B2.6 De hashtabel) |
 | **Volgende les** | B3.2 Eindige automaten tekenen en lezen |
 | **Voorkennis** | variabelen en `x = x + 1` (D1.2); invoer in een programma (D1.3) |
@@ -46,7 +46,7 @@ De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de leerl
 
 Tijdsom: 3 (voorkennis) + 9 (ontdekken en naam geven) + 1 (doelen) + 3 + 1 (controle 1) + 1 + 4 (voordoen) + 2 (controle 2) + 4 (begeleid) + 2 (controle 3) + 4 + 2 (controle 4) + 10 + 4 = 50 minuten.
 
-Loopt de les uit: kort slide 14 in tot twee minuten (één paar rijen), maak opdracht 3 van het werkblad huiswerk en sla slide 9 en 11 over als de klas controle 1 vlot deed. Het exit-ticket vervalt nooit.
+Loopt de les uit: kort slide 14 in tot twee minuten (één paar rijen), maak opdracht 3 van het werkblad huiswerk en en laat het voordoen van de lamp na klik 3 stoppen. Controle 1 tot en met 4 en het exit-ticket vervallen nooit.
 
 ## Voorkennis activeren
 
@@ -113,7 +113,7 @@ Wat de foute antwoorden betekenen:
 - Moment 1, D: de woorden zijn nog niet aan de tabel gekoppeld.
 - Moment 2, A: de leerling vergeet de laatste invoer of stopt bij de lange druk. Antwoord C: de leerling telt de drukken in plaats van de toestand te volgen.
 - Moment 2, D (kapot): er is voor elke toestand en invoer een uitkomst.
-- Moment 3, B (half): de leerling ziet niet dat de kluis open blijft. Antwoord A: hij zet bij elke B terug naar leeg.
+- Moment 3, B (half): de leerling stopt na de derde invoer of laat de B in half niets doen. Antwoord A (leeg): hij zet bij elke B terug naar leeg. Antwoord C (kapot): er is voor elke toestand en invoer een uitkomst.
 - Moment 4, B, C of D: de leerling denkt dat de geschiedenis nog meetelt. Dat is de misconceptie van deze les.
 
 ## Zelfstandig werken
@@ -125,13 +125,13 @@ Wat de foute antwoorden betekenen:
 | 1b | Nog een keer de kluis, ronde 1 is ingevuld | 2 | wie 1a lastig vond | wie 1a lastig vond |
 | 2 | De lamp, vier rijen invoer | 3 | in de les | huiswerk |
 | 3 | Het rolluik: tabel invullen | 4 | in de les | in de les |
-| 4 | Kluis met code AAB: tabel ontwerpen | 5 | extra | in de les |
+| 4 | Kluis met code AAB: tabel invullen | 5 | extra | in de les |
 | 5 | Uitleggen wat de toestand onthoudt | 2 | in de les | huiswerk |
 | 6 | Een eigen apparaat bedenken | 10 | extra, huiswerk | extra, huiswerk |
 
 Havo in de les: 2, 3, 5 (3 + 4 + 2 = 9 minuten, plus een minuut om te beginnen). Vwo in de les: 3 en 4 (4 + 5 = 9 minuten, plus een minuut).
 
-**Huiswerk:** havo ongeveer 10 minuten (opdracht 4 of 6), vwo ongeveer 8 minuten (opdracht 2 en 5).
+**Huiswerk:** havo ongeveer 10 minuten (opdracht 4 of 6), vwo ongeveer 5 minuten (opdracht 2 en 5, samen 3 + 2 minuten).
 
 ## Afsluiting (exit-ticket)
 
@@ -148,7 +148,7 @@ Slide 18 is de vooruitblik: het plaatje met de gele cirkel leren tekenen en leze
 ## Differentiatie havo/vwo
 
 - **Havo:** machines met twee of drie toestanden, tabellen aflezen en invullen (opdracht 1, 2, 3, 5).
-- **Vwo:** zelf een tabel ontwerpen voor een code met drie tekens (opdracht 4), waarbij je moet bedenken welke toestanden nodig zijn. Dat is de aanloop naar de vraag in B3.5: hoeveel toestanden heb je nodig?
+- **Vwo:** een tabel invullen voor een code met drie tekens (opdracht 4). De toestanden staan erbij; de vraag is wat elke toestand onthoudt en waarom AAA geen eigen toestand nodig heeft. Dat is de aanloop naar de vraag in B3.5: hoeveel toestanden heb je nodig?
 - **Sneller klaar (beide):** opdracht 6.
 - **Meer steun nodig:** opdracht 1b, waar ronde 1 al is ingevuld.
 

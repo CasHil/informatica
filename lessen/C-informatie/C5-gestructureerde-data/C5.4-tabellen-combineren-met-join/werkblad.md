@@ -89,6 +89,16 @@ Hoeveel rijen: ........ Welke regel moet erbij?
 
 ## Opdracht 5: LEFT JOIN (vwo, ongeveer 7 minuten)
 
+Voorbeeld (slide 13): het aantal cijfers per leerling, ook voor Fenna, die geen cijfers heeft. `LEFT JOIN` houdt alle rijen van de tabel links ervan, ook als ze geen partner hebben. De kolommen van `cijfers` zijn dan leeg. `COUNT(cijfers.cijfer_id)` telt alleen rijen waar die kolom niet leeg is, dus Fenna krijgt 0.
+
+```sql
+SELECT leerlingen.voornaam, COUNT(cijfers.cijfer_id) AS aantal
+FROM leerlingen
+LEFT JOIN cijfers
+  ON cijfers.leerling_id = leerlingen.leerling_id
+GROUP BY leerlingen.voornaam;
+```
+
 **a.** Per vak: de naam van het vak en het aantal cijfers, ook voor een vak zonder cijfers. Schrijf de query met `LEFT JOIN` en `COUNT(cijfers.cijfer_id)`.
 
 **b.** Wat geeft `COUNT(*)` bij Biologie als je het in 5a gebruikt in plaats van `COUNT(cijfers.cijfer_id)`? Leg uit waarom.

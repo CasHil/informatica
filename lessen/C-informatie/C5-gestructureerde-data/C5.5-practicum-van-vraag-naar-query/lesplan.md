@@ -7,7 +7,7 @@
 | **Eindtermen** | C5 (een informatiebehoefte vertalen in een zoekopdracht), C1 (doelen van gegevensverwerking onderscheiden: terugvinden en samenvatten) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken (havo: niveau 1 tot 3; vwo: ook één vraag uit niveau 4) |
 | **Duur** | 50 minuten (practicumles: korte uitleg, dan 16 minuten werken; zie Lesverloop) |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | C5.4 Tabellen combineren met JOIN |
 | **Volgende les** | C5.6 Gestructureerde data buiten de database: CSV, JSON, XML |
 | **Voorkennis** | `SELECT`, `FROM`, `WHERE` (C5.2); `ORDER BY`, `COUNT(*)`, `GROUP BY` (C5.3); `JOIN ... ON` met twee en drie tabellen (C5.4); doelen van gegevensverwerking terugvinden en samenvatten (C1.1) |
@@ -24,9 +24,9 @@ Waarom dit ertoe doet: in het echt komt een vraag nooit als query binnen. Een be
 
 De doelen komen op slide 6, na de ontdekking: de klas merkt eerst zelf dat één vraag drie winnaars kan hebben.
 
-**Aanname** over C5.1 tot en met C5.3, die tegelijk met deze les worden gebouwd: `SELECT`, `WHERE`, `ORDER BY`, `COUNT(*)` en `GROUP BY` zijn bekend. `SUM` en `AVG` neem ik niet aan: het werkblad legt ze in één regel uit (kader "Hulp"). `HAVING`, `LIKE`, subqueries en `LIMIT` komen niet voor. Over C1.1 neem ik aan dat de doelen "terugvinden" en "samenvatten" bekend zijn (bewaren en besturen komen hier niet voor). Het gereedschap is `vraag.py` uit C5.2 (hier een aangepaste kopie die `filmhuis.sql` laadt) of een browsertool. De database `schooldb.sql` staat in de map voor de ophaalvraag.
+**Voorkennis uit de vorige lessen (nagekeken).** `SELECT`, `FROM`, `WHERE` (C5.2), `ORDER BY`, `COUNT(*)`, `AS` en `GROUP BY` (C5.3) en `JOIN ... ON` met twee en drie tabellen (C5.4) zijn geleerd; het informele woord "partner" (de rij in de andere tabel met dezelfde sleutelwaarde) komt uit C5.4 en gebruik ik in de ophaalvraag. `SUM`, `AVG`, `ROUND`, `COUNT(DISTINCT ...)`, `LEFT JOIN` en `IS NULL` zijn niet geleerd voor havo: het werkblad legt `SUM`, `AVG` en `ROUND` in één regel uit (kader "Hulp"), `COUNT(DISTINCT ...)` staat in de tip bij 4.3 en `LEFT JOIN` en `IS NULL` komen alleen in niveau 4 (vwo). `LEFT JOIN` is in C5.4 (opdracht 5) geoefend; `IS NULL` kwam daar alleen als tip bij 5c voor, dus het werkblad geeft het opnieuw als tip bij 4.1. `HAVING`, `LIKE`, subqueries en `LIMIT` komen niet voor. C1.1 leerde de vier doelen bewaren, terugvinden, samenvatten en besturen; hier komen alleen terugvinden en samenvatten voor. Het gereedschap is `vraag.py` (kopie van C5.2 die `filmhuis.sql` laadt) of een browsertool. De database `schooldb.sql` staat in de map voor de ophaalvraag.
 
-**Aanname** over het inleveren: de beoordeling staat achterop het werkblad. In C5.6 neem ik de werkbladen in de eerste minuut van de les in (dat staat in dat lesplan). Nakijken kost jou ongeveer 3 minuten per leerling met het rubric.
+**Inleveren.** De beoordeling staat achterop het werkblad. C5.6 neemt de werkbladen in de eerste minuut van de les in (dat staat in het lesplan van C5.6, voorkennis activeren). Nakijken kost ongeveer 3 minuten per leerling met het rubric.
 
 Woorden in deze les: **precieze vraag**, **controle** (een tweede manier om te zien dat het antwoord klopt), **doel** (terugvinden of samenvatten, uit C1). De database heet "het filmhuis". Verzonnen: alle films, klanten en aantallen.
 
@@ -47,7 +47,7 @@ Woorden in deze les: **precieze vraag**, **controle** (een tweede manier om te z
 
 Tijden: 3 + 8 + 1 + 2 + 4 + 4 + 6 + 1 + 16 + 4 + 1 = 50 minuten.
 
-Loopt de les uit: laat de wisbordvraag op slide 11 vallen (controle 2) en kort de begeleide inoefening in tot 2.1 en 2.2; de werktijd blijft 14 minuten. Sla het exit-ticket nooit over.
+Loopt de les uit: laat de wisbordvraag op slide 11 vallen (controle 2) en kort de begeleide inoefening in tot 2.1 en 2.2; de gewonnen vier minuten gaan naar de werktijd. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -166,6 +166,7 @@ Ik sorteer de briefjes op vraag 3 en lees ze voor het nakijken van het practicum
 - Deck: `slides.md` in deze map (`npm run les -- C5.5` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md) met het inleverblad en het rubric achterop, en de [antwoorden](antwoorden.md).
 - `filmhuis.sql` is de database (SQLite, 5 tabellen, 1946 rijen), gemaakt met `maak_filmhuis.py` (vaste seed; draai het script alleen als je de gegevens wilt veranderen, en controleer dan alle getallen in de antwoorden). `vraag.py` is de versie van C5.2 die `filmhuis.sql` laadt. `schooldb.sql` is een kopie van de schooldatabase van C5.1, voor de ophaalvraag.
-- Computers met Python 3.8 of nieuwer (of een browsertool zoals sqliteonline.com) voor de tweede helft; tijdens de begeleide inoefening laat ik ze starten.
+- Computers met Python 3.8 of nieuwer (`vraag.py` gebruikt `:=`; of een browsertool zoals sqliteonline.com) voor de tweede helft; tijdens de begeleide inoefening laat ik ze starten.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Er staan geen Python-foutmeldingen in de les en geen SQLite-meldingen op de slides; de cursus-baseline Python 3.11 geeft dus geen verschil. Alle queries zijn gecontroleerd met SQLite 3.53.
 - Slide 4 en 9 zijn klik-animaties; het beeld hangt alleen van het kliknummer af, dus terug klikken en springen werken.

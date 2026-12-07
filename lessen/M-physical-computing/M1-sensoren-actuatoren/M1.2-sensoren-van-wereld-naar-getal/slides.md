@@ -1,0 +1,328 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "M1.2 Sensoren: van de wereld naar een getal"
+info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M1 Sensoren en actuatoren.
+layout: cover
+transition: fade
+---
+
+# Van de wereld naar een getal
+
+Sensoren
+
+<!--
+Les M1.2. Vorige les: M1.1 Een computer die voelt en beweegt. Volgende les: M1.3 Actuatoren.
+Klaarleggen: micro:bits en USB-kabels (of de simulatie met sim_microbit.py en start.py uit M1.1), werkblad M1.2, wisbordjes, exit-tickets.
+-->
+
+---
+clicks: 1
+---
+
+# De nachtlamp gaat aan bij donker. Wat is de sensor?
+
+<Keuze :opties="['De lamp', 'De lichtsensor', 'Het donker', 'Het besluit']" :goed="1" />
+
+<!--
+VOORKENNIS (0:00 tot 0:04). Ophalen uit M1.1: sensor, actuator en besluit.
+Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna klikken.
+Goed: B. De sensor is het onderdeel dat iets in de wereld merkt. Het donker is wat hij merkt (A is de actuator, D is het besluit).
+Wie C kiest, wijst de oorzaak aan, niet het onderdeel.
+Vervolgvraag mondeling: "Wat geeft de sensor aan de computer door?" Laat de klas zoeken naar het antwoord: een getal. Dat is de les van vandaag.
+-->
+
+---
+
+# Onder welk getal gaat de lamp aan?
+
+<DrempelDag />
+
+<!--
+ONTDEKKEN (0:04 tot 0:07). Een lichtsensor in een kamer geeft elk uur een getal, 0 is donker en 255 is fel. Hier zie je één dag.
+Iedereen schrijft op het wisbordje: onder welk getal moet de nachtlamp aan? Een getal, geen woord. Op mijn teken tegelijk omhoog.
+Ik schrijf de getallen op het bord, laag tot hoog, en kijk naar de spreiding. Zeg nog niet wie gelijk heeft.
+Vraag: "Waarom 20? Waarom 100?" Ze zullen zien dat de keuze van het doel afhangt: een leeslamp of een nachtlamp.
+-->
+
+---
+
+# Dezelfde dag, een andere grens
+
+<DrempelDag :met-drempel="true" />
+
+<!--
+ONTDEKKEN (0:07 tot 0:11). Bedien deze slide in het venster dat de klas ziet. De schuif is de grens, de gele staafjes zijn de uren waarop de lamp aan zou gaan.
+Zet de schuif op de getallen van de klas, een voor een. Vraag steeds: "Is dit wat jullie wilden?"
+Bij 20: de lamp gaat laat aan en vroeg uit. Bij 100: de lamp gaat ook aan om 13 uur, midden op de dag, want er trok een wolk voorbij (95). Bij 150: de lamp brandt al om 8 uur en nog om 17 uur.
+Laat de klas zeggen: "Er is niet één goed getal. Het hangt ervan af wat je wilt."
+Bij 13 uur: "Is dit een fout van de sensor? Nee, het getal klopt. De grens maakt het besluit." Over meetfouten gaat M1.4.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Een getal is geen oordeel. Jij kiest de <Marker>drempel</Marker>.
+
+<!--
+ONTDEKKEN (0:11). De ontdekking in één zin, net door de klas gevonden. Nu krijgt de grens een naam: de drempel.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Zeggen wat voor getal een sensor geeft
+- Met een drempel een besluit nemen
+- Een getal omrekenen naar procent
+
+</Stagger>
+
+<!--
+DOELEN (0:12 tot 0:13). Ik noem ze na de ontdekking.
+Waarom dit ertoe doet: een computer begrijpt alleen getallen. Elke sensor, van een thermostaat tot een telefoon, geeft er één. Wat je ermee doet, bepaal jij met een drempel en een omrekening.
+Doel 1 wordt gecontroleerd bij controle 2, doel 2 bij controle 1 en 4, doel 3 bij controle 3 en 4. Alle drie zijn ook in het exit-ticket.
+-->
+
+---
+class: code-compact
+clicks: 5
+---
+
+# Een drempel is een getal in een if
+
+```python {all|3|6|7|8-10|11}
+from microbit import *
+
+DREMPEL = 100
+
+while True:
+    licht = display.read_light_level()
+    if licht < DREMPEL:
+        display.show(Image.HEART)
+    else:
+        display.clear()
+    sleep(200)
+```
+
+<!--
+UITLEG stap 1 (0:13 tot 0:17). Eén nieuw idee: de drempel als getal dat je kiest en een naam geeft.
+Klik 0: "Dit is het knopprogramma van vorige les, maar nu met een getal in plaats van een knop."
+Klik 1: "DREMPEL staat bovenaan met hoofdletters (D1.20): een getal dat ik kan veranderen zonder de rest aan te raken."
+Klik 2: "licht is wat de sensor nu zegt: een getal van 0 tot 255. read_light_level() meet met de lampjes van het display."
+Klik 3: "licht < DREMPEL: is het getal kleiner dan mijn grens? Dat is het besluit."
+Klik 4: "Ja: het lampje (hartje) aan. Nee: display leeg."
+Klik 5: "sleep(200): vijf keer per seconde kijken is genoeg."
+Wat er niet bij komt: ruis, een lamp die flikkert rond de grens (M1.4).
+nakijken: of het display tegelijk als lamp en als lichtsensor werkt; zie lesplan Materiaal. Bij flikkeren: laat de leerlingen `print(licht)` gebruiken in plaats van het hartje.
+-->
+
+---
+clicks: 1
+---
+
+# DREMPEL is 100 en de sensor geeft 100. Brandt de lamp?
+
+<Keuze :opties="['Aan', 'Dat hangt van de lamp af', 'Foutmelding', 'Uit']" :goed="3" />
+
+<!--
+CONTROLE 1 (0:17 tot 0:18). Doel 2. Wisbordjes, tegelijk omhoog.
+Goed: D. 100 < 100 is onwaar, dus het display blijft leeg. Gelijk aan de drempel valt aan de andere kant. Dat is een randgeval (D2.3).
+Wie A kiest, leest < als "kleiner dan of gelijk aan". Schrijf op het bord: < en <= zijn twee verschillende vragen.
+Wie B kiest, denkt dat de lamp zelf iets beslist. Het besluit staat in het programma.
+Wie C kiest, ziet geen fout: elk getal mag in een vergelijking. De uitkomst is waar of onwaar, en hier onwaar.
+Minder dan 80% goed: nog één voorbeeld met 99 en 101 op het bord.
+-->
+
+---
+clicks: 4
+---
+
+# Elke sensor geeft zijn eigen soort getal
+
+<div style="display: grid; grid-template-columns: 430px 220px 1fr; row-gap: 18px; align-items: center; margin-top: 24px">
+<code style="font-size: 23px; font-weight: 700; background: none; padding: 0">button_a.is_pressed()</code>
+<b v-click style="font-size: 26px; background: var(--c-sage); border-radius: 6px; padding: 6px 14px; text-align: center">True of False</b>
+<span v-after style="font-size: 24px; padding-left: 16px">digitaal</span>
+<code style="font-size: 23px; font-weight: 700; background: none; padding: 0">pin0.read_digital()</code>
+<b v-click style="font-size: 26px; background: var(--c-sage); border-radius: 6px; padding: 6px 14px; text-align: center">0 of 1</b>
+<span v-after style="font-size: 24px; padding-left: 16px">digitaal</span>
+<code style="font-size: 23px; font-weight: 700; background: none; padding: 0">display.read_light_level()</code>
+<b v-click style="font-size: 26px; background: var(--c-sage); border-radius: 6px; padding: 6px 14px; text-align: center">0 tot 255</b>
+<span v-after style="font-size: 24px; padding-left: 16px">256 stappen</span>
+<code style="font-size: 23px; font-weight: 700; background: none; padding: 0">pin0.read_analog()</code>
+<b v-click style="font-size: 26px; background: var(--c-sage); border-radius: 6px; padding: 6px 14px; text-align: center">0 tot 1023</b>
+<span v-after style="font-size: 24px; padding-left: 16px">analoog</span>
+</div>
+
+<!--
+UITLEG stap 2 (0:18 tot 0:22). Eén nieuw idee: digitaal is twee waarden, analoog is veel waarden. Eerst voorspellen, dan klikken: de klas schrijft het bereik op een papiertje voor elke rij.
+Klik 1: een knop is ingedrukt of niet. Klik 2: read_digital() geeft 0 of 1, hetzelfde idee voor een pin. Klik 3: de lichtsensor van de micro:bit geeft 256 stappen. Klik 4: read_analog() geeft 1024 stappen, 0 tot en met 1023.
+Klik 1 tot 4 laten elke keer de uitkomst en het woord ernaast zien.
+Zeg: "Digitaal: twee waarden. Analoog: een heel bereik. De computer zet een spanning om in een getal; hoe fijner de stappen, hoe nauwkeuriger."
+Wat er niet bij komt: hoe die omzetting werkt (alleen voor vwo, opdracht 6). En ruis, dat komt in M1.4.
+nakijken: bereik van read_light_level() (0 tot 255) en read_analog() (0 tot 1023); zie lesplan Materiaal.
+-->
+
+---
+clicks: 1
+---
+
+# Welk getal kan pin0.read_digital() niet geven?
+
+<Keuze :opties="['0', '1', '512', 'Alle drie kunnen']" :goed="2" />
+
+<!--
+CONTROLE 2 (0:22 tot 0:23). Doel 1.
+Goed: C. Digitaal is 0 of 1. 512 hoort bij read_analog().
+Wie D kiest, ziet het verschil tussen digitaal en analoog nog niet. Terug naar slide 9, klik 2 en 4.
+Wie A of B kiest, heeft de vraag omgedraaid gelezen ("welk kan wel"). Lees hem hardop.
+-->
+
+---
+
+# Van 0 tot 1023 naar 0 tot 100
+
+<script setup>
+import MicrobitSim from '../M1.1-een-computer-die-voelt-en-beweegt/components/MicrobitSim.vue'
+const programma = (inv) => ({ tekst: `pin0 = ${inv.pin0}, procent = ${Math.round(inv.pin0 * 100 / 1023)}` })
+</script>
+
+<MicrobitSim :programma="programma" :invoer="['pin0']" :uitvoer="['tekst']" pin0-naam="draaiknop (pin0)" />
+
+<!--
+UITLEG stap 3, deel 1 (0:23 tot 0:25). Bedien deze slide in het venster dat de klas ziet. Eén nieuw idee: je rekent het getal om naar iets wat jij begrijpt.
+Eerst voorspellen: "De draaiknop staat op 512. Hoeveel procent?" Dan de schuif naar 512. Daarna 0, 1023 en een getal van de klas.
+Leg uit: 0 hoort bij 0 procent, 1023 bij 100 procent, en alles ertussen verdeel je gelijk.
+Wat er niet bij komt: een andere eenheid dan procent (graden: werkblad opdracht 5), en ijken met twee punten (M1.4).
+-->
+
+---
+clicks: 3
+---
+
+# De formule in drie regels
+
+<script setup>
+const code = `waarde = pin0.read_analog()
+procent = round(waarde * 100 / 1023)
+print(procent)`
+const stappen = [
+  { regel: 1, vars: { waarde: 512 }, zeg: 'De sensor geeft 512.' },
+  { regel: 2, vars: { procent: 50 }, zeg: '512 keer 100 is 51200, gedeeld door 1023 is bijna 50,05. Afgerond: 50.' },
+  { regel: 3, uit: '50', zeg: 'Print het getal.' },
+]
+</script>
+
+<CodeSpoor :code="code" :stappen="stappen" />
+
+<!--
+VOORDOEN, hardop denken (0:25 tot 0:28). Eén klik per stap, ik denk hardop mee.
+Klik 1: "De sensor geeft 512. Dat is een getal tussen 0 en 1023, maar wat zegt dat mij?"
+Klik 2: "Ik wil procent. Eerst keer 100: dat geeft 51200. Dan delen door het grootste getal dat de sensor kan geven, 1023: bijna 50,05. Afronden met round: 50."
+Zeg: "Waarde delen door het maximum is een deel van het geheel. Keer 100 maakt er procent van."
+Klik 3: "Dat is een half draaiknopje, dus 50 procent. Klopt met wat ik net zag."
+Let op: delen met / geeft een kommagetal (D1.4); round maakt er een heel getal van.
+-->
+
+---
+clicks: 1
+---
+
+# De sensor geeft 256. Hoeveel procent is dat ongeveer?
+
+<Keuze :opties="['25%', '10%', '50%', '256%']" :goed="0" />
+
+<!--
+CONTROLE 3 (0:28 tot 0:30). Doel 3. Wisbordjes, tegelijk omhoog.
+Goed: A. 256 is een kwart van 1024 (net iets meer dan een kwart van 1023, zo'n 25,02 procent). round(256 * 100 / 1023) = 25.
+Wie B kiest, deelt door 10 (zoals "van 1023 naar 100"). Wie C kiest, ziet 256 als de helft van 512 en vergeet dat de schaal tot 1023 loopt: 256 is een kwart van de schaal.
+Wie D kiest, schrijft de waarde over zonder om te rekenen.
+Minder dan 80% goed: slide 11, schuif naar 256.
+-->
+
+---
+class: cols-2-slide
+---
+
+# Wij doen het samen, dan jij
+
+<div class="cols-2">
+<div>
+
+**Meet jouw licht**
+
+1. Start het programma van slide 7
+2. Voeg `print(licht)` toe
+3. Leg je hand op het display
+4. Schrijf het getal op
+
+</div>
+<div>
+
+**Jij doet**
+
+Werkblad opdracht 1: kies jouw drempel voor een nachtlamp.
+
+Schrijf op je wisbordje wat jouw sensor in het donker geeft.
+
+</div>
+</div>
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:36). Ik doe: ik laat zien hoe ik print(licht) toevoeg en de uitvoer open (micro:bit: seriële console in de editor, nakijken: zie lesplan Materiaal; simulatie: gewoon in de uitvoer).
+Wij doen: één tweetal laat zijn getal zien met en zonder hand.
+Jij doet: iedereen meet en schrijft op het wisbordje: het getal met de hand erop. Op mijn teken omhoog. In de simulatie geeft sim.wereld.licht steeds hetzelfde: dan schrijft iedereen het getal op dat in de uitvoer staat.
+Goed: een getal dicht bij 0 (in de simulatie: het getal dat de uitvoer geeft). Wie een getal boven de 150 heeft, houdt de hand niet voor de lampjes of de sensor werkt niet. Daarna kiezen ze een drempel en lopen we langs hun keuze.
+Alleen verder als ongeveer 80% een bruikbaar getal heeft.
+-->
+
+---
+
+# Nu jij: werkblad verder
+
+- Opdracht 1: jouw drempel
+- Opdracht 2 en 3: soorten en omrekenen
+- Opdracht 4: een drempel in code
+- Thuis: havo opdracht 5, vwo opdracht 6
+
+<Timer :minuten="10" />
+
+<!--
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 4 goed ging.
+Budget: opdracht 1a en 1b (de dag met een drempel, papier) 3 minuten (1c is al de begeleide inoefening); opdracht 2 (soorten sensoren, papier) 1 minuut; opdracht 3a en 3c (omrekentabel) 3 minuten; opdracht 3b en 4 (functies schrijven en testen) 3 minuten, wie niet klaar is maakt ze thuis af; opdracht 5 (graden, havo) en opdracht 6 (vwo, stapgrootte) zijn huiswerk of extra.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Welk bereik heeft `pin0.read_analog()`?
+2. DREMPEL is 60 en de sensor geeft 59. Lamp aan of uit? Waarom?
+3. De sensor geeft 1023. Hoeveel procent is dat?
+
+<!--
+EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+Antwoorden: 1 (doel 1) 0 tot en met 1023, analoog. 2 (doel 2) aan: 59 < 60 is waar. 3 (doel 3) 100 procent: 1023 * 100 / 1023.
+Ik sorteer de briefjes na de les op vraag 2: dat bepaalt of M1.3 begint met één herhaling van < en <=.
+-->
+
+---
+layout: end
+---
+
+# Hoe gaat een getal naar een lamp?
+
+Volgende les: actuatoren
+
+<!--
+AFSLUITING (0:49). Vooruitblik op M1.3. Nu weten we hoe de wereld een getal wordt. De andere kant op: hoe maak je van een getal licht, geluid of beweging?
+-->

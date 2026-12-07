@@ -7,7 +7,7 @@
 | **Eindtermen** | B1 (correctheid van algoritmen onderzoeken: testen met randgevallen, een tegenvoorbeeld zoeken, redeneren met een zin die na elke ronde waar blijft), D2 (testen van programmacode) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet (een review door Claude Fable 5.2 is halverwege afgebroken) |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | B1.7 Efficiëntie: stappen tellen |
 | **Volgende les** | B1.9 De kortste route: een algoritme op een graaf |
 | **Voorkennis** | testgevallen in drie soorten (gewoon, rand, ongeldig), een randgeval als paar aan weerszijden van de grens, verwacht komt uit de eis (D2.3); een programma naspelen met een spoortabel (D2.1, D2.2); lijsten, index, `len()` (D1.13); `for ... in lijst` en `range` (D1.8, D1.14); selection sort met rondes, `plek_van_kleinste` en wisselen (B1.4); de drie eisen aan een algoritme, vooral "voor elke invoer" en "stopt altijd" (B1.1) |
@@ -145,9 +145,9 @@ Wat de foute antwoorden betekenen:
 | 6 | Binair zoeken: klopt het én stopt het | extra | huiswerk | 10 |
 | 7 | Python: repareer `plaats_sorteer` en test met veel lijsten | huiswerk | huiswerk | 15 |
 
-Wat in elf minuten past, opstarten van het werkblad meegeteld (1 minuut). Havo: 2a, 2b, 2c (4), 3a (4) en 4a (3) is 11. Vwo: 2b en 2c (3), 3b (3), 5a en 5b (5) is 11. Alles gaat op papier.
+Wat in elf minuten past (alles op papier, er is geen computer om op te starten; het uitdelen en beginnen zit in de tijden). Havo: 2a, 2b, 2c (4), 3a (4) en 4a (3) is 11. Vwo: 2b en 2c (3), 3b (3), 5a en 5b (5) is 11. Alles gaat op papier.
 
-Huiswerk: havo 3b, 4b en 7, ongeveer 25 minuten (de computer opstarten meegeteld). Vwo 3a, 4a, 5c, 6 en 7, ongeveer 40 minuten; 5d is extra.
+Huiswerk: havo 3b, 4b en 7, ongeveer 25 minuten (de computer opstarten meegeteld). Vwo 3a, 4a, 4b, 5c, 6 en 7, ongeveer 40 minuten (4 + 3 + 3 + 4 + 10 + 15, de computer opstarten meegeteld); 5d is extra. De slotvraag van opdracht 2 ("weet je dan zeker dat het klopt?") vraag ik klassikaal in de laatste halve minuut van het zelfstandig werken; leerlingen die er niet aan toekomen, schrijven hem als huiswerk op.
 
 Ik loop eerst langs de leerlingen die bij moment 3 of 4 een foute letter kozen.
 

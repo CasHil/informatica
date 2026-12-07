@@ -298,7 +298,7 @@ Voeg in deze volgorde in: 40, 20, 60, 10, 30, 50, 70
 
 - 1a Teken 40, 20 en 60
 - 1b Voeg 10 en 30 toe
-- 1c Voeg 50 en 70 toe, dan 45
+- 1c Voeg 50, 70, daarna 45 toe
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -335,14 +335,14 @@ Ik loop eerst langs de leerlingen die bij controle 2 of 3 twijfelden. Vwo maakt 
 
 # Laat zien wat je meeneemt
 
-1. Voeg 5, 3 en 8 in. Teken de boom, benoem wortel en bladeren.
-2. Voeg daarna 4 in: waar, en hoeveel stappen?
-3. 1 tot 6 op volgorde: hoeveel knopen voor 6?
+1. Boom van 5, 3, 8: teken en benoem
+2. Voeg 4 in: waar, hoeveel stappen?
+3. 1 tot 6 op volgorde: hoeveel knopen?
 
 Schrijf onderaan wat je nog niet snapt.
 
 <!--
-EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Zeg de vragen voluit: 1. Voeg 5, 3 en 8 in, teken de boom en benoem wortel en bladeren. 2. Voeg daarna 4 in: waar komt 4 en hoeveel stappen kost dat? 3. De getallen 1 tot 6 op volgorde ingevoegd: hoeveel knopen bekijk je om 6 te vinden?
 Vraag 1 (doel 1): 5 is de wortel, 3 links, 8 rechts. De leerling schrijft "wortel" bij 5 en "blad" bij 3 en 8.
 Vraag 2 (doel 2): 4 is kleiner dan 5 (links), groter dan 3 (rechts): rechts van 3. Twee knopen bekeken en één gemaakt: drie stappen.
 Vraag 3 (doel 3): zes knopen. De boom is scheef, een keten. Wie het woord keten noemt, krijgt een compliment.

@@ -7,7 +7,7 @@
 | **Eindtermen** | B3 (eindige automaten gebruiken om algoritmen te karakteriseren: een automaat omzetten in een programma), D1 (programmacomponenten ontwikkelen in een imperatieve taal: een dictionary en een lus over invoer) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet (een review door Claude Fable 5.2 is halverwege afgebroken) |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | B3.3 Automaten die invoer herkennen |
 | **Volgende les** | B3.5 Wat een eindige automaat niet kan (alleen vwo); havo gaat verder met B4.1 |
 | **Voorkennis** | een eindige automaat lezen: toestand, overgang, begintoestand, eindtoestand, een woord accepteren of afwijzen (B3.1 tot en met B3.3); een dictionary schrijven en opzoeken met een sleutel, `in`, `KeyError` (D1.16); een waarde opzoeken in een dictionary in een dictionary, zoals `leerlingen[1]["cijfer"]` (D1.17); `for symbool in woord` over tekst (D1.15); functies met `return` (D1.10, D1.11); de spoortabel (D1.7) |
@@ -51,13 +51,13 @@ Loopt de les uit: sla de tweede en derde klik van slide 5 over (de leerlingen ze
 
 ## Voorkennis activeren
 
-**Slide 2, 4 minuten.** Eén ophaalvraag uit B3.3: de automaat "eindigt op ab" staat getekend en de klas leest het woord aab. In welke toestand eindig je? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
+**Slide 2, 4 minuten.** Eén ophaalvraag over het lezen van een getekende automaat (B3.3). De automaat "eindigt op ab" is nieuw, het lezen en de eindtoestand niet. De klas leest het woord aab. In welke toestand eindig je? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
 
 - Goed antwoord: B (q2). a gaat naar q1, de tweede a blijft in q1, b gaat naar q2.
 - Wie A (q0) of C (q1) kiest, leest de pijlen verkeerd: ik herhaal "begin bij q0, volg per symbool één pijl".
 - Wie D kiest, denkt dat de automaat vast zit: hier heeft elke toestand voor a en b een pijl.
 - Vervolgvraag: "Is aab dan geaccepteerd?" Ja, q2 is een eindtoestand. Zeg erbij dat deze automaat woorden accepteert die op ab eindigen; die automaat gebruiken we de hele les.
-- Ik zeg bij deze slide waarom de toestanden nu q0, q1 en q2 heten (zie de aansluiting hierboven) en vraag: "Welke naam had je q1 in de vorige les gegeven?" Bijvoorbeeld: a gezien.
+- Ik zeg bij deze slide waarom de toestanden nu q0, q1 en q2 heten (zie de aansluiting hierboven) en vraag: "Welke naam zou je q1 geven naar wat hij onthoudt, zoals in de vorige les?" Bijvoorbeeld: a gezien.
 - Uit B3.3: bleek uit de briefjes van die les dat het kiezen van eindtoestanden (vraag 3, de lamp) nog niet goed ging, dan vraag ik hier ook: "Waarom heeft q2 de dubbele cirkel en q1 niet?".
 
 ## Uitleg in kleine stappen

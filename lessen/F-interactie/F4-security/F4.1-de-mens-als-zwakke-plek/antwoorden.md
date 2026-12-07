@@ -37,7 +37,7 @@ Let op: wie "autoriteit" schrijft, verwart het met vertrouwdheid. Een vriend hee
 
 **b.** (echt)
 
-1. Echt. De afzender past bij de school, het adres past bij de afzender, er is geen link en er wordt niets gevraagd. Het gaat over iets wat je kunt nagaan.
+1. Waarschijnlijk echt. Je kunt het niet zeker weten zonder te controleren (vraag 3). De afzender past bij de school, het adres past bij de afzender, er is geen link en er wordt niets gevraagd. Het gaat over iets wat je kunt nagaan.
 2. Geen. Er staat wel een tijd ("tussen 7.00 en 8.00"), maar dat is informatie, geen druk.
 3. Kijk op het schoolportaal of de mededelingen, of vraag het aan ICT-beheer via de gewone weg.
 
@@ -51,9 +51,9 @@ Goed is: wat, wanneer, kanaal, wat je deed. Fout is: "iemand heeft mij proberen 
 
 ## Opdracht 5 (vwo)
 
-**a.** Aanvallers gebruiken programma's om vloeiende tekst te maken, dus taalfouten zeggen minder. Ook echte berichten kunnen fouten hebben (een snelle chat, een vertaling). De vuistregel moet dus vervangen worden door: let op wat het bericht van je vraagt en hoeveel druk het zet.
+**a.** Aanvallers kunnen (ook met taalprogramma's) vloeiende tekst maken, dus taalfouten zeggen minder. Ook echte berichten kunnen fouten hebben (een snelle chat, een vertaling). De vuistregel moet dus vervangen worden door: let op wat het bericht van je vraagt en hoeveel druk het zet.
 
-**b.** Bijvoorbeeld geboortedatum, school of klas, namen van vrienden en familie, vakantieplaatsen en vakantiedata, sport of club. Wat je kunt veranderen: het profiel privé zetten, geen geboortedatum tonen, vrienden ordenen in een kleine groep, zorgen dat iemand je niet zomaar kan taggen.
+**b.** Twee gegevens zijn genoeg. Bijvoorbeeld geboortedatum, school of klas, namen van vrienden en familie, vakantieplaatsen en vakantiedata, sport of club. Wat je kunt veranderen: het profiel privé zetten, geen geboortedatum tonen, vrienden ordenen in een kleine groep, zorgen dat iemand je niet zomaar kan taggen.
 
 **c.** (huiswerk) Voordeel: je let extra op bij een link. Nadeel: te veel waarschuwingen slijten, ook bij echte berichten. Na een jaar zien mensen de waarschuwing niet meer, omdat hij bij bijna alles staat (waarschuwingsmoeheid). Een goede waarschuwing is zeldzaam en zegt wat je moet doen.
 

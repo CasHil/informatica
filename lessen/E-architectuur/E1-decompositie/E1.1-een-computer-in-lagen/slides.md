@@ -42,13 +42,14 @@ layout: statement
 
 # Wat heeft wat nodig?
 
-Leg twaalf kaartjes in een stapel
+Onderaan ligt wat niets anders nodig heeft
 
 <!--
 ONTDEKKEN (0:03 tot 0:06). Deel de kaartjes uit, één set per tweetal. Zeg alleen de regel:
 "Onderaan ligt wat niets anders nodig heeft. Bovenaan ligt wat alles eronder nodig heeft. Je mag rijen maken. Je hebt drie minuten."
 Ik zeg nog niets over lagen, hardware of software. Loop rond en vraag: "Heeft Minecraft Windows nodig, of Windows Minecraft?"
-Verwacht: sommigen maken twee rijen (hardware en software), anderen vier. Beide zijn goede vondsten, die bespreken we straks.
+Vraagt iemand wat een stuurprogramma is: "een klein programma dat weet hoe één onderdeel werkt, bijvoorbeeld de printer". Meer niet.
+Verwacht: sommigen maken twee rijen (onderdelen en programma's), anderen vier. Beide zijn goede vondsten, die bespreken we straks.
 -->
 
 ---
@@ -78,7 +79,9 @@ ONTDEKKEN, NAMEN (0:12 tot 0:14). Nu krijgt de stapel zijn naam. Ik lees de drie
 Fysieke laag: wat je kunt aanraken. Logische laag: de software die de onderdelen aanstuurt. Toepassingslaag: de programma's waar jij zelf mee werkt.
 Dit zijn de woorden die we de rest van het domein gebruiken. Schrijf ze op.
 Jouw eigen Python-programma uit D1 hoort in de toepassingslaag. Thonny ook.
-Bewust niet: wat een besturingssysteem precies doet (E1.4) en andere indelingen in lagen. Die komen later.
+Stuurprogramma: een klein programma dat weet hoe één onderdeel bediend wordt (ook wel driver).
+Zeg één zin: "Er bestaan ook andere indelingen in lagen, bijvoorbeeld voor netwerken. Die komen later; deze drie gebruiken we steeds."
+Bewust niet: wat een besturingssysteem precies doet (E1.4).
 -->
 
 ---
@@ -224,7 +227,7 @@ Wij doen nummer 3 en 4: de klas zegt de laag, ik schrijf op het bord. Bij 3: "He
 Jij doet 5 en 6 alleen.
 CONTROLE 4, schrijven en tonen: "Nummer 5, welke laag?" Goed: logische laag. En daarna nummer 3: logische laag. Wie bij 3 fysiek schrijft, ziet "kaartlezer" en "stuurprogramma van de kaartlezer" als hetzelfde.
 Antwoorden: 1 fysiek, 2 toepassing, 3 logisch, 4 fysiek, 5 logisch, 6 fysiek.
-Minder dan 80% goed bij 3 en 5: opdracht 3 niet alleen laten doen; eerst samen de reis van de pinpas bekijken.
+Minder dan 80% goed bij 3 en 5: havo begint opdracht 3 klassikaal (de reis van de foto, stap 1 tot 3); vwo speelt slide 8 nog eens, de klas noemt de laag bij elke klik.
 -->
 
 ---
@@ -248,14 +251,15 @@ Opdracht 6 is huiswerk. Alles is op papier, geen computer nodig.
 # Laat zien wat je meeneemt
 
 1. Noem een voorbeeld uit elke laag
-2. Word slaat een bestand op. Welke laag zit tussen Word en de chip?
+2. Welke laag zit tussen Word en chip?
 3. Je koopt meer opslag. Welke laag verandert?
 4. Wat snap je nog niet helemaal?
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+Vraag 2 lees ik voor als: "Word slaat een bestand op. Welke laag zit tussen Word en de opslagchip?"
 Antwoorden: 1 bijvoorbeeld processor, Android, WhatsApp (doel 1). 2 de logische laag, het besturingssysteem (doel 2). 3 de fysieke laag (doel 3).
-Ik sorteer de briefjes na de les op vraag 2: wie "geen" of "toepassing" zegt, ziet de reis nog niet. Bij veel foute antwoorden leg ik de reis aan het begin van E1.2 in één minuut opnieuw uit.
+Ik sorteer de briefjes na de les op vraag 2: wie "geen" of "toepassing" zegt, ziet de reis nog niet. Bij veel foute antwoorden speel ik aan het begin van E1.2 de reis in één minuut opnieuw af.
 -->
 
 ---

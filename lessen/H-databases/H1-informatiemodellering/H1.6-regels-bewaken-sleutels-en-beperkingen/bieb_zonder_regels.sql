@@ -1,0 +1,32 @@
+-- De bieb zoals je hem in H1.5 bouwde: de tabellen zonder regels, met alle rijen.
+-- Typ @bieb_zonder_regels.sql in bouw.py als je H1.5-database kwijt bent.
+DROP TABLE IF EXISTS uitleningen;
+DROP TABLE IF EXISTS leden;
+DROP TABLE IF EXISTS boeken;
+DROP TABLE IF EXISTS klassen;
+CREATE TABLE klassen (klas TEXT PRIMARY KEY, mentor TEXT);
+CREATE TABLE leden (lid_id INTEGER PRIMARY KEY, naam TEXT, klas TEXT);
+CREATE TABLE boeken (boek_id INTEGER PRIMARY KEY, titel TEXT, schrijver TEXT);
+CREATE TABLE uitleningen (uitleen_id INTEGER PRIMARY KEY, lid_id INTEGER, boek_id INTEGER, datum TEXT);
+INSERT INTO klassen (klas, mentor) VALUES ('4H', 'Jansen');
+INSERT INTO klassen (klas, mentor) VALUES ('4V', 'De Wit');
+INSERT INTO boeken (boek_id, titel, schrijver) VALUES (1, 'De Gouden Kaart', 'Mila Vos');
+INSERT INTO boeken (boek_id, titel, schrijver) VALUES (2, 'Nachtvlucht', 'Joris Kok');
+INSERT INTO boeken (boek_id, titel, schrijver) VALUES (3, 'De Stille Stad', 'Tim Ouwens');
+INSERT INTO boeken (boek_id, titel, schrijver) VALUES (4, 'Zeven Dagen Zee', 'Lena Maas');
+INSERT INTO boeken (boek_id, titel, schrijver) VALUES (5, 'De Laatste Trein', 'Pim Aarts');
+INSERT INTO leden (lid_id, naam, klas) VALUES (1, 'Sam', '4H');
+INSERT INTO leden (lid_id, naam, klas) VALUES (2, 'Noor', '4V');
+INSERT INTO leden (lid_id, naam, klas) VALUES (3, 'Daan', '4H');
+INSERT INTO leden (lid_id, naam, klas) VALUES (4, 'Yara', '4V');
+INSERT INTO leden (lid_id, naam, klas) VALUES (5, 'Ravi', '4H');
+INSERT INTO uitleningen (uitleen_id, lid_id, boek_id, datum) VALUES (1, 1, 1, '2026-09-07');
+INSERT INTO uitleningen (uitleen_id, lid_id, boek_id, datum) VALUES (2, 1, 2, '2026-09-21');
+INSERT INTO uitleningen (uitleen_id, lid_id, boek_id, datum) VALUES (3, 2, 1, '2026-09-08');
+INSERT INTO uitleningen (uitleen_id, lid_id, boek_id, datum) VALUES (4, 2, 3, '2026-10-05');
+INSERT INTO uitleningen (uitleen_id, lid_id, boek_id, datum) VALUES (5, 3, 4, '2026-09-14');
+INSERT INTO uitleningen (uitleen_id, lid_id, boek_id, datum) VALUES (6, 4, 2, '2026-09-15');
+INSERT INTO uitleningen (uitleen_id, lid_id, boek_id, datum) VALUES (7, 4, 1, '2026-10-12');
+INSERT INTO uitleningen (uitleen_id, lid_id, boek_id, datum) VALUES (8, 5, 4, '2026-09-28');
+INSERT INTO uitleningen (uitleen_id, lid_id, boek_id, datum) VALUES (9, 3, 2, '2026-10-19');
+INSERT INTO uitleningen (uitleen_id, lid_id, boek_id, datum) VALUES (10, 1, 5, '2026-11-02');

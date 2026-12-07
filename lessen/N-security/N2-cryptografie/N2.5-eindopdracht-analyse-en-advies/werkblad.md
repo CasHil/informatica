@@ -1,0 +1,155 @@
+# Werkblad N2.5: Eindopdracht, analyse en advies voor een toepassing
+
+Naam: ............................................  Klas: ..............
+
+Jij adviseert een kleine organisatie: je tekent haar toepassing, zoekt de zwakke plekken, kiest maatregelen met hun grens en zegt wat er overblijft. Je probeert niets uit op een echt systeem: dat is strafbaar. De organisaties zijn verzonnen. Overleggen mag, maar je schrijft je eigen advies en je kunt elke keuze zelf uitleggen.
+
+**De vier vragen bij elke rij** (hulpkaart):
+
+1. Welk risico, en welke score?
+2. Welke maatregel, en is het techniek of organisatie?
+3. Wat is de grens: welke aanval of fout komt er nog doorheen?
+4. Wat blijft er over, met een nieuwe score?
+
+## Stap 1: planningsblad
+
+| Mijlpaal | Wanneer | Afgetekend door docent |
+| --- | --- | --- |
+| M1 Schets, gegevens en drie risico's met reden en score klaar | 0:29 in de les | |
+| M2 Minstens drie maatregelen met grens voor je hoogste risico's, restrisico begonnen | 0:40 in de les | |
+| M3 Het complete advies ingeleverd | ............ (datum) | |
+| M4 Uitleg van één rij in een gesprek van twee minuten | wordt nog afgesproken | |
+
+Thuis nog nodig volgens mij: ............ minuten (havo reken op 35, vwo op 45).
+
+## Hierop word je beoordeeld
+
+| Onderdeel | Weging | Dit betekent niveau 2 (goed) |
+| --- | --- | --- |
+| 1 Toepassing en gegevens | 10 | Een duidelijke schets met onderdelen, gebruikers en gegevens; bij elk gegeven de belangrijkste eigenschap (vertrouwelijk, juist of beschikbaar) |
+| 2 Risicoanalyse | 25 | Havo vier, vwo vijf risico's, elk met plek, wat gebeurt er, soort (mens, techniek, organisatie), kans en gevolg met een korte reden, en een score die klopt (kans maal gevolg) met de klasse (laag, midden, hoog) |
+| 3 Technische maatregelen | 20 | Bij je hoogste risico's (havo de twee hoogste, vwo alle met score 6 of meer) een passende techniek met een concrete grens; minstens twee soorten techniek in het advies; vwo ook waarom niet een andere |
+| 4 Organisatorische maatregelen | 15 | Bij dezelfde risico's een regel, werkwijze of oefening met wie, wat en wanneer, en een grens |
+| 5 Afweging en restrisico | 10 | Per gekozen maatregel een restrisico met een nieuwe score; een keuze (verkleinen of accepteren) met een reden; vwo ook wat het kost en voor wie |
+| 6 Verzorging en werkwijze | 5 | Op tijd ingeleverd, leesbaar, hulp en bronnen vermeld in het logboek |
+| 7 Uitleg in het gesprek | 15 | Eén rij zelfstandig uitleggen met de vier vragen |
+
+Niveau 0 is ontbreekt of fout. Niveau 1 is begonnen of niet af. Niveau 3 is meer dan goed (bijvoorbeeld bij risico's alle drie de soorten en een reden voor de volgorde): vraag je docent naar het hele model. Onderdeel 7 is een gesprek per leerling.
+
+## Stap 2: kies een scenario, teken en zet de gegevens erbij
+
+Kies één scenario (of bedenk er een met toestemming van de docent). Teken op papier de onderdelen (apparaten, servers, diensten van anderen), de gebruikers en welke gegevens waar staan. Zet bij elk gegeven (het activum, N1.1) de belangrijkste eigenschap: moet het geheim blijven, moet het kloppen, of moet het altijd beschikbaar zijn?
+
+**A. Thuiszorg Zonnebloem.** Vijftien zorgverleners bezoeken cliënten thuis. Een app toont het rooster en de afspraken met korte notities (wat een cliënt nodig heeft). De notities staan op een server bij een hostingbedrijf. Het kantoor heeft twee medewerkers die de roosters maken.
+
+**B. Sporthal Waterlelie.** Leden komen binnen met een app op hun telefoon die de deur opent. De sporthal heeft een ledenlijst (namen, abonnement), een kassa in het café en een beheerder die tijdelijk een vrijwilliger toegang geeft.
+
+**C. Schoolkantine Smul.** Leerlingen bestellen via een site en betalen via een betaaldienst van een ander bedrijf. De kantine heeft drie medewerkers, waaronder twee scholieren met een bijbaan. Bestellingen komen op een scherm in de keuken.
+
+**D. Stichting Boekenlift.** Vrijwilligers lenen boeken uit aan kinderen in een wijk. Een gedeelde online map heeft de ledenlijst, de uitleenlijst en een lijst met adressen. Vrijwilligers wisselen vaak.
+
+**E. Festival Zomerklank.** Bezoekers kopen online kaartjes met een code en laten die bij de ingang scannen. De organisatie heeft een kaartverkoopsite en een scanapp voor de medewerkers bij de poort. Vrijwilligers werken alleen op de festivaldag.
+
+Fietsdeel is het voorbeeld uit de les en is geen scenario.
+
+Mijn scenario: ............................................
+
+Schets:
+
+(ruimte voor een tekening, ongeveer een halve pagina)
+
+Gegevens en eigenschap:
+
+| Gegeven | Wie gebruikt het | Belangrijkste eigenschap |
+| --- | --- | --- |
+| | | |
+| | | |
+| | | |
+
+## Stap 3: risico's
+
+Schrijf voor M1 drie risico's, thuis maak je het aantal af: havo vier, vwo vijf. Gebruik de methode van N1.5. Kans en gevolg zijn cijfers van 1 tot 3, met een korte reden. Score = kans × gevolg; 6 of meer is hoog, 3 of 4 midden, 1 of 2 laag. De plek is de kwetsbaarheid, "wat gebeurt er" is de bedreiging (N1.1). Soort: mens, techniek of organisatie. De eerste rij is een voorbeeld uit de les.
+
+| # | Plek | Wat gebeurt er | Soort | Kans en reden | Gevolg en reden | Score (klasse) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Fietsdeel | beheerportaal | beheerder hergebruikt een wachtwoord | mens | 3: gebeurt vaak | 3: portaal ziet alle ritten | 9 (hoog) |
+| 1 | | | | | | |
+| 2 | | | | | | |
+| 3 | | | | | | |
+| 4 (havo en vwo) | | | | | | |
+| 5 (vwo) | | | | | | |
+
+Welk risico heeft de hoogste score? Nummer: ......  Welk heeft de laagste? Nummer: ......  Klopt het dat de versleuteling zelf lager staat dan een menselijke fout? Ja / nee, want: ............................................
+
+## Stap 4: maatregelen met grens
+
+Havo: bij de twee hoogste risico's. Vwo: bij elk risico met score 6 of meer. Per risico een technische maatregel én een organisatorische maatregel, elk met een grens. Eén rij (één maatregel) is ongeveer drie minuten; voor M2 schrijf je er drie.
+
+Technische maatregelen om uit te kiezen (mag ook een andere uit E2.3 of N2.2 tot en met N2.3):
+
+| Techniek | Doet | Les |
+| --- | --- | --- |
+| versleutelen (gedeelde sleutel, sleutelpaar of hybride) | maakt de inhoud onleesbaar voor een luisteraar | N2.2 |
+| handtekening en certificaat | laat zien van wie iets komt en dat het niet is veranderd | N2.3 |
+| passkey of tweede stap | de server bewaart geen wachtwoord dat je kunt hergebruiken | N2.3, E2.3 |
+| uitdaging en antwoord | een afgeluisterd antwoord werkt niet een tweede keer | N2.3 |
+| hash met zout | gelekte wachtwoordlijsten zijn minder bruikbaar | E2.3 |
+| updates | bekende fouten worden gedicht | E2.3 |
+
+Organisatorische maatregelen: back-up met 3-2-1 en een herstelproef, minste rechten, beleid (wie, wat, wanneer), een geoefend draaiboek, training tegen nepmails (N2.4).
+
+| Risico | Maatregel | Techniek of organisatie | Wat dekt het | Grens: wat niet | Nieuwe score |
+| --- | --- | --- | --- | --- | --- |
+| Fietsdeel 1 | passkey | techniek | geen wachtwoord om te hergebruiken | telefoon kwijt | |
+| Fietsdeel 1 | minste rechten, elk kwartaal nakijken | organisatie | een gehackt account kan minder | mensen omzeilen regels | 1 × 2 = 2 |
+| | | | | | |
+| | | | | | |
+| | | | | | |
+| | | | | | |
+| | | | | | |
+
+## Stap 5: cryptokeuze en restrisico
+
+Kies minstens twee soorten techniek uit het advies en leg uit waarom (havo: één zin per keuze; vwo: ook waarom niet een andere).
+
+| Techniek | Waar in mijn toepassing | Waarom deze | Waarom niet een andere (vwo) |
+| --- | --- | --- | --- |
+| | | | |
+| | | | |
+
+Restrisico: wat blijft er over na de maatregelen, met nieuwe kans, gevolg, score en klasse?
+
+............................................................................................................
+
+Keuze uit de vier van N1.5 voor wat overblijft (verkleinen, vermijden, overdragen of accepteren) en de reden (havo: accepteren of nog iets doen; vwo: ook waarom niet overdragen of vermijden): ............................................................
+
+Wat het kost, in tijd of geld, en voor wie: ............................................................
+
+## Stap 6: controlelijst, logboek en eigen werk
+
+Vink af wat klopt:
+
+- [ ] Elk risico heeft een kans en een gevolg met reden, een score die klopt met kans × gevolg, en een soort.
+- [ ] Mijn hoogste risico's (havo twee, vwo alle met score 6 of meer) hebben een technische en een organisatorische maatregel.
+- [ ] Elke maatregel heeft een grens ("welke aanval komt er nog doorheen?").
+- [ ] Bij elke maatregel staat een restrisico met een nieuwe score, en ik heb gekozen tussen verkleinen en accepteren, met reden.
+- [ ] Ik heb minstens twee soorten techniek gekozen en kan zeggen waarom.
+- [ ] Ik heb niets uitgeprobeerd op een echt systeem.
+- [ ] Ik kan elke rij uitleggen met de vier vragen.
+
+Logboek: welke hulp heb ik gebruikt (AI-hulp, boek, klasgenoot, site) en voor welk onderdeel?
+
+| Wat | Voor welk onderdeel | Wat heb ik zelf aangepast |
+| --- | --- | --- |
+| | | |
+
+Terugblik (één zin): wat doe ik een volgende keer anders? ............................................
+
+Uitleg voorbereiden: ik kies rij nummer ...... en kan de vier vragen daarbij zeggen.
+
+## Exit-ticket (inleveren bij de deur)
+
+1. Mijn zwaarste risico met plek, soort en score: ............................................
+2. Een technische en een organisatorische maatregel erbij, met de grens: ............................................
+3. Wat blijft er over, met een nieuwe score? Verklein of accepteer ik het, en waarom? ............................................
+4. Thuis nog nodig: ............ minuten. Wat moet ik nog doen? ............................................

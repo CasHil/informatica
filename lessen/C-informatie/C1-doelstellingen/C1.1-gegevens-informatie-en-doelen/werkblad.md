@@ -97,7 +97,7 @@ Een thermostaat doet dit, steeds opnieuw: hij meet de temperatuur, vergelijkt di
 
 **c.** Na het aanzetten van de verwarming meet de thermostaat een andere temperatuur. Wat is dat voor het systeem: gegevens, informatie of allebei? Leg uit.
 
-**d.** Het energiebedrijf krijgt elke dag dezelfde metingen. Noem één vraag van de bewoner en één vraag van het energiebedrijf waarvoor de metingen informatie zijn, en zeg bij elk welk doel erbij hoort.
+**d.** (huiswerk) Het energiebedrijf krijgt elke dag dezelfde metingen. Noem één vraag van de bewoner en één vraag van het energiebedrijf waarvoor de metingen informatie zijn, en zeg bij elk welk doel erbij hoort.
 
 ## Opdracht 6: je eigen telefoon (extra)
 

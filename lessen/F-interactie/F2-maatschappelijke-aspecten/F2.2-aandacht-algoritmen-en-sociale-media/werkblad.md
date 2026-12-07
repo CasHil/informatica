@@ -76,7 +76,7 @@ Je werkt bij een verzonnen app. Je baas wil dat de kijktijd 10% omhoog gaat. Jij
 
 Bedenk een derde doel voor de feed, naast "zo lang mogelijk kijken" en "wat jij koos". Bijvoorbeeld: "elk onderwerp even vaak" of "wat je vrienden delen".
 
-1. Wat gaat er in de simulatie met de balken gebeuren? Voorspel eerst.
+1. Wat zou er in de simulatie met de balken gebeuren, als de feed dit doel had? Voorspel eerst.
 2. Wie zou dit doel leuk vinden, en wie niet? Waarom?
 3. Verdient de app hieraan? Waarom wel of niet?
 

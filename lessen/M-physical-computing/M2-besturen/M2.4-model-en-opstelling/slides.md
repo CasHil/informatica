@@ -1,0 +1,223 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "M2.4 Practicum: het proces modelleren en de opstelling bouwen"
+info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M2 Besturen.
+layout: cover
+transition: fade
+---
+
+# Een proces bestuurd
+
+Practicum in drie lessen. Les 1: model en opstelling
+
+<!--
+Les M2.4, de eerste van drie practicumlessen (M2.4, M2.5, M2.6). Vorige les: op tijd reageren (M2.3). Volgende les: de besturing programmeren en testen (M2.5).
+Klaarleggen: werkblad M2.4 (één per leerling, ze bewaren het drie lessen), wisbordjes en stiften, briefjes voor het exit-ticket, de lijst met tweetallen (vooraf gemaakt, bij de deur).
+Per tweetal één computer met Python 3.11 of nieuwer en een editor (bijvoorbeeld Thonny), met de map materiaal van deze les: sim_microbit.py, scenarios.py en opstelling_test.py in één map.
+Wie een echte micro:bit heeft, mag hem gebruiken; elke stap werkt ook zonder.
+-->
+
+---
+clicks: 1
+---
+
+# Welk onderdeel van de regelkring is je programma?
+
+<Keuze :opties="['De sensor', 'De regelaar', 'De actuator', 'Het proces']" :goed="1" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit M2.2, de regelkring: meten, beslissen, bijsturen.
+Iedereen schrijft een letter op het wisbordje, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed is B: het programma meet (via de sensor), beslist en stuurt bij (via de actuator). Dat is de regelaar.
+Wie A of C kiest, denkt aan wat het programma aanraakt in plaats van wat het is. Wie D kiest: het proces is wat bestuurd wordt (de kamer, de plant, de deur).
+Brug: "Vandaag kies je een proces en maak je het model. Eerst: wanneer is een besturing goed?"
+-->
+
+---
+clicks: 2
+---
+
+# Welke thermostaat is beter?
+
+<Eisen />
+
+<!--
+ONTDEKKEN (0:03 tot 0:09). Bedien deze slide in het venster dat de klas ziet. Eerst voorspellen, dan klikken.
+Klik 0: twee thermostaten in dezelfde kamer, 300 seconden. De wens: "de kamer moet lekker warm zijn." Vraag: "Welke is beter? Wisbordje A of B, en schrijf één woord waarom." Bordjes omhoog. Verwacht: een deel zegt A (rustiger), een deel B (blijft dichter bij 20). Ze kunnen het niet echt beslissen.
+Klik 1: de eis "na 60 s hoogstens 2 s buiten 19 tot 21 graden". Beide halen hem. "De wens zag geen verschil. Waarom niet?" Omdat "lekker warm" niet te meten is.
+Klik 2: de eis "de verwarming schakelt hoogstens 40 keer in 300 s". A: 21 keer, goed. B: 115 keer, fout. Vraag: "Waarom is dit een eis die ertoe doet?" Een relais of een verwarmingselement slijt als het steeds schakelt.
+Voor ik doorga zegt een leerling in eigen woorden wat een eis meetbaar maakt. Ik zeg zelf nog niets over "getal, grens en moment".
+De gegevens komen uit de nagebootste kamer van dit practicum (Kamer met ruis, scenarios.py met sim_microbit.py).
+-->
+
+---
+layout: statement
+---
+
+# Een eis heeft een getal, een grens en een <Marker>moment</Marker>
+
+<!--
+ONTDEKKEN (0:09). De naam voor wat ze net zelf zagen. Voorbeeld op het bord: "na 60 s" is het moment, "hoogstens 2 s" is het getal met de grens, "buiten 19 tot 21 graden" zegt wat je meet.
+Zo'n eis kun je testen, en dan is de test een getal: gehaald of niet gehaald. Een wens kun je niet testen.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Meetbare eisen voor een proces opstellen
+- Het proces modelleren met een diagram en een regelkring
+- Een sensor ijken en de opstelling controleren
+
+</Stagger>
+
+<!--
+DOELEN (0:09 tot 0:10). De doelen komen na de ontdekking, zodat ze die niet verklappen.
+Waarom dit ertoe doet: een besturing bouw je pas als je weet wat goed is (de eisen) en hoe het proces zich gedraagt (het model). Wie meteen gaat programmeren, weet na een uur niet of het werkt. Over drie lessen laat je zien dat jouw systeem de eisen haalt.
+-->
+
+---
+
+# Drie lessen, zes mijlpalen
+
+<Practicumroute :nu="1" />
+
+<!--
+DE ROUTE (0:10 tot 0:11). Vandaag mijlpaal 1 en 2. Ik zeg vier dingen, in deze volgorde, en wijs ze aan op het werkblad:
+(1) Jullie kiezen een proces: een kamer met een verwarming, een plantenbak met een pomp, of een slagboom. Een eigen idee mag als ik het goedkeur en de simulatie het aankan.
+(2) Tweetallen: de typer typt, de meelezer leest het model voor en bedenkt de test. Per stap wisselen.
+(3) Het cijfer: het systeem telt voor jullie samen, het uitleggen van je eigen besturing, het logboek en de demo voor jou alleen. De volledige rubric staat in M2.6; de korte versie staat op het werkblad.
+(4) Eigen werk: elke regel moet je kunnen uitleggen. Of een AI-hulp als uitleg mag, beslis ik vooraf en zeg ik hier.
+Vragen over de beoordeling beantwoord ik tijdens het werken aan tafel.
+-->
+
+---
+clicks: 1
+---
+
+# Welke eis is meetbaar?
+
+<Keuze :opties="['De kamer is lekker warm', 'De pomp werkt goed', 'Na 60 s hoogstens 2 s buiten 19 tot 21 graden', 'De slagboom is snel']" :goed="2" />
+
+<!--
+UITLEG stap 1 (0:11 tot 0:13). Eén idee: een eis heeft een getal, een grens en een moment. CONTROLE 1: wisbordjes, tegelijk omhoog.
+Goed is C: een getal (2 s), een grens (hoogstens) en een moment (na 60 s).
+Wie A, B of D kiest, noemt een wens. Vraag: "Welke test ga je doen, en wat is dan het getal?" Daar kunnen ze geen antwoord op geven.
+Vervolg: "Hoe maak je van D een eis?" Bijvoorbeeld: "een auto wacht hoogstens 3500 ms". Dat is de deadline van M2.3.
+Eén eis in elk werkblad is een reactie-eis met een deadline: aan het eind van stap 2 reken je uit hoe groot de ronde mag zijn (M2.3).
+Minder dan 80% goed: nog twee voorbeelden op het bord, een wens en een eis, en vraag steeds: wat is het getal?
+-->
+
+---
+clicks: 4
+---
+
+# Het model: toestanden en een regelkring
+
+<Modelblad />
+
+<!--
+VOORDOEN, hardop denken (0:13 tot 0:18). Ik modelleer een ander systeem dan de drie van het werkblad: een koelkastdeur die alarm geeft als hij te lang openstaat. Eén klik per denkstap.
+Klik 0: "De sensor ziet of de deur open is: één bit. De eis: het alarm klinkt binnen 60 s na het openen. Dat is meetbaar: getal 60, grens binnen, moment na het openen."
+Klik 1: "Eerst de toestanden. Waar kan mijn systeem zijn? De deur is dicht. De deur is open. En het alarm klinkt. Drie toestanden."
+Klik 2: "Nu de overgangen. Van dicht naar open: de deur gaat open. Dat kan de sensor zien. Van open naar dicht: de deur gaat dicht. Van open naar alarm: de deur staat 60 s open. Dat kan ik meten met de klok. En van alarm naar dicht: de deur gaat dicht. Elke pijl heeft een voorwaarde die ik kan meten. Mist er een toestand? Wat als de sensor stuk is? Bij een kamer of een plantenbak zet ik daar een toestand fout voor."
+Klik 3: "De regelkring. De sensor meldt aan mijn programma, dat is de regelaar. Het programma stuurt de zoemer aan, de actuator. De zoemer werkt op de deur, het proces. De deur levert weer sensorwaarden: de kring is rond."
+Klik 4: "Een verstoring komt van buiten en maakt dat het proces anders gaat dan ik wil: iemand laat de deur open. En ik zet de deadline bij de pijl waar hij bij hoort: 60 s."
+Slotzin: "Dit blad is mijn bouwtekening. Ik programmeer pas in de volgende les."
+-->
+
+---
+clicks: 1
+---
+
+# Op een pijl staat wat de sensor kan zien
+
+Welke tekst hoort op de pijl van open naar alarm?
+
+<Keuze :opties="['de deur staat 60 s open', 'het alarm', 'de zoemer gaat aan', 'de deur']" :goed="0" />
+
+<!--
+CONTROLE 2 (0:18 tot 0:20). Wisbordjes, tegelijk omhoog. Goed is A: een voorwaarde die je met de sensor en de klok kunt controleren.
+Wie B of C kiest, schrijft op wat er gebeurt in de toestand alarm (de actie, de zoemer). Dat hoort bij de toestand, niet bij de overgang.
+Wie D kiest, noemt een ding en geen voorwaarde.
+Minder dan 80% goed: samen een tweede pijl doen, bijvoorbeeld alarm naar dicht, en vragen: "Wat ziet de sensor?"
+-->
+
+---
+layout: statement
+---
+
+# Ijken: deel het sensorverschil door het gradenverschil
+
+<!--
+UITLEG stap 2 (0:20 tot 0:21). Eén idee, ophalen uit M1.4. Een sensor geeft een getal, geen graden. Met twee metingen weet je hoeveel getal bij één graad hoort.
+Voorbeeld op het bord, hardop: "Bij 20 graden geeft mijn sensor 200 en bij 30 graden 400. Het verschil is 200 sensor en 10 graden. 200 gedeeld door 10 is 20 per graad. Met één meting ken ik de lijn niet, met twee wel. En ik meet liever een paar keer en neem het gemiddelde, want er zit ruis op."
+Daarna: "Bij het werkblad meten jullie dat zelf, met opstelling_test.py." In M1.4 hoorde er ook een nulpunt bij (140). De nagebootste sensor van dit practicum begint bij 0, dus delen is genoeg; het werkblad laat dat nagaan.
+-->
+
+---
+clicks: 1
+---
+
+# Bij 15 graden geeft de sensor 300, bij 25 graden 700
+
+Hoeveel sensorwaarde hoort bij één graad?
+
+<Keuze :opties="['4', '80', '40', '700']" :goed="2" />
+
+<!--
+CONTROLE 3 (0:21 tot 0:22). Wisbordjes, tegelijk omhoog. Goed is C: (700 min 300) gedeeld door (25 min 15) is 400 gedeeld door 10 is 40.
+Wie A (4) kiest, deelt 400 door 100: het verschil in sensorwaarde, maar niet door het gradenverschil. Wie B (80) kiest, deelt door 5 in plaats van 10. Wie D (700) kiest, neemt één meting als factor.
+Vervolg: "Welke sensorwaarde hoort bij 20 graden?" 300 + 5 maal 40 is 500.
+Minder dan 80% goed: op het bord twee kolommen, graden en sensor, en het verschil per kolom.
+Slagboom-tweetallen ijken geen getal: zij meten hoe lang de boom nodig heeft om te openen. Dat is hun actuatortijd uit M2.3. Zeg dit hardop.
+-->
+
+---
+
+# Nu jij: kies, modelleer en bouw
+
+- Stap 1: proces kiezen, eisen schrijven
+- Stap 2: toestanden, regelkring, ronde
+- Stap 3: aansluiten en ijken
+
+<Timer :minuten="24" />
+
+<!--
+PRACTICUM (0:22 tot 0:46). Alleen starten als controle 2 en 3 goed gingen. Zo niet, doe eerst een voorbeeld klassikaal.
+Ik loop langs elk tweetal. Mijlpaal 1 teken ik af tijdens stap 3 (zie het lesplan voor de criteria); mijlpaal 2 aan het eind of in M2.5.
+Tijdbewaking: 0:28 elk tweetal heeft een proces en eisen; 0:36 elk tweetal werkt aan het model of aan stap 3; 0:44 "Leg je pen neer. Schrijf in je logboek wat af is en wat je thuis doet."
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Eén eis van jullie proces, met getal, grens en moment
+2. De toestanden van jullie model
+3. Het getal van het ijken en wat het zegt
+4. Wat is nog onduidelijk?
+
+<!--
+EXIT-TICKET (0:46 tot 0:50). Op een briefje, alleen, naam erop, ook als je in een tweetal werkt. Inleveren bij de deur.
+Antwoorden. 1: een eis met getal, grens en moment (doel 1). 2: ten minste drie toestanden, waarvan bij kamer en plantenbak ook fout (doel 2). 3: kamer ongeveer 20 per graad, plantenbak ongeveer 10 per procent, slagboom: de boom opent in 2000 ms (doel 3).
+Na de les leg ik de briefjes per tweetal naast elkaar. Schrijven twee partners iets anders op, dan begin ik in M2.5 bij dat tweetal.
+-->
+
+---
+layout: end
+---
+
+# Volgende les: de besturing programmeren
+
+Het model wordt een programma
+
+<!--
+AFSLUITING (0:49). Vooruitblik op M2.5. Volgende les maken jullie van het toestandsdiagram een programma, draaien het op de nagebootste wereld en testen het tegen de eisen. Neem het werkblad en jullie model mee.
+-->

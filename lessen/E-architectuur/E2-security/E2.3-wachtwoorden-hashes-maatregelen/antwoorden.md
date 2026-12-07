@@ -13,7 +13,7 @@
 | Bedreiging | Maatregel | Laag |
 | --- | --- | --- |
 | Meekijken op open wifi | versleutelen (HTTPS) | logische laag (de pakketjes onderweg) |
-| Een virus versleutelt alle bestanden | updates en een back-up | updates: toepassingslaag of logische laag (waar de fout zit); back-up: fysieke laag (kopie op een andere plek) |
+| Een virus versleutelt alle bestanden | updates en een back-up | updates: logische laag (de fout in het besturingssysteem, zoals in E2.1); back-up: fysieke laag (kopie op een andere plek) |
 | Water in de serverruimte | back-up op een andere plek | fysieke laag |
 
 Vergelijking met het huiswerk: leerlingen schreven in E2.1 eigen woorden op. Een idee past als het hetzelfde doet als de maatregel (bijvoorbeeld "een kopie op een andere plek" is een back-up). Een idee kan beter zijn als het alleen helpt bij één kant (bijvoorbeeld "niet op de server zetten" helpt niet als het toch gebeurt).
@@ -60,9 +60,9 @@ Veelgemaakte fouten: 26 en 94 verwisselen; lengte en aantal soorten optellen in 
 | --- | --- | --- | --- |
 | Een verloren usb-stick met persoonlijke gegevens | versleutelen van de stick (E2.2) | fysieke laag | vertrouwelijkheid |
 | Meekijken op open wifi | versleutelen: HTTPS (E2.2) | logische laag | vertrouwelijkheid |
-| Een leerling verandert zijn eigen cijfer | inloggen met een hash met zout en een tweede stap; alleen de docent mag cijfers wijzigen | toepassingslaag | integriteit |
+| Een leerling verandert zijn eigen cijfer | een tweede stap bij het inloggen van de docent; in de app: alleen de docent mag cijfers wijzigen | toepassingslaag | integriteit |
 | Een webshop valt om bij te veel bezoekers | firewall (filtert nepverkeer), meer servers | logische laag | beschikbaarheid |
-| Een virus versleutelt alle bestanden | updates en back-up | toepassingslaag of logische laag, en fysieke laag | beschikbaarheid |
+| Een virus versleutelt alle bestanden | updates en back-up | logische laag (updates) en fysieke laag (back-up) | beschikbaarheid |
 | Water of brand in de serverruimte | back-up op een andere plek | fysieke laag | beschikbaarheid |
 
 **b.** Het virus: updates dichten de fout waardoor het virus binnenkwam (voorkomen); een back-up zorgt dat je nog een kopie hebt als het toch gebeurt (herstellen). Elke maatregel doet een ander deel, in een andere laag.
@@ -79,7 +79,7 @@ Veelgemaakte fouten: 26 en 94 verwisselen; lengte en aantal soorten optellen in 
 
 **d.** Eigen antwoord. Controleer: de hash is van zout plus wachtwoord, en de klasgenoot ziet het wachtwoord niet.
 
-**e.** Op een gewone computer meestal 10^5 tot enkele 10^6 hashes per seconde (de uitkomst hangt af van de computer en van Python; bij nakijken rond 1,8 miljoen). 26^8 gedeeld door 1,8 · 10^6 is ongeveer 1,2 · 10^5 seconden, ruim een dag. Het verschil met 21 seconden: de aanname van 10^10 per seconde komt van speciale hardware, niet van een gewone computer met Python.
+**e.** Op een gewone computer meestal 10^5 tot enkele 10^6 hashes per seconde (de uitkomst hangt af van de computer en van Python). Bij 10^6 per seconde is 26^8 gedeeld door 10^6 ongeveer 2,1 · 10^5 seconden, ruim twee dagen; bij 10^5 per seconde ruim 24 dagen. Het verschil met 21 seconden: de aanname van 10^10 per seconde komt van speciale hardware, niet van een gewone computer met Python.
 
 ## Opdracht 6
 

@@ -43,9 +43,9 @@ const rijen = [
 
 <style>
 .ex { margin-top: 4px; }
-.slidev-layout table.ex-tabel { font-size: 28px; margin-top: 8px; }
+.slidev-layout table.ex-tabel { font-size: 26px; margin-top: 4px; }
 .ex-tabel th { font-size: 22px; padding-right: 60px; }
-.ex-tabel td { padding-top: 8px; padding-bottom: 8px; padding-right: 60px; font-variant-numeric: tabular-nums; }
+.ex-tabel td { padding-top: 3px; padding-bottom: 3px; padding-right: 60px; font-variant-numeric: tabular-nums; }
 .ex-rij { opacity: 0; transition: opacity 0.4s ease; }
 .ex-rij.is-aan { opacity: 1; }
 .ex-n { font-weight: 900; color: var(--c-forest); }

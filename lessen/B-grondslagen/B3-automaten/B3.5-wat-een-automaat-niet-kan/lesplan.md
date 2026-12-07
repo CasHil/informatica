@@ -7,7 +7,7 @@
 | **Eindtermen** | B3 (eindige automaten gebruiken om algoritmen te karakteriseren: de grens van wat een eindige automaat kan) |
 | **Niveau** | alleen vwo, met een basisroute en een verdiepingsroute bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet (een review door Claude Fable 5.2 is halverwege afgebroken) |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | B3.4 Van automaat naar programma |
 | **Volgende les** | B4.1 Een taal met regels: wat is een grammatica? (havo gaat van B3.4 direct naar B4.1) |
 | **Voorkennis** | een eindige automaat lezen en tekenen: toestand, overgang, begintoestand, eindtoestand, accepteren en afwijzen (B3.1 tot en met B3.3); dat een ontbrekende pijl afwijzen betekent (B3.4); een functie met een lus en een variabele die groeit (D1.8, D1.14); `for teken in tekst` (D1.15) |
@@ -124,14 +124,14 @@ Wat de foute antwoorden betekenen:
 | Opdracht | Inhoud | Minuten basis | Minuten verdieping |
 | --- | --- | --- | --- |
 | 2 | Vijf talen: kan een eindige automaat dit, ja of nee, met een reden (papier) | 5 | 4 (alleen 2a tot en met 2e) |
-| 3 | De telmachine: hoeveel toestanden voor n tot en met 10 (papier) | 2 | overslaan |
-| 4 | Het duivenhokargument zelf invullen voor a<sup>n</sup>b<sup>n</sup> en voor "evenveel a's als b's" (papier) | huiswerk (10) | 7 (4a en 4b) |
-| 5 | Een programma met een teller voor haakjes (computer, opstarten meegerekend; de computers staan al aan) | 4 | huiswerk (8) |
+| 3 | De telmachine: 3a en 3b (papier); 3c is huiswerk | 4 | overslaan |
+| 4 | Het duivenhokargument zelf invullen voor a<sup>n</sup>b<sup>n</sup> en voor "evenveel a's als b's" (papier) | extra | 7 (4a en 4b) |
+| 5 | Een programma met een teller voor haakjes (computer) | huiswerk (10) | huiswerk (10) |
 | 6 | Extra: een automaat voor "deelbaar door 3" in binair | extra | extra |
 
-Huiswerk: basis opdracht 4, ongeveer 10 minuten, en wie opdracht 5 niet af had, maakt die af (ongeveer 12 minuten in totaal). Verdieping opdracht 4c en 5, ongeveer 12 minuten. Opdracht 6 is vrijwillig.
+In de les: basis 5 + 4 = 9 minuten, verdieping 4 + 7 = 11 minuten; bij de basis zijn de twee overige minuten voor opstarten en nakijken. Huiswerk: basis opdracht 5 en 3c, ongeveer 13 minuten. Verdieping opdracht 4c en 5, ongeveer 15 minuten. Opdracht 6 is vrijwillig.
 
-Opdracht 2, 3 en 4 kunnen op papier; opdracht 5 en 6 hebben een computer met Python nodig (Thonny is een voorbeeld). Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Opdracht 2, 3 en 4 kunnen op papier; opdracht 5 en 6 hebben een computer met Python nodig (Thonny is een voorbeeld) en zijn dus thuiswerk. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 
 ## Afsluiting (exit-ticket)
 
@@ -148,8 +148,8 @@ Slide 19: een programma met een teller kan het wel, een eindige automaat niet. D
 ## Differentiatie havo/vwo
 
 - **Havo:** niet in het havo-programma; havo gaat van B3.4 direct naar B4.1. De havo-leerling die dit toch wil weten, krijgt slide 3 tot en met 6 als puzzel.
-- **Basisroute (vwo):** opdracht 2, 3 en 5. De leerling herkent wat een grens heeft en wat niet, en ziet dat een programma met een teller verder komt. Geen eigen bewijs.
-- **Verdiepingsroute (vwo):** opdracht 2 en 4. De leerling schrijft het duivenhokargument zelf op voor a<sup>n</sup>b<sup>n</sup> en voor "evenveel a's als b's", en legt uit waarom het niet werkt voor "even aantal a's".
+- **Basisroute (vwo):** opdracht 2 en 3 in de les, opdracht 5 thuis. De leerling herkent wat een grens heeft en wat niet, en ziet dat een programma met een teller verder komt. Geen eigen bewijs (opdracht 4 is extra).
+- **Verdiepingsroute (vwo):** opdracht 2 en 4 in de les, opdracht 5 thuis. De leerling schrijft het duivenhokargument zelf op voor a<sup>n</sup>b<sup>n</sup> en voor "evenveel a's als b's", en legt uit waarom het niet werkt voor "even aantal a's".
 - **Sneller klaar (beide):** opdracht 6, deelbaar door 3 in binair (binaire getallen: C4.1; wie die les nog niet had, slaat opdracht 6 over). Dat lijkt op tellen, maar het kan met drie toestanden, want je hoeft alleen de rest te onthouden.
 - **Meer steun nodig:** opdracht 1b klassikaal, en bij opdracht 2 per taal één hulpvraag: "heeft het getal een grens?"
 
@@ -168,5 +168,5 @@ Slide 19: een programma met een teller kan het wel, een eindige automaat niet. D
 - Deck: `slides.md` in deze map (`npm run les -- B3.5` vanuit `tooling/projects/informatica`). Slide 4, 5, 10 en 12 hangen aan het kliknummer en werken bij terugklikken en springen.
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md). De tekening van de telmachine staat in de map `afb/`.
 - Wisbordjes en stiften, kladpapier voor de ontdekking, briefjes voor het exit-ticket.
-- Computers met Python 3.11 of nieuwer voor opdracht 5 en 6. Er staan geen foutmeldingen in deze les.
+- Python 3.11 of nieuwer voor opdracht 5 en 6 (thuiswerk; in de les staan geen computers klaar). Er staan geen foutmeldingen in deze les.
 - De componenten `AutomaatTekening`, `AutomaatSpoor`, `Telmachine` en `Duivenhok` staan in `components/`; de automaten van de ophaalvraag in `components/automaten.ts`. `AutomaatTekening` en `AutomaatSpoor` zijn kopieën van die in B3.4. Bedien slide 4, 5 en 10 in het venster dat de klas ziet, niet in de presentatorweergave.

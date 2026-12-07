@@ -1,0 +1,352 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "Q3.1 Privacy beschermen: techniek, wet en gedrag"
+info: Informatica havo/vwo, keuzethema Q Maatschappij, subdomein Q3 Privacy.
+layout: cover
+transition: fade
+---
+
+# Wie beschermt jouw gegevens?
+
+Techniek, wet en gedrag
+
+<!--
+Les Q3.1. Vorige les in het thema: Q2.2 (wat mag niet, wie betaalt; vwo had daarna Q2.3, dat eindigde met "hoe bescherm je jezelf?"). Deze les is het antwoord. Volgende les: Q3.2 (onderzoek: werkt deze maatregel?). Voorkennis komt uit F3.1 (herleidbaar), F3.2 (AVG en AP) en F3.3 (afwegen).
+Klaarleggen: wisbordjes en stiften, werkblad Q3.1 (één per leerling), exit-tickets. Geen computer nodig. Zwemclub De Brasem, Noor en alle gegevens zijn verzonnen.
+-->
+
+---
+clicks: 1
+---
+
+# Waarom vind je iemand in een lijst zonder namen?
+
+Uit F3.1. Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['De gegevens samen passen bij één persoon', 'De computer raadt de namen', 'Er staat altijd een verborgen naam', 'Dat kan niet: zonder naam is het anoniem']" :goed="0" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit F3.1 (herleidbaar zonder naam). Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed is A. Wie B of C kiest, denkt dat er toch ergens een naam zit: het gaat juist om gegevens die samen bij één persoon passen. Wie D kiest, denkt dat zonder naam hetzelfde is als anoniem: dat is de meest gemaakte fout uit F3.1.
+Brug: "Vorige les ging het om wat niet mag en wie betaalt. Vandaag: als dat zo is, wat kun je er dan aan doen? En werkt dat?"
+-->
+
+---
+layout: statement
+---
+
+# Zwemclub De Brasem lekt een lijst zonder namen
+
+Hoeveel gegevens over Noor heb je nodig om haar rij te vinden?
+
+<!--
+ONTDEKKEN (0:03 tot 0:04). Zwemclub De Brasem en Noor zijn verzonnen. De lijst heeft twaalf leden, zonder naam, met geboortejaar, postcode, geslacht en een bijzonderheid.
+Voorspelling: iedereen schrijft een getal van 1 tot 4 op het wisbordje, op mijn teken omhoog. Ik tel de getallen op het bord. Nog niet klikken, nog niets zeggen over de uitkomst.
+-->
+
+---
+clicks: 3
+---
+
+# Vind Noor in de lijst
+
+<Ledenlijst modus="zoek" />
+
+<!--
+ONTDEKKEN (0:04 tot 0:08). Bedien deze slide in het venster dat de klas ziet. Eerst praten, dan klikken.
+Klik 1: "Noor is geboren in 2011." Vier rijen blijven over. Vraag: "Is dit genoeg om haar te vinden?"
+Klik 2: "Noor woont in postcode 7412." Twee rijen. "Nog niet."
+Klik 3: "Noor is een meisje." Eén rij. Gele rij: astma. "Wie had dit over Noor verteld? Staat haar naam erin?" Het zijn drie gegevens, geen van drie is geheim.
+Terug naar de voorspelling: hoeveel klopten? Vraag: "Welk gegeven hielp het meest? Welk het minst?" (het geboortejaar haalt de meeste rijen weg, geslacht de laatste.)
+Achtergrond voor mijzelf: in de VS bleek 87% van de mensen uniek te zijn op postcode, geslacht en geboortedatum (Sweeney, 2000). nakijken: later onderzoek vond een lager percentage, rond 63%. Zeg het pas na de les als iemand ernaar vraagt.
+-->
+
+---
+clicks: 4
+---
+
+# Wie kan hier iets aan doen?
+
+<div class="wk">
+<div v-click="1" class="wk-kol"><b>De club</b><span>past de lijst aan, voordat hij erin staat</span></div>
+<div v-click="2" class="wk-kol"><b>Een regel</b><span>verplicht de club om zuinig en veilig te zijn</span></div>
+<div v-click="3" class="wk-kol"><b>De leden</b><span>geven minder door en spreken iets af</span></div>
+</div>
+<div v-click="4" class="wk-naam">Techniek, wet en gedrag: drie soorten maatregelen.</div>
+
+<style>
+.wk { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 12px; }
+.wk-kol { background: #EDE5D0; border-radius: var(--r-sm); padding: 18px 20px; display: flex; flex-direction: column; gap: 10px; min-height: 170px; }
+.wk-kol b { font-size: 34px; color: var(--c-forest); }
+.wk-kol span { font-size: 24px; line-height: 1.25; }
+.wk-naam { margin-top: 26px; font-size: 30px; font-weight: 900; color: var(--c-forest); }
+</style>
+
+<!--
+ONTDEKKEN (0:08 tot 0:11). Eerst 1 minuut in tweetallen: "Wat had de club kunnen doen, zodat je Noor niet vindt? Schrijf twee ideeën." Ik loop rond en kies drie ideeën, één van elke soort als ze er zijn.
+Dan klikken, en ik sorteer de ideeën van de klas bij de kolommen. Vraag steeds: "Wie moet hier iets doen?"
+Klik 1: "De club past de lijst aan": gegevens weglaten of grover maken. Klik 2: "Een regel verplicht de club": niet meer vragen dan nodig, goed beveiligen, een lek melden. Klik 3: "De leden zelf": minder invullen, een afspraak in de club dat een lijst niet in de groepsapp mag.
+Klik 4: nu pas de naam: techniek, wet en gedrag. Ik zeg: "Dezelfde dreiging, drie manieren om er iets aan te doen. En ze werken niet allemaal even goed."
+Ik zeg tot klik 4 niets over de woorden technisch, juridisch of sociaal.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Een maatregel indelen: techniek, wet of gedrag
+- De kleinste groep (k) tellen en vergroten
+- Zeggen wat een maatregel niet tegenhoudt
+
+</Stagger>
+
+<!--
+DOELEN (0:11 tot 0:12). Eén klik per doel. Ze komen na de ontdekking, anders verklap ik de drie soorten.
+Doel 1: indelen (controle 1 en exit-ticket vraag 1). Doel 2: de kleinste groep tellen en vergroten (controle 2 en 3, opdracht 2, exit-ticket vraag 2). Doel 3: het gat (controle 4 en 5, exit-ticket vraag 3).
+Waarom dit ertoe doet: bijna elke organisatie zegt dat jouw gegevens "beschermd" zijn. Wie weet welke soort bescherming het is en wat hij niet doet, kan beter oordelen. Bouw je later zelf iets, dan kies je zo je maatregelen.
+-->
+
+---
+clicks: 3
+---
+
+# Wie of wat voert de maatregel uit?
+
+<div class="so">
+<div class="so-kop"><span>Soort</span><span>Wie voert het uit</span><span>Voorbeeld</span></div>
+<div v-click="1" class="so-rij"><b>Technisch</b><span>het systeem zelf</span><span>de lijst grover maken</span></div>
+<div v-click="2" class="so-rij"><b>Juridisch</b><span>de organisatie, door een regel</span><span>een lek melden binnen 72 uur</span></div>
+<div v-click="3" class="so-rij"><b>Sociaal</b><span>mensen, door gedrag of afspraak</span><span>minder delen, een clubafspraak</span></div>
+</div>
+
+<style>
+.so { display: flex; flex-direction: column; gap: 12px; margin-top: 8px; }
+.so-kop, .so-rij { display: grid; grid-template-columns: 220px 1fr 1fr; gap: 18px; align-items: center; }
+.so-kop { font-size: 18px; font-weight: 900; color: var(--c-moss); }
+.so-rij { background: #EDE5D0; border-radius: var(--r-sm); padding: 16px 20px; font-size: 24px; line-height: 1.2; }
+.so-rij b { font-size: 28px; color: var(--c-forest); }
+</style>
+
+<!--
+UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: je herkent de soort aan wie of wat het uitvoert. Voorspel eerst: "Bij klik 1 staat bij 'wie voert het uit' ..." laat een leerling aanvullen.
+Klik 1: technisch. De maatregel zit in het systeem; niemand hoeft er iets voor te onthouden. Klik 2: juridisch. Een regel verplicht een organisatie, met toezicht en een boete. Uit de AVG: de club moet een datalek in de regel binnen 72 uur na ontdekking melden bij de Autoriteit Persoonsgegevens (artikel 33). Dit is nieuw voor wie alleen F3 had; wie Q2.2 had, kent het uit opdracht 2c. nakijken: artikel 33 en de uitzondering als een lek geen risico geeft. De boete laat ik hier een woord blijven; bedragen alleen als een leerling ernaar vraagt (zie klik 2 van slide 13). Klik 3: sociaal. Het hangt af van wat mensen kiezen of afspreken.
+Wat er niet bij komt: de volledige lijst van wetten, en maatregelen die twee soorten mengen (een afspraak die door techniek wordt afgedwongen: zeg "dat is een mengvorm" en ga door).
+Let op de term: in de eindterm staat "technische, juridische en sociale maatregelen"; ik gebruik die woorden naast "techniek, wet en gedrag".
+-->
+
+---
+clicks: 1
+---
+
+# Lek melden binnen 72 uur, anders boete. Welke soort?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Technisch', 'Juridisch', 'Sociaal', 'Geen van de drie']" :goed="1" />
+
+<!--
+CONTROLE 1 (0:14 tot 0:16), doel 1. Wisbordjes, tegelijk omhoog.
+Goed is B: een regel verplicht de organisatie, met een boete. Wie A kiest, denkt dat alles met computers techniek is: hier is het een regel. Wie C kiest, denkt aan "mensen doen het": de club móét, dat is geen keuze. Wie D kiest, mist de vraag "wie voert het uit".
+Minder dan 80% goed: slide 7 opnieuw: bij elke rij de vraag "wie voert het uit?" en een nieuw voorbeeld: "De app versleutelt je bericht" (technisch).
+-->
+
+---
+clicks: 3
+---
+
+# Maak de lijst grover
+
+<Ledenlijst modus="grover" />
+
+<!--
+VOORDOEN (0:16 tot 0:23). Bedien deze slide in het venster dat de klas ziet. Ik denk hardop en zeg bij elke klik dezelfde drie zinnen: "Ik maak ... grover." "Hoeveel leden staan er nog alleen?" "Wat kan de club niet meer vragen?"
+Nieuw idee: de kleinste groep, k. Kijk naar de kolom Groep: hoeveel rijen zijn precies hetzelfde? De kleinste groep heet k. k = 1 betekent: iemand staat er helemaal alleen in.
+Voor klik 1: wisbordje "hoeveel leden hebben straks nog een eigen rij?" (goed: 4). Voor klik 2 en 3: wisbordje met k (goed: 2, daarna 3).
+Klik 1: "Ik maak de postcode grover: 7411 en 7412 worden 741 met een ster. Hoeveel leden staan er nog alleen? Vier gele rijen. k is nog 1. Wat kan de club niet meer vragen? Hoeveel leden in 7411 wonen."
+Klik 2: "Nu het geboortejaar: 2010 en 2011 worden één groep, 2012 en 2013 ook. Geen gele rijen meer, de kleinste groep is 2. Wie mijn rij zoekt, vindt twee rijen die passen en weet niet welke van de twee ik ben. Wat kan de club niet meer? Hoeveel leden in 2013 zijn geboren."
+Klik 3: "Nog één stap: het geslacht weg. Groepen van 3, 4 en 5. k is 3. Veiliger, maar de club weet niet meer hoeveel meisjes er zijn. Elke stap maakt mij veiliger en de lijst minder bruikbaar. Dat is de ruil." Dit is dezelfde afweging als in F3.3: wat win je, en wat kost het?
+Vakterm voor mijzelf: dit heet k-anonimiteit (Sweeney, 2002). Het woord "generaliseren" noem ik alleen bij vwo.
+-->
+
+---
+clicks: 1
+---
+
+# Wat is k in dit stukje van de lijst?
+
+<div class="kl">
+<table class="kl-t"><tbody>
+<tr><td>2010 of 2011</td><td>741*</td><td>meisje</td></tr>
+<tr><td>2010 of 2011</td><td>741*</td><td>meisje</td></tr>
+<tr><td>2010 of 2011</td><td>741*</td><td>jongen</td></tr>
+<tr><td>2010 of 2011</td><td>741*</td><td>jongen</td></tr>
+<tr><td>2010 of 2011</td><td>741*</td><td>jongen</td></tr>
+<tr><td>2012 of 2013</td><td>742*</td><td>meisje</td></tr>
+</tbody></table>
+<Keuze :opties="['1', '2', '3', '5']" :goed="0" />
+</div>
+
+<style>
+.kl { display: grid; grid-template-columns: 1fr 400px; gap: 40px; align-items: start; }
+.kl-t { border-collapse: collapse; font-size: 22px; margin-top: 0 !important; }
+.kl-t td { padding: 6px 22px 6px 0 !important; border-bottom: 1px solid var(--c-sage); }
+</style>
+
+<!--
+CONTROLE 2 (0:23 tot 0:25), doel 2. Wisbordjes, tegelijk omhoog.
+Goed is A (1): de laatste rij (2012 of 2013, 742*, meisje) staat er alleen. De kleinste groep telt, niet de grootste of het gemiddelde.
+Wie B kiest, telt de kleinste groep van de grote rijen (2) of kijkt naar de eerste twee rijen. Wie C kiest, telt de middelste groep (jongens). Wie D kiest, telt de grootste groep.
+Zeg bij elk fout antwoord: "Zoek de rij die er het meest alleen staat."
+Minder dan 80% goed: tel samen op het bord de groepen: 2, 3, 1. De kleinste is k.
+Daarna: "Wat betekent k = 1?" (iemand is te vinden) en "k = 3?" (er passen minstens drie leden bij je gegevens; ik weet niet welke).
+-->
+
+---
+clicks: 1
+---
+
+# Wat kost het om de lijst grover te maken?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Niets, de lijst blijft even goed', 'De lijst wordt langer', 'Je kunt minder vragen beantwoorden', 'De namen komen terug']" :goed="2" />
+
+<!--
+CONTROLE 3 (0:25 tot 0:27), doel 2. Wisbordjes, tegelijk omhoog.
+Goed is C. Wie A kiest, ziet de ruil niet: grover maken kost altijd detail. Wie B of D kiest, haalt iets erbij dat niet gebeurt.
+Als het tegenvalt: slide 9, het paneel rechts: de doorgestreepte vragen bij klik 1, 2 en 3.
+Verbind: "Maak ik de lijst zo grof dat iedereen in één groep zit, dan is k heel groot. En wat kan de club dan nog?" (niets). Eerst een goede k, dan zo weinig mogelijk weggooien.
+-->
+
+---
+clicks: 1
+---
+
+# Groep van drie, en toch een lek
+
+<Ledenlijst modus="homogeen" />
+
+<!--
+UITLEG stap 3, deel 1 (0:27 tot 0:29). Eén nieuw idee: een maatregel houdt iets tegen, en laat iets anders open. Dit is het gat van de techniek.
+Voor de klik: "Hier is k = 3. Is iedereen veilig?" Eerst twee antwoorden.
+Klik 1: de drie gele rijen: iedereen in die groep heeft diabetes. Wie weet dat Yara (verzonnen) in 742* woont en in 2010 is geboren, weet dat ze diabetes heeft, ook al is haar rij niet te vinden. k telt hoeveel rijen er passen, niet hoeveel verschillende bijzonderheden. Havo: laat het hierbij. Vwo: dit is het verschil tussen "rij niet te vinden" en "niets te leren" (opdracht 4).
+-->
+
+---
+clicks: 3
+---
+
+# Elke maatregel heeft een gat
+
+<div class="ga">
+<div class="ga-kop"><span>Soort</span><span>Houdt tegen</span><span>Het gat</span></div>
+<div v-click="1" class="ga-rij"><b>Techniek</b><span>iemand vindt jouw rij</span><span>een hele groep heeft dezelfde bijzonderheid</span></div>
+<div v-click="2" class="ga-rij"><b>Wet</b><span>meer bewaren dan nodig</span><span>werkt alleen met naleving en toezicht</span></div>
+<div v-click="3" class="ga-rij"><b>Gedrag</b><span>jij deelt minder</span><span>beschermt alleen wie meedoet</span></div>
+</div>
+
+<style>
+.ga { display: flex; flex-direction: column; gap: 12px; margin-top: 8px; }
+.ga-kop, .ga-rij { display: grid; grid-template-columns: 170px 1fr 1fr; gap: 18px; align-items: center; }
+.ga-kop { font-size: 18px; font-weight: 900; color: var(--c-moss); }
+.ga-rij { background: #EDE5D0; border-radius: var(--r-sm); padding: 16px 20px; font-size: 23px; line-height: 1.2; }
+.ga-rij b { font-size: 28px; color: var(--c-forest); }
+.ga-rij span:last-child { font-weight: 700; color: var(--c-forest); }
+</style>
+
+<!--
+UITLEG stap 3, deel 2 (0:29 tot 0:31). Eén nieuw idee: bij elke maatregel vraag je twee dingen: wat houdt hij tegen, en wat laat hij open (het gat).
+Klik 1: techniek, zie de vorige slide. Klik 2: wet. De AVG zegt dat een club niet meer mag bewaren dan nodig (artikel 5), en goed moet beveiligen (artikel 32). De regel verandert de lijst zelf niet. Hij werkt als de club zich eraan houdt en iemand controleert: de Autoriteit Persoonsgegevens kan boetes opleggen (artikel 83; voor de zwaarste overtredingen tot 20 miljoen euro of 4% van de wereldwijde jaaromzet, voor overtredingen van bijvoorbeeld artikel 32 en 33 tot 10 miljoen euro of 2%). nakijken: artikel 5, 32, 33 en 83 en de bedragen per artikel. Noem de bedragen alleen als een leerling ernaar vraagt.
+Klik 3: gedrag. Als jij minder deelt, ben jij veiliger. Maar anderen over jou kunnen nog steeds delen, en wat de rest van de club doet, bepaal je niet.
+Zeg erbij: "Dit is geen reden om een maatregel weg te gooien. Het is de reden om er meer dan één te hebben." Dat is wat Q3.2 verder onderzoekt: werkt een maatregel, en hoe weet je dat?
+-->
+
+---
+clicks: 1
+---
+
+# Regel: bewaar niets langer dan nodig. Wat is het gat?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Een regel is niet te lezen', 'De regel versleutelt de lijst', 'Oude gegevens zijn altijd veilig', 'Het werkt alleen als iemand zich eraan houdt en controleert']" :goed="3" />
+
+<!--
+CONTROLE 4 (0:31 tot 0:33), doel 3. Wisbordjes, tegelijk omhoog.
+Goed is D. Wie A kiest, verwart een gat met moeilijk te lezen. Wie B kiest, haalt techniek erbij: een regel versleutelt niets. Wie C kiest, denkt dat een regel altijd werkt zodra hij bestaat.
+Minder dan 80% goed: slide 13 klik 2 opnieuw, en vraag: "Wat gebeurt er als de club zich er niet aan houdt?"
+Daarna begint de begeleide inoefening: controle 4 is de brug.
+-->
+
+---
+clicks: 2
+---
+
+# Samen: de fietsapp Trapper
+
+Werkblad opdracht 1. Trapper (verzonnen) bewaart je ritten. De maatregel: na 30 dagen worden ritten vanzelf gewist.
+
+<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+Wat is het gat van deze maatregel?
+</div>
+
+<Keuze :opties="['In die 30 dagen kan er nog steeds iets lekken', 'De ritten worden nooit gewist', 'Niemand weet het', 'Het is een wet']" :goed="0" :at="2" />
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 5 (0:33 tot 0:39), doel 3. Ik doe, wij doen, jij doet met de maatregelen van Trapper (werkblad opdracht 1).
+Ik doe 1a voor met de drie vragen: "Welke soort? Wie voert het uit? Wat houdt het tegen en wat is het gat?" Maatregel 1: automatisch wissen na 30 dagen. Soort: technisch (het systeem wist). Houdt tegen: dat een oude rit nog jaren ergens ligt. Gat: in die 30 dagen kan er nog steeds iets lekken.
+Wij doen 1b in tweetallen, klassikaal nabespreken: "Een regel verplicht Trapper een lek binnen 72 uur te melden." Soort: juridisch. Gat: melden voorkomt het lek niet, en het werkt alleen als Trapper het lek merkt en zich aan de regel houdt.
+Jij doet 1c alleen: "De leden van de fietsclub spreken af geen routes naar iemands huis te delen." Soort: sociaal. Gat: werkt alleen als iedereen zich eraan houdt.
+Controle 5 op de volgende klik: de Keuze met het gat van maatregel 1. Klik 1: de vraag; klik 2: het antwoord.
+Goed is A. Wie B kiest, leest de maatregel verkeerd. Wie C kiest, haakt af. Wie D kiest, denkt dat alles met bewaren een wet is.
+Minder dan 80% goed: opdracht 1c eerst klassikaal, en het zelfstandig werken korter.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Havo: opdracht 2 en 3
+- Vwo: opdracht 2a, 3 en 4
+- Klaar? Opdracht 5 is huiswerk
+
+<Timer :minuten="7" />
+
+<!--
+ZELFSTANDIG WERKEN (0:39 tot 0:46). Alleen starten als controle 2 en 5 goed gingen. Anders eerst opdracht 1c klassikaal en korter zelfstandig werken.
+Havo: opdracht 2 (de kleinste groep in een tabel van acht, 5 minuten) en een begin met opdracht 3 (2 minuten; de rest thuis). Vwo: opdracht 2a (1 minuut), 3 (3 minuten) en 4 (3 minuten; de rest thuis). Opdracht 5 is huiswerk voor iedereen, ongeveer 10 minuten.
+Ik loop eerst langs wie bij controle 2 of 4 twijfelde. Alleen werkblad en pen.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Soort maatregel: geen lijst in de groepsapp
+2. Wat betekent k = 3? En wat kost het?
+3. Een maatregel en zijn gat
+4. Wat snap je nog niet?
+
+<!--
+EXIT-TICKET (0:46 tot 0:50). Briefje met naam, inleveren bij de deur.
+Vraag 1 (doel 1): sociaal; de leden doen het, door een afspraak. Vraag 2 (doel 2): "Er passen minstens drie leden bij jouw gegevens, ik weet niet welke." Kosten: de club kan minder vragen beantwoorden. Vraag 3 (doel 3): elke maatregel met een gat dat klopt, bijvoorbeeld: een regel werkt alleen met toezicht; grover maken laat een groep met dezelfde bijzonderheid open; minder delen beschermt alleen jezelf. Vraag 4: wat ze nog niet snappen.
+Ik sorteer de briefjes na de les op vraag 2 en 3: dat bepaalt de start van Q3.2.
+-->
+
+---
+layout: end
+---
+
+# Werkt een maatregel ook echt?
+
+Volgende les: onderzoek
+
+<!--
+AFSLUITING. Vooruitblik op Q3.2: tot nu toe zeiden we dat een maatregel werkt. In Q3.2 onderzoeken jullie dat zelf: hoe stel je de vraag, wat meet je, waarmee vergelijk je, en wat bewijst de uitkomst?
+-->

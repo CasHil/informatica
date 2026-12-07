@@ -7,7 +7,7 @@
 | **Eindtermen** | B4 (grammatica's gebruiken om talen te beschrijven: grammatica en automaat als twee beschrijvingen van dezelfde taal), B3 (eindige automaten: wat ze wel en niet kunnen) |
 | **Niveau** | alleen vwo, met een basisroute en een verdiepingsroute bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet (een review door Claude Fable 5.2 is halverwege afgebroken) |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | B4.4 Reguliere expressies |
 | **Volgende les** | C1.1 Gegevens, informatie en waarvoor je ze verwerkt (een nieuw domein; B4.5 sluit B3 en B4 af) |
 | **Voorkennis** | een grammatica met nonterminals en terminals, een startsymbool en regels met een pijl, `|` voor "of", en een woord afleiden met ⇒ (B4.1, B4.2); vwo heeft in B4.1 (opdracht 6) zelf de regel `S → a b | a S b` gevonden; een eindige automaat tekenen en lezen (B3.1 tot en met B3.3); een automaat als dictionary en lus (B3.4); a<sup>n</sup>b<sup>n</sup> en "haakjes die kloppen" zijn niet door een eindige automaat te herkennen, met het duivenhokargument (B3.5); een reguliere expressie en dat elk patroon een automaat is (B4.4) |
@@ -169,5 +169,5 @@ Na de les sorteer ik de briefjes op vraag 2. Wie "te lang" of "te groot" noemt i
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md). De tekening bij opdracht 1 staat in de map `afb/`.
 - Wisbordjes en stiften, kladpapier voor de ontdekking, briefjes voor het exit-ticket.
 - Alle opdrachten kunnen op papier; Python is niet nodig. Er staan geen foutmeldingen in deze les.
-- Slide 10, klik 3 noemt de compiler (patronen voor de woorden, een grammatica voor de opbouw). De taalreferentie van Python (docs.python.org/3/reference/) is zo ingedeeld: het hoofdstuk "Lexical analysis" beschrijft de woorden, zoals de regel voor een getal uit B4.3, en het hoofdstuk "Full Grammar specification" de opbouw. nakijken: de titels van die twee hoofdstukken op docs.python.org; bij het nalopen van deze les (december 2026) is de pagina niet opgehaald.
+- Slide 10, klik 3 noemt de compiler (patronen voor de woorden, een grammatica voor de opbouw). De taalreferentie van Python (docs.python.org/3/reference/) is zo ingedeeld: het hoofdstuk "Lexical analysis" beschrijft de woorden, zoals de regel voor een getal uit B4.3, en het hoofdstuk "Full Grammar specification" de opbouw. De hoofdstuktitels zijn niet opnieuw opgehaald bij het nalopen (december 2026): controleer ze op docs.python.org voor je ze noemt.
 - De componenten `AutomaatTekening` (kopie van B3.4), `GrammaticaAutomaat` en `Nesten` staan in `components/`; de automaten en regels in `components/automaten.ts`.

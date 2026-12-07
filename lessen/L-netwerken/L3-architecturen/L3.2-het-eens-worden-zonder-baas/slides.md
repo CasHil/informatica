@@ -1,0 +1,291 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "L3.2 Het eens worden zonder baas"
+info: Informatica vwo, keuzethema L Netwerken, subdomein L3 Distributie.
+layout: cover
+transition: fade
+---
+
+# Het eens worden zonder baas
+
+Verdieping voor vwo
+
+<!--
+Les L3.2, alleen vwo. Vorige les: L3.1 Client-server, peer-to-peer en de cloud. Volgende les in het thema: L4.1 Afluisteren, vervalsen en platleggen.
+Klaarleggen: wisbordjes en stiften, papier voor de puzzel (vijf cirkels per tweetal), werkblad L3.2, exit-tickets.
+Op de computers: consensus.py en knopen.py in dezelfde map (zie lesplan, Materiaal). Nog niet openen: dat gebeurt op slide 13.
+-->
+
+---
+clicks: 1
+---
+
+# Eén server valt uit en alles staat stil
+
+Wat is die server? Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Een peer', 'Een client', 'Een zwakke schakel', 'Een router']" :goed="2" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). CONTROLE 1: iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed is C, uit L3.1. A: bij een peer doet iedereen mee, hier doet één computer alles. B: de client is de bezoeker. D: een router is een tussenstation.
+Minder dan 80% goed: slide 5 van L3.1 in één minuut herhalen.
+Zeg na de klik: "Dus we zetten de lijst op vijf computers. Dan valt niemand meer uit. Maar nu staan er vijf kopieën van de lijst. Wat als ze niet hetzelfde zeggen? Dat was opdracht 4d van vorige les: welke kopie klopt? Daar gaat het vandaag over."
+-->
+
+---
+layout: statement
+---
+
+# Eén concertkaart, vijf kopieën van de lijst
+
+<!--
+ONTDEKKEN (0:03 tot 0:04). Het verhaal: "Er is nog één kaart voor het concert. Vijf computers, we noemen ze knopen, bewaren elk een kopie van de lijst, zodat er geen zwakke schakel is. Sam en Noor willen allebei de kaart."
+Knoop: een computer in de groep die samen de lijst bewaart. Er is geen baas: geen knoop beslist voor de anderen.
+-->
+
+---
+clicks: 6
+---
+
+# Wie krijgt de kaart?
+
+<Kaartverkoop />
+
+<!--
+ONTDEKKEN (0:04 tot 0:09). Eén klik per stap. Voor elke klik: voorspellen met een handopsteking.
+Klik 1 en 2: wat gebeurt er nu? Voor klik 3: "Als één ja genoeg is, wie heeft de kaart?" Klik 3: beide. Dubbel verkocht. De lijst klopt niet meer (integriteit, E2.1).
+Voor klik 4 en 5: "En bij twee ja's? En bij drie?" Klik 5: bij drie heeft niemand genoeg, de kaart blijft vrij. Veilig, maar niemand is blij.
+Klik 6: knoop 3 antwoordt Sam. Sam heeft 3 ja's, Noor 2. De kaart is van Sam.
+Knoop 3 is traag: zijn antwoord staat nog in een rij onderweg (L1.4). Ik zeg nog niets over meerderheid.
+-->
+
+---
+layout: statement
+---
+
+# Hoeveel ja's zijn genoeg bij vijf knopen?
+
+<!--
+ONTDEKKEN (0:09 tot 0:12). Puzzel in tweetallen op papier: vijf cirkels, Sam en Noor. "Vind het kleinste aantal ja's waarbij Sam en Noor nooit allebei genoeg hebben. Elke knoop zegt maar één keer ja."
+Verwacht: 3. Een snel tweetal probeert 4 en 6 knopen: 3 en 4. Laat een tweetal uitleggen waarom 2 niet werkt (2 en 2 past naast elkaar).
+Vragen die helpen: "Wat is het kleinste aantal dat altijd past?" "Waarom 2 niet?"
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Uitleggen waarom een meerderheid veilig is
+- Een meerderheid en de uitval berekenen
+- Voorspellen of een groep nog kan besluiten
+
+</Stagger>
+
+<!--
+DOELEN (0:12 tot 0:13). De doelen komen bewust na de kaartverkoop: jullie hebben het idee dan al zelf gevonden.
+Noem de vakterm: dit heet consensus, het eens worden over één waarde zonder baas.
+Waarom dit ertoe doet: elke dienst met meer dan één server moet het eens worden over wat waar is. Daarom hebben ze een oneven aantal servers en vallen ze soms liever stil dan een fout te maken.
+Check na afloop: doel 1 is controle 3 en vraag 1 van het exit-ticket, doel 2 is controle 2 en 4, doel 3 is controle 4 en vraag 3 van het exit-ticket.
+-->
+
+---
+clicks: 4
+---
+
+# Een meerderheid is meer dan de helft van álle knopen
+
+<Voorspel :rijen="[
+  { code: 'n = 3', uit: '2', bij: 'meer dan 1,5' },
+  { code: 'n = 4', uit: '3', bij: 'meer dan 2' },
+  { code: 'n = 5', uit: '3', bij: 'meer dan 2,5' },
+  { code: 'n = 6', uit: '4', bij: 'meer dan 3' },
+]" />
+
+<!--
+UITLEG stap 1 (0:13 tot 0:15). Eén nieuw idee: de meerderheid van n. Per rij: iedereen schrijft het getal op het wisbordje, dan klik ik.
+Let op n = 4: precies de helft (2) is geen meerderheid. En n = 6: 3 is de helft, 4 is meer dan de helft.
+Zeg na de laatste klik: "Met een formule: n // 2 + 1. Die schrijven we straks in Python." Het gaat om álle n knopen, ook als sommige uit zijn: dat komt op slide 11.
+-->
+
+---
+clicks: 1
+---
+
+# 9 knopen: hoeveel ja's is een meerderheid?
+
+<Keuze :opties="['4', '5', '6', '9']" :goed="1" />
+
+<!--
+CONTROLE 2 (0:15 tot 0:16). Wisbordjes, tegelijk omhoog.
+9 // 2 + 1 = 5. A (4): de helft afgerond zonder plus 1. C (6): tweederde, niet meer dan de helft. D (9): "iedereen moet ja zeggen": veilig, maar dan valt de groep stil bij één uitvaller (komt op slide 11).
+Minder dan 80% goed: slide 7 nog eens, nu met n = 7 en n = 8 erbij.
+-->
+
+---
+clicks: 4
+---
+
+# Twee meerderheden delen altijd een knoop
+
+<Overlap />
+
+<!--
+VOORDOEN, hardop denken (0:16 tot 0:20). Eén klik per denkstap. Voor klik 1: "Waar passen twee groepen van 2 in een rij van 5?"
+Klik 1: "Drempel 2. Sam heeft ja's van knoop 1 en 2."
+Klik 2: "Noor heeft knoop 4 en 5. Dat past naast elkaar: 2 en 2 is 4, er zijn 5. Beiden hebben genoeg: dubbel verkocht."
+Klik 3: "Nu drempel 3. Sam heeft drie knopen nodig, Noor ook. Samen zes, er zijn maar vijf. Zo ver mogelijk uit elkaar, en het past niet."
+Klik 4: "Knoop 3 zit in allebei. Hij zegt maar één keer ja. Dus een van de twee mist een ja."
+Zeg: "Twee groepen van meer dan de helft passen niet naast elkaar. Daarom zegt een meerderheid: niemand anders heeft er ook een."
+-->
+
+---
+clicks: 1
+---
+
+# Waarom kunnen Sam en Noor niet allebei winnen?
+
+<Keuze :opties="['Een van de twee is sneller', 'Er is maar één kaart', 'Knopen mogen niet liegen', 'Hun groepen delen een knoop die één keer ja zegt']" :goed="3" />
+
+<!--
+CONTROLE 3 (0:20 tot 0:21). Wisbordjes, tegelijk omhoog.
+Goed is D. A: waar, maar het zegt niet waarom het werkt. B: bij drempel 2 verkoop je hem toch dubbel. C: een knoop liegt niet, hij zegt ja tegen de eerste en nee tegen de tweede.
+Minder dan 80% goed: slide 9, klik 3 en 4, en vraag: "Hoeveel knopen zijn er, hoeveel hebben ze samen nodig?"
+Dit is doel 1.
+-->
+
+---
+clicks: 3
+---
+
+# Hoeveel knopen mogen er uitvallen?
+
+<Uitval :n="5" />
+
+<!--
+UITLEG stap 3 (0:21 tot 0:23). Eén nieuw idee: uitval telt tegen de meerderheid van álle knopen. Voor elke klik voorspellen: "Kan de groep nog besluiten?"
+Klik 1: 4 werken, nodig 3, ja. Klik 2: 3 werken, precies genoeg. Klik 3: 2 werken, nodig 3: niemand kan een besluit nemen. De kaart blijft vrij: liever geen besluit dan een fout besluit.
+Waarom álle knopen en niet de knopen die werken? Stel het netwerk breekt in tweeën: 3 knopen aan de ene kant, 2 aan de andere. Telt elke kant alleen zijn eigen knopen, dan denken allebei dat ze een meerderheid hebben en verkopen ze allebei de kaart. Telt de meerderheid van 5, dan kan alleen de kant met 3 beslissen.
+-->
+
+---
+clicks: 1
+---
+
+# 6 knopen: hoeveel mogen er uitvallen?
+
+<Keuze :opties="['2', '3', '4', '1']" :goed="0" />
+
+<!--
+CONTROLE 4 (0:23 tot 0:25). Wisbordjes, tegelijk omhoog.
+Meerderheid van 6 is 4, dus er mogen er 6 min 4 is 2 uitvallen. B (3): de helft van 6, maar 3 werkende knopen zijn geen meerderheid. C (4): de meerderheid zelf. D (1): rekent met 5 knopen.
+Dit is doel 2 en 3. Minder dan 80% goed: terug naar slide 11, tel de knopen na elke klik.
+Zeg: "Let op: 6 knopen verdragen er maar 2, net als 5. De zesde knoop helpt niet. Dat zie je zo in de tabel."
+-->
+
+---
+class: code-compact
+---
+
+# Ik doe: meer dan de helft in Python
+
+```python {all|2}{lines:true}
+def meerderheid(n):
+    return n // 2 + 1
+```
+
+<!--
+BEGELEIDE INOEFENING, ik doe (0:25 tot 0:27). Leerlingen openen knopen.py en typen mee.
+Hardop: "Meer dan de helft van n. De helft van 5 is 2,5, maar knopen zijn heel, dus n // 2 is 2. Meer dan de helft is dus 3: plus 1 op regel 2. Bij 4: de helft is 2, en 2 is precies de helft, niet meer. Dus 3: 4 // 2 + 1. Klopt."
+Run het: print(meerderheid(5)) geeft 3.
+-->
+
+---
+class: code-compact
+---
+
+# Wij doen: kan de groep nog besluiten?
+
+```python {all|2|3}{lines:true}
+def kan_besluiten(n, uitgevallen):
+    levend = n - uitgevallen
+    return levend >= meerderheid(n)
+```
+
+<!--
+BEGELEIDE INOEFENING, wij doen (0:27 tot 0:30). De klas zegt de regels voor, ik schrijf.
+Regel 2: "Hoeveel knopen werken er nog? n min uitgevallen." Regel 3: "Moeten die minstens een meerderheid zijn van álle n knopen." Benoem de valkuil: niet meerderheid(levend). Dat is precies het gebroken netwerk van slide 11.
+Run: kan_besluiten(5, 2) is True, kan_besluiten(5, 3) is False.
+-->
+
+---
+clicks: 1
+---
+
+# Jij doet: draai proef(5, 2) en proef(5, 3)
+
+Hoeveel procent dubbel verkocht? Schrijf twee getallen op je wisbordje.
+
+<div v-click class="les-bijschrift" style="font-size: 26px; color: var(--c-forest); font-weight: 700">
+
+Drempel 2: ongeveer 63%. Drempel 3: 0%.
+
+</div>
+
+<!--
+CONTROLE 5 (0:30 tot 0:32). Iedereen draait knopen.py en past de laatste regel aan, eerst proef(5, 2), dan proef(5, 3). Op mijn teken tegelijk omhoog.
+Verwacht: drempel 2 geeft 62,6%, drempel 3 geeft 0,0%. Dit is doel 1: de simulatie bevestigt wat de animatie liet zien.
+Wie een TypeError ziet ('>=' not supported between 'int' and 'NoneType'): meerderheid geeft nog niets terug.
+Minder dan 80% goed: slide 4, klik 4 en 5.
+-->
+
+---
+
+# Nu jij: werk alleen verder
+
+- Opdracht 2: tabel voor 3 tot 9 knopen
+- Opdracht 3: proef met drempel 1 tot 5
+- Basis: opdracht 4 (op papier)
+- Verdieping: opdracht 5 (patstelling)
+
+<Timer :minuten="13" />
+
+<!--
+ZELFSTANDIG WERKEN (0:32 tot 0:45). Alleen starten als controle 4 en 5 goed gingen. Anders opdracht 2 klassikaal en inkorten tot 8 minuten.
+Ik loop langs, begin bij leerlingen die bij controle 4 of 5 twijfelden.
+Opdracht 5 (patstelling) is voor de verdieping; opdracht 6 (lees- en schrijfgroepen) is extra.
+Huiswerk: basis wat niet af is, plus eventueel opdracht 5 (ongeveer 8 minuten); verdieping opdracht 4, 5c en 6 (ongeveer 20 minuten).
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Waarom een meerderheid van álle knopen?
+2. 7 knopen: meerderheid en maximale uitval?
+3. 6 knopen, 3 uit: nog besluiten?
+4. Wat snap je nog niet helemaal?
+
+<!--
+EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+Antwoorden. Vraag 1 (doel 1): twee meerderheden delen altijd een knoop, dus niet twee verschillende besluiten. Bij de helft kunnen twee helften naast elkaar passen. Vraag 2 (doel 2): meerderheid 4, uitval 3. Vraag 3 (doel 3): nee, 3 werkende knopen is minder dan 4. Er wordt niets besloten: de kaart blijft vrij.
+Ik sorteer de briefjes na de les op vraag 1. Antwoorden als "een meerderheid is eerlijker" laten zien dat de kern mist.
+-->
+
+---
+layout: end
+---
+
+# Liever stil dan fout
+
+Het eens worden zonder baas
+
+<!--
+AFSLUITING (0:49 tot 0:50). Eén zin: een groep zonder baas is veilig als elk besluit een meerderheid van alle knopen nodig heeft, en dat kost soms beschikbaarheid. Dan de brug naar L4.1 (vwo, opdracht 4): "Dit werkt als alle knopen eerlijk zijn. Wat als één knoop liegt of een kopie verandert?" Klas ruimt op.
+-->

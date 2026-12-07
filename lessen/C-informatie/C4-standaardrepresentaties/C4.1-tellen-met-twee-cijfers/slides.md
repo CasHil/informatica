@@ -173,7 +173,7 @@ Je hebt vijf kaarten: 16, 8, 4, 2 en 1.
 
 <!--
 CONTROLE 2 (0:22 tot 0:25). Doel 2. Wisbordjes, tegelijk omhoog. Daarna klikken: 16 + 4 + 2 = 22, dus 10110.
-Wie 10101 kiest, ziet dat 16 past maar maakt daarna een rekenfout (dat is 21). Wie 11010 kiest, zet de 8 open waar de 4 hoort (dat is 26).
+Wie 10101 kiest, zet de laatste 1 bij de kaart van 1 in plaats van bij die van 2 (dat is 21). Wie 11010 kiest, zet de 8 open waar de 4 hoort (dat is 26).
 Wie 01101 kiest, schrijft de goede kaarten van rechts naar links op (dat is 13).
 Controle van het antwoord door terug te lezen: 16 + 4 + 2 = 22. Dat doe je altijd: de twee richtingen controleren elkaar.
 Minder dan 80% goed: nog een getal op het bord, 19, regel voor regel, de klas zegt voor.
@@ -245,7 +245,7 @@ Opdracht 2 op je werkblad. Bij 37 schrijf je op je wisbordje.
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:31 tot 0:37). Werkblad opdracht 2.
 2a (6): ik doe het op het bord, de klas zegt voor: 4 past, 2 past, 1 niet: 110. 2b (19): in tweetallen, vijf kaarten: 16 past, 8 niet, 4 niet, 2 en 1 wel: 10011. 2c (37): alleen, zes kaarten: 32, 16, 8, 4, 2, 1.
-Na 2c: wisbordje omhoog. Dan klikken: 100101. Wie 10101 schrijft, slaat de 0 bij de kaart van 8 over: dat zijn vijf cijfers voor zes kaarten (en het is 21). Wie 100100 schrijft, laat de laatste 1 vallen terwijl er nog 1 bij moest (dat is 36).
+Na 2c: wisbordje omhoog. Dan klikken: 100101. Wie 10101 schrijft, laat een 0 weg: dat zijn vijf cijfers voor zes kaarten (en het is 21). Wie 100100 schrijft, laat de laatste 1 vallen terwijl er nog 1 bij moest (dat is 36).
 Wie 37 niet haalt, loopt nu vast bij het zelfstandig werken: samen 2c nog eens uitschrijven, met de rest erbij.
 Minder dan 80% goed: korte extra som op het bord (21) en het zelfstandig werken beperken tot opdracht 3a en 3b.
 -->

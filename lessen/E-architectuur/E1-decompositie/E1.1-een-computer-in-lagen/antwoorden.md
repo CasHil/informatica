@@ -54,7 +54,7 @@ Stap 1 en 2 allebei T: je tikt op de app, en de app vraagt iets aan de laag eron
 | b. Nieuwe Android-versie | logisch |
 | c. Extra geheugenkaart | fysiek |
 | d. Nieuw scherm | fysiek |
-| e. Lettergrootte in Word | toepassing |
+| e. Nieuwe versie van Word | toepassing |
 | f. Nieuw stuurprogramma voor je muis | logisch |
 
 **g.** Voorbeeld bij a: de logische en fysieke laag veranderen niet. Handig, want je hoeft je telefoon niet te vervangen om een app te installeren.

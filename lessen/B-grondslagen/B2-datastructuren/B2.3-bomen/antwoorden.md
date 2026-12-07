@@ -137,7 +137,7 @@ Uitleg zoeken: lijst: binair zoeken, ⌊log₂ 1023⌋ + 1 = 10 (B1.3). Boom in 
 3. `50` (rechts naar 60, dan links naar 50).
 4. `30` (links naar 20, dan rechts naar 30).
 
-**c.** Eén mogelijke oplossing:
+**c.** Eén mogelijke oplossing (de puntjes in het werkblad zijn de drie regels `knoop["links"] = maak(getal, None, None)`, `knoop["rechts"] = maak(getal, None, None)` en `knoop["rechts"]`):
 
 ```python
 def invoegen(boom, getal):

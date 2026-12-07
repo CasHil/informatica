@@ -118,6 +118,7 @@ De woorden samen vormen de taal.
 
 <!--
 ONTDEKKEN, de naam (0:11). Net hebben ze het zelf gedaan: twee regels, honderden woorden. Nu krijgt het een naam: grammatica. Alle woorden die de regels kunnen maken samen heten de taal.
+In B3 noemden we dat "de woorden die de automaat accepteert": ook dat is een taal. Een automaat beslist of een woord erbij hoort, een grammatica maakt de woorden.
 Een taal is hier dus geen Nederlands of Python. Het is een verzameling rijtjes tekens die de regels kunnen maken.
 -->
 
@@ -129,8 +130,8 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Met regels een woord van een taal maken
-- Zeggen wat een nonterminal en een terminal is
+- Met regels een woord maken
+- Nonterminals aanwijzen; uitleggen waarom het eindeloos kan
 - Een regel aanvullen zodat de taal verandert
 
 </Stagger>

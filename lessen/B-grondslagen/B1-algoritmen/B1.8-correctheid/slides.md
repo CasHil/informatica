@@ -189,7 +189,7 @@ Wat geeft `plaats_sorteer` terug? Zeg het voor je klikt.
 </style>
 
 <!--
-UITLEG stap 2 (0:16 tot 0:18). Eén nieuw idee: lijsten hebben vaste randsoorten, net als getallen bij D2.3 een grens hadden. `plaats_sorteer` is de naam van het programma uit de zwarte doos (slide 7 als functie).
+UITLEG stap 2 (0:16 tot 0:18). Eén nieuw idee: lijsten hebben vaste randsoorten, net als getallen bij D2.3 een grens hadden. `plaats_sorteer` is de naam van het programma uit de zwarte doos (de code van slide 7, nu als functie).
 Per rij: de klas zegt of schrijft de uitvoer, dan klik. Vraag: "Welke soort ving de fout?" Dubbele getallen, en allemaal gelijk.
 "Waren jullie eerste zes lijsten ook al van deze soorten?" Nee: allemaal door elkaar en verschillend.
 De lege lijst: wat is de uitkomst volgens de eis? Een lege lijst is al gesorteerd. Zeg dat expliciet, het is een keuze van de eis.
@@ -369,7 +369,7 @@ Minder dan 80% goed bij versie A: het verschil tussen range(len(lijst) - 2) en r
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Alleen starten als controle 3, 4 en 5 goed gingen. Alles op papier; opdracht 7 voer je thuis uit op de computer.
 Ik loop eerst langs wie bij controle 3 of 4 een foute letter koos.
-Huiswerk havo: opdracht 3b, 4b en 7 (ongeveer 25 minuten). Vwo: opdracht 3a, 4a, 5c, 6 en 7 (ongeveer 40 minuten); 5d is extra.
+Huiswerk havo: opdracht 3b, 4b en 7 (ongeveer 25 minuten). Vwo: opdracht 3a, 4a, 4b, 5c, 6 en 7 (ongeveer 40 minuten); 5d is extra.
 -->
 
 ---

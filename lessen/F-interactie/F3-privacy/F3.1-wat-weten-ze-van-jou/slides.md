@@ -24,7 +24,7 @@ clicks: 1
 
 # Daan logt in om 7:52. Wat is het inloggen?
 
-Uit C2.1. Schrijf de letter op je wisbordje.
+Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Een persoon', 'Een voorwerp', 'Een gebeurtenis', 'Een gegeven']" :goed="2" />
 
@@ -86,7 +86,7 @@ clicks: 3
 <Stagger :at="1">
 
 - Uit losse gegevens een profiel afleiden
-- Zeggen wie het ziet en wat dat betekent
+- Zeggen wie het ziet, en met welk gevolg
 - Uitleggen dat een naam niet nodig is
 
 </Stagger>
@@ -100,7 +100,7 @@ Waarom dit ertoe doet: veel bedrijven en apps verzamelen losse gegevens van jou.
 layout: statement
 ---
 
-# Een profiel is wat je afleidt uit gegevens die je bij elkaar zet
+# Een profiel: wat je afleidt uit gegevens samen
 
 <!--
 UITLEG stap 1 (0:13 tot 0:15). Eén nieuw woord: profiel. "Koppelen" gebruik ik als gewoon werkwoord: gegevens van dezelfde persoon bij elkaar zetten.
@@ -116,13 +116,14 @@ clicks: 1
 
 Geen los gegeven, maar iets afgeleids. Schrijf de letter op.
 
-<Keuze :opties="['Daan zit in 4 havo', 'Daan is vrijdagavond waarschijnlijk niet thuis', 'Daan koopt zalf', 'Daan woont in Oostwijk']" :goed="1" />
+<Keuze :opties="['Daan zit in 4 havo', 'Daan is vrijdagavond waarschijnlijk niet thuis', 'Daan koopt zalf', 'Daan heeft woensdag om 12:30 uit']" :goed="1" />
 
 <!--
 CONTROLE 1 (0:15 tot 0:17), doel 1. Wisbordjes, tegelijk omhoog.
 Goed: B. Het staat in geen enkel gegeven, het volgt uit "vrijdagavond ver weg" bij elkaar met de vorige weken.
-Wie A of C kiest, wijst een los gegeven aan: het staat letterlijk in een laag. Vraag: "Staat dit ergens letterlijk?"
-Wie D kiest, wijst iets aan wat uit de nachtkolom komt. Dat is al dichter bij: het is afgeleid van meerdere nachten, maar wel een zeker feit. Bespreek het verschil tussen zeker afleiden en gokken (voordoen, volgende slide).
+Wie A, C of D kiest, wijst een los gegeven aan: het staat letterlijk in een laag. Vraag: "Staat dit ergens letterlijk?"
+Wie D kiest, wijst een los gegeven aan: het staat letterlijk in het rooster.
+Woont-in-Oostwijk is wel afgeleid (uit de nachtkolom), maar dat staat hier bewust niet bij de keuzes. Het verschil tussen zeker afleiden en gokken komt bij het voordoen.
 Minder dan 80% goed: terug naar de gele regels op slide 4 (klik 3).
 -->
 
@@ -200,11 +201,11 @@ Minder dan 80% goed: slide 10 (stappen) nog eens, bij elke klik de vraag "wat ka
 layout: statement
 ---
 
-# Je hoeft je naam niet te geven om herkend te worden
+# Ook zonder naam kun je herkend worden
 
 <!--
 UITLEG stap 3 (0:26 tot 0:28). Eén nieuw idee: herleidbaar. Een profiel zonder naam, met alleen een nummer, kan toch bij één persoon horen.
-Vraag: "Waar is Daan elke nacht? Hoeveel mensen wonen daar in dat huis?" Het nachtadres wijst bijna altijd één huishouden aan.
+Vraag: "Waar is Daan elke nacht? Hoeveel mensen wonen daar in dat huis?" Het nachtadres wijst meestal één huishouden aan.
 Achtergrond voor mijzelf, niet op de slide: een bekend onderzoek (De Montjoye e.a., 2013, Scientific Reports) vond dat vier plaatsen met tijdstip in een dataset van 1,5 miljoen telefoongebruikers bij ongeveer 95% één persoon aanwijzen. nakijken: het exacte percentage en de titel van het artikel.
 Wat er nog niet bij komt: het woord "persoonsgegeven" en de wet (F3.2).
 -->
@@ -247,9 +248,9 @@ Welke conclusie is het minst zeker? Schrijf op: 1, 2 of 3.
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:36), doel 1. Ik doe de eerste regel voor op het bord met de drie zinnen (zien, dus, hoe zeker). Wij doen de tweede in tweetallen. Jij doet de derde alleen.
-Verwacht bij 1: reist met de trein richting Noord, vrij zeker. Bij 2: leert of werkt daar, minder zeker (kan ook een vriendin zijn). Bij 3: iemand in huis eet glutenvrij, een gok; het hoeft Yara zelf niet te zijn. Ook gevoelig: gezondheid.
+Verwacht bij 1: elke werkdag op station Noord, dus onderweg naar school of werk, vrij zeker. Bij 2: leert of werkt daar, minder zeker (kan ook een vriendin zijn). Bij 3: iemand in huis eet glutenvrij, een gok; het hoeft Yara zelf niet te zijn. Ook gevoelig: gezondheid.
 Controle 4: na ronde 3, op het wisbordje 1, 2 of 3 (de minst zekere). Daarna klikken voor de vraag. Goed: 3.
-Wie 1 kiest, vindt een trein verdacht omdat het "vaker" gebeurt: maar zeven keer is juist zeker. Wie 2 kiest, ziet dat een bezoek niet hetzelfde is als wonen, goed bezig; vraag door.
+Wie 1 of 2 kiest, noemt iets onzeker omdat hij het niet kan controleren, niet omdat het weinig bewijs heeft: een vaste tijd op een werkdag is juist veel bewijs. Bij 2: een bezoek is niet hetzelfde als wonen of werken, goed gezien; vraag door naar wat er dan wel zeker is.
 Minder dan 80% goed: opdracht 2 nog een keer klassikaal, met de drie zinnen.
 -->
 
@@ -273,13 +274,13 @@ Opdracht 5 is huiswerk voor iedereen (niet inleveren, het gaat over jezelf).
 
 # Laat zien wat je meeneemt
 
-1. Wat is een profiel? Geef een voorbeeld van Daan
-2. Noem iemand die het kan zien en wat die kan doen
-3. Waarom is een nummer zonder naam niet altijd anoniem?
-4. Wat snap je nog niet helemaal?
+1. Wat is een profiel? Voorbeeld van Daan
+2. Wie ziet het, en wat doet die?
+3. Waarom is een nummer niet anoniem?
+4. Wat snap je nog niet?
 
 <!--
-EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Vraag 1 hoort bij doel 1, vraag 2 bij doel 2, vraag 3 bij doel 3.
+EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Volledige vragen (staan ook in het lesplan): 1 Wat is een profiel? Geef een voorbeeld van Daan. 2 Noem iemand die het kan zien en wat die kan doen. 3 Waarom is een nummer zonder naam niet altijd anoniem? 4 Wat snap je nog niet helemaal? Vraag 1 hoort bij doel 1, vraag 2 bij doel 2, vraag 3 bij doel 3.
 Antwoorden: 1 een conclusie die uit meerdere gegevens samen volgt, bijvoorbeeld "Daan is vrijdagavond niet thuis". 2 adverteerder (reclame), onbekende (inbreken), verzekeraar of werkgever (oordeel). 3 de plekken met tijden wijzen naar één huisadres of persoon.
 Ik sorteer de briefjes na de les op vraag 3. Bij veel fouten begin ik F3.2 met één voorbeeld extra.
 -->

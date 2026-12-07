@@ -48,7 +48,7 @@ Vandaag staat het programma zelf in het geheugen
 <!--
 ONTDEKKEN (0:03 tot 0:04). Zeg de regels hardop, de slide blijft staan.
 "Tweetallen. De een is de processor, de ander is het geheugen. Het geheugen houdt een blad vast met twaalf cellen: de bijlage van het werkblad. De processor mag dat blad niet zien.
-De processor mag aan het geheugen maar één ding vragen: wat staat er in cel 5? Of: zet dit getal in cel 5. Het geheugen antwoordt alleen op die vragen.
+De processor mag aan het geheugen maar twee dingen vragen: wat staat er in cel 5? En: zet dit getal in cel 5. Het geheugen antwoordt alleen op die vragen.
 Het programma staat vanaf cel 0 in het geheugen. De processor heeft alleen kladpapier en zes opdrachten die hij kan uitvoeren. Op de volgende slide zie je die zes. De processor voert het programma uit tot hij STOP tegenkomt."
 Niet zeggen: teller, ophalen, decoderen. De leerlingen moeten zelf merken wat ze moeten bijhouden.
 -->
@@ -64,7 +64,8 @@ clicks: 0
 <!--
 ONTDEKKEN (0:04 tot 0:06). Dit is de opdrachtenkaart. Lees ze langzaam voor; de leerlingen mogen hem ook op het werkblad bekijken.
 "n is een celnummer. LAAD n: de inhoud van cel n gaat in A. TEL n: tel die inhoud bij A op. AFTREK n: trek hem af. BEWAAR n: zet A in cel n. SPRING n: dat zien we later, nu even niet. STOP: de machine houdt op."
-Eén ding eerst: deze machine heeft één rekenvakje, A. Vorige les hadden we A en B. Een machine met één rekenvakje heet een accumulator-machine; het woord komt zo.
+Eén ding eerst: deze machine heeft één rekenvakje, A, dat begint op 0. Vorige les hadden we A en B. Het rekenvakje krijgt zo een naam.
+En: een cel is wat we vorige les een vakje noemden; het celnummer is het adres.
 Zeg de leerlingen: "Het programma in jullie blad gebruikt alleen LAAD, TEL, AFTREK, BEWAAR en STOP."
 Controle: vraag één leerling "wat doet BEWAAR 11?" (A in cel 11 zetten).
 -->
@@ -218,7 +219,7 @@ Ik doe de eerste drie voor, met een tabel op het bord (opdracht, teller na ophal
 "Teller 0: cel 0 is LAAD 7. Teller wordt 1. Cel 7 bevat 6. A is 6."
 "Teller 1: TEL 7. Teller wordt 2. 6 plus 6 is 12. A is 12."
 "Teller 2: SPRING 4. Teller wordt 3. En nu uitvoeren: SPRING zet de teller op 4. Dus de teller is 4, niet 3."
-Dan volgt CONTROLE 3 op de volgende slide. Wij doen en jij doet komen daarna (0:31 tot 0:34), met de volgende slide nog in beeld: wij doen BEWAAR 9 (de klas zegt wat er in cel 9 komt: 12), jij doet STOP alleen. Cel 3 (LAAD 8) komt nooit aan bod: de sprong sloeg hem over.
+Dan volgt CONTROLE 3 op de volgende slide. Wij doen en jij doet komen daarna (0:31 tot 0:34): klik na controle 3 terug naar deze slide, zodat het programma weer in beeld is. Wij doen BEWAAR 9 (de klas zegt wat er in cel 9 komt: 12), jij doet STOP alleen. Cel 3 (LAAD 8) komt nooit aan bod: de sprong sloeg hem over.
 Antwoord: A = 12, cel 9 = 12, teller 6 na STOP. Cel 8 (50) wordt nooit gelezen.
 -->
 

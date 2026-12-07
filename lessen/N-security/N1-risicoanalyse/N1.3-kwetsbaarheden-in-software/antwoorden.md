@@ -1,0 +1,110 @@
+# Antwoorden N1.3: Kwetsbaarheden in software
+
+Alle code is met Python 3.13 uitgevoerd; de foutmeldingen hebben de wording van 3.11 en nieuwer.
+
+## Opdracht 0
+
+**a.** `7.5` (10,0 min 5,0).
+
+**b.**
+
+| Invoer | Wat komt eruit? | Saldo van 10,0 |
+| --- | --- | --- |
+| `bestel(2)` | 5.0 | wordt 5.0 |
+| `bestel(0)` | 0.0 | blijft 10.0: een gratis bestelling |
+| `bestel(-3)` | -7.5 | wordt 17.5: het saldo gaat omhoog |
+| `bestel(1000)` | 2500.0 | wordt -2490.0: veel meer dan de maker bedoelde |
+| `bestel("2")` | `TypeError: can't multiply sequence by non-int of type 'float'` | het programma stopt |
+
+**c.** Open. Voorbeelden: 2.5 broodjes, een heel groot getal, een leeg antwoord, `None`.
+
+## Opdracht 1
+
+**a.**
+
+| Invoer | Uitkomst | Klopt? |
+| --- | --- | --- |
+| `korting(40, 25)` | 30.0 | ja |
+| `korting(40, 150)` | -20.0 | nee: de winkel betaalt je geld |
+| `korting(40, -50)` | 60.0 | nee: een "korting" die duurder maakt |
+| `korting(-40, 25)` | -30.0 | nee: een negatieve prijs |
+| `korting("40", 25)` | `TypeError: unsupported operand type(s) for /: 'str' and 'int'` | nee: het programma stopt |
+
+**b.** `if percentage < 0 or percentage > 100:`
+
+## Opdracht 2
+
+Voorbeeldantwoorden, er zijn meer goede:
+
+| Veld | Wat kan er binnenkomen? | Controle |
+| --- | --- | --- |
+| leeftijd | -4, 400, "dertig" | heel getal, 0 tot en met 120 |
+| naam | leeg, 500 tekens, een puntkomma, cijfers | niet leeg, hoogstens 20 tekens, alleen letters |
+| e-mailadres | geen @, spaties, 1000 tekens | bevat precies één @, niet te lang, geen spaties |
+| wachtwoord | leeg, 1 teken, een heel lange tekst | minstens 12, hoogstens 64 tekens |
+| opmerking | 1 miljoen tekens, opdrachten in de tekst | maximum aantal tekens; nooit als opdracht lezen (injectie) |
+
+## Opdracht 3
+
+**a.**
+
+| Invoer | Uitkomst | Beslissende regel |
+| --- | --- | --- |
+| `"Sam"` | True | alle tekens in TOEGESTAAN, lengte 3 |
+| `""` | False | lengte 0 (de eerste `if`) |
+| `"Noor2"` | False | het teken "2" staat niet in TOEGESTAAN |
+| `"Jan Jaap"` | False | de spatie staat niet in TOEGESTAAN |
+| `"Sam;rol=beheerder"` | False | de puntkomma (eerste teken dat niet mag) |
+
+**b.** De controle weigert elk teken dat geen letter is. De naam bevat een `;` en een `=`, dus hij komt het programma niet in. Zonder `;` kan er geen tweede veld in de regel komen.
+
+**c.** Open; een keuze, geen fout. Voordeel: de controle is eenvoudig en laat geen vreemde tekens door. Nadeel: echte namen met een spatie, een streepje of een apostrof worden afgewezen. Een betere controle laat deze tekens ook toe (spatie, streepje) maar weigert `;` en `=`.
+
+## Opdracht 4
+
+**a.** `bestel_veilig(2)` geeft 5.0, `bestel_veilig(0)` en `bestel_veilig(-3)` geven "ongeldig: kies 1 tot en met 10", `bestel_veilig("2")` geeft "ongeldig: geen heel getal". Dat klopt met slide 8.
+
+**b.** Bijvoorbeeld:
+
+```python
+assert bestel_veilig(2) == 5.0
+assert bestel_veilig(10) == 25.0
+assert bestel_veilig(11) == "ongeldig: kies 1 tot en met 10"
+assert bestel_veilig(-3) == "ongeldig: kies 1 tot en met 10"
+```
+
+Alle vier slagen. De melding in de laatste twee moet precies kloppen, anders slaagt de test niet.
+
+**c.** `aantal > 4` in plaats van `aantal > 10` (en de melding "kies 1 tot en met 4"). De test voor 10 (`== 25.0`) moet veranderen: 10 is nu ongeldig. De rand verschuift van 10 naar 4: nieuwe tests voor 4 (geldig, 10.0) en 5 (ongeldig).
+
+**d.** 
+
+```python
+def wachtwoord_is_geldig(wachtwoord):
+    return len(wachtwoord) >= 12 and len(wachtwoord) <= 64
+```
+
+`"kort"`: False. Een zin van 20 tekens: True. 65 tekens: False. Het maximum voorkomt dat iemand het programma zoveel tekst geeft dat het traag wordt of vastloopt (beschikbaarheid).
+
+## Opdracht 5
+
+**a.** De app staat bij de gebruiker. Hij kan de app veranderen of een bestelling rechtstreeks naar de server sturen zonder de app. De server is de enige plek waar alle bestellingen binnenkomen en die jij beheert. De controle in de app is voor het gemak van de gebruiker, die op de server voor de veiligheid.
+
+**b.** "Laat alleen letters toe" noemt wat mag. "Weiger ; en =" noemt wat verboden is, en je vergeet dan makkelijk een teken (een nieuwe regel, een aanhalingsteken, een ander teken dat in een opdracht iets betekent). Wat je niet kent, laat je niet door: een lijst van wat mag is veiliger dan een lijst van wat niet mag.
+
+## Opdracht 6
+
+Open. Let op: alleen eigen code; drie ongeldige testgevallen met uitvoer; een reparatie die de test laat slagen. Tweede deel: bijvoorbeeld (1) uitzoeken welke versie ik gebruik, (2) uitzoeken in welke versie het is opgelost, (3) bijwerken en mijn tests opnieuw uitvoeren.
+
+## Exit-ticket
+
+1. `x = 0`: `ZeroDivisionError: division by zero`, het programma stopt. Dat raakt de beschikbaarheid. Ook goed: een tekst geeft een `TypeError`.
+2. Injectie: gegevens die het programma als opdracht leest, omdat het gegeven en opdracht niet uit elkaar houdt.
+3. Open. Sorteer de briefjes op vraag 2.
+
+## Veelgemaakte fouten
+
+- Denken dat een fout alleen "in de code" zit; de oorzaak is vaak wat er niet gecontroleerd is.
+- Een controle schrijven die alleen het bereik controleert en het type vergeet (`bestel_veilig("2")`).
+- In `bestel_veilig` de `aantal * PRIJS` laten staan vóór de controle.
+- Opdracht 5: denken dat de controle in de app genoeg is.

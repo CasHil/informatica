@@ -117,7 +117,7 @@ Doel 1 controleer ik met controle 1, doel 2 met controle 2, doel 3 met controle 
 <!--
 UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: twee soorten vormen. Ovaal: een terminal, het blijft staan. Rechthoek: een nonterminal, die heeft elders in het boek een eigen diagram.
 Dit is een stukje van een toekenning, zoals x=5. "Welke ovaal staat erin?" Het gelijkteken. "Wat is dan een rechthoek?" Naam en getal: daar kan van alles staan.
-Het diagram leest u van links naar rechts; pijlen laten de richting zien. Dit zijn dezelfde begrippen als terminal en nonterminal in B4.1 en B4.2, alleen getekend. Let op: in diagrammen en in BNF schrijven we de namen van nonterminals met kleine letters.
+Je leest het diagram van links naar rechts; pijlen laten de richting zien. Dit zijn dezelfde begrippen als terminal en nonterminal in B4.1 en B4.2, alleen getekend. Let op: in diagrammen en in BNF schrijven we de namen van nonterminals met kleine letters.
 -->
 
 ---

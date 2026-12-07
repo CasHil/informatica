@@ -32,7 +32,7 @@ Bij het derde geval is toepassingslaag ook te verdedigen: het is zelf een progra
 | H | beschikbaarheid | logische laag | het schadelijke programma draait op het besturingssysteem; de foto's zijn er nog maar Yara komt er niet bij |
 | I | beschikbaarheid | logische laag | het netwerk is verstopt, niet kapot; geen aanvaller nodig |
 | J | integriteit | toepassingslaag | een getal in de app is veranderd door een fout in de app |
-| K | vertrouwelijkheid | logische laag | pakketjes lopen via het nepwifi-punt |
+| K | vertrouwelijkheid | logische laag | pakketjes lopen via het nepwifi-punt en zijn daar leesbaar; het signaal zelf is niet de zwakke plek |
 | L | beschikbaarheid | fysieke laag | koeling is hardware |
 
 Veelgemaakte fouten:
@@ -67,7 +67,7 @@ Open antwoord. Mogelijke ideeën, die in E2.2 en E2.3 terugkomen met een vakwoor
 ## Exit-ticket
 
 1. Vertrouwelijkheid. (Wie het niet mag, ziet de adressen. Er is niets veranderd en de beheerder kan er nog bij.)
-2. Fysieke laag, beschikbaarheid. (De server is hardware en is weg; niemand komt er meer bij.)
+2. Fysieke laag, beschikbaarheid. In één zin: "De server is hardware en is weg, dus fysieke laag; niemand komt er meer bij, dus beschikbaarheid."
 3. Open; sorteer voor de volgende les.
 
 Veelgemaakte fouten: bij 1 "integriteit" omdat de lezer "bij iets komt waar hij niet bij hoort": er is niets veranderd. Bij 2 "logische laag" omdat het om een server gaat: een server is hardware met software erop, en het water raakt de hardware.

@@ -1,0 +1,323 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "Q2.3 Algoritmen die over mensen beslissen"
+info: Informatica vwo, keuzethema Q Maatschappelijke en individuele invloed van informatica, subdomein Q2 Juridische aspecten.
+layout: cover
+transition: fade
+---
+
+# Het systeem zegt nee
+
+Algoritmen die over mensen beslissen
+
+<!--
+Les Q2.3, alleen vwo. Vorige les: Q2.2 (juridische aspecten). Volgende les: Q3.1 (hv-les).
+Klaarleggen: wisbordjes en stiften, werkblad Q2.3 (één per leerling), exit-tickets.
+Geen computer nodig voor de les. Alle gemeenten, personen en bedragen in de oefeningen zijn verzonnen.
+Het echte geval op slide 14 is een gedocumenteerd feit met bron en jaartal (zie lesplan, Materiaal); er worden geen personen genoemd.
+-->
+
+---
+clicks: 1
+---
+
+# Wijk is weggehaald. Toch meer controles in Zuid. Waarom?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Een andere kolom verraadt de wijk', 'Het model is kapot', 'De data is te klein', 'Computers hebben voorkeuren']" :goed="0" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit I2.6: een kolom weghalen haalt het vooroordeel niet weg, want een andere kolom (postcode, club, school) verraadt de wijk.
+Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed: A. Wie B kiest, denkt dat bias een storing is. Wie C kiest, verwart bias met te weinig gegevens. Wie D kiest, geeft de computer een eigen wil.
+Brugzin: "In I2.6 ging het erom dat het misgaat. Vandaag: wat mag de burger daarna eisen?"
+Ook uit I2.6: bij grote gevolgen moet een mens kunnen nakijken en herstellen (risicoklasse hoog). Dat is de aanloop naar slide 7.
+-->
+
+---
+layout: statement
+---
+
+# Een systeem kiest wie wordt gecontroleerd
+
+Gemeente Dorpsveld, kamerhuursubsidie. Kom erachter hoe.
+
+<!--
+ONTDEKKEN (0:03 tot 0:04). Alles is verzonnen: de gemeente, de regel en de aanvragers.
+Opdracht aan de klas: "Het systeem heeft een geheime regel. Jullie mogen aanvragen invullen en kijken wat eruit komt. Raad welke kenmerken meetellen."
+Eerst speel ik de burger: één aanvraag, één uitkomst. Daarna mogen jullie onderzoeker zijn.
+-->
+
+---
+
+# Probeer het systeem. Wat telt mee?
+
+<Proefrit />
+
+<!--
+ONTDEKKEN (0:04 tot 0:11). Bedien deze slide in het venster dat de klas ziet. Het beeld hangt niet aan het kliknummer.
+Stap 1, modus Burger (2 minuten): zet 2 verhuizingen, wisselend inkomen, wijk Zuid, geen fout en klik "Beoordeel". Uitkomst: extra controle. Meer zien ze niet.
+Vraag in tweetallen: "Waarom wordt Noor gecontroleerd? Schrijf je gok op." Laat twee gokken horen.
+Stap 2, modus Onderzoeker (5 minuten): de klas dicteert aanvragen. Vraag steeds: "Wat verander je, en wat verwacht je?" Verander één ding tegelijk. Goede reeks: 2 verhuizingen, wisselend, Noord (score 40, geen controle); dezelfde aanvraag in Zuid (65, controle); 0 verhuizingen, vast, Zuid (25).
+De klas ontdekt: wijk Zuid telt zwaar, en dezelfde persoon in een andere wijk krijgt een andere uitkomst. Alleen onbeperkt proberen laat je dat zien.
+Pas als de klas de regel zelf heeft geformuleerd: "Toon de regel" (10 per verhuizing, 20 wisselend inkomen, 25 wijk Zuid, 15 eerdere fout, grens 50).
+Zeg nog niets over artikelen of rechten. Vraag door: "Welke van de vier is de proxy uit I2.6?" (wijk, als andere gegevens de wijk verraden; hier staat de wijk er zelfs direct in).
+-->
+
+---
+layout: statement
+---
+
+# Een burger krijgt één uitkomst
+
+Hij kan niet proberen. Wie vertelt hem waarom?
+
+<!--
+ONTDEKKEN (0:11 tot 0:12). De ontdekking in één zin: jullie konden de regel alleen vinden doordat je onbeperkt mocht proberen. Een burger kan dat niet. Dus moet iemand hem de regel, de feiten en de weg terug vertellen.
+Vraag aan één leerling: "Wat zou je als burger willen weten?" Laat het antwoord staan; we komen er in stap 2 op terug.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Bepalen of een mens echt meebeslist
+- Beoordelen of een afwijzing genoeg uitlegt
+- Herstelroutes en de verantwoordelijke noemen
+
+</Stagger>
+
+<!--
+DOELEN (0:12 tot 0:13). Ze komen na de ontdekking: jullie hebben zelf gezien dat de burger blind is.
+Waarom dit ertoe doet: steeds meer overheden en bedrijven laten systemen over mensen meebeslissen. Wie de regels kent, kan eisen dat er een mens meekijkt, dat het besluit uit te leggen is en dat er een weg terug is. Het hoort ook bij het examen: juridische aspecten analyseren.
+Controle: doel 1 bij controle 1, doel 2 bij controle 2, doel 3 bij controle 3 en 4. Alles komt terug in het exit-ticket.
+-->
+
+---
+clicks: 4
+---
+
+# Wie beslist hier echt?
+
+<Besluitlijn />
+
+<!--
+UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: een mens in de keten maakt het besluit nog niet menselijk.
+Voor elke klik: iedereen schrijft op het wisbordje "ja" of "nee" op de vraag "uitsluitend geautomatiseerd?" Steek tegelijk op, dan klik ik.
+Lijn 1: zonder mens, dus ja. Lijn 2: een medewerker die in 3 seconden akkoord klikt, geen dossier ziet en niet kan afwijken, stempelt alleen: ook ja. Lijn 3: een mens die het dossier leest en mag afwijken beslist echt mee: nee.
+Betekenisvol meebeslissen: de mens heeft de bevoegdheid om af te wijken, de informatie en de tijd. Zeg: "Als een mens in de praktijk altijd het systeem volgt, telt hij niet."
+Klik 4: AVG artikel 22, het recht om niet alleen aan een systeem te worden onderworpen als het besluit grote gevolgen heeft (rechtsgevolg of anderszins aanmerkelijk). Uitzonderingen (nodig voor een overeenkomst, toegestaan bij wet, uitdrukkelijke toestemming) komen alleen voor het vwo-werkblad terug; zeg ze hardop, zet ze niet op de slide.
+Verdieping (werkblad 1d): ook een score die een mens vrijwel altijd volgt, kan zelf een besluit zijn. Zeg de term "in beslissende mate" hier één keer (Hof van Justitie EU, 7 december 2023, zaak C-634/21; nakijken: de formulering).
+Bewust niet: wanneer een gevolg "aanmerkelijk" is (de rechter en de toezichthouder beslissen dat per geval), en de verschillen tussen overheid en bedrijf.
+-->
+
+---
+clicks: 1
+---
+
+# Mens leest dossier, mag afwijken. Uitsluitend geautomatiseerd?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Ja, de score bepaalt alles', 'Nee, de medewerker kan echt afwijken', 'Ja, want er is software bij', 'Alleen als de score hoog is']" :goed="1" />
+
+<!--
+CONTROLE 1 (0:16 tot 0:17), doel 1. Wisbordjes, tegelijk omhoog.
+Goed: B. Het is lijn 3 in een nieuw jasje.
+Wie A kiest, ziet de mens niet: terug naar lijn 3, wat doet die mens? Wie C kiest, verwart "software erbij" met "software beslist". Wie D kiest, koppelt het aan de hoogte van de score in plaats van aan wie beslist.
+Minder dan 80% goed: vraag "Wat moet de mens kunnen om mee te tellen?" (afwijken, dossier, tijd) en doe lijn 2 nog eens.
+-->
+
+---
+clicks: 3
+---
+
+# Vier dingen die een brief moet zeggen
+
+<Stagger :at="0">
+
+- Wie besliste: mens of systeem?
+- Welke feiten telden mee?
+- Hoe zwaar telde elk feit?
+- Wat kan ik doen?
+
+</Stagger>
+
+<!--
+UITLEG stap 2 (0:17 tot 0:19). Eén nieuw idee: wat een burger mag vragen. Dit zijn de vragen die jullie bij slide 5 zelf zouden stellen; nu zijn ze een lijst.
+Wettelijke grond (zeg ik hardop): de AVG geeft het recht op "nuttige informatie over de onderliggende logica" bij geautomatiseerde besluitvorming (artikel 15 lid 1 sub h; inzage ken je van F3.2). Een overheidsbesluit moet daarnaast deugdelijk gemotiveerd zijn (Algemene wet bestuursrecht, artikel 3:46). "Het systeem zegt het" is geen motivering.
+Niet de hele broncode: de burger krijgt de redenen en de zwaarte in begrijpelijke taal, geen formule met alle getallen. Wat wel en niet moet is soms onderwerp van rechtszaken. Zeg dat eerlijk.
+Noem ze "de vier briefvragen". Niet te verwarren met de vier vragen over aansprakelijkheid uit Q2.2: die gingen over "moet Daan betalen?", deze gaan over wat een brief moet zeggen.
+Wat er niet bij komt: bedrijfsgeheim tegenover uitleg, artikel 22 lid 3 komt in stap 3.
+-->
+
+---
+clicks: 4
+---
+
+# Zo lees je een afwijzingsbrief
+
+<Brief />
+
+<!--
+VOORDOEN, hardop denken (0:19 tot 0:23). De brief is van Gemeente Dorpsveld (verzonnen), de aanvrager is Noor uit de ontdekking: 2 verhuizingen, wisselend inkomen, wijk Zuid, 65 punten, grens 50.
+Ik lees de brief eerst zoals hij nu is en zeg: "Wat weet Noor nu? Dat ze gecontroleerd wordt. Reden: een score. Dat is alles."
+Klik 1: "Eerste vraag: wie besliste? In de brief staat dat niet. Ik wil weten of een mens gekeken heeft. Ik voeg toe: een medewerker, met de score als hulp. Nu weet ik wie ik kan bellen."
+Klik 2: "Tweede vraag: welke feiten telden mee? Ik schrijf ze uit: 2 verhuizingen, wisselend inkomen, wijk Zuid. Nu kan Noor zien of er een feit klopt, en ze ziet dat de wijk meetelt. Dat is een vraag voor de gemeente: mag dat?"
+Klik 3: "Derde vraag: hoe zwaar? 65 punten, grens 50. Dan zie ik dat de wijk (25 punten) ruim een derde van de score is. Zonder de wijk had Noor 40 punten en was er geen controle. Een score zonder grens zegt niets."
+Klik 4: "Vierde vraag: wat kan ik doen? Bezwaar binnen zes weken, en een medewerker kijkt opnieuw. Zonder dit is de brief een dichte deur."
+Zeg erbij: ik heb de brief niet vriendelijker gemaakt, maar controleerbaar.
+-->
+
+---
+clicks: 1
+---
+
+# Welke afwijzing is goed uitgelegd?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Afgewezen: risicoscore te hoog.', 'Het systeem besliste. Wij kunnen er niets aan doen.', 'Afgewezen door een medewerker. Reden: score 65.', 'Afgewezen: 2 verhuizingen, wisselend inkomen en wijk Zuid, samen 65 punten (grens 50). Bezwaar kan binnen zes weken.']" :goed="3" />
+
+<!--
+CONTROLE 2 (0:23 tot 0:24), doel 2. Wisbordjes, tegelijk omhoog.
+Goed: D. Die noemt de feiten, de zwaarte en de weg terug.
+Wie A kiest, noemt een score maar geen feiten of zwaarte. Wie B kiest, verwart uitleg met verontschuldiging en schuift de verantwoordelijkheid naar het systeem. Wie C kiest, noemt wie besliste, maar niet welke feiten telden.
+Minder dan 80% goed: loop de vier vragen langs bij D en bij A: welke beantwoordt A?
+-->
+
+---
+clicks: 4
+---
+
+# Klopt het niet? Vier stappen
+
+Verantwoordelijk is de organisatie, niet het algoritme.
+
+<Stagger :at="1">
+
+- Vraag uitleg en inzage
+- Maak bezwaar bij de organisatie
+- Leg het voor aan de rechter
+- Klaag bij de toezichthouder
+
+</Stagger>
+
+<!--
+UITLEG stap 3 (0:24 tot 0:27). Eén nieuw idee: er is een weg terug, en de organisatie blijft verantwoordelijk.
+Eerst de zin onder de kop. Verbinding met Q2.2: daar ging het erom wie de schade betaalt (aansprakelijk); hier gaat het erom wie de burger kan aanspreken en wie uitleg en herstel geeft. "Het algoritme" kun je niet aanspreken of aansprakelijk stellen; de gemeente of het bedrijf dat het inzet wel (in de AVG: de verwerkingsverantwoordelijke). Dat een leverancier de software maakte, haalt de verantwoordelijkheid van de gemeente tegenover de burger niet weg.
+Klik 1: inzage ken je van F3.2 (artikel 15). Klik 2: let op het woord bezwaar. In F3.2 was dat het recht om bezwaar te maken tegen het gebruik van je gegevens (AVG artikel 21); hier is het bezwaar tegen een besluit van een overheid. Dat kan in de regel binnen zes weken (Algemene wet bestuursrecht, artikel 6:7). Klik 3: beroep bij de rechtbank. Klik 4: in Nederland is dat de Autoriteit Persoonsgegevens (F3.2).
+AVG artikel 22 lid 3: ook als een systeem wel mag beslissen, moeten er waarborgen zijn: een mens die kan ingrijpen, de kans om je standpunt te geven en de kans om het besluit aan te vechten. Zeg dat hardop, bij klik 2.
+nakijken: de artikelnummers en de termijn (zie lesplan, Materiaal).
+-->
+
+---
+clicks: 1
+---
+
+# Wie is verantwoordelijk als het systeem fout zit?
+
+De gemeente gebruikt software van een leverancier. Schrijf de letter.
+
+<Keuze :opties="['De leverancier van de software', 'Het algoritme zelf', 'De gemeente', 'De burger die niet oplette']" :goed="2" />
+
+<!--
+CONTROLE 3 (0:27 tot 0:28), doel 3. Wisbordjes, tegelijk omhoog.
+Goed: C. De gemeente zet het systeem in en beslist over de burger.
+Wie A kiest, denkt dat wie het bouwde ook verantwoordelijk is tegenover de burger: de leverancier kan er in het contract wel op aangesproken worden, maar de burger klopt aan bij de gemeente. Wie B kiest, geeft het algoritme een eigen verantwoordelijkheid. Wie D kiest, legt het bij de burger.
+Minder dan 80% goed: vraag "Wie stuurt de brief?"
+-->
+
+---
+clicks: 4
+---
+
+# Een echt geval: kinderopvangtoeslag
+
+<Stagger :at="1">
+
+- Nationaliteit telde mee in een risicomodel
+- Ouders moesten grote bedragen terugbetalen
+- Een duidelijke reden kregen ze vaak niet
+- Een commissie sprak van ongekend onrecht
+
+</Stagger>
+
+<div class="les-bijschrift">Na elk feit: wat ontbrak? A een mens, B uitleg of C herstel. Bronnen staan in het lesplan; geen personen genoemd.</div>
+
+<!--
+WIJ DOEN (0:28 tot 0:32). Gedocumenteerd, geen verzonnen casus. In I2.6 kwam dit geval al kort voorbij (slide 12 daar: een kenmerk dat een groep verraadt); nu kijken we wat er na het besluit had moeten zijn. Bronnen (zie lesplan, Materiaal; nakijken: de formuleringen): Autoriteit Persoonsgegevens, onderzoek naar het gebruik van nationaliteit door de Belastingdienst/Toeslagen, 2020 (onrechtmatig en discriminerend); Parlementaire ondervragingscommissie Kinderopvangtoeslag, "Ongekend onrecht", december 2020.
+Eén klik per feit. Na elk feit vraag ik de klas, op het wisbordje: "Welke waarborg ontbrak: A een mens die echt meekijkt, B uitleg, C herstel?"
+Feit 1: nationaliteit als kenmerk: dat is geen waarborg maar de oorsprong van het probleem; de AP oordeelde dat dit niet mocht. Koppel aan I2.6: een kenmerk dat een groep verraadt.
+Feit 2: grote bedragen terugbetalen: C, herstel. Wie ten onrechte getroffen wordt, moet het snel kunnen herstellen.
+Feit 3: geen duidelijke reden: B, uitleg.
+Feit 4: de commissie in 2020; de uitkomst was dat het besluit niet te verdedigen was. Noem niet meer dan op de slide staat; bij vragen verwijs ik naar de bron.
+Gevoeligheid: sommige leerlingen of hun ouders kunnen het geval kennen. Blijf bij de feiten en bij de waarborgen, niet bij schuld van personen.
+-->
+
+---
+clicks: 1
+---
+
+# Wat ontbreekt er in deze situatie?
+
+Een medewerker kijkt elke afwijzing na en mag afwijken. De brief noemt de redenen. Over bezwaar staat niets.
+
+<Keuze :opties="['Hoe je de afwijzing aanvecht', 'Een mens bij het besluit', 'Uitleg van de redenen', 'Er ontbreekt niets']" :goed="0" />
+
+<!--
+JIJ DOET, CONTROLE 4 (0:32 tot 0:35), doel 3 (en doel 1 en 2 in de redenering). Eerst schrijft iedereen alleen, daarna steken we tegelijk op.
+Goed: A. Mens (B) is er wel, uitleg (C) ook. Wie D kiest, heeft de bezwaarroute niet als aparte waarborg gezien.
+Wie B of C kiest, heeft de vier vragen niet langs de situatie gelegd: welke vragen beantwoordt de brief?
+Minder dan 80% goed: werkblad opdracht 1a samen doen voor je ze laat beginnen.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Basis: opdracht 1 en 2
+- Verdieping: opdracht 1 en 5
+- Klaar? Opdracht 3
+
+<Timer :minuten="10" />
+
+<!--
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 3 en 4 goed gingen. Anders eerst opdracht 1a klassikaal en het zelfstandig werken inkorten tot 7 minuten.
+Ik loop rond en begin bij wie bij controle 3 of 4 twijfelde.
+Alles is op papier; geen computer nodig. Opdracht 4 (Python) is huiswerk voor de verdieping.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Wanneer telt een mens niet als beslisser?
+2. Noem twee dingen die een afwijzing moet zeggen
+3. Wie is verantwoordelijk, en wat kan de burger doen?
+4. Wat snap je nog niet?
+
+<!--
+EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Vraag 1 hoort bij doel 1, vraag 2 bij doel 2, vraag 3 bij doel 3.
+Antwoorden: 1 als de mens alleen afstempelt: geen bevoegdheid om af te wijken, geen dossier, geen tijd. 2 twee van: wie besliste, welke feiten telden mee, hoe zwaar telde elk feit, wat de burger kan doen. 3 de organisatie die het systeem inzet; de burger kan uitleg of inzage vragen, bezwaar maken, naar de rechter, of een klacht indienen bij de Autoriteit Persoonsgegevens.
+Ik sorteer de briefjes op vraag 3. Wie "de leverancier" of "het algoritme" schrijft, krijgt een kort voorbeeld bij de start van de volgende les.
+-->
+
+---
+layout: end
+---
+
+# Hoe bescherm je jezelf?
+
+Volgende les: privacy beschermen met techniek, wet en gedrag
+
+<!--
+AFSLUITING (0:49 tot 0:50). Vooruitblik op Q3.1 (hv-les, havo en vwo samen). Wat een algoritme over jou beslist, hangt af van de gegevens die het heeft. Hoe houd je die in eigen hand?
+-->

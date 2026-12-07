@@ -92,7 +92,7 @@ clicks: 3
 
 - Tekst omzetten naar ASCII-nummers en bytes
 - Uitleggen wat Unicode en een code point zijn
-- Bytes tellen in UTF-8, en waarom `encoding` ertoe doet
+- UTF-8-bytes tellen en `encoding` uitleggen
 
 </Stagger>
 
@@ -324,7 +324,7 @@ clicks: 1
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:34 tot 0:38). Werkblad opdracht 2.
 2a (Dag naar nummers en hex): ik doe het op het bord, de klas zegt voor: D is 68, a is 97, g is 103. In hex 44 61 67. 2b (72 101 121): in tweetallen: H, e, y. 2c (hoeveel bytes is "5 €" in UTF-8): alleen, wisbordje omhoog. Dan klikken: 5, 1 en spatie 1 en de € 3.
-Wie 3 schrijft, telt tekens. Wie 4 schrijft, geeft de € twee bytes (een Euroteken zit in de tabel van drie bytes). Wie 7 schrijft, telt de spatie dubbel of de € als vier.
+Wie 3 schrijft, telt tekens. Wie 4 schrijft, geeft de € twee bytes of vergeet de spatie. Wie 6 schrijft, telt de spatie dubbel of de € als vier bytes.
 Minder dan 80% goed: nog één voorbeeld op het bord ("10 €" is 1 + 1 + 1 + 3 = 6) en het zelfstandig werken beperken tot opdracht 3a, 3b en 4a.
 -->
 
@@ -333,8 +333,8 @@ Minder dan 80% goed: nog één voorbeeld op het bord ("10 €" is 1 + 1 + 1 + 3 
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: opdracht 3 en 4a, 4b
-- Vwo: opdracht 3d, 4 en 5a
-- Klaar? Opdracht 7 of 6 op de computer
+- Vwo: opdracht 3a, 3b, 3d, 4a, 4b
+- Klaar? Vwo begint aan 5a, havo aan 7
 
 <Timer :minuten="8" />
 

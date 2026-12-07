@@ -7,12 +7,12 @@
 | **Eindtermen** | E1 (structuur en werking van digitale artefacten uitleggen met de lagen fysiek, logisch en toepassing, hun componenten en de interactie daartussen) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | E1.5 Van broncode naar machinecode |
 | **Volgende les** | E1.7 Het internet: adressen, namen en routes |
 | **Voorkennis** | de drie lagen fysieke laag, logische laag en toepassingslaag (E1.1), het besturingssysteem als software in de logische laag (E1.4) |
 
-**Aanname over E1.1 tot en met E1.5 en E1.7.** E1.1 tot en met E1.3 worden tegelijk met deze les gebouwd en E1.7 en E1.8 door een andere bouwer. Ik neem aan dat E1.1 de drie lagen heeft ingevoerd met precies deze woorden en heeft gezegd dat er "andere indelingen in lagen" bestaan (dat staat in het lesplan van E1.1). Ik gebruik deze les de vier netwerklagen toepassing, transport, internet en verbinding en leg ze naast de drie lagen van E1.1 zonder ze te vermengen. E1.7 neemt van deze les over: het pakketje met buitenkant (Aan, Van, stuknummer), "router" als woord voor een tussenstation, en de ophaalvraag "wat moest buiten op elk pakketje staan?" (goed: voor wie het is en van wie, plus het stuknummer). Ik leer hier geen echte adressen, namen of routes: tussenstations kiezen in het spel zelf een buur. Het woord protocol, DNS, IP en HTTP komen niet voor.
+**Aansluiting op de buren.** E1.1 heeft de drie lagen ingevoerd met precies deze woorden en op slide 5 gezegd dat er "andere indelingen in lagen" bestaan. Ik gebruik vandaag de vier netwerklagen toepassing, transport, internet en verbinding en leg ze naast de drie lagen van E1.1 zonder ze te vermengen. E1.5 eindigt met de vooruitblik "een bericht van jouw computer naar een andere computer, met papieren pakketjes". E1.7 neemt van deze les over: het pakketje met buitenkant (Aan, Van, stuknummer), "router" als woord voor een tussenstation, en de ophaalvraag "wat moest buiten op elk pakketje staan?" (goed: voor wie het is en van wie, plus het stuknummer); E1.8 gebruikt de vier netwerklagen. Ik leer hier geen echte adressen, namen of routes: tussenstations kiezen in het spel zelf een buur. De woorden protocol, DNS, IP en HTTP komen niet voor.
 
 ## Leerdoelen
 
@@ -55,7 +55,9 @@ Loopt de les uit: sla controle 2 (slide 11) over en kort het zelfstandig werken 
 - Goed antwoord: C (toepassingslaag).
 - Wie B kiest (logische laag), verwart de app met het besturingssysteem (E1.4). Kort herhalen: het besturingssysteem beheert, de app gebruik je zelf.
 - Wie A kiest (fysieke laag), denkt dat alles wat je ziet hardware is. Herhaal wat in de fysieke laag zit: alles wat je kunt aanraken.
-- Wie D kiest, weet de lagen niet meer; laat slide 13 van E1.1 nog eens zien.
+- Wie D kiest, weet de lagen niet meer; laat slide 5 van E1.1 (de drie lagen) nog eens zien.
+- Bij minder dan 80% goed herhaal ik in één minuut de drie lagen van E1.1 voor ik het spel start.
+- E1.5 beloofde: bij veel foute antwoorden op vraag 1 van het exit-ticket ("Python is een andere taal" in plaats van "de processor kent alleen machinecode") ga ik nu één minuut terug naar de kleine machine van E1.3 en E1.5 voor ik het spel start.
 - Na de klik: "Die app zit in de toepassingslaag. Maar de foto moet naar een telefoon aan de andere kant van de stad. Hoe komt die daar?" Ik laat de vraag hangen; het spel is het antwoord.
 
 ## Uitleg in kleine stappen
@@ -99,7 +101,7 @@ Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 9 | Een pakketje heeft alleen Aan en Van. Wat kan Yara niet? | C (de stukjes op volgorde zetten) | 1 | Slide 8 nog een keer, klik 4 apart: wat gaat er mis zonder dit regeltje? |
+| 1 | 9 | Een pakketje heeft alleen Aan en Van. Wat kan Yara niet? | A (de stukjes op volgorde zetten) | 1 | Slide 8 nog een keer, klik 4 apart: wat gaat er mis zonder dit regeltje? |
 | 2 | 11 | Aangekomen: 4, 2, 1. Wat doet Yara? | D (stuk 3 opnieuw vragen) | 2 | Slide 10, klik 5 tot 9 nog een keer; vraag wat Sam de tweede keer stuurde |
 | 3 | 14 | Welke laag knipt een bericht in genummerde stukjes? | B (transport) | 3 | Slide 13, klik 2 nog een keer: wat staat er op de buitenkant van deze laag? |
 | 4 | 16 | Een pakketje gaat over wifi. Welke laag? | D (verbinding) | 3 | Opdracht 1e en 1f eerst klassikaal; zelfstandig werken met twee minuten inkorten |
@@ -112,8 +114,8 @@ Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 
 Wat de foute antwoorden betekenen:
 
-- Moment 1, antwoord A: leest "Van" niet; Van staat er wel op. Laat de buitenkant opnoemen.
-- Moment 1, antwoord B: denkt aan geheimhouding in plaats van aan wat er op de buitenkant moet staan. Terug naar slide 8.
+- Moment 1, antwoord B: leest "Van" niet; Van staat er wel op. Laat de buitenkant opnoemen.
+- Moment 1, antwoord C: denkt aan geheimhouding in plaats van aan wat er op de buitenkant moet staan. Terug naar slide 8.
 - Moment 1, antwoord D: verwart aankomen met compleet zijn. Aankomen kan altijd, maar Yara weet niet of alles er is.
 - Moment 2, antwoord A: vertrouwt op gokken. Vraag: "Zou je raden bij ik kook ..?" Een raad kan fout zijn.
 - Moment 2, antwoord B: leest door ondanks het gat, de zin klopt dan niet meer (zie opdracht 2c).

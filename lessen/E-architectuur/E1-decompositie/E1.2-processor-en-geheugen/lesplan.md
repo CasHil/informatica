@@ -7,7 +7,7 @@
 | **Eindtermen** | E1 (structuur en werking van digitale artefacten uitleggen met de lagen fysiek, logisch en toepassing, hun componenten en de interactie daartussen) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | E1.1 Een computer in lagen |
 | **Volgende les** | E1.3 Ophalen en uitvoeren: de processor stap voor stap |
 | **Voorkennis** | de drie lagen: fysieke laag, logische laag, toepassingslaag (E1.1); een variabele is een vakje in het geheugen (D1.2, [lesplan](../../../D-programmeren/D1-ontwikkelen/D1.2-variabelen/lesplan.md)); een byte is acht bits en bewaart een getal van 0 tot en met 255 (C4.1, [lesplan](../../../C-informatie/C4-standaardrepresentaties/C4.1-tellen-met-twee-cijfers/lesplan.md)); een lijst en zijn index (D1.13) |
@@ -47,7 +47,7 @@ De doelen komen op slide 6, na het kluisjesspel: de leerlingen vinden eerst zelf
 
 De tijden tellen op tot 50 minuten: 3 + 1 + 8 + 2 + 1 + 2 + 5 + 2 + 3 + 2 + 5 + 1 + 10 + 4 + 1 = 50.
 
-**Loopt de les uit:** laat eerst het tweede deel van slide 12 vallen (de laatste drie regels klassikaal doen in plaats van alleen), en korter het zelfstandig werken in tot opdracht 3 (havo) of opdracht 4 (vwo). Daarna laat ik slide 10 in drie minuten zien zonder klik 1 en 2. Controle 2, controle 3 en het exit-ticket sla ik nooit over.
+**Loopt de les uit:** doe de laatste drie regels van slide 12 klassikaal in plaats van alleen (dat scheelt één minuut) en korter het zelfstandig werken in tot opdracht 4 (havo en vwo); opdracht 3 (havo) en opdracht 5 (vwo) vervallen dan. Controle 2, controle 3, controle 4 en het exit-ticket sla ik nooit over.
 
 ## Voorkennis activeren
 
@@ -59,6 +59,7 @@ De tijden tellen op tot 50 minuten: 3 + 1 + 8 + 2 + 1 + 2 + 5 + 2 + 3 + 2 + 5 + 
 - Wie D kiest, heeft de lagen niet als niveaus begrepen. Terug naar E1.1: "Kun je het aanraken?"
 - Bij minder dan 80% goed herhaal ik in één minuut de stapel van E1.1 voor ik het spel start.
 - Mondeling: "In D1.2 zat `x = 5` in het geheugen. Vandaag openen we dat geheugen."
+- E1.1 beloofde: bij veel foute antwoorden op vraag 2 van het exit-ticket (de reis door de lagen) speel ik nu in één minuut de reis van Opslaan opnieuw af (slide 8 van E1.1: de vraag gaat omlaag, het antwoord omhoog) voor ik het spel start.
 
 ## Uitleg in kleine stappen
 
@@ -74,10 +75,10 @@ De tijden tellen op tot 50 minuten: 3 + 1 + 8 + 2 + 1 + 2 + 5 + 2 + 3 + 2 + 5 + 
 1. Slide 3 (1 minuut). Ik zeg de regels hardop, niet op de slide: "Jij bent de processor, ik ben het geheugen. Je mag alleen getallen vragen aan mij. Ik zeg niets uit mezelf. Je hebt twee handen: in elke hand past één getal. Rekenen mag je zelf, in je hoofd of op papier. Je schrijft je vragen aan mij op, in volgorde."
 2. Slide 4 (8 minuten). De opdracht staat op de slide: tel de inhoud van kluisje 0 tot en met 3 op en bewaar het totaal in kluisje 9. De kluisjes zijn dicht. De getallen zijn 14, 9, 23 en 6; het totaal is 52. De leerlingen weten dat niet vooraf. Tweetallen schrijven in drie minuten hun vragen op (werkblad opdracht 1). Ik loop rond en zeg alleen: "Hoe weet ik welk getal je bedoelt?"
 3. Een tweetal leest zijn vragen voor, ik voer ze uit: LEES (klik op het kluisje, het gaat open) en SCHRIJF (knop SCHRIJF, getal typen, klik op kluisje 9).
-4. Ik vraag: "Hoe wist ik welk getal je wilde?" (met het nummer van het kluisje) "Hoeveel keer moest je iets aan mij vragen?" (vijf: vier keer lezen, één keer schrijven; wie sneller was, had onthouden) "Hoeveel getallen had je tegelijk vast?" (twee: een hand is een register, maar dat woord komt straks).
+4. Ik vraag: "Hoe wist ik welk getal je wilde?" (met het nummer van het kluisje) "Hoeveel keer moest je iets aan mij vragen?" (vijf: vier keer lezen, één keer schrijven; meer dan vijf kan, dan is een getal twee keer gevraagd) "Hoeveel getallen had je tegelijk vast?" (twee: een hand is een register, maar dat woord komt straks).
 5. Een leerling zegt in eigen woorden wat het geheugen deed (bewaarde, gaf alleen antwoord op een nummer) en wat de processor deed (rekende, hield tussenuitkomsten vast). Tot slide 5 gebruik ik geen woorden als adres, inhoud of register.
 
-Het aantal vragen telt de component zelf mee ("Vragen aan het geheugen"). Als een tweetal minder dan vijf vragen heeft, vraag ik hoe ze dat deden: ze hebben het getal in hun hoofd gehouden terwijl ze het volgende vroegen. Dat is precies wat de processor met zijn registers doet.
+Het aantal vragen telt de component zelf mee ("Vragen aan het geheugen"). Minder dan vijf kan niet: dan ontbreekt een LEES of de SCHRIJF. Meer dan vijf betekent dat een getal twee keer is gevraagd. Ik vraag: "Hoe hield je het tussentotaal vast?" (in een hand, op papier). Dat is precies wat de processor met zijn registers doet.
 
 **Adres en inhoud (slide 5, 2 minuten).** Het geheugen toont acht vakjes met een getal erin en een nummer eronder. Ik geef de namen: het nummer is het **adres**, het getal erin de **inhoud**. Ik koppel aan eerder werk: "In D1.2 gaf Python een vakje een naam, zoals `x`. Het geheugen zelf kent alleen nummers; Python houdt bij welke naam bij welk nummer hoort. Een lijst in D1.13 is hetzelfde idee: de index is het nummer van het vakje." Een vakje bewaart één byte (C4.1): een getal van 0 tot en met 255. Grotere getallen gebruiken meer vakjes naast elkaar; hoe dat gaat laat ik bewust weg.
 
@@ -92,7 +93,7 @@ Het aantal vragen telt de component zelf mee ("Vragen aan het geheugen"). Als ee
 | 2 | "Het geheugen stuurt de inhoud terug: 7. Die staat nu in A. Kijk: in vakje 3 staat nog steeds 7. Lezen maakt niets kapot." |
 | 3 | "LEES 4. Weer een adres naar het geheugen." |
 | 4 | "5 komt terug in B. Het geheugen heeft niets gerekend." |
-| 5 | "A wordt A plus B. Dit doet de processor zelf, in zijn eigen vakjes. Er gaat niets naar het geheugen. 12 in A." |
+| 5 | "A = A + B. Dit doet de processor zelf, in zijn eigen vakjes. Er gaat niets naar het geheugen. 12 in A." |
 | 6 | "SCHRIJF A naar 6. Nu stuur ik twee dingen: het adres en de inhoud." |
 | 7 | "Vakje 6 is overschreven: de oude 9 is weg. Schrijven wist wat er stond. Lezen niet." |
 
@@ -170,7 +171,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 3. Je typt een verslag en de stroom valt uit. Wat is weg? (doel 3; alles wat je niet had opgeslagen)
 4. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 2: wie 8 schrijft, heeft de A = A + A gemist; wie 10 schrijft, neemt het adres als getal. Slide 16 is de vooruitblik: vandaag gaf ik de opdrachten. Een echte processor krijgt ze niet van mij maar uit het geheugen. In E1.3 spelen we zelf die processor, met een eigen kleine machine.
+Na de les sorteer ik de briefjes op vraag 2: wie 8 schrijft, heeft de A = A + A gemist; wie 4 schrijft, verdubbelt het adres 2 in plaats van de inhoud 8. Slide 16 is de vooruitblik: vandaag gaf ik de opdrachten. Een echte processor krijgt ze niet van mij maar uit het geheugen. In E1.3 spelen we zelf die processor, met een eigen kleine machine.
 
 ## Differentiatie havo/vwo
 
@@ -185,7 +186,7 @@ Na de les sorteer ik de briefjes op vraag 2: wie 8 schrijft, heeft de A = A + A 
 | --- | --- | --- |
 | Het geheugen rekent mee | Antwoord C bij controle 1 | Slide 8: het geheugen bewaart en antwoordt, de processor rekent |
 | Lezen haalt het getal weg | Antwoord A of B bij controle 2 | Slide 8, klik 2: het vakje heeft na het lezen dezelfde inhoud |
-| Adres en inhoud door elkaar | Antwoord A bij controle 1, 10 bij het exit-ticket | De kluisjes: het nummer erop is het adres, wat erin zit de inhoud |
+| Adres en inhoud door elkaar | Antwoord A bij controle 1, 4 bij het exit-ticket | De kluisjes: het nummer erop is het adres, wat erin zit de inhoud |
 | "Geheugen" is één ding | Antwoord A of B bij controle 3 | Slide 10: werkgeheugen vergeet, opslag onthoudt; in de winkel heet de opslag vaak "geheugen" |
 | Een programma draait vanuit de opslag | Leerling zegt dat Word direct in de opslag werkt | Slide 10, klik 1: er gaat een kopie naar het werkgeheugen |
 

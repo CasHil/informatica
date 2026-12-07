@@ -72,7 +72,7 @@ clicks: 4
 ONTDEKKEN (0:08 tot 0:11). Eerst een leerling laten zeggen hoe hij zocht, dan klikken. Eén klik per rij van cijfers.
 Voor elke klik: "Wie is de partner van deze rij in leerlingen? En in vakken?" De klas wijst, ik klik, de gele rijen laten het zien.
 Klik 1: leerling_id 3 is Daan, vak_id 1 is Wiskunde. Klik 2: Milan, Wiskunde. Klik 3: Ravi, Engels. Klik 4: Ravi, Informatica.
-Benoem dat Ravi twee partners-rijen krijgt omdat hij twee onvoldoendes heeft. Dat is geen fout: er is één resultaatrij per cijfer.
+Benoem dat Ravi twee keer in het resultaat staat, omdat hij twee onvoldoendes heeft. Dat is geen fout: er is één resultaatrij per cijfer.
 -->
 
 ---
@@ -121,11 +121,11 @@ WHERE cijfers.cijfer < 5.5;
 
 <!--
 UITLEG stap 1 en VOORDOEN (0:12 tot 0:17). Eén nieuw idee: JOIN ... ON. Eén klik per denkstap.
-Klik 1 (alles): "Dit is de vraag van net: de voornaam erbij, bij de cijfers onder een 5,5."
-Klik 2 (regel 2): "Ik begin bij de tabel waar ik mee start: cijfers. Daar staan de cijfers."
-Klik 3 (regel 3 en 4): "Ik haal er leerlingen bij met JOIN. Maar welke rij hoort bij welke? Dat zeg ik na ON: de leerling_id in cijfers moet gelijk zijn aan de leerling_id in leerlingen. Dat is wat jullie net met je vinger deden."
-Klik 4 (regel 1): "Nu mag ik kolommen uit allebei de tabellen kiezen. Ik schrijf er de tabelnaam voor, want leerling_id bestaat in twee tabellen."
-Klik 5 (regel 5): "WHERE doet wat het al deed: alleen de onvoldoendes."
+Bij aankomst (alles): "Dit is de vraag van net: de voornaam erbij, bij de cijfers onder een 5,5."
+Klik 1 (regel 2): "Ik begin bij de tabel waar ik mee start: cijfers. Daar staan de cijfers."
+Klik 2 (regel 3 en 4): "Ik haal er leerlingen bij met JOIN. Maar welke rij hoort bij welke? Dat zeg ik na ON: de leerling_id in cijfers moet gelijk zijn aan de leerling_id in leerlingen. Dat is wat jullie net met je vinger deden."
+Klik 3 (regel 1): "Nu mag ik kolommen uit allebei de tabellen kiezen. Ik schrijf er de tabelnaam voor, want leerling_id bestaat in twee tabellen."
+Klik 4 (regel 5): "WHERE doet wat het al deed: alleen de onvoldoendes."
 Bewust nog niet: de tweede JOIN (volgende stap) en wat er gebeurt met rijen zonder partner.
 -->
 
@@ -156,7 +156,7 @@ Minder dan 80% goed: slide 4 nog eens, nu met de vraag "welke twee kolommen hebb
 
 # Een derde tabel: nog een JOIN erbij
 
-```sql {all|4-5|2|1}{lines:true}
+```sql {all|4|2|1}{lines:true}
 SELECT leerlingen.voornaam, vakken.naam, cijfers.cijfer
 FROM cijfers
 JOIN leerlingen ON cijfers.leerling_id = leerlingen.leerling_id
@@ -166,10 +166,10 @@ WHERE cijfers.cijfer < 5.5;
 
 <!--
 UITLEG stap 2 (0:19 tot 0:22). Eén nieuw idee: nog een JOIN met hetzelfde patroon. Geen nieuwe regel.
-Klik 1: "Dit is de volledige vraag: voornaam, vak en cijfer. Het is weer de query van de zoektocht van net."
-Klik 2 (regel 4): "Ik wil ook de naam van het vak. Dat staat in vakken. Zelfde patroon: JOIN, dan ON. Dit keer is de verwijzing vak_id, want cijfers kent het vak alleen met een nummer."
-Klik 3 (regel 2): "cijfers blijft het startpunt: de tabel in het midden, waar beide nummers staan."
-Klik 4 (regel 1): "En in SELECT kies ik uit alle drie."
+Bij aankomst: "Dit is de volledige vraag: voornaam, vak en cijfer. Het is weer de query van de zoektocht van net."
+Klik 1 (regel 4): "Ik wil ook de naam van het vak. Dat staat in vakken. Zelfde patroon: JOIN, dan ON. Dit keer is de verwijzing vak_id, want cijfers kent het vak alleen met een nummer."
+Klik 2 (regel 2): "cijfers blijft het startpunt: de tabel in het midden, waar beide nummers staan."
+Klik 3 (regel 1): "En in SELECT kies ik uit alle drie."
 Resultaat op het bord zetten: Daan Wiskunde 4,5; Milan Wiskunde 5,0; Ravi Engels 4,0; Ravi Informatica 5,0. Dezelfde rijen als op slide 4.
 -->
 
@@ -177,7 +177,7 @@ Resultaat op het bord zetten: Daan Wiskunde 4,5; Milan Wiskunde 5,0; Ravi Engels
 clicks: 1
 ---
 
-# Je wilt de vaknaam bij elk cijfer. Wat is de ON-regel?
+# Welke ON-regel geeft de vaknaam bij elk cijfer?
 
 ```sql
 FROM cijfers
@@ -247,6 +247,7 @@ Fenna krijgt 0. Met `COUNT(*)` kreeg ze 1.
 
 <!--
 UITLEG stap 3, vwo (0:26 tot 0:29). Havo kijkt mee en gaat met opdracht 2 en 3 verder; LEFT JOIN is geen havostof.
+Bij aankomst (alles): "Dit is dezelfde telling als op slide 11, maar met LEFT JOIN."
 Klik 1 (regel 2 tot 4): "LEFT JOIN: alle rijen van de tabel links (leerlingen), ook zonder partner. De rij zonder partner krijgt lege waarden voor de kolommen van cijfers."
 Klik 2 (regel 1): "Daarom tel ik cijfers.cijfer_id: die is leeg bij Fenna, en COUNT van een kolom telt lege waarden niet. COUNT(*) telt de rij zelf, en dan krijgt Fenna 1."
 Resultaat: 8 rijen, Fenna 0. Havo: zeg dat het bestaat en dat het er is voor als je ook de leerlingen zonder cijfers wilt zien.

@@ -27,10 +27,10 @@ const met = (i: number, w: number) => begin.map((x, k) => (k === i ? w : x))
 
 const stappen: Stap[] = [
   { doet: 'Rekenen: 7 + 5, uitkomst bewaren op adres 6', adres: null, a: null, b: null, geheugen: begin },
-  { doet: 'LEES 3', adres: 3, pijl: { richting: 'omlaag', tekst: 'adres 3' }, a: null, b: null, geheugen: begin },
-  { doet: 'LEES 3', adres: 3, pijl: { richting: 'omhoog', tekst: 'inhoud 7' }, a: 7, b: null, geheugen: begin },
-  { doet: 'LEES 4', adres: 4, pijl: { richting: 'omlaag', tekst: 'adres 4' }, a: 7, b: null, geheugen: begin },
-  { doet: 'LEES 4', adres: 4, pijl: { richting: 'omhoog', tekst: 'inhoud 5' }, a: 7, b: 5, geheugen: begin },
+  { doet: 'LEES 3 naar A', adres: 3, pijl: { richting: 'omlaag', tekst: 'adres 3' }, a: null, b: null, geheugen: begin },
+  { doet: 'LEES 3 naar A', adres: 3, pijl: { richting: 'omhoog', tekst: 'inhoud 7' }, a: 7, b: null, geheugen: begin },
+  { doet: 'LEES 4 naar B', adres: 4, pijl: { richting: 'omlaag', tekst: 'adres 4' }, a: 7, b: null, geheugen: begin },
+  { doet: 'LEES 4 naar B', adres: 4, pijl: { richting: 'omhoog', tekst: 'inhoud 5' }, a: 7, b: 5, geheugen: begin },
   { doet: 'A = A + B', adres: null, a: 12, b: 5, geheugen: begin },
   { doet: 'SCHRIJF A naar 6', adres: 6, pijl: { richting: 'omlaag', tekst: 'adres 6, inhoud 12' }, a: 12, b: 5, geheugen: begin },
   { doet: 'SCHRIJF A naar 6', adres: 6, a: 12, b: 5, geheugen: met(6, 12) },

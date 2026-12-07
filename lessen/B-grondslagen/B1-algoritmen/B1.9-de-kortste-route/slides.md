@@ -169,7 +169,7 @@ clicks: 11
 <!--
 VOORDOEN, hardop denken (0:17 tot 0:24). Nieuwe kaart, nu met de afstandstabel. Drie vragen die ik steeds stel: "Wie ligt vast?" "Wat zijn de buren?" "Is het via mij korter?"
 Klik 0: "A is het begin, afstand 0, en vast. De rest is onbekend."
-Klik 1: "Buren van A: B is 0 + 3 = 3, C is 0 + 5 = 5, D is 0 + 7 = 7. Ik schrijf afstand en via A op."
+Klik 1: "Buren van A zijn de knopen met een kant naar A. B is 0 + 3 = 3, C is 0 + 5 = 5, D is 0 + 7 = 7. Ik schrijf afstand en via A op."
 Klik 2: "Wie ligt nu vast? De kleinste afstand van de rest: B met 3." Klik 3: "Buren van B: E is 3 + 9 = 12. Nieuw, dus ik schrijf het op."
 Klik 4: "De kleinste van wat niet vastligt: C met 5." Klik 5: "Buren van C: D wordt 5 + 1 = 6, korter dan 7, dus ik verbeter D en via wordt C. E wordt 5 + 3 = 8, korter dan 12: verbeterd."
 Klik 6 en 7: D (6) ligt vast; F wordt 6 + 4 = 10. Klik 8 en 9: E (8) ligt vast; F via E is 13, niet korter. Klik 10: F (10) ligt vast. Klik 11: de route A, C, D, F, afgelezen via de kolom via, van achter naar voren.

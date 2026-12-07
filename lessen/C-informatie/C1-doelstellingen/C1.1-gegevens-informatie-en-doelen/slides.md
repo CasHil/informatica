@@ -154,7 +154,7 @@ clicks: 4
 <!--
 UITLEG stap 2 (0:17 tot 0:19). Eén klik per doel. Koppel elk doel aan een persoon van de ontdekking:
 boekhouder (bewaren), Noor (terugvinden), beheerder (samenvatten), kassa (besturen).
-Zeg: "Samenvatten is het doel waarbij gegevens informatie worden. Maar bij elk doel levert verwerking informatie op."
+Zeg: "Bij elk doel hoort een vraag van iemand. Het resultaat is dan informatie."
 Niet in deze les: waar de gegevens staan en hoe ze over een netwerk gaan. Dat hoort bij andere domeinen.
 -->
 
@@ -211,7 +211,7 @@ clicks: 4
 
 <!--
 UITLEG stap 3 en voordoen (0:23 tot 0:26). Eén nieuw idee: één situatie heeft meerdere doelen, en elke zin hoort bij één doel.
-Hardop bij elke zin: "Welk werkwoord zit erin? Staat er 'staat er morgen nog' : dan blijft het bestaan. Zoekt iemand een rij? Telt of vergelijkt iets? Gaat er iets vanzelf?"
+Hardop bij elke zin: "Welk werkwoord zit erin? Blijft het bestaan (bewaren)? Zoekt iemand een rij (terugvinden)? Telt of vergelijkt iets (samenvatten)? Gaat er iets vanzelf (besturen)?"
 Zeg: "De gegevens zijn dezelfde: nummers, titels, tijden. Het doel verandert per zin."
 -->
 

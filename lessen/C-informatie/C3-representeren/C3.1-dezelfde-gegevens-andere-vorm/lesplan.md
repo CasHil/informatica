@@ -7,7 +7,7 @@
 | **Eindtermen** | C3 (gegevens representeren in een geschikte datastructuur en representaties vergelijken) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | C2.1 Welke gegevens zitten er in deze situatie? |
 | **Volgende les** | C3.2 Representaties vergelijken |
 | **Voorkennis** | een kaart per ding en gegevens op de juiste kaart zetten (C2.1); een lijst met index, `append`, `for` over een lijst (D1.13, D1.14); een dictionary met sleutel en waarde (D1.16); een lijst van dictionaries (D1.17); een tekstbestand met regels (D1.18) |
@@ -83,7 +83,7 @@ Ik zeg tot slide 6 niets over "representatie" of over welke vorm beter is. Vrage
 
 | Klik | Wat ik zeg |
 | --- | --- |
-| 1 | "De lijst met twee kaarten staat al klaar, zoals op de eerste slides. Zo staat het sinds D1.17. Ik maak een lege dictionary: vóór de lus, net als een totaal van 0 in D1.14." |
+| 1 | "De lijst met twee kaarten staat al klaar, met de eerste twee kaarten van onze vier. Zo staat het sinds D1.17. Ik maak een lege dictionary: vóór de lus, net als een totaal van 0 in D1.14." |
 | 2 | "De lus pakt de eerste kaart: die van Sam." |
 | 3 | "Ik pak de naam uit de kaart en bewaar die in `naam`." |
 | 4 | "Wat wil ik bewaren? De naam als sleutel, het cijfer als waarde. Dat kies ik. De klas laat ik liggen: ik gebruik hem niet. Dat is mijn keuze, en dus ook mijn verlies." |
@@ -138,7 +138,7 @@ De norm is papier. Een computer opstarten kost ongeveer drie minuten; wie wil, t
 **Slide 14, 3 minuten, daarna slide 15.** Drie vragen op een briefje, naam erop, inleveren bij de deur:
 
 1. Wat bewaart een lijst met alleen namen en cijfers niet? (doel 2, antwoord: de klas, of elk ander gegeven dan naam en cijfer)
-2. Schrijf "Sam, 4B, 7,5" als kaart in een dictionary. (doel 1, antwoord: `{"naam": "Sam", "klas": "4B", "cijfer": 7.5}`)
+2. Schrijf Sam (4B, 7,5) als kaart en als dictionary van naam naar cijfer. (doel 1, antwoord: `{"naam": "Sam", "klas": "4B", "cijfer": 7.5}` en `{"Sam": 7.5}`)
 3. Waarom kun je de klassen niet terughalen uit een dictionary van naam naar cijfer? (doel 2 en 3, antwoord: bij het omzetten zijn ze weggelaten)
 
 Na de les sorteer ik de briefjes op vraag 3. Bij veel foute antwoorden begin ik C3.2 met een voorbeeld van een armere vorm.

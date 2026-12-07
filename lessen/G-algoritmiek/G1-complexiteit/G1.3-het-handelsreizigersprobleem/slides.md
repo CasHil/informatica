@@ -1,0 +1,294 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "G1.3 Het handelsreizigersprobleem"
+info: Informatica havo/vwo, keuzethema G Algoritmiek, berekenbaarheid en logica, subdomein G1 Complexiteit.
+layout: cover
+transition: fade
+---
+
+# Het handelsreizigersprobleem
+
+Een rondreis langs alle steden
+
+<!--
+Les G1.3. Vorige les: G1.2 Algoritmen vergelijken op groei. Volgende les: G1.4 Meer moeilijke problemen: rugzak, roosters, kleuren.
+Klaarleggen: wisbordjes en stiften, werkblad G1.3 (één per leerling, met de afstandentabel), exit-tickets, rekenmachines.
+-->
+
+---
+clicks: 1
+---
+
+# X doet 100 · n stappen, Y doet n². Wanneer evenveel?
+
+<Keuze :opties="['n = 100', 'n = 10', 'n = 1000', 'n = 10 000']" :goed="0" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit G1.2: het kruispunt van twee algoritmen. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed: A. 100 · n = n² geeft n = 100. Controle: 100 · 100 = 10 000 = 100².
+B: de leerling deelt 100 door 10 of kijkt naar n = 10 (daar doet Y 100 stappen, X doet er 1000). C: een nul te veel. D: twee nullen te veel.
+Wie hier twijfelt, deed dat ook op het exit-ticket van G1.2 (P tegen Q). Minder dan 80% goed: samen n = 10, 100, 1000 invullen voor beide, en kijken waar de getallen gelijk zijn.
+-->
+
+---
+layout: default
+---
+
+# Wat is de kortste rondreis langs vijf steden?
+
+Begin in A, bezoek elke stad één keer, ga terug naar A. De getallen zijn kilometers.
+
+| | A | B | C | D | E |
+| --- | --- | --- | --- | --- | --- |
+| **A** | | 11 | 9 | 3 | 12 |
+| **B** | 11 | | 4 | 6 | 13 |
+| **C** | 9 | 4 | | 13 | 12 |
+| **D** | 3 | 6 | 13 | | 3 |
+| **E** | 12 | 13 | 12 | 3 | |
+
+<style>
+table { font-size: 22px; }
+td, th { padding-top: 4px; padding-bottom: 4px; }
+</style>
+
+<!--
+ONTDEKKEN (0:03 tot 0:07). Tweetallen, 4 minuten, werkblad opdracht 0 (de tabel staat daar ook). Opdracht: "Vind de kortste rondreis. Schrijf elke rondreis op die je probeert, met de lengte." Ik zeg nog niets over hoeveel rondreizen er zijn.
+Alle twaalf rondreizen vanaf A, met lengte: A C B E D: 32 (de kortste). A B C E D: 33. A C B D E: 34. A D B C E: 37. A B D E C: 41. A B C D E: 43. A C E B D: 43. A D C B E: 45. A B E D C: 49. A B E C D: 52. A C D B E: 53. A B D C E: 54.
+Wie steeds naar de dichtstbijzijnde stad ging (A, D, E, C, B), kreeg 33: dichtbij, maar niet de beste. Geen oordeel: later in dit thema bekijken we waarom zo'n regel soms goed genoeg is.
+Loop rond en vraag: "Hoe weet je dat je alle rondreizen hebt?" De leerlingen die systematisch werken, noemen een volgorde (eerst B, dan C, ...). Schrijf op het bord hoeveel rondreizen ze elk denken te hebben.
+Draai dit nog niet om naar een formule; dat is de volgende slide.
+-->
+
+---
+clicks: 5
+---
+
+# Hoeveel rondreizen zijn er?
+
+<Keuzes :n="5" />
+
+<!--
+ONTDEKKEN (0:07 tot 0:10). Eén klik per plek. Voor elke klik zeg ik: "Je staat in A. Hoeveel keuzes heb je voor de eerste stad erna?" De klas schrijft een getal op het wisbordje. Dan klik ik.
+Klik 1: vier keuzes (B, C, D of E). Klik 2: drie (één stad is al geweest). Klik 3: twee. Klik 4: één. Het product 4 · 3 · 2 · 1 is 24. Klik 5: maar een rondreis en dezelfde rondreis achterstevoren zijn dezelfde ronde, dus ÷ 2: twaalf rondreizen.
+Vergelijk met wat de leerlingen noteerden: "Had je er twaalf? Waar zaten de ontbrekende?" Wie 24 had, telde heen en terug dubbel (A C B E D en A D E B C).
+Nog geen naam voor het product; die komt na de doelen.
+-->
+
+---
+clicks: 6
+---
+
+# Hoe lang duurt alles proberen?
+
+<RondreisTijd />
+
+<!--
+ONTDEKKEN (0:10 tot 0:13). Dezelfde telling voor meer steden. Een computer bekijkt 10⁹ rondreizen per seconde (de rekenafspraak uit G1.1). Voor elke klik voorspelt de klas: "Hoe lang duurt dit? Seconden, uren, jaren?" Wisbordje, niet nakijken.
+10 steden: 181 440 rondreizen, minder dan een milliseconde. 15 steden: 43,6 miljard rondreizen, ongeveer 44 seconden. 20 steden: 6,1 · 10¹⁶ rondreizen, ongeveer 704 dagen, bijna twee jaar. 25 steden: bijna 10 miljoen jaar. 30 steden: ruim 10 000 keer de leeftijd van het heelal.
+Het aantal steden stijgt met 5, de tijd stijgt van seconden naar miljoenen jaren. Vraag: "Wat is hier anders dan bij 2ⁿ?" Laat ze merken dat 2ⁿ per extra stad twee keer zoveel doet, hier steeds meer keer zoveel.
+Meer zeg ik nu niet; de slide ná de doelen geeft de naam.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Rondreizen tellen bij n steden
+- Uitrekenen of alles proberen haalbaar is
+- Uitleggen waarom dit probleem moeilijk is
+
+</Stagger>
+
+<!--
+DOELEN (0:13). Waarom dit ertoe doet: veel echte problemen lijken op dit probleem: bezorgroutes, het boren van gaten in een printplaat, het plannen van een tour. Weten dat een probleem moeilijk is, scheelt maanden zoeken naar een snelle methode die er niet is.
+Controle: doel 1 bij controle 1 en 4, doel 2 bij controle 2 en het exit-ticket, doel 3 bij controle 3 en het exit-ticket.
+-->
+
+---
+clicks: 3
+---
+
+# n! groeit nog harder dan 2ⁿ
+
+Zo'n product heet faculteit: 5! = 5 · 4 · 3 · 2 · 1. Bij n steden zijn er (n − 1)! / 2 rondreizen.
+
+<Voorspel :rijen="[
+  { code: '5!', uit: '120', bij: '2⁵ is maar 32' },
+  { code: '10!', uit: '3 628 800', bij: '2¹⁰ is 1024' },
+  { code: '15!', uit: '1 307 674 368 000', bij: '2¹⁵ is 32 768' },
+]" :breed="110" />
+
+<style>
+:deep(.vs-rij) { grid-template-columns: var(--vs-breed) 36px 340px 1fr !important; }
+</style>
+
+<!--
+UITLEG stap 1 (0:14 tot 0:17). Eén nieuw idee: de faculteit n!. Het is het product n · (n − 1) · … · 1. Dat kennen ze van de keuzes op slide 4: 4 · 3 · 2 · 1 is 4!. Voor elke klik voorspelt de klas de uitkomst op het wisbordje.
+Bij n steden: (n − 1)! / 2 rondreizen. De min één komt doordat A vastligt, de deling door 2 doordat een rondreis achterstevoren dezelfde is.
+Daar bovenop: 2ⁿ verdubbelt per stap, n! vermenigvuldigt met n. Dat wordt dus elke keer meer. Op de ladder van G1.2 staat n! boven 2ⁿ: de steilste sport die we kennen. Bij n = 20 is 2ⁿ ongeveer een miljoen en 20! ongeveer 2,4 · 10¹⁸.
+Wat er niet bij komt: wat de faculteit voor grotere n betekent in formules, en het bewijs dat n! sneller dan elke 2ⁿ groeit (vwo: werkblad opdracht 5b).
+-->
+
+---
+clicks: 1
+---
+
+# Hoeveel rondreizen zijn er bij 7 steden?
+
+<Keuze :opties="['49', '360', '720', '5040']" :goed="1" />
+
+<!--
+CONTROLE 1 (0:17 tot 0:18). Doel 1. Wisbordjes, tegelijk omhoog.
+Goed: B. (7 − 1)! / 2 = 720 / 2 = 360.
+A: de leerling rekent 7 · 7. C: de leerling vergeet te delen door 2. D: de leerling neemt 7! in plaats van 6!, dus vergeet dat A vastligt.
+Minder dan 80% goed: terug naar slide 4. "Hoeveel keuzes heb je voor de eerste stad erna? Wat is het product? Wat deel je?"
+-->
+
+---
+clicks: 7
+---
+
+# Zeven steden: tel de rondreizen
+
+<Keuzes :n="7" />
+
+<!--
+VOORDOEN (0:18 tot 0:23). Hardop denken, één klik per denkstap.
+Klik 0: "Zeven steden. Ik begin in A: dat staat vast, want een ronde heeft geen begin. Hoeveel keuzes heb ik voor de eerste stad erna?"
+Klik 1: "Zes steden over, dus zes keuzes."
+Klik 2: "Één stad is al gebruikt, dus vijf keuzes."
+Klik 3: "Vier. Klik 4: drie. Klik 5: twee."
+Klik 6: "Nog één stad: één keuze. Ik vermenigvuldig: 6 · 5 · 4 · 3 · 2 · 1 = 720."
+Klik 7: "Maar A B C D E F G A en A G F E D C B A zijn dezelfde ronde, alleen achterstevoren. Elke ronde zit er twee keer in. Ik deel door 2: 360 rondreizen."
+Eerlijk zeggen: "Ik stop niet bij de eerste uitkomst. Ik controleer met een kleiner geval: bij vijf steden kwam ik op 12 en dat klopte met onze lijst."
+-->
+
+---
+clicks: 1
+---
+
+# Alles proberen bij 18 steden: een dag genoeg?
+
+Er zijn 1,8 · 10¹⁴ rondreizen. De computer bekijkt er 10⁹ per seconde.
+
+<Keuze :opties="['Ja, ongeveer een uur', 'Ja, ongeveer 12 uur', 'Nee, ongeveer 2 dagen', 'Nee, ongeveer 2 jaar']" :goed="2" />
+
+<!--
+CONTROLE 2 (0:23 tot 0:24). Doel 2. Wisbordjes. Een dag is 8,64 · 10¹³ stappen.
+Goed: C. 1,78 · 10¹⁴ rondreizen gedeeld door 10⁹ is 177 844 seconden, ongeveer 2,06 dagen. De grens ligt dus bij 17 steden (ruim 2,9 uur).
+A en B: de leerling verwart 10¹⁴ met 10¹³ of rekent in minuten in plaats van seconden. D: de leerling onthoudt dat 20 steden twee jaar duurt (slide 5) en kiest dat.
+Minder dan 80% goed: eerst delen door 10⁹ (aantal seconden), dan door 86 400 (aantal dagen), samen op het bord.
+-->
+
+---
+clicks: 6
+---
+
+# Nakijken is snel, vinden is traag
+
+<Nakijken />
+
+<!--
+UITLEG stap 2 (0:24 tot 0:27). Eén nieuw idee: een gegeven rondreis nakijken kost n optellingen; de beste rondreis vinden kost bij alles proberen (n − 1)! / 2. Eerst voorspellen: "Hoeveel optellingen kost het om de lengte van deze rondreis te bepalen?"
+Dit is een graaf zoals in B1.9: de steden zijn knopen, de afstanden zijn gewichten. Eén klik per kant: 11, 15, 28, 31, 43. De rondreis A B C D E A is 43 km. Vijf optellingen, vijf kanten.
+Klik 6: bij 20 steden zijn het 20 optellingen, ook voor een mens met een rekenmachine. Alle rondreizen proberen: 60 822 550 204 416 000.
+Dit verschil is de kern van de volgende slide.
+-->
+
+---
+layout: statement
+---
+
+# Voor dit probleem kent niemand een snelle methode
+
+<!--
+UITLEG stap 2 (0:27 tot 0:29). De naam: het handelsreizigersprobleem is een klassiek moeilijk probleem. "Klassiek" omdat het al meer dan zestig jaar bekend is; "moeilijk" omdat niemand een methode kent die voor elke invoer snel (polynomiaal) is.
+Eerlijk en precies: er bestaan slimmere methodes dan alles proberen. Een methode met ongeveer n² · 2ⁿ stappen werkt voor 30 steden in een kwartier. Maar 2ⁿ is nog steeds exponentieel: bij 60 steden duurt het ruim honderdduizend jaar. Wat niemand weet, is of er een snelle methode bestaat. Bewezen dat het niet kan is het ook niet. Dat is een open vraag.
+Voor bepaalde invoeren zijn heel grote rondreizen wel opgelost, met slimme methodes en veel rekentijd (nakijken: de bron staat bij Materiaal). Dat zegt niets over alle invoeren.
+Vwo: de naam voor "nakijken is snel" en "vinden is moeilijk" komt in G1.6 (alleen vwo). Havo hoeft de naam niet te kennen.
+Misconceptie: "moeilijk" betekent niet "onmogelijk" en ook niet "een snellere computer lost het wel op".
+-->
+
+---
+clicks: 1
+---
+
+# Welke zin klopt over het handelsreizigersprobleem?
+
+<Keuze :opties="['Nakijken kost net zoveel als vinden', 'Bewezen: er is geen snelle methode', 'Een snellere computer lost het op', 'Nakijken is snel, een snelle vindmethode kent niemand']" :goed="3" />
+
+<!--
+CONTROLE 3 (0:29 tot 0:30). Doel 3. Wisbordjes.
+Goed: D. Nakijken is n optellingen, een methode die voor elke invoer snel vindt is onbekend.
+A: de leerling verwart nakijken met alles proberen. B: de leerling denkt dat onbekend hetzelfde is als onmogelijk bewezen. C: de leerling denkt dat de computer het probleem is; slide 5 en G1.2 (1000 keer sneller geeft maar enkele steden erbij).
+Minder dan 80% goed: slide 11 opnieuw: eerst alleen "nakijken" en dan "vinden", en de getallen 20 tegen 6 · 10¹⁶ naast elkaar.
+-->
+
+---
+layout: default
+---
+
+# Nu jij: tel de rondreizen
+
+Schrijf het antwoord op en laat het zien.
+
+1. 6 steden
+2. 8 steden
+3. 9 steden
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:35). Werkblad opdracht 1. Ik doe 1a: "Zes steden. A ligt vast, vijf keuzes erna: 5 · 4 · 3 · 2 · 1 = 120, delen door 2: 60." Wij doen 1b in tweetallen: acht steden: 7! = 5040, gedeeld door 2: 2520. Jij doet 1c alleen: negen steden.
+Na 1c schrijft iedereen het antwoord op het wisbordje, op mijn teken omhoog. Goed: 20 160 (8! = 40 320, gedeeld door 2).
+Fout: 40 320 (vergeet de deling door 2). Fout: 362 880 (9! in plaats van 8!: vergeet dat A vastligt). Fout: 81 (9²) of 18.
+Minder dan 80% goed: 1c nog een keer klassikaal met de keuzes 8, 7, 6, 5, 4, 3, 2, 1, en het zelfstandig werken wordt korter: alleen opdracht 2 en 3.
+-->
+
+---
+layout: default
+---
+
+# Opdrachten voor alleen werken
+
+- Havo: opdracht 2, 3, dan 4a
+- Vwo: opdracht 2, 3, dan 5a
+- Snel klaar? Havo 4b, vwo 5b, of 6
+
+<Timer :minuten="11" />
+
+<!--
+ZELFSTANDIG WERKEN (0:35 tot 0:46, 11 minuten). Alleen starten als controle 3 en 4 goed gingen. Alles op papier met rekenmachine. De waarden van de faculteiten staan op het werkblad. Ik loop eerst langs de leerlingen die bij controle 3 of 4 twijfelden.
+Huiswerk havo: opdracht 2d, 3d, 4b en 4c, en 6 (Python). Huiswerk vwo: opdracht 2d, 3d, 5b en 5c, en 6.
+-->
+
+---
+layout: default
+---
+
+# Laat zien wat je meeneemt
+
+1. Hoeveel rondreizen bij 6 steden?
+2. 15 en 25 steden: past alles proberen in een dag?
+3. Rondreis nakijken is snel, de beste vinden niet. Leg uit.
+
+<!--
+EXIT-TICKET (0:46 tot 0:50). Briefje, naam erop, inleveren bij de deur. Vraag 1 is doel 1: 60. Vraag 2 is doel 2: 15 steden ongeveer 44 seconden, ja; 25 steden ongeveer 10 miljoen jaar, nee. Vraag 3 is doel 3: nakijken is n optellingen, vinden is (n − 1)! / 2 rondreizen en niemand kent een snelle methode.
+Na de les sorteer ik op vraag 3. Wie "moeilijk" schrijft zonder "n optellingen tegen veel rondreizen", heeft het contrast nog niet. Die leerlingen krijgen een opmerking op hun briefje en doen thuis opdracht 3d opnieuw.
+-->
+
+---
+layout: end
+---
+
+# Is dit het enige moeilijke probleem?
+
+Volgende les: meer moeilijke problemen
+
+<!--
+AFSLUITING (0:49). Vooruitblik: er bestaan er meer, in heel andere vorm: rugzakken, roosters, kleuren. Meer zeg ik niet.
+-->

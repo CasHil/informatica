@@ -41,7 +41,7 @@ Vervolgvraag: "Wat waren de drie voorbeelden van vorige les?" (formulier, pictog
 
 <!--
 ONTDEKKEN (0:03 tot 0:09). Dit zijn de problemen uit de drie voorbeelden van F1.1. Nog zonder namen of regels.
-Opdracht (werkblad, opdracht 1): in tweetallen groepjes maken van problemen die op elkaar lijken. Je bepaalt zelf het aantal groepjes. Geef elk groepje een naam. Twee minuten alleen denken, vier minuten samen.
+Opdracht (werkblad, opdracht 1): in tweetallen groepjes maken van problemen die op elkaar lijken. Je bepaalt zelf het aantal groepjes. Geef elk groepje een naam. Twee minuten alleen denken, drie minuten samen.
 Daarna vraag ik per tweetal met een vingerstem: hoeveel groepjes heb je? Ik schrijf de aantallen op het bord. Vraag twee tweetallen hun groepjes en namen te noemen. Verschillen zijn goed: dat is het punt.
 Loop rond. Welke problemen leggen ze bij elkaar? Typische groepjes: "het zegt niet wat er gebeurt" (A, E), "je kunt niet terug" (F), "te veel dingen" (G, C), "moeilijk te onthouden" (H, J).
 Ik zeg niets over de tien regels.
@@ -51,12 +51,12 @@ Ik zeg niets over de tien regels.
 layout: statement
 ---
 
-# Nielsen deed hetzelfde met 249 echte problemen
+# Nielsen bekeek 249 echte problemen
 
-Zijn tien groepen heten vuistregels
+Daaruit haalde hij tien groepen: vuistregels
 
 <!--
-ONTDEKKEN afsluiten (0:09 tot 0:11). De ontdekking krijgt een naam. Jakob Nielsen, een onderzoeker naar bruikbaarheid, vergeleek in 1994 bestaande lijsten met regels met een verzameling van 249 echte problemen uit onderzoek naar interfaces. Hij zocht welke regels de meeste problemen verklaarden. Zijn tien vuistregels, ook heuristieken genoemd, zijn het resultaat. nakijken: bron en getal staan in het lesplan onder Materiaal.
+ONTDEKKEN afsluiten (0:09 tot 0:11). De ontdekking krijgt een naam. Jakob Nielsen, een onderzoeker naar bruikbaarheid, zocht in 1994 bij 249 echte problemen uit onderzoek naar interfaces welke regels de meeste problemen verklaarden. Hij deed dat met een statistische methode, niet met de hand zoals jullie. Zijn tien vuistregels, ook heuristieken genoemd, zijn het resultaat. nakijken: bron en getal staan in het lesplan onder Materiaal.
 Zeg: "Jullie groepjes zijn niet fout. Er zijn meerdere goede manieren om te groeperen. Zijn tien is een goede, omdat er zoveel onderzoek achter zit."
 Bron en jaar staan in het lesplan onder Materiaal.
 -->
@@ -209,14 +209,14 @@ Een vuistregel is een regel die in de meeste gevallen klopt. Een wet klopt altij
 clicks: 1
 ---
 
-# Hulp bij elk veld maakt het scherm druk. Welke regels botsen?
+# Hulp bij elk veld maakt alles druk. Welke regels botsen?
 
-<Keuze :opties="['Voorkom fouten en Help bij fouten', 'Houd het eenvoudig en Geef hulp waar het nodig is', 'Laat zien wat er gebeurt en Doe overal hetzelfde', 'Spreek de taal van de gebruiker en Laat herkennen']" :goed="1" />
+<Keuze :opties="['Voorkom fouten en Help bij fouten', 'Houd het eenvoudig en Geef hulp waar het nodig is', 'Laat zien wat er gebeurt en Doe overal hetzelfde', 'Spreek de taal van de gebruiker en Laat herkennen, niet onthouden']" :goed="1" />
 
 <!--
 CONTROLE 4 (0:31 tot 0:32). Doel 3. Wisbordjes, tegelijk omhoog.
 Goed is B: regel 8 (eenvoudig) botst met regel 10 (hulp). Wie A kiest, ziet geen botsing: die twee regels helpen elkaar (voorkomen en herstellen). Wie C of D kiest, kiest twee regels die samen horen.
-Als veel leerlingen A kiezen: laat zien dat de meeste regels niet botsen en wat botst, juist als ze allebei goed bedoeld zijn.
+Als veel leerlingen A kiezen: laat zien dat voorkomen en herstellen elkaar helpen. Twee regels botsen pas als je aan de ene niet kunt voldoen zonder de andere te schaden, terwijl ze allebei goed bedoeld zijn.
 Vraag: "Wat kies je, en waarom?" Een goede keuze noemt de gebruiker: een nieuwkomer heeft de hulp nodig.
 -->
 

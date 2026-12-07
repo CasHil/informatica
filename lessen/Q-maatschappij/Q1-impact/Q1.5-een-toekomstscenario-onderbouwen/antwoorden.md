@@ -1,0 +1,80 @@
+# Antwoorden Q1.5: Een toekomstscenario onderbouwen
+
+## Ontdekking (slide 4)
+
+De drie lijnen (verzonnen gegevens, 1000 scholen in de regio):
+
+| Lijn | Aanname | 2031 | 2036 |
+| --- | --- | --- | --- |
+| Lineair | elk jaar 70 erbij | 510 | 860 |
+| Exponentieel | elk jaar 1,93 keer zoveel | 4267 | 113778 |
+| Verzadiging | er is een grens van 400 | 389 | 400 |
+
+De exponentiële lijn komt in 2028 boven de 1000 (595 in 2028, 1147 in 2029): er zijn maar 1000 scholen, dus de aanname botst op een grens.
+
+## Opdracht 1
+
+**a.** Lineair: 160 + 70 · 5 = 510. Exponentieel: 160 · 1,93^5. De factor is (160 / 6)^(1/5) = 1,9284, de vijfde macht is 160 / 6 = 26,67, dus 160 · 26,67 = 4267 (met afgeronde 1,93 komt er iets anders uit, bijvoorbeeld 4300; goed als het ongeveer 4300 is).
+
+**b.** De exponentiële: 4267 is meer dan 1000, het aantal scholen in de regio.
+
+**c.** Bijvoorbeeld: lineair, scholen sluiten steeds evenveel aan (bijvoorbeeld door een vast budget per jaar); exponentieel, elke school die meedoet haalt er weer meer scholen bij; verzadiging, er zijn maar een beperkt aantal scholen met geld of lessen voor de app. Goed als de aanname iets in de wereld beschrijft, niet alleen de vorm van de lijn.
+
+## Opdracht 2
+
+**Basis.** Voorbeeld, andere namen en winnaars zijn goed als ze bij de combinatie passen:
+
+| | Robots veilig | Veel ongelukken |
+| --- | --- | --- |
+| **Overal op de stoep** | Stoepdienst. Wint: bezorgbedrijven en inwoners die weinig bewegen. Verliest: kleine winkels en voetgangers met weinig ruimte. | Gevaarlijke stoep. Wint: bedrijven die de robots verkopen. Verliest: kinderen en fietsers. |
+| **Alleen aangewezen routes** | Robot op de route. Wint: bewoners aan de route. Verliest: wie niet aan de route woont. | Bijna afgeschaft. Wint: wie de stoep nodig heeft. Verliest: de maker van de robot. |
+
+Let op dat de verliezer bij elke wereld een andere groep is dan de winnaar.
+
+**Verdieping.** Goede keuze: (b) en (c): beide onzeker en met grote invloed (b bepaalt waar robots mogen, c bepaalt of ze blijven). (a) is onzeker maar werkt via de andere twee. (d) is een lopende trend en dus niet echt onzeker. (e) heeft geen invloed. Ook goed: (a) in plaats van (b) of (c), met een goede reden.
+
+## Opdracht 3
+
+**a.** 0,7 · 0,6 = 0,42; 0,42 · 0,8 = 0,336; 0,336 · 0,9 = 0,3024. De kans is ongeveer 30%.
+
+**b.** De zwakste schakel is schakel 2 (60%). Zonder schakel 4: 0,7 · 0,6 · 0,8 = 0,336, ongeveer 34%. Het verhaal is nog steeds zwak: nog geen vier op de tien. Een schakel schrappen helpt een beetje, maar een zwakke schakel blijft de kans bepalen.
+
+**c.** Bijvoorbeeld: het aantal gemeenten dat de stoep voor robots openstelt, in 2030, in jullie provincie. Een goed signaal heeft een getal of gebeurtenis, een plek en een moment, en komt in één scenario voor en in het andere niet (aantal robots op de weg is niet scheidend, dat verschilt wel maar komt in beide voor).
+
+## Opdracht 4
+
+Beoordeel op: de naam en de twee aannames komen voor, de kansen zijn vermenigvuldigd (niet opgeteld of gemiddeld), de zwakste schakel is genoemd en het signaal heeft getal of gebeurtenis, plek en moment.
+
+## Opdracht 5
+
+**a.** 0,9 · 0,8 = 0,72; 0,72 · 0,7 = 0,504; 0,504 · 0,9 = 0,4536. Dus 45.
+
+**b.** Uitvoer:
+
+```
+2031 510 4267 389
+2036 860 113778 400
+45
+```
+
+De exponentiële waarde 113778 is onmogelijk: er zijn maar 1000 scholen.
+
+**c.** Met `[0.7, 0.6, 0.8, 0.9]`: 0,7 · 0,6 · 0,8 · 0,9 = 0,3024, de uitvoer is `30`.
+
+## Exit-ticket
+
+1. Elke lijn is een aanname (evenveel erbij, evenveel keer zoveel, een grens); dezelfde gegevens passen bij meer dan één lijn.
+2. Onzeker én van grote invloed.
+3. Je vermenigvuldigt de kansen van de schakels; elke schakel erbij maakt de kans kleiner.
+
+Veelgemaakte fouten: het gemiddelde of de som van de kansen nemen; een stabiele trend als onzekerheid kiezen.
+
+## Controlemomenten in de les
+
+| Moment | Vraag | Goed |
+| --- | --- | --- |
+| 1 | Welke onzekerheid is het best? | C |
+| 2 | Vijf schakels van 90% | A, 0,9^5 = 0,59049, ongeveer 59% |
+| 3 | Welk signaal scheidt de scenario's? | D |
+| 4 | 80%, 50%, 90% | B, 0,8 · 0,5 · 0,9 = 0,36 |
+| Wij doen | 90%, 80%, 70%, 90% | ongeveer 45% (0,4536), zwakste schakel 70% |

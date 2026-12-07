@@ -1,0 +1,403 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "N1.1 Denken als een aanvaller"
+info: Informatica havo/vwo, keuzethema N Security, subdomein N1 Risicoanalyse.
+layout: cover
+transition: fade
+---
+
+# Denken als een aanvaller
+
+Security
+
+<!--
+Les N1.1, eerste les van keuzethema N. Vorige les in de kern: E2.3 (en F4.2 voor de mens). Volgende les: N1.2 (vertrouwelijk, kloppend, beschikbaar).
+Klaarleggen: wisbordjes en stiften, werkblad N1.1 (één per leerling), exit-tickets.
+Zeg bij de start: alles in dit thema is verzonnen en defensief. We leren wat er mis kan gaan om het te voorkomen.
+-->
+
+---
+clicks: 1
+---
+
+# Een vreemde leest op open wifi je berichten. Welke eigenschap?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Vertrouwelijkheid', 'Integriteit', 'Beschikbaarheid']" :goed="0" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). CONTROLE 1, uit E2.1. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed: A. Er verandert niets en alles blijft bereikbaar; iemand ziet wat hij niet mag zien.
+Wie B kiest: denkt dat "meelezen" ook "aanpassen" is. Vraag: "Is er iets veranderd?"
+Wie C kiest: denkt aan "het ging mis". Vraag: "Kon Noor erbij?"
+Minder dan 80% goed: teken de drie eigenschappen als drie woorden op het bord en vraag per woord een voorbeeld uit E2.1.
+Overgang: "Vandaag draaien we het om. Wij zijn de aanvaller, op papier."
+-->
+
+---
+layout: statement
+build: lines
+clicks: 1
+---
+
+# Jij bent eigenaar van een slimme fietsenstalling
+
+Open met een app en een qr-code. Waar kan het misgaan?
+
+<!--
+ONTDEKKEN (0:03 tot 0:07). Werkblad opdracht 0. Ik beschrijf de stalling in drie zinnen: je opent het slot met een qr-code in de app, een camera kijkt mee, de beheerder ziet op een pagina wie er staat.
+Opdracht, in tweetallen, 3 minuten: "Schrijf zoveel plekken op als je kunt waar iets mis kan gaan. Zo precies mogelijk: niet 'de app' maar wat er aan de app mis kan gaan."
+Ik zeg niets over aanvallers of namen. Loop rond en kijk welke plekken ze noemen: apparaat, gebruiker, verbinding, beheerder?
+Geen gereedschap, geen stappen: alleen plekken waar het mis kan gaan.
+-->
+
+---
+clicks: 9
+---
+
+# Waar kan het misgaan? Hoeveel plekken had jij?
+
+<Systeemkaart
+  :knopen="[
+    { id: 'gebruiker', naam: 'Gebruiker', x: 90, y: 50, mens: true },
+    { id: 'app', naam: 'App', x: 290, y: 50 },
+    { id: 'server', naam: 'Server', x: 490, y: 50 },
+    { id: 'db', naam: 'Database', x: 720, y: 50 },
+    { id: 'slot', naam: 'Slot', x: 290, y: 170 },
+    { id: 'camera', naam: 'Camera', x: 490, y: 170 },
+    { id: 'beheer', naam: 'Beheerder', x: 720, y: 170, mens: true },
+  ]"
+  :lijnen="[['gebruiker','app'],['app','server'],['server','db'],['gebruiker','slot'],['server','slot'],['server','camera'],['beheer','server']]"
+  :punten="[
+    { bij: 'gebruiker', tekst: 'Een zwak wachtwoord, of een login die je deelt.' },
+    { bij: ['gebruiker','app'], tekst: 'Het inloggen: iemand raadt of ziet de gegevens.' },
+    { bij: 'app', tekst: 'De code van de app: een fout die niemand zag.' },
+    { bij: ['app','server'], tekst: 'De verbinding: iemand leest mee op open wifi.' },
+    { bij: ['gebruiker','slot'], tekst: 'De qr-code: iemand kopieert hem of maakt een nep-code.' },
+    { bij: 'slot', tekst: 'Het slot zelf: kapot, uitgezet of geforceerd.' },
+    { bij: 'db', tekst: 'De database: alle gegevens op één plek.' },
+    { bij: 'camera', tekst: 'De camera: wie mag de beelden zien?' },
+    { bij: 'beheer', tekst: 'De beheerder: een beller die zich voor een collega uitgeeft.' },
+  ]"
+/>
+
+<!--
+ONTDEKKEN (0:07 tot 0:10). Eén klik per plek. Vraag bij elke klik: "Wie had dit ook?" Handen omhoog, tel hardop mee.
+Wat ze missen is leerzaam: meestal de mens (1 en 9) en de database (7). Zeg niet dat ze iets vergeten zijn, zeg: "Dit zijn er negen. Welke miste jij?"
+Let op de soorten: 1 en 9 gaan over mensen, 3 over code, 4 over het netwerk, 6 over de hardware. Dat zijn de lagen uit E2.1 en de mens uit F4.
+Na de laatste klik: "Elke plek is een plek waar iemand iets kan proberen." Nog geen naam: die komt op slide 7.
+-->
+
+---
+clicks: 4
+---
+
+# Wie zou hier iets willen, en wat?
+
+<Stagger :at="1">
+
+- Een dief wil een fiets
+- Een buurtbewoner wil gratis stallen
+- Een scholier wil bewijzen dat het kan
+- Een ex-medewerker wil wraak
+
+</Stagger>
+
+<!--
+ONTDEKKEN (0:10 tot 0:12). Vier personen met elk een eigen doel; per klik één. Vraag eerst: "Welke plek van de kaart kiest deze persoon?"
+Dief: het slot of de qr-code. Buurtbewoner: de app of de betaling. Scholier: de code van de app. Ex-medewerker: de beheerpagina.
+De ontdekking: hetzelfde systeem, maar elk doel kiest een andere plek. Zeg het niet voor, laat een leerling het zeggen: "Wat je wilt bepaalt waar je kijkt."
+Het woord aanvaller en het woord motief gebruik ik pas bij slide 11.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Het aanvalsoppervlak van een systeem tellen
+- Activum, aanvaller, kwetsbaarheid, bedreiging onderscheiden
+- De aanvallersblik toepassen op een nieuw systeem
+
+</Stagger>
+
+<!--
+DOELEN (0:12 tot 0:13). Bewust na de ontdekking: de leerlingen hebben net zelf plekken en doelen gevonden.
+Waarom dit ertoe doet: je kunt alleen beschermen wat je ziet. Wie de zwakke plekken van zijn eigen systeem niet kent, ontdekt ze pas als een ander ze vindt.
+Doel 3 zegt ook: dit doen we alleen op papier of met toestemming. Dat komt terug op de laatste slides en in het exit-ticket.
+Dit is het eerste uur van keuzethema N: alle woorden van vandaag gebruiken we in elke volgende les.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Alle plekken samen: het <Marker>aanvalsoppervlak</Marker>
+
+<!--
+UITLEG stap 1 (0:13 tot 0:15). Eén nieuw idee: de naam voor wat ze net zelf vonden. Aanvalsoppervlak is: alle plekken waar een aanvaller iets kan proberen. Een plek is een plek waar iets binnenkomt, weggaat of een mens iets doet.
+Zeg erbij: "Een plek is geen fout. Het is een deur. Of er ook een slot op zit, is een andere vraag." (Dat is straks kwetsbaarheid.)
+Het oppervlak kun je tellen en kleiner maken: wat er niet is, kan niet kapot. Dat doen we nu in Python.
+-->
+
+---
+class: code-compact
+clicks: 1
+---
+
+# Tel de ingangen per onderdeel
+
+<style>.slidev-layout pre.shiki, .slidev-layout .slidev-code { font-size: 17px !important; padding: 10px 16px !important; }</style>
+
+```python
+stalling = [
+    {"naam": "app",
+     "ingangen": ["inloggen", "qr-code tonen", "betalen"]},
+    {"naam": "slot",
+     "ingangen": ["qr-code lezen"]},
+    {"naam": "beheerpagina",
+     "ingangen": ["inloggen", "lijst bekijken", "instellingen"]},
+]
+def aantal_ingangen(systeem):
+    totaal = 0
+    for onderdeel in systeem:
+        totaal = totaal + len(onderdeel["ingangen"])
+    return totaal
+print(aantal_ingangen(stalling))
+```
+
+<div v-click class="les-bijschrift" style="font-size: 26px; color: var(--c-ink)">
+
+Uitvoer: <b>7</b> ingangen
+
+</div>
+
+<!--
+UITLEG stap 1, vervolg (0:15 tot 0:16). Eerst laten voorspellen: "Wat print dit?" Laat ze tellen: 3 + 1 + 3. Dan klikken: 7.
+Wijs naar de lus: dit is de lus van D1.14 over een lijst van dictionaries (D1.17), met een totaal dat oploopt (D1.8). `onderdeel` is één kaart, `onderdeel["ingangen"]` de lijst op die kaart en `len(...)` het aantal.
+Een "ingang" is een plek waar iets binnenkomt: invoer, een knop, een verbinding. Dit is de telbare vorm van het oppervlak: grover dan de negen plekken van de kaart (de mens en de database staan hier niet bij) en ze zegt niets over hoe gevaarlijk een plek is.
+-->
+
+---
+clicks: 1
+---
+
+# Je haalt "instellingen" weg. Wat print het nu?
+
+Het beheer kan alleen nog op locatie. Schrijf de letter op.
+
+<Keuze :opties="['5', '6', '7', '8']" :goed="1" />
+
+<!--
+CONTROLE 2 (0:16 tot 0:17), doel 1. Wisbordjes, tegelijk omhoog, dan klikken.
+Goed: B (6). De lijst van de beheerpagina wordt twee lang, 3 + 1 + 2 = 6.
+Wie C kiest, ziet niet dat er een element weggaat. Wie A kiest, haalt een heel onderdeel weg in plaats van één ingang. Wie D telt er eentje bij.
+Minder dan 80% goed: samen de drie lijsten op het bord optellen.
+Vraag daarna: "Wat is het nadeel?" De beheerder moet naar de stalling toe. Kleiner oppervlak kost gemak.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Een <Marker>activum</Marker> is wat de moeite waard is
+
+Bij de stalling: de fietsen, de gegevens, de dienst.
+
+<!--
+UITLEG stap 2 (0:17 tot 0:19). Eén nieuw idee: activum. Alles waar iemand last van heeft als het verdwijnt, kapot gaat of in verkeerde handen komt. Mag fysiek zijn (fiets) of niet (gegevens van gebruikers, de werking van de app).
+Hardop: "Wat zou jij als eigenaar het ergst vinden om kwijt te raken?" Laat twee leerlingen antwoorden; zeg dat een systeem meer dan één activum heeft.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Een <Marker>aanvaller</Marker> wil een activum, om een reden
+
+Geld, nieuwsgierigheid, wraak, gemak: zijn motief.
+
+<!--
+UITLEG stap 2, vervolg (0:19 tot 0:20). Eén nieuw begrip: de aanvaller. Het motief is gewoon het woord "waarom"; ik noem het zo omdat het in het examen zo staat, maar het is geen apart begrip: alleen de aanvaller is nieuw (op de slide staat motief daarom niet gemarkeerd).
+Terug naar slide 5: dief (geld, fiets), buurtbewoner (gemak), scholier (nieuwsgierigheid, trots), ex-medewerker (wraak). Wijs elke persoon aan.
+Zeg: "Een aanvaller is geen genie met een capuchon. Het kan een gebruiker zijn die iets wil wat niet mag."
+-->
+
+---
+clicks: 1
+---
+
+# Een dief wil de fiets. Wat is het activum?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Het slot', 'De dief', 'De fiets', 'De wens om te stelen']" :goed="2" />
+
+<!--
+CONTROLE 3 (0:20 tot 0:21), doel 2. Wisbordjes tegelijk omhoog, dan klikken.
+Goed: C. De dief is de aanvaller, de wens om te stelen is het motief.
+Wie A kiest, verwart de buit met de beveiliging: het slot is de maatregel, niet wat de moeite waard is (wel van de eigenaar, maar het gaat om wat de dief wil hebben).
+Wie B of D kiest, verwart de termen: laat de klas vier labels aan vier woorden hangen (aanvaller, motief, activum, maatregel).
+Minder dan 80% goed: nog één voorbeeld, nu de ex-medewerker: aanvaller, motief, activum.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Een <Marker>kwetsbaarheid</Marker> is een zwakke plek
+
+Een deur zonder slot. Een slot dat elke qr-code goedkeurt.
+
+<!--
+UITLEG stap 3 (0:21 tot 0:23). Eén nieuw idee: kwetsbaarheid. Een eigenschap van het systeem zelf. Ze bestaat ook als niemand haar ooit gebruikt.
+Zeg: "De deur zonder slot is er al, ook als er geen inbreker in de straat is." Koppel terug naar E2.1: "Daar heette dit de zwakke plek. Nu heeft hij een vaste naam."
+Aanvalsoppervlak was: de deuren. Kwetsbaarheid is: een deur waar iets mis mee is. Het systeem is ook de mens erbij: plek 1 en 9 van de kaart zijn ook kwetsbaarheden (N1.4 werkt dat uit).
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Een <Marker>bedreiging</Marker> is wat een aanvaller ermee kan doen
+
+Pas als er een aanvaller is, is er een bedreiging.
+
+<!--
+UITLEG stap 3, vervolg (0:23 tot 0:24). Eén nieuw idee: bedreiging. Aanvaller plus kwetsbaarheid plus een doel: wat kan er gebeuren? Dief + slot dat elke code goedkeurt = iemand loopt met jouw fiets weg. In E2.1 noemden we alles wat mis kan gaan een bedreiging; vanaf nu is het preciezer: wat een aanvaller met een kwetsbaarheid kan doen.
+Zeg bij de woorden: "Kwetsbaarheid zit in het systeem. Bedreiging zit in wat er kan gebeuren." Eén kwetsbaarheid kan meer bedreigingen geven.
+De naam risico noem ik hier niet; hoe groot een bedreiging is (kans en schade) komt in N1.5.
+-->
+
+---
+clicks: 1
+---
+
+# Het slot controleert alleen het begin. Wat is dat?
+
+De code moet met ST beginnen. Daarna maakt het slot open. Schrijf de letter op.
+
+<Keuze :opties="['Een aanvaller', 'Een activum', 'Een bedreiging', 'Een kwetsbaarheid']" :goed="3" />
+
+<!--
+CONTROLE 4 (0:24 tot 0:25), doel 2. Wisbordjes tegelijk omhoog, dan klikken.
+Goed: D. Het slot (een onderdeel van het systeem) heeft een zwakke plek: het controleert te weinig.
+Wie C kiest, noemt wat ermee kan gebeuren: iemand maakt een code die met ST begint en zo binnenkomt. Dat is de bedreiging, de kwetsbaarheid is de zwakke controle.
+Wie A of B kiest: terug naar de vier woorden van slide 10 tot en met 14.
+Minder dan 80% goed: nog één geval op het bord: "Het wachtwoord van de beheerpagina is welkom1". Kwetsbaarheid? (Ja, zwak wachtwoord.) Bedreiging? (Iemand raadt het en kijkt mee.)
+-->
+
+---
+clicks: 5
+---
+
+# Voordoen: het schoolportaal met cijfers
+
+<Systeemkaart
+  :telt="false"
+  :knopen="[
+    { id: 'leerling', naam: 'Leerling', x: 90, y: 60, mens: true },
+    { id: 'docent', naam: 'Docent', x: 90, y: 210, mens: true },
+    { id: 'portaal', naam: 'Portaal', x: 340, y: 135 },
+    { id: 'db', naam: 'Cijferlijst', x: 600, y: 135 },
+  ]"
+  :lijnen="[['leerling','portaal'],['docent','portaal'],['portaal','db']]"
+  :punten="[
+    { label: '1', bij: 'db', tekst: 'Activum: de cijfers. Ze moeten kloppen en privé blijven.' },
+    { label: '2', bij: 'leerling', tekst: 'Aanvaller: een leerling. Motief: een hoger cijfer.' },
+    { label: '3', bij: ['docent','portaal'], tekst: 'Kwetsbaarheid: docenten gebruiken overal hetzelfde wachtwoord.' },
+    { label: '4', bij: 'portaal', tekst: 'Bedreiging: de leerling logt in als docent en verandert een cijfer.' },
+    { label: '5', bij: ['portaal','db'], tekst: 'Oppervlak: elke plek hierboven is een deur. Zijn ze allemaal nodig?' },
+  ]"
+/>
+
+<!--
+VOORDOEN (0:25 tot 0:31), hardop denken. Ik doe de aanvallersblik: drie vragen, steeds in dezelfde volgorde. Alles is verzonnen.
+Klik 1: "Eerst de buit. Wat is hier de moeite waard? De cijfers. En waar zit het? In de cijferlijst."
+Klik 2: "Wie wil dat hebben, en waarom? Een leerling die een hoger cijfer wil. Dat is mijn aanvaller en zijn motief."
+Klik 3: "Waar is de zwakste plek? Niet het portaal zelf. Docenten gebruiken overal hetzelfde wachtwoord. Als dat uitlekt, is dat een kwetsbaarheid, ook al is het portaal prima."
+Klik 4: "Wat kan hij daar doen? Inloggen als docent en een cijfer veranderen. Dat is de bedreiging. Welke eigenschap raakt het? Integriteit."
+Klik 5: "Tot slot het oppervlak: hoeveel deuren heeft dit systeem? Zijn ze allemaal nodig? Wat zou ik dichtdoen?" Laat de klas een idee noemen.
+Zeg erbij: ik ga niet uitleggen hoe je dat wachtwoord zou raden of een echt portaal zou aanvallen. Dat hoort niet bij de les en is strafbaar.
+Vanaf klik 3 laat ik de klas de vraag voor de volgende klik zeggen.
+-->
+
+---
+clicks: 1
+---
+
+# Deurbel: wat is de buit, waar zit de zwakke plek?
+
+Een camera, een app, wifi en een knop. Schrijf op je wisbordje: één activum en één kwetsbaarheid.
+
+<div v-click class="les-bijschrift" style="font-size: 26px; color: var(--c-ink)">
+
+Hou je bordje omhoog. Ik loop langs.
+
+</div>
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:36), doel 3. Werkblad opdracht 1.
+Ik doe: de eerste rij van de tabel op het bord (buit: de camerabeelden; aanvaller: een nieuwsgierige buurman, motief: nieuwsgierigheid; zwakke plek: een standaardwachtwoord dat niemand wijzigt).
+Wij doen: rij 2, de klas zegt het voor. Jij doet: alleen, op het wisbordje: één activum en één kwetsbaarheid van de deurbel (ca. 2 minuten).
+Klik: bordjes omhoog, ik loop langs en kies twee goede en één fout voorbeeld uit.
+Goed: activum = camerabeelden, wie er thuis is, het bellen zelf; kwetsbaarheid = een standaardwachtwoord, een app die beelden ongecodeerd verstuurt.
+Veelgemaakt: een bedreiging als kwetsbaarheid opschrijven ("iemand kijkt mee"). Vraag: "Is dat een zwakke plek of wat een aanvaller doet?"
+Minder dan 80% goed: opdracht 1b (ingevuld voorbeeld) samen doen voor het zelfstandig werken.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Havo: opdracht 2 en 3
+- Vwo: opdracht 2 en 5
+- Vond je 1 lastig? Begin met 1b
+
+<Timer :minuten="10" />
+
+<!--
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 4 en 5 goed gingen; anders eerst opdracht 1b klassikaal.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Havo: opdracht 2 (kantine-app, 6 minuten) en 3 (oppervlak tellen en verkleinen, 4 minuten). Vwo: opdracht 2 (5 minuten) en 5 (afwegen, 5 minuten).
+Opdracht 4 (Python) is huiswerk voor iedereen. Klaar? Opdracht 6.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Tel de ingangen van de kantine
+2. Slot dat alleen "ST" controleert: kwetsbaarheid en bedreiging?
+3. Zwakke plek in de school-app: uitproberen?
+4. Wat snap je nog niet?
+
+<!--
+EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. De kantine-code en de tekst van vraag 2 en 3 staan op het briefje.
+Antwoord 1: 6 (3 + 1 + 2), doel 1. Antwoord 2: kwetsbaarheid = het slot controleert te weinig; bedreiging = iemand maakt een nepcode die begint met ST en stalt gratis of loopt met een fiets weg (doel 2). Antwoord 3: nee, niet zonder toestemming (strafbaar); wel melden bij de school of het NCSC (doel 3). Vraag 4 laat zien wat ik volgende les moet herhalen.
+Ik sorteer de briefjes na de les op vraag 2: wie kwetsbaarheid en bedreiging omdraait, krijgt aan het begin van N1.2 één extra voorbeeld van mij op het bord, voor de ophaalvraag.
+-->
+
+---
+layout: end
+---
+
+# Denk als aanvaller. Handel als verdediger.
+
+Oefenen alleen op je eigen systeem, of met toestemming.
+
+<!--
+AFSLUITING (0:49 tot 0:50). Zeg het expliciet: wat we vandaag deden is denkwerk op papier. Zonder toestemming binnendringen in andermans computer of netwerk is strafbaar (computervredebreuk).
+Vooruitblik N1.2: we weten nu wat een aanvaller wil. Volgende les: wat gaat er precies stuk? Vertrouwelijk, kloppend of beschikbaar, en wat weegt het zwaarst?
+-->

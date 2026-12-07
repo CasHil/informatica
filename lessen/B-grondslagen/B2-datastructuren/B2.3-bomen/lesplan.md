@@ -7,10 +7,10 @@
 | **Eindtermen** | B2 (abstracte datastructuren vergelijken op elegantie en efficiëntie: de zoekboom, vergeleken met een gesorteerde lijst en met een keten, met stappen tellen als in B1.7) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet (een review door Claude Fable 5.2 is halverwege afgebroken) |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | B2.2 Stapel en wachtrij |
 | **Volgende les** | B2.4 Grafen |
-| **Voorkennis** | binair zoeken met laag, hoog en midden, en dat het hoogstens ⌊log₂ n⌋ + 1 vergelijkingen kost (havo: door te halveren en te tellen; B1.3); de keten met knopen, wijzers en kop, `None` als einde, en de telregels van B2.1: een knoop bekijken is 1 stap, een nieuwe knoop maken is 1 stap, een element opschuiven is 1 stap; een dictionary met drie sleutels en opzoeken met `["sleutel"]` (D1.16, D1.17); een `while`-lus met een voorwaarde (D1.7); `None` als "niets" (D1.11). Nieuw en in één zin uitgelegd op slide 11: de schrijfwijze `is not None`. Vwo, opdracht 6c: `not` (D1.6, vwo) en twee namen voor dezelfde dictionary (D1.13, vwo-opdracht 5). Vwo, opdracht 7: recursie (D1.28) |
+| **Voorkennis** | binair zoeken met laag, hoog en midden, en dat het hoogstens ⌊log₂ n⌋ + 1 vergelijkingen kost (havo: door te halveren en te tellen; B1.3); de keten met knopen, wijzers en kop, `None` als einde, en de telregels van B2.1: een knoop bekijken is 1 stap, een nieuwe knoop maken is 1 stap, een element opschuiven is 1 stap; een dictionary met drie sleutels en opzoeken met `["sleutel"]` (D1.16, D1.17); een `while`-lus met een voorwaarde (D1.7); `None` als "niets" (D1.11). Nieuw en in één zin uitgelegd op slide 11: de schrijfwijze `is not None`. Vwo, opdracht 6c: `not` (D1.6) en twee namen voor dezelfde dictionary (D1.13, vwo-opdracht 5). Vwo, opdracht 7: recursie (D1.28) |
 
 **Aansluiting op B2.1 en B2.2.** B2.1 gaf de woorden knoop, wijzer en kop, en liet zien dat een rij bij invoegen opschuift (n opschuiven en één neerzetten). B2.2 eindigde met de vraag "wat als elke knoop twee volgende heeft?"; de ontdekking van deze les begint bij binair zoeken, en de brug op slide 2 en slide 5 pakt die vraag op.
 
@@ -162,21 +162,21 @@ Begroting per route (in de les gaat alles op papier; de computer is alleen thuis
 | --- | --- | --- | --- | --- |
 | 2 | Zoeken in een boom, hoeveel niveaus | in de les | huiswerk | 3 |
 | 3 | Invoegen: 45, 5 en 65 | in de les | in de les | 3 (havo), 2 (vwo) |
-| 4 | Op volgorde invoegen: de scheve boom | in de les | in de les | 3 |
+| 4 | Op volgorde invoegen: de scheve boom (4a, 4b, 4d); 4c en 4e zijn huiswerk | in de les | in de les | 3 |
 | 5 | Lijst, boom in balans of scheef: kiezen | huiswerk | huiswerk | 5 |
 | 6a, 6b | `zoek` volgen met een spoortabel, en een dictionary in een dictionary | huiswerk | huiswerk | 7 |
-| 6c | `invoegen` afmaken, op papier (testen op de computer is huiswerk) | overslaan | in de les | 4 |
+| 6c | `invoegen` afmaken, op papier: drie regels invullen (testen op de computer is huiswerk) | overslaan | in de les | 4 |
 | 7 | De diepte met een recursieve functie (D1.28) | overslaan | extra | 10 |
 
 Havo: 3 + 3 + 3 = 9 minuten. Vwo: 2 + 3 + 4 = 9 minuten.
 
-Huiswerk: havo ongeveer 12 minuten (5, 6a en 6b). Vwo ongeveer 20 minuten (2, 5, 6a, 6b en 6c testen).
+Huiswerk: havo ongeveer 16 minuten (4c, 4e, 5, 6a en 6b). Vwo ongeveer 24 minuten (2, 4c, 4e, 5, 6a, 6b en 6c testen).
 
 Ik loop eerst langs de leerlingen die bij moment 2 of 3 twijfelden.
 
 ## Afsluiting (exit-ticket)
 
-**Slide 19, 3 minuten.** Drie vragen op een briefje, naam erop, inleveren bij de deur. Onderaan schrijft de leerling wat hij nog niet snapt.
+**Slide 19, 3 minuten.** Drie vragen op een briefje, naam erop, inleveren bij de deur. Onderaan schrijft de leerling wat hij nog niet snapt. De vragen staan op de slide in kort Nederlands; ik lees ze voluit voor.
 
 1. Voeg 5, 3 en 8 in (in die volgorde). Teken de boom, benoem wortel en bladeren. (doel 1; 5 wortel, 3 links, 8 rechts; 3 en 8 zijn bladeren)
 2. Voeg daarna 4 in. Waar komt 4, en hoeveel stappen kost dat? (doel 2; antwoord: rechts van 3; 3 stappen: 5 en 3 bekijken, één knoop maken)

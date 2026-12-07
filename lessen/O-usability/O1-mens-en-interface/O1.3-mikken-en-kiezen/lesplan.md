@@ -1,0 +1,180 @@
+# Lesplan O1.3: Mikken en kiezen: de wetten van Fitts en Hick
+
+| | |
+| --- | --- |
+| **Code** | O1.3 |
+| **Domein** | O Usability, subdomein O1 Gebruikersinterfaces |
+| **Eindtermen** | O1 (de werking van gebruikersinterfaces beschrijven en verklaren met cognitieve en biologische modellen) |
+| **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
+| **Duur** | 50 minuten |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
+| **Vorige les** | O1.2 Geheugen en aandacht |
+| **Volgende les** | O1.4 Ontwerpen voor iedereen |
+| **Voorkennis** | model, biologisch en cognitief model (O1.1); werkgeheugen en brokken (O1.2); "elke verdubbeling is één halvering erbij" bij binair zoeken (B1.3; vwo kent daar ook log2); regel 5 van de vuistregels, foutpreventie (F1.2) |
+
+Aanname: O1.1 en O1.2 zijn gegeven; de woorden "model", "biologisch model" en "cognitief model" komen uit O1.1, brokken uit O1.2. Voor log2 leunt de les op B1.3 (binair zoeken); de leerlingen hoeven geen logaritme te kunnen rekenen buiten de rekenmachine, en havo rekent de vergelijking met D : W (een verhouding), niet met de logaritme. Er is geen computer nodig. Wat O1.4 behandelt, staat in curriculum.md; deze les belooft daar niets over behalve de vooruitblik op de laatste slide.
+
+## Leerdoelen
+
+Aan het eind van deze les kan de leerling:
+
+1. met de wet van Fitts voorspellen welk van twee doelen sneller te raken is (havo: met de verhouding afstand : breedte; vwo: met ID = log2(D/W + 1));
+2. een ontwerp verbeteren door afstand en grootte van een doel aan te passen, en daarbij een rand of hoek van het scherm benutten;
+3. met de wet van Hick voorspellen hoe de keuzetijd verandert als het aantal opties verdubbelt (er komt een vast stukje bij).
+
+Waarom dit ertoe doet: een knop die net te klein of te ver is, kost elke gebruiker elke keer tijd; een menu met te veel opties kost elke keer bedenktijd. Dat telt op over duizenden gebruikers. Eindterm O1 vraagt dit te verklaren met modellen van de gebruiker. Fitts is een model van bewegen (hand en oog, biologisch), Hick een model van kiezen (cognitief).
+
+De doelen komen op slide 6, na de tikproef. Dat is een bewuste keuze: de klas heeft zelf gemeten dat ver en klein tijd kost, voordat de doelen het verklappen.
+
+Vaste woorden in deze les: **afstand D** en **breedte W** (in mm, van de beginplek tot het midden van het doel, en de breedte van het doel in de richting van de beweging), **verhouding D : W**, **moeilijkheid** (vwo: **ID**, in bits), **wet van Fitts**, **rand** (een doel dat tegen de rand van het scherm zit), **keuzetijd** en **wet van Hick**. Niet in deze les: varianten van de formule, het meten van a en b, touchschermen, en keuzes uit lange onbekende lijsten.
+
+## Lesverloop in één oogopslag
+
+| Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
+| --- | --- | --- | --- | --- |
+| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over brokken (controle 1) | Schrijft een letter, steekt op |
+| 0:03 | Ontdekken | 3, 4 | Laat de borden zien, laat de volgorde voorspellen, leidt de tikproef, vult de klasgegevens in | Voorspelt op papier, tikt en telt in tweetallen |
+| 0:12 | Naam en doelen | 5, 6 | Geeft de naam en benoemt de drie doelen | Luistert |
+| 0:13 | Uitleg stap 1: Fitts | 7, 8 | Bedient de schuifjes, wisbordvraag (controle 2) | Voorspelt, schrijft, steekt op |
+| 0:18 | Uitleg stap 2: randen | 9, 10 | Zet het doel aan de rand, wisbordvraag (controle 3) | Voorspelt, schrijft, steekt op |
+| 0:21 | Uitleg stap 3: Hick | 11, 12, 13 | Voorspelvraag, balken met kliks, geeft de naam, wisbordvraag (controle 4) | Tekent een voorspelling, schrijft, steekt op |
+| 0:26 | Voordoen | 14 | Denkt hardop bij twee ontwerpen van een knop, vijf klikken | Kijkt, rekent mee |
+| 0:31 | Begeleide inoefening | 15 | Twee knoppen vergelijken (controle 5) | Schrijft 1 of 2 en een reden, steekt op |
+| 0:35 | Zelfstandig werken | 16 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
+| 0:46 | Afsluiting | 17, 18 | Exit-ticket, slot | Vult briefje in |
+
+Tijdsom: 3 + 9 + 1 + 5 + 3 + 5 + 5 + 4 + 11 + 4 = 50 minuten.
+
+Loopt de les uit: laat stap 2 (slides 9 en 10) vallen en gebruik de rand alleen in het exit-ticket (vraag 2), en kort het zelfstandig werken in tot opdracht 2 en 3 (havo) of 2 en 4 (vwo). De tikproef zelf mag niet vervallen; dat is de ontdekking. Het exit-ticket vervalt nooit.
+
+## Voorkennis activeren
+
+**Slide 2, 3 minuten (controle 1).** Eén ophaalvraag uit O1.2: een code van zes cijfers die je in twee groepen van drie onthoudt, hoeveel brokken? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
+
+- Goed antwoord: C (2).
+- Wie A kiest (6), telt cijfers. Wie B (3) kiest, telt de groepen verkeerd. Wie D (1) kiest, ziet de zes cijfers als één getal; dat klopt alleen als de code bekend is.
+- Als minder dan 80% C heeft: één voorbeeld uit O1.2 erbij (USB, TV, DVD, GPS), daarna door.
+
+Brug: "Vorige week ging het over wat je moet onthouden. Vandaag over wat je moet raken en wat je moet kiezen."
+
+## Uitleg in kleine stappen
+
+| Stap | Slide | Het ene nieuwe idee | Wat er niet bij komt |
+| --- | --- | --- | --- |
+| 0 | 3, 4 | Ver en klein kost tijd (zelf gemeten) | Nog geen naam, geen formule |
+| 1 | 7, 8 | Moeilijkheid hangt af van afstand : breedte (havo); ID = log2(D/W + 1) (vwo) | Geen meten van a en b |
+| 2 | 9, 10 | Een rand is een groot doel, want de cursor stopt | Geen touchschermen |
+| 3 | 11, 12, 13 | Keuzetijd groeit met het aantal opties; elke verdubbeling kost evenveel | Geen lange onbekende lijsten |
+
+**Ontdekken (slides 3 en 4, 9 minuten).** Vier borden met twee vlakken: breed (30 mm) of smal (5 mm), dichtbij (60 mm tussen de middens) of ver (180 mm). Het blad `tikbladen.svg` heeft ze op A4 liggend (print op 100%). Zonder printer tekenen tweetallen de borden zelf met een liniaal; reken dan een minuut extra.
+
+1. Voorspellen (op papier, niemand zegt het): zet de borden van snelst naar traagst.
+2. Meten: tien seconden om en om tikken, een stip per tik; de buurman telt de stippen die in een vlak zitten. In een tweetal tikt A bord 1 en 4 en B bord 2 en 3 (zo hoeft niemand alle vier), en ze delen de scores. Ik zeg "start" en "stop". Reken 4 minuten.
+3. Klasgegevens (slide 4): ik vul de gemiddelden in; de balken laten het verschil zien. Is er geen tijd: de knop Voorbeeld (verzonnen waarden).
+
+Vragen die helpen: "Klopt je voorspelling?" "Wat kost meer: smaller of verder?" Ik noem pas op slide 5 een wet.
+
+**Stap 1, slides 7 en 8 (controle 2).** De schuifjes: afstand en breedte. D : W bepaalt de moeilijkheid. De tikborden hebben D : W = 2, 12, 6 en 36; de volgorde van de klas moet er ongeveer mee kloppen. Vwo: ID = log2(D/W + 1): 1,58; 3,70; 2,81 en 5,21 bits. De voorbeeldtijd MT = 0,1 + 0,12 maal ID is een illustratie met voorbeeldwaarden (nakijken).
+
+**Stap 2, slides 9 en 10 (controle 3).** Zet W = 10 mm en D = 120 mm: moeilijk. (Met de rand aan rekent de schuif met een doel van 200 mm breed: een illustratie van "heel breed", geen meting.) Zet "Doel aan de rand" aan: de cursor stopt aan de rand, je kunt niet te ver schieten; het doel is in de bewegingsrichting heel breed. Een knop met een strookje ruimte tussen de knop en de rand wint niets.
+
+**Stap 3, slides 11 tot en met 13 (controle 4).** Eerst voorspellen: "Bij twee opties is de balk 0,35 seconde. Hoe hoog wordt hij bij vier?" Dan de balken: elke verdubbeling kost 0,15 s erbij. Dat is T = a + b maal log2(n), met a = 0,2 s en b = 0,15 s: voorbeeldwaarden, geen meting (nakijken). Koppeling met B1.3: log2(n) is het aantal ja-nee-vragen om uit n opties te kiezen. De wet geldt voor opties die je kent en die even waarschijnlijk zijn; een lange onbekende lijst moet je afzoeken.
+
+## Voordoen (hardop denken)
+
+**Slide 14, 5 minuten.** Twee ontwerpen van de knop "Opslaan" (verzonnen). A: D = 60 mm, W = 40 mm. B: D = 150 mm, W = 15 mm. Eén klik per denkstap.
+
+| Klik | Wat ik zeg |
+| --- | --- |
+| 0 | "De muis staat links. Welke knop raakt hij sneller? Handen op." |
+| 1 | "Ik zie twee doelen. Ik schrijf de afstand D en de breedte W op: A is 60 en 40, B is 150 en 15." |
+| 2 | "D gedeeld door W. A is 1,5. B is 10. B is veel moeilijker." |
+| 3 | "Voor de moeilijkheid tel ik er 1 bij op en neem de log2. A is log2(2,5), dat is 1,32. B is log2(11), dat is 3,46." |
+| 4 | "De voorbeeldtijd is 0,1 plus 0,12 maal de moeilijkheid. A is 0,26 seconde, B is 0,52." |
+| 5 | "B kost twee keer zoveel tijd. Bij elke klik, voor elke gebruiker." |
+
+Havo stopt bij klik 2: een groter D : W is een langere tijd. Vwo rekent mee. Ik zeg erbij: Fitts zegt hoe lang iets kost, niet wat goed is. Bij "Verwijderen" wil je soms juist traag (regel 5, foutpreventie).
+
+## Begeleide inoefening en controle van begrip
+
+Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+
+| Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 2 | Zes cijfers in twee groepen: hoeveel brokken? | C (2) | voorkennis O1.2 | Voorbeeld USB, TV, DVD, GPS |
+| 2 | 8 | X (20 mm ver, 10 mm breed) of Y (200 mm ver, 40 mm breed)? | A (X is sneller) | 1 | Schuifjes op deze waarden zetten; nog een paar op het bord |
+| 3 | 10 | Waarom is een knop in de hoek makkelijk te raken? | B (de cursor stopt aan de rand) | 2 | Terug naar de schuif met "Doel aan de rand" |
+| 4 | 13 | Twee keer zoveel opties: wat gebeurt er met de keuzetijd? | D (er komt een vast stukje bij) | 3 | Terug naar de balken: 2 naar 4 en 32 naar 64 verschillen evenveel |
+| 5 | 15 | Welke "Opslaan" is sneller, 1 of 2, en waarom? (wisbordje, show) | 2, met D : W (1,3 tegenover 12,5) | 1 en 2 | Nog een paar op het bord |
+
+**Begeleide inoefening (slide 15, 4 minuten).** Ik doe (slide 14), wij doen (slide 15: op het wisbordje "1" of "2" en één zin met D : W), jij doet (werkblad). Ontwerp 1: 12 mm breed, 150 mm van de muis. Ontwerp 2: 30 mm breed, 40 mm van de muis. Antwoord: 2. Vwo: ID = 1,22 tegenover 3,75. Daarna: "Hoe verbeter je ontwerp 1?" Een leerling noemt breder, dichterbij of beide.
+
+Wat de foute antwoorden betekenen:
+
+- Moment 2, antwoord B: de leerling kijkt alleen naar breedte; een grote knop is niet sneller als hij ver weg staat.
+- Moment 2, antwoord C of D: de leerling ziet geen verband tussen D : W en tijd. Terug naar de schuifjes.
+- Moment 3, antwoord A: de leerling denkt dat de knop groter is. Hij is even groot; het doel is niet te overschieten.
+- Moment 3, antwoord C of D: de leerling mist het idee van de rand.
+- Moment 4, antwoord A: de leerling denkt lineair (twee keer zoveel opties, twee keer zoveel tijd). Terug naar de balken.
+- Moment 4, antwoord B: de leerling ziet het kleine verschil niet.
+- Moment 5, antwoord 1: de leerling kijkt naar de volgorde of de naam, niet naar D : W.
+
+## Zelfstandig werken
+
+**Slide 16, 11 minuten.** Alleen starten als moment 2 tot en met 5 goed gingen. Anders eerst opdracht 2a klassikaal en de tijd voor zelfstandig werken inkorten.
+
+| Opdracht | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- |
+| 1 | De tikproef noteren | tijdens de ontdekking | tijdens de ontdekking | 0 |
+| 2 | Vijf knoppen: D : W (havo) of ID (vwo) | in de les | in de les, met ID | 3 havo, 4 vwo |
+| 3 | Een bestelformulier verbeteren | 3a en 3b in de les, 3c en 3d huiswerk | huiswerk | 5 |
+| 4 | Hick: keuzetijd uitrekenen en een menu kiezen | 4a en 4b in de les, 4c huiswerk | 4a en 4b in de les, 4c en 4d huiswerk | 3 |
+| 5 | Het model testen met tikgegevens | extra | 5a en 5b in de les, 5c en 5d huiswerk | 4 |
+| 6 | Je eigen app: een knop meten en verbeteren | extra | extra | 10 |
+
+Havo in de les: 3 + 5 + 3 = 11 minuten. Vwo in de les: 4 + 3 + 4 = 11 minuten. Nodig: rekenmachine (log2 via ln of de log-toets), liniaal. Geen computer.
+
+Huiswerk (ongeveer): havo 15 minuten (3c, 3d en 4c); vwo 15 minuten (opdracht 3, 4c, 4d, 5c en 5d).
+
+## Afsluiting (exit-ticket)
+
+**Slide 17, 4 minuten.** Vier vragen op een briefje, naam erop, inleveren bij de deur:
+
+1. Wat zegt de wet van Fitts? (doel 1; antwoord: hoe verder en kleiner een doel, hoe langer het duurt het te raken)
+2. Een knop vlak bij de rand: waarom is hij makkelijk te raken? (doel 2; antwoord: de cursor stopt aan de rand, je kunt niet te ver schieten)
+3. Een menu gaat van 8 naar 16 opties: wat verandert er met de keuzetijd? (doel 3; antwoord: er komt een vast stukje bij, het wordt niet het dubbele)
+4. Wat snap je nog niet helemaal?
+
+Na de les sorteer ik de briefjes op vraag 3. Dat bepaalt of ik O1.4 begin met één voorbeeld van Hick.
+
+Slide 18 is de afsluiting: drie modellen van de gebruiker (oog, geheugen en aandacht, hand en keuze). O1.4 gaat over de gebruiker die niet de gemiddelde is.
+
+## Differentiatie havo/vwo
+
+- **Havo:** vergelijken met D : W, de formule hoeft niet. Hick met log2 van machten van twee (het werkblad legt log2 in één zin uit: hoe vaak halveren tot 1). Opdracht 3 met een bestelformulier.
+- **Vwo:** ID = log2(D/W + 1) uitrekenen, het model testen met tikgegevens (opdracht 5: a en b schatten) en bij Hick de grenzen noemen (wanneer groeperen wel helpt).
+- **Sneller klaar (beide):** opdracht 6, je eigen app.
+- **Meer steun nodig:** opdracht 2 met vooringevulde D : W voor rij a en b; de schuifjes op de slide als hulp.
+
+## Misconcepties
+
+| Misconceptie | Hoe je hem herkent | Wat helpt |
+| --- | --- | --- |
+| Een grote knop is altijd snel | Moment 2, antwoord B | D : W: breedte én afstand tellen |
+| Een knop in de hoek is groter | Moment 3, antwoord A | De knop is even groot; het doel is niet te overschieten |
+| Dubbel zoveel opties is dubbel zoveel tijd | Moment 4, antwoord A | Balken: 2 naar 4 en 32 naar 64 verschillen evenveel |
+| Een kort menu is altijd sneller dan groepen | Opdracht 4c | Hick geldt voor bekende opties; een onbekende lange lijst moet je afzoeken |
+| Fitts zegt wat goed ontwerp is | "Dan maak je alles groot" | Soms wil je juist traag: Verwijderen (regel 5, foutpreventie) |
+
+## Materiaal
+
+- Deck: `slides.md` in deze map (`npm run les -- O1.3` vanuit `tooling/projects/informatica`).
+- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- [Tikbladen](tikbladen.svg): vier borden op A4 liggend, printen op 100% (geen "passend maken"), één per tweetal. Zonder printer: tekenen met een liniaal (afmetingen op het werkblad). Dit blad is nodig voor de ontdekking.
+- Wisbordjes en stiften, pennen, een klok of stopwatch, briefjes voor het exit-ticket, rekenmachines.
+- Slide 4, 7 en 9 zijn interactief en hangen niet aan het kliknummer; bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
+- Bronnen (nakijken: cijfers en formules heb ik niet naast de bronteksten gelegd):
+  - Fitts, "The information capacity of the human motor system in controlling the amplitude of movement", Journal of Experimental Psychology, 1954. De vorm ID = log2(D/W + 1) is de variant van MacKenzie (1992), nakijken.
+  - Hick, "On the rate of gain of information", Quarterly Journal of Experimental Psychology, 1952; Hyman, "Stimulus information as a determinant of reaction time", Journal of Experimental Psychology, 1953.
+  - Voorbeeldwaarden a = 0,1 s en b = 0,12 s per bit (Fitts) en a = 0,2 s en b = 0,15 s (Hick) zijn bedacht ter illustratie, geen metingen.
+- Onderdelen in `components/`: `Bladen.vue` (de vier borden op schaal), `Tikdata.vue` (klasgegevens met balken), `Fitts.vue` (schuifjes en rand), `Hick.vue` (balken per klik), `Beslis.vue` (twee ontwerpen, per klik).

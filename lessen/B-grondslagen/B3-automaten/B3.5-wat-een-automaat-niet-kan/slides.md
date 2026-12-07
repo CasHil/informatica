@@ -14,7 +14,7 @@ Tellen zonder grens
 
 <!--
 Les B3.5, alleen vwo. Vorige les: van automaat naar programma (B3.4). Volgende les: B4.1 (grammatica's); in B4.5 komen we op deze les terug.
-Klaarleggen: wisbordjes en stiften, kladpapier voor de ontdekking, werkblad B3.5 (één per leerling), exit-tickets, computers met Python voor opdracht 5.
+Klaarleggen: wisbordjes en stiften, kladpapier voor de ontdekking, werkblad B3.5 (één per leerling), exit-tickets.
 -->
 
 ---
@@ -335,16 +335,16 @@ Minder dan 80% goed: opdracht 1b klassikaal, per staart de twee woorden schrijve
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Basis: opdracht 2, 3 en 5
+- Basis: opdracht 2 en 3
 - Verdieping: opdracht 2 en 4
-- Klaar? Opdracht 6
+- Thuis: opdracht 5
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Alleen starten als controle 4 goed ging; anders eerst opdracht 1b klassikaal.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 5 heeft een computer nodig: zet ze aan voordat ze eraan toe zijn.
-Opdracht 4 voor de basisroute en opdracht 5 voor de verdiepingsroute zijn huiswerk.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Geen computer nodig in de les.
+Opdracht 5 (computer) is voor beide routes huiswerk; wie vroeg klaar is, begint aan opdracht 6.
 -->
 
 ---

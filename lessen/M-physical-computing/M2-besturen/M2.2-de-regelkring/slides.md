@@ -1,0 +1,295 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "M2.2 Meten, beslissen, bijsturen: de regelkring"
+info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M2 Ontwikkeling.
+layout: cover
+transition: fade
+---
+
+# Meten, beslissen, bijsturen
+
+De regelkring
+
+<!--
+Les M2.2. Vorige les: een proces als toestandsdiagram (M2.1). Volgende les: Op tijd reageren (M2.3).
+Klaarleggen: wisbordjes en stiften, werkblad M2.2 (één per leerling), exit-tickets.
+Hardware is niet nodig: de kamer is nagebootst (zie lesplan, Materiaal).
+-->
+
+---
+clicks: 1
+---
+
+# De sensor geeft ruw 220. Hoeveel graden?
+
+0 graden is 140 en 40 graden is 268.
+
+<Keuze :opties="['25 graden', '80 graden', '35 graden', '20 graden']" :goed="0" />
+
+<!--
+VOORKENNIS (0:00 tot 0:04). Ophalen uit M1.4: ijken met twee punten.
+Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed: A. (220 min 140) is 80, keer 40 is 3200, gedeeld door 128 is 25.
+Wie B (80 graden) kiest, vergeet de verhouding. Wie C (35) kiest, rekent met ruw 252 uit de les. Wie D (20) kiest, rekent met ruw 204.
+Brugzin: "Vandaag gebruiken we die graden om iets te besturen: de verwarming van een kamer."
+-->
+
+---
+clicks: 3
+---
+
+# Hoe houd je een kamer op 20 graden?
+
+<KamerGrafiek />
+
+<!--
+ONTDEKKEN (0:04 tot 0:12). Dezelfde kamer, dezelfde verwarming, drie keer een uur. De kamer begint op 15 graden, het doel is 20.
+Eerst uitleggen, nog zonder klik: "Plan 1 is een vast schema: de verwarming staat 8 minuten vol aan en daarna op stand 30 procent. Ik heb het uitgerekend voor een gewone dag, 10 graden buiten. Plan 2 kijkt de hele tijd naar de thermometer en zet de verwarming aan als het kouder is dan 20, anders uit."
+Klik 1: het schema op een gewone dag. Voorspel eerst met de klas: "Waar eindigt de temperatuur na een uur?" Op het bord: 20,0. Het schema werkt.
+Klik 2: hetzelfde schema op een koude dag (4 graden buiten). Voorspellen: "Wat gebeurt er nu?" Het wordt maar 15,0. Vraag: "Wat is er mis met het schema?" Antwoord: het weet niet dat het kouder is.
+Klik 3: plan 2 op de koude dag. Het komt op 20,0, zonder dat iemand iets heeft aangepast. Vraag: "Hoe weet plan 2 dat het koud is?" Antwoord: het kijkt naar de thermometer.
+Ik zeg nog niets over een regelkring. Vragen die helpen: "Wat doet plan 2 anders?", "Wat moet plan 1 weten om te kunnen werken?"
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Kijken en bijsturen heet een <Marker>regelkring</Marker>
+
+<!--
+ONTDEKKEN, de naam (0:12 tot 0:13). De ontdekking staat er al: het schema stuurt blind, plan 2 kijkt naar het resultaat. Dat laatste is wat een regelkring doet.
+Vergelijk met M2.1: daar reageerde het voetgangerslicht op een knop. Hier reageert het systeem op iets wat het zelf veroorzaakt: de verwarming verandert de temperatuur, en de temperatuur bepaalt wat de verwarming doet.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Een regelkring in een systeem aanwijzen
+- Een aan/uit-regelaar schrijven en volgen
+- Aan een grafiek zien wat de regelaar doet
+
+</Stagger>
+
+<!--
+DOELEN (0:13 tot 0:14). De doelen komen na de ontdekking, zodat de klas het verschil tussen een vast schema en kijken zelf heeft gezien.
+Waarom dit ertoe doet: bijna elke automatische besturing is zo gebouwd: thermostaten, cruisecontrol, een koelkast. Wie de kring ziet, kan hem bouwen en zien waarom hij soms schommelt.
+-->
+
+---
+clicks: 5
+---
+
+# De regelkring: meten, beslissen, bijsturen
+
+<Kring />
+
+<!--
+UITLEG stap 1 (0:14 tot 0:18). Eén nieuw idee: de kring. Eén klik per onderdeel, ik vraag steeds eerst "wat komt hierna?".
+Klik 1: de kamer, het proces dat we willen sturen. Klik 2: de thermometer is de sensor. Hij meet wat de kamer doet en geeft een getal (M1).
+Klik 3: de regelaar beslist. Hij vergelijkt het getal met het doel, 20, en kiest wat er moet gebeuren. Het doel komt van buiten: een mens kiest het.
+Klik 4: de verwarming is de actuator. Hij doet wat de regelaar kiest. Daardoor verandert de kamer.
+Klik 5: de kring is rond. Wat de verwarming doet, meet de sensor weer. Zeg: "Dit is het verschil met plan 1: plan 1 had geen pijl terug."
+Bewust niet erbij: wat er gebeurt als de sensor ruist of de actuator traag is (slide 10 raakt het even).
+-->
+
+---
+clicks: 1
+---
+
+# Het raam gaat open. Wat merkt de regelkring het eerst?
+
+<Keuze :opties="['De verwarming', 'De thermometer', 'De regelaar', 'Niets, het doel is hetzelfde']" :goed="1" />
+
+<!--
+CONTROLE 1 (0:18 tot 0:19), doel 1. Wisbordjes, tegelijk omhoog.
+Goed: B. Het raam beïnvloedt de kamer, en de sensor meet de kamer. De regelaar hoort het pas van de sensor.
+Wie A kiest, denkt dat de actuator het ziet: de verwarming doet alleen wat de regelaar zegt.
+Wie C kiest, slaat de sensor over: de regelaar kijkt niet in de kamer, alleen naar het getal van de sensor.
+Wie D kiest, ziet niet dat de kamer koud wordt zonder dat iemand het doel verandert. Terug naar slide 3, klik 2 en 3: de kring merkt het.
+Minder dan 80% goed: slide 6 nog eens, ga de pijlen met je vinger na.
+-->
+
+---
+clicks: 5
+---
+
+# Een aan/uit-regelaar in Python
+
+```python {all|1|3-6|8-10|11|12}{lines:true}
+DOEL = 20
+
+def regel(temperatuur):
+    if temperatuur < DOEL:
+        return 1
+    return 0
+
+while True:
+    ruw = pin0.read_analog()
+    temperatuur = (ruw - 140) * 40 / 128
+    pin1.write_digital(regel(temperatuur))
+    sleep(1000)
+```
+
+<!--
+UITLEG stap 2 en VOORDOEN (0:19 tot 0:23). Eén nieuw idee: de beslissing als functie van de meting. Eén klik per denkstap.
+Klik 1 (regel 1): "Het doel staat bovenaan, één keer. Wil je 22 graden, dan verander je alleen hier."
+Klik 2 (regel 3 tot en met 6): "De regelaar is een functie. Hij krijgt de temperatuur en geeft 1 of 0 terug: verwarming aan of uit. Is het kouder dan het doel? Dan aan. Anders uit. Dat is het hele besluit."
+Klik 3 (regel 8 tot en met 10): "In de lus eerst meten. De sensor geeft een ruwe waarde, daar rekenen we met de ijking van M1.4 graden van."
+Klik 4 (regel 11): "Bijsturen. De uitkomst van regel gaat naar de verwarming. Binnen de haakjes gebeurt eerst het besluit, daarna schrijft pin1 het."
+Klik 5 (regel 12): "Een kamer verandert langzaam. In de nabootsing is één seconde slapen één minuut in de kamer."
+Wijs er expliciet op: er is geen variabele toestand. De meting zegt alles. In M2.1 had het voetgangerslicht geheugen nodig omdat dezelfde knop verschillend moest reageren. Hier hoeft dat niet.
+-->
+
+---
+clicks: 4
+---
+
+# Wat geeft regel(...)? Eerst opschrijven
+
+<script setup>
+const rijen = [
+  { code: 'regel(17.0)', uit: '1', bij: 'kouder dan 20: aan' },
+  { code: 'regel(19.9)', uit: '1', bij: 'net te koud: aan' },
+  { code: 'regel(20.0)', uit: '0', bij: 'niet kouder dan 20: uit' },
+  { code: 'regel(23.5)', uit: '0', bij: 'te warm: uit' },
+]
+</script>
+
+<Voorspel :rijen="rijen" :breed="230" />
+
+<!--
+CONTROLE 2 (0:23 tot 0:25), doel 2. Voor elke klik schrijft iedereen het antwoord op het wisbordje en steekt tegelijk op.
+Klik 1 en 2: 1. Klik 3: 0. Dit is de lastige: bij precies 20 is de temperatuur niet kleiner dan het doel, dus uit. Zet de grens bewust in de vraag.
+Klik 4: 0.
+Wie bij regel(20.0) 1 schrijft, leest `<` als "kleiner of gelijk". Laat het zien met regel 4: 20.0 < 20 is False.
+Minder dan 80% goed: één rij extra op het bord: regel(20.1) en regel(19.99).
+-->
+
+---
+clicks: 3
+---
+
+# Wat doet de temperatuur met zo'n regelaar?
+
+<KamerGrafiek modus="slinger" />
+
+<!--
+UITLEG stap 3 (0:25 tot 0:28). Eén nieuw idee: de aan/uit-regelaar slingert om het doel. Eerst voorspellen: "Teken op je wisbordje hoe de temperatuur gaat lopen, vanaf 15. Is hij precies 20 en daarna stil?" Daarna klik 1.
+Klik 1: de temperatuur stijgt, zakt door het doel heen en schommelt dan. De strook onderin is de verwarming: aan als de balk er staat.
+Klik 2: de hoogste temperatuur is 21,9, bijna 2 graden te warm. Vraag: "Waarom gaat het door het doel heen?" Antwoord: de verwarming staat bij 20 uit, maar hij is nog warm en de kamer warmt nog even door. De verwarming reageert traag.
+Klik 3: 7 keer aan of uit gezet in een uur. Zeg: "Een echte verwarmingsketel hoort dit niet te doen. Dat vinden we vervelend. Dat kan beter. Vwo-leerlingen werken dat later uit (M2.7), nu is dit goed genoeg."
+Bewust niet erbij: hysterese en proportionele regeling.
+-->
+
+---
+clicks: 1
+---
+
+# Welke zin klopt over deze regelaar?
+
+<Keuze :opties="['De temperatuur blijft precies op 20', 'De regelaar is kapot als het boven 20 komt', 'De temperatuur schommelt om het doel, dat hoort erbij', 'De verwarming staat de hele tijd aan']" :goed="2" />
+
+<!--
+CONTROLE 3 (0:28 tot 0:29), doel 3. Wisbordjes, tegelijk omhoog.
+Goed: C. De regelaar doet precies wat zijn code zegt; de traagheid van de verwarming zorgt voor het slingeren.
+Wie A kiest, verwacht een rechte lijn: terug naar slide 10, klik 1.
+Wie B kiest, denkt dat de regelaar een fout maakt: hij gaat uit bij 20, maar de verwarming heeft nog warmte over. De fout zit niet in de code.
+Wie D kiest, heeft de strook onderin niet gezien: de verwarming is soms aan, soms uit.
+Minder dan 80% goed: slide 10 nog eens, nu met de verwarmingsstrook erbij.
+-->
+
+---
+clicks: 1
+---
+
+# Het wordt buiten kouder. Wat verander je in de regelaar?
+
+<Keuze :opties="['Het doel', 'De code van regel', 'Hoe vaak je meet', 'Niets: de verwarming staat vanzelf vaker aan']" :goed="3" />
+
+<!--
+CONTROLE 4 (0:29 tot 0:30), doel 1. Wisbordjes, tegelijk omhoog. Verwijs terug naar slide 3, klik 3.
+Goed: D. De kring merkt de kou via de sensor. De regelaar hoeft de oorzaak niet te kennen: hij ziet alleen dat de kamer kouder is dan het doel.
+Wie A kiest, verwart doel en verstoring: het doel is wat we willen, de kou is wat de kamer afkoelt.
+Wie B of C kiest, wil iets bijstellen wat niet kapot is.
+Zeg: dit is de kracht van terugkoppeling. Het schema van plan 1 moest de kou kennen, de kring niet.
+Minder dan 80% goed: slide 3 klik 2 en 3 naast elkaar.
+-->
+
+---
+clicks: 1
+---
+
+# Een koelkast houdt 5 graden. Meting 7,2. Wat geeft regel?
+
+```python
+DOEL = 5
+
+def regel(temperatuur):
+    if temperatuur > DOEL:
+        return 1      # 1 = koelen
+    return 0
+```
+
+<Keuze :opties="['0, koelen uit', '1, koelen aan', '5', '7,2']" :goed="1" />
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:35). Werkblad opdracht 1. De code staat er al; de leerlingen vullen op papier eerst de lege plekken in voor ik klik.
+Ik doe: "Een koelkast moet koud blijven, dus de regeling draait om. Bij een verwarming stond hier kleiner dan, bij een koelkast groter dan: koelen als het warmer is dan het doel." Ik schrijf DOEL en het teken op het bord.
+Wij doen: de klas zegt welke getallen er moeten staan (1 voor koelen aan, 0 voor uit) en waarom.
+Jij doet: CONTROLE 5 op het wisbordje: meting 7,2. Goed: B (1, koelen aan): 7,2 is warmer dan 5. Dan werkblad opdracht 1b: de tabel met vier metingen.
+Wie A kiest, draait de vergelijking om. Wie C of D kiest, geeft een getal uit de vraag: de functie geeft alleen 1 of 0 terug.
+Minder dan 80% goed op controle 5: opdracht 1b samen doen voordat ze zelfstandig werken.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Opdracht 2: kringen herkennen
+- Opdracht 3: de regelaar volgen
+- Vwo: opdracht 2e erbij
+- Klaar? Opdracht 4 met de computer
+
+<Timer :minuten="11" />
+
+<!--
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Alleen starten als controle 3 tot en met 5 goed gingen.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Opdracht 2 en 3 kunnen op papier. Vwo doet 3b thuis. Opdracht 4 en 5 (regelkring.py in de nagebootste kamer) zijn huiswerk, of in de les voor wie klaar is en een computer heeft.
+Computers pas opstarten voor wie klaar is met opdracht 2 en 3.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Noem de drie onderdelen van een regelkring en wat er terugkomt.
+2. DOEL is 20. Wat geven regel(19.9) en regel(20.0)?
+3. Waarom schommelt de temperatuur bij aan/uit regelen?
+
+<!--
+EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+Antwoorden: 1 Sensor, regelaar en actuator, en de terugkoppeling: wat de actuator doet, meet de sensor weer (doel 1). 2 regel(19.9) is 1 (aan), regel(20.0) is 0 (uit) (doel 2). 3 De verwarming reageert traag: de regelaar zet hem uit bij 20, maar de kamer warmt nog door, en andersom (doel 3).
+Ik sorteer de briefjes na de les op vraag 3.
+-->
+
+---
+layout: end
+---
+
+# Hoe snel moet je reageren?
+
+Volgende les: op tijd reageren
+
+<!--
+AFSLUITING (0:49). Vooruitblik op M2.3. In de nagebootste kamer was een minuut meten genoeg. Maar bij een slagboom of een robot is een seconde te laat. Hoe zorg je dat een programma op tijd reageert?
+-->

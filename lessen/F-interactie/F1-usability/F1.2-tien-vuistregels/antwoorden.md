@@ -23,7 +23,7 @@ Er is geen vast goed antwoord; het gaat om een indeling die de leerling kan verd
 | I | 5 | Voorkom fouten |
 | J | 7 | Wees snel voor experts |
 
-Grensgevallen: D past ook onder 4 (alle staaf-handvatten gaan naar je toe); E past ook onder 1 (de melding laat zien wat er gebeurt, maar zegt niet wat je kunt doen); F past ook onder 5 (een vraag vooraf had het kunnen voorkomen); H past ook onder 10. Een leerling die dit goed uitlegt, heeft het goed.
+Grensgevallen: D past ook onder 4 (alle staaf-handvatten gaan naar je toe); E past ook onder 1 (de melding laat zien wat er gebeurt, maar zegt niet wat je kunt doen); F past ook onder 5 (een vraag vooraf had het kunnen voorkomen). Een leerling die dit goed uitlegt, heeft het goed.
 
 ## Controlemomenten
 

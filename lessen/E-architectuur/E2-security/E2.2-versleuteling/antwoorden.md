@@ -45,9 +45,9 @@ Veelgemaakte fouten: vooruit schuiven bij ontsleutelen; bij Z of A over de rand 
 
 ## Opdracht 4
 
-**a.** A = 5^8 mod 23 = 390625 mod 23 = 16 (23 x 16983 = 390609, rest 16). B = 5^5 mod 23 = 3125 mod 23 = 20 (23 x 135 = 3105, rest 20).
+**a.** A = 5^8 mod 23 = 390625 mod 23 = 16 (23 x 16983 = 390609, rest 16). B = 5^5 mod 23 = 3125 mod 23 = 20 (23 x 135 = 3105, rest 20). Met de tip: 5^2 = 25, rest 2; 5^4 = 2 · 2 = 4; 5^8 = 4 · 4 = 16. En 5^5 = 5^4 · 5 = 4 · 5 = 20.
 
-**b.** Daan: 20^8 mod 23 = 6. Yara: 16^5 mod 23 = 6. Beide krijgen 6, hun gedeelde sleutel. Reden: 20^8 = (5^5)^8 = 5^40 en 16^5 = (5^8)^5 = 5^40.
+**b.** Daan: 20^8 mod 23 = 6. Yara: 16^5 mod 23 = 6. Beide krijgen 6, hun gedeelde sleutel. Reden: 20^8 = (5^5)^8 = 5^40 en 16^5 = (5^8)^5 = 5^40. Stapsgewijs voor Daan: 20^2 = 400, rest 9; 9^2 = 81, rest 12; 12^2 = 144, rest 6.
 
 **c.** De machten van 5 mod 23: 5, 2, 10, 4, 20, 8, 17, 16. A = 16 staat op de achtste plek: Daans geheim is 8. Acht pogingen. De sleutel is dan 20^8 mod 23 = 6, en de meeluisteraar heeft de sleutel.
 

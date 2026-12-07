@@ -7,9 +7,9 @@
 | **Eindtermen** | F2 (de invloed van informatica op sociale interactie en persoonlijke levenssfeer herkennen en in historisch perspectief plaatsen), A4 (ethisch handelen: een ethische vraag met argumenten voor en tegen) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken (vwo: eigen handelen kritisch analyseren) |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | F2.1 Hoe techniek ons contact veranderde |
-| **Volgende les** | F3.1 Wat weten ze van jou? (gebouwd door een ander; deze les belooft daar niets van) |
+| **Volgende les** | F3.1 Wat weten ze van jou? |
 | **Voorkennis** | F2.1: de drie vragen snelheid, bereik en blijvendheid, en het onderscheid tussen wat de techniek kan en wat mensen ervan vinden of maken. Verder alleen ervaring met een feed |
 
 ## Leerdoelen
@@ -80,7 +80,7 @@ Elke stap heeft één nieuw idee. Tussen de stappen zit een controle.
 
 1. Slide 3 (2 minuten): "Je koos muziek en koken. De app leert acht rondes, met één doel: zo lang mogelijk kijken. Hoeveel van je feed past nog bij je keuze?" Wisbordjes, ik tel de verdeling zonder te klikken. De meeste leerlingen kiezen A of B. Ik zeg niets.
 2. Slide 4 (3 minuten): bedien de simulatie in het venster dat de klas ziet. Eén klik is één ronde van tien berichten. Per klik vraag ik: "Welke balk groeit? Welke krimpt? Wat doet het grote getal?" De klas ziet Ophef groeien van 17% naar 63% en het deel dat bij de keuze past zakken van 33% naar 26%. Het goede antwoord bij slide 3 is dus D (een kwart).
-3. Slide 5 (3 minuten): vóór de klikken vraag ik: "Zelfde feed, zelfde jij, ander doel: wat gaat er nu groeien?" Na acht rondes past 98% bij de keuze en is de kijktijd 20 seconden, tegen 26% passend en 25 seconden bij het eerste doel. De klas zegt de twee slides naast elkaar. Optioneel: tik op Ophef om het als interesse te kiezen. Dan liggen de twee doelen dicht bij elkaar. Dat is de beste vraag voor wie vooruit is: "Wanneer vallen de twee doelen samen?"
+3. Slide 5 (3 minuten): vóór de klikken vraag ik: "Zelfde feed, zelfde jij, ander doel: wat gaat er nu groeien?" Na acht rondes past 98% bij de keuze en is de kijktijd 20 seconden, tegen 26% passend en 25 seconden bij het eerste doel. De klas zegt de twee slides naast elkaar. Optioneel: tik op Ophef om het als interesse te kiezen. Dan past na acht rondes bij beide doelen 98 tot 99% bij de keuze (maar de kijktijd is 44 tegen 28 seconden). Dat is de beste vraag voor wie vooruit is: "Wanneer vallen de twee doelen samen?" (Antwoord: als wat je kiest ook is wat vasthoudt.)
 4. Slide 6 (1 minuut): "Wat je optimaliseert, krijg je." De klas heeft dit zelf gezegd; het woord optimaliseren geef ik nu.
 
 Het model is een speelgoedmodel. Ik zeg dat letterlijk: "De aanname erin is dat berichten met veel ophef iedereen langer vasthouden. Of dat in het echt zo is, is onderzocht en niet overal gevonden. Dit laat zien wat een doel kan doen, niet wat een echte app doet." Het onderscheid tussen kan en vinden uit F2.1 komt hier terug.
@@ -153,9 +153,9 @@ Ik loop eerst langs wie bij moment 5 twijfelde. Ik vraag bij elk standpunt: "Wat
 
 **Slide 20, 4 minuten.** Drie vragen op een briefje, naam erop, inleveren bij de deur:
 
-1. De app stuurt op kijktijd. Wat verandert er in je feed, en waarom wil de app dat? (doel 1)
-2. Is "sociale media sluiten ons op" een feit? Hoe toets je het? (doel 2)
-3. Mijn standpunt nu, met een argument ervoor en een argument ertegen. (doel 3; zelfde of veranderd t.o.v. moment 4)
+1. Sturen op kijktijd: wat verandert er in je feed, en waarom? (doel 1)
+2. Is een filterbubbel een feit? Hoe toets je dat? (doel 2)
+3. Mijn standpunt, met een argument ervoor en ertegen. (doel 3; zelfde of veranderd t.o.v. moment 4)
 
 Goed bij vraag 1: de feed laat meer zien van wat het langst vasthoudt; de app verdient aan elke advertentie die je ziet. Goed bij vraag 2: het is een claim, geen feit; je toetst met een meting (bijvoorbeeld het aantal verschillende onderwerpen dat mensen zien, voor en na) en onderzoekers zijn het erover oneens. Vraag 3: geen goed standpunt, wel een met reden en met het sterkste argument van de andere kant. Ik beoordeel alleen de redenering.
 
@@ -196,6 +196,8 @@ Na de les sorteer ik de briefjes op vraag 1 en 2. Veel fouten bij vraag 2 beteke
 - Ertegen, grote proef: de reeks onderzoeken uit 2023 rond de Amerikaanse verkiezingen van 2020 (o.a. in Science en Nature, met toestemming van Meta) veranderde bij een deel van de gebruikers de volgorde van de feed en vond na enkele maanden geen meetbare verandering in standpunten. Dat is één land, één periode, en de bedrijven hadden de gegevens. Nakijken: namen, jaren en conclusies voordat je ze noemt.
 - Een betwiste claim in de les: berichten met veel ophef houden iedereen langer vast. Onderzoek hierover is gemengd. Nakijken: gebruik haar niet als feit; ons model heeft haar als aanname.
 - De Digital Services Act (Verordening (EU) 2022/2065) eist van zeer grote platforms een optie die niet op profilering is gebaseerd. Nakijken: artikel 38 en welke platforms zeer groot zijn.
+- Het simpele plaatje in deze les (een app stuurt op kijktijd en verdient aan advertenties) is een vereenvoudiging: echte platforms gebruiken meer signalen (ook likes, delen, wat je volgt) en niet elke app verdient aan advertenties. Zeg dat als een leerling het inbrengt.
+- Ook de proef uit 2023 is betwist: critici wezen erop dat Meta in die periode zelf aanpassingen deed aan de feed, en dat drie maanden kort is. Noem haar als één bijdrage, niet als eindoordeel. Nakijken.
 - Alle bedragen en percentages in de simulatie en de som zijn verzonnen. Echte bedragen verschillen en veranderen; ik noem er geen.
 - Geen echte personen en geen echte platformnamen: de klas ziet "de app" en verzonnen namen (Sam, Noor).
 

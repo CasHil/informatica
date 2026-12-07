@@ -32,12 +32,12 @@ import { eindigtOpAb } from './components/automaten'
 <Keuze :opties="['q0', 'q2', 'q1', 'Nergens: hij zit vast']" :goed="1" />
 
 <!--
-VOORKENNIS (0:00 tot 0:04). Dit is de ophaalvraag (geen genummerd controlemoment) uit B3.3: een woord door een getekende automaat laten lopen.
+VOORKENNIS (0:00 tot 0:04). Dit is de ophaalvraag (geen genummerd controlemoment) over B3.3: een woord door een getekende automaat laten lopen. De automaat is nieuw, de handeling niet.
 Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op. Daarna pas klikken.
 Goed: B (q2). a gaat van q0 naar q1, de tweede a laat hem in q1, b gaat naar q2. q2 is een eindtoestand, dus aab is geaccepteerd.
 Wie A of C kiest, leest de pijlen verkeerd: zeg "begin bij q0, volg bij elk symbool één pijl". Wie D kiest: elke toestand heeft hier voor a en b een pijl (de tekening is compleet), nergens zit hij vast.
 Zeg erbij: deze automaat accepteert woorden die eindigen op ab.
-Nieuw vandaag: de toestanden heten q0, q1, q2 en niet meer naar wat ze onthouden (even, oneven). "Deze namen typen we straks in Python. Een toestand die a heet, verwar je dan met het symbool a." Vraag: "Welke naam had je q1 vorige les gegeven?" (a gezien.)
+Nieuw vandaag: de toestanden heten q0, q1, q2 en niet meer naar wat ze onthouden (even, oneven). "Deze namen typen we straks in Python. Een toestand die a heet, verwar je dan met het symbool a." Vraag: "Welke naam zou je q1 geven naar wat hij onthoudt, zoals vorige les?" (a gezien.)
 -->
 
 ---

@@ -136,11 +136,11 @@ clicks: 1
 
 Schrijf de letter op je wisbordje.
 
-<Keuze :opties="['Privacy', 'Veiligheid', 'Winst', 'Vrijheid']" :goed="1" />
+<Keuze :opties="['Privacy', 'Zorg', 'Winst', 'Vrijheid']" :goed="1" />
 
 <!--
 CONTROLE 1 (0:15 tot 0:17), doel 1. Wisbordjes, tegelijk omhoog.
-Goed: B. Ouders willen weten dat hun kind veilig is aangekomen. "Zorg" mag ook, het staat alleen niet bij de keuzes.
+Goed: B (zorg, zoals op slide 7). Ouders willen weten dat hun kind veilig is aangekomen.
 Wie A kiest, noemt wat de leerling inlevert, niet wat de ouder wil. Wie C kiest, denkt dat alles om geld draait. Wie D kiest, noemt de waarde van de leerling.
 Minder dan 80% goed: slide 7 opnieuw: bij elke rij "wat wil deze persoon, en waarom?"
 -->
@@ -315,14 +315,14 @@ Ik loop rond en begin bij wie bij controle 3 of 5 twijfelde. Bij vwo vraag ik: "
 
 # Laat zien wat je meeneemt
 
-1. Twee belanghebbenden bij de gezichtsdeur, met hun waarde
-2. Eén argument voor en één tegen
-3. Wat kies je, en met welke voorwaarde?
-4. Wat snap je nog niet helemaal?
+1. Twee belanghebbenden, met hun waarde
+2. Eén argument voor, één tegen
+3. Wat kies je? Sterkste tegenargument?
+4. Wat snap je nog niet?
 
 <!--
-EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Vraag 1 hoort bij doel 1, vraag 2 bij doel 2, vraag 3 bij doel 3 (vwo: ook welke lens).
-Antwoorden: 1 bijvoorbeeld school (veiligheid) en leerling (privacy). 2 voor: vreemden komen er niet in, want de deur kent alleen leerlingen; tegen: een gelekt gezicht kun je niet vervangen. Argument heeft altijd een reden. 3 een keuze met een reden en een voorwaarde uit slide 11 (alleen een pasje, alleen met toestemming, gegevens snel wissen).
+EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Volledige vragen (bij de gezichtsdeur): 1 Noem twee belanghebbenden en bij elk de waarde. 2 Geef één argument voor en één tegen. 3 Wat kies je, waarom, en wat is het sterkste tegenargument? Vwo: welke lens gebruik je? 4 Wat snap je nog niet helemaal? Vraag 1 hoort bij doel 1, vraag 2 bij doel 2, vraag 3 bij doel 3 (vwo: ook welke lens).
+Antwoorden: 1 bijvoorbeeld school (veiligheid) en leerling (privacy). 2 voor: vreemden komen er niet in, want de deur kent alleen leerlingen; tegen: een gelekt gezicht kun je niet vervangen. Argument heeft altijd een reden. 3 een keuze met een reden en een tegenargument van een andere belanghebbende; een voorwaarde uit slide 11 (alleen een pasje, alleen met toestemming, gegevens snel wissen) is een mooie extra.
 Ik sorteer de briefjes na de les op vraag 2: zit er een reden bij?
 -->
 

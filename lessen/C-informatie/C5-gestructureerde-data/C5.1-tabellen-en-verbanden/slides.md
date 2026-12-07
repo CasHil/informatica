@@ -53,7 +53,7 @@ Hoeveel regels pas je aan in de lijst op je werkblad?
 
 <!--
 ONTDEKKEN (0:04 tot 0:08). Werkblad opdracht 1: de platte lijst van alle 24 cijfers, met naam, woonplaats, vak, docent en cijfer op elke regel.
-In tweetallen, 2 minuten: turf de regels met Sam. Antwoord opschrijven, nog niets zeggen.
+Deel het werkblad uit. In tweetallen, 3 minuten: turf de regels met Sam (opdracht 1a). Antwoord opschrijven, nog niets zeggen.
 Ik zeg nog niets over tabellen of sleutels. Loop rond: wie telt er 3? (cijfer 19 uit november staat onderaan.)
 -->
 
@@ -96,7 +96,7 @@ const zie = [1, 4, 6, 11, 13, 17, 18, 24]
 <Verband :leerlingen="leerlingen" :vakken="vakken" :cijfers="cijfers" :zie="zie" />
 
 <!--
-ONTDEKKEN (0:11 tot 0:13). Drie lijsten in plaats van één: leerlingen, vakken en cijfers. Sam staat nu één keer, Wiskunde ook.
+ONTDEKKEN (0:11 tot 0:12). Drie lijsten in plaats van één: leerlingen, vakken en cijfers. Sam staat nu één keer, Wiskunde ook.
 Sam verhuizen: 1 plek. Smit vervangen: 1 plek. Samen 2 in plaats van 14.
 Vraag in tweetallen, 1 minuut: "Hoe weet je nu welk cijfer bij wie hoort? Er staat geen naam meer in de cijferlijst." Laat ze het nummer zelf vinden.
 In de cijferlijst staat maar een stukje (8 van de 24 cijfers); de hele tabel staat op het werkblad.
@@ -110,7 +110,7 @@ build: lines
 # Een nummer wijst naar de juiste rij
 
 <!--
-ONTDEKKEN (0:13). De ontdekking in één zin, net door een leerling gezegd. Nu krijgen de delen een naam.
+ONTDEKKEN (0:12 tot 0:13). De ontdekking in één zin, door een leerling gezegd. Nu krijgen de delen een naam.
 Nog geen woord "verwijzing" of "primaire sleutel": die komen op de slides hierna.
 -->
 
@@ -242,7 +242,7 @@ const stappen = [
 <!--
 VOORDOEN, hardop denken (0:23 tot 0:27). Eén klik per denkstap. Ik lees mijn gedachte voor.
 Klik 1: "Ik pak één cijfer: nummer 1, een 6,5. Ik zie geen naam, wel twee nummers: leerling_id 1 en vak_id 1."
-Klik 2: "Ik zoek leerling_id 1 op in de tabel leerlingen, in de kolom met de primaire sleutel. Daar staat het één keer: Sam."
+Klik 2: "Ik zoek leerling_id 1 op in de tabel leerlingen, in de kolom met de primaire sleutel. Dat nummer staat daar één keer. Het is Sam."
 Klik 3: "Hetzelfde met vak_id 1 in vakken: Wiskunde. Het cijfer is van Sam, voor Wiskunde."
 Zeg het woord: leerling_id in cijfers is een verwijzing. De waarde verwijst naar de primaire sleutel in een andere tabel. Officiële naam: refererende sleutel (alleen noemen, niet toetsen).
 Drie stappen die ik elke keer zeg: nummer pakken, in de andere tabel de sleutel zoeken, de rij lezen.
@@ -256,13 +256,13 @@ clicks: 1
 
 leerling_id is 7 en vak_id is 2. Zoek ze op in je werkblad.
 
-<Keuze :opties="['Ravi en Informatica', 'Sam en Engels', 'Ravi en Engels', 'Noor en Informatica']" :goed="2" />
+<Keuze :opties="['Ravi en Informatica', 'Noor en Engels', 'Ravi en Engels', 'Ravi en Wiskunde']" :goed="2" />
 
 <!--
 CONTROLE 3 (0:27 tot 0:29). Doel 3. Iedereen zoekt op het werkblad, schrijft de letter, tegelijk omhoog.
 Goed: C (Ravi en Engels). leerling_id 7 is Ravi; vak_id 2 is Engels.
-Wie A kiest, zoekt vak_id 3 in plaats van 2 (leest de verkeerde kolom). Wie B kiest, zoekt het cijfer_id in plaats van het leerling_id op in leerlingen. Wie D kiest, mist beide opzoekingen.
-Minder dan 80% goed: slide 12 nog een keer met cijfer 17, jullie zeggen de stappen voor.
+Wie A kiest, zoekt vak_id 3 in plaats van 2 (verkeerde rij in vakken). Wie B kiest, zoekt het vak_id (2) op in leerlingen in plaats van het leerling_id (7): Noor. Wie D kiest, zoekt vak_id 1 op (verkeerde rij in vakken).
+Minder dan 80% goed: slide 12 nog een keer, nu met cijfer 17, en de klas zegt de stappen voor.
 -->
 
 ---
@@ -305,10 +305,10 @@ Minder dan 80% goed: nog één cijfer samen (cijfer 6) voor ik ze laat werken.
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:46). Alleen starten als controle 3 en 4 goed gingen; anders eerst cijfer 6 en 9 klassikaal.
+ZELFSTANDIG WERKEN (0:34 tot 0:46). Alleen starten als controle 3 en 4 goed gingen; anders eerst cijfer 6 en 13 klassikaal.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
-Havo: opdracht 3 (4 minuten) en opdracht 4 (6 minuten, ontwerp op papier). Vwo: opdracht 3 en opdracht 5 (8 minuten).
-Opdracht 6 heeft een computer nodig en is huiswerk.
+Havo: opdracht 3 (5 minuten) en opdracht 4a tot en met 4c (7 minuten, ontwerp op papier). Vwo: opdracht 3 en opdracht 5 (7 minuten: 4a tot en met 4c en 5e, 5f).
+Opdracht 4d, 5g en 6 zijn huiswerk of extra; opdracht 6 heeft een computer nodig.
 -->
 
 ---
@@ -320,7 +320,7 @@ Opdracht 6 heeft een computer nodig en is huiswerk.
 3. Een cijfer heeft leerling_id 4 en vak_id 3. Wie en welk vak?
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Plus: "Wat snap je nog niet helemaal?"
+EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Plus: "Wat snap je nog niet helemaal?"
 Antwoorden: 1. vak_id (doel 1). 2. leerlingen, één rij; in de platte lijst waren het er 4 (doel 2). 3. Yara en Informatica (doel 3).
 Na de les sorteer ik de briefjes op vraag 3. Bij veel fouten begin ik C5.2 met één extra opzoekopdracht.
 -->
@@ -334,5 +334,5 @@ layout: end
 Volgende les: SELECT en WHERE
 
 <!--
-AFSLUITING (0:49). Vooruitblik: nu je weet hoe de gegevens erin staan, leer je ze met een korte zin op te vragen. Dat is SQL: C5.2.
+AFSLUITING (0:49 tot 0:50). Vooruitblik: nu je weet hoe de gegevens erin staan, leer je ze met een korte zin op te vragen. Dat is SQL: C5.2.
 -->

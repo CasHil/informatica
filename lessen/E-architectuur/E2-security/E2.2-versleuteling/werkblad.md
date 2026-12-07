@@ -46,7 +46,7 @@ Dit briefje is gemaakt met een onbekende sleutel:
 
 **d.** (extra) Bedenk een zin van hoogstens 12 letters, versleutel hem met een sleutel naar keuze en laat je buurman of buurvrouw hem kraken. Hoeveel pogingen had die nodig?
 
-## Opdracht 3: HTTP en HTTPS (havo en vwo)
+## Opdracht 3: HTTP en HTTPS (havo in de les, vwo huiswerk)
 
 Je logt op een site in met het verzonnen wachtwoord `zomer`. Op open wifi zit een meeluisteraar.
 
@@ -68,6 +68,8 @@ Je logt op een site in met het verzonnen wachtwoord `zomer`. Op open wifi zit ee
 Daan en Yara spreken openlijk af: p = 23 en g = 5. Daan kiest geheim getal 8, Yara kiest geheim getal 5. "x mod 23" is de rest bij deling door 23 (in Python: `x % 23`). Gebruik je rekenmachine.
 
 **a.** Daan rekent A = 5^8 mod 23 en stuurt A naar Yara. Yara rekent B = 5^5 mod 23 en stuurt B naar Daan. Bereken A en B.
+
+Tip: reken in stappen en neem na elke stap de rest. Voorbeeld: 5^2 = 25, rest 2. Dus 5^4 = 2 · 2 = 4, rest 4. Zo houd je kleine getallen.
 
 **b.** Daan rekent B^8 mod 23, Yara rekent A^5 mod 23. Wat komt er uit? Wat valt je op?
 
@@ -101,7 +103,7 @@ def versleutel(tekst, sleutel):
 
 **d.** Gebruik alleen een zelfverzonnen zin. Schrijf nooit een echt wachtwoord in je programma.
 
-## Opdracht 6: hoeveel sleutels? (huiswerk, havo en vwo)
+## Opdracht 6: hoeveel sleutels? (extra, havo en vwo)
 
 Een computer probeert 1 biljoen (10^12) sleutels per seconde. Vul in; je mag Python gebruiken (`2**56`).
 

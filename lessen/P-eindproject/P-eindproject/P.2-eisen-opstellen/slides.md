@@ -1,0 +1,273 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "P.2 Eisen opstellen"
+info: Informatica havo/vwo, eindproject kern, les 2.
+layout: cover
+transition: fade
+---
+
+# Eisen opstellen
+
+Wat moet het product kunnen?
+
+<!--
+Les P.2, tweede les van het eindproject. Vorige les: P.1 Een kans zien. Volgende les: P.3 Ontwerpen voor je bouwt.
+Klaarleggen: wisbordjes en stiften, het werkblad van P.1 (kansblad, blad 1 tot en met 3) en dat van P.2, losse briefjes (acht per leerling), exit-tickets.
+Het beoordelingsmodel staat in de antwoorden van P.1 onder "Beoordeling eindproject". Deze les hoort bij mijlpaal 2 (de eisenlijst).
+Aftekenen: de groepen leggen het kansblad open op tafel; ik teken mijlpaal 1 (deel b) af tijdens slide 12 (zie het lesplan).
+-->
+
+---
+
+# Schrijf één zin: wat gebeurde er de laatste keer?
+
+Uit jullie interview. Schrijf het op je wisbordje.
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Iedereen schrijft één zin uit het interviewverhaal: wat deed de gebruiker de laatste keer dat het misging. Op mijn teken tegelijk omhoog.
+Ik kijk of er een feit in staat (een getal, een tijd). Een zin als "het is druk" is een mening: vraag "wanneer was dat?".
+Groepen die het interview niet hebben kunnen doen: zij schrijven de zin van Noor (9 van de 14 ouders om zes uur). Ze doen vandaag het reserveblad (werkblad, onderaan).
+Brugzin: "Uit zo'n verhaal komen wensen. Vandaag leren we welke wensen echt nodig zijn."
+-->
+
+---
+
+# Noor krijgt niet alles. Welke wens schrap je?
+
+Noor weet te laat wie er komt.
+
+Vuist: haar probleem is niet meer opgelost. Hand plat: nog wel.
+
+<!--
+ONTDEKKEN (0:03 tot 0:04). Ik herhaal Noors probleemstelling uit P.1. De klas krijgt negen wensen van Noor te zien, één voor één, zonder volgorde van belang.
+Spelregel voor de volgende slide: bij elke wens die ik schrap, steekt iedereen op mijn teken tegelijk een vuist (probleem niet meer opgelost) of een platte hand (nog wel) omhoog. Eerst voorspellen, dan klikken.
+-->
+
+---
+clicks: 10
+---
+
+# Wat als we één wens schrappen?
+
+<Schrapproef />
+
+<!--
+ONTDEKKEN (0:04 tot 0:10). Eén klik per wens; voor elke klik steken ze vuist of hand omhoog, ik tel hardop hoeveel vuisten ik zie.
+Klik 1, het rooster: hand plat. Het staat al in de club-app.
+Klik 2, bewaren in een bestand: hier verschillen ze. Veel leerlingen steken een hand omhoog. Zeg niets; klik. De reacties komen de hele middag binnen, dus zonder bewaren is alles weg zodra het programma dicht gaat. Een vuist dus. Vraag: "In het uitleenprogramma van D1.22 was bewaren een uitbreiding. Waarom hier niet?" De context bepaalt het.
+Klik 3 en 6: een ander probleem of onmogelijk: doelpunten en berichten sturen.
+Klik 4, 7 en 8: de drie wensen die het probleem zelf oplossen.
+Klik 5: tonen wie nog niet reageerde. Opgelost, maar lastiger. Klik 9: kleuren en logo, leuk, lost niets op.
+Klik 10: de vier namen. Een leerling zegt in eigen woorden wat het verschil is voor ik verder ga.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Zonder een <Marker>moet-eis</Marker> is het probleem niet opgelost
+
+<!--
+ONTDEKKEN (0:10 tot 0:11). De ontdekking in één zin, net door de klas gezegd. Nu krijgen de vier uitkomsten hun naam. In het vak heet dit MoSCoW; ik zeg dat één keer en gebruik die term verder niet.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Wensen sorteren met de schrapproef
+- Een moet-eis testbaar maken
+- Controleren of je lijst het probleem oplost
+
+</Stagger>
+
+<!--
+DOELEN (0:11 tot 0:12). Bewust na de ontdekking: de klas heeft het sorteren net zelf gedaan.
+Waarom: je hebt vier bouwronden. Wie alles wil, is niet klaar. Wie weet wat moet, bouwt dat eerst.
+Eén zin over het project: dit is mijlpaal 2, de eisenlijst. Hij telt voor 10 procent van het cijfer, voor de hele groep.
+-->
+
+---
+clicks: 4
+---
+
+# Vraag steeds: wat als dit ontbreekt?
+
+<Stagger :at="1">
+
+- Moet: het probleem blijft staan
+- Zou moeten: opgelost, maar lastiger
+- Kan: de gebruiker merkt het amper
+- Nu niet: ander probleem, of onmogelijk
+
+</Stagger>
+
+<!--
+UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: de naam hangt aan het antwoord op één vraag. Niet aan wat leuk, groot of moeilijk is.
+"Moet" is niet "belangrijk" en niet "wat de gebruiker wil". Het is: zonder dit blijft het probleem uit de probleemstelling staan.
+Houd de moet-lijst klein: vier tot zes eisen. Meer past niet in vier bouwronden. "Nu niet" is geen weggooien: je schrijft de reden erbij en bewaart het voor later.
+Daarna meteen CONTROLE 1.
+-->
+
+---
+clicks: 1
+---
+
+# Boeken raken kwijt. Wens: opschrijven wie wat leent
+
+Moet, zou moeten, kan of nu niet?
+
+<Keuze :opties="['Moet', 'Zou moeten', 'Kan', 'Nu niet']" :goed="0" />
+
+<!--
+CONTROLE 1 (0:14 tot 0:16). Klassenbibliotheek, probleem: boeken raken kwijt. Wisbordjes, tegelijk omhoog. Goed: A (moet).
+Zonder opschrijven wie welk boek heeft, blijft het probleem staan: de vraag "wie heeft het?" is het probleem zelf.
+Wie B kiest: "Kan de gebruiker het probleem zonder dit oplossen?" Nee, dus moet.
+Wie C kiest, denkt aan een extra: een overzicht per leerling. Dat is een uitbreiding op het opschrijven, niet het opschrijven.
+Wie D kiest, ziet geen probleem met boeken. Terug naar de probleemstelling.
+Minder dan 80% goed: nog een wens op het bord: "Een stickertje per boek." Moet of kan? (kan)
+-->
+
+---
+clicks: 3
+---
+
+# Een goede eis heeft een getal en een uitkomst
+
+<div>
+
+**Eis:** Het programma meldt of er genoeg spelers zijn.
+
+</div>
+
+<div v-click style="margin-top: 20px; font-size: 24px">
+
+**Als** 8 spelers komen, **dan** staat er: Genoeg: de training gaat door.
+
+</div>
+
+<div v-click style="margin-top: 14px; font-size: 24px">
+
+**Als** 7 spelers komen, **dan** staat er: Te weinig: nog 1 speler nodig.
+
+</div>
+
+<div v-click style="margin-top: 22px; font-size: 24px; color: var(--c-forest); font-weight: 700">
+
+Test altijd net op de grens en net eronder.
+
+</div>
+
+<!--
+UITLEG stap 2 en VOORDOEN (0:16 tot 0:20). Eén nieuw idee: een acceptatiecriterium, een Als-dan met echte getallen. Daarmee kan de gebruiker zelf zien dat de eis klaar is.
+Voor ik klik: "Sam en Daan testen deze eis. Sam typt 10 spelers, Daan typt 3. Zijn ze het eens dat het klopt? Wat is 'genoeg'?" Ze zijn het niet eens: dat is een eis zonder getal.
+Klik 1: "Hoeveel is genoeg? Noor zei: minimaal 8, dat zegt de club. Ik schrijf het zo: als 8 spelers komen, dan staat er ... Nu kunnen Sam en Daan allebei testen en zijn ze het eens."
+Klik 2: "Maar 8 klopt alleen als 7 niet ook 'genoeg' zegt. Ik test net eronder: bij 7 staat er te weinig, en hoeveel er nog bij moet. Dit is mijn randgeval."
+Klik 3: "Fouten zitten op de grens: 7 of 8, 'groter dan 8' of 'minstens 8'. Dus test ik daar."
+-->
+
+---
+clicks: 1
+---
+
+# Welk criterium is goed?
+
+Eis: het programma toont het gemiddelde cijfer.
+
+<Keuze :opties="['Het gemiddelde klopt altijd.', 'Het toont het gemiddelde snel.', 'Bij de cijfers 6, 8 en 7 staat er 7,0.', 'Het gemiddelde ziet er duidelijk uit.']" :goed="2" />
+
+<!--
+CONTROLE 2 (0:20 tot 0:22). Wisbordjes, tegelijk omhoog. Goed: C. (6 + 8 + 7) : 3 = 7,0.
+A, B en D hebben geen invoer en geen verwachte uitkomst: twee testers zijn het nooit eens.
+Wie A kiest: "Hoe test je 'altijd'?" Wie B of D kiest: "Hoe snel? Wat is duidelijk? Geef een getal."
+Minder dan 80% goed: samen B herschrijven tot er een invoer en een uitkomst in staat.
+-->
+
+---
+clicks: 1
+---
+
+# 310 fietsen of meer is vol. Welke twee test je?
+
+Je test op de grens en net eronder.
+
+<Keuze :opties="['0 en 600', '309 en 310', '300 en 320', '310 en 330']" :goed="1" />
+
+<!--
+CONTROLE 3 (0:22 tot 0:24). Eis: bij 310 fietsen of meer meldt het programma "Vol". Wisbordjes, tegelijk omhoog. Goed: B.
+309 geeft nog niet vol, 310 wel. Fouten in code zitten meestal op de grens: > tegenover >=.
+Wie A kiest: ver van de grens, de test vangt de fout niet. Wie C of D kiest: dichtbij, maar niet op de grens zelf.
+Minder dan 80% goed: nog één voorbeeld: "Vanaf 20 euro korting." Welke twee bedragen test je?
+-->
+
+---
+clicks: 2
+---
+
+# Yara geeft 10% korting vanaf 20 euro
+
+Schrijf in je groep het criterium. Welke twee bedragen test je?
+
+<div v-click="1">
+<Keuze :opties="['19,99 en 20,00', '10 en 30', '0 en 100', '20,00 en 20,01']" :goed="0" :at="2" />
+</div>
+
+<Timer :minuten="4" />
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 4 (0:24 tot 0:30). Ik doe: Noors criterium op de vorige slides. Wij doen: samen de eis uitspreken ("het programma geeft 10% korting vanaf 20 euro"). Jij doet: elke groep schrijft Als-dan bij twee bedragen, vier minuten.
+Terwijl de groepen schrijven, loop ik langs en teken mijlpaal 1 (deel b) af: ik lees de probleemstelling en kijk of het interviewblad twee verhalen met feiten heeft. Wat ik niet haal, teken ik af tijdens het zelfstandig werken.
+Na vier minuten: elke groep schrijft de twee bedragen op het wisbordje (de opties staan nog niet op het scherm), bordjes omhoog. Klik 1 toont de vier opties, klik 2 het goede antwoord. Goed: 19,99 en 20,00. Bij 19,99 betaal je 19,99 (geen korting); bij 20,00 betaal je 18,00.
+Wie B of C kiest, test ver van de grens. Wie D kiest, test niet net eronder: dan mis je de fout dat de korting al bij 19,99 begint. Minder dan 80% goed: nog een voorbeeld op het bord (vanaf 5 flesjes een mandje gratis: 4 en 5).
+-->
+
+---
+
+# Maak jullie eisenlijst
+
+1. Elk verhaal wordt wensen op briefjes
+2. Schrap en sorteer, noem de vier soorten
+3. Criterium bij elke moet-eis
+4. Wissel en lees: kan ik dit testen?
+
+<Timer :minuten="15" />
+
+<!--
+ZELFSTANDIG WERKEN, in de groep (0:30 tot 0:45). Alleen starten als controle 2 tot en met 4 goed gingen. Werkblad blad 4. Tijden: stap 1 3 minuten, stap 2 3 minuten, stap 3 7 minuten, stap 4 2 minuten.
+Elk groepslid schrijft de criteria bij een deel van de moet-eisen (parallel, dan wisselen). Wat niet af is, is huiswerk.
+Ik loop langs en kijk: is de moet-lijst vier tot zes lang? Lost hij de probleemstelling op? Staat er bij elk criterium een getal?
+Groepen zonder eigen interview doen het reserveblad (Noor).
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Eén moet-eis, en waarom hij moet is
+2. Het criterium, met een grenstest
+3. Lost je moet-lijst het probleem op?
+
+<!--
+EXIT-TICKET (0:45 tot 0:49). Alleen, op een briefje, naam en groep erop, inleveren bij de deur. Antwoorden en wat ik zoek staan in de antwoorden.
+Ik leg de briefjes per groep naast elkaar: noemen twee groepsleden een andere moet-eis of zijn ze het oneens over wat het probleem oplost, dan loop ik daar eerst langs in P.3.
+-->
+
+---
+layout: end
+---
+
+# Eerst wat moet, dan de rest
+
+Huiswerk: lijst afmaken
+
+<!--
+AFSLUITING (0:49 tot 0:50). Huiswerk: de eisenlijst afmaken met criteria bij alle moet-eisen; als de gebruiker bereikbaar is, laat de moet-lijst zien en schrijf op wat hij zegt (5 minuten).
+Volgende les P.3: we ontwerpen wat jullie hebben besloten te maken. Neem de eisenlijst mee.
+-->

@@ -7,12 +7,12 @@
 | **Eindtermen** | E2 (enkele bedreigingen en veelgebruikte technische maatregelen benoemen en relateren aan architectuurelementen: hier versleuteling tegen afluisteren in de logische laag) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | E2.1 Wat kan er misgaan? Bedreigingen |
 | **Volgende les** | E2.3 Wachtwoorden, hashes en andere technische maatregelen |
 | **Voorkennis** | de drie eigenschappen vertrouwelijkheid, integriteit en beschikbaarheid en de drie lagen met de bedreiging afluisteren in de logische laag (E2.1); een pakketje reist via meerdere computers (E1.6); client en server (E1.8); rest bij deling, `%` (D1.4) |
 
-**Aanname over E1 en E2.1.** Ik neem aan dat E1.8 het woord HTTP heeft ingevoerd en dat leerlingen weten dat een browser een server om een pagina vraagt. Voor HTTPS zeg ik alleen: HTTP met versleuteling erbij. Zoals in E2.1 zit de meeluisteraar in de logische laag (de pakketjes onderweg); het versleutelen en ontsleutelen gebeurt bij de browser en de server, dus in de toepassingslaag. Dat zeg ik zo in de les en op het werkblad (opdracht 3b).
+**Lagen en HTTPS.** E1.8 voert HTTP in en noemt `https` alleen als naam van de afspraak; hier krijgt het zijn betekenis: HTTP met versleuteling erbij. Zoals in E2.1 (en E1.9) geldt: de laag van een bedreiging is de laag waar de zwakke plek zit. De meeluisteraar zit in de logische laag (de pakketjes onderweg, leesbaar voor wie meeluistert). Het versleutelen en ontsleutelen zelf gebeurt bij de browser en de server, dus in de toepassingslaag; de maatregel werkt bij de eindpunten, maar beschermt tegen een bedreiging in de logische laag. Dat zeg ik zo in de les en op het werkblad (opdracht 3b).
 
 ## Leerdoelen
 
@@ -45,7 +45,7 @@ De doelen komen op slide 7, na het raadspel. Dat is bewust: de klas vindt eerst 
 
 Tijdsom: 3 + 9 + 1 + 1 + 1 + 3 + 3 + 8 + 4 + 4 + 8 + 4 + 1 = 50 minuten (de minuten staan in de sprekersnotities per slide).
 
-**Loopt de les uit:** slide 9 (hoeveel sleutels zijn genoeg) vervalt; de rekenopdracht staat op het werkblad (opdracht 6, huiswerk). Daarna kort ik het zelfstandig werken in tot opdracht 3a tot en met 3c. De vwo-slide en het exit-ticket gaan nooit weg.
+**Loopt de les uit:** slide 9 (hoeveel sleutels zijn genoeg) vervalt; de rekenopdracht staat op het werkblad (opdracht 6, dan huiswerk voor iedereen). Daarna kort ik het zelfstandig werken in tot opdracht 3a tot en met 3c. De vwo-slide en het exit-ticket gaan nooit weg.
 
 ## Voorkennis activeren
 
@@ -102,7 +102,7 @@ Zes controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt te
 | 2 | 8 | Sleutel 4: wat wordt BAL? | A (FEP) | 1 | Nog één woord op het bord met de alfabetstrook |
 | 3 | 11 | Wie heeft het sleutelprobleem? | C (jij en een webshop) | 2 | Vraag: "Kun je de sleutel in de pauze afspreken?" |
 | 4 | 14 | Wat mag de meeluisteraar zien zonder dat het onveilig wordt? | B (het open slot) | 2 | Slide 12 terug naar klik 0; de klas zegt voor wat hij ziet |
-| 5 | 16 | Open wifi, HTTPS: wat ziet de meeluisteraar? | D (dat je met een server praat) | 3 | Slide 15, klik 0 naast klik 4 |
+| 5 | 16 | Open wifi, HTTPS: wat ziet de meeluisteraar? | D (alleen dat je met een server praat) | 3 | Slide 15, klik 0 naast klik 4 |
 | 6 | 17 | `OSQ REEV HI OERXMRI` met sleutel 4: eerste twee woorden | KOM NAAR | 1 | Nog één woord op het bord, daarna pas zelfstandig |
 
 Wat de foute antwoorden betekenen:
@@ -128,16 +128,16 @@ Wat de foute antwoorden betekenen:
 | --- | --- | --- | --- | --- |
 | 2a tot en met 2c | Een briefje kraken met letterfrequentie | in de les | overslaan | 4 minuten |
 | 2d | Zelf een briefje maken en laten kraken | extra | overslaan | |
-| 3a tot en met 3c | HTTP en HTTPS: wat ziet de meeluisteraar, laag, bedreiging | in de les | in de les | 3 minuten |
+| 3a tot en met 3c | HTTP en HTTPS: wat ziet de meeluisteraar, laag, bedreiging | in de les | huiswerk | 3 minuten |
 | 3d | Gestolen laptop met versleutelde schijf | huiswerk | huiswerk | 3 minuten |
 | 4a en 4b | Een sleutel afspreken met getallen (Daan en Yara) | niet | in de les | 4 minuten |
 | 4c en 4d | De meeluisteraar vindt het geheim; waarom werkt dat bij echte getallen niet | niet | huiswerk | 10 minuten |
 | 5 | Caesar in Python | huiswerk | huiswerk | 15 minuten |
-| 6 | Hoeveel sleutels? Rekenen met machten | huiswerk | huiswerk | 10 minuten |
+| 6 | Hoeveel sleutels? Rekenen met machten | extra | extra | 10 minuten |
 
-De eerste minuut gaat op aan opstarten (opdracht opzoeken, alfabetstrook pakken). Havo: 1 + 4 + 3 = 8. Vwo: 1 + 3 + 4 = 8. Voor de vwo-groep sta ik de eerste twee minuten bij slide 19 (`DhSpoor`) voor de uitleg; havo begint dan zelf met opdracht 2.
+De eerste minuut gaat op aan opstarten (opdracht opzoeken, alfabetstrook pakken). Havo: 1 + 4 + 3 = 8. Vwo: 1 + 2 (ik leg slide 19, `DhSpoor`, uit terwijl havo al zelf met opdracht 2 begint) + 4 (opdracht 4a en 4b) + 1 ruimte = 8.
 
-**Huiswerk:** opdracht 5 (computer, ongeveer 15 minuten) en 6 (ongeveer 10 minuten) voor beide routes; 3d ongeveer 3 minuten. Vwo erbij: 4c en 4d (ongeveer 10 minuten). Havo totaal ongeveer 28 minuten, vwo ongeveer 38 minuten. Vanwege het volume kies ik: opdracht 6 mag vervallen als opdracht 5 niet af is.
+**Huiswerk:** opdracht 5 (computer, ongeveer 15 minuten) en 3d (ongeveer 3 minuten) voor beide routes. Vwo erbij: 3a tot en met 3c (3 minuten) en 4c en 4d (ongeveer 10 minuten). Havo totaal ongeveer 18 minuten, vwo ongeveer 31 minuten. Opdracht 6 is extra (10 minuten). Vervalt slide 9 omdat de les uitloopt, dan is opdracht 6 voor iedereen huiswerk en mag opdracht 5 vervallen als hij niet af is.
 
 ## Afsluiting (exit-ticket)
 
@@ -155,7 +155,7 @@ Slide 21 is de vooruitblik: een site moet je wachtwoord kunnen controleren. Moet
 ## Differentiatie havo/vwo
 
 - **Havo:** een Caesar-briefje kraken met letterfrequentie (opdracht 2), HTTP en HTTPS vergelijken en de laag benoemen (opdracht 3). Het hangslot is een beeld; geen getallen.
-- **Vwo:** een toy-Diffie-Hellman met getallen onder de 30 (opdracht 4, slide 19): twee mensen spreken openlijk een gedeeld getal af terwijl een meeluisteraar alles hoort. Het gedeelde getal komt uit door (g^a)^b = (g^b)^a. Bij p = 23 is het geheim te vinden door te proberen; bij echte getallen niet. Dit is het idee achter het sleutelpaar, geen volledige uitleg van RSA of TLS.
+- **Vwo:** een Diffie-Hellman met kleine getallen onder de 30 (opdracht 4, slide 19): twee mensen spreken openlijk een gedeeld getal af terwijl een meeluisteraar alles hoort. Het gedeelde getal komt uit door (g^a)^b = (g^b)^a. Bij p = 23 is het geheim te vinden door te proberen; bij echte getallen niet. Dit is een andere oplossing voor hetzelfde sleutelprobleem dan het hangslot; moderne HTTPS gebruikt deze aanpak. Geen volledige uitleg van RSA of TLS.
 - **Sneller klaar (beide):** opdracht 2d of een begin met opdracht 5.
 - **Meer steun nodig:** opdracht 1 nog een keer met de alfabetstrook, letter voor letter.
 
@@ -175,7 +175,7 @@ Slide 21 is de vooruitblik: een site moet je wachtwoord kunnen controleren. Moet
 - Deck: `slides.md` in deze map (`npm run les -- E2.2` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling met alfabetstrook, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachine voor vwo.
-- Opdracht 5 en 6: computer met Python (mag thuis). In de les is geen computer nodig.
+- Opdracht 5: computer met Python (mag thuis). In de les is geen computer nodig.
 - Slide 5, 12, 15 en 19 zijn visueel. Slide 12, 15 en 19 zijn kliksgestuurd en dus terug te klikken; slide 5 (`CijferSchijf`) bedien je in het venster dat de klas ziet, niet in de presentatorweergave.
 - Alle berichten, wachtwoorden en namen zijn verzonnen. Er zijn geen echte gegevens gebruikt.
 - Feiten bij slide 9: DES gebruikt een sleutel van 56 bit; in 1998 is DES met speciale hardware in enkele dagen gekraakt (bron: gangbaar in leerboeken over cryptografie, nakijken: precieze tijd van die machine). AES gebruikt sleutels van 128, 192 of 256 bit (standaard van het Amerikaanse NIST, 2001). De snelheid van 1 biljoen sleutels per seconde is een rekenhulp, geen meting.

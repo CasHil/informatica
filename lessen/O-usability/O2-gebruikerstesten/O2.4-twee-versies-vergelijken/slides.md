@@ -1,0 +1,348 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "O2.4 Twee versies vergelijken"
+info: Informatica vwo, keuzethema O Usability, subdomein O2 Gebruikersonderzoek.
+layout: cover
+transition: fade
+---
+
+# Is B echt beter?
+
+Twee versies vergelijken
+
+<!--
+Les O2.4 (alleen vwo). Vorige les in het thema: O2.3 Van resultaten naar verbeterpunten.
+Klaarleggen: per tweetal een dobbelsteen (of een dobbelsteen-app op de telefoon, als de school dat toestaat), wisbordjes en stiften, werkblad O2.4, exit-tickets.
+Het bestand schudtest.py staat klaar in de digitale leeromgeving; de code staat ook op het werkblad.
+Het bord is leeg: ik teken er straks een tabel met twee kolommen op.
+-->
+
+---
+clicks: 1
+---
+
+# Welke uitkomst is een meting?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['De gebruiker vond de test leuk', 'Het ontwerp is rommelig', 'De gebruiker bestelde in 48 seconden', 'De gebruiker lijkt tevreden']" :goed="2" />
+
+<!--
+VOORKENNIS (0:00 tot 0:02). Ophalen uit O2.2 (waarnemen en meten): een meting is een getal dat je met een tweede waarnemer ook zou vinden.
+Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+C is goed. A, B en D zijn meningen of indrukken: ze zijn niet te tellen.
+Brug: "Vandaag gaat het om metingen van twee versies, en om wat je ermee mag zeggen. Elke meting is dan: gelukt of niet gelukt, volgens de meetregels van O2.2."
+-->
+
+---
+clicks: 1
+---
+
+# Wat doet random.shuffle(pot)?
+
+<Keuze :opties="['Geeft een geschudde kopie terug', 'Schudt de lijst zelf, geeft niets terug', 'Kiest één element uit de lijst', 'Telt de elementen']" :goed="1" />
+
+<!--
+VOORKENNIS (0:02 tot 0:04). Ophalen uit D1.21: shuffle verandert de lijst zelf.
+Iedereen schrijft, tegelijk omhoog. Wie A kiest, schrijft straks pot = random.shuffle(pot): dat maakt van pot het woord None. Dat hebben we in D1.21 gezien.
+Brug: "Die functie hebben we vandaag nodig, om gebruikers door elkaar te gooien."
+-->
+
+---
+
+# Twee gelijke knoppen: hoe vaak verschilt het?
+
+Versie A en B zijn precies hetzelfde. Elk 10 gebruikers, bij ongeveer 2 van de 3 lukt de taak. Hoe vaak verschilt het aantal geslaagden met 2 of meer?
+
+- **A** Bijna nooit (minder dan 1 op 10)
+- **B** Soms (ongeveer 1 op 4)
+- **C** Bijna de helft van de keren
+- **D** Meestal (meer dan 3 op 4)
+
+<!--
+ONTDEKKEN (0:04 tot 0:06). Dit is een voorspelling, geen controle: ik leg niets uit.
+Tel de handen per letter en schrijf de aantallen op het bord; die vergelijken we straks met wat de klas zelf vindt.
+De goede letter (C) verklap ik nog niet: deze slide heeft bewust geen klik die het antwoord toont. Ik noem het pas na de dobbelstenen, op slide 6.
+-->
+
+---
+
+# Test het zelf, met een dobbelsteen
+
+- Gooi 10 keer voor versie A
+- Gooi 10 keer voor versie B
+- 1 tot en met 4 is gelukt
+- Schrijf op: A, B en B min A
+
+<Timer :minuten="3" />
+
+<!--
+ONTDEKKEN (0:06 tot 0:10). Dezelfde dobbelsteen voor A en voor B: de twee knoppen zijn dus echt gelijk. Zeg dat hardop.
+Eén worp is één gebruiker. 1 tot en met 4 is "taak gelukt" (kans 2 op 3), 5 of 6 is "mislukt".
+Loop rond en schrijf op het bord twee kolommen: B min A per tweetal. Klaar na 3 minuten, ook als niet iedereen klaar is.
+Vraag daarna op het bord: "Hoeveel tweetallen hebben B min A van +2 of meer? Hoeveel van -2 of minder? Hoeveel een verschil van 0 of 1?" Turf het.
+Let op: ik zeg nog niet wat de uitkomst betekent.
+-->
+
+---
+clicks: 5
+---
+
+# Dezelfde knop, toch vaak een verschil
+
+<Identiek />
+
+<!--
+ONTDEKKEN (0:10 tot 0:13). Bedien deze slide in het venster dat de klas ziet.
+Eerst terug naar de voorspelling van slide 4: de goede letter is C. Pas na de klik laat ik het zien.
+Klik 0: ronde 1, A 6 en B 8. "Dat was mijn eerste test. Wat zeggen jullie: B is beter?" Laat ze reageren; alles klopt, de knoppen zijn gelijk.
+Klik 1 en 2: ronde 2 (6 tegen 6, geen verschil) en ronde 3 (A 7, B 5: nu is A beter). Het verschil springt heen en weer.
+Klik 3: tien rondes. Klik 4: honderd. Klik 5: duizend. Geel: B minstens 2 hoger. Donker: A minstens 2 hoger.
+Onderaan staat hoe vaak dat was. Vergelijk met het bord: "Zat jullie klas er in de buurt?" Ongeveer 48% van de rondes (24% geel, 24% donker).
+Hardop: "B is hier in ongeveer een kwart van de rondes minstens 2 hoger, terwijl B niet beter is. Een tester die dan roept dat B beter is, heeft het mis."
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Een verschil kan <Marker>toeval</Marker> zijn
+
+<!--
+ONTDEKKEN (0:13 tot 0:14). De ontdekking in één zin. De vraag die nu overblijft: hoe groot moet een verschil zijn voor we het geloven?
+Dat noemen we vandaag: toeval uitsluiten. Zeg het woord "toevalskans" nog niet; dat komt in de volgende stap.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Uitleggen waarom een verschil toeval kan zijn
+- Met een schudtest de toevalskans aflezen
+- Een conclusie kiezen die klopt
+
+</Stagger>
+
+<!--
+DOELEN (0:14 tot 0:15). De doelen komen bewust na het dobbelspel: jullie hebben het idee van doel 1 al zelf gevonden.
+Waarom dit ertoe doet: een ontwerpteam beslist op zo'n test of een nieuwe versie live gaat. Wie een toevalsverschil voor winst houdt, bouwt iets om dat niets oplevert. Wie een echte winst wegstopt, laat iets liggen.
+Wat er bewust niet bij komt: formules, de woorden p-waarde en t-toets, en wanneer je meer dan twee versies vergelijkt.
+-->
+
+---
+clicks: 4
+---
+
+# Doe alsof er geen verschil is, en schud
+
+<Schudden />
+
+<!--
+UITLEG stap 1 (0:15 tot 0:19). Eén nieuw idee: de schudtest. Bedien deze slide in het venster dat de klas ziet.
+Klik 0 (voorspellen): "Dit is ons echte resultaat: A 12 van 20, B 16 van 20. B min A is +4. Is B beter?" Vraag: "Wat zouden jullie willen weten voor je het gelooft?"
+Klik 1: "Alle 40 gebruikers in één pot: 28 geslaagd, 12 mislukt. Dit is de wereld waarin A en B niet verschillen."
+Klik 2 tot 4: "Ik schud en deel de pot in twee groepen van 20. Dit is wat toeval doet." De eerste schudronde geeft al +4: precies wat we vonden, met pure toevalsverdeling.
+Zeg bij klik 4: "Drie rondes is te weinig om iets te zeggen. Dat moet de computer duizend keer doen."
+-->
+
+---
+clicks: 1
+---
+
+# Waarom doen we alle uitkomsten in één pot?
+
+<Keuze :opties="['Zo zijn beide groepen even groot', 'Zo kunnen we het totaal uitrekenen', 'Zo kiezen we de grootste groep', 'We doen alsof A en B niet verschillen']" :goed="3" />
+
+<!--
+CONTROLE 1 (0:19 tot 0:20). Wisbordjes, tegelijk omhoog. Controleert doel 1: het verschil kan er zijn zonder dat de versies verschillen.
+D is goed. A klopt niet als reden: de groepen waren al even groot.
+Wie B kiest, ziet de pot als rekenhulp: terug naar slide 9, klik 1: de pot is de wereld zonder verschil.
+Wie C kiest, snapt de test niet: er wordt niemand gekozen.
+Minder dan 80% goed: slide 9 nog eens, klik 1 en 2 samen, en vraag een leerling het in eigen woorden.
+-->
+
+---
+class: code-compact
+---
+
+# Zo schudt Python de pot duizend keer
+
+```python {all|3|4|5-6|7-8|9-10|11}
+import random
+
+pot = [1] * 28 + [0] * 12
+vaker = 0
+for ronde in range(1000):
+    random.shuffle(pot)
+    a = sum(pot[:20])
+    b = sum(pot[20:])
+    if b - a >= 4:
+        vaker = vaker + 1
+print(vaker / 1000)
+```
+
+<!--
+VOORDOEN, hardop denken (0:20 tot 0:24). De eerste regel is import random uit D1.21. Eén klik per denkstap.
+Klik 1: "28 enen en 12 nullen. Een één is een gebruiker bij wie het lukte. Dat is onze pot." Eerst noem ik de drie hulpmiddelen als cadeau: [1] * 28 is een lijst met 28 enen, sum telt de getallen in een rij op, en pot[:20] is de eerste 20 elementen, pot[20:] de rest.
+Klik 2: "Ik tel nog niets. Vaker is mijn teller: hoe vaak was toeval minstens zo groot als wat we vonden?"
+Klik 3: "Duizend keer. Elke keer: schud de pot. De lijst zelf verandert, dus geen pot = ervoor."
+Klik 4: "De eerste 20 zijn versie A, de rest versie B. Ik tel hoeveel enen elke groep heeft."
+Klik 5: "Is B min A minstens 4? Dat was ons echte verschil. Dan telt deze ronde mee."
+Klik 6: "Aan het eind deel ik door 1000. Dat is het deel van de rondes."
+Check: wie weet wat 4 hier is? Het gevonden verschil (16 min 12).
+-->
+
+---
+clicks: 1
+---
+
+# Hoe vaak haalt toeval een verschil van +4?
+
+<Schudden :start="5" />
+
+<!--
+VOORDOEN (0:24 tot 0:25). Dit is de uitvoer van de code op de vorige slide, duizend schudrondes, nu als diagram.
+Klik 0: tien rondes. "Is dit genoeg?" Nee: het diagram springt nog.
+Klik 1: duizend rondes. Het getal in het midden is hoe vaak B min A minstens +4 was: 142 van 1000, dus ongeveer 14 of 15 van elke 100 rondes (exact uitgerekend: 15,0%).
+"Dit noemen we de toevalskans: het deel van de schudrondes waarin toeval een even groot verschil geeft." In de statistiek heet dit de p-waarde; dat woord zeg ik één keer.
+Als de klas jouw eigen code draait, komt er niet precies hetzelfde getal uit: ongeveer 0,12 tot 0,18 is normaal. Dat geldt voor elke schudtest.
+-->
+
+---
+
+# Wat mag je dan zeggen?
+
+<v-clicks>
+
+- Toevalskans 5% of minder: **aangetoond**
+- Meer dan 5%: **niet aangetoond**, en dat is niet hetzelfde als gelijk
+
+</v-clicks>
+
+<div class="les-bijschrift">5% is een afspraak, geen natuurwet.</div>
+
+<!--
+UITLEG stap 2 (0:25 tot 0:27). Eén nieuw idee: wat de toevalskans toelaat.
+Klik 1: "Aangetoond: bij deze groepen is toeval een slechte verklaring. Je zegt: B scoort hoger, en dat is niet alleen toeval."
+Klik 2: "Niet aangetoond: we weten het niet. B kan beter zijn, maar de test is te klein om het te zien. Dat is iets anders dan: gelijk."
+Vergelijking: een rechter die zegt "niet bewezen" zegt niet "onschuldig".
+Bewust niet: waarom precies 5% (afspraak, het bepaalt wel hoeveel valse alarmen je krijgt; verdieping opdracht 3), en het woord "significant".
+-->
+
+---
+clicks: 1
+---
+
+# Toevalskans 15%. Welke conclusie klopt?
+
+<Keuze :opties="['Niet aangetoond dat B beter is', 'B is bewezen beter', 'A en B zijn gelijk', 'De test is mislukt']" :goed="0" />
+
+<!--
+CONTROLE 2 (0:27 tot 0:28). Controleert doel 2 en 3: de toevalskans lezen en vertalen naar een zin. Wisbordjes, tegelijk omhoog.
+A is goed. B: "bewezen" kan nooit uit een kans van 15%. C: geen bewijs van een verschil is geen bewijs van gelijkheid. D: de test is gelukt, hij laat alleen niets zien.
+Minder dan 80% goed: terug naar slide 13, klik 2, en de rechter-vergelijking.
+-->
+
+---
+clicks: 3
+---
+
+# Zelfde verschil, meer gebruikers: wat gebeurt er?
+
+<Groepsgrootte />
+
+<!--
+UITLEG stap 3 (0:28 tot 0:31). Eén nieuw idee: groepsgrootte. Bedien in het venster dat de klas ziet.
+Overal 60% tegenover 80%: hetzelfde verschil van 20 procentpunt. Voor elke rij is het getal de toevalskans (exact uitgerekend; de schudtest komt er dichtbij).
+Voorspel eerst: klik 0 laat 10 per versie zien (31%). "Wat gebeurt er bij 50 per versie?" Laat schrijven, dan klik 2. En bij 100? Dan klik 3.
+Conclusie hardop: "Het verschil is niet groter geworden. Maar toeval haalt zo'n verschil in een grote groep zelden. Meer gebruikers is geen grotere winst: het is meer zekerheid."
+Bewust niet: hoeveel gebruikers je nodig hebt (dat hangt af van de kleinste winst die je wilt zien).
+-->
+
+---
+clicks: 1
+---
+
+# 50 per versie, kans 2,4%. Welke zin klopt?
+
+<Keuze :opties="['De kans dat B beter is, is 97,6%', 'B is bewezen beter dan A', 'Toeval geeft zo\'n verschil in 2,4% van de rondes', 'Het verschil is groot, dus belangrijk']" :goed="2" />
+
+<!--
+CONTROLE 3 (0:31 tot 0:32). Controleert doel 3 en 2. Wisbordjes, tegelijk omhoog.
+C is goed. A is de bekendste fout: de toevalskans is niet de kans dat B beter is, maar hoe vaak toeval dit verschil geeft als er niets verschilt.
+B: "bewezen" is te sterk. D: aangetoond zegt niets over hoe groot of hoe belangrijk het effect is.
+Minder dan 80% goed: slide 12 en de zin "het deel van de schudrondes waarin toeval ...", laat een leerling hem herhalen.
+-->
+
+---
+clicks: 1
+---
+
+# Schrijf de conclusie in één zin
+
+40 per versie. A: 24 gelukt. B: 32 gelukt. Uitvoer van de schudtest: `0.043`
+
+<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Aangetoond: toeval geeft zo'n verschil in 4,3% van de rondes. B scoort hoger.
+
+</div>
+
+<!--
+CONTROLE 4 (0:32 tot 0:35). Schrijf en laat zien, op het wisbordje. Dit is jij doet: iedereen schrijft zelf een zin, dan kijkt de buurman mee.
+Ik loop langs en kijk of er drie dingen in staan: aangetoond of niet, het getal, en wie hoger scoort. Eerst schrijven, dan pas klikken.
+Veelgemaakt: "B is bewezen beter" (te sterk), "er is 4,3% kans dat B beter is" (verkeerd gelezen). Lees twee zinnen voor zonder naam.
+Minder dan 80% goed: nog één voorbeeld op het bord (20 per versie, uitvoer 0.12) voor het zelfstandig werken.
+-->
+
+---
+
+# Nu jij: draai de schudtest zelf
+
+- Basis: opdracht 2a, 2b en 2c
+- Verdieping: 2a en 2c, dan opdracht 3
+- Start met het bestand schudtest.py
+
+<Timer :minuten="10" />
+
+<!--
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 2 en 3 goed gingen en minstens de helft van de zinnen bij controle 4 goed was.
+Computers starten kost ongeveer 2 minuten; reken dat mee. Ik loop eerst langs de leerlingen die bij een wisbordje twijfelden.
+Basis: drie meetuitkomsten door het bestand halen en een conclusie schrijven. Verdieping: twee uitkomsten, dan zelf laten onderzoeken hoe vaak een test een vals alarm geeft.
+Wat niet af is, is huiswerk: ongeveer 10 minuten voor de basisroute, 15 voor de verdieping.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Twee gelijke knoppen: A 4 van 10, B 7 van 10. Kan dat? Waarom?
+2. De schudtest drukt 0.032 af. Wat betekent dat?
+3. 15 per versie, kans 0,18. Wat concludeer je, en wat doe je dan?
+
+<!--
+EXIT-TICKET (0:45 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Eerst 4 minuten schrijven, dan werkblad inleveren.
+Antwoord 1: ja, bij gelijke knoppen komt dat vaak voor (een verschil van 3 of meer, in welke richting dan ook, komt bij gelijke knoppen in ongeveer 1 op 4 rondes voor); dat is toeval. Doel 1.
+Antwoord 2: in 3,2% van de schudrondes was toeval minstens zo groot als het gevonden verschil; aangetoond. Doel 2.
+Antwoord 3: niet aangetoond (meer dan 5%); meer gebruikers testen. Niet: "gelijk" of "bewezen". Doel 3.
+Ik sorteer de briefjes na de les op vraag 3: dat bepaalt of ik de zin "niet aangetoond is niet gelijk" nog eens bespreek.
+-->
+
+---
+layout: end
+---
+
+# Wat als het verschil klein is, maar aangetoond?
+
+Opdracht 5 op het werkblad
+
+<!--
+AFSLUITING (0:49). Een vraag om mee te nemen: 5000 gebruikers per versie, een verschil van 2 procentpunt, aangetoond. Is het de moeite? Dat staat in opdracht 5 van het werkblad (huiswerk, verdieping). Geen belofte over de volgende les.
+-->

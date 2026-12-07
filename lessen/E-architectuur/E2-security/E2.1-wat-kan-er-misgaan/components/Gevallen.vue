@@ -22,7 +22,7 @@ interface Kaart { tekst: string; eig: Eig; laag: Laag; volg: number; leeg?: bool
 /** `volg` is de plek in het eerste, door elkaar gegooide beeld (0 tot en met 5). */
 const kaarten: Kaart[] = [
   { tekst: 'Een vinder leest de klaslijst op een usb-stick', eig: 0, laag: 2, volg: 4 },
-  { tekst: 'Op open wifi ziet een vreemde Noors sites', eig: 0, laag: 1, volg: 1 },
+  { tekst: 'Een vreemde ziet op open wifi de sites van Noor', eig: 0, laag: 1, volg: 1 },
   { tekst: 'Een 4 wordt een 8 in het cijferprogramma', eig: 1, laag: 0, volg: 3 },
   { tekst: 'Een trui kost 1 euro in plaats van 49', eig: 1, laag: 0, volg: 0 },
   { tekst: 'Na een lekkage doet de server niet meer mee', eig: 2, laag: 2, volg: 2 },
@@ -30,7 +30,7 @@ const kaarten: Kaart[] = [
   { tekst: 'Een vreemde prikt een eigen stick in de kassa', eig: 1, laag: 2, volg: 6, leeg: true },
   { tekst: 'Een pakketje wordt onderweg veranderd', eig: 1, laag: 1, volg: 7, leeg: true },
   { tekst: 'Door een fout ziet Sam andermans gegevens', eig: 0, laag: 0, volg: 8, leeg: true },
-  { tekst: 'Een fout in de app laat hem steeds vastlopen', eig: 2, laag: 0, volg: 9, leeg: true },
+  { tekst: 'Een fout laat de app steeds vastlopen', eig: 2, laag: 0, volg: 9, leeg: true },
 ]
 
 const koppen = [

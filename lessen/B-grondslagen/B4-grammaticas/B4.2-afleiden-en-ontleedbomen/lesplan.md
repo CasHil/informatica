@@ -7,12 +7,12 @@
 | **Eindtermen** | B4 (grammatica's gebruiken om talen te beschrijven) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | B4.1 Een taal met regels: wat is een grammatica? |
 | **Volgende les** | B4.3 Syntaxdiagrammen en BNF |
-| **Voorkennis** | grammatica, regel, terminal, nonterminal, startsymbool, een woord maken met regels (B4.1); een boom heeft een wortel, knopen, takken en bladeren (B2.3); een SyntaxError is een fout in de vorm (D2.2) |
+| **Voorkennis** | grammatica, regel, terminal, nonterminal, startsymbool, een woord maken met regels (B4.1); een boom heeft een wortel, knopen, kinderen, bladeren en kanten (B2.3); een SyntaxError is een fout in de vorm (D2.2) |
 
-**Aanname over B2.3.** B2.3 (Bomen) is parallel gebouwd en ik heb het niet gelezen. Ik ga ervan uit dat leerlingen de woorden wortel, knoop, tak en blad kennen en een boom kunnen lezen. Als dat niet zo is, noem ik de vier woorden bij slide 10 kort bij het wijzen.
+**Aansluiting op B2.3.** B2.3 (Bomen) gaf de woorden wortel, knoop, kind, blad en kant (soms tak). Twee verschillen met de zoekboom zeg ik hardop bij slide 5 en 10: een knoop in een ontleedboom kan drie kinderen hebben (B2.3 had er hoogstens twee), en links en rechts betekenen hier niets over groter of kleiner: de volgorde van de kinderen is de volgorde van het woord. Ik zeg "kant" of "tak", beide zijn goed.
 
 ## Leerdoelen
 
@@ -151,7 +151,7 @@ Huiswerk: havo opdracht 8 en wat nog niet af is (ongeveer 15 minuten); vwo opdra
 2. Teken de ontleedboom van 2+3. (doel 2)
 3. Heeft 3+ een boom? Leg uit. (doel 3; goed: nee, na de plus moet een SOM komen en die begint met een cijfer)
 
-Na de les sorteer ik de briefjes op vraag 1. Wie stappen overslaat of twee regels in één stap schrijft, krijgt in B4.3 bij de eerste opdracht een tabel met de regels erbij.
+Na de les sorteer ik de briefjes op vraag 1. Wie stappen overslaat of twee regels in één stap schrijft, krijgt in B4.3 niets extra's: ik geef dat briefje de volgende les terug met het goede antwoord erbij, buiten de lestijd.
 
 Slide 18 is de vooruitblik: dezelfde regels kun je ook tekenen als een route en anders opschrijven, en we kijken naar echte regels van Python. Dat is B4.3.
 
@@ -179,7 +179,7 @@ Slide 18 is de vooruitblik: dezelfde regels kun je ook tekenen als een route en 
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket, scrappapier voor slide 4.
 - Een computer met Python voor slide 13 (de klas ziet het scherm van de docent) en voor opdracht 8.
-- Slide 13 gebruikt `ast.dump(..., indent=2)`; `indent` bestaat vanaf Python 3.9. De uitvoer is gecontroleerd met Python 3.13; in andere versies kan de weergave van namen als `Constant(value=2)` licht verschillen (nakijken).
+- Slide 13 gebruikt `ast.dump(..., indent=2)`; `indent` bestaat vanaf Python 3.9. De uitvoer is gecontroleerd met Python 3.13; in andere versies kan de weergave van namen als `Constant(value=2)` licht verschillen (niet op andere versies gecontroleerd). Een fout `invalid syntax` voor `*4+5` is gecontroleerd met 3.13.
 - De foutmelding bij `*4+5` is `invalid syntax` in Python 3.11 en nieuwer; die van `4**5` bestaat niet, want dat is geldig.
 - Slide 10 is een component met één klik per stap (`Ontleedboom`) en werkt bij vooruit, terug en springen.
 - De Rekentaal rekent in deze les nooit met aftrekken of delen. Aftrekken staat alleen in vwo opdracht 6, om te laten zien wat dubbelzinnig is.

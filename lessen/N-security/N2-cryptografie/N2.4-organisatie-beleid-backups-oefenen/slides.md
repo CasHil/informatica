@@ -1,0 +1,363 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "N2.4 Organisatie: beleid, back-ups en oefenen"
+info: Informatica havo/vwo, keuzethema N Security, subdomein N2 Maatregelen.
+layout: cover
+transition: fade
+---
+
+# Als het misgaat
+
+Beleid, back-ups en oefenen
+
+<!--
+Les N2.4. Vorige les: N2.3 (bewijzen wie je bent). Volgende les: N2.5 (eindopdracht).
+Klaarleggen: wisbordjes en stiften, werkblad N2.4 (één per leerling), exit-tickets.
+-->
+
+---
+clicks: 1
+---
+
+# Een back-up: wat doet hij?
+
+<Keuze :opties="['Hij voorkomt de bedreiging', 'Hij herstelt na de schade', 'Hij houdt aanvallers buiten', 'Hij versleutelt het bericht']" :goed="1" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). CONTROLE 1. Ophalen uit E2.3: de back-up als enige maatregel die herstelt, niet voorkomt. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed: B. Updates voorkomen, een firewall houdt buiten, een back-up herstelt.
+Wie A kiest, denkt dat een back-up een fout wegneemt. Wie C kiest, verwart hem met een firewall. Wie D kiest, verwart hem met versleuteling (N2.2).
+Minder dan 80% goed: de drie woorden voorkomen, buiten houden, herstellen op het bord en elk met een voorbeeld uit E2.3.
+Overgang: "Een back-up herstelt. Maar herstelt hij ook echt? Dat gaan we zelf uitzoeken."
+-->
+
+---
+layout: statement
+build: lines
+clicks: 1
+---
+
+# Studio Lente heeft alle foto's op één laptop
+
+Vier opzetten, vijf rampen. Welke opzet overleeft welke ramp?
+
+<!--
+ONTDEKKEN (0:03 tot 0:05). Studio Lente is een verzonnen fotostudio van één fotograaf. Alle foto's staan op één laptop. Er zijn vier manieren om dat te beschermen (komt op de volgende slide).
+Het activum zijn de foto's, elke ramp is een bedreiging (N1.1). Zeg: "Ik laat zo vier opzetten zien en vijf rampen. Bij elke ramp schrijf je op je wisbordje de nummers van de opzetten die de foto's behouden." Dat is voorspellen. Geen aanval wordt uitgevoerd: het zijn verzonnen rampen op papier.
+-->
+
+---
+clicks: 5
+---
+
+# Welke opzet overleeft welke ramp?
+
+<BackupRamp />
+
+<!--
+ONTDEKKEN (0:05 tot 0:10). Klik 0: de vier opzetten. Laat de klas ze lezen: wat is opzet 2 precies (een vrijdagse kopie, in de tas, aangesloten)? Opzet 3: een cloudmap die alles bijwerkt (synchroniseren). Opzet 4: schijf thuis en een schijf bij familie.
+Per klik een ramp: eerst iedereen de nummers op het bordje (10 seconden), op mijn teken omhoog, dan klikken.
+Klik 1, tas gestolen: 3 en 4 blijven (2 ligt in dezelfde tas). Klik 2, opslag defect: 2, 3 en 4. Klik 3, map gewist en een week niets gemerkt: 2 en 4 (versies van vorige vrijdag); 3 niet, want de cloudmap heeft het wissen meegenomen. Klik 4, ransomware: alleen 4 (de schijf van opzet 2 is aangesloten en dus ook versleuteld; opzet 3 synchroniseert de versleutelde bestanden). Klik 5, brand: 3 en 4.
+Eindstand: 0, 2, 3 en 5 van 5. Vraag: "Wat heeft opzet 4 wat de andere niet hebben?" Laat het patroon komen: meer kopieën, een andere plek, een kopie die niet meeverandert. Geen namen nog.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Kopieën, andere plek, en één die <Marker>niet meeverandert</Marker>
+
+<!--
+ONTDEKKEN (0:10 tot 0:11). De ontdekking in één zin. Een leerling zegt hem in eigen woorden. Nu krijgt het een naam: de 3-2-1-regel (volgende stappen).
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Een back-upopzet beoordelen en verbeteren
+- Dataverlies en hersteltijd uitrekenen
+- Een organisatorische maatregel kiezen en verantwoorden
+
+</Stagger>
+
+<!--
+DOELEN (0:11 tot 0:12). Na de ontdekking: de klas heeft het patroon net zelf gezien.
+Waarom dit ertoe doet: techniek alleen is niet genoeg. Wat een organisatie vooraf afspreekt, bewaart en oefent, bepaalt hoe erg het wordt als het misgaat. In de eindopdracht (N2.5) adviseer je ook over dit soort maatregelen.
+-->
+
+---
+clicks: 4
+---
+
+# De 3-2-1-regel, plus één die niet meeverandert
+
+<div v-click class="les-stap">
+
+**3 kopieën.** Het origineel en twee back-ups.
+
+</div>
+
+<div v-click class="les-stap">
+
+**2 soorten opslag.** Bijvoorbeeld schijf en cloud: een fout in één soort treft niet alles.
+
+</div>
+
+<div v-click class="les-stap">
+
+**1 op een andere plek.** Brand en diefstal raken één plek.
+
+</div>
+
+<div v-click class="les-stap">
+
+**1 die niet meeverandert.** Offline, of met oude versies. Synchroniseren is geen back-up.
+
+</div>
+
+<style>
+.les-stap { margin: 0 0 8px; font-size: 24px; }
+.les-stap p { margin: 2px 0; }
+</style>
+
+<!--
+UITLEG stap 1 (0:12 tot 0:14). Eén klik per regel. Ik koppel elke regel aan een ramp van de vorige slide: 3 kopieën (opzet 1 had er één), 2 soorten (een fout in de opslag), 1 elders (tas en brand), 1 die niet meeverandert (wissen na een week en ransomware).
+Zeg: "De 3-2-1-regel is een bekende vuistregel. De vierde regel is wat opzet 3 miste: een cloudmap die alles bijwerkt, werkt ook je ongelukken en je ransomware bij. Synchroniseren is geen back-up."
+Eerlijk: sommige diensten hebben een prullenbak of versies voor een tijd. Dat kan helpen; controleer wat je dienst bewaart en hoelang (nakijken per dienst).
+-->
+
+---
+clicks: 1
+---
+
+# De cloudmap synchroniseert alles. Is dat een back-up?
+
+<Keuze :opties="['Ja, het is een kopie elders', 'Ja, want de cloud is altijd veilig', 'Nee, want de cloud kopieert niets', 'Nee, een gewiste of versleutelde map wordt ook bijgewerkt']" :goed="3" />
+
+<!--
+CONTROLE 2 (0:14 tot 0:15). Doel 1. Wisbordjes, tegelijk omhoog.
+Goed: D. De wijziging gaat mee; er is geen oude versie.
+Wie A kiest, ziet alleen de plek. Wie B kiest, verwart de plek van de opslag met het kunnen terugdraaien. Wie C kiest, begrijpt niet wat synchroniseren is.
+Minder dan 80% goed: slide 4, klik 3 en klik 4 naast elkaar: wat gebeurde er met opzet 3?
+-->
+
+---
+clicks: 4
+---
+
+# Hoeveel werk raak je kwijt?
+
+<Tijdlijn />
+
+<!--
+UITLEG stap 2 (0:15 tot 0:19). Eén klik per stap. Eerst voorspellen.
+Klik 0: "Elke nacht om 02:00 een back-up."
+Klik 1: "Om 16:00 valt het systeem uit." Voorspel: "Hoeveel uur werk van die dag ben je kwijt?"
+Klik 2: "Van 02:00 tot 16:00: 14 uur. Dat is het dataverlies: het werk sinds de laatste back-up. Het is hoogstens zo groot als de tijd tussen twee back-ups."
+Klik 3: "Het terugzetten kost 4 uur. Dat is de hersteltijd: zo lang ligt het stil."
+Klik 4: "Een back-up elk uur: hoogstens 1 uur kwijt. Maar het kost meer opslag en rekentijd. Je kiest dus het schema met de organisatie: wat mag je kwijt, hoe lang mag het stil?" Vakwoorden (alleen noemen): RPO voor het dataverlies, RTO voor de hersteltijd.
+Dan de herstelproef, hardop: "Een back-up die je nooit hebt teruggezet, is een hoop. Pas als je het hebt geprobeerd weet je of het werkt, en hoe lang het duurt. Dat noemen we een herstelproef."
+-->
+
+---
+clicks: 1
+---
+
+# Back-up om 02:00, storing om 16:00. Hoeveel uur kwijt?
+
+<Keuze :opties="['2 uur', '14 uur', '16 uur', '24 uur']" :goed="1" />
+
+<!--
+CONTROLE 3 (0:19 tot 0:21). Doel 2. Wisbordjes, tegelijk omhoog.
+Goed: B. 16 min 2 is 14 uur.
+Wie A kiest, rekent van 14:00. Wie C kiest, rekent vanaf 00:00. Wie D kiest, neemt de hele dag.
+Minder dan 80% goed: nog één voorbeeld op het bord: back-up om 22:00, storing om 03:00 (dat is 5 uur, over middernacht).
+-->
+
+---
+clicks: 4
+---
+
+# Wie mag wat? Alleen wat je nodig hebt
+
+<Rechten />
+
+<!--
+UITLEG stap 3 (0:21 tot 0:25). Eén klik per stap. Eerst voorspellen bij klik 0: "Iedereen mag alles. Het account van de stagiair wordt gehackt. Hoeveel mappen ziet de aanvaller?"
+Klik 1: "Zes van zes: een gehackt account is net zo machtig als de persoon, en iedereen kan alles."
+Klik 2: "Minste rechten: elke persoon krijgt alleen wat hij nodig heeft. De stagiair alleen de planning, de assistent drie mappen."
+Klik 3: "Dezelfde hack. Nu ziet de aanvaller één van zes. Het gevolg is kleiner geworden, de kans niet. Van de vier keuzes uit N1.5 is dit verkleinen: risico is kans maal gevolg, dus het risico daalt."
+Klik 4: "Zo'n regel schrijf je op: beleid. Een goede regel zegt wie, wat en wanneer: wie geeft rechten, welke rechten krijgt een nieuw account, en wanneer kijk je erna. Beleid is een afspraak tussen mensen."
+Zeg erbij: techniek (een wachtwoordkluis, een tweede stap) kan niet bepalen wie wat zou mogen. Dat doet de organisatie.
+-->
+
+---
+clicks: 1
+---
+
+# Account van een stagiair gehackt. Welke maatregel helpt?
+
+<Keuze :opties="['Een langer wachtwoord voor de eigenaar', 'Elke maand een nieuwe stagiair', 'De stagiair krijgt alleen de rechten die hij nodig heeft', 'Alle mappen delen']" :goed="2" />
+
+<!--
+CONTROLE 4 (0:25 tot 0:27). Doel 3. Wisbordjes, tegelijk omhoog.
+Goed: C. Minste rechten maakt het gevolg kleiner. Na het antwoord: "Welke van de vier keuzes uit N1.5 is dit?" (verkleinen).
+Wie A kiest, beschermt een ander account. Wie B kiest, verandert niets aan de rechten. Wie D kiest, maakt het erger.
+Minder dan 80% goed: slide 11 terug naar klik 1 en klik 3 naast elkaar.
+-->
+
+---
+clicks: 4
+---
+
+# Ik kies een back-upschema voor Webwinkel Bloem
+
+<div v-click class="les-stap">
+
+**1. Wat mag ik kwijt?** 12 bestellingen per uur. 14 uur is 168 bestellingen, 5040 euro.
+
+</div>
+
+<div v-click class="les-stap">
+
+**2. Hoe lang mag het stil?** Hoogstens 2 uur. Dat kost 720 euro omzet.
+
+</div>
+
+<div v-click class="les-stap">
+
+**3. Wat kost het?** Elk uur een back-up: 50 euro per maand extra.
+
+</div>
+
+<div v-click class="les-stap">
+
+**4. Keuze en grens.** Elk uur, plus een kopie offline. Grens: nooit teruggezet, dan weet ik niets.
+
+</div>
+
+<style>
+.les-stap { margin: 0 0 8px; font-size: 24px; }
+.les-stap p { margin: 2px 0; }
+</style>
+
+<!--
+VOORDOEN (0:27 tot 0:30). Eén klik per denkstap, steeds dezelfde vier vragen. Webwinkel Bloem is verzonnen: overdag open van 08:00 tot 22:00, gemiddeld 12 bestellingen per uur, ongeveer 30 euro per bestelling. Nu een back-up per nacht.
+Klik 1: "Eerst: wat mag ik kwijt? In het slechtste geval valt het uit vlak voor sluiting. Dan ben ik 14 uur open geweest sinds de back-up: 14 keer 12 is 168 bestellingen. Keer 30 euro: 5040 euro."
+Klik 2: "Hoe lang mag het stil? Elk uur stil is 12 bestellingen, 360 euro. Twee uur is 720 euro. Dat is mijn grens voor de hersteltijd."
+Klik 3: "Wat kost het? Elk uur een back-up kost 50 euro per maand extra, dat is 600 euro per jaar."
+Klik 4: "Keuze: elk uur een back-up van de bestellingen. Dan is het slechtste geval 1 uur, 12 bestellingen, 360 euro. Dat scheelt 4680 euro per storing. Ook een kopie op een andere plek, en offline (3-2-1). En de grens: ik heb nog nooit teruggezet. Zonder herstelproef weet ik niet of het 2 uur kost."
+Zeg erbij: "Wat mag ik kwijt, hoe lang mag het stil, wat kost het, wat is de grens. Die vier vragen gebruiken jullie zo zelf."
+-->
+
+---
+clicks: 2
+---
+
+# Zaterdag 08:00: alle bestanden zijn onleesbaar
+
+Wat doe je? Zet de handelingen in de goede volgorde.
+
+<div v-click class="les-stap">
+
+**A** Computers loskoppelen van het netwerk. **B** Losgeld betalen. **C** De eigenaar en de beheerder bellen. **D** Op een schone computer herstellen uit de offline back-up. **E** Wachtwoorden wijzigen. **F** Klanten informeren.
+
+</div>
+
+<div v-click class="les-stap">
+
+**Het draaiboek:** A, C, D, E, F. Nooit B.
+
+</div>
+
+<style>
+.les-stap { margin: 0 0 8px; font-size: 24px; }
+</style>
+
+<!--
+BEGELEIDE INOEFENING, ik doe en wij doen (0:30 tot 0:33). Ik doe de eerste handeling voor: "Wat verspreidt zich? De versleuteling gaat over het netwerk. Dus eerst loskoppelen, A. Dat stopt de schade."
+Wij doen: de klas zet de rest in volgorde, in tweetallen, 1 minuut op het wisbordje: B hoort er niet in. Klik 1 toont de handelingen, klik 2 het draaiboek. Daarna vraag ik "Waarom C na A?" (eerst stoppen, dan beslissen met mensen die er verstand van hebben), "Waarom D voor E?" (schone computer, anders ziet de aanvaller het nieuwe wachtwoord), "Waarom nooit B?" (geen garantie dat je de bestanden terugkrijgt; je betaalt de aanvaller; de aanvaller komt terug). Bij persoonsgegevens (klantlijst) is melden bij de toezichthouder binnen 72 uur verplicht (AVG, nakijken: ap.nl).
+Dit is geen aanval en geen echte situatie: een oefening op papier.
+-->
+
+---
+clicks: 1
+---
+
+# Een draaiboek dat nooit is geoefend. Wat gaat er mis?
+
+Noem één ding. Schrijf het op je wisbordje.
+
+<div v-click class="les-stap">
+
+Bijvoorbeeld: het telefoonnummer klopt niet. De back-up blijkt niet terug te zetten. Niemand weet wie beslist.
+
+</div>
+
+<style>
+.les-stap { margin: 0 0 8px; font-size: 24px; }
+</style>
+
+<!--
+BEGELEIDE INOEFENING, jij doet, CONTROLE 5 (0:33 tot 0:35). Schrijf-en-toon: iedereen schrijft één ding op, op mijn teken tegelijk omhoog. Doel 3.
+Goed: elk antwoord dat iets noemt wat pas blijkt als je het doet: een nummer dat verouderd is, een back-up die niet terug te zetten is, onduidelijke rollen, een wachtwoord dat op de kapotte computer ligt, een herstel dat veel langer duurt dan gedacht.
+Wie "niets, het is een goed plan" schrijft: het plan is op papier; pas een oefening laat zien wat ontbreekt. Wie iets vaags schrijft ("het gaat fout"): vraag "wat precies?".
+Daarom oefen je: een kleine oefening (alleen met papier, of een herstelproef) kost een uur en laat zien wat het echte moment minder kostbaar maakt.
+Minder dan 80% goed: nog één voorbeeld: een brandoefening op school. Wat leer je daarvan?
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Opdracht 2 en 3: opzetten en rekenen
+- Havo: opdracht 4a en 4b
+- Vwo: opdracht 2d en 3c
+- Opdracht 2c, 4c en 5: huiswerk
+
+<Timer :minuten="10" />
+
+<!--
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 4 en 5 goed gingen. Anders eerst een voorbeeld samen en korter werken.
+De eerste minuut gaat op aan opstarten. Havo: opdracht 2a en 2b (3 minuten), 3a en 3b (3 minuten), 4a en 4b (3 minuten). Vwo: 2a en 2b (3 minuten), 2d (2 minuten), 3a en 3b (2 minuten), het begin van 3c (2 minuten); 4a en 4b thuis.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Klaar: opdracht 6. Geen computer nodig in de les.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+Back-up 22:00. Storing 03:00. Herstel 3 uur, 100 euro per uur.
+
+1. Waarom is synchroniseren geen back-up?
+2. Wat is het dataverlies? Wat kost het stilliggen?
+3. Noem een organisatorische maatregel en zijn nut
+4. Wat snap je nog niet?
+
+<!--
+EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+1. Doel 1: een wijziging of versleuteling wordt ook bijgewerkt; er is geen oude versie.
+2. Doel 2: 5 uur dataverlies (van 22:00 tot 03:00 over middernacht) en 3 uur stil maal 100 euro is 300 euro.
+3. Doel 3: bijvoorbeeld minste rechten (verkleint het gevolg van een gehackt account), een draaiboek (iedereen weet wat te doen) of een herstelproef. Wat hij doet wat techniek niet doet: afspraken vastleggen en vooraf testen.
+Ik sorteer de briefjes na de les op vraag 2. Bij veel foute antwoorden begin ik N2.5 met één voorbeeld op het bord.
+-->
+
+---
+layout: end
+---
+
+# Nu ga jij adviseren
+
+Volgende les: de eindopdracht
+
+<!--
+AFSLUITING (0:49 tot 0:50). Vooruitblik op N2.5. Je kent nu technische en organisatorische maatregelen. In de eindopdracht kies je er een passend pakket voor een echte toepassing en leg je uit waarom.
+-->

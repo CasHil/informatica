@@ -7,12 +7,12 @@
 | **Eindtermen** | C4 (standaardrepresentaties van getallen en media gebruiken en aan elkaar relateren) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | C4.7 Compressie: kleiner zonder verlies, en met |
 | **Volgende les** | C5.1 Tabellen en hun verbanden |
 | **Voorkennis** | bit, byte en `2 ** n` (C4.1), een letter als nummer in een byte, bijvoorbeeld A is 65 (C4.4), de vraag "wat als er een bit omvalt?" waarmee C4.7 sluit |
 
-Aanname over de buren: ik neem aan dat C4.4 de ASCII-code laat zien met A is 65, en dat C4.7 eindigt met de vraag "wat als er een bit omvalt?" (zo staat het op de laatste slide van C4.7). Ik neem aan dat C5.1 niets van deze les nodig heeft; ik geef C5.1 geen slot in deze les. Wat de les niet behandelt: de Hamming-code (alleen het idee dat het kan, en de kosten in vwo-opdracht 5), CRC en hashes, controlegetallen met modulo 11 (zoals het oude ISBN-10), en het bankrekening- of burgerservicenummer. Alle nummers in deze les zijn verzonnen.
+Aanname over de buren: ik neem aan dat C4.4 de ASCII-code laat zien met A is 65, en dat C4.7 eindigt met de vraag "wat als er een bit omvalt?" (zo staat het op de laatste slide van C4.7). Ik neem aan dat C5.1 niets van deze les nodig heeft; ik geef C5.1 geen slot in deze les. Wat de les niet behandelt: de Hamming-code (alleen het idee dat het kan, en de kosten in vwo-opdracht 5), CRC en hashes, controlegetallen met modulo 11 (zoals het oude ISBN-10), en het bankrekening- of burgerservicenummer. Alle nummers in deze les zijn verzonnen, behalve het voorbeeld-ISBN in vwo-opdracht 4c (uit de officiële rekenvoorbeelden, zie Materiaal).
 
 ## Leerdoelen
 
@@ -41,14 +41,14 @@ De doelen komen op slide 7, na de kaartentruc. Dat is een bewuste keuze: de leer
 | 0:21 | Controle 3 en 4 | 12, 13 | Twee wisbordvragen | Schrijft een letter, steekt op |
 | 0:23 | Uitleg stap 3 | 14, 15 | Vraag aan de klas, dan het controlegetal | Voorspelt, rekent mee |
 | 0:27 | Controle 5 en 6 | 16, 17 | Twee wisbordvragen | Rekent zelf, schrijft een letter |
-| 0:29 | Begeleide inoefening | 18 | Eerste nummer voor, tweede samen, derde alleen | Werkblad opdracht 3a |
-| 0:34 | Zelfstandig werken | 19 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
+| 0:30 | Begeleide inoefening | 18 | Eerste nummer voor, tweede samen, derde alleen | Werkblad opdracht 3a |
+| 0:35 | Zelfstandig werken | 19 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:45 | Afsluiting | 20 | Deelt het exit-ticket uit | Vult briefje in |
 | 0:49 | Vooruitblik | 21 | Zegt wat fouten vangen kost | Luistert |
 
-Tijdsom: 3 + 4 + 3 + 1 + 1 + 4 + 2 + 3 + 2 + 4 + 2 + 5 + 11 + 4 + 1 = 50 minuten.
+Tijdsom: 3 + 4 + 3 + 1 + 1 + 4 + 2 + 3 + 2 + 4 + 3 + 5 + 10 + 4 + 1 = 50 minuten.
 
-Loopt de les uit: sla de tweede helft van slide 8 (klik 4 en 5, de twee fouten) over en haal het uit controle 2; breng dat terug in het exit-ticket. Kort het zelfstandig werken in tot 8 minuten. Sla het exit-ticket nooit over.
+Loopt de les uit: laat slide 14 (de voorspelling over de kassa) vervallen en ga direct naar slide 15, en doe op slide 18 alleen nummer 1 en 3. Kort het zelfstandig werken in tot 8 minuten. Controle 2 (de grens van pariteit) sla ik niet over: het is de enige controle op het tweede deel van doel 1. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -124,14 +124,14 @@ Wat de foute antwoorden betekenen:
 - Moment 2, antwoord A: denkt dat de som alles ziet. Antwoord C: verwart dit met één fout. Antwoord D: denkt dat het van de soort fout afhangt, maar een 1 die 0 wordt en een 0 die 1 wordt heffen elkaar op.
 - Moment 3, antwoord B: verwisselt rij en kolom. Antwoord C: neemt twee keer dezelfde plek. Antwoord A: ziet niet dat de twee samen de plek aanwijzen.
 - Moment 4, antwoord A: denkt dat even even blijft, maar dat geldt alleen voor het totaal. Antwoord B: ziet één fout. Antwoord D: vergeet de kolommen.
-- Moment 5, antwoord A (7): rondt 97 af naar beneden, naar 90. Antwoord B (9) en C (0): telfout in de producten of een gewicht verkeerd.
+- Moment 5, antwoord A (7): rondt 97 af naar beneden, naar 90 (en neemt dan 97 min 90). Antwoord B (9) en C (0): telfout in de producten of een gewicht verkeerd.
 - Moment 6, antwoord A of D: denkt dat de som gelijk blijft omdat alle cijfers er nog zijn. De gewichten 1 en 3 laten de plek meetellen. Antwoord C: denkt dat alleen een apparaat het kan zien.
 
-**Begeleide inoefening (slide 18, 5 minuten), werkblad opdracht 3a.** Ik doe nummer 1 voor (200123456789, producten 2, 0, 0, 3, 2, 9, 4, 15, 6, 21, 8, 27, som 97, controlegetal 3), we doen nummer 2 samen (200472015836, som 80, controlegetal 0, let op dat het controlegetal 0 is als de som al een tiental is) en nummer 3 doet iedereen alleen op het wisbordje (200264810739, som 88, controlegetal 2).
+**Begeleide inoefening (slide 18, 5 minuten), werkblad opdracht 3a.** De drie nummers zijn die van werkblad opdracht 3a. Ik doe nummer 1 voor (200319758264, producten 2, 0, 0, 9, 1, 27, 7, 15, 8, 6, 6, 12, som 93, controlegetal 7), we doen nummer 2 samen (200651730482, som 70, controlegetal 0, let op dat het controlegetal 0 is als de som al een tiental is) en nummer 3 doet iedereen alleen op het wisbordje (200906417352, som 81, controlegetal 9). Moment 5 had een ander nummer (200123456789), zodat dit echt nieuw is.
 
 ## Zelfstandig werken
 
-**Slide 19, 11 minuten.** Alleen starten als moment 3, 5 en 6 goed gingen. Anders eerst opdracht 2a klassikaal en het zelfstandig werken inkorten tot 8 minuten.
+**Slide 19, 10 minuten.** Alleen starten als moment 3, 5 en 6 goed gingen. Anders eerst opdracht 2a klassikaal en het zelfstandig werken inkorten tot 8 minuten.
 
 Budget per opdracht (alles op papier, de computer opstarten zou al 3 minuten kosten):
 
@@ -140,15 +140,16 @@ Budget per opdracht (alles op papier, de computer opstarten zou al 3 minuten kos
 | 1 | Pariteitsbit berekenen en controleren (a tot en met d) | 3 | wie moment 1 lastig vond | overslaan |
 | 2a, 2b | Een fout zoeken en herstellen in een rooster | 4 | in de les | huiswerk |
 | 2c | Twee fouten in één rij: wat zie je? | 2 | in de les | in de les |
-| 3a | Controlegetal van drie nummers | 3 | in de les (3a is al begeleid) | in de les (3b en 3c) |
-| 3b, 3c | Nummers controleren, een typfout opsporen | 4 | in de les | in de les |
-| 4 | Welke fouten vangt het controlegetal wel en niet | 6 | extra | in de les |
+| 3a | Controlegetal van drie nummers | 0 | al gedaan in de begeleide inoefening | al gedaan in de begeleide inoefening |
+| 3b, 3c | Nummers controleren, een typfout opsporen | 4 (vwo 3) | in de les | in de les |
+| 4a, 4b | Welke fouten vangt het controlegetal wel en niet | 5 | extra | in de les |
+| 4c | ISBN-13 uitrekenen | 2 | extra | huiswerk |
 | 5 | Wat kost het om fouten te vangen | 6 | extra | huiswerk |
 | 6 | Python: pariteit en controlegetal | 15 | extra | extra |
 
-Totaal in de les: havo 4 + 2 + 4 = 10 minuten, plus 3a gedaan tijdens de begeleide inoefening. Vwo 3b en 3c (3 minuten), 2c (2 minuten), 4 (6 minuten): 11 minuten. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Totaal in de les: havo 2a en 2b (4), 2c (2), 3b en 3c (4) = 10 minuten, plus 3a gedaan tijdens de begeleide inoefening. Vwo 3b en 3c (3), 2c (2), 4a en 4b (5) = 10 minuten. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 
-Huiswerk, ongeveer 12 minuten havo (rest van 2 en 3) en 20 minuten vwo (opdracht 2a, 2b en 5). Opdracht 6 is extra voor wie een computer heeft.
+Huiswerk, ongeveer 12 minuten havo (wat van opdracht 2 en 3 nog niet af is) en 15 minuten vwo (opdracht 2a, 2b, 4c en 5). Opdracht 6 is extra voor wie een computer heeft.
 
 ## Afsluiting (exit-ticket)
 
@@ -178,7 +179,7 @@ Slide 21 is de vooruitblik (1 minuut): fouten vangen kost bits. Eén extra bit o
 | Een pariteitsbit herstelt de fout | Zegt "dan draai je het bit om" bij één rij | Slide 8, klik 4: hij weet niet welk bit |
 | Even pariteit betekent dat de pariteitsbit 0 is | Schrijft altijd 0 erbij | Slide 8, klik 2: bij vijf enen is het bit 1, het gaat om het totaal |
 | Het controlegetal is een gewone som van de cijfers | Laat de gewichten weg | Slide 17: bij verwisselen blijft de gewone som gelijk, maar de gewogen som niet |
-| Het controlegetal 0 mag niet | Schrijft 10 | Slide 18: bij een som van 80 is het controlegetal 0 |
+| Het controlegetal 0 mag niet | Schrijft 10 | Slide 18, nummer 2: bij een som van 70 is het controlegetal 0 |
 | Twee fouten herstel je met pariteit in twee richtingen | Antwoord B bij moment 4 | Slide 13: vier kruispunten, welke twee? |
 
 ## Materiaal

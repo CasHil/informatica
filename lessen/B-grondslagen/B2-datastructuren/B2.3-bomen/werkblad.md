@@ -73,7 +73,7 @@ Hoeveel knopen bekijk je nu hoogstens bij het zoeken?
 
 **b.** Hoeveel knopen bekijk je om 70 te vinden? En in de boom van opdracht 1?
 
-**c.** Tel het aantal stappen om alle zeven getallen in te voegen: eerst in de volgorde van opdracht 1, dan van klein naar groot. Noteer per getal het aantal stappen.
+**c.** (huiswerk) Tel het aantal stappen om alle zeven getallen in te voegen: eerst in de volgorde van opdracht 1, dan van klein naar groot. Noteer per getal het aantal stappen.
 
 | getal | stappen, volgorde van opdracht 1 | stappen, klein naar groot |
 | --- | --- | --- |
@@ -88,7 +88,7 @@ Hoeveel knopen bekijk je nu hoogstens bij het zoeken?
 
 **d.** Waar lijkt de boom van onderdeel a op uit B2.1?
 
-**e.** Hoe moet je de zeven getallen invoegen zodat de boom in balans is? Welke binaire zoekregel uit B1.3 herken je?
+**e.** (huiswerk) Hoe moet je de zeven getallen invoegen zodat de boom in balans is? Welke binaire zoekregel uit B1.3 herken je?
 
 ## Opdracht 5: lijst, boom in balans of scheef? (huiswerk)
 
@@ -147,7 +147,7 @@ def zoek(boom, doel):
 3. `boom["rechts"]["links"]["waarde"]`
 4. `boom["links"]["rechts"]["waarde"]`
 
-**c.** (vwo) Maak `invoegen(boom, getal)` af: een functie die een nieuw getal op de goede plek in de boom zet. Gelijke getallen mogen naar rechts. Gebruik `maak` om de nieuwe knoop te maken. Schrijf het in de les op papier. `knoop["links"] is None` betekent: er is links geen kind.
+**c.** (vwo) Maak `invoegen(boom, getal)` af: een functie die een nieuw getal op de goede plek in de boom zet. Gelijke getallen mogen naar rechts. Gebruik `maak` om de nieuwe knoop te maken. Schrijf de drie regels in de les op papier. `knoop["links"] is None` betekent: er is links geen kind.
 
 ```python
 def invoegen(boom, getal):
@@ -161,8 +161,14 @@ def invoegen(boom, getal):
             else:
                 knoop = knoop["links"]
         else:
-            ...
+            if knoop["rechts"] is None:
+                ...
+                klaar = True
+            else:
+                knoop = ...
 ```
+
+Op de puntjes schrijf je zelf de regel.
 
 Thuis testen: `invoegen(boom, 45)` en daarna `zoek(boom, 45)`. Wat is nu `boom["rechts"]["links"]["links"]["waarde"]`?
 

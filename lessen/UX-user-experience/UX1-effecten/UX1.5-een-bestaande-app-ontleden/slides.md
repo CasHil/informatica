@@ -1,0 +1,281 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "UX1.5 Een bestaande app ontleden"
+info: Informatica havo/vwo, keuzethema User experience, subdomein UX1 Effecten.
+layout: cover
+transition: fade
+---
+
+# Alles op een scherm is een keuze
+
+Een bestaande app ontleden
+
+<!--
+Les UX1.5. Vorige les: misleidend ontwerp herkennen (UX1.4). Dit is de laatste les van UX1 voor havo; het thema gaat daarna over zelf ontwerpen (UX2). Vwo doet later nog UX1.6.
+Klaarleggen: wisbordjes en stiften, werkblad UX1.5 (één per leerling), exit-tickets.
+Alle apps in deze les zijn verzonnen: Flitsfilm (filmpjes) en Stapjes (wandelen).
+-->
+
+---
+clicks: 1
+---
+
+# Een scherm zegt "Nog 1 kamer!" en dat klopt niet. Welke soort?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Druk', 'Moeite', 'Verstopt', 'Eerlijk']" :goed="0" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit UX1.4: de drie soorten misleidend ontwerp.
+Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken. Goed: A (druk, effect voelen).
+Wie B kiest: moeite gaat over hoe lastig iets is; hier is het een getal. Wie C kiest: het staat er juist heel zichtbaar. Wie D kiest: het klopt niet, dus niet eerlijk.
+Brug: "Vorige les zochten we ontwerp dat tegen je werkt. Vandaag gaan we alle ontwerpkeuzes zoeken, ook de gewone."
+-->
+
+---
+
+# Hoeveel ontwerpkeuzes tel je hier?
+
+<Ontleedscherm :zonder="true" />
+
+<!--
+ONTDEKKEN (0:03 tot 0:05). Flitsfilm is een verzonnen app met korte filmpjes. Dit is het beginscherm.
+Eén minuut in stilte: schrijf op je wisbordje het aantal ontwerpkeuzes dat je telt. Een keuze is iets wat een ontwerper heeft besloten.
+Iedereen steekt tegelijk op. Ik turf op het bord en zeg niet wat goed is. Ik vraag één leerling om één keuze te noemen.
+-->
+
+---
+clicks: 8
+---
+
+# Dit zijn er acht, en twee zie je niet
+
+<Ontleedscherm />
+
+<!--
+ONTDEKKEN (0:05 tot 0:09). Eén klik per keuze. De klas zegt eerst of ze hem hadden.
+Bij klik 1 tot en met 6: dit zijn dingen die er staan. Bij klik 7 en 8: dingen die er juist niet staan (geen klok, geen einde). Vraag bij klik 7: "Hoe weet je hoe lang je al kijkt?" Bij klik 8: "Wanneer houdt Flitsfilm vanzelf op?"
+Telling op het bord: hoeveel hadden er 6 of meer? Wie wel alle zes die er staan vond maar niet de twee die ontbreken: dat is de ontdekking.
+Ik noem nog geen effecten; dat komt na de volgende slide.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Alles op een scherm is een <Marker>keuze</Marker>
+
+<!--
+ONTDEKKEN (0:09 tot 0:10). De ontdekking in één zin, net door de klas gevonden: ook wat er niet staat, is een keuze.
+Verbind met UX1.4: bij misleidend ontwerp zat er een reden achter. Dat geldt voor alle keuzes, ook de gewone. Vandaag leer je ze lezen.
+-->
+
+---
+clicks: 1
+---
+
+# Er staat geen klok. Is dat een ontwerpkeuze?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Nee, wat er niet staat, is geen keuze', 'Ja, ook weglaten is een keuze', 'Alleen als de ontwerper het wist', 'Alleen bij een betaalde app']" :goed="1" />
+
+<!--
+CONTROLE 1 (0:10 tot 0:12). Wisbordjes, tegelijk omhoog. Goed: B.
+Wie A kiest, ziet alleen wat er staat: terug naar slide 4, klik 7 en 8. Wie C kiest: of de ontwerper het wist, doet er niet toe, het scherm doet iets met je. Wie D kiest: het gaat om elke app, betaald of niet.
+Minder dan 80% goed: nog één voorbeeld: een spelletjesapp waarin je nooit een einde van een level ziet.
+-->
+
+---
+clicks: 3
+---
+
+# Ontleden is: keuze, effect, voor wie
+
+<Stagger :at="1">
+
+- Keuze: wat zit er op het scherm?
+- Effect: denken, doen of voelen?
+- Voor wie: jij, de app of allebei?
+
+</Stagger>
+
+<!--
+UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: een ontleding heeft drie delen. Per klik één deel.
+Ik zeg de zin erbij: "Omdat ..., daardoor ...". Voorbeeld: "Omdat de video vanzelf doorgaat, hoef ik niets te doen om te blijven kijken."
+Denken, doen en voelen kennen ze uit UX1.2 (de camera-toets helpt): denken (wat je ziet, onthoudt of begrijpt), doen (wat je tikt of nalaat), voelen (wat het met je gevoel doet).
+Bewust nog niet: hoe zeker je bent van een effect (stap 3).
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Zes ontwerpkeuzes op een scherm aanwijzen
+- Bij een keuze het effect en de winnaar noemen
+- Zeggen hoe je een verwacht effect controleert
+
+</Stagger>
+
+<!--
+DOELEN (0:14 tot 0:15). De doelen komen bewust na de ontdekking: de klas heeft het idee dat alles een keuze is dan zelf gevonden.
+Waarom dit ertoe doet: eindterm P1 vraagt dat je de relatie tussen ontwerpkeuzes en effecten uitlegt. Wie een app kan ontleden, kan uitleggen waarom hij werkt zoals hij werkt, en kan het beter doen in UX2.
+-->
+
+---
+clicks: 3
+---
+
+# De volgende video start vanzelf
+
+<Keten :rijen="[
+  { naam: 'Keuze', tekst: 'De volgende video start vanzelf.' },
+  { naam: 'Effect', tekst: 'Omdat het vanzelf gaat, kost doorkijken niets en stoppen wel een handeling.', soort: 'doen' },
+  { naam: 'Voor wie', tekst: 'De app: meer kijktijd. Jij: gemak, tot het uur om is.' },
+]" />
+
+<!--
+VOORDOEN, hardop denken (0:15 tot 0:18). Eén klik per denkstap.
+Klik 1: "Ik begin met de keuze, in mijn eigen woorden. Niet 'autoplay', maar wat ik zie: de volgende video start vanzelf."
+Klik 2: "Dan het effect. Wat moet ik doen om te blijven kijken? Niets. Wat moet ik doen om te stoppen? Iets doen. Dat gaat over doen, niet over denken of voelen. Dus: omdat het vanzelf gaat, kost doorkijken niets en stoppen wel een handeling."
+Klik 3: "Wie wint? De app: langer kijken is meer advertenties, dat weten we van F2.2. En ik? Ik heb gemak. Dat is geen misleiding. Maar ik let op: allebei, met de nadruk op de app."
+Zeg erbij: ik zeg 'verwacht', want ik heb het niet gemeten. Dat komt in stap 3.
+-->
+
+---
+clicks: 1
+---
+
+# De video start vanzelf. Welk effect?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Denken', 'Voelen', 'Doen', 'Geen effect']" :goed="2" />
+
+<!--
+CONTROLE 2 (0:18 tot 0:20). Wisbordjes, tegelijk omhoog. Goed: C (doen).
+Wie A kiest, kijkt naar wat je ziet in plaats van wat je moet doen. Wie B kiest: het gevoel komt pas daarna; de keuze zelf verandert wat je moet doen. Wie D kiest, vindt het ongevaarlijk: terug naar de keten, klik 2.
+Minder dan 80% goed: nog één voorbeeld met doen: een knop "Volgende" in plaats van vanzelf doorgaan.
+-->
+
+---
+clicks: 1
+---
+
+# Er staat nergens een klok. Welk effect?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Denken', 'Doen', 'Voelen', 'Geen effect']" :goed="0" />
+
+<!--
+CONTROLE 3 (0:20 tot 0:22). Wisbordjes, tegelijk omhoog. Goed: A (denken).
+Zonder klok kun je niet inschatten hoe lang je kijkt: het gaat om wat je weet en schat. Wie B kiest, kan ook gelijk hebben als bijeffect: je kijkt door. Vraag: "Wat gebeurt er eerst?" Eerst moet je weten hoe lang, dan pas kun je kiezen. Dat is denken.
+Wie D kiest: niets zien is ook een effect. Terug naar CONTROLE 1.
+Minder dan 80% goed: werkblad opdracht 1, deel 6 (geen rustdag) samen invullen.
+-->
+
+---
+clicks: 4
+---
+
+# We verwachten dit, we weten het nog niet
+
+<Keten :rijen="[
+  { naam: 'Keuze', tekst: 'Het hartje toont 12.480.' },
+  { naam: 'Effect', tekst: 'Ik verwacht dat je door de teller eerder blijft kijken.', soort: 'voelen' },
+  { naam: 'Voor wie', tekst: 'De app: meer kijktijd. Jij: het gevoel erbij te horen.' },
+  { naam: 'Meetteken', tekst: 'Kijktijd met en zonder zichtbare teller.' },
+]" />
+
+<!--
+UITLEG stap 3 (0:22 tot 0:25). Eén nieuw idee: het meetteken. Dat een verwacht effect geen bewijs is, kennen ze uit UX1.1; nu zeg je hoe je het zou controleren.
+Per klik één rij. Bij klik 2 zeg ik letterlijk: "Ik verwacht. Ik heb het niet gemeten."
+Bij klik 4: een meetteken is iets wat je kunt zien of tellen: hier de kijktijd van twee groepen. Hoe je zo'n test goed doet, komt hier niet aan bod.
+Zeg erbij: het effect kan bij jou anders zijn dan bij je buurman. Een verwacht effect is een gemiddelde gok.
+-->
+
+---
+clicks: 1
+---
+
+# "De teller maakt dat mensen langer kijken." Wat is beter?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Laten staan, het is logisch', 'Schrijven: “Ik verwacht dat ...” en noemen wat je zou tellen', 'Er “bewezen” voor zetten', 'Weghalen, je weet het niet']" :goed="1" />
+
+<!--
+CONTROLE 4 (0:25 tot 0:27). Wisbordjes, tegelijk omhoog. Goed: B.
+Wie A kiest: logisch is geen bewijs. Wie C kiest, zet een stempel zonder meting. Wie D kiest, gooit een bruikbare gok weg: een verwachting mag, als je het zo noemt.
+Minder dan 80% goed: slide 12, klik 2 en 4 nog eens, en de zin "ik verwacht" voor de klas laten zeggen.
+-->
+
+---
+clicks: 3
+---
+
+# Samen: het rode bolletje bij het belletje
+
+<Keten :rijen="[
+  { naam: 'Keuze', tekst: 'Een rood bolletje met een 3 bij het belletje.' },
+  { naam: 'Effect', tekst: 'Omdat je wilt weten wat er is, tik je erop.', soort: 'doen' },
+  { naam: 'Voor wie', tekst: 'De app: je komt terug. Jij: alleen als de melding nuttig is.' },
+]" />
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 5 (0:27 tot 0:31). Eerst zonder klikken: in tweetallen 2 minuten de drie delen op papier of op het wisbordje (werkblad opdracht 1, "samen"). Dan één klik per deel.
+Bij klik 2: er zijn twee goede antwoorden: doen (je tikt erop) en voelen (nieuwsgierigheid, onrust). Ik accepteer beide als de leerling een "omdat, daardoor" kan zeggen. Zet 'doen' hier als het sterkste, want het bolletje vraagt om een tik.
+Controle 5 op het wisbordje: soort effect (doen of voelen). Wie "denken" schrijft: vraag wat de leerling hierdoor weet. Beide kanten goed als er een reden bij staat.
+Minder dan 80% goed: stap 1 nog eens op het bord, met de ketting "omdat, daardoor".
+-->
+
+---
+
+# Nu jij: ontleed het scherm van Stapjes
+
+- Havo: opdracht 1 en 2
+- Vwo: opdracht 1 tot en met 3
+- Gebruik: keuze, effect, voor wie
+
+<Timer :minuten="14" />
+
+<!--
+ZELFSTANDIG WERKEN (0:31 tot 0:45). Alleen starten als controle 2 tot en met 5 goed gingen. Zo niet: opdracht 1, keuze 1 klassikaal.
+Ik loop eerst langs de leerlingen die bij een controle twijfelden. Ik vraag: "Zeg het in de vorm omdat, daardoor."
+De rest van opdracht 1 en opdracht 4 zijn huiswerk. Geen computer nodig.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Stapjes toont een reeks van 12 dagen. Ontleed dit.
+2. Noem een keuze die op het scherm ontbreekt
+3. Hoe controleer je je verwachting?
+
+<!--
+EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+Antwoorden: 1 (doel 2) keuze: de reeks met een vlam. Effect: voelen (je wilt de reeks niet kwijt) en doen (je gaat nog even lopen). Voor wie: de app, jij als je hierdoor echt vaker loopt. 2 (doel 1) bijvoorbeeld: een rustdag, een einde van de dag, een knop om de reeks te pauzeren. 3 (doel 3) tel hoeveel dagen mensen lopen met en zonder reeks.
+Ik sorteer de briefjes op vraag 3. Veel fouten betekent: UX2 begin ik met één extra voorbeeld van "ik verwacht".
+-->
+
+---
+layout: end
+---
+
+# Nu ontwerp je zelf
+
+Volgende les: voor wie ontwerp je?
+
+<!--
+AFSLUITING (0:49 tot 0:50). Vooruitblik: tot nu toe hebben we naar bestaande apps gekeken. Vanaf nu ontwerpen we zelf, voor een echte of verzonnen gebruiker. De volgende les begint met de vraag voor wie je ontwerpt.
+-->

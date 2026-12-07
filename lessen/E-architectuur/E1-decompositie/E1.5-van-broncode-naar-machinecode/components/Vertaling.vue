@@ -39,7 +39,7 @@ const stap = computed(() => Math.max(0, ($clicks.value ?? 0) - props.at + 1))
 .vl { margin-top: 18px; max-width: 840px; }
 .vl-kop, .vl-rij { display: grid; grid-template-columns: 330px 50px 1fr; align-items: center; gap: 6px; }
 .vl-kop { font-size: 18px; font-weight: 900; color: var(--c-moss); margin-bottom: 8px; }
-.vl-rij { margin-bottom: 14px; min-height: 96px; }
+.vl-rij { margin-bottom: 8px; min-height: 92px; }
 .slidev-layout .vl-bron { font-size: 26px; background: var(--c-sage); padding: 8px 14px; border-radius: var(--r-sm); width: fit-content; }
 .vl-pijl { font-size: 30px; font-weight: 900; color: var(--c-forest); text-align: center; opacity: 0.2; transition: opacity 0.3s ease; }
 .vl-doel { display: flex; flex-direction: column; gap: 3px; opacity: 0; transition: opacity 0.3s ease; }

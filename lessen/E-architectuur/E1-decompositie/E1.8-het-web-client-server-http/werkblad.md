@@ -138,7 +138,7 @@ print(antwoord.read().decode()[:200])
 
 **b.** Verander `"/"` in `"/bestaat-niet"`. Voorspel eerst welke statuscode je krijgt, en voer het dan uit.
 
-**Geen internet of geblokkeerd?** Dan werkt het programma niet. Gebruik dan deze voorbeelduitvoer van het programma bij a. Hij is afgekort: bij jou staan meer kopregels (bijvoorbeeld de datum) en kunnen de waarden anders zijn.
+**Geen internet of geblokkeerd?** Dan werkt het programma niet. Gebruik dan deze voorbeelduitvoer bij a. Het is een vereenvoudigd voorbeeld, niet echt gemeten: bij een echte uitvoer staan meer kopregels (bijvoorbeeld de datum) en kunnen de waarden anders zijn.
 
 ```text
 200 OK

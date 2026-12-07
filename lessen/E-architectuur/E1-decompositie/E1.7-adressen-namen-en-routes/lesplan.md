@@ -7,12 +7,12 @@
 | **Eindtermen** | E1 (structuur en werking van een digitaal artefact uitleggen met lagen, componenten en interactie) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | E1.6 Hoe komt een bericht aan? Pakketjes en lagen |
 | **Volgende les** | E1.8 Het web: client, server en HTTP |
-| **Voorkennis** | het pakketjesspel van E1.6 (een pakketje heeft een ontvanger en een afzender aan de buitenkant en wordt van hand tot hand doorgegeven), bits en bytes (C4.1), hexadecimaal (C4.2, alleen voor het IPv6-voorbeeld), de drie lagen fysiek, logisch en toepassing (E1.1) |
+| **Voorkennis** | het pakketjesspel van E1.6 (een pakketje heeft Aan, Van en een stuknummer aan de buitenkant, een tussenstation heet router, en het wordt van hand tot hand doorgegeven), bits en bytes (C4.1), hexadecimaal (C4.2, alleen voor het IPv6-voorbeeld), de drie lagen fysiek, logisch en toepassing (E1.1) |
 
-**Aanname over E1.1 tot en met E1.6.** Ik bouw deze les zonder de lesplannen van E1.1 tot en met E1.6 te kunnen lezen. Ik neem aan dat E1.6 een pakketje met afzender, ontvanger en inhoud heeft laten zien dat van hand tot hand gaat, dat leerlingen "router" en "pakketje" al gehoord hebben en dat de drie lagen van E1 (fysieke laag, logische laag, toepassingslaag) in E1.1 zijn ingevoerd. Als E1.6 andere woorden gebruikt (bijvoorbeeld "pakket" of "datagram"), pas ik slide 2 en de rolkaarten aan; de rest van de les verandert niet. Lagen komen in deze les nog niet expliciet terug: de netwerkafspraken (adressen, namen, routes) zijn onderdelen van de logische laag, en dat zeg ik pas in E1.9.
+**Aansluiting op E1.6.** E1.6 heeft het pakketje met Aan, Van en stuknummer ingevoerd, het woord router, en de vier netwerklagen (toepassing, transport, internet, verbinding). Daar kozen de tussenstations in het spel zelf een buur. Deze les geeft Aan en Van een echte vorm (het IPv4-adres), laat zien hoe een naam een adres wordt (DNS) en hoe een router echt kiest (het begin van het adres). Dit alles is werk van de laag internet uit E1.6; ik zeg dat in één zin bij slide 6 en laat het daarbij. De lagen zelf komen pas in E1.9 weer groot terug. De woorden protocol en HTTP komen hier niet voor.
 
 ## Leerdoelen
 
@@ -50,10 +50,10 @@ Tijdsom: 4 (voorkennis) + 8 (ontdekken) + 1 (doelen) + 9 (stap 1 en 2) + 5 (stap
 
 **Slide 2, 4 minuten.** Eén ophaalvraag uit E1.6: wat moest er buiten op elk pakketje staan? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
 
-- Goed antwoord: C (voor wie het is en van wie).
+- Goed antwoord: C (voor wie, van wie en welk stuk: Aan, Van en het stuknummer).
 - Wie B kiest (de hele route), denkt dat de afzender de route kent. Dat onderzoeken we straks; ik zeg: "Goed dat je dat denkt, we gaan het zo controleren."
 - Wie A kiest (alleen de boodschap), denkt aan een brief zonder envelop.
-- Wie D kiest, verwart de buitenkant van het pakketje met een snelheid.
+- Wie D kiest, verwart de buitenkant van het pakketje met een snelheid. Laat de klas de drie dingen van E1.6 opnoemen.
 - Vervolgvraag, mondeling: "Waar komt het adres van de ontvanger vandaan?" Dat is de opmaat naar het rollenspel.
 
 ## Uitleg in kleine stappen
@@ -63,7 +63,7 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | Stap | Slide | Het ene nieuwe idee | Wat er niet bij komt |
 | --- | --- | --- | --- |
 | 0 | 3, 4 | Een naam is geen adres, en geen router kent de hele route (zelf ontdekt) | Nog geen woorden "DNS" en "router tabel" |
-| 1 | 6, 7 | Een IPv4-adres is vier getallen van 0 tot en met 255 | Geen netwerkdeel en apparaatdeel, geen privéadressen |
+| 1 | 6, 7 | Een IPv4-adres is vier getallen van 0 tot en met 255 (dit is het Aan en Van uit E1.6, de laag internet) | Geen netwerkdeel en apparaatdeel, geen privéadressen |
 | 2 | 8, 9, 10 | Er zijn ruim 4 miljard IPv4-adressen, dat is te weinig, daarom IPv6 | Geen IPv6-notatie leren, geen rekenwerk met bits |
 | 3 | 11, 12 | DNS zet een naam om in een adres door op te zoeken | Geen hiërarchie van DNS-servers, geen onthouden van antwoorden (vwo-extra) |
 | 4 | 13, 14 | Een router leest het begin van het adres en geeft het door aan de volgende | Geen protocollen om routes uit te wisselen |
@@ -132,7 +132,7 @@ Wat de foute antwoorden betekenen:
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
-| 2 | Adressen beoordelen | in de les | in de les | 2 |
+| 2 | Adressen beoordelen (a en c; b is extra) | in de les | in de les | 2 |
 | 3 | DNS opzoeken | in de les | in de les (a en c) | 2 (vwo 1,5) |
 | 4 | Een traceroute lezen | in de les | extra | 4 |
 | 5 | IPv6 narekenen, DNS in stappen | extra | in de les (a en b) | 4,5 |
@@ -177,8 +177,8 @@ Na de les sorteer ik de briefjes op vraag 3. Wie "ja" schrijft, krijgt als huisw
 - [Rolkaarten voor het rollenspel](kaarten.md): zeven kaarten afdrukken, drie lege pakketjes per ronde (briefjes met Aan, Van en Boodschap). Het boek van DNS is de tabel op zijn kaart.
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Computers alleen voor opdracht 6 (huiswerk).
+- Computers alleen voor opdracht 6 (huiswerk). Er staan geen foutmeldingen in de les; de functie uit opdracht 6 geeft dezelfde uitvoer op Python 3.11 en nieuwer.
 - Slide 6, 11, 13 en 15 zijn klikgestuurd: terug klikken en springen werkt. Bedien ze in het venster dat de klas ziet.
-- Voorbeeldadressen: 192.0.2.0/24, 198.51.100.0/24 en 203.0.113.0/24 zijn voor voorbeelden gereserveerd (RFC 5737, 2010), 2001:db8::/32 voor IPv6 (RFC 3849, 2004). De adressen in de les horen dus bij geen echte computer, ook niet bij het echte example.com. Het echte DNS-antwoord voor example.com is een ander adres en kan veranderen. De lesbeschrijving "example.com heeft 203.0.113.80" is verzonnen.
+- Voorbeeldadressen: 192.0.2.0/24, 198.51.100.0/24 en 203.0.113.0/24 zijn voor voorbeelden gereserveerd (RFC 5737, 2010), 2001:db8::/32 voor IPv6 (RFC 3849, 2004). De adressen in de les horen dus bij geen echte computer, ook niet bij het echte example.com. Het echte DNS-antwoord voor example.com is een ander adres en kan veranderen. De lesbeschrijving "example.com heeft 203.0.113.80" is verzonnen; zeg dat één keer hardop (slide 3).
 - Bron voor "IPv4 is op": de wereldwijde voorraad vrije IPv4-blokken van IANA raakte in 2011 op; de regionale beheerders volgden daarna (nakijken: bron IANA of RIPE NCC voor de exacte data).
 - Vereenvoudigingen om te weten: in de les is het begin van een adres steeds drie getallen lang. In werkelijkheid verschilt dat per netwerk, en echte routers kiezen de regel met het langste passende begin. Privéadressen, het bezorgen binnen een netwerk en poorten komen niet aan bod.

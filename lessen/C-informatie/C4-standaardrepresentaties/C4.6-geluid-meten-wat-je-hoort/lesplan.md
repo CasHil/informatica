@@ -7,12 +7,12 @@
 | **Eindtermen** | C4 (standaardrepresentaties van getallen en media gebruiken en aan elkaar relateren) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | C4.5 Beeld: pixels en kleur |
 | **Volgende les** | C4.7 Compressie: kleiner zonder verlies, en met |
 | **Voorkennis** | bit, byte en `2 ** n` niveaus in n bits (C4.1), de grootte van een plaatje als pixels keer bytes per pixel en kleurdiepte (C4.5), `round` en `range` met stap (D1) |
 
-Aanname over de buren: ik neem aan dat C4.5 de grootteformule van een plaatje (breedte keer hoogte keer bytes per pixel) en het idee "bits per pixel geeft 2 tot de macht n kleuren" heeft laten zien, en dat leerlingen "meer pixels, scherper plaatje" kennen. Die ideeën gebruik ik hier opnieuw voor geluid: samplefrequentie is voor geluid wat resolutie is voor een plaatje, bitdiepte is wat kleurdiepte is. Ik neem aan dat C4.7 (compressie) en C4.8 (fouten ontdekken en herstellen) na deze les komen. Ik zeg alleen dat de grootte die we uitrekenen die van geluid zonder compressie is; hoe een mp3 kleiner wordt, leg ik niet uit en ik beloof ook niet wat C4.7 doet. De slide-vraag aan het eind ("hoe past dan een liedje op je telefoon?") is een open vraag.
+Aansluiting op de buren: C4.5 heeft de grootteformule van een plaatje (breedte keer hoogte keer bytes per pixel) en "bits per pixel geeft 2 tot de macht n kleuren" laten zien, en "meer pixels, scherper plaatje". Die ideeën gebruik ik hier opnieuw: samplefrequentie is voor geluid wat resolutie is voor een plaatje, bitdiepte is wat kleurdiepte is. De ophaalvraag is dezelfde som als opdracht 2c van C4.5. Het exit-ticket van C4.5 (vraag 4) bepaalt hoe ik begin, zie "Voorkennis activeren". Hoe een mp3 kleiner wordt, leg ik niet uit: de slotvraag ("hoe past dan een liedje op je telefoon?") wordt in C4.7 (slide 16 daar) beantwoord, en C4.7 gebruikt de cd-getallen van deze les (44 100 Hz, 16 bits, twee kanalen). De grootte die we uitrekenen is die van geluid zonder compressie.
 
 ## Leerdoelen
 
@@ -43,7 +43,7 @@ De doelen komen op slide 7, na het ontdekken. Dat is een bewuste keuze: de leerl
 
 De tijden tellen op tot 50 minuten: 3 + 10 + 1 + 1 + 4 + 5 + 4 + 4 + 12 + 4 + 2 = 50 (voorkennis 3, ontdekken 10, doelen 1, controle 1 in 1, stap 2 met controle in 4, stap 3 met controle in 5, stap 4 met controle in 4, begeleid in 4, zelfstandig in 12, exit-ticket in 4, afsluiting in 2). Het is een volle les met vier ideeën (sample en frequentie, bitdiepte, grootte, te weinig samples); het tempo is hoog tussen slide 9 en slide 14.
 
-Loopt de les uit: sla slide 13 en 14 over (te weinig samples) en laat dat terugkomen als opdracht 6 in de volgende les of als huiswerk; kort het zelfstandig werken in tot opdracht 3a, 4a en 5a. Controle 1, 2, 3 en 5 en het exit-ticket sla ik nooit over.
+Loopt de les uit: sla slide 13 en 14 over (te weinig samples) en geef opdracht 6a en 6b als huiswerk (de regel "meer dan twee keer de frequentie" leg je dan in één zin uit op het bord); kort het zelfstandig werken in tot opdracht 3a, 4a en 5a. Controle 1, 2, 3 en 5 en het exit-ticket sla ik nooit over.
 
 ## Voorkennis activeren
 
@@ -53,6 +53,7 @@ Loopt de les uit: sla slide 13 en 14 over (te weinig samples) en laat dat terugk
 - Wie A (60) kiest, deelt door 10 of vergeet een stap.
 - Wie B (200) kiest, vergeet de bytes per pixel.
 - Wie D (30) kiest, telt 20 en 10 op.
+- Vooraf: waren er bij het exit-ticket van C4.5 veel fouten bij vraag 4 (50 × 20 pixels, 3 bytes: 3 000)? Dan reken ik die som terwijl de leerlingen schrijven op het bord uit (1 minuut, binnen deze 3 minuten): pixels eerst, dan keer 3.
 - Vervolgvraag, mondeling: "Vorige les zetten we een plaatje in getallen. Wat zou je meten als je geluid in getallen wilt zetten?" Ik laat het open.
 
 ## Uitleg in kleine stappen
@@ -91,7 +92,7 @@ Daarna vraag ik: "Wat gebeurt er met de grootte als ik naar mono ga?" Ze zeggen:
 
 **Slide 9, 3 minuten, geen voordoen maar voorspellen.** Elke klik voegt een bit toe: de klas zegt voor de klik hoeveel niveaus het worden. Bij klik 2: "Twee bits geven vier codes. De hoogte van elke meting moet op een van vier plekken. Een meting ertussen wordt afgerond naar de dichtstbijzijnde. Daardoor wordt de golf een trap."
 
-**Slide 13, 3 minuten.** Voorspel: "Hoeveel golven zie je in de lijn?" Bij klik 3 (12 samples per seconde) zien ze 4 in plaats van 8. Hardop denken: "Bij 12 samples per seconde en een toon van 8 trillingen zijn er maar anderhalf sample per golf. De lijn springt van de ene golf naar de volgende en verzint een traag geluid. Dat geluid was er niet. Meet je meer dan twee keer per golf, dan kan dat niet gebeuren."
+**Slide 13, 3 minuten.** Voorspel: "Hoeveel golven zie je in de lijn?" Bij klik 3 (12 samples per seconde) zien ze 4 in plaats van 8. Hardop denken: "Bij 12 samples per seconde en een toon van 8 trillingen zijn er maar anderhalf sample per golf. De lijn springt van de ene golf naar de volgende en verzint een traag geluid. Dat geluid was er niet. Meet je meer dan twee keer per golf, dan kan dat niet gebeuren." Bij klik 2 (20 samples per seconde, 2,5 per golf) zeg ik erbij dat de toonhoogte nog klopt maar de vorm ruw is: meer dan twee per golf is het minimum voor de toon, voor een mooie vorm heb je meer nodig (dat zagen ze bij slide 4).
 
 ## Begeleide inoefening en controle van begrip
 
@@ -116,7 +117,7 @@ Wat de foute antwoorden betekenen:
 - Moment 1, antwoord A (103): de leerling telt op in plaats van te vermenigvuldigen. Antwoord C (33): 100 gedeeld door 3. Antwoord D (3 000): een nul te veel.
 - Moment 2, antwoord B (twee keer zoveel metingen): de leerling haalt de bitdiepte door elkaar met de samplefrequentie. Antwoord C (luider): de leerling denkt dat meer bits meer volume geeft. Antwoord D (het duurt langer): de leerling denkt aan de seconden.
 - Moment 3, antwoord A (800 000): een nul te veel. Antwoord B (8 080): seconden bij de bytes opgeteld. Antwoord C (640 000): met bits gerekend in plaats van bytes.
-- Moment 4, antwoord A (44 100) of D (100 000): de leerling denkt dat een lage toon veel samples nodig heeft, of raadt. Antwoord B (8 000): hij denkt dat een kleine frequentie altijd te weinig is.
+- Moment 4, antwoord A (44 100) of D (100 000): de leerling kiest een bekend of heel groot getal en vergelijkt niet met 2 000, of raadt. Antwoord B (8 000): hij pakt het getal van de telefoon zonder met 2 keer 1 000 te vergelijken.
 - Moment 5, antwoord 110 250: het tweede kanaal vergeten. Antwoord 44 100: de seconden vergeten. Antwoord 441 000: 2 bytes in plaats van 1 gebruikt.
 
 ## Zelfstandig werken
@@ -157,9 +158,9 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel 
 4. Hoeveel bytes is 3 seconden mono, 8 000 Hz, 1 byte per sample? (doel 2; antwoord: 24 000)
 5. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 4. Bij veel foute antwoorden begin ik de volgende les met één rekenvoorbeeld op het bord.
+Na de les sorteer ik de briefjes op vraag 4. Bij veel foute antwoorden op vraag 4 krijgen die leerlingen één extra rekenvoorbeeld als huiswerk (de volgende les, C4.7, begint met een andere ophaalvraag).
 
-**Slide 18, 2 minuten.** Een open vraag: een minuut cd-geluid is ruim 10 MB, een liedje op je telefoon is vaak 4 of 5 MB. Hoe kan dat? Ik laat een paar gokken horen zonder commentaar. In curriculum.md heet de volgende les over dit onderwerp compressie (C4.7); ik leg het hier niet uit.
+**Slide 18, 2 minuten.** Een open vraag, de brug naar C4.7: een minuut cd-geluid is ruim 10 MB, een liedje op je telefoon is vaak 4 of 5 MB. Hoe kan dat? Ik laat een paar gokken horen zonder commentaar. De volgende les, C4.7 (compressie), neemt de vraag op; ik leg het hier niet uit.
 
 ## Differentiatie havo/vwo
 
@@ -176,7 +177,7 @@ Na de les sorteer ik de briefjes op vraag 4. Bij veel foute antwoorden begin ik 
 | Meer bits is harder geluid | Antwoord C bij moment 2 | Slide 9: de golf blijft even hoog, alleen de trap wordt fijner |
 | Digitaal geluid is gewoon de echte golf | Verbaasd bij slide 4 klik 1 | Slide 4: alles tussen twee metingen is geraden |
 | Te weinig samples betekent alleen minder mooi | Antwoord bij exit-vraag 3: "iets minder scherp" | Slide 13, klik 3 en 4: er komt een geluid dat er niet was |
-| Een lage toon heeft weinig samples nodig | Antwoord B bij moment 4 | Slide 13: samples per golf tellen, niet het aantal samples per seconde |
+| De samplefrequentie kies je zonder naar de toon te kijken | Antwoord A, B of D bij moment 4 | Slide 13: samples per golf tellen, niet het aantal samples per seconde |
 | De samplefrequentie is de hoogste toon | "44 100 Hz is de hoogste toon" | Slide 13: de hoogste toon is minder dan de helft van de samplefrequentie |
 | Stereo is twee keer zo goed | "Stereo klinkt beter dus is het hoger" | Slide 11: een kanaal erbij is alleen een factor 2 in de grootte |
 

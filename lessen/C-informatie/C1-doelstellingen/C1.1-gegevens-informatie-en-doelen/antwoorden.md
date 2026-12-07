@@ -57,7 +57,7 @@ Veelgemaakte fout bij a: fiets 2 meetellen.
 
 **a.** Meten, vergelijken, handelen (verwarming aan of uit), opnieuw meten. De pijl van "opnieuw meten" gaat terug naar "vergelijken".
 
-**b.** Meten levert gegevens. Vergelijken is samenvatten: twee gegevens worden samengenomen tot een uitspraak (te koud). Het aan- of uitzetten is besturen. Bewaren komt alleen voor als de thermostaat de metingen opslaat. Terugvinden komt in de kring niet voor.
+**b.** Meten hoort bij geen van de vier doelen: het levert gegevens. Vergelijken is samenvatten: twee gegevens worden samengenomen tot een uitspraak (te koud). Het aan- of uitzetten is besturen. Het doel dat in de kring niet voorkomt, is bewaren: alleen als de thermostaat de metingen opslaat, komt het erbij. Terugvinden komt ook niet voor.
 
 **c.** Allebei: het is een nieuwe meting (gegeven) en daarna wordt het weer vergeleken met de instelling, waardoor het informatie wordt voor de volgende beslissing. De kring heet terugkoppeling: wat het systeem doet, verandert wat het daarna meet. Geef ook goed als een leerling alleen "gegevens" zegt met een goede reden.
 

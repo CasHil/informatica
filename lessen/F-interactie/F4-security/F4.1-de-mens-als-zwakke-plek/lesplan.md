@@ -7,12 +7,12 @@
 | **Eindtermen** | F4 (bedreigingen en socio-technische maatregelen benoemen en relateren aan sociale en menselijke factoren) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | F3.3 Gemak tegen vrijheid: een dilemma |
 | **Volgende les** | F4.2 Afspraken en gewoontes als beveiliging |
-| **Voorkennis** | eigen ervaring met nepberichten; uit E2.1 (zie Aanname) het idee dat een bedreiging ook van een mens kan komen |
+| **Voorkennis** | eigen ervaring met nepberichten. Uit E2.1 alleen de woorden bedreiging en vertrouwelijkheid; deze les leunt daar niet op |
 
-**Aanname.** E2.1 (Wat kan er misgaan? Bedreigingen) is parallel gebouwd. Ik neem aan dat E2.1 bedreigingen per laag noemt en phishing als voorbeeld geeft. Deze les leunt daar niet op: de ontdekking begint bij de ervaring van de leerlingen zelf, en het woord "phishing" gebruik ik alleen als de klas het al noemt. Staat het niet in E2.1, dan is "social engineering" (slide 12) het eerste vakwoord. F3.3 gaat over gemak tegen vrijheid; ik gebruik daar alleen de gedachte uit dat gemak een keuze is. F4.2 leunt op deze les: de hefbomen, "stop, controleer, meld" en het idee dat schaamte melden tegenhoudt komen daar terug.
+**Aansluiting.** E2.1 gaat over bedreigingen per laag en eigenschap (vertrouwelijkheid, integriteit, beschikbaarheid) en noemt geen phishing of social engineering; E2.3 zegt dat de mens als schakel in F4 komt. Deze les leunt dus niet op E2: de ontdekking begint bij de ervaring van de leerlingen zelf, en "social engineering" (slide 12) is het eerste vakwoord. "Phishing" gebruik ik alleen als de klas het al zegt. Brug uit F3.3: dat sloot af met de vraag wat er gebeurt als iemand anders je gegevens wil hebben. Antwoord van vandaag: die iemand vraagt er gewoon om. F4.2 leunt op deze les: de hefbomen, "stop, controleer, meld" en het idee dat schaamte melden tegenhoudt komen daar terug.
 
 Een lijn die door deze les loopt: alle berichten zijn verzonnen, de adressen eindigen op example.nl en er komt geen bestaande organisatie in voor. De les is defensief. Leerlingen herkennen, controleren en melden. Ze schrijven nergens zelf een bericht dat iemand moet misleiden, ook niet "als oefening". Zegt een leerling "dan stuur ik zelf zo'n bericht naar een klasgenoot", dan zeg ik: dat is niet de opdracht, en zo'n bericht kan iemand echt schade doen.
 
@@ -33,7 +33,7 @@ De doelen komen op slide 11, na de ontdekking. Dat is bewust: de matrix laat de 
 | Tijd | Min | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- | --- |
 | 0:00 | 4 | Voorkennis activeren | 2 | Ophaalvraag, tellen, twee leerlingen laten vertellen | Schrijft het kanaal op en steekt op |
-| 0:04 | 10 | Ontdekken | 3 tot 10 | Zes berichten, matrix met de vijf hefbomen | Sorteert in tweetallen, stemt E of N, noemt wat terugkomt |
+| 0:04 | 10 | Ontdekken | 3 tot 10 | Zes berichten (5 minuten), matrix met de vijf hefbomen (2 minuten) | Sorteert in tweetallen, stemt E of N, noemt wat terugkomt |
 | 0:14 | 1 | Leerdoelen | 11 | Noemt drie doelen en het waarom | Luistert |
 | 0:15 | 3 | Uitleg stap 1 | 12, 13 | Geeft de naam social engineering, wisbordvraag | Schrijft een letter |
 | 0:18 | 2 | Uitleg stap 2 | 14 | Stop, controleer, meld | Zegt de drie woorden mee |
@@ -72,8 +72,8 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 **Ontdekken (slide 3 tot en met 10, 10 minuten).**
 
 1. Slide 3, 3 minuten: tweetallen sorteren de zes berichten van werkblad opdracht 1 in echt (E) of nep (N) en schrijven bij elke N één woord. Ik zeg niet hoeveel er nep zijn.
-2. Slide 4 tot en met 9, 6 minuten, ongeveer een minuut per bericht: eerst stemt iedereen met E of N op het wisbordje, daarna klik ik. Het oordeel en de aanwijzingen verschijnen, zonder namen voor de hefbomen. Een leerling mag zelf een stukje aantikken.
-3. Slide 10, 2 minuten: "Wat hebben de neppe berichten gemeen?" Ik laat eerst twee leerlingen antwoorden (mijn bordlijstje van het begin helpt) en klik dan de kolommen een voor een. Bij elke kolom vraag ik: "Welke zin in welk bericht?" Pas hier krijgt de les de namen: haast, autoriteit, angst, beloning, vertrouwdheid.
+2. Slide 4 tot en met 9, 5 minuten, ongeveer 50 seconden per bericht: eerst stemt iedereen met E of N op het wisbordje, daarna klik ik. Het oordeel en de aanwijzingen verschijnen, zonder namen voor de hefbomen. Een leerling mag zelf een stukje aantikken.
+3. Slide 10, 2 minuten (0:12 tot 0:14): "Wat hebben de neppe berichten gemeen?" Ik laat eerst twee leerlingen antwoorden (mijn bordlijstje van het begin helpt) en klik dan de kolommen een voor een. Bij elke kolom vraag ik: "Welke zin in welk bericht?" Pas hier krijgt de les de namen: haast, autoriteit, angst, beloning, vertrouwdheid.
 4. Klik 6 (de lege ring bij bericht 2): ook een echt bericht kan druk zetten. Druk is een alarm, geen bewijs.
 
 Ik zeg tot slide 10 niet "hefboom" en niet "social engineering". Vragen die helpen: "Wat doet dit bericht met je hoofd?" en "Wat wil de afzender dat jij nu doet?"
@@ -130,10 +130,10 @@ Wat de foute antwoorden betekenen:
 | 3a | Een telefoontje van "ICT" analyseren | in de les | in de les | 3 |
 | 3b | Een echt bericht herkennen | in de les | overslaan | 3 |
 | 4 | Een melding schrijven aan ICT-beheer | in de les | in de les | 4 (vwo 3) |
-| 5 | Redeneren: waarom taalfouten niet genoeg zijn en wat een profiel verraadt | extra | in de les (5a en 5b) | 4 |
+| 5 | Redeneren: waarom taalfouten niet genoeg zijn en wat een profiel verraadt | overslaan | in de les (5a en 5b) | 4 |
 | 6 | Thuis: met een volwassene praten en een gezinsafspraak | huiswerk | huiswerk | 10 |
 
-Opstarten (werkblad pakken, lezen): 1 minuut. Havo: 1 + 3 + 3 + 4 = 11. Vwo: 1 + 3 + 3 + 4 = 11 (3a, 4 en 5a en 5b).
+Opstarten (werkblad pakken, lezen): 1 minuut. Havo: 1 + 3 (3a) + 3 (3b) + 4 (opdracht 4) = 11. Vwo: 1 + 3 (3a) + 3 (opdracht 4) + 4 (5a en 5b) = 11.
 
 Huiswerk: havo opdracht 6 (ongeveer 10 minuten); vwo opdracht 5c en 6 (ongeveer 15 minuten). Computer is niet nodig.
 
@@ -151,7 +151,7 @@ Slide 22 is de vooruitblik: niemand kan altijd opletten. Hoe zorgt een club ervo
 
 ## Differentiatie havo/vwo
 
-- **Havo:** bericht herkennen en reageren (opdracht 3 en 4). De nadruk ligt op de drie stappen en op de gewoonte om te controleren. Opdracht 3b (een echt bericht) hoort bij de basis, omdat "alles is nep" ook een fout is.
+- **Havo:** bericht herkennen en reageren (opdracht 3 en 4). Opdracht 5 slaat havo over. De nadruk ligt op de drie stappen en op de gewoonte om te controleren. Opdracht 3b (een echt bericht) hoort bij de basis, omdat "alles is nep" ook een fout is.
 - **Vwo:** daarnaast opdracht 5: waarom de vuistregel "let op taalfouten" steeds slechter werkt, welke gegevens op een openbaar profiel een bericht geloofwaardig maken (en wat je kunt veranderen), en afwegen of een school elke mail met een link van een waarschuwing moet voorzien (vermoeidheid door te veel waarschuwingen). Dat is het begin van het denken over sociale en menselijke factoren, dat in F4.2 verdiept wordt.
 - **Sneller klaar (beide):** opdracht 6 vooraf starten.
 - **Meer steun nodig:** opdracht 3a met de hefbomen als lijstje ernaast; de drie woorden hangen op het bord.

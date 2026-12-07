@@ -1,0 +1,355 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "H1.5 Een database bouwen met SQL"
+info: Informatica havo/vwo, keuzethema H Databases, subdomein H1 Informatiemodellering.
+layout: cover
+transition: fade
+---
+
+# Van papier naar database
+
+Een database bouwen met SQL
+
+<!--
+Les H1.5. Vorige les: H1.4 (dubbele gegevens voorkomen). Volgende les: H1.6 (regels bewaken: sleutels en beperkingen).
+Klaarleggen: computers met Python (bijvoorbeeld Thonny) en per leerling de bestanden bouw.py, leden_rest.sql, boeken_rest.sql en uitleningen_rijen.sql in één map. Werkblad H1.5, wisbordjes, exit-tickets.
+Test bouw.py van tevoren op één computer: `python3 bouw.py` moet "Typ SQL" tonen. Staan er al een bieb.db in de map, dan kunnen leerlingen `nieuw` typen.
+Alle namen, titels en gegevens zijn verzonnen.
+-->
+
+---
+clicks: 1
+---
+
+# Wat doet de regel na ON?
+
+```sql
+SELECT leerlingen.voornaam, cijfers.cijfer
+FROM cijfers
+JOIN leerlingen
+  ON cijfers.leerling_id = leerlingen.leerling_id;
+```
+
+<Keuze :opties="['Kiest de kolommen die je ziet', 'Zegt welke rij bij welke rij hoort', 'Sorteert het resultaat', 'Telt de rijen']" :goed="1" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit C5.4: JOIN en ON. Vandaag bouwen we de tabellen waar die JOIN straks op werkt.
+Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna klikken.
+Goed: B. ON zegt welke rij bij welke rij hoort, via de verwijzing en de primaire sleutel.
+Wie A kiest, verwart ON met SELECT. Wie C kiest, verwart het met ORDER BY. Wie D kiest, verwart het met COUNT(*).
+Zeg erna: "In C5 stonden de tabellen er al. Vandaag bouwen jullie ze zelf, met de tabellen die jullie in H1.4 hebben bedacht."
+-->
+
+---
+
+# Een lege computer. Wat zeg je?
+
+| lid_id | naam | klas |
+| --- | --- | --- |
+| 1 | Sam | 4H |
+| 2 | Noor | 4V |
+| 3 | Daan | 4H |
+
+Schrijf op wat de computer moet doen om deze tabel te maken.
+
+<!--
+ONTDEKKEN (0:03 tot 0:07). Werkblad opdracht 1, in tweetallen, twee minuten schrijven. De computer weet niets: geen tabel, geen kolommen.
+Zeg: "Jullie schrijven stappen op, in gewone woorden. Eén regel per stap. Wat moet de computer eerst weten?"
+Loop rond. Noem nog niets over CREATE of INSERT. Vragen die helpen: "Weet de computer al dat er een tabel leden is?" "Weet hij dat naam tekst is en lid_id een getal?"
+Laat twee tweetallen voorlezen. Bijna altijd staat er: eerst de tabel met zijn kolommen, dan de rijen. Als iemand "kolomtypes" noemt: noteer dat.
+-->
+
+---
+clicks: 3
+---
+
+# Wat staat er na elke regel in de database?
+
+<script setup lang="ts">
+import { ontdek } from './sql'
+</script>
+
+<SqlSpoor :stappen="ontdek" />
+
+<!--
+ONTDEKKEN (0:07 tot 0:10). Eerst voorspellen: "Straks klik ik op de eerste regel. Wat staat er dan rechts? Een tabel met rijen? Een lege tabel? Niets?" Hand op voor elke mogelijkheid.
+Klik 1: CREATE TABLE. De tabel bestaat, de kolommen en hun types staan er (grijs onder de naam), maar er staat geen rij in. Vraag: "Wat is de computer nu aan het weten gekomen?" De vorm van de tabel.
+Klik 2: de eerste rij erbij. Klik 3: de tweede.
+Vraag: "Hoe vergelijkt dit met jullie stappen?" Waarschijnlijk: eerst de tabel, dan de rijen. Dat klopt.
+Zeg de tweede ontdekking hardop: "De computer wil van elke kolom weten welke soort waarde erin komt. TEXT voor tekst, INTEGER voor hele getallen."
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Eerst de <Marker>structuur</Marker>, dan de gegevens
+
+<!--
+ONTDEKKEN (0:10). Dit hadden jullie zelf al opgeschreven. Eén opdracht zet de structuur (kolommen met type), een andere opdracht zet gegevens (rijen).
+Zeg: "Vandaag leren jullie beide opdrachten."
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Een tabel maken met CREATE TABLE
+- Rijen toevoegen met INSERT INTO
+- Controleren dat niets verloren ging
+
+</Stagger>
+
+<!--
+DOELEN (0:10 tot 0:11). Bewust na de ontdekking.
+Waarom dit ertoe doet: een model op papier is nog geen database. Met SQL maak je er een die vragen kan beantwoorden. Het is ook de controle op wat je in H1.4 hebt bedacht: komt dezelfde informatie uit je tabellen terug?
+Doel 1 controleren we bij controle 1, doel 2 bij controle 2 en 3, doel 3 bij controle 4 en in het exit-ticket.
+-->
+
+---
+clicks: 3
+---
+
+# CREATE TABLE maakt de structuur
+
+```sql {1|2|3-4|all}
+CREATE TABLE leden (
+  lid_id INTEGER PRIMARY KEY,
+  naam TEXT,
+  klas TEXT
+);
+```
+
+| type | voor |
+| --- | --- |
+| INTEGER | hele getallen |
+| TEXT | tekst, ook een datum |
+| REAL | kommagetallen |
+
+<!--
+UITLEG stap 1 (0:11 tot 0:14). Eén nieuw idee: CREATE TABLE met kolommen en types. Klik 1 tot 3 door de regels.
+Klik 0: regel 1: "De tabel heet leden." Klik 1: regel 2: "Eerst de naam van de kolom, dan het type. lid_id is een heel getal. PRIMARY KEY: de kolom die voor elke rij anders is, die kennen jullie uit C5.1." Klik 2: regel 3 en 4: "Zelfde patroon: naam, dan type. Tussen de kolommen een komma, na de laatste niet." Klik 3: alles.
+Types: een datum bewaren we als TEXT, in de vorm 2026-09-07 (zoals in C5.1: dan sorteert het goed). REAL is voor kommagetallen: een prijs 9.5.
+Wat er bewust niet bij komt: wat PRIMARY KEY precies afdwingt, en REFERENCES voor een verwijzing. Dat is H1.6. Een kolom die naar een andere tabel wijst, schrijf je nu als gewone INTEGER.
+Hoofdletters: SQL let er niet op, maar we schrijven de woorden van SQL met hoofdletters, en onze eigen namen met kleine letters.
+-->
+
+---
+clicks: 1
+---
+
+# Welke opdracht maakt de tabel klassen?
+
+<Keuze :opties="['CREATE TABLE klassen (klas TEXT PRIMARY KEY mentor TEXT);', 'CREATE klassen (klas TEXT PRIMARY KEY, mentor TEXT);', 'CREATE TABLE klassen (klas TEXT PRIMARY KEY, mentor TEXT);', 'CREATE TABLE klassen (klas PRIMARY KEY TEXT, mentor TEXT);']" :goed="2" />
+
+<!--
+CONTROLE 1 (0:14 tot 0:15). Doel 1. Kolommen: klas (tekst, sleutel) en mentor (tekst). Wisbordjes, tegelijk omhoog. Daarna klikken.
+Goed: C.
+Wie A kiest, vergeet de komma tussen de kolommen. Wie B kiest, vergeet het woord TABLE. Wie D kiest, zet het type vóór de naam van de kolom: eerst de naam, dan het type (PRIMARY KEY volgt het type).
+Minder dan 80% goed: slide 7 terug, regel 2 en 3: "Naam, type. Naam, type." De klas zegt het hardop mee.
+-->
+
+---
+clicks: 2
+---
+
+# INSERT INTO zet gegevens in de tabel
+
+```sql {1|2|all}
+INSERT INTO leden (lid_id, naam, klas)
+VALUES (1, 'Sam', '4H');
+```
+
+- Tekst staat tussen enkele aanhalingstekens
+- Getallen staan er zonder
+- Voor elke kolom één waarde, in dezelfde volgorde
+
+<!--
+UITLEG stap 2 (0:15 tot 0:18). Eén nieuw idee: INSERT INTO met een lijst kolommen en een lijst waarden. Eén opdracht is één rij.
+Klik 0: regel 1: "In welke tabel, en welke kolommen vul ik?" Klik 1: regel 2: "De waarden, in dezelfde volgorde: lid_id is 1, naam is 'Sam', klas is '4H'." Klik 2: alles.
+Zeg: "Telt het aantal kolommen op regel 1 en het aantal waarden op regel 2? Dat moet gelijk zijn."
+Tekst met enkele aanhalingstekens: in C5.2 zagen jullie dat al bij WHERE klas = '4H'. Het getal 1 staat zonder.
+Bewust niet erbij: meer rijen in één INSERT, UPDATE en DELETE (vwo-opdracht 5 laat UPDATE zien).
+-->
+
+---
+clicks: 1
+---
+
+# Welke INSERT klopt voor boeken?
+
+boeken(boek_id, titel, schrijver)
+
+<Keuze :opties="['INSERT INTO boeken (boek_id, titel, schrijver) VALUES (1, De Gouden Kaart, Mila Vos);', 'INSERT INTO boeken (boek_id, titel, schrijver) VALUES (1, \'De Gouden Kaart\', \'Mila Vos\');', 'INSERT INTO boeken (boek_id, titel, schrijver) VALUES (1, \'De Gouden Kaart\');', 'INSERT boeken (boek_id, titel, schrijver) VALUES (1, \'De Gouden Kaart\', \'Mila Vos\');']" :goed="1" />
+
+<!--
+CONTROLE 2 (0:18 tot 0:19). Doel 2. Wisbordjes. Daarna klikken.
+Goed: B.
+Wie A kiest, vergeet de aanhalingstekens om tekst. Wie C kiest, geeft twee waarden voor drie kolommen. Wie D kiest, vergeet het woord INTO.
+Minder dan 80% goed: slide 9 terug en de twee tellingen doen: "Drie kolommen, dus drie waarden."
+-->
+
+---
+clicks: 4
+---
+
+# De computer zegt wat er mis is
+
+<script setup lang="ts">
+import { fouten } from './sql'
+</script>
+
+<SqlSpoor :stappen="fouten" />
+
+<!--
+UITLEG stap 3 (0:19 tot 0:21). Eén nieuw idee: een foutmelding vertelt wat ontbreekt of niet klopt. Eerst voorspellen bij elke klik: "Gaat dit goed? Wat meldt de computer?"
+Klik 1: INSERT in leden, maar leden bestaat niet. Melding: no such table: leden. "Die tabel is er niet, of ik typ een andere naam." Klik 2: CREATE TABLE leden: nu bestaat hij.
+Klik 3: INSERT met twee waarden voor drie kolommen. Melding: 2 values for 3 columns. "Tel de kolommen en de waarden." Klik 4: nu klopt het: de rij staat erin.
+Een INSERT zonder lijst kolommen geeft een andere tekst bij dezelfde fout (table leden has 3 columns but 2 values were supplied). De oorzaak is gelijk.
+Lees de melding altijd van voren naar achteren: welke tabel, welke kolom?
+-->
+
+---
+clicks: 1
+---
+
+# Welke fout meldt: no such table: boeken?
+
+<Keuze :opties="['Een kolom heet anders', 'Je gaf te weinig waarden', 'Een waarde mist aanhalingstekens', 'De tabel boeken bestaat nog niet, of heet anders']" :goed="3" />
+
+<!--
+CONTROLE 3 (0:21 tot 0:22). Doel 2 (de INSERT lezen en herstellen). Wisbordjes. Daarna klikken.
+Goed: D. Bij een tabel die ontbreekt, maak je eerst met CREATE TABLE de tabel, of je verbetert de naam.
+Wie A kiest, leest "table" niet: een kolom zou "no such column" melden. Wie B kiest, haalt de melding van "2 values for 3 columns" erbij. Wie C kiest, vergeet dat een tekst zonder aanhalingstekens als kolomnaam wordt gelezen ("no such column").
+Minder dan 80% goed: slide 11 terug, klik 1 en 3, en laat de klas het verschil zeggen: "table" of "columns" in de melding.
+-->
+
+---
+clicks: 4
+---
+
+# Ik doe voor: de tabel boeken
+
+<script setup lang="ts">
+import { voordoen } from './sql'
+</script>
+
+<SqlSpoor :stappen="voordoen" />
+
+<!--
+VOORDOEN (0:22 tot 0:26). Hardop denken, één klik per stap. Boeken(boek_id, titel, schrijver) uit H1.4.
+Klik 1: "Eerst de structuur. De tabel heet boeken. Kolom 1: boek_id, een heel getal, en de sleutel. Kolom 2: titel, tekst. Kolom 3: schrijver, tekst. Komma's tussen de kolommen, geen komma na de laatste. Puntkomma aan het eind."
+Klik 2: "Nu een rij. Drie kolommen, dus drie waarden. 1 zonder aanhalingstekens. De titel is tekst, dus met enkele aanhalingstekens. De schrijver ook."
+Klik 3: "Nog een rij. Ik tel weer: drie kolommen, drie waarden."
+Klik 4: "Nu controleer ik: SELECT * FROM boeken. Twee rijen, zoals ik wilde." (De uitkomst staat onder de code.)
+Zeg: "Ik controleer na elke tabel. Dan weet ik zeker dat de structuur klopt voordat ik doorga."
+-->
+
+---
+clicks: 2
+---
+
+# Komt de uitleenlijst terug?
+
+<script setup lang="ts">
+import { check } from './sql'
+</script>
+
+<SqlSpoor :stappen="check" een />
+
+<!--
+UITLEG stap 4 (0:26 tot 0:28). Eén nieuw idee: de controle uit H1.4, nu met SQL. Vier tabellen JOINen en kijken of de oorspronkelijke lijst terugkomt.
+Klik 0: leeg (de database met vier tabellen staat er, niet getoond). "In H1.4 vroegen jullie: kan ik bestelling 3 nog helemaal teruglezen? Nu doen we dat voor alle 10 uitleningen tegelijk."
+Klik 1: de query. Niet laten schrijven: dit is een keten van JOINs zoals in C5.4, één erbij. Lees hem voor: "van uitleningen, via lid_id naar leden, via klas naar klassen, via boek_id naar boeken."
+Klik 2: de uitkomst. "Tien rijen. Vergelijk met de lijst van H1.4: elke rij klopt." Wijs op Tim Ouwens bij nr 4 en op de mentor: Jansen, De Wit.
+Bewust niet erbij: zelf zo'n query bedenken met vier tabellen (de query staat op het werkblad).
+-->
+
+---
+clicks: 1
+---
+
+# De uitkomst heeft 9 rijen in plaats van 10
+
+Wat is waarschijnlijk mis?
+
+<Keuze :opties="['Er staat een rij te veel in leden', 'Een uitlening wijst naar een lid of boek dat niet bestaat', 'De query is te lang', 'SQLite laat altijd één rij weg']" :goed="1" />
+
+<!--
+CONTROLE 4 (0:28 tot 0:29). Doel 3. Wisbordjes. Daarna klikken.
+Goed: B. Een JOIN houdt alleen rijen over die een partner hebben (C5.4). Een uitlening met lid_id 9 verdwijnt, als er geen lid 9 is. Dat zie je dus pas als je telt.
+Wie A kiest: een rij te veel in leden zou het aantal niet verkleinen. Wie C kiest, denkt dat de lengte iets doet. Wie D gelooft in toeval.
+Minder dan 80% goed: slide 14 terug en de JOIN-regel lezen: "alleen rijen met een partner."
+Zeg erna: "Dit controleren wij vandaag met de query. In H1.6 zorgen we dat de database zo'n rij niet eens accepteert."
+-->
+
+---
+
+# Wij doen klassen, jij doet leden
+
+1. Start `bouw.py`, typ `nieuw`
+2. Wij: `CREATE TABLE klassen` en twee rijen
+3. Jij: `CREATE TABLE leden`, twee rijen
+4. Typ `@leden_rest.sql` en dan `tabellen`
+
+<!--
+BEGELEIDE INOEFENING (0:29 tot 0:37). Werkblad opdracht 2 (klassen, wij doen) en 3 (leden, jij doet). Computers aan.
+Regel 1 (2 minuten): bouw.py openen en starten. Wie al een bieb.db heeft, typt `nieuw`. Loop rond bij wie niet start.
+Regel 2 (wij doen, 2 minuten): ik typ op het scherm en zeg hardop mee, de klas typt: CREATE TABLE klassen (klas TEXT PRIMARY KEY, mentor TEXT); dan INSERT INTO klassen (klas, mentor) VALUES ('4H', 'Jansen'); en ('4V', 'De Wit'). Daarna `tabellen`: de klas ziet "klassen(klas TEXT (sleutel), mentor TEXT) 2 rijen".
+Regel 3 (jij doet, 3 minuten): zelf CREATE TABLE leden en de rijen van Sam en Noor (lid_id 1 en 2). Gegevens staan op het werkblad. Wie fouten krijgt: de melding lezen (slide 11).
+Regel 4: `@leden_rest.sql` voegt de andere drie leden toe. `tabellen` toont: leden met 5 rijen. Controle: wie 5 rijen heeft, steekt de hand op.
+Zijn minder dan 80% van de leerlingen na 3 minuten bij regel 4? Laat regel 3 klassikaal afmaken en kort het zelfstandig werken in.
+-->
+
+---
+
+# Nu jij: bouw de rest van de bieb
+
+- Havo: opdracht 4, dan 5
+- Vwo: opdracht 4, 5, dan 6
+- Klaar? Opdracht 7
+- Vastgelopen? Lees de foutmelding
+
+<Timer :minuten="9" />
+
+<!--
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Alleen starten als bij de begeleide inoefening de meeste leerlingen 5 leden hebben. Anders eerst samen verder.
+Budget: havo opdracht 4 (boeken: CREATE, twee rijen, het bestand) in 4 minuten, opdracht 5 (uitleningen en de controle met JOIN) in 5 minuten. Vwo opdracht 4 in 3, 5 in 3, 6 (UPDATE) in 3.
+Ik loop eerst langs de leerlingen die bij controle 1 tot 4 een fout antwoord hadden.
+Wat niet af is, en opdracht 7, is huiswerk.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Schrijf de opdracht die `concerten(concert, datum)` maakt
+2. Voeg de rij Zomerfestival, 2026-07-04 toe
+3. Wat snap je nog niet helemaal?
+
+<!--
+EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+Vraag 1 (doel 1): CREATE TABLE concerten (concert TEXT PRIMARY KEY, datum TEXT); Goed ook zonder PRIMARY KEY, mits de komma en het type kloppen.
+Vraag 2 (doel 2): INSERT INTO concerten (concert, datum) VALUES ('Zomerfestival', '2026-07-04'); De datum met aanhalingstekens.
+Doel 3 (controleren) is in de les gecontroleerd bij controle 4 en in opdracht 5 van het werkblad.
+Na de les sorteer ik de briefjes op vraag 1 en 2. Veel fouten in de volgorde "naam, type": begin H1.6 met één voorbeeld.
+-->
+
+---
+layout: end
+---
+
+# Wat als de database een fout rij weigert?
+
+Volgende les: sleutels en beperkingen
+
+<!--
+AFSLUITING (0:49 tot 0:50). Vooruitblik op H1.6. Vandaag accepteerde de database elke rij die de opdracht goed schreef, ook een uitlening van lid 9, dat niet bestaat. Volgende les leren jullie de database regels mee te geven, zodat hij dat weigert.
+-->

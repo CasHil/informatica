@@ -13,7 +13,7 @@ const { $clicks } = useSlideContext()
 const klik = computed(() => Math.min(5, Math.max(0, ($clicks.value ?? 0) - props.at + 1)))
 
 const B = 520
-const H = 300
+const H = 270
 const XMAX = 20
 const YMAX = 10000
 const x = (n: number) => (n / XMAX) * B
@@ -36,7 +36,7 @@ const ys = [0, 2500, 5000, 7500, 10000]
 
 <template>
   <div class="gr">
-    <svg :width="B + 84" :height="H + 80" class="gr-svg">
+    <svg :width="B + 84" :height="H + 78" class="gr-svg">
       <g transform="translate(64, 20)">
         <text x="-10" y="-8" class="gr-as" text-anchor="start">stappen</text>
         <line v-for="v in ys" :key="`h${v}`" :x1="0" :x2="B" :y1="y(v)" :y2="y(v)" class="gr-raster" />

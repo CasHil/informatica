@@ -50,7 +50,7 @@ Veelgemaakte fouten: de titel of naam als primaire sleutel kiezen (kan dubbel vo
 
 ## Opdracht 5
 
-**e.** In dit ontwerp 1 rij (het lid in leden). In één grote lijst moet je de woonplaats bij elke uitlening van dat lid aanpassen: evenveel rijen als dat lid uitleningen heeft. Dat het boek zes keer is uitgeleend, doet er voor het verhuisde lid niet toe.
+**e.** In dit ontwerp 1 rij (het lid in leden). In één grote lijst moet je de woonplaats bij elke uitlening van dat lid aanpassen: 6 rijen, evenveel als dat lid uitleningen heeft.
 
 **f.** De verwijzing wijst naar een rij die niet meer bestaat. Bij die uitlening kun je niet meer zien wie het boek heeft geleend. (Dit voorkomen heet in een database "referentiële integriteit"; dat komt later in H1.6, niet toetsen.)
 

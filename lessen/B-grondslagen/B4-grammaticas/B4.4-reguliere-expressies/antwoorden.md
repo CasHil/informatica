@@ -14,7 +14,7 @@ Veelgemaakte fouten:
 
 Korter kan ook, met `{3}` en `{2}` (het getal tussen accolades zegt hoe vaak): `[1-9][0-9]{3} ?[A-Z]{2}`. Dat is niet geleerd; wie het kent, mag het gebruiken.
 
-Voor wie doorvraagt: de echte postcode gebruikt SA, SD en SS niet. Een patroon dat die drie uitsluit, is `[1-9][0-9][0-9][0-9] ?([A-RT-Z][A-Z]|S[BCE-RT-Z])`: de eerste letter is geen S, of het is een S met daarna geen A, D of S. Getest: 1234 SA, 1234 SD en 1234 SS passen niet; 1234 SB, 1234 AS en 1234 ST wel. (nakijken: de uitgesloten combinaties bij een officiële bron.)
+Voor wie doorvraagt: de echte postcode gebruikt SA, SD en SS niet. Een patroon dat die drie uitsluit, is `[1-9][0-9][0-9][0-9] ?([A-RT-Z][A-Z]|S[BCE-RT-Z])`: de eerste letter is geen S, of het is een S met daarna geen A, D of S. Getest: 1234 SA, 1234 SD en 1234 SS passen niet; 1234 SB, 1234 AS en 1234 ST wel. Dit patroon sluit alleen SA, SD en SS uit. Volgens Wikipedia worden ook de letters F, I, O, Q, U en Y niet gebruikt; controleer beide bij PostNL (postnl.nl) voor je dit aan de klas vertelt.
 
 ## Opdracht 2
 

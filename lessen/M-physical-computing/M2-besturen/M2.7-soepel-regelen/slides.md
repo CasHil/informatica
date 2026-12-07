@@ -1,0 +1,329 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "M2.7 Soepel regelen"
+info: Informatica vwo, keuzethema M Physical computing, subdomein M2 Ontwikkeling.
+layout: cover
+transition: fade
+---
+
+# Soepel regelen
+
+Een kamer op precies 20 graden
+
+<!--
+Les M2.7 (alleen vwo). Vorige les in het thema: M2.6 eindopdracht. Volgende les: M2.8 Meer dingen tegelijk doen.
+Klaarleggen: wisbordjes en stiften, werkblad M2.7 (één per leerling), exit-tickets, computers met Thonny en het bestand regelaar.py (materiaal/). Een micro:bit is niet nodig.
+-->
+
+---
+clicks: 1
+---
+
+# De verwarming gaat uit bij 20 graden. En dan?
+
+Wat doet de temperatuur in de kamer daarna? Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Hij blijft precies 20', 'Hij stijgt nog even door', 'Hij daalt meteen', 'Hij schommelt zonder reden']" :goed="1" />
+
+<!--
+VOORKENNIS (0:00 tot 0:04). Ophalen uit M2.2: aan/uit-regeling en traagheid. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed: B. De verwarming is nog warm en geeft nog warmte af, dus de temperatuur loopt door. Dat heet traagheid.
+Wie A kiest, ziet de verwarming als een knop zonder nawerking. Wie C kiest, denkt dat uit meteen koud is.
+Vervolgvraag mondeling: "Wat gebeurt er dan als de kamer te warm is geworden?" Het wordt weer afgekoeld, dus de regeling schakelt steeds aan en uit. Dat gaan we zo zien.
+-->
+
+---
+layout: statement
+---
+
+# Jij bent de regelaar
+
+Elke drie minuten kies je een vermogen. Houd de kamer op 20 graden.
+
+<!--
+ONTDEKKEN (0:04 tot 0:05). Nog geen woord over "proportioneel". De klas is de regelaar en krijgt de volgende slide als spel.
+Afspraak: de klas kiest samen, ik klik. Eén leerling noteert de keuzes op het bord.
+-->
+
+---
+
+# Houd de kamer op 20 graden
+
+<HandRegelen />
+
+<!--
+ONTDEKKEN (0:05 tot 0:10). Bedien deze slide in het venster dat de klas ziet.
+Ronde 1: de klas kiest voor elke drie minuten een vermogen (0, 25, 50, 75 of 100%). Tien keuzes, dus 30 minuten. Ik klik en laat de lijn groeien.
+Verwacht: het eerste deel staat iedereen op 100, dan schiet de kamer door of de klas remt te laat. De verwarming is traag (traagheid uit M2.2).
+Daarna "Opnieuw": ronde 2. Vraag: "Welke regel ga je nu volgen?" Laat een paar leerlingen hun regel hardop zeggen.
+Ik zeg nog niets over proportioneel. Vragen die helpen: "Waarom nu 50 en net 100?" "Wat deed je toen je dichtbij 20 kwam?"
+-->
+
+---
+layout: statement
+clicks: 1
+---
+
+# Welke regel volgde jij?
+
+<v-click>
+
+Hoe verder **onder** 20, hoe harder de verwarming
+
+</v-click>
+
+<!--
+ONTDEKKEN (0:10 tot 0:12). Eerst een paar leerlingen hun regel laten zeggen, daarna pas klikken.
+Vrijwel iedereen zegt iets als: "ver weg: vol, dichtbij: zachter, op 20: uit". Dat is het idee van deze les.
+Zeg: "Jullie hebben net een regeling bedacht. Die heet proportioneel: het vermogen hoort bij hoe ver je van het doel zit. We maken er een formule van."
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Het vermogen van zo'n regeling uitrekenen
+- Uitleggen waarom hij onder 20 blijft hangen
+- Voorspellen wat een sterkere regeling doet
+
+</Stagger>
+
+<!--
+DOELEN (0:12 tot 0:13). De doelen komen bewust na het spel: de klas heeft het idee zelf gevonden.
+Waarom dit ertoe doet: een aan/uit-regeling is ruw en slijt de apparatuur. Bijna elke thermostaat, drone en cruisecontrol regelt soepeler, met precies dit idee.
+Doel 1 controle ik in moment 1 en 2 en in exit-ticket vraag 1. Doel 2 in moment 3 en vraag 2. Doel 3 in moment 4 en vraag 3.
+-->
+
+---
+clicks: 2
+---
+
+# Aan/uit schiet steeds door het doel
+
+<KamerGrafiek regeling="aanuit" :tot="[0, 30, 60]" :cijfers-vanaf="2" />
+
+<!--
+UITLEG stap 0 (0:13 tot 0:14). Dit is de aan/uit-regeling uit M2.2, op dezelfde kamer. Eerst voorspellen: "Waar eindigt de lijn?"
+Klik 1: de eerste 30 minuten, de kamer schiet over 20 heen. Klik 2: de rest en drie getallen: hoogste 21,9, laagste 19,7. De verwarming schakelt 7 keer.
+Zeg: "Alles of niets. Wat jullie net deden, was zachter."
+-->
+
+---
+clicks: 9
+---
+
+# Het vermogen is de afwijking maal KP
+
+<script setup>
+const code = `DOEL = 20
+KP = 40
+meting = 17
+afwijking = DOEL - meting
+vermogen = KP * afwijking
+if vermogen > 100:
+    vermogen = 100
+if vermogen < 0:
+    vermogen = 0
+print(vermogen)`
+const stappen = [
+  { regel: 1, vars: { DOEL: 20 }, zeg: 'Het doel: 20 graden.' },
+  { regel: 2, vars: { KP: 40 }, zeg: 'KP: hoeveel procent vermogen per graad afwijking.' },
+  { regel: 3, vars: { meting: 17 }, zeg: 'De sensor meldt 17 graden.' },
+  { regel: 4, vars: { afwijking: 3 }, zeg: 'Hoe ver zit ik er onder? 20 min 17 is 3 graden.' },
+  { regel: 5, vars: { vermogen: 120 }, zeg: '3 graden maal 40 procent per graad is 120 procent.' },
+  { regel: 6, zeg: 'Meer dan 100 kan niet. Is 120 groter dan 100? Ja.' },
+  { regel: 7, vars: { vermogen: 100 }, zeg: 'Dan wordt het 100: vol vermogen.' },
+  { regel: 8, zeg: 'Is 100 kleiner dan 0? Nee, deze regel doet niets.' },
+  { regel: 10, uit: '100', zeg: 'De regelaar vraagt vol vermogen.' },
+]
+</script>
+
+<style>
+.cs { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) !important; }
+</style>
+
+<CodeSpoor :code="code" :stappen="stappen" />
+
+<!--
+UITLEG stap 1 en VOORDOEN (0:14 tot 0:19). Eén nieuw idee: vermogen = KP maal de afwijking, daarna begrenzen tussen 0 en 100. Eén klik per denkstap.
+Klik 1: "Het doel staat vast: 20 graden." Klik 2: "KP is hoeveel procent vermogen ik per graad afwijking geef. Ik kies 40."
+Klik 3: "De sensor meldt 17 graden." Klik 4: "Hoe ver zit ik onder het doel? 20 min 17 is 3. Dat is de afwijking."
+Klik 5: "Drie graden maal veertig procent is honderdtwintig procent." Klik 6 en 7: "Meer dan honderd kan een verwarming niet. Dus ik kap af op honderd."
+Klik 8: "Onder nul kan ook niet, maar hier is het 100, dus dit gebeurt niet." Klik 9: "De regelaar vraagt vol vermogen."
+Nieuw ten opzichte van M2.2: regel geeft nu een vermogen van 0 tot 100 terug, niet 1 of 0. Zeg erbij: de afwijking is hier het verschil met het doel, geen Python-fout. Een kamer die al warmer is dan 20 geeft een negatieve afwijking en dus een negatief vermogen: dat kappen we af op 0 (werkblad opdracht 1e).
+Bewust nog niet: KP kiezen, en waar de temperatuur uiteindelijk blijft.
+-->
+
+---
+clicks: 1
+---
+
+# Meting 19,5 graden, KP is 40. Vermogen?
+
+<Keuze :opties="['0,5', '39,5', '780', '20']" :goed="3" />
+
+<!--
+CONTROLE 1 (0:19 tot 0:20). Wisbordjes tegelijk omhoog. Doel 1.
+Goed: D. Afwijking 20 min 19,5 is 0,5; maal 40 is 20.
+Wie A kiest, vergat KP. Wie B kiest, trok de afwijking van KP af in plaats van te vermenigvuldigen. Wie C kiest, rekende met de meting (40 maal 19,5) in plaats van met de afwijking.
+Minder dan 80% goed: slide 8 nog eens, nu met de klas de code hardop doorlopen met meting 19,5.
+-->
+
+---
+clicks: 1
+---
+
+# Meting 15 graden, KP is 40. Vermogen?
+
+<Keuze :opties="['5', '40', '100', '200']" :goed="2" />
+
+<!--
+CONTROLE 2 (0:20 tot 0:22). Doel 1, nu met het begrenzen.
+Goed: C. Afwijking 5, maal 40 is 200, maar het kan maar tot 100.
+Wie D kiest, vergat te begrenzen: "Een verwarming kan niet 200 procent." Wie B kiest, nam de afwijking niet: ze rekenden 40 en bleven daar. Wie A kiest, stopte bij de afwijking.
+Minder dan 80% goed: het begrenzen op het bord doen met meting 16. Doorgaan pas als het sleept.
+-->
+
+---
+clicks: 1
+---
+
+# KP is 40. Waar komt de temperatuur uiteindelijk?
+
+<Keuze :opties="['Precies op 20', 'Net boven 20', 'Rond 20, schommelend', 'Net onder 20']" :goed="3" />
+
+<!--
+UITLEG stap 2 (0:22 tot 0:23). Voorspellen vóór het beeld; dit is geen controle van een doel.
+Laat ze stemmen en zeg niet wat goed is. De meeste leerlingen kiezen A. Klik dan en ga naar de volgende slide: daar staat het antwoord in beeld.
+-->
+
+---
+clicks: 3
+---
+
+# Hij komt niet op 20
+
+<KamerGrafiek regeling="p" :kp="40" :tot="[0, 15, 30, 60]" />
+
+<!--
+UITLEG stap 2 (0:23 tot 0:25). Klik 1: de eerste 15 minuten, vol vermogen, dan zachter. Klik 2: tot 30 minuten, het schiet een beetje door (20,5) en zakt terug. Klik 3: de rest en de getallen.
+Na 60 minuten staat de kamer op 19,4 en zakt of stijgt nauwelijks nog. Die laatste 0,6 graden gaat niet meer weg. Dat noem ik de blijvende afwijking.
+"Waarom stopt hij hier? De regelaar vraagt toch steeds meer als hij onder 20 zit?" Laat ze even denken, ga dan naar de volgende slide.
+Als leerlingen aan A kleefden: dit is precies de verrassing.
+-->
+
+---
+clicks: 4
+---
+
+# Op 20 vraagt de regelaar niets
+
+<Evenwicht :kp="40" />
+
+<!--
+UITLEG stap 2 (0:25 tot 0:28). Eén klik per kamertemperatuur. Eén nieuw idee: de regelaar vraagt alleen iets als de afwijking niet nul is, maar de kamer verliest steeds warmte.
+Linker balk: wat de regelaar vraagt. Rechter balk: wat nodig is om de temperatuur precies te houden (de kamer verliest meer warmte naarmate het binnen warmer is).
+Klik 1, 18 graden: "Hij vraagt 80, er is maar 24 nodig. Veel meer erbij dan er weg loopt: de kamer wordt warmer."
+Klik 2, 19 graden: "Hij vraagt 40, er is 27 nodig. Nog steeds meer."
+Klik 3, 19,3 graden: "Hij vraagt 28, er is 27,9 nodig: evenwicht. Hier blijft de kamer. Dit is de blijvende afwijking: 0,7 graden."
+Klik 4, 20 graden: "Op het doel vraagt hij 0. Maar er is 30 nodig. Dus de kamer koelt weer af. Hij kan dus niet op 20 blijven."
+Zeg: "Een proportionele regelaar heeft een afwijking nodig om iets te doen. Zonder afwijking doet hij niets, dus kan hij ook geen warmteverlies goedmaken."
+-->
+
+---
+clicks: 1
+---
+
+# Hij vraagt 10, er is 27 nodig. Wat nu?
+
+KP is 10 en de kamer is 19 graden. Wat doet de temperatuur?
+
+<Keuze :opties="['Hij daalt', 'Hij stijgt', 'Hij blijft op 19', 'Hij schommelt']" :goed="0" />
+
+<!--
+CONTROLE 3 (0:28 tot 0:29). Doel 2. Zeg erbij: "KP is 10 en de afwijking is 1 graad, dus de regelaar vraagt 10 procent. Voor het houden van 19 graden is 27 nodig."
+Goed: A. Hij vraagt 10 en er is 27 nodig: er verdwijnt meer warmte dan erbij komt, dus de kamer koelt af. Daardoor wordt de afwijking groter, dus de regelaar vraagt meer, tot vraag en nodig gelijk zijn: bij 17,7 graden.
+Wie B kiest, gaat ervan uit dat de verwarming aanstaat dus de temperatuur stijgt. Terug naar de balken: "Wat vraagt hij, en wat is nodig?" Wie C kiest, denkt dat 19 de rust is: het is rust alleen als vraag en nodig gelijk zijn.
+-->
+
+---
+clicks: 1
+---
+
+# KP wordt vijf keer zo groot: 200. Wat gebeurt er?
+
+<Keuze :opties="['Alles blijft gelijk', 'Kleinere afwijking, meer doorschieten', 'Grotere afwijking', 'Een tragere regeling']" :goed="1" />
+
+<!--
+CONTROLE 4 (0:29 tot 0:30). Doel 3. Voorspel eerst, kijk dan op de volgende slide.
+Goed: B. Een grotere KP geeft bij dezelfde afwijking meer vermogen, dus de blijvende afwijking is kleiner. Maar de verwarming is traag, dus een hoog vermogen schiet verder door.
+Wie A kiest, denkt dat KP niet uitmaakt: laat de volgende slide zien. Wie C kiest, draait het om. Wie D kiest, verwart een sterkere regelaar met een tragere: de kamer bereikt het doel eerder.
+-->
+
+---
+
+# Wat doet KP? Kies zelf
+
+<KpDemo />
+
+<!--
+UITLEG stap 3 (0:30 tot 0:34). Bedien deze slide in het venster dat de klas ziet. Eén nieuw idee: KP is een afweging.
+Laat de klas eerst hun voorspelling van moment 4 vergelijken: klik KP 40, dan KP 400.
+KP 10: blijvende afwijking 2,3 (laagste na 20 minuten: 17,3). KP 40: afwijking 0,6 en hoogste 20,5. KP 100: afwijking 0,4, hoogste 21,2. KP 400: afwijking 0,1 en hoogste 21,6, bijna weer aan/uit.
+Zeg: "Een klein KP is soepel maar slordig. Een groot KP is nauwkeurig maar nerveus. Een goede regelaar zoekt een tussenweg."
+Vergelijk ook "aan/uit" met KP 400: lijkt veel op elkaar. Aan/uit is KP oneindig.
+Bewust niet: hoe je de blijvende afwijking toch wegwerkt (werkblad opdracht 4, extra voor vwo).
+De getallen zijn die na 60 minuten, net als in regelaar.py.
+-->
+
+---
+
+# Nu jij: eerst samen, dan alleen
+
+Opdracht 1 doen we samen, ook 1f en 1g. Daarna kies je je route.
+
+- Basis: opdracht 2, dan 3
+- Verdieping: opdracht 3, dan 2
+
+<Timer :minuten="8" />
+
+<!--
+BEGELEIDE INOEFENING (0:34 tot 0:38) en ZELFSTANDIG WERKEN (0:38 tot 0:46).
+Eerst opdracht 1 op het werkblad: 1a ik doe (meting 18), 1b wij doen (meting 19,2), 1c, 1d, 1e jij doet. Na 1c en 1d de antwoorden op het wisbordje.
+Alleen starten met zelfstandig werken als 1c (100) en 1e (0) bij bijna iedereen goed zijn. Anders eerst 1e klassikaal: "Meting 21: de kamer is te warm. Wat doet de verwarming?"
+Eerst 1f en 1g (1 minuut). Basis: opdracht 2a tot en met 2c (Python, 7 minuten met opstarten). Verdieping: opdracht 3a tot en met 3c op papier (7 minuten). De rest is huiswerk: ongeveer 12 minuten basis, 20 minuten verdieping.
+Geen computers? Opdracht 2: lees de getallen af in de demo van de vorige slide.
+Micro:bit aanwezig? Opdracht 5 (extra): microbit_kamer.py.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Meting 18, KP 25. Wat vraagt de regelaar?
+2. Waarom blijft de kamer onder het doel?
+3. Wat verandert er als KP groter wordt?
+
+<!--
+EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+Antwoorden: 1. Afwijking 2, maal 25 is 50 procent (doel 1). 2. Op het doel vraagt de regelaar 0, terwijl de kamer wel warmte verliest. Alleen met een afwijking is er vermogen (doel 2). 3. Kleinere blijvende afwijking, maar meer doorschieten (doel 3).
+Ik sorteer na de les op vraag 2. Bij veel fout begin ik M2.8 met de evenwichtsbalken.
+-->
+
+---
+layout: end
+---
+
+# En als er meer is te doen?
+
+Volgende les: meer dingen tegelijk
+
+<!--
+AFSLUITING (0:49). Vooruitblik op M2.8. Een echte machine regelt niet alleen, hij knippert, luistert naar een knop en praat met een scherm. Hoe doet één processor dat tegelijk?
+-->

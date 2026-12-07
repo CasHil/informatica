@@ -7,19 +7,19 @@
 | **Eindtermen** | E1 (structuur en werking van digitale artefacten uitleggen met lagen, componenten en interactie) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | E1.7 Het internet: adressen, namen en routes |
 | **Volgende les** | E1.9 Een app ontleden in lagen |
 | **Voorkennis** | DNS zet een naam om in een adres en routers geven pakketjes door (E1.7); een pakketje heeft een ontvanger en een afzender (E1.6); de drie lagen fysiek, logisch en toepassing (E1.1) |
 
-**Aanname over E1.1 tot en met E1.6.** Ik neem aan dat E1.1 de woorden fysieke laag, logische laag en toepassingslaag heeft vastgelegd en dat E1.6 pakketjes en netwerklagen heeft behandeld. Deze les leunt daar nauwelijks op: ik zeg één zin dat de browser een programma in de toepassingslaag is. Ik laat de netwerkafspraken (IP, pakketjes) buiten beschouwing; HTTP komt alleen als "de afspraak tussen browser en server". E1.9 brengt alles samen in lagen. Het woord "methode" gebruik ik hier alleen voor GET in een verzoek; in D1.15 is een methode iets anders (een functie van een object). Ik zeg dat in een zin als een leerling erover struikelt.
+**Aansluiting op E1.6 en E1.7.** E1.7 eindigt waar het pakketje bij de server aankomt; deze les kijkt wat er in dat pakketje zit. HTTP is de afspraak van de toepassingslaag (de bovenste van de vier netwerklagen uit E1.6): ik zeg dat één keer bij slide 5. Transport, internet en verbinding komen hier niet terug; E1.9 brengt alles samen. Het woord "methode" gebruik ik alleen voor GET in een verzoek; in D1.15 is een methode iets anders (een functie van een object). Ik zeg dat in een zin als een leerling erover struikelt.
 
 ## Leerdoelen
 
 Aan het eind van deze les kan de leerling:
 
 1. een URL opdelen in schema, host en pad en zeggen waar elk deel voor dient;
-2. in een verzoek en een antwoord de methode, het pad, de statuscode en de inhoud aanwijzen en met de statuscode zeggen of het gelukt is en wie de fout maakte;
+2. in een verzoek en een antwoord het pad, de host en de statuscode aanwijzen en met de statuscode zeggen of het gelukt is en wie de fout maakte;
 3. de stappen die een browser doet om één pagina te tonen in de goede volgorde zetten en uitleggen waarom één pagina meer dan één verzoek kost.
 
 Waarom dit ertoe doet: elke app die iets van internet haalt, praat zo met een server. Wie de berichten kan lezen, ziet in één oogopslag waarom een pagina niet laadt en wie er iets aan kan doen.
@@ -53,6 +53,7 @@ Tijdsom: 4 (voorkennis) + 8 (ontdekken) + 1 (doelen) + 5 (stap 1 en controle 1) 
 - Wie A of D kiest, slaat het opzoeken over: een router kan niets met een naam (het rollenspel van vorige les).
 - Wie C kiest, ziet alleen het eindresultaat.
 - Vervolgvraag, mondeling: "Het pakketje komt aan bij de server. Wat zit erin?" Dat is de opmaat naar het ontdekken.
+- Briefjes van E1.7: leerlingen die bij het exit-ticket van E1.7 schreven dat een router de hele route kent, krijgen nu in één zin de herhaling: "Elke router kent alleen de volgende stap voor het begin van het adres." Dat kost een halve minuut, niet meer.
 
 ## Uitleg in kleine stappen
 
@@ -70,7 +71,7 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 
 1. Slide 3: het antwoord van example.com, afgekort. Opdracht in tweetallen, 3 minuten: "Schrijf op een briefje het bericht dat de browser stuurde om dit terug te krijgen. Zo kort mogelijk, maar de server moet weten wat je wilt."
 2. Ik loop rond en kies drie briefjes: één kort ("geef me example.com"), één met pagina, één met de computernaam.
-3. Slide 4: eerst het echte verzoek (drie regels), dan na een klik het begin van het antwoord. Ik laat de briefjes ermee vergelijken. Wat hadden jullie, wat niet? "GET" betekent: geef mij. "/" is de pagina, "Host" is de computer.
+3. Slide 4: eerst het verzoek (drie regels), dan na een klik het begin van het antwoord. Ik laat de briefjes ermee vergelijken. Wat hadden jullie, wat niet? "GET" betekent: geef mij. "/" is de pagina, "Host" is de computer.
 4. Slide 5: de klas zegt in eigen woorden wat er gebeurde. Dan komt de naam: browser en server, verzoek en antwoord.
 
 Vragen die helpen: "Wat moet de server weten?", "Waar staat dat het gelukt is?", "Wie bedenkt hoe dit eruit moet zien?" (antwoord: een afspraak, die heet HTTP).
@@ -106,7 +107,7 @@ Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 Wat de foute antwoorden betekenen:
 
 - Moment 1, B: de leerling haalt computer en pagina door elkaar. C: Accept is geen pagina. D: de leerling kijkt naar het antwoord.
-- Moment 2, B: de leerling denkt dat DNS het pad kent; DNS kent alleen computernamen. A: de leerling haalt afspraak en computer door elkaar.
+- Moment 2, B: de leerling denkt dat DNS het pad kent; DNS kent alleen computernamen. A: de leerling haalt afspraak en computer door elkaar. D: de leerling kijkt naar de bestandsnaam.
 - Moment 3, C: de leerling denkt dat elke fout een serverfout is; 5 is de server zelf stuk, 4 is de vraag niet goed.
 - Moment 4, A: een pagina is één verzoek. B: de HTML is vergeten. D: de DNS-opzoeking is meegeteld.
 - Moment 5, A: 404 als serverfout gelezen. C: DNS erbij gehaald (dan was er geen antwoord gekomen). D: 404 gelezen als 301.
@@ -143,7 +144,7 @@ Havo: 3 + 2 + 3 = 8 minuten. Vwo: 3 + 2 + 3 = 8 minuten. Opdracht 3e is extra vo
 3. Waarom kost één pagina meerdere verzoeken? (doel 3)
 4. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 2. Wie "de server" schrijft, krijgt aan het begin van E1.9 een korte herhaling: 4xx en 5xx. Slide 19 is de vooruitblik op E1.9.
+Na de les sorteer ik de briefjes op vraag 2. Wie "de server" schrijft, krijgt een mondelinge uitleg van 4xx en 5xx bij controle 3 van E1.9 (de vraag over het antwoord van de server). Slide 19 is de vooruitblik op E1.9.
 
 ## Differentiatie havo/vwo
 
@@ -170,7 +171,7 @@ Na de les sorteer ik de briefjes op vraag 2. Wie "de server" schrijft, krijgt aa
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Slide 7, 9, 11, 12 en 14 zijn klikgestuurd: terug klikken en springen werkt. Bedien ze in het venster dat de klas ziet.
 - **Een echte uitwisseling bekijken (liever live).** Optie 1: de ontwikkelaarstools van een browser (F12, tabblad Netwerk, pagina opnieuw laden). Optie 2: het Python-programma uit opdracht 7 met `http.client` tegen example.com. Het programma stuurt `GET / HTTP/1.1`, `Host: example.com` en `Accept-Encoding: identity`; dat is gecontroleerd tegen een lokale server met Python 3.13.
-- **Afgedrukte terugval.** Slide 3, slide 4 en het kader onderaan het werkblad tonen een afgekort antwoord van example.com. Ik schreef ze zonder netwerk (de bouwomgeving kon example.com niet bereiken). Ze zijn gebaseerd op wat de site tot mijn weten teruggeeft (voorpagina "Example Domain", 1256 bytes) en zijn daarom bewust afgekort.
+- **Afgedrukte terugval.** Slide 3, slide 4 en het kader onderaan het werkblad tonen een vereenvoudigd voorbeeld van een antwoord van example.com, en op de slides en in het werkblad staat dat ook. Het is zonder netwerk uit het hoofd geschreven (voorpagina "Example Domain", 1256 bytes) en niet gemeten. De echte uitvoer heeft meer kopregels en andere waarden. Zeg dat hardop bij slide 3.
 - nakijken: voor de les één keer zelf het script uit opdracht 7 draaien of de ontwikkelaarstools openen. Statuscode, kopregels en pagina-inhoud van example.com kunnen sinds mijn bron veranderd zijn (kopregels zoals Content-Type kunnen een extra deel hebben, bijvoorbeeld `charset=UTF-8`). Als het afwijkt, noem ik het hardop: "De afspraak is hetzelfde, de details wisselen."
 - Python 3.11 of nieuwer: het programma gebruikt alleen `http.client`; er is geen foutmelding die per versie verschilt. Als de school internet blokkeert, werkt alleen de afgedrukte terugval.
 - Voorbeelddomeinen: example.com en example.nl zijn voor voorbeelden gereserveerd (RFC 2606, 1999). De pagina's `/nieuws.html`, `/rooster.html` en `/over.html` bestaan niet echt.

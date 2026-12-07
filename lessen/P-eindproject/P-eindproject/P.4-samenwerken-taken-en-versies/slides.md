@@ -1,0 +1,307 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "P.4 Samenwerken: taken, planning en versiebeheer"
+info: Informatica havo/vwo, eindproject P.
+layout: cover
+transition: fade
+---
+
+# Samen bouwen
+
+Eindproject, les 4: taken, planning en versiebeheer
+
+<!--
+Les P.4. Vorige les: ontwerpen voor je bouwt (P.3). Volgende les: bouwronde 1, de kern (P.5).
+Klaarleggen: werkblad P.4 (één per leerling, plus één groepsblad per groep), wisbordjes en stiften, briefjes voor het exit-ticket.
+Computers: elke leerling heeft er een. Op elke computer staat vooraf het gekozen gereedschap voor versiebeheer (zie lesplan, Materiaal), is een naam en e-mailadres voor de commits ingesteld, en staan `punten_1.py` en `punten_2.py` klaar in de gedeelde map.
+De groepen (3 of 4 leerlingen) zijn al ingedeeld en zitten bij elkaar. De docent heeft de eisenlijst van elke groep uit P.2 en de functiekaarten uit P.3 bij de hand.
+Opbouw van de les: 10 minuten klassikaal, dan alleen oefenen, twee korte klassikale momenten vlak voor het onderdeel waar ze over gaan, en tot slot het groepswerk.
+-->
+
+---
+clicks: 1
+---
+
+# Waarom bewaarde je in D1.24 een kopie?
+
+<Keuze :opties="['Het ziet er netjes uit', 'De docent wil het zo', 'Als het misgaat, kun je terug', 'Het programma wordt er sneller van']" :goed="2" />
+
+<!--
+VOORKENNIS (0:00 tot 0:02). Ophalen uit D1.24 en D2.4.
+Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed is C: een kopie is een vangnet. Wie A, B of D kiest, ziet de kopie als een regel in plaats van een hulpmiddel.
+Vervolgvraag, mondeling: "Hoe heette de kopie? En wat gebeurt er als je vijf kopieën hebt?" Laat het even hangen: dat is de ontdekking van zo.
+-->
+
+---
+clicks: 1
+---
+
+# Drie mensen slaan op in één bestand. Wat blijft er over?
+
+Sam, Lotte en Daan beginnen met dezelfde versie. Elk past één andere functie aan.
+
+<Keuze :opties="['Alle drie de wijzigingen', 'Alleen die van Daan, de laatste', 'Alleen die van Sam, de eerste', 'Niets: het bestand is leeg']" :goed="1" />
+
+<!--
+ONTDEKKEN (0:02 tot 0:03). CONTROLE 1, zonder norm: dit is een voorspelling, geen toets.
+Vertel de situatie in twee zinnen: ze werken tegelijk, elk op de eigen computer, en slaan na elkaar op in dezelfde gedeelde map. Daan als laatste.
+Iedereen schrijft een letter. Bordjes omhoog. Tel de handen per letter op het bord. Dan pas klikken.
+Goed is B. Wie A kiest, verwacht dat de computer de wijzigingen zelf samenvoegt: dat doet een bestand niet. Op slide 4 kijken we ernaar.
+-->
+
+---
+clicks: 3
+---
+
+# Elke keer opslaan wist wat een ander deed
+
+<Overschrijven />
+
+<!--
+ONTDEKKEN (0:03 tot 0:05). Eén klik per opslagmoment.
+Stand 0: alle drie dezelfde start. Zeg: "Wie slaat eerst op? Sam. Voorspel: wat staat er nu in het bestand?"
+Klik 1: Sam. Klik 2: Lotte begon bij de oude versie en slaat het hele bestand op. Sams functie is weg. Klik 3: Daan. Alleen zijn functie is nieuw.
+Vraag: "Wie merkt dit?" Niemand: er komt geen melding. Dat is het gemene.
+Vraag aan de klas: "Wat zou je afspreken zodat dit niet gebeurt?" Drie voorstellen op het bord, in een halve minuut: ieder zijn eigen bestand, om de beurt, een nieuwe naam bij elke versie. Niet uitpraten, het gaat om de volgende slide.
+-->
+
+---
+
+# En kopieën met een nieuwe naam helpen ook niet
+
+`aanwezigheid.py`  `aanwezigheid_nieuw.py`  `aanwezigheid_def.py`  `aanwezigheid_def2_lotte.py`  `aanwezigheid_echt_def.py`
+
+<v-click>
+
+Welke werkt? Wie veranderde wat? Hoe ga je terug?
+
+</v-click>
+
+<!--
+ONTDEKKEN (0:05 tot 0:06, samen met slide 6). Een map na drie weken. Laat de klas de namen lezen.
+Vraag: "Welke is de laatste versie die werkt?" Niemand weet het. Klik: de drie vragen die bij zo'n map horen.
+Koppel aan de voorstellen van het bord: ieder zijn eigen bestand lost het overschrijven op, maar niet de rommel. Om de beurt werken lost het overschrijven op, maar kost tijd.
+"Wat zou een systeem moeten kunnen?" Twee leerlingen antwoorden. Noteer: alle versies bewaren, bij elke versie zeggen wat er veranderde, terug kunnen. Meteen door naar slide 6.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Versiebeheer bewaart <Marker>elke versie</Marker> met een bijschrift
+
+<!--
+ONTDEKKEN (0:06). De ontdekking krijgt één naam: versiebeheer. Git is het bekendste programma hiervoor.
+De woorden commit, boodschap en geschiedenis komen op slide 8, bij het plaatje. Hier alleen: een programma dat elke versie bewaart, met een bijschrift.
+Het delen met je groep (ophalen en doorsturen) komt in P.5. Vandaag werkt iedereen op zijn eigen computer.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Een versie vastleggen met een goede boodschap
+- Terugkijken en een versie terugdraaien
+- Taken verdelen op een takenbord
+
+</Stagger>
+
+<!--
+DOELEN (0:06 tot 0:07).
+Waarom dit ertoe doet: je werkt straks met zijn drieën of vieren aan één product, in negen lessen. Zonder afspraken wist iemand zonder het te merken het werk van een ander. Met versies kun je altijd terug, met een bord weet iedereen wat er van hem verwacht wordt.
+Zeg erbij hoe de les loopt: eerst vastleggen en zelf oefenen, dan terugdraaien en weer oefenen, dan het bord met de groep.
+-->
+
+---
+clicks: 3
+---
+
+# Een versie vastleggen: commit
+
+<Geschiedenis :vanaf="0" />
+
+<!--
+UITLEG stap 1 en VOORDOEN (0:07 tot 0:09, twee minuten). Eén nieuw idee: een commit. Een versie vastleggen heet een commit, het bijschrift de boodschap, de lijst rechts de geschiedenis.
+Stand 0: "Mijn programma werkt: het totaal van drie punten is 10. Dit wil ik bewaren. Ik denk eerst: wat werkt er nu? Dat wordt mijn boodschap."
+Klik 1: "Ik leg het vast. Boodschap: Totaal van een lijst punten werkt. Niet 'update', want over een week weet ik dan niets meer."
+Klik 2: "Nu bouw ik gemiddelde erbij. De gele regels zijn nieuw. Het werkt, maar het staat alleen op mijn computer, nog niet in de geschiedenis."
+Klik 3: "Weer vastleggen: Gemiddelde toegevoegd. Nu kan ik altijd terug naar een van beide. Mijn regel: leg vast als iets werkt, niet als iets half af is."
+Het echte gereedschap laat je op slide 10 zien, terwijl de klas begint.
+-->
+
+---
+clicks: 1
+---
+
+# Welke boodschap helpt je over een week?
+
+<Keuze :opties="['update', 'fix', 'def2', 'Percentage per speler toont 80 bij 8 van 10']" :goed="3" />
+
+<!--
+CONTROLE 2 (0:09 tot 0:10). Wisbordjes, tegelijk omhoog.
+Goed is D: de boodschap zegt wat er nu werkt of wat er veranderd is, zodat iemand anders (of jij zelf) hem kan lezen zonder de code te openen.
+Wie A of B kiest, schrijft wat er gebeurde, niet wat het opleverde. Wie C kiest, gebruikt het oude kopienamen-systeem opnieuw.
+Vervolgvraag: "Wie leest deze boodschap later?" Je groepsgenoten, en jijzelf over een week.
+Minder dan 80% goed: slide 8 terug, klik 1 en 3, en laat twee leerlingen een betere boodschap bedenken. Pas daarna slide 10.
+-->
+
+---
+
+# Zoek deze handelingen in jouw gereedschap
+
+| | Met knoppen | In de terminal |
+| --- | --- | --- |
+| Starten | Repository maken | `git init` |
+| Vastleggen | Boodschap, Commit | `git add .`, `git commit -m "..."` |
+| Geschiedenis | Tabblad | `git log --oneline` |
+| Terugdraaien | Terugdraaien | `git revert --no-edit <id>` |
+
+<Timer :minuten="8" />
+
+<!--
+OEFENEN, deel A, stap 1 tot en met 4 (0:10 tot 0:18, alleen op de eigen computer). Werkblad deel A.
+Laat in de eerste minuut één keer zien hoe het gekozen gereedschap eruitziet: waar je de boodschap typt en waar de geschiedenis staat. De woorden zijn gelijk, de knoppen verschillen per programma. Voor het eerst vastleggen: bij de knoppen gebeurt "toevoegen" vanzelf, in de terminal eerst git add . typen.
+Tijd: opstarten telt mee. Wie het gereedschap kent, helpt de buurman. Wie na stap 4 klaar is, wacht en leest stap 5.
+Om 0:15: wie nog geen eerste commit heeft, help ik eerst. Afteken-punt 1 komt pas na stap 6.
+De drie commits van stap 2 tot en met 4 zijn de voorbereiding op slide 11: het programma geeft dan 13.
+Nakijken: de exacte knopnamen veranderen per versie en taal; kijk ze vooraf na op de computers van de klas.
+-->
+
+---
+clicks: 3
+---
+
+# Het ging mis. Welke versie was het?
+
+<Geschiedenis :vanaf="3" />
+
+<!--
+UITLEG stap 2 en VOORDOEN (0:18 tot 0:20, twee minuten). Alle leerlingen hebben nu zelf een bonuspunt-commit en zien 13. Eén nieuw idee: terugkijken en terugdraaien.
+Stand 3: "Twee versies, alles werkt. Ik wil een bonuspunt per cijfer en pas één regel aan."
+Klik 1: "Ik leg vast zonder eerst uit te voeren. Nu voer ik uit: 13. Dat moet 10 zijn. Het was al goed, dus de fout zit in wat nieuw is. Dat is het zoekgebied uit D1.23."
+Klik 2: "Ik klik de laatste versie aan en zie wat veranderde. Eén regel: een plus één erbij."
+Klik 3: "Ik draai deze versie terug. Er komt een nieuwe versie bij die de vorige ongedaan maakt. De oude versies staan er nog. Uitvoer: weer 10. Terugdraaien wist niets, de geschiedenis wordt alleen langer."
+-->
+
+---
+clicks: 1
+---
+
+# Commit drie maakt alles kapot. Wat doe je?
+
+<Keuze :opties="['Alles weggooien en opnieuw beginnen', 'Commit drie terugdraaien', 'De oude bestanden uit je hoofd overtypen', 'Wachten tot iemand anders het oplost']" :goed="1" />
+
+<!--
+CONTROLE 3 (0:20 tot 0:21). Wisbordjes, tegelijk omhoog.
+Goed is B. Wie A kiest, wil de geschiedenis weggooien terwijl alle eerdere versies goed waren. Wie C kiest, heeft het systeem niet nodig gehad. Wie D kiest, geeft de verantwoordelijkheid weg.
+Vervolgvraag: "Blijft commit drie in de lijst staan?" Ja, alles blijft staan. Dat is het idee.
+Minder dan 80% goed: slide 11 terug, klik 3, en één leerling doet stap 5 voor op het scherm. Dan pas verder.
+-->
+
+---
+
+# Draai de fout zelf terug
+
+1. Zoek de commit met het bonuspunt
+2. Welke regel veranderde?
+3. Draai die commit terug en voer uit
+4. Een groepsgenoot tekent af
+
+<Timer :minuten="5" />
+
+<!--
+OEFENEN, deel A, stap 5 en 6 (0:21 tot 0:26, alleen). Werkblad deel A.
+Afteken-punt 1: een groepsgenoot kijkt naar de geschiedenis: vier regels, waarvan één die de vorige terugdraait, en `punten.py` geeft weer 10.
+Vwo die klaar is: A7 (een oude versie bekijken). Havo die klaar is: vraag c en d van het werkblad.
+Een zwakke boodschap (`update`) bespreek ik bij het aftekenen. Opnieuw beginnen hoeft niet: de leerling schrijft de volgende boodschap goed.
+Om 0:24: wie stap 5 nog niet heeft, help ik eerst. Wat niet af is, is huiswerk (ongeveer 8 minuten).
+-->
+
+---
+clicks: 4
+---
+
+# Van lijst met eisen naar een takenbord
+
+<Takenbord />
+
+<!--
+UITLEG stap 3 en VOORDOEN (0:26 tot 0:28, twee minuten). Eén nieuw idee: een taak heeft één eigenaar en zegt wanneer hij klaar is. De eisen zijn die van een voorbeeldproduct, een aanwezigheidslijst voor een trainer. Jullie doen hetzelfde met jullie eigen eisen uit P.2.
+Stand 0: "Dit zijn de eisen. Een lijst is nog geen plan: wie doet wat, en wanneer?"
+Klik 1: "Eerst de moet-eisen, dan de zou-moeten-eisen. Kan-eisen alleen als er tijd over is. Ronde 1 is M1: dat is wat de gebruiker het meest wil."
+Klik 2: "M1 is te groot voor één persoon. Ik knip hem in taken, één per functiekaart uit P.3, plus één voor de test."
+Klik 3: "Elke taak heeft één eigenaar. Niet 'iedereen', want dan doet niemand het. En een 'klaar als' dat ik kan controleren zonder dat de eigenaar erbij is: 8 van 10 geeft 80."
+Klik 4: "Het bord klopt. Yara is klaar, Lotte bezig, Sam en Daan moeten nog beginnen. Dit is ook het antwoord op de ontdekking: wie één taak heeft in één bestand, schrijft zelden over iemand anders heen."
+-->
+
+---
+clicks: 1
+---
+
+# Welke taakkaart is goed?
+
+<Keuze :opties="['Menu bouwen. Eigenaar: iedereen', 'Alles testen. Eigenaar: Daan. Klaar als: het werkt', 'percentage(speler). Eigenaar: Lotte. Klaar als: 8 van 10 geeft 80', 'Mooi maken. Eigenaar: Yara. Klaar als: mooi']" :goed="2" />
+
+<!--
+CONTROLE 4 (0:28 tot 0:29). Wisbordjes, tegelijk omhoog.
+Goed is C: één taak, één eigenaar, een klaar-als dat een ander kan controleren.
+Wie A kiest, vindt "iedereen" een eigenaar: dan voelt niemand zich verantwoordelijk. Wie B kiest, ziet "het werkt" als controleerbaar: de vraag is voor wie, en bij welke invoer. Wie D kiest, laat "mooi" door de eigenaar beoordelen.
+Minder dan 80% goed: slide 14 terug, klik 3.
+Wat nu volgt: de groep, drie onderdelen achter elkaar.
+-->
+
+---
+
+# Nu met je groep: afspraken, bord, planning
+
+1. Rollen en vier werkafspraken
+2. Takenbord voor ronde 1 en 2
+3. Planning van P.5 tot en met P.11
+
+<Timer :minuten="17" />
+
+<!--
+OEFENEN, de groep (0:29 tot 0:46). Werkblad deel B, C en D, in deze volgorde.
+Deel B (0:29 tot 0:34, 5 minuten): rolkaart en vier werkafspraken. Ik kap de discussie niet af, maar bewaak de tijd.
+Deel C (0:34 tot 0:41, 7 minuten): het bord voor ronde 1 en 2 uit de eigen eisenlijst (P.2) en de functiekaarten (P.3). Afteken-punt 2 om 0:41: ik kijk naar het bord en vraag één leerling: "Waar zie ik dat Lotte klaar is?"
+Deel D (0:41 tot 0:46, 5 minuten): de planning van P.5 tot en met P.11 beginnen. Het bord voor ronde 3 en 4 is huiswerk.
+Ik loop eerst langs groepen die bij controle 4 twijfelden. Bij vastlopen op het gereedschap: eerst het werkblad, dan de buurman, dan ik.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Boodschap voor je commit van `percentage()`
+2. Commit 7 maakt alles kapot. Wat doe je?
+3. Taakkaart voor eis M1 van jouw project
+4. Wat snap je nog niet?
+
+<!--
+EXIT-TICKET (0:46 tot 0:50). Op een briefje, alleen, naam erop, inleveren bij de deur.
+1) Een boodschap die zegt wat er nu werkt, bijvoorbeeld "Percentage per speler geeft 80 bij 8 van 10". Fout: "update", "fix", "klaar".
+2) Terugdraaien, de geschiedenis blijft staan, er komt een commit bij. Fout: weggooien, overtypen.
+3) Eén taak, één eigenaar met naam, en een klaar-als dat een ander kan controleren.
+4) Het sorteer ik na de les.
+Huiswerk: het bord voor ronde 3 en 4 en de planning afmaken (ongeveer 10 minuten), wat niet af is van deel A, en een logboekregel (2 minuten). Vwo: ook A7 en deel E.
+-->
+
+---
+layout: end
+---
+
+# Volgende les bouw je de kern
+
+Eerst je groep delen, dan de dunste lijn door je product
+
+<!--
+AFSLUITING (0:50). Vooruitblik op P.5. Het delen van de versies binnen de groep zetten we in de eerste minuten van P.5 op. Neem je werkblad en je takenbord mee.
+-->

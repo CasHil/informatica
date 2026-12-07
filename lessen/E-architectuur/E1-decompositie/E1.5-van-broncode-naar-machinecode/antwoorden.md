@@ -2,30 +2,30 @@
 
 ## Opdracht 1
 
-**a.** `x = 9 - 4`, `y = x + 1`, `print(y)` met x in vakje 0 en y in vakje 1:
+**a.** `x = 9 - 4`, `y = x + 1`, `print(y)` met x in cel 0 en y in cel 1:
 
 ```
-LAAD 9
-AFTREK 4
+LAAD #9
+AFTREK #4
 BEWAAR 0
-HAAL 0
-TEL 1
+LAAD 0
+TEL #1
 BEWAAR 1
 TOON 1
 ```
 
 `TOON 1` laat **6** zien (x is 5, y is 6).
 
-Veelgemaakte fouten: `TOON 0` in plaats van `TOON 1` (dan staat er 5); `TEL 4` in plaats van `AFTREK 4` (dan komt er 14); `LAAD 0` bij de tweede regel in plaats van `HAAL 0` (dan staat er 1).
+Veelgemaakte fouten: `TOON 0` in plaats van `TOON 1` (dan staat er 5); `TEL #4` in plaats van `AFTREK #4` (dan komt er 14); `LAAD #0` bij de tweede regel in plaats van `LAAD 0` (het getal 0 in plaats van de inhoud van cel 0: dan staat er 1); `LAAD 9` zonder `#` (A krijgt dan de inhoud van cel 9, en die is leeg: er staat 1). Het verschil tussen `LAAD 0` en `LAAD #0` is de kern van deze opdracht.
 
-**b.** `p = 6 + 2`, `q = p - 3`, `print(q)` met p in vakje 0 en q in vakje 1:
+**b.** `p = 6 + 2`, `q = p - 3`, `print(q)` met p in cel 0 en q in cel 1:
 
 ```
-LAAD 6
-TEL 2
+LAAD #6
+TEL #2
 BEWAAR 0
-HAAL 0
-AFTREK 3
+LAAD 0
+AFTREK #3
 BEWAAR 1
 TOON 1
 ```
@@ -40,7 +40,7 @@ bonus = punten + 10
 print(bonus)
 ```
 
-Het programma laat **35** zien. De eerste twee kaartjes (`LAAD 25`, `BEWAAR 0`) zijn `punten = 25`: dat patroon staat niet op het vertaalblad, de leerling moet het afleiden.
+Het programma laat **35** zien. De eerste twee kaartjes (`LAAD #25`, `BEWAAR 0`) zijn `punten = 25`: dat patroon staat niet op het vertaalblad, de leerling moet het afleiden.
 
 ## Opdracht 2
 
@@ -73,7 +73,7 @@ Veelgemaakte fouten: "compiler, want die is sneller" zonder te zeggen waarom het
 
 ## Opdracht 4
 
-**a.** `LOAD_FAST x` lijkt op `HAAL` (de waarde uit het vakje van x halen). `BINARY_OP +` lijkt op `TEL` (twee dingen bij elkaar optellen). Het verschil: `TEL n` heeft een getal bij de instructie, `BINARY_OP +` telt twee waarden op die eerder geladen zijn. Wie `LOAD_CONST 1` bij `LAAD 1` zet, heeft het ook goed.
+**a.** `LOAD_FAST x` lijkt op `LAAD a` (de waarde uit de cel van x naar A halen). `BINARY_OP +` lijkt op `TEL` (twee dingen bij elkaar optellen). Het verschil: `TEL a` of `TEL #n` heeft zijn getal of cel bij de instructie, `BINARY_OP +` telt twee waarden op die eerder geladen zijn. `LOAD_CONST 1` lijkt op `LAAD #1`; wie dat erbij zet, heeft het ook goed.
 
 **b.** Voordeel: dezelfde bytecode werkt op elke soort processor, alleen de interpreter hoeft per processor gemaakt te worden. Nadeel: de interpreter moet de bytecode nog uitvoeren, dat is trager dan machinecode die de processor direct begrijpt. Ook goed: bytecode is makkelijker te maken dan machinecode voor elke soort processor.
 

@@ -29,7 +29,7 @@ def toon(kolommen, rijen):
     print("  ".join("-" * b for b in breedte))
     for rij in tekst:
         print("  ".join(c.ljust(b) for c, b in zip(rij, breedte)))
-    print(f"({len(rijen)} rijen)")
+    print(f"({len(rijen)} rij)" if len(rijen) == 1 else f"({len(rijen)} rijen)")
 
 
 def vraag(db, tekst):

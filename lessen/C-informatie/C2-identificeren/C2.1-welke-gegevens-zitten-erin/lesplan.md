@@ -7,7 +7,7 @@
 | **Eindtermen** | C2 (informatie en gegevens herkennen in contexten), A6 (werken in contexten: een situatie uit de werkelijkheid als uitgangspunt nemen) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken; in de vwo-route een wetenschappelijke context (A6 voor vwo) |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | C1.1 Gegevens, informatie en waarvoor je ze verwerkt |
 | **Volgende les** | C3.1 Dezelfde gegevens, andere vorm |
 | **Voorkennis** | de vier doelen van gegevensverwerking (C1.1); een dictionary met sleutels en waarden en "een kaart per ding" uit een lijst van dictionaries (D1.16, D1.17). De les is op papier |
@@ -20,7 +20,7 @@ Aan het eind van deze les kan de leerling:
 2. bij elk gegeven in de tekst zeggen bij welk ding het hoort, en elk ding een kaart geven met zijn gegevens;
 3. bij een doel kiezen welke gegevens je nodig hebt en welk gegeven de situatie nog niet geeft.
 
-Waarom dit ertoe doet: voordat je een programma of database bouwt, moet je weten wat er bijgehouden wordt. Een gegeven dat je vergeet te vinden, ontbreekt later in elk antwoord. En een gegeven dat bij het verkeerde ding staat, geeft verkeerde antwoorden: een tijd die op de fiets wordt geplakt in plaats van op de lening. Dit is ook de eerste stap voor C3: je kunt pas kiezen hoe je gegevens opschrijft als je weet welke er zijn.
+Waarom dit ertoe doet: voordat je een programma of database bouwt, moet je weten wat er bijgehouden wordt. Een gegeven dat je vergeet te vinden, ontbreekt later in elk antwoord. En een gegeven dat bij het verkeerde ding staat, geeft verkeerde antwoorden: een tijd die op de fiets wordt geplakt in plaats van op de uitlening. Dit is ook de eerste stap voor C3: je kunt pas kiezen hoe je gegevens opschrijft als je weet welke er zijn.
 
 De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de leerlingen vinden eerst zelf dat 8:15 bij geen van beide dingen hoort. Daarna krijgt dat de naam "een gebeurtenis is ook een ding".
 
@@ -71,14 +71,14 @@ Dan: "Vorige les kregen jullie de gegevens kant en klaar in een tabel. Een app h
 1. Slide 3: ik lees de tekst voor ("Noor leent om 8:15 fiets 14 van school. Om 16:40 brengt ze hem terug. De band is lek."). De tekst staat op het werkblad (opdracht 1).
 2. Alleen, 2 minuten: onderstreep elk gegeven. Hoeveel vind je? Er zijn er vijf: Noor, 8:15, fiets 14, 16:40, lek.
 3. In tweetallen, 3 minuten: zet bij elk gegeven bij wie of wat het hoort. Ik loop rond en kijk naar 8:15 en 16:40.
-4. Slide 4, 2 minuten. Voor elke klik vraag ik wat de tweetallen hebben. Klik 1: Noor en fiets 14 krijgen een kaart, drie gegevens passen. Twee blijven met stippellijn over. Vraag: "Bij wie hoort 8:15?" Klik 2: de lening krijgt een eigen kaart, die ook naar Noor en fiets 14 wijst. Klik 3: het doel "Welke fietsen zijn nu uit?" dimt wat niet nodig is.
+4. Slide 4, 2 minuten. Voor elke klik vraag ik wat de tweetallen hebben. Klik 1: Noor en fiets 14 krijgen een kaart, drie gegevens passen. Twee blijven met stippellijn over. Vraag: "Bij wie hoort 8:15?" Klik 2: de uitlening krijgt een eigen kaart, die ook naar Noor en fiets 14 wijst. Klik 3: het doel "Welke fietsen zijn nu uit?" dimt wat niet nodig is.
 5. Slide 5: een leerling zegt in eigen woorden wat er gebeurde. Dan de zin: ook een gebeurtenis is een ding met gegevens.
 
 Ik zeg tot slide 5 niets over kaarten of dingen. Vragen die helpen: "Als Sam morgen dezelfde fiets leent, blijft 8:15 dan hetzelfde?" Nee: de tijd hoort bij het lenen.
 
 ## Voordoen (hardop denken)
 
-**Slide 7 en 9 en 11, samen ongeveer 9 minuten.** Dezelfde situatie, drie keer, elke keer met één vraag. De situatie: "Daan leent boek 207 uit de schoolbieb op maandag. Hij moet het vrijdag inleveren. De kaft is gescheurd."
+**Slide 7, 9 en 11, samen ongeveer 11 minuten.** Dezelfde situatie, drie keer, elke keer met één vraag. De situatie: "Daan leent boek 207 uit de schoolbieb op maandag. Hij moet het vrijdag inleveren. De kaft is gescheurd."
 
 | Slide | Wat ik zeg |
 | --- | --- |
@@ -87,7 +87,7 @@ Ik zeg tot slide 5 niets over kaarten of dingen. Vragen die helpen: "Als Sam mor
 | 9, klik 1 | "Daan: de naam van een leerling. Eén gegeven bij de kaart Leerling." |
 | 9, klik 2 | "Boek 207: het nummer. Gescheurd: hoort dat bij Daan? Nee. Bij de uitlening? Het boek was ook gescheurd voor een ander. Dus bij het boek." |
 | 9, klik 3 | "Maandag en vrijdag horen bij de uitlening. En de uitlening wijst naar wie en welk boek, anders weet je niet bij wie en bij welk boek ze horen. Staat er nog een stippellijn in de tekst? Nee, alles heeft een plek." |
-| 11, klik 4 | "Het doel: welke leerlingen zijn te laat? Wat heb ik nodig? Wie het is, en tot wanneer hij het moest inleveren. Het boeknummer en de kaft niet: grijs. Maar ik mis iets: wanneer is het boek teruggebracht? Dat staat niet in de situatie. Dat zet ik met een vraagteken. Het systeem moet dat gaan vastleggen." |
+| 11, klik 2 | "Het doel: welke leerlingen zijn te laat? Wat heb ik nodig? Wie het is, en tot wanneer hij het moest inleveren. Het boeknummer en de kaft niet: grijs. Maar ik mis iets: wanneer is het boek teruggebracht? Dat staat niet in de situatie. Dat zet ik met een vraagteken. Het systeem moet dat gaan vastleggen." |
 
 De test die ik steeds hardop gebruik voor stap 2: "Als iemand anders het morgen leent, blijft dit gegeven dan hetzelfde?" Ja: het hoort bij het voorwerp. Nee: het hoort bij de gebeurtenis.
 
@@ -125,12 +125,12 @@ Wat de foute antwoorden betekenen:
 | --- | --- | --- | --- | --- |
 | 3 | Zwemclub: de dingen, de kaarten en een doel | 5 (vwo: alleen a en b, 3) | in de les | a en b in de les, c huiswerk |
 | 4 | Welke gegevens ontbreken voor het doel? | 6 | in de les | huiswerk |
-| 5 | Wetenschappelijke context: een planten-experiment | 8 | extra | in de les |
+| 5 | Wetenschappelijke context: een planten-experiment, a tot en met c in de les, d huiswerk | 8 | extra | a tot en met c in de les, d huiswerk |
 | 6 | Je eigen context: een hobby, club of app | 8 | extra | extra |
 
 Er is geen computer nodig. Havo: 3 en 4 zijn samen 11 minuten. Vwo: 3a en 3b (3 min) plus 5 (8 min). Wat niet af is: huiswerk.
 
-**Huiswerk:** havo ongeveer 10 minuten (opdracht 6 beginnen), vwo ongeveer 15 minuten (opdracht 3c en 4).
+**Huiswerk:** havo ongeveer 10 minuten (opdracht 6 beginnen), vwo ongeveer 15 minuten (opdracht 3c, 4 en 5d).
 
 ## Afsluiting (exit-ticket)
 
@@ -138,7 +138,7 @@ Er is geen computer nodig. Havo: 3 en 4 zijn samen 11 minuten. Vwo: 3a en 3b (3 
 
 1. Wat is bij het lenen van een boek de gebeurtenis, en welk gegeven hoort erbij? (doel 1)
 2. Waar hoort "kaft gescheurd" bij: leerling, boek of uitlening? (doel 2, antwoord: boek)
-3. Doel: weten wie te laat is. Noem één gegeven dat je nodig hebt. (doel 3, bijvoorbeeld de inleverdatum)
+3. Doel: weten wie te laat is. Noem één gegeven dat je nodig hebt en dat de tekst niet geeft. (doel 3, antwoord: de datum waarop het boek terugkwam)
 
 Na de les sorteer ik de briefjes op vraag 1. Bij veel foute antwoorden begin ik C3.1 met één extra situatie.
 
@@ -156,7 +156,7 @@ Slide 16 is de vooruitblik: elke kaart van vandaag is in Python een dictionary, 
 | Misconceptie | Hoe je hem herkent | Wat helpt |
 | --- | --- | --- |
 | Een gegeven hoort bij de persoon die in de tekst staat | Leerling zet 8:15 bij Noor | "Is Noor 8:15? Als zij morgen weer leent, is het dan nog 8:15?" |
-| Alleen personen en voorwerpen zijn dingen | Leerling mist de lening | Ook een gebeurtenis is een ding, met eigen gegevens |
+| Alleen personen en voorwerpen zijn dingen | Leerling mist de uitlening | Ook een gebeurtenis is een ding, met eigen gegevens |
 | Je bewaart alles wat in de tekst staat | Leerling zet alle gegevens op de kaart, ook de ongebruikte | Het doel bepaalt wat je nodig hebt (stap 3) |
 | Alle gegevens staan in de tekst | Leerling mist "terugbrengdatum" | Vraag: "Wat moet het systeem nog te weten komen?" |
 | De plek (de bieb, de school) hoort altijd bij de dingen | Leerling maakt een kaart "school" | Een keuze: alleen als je er iets van bijhoudt voor het doel |

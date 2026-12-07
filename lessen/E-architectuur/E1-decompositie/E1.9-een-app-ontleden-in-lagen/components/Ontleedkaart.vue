@@ -3,7 +3,7 @@
  * De ontleedkaart van de rooster-app: drie lagen, twee computers en het netwerk ertussen.
  * Stap 1: de onderdelen van de telefoon. 2: de onderdelen van de server.
  * 3: hoe de lagen van de telefoon met elkaar praten. 4: hetzelfde op de server.
- * 5: het netwerk tussen de twee fysieke lagen. 6: de afspraken (HTTP, IP) tussen gelijke lagen.
+ * 5: het netwerk tussen de twee computers. 6: de afspraken (HTTP, IP) tussen gelijke lagen.
  * Het beeld hangt alleen af van het kliknummer. Met `begin` begint de slide al bij die stap
  * (zonder klik) en voegt elke klik één stap toe. Met `leeg` toont het alleen het lege raster.
  *
@@ -43,7 +43,7 @@ const zinnen = [
   'De server heeft ook drie lagen, met andere onderdelen.',
   'Binnen de telefoon vraagt elke laag alleen aan de laag eronder. Het antwoord gaat omhoog.',
   'Op de server werkt het net zo: vragen omlaag, antwoorden omhoog.',
-  'Tussen de twee computers loopt alleen de fysieke laag via het netwerk.',
+  'Tussen de twee computers reizen de pakketjes als signalen via kabels, radio en routers.',
   'Toch praat elke laag in gedachten met dezelfde laag aan de overkant.',
 ]
 </script>

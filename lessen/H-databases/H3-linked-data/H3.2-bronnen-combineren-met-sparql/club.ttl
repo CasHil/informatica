@@ -1,0 +1,20 @@
+@prefix ex: <http://example.org/> .
+
+ex:rijnoord ex:naam "Hockeyclub Rijnoord" ;
+    ex:ligtIn ex:utrecht ;
+    ex:aantalLeden 240 .
+ex:domtoren ex:naam "Schaakclub Domtoren" ;
+    ex:ligtIn ex:utrecht ;
+    ex:aantalLeden 35 .
+ex:zwaluwen ex:naam "Volleybalclub Zwaluwen" ;
+    ex:ligtIn ex:houten ;
+    ex:aantalLeden 90 .
+ex:ijsselstreek ex:naam "Atletiekclub IJsselstreek" ;
+    ex:ligtIn ex:zwolle ;
+    ex:aantalLeden 150 .
+ex:trainer3 ex:naam "Sam" ;
+    ex:trainerVan ex:rijnoord .
+ex:leerling7 ex:speeltBij ex:rijnoord .
+ex:leerling9 ex:speeltBij ex:rijnoord .
+ex:leerling31 ex:speeltBij ex:zwaluwen .
+ex:leerling5 ex:speeltBij ex:ijsselstreek .

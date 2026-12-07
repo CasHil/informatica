@@ -7,7 +7,7 @@
 | **Eindtermen** | C1 (doelen van informatie- en gegevensverwerking onderscheiden) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | D2.6 Elkaars code beoordelen |
 | **Volgende les** | C2.1 Welke gegevens zitten er in deze situatie? |
 | **Voorkennis** | een lijst van dictionaries lezen: eerst de kaart met zijn index, dan de sleutel (D1.17, D1.16, D1.13). Verder niets: de les is op papier en heeft geen computer nodig |
@@ -24,7 +24,7 @@ Waarom dit ertoe doet: wie een programma of een database ontwerpt, begint niet m
 
 De doelen komen op slide 5, na de kantine. Dat is een bewuste keuze: de leerlingen merken eerst zelf dat dezelfde rijen voor vier mensen iets anders betekenen. Daarna krijgt dat een naam.
 
-**Aanname:** C1 is in het examenprogramma "doelen van informatie- en gegevensverwerking onderscheiden". De formulering van de subdomeinen heb ik niet letterlijk kunnen nalezen (zie de open vraag in curriculum.md). De indeling in vier doelen (bewaren, terugvinden, samenvatten, besturen) is mijn eigen uitwerking en geen voorschrift. nakijken: of de school of de SLO-handreiking andere doelwoorden gebruikt; zo ja, hang ze naast deze vier. Verder neem ik aan dat C2.1 de volgende les is (die bouw ik mee) en dat de leerlingen D1.13 tot en met D1.18 hebben gehad.
+**Aanname:** C1 is in het examenprogramma "doelen van informatie- en gegevensverwerking onderscheiden". De formulering van de subdomeinen heb ik niet letterlijk kunnen nalezen (zie de open vraag in curriculum.md). De indeling in vier doelen (bewaren, terugvinden, samenvatten, besturen) is mijn eigen uitwerking en geen voorschrift. nakijken: of de school of de SLO-handreiking andere doelwoorden gebruikt; zo ja, hang ze naast deze vier. Verder neem ik aan dat de leerlingen D1.13 tot en met D1.18 hebben gehad.
 
 Woorden in deze les: **gegevens** (losse feiten, zonder vraag), **informatie** (gegevens die een vraag van iemand beantwoorden), **verwerken** (alles wat je met gegevens doet), **doel** (waarvoor je ze verwerkt). Ik zeg steeds "gegevens" in het meervoud en nooit "data"; het Engelse woord noem ik één keer als de klas het zelf zegt.
 
@@ -109,6 +109,7 @@ Wat de foute antwoorden betekenen:
 - Moment 1, A of C: de leerling ziet een los gegeven als informatie. Vraag: "Wat weet Noor na dit antwoord dat ze eerst niet wist?"
 - Moment 1, D: de leerling denkt dat meer gegevens meer informatie is. Informatie hoort bij de vraag.
 - Moment 2, A: de leerling kiest het doel dat er op de achtergrond ook is. Vraag: "Waar gaat de zin over, het opslaan of het tonen van het totaal?"
+- Moment 2, C: de leerling denkt dat het tonen van een totaal iets in gang zet. Vraag: "Gebeurt er iets zonder dat een mens kijkt?"
 - Moment 2, B: de leerling verwart een totaal met het opzoeken van één dag.
 - Moment 3, zin 2 "terugvinden": zelfde verwarring. Vraag: "Zoekt de app één rit of telt hij ze allemaal?"
 - Moment 3, zin 3 "bewaren": de leerling ziet de actie niet. Vraag: "Wie opent het hek?"
@@ -127,12 +128,12 @@ Wat de foute antwoorden betekenen:
 | --- | --- | --- | --- | --- |
 | 3 | Gegevens of informatie: vijf regels beoordelen, en één maken | 4 | in de les | in de les |
 | 4 | Fietsenstalling: vier vragen, bij elke vraag het doel en het antwoord | 5 | in de les | huiswerk |
-| 5 | Thermostaat als kring: waar zitten de vier doelen, en wie ontvangt welke informatie | 7 | extra | in de les |
+| 5 | Thermostaat als kring: a tot en met c in de les, d huiswerk | 7 | extra | a tot en met c in de les, d huiswerk |
 | 6 | Zoek in je eigen telefoon of een app alle vier de doelen | 8 | extra | extra |
 
-Er is geen computer nodig. Havo: 3 en 4 zijn 9 minuten, de rest van de tijd is controleren en opdracht 6 beginnen. Vwo: 3 (4 min) en 5 (7 min) zijn 11 minuten. Wat niet af is, is huiswerk.
+Er is geen computer nodig. Havo: 3 en 4 zijn 9 minuten, de rest van de tijd is controleren en opdracht 6 beginnen. Vwo: 3 (4 min) en 5a tot en met 5c (7 min) zijn 11 minuten. Wat niet af is, is huiswerk.
 
-**Huiswerk:** havo ongeveer 10 minuten (opdracht 6 afmaken), vwo ongeveer 10 minuten (opdracht 4).
+**Huiswerk:** havo ongeveer 10 minuten (opdracht 6 afmaken), vwo ongeveer 15 minuten (opdracht 4 en 5d).
 
 ## Afsluiting (exit-ticket)
 

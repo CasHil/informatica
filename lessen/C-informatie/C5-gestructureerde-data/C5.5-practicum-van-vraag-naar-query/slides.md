@@ -13,7 +13,7 @@ transition: fade
 Practicum met een filmhuis
 
 <!--
-Les C5.5. Vorige les: C5.4 Tabellen combineren met JOIN. Volgende les: C5.6 Gestructureerde data buiten de database.
+OPENING (voor 0:00). Les C5.5. Vorige les: C5.4 Tabellen combineren met JOIN. Volgende les: C5.6 Gestructureerde data buiten de database.
 Dit is een practicumles: korte uitleg, dan zestien minuten werken aan eigen vragen. Een computer is nodig in de tweede helft.
 Klaarleggen: wisbordjes en stiften, werkblad C5.5 (één per leerling, met de beoordeling achterop), exit-tickets.
 Computers: map met vraag.py en filmhuis.sql (staat in de lesmap); laat ze tijdens de begeleide inoefening al starten.
@@ -93,7 +93,7 @@ clicks: 3
 
 - Een vraag precies maken voor een database
 - Met vier vragen een query bouwen
-- Controleren of het antwoord klopt
+- Controleren en zeggen waarvoor het dient
 
 </Stagger>
 
@@ -257,7 +257,7 @@ In 16 minuten haalt de klas niveau 1, niveau 2 en het begin van niveau 3. Wat ni
 
 1. Maak "Welke film is het beste?" precies
 2. Welke tabellen: woonplaatsen bij Zilveren Maan?
-3. Je telt 2000 kaartjes, er zijn 1814. Wat nu?
+3. Je telt 2000, er zijn 1814. Wat nu?
 4. Wat snap je nog niet helemaal?
 
 <!--

@@ -44,7 +44,7 @@ const geplaatst = (k: number) => {
   <div class="so">
     <div class="so-kolommen">
       <div v-for="(v, k) in vragen" :key="k" class="so-kolom">
-        <p class="so-vraag">{{ v }}</p>
+        <p class="so-vraag">{{ k + 1 }}. {{ v }}</p>
         <p v-for="i in geplaatst(k)" :key="i" class="so-klacht" :class="{ 'is-nieuw': klik % 2 === 0 && klik > 0 && i === Math.floor((klik - 2) / 2) + props.van }">{{ klachten[i].tekst }}</p>
       </div>
     </div>

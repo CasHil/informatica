@@ -16,7 +16,7 @@ Dit zijn de problemen uit de drie voorbeelden van vorige les. Maak met je buurma
 | D | De deurklink zegt trekken. Het moet duwen. |
 | E | "Fout 17": wat moet ik doen? |
 | F | Je wist per ongeluk. Terug kan niet. |
-| G | Vijf stickers: je ziet "duwen" niet. |
+| G | Vier stickers: je ziet "duwen" niet. |
 | H | Je moet onthouden welk pictogram wat doet. |
 | I | Het formulier laat elke datum toe. |
 | J | Elke keer vier tikken, ook als expert. |
@@ -31,7 +31,7 @@ Mijn groepjes (naam, en de letters die erbij horen):
 
 ## Opdracht 2: noteer tijdens de rondes
 
-Schrijf bij elk probleem het nummer van de vuistregel dat de klas vindt. De letters zijn die van opdracht 1.
+Schrijf bij elk probleem het nummer van de vuistregel die de klas kiest. De letters zijn die van opdracht 1.
 
 | Letter | A | B | C | D | E | F | G | H | I | J |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -56,7 +56,7 @@ Schrijf bij elk probleem het nummer van de regel. Havo: schrijf er ook een korte
 
 **b.** Bedenk een verbetering waardoor de fout niet meer kan, of waardoor het ontwerp eerst om bevestiging vraagt.
 
-**c.** Bedenk bij probleem a en probleem e van opdracht 3 elk een verbetering in één zin.
+**c.** Klaar? Bedenk bij probleem a en probleem e van opdracht 3 elk een verbetering in één zin.
 
 ## Opdracht 5: twee regels botsen (vwo in de les, havo huiswerk)
 
@@ -93,6 +93,6 @@ Naar de tien heuristieken van Jakob Nielsen (1994). De Nederlandse namen en voor
 | 5 | Voorkom fouten | Maak een fout onmogelijk, of vraag eerst om bevestiging | Een formulier laat elke datum toe |
 | 6 | Laat herkennen, niet onthouden | Laat zien wat kan; vraag niet om te onthouden | Zes pictogrammen zonder naam |
 | 7 | Wees snel voor experts | Een snelle weg voor wie het vaak doet: sneltoets, snelkoppeling | Elke keer vier tikken om een kopie te maken |
-| 8 | Houd het eenvoudig | Laat weg wat niet helpt, zodat wat wel helpt opvalt | Vijf stickers rond het bordje "duwen" |
+| 8 | Houd het eenvoudig | Laat weg wat niet helpt, zodat wat wel helpt opvalt | Vier stickers rond het bordje "duwen" |
 | 9 | Help bij fouten | Zeg in gewone taal wat er mis is en wat je kunt doen | "Fout 17" |
 | 10 | Geef hulp waar het nodig is | Liefst nodig je geen hulp; zo wel: kort, doorzoekbaar, bij de taak | Hulp is een pdf van 212 pagina's |

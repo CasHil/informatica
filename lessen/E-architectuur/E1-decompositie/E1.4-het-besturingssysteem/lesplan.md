@@ -7,12 +7,12 @@
 | **Eindtermen** | E1 (structuur en werking van digitale artefacten uitleggen met de lagen fysiek, logisch en toepassing, hun componenten en de interactie daartussen) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | E1.3 Ophalen en uitvoeren: de processor stap voor stap |
 | **Volgende les** | E1.5 Van broncode naar machinecode |
 | **Voorkennis** | de drie lagen fysieke laag, logische laag en toepassingslaag (E1.1), processor en geheugen (E1.2), ophalen, decoderen en uitvoeren van één instructie tegelijk (E1.3) |
 
-**Aanname over E1.1 tot en met E1.3.** Die lessen worden tegelijk met deze gebouwd. Ik neem aan dat de leerlingen weten: (1) een digitaal artefact is op te delen in een fysieke laag (hardware), een logische laag (software die de hardware beheert) en een toepassingslaag (de programma's die ze zelf gebruiken); (2) de processor haalt een instructie op, decodeert en voert uit, steeds één tegelijk; (3) het geheugen bewaart programma en gegevens in genummerde vakjes. Als E1.1 het besturingssysteem al bij de logische laag heeft gezet, is slide 15 een herhaling; zo niet, dan is dat het nieuwe stukje. Ik gebruik alleen deze woorden en geen componenten die E1.2 niet introduceert.
+**Aansluiting op E1.1 tot en met E1.3.** E1.1 heeft de drie lagen vastgelegd (fysieke laag, logische laag, toepassingslaag) en laat Opslaan in Word al één keer door de lagen gaan, met het besturingssysteem in de logische laag. Slide 12 herhaalt dat pad met een foto-app; nieuw is hier waaróm de app niet zelf bij de schijf mag en wat het besturingssysteem onderweg controleert. E1.2 leverde processor, werkgeheugen en opslag; E1.3 de cyclus ophalen, decoderen, uitvoeren, steeds één instructie tegelijk. E1.3 eindigt met de vraag wie het delen van processor en geheugen regelt: dat is de opening van deze les. De woorden proces, scheduler en stuurprogramma gebruik ik in de les niet; "proces" komt alleen in het huiswerk (opdracht 4 en 6) en wordt daar uitgelegd.
 
 ## Leerdoelen
 
@@ -45,7 +45,7 @@ De doelen komen op slide 7, na het rollenspel. Dat is een bewuste keuze: de leer
 
 Tijden bij elkaar: 4 + 9 + 1 + 4 + 3 + 8 + 6 + 11 + 4 = 50 minuten.
 
-Loopt de les uit: sla de samenvatting (slide 13) over en kort het zelfstandig werken in tot 8 minuten; opdracht 3 wordt dan huiswerk. Sla het exit-ticket nooit over. Is de klas groot en duurt het rollenspel te lang, laat ronde 1 dan na twee minuten stoppen: het gaat om de chaos, niet om het einde.
+Loopt de les uit: kort het zelfstandig werken in tot 8 minuten en maak opdracht 3 huiswerk (extra huiswerk: ongeveer 4 minuten). Laat slide 13 staan: controle 3 en doel 2 steunen erop. Sla het exit-ticket nooit over. Is de klas groot en duurt het rollenspel te lang, laat ronde 1 dan na twee minuten stoppen: het gaat om de chaos, niet om het einde.
 
 ## Voorkennis activeren
 
@@ -100,7 +100,7 @@ Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 9 | Spel en muziek lopen tegelijk op één processor. Wat gebeurt er echt? | B (de processor wisselt razendsnel van beurt) | 1 | Slide 8 nog een keer, klik 1 tot 3, nu met alleen Muziek en Chat |
+| 1 | 9 | Spel en muziek lopen tegelijk op één processor. Wat gebeurt er echt? | B (de processor wisselt razendsnel van beurt) | 1 | Slide 8 nog een keer, klik 1 tot 3; de klas zegt bij elke klik wie de processor heeft en wie wacht |
 | 2 | 11 | Spel schrijft in vakjes van Chat. Wat doet het besturingssysteem? | C (weigert en stopt Spel) | 2 | Ronde 2 met drie zinnen navertellen |
 | 3 | 14 | Je sluit een beamer aan en er komt beeld. Welke taak? | D (apparaten aansturen) | 2 | Slide 13: bij elke taak één eigen voorbeeld laten bedenken |
 | 4 | 15 | In welke laag werkt het besturingssysteem? | B (logische laag) | 3 | Slide 12 nog een keer, alleen de lagen benoemen |
@@ -119,6 +119,7 @@ Wat de foute antwoorden betekenen:
 - Moment 1, antwoord D: ziet dat er steeds één werkt, maar mist hoe snel het wisselen gaat. Noem dat een beurt enkele milliseconden duurt.
 - Moment 2, antwoord A of B: ziet het besturingssysteem niet als bewaker. Terug naar de beheerder die Spel stopte.
 - Moment 2, antwoord D: denkt dat één fout alles stillegt. Alleen een fout in het besturingssysteem zelf doet dat.
+- Moment 3, antwoord A: kent de vier taken nog niet uit het hoofd. Slide 13 nog een keer.
 - Moment 3, antwoord B of C: kijkt naar wat er op het scherm komt in plaats van naar wat er wordt aangesloten.
 - Moment 4, antwoord A: denkt dat het besturingssysteem hardware is. Het is software die hardware beheert.
 - Moment 4, antwoord C: verwart het met de apps die de leerling zelf gebruikt.
@@ -136,7 +137,7 @@ Wat de foute antwoorden betekenen:
 | 5 | Beurtlengte: wat kost wisselen? (rekenwerk) | extra | in de les | 5 |
 | 6 | Python: `os.getpid()` en `os.cpu_count()` | extra | huiswerk | 10 (thuis) |
 
-Telt per route: havo 2 + 4 + 4 = 10 minuten (1 minuut ruimte voor uitdelen en terug naar je plek); vwo 3 + 3 + 5 = 11 minuten.
+Telt per route: havo 2 + 4 + 4 = 10 minuten (1 minuut ruimte voor uitdelen en pennen pakken); vwo 3 + 3 + 5 = 11 minuten.
 
 **Huiswerk:** havo opdracht 4 (ongeveer 8 minuten), vwo opdracht 4 en 6 (ongeveer 18 minuten). Opdracht 5 is voor de havo-leerling die klaar is extra.
 

@@ -42,7 +42,7 @@ Veelgemaakte fout: de nummers van hoofdletters en kleine letters door elkaar hal
 
 **c.** **5 bytes**: het cijfer 5 is 1 byte, de spatie is 1 byte en het eurosymbool is 3 bytes, dus 1 + 1 + 3 = 5.
 
-Veelgemaakte fouten: 3 (tekens in plaats van bytes), 4 (€ als twee bytes), 7 (spatie of € verkeerd geteld).
+Veelgemaakte fouten: 3 (tekens in plaats van bytes), 4 (€ als twee bytes, of de spatie vergeten), 6 (spatie dubbel geteld of € als vier bytes).
 
 ## Opdracht 3
 

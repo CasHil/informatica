@@ -31,16 +31,16 @@
 **a.**
 
 1. `200319758264`: producten 2, 0, 0, 9, 1, 27, 7, 15, 8, 6, 6, 12, som 93, dus controlegetal 7.
-2. `200906417352`: producten 2, 0, 0, 27, 0, 18, 4, 3, 7, 9, 5, 6, som 81, dus controlegetal 9.
-3. `200651730482`: producten 2, 0, 0, 18, 5, 3, 7, 9, 0, 12, 8, 6, som 70, dus controlegetal 0.
+2. `200651730482`: producten 2, 0, 0, 18, 5, 3, 7, 9, 0, 12, 8, 6, som 70, dus controlegetal 0.
+3. `200906417352`: producten 2, 0, 0, 27, 0, 18, 4, 3, 7, 9, 5, 6, som 81, dus controlegetal 9.
 
-Veelgemaakte fout bij 3: 10 opschrijven in plaats van 0.
+Veelgemaakte fout bij 2: 10 opschrijven in plaats van 0. Bij 3: 1 opschrijven (81 naar 80 in plaats van naar 90).
 
 **b.**
 
-1. `2003197582647`: controlegetal van de eerste twaalf is 7, dus klopt.
-2. `2009064173521`: controlegetal is 9, er staat 1, klopt niet.
-3. `2007352801949`: producten 2, 0, 0, 21, 3, 15, 2, 24, 0, 3, 9, 12, som 91, controlegetal 9, dus klopt.
+1. `2004136829571`: producten 2, 0, 0, 12, 1, 9, 6, 24, 2, 27, 5, 21, som 109, controlegetal 1, er staat 1: klopt.
+2. `2004136892571`: producten 2, 0, 0, 12, 1, 9, 6, 24, 9, 6, 5, 21, som 95, controlegetal 5, er staat 1: klopt niet. (Vergelijk met nummer 1: de 2 en de 9 zijn verwisseld.)
+3. `2007352801949`: producten 2, 0, 0, 21, 3, 15, 2, 24, 0, 3, 9, 12, som 91, controlegetal 9, er staat 9: klopt.
 
 **c.** De eerste twaalf cijfers `200319758284` hebben de producten 2, 0, 0, 9, 1, 27, 7, 15, 8, 6, 8, 12, som 95, dus controlegetal 5. Er staat 7. Dat klopt niet, de kassa meldt een fout. Het verschil: het elfde cijfer is 8 in plaats van 6, en met gewicht 1 maakt dat de som 2 groter.
 

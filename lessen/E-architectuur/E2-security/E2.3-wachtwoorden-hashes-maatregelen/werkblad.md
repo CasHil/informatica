@@ -23,7 +23,7 @@ De codes in de tabellen zijn 64 tekens lang. Op dit blad zie je steeds de eerste
 
 ## Opdracht 1: samen, maatregel en laag
 
-Welke maatregel hoort bij de bedreiging, en in welke laag zit de zwakke plek of werkt de maatregel? Kies uit: versleutelen, hash met zout, tweede stap bij het inloggen, updates, firewall, back-up.
+Welke maatregel hoort bij de bedreiging, en in welke laag zit de zwakke plek die hij dichtmaakt? (Een back-up dicht geen zwakke plek; zijn laag is die van de kopie.) Kies uit: versleutelen, hash met zout, tweede stap bij het inloggen, updates, firewall, back-up.
 
 | Bedreiging | Maatregel | Laag |
 | --- | --- | --- |
@@ -67,11 +67,11 @@ Een computer probeert 10 miljard (10^10) wachtwoorden per seconde. Het wachtwoor
 
 **d.** (vwo) Een echte site gebruikt een trage hashfunctie, zodat een aanvaller maar 10 000 hashes per seconde haalt. Hoe lang duurt het nu om 8 kleine letters allemaal te proberen? Hoeveel keer langzamer is dat dan bij 10 miljard per seconde?
 
-**e.** Waarom gelden deze tijden alleen als het wachtwoord willekeurig is gekozen? Schrijf één zin.
+**e.** (huiswerk) Waarom gelden deze tijden alleen als het wachtwoord willekeurig is gekozen? Schrijf één zin.
 
 ## Opdracht 4: zes bedreigingen, zes maatregelen (havo en vwo)
 
-Dit zijn de zes bedreigingen van E2.1 (opdracht 5). Vul in: de maatregel (kies uit opdracht 1, maar je mag er twee noemen), de laag en de eigenschap die je beschermt.
+Dit zijn de zes bedreigingen van E2.1 (opdracht 5). **a.** Vul in: de maatregel (kies uit opdracht 1, maar je mag er twee noemen), de laag en de eigenschap die je beschermt.
 
 | Bedreiging | Maatregel | Laag | Eigenschap |
 | --- | --- | --- | --- |

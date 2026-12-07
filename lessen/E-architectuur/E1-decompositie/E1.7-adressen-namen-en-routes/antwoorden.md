@@ -28,7 +28,7 @@ Veelgemaakte fouten:
 | 198.51.100.0 | geldig | 0 mag |
 | 192.0.2 | niet geldig | drie getallen in plaats van vier |
 
-**b.** 256 × 256 × 256 × 256 = 4 294 967 296, dus ruim **4,3 miljard** (afgerond: 4 miljard).  Hetzelfde getal is 2³².
+**b.** 256 × 256 × 256 × 256 = 4 294 967 296, dus ruim **4 miljard** (afgerond op miljarden; precies 4,29 miljard). Hetzelfde getal is 2³².
 
 **c.** Er zijn maar ruim 4 miljard IPv4-adressen en meer apparaten, daarom bestaat IPv6 met veel meer adressen.
 
@@ -42,7 +42,7 @@ Veelgemaakte fouten: 4 × 256 = 1024 (optellen in plaats van vermenigvuldigen); 
 
 **c.** "Niet gevonden": er is geen rij met die naam. DNS verzint geen adres.
 
-**d.** R1 leest alleen adressen van drie getallen en een punt. Een naam heeft geen begin in getallen, dus R1 weet niet in welke tabelregel hij moet kijken. De naam moet eerst met DNS in een adres worden omgezet.
+**d.** R1 zoekt in zijn tabel op het begin van een adres, dus op getallen. Een naam heeft zo'n begin niet, dus R1 weet niet in welke regel hij moet kijken. De naam moet eerst met DNS in een adres worden omgezet.
 
 ## Opdracht 4
 

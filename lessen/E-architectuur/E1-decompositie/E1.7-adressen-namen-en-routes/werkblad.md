@@ -50,7 +50,7 @@ Route: ............................................
 | 198.51.100.0 | | | |
 | 192.0.2 | | | |
 
-**b.** Hoeveel verschillende IPv4-adressen bestaan er? Schrijf de som op en het antwoord (rond af op miljarden).
+**b. (extra)** Hoeveel verschillende IPv4-adressen bestaan er? Schrijf de som op en het antwoord (rond af op miljarden).
 
 **c.** Leg in één zin uit waarom er IPv6 bestaat.
 
@@ -72,7 +72,7 @@ Het DNS-boek van een school:
 
 **c.** Wat antwoordt DNS op de naam kantine.example.nl? Waarom?
 
-**d.** Sam schrijft de naam example.com op zijn pakketje in plaats van het adres. Waarom kan R1 het niet bezorgen? (alleen havo)
+**d.** Sam schrijft de naam example.com op zijn pakketje in plaats van het adres. Waarom weet R1 niet wat hij ermee moet? (alleen havo)
 
 ## Opdracht 4: een traceroute lezen (havo)
 

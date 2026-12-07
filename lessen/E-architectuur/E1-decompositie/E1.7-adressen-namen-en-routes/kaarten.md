@@ -35,7 +35,7 @@ Jij bent router R1. Lees op het pakketje alleen de regel **Aan**. Kijk naar het 
 | 203.0.113 | R2 |
 | 203.0.113 | R4 (reserve: alleen als R2 niet meedoet) |
 
-Kun je de regel Aan niet lezen als een adres van drie getallen en een punt? Zeg dan: "Dit kan ik niet lezen." Je kent alleen je eigen tabel.
+Staat er in de regel Aan geen adres met getallen, maar een naam? Zeg dan: "Dit kan ik niet lezen." Je kent alleen je eigen tabel.
 
 ## Kaart R2 (router)
 

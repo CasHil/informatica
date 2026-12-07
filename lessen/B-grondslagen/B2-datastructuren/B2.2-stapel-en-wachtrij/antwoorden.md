@@ -128,7 +128,7 @@ Veelgemaakte fout: `return True` aan het eind. Dan geeft `((` verkeerd `True`.
 
 **a.** `pop(0)` op de lijst: vier keer zoveel (n keer pop(0), elk n stappen: n keer n, dus vier keer zoveel bij twee keer zo groot n, zoals in opdracht 4b). `deque`: twee keer zoveel (een vast aantal stappen per keer).
 
-**b.** Voorbeelduitvoer (de getallen verschillen per computer): voor n = 25 000, 50 000 en 100 000 ongeveer 0,06, 0,25 en 0,97 seconden voor de lijst (verhouding ongeveer 4) en 0,001, 0,0025 en 0,005 seconden voor de `deque` (verhouding ongeveer 2). Bij zulke korte tijden schommelt de verhouding: de lijst komt tussen 3,5 en 4,5, de `deque` tussen 1,5 en 2,5.
+**b.** Voorbeelduitvoer (de getallen verschillen per computer): voor n = 25 000, 50 000 en 100 000 ongeveer 0,04, 0,21 en 0,88 seconden voor de lijst (verhouding ongeveer 4) en 0,001 tot 0,002 seconden voor de `deque`. Bij die korte tijden van de `deque` schommelt de verhouding sterk: soms 2, soms 0,7 of 2,5. Dat is meetruis, geen fout van de leerling. De lijst komt steeds rond 4 (tussen 3,5 en 4,5).
 
 **c.** Een `deque` schuift niet op. Hij houdt van binnen bij waar de voorkant en de achterkant zijn, zoals de kop en staart in opdracht 4. Daardoor kost eruit halen een vast aantal stappen. (De precieze bouw is stukken van geheugen aan elkaar gekoppeld; dat hoeft de leerling niet te weten.)
 

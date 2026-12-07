@@ -1,0 +1,71 @@
+<script setup lang="ts">
+/**
+ * Het scherpe plekje van je oog. Beweeg de muis over de pagina: alleen een kleine
+ * cirkel is scherp, de rest is wazig. "Speel blik af" laat zien hoe een blik echt
+ * beweegt: een paar sprongen, steeds even stil. Teacher-operated.
+ */
+import { onBeforeUnmount, ref } from 'vue'
+import Webwinkel from './Webwinkel.vue'
+
+const x = ref(520)
+const y = ref(240)
+const alles = ref(false)
+const speelt = ref(false)
+const sprongen = ref(0)
+const wrap = ref<HTMLElement | null>(null)
+let id: ReturnType<typeof setInterval> | undefined
+
+// Een voorspelde blik over de pagina (plaatsen in pixels van de pagina).
+const pad = [[470, 241], [500, 80], [425, 134], [190, 180], [470, 179], [470, 241]]
+
+function beweeg(e: MouseEvent) {
+  if (speelt.value || !wrap.value) return
+  const r = wrap.value.getBoundingClientRect()
+  const f = wrap.value.offsetWidth / r.width
+  x.value = (e.clientX - r.left) * f
+  y.value = (e.clientY - r.top) * f
+}
+
+function speel() {
+  if (speelt.value) return
+  speelt.value = true
+  sprongen.value = 0
+  let i = 0
+  const stap = () => {
+    ;[x.value, y.value] = pad[i]
+    sprongen.value = i
+    i++
+    if (i >= pad.length) {
+      clearInterval(id)
+      speelt.value = false
+    }
+  }
+  stap()
+  id = setInterval(stap, 600)
+}
+onBeforeUnmount(() => clearInterval(id))
+</script>
+
+<template>
+  <div class="blik">
+    <div ref="wrap" class="blik-wrap" @mousemove="beweeg">
+      <Webwinkel beter class="blik-onder" :class="{ 'is-scherp': alles }" />
+      <Webwinkel beter class="blik-boven" :style="{ clipPath: alles ? 'none' : `circle(34px at ${x}px ${y}px)` }" />
+      <div v-if="!alles" class="blik-rand" :style="{ left: x - 34 + 'px', top: y - 34 + 'px' }" />
+    </div>
+    <div class="blik-rij">
+      <button class="les-knop" @click.stop="speel()">Speel blik af</button>
+      <button class="les-knop" :class="{ 'is-stil': !alles }" @click.stop="alles = !alles">{{ alles ? 'Maak weer wazig' : 'Alles scherp' }}</button>
+      <span class="les-bijschrift" style="margin: 0">De cirkel is je scherpe plekje, naar verhouding.</span>
+    </div>
+  </div>
+</template>
+
+<style>
+.blik-wrap { position: relative; width: 800px; height: 340px; cursor: none; }
+.blik-onder { filter: blur(7px) grayscale(0.6); transition: filter 0.4s; }
+.blik-onder.is-scherp { filter: none; }
+.blik-boven { position: absolute !important; left: 0; top: 0; }
+.blik-rand { position: absolute; width: 68px; height: 68px; border-radius: 50%; box-shadow: 0 0 0 3px var(--c-ink); pointer-events: none; }
+.blik-rij { display: flex; gap: 10px; align-items: center; margin-top: 8px; }
+</style>

@@ -28,6 +28,7 @@ Schrijf op je wisbordje: waar kwam het binnen? Mail, app, sms, telefoon of nooit
 VOORKENNIS (0:00 tot 0:04). Iedereen schrijft, op mijn teken tegelijk omhoog.
 Tel hardop: hoeveel mail, hoeveel app, hoeveel telefoon, hoeveel nooit. De meeste klassen hebben bijna allemaal iets gezien.
 Vraag aan twee leerlingen: "Hoe wist je dat het nep was?" Schrijf hun woorden op het bord; ze komen straks terug.
+Brug uit F3.3: "Vorige keer ging het erom wat een bedrijf of school van je mag weten. Vandaag: wat als iemand het gewoon aan jou vraagt?"
 Wie "nooit" schrijft: "Dan heb je ze misschien niet herkend." Zeg niets over hoe het werkt, dat ontdekken ze zo.
 -->
 
@@ -54,10 +55,10 @@ clicks: 1
 <Berichtkaart :nr="1" />
 
 <!--
-ONTDEKKEN (0:07 tot 0:14, zes berichten in zes minuten, dus een minuut per bericht).
+ONTDEKKEN (0:07 tot 0:12, zes berichten in vijf minuten, dus ongeveer 50 seconden per bericht).
 Eerst iedereen op het wisbordje: E of N, tegelijk omhoog. Tel. Vraag een twijfelaar: "Waarom?"
 Dan klikken: het oordeel en alle aanwijzingen verschijnen. Noem de hefbomen nog NIET, dat doet de matrix straks.
-Een leerling mag zelf een stukje aantikken. Niet langer dan een minuut per bericht.
+Een leerling mag zelf een stukje aantikken. Niet langer dan een minuut per bericht; wat afloopt, haal je bij de matrix in.
 -->
 
 ---
@@ -69,7 +70,7 @@ clicks: 1
 <Berichtkaart :nr="2" />
 
 <!--
-ONTDEKKEN. Dit is een echt bericht, met een link en een tijdslimiet. Veel leerlingen zeggen nep omdat er een link in staat.
+ONTDEKKEN (rond 0:08). Dit is een echt bericht, met een link en een tijdslimiet. Veel leerlingen zeggen nep omdat er een link in staat.
 Vraag: "Wat is hier anders dan bij bericht 1?" Antwoord: Yara vroeg er zelf om, afzender en link horen bij elkaar, er is geen dreigement.
 Dit bericht is belangrijk: een link is geen bewijs, en een tijdslimiet ook niet.
 -->
@@ -83,7 +84,7 @@ clicks: 1
 <Berichtkaart :nr="3" />
 
 <!--
-ONTDEKKEN. Een chat aan een ouder. Vraag: "Wie heeft deze truc weleens gezien of ervan gehoord?"
+ONTDEKKEN (rond 0:09). Een chat aan een ouder. Vraag: "Wie heeft deze truc weleens gezien of ervan gehoord?"
 Let op wat er gebeurt: de aanvaller doet alsof hij iemand is van wie je houdt. Er is niets gehackt.
 -->
 
@@ -96,7 +97,7 @@ clicks: 1
 <Berichtkaart :nr="4" />
 
 <!--
-ONTDEKKEN. Een echt bericht zonder enige druk. Laat zien dat "echt" ook gewoon saai kan zijn.
+ONTDEKKEN (rond 0:10). Een echt bericht zonder enige druk. Laat zien dat "echt" ook gewoon saai kan zijn.
 Vraag: "Wat mist er in dit bericht?" Antwoord: haast, dreiging, een prijs, een vraag om geld of een code.
 -->
 
@@ -109,7 +110,7 @@ clicks: 1
 <Berichtkaart :nr="5" />
 
 <!--
-ONTDEKKEN. Een telefoongesprek, hier als tekst. Het is een script dat aan een opa of oma wordt voorgelezen.
+ONTDEKKEN (rond 0:10). Een telefoongesprek, hier als tekst. Het is een script dat aan een opa of oma wordt voorgelezen.
 Vraag: "Wat doet dit gesprek met je hoofd?" Laat ze het gevoel noemen: schrik, haast, ontzag.
 -->
 
@@ -122,7 +123,7 @@ clicks: 1
 <Berichtkaart :nr="6" />
 
 <!--
-ONTDEKKEN. Een bericht waarin niets bedreigend is, maar het is wel te mooi om waar te zijn.
+ONTDEKKEN (rond 0:11). Een bericht waarin niets bedreigend is, maar het is wel te mooi om waar te zijn.
 Vraag: "Welk gevoel wil dit bericht bij jou oproepen?" Blijdschap, en daarna haast.
 Na dit bericht: "Welke woorden of gevoelens kwamen steeds terug in de neppe?" Neem twee antwoorden op en ga naar de matrix.
 -->
@@ -136,7 +137,7 @@ clicks: 6
 <HefboomMatrix />
 
 <!--
-ONTDEKKEN (0:12 tot 0:14). Eerst vragen, dan klikken. Voor klik 1 vraag ik: "Wat denk je: welke kolom heeft de meeste stippen?"
+ONTDEKKEN (0:12 tot 0:14, twee minuten). Eerst vragen, dan klikken. Voor klik 1 vraag ik: "Wat denk je: welke kolom heeft de meeste stippen?"
 Klik 1 tot en met 5: één kolom per klik. Zeg bij elke kolom de naam en laat een leerling een zin uit een bericht noemen die erbij hoort.
 Haast zit in alle vier de neppe berichten. De naam voor zo'n gevoel dat iemand bij jou oproept is een hefboom.
 Klik 6: de echte mail met de tijdslimiet (lege ring). Ook echte berichten zetten soms druk. Dus druk is een alarm, geen bewijs.
@@ -152,7 +153,7 @@ clicks: 3
 
 - Hefbomen in een bericht aanwijzen
 - Veilig reageren: stop, controleer, meld
-- Uitleggen waarom schaamte melden in de weg zit
+- Uitleggen waarom schaamte melden tegenhoudt
 
 </Stagger>
 
@@ -297,7 +298,7 @@ Minder dan 80% goed: opdracht 3a samen doen voor ze zelfstandig werken.
 
 - Havo: opdracht 3 (twee berichten) en 4
 - Vwo: opdracht 3a, 4 en 5
-- Klaar? Opdracht 6
+- Klaar? Opdracht 6 alvast
 
 <Timer :minuten="11" />
 

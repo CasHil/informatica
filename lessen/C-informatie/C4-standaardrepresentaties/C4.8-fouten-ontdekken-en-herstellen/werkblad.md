@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-Afspraak: we gebruiken **even pariteit**. Het aantal enen in een rij bits, de pariteitsbit meegeteld, is even. Alle nummers in dit werkblad zijn verzonnen.
+Afspraak: we gebruiken **even pariteit**. Het aantal enen in een rij bits, de pariteitsbit meegeteld, is even. Alle nummers in dit werkblad zijn verzonnen, behalve het ISBN-voorbeeld in opdracht 4c, dat uit de officiële rekenvoorbeelden komt.
 
 ## Opdracht 1: pariteitsbit (havo)
 
@@ -24,7 +24,7 @@ Afspraak: we gebruiken **even pariteit**. Het aantal enen in een rij bits, de pa
 
 ## Opdracht 2: een fout zoeken en herstellen
 
-In elk rooster is de laatste rij en de laatste kolom pariteit (even). Er is hooguit een aantal kaarten omgedraaid.
+In elk rooster is de laatste rij en de laatste kolom pariteit (even). In a en b is één kaart omgedraaid, in c twee kaarten.
 
 **a.** Eén kaart is omgedraaid. Tel de enen per rij en per kolom. In welke rij en welke kolom zit de fout? Welke waarde moet daar staan?
 
@@ -63,13 +63,13 @@ Een EAN-13 heeft dertien cijfers. Van de eerste twaalf cijfers doe je: het eerst
 **a.** Bereken het controlegetal. Schrijf de producten op.
 
 1. `200319758264`
-2. `200906417352`
-3. `200651730482`
+2. `200651730482`
+3. `200906417352`
 
 **b.** Klopt dit nummer? Reken het controlegetal uit van de eerste twaalf cijfers en vergelijk.
 
-1. `2003197582647`
-2. `2009064173521`
+1. `2004136829571`
+2. `2004136892571`
 3. `2007352801949`
 
 **c.** Een kassamedewerker wil `2003197582647` typen, maar typt `2003197582847`. Laat met een berekening zien dat de kassa dit merkt.
@@ -80,7 +80,7 @@ Een EAN-13 heeft dertien cijfers. Van de eerste twaalf cijfers doe je: het eerst
 
 **b.** Twee naastliggende cijfers a en b worden verwisseld. Hoeveel verandert de som, uitgedrukt in a en b? Wanneer merkt het controlegetal de verwisseling niet? Maak een voorbeeld met het nummer `200472015836` (controlegetal 0) waarbij de verwisseling niet wordt gemerkt.
 
-**c.** Het ISBN-13 van een boek gebruikt dezelfde berekening. Reken het controlegetal uit van `978030640615`. Welk laatste cijfer verwacht je?
+**c.** (huiswerk) Het ISBN-13 van een boek gebruikt dezelfde berekening. Reken het controlegetal uit van `978030640615`. Welk laatste cijfer verwacht je?
 
 ## Opdracht 5: wat kost het? (vwo, huiswerk)
 

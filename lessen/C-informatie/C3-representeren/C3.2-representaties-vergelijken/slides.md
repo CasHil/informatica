@@ -141,7 +141,7 @@ clicks: 1
 # Een sleutel moet voor elk ding anders zijn
 
 ```python
-leerlingen = {101: "Sam", 102: "Noor", 103: "Sam"}
+leerlingen = {"101": "Sam", "102": "Noor", "103": "Sam"}
 print(len(leerlingen))
 ```
 
@@ -232,7 +232,7 @@ clicks: 3
 UITLEG stap 3 en voordoen (0:27 tot 0:30). Eén klik per vraag. Eén nieuw idee: drie vragen stellen voordat je een vorm kiest.
 Hardop met een voorbeeld, een webshop die de prijs bij een productcode opzoekt, duizenden keren per seconde: "Vraag 1: heb ik meer gegevens per ding nodig? Alleen de prijs. Een dictionary kan dat. Vraag 2: zoek ik op een sleutel? Ja, steeds, en snel. Dictionary. Vraag 3: is de productcode voor elk ding anders? Ja. Dan gaat het goed. Mijn keuze: dictionary."
 Dan het tegenvoorbeeld: "Een cijferlijst met naam, klas en cijfer, waarvan ik alle kaarten doorloop. Vraag 1: drie gegevens per ding. Een lijst van dictionaries."
-Niet in deze vorm: tekstbestanden en twee lijsten komen niet in de tabel. Ze komen terug in het werkblad.
+Niet in de tabel: een gewone lijst (die komt in opdracht 2a), tekstbestanden en twee lijsten (die komen in deze les niet terug).
 -->
 
 ---
@@ -289,7 +289,7 @@ Wie dictionary schrijft, ziet de drie gegevens niet: er is maar één waarde per
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Alleen starten als controle 4 goed ging.
-Begroting: opdracht 3 ongeveer 4 minuten, opdracht 4 ongeveer 5 minuten, opdracht 5 ongeveer 9 minuten. Alles op papier. Wat niet af is: huiswerk.
+Begroting: opdracht 3 ongeveer 4 minuten, opdracht 4 ongeveer 5 minuten, opdracht 5a tot en met c ongeveer 7 minuten. Alles op papier. Wat niet af is: huiswerk.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 -->
 

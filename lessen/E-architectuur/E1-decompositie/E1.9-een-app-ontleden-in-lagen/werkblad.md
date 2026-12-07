@@ -72,7 +72,7 @@ Zeg per verandering welke laag verandert en welke lagen hetzelfde blijven.
 
 **b.** De database met berichten: zet je hem in de logische laag of in de toepassingslaag? Geef een reden en een reden tegen.
 
-**c. (thuis)** Je kent nu drie lagen. In E1.6 kwamen pakketjes en netwerkafspraken aan bod. Wat kun je met drie lagen goed beschrijven en wat niet? Wat levert de lagenbril op, ook buiten de informatica?
+**c. (thuis)** Je kent nu drie lagen. In E1.6 kreeg het netwerk vier lagen: toepassing, transport, internet en verbinding. Wat kun je met drie lagen goed beschrijven en wat niet? Wat levert de lagenbril op, ook buiten de informatica?
 
 ## Opdracht 6: ontleed zelf (thuis)
 

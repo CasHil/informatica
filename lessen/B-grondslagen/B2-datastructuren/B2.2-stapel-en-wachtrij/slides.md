@@ -314,7 +314,7 @@ Ik loop eerst langs de leerlingen die bij controle 2 of 3 twijfelden. Opdracht 6
 
 # Laat zien wat je meeneemt
 
-1. Stapel `1, 2, eraf, 3, eraf`: wat blijft?
+1. Stapel `erop 1, 2, eraf, 3, eraf`: wat blijft?
 2. Wat print het programma hieronder?
 3. Lijst van 500: stappen voor `pop(0)`?
 

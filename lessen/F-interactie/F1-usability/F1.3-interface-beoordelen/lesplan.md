@@ -7,7 +7,7 @@
 | **Eindtermen** | F1 (gebruikersinterfaces evalueren met heuristieken en vuistregels van goed ontwerp toepassen), A1 (ontwerpen en ontwikkelen: een ontwerp verbeteren) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | F1.2 Tien vuistregels voor een interface |
 | **Volgende les** | F2.1 Hoe techniek ons contact veranderde (een ander subdomein; deze les wordt daar niet hervat) |
 | **Voorkennis** | de tien vuistregels en de vuistregelkaart (F1.2), een probleem in drie delen beschrijven: wat deed ik, wat verwachtte ik, wat gebeurde er (F1.1) |
@@ -39,7 +39,7 @@ Vaste woorden in deze les: **beoordelen** (een interface doorlopen en problemen 
 | 0:12 | Ontdekken: eerst oplossen? | 6 | Laat twee van de acht kiezen en vergelijken | Kiest met buurman of buurvrouw |
 | 0:13 | Leerdoelen | 7 | Benoemt de drie doelen en het waarom | Luistert |
 | 0:14 | Uitleg stap 1 | 8 | De werkwijze: eerst alleen, dan samen | Luistert |
-| 0:15 | Controle van begrip 1 | 9 | Welke melding is bruikbaar? | Schrijft, steekt op |
+| 0:15 | Controle van begrip 1 | 9 | Welke klacht is bruikbaar? | Schrijft, steekt op |
 | 0:16 | Uitleg stap 2 | 10 | De drie vragen voor de ernst | Zegt bij elke vraag een voorbeeld |
 | 0:17 | Uitleg stap 3 | 11 | De schaal 1 tot 4 | Luistert |
 | 0:18 | Voordoen | 12 | Twee problemen, de ernst hardop bepalen | Kijkt, zegt de vraag mee |
@@ -62,6 +62,7 @@ Loopt de les uit: sla de ophaalvraag over als de klas F1.2 net had (bespaart 2 m
 - Wie B kiest, kijkt naar het scherm in plaats van naar de actie.
 - Wie D kiest, verwart terug kunnen met snel zijn.
 - Vervolgvraag, mondeling: "Welke regel past bij Fout 17?" (regel 9). Brug: "Vorige les kregen jullie het probleem. Vandaag zoeken jullie zelf de problemen in een hele app."
+- Vorige les beloofde ik extra aandacht voor regel 5 en 9 als de exit-tickets van F1.2 daar om vroegen: heb ik die gezien, dan gebruik ik bij de voordoen en bij controle 5 vooral Mand legen (regel 3 en 5) en Fout E-12 (regel 9).
 
 ## Uitleg in kleine stappen
 
@@ -108,7 +109,7 @@ Slide 14, 3 minuten, het schetsen van een verbetering voor het ergste probleem (
 | voor de eerste klik | "Dit is het ergste probleem van Pauzehap. Wat zou jij veranderen? Zeg het aan je buurman." |
 | 1 | "Mijn eerste gedachte: ik laat zien wat je betaalt. Overzicht, totaal en het bedrag op de knop. Dat lost ook probleem 7 op." |
 | 2 | "Mijn tweede gedachte: na de eerste tik moet de knop uit. Dat is het eigenlijke probleem: dubbel betalen. Nu staat er Betaald en de knop doet niets meer." |
-| 3 | "Mijn schets heeft drie delen: het probleem, wat ik verander, en wat de gebruiker ziet. Een grotere knop of een andere kleur zou het probleem niet oplossen." |
+| 3 | "Mijn schets heeft drie delen: het probleem, wat ik verander, en wat de gebruiker ziet. Dat schrijf ik bij elke schets. Een grotere knop of een andere kleur zou het probleem niet oplossen." |
 
 ## Begeleide inoefening en controle van begrip
 
@@ -116,7 +117,7 @@ Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 9 | Welke melding is bruikbaar voor de ontwerper? | B (drie delen en regel 3) | 1 | Samen A ("Mand legen is slecht ontworpen") ombouwen tot drie delen met regel |
+| 1 | 9 | Welke klacht is bruikbaar voor de ontwerper? | B (drie delen en regel 3) | 1 | Samen A ("Mand legen is slecht ontworpen") ombouwen tot drie delen met regel |
 | 2 | 13 | Ernst van: Terug heet op het ene scherm Terug en op het andere Vorige | 1 | 2 | De drie vragen bij dit probleem nog eens doorlopen |
 | 3 | 13 | Ernst van: een afspraak-app laat je een dag kiezen waarop de praktijk dicht is | 3 | 2 | Schaal herhalen met Mand legen als voorbeeld |
 | 4 | 13 | Ernst van: het schoolrooster laadt acht seconden | 2 | 2 | Nog een voorbeeld: een lift die twee seconden wacht met sluiten |
@@ -133,16 +134,16 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 16, 15 minuten.** Alleen starten als moment 1 en 5 goed gingen en minstens twee van moment 2 tot 4. Anders eerst opdracht 2a samen met de klas en de tijd inkorten tot 12 minuten. Geen computer nodig. De vuistregelkaart en de plaat staan op het werkblad. Het werkblad wordt ingeleverd en beoordeeld met de rubric (opdracht 4).
+**Slide 16, 15 minuten.** Alleen starten als moment 1 en 5 goed gingen en minstens twee van moment 2 tot 4. Anders eerst het eerste probleem van opdracht 2 samen met de klas en de tijd inkorten tot 12 minuten. Geen computer nodig. De vuistregelkaart en de plaat staan op het werkblad. Het werkblad wordt ingeleverd en beoordeeld met de rubric (opdracht 4).
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
 | 1 | Alleen problemen zoeken op de plaat | al gedaan (ontdekfase) | al gedaan | 0 |
-| 2 | Beoordeling: minimaal 4 problemen (havo) of 5 (vwo), elk in drie delen, regel, ernst en reden | in de les | in de les, met uitgebreide reden bij elke ernst | 7 (havo), 8 (vwo) |
+| 2 | Beoordeling: minimaal 3 problemen (havo) of 4 (vwo), elk in drie delen, regel, ernst en reden | in de les | in de les, met uitgebreide reden bij elke ernst | 7 (havo), 8 (vwo) |
 | 3 | Een verbetering voor het ergste probleem: schets en drie delen | in de les | in de les | 6 |
 | 4 | Zelfcheck met de rubric | in de les | in de les | 1 |
 | 5 | Prioriteren met een beperkt budget (alleen vwo) | niet nodig | huiswerk | 8 |
-| 2 (afmaken) | Beoordeling afmaken tot 6 problemen | huiswerk | niet nodig | 8 |
+| 2 (afmaken) | Beoordeling afmaken tot 5 problemen | huiswerk | niet nodig | 8 |
 
 Havo: 7 + 6 + 1 + 1 minuut overgang = 15. Vwo: 8 + 6 + 1 = 15. Huiswerk havo: opdracht 2 afmaken, ongeveer 8 minuten. Huiswerk vwo: opdracht 5, ongeveer 8 minuten. Alles wordt ingeleverd bij de volgende les als het in de les niet af was (beoordeling na inleveren).
 
@@ -160,8 +161,8 @@ Daarna 2 minuten (slide 18): werkblad inleveren, ook wat niet af is, met op de r
 
 ## Differentiatie havo/vwo
 
-- **Havo:** minimaal 4 problemen met drie delen, regel, ernst en een korte reden; één schets met de drie delen. Beoordeeld op de rubric. Afmaken van opdracht 2 tot 6 problemen is huiswerk.
-- **Vwo:** minimaal 5 problemen, de reden bij elke ernst noemt alle drie de vragen; één schets. Opdracht 5 (huiswerk): met tijd voor drie verbeteringen drie problemen kiezen, de volgorde verdedigen en zeggen welke twee je laat liggen en waarom (ernst tegenover moeite). Dat is de aanloop naar prioriteren bij het eindproject.
+- **Havo:** minimaal 3 problemen met drie delen, regel, ernst en een korte reden; één schets met de drie delen. Beoordeeld op de rubric. Afmaken van opdracht 2 tot 5 problemen is huiswerk.
+- **Vwo:** minimaal 4 problemen, de reden bij elke ernst noemt alle drie de vragen; één schets. Opdracht 5 (huiswerk): met tijd voor drie verbeteringen drie problemen kiezen, de volgorde verdedigen en zeggen welke twee je laat liggen en waarom (ernst tegenover moeite). Dat is de aanloop naar prioriteren bij het eindproject.
 - **Sneller klaar (beide):** noteer ook wat goed gaat in Pauzehap (regel 4 en regel 7) en leg uit waarom.
 - **Meer steun nodig:** opdracht 2 met de drie delen voorgedrukt op de plaat, en de ernstschaal met één voorbeeld per cijfer erbij.
 
@@ -183,5 +184,5 @@ Daarna 2 minuten (slide 18): werkblad inleveren, ook wat niet af is, met op de r
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Eigen onderdelen: `Pauzehap.vue` met `PauzehapScherm.vue` (de verzonnen app, drie standen: live, onthul en beter) en `Ernst.vue` (de drie vragen en de schaal). Slide 3 is interactief en hangt niet aan het kliknummer; bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. Pauzehap is verzonnen; er staan geen echte merken of schermafbeeldingen van echte producten in.
 - De plaat toont de vier schermen met wat er gebeurt na een tik in de zin eronder, zodat leerlingen het zonder de app kunnen beoordelen. De plaat is hetzelfde als de schermen in de app; verandert er iets in `Pauzehap.vue`, pas dan `pauzehap.svg` aan.
-- Bron voor de heuristieken: Jakob Nielsen, "Enhancing the explanatory power of usability heuristics", Proceedings of ACM CHI'94 (1994), en "10 Usability Heuristics for User Interface Design", Nielsen Norman Group (1994, laatst bijgewerkt in 2020), nngroup.com. Bron voor de werkwijze en de schaal: Jakob Nielsen en Robert Mack (red.), Usability Inspection Methods (Wiley, 1994), en "Severity Ratings for Usability Problems", Nielsen Norman Group (nngroup.com); de schaal daar loopt van 0 (geen probleem) tot 4 (ramp). Deze les begint bij 1 omdat een probleem dat geen probleem is, niet op de lijst staat. nakijken: de uitspraak dat één beoordelaar maar een deel van de problemen vindt komt uit Nielsen en Landauer (1993, "A mathematical model of the finding of usability problems"); de percentages staan niet in de les. Ik kon deze bronnen niet openen vanuit deze sessie, dus de titels en jaartallen zijn uit mijn geheugen: nakijken voor je ze aan de klas noemt.
+- Bron voor de heuristieken: Jakob Nielsen, "Enhancing the explanatory power of usability heuristics", Proceedings of ACM CHI'94 (1994), en "10 Usability Heuristics for User Interface Design", Nielsen Norman Group (gepubliceerd 1994, later bijgewerkt), nngroup.com. Bron voor de werkwijze en de schaal: Jakob Nielsen en Robert Mack (red.), Usability Inspection Methods (Wiley, 1994), en "Severity Ratings for Usability Problems", Nielsen Norman Group (nngroup.com); de schaal daar loopt van 0 (geen probleem) tot 4 (ramp). Deze les begint bij 1 omdat een probleem dat geen probleem is, niet op de lijst staat. nakijken: de uitspraak dat één beoordelaar maar een deel van de problemen vindt komt uit Nielsen en Landauer (1993, "A mathematical model of the finding of usability problems"); de percentages staan niet in de les. Ik kon deze bronnen niet openen vanuit deze sessie, dus de titels en jaartallen zijn uit mijn geheugen: nakijken voor je ze aan de klas noemt.
 - De rubric en het cijfer zijn mijn voorstel, geen onderdeel van het examenprogramma. Het examenprogramma (examenblad.nl) noemt bij F1 "evalueren met heuristieken"; hoe je dat beoordeelt is een schoolkeuze. De aanname is dat dit een schoolexamenopdracht van 50 minuten is plus huiswerk.

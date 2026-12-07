@@ -1,0 +1,301 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "I2.5 Taalmodellen"
+info: Informatica havo/vwo, domein I Cognitive computing, subdomein I2 Kenmerken.
+layout: cover
+transition: fade
+---
+
+# Het volgende woord
+
+Hoe een chatbot schrijft
+
+<!--
+Les I2.5. Vorige les: trainen, testen en waarom het misgaat (I2.4). Volgende les: past dit probleem bij AI (I2.6).
+Klaarleggen: wisbordjes en stiften, werkblad I2.5 (één per leerling), exit-tickets.
+-->
+
+---
+clicks: 1
+---
+
+# Train 98%, test 60%. Wat is er aan de hand?
+
+Het model scoort 98% op de trainingsdata en 60% op de testdata.
+
+<Keuze :opties="['De computer rekent fout', 'Het model is te simpel', 'De testdata zijn fout', 'Het model is overfit']" :goed="3" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit I2.4. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed: D, overfitten: te precies op de trainingsdata gepast. Wie A kiest, zoekt de fout in de machine. Wie B kiest, draait het om: een te simpel model scoort ook op de trainingsdata slecht. Wie C kiest, zoekt de fout bij de testdata: er is geen reden voor.
+Vervolgvraag: "Hoe zie je dit?" Door te testen op data die het model nooit zag. Dat komt vandaag terug.
+Brugzin: "Een model leert uit trainingsdata. Vandaag kijken we naar het model waar je elke dag mee praat: wat is zijn trainingsdata, en wat leert het?"
+-->
+
+---
+layout: statement
+---
+
+# Ik ga vanavond naar de …
+
+Schrijf één woord op je wisbordje
+
+<!--
+ONTDEKKEN (0:03 tot 0:05). Iedereen schrijft één woord, op mijn teken tegelijk omhoog. Ik turf de drie vaakste woorden op het bord.
+Vraag: "Waarom schreef je dit woord?" Verwacht: omdat het logisch is, omdat je het vaak zegt.
+Zeg: "Niemand van jullie leerde dit uit een regel. Jullie hebben het vaak gehoord." Nog niets over kansen of modellen.
+-->
+
+---
+
+# Welke woorden volgen in deze tekst op "de"?
+
+```text
+de kat zit op de mat .
+de hond zit op de bank .
+de kat eet de vis .
+de hond eet het brood .
+de kat slaapt op de bank .
+de hond slaapt op de mat .
+het kind eet het brood .
+het kind zit op de bank .
+de kat zit op de mat .
+```
+
+<!--
+ONTDEKKEN (0:05 tot 0:08). Dit is alles wat de machine gelezen heeft. De tekst staat ook op het werkblad.
+In tweetallen: schrijf op welke woorden er op "de" volgen en hoe vaak. Tel ook de keren dat "de" in het midden van een zin staat.
+Loop rond: wie alleen de eerste woorden telt, mist "op de" en "eet de". Het punt aan het eind telt als een woord.
+Controle van het antwoord op de volgende slide: kat 4, bank 3, hond 3, mat 3, vis 1.
+-->
+
+---
+
+# Dit is wat er op "de" volgde
+
+<Volgwoord :corpus="['de kat zit op de mat','de hond zit op de bank','de kat eet de vis','de hond eet het brood','de kat slaapt op de bank','de hond slaapt op de mat','het kind eet het brood','het kind zit op de bank','de kat zit op de mat']" :pad="['de']" />
+
+<!--
+ONTDEKKEN (0:08 tot 0:09). Vergelijk met jullie telling: kat 4, bank 3, hond 3, mat 3, vis 1. Samen 14.
+Vraag aan een leerling: "Zeg in eigen woorden wat deze tabel is." Verwacht: wat er na "de" kwam, en hoe vaak.
+Vraag: "Is dit een regel of een telling?" Een telling.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Een <Marker>taalmodel</Marker> voorspelt het volgende woord
+
+<!--
+ONTDEKKEN (0:09 tot 0:10). Nu krijgt het een naam: taalmodel. Dit is het eenvoudigste dat bestaat. De chatbot die je kent doet hetzelfde werk, groter.
+Koppel aan I2.2 tot I2.4: de tabel is het model, de negen zinnen zijn de trainingsdata, het tellen is het trainen. Hier geen knoppen om aan te draaien: de tabel volgt direct uit de telling.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Tellen welke woorden op een woord volgen
+- Een zin bouwen uit zo'n telling
+- Uitleggen waarom een model onwaarheid kan schrijven
+
+</Stagger>
+
+<!--
+DOELEN (0:10 tot 0:12). Bewust na de ontdekking: ze hebben het idee zelf gevonden.
+Waarom dit ertoe doet: je gebruikt elke dag een chatbot of voorspeltekst. Wie weet wat die doet, weet ook wanneer je hem niet moet geloven.
+Doel 1 controleer ik bij controle 1 en 4, doel 2 bij controle 2, doel 3 bij controle 3 en in het exit-ticket.
+-->
+
+---
+clicks: 1
+---
+
+# Hoe groot is de kans op "mat" na "de"?
+
+<Keuze :opties="['2 van 14', '3 van 9', '3 van 14', '1 van 5']" :goed="2" />
+
+<!--
+UITLEG stap 1 (0:12 tot 0:15). Eén nieuw idee: een telling wordt een kans, geschreven als "3 van 14". "Mat" kwam drie keer na "de", en "de" had in totaal 14 volgwoorden.
+CONTROLE 1: wisbordjes, tegelijk omhoog, dan klikken.
+Wie A kiest, telt "mat" verkeerd. Wie B kiest, deelt door het aantal zinnen (9). Wie D kiest, deelt door het aantal verschillende woorden (5).
+Minder dan 80% goed: terug naar de vorige slide, een leerling leest de balk van "mat" voor.
+Niet bij deze stap: procenten en breuken rekenen. "3 van 14" is genoeg.
+-->
+
+---
+clicks: 6
+---
+
+# Bouw een zin, woord voor woord
+
+<Volgwoord :corpus="['de kat zit op de mat','de hond zit op de bank','de kat eet de vis','de hond eet het brood','de kat slaapt op de bank','de hond slaapt op de mat','het kind eet het brood','het kind zit op de bank','de kat zit op de mat']" :pad="['de','kat','slaapt','op','de','mat','.']" />
+
+<!--
+VOORDOEN, hardop denken (0:15 tot 0:20). Eerst voorspellen: "Wat kan er nu komen?" Dan klikken.
+Klik 0: "Ik begin met de. Kat komt het vaakst, vier van veertien. Moet ik altijd kat kiezen?"
+Klik 1: "Ik kies kat. Ik kijk alleen nog naar het laatste woord. Na kat: zit twee keer, eet een keer, slaapt een keer. Ik kies slaapt. Niet het vaakste, maar het kan."
+Klik 2: "Slaapt. Daarna altijd op, twee van de twee." Klik 3: "Op. Daarna altijd de, zes van de zes."
+Klik 4: "De. De tabel is weer dezelfde als in het begin. Het model weet niet meer dat hier eerst kat slaapt op stond. Ik kies mat."
+Klik 5: "Mat, en daarna altijd een punt." Klik 6: "Af. Deze zin stond nergens in de tekst. Ik heb hem gebouwd. De kans erop was 3 van 196, ongeveer 1,5 procent."
+-->
+
+---
+clicks: 2
+---
+
+# Altijd het vaakste woord kiezen. Wat gebeurt er?
+
+Je begint bij "de".
+
+<Keuze :opties="['De zin herhaalt zich', 'De zin eindigt snel', 'Elke zin is anders', 'Er komt een nieuwe zin uit']" :goed="0" />
+
+<div v-click="2" style="font-size: 26px; margin-top: 26px">
+
+de kat zit op de kat zit op de kat zit op …
+
+</div>
+
+<!--
+CONTROLE 2 (0:20 tot 0:23). Wisbordjes. De uitkomst: na de komt kat (4), na kat komt zit (2), na zit komt op, na op komt de. Dan begint het opnieuw.
+Klik 1: het antwoord. Klik 2: de zin, zodat ze de herhaling zien.
+Wie B kiest, denkt dat het model een eind kiest. Wie C of D kiest, denkt dat een model uit zichzelf nieuwe dingen verzint: zonder toeval is de uitkomst steeds dezelfde keten.
+Gevolg voor echte chatbots: ze kiezen niet altijd het vaakste woord. Er zit toeval in, daarom krijg je een andere zin als je dezelfde vraag nog eens stelt.
+-->
+
+---
+class: code-compact
+---
+
+# Dezelfde telling in Python
+
+```python {all|1-2|3-4|5-8|9}
+def wat_volgt(woorden, woord):
+    teller = {}
+    for i in range(len(woorden) - 1):
+        if woorden[i] == woord:
+            volgend = woorden[i + 1]
+            if volgend not in teller:
+                teller[volgend] = 0
+            teller[volgend] = teller[volgend] + 1
+    return teller
+```
+
+<!--
+UITLEG stap 3 (0:23 tot 0:26). Geen nieuwe Python: een lijst met woorden, een dictionary als teller, een for-lus. Per klik vraag ik: "Welke stap van de tabel is dit?"
+Klik 1: de functie krijgt de lijst van alle woorden en het woord waar het om gaat. Klik 2: loop door de lijst, kijk of dit het woord is. Klik 3: pak het woord erna. Klik 4: tel het in de dictionary. Klik 5: geef de tabel terug.
+wat_volgt(woorden, "de") geeft {'kat': 4, 'mat': 3, 'hond': 3, 'bank': 3, 'vis': 1}. Dat is de tabel van slide 5.
+Het hele programma met de tekst staat op het werkblad (opdracht 4).
+-->
+
+---
+
+# Het grote model heeft een netwerk, geen tabel
+
+<Stat :value="175" label="miljard knoppen (gewichten) in GPT-3 (2020)" />
+
+<!--
+UITLEG stap 4 (0:26 tot 0:29). Het idee is hetzelfde: voorspel het volgende woord (eigenlijk het volgende token, een stukje tekst) uit wat ervoor staat. Het verschil: de tabel is een neuraal netwerk geworden (I2.3), dat veel woorden tegelijk leest, niet maar één. De knoppen (gewichten en biassen, I2.3) worden getraind, niet geteld.
+Het getal is een orde van grootte uit het GPT-3-artikel (Brown en anderen, 2020). Nieuwere modellen verschillen en hun grootte is vaak niet openbaar. Nakijken: een actueel getal voor je het noemt.
+Het model is getraind op veel tekst: bij GPT-3 ongeveer 300 miljard tokens. De "voorbeelden" van het model zijn dus zinnen van mensen.
+Vraag: "Wat is hier het trainen, en wat is het testen?" Trainen: knoppen zetten op veel tekst (trainingsdata). Testen: het volgende woord voorspellen in tekst die het model nog niet zag (testdata).
+-->
+
+---
+clicks: 1
+---
+
+# Waarom schrijft een model soms onzin?
+
+Voorbeeld: "De hoogste berg van Nederland ligt in Zeeland."
+
+<Keuze :opties="['Het zocht het op in een database', 'Het voorspelt wat past, niet wat waar is', 'Het wil liegen', 'De telling bevat een rekenfout']" :goed="1" />
+
+<!--
+CONTROLE 3 (0:29 tot 0:31). Wisbordjes, tegelijk omhoog. Goed: B.
+Wie A kiest, denkt aan een zoekmachine: een taalmodel bouwt de zin, het zoekt hem niet op. Wie C kiest, geeft het model een bedoeling. Wie D kiest, ziet over het hoofd dat de telling klopt: de telling meet wat past, niet wat waar is.
+Minder dan 80% goed: terug naar slide 9. "Waar in de zin controleerde het model of iets waar was?" Nergens.
+Voorbeeld uit de praktijk (2023): advocaten in een Amerikaanse rechtszaak haalden uitspraken aan die een chatbot had verzonnen. Nakijken: de feiten (Mata tegen Avianca). Noem geen namen.
+-->
+
+---
+layout: statement
+---
+
+# Vloeiend is niet hetzelfde als <Marker>waar</Marker>
+
+<!--
+UITLEG stap 4, afronding (0:31 tot 0:32). Een taalmodel is goed in wat past, en niet gemaakt om te controleren wat klopt. Wat het zegt, controleer je. Dat is de brug naar de volgende les: wanneer is AI de goede keuze?
+-->
+
+---
+clicks: 1
+---
+
+# Samen: wat volgt er op "eet"?
+
+Werkblad opdracht 1. Kijk naar de tekst van slide 4.
+
+<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Antwoord: het 2 van 3, de 1 van 3. Vul daarna "slaapt" en "kind" zelf in.
+
+</div>
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 4 (0:32 tot 0:37). Ik doe: de tabel van "het" voor (brood 2, kind 2). Wij doen: opdracht 1a, "eet" erbij. Wisbordje: welke woorden volgen op eet en met welke kans?
+Klik: het antwoord. Wie "het 2 van 4" schrijft, telt "de kat eet de vis" of een andere zin mee. Wie voor "het" 1 van 3 schrijft, ziet maar één van twee zinnen.
+Jij doet: opdracht 1b, "slaapt" en "kind", alleen. Minder dan 80% goed: 1b samen doen, zelfstandig werken korter.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Havo: opdracht 2 en 3
+- Vwo: opdracht 2, 3 en daarna 5
+- Opdracht 4 (Python) is huiswerk
+- Klaar? Opdracht 6
+
+<Timer :minuten="9" />
+
+<!--
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Alleen starten als controle 3 en 4 goed gingen.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 2 en 3 kunnen op papier.
+Opdracht 4 vraagt een computer: huiswerk. Vwo: opdracht 5 is huiswerk als de tijd op is. Opdracht 6 (stellingen) is op papier.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Wat is de kans op "zit" na "kind"?
+2. Een model kiest steeds het vaakste woord. Wat merk je?
+3. Een chatbot noemt een bron die niet bestaat. Hoe kan dat?
+4. Wat snap je nog niet helemaal?
+
+<!--
+EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+Antwoorden: 1 van 2. Dezelfde woorden herhalen zich. Het model voorspelt wat bij zo'n antwoord past, een bron met een echte uitstraling past, het controleert niet of hij bestaat.
+Ik sorteer de briefjes op vraag 3: wie schrijft dat het model liegt of het opzoekt, pak ik aan het begin van I2.6 aan.
+-->
+
+---
+layout: end
+---
+
+# Wanneer vertrouw je een model?
+
+Volgende les: past dit probleem bij AI?
+
+<!--
+AFSLUITING (0:49). Vooruitblik op I2.6. Een model dat zo goed praat, voor welke problemen kies je het, en voor welke juist niet? Wat als de voorbeelden waarvan het leert niet eerlijk zijn?
+-->

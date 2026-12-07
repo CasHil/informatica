@@ -1,0 +1,303 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "M2.1 Een proces als toestandsdiagram"
+info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M2 Ontwikkeling.
+layout: cover
+transition: fade
+---
+
+# Een proces als toestandsdiagram
+
+Van voetgangerslicht tot programma
+
+<!--
+Les M2.1. Vorige les: meten is niet weten (M1.4). Volgende les: meten, beslissen, bijsturen (M2.2).
+Klaarleggen: wisbordjes en stiften, werkblad M2.1 (één per leerling), exit-tickets.
+Hardware is niet nodig: de code draait ook op de computer met de nagebootste micro:bit (zie lesplan, Materiaal).
+-->
+
+---
+clicks: 1
+---
+
+# Dicht. Munt, duw, munt. Hoe staat het hek?
+
+Een munt opent een dicht hek. Een duw sluit een open hek.
+
+<Keuze :opties="['Open', 'Dicht', 'Eerst open, dan dicht', 'Dat weet je niet']" :goed="0" />
+
+<!--
+VOORKENNIS (0:00 tot 0:04). Ophalen uit B3.1: toestand en overgang.
+Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Dicht, munt: open. Open, duw: dicht. Dicht, munt: open. Antwoord A.
+Wie D kiest, vergeet dat het hek zijn toestand onthoudt. Vraag: "Wat moet het hek onthouden?" Alleen open of dicht.
+Brugzin: "Een draaihek is een machine met een toestand. Vandaag bouwen we er zelf een voor een straat."
+-->
+
+---
+clicks: 7
+---
+
+# Het autolicht is groen. Wat doet de knop?
+
+<Oversteek />
+
+<!--
+ONTDEKKEN (0:04 tot 0:11). Een voetgangerslicht met één knop. Eén klik is één gebeurtenis. Voor elke klik vraag ik: "Wat gebeurt er? Schrijf op."
+Klik 1 (3 s, knop): oranje. Klik 2 (2 s voorbij): auto rood, voetganger groen. Dat gaat zonder gedoe.
+Klik 3 (7 s, knop tijdens oversteken): vooraf voorspellen op het wisbordje. Niets. Vraag: "Waarom niet?"
+Klik 4 (10 s, 5 s voorbij): auto weer groen. Klik 5 (11 s, knop): vooraf voorspellen. Het licht is groen, de knop is ingedrukt, maar er gebeurt niets.
+Klik 6 (14 s, 4 s voorbij): er verandert niets te zien. Zeg dat hardop: "Kijk goed naar de lichten. Ze zijn hetzelfde als op 11 s."
+Klik 7 (15 s, knop): nu wordt het oranje. Vraag: "Het licht stond bij 11 s en bij 15 s hetzelfde. Waarom doet de knop nu iets anders?" Laat twee leerlingen antwoorden. Verwacht: "het systeem weet dat het net was", "er is iets wat je niet ziet".
+Ik zeg nog niets over toestanden. Het woord komt uit de klas of op de volgende slide.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Zelfde lichten, ander antwoord: het systeem onthoudt een <Marker>toestand</Marker>
+
+<!--
+ONTDEKKEN, de naam (0:11 tot 0:13). Dit kennen ze van B3.1: een toestand is wat een machine onthoudt. Het verschil met het draaihek: je ziet de toestand hier niet altijd aan de buitenkant.
+Op 11 s en 14 s zijn de lichten gelijk, maar de toestand is anders: op 11 s is het systeem aan het herstellen, op 14 s is het klaar voor een nieuwe knop.
+Zeg: "Tot 11 seconden vroeg ik jullie wat het licht deed. Je kunt het alleen voorspellen als je de toestand kent."
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Een proces tekenen als toestandsdiagram
+- Met het diagram voorspellen wat er gebeurt
+- Het diagram omzetten in MicroPython
+
+</Stagger>
+
+<!--
+DOELEN (0:13 tot 0:14). De doelen komen na de ontdekking, zodat de klas het probleem zelf heeft gevoeld.
+Waarom dit ertoe doet: een systeem dat een proces bestuurt, moet weten waar het in het proces zit. Met een diagram bedenk je dat voordat je code schrijft, en je kunt het met een klant of klasgenoot controleren.
+-->
+
+---
+clicks: 5
+---
+
+# Toestanden, acties en gebeurtenissen
+
+<Diagram />
+
+<!--
+UITLEG stap 1 (0:14 tot 0:18). Eén nieuw idee: wat waar in het diagram staat. Eén klik per laag, ik vraag steeds eerst wat de klas verwacht.
+Klik 1: de vier toestanden uit de ontdekking. Vraag: "Welke vier heb je gezien?" (groen, oranje, oversteken, herstel.)
+Klik 2: wat het systeem in elke toestand doet, de actie. De lichten horen bij de toestand, niet bij de pijl. "Herstel" heeft dezelfde actie als "groen": dat was het raadsel.
+Klik 3: de pijlen met de gebeurtenis erbij. Een gebeurtenis is iets wat gebeurt: een sensor of knop die iets meldt, of tijd die voorbij is.
+Klik 4: het beginpijltje. Waar begint het systeem?
+Klik 5: wat er niet staat. Een toestand zonder pijl voor de knop: de knop doet niets. Dat is anders dan in B3.4, waar een ontbrekende pijl "afgewezen" was. Zeg dat hardop.
+Bewust niet erbij: acties op de pijl, meerdere sensoren tegelijk.
+-->
+
+---
+clicks: 1
+---
+
+# Wat staat in een cirkel en wat op een pijl?
+
+<Keuze :opties="['Pijl: actie. Cirkel: gebeurtenis', 'Pijl: gebeurtenis. Cirkel: toestand met acties', 'Pijl: toestand. Cirkel: gebeurtenis', 'Pijl: tijd. Cirkel: knop']" :goed="1" />
+
+<!--
+CONTROLE 1 (0:18 tot 0:19), doel 1. Wisbordjes, tegelijk omhoog.
+Goed: B. Gebeurtenissen staan op de pijlen, toestanden en hun acties in de cirkels.
+Wie A kiest, draait het om: de actie gebeurt zolang het systeem in de toestand is, de gebeurtenis zet het systeem in beweging.
+Wie D kiest, ziet tijd als iets wat in de cirkel hoort: tijd is een gebeurtenis ("na 2 s"), dus een pijl.
+Minder dan 80% goed: slide 6 op klik 3 nog eens, wijs per onderdeel aan.
+-->
+
+---
+clicks: 1
+---
+
+# Groen: knop, knop, 2 s, 5 s. Waar eindig je?
+
+<Keuze :opties="['Oranje', 'Oversteken', 'Herstel', 'Groen']" :goed="2" />
+
+<!--
+CONTROLE 2 (0:19 tot 0:21), doel 2. Wisbordjes, tegelijk omhoog. Loop de reeks samen op slide 6 na met je vinger.
+Goed: C. Groen, knop: oranje. Knop in oranje: er is geen pijl, dus niets. Na 2 s: oversteken. Na 5 s: herstel.
+Wie A kiest, telt de tweede knop als een nieuwe stap vooruit: er staat geen pijl bij oranje voor de knop, dus blijft het oranje.
+Wie B kiest, vergeet de 5 s. Wie D kiest, springt al terug naar groen (dat kost nog 4 s).
+Minder dan 80% goed: nog één reeks op het bord: knop, 2 s, knop, 5 s, 4 s, knop (antwoord: oranje).
+-->
+
+---
+clicks: 3
+---
+
+# Elke toestand wordt een tak in de code
+
+```python {all|1-2|3-6|7-10}{lines:true}
+toestand = "groen"
+while True:
+    if toestand == "groen":
+        display.show("G")
+        if button_a.was_pressed():
+            toestand = "oranje"
+    elif toestand == "oranje":
+        display.show("O")
+        sleep(2000)
+        toestand = "oversteken"
+```
+
+<!--
+UITLEG stap 2 en VOORDOEN (0:21 tot 0:25). Eén nieuw idee: de toestand is een variabele, elke toestand een tak met `elif`. Dit is de code van de eerste twee cirkels van slide 6. Eén klik per denkstap.
+Klik 1 (regel 1 en 2): "Het systeem onthoudt een toestand. Dat wordt een variabele: toestand, en die begint op groen. De lus blijft eeuwig draaien: een systeem dat een proces bewaakt, stopt niet."
+Klik 2 (regel 3 tot en met 6): "Ben ik in groen? Dan laat ik G zien, dat is de actie van de cirkel. En dan kijk ik naar de pijl: is de knop ingedrukt? Dan verander ik de toestand in oranje. De pijl wordt een if."
+Klik 3 (regel 7 tot en met 10): "Oranje: actie O. De pijl is geen knop maar tijd: 2 seconden wachten, dan naar oversteken. Een pijl met tijd wordt een sleep."
+Zeg erbij: sleep is hier een vereenvoudiging. Tijdens sleep luistert het programma niet naar de knop. Dat is in dit proces precies goed, want de knop doet in oranje niets.
+`was_pressed()` geeft True als de knop is ingedrukt sinds de vorige keer dat je het vroeg. Daar komt de volgende slide op terug.
+-->
+
+---
+clicks: 3
+---
+
+# De rest van de lus: nog twee toestanden
+
+```python {all|11-14|15-19|20}{lines:true,startLine:11}
+    elif toestand == "oversteken":
+        display.show("V")
+        sleep(5000)
+        toestand = "herstel"
+    elif toestand == "herstel":
+        display.show("G")
+        sleep(4000)
+        button_a.was_pressed()
+        toestand = "groen"
+    sleep(20)
+```
+
+<!--
+VOORDOEN, vervolg (0:25 tot 0:28). Wij doen: de klas zegt voor wat elke regel doet voor ik het zeg.
+Klik 1 (regel 11 tot en met 14): oversteken, hetzelfde patroon als oranje: actie V, 5 seconden wachten, dan herstel.
+Klik 2 (regel 15 tot en met 19): herstel. Actie G, 4 seconden wachten. Regel 18 is nieuw: "Als iemand tijdens die 4 seconden op de knop drukt, onthoudt de micro:bit dat. Zonder deze regel zou de knop van seconde 11 in groen meteen oranje maken. Regel 18 gooit die oude druk weg." Zeg: de knop doet in herstel niets, dus de code moet die ook leegmaken.
+Klik 3 (regel 20): kort wachten per ronde, zodat de lus niet voluit draait.
+Laat zien dat de code dezelfde vorm heeft in elke tak: actie, dan pijl (knop of sleep), dan de nieuwe toestand.
+-->
+
+---
+clicks: 1
+---
+
+# Je voegt knipperen toe. Wat verander je?
+
+Nieuwe toestand: knipperen, tussen oversteken en herstel.
+
+<Keuze :opties="['Een elif-tak, en na oversteken ga je naar knipperen', 'Alleen een nieuwe elif-tak', 'Een tweede while-lus', 'Niets, dit is alleen tekenwerk']" :goed="0" />
+
+<!--
+CONTROLE 3 (0:28 tot 0:29), doel 3. Wisbordjes, tegelijk omhoog.
+Goed: A. Een nieuwe cirkel is een nieuwe tak, en de pijl van oversteken moet naar de nieuwe toestand wijzen (regel 14) en de nieuwe tak wijst zelf naar herstel.
+Wie B kiest, vergeet dat de oude pijl moet veranderen: dan komt knipperen nooit aan de beurt. Laat dat zien op regel 14.
+Wie C kiest, denkt dat elke toestand zijn eigen lus nodig heeft. Terug naar slide 9: één lus, één variabele.
+Wie D kiest, ziet code als iets wat na het tekenen komt. Maar elke cirkel of pijl heeft een regel.
+Minder dan 80% goed: samen op het bord de nieuwe tak schrijven.
+-->
+
+---
+clicks: 1
+---
+
+# Je haalt regel 18 weg. Wat gaat er mis?
+
+```python {18}{lines:true,startLine:15}
+    elif toestand == "herstel":
+        display.show("G")
+        sleep(4000)
+        button_a.was_pressed()
+        toestand = "groen"
+```
+
+
+<Keuze :opties="['Niets, de knop werkt hetzelfde', 'Na herstel wordt het meteen weer oranje', 'Het programma loopt vast', 'De knop werkt nooit meer']" :goed="1" />
+
+<!--
+CONTROLE 4 (0:29 tot 0:30), doel 3. Wisbordjes, tegelijk omhoog.
+Goed: B. Een druk tijdens herstel blijft onthouden en wordt gezien zodra het programma in groen weer naar de knop kijkt.
+Wie A kiest, ziet niet dat was_pressed een geheugen heeft. Laat het logboek in het lesplan zien: zonder regel 18 wordt het al op 14,1 s oranje, in plaats van op 15 s.
+Wie C of D kiest, denkt dat een fout in de code altijd een ramp is. Hier gebeurt precies wat de code zegt, alleen niet wat je bedoelde.
+Minder dan 80% goed: nog één keer klik 2 van de vorige slide, nu met het moment van de druk (11 s) erbij.
+-->
+
+---
+clicks: 3
+---
+
+# Samen: het trappenhuislicht
+
+De lamp is uit. Knop: de lamp gaat 25 seconden aan. Daarna knippert hij 5 seconden. Dan gaat hij uit. De knop terwijl hij knippert: weer 25 seconden aan.
+
+| toestand | actie | gebeurtenis | volgende |
+| --- | --- | --- | --- |
+| uit | lamp uit | knop | aan |
+| aan | lamp aan | <span v-click="1">25 s</span> | <span v-click="1">knipperen</span> |
+| knipperen | lamp knippert | <span v-click="2">knop</span> | <span v-click="2">aan</span> |
+| knipperen | lamp knippert | <span v-click="3">5 s</span> | <span v-click="3">uit</span> |
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:35). Werkblad opdracht 1.
+Ik doe de eerste rij voor: "Begin: de lamp is uit. Daar is een knop. Dan wordt het aan. Toestand uit, actie lamp uit, gebeurtenis knop, volgende aan."
+Wij doen rij 2: de klas zegt wat in de lege vakjes moet, schrijft het op het werkblad. Klik 1 toont het antwoord (25 s, knipperen).
+Jij doet: CONTROLE 5 op het wisbordje, tegelijk omhoog: "Je zit in knipperen en de knop wordt ingedrukt. Naar welke toestand?" Klik 2: aan. Klik 3 toont de laatste rij (5 s, uit).
+Wie "uit" schrijft, denkt dat de knop de lamp uitzet: lees de beschrijving nog eens. Minder dan 80% goed: werkblad opdracht 1 nog eens samen doen.
+Bewust niet erbij: hoe je dit met sleep programmeert. Tijdens een sleep van 25 seconden luistert het programma niet naar de knop. Zeg alleen: "Dit diagram klopt, maar met sleep lukt de code niet. Waarom? Houd die vraag vast."
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Opdracht 2: de slagboom tekenen
+- Opdracht 3a: van code naar diagram (havo)
+- Vwo: opdracht 2c en 2d erbij
+- Klaar? Opdracht 4 met de computer
+
+<Timer :minuten="11" />
+
+<!--
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Alleen starten als controle 3 tot en met 5 goed gingen.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Opdracht 2 en 3 kunnen op papier (havo: 2a, 2b en 3a; vwo: 2a tot en met 2d, en 3a is huiswerk). Opdracht 4 en 5 (oversteek.py in de nagebootste micro:bit) zijn huiswerk, of in de les voor wie klaar is en een computer heeft. Computers pas opstarten voor wie klaar is met opdracht 2 en 3.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Wat is het verschil tussen een toestand en een gebeurtenis?
+2. Een systeem zit in "oversteken". Er komt een knop. Wat gebeurt er?
+3. Hoe wordt een toestand in code een tak?
+
+<!--
+EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+Antwoorden: 1 Een toestand is wat het systeem onthoudt (met acties), een gebeurtenis is wat het in een andere toestand brengt (knop, sensor, tijd). Doel 1. 2 Niets: er staat geen pijl voor de knop bij oversteken, dus de knop doet niets. Doel 2. 3 Een elif toestand == "naam" met de actie, en daarin een if of sleep per pijl, die de variabele toestand verandert. Doel 3.
+Ik sorteer de briefjes na de les op vraag 3.
+-->
+
+---
+layout: end
+---
+
+# Meten, beslissen, bijsturen
+
+Volgende les: de regelkring
+
+<!--
+AFSLUITING (0:49). Vooruitblik op M2.2. Het voetgangerslicht beslist op een knop en op tijd. Maar een verwarming moet beslissen op een meting die steeds verandert. Daarvoor is een toestandsdiagram te grof: dat is de regelkring.
+-->

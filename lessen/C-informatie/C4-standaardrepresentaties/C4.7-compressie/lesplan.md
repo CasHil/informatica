@@ -7,12 +7,12 @@
 | **Eindtermen** | C4 (standaardrepresentaties van getallen en media gebruiken en aan elkaar relateren), B2 (boomstructuur lezen, vwo: een boom bouwen) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | C4.6 Geluid: meten wat je hoort |
 | **Volgende les** | C4.8 Fouten ontdekken en herstellen |
 | **Voorkennis** | bit, byte en `2 ** n` (C4.1), een zwart-wit plaatje als rijen pixels van één bit (C4.5), samples per seconde en bits per sample (C4.6), een boom met wortel, kant en blad (B2.3) |
 
-Aanname over de buren: ik neem aan dat C4.5 laat zien dat een plaatje een rooster pixels is, dat een zwart-wit pixel één bit is en dat een grijswaarde 8 bits is. Ik neem aan dat C4.6 laat zien dat een cd 44 100 samples per seconde heeft met 16 bits per sample en twee kanalen. Beide staan op slide 2, 15 en 16 als vraag of getal; wie ze mist, kan de les nog volgen omdat de berekening op het bord staat. Ik neem aan dat B2.3 een boom met wortel, takken en bladeren heeft laten tekenen en lezen. Ik leg dat hier niet opnieuw uit, ik gebruik alleen "links is 0, rechts is 1". Het bouwen van een boom met het idee van Huffman doet alleen het vwo, op het werkblad. Wat de les niet behandelt: de werking van JPEG of mp3 (alleen het idee "afronden"), LZ-codes zoals in zip, en de naam of het bewijs van Huffman.
+Aanname over de buren (nagekeken tegen de lessen zelf): C4.5 laat zien dat een plaatje een rooster pixels is en dat een zwart-wit pixel één bit is; "een grijswaarde is 8 bits" zeg ik op slide 15 zelf erbij, want C4.5 doet dat alleen in een werkbladopdracht. C4.6 laat zien dat een cd 44 100 samples per seconde heeft met 16 bits per sample en twee kanalen, en sluit met de vraag hoe een liedje van ruim 40 MB als 4 of 5 MB op een telefoon past: slide 16 is het antwoord daarop. De getallen staan op slide 2, 15 en 16; wie ze mist, kan de les nog volgen omdat de berekening op het bord staat. Ik neem aan dat B2.3 een boom met wortel, takken en bladeren heeft laten tekenen en lezen. Ik leg dat hier niet opnieuw uit, ik gebruik alleen "links is 0, rechts is 1". Het bouwen van een boom met het idee van Huffman doet alleen het vwo, op het werkblad. Wat de les niet behandelt: de werking van JPEG of mp3 (alleen het idee "afronden"), LZ-codes zoals in zip, en de naam of het bewijs van Huffman.
 
 ## Leerdoelen
 
@@ -119,7 +119,7 @@ Zes controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt te
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | Rij 3 5 16, begint met wit, 24 lang. Hoeveel zwarte pixels? | C (5) | 1 | Nog één rij op het bord, 0 4 20, en de klas zegt welke kleur het eerste stuk heeft |
-| 2 | 8 | Welk plaatje krijgt na run-length meer bits: A (vlak), B (dambord), C (huis)? | B (1470 tegen 288) | 1 | Terug naar slide 4: tel de stukken van één rij van het dambord |
+| 2 | 8 | Welk plaatje krijgt na run-length meer bits: A (vlak), B (dambord), C (huis)? | B (1470 tegen 288) | 1 | Eén rij van het dambord als stukken op het bord (0 1 1 1 1 ...): elke pixel is een stuk |
 | 3 | 9 | Rij c, `......##########......##`, als stukken | 6 10 6 2 | 1 | Nog één rij op het bord, `..####..####..####.....`, dan opdracht 1 samen |
 | 4 | 13 | Lees 110010 met de boom | A (regen, zon, wolk) | 2 | Slide 12 nog een keer, nu met 110010, de klas zegt de zin mee |
 | 5 | 14 | 14 keer zon, 6 wolk, 3 regen, 1 storm: hoeveel bits? | B (38) | 2 | Samen de bits van wolk uitrekenen (6 maal 2 is 12), de rest zelf |
@@ -130,7 +130,7 @@ Wat de foute antwoorden betekenen:
 - Moment 1, antwoord A (3): de leerling leest het eerste getal als zwart en vergeet de afspraak "begin met wit". Antwoord B (8): telt de twee kleine getallen bij elkaar. Antwoord D (16): kijkt naar het grootste getal.
 - Moment 2, antwoord A: ziet dat het vlak weinig zwart heeft maar niet dat de stukken groot zijn. Antwoord C: laat zich leiden door de details van het huis.
 - Moment 3, antwoord "6 10 6": het laatste stuk is vergeten, controleer altijd of het optelt tot 24. Antwoord "6 10 8": de laatste twee zwarte pixels zijn bij de witte geteld.
-- Moment 4, antwoord B: leest van achteren. Antwoord C: stopt te vroeg bij 11 of verwart regen en storm. Antwoord D: leest 0 10 als 01 0, ziet niet dat 0 al een blad is.
+- Moment 4, antwoord B: zet de drie woorden in omgekeerde volgorde (leest van rechts naar links). Antwoord C: stopt te vroeg bij 11 of verwart regen en storm. Antwoord D: leest 110 goed, maar knipt 010 als 01 0 en dus in de verkeerde volgorde: hij ziet niet dat 0 al een blad is.
 - Moment 5, antwoord A (24): geeft elk uur één bit. Antwoord C (36): geeft storm één bit in plaats van drie. Antwoord D (48): rekent nog met de vaste code.
 - Moment 6, antwoord A, B of C: de leerling denkt dat alles wat groot is verlies mag hebben. Vraag: "Merk je één pixel of één toon die anders is?" Nee, bij plaatjes en geluid is het oog of het oor de rechter.
 
@@ -140,22 +140,25 @@ Wat de foute antwoorden betekenen:
 
 **Slide 18, 10 minuten.** Alleen starten als moment 3, 5 en 6 goed gingen. Anders eerst opdracht 1d klassikaal en het zelfstandig werken inkorten tot 7 minuten.
 
+Vwo: de boom bouwen is niet voorgedaan. Ik doe daarom bij de start één minuut aan het bord voor de vwo-leerlingen voor: aantallen 5, 2, 1 en 1, steeds de twee kleinste samenvoegen (1 en 1 geeft 2, 2 en 2 geeft 4, 4 en 5 geeft 9), links 0 en rechts 1: 0, 10, 110, 111.
+
 Budget per opdracht (alles op papier, de computer opstarten zou al 3 minuten kosten):
 
 | Opdracht | Inhoud | Minuten | Havo | Vwo |
 | --- | --- | --- | --- | --- |
 | 1d | Een rij terugtekenen uit stukken | 2 | wie 1 lastig vond | wie 1 lastig vond |
-| 2 | Een plaatje van 12 bij 6 als stukken, bits tellen en een plaatje waar het niet helpt | 3 | in de les | overslaan |
-| 3 | Berichten lezen en bits tellen met de boom | 4 (vwo 3) | in de les | in de les |
-| 4a | Zonder of met verlies? Zes voorbeelden | 2 | in de les | huiswerk |
+| 2a, 2b | Een plaatje van 12 bij 6 als stukken en bits tellen | 3 | in de les | overslaan |
+| 2c | Het dambord van 12 bij 6 (75 getallen tellen) | 4 | huiswerk | overslaan |
+| 3 | Berichten lezen en bits tellen met de boom (vwo: 3a en 3b, 3c is huiswerk) | 4 (vwo 3) | in de les | in de les |
+| 4a | Zonder of met verlies? Zes voorbeelden met reden | 3 | in de les | huiswerk |
 | 4b | Opslag van een liedje met rekenen | 5 | huiswerk | huiswerk |
-| 5 | Een boom bouwen met het Huffman-idee | 6 | extra | in de les |
+| 5a tot en met 5d | Een boom bouwen met het Huffman-idee (5e is huiswerk) | 6 | extra | in de les |
 | 6 | Python: stukken van een rij maken | 15 | extra | extra |
 | 7 | Waarom kan niets alles kleiner maken? | 5 | extra | huiswerk |
 
-Totaal in de les: havo 2 + 3 + 4 + 2 = 11 minuten (opdracht 2 en 4a mag wie sneller is nog doen, wie langzamer is laat 4a vallen). Vwo 3 + 6 = 9 minuten. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Totaal in de les: havo 3 + 4 + 3 = 10 minuten (wie langzamer is laat 4a vallen; opdracht 1d alleen voor wie opdracht 1 lastig vond). Vwo 1 (mini-instructie) + 3 + 6 = 10 minuten. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 
-Huiswerk, ongeveer 15 minuten havo (opdracht 4b en wat van opdracht 2 en 3 nog niet af is) en 20 minuten vwo (opdracht 4a, 4b en 7). Opdracht 6 is extra voor wie een computer heeft.
+Huiswerk, ongeveer 15 minuten havo (opdracht 2c en 4b en wat van opdracht 2 en 3 nog niet af is) en 20 minuten vwo (opdracht 3c, 4a, 4b, 5e en 7). Opdracht 6 is extra voor wie een computer heeft.
 
 ## Afsluiting (exit-ticket)
 
@@ -168,7 +171,7 @@ Huiswerk, ongeveer 15 minuten havo (opdracht 4b en wat van opdracht 2 en 3 nog n
 
 Na de les sorteer ik de briefjes op vraag 2. Bij veel fouten geef ik de klas extra boomoefening mee als huiswerk.
 
-Slide 20 is de vooruitblik (1 minuut): we hebben bits weggehaald. Wat als er onderweg een bit omvalt? In een gecomprimeerd bestand verandert dan misschien alles wat erna komt. C4.8 begint met precies die vraag.
+Slide 20 is de vooruitblik (1 minuut): we hebben bits weggehaald. Wat als er onderweg een bit omvalt? In een gecomprimeerd bestand verandert dan misschien alles wat erna komt (lees 110010 met één omgevallen bit: de codes schuiven op). C4.8 begint met een letter waarvan één bit omvalt, en laat zien hoe je zo'n fout ontdekt en herstelt.
 
 ## Differentiatie havo/vwo
 

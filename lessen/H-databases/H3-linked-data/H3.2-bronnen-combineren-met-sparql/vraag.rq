@@ -1,0 +1,6 @@
+PREFIX ex: <http://example.org/>
+SELECT ?leerling ?club
+WHERE {
+  ?club ex:ligtIn ex:utrecht .
+  ?leerling ex:speeltBij ?club .
+}

@@ -7,7 +7,7 @@
 | **Eindtermen** | B2 (abstracte datastructuren vergelijken op elegantie en efficiëntie: een graaf als dictionary van lijsten of als matrix, en een graaf doorlopen met een wachtrij) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet (een review door Claude Fable 5.2 is halverwege afgebroken) |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | B2.3 Bomen |
 | **Volgende les** | B2.5 De juiste datastructuur kiezen |
 | **Voorkennis** | een dictionary schrijven en opzoeken met een sleutel, en `in` bij een dictionary (D1.16); een lijst met `append` en `len` (D1.13); met `for` door een lijst lopen (D1.14); een structuur in een structuur (D1.17); een graaf als tekening met knopen, kanten en buren (B1.9); een wachtrij op een lijst met `append` en `pop(0)`: wie het eerst komt, gaat het eerst eruit (B2.2) |

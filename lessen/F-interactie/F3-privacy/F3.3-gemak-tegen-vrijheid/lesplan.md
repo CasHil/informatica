@@ -7,7 +7,7 @@
 | **Eindtermen** | F3 (redeneren over de gevolgen voor persoonlijke vrijheid), A4 (ethisch handelen; vwo: het eigen handelen kritisch analyseren aan de hand van ethische dilemma's) |
 | **Niveau** | havo en vwo; vwo voegt een ethische analyse met drie lenzen toe |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | F3.2 Jouw rechten: de AVG |
 | **Volgende les** | F4.1 De mens als zwakke plek: social engineering |
 | **Voorkennis** | profiel en "een nummer zonder naam kan herleidbaar zijn" ([F3.1](../F3.1-wat-weten-ze-van-jou/lesplan.md)); persoonsgegeven, grondslag, toestemming en de rechten uit de AVG ([F3.2](../F3.2-jouw-rechten-de-avg/lesplan.md)) |
@@ -43,7 +43,7 @@ De doelen komen op slide 6, na het trapspel. Dat is bewust: de leerlingen merken
 
 Tijd: 3 + 9 + 1 + 4 + 5 + 4 + 4 + 6 + 9 + 4 + 1 = 50 minuten.
 
-Loopt de les uit: sla stap 4 (slide 13 en 14, de lenzen) over en geef ze alleen aan vwo bij opdracht 5 op papier uit; havo merkt er niets van. Daarna vervalt de rest van opdracht 3. Sla het exit-ticket nooit over.
+Loopt de les uit: sla stap 4 (slide 13 en 14, de lenzen) over en geef ze alleen aan vwo bij opdracht 5 op papier uit; havo merkt er niets van. Controle 4 vervalt dan ook. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -94,7 +94,7 @@ Vijf controlemomenten. Elk moment: iedereen antwoordt tegelijk op een wisbordje,
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Ouders willen een bericht als hun kind te laat is. Welke waarde zit erachter? | B (veiligheid) | 1 | Slide 7 opnieuw: bij elke rij vragen "wat wil deze persoon, en waarom?" |
+| 1 | 8 | Ouders willen een bericht als hun kind te laat is. Welke waarde zit erachter? | B (zorg, zoals op slide 7) | 1 | Slide 7 opnieuw: bij elke rij vragen "wat wil deze persoon, en waarom?" |
 | 2 | 10 | Welke zin is een argument tegen de gezichtsdeur? | D (een gelekt gezicht kun je niet vervangen) | 2 | Slide 9, klik 4: bewering plus reden. Vraag bij A tot C: "Waarom?" |
 | 3 | 12 | Een pasje kan ook. Welke vraag stelt dat? | A (kan het minder ingrijpend?) | 2 | Slide 11 opnieuw, met het pasje als voorbeeld |
 | 4 | 14 | "Het mag niet, want je hebt recht op je gezicht." Welke lens? | B (plichten en rechten) | 3 | Slide 13: bij elke lens één voorbeeldzin voorlezen en laten raden |
@@ -131,7 +131,7 @@ Wat de foute antwoorden betekenen:
 | 5c, 5d | De wet tegenover goed, en jij als bouwer | extra | huiswerk | 8 |
 | 6 | De kantine betaalt met gezichten | huiswerk | huiswerk | 10 |
 
-Huiswerk: opdracht 6 voor iedereen, ongeveer 10 minuten, niet inleveren. Vwo ook 5c en 5d: ongeveer 8 minuten extra. Havo maakt opdracht 4e af als dat niet lukte: ongeveer 2 minuten extra.
+Per route: havo 1 + 3 + 5 = 9 minuten, vwo 1 + 8 = 9 minuten. Huiswerk: opdracht 6 voor iedereen, ongeveer 10 minuten, niet inleveren. Vwo ook 5c en 5d (ongeveer 8 minuten) en het extra deel van opdracht 6 (ongeveer 5 minuten). Havo maakt opdracht 4e af als dat niet lukte: ongeveer 2 minuten extra.
 
 ## Afsluiting (exit-ticket)
 
@@ -139,10 +139,10 @@ Huiswerk: opdracht 6 voor iedereen, ongeveer 10 minuten, niet inleveren. Vwo ook
 
 1. Noem twee belanghebbenden bij de gezichtsdeur en bij elk de waarde. (doel 1)
 2. Geef één argument voor en één tegen de gezichtsdeur. (doel 2)
-3. Wat kies je, en welke voorwaarde zet je erbij? Vwo: welke lens gebruik je? (doel 3)
+3. Wat kies je, waarom, en wat is het sterkste tegenargument? Vwo: welke lens gebruik je? (doel 3)
 4. Wat snap je nog niet helemaal?
 
-Ik sorteer de briefjes na de les op vraag 2. Ontbreekt bij veel leerlingen de reden bij het argument, dan geef ik de klas dat terug in mijn eigen planning; F4.1 heeft er geen vast slot voor.
+Ik sorteer de briefjes na de les op vraag 2. Ontbreekt bij veel leerlingen de reden bij het argument, dan oefen ik "bewering, want reden" kort aan het begin van een later lesuur; F4.1 heeft daar geen vast slot voor.
 
 Slide 18 is de vooruitblik: wat als niet de school maar iemand anders je gegevens wil hebben? Dat is F4.1.
 

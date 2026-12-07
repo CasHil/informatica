@@ -1,0 +1,116 @@
+# Antwoorden J1.9: Lui rekenen en functies die functies maken
+
+Alle code is gedraaid met Python 3.11 of nieuwer.
+
+## Ontdekken
+
+**a.** Alleen `klaar met map`. `map` bouwt een recept en rekent niets uit, dus er staat nergens `reken`.
+
+**b.** `1`, `4` en daarna `[9]`. Elke `next` haalt één element uit het recept. Wat al is opgehaald, is weg. Daarom zit alleen het derde element nog in `list(m)`.
+
+## Opdracht 1
+
+**a.** `[3, 6, 9, 12]`. `telwerk` geeft 1, 2, 3, 4, ... en `maal(3)` vermenigvuldigt elk getal met 3.
+
+**b.** `[6, 7]`. De getallen groter dan 5 zijn 6, 7, 8, ...; er zijn er twee nodig.
+
+**c.** `[9, 36, 81]`. Van binnen naar buiten: `telwerk` geeft 1, 2, 3, ...; `deelbaar_door(3)` laat 3, 6, 9, ... door; `kwadraat` maakt er 9, 36, 81 van; `neem` pakt er drie.
+
+Veelgemaakte fouten: `[3, 6, 9]` (kwadraat vergeten), `[1, 4, 9]` (kwadraat voor het filter), `[9, 36, 81, 144]` (te veel getallen).
+
+## Opdracht 2
+
+**a.** Negen keer. Het eerste kwadraat boven 50 is 64 (8 in het kwadraat), het tweede is 81 (9 in het kwadraat); `kwadraat` draait dus voor 1 tot en met 9. Uitkomst: `[64, 81]`.
+
+**b.** Er staat zoiets als `<map object at 0x7f...>` (het getal achter `0x` verschilt). Dat is geen lijst met uitkomsten: `map` geeft een recept terug dat nog niet gerekend heeft.
+
+**c.** Eerst `[1, 4, 9]`, daarna `[]`. De eerste `list` haalt alle elementen uit het recept. Het recept is dan op. Wie het twee keer wil gebruiken, maakt een nieuwe `map`.
+
+**d.** `neem` vraagt maar drie keer om het volgende element, dus er worden maar drie kwadraten uitgerekend. `list` vraagt om alles, en bij een oneindige reeks is er altijd nog een volgend element.
+
+## Opdracht 3
+
+**a.** Tien keer `reken`, voor 1 tot en met 10. Dat klopt met slide 7: tien keer `kwadraat`, tien keer `groter_dan_50`, drie uitkomsten (64, 81, 100).
+
+**b.**
+
+```python
+def even():
+    n = 2
+    while True:
+        yield n
+        n = n + 2
+```
+
+`neem(even(), 5)` geeft `[2, 4, 6, 8, 10]`. Veelgemaakte fouten: `return` in plaats van `yield` (de functie stopt na het eerste getal), en `n = 2` binnen de lus (dan komt er steeds 2).
+
+**c.**
+
+```python
+def fibonacci():
+    a = 1
+    b = 1
+    while True:
+        yield a
+        volgende = a + b
+        a = b
+        b = volgende
+```
+
+`neem(fibonacci(), 8)` geeft `[1, 1, 2, 3, 5, 8, 13, 21]`. Veelgemaakte fout: `a = b` voor `volgende = a + b` zetten, waardoor de oude `a` kwijt is.
+
+## Opdracht 4
+
+**a.**
+
+```python
+def kleiner_dan(grens):
+    def test(x):
+        return x < grens
+    return test
+```
+
+Uitkomst: `[1, 3, 2]`: de getallen kleiner dan 4, in dezelfde volgorde. Veelgemaakte fout: `return test(x)` met haakjes, of `return x < grens` zonder de binnenste functie.
+
+**b.**
+
+```python
+def na_elkaar(f, g):
+    def samen(x):
+        return f(g(x))
+    return samen
+```
+
+`na_elkaar(kwadraat, plus_een)(3)` is `kwadraat(plus_een(3))` = `kwadraat(4)` = **16**. `na_elkaar(plus_een, kwadraat)(3)` is `plus_een(kwadraat(3))` = `plus_een(9)` = **10**. De volgorde telt: `g` gaat eerst, `f` daarna.
+
+**c.** `[4, 9, 16]`: eerst plus 1 (2, 3, 4), dan het kwadraat.
+
+## Opdracht 5
+
+**a.** Je maakt een keten: de regels van het bestand, een filter dat `fout` zoekt, en `neem(..., 3)`. Het bestand wordt maar gelezen tot er drie regels gevonden zijn. Vaak is dat veel eerder dan het einde van het bestand. In het ergste geval staat de derde foutregel helemaal aan het eind of staat hij er niet: dan is toch het hele bestand doorgelezen, maar nog steeds één regel tegelijk, dus zonder tien miljoen regels tegelijk in het geheugen.
+
+**b.** Er komt een `StopIteration`: de reeks is op voordat `neem` twaalf getallen heeft, en `next` meldt dat zo. `neem` vraagt twaalf keer, er zijn er maar negen.
+
+**c.** Nee. Het helpt niet als je alle elementen nodig hebt, bijvoorbeeld een som van de hele reeks: dan moet toch alles worden uitgerekend. Bij een oneindige reeks gaat dat zelfs nooit stoppen. Lui rekenen scheelt alleen als je maar een deel nodig hebt of als de reeks te groot is om in één keer te bewaren.
+
+## Opdracht 6
+
+```python
+def is_priem(n):
+    if n < 2:
+        return False
+    for d in range(2, n):
+        if n % d == 0:
+            return False
+    return True
+
+
+def priemgetallen():
+    n = 2
+    while True:
+        if is_priem(n):
+            yield n
+        n = n + 1
+```
+
+`neem(priemgetallen(), 10)` geeft `[2, 3, 5, 7, 11, 13, 17, 19, 23, 29]`. Veelgemaakte fout: `n = n + 1` alleen uitvoeren in de `if`, waardoor de lus op een niet-priemgetal blijft hangen.

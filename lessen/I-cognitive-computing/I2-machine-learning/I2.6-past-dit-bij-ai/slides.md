@@ -1,0 +1,257 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "I2.6 Past dit bij AI?"
+info: Informatica havo/vwo, domein I Cognitive computing, subdomein I2 Kenmerken.
+layout: cover
+transition: fade
+---
+
+# Past dit bij AI?
+
+Wanneer kies je een model, en wanneer niet
+
+<!--
+Les I2.6. Vorige les: taalmodellen (I2.5). Volgende les: practicum een eigen model trainen (I3.1).
+Klaarleggen: wisbordjes en stiften, werkblad I2.6 (één per leerling), exit-tickets.
+-->
+
+---
+clicks: 1
+---
+
+# Een chatbot noemt een bron die niet bestaat. Waarom?
+
+<Keuze :opties="['Het zocht in een database', 'Het wilde liegen', 'Het voorspelt wat past, niet wat waar is', 'De computer is kapot']" :goed="2" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit I2.5. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed: C. Wie A kiest, denkt nog aan opzoeken. Wie B kiest, geeft het model een bedoeling. Wie D kiest, ziet niet dat dit werkt zoals het gemaakt is.
+Brugzin: "Zo'n model is goed in sommige taken en slecht in andere. Vandaag leer je dat van tevoren te zien."
+-->
+
+---
+layout: statement
+---
+
+# Wie moet dit doen: regels, een model, of een mens?
+
+A regels, B voorbeelden, C een mens
+
+<!--
+ONTDEKKEN (0:03 tot 0:04). Ik leg de drie antwoorden uit: A iemand schrijft regels op, B een model leert uit voorbeelden (de trainingsdata uit I2.4), C een mens beslist, eventueel met hulp.
+Op de volgende slide krijg je zes problemen. Bij elk schrijf je een letter, steekt tegelijk op. Ik zeg nog niet wat goed is.
+-->
+
+---
+clicks: 6
+---
+
+# Zes problemen, één letter per probleem
+
+<Keuzerij :breed="330" :rijen="[
+  { vraag: 'De btw op een kassabon uitrekenen', uit: 'regels', bij: 'de formule is bekend' },
+  { vraag: 'Op een foto een kat herkennen', uit: 'voorbeelden', bij: 'niemand kan de regel opschrijven' },
+  { vraag: 'Spam uit je mail halen', uit: 'voorbeelden', bij: 'een foutje is niet erg' },
+  { vraag: 'Het geld van een betaling overmaken', uit: 'regels', bij: 'een fout mag niet' },
+  { vraag: 'Zinnen vertalen', uit: 'voorbeelden', bij: 'veel voorbeelden, geen vaste regels' },
+  { vraag: 'Kiezen wie een studieplek krijgt', uit: 'mens', bij: 'grote gevolgen voor mensen' },
+]" />
+
+<!--
+ONTDEKKEN (0:04 tot 0:10). Per rij: eerst iedereen een letter op het wisbordje (A regels, B voorbeelden, C mens), tegelijk omhoog, dan klikken.
+Bij onenigheid vraag ik twee leerlingen met een andere letter om hun reden. Bij rij 3 en 6 hoeft de klas niet eens te worden.
+Na de zesde klik: "Bij welke wist je het meteen, en waar twijfelde je?" Vraag: "Wat moet je weten om te kiezen?"
+Ik schrijf drie vragen op het bord die de klas zegt: kun je de regel opschrijven? zijn er veel goede voorbeelden? wat kost een verkeerde uitkomst?
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Stel drie vragen voor je <Marker>AI</Marker> kiest
+
+<!--
+ONTDEKKEN afgerond (0:10). De drie vragen uit het bord krijgen nu hun plek: 1 Kun je de regel opschrijven? 2 Zijn er veel goede voorbeelden? 3 Wat kost een verkeerde uitkomst?
+Als de regel te schrijven is: schrijf hem, want hij is exact, snel en uit te leggen. Zijn er alleen voorbeelden: een model. Zijn de gevolgen groot: een mens beslist mee.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Met drie vragen kiezen: regels, model of mens
+- Laten zien dat een model vooroordeel leert
+- Uitleggen waarom een mens moet kunnen nakijken
+
+</Stagger>
+
+<!--
+DOELEN (0:10 tot 0:12). Waarom dit ertoe doet: je gaat zelf een model trainen en er een toepassing mee bouwen. Wie eerst kan beoordelen of AI past, kiest beter en kan het verantwoorden.
+Doel 1 controleer ik bij controle 1 en 4, doel 2 bij controle 2 en in het exit-ticket, doel 3 bij controle 3 en in het exit-ticket.
+-->
+
+---
+clicks: 4
+---
+
+# Wie krijgt extra begeleiding op school?
+
+<Keuzerij :breed="330" :rijen="[
+  { vraag: 'Kun je de regel opschrijven?', uit: 'nee, geen duidelijke regel' },
+  { vraag: 'Zijn er goede voorbeelden?', uit: 'ja, maar zijn ze eerlijk?' },
+  { vraag: 'Wat kost een verkeerde uitkomst?', uit: 'groot: geen hulp' },
+  { vraag: 'Conclusie', uit: 'model helpt, mens beslist' },
+]" />
+
+<!--
+VOORDOEN, hardop denken (0:12 tot 0:16). Eerst vraagt de klas zich af wat het antwoord is, dan klik ik.
+Klik 1: "Kun je de regel opschrijven? Ik zou niet weten welke. Cijfer onder de 5,5? Dat mist een leerling die thuis iets heeft meegemaakt."
+Klik 2: "Zijn er goede voorbeelden? We hebben oude lijsten van wie begeleiding kreeg. Maar waren dat de goede keuzes, of de keuzes die toen werden gemaakt? Dat is niet hetzelfde."
+Klik 3: "Wat kost een verkeerde uitkomst? Wie wordt overgeslagen, krijgt geen hulp. Dat is groot." Klik 4: "Een model kan een lijst helpen maken, een mens beslist. Ik zeg dus ook wie het laatste woord heeft."
+-->
+
+---
+clicks: 1
+---
+
+# Een app controleert of een getal priem is. Wat past?
+
+<Keuze :opties="['Regels: er is een exacte methode', 'Leren van voorbeelden', 'Beide even goed', 'Geen van beide']" :goed="0" />
+
+<!--
+CONTROLE 1 (0:16 tot 0:18). Wisbordjes, tegelijk omhoog, dan klikken. Goed: A.
+Wie B kiest, denkt dat AI altijd beter is. Wie C kiest: een regel is ook sneller, goedkoper en uit te leggen. Wie D kiest, snapt het probleem niet.
+Minder dan 80% goed: terug naar slide 4, rij 1 en 4: kun je de regel opschrijven?
+-->
+
+---
+clicks: 3
+---
+
+# Welke kolom bepaalt of je wordt toegelaten?
+
+<Besluiten />
+
+<!--
+UITLEG stap 2 (0:18 tot 0:23). Verzonnen gegevens: 24 besluiten van vroeger over wie meedoet aan een talentprogramma. Elk blokje is een leerling, wijk en gemiddeld cijfer, geel is toegelaten.
+Eerst voorspellen, dan klikken. Voor klik 1: "Als een model hiervan leert, waar kijkt het dan naar?" Klik 1: per wijk, A 9 van 12, B 3 van 12. Klik 2: per cijfer, 7 van 12 tegen 5 van 12. Klik 3: beide samen. Een leerling met een 9 in wijk B (2 van 6) wordt minder vaak toegelaten dan een 5 in wijk A (4 van 6).
+Zeg: "Het model is niet slecht. Het telt wat in de trainingsdata staat. Die trainingsdata zijn de besluiten van mensen." Dat is het nieuwe idee: een model neemt het verleden over. Terugkoppeling I2.4: Daan uit I2.4 nam het toeval in zijn voorbeelden over; hier neemt het model de oneerlijkheid in zijn voorbeelden over.
+Er is ook een kolom "club" (sportclub). Die komt in de volgende vraag terug.
+-->
+
+---
+clicks: 1
+---
+
+# Je haalt de kolom "wijk" weg. Is het probleem weg?
+
+<Keuze :opties="['Ja, dan ziet het model de wijk niet', 'Nee, een andere kolom verraadt de wijk', 'Nee, het model werkt dan niet meer', 'Alleen bij hoge cijfers']" :goed="1" />
+
+<!--
+CONTROLE 2 (0:23 tot 0:25). Wisbordjes. Goed: B. In de tabel hebben 20 van de 24 leerlingen een club die past bij hun wijk (A: bijna allemaal ja, B: bijna allemaal nee). Wie in een club zit, is vaker toegelaten: 9 van 12 tegen 3 van 12, precies als bij de wijk.
+Zo'n kolom heet een proxy: een kolom die een andere kolom verraadt. Het model vindt hem zelf.
+Wie A kiest, denkt dat een kolom weghalen de oorzaak wegneemt. Wie C kiest, denkt dat de data dan onbruikbaar zijn. Minder dan 80% goed: terug naar slide 9, de tabel van "club" op het werkblad (opdracht 2).
+-->
+
+---
+
+# Hoe groter het risico, hoe strenger de regels
+
+- Onaanvaardbaar: verboden, zoals een sociale score
+- Hoog risico: school, werk, krediet
+- Beperkt risico: je moet weten dat het AI is
+- Minimaal risico: spamfilter, spelletjes
+
+<!--
+UITLEG stap 3 (0:25 tot 0:28). De Europese AI-verordening (Verordening (EU) 2024/1689) deelt AI-systemen in vier klassen in. Hoe groter de gevolgen voor mensen, hoe meer eisen: bij hoog risico onder andere toezicht van een mens, goede data en uitleg achteraf.
+Nakijken: datums en voorbeelden (zie Materiaal in het lesplan). Dit is dezelfde vraag als vraag 3 van de drie vragen, nu in wetgeving.
+Vraag: "Waar zou de extra begeleiding van slide 7 vallen?" Hoog risico (onderwijs).
+-->
+
+---
+clicks: 1
+---
+
+# Een model heeft meestal gelijk. Wat blijft nodig?
+
+Het helpt bij besluiten over toeslagen.
+
+<Keuze :opties="['Niets, 95% is genoeg', 'Een model zonder fouten', 'Een model dat zelf beslist', 'Een mens die nakijkt en herstelt']" :goed="3" />
+
+<!--
+CONTROLE 3 (0:28 tot 0:30). Wisbordjes. Goed: D. Vraag erbij: "Wie zijn de overige 5%?"
+Wie A kiest, vergeet wie er geraakt wordt. Wie B kiest, wil iets wat niet bestaat. Wie C kiest, laat niemand verantwoordelijk.
+Let op: ook 95% op de testdata (I2.4) bewijst niets over eerlijkheid. Testdata uit dezelfde oude besluiten meet alleen of het model die besluiten goed nabootst, ook de oneerlijke.
+Voorbeeld voor de klas, kort en zonder namen: de Autoriteit Persoonsgegevens oordeelde in 2020 dat een risicomodel bij kinderopvangtoeslag nationaliteit onrechtmatig gebruikte. Nakijken: de formulering. Het punt voor de les: de gevolgen waren groot, en de uitkomst was moeilijk na te kijken en te herstellen.
+Een mens in de lus werkt alleen als die mens echt kan nakijken, herstellen en tijd heeft.
+-->
+
+---
+clicks: 1
+---
+
+# Samen: past AI bij deze bibliotheek?
+
+Een bibliotheek wil boeken op genre sorteren aan de hand van de samenvatting.
+
+<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Regel: nee, geen vaste regel. Voorbeelden: ja, veel. Verkeerde uitkomst: klein. Dus een model, een mens kijkt steekproefsgewijs na.
+
+</div>
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:36). Ik doe: casus van slide 7. Wij doen: casus 1a hierboven; de klas zegt de drie antwoorden, ik schrijf ze op.
+Jij doet: casus 1b alleen (werkblad). Daarna op het wisbordje A, B of C: "regels, model of mens".
+Klik: het antwoord op 1a. Minder dan 80% goed op het wisbordje: casus 1b samen doen.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Havo en vwo: opdracht 1c en 2
+- Vwo: ook 2f
+- Opdracht 3, 4 en 5 zijn huiswerk
+- Klaar? Opdracht 6
+
+<Timer :minuten="10" />
+
+<!--
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 2 en 3 goed gingen.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 1c en 2 kunnen op papier. Opdracht 3 vraagt een computer: huiswerk (vwo verplicht, havo als extra).
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Noem de drie vragen voor AI.
+2. Waarom blijft een model oneerlijk als je de kolom weghaalt?
+3. Waarom moet een mens nakijken kunnen?
+4. Wat snap je nog niet helemaal?
+
+<!--
+EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+Antwoorden: 1 regel opschrijven, voorbeelden, wat een verkeerde uitkomst kost. 2 De besluiten van vroeger waren al oneerlijk en een andere kolom verraadt de groep. 3 Bij grote gevolgen moet je een fout kunnen zien en herstellen.
+Ik sorteer de briefjes op vraag 2: wie schrijft dat het model zelf discrimineert, pak ik aan in I3.1.
+-->
+
+---
+layout: end
+---
+
+# Nu train je zelf een model
+
+Volgende les: een eigen model trainen
+
+<!--
+AFSLUITING (0:49). Vooruitblik op I3.1: een practicum waarin je een model van binnen ziet leren op je eigen voorbeelden. Neem je laptop mee, met Python. Deel de map materiaal van I3.1 (leer.py, voorbeelden.txt, test_voorbeeld.txt) nu uit of zet hem online, zodat de leerlingen hem voor de les op hun laptop hebben.
+-->

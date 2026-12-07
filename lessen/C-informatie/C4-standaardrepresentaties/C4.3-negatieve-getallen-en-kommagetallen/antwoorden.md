@@ -50,7 +50,7 @@ Controle -100: -128 + 16 + 8 + 4 = -100.
 
 **b.** 0,5 is 1/2, 0,375 is 3/8 en 0,625 is 5/8. Onder de streep staat steeds een macht van 2 (2, 8, 8). Bij 0,2 (1/5), 0,1 (1/10) en 0,9 (9/10) staat er een 5 of een 10 onder de streep, en dat is geen macht van 2.
 
-**c.** 0110,1100 = 4 + 2 + 0,5 + 0,25 = **6,75**.
+**c.** 0,6875 is 11/16. Open: een half, een achtste en een zestiende (0,5 + 0,125 + 0,0625 = 0,6875). Als bits: half 1, kwart 0, achtste 1, zestiende 1, dus 0,1011.
 
 ## Opdracht 5
 
@@ -59,11 +59,11 @@ Controle -100: -128 + 16 + 8 + 4 = -100.
 - `0.5 + 0.25 == 0.75` is True omdat halven en kwarten precies passen.
 - `0.1 + 0.2 == 0.3` is False (de som is 0.30000000000000004).
 - `round(0.1 + 0.2, 2) == 0.3` is True: afgerond op twee cijfers is het 0.3.
-- `abs(0.1 + 0.2 - 0.3) < 0.000001` is True: het verschil is ongeveer 0.0000000000000000555, kleiner dan de marge.
+- `abs(0.1 + 0.2 - 0.3) < 0.000001` (vwo) is True: het verschil is ongeveer 0.0000000000000000555, kleiner dan de marge.
 
-**b.** Bijvoorbeeld `print(round(0.1 * 3, 2) == 0.3)` of `print(abs(0.1 * 3 - 0.3) < 0.000001)`. Beide geven True.
+**b.** Bijvoorbeeld `print(round(0.1 * 3, 2) == 0.3)`. Dit geeft True. Vwo ook: `print(abs(0.1 * 3 - 0.3) < 0.000001)`, ook True.
 
-**c.** 0.10 + 0.20 is in een computer 0.30000000000000004, en een vergelijking of een totaal kan daardoor net niet kloppen (ook niet bij kleine afwijkingen die zich ophopen). Beter: bewaar het bedrag in hele centen: 10 + 20 = 30 cent, dat is precies. Voor de weergave deel je door 100: `30 // 100` is 0 euro en `30 % 100` is 30 cent.
+**c.** 0.10 + 0.20 is in een computer 0.30000000000000004. Een vergelijking met 0.30 geeft dan False, en bij veel bedragen kunnen de kleine afwijkingen oplopen. Beter: bewaar het bedrag in hele centen: 10 + 20 = 30 cent, dat is precies. Voor de weergave deel je door 100: `30 // 100` is 0 euro en `30 % 100` is 30 cent.
 
 ## Opdracht 6 (vwo)
 
@@ -96,7 +96,7 @@ De negende bit past niet in een byte en valt weg. Dan blijft 00000000 over: 5 + 
 | 9 | 0,6 | 1,2 | 1 | 0,2 |
 | 10 | 0,2 | 0,4 | 0 | 0,4 |
 
-De bits zijn 0,0001100110... In stap 6 staat dezelfde begin als in stap 2 (0,2): vanaf daar herhaalt alles zich, met periode vier. Het patroon 0011 herhaalt zich eindeloos: 0,0 0011 0011 0011... Dat past bij de les: 0,1 is in bits een eindeloze breuk, net als 1/3 in decimalen. Als antwoord op het werkblad volstaat: "het patroon 0011 blijft terugkomen".
+De bits zijn 0,0001100110... Na stap 1 blijft 0,2 over en na stap 5 weer: vanaf daar herhaalt alles zich, met periode vier. Het patroon 0011 herhaalt zich eindeloos: 0,0 0011 0011 0011... Dat past bij de les: 0,1 is in bits een eindeloze breuk, net als 1/3 in decimalen. Als antwoord op het werkblad volstaat: "het patroon 0011 blijft terugkomen".
 
 ## Opdracht 7 (huiswerk)
 

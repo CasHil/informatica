@@ -10,7 +10,7 @@ import { useSlideContext } from '@slidev/client'
 const { $clicks } = useSlideContext()
 const stap = computed(() => Math.min(4, $clicks.value ?? 0))
 
-const midden = ['GET /inloggen?wachtwoord=zomer', 'open slot van de server', 'kistje met sessiesleutel, op slot', 'alleen nog een sessiesleutel', 'x9f#Qk2 Lp0 vR7 aZ4 Tw1 m8Ys']
+const midden = ['POST /inloggen wachtwoord=zomer', 'open slot van de server', 'kistje met sessiesleutel, op slot', 'niets nieuws onderweg', 'x9f#Qk2 Lp0 vR7 aZ4 Tw1 m8Ys']
 const ziet = [
   'alles, ook het wachtwoord',
   'een open slot: dat is niet erg',

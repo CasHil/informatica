@@ -7,7 +7,7 @@
 | **Eindtermen** | F1 (gebruikersinterfaces evalueren met heuristieken en vuistregels van goed ontwerp toepassen) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | E2.3 Wachtwoorden, hashes en andere technische maatregelen (de laatste les van domein E in de volgorde van curriculum.md) |
 | **Volgende les** | F1.2 Tien vuistregels voor een interface |
 | **Voorkennis** | `int(input())` en de fout bij tekst die geen getal is (D1.3); een melding van een fout in drie delen: wat ik deed, wat ik verwachtte, wat er gebeurde (D1.24, herhaald in D2.6) |
@@ -49,7 +49,7 @@ Vaste woorden in deze les: **ontwerp** (hoe iets eruitziet en werkt voor wie het
 | 0:31 | Zelfstandig werken | 16 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:45 | Afsluiting | 17, 18 | Exit-ticket, vooruitblik | Vult briefje in |
 
-Tijdsom: 3 + 11 (ontdekken) + 1 + 4 + 2 + 3 + 4 + 1 + 1 + 1 + 14 + 4 + 1 = 50 minuten.
+Tijdsom: 3 + 11 (ontdekken) + 1 (doelen) + 3 + 1 + 2 + 3 + 4 + 1 + 1 + 1 + 14 + 4 + 1 = 50 minuten.
 
 Loopt de les uit: kort het pictogrammenvoorbeeld in (sla de taak "maak een kopie" over, bespaart 1 minuut), vraag bij de deur geen toelichting en kort het zelfstandig werken in tot 10 minuten; opdracht 3 en 4 worden dan huiswerk. Sla slide 14 en 15 niet over: ze toetsen doel 1. Sla het exit-ticket nooit over.
 
@@ -72,7 +72,7 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 0 | 3, 4, 5, 6 | Een ontwerp kan je laten struikelen (zelf ontdekt, in eigen woorden) | Geen termen, geen regels |
 | 1 | 8 | Maken veel mensen dezelfde fout, dan is het ontwerp fout; het woord uitnodiging | Geen definitie van affordance of signifier (keuzethema Usability) |
 | 2 | 10 | Drie vragen om problemen onder te sorteren | De tien vuistregels (F1.2) |
-| 3 | 14 | Een klacht zegt wat ik deed, verwachtte en kreeg | Wie de klacht moet oplossen, en hoe ernstig ze is (F1.3) |
+| 3 | 14 | Een klacht zegt wat ik deed, verwachtte en kreeg | Hoe ernstig een klacht is (F1.3) |
 
 **Ontdekken (slide 3 tot en met 6, 11 minuten).**
 

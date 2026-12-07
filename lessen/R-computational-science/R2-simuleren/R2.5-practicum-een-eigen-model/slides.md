@@ -1,0 +1,309 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "R2.5 Practicum: een eigen model"
+info: Informatica havo/vwo, keuzethema R Computational science, subdomein R2 Simuleren.
+layout: cover
+transition: fade
+---
+
+# Je eigen model
+
+Practicum: bouw een model van een verschijnsel uit een ander vak
+
+<!--
+Les R2.5, de eerste van twee lessen van de eindopdracht van thema R (R2.5 en R2.6). Vorige les: R2.4 Proeven doen met een simulatie. Volgende les: R2.6 Eindopdracht.
+Klaarleggen: werkblad R2.5 (één per leerling; ze bewaren het tot en met R2.6), wisbordjes en stiften, briefjes voor het exit-ticket, een pen om af te tekenen. De lijst met tweetallen hangt bij de deur.
+Computers: vanaf ongeveer 0:35 (practicum deel 2). In deel 1 werken de tweetallen op papier.
+-->
+
+---
+clicks: 1
+---
+
+# Welk woord in deze regel is de toestand?
+
+```python
+temp = temp - factor * (temp - kamer)
+```
+
+<Keuze :opties="['factor', 'kamer', 'temp', 'stap']" :goed="2" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit R1.2: toestand, modelregel en instelling. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed is C: temp is het getal dat verandert. Factor en kamer zijn instellingen: je kiest ze en ze blijven gelijk. Stap komt niet in de regel voor.
+Wie A of B kiest, verwart toestand en instelling: "Welk getal staat links van het is-teken en verandert elke ronde?" Wie D kiest, noemt iets uit de lus.
+Brug: "Vandaag bouw je zo'n model zelf, voor een verschijnsel dat je kiest. De les erna ga je er een vraag mee beantwoorden."
+-->
+
+---
+clicks: 1
+---
+
+# Een springer valt 30 seconden. Welke uitkomst kan kloppen?
+
+Zonder open scherm. Ter vergelijking: wandelen is 1,5 m/s, een auto op de snelweg 33 m/s, geluid 340 m/s.
+
+<Keuze :opties="['294 m/s', '55 m/s', '3 m/s', 'Dat kun je niet weten']" :goed="1" />
+
+<!--
+ONTDEKKEN (0:03 tot 0:06). Drie programma's, drie uitkomsten na 30 seconden: 294, 55 en 3 meter per seconde. Zeg niet welk programma wat doet.
+Iedereen schrijft een letter, tegelijk omhoog. Goed is B: 55 m/s is ongeveer 200 km/u; dat is wat een springer haalt zonder open scherm. 294 m/s is bijna de snelheid van geluid: dat kan niet. 3 m/s is wandelen: dat valt niemand.
+Vraag: "Hoe wist je dat? Het programma wist het niet." Je gebruikte iets wat je al wist. Schrijf het op het bord: een controlefeit. Zonder een controlefeit weet je niet of je programma klopt.
+Eerlijk zeggen: de 294 komt van een programma zonder luchtweerstand (9,8 maal 30). Dat is een aanname (R1.1): het model laat iets weg. De 3 komt van een programma waarin de luchtweerstand te groot is. Dat zien we straks.
+Brug naar R2.3: "Vorige keer legde je een model naast metingen. Een controlefeit is zo'n meting of bekend feit, maar dan voordat je het model bouwt."
+-->
+
+---
+clicks: 5
+---
+
+# Wat moet de computer weten?
+
+<Modelkaart />
+
+<!--
+ONTDEKKEN (0:06 tot 0:09). De modelkaart van het programma dat 55 m/s gaf. Het verschijnsel staat er al. Vóór elke klik zeggen tweetallen op het wisbordje wat ze op die regel verwachten; ik loop langs en kies er één.
+Klik 1: de toestand, het getal dat verandert. Klik 2: de modelregel. Klik 3: de instellingen: g en c, en de tijdstap van 1 seconde (R1.3). Klik 4: het begin en hoe lang. Klik 5: de controle. Die regel vergeten de meeste tweetallen; vraag: "Wat is dit en waarom staat het erbij?"
+Zeg: "Vijf dingen op één kaart. Als je die kunt invullen, kun je het programma schrijven. Als je de laatste regel niet kunt invullen, weet je straks niet of je programma klopt."
+c is zo gekozen dat de eindsnelheid ongeveer 55 m/s is: wortel uit 9,8 gedeeld door 0,0032 is 55,3.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Een modelkaart maken voor een verschijnsel
+- Een model bouwen en elke stap controleren
+- De mijlpalen en de beoordeling noemen
+
+</Stagger>
+
+<!--
+DOELEN (0:09 tot 0:10). De doelen komen na de ontdekking: de leerlingen hebben net zelf het controlefeit gevonden.
+Waarom dit ertoe doet: wie een model bouwt zonder kaart en zonder controle, weet na een uur niet of het klopt. Wie dat wel doet, kan er in R2.6 een vraag mee beantwoorden.
+Doel 1 controleer ik bij CONTROLE 2 en bij mijlpaal 1, doel 2 bij CONTROLE 1 en 3 en bij mijlpaal 2, doel 3 in het exit-ticket.
+-->
+
+---
+clicks: 9
+---
+
+<script setup>
+const code = `v = 0
+g = 9.8
+c = 0.0032
+for s in range(3):
+    v = v + g - c * v * v
+    print(s + 1, round(v, 1))`
+const stappen = [
+  { regel: 1, vars: { v: 0 }, zeg: 'De toestand v is de snelheid. Hij begint op 0.' },
+  { regel: 2, vars: { g: 9.8 }, zeg: 'Instelling: de zwaartekracht.' },
+  { regel: 3, vars: { c: 0.0032 }, zeg: 'Instelling: de luchtweerstand.' },
+  { regel: 5, vars: { s: 0, v: 9.8 }, zeg: 'Met de hand: 9,8 min 0 is 9,8. Erbij: 9,8.' },
+  { regel: 6, uit: '1 9.8', zeg: 'Eén seconde: 9,8.' },
+  { regel: 5, vars: { s: 1, v: 19.29 }, zeg: 'Met de hand: 0,0032 keer 9,8 keer 9,8 is 0,31. Dus 9,8 min 0,31 is 9,49. Erbij: 19,29.' },
+  { regel: 6, uit: '2 19.3', zeg: 'Twee seconden: 19,3.' },
+  { regel: 5, vars: { s: 2, v: 27.9 }, zeg: 'Weer: de luchtweerstand is nu groter, dus de winst is kleiner.' },
+  { regel: 6, uit: '3 27.9', zeg: 'Drie seconden: 27,9.' },
+]
+</script>
+
+# Eerst twee stappen met de hand, dan het programma
+
+<CodeSpoor :code="code" :stappen="stappen" />
+
+<!--
+VOORDOEN, hardop denken (0:10 tot 0:15). Eén klik per denkstap. Het programma is het model van de modelkaart, drie stappen lang. Het is dezelfde indeling als bij het thee-model van R1.2; de lus is die van R1.3, met een tijdstap van 1 seconde.
+Ik zeg bij klik 4 en 6 eerst de handrekening hardop en vergelijk dan met het getal in het vakje:
+Klik 1 tot 3: "Eerst de toestand, dan de twee instellingen. Dat is de kaart."
+Klik 4: "Nieuwe snelheid is oude snelheid plus 9,8 min de luchtweerstand. De luchtweerstand is nul, want ik val nog niet. Dus 9,8."
+Klik 5: "En de print laat 1 en 9,8 zien. Dit klopt met mijn handrekening."
+Klik 6: "Nu heb ik snelheid 9,8. Luchtweerstand: 0,0032 keer 9,8 keer 9,8, dat is ongeveer 0,31. Dus 9,8 min 0,31 is 9,49. Erbij: 19,29."
+Klik 7: "Print: 2 en 19,3. Mijn handrekening zegt hetzelfde."
+Klik 8 en 9: "Elke seconde wint hij minder, want de luchtweerstand groeit. Daarom stijgt de snelheid steeds langzamer. Dit moet uiteindelijk naar 55 gaan."
+Zeg: "Mijn werkwijze: twee stappen op papier, dan het programma. Als ze verschillen, zoek ik eerst waarom."
+-->
+
+---
+clicks: 1
+---
+
+# Konijnen: aantal 20. Wat is het aantal na één jaar?
+
+```python
+aantal = aantal + groei * aantal * (1 - aantal / plaats)
+```
+
+Groei 0,5. Plaats voor 1000 konijnen.
+
+<Keuze :opties="['30', '10', '20,2', '29,8']" :goed="3" />
+
+<!--
+CONTROLE 1 (0:15 tot 0:17). Wisbordjes, tegelijk omhoog. Goed is D: 1 min 20 gedeeld door 1000 is 0,98; 0,5 keer 20 keer 0,98 is 9,8; 20 plus 9,8 is 29,8.
+Wie A kiest, laat de rem (1 min aantal gedeeld door plaats) weg: 20 plus 10. Wie B kiest, geeft alleen de toename zonder het begin. Wie C kiest, rekent 0,5 keer 20 keer 0,02: de rem verkeerd om.
+Minder dan 80% goed: de regel in drie stukken op het bord: de rem, de toename, het nieuwe aantal.
+-->
+
+---
+clicks: 4
+---
+
+# Bouw in vier stappen en controleer elke stap
+
+<Stagger :at="1">
+
+- Eén stap, tegen je handrekening
+- Een lus van twintig stappen
+- Uitvoer: een tabel of staafjes
+- Instellingen bovenaan, met namen
+
+</Stagger>
+
+<!--
+UITLEG stap 3 (0:17 tot 0:19). Eén nieuw idee: je bouwt in stappen en controleert na elke stap, net als bij het raadspel in D1.9. Eén klik per stap; bij elke stap zeg ik wat ik dan test.
+1. "Eén stap. Ik maak één keer de modelregel en print het resultaat. Klopt het met mijn handrekening? Zo niet, dan zoek ik de fout hier, en niet later in een lus van honderd stappen."
+2. "De lus. Nu herhaal ik hem twintig keer. Ik kijk of het getal doet wat ik verwacht: stijgen, dalen, stabiliseren."
+3. "De uitvoer. Print niet alle honderd stappen, maar elke vijfde, of maak staafjes met een tekenreeks maal een getal."
+4. "De instellingen bovenaan, met namen. Dan kan ik ze later veranderen zonder te zoeken."
+Wat niet in deze les komt: grafieken met een bibliotheek, en meerdere modellen tegelijk.
+-->
+
+---
+
+# Zo loopt de eindopdracht
+
+<Eindroute :nu="1" />
+
+<!--
+PLANNING (0:19 tot 0:20). Vandaag is het eerste blok. Vijf mijlpalen, drie aftekenmomenten.
+Mijlpaal 1: de modelkaart (vandaag, door mij). Mijlpaal 2: het model draait en klopt met het controlefeit; dat is huiswerk en het wordt aan het begin van R2.6 afgetekend, door een buurtweetal en bij steekproef door mij. Mijlpaal 3 en 4: in R2.6, vraag en plan, proeven en conclusie. Mijlpaal 5: het verslag, met een gesprek van enkele minuten.
+De inleverdatum van het verslag bepaal ik en zeg ik nu: [invullen vóór de les; aanbeveling: vijf schooldagen na R2.6].
+-->
+
+---
+
+# Hier krijg je een cijfer voor
+
+| onderdeel | weging | |
+| --- | --- | --- |
+| Modelkaart en model | 25 | samen |
+| Controle van het model | 10 | samen |
+| Vraag en proefplan | 15 | alleen |
+| Proeven en resultaten | 15 | alleen |
+| Conclusie | 15 | alleen |
+| Verslag | 5 | alleen |
+| Uitleg in het gesprek | 15 | alleen |
+
+<!--
+BEOORDELING (0:20 tot 0:21). Zeven onderdelen, samen 100. Het model en de controle bouw je samen met je partner (35 procent, voor beiden gelijk). Vraag, proeven, conclusie, verslag en gesprek doe je alleen, op hetzelfde model (65 procent). Elke leerling stelt dus een eigen vraag en schrijft een eigen verslag.
+De niveaus per onderdeel en de regels over eigen werk staan op het werkblad (korte versie); de volledige rubric staat in de antwoorden van R2.6. De leerlingen zien nu al waar ze op beoordeeld worden.
+Cijfer: 1 plus 9 keer (punten gedeeld door 100), zie R2.6.
+Wie de eigen code niet kan uitleggen, krijgt eerst een gesprek en nog geen cijfer. Dat is de afspraak.
+-->
+
+---
+
+# Kies een model uit het menu
+
+| | verschijnsel | toestand |
+| --- | --- | --- |
+| A | Radioactief verval (natuurkunde) | aantal atomen dat nog over is |
+| B | Konijnen op een eiland (biologie) | aantal konijnen |
+| C | Valschermspringer (natuurkunde) | snelheid |
+| D | Sparen en bijstorten (economie) | saldo |
+| E | Een medicijn in het bloed (biologie) | hoeveelheid in het bloed |
+| F | Eigen idee, ik keur het goed | |
+
+<!--
+MENU (0:21 tot 0:23). Zes keuzes; de details staan op het werkblad en in de antwoorden (kaart, controlefeit, mogelijke vragen).
+Havo en vwo hetzelfde menu; het verschil zit in de eisen. A en E hebben toeval (A) of een terugkerend moment (E); B, C en D zijn voorspelbaar en het makkelijkst. Zeg: "Kies niet het moeilijkste; kies er een waar je een vraag over wilt stellen."
+Eigen idee: het verschijnsel moet één toestand hebben die per stap verandert, uit een ander vak komen en een controlefeit hebben. Ik keur dat tijdens deel 1 goed.
+Wie dit uit de lessen kent: de epidemie van R2.1 mag niet; die is al gebouwd.
+-->
+
+---
+clicks: 1
+---
+
+# Welk controlefeit past bij het konijnenmodel?
+
+<Keuze :opties="['Het aantal stopt bij de plaats op het eiland', 'Het aantal stijgt voor altijd', 'Het aantal wordt nul', 'Het aantal verdubbelt elk jaar']" :goed="0" />
+
+<!--
+CONTROLE 2 (0:23 tot 0:24). Wisbordjes. Goed is A: het model remt af als het aantal de plaats nadert, dus het aantal gaat naar 1000.
+Wie B of D kiest, vergeet de rem (1 min aantal gedeeld door plaats). Wie C kiest, denkt dat het uitsterft.
+Minder dan 80% goed: nog één voorbeeld: sparen met bijstorten, controlefeit de formule.
+Daarna starten de tweetallen. Wie nog geen model heeft gekozen, kiest nu.
+-->
+
+---
+
+# Deel 1: kaart en handrekening
+
+- Kies een model
+- Vul de modelkaart in (werkblad)
+- Reken twee stappen met de hand
+- Laat mijlpaal 1 aftekenen
+
+<Timer :minuten="10" />
+
+<!--
+PRACTICUM, deel 1 (0:24 tot 0:34). Tweetallen, op papier. Typer en meelezer: nu schrijft één de kaart, de ander rekent de stappen na; wissel bij de handrekening.
+Tijd: model kiezen 2 minuten, kaart 5 minuten, handrekening 3 minuten.
+Ik loop langs elk tweetal en teken mijlpaal 1 af (zie het lesplan): is de toestand één getal dat verandert, staan de instellingen met getallen, is er een controlefeit dat je zonder het model weet, en staat de handrekening van twee stappen op papier?
+Wie klaar is voor 0:34, begint alvast met de computer.
+-->
+
+---
+clicks: 1
+---
+
+# Handrekening 29,8, programma 30,0. Wat doe je?
+
+<Keuze :opties="['Dichtbij genoeg', 'De handrekening negeren', 'Reken beide na, stap voor stap', 'Het getal in het programma aanpassen']" :goed="2" />
+
+<!--
+CONTROLE 3 (0:34 tot 0:35). Wisbordjes. Goed is C: het verschil heeft een oorzaak, en die zoek je eerst. In dit voorbeeld ontbreekt de rem: 20 plus 0,5 keer 20 is 30.
+Wie A kiest, laat een fout zitten die later groter wordt. Wie B kiest, gooit het controlemiddel weg. Wie D kiest, past het programma aan tot het klopt, en leert niets.
+Minder dan 80% goed: het konijnenvoorbeeld op het bord: de handrekening en het programma naast elkaar.
+Daarna gaan de computers aan.
+-->
+
+---
+
+# Deel 2: typ stap 1 en maak er een lus van
+
+- Typ één stap, controleer met je handrekening
+- Maak een lus, print elke stap
+- Print niet elke stap
+- Laat het model draaien tot de duur
+
+<Timer :minuten="11" />
+
+<!--
+PRACTICUM, deel 2 (0:35 tot 0:46). Computers aan; opstarten kost ongeveer 3 minuten. Typer en meelezer wisselen na stap 2.
+Wat ik zie: een lus van honderd stappen zonder eerst één stap te controleren. Dan zeg ik: "Laat de lus eerst drie keer draaien; klopt dat met je handrekening?"
+Wie in deze les klaar is met stap 3 en 4, begint thuis niet opnieuw: mijlpaal 2 vraagt dat het model draait en dat de uitvoer tegen het controlefeit is gehouden. Dat is het huiswerk.
+0:44: "Leg je pen neer. Schrijf in je logboek wat af is en wat je thuis doet."
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Toestand en controlefeit van jouw model?
+2. Wat is af bij mijlpaal 2?
+3. Handrekening en programma verschillen. Eerste stap?
+
+<!--
+EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, ieder voor zich; ook als je in een tweetal werkt. Inleveren bij de deur.
+Vraag 1 (doel 1): één getal dat verandert, en een feit dat je zonder het model weet. Vraag 2 (doel 3): het model draait, de uitvoer is naast het controlefeit gelegd, het logboek is bijgewerkt. Vraag 3 (doel 2): beide nalopen, stap voor stap.
+Na de les leg ik de briefjes per tweetal naast elkaar. Schrijven twee partners een andere toestand of een ander controlefeit op, dan begin ik in R2.6 bij dat tweetal.
+Vooruitblik (0:49 tot 0:50): "Aan het begin van de volgende les laat je zien dat je model draait. Dan beantwoord je er een vraag mee, met proeven zoals vorige week."
+-->

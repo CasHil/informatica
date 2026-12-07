@@ -213,7 +213,7 @@ const stappen = [
 
 <!--
 VOORDOEN, hardop denken (0:25 tot 0:29). Eén klik per denkstap. Hier: twee kaarten, in de les met vier doet de klas het na.
-Klik 1: "Eerst de bron: de lijst met twee kaarten staat al klaar, uit de eerste slides. Ik maak een lege dictionary, vóór de lus, net als een totaal van 0 in D1.14."
+Klik 1: "Eerst de bron: de lijst met de eerste twee kaarten van onze vier staat al klaar. Ik maak een lege dictionary, vóór de lus, net als een totaal van 0 in D1.14."
 Klik 2 tot en met 4: "De lus pakt een kaart. Wat wil ik bewaren? De naam als sleutel, het cijfer als waarde. Dat is mijn keuze. De klas laat ik liggen: ik gebruik hem niet."
 Klik 5 tot en met 7: "Weer een kaart, weer een laatje."
 Klik 8: print.
@@ -289,12 +289,12 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat niet af 
 # Laat zien wat je meeneemt
 
 1. Wat bewaart een lijst met alleen namen en cijfers niet?
-2. Zet "Sam, 4B, 7,5" als kaart in een dictionary.
+2. Schrijf Sam (4B, 7,5) als kaart en als dictionary van naam naar cijfer.
 3. Waarom kun je de klassen niet terughalen uit een dictionary van naam naar cijfer?
 
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Doelen 1, 2 en 3.
-Antwoorden: 1 de klas (of: alles wat niet in de vorm past). 2 {"naam": "Sam", "klas": "4B", "cijfer": 7.5}. 3 omdat de klas bij het omzetten is weggelaten.
+Antwoorden: 1 de klas (of: alles wat niet in de vorm past). 2 {"naam": "Sam", "klas": "4B", "cijfer": 7.5} en {"Sam": 7.5}. 3 omdat de klas bij het omzetten is weggelaten.
 Ik sorteer de briefjes na de les op vraag 3. Dat bepaalt de start van C3.2.
 -->
 

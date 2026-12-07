@@ -15,7 +15,7 @@ Negatieve getallen en kommagetallen
 <!--
 Les C4.3. Vorige les: hexadecimaal (C4.2). Volgende les: tekst, van ASCII tot Unicode (C4.4).
 Klaarleggen: wisbordjes en stiften, werkblad C4.3 (één per leerling), exit-tickets. Computers met Python (bijvoorbeeld Thonny) alleen voor opdracht 7, dat is huiswerk.
-Dit is een volle les met twee delen: negatieve getallen (tot 0:23) en kommagetallen (daarna). Houd de tijd in de gaten.
+Dit is een volle les met twee delen: negatieve getallen (tot 0:23) en kommagetallen (daarna). Houd de tijd in de gaten: als je achterloopt, zie het lesplan (Lesverloop) voor wat vervalt.
 -->
 
 ---
@@ -81,8 +81,8 @@ clicks: 3
 
 <!--
 DOELEN (0:08 tot 0:09). Ze volgen bewust na het ontdekken. Doel 2: vanaf slide 12 gaat het over kommagetallen; ik verklap het resultaat niet.
-Waarom dit ertoe doet: een computer rekent met bits, en wie niet weet hoe negatieve getallen en kommagetallen erin staan, snapt niet waarom een teller kan omklappen of waarom 0.1 + 0.2 niet precies 0.3 is. Dat laatste beloofde ik in D1.4: vandaag leg ik het uit.
-Doel 1 controleren we met wisbordjes op slide 7, 9 en 11. Doel 2 op slide 15 en in het exit-ticket. Doel 3 op slide 19 en in het exit-ticket.
+Waarom dit ertoe doet: een computer rekent met bits, en wie niet weet hoe negatieve getallen en kommagetallen erin staan, snapt niet waarom een teller kan omklappen of waarom 0.1 + 0.2 niet precies 0.3 is. Dat laatste beloofde ik in D1.4 en D2.3: vandaag leg ik het uit.
+Doel 1 controleren we met wisbordjes op slide 7, 9 en 11. Doel 2 op slide 16 en in het exit-ticket. Doel 3 op slide 18 en in het exit-ticket.
 -->
 
 ---
@@ -96,7 +96,7 @@ clicks: 8
 <!--
 UITLEG stap 1 en VOORDOEN (0:09 tot 0:12). Eén nieuw idee: de eerste plek is niet +128 maar -128. De rest is hetzelfde als in C4.1.
 Ik zeg bij elke bit dezelfde zin: "Is er een 1? Dan telt de plek mee." Eerste bit: "Een 1 bij min 128: dat telt mee, ik sta op min 128." Dan 1 bij 64: "min 128 plus 64 is min 64." Dan 32: "min 32." 16: "min 16." 8: "min 8." 4: "min 4." 2: "Een 0: dat telt niet mee." 1: "Een 1: min 4 plus 1 is min 3."
-Dus 11111101 is -3, en de teller van net gaf klopt: 11111111, 11111110, 11111101 is -1, -2, -3.
+Dus 11111101 is -3, en dat klopt met de teller van net: 11111111, 11111110, 11111101 is -1, -2, -3.
 Eerste bit is de min-bit: staat er een 1, dan weet je meteen dat het getal negatief is.
 -->
 
@@ -106,11 +106,11 @@ clicks: 1
 
 # Welk getal is 11110000?
 
-<Keuze :opties="['240', '-112', '-16', '-15']" :goed="2" />
+<Keuze :opties="['240', '-16', '-112', '-15']" :goed="1" />
 
 <!--
 CONTROLE 1 (0:12 tot 0:13). Doel 1. Wisbordjes, tegelijk omhoog. Daarna klikken: -128 + 64 + 32 + 16 = -16.
-Wie 240 kiest, leest het als een gewoon getal (128 + 64 + 32 + 16): de min-bit vergeten. Wie -112 kiest, ziet de 1 als min-teken en leest de rest gewoon (1110000 is 112). Wie -15 kiest, rekent één te weinig: -16 is goed.
+Wie 240 kiest, leest het als een gewoon getal (128 + 64 + 32 + 16): de min-bit vergeten. Wie -112 kiest, ziet de 1 als min-teken en leest de rest gewoon (1110000 is 112). Wie -15 kiest, rekent één te weinig.
 Minder dan 80% goed: terug naar slide 6, nog een keer met 11110000, de klas zegt de zin mee.
 -->
 
@@ -141,7 +141,7 @@ clicks: 1
 
 <!--
 CONTROLE 2 (0:17 tot 0:18). Doel 1. Wisbordjes, tegelijk omhoog. Daarna klikken: 6 is 00000110, omdraaien geeft 11111001, plus 1 is 11111010.
-Wie 11111001 kiest, draait om maar vergeet er 1 bij te tellen. Wie 10000110 kiest, zet alleen een 1 voor het getal (6 gewoon met een min-bit): dat was zo gebruikelijk bij een eerdere afspraak, maar dan geeft 6 + (-6) niet 0. Wie 00000110 kiest, vergeet het min-teken.
+Wie 11111001 kiest, draait om maar vergeet er 1 bij te tellen. Wie 10000110 kiest, zet alleen een 1 voor 00000110 (een min-bit erbij): dan geeft 6 + (-6) niet 0. Wie 00000110 kiest, vergeet het min-teken.
 Minder dan 80% goed: nog één keer op het bord, -3 (11111101), en dan teruglezen.
 -->
 
@@ -220,7 +220,7 @@ False
 ONTDEKKEN deel 2 (0:23 tot 0:25). Eerst voorspellen: iedereen schrijft het op, ook de tweede regel. De meesten zeggen 0.3 en True.
 Klik 1: 0.30000000000000004. Klik 2 en 3: de vergelijking is False. De computer zegt dat 0.1 + 0.2 niet gelijk is aan 0.3.
 Dit is de verrassing die ik in D1.4 (de 5 aan het eind van 3.3333333333333335) en in D2.3 (de test van gemiddelde) heb beloofd. De computer rekent niet fout, hij bewaart sommige kommagetallen niet precies. Vandaag ontdekken we waarom.
-Opdracht 3 op het werkblad gaat hierover, in de kaarten van de volgende slide.
+Opdracht 3 op het werkblad gaat hierover, met de kaarten van de volgende slide.
 -->
 
 ---
@@ -233,35 +233,7 @@ Opdracht 3 op het werkblad gaat hierover, in de kaarten van de volgende slide.
 ONTDEKKEN deel 2 (0:25 tot 0:28). Interactief: ik bedien de kaarten in het venster dat de klas ziet. De kaarten zijn de plekken achter de komma: een half, een kwart, een achtste, enzovoort, elk de helft van de vorige. Net als 8, 4, 2, 1, alleen dan verder.
 Eerst doel 0,75: de klas zegt welke kaarten (een half en een kwart). Dan 0,625 (een half en een achtste). Beide lukken precies.
 Dan 0,3 (werkblad opdracht 3, 2 minuten in tweetallen): "Kom zo dichtbij als je kunt. Lukt het precies?" Ik laat ze gokken, ik klik "Zo dichtbij mogelijk": 0,30078125, verschil 0,00078125.
-Vraag: "Wat als ik er meer kaarten bij zet?" Je komt dichterbij, maar niet precies: dat zien we over een paar slides.
--->
-
----
-
-# Een vaste komma: vier bits ervoor, vier erachter
-
-<Breuken :waarden="[8, 4, 2, 1, 0.5, 0.25, 0.125, 0.0625]" :komma-na="4" :doelen="[6.75, 0.1]" />
-
-<!--
-UITLEG stap 4 (0:28 tot 0:30). Eén nieuw idee: de komma staat vast op een plek in de byte. Hier: vier bits voor de komma (8, 4, 2, 1) en vier erna (een half, een kwart, een achtste, een zestiende). Dat heet een vaste komma.
-Interactief: ik bedien de kaarten in het venster dat de klas ziet. Eerst doel 6,75: 4 en 2 en een half en een kwart: 0110,1100. Past precies.
-Dan doel 0,1: "Zo dichtbij mogelijk" geeft 0,125 (verschil 0,025). Er is geen combinatie die 0,1 is: het kleinste stapje is 1/16, dus je kunt alleen veelvouden van 1/16 maken. Alles ertussen bestaat niet. Het aantal getallen blijft 256, want het zijn nog steeds 8 bits.
-Dit is een voorbeeld, geen opslag in Python: Python gebruikt een slimmere manier met een verschuivende komma, daar komt het zo kort op terug.
--->
-
----
-clicks: 1
----
-
-# Welk getal maak je precies met deze kaarten?
-
-<Keuze :opties="['0,3', '0,1', '0,375', '0,2']" :goed="2" />
-
-<!--
-CONTROLE 4 (0:30 tot 0:31). Doel 2. Wisbordjes, tegelijk omhoog. Daarna klikken: 0,375 is 3/8 en dat is een kwart plus een achtste, dus 0,011 in bits. 0,3, 0,1 en 0,2 zijn tienden en bestaan niet als halven, kwarten, achtsten.
-Wie 0,3 of 0,1 of 0,2 kiest, denkt dat een getal met weinig cijfers ook een "mooi" getal is. Dat is hier niet zo: de kaarten zijn halven.
-Regel om te onthouden: alleen breuken met een macht van 2 onder de streep (1/2, 1/4, 3/8, 5/16, ...) passen precies.
-Minder dan 80% goed: slide 13 nog één keer, met doel 0,625 en doel 0,3 om te laten zien wat passend is.
+Vraag: "Wat als ik er meer kaarten bij zet?" Je komt dichterbij, maar niet precies. Vraag ook: "Welke getallen lukken precies?" Halven, kwarten, achtsten en hun optelsommen, zoals 3/4 en 5/8.
 -->
 
 ---
@@ -273,10 +245,11 @@ clicks: 6
 <Herhaling />
 
 <!--
-UITLEG stap 5 (0:31 tot 0:33). Eén nieuw idee: een breuk die niet past, heeft eindeloos veel cijfers. Je kent dat al: 1/3 is 0,333... en je kunt het in decimalen nooit helemaal opschrijven.
+UITLEG stap 4 (0:28 tot 0:30). Eén nieuw idee: een breuk die niet past, heeft eindeloos veel cijfers. Je kent dat al: 1/3 is 0,333... en je kunt het in decimalen nooit helemaal opschrijven.
 Zo is 1/10 in bits ook eindeloos: 0,0 0011 0011 0011 ... Het groepje 0011 herhaalt zich. Een computer bewaart een vast aantal bits (Python gebruikt er 64 per kommagetal, ongeveer 16 cijfers nauwkeurig) en kapt dus af.
 Klik 1: 0,33. Klik 2: 0,3333. Klik 3 en 4: de bits herhalen ook. Klik 5 en 6: afkappen.
-De verschuivende komma van Python: bij een kommagetal bewaart de computer ook waar de komma staat, zoals 1,5 keer 10 tot de derde, zodat grote en kleine getallen passen. Maar het aantal bits blijft vast, dus 0,1 blijft een afgekapte waarde. De precieze indeling van die 64 bits bewaar ik voor een vervolg.
+Dit is het antwoord op D1.4: de 5 aan het eind van 3.3333333333333335 is zo'n afgekapt eind van een eindeloze breuk.
+De verschuivende komma van Python: bij een kommagetal bewaart de computer ook waar de komma staat, zoals 1,5 keer 10 tot de derde, zodat grote en kleine getallen passen. Dat is één zin. Het aantal bits blijft vast, dus 0,1 blijft een afgekapte waarde. De indeling van die 64 bits (IEEE 754) komt hier niet aan bod.
 -->
 
 ---
@@ -304,25 +277,40 @@ Het begint goed en wijkt dan af.
 </div>
 
 <!--
-UITLEG stap 5, vervolg (0:33 tot 0:34). `format(0.1, ".20f")` laat 20 cijfers achter de komma zien in plaats van de korte versie die print normaal toont. Hier hoort ".20f" bij: 20 cijfers achter de komma (f van float). Ik leg niet uit hoe format werkt: alleen dit.
-Klik 1: 0.10000000000000000555. De computer bewaart iets heel dichtbij 0,1, maar niet precies 0,1. Daarom wordt de som 0.30000000000000004: de kleine afwijkingen van 0.1 en 0.2 tellen op en komen niet precies op de afgekapte 0.3 uit.
+UITLEG stap 4, vervolg (0:30 tot 0:31). `format(0.1, ".20f")` laat 20 cijfers achter de komma zien in plaats van de korte versie die print normaal toont. Hier hoort ".20f" bij: 20 cijfers achter de komma (f van float). Ik leg niet uit hoe format werkt: alleen dit.
+Klik 1: 0.10000000000000000555. De computer bewaart iets heel dichtbij 0,1, maar niet precies 0,1. Daarom wordt de som 0.30000000000000004: de kleine afwijkingen van 0.1 en 0.2 tellen op en komen niet precies op de 0.3 uit.
 Klik 2: dit is niet fout, het is een gevolg van de keuze: een vast aantal bits. 0.5 + 0.25 is wel precies 0.75, want halven en kwarten passen precies.
+-->
+
+---
+clicks: 1
+---
+
+# Waarom is 0.1 + 0.2 niet precies 0.3?
+
+<Keuze :opties="['Python heeft een rekenfout', 'De computer rekent alleen met hele getallen', '0,1 is in bits eindeloos en wordt afgekapt', '0.1 en 0.2 zijn te klein om op te tellen']" :goed="2" />
+
+<!--
+CONTROLE 4 (0:31 tot 0:32). Doel 2. Wisbordjes, tegelijk omhoog. Daarna klikken: C.
+Wie A kiest, denkt dat Python een bug heeft: de computer doet precies wat is afgesproken, met een vast aantal bits. Wie B kiest, vergeet dat Python wel kommagetallen bewaart, maar sommige alleen bij benadering. Wie D kiest, verwart groot en klein met precies.
+Vraag erbij: "Welk kommagetal is wel precies?" 0.5 en 0.75: halven en kwarten.
+Minder dan 80% goed: slide 14 nog één keer, klik 3 tot en met 6.
 -->
 
 ---
 clicks: 3
 ---
 
-# Vergelijk kommagetallen met een marge
+# Rond af voordat je vergelijkt
 
 ```python
-print(round(0.1 + 0.2, 2) == 0.3)
+print(round(0.1 + 0.2, 2))
 ```
 
 <div v-click>
 
 ```text
-True
+0.3
 ```
 
 </div>
@@ -330,7 +318,7 @@ True
 <div v-click>
 
 ```python
-print(abs(0.1 + 0.2 - 0.3) < 0.000001)
+print(round(0.1 + 0.2, 2) == 0.3)
 ```
 
 </div>
@@ -344,10 +332,10 @@ True
 </div>
 
 <!--
-UITLEG stap 6 (0:34 tot 0:36). Eén nieuw idee: vergelijk kommagetallen nooit met == maar rond eerst af, of kijk of het verschil heel klein is. round(x, 2) rondt af op twee cijfers achter de komma (uit D2.3, de test van gemiddelde). abs() geeft het verschil zonder min-teken.
-Klik 1 en 2: afronden maakt de vergelijking waar. Klik 3 en 4: kijk of het verschil kleiner is dan een heel klein getal (een marge).
+UITLEG stap 5 (0:32 tot 0:34). Eén nieuw idee: vergelijk kommagetallen nooit rechtstreeks met ==, rond eerst af. round(x, 2) rondt af op twee cijfers achter de komma. Wie D2.3 opdracht 6 deed, kent het; voor de rest is dit nieuw, dus ik leg het in één zin uit.
+Klik 1 en 2: afgerond is de som precies 0.3. Klik 3 en 4: de vergelijking is nu True. Zo werkte de test van gemiddelde(0.1, 0.2) in D2.3.
 Voor geld: reken in hele centen (integers), niet in euro's met komma: 10 cent + 20 cent is altijd precies 30 cent. Dat staat in opdracht 5.
-Dit is ook de reden waarom de test in D2.3 round() gebruikte: (0.1 + 0.2) / 2 is 0.15000000000000002.
+Bewust niet in de klas: een marge met abs(). Dat is een tweede manier, voor vwo in opdracht 5a, 5b en 7c.
 -->
 
 ---
@@ -356,12 +344,12 @@ clicks: 1
 
 # Welke vergelijking is veilig?
 
-<Keuze :opties="['0.1 + 0.2 == 0.3', 'round(0.1 + 0.2, 2) == 0.3', 'int(0.1 + 0.2) == 0.3', '0.1 + 0.2 is 0.3']" :goed="1" />
+<Keuze :opties="['0.1 + 0.2 == 0.3', 'round(0.1 + 0.2, 2) == 0.3', 'int(0.1 + 0.2) == 0.3', '0.1 + 0.2 - 0.3 == 0']" :goed="1" />
 
 <!--
-CONTROLE 5 (0:36 tot 0:37). Doel 3. Wisbordjes, tegelijk omhoog. Daarna klikken: round(..., 2) == 0.3 is True.
-Wie A kiest, vergelijkt rechtstreeks: dat is False. Wie C kiest, rondt af op een heel getal: int(0.3) is 0, en 0 is niet 0.3. Wie D kiest, gebruikt `is`, dat vergelijkt geen waarden maar of het hetzelfde object is.
-Minder dan 80% goed: nog één keer slide 18, en samen een som kiezen (0.1 * 3 == 0.3) en veilig vergelijken.
+CONTROLE 5 (0:34 tot 0:35). Doel 3. Wisbordjes, tegelijk omhoog. Daarna klikken: round(..., 2) == 0.3 is True.
+Wie A kiest, vergelijkt rechtstreeks: dat is False. Wie C kiest, rondt af op een heel getal: int(0.3) is 0, en 0 is niet 0.3. Wie D kiest, trekt eerst af en vergelijkt met 0: het verschil is 5.55e-17, niet precies 0. Het probleem blijft hetzelfde.
+Minder dan 80% goed: nog één keer slide 17, en samen een som kiezen (0.1 * 3 == 0.3) en veilig vergelijken.
 -->
 
 ---
@@ -372,12 +360,12 @@ Minder dan 80% goed: nog één keer slide 18, en samen een som kiezen (0.1 * 3 =
 - Vwo: opdracht 2b, 5 en 6a, 6b
 - Klaar? Opdracht 8, of 7 thuis
 
-<Timer :minuten="9" />
+<Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:46). Alleen starten als controle 3, 4 en 5 goed gingen.
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Alleen starten als controle 3, 4 en 5 goed gingen.
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
-Opdracht 7 (Python) is huiswerk. Computer opstarten kost te veel van deze negen minuten.
+Opdracht 7 (Python) is huiswerk. Computer opstarten kost te veel van deze elf minuten.
 -->
 
 ---
@@ -393,7 +381,7 @@ Schrijf onderaan wat je nog niet snapt.
 
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
-Antwoorden: -10 (11110110 is -128 + 64 + 32 + 16 + 4 + 2); -9 is 11110111 (9 is 00001001, omgedraaid 11110110, plus 1 is 11110111); 0.1 is in bits een eindeloze breuk, de computer kapt af; rond af met round of kijk of het verschil heel klein is.
+Antwoorden: -10 (11110110 is -128 + 64 + 32 + 16 + 4 + 2); -9 is 11110111 (9 is 00001001, omgedraaid 11110110, plus 1 is 11110111); 0.1 is in bits een eindeloze breuk, de computer kapt af; rond af met round() voor je vergelijkt.
 Ik sorteer de briefjes na de les op vraag 3. Wie daar niets schrijft, krijgt aan het begin van C4.4 de uitleg nog een keer op het bord.
 -->
 

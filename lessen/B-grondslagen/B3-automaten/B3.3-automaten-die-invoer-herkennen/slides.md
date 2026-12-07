@@ -102,7 +102,7 @@ clicks: 1
 NAAM GEVEN (0:11 tot 0:13). Eerst het plaatje zonder dubbele cirkel: twee toestanden, even en oneven (het geheugen uit B3.1: "even of oneven", niet "hoeveel").
 Vraag: "Welke toestand hoort bij ja?" De klas zegt even.
 Klik: die toestand krijgt een tweede ring. Dat is een eindtoestand. Een woord dat in een eindtoestand eindigt, krijgt ja.
-Zeg het woord eindtoestand en laat de klas het herhalen. De namen accepteren en afwijzen komen op slide 7.
+Zeg het woord eindtoestand en laat de klas het herhalen. Zeg erbij: "De dubbele cirkel noem ik ook de ring." Dat woord gebruik ik de rest van de les. De namen accepteren en afwijzen komen op slide 7.
 -->
 
 ---
@@ -306,7 +306,7 @@ clicks: 1
 
 <!--
 CONTROLE 3 (0:32 tot 0:34). Doel 3, zonder mijn hulp. De toestanden tellen de a's: nul, één, meer dan één. Woorden met precies één a eindigen in een.
-Wie A kiest, wil "geen a". Wie C kiest, wil "minstens twee a's". Wie D kiest: vraag welk woord je dan accepteert (aab? ja, maar ook aa).
+Wie A kiest, wil "geen a". Wie C kiest, wil "minstens twee a's". Wie D kiest: vraag welke woorden je dan accepteert. aa (twee a's, toestand meer) hoort er dan ook bij, en aa heeft niet precies één a.
 Alleen verder met zelfstandig werken als dit goed gaat. Anders eerst opdracht 1c klassikaal.
 -->
 

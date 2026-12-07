@@ -91,7 +91,7 @@ Wat hadden de neppe berichten gemeen? Schrijf het op: ..........................
 >
 > Maandag is het wifi-netwerk van school tussen 7.00 en 8.00 uur uit voor onderhoud. Je hoeft niets te doen.
 
-1. Is dit echt of nep? Wat maakt je daar zeker van?
+1. Is dit waarschijnlijk echt of nep? Waaraan zie je dat?
 2. Welke hefbomen zie je?
 3. Hoe kun je het toch controleren zonder de afzender te vertrouwen?
 
@@ -109,7 +109,7 @@ Je kreeg bericht 1 van opdracht 1 en je hebt **niet** geklikt. Schrijf een meldi
 
 **a.** Vroeger werd gezegd: "let op taalfouten". Leg uit waarom dat nu minder helpt. Noem ook een reden waarom een echt bericht taalfouten kan hebben.
 
-**b.** Een nepbericht is geloofwaardiger als het jouw naam, je school of je vrienden noemt. Noem drie gegevens op een openbaar profiel (bijvoorbeeld op een sociaal medium) die daarvoor gebruikt kunnen worden. Schrijf bij elk gegeven wat je kunt veranderen om het minder zichtbaar te maken.
+**b.** Een nepbericht is geloofwaardiger als het jouw naam, je school of je vrienden noemt. Noem twee gegevens op een openbaar profiel (bijvoorbeeld op een sociaal medium) die daarvoor gebruikt kunnen worden. Schrijf bij elk gegeven wat je kunt veranderen om het minder zichtbaar te maken.
 
 **c.** (huiswerk) Een school zet bij elke mail met een link een waarschuwing "Pas op, externe link". Noem één voordeel en één nadeel. Wat gebeurt er na een jaar met de waarschuwing?
 

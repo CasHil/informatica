@@ -1,0 +1,317 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "O1.4 Ontwerpen voor iedereen"
+info: Informatica havo/vwo, keuzethema O Usability, subdomein O1 Gebruikersinterfaces.
+layout: cover
+transition: fade
+---
+
+# Ontwerpen voor iedereen
+
+Kleur, contrast en wie het nodig heeft
+
+<!--
+Les O1.4. Vorige les: O1.3 Mikken en kiezen (Fitts en Hick). Volgende les: O2.1 Een gebruikerstest opzetten.
+Klaarleggen: wisbordjes en stiften, werkblad O1.4 (één per leerling), exit-tickets.
+Open het deck in het venster dat de klas ziet: slide 3 gebruikt kleurfilters en heeft een goede projector nodig.
+-->
+
+---
+clicks: 1
+---
+
+# Een formulier toont een fout alleen met een rood randje
+
+Welke vuistregel wordt het meest overtreden?
+
+<Keuze :opties="['Regel 1: laat zien wat er gebeurt', 'Regel 4: doe overal hetzelfde', 'Regel 9: help bij fouten', 'Regel 10: geef hulp']" :goed="2" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit F1.2: de vuistregelkaart mag erbij. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed: C. Een rood randje zegt niet wat er mis is en wat je kunt doen.
+Wie A kiest: het scherm laat wel iets zien, maar niet wat er mis is.
+Vervolgvraag, nog zonder antwoord: "Wie ziet dat rode randje niet?" Laat de vraag hangen, ik kom er op slide 3 op terug.
+-->
+
+---
+clicks: 3
+---
+
+# Hoeveel treinen zijn vertraagd?
+
+<KleurBord />
+
+<!--
+ONTDEKKEN (0:03 tot 0:08). Het bord staat op klik 0. Schrijf het aantal op je wisbordje, omhoog (3).
+Klik 1: "Zo ziet iemand zonder werkende M-kegeltjes het bord (een benadering)." Opnieuw schrijven en omhoog. Het wordt een gok.
+Klik 2: grijstinten, zoals een zwart-wit print of een scherm in fel zonlicht. Opnieuw gokken.
+Klik 3: dezelfde grijstinten, maar nu staan er tekst en een vorm bij de kleur. Wie kan het nu zien?
+Vragen die helpen: "Wat veranderde er tussen klik 0 en klik 1?" "Wat stond er op het bord behalve kleur?" (niets: alleen kleur).
+Zeg nog niet "kleurenblind" of "contrast": eerst laten merken dat de informatie verdween. Bij klik 2 hebben rood en groen bewust dezelfde grijswaarde: ook in grijstinten is het dan een gok.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Zeg nooit <Marker>alleen met kleur</Marker> wat iets betekent
+
+<!--
+ONTDEKKEN (0:08 tot 0:09). De ontdekking in één zin, nu krijgt het een naam. Een leerling zegt het eerst in eigen woorden.
+Vraag: "Wie heeft dit weleens meegemaakt zonder kleurenblind te zijn?" Zonlicht, nachtstand, een oud scherm, een zwart-wit print.
+Het rode randje van slide 2 is hetzelfde probleem.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Uitleggen waarom rood en groen kunnen verdwijnen
+- Een contrast beoordelen met de grens 4,5 : 1
+- Bij een beperking een aanpassing noemen
+
+</Stagger>
+
+<!--
+DOELEN (0:09 tot 0:10). Waarom dit ertoe doet: wat voor jou vanzelf werkt, werkt niet voor iedereen, en bijna iedereen zit weleens in zo'n situatie.
+Elk doel komt terug: doel 1 bij controle 1, doel 2 bij controle 2 en 4, doel 3 bij controle 3 en 5 en in het exit-ticket.
+-->
+
+---
+clicks: 2
+---
+
+# Hoe kunnen twee kleuren hetzelfde worden?
+
+<KegelBeeld />
+
+<!--
+UITLEG stap 1 (0:10 tot 0:13). Eén nieuw idee: je ziet kleur doordat drie soorten kegeltjes samen een verschil meten.
+Je weet uit C4.5 dat een scherm kleuren mengt uit rood, groen en blauw. Je oog doet iets vergelijkbaars: L (lang), M (middel) en S (kort).
+Klik 0: twee lampjes. Voorspel: "Wat gebeurt er als de M-kegeltjes niet werken?" Wisbordje: dezelfde kleur of een andere?
+Klik 1: de hersenen vergelijken L en M. Bij rood is L groter, bij groen is M groter. Dat verschil is "rood" tegenover "groen".
+Klik 2: zonder M blijft alleen L over. Beide lampjes geven hier 70. Het verschil is weg.
+Eerlijk zeggen: de getallen zijn gekozen om het idee te laten zien. In het echt werkt het bij de meeste mensen met rood-groenkleurenblindheid niet zo zwart-wit: een soort kegeltje werkt anders of niet.
+Er komt bewust niet bij: andere vormen van kleurenblindheid, hoe de hersenen de signalen verwerken.
+-->
+
+---
+clicks: 1
+---
+
+# Wat helpt iemand die rood en groen verwart?
+
+<Keuze :opties="['Feller rood kiezen', 'Tekst of een vorm erbij zetten', 'Het groen donkerder maken', 'De stippen groter maken']" :goed="1" />
+
+<!--
+CONTROLE 1 (0:13 tot 0:14). Doel 1. Wisbordjes, tegelijk omhoog, dan klikken.
+Goed: B. Het verschil moet via een ander kanaal komen: tekst ("+8 min"), een vorm (driehoek), een plaats.
+Wie A, C of D kiest: de leerling zoekt de oplossing nog in de kleur zelf. Terug naar slide 6, klik 2: beide lampjes geven dan nog steeds hetzelfde L-signaal.
+Minder dan 80% goed: slide 3, klik 3 nog eens laten zien en vragen: "Wat staat er nu bij de kleur?"
+-->
+
+---
+clicks: 5
+---
+
+# Welke tekst kun je goed lezen?
+
+<ContrastRij :rijen="[
+  { kleur: '#BBBBBB', achtergrond: '#FFFFFF' },
+  { kleur: '#999999', achtergrond: '#FFFFFF' },
+  { kleur: '#767676', achtergrond: '#FFFFFF' },
+  { kleur: '#595959', achtergrond: '#FFFFFF' },
+]" />
+
+<!--
+UITLEG stap 2 (0:14 tot 0:18). Eén nieuw idee: contrast is een getal, geen gevoel.
+Voor de eerste klik: elke leerling schrijft op welke teksten (A tot D) goed te lezen zijn. Een projector wast kleuren uit: zeg dat erbij.
+Klik 1 tot 4 onthult de verhouding van A tot D. De verhouding is helderheid van de lichtste kleur gedeeld door die van de donkerste (met 0,05 erbij).
+Klik 5 zet de grens erbij: 4,5 tegen 1 voor gewone tekst, 3 tegen 1 voor grote tekst (vanaf 24 px of 18,7 px vet). Bron: WCAG 2.2, W3C, 2023.
+"C is net goed: 4,54. Maar die kleur op een crèmeachtergrond is 3,96: de achtergrond telt mee."
+In Nederland moeten overheidswebsites en -apps aan WCAG voldoen (zie het lesplan voor de bron).
+Er komt bewust niet bij: de formule zelf (vwo doet die op het werkblad), contrast van knoppen en pictogrammen (3 tegen 1).
+-->
+
+---
+clicks: 1
+---
+
+# Welke tekst haalt de grens voor gewone tekst niet?
+
+<Keuze :opties="['Grijs op wit, 4,48 : 1', 'Grijs op wit, 4,54 : 1', 'Grijs op wit, 7,0 : 1', 'Zwart op wit, 21 : 1']" :goed="0" />
+
+<!--
+CONTROLE 2 (0:18 tot 0:19). Doel 2. Wisbordjes, tegelijk omhoog.
+Goed: A. 4,48 zit net onder 4,5. Wie B kiest, leest de grens verkeerd (vanaf 4,5 is goed).
+Wie C of D kiest, denkt dat een hoger getal slechter is.
+Vervolgvraag mondeling: "Gewone tekst van 28 px met 3,5 : 1: haalt die het?" (ja, het is grote tekst: 3 tegen 1).
+Minder dan 80% goed: slide 8 laten staan en de grens nog eens op het scherm zetten.
+-->
+
+---
+clicks: 4
+---
+
+# Wie heeft dit nodig? Meer mensen dan je denkt
+
+<Onthul :kop="['Gaat over', 'Altijd', 'Een tijdje', 'Nu even']" :breed="[150, 210, 220, 270]" :rijen="[
+  ['zien', 'blind', 'oogdruppels', 'zon op je scherm'],
+  ['horen', 'doof', 'oorontsteking', 'lawaaiige trein'],
+  ['bewegen', 'verlamde arm', 'arm in gips', 'kind op je arm'],
+  ['denken', 'dyslexie', 'weinig geslapen', 'haast of stress'],
+]" />
+
+<!--
+UITLEG stap 3 (0:19 tot 0:21). Eén nieuw idee: een beperking is niet alleen van een groep mensen, maar ook van een moment.
+Eerst voorspellen: "Wie van jullie heeft in de afgelopen week één van de vier rechterkolommen meegemaakt?" Handen.
+Een klik per rij. Zeg de vier groepen hardop: zien, horen, bewegen, denken. Bij denken: je werkgeheugen is klein (O1.2), bij haast is het nog kleiner.
+Bron voor de indeling (altijd, tijdelijk, situatie): Microsoft Inclusive Design Toolkit, 2016 (nakijken: pagina en jaartal).
+Er komt bewust niet bij: namen van aandoeningen of wat je wel of niet mag zeggen over mensen; houd het bij wat het ontwerp kan doen.
+-->
+
+---
+clicks: 4
+---
+
+# Voor elke groep bestaat een aanpassing
+
+<Onthul :kop="['Gaat over', 'Aanpassing']" :breed="[160, 720]" :rijen="[
+  ['zien', 'Tekst bij elke afbeelding, contrast van 4,5 : 1'],
+  ['horen', 'Ondertitels bij elke video'],
+  ['bewegen', 'Knoppen van minstens 24 px, alles ook met het toetsenbord'],
+  ['denken', 'Korte zinnen, laten herkennen in plaats van onthouden'],
+]" />
+
+<!--
+UITLEG stap 3, vervolg (0:21 tot 0:23). Een klik per rij. Eerst de rij voorspellen: "Wat zou jij hier doen?" Dan klikken.
+Zien: het tekstalternatief wordt voorgelezen door een schermlezer. Bewegen: knoppen van minstens 24 bij 24 CSS-pixels staan in WCAG 2.2 (criterium 2.5.8); denk aan de wet van Fitts uit O1.3: groter is makkelijker te raken. Let op: in O1.3 mat je in mm, hier staat het in CSS-pixels (een pixel op het scherm, ongeveer een kwart mm); de knop van 24 px is dus klein, ruwweg 6 mm. Denken: vuistregel 6 uit F1.2.
+Zeg: dit zijn voorbeelden, geen volledige lijst. De hele lijst is WCAG, tientallen criteria in versie 2.2 (nakijken: het precieze aantal).
+Vraag: "Welke van deze vier helpt jou ook weleens?" Laat drie leerlingen antwoorden.
+-->
+
+---
+clicks: 1
+---
+
+# Waarom helpen ondertitels ook wie goed hoort?
+
+<Keuze :opties="['Ze zijn gratis', 'Ze zien er mooi uit', 'In een stille of lawaaiige ruimte hoor je niets', 'Ze maken de video korter']" :goed="2" />
+
+<!--
+CONTROLE 3 (0:23 tot 0:24). Doel 3. Wisbordjes, tegelijk omhoog.
+Goed: C. Een aanpassing voor de een is een gemak voor de ander, omdat iedereen weleens in zo'n situatie zit.
+Wie A, B of D kiest: de leerling ziet nog geen verband met de situatie. Terug naar slide 10, de kolom "Nu even".
+Vraag door: "Noem een ander voorbeeld uit de tabel." (contrast in zonlicht, grote knoppen met één hand).
+-->
+
+---
+clicks: 4
+---
+
+# Drie vragen voor elk scherm
+
+<ScherCheck />
+
+<!--
+VOORDOEN, hardop denken (0:24 tot 0:28). Eén klik per denkstap. Het scherm: een bestelscherm voor een treinkaartje.
+Voor klik 1: "Ik kijk eerst naar het hele scherm. Ik zie een veld met een rood randje."
+Klik 1: "Vraag 1: wat als de kleur wegvalt? Het rode randje is dan grijs, en er staat niets bij wat zegt dat het fout is. Probleem: kleur is de enige boodschapper."
+Klik 2: "Vraag 2: is de tekst donker genoeg? De woorden Naam en Reisdatum zijn lichtgrijs, ongeveer 2,3 tegen 1. Dat is onder de 4,5. Probleem."
+Klik 3: "Vraag 3: kan ik alles goed raken? De knop Koop is 12 pixels hoog. Onder de 24. Met een trillende hand of in de trein mis je hem. Probleem."
+Klik 4: "Verbeterd: een tekst bij de fout met een driehoek, donkere labels met 7 tegen 1, een grote knop."
+Zeg bij elke klik de drie vragen mee met de klas. De goede vervolgvraag is steeds: "Wie heeft hier last van, en wanneer nog meer?"
+-->
+
+---
+clicks: 1
+---
+
+# Tekst #999999 op wit is 2,85 : 1. Wat doe je?
+
+<Keuze :opties="['Een groter lettertype', 'Een andere lichte achtergrond', 'Meer kleur gebruiken', 'De tekst donkerder maken, tot minstens 4,5 : 1']" :goed="3" />
+
+<!--
+CONTROLE 4, wij doen (0:28 tot 0:30). Doel 2. Wisbordjes, tegelijk omhoog.
+Goed: D. Een groter lettertype helpt pas vanaf 24 px (dan is 3 tegen 1 genoeg), en 2,85 haalt ook dan de 3 niet.
+Wie A kiest: grote tekst heeft een lagere grens, maar 2,85 blijft eronder. Wie B of C kiest: de leerling kijkt niet naar de verhouding.
+Minder dan 80% goed: slide 8 laten zien en samen één kleur kiezen (#595959 geeft 7,0).
+-->
+
+---
+clicks: 2
+---
+
+# Jij doet: groep en aanpassing
+
+1. Een video met spraak, zonder ondertitels
+2. Een knop van 14 px in de hoek
+3. Een grafiek met lijnen die alleen door kleur verschillen
+
+<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Schrijf per geval op je wisbordje: zien, horen, bewegen of denken, en één aanpassing.
+
+</div>
+
+<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+1: horen, ondertitels. 2: bewegen, een grotere knop. 3: zien, een andere lijnvorm of een label bij elke lijn.
+
+</div>
+
+<!--
+CONTROLE 5, jij doet (0:30 tot 0:33). Werkblad opdracht 1. Eerst klik 1: de leerlingen schrijven per geval groep en aanpassing, alleen, 2 minuten. Op mijn teken tegelijk omhoog (dit is de controle voor het zelfstandig werken).
+Klik 2 toont de antwoorden. Meerdere aanpassingen zijn goed, zolang de groep klopt.
+Wie bij 3 "horen" schrijft, kijkt naar het soort informatie (een lijn) en niet naar wie het niet ziet.
+Alleen verder naar het zelfstandig werken als ongeveer 80% groep en aanpassing goed heeft. Anders: geval 3 samen met de klas oplossen.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Havo: opdracht 2 en 3
+- Vwo: opdracht 2b en 3
+- Sneller klaar? Opdracht 4: Python
+
+<Timer :minuten="12" />
+
+<!--
+ZELFSTANDIG WERKEN (0:33 tot 0:45). Alleen starten als controle 5 goed ging. Anders eerst geval 3 klassikaal.
+Havo: 2a (4 min), 3 (7 min). Vwo: 2b (6 min), 3 (5 min). Opstarten en lezen: 1 minuut.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 4 (Python, computer nodig) en 5 (de wet) zijn huiswerk.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Waarom zijn rood en groen soms niet te onderscheiden?
+2. Is wit op #888888 goed genoeg? Het contrast is 3,54 : 1.
+3. Noem een aanpassing voor horen en wie die ook helpt.
+
+<!--
+EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+Antwoorden: 1 (doel 1) twee kleuren geven bij het L-kegeltje hetzelfde signaal als het M-kegeltje niet werkt; je hebt dan geen verschil meer. 2 (doel 2) voor gewone tekst niet (onder 4,5), voor grote tekst wel (boven 3). 3 (doel 3) ondertitels, helpen wie in een stille of lawaaiige ruimte kijkt.
+Ik sorteer de briefjes na de les op vraag 2: dat bepaalt of ik O2.1 begin met nog één contrastvraag.
+-->
+
+---
+layout: end
+---
+
+# Werkt het ook echt voor iedereen?
+
+Volgende les: een gebruikerstest opzetten
+
+<!--
+AFSLUITING (0:49 tot 0:50). Regels en getallen zeggen wat een ontwerp zou moeten kunnen. Of echte mensen het ook kunnen, zie je pas als je het ze laat doen. Dat is de gebruikerstest van O2.1.
+-->

@@ -1,0 +1,315 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "O1.5 Mentale modellen"
+info: Informatica vwo, keuzethema O Usability, subdomein O1 Gebruikersinterfaces.
+layout: cover
+transition: fade
+---
+
+# Wat denk jij dat er gebeurt?
+
+Mentale modellen
+
+<!--
+Les O1.5 (alleen vwo). Dit is een les met alleen een scherm en wisbordjes: geen computer nodig.
+Klaarleggen: wisbordjes en stiften, werkblad O1.5 (een per leerling), exit-tickets. Voor de verdieping staat thermostaat.py klaar (huiswerk).
+-->
+
+---
+clicks: 1
+---
+
+# Wat is een model?
+
+<Keuze :opties="['Een kopie van een product', 'Een vereenvoudigd plaatje waarmee je iets voorspelt', 'Een ontwerp dat af is', 'Een mening over een product']" :goed="1" />
+
+<!--
+VOORKENNIS (0:00 tot 0:02). Ophalen uit O1.1: een model is een vereenvoudigd plaatje van hoe iets werkt, waarmee je iets kunt voorspellen.
+Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+B is goed. Wie A kiest, denkt aan een maquette. Wie D kiest, zegt "model" in de gewone betekenis van mening.
+Brug: "In O1.1 tot en met O1.3 gingen de modellen over het oog, het geheugen en de hand. Vandaag gaat het model over iets anders: over hoe een apparaat werkt, in jouw hoofd."
+-->
+
+---
+clicks: 1
+---
+
+# Een app toont na Opslaan niets. Welke regel?
+
+<Keuze :opties="['Regel 1: laat zien wat er gebeurt', 'Regel 3: laat de gebruiker de baas zijn', 'Regel 6: laat herkennen, niet onthouden', 'Regel 9: help bij fouten']" :goed="0" />
+
+<!--
+VOORKENNIS (0:02 tot 0:04). Ophalen uit F1.2. Iedereen schrijft, tegelijk omhoog.
+A is goed (regel 1). B past bij terug kunnen. C past bij pictogrammen die je moet onthouden. D komt nadat iets fout ging.
+Brug: "Regel 1 hebben we in F1.3 gebruikt om te beoordelen. Vandaag zie je waarom regel 1 werkt: het scherm vertelt de gebruiker hoe iets werkt."
+-->
+
+---
+clicks: 1
+---
+
+# Kamer 12 graden. Welke instelling is het snelst?
+
+Je wilt 20 graden, zo snel mogelijk. Een gewone thermostaat met een draaiknop.
+
+<Keuze :opties="['20 graden', '25 graden', '30 graden', 'Maakt voor de snelheid niet uit']" :goed="3" />
+
+<!--
+ONTDEKKEN (0:04 tot 0:06). Dit is een voorspelling, geen controle. Tel de handen per letter en schrijf de aantallen op het bord.
+Ik zeg niet welke letter goed is: ik klik op deze slide niet. Het antwoord komt op slide 6.
+Verwacht: de meesten kiezen B of C. Zeg: "Houd je letter vast."
+-->
+
+---
+
+# Zeg aan je buurman: waarom dacht je dat?
+
+<Timer :minuten="1" />
+
+<!--
+ONTDEKKEN (0:06 tot 0:08). Eén minuut in tweetallen. Daarna haal ik drie redenen op en schrijf ze letterlijk op het bord.
+Luister naar woorden als "meer warmte", "harder stoken", "krachtiger", "als een kraan". Dat zijn de dingen die ik straks nodig heb.
+Ik zeg nog niet of het klopt. Ik zeg: "Dat was een voorspelling. Nu kijken we wat een gewone thermostaat doet."
+-->
+
+---
+clicks: 4
+---
+
+# Wat doet een gewone thermostaat echt?
+
+<Thermostaat />
+
+<!--
+ONTDEKKEN (0:08 tot 0:11). Bedien deze slide in het venster dat de klas ziet. Dit is een gewone aan-uit-kamerthermostaat; het model is vereenvoudigd: de ketel zet steeds 4 graden per uur erbij, warmteverlies laat ik weg.
+Klik 0: lege grafiek. "Kamer 12 graden, je wilt 20."
+Klik 1: de stippellijn: wat jullie verwachtten bij 30: sneller. Wie koos B of C, zijn lijn staat hier.
+Klik 2: de echte lijn bij instelling 20: 4 graden per uur, na 2 uur 20 graden.
+Klik 3: de echte lijn bij instelling 30. Dezelfde lijn tot 20 graden. "Wie dacht dat dit sneller ging?" De goede letter van slide 4 is D.
+Klik 4: de cirkel: na 2 uur zijn ze gelijk. Daarna blijft de ketel bij 30 doorgaan en wordt de kamer te heet.
+Ik zeg hardop: "Moderne ketels en slimme thermostaten kunnen het anders doen. Deze gewone aan-uit-thermostaat niet." nakijken: dit voor het type thermostaat van de school of van thuis.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Je hoofd gebruikt een <Marker>mentaal model</Marker>
+
+<!--
+ONTDEKKEN (0:11 tot 0:12). De ontdekking krijgt een naam. "Een mentaal model is het plaatje in je hoofd van hoe iets werkt. Je gebruikt het om te voorspellen wat het doet."
+Vraag: "Wat was jouw mentale model van de thermostaat?" Haal het woord "kraan" op uit het bord. Zeg één zin erbij: een mentaal model is een cognitief model, het zit in het hoofd van de gebruiker (O1.1).
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Uitleggen wat een mentaal model is
+- Aanwijzen waar model en werkelijkheid botsen
+- Een interface verbeteren zodat het model klopt
+
+</Stagger>
+
+<!--
+DOELEN (0:12 tot 0:13). De doelen komen na de ontdekking, want de ontdekking was doel 1 in het klein.
+Waarom dit ertoe doet: gebruikers maken fouten die op het eerste gezicht dom lijken, maar logisch zijn voor hun model. Wie dat ziet, ontwerpt een scherm dat het model bijstuurt in plaats van de gebruiker de schuld te geven.
+Wat er bewust niet bij komt: de geschiedenis van het begrip, onderzoek met echte testers, en het verschil tussen een metafoor en een model.
+-->
+
+---
+clicks: 2
+---
+
+# Twee modellen, dezelfde waarnemingen
+
+<TweeModellen />
+
+<!--
+UITLEG stap 1 (0:13 tot 0:17). Eén nieuw idee: twee modellen kunnen alles verklaren wat je al zag, en toch iets anders voorspellen.
+Klik 0 (de eerste rij is al zichtbaar): "Je zet hoger en de ketel gaat aan. Past dat bij het kraanmodel? Ja. Bij het aan-uit-model? Ook ja."
+Klik 1: "De kamer wordt warmer. Beide modellen kloppen weer."
+Dan stop ik: "Welke waarneming laat zien welk model fout is? Schrijf op." Dit is CONTROLE 1 op de volgende slide, maar ik laat ze eerst denken.
+Klik 2: de derde rij: pas bij het meten van de snelheid verschillen de modellen. Dat doet bijna niemand. Zo kan een fout model jaren blijven leven.
+Hardop: "Het fout model werd elke keer bevestigd. Daarom voelde het goed."
+-->
+
+---
+clicks: 1
+---
+
+# Welke waarneming ontmaskert het foute model?
+
+<Keuze :opties="['Je zet hoger en de ketel gaat aan', 'De kamer wordt warmer', 'Je meet hoe snel het gaat bij 30 en bij 20', 'Je vraagt wat je buurman denkt']" :goed="2" />
+
+<!--
+CONTROLE 1 (0:17 tot 0:18). Wisbordjes, tegelijk omhoog. Controleert doel 1.
+C is goed. A en B: beide modellen voorspellen dit, dus ze onderscheiden niets. D: een mening van iemand anders meet niets.
+Minder dan 80% goed: terug naar slide 9, klik 0 en 1: vraag per rij "welk model voorspelt dit niet?"
+-->
+
+---
+clicks: 4
+---
+
+# Waar komt de fout vandaan?
+
+<DrieModellen
+  ontwerp="Een aan-uit-schakelaar: de ketel loopt op volle kracht tot de kamer de instelling haalt."
+  scherm="Een draaiknop met getallen. Hoger is meer. Geen teken van aan of uit."
+  mentaal="Een kraan: hoger zetten geeft meer warmte, dus sneller warm."
+  fout="De knop lijkt een kraan, maar werkt als een schakelaar."
+  scherm2="Knop met een lampje: ketel aan of uit. Kamer 12 graden, doel 20."
+  mentaal2="Een schakelaar: de ketel is aan tot de kamer de instelling haalt."
+/>
+
+<!--
+UITLEG stap 2 (0:18 tot 0:22). Eén nieuw idee: drie modellen, en de fout zit tussen twee ervan. Eén klik per doos.
+Klik 0: "Links het ontwerpmodel: hoe het echt werkt. Dat weet de ontwerper."
+Klik 1: "In het midden de interface: wat de gebruiker ziet en kan doen. Dat is alles wat de gebruiker van het ontwerpmodel te zien krijgt."
+Klik 2: "Rechts het mentale model: wat de gebruiker denkt. De gebruiker bouwt het uit wat hij ziet, en uit wat hij van andere dingen kent: een kraan, een gaspedaal."
+Klik 3: "De fout zit hier: links en rechts verschillen. Dat is niet dom van de gebruiker. De knop lijkt een kraan."
+Klik 4 bewaren voor de volgende slide, maar de klas mag ook voorspellen: "Wat zou jij op de knop zetten?" Dan klik ik en laat hij het antwoord zien.
+Bewust niet: wie de schuld heeft, de woorden "systeembeeld" en "gebruikersmodel" van Norman (die staan in Materiaal).
+-->
+
+---
+clicks: 1
+---
+
+# Vier balkjes, maar geen pagina laadt. Waarom?
+
+<Keuze :opties="['Het balkje meet het signaal naar de router, niet internet', 'De telefoon is kapot', 'De gebruiker kijkt niet goed', 'Vier balkjes betekent altijd internet']" :goed="0" />
+
+<!--
+CONTROLE 2 (0:22 tot 0:23). Wisbordjes, tegelijk omhoog. Controleert doel 2 (waar botst het model met de werkelijkheid?).
+A is goed. D is het foute mentale model zelf: "balkjes = internet". B en C zoeken de oorzaak buiten het model.
+Vraag door: "Wat is hier het ontwerpmodel, wat het mentale model, wat laat de interface zien?" Ontwerpmodel: signaal naar de router. Mentaal model: verbinding met internet. Interface: vier balkjes.
+Minder dan 80% goed: slide 11 klik 3, en het wifi-voorbeeld opnieuw in drie dozen op het bord.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Laat de interface tonen hoe het echt werkt
+
+<!--
+UITLEG stap 3 (0:23 tot 0:25). Eén nieuw idee: de interface is het enige wat de ontwerper aan de gebruiker kan laten zien, dus daarmee stuur je het model.
+"De ontwerper staat niet naast de gebruiker. Alleen de interface praat." Vraag: "Wat deed de nieuwe knop op slide 11 klik 4?" Een lampje met aan of uit, en de temperaturen. De toestand wordt zichtbaar. Dat is regel 1 van F1.2.
+Welke twee dingen kun je altijd tonen? De toestand (wat is het nu) en het antwoord op een handeling (wat deed mijn tik).
+Bewust niet: een heel ontwerp maken (O3.1); we verbeteren één ding op een scherm.
+-->
+
+---
+clicks: 4
+---
+
+# Slepen naar een USB-stick: wat denkt Sam?
+
+<DrieModellen
+  ontwerp="Slepen binnen één schijf verplaatst. Naar een andere schijf, zoals een stick, kopieert."
+  scherm="Het bestandsicoon gaat mee met de muis. Er verschijnt klein het woord Kopiëren."
+  mentaal="Slepen is verplaatsen: het bestand gaat naar de stick en is hier weg."
+  fout="Het bestand staat nog op de laptop. Sam denkt dat er iets misging."
+  scherm2="Tijdens slepen: Kopiëren naar stick. Daarna: origineel staat nog op je laptop."
+  mentaal2="Slepen naar een stick maakt een kopie. Het origineel blijft staan."
+/>
+
+<!--
+VOORDOEN, hardop denken (0:25 tot 0:29). Eén klik per denkstap. Ik gebruik de drie dozen van de vorige stap.
+Klik 0: "Eerst het ontwerpmodel: hoe werkt het echt? Slepen binnen één schijf verplaatst, naar een andere schijf kopieert. Dat geldt voor de gewone bestandsbeheerders van Windows en macOS." nakijken: de tekst die verschijnt tijdens het slepen verschilt per systeem.
+Klik 1: "Nu de interface: wat ziet Sam? Het icoon beweegt mee. Hoe klein is het woord Kopiëren? Heel klein."
+Klik 2: "Het mentale model van Sam: slepen is verplaatsen. Waar komt dat vandaan? Van een map naar een andere map verplaatst slepen wel. Dus zijn model klopt bijna altijd."
+Klik 3: "De botsing: Sam slepen naar de stick, het bestand staat nog op de laptop. Sam denkt: het is mislukt, of: ik heb twee exemplaren, dus wat nu?"
+Klik 4: "Mijn verbetering: de interface vertelt het ontwerpmodel. Tijdens slepen: Kopiëren naar stick. Daarna: origineel staat nog op je laptop. Ik laat de gebruiker niet iets onthouden."
+Controle: "Wie ziet de drie delen: mijn model, hoe het echt werkt, wat het scherm laat zien?"
+-->
+
+---
+clicks: 1
+---
+
+# Welke aanpassing helpt Sam het meest?
+
+<Keuze :opties="['Het icoontje van de stick groter maken', 'Laten zien dat het een kopie is en het origineel blijft', 'Een handleiding van twintig pagina\'s erbij', 'De stick een andere kleur geven']" :goed="1" />
+
+<!--
+CONTROLE 3 (0:29 tot 0:30). Wisbordjes, tegelijk omhoog. Controleert doel 3.
+B is goed: de interface laat zien hoe het echt werkt. A en D veranderen alleen hoe het eruit ziet. C legt de last bij Sam.
+Minder dan 80% goed: slide 14 klik 4 nog eens, en vraag: "Wat staat er nu anders op het scherm?"
+-->
+
+---
+clicks: 1
+---
+
+# Daan drukt vijf keer op de liftknop. Wat denkt hij?
+
+Schrijf ook één verbetering voor wat de knop laat zien.
+
+<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Daan denkt: vaker drukken is dringender. De lift telt een druk als één oproep. De knop licht op na de eerste druk, met een pijltje.
+
+</div>
+
+<!--
+CONTROLE 4 (0:30 tot 0:33). Schrijf en laat zien, op het wisbordje. Dit is jij doet. Eerst schrijven, dan pas klikken.
+Goed: een mentaal model in één zin ("meer drukken is dringender of sneller", als een gaspedaal), en een verbetering die de interface verandert (de knop licht op na de eerste druk; of een bericht "de lift is onderweg").
+Fout: "Daan moet beter weten" (geen verbetering), "een grotere knop" (verandert niets aan het model).
+Ik lees twee zinnen voor zonder naam. Bij de meeste liften telt een extra druk niet mee: nakijken: voor de lift van de school.
+Minder dan 80% goed: nog een voorbeeld op het bord (de knop van het voetgangerslicht) voor het zelfstandig werken.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Basis: opdracht 1a, 1b en 2
+- Verdieping: opdracht 1c, 3 en 2
+- Klaar? Opdracht 5
+
+<Timer :minuten="12" />
+
+<!--
+ZELFSTANDIG WERKEN (0:33 tot 0:45). Alleen starten als controle 2 en 3 goed gingen en minstens de helft van de zinnen bij controle 4 goed was.
+Geen computer nodig. Ik loop eerst langs de leerlingen die bij een wisbordje twijfelden.
+Wat niet af is, is huiswerk: ongeveer 10 minuten voor de basisroute, 15 voor de verdieping (opdracht 4 met thermostaat.py, computer nodig).
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Wat is een mentaal model? Geef een voorbeeld.
+2. Noor deelt een document met "iedereen met de link". Wat denkt zij, en wat is het ontwerpmodel?
+3. Wat laat de interface zien om dat te verbeteren?
+
+<!--
+EXIT-TICKET (0:45 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Eerst 4 minuten schrijven, dan werkblad inleveren.
+Antwoord 1: het plaatje in je hoofd van hoe iets werkt, waarmee je voorspelt; voorbeeld de thermostaat als kraan. Doel 1.
+Antwoord 2: Noor denkt dat alleen wie de link van haar krijgt het kan lezen. Het ontwerpmodel: iedereen met de link kan lezen, ook als iemand de link doorstuurt. Doel 2.
+Antwoord 3: een zichtbare tekst of pictogram bij het delen: "iedereen met de link kan dit lezen, ook als de link wordt doorgestuurd". Niet: "een andere kleur". Doel 3.
+Ik sorteer de briefjes na de les op vraag 2: dat bepaalt of ik de drie dozen nog eens op het bord zet.
+-->
+
+---
+layout: end
+---
+
+# Welk model heb jij van je telefoon?
+
+Wat denk je dat er gebeurt als je een app wegveegt?
+
+<!--
+AFSLUITING (0:49). Een vraag om mee te nemen, geen belofte over de volgende les. Veel mensen hebben hier een model dat niet klopt (batterij, geheugen). Laat de vraag staan en loop naar de deur.
+-->

@@ -1,0 +1,319 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "G1.6 P en NP"
+info: Informatica havo/vwo, keuzethema G Algoritmiek, berekenbaarheid en logica, subdomein G1 Complexiteit.
+layout: cover
+transition: fade
+---
+
+# Controleren of vinden
+
+P en NP
+
+<!--
+Les G1.6 (alleen vwo). Vorige les: G1.5 Goed genoeg: heuristieken. Volgende les: G2.1 De Turingmachine.
+Klaarleggen: wisbordjes en stiften, werkblad G1.6, exit-tickets, papier voor de puzzel.
+-->
+
+---
+clicks: 1
+---
+
+# Een algoritme doet 2^n stappen. Hoeveel bij n = 30?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['60', '900', 'ongeveer 1 miljard', 'ongeveer 1 biljoen']" :goed="2" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit B1.10 en G1.1: exponentiële groei.
+Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken.
+2^30 = 1 073 741 824, ruim een miljard. Wie A of B kiest, rekent 2 keer 30 of 30 keer 30: lineair of kwadratisch gedacht.
+Wie D kiest, schat 2^40. Vraag: "Wat verdubbelt er bij elke n erbij?" Het hele aantal.
+Dit getal heb ik zo nodig.
+-->
+
+---
+
+# Vind een groep die precies 267 haalt
+
+<ControleOfZoek :vast="0" />
+
+Elk getal mag je één keer gebruiken.
+
+<Timer :minuten="3" />
+
+<!--
+ONTDEKKEN (0:03 tot 0:06). In tweetallen, op papier. Papier en pen, geen computer. Ik zeg alleen: "Zoek een groep getallen met som 267."
+Er is precies één groep (vijf getallen). Een tweetal dat hem vindt: prima, vraag hoe. Vrijwel altijd: proberen en bijsturen, niet systematisch.
+Na 3 minuten: "Wie heeft hem?" Meestal niemand. Zeg nog niets over het aantal groepen.
+Loop rond en noteer hoeveel combinaties een tweetal probeerde.
+-->
+
+---
+
+# Daan zegt: dit is de groep. Klopt het?
+
+<ControleOfZoek :vast="1" />
+
+Reken na op je papier. Hoe lang duurde dat?
+
+<!--
+ONTDEKKEN (0:06 tot 0:08). Iedereen rekent Daans groep na: 31 + 49 + 39 + 78 + 70.
+Vraag: "Hoe lang deed je erover? Moest je nadenken of alleen optellen?" Een halve minuut, zonder nadenken.
+Zet het verschil op het bord in twee woorden: zoeken kostte drie minuten en niets, controleren een halve minuut en wel gelukt.
+Zeg: "In G1.4 heette dit een kandidaat en controleren heette nakijken. Vandaag zeggen we voorstel en controleren: hetzelfde." Nog niet benoemen wat het betekent. Eerst slide 5.
+-->
+
+---
+clicks: 3
+---
+
+# Hoeveel groepen zijn er? Voorspel eerst
+
+<ControleOfZoek :vanaf="7" />
+
+<!--
+ONTDEKKEN (0:08 tot 0:10). Links staat wat controleren kost: elk getal één keer langs, dus n stappen.
+Voorspel: "Elk getal zit er wel of niet in. Hoeveel groepen zijn er bij 12 getallen?" Laat ze rekenen met wat ze net deden (2^30).
+Klik 1: 4096. Klik 2: 20 getallen geven ruim een miljoen. Klik 3: 30 getallen, ruim een miljard.
+Zeg: "Controleren groeit met n. Alles proberen groeit met 2^n." Eén voorstel nakijken is dus altijd klein werk.
+Bedien de klikken zelf, het beeld hangt aan het kliknummer.
+-->
+
+---
+clicks: 1
+---
+
+# Hoe lang duurt alles proberen bij 60 getallen?
+
+Een computer test een miljard groepen per seconde.
+
+<Keuze :opties="['1 seconde', '18 minuten', '13 dagen', '36 jaar']" :goed="3" />
+
+<!--
+ONTDEKKEN (0:10 tot 0:11). Wisbordjes, tegelijk omhoog.
+2^60 = 1,15 miljoen biljoen groepen, gedeeld door een miljard per seconde: 1,15 miljard seconden, ongeveer 36,5 jaar.
+Ter vergelijking: 30 getallen is één seconde, 40 getallen 18 minuten, 50 getallen 13 dagen. Tien getallen erbij maakt het duizend keer zoveel.
+Wie B of C kiest, stopt bij 40 of 50 getallen.
+De aanname van een miljard per seconde is ruim: Python haalt er ongeveer een miljoenste van.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Een voorstel <Marker>controleren</Marker> is snel. Zelf vinden niet.
+
+<!--
+ONTDEKKEN (0:11 tot 0:12). De ontdekking in één zin. Een leerling zegt hem na in eigen woorden.
+Nu krijgt het een naam: dit patroon heet NP. Straks.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Bij een probleem het voorstel en de controle benoemen
+- Uitleggen wat P en NP zijn
+- Zeggen wat de vraag P = NP inhoudt
+
+</Stagger>
+
+<!--
+DOELEN (0:12 tot 0:13). Waarom dit ertoe doet: veel problemen waar bedrijven en wetenschap op stuklopen (roosters, routes, vouwen van eiwitten) zijn van dit soort.
+Hoe de wereld ze aanpakt en welke vraag al ruim vijftig jaar open staat, weet je na deze les.
+-->
+
+---
+class: code-compact
+clicks: 3
+---
+
+# Een voorstel controleren is een korte lus
+
+```python {all|3-5|6|all}
+def controleer(getallen, keuze, doel):
+    som = 0
+    for i in range(len(getallen)):
+        if keuze[i]:
+            som = som + getallen[i]
+    return som == doel
+```
+
+<!--
+UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: controleren is een lus die één keer langs de getallen gaat.
+De lijst keuze zegt per getal True (in de groep) of False. Voor Daan: [False, False, True, False, True, False, True, False, False, True, False, True].
+Klik 1, hardop: "Ik loop langs elk van de twaalf getallen. Zit het in de groep? Dan tel ik het erbij. Twaalf keer kijken, hoogstens twaalf keer optellen."
+Klik 2: "Aan het eind vergelijk ik met het doel. Dat is alles."
+Klik 3: "Er zit geen lus in een lus. Verdubbel ik de lijst, dan verdubbelt mijn werk. Dat is lineair, dus polynomiaal."
+Bewust niet: hoe je alle keuze-lijsten maakt. Dat staat in werkblad opdracht 4.
+-->
+
+---
+clicks: 1
+---
+
+# Dubbel zoveel getallen: hoeveel meer controlewerk?
+
+<Keuze :opties="['Ongeveer twee keer zoveel werk', 'Ongeveer 4096 keer zoveel werk', 'Hetzelfde werk', 'Het werk wordt kwadratisch']" :goed="0" />
+
+<!--
+CONTROLE 1 (0:16 tot 0:17). Wisbordjes, tegelijk omhoog. Doel 1.
+Goed: A. De lus gaat langs twee keer zoveel getallen, dus twee keer zoveel stappen.
+Wie B kiest, bedoelt "alles proberen" (12 naar 24 getallen: 4096 keer zoveel groepen). Vraag: "Over welke van de twee gaat deze vraag?"
+Wie C kiest, denkt dat controleren niet van de lengte afhangt. Terug naar slide 9.
+Wie D kiest, ziet geen lus in een lus. Klik terug naar klik 3 van slide 9.
+Minder dan 80% goed: nog eens de tabel van slide 5, linkerkolom.
+-->
+
+---
+clicks: 3
+---
+
+# P zit binnen NP
+
+<PenNP />
+
+<!--
+UITLEG stap 2 (0:17 tot 0:21). Eén nieuw idee: twee namen voor twee soorten problemen. Vraag steeds als ja-of-nee-vraag: "is er een groep met som 267?"
+Klik 1, hardop: "Dit is NP. Problemen waarbij ik een voorstel in polynomiale tijd kan controleren. Zoals Daans groep. Handelsreiziger: 'is er een route onder 900 kilometer?' Een voorstel is een route, ik tel de afstanden. Rugzak en kleuren ook."
+Klik 2: "En dit is P. Problemen die ik ook in polynomiale tijd kan oplossen. Sorteren, de kortste route. Waarom ligt P in NP? Als ik het zelf snel kan oplossen, kan ik elk voorstel ook snel controleren: ik los het zelf op en vergelijk."
+Klik 3: "Het stuk van NP dat buiten P ligt. Voor handelsreiziger, rugzak en kleuren kent niemand een snelle methode. Maar niemand heeft bewezen dat het niet bestaat."
+Let op, zeg dit: NP betekent niet 'niet polynomiaal'. NP betekent: een voorstel is snel te controleren. De N staat voor 'nondeterministic', de naam komt van een machinemodel (G2).
+Bewust niet: NP-volledig, en problemen waar het antwoord geen ja of nee is.
+-->
+
+---
+clicks: 1
+---
+
+# Hoe controleer je een route onder 900 km?
+
+<Keuze :opties="['Alle andere routes ook rekenen', 'Het aantal steden tellen', 'Elke stad een keer langs, afstanden optellen', 'De langste afstand schrappen']" :goed="2" />
+
+<!--
+CONTROLE 2 (0:21 tot 0:23). Wisbordjes, tegelijk omhoog. Doel 1.
+Goed: C. Het voorstel is de route zelf. Afvinken en optellen kost n stappen.
+Wie A kiest, vult controleren en vinden door elkaar: alle andere routes heb je alleen nodig bij zoeken. Vraag: "Moet Daan voor mijn controle alle andere groepen proberen?"
+Wie B of D kiest, ziet niet wat bij een voorstel hoort: een volledige route met lengte. Terug naar slide 11, klik 1.
+-->
+
+---
+clicks: 4
+---
+
+# P, NP of onbekend? Voorspel per rij
+
+<Voorspel :breed="430" :rijen="[
+  { code: 'Sorteren', uit: 'P', bij: 'snel te vinden' },
+  { code: 'Rondreis onder 900 km?', uit: 'NP', bij: 'route tellen is snel' },
+  { code: 'Rugzak: 500 punten?', uit: 'NP', bij: 'inhoud optellen is snel' },
+  { code: 'Kortste rondreis?', uit: '?', bij: 'controleren: alle rondreizen langs' },
+]" />
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 3 (0:23 tot 0:28). Doel 2. Per rij: eerst iedereen op het wisbordje "P of NP" (kort), dan klikken.
+Ik doe rij 1: "Sorteren vind ik zelf snel. Dus P. En dus ook in NP."
+Wij doen rij 2 en 3: "Wat is het voorstel? Kan ik het snel controleren? Kan ik het snel vinden?"
+Rij 3 is de vraag "is er een rugzak met minstens 500 punten?". Jij doet rij 4 alleen: de klas schrijft. Antwoord: een vraagteken: niet snel te controleren, voor zover bekend. "Is dit de kortste?" vraagt om alle andere rondreizen te vergelijken. "Is er een rondreis onder 900 km?" is de ja-nee-vorm die wel te controleren is. Let op: de kortste route van A naar B (B1.9) is iets anders en zit gewoon in P.
+Wie bij rij 4 NP kiest: de vorm van de vraag telt. Terug naar slide 11.
+Minder dan 80% goed: werkblad opdracht 1 samen, eerste regel.
+-->
+
+---
+clicks: 1
+---
+
+# Een probleem zit in P. Zit het ook in NP?
+
+<Keuze :opties="['Nee, P en NP sluiten elkaar uit', 'Ja: wat je snel vindt, controleer je snel', 'Alleen als er een voorstel is', 'Alleen bij kleine n']" :goed="1" />
+
+<!--
+CONTROLE 4 (0:28 tot 0:30). Wisbordjes, tegelijk omhoog. Doel 2.
+Goed: B. Je vindt de oplossing zelf en vergelijkt. P ligt binnen NP, zoals op slide 11.
+Wie A kiest, leest P en NP als twee losse hokjes: terug naar de cirkel op slide 11.
+Wie C kiest, ziet niet dat je een voorstel ook zelf kunt maken. Wie D kiest, haalt n erbij: "polynomiaal" gaat over groei bij grote n.
+Minder dan 80% goed: zeg de redenering hardop: "Ik los het zelf op en vergelijk met het voorstel."
+-->
+
+---
+layout: statement
+build: lines
+---
+
+# Is alles wat je snel controleert ook snel te vinden?
+
+Dat is de vraag P = NP. Niemand weet het antwoord.
+
+<!--
+UITLEG stap 3 (0:30 tot 0:33). Eén nieuw idee: een open vraag.
+Zeg: "Dat is een van de bekendste open vragen van de informatica. In 2000 zette het Clay Mathematics Institute hem op een lijst van zeven problemen, met een miljoen dollar voor wie hem oplost." (nakijken: claymath.org.)
+"De meeste onderzoekers denken dat P niet gelijk is aan NP. Bewezen is het niet. Als ze wel gelijk waren, bestaat er een snelle methode voor handelsreiziger, rooster en kleuren."
+Weglaten: NP-volledig, en hoe je het bewijst.
+-->
+
+---
+clicks: 1
+---
+
+# Wat zou P = NP betekenen?
+
+<Keuze :opties="['Computers worden sneller', 'Snel controleren is soms onmogelijk', 'Handelsreiziger heeft geen snelle methode', 'Wat je snel controleert, vind je ook snel']" :goed="3" />
+
+<!--
+CONTROLE 5 (0:33 tot 0:34). Wisbordjes, tegelijk omhoog. Doel 3.
+Goed: D. P = NP betekent dat de twee cirkels van slide 11 samenvallen.
+Wie C kiest, zegt het omgekeerde: dat zou P is niet gelijk aan NP betekenen, en ook dat is niet bewezen.
+Wie A of B kiest, haalt snelheid van computers of de definitie van NP erbij: terug naar slide 11.
+Minder dan 80% goed: slide 11 nog eens, nu zonder klikken, en de vraag stellen: "Welke cirkel zou verdwijnen?"
+Daarna pas zelfstandig werken.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Opdracht 1 voor iedereen
+- Basis: opdracht 2
+- Verdieping: opdracht 3
+
+<Timer :minuten="12" />
+
+<!--
+ZELFSTANDIG WERKEN (0:34 tot 0:46). Alleen starten als controle 3 tot en met 5 goed gingen.
+Opdracht 1: 6 minuten. Daarna basis opdracht 2 (6 minuten) of verdieping opdracht 3a en 3b (5 minuten, de rest is ruimte om af te ronden).
+Opdracht 4 (Python) en 5 (verdieping) zijn huiswerk. Ik loop eerst langs wie bij de wisbordjes twijfelde.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Wat is bij kleuren met 3 kleuren het voorstel, en hoe controleer je het?
+2. Wat zijn P en NP? Zit P in NP?
+3. Wat is de open vraag?
+
+<!--
+EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Doel 1 tot en met 3.
+Goed: 1 een kleur per gebied, kijk bij elke grens of de kleuren verschillen. 2 P is snel te vinden, NP is een voorstel snel te controleren, P ligt binnen NP. 3 Is P gelijk aan NP: is alles wat je snel controleert ook snel te vinden.
+-->
+
+---
+layout: end
+---
+
+# Wat kan een computer eigenlijk?
+
+Volgende les: de Turingmachine
+
+<!--
+AFSLUITING (0:49). Vooruitblik: met P en NP vergelijken we de snelheid van algoritmen. In G2 vragen we wat een computer überhaupt kan. Een belofte voor G2.1 is er niet; het is alleen de rode draad van het thema.
+-->

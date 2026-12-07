@@ -1,0 +1,249 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "UX2.5 Eindopdracht: een toepassing met verantwoording"
+info: Informatica havo/vwo, keuzethema UX User experience, subdomein UX2 Ontwerp.
+layout: cover
+transition: fade
+---
+
+# Laat zien waarom het werkt
+
+Eindopdracht: een toepassing met verantwoording
+
+<!--
+Les UX2.5, de laatste van thema UX. Vorige les: UX2.4 Practicum. Hierna: geen vaste volgende les in het thema (UX1.6 en UX2.6 zijn vwo-lessen die los staan).
+Klaarleggen: de dossiers en bestanden van de leerlingen (UX2.2 tot en met UX2.4: reis, schermenlijst, v1, v2, testnotitie), werkblad UX2.5 (één per leerling: de verantwoording, de terugblik, het logboek en de rubric), wisbordjes, briefjes voor het exit-ticket, mijn lijst om af te tekenen en voor de korte gesprekjes.
+Ik beslis vóór deze les wat voor AI-hulp mag (twee keuzes in de antwoorden) en zeg dat bij slide 9.
+-->
+
+---
+clicks: 1
+---
+
+# Waarom verander je per versie één ding?
+
+Uit UX2.4. Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Dan zie je welke wijziging het verschil maakte', 'Dat is sneller', 'Dat moet van de docent', 'Dan heb je minder schermen nodig']" :goed="0" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit UX2.4. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed is A. Wie B kiest, denkt aan snelheid; dat klopt zelfs niet, want je moet vaker testen. Wie C kiest, ziet het als regel van de docent in plaats van een manier om te leren. Wie D haalt het aantal schermen erbij.
+Vervolgvraag, mondeling: "Wat gebeurt er met een verwachting die niet klopte?" (je leert iets: het ontwerp of je idee moet anders; dat komt in je verantwoording.)
+Tijdens deze les teken ik de mijlpalen af die ik nog niet heb gezien (3, 4 en 5 uit UX2.4).
+-->
+
+---
+clicks: 4
+---
+
+# Welk antwoord op "waarom?" houdt stand?
+
+<Waarom />
+
+<!--
+ONTDEKKEN (0:03 tot 0:06). Eerst in tweetallen, 1 minuut: één van jullie noemt één ontwerpkeuze uit je prototype, de ander vraagt tot drie keer "waarom?" en schrijft de antwoorden op. Waar stopt de keten? Ik loop rond en luister naar "omdat het mooi is" en "dat weet ik niet".
+Dan klikken, twee minuten. Klik 0: de keuze (Andere tijd kiezen is een klein tekstlinkje). Klik 1: eerste waarom: links "netter", rechts "dan tikt niemand het per ongeluk". Klik 2: tweede waarom: links "mooier", rechts "Noor haast zich". Klik 3: derde waarom: links stilte, rechts het bewijs uit de test (6 tikken tegen 4).
+Vraag: "Welk antwoord kan een lezer nakijken?" en "Waar stopte jouw keten?" Klik 4: de drie schakels krijgen een naam. Ik zeg niets over een verantwoording; dat komt op de volgende slide.
+-->
+
+---
+layout: statement
+---
+
+# Een verantwoording heeft drie schakels
+
+Effect, gebruiker en bewijs.
+
+<!--
+ONTDEKKEN, de naam (0:06 tot 0:07). De klas heeft het zelf gevonden: een sterke keten eindigt bij een gebruiker en bij een getal uit de test. Een zwakke eindigt bij een mening.
+Effect: wat doet de keuze met denken, doen of voelen (UX1.2). Gebruiker: voor wie en waar in de reis (UX2.2). Bewijs: wat de test liet zien (UX2.4). Dat is eindterm P2 (ontwerpbeslissingen verantwoorden) en P1 (het effect dat je verwacht).
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Een keuze verantwoorden met drie schakels
+- Uitleggen wat een niet-kloppende verwachting zegt
+- Zeggen wat één tester niet bewijst
+
+</Stagger>
+
+<!--
+DOELEN (0:07 tot 0:08). Eén klik per doel.
+Waarom dit ertoe doet: een ontwerp dat werkt zonder dat de maker weet waarom, is toeval; een ontwerp waarvan de maker kan zeggen waarom het werkt en waar hij het niet zeker weet, kan een volgende maker leren. Dit sluit thema UX af: de effecten van UX1, de reis en de persona van UX2.1 en UX2.2, het prototype van UX2.3 en de test van UX2.4 in één verhaal.
+Doel 1 wordt gecontroleerd op slide 7 en 12, doel 2 op slide 11 en doel 3 in je terugblik en in het exit-ticket.
+-->
+
+---
+clicks: 3
+---
+
+# Zo verantwoord je één keuze
+
+<Verantwoording :delen="[
+  { kop: 'De keuze', tekst: 'Andere tijd kiezen is een klein tekstlinkje, geen knop.' },
+  { kop: 'Voor wie en waar', tekst: 'Noor haast zich op het scherm gegevens (dalpunt, gevoelscijfer 1). Ze wil één ding: bevestigen.' },
+  { kop: 'Het effect', tekst: 'Op doen: minder per ongeluk tikken. Op voelen: minder ergernis. Verwachting: 3 tikken.' },
+  { kop: 'Bewijs en betekenis', tekst: 'Versie 1: 6 tikken, versie 2: 4. De verwachting klopte niet: de tik op de titel bleef. Het eerste probleem is weg; de titel is mijn volgende wijziging.' },
+]" />
+
+<!--
+UITLEG STAP 1 en VOORDOEN (0:08 tot 0:11). Eén nieuw idee: een verantwoording is een korte alinea in vier delen. Dit is het voordoen, hardop denken, met het voorbeeld van Noor uit UX2.4.
+Klik 0: "De keuze, zo concreet dat je hem kunt tekenen. Niet: ik maakte het prettiger."
+Klik 1: "Voor wie en waar. Ik noem de persona, de stap in de reis en het gevoelscijfer. Dan weet de lezer waarom dit scherm ertoe doet."
+Klik 2: "Het effect. Ik kies denken, doen of voelen en zeg hoe de keuze dat veroorzaakt. En ik zet er een getal bij dat de test kan weerleggen."
+Klik 3: "Bewijs en betekenis. Dit is het belangrijkste deel. Mijn verwachting klopte niet: 4 in plaats van 3. Ik leg uit wat dat zegt: het eerste probleem is weg, de titel bleef over. En wat ik daarom verander."
+Wat niet: geen nieuwe begrippen, geen statistiek.
+-->
+
+---
+clicks: 1
+---
+
+# Wat hoort niet in je verantwoording?
+
+<Keuze :opties="['Voor wie en waar het speelt', 'Het effect dat je verwacht', 'Het bewijs uit je test', 'Dat je het zelf mooi vindt']" :goed="3" />
+
+<!--
+CONTROLE 1 (0:11 tot 0:12). Doel 1. Wisbordjes, tegelijk omhoog.
+Goed is D: een mening kan een lezer niet nakijken. Wie A, B of C kiest, haalt een onderdeel weg dat de verantwoording juist sterk maakt: vraag welke schakel de lezer kan nakijken.
+Als het tegenvalt: slide 3 terug en klik 3 herhalen. Dan één verantwoording van een leerling klassikaal doorlopen met de vier delen.
+-->
+
+---
+
+# Dit lever je in
+
+- Het dossier uit UX2.2 tot en met UX2.4
+- Versie 1 en versie 2 van je bestand
+- Een verantwoording van elke keuze
+- Een terugblik en je logboek
+
+<!--
+DE OPDRACHT (0:12 tot 0:13). Werkblad UX2.5: de verantwoording per keuze (havo drie, vwo vier), de terugblik en het logboek. De leerlingen werken alleen aan de verantwoording: het prototype en de test zijn van het tweetal, de verantwoording is van jou. Ze mogen de uitslag, de testnotitie en de reis uit het gedeelde dossier gebruiken; de zinnen schrijft ieder zelf.
+Mijlpalen: wie mijlpaal 3, 4 of 5 nog niet heeft afgetekend, meldt zich bij mij. Ik doe dat tijdens het schrijven; ik stel bij elke leerling één vraag.
+Levering: werkblad en bestanden aan het eind van de les, bij mij. Wat nog niet af is, mag tot de afgesproken dag; dat bepaalt het PTA van de school.
+-->
+
+---
+clicks: 1
+---
+
+# Zo wordt je werk beoordeeld
+
+<Beoordeling />
+
+<!--
+BEOORDELING (0:13 tot 0:15). Eén klik. Klik 0: wat jullie samen doen, 50 punten: persona en scenario (5), reis en dalpunt (10), prototype (20), test en bijsturen (15). Klik 1: wat je alleen doet, 50 punten: verantwoording van keuzes (20), effecten verklaren (15), terugblik en logboek (5), uitleg in gesprek (10).
+Elk onderdeel krijgt een niveau van 0 tot en met 3. Niveau 2 is wat ik van iedereen verwacht. Het cijfer is 1 + 9 × (punten : 100). Alles op niveau 2 geeft een 7,0. De rubric staat achterop het werkblad.
+Eigen werk: ontwerp, notities en zinnen zijn van jullie. Mag je hulp gebruiken, dan noteer je in je logboek welke en waarvoor. Mijn keuze over AI-hulp zeg ik hier (twee keuzes staan in de antwoorden). Ik stel bij elke leerling twee korte vragen over een eigen keuze: één tijdens het schrijven en één bij het inleveren. Daaruit komt het onderdeel "Uitleg in gesprek".
+-->
+
+---
+
+# Schrijf de verantwoording van twee keuzes
+
+Werkblad UX2.5, keuze 1 en 2. Havo: drie keuzes, vwo: vier.
+
+<Timer :minuten="13" />
+
+<!--
+SCHRIJVEN 1 (0:15 tot 0:28). Alleen. Ik teken af (mijlpaal 3, 4 en 5 uit UX2.4) en stel mijn korte vragen. Wie klaar is met twee keuzes, gaat door met de volgende.
+Controleer zelf (op het werkblad): staat de keuze concreet, staat de persona met de stap uit de reis erbij, staat het effect (denken, doen of voelen) met een verwachting in een getal, en staat het bewijs uit mijn test (ook als de verwachting niet klopte) met wat het betekent?
+Havo: elke keuze vier delen. Vwo: bij elke keuze ook wat één tester niet kan zeggen.
+Ik loop eerst langs de leerlingen die mijlpaal 3, 4 of 5 nog niet hebben.
+-->
+
+---
+clicks: 1
+---
+
+# Je verwachting klopte niet. Wat schrijf je?
+
+<Keuze :opties="['Dat de test fout was', 'Dat de tester niet oplette', 'Wat het zegt over mijn ontwerp en wat ik verander', 'Niets, het klopte bijna']" :goed="2" />
+
+<!--
+CONTROLE 2 (0:28 tot 0:29). Doel 2. Wisbordjes, tegelijk omhoog.
+Goed is C. Wie A of B kiest, legt de schuld buiten het ontwerp: een tester die doet wat hij doet, is data. Wie D kiest, verzwijgt het sterkste deel: een verwachting die niet klopt, vertelt je het meest.
+Als het tegenvalt: slide 6 klik 3 samen nalopen en vragen: "Wat vertelt dit je?"
+-->
+
+---
+clicks: 1
+---
+
+# "Ik koos een grote knop, dat is beter voor gebruikers."
+
+Welk niveau bij Verantwoording?
+
+<Keuze :opties="['Niveau 0', 'Niveau 1', 'Niveau 2', 'Niveau 3']" :goed="1" />
+
+<!--
+CONTROLE 3 (0:29 tot 0:30). Doel 1. Wisbordjes, tegelijk omhoog. De rubric staat achterop het werkblad (onderdeel 5).
+Goed is B, niveau 1: er is een keuze, maar geen gebruiker en geen bewijs. Niveau 0 is voor alleen meningen ("mooi"). Niveau 2 vraagt voor wie en waar, het effect met een getal, en het bewijs uit je eigen test. Wie C of D kiest, leest "het is beter voor gebruikers" als een onderbouwing.
+Als het tegenvalt: lees samen niveau 1 en niveau 2 van onderdeel 5.
+Daarna de collegiale check.
+-->
+
+---
+
+# Lees een andere verantwoording
+
+<Timer :minuten="4" />
+
+Zoek in het werk van je buur drie dingen: een gebruiker, een getal, een uitslag.
+
+<!--
+COLLEGIALE CHECK (0:30 tot 0:34). Tweetallen wisselen de werkbladen. Elke lezer geeft twee tips: één wat al sterk is, één wat nog mist (geen gebruiker, geen getal, uitslag vergeten, wat het betekent ontbreekt). Dit geeft geen punten; de lezer tekent niets af.
+Ik loop rond en kijk of ze de rubric gebruiken. Een tip als "mooi" is geen tip.
+-->
+
+---
+
+# Schrijf de rest: terugblik en logboek
+
+Wat zegt één tester niet? Welke test volgt?
+
+<Timer :minuten="10" />
+
+<!--
+SCHRIJVEN 2 (0:34 tot 0:44). Alleen. De rest van de verantwoording, daarna de terugblik: wat kan één tester niet zeggen (geen percentage, geen andere gebruikers), wat zou je anders doen, welke volgende test (welke taak, hoeveel testers, wat meten) zou het antwoord geven? Dan het logboek.
+Vwo: de terugblik noemt drie dingen die één tester niet kan zeggen en een volgende test met een meting. Havo: twee dingen en één ding dat je anders zou doen.
+Eén tester bewijst niets over alle gebruikers: zeg dat hardop met "1 van 1" als voorbeeld (uit UX2.4). Wie klaar is, controleert zijn werk met de rubric achterop het werkblad. Ik zeg bij 0:42 dat de laatste twee minuten voor het logboek zijn.
+-->
+
+---
+
+# Lever je werk in
+
+- Dossier, werkblad en je twee bestanden
+- Mijlpaal 1 tot en met 5 afgetekend
+- Logboek ingevuld, hulp genoteerd
+
+<Timer :minuten="2" />
+
+<!--
+INLEVEREN (0:44 tot 0:46). De leerlingen leggen dossier en werkblad op een stapel bij de deur en zetten de bestanden v1 en v2 in de gedeelde map (of geven de stick). Ik controleer in de rij of mijlpaal 1 tot en met 5 getekend zijn. Wat niet af is, tekent de leerling bij mij: "nog te doen" met de afgesproken dag. Mijlpaal 6 is het inleveren zelf.
+-->
+
+---
+
+# Exit-ticket
+
+1. Verantwoord: tekstlink in plaats van knop
+2. Verwacht 3, gemeten 4. Wat zegt dat?
+3. Noem iets wat één tester niet bewijst
+4. Wat neem je mee uit thema UX?
+
+<!--
+AFSLUITING (0:46 tot 0:50). Briefje met naam, inleveren bij de deur. Vraag 1 toetst doel 1 (vier delen in drie of vier zinnen: de keuze, voor wie en waar, effect met getal, bewijs). Vraag 2 toetst doel 2 (een deel van het probleem is opgelost, een ander bleef: dat zegt iets over het ontwerp, niet over de tester). Vraag 3 toetst doel 3 (geen percentage, geen andere gebruikers, alleen deze ene persoon; een volgende test met meer testers of een meting). Vraag 4 is een reflectie op het hele thema UX.
+Na de les lees ik de briefjes. Dit is de laatste les van thema UX; wat leerlingen bij vraag 4 meenemen, noteer ik voor mijn eigen lesplan. Het cijfer volgt uit de rubric na het inleveren.
+-->

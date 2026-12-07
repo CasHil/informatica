@@ -1,0 +1,370 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "J1.2 Functioneel: functies zonder bijwerkingen"
+info: Informatica havo/vwo, thema J Programmeerparadigma's, subdomein J1 Alternatief paradigma.
+layout: cover
+transition: fade
+---
+
+# Functies zonder bijwerkingen
+
+Functioneel
+
+<!--
+Les J1.2. Vorige les: J1.1 Meer dan één manier van denken. Volgende les: J1.3 map, filter, reduce.
+Klaarleggen: wisbordjes en stiften, werkblad J1.2 (één per leerling), briefjes voor het exit-ticket, computers voor het zelfstandig werken.
+-->
+
+---
+clicks: 1
+---
+
+# Wat print dit programma?
+
+```python
+def verhoog(getal):
+    getal = getal + 1
+    return getal
+
+a = 5
+verhoog(a)
+print(a)
+```
+
+<Keuze :opties="['5', '6', 'None', 'Een foutmelding']" :goed="0" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.12. Wisbordjes, tegelijk omhoog, dan klikken.
+Antwoord A: 5. De functie krijgt de waarde, rekent in een eigen vakje en de uitkomst wordt weggegooid.
+Wie B kiest, denkt dat de functie het vakje a verandert. Brug: "Een getal kan buiten niets veranderen. Geldt dat voor alles wat je meegeeft?"
+-->
+
+---
+clicks: 1
+---
+
+# Wat print dit? Schrijf twee lijsten op
+
+```python
+def verdubbel(lijst):
+    for i in range(len(lijst)):
+        lijst[i] = lijst[i] * 2
+    return lijst
+
+punten = [3, 5]
+nieuw = verdubbel(punten)
+print(nieuw)
+print(punten)
+```
+
+<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+`[6, 10]` en `[6, 10]`
+
+</div>
+
+<!--
+ONTDEKKEN (0:03 tot 0:06). Iedereen schrijft twee lijsten op het wisbordje: wat print nieuw, wat print punten? Op mijn teken omhoog.
+Verwacht: veel leerlingen schrijven [6, 10] en [3, 5]. Klik dan: beide zijn [6, 10]. Laat de verrassing even staan. "Wie had dit niet verwacht?"
+-->
+
+---
+clicks: 7
+---
+
+# Twee namen, één rij vakjes
+
+<script setup>
+const codeV = `def verdubbel(lijst):
+    for i in range(len(lijst)):
+        lijst[i] = lijst[i] * 2
+    return lijst
+
+punten = [3, 5]
+nieuw = verdubbel(punten)
+print(nieuw)
+print(punten)`
+const stappenV = [
+  { regel: 6, rijen: { a: [3, 5] }, tags: { punten: 'a' }, zeg: 'punten is een naamkaartje aan een rij met 3 en 5.' },
+  { regel: 7, tags: { lijst: 'a' }, zeg: 'De functie krijgt de lijst zelf: een tweede kaartje aan dezelfde rij.' },
+  { regel: 3, rijen: { a: [6, 5] }, zeg: 'De functie verdubbelt vakje 0. Dit is de rij van punten.' },
+  { regel: 3, rijen: { a: [6, 10] }, zeg: 'Vakje 1 ook. Er is maar één rij.' },
+  { regel: 4, tags: { lijst: null, nieuw: 'a' }, zeg: 'return: het kaartje lijst verdwijnt, nieuw hangt aan de rij.' },
+  { regel: 8, uit: '[6, 10]', zeg: 'nieuw is de rij: 6 en 10.' },
+  { regel: 9, uit: '[6, 10]', zeg: 'punten hangt aan dezelfde rij. Daarom is ook punten veranderd.' },
+]
+</script>
+
+<DeelLijst :code="codeV" :stappen="stappenV" :binnen="['lijst']" />
+
+<!--
+ONTDEKKEN (0:06 tot 0:09). Bedien deze slide in het venster dat de klas ziet. Eén klik per stap. Voor elke klik vraag ik: "Wat verandert nu?"
+Zeg bij klik 2: "Bij een getal krijgt de functie de waarde. Bij een lijst krijgt hij de lijst zelf." Geel is een naam die alleen in de functie bestaat.
+-->
+
+---
+clicks: 1
+---
+
+# En nu met een nieuwe lijst
+
+```python
+def verdubbel(lijst):
+    resultaat = []
+    for getal in lijst:
+        resultaat.append(getal * 2)
+    return resultaat
+
+punten = [3, 5]
+nieuw = verdubbel(punten)
+```
+
+<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+`print(nieuw)` is `[6, 10]` en `print(punten)` is `[3, 5]`
+
+</div>
+
+<!--
+ONTDEKKEN (0:09 tot 0:11). Voorspellen: wat print nieuw en wat print punten? Wisbordjes, dan klikken.
+Dit is dezelfde uitkomst voor nieuw, maar punten blijft zoals hij was. De functie maakt zelf een nieuwe rij.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# De ene functie <Marker>verandert</Marker> je lijst, de andere niet
+
+<!--
+ONTDEKKEN (0:11 tot 0:12). Een leerling zegt in eigen woorden het verschil. Dit is de ontdekking.
+Nog geen woord bijwerking. Dat volgt op slide 8.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Uitleggen wat een bijwerking is
+- Zien of een functie zuiver is
+- Een functie zuiver maken
+
+</Stagger>
+
+<!--
+DOELEN (0:12 tot 0:13). Waarom dit ertoe doet: een zuivere functie is een kleine rekenmachine; je kunt hem testen zonder de rest.
+Het functionele paradigma bouwt programma's alleen uit zulke functies.
+-->
+
+---
+clicks: 3
+---
+
+# Een bijwerking is meer doen dan teruggeven
+
+<Stagger :at="1">
+
+- Een meegegeven lijst veranderen
+- Een globale variabele veranderen
+- Iets tonen of opslaan
+
+</Stagger>
+
+<!--
+UITLEG stap 1 (0:13 tot 0:16). Eén idee: bijwerking. "Alles wat een functie doet buiten zijn return."
+Eerste soort: slide 4. Tweede: D1.12 raadde het al af. Derde: print, een bestand schrijven, input vragen. Het scherm staat buiten de functie.
+Bijwerkingen zijn niet slecht: programma's moeten iets tonen. Het gaat erom dat je weet waar ze zitten.
+-->
+
+---
+clicks: 1
+---
+
+# Welke functie heeft een bijwerking?
+
+<Keuze :opties="['<code>def f(x): return x * 2</code>', '<code>def f(l): return l + [1]</code>', '<code>def f(l): l.append(1)</code>', '<code>def f(l): return sorted(l)</code>']" :goed="2" />
+
+<!--
+CONTROLE 1 (0:16 tot 0:17). Wisbordjes, tegelijk omhoog. Antwoord C: append verandert de lijst van de aanroeper.
+B: + maakt een nieuwe rij. D: sorted ook. A: rekent alleen.
+Minder dan 80% goed: slide 4 terug: wat gebeurt er met de rij van de aanroeper?
+-->
+
+---
+clicks: 2
+---
+
+# Een zuivere functie doet precies twee dingen niet
+
+<Stagger :at="1">
+
+- Zelfde invoer geeft andere uitkomst
+- Er gebeurt iets buiten de uitkomst
+
+</Stagger>
+
+<!--
+UITLEG stap 2 (0:17 tot 0:20). Eén idee: zuiver. Twee voorwaarden: dezelfde invoer geeft altijd dezelfde uitkomst, en er is geen bijwerking.
+Voorbeeld: random() (een willekeurig getal tussen 0 en 1, na from random import random) geeft bij dezelfde aanroep iets anders, dus niet zuiver. Zuivere functie: je mag de aanroep vervangen door de uitkomst.
+Daardoor is hij makkelijk te testen: invoer erin, uitkomst controleren, klaar.
+-->
+
+---
+clicks: 5
+---
+
+# Zuiver of niet? Schrijf Z of N
+
+<Voorspel :breed="530" :rijen="[
+  { code: 'def f(x): return x + 1', uit: 'Z', bij: 'rekent alleen' },
+  { code: 'def f(l): l.append(5)', uit: 'N', bij: 'verandert de lijst' },
+  { code: 'def f(x): print(x)', uit: 'N', bij: 'toont iets' },
+  { code: 'def f(l): return sorted(l)', uit: 'Z', bij: 'nieuwe lijst' },
+  { code: 'def f(): return random()', uit: 'N', bij: 'elke keer anders' },
+]" />
+
+<!--
+CONTROLE 2 (0:20 tot 0:23). Eerst alle vijf op het wisbordje: vijf letters achter elkaar (Z N N Z N). Dan per klik één antwoord.
+Regel 3: het scherm staat buiten de functie. Regel 5 (random() geeft een willekeurig getal): niets verandert, maar dezelfde aanroep geeft iets anders.
+Minder dan 80% goed: per regel hardop: "Zelfde invoer, zelfde uitkomst? Verandert er iets buiten?"
+-->
+
+---
+clicks: 6
+---
+
+# Maak een nieuwe lijst
+
+<script setup>
+const codeM = `def met_extra(lijst, getal):
+    nieuwe = lijst + [getal]
+    return nieuwe
+
+a = [1, 2]
+b = met_extra(a, 3)
+print(a)
+print(b)`
+const stappenM = [
+  { regel: 5, rijen: { r1: [1, 2] }, tags: { a: 'r1' }, zeg: 'a is een kaartje aan de rij 1, 2.' },
+  { regel: 6, tags: { lijst: 'r1' }, vars: { getal: 3 }, zeg: 'In de functie: lijst hangt aan dezelfde rij, getal is 3.' },
+  { regel: 2, rijen: { r2: [1, 2, 3] }, tags: { nieuwe: 'r2' }, zeg: 'Plus maakt een nieuwe rij. De oude blijft.' },
+  { regel: 3, tags: { lijst: null, nieuwe: null, b: 'r2' }, vars: { getal: null }, zeg: 'return: kaartjes weg, b hangt aan de nieuwe rij.' },
+  { regel: 7, uit: '[1, 2]', zeg: 'a hangt nog aan de oude rij: niets veranderd.' },
+  { regel: 8, uit: '[1, 2, 3]', zeg: 'b is nieuw.' },
+]
+</script>
+
+<DeelLijst :code="codeM" :stappen="stappenM" :binnen="['lijst', 'nieuwe']" />
+
+<!--
+UITLEG stap 3 en VOORDOEN (0:23 tot 0:28). Eén klik per denkstap, de zinnen staan in het lesplan.
+Klik 2: "Pas op: nu zijn er twee namen aan één rij." Klik 3: "Plus maakt een nieuwe rij, de oude blijft zoals hij was."
+Na klik 6: "Een zuivere functie maakt nieuwe waarden en verandert er geen."
+-->
+
+---
+clicks: 1
+---
+
+# Wat print `print(cijfers)` hier?
+
+```python
+cijfers = [3, 1, 2]
+klein = sorted(cijfers)
+print(cijfers)
+```
+
+<Keuze :opties="['[1, 2, 3]', 'None', '[1, 3, 2]', '[3, 1, 2]']" :goed="3" />
+
+<!--
+CONTROLE 3 (0:28 tot 0:30). Wisbordjes. Antwoord D: sorted maakt een nieuwe lijst, cijfers blijft zoals hij was.
+Wie A kiest, denkt dat sorted de lijst zelf sorteert. B: verwarring met sort(): cijfers.sort() verandert de lijst en geeft None terug.
+Dit is het verschil sorted (zuiver) tegenover sort (bijwerking).
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Functioneel: alleen <Marker>zuivere</Marker> functies, niets verandert
+
+<!--
+FUNCTIONEEL (0:30 tot 0:32). De naam: in het functionele paradigma bouw je programma's met zuivere functies. Je verandert niets, je maakt nieuwe waarden.
+Vergelijk met J1.1: imperatief verandert de toestand stap voor stap. Python mag beide, zoals je net zag.
+-->
+
+---
+clicks: 1
+---
+
+# Maak deze functie zuiver
+
+```python
+def voeg_toe(lijst, naam):
+    lijst.append(naam)
+```
+
+<div v-click>
+
+```python
+def voeg_toe(lijst, naam):
+    return lijst + [naam]
+```
+
+</div>
+
+<!--
+CONTROLE 4 en BEGELEIDE INOEFENING (0:32 tot 0:36). Ik doe het voor met met_extra (slide 12); wij doen voeg_toe: de leerlingen zeggen de regel, ik schrijf hem op.
+Daarna schrijft iedereen het op papier en houdt het omhoog. Dan klikken. Een leerling die lijst.append(naam) met return lijst schrijft, heeft nog steeds een bijwerking.
+Minder dan 80% goed: slide 12 met voeg_toe samen doen.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Havo: opdracht 1 en 2
+- Vwo: opdracht 2 en 3a
+- Klaar? Opdracht 5
+
+<Timer :minuten="9" />
+
+<!--
+ZELFSTANDIG WERKEN (0:36 tot 0:45). Alleen starten als controle 3 en 4 goed gingen.
+Opdracht 3 en 4 hebben een computer nodig, opstarten telt mee. Loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Huiswerk: havo opdracht 3, vwo 3b en 4.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Wat is een bijwerking? Noem drie soorten.
+2. Is <code>def f(l): l.append(1)</code> zuiver? Maak hem zuiver.
+3. Wat snap je nog niet?
+
+<!--
+EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+Antwoorden: 1 iets doen buiten de return: een meegegeven lijst veranderen, een globale variabele veranderen, iets tonen of opslaan. 2 nee; def f(l): return l + [1]. 
+Ik sorteer de briefjes na de les op vraag 2.
+-->
+
+---
+layout: end
+---
+
+# Kun je een functie doorgeven?
+
+Volgende les: map, filter, reduce
+
+<!--
+AFSLUITING (0:49). Vooruitblik op J1.3: als functies zuiver zijn, kun je ze als waarde doorgeven aan andere functies.
+-->

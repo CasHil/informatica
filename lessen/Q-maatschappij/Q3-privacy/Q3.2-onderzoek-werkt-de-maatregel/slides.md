@@ -1,0 +1,357 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "Q3.2 Onderzoek: werkt deze maatregel?"
+info: Informatica havo/vwo, keuzethema Q Maatschappij, subdomein Q3 Privacy.
+layout: cover
+transition: fade
+---
+
+# Werkt het echt?
+
+Een maatregel onderzoeken
+
+<!--
+Les Q3.2. Vorige les: Q3.1 (privacy beschermen: techniek, wet en gedrag). Volgende les in het thema: Q4.1 (kunst, muziek en games).
+Klaarleggen: de kaartjes A en B (uit het werkblad, voor de les geknipt, half A en half B, in een bakje; één per leerling), wisbordjes en stiften, werkblad Q3.2, exit-tickets. Geen computer nodig. De app Ritmo en alle clubs en scholen zijn verzonnen.
+De getallen op slide 4 en 8 zijn voorbeeldgetallen tot ik de getallen van de klas heb ingetypt.
+-->
+
+---
+clicks: 1
+---
+
+# k = 2 in een ledenlijst. Wat betekent dat?
+
+Uit Q3.1. Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Er passen minstens twee leden bij je gegevens', 'Twee leden staan er alleen', 'De lijst heeft twee kolommen', 'Twee leden zijn weggehaald']" :goed="0" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit Q3.1. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed is A. Wie B kiest, verwart k = 2 met "twee staan alleen": k = 1 is de groep die er alleen staat. Wie C of D kiest, haalt iets erbij dat niet in de lijst zit.
+Brug: "Vorige les zeiden we dat k groter maakt dat iemand moeilijker te vinden is. Hoe weten we dat zo'n maatregel echt werkt? Dat onderzoeken we vandaag."
+-->
+
+---
+layout: statement
+---
+
+# Staat een app standaard aan of uit?
+
+Pak een kaartje. Lees het, schrijf D of N, en leg het ondersteboven neer.
+
+<!--
+ONTDEKKEN (0:03 tot 0:07). Elke leerling trekt nu (of bij binnenkomst) een kaartje A of B uit het bakje. Ze lezen alleen hun eigen kaartje en laten het niet zien. De tekst staat op het werkblad (bijlage), in twee versies:
+Kaartje A: "De app Ritmo (verzonnen) is net geïnstalleerd. Bovenaan staat: Mijn locatie delen met vrienden: AAN. Je kunt dit laten staan of uitzetten. Wat doe je? Schrijf D als je het laat staan (je deelt). Schrijf N als je het uitzet."
+Kaartje B: dezelfde tekst, maar "UIT", "laten staan of aanzetten", "D als je het aanzet (je deelt), N als je het uit laat staan".
+Eerst voorspellen, op het wisbordje: welke letter deelt vaker, A, B of gelijk? Zeg niet wat het verschil tussen A en B is. Dan schrijft iedereen D of N op zijn kaartje (geen naam), ik haal ze op en tel: hoeveel D op A, hoeveel op B.
+Heb ik geen kaartjes, dan deel ik de klas in twee helften (links en rechts van het gangpad). Dat kan, maar de groepen kunnen dan al verschillen; dat is een goed gesprek bij controle 3. Liever kaartjes.
+-->
+
+---
+
+# Is dit verschil echt, of toeval?
+
+<Schudden fase="tel" />
+
+<!--
+ONTDEKKEN (0:07 tot 0:12). Bedien deze slide in het venster dat de klas ziet. Ik typ de getallen van de klas in (A: aantal D van aantal kaartjes, B: dito). De balken en het verschil verschijnen.
+Eerst terug naar de voorspellingen. Daarna: "Bewijst dit dat de standaard iets doet? Hoeveel van jullie vinden van wel? Wie zegt: misschien toeval?"
+Vragen die helpen: "Stel dat we dit morgen met een andere klas doen: krijgen we dan hetzelfde?" "Wat als het één leerling anders was geweest?"
+Achtergrond voor mijzelf: standaardinstellingen sturen gedrag sterk (bijvoorbeeld bij orgaandonatie: Johnson en Goldstein, Science, 2003). nakijken: tijdschrift, jaar en cijfers. De AVG vraagt "gegevensbescherming door standaardinstellingen" (artikel 25 lid 2). nakijken: artikelnummer. Zeg dit pas nadat de klas het verschil gezien heeft.
+Ik zeg nog niet "schudden". Stel alleen de vraag: kan dit toeval zijn? Antwoord komt op slide 8.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Een onderzoek naar een maatregel opzetten
+- Zeggen of een verschil toeval kan zijn
+- Een conclusie schrijven die niet te sterk is
+
+</Stagger>
+
+<!--
+DOELEN (0:12 tot 0:13). Eén klik per doel. Ze komen na de ontdekking, anders verklap ik de schudtest.
+Doel 1: doel, meting en vergelijking (controle 1, begeleide inoefening en exit-ticket vraag 1). Doel 2: toeval (controle 2 en 3, exit-ticket vraag 2). Doel 3: wat een uitkomst wel en niet bewijst (controle 4, exit-ticket vraag 3).
+Waarom dit ertoe doet: bedrijven en scholen zeggen vaak dat een maatregel "werkt". Wie weet hoe je dat onderzoekt, ziet wanneer een bewijs sterk is en wanneer het alleen zo klinkt. Dat heb je ook nodig voor de eindopdracht (Q4.2): een standpunt met bewijs.
+-->
+
+---
+clicks: 3
+---
+
+# Een onderzoek heeft drie vragen
+
+<div class="dr">
+<div v-click="1" class="dr-rij"><b>Doel</b><span>Wat moet de maatregel tegenhouden?</span><i>dat leden hun locatie delen zonder erbij na te denken</i></div>
+<div v-click="2" class="dr-rij"><b>Meting</b><span>Welk getal laat zien of dat lukt?</span><i>hoeveel leerlingen D schrijven</i></div>
+<div v-click="3" class="dr-rij"><b>Vergelijking</b><span>Waarmee vergelijk je?</span><i>kaartje A (standaard aan) tegen kaartje B (standaard uit)</i></div>
+</div>
+
+<style>
+.dr { display: flex; flex-direction: column; gap: 14px; margin-top: 8px; }
+.dr-rij { display: grid; grid-template-columns: 190px 1fr; gap: 6px 22px; background: #EDE5D0; border-radius: var(--r-sm); padding: 14px 20px; align-items: baseline; }
+.dr-rij b { font-size: 30px; color: var(--c-forest); grid-row: span 2; }
+.dr-rij span { font-size: 21px; color: var(--c-moss); font-weight: 700; }
+.dr-rij i { font-size: 26px; font-style: normal; line-height: 1.2; }
+</style>
+
+<!--
+UITLEG stap 1 en VOORDOEN (0:13 tot 0:16). Eén nieuw idee: een onderzoek naar een maatregel heeft drie delen. Ik denk hardop, bij elke klik één deel. Vaste zinnen: "Wat moet het tegenhouden?" "Welk getal laat dat zien?" "Waarmee vergelijk ik?"
+Klik 1: "Ik wil weten of 'standaard uit' helpt. Wat moet het tegenhouden? Dat je zomaar je locatie deelt, zonder erbij na te denken. Dat is mijn doel, in één zin."
+Klik 2: "Welk getal laat zien of dat lukt? Hoeveel leerlingen er delen. Niet: hoe leuk ze de app vinden. Het getal moet over het doel gaan."
+Klik 3: "Waarmee vergelijk ik? Een getal alleen zegt niks. Twaalf van veertien delen: is dat veel? Ik vergelijk met een groep die de standaard anders kreeg. Daarom had iedereen een willekeurig kaartje."
+Wat er niet bij komt: onderzoeksontwerp in het algemeen, enquêtes, steekproeven (wel kort bij slide 10).
+Voor de volgende slide: "Een meting moet het doel meten, niet iets ernaast." Daar gaat controle 1 over.
+-->
+
+---
+clicks: 1
+---
+
+# Een wachtwoordmanager moet gehackte accounts tegengaan. Welke meting past?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Hoe vaak de app wordt gedownload', 'Hoeveel accounts er gehackt worden', 'Hoe mooi de app is', 'Hoe lang de wachtwoorden zijn']" :goed="1" />
+
+<!--
+CONTROLE 1 (0:16 tot 0:18), doel 1. Wisbordjes, tegelijk omhoog.
+Goed is B: het getal gaat over het doel. Wie A kiest, meet gebruik in plaats van het effect. Wie C kiest, meet smaak. Wie D kiest, meet iets ernaast (een tussenstap): lange wachtwoorden zijn wel nuttig, maar het doel is minder gehackte accounts; D kan een extra meting zijn.
+Minder dan 80% goed: slide 6 opnieuw, en vraag bij elk antwoord: "Gaat dit getal over het doel?"
+Vervolgvraag: "Waarmee zou je vergelijken?" (mensen zonder de app, of dezelfde mensen ervoor).
+-->
+
+---
+
+# Schud de kaartjes opnieuw
+
+<Schudden fase="schud" />
+
+<!--
+UITLEG stap 2 en VOORDOEN (0:18 tot 0:23). Bedien deze slide in het venster dat de klas ziet. Nieuw idee: toeval testen door te schudden.
+Ik denk hardop: "Stel dat de letter helemaal niets uitmaakt. Dan zijn die [aantal D samen] D's gewoon mensen die D schreven, ongeacht hun kaartje. Ik schud alle kaartjes opnieuw en verdeel ze willekeurig over A en B. Hoe groot is het verschil dan?"
+Knop "Schud 1 keer": de vakjes veranderen (gevuld is D). "Dit verschil was ... Ik schud nog een keer."
+Knop "10 keer", dan "100 keer". Het staafdiagram laat zien hoe vaak welk verschil voorkomt. De gele balken zijn "even groot of groter dan ons verschil".
+"Kijk: in [aantal] van de [totaal] keer was een willekeurig verdeeld verschil net zo groot als dat van ons. Is dat vaak of zelden?" Dan de conclusie, eerst door de klas: alleen "zelden" betekent: dit verschil komt waarschijnlijk niet door toeval.
+Wat de getallen betekenen: ik noem geen p-waarde. De klas ziet gewoon "hoe vaak". Heeft de klas O2.4 gehad, dan zeg ik: "Dit is de schudtest van O2.4: het deel van de rondes met een even groot verschil is de toevalskans." Anders gebruik ik dat woord niet.
+Achtergrond voor mijzelf: dit is een permutatietest. nakijken: de naam.
+Met de voorbeeldgetallen (12 van 14 tegen 5 van 14) is het verschil 50 procentpunten; in mijn controle was het in ongeveer 2% van de schudbeurten zo groot (python3, 20.000 keer). Met jullie eigen getallen kan dat heel anders zijn: dat is het punt.
+-->
+
+---
+clicks: 1
+---
+
+# Welk verschil is het minst waarschijnlijk toeval?
+
+Elke groep heeft 12 kaartjes. Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['8 van 12 tegen 7 van 12', '9 van 12 tegen 6 van 12', '11 van 12 tegen 3 van 12', '6 van 12 tegen 5 van 12']" :goed="2" />
+
+<!--
+CONTROLE 2 (0:23 tot 0:25), doel 2. Wisbordjes, tegelijk omhoog.
+Goed is C: 11 tegen 3 is een verschil van 67 procentpunten; bij schudden komt zo'n verschil in ongeveer 0,2% van de keren voor (python3). Het verschil bij B (25 procentpunten) komt bij 12 tegen 12 in ongeveer 40% van de schudbeurten voor, dus dat kan heel goed toeval zijn. A en D zijn nog kleiner.
+Wie A, B of D kiest, kijkt naar "er is een verschil" in plaats van naar hoe groot het is vergeleken met wat toeval doet. Vraag: "Welk verschil is het grootst? Zou je het ook zien als niets uitmaakt?"
+Minder dan 80% goed: op de schud-slide de getallen 9 en 6 intypen, 100 keer schudden en de gele balken tellen.
+-->
+
+---
+clicks: 1
+---
+
+# Waarom trokken jullie een willekeurig kaartje?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Zodat de groepen niet al van elkaar verschillen', 'Zodat niemand weet wat er gemeten wordt', 'Omdat het sneller is', 'Zodat A altijd wint']" :goed="0" />
+
+<!--
+CONTROLE 3 (0:25 tot 0:26), doel 2 en doel 1 (vergelijking). Wisbordjes, tegelijk omhoog.
+Goed is A. Als leerlingen zelf hadden gekozen of een kaartje hadden meegenomen, verschillen de groepen al voor de maatregel begint: wie zin heeft om te delen zou A pakken. Dan weet je niet of de standaard of de leerling het verschil maakte.
+Wie B kiest, haalt een andere reden erbij (blind testen): die is er soms ook, maar niet hier. Wie C kiest: het is niet sneller, het is eerlijker. Wie D kiest, haalt een vooroordeel erbij.
+Minder dan 80% goed: vraag: "Als alle sportieve leerlingen kaartje A hadden gekozen, wat weet je dan na afloop?"
+-->
+
+---
+clicks: 3
+---
+
+# Een programma meet k voor je
+
+```python {all|2|3-6|7-8}{lines:true}
+def kleinste_groep(leden, velden):
+    groepen = {}
+    for lid in leden:
+        sleutel = ""
+        for veld in velden:
+            sleutel = sleutel + str(lid[veld]) + " "
+        groepen[sleutel] = groepen.get(sleutel, 0) + 1
+    return min(groepen.values())
+```
+
+<!--
+UITLEG stap 3, deel 1 (0:26 tot 0:29). Eén nieuw idee: een meting kun je ook door een programma laten doen, en het programma is dan zelf de meting. De klas kent alle onderdelen (D1.14, D1.16, D1.17).
+Klik 1 (regel 2): een lege dictionary: voor elke groep een teller. Klik 2 (regel 3 tot 6): per lid maak ik een sleutel van de waarden in de gekozen velden, bijvoorbeeld "741 meisje ". Klik 3 (regel 7 en 8): ik tel die groep een op, en geef de kleinste groep terug.
+Vraag bij klik 2: "Welke zin van Q3.1 is dit?" (een groep is een stel rijen die precies hetzelfde zijn). En: "Wat gebeurt er als ik meer velden meegeef?" (meer kolommen, kleinere groepen, kleinere k).
+Voorspellen kan: zie de volgende slide.
+-->
+
+---
+clicks: 3
+---
+
+# Meer kolommen, kleinere k?
+
+<div class="kg">
+<div class="kg-lijst">
+<span v-for="(l, i) in [['741','v'],['741','v'],['741','m'],['742','v'],['742','m'],['742','m']]" :key="i"><b>{{ l[0] }}</b>{{ l[1] }}</span>
+</div>
+
+<Voorspel :rijen="[
+  { code: 'kleinste_groep(leden, [&quot;wijk&quot;])', uit: '3', bij: '' },
+  { code: 'kleinste_groep(leden, [&quot;geslacht&quot;])', uit: '3', bij: '' },
+  { code: 'kleinste_groep(leden, [&quot;wijk&quot;, &quot;geslacht&quot;])', uit: '1', bij: '' },
+]" :breed="660" />
+</div>
+
+<style>
+.kg-lijst { display: flex; gap: 10px; margin-top: 4px; }
+.kg-lijst span { display: flex; flex-direction: column; align-items: center; background: #EDE5D0; border-radius: var(--r-sm); padding: 6px 16px; font-size: 24px; line-height: 1.2; }
+.kg-lijst b { color: var(--c-forest); }
+.kg :deep(.vs-code) { font-size: 26px; }
+.kg :deep(.vs) { margin-top: 14px; gap: 10px; }
+.kg :deep(.vs-bij) { display: none; }
+</style>
+
+<!--
+UITLEG stap 3, deel 2 (0:29 tot 0:31). De lijst `leden` bestaat uit zes dictionaries met de sleutels wijk en geslacht (de zes vakjes bovenaan). Voorspel eerst, op het wisbordje, bij elke rij: wat komt eruit? Dan klikken.
+Klik 1: wijk alleen: 741 heeft drie leden, 742 heeft er drie. k = 3. Klik 2: geslacht alleen: v drie, m drie. k = 3. Klik 3: wijk en geslacht samen: (741, v) twee, (741, m) een, (742, v) een, (742, m) twee. k = 1.
+De les: twee kolommen, die ieder veilig lijken, kunnen samen iemand aanwijzen. Dat is het idee van Noor uit Q3.1, nu door een programma getoond.
+Controleer met python3: kleinste_groep op deze zes leden geeft 3, 3 en 1. De vraag "wat meet het programma?" komt terug bij controle 4.
+Voor het deck: de code staat op de slide als tekst; de leerlingen typen niets over.
+-->
+
+---
+clicks: 3
+---
+
+# Een conclusie heeft drie delen
+
+<div class="co">
+<div v-click="1" class="co-rij"><b>Uitkomst</b><span>k is 3 voor deze lijst</span></div>
+<div v-click="2" class="co-rij"><b>Bewijst wel</b><span>met deze kolommen is niemand precies te vinden</span></div>
+<div v-click="3" class="co-rij"><b>Bewijst niet</b><span>dat de lijst veilig is: meer gegevens of een groep met dezelfde bijzonderheid</span></div>
+</div>
+
+<style>
+.co { display: flex; flex-direction: column; gap: 14px; margin-top: 8px; }
+.co-rij { display: grid; grid-template-columns: 200px 1fr; gap: 22px; background: #EDE5D0; border-radius: var(--r-sm); padding: 16px 22px; align-items: baseline; }
+.co-rij b { font-size: 30px; color: var(--c-forest); }
+.co-rij span { font-size: 26px; line-height: 1.2; }
+</style>
+
+<!--
+UITLEG stap 3, deel 3 (0:31 tot 0:33). Eén nieuw idee: schrijf elke conclusie in drie delen. Het derde deel is het moeilijkst en het belangrijkst.
+Klik 1: de uitkomst, als getal. Klik 2: wat dat wel bewijst, in woorden die klein genoeg zijn. Klik 3: wat het niet bewijst. Mogelijke redenen om te noemen: te weinig gegevens, toeval, het gat van de maatregel (Q3.1), een andere oorzaak (het derde ding dat meebewoog), of: het meet iets naast het doel.
+Zeg ook: "Een voorbeeld of een model laat zien wat kan gebeuren; het is geen meting van hoe het echt gaat." Q4.1 leunt daarop. Heeft de klas O2.4 gehad: "niet aangetoond" is hetzelfde als "bewijst niet" bij een onderzoek zonder bewijs; het betekent niet "bewezen dat er niets is".
+Zeg erbij: "Hoe sterker het woord, hoe meer bewijs je nodig hebt. 'Veilig' is een sterk woord."
+-->
+
+---
+clicks: 1
+---
+
+# Welke conclusie is te sterk?
+
+Na k = 3. Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Met deze kolommen is niemand precies te vinden', 'Dit is één lijst, niet alle clubs', 'We weten niet wat iemand met extra gegevens kan', 'Daarom is de lijst veilig']" :goed="3" />
+
+<!--
+CONTROLE 4 (0:33 tot 0:34), doel 3. Wisbordjes, tegelijk omhoog.
+Goed is D: "veilig" is te sterk. A is precies wat k = 3 bewijst. B en C zijn eerlijke grenzen (wat het niet bewijst).
+Wie A, B of C kiest, leest de vraag verkeerd: er staat "te sterk". Lees hem voor en vraag: "Welke zin zegt meer dan het onderzoek heeft laten zien?"
+Minder dan 80% goed: slide 13 klik 2 en 3 nalopen met de vraag: "Welk woord is hier groter dan het bewijs?"
+-->
+
+---
+clicks: 3
+---
+
+# Samen: wordt het veiliger met een tweede stap?
+
+Een school zet de tweede stap bij het inloggen standaard aan voor alle leerlingen.
+
+<div class="bi">
+<div v-click="1" class="bi-rij"><b>Doel</b><span>minder gehackte leerlingaccounts</span></div>
+<div v-click="2" class="bi-rij"><b>Meting</b><span>aantal gehackte accounts per 100 leerlingen per kwartaal</span></div>
+<div v-click="3" class="bi-rij bi-nu"><b>Vergelijking</b><span>Schrijf op je wisbordje: waarmee vergelijk je?</span></div>
+</div>
+
+<style>
+.bi { display: flex; flex-direction: column; gap: 10px; margin-top: 10px; }
+.bi-rij { display: grid; grid-template-columns: 190px 1fr; gap: 18px; background: #EDE5D0; border-radius: var(--r-sm); padding: 12px 20px; font-size: 24px; align-items: baseline; }
+.bi-rij b { font-size: 26px; color: var(--c-forest); }
+.bi-nu { background: var(--c-sunflower); color: var(--c-ink); }
+</style>
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 5 (0:34 tot 0:39), doel 1. Werkblad opdracht 3. Ik doe, wij doen, jij doet.
+Ik doe (klik 1): het doel. Wij doen (klik 2): de meting; ik vraag eerst "welk getal?" en laat een tweetal het zeggen: aantal gehackte accounts per 100 leerlingen, in een kwartaal. Het gaat over het doel (controle 1). Jij doet (klik 3): de vergelijking, alleen, op het wisbordje, tegelijk omhoog.
+Goede antwoorden: "dezelfde school in het kwartaal ervoor", "een andere school zonder tweede stap", "de helft van de klassen zonder, de helft met, willekeurig verdeeld" (het sterkste). Geen vergelijking: "kijken of het lukt", "het aantal nu" (zonder iets om het mee te vergelijken).
+Vraag bij "het kwartaal ervoor": "Wat kan er in dat kwartaal anders zijn geweest?" (de toetsweek, een lek bij een andere dienst). Dat is geen fout, het is een zwakte voor de conclusie.
+Minder dan 80% goed: opdracht 3c klassikaal en het zelfstandig werken korter. Schrijf op het bord: "doel, meting, vergelijking" en vul samen een tweede voorbeeld in (een camera bij de fietsenstalling).
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Havo: opdracht 2 en 4
+- Vwo: opdracht 4 en 5a
+- Vwo: opdracht 5b is huiswerk
+- Opdracht 6 is huiswerk (Python)
+
+<Timer :minuten="7" />
+
+<!--
+ZELFSTANDIG WERKEN (0:39 tot 0:46). Alleen starten als controle 2 en 5 goed gingen. Anders eerst opdracht 3c klassikaal en korter zelfstandig werken.
+Havo: opdracht 2 (een onderzoek opzetten voor een eigen maatregel, 4 minuten) en opdracht 4 (een conclusie schrijven bij gegeven getallen, 3 minuten). Vwo: opdracht 4 (3 minuten) en opdracht 5a (de schudtest lezen, 4 minuten; 5b over de datalekmeldingen is huiswerk). Opdracht 6 (het programma op een nieuwe lijst) is huiswerk voor iedereen, ongeveer 15 minuten, met een computer.
+Ik loop eerst langs wie bij controle 2 of 4 twijfelde. Alleen werkblad en pen.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Doel, meting en vergelijking voor een nieuwe maatregel
+2. A: 9 van 12. B: 6 van 12. Wat zeg je?
+3. Eén zin: wat bewijst een uitkomst niet?
+4. Wat snap je nog niet?
+
+<!--
+EXIT-TICKET (0:46 tot 0:50). Briefje met naam, inleveren bij de deur. Volledige vragen: 1 "De school wil dat leerlingen minder wachtwoorden delen en geeft een les over wachtwoorden. Noem het doel, de meting en de vergelijking." 2 "Bij kaartje A deelden 9 van 12, bij kaartje B 6 van 12. Wat kun je zeggen?" 3 "Schrijf één zin die zegt wat een uitkomst niet bewijst." 4 "Wat snap je nog niet?"
+Antwoorden: 1 doel: minder wachtwoorden gedeeld; meting: hoeveel leerlingen zeggen dat ze het deden (of aantal gemelde gevallen); vergelijking: klassen zonder de les, of dezelfde klas ervoor. 2 het verschil is 25 procentpunten; bij 12 tegen 12 komt dat bij toeval vaak voor (ongeveer 40%); dus: dit bewijst niets, je hebt meer kaartjes nodig. 3 elke zin met een reële grens: toeval, te weinig leerlingen, een andere oorzaak, meet iets naast het doel. Vraag 4: wat ze nog niet snappen.
+Ik sorteer de briefjes na de les op vraag 2: dat is het lastigste idee.
+-->
+
+---
+layout: end
+---
+
+# Hoe verandert techniek wat we maken?
+
+Volgende les: kunst, muziek en games
+
+<!--
+AFSLUITING. Vooruitblik op Q4.1: tot nu toe ging het om privacy. De volgende les gaat over cultuur: techniek verandert wat mensen maken, wat ze zien en wat ze kiezen. Ook daar zijn "werkt dat?" en "bewijst dat iets?" de vragen. Ik beloof geen vast slot voor Q3.2 terug, behalve dat de eindopdracht (Q4.2) een standpunt met bewijs vraagt.
+-->

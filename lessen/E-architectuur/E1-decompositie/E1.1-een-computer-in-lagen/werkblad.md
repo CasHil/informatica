@@ -6,7 +6,7 @@ In dit blok gebruiken we drie woorden: **fysieke laag**, **logische laag** en **
 
 ## Opdracht 1: een stapel maken (samen met je buurman of buurvrouw)
 
-Knip de twaalf kaartjes uit de bijlage. Leg ze in een stapel. Onderaan ligt wat niets anders nodig heeft. Bovenaan ligt wat alles eronder nodig heeft. Je mag rijen maken.
+Je krijgt van je docent twaalf kaartjes (ze staan ook in de bijlage). Leg ze in een stapel. Onderaan ligt wat niets anders nodig heeft. Bovenaan ligt wat alles eronder nodig heeft. Je mag rijen maken.
 
 Schrijf op hoeveel rijen je hebt en waarom elk kaartje op zijn plek ligt.
 
@@ -65,7 +65,7 @@ Schrijf per situatie op welke laag verandert: fysiek, logisch of toepassing.
 | b. Je telefoon krijgt een nieuwe versie van Android. | |
 | c. Je stopt een extra geheugenkaart in je telefoon. | |
 | d. Je krijgt een nieuw scherm omdat het oude kapot is. | |
-| e. Je past in Word de lettergrootte aan. | |
+| e. Je installeert een nieuwe versie van Word. | |
 | f. Je installeert een nieuw stuurprogramma voor je muis. | |
 
 **g.** Kies één situatie. Welke lagen veranderen niet, en waarom is dat handig?

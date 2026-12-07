@@ -58,7 +58,7 @@ Kader: de opslag leest het liedje, de muziekapp vraagt om het liedje, het bestur
 
 ## Opdracht 4: kijk op je eigen computer (huiswerk)
 
-Open Taakbeheer (Windows: `Ctrl+Shift+Esc`), Activiteitenweergave (Mac) of de Taakbeheer van je Chromebook (`Zoeken+Esc`).
+Een proces is een programma dat draait. Open Taakbeheer (Windows: `Ctrl+Shift+Esc`), Activiteitenweergave (Mac) of de Taakbeheer van je Chromebook (`Zoeken+Esc`).
 
 **a.** Hoeveel programma's of processen staan er in de lijst?
 
@@ -74,7 +74,7 @@ Elke keer dat de processor van programma wisselt, kost dat **0,1 milliseconde** 
 
 **b.** Nu duurt een beurt 1 milliseconde. Welk percentage gaat nu verloren?
 
-**c.** Er zijn 10 programma's. Hoe lang moet het programma waar jij mee werkt wachten tussen twee van zijn beurten, als elke beurt 10 milliseconden duurt (wisselen meegeteld)? En als elke beurt 100 milliseconden duurt?
+**c.** Er zijn 10 programma's. Hoe lang moet het programma waar jij mee werkt wachten tussen twee van zijn beurten, als elke beurt 10 milliseconden duurt, plus 0,1 milliseconde wisselen? En als elke beurt 100 milliseconden duurt, plus 0,1 milliseconde wisselen?
 
 **d.** Wat is de afweging? Schrijf in twee zinnen waarom een besturingssysteem de beurt niet zo kort mogelijk maakt, en ook niet heel lang.
 

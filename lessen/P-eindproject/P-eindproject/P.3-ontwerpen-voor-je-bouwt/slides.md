@@ -1,0 +1,299 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "P.3 Ontwerpen voor je bouwt"
+info: Informatica havo/vwo, eindproject kern, les 3.
+layout: cover
+transition: fade
+---
+
+# Ontwerpen voor je bouwt
+
+Wat spreek je af voor je typt?
+
+<!--
+Les P.3, derde les van het eindproject. Vorige les: P.2 Eisen opstellen. Volgende les: P.4 Samenwerken: taken, planning en versiebeheer.
+Klaarleggen: wisbordjes en stiften, de eisenlijst van elke groep (mijlpaal 2), het werkblad (één per leerling, de bladen één per groep), A3-papier of grote vellen voor de schetsen en het lagenplaatje, exit-tickets.
+Het beoordelingsmodel staat in de antwoorden van P.1 onder "Beoordeling eindproject". Deze les is mijlpaal 3 (het ontwerp) en onderdeel 3 (ontwerp, 10 procent, samen).
+-->
+
+---
+clicks: 1
+---
+
+# Hoe bewaar je 14 spelers met naam en status?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Twee losse lijsten', 'Een lijst van dictionaries', 'Een dictionary met 28 sleutels', 'Een lange tekst']" :goed="1" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.16, D1.17 en C2.1: één kaart per ding, een stapel kaarten.
+Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken. Goed: B.
+Wie A kiest: de twee lijsten raken uit de pas zodra er één verschuift (D1.16). Wie C kiest, kan niet met een lus langs alle spelers. Wie D kiest, kan niet rekenen met een tekst.
+Brug: "Dit is de gegevens-stap van het ontwerp. Er komen er vandaag drie bij."
+-->
+
+---
+
+# Yara en Daan bouwen elk één functie
+
+Allebei werken los prima. Wat gebeurt er als je ze koppelt?
+
+Schrijf op: werkt, foutmelding of verkeerd antwoord.
+
+<!--
+ONTDEKKEN (0:03 tot 0:04). Noors programma. Yara heeft tel_komers geschreven, Daan genoeg_spelers. Ze hebben elkaars code nog niet gezien.
+Ik laat nog niets zien. Iedereen schrijft werkt, foutmelding of verkeerd antwoord op het wisbordje en steekt op. Ik tel hardop.
+Daarna slide 4: eerst voorspellen, dan klikken.
+-->
+
+---
+clicks: 3
+---
+
+# Twee goede functies, één foutmelding
+
+<Passen />
+
+<!--
+ONTDEKKEN (0:04 tot 0:10). Eén klik per stap, voor elke klik laat ik een leerling zeggen wat hij ziet.
+Klik 1: de functies worden gekoppeld. Yara geeft een tekst terug ("2 spelers komen"). Daan verwacht een getal. Vraag: "Wie heeft het fout gedaan?" Niemand: ze hebben het nooit afgesproken.
+Klik 2: de foutmelding. Lees hem samen: een tekst en een getal vergelijken kan niet.
+Klik 3: de kaart die ze vooraf hadden moeten maken: erin een lijst spelers, eruit een getal, met een voorbeeld. Yara past één regel aan.
+Nu heet het een ontwerp: afspreken hoe de delen passen voor je bouwt.
+Foutmelding: de tekst is hetzelfde in Python 3.11 en nieuwer. Oudere versies tonen dezelfde tekst, maar zonder de pijltjes onder de regel.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Voor je bouwt, spreek je af hoe de delen <Marker>passen</Marker>
+
+<!--
+ONTDEKKEN (0:10 tot 0:11). De ontdekking in één zin, net door de klas gezegd. Een ontwerp is geen plaatje voor de docent. Het is wat de bouwers elkaar beloven.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Een functiekaart schrijven waar een ander mee kan werken
+- Een schets maken die drie vragen beantwoordt
+- Je product indelen in de drie lagen
+
+</Stagger>
+
+<!--
+DOELEN (0:11 tot 0:12). Bewust na de ontdekking: de klas heeft net zelf gezien waarom een afspraak nodig is.
+Waarom dit ertoe doet: drie of vier mensen bouwen straks tegelijk aan één programma. Zonder ontwerp fout je op de plek waar hun werk samenkomt, en die plek zie je pas als alles klaar is.
+Eén zin over het project: dit is mijlpaal 3, het ontwerp. Het telt voor 10 procent van het cijfer, voor de hele groep.
+-->
+
+---
+clicks: 4
+---
+
+# Een functiekaart is een afspraak tussen bouwers
+
+<div style="margin-top: 14px">
+
+<div v-click="1" class="les-bijschrift" style="font-size: 26px; color: var(--c-ink)"><b>naam:</b> tel_komers</div>
+<div v-click="2" class="les-bijschrift" style="font-size: 26px; color: var(--c-ink)"><b>erin:</b> een lijst spelers</div>
+<div v-click="3" class="les-bijschrift" style="font-size: 26px; color: var(--c-ink)"><b>eruit:</b> een getal</div>
+<div v-click="4" class="les-bijschrift" style="font-size: 26px; color: var(--c-forest); font-weight: 700"><b>voorbeeld:</b> tel_komers(spelers) geeft 2</div>
+
+</div>
+
+<!--
+UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: de kaart uit D1.19 krijgt twee dingen erbij. "Eruit" zegt het soort (getal, tekst, lijst, niets). En er staat een voorbeeld met echte waarden bij.
+"Met deze kaart kan Daan zijn functie schrijven zonder Yara's code te lezen. En Yara weet wat ze moet teruggeven."
+Wat er bij een functie die alleen iets laat zien staat: eruit: niets, laat zien (D1.11).
+Daarna meteen CONTROLE 1.
+-->
+
+---
+clicks: 1
+---
+
+# Welke kaart kan Daan gebruiken zonder de code?
+
+<Keuze :opties="['tel_komers: telt de spelers', 'tel_komers: werkt goed', 'tel_komers(spelers) geeft een getal, bijvoorbeeld 2', 'tel_komers: erin spelers, eruit het aantal']" :goed="2" />
+
+<!--
+CONTROLE 1 (0:14 tot 0:16). Wisbordjes, tegelijk omhoog. Goed: C.
+C heeft de naam, wat erin gaat, het soort uitkomst en een voorbeeld. A en B vertellen wat de functie wil, niet hoe je hem gebruikt. D heeft erin en eruit, maar "het aantal" kan ook "2 spelers" zijn: er staat geen voorbeeld bij.
+Minder dan 80% goed: terug naar slide 4, klik 3, en laat de klas zeggen welk woord het verschil maakte (getal).
+-->
+
+---
+clicks: 3
+---
+
+# Drie vragen voor elk scherm
+
+<div class="schets">
+
+<div class="schets-scherm">
+<div>Training woensdag 17:00</div>
+<div v-click="1">1  Reactie invoeren</div>
+<div v-click="1">2  Lijst tonen</div>
+<div v-click="1">3  Stoppen</div>
+<div v-click="1">Kies 1, 2 of 3: <span v-click="2">2</span></div>
+<div v-click="2">Komen: 3 van 14</div>
+<div v-click="2">Te weinig: nog 5 spelers nodig.</div>
+<div v-click="3">Kies 1, 2 of 3: 7</div>
+<div v-click="3">Dat kan niet. Typ 1, 2 of 3.</div>
+</div>
+
+<div class="schets-vraag">
+<div v-click="1"><b>Wat kan ik hier doen?</b> Het menu zegt het.</div>
+<div v-click="2"><b>Wat gebeurt er nu?</b> Het scherm laat zien wat er gebeurd is.</div>
+<div v-click="3"><b>Wat als ik iets fout doe?</b> Het scherm zegt wat wel kan.</div>
+</div>
+
+</div>
+
+
+<style>
+.schets { display: grid; grid-template-columns: 430px 1fr; column-gap: 36px; align-items: start; margin-top: 8px; }
+.schets-scherm {
+  font-family: var(--f-mono);
+  font-size: 18px;
+  line-height: 1.5;
+  background: var(--c-forest);
+  color: var(--c-cream);
+  border-radius: var(--r-sm);
+  padding: 12px 18px;
+  min-height: 290px;
+}
+.schets-vraag { font-size: 22px; line-height: 1.3; }
+.schets-vraag > div { margin-bottom: 20px; }
+.schets-vraag b { color: var(--c-forest); }
+</style>
+
+<!--
+UITLEG stap 2 en VOORDOEN (0:16 tot 0:19). Eén nieuw idee: een schets is geen mooi plaatje. Hij laat zien wat de gebruiker ziet op één moment, en beantwoordt de drie vragen uit F1.1.
+Ik schets Noors scherm met de hand en denk hardop:
+Klik 1: "Wat kan ik hier doen? Het menu staat er: 1, 2 of 3."
+Klik 2: "Ik kies 2. Wat gebeurt er nu? Er staat hoeveel er komen en wat dat betekent: nog 5 nodig. Dat is het antwoord op Noors vraag."
+Klik 3: "En wat als ik 7 typ? Er staat niet alleen Fout. Er staat wat ik wel kan typen."
+Wat niet in de schets hoeft: kleuren, een logo. Dat staat in het ontwerp bij kan of nu niet.
+-->
+
+---
+clicks: 1
+---
+
+# Na het kiezen van 2 komt er niets. Welke vraag mist?
+
+<Keuze :opties="['Wat kan ik hier doen?', 'Wat gebeurt er nu?', 'Wat als ik iets fout doe?', 'Geen van de drie']" :goed="1" />
+
+<!--
+CONTROLE 2 (0:19 tot 0:21). Wisbordjes, tegelijk omhoog. Goed: B.
+De gebruiker kiest 2 en ziet geen reactie: hij weet niet of het gelukt is. Dat is "wat gebeurt er nu?".
+Wie A kiest: het menu stond er wel. Wie C kiest: hij deed niets fout. Wie D kiest: terug naar slide 9, klik 2.
+Minder dan 80% goed: nog een voorbeeld: na het invoeren van een naam komt geen bevestiging, welke vraag?
+-->
+
+---
+clicks: 4
+---
+
+# In welke laag zit wat van jouw product?
+
+<Productlagen />
+
+<!--
+UITLEG stap 3 en VOORDOEN (0:21 tot 0:25). Eén nieuw idee: dezelfde drie lagen als in E1.1, nu op ons eigen product. Voor ik klik vraag ik: "Waar staat het bestand spelers.txt?" Ze gokken.
+Klik 1: "Ons programma zit in de toepassingslaag: het menu, de functies, de lijst met spelers in het geheugen."
+Klik 2: "Eronder het besturingssysteem. Dat weet hoe bestanden werken. Ons programma weet dat niet."
+Klik 3: "De laptop zelf: geheugen, schijf, scherm."
+Klik 4: "Als de functie bewaar_lijst het bestand schrijft, praat ons programma niet met de schijf. Het vraagt het besturingssysteem, met open(). Dat stuurt de schijf aan. Het bestand staat uiteindelijk op de schijf, in de fysieke laag. Elke laag praat alleen met zijn buren."
+Wat dit ons helpt: als de gebruiker een andere laptop krijgt, veranderen de onderste lagen en blijft onze code hetzelfde. Als wij een functie toevoegen, verandert alleen de bovenste laag.
+-->
+
+---
+clicks: 1
+---
+
+# De groep voegt een functie toe. Welke laag verandert?
+
+<Keuze :opties="['De toepassingslaag', 'De logische laag', 'De fysieke laag', 'Alle drie']" :goed="0" />
+
+<!--
+CONTROLE 3 (0:25 tot 0:27). Wisbordjes, tegelijk omhoog. Goed: A.
+Een nieuwe functie is code van ons: dat is de toepassingslaag. Het besturingssysteem en de laptop veranderen niet.
+Wie B kiest, denkt dat Python bij het besturingssysteem hoort: Python is een programma dat ons programma uitvoert, in de toepassingslaag.
+Wie C of D kiest, ziet een verandering "in de computer" in plaats van "in onze code".
+Minder dan 80% goed: nog één: "Noor krijgt een nieuwe laptop met een ander besturingssysteem." (de onderste twee lagen veranderen, onze code blijft)
+-->
+
+---
+clicks: 1
+---
+
+# Schrijf een aanroep van de functie van de buren
+
+Eén functiekaart van je groep op papier. Ruil met de buurgroep.
+
+Wat typ je, en wat komt eruit? Schrijf het op je wisbordje.
+
+<Timer :minuten="5" />
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 4 (0:27 tot 0:32). Ik doe: de kaart van tel_komers, slide 7. Wij doen: samen de kaart van genoeg_spelers (erin: een getal en een minimum; eruit: waar of niet waar; voorbeeld: genoeg_spelers(8, 8) geeft True). Jij doet: elke groep schrijft op papier de kaart van één functie uit de eigen eisenlijst met een voorbeeld, en ruilt met de buurgroep.
+De buurgroep schrijft een aanroep op het wisbordje en wat eruit komt, zonder de schrijvers iets te vragen. Daarna kijken de schrijvers: klopt het? Een kaart waaruit niemand een aanroep kan maken, heeft geen goed voorbeeld.
+Alle bordjes tegelijk omhoog: CONTROLE 4. Goed: een aanroep met een argument van het goede soort en een uitkomst van het goede soort, passend bij de kaart.
+Minder dan 80% goed: de kaart van genoeg_spelers samen herschrijven met een voorbeeld.
+-->
+
+---
+
+# Maak het ontwerp: elk een eigen deel
+
+1. Gegevens: een kaart per ding, met voorbeeld
+2. Schets: twee belangrijke momenten
+3. Functiekaarten: minstens één per moet-eis
+4. Lagen: tekening van jullie product
+
+<Timer :minuten="13" />
+
+<!--
+ZELFSTANDIG WERKEN, in de groep (0:32 tot 0:45). Alleen starten als controle 2 tot en met 4 goed gingen. Werkblad blad 5 tot en met 9 (blad 9 is de controle in de laatste 4 minuten). Elk groepslid kiest een eigen onderdeel; de laatste 4 minuten wissel je en lees je elkaars werk: past mijn kaart bij jouw functie, past jouw schets bij mijn gegevens?
+Ik loop langs en kijk: heeft elke moet-eis een functie? Staat er bij elke kaart een voorbeeld? Klopt de eruit-kolom met wat de aanroeper nodig heeft?
+Wat niet af is, is huiswerk. De gegevens en de functiekaarten zijn het belangrijkst: zonder die twee gaat mijlpaal 3 niet door.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Eén functiekaart van je product, met voorbeeld
+2. Wat ziet de gebruiker na een foute invoer?
+3. Welke laag verandert bij een nieuwe laptop?
+
+<!--
+EXIT-TICKET (0:45 tot 0:49). Alleen, op een briefje, naam en groep erop, inleveren bij de deur. Antwoorden staan in de antwoorden.
+Ik leg de briefjes per groep naast elkaar: schrijven twee leerlingen van één groep een kaart die niet bij elkaar past, dan weet ik welke afspraak nog niet is gemaakt.
+-->
+
+---
+layout: end
+---
+
+# Eerst afspreken, dan typen
+
+Huiswerk: ontwerp afmaken
+
+<!--
+AFSLUITING (0:49 tot 0:50). Huiswerk: het ontwerp afmaken en inleveren. Het is mijlpaal 3. Ik lees het buiten de les en geef schriftelijke terugkoppeling.
+Volgende les P.4: taken verdelen en een plan maken; het ontwerp ligt op tafel.
+-->

@@ -1,0 +1,69 @@
+<script setup lang="ts">
+/**
+ * Het toestandsdiagram van het voetgangerslicht, in vijf klikken:
+ * 1 de vier toestanden, 2 wat het systeem in elke toestand doet (de acties),
+ * 3 de pijlen met hun gebeurtenis, 4 het beginpijltje, 5 wat er niet staat (de knop doet dan niets).
+ * Het beeld hangt alleen af van het kliknummer.
+ *
+ * Zet `clicks: 5` op de slide.
+ */
+import { computed } from 'vue'
+import { useSlideContext } from '@slidev/client'
+
+const { $clicks } = useSlideContext()
+const k = computed(() => $clicks.value ?? 0)
+
+const T = [
+  { naam: 'groen', actie: 'auto groen', x: 120, y: 90 },
+  { naam: 'oranje', actie: 'auto oranje', x: 390, y: 90 },
+  { naam: 'oversteken', actie: 'voetganger groen', x: 670, y: 90 },
+  { naam: 'herstel', actie: 'auto groen', x: 390, y: 250 },
+]
+const R = 74
+</script>
+
+<template>
+  <div class="dg">
+    <svg viewBox="0 0 800 330" class="dg-svg">
+      <defs>
+        <marker id="dg-pijl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+          <path d="M0 0 L10 5 L0 10 z" fill="#1B1F1C" />
+        </marker>
+      </defs>
+      <!-- pijlen -->
+      <g v-if="k >= 3" class="dg-pijlen">
+        <line x1="196" y1="90" x2="314" y2="90" marker-end="url(#dg-pijl)" />
+        <text x="255" y="76" class="dg-etiket">knop</text>
+        <line x1="466" y1="90" x2="594" y2="90" marker-end="url(#dg-pijl)" />
+        <text x="530" y="76" class="dg-etiket">na 2 s</text>
+        <path d="M 650 152 Q 600 240 466 250" marker-end="url(#dg-pijl)" />
+        <text x="612" y="228" class="dg-etiket">na 5 s</text>
+        <path d="M 314 250 Q 150 250 126 166" marker-end="url(#dg-pijl)" />
+        <text x="205" y="228" class="dg-etiket">na 4 s</text>
+      </g>
+      <g v-if="k >= 4" class="dg-pijlen">
+        <line x1="22" y1="34" x2="62" y2="58" marker-end="url(#dg-pijl)" />
+        <text x="8" y="22" class="dg-etiket" style="text-anchor: start">begin</text>
+      </g>
+      <!-- toestanden -->
+      <g v-for="t in T" :key="t.naam" class="dg-toestand">
+        <circle :cx="t.x" :cy="t.y" :r="R" />
+        <text :x="t.x" :y="t.y - (k >= 2 ? 10 : -7)" class="dg-naam">{{ t.naam }}</text>
+        <text v-if="k >= 2" :x="t.x" :y="t.y + 14" class="dg-actie">{{ t.actie.split(' ')[0] }}</text>
+        <text v-if="k >= 2" :x="t.x" :y="t.y + 33" class="dg-actie">{{ t.actie.split(' ')[1] }}</text>
+      </g>
+    </svg>
+    <p v-if="k >= 5" class="dg-tekst">Geen pijl voor de knop? Dan doet de knop niets en het systeem blijft waar het is.</p>
+  </div>
+</template>
+
+<style>
+.dg { margin-top: 0; }
+.dg-svg { width: 100%; height: auto; display: block; }
+.dg-toestand circle { fill: var(--c-sage); stroke: var(--c-forest); stroke-width: 3; }
+.dg-naam { text-anchor: middle; font-size: 22px; font-weight: 700; fill: var(--c-ink); }
+.dg-actie { text-anchor: middle; font-size: 17px; fill: var(--c-moss); font-weight: 700; }
+.dg-pijlen line, .dg-pijlen path { stroke: var(--c-ink); stroke-width: 3; fill: none; }
+.dg-etiket { text-anchor: middle; font-size: 20px; font-weight: 700; fill: var(--c-ink); }
+.dg-tekst { margin: 4px 0 0; font-size: var(--t-body); }
+</style>

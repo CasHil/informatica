@@ -7,7 +7,7 @@
 | **Eindtermen** | C4 (standaardrepresentaties van getallen gebruiken en aan elkaar relateren) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | C4.1 Tellen met twee cijfers |
 | **Volgende les** | C4.3 Negatieve getallen en kommagetallen |
 | **Voorkennis** | binair, bit, byte en de kaarten 8, 4, 2, 1 (C4.1), `//` en `%` (D1.4), een tekst als rij tekens met een index (D1.15, alleen opdracht 5c) |
@@ -114,7 +114,7 @@ Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 9 | Hoeveel is het teken E waard? | C (14) | 1, 2 | Terug naar slide 8, klik 2, klas telt hardop A tot F vanaf tien |
+| 1 | 9 | Hoeveel is het teken E waard? | B (14) | 1, 2 | Terug naar slide 8, klik 2, klas telt hardop A tot F vanaf tien |
 | 2 | 11 | Welke bits horen bij hex 3F? | A (00111111) | 1 | Nog één voorbeeld op het bord: A5 naar bits (1010 0101) |
 | 3 | 14 | Zet A5 om naar decimaal | B (165) | 2 | Terug naar slide 12, klik 1 tot en met 4 met A5 |
 | 4 | 16 | Zet 90 om naar hex (wisbordje, schrijven) | 5A | 2 | Samen nog eens `90 // 16` en `90 % 16` uitschrijven |
@@ -128,7 +128,7 @@ Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 
 Wat de foute antwoorden betekenen:
 
-- Moment 1, antwoord A (5): de leerling telt de letters (E is de vijfde) en begint bij A is 1. Antwoord B (13): de leerling begint een te vroeg met tellen. Antwoord D (15): E en F door elkaar.
+- Moment 1, antwoord A (5): de leerling telt de letters (E is de vijfde) en begint bij A is 1. Antwoord C (13): de leerling begint een te vroeg met tellen. Antwoord D (15): E en F door elkaar.
 - Moment 2, antwoord B (11110011): de groepjes staan in de verkeerde volgorde. Antwoord C (00011111): de leerling schrijft 3 als 0001 en vergeet de kaart van 2. Antwoord D (00110001): F is gelezen als 1.
 - Moment 3, antwoord A (105): de leerling zet 10 en 5 achter elkaar. De plek links is 16 keer, niet 10 keer. Antwoord C (15): de leerling telt A en 5 op. Antwoord D (255): de leerling denkt dat een teken met een letter altijd FF is.
 - Moment 4, antwoord A5: de tekens staan omgedraaid. Antwoord 90: er is niets omgezet. Antwoord "5 10": het getal 10 is niet naar één teken omgezet.

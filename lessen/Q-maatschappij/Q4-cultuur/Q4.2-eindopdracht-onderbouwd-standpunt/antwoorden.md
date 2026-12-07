@@ -1,0 +1,115 @@
+# Antwoorden Q4.2: Eindopdracht: een onderbouwd standpunt
+
+Bronnen: de AVG is Verordening (EU) 2016/679, van toepassing sinds 25 mei 2018 (nakijken: ik kon de bron niet openen; zie ook F3.2). De rest van het voorbeeld hieronder (het Berkenlaan College, de enquête van 2025, alle getallen) is verzonnen om het schrijven te oefenen en bewijst niets over gamen.
+
+## Antwoorden bij de wisbordvragen
+
+| Moment | Goed | Waarom |
+| --- | --- | --- |
+| Voorkennis (slide 2) | C | Een conclusie heeft drie delen: de uitkomst, wat het wel bewijst en wat het niet bewijst (Q3.2) |
+| Controle 1 (slide 8) | B | Zonder tegenargument en weerwoord is het standpunt onaf |
+| Controle 2 (slide 9) | D | De AVG geldt sinds 25 mei 2018 in de hele EU, met bron: dat kan een lezer nakijken |
+| Controle 3 (slide 13) | B | Stellig zonder reden: niveau 1 |
+
+## Bij de slide met A en B (slide 4)
+
+B heeft vijf dingen die A niet heeft, in deze volgorde: een standpunt, een argument met een feit (1 op 5 spelers, enquête 2025), een tegenargument ("sommigen zeggen: het is verslavend"), een weerwoord (een pauze is begrensd) en een maatregel of voorwaarde. Een goed antwoord van een leerling noemt minstens de reden en het feit; het tegenargument komt vaak pas bij de labels.
+
+## Het volledige beoordelingsmodel
+
+Punten per onderdeel = weging x niveau : 3. Niveau 0 is "ontbreekt". Havo en vwo gebruiken dezelfde rubric; de aantallen verschillen.
+
+| Onderdeel (weging) | Niveau 0 | Niveau 1 | Niveau 2 | Niveau 3 |
+| --- | --- | --- | --- | --- |
+| 1 Standpunt en kernvraag (10) | Geen standpunt | Voor of tegen, zonder kernvraag, of een kernvraag die zich niet laat beantwoorden | Voor of tegen en een kernvraag die past bij de stelling | Een scherpe kernvraag waar het standpunt een antwoord op is; de stelling is eerlijk herhaald |
+| 2 Argumenten per invalshoek (25) | Geen argumenten | Beweringen zonder reden, of minder dan het aantal van de route (havo drie, vwo vier), of een invalshoek is alleen een naam boven een algemene mening | Elk argument heeft een reden ("want" of "dus"), het aantal klopt, de invalshoeken verschillen, en elk argument gebruikt de vraag van zijn invalshoek (zie onder de tabel) | Bewering, reden en feit per argument; de vraag van de invalshoek is helemaal beantwoord; de invalshoeken laten echt iets anders zien (niet vier keer hetzelfde) |
+| 3 Feiten en bronnen (20) | Geen feiten | Feiten zonder bron of jaar | Bron en jaar bij de meeste feiten; geen verzonnen bron | Elk feit is na te kijken; wat onzeker is staat als "nakijken:"; mening en feit zijn gescheiden |
+| 4 Tegenargument en weerwoord (15) | Ontbreekt | Een tegenargument zonder weerwoord, of een stroman | Een eerlijk tegenargument met een weerwoord met reden | Het sterkste tegenargument, serieus genomen, met weerwoord met reden of feit (vwo: met feit); wat klopt wordt toegegeven |
+| 5 Voorwaarde of maatregel (10) | Ontbreekt | "Er moet iets gebeuren" | Een maatregel met soort (technisch, juridisch, sociaal) en wat hij tegenhoudt | Ook het gat; vwo: een onderzoeksplan met doel, meting en vergelijking |
+| 6 Conclusie met zekerheid (10) | Ontbreekt | Alleen een conclusie, of "ik ben er zeker van" zonder reden | Conclusie en wat het wel bewijst, met een reden voor de zekerheid | Ook wat het niet bewijst; vwo: wat hij nog zou willen weten |
+| 7 Taal, opbouw en logboek (10) | Niets ingeleverd | Vijf delen, maar warrig, of het logboek ontbreekt | De vijf delen zijn te volgen; het logboek is ingevuld | De lezer kan de lijn volgen, zinnen zijn zijn eigen, het logboek klopt |
+
+**De vraag per invalshoek bij onderdeel 2** (de woorden van Q1 tot en met Q4):
+
+| Invalshoek | Niveau 2: het argument gebruikt | Niveau 3: het argument is af |
+| --- | --- | --- |
+| Maatschappij (Q1) | een benoemde groep die wint of verliest | een keten met "dus" tot een vervolgeffect (ook voor wie de techniek niet gebruikt); of een voorspelling met label (zeker, waarschijnlijk, mogelijk), aanname en signaal (Q1.4) |
+| Recht (Q2) | wat mag (toestemming, licentie) of wie schade zou moeten betalen | de vragen echt toegepast: bij toestemming van wie en onder welke voorwaarde; bij schade de vier vragen (wat ging mis, te verwijten, schade, komt die hierdoor) |
+| Privacy (Q3) | welk gegeven en welke maatregel | maatregel met soort, wat hij tegenhoudt en het gat |
+| Cultuur (Q4) | wat erbij komt of verdwijnt | wat erbij komt, wat verdwijnt én voor wie |
+
+Een argument zonder deze vraag ("recht: dat is gewoon niet eerlijk") blijft op niveau 1, ook met een reden. De rubric vraagt niet dat een leerling de vorm van een eerdere les letterlijk gebruikt, wel dat zijn argument die vraag beantwoordt.
+
+Cijfer = 1 + 9 x (totaal aantal punten : 100), afgerond op één decimaal.
+
+| Alle onderdelen op niveau | Punten | Cijfer |
+| --- | --- | --- |
+| 0 | 0 | 1,0 |
+| 1 | 33,3 | 4,0 |
+| 2 | 66,7 | 7,0 |
+| 3 | 100 | 10,0 |
+
+Een rekenvoorbeeld: niveaus 2, 3, 2, 1, 2, 2, 3 geven 10 x 2 : 3 = 6,7; 25 x 3 : 3 = 25; 20 x 2 : 3 = 13,3; 15 x 1 : 3 = 5; 10 x 2 : 3 = 6,7; 10 x 2 : 3 = 6,7; 10 x 3 : 3 = 10; samen 73,4 punten; cijfer 1 + 9 x 0,734 = 7,6. De grens voor een 5,5 ligt bij 50 punten (1 + 9 x 0,5 = 5,5).
+
+Het model is niet de norm: het PTA van de school bepaalt weging, verplichte onderdelen en of het cijfer formatief of summatief is.
+
+## Een uitgewerkt standpunt (havo-niveau, rond de 300 woorden)
+
+Stelling: "In de pauze mag je op school niet gamen." Alle gegevens zijn verzonnen; achter elk echt feit zou je een echte bron met jaar zetten.
+
+**1 Standpunt en kernvraag.** Ik ben tegen een verbod. De vraag is: lost een verbod op wat het wil oplossen, en wie draagt de kosten? Ik vind dat gamen in de pauze mag omdat een verbod meer schade doet dan het voorkomt.
+
+**2 Argumenten.**
+
+- Maatschappij (wie verliest, keten met "dus"): een verbod treft leerlingen die thuis geen computer hebben, want zij spelen alleen in de pauze met vrienden; dus verdwijnt hun enige speeltijd, dus missen zij ook het contact met vrienden dat daaruit komt (vervolgeffect, niveau 3). Feit: op het Berkenlaan College is dat 1 op 5 spelers (enquête 2025, verzonnen).
+- Recht (wat mag): een school mag regels voor de pauze stellen, maar leerlingen spelen op hun eigen telefoon; de regel moet in het reglement staan en iedereen moet hem kunnen kennen. Wie een telefoon afpakt zonder dat de regel dat zegt, riskeert schade aan het toestel te moeten vergoeden (aansprakelijkheid, Q2.2). Feit: nakijken: wat staat er in het schoolreglement en wie mag het wijzigen (bron en jaar zoeken).
+- Cultuur (wat komt erbij, wat verdwijnt, voor wie): gamen is voor veel jongeren een gedeelde bezigheid, net als muziek delen; een verbod laat een gezamenlijke bezigheid verdwijnen voor de leerlingen die samen spelen. Feit: nakijken: een onderzoek naar de plek van games in vrije tijd van jongeren (bron en jaar zoeken).
+
+**3 Tegenargument en weerwoord.** Sommigen zeggen: gamen is verslavend en leidt af. Dat is een serieus punt, want sommige spelers verliezen de tijd uit het oog. Maar een pauze is begrensd (twintig minuten), en verslaving gaat over uren thuis; een verbod in de pauze raakt die uren niet.
+
+**4 Voorwaarde of maatregel.** In plaats van een verbod: een sociale maatregel (afspraken in de klas over tijd en plek) en een technische (de schoolwifi niet voor games blokkeren, maar wel een tijdslimiet in de pauze). Dat houdt urenlang spelen tegen. Het gat: leerlingen kunnen mobiel internet gebruiken, dus de maatregel werkt alleen als de klas hem steunt.
+
+**5 Conclusie met zekerheid.** Ik concludeer dat een verbod meer kost dan oplevert. Dat bewijst wel dat ten minste een op de vijf spelers op dit voorbeeldcollege er geen alternatief voor heeft; het bewijst niet dat gamen goed is voor leerlingen of dat een verbod nooit werkt. Ik ben redelijk zeker, omdat één enquête op één school staat en niet voor alle scholen geldt.
+
+Wat een vwo-versie meer heeft: een vierde argument (privacy: welk gegeven de school over wie wat speelt zou moeten verzamelen om het verbod te handhaven, welke maatregel dat beperkt en wat het gat is) en bij het maatschappij-argument een signaal (het aantal leerlingen dat in de pauze nog samen speelt, na een half jaar), een weerwoord met een feit, en een onderzoeksplan bij de maatregel: doel (minder uren), meting (aantal minuten in de pauze, twee maanden voor en na), vergelijking (een klas zonder maatregel). In de conclusie komt erbij: "dit wil ik nog weten: gebeurt het gamen dan thuis meer?".
+
+## Checklist voor aftekenen
+
+**Mijlpaal 2** (ongeveer 30 seconden per leerling, tijdens schrijven 1): staat er per invalshoek een feit met een bron (wat, waar) en een jaar? Is wat onzeker is gemarkeerd als "nakijken:"? Is er iets verzonnen dat als echt wordt gepresenteerd? Een vraag: "Waar vond je dit en kan een ander het ook vinden?"
+
+**Mijlpaal 3** (bij het inleveren): staan alle vijf delen erin met minstens één zin? Is het aantal argumenten gehaald (havo drie, vwo vier)? Is het logboek begonnen? Een leerling die niet af is, schrijft thuis door; zijn mijlpaal 3 wordt dan bij het inleveren aangevuld.
+
+## Eigen werk en AI-hulp
+
+Drie regels voor iedereen:
+
+1. Het standpunt en de zinnen zijn van de leerling.
+2. Hulp noteert hij in het logboek (wie of wat hielp, wat is overgenomen).
+3. Wie een zin niet kan uitleggen krijgt eerst een gesprek en nog geen cijfer voor dat onderdeel.
+
+Mijn keuze over AI-hulp, ik kies vóór de les één van twee (en zeg dat bij slide 11):
+
+- **Optie A: geen AI voor het schrijven.** AI mag niet om zinnen vragen; je mag het wel gebruiken om een bron te zoeken, mits je de bron zelf opent en nakijkt. Dat wordt genoteerd in het logboek.
+- **Optie B: AI als sparringpartner.** Je mag een standpunt laten tegenspreken (om een tegenargument te vinden) en een zin laten nakijken op taal. De argumenten, de feiten en de conclusie komen van jou. Elke vraag aan het programma staat in het logboek.
+
+Waarom: de rubric beoordeelt wat de leerling kan uitleggen en nakijken, niet hoeveel tekst er staat. Een logboek met onderbouwde hulp is minder erg dan verzwegen hulp.
+
+## Handleiding voor het gesprek (2 tot 3 minuten per leerling)
+
+1. "Lees je tweede argument voor en leg het in eigen woorden uit."
+2. "Waar kan ik het feit nakijken?" (De leerling laat bron en jaar zien.)
+3. "Wat is het sterkste tegenargument dat je niet hebt opgenomen?"
+4. "Welke zin heb je met hulp geschreven en hoe zou je hem nu anders zeggen?"
+
+Beslissing: kan de leerling 1 en 2 goed uitleggen, dan is het zijn werk. Lukt dat niet, dan krijgt hij een korte herkansing van het onderdeel (een nieuw argument uit zijn dossier schrijven), met het niveau dat de nieuwe versie waard is. Het gesprek is een middel om zeker te zijn, geen straf. Ik schrijf kort op wat is besproken.
+
+## Antwoorden bij het exit-ticket
+
+1. De vijf delen: standpunt (met kernvraag), argumenten (per invalshoek), tegenargument met weerwoord, voorwaarde of maatregel, conclusie met zekerheid.
+2. Een feit heeft een getal, een bron en een jaar, bijvoorbeeld: "In 2023 gamede 80 procent van de jongeren wekelijks (bron: nakijken: een onderzoek uit 2023)." De leerling mag "nakijken:" gebruiken als hij het echte getal niet weet; het getal in het voorbeeld is verzonnen.
+3. Een tegenargument noem je eerlijk, je antwoordt met een reden of een feit, of je geeft toe wat klopt en zegt wat je daarom aanpast.
+4. Open: geen goed of fout. Noteer voor mijn eigen lesplan wat vaak terugkomt.
+
+## Tijd, route en huiswerk
+
+Havo: voor deel 1 tot en met 3 ongeveer 11 minuten (standpunt 1, drie argumenten 6, tegenargument 3, zoeken 1); vwo: vier argumenten (anderhalve minuut per argument) en een feit bij het weerwoord. Schrijven 2: havo 9 minuten (voorwaarde 3, conclusie 3, logboek 2, overgang 1), vwo 9 minuten (voorwaarde met plan 4, conclusie 2, logboek 2, overgang 1). Huiswerk: ongeveer 20 minuten (havo) of 30 minuten (vwo).

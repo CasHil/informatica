@@ -51,7 +51,7 @@ Een bedrijf heeft een goede reden nodig. Zet erbij welke: **toestemming**, **een
 
 ...........................................................................................
 
-**b.** Schrijf wat Noor vraagt. Noem de kopie en minstens vier vragen (gebruik de vragen van de slide):
+**b.** Schrijf wat Noor vraagt. Noem de kopie en minstens drie van de vier vragen (gebruik de vragen van de slide):
 
 ...........................................................................................
 
@@ -61,7 +61,7 @@ Een bedrijf heeft een goede reden nodig. Zet erbij welke: **toestemming**, **een
 
 ...........................................................................................
 
-**d.** Het bedrijf antwoordt na twee maanden niet. Wat kan Noor nu doen?
+**d.** Het bedrijf heeft na ruim een maand nog niet geantwoord en ook niets gemeld. Wat kan Noor nu doen?
 
 ...........................................................................................
 
@@ -79,7 +79,7 @@ Noor vraagt Zonnebloem ook om haar gegevens te wissen (recht op vergetelheid). Z
 
 ...........................................................................................
 
-**c.** Noem een situatie waarin je het recht op vergetelheid niet kunt gebruiken, ook al wil je dat.
+**c.** (huiswerk) Noem een situatie waarin je het recht op vergetelheid niet kunt gebruiken, ook al wil je dat.
 
 ...........................................................................................
 
@@ -87,4 +87,4 @@ Noor vraagt Zonnebloem ook om haar gegevens te wissen (recht op vergetelheid). Z
 
 Kies een app of site die je gebruikt. Zoek de privacyverklaring. Zoek drie dingen: **wie** is verantwoordelijk, **welke redenen** (grondslagen) noemt de dienst, en **hoe** vraag je inzage? Schrijf het in je schrift. Schrijf er ook bij of je het verhaal duidelijk vond.
 
-Samenvatting toestemming (voor wie de slide miste): toestemming moet vrij zijn, duidelijk (je zet zelf het vinkje, en je weet waarvoor), en terug te nemen. Voor online diensten onder de 16 geeft een ouder toestemming.
+Samenvatting toestemming (voor wie de slide miste): toestemming moet vrij zijn, duidelijk (je zet zelf het vinkje, en je weet waarvoor), en terug te nemen. Onder de 16 geeft bij online diensten een ouder toestemming, als toestemming de reden is.

@@ -1,0 +1,320 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "G2.1 Wat is rekenen? De Turingmachine"
+info: Informatica havo/vwo, keuzethema G Algoritmiek, berekenbaarheid en logica, subdomein G2 Berekenbaarheid.
+layout: cover
+transition: fade
+---
+
+# Wat is rekenen?
+
+De Turingmachine
+
+<!--
+Les G2.1. Vorige les: goed genoeg, heuristieken (G1.5; vwo daarna G1.6). Volgende les: een Turingmachine programmeren (G2.2).
+Klaarleggen: werkblad G2.1 (één per leerling, met de regelkaart en de strook van opdracht 0), wisbordjes en stiften, briefjes voor het exit-ticket.
+Slide 3 en 4 horen bij elkaar: slide 3 is de opdracht, slide 4 laat de uitkomst zien.
+-->
+
+---
+clicks: 1
+---
+
+# Begin in q0. Lees a, b, a. Waar eindig je?
+
+| | a | b |
+| --- | --- | --- |
+| q0 | q1 | q0 |
+| q1 | q0 | q1 |
+
+<Keuze :opties="['q1', 'q0', 'q2', 'Vast: er is geen pijl']" :goed="1" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit B3.1 tot en met B3.4: een overgangstabel lezen.
+Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna klikken.
+Goed: B. q0 leest a naar q1, q1 leest b naar q1, q1 leest a naar q0. Wie A kiest, stopt na twee symbolen. Wie C kiest, verzint een toestand die er niet is. Wie D kiest, ziet een pijl over het hoofd.
+Mondeling erachteraan: "Wat kan zo'n automaat niet?" Verwacht: opschrijven, terug lopen, tellen tot een grens (B3.5 voor vwo). Dat is de brug: vandaag een machine die wel mag schrijven en twee kanten op mag.
+-->
+
+---
+
+<script setup>
+const regels = ['q0 1 1 → q0', 'q0 + 1 → q1', 'q1 1 1 → q1', 'q1 _ _ ← q2', 'q2 1 _ → stop']
+</script>
+
+# Jij bent een machine zonder verstand
+
+Strook: 111+11. Begin links, in q0. Doe precies wat de kaart zegt.
+
+<Turingmachine tabel :regels="regels" />
+
+<!--
+ONTDEKKEN (0:03 tot 0:07). Tweetallen: één is de machine, de ander controleert. Wissel na de eerste helft.
+Op het werkblad staan dezelfde regelkaart en de strook (opdracht 0). De machine zet een vinger op het eerste vakje. Elke stap: in welke toestand ben ik? Wat staat onder mijn vinger? Zoek die rij op de kaart en doe wat er staat: schrijf, schuif één vakje, nieuwe toestand.
+Ik doe de eerste stap voor als procedure, zonder te zeggen waar het om gaat: "q0, ik zie een 1. Rij 1: schrijf 1, ga naar rechts, blijf in q0." Meer niet. `_` is een leeg vakje, `→` is naar rechts, `←` naar links. De machine stopt als hij in `stop` komt.
+Niet verklappen dat het optellen is. Loop rond en kijk of ze de toestand bijhouden. Een tweetal dat klaar is, doet het nog een keer met 11+1.
+-->
+
+---
+clicks: 8
+---
+
+# Klopt jouw strook?
+
+<Turingmachine band="111+11" :regels="['q0 1 1 → q0', 'q0 + 1 → q1', 'q1 1 1 → q1', 'q1 _ _ ← q2', 'q2 1 _ → stop']" />
+
+<!--
+ONTDEKKEN (0:07 tot 0:10). Eerst vraag ik: "Wat staat er op jullie strook? Wat heeft de machine gedaan?" Iedereen schrijft het op het wisbordje: 11111. Pas daarna klik ik door en laat de klas controleren of hun strook hetzelfde doet: acht stappen.
+Dan de vraag: "Wat heeft de machine uitgerekend?" Verwacht: 3 + 2 = 5. Vraag door: "Wist de machine dat het om optellen ging?" Nee. Er staan geen getallen en geen plus-som in de regels, alleen symbolen.
+Let op: de laatste stap wist een 1: de plus werd een 1 en daardoor was er één te veel. Vraag: "Waarom die laatste stap?" (3 + 2 is 5, niet 6).
+-->
+
+---
+clicks: 1
+---
+
+# Wat komt eruit bij 11+1?
+
+Voorspel eerst, zonder de machine uit te voeren.
+
+<Keuze :opties="['11+1', '1', '111', '1111']" :goed="2" />
+
+<!--
+ONTDEKKEN (0:10 tot 0:11). Voorspelling, geen controle van begrip. Wisbordjes. De klas weet nu hoe de machine werkt; hoe zeker zijn ze?
+Goed: C. 2 + 1 = 3. Wie D kiest, laat de plus een 1 worden en vergeet de laatste 1 te wissen: laat dat later zien op slide 11. Wie A kiest, denkt dat de machine niets doet. Wie B ziet het getal 1, "het eerste getal".
+Ik voer het niet uit: dat doen we straks stap voor stap (slide 11).
+-->
+
+---
+layout: statement
+---
+
+# Hij begrijpt niets. Toch rekent hij.
+
+<!--
+ONTDEKKEN (0:11). De kern in twee zinnen. De machine heeft geen getallen, geen optellen, geen idee. Alleen: kijk, schrijf, schuif, nieuwe toestand. En toch kwam er een som uit.
+Laat even stil. Vraag niets. De naam komt op slide 8.
+Als een leerling vraagt "maar wie heeft die regels bedacht?": "Een mens. Dat is het programmeren; dat doen we in de volgende les."
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Een machine uitvoeren en elke stap noteren
+- De onderdelen noemen en een regel lezen
+- Dezelfde som op drie niveaus beschrijven
+
+</Stagger>
+
+<!--
+DOELEN (0:12 tot 0:13). De doelen komen bewust na het spel: jullie hebben de machine zelf al gebruikt.
+Waarom dit ertoe doet: dit is de kleinste computer die er bestaat. Alles wat je programma's doen, kan zo'n machine ook, alleen veel trager. Wie dit begrijpt, weet wat "rekenen" in de kern is, en kan straks vragen wat een computer niet kan.
+Doel 1 wordt gecontroleerd bij controle 2 en 5 en in het exit-ticket (vraag 1). Doel 2 bij controle 1 en 3 en in vraag 2. Doel 3 bij controle 4 en in vraag 3.
+-->
+
+---
+clicks: 4
+---
+
+# Een Turingmachine heeft vier onderdelen
+
+<Onderdelen />
+
+<!--
+UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: de vier onderdelen, met namen. Elk onderdeel kennen ze al uit het spel.
+Eerst vraag ik per klik: "Wat noemden jullie dit in het spel?" (de strook, je vinger, de naam die je onthield, de kaart).
+Klik 1: band. "Een rij vakjes, aan twee kanten zonder einde." Klik 2: kop. "Staat op één vakje, leest, schrijft, stapt één vakje." Klik 3: toestand. "Een naam. Dat is alles wat de machine zelf onthoudt." Klik 4: regels. "Bij elke toestand en elk symbool één regel."
+Verbind met B3: "Een automaat had alleen toestanden. Nu komt er een band bij die je mag beschrijven, en een kop die twee kanten op kan."
+Wat ik bewust nog niet laat zien: waarom je meerdere toestanden nodig hebt (dat is de volgende les), en een machine met meer dan twee symbolen.
+-->
+
+---
+clicks: 6
+---
+
+# Elke regel heeft vijf delen
+
+<RegelLezen />
+
+<!--
+UITLEG stap 2 (0:16 tot 0:18). Eén nieuw idee: de notatie van een regel, `q1 1 1 → q1`. Eerst voorspellen per klik: "Wat komt er nu?"
+Klik 1: "Eerst de toestand waarin ik zit." Klik 2: "Wat leest de kop?" Klik 3: "Wat schrijft hij? Soms hetzelfde als hij las." Klik 4: "Rechts of links." Klik 5: "En de nieuwe toestand." Klik 6: ik lees de hele regel als zin voor.
+Zeg erbij: `_` is een leeg vakje en kan ook gelezen en geschreven worden. `stop` is de eindtoestand: daar is de machine klaar. Dit is dezelfde notatie als in de volgende les.
+-->
+
+---
+clicks: 1
+---
+
+<script setup>
+const regels = ['q0 1 1 → q0', 'q0 + 1 → q1', 'q1 1 1 → q1', 'q1 _ _ ← q2', 'q2 1 _ → stop']
+</script>
+
+# In q1 leest de kop een 1. Wat nu?
+
+<Turingmachine tabel :regels="regels" />
+
+<Keuze :opties="['Schrijf 1, ga naar links, ga naar q2', 'Schrijf een leeg vakje, ga naar stop', 'Hij loopt vast', 'Schrijf 1, ga naar rechts, blijf in q1']" :goed="3" />
+
+<!--
+CONTROLE 1 (0:18 tot 0:19), doel 2. Wisbordjes, tegelijk omhoog, dan klikken.
+Goed: D. Rij 3 van de kaart: q1 1 1 → q1.
+Wie A kiest, leest de regel voor q1 en een leeg vakje. Wie B kiest, leest de regel voor q2. Wie C kiest, ziet de regel niet: vraag "welke rij heeft q1 in de eerste kolom en 1 in de tweede?"
+Minder dan 80% goed: slide 9 terug en één regel hardop lezen, kolom voor kolom.
+-->
+
+---
+clicks: 6
+---
+
+# Ik doe 11+1 en noteer elke stap
+
+<Turingmachine spoor band="11+1" :regels="['q0 1 1 → q0', 'q0 + 1 → q1', 'q1 1 1 → q1', 'q1 _ _ ← q2', 'q2 1 _ → stop']" />
+
+<!--
+VOORDOEN (0:19 tot 0:23). Eén klik per stap. Ik doe de spoortabel, zoals bij een programma in D1: één rij per stap. De regels staan op het werkblad bij opdracht 0. Drie vragen per stap: in welke toestand ben ik? Wat leest de kop? Welke rij hoort daarbij?
+Klik 0: "Ik doe 11+1. Ik schrijf elke stap in een spoortabel: toestand, wat de kop las, wat hij schreef, welke kant op, nieuwe toestand en hoe de band eruit ziet."
+Klik 1: "q0, ik zie een 1. Rij 1: schrijf een 1, ga rechts, blijf in q0. De band blijft 11+1."
+Klik 2: "Weer q0 en weer een 1. Zelfde regel."
+Klik 3: "q0 en nu een plus. Rij 2: schrijf een 1 op de plaats van de plus, ga rechts, naar q1. De band is nu 1111: de plus is weg."
+Klik 4: "q1 en een 1: lopen. Rij 3."
+Klik 5: "q1 en een leeg vakje: het getal is op. Niets schrijven, één naar links, naar q2."
+Klik 6: "q2 en een 1: schrijf een leeg vakje, dus ik wis die 1. Ik ga naar stop. Op de band staat 111. Zes stappen, 2 + 1 = 3."
+Zeg: "Ik hoefde nergens te weten dat het optellen was."
+-->
+
+---
+clicks: 1
+---
+
+# Strook 1+1. Wat staat er na twee stappen?
+
+<Keuze :opties="['Band 1+1, toestand q0', 'Band 111, toestand q1', 'Band 111, toestand q0', 'Band 11, toestand q2']" :goed="1" />
+
+<!--
+CONTROLE 2 (0:23 tot 0:24), doel 1. Wisbordjes, dan klikken.
+Goed: B. Stap 1: q0 leest 1, blijft q0. Stap 2: q0 leest +, schrijft 1, gaat naar q1. De band is 111.
+Wie A kiest, ziet het schrijven over het hoofd (de plus is nu een 1). Wie C kiest, vergeet de nieuwe toestand te veranderen. Wie D kiest, springt te ver (q2 komt pas na het lege vakje).
+Minder dan 80% goed: slide 11 terug en deze strook op het bord, stap voor stap, met de spoortabel.
+-->
+
+---
+clicks: 3
+---
+
+# Soms past er geen regel
+
+<Turingmachine band="111" :regels="['q0 1 1 → q0', 'q0 + 1 → q1', 'q1 1 1 → q1', 'q1 _ _ ← q2', 'q2 1 _ → stop']" />
+
+<!--
+UITLEG stap 3 (0:24 tot 0:26). Eén nieuw idee: de machine kan op twee manieren eindigen: stoppen (stop, klaar, het antwoord staat op de band) of vastlopen (geen regel voor deze toestand en dit symbool).
+Eerst voorspellen: "Dit is 111, zonder plus. Wat doet de machine?" Dan klikken. Drie keer q0 en een 1, dan een leeg vakje: er is geen regel voor q0 en een leeg vakje. De machine zit vast. Er is geen antwoord.
+Zeg: "Een programma met een fout in de invoer doet hetzelfde: het weet niet wat te doen. Maar een machine kan ook nooit stoppen." Laat dat laatste hangen; geen uitleg.
+-->
+
+---
+clicks: 1
+---
+
+# Strook 1111. Wat doet de machine?
+
+<Keuze :opties="['Hij loopt vast na 4 stappen', 'Hij stopt na 4 stappen, uitkomst 1111', 'Hij loopt vast na 5 stappen', 'Hij rekent 1 + 111 en stopt']" :goed="0" />
+
+<!--
+CONTROLE 3 (0:26 tot 0:27), doel 2. Wisbordjes, dan klikken.
+Goed: A. Vier keer q0 en een 1, dan een leeg vakje in q0: geen regel. Vast na vier stappen.
+Wie B kiest, denkt dat stoppen en aflopen hetzelfde zijn. Wie C telt de mislukte poging als stap. Wie D denkt dat de machine zelf een plus verzint.
+Minder dan 80% goed: slide 13 terug; het verschil tussen stop en vast staat in het bijschrift.
+-->
+
+---
+clicks: 4
+---
+
+# Dezelfde som, drie niveaus
+
+<Niveaus />
+
+<!--
+UITLEG stap 4 (0:27 tot 0:30). Eén nieuw idee: dezelfde berekening kun je op verschillende niveaus beschrijven. Klik per niveau; vraag eerst: "Wat moet de uitvoerder hier al kunnen?"
+Klik 1: Python. "print(3 + 2). Eén opdracht. De uitvoerder kent getallen en optellen." Klik 2: machinetaal uit E1.3 (cel 7 bevat 3, cel 8 bevat 2): "LAAD 7, TEL 8, BEWAAR 9, STOP: vier opdrachten, de processor kent het geheugen en optellen." Klik 3: Turingmachine: "acht stappen en kent alleen lezen, schrijven en één vakje opschuiven." Klik 4: "Alle drie geven 5. Hoe lager het niveau, hoe meer stappen, en hoe minder de uitvoerder hoeft te begrijpen."
+Voor de vwo-leerlingen één zin extra, de stelling van Church en Turing: iedere berekening die je met een algoritme kunt beschrijven, kan ook zo'n machine uitvoeren. Dat is een stelling die niemand heeft bewezen, maar waar in bijna negentig jaar geen tegenvoorbeeld voor is gevonden. De les erna: wat zo'n machine niet kan.
+Verbind met E1.5: een Python-programma wordt uiteindelijk machinecode, en machinecode bestaat uit kleine stappen.
+-->
+
+---
+clicks: 1
+---
+
+# Welke uitspraak over de niveaus klopt?
+
+<Keuze :opties="['Een hoger niveau rekent iets anders uit', 'Op het laagste niveau zijn er meer en kleinere stappen', 'Op het laagste niveau kan de uitvoerder meer', 'Op het hoogste niveau zijn er meer stappen']" :goed="1" />
+
+<!--
+CONTROLE 4 (0:30 tot 0:31), doel 3. Wisbordjes, dan klikken.
+Goed: B. De uitkomst is hetzelfde, de stappen zijn kleiner en er zijn er meer.
+Wie A kiest, denkt dat een ander niveau een andere som is. Wie C kiest, verwart "kan meer" met "mag meer stappen zetten". Wie D draait het om.
+Minder dan 80% goed: slide 15 terug en per rij vragen: "Hoeveel stappen? Wat moet de uitvoerder kennen?"
+-->
+
+---
+clicks: 6
+---
+
+# Nu jij: strook 1+11, schrijf de spoortabel
+
+<Turingmachine spoor band="1+11" :regels="['q0 1 1 → q0', 'q0 + 1 → q1', 'q1 1 1 → q1', 'q1 _ _ ← q2', 'q2 1 _ → stop']" />
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:35), doel 1. Werkblad opdracht 1. Ik doe stap 1 en 2 (klik 1 en 2, hardop denken), wij doen stap 3 en 4 (de klas zegt voor ik klik), jij doet stap 5 en 6 (op het werkblad, dan klik).
+Voor klik 5 en 6: iedereen schrijft op het wisbordje wat er na stap 6 op de band staat en in welke toestand de machine is: 111 en stop. Dan klik ik.
+Goed: 111 en stop, na 6 stappen. Wie 11 of 1111 schrijft, vergeet de laatste 1 te wissen of de plus te vervangen. Wie "q2" schrijft, is één stap te vroeg. Minder dan 80% goed: opdracht 1 samen afmaken voor het zelfstandig werken.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Havo: opdracht 2, 3 en 4
+- Vwo: opdracht 3, 4 en 5
+- Twijfel je? Begin met opdracht 2
+
+<Timer :minuten="10" />
+
+<!--
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 2 en 5 goed gingen.
+Ik loop rond en begin bij de leerlingen die bij de wisbordjes twijfelden. Opdracht 6 (Python met turing.py) is huiswerk: daar is een computer voor nodig.
+-->
+
+---
+
+# Laat zien wat je geleerd hebt
+
+1. Strook 1+1: wat staat er na afloop op de band, na hoeveel stappen?
+2. Lees de regel q1 1 1 → q1 in woorden. Wat gebeurt er als er geen regel past?
+3. Noem één verschil tussen print(3 + 2) en dezelfde som op de machine.
+
+<!--
+EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Achterkant: wat snap je nog niet?
+Antwoorden: 1 band 11, na 5 stappen (doel 1). 2 "In q1, bij een 1: schrijf 1, ga naar rechts, blijf in q1; geen regel: de machine loopt vast" (doel 2). 3 bijvoorbeeld: print(3 + 2) is één opdracht en de uitvoerder kent optellen; de machine heeft er acht kleine stappen voor en hoeft niets van getallen te kennen (doel 3).
+Ik sorteer de briefjes na de les op vraag 3: wie "de machine is trager" schrijft, heeft het over snelheid; wie het over "wat de uitvoerder moet kennen" heeft, heeft het niveau begrepen.
+-->
+
+---
+layout: end
+---
+
+# Wat kan een machine met regels niet?
+
+Volgende les: een machine programmeren
+
+<!--
+AFSLUITING (0:49 tot 0:50). Vooruitblik. Vandaag een machine die een som uitrekende zonder te weten wat een som is. Volgende les schrijven jullie zelf de regels voor een nieuwe machine. De vraag die erachter zit: is er iets wat zo'n machine, en dus elke computer, nooit kan? Ik beloof geen antwoord; we gaan het stap voor stap uitzoeken.
+-->

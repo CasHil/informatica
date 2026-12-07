@@ -1,0 +1,332 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "H1.2 Een ER-diagram tekenen"
+info: Informatica havo/vwo, keuzethema H Databases, subdomein H1 Informatiemodellering.
+layout: cover
+transition: fade
+---
+
+# Eén tekening die iedereen hetzelfde leest
+
+Een ER-diagram tekenen
+
+<!--
+Les H1.2. Vorige les: H1.1 (van verhaal naar model). Volgende les: H1.3 (van model naar tabellen).
+Klaarleggen: wisbordjes en stiften, werkblad H1.2 (één per leerling), potloden en liniaal, briefjes voor het exit-ticket. De les is op papier: geen computers.
+Alle clubs, personen en gegevens zijn verzonnen.
+-->
+
+---
+clicks: 1
+---
+
+# Welk verband is dit?
+
+Een boek heeft één schrijver. Een schrijver schrijft meerdere boeken.
+
+<Keuze :opties="['Veel-op-veel', 'Één schrijver, veel boeken', 'Één boek, veel schrijvers', 'Één-op-één']" :goed="1" />
+
+<!--
+VOORKENNIS (0:00 tot 0:04). Ophalen uit H1.1: de twee vragen aan allebei de kanten. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed: B. Bij één boek: één schrijver. Bij één schrijver: veel boeken.
+Wie A kiest, kijkt maar naar de kant van de schrijver. Wie C kiest, draait de kanten om: vraag "Bij één boek, hoeveel schrijvers?"
+Bij meer dan 20% fout: nog één verband samen hardop, bijvoorbeeld klas en leerling, voor ik verder ga (zo zei H1.1 dat ik zou doen).
+Zeg erna: "Vorige les kon je een verband zeggen. Vandaag leer je het tekenen, zo dat iedereen jouw tekening hetzelfde leest."
+-->
+
+---
+
+# Smash groeit: twee nieuwe leden heten Sam
+
+Werkblad opdracht 1. Hoe vind je elk lid altijd precies één keer terug?
+
+<!--
+ONTDEKKEN (0:04 tot 0:08). Werkblad opdracht 1, alleen of in tweetallen, vier minuten. De tabel met zes leden staat op het werkblad: lid, naam, geboortejaar, woonplaats.
+Opdracht: "Welk gegeven (of welke gegevens samen) wijst bij elk lid precies één rij aan? Probeer er een paar."
+Ik zeg niets over "sleutel". Loop rond. Vragen die helpen: "Welke twee rijen zijn nog gelijk?" "Zou dit ook werken als de club twee jaar later groeit?"
+Leerlingen die al een nummer verzinnen: "Goed. Waarom mag dat?"
+-->
+
+---
+clicks: 4
+---
+
+# Welke combinatie maakt elke rij uniek?
+
+<script setup lang="ts">
+const kolommen = ['lid_id', 'naam', 'geboortejaar', 'woonplaats']
+const rijen = [
+  [1, 'Sam', 2009, 'Zeist'],
+  [2, 'Noor', 2009, 'Zeist'],
+  [3, 'Sam', 2010, 'Utrecht'],
+  [4, 'Sam', 2009, 'Zeist'],
+  [5, 'Yara', 2005, 'Zeist'],
+  [6, 'Daan', 1998, 'Utrecht'],
+]
+const stappen = [
+  { kolommen: [], zeg: 'Welke Sam is dit? Voorspel: wat lukt er?' },
+  { kolommen: ['naam'] },
+  { kolommen: ['naam', 'geboortejaar'] },
+  { kolommen: ['naam', 'geboortejaar', 'woonplaats'] },
+  { kolommen: ['lid_id'], zeg: 'Uniek: elke rij is anders. Het nummer is verzonnen.' },
+]
+</script>
+
+<SleutelTest :kolommen="kolommen" :rijen="rijen" :stappen="stappen" />
+
+<!--
+ONTDEKKEN (0:08 tot 0:12). De kolom lid_id is nog verborgen. Eerst voorspellen: "Werkt naam? Werkt naam met geboortejaar? Alle drie?" Dan klikken.
+Klik 1: naam. Drie Sams. Klik 2: naam en geboortejaar. Rij 1 en 4 zijn nog gelijk. Klik 3: ook woonplaats. Nog steeds gelijk: twee echte leden die alles delen.
+Klik 4: het nummer verschijnt. "Wat is er anders aan dit gegeven?" Een leerling zegt: het is verzonnen, en elk lid krijgt een ander nummer.
+Vraag door: "Wie bedenkt het nummer? Wat gebeurt er als Sam 2 verhuist?" (het nummer verandert niet).
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Een <Marker>sleutel</Marker> is een gegeven dat elk kaartje uniek maakt
+
+<!--
+ONTDEKKEN (0:12 tot 0:13). De ontdekking krijgt een naam: de sleutel. In C5.1 heette dit de primaire sleutel: het is hetzelfde idee.
+"Soms is er al zo'n gegeven. Anders verzin je een nummer, zoals lid_id. Hetzelfde nummer komt nooit twee keer voor en verandert nooit."
+Nog niet: hoe de sleutel in een tabel terugkomt (H1.3).
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Een sleutel kiezen of verzinnen
+- Een ER-diagram tekenen
+- Een ER-diagram lezen in twee zinnen
+
+</Stagger>
+
+<!--
+DOELEN (0:13 tot 0:14). De doelen komen bewust na de ontdekking.
+Waarom dit ertoe doet: een tekening is de afspraak tussen de bouwer en de opdrachtgever. Als iedereen hem anders leest, bouw je het verkeerde.
+Controle van de doelen: doel 1 bij controle 1, doel 3 bij controle 2 en 3, doel 2 bij wij doen, controle 4 en het exit-ticket.
+-->
+
+---
+clicks: 1
+---
+
+# Welke sleutel past bij een treinrit?
+
+Een rit heeft een vertrektijd, een bestemming en een spoor.
+
+<Keuze :opties="['De vertrektijd', 'De bestemming', 'Het spoor', 'Geen van deze: verzin een ritnummer']" :goed="3" />
+
+<!--
+CONTROLE 1 (0:14 tot 0:16), doel 1. Wisbordjes, tegelijk omhoog.
+Goed: D. Twee treinen kunnen om dezelfde tijd vertrekken, naar dezelfde bestemming gaan, of op hetzelfde spoor staan (op verschillende tijden).
+Wie A, B of C kiest, test maar één rij: "Kunnen twee ritten dit gegeven delen?" Wie verder gaat met de combinatie tijd en spoor: dat kan, maar het wordt omslachtig en klopt niet als een spoor wijzigt.
+Minder dan 80% goed: terug naar de tabel met Sam en doe het voor met ritten (drie ritten, twee naar Utrecht).
+-->
+
+---
+clicks: 3
+---
+
+# Zo teken je een entiteit
+
+<ErDiagram :entiteiten="[
+  { id: 'lid', naam: 'Lid', attributen: ['lid_id', 'naam', 'geboortejaar'], sleutel: 'lid_id', attrVanaf: 1, sleutelVanaf: 2, x: 320, y: 20 },
+]" :hoogte="170" :zeg="[
+  'Een kader met de naam van de entiteit.',
+  'Daaronder de attributen, onder elkaar.',
+  'De sleutel krijgt een streep eronder.',
+  'Eén kader, één sleutel, één naam in enkelvoud.',
+]" />
+
+<!--
+UITLEG stap 2 (0:16 tot 0:19). Eén nieuw idee: de tekenafspraken voor één kader. Teken mee op het bord, klas tekent mee op het werkblad (opdracht 2, bovenaan).
+Klik 1: "Entiteit Lid, een kader. De naam staat in enkelvoud: Lid, niet Leden. Het kader is het soort."
+Klik 2: "De attributen uit het verhaal: naam, geboortejaar. Ze staan onder elkaar."
+Klik 3: "De sleutel onderstreep ik. Ik verzin lid_id, want Sam komt drie keer voor."
+Klik 4: spreek de afspraak uit. Nog niet: de lijn tussen kaders.
+-->
+
+---
+clicks: 4
+---
+
+# Een lijn heeft een naam en twee getallen
+
+<ErDiagram :entiteiten="[
+  { id: 'lid', naam: 'Lid', attributen: ['lid_id', 'naam', 'geboortejaar'], sleutel: 'lid_id', x: 0, y: 20 },
+  { id: 'team', naam: 'Team', attributen: ['team_id', 'naam', 'trainingsdag'], sleutel: 'team_id', x: 640, y: 20 },
+]" :verbanden="[{ van: 'lid', naar: 'team', naam: 'speelt in', vanGraad: 'N', naarGraad: '1', naamVanaf: 1, naarGraadVanaf: 2, vanGraadVanaf: 3 }]" :hoogte="170" :zeg="[
+  'Twee kaders. Ze horen bij elkaar.',
+  'Een lijn met een werkwoord: speelt in.',
+  'Bij één lid: één team. Het getal staat bij Team.',
+  'Bij één team: veel leden. Het getal staat bij Lid.',
+  'Lees: een lid speelt in één team. Een team heeft veel leden.',
+]" />
+
+<!--
+VOORDOEN (0:19 tot 0:24). Eén klik per denkstap. Ik teken op het bord, de klas tekent mee (werkblad opdracht 2).
+Klik 0: "Ik heb twee kaders, Lid en Team, elk met een sleutel. Ze horen bij elkaar. Hoe zeg ik dat op papier?"
+Klik 1: "Ik trek een lijn en schrijf er een werkwoord op, zodat je de lijn kunt lezen: speelt in."
+Klik 2: "Vraag 1: bij één lid, hoeveel teams? Eén. Dat getal zet ik bij het kader waar ik naartoe kijk: bij Team."
+Klik 3: "Vraag 2: bij één team, hoeveel leden? Veel. Dat is N. Ik zet N bij Lid."
+Klik 4: "Nu lees ik de lijn in twee zinnen, van links naar rechts: een lid speelt in één team. Een team heeft veel leden."
+Valkuil: het getal staat bij het kader waar je naartoe kijkt, niet bij het kader waar je vandaan komt.
+-->
+
+---
+clicks: 1
+---
+
+# Wat zegt dit diagram?
+
+<ErDiagram :entiteiten="[
+  { id: 'klant', naam: 'Klant', x: 0, y: 10 },
+  { id: 'bestelling', naam: 'Bestelling', x: 640, y: 10 },
+]" :verbanden="[{ van: 'klant', naar: 'bestelling', naam: 'plaatst', vanGraad: '1', naarGraad: 'N' }]" :hoogte="60" />
+
+<Keuze :opties="['Één klant, veel bestellingen', 'Één bestelling, veel klanten', 'Veel-op-veel', 'Één-op-één']" :goed="0" />
+
+<!--
+CONTROLE 2 (0:24 tot 0:26), doel 3. Wisbordjes. Zeg hardop: "Het getal staat bij het kader waar ik naartoe kijk."
+Goed: A. N staat bij Bestelling: bij één klant veel bestellingen. 1 staat bij Klant: bij één bestelling één klant. Laat een leerling het in twee zinnen zeggen.
+Wie B kiest, leest het getal bij het kader waar hij vandaan komt. Wie C ziet alleen de N. Wie D ziet alleen de 1.
+Minder dan 80% goed: slide 9 nog eens, klik 2 en 3, en laat de klas bij elke klik zeggen "bij één ..., hoeveel ...?".
+-->
+
+---
+clicks: 5
+---
+
+# Wij doen: team en trainer
+
+<ErDiagram :entiteiten="[
+  { id: 'team', naam: 'Team', attributen: ['team_id', 'naam', 'trainingsdag'], sleutel: 'team_id', attrVanaf: 1, sleutelVanaf: 2, x: 0, y: 20 },
+  { id: 'trainer', naam: 'Trainer', attributen: ['trainer_id', 'naam', 'diploma'], sleutel: 'trainer_id', attrVanaf: 1, sleutelVanaf: 2, x: 640, y: 20 },
+]" :verbanden="[{ van: 'team', naar: 'trainer', naam: 'heeft als trainer', vanGraad: 'N', naarGraad: '1', naamVanaf: 3, graadVanaf: 4 }]" :hoogte="170" :zeg="[
+  'Twee kaders. Welke attributen zet je erin?',
+  'Dit zijn de attributen. Welke is de sleutel?',
+  'De sleutels zijn onderstreept. Welk werkwoord op de lijn?',
+  'Waar komt de N en waar de 1? Voorspel.',
+  'Bij één team: één trainer. Bij één trainer: veel teams.',
+  'Lees: een team heeft één trainer. Een trainer traint veel teams.',
+]" />
+
+<!--
+BEGELEIDE INOEFENING, wij doen (0:26 tot 0:30). Werkblad opdracht 2. De klas tekent mee en zegt elke stap, ik klik.
+Klik 0: de klas noemt de attributen uit het verhaal van Smash (naam, trainingsdag; naam, diploma). Klik 1: ze verschijnen.
+Vraag bij klik 1: "Welk attribuut is de sleutel?" De klas verzint team_id en trainer_id. Zegt iemand "naam van het team": "Weet je zeker dat twee teams nooit dezelfde naam krijgen?" Klik 2: de sleutels worden onderstreept.
+Klik 2 vraagt om het werkwoord (heeft als trainer, wordt getraind door); het verschijnt bij klik 3. Klik 3 vraagt: waar komt de N? De klas voorspelt, schrijft op het bord. Klik 4 laat de twee getallen zien (N bij Team, 1 bij Trainer).
+Klik 5: de klas leest de twee zinnen voor. Controleer: stond bij iedereen de N bij Team?
+-->
+
+---
+clicks: 1
+---
+
+# Wat klopt er niet in dit diagram?
+
+Elk lid speelt in één team.
+
+<ErDiagram :entiteiten="[
+  { id: 'lid', naam: 'Lid', x: 0, y: 10 },
+  { id: 'team', naam: 'Team', x: 640, y: 10 },
+]" :verbanden="[{ van: 'lid', naar: 'team', naam: 'speelt in', vanGraad: '1', naarGraad: 'N' }]" :hoogte="60" />
+
+<Keuze :opties="['De lijn heeft geen naam', 'De naam op de lijn is fout', 'De 1 en de N staan omgewisseld', 'Lid en Team horen niet bij elkaar']" :goed="2" />
+
+<!--
+CONTROLE 3 (0:30 tot 0:32), doel 3. Wisbordjes. De tekening zegt nu: bij één lid veel teams (N bij Team) en bij één team één lid.
+Goed: C. Het verhaal zegt het omgekeerde: elk lid speelt in één team.
+Wie A of B kiest, kijkt naar de lijn en niet naar de getallen. Wie D kiest, heeft de tekening niet gelezen.
+Minder dan 80% goed: lees de tekening hardop in twee zinnen: "Een lid speelt in veel teams. Dat staat niet in het verhaal."
+-->
+
+---
+clicks: 1
+---
+
+# Een film draait meerdere keren. Welk diagram klopt?
+
+Een vertoning is van één film. Het getal staat bij het kader.
+
+<Keuze :opties="['Film N, Vertoning 1', 'Film 1, Vertoning N', 'Film N, Vertoning N', 'Film 1, Vertoning 1']" :goed="1" />
+
+<!--
+CONTROLE 4 (0:32 tot 0:34), doel 2. Jij doet: eerst alleen op het wisbordje, daarna in werkblad opdracht 2 (onderaan) tekenen.
+Goed: B. Bij één vertoning: één film, dus 1 bij Film. Bij één film: veel vertoningen, dus N bij Vertoning.
+Wie A kiest, zet het getal bij het kader waar hij vandaan komt. Wie C of D ziet maar een van de twee kanten.
+Minder dan 80% goed: opdracht 3 niet starten; eerst slide 9 klik 2 en 3 samen, met film en vertoning.
+-->
+
+---
+layout: default
+---
+
+# Dezelfde lijn, andere tekening
+
+<ErDiagram notatie="kraaienpoot" :entiteiten="[
+  { id: 'lid', naam: 'Lid', x: 0, y: 10 },
+  { id: 'team', naam: 'Team', x: 640, y: 10 },
+]" :verbanden="[{ van: 'lid', naar: 'team', naam: 'speelt in', vanGraad: 'N', naarGraad: '1' }]" :hoogte="60" :zeg="['Een poot betekent veel. Een streepje betekent één.']" />
+
+<!--
+UITLEG (0:34 tot 0:35). Alleen herkennen, niet nieuw tekenen. In boeken en programma's zie je vaak deze kraaienpoot. De poot staat op dezelfde plek als de N, het streepje op dezelfde plek als de 1.
+Vraag aan de klas: "Wat staat hier?" Ze lezen de twee zinnen: een lid speelt in één team, een team heeft veel leden.
+Een boek van school kan een andere notatie gebruiken (nakijken). Het idee blijft: kaders, sleutel, lijn met naam en twee getallen.
+Vwo maakt opdracht 5 met de kraaienpoot.
+-->
+
+---
+
+# Nu jij: werk alleen verder
+
+- Havo: opdracht 3 en 4
+- Vwo: opdracht 3 en 5
+- Klaar? Opdracht 6
+
+<Timer :minuten="10" />
+
+<!--
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 3 en 4 goed gingen.
+Opdracht 3 (Leeshoek tekenen) telt 7 minuten, opdracht 4 of 5 daarna 3 minuten. Geen computer nodig: potlood en liniaal. Opdracht 6 is huiswerk.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Kijk bij opdracht 3 naar twee dingen: staat er een sleutel in elk kader, en staan de getallen bij het goede kader?
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Kinderopvang: teken kind en groep met sleutels
+2. Lees je lijn voor in twee zinnen
+3. Wat snap je nog niet helemaal?
+
+De gegevens staan op je werkblad.
+
+<!--
+EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+Vraag 1 toetst doel 1 en 2: sleutels kind_id en groep_id (of een goed beredeneerde andere), kaders, lijn met naam, 1 bij Groep, N bij Kind. Vraag 2 toetst doel 3: een groep heeft veel kinderen, een kind zit in één groep.
+Ik sorteer de briefjes na de les op de plek van de getallen: die fout bepaalt de start van H1.3.
+-->
+
+---
+layout: end
+---
+
+# Hoe zet je een veel-op-veel lijn in een tabel?
+
+Volgende les: van model naar tabellen
+
+<!--
+AFSLUITING (0:49 tot 0:50). Vooruitblik. Een database kent alleen tabellen. Lid en Team kun je met een verwijzing koppelen, zoals leerling_id in C5.1. Maar lid en toernooi is veel-op-veel, en daar hoort ook het gegeven "betaald" bij.
+Dat lossen we in H1.3 op: eerst de tabellen die uit een diagram volgen, dan het veel-op-veel verband.
+-->

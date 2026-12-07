@@ -58,7 +58,7 @@ const stappen = [
 <!--
 ONTDEKKEN (0:03 tot 0:09). Werkblad opdracht 1. Eerst voorspellen, dan kijken.
 Klik 0: de tabel leerlingen. Zeg: "Straks licht er iets op. Dat is het antwoord op een vraag. Jullie bedenken de vraag."
-Klik 1: de gele cellen. In tweetallen 1 minuut: schrijf de vraag in gewone woorden. Laat twee of drie vragen horen. Goed: "Voornaam en klas van de leerlingen uit Zeist."
+Klik 1: de gele cellen. In tweetallen 2 minuten: schrijf de vraag in gewone woorden. Laat twee of drie vragen horen. Goed: "Voornaam en klas van de leerlingen uit Zeist."
 Klik 2: de kolommen alleen. Klik 3: de rijen alleen. Vraag: "Waaruit bestaat de vraag? Hoeveel delen heeft ze?" Twee: welke kolommen, welke rijen.
 Noem nog geen SELECT of WHERE. Vraag die helpt: "Wat staat er in de vraag over kolommen, en wat over rijen?"
 -->

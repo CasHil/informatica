@@ -7,12 +7,12 @@
 | **Eindtermen** | E1 (structuur en werking van digitale artefacten uitleggen met de lagen fysiek, logisch en toepassing, hun componenten en de interactie daartussen), A2 (informatica als perspectief: een systeem bekijken met de bril van de lagen) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | E1.8 Het web: client, server en HTTP |
 | **Volgende les** | E2.1 Wat kan er misgaan? Bedreigingen |
 | **Voorkennis** | de drie lagen fysiek, logisch en toepassing (E1.1), het besturingssysteem (E1.4), vertalen naar machinecode (E1.5), pakketjes (E1.6), adressen, DNS en routers (E1.7), verzoek, antwoord en statuscode (E1.8) |
 
-**Aanname over E1.1 tot en met E1.6.** Ik bouw deze les zonder alle lesplannen te kunnen lezen. Ik gebruik de woorden uit E1.1 (fysieke laag, logische laag, toepassingslaag) en neem aan dat E1.6 een eigen, fijnere indeling in netwerklagen heeft. In deze les blijft het bij drie lagen: kabels en radio horen bij de fysieke laag, adressen en pakketjes bij de logische laag (het besturingssysteem verzorgt ze), en HTTP bij de toepassingslaag. Als E1.6 dit anders indeelt, pas ik slide 9 (klik 4) aan; de rest blijft. Ik neem ook aan dat het begrip "stuurprogramma" (E1.1 of E1.4) bekend is. **Keuze:** de database van een dienst zit in de toepassingslaag, de schijf is fysiek. Het lesplan en het werkblad zeggen dat expliciet, omdat andere bronnen hem anders indelen.
+**Aansluiting op E1.1 en E1.6.** Deze les blijft bij de drie lagen van E1.1: kabels, radio en chips horen bij de fysieke laag, het besturingssysteem en wat het voor het netwerk doet bij de logische laag, en apps bij de toepassingslaag. E1.6 legde zelf de vier netwerklagen naast die drie: de laag toepassing is de toepassingslaag, transport en internet zijn software in het besturingssysteem (logische laag), en verbinding is wifi of kabel (fysieke laag). Op slide 9 (klik 4) zeg ik dat: HTTP is de afspraak van de laag toepassing, IP die van de laag internet. Routers zijn zelf ook computers met lagen; die teken ik niet uit. **Keuze:** de database van een dienst zit in de toepassingslaag (het is software van de dienst zelf), de schijf is fysiek. Het lesplan en het werkblad zeggen dat expliciet, omdat andere bronnen hem anders indelen. Het begrip stuurprogramma komt uit E1.1.
 
 ## Leerdoelen
 
@@ -91,8 +91,8 @@ Ik maak één keuze hardop: "De database zet ik in de toepassingslaag: hij hoort
 | --- | --- |
 | 1 | "Op de telefoon vraagt elke laag alleen aan de laag eronder. De app vraagt het besturingssysteem, dat vraagt de wifi-chip. Het antwoord gaat omhoog." |
 | 2 | "Op de server precies zo." |
-| 3 | "Tussen de twee computers loopt alleen de fysieke laag: signalen via routers." |
-| 4 | "Toch praat elke laag in gedachten met zijn tegenhanger: de app met het server-programma in HTTP, het besturingssysteem met het besturingssysteem in IP-pakketjes. Dat zijn de afspraken van E1.7 en E1.8." |
+| 3 | "Tussen de twee computers reizen de pakketjes als signalen over kabels en radio, via routers. Een router is zelf ook een computer met lagen; die laten we nu weg." |
+| 4 | "Toch praat elke laag in gedachten met zijn tegenhanger: de app met het server-programma in HTTP (de laag toepassing uit E1.6), het besturingssysteem met het besturingssysteem in IP-pakketjes (de laag internet). Dat zijn de afspraken van E1.7 en E1.8." |
 
 **Slide 11, 3 minuten.** Voorspellen: "Welke laag is het?" per rij. Hardop: "Als alle apps stuk zijn, kijk ik onder de apps. Als één app stuk is, kijk ik in die app. Ik vraag me af: wat werkt nog wel?"
 
@@ -146,7 +146,7 @@ Havo: 3 + 4 + 5 = 12 minuten. Vwo: 2 + 3 + 7 = 12 minuten. Opdracht 3e is extra.
 3. Eén app doet niets, de rest werkt. Welke laag? (doel 3: toepassingslaag)
 4. Welke les van E1 hielp het meest? (terugblik op E1, geen vast antwoord)
 
-Na de les sorteer ik de briefjes op vraag 2 en 3. Ik begin E2.1 met wat niet goed ging. Slide 17 kijkt vooruit naar E2: elke laag en elke verbinding is een plek waar iets mis kan gaan. E2.1 is de volgende les en behandelt bedreigingen; versleuteling (ook het https dat in de les voorbijkomt) is E2.2.
+Na de les sorteer ik de briefjes op vraag 2 en 3. Wat niet goed ging, pak ik zelf kort aan in de volgende les; dat staat niet in het lesplan van E2.1, dus reken er een paar minuten voor. Slide 17 kijkt vooruit naar E2: elke laag en elke verbinding is een plek waar iets mis kan gaan. E2.1 is de volgende les en behandelt bedreigingen; versleuteling (ook het https dat in de les voorbijkomt) is E2.2.
 
 ## Differentiatie havo/vwo
 

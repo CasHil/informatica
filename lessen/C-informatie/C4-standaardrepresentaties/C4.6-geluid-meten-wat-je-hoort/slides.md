@@ -24,7 +24,7 @@ clicks: 1
 
 # Hoeveel bytes is 20 × 10 pixels met 3 bytes?
 
-Schrijf de letter op je wisbordje.
+Elke pixel heeft 3 bytes. Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['60', '200', '600', '30']" :goed="2" />
 
@@ -40,7 +40,7 @@ Vervolgvraag mondeling: "Vorige les zetten we een plaatje in getallen. Wat kun j
 
 - Drie lijsten met metingen: A, B en C
 - Teken elke lijst als punten met lijnen
-- Welke lijst geeft de golf het best terug?
+- Welke lijst geeft de golf best terug?
 
 <Timer :minuten="6" />
 
@@ -62,7 +62,7 @@ clicks: 3
 <!--
 ONTDEKKEN (0:09 tot 0:12). Ik bedien de slide met klikken. Voor elke klik voorspelt de klas hoe de lijn eruit komt te zien.
 Klik 0: de echte golf (de lichte lijn blijft staan). Klik 1: lijst A, elke 4 stappen, 5 metingen: een zigzag, de golf is weg. Klik 2: lijst B, elke 2 stappen, 9 metingen: je ziet een golf, maar met hoeken. Klik 3: lijst C, elke stap, 17 metingen: bijna de echte golf.
-Conclusie die de klas zelf zegt: hoe vaker je meet, hoe beter de lijn de golf volgt. En: tussen twee metingen weet je niets. Er zijn minstens vier of vijf metingen per golf nodig om een golf te zien.
+Conclusie die de klas zelf zegt: hoe vaker je meet, hoe beter de lijn de golf volgt. En: tussen twee metingen weet je niets. Om de vorm van de golf goed te zien heb je al snel vier of meer metingen per golf nodig. Het minimum waarbij de toonhoogte nog klopt, komt op slide 13.
 Let op: de hoogtes zijn afgerond op hele getallen. Dat is een tweede keuze, en die komt straks (bitdiepte).
 -->
 
@@ -76,7 +76,7 @@ build: words
 Geluid is een rij samples
 
 <!--
-ONTDEKKEN (0:12 tot 0:12,5). De ontdekking krijgt een naam: een sample is één meting van de hoogte van de geluidsgolf op één moment. Een geluidsbestand is een lange rij samples, elk een getal. Net als een plaatje een rij pixels is.
+ONTDEKKEN (0:12 tot 0:13, slide 5 en 6 samen). De ontdekking krijgt een naam: een sample is één meting van de hoogte van de geluidsgolf op één moment. Een geluidsbestand is een lange rij samples, elk een getal. Net als een plaatje een rij pixels is.
 -->
 
 ---
@@ -89,7 +89,7 @@ build: words
 44 100 Hz is 44 100 samples per seconde
 
 <!--
-ONTDEKKEN (0:12,5 tot 0:13). De samplefrequentie is het aantal samples per seconde, uitgedrukt in hertz (Hz). 1 Hz is één per seconde. Een cd gebruikt 44 100 Hz: 44 100 metingen in elke seconde. Waarom precies dat getal, komt zo.
+De samplefrequentie is het aantal samples per seconde, uitgedrukt in hertz (Hz). 1 Hz is één per seconde. Een cd gebruikt 44 100 Hz: 44 100 metingen in elke seconde. Waarom precies dat getal, komt zo.
 Hertz kennen ze van natuurkunde: trillingen per seconde. Hier telt het hoe vaak we meten.
 -->
 
@@ -109,7 +109,7 @@ clicks: 3
 
 <!--
 DOELEN (0:13 tot 0:14). Ze volgen bewust na het ontdekken: de leerlingen hebben de samples dan zelf gevonden.
-Waarom dit ertoe doet: elk liedje, elke spraakberichtje en elke film heeft geluid als rij getallen. Wie dat weet, snapt waarom opnames van een telefoon dof klinken, waarom een cd zoveel ruimte kost en waarom je niet altijd nauwkeuriger kunt meten.
+Waarom dit ertoe doet: elk liedje, elk spraakbericht en elke film heeft geluid als rij getallen. Wie dat weet, snapt waarom opnames van een telefoon dof klinken, waarom een cd zoveel ruimte kost en waarom je niet altijd nauwkeuriger kunt meten.
 Doel 1 controleren we op slide 8 en 10 en in het exit-ticket, doel 2 op slide 12, 15 en in het exit-ticket, doel 3 op slide 14 en in het exit-ticket.
 -->
 
@@ -204,7 +204,7 @@ clicks: 4
 <!--
 UITLEG stap 4 (0:24 tot 0:27). Eén nieuw idee: meet je te weinig, dan klopt het geluid niet meer. Hier is een toon van 8 hertz (8 golven per seconde). Voor elke klik voorspelt de klas hoeveel golven je in de lijn ziet.
 Klik 1: 32 samples per seconde: 4 per golf, de toon klopt. Klik 2: 20 samples per seconde: de golven zijn onregelmatig maar je ziet er nog 8. Klik 3: 12 samples per seconde: er lijken maar 4 golven. Klik 4: 10 samples per seconde: er lijken 2 golven. Een trager geluid dat er niet was.
-Regel om te onthouden: meet meer dan twee keer per golf, dus meer dan twee keer de hoogste frequentie. Mensen horen tot ongeveer 20 000 Hz. Twee keer 20 000 is 40 000. Daarom is 44 100 Hz voor een cd genoeg: iets meer dan 40 000. Een telefoon meet 8 000 keer per seconde, dus alleen tonen tot 4 000 Hz komen goed mee. Daarom klinkt een telefoon dof.
+Klik 2 laat zien dat meer dan twee samples per golf de toonhoogte nog goed houdt (2,5 per golf), ook al is de vorm ruw. Regel om te onthouden: meet meer dan twee keer per golf, dus meer dan twee keer de hoogste frequentie. Mensen horen tot ongeveer 20 000 Hz. Twee keer 20 000 is 40 000. Daarom is 44 100 Hz voor een cd genoeg: iets meer dan 40 000. Een telefoon meet 8 000 keer per seconde, dus alleen tonen tot 4 000 Hz komen goed mee. Daarom klinkt een telefoon dof.
 Bewust niet: de naam aliasing, het bewijs van de regel, filters voor het meten.
 -->
 
@@ -220,7 +220,7 @@ Een toon van 1 000 Hz. Schrijf de letter op je wisbordje.
 
 <!--
 CONTROLE 4 (0:27 tot 0:28). Doel 3. Wisbordjes, tegelijk omhoog. Daarna klikken: je moet meer dan twee keer 1 000, dus meer dan 2 000 keer per seconde meten. 1 500 is minder dan 2 000: te weinig. De andere drie zijn genoeg.
-Wie 8 000 kiest, denkt dat een kleine frequentie altijd te weinig is: 8 000 is meer dan 2 000. Wie 44 100 of 100 000 kiest, denkt dat een toon van 1 000 Hz te hoog is om op te slaan. Wie de regel niet kent, raadt.
+Wie 44 100, 8 000 of 100 000 kiest, vergelijkt niet met 2 × 1 000 en pakt een getal dat bekend lijkt (cd, telefoon) of heel groot. Wie de regel niet kent, raadt.
 Minder dan 80% goed: terug naar slide 13, klik 3 en klik 4, en de klas telt hoeveel samples er per golf zijn (12 gedeeld door 8 is 1,5).
 -->
 
@@ -251,9 +251,9 @@ Minder dan 80% goed: nog één voorbeeld op het bord (11 025 Hz, 1 byte, stereo,
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 3a, 4a, 5a, 5b en 6a
-- Vwo: opdracht 3b, 4a, 4b, 5b en 5d
-- Klaar? Opdracht 7 op de computer
+- Havo: 3a, 4a, 5a, 5b, 6a
+- Vwo: 3b, 4a, 4b, 5b, 5d
+- Klaar? Opdracht 7, als de computer er staat
 
 <Timer :minuten="12" />
 

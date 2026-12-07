@@ -7,7 +7,7 @@
 | **Eindtermen** | B2 (abstracte datastructuren vergelijken op elegantie en efficiëntie: hoe een dictionary een sleutel in één stap vindt, en wanneer dat niet zo is) |
 | **Niveau** | alleen vwo (in curriculum.md niveau v); havo slaat de les over en neemt de 1 uit de kostentabel van B2.5 aan |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet (een review door Claude Fable 5.2 is halverwege afgebroken) |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | B2.5 De juiste datastructuur kiezen |
 | **Volgende les** | B3.1 Toestanden en overgangen |
 | **Voorkennis** | een dictionary schrijven en opzoeken op sleutel (D1.16); een lijst met `append`, `len` en `for` (D1.13, D1.14); functies met parameters en `return` (D1.10, D1.11); de rest bij delen met `%` (D1.4); de kostentabel van B2.5 bij n = 10 000, waarin zoeken op naam in een dictionary 1 stap kost en in een lijst of keten 10 000; lineair zoeken (B1.2). Opdracht 6: verdubbelen bij `append` (B2.1, vwo-opdracht 6) en `import` (D1.21) |

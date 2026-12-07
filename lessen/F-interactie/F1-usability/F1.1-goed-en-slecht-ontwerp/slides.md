@@ -49,7 +49,7 @@ De knop "Docent: de verborgen regel" laat alleen ik zien, pas als de klas er ech
 
 ---
 
-# Wat doet het derde pictogram?
+# Wat doen deze pictogrammen?
 
 <Pictogrammen />
 
@@ -97,7 +97,7 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Zeggen wat er misgaat en wat dat doet
+- Een probleem in drie delen beschrijven
 - Uitleggen waarom het aan het ontwerp ligt
 - Problemen sorteren onder drie vragen
 
@@ -214,7 +214,7 @@ Wat deed ik? Wat verwachtte ik? Wat gebeurde er?
 UITLEG stap 3 (0:29 tot 0:30). Eén nieuw idee, maar bekend: de melding in drie delen uit D1.24, nu over een ontwerp.
 Voorbeeld voor het bord: "Ik tikte op Verzenden. Ik verwachtte een bericht. Er gebeurde drie seconden niets, daarna Fout 17 en een leeg formulier."
 Het is een beschrijving van wat er gebeurt, geen oordeel ("het is slecht"). Dat is het verschil tussen je mening en een bevinding.
-Bewust niet: wie het zegt (de gebruiker of de ontwerper); dat komt in F1.3.
+Bewust niet: hoe ernstig een klacht is; dat komt in F1.3.
 -->
 
 ---

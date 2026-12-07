@@ -124,7 +124,7 @@ Bewust niet: formele rapporten, het aantal beoordelaars uitrekenen.
 clicks: 1
 ---
 
-# Welke melding is bruikbaar voor de ontwerper?
+# Welke klacht is bruikbaar voor de ontwerper?
 
 <Keuze :opties="['Mand legen is slecht ontworpen', 'Ik tikte op Mand legen, verwachtte een vraag, de mand was meteen leeg. Regel 3', 'Ik vind de kleuren niet mooi', 'Regel 3 is overtreden']" :goed="1" />
 
@@ -222,7 +222,7 @@ clicks: 3
 <!--
 UITLEG stap 4 en voordoen (0:25 tot 0:28). Eén nieuw idee: een verbetering heeft drie delen, en zij lost het probleem op zelf, niet een ander probleem.
 Voor de eerste klik: "Dit is het ergste probleem van Pauzehap: Betaal schrijft meteen af, ook twee keer. Wat zou jij veranderen? Zeg het aan je buurman." Dan:
-Klik 1: "Mijn eerste gedachte: ik laat zien wat je betaalt. Overzicht, totaal en het bedrag op de knop. Dat lost regel 6 en het gevoel van onzekerheid op."
+Klik 1: "Mijn eerste gedachte: ik laat zien wat je betaalt. Overzicht, totaal en het bedrag op de knop. Dat lost ook probleem 7 op."
 Klik 2: "Mijn tweede gedachte: na de eerste tik moet de knop uit. Dat is het eigenlijke probleem: dubbel betalen. Nu staat er Betaald en de knop doet niets meer."
 Klik 3: "Mijn schets heeft drie delen: het probleem, wat ik verander, en wat de gebruiker ziet. Dat schrijf ik bij elke schets."
 Zeg: "Een grotere knop of een andere kleur zou het probleem niet oplossen. Een verbetering moet het probleem zelf wegnemen."
@@ -246,17 +246,17 @@ Minder dan 80% goed: nog één voorbeeld voor het alleen werken: "Fout E-12": wa
 
 # Nu jij: beoordeel Pauzehap
 
-- Havo: 4 problemen en 1 schets
-- Vwo: 5 problemen en 1 schets
+- Havo: 3 problemen en 1 schets
+- Vwo: 4 problemen en 1 schets
 - Klaar? Controleer met de rubric
 - Niet af? Huiswerk, inleveren volgende les
 
 <Timer :minuten="15" />
 
 <!--
-ZELFSTANDIG WERKEN (0:29 tot 0:44). Alleen starten als controle 1 en 5 en minstens twee van de controles 2 tot 4 goed gingen. Zo niet: eerst opdracht 2a samen met de klas doen en de tijd inkorten tot 12 minuten.
+ZELFSTANDIG WERKEN (0:29 tot 0:44). Alleen starten als controle 1 en 5 en minstens twee van de controles 2 tot 4 goed gingen. Zo niet: eerst het eerste probleem van opdracht 2 samen met de klas doen en de tijd inkorten tot 12 minuten.
 Geen computer nodig. Ik loop rond en kijk eerst bij de leerlingen die twijfelden. Havo: opdracht 2 (7 minuten), opdracht 3 (6 minuten), zelfcheck (1 minuut), overgang (1). Vwo: opdracht 2 met motivering bij de ernst (8 minuten), opdracht 3 (6), zelfcheck (1).
-Wat niet af is, is huiswerk: ongeveer 10 minuten voor havo, 8 minuten extra voor vwo (opdracht 5). Het werkblad wordt ingeleverd en beoordeeld met de rubric.
+Wat niet af is, is huiswerk: havo maakt opdracht 2 af tot 5 problemen (ongeveer 8 minuten), vwo doet opdracht 5 (ongeveer 8 minuten). Het werkblad wordt ingeleverd en beoordeeld met de rubric.
 -->
 
 ---

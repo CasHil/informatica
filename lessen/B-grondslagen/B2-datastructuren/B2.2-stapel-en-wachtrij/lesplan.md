@@ -7,7 +7,7 @@
 | **Eindtermen** | B2 (abstracte datastructuren vergelijken op elegantie en efficiëntie: de stapel en de wachtrij, en dezelfde regel op verschillende manieren gebouwd, vergeleken met stappen tellen) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet (een review door Claude Fable 5.2 is halverwege afgebroken) |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | B2.1 Rij of keten: array en gekoppelde lijst |
 | **Volgende les** | B2.3 Bomen |
 | **Voorkennis** | een lijst maken, `append` en `len` (D1.13); een methode aanroepen met een punt (D1.13, D1.15); een lijst doorlopen met `for` (D1.14); een rij en een keten, en stappen tellen met de telregels van B2.1: een vakje of knoop bekijken is 1 stap, een element naar een ander vakje zetten is 1 stap, een nieuwe knoop maken of een wijzer aanpassen is 1 stap; de verdubbelproef en het woord kwadratisch (B1.7). Eén telregel komt erbij: een element eruit halen is 1 stap. Vwo, opdracht 5: een tekst doorlopen en een dictionary opzoeken (D1.15, D1.16) |
@@ -128,7 +128,7 @@ Wat de foute antwoorden betekenen:
 - Moment 1, antwoord A (4, 6, 9): de leerling geeft de volgorde van erop leggen, dat is de wachtrij-regel. Antwoord B (9, 6, 4): de leerling legt eerst alles neer en pakt dan pas af, de tussenopdrachten tellen niet mee. Antwoord D: de leerling pakt het eerste en het laatste door elkaar.
 - Moment 2, antwoord B (2, 8, 5): de leerling gebruikt de stapel-regel. Dit is de fout om te vangen. Antwoord C (8, 2, 5): de leerling draait alles om.
 - Moment 3, antwoord A (1): de leerling denkt aan de stapel. Antwoord B (2): de leerling denkt aan de keten met kop en staart. Antwoord C (999): de leerling vergeet het eruit halen zelf.
-- Moment 4, antwoord A: de leerling denkt "in de volgorde van tekenen". Dan zou ongedaan maken je eerste streek eerst weghalen.
+- Moment 4, antwoord A: de leerling denkt "in de volgorde van tekenen". Dan zou ongedaan maken je eerste streek eerst weghalen. Antwoord C (allebei) of D (geen van beide): de leerling koppelt de situatie nog niet aan een regel; vraag "welke streek moet er als eerste weg?"
 - Moment 5, `[2, 4, 7]` voor beide: de leerling laat `pop(0)` en `pop()` samenvallen. `[4, 6, 7]` voor de stapel: de leerling doet `pop(0)` bij de stapel.
 
 ## Zelfstandig werken
@@ -141,14 +141,14 @@ Begroting per route (de computer is nodig voor opdracht 7; alles anders mag op p
 | --- | --- | --- | --- | --- |
 | 2 | Dezelfde reeks door een stapel en een wachtrij | in de les | in de les | 4 (havo), 3 (vwo) |
 | 3 | Stapel of wachtrij kiezen, vier situaties | in de les | huiswerk | 3 |
-| 4 | Stappen tellen bij drie manieren van bouwen, en een hele wachtrij afhandelen | in de les | in de les | 5 (havo), 3 (vwo) |
+| 4 | Stappen tellen bij drie manieren van bouwen (4a) en het totaal voor 1000 klanten (4b, vraag 1 en 2); 4b vraag 3 en 4c zijn huiswerk | in de les | in de les | 5 (havo), 3 (vwo) |
 | 5 | `haakjes_kloppen` schrijven met een stapel | overslaan | in de les | 6 |
 | 6 | `omkeren` volgen met een spoortabel (de `while` is D1.7) | huiswerk | huiswerk | 6 |
 | 7 | Tijd meten: `pop(0)` tegen `deque` | extra | extra | 12 (met computer opstarten) |
 
 Havo: 4 + 3 + 5 = 12 minuten. Vwo: 3 + 3 + 6 = 12 minuten. Wie bij vwo opdracht 5 niet af heeft, maakt hem thuis af.
 
-Huiswerk: havo ongeveer 10 minuten (opdracht 6, plus wat van opdracht 3 of 4 af is). Vwo ongeveer 20 minuten (3, 5 afmaken, 6).
+Huiswerk: havo ongeveer 12 minuten (opdracht 4b vraag 3 en 4c, opdracht 6, plus wat van opdracht 3 af is). Vwo ongeveer 25 minuten (3, 4b vraag 3 en 4c, 5 afmaken, 6).
 
 Ik loop eerst langs de leerlingen die bij moment 2 of 3 twijfelden.
 
@@ -167,7 +167,7 @@ Slide 18 is de vooruitblik: in een keten wijst elke knoop naar één volgende. W
 ## Differentiatie havo/vwo
 
 - **Havo:** opdracht 2, 3 en 4, met de telregels van B2.1 en met voorgetekende tabellen. Opdracht 6 (`omkeren` volgen) is huiswerk: lezen en spoor, niet schrijven.
-- **Vwo:** daarnaast opdracht 5, het schrijven van `haakjes_kloppen` met een stapel. Dat is de klassieke toepassing van een stapel: elke sluithaak hoort bij de laatste openhaak die nog open staat. Bij opdracht 4b rekent iedereen het totaal voor een hele wachtrij uit (de som 1 + 2 + … + 1000 staat als tip op het werkblad); vwo legt ook uit waarom het bij verdubbeling van n vier keer zoveel wordt (B1.7).
+- **Vwo:** daarnaast opdracht 5, het schrijven van `haakjes_kloppen` met een stapel. Dat is de klassieke toepassing van een stapel: elke sluithaak hoort bij de laatste openhaak die nog open staat. Bij opdracht 4b rekent iedereen het totaal voor een hele wachtrij uit (de som 1 + 2 + … + 1000 staat als tip op het werkblad); vwo legt in vraag 3 (huiswerk) ook uit waarom het bij verdubbeling van n vier keer zoveel wordt (B1.7).
 - **Sneller klaar (beide):** opdracht 7: `pop(0)` op een lijst tegen `popleft()` van `collections.deque` meten, met de verdubbelproef.
 - **Meer steun nodig:** bij opdracht 1 de tabel met de stapel na elke regel al half ingevuld, en bij opdracht 2 de eerste twee opdrachten voorgedaan.
 

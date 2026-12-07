@@ -1,0 +1,35 @@
+[
+  {
+    "titel": "Het stille meer",
+    "soort": "roman",
+    "auteurs": ["Eva Lind"],
+    "paginas": 312,
+    "jaar": 2019,
+    "reviews": [
+      {"lezer": "Sam", "punten": 4},
+      {"lezer": "Daan", "punten": 5}
+    ]
+  },
+  {
+    "titel": "Code en koffie",
+    "soort": "non-fictie",
+    "auteurs": ["Tim Aarts", "Lisa Mol"],
+    "paginas": 240,
+    "jaar": 2021,
+    "onderwerpen": ["programmeren", "humor"],
+    "reviews": [
+      {"lezer": "Noor", "punten": 5},
+      {"lezer": "Yara", "punten": 3}
+    ]
+  },
+  {
+    "titel": "Sterrenkijken",
+    "soort": "e-boek",
+    "auteurs": ["Eva Lind"],
+    "bestandsgrootte_mb": 4.2,
+    "jaar": 2022,
+    "reviews": [
+      {"lezer": "Milan", "punten": 4}
+    ]
+  }
+]

@@ -1,0 +1,301 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "N1.5 Een risicoanalyse maken"
+info: Informatica havo/vwo, keuzethema N Security, subdomein N1 Risicoanalyse.
+layout: cover
+transition: fade
+---
+
+# Wat eerst?
+
+Een risicoanalyse maken
+
+<!--
+Les N1.5. Vorige les: N1.4 (kwetsbaarheden in mensen). Volgende les: N2.1 (geheimschrift met één sleutel).
+Klaarleggen: wisbordjes en stiften, werkblad N1.5 (één per leerling), exit-tickets, rekenmachines (opdracht 5, vwo).
+-->
+
+---
+clicks: 1
+---
+
+# 20 mensen, elk 5% kans. Kans op minstens één misser?
+
+Ongeveer. Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['5%', '20%', '64%', '100%']" :goed="2" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). CONTROLE 1. Ophalen uit N1.4: 1 min 0,95 tot de macht 20 is 0,64.
+Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Wie A kiest, denkt dat de kans niet groeit met de groep. Wie B kiest, schat zonder te rekenen. Wie D kiest, telt 5% twintig keer op (100%): de kans groeit, maar je mag kansen niet zomaar optellen.
+Overgang: "Dat was de kans. Vandaag zetten we hem naast iets anders, en kiezen we wat we eerst aanpakken."
+-->
+
+---
+
+# Je mag twee zorgen oplossen. Welke twee?
+
+<RisicoMatrix :vast="0" />
+
+<!--
+ONTDEKKEN (0:03 tot 0:06). De verzonnen zwemclub De Dolfijn heeft geld voor twee maatregelen. Zes zorgen, A tot en met F. Ik lees ze hardop voor.
+In tweetallen kiezen ze twee letters en schrijven die op het wisbordje. Op mijn teken tegelijk omhoog. Ik tel de stemmen op het bord (A tot en met F, streepjes).
+Verwacht: de stemmen zijn verdeeld. Vraag aan een tweetal dat C koos en een tweetal dat D koos: "Waarom die?" Ze geven redenen als "dit gebeurt vaak" of "dit zou erg zijn". Ik zeg nog niet dat het twee vragen zijn.
+Ik laat het bord met de stemmen staan voor slide 5.
+-->
+
+---
+
+# Hoe vaak, en hoe erg? Geef elke zorg twee cijfers
+
+Kans: 1 zelden, 2 soms, 3 vaak. Gevolg: 1 klein, 2 middel, 3 groot.
+
+<Timer :minuten="4" />
+
+<!--
+ONTDEKKEN (0:06 tot 0:10). Werkblad opdracht 1. In tweetallen geven ze elke zorg een cijfer voor kans en een voor gevolg, met een korte reden. Ze mogen het oneens zijn met hun buur, dan schrijven ze beide cijfers op en praten erover.
+Ik loop rond en luister naar redenen. Goede vragen: "Waarom 3 en geen 2?", "Wie krijgt de schade, en hoeveel mensen?"
+Nog niet uitleggen wat de cijfers betekenen of dat je ze vermenigvuldigt. Ze doen hun eigen ding.
+-->
+
+---
+clicks: 4
+---
+
+# Zet de zes zorgen in het raster
+
+<RisicoMatrix />
+
+<!--
+ONTDEKKEN (0:10 tot 0:13). Eerst voorspellen bij elke klik: "Waar komt A?" De klas zegt het.
+Klik 1: de bolletjes gaan naar hun kolom: alleen kans. A, E en F staan rechts. Vraag: "Is dat dezelfde volgorde als jullie stemmen?"
+Klik 2: ook het gevolg. A staat rechtsboven, C linksboven, D en F onderaan. Vraag: "Waar zitten de zorgen die jullie kozen?"
+Klik 3: de vakjes krijgen een getal: kans maal gevolg. Donker is hoog (6 of meer), geel midden (3 of 4), licht laag (1 of 2). Vraag: "Wat doet het getal met rechtsboven?" Het wordt groot.
+Klik 4: de lijst op volgorde: A (9), B (6), E (6), C (3), F (3), D (2). Vraag: "Wie koos A en B? Wie koos D?" De stemmen op het bord van slide 3 tonen verschil; de matrix geeft een eerlijke reden.
+Dit zijn mijn cijfers. Jullie cijfers mogen anders zijn, als er een reden bij staat.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Risico is <Marker>kans maal gevolg</Marker>
+
+<!--
+ONTDEKKEN (0:13 tot 0:14). De ontdekking in één zin en de naam. Een risico is wat je kans maal gevolg noemt: hoe vaak het kan gebeuren en hoe erg het dan is. Eén vraag alleen is niet genoeg.
+Een leerling zegt de zin in eigen woorden. Vraag: "Waarom is een kleine kans met een enorm gevolg toch een zorg?" (C: back-up).
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Een risico scoren met kans maal gevolg
+- Risico's rangschikken en je scores verdedigen
+- Kiezen: verkleinen, vermijden, overdragen of accepteren
+
+</Stagger>
+
+<!--
+DOELEN (0:14 tot 0:15). Bewust na de ontdekking: de klas heeft zelf gemerkt dat de volgorde van hun stemmen niet overal klopt.
+Waarom dit ertoe doet: een club of bedrijf heeft nooit geld voor alles. Een risicoanalyse laat zien wat je eerst aanpakt, en waarom, zodat het geen gokken is. Dit is wat een adviseur doet voor een organisatie.
+Doel 1 controleer ik op slide 10, doel 2 op slide 12 en 15, doel 3 op slide 14 en in het exit-ticket.
+-->
+
+---
+clicks: 2
+---
+
+# Kans en gevolg krijgen elk een cijfer van 1 tot 3
+
+<Schaal />
+
+<!--
+UITLEG stap 1 (0:15 tot 0:17). Eén nieuw idee: een afgesproken schaal, met ankers, zodat twee mensen hetzelfde bedoelen met een 2. Klik 1: kans. Klik 2: gevolg.
+De ankers (minder dan eens per jaar, een paar dagen werk) zijn voor een kleine club; een bank zou andere ankers kiezen. Dat zeg ik hardop: "De schaal kies je per organisatie. Belangrijk is dat je er vooraf over eens bent."
+Vraag: "Waar ligt kans 3 voor een grote school?" (vaker, misschien dagelijks).
+Gevolg: dit is de schade van N1.2 (het belang hing af van de schade bij uitval, met hoog, midden of laag); hier krijgt het een cijfer en ankers. Kans is hier iets anders dan in N1.4: daar een percentage voor één bericht, hier hoe vaak het in de club per jaar gebeurt.
+-->
+
+---
+clicks: 4
+---
+
+# Reken het risico uit
+
+<div class="vs-ruim"><Voorspel :breed="360" :rijen="[
+  { code: 'kans 3, gevolg 3', uit: '9', bij: 'hoog' },
+  { code: 'kans 2, gevolg 3', uit: '6', bij: 'hoog' },
+  { code: 'kans 1, gevolg 3', uit: '3', bij: 'midden' },
+  { code: 'kans 3, gevolg 1', uit: '3', bij: 'midden' },
+]" /></div>
+
+<style>
+.vs-ruim :deep(.vs-rij) { grid-template-columns: var(--vs-breed) 36px 120px 1fr; }
+.vs-ruim :deep(.vs-code) { font-size: 26px; }
+</style>
+
+<div class="les-bijschrift">6 of meer: hoog. 3 of 4: midden. 1 of 2: laag.</div>
+
+<!--
+UITLEG stap 1, de som (0:17 tot 0:19). Eerst voorspellen: "Wat komt er uit?" Dan klikken.
+Rij 1: 3 maal 3 is 9. Rij 2: 2 maal 3 is 6. Rij 3 en 4: allebei 3, maar het zijn verschillende risico's: een kleine kans met een groot gevolg (C, de back-up) en een grote kans met een klein gevolg (F, het wifi-wachtwoord). Hetzelfde getal, andere aanpak (zie slide 13).
+De klassen (laag, midden, hoog) zijn een afspraak: 1 en 2 laag, 3 en 4 midden, 6 en 9 hoog (5, 7 en 8 komen niet voor met 1, 2 en 3).
+Bewust niet: kans als percentage. Dat komt bij vwo (opdracht 5).
+-->
+
+---
+clicks: 1
+---
+
+# Een risico heeft kans 2 en gevolg 3. Hoeveel?
+
+<Keuze :opties="['5', '6', '8', '9']" :goed="1" />
+
+<!--
+CONTROLE 2 (0:19 tot 0:20). Doel 1. Wisbordjes, tegelijk omhoog.
+2 maal 3 is 6, hoog (B van de zwemclub, de laptop).
+Wie A kiest (5), telt op in plaats van vermenigvuldigen. Wie C kiest (8), maakt van 2 en 3 iets met 2 tot de macht 3: verwart machtsverheffen met maal. Wie D kiest (9), pakt het hoogste getal van de schaal en maal het met zichzelf.
+Minder dan 80% goed: de matrix van slide 5 klik 3 laten zien en het getal in het vakje aanwijzen.
+-->
+
+---
+clicks: 5
+---
+
+# Zo geef je een risico een score en een reden
+
+<Denkstappen geval="Zorg E: een nepbericht 'van de bond' vraagt de penningmeester om het inlog van de trainersapp." :stappen="[
+  { vraag: 'Het risico in een zin', antwoord: 'Als iemand de penningmeester misleidt, dan kan hij roosters en telefoonnummers zien en wijzigen.' },
+  { vraag: 'Kans: welk cijfer?', antwoord: '3. Zulke berichten komen meerdere keren per jaar. Elke keer is er kans dat iemand klikt (N1.4).' },
+  { vraag: 'Gevolg: welk cijfer?', antwoord: '2. Rooster en nummers zijn weg of veranderd, de ledenlijst en het geld niet. Dagen werk.' },
+  { vraag: 'Risico en klasse', antwoord: '3 maal 2 is 6: hoog.' },
+  { vraag: 'En als mijn buur 2 zegt?', antwoord: 'Eén stap verschil: ik vraag naar zijn reden. Twee stappen: dan nemen we iets anders aan.' },
+]" />
+
+<!--
+VOORDOEN, hardop denken (0:20 tot 0:25). Eén klik per denkstap, de klas zegt de vraag voor de volgende klik. Eerst voorspellen bij klik 0: "Welke cijfers geeft de klas hieraan?" Schrijf het op een briefje.
+Klik 1: "Eerst zeg ik het risico in één zin: als [wie] via [zwakke plek], dan [gevolg]. Dan weet ik waar ik over praat, en dat is de bedreiging en de kwetsbaarheid uit N1.1 in één zin."
+Klik 2: "Kans. Wat helpt? Hoe vaak komt zoiets voor, hoeveel mensen kunnen het raken? Zulke berichten komen meerdere keren per jaar. Bij zes mensen met 5% is de kans op een misser per bericht ongeveer 26% (N1.4), en na vier berichten ruim 70%. Dus 3."
+Klik 3: "Gevolg. Wat is het ergste dat kan gebeuren? Rooster weg of veranderd, nummers van trainers gelezen. Ledenlijst en geld niet. Dagen werk, geen ramp. Dus 2."
+Klik 4: "3 maal 2 is 6. Dat is hoog, net als B en A."
+Klik 5: "Als mijn buur kans 2 zegt: dat mag. Hij geeft een reden, ik de mijne. Verschillen we één stap, dan praten we. Verschillen we twee, dan nemen we iets anders aan, bijvoorbeeld hoeveel berichten er binnenkomen. Dat gesprek is het eigenlijke werk."
+Een score is een onderbouwde schatting, geen meting. Ik zeg dat hardop.
+-->
+
+---
+clicks: 1
+---
+
+# Welke reden past bij kans 3?
+
+<Keuze :opties="['Het zou heel erg zijn', 'Het is nog nooit gebeurd', 'Het kost veel om te voorkomen', 'Het gebeurt vaker dan eens per jaar']" :goed="3" />
+
+<!--
+CONTROLE 3 (0:25 tot 0:26). Doel 2 (scores verdedigen). Wisbordjes, tegelijk omhoog.
+Goed: D, de reden hoort bij de vraag "hoe vaak". Wie A kiest, geeft een reden voor gevolg 3 (verwart de twee vragen). Wie B kiest, geeft juist een reden voor kans 1. Wie C kiest, noemt een kostenreden: de kosten komen later, bij de keuze van de maatregel.
+Minder dan 80% goed: de twee vragen op het bord: "Hoe vaak?" voor kans en "Hoe erg?" voor gevolg, met één voorbeeld bij elk.
+-->
+
+---
+clicks: 4
+---
+
+# Wat doe je met een risico?
+
+<Vier />
+
+<!--
+UITLEG stap 2 (0:26 tot 0:29). Eén nieuw idee: er zijn vier keuzes en niet iedereen is verkleinen. Eerst voorspellen bij elke klik: "Welk risico hoort hierbij?"
+Klik 1: verkleinen, bijvoorbeeld een back-up voor risico C. Verkleinen kost altijd iets (N1.2: een maatregel kan een andere eigenschap schaden). Klik 2: vermijden, bijvoorbeeld geen ledenlijst op losse laptops (risico B). Klik 3: overdragen, bijvoorbeeld een verzekering. Klik 4: accepteren, bijvoorbeeld het wedstrijdschema (risico D): de schade is klein, de maatregel zou meer kosten.
+Zeg: "Accepteren is geen vergeten, maar een keuze met een reden. Je schrijft hem op."
+Bewust nog niet: welke maatregelen precies (dat is N2).
+-->
+
+---
+clicks: 1
+---
+
+# Het wedstrijdschema wordt gewijzigd (risico 2). Wat past?
+
+<Keuze :opties="['Verkleinen met een dure beveiliging', 'Accepteren en het bijhouden', 'Overdragen met een verzekering', 'Vermijden: de site opheffen']" :goed="1" />
+
+<!--
+CONTROLE 4 (0:29 tot 0:30). Doel 3. Wisbordjes, tegelijk omhoog.
+Goed: B. Het risico is laag (2 = kans 2 maal gevolg 1): een dure maatregel kost meer dan de schade. Accepteren met een reden (en bijhouden of de kans stijgt).
+Wie A kiest, past een zware maatregel toe op een laag risico. Wie C kiest, een verzekering voor kleine schade: duurder dan de schade. Wie D kiest, stopt met iets nuttigs voor een klein risico.
+Minder dan 80% goed: slide 13 klik 4 en de matrix van slide 5 naast elkaar.
+-->
+
+---
+clicks: 1
+---
+
+# Een oud account van een vertrokken trainer werkt nog
+
+Het geeft toegang tot de ledenlijst met namen van kinderen. Geef kans en gevolg.
+
+<Keuze :opties="['Kans 1, gevolg 1', 'Kans 1, gevolg 2', 'Kans 2, gevolg 3', 'Kans 3, gevolg 1']" :goed="2" />
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:34). Werkblad opdracht 2.
+Ik doe (1 min): zorg F, het wifi-wachtwoord op het briefje. "Het risico: als een vreemde het wifi-wachtwoord kent, dan kan hij gratis internetten. Kans: iedereen kent het, dus 3. Gevolg: de wifi is gescheiden van het ledensysteem en er staat niets op, dus 1. Risico 3 maal 1 is 3: midden."
+Wij doen (1 min): zorg D, het wedstrijdschema (de klas zegt kans, gevolg en risico: 2, 1, 2).
+Jij doet (2 min, CONTROLE 5): deze slide. Goed: C, kans 2 gevolg 3 (risico 6, hoog). Het account blijft meestal ongebruikt, maar iemand die het kent kan de ledenlijst met kinderen openen.
+Wie A of B kiest, onderschat het gevolg: kinderen. Wie D kiest, ziet een grote kans maar mist het gevolg.
+Ik neem scores aan die een stap afwijken als er een reden bij staat (kans 3 mag, met reden: het account staat al jaren aan).
+Alleen verder als controle 5 goed ging.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Havo: opdracht 3, 4a (A tot en met C) en 4b
+- Vwo: opdracht 3a, 3b en 5
+- Vond je opdracht 3 lastig? Begin met 3a
+
+<Timer :minuten="11" />
+
+<!--
+ZELFSTANDIG WERKEN (0:34 tot 0:45). Alleen starten als controle 5 goed ging.
+Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
+Opdracht 6 (Python) is huiswerk voor iedereen. Havo: 1 min opstarten, 5 min opdracht 3, 5 min opdracht 4a (zorg A tot en met C) en 4b. Vwo: 1 min opstarten, 4 min opdracht 3a en 3b, 6 min opdracht 5.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Kans 2, gevolg 3: welk risico, welke klasse?
+2. Zet A, B en C in de volgorde van aanpakken
+3. Waarom accepteer je soms een risico?
+4. Wat snap je nog niet helemaal?
+
+A: kans 1, gevolg 3. B: kans 3, gevolg 2. C: kans 2, gevolg 1.
+
+<!--
+EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+Antwoorden: 1. 6, hoog. (doel 1) 2. B (6), dan A (3), dan C (2): eerst B aanpakken (doel 2). 3. Als het risico laag is, of de maatregel meer kost dan de schade; je kiest het bewust, met een reden, en schrijft het op (doel 3).
+Ik sorteer de briefjes na de les op vraag 2 en 3. Bij veel fouten bij vraag 2 begin ik N2.1 met één voorbeeld van een matrix.
+-->
+
+---
+layout: end
+---
+
+# Hoe maak je een risico kleiner?
+
+Volgende les: geheimschrift met één sleutel
+
+<!--
+AFSLUITING (0:49 tot 0:50). Vooruitblik op N2.1. Een van de risico's op de lijst van een club is dat iemand meeleest. Versleuteling is een maatregel daarvoor. De volgende les kijkt hoe goed je met één sleutel kunt versleutelen, en wanneer dat misgaat.
+-->

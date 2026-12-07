@@ -124,7 +124,7 @@ const soortNaam = { email: 'E-mail', chat: 'Chat', telefoon: 'Telefoongesprek' }
 .slidev-layout p.bk-context {
   font-size: var(--t-caption);
   color: var(--c-moss);
-  margin: 0 0 8px;
+  margin: 0 0 28px;
 }
 .bk-kaart {
   position: relative;

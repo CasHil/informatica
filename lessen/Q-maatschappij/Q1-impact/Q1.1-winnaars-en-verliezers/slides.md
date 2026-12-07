@@ -1,0 +1,358 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "Q1.1 Elke techniek heeft winnaars en verliezers"
+info: Informatica havo/vwo, keuzethema Q Maatschappelijke en individuele invloed, subdomein Q1 Maatschappelijke invloed.
+layout: cover
+transition: fade
+---
+
+# Winnaars en verliezers
+
+Elke techniek heeft ze
+
+<!--
+Les Q1.1, de eerste les van keuzethema Q. Vorige les in het curriculum: geen (Q start hier; de kern is af, F2 en F3 zijn de directe voorkennis). Volgende les: Q1.2 (werk, economie en automatisering).
+Klaarleggen: wisbordjes en stiften, werkblad Q1.1 (één per leerling), exit-tickets.
+Geen computer nodig. De Lindewijk, FlitsMarkt en alle personen zijn verzonnen.
+-->
+
+---
+clicks: 1
+---
+
+# Hoe heet iemand die iets wint of inlevert?
+
+Uit F3.3. Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Een leverancier', 'Een beheerder', 'Een bezoeker', 'Een belanghebbende']" :goed="3" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit F3.3 (de slimme deur). Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken.
+Goed: D. Wie A kiest, noemt één belanghebbende (de leverancier uit F3.3), niet het woord voor alle. Wie B of C kiest, kent het woord niet meer: slide 7 van F3.3 erbij pakken.
+Brug: "In F3.3 ging het om één school. Vandaag gaat het om een hele wijk, en om mensen die de techniek niet eens gebruiken."
+-->
+
+---
+layout: statement
+---
+
+# Een routeapp wijst de snelste weg
+
+De Lindewijk heeft een drukke hoofdweg en een rustige woonstraat.
+
+<!--
+ONTDEKKEN (0:03 tot 0:04). De Lindewijk is verzonnen. "Tien bestuurders rijden elke ochtend dezelfde kant op. De hoofdweg staat vol: 30 minuten. De woonstraat ernaast is leeg, maar langer om te rijden. Dan komt er een app die elke dag de snelste route zoekt."
+Nog niets over winnaars of verliezers zeggen.
+-->
+
+---
+
+# Een paar bestuurders krijgen de app. Wat gebeurt er?
+
+- A. Alleen zij worden sneller
+- B. Zij en de rest worden sneller
+- C. Zij worden sneller, de rest trager
+- D. Niemand merkt iets
+
+<!--
+ONTDEKKEN (0:04 tot 0:06). Voorspellen vóór kijken. Iedereen schrijft een letter op het wisbordje en steekt op. Ik tel op het bord, ik zeg niets.
+De meeste leerlingen kiezen A of C. In het model (slide 5) is het goede antwoord bij de eerste bestuurder B: hij wordt sneller (13 minuten) en de rest ook (28 minuten in plaats van 30). Ik zeg het nu niet.
+-->
+
+---
+clicks: 4
+---
+
+# Wat gebeurt er met de reistijd?
+
+<Sluipverkeer />
+
+<!--
+ONTDEKKEN (0:06 tot 0:12). Bedien deze slide in het venster dat de klas ziet. Eén klik per minuut. Vóór elke klik vraagt de klas: "Wat gebeurt er met de tijd?"
+Model (verzonnen getallen): hoofdweg = 10 + 2 keer het aantal auto's erop, woonstraat = 12 + het aantal auto's erin. Een bestuurder met de app kiest de snelste route.
+Klik 0: niemand heeft de app, 30 minuten voor iedereen, de woonstraat is leeg.
+Klik 1: één app, die bestuurder doet er 13 minuten over, de overige negen 28. Dus ook wie de app niet heeft, wint twee minuten. Vraag: "Waarom?" (er staat een auto minder op de hoofdweg).
+Klik 2: drie apps, 15 en 24 minuten.
+Klik 3: zes apps, 18 minuten voor iedereen. Het voordeel van de app is weg. Vraag: "Waarom stopt het bij zes?" (bij de zevende zou de woonstraat 19 minuten kosten en de hoofdweg 18).
+Klik 4: de balans. Bestuurders: van 30 naar 18 minuten. Bewoners van de woonstraat: van 0 naar 6 auto's langs de deur, en zij hebben de app nooit gebruikt.
+Zeg erbij: dit is een speelgoedmodel. Het laat zien wat er kan gebeuren, niet wat in een echte wijk gebeurt (kan en vinden uit F2.1).
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Verliezers gebruiken de techniek <Marker>soms niet</Marker>
+
+<!--
+ONTDEKKEN (0:12 tot 0:13). De ontdekking in één zin, net door de klas gezien: de bewoners kozen de app niet en betalen toch. Nu krijgt het een naam: een effect heeft winnaars en verliezers, ook onder mensen die de techniek niet gebruiken. Dit thema (Q) gaat over zulke effecten op mensen en samenleving.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Winnaars en verliezers noemen, ook zonder app
+- Bedoeld effect en neveneffect scheiden
+- Een effect verklaren met een keten
+
+</Stagger>
+
+<!--
+DOELEN (0:13 tot 0:14). Ze komen na de ontdekking, zodat de klas niet vooraf weet wat ze gaan zien.
+Waarom dit ertoe doet: wie een techniek bouwt, kiest of beoordeelt, moet zien wie ervan profiteert en wie de rekening krijgt, ook als die persoon er nooit voor koos. Dit thema laat zien hoe je dat netjes uitzoekt. Doel 1 wordt gecontroleerd bij controle 1 en 4, doel 2 bij controle 2, doel 3 bij controle 3 en in het exit-ticket.
+-->
+
+---
+clicks: 3
+---
+
+# Elk effect hoort bij een groep
+
+<div class="wl">
+
+<div class="wl-kop"><span>Groep</span><span>Gebruikt de app?</span><span>Effect</span></div>
+<div v-click="1" class="wl-rij"><b>Bestuurders met app</b><span>ja</span><span>winnen tijd</span></div>
+<div v-click="2" class="wl-rij"><b>Bestuurders zonder app</b><span>nee</span><span>winnen ook wat tijd</span></div>
+<div v-click="3" class="wl-rij wl-hoog"><b>Bewoners woonstraat</b><span>nee</span><span>verliezen rust</span></div>
+
+</div>
+
+<style>
+.wl { display: flex; flex-direction: column; gap: 12px; margin-top: 10px; }
+.wl-kop, .wl-rij { display: grid; grid-template-columns: 330px 220px 1fr; gap: 14px; align-items: center; }
+.wl-kop { font-size: 18px; font-weight: 900; color: var(--c-moss); }
+.wl-rij { background: #EDE5D0; border-radius: var(--r-sm); padding: 14px 18px; font-size: 24px; }
+.wl-rij b { color: var(--c-forest); }
+.wl-hoog { background: var(--c-sunflower); }
+.wl-hoog b { color: var(--c-ink); }
+</style>
+
+<!--
+UITLEG stap 1 (0:14 tot 0:16). Eén nieuw idee: bij een effect hoort een groep, en een groep kan winnen of verliezen zonder de techniek te gebruiken. Voorspel eerst: "Welke groepen zie je in de wijk?" Drie of vier antwoorden voor de eerste klik.
+Klik 1: bestuurders met de app (30 naar 18). Klik 2: bestuurders zonder de app (30 naar 18 bij zes apps; bij één app 28). Klik 3: de bewoners, de gele rij. Zij verliezen rust en veiligheid.
+Zeg: "Winnaar" en "verliezer" zijn hier korte woorden voor "wint iets" en "levert iets in". Een groep kan van allebei iets hebben. Niet iedereen kan zich in één woord vangen.
+Wat er niet bij komt: wie de verliezers moet helpen of vergoeden.
+-->
+
+---
+clicks: 1
+---
+
+# Wie is verliezer van de routeapp?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Bestuurders met de app', 'Bestuurders zonder de app', 'Bewoners van de woonstraat', 'Niemand']" :goed="2" />
+
+<!--
+CONTROLE 1 (0:16 tot 0:17), doel 1. Wisbordjes, tegelijk omhoog.
+Goed: C. De bewoners betalen met rust en veiligheid, en gebruiken de app niet.
+Wie A kiest, denkt dat winnaar en gebruiker hetzelfde zijn en andersom: kijk naar slide 5 klik 4. Wie B kiest, ziet alleen de reistijd: "en de bewoners?" Wie D kiest, ziet geen kosten buiten de tijd: vraag "wie hoort de auto's?"
+Minder dan 80% goed: slide 8 opnieuw, bij elke groep vragen "gebruikt hij het, en wat merkt hij ervan?"
+-->
+
+---
+clicks: 3
+---
+
+# Wat bedoeld was, en wat erbij kwam
+
+<div class="bn">
+
+<div class="bn-kol"><h3>Bedoeld effect</h3><p>Waarvoor de techniek is gemaakt</p></div>
+<div class="bn-kol"><h3>Neveneffect</h3><p>Niet de bedoeling, wel het gevolg</p></div>
+
+</div>
+
+<div class="bn-vb">
+<div v-click="1" class="bn-rij"><b>Bedoeld:</b> sneller aankomen</div>
+<div v-click="2" class="bn-rij bn-slecht"><b>Neveneffect:</b> een drukke woonstraat</div>
+<div v-click="3" class="bn-rij"><b>Neveneffect:</b> ook zonder app sneller</div>
+</div>
+
+<style>
+.bn { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 8px 0 14px; }
+.bn-kol h3 { font-size: 28px; color: var(--c-forest); margin: 0 0 4px; }
+.bn-kol p { font-size: 22px; margin: 0; color: var(--c-moss); }
+.bn-vb { display: flex; flex-direction: column; gap: 10px; }
+.bn-rij { background: #EDE5D0; border-radius: var(--r-sm); padding: 12px 18px; font-size: 24px; }
+.bn-rij b { color: var(--c-forest); }
+.bn-slecht { background: var(--c-sunflower); }
+.bn-slecht b { color: var(--c-ink); }
+</style>
+
+<!--
+UITLEG stap 2 (0:17 tot 0:19). Eén nieuw idee: een bedoeld effect is waarvoor de techniek is gemaakt; een neveneffect is een gevolg dat niemand bedoelde. Voorspel eerst: "Wat wilde de maker van de app bereiken?" (sneller aankomen)
+Klik 1: het bedoelde effect. Klik 2: het neveneffect dat de bewoners raakt. Klik 3: ook een neveneffect, maar een prettig: wie geen app heeft wint twee minuten bij één app. Een neveneffect is dus niet altijd slecht, en een bedoeld effect niet altijd goed.
+Let op: de maker van de app wilde niet dat bewoners hinder hebben. "Niet de bedoeling" is niet hetzelfde als "niet te voorzien". Dat laatste hoort bij voorspellen, en komt later in dit thema.
+Wat er niet bij komt: wie schuld heeft aan een neveneffect.
+-->
+
+---
+clicks: 1
+---
+
+# Welk effect was niet de bedoeling van de app?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Drukke woonstraten', 'Kortere reistijd', 'Minder wachten in de file', 'Een betere route kiezen']" :goed="0" />
+
+<!--
+CONTROLE 2 (0:19 tot 0:20), doel 2. Wisbordjes, tegelijk omhoog.
+Goed: A. De drie andere zijn waarvoor de app gemaakt is.
+Wie B, C of D kiest, noemt een bedoeld effect. Vraag: "Waarvoor is de app gemaakt?" en zet de zin "ik wil sneller aankomen" op het bord.
+Minder dan 80% goed: slide 10 opnieuw met één nieuwe techniek (bijvoorbeeld een zonnebril: bedoeld is minder licht, neveneffect is dat je minder gezichten ziet).
+-->
+
+---
+clicks: 3
+---
+
+# Een effect heeft een oorzaak en een vervolg
+
+<div class="kt">
+
+<div v-click="1" class="kt-s">App wijst de woonstraat aan</div>
+<div v-click="2" class="kt-s">Meer auto's langs de huizen</div>
+<div v-click="3" class="kt-s kt-hoog">Bewoners vinden de straat onveilig</div>
+
+</div>
+
+<style>
+.kt { display: flex; flex-direction: column; gap: 34px; margin-top: 22px; }
+.kt-s { position: relative; background: #EDE5D0; border-radius: var(--r-sm); padding: 14px 20px; font-size: 26px; width: 640px; }
+.kt-s + .kt-s { margin-left: 0; }
+.kt-s:not(:last-child)::after { content: 'dus ↓'; position: absolute; left: 24px; bottom: -30px; font-size: 22px; font-weight: 900; color: var(--c-moss); }
+.kt-hoog { background: var(--c-sunflower); }
+</style>
+
+<!--
+UITLEG stap 3 (0:20 tot 0:23). Eén nieuw idee: een effect verklaar je door de keten terug te volgen: oorzaak, effect, vervolgeffect. Elke pijl is een "dus".
+Voorspel eerst: "Bewoners vinden de straat onveilig. Hoe kwam dat?" Laat de klas de schakels zelf noemen vóór de klikken.
+Klik 1 (oorzaak), klik 2 (effect), klik 3 (vervolgeffect, geel): schakel voor schakel, steeds met "dus". Dat zijn de drie schakels van doel 3. Wie tijd over heeft vraagt: "En dan? Wat zou de gemeente doen?" Een vierde schakel (gemeente sluit de straat in de spits) is dan een nieuw vervolgeffect, maar het staat niet op de slide.
+Zeg: "Verklaren is terugkijken: je volgt de pijlen naar achteren. Voorspellen is vooruitkijken: je volgt de pijlen naar voren. Vooruitkijken doen we later in dit thema, vandaag volgen we een keten die al gebeurd is."
+Wat er niet bij komt: kansen en zekerheid bij het voorspellen.
+-->
+
+---
+clicks: 1
+---
+
+# Meer auto's in de woonstraat. Wat volgt?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['De app wordt goedkoper', 'Bewoners vinden het onveiliger', 'De hoofdweg wordt breder', 'Auto\'s worden stiller']" :goed="1" />
+
+<!--
+CONTROLE 3 (0:23 tot 0:24), doel 3. Wisbordjes, tegelijk omhoog.
+Goed: B. Het volgt uit meer auto's langs de huizen; dat is de schakel op slide 12.
+Wie A kiest, haalt een gevolg uit een andere keten (geld). Wie C kiest, verzint een oplossing in plaats van een gevolg. Wie D kiest, draait de richting om (meer auto's maakt het niet stiller).
+Vraag bij elk fout antwoord: "Volgt het uit de vorige schakel? Zeg: dus ..."
+Minder dan 80% goed: slide 12 opnieuw, nu de klas de volgende schakel zegt vóór de klik.
+-->
+
+---
+clicks: 4
+---
+
+# Voordoen: FlitsMarkt bezorgt in tien minuten
+
+<div class="vd">
+
+<div v-click="1" class="vd-rij"><b>1 Wie gebruikt het?</b><span>Drukke mensen, winnen tijd</span></div>
+<div v-click="2" class="vd-rij"><b>2 Wie niet, maar merkt het?</b><span>Winkel en voetgangers</span></div>
+<div v-click="3" class="vd-rij vd-zeker"><b>3 Wat was niet de bedoeling?</b><span>Haast bij bezorgers</span></div>
+<div v-click="4" class="vd-rij"><b>4 Wat is de keten?</b><span>Belofte, dus haast, dus racen</span></div>
+
+</div>
+
+<style>
+.vd { display: flex; flex-direction: column; gap: 14px; margin-top: 8px; }
+.vd-rij { display: grid; grid-template-columns: 430px 1fr; gap: 14px; background: #EDE5D0; border-radius: var(--r-sm); padding: 14px 18px; font-size: 24px; line-height: 1.3; }
+.vd-rij b { color: var(--c-forest); }
+.vd-zeker { background: var(--c-sunflower); color: var(--c-ink); }
+.vd-zeker b { color: var(--c-ink); }
+</style>
+
+<!--
+VOORDOEN, hardop denken (0:24 tot 0:28). FlitsMarkt is verzonnen. Elke klik is één denkstap, steeds de vier vragen in dezelfde volgorde.
+Klik 1: "Wie gebruikt het? Mensen die geen zin hebben in de winkel. Ze winnen tijd. Dat is waarvoor FlitsMarkt is gemaakt: het bedoelde effect."
+Klik 2: "Nu de vraag die ik niet mag vergeten: wie gebruikt het niet, maar merkt het wel? De kleine winkel verliest klanten. Voetgangers hebben meer fietsen op de stoep. Zij hebben niet gekozen."
+Klik 3: "Wat was niet de bedoeling? Bezorgers krijgen tien minuten. Dat geeft haast. Niemand bij FlitsMarkt wil ongelukken, dus dit is een neveneffect."
+Klik 4: "Ik schrijf de keten op: tien minuten beloven, dus haast, dus racen over de stoep. Zo verklaar ik het effect: ik ga terug van het gevolg naar de oorzaak."
+Zeg erbij: FlitsMarkt is verzonnen. Of dit in het echt gebeurt, kun je onderzoeken; dit is een voorbeeld van de vier vragen. Vanaf klik 3 zegt de klas de vraag zelf.
+-->
+
+---
+clicks: 1
+---
+
+# Samen: een deelstep bij het station
+
+Je pakt hem bij het station en zet hem overal neer. Noem één verliezer die er niet op rijdt.
+
+<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Bijvoorbeeld: voetgangers en mensen met een rolstoel (stoep versperd), of de gemeente (opruimen).
+
+</div>
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 4 (0:28 tot 0:33), doel 1. Ik doe: werkblad opdracht 2a voor met de vier vragen van slide 14 (gebruikers, niet-gebruikers, niet de bedoeling, keten). Wij doen: in tweetallen opdracht 2b, de bedoelde en neveneffecten (1,5 minuut). Jij doet: schrijf één verliezer die er niet op rijdt op je wisbordje, steek op. Dan klikken.
+Goede antwoorden: voetgangers, mensen met een rolstoel of kinderwagen, bewoners bij het station, de gemeente, de winkel die geen steps verhuurt, ouderen. Geen goed antwoord: "de gebruiker" of "het bedrijf" (dat is een winnaar of een gebruiker). Vraag dan: "Rijdt die persoon op de step?"
+Minder dan 80% goed: opdracht 2a samen afmaken met de vier vragen, en het zelfstandig werken inkorten.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Havo: opdracht 3 en 4
+- Vwo: opdracht 4 en 5a tot en met 5c
+- Klaar? Begin aan opdracht 6
+
+<Timer :minuten="12" />
+
+<!--
+ZELFSTANDIG WERKEN (0:33 tot 0:45). Alleen starten als controle 3 en 4 goed gingen. Zo niet: eerst opdracht 2a klassikaal.
+Havo: opdracht 3 (5 minuten), opdracht 4 (5 minuten). Vwo: opdracht 4 (4 minuten), opdracht 5a tot en met 5c (6 minuten); 5d is huiswerk. Opstarten en pakken: 1 tot 2 minuten, reken niet méér in.
+Opdracht 6 is huiswerk, ongeveer 10 minuten, niet inleveren. Ik loop rond en begin bij wie bij controle 1 of 3 twijfelde.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+Over een slimme videodeurbel (verzonnen).
+
+1. Een winnaar en verliezer, geen gebruikers
+2. Een bedoeld effect en een neveneffect
+3. Een keten van drie schakels
+
+<!--
+EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Volledige vragen, over de slimme videodeurbel (verzonnen: je ziet wie er aanbelt, de bel filmt ook een stuk van de straat): 1 Noem een winnaar en een verliezer die de deurbel niet gebruiken. (doel 1) 2 Noem een bedoeld effect en een neveneffect. (doel 2) 3 Schrijf een keten van drie schakels die een effect verklaart. (doel 3)
+Goed: 1 winnaar: een buurman die minder last heeft van inbrekers in de straat (kan; of het zo is, is te onderzoeken); verliezer: een voorbijganger of buurman die gefilmd wordt zonder het te kiezen. De bewoner zelf en het bedrijf dat de deurbel verkoopt tellen niet. 2 bedoeld: zien wie er aanbelt en inbrekers afschrikken; neven: buren en voorbijgangers worden gefilmd. 3 bijvoorbeeld: de deurbel filmt de straat, dus buren voelen zich bekeken, dus ruzie of wantrouwen in de straat.
+Ik sorteer de briefjes na de les op vraag 1: noemt de leerling nog steeds alleen gebruikers?
+-->
+
+---
+layout: end
+---
+
+# En wat doet een machine met je baan?
+
+Volgende les: werk en automatisering
+
+<!--
+AFSLUITING (0:49 tot 0:50). Vooruitblik op Q1.2: werk is de plek waar winnaars en verliezers het eerst zichtbaar worden. Daar gaat het om taken en banen. Ik beloof geen vast slot terug.
+-->

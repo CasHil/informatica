@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-Je kent de fysieke laag, adres en inhoud, werkgeheugen en opslag. Vandaag speel je zelf de processor van een kleine machine met één rekenvakje, A.
+Je kent de fysieke laag, adres en inhoud, werkgeheugen en opslag. Een cel is een vakje van het geheugen en het celnummer is het adres. Vandaag speel je zelf de processor van een kleine machine met één rekenvakje, A. A begint op 0.
 
 **De zes opdrachten van de machine** (n is een celnummer):
 
@@ -93,7 +93,7 @@ cel 0: ..............  cel 1: ..............  cel 2: ..............  cel 3: ....
 
 ## Opdracht 6: de machine in Python (huiswerk, beide routes)
 
-Een opdracht is een lijst met een naam en een adres, een getal is een gewoon getal. Voer dit uit met Thonny of een andere tool die je op school gebruikt.
+Een opdracht is een lijst met een naam en een adres, een getal is een gewoon getal. Een lijst mag andere lijsten bevatten: `geheugen[0]` is hier zelf de lijst `["LAAD", 8]`, dus `geheugen[0][1]` is 8. Je hoeft dit niet zelf te schrijven, alleen te lezen. Voer dit uit met Thonny of een andere tool die je op school gebruikt.
 
 ```python
 geheugen = [["LAAD", 8], ["TEL", 9], ["AFTREK", 10], ["BEWAAR", 11], ["STOP", 0], 0, 0, 0, 7, 5, 3, 0]

@@ -3,7 +3,7 @@
  * "Welke film is het populairst?" heeft drie antwoorden, afhankelijk van wat je meet.
  * Elke klik laat één opvatting van de vraag zien, met de bovenste drie films uit filmhuis.sql.
  * Het beeld hangt alleen af van het kliknummer. Zet `clicks: 3` op de slide.
- * De getallen zijn uitgevoerd op filmhuis.sql (zie antwoorden.md, "De drie opvattingen").
+ * De getallen zijn uitgevoerd op filmhuis.sql (zie antwoorden.md, opdracht 5.1).
  */
 import { computed } from 'vue'
 import { useSlideContext } from '@slidev/client'

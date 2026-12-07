@@ -1,0 +1,287 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "O1.3 Mikken en kiezen"
+info: Informatica havo/vwo, keuzethema O Usability, subdomein O1 Gebruikersinterfaces.
+layout: cover
+transition: fade
+---
+
+# Mikken en kiezen
+
+De wetten van Fitts en Hick
+
+<!--
+Les O1.3. Vorige les: O1.2 Geheugen en aandacht. Volgende les: O1.4 Ontwerpen voor iedereen.
+Klaarleggen: wisbordjes en stiften, werkblad O1.3, tikbladen (print `tikbladen.svg` op 100%, één blad per tweetal, of laat tweetallen zelf vier borden tekenen met een liniaal), pennen, een klok of stopwatch, exit-tickets.
+Brug: O1.1 ging over wat je ziet, O1.2 over wat je onthoudt. Vandaag: hoe lang duurt het om iets te raken en hoe lang om te kiezen. Ook dat zijn modellen van de gebruiker.
+-->
+
+---
+clicks: 1
+---
+
+# Zes cijfers in twee groepen. Hoeveel brokken?
+
+<Keuze :opties="['6', '3', '2', '1']" :goed="2" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). CONTROLE 1. Ophalen uit O1.2: brokken.
+Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed: C (twee brokken, bijvoorbeeld 741 en 528). Wie A kiest, telt cijfers. Wie B kiest, telt de groepen verkeerd of telt per cijfer twee.
+Wie D kiest, ziet de zes cijfers als één getal. Dat kan, maar dan ken je de code al; voor een onbekende code zijn het er twee.
+Brug: "Vorige week: wat je moet onthouden. Vandaag: wat je moet raken en moet kiezen."
+-->
+
+---
+
+# Welk bord tik je het snelst?
+
+<Bladen />
+
+<!--
+ONTDEKKEN (0:03 tot 0:07). Vier borden met twee vlakken. Je tikt tien seconden om en om met je pen, in elk bord een stip per tik.
+EERST VOORSPELLEN, op papier: schrijf de volgorde van snelst naar traagst op (bijvoorbeeld 1, 3, 2, 4). Niemand zegt het hardop.
+Bord 1: breed en dichtbij. Bord 2: smal en dichtbij. Bord 3: breed en ver. Bord 4: smal en ver. De afmetingen staan op het blad (tikbladen.svg): breed is 30 mm, smal is 5 mm, dichtbij is 60 mm tussen de midden, ver is 180 mm.
+Daarna meten: ik zeg "start", na tien seconden "stop". In tweetallen: A tikt bord 1 en bord 4, B tikt bord 2 en bord 3; de ander telt steeds de stippen in de vlakken. Tien seconden per bord, dan tellen en noteren. De scores deelt het tweetal met elkaar. Reken 4 minuten.
+Wie naast het vlak tikt, telt niet mee. Noteer elke score op het werkblad (opdracht 1).
+-->
+
+---
+
+# Wat tikte de klas?
+
+<Tikdata />
+
+<!--
+ONTDEKKEN (0:07 tot 0:12). Vraag per bord: "Wie had meer dan 30? Tussen 20 en 30? Minder dan 20?" en vul het gemiddelde ruwweg in. Of laat vijf leerlingen hun score voorlezen en neem het gemiddelde.
+Heeft de klas geen gegevens: klik op Voorbeeld (verzonnen waarden).
+Vragen die helpen: "Klopt de volgorde van je voorspelling?" "Wat is moeilijker: smaller maken of verder weg zetten?" (Bord 2 en 3: smal-dichtbij is meestal trager dan breed-ver, maar de verschillen zijn niet altijd groot.)
+Ik zeg nog niets over een wet of een formule.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Ver en klein kost tijd: <Marker>de wet van Fitts</Marker>
+
+<!--
+ONTDEKKEN (0:12 tot 0:13). Wat de klas zelf zag, krijgt een naam: de wet van Fitts (1954). Hoe verder een doel is en hoe kleiner, hoe langer het duurt om het te raken.
+Het is een model van beweging: een biologisch model van hand en oog. Afstand en breedte zijn de twee getallen.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Voorspellen welk doel sneller te raken is
+- Een ontwerp verbeteren met afstand en grootte
+- Voorspellen hoe keuzetijd groeit met het aantal opties
+
+</Stagger>
+
+<!--
+DOELEN (0:13). De doelen komen bewust na de tikproef: de klas heeft zelf gemerkt wat afstand en grootte doen.
+Waarom dit ertoe doet: een knop die te klein of te ver is, kost elke gebruiker elke keer tijd, en een menu met te veel opties kost elke keer bedenktijd. Dat telt op.
+Het derde model is een cognitief model: kiezen. Het eerste en tweede zijn bewegen.
+-->
+
+---
+
+# Speel met afstand en breedte
+
+<Fitts />
+
+<!--
+UITLEG stap 1 (0:14 tot 0:17). Bedien deze slide in het venster dat de klas ziet. Eén nieuw idee: de moeilijkheid hangt af van afstand gedeeld door breedte.
+Voorspel eerst: "Als ik de breedte verdubbel, wat gebeurt er met de tijd?" Dan het schuifje.
+Havo: kijk naar D : W. Een groter getal is een moeilijker doel. Dat is genoeg om te vergelijken.
+Vwo: de moeilijkheid ID = log2(D/W + 1) heeft de eenheid bit (nakijken: bron hieronder). De voorbeeldtijd gebruikt a = 0,1 s en b = 0,12 s per bit; echte waarden hangen van het apparaat af.
+De tikproef: bord 1 heeft D : W = 2, bord 2 = 12, bord 3 = 6 en bord 4 = 36. Vergelijk met de klas: de volgorde klopt ongeveer.
+Bewust niet: de varianten van de formule en het meten van b.
+-->
+
+---
+clicks: 1
+---
+
+# Welke knop raak je sneller, X of Y?
+
+X is 20 mm ver en 10 mm breed. Y is 200 mm ver en 40 mm breed.
+
+<Keuze :opties="['X is sneller te raken', 'Y is sneller te raken', 'Even snel', 'Hangt af van je muis']" :goed="0" />
+
+<!--
+CONTROLE 2 (0:17 tot 0:18, doel 1). Wisbordjes, dan klikken.
+Goed: A. X heeft D : W = 2, Y heeft D : W = 5. Vwo: ID 1,58 tegenover 2,58.
+Wie B kiest, kijkt alleen naar breedte: een grote knop is niet altijd sneller als hij ver weg staat.
+Wie C of D kiest, ziet geen verband tussen D : W en tijd. Terug naar de schuifjes, zet D en W op deze waarden.
+Minder dan 80% goed: nog één paar op het bord (bijvoorbeeld 40 en 30 mm tegenover 150 en 12 mm).
+-->
+
+---
+
+# Een rand van het scherm is een groot doel
+
+<Fitts met-rand />
+
+<!--
+UITLEG stap 2 (0:18 tot 0:20). Bedien deze slide in het venster dat de klas ziet. Eén nieuw idee: aan de rand stopt de cursor.
+Zet W op 10 mm en D op 120 mm. Zeg: "Heel moeilijk." Zet nu "Doel aan de rand" aan: de cursor stopt aan de rand, dus je kunt niet te ver schieten. Het doel is in de bewegingsrichting als het ware heel breed.
+Voorbeelden: de menubalk bovenaan, de Start-knop in de hoek, een knop bovenin die tegen de rand zit. (Vraag leerlingen eigen voorbeelden.)
+Dit werkt alleen als het doel echt tegen de rand zit, zonder lege strook. Een knop met 4 pixels ruimte erboven wint niets.
+Bewust niet: hoe schermranden op een telefoon (touch) werken; daar is het anders.
+-->
+
+---
+clicks: 1
+---
+
+# Waarom is een knop in de hoek makkelijk te raken?
+
+<Keuze :opties="['Hij is altijd groter', 'De cursor stopt aan de rand, je kunt niet te ver schieten', 'Hoeken zijn gevaarlijk', 'De wet van Fitts geldt niet in een hoek']" :goed="1" />
+
+<!--
+CONTROLE 3 (0:20 tot 0:21, doel 2). Wisbordjes, dan klikken.
+Goed: B. Wie A kiest, denkt dat de knop zelf groter is. Hij is even groot, maar het doel is in de bewegingsrichting niet af te overschieten.
+Wie C of D kiest, mist het idee: de rand werkt als een eindeloos doel. Terug naar de schuif met "Doel aan de rand".
+Minder dan 80% goed: nog één voorbeeld op het bord: menubalk bovenaan op een computer.
+-->
+
+---
+clicks: 6
+---
+
+# Hoeveel tijd kost kiezen uit meer opties?
+
+<Hick />
+
+<!--
+UITLEG stap 3 (0:21 tot 0:24). Bedien met kliks. Eerst voorspellen: "Bij twee opties is de balk zo hoog. Hoe hoog wordt hij bij vier?" Handen: dubbel, evenveel erbij, gelijk.
+Klik 1: twee opties, 0,35 s. Klik 2: vier opties, 0,50 s: dat is 0,15 erbij, niet het dubbele. Klik 3: acht, 0,65. Klik 4: zestien, 0,80. Klik 5: tweeëndertig, 0,95. Klik 6: vierenzestig, 1,10.
+Elke verdubbeling kost 0,15 s erbij. Dat past bij de som a + b maal log2 van n, met a = 0,2 s en b = 0,15 s: voorbeeldwaarden, geen meting (nakijken, bron hieronder).
+Koppeling met B1.3: bij binair zoeken kostte elke verdubbeling van de lijst één vergelijking erbij. Log2(n) is het aantal ja-nee-vragen om uit n opties te kiezen.
+Let op: de wet geldt voor opties die je kent en die even waarschijnlijk zijn. Een lange onbekende lijst moet je afzoeken; dat kost meer.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Elke verdubbeling kost evenveel erbij: <Marker>de wet van Hick</Marker>
+
+<!--
+UITLEG stap 3 (0:24 tot 0:25). De naam: de wet van Hick, ook Hick-Hyman (Hick, 1952; Hyman, 1953). Het is een cognitief model: kiezen kost tijd, en die tijd groeit langzaam.
+Vwo: Hick gebruikte log2(n + 1); Hyman log2(n). Voor grote n geven ze bijna dezelfde uitkomst.
+-->
+
+---
+clicks: 1
+---
+
+# Twee keer zoveel opties. Wat gebeurt er met de keuzetijd?
+
+<Keuze :opties="['Hij verdubbelt', 'Hij blijft gelijk', 'Hij halveert', 'Er komt een vast stukje bij']" :goed="3" />
+
+<!--
+CONTROLE 4 (0:25 tot 0:26, doel 3). Wisbordjes, dan klikken.
+Goed: D. Wie A kiest, denkt lineair: twee keer zoveel opties, twee keer zoveel tijd. Terug naar de balken: 2 naar 4 en 32 naar 64 verschillen evenveel.
+Wie B kiest, ziet het kleine verschil niet: meer opties kost wel tijd.
+Wie C kiest, heeft het omgedraaid.
+Minder dan 80% goed: nog één voorbeeld op het bord, 8 naar 16 opties.
+-->
+
+---
+clicks: 5
+---
+
+# Twee ontwerpen voor "Opslaan"
+
+<Beslis />
+
+<!--
+VOORDOEN, hardop denken (0:26 tot 0:31). Eén klik per denkstap. Ontwerp A: de knop is 60 mm van de cursor en 40 mm breed. Ontwerp B: 150 mm en 15 mm.
+Vóór klik 1: "Welke raakt de muis het snelst? Handen op." Dan klik 1.
+Klik 1: "Ik zie twee doelen. Ik schrijf de afstand D en de breedte W op: A is 60 en 40, B is 150 en 15."
+Klik 2: "D gedeeld door W. A is 1,5. B is 10. B is dus veel moeilijker."
+Klik 3: "Voor de moeilijkheid tel ik er 1 bij op en neem de log2: A is log2(2,5), dat is 1,32. B is log2(11), dat is 3,46."
+Klik 4: "De voorbeeldtijd is 0,1 plus 0,12 maal de moeilijkheid. A is 0,26 seconde, B is 0,52."
+Klik 5: "B kost twee keer zoveel tijd. Bij elke klik, voor elke gebruiker."
+Havo: ik stop bij klik 2 en zeg: een groter D : W geeft een langere tijd. Vwo rekent mee.
+Let op: bij een knop als "Verwijderen" wil je soms juist traag: dat is regel 5 (foutpreventie) van F1.2. Fitts zegt hoe lang het kost, niet wat goed is.
+-->
+
+---
+clicks: 1
+---
+
+# Welke "Opslaan" is sneller? Schrijf op waarom.
+
+Ontwerp 1: 12 mm breed, 150 mm van de muis. Ontwerp 2: 30 mm breed, 40 mm van de muis.
+
+<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Ontwerp 2: D : W is 1,3 tegenover 12,5.
+
+</div>
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:35, doelen 1 en 2). Wij doen: op het wisbordje schrijven leerlingen "1" of "2" en één zin met D : W. Op mijn teken tegelijk omhoog.
+Antwoord: 2 (D : W = 40 : 30 = 1,3 en 150 : 12 = 12,5). Vwo: ID = log2(2,33) = 1,22 tegenover log2(13,5) = 3,75.
+Wie "1" schrijft, kijkt naar de naam of de volgorde en niet naar D : W. Wie "2" zonder reden schrijft: vraag om de verhouding.
+Daarna: "Hoe verbeter je Ontwerp 1?" Vraag een leerling: knop breder of dichterbij of beide. Ik loop langs twee bordjes.
+Minder dan 80% goed: nog één paar op het bord, daarna door.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Begin met opdracht 2
+- Havo: opdracht 3, daarna 4a en 4b
+- Vwo: opdracht 4, daarna 5
+- Klaar? Opdracht 6
+
+<Timer :minuten="11" />
+
+<!--
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Alleen starten als controle 2 tot en met 5 goed gingen.
+Havo: opdracht 2 (3 minuten), 3 (5), 4a en 4b (3). Vwo: opdracht 2 met ID (4), 4 (3), 5 (4).
+Ik loop eerst langs wie bij de wisbordjes twijfelde. Rekenmachine bij de hand. Huiswerk: opdracht 3 (havo 3c en 3d), 4c, 4d, 5c en 5d; opdracht 6 is extra.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Wat zegt de wet van Fitts?
+2. Een knop vlak bij de rand: waarom is hij makkelijk te raken?
+3. Menu gaat van 8 naar 16 opties: wat verandert er met de keuzetijd?
+4. Wat snap je nog niet helemaal?
+
+<!--
+EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+Antwoorden: 1 (doel 1): hoe verder en kleiner een doel is, hoe langer het duurt het te raken (het gaat om D gedeeld door W). 2 (doel 2): de cursor stopt aan de rand, je kunt niet te ver schieten. 3 (doel 3): er komt een vast stukje bij (niet het dubbele).
+Ik sorteer de briefjes na de les op vraag 3: dat bepaalt of ik O1.4 begin met één voorbeeld van Hick.
+-->
+
+---
+layout: end
+---
+
+# Ver en klein kost tijd, veel opties ook
+
+Volgende les: ontwerpen voor iedereen
+
+<!--
+AFSLUITING (0:49). Drie modellen van de gebruiker: oog, geheugen en aandacht, en nu hand en keuze.
+Volgende les: O1.4, ontwerpen voor iedereen: wat als de gebruiker niet de gemiddelde gebruiker is?
+-->

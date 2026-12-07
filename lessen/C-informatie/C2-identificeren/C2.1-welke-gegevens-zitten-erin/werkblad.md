@@ -73,7 +73,7 @@ De zwemclub heeft een kaart Lid met de gegevens `naam` en `contributie per maand
 
 **c.** Het doel is: *Groeit blauw sneller dan rood?* Welke gegevens heb je nodig die de tekst nog niet geeft? Noem er twee.
 
-**d.** "21 graden" is geen meting van een plant maar een omstandigheid. Waarom moet je dat toch bewaren?
+**d.** (huiswerk) "21 graden" is geen meting van een plant maar een omstandigheid. Waarom moet je dat toch bewaren?
 
 ## Opdracht 6: je eigen context (extra)
 

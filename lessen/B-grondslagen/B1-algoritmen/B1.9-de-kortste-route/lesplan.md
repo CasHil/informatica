@@ -7,7 +7,7 @@
 | **Eindtermen** | B1 (een oplossingsrichting uitwerken tot een algoritme; een standaardalgoritme herkennen en gebruiken: de kortste route met Dijkstra; correctheid onderzoeken met een tegenvoorbeeld), B2 (een graaf als abstracte datastructuur: knopen, kanten, gewichten) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet (een review door Claude Fable 5.2 is halverwege afgebroken) |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | B1.8 Correctheid: klopt het altijd? |
 | **Volgende les** | havo: B2.1 Rij of keten (B1.10 is alleen vwo); vwo: B1.10 Groei vergelijken. Volgens de voorgestelde volgorde in curriculum.md sluit deze les leerjaar 4 af en vallen B1.10 en B2 in leerjaar 5 |
 | **Voorkennis** | een tegenvoorbeeld bewijst dat een algoritme fout is, en de zin die na elke ronde waar blijft (B1.8); een tabel stap voor stap bijhouden, spoortabel (D1.7, D2.1); vergelijken van twee getallen en optellen. Niets uit B2: de leerlingen hebben nog nooit een graaf gezien. Voor opdracht 6 (extra): dictionaries (D1.16) |
@@ -85,7 +85,7 @@ Bewust niet in deze les: hoe een programma de graaf opslaat (B2.4), hoe snel Dij
 | Klik | Wat ik zeg |
 | --- | --- |
 | 0 | "A is het begin: afstand 0, en vast. De rest is nog onbekend." |
-| 1 | "Buren van A: B is 0 + 3 = 3, C is 0 + 5 = 5, D is 0 + 7 = 7. Via A, dat schrijf ik erbij." |
+| 1 | "Buren van A zijn de knopen met een kant naar A. B is 0 + 3 = 3, C is 0 + 5 = 5, D is 0 + 7 = 7. Via A, dat schrijf ik erbij." |
 | 2 | "Wie ligt nu vast? De kleinste afstand van wat niet vastligt: B met 3." |
 | 3 | "Buren van B: E is 3 + 9 = 12. Nieuw, dus ik schrijf het op." |
 | 4 | "De kleinste van de rest: C met 5. Die ligt vast." |

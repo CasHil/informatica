@@ -38,7 +38,7 @@ Afspraak bij alle plaatjes: `#` is zwart, `.` is wit. Een rij wordt geschreven a
 
 **b.** Elk getal past in 4 bits (de stukken zijn hoogstens 12 lang, en 2 tot de macht 4 is 16). Hoeveel bits kost het plaatje met stukken? En zonder, met één bit per pixel?
 
-**c.** Een dambord van 12 bij 6 heeft rijen als `#.#.#.#.#.#.` en `.#.#.#.#.#.#`. Schrijf de eerste rij als stukken. Past het hele dambord met stukken in minder bits dan met één bit per pixel? Reken het uit.
+**c.** (huiswerk) Een dambord van 12 bij 6 heeft rijen als `#.#.#.#.#.#.` en `.#.#.#.#.#.#`. Schrijf de eerste rij als stukken. Past het hele dambord met stukken in minder bits dan met één bit per pixel? Reken het uit.
 
 ## Opdracht 3: codes lezen en tellen (havo en vwo)
 
@@ -48,7 +48,7 @@ Deze codes horen bij een weerbericht: zon is `0`, wolk is `10`, regen is `110`, 
 
 **b.** Een dag van 24 uur heeft 10 uur zon, 8 uur wolk, 4 uur regen en 2 uur storm. Hoeveel bits kost dat bericht met deze codes? Hoeveel bits met de vaste code van 2 bits per uur?
 
-**c.** Een dag heeft 24 uur storm. Hoeveel bits kost dat met de codes? Wat zegt dit over deze codes?
+**c.** (vwo: huiswerk) Een dag heeft 24 uur storm. Hoeveel bits kost dat met de codes? Wat zegt dit over deze codes?
 
 ## Opdracht 4: met of zonder verlies? (havo en vwo)
 
@@ -82,7 +82,7 @@ Een robot stuurt elk uur een melding, 20 uur lang. G (alles goed) komt 9 keer vo
 
 **d.** Hoeveel bits kost het bericht nu? Hoeveel is dat minder dan bij a?
 
-**e.** Leg uit waarom geen code het begin van een andere is.
+**e.** (huiswerk) Leg uit waarom geen code het begin van een andere is.
 
 ## Opdracht 6: Python (extra, huiswerk)
 

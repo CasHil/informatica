@@ -78,7 +78,7 @@ Eigen antwoord. Controleer dat alle vier de vormen kloppen, dat twee lijsten dez
 ## Exit-ticket
 
 1. De klas. Of: elk gegeven behalve de naam en het cijfer.
-2. `{"naam": "Sam", "klas": "4B", "cijfer": 7.5}`. Let op: aanhalingstekens bij de sleutels en bij de teksten, niet bij het cijfer; punt in plaats van komma.
+2. `{"naam": "Sam", "klas": "4B", "cijfer": 7.5}` en `{"Sam": 7.5}`. Let op: aanhalingstekens bij de sleutels en bij de teksten, niet bij het cijfer; punt in plaats van komma.
 3. De klassen zijn bij het omzetten weggelaten: in de nieuwe vorm staan alleen naam en cijfer. Een lus kan niets terughalen wat niet is bewaard.
 
 Veelgemaakte fouten: "je kunt het niet omdraaien" zonder reden; "een dictionary kan geen klassen bewaren" (dat kan wel, in een lijst van dictionaries).

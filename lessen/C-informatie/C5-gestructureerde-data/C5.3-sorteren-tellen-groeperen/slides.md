@@ -159,7 +159,7 @@ ORDER BY cijfer;
 <!--
 CONTROLE 1 (0:14 tot 0:16). Doel 1. Tabel cijfers op het werkblad: de cijfers van vak 2 zijn 7.0, 9.0, 6.0, 5.5, 8.0 en 4.0. Wisbordjes, tegelijk omhoog.
 Goed: D (4.0). Zonder DESC is de volgorde oplopend, dus het laagste cijfer staat bovenaan.
-Wie A kiest, denkt dat de standaard aflopend is (hoogste eerst). Wie B kiest, ziet geen sortering: de leerling neemt het eerste cijfer uit de tabel (7.0). Wie C kiest, heeft een ander cijfer uit het midden.
+Wie A kiest, denkt dat de standaard aflopend is (hoogste eerst). Wie B kiest, ziet geen sortering: de leerling neemt het eerste cijfer uit de tabel (7.0). Wie C kiest, pakt een cijfer uit het midden van de rij.
 Minder dan 80% goed: slide 7 klik 1 en 2 nog eens; laat de leerlingen de zes cijfers zelf op volgorde schrijven.
 -->
 
@@ -232,7 +232,7 @@ const stappen = [
 <TabelSpoor :tabel="cijfers" :toon="['cijfer_id', 'vak_id', 'cijfer']" :blokken="3" :stappen="stappen" />
 
 <!--
-UITLEG stap 3 (0:19 tot 0:22). Eén nieuw idee: GROUP BY maakt van rijen met dezelfde waarde één groep, en COUNT(*) telt per groep. Dit is de discovery van slide 4 met de echte zoekopdracht.
+UITLEG stap 3 (0:19 tot 0:22). Eén nieuw idee: GROUP BY maakt van rijen met dezelfde waarde één groep, en COUNT(*) telt per groep. Dit is de ontdekking van slide 4 met de echte zoekopdracht.
 Klik 1: de kleuren staan in de tabel verspreid: de computer verplaatst niets, hij onthoudt de groep. Klik 2: naast elkaar, zoals bij het sorteren. Klik 3: het resultaat: een regel per groep.
 Vraag: "Hoeveel rijen telt het resultaat? Hoeveel rijen telt de tabel?" 3 tegen 24. Een groep wordt één resultaatrij.
 Vraag: "Waar is vak 4?" Er zijn geen cijfers voor, dus geen groep. In C5.4 komt dit terug.
@@ -292,7 +292,7 @@ Klik 1: "Eerst de tabel: de cijfers staan in cijfers. FROM cijfers."
 Klik 2: "Ik wil per vak tellen, dus per vak één groep: GROUP BY vak_id."
 Klik 3: "Wat wil ik zien? Het vak en hoeveel cijfers: vak_id en COUNT(*). Ik geef de telling een naam: aantal." Drie resultaatrijen.
 Klik 4: "Het vak met de meeste bovenaan: ORDER BY aantal DESC. Ik mag sorteren op de naam die ik net met AS gaf."
-Klik 5: "Stel dat ik alleen de cijfers na 31 oktober wil tellen. Die eis kies ik rijen: WHERE datum > '2026-10-31'. WHERE staat vóór GROUP BY: eerst de rijen kiezen, dan groeperen." Resultaat: vak 1 heeft 4, vak 3 heeft 2; vak 2 verdwijnt omdat het geen november-cijfers heeft.
+Klik 5: "Stel dat ik alleen de cijfers na 31 oktober wil tellen. Die eis kiest rijen, dus: WHERE datum > '2026-10-31'. WHERE staat vóór GROUP BY: eerst de rijen kiezen, dan groeperen." Resultaat: vak 1 heeft 4, vak 3 heeft 2; vak 2 verdwijnt omdat het geen november-cijfers heeft.
 Zeg de volgorde van de zoekopdracht: SELECT, FROM, WHERE, GROUP BY, ORDER BY. De computer werkt van boven naar beneden, behalve SELECT: dat komt als laatste (eerst FROM, dan WHERE, dan GROUP BY, dan SELECT, dan ORDER BY).
 -->
 

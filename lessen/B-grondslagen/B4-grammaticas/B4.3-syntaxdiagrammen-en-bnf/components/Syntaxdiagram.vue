@@ -51,7 +51,7 @@ const layout = computed(() => {
   const banen = props.banen.map((b, bi) => {
     const heeftSter = b.items.some((i) => i.vorm === 'ster')
     const heeftLus = b.items.some((i) => i.vorm)
-    const top = heeftSter ? 50 : 14
+    const top = heeftSter ? 56 : 14
     const bodem = heeftLus ? 80 : 14
     const cy = y + top + H / 2
     let x = X0 + GAP / 2
@@ -80,7 +80,7 @@ const midY = computed(() => {
 const stateClass = (id: string) => ({ 'is-nu': nu.value === id, 'is-bezocht': bezocht.value.has(id) && nu.value !== id })
 const lusR = 30
 const lusDy = 52
-const ster = 40
+const ster = 46
 const markerId = `sd-pijl-${Math.floor(Math.random() * 1e6)}`
 </script>
 

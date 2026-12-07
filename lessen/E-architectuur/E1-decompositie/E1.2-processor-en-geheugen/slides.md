@@ -58,10 +58,10 @@ Bewaar het totaal in kluisje 9.
 <Kluisjes />
 
 <!--
-ONTDEKKEN (0:04 tot 0:12). Bedien deze slide in het venster dat de klas ziet. De kluisjes zijn dicht; de getallen staan in de lijst onderaan het onderdeel (14, 9, 23, 6 in kluisje 0 tot en met 3; totaal 52).
+ONTDEKKEN (0:04 tot 0:12). Bedien deze slide in het venster dat de klas ziet. De kluisjes zijn dicht; de getallen weet alleen ik (14, 9, 23, 6 in kluisje 0 tot en met 3; totaal 52).
 Drie minuten: tweetallen schrijven hun vragen op (werkblad opdracht 1). Ze kiezen zelf hoe ze het geheugen aanspreken.
 Daarna één tweetal voorlezen en ik voer hun vragen uit: LEES (klik op het kluisje), later SCHRIJF (zet de knop op SCHRIJF, typ het getal, klik op kluisje 9). Zo zien we of de lijst klopt.
-Vragen: "Hoe wist ik welk getal je wilde?" (met het nummer) "Hoeveel keer moest je mij iets vragen?" (vijf: vier keer lezen, één keer schrijven). "Wie had er minder nodig?"
+Vragen: "Hoe wist ik welk getal je wilde?" (met het nummer) "Hoeveel keer moest je mij iets vragen?" (vijf: vier keer lezen, één keer schrijven). "Hoe hield je het tussentotaal vast?" (in een hand, op papier: dat doet de processor met registers)
 Een leerling zegt in eigen woorden wat het geheugen deed en wat de processor deed. Verwacht: de processor rekende, het geheugen bewaarde en gaf alleen antwoord op een nummer.
 -->
 
@@ -257,7 +257,7 @@ Opdracht 6 is huiswerk en heeft een computer met Python nodig.
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 de processor rekent en voert opdrachten uit, het werkgeheugen bewaart tijdelijk wat nu gebruikt wordt, de opslag bewaart blijvend (doel 1). 2 A is 8, daarna 16, dus 16 op adres 5 (doel 2). 3 alles wat je niet had opgeslagen (doel 3).
-Ik sorteer de briefjes na de les op vraag 2: wie 8 of 10 schrijft, mist het rekenen of het schrijven.
+Ik sorteer de briefjes na de les op vraag 2: wie 8 schrijft, mist de optelling; wie 4 schrijft, verdubbelt het adres in plaats van de inhoud.
 -->
 
 ---

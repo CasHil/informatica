@@ -42,7 +42,7 @@ Zeg na de klik: "Die app zit in de toepassingslaag. Maar de foto moet naar een t
 
 - Zender knipt de zin in vier strookjes
 - Op een strookje staan alleen woorden
-- Geef een strookje door aan een buur op de kaart
+- Geef een strookje aan een buur
 - Ontvanger probeert de zin te lezen
 
 <!--
@@ -107,7 +107,7 @@ clicks: 3
 
 - Uitleggen waarom pakketjes een buitenkant hebben
 - Zeggen wat de ontvanger doet bij verlies
-- De vier netwerklagen noemen en een klus aanwijzen
+- Vier netwerklagen noemen, een klus aanwijzen
 
 </Stagger>
 
@@ -140,13 +140,13 @@ clicks: 1
 
 Een pakketje heeft geen stuknummer.
 
-<Keuze :opties="['Zien van wie het komt', 'Het pakketje openen', 'De stukjes op volgorde zetten', 'Zien dat het aankomt']" :goed="2" />
+<Keuze :opties="['De stukjes op volgorde zetten', 'Zien van wie het komt', 'Het pakketje openen', 'Zien dat het aankomt']" :goed="0" />
 
 <!--
 CONTROLE 1 (0:18 tot 0:19), doel 1. Wisbordjes, tegelijk omhoog.
-Goed is C: zonder nummer weet Yara de volgorde niet, en ook niet of er een stuk mist.
-Wie A kiest, leest "Van" niet: Van staat er juist wel op. Laat de klas de buitenkant nog eens opnoemen.
-Wie B kiest, denkt aan geheimhouding in plaats van aan wat er op de buitenkant moet staan: terug naar slide 8.
+Goed is A: zonder nummer weet Yara de volgorde niet, en ook niet of er een stuk mist.
+Wie B kiest, leest "Van" niet: Van staat er juist wel op. Laat de klas de buitenkant nog eens opnoemen.
+Wie C kiest, denkt aan geheimhouding in plaats van aan wat er op de buitenkant moet staan: terug naar slide 8.
 Wie D kiest, verwart aankomen met compleet zijn: aankomen kan altijd, maar Yara weet niet of alles er is.
 Minder dan 80% goed: slide 8 nog een keer, klik 4 apart: "wat gaat er mis zonder dit regeltje?"
 -->

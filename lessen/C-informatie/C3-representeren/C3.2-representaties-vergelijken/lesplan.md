@@ -7,7 +7,7 @@
 | **Eindtermen** | C3 (gegevens representeren in een geschikte datastructuur en representaties vergelijken), B2 (datastructuren vergelijken op elegantie en efficiëntie, hier met de lijst van dictionaries en de dictionary) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | C3.1 Dezelfde gegevens, andere vorm |
 | **Volgende les** | C4.1 Tellen met twee cijfers (een andere les; deze les belooft daar niets over) |
 | **Voorkennis** | wat een representatie bewaart en wat verloren gaat (C3.1); een dictionary met sleutel en waarde, `len()` (D1.16); een lijst van dictionaries doorlopen met `for` (D1.17, D1.14); een lijst met index (D1.13) |
@@ -44,7 +44,7 @@ Woorden in deze les: **sleutel** en **waarde** (D1.16), **kaart** (D1.17), **rep
 
 Tijden: 4 + 9 + 1 + 6 + 7 + 5 + 5 + 9 + 4 = 50 minuten.
 
-Loopt de les uit: laat slide 6 (de ontdekking in één zin) vallen en kort het zelfstandig werken in tot 6 minuten (alleen opdracht 3a tot en met 3c en 4a en 4b); opdracht 5 wordt huiswerk. Sla het exit-ticket nooit over.
+Loopt de les uit: laat slide 6 (de ontdekking in één zin) vallen en kort het zelfstandig werken in tot 7 minuten (alleen opdracht 3a tot en met 3c en 4a en 4b); opdracht 5 wordt huiswerk. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 

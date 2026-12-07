@@ -7,14 +7,14 @@
 | **Eindtermen** | B4 (grammatica's gebruiken om talen te beschrijven) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | B4.2 Afleiden en ontleedbomen |
 | **Volgende les** | B4.4 Reguliere expressies |
 | **Voorkennis** | grammatica, regel, terminal, nonterminal, startsymbool, een regel die zichzelf noemt maakt oneindig veel woorden (B4.1); afleiding en ontleedboom, een woord zonder boom is geen woord (B4.2); Python geeft een SyntaxError bij `007` (B4.1, slide 16) |
 
-**Aanname over B4.4.** B4.4 (reguliere expressies) wordt parallel gebouwd. Ik heb er niets van overgenomen. In deze les komen `*` en `+` voor als herhalingstekens in BNF en diagram. Wie B4.4 later geeft, mag daarop terugwijzen; deze les doet geen belofte over wat er in B4.4 staat, behalve de titel op de laatste slide.
+**Aansluiting op B4.4.** B4.4 haalt `*`, `+` en `|` uit deze les op en gebruikt de regel `decinteger ::= nonzerodigit digit* | "0"+` in opdracht 4e; houd de regel dus letterlijk zo. B4.4 geeft ook de korte uitleg van `<lijst>` aan wie op het exit-ticket de BNF van een lus niet kon schrijven.
 
-**Aanname over B3.** B3 (eindige automaten) is parallel gebouwd. Syntaxdiagrammen lijken op toestandsdiagrammen uit B3, maar de leerlingen hoeven dat niet te weten; ik leun er niet op. Het verschil: in een automaat staan de tekens op de pijlen, in een syntaxdiagram in de vakjes, en een rechthoek roept een ander diagram aan. Dat hoort bij B4.5.
+**Aansluiting op B3 en B4.5.** Syntaxdiagrammen lijken op de toestandsdiagrammen uit B3, maar de leerlingen hoeven dat niet te weten; ik leun er niet op. Vwo opdracht 6c is het voorproefje dat B4.5 ("kan dat ook met alleen lussen?") ophaalt. Het verschil: in een automaat staan de tekens op de pijlen, in een syntaxdiagram in de vakjes, en een rechthoek roept een ander diagram aan. Dat hoort bij B4.5.
 
 ## Leerdoelen
 
@@ -129,15 +129,15 @@ Wat de foute antwoorden betekenen:
 | Opdracht | Inhoud | Minuten | Havo | Vwo |
 | --- | --- | --- | --- | --- |
 | 2 | Een diagram lezen | 3 | wie opdracht 1 lastig vond | wie opdracht 1 lastig vond |
-| 3 | Van BNF naar diagram | 4 (havo a, b, c), 2 (vwo, alleen c) | in de les | in de les |
-| 4 | Van diagram naar BNF | 3 (havo), 2 (vwo) | in de les | in de les |
-| 5 | De naam uitbreiden | 3 | in de les | overslaan |
+| 3 | Van BNF naar diagram | 4 (havo a en c), 2 (vwo, alleen c) | in de les, b als huiswerk | in de les |
+| 4 | Van diagram naar BNF | 3 (havo, alleen a), 2 (vwo, alleen a) | in de les | in de les |
+| 5 | De naam uitbreiden | 3 (alleen a) | in de les | overslaan |
 | 6 | Haakjes | 6 | extra | in de les (a, b), c als huiswerk |
 | 7 | Python zelf testen | 10 (met opstarten) | extra of huiswerk | extra of huiswerk |
 
 Havo: 4 + 3 + 3 = 10 minuten (opdracht 3, 4, 5). Vwo: 2 + 2 + 6 = 10 minuten (opdracht 3c, 4, 6). Wie opdracht 2 doet, slaat een deel van opdracht 3 of 5 over. Alles behalve opdracht 7 kan op papier.
 
-Huiswerk: havo opdracht 5b en 7 (ongeveer 15 minuten); vwo opdracht 6c en 7 (ongeveer 20 minuten).
+Huiswerk: havo opdracht 3b, 4b, 5b en 7 (ongeveer 20 minuten); vwo opdracht 4b, 6c en 7 (ongeveer 20 minuten).
 
 ## Afsluiting (exit-ticket)
 
@@ -176,6 +176,6 @@ Slide 18 is de vooruitblik: de ster en de plus die we net in BNF zagen. Dat is a
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Een computer met Python voor opdracht 7 en voor de demo op slide 12 of 13 (in te typen: `007`, `700`, `000`).
 - Slide 4 en 13 zijn click-gestuurd (`Syntaxdiagram`) en werken bij vooruit, terug en springen. Slide 3, 7, 8, 9 en 10 hebben vaste diagrammen.
-- Bron en datum: de regel voor `decinteger` is vereenvoudigd uit de Python-referentie, onderdeel "Lexical analysis", "Integer literals" (docs.python.org/3/reference/lexical_analysis.html). De echte regel staat ook underscores toe. Ik heb de pagina bij het bouwen (december 2026) niet kunnen ophalen en heb de regel uit mijn hoofd vereenvoudigd en met Python zelf getoetst voor alle rijtjes cijfers tot lengte 4. Nakijken: de exacte tekst op docs.python.org en of de schrijfwijze `"1"..."9"` er nog zo staat.
-- De foutmelding bij `007` (`leading zeros in decimal integer literals are not permitted; use an 0o prefix for octal integers`) is die van Python 3.11 en nieuwer; naar mijn weten ook in oudere Python 3-versies zo (nakijken).
+- Bron en datum: de regel voor `decinteger` is vereenvoudigd uit de Python-referentie, onderdeel "Lexical analysis", "Integer literals" (docs.python.org/3/reference/lexical_analysis.html). De echte regel staat ook underscores toe. De vereenvoudigde regel is door de reviewer (december 2026) met Python zelf getoetst voor alle 11110 rijtjes cijfers tot lengte 4: geen verschillen. De pagina op docs.python.org is niet opgehaald; nakijken: de exacte tekst, ook de schrijfwijze `"1"..."9"`.
+- De foutmelding bij `007` (`leading zeros in decimal integer literals are not permitted; use an 0o prefix for octal integers`) is die van Python 3.11 en nieuwer; gecontroleerd met 3.13; in oudere 3.x-versies kan de tekst afwijken (de boodschap, voorloopnullen mogen niet, blijft gelijk).
 - Notatie: B4.1 en B4.2 gebruiken hoofdletters en een pijl, deze les gebruikt kleine letters met punthaken en `::=`. Zeg dat expliciet: het zijn twee schrijfwijzen van dezelfde regels.

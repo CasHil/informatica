@@ -56,7 +56,7 @@ clicks: 1
 ONTDEKKEN ronde 1, onthulling (0:06 tot 0:07). Bij klik 0 staan de namen door elkaar. Voor de klik: "Hoeveel kaarten stonden bij jullie op de goede plek?" (handen).
 Klik: de namen schuiven op plek, het jaartal verschijnt.
 Zeg erbij: jaartallen zijn bij benadering. Het gaat om de volgorde en de afstanden: van brief naar telegram duurde het eeuwen, van sms naar videobellen een paar jaar.
-Chat en videobellen zijn vanaf de jaren negentig op de computer; op de telefoon rond 2010. Zie lesplan, Materiaal.
+Chat is vanaf de jaren negentig op de computer, videobellen vanaf ongeveer 2003; op de telefoon rond 2010. Zie lesplan, Materiaal.
 -->
 
 ---
@@ -85,9 +85,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Zes middelen beschrijven met snelheid, bereik en blijvendheid
-- Dezelfde drie vragen op een nieuw middel toepassen
-- Een gevolg voor onze omgang uitleggen
+- Zes middelen beschrijven met drie vragen
+- Die vragen op een nieuw middel toepassen
+- Een gevolg uitleggen: kan of vinden
 
 </Stagger>
 
@@ -107,7 +107,7 @@ clicks: 1
 
 <!--
 UITLEG stap 1, snelheid (0:14 tot 0:16). Eén nieuw idee: snelheid is hoe lang het duurt voor de ander het heeft.
-Voor de klik: "Wat vond jullie rij snelheid?" Klik: de rij verschijnt. Brief dagen, telegram uren, daarna alles seconden.
+Voor de klik: "Hoe zag jullie rij snelheid eruit?" Klik: de rij verschijnt. Brief dagen, telegram uren, daarna alles seconden.
 Zeg hardop: "De balk groeit twee keer en dan blijft hij staan. Sneller dan seconden kan contact niet worden."
 Wat er niet bij komt: waarom de telefoon live is en sms niet. Dat zit in blijvendheid.
 -->
@@ -168,7 +168,7 @@ clicks: 1
 
 <!--
 UITLEG stap 3, blijvendheid (0:20 tot 0:22). Eén nieuw idee: blijvendheid is wat er na afloop over is, en bij wie.
-Niveau 1: niets (telefoon, videobellen: live, tenzij iemand opneemt). Niveau 2: bij jullie tweeën (papier, telefoon). Niveau 3: ook bij een bedrijf, en doorsturen kan.
+Niveau 1: niets (telefoon, videobellen: live, tenzij iemand opneemt). Niveau 2: bij jullie tweeën (brief, telegram, sms). Niveau 3: ook bij een bedrijf, en doorsturen kan.
 Zeg hardop: "Kijk naar de derde rij. Hij gaat omlaag bij de telefoon, omhoog bij chat, weer omlaag bij videobellen. Vragen: waarom?"
 Antwoord uit de klas ophalen: bellen gebeurt live, schrijven laat altijd iets achter.
 Wie bewaart het en wat doen ze ermee? Dat hoort bij de lessen over privacy. Hier alleen: bij chat is er een derde partij.
@@ -249,7 +249,7 @@ Je stem, maar de ander hoeft er niet bij te zijn.
 <!--
 VOORDOEN, hardop denken (0:26 tot 0:30). Voor elke klik zegt de klas het cijfer, ik denk hardop mee.
 Klik 1: "Snelheid. Noor spreekt in, het bericht is binnen seconden bij Sam. Dat is niveau 3, net als chat."
-Klik 2: "Bereik. Dit gaat naar Sam, één persoon, waar hij ook is. Niveau 2. In een groepsapp was het 3."
+Klik 2: "Bereik. Dit gaat naar Sam, één persoon, waar hij ook is. Niveau 2. Stuur ik het naar de groepsapp, dan is het 3."
 Klik 3: "Blijvendheid. Het staat in de app, bij Sam en bij Noor, en bij het bedrijf. Sam kan het morgen nog eens horen. Niveau 3, en anders dan bij de telefoon."
 Klik 4: "Wat is nu nieuw? Het is de stem van de telefoon met de blijvendheid van een brief. Sam hoeft er niet bij te zijn."
 Zeg erbij: ik stel steeds dezelfde drie vragen, in dezelfde volgorde. Dat doen jullie zo ook.
@@ -275,7 +275,7 @@ Goed: 3, 3, 3 (seconden tot minuten, naar een adres dat bij een persoon hoort, b
 Wie 2 bij snelheid schrijft, denkt aan wachten op antwoord: het bericht is er wel in seconden.
 Wie 1 bij bereik schrijft, denkt aan een adres als een huisadres. Een e-mailadres hoort bij een persoon.
 Klik: de vraag waarom het toch anders voelt. Mogelijke antwoorden: formeler, minder snel een antwoord verwacht, andere gewoontes. Dat is stap 4: gewoontes, niet techniek.
-Wie nog 3 van de 3 niet haalt, doet in het zelfstandig werk eerst opdracht B1 samen met mij. Minder dan 80% goed: nog een middel op het bord (voicemail).
+Haalt minder dan 80% de drie goede cijfers: nog een middel op het bord (voicemail), voordoen met de drie vragen, en wie twijfelt doet B1 samen met mij.
 Opmerking: e-mail is al 1971 uitgevonden maar werd pas in de jaren negentig gewoon. Een uitvinding is nog geen gebruik. Dat is historisch perspectief.
 -->
 
@@ -292,7 +292,7 @@ Opmerking: e-mail is al 1971 uitgevonden maar werd pas in de jaren negentig gewo
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Alleen starten als controle 4 en 5 goed gingen.
 Ik loop eerst langs de tweetallen die bij controle 5 twijfelden.
-Havo: B1 3 min, B2 3 min, B3 4 min, plus 1 minuut beginnen. Vwo: B3 4 min, B4 6 min, plus 1 minuut beginnen; B2 is huiswerk. Huiswerk: wat niet af is, ongeveer 10 minuten.
+Havo: B1 3 min, B2 3 min, B3 4 min, plus 1 minuut beginnen. Vwo: B3 4 min, B4 6 min, plus 1 minuut beginnen; B2 is huiswerk. Huiswerk: havo wat niet af is (ongeveer 5 minuten), vwo B2 plus wat van B4 niet af is (ongeveer 10 minuten).
 Klaar? Opdracht C op het werkblad.
 -->
 
@@ -301,8 +301,8 @@ Klaar? Opdracht C op het werkblad.
 # Laat zien wat je meeneemt
 
 1. Waar ging blijvendheid omlaag, en waarom?
-2. Een bericht verdwijnt na een uur. Geef de drie cijfers.
-3. Geef een voorbeeld van een nieuwe gewoonte: kan of vinden?
+2. Bericht verdwijnt na een uur: drie cijfers
+3. Een nieuwe gewoonte: kan of vinden?
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.

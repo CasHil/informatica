@@ -16,6 +16,8 @@ De keten erna: `kop → Yara → Sam → Noor → Daan → Eva → Lars → ×`.
 
 Veelgemaakte fout: 2 bij de keten. De leerling vergeet dat je het einde eerst moet vinden, omdat je alleen de kop kent. Een antwoord van 5 of 6: de leerling bekijkt de knopen wel, maar vergeet de nieuwe knoop of de wijzer van Lars.
 
+**d.** Eerst de wijzer van de nieuwe knoop Mo naar Lars, daarna de wijzer van Eva naar Mo. Andersom ben je Lars kwijt (slide 12). Keten: **6** (Sam, Noor, Daan en Eva bekijken: 4, een nieuwe knoop met zijn wijzer naar Lars: 1, de wijzer van Eva aanpassen: 1). Rij: **2** (alleen Lars schuift een vakje op: 1, Mo in vakje 4 neerzetten: 1).
+
 ## Opdracht 2
 
 **a.**
@@ -143,7 +145,7 @@ Er wordt gekopieerd bij toevoeging 2, 3 en 5: 1 + 2 + 4 = **7** elementen.
 
 **a.** `append`: twee keer zoveel tijd (een vast aantal stappen per element, dus twee keer zoveel elementen is twee keer zoveel werk). `insert(0, ...)`: vier keer zoveel (elke `insert` kost n stappen, en er zijn n inserts: n keer n, dus bij twee keer zoveel n vier keer zoveel).
 
-**b.** Voorbeelduitvoer (de getallen verschillen per computer): voor n = 25 000, 50 000 en 100 000 komt `append` op ongeveer 0,002, 0,003 en 0,005 seconden (verhouding ongeveer 2), en `insert(0, ...)` op ongeveer 0,09, 0,34 en 1,3 seconden (verhouding ongeveer 4). Reken ruim: de tijd schommelt, vooral bij `append`.
+**b.** Voorbeelduitvoer (de getallen verschillen per computer): voor n = 25 000, 50 000 en 100 000 komt `append` op ongeveer 0,001, 0,001 en 0,002 seconden (verhouding ongeveer 2, maar bij zulke korte tijden schommelt dat sterk), en `insert(0, ...)` op ongeveer 0,04, 0,19 en 0,8 seconden (verhouding ongeveer 4). Reken ruim: de tijd schommelt, vooral bij `append`.
 
 **c.** Een Python-lijst is een rij (array). Een nieuw element voorin zetten betekent dat alle elementen één vakje opschuiven. `append` zet alleen iets in het eerste lege vakje achteraan.
 

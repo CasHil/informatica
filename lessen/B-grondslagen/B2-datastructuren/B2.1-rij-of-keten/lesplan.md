@@ -7,7 +7,7 @@
 | **Eindtermen** | B2 (abstracte datastructuren vergelijken op elegantie en efficiëntie: de rij (array) en de keten (gekoppelde lijst), vergeleken met stappen tellen als in B1.7) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet (een review door Claude Fable 5.2 is halverwege afgebroken) |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | B1.9 De kortste route: een algoritme op een graaf (voor vwo B1.10). Deze les leunt alleen op B1.7 |
 | **Volgende les** | B2.2 Stapel en wachtrij |
 | **Voorkennis** | een lijst maken, een element opvragen met een index (vanaf 0) en `len` (D1.13); een dictionary in een lijst en `["sleutel"]` (D1.16, D1.17); `None` als "niets" (D1.11); `for` met `range()` (D1.8); stappen tellen en de verdubbelproef: twee keer zoveel getallen, hoeveel keer zoveel werk (B1.7). Vwo, opdracht 5: een functie die een lijst verandert via zijn parameter (vwo-opdrachten D1.13 en D1.14), voor 5b `while` (D1.7), en voor 5c de klassen uit D1.26. Nieuw in 5b is de schrijfwijze `is not None` ("is niet niets"); het werkblad legt hem in één zin uit |
@@ -122,6 +122,7 @@ Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 - 1a, ik doe: index 3 opvragen. "Rij: één stap. Keten: Sam, Noor, Daan, Eva: vier stappen." Ik wijs de knopen aan.
 - 1b, wij doen: Yara voorin, in tweetallen, twee minuten. Rij 6 (vijf verplaatsen en Yara neerzetten), keten 2.
 - 1c, jij doet: Mo achteraan, alleen. Na twee minuten op het wisbordje. Rij 1, keten 7 (vijf knopen bekijken, een nieuwe knoop, de wijzer van Lars).
+- 1d is huiswerk en toetst het tweede deel van doel 1: invoegen na een gegeven knoop, met de wijzers in de goede volgorde (rij 2, keten 6).
 
 Wat de foute antwoorden betekenen:
 
@@ -152,13 +153,13 @@ Begroting per route (de computer is nodig voor opdracht 7; alles anders op papie
 
 Havo: 4 + 3 + 3 = 10 minuten. Vwo: 3 + 2 + 5 = 10 minuten. Opdracht 4a is voor vwo huiswerk omdat 5a en 5b dezelfde code gebruiken.
 
-Huiswerk: havo ongeveer 10 minuten (opdracht 4b, plus 3c als die in de les niet af kwam). Vwo ongeveer 25 minuten (4a, 4b en 6).
+Huiswerk: havo ongeveer 13 minuten (opdracht 1d en 4b, plus 3c als die in de les niet af kwam). Vwo ongeveer 28 minuten (1d, 4a, 4b en 6).
 
 Ik loop eerst langs de leerlingen die bij moment 2 of 3 twijfelden.
 
 ## Afsluiting (exit-ticket)
 
-**Slide 19, 3 minuten.** Drie vragen op een briefje, naam erop, inleveren bij de deur. Onderaan schrijft de leerling wat hij nog niet snapt.
+**Slide 19, 3 minuten.** Drie vragen op een briefje, naam erop, inleveren bij de deur. Onderaan schrijft de leerling wat hij nog niet snapt. De vragen staan op de slide in kort Nederlands; ik lees ze voluit voor.
 
 1. Teken Yara voorin in `kop → Sam → Noor`. (doel 1; een nieuwe knoop Yara met een wijzer naar Sam, en de kop wijst naar Yara; Sam en Noor veranderen niet)
 2. Bij 500 namen: hoeveel stappen kost een nieuwe naam voorin, in de rij en in de keten? (doel 2; rij 501, keten 2)

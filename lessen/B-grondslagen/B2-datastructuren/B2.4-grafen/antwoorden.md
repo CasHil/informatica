@@ -91,7 +91,7 @@ Vanaf Lars:
 
 Veelgemaakte fout: Jesse in ronde 2 zetten omdat hij als derde uit de wachtrij komt. De ronde is het aantal kanten vanaf Lars, niet de plaats in de volgorde.
 
-**c.** Vanaf Roos: Roos, Lot, Sem, Kai, Fenna, Mila, Jesse, Lars. Het is precies de omgekeerde ronde-indeling: Lars staat nu het verst weg, ook op 5 kanten. De afstand tussen twee knopen is in beide richtingen gelijk.
+**c.** Vanaf Roos: Roos, Lot, Sem, Kai, Fenna, Mila, Jesse, Lars. De rondes zijn nu: Lot en Sem 1, Kai 2, Fenna 3, Mila en Jesse 4, Lars 5. Lars staat nu het verst weg, ook op 5 kanten. De afstand tussen twee knopen is in beide richtingen gelijk.
 
 ## Opdracht 5
 

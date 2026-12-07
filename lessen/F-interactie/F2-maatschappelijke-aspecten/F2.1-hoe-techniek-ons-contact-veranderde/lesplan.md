@@ -7,7 +7,7 @@
 | **Eindtermen** | F2 (de invloed van informatica op sociale interactie en persoonlijke levenssfeer herkennen en in historisch perspectief plaatsen) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | F1.3 Een interface beoordelen en verbeteren |
 | **Volgende les** | F2.2 Aandacht, algoritmen en sociale media |
 | **Voorkennis** | alleen ervaring: leerlingen gebruiken zelf chat, sms en videobellen. Geen vakkennis nodig |
@@ -16,7 +16,7 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. zes communicatiemiddelen (brief, telegram, telefoon, sms, chat, videobellen) op volgorde van opkomst zetten en per middel beschrijven wat het veranderde in snelheid, bereik en blijvendheid;
+1. voor zes communicatiemiddelen (brief, telegram, telefoon, sms, chat, videobellen) beschrijven wat het veranderde in snelheid, bereik en blijvendheid;
 2. dezelfde drie vragen toepassen op een middel dat in de les niet op de tijdlijn stond (e-mail, een verdwijnend bericht);
 3. met een eigen voorbeeld uitleggen hoe een nieuw middel de omgang tussen mensen verandert, en daarbij onderscheiden wat de techniek mogelijk maakt en wat mensen ervan vinden of maken.
 
@@ -53,7 +53,7 @@ Loopt de les uit: sla controle 4 (slide 14) over en kort het zelfstandig werken 
 - Wie "niets" schrijft: vraag wat er dan gebeurde. Dat is de les in het klein: contact kost iets, en niet alle middelen zijn er altijd.
 - Vervolgvraag: "Hoe deden jullie ouders of grootouders dit?" Zo komen telefoon, brief en misschien telegram vanzelf in beeld.
 
-**Aanname.** F1.1 tot en met F1.3 gaan over usability en interfaces; deze les heeft die kennis niet nodig. Er is geen programmeervoorkennis nodig. Ik neem aan dat F2.2 deze les opvolgt en de begrippen snelheid, bereik en blijvendheid gebruikt; F2.2 herhaalt ze zelf in zijn ophaalvraag. Voor privacy (F3.1 en verder) geldt: hier wordt alleen gezegd dat bij chat een bedrijf een kopie bewaart. Wat dat bedrijf mag, is niet dit onderwerp.
+**Aansluiting.** F1.1 tot en met F1.3 gaan over usability en interfaces; deze les heeft die kennis niet nodig, en ook geen programmeervoorkennis. F2.2 haalt in zijn ophaalvraag op dat bij chat een bedrijf een kopie bewaart (blijvendheid niveau 3) en gebruikt het onderscheid tussen wat de techniek kan en wat mensen ervan vinden of maken. Over privacy zegt deze les alleen dat bij chat een bedrijf een kopie bewaart. Wat dat bedrijf mag, hoort bij F3.
 
 ## Uitleg in kleine stappen
 
@@ -125,15 +125,15 @@ Wat de foute antwoorden betekenen:
 
 Havo: B1, B2 en B3 zijn samen 10 minuten, plus 1 minuut voor pakken en beginnen. Vwo: B3 en B4 zijn samen 10 minuten, plus 1 minuut. Het werkblad pakken en beginnen kost tijd: reken niet méér in.
 
-**Huiswerk:** wat niet af is, voor havo ongeveer 5 minuten (wat niet af is), voor vwo ongeveer 10 minuten (B2 plus wat van B4 niet af is). Opdracht C is vrijwillig, 5 minuten.
+**Huiswerk:** havo wat niet af is, ongeveer 5 minuten; vwo B2 plus wat van B4 niet af is, ongeveer 10 minuten. Opdracht C is vrijwillig, 5 minuten.
 
 ## Afsluiting (exit-ticket)
 
 **Slide 18, 4 minuten.** Drie vragen op een briefje, naam erop, inleveren bij de deur:
 
 1. Waar ging blijvendheid omlaag, en waarom? (doel 1; antwoord: bij telefoon en videobellen, omdat het live gebeurt)
-2. Een bericht verdwijnt na een uur. Geef de drie cijfers. (doel 2; zie antwoorden voor wat goed is)
-3. Geef een voorbeeld van een nieuwe gewoonte, en schrijf erbij of het kan of vinden is. (doel 3)
+2. Bericht verdwijnt na een uur: drie cijfers, met een reden. (doel 2; zie antwoorden voor wat goed is)
+3. Een nieuwe gewoonte, en erbij of het kan of vinden is. (doel 3)
 
 Na de les sorteer ik de briefjes op vraag 3. Het bepaalt of F2.2 begint met één extra voorbeeld van "kan" tegenover "vinden".
 

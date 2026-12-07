@@ -7,10 +7,10 @@
 | **Eindtermen** | E1 (structuur en werking van digitale artefacten uitleggen met de lagen fysiek, logisch en toepassing, hun componenten en de interactie daartussen) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | E1.2 Processor en geheugen |
 | **Volgende les** | E1.4 Het besturingssysteem |
-| **Voorkennis** | de fysieke laag (E1.1); adres, inhoud, LEES, SCHRIJF, registers A en B, werkgeheugen en opslag (E1.2, [lesplan](../E1.2-processor-en-geheugen/lesplan.md)); een variabele is een vakje in het geheugen (D1.2, [lesplan](../../../D-programmeren/D1-ontwikkelen/D1.2-variabelen/lesplan.md)); `if` en `while` (D1.5, D1.7) alleen voor vwo-opdracht 5 |
+| **Voorkennis** | de fysieke laag (E1.1); adres, inhoud, LEES, SCHRIJF, registers A en B, werkgeheugen en opslag (E1.2, [lesplan](../E1.2-processor-en-geheugen/lesplan.md)); een variabele is een vakje in het geheugen (D1.2, [lesplan](../../../D-programmeren/D1-ontwikkelen/D1.2-variabelen/lesplan.md)); `if`, `elif` en `while` (D1.5 tot en met D1.7) en lijsten met index (D1.13) voor het huiswerk (opdracht 6; daar staat een lijst in een lijst, uitgelegd op het werkblad) en vwo-opdracht 5 |
 
 **Aanname over de buren.** E1.2 (ook door mij gebouwd) belooft: "een echte processor krijgt zijn opdrachten uit het geheugen". Dat slot wordt hier ingelost. De oefenmachine is verzonnen en heeft maar één rekenvakje (de accumulator), terwijl E1.2 twee vakjes A en B gebruikte; ik zeg dat hardop bij slide 4. De opdrachten heten LAAD, TEL, AFTREK, BEWAAR, SPRING en STOP en lijken op de opdrachten van E1.2 (LAAD is "LEES naar A", BEWAAR is "SCHRIJF A naar"). Ik neem aan dat E1.4 begint met "wat doet het besturingssysteem met de processor", dat E1.5 beschrijft hoe een programma in Python vertaald wordt naar zulke opdrachten, en dat het keuzethema K3 (machinetaal) hierop voortbouwt. Ik beloof niets aan E1.4 behalve de vooruitblik op slide 17 (veel programma's tegelijk). In deze les zeg ik over echte processors alleen dat ze dit principe volgen; ik noem geen merken, geen instructiesets en geen klokfrequentie.
 
@@ -42,7 +42,7 @@ De doelen komen op slide 8, na het spel: de leerlingen hebben de drie stappen da
 | 0:25 | Controle 2 | 11 | Wisbordvraag teller na ophalen | Schrijft, steekt op |
 | 0:27 | Begeleide inoefening: ik doe | 12 | Doet drie opdrachten met een sprong voor | Vult de tabel van opdracht 2 mee in |
 | 0:30 | Controle 3 | 13 | Wisbordvraag na de sprong | Schrijft, steekt op |
-| 0:31 | Begeleide inoefening: wij doen, jij doet | 13 | Doet cel 4 samen, laat STOP alleen doen | Maakt opdracht 2 af |
+| 0:31 | Begeleide inoefening: wij doen, jij doet | 12 (terug) | Doet cel 4 samen, laat STOP alleen doen | Maakt opdracht 2 af |
 | 0:34 | Controle 4 | 14 | Wisbordvraag uitkomst | Schrijft, steekt op |
 | 0:35 | Zelfstandig werken | 15 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:45 | Afsluiting | 16, 17 | Exit-ticket, vooruitblik | Vult briefje in |
@@ -74,7 +74,7 @@ De tijden tellen op tot 50 minuten: 3 + 1 + 2 + 7 + 2 + 2 + 1 + 2 + 5 + 2 + 3 + 
 **Ontdekken: speel de processor (slide 3, 4 en 5, 10 minuten).** Dit is de kern van de les. De leerlingen vinden het ophaal- en uitvoerschema zelf.
 
 1. Slide 3 (1 minuut). Ik zeg de regels hardop: "Tweetallen. De een is de processor, de ander is het geheugen. Het geheugen houdt een blad vast met twaalf cellen: de bijlage van het werkblad. De processor mag dat blad niet zien. De processor mag aan het geheugen maar twee dingen vragen: wat staat er in cel 5? en: zet dit getal in cel 5. Het programma staat vanaf cel 0. Je hebt kladpapier en zes opdrachten die je kunt uitvoeren. Je voert het programma uit tot je STOP tegenkomt."
-2. Slide 4 (2 minuten). De opdrachtenkaart. Ik lees de zes opdrachten voor. Bij AFTREK zeg ik: "n is een celnummer." Over SPRING zeg ik: "dat zit er al in, we hebben het later nodig." Ik wijs erop dat de machine maar één rekenvakje heeft, A, dat begint op 0 (vorige les hadden we A en B).
+2. Slide 4 (2 minuten). De opdrachtenkaart. Ik lees de zes opdrachten voor. Bij AFTREK zeg ik: "n is een celnummer." Over SPRING zeg ik: "dat zit er al in, we hebben het later nodig." Ik wijs erop dat de machine maar één rekenvakje heeft, A, dat begint op 0 (vorige les hadden we A en B). Ik zeg ook: "Een cel is wat we vorige les een vakje noemden, en het celnummer is het adres."
 3. Slide 5 (7 minuten). Tweetallen spelen ronde 1 met geheugenblad 1 (cel 0 tot 4 het programma, cel 8, 9, 10 de getallen 7, 5, 3; uitkomst 9 in cel 11). Dan wisselen ze van rol voor ronde 2 met geheugenblad 2 (9, 4, 6; uitkomst 7). Ik zeg niets over teller, ophalen of decoderen. Ik let op wat ze op klad schrijven: meestal een getal (A) en een celnummer (waar ben ik). Vragen die helpen: "Hoe weet je welke opdracht de volgende is?" "Wat schrijf je op om niet kwijt te raken waar je bent?" Na zeven minuten stop ik.
 4. Wie al na twee minuten klaar is, doet opdracht 1a en 1b op het werkblad: wat schreef je op klad, en hoe vaak vroeg je iets aan het geheugen.
 
@@ -119,7 +119,7 @@ Wat de foute antwoorden betekenen:
 - Moment 3, A (cel 3): de leerling vergeet de sprong. B (cel 5): de leerling telt één te veel; de +1 komt pas na het ophalen. D (cel 2): de leerling springt naar de plek van de SPRING zelf.
 - Moment 4, B (50): de leerling is niet gesprongen en heeft LAAD 8 uitgevoerd. C (6): de leerling neemt A na de eerste opdracht. D (0): de BEWAAR is niet uitgevoerd.
 
-**Begeleide inoefening (slide 12, 13 en 14, 7 minuten), werkblad opdracht 2.** Het programma: cel 0 LAAD 7, cel 1 TEL 7, cel 2 SPRING 4, cel 3 LAAD 8, cel 4 BEWAAR 9, cel 5 STOP; cel 7 bevat 6, cel 8 bevat 50, cel 9 bevat 0.
+**Begeleide inoefening (slide 12, 13 en 14, 7 minuten; na controle 3 ga ik terug naar slide 12 zodat het programma in beeld is), werkblad opdracht 2.** Het programma: cel 0 LAAD 7, cel 1 TEL 7, cel 2 SPRING 4, cel 3 LAAD 8, cel 4 BEWAAR 9, cel 5 STOP; cel 7 bevat 6, cel 8 bevat 50, cel 9 bevat 0.
 
 - Ik doe (3 minuten) de eerste drie opdrachten voor, met de tabel op het bord: "Teller 0: cel 0 is LAAD 7. Teller wordt 1. Cel 7 bevat 6, A is 6." "Teller 1: TEL 7. Teller wordt 2. 6 plus 6 is 12." "Teller 2: SPRING 4. Teller wordt 3. En nu uitvoeren: SPRING zet de teller op 4. Dus na uitvoeren is de teller 4, niet 3."
 - Controle 3 (1 minuut).
@@ -141,7 +141,7 @@ Antwoord op opdracht 2: stap 1 teller 1/1, A 6; stap 2 teller 2/2, A 12; stap 3 
 
 Havo: opdracht 3 (5) en 4 (4), één minuut ruimte. Vwo: opdracht 4 (3) en 5 (6), één minuut ruimte. Wie klaar is, begint aan opdracht 6 op papier (a en c).
 
-**Huiswerk:** opdracht 6, ongeveer 15 minuten inclusief het opstarten van de computer en Thonny, voor beide routes. Havo: wat van opdracht 4 niet af is erbij (hoogstens 3 minuten). Vwo: wat van opdracht 5 niet af is erbij (hoogstens 4 minuten). De code gebruikt alleen `while`, `if`, `elif`, lijsten en indexen (D1.5 tot en met D1.14).
+**Huiswerk:** opdracht 6, ongeveer 15 minuten inclusief het opstarten van de computer en Thonny, voor beide routes. Havo: wat van opdracht 4 niet af is erbij (hoogstens 3 minuten). Vwo: wat van opdracht 5 niet af is erbij (hoogstens 4 minuten). De code gebruikt `while`, `if`, `elif`, lijsten en indexen (D1.5 tot en met D1.14) en één ding dat nog niet is behandeld: een lijst in een lijst (D1.13 laat dat bewust weg). Het werkblad legt het in twee zinnen uit (`geheugen[0][1]`), en de leerlingen hoeven het niet zelf te schrijven.
 
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 

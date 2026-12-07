@@ -7,12 +7,12 @@
 | **Eindtermen** | C4 (standaardrepresentaties van getallen en media gebruiken en aan elkaar relateren) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | C4.4 Tekst: van ASCII tot Unicode |
 | **Volgende les** | C4.6 Geluid: meten wat je hoort |
 | **Voorkennis** | bit, byte en `2 ** n` codes in n bits (C4.1), een kleurcode `#RRGGBB` als drie bytes (C4.2), tekst als rij nummers in bytes (C4.4) |
 
-Aanname over de buren: ik neem aan dat C4.4 eindigt met de vraag "hoe zet je een plaatje in nummers?" (zo staat het op de laatste slide van C4.4) en dat leerlingen een byte als acht bits en als getal van 0 tot en met 255 kennen. Uit C4.2 gebruik ik alleen dat `#RRGGBB` drie bytes zijn; ik zeg hier wat die drie bytes betekenen. C4.6 (geluid) gebruikt hetzelfde idee van meten en tellen; daar komt ook "meer metingen is nauwkeuriger". C4.7 (compressie) en C4.8 (foutdetectie) staan in `curriculum.md` na deze les. Ik zeg hier alleen dat de grootte die we uitrekenen die van het plaatje zonder compressie is, en ik leg niet uit hoe een jpg kleiner wordt.
+Aansluiting op de buren: C4.4 eindigt met de vraag "hoeveel bits kost één stipje op je scherm?" (laatste slide van C4.4). Leerlingen kennen een byte als acht bits en als getal van 0 tot en met 255. Uit C4.2 gebruik ik alleen dat `#RRGGBB` drie bytes zijn; ik zeg hier wat die drie bytes betekenen. Het exit-ticket van C4.4 (vraag 3, bytes tellen in UTF-8) bepaalt hoe ik begin, zie "Voorkennis activeren". C4.6 (geluid) gebruikt hetzelfde idee van meten en tellen; daar komt ook "meer metingen is nauwkeuriger". C4.7 (compressie) en C4.8 (foutdetectie) staan in `curriculum.md` na deze les. Ik zeg hier alleen dat de grootte die we uitrekenen die van het plaatje zonder compressie is, en ik leg niet uit hoe een jpg kleiner wordt.
 
 ## Leerdoelen
 
@@ -54,6 +54,7 @@ Loopt de les uit: sla slide 13 (resolutie) over en laat dat verschil terugkomen 
 - Wie A (6) kiest, rekent 3 keer 2.
 - Wie C (9) kiest, rekent 3 keer 3.
 - Wie D (3) kiest, telt de bits in plaats van de codes.
+- Vooraf: als veel briefjes van C4.4 bij vraag 3 fout waren ("Zoë!" is 5 bytes), zet ik "Zoë!" met de bytes 5A 6F C3 AB 21 op het bord terwijl de leerlingen schrijven (1 minuut, binnen deze 3 minuten) en zeg: een teken is niet altijd een byte; hier gaat het om bits per vakje.
 - Vervolgvraag, mondeling: "Vorige les zetten we letters om in nummers. Wat zouden we nu in nummers kunnen zetten?" Ik hoop op een plaatje of een foto. Ik schrijf het getal 8 op het bord voor stap 2.
 
 ## Uitleg in kleine stappen
@@ -131,7 +132,7 @@ Wat de foute antwoorden betekenen:
 | 3b | Bits lezen met breedte 6 (2 minuten voor havo, 1,5 voor vwo) | in de les | in de les |
 | 3c | Welke breedtes passen bij 24 bits (vwo) | geen | huiswerk |
 | 4a | Tinten bij 1, 2, 4, 8 en 24 bits (1,5 minuten, vwo 1) | in de les | in de les |
-| 4b | Bits voor 100 kleuren (vwo, 1,5 minuten) | huiswerk | in de les |
+| 4b | Bits voor 100 kleuren (vwo, 1,5 minuten) | geen | in de les |
 | 4c | Kleuren bij drie getallen lezen (1,5 minuten) | in de les | huiswerk |
 | 4d | Waarom 24 bits (vwo) | geen | huiswerk |
 | 5a | 800 bij 600 met 3 bytes (2,5 minuten, vwo 2) | in de les | in de les |
@@ -144,7 +145,7 @@ Wat de foute antwoorden betekenen:
 
 Haalbaarheid in de les: havo doet 3a, 3b, 4a, 4c en 5a: 2,5 + 2 + 1,5 + 1,5 + 2,5 = 10 minuten. Vwo doet 3b, 4a, 4b, 5a, 5b en 5e: 1,5 + 1 + 1,5 + 2 + 1,5 + 2,5 = 10 minuten.
 
-Huiswerk: havo ongeveer 20 minuten (4b, 5b, 5c, 5d, opdracht 7a en 7b), vwo ongeveer 30 minuten (3c, 4c, 4d, 5c, 5d, 5e afmaken, opdracht 6 en 7).
+Huiswerk: havo ongeveer 15 tot 20 minuten (5b, 5c, 5d, opdracht 7a en 7b), vwo ongeveer 35 minuten (3c, 4c, 4d, 5c, 5d, 5e afmaken, opdracht 6 en 7; opdracht 7c en 7d mogen vervallen als het te veel is).
 
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel zie: bits en bytes door elkaar (vergeten te delen door 8), de bytes per pixel vergeten, en breedte en hoogte optellen.
 

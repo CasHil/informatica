@@ -15,7 +15,7 @@ const problemen = [
   'De deurklink zegt trekken. Het moet duwen.',
   '"Fout 17": wat moet ik doen?',
   'Je wist per ongeluk. Terug kan niet.',
-  'Vijf stickers: je ziet "duwen" niet.',
+  'Vier stickers: je ziet "duwen" niet.',
   'Je moet onthouden welk pictogram wat doet.',
   'Het formulier laat elke datum toe.',
   'Elke keer vier tikken, ook als expert.',

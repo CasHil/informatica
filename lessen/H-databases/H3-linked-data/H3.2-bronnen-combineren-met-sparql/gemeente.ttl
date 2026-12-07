@@ -1,0 +1,12 @@
+@prefix ex: <http://example.org/> .
+
+ex:utrecht ex:naam "Utrecht" ;
+    ex:inProvincie ex:provincieUtrecht .
+ex:houten ex:naam "Houten" ;
+    ex:inProvincie ex:provincieUtrecht .
+ex:zeist ex:naam "Zeist" ;
+    ex:inProvincie ex:provincieUtrecht .
+ex:zwolle ex:naam "Zwolle" ;
+    ex:inProvincie ex:overijssel .
+ex:provincieUtrecht ex:naam "provincie Utrecht" .
+ex:overijssel ex:naam "Overijssel" .

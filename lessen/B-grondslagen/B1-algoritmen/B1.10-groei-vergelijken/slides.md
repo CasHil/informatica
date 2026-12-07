@@ -210,6 +210,11 @@ Reken 3n² + 5n + 20 uit en vergelijk met 4n². Zeg het voor je klikt.
   { code: 'n = 9', uit: '308 ≤ 324', bij: 'blijft eronder' },
 ]" :breed="150" />
 
+<style>
+:deep(.vs-rij) { grid-template-columns: 150px 36px 280px 1fr !important; }
+:deep(.vs-uit) { white-space: nowrap; }
+</style>
+
 <div v-click="4" class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
 Vaste factor c = 4, grens n₀ = 8: vanaf n₀ hoogstens c · n² stappen.

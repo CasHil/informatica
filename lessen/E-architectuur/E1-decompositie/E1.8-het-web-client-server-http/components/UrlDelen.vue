@@ -17,7 +17,7 @@ const delen = [
 ]
 const zinnen = [
   'Een URL is het adres van één pagina. Wat zit erin?',
-  'Het schema: met welke afspraak praat de browser? https is http met versleuteling, zie E2.2.',
+  'Het schema: met welke afspraak praat de browser? Bij https komt er versleuteling bij: dat komt later.',
   'De host: de computer met de website. DNS zoekt hier het adres bij.',
   'Het pad: welke pagina op die computer. Het komt in de eerste regel van het verzoek.',
 ]

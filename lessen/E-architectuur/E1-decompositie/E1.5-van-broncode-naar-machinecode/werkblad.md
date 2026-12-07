@@ -2,26 +2,26 @@
 
 Naam: ............................................  Klas: ..............
 
-De kleine machine heeft zes instructies:
+De kleine machine van E1.3 krijgt twee aanpassingen. Een `#` voor een getal betekent: het getal zelf, niet een celnummer. Nieuw is ook `TOON`.
 
 | Instructie | Wat de machine doet |
 | --- | --- |
-| `LAAD n` | zet het getal n in het rekenvakje |
-| `HAAL a` | zet de inhoud van vakje a in het rekenvakje |
-| `TEL n` | tel n op bij het rekenvakje |
-| `AFTREK n` | trek n af van het rekenvakje |
-| `BEWAAR a` | zet het rekenvakje in vakje a |
-| `TOON a` | laat de inhoud van vakje a op het scherm zien |
+| `LAAD a` | zet de inhoud van cel a in A (zoals in E1.3) |
+| `LAAD #n` | zet het getal n zelf in A |
+| `TEL a` en `TEL #n` | tel de inhoud van cel a, of het getal n, bij A op |
+| `AFTREK a` en `AFTREK #n` | trek de inhoud van cel a, of het getal n, van A af |
+| `BEWAAR a` | zet A in cel a (zoals in E1.3) |
+| `TOON a` | laat de inhoud van cel a op het scherm zien |
 
 Het vertaalblad:
 
 | Python | Kaartjes |
 | --- | --- |
-| `x = n + m` (twee getallen) | LAAD n, TEL m, BEWAAR (vakje van x) |
-| `x = n - m` | LAAD n, AFTREK m, BEWAAR (vakje van x) |
-| `y = x + n` (variabele plus getal) | HAAL (vakje van x), TEL n, BEWAAR (vakje van y) |
-| `y = x - n` | HAAL (vakje van x), AFTREK n, BEWAAR (vakje van y) |
-| `print(x)` | TOON (vakje van x) |
+| `x = n + m` (twee getallen) | LAAD #n, TEL #m, BEWAAR (cel van x) |
+| `x = n - m` | LAAD #n, AFTREK #m, BEWAAR (cel van x) |
+| `y = x + n` (variabele plus getal) | LAAD (cel van x), TEL #n, BEWAAR (cel van y) |
+| `y = x - n` | LAAD (cel van x), AFTREK #n, BEWAAR (cel van y) |
+| `print(x)` | TOON (cel van x) |
 
 ## Opdracht 1: vertalen en uitvoeren
 
@@ -33,7 +33,7 @@ y = x + 1
 print(y)
 ```
 
-`x` is vakje 0 en `y` is vakje 1. Schrijf de kaartjes op en voer ze uit.
+`x` is cel 0 en `y` is cel 1. Schrijf de kaartjes op en voer ze uit.
 
 Kaartjes: ..............................................................................
 
@@ -47,19 +47,19 @@ q = p - 3
 print(q)
 ```
 
-`p` is vakje 0 en `q` is vakje 1.
+`p` is cel 0 en `q` is cel 1.
 
 Kaartjes: ..............................................................................
 
 Wat laat het programma zien? ........
 
-**c.** (extra) Hier zijn kaartjes. Schrijf het Python-programma dat erbij hoort. Vakje 0 heet `punten` en vakje 1 heet `bonus`.
+**c.** (extra) Hier zijn kaartjes. Schrijf het Python-programma dat erbij hoort. Cel 0 heet `punten` en cel 1 heet `bonus`.
 
 ```
-LAAD 25
+LAAD #25
 BEWAAR 0
-HAAL 0
-TEL 10
+LAAD 0
+TEL #10
 BEWAAR 1
 TOON 1
 ```
@@ -112,7 +112,7 @@ RETURN_VALUE
 
 **c.** Een bestand met `print("een")`, `print("twee")` en `print("drie"` geeft alleen een `SyntaxError`. Een bestand met `print("een")`, `print("twee")` en `pritn("drie")` laat eerst "een" en "twee" zien en geeft dan een `NameError`. Leg uit waarom het verschil zo is, met wat je nu weet over vertalen.
 
-**d.** Sommige systemen vertalen de vaak gebruikte stukken van een programma pas tijdens het draaien naar machinecode (just-in-time). Welk voordeel van de interpreter en welk voordeel van de compiler probeert dit te combineren?
+**d.** (thuis, als er geen tijd was) Sommige systemen vertalen de vaak gebruikte stukken van een programma pas tijdens het draaien naar machinecode (just-in-time). Welk voordeel van de interpreter en welk voordeel van de compiler probeert dit te combineren?
 
 ## Opdracht 5: probeer het zelf (huiswerk, computer nodig)
 

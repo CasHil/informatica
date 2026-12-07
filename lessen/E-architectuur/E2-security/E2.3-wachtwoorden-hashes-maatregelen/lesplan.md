@@ -7,12 +7,12 @@
 | **Eindtermen** | E2 (enkele bedreigingen en veelgebruikte technische maatregelen benoemen en relateren aan architectuurelementen: hier hash met zout, tweede stap, updates, firewall en back-up, elk gekoppeld aan een laag) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | E2.2 Versleuteling |
 | **Volgende les** | geen in E2 (daarna F1.1; de mens als schakel komt in F4) |
 | **Voorkennis** | de drie eigenschappen en de drie lagen met de bedreigingen uit E2.1; het open slot (publieke sleutel) uit E2.2; een bibliotheek importeren (D1.21), functie met `return` (D1.11), `if` en `else` (D1.5), machtsverheffen met `**` (D1.4) |
 
-**Aanname over E1, E2.1 en E2.2.** Ik gebruik de woorden uit E1.1: fysieke laag, logische laag, toepassingslaag. Een maatregel koppel ik aan de laag waar de zwakke plek zit of waar de schade ontstaat: HTTPS aan de logische laag (de pakketjes onderweg, zoals in E2.2), updates aan de laag van de app of het besturingssysteem, een firewall aan de logische laag, een back-up aan de fysieke laag (een kopie is hardware op een andere plek), het inloggen en de hash aan de toepassingslaag. Het huiswerk van E2.1 (opdracht 5, eigen ideeën tegen zes bedreigingen) is het startpunt van de begeleide inoefening en van opdracht 1 en 4. Ik gebruik van E1 niets anders dan de drie lagen; hoe het besturingssysteem of het netwerk precies werkt, komt hier niet terug.
+**Lagen.** Ik gebruik de woorden uit E1.1 en E1.9: fysieke laag, logische laag, toepassingslaag. Regel, zoals in E2.1 en E2.2: een maatregel krijgt de laag waar de zwakke plek zit die hij dichtmaakt. HTTPS: de logische laag (de pakketjes onderweg, E2.2). Updates: de laag van de fout, dus toepassingslaag voor een fout in een app en logische laag voor een fout in het besturingssysteem. Firewall: de logische laag. Tweede stap en hash met zout: de toepassingslaag (het inloggen is onderdeel van de app). Een versleutelde usb-stick: de fysieke laag (de stick kan kwijtraken). Een back-up is de enige uitzondering: hij dicht geen zwakke plek maar laat je herstellen, en krijgt de laag van de kopie: de fysieke laag (hardware op een andere plek). Die uitzondering zeg ik hardop. Het huiswerk van E2.1 (opdracht 5, eigen ideeën tegen zes bedreigingen) is het startpunt van de begeleide inoefening en van opdracht 1 en 4. Ik gebruik van E1 niets anders dan de drie lagen; hoe het besturingssysteem of het netwerk precies werkt, komt hier niet terug.
 
 **Wat bewust weg is:** social engineering, afspraken en gewoontes (domein F4); hoe SHA-256 vanbinnen werkt; peper, bcrypt en argon2 (alleen als opmerking bij vwo); certificaten; VPN en antivirus.
 
@@ -119,7 +119,7 @@ Wat de foute antwoorden betekenen:
 **Begeleide inoefening (slide 17, 4 minuten), werkblad opdracht 1.** Leerlingen pakken hun huiswerk van E2.1 (opdracht 5) erbij. Wie het niet heeft, werkt mee vanaf het scherm.
 
 - Ik doe: "Meekijken op open wifi. Wat is de zwakke plek? De pakketjes onderweg: logische laag. Welke maatregel? Versleutelen, HTTPS." Ik schrijf maatregel en laag op het bord.
-- Wij doen: "Een virus versleutelt alle bestanden." De klas zegt voor, ik schrijf: updates en een back-up. Eén bedreiging, twee maatregelen in twee lagen: updates dichten de fout waardoor het virus binnenkwam, een back-up laat je herstellen. Dit zeg ik expliciet.
+- Wij doen: "Een virus versleutelt alle bestanden." De klas zegt voor, ik schrijf: updates (logische laag, het besturingssysteem; zo deelt E2.1 dit geval in) en een back-up (fysieke laag). Eén bedreiging, twee maatregelen in twee lagen: updates dichten de fout waardoor het virus binnenkwam, een back-up laat je herstellen. Dit zeg ik expliciet.
 - Jij doet (controle 6): "Water in de serverruimte." Wisbordje, twee woorden, tegelijk omhoog: back-up op een andere plek, fysieke laag.
 
 Daarna vraag ik: "Welk idee uit je huiswerk past bij een van deze maatregelen?" Twee of drie leerlingen noemen er één. Zo komt de belofte van E2.1 uit.
@@ -133,7 +133,7 @@ Daarna vraag ik: "Welk idee uit je huiswerk past bij een van deze maatregelen?" 
 | 2 | Inloggen met een hash lezen (hashes vergelijken) | in de les | overslaan | 2 minuten |
 | 3a tot en met 3c | Rekenen met raadtijden | in de les | in de les | 4 minuten |
 | 3d | Trage hash (alleen vwo) | niet | in de les | 1 minuut |
-| 3e | Waarom alleen bij willekeurige wachtwoorden | huiswerk | in de les | 0 minuten (zinnetje) |
+| 3e | Waarom alleen bij willekeurige wachtwoorden | huiswerk | huiswerk | 1 minuut |
 | 4a en 4b | Zes bedreigingen, maatregel, laag, eigenschap | in de les | in de les | 3 minuten havo, 4 minuten vwo |
 | 4c | Tweede stap en beschikbaarheid | niet | huiswerk | 3 minuten |
 | 5a tot en met 5d | Python: hash, login, zout | huiswerk | huiswerk | 15 minuten |
@@ -142,7 +142,7 @@ Daarna vraag ik: "Welk idee uit je huiswerk past bij een van deze maatregelen?" 
 
 De eerste minuut gaat op aan opstarten (opdracht opzoeken, rekenmachine pakken). Havo: 1 + 2 + 4 + 3 = 10. Vwo: 1 + 4 + 1 + 4 = 10 (opdracht 4c is dan huiswerk). Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 
-**Huiswerk:** opdracht 5 (computer, ongeveer 15 minuten, beide routes). Havo erbij: 3e (1 minuut). Vwo erbij: 4c (3 minuten) en 5e (5 minuten). Havo totaal ongeveer 16 minuten, vwo ongeveer 24 minuten.
+**Huiswerk:** opdracht 5 (computer, ongeveer 15 minuten) en 3e (1 minuut) voor beide routes. Vwo erbij: 4c (3 minuten) en 5e (5 minuten). Havo totaal ongeveer 16 minuten, vwo ongeveer 24 minuten.
 
 ## Afsluiting (exit-ticket)
 
@@ -169,7 +169,7 @@ Slide 20, 1 minuut: vooruitblik. De maatregelen van vandaag zijn techniek. Een s
 | Misconceptie | Hoe je hem herkent | Wat helpt |
 | --- | --- | --- |
 | Een hash is versleuteling die je kunt ontsleutelen | Moment 2, antwoord C; "de site ontsleutelt je wachtwoord" | Versleutelen heeft een sleutel en kan terug; een hash is een eenrichtingsmachine (slide 7) |
-| Een site die je wachtwoord kan mailen is gewoon een site | Moment 2, antwoord A is juist goed, B en C niet | Slide 8: "Waar haalt de server het wachtwoord vandaan?" |
+| Een site die je wachtwoord kan mailen bewaart het veilig | Moment 2, antwoord B, C of D | Slide 8: "Waar haalt de server het wachtwoord vandaan?" |
 | Zout moet geheim blijven | "Maar als iemand het ziet?" | Slide 11, klik 3: het zout hoeft niet geheim, het maakt hashes uniek |
 | Meer soorten tekens is altijd sterker dan langer | Moment 4, antwoord C | Opdracht 3c: vier letters erbij is veel meer winst dan 94 soorten |
 | Elk lang wachtwoord is veilig | Een leerling kiest een lange zin uit een liedje | De tijden gelden alleen voor willekeurige keuzes; een woord of zin op een lijst is veel sneller te raden (opdracht 6) |

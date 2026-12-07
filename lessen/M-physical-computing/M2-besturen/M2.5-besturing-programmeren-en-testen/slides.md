@@ -1,0 +1,282 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "M2.5 Practicum: de besturing programmeren en testen"
+info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M2 Besturen.
+layout: cover
+transition: fade
+---
+
+# De besturing programmeren
+
+Practicum in drie lessen. Les 2: programmeren en testen
+
+<!--
+Les M2.5, de tweede van drie practicumlessen. Vorige les: eisen, model en opstelling (M2.4). Volgende les: afronden en laten zien (M2.6).
+Klaarleggen: werkblad M2.5 (één per leerling) en het werkblad van M2.4 (ze hebben het bij zich), wisbordjes en stiften, briefjes voor het exit-ticket, mijn lijst voor de regelvragen.
+Eén computer met Python 3.11 of nieuwer per tweetal. In de map van elk tweetal: sim_microbit.py en scenarios.py (map materiaal van M2.4) en het sjabloon van hun proces (map materiaal van deze les).
+-->
+
+---
+clicks: 1
+---
+
+# De sensor geeft 430. Hoeveel graden?
+
+```python
+graden = pin0.read_analog() / 20
+```
+
+<Keuze :opties="['21,5', '8600', '430', '20']" :goed="0" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit M2.4: ijken. De sensor geeft een getal, de ijkfactor maakt er graden van.
+Iedereen schrijft een letter op het wisbordje, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed is A: 430 gedeeld door 20 is 21,5.
+Wie B kiest, vermenigvuldigt in plaats van deelt. Wie C kiest, vergeet de omrekening. Wie D neemt de ijkfactor zelf.
+Brug: "In jullie programma staat zo'n regel bovenaan de lus. Vandaag komt de rest."
+-->
+
+---
+clicks: 8
+---
+
+# Wat doet de verwarming bij 20,2 graden?
+
+<Geheugen />
+
+<!--
+ONTDEKKEN (0:03 tot 0:09). Bedien deze slide in het venster dat de klas ziet. Eerst voorspellen, dan klikken.
+De klas kent het diagram van de kamer uit M2.4: aan onder 19,5 graden, uit boven 20,5. Zeven metingen na elkaar. Links een besturing die alleen naar de meting kijkt (aan onder 20), rechts een besturing die het diagram volgt.
+Klik 1 en 2: meting 19,4 en 19,8. Links: aan, aan. Rechts: aan, aan. Geen verschil.
+Voor klik 3 vraag ik: "Meting 3 is 20,2. Staat de verwarming aan of uit? Wisbordje A of B." Links is het uit (20,2 is niet onder 20). Rechts blijft hij aan: hij is pas uit boven 20,5. Klik 3 en laat zien dat de twee kolommen nu verschillen: dat is al een eerste verrassing.
+Klik 4 tot en met 7: 20,6 (uit), 20,2 (uit, rechts nog steeds uit), 19,8 (links aan, rechts nog uit) en 19,4 (aan). Voor klik 6 vraag ik opnieuw: "19,8: aan of uit?" Eerder was het aan, nu uit.
+Klik 8: de rijen met een verschil zijn geel. "Dezelfde meting, twee antwoorden. Wat weet de rechter besturing wat de linker niet weet?" Wat er daarvoor was.
+Een leerling zegt het in eigen woorden. Vraag door: "Wat heeft jullie diagram dat dit mogelijk maakt?" Toestanden.
+-->
+
+---
+layout: statement
+---
+
+# Een toestand is het <Marker>geheugen</Marker> van de besturing
+
+<!--
+ONTDEKKEN (0:09). De naam voor wat ze net zagen. Een variabele die onthoudt in welke toestand het systeem zit. Zonder die variabele kan een programma niet reageren op wat er daarvoor gebeurde.
+In het diagram: de bolletjes zijn waarden van die variabele, de pijlen zijn de if's die hem veranderen.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Een diagram omzetten naar een programma
+- Je besturing testen tegen de eisen
+- Een fout inperken door één ding te veranderen
+
+</Stagger>
+
+<!--
+DOELEN (0:09 tot 0:10). De doelen komen na de ontdekking.
+Waarom dit ertoe doet: een besturing die vaak schakelt of te laat reageert is slecht, ook als hij "werkt". Met een toets zie je in een getal wat er niet klopt. En wie bij een fout maar iets gaat veranderen, weet daarna niet welk stuk de fout was.
+-->
+
+---
+
+# Les 2: programmeren en testen
+
+<Practicumroute :nu="2" />
+
+<!--
+DE ROUTE (0:10 tot 0:11). Vandaag mijlpaal 3 en 4. Mijlpaal 3: de besturing draait en haalt de eisen van de oefenronde. Een buurtweetal tekent af. Mijlpaal 4: de proefronde is getest, de tabel is ingevuld, en ik stel jullie allebei een vraag over een regel. Als mijlpaal 4 vandaag niet af komt, doen we hem aan het begin van M2.6.
+Mijlpaal 2 uit M2.4 die nog openstaat: ik kom langs terwijl jullie het geraamte invullen.
+-->
+
+---
+clicks: 13
+---
+
+# Van diagram naar programma
+
+<script setup>
+const code = `toestand = "dicht"
+while True:
+    deur = pin0.read_digital()
+    if not deur:
+        toestand = "dicht"
+    elif toestand == "dicht":
+        toestand = "open"
+        start = running_time()
+    elif running_time() - start >= 3000:
+        toestand = "alarm"
+    pin1.write_digital(int(toestand == "alarm"))
+    sleep(500)`
+const stappen = [
+  { regel: 1, vars: { toestand: '"dicht"' }, zeg: 'Het geheugen begint in de beginstand van het diagram.' },
+  { regel: 3, vars: { deur: 1 }, zeg: 'Een ronde: de sensor zegt dat de deur open is.' },
+  { regel: 6, zeg: 'De deur is open en de toestand is dicht: de pijl van dicht naar open.' },
+  { regel: 7, vars: { toestand: '"open"' }, zeg: 'De toestand verandert.' },
+  { regel: 8, vars: { start: 500 }, zeg: 'Ik onthoud wanneer de deur openging, met de klok.' },
+  { regel: 11, uit: 'pin1 = 0', zeg: 'Actie van de toestand open: het alarm blijft uit.' },
+  { regel: 3, vars: { deur: 1 }, zeg: 'Na enkele rondes, op 3500 ms. De deur is nog open.' },
+  { regel: 9, zeg: '3500 min 500 is 3000. Dat is genoeg: de pijl van open naar alarm.' },
+  { regel: 10, vars: { toestand: '"alarm"' }, zeg: 'De toestand wordt alarm.' },
+  { regel: 11, uit: 'pin1 = 1', zeg: 'Actie van de toestand alarm: de zoemer aan.' },
+  { regel: 3, vars: { deur: 0 }, zeg: 'Later: de deur gaat dicht.' },
+  { regel: 5, vars: { toestand: '"dicht"' }, zeg: 'Geen deur: terug naar dicht, uit welke toestand dan ook.' },
+  { regel: 11, uit: 'pin1 = 0', zeg: 'Actie van de toestand dicht: het alarm uit.' },
+]
+</script>
+
+<CodeSpoor :code="code" :stappen="stappen" />
+
+<!--
+VOORDOEN, hardop denken (0:11 tot 0:17). Het diagram van de koelkastdeur uit M2.4 (dicht, open, alarm). Eén klik per denkstap. Ik zeg: "Elke bol uit het diagram is een waarde van de variabele toestand. Elke pijl is een if of elif met de voorwaarde van de pijl. De actie van de toestand staat onderaan, voor de sleep." Ik test met 3000 ms in plaats van 60000, zodat ik geen minuut hoef te wachten; in een echt programma zet je zo'n getal in een constante bovenaan.
+Klik 1: "Het geheugen begint in dicht."
+Klik 2: "Eerste ronde: de sensor zegt open."
+Klik 3 en 4: "Eerst: is de deur dicht? Nee. Dan: toestand dicht én deur open. Dat is de pijl van dicht naar open. De toestand wordt open."
+Klik 5: "Ik onthoud het moment van openen met running_time, uit M2.3."
+Klik 6: "Actie van open: het alarm blijft uit."
+Klik 7 tot 9: "Een paar rondes later, op 3500 ms. De deur is nog open. 3500 min 500 is 3000: genoeg. Naar alarm."
+Klik 10: "Actie van alarm: de zoemer aan."
+Klik 11 tot 13: "De deur gaat dicht (klik 11). De eerste voorwaarde: geen deur, dus dicht, uit welke toestand dan ook (klik 12). Dan de actie: het alarm uit (klik 13)."
+Wijs steeds terug naar de pijl in het diagram. Laat ze voor een klik de volgende stap voorspellen.
+Let op: regel 3 en regel 11 gelden in elke ronde; de rondes ertussen sla ik over. Zeg dat.
+-->
+
+---
+clicks: 1
+---
+
+# De toestand is open, start is 500, de tijd is 2500
+
+De deur is nog open. Wat is de toestand na deze ronde?
+
+<Keuze :opties="['dicht', 'alarm', 'open', 'fout']" :goed="2" />
+
+<!--
+CONTROLE 1 (0:17 tot 0:19). Wisbordjes, tegelijk omhoog. Goed is C: 2500 min 500 is 2000, minder dan 3000. De eerste voorwaarde (geen deur) geldt niet, de tweede (toestand dicht) ook niet, de derde (3000 ms voorbij) nog niet. De toestand blijft open.
+Wie B kiest, rekent niet of vergelijkt 2500 met 3000 zonder start af te trekken. Wie A kiest, leest "if not deur" verkeerd. Wie D kiest, verwart deze besturing met die van de kamer.
+Minder dan 80% goed: terug naar de CodeSpoor, klik 7 en 8, en doe deze ronde op het bord.
+-->
+
+---
+clicks: 4
+---
+
+# Test het gewone, de rand en de storing
+
+<Voorspel :rijen="[
+  { code: 'deur 1 s open', uit: 'stil', bij: 'gewoon geval: geen alarm' },
+  { code: 'deur 5 s open', uit: 'alarm', bij: 'gewoon geval: alarm na 3 s' },
+  { code: 'precies 3 s open', uit: 'alarm', bij: 'randgeval: alarm op 3,5 s' },
+  { code: 'sensor geeft 7', uit: 'open', bij: 'ongeldig: telt als open' },
+]" :breed="310" />
+
+<!--
+UITLEG stap 2 (0:19 tot 0:22). Eén idee: elke eis krijgt een gewoon geval, een randgeval en een storing, met de uitkomst die je verwacht vóór je uitvoert. Het zijn dezelfde namen als bij D2.3 (testen): gewoon geval, randgeval, ongeldig.
+Per rij eerst voorspellen: "Wat verwachten jullie?" Dan klikken.
+Rij 3: precies op de grens. De deur gaat open op 500 ms, de eerste ronde na 3000 ms is 3500: dan geldt >=. Een randgeval vindt een fout in > tegenover >=.
+Rij 4: een sensor die iets onmogelijks geeft. Bij de kamer is dat sensorwaarde 0: de kabel zit los. Wat het programma dan doet is een ontwerpkeuze, en die staat in het model (toestand fout).
+Elke eis uit M2.4 krijgt zo'n rij in de testtabel van het werkblad. De verwachting schrijven jullie op vóór het uitvoeren.
+-->
+
+---
+clicks: 1
+---
+
+# Welke test is een randgeval bij een alarm na 3000 ms?
+
+<Keuze :opties="['De deur 1 s open', 'De deur precies 3000 ms open', 'De sensor geeft 7', 'De deur 10 s open']" :goed="1" />
+
+<!--
+CONTROLE 2 (0:22 tot 0:23). Wisbordjes, tegelijk omhoog. Goed is B: precies op de grens.
+Wie A of D kiest, noemt een gewoon geval. Wie C kiest, noemt een ongeldig geval: de waarde is niet toegestaan.
+Vervolgvraag: "Wat is het randgeval voor jullie proces?" Kamer: ronde 5000 of 6000 (K1 valt dan); plantenbak: ronde 6000 (pompbeurt van 12 s); slagboom: ronde 1500 of 2000 (deadline).
+Minder dan 80% goed: bij elke optie vragen: "Waar zit dit tegenover de grens?"
+-->
+
+---
+clicks: 2
+---
+
+# Verander één ding tegelijk
+
+<Vangnet kop="Toets" :standen="[
+  { code: '1|ONDER = 20\n2|BOVEN = 20\n3|RONDE = 1000', tests: [{ t: 'K1 tijd buiten de marge', s: 'goed' }, { t: 'K2 omschakelingen, hoogstens 40', s: 'fout', kreeg: '115' }], zeg: 'K2 is fout: 115 keer schakelen, hoogstens 40.' },
+  { code: '1|ONDER = 20\n2|BOVEN = «20.5»\n3|RONDE = 1000', tests: [{ t: 'K1 tijd buiten de marge', s: 'goed' }, { t: 'K2 omschakelingen, hoogstens 40', s: 'fout', kreeg: '57' }], zeg: 'Eén ding veranderd: 115 wordt 57. Beter, nog niet goed.' },
+  { code: '1|ONDER = «19.5»\n2|BOVEN = 20.5\n3|RONDE = 1000', tests: [{ t: 'K1 tijd buiten de marge', s: 'goed' }, { t: 'K2 omschakelingen, hoogstens 40', s: 'goed' }], zeg: 'Nog één ding: 57 wordt 21. Nu zie je dat allebei hielpen.' },
+]" />
+
+<!--
+UITLEG stap 3 (0:23 tot 0:26). Eén idee: bij een fout in de toets verander je één ding en draai je opnieuw. Dan zie je in het getal wat het veranderde.
+Stand 0: de toets zegt FOUT bij K2: 115 keer schakelen (het rapport staat onder de samenvatting). Waar zit het zoekgebied? In de twee getallen die bepalen wanneer de verwarming wisselt: ONDER en BOVEN. Dat is inperken (D2.2).
+Voor klik 1: "Ik verander alleen BOVEN naar 20,5. Wat verwachten jullie? Beter of slechter?" Klik: 57. Beter.
+Voor klik 2: "Nu ook ONDER." Klik: 21. Goed.
+Zeg: "Als ik beide tegelijk had veranderd, wist ik niet dat BOVEN al 58 keer schakelen bespaarde en ONDER de rest. Ik zou niet weten wat ik moet onthouden voor het volgende proces."
+De getallen komen uit scenarios.py, scenario 0 van de kamer (gedraaid; zie de antwoorden).
+-->
+
+---
+clicks: 1
+---
+
+# De toets zegt fout. Je past twee dingen tegelijk aan
+
+Wat is het probleem?
+
+<Keuze :opties="['Het gaat sneller', 'De toets rekent anders', 'De simulatie vertraagt', 'Je weet niet welke aanpassing hielp']" :goed="3" />
+
+<!--
+CONTROLE 3 (0:26 tot 0:27). Wisbordjes, tegelijk omhoog. Goed is D.
+Wie A kiest, ziet snelheid als winst. Wie B of C kiest, zoekt de fout buiten de eigen aanpassing.
+Minder dan 80% goed: nog een keer slide 11 laten zien en vragen wat ze bij klik 2 hadden gemist als ze beide tegelijk veranderd hadden.
+-->
+
+---
+
+# Nu jij: programmeer en test
+
+- Stap 1: sjabloon invullen, mijlpaal 3
+- Stap 2: testtabel invullen, uitvoeren
+- Stap 3: storing testen, mijlpaal 4
+
+<Timer :minuten="19" />
+
+<!--
+PRACTICUM (0:27 tot 0:46). Alleen starten als controle 2 en 3 goed gingen. Zo niet, doe eerst één voorbeeld klassikaal.
+Mijlpaal 3 tekent een buurtweetal af; mijlpaal 4 teken ik af (ik stel elke leerling een regelvraag; zie het lesplan).
+Tijdbewaking: 0:34 elk tweetal heeft het sjabloon ingevuld en draait scenario 0; 0:40 elk tweetal begint aan de testtabel; 0:44 "Leg je pen neer. Schrijf in je logboek wat af is en wat je thuis doet."
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Eén regel code die een pijl uit jullie diagram is
+2. Eén test: invoer, verwachting, uitkomst
+3. Wat veranderde je, en wat deed dat?
+4. Wat is nog onduidelijk?
+
+<!--
+EXIT-TICKET (0:46 tot 0:50). Op een briefje, alleen, naam erop, ook als je in een tweetal werkt. Inleveren bij de deur.
+Antwoorden. 1: een if of elif met de voorwaarde van de pijl en een toestand die verandert (doel 1). 2: een test met een eigen verwachting vóór uitvoeren, soort erbij (doel 2). 3: één verandering en het effect op een getal van de toets (doel 3).
+Na de les leg ik de briefjes per tweetal naast elkaar. Schrijven twee partners een andere regel op of kunnen ze geen pijl aanwijzen, dan begin ik in M2.6 bij dat tweetal.
+-->
+
+---
+layout: end
+---
+
+# Volgende les: de toets en de demo
+
+Eindopdracht afronden
+
+<!--
+AFSLUITING (0:49). Vooruitblik op M2.6. Volgende les draait jullie besturing een andere dag en een storing (de toets), verbeteren jullie wat fout is, en laten jullie het zien. Neem het werkblad, het programma en de testtabel mee.
+-->

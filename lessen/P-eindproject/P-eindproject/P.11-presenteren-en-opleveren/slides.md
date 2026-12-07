@@ -1,0 +1,331 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "P.11 Presenteren en opleveren"
+info: Informatica havo/vwo, eindproject kern (P).
+layout: cover
+transition: fade
+---
+
+# Laat zien wat je gemaakt hebt
+
+Presenteren en opleveren
+
+<!--
+Les P.11. Vorige les: P.10 Testen met echte gebruikers. Volgende les: P.12 Terugkijken.
+Klaarleggen: wisbordjes en stiften, werkblad P.11 (één per leerling, plus drie feedbackkaarten per leerling), exit-tickets, de plattegrond van de markt (tafels per groep, een tafel is een computer met het product), de plek waar de groepen opleveren, de lijst met per groep wie bij welke ronde blijft.
+De beoordeling van het eindproject staat in P.1 (Beoordeling eindproject). Vandaag telt mee: Oplevering en presentatie.
+-->
+
+---
+clicks: 1
+---
+
+# Wat is een bekend gebrek in je oplevering?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Een fout die je verzwijgt', 'Een fout die je kent en opschrijft', 'Een fout die de tester vond', 'Een fout die al is opgelost']" :goed="1" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.25 en P.10: bekend gebrek.
+Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed: B. Wie C kiest, noemt waar het gebrek vandaan komt. Een tester kan ook een probleem vinden dat je oplost; dan is het geen gebrek meer.
+Wie A kiest, verwart het met een verzwegen fout: die telt tegen je, een opgeschreven gebrek telt voor je (zie P.1).
+Brug: "Vandaag vertel je wat je gemaakt hebt, aan een gebruiker die niets weet van jouw code. Wat moet die weten?"
+Waren er in de exit-tickets van P.10 veel oordelen? Zet er nu één om in een waarneming op het bord ("de tester snapt het niet" wordt "de tester typt het hele woord toevoegen"). Dat is het bewijs voor deel 3.
+-->
+
+---
+
+# Twee pitches over Kluslijst
+
+Jij bent Ria. Je hoort twee korte verhalen over hetzelfde programma. Schrijf bij elk op wat je nog niet weet.
+
+<!--
+ONTDEKKEN (0:03 tot 0:04). Ria is de gebruiker uit P.10: een moeder die een kluslijst voor het gezin zoekt.
+Opdracht (werkblad opdracht 1): na elke pitch schrijft iedereen één ding op dat Ria nog niet weet.
+Ik zeg nog niets over een vaste opbouw.
+-->
+
+---
+clicks: 7
+---
+
+# Wat weet Ria na elke pitch?
+
+<Pitch />
+
+<!--
+ONTDEKKEN (0:04 tot 0:08). Eén klik per zin. Klik 1 tot 3: pitch 1, over de techniek. Pauze, de klas schrijft op wat Ria nog niet weet.
+Klik 4 tot 7: pitch 2, over Ria. Bij elke klik gaat in de tabel een vraag op "ja".
+Vraag na klik 3: "Wat weet Ria nu?" (dat het in Python is; ze kan er niets mee). Na klik 7: "Welke pitch zou je als Ria willen horen? Waarom?"
+Laat de klas zelf zeggen: de tabel onder de pitch toont vier vragen die elke gebruiker heeft. Pitch 1 beantwoordt er geen.
+Vragen die helpen: "Wat wil Ria als eerste weten?" "Waar zag je dat het werkt?"
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Begin bij de <Marker>gebruiker</Marker>
+
+<!--
+ONTDEKKEN (0:08 tot 0:09). De ontdekking in één zin, door een leerling te zeggen: een goede pitch beantwoordt de vragen van de gebruiker, niet de vragen van de maker. Nu krijgt het de vorm van vier delen.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Een pitch van twee minuten geven
+- Zo opleveren dat een ander het kan gebruiken
+- Een presentatie beoordelen en feedback geven
+
+</Stagger>
+
+<!--
+DOELEN (0:09 tot 0:10). De doelen komen bewust na de ontdekking.
+Doel 1: vier delen en een voorbereide proef. Doel 2: startinstructie, wat het kan en niet kan, code met README en tests. Doel 3: vier criteria, een top en een tip.
+Waarom dit ertoe doet: een product is pas af als een ander het kan gebruiken zonder jou erbij, en een gebruiker beslist in twee minuten of hij het wil.
+-->
+
+---
+clicks: 4
+---
+
+# Een pitch beantwoordt vier vragen
+
+<Stagger :at="1">
+
+1. Voor wie, en welk probleem?
+2. Laat zien wat het kan
+3. Bewijs uit de test
+4. Wat kan het nog niet?
+
+</Stagger>
+
+<!--
+UITLEG stap 1 (0:10 tot 0:11). Eén nieuw idee: de vier delen, in deze volgorde, twee minuten samen.
+Deel 2 doe je met een voorbereide proef: de taak uit je test, met invoer die je vooraf hebt opgeschreven, zodat niets mis kan gaan op het moment zelf.
+Deel 3: wat testers deden en wat je daardoor veranderde (P.10). Deel 4: de bekende gebreken, eerlijk en kort.
+Wat er niet bij komt: dia's, een lange uitleg van de code, humor. Bij vragen mag je de code wel laten zien.
+-->
+
+---
+clicks: 1
+---
+
+# Drie testers deden taak 1 zonder hulp. Welk deel?
+
+<Keuze :opties="['Voor wie en welk probleem', 'Laat zien wat het kan', 'Wat het nog niet kan', 'Bewijs uit de test']" :goed="3" />
+
+<!--
+CONTROLE 1 (0:11 tot 0:12). Wisbordjes, tegelijk omhoog.
+Goed: D. Een zin met "testers deden" en een uitkomst is bewijs. Wie B kiest, verwart bewijs met laten zien: laten zien doe je zelf, bewijs komt van anderen.
+Wie A kiest, kijkt naar het begin van de pitch; dat is het probleem van de gebruiker, nog niet wat de test leerde.
+Minder dan 80% goed: nog drie zinnen op het bord: welk deel?
+-->
+
+---
+clicks: 6
+---
+
+# Helpt dit Ria beslissen?
+
+<ZegWeg />
+
+<!--
+VOORDOEN (0:12 tot 0:15). Eén klik per feit. Ik denk hardop en vraag steeds hetzelfde: helpt dit Ria beslissen of ze het wil gebruiken?
+Klik 1: "84 regels Python. Ria vraagt niet hoe lang het is. Laat ik weg. Als iemand ernaar vraagt, zeg ik het."
+Klik 2: "Drie testers kozen de dag zonder hulp. Dit is het bewijs dat de verbetering werkt. Zeggen."
+Klik 3: "Een lijst met dictionaries. Voor mij handig, voor Ria niets. Weglaten."
+Klik 4: "Ria vergat steeds wie de was ophing. Het probleem in haar woorden. Dat zeg ik als eerste."
+Klik 5: "Je moet de letter typen, niet het woord toevoegen. Dat wil ik niet zeggen. Maar typt ze het woord, dan krijgt ze Onbekende keuze en weet ze niet waarom. Eerlijk is beter, en het kost me tien seconden."
+Klik 6: "Vijf functies en een testbestand. Dat zet ik in de README en vertel ik als iemand erom vraagt."
+Daarna: "Wat blijft er over? Het probleem, een proef, het bewijs en een gebrek. Dat zijn de vier delen."
+-->
+
+---
+clicks: 1
+---
+
+# Welk feit zeg je aan Ria?
+
+<Keuze :opties="['Het programma is 84 regels lang', 'Drie testers kozen de dag zonder hulp', 'Het heeft een while-lus', 'Het gebruikt een lijst met dictionaries']" :goed="1" />
+
+<!--
+CONTROLE 2 (0:15 tot 0:16). Wisbordjes, tegelijk omhoog.
+Goed: B. De andere drie gaan over hoe het gebouwd is. Ria besluit op wat het voor haar doet.
+Wie A, C of D kiest, vertelt wat de maker mooi vindt. Vraag: "Wat zou Ria daarmee doen?"
+Minder dan 80% goed: nog twee feiten, ik zeg hardop "helpt dit haar beslissen?"
+-->
+
+---
+clicks: 6
+---
+
+# Ria krijgt meer dan het programma
+
+<div class="ov">
+<div>
+
+**Voor de gebruiker**
+
+<div v-click="1">Hoe je het start</div>
+<div v-click="2">De hoofdtaak, met een voorbeeld</div>
+<div v-click="3">Wat het niet kan</div>
+
+</div>
+<div>
+
+**Voor de volgende maker**
+
+<div v-click="4">README uit P.9, bijgewerkt</div>
+<div v-click="5">De code met tests en testrapport</div>
+<div v-click="6">Eigen werk en hulp van anderen</div>
+
+</div>
+</div>
+
+<style>
+.ov { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; font-size: 26px; line-height: 1.4; margin-top: 10px; }
+</style>
+
+<!--
+UITLEG stap 2 (0:16 tot 0:18). Eén nieuw idee: opleveren is overdragen aan twee lezers. Linkerkant is Ria: ze kent jou niet en bent er niet bij. Rechterkant is de volgende maker, ook de docent die nakijkt.
+Klik 1 tot 3: de startregel uit de README van P.9 ("python3 kluslijst.py"), de hoofdtaak met een voorbeeld, en de bekende gebreken uit P.10.
+Klik 4 tot 6: de README van P.9 met een kop erbij voor de volgende maker (de opbouw, hoe je de tests draait), de code met de tests en het testrapport, en de verklaring over eigen werk en hulp (zoals in D1.25).
+Alles staat in de repository van de groep (P.4 maakte hem, P.5 zette het delen op); de README is die uit P.9, bijgewerkt na P.10. Het product dat je presenteert is het product dat je oplevert.
+Wat er niet bij komt: documentatietools, licenties.
+-->
+
+---
+clicks: 1
+---
+
+# Wat heeft Ria nodig om het zonder jou te gebruiken?
+
+<Keuze :opties="['De code en de tests', 'Een uitleg van de while-lus', 'Hoe ze het start, wat het kan en niet kan', 'Je telefoonnummer']" :goed="2" />
+
+<!--
+CONTROLE 3 (0:18 tot 0:19). Wisbordjes, tegelijk omhoog.
+Goed: C. De code is voor de volgende maker (rechterkant), niet voor Ria. Een telefoonnummer is een vangnet, geen overdracht.
+Wie A kiest, zet de maker en de gebruiker door elkaar: terug naar slide 11.
+Minder dan 80% goed: samen de README van Kluslijst doorlopen (werkblad opdracht 3, voorbeeld in antwoorden).
+-->
+
+---
+clicks: 4
+---
+
+# Waar letten de bezoekers op?
+
+<Stagger :at="1">
+
+1. Gebruiker en probleem zijn duidelijk
+2. De proef werkt en laat de taak zien
+3. Bewijs en eerlijkheid over gebreken
+4. Iedereen spreekt en antwoordt op vragen
+
+</Stagger>
+
+<!--
+UITLEG stap 3 (0:19 tot 0:21). Eén nieuw idee: de vier criteria op de feedbackkaart. Per criterium geeft de bezoeker 0 tot 3 (zie werkblad), plus een top en een tip.
+1: na twee minuten kan een bezoeker in één zin zeggen voor wie het is. 2: de proef is voorbereid en het product doet wat de taak vraagt. 3: er is bewijs van een tester en de bekende gebreken zijn genoemd. 4: elk groepslid spreekt en kan op een vraag over zijn deel antwoorden (A3).
+De criteria horen bij het onderdeel Oplevering en presentatie uit het raamwerk van P.1; dit is geen tweede rubric.
+Wat er niet bij komt: stemgebruik, kleding, dia's.
+-->
+
+---
+clicks: 1
+---
+
+# "Leuk gedaan." Is dat een top?
+
+<Keuze :opties="['Nee, een top zegt wat precies goed was', 'Ja, het is vriendelijk', 'Ja, als het enthousiast klinkt', 'Alleen met een tip erbij']" :goed="0" />
+
+<!--
+CONTROLE 4 (0:21 tot 0:22). Wisbordjes, tegelijk omhoog.
+Goed: A. Een top noemt wat je zag en bij welk criterium: "Ik zag dat de proef de taak van Ria precies liet zien (criterium 2)."
+Een tip zegt wat je anders had gedaan, in dezelfde taal: "Zeg de bekende gebreken eerder." Geen oordeel over de mensen.
+Wie B, C of D kiest, schrijft een compliment of een algemene tip. Voor de markt: één voorbeeld voorlezen van een goede top en tip.
+Minder dan 80% goed: nog twee voorbeelden op het bord: top of niet?
+-->
+
+---
+
+# Bereid je pitch voor en controleer het dossier
+
+- Schrijf de vier delen, twee zinnen elk
+- Kies de proef en oefen hem één keer
+- Verdeel wie welke delen zegt
+- Controleer het opleverdossier
+
+<Timer :minuten="7" />
+
+<!--
+PRACTICUM, VOORBEREIDEN (0:22 tot 0:29). Alleen starten als controle 2 en 3 goed gingen. Werkblad opdracht 2 en 3.
+Richttijd: 3 minuten de vier delen schrijven, 1 minuut de proef kiezen en oefenen, 1 minuut verdelen, 2 minuten het opleverdossier. Wie klaar is oefent de pitch met de klok.
+Ik loop langs de groepen: begint de pitch bij Ria en niet bij de code? Is de proef opgeschreven? Staat er een bekend gebrek?
+Groepen waar het opleverdossier leeg is: de oplevering is de eerste prioriteit; de pitch mag korter.
+De groepsindeling voor de markt hangt: in elke ronde blijven twee leerlingen (bij een groep van drie: twee), de rest bezoekt.
+-->
+
+---
+
+# Ronde 1: blijvers vertellen, bezoekers kijken
+
+<Timer :minuten="8" />
+
+<!--
+DEMOMARKT RONDE 1 (0:29 tot 0:37). Twee bezoeken van vier minuten: pitch 2 minuten, een vraag 1 minuut, de bezoeker schrijft de feedbackkaart 1 minuut. De blijvers delen de vier delen onder elkaar (elk twee delen).
+Bezoekers gaan in tweetallen naar een tafel van een groep die zij niet kennen; na vier minuten naar de volgende tafel. Geen tafel met meer dan twee bezoekers.
+De echte gebruiker (als die er is) schuift aan bij de tafel van de eigen groep en krijgt een eigen kaart: "Wil je dit blijven gebruiken? Waarom?"
+Ik kijk per groep drie minuten naar een pitch en schrijf op: gebruiker en probleem, proef, bewijs, spreken. Ik zeg zelf niets.
+-->
+
+---
+
+# Ronde 2: wissel, nu andersom
+
+<Timer :minuten="8" />
+
+<!--
+DEMOMARKT RONDE 2 (0:37 tot 0:46). Eerst één minuut wisselen: wie bleef, gaat bezoeken, en andersom. Een groep van drie: de leerling die in ronde 1 bezocht, blijft nu, samen met de leerling die het minst sprak.
+Daarna weer twee bezoeken van vier minuten.
+Ik let op: alle groepsleden hebben gesproken (A3). Wie niet sprak, krijgt van mij een vraag bij de tafel.
+Om 0:45: "Laat de laatste feedbackkaart bij de groep achter."
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Schrijf de eerste zin van je pitch
+2. Noem twee dingen in je README
+3. Schrijf een top en een tip
+
+<!--
+EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+Vraag 1 (doel 1): eerste zin: voor wie en welk probleem, in de woorden van de gebruiker (geen "wij hebben ... gemaakt"). Vraag 2 (doel 2): bijvoorbeeld hoe je het start en wat het niet kan. Vraag 3 (doel 3): een top en een tip over één criterium van een groep die je zag.
+De groepen leveren ook het opleverdossier in op de afgesproken plek (werkblad opdracht 3, eerste regel). Ik lees de briefjes na de les.
+-->
+
+---
+layout: end
+---
+
+# Wat deed dit met mensen?
+
+Volgende les: terugkijken
+
+<!--
+AFSLUITING (0:49). Vooruitblik op P.12. Huiswerk: de oplevering aan de echte gebruiker overhandigen (of sturen) met de vraag "Wil je dit blijven gebruiken? Waarom?" en het antwoord meenemen naar P.12. Wie dat niet haalt, neemt de reacties van de testers uit P.10 mee.
+-->

@@ -126,15 +126,19 @@ Een bibliotheek wil bewaren: van elk boek de titel en de schrijver, van elk lid 
 
 **c.** Welke kolommen zijn een verwijzing? Naar welke tabel en welke kolom wijzen ze?
 
+*Huiswerk of extra:*
+
 **d.** Schrijf twee rijen op voor elke tabel met verzonnen gegevens, zodat een uitlening echt naar een lid en een boek wijst.
 
 ## Opdracht 5: dezelfde bibliotheek, dieper (vwo)
 
 Doe 4a tot en met 4c (de bibliotheek hierboven, zonder 4d) en beantwoord ook:
 
-**e.** Een lid verhuist en een boek is al zes keer uitgeleend. Hoeveel rijen pas je aan in jouw ontwerp? En in een ontwerp met één grote lijst waar alles steeds opnieuw in staat?
+**e.** Een lid verhuist. Dat lid heeft zes boeken geleend. Hoeveel rijen pas je aan in jouw ontwerp? En in een ontwerp met één grote lijst waar alles steeds opnieuw in staat?
 
 **f.** Je verwijdert een lid uit de tabel leden, maar er staat nog een uitlening met dat lid_id. Wat is er dan mis met de verwijzing?
+
+*Huiswerk of extra:*
 
 **g.** In de tabel leden mag de primaire sleutel nooit dubbel voorkomen. In de tabel uitleningen komt lid_id wel vaker voor. Leg uit waarom dat allebei klopt.
 

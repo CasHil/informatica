@@ -7,7 +7,7 @@
 | **Eindtermen** | B4 (grammatica's gebruiken om talen te beschrijven: een reguliere expressie als beschrijving van een taal), B3 (eindige automaten: elk patroon is een automaat) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet (een review door Claude Fable 5.2 is halverwege afgebroken) |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | B4.3 Syntaxdiagrammen en BNF |
 | **Volgende les** | B4.5 Grammatica en automaat: twee kanten van één taal (alleen vwo); voor havo is dit de laatste les van B3 en B4 |
 | **Voorkennis** | een eindige automaat lezen en een woord erdoor laten lopen: toestand, overgang, begintoestand, eindtoestand, accepteren en afwijzen (B3.1 tot en met B3.3); toestanden die q0, q1, ... heten en de afspraak dat een ontbrekende pijl afgewezen betekent (B3.4); een taal als verzameling woorden die een grammatica beschrijft (B4.1 tot en met B4.3); `*` voor nul of meer keer en `+` voor één of meer keer in BNF, en `\|` voor "of" (B4.3); `import` van een bibliotheek (D1.21) en `None` als "er kwam niets terug" (D1.11); een functie met `return` die een bewering True of False teruggeeft (D1.10, D1.11); tekst als rij tekens (D1.15) |
@@ -177,6 +177,6 @@ Slide 19: elk patroon is een automaat. Vwo: in B4.5 komt de grammatica erbij, de
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md). De tekening bij opdracht 5b staat in de map `afb/`.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python 3.11 of nieuwer voor opdracht 3 en 4. Er staan geen foutmeldingen in deze les. Het gedrag van `re.fullmatch` is hetzelfde in alle Python 3-versies.
-- Postcode: vier cijfers waarvan het eerste geen 0 is, een spatie die mag ontbreken, en twee hoofdletters; de combinaties SA, SD en SS worden niet gebruikt. nakijken: de uitgesloten lettercombinaties bij een officiële bron (PostNL). Onze opdracht laat elke combinatie van twee hoofdletters toe en zegt dat ook; het patroon dat SA, SD en SS uitsluit staat in de antwoorden bij opdracht 1.
+- Postcode: vier cijfers waarvan het eerste geen 0 is, een spatie die mag ontbreken, en twee hoofdletters; de combinaties SA, SD en SS worden niet gebruikt. Controleer de uitgesloten lettercombinaties zelf nog bij PostNL (postnl.nl, Hoe is een postcode in Nederland opgebouwd?): ik kon de bron hier niet openen, Wikipedia noemt SA, SD en SS (en ook de letters F, I, O, Q, U en Y als nooit gebruikt). Onze opdracht laat elke combinatie van twee hoofdletters toe en zegt dat ook; het patroon dat SA, SD en SS uitsluit staat in de antwoorden bij opdracht 1.
 - Het spel op slide 4 toetst de woorden in de browser (JavaScript), de leerlingen testen in Python. Voor de tekens van deze les (letters, `?`, `*`, `+`, `|`, haakjes, rechte haken) geven beide dezelfde uitkomst.
 - De componenten `AutomaatTekening` en `AutomaatSpoor` zijn kopieën van die in B3.4; `PatroonSpel` is nieuw en hangt niet aan het kliknummer. De automaten staan in `components/automaten.ts`.

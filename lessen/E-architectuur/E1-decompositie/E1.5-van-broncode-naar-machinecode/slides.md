@@ -48,8 +48,8 @@ Zeg na de klik: "Maar jij schrijft print(b). Hoe komt dat bij de processor?"
 <!--
 ONTDEKKEN, ronde 1 (0:04 tot 0:07). Zie lesplan voor het materiaal.
 Programma van drie regels: a = 3 + 4, b = a + 1 en print(b, met het haakje vergeten in regel 3.
-De processor heeft een geheugenblaadje met vakje 0 en 1 en kent alleen zes kaartjes. De vertaler heeft het vertaalblad (patronen met de kaartjes erbij).
-De programmeur geeft één regel tegelijk. De vertaler zegt de kaartjes voor, de processor voert uit en schrijft in de vakjes. Dan pas de volgende regel.
+De processor heeft een geheugenblaadje met cel 0 en 1 en een vakje A, en kent alleen vijf soorten kaartjes. De vertaler heeft het vertaalblad (patronen met de kaartjes erbij).
+De programmeur geeft één regel tegelijk. De vertaler zegt de kaartjes voor, de processor voert uit en schrijft in de cellen. Dan pas de volgende regel.
 Verwachte uitkomst: regel 1 en 2 gaan goed, bij regel 3 zegt de vertaler "dit kan ik niet lezen". De processor heeft al werk gedaan, maar er is niets op het scherm gekomen.
 Zeg niets over interpreter of compiler. Vraag: "Hoeveel regels heeft de vertaler vertaald?"
 -->
@@ -111,14 +111,16 @@ clicks: 3
 # Broncode wordt machinecode
 
 <Vertaling :rijen="[
-  { bron: 'a = 3 + 4', doel: ['LAAD 3', 'TEL 4', 'BEWAAR 0'] },
-  { bron: 'b = a + 1', doel: ['HAAL 0', 'TEL 1', 'BEWAAR 1'] },
+  { bron: 'a = 3 + 4', doel: ['LAAD #3', 'TEL #4', 'BEWAAR 0'] },
+  { bron: 'b = a + 1', doel: ['LAAD 0', 'TEL #1', 'BEWAAR 1'] },
   { bron: 'print(b)', doel: ['TOON 1'] },
 ]" bronTitel="Broncode (Python)" doelTitel="Machinecode (kleine machine)" />
 
+<p class="les-bijschrift">Een # betekent het getal zelf. Zonder # is het een celnummer.</p>
+
 <!--
 UITLEG stap 1 (0:14 tot 0:17). Eén nieuw idee: wat de processor uitvoert heet machinecode; wat jij schrijft heet broncode.
-Wijs terug op de kaartjes uit het spel: LAAD, TEL, BEWAAR zijn dezelfde instructies als de kleine machine uit E1.3. Pas de namen aan als jouw E1.3-versie andere namen gebruikt.
+Wijs terug op de kaartjes uit het spel: LAAD, TEL en BEWAAR zijn de instructies van de kleine machine uit E1.3. Twee kleine aanpassingen, zeg ze hardop: een # voor een getal betekent het getal zelf (LAAD #3: zet 3 in A), zonder # is het een celnummer zoals in E1.3 (LAAD 0: de inhoud van cel 0 naar A). En TOON laat een cel op het scherm zien.
 Eén klik per regel. Vraag vooraf bij elke klik: "Hoeveel kaartjes denk je dat hier nodig zijn?" Eén regel Python wordt meestal meer dan één instructie.
 Benoem na klik 3: elke soort processor heeft zijn eigen machinecode. Een telefoon (meestal ARM), een oudere laptop (vaak x86-64) en een nieuwere Mac (ARM) hebben niet dezelfde instructies. Dezelfde broncode geeft dus verschillende machinecode.
 Nog niet erbij: compilers en interpreters. Dat is de volgende stap.
@@ -218,7 +220,7 @@ Uit de functie `stap(a)`, met `dis.dis(stap)`:
 UITLEG stap 3 (0:23 tot 0:26). Eén nieuw idee: Python vertaalt de hele tekst eerst naar bytecode.
 Demo voor de klas, in de terminal of Thonny-shell: `import dis` en dan `dis.dis(stap)`. De uitvoer heeft meer kolommen en een regel RESUME; op de slide staat de ingekorte versie.
 Let op: de precieze uitvoer van `dis` verschilt per Python-versie (bij 3.13 staan twee LOAD_FAST-instructies soms samengevoegd). Voor deze regel `b = a + 1` is het in 3.11, 3.12 en 3.13 gelijk.
-Klik 1: "LOAD_FAST zet de waarde van a op een werkplek, LOAD_CONST een getal, BINARY_OP + telt ze op." Dat lijkt op HAAL, LAAD en TEL van de kleine machine.
+Klik 1: "LOAD_FAST zet de waarde van a op een werkplek, LOAD_CONST een getal, BINARY_OP + telt ze op." Dat lijkt op LAAD 0, LAAD #1 en TEL van de kleine machine.
 Klik 2: "Bytecode is machinecode voor een denkbeeldige machine. Je processor kent hem niet. Een programma dat de interpreter heet (geschreven in C en zelf gecompileerd) voert de bytecode uit."
 Dan de demo met een bestand met drie regels `print("een")`, `print("twee")`, `print("drie"` (haakje vergeten). Draai het: er verschijnt niets uit regel 1 en 2, alleen "SyntaxError: '(' was never closed". Dat is precies wat een compiler doet: alles vooraf vertalen. Verander regel 3 in `pritn("drie")` en draai opnieuw: dit keer verschijnt "een" en "twee", dan pas de NameError. Een onbekende naam ziet Python pas als hij die regel uitvoert.
 Nog niet erbij: wat de bytecode precies per instructie doet, de stapel, `.pyc`-bestanden.
@@ -228,7 +230,7 @@ Nog niet erbij: wat de bytecode precies per instructie doet, de stapel, `.pyc`-b
 clicks: 1
 ---
 
-# Python ziet fouten voordat regel 1 draait. Wat volgt?
+# Wat doet Python met je tekst voordat regel 1 draait?
 
 <Keuze :opties="['Python is alleen een compiler', 'Python vertaalt eerst alles, en voert de vertaling dan uit', 'Python leest regel voor regel', 'Python heeft geen vertaler']" :goed="1" />
 
@@ -249,7 +251,7 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Het draait heel vaak: één keer vertalen loont
+- Draait vaak: één keer vertalen loont
 - Spelers hebben geen vertaler: lever machinecode
 - Meer soorten processor: vertaal per soort
 
@@ -275,19 +277,19 @@ y = x + 1
 print(y)
 ```
 
-x staat in vakje 0, y in vakje 1. Wat laat `TOON 1` zien?
+x staat in cel 0, y in cel 1. Wat laat `TOON 1` zien?
 
 <div v-click class="les-bijschrift" style="font-size: 26px; color: var(--c-ink)">
 
-LAAD 9, AFTREK 4, BEWAAR 0, HAAL 0, TEL 1, BEWAAR 1, TOON 1. Op het scherm staat 6.
+LAAD #9, AFTREK #4, BEWAAR 0, LAAD 0, TEL #1, BEWAAR 1, TOON 1. Op het scherm staat 6.
 
 </div>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:35), doel 1 en 2. Werkblad opdracht 1.
-Ik doe regel 1 hardop: "x = 9 - 4. Eerst LAAD 9, dan AFTREK 4, dan bewaren in vakje 0, want x is vakje 0."
+Ik doe regel 1 hardop: "x = 9 - 4. Eerst LAAD #9, dan AFTREK #4, dan BEWAAR 0, want x is cel 0. Het getal 9 krijgt een hekje, de 0 is een celnummer."
 Wij doen regel 2: de klas zegt voor, ik schrijf. Jij doet regel 3 en voert alles uit: wat staat er op het scherm? Schrijf het getal op je wisbordje, dan klikken (antwoord 6).
-Wie 5 schrijft, heeft de laatste regel niet meegenomen (x is 5, y is 6). Wie 4 schrijft, heeft TEL 1 vergeten.
+Wie 5 schrijft, heeft de laatste regel niet meegenomen (x is 5, y is 6). Wie 4 schrijft, heeft TEL #1 vergeten. Wie iets anders schrijft, let op het verschil tussen LAAD 0 en LAAD #0.
 Daarna koppel ik terug naar doel 2: "Hoeveel keer had de interpreter vertaald als dit programma 10 keer draait? En de compiler?" (30 en 3). Klaar als ongeveer 80% het goede getal heeft.
 Valt het tegen: regel 2 nog eens hardop en dan pas opdracht 1b.
 -->

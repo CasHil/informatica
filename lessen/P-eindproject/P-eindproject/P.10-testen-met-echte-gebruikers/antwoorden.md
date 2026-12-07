@@ -1,0 +1,137 @@
+# Antwoorden P.10: Testen met echte gebruikers
+
+Het oordeel over het testrapport volgt het raamwerk "Beoordeling eindproject" in [P.1](../P.1-een-kans-zien/antwoorden.md); hieronder staat waar ik in dit onderdeel op let, geen tweede rubric.
+
+## Kluslijst (het voorbeeldprogramma van de les)
+
+Verzonnen programma van Daan en Yara. Het draait in Python 3 en is gebruikt voor de test van Ria op slide 4.
+
+```python
+klussen = []
+
+print("=== Kluslijst ===")
+while True:
+    print("t = toevoegen, a = afvinken, l = lijst, s = stoppen")
+    keuze = input("Keuze: ")
+    if keuze == "t":
+        naam = input("Klus: ")
+        dag = int(input("Dag (1-7): "))
+        klussen.append({"naam": naam, "dag": dag, "af": False})
+        print("Toegevoegd.")
+    elif keuze == "a":
+        nummer = int(input("Nummer: "))
+        klussen[nummer - 1]["af"] = True
+    elif keuze == "l":
+        for i, klus in enumerate(klussen, start=1):
+            print(f"{i}. {klus['naam']} ({klus['dag']})")
+    elif keuze == "s":
+        break
+    else:
+        print("Onbekende keuze.")
+```
+
+Ria's invoer in de test: `toevoegen`, `t`, `was ophangen`, `4`, `l`, `a`, `was ophangen`. De laatste invoer geeft `ValueError: invalid literal for int() with base 10: 'was ophangen'`. Ik heb dit uitgevoerd; de uitvoer op slide 4 is gelijk aan wat het programma toont (de lijst is leeg na het opnieuw starten, omdat de klussen alleen in het geheugen staan). Typ je `7` bij Nummer terwijl er twee klussen zijn, dan staat er `IndexError: list index out of range` (notitie A). Afvinken zet `af` op `True`, maar de lijst toont het niet (notitie B).
+
+## Opdracht 1
+
+Voorspelling: een getal; het gaat om het verschil met wat er gebeurt. De vijf momenten:
+
+| Nr | Wat zag of hoorde je? |
+| --- | --- |
+| 1 | Ria typt het hele woord "toevoegen" en krijgt "Onbekende keuze." Ze zegt: "Alleen de letter?" |
+| 2 | Ria aarzelt bij "Dag (1-7)". Ze zegt: "Maandag is één, denk ik. Of begint het op zondag?" |
+| 3 | In de lijst staat "(4)". Ria zegt: "Dat is donderdag, hoop ik." |
+| 4 | Ria typt de naam van de klus bij "Nummer". Het programma stopt met een ValueError. Ze zegt: "Heb ik iets kapotgemaakt?" |
+| 5 | Na het opnieuw starten is de lijst leeg. Ria zegt: "Mijn klus is weg. Moet ik alles opnieuw typen?" |
+
+Een goed antwoord noemt wat Ria deed of zei. Een zin als "de dag-vraag is onduidelijk" is een oordeel; vraag dan: "Wat zag je?" Wie zes of meer momenten noemt, heeft meestal Daans vraag "Vond je het duidelijk?" of Ria's "ja hoor" meegeteld. Dat is geen vastloop; het is wel het belangrijkste wat je ziet: wat ze zegt klopt niet met wat ze deed. Daan verwachtte nul; elke andere voorspelling is dichterbij.
+
+Wat Daan vroeg en wat Ria zei: "Vond je het duidelijk?" en "Ja hoor, ging prima."
+
+## Opdracht 2
+
+**Notitie A** (Ria typt 7 bij Nummer, twee klussen, IndexError):
+
+| Onderdeel | Antwoord |
+| --- | --- |
+| Wat deed de gebruiker? | Ze typte 7 bij "Nummer", terwijl er twee klussen op de lijst stonden |
+| Wat verwachtte hij of zij? | Een melding dat die klus niet bestaat (of dat het getal te groot is) |
+| Wat gebeurde er? | Het programma stopte met een foutmelding en de lijst was weg |
+| Vuistregel | Regel 9 (help bij fouten) of regel 5 (voorkom fouten); beide goed met uitleg |
+| Ernst | 3 (groot). Hoe vaak: elke keer dat iemand een nummer buiten de lijst typt. Hoe erg: het programma stopt en de lijst is weg. Te omzeilen: nee, alleen opnieuw beginnen |
+
+**Notitie B** (Ria vinkt klus 1 af, het scherm blijft leeg):
+
+| Onderdeel | Antwoord |
+| --- | --- |
+| Wat deed de gebruiker? | Ze vinkte klus 1 af en keek daarna met `l` of het gelukt was |
+| Wat verwachtte hij of zij? | Een teken op het scherm dat het afvinken gelukt is, en in de lijst een afgevinkte klus |
+| Wat gebeurde er? | Er verscheen niets, en de lijst toont de klus nog steeds als "1. was ophangen (4)", zonder teken dat hij af is |
+| Vuistregel | Regel 1 (laat zien wat er gebeurt) |
+| Ernst | 2 (klein) of 3 met reden. Hoe vaak: elke keer dat je afvinkt. Hoe erg: je weet niet of het gelukt is, maar er gaat niets verloren. Te omzeilen: nee, ook de lijst toont het niet. Wie 3 kiest en de derde vraag noemt, heeft het goed beredeneerd |
+
+Veelgemaakte fouten:
+
+- "Ria weet niet hoe ze moet afvinken" (oordeel over Ria). Herschrijf: "Ria typt `a` en daarna de naam in plaats van het nummer."
+- De drie delen door elkaar: "wat gebeurde er" bevat wat de gebruiker verwachtte. Laat de leerling elk deel in één zin schrijven.
+- Een ernst zonder reden of met alleen het aantal gebruikers als reden.
+
+## Opdracht 3 en 4: wat ik zoek in het testrapport
+
+Een goed rapport heeft:
+
+- twee tests met twee taken, op papier genoteerd met een tijd erbij, door iemand die niets zei;
+- waarnemingen zonder oordeel (zie opdracht 1);
+- minstens 4 problemen (havo) of 5 (vwo), elk in drie delen met regel, ernst en het aantal testers, en een reden bij de ernst (vwo: alle drie de vragen);
+- een volgorde die klopt met ernst en dan het aantal testers, en een keuze die past binnen 25 minuten;
+- een eerlijke zin over de testers (opdracht 4e): wie waren het, en wat mag je er wel en niet uit concluderen.
+
+De niveaus van onderdeel 6 (Gebruikerstest en feedback verwerken, 5%, samen) in [P.1](../P.1-een-kans-zien/antwoorden.md#beoordeling-eindproject), vertaald naar dit rapport. Niveau 0: geen gebruikerstest. Niveau 1: de gebruiker heeft het gezien, maar er is geen lijst met meldingen, of er is niets verwerkt. Niveau 2: de tester deed minstens één echte taak terwijl de groep keek; meldingen in drie delen; wat uit demo en test komt is verwerkt, of er staat waarom niet. Niveau 3: het rapport scheidt wat de tester deed (waarneming) van wat de groep dacht (probleem), elk probleem heeft een ernst van 1 tot 4 met reden, en de ernstigste zijn doorgevoerd. Dit is een leeswijzer voor dit onderdeel, geen cijfer; het cijfer volgt de berekening in P.1.
+
+Het testrapport is mijlpaal 10; het product blijft sinds P.9 bevroren. Wat een nieuwe functie vraagt, is een bekend gebrek; wat de hoofdtaak blokkeert (zoals de lijst die weg is) mag wel hersteld worden.
+
+Voorbeeld voor Kluslijst (zoals op slide 15, met drie testers; de leerlingen hebben er twee):
+
+| Nr | Probleem | Regel | Ernst | Testers | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| A | Hele woord typen geeft "Onbekende keuze." | 9 | 2 | 2 van 3 | 5 |
+| B | Dag als getal van 1 tot 7 | 2 | 2 | 3 van 3 | 5 |
+| C | Het menu staat in één lange regel | 8 | 1 | 2 van 3 | 5 |
+| D | Tekst bij Nummer stopt het programma | 5 | 3 | 1 van 3 | 5 |
+| E | De lijst is weg na afsluiten | 1 | 3 | 3 van 3 | 15 |
+
+Sorteren op ernst, dan op aantal testers: E (3, drie testers), D (3, één tester), B (2, drie testers), A (2, twee testers), C (1). Samen van boven af: 15, 20, 25, 30, 35 minuten. Binnen 25 minuten: E, D en B. A en C worden bekende gebreken. Het oplossen: E met een bestand (zoals in D2, bewaren en inlezen), D met `try` en `except`, of met `isdigit()`, B met de namen ma tot en met zo, zowel bij het vragen als in de lijst (het bewaren van E is toegestaan in het bevroren product omdat de hoofdtaak anders niet bruikbaar is).
+
+## Opdracht 5 (vwo)
+
+**a.** Met 1 - 0,69ⁿ:
+
+| Aantal testers n | 1 | 2 | 3 | 4 | 5 |
+| --- | --- | --- | --- | --- | --- |
+| Deel gevonden | 31% | 52% | 67% | 77% | 84% |
+
+(0,69¹ = 0,69; 0,69² = 0,4761; 0,69³ = 0,3285; 0,69⁴ = 0,2267; 0,69⁵ = 0,1564.)
+
+**b.** Twee testers: ongeveer 52%, dus ruim de helft. Een zin die klopt: "Met twee testers vonden we ongeveer de helft van de problemen die er zijn; wat we niet zagen, weten we niet." Niet: "We hebben alles gevonden."
+
+**c.** Redenen (twee van): de testers zijn vrienden of klasgenoten en geen echte gebruikers; niet elk probleem is even makkelijk te vinden (sommige zijn zo opvallend dat iedereen ze ziet, andere alleen voor een bepaalde gebruiker); de formule gaat uit van dezelfde kans voor elke tester en voor elk probleem; 0,31 is een gemiddelde over andere producten en testers; twee testers is een kleine steekproef. Ik hoor graag dat de leerling zegt: "Het is een schatting, geen bewijs."
+
+## Opdracht 6
+
+Een eigen antwoord. Een goed antwoord noemt ten minste één probleem dat verdween en kijkt of er een nieuw probleem is bijgekomen door de verandering (zoals in D1.24: alle tests opnieuw).
+
+## Exit-ticket
+
+1. Niets uitleggen of helpen; vragen "wat denk je nu?" en opschrijven wat hij doet.
+2. Deed: typte 7 terwijl er twee klussen waren. Verwachtte: een melding dat die klus niet bestaat. Gebeurde: het programma stopte met een foutmelding en de lijst was weg. Regel 9 of 5. Ernst 3. Het gaat om de drie delen: een briefje met "Ria snapt het niet" is niet goed.
+3. Y: de ernst gaat voor. X komt daarna, als er tijd is.
+
+## Veelgemaakte fouten en wat je dan doet
+
+| Wat ik zie | Wat het betekent | Wat ik doe |
+| --- | --- | --- |
+| De gespreksleider zegt "typ maar een getal" | De test is een uitleg geworden | De test van die tester telt niet; opnieuw met een andere tester of als huiswerk |
+| Het rapport zegt "de tester vond het mooi" | Een mening over het product, geen waarneming | Vragen: wat deed hij, wat zei hij bij welke taak? |
+| Alle problemen krijgen ernst 3 of 4 | De drie vragen worden niet gesteld | Slide 9 terughalen: hoe vaak, hoe erg, te omzeilen |
+| De groep wil alle problemen oplossen | De keuze binnen de tijd ontbreekt | Vragen: wie doet dat in welke 25 minuten? Wat wordt een bekend gebrek? |
+| Alleen klasgenoten als testers | Plan B is de norm geworden | Toegestaan met een eerlijke zin in het rapport; vraag naar een echte gebruiker voor de derde test |

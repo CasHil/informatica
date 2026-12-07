@@ -7,7 +7,7 @@
 | **Eindtermen** | B3 (eindige automaten gebruiken om algoritmen te karakteriseren: een automaat die woorden accepteert of afwijst) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | B3.2 Eindige automaten tekenen en lezen |
 | **Volgende les** | B3.4 Van automaat naar programma |
 | **Voorkennis** | toestand, invoer en overgangstabel (B3.1); tekenen en lezen van een automaat, begintoestand, lus en "per toestand per symbool precies één pijl" (B3.2) |
@@ -70,7 +70,7 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 1. Slide 3. Ik heb een geheime automaat; het plaatje is verborgen. De klas noemt woorden van a en b, ik voer ze in met de knoppen en het scherm zegt Ja of Nee. Reeks om mee te beginnen: ab (nee), aa (ja), b (ja), a (nee), aba (ja), baab (ja), bbb (ja).
 2. Na vier of vijf woorden: "Wie weet de regel?" Ik laat in tweetallen opschrijven wat de regel is. Regel: het aantal a's is even; b doet niets.
 3. Slide 4: iedereen voorspelt baabab zonder plaatje. Antwoord: nee (drie a's). Wie ja zegt, telt de lengte (zes, even): ab is ook even lang en geeft nee.
-4. Slide 5: nu pas het plaatje, met de toestanden even en oneven. De klas zegt welke toestand bij ja hoort. Klik: de ring. De naam eindtoestand.
+4. Slide 5: nu pas het plaatje, met de toestanden even en oneven. De klas zegt welke toestand bij ja hoort. Klik: de ring. De naam eindtoestand, en "de ring" als alledaags woord voor de dubbele cirkel.
 
 ## Voordoen (hardop denken)
 
@@ -99,7 +99,7 @@ Drie controlemomenten, plus de voorspelling op slide 4. Bij elk moment geldt dez
 
 - Ik doe: "Ik wil woorden die op b eindigen. De ring moet staan waar de machine zegt: het laatste was een b." Klik 1: ring om b. Test aab (ja), aba (nee), het lege woord (nee).
 - Wij doen: "Woorden die niet op b eindigen." De klas zegt waar de ring heen moet. Klik 2: ring om niet b. Test aab (nu nee) en het lege woord (ja: het eindigt niet op b).
-- Jij doet: werkblad 1c, "woorden die op a eindigen": de leerling ziet dat ring om niet b het lege woord ook accepteert, en zegt dat de regel dus niet precies klopt. Dat is een valkuil die ik bewust laat zien; de oplossing (een derde toestand) is vwo-opdracht 5.
+- Jij doet: werkblad 1c, "woorden die op a eindigen": de leerling ziet dat ring om niet b het lege woord ook accepteert, en zegt dat de regel dus niet precies klopt. Dat is een valkuil die ik bewust laat zien; de oplossing (een derde toestand) staat in de antwoorden bij 1c; vwo-opdracht 5 oefent het idee van een derde toestand "fout".
 
 Wat de foute antwoorden betekenen:
 

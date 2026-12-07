@@ -90,7 +90,7 @@ Er is een tweede manier om een getal om te zetten naar binair, zonder kaarten. J
 | 2 | | |
 | 1 | | |
 
-**a.** Maak de tabel af. Stop als n gelijk is aan 0 wordt (de laatste rij is dan `1 // 2`, dat is 0 met rest 1).
+**a.** Maak de tabel af. Stop zodra `n // 2` gelijk is aan 0 (dat is bij de rij met n = 1).
 
 **b.** Lees de rest-kolom van onder naar boven. Wat staat er? Vergelijk met opdracht 2c.
 

@@ -1,0 +1,316 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "R1.5 Hoe gevoelig is het model?"
+info: Informatica vwo, keuzethema R Computational science, subdomein R1 Modelleren.
+layout: cover
+transition: fade
+---
+
+# Hoe gevoelig is het model?
+
+Welke getallen in een model tellen echt mee
+
+<!--
+Les R1.5 (alleen vwo). Vorige les in het thema: R1.4 (toeval in een model). Daarna volgt het thema met de simulaties van R2.
+Klaarleggen: wisbordjes en stiften, werkblad R1.5 (één per leerling), exit-tickets. Computers met Python (bijvoorbeeld Thonny) voor het zelfstandig werken.
+-->
+
+---
+clicks: 1
+---
+
+# Wat is n na drie dagen?
+
+```python
+n = 10
+for dag in range(3):
+    n = n + 0.5 * n
+```
+
+<Keuze :opties="['15', '22,5', '33,75', '25']" :goed="2" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.8 (for met range) en R1.2 en R1.3: n is de toestand, de regel in de lus is de modelregel, elke ronde is één dag.
+Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna klikken.
+Goed: C. 10, dan 15, dan 22,5, dan 33,75. Wie A kiest, telt maar één dag. Wie B kiest, telt twee dagen. Wie D kiest, telt 0,5 keer 10 drie keer erbij op (er staat n erin).
+Vervolgvraag: "Wat is de groei per dag hier?" 0,5, dus 50% van wat er al is.
+-->
+
+---
+
+# Een vijver vol algen
+
+```python
+def simuleer(start, groei, maximum, dagen):
+    n = start
+    for dag in range(dagen):
+        n = n + groei * n * (1 - n / maximum)
+    return n
+```
+
+`simuleer(10, 0.5, 1000, 12)` geeft 656,05. Stel dat één meting **10% te hoog** is. Welke fout verandert het antwoord het meest?
+
+**A** start 11, **B** groei 0,55, **C** maximum 1100
+
+<!--
+ONTDEKKEN (0:03 tot 0:06). Het model is gegeven, niemand hoeft het te bouwen. Twee zinnen uitleg: "Elke dag komt er groei bij. Hoe voller de vijver, hoe minder: bij n gelijk aan maximum is de groei nul."
+Daarna de vraag. Iedereen schrijft A, B of C op het wisbordje en steekt tegelijk op. Dit is een voorspelling, nog geen controle: tel de letters en schrijf ze op het bord.
+Zeg nog niets over de uitkomst. Vraag een leerling met B en een met A om in één zin te zeggen waarom.
+-->
+
+---
+clicks: 4
+---
+
+# Probeer het: 10% hoger, wat verandert er?
+
+<Gevoeligheid />
+
+<!--
+ONTDEKKEN (0:06 tot 0:11). Eén klik per instelling. Voor elke klik: "Hoeveel procent denken jullie dat het antwoord verandert?" Laat een paar leerlingen een getal noemen.
+Klik 1: start +10% geeft maar +4,3%. Klik 2: groei +10% geeft +18,2%. Klik 3: maximum +10% geeft +5,1%. Klik 4: de volgorde.
+Vragen die helpen: "Waarom is het antwoord bij start niet 10% hoger?" (de vijver remt af bij het maximum) "Wat valt je op bij de groei?" (de uitkomst verandert méér dan 10%).
+Ik zeg de naam nog niet. Vergelijk met de stemming van net: wie had B?
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Gevoeligheid: hoeveel <Marker>verandert</Marker> de uitkomst bij 10% meer?
+
+<!--
+ONTDEKKEN (0:11). De ontdekking krijgt een naam. Gevoeligheid is de verandering van de uitkomst in procenten, als je één instelling van het model 10% verandert.
+Een model heeft instellingen die je meet of schat (R1.1): ze staan tussen de haakjes van simuleer. Een instelling die je niet precies weet, is een aanname met een marge.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- De gevoeligheid van een instelling uitrekenen
+- Instellingen op volgorde van invloed zetten
+- Een uitkomst als bereik opschrijven
+
+</Stagger>
+
+<!--
+DOELEN (0:11 tot 0:12). Waarom: een model rekent met getallen die je meet of schat. Wie weet welk getal er toe doet, weet waar nauwkeurig meten zich loont, en hoe zeker de uitkomst echt is.
+Elk doel komt terug: doel 1 bij controle 1, doel 2 bij controle 2 en 3, doel 3 bij controle 4 en in het exit-ticket.
+-->
+
+---
+clicks: 4
+---
+
+# Verander één ding en vergelijk
+
+<script setup>
+const code = `basis = simuleer(10, 0.5, 1000, 12)
+nieuw = simuleer(10, 0.55, 1000, 12)
+pct = (nieuw - basis) / basis * 100
+print(round(pct, 1))`
+const stappen = [
+  { regel: 1, vars: { basis: 656.05 }, zeg: 'Eerst draai ik het model met de gemeten waarden. Dat is mijn vergelijking.' },
+  { regel: 2, vars: { nieuw: 775.27 }, zeg: 'Nu alleen de groei 10% hoger: 0,55. De rest laat ik precies zo.' },
+  { regel: 3, vars: { pct: 18.17 }, zeg: 'Hoeveel meer is het? Het verschil delen door de basis, keer 100: dat is procenten.' },
+  { regel: 4, uit: '18.2', zeg: 'Af op één decimaal. Groei 10% hoger geeft 18,2% meer algen.' },
+]
+</script>
+
+<CodeSpoor :code="code" :stappen="stappen" />
+
+<!--
+UITLEG stap 1 en VOORDOEN, hardop denken (0:12 tot 0:17). Eén nieuw idee: de recept van één meting. Eén klik per stap, de zinnen staan in het lesplan.
+Zeg bij klik 2: "Ik verander maar één getal. Als ik er twee verander, weet ik niet meer wat welk effect deed."
+Zeg bij klik 3: "Ik deel door de basis, niet door de nieuwe uitkomst. Het gaat om hoeveel het verandert ten opzichte van waar ik begon."
+Na klik 4: laat zien dat dit dezelfde 18,2 is als net in de grafiek.
+-->
+
+---
+clicks: 1
+---
+
+# Groei gaat van 200 naar 230. Hoeveel procent is dat?
+
+<Keuze :opties="['15%', '30%', '30', '115%']" :goed="0" />
+
+<!--
+CONTROLE 1 (0:15 tot 0:17). Doel 1. Wisbordjes, tegelijk omhoog. (230 min 200) gedeeld door 200, keer 100 is 15%.
+Wie B kiest, vergeet te delen door de basis (30 is het verschil, geen percentage). Wie C schrijft het verschil op zonder procent. Wie D deelt de nieuwe uitkomst door de oude: 230 gedeeld door 200 is 1,15.
+Minder dan 80% goed: nog één voorbeeld op het bord (100 naar 120) voor ik verder ga.
+-->
+
+---
+clicks: 3
+---
+
+# Zet ze op volgorde van invloed
+
+<Stagger :at="1">
+
+- groei: 18,2%
+- maximum: 5,1%
+- start: 4,3%
+
+</Stagger>
+
+Het min-teken laat je weg: het gaat om de grootte.
+
+<!--
+UITLEG stap 2 (0:17 tot 0:18). Eén nieuw idee: rangschikken en gebruiken. De gevoeligste instelling staat bovenaan: die meet je het nauwkeurigst, want een kleine fout daar telt het zwaarst.
+Een negatief percentage (instelling lager, uitkomst lager) is even gevoelig als een positief: groei 10% lager geeft 19,9% minder. Dat doen we op het werkblad.
+Vraag: "En de laatste? Waarom hoef je start niet zo nauwkeurig te meten?" Antwoord: een fout daar telt veel minder.
+-->
+
+---
+clicks: 1
+---
+
+# Je mag één getal nauwkeuriger meten. Welke?
+
+Je wilt het aantal algen na 12 dagen voorspellen.
+
+<Keuze :opties="['start', 'groei', 'maximum', 'maakt niet uit']" :goed="1" />
+
+<!--
+CONTROLE 2 (0:18 tot 0:20). Doel 2. Wisbordjes, tegelijk omhoog. Goed: B, groei, want die is op dag 12 het gevoeligst.
+Wie A kiest, denkt dat het beginstuk het meest telt, omdat het eerst komt. Wie C kiest, zoekt het "grootste" getal. Wie D denkt dat elke fout even zwaar telt: terug naar de grafiek van slide 4.
+Zeg erbij: dit geldt voor dag 12. Dat de dag ertoe doet, ontdekken we nu.
+-->
+
+---
+
+# En als je na 30 dagen kijkt?
+
+Welke instelling is dan het gevoeligst? Zeg het hardop aan je buurman of buurvrouw.
+
+<!--
+UITLEG stap 3 (0:20 tot 0:21). Eerst voorspellen, dan kijken. Geen wisbordje: twee à drie leerlingen noemen hun gok met de reden.
+Verwacht: groei, want dat was het net. Of maximum, omdat de vijver dan vol is.
+-->
+
+---
+clicks: 4
+---
+
+# Na 30 dagen is de vijver vol
+
+<Gevoeligheid :stappen="30" />
+
+<!--
+UITLEG stap 3 (0:21 tot 0:23). Eén klik per instelling. Klik 1: start +10%, bijna geen verschil. Klik 2: groei +10%, ook geen verschil. Klik 3: maximum +10%, precies 10% meer.
+Zeg: "Het antwoord is een eigenschap van de vraag. Wat gevoelig is op dag 12, is dat op dag 30 niet. De vijver zit dan vol bij het maximum, wat de start of de groei ook was."
+Klik 4: de volgorde. Maximum alleen telt nog.
+-->
+
+---
+clicks: 1
+---
+
+# Je voorspelt de algen op dag 60. Wat meet je goed?
+
+<Keuze :opties="['start', 'groei', 'maximum', 'alle drie even']" :goed="2" />
+
+<!--
+CONTROLE 3 (0:23 tot 0:24). Doel 2. Wisbordjes, tegelijk omhoog. Goed: C. Op dag 60 is de vijver vol, net als op dag 30 (uitkomst 1000, bij maximum 1100 wordt het 1100).
+Wie B kiest, plakt het antwoord van dag 12 vast aan de instelling: terug naar slide 12. Wie D denkt dat alles even zwaar telt.
+Minder dan 80% goed: dag 5 en dag 30 naast elkaar zetten (werkblad opdracht 2).
+-->
+
+---
+clicks: 3
+---
+
+# Weet je groei niet precies? Draai het model twee keer
+
+<Band />
+
+<!--
+UITLEG stap 4 (0:24 tot 0:27). Eén nieuw idee: onzekerheid wordt een bereik. De groei is tussen 0,45 en 0,55 gemeten, beste schatting 0,5.
+Voor klik 1: "Wat verwacht je als groei 0,45 is?" Lager. Klik 1: 525. Klik 2: 775 bij 0,55. Klik 3: de band: tussen 525 en 775 algen.
+Zeg: "Zeg dus niet: 656. Zeg: tussen 525 en 775. Eén getal doet alsof je meer weet dan je weet." Kleine fouten in een instelling geven een brede band als het model gevoelig is.
+Wat ik weglaat: statistiek (kansverdelingen, standaardafwijking). Hier alleen de twee uiterste waarden.
+-->
+
+---
+clicks: 1
+---
+
+# Maximum is 900 tot 1100. Wat voor dag 30?
+
+<Keuze :opties="['0 tot 1100', '1000 precies', '656 tot 1000', '900 tot 1100']" :goed="3" />
+
+<!--
+CONTROLE 4 (0:27 tot 0:28). Doel 3. Wisbordjes, tegelijk omhoog. Goed: D. Op dag 30 is de uitkomst gelijk aan het maximum, dus het bereik is het bereik van de instelling.
+Wie B kiest, rekent met de beste schatting en geeft geen bereik. Wie C pakt het antwoord van dag 12. Wie A noemt een bereik dat alle tien uitkomsten omvat, wat niets zegt.
+Minder dan 80% goed: slide 14 terug, bij klik 3.
+-->
+
+---
+
+# Samen: welke instelling telt in de app?
+
+Opdracht 1 op het werkblad. Gebruikers per week, drie keer 10% hoger.
+
+| instelling | uitkomst na 20 weken | verschil |
+| --- | --- | --- |
+| basis | 3207 | |
+| start +10% | 3528 | 10,0% |
+| groei +10% | 3870 | ? |
+| vertrek +10% | 2974 | ? |
+
+<!--
+BEGELEIDE INOEFENING (0:28 tot 0:34) en CONTROLE 5. Opdracht 1 op het werkblad. 1a (start, 10,0%) doe ik voor op het bord, de klas zegt de stappen. 1b (groei: 20,7%) in tweetallen. 1c (vertrek: min 7,3%) alleen.
+Na 1c op het wisbordje: het percentage van vertrek (min 7,3) en de rangorde (groei, start, vertrek). Dit is CONTROLE 5 voor doel 1 en 2.
+Wie het verschil deelt door de nieuwe uitkomst (2974) gebruikt de verkeerde basis. Wie 7,3 zonder min-teken schrijft, is goed voor de rangorde, maar niet voor de richting.
+Minder dan 80% goed: opdracht 1c samen doen en het zelfstandig werken inkorten.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Basis: opdracht 2 en 3
+- Verdieping: opdracht 2, 4 en 5
+- Opstarten van de computer duurt 2 minuten
+
+<Timer :minuten="12" />
+
+<!--
+ZELFSTANDIG WERKEN (0:34 tot 0:46). Alleen starten als controle 4 en 5 goed gingen. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Opdracht 6 (chaos) is huiswerk. Klaar? Opdracht 6 mag ook in de les beginnen.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Groei gaat van 50 naar 56. Hoeveel procent?
+2. Gevoeligst op dag 30: start, groei of maximum?
+3. Groei ligt tussen 0,4 en 0,6. Wat schrijf je op?
+
+<!--
+EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+Antwoorden: 1) 12% (6 gedeeld door 50). Doel 1. 2) maximum. Doel 2. 3) Draai het model met 0,4 en met 0,6 en schrijf de uitkomst als "tussen ... en ...". Doel 3.
+Ik sorteer de briefjes na de les op vraag 3.
+-->
+
+---
+layout: end
+---
+
+# Meet het gevoeligste getal het best
+
+Een uitkomst zonder marge is een gok
+
+<!--
+AFSLUITING (0:49). Afsluiting: een model is zo zeker als zijn instellingen. Zeg welke instelling je dus eerst nauwkeurig zou meten. Ik beloof niets over een volgende les; het thema gaat verder met de simulaties van R2.
+-->

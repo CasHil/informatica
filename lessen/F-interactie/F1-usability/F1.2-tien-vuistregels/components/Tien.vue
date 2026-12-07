@@ -24,7 +24,7 @@ interface Regel { nr: number; naam: string; regel: string; probleem: string; sce
 const alle: Record<string, Regel[]> = {
   deur: [
     { nr: 2, naam: 'Spreek de taal van de gebruiker', regel: 'Gebruik woorden, beelden en gewoontes die de gebruiker kent. Een staaf als handvat zegt: trek.', probleem: 'Het handvat zegt trekken. Het moet duwen.', scene: [{ t: 'deur' }] },
-    { nr: 8, naam: 'Houd het eenvoudig', regel: 'Elk extra bord, knop of regel concurreert met wat belangrijk is. Laat weg wat niet nodig is.', probleem: 'Vijf stickers. Je ziet "duwen" niet.', scene: [{ t: 'deur', stickers: ['Camera', 'Rookvrij', 'Open ma tot vr', 'Fietsen niet hier', 'duwen'] }] },
+    { nr: 8, naam: 'Houd het eenvoudig', regel: 'Elk extra bord, knop of regel concurreert met wat belangrijk is. Laat weg wat niet nodig is.', probleem: 'Vier stickers. Je ziet "duwen" niet.', scene: [{ t: 'deur', stickers: ['Camera', 'Rookvrij', 'Open ma tot vr', 'Fietsen niet hier', 'duwen'] }] },
   ],
   formulier: [
     { nr: 1, naam: 'Laat zien wat er gebeurt', regel: 'Vertel steeds waar je aan toe bent, binnen een paar seconden.', probleem: 'Je tikt op Verzenden. Drie seconden niets.', scene: [{ t: 'knop', x: 'Verzenden' }, { t: 'tekst', x: '(niets verandert)' }] },
@@ -34,7 +34,7 @@ const alle: Record<string, Regel[]> = {
   ],
   pictogrammen: [
     { nr: 4, naam: 'Doe overal hetzelfde', regel: 'Wat er hetzelfde uitziet, doet hetzelfde. Volg de gewoontes van andere apps.', probleem: 'Twee gelijke kruisjes doen iets anders.', scene: [{ t: 'icoon', id: 'kruisA', n: 'sluit' }, { t: 'icoon', id: 'kruisB', n: 'verwijdert' }] },
-    { nr: 6, naam: 'Laat herkennen, niet onthouden', regel: 'Laat zien wat kan. Vraag niet om te onthouden wat een pictogram deed.', probleem: 'Zes pictogrammen zonder naam. Welke was delen?', scene: [{ t: 'icoon', id: 'delen' }, { t: 'icoon', id: 'prullenbak' }, { t: 'icoon', id: 'kruisA' }, { t: 'icoon', id: 'menu' }, { t: 'icoon', id: 'hulp' }] },
+    { nr: 6, naam: 'Laat herkennen, niet onthouden', regel: 'Laat zien wat kan. Vraag niet om te onthouden wat een pictogram deed.', probleem: 'Zes pictogrammen zonder naam. Welke was delen?', scene: [{ t: 'icoon', id: 'delen' }, { t: 'icoon', id: 'prullenbak' }, { t: 'icoon', id: 'kruisA' }, { t: 'icoon', id: 'kruisB' }, { t: 'icoon', id: 'menu' }, { t: 'icoon', id: 'hulp' }] },
     { nr: 7, naam: 'Wees snel voor experts', regel: 'Beginners nemen de lange weg. Ervaren gebruikers hebben een snelle: sneltoets, snelkoppeling.', probleem: 'Kopie maken: elke keer vier tikken.', scene: [{ t: 'tekst', x: 'menu, Extra, Opties, Kopie maken', groot: true }] },
     { nr: 10, naam: 'Geef hulp waar het nodig is', regel: 'Liefst heb je geen hulp nodig. Zo wel: kort, doorzoekbaar, bij de taak.', probleem: 'Hulp is een pdf van 212 pagina’s.', scene: [{ t: 'icoon', id: 'hulp' }, { t: 'tekst', x: 'Handleiding.pdf, 212 pagina’s' }] },
   ],
@@ -55,7 +55,7 @@ const naam = computed(() => klik.value >= 2 && klik.value % 2 === 0)
         <template v-for="(e, i) in huidig.scene" :key="i">
           <div v-if="e.t === 'deur'" class="tn-deur">
             <span class="tn-handvat" />
-            <span v-for="(s, j) in e.stickers ?? []" :key="s" class="tn-sticker" :class="{ 'is-klein': s === 'duwen' }" :style="{ top: `${12 + j * 40}px`, left: `${10 + (j % 2) * 44}px` }">{{ s }}</span>
+            <span v-for="(s, j) in e.stickers ?? []" :key="s" class="tn-sticker" :class="{ 'is-klein': s === 'duwen' }" :style="{ top: `${12 + j * 40}px`, left: `${8 + (j % 2) * 20}px` }">{{ s }}</span>
           </div>
           <div v-else-if="e.t === 'knop'" class="tn-knop">{{ e.x }}</div>
           <div v-else-if="e.t === 'veld'" class="tn-veld"><span>{{ e.l }}</span><b>{{ e.w ?? '' }}</b></div>
@@ -83,10 +83,12 @@ const naam = computed(() => klik.value >= 2 && klik.value % 2 === 0)
         <p v-else class="tn-vraag">Welke regel hoort hierbij?</p>
       </div>
     </div>
+    <p v-else class="tn-leeg">Eerst het probleem. Welke regel hoort erbij?</p>
   </div>
 </template>
 
 <style>
+.slidev-layout p.tn-leeg { font-size: 26px; color: var(--c-moss); margin: 20px 0 0; }
 .tn-rij { display: grid; grid-template-columns: 360px 1fr; gap: 44px; align-items: start; }
 .tn-scherm {
   display: flex; flex-wrap: wrap; gap: 12px; align-content: flex-start; align-items: center;
@@ -95,7 +97,7 @@ const naam = computed(() => klik.value >= 2 && klik.value % 2 === 0)
 }
 .tn-deur { position: relative; width: 150px; height: 220px; background: var(--c-forest); border-radius: 4px; }
 .tn-handvat { position: absolute; right: 14px; top: 70px; width: 14px; height: 80px; background: var(--c-cream); border-radius: 7px; }
-.tn-sticker { position: absolute; font-size: 16px; font-weight: 700; background: var(--c-cream); color: var(--c-ink); padding: 1px 6px; border-radius: 3px; }
+.tn-sticker { position: absolute; font-size: 14px; max-width: 100px; line-height: 1.1; font-weight: 700; background: var(--c-cream); color: var(--c-ink); padding: 1px 6px; border-radius: 3px; }
 .tn-sticker.is-klein { top: 190px !important; left: 10px !important; font-weight: 300; background: var(--c-sage); color: var(--c-moss); }
 .tn-knop { font-size: 22px; font-weight: 700; background: var(--c-forest); color: var(--c-cream); padding: 6px 20px; border-radius: var(--r-sm); }
 .tn-veld { display: flex; gap: 10px; align-items: center; width: 100%; font-size: 20px; }

@@ -1,0 +1,283 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "J2.1 Welk paradigma past bij welk probleem?"
+info: Informatica havo/vwo, keuzethema J Programmeerparadigma's, subdomein J2 Keuze van een paradigma.
+layout: cover
+transition: fade
+---
+
+# Welk paradigma past bij welk probleem?
+
+Kiezen en dat verantwoorden
+
+<!--
+Les J2.1. Vorige les: J1.7 Eén probleem, drie paradigma's. Volgende les: J2.2 Practicum, een programma in een nieuw paradigma.
+Klaarleggen: wisbordjes en stiften, werkblad J2.1 (één per leerling), exit-tickets, de exit-tickets van J1.7 (vraag 1 en 2 gesorteerd).
+-->
+
+---
+clicks: 1
+---
+
+# Alle drie de programma's gaven 18. Wat verschilde?
+
+<Keuze :opties="['De uitkomst', 'Wat verandert en waar de regel woont', 'De programmeertaal', 'Hoe snel ze waren']" :goed="1" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit J1.7. Iedereen schrijft een letter, op mijn teken tegelijk omhoog.
+Goed: B. Sam, Noor en Daan gaven allemaal 18; ze verschilden in wat er verandert (een variabele, niets, een object) en waar de kortingsregel woont (in de lus, in een functie, in het product).
+Wie A kiest, kijkt naar de uitkomst: die was gelijk. Wie C kiest, denkt dat een paradigma een taal is: alle drie waren Python. Wie D kiest: dat hebben we niet gemeten, en bij zo'n kleine mand is er geen verschil te zien.
+Had meer dan een kwart van de klas bij J1.7 vraag 1 of 2 van het exit-ticket fout? Dan doe ik eerst één herkenningsronde met het fragment op het bord: een functie met map en sum (functioneel). Wat is het kenmerk? Daarna pas verder.
+Brugzin: "Vorige les zag je drie manieren. Vandaag kies je er één, en je zegt waarom."
+-->
+
+---
+clicks: 6
+---
+
+# Welk paradigma past bij elk probleem?
+
+<Sorteer />
+
+<!--
+ONTDEKKEN (0:03 tot 0:12). Eerst kiezen, dan kijken. Klik 0: de zes problemen liggen op de stapel.
+Stap 1 (0:03 tot 0:06). In tweetallen, werkblad opdracht 1: per probleem één letter (I, F of O) en vijf woorden waarom. Niet overleggen met andere tweetallen.
+Stap 2 (0:06 tot 0:11). Per klik legt de kaart zich in zijn kolom. Voor elke klik vraag ik: "Wie zei imperatief? Functioneel? Objectgeoriënteerd?" Handen. Dan klikken en de reden lezen.
+Bij kaart 4 en 5 verschillen de meningen: dat is goed. Vraag: "Wat zou jij nodig hebben om hierover te beslissen?"
+Stap 3 (0:11 tot 0:12). Een leerling zegt: waar keken jullie naar bij het kiezen? Verwacht: of er dingen zijn die veranderen, of gegevens door bewerkingen gaan, of er stappen na elkaar komen. Schrijf drie woorden op het bord. Ik zeg nog niets over criteria.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Je kiest op grond van het <Marker>probleem</Marker>
+
+<!--
+ONTDEKKEN (0:12). De ontdekking in één zin, net door de klas gevonden: je keek naar het probleem, niet naar je favoriete paradigma.
+Dit is het kernidee van de les. Alles wat nu volgt maakt het precies.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Een paradigma kiezen op grond van het probleem
+- Je keuze onderbouwen met twee criteria
+- Een zwak argument herkennen
+
+</Stagger>
+
+<!--
+DOELEN (0:12 tot 0:13). De doelen komen na het sorteren: de klas heeft de kern zelf gevonden.
+Waarom dit ertoe doet: in een bedrijf of bij het schoolexamen telt niet welk paradigma je kiest, maar of je kunt uitleggen waarom. Wie dat kan, kiest ook beter.
+Koppel: doel 1 hoort bij controle 1, doel 2 bij controle 2 en de keuzekaart, doel 3 bij controle 3. Alle drie in het exit-ticket.
+-->
+
+---
+clicks: 3
+---
+
+# Drie vragen bij een probleem
+
+<Stagger :at="1">
+
+- Blijven er dingen bestaan die veranderen?
+- Gaan gegevens door een reeks bewerkingen?
+- Is het een vaste volgorde van stappen?
+
+</Stagger>
+
+<!--
+UITLEG stap 1 (0:13 tot 0:15). Eén nieuw idee: drie vragen, in deze volgorde, naast het kiezen van een label.
+Klik 1: ja betekent objectgeoriënteerd (monsters, bestellingen). Klik 2: ja betekent functioneel (meetwaarden filteren en middelen). Klik 3: ja betekent imperatief (script, raadspel).
+Ik wijs terug naar de kolommen op de vorige slide. Meer dan één ja? Dan mag het ook gemengd: Python staat dat toe, en echte programma's doen het vaak (een klasse met binnenin een lus, J1.7).
+Wat er niet bij komt: een "juiste" keuze. De vragen helpen, ze beslissen niet. Dat komt bij stap 2.
+-->
+
+---
+clicks: 1
+---
+
+# Vijftig vissen groeien, eten en sterven. Welk paradigma?
+
+Er komen steeds nieuwe soorten vissen bij.
+
+<Keuze :opties="['Imperatief', 'Functioneel', 'Objectgeoriënteerd', 'Geen van de drie']" :goed="2" />
+
+<!--
+CONTROLE 1 (0:15 tot 0:17). Doel 1. Wisbordjes, tegelijk omhoog.
+Goed: C. Elke vis houdt zijn eigen toestand bij (grootte, honger) en er komen soorten bij. Vraag 1 van de drie vragen is ja.
+Wie A kiest: een lus met losse lijsten kan, maar bij elke soort groeit de lus. Vraag: "Wat doe je met de nieuwe soort?"
+Wie B kiest, ziet de bewerkingen (groeien, eten) maar mist dat elke vis iets onthoudt: een functie zonder bijwerkingen kan niet onthouden.
+Minder dan 80% goed: terug naar de drie vragen op de vorige slide en het probleem opnieuw lezen: "Wat blijft bestaan en verandert?"
+-->
+
+---
+clicks: 4
+---
+
+# Zo maak je een keuzekaart
+
+<div v-click>
+
+**Probleem.** Een bibliotheek: leden lenen boeken en brengen ze terug.
+
+</div>
+
+<div v-click>
+
+**Ik kies** objectgeoriënteerd, omdat elk boek een status heeft die verandert.
+
+</div>
+
+<div v-click>
+
+**Het helpt bij** wijzigen: een dvd erbij is één klasse erbij.
+
+</div>
+
+<div v-click>
+
+**Het kost** meer regels vooraf. **Ook mogelijk:** een lijst met dictionaries.
+
+</div>
+
+<!--
+VOORDOEN (0:17 tot 0:24). Eén klik per zin. Ik denk hardop; de zinnen staan op het werkblad als keuzekaart.
+Klik 1: "Eerst het probleem in één zin. Wat moet het programma doen? Leden lenen boeken en brengen ze terug. Welke dingen blijven bestaan? Boeken en leden. Verandert er iets aan? Ja: een boek is uitgeleend of in de kast. Dat is vraag 1 uit de drie vragen: ja."
+Klik 2: "Dus ik kies objectgeoriënteerd. Ik zeg erbij waarom: omdat elk boek een status heeft die verandert. Een keuze zonder 'omdat' is een gok."
+Klik 3: "Wat levert het op? Ik kies een criterium: wijzigbaar. Komt er een dvd bij? Dan maak ik één klasse erbij en laat de rest staan. Dat is het voordeel dat bij dit probleem hoort."
+Klik 4: "En wat kost het? Meer regels vooraf: een klasse Boek, een klasse Lid. Voor drie boeken is een lijst met dictionaries (D1.17) genoeg en veel korter. Ik zeg dat, want een keuze waar niets tegenover staat, is geen afweging. En ik noem het alternatief: imperatief met een lijst van dictionaries kan ook, maar de uitleenregels staan dan verspreid in de lussen."
+Vwo: de vraag van J1.7 opdracht 4c is dit voorbeeld: veertig soorten producten, elk met een eigen regel. Zelfde afweging.
+-->
+
+---
+clicks: 3
+---
+
+# Drie criteria om mee te wegen
+
+<Stagger :at="1">
+
+- Begrijpelijk: leest een ander het snel?
+- Wijzigbaar: hoe groot is een nieuwe eis?
+- Testbaar: test je een deel los?
+
+</Stagger>
+
+<!--
+UITLEG stap 2 (0:24 tot 0:26). Eén nieuw idee: een keuze krijg je pas verantwoord met een criterium.
+Per klik een voorbeeld uit het deck: begrijpelijk (Sams lus leest van boven naar beneden, Noors functies lezen als een zin), wijzigbaar (de fles bij Daan: één klasse), testbaar (Noors met_korting kun je los uitproberen, zonder mand).
+Het zijn drie van meer criteria; snelheid en geheugen komen in G1 en K aan bod. Ik vertel dat er meer zijn.
+-->
+
+---
+clicks: 1
+---
+
+# Een nieuwe eis is één klasse erbij. Welk criterium?
+
+<Keuze :opties="['Wijzigbaar', 'Begrijpelijk', 'Testbaar', 'Snel']" :goed="0" />
+
+<!--
+CONTROLE 2 (0:26 tot 0:28). Doel 2. Wisbordjes.
+Goed: A. De eis past op één plek: dat is wijzigbaarheid.
+Wie B kiest, bedoelt dat één klasse duidelijk is. Dat kan, maar de zin zegt iets over de grootte van de ingreep.
+Wie C kiest, denkt aan los testen: dat is een ander voordeel van een aparte klasse of functie. Vraag: "Wat zou je zeggen als de zin ging over één functie los uitproberen?"
+Wie D kiest: de zin zegt niets over tijd of geheugen.
+Minder dan 80% goed: nog drie zinnen op het bord, de klas zegt per zin het criterium: "Ik lees het in één keer." "Ik probeer het zonder de rest." "Er komt een soort bij."
+-->
+
+---
+clicks: 3
+---
+
+# Drie zwakke argumenten
+
+<Stagger :at="1">
+
+- Het is nieuwer
+- Ik ken alleen dit
+- Functioneel is altijd sneller
+
+</Stagger>
+
+<!--
+UITLEG stap 3 (0:28 tot 0:29). Eén nieuw idee: je herkent een zwak argument. Eén zin per klik.
+"Het is nieuwer": nieuw zegt niets over het probleem. Objectgeoriënteerd is ouder dan veel mensen denken.
+"Ik ken alleen dit": eerlijk, maar het is een reden om meer te leren, niet om te kiezen.
+"Altijd sneller": snelheid hangt vooral af van het algoritme (G1), niet van het paradigma. Bij een kleine mand merk je niets.
+Een zwak argument kan wel een onderdeel zijn van een sterk antwoord, als je er het probleem bij noemt.
+-->
+
+---
+clicks: 1
+---
+
+# Welk argument is zwak?
+
+<Keuze :opties="['Ik test elke functie los', 'Een nieuwe eis past op één plek', 'Anderen lezen de stappen in volgorde', 'Dit paradigma is nieuwer']" :goed="3" />
+
+<!--
+CONTROLE 3 (0:29 tot 0:31). Doel 3. Wisbordjes.
+Goed: D. Het zegt niets over het probleem.
+Wie A, B of C kiest, ziet een criterium (testbaar, wijzigbaar, begrijpelijk) als zwak. Dat zijn sterke argumenten, als het probleem erbij past. Vraag: "Welk criterium is het?"
+Minder dan 80% goed: slide 11 nog eens met één voorbeeld per zwak argument.
+-->
+
+---
+
+# Jij doet: kies en onderbouw
+
+Een app rekent elk uur de temperaturen van 100 sensoren om en middelt ze per dag.
+
+1. Welk paradigma, en waarom?
+2. Welk criterium helpt?
+3. Wat kost het?
+
+<!--
+BEGELEIDE INOEFENING (0:31 tot 0:36). Werkblad opdracht 2. Ik doe de eerste zin (probleem in één zin: gegevens door een reeks bewerkingen, geen toestand). Wij doen de tweede in tweetallen (criterium). Jij doet de derde alleen.
+CONTROLE 4: iedereen schrijft op het wisbordje het paradigma, het criterium en één nadeel; op mijn teken omhoog. Ik tel hoeveel een nadeel noemen. 80% is genoeg.
+Goed: functioneel (de gegevens gaan door filter en map en een gemiddelde). Criterium: testbaar of begrijpelijk. Nadeel: bijvoorbeeld alleen geschikt als er geen toestand is, of voor wie map en filter niet kent.
+Ook goed als iemand imperatief kiest met een goede reden, bijvoorbeeld begrijpelijk voor wie de lus kent.
+-->
+
+---
+
+# Zelfstandig werken: kies je route
+
+- Havo: opdracht 3a en 3b
+- Vwo: opdracht 3a en 4
+- Klaar: opdracht 5
+
+<Timer :minuten="10" />
+
+<!--
+ZELFSTANDIG (0:36 tot 0:46). Alleen starten als controle 3 en 4 goed gingen. Anders eerst opdracht 2 klassikaal, en de tijd inkorten.
+Havo: opdracht 3a en 3b, twee problemen, elk een keuzekaart, 5 minuten per probleem. Vwo: opdracht 3a (5 minuten) en opdracht 4 (5 minuten, de afweging bij een probleem waar de drie vragen twee keer ja zeggen). Alles op papier: geen computer nodig.
+Huiswerk: havo ongeveer 10 minuten (3b afmaken, of opdracht 5). Vwo ongeveer 15 minuten (3b en 4 afmaken, of opdracht 5).
+Loop eerst langs wie bij een controle twijfelde.
+-->
+
+---
+
+# Exit-ticket
+
+1. Een app volgt zestig bankrekeningen. Welk paradigma? Eén reden.
+2. Noem twee criteria en één nadeel van je keuze.
+3. "Het is sneller." Wat zeg je?
+
+<!--
+AFSLUITING (0:46 tot 0:50). Briefje, naam erop, bij de deur inleveren. 4 minuten.
+Vraag 1 (doel 1): objectgeoriënteerd, want elke rekening heeft een saldo dat verandert. Ook goed: imperatief met een duidelijke reden. Vraag 2 (doel 2): twee criteria van de drie, en een echt nadeel (meer regels vooraf, of je test één klasse tegelijk). Vraag 3 (doel 3): "Dat is een zwak argument. Waar zit de snelheid? Dat hangt vooral van het algoritme af."
+Na de les sorteer ik op vraag 2: wie geen nadeel noemt, krijgt in J2.2 een extra vraag aan tafel.
+Vooruitblik: volgende les bouw je zelf een programma in een nieuw paradigma, met tests als vangnet.
+-->

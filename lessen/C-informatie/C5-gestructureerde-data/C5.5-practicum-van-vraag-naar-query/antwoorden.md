@@ -136,7 +136,7 @@ ORDER BY kaartjes DESC;
 | De Bilt | 6 | 152 |
 | Driebergen | 6 | 132 |
 
-Nee, het klopt niet. De meeste klanten wonen in Utrecht (18), maar de meeste kaartjes gaan naar Zeist (646): 65 kaartjes per klant, tegen 24 in Utrecht. Wat je telt (klanten of kaartjes) bepaalt het antwoord. Controle: de klanten tellen op tot 60, de kaartjes tot 1814. Goed doel: bijvoorbeeld "de bedrijfsleider wil weten waar hij reclame moet maken"; dat is samenvatten. Let op: 3 klanten (Isa, Luuk, Zoë) hebben nooit een kaartje gekocht; ze tellen wel mee bij klanten, en niet bij de JOIN.
+Nee, het klopt niet. De meeste klanten wonen in Utrecht (18), maar de meeste kaartjes gaan naar Zeist (646): ongeveer 65 kaartjes per klant, tegen ongeveer 24 in Utrecht. Wat je telt (klanten of kaartjes) bepaalt het antwoord. Controle: de klanten tellen op tot 60, de kaartjes tot 1814. Goed doel: bijvoorbeeld "de bedrijfsleider wil weten waar hij reclame moet maken"; dat is samenvatten. Let op: 3 klanten (Isa, Luuk, Zoë) hebben nooit een kaartje gekocht; ze tellen wel mee bij klanten, en niet bij de JOIN.
 
 ## Niveau 4 (vwo)
 
@@ -160,7 +160,7 @@ LEFT JOIN kaartjes ON kaartjes.klant_id = klanten.klant_id
 WHERE kaartjes.kaartje_id IS NULL;
 ```
 
-Isa (58), Luuk (59) en Zoë (60). Er zijn drie keer de voornamen Zoë, Yara en Tim, dus de `klant_id` hoort erbij om klanten uit elkaar te houden. Controle: `SELECT COUNT(DISTINCT klant_id) FROM kaartjes` is 57 en 57 + 3 = 60.
+Isa (58), Luuk (59) en Zoë (60). Elke voornaam komt drie keer voor in `klanten` (er zijn 20 voornamen voor 60 klanten), dus de `klant_id` hoort erbij om klanten uit elkaar te houden. Controle: `SELECT COUNT(DISTINCT klant_id) FROM kaartjes` is 57 en 57 + 3 = 60.
 
 **4.3**
 

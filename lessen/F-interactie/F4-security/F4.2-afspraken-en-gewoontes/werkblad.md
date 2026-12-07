@@ -13,14 +13,14 @@ De Fotoclub is verzonnen. De club heeft acht leden (onder anderen Noor, Sam, Yar
 
 ## De zes afspraken met hun techniek
 
-| Afspraak | Wat de afspraak zegt | De techniek erbij |
+| Afspraak | Wat de afspraak zegt | De techniek erbij (E2 of nieuw) |
 | --- | --- | --- |
-| Wachtwoordmanager en tweestapsverificatie | Iedereen gebruikt ze, voor elk account | Tweestapsverificatie: iets wat je weet en iets wat je hebt |
-| Updatebeleid | Elke eerste maandag werken we alles bij | Updates dichten bekende kwetsbaarheden |
-| Vierogenprincipe | Een betaling gaat pas door als een tweede persoon meekijkt | Een goedkeuringsstap: twee personen nodig |
-| Minste rechten | Iedereen krijgt alleen de rechten die hij nodig heeft | Accounts met rollen (toegangsbeheer) |
-| Meldcultuur | Wie iets raars ziet, meldt het meteen, zonder straf | Logbestanden: wie deed wat, en wanneer |
-| Incidentplan | Eén A4 met wie wat doet bij een inbraak | Back-ups en versleutelde opslag |
+| Wachtwoordmanager en tweestapsverificatie | Iedereen gebruikt ze, voor elk account | De tweede stap uit E2.3 (tweestapsverificatie): iets wat je weet en iets wat je hebt |
+| Updatebeleid | Elke eerste maandag werken we alles bij | Updates (E2.3) dichten bekende kwetsbaarheden |
+| Vierogenprincipe | Een betaling gaat pas door als een tweede persoon meekijkt | Nieuw: een goedkeuringsstap, twee personen nodig |
+| Minste rechten | Iedereen krijgt alleen de rechten die hij nodig heeft | Nieuw: accounts met rollen (toegangsbeheer) |
+| Meldcultuur | Wie iets raars ziet, meldt het meteen, zonder straf | Nieuw: logbestanden, wie deed wat en wanneer |
+| Incidentplan | Eén A4 met wie wat doet bij een inbraak | Back-ups (E2.3) en versleuteling (E2.2) |
 
 ## Opdracht 1: samen een afspraak over meldingen
 

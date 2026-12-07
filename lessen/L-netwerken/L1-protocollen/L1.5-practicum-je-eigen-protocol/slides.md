@@ -1,0 +1,323 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "L1.5 Practicum: je eigen protocol"
+info: Informatica vwo, keuzethema L Netwerken, subdomein L1 Netwerkcommunicatie.
+layout: cover
+transition: fade
+---
+
+# Je eigen protocol
+
+Practicum voor vwo
+
+<!--
+Les L1.5, alleen vwo. Vorige les: L1.4 Wat gebeurt er als het druk wordt? Volgende les in het thema: L2.1 Adressen en routes.
+Klaarleggen: per tweetal een dobbelsteen, zes strookjes (0 Yara, 1 kom, 2 vanavond, 3 om, 4 zeven, 5 uur) en twee lege strookjes; wisbordjes; werkblad L1.5; exit-tickets.
+Op de computers: kanaal.py en protocol.py in dezelfde map (zie lesplan, Materiaal). Nog niet openen: dat gebeurt op slide 9.
+-->
+
+---
+clicks: 1
+---
+
+# Geen bevestiging voor pakketje 3. Wat doet de zender?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Eindeloos wachten', 'Alles opnieuw sturen', 'Alleen pakketje 3 opnieuw sturen', 'Stoppen']" :goed="2" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). CONTROLE 1: iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed is C, zoals in L1.3 (slide 8). Wie B kiest, stuurt te veel: vraag "Wat kost dat?" Dat getal komt straks terug.
+Minder dan 80% goed: één minuut L1.3 slide 8 herhalen.
+Zeg na de klik: "Jullie weten wat je doet als iets kwijtraakt. Vandaag bedenken jullie zelf alle regels en testen we of ze het slechte weer overleven."
+-->
+
+---
+layout: statement
+---
+
+# Verzin regels voor een slechte post
+
+<!--
+ONTDEKKEN (0:03 tot 0:05). Leg het spel uit met de volgende slide. Deel dobbelstenen en strookjes uit.
+Tweetallen: zender en ontvanger. Eerst twee minuten regels bedenken: hoogstens drie regels op een strookje, voor zender én ontvanger.
+Ik zeg niet welke regels nodig zijn.
+-->
+
+---
+
+# De dobbelsteenpost
+
+- Zender: zes strookjes, hoogstens drie per ronde
+- Ontvanger dobbelt: 1 of 2 is kwijt
+- Bevestigingen dobbelen op dezelfde manier
+- Zender zegt klaar: is alles binnen?
+
+<!--
+ONTDEKKEN (0:05 tot 0:09). Spelen, vier minuten. De ontvanger dobbelt voor elk strookje dat hij krijgt; de zender dobbelt voor elke bevestiging die hij krijgt.
+Alle strookjes en bevestigingen die je neerlegt tel je, ook de kwijte. Compleet bij "klaar"? Dan telt het getal. Anders is het mislukt.
+Ik loop rond en luister welke regels ze kiezen. Ik grijp niet in. Vragen die helpen: "Wat doet de ontvanger als hij hetzelfde strookje twee keer krijgt?" "Hoe weet de zender dat hij klaar is?"
+-->
+
+---
+layout: statement
+---
+
+# Eén keer geluk bewijst niets
+
+<!--
+ONTDEKKEN (0:09 tot 0:12). Nabespreking, drie minuten. Vraag het getal van een paar tweetallen en schrijf op het bord: wie slaagde, wie had de minste strookjes, welke regels ze hadden.
+Verwacht: nummers; de ontvanger meldt wat binnen is; de zender stuurt alleen opnieuw wat niet gemeld is.
+Vraag: "Wie heeft geluk gehad? Zou jullie regels het de tweede keer ook halen?"
+Zeg dan: "Een computer speelt dit spel twintig keer in een tel. Zo testen we jullie protocol."
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Een zender en ontvanger in Python schrijven
+- Twee protocollen vergelijken met getallen
+- Uit een mislukte test de fout afleiden
+
+</Stagger>
+
+<!--
+DOELEN (0:12 tot 0:13). De doelen komen bewust na het spel: jullie hebben het idee dan al zelf gevonden.
+Waarom dit ertoe doet: een protocol bedenken is makkelijk. Een protocol dat het slechte weer overleeft is het echte werk. Zo snap je waarom echte protocollen, zoals TCP uit L1.2, bevestigingen, time-outs en vensters hebben.
+Check na afloop: doel 1 is controle 4, doel 2 is controle 5, doel 3 is het exit-ticket.
+-->
+
+---
+clicks: 3
+---
+
+# Dit protocol stuurt één keer en zwijgt
+
+<Ronden protocol="start" />
+
+<!--
+UITLEG stap 1 (0:13 tot 0:15). Eerst voorspellen: "Wat gebeurt er als het kanaal een paar woorden kwijtraakt?" Dan klikken.
+Klik 1: de zender stuurt alle zes en doet dan niets meer. Klik 2: woord 1 en 4 zijn kwijt. De ontvanger zegt niets, de zender weet van niets.
+Klik 3: ook na honderd rondes blijven er gaten. Dan door naar de vraag op de volgende slide.
+-->
+
+---
+clicks: 1
+---
+
+# Wat mist er in dit protocol?
+
+<Keuze :opties="['Nummers op de pakketjes', 'Bevestigen en opnieuw sturen', 'Sneller sturen', 'Een beter kanaal']" :goed="1" />
+
+<!--
+CONTROLE 2 (0:15 tot 0:16). Wisbordjes, tegelijk omhoog.
+Goed is B: zonder bevestiging weet de zender niet wat mist.
+A: de nummers zitten er al op; het gaat om wat er met de nummers gebeurt. C: sneller sturen verandert niets aan het verlies. D: een protocol moet juist werken met een slecht kanaal.
+Minder dan 80% goed: slide 7 klik 2 nog eens en vraag: "Wat weet de zender nu?"
+-->
+
+---
+class: code-compact
+clicks: 1
+---
+
+# Jij schrijft twee functies, het kanaal doet de rest
+
+```python
+def zender(staat, ronde, bevestigd):
+    ...    # geef [(nummer, tekst), ...] terug
+
+def ontvanger(staat, aangekomen):
+    ...    # geef [nummer, ...] terug
+
+test_alles(zender, ontvanger)
+```
+
+<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Open protocol.py en draai het. wisselvallig: goed aangekomen 0 van 20.
+
+</div>
+
+<!--
+UITLEG stap 2 (0:16 tot 0:18). Leerlingen openen protocol.py (kanaal.py staat in dezelfde map) en draaien het. Wat zij zien klopt met wat de animatie net liet zien: het startprotocol haalt alleen "rustig".
+Leg uit: de zender krijgt elke ronde de bevestigingen van de vorige ronde en geeft een lijst (nummer, tekst) terug. De ontvanger krijgt de pakketjes die aankwamen en geeft een lijst nummers terug: wat hij bevestigt.
+"staat" is een dictionary die je zelf bijhoudt; "klaar" zet je op True als je vindt dat alles binnen is. De test draait twintig keer met ander geluk.
+Klik: de verwachte uitkomst bij wisselvallig. Wie iets anders ziet, heeft de bestanden niet in dezelfde map.
+-->
+
+---
+clicks: 9
+---
+
+# Bevestigen, en alleen opnieuw sturen wat mist
+
+<Ronden protocol="bevestiging" />
+
+<!--
+VOORDOEN, hardop denken (0:18 tot 0:22). Eén klik per denkstap. Voor klik 1: "Wat ziet de zender als er in ronde 2 niets terugkomt?"
+Klik 1: ronde 1, alles open, alles gaat heen. Klik 2: 0, 2, 3 en 5 komen aan; de bevestiging van 3 raakt kwijt. Klik 3: de zender heeft ok voor 0, 2 en 5; alleen 1, 3 en 4 gaan opnieuw.
+Klik 4: 4 is weer kwijt; de ontvanger bevestigt 3 toch nog een keer, nu komt het aan. Klik 5: alleen 4 staat open. Klik 6: 4 is binnen, het bericht is compleet, maar de bevestiging raakt kwijt.
+Klik 7: de zender weet niet of pakketje of bevestiging kwijt is en stuurt 4 nog eens. Klik 8: de ontvanger krijgt 4 voor de tweede keer en bevestigt opnieuw. Klik 9: niets open, nu zegt de zender klaar: negentien berichten voor zes woorden.
+-->
+
+---
+clicks: 1
+---
+
+# Pakketje 4 komt voor de tweede keer. Wat doet de ontvanger?
+
+<Keuze :opties="['Niets: hij heeft het al', 'Het woord nog eens in het bericht zetten', 'Alles weggooien en opnieuw beginnen', 'Opnieuw bevestigen']" :goed="3" />
+
+<!--
+CONTROLE 3 (0:21 tot 0:22). Wisbordjes, tegelijk omhoog.
+Goed is D: de eerste bevestiging was misschien kwijt. A: dan wacht de zender eindeloos. B: het nummer is de plek in het bericht; hetzelfde nummer overschrijft zichzelf. C: onnodig.
+Minder dan 80% goed: klik 6 tot 8 van slide 10 nog eens en vraag wat er met de bevestiging was.
+-->
+
+---
+class: code-compact
+---
+
+# Ik doe de ontvanger
+
+```python {all|3-5|6}{lines:true}
+def ontvanger(staat, aangekomen):
+    bevestigingen = []
+    for nummer, tekst in aangekomen:
+        staat["binnen"][nummer] = tekst
+        bevestigingen.append(nummer)
+    return bevestigingen
+```
+
+<!--
+BEGELEIDE INOEFENING, ik doe (0:22 tot 0:24). Leerlingen typen mee in protocol.py.
+Hardop: "De ontvanger krijgt een lijst pakketjes. Voor elk pakketje bewaar ik het woord onder zijn nummer. Een tweede keer overschrijft hetzelfde nummer, dat kan geen kwaad. En ik zet het nummer in de lijst bevestigingen. Die geef ik terug op regel 6."
+Let op: ook een pakketje dat al binnen was, wordt bevestigd. Dat is precies wat controle 3 vroeg.
+-->
+
+---
+class: code-compact
+---
+
+# Wij doen de zender
+
+```python {all|2-3|4-6|7-8|9-12}{lines:true}
+def zender(staat, ronde, bevestigd):
+    if ronde == 1:
+        staat["open"] = list(range(len(staat["stukken"])))
+    for nummer in bevestigd:
+        if nummer in staat["open"]:
+            staat["open"].remove(nummer)
+    if not staat["open"]:
+        staat["klaar"] = True
+    uit = []
+    for nummer in staat["open"]:
+        uit.append((nummer, staat["stukken"][nummer]))
+    return uit
+```
+
+<!--
+BEGELEIDE INOEFENING, wij doen (0:24 tot 0:27). Per klik vraag ik de klas welke zin van de animatie dit is.
+Regel 2 en 3: in ronde 1 staat alles open. Regel 4 tot en met 6: haal weg wat bevestigd is. Regel 5 is nodig: een bevestiging kan twee keer komen en remove geeft anders een ValueError.
+Regel 7 en 8: staat er niets meer open, dan ben ik klaar. Regel 9 tot en met 12: stuur wat nog open staat.
+Nieuw voor de klas: `remove` haalt één waarde uit een lijst weg; zeg dat in één zin.
+Los opstartproblemen (Thonny, bestanden niet in dezelfde map) nu op.
+-->
+
+---
+clicks: 1
+---
+
+# Jij doet: draai test_alles
+
+Wat staat er bij wisselvallig? Schrijf het op je wisbordje.
+
+<div v-click class="les-bijschrift" style="font-size: 28px; color: var(--c-forest); font-weight: 700">
+
+wisselvallig: goed aangekomen 20 van 20
+
+</div>
+
+<!--
+CONTROLE 4 (0:27 tot 0:29). Iedereen draait test_alles en schrijft het getal bij wisselvallig op het wisbordje. Op mijn teken tegelijk omhoog.
+Verwacht: 20 van 20 (ongeveer 6,5 rondes en 44 berichten). Dit is doel 1 en milestone M1.
+Wie 0 van 20 heeft: kijk eerst naar de returns van beide functies. Wie een TypeError ziet ('NoneType' is not iterable): een functie geeft niets terug.
+Wie 20 van 20 heeft, kijkt alvast naar de regel van druk: 51 berichten. Dat getal is de aanleiding voor de volgende vraag.
+-->
+
+---
+clicks: 1
+---
+
+# Twee protocollen op kanaal druk. Welk kies je?
+
+```
+P   goed 20 van 20   rondes 6,6   verstuurd 51,0
+Q   goed 20 van 20   rondes 6,6   verstuurd 33,6
+```
+
+<Keuze :opties="['Q: even snel, veel zuiniger', 'P: stuurt meer, dus betrouwbaarder', 'Even goed: beide halen 20 van 20', 'Geen: ik test eerst nog eens']" :goed="0" />
+
+<!--
+CONTROLE 5 (0:29 tot 0:30). Wisbordjes, tegelijk omhoog.
+Goed is A: eerst "goed aangekomen" (gelijk), dan rondes (gelijk), dan het aantal berichten. B: meer sturen is geen betere betrouwbaarheid, beide zijn 20 van 20. C: de berichten tellen ook. D: twintig runs met vaste dobbelzaden is genoeg, het verschil is groot.
+Dit is doel 2. Minder dan 80% goed: eerst de eerste twee kolommen samen vergelijken, dan de derde.
+Zeg dan: "Jullie protocol is P. Op de volgende slide ga je het Q maken."
+-->
+
+---
+
+# Nu jij: drie mijlpalen
+
+1. Wisselvallig: 20 van 20
+2. Druk: 20 van 20, onder 40 berichten
+3. Ver weg: hetzelfde, met time-out
+
+Basis: opdracht 2 en 3. Verdieping: opdracht 2 en 4.
+
+<Timer :minuten="15" />
+
+<!--
+ZELFSTANDIG WERKEN (0:30 tot 0:45). Alleen starten als controle 4 en 5 goed gingen. Anders opdracht 1c klassikaal en inkorten tot 10 minuten (opdracht 2d en 3 vervallen).
+Ik loop langs, begin bij leerlingen die bij controle 4 twijfelden, en teken af: M1 (al klaar), M2 (druk 20 van 20 en minder dan 40 berichten), M3 (ver weg, verdieping).
+Venster: zeg dat dit het aantal pakketjes per ronde is waar L1.4 over ging ("hoeveel de afzender per ronde stuurt"). Hint bij vastlopen op druk: je kunt de zender minder per ronde laten sturen: staat.get("venster", 99). De lus uit opdracht 2c laat zien welk venster het zuinigst is.
+Hint bij ver weg: hoe lang is een pakketje met zijn bevestiging onderweg? Dat is de time-out.
+Wie klaar is: opdracht 5. De rest is huiswerk (basis 12 minuten, verdieping 20 minuten).
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Wisselvallig 0 van 20: wat kan ontbreken?
+2. Kies P of Q en leg uit
+3. Wat snap je nog niet helemaal?
+
+P: 20 van 20, 51,0 berichten. Q: 20 van 20, 33,6 berichten.
+
+<!--
+EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+Antwoord vraag 1: bevestigingen of opnieuw sturen (doel 3). Antwoord vraag 2: Q, want even betrouwbaar en even snel maar zuiniger (doel 2). Doel 1 is gecontroleerd bij controle 4.
+Ik sorteer de briefjes na de les op vraag 1. Antwoorden als "het kanaal is slecht" of "Python" tonen dat de leerling de testregel niet kan lezen; die leerling begint met opdracht 3.
+-->
+
+---
+layout: end
+---
+
+# Eerst betrouwbaar, dan zuinig
+
+Practicum L1.5
+
+<!--
+AFSLUITING (0:49 tot 0:50). Eén zin: een protocol toets je aan slecht weer, met getallen, vaak. Geen vooruitblik op een specifieke les. Klas ruimt op: wisbordjes en dobbelstenen terug.
+-->

@@ -1,0 +1,288 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "L4.3 Eindopdracht: een netwerk ontwerpen en beveiligen"
+info: Informatica havo/vwo, keuzethema L Netwerken, subdomein L4 Netwerksecurity. Eindopdracht.
+layout: cover
+transition: fade
+---
+
+# Jij adviseert
+
+Eindopdracht: een netwerk ontwerpen en beveiligen
+
+<!--
+Les L4.3, de eindopdracht die het thema Netwerken afsluit. Vorige les: L4.2 (verdedigen). Dit is een practicumles: de tijdsverdeling wijkt af van het lesmodel (zie lesplan).
+Klaarleggen: werkblad L4.3 met de vier scenariokaarten, wisbordjes en stiften, mijn lijst voor aftekenen en regelvragen, exit-tickets.
+-->
+
+---
+clicks: 1
+---
+
+# Een firewall tegen meelezen op wifi. Wat klopt niet?
+
+<Keuze :opties="['De firewall dekt niet wat onderweg gebeurt', 'Een firewall bestaat niet', 'Meelezen is geen dreiging', 'Het klopt allemaal']" :goed="0" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). CONTROLE 1. Ophalen uit L4.2: dreiging, maatregel, wat dekt het, wat niet.
+Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed: A. De tussenman zit onderweg, de firewall staat bij de server (L4.2, opdracht 1d).
+Wie D kiest, vergeet "wat dekt het, wat niet". Zeg de vier vragen op: dreiging, maatregel, wat dekt het, wat niet. Die zijn straks de kolommen van het advies.
+Wie B of C kiest, kent de begrippen niet meer: laat de klas L4.1 en L4.2 in twee zinnen samenvatten.
+-->
+
+---
+layout: statement
+build: lines
+---
+
+# Praktijk Beweegwijs
+
+Wat kan hier misgaan?
+
+<!--
+ONTDEKKEN (0:03 tot 0:05). Beweegwijs is een verzonnen fysiotherapiepraktijk met vijf medewerkers. Eén server in de achterkamer. Patiënten zitten in de wachtkamer met hun telefoon.
+Tweetallen, twee minuten, op papier of het wisbordje: "Ik laat zo het netwerk zien. Schrijf eerst op wat jullie verwachten dat er mis kan gaan, per onderdeel dat je ziet." Dit is voorspellen: een klik later zien ze het netwerk.
+Ik leg uit dat wij zo een advies schrijven.
+-->
+
+---
+clicks: 5
+---
+
+# Vijf zwakke plekken in één netwerk
+
+<BeweegwijsNet />
+
+<!--
+ONTDEKKEN (0:05 tot 0:08). Eerst de klas het netwerk laten lezen (klik 0): wat staat er, wat doet de server, wie zit op de wifi. Dan per klik een merkteken en de zin rechts. Vraag bij elke klik eerst: "Welke eigenschap raakt dit? Passief of actief?" voor ik de eigenschap onthul.
+1: één wifi voor iedereen: een patiënt op dezelfde wifi als de medewerkers kan meekijken (vertrouwelijkheid).
+2: alles op één server: de zwakke schakel van L3.1 (beschikbaarheid).
+3: beheer op afstand (poort 22) voor elk adres open: een vreemde kan proberen binnen te komen (vertrouwelijkheid en integriteit).
+4: een website zonder slotje: meelezen en vervalsen (L4.1, TLS uit L4.2).
+5: geen kopie van de dossiers: bij storing of een gewijzigd bestand is er geen terug (beschikbaarheid en integriteit, E2.3).
+Er zijn er meer: de leerlingen mogen er een zesde noemen. Geen enkele plek vraagt om een aanval uit te voeren: het gaat om herkennen.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Een advies is een <Marker>keten</Marker>: dreiging, maatregel, grens
+
+<!--
+ONTDEKKEN (0:08 tot 0:09). De ontdekking: elke plek heeft een dreiging, een maatregel en een grens. De klas zegt de keten bij plek 3: "vreemde adressen op poort 22 → firewall → een beheerder met een gelekt wachtwoord kan er nog in".
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Een netwerk ontwerpen en je keuze uitleggen
+- Dreigingen koppelen aan maatregelen en grenzen
+- Zeggen wat er overblijft
+
+</Stagger>
+
+<!--
+DOELEN (0:09 tot 0:10). Na het spel: de klas ziet de keten.
+Waarom dit ertoe doet: dit is wat een beveiligingsadviseur doet. Eén advies van een A4, met reden bij elke keuze. En je legt het zelf uit.
+-->
+
+---
+
+# Zo loopt de eindopdracht
+
+<Verloop />
+
+<!--
+ROUTE (0:10 tot 0:11). Eén zin per fase. "Vandaag deel 1 en deel 2. Ik teken af bij 0:28 en bij 0:40: dan laat je me je schema en de eerste tabel zien en ik stel een vraag. Wat je vandaag niet af krijgt, maak je thuis af, ongeveer 25 minuten voor havo, 35 voor vwo. Daarna is er een gesprek van twee minuten per leerling."
+Het afspraken-deel: "Het advies lever je in op de afgesproken plek. Wie wat gemaakt heeft, staat erbij. Wat je van anderen of van een AI-hulp gebruikt, schrijf je op. Je moet elke keuze zelf kunnen uitleggen."
+-->
+
+---
+
+# Hierop word je beoordeeld
+
+| Onderdeel | Weging |
+| --- | --- |
+| Ontwerp en keuze | 20 |
+| Dreigingsanalyse | 20 |
+| Maatregelen en grenzen | 25 |
+| Restrisico en afweging | 10 |
+| Netwerkkennis: route en lagen | 10 |
+| Verzorging en werkwijze | 5 |
+| Uitleg in het gesprek | 10 |
+
+<!--
+RUBRIC (0:11 tot 0:13). Totaal 100. Elk onderdeel heeft vier niveaus (0 tot 3); op het werkblad staat wat niveau 2 betekent. Ik loop niet alles langs: "Kijk naar de drie zwaarste: maatregelen, ontwerp en dreigingsanalyse."
+Het cijfer is 1 + 9 × (punten : 100). Het volledige model staat in het antwoordenbestand.
+-->
+
+---
+clicks: 5
+---
+
+# Beweegwijs: ik adviseer bij plek 3
+
+<div v-click class="les-stap">
+
+**1. Dreiging en plek.** Een vreemd adres probeert in te loggen op de beheerpoort van de server.
+
+</div>
+
+<div v-click class="les-stap">
+
+**2. Eigenschap.** Vertrouwelijkheid en integriteit. Actief.
+
+</div>
+
+<div v-click class="les-stap">
+
+**3. Maatregel.** Firewall: poort 22 alleen voor het adres van de beheerder.
+
+</div>
+
+<div v-click class="les-stap">
+
+**4. Dekt en dekt niet.** Vreemde adressen komen er niet in. Een gelekt wachtwoord wel.
+
+</div>
+
+<div v-click class="les-stap">
+
+**5. Restrisico.** Er blijft een beheerder over die zich kan vergissen. Kost: een regel en een tweede stap.
+
+</div>
+
+<style>
+.les-stap { margin: 0 0 8px; font-size: 24px; }
+.les-stap p { margin: 2px 0; }
+</style>
+
+<!--
+VOORDOEN (0:13 tot 0:16). Eén rij uit het advies, hardop. Per klik zeg ik letterlijk:
+Klik 1: "Eerst de dreiging en de plek. De beheerpoort van de server is open voor elk adres. Dus iemand van buiten kan het proberen. Dat staat in de rij met de plek: de server."
+Klik 2: "Welke eigenschap? Komt hij erin, dan ziet hij de dossiers en kan hij ze veranderen. Vertrouwelijkheid en integriteit. Hij moet iets doen, dus actief."
+Klik 3: "Maatregel: de firewall uit L4.2. Eén regel: poort 22 alleen toelaten voor het adres van de beheerder. De rest geblokkeerd."
+Klik 4: "Wat dekt het, wat niet? Het houdt vreemde adressen buiten. Maar een gelekt wachtwoord van de beheerder helpt de firewall niet: die leest alleen de koppen internet en transport. Dat staat in de kolom grens."
+Klik 5: "En wat blijft er over? Een beheerder die zich vergist, of wiens wachtwoord gelekt is. Een tweede stap (E2.3) maakt het kleiner. Het kost een extra handeling per keer: dat noem ik, zodat de praktijk kan kiezen."
+Ik schrijf bij elke klik de rij in de tabel van het werkblad; de leerlingen zien mijn voorbeeld erbij.
+-->
+
+---
+clicks: 1
+---
+
+# Welke zin is een goed restrisico?
+
+<Keuze :opties="['De firewall lost alles op', 'Een beheerder met een gelekt wachtwoord komt er nog in', 'De firewall is te duur', 'Poort 22 bestaat niet']" :goed="1" />
+
+<!--
+CONTROLE 2 (0:16 tot 0:17). Doel 3. Wisbordjes, tegelijk omhoog.
+Goed: B. Een restrisico is wat blijft nadat je de maatregel hebt genomen, en het hoort bij de maatregel.
+Wie A kiest, vergeet de grens. Wie C kiest, noemt een nadeel, geen restrisico. Wie D weet niet wat poort 22 was: terug naar L4.2, slide 4.
+Minder dan 80% goed: slide 9, klik 4 en 5 samen opnieuw, en een leerling zegt het verschil tussen grens en restrisico.
+-->
+
+---
+clicks: 1
+---
+
+# Welk antwoord scoort het hoogst bij maatregelen?
+
+<Keuze :opties="['Een firewall', 'Een firewall, want hij houdt vreemden uit', 'Firewall op poort 22 voor vreemden. Grens: een gelekt wachtwoord', 'Alles beveiligen']" :goed="2" />
+
+<!--
+CONTROLE 3 (0:17 tot 0:18). Doel 2. Wisbordjes, tegelijk omhoog.
+Goed: C. Het hoogste niveau heeft de maatregel, wat hij dekt en de grens.
+Wie A kiest, noemt alleen de maatregel (niveau 1). Wie B kiest, legt uit waarom, maar geeft geen grens (niveau 2). Wie D kiest, geeft geen keuze.
+Laat bij een foutief antwoord de klas de rubric op het werkblad openslaan: maatregelen, niveau 1 tegenover niveau 3.
+-->
+
+---
+
+# Deel 1: ontwerp en dreigingen
+
+- Kies een scenario en teken het netwerk
+- Kies client-server, peer-to-peer of cloud, met reden
+- Schrijf minstens vier dreigingen op
+
+<Timer :minuten="10" />
+
+<!--
+PRACTICUM DEEL 1 (0:18 tot 0:28). Mijlpaal 1 om 0:28.
+CONTROLE 4 (0:18 tot 0:20), schrijf-en-toon. Eerst alleen: "Schrijf op het wisbordje de eerste dreiging van jouw scenario in drie delen: plek, wat doet de aanvaller, welke eigenschap." Op mijn teken omhoog. Ik scan de bordjes: goed als de eigenschap past bij wat de aanvaller doet (lezen is vertrouwelijkheid, veranderen en vervalsen is integriteit, tegenhouden of platleggen is beschikbaarheid). Minder dan 80%: twee voorbeelden op het bord (plek 2 en 4 van Beweegwijs) en nog een bordje.
+Dan wisbordjes weg, werken in tweetallen. Zeg: "Tekening eerst, dan de keuze, dan de dreigingen."
+Mijlpaal 1: ik teken af als het schema, de keuze (client-server, peer-to-peer of cloud) met één reden, en één dreiging helemaal kloppen (de tweede mag begonnen zijn). Ik stel één regelvraag aan elk van de twee: "Waarom kies je deze indeling?" of "Welke eigenschap raakt dit, en passief of actief?"
+-->
+
+---
+
+# Deel 2: maatregelen en wat er overblijft
+
+- Bij elke dreiging een maatregel met zijn grens
+- Kies minstens twee soorten maatregelen
+- Schrijf het belangrijkste restrisico op
+
+<Timer :minuten="12" />
+
+<!--
+PRACTICUM DEEL 2 (0:28 tot 0:40). Mijlpaal 2 om 0:40.
+Tabel: dreiging, maatregel, welke laag, wat dekt het, wat niet. Soorten: TLS of VPN (L4.2), firewall (L4.2), hash met zout, tweede stap, updates of back-up (E2.3), versleuteling (E2.2).
+Mijlpaal 2: ik teken af als er minstens drie dreigingen met een maatregel en een grens staan (de vierde mag thuis), en het restrisico is begonnen. Regelvraag: "Wat blijft er over bij deze maatregel?" of "Waarom deze maatregel en niet een andere?"
+Wie klaar is: het hoofdstuk Netwerkkennis (route van een bezoeker: naam en resolver uit L2.2, koppen en routers uit L1.2 en L2.1, poort en protocol).
+Tijdbewaking: 0:34 "Je hebt minstens twee maatregelen"; 0:38 "Schrijf nu je restrisico".
+-->
+
+---
+
+# Klopt je advies?
+
+- Elke dreiging heeft een eigenschap
+- Elke maatregel heeft een grens
+- Je restrisico noemt wat blijft
+- Je kunt elke keuze uitleggen
+
+<Timer :minuten="5" />
+
+<!--
+AFRONDEN (0:40 tot 0:45). Het tweetal loopt de controlelijst op het werkblad na, schrijft op wat nog moet voor thuis, en bereidt de uitleg voor: één rij uit het advies waar je zelf bij bent geweest, met de vier vragen.
+Wat veel misgaat, en wat ik dan vraag: een maatregel zonder grens ("welke aanval komt er nog doorheen?"); een dreiging zonder plek; "firewall" als antwoord op alles ("welke poort, welk adres?"); een restrisico dat een nadeel is ("is dit wat blijft, of wat het kost?").
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Welke indeling koos je, en waarom?
+2. Je zwaarste dreiging met maatregel en grens
+3. Wat blijft er over?
+4. Wat moet je thuis nog doen?
+
+<!--
+EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Het briefje is ook mijn bewijs van wat vandaag is gedaan.
+1. Doel 1: client-server, peer-to-peer of cloud met een reden uit functies en gegevens.
+2. Doel 2: dreiging, maatregel, grens in één zin.
+3. Doel 3: een restrisico dat bij de maatregel hoort.
+4. Planning: wat blijft voor thuis (in minuten). Ik gebruik het om de planning te bewaken.
+-->
+
+---
+layout: end
+---
+
+# Lever in en bereid je uitleg voor
+
+Twee minuten, één rij, vier vragen
+
+<!--
+AFSLUITING (0:49 tot 0:50). Inleveren: afgesproken plek en uiterlijke datum (zie lesplan). Het gesprek volgt op een moment dat ik zelf kies; ik laat het weten. Vooruitblik: dit sluit het thema Netwerken af.
+-->

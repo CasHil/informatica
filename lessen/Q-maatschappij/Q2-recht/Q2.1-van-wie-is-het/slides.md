@@ -1,0 +1,319 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "Q2.1 Van wie is het? Auteursrecht en licenties"
+info: Informatica havo/vwo, keuzethema Q Maatschappelijke en individuele invloed van informatica, subdomein Q2 Juridische aspecten.
+layout: cover
+transition: fade
+---
+
+# Van wie is het?
+
+Auteursrecht en licenties
+
+<!--
+Les Q2.1. Vorige les: Q1.4 (voorspellen). Volgende les: Q2.2 (wat mag wel en niet). Q2.2 pakt "toestemming" van deze les weer op.
+Klaarleggen: wisbordjes en stiften, losse blaadjes, werkblad Q2.1 (één per leerling), exit-tickets.
+Dit is geen juridisch advies. Het is uitleg van de hoofdregels in de Auteurswet en de Creative Commons-licenties. Bronnen en wat ik niet kon nakijken staan in het lesplan onder Materiaal.
+Alle personen zijn verzonnen (Noor, Sam, Daan, Yara, Lotte).
+-->
+
+---
+clicks: 1
+---
+
+# Een webwinkel bezorgt je pakje. Welke reden is dat?
+
+Uit F3.2. Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Toestemming', 'Een wet', 'Een overeenkomst', 'Geen reden nodig']" :goed="2" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit F3.2: een organisatie heeft een reden (grondslag) nodig voor persoonsgegevens.
+Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed: C. Je hebt iets besteld, dus is er een overeenkomst. Wie A kiest: toestemming kan ook een grondslag zijn, maar hier is het de bestelling.
+Wie D kiest: de AVG eist altijd een reden. Dat is de regel van F3.2.
+Verbinding: Q1.4 eindigde met "En wie mag dat maken?". Vandaag: van wie is wat je maakt. Ook vandaag draait het om toestemming, nu van de maker van iets in plaats van de eigenaar van een gegeven.
+-->
+
+---
+layout: default
+---
+
+# Mag dit zonder te vragen?
+
+- A: Noors tekening op andermans site
+- B: Twee zinnen uit de krant, met bron
+- C: Programma van internet in je app
+- D: Een foto met CC BY, naam erbij
+
+<!--
+ONTDEKKEN (0:03 tot 0:07). Ik geef de woorden CC BY nog niet uit. Zeg: "Een foto met CC BY is een foto waarbij de maker op internet heeft gezet wat je ermee mag." Verder niets.
+Iedereen schrijft op een blaadje per situatie: mag, mag niet of hangt ervan af. Eén minuut, alleen.
+Dan met handen per situatie: schrijf de tellingen op het bord. Vraag bij C en D om een reden: "Waarom denk je dat?"
+Ik zeg niet wie gelijk heeft. De leerlingen ontdekken straks zelf wat bepaalt of het mag. Let op: veel leerlingen denken dat alles wat online staat vrij is (situatie C).
+-->
+
+---
+clicks: 4
+---
+
+# Drie vragen beslissen het
+
+<MagHet />
+
+<!--
+ONTDEKKEN (0:07 tot 0:11). Eén klik per kolom. Voor elke klik zegt de klas wat er in de kolom komt.
+Klik 1: Van wie is het? Bij alle vier is er een maker. Klik 2: heeft die maker toestemming gegeven? Klik 3: valt het onder een uitzondering? Klik 4: de uitkomst.
+Vergelijk met de tellingen op het bord. Zeg: "Wie dacht dat C mocht? Wat dacht je toen? Dat het online staat?" Online staan is geen toestemming.
+Laat een leerling in eigen woorden zeggen welke twee kolommen het meest beslissen. Antwoord: toestemming en uitzondering.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Een maker heeft <Marker>auteursrecht</Marker> op wat hij maakt
+
+<!--
+UITLEG stap 1 (0:11). Nu krijgt de eerste kolom een naam: auteursrecht. Het ontstaat vanzelf, op het moment dat je iets maakt. Geen registratie nodig, geen copyrightteken nodig.
+Alleen de maker mag het kopiëren en openbaar maken (online zetten). Anderen mogen dat alleen met toestemming.
+Wat er niet bij komt: de uitzonderingen en de licenties. Die krijgen hun eigen stap.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Beslissen of iets mag, met drie vragen
+- Een Creative Commons-licentie lezen
+- De bron van andermans werk goed vermelden
+
+</Stagger>
+
+<!--
+DOELEN (0:11 tot 0:12). Bewust na de ontdekking: jullie vonden de drie vragen zelf.
+1) Bij een situatie bepalen of het mag met de vragen: van wie, toestemming, uitzondering.
+2) Bij een CC-licentie zeggen wat je wel en niet mag.
+3) Bij hergebruik de vermelding goed opschrijven: titel, maker, bron en licentie.
+Waarom: bijna alles wat je online gebruikt is van iemand. Je maakt zelf ook dingen: foto's, filmpjes, programma's. Dit beschermt jou en de ander.
+-->
+
+---
+layout: statement
+build: lines
+---
+
+# Het recht duurt 70 jaar na het overlijden van de maker
+
+<!--
+UITLEG stap 1 vervolg (0:12 tot 0:13). Eén feit: hoe lang. Daarna is een werk vrij te gebruiken. Bron: Auteurswet 1912, artikel 37 (nakijken: de actuele tekst staat op wetten.overheid.nl). Voor een bedrijf als maker telt het aantal jaren vanaf de eerste openbaarmaking (artikel 38; nakijken).
+Kernzin: je hoeft niets te doen om het recht te krijgen en het duurt langer dan jullie leven. Zonder toestemming of uitzondering mag een ander het niet kopiëren of online zetten.
+-->
+
+---
+clicks: 1
+---
+
+# Noor tekent een stripfiguur. Van wie is de tekening?
+
+<Keuze :opties="['Noor, zodra ze hem maakt', 'Noor, na registratie', 'Niemand tot ze hem publiceert', 'De school']" :goed="0" />
+
+<!--
+CONTROLE 1 (0:13 tot 0:15). Doel 1. Wisbordjes, tegelijk omhoog.
+Goed: A. Het recht ontstaat vanzelf.
+Wie B kiest: denkt aan een merk of een patent. Bij auteursrecht is er geen register.
+Wie C kiest: denkt dat publiceren nodig is. Het recht ontstaat bij het maken.
+Wie D kiest: de school is alleen eigenaar als de maker in dienst is (werkgever). Een leerling is geen werknemer.
+Minder dan 80% goed: nog één voorbeeld op het bord, bijvoorbeeld een foto op je eigen telefoon.
+-->
+
+---
+layout: statement
+build: lines
+---
+
+# Een licentie is toestemming met voorwaarden
+
+<!--
+UITLEG stap 2 (0:15 tot 0:16). Eén nieuw idee: de licentie. De maker hoeft niet zelf te antwoorden op elke vraag. Hij zet toestemming vooraf in een standaardtekst.
+Creative Commons (CC) is een organisatie die zulke standaardlicenties heeft gemaakt. Bron: creativecommons.org, licenties versie 4.0 (nakijken: huidige versie).
+Zonder licentie geldt: alle rechten voorbehouden. Ook bij een programma op een site, zonder LICENSE-bestand: je mag het niet zomaar gebruiken.
+-->
+
+---
+clicks: 5
+---
+
+# Lees een licentie van links naar rechts
+
+<LicentieTabel />
+
+<!--
+VOORDOEN, hardop denken (0:16 tot 0:21). Eén klik per rij. Voor elke klik voorspelt de klas de rij.
+Zeg bij klik 0: "Geen licentie. Ik mag niets zonder te vragen. Alles nee."
+Klik 1, CC BY: "BY staat voor by, door: noem de maker. Dat is de enige voorwaarde. Delen mag, aanpassen mag, verkopen mag."
+Klik 2, CC BY-SA: "Hetzelfde, maar SA is share alike. Als ik de foto aanpas, moet mijn versie weer onder dezelfde licentie."
+Klik 3, CC BY-NC: "NC is non commercial: niet voor geld. Verkopen mag niet. Aanpassen en delen mag wel."
+Klik 4, CC BY-NC-ND: "ND is no derivatives: geen aanpassingen. Delen mag, maar zoals het is, en niet voor geld."
+Klik 5, CC0: "Nul. De maker laat alles los. Je hoeft zelfs niet te noemen."
+Ik zeg: "Ik lees elke letter als een voorwaarde. BY, SA, NC, ND: vier bouwstenen. Wat ze samen zeggen, staat op de rij."
+Er komt niet bij: de lange wettekst, versienummers en vertalingen.
+-->
+
+---
+clicks: 1
+---
+
+# Foto met CC BY-NC. Mag je hem in reclame gebruiken?
+
+<Keuze :opties="['Ja, met naam van de maker', 'Nee, NC betekent niet voor geld', 'Ja, als je hem aanpast', 'Nee, alleen delen mag']" :goed="1" />
+
+<!--
+CONTROLE 2 (0:21 tot 0:23). Doel 2. Wisbordjes, tegelijk omhoog.
+Goed: B. Reclame voor een bedrijf is commercieel gebruik. NC sluit dat uit.
+Wie A kiest: gaat alleen uit van BY. Terug naar de rij CC BY-NC.
+Wie C kiest: denkt dat aanpassen de voorwaarde verandert. Dat doet het niet: NC blijft.
+Wie D kiest: verwart NC met ND. Terug naar de bouwstenen.
+Minder dan 80% goed: een tweede voorbeeld op het bord, bijvoorbeeld CC BY-SA.
+-->
+
+---
+class: cols-2-slide
+---
+
+# Er zijn twee uitzonderingen zonder toestemming
+
+<div class="cols-2">
+<div>
+
+**Citeren**
+
+Een kort stuk, in je eigen betoog, met de bron erbij.
+
+</div>
+<div>
+
+**Een kopie voor jezelf**
+
+Om te oefenen of te studeren. Niet doorgeven.
+
+</div>
+</div>
+
+<!--
+UITLEG stap 3 (0:23 tot 0:25). Eén nieuw idee: er zijn uitzonderingen. Beide zijn beperkt.
+Citeren: Auteurswet artikel 15a. Voorwaarden: het werk is al openbaar, je citeert in redelijke mate, in verband met je eigen betoog, met naam van de maker en de bron. Een link is geen bronvermelding. Niet om je werk mooier te maken (vuistregel van de UU-uitleg, nakijken of dit in de wet staat). Nakijken: precieze tekst.
+Kopie voor eigen gebruik: artikel 16b. Een kopie voor jezelf, zonder winstoogmerk, om te oefenen of te studeren. Doorgeven of online zetten mag niet. Bij software en digitale databanken geldt dit niet. Nakijken: de bron moet legaal zijn (Hof van Justitie 2014, ACI Adam); controleer de actuele regels.
+Zeg: "Meer uitzonderingen bestaan, bijvoorbeeld voor onderwijs en parodie. Die bespreken we niet." Dat zijn bewust weggelaten dingen.
+-->
+
+---
+clicks: 1
+---
+
+# Je citeert drie zinnen uit een artikel. Wat moet erbij?
+
+<Keuze :opties="['Niets, het staat online', 'Toestemming van de schrijver', 'Alleen een link', 'De naam van de schrijver en de bron']" :goed="3" />
+
+<!--
+CONTROLE 3 (0:25 tot 0:27). Doel 1. Wisbordjes, tegelijk omhoog.
+Goed: D. Bij een citaat noem je de maker en de bron.
+Wie A kiest: denkt dat online betekent vrij. Verwijs naar de situatie C van het begin.
+Wie B kiest: dat hoeft bij een kort citaat niet, juist dankzij de uitzondering.
+Wie C kiest: een link is geen bronvermelding. Je moet de schrijver en de bron noemen, ook als de pagina verdwijnt.
+Minder dan 80% goed: nog één voorbeeld op het bord en daarna door.
+-->
+
+---
+clicks: 4
+---
+
+# Titel, maker, bron en licentie
+
+1. <span v-click>Titel: "Kat op een muur"</span>
+2. <span v-click>Maker: Lotte Maas</span>
+3. <span v-click>Bron: voorbeeld.example/kat</span>
+4. <span v-click>Licentie: CC BY 4.0</span>
+
+<!--
+VOORDOEN, hardop denken (0:27 tot 0:29). Eén klik per regel. Dit is de vermelding bij een foto met CC BY (verzonnen: Lotte Maas, geen echte site).
+Klik 1: "Eerst de titel van het werk, tussen aanhalingstekens."
+Klik 2: "Dan de maker. Zonder naam kan niemand de maker vinden."
+Klik 3: "Dan de bron: waar heb ik het gevonden? Zo kun je het terugvinden."
+Klik 4: "Tot slot de licentie. Zo ziet de lezer dat het mag."
+Zeg: "Onthoud de eerste letters: titel, auteur (maker), bron, licentie." Dit is de aanbevolen manier van Creative Commons, in het Engels TASL. Nakijken op creativecommons.org.
+-->
+
+---
+clicks: 1
+---
+
+# Samen: schrijf de vermelding en beslis
+
+Opdracht 1. Foto "Hond aan zee", Sam Visser, bron voorbeeld.example/hond, CC BY-SA 4.0.
+
+<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Mag je hem aanpassen en op je site zetten? Welke voorwaarde komt erbij?
+
+</div>
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:34). Ik doe (de kat), wij doen (de hond), jij doet (zo meteen).
+Eerst schrijft iedereen de vermelding in vier regels op het werkblad (opdracht 1a). Twee tweetallen lezen voor; de klas controleert titel, maker, bron, licentie.
+Klik: opdracht 1b. Antwoord: ja, aanpassen en gebruik op je site mag, want BY-SA staat dat toe. Voorwaarden: noem de maker en zet jouw aangepaste versie onder CC BY-SA.
+Wie "nee" zegt, verwart SA met ND. Terug naar de tabel.
+Zeg: "Wie kan nu zonder mij een vermelding schrijven en een licentie lezen? Hand omhoog." Pas bij ongeveer 80% start ik het zelfstandig werken.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Havo: opdracht 2a tot en met 2d, dan 3
+- Vwo: opdracht 2e en 2f, 3 en 4
+- Klaar? Opdracht 5
+
+<Timer :minuten="11" />
+
+<!--
+ZELFSTANDIG WERKEN (0:34 tot 0:45). Alleen starten als bij CONTROLE 4 ongeveer 80% het goed deed.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 5 is huiswerk (computer nodig).
+Havo: 2a tot 2d in 6 minuten, opdracht 3 in 5 minuten. Vwo: 2e en 2f in 2 minuten, opdracht 3c in 4 minuten, opdracht 4 in 5 minuten.
+Valt het tegen, dan alleen 2a tot 2d in de les.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Noem de drie vragen die beslissen
+2. Wat betekent NC in een licentie?
+3. Schrijf de vermelding bij de foto
+
+Foto: titel "Fiets", maker Daan Smit, bron voorbeeld.example/fiets, licentie CC BY 4.0.
+
+<!--
+EXIT-TICKET (0:45 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+1) Van wie is het, toestemming, uitzondering (doel 1). 2) Niet voor geld (doel 2). 3) "Fiets", Daan Smit, voorbeeld.example/fiets, CC BY 4.0 (doel 3).
+Ik sorteer de briefjes op vraag 3. Wie de maker of de licentie vergeet, krijgt bij de start van Q2.2 een extra voorbeeld.
+-->
+
+---
+layout: end
+---
+
+# Wanneer is toestemming niet genoeg?
+
+Volgende les: Wat mag wel en niet
+
+<!--
+AFSLUITING (0:50). Vooruitblik op Q2.2: toestemming speelt ook bij computers en netwerken: binnendringen zonder toestemming is strafbaar, en wie schade veroorzaakt is soms aansprakelijk. Q2.2 start met de vraag "Wie gaf toestemming?".
+-->

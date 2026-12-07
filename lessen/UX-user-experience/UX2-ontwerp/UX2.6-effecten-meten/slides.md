@@ -1,0 +1,320 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "UX2.6 Effecten meten"
+info: Informatica vwo, keuzethema User experience, subdomein UX2 Ontwerp.
+layout: cover
+transition: fade
+---
+
+# Wat levert het ontwerp op?
+
+Effecten meten
+
+<!--
+Les UX2.6 (alleen vwo). Bouwt voort op O2.4 (de schudtest) en op het Fitrun-voorbeeld uit UX1.6.
+Klaarleggen: wisbordjes en stiften, werkblad UX2.6, exit-tickets. Computers voor het zelfstandig werken; schudscores.py en schudtest.py (uit O2.4) staan klaar in de digitale leeromgeving.
+Alle apps en getallen zijn verzonnen (Fitrun, Dommel).
+-->
+
+---
+clicks: 1
+---
+
+# Toevalskans 0,18, 15 gebruikers per versie
+
+Uit O2.4. Welke conclusie klopt? Schrijf de letter op.
+
+<Keuze :opties="['Bewezen dat B beter is', 'Niet aangetoond dat B beter is', 'A en B zijn gelijk', 'Aangetoond dat B beter is']" :goed="1" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit O2.4. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken.
+Goed: B. Boven 5% is het niet aangetoond. Wie A of D kiest, leest 0,18 als "zeker genoeg". Wie C kiest, noemt niet aangetoond "gelijk": dat is de bekende fout uit O2.4.
+Brug: "In UX1.6 maakten we Fitrun eerlijk. Het eerlijke ontwerp heeft misschien minder abonnees. Hoe weet je wat het ontwerp echt oplevert? Vandaag meten we het."
+-->
+
+---
+layout: statement
+---
+
+# Fitrun test twee versies. Wat tel je?
+
+Schrijf op je wisbordje één ding dat je zou meten.
+
+<!--
+ONTDEKKEN (0:03 tot 0:05). Fitrun (uit UX1.6, verzonnen). Versie A: stil abonnement na de proefweek. Versie B: de eerlijke melding op dag 6 met opzeggen in één tik. Elke versie krijgt 200 gebruikers.
+Iedereen schrijft één ding dat hij zou tellen en steekt op mijn teken tegelijk omhoog. Ik schrijf drie of vier voorbeelden op het bord: abonnees, tevredenheid, opzeggers, klachten.
+Ik zeg nog niet welke maat "de goede" is.
+-->
+
+---
+clicks: 3
+---
+
+# Welke versie is beter?
+
+<Maten />
+
+<!--
+ONTDEKKEN (0:05 tot 0:11). Bedien deze slide in het venster dat de klas ziet. Werkblad opdracht 1.
+Klik 1: abonnees na dag 8. Ik vraag: "Welke versie kies je? J voor A, N voor B", iedereen op het bordje, handen tellen. A heeft 124 abonnees, B 82: A wint ruim.
+Klik 2: het cijfer dat gebruikers na 30 dagen gaven (10 per versie): A 2,9, B 3,8. Opnieuw stemmen. Nu wint B.
+Klik 3: abonnees na dag 60: A 54, B 62. Opnieuw stemmen. De klas twijfelt: "Is dat verschil groot genoeg?" Zeg: "Dat weten we sinds O2.4: dat is een kwestie van toevalskans. Straks."
+Ik noteer de stemmen per klik op het bord. Vraag: "Waarom is de winnaar steeds anders?" Antwoord: elke maat laat iets anders zien.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Wat je meet, bepaalt <Marker>wie wint</Marker>
+
+Kies je maat dus met zorg.
+
+<!--
+ONTDEKKEN (0:11 tot 0:12). De ontdekking in één zin. Een maat is een getal dat je meet om iets te weten over een effect. Het woord "maat" krijgt hier zijn betekenis; vanaf nu zeg ik "maat" en niet "meting" of "cijfer".
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Bij een effect een passende maat kiezen
+- De schudtest op cijfers draaien
+- Een besluit nemen met twee maten
+
+</Stagger>
+
+<!--
+DOELEN (0:12 tot 0:13). Ze komen na de ontdekking. Doel 1: een maat kiezen bij denken, doen of voelen en zeggen wat die niet laat zien (controle 1 en exit-ticket). Doel 2: de schudtest uit O2.4 op cijfers draaien en de toevalskans aflezen (controle 2 en 4). Doel 3: met hoofdmaat en tegenmaat een besluit nemen (controle 3).
+Waarom dit ertoe doet: wie een ontwerp verantwoordt (eindterm P2), moet kunnen zeggen waaraan hij ziet dat het werkt. Een verkeerde maat laat je het verkeerde ontwerp kiezen.
+-->
+
+---
+clicks: 3
+---
+
+# Bij elk effect hoort een andere maat
+
+<Stagger :at="1">
+
+- Denken: hoeveel goed of fout
+- Doen: wat gebruikers doen, geteld
+- Voelen: een cijfer van 1 tot 5
+
+</Stagger>
+
+<!--
+UITLEG stap 1 (0:13 tot 0:14). Eén nieuw idee: de maat hoort bij het effect (UX1.2). Denken: een vraag over wat de gebruiker begrijpt, geteld als goed of fout. Doen: iets wat je kunt zien en tellen (abonnee ja of nee, klikken, tijd). Voelen: de gebruiker geeft een cijfer; je kunt een gevoel niet tellen, wel vragen.
+Zeg erbij: "Een maat is een stand-in. Abonnee na dag 8 is niet 'tevreden klant'. Vraag altijd: wat zegt deze maat niet?"
+Wat er niet bij komt: hoe je een goede vragenlijst schrijft, en hoeveel gebruikers je nodig hebt.
+-->
+
+---
+clicks: 1
+---
+
+# Fitrun wil weten of mensen zich eerlijk behandeld voelen
+
+Welke maat past? Schrijf de letter op.
+
+<Keuze :opties="['Aantal abonnees na dag 8', 'Aantal klikken op Opzeggen', 'Cijfer 1 tot 5 op: ik voelde me eerlijk behandeld', 'Tijd die iemand op de pagina blijft']" :goed="2" />
+
+<!--
+CONTROLE 1 (0:14 tot 0:16), doel 1. Goed: C. Het effect is voelen; een gevoel meet je met een cijfer dat de gebruiker zelf geeft.
+Fout A, B of D: de leerling kiest een gedrag (doen) en leest daar een gevoel uit. Vraag: "Kun je uit een klik zien hoe iemand zich voelt?" Dat zegt alleen wat iemand deed.
+Minder dan 80% goed: slide 7 opnieuw, en voor elke maat: "welk effect meet dit?"
+-->
+
+---
+
+# Dezelfde schudtest, nu met cijfers
+
+In de pot staan cijfers van 1 tot 5. Je vergelijkt de som van twee even grote groepen.
+
+| | cijfers van 10 gebruikers | som |
+| --- | --- | --- |
+| A | 2 3 3 2 4 3 2 3 3 4 | 29 |
+| B | 4 4 3 5 4 3 4 4 3 4 | 38 |
+
+<!--
+UITLEG stap 2 (0:16 tot 0:17). Eén nieuw idee: de pot uit O2.4 hoeft niet alleen nullen en enen te bevatten. Met cijfers werkt het hetzelfde: schudden, twee groepen, kijken of het verschil minstens zo groot is. Omdat de groepen even groot zijn, vergelijk ik de sommen; dat scheelt delen.
+Het echte verschil: 38 min 29 is 9 punten (gemiddeld 3,8 tegen 2,9).
+Wat er niet bij komt: waarom dit mag, en wat bij ongelijke groepen.
+-->
+
+---
+clicks: 1
+---
+
+# Wat doet de computer per ronde?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Schudt de cijfers, deelt in twee groepen, vergelijkt de sommen', 'Telt hoeveel cijfers een 5 zijn', 'Kiest de groep met de hoogste cijfers', 'Vervangt alle cijfers door 0 of 1']" :goed="0" />
+
+<!--
+CONTROLE 2 (0:17 tot 0:18), doel 2. Goed: A. Elke schudronde laat zien wat toeval doet bij zulke cijfers.
+Fout B of D: de leerling blijft bij O2.4 (nullen en enen). Fout C: de leerling kiest de uitkomst vooraf. Vraag: "Wat verandert er per ronde?"
+Minder dan 80% goed: slide 9 en O2.4 slide 9 naast elkaar.
+-->
+
+---
+clicks: 4
+---
+
+# Voordoen: de schudtest op cijfers
+
+```python {1-3|4-6|7-8|9-10|11}
+import random
+a = [2, 3, 3, 2, 4, 3, 2, 3, 3, 4]
+b = [4, 4, 3, 5, 4, 3, 4, 4, 3, 4]
+echt = sum(b) - sum(a)
+pot = a + b
+vaker = 0
+for ronde in range(1000):
+    random.shuffle(pot)
+    if sum(pot[10:]) - sum(pot[:10]) >= echt:
+        vaker = vaker + 1
+print(vaker / 1000)
+```
+
+<!--
+VOORDOEN (0:18 tot 0:22). Eén klik per denkstap. Steeds dezelfde drie zinnen: "Wat is het echte verschil? Wat doet toeval? Hoe vaak is toeval zo groot?"
+Klik 0: "De eerste drie regels ken je: import, en nu twee lijsten met cijfers. A en B zijn de cijfers van 10 gebruikers."
+Klik 1: "Wat is het echte verschil? De som van B min de som van A: 9. Dan stop ik alles in één pot, a plus b, en zet de teller op nul."
+Klik 2: "Wat doet toeval? Duizend keer: eerst schudden. De lijst verandert zelf, dus geen pot = ervoor, zoals in O2.4."
+Klik 3: "De eerste 10 in de pot zijn nep-A, de rest nep-B. Is nep-B minstens 9 hoger? Dan telt de ronde mee. Het getal 10 is de groepsgrootte. In het bestand schudscores.py staat len(a); dat doet hetzelfde."
+Klik 4: "Hoe vaak is toeval zo groot? Delen door 1000. Ik krijg ongeveer 0,011: in 1,1% van de rondes geeft toeval zo'n verschil."
+Wat nieuw is ten opzichte van O2.4: de pot bevat cijfers, en ik vergelijk sommen.
+-->
+
+---
+clicks: 1
+---
+
+# Uitvoer: 0.011
+
+Toeval geeft zo'n verschil in ongeveer 1 van de 100 rondes. Onder 5%: aangetoond dat B hoger scoort.
+
+<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+De gemiddelde cijfers: A 2,9 en B 3,8. De test zegt niet hoe groot het verschil is voor een gebruiker.
+
+</div>
+
+<!--
+VOORDOEN (0:22 tot 0:23). De uitvoer van een eigen run wijkt iets af: 0.004 tot 0.018 is normaal (1000 rondes). De exacte waarde is 0,0109 (alle 184.756 indelingen nagelopen).
+Zeg de conclusie in de zinnen van O2.4: "Aangetoond dat B hoger scoort. Niet bewezen." Klik: de test zegt dat het niet toeval is, niet dat het veel scheelt.
+-->
+
+---
+clicks: 4
+---
+
+# Welke maat telt: snel, hoofd of tegen?
+
+<Besluit />
+
+<!--
+UITLEG stap 3 (0:23 tot 0:26). Eén nieuw idee: je kiest vooraf een hoofdmaat (het echte doel) en een tegenmaat (wat niet slechter mag worden). De snelle maat is makkelijk te meten maar staat ver van het doel.
+Klik 1: abonnee na dag 8: A 124, B 82, toevalskans bijna 0: A is aangetoond beter op de snelle maat. De stille verlenging werkt op dag 8.
+Klik 2: hoofdmaat: abonnees na dag 60. A 54, B 62, toevalskans 0,22: niet aangetoond dat er een verschil is. De winst van A is weg.
+Klik 3: tegenmaat: het cijfer. A 2,9, B 3,8, toevalskans 0,011: B is aangetoond prettiger.
+Klik 4: besluit: B. Let op de zin: niet aangetoond is niet gelijk. B is op dag 60 niet aangetoond beter, maar ook niet slechter, en aangetoond prettiger. Het besluit steunt op de tegenmaat.
+Wat er niet bij komt: hoe je kiest wat zwaarder weegt (dat is een ontwerpbesluit, geen rekensom).
+-->
+
+---
+clicks: 1
+---
+
+# Hoofdmaat beter, tegenmaat slechter. Wat doe je?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Invoeren: de hoofdmaat wint', 'Niet zomaar invoeren: eerst wegen wat de tegenmaat kost', 'Nog 1000 schudrondes draaien', 'De tegenmaat weglaten']" :goed="1" />
+
+<!--
+CONTROLE 3 (0:26 tot 0:27), doel 3. Goed: B. De tegenmaat is er om dit moment te herkennen: een winst op het doel die iets anders stukmaakt.
+Fout A of D: de leerling laat de uitkomst van de snelle maat winnen (dat was A bij Fitrun op dag 8). Fout C: de leerling denkt dat meer rondes de uitslag veranderen; de rondes verkleinen alleen de spreiding.
+Minder dan 80% goed: slide 13 klik 1 en 3 opnieuw, en de zin "wat mag niet slechter worden?"
+-->
+
+---
+clicks: 3
+---
+
+# Nu jullie: Dommel test twee herinneringen
+
+Cijfer 1 tot 5 voor "ik voel me uitgerust", na een week. Werkblad opdracht 2.
+
+| | cijfers van 10 gebruikers |
+| --- | --- |
+| A | 3 3 2 4 3 3 4 2 3 4 |
+| B | 3 4 3 4 3 4 3 4 3 4 |
+
+<Stagger :at="1">
+
+- Ik doe: de sommen en het verschil
+- Wij doen: voorspel, dan draaien
+- Jij doet: de conclusie in één zin
+
+</Stagger>
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 4 (0:27 tot 0:34), doel 2. Werkblad opdracht 2. Dommel is verzonnen.
+Klik 1, ik doe: A is 31, B is 35; verschil 4 punten (gemiddeld 3,1 tegen 3,5). "Is dat veel? Dat weet ik pas na de schudtest."
+Klik 2, wij doen: eerst voorspellen op het bordje: "groter of kleiner dan 5%?" Tweetallen, handen tellen. Dan draai ik schudscores.py met deze getallen op het scherm. Uitvoer ongeveer 0.15 (exact 0,154; 0.13 tot 0.18 is normaal).
+Klik 3, jij doet: schrijf de conclusie in één zin op je wisbordje en steek op. Goed: "Niet aangetoond dat B uitgeruster maakt: toeval geeft zo'n verschil in ongeveer 15% van de rondes." Fout: "B is niet beter" of "A en B zijn gelijk" (O2.4), of "15% kans dat B beter is". Fout: "bewezen".
+Controle 4: ongeveer 80% goed? Zo niet, het reservevoorbeeld samen doen: A 3 3 3 4 3 2 3 4 3 3 (31), B 3 3 4 4 3 3 3 3 4 3 (33), toevalskans 0,337, niet aangetoond.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Opdracht 3: Fitrun, a tot en met c
+- Basis: daarna opdracht 4
+- Verdieping: daarna opdracht 5
+
+<Timer :minuten="12" />
+
+<!--
+ZELFSTANDIG WERKEN (0:34 tot 0:46). Computers nodig. Alleen starten als controle 2 en 4 goed gingen. Anders eerst een nieuw voorbeeld klassikaal en inkorten tot 9 minuten.
+Basis: lezen 1 minuut, opstarten 2, 3a 2, 3b 2, 3c 1, opdracht 4 in drie zinnen 4 = 12. Verdieping: lezen 1, opstarten 2, 3a 2, 3b 2, 3c 1, opdracht 5 (redeneren) 4 = 12.
+Het bestand schudscores.py voor cijfers en schudtest.py (O2.4) voor ja/nee-uitkomsten staan klaar. Overtypen kost ongeveer 4 minuten.
+Huiswerk basis: opdracht 5 en 6 (ongeveer 9 minuten). Huiswerk verdieping: opdracht 4 en 6 (ongeveer 8 minuten).
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Maat bij "snappen mensen de prijs?"
+2. Uitvoer 0.31. Wat concludeer je?
+3. Hoofdmaat beter, tegenmaat slechter. Besluit?
+4. Wat snap je nog niet?
+
+<!--
+EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Volledige vragen: 1 Welk effect, en welke maat past bij: snappen mensen de prijs op het bestelscherm? (doel 1; antwoord: effect denken; maat: een vraag "wat kost het abonnement per maand?", geteld als goed of fout, en wat zegt de maat niet: of iemand het ook fijn vindt.) 2 De schudtest op de cijfers van twee versies geeft 0.31. Wat concludeer je? (doel 2; antwoord: niet aangetoond dat er een verschil is; toeval geeft zo'n verschil in 31% van de rondes; niet "gelijk".) 3 De hoofdmaat is aangetoond beter bij B, de tegenmaat is aangetoond slechter. Wat besluit je en waarom? (doel 3; antwoord: niet zomaar invoeren; weeg wat de tegenmaat kost; je kiest bewust.) 4 Wat snap je nog niet helemaal?
+Ik sorteer de briefjes na de les op vraag 2 (zit "gelijk" erbij?) en op vraag 3.
+-->
+
+---
+layout: end
+---
+
+# Een goede maat is een eerlijke vraag
+
+Je kiest hem vóór je test
+
+<!--
+AFSLUITING (0:50). Eén slot: je kiest hoofdmaat en tegenmaat voordat je test, niet erna. Verdieping: opdracht 5 gaat hierover (kies je erna, dan vind je altijd wel een winnaar). Ik beloof geen slot in een volgende les.
+-->

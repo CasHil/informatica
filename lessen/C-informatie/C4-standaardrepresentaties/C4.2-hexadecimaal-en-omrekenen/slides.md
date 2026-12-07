@@ -94,7 +94,7 @@ Zestien tekens: 0 tot en met 9, A tot en met F
 <!--
 ONTDEKKEN (0:11 tot 0:12). De ontdekking krijgt een naam. Hexa is zes en decimaal is tien: zestien. Vaak kort: hex.
 Een hexadecimaal getal is dus geen ander getal, maar een andere schrijfwijze. Net als binair vorige les: één getal, drie schrijfwijzen (binair, decimaal, hex).
-Ik zeg nu ook: in een programma schrijf je 0x ervoor (0x1E), bij kleuren een hekje (#1E). Daar kom ik straks op terug.
+De afkorting hex gebruik ik vanaf nu ook. Hoe je hex in Python schrijft (0x) bewaar ik voor opdracht 5.
 -->
 
 ---
@@ -138,7 +138,7 @@ clicks: 1
 
 # Hoeveel is het teken E waard?
 
-<Keuze :opties="['5', '13', '14', '15']" :goed="2" />
+<Keuze :opties="['5', '14', '13', '15']" :goed="1" />
 
 <!--
 CONTROLE 1 (0:16 tot 0:17). Doel 1 en 2. Wisbordjes, tegelijk omhoog. Daarna klikken: A is 10, B is 11, C is 12, D is 13, E is 14.
@@ -267,7 +267,7 @@ Minder dan 80% goed bij controle 4 of 5: samen nog één voorbeeld op het bord (
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: opdracht 3 en 4
-- Vwo: opdracht 3d, 4, 5 en 6
+- Vwo: opdracht 3c, 3d, 4 en 6
 - Klaar? Opdracht 7 of 5 op de computer
 
 <Timer :minuten="8" />

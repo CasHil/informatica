@@ -30,7 +30,7 @@ Gebruik steeds drie stappen: **Ik zie** (het gegeven), **Dus** (wat je afleidt),
 
 ## Opdracht 3: Wie ziet het, en wat doen ze ermee? (havo)
 
-Yara's profiel: ze reist op werkdagen met de trein richting Noord, zit dinsdag om 16:00 in de bibliotheek en iemand in haar huis eet glutenvrij.
+Yara's profiel: ze is op werkdagen om 7:41 op station Noord (onderweg), zit dinsdag om 16:00 in de bibliotheek en iemand in haar huis eet glutenvrij.
 
 **a.** Vul de tabel in.
 

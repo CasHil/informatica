@@ -19,15 +19,15 @@ De nummers zijn die van slide 5 en van het bord. De ernst is mijn beoordeling; b
 | 7 | Ik kwam op Betalen, ik verwachtte te zien wat ik bestelde en wat het kost, er stond alleen een knop. | 6 | 2 | Elke keer. Je betaalt zonder overzicht. Je kunt terug naar de mand, maar dat is een omweg. | Overzicht en totaal op het scherm, het bedrag op de knop. |
 | 8 | Ik tikte twee keer op Betaal, ik verwachtte één keer te betalen, ik betaalde twee keer. | 5 | 4 | Soms (dubbel tikken bij een traag scherm). Je betaalt te veel en kunt het niet zelf terugdraaien. | Na de eerste tik gaat de knop uit en staat er Betaald. |
 
-Geen probleem bij regel 4 (Terug staat op elk scherm op dezelfde plek) en regel 7 (Zelfde als gisteren is de snelle weg voor experts). Een leerling die dit ontdekt en benoemt, kan het bij "Extra voor wie klaar is" gebruiken.
+Geen bedoeld probleem bij regel 4 (Terug staat op elk scherm op dezelfde plek) en regel 7 (Zelfde als gisteren is de snelle weg voor experts). Een leerling die dit ontdekt en benoemt, kan het bij "Extra voor wie klaar is" gebruiken. Leerlingen kunnen ook echte problemen vinden die niet op de lijst staan, bijvoorbeeld: het veld Afhaaltijd zegt niet in welke notatie je de tijd moet typen (regel 5 of 6), of Betaal staat bovenaan het scherm terwijl Verder op de andere schermen onderaan staat (regel 4). Tel zo'n probleem mee als de drie delen, de regel en de reden kloppen.
 
-Grensgevallen: probleem 2 past ook onder regel 6 (je moet onthouden wat M-3 is); probleem 6 past ook onder regel 5 (de fout had voorkomen kunnen worden); probleem 5 past ook onder regel 5 (een vraag vooraf). Een leerling die de keuze uitlegt, heeft het goed. Probleem 7 en 8 staan op hetzelfde scherm en worden met één verandering opgelost.
+Grensgevallen: probleem 2 past ook onder regel 6 (je moet onthouden wat M-3 is); probleem 6 past ook onder regel 5 (de fout had voorkomen kunnen worden); probleem 5 past ook onder regel 5 (een vraag vooraf); probleem 7 past ook onder regel 1 (je ziet niet wat je gaat betalen); probleem 8 past ook onder regel 3 (na het betalen kun je niet annuleren) en regel 1. Een leerling die de keuze uitlegt, heeft het goed. Probleem 7 en 8 staan op hetzelfde scherm en worden met één verandering opgelost.
 
 ## Controlemomenten
 
 | Moment | Goed antwoord |
 | --- | --- |
-| 1 (slide 9) | B, de melding met drie delen en regel 3 |
+| 1 (slide 9) | B, de klacht met drie delen en regel 3 |
 | 2 (slide 13, Terug/Vorige) | 1 (cosmetisch): vaak, maar je vindt de knop toch en niets mislukt |
 | 3 (slide 13, afspraak op een gesloten dag) | 3 (groot): af en toe, de afspraak mislukt, je moet opnieuw plannen. Niet 4, want er is geen schade |
 | 4 (slide 13, rooster laadt acht seconden) | 2 (klein): elke dag, hindert, de taak lukt na wachten |
@@ -55,12 +55,12 @@ Maximaal 12 punten. Suggestie voor het cijfer: 1 + 9 × punten ÷ 12, afgerond o
 
 | Criterium | 0 | 1 | 2 | 3 | Voorbeeld van 3 |
 | --- | --- | --- | --- | --- | --- |
-| **Problemen** | Geen echte problemen | Minder dan 4 (havo) of 5 (vwo), of vooral smaak | Minimum gehaald, bijna alle echt | Minimum gehaald, alle echt, minstens één van ernst 3 of 4 erbij | Vijf problemen waaronder Mand legen en dubbel betalen |
+| **Problemen** | Geen echte problemen | Minder dan 3 (havo) of 4 (vwo), of vooral smaak | Minimum gehaald, bijna alle echt | Minimum gehaald, alle echt, minstens één van ernst 3 of 4 erbij | Vier problemen waaronder Mand legen en dubbel betalen |
 | **Drie delen en regel** | Niet gedaan | Delen of regel ontbreken | Drie delen, regel past meestal | Drie delen in eigen woorden, regel past, bij twijfel verdedigd | "Ik tikte op Mand legen, ik verwachtte een vraag, de mand was meteen leeg. Regel 3 (of 5)." |
 | **Ernst en reden** | Geen cijfer | Cijfer zonder reden | Reden noemt één of twee vragen | Reden gebruikt hoe vaak, hoe erg en omzeilen, en past bij het cijfer | "3: Af en toe, maar je bestelling is weg en je begint opnieuw. Er is geen ongedaan maken." |
 | **Verbetering en schets** | Niet gedaan | Lost het probleem niet op | Lost het op, schets of drie delen onvolledig | Lost het probleem zelf op, schets met labels en alle drie de delen | Schets van Betalen met overzicht, totaal en een knop die na de eerste tik Betaald zegt |
 
-Havo: minimaal 4 problemen, de reden mag korter zijn (een of twee vragen noemt al 2 punten). Vwo: minimaal 5, voor 3 punten bij Ernst moeten alle drie de vragen erin staan.
+Havo: minimaal 3 problemen, de reden mag korter zijn (een of twee vragen noemt al 2 punten). Vwo: minimaal 4, voor 3 punten bij Ernst moeten alle drie de vragen erin staan.
 
 ## Opdracht 5 (vwo, huiswerk)
 

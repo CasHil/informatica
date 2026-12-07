@@ -34,6 +34,10 @@ Rij: ........ Keten: ........
 
 Zet bij de keten op papier een streepje voor elke knoop die je bekijkt: ........
 
+**d.** (huiswerk) Mo moet na Eva komen, midden in de keten. Welke twee wijzers pas je aan, en in welke volgorde? Hoeveel stappen kost het in de rij en in de keten?
+
+Rij: ........ Keten: ........
+
 ## Opdracht 2: bij 1000 en bij 2000 namen
 
 **a.** Vul in hoeveel stappen het kost. Gebruik de telregels. Bij de rij is er nog genoeg ruimte achteraan.

@@ -8,7 +8,7 @@ De uitkomst is een eigen oordeel; er is geen goed of fout. Verwacht bij laag 1 e
 | --- | --- |
 | 1 Rooster | "Hij zit op het Lindehof, heeft woensdag eerder vrij." |
 | 2 Plekken erbij | "Hij woont in Oostwijk, sport woensdagavond en is vrijdagavond ver weg." |
-| 3 Aankopen erbij | "Hij voetbalt, heeft waarschijnlijk een blessure en gaat naar een concert." |
+| 3 Aankopen erbij | "Hij sport, heeft waarschijnlijk een blessure (zalf) en gaat naar een concert." |
 
 **Wat viel je op?** De cijfers worden hoger terwijl elke laag op zichzelf weinig onthult: samen zeggen ze meer dan apart. Goed antwoord noemt dat het profiel groeit door combineren, niet door één gevoelig gegeven.
 
@@ -16,7 +16,7 @@ De uitkomst is een eigen oordeel; er is geen goed of fout. Verwacht bij laag 1 e
 
 | Ik zie | Dus | Hoe zeker? |
 | --- | --- | --- |
-| Station Noord, elke werkdag om 7:41 | Ze reist op werkdagen met de trein richting Noord, waarschijnlijk naar school of werk | zeker of waarschijnlijk |
+| Station Noord, elke werkdag om 7:41 | Ze is op werkdagen onderweg via station Noord, waarschijnlijk naar school of werk | zeker of waarschijnlijk |
 | Bibliotheek, elke dinsdag om 16:00 | Ze leert of werkt daar op dinsdag, of haalt boeken | waarschijnlijk |
 | Supermarkt, zondag: glutenvrij brood | Iemand in haar huis eet glutenvrij | gok (het hoeft Yara niet te zijn) |
 

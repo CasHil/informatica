@@ -290,7 +290,7 @@ clicks: 1
 <!--
 CONTROLE 3 (0:28 tot 0:30). Doel 2, nu zonder hulp van mij. Werkblad opdracht 1c is dezelfde rij: eerst zelf uitrekenen, dan bordje.
 Weg: leeg, leeg, half, half, open, open. Antwoord: open.
-Wie half kiest, stopt bij de A na de B: hij ziet niet dat open blijft als de kluis eenmaal open is. Wie leeg kiest, zet bij elke B terug naar leeg.
+Wie half kiest, stopt na de derde invoer of laat de B in half niets doen. Wie leeg kiest, zet bij elke B terug naar leeg. Wie kapot kiest: elke toestand heeft voor elke invoer een uitkomst.
 Minder dan 80% goed: werkblad opdracht 1b nog een keer klassikaal, nu met hun woorden, en dan pas verder.
 Alleen verder naar de volgende slide als dit goed gaat.
 -->
@@ -317,7 +317,7 @@ Alleen verder naar de volgende slide als dit goed gaat.
 
 <!--
 UITLEG stap 3 (0:30 tot 0:34). Eén nieuw idee: de toestand is het hele geheugen. Bedien dit in het venster dat de klas ziet (de knoppen werken niet met klikken).
-Opdracht aan de klas: "Maak twee heel verschillende rijen die allebei in half eindigen." Voorbeelden: B B A A en A, of B A en A A A.
+Opdracht aan de klas: "Maak twee heel verschillende rijen die allebei in half eindigen." Voorbeelden: B B A A en A (allebei half), of B A en A A A (allebei half).
 Voer ze achter elkaar in (Opnieuw ertussen). Vraag: "Wat gebeurt er als daarna een B komt?" Beide keren: open.
 Zeg: "De kluis weet niet meer hoe je in half kwam. Dat hoeft ook niet: alles wat telt voor wat er nu komt, zit in de toestand."
 Wat nog niet komt: een vraag waar je wel meer moet onthouden dan een kleine toestand kan (vwo, B3.5).
@@ -327,7 +327,7 @@ Wat nog niet komt: een vraag waar je wel meer moet onthouden dan een kleine toes
 clicks: 1
 ---
 
-# Twee rijen eindigen allebei in half. Wat doet een B daarna?
+# Twee rijen eindigen in half. Wat doet een B?
 
 <Keuze :opties="['Beide openen de kluis', 'Alleen de langste rij opent hem', 'Alleen de kortste rij opent hem', 'Hangt af van de hele rij']" :goed="0" />
 
@@ -344,7 +344,7 @@ Minder dan 80% goed: kort herhalen en het exit-ticket vraag 3 extra bekijken.
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: opdracht 2, 3 en 5
-- Vwo: opdracht 3, 4 en 5
+- Vwo: opdracht 3 en 4
 - Vond je opdracht 1 lastig? Begin met 1b
 
 <Timer :minuten="10" />
@@ -352,7 +352,7 @@ Minder dan 80% goed: kort herhalen en het exit-ticket vraag 3 extra bekijken.
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 3 en 4 goed gingen. Zo niet, eerst opdracht 1b klassikaal.
 Ik loop rond en begin bij de leerlingen die bij de wisbordjes twijfelden.
-Geen computer nodig. Opdracht 5 mag voor vwo huiswerk. Klaar? Opdracht 6.
+Geen computer nodig. Opdracht 2 en 5 zijn voor vwo huiswerk. Klaar? Opdracht 6.
 -->
 
 ---

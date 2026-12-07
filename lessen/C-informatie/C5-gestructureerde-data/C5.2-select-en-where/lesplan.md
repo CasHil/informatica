@@ -7,7 +7,7 @@
 | **Eindtermen** | C5 (een informatiebehoefte vertalen in een zoekopdracht: hier met één tabel, met kolommen kiezen, rijen kiezen, vergelijken en `AND`) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken (vwo: ook `OR`, haakjes en de koppeling met een Python-lus) |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | C5.1 Tabellen en hun verbanden |
 | **Volgende les** | C5.3 Sorteren, tellen en groeperen |
 | **Voorkennis** | tabel, rij, kolom, primaire sleutel en verwijzing (C5.1); de tabel als lijst van dictionaries (D1.17); `if` met `and` (D1.5, D1.6) en een lus met `if` (D1.14) voor opdracht 7 |
@@ -180,4 +180,4 @@ Na de les sorteer ik de briefjes op vraag 2. Bij veel foute antwoorden begin ik 
 - Als alternatief kan een gratis hulpmiddel in de browser dienen, zoals sqliteonline.com of de SQLite-modus van DB Fiddle: plak `schooldb.sql` in het venster, druk op Run en typ daarna de zoekopdrachten. Ook de gratis app DB Browser for SQLite kan het bestand importeren. Nakijken: beschikbaarheid en bediening op de schoolcomputers; niets in deze les hangt van één hulpmiddel af.
 - `schooldata.py` (voor opdracht 7: leest een tabel als lijst van dictionaries, zoals in C5.1) staat naast `schooldb.sql`; `schooldata.ts` is alleen voor de slides.
 - De slides gebruiken het onderdeel `TabelSpoor` (in `components/`): één klik per stap, het beeld hangt alleen af van het kliknummer. De cijfertabel op de slides toont drie van de vijf kolommen.
-- Op werkblad en slides staan twee SQLite-meldingen: `near "SELEKT": syntax error` en `no such column: Zeist`. De exacte tekst kan per SQLite-versie iets verschillen (andere databases formuleren het anders); de oorzaak is gelijk. Er staan geen Python-foutmeldingen in de les; er is dus geen verschil tussen Python-versies vanaf 3.11.
+- Bij opdracht 4b van het werkblad (en in de antwoorden) komen twee SQLite-meldingen voor: `near "SELEKT": syntax error` en `no such column: Zeist`. Op de slides staat geen foutmelding. De exacte tekst kan per SQLite-versie iets verschillen (andere databases formuleren het anders); de oorzaak is gelijk. Er staan geen Python-foutmeldingen in de les; er is dus geen verschil tussen Python-versies vanaf 3.11.

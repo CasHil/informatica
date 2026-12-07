@@ -1,0 +1,151 @@
+# Antwoorden J1.7: Eén probleem, drie paradigma's
+
+Alle code is uitgevoerd met Python 3.13. Alle uitkomsten zijn nagerekend: de mand geeft 18 (3 + 6 + 1 + 8), met een fles cola van 2 erbij 21 (18 + 3).
+
+## Ophaalvraag (slide 2)
+
+C. `noteer` verandert de lijst buiten de functie. De andere drie geven alleen een waarde terug.
+
+## Opdracht 1
+
+| | Sam | Noor | Daan |
+| --- | --- | --- | --- |
+| Welke variabele verandert van waarde? | `som` (vier keer: 0, 3, 9, 10, 18) en `prijs` (bij kaas en koffie) | Geen | `som` (in `totaal`) |
+| Waar staat de regel voor de korting? | In de lus van `totaal` | In de functie `met_korting` | In de methode `te_betalen` van `Product` |
+| Welk kenmerk valt het eerst op? | Een variabele die steeds verandert in een lus | Functies die niets buiten zichzelf veranderen; `map` en `sum` | Een klasse met gegevens (`prijs`) en gedrag (`te_betalen`) |
+
+Het totaal is 18. Wie 20 heeft, vergat de korting; wie 19 heeft, gaf maar één product korting.
+
+Daans `totaal` heeft nog steeds een lus en een variabele die verandert (`som`). Dat klopt: een programma is zelden zuiver. Het paradigma dat overheerst, is bij Daan objectgeoriënteerd, omdat de kortingsregel bij het product woont. Neem het antwoord "ook imperatief" ook goed.
+
+## Opdracht 2
+
+**a.**
+
+```python
+def hoofdletters(naam):
+    return naam.upper()
+```
+
+**b.**
+
+```python
+def lange_namen(namen):
+    return list(map(hoofdletters, filter(is_lang, namen)))
+```
+
+Voor `["Sam", "Noor", "Daan", "Yara", "Ali", "Mirthe"]` geeft beide versies `['NOOR', 'DAAN', 'YARA', 'MIRTHE']`.
+
+Veelgemaakte fouten: het `list(...)` vergeten (dan print je een `map`-object); eerst `map` en dan `filter` (`filter(is_lang, map(hoofdletters, namen))`): dat geeft hier toevallig hetzelfde, omdat hoofdletters de lengte niet veranderen, maar de volgorde maakt uit zodra de bewerking de voorwaarde verandert; `filter(is_lang(naam), namen)`: de functie wordt dan aangeroepen en niet doorgegeven.
+
+**c.** `uit`, de lijst die in de lus werd aangevuld met `uit.append`. De functionele versie bouwt geen lijst op die verandert.
+
+## Opdracht 3 (havo)
+
+**a.**
+
+```python
+def is_even(getal):
+    return getal % 2 == 0
+
+def kwadraat(getal):
+    return getal * getal
+
+def kwadraten_van_even(getallen):
+    return list(map(kwadraat, filter(is_even, getallen)))
+```
+
+Uitkomst voor `[1, 2, 3, 4]`: `[4, 16]`. Voor `[]` en `[1, 3]` komt een lege lijst: ook dat geven beide versies.
+
+**b.**
+
+```python
+def is_lang(naam):
+    return len(naam) > 3
+
+def aantal_lang(namen):
+    return len(list(filter(is_lang, namen)))
+```
+
+Beide versies geven 4 voor de zes namen (Noor, Daan, Yara, Mirthe).
+
+## Opdracht 4
+
+**a.** Verwachte antwoorden (de details mogen verschillen):
+
+| Programma | Wat pas je aan? |
+| --- | --- |
+| Sam | In de lus een `if` erbij voor een fles: de prijs plus 1 en geen korting. Het product heeft daarvoor een gegeven nodig dat zegt dat het een fles is (bijvoorbeeld `"soort": "fles"`). De lus zelf wordt langer |
+| Noor | In `met_korting` een `if` erbij voor een fles (prijs plus 1). `totaal` verandert niet |
+| Daan | Een nieuwe klasse `Fles(Product)` met een eigen `te_betalen` (prijs plus 1). Niets in `totaal` verandert |
+
+Een werkende Sam met een fles:
+
+```python
+def totaal(mand):
+    som = 0
+    for product in mand:
+        prijs = product["prijs"]
+        if "soort" in product:
+            prijs = prijs + 1
+        elif prijs >= 5:
+            prijs = prijs - 1
+        som = som + prijs
+    return som
+```
+
+Noor lijkt hierop, in `met_korting`. Beide geven 21 met `{"naam": "cola", "prijs": 2, "soort": "fles"}` in de mand.
+
+**b.** Bij Daan, de lus roept `product.te_betalen()` aan en weet niet of het een gewoon product of een fles is. Dat is polymorfie uit J1.6.
+
+**c.** (vwo) Er is geen goed of fout; let op de afweging. Een goed antwoord kiest Daan (elke soort een eigen klasse met een eigen `te_betalen`; de lus blijft klein) en noemt als nadeel: veel klassen, meer regels vooraf. Een ander goed antwoord kiest Noor of Sam met een tabel van regels per soort, en noemt als nadeel: één functie die steeds langer wordt en bij elke nieuwe soort moet worden aangepast. Onvoldoende is een antwoord zonder nadeel ("is gewoon beter"). Dit is het onderwerp van J2.1.
+
+## Opdracht 5 (vwo)
+
+```python
+class Fles(Product):
+    def te_betalen(self):
+        return self.prijs + 1
+```
+
+Uitkomst van `print(totaal(mand))`: 21. Het woord is **polymorfie**: dezelfde aanroep, `product.te_betalen()`, doet iets anders, afhankelijk van het soort object. Ook goed: overschrijven (van een methode).
+
+## Opdracht 6 (extra)
+
+```python
+class Cijfer:
+    def __init__(self, waarde):
+        self.waarde = waarde
+
+    def is_voldoende(self):
+        return self.waarde >= 5.5
+
+def aantal_voldoende(cijfers):
+    aantal = 0
+    for cijfer in cijfers:
+        if cijfer.is_voldoende():
+            aantal = aantal + 1
+    return aantal
+```
+
+`aantal_voldoende([Cijfer(4), Cijfer(5.5), Cijfer(8)])` geeft 2. Veranderd: de regel `>= 5.5` woont nu bij het cijfer, en er is een klasse bij. Niet veranderd: de lus en de teller; dit is dus nog steeds deels imperatief. Wie `filter` gebruikt in plaats van de lus, mengt twee paradigma's, wat in Python mag.
+
+## Exit-ticket
+
+1. Objectgeoriënteerd: gegevens (`prijs`) en gedrag (`te_betalen`) zitten samen in een klasse. Ook goed: de kortingsregel zit bij het product. Niet goed: "er is een lus".
+2. 
+```python
+def is_even(getal):
+    return getal % 2 == 0
+
+def aantal_even(lijst):
+    return len(list(filter(is_even, lijst)))
+```
+`aantal_even([1, 2, 4, 7])` geeft 2, `aantal_even([])` geeft 0.
+3. Bij Daan: een nieuwe subklasse `Fles`. Ook goed: Noor, als de leerling uitlegt dat `totaal` niet verandert (wel `met_korting`). Bij Noor is de lus er niet.
+
+## Veelgemaakte fouten in het hele werkblad
+
+- `print(filter(...))`: toont een `filter`-object. Altijd `list(...)` erom.
+- `map(is_lang, namen)` waar `filter` moest: `map` geeft `True` en `False` terug, geen namen.
+- In Opdracht 1 bij Noor "som" noemen: er is geen variabele die verandert. Wijs op `sum` als functie.

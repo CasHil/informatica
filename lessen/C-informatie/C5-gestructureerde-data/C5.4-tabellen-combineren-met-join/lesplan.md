@@ -7,7 +7,7 @@
 | **Eindtermen** | C5 (een informatiebehoefte vertalen in een zoekopdracht: hier met gegevens uit meer dan één tabel) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken (havo: JOIN, ook wel inner join; vwo: ook LEFT JOIN) |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | C5.3 Sorteren, tellen en groeperen |
 | **Volgende les** | C5.5 Practicum: van vraag naar query |
 | **Voorkennis** | tabel, rij, kolom, primaire sleutel en verwijzing naar een andere tabel (C5.1); `SELECT`, `FROM`, `WHERE` met `AND` en vergelijken (C5.2); `ORDER BY`, `COUNT(*)`, `GROUP BY` (C5.3) |
@@ -24,7 +24,7 @@ Waarom dit ertoe doet: gegevens staan in een database verspreid over tabellen, o
 
 De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de klas zoekt eerst met de hand bij vier onvoldoendes de leerling en het vak op, en ziet daarna dat dat zoeken zelf de JOIN is.
 
-**Aanname** over C5.1 tot en met C5.3, die tegelijk met deze les worden gebouwd. Ik leg de volgende dingen als bekend vast: de schooldatabase `schooldb.sql` met `leerlingen`, `vakken` en `cijfers`; de termen tabel, rij, kolom, primaire sleutel en "verwijzing" (C5.1 noemt de officiële naam refererende sleutel alleen); `SELECT`, `FROM`, `WHERE` met vergelijken en `AND` (C5.2); `ORDER BY ... DESC`, `COUNT(*)` met `AS` en `GROUP BY` (C5.3). `AVG`, `LIKE` en `HAVING` heb ik niet nodig. Het gereedschap is `vraag.py` uit C5.2 (een kopie staat in deze map) of een browsertool; kijk na of C5.2 en C5.3 het woord "partner" of een eigen term voor "bij elkaar horende rijen" gebruiken en pas dan de slides aan als dat anders is. JOIN wordt in C5.1 tot en met C5.3 niet gebruikt en ook niet beloofd; als C5.3 er toch al een noemt, valt de voorkennis hier alleen mee.
+**Voorkennis uit de vorige lessen (nagekeken in C5.1 tot en met C5.3).** De klas kent de schooldatabase `schooldb.sql` met `leerlingen`, `vakken` en `cijfers`, en de termen tabel, rij, kolom, primaire sleutel en verwijzing (C5.1; de officiële naam "refererende sleutel" is daar alleen genoemd). C5.2 leerde `SELECT`, `FROM`, `WHERE` met vergelijken en `AND`, en gaf `vraag.py`. C5.3 leerde `ORDER BY ... DESC`, `COUNT(*)`, `AS` en `GROUP BY`, en kondigt JOIN aan: "je telde cijfers per vak_id, maar je wilt de naam zien; die staat in een andere tabel". In C5.1 tot en met C5.3 werd de naam erbij zoeken met de hand gedaan (C5.2) of bewust uitgesteld (C5.3). `AVG`, `LIKE`, `HAVING` en `COUNT(kolom)` zijn niet geleerd en komen alleen in de vwo-route voor, met uitleg. Het woord "partner" komt in C5.1 tot en met C5.3 niet voor; het is hier nieuw en informeel. Het gereedschap is `vraag.py` (kopie van C5.2) of een browsertool.
 
 Woorden in deze les: **JOIN** (twee tabellen koppelen), **ON** (de regel die zegt welke rijen bij elkaar horen), **partner** (de rij in de andere tabel met dezelfde sleutelwaarde; informeel, voor de klas), **tabelnaam.kolomnaam** (zo maak je duidelijk welke tabel bedoeld wordt), **inner join** (JOIN houdt alleen rijen met een partner), **LEFT JOIN** (vwo). Het resultaat van een query noem ik "het resultaat".
 
@@ -44,7 +44,7 @@ Woorden in deze les: **JOIN** (twee tabellen koppelen), **ON** (de regel die zeg
 
 Tijden: 3 + 8 + 1 + 7 + 4 + 6 + 6 + 11 + 3 + 1 = 50 minuten.
 
-Loopt de les uit: sla de vwo-slide (13) over; vwo krijgt LEFT JOIN dan in plaats van opdracht 5a als uitleg op het werkblad (opdracht 5 begint met het voorbeeld). Kort het zelfstandig werken in tot 6 minuten: havo doet 3b en 4a, vwo 3b en 5a; de rest wordt huiswerk. Controle 3 (slide 11) en het exit-ticket sla ik nooit over: wie niet ziet dat een JOIN rijen kan laten verdwijnen, trekt later verkeerde conclusies uit een telling.
+Loopt de les uit: sla de vwo-slide (13) over; vwo leest het voorbeeld bovenaan opdracht 5 op het werkblad (dezelfde query als slide 13) in plaats van de slide. Kort het zelfstandig werken in tot 6 minuten: havo doet 3b en 4a, vwo 3b en 5a; de rest wordt huiswerk. Controle 3 (slide 11) en het exit-ticket sla ik nooit over: wie niet ziet dat een JOIN rijen kan laten verdwijnen, trekt later verkeerde conclusies uit een telling.
 
 ## Voorkennis activeren
 
@@ -80,19 +80,19 @@ Verwachte uitkomst opdracht 1: Daan Wiskunde, Milan Wiskunde, Ravi Engels, Ravi 
 
 ## Voordoen (hardop denken)
 
-**Slide 7, 5 minuten.** De query die de klas net met de hand deed. Eén klik per denkstap. Ik zeg elke stap in dezelfde volgorde: eerst waar ik begin, dan wat ik erbij haal, dan hoe ze bij elkaar horen.
+**Slide 7, 5 minuten.** De query die de klas net met de hand deed. Bij aankomst staat de hele query er al; daarna één klik per denkstap (4 klikken). Ik zeg elke stap in dezelfde volgorde: eerst waar ik begin, dan wat ik erbij haal, dan hoe ze bij elkaar horen.
 
 | Klik | Wat ik zeg |
 | --- | --- |
-| 1 | "Dit is de vraag van net: de voornaam erbij, bij de cijfers onder een 5,5." |
-| 2 | "Ik begin bij de tabel waar ik mee start: cijfers. Daar staan de cijfers." |
-| 3 | "Ik haal leerlingen erbij met JOIN. Maar welke rij hoort bij welke? Dat zeg ik na ON: de leerling_id in cijfers moet gelijk zijn aan de leerling_id in leerlingen. Dat is wat jullie net met je vinger deden." |
-| 4 | "Nu mag ik kolommen uit allebei de tabellen kiezen. Ik schrijf de tabelnaam ervoor, want leerling_id bestaat in twee tabellen." |
-| 5 | "WHERE doet wat het al deed: alleen de onvoldoendes." |
+| bij aankomst | "Dit is de vraag van net: de voornaam erbij, bij de cijfers onder een 5,5." |
+| 1 | "Ik begin bij de tabel waar ik mee start: cijfers. Daar staan de cijfers." |
+| 2 | "Ik haal leerlingen erbij met JOIN. Maar welke rij hoort bij welke? Dat zeg ik na ON: de leerling_id in cijfers moet gelijk zijn aan de leerling_id in leerlingen. Dat is wat jullie net met je vinger deden." |
+| 3 | "Nu mag ik kolommen uit allebei de tabellen kiezen. Ik schrijf de tabelnaam ervoor, want leerling_id bestaat in twee tabellen." |
+| 4 | "WHERE doet wat het al deed: alleen de onvoldoendes." |
 
-**Slide 9, 3 minuten.** Dezelfde query met een tweede JOIN. Klik 1: de hele query, het resultaat van slide 4. Klik 2: "Ik wil ook de naam van het vak. Zelfde patroon: JOIN, dan ON. Dit keer is de verwijzing vak_id, want cijfers kent het vak alleen met een nummer." Klik 3 en 4: de tabel waar ik start (de tabel in het midden, met beide nummers) en dan pas SELECT.
+**Slide 9, 3 minuten.** Dezelfde query met een tweede JOIN. Bij aankomst: de hele query, het resultaat van slide 4. Klik 1: "Ik wil ook de naam van het vak. Zelfde patroon: JOIN, dan ON. Dit keer is de verwijzing vak_id, want cijfers kent het vak alleen met een nummer." Klik 2 en 3: de tabel waar ik start (de tabel in het midden, met beide nummers) en dan pas SELECT.
 
-Zeg bij slide 7, klik 3, hardop dat de volgorde van de twee kanten van het is-gelijk-teken niet uitmaakt. Dat voorkomt discussie bij het nakijken.
+Zeg bij slide 7, klik 2, hardop dat de volgorde van de twee kanten van het is-gelijk-teken niet uitmaakt. Dat voorkomt discussie bij het nakijken.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -101,7 +101,7 @@ Vier controlemomenten. Bij elk geldt: iedereen antwoordt tegelijk op een wisbord
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Wat komt er na ON om cijfers en leerlingen te koppelen? | B (`cijfers.leerling_id = leerlingen.leerling_id`) | 2 | Slide 4 nog eens: "welke twee kolommen hebben dezelfde waarde in de gele rijen?" |
-| 2 | 10 | Wat is de ON-regel om de vaknaam bij elk cijfer te krijgen? | C (`cijfers.vak_id = vakken.vak_id`) | 1 en 2 | Slide 4, klik 3: "welk getal in cijfers verwijst naar vakken?" |
+| 2 | 10 | Wat is de ON-regel om de vaknaam bij elk cijfer te krijgen? | C (`cijfers.vak_id = vakken.vak_id`) | 1 en 2 | Slide 4, klik 3 (Ravi, Engels): "welk getal in cijfers verwijst naar vakken?" |
 | 3 | 11 | Hoeveel rijen telt het resultaat van de JOIN met GROUP BY, als er 8 leerlingen zijn? | A (7) | 3 | Laat Fenna in de tabel `cijfers` opzoeken: er is geen rij. Dan slide 12 |
 | 4 | 14 | Hoeveel rijen geeft opdracht 2c (alle cijfers van Ravi, met docent en vak)? | B (3) | 1 en 3 | 2c op het bord opbouwen voor ik de klas loslaat |
 
@@ -156,7 +156,7 @@ Slide 17 is de vooruitblik: tot nu toe kreeg je steeds de vraag, en wist je al w
 
 ## Differentiatie havo/vwo
 
-- **Havo:** `JOIN` (inner join) met twee en drie tabellen, met `WHERE`, `ORDER BY` en `GROUP BY`. Begrijpen dat rijen zonder partner wegvallen. LEFT JOIN komt niet in de toets voor; slide 13 is kijken en niet leren.
+- **Havo:** `JOIN` (inner join) met twee en drie tabellen, met `WHERE`, `ORDER BY` en `GROUP BY`. Begrijpen dat rijen zonder partner wegvallen. LEFT JOIN is geen havostof; slide 13 is kijken en niet leren.
 - **Vwo:** daarnaast `LEFT JOIN`, het verschil tussen `COUNT(*)` en `COUNT(kolom)` bij rijen zonder partner, en in opdracht 5c de voorwaarde in `ON` tegenover `WHERE`. Het woord `NULL` mag vallen; het is een lege waarde.
 - **Sneller klaar (beide):** 4c (havo) of 5c (vwo), en de computer.
 - **Meer steun nodig:** opdracht 1 en 2 nog een keer op papier, met de gele rijen van slide 4 erbij. 2a staat met een skelet op het werkblad.
@@ -178,5 +178,5 @@ Slide 17 is de vooruitblik: tot nu toe kreeg je steeds de vraag, en wist je al w
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - `schooldb.sql` in deze map is een kopie van het script bij C5.1 (de ene database voor C5.1 tot en met C5.5); `vraag.py` is een kopie van het hulpprogramma bij C5.2. Het werkblad zet de tabellen onderaan, zodat de les ook zonder computer kan.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- De foutmelding `ambiguous column name: leerling_id` is de tekst van SQLite, vanaf de eerste versie 3; andere databases (MySQL, PostgreSQL) formuleren dit anders ("is ambiguous"), maar de oorzaak is gelijk. Python 3.11 of nieuwer is voor `vraag.py` niet nodig, wel Python 3.8 of nieuwer (`:=`).
+- De foutmelding `ambiguous column name: leerling_id` is de tekst van SQLite, vanaf de eerste versie 3; andere databases (MySQL, PostgreSQL) formuleren dit anders ("is ambiguous"), maar de oorzaak is gelijk. `vraag.py` vraagt Python 3.8 of nieuwer (`:=`). Er staan geen Python-foutmeldingen in de les, dus de cursus-baseline Python 3.11 geeft geen verschil. De SQLite-melding is gecontroleerd met SQLite 3.53; oudere versies kunnen andere woorden gebruiken voor sommige meldingen, maar bij deze melding niet.
 - Slide 4 is een klik-animatie; het beeld hangt alleen van het kliknummer af, dus terug klikken en springen werken.

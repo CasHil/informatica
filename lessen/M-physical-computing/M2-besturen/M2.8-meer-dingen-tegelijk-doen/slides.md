@@ -1,0 +1,343 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "M2.8 Meer dingen tegelijk doen"
+info: Informatica vwo, keuzethema M Physical computing, subdomein M2 Ontwikkeling.
+layout: cover
+transition: fade
+---
+
+# Meer dingen tegelijk doen
+
+Eén processor, drie taken
+
+<!--
+Les M2.8 (alleen vwo). Vorige les in het thema: M2.7 Soepel regelen. Dit is de laatste les van thema M.
+Klaarleggen: wisbordjes en stiften, werkblad M2.8 (één per leerling), exit-tickets, computers met Thonny en de map materiaal/ (sim_microbit.py, taken_wereld.py en taken_1 tot en met taken_4). Een micro:bit is niet nodig.
+-->
+
+---
+clicks: 1
+---
+
+# Je drukt 0,2 seconde. Ziet het programma het?
+
+Het programma doet `sleep(1000)` en kijkt daarna met `button_a.is_pressed()` (waar zolang je de knop vasthoudt). Schrijf de letter.
+
+<Keuze :opties="['Meteen', 'Na hooguit een seconde', 'Misschien helemaal niet', 'Altijd, want de micro:bit onthoudt het']" :goed="2" />
+
+<!--
+VOORKENNIS (0:00 tot 0:04), CONTROLE 0. Ophalen uit M2.3: een knop bekijken terwijl het programma slaapt. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed: C. Tijdens sleep kijkt het programma niet. Is de knop weer los voor de sleep klaar is, dan is de druk voorbij. Dan ziet is_pressed() niets meer.
+Wie A kiest, denkt dat het programma altijd meekijkt. Wie B kiest, denkt aan een druk die lang genoeg duurt. Wie D kiest, denkt aan was_pressed(): dat onthoudt wel, maar de vraag gaat over is_pressed(). Noem het verschil in één zin en ga door.
+-->
+
+---
+layout: statement
+---
+
+# Jij bent de micro:bit
+
+Ogen dicht is `sleep()`. De klas is de knop.
+
+<!--
+ONTDEKKEN (0:04 tot 0:05). Een leerling is de processor en staat voor de klas. De rest van de klas is de knop: zij steken af en toe kort een hand op.
+Spelregels voor de processor: je doet één ding tegelijk en alleen wat op je kaart staat. Slaapt de processor, dan zijn de ogen dicht en wordt er niets gezien.
+-->
+
+---
+
+# Dit staat op jouw kaart
+
+```text
+herhaal:
+    lamp aan (hand omhoog)
+    sleep: ogen dicht, tel tot twee
+    lamp uit (hand omlaag)
+    sleep: ogen dicht, tel tot twee
+    kijk: steekt iemand een hand op?
+```
+
+<!--
+ONTDEKKEN (0:05 tot 0:08). Dit is taken_1_slaap.py op een kaart. De processor voert dit uit. De klas steekt op eigen moment kort een hand op (een seconde of korter) en laat hem weer zakken.
+Na twee of drie rondes vraag ik de klas: "Hoeveel handen zag de processor? Hoeveel stonden er echt?" De processor kan niets verklaren: hij had zijn ogen dicht.
+Daarna een tweede leerling die lamp en knop zelf in de gaten moet houden, zonder ogen dicht: laat hem zelf bedenken hoe hij dat doet. Dat is de brug naar slide 6.
+Alleen als de tijd het toelaat; anders direct door.
+-->
+
+---
+clicks: 2
+---
+
+# Wanneer ziet het programma de knop?
+
+<TaakTijdlijn :variant="1" :tot="[0, 3500, 7000]" />
+
+<!--
+ONTDEKKEN (0:08 tot 0:11). Eerst voorspellen: de drie dozen zijn de momenten waarop de knop ingedrukt is. Klik 0: "Welke ziet het programma? En hoe snel?"
+Klik 1 (3,5 seconde): de tijdlijn loopt. Het programma slaapt twee keer per ronde en kijkt maar één keer per seconde. De eerste druk (2,2 tot 3,2 seconde) wordt pas om 3,0 gezien: 797 ms te laat.
+Klik 2 (7 seconde): de tweede druk is helemaal gemist, de derde pas na 793 ms gezien.
+Zeg het hardop: "De lamp knippert perfect, maar de knop is bijna blind."
+-->
+
+---
+layout: statement
+clicks: 1
+---
+
+# Hoe zie je knop en lamp tegelijk?
+
+<v-click>
+
+Kijk steeds op de klok, <Marker>slaap niet</Marker>
+
+</v-click>
+
+<!--
+ONTDEKKEN (0:11 tot 0:12). Eerst een paar leerlingen laten zeggen hoe de processor dat zou moeten doen. Vragen die helpen: "Wat moet de processor ELKE keer doen?" "Wat heeft hij nodig om te weten of de lamp aan de beurt is?" De klok.
+Klik pas als iemand dit idee zelf zegt. Niemand? Geef een hint: "Hoe weet jij of de pauze bijna voorbij is?"
+Zeg: "Jullie bedachten net een manier om meer dingen tegelijk te doen. Eén processor doet nog steeds maar één ding tegelijk, maar zo snel afwisselen dat het lijkt alsof het tegelijk gaat."
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Uitleggen wat sleep een andere taak kost
+- Elke taak een eigen klok geven
+- Een trage taak opknippen in toestanden
+
+</Stagger>
+
+<!--
+DOELEN (0:12 tot 0:13). Bewust na het spel: de klas heeft het idee zelf gevonden.
+Waarom dit ertoe doet: elke machine die meerdere dingen moet doen, van een wasmachine tot een auto, doet dat op een processor die steeds snel wisselt. Dit is de eerste stap naar dat idee.
+Doel 1 controle ik in moment 3 en exit-ticket vraag 1. Doel 2 in moment 1 en 2, de spoortabel (werkblad opdracht 1) en vraag 2. Doel 3 in moment 4 en vraag 3.
+-->
+
+---
+clicks: 12
+---
+
+# Elke taak heeft een eigen klok
+
+<script setup>
+const code = `KNIPPER = 500
+laatste_knipper = 0
+while True:
+    nu = running_time()
+    if nu - laatste_knipper >= KNIPPER:
+        wissel_lamp()
+        laatste_knipper = nu
+    if button_a.is_pressed():
+        noodstop()
+    sleep(10)`
+const stappen = [
+  { regel: 1, vars: { KNIPPER: 500 }, zeg: 'De lamp wisselt om de 500 ms.' },
+  { regel: 2, vars: { laatste_knipper: 0 }, zeg: 'Wanneer wisselde de lamp voor het laatst? Bij 0.' },
+  { regel: 4, vars: { nu: 490 }, zeg: 'Kijk op de klok: nu is het 490 ms.' },
+  { regel: 5, zeg: '490 min 0 is 490. Dat is kleiner dan 500: nog niet.' },
+  { regel: 8, zeg: 'Is de knop ingedrukt? Nee.' },
+  { regel: 10, zeg: 'Een korte pauze van 10 ms, daarna weer kijken.' },
+  { regel: 4, vars: { nu: 500 }, zeg: 'Weer kijken: nu is het 500 ms.' },
+  { regel: 5, zeg: '500 min 0 is 500. Dat is niet kleiner: de lamp is aan de beurt.' },
+  { regel: 6, uit: 'de lamp wisselt', zeg: 'Wissel de lamp.' },
+  { regel: 7, vars: { laatste_knipper: 500 }, zeg: 'Onthoud: de lamp wisselde bij 500.' },
+  { regel: 8, zeg: 'Is de knop ingedrukt? Ja!' },
+  { regel: 9, uit: 'noodstop', zeg: 'Noodstop, in dezelfde ronde.' },
+]
+</script>
+
+<style>
+.cs { grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr) !important; }
+</style>
+
+<CodeSpoor :code="code" :stappen="stappen" />
+
+<!--
+UITLEG stap 1 en VOORDOEN (0:13 tot 0:19). Bekend uit M2.3: `nu - laatste >= periode` voor één taak. Eén nieuw idee: meer taken in dezelfde lus, elke met een eigen laatste, en de lus kijkt elke ronde naar de knop. De klok lees je één keer per ronde (`nu = running_time()`), zodat alle taken dezelfde tijd zien.
+Klik 1 en 2: "De lamp wisselt om de 500 ms. Ik onthoud wanneer het voor het laatst was: bij 0."
+Klik 3: "Ik kijk op de klok. Nu is het 490." Klik 4: "490 min 0 is 490. Dat is minder dan 500. Nog niet aan de beurt." Klik 5: "Dan kijk ik of de knop is ingedrukt. Nee." Klik 6: "Korte pauze, 10 ms, en weer kijken."
+Klik 7: "Nu is het 500." Klik 8: "500 min 0 is 500, niet minder dan 500. De lamp is aan de beurt." Klik 9 en 10: "Wissel de lamp en onthoud: laatste is nu 500."
+Klik 11 en 12: "Is de knop ingedrukt? Ja. Noodstop, in dezelfde ronde."
+Benadruk: de pauze van 10 ms is geen probleem, want die is korter dan wat de knop nodig heeft. Een sleep is niet verboden, een LANGE sleep is het probleem.
+Bewust nog niet: wat als een taak zelf lang duurt (stap 3), drift van de klok (alleen verdieping), meer dan twee taken (opdracht 3).
+wissel_lamp() en noodstop() staan hier als functie om de slide kort te houden. In de bestanden staan de paar regels zelf (display.set_pixel, pin1.write_digital); leerlingen kunnen ze als functie schrijven (D1.10).
+-->
+
+---
+clicks: 1
+---
+
+# nu is 1340, laatste_knipper is 800. Wat gebeurt er?
+
+<Keuze :opties="['Lamp wisselt, laatste_knipper wordt 1340', 'Niets, nog geen 500 ms', 'Lamp wisselt, laatste_knipper blijft 800', 'Lamp wisselt twee keer']" :goed="0" />
+
+<!--
+CONTROLE 1 (0:19 tot 0:20). Wisbordjes tegelijk omhoog. Doel 2.
+Goed: A. 1340 min 800 is 540, dat is minstens 500. Dus wisselen, en laatste_knipper wordt nu: 1340.
+Wie B kiest, rekent 1340 min 800 verkeerd uit of vergelijkt met 1340. Wie C kiest, vergeet bij te werken: de lamp zou dan elke ronde wisselen. Wie D kiest, denkt dat er twee periodes voorbij zijn: 540 is maar iets meer dan één.
+Minder dan 80% goed: slide 8 terug, klik 7 tot en met 10 opnieuw met deze getallen.
+-->
+
+---
+clicks: 1
+---
+
+# Hoeveel laatste-variabelen heeft dit programma nodig?
+
+De lamp wisselt om de 500 ms, er is een meting om de 2000 ms en de knop wordt elke ronde bekeken.
+
+<Keuze :opties="['1', '2', '3', '4']" :goed="1" />
+
+<!--
+CONTROLE 2 (0:20 tot 0:22). Doel 2.
+Goed: B (2). Lamp en meting hebben een periode en dus een laatste-variabele. De knop wordt elke ronde bekeken en heeft geen periode.
+Wie A kiest, bedenkt één klok voor alles. Dat werkt niet: de lamp en de meting hebben een verschillend ritme. Wie C kiest, geeft de knop ook een klok. Dat is niet fout in de zin van "werkt niet", maar overbodig: elke ronde kijken is het snelst. Wie D telt `nu` mee.
+-->
+
+---
+clicks: 2
+---
+
+# Nu ziet hij elke knopdruk
+
+<TaakTijdlijn :variant="2" :tot="[0, 3500, 7000]" />
+
+<!--
+UITLEG stap 2 (0:22 tot 0:25). Dezelfde drie knopdrukken als net. Het programma is taken_2_klok.py. Klik 1 en 2.
+"Het programma slaapt nooit lang. Het kijkt elke 10 ms rond. De knop wordt binnen 10 ms gezien."
+Laat de leerlingen de drie getallen lezen: 7, 5 en 3 ms. De metingen (donkere blokjes, 20 ms) zijn zo kort dat ze niemand hinderen.
+Vraag: "Waarom is de reactietijd nooit meer dan 30 ms?" De ronde duurt hooguit 10 ms plus een meting van 20 ms.
+-->
+
+---
+clicks: 1
+---
+
+# Knop één keer per seconde bekeken: hoe lang drukken?
+
+Hoe lang moet je minstens drukken om zeker gezien te worden?
+
+<Keuze :opties="['10 ms', '100 ms', '500 ms', '1000 ms']" :goed="3" />
+
+<!--
+CONTROLE 3 (0:25 tot 0:26). Doel 1: hoe vaak het programma kijkt, bepaalt wat het kan zien. Hardop met is_pressed().
+Goed: D. Wie korter drukt dan het kijkinterval, kan tussen twee keer kijken vallen. Pas als de druk minstens even lang duurt als de tijd tussen twee blikken, ziet het programma hem zeker.
+Wie A of B kiest, denkt dat een druk altijd gezien wordt. Wie C kiest, mist de worst case: de druk kan precies tussen twee blikken vallen.
+Vraag daarna: "Hoe vaak moet de knop dan bekeken worden als de druk 100 ms duurt?" Minstens elke 100 ms. Dat is de klok van taken_2: elke 10 ms.
+-->
+
+---
+clicks: 1
+---
+
+# Het programma wacht 750 ms op de sensor
+
+Hoe lang kan een knopdruk in het ergste geval onopgemerkt blijven?
+
+<Keuze :opties="['10 ms', '100 ms', '750 ms', '2000 ms']" :goed="2" />
+
+<!--
+UITLEG stap 3 (0:26 tot 0:27). Voorspellen vóór het beeld, geen controle. De meeste leerlingen kiezen A of B: ze zijn net gerustgesteld door taken_2.
+Klik en ga naar de volgende slide: daar staat de tijdlijn. Het programma is taken_3_trage_sensor.py: bij elke meting doet het sleep(750).
+-->
+
+---
+clicks: 2
+---
+
+# Een trage taak maakt alle andere taken blind
+
+<TaakTijdlijn :variant="3" :tot="[0, 3500, 7000]" />
+
+<!--
+UITLEG stap 3 (0:27 tot 0:29). Klik 1 en 2. Wijs de blokken aan: tijdens de lichtgroene stukken (750 ms wachten) kijkt het programma niet.
+Eerste druk: 567 ms te laat. Tweede druk: helemaal gemist. Derde: net niet in een wachtblok, dus op tijd.
+Kijk ook naar de lamp: bij elke meting blijft hij een seconde in dezelfde stand in plaats van een halve. Het rapport zegt: tijd ertussen 500 tot 1000 ms.
+Zeg: "Niet de sensor is het probleem, maar dat wij op de sensor WACHTEN. De sensor doet zijn werk zelf. Wij kunnen intussen iets anders doen."
+-->
+
+---
+clicks: 4
+---
+
+# Onthoud de toestand, wacht niet
+
+<MetingToestand />
+
+<!--
+UITLEG stap 3 en VOORDOEN (0:29 tot 0:31). Eén klik per stap. Dit is een toestandsdiagram (M2.1) met twee toestanden.
+Klik 0: "Rust: het programma kijkt elke ronde of er weer gemeten moet worden." Klik 1: "2000 ms voorbij: ik geef de sensor opdracht, en ik onthoud WANNEER." Klik 2: "Nu is de toestand bezig. Ik slaap niet: ik kijk verder naar lamp en knop."
+Klik 3: "Elke ronde vraag ik: zijn de 750 ms voorbij? Nee? Dan verder." Klik 4: "Ja: lees de meting, en terug naar rust."
+Laat de leerlingen de twee zinnen "onthoud wanneer" en "kijk of het voorbij is" zelf zeggen.
+Daarna taken_4_toestand.py op het scherm (hoogstens even): dezelfde tijdlijn als taken_2, met sensor 750 ms. Bewust niet: meerdere trage sensoren, onderbrekingen (interrupts), en dat een echt systeem dit voor je regelt (een besturingssysteem). Dat komt buiten deze lessen.
+-->
+
+---
+clicks: 1
+---
+
+# Kan de knop binnen 30 ms reageren?
+
+Taak A rekent 40 ms aan één stuk, zonder te slapen.
+
+<Keuze :opties="['Ja, de knop is een eigen taak', 'Nee, de knop wacht tot taak A klaar is', 'Ja, met een kortere sleep', 'Ja, met was_pressed()']" :goed="1" />
+
+<!--
+CONTROLE 4 (0:31 tot 0:32). Doel 3, nu met een taak die rekent in plaats van slaapt.
+Goed: B. De processor doet één ding tegelijk. Tijdens de 40 ms van taak A kijkt hij niet naar de knop. Wie net na het begin van taak A drukt, wacht bijna 40 ms: te laat voor 30 ms.
+Wie A kiest, denkt dat een taak een eigen processor heeft. Wie C kiest, denkt dat de sleep het probleem is: het is de rekentijd zelf. Wie D kiest, denkt dat was_pressed() dit oplost: het onthoudt dat er gedrukt is, maar de reactie blijft 40 ms te laat. Tegenvoorbeeld: een noodstop die 40 ms te laat komt.
+Minder dan 80% goed: terug naar slide 14 en het blok van 750 ms. Een rekenende taak is voor de processor net zo goed een blok.
+-->
+
+---
+
+# Nu jij: eerst samen, dan alleen
+
+Opdracht 1 is een spoortabel. We doen er twee samen.
+
+- Basis: opdracht 1f, 2, 3a
+- Verdieping: opdracht 1f, 2, 4 beginnen
+
+<Timer :minuten="10" />
+
+<!--
+BEGELEIDE INOEFENING (0:32 tot 0:36) en ZELFSTANDIG WERKEN (0:36 tot 0:46).
+Eerst opdracht 1: de spoortabel van de lamp. Ik doe 1a (nu 490, laatste 0: nee), we doen 1b samen (nu 500), 1c tot en met 1e doen ze zelf. Na 1d schrijft iedereen het nieuwe laatste_knipper op het wisbordje en steekt op.
+Alleen starten met zelfstandig werken als 1d bij ongeveer 80% goed is (laatste wordt 1000). Anders eerst 1d en 1e klassikaal.
+Eerst 1f (1 minuut). Basis: opdracht 2 (Python, 6 minuten met opstarten) en 3a (de drie stukjes code, 3 minuten); 3b en 3c zijn huiswerk. Verdieping: opdracht 2 (4 minuten, rapport lezen) en beginnen aan opdracht 4 (de trage sensor met toestanden, 5 minuten); de rest van 4 en opdracht 5 (rekenen aan de rondetijd) zijn huiswerk.
+Geen computers? Opdracht 2: de rapporten staan in de antwoorden en de tijdlijnen in het deck (slide 5, 11, 14).
+Micro:bit aanwezig? Opdracht 6 (extra): taken_2_klok.py op het bordje.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Een programma kijkt één keer per 2 seconden naar een knop. Wat kan het missen?
+2. nu is 2600, laatste_knipper is 2000, KNIPPER is 500. Wat gebeurt er?
+3. Een sensor heeft 800 ms nodig. Hoe wacht je niet?
+
+<!--
+EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+Antwoorden: 1. Elke druk die korter is dan 2 seconden en tussen twee blikken valt (doel 1). 2. De lamp wisselt (600 is minstens 500) en laatste_knipper wordt 2600 (doel 2). 3. Onthoud het startmoment en de toestand bezig; kijk elke ronde of de 800 ms voorbij zijn, en lees dan pas (doel 3).
+Ik sorteer na de les op vraag 3. Dit is de laatste les van thema M; bij veel fouten geef ik taken_4_toestand.py als voorbeeld mee.
+-->
+
+---
+layout: end
+---
+
+# Eén processor, veel taken
+
+Einde van thema M
+
+<!--
+AFSLUITING (0:49). Terugblik op thema M: van sensor naar getal (M1), een regelkring (M2.2 en M2.7) en nu meer taken op één processor. Echte systemen doen dit precies zo, alleen sneller en met hulp van het besturingssysteem.
+-->

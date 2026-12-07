@@ -14,7 +14,7 @@ Wat zegt de structuur van een woord?
 
 <!--
 Les B4.2. Vorige les: B4.1 Een taal met regels. Volgende les: B4.3 Syntaxdiagrammen en BNF.
-Klaarleggen: wisbordjes en stiften, werkblad B4.2 (één per leerling), exit-tickets, scrap papier voor het tekenen van bomen (slide 4), een computer met Python voor slide 13.
+Klaarleggen: wisbordjes en stiften, werkblad B4.2 (één per leerling), exit-tickets, kladpapier voor het tekenen van bomen (slide 4), een computer met Python voor slide 13.
 -->
 
 ---
@@ -82,6 +82,7 @@ Ik zeg niets over ontleedbomen. Daarna slide 5.
   :nt="['SOM', 'TERM', 'CIJFER']"
   alles
   :regels="false"
+  :afleiding="false"
   :stappen="[
     { regel: 'SOM → TERM + SOM' },
     { regel: 'TERM → CIJFER' },
@@ -214,7 +215,7 @@ UITLEG stap 2 (0:20 tot 0:25). Eén nieuw idee: elke regeltoepassing hangt kinde
 Zeg per klik kort: "Welke knoop gaat open? Wat hangt eronder?" Klik 1: SOM krijgt drie kinderen: TERM, plus, SOM. Klik 3: de 2 is een blad: daar valt niets meer te vervangen. Klik 5: TERM krijgt drie kinderen, het sterretje is een blad.
 Na klik 8: "Lees de bladeren van links naar rechts: 2 + 3 * 4. Dat is het woord."
 Dan de vraag: "Welk stuk is het diepst?" 3 * 4. "En wat rekent dus eerst?" Dat stuk. De structuur zit in de boom, niet in de tekens.
-Termen: wortel (bovenaan, startsymbool), knoop, tak, blad (een terminal). Zij kennen bomen uit B2.3.
+Termen uit B2.3: wortel (bovenaan, startsymbool), knoop, kind, kant (tak), blad (een terminal). Nieuw ten opzichte van B2.3: een knoop heeft hier drie kinderen, en hun volgorde is de volgorde van het woord.
 -->
 
 ---

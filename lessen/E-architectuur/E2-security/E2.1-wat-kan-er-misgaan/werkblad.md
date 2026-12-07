@@ -2,20 +2,6 @@
 
 Naam: ............................................  Klas: ..............
 
-Drie eigenschappen en drie lagen:
-
-| Eigenschap | Wat moet kloppen? |
-| --- | --- |
-| vertrouwelijkheid | alleen wie het mag, ziet het |
-| integriteit | gegevens kloppen en blijven heel |
-| beschikbaarheid | erbij kunnen als het nodig is |
-
-| Laag | Wat zit erin? |
-| --- | --- |
-| toepassingslaag | de app of het programma zelf |
-| logische laag | besturingssysteem, netwerk en pakketjes |
-| fysieke laag | de hardware: apparaten, kabels, schijven |
-
 ## Opdracht 0: sorteren (ontdekken, in de les)
 
 Zes keer ging er iets mis.
@@ -30,6 +16,31 @@ Zes keer ging er iets mis.
 **a.** Welke gevallen horen bij elkaar? Maak groepen en schrijf bij elke groep een eigen naam.
 
 **b.** Wat hebben de gevallen in één groep gemeen? Schrijf het in je eigen woorden.
+
+## Wat je nu weet
+
+Drie eigenschappen en drie lagen:
+
+| Eigenschap | Wat moet kloppen? |
+| --- | --- |
+| vertrouwelijkheid | alleen wie het mag, ziet het |
+| integriteit | gegevens kloppen en blijven heel |
+| beschikbaarheid | erbij kunnen als het nodig is |
+
+| Laag | Wat zit erin? |
+| --- | --- |
+| toepassingslaag | de app of het programma zelf |
+| logische laag | besturingssysteem, netwerk en pakketjes |
+| fysieke laag | de hardware: apparaten, kabels, schijven, stroom |
+
+Vier namen voor bedreigingen (komen in de les):
+
+| Naam | Laag waar de zwakke plek zit |
+| --- | --- |
+| diefstal of verlies | fysieke laag |
+| afluisteren van pakketjes | logische laag |
+| overbelasting | logische laag |
+| misbruik van een fout | toepassingslaag |
 
 ## Opdracht 1: samen
 

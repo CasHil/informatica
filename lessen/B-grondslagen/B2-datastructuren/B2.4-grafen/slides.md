@@ -308,7 +308,7 @@ Vraagt een leerling naar de kosten van pop(0) (B2.2: n stappen): klopt, bij een 
 clicks: 1
 ---
 
-# Sam en Noor zijn uit de wachtrij. Wie staat er nu in?
+# Na Sam en Noor: wie staat in de wachtrij?
 
 Voorste eerst.
 
@@ -383,7 +383,7 @@ Huiswerk: havo 3a, 3b, 5a en 5b; vwo 3a, 3b, 5 en 6. Opdracht 5 heeft een comput
 <div style="flex: 1">
 
 1. Schrijf deze graaf als dictionary van lijsten
-2. 10 000 gebruikers, elk 20 vrienden: lijsten of matrix?
+2. Lijsten of matrix? 10 000 mensen, 20 vrienden
 3. Breedte eerst vanaf Eva: welke volgorde?
 4. Wat snap je nog niet?
 
@@ -398,7 +398,7 @@ Huiswerk: havo 3a, 3b, 5a en 5b; vwo 3a, 3b, 5 en 6. Opdracht 5 heeft een comput
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Vraag 1 (doel 1): {"Eva": ["Bo"], "Bo": ["Eva", "Fenna", "Ravi"], "Fenna": ["Bo", "Ravi"], "Ravi": ["Bo", "Fenna"]}. De volgorde in een lijst mag anders zijn.
-Vraag 2 (doel 2), met de rekensom erbij: lijsten. De matrix heeft 10 000 × 10 000 = 100 000 000 vakjes, de lijsten samen 10 000 × 20 = 200 000 plekken.
+Vraag 2 (doel 2): elke van de 10 000 gebruikers heeft ongeveer 20 vrienden; zeg dat erbij. Met de rekensom: lijsten. De matrix heeft 10 000 × 10 000 = 100 000 000 vakjes, de lijsten samen 10 000 × 20 = 200 000 plekken.
 Vraag 3 (doel 3): Eva, Bo, Fenna, Ravi. Eva's enige buur is Bo. Bo heeft Fenna en Ravi als nieuwe buren, in die volgorde.
 Ik sorteer de briefjes na de les op vraag 3. Wie die fout heeft, krijgt opdracht 4 van het werkblad nog een keer als huiswerk.
 -->

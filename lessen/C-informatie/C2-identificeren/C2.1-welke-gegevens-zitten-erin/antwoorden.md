@@ -9,9 +9,9 @@
 | gegeven | hoort bij |
 | --- | --- |
 | Noor | de leerling (Noor) |
-| 8:15 | de lening |
+| 8:15 | de uitlening |
 | fiets 14 | de fiets |
-| 16:40 | de lening |
+| 16:40 | de uitlening |
 | lek | de fiets |
 
 Veelgemaakte fout: 8:15 en 16:40 bij Noor zetten. De test: als Noor morgen weer leent, is het dan nog 8:15? Nee. Dus het hoort bij het lenen.
@@ -84,6 +84,6 @@ Eigen antwoord. Controleer: staat er een gebeurtenis bij de dingen, hoort elk ge
 
 1. De uitlening (het lenen). Een gegeven dat erbij hoort: de uitleendatum, of de inleverdatum.
 2. Boek.
-3. De inleverdatum, of de datum waarop het boek werd teruggebracht. Wie "naam van de leerling" noemt, heeft ook gelijk: dat heb je nodig om te weten wie te laat is.
+3. De datum waarop het boek werd teruggebracht: die staat niet in de tekst. Wie de inleverdatum of "naam van de leerling" noemt, heeft een nodig gegeven, maar niet een dat ontbreekt: vraag dan "Staat het in de tekst?"
 
 Veelgemaakte fouten: bij vraag 1 de leerling noemen (die is geen gebeurtenis); bij vraag 2 uitlening (het boek was ook gescheurd bij de vorige lener).

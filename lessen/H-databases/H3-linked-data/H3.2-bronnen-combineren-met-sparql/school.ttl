@@ -1,0 +1,17 @@
+@prefix ex: <http://example.org/> .
+
+ex:leerling12 ex:naam "Sam" ;
+    ex:woontIn ex:utrecht ;
+    ex:zitInKlas ex:klas4b .
+ex:leerling31 ex:naam "Noor" ;
+    ex:woontIn ex:houten ;
+    ex:zitInKlas ex:klas4a .
+ex:leerling7 ex:naam "Daan" ;
+    ex:woontIn ex:utrecht ;
+    ex:zitInKlas ex:klas4b .
+ex:leerling9 ex:naam "Yara" ;
+    ex:woontIn ex:zeist ;
+    ex:zitInKlas ex:klas4b .
+ex:leerling5 ex:naam "Mees" ;
+    ex:woontIn ex:zwolle ;
+    ex:zitInKlas ex:klas4a .

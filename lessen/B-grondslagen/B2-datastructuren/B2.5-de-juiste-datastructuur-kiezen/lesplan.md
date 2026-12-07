@@ -7,7 +7,7 @@
 | **Eindtermen** | B2 (abstracte datastructuren vergelijken op elegantie en efficiëntie: de kosten van bewerkingen per structuur), C3 (gegevens representeren in een geschikte datastructuur: kiezen op de vorm van de gegevens en op de bewerking die het vaakst voorkomt) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet (een review door Claude Fable 5.2 is halverwege afgebroken) |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | B2.4 Grafen |
 | **Volgende les** | B2.6 De hashtabel (alleen vwo); havo gaat verder met B3.1 |
 | **Voorkennis** | lineair zoeken kost in het ergste geval n vergelijkingen (B1.2); een lijst en `lijst[index]` (D1.13); een dictionary en zoeken op sleutel (D1.16); de rij (Python-lijst) en de keten met hun stappen: index opvragen 1 tegen hoogstens n, voorin invoegen n + 1 tegen 2 (B2.1); stapel en wachtrij (B2.2); de zoekboom (B2.3); de graaf (B1.9, B2.4). Vwo, opdracht 5: binair zoeken met ⌊log₂ n⌋ + 1 (B1.3) en de zoekboom in balans (B2.3) |

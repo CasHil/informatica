@@ -12,7 +12,7 @@ Bronnen: AVG (Verordening (EU) 2016/679) en autoriteitpersoonsgegevens.nl. nakij
 | 4 | Ik wil het meenemen | Dataportabiliteit (art. 20) |
 | 5 | Ik wil dat ze ophouden | Bezwaar (art. 21) |
 
-Alle wensen in eigen woorden zijn goed. Bij 4 kan een leerling "weg" schrijven: de wens is meenemen, niet verwijderen. Bij 5 is bezwaar tegen direct marketing (reclame) een recht waarop het bedrijf niet kan terugvallen op een afweging. nakijken.
+Alle wensen in eigen woorden zijn goed. Bij 4 kan een leerling "weg" schrijven: de wens is meenemen, niet verwijderen. Bij 5: tegen reclame (direct marketing) moet het bedrijf een bezwaar altijd honoreren; bij andere verwerking weegt het bedrijf nog af (art. 21). nakijken.
 
 ## Opdracht 2
 
@@ -41,11 +41,11 @@ Toelichting: een groepsgemiddelde of een aantal zegt niets over één herkenbaar
 
 **a.** Bijvoorbeeld: "Onderwerp: verzoek om inzage (artikel 15 AVG). Ik ben Noor. Mijn account is noor@example.org."
 
-**b.** Bijvoorbeeld: "Ik wil een kopie van alle persoonsgegevens die u van mij hebt. Ik wil ook weten waarvoor u ze gebruikt, met wie u ze deelt, hoe lang u ze bewaart en waar ze vandaan komen." De kopie en minstens vier van de vijf vragen: een kopie, waarvoor, met wie gedeeld, hoe lang bewaard, waar vandaan. Mag ook noemen: of er geautomatiseerd wordt besloten (art. 15 lid 1 sub h), maar dat komt niet op de slide.
+**b.** Bijvoorbeeld: "Ik wil een kopie van alle persoonsgegevens die u van mij hebt. Ik wil ook weten waarvoor u ze gebruikt, met wie u ze deelt, hoe lang u ze bewaart en waar ze vandaan komen." De kopie en minstens drie van de vier vragen: waarvoor, met wie gedeeld, hoe lang bewaard, waar vandaan. Mag ook noemen: of er geautomatiseerd wordt besloten (art. 15 lid 1 sub h), maar dat komt niet op de slide.
 
 **c.** Een kopie van haar identiteitsbewijs, met BSN en pasfoto afgeschermd (nakijken: AP-advies). Termijn: binnen een maand (art. 12 lid 3).
 
-**d.** Een herinnering sturen en daarna een klacht indienen bij de Autoriteit Persoonsgegevens. Noor kan ook naar de rechter. Het bedrijf mocht de termijn hooguit met twee maanden verlengen (dus tot drie maanden), en alleen als het dat binnen de eerste maand meldde. Zonder bericht binnen de maand was het al te laat. nakijken: art. 12 lid 3.
+**d.** Een herinnering sturen en daarna een klacht indienen bij de Autoriteit Persoonsgegevens. Noor kan ook naar de rechter. Het bedrijf mag de termijn alleen verlengen met hooguit twee maanden (dus tot drie maanden) als het dat binnen de eerste maand meldt, met een reden. Zonder zo'n bericht is de maand verstreken en kan Noor de klacht indienen. Heeft het bedrijf wel verlengd, dan moet ze nog wachten. nakijken: art. 12 lid 3, art. 77 en 79.
 
 ## Opdracht 5 (vwo)
 

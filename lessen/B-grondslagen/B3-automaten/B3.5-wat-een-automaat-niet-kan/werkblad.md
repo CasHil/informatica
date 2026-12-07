@@ -49,7 +49,7 @@ Deze automaat herkent a<sup>n</sup>b<sup>n</sup> voor n tot en met 3.
 
 **b.** Hoeveel toestanden heeft zo'n machine voor n tot en met 10? Voor n tot en met k?
 
-**c.** Je wilt n tot en met 1 000 000. Kan dat met een eindige automaat? Hoeveel toestanden? En voor elke n?
+**c. (huiswerk)** Je wilt n tot en met 1 000 000. Kan dat met een eindige automaat? Hoeveel toestanden? En voor elke n?
 
 ## Opdracht 4: het argument zelf opschrijven (verdieping)
 
@@ -67,7 +67,7 @@ Deze automaat herkent a<sup>n</sup>b<sup>n</sup> voor n tot en met 3.
 
 **c.** Probeer hetzelfde argument voor "even aantal a's". Welke voorvoegsels en welke staart? Waar loopt het vast? Wat zegt dat over de automaat voor een even aantal a's?
 
-## Opdracht 5: een programma met een teller (computer)
+## Opdracht 5: een programma met een teller (computer, thuis)
 
 Deze functie controleert of haakjes kloppen. Typ hem over.
 

@@ -7,7 +7,7 @@
 | **Eindtermen** | B3 (eindige automaten gebruiken om algoritmen te karakteriseren: een automaat tekenen en lezen) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | B3.1 Toestanden en overgangen |
 | **Volgende les** | B3.3 Automaten die invoer herkennen |
 | **Voorkennis** | toestand, invoer en overgangstabel van het draaihek, de lamp en de kluis (B3.1) |
@@ -42,7 +42,7 @@ De doelen komen op slide 6, na de ontdekking van de tekening.
 | 0:36 | Zelfstandig werken | 15 | Loopt rond | Werkblad, eigen route |
 | 0:47 | Afsluiting | 16, 17 | Exit-ticket, vooruitblik | Vult briefje in |
 
-Tijdsom: 3 (voorkennis) + 7 (ontdekken en doelen: 4 + 2 + 1) + 6 (tekenen voordoen) + 1 (controle 2) + 4 (lezen voordoen) + 2 (controle 3) + 4 (vast en regel) + 2 (controle 4) + 6 (begeleide inoefening) + 11 (zelfstandig) + 3 (exit) + 1 (doelen, slide 6) = 50 minuten. De tijdstippen in de tabel zijn de beginmomenten.
+Tijdsom: 3 (voorkennis) + 7 (ontdekken, slide 3 tot en met 5) + 1 (doelen) + 6 (tekenen voordoen) + 1 (controle 2) + 4 (lezen voordoen) + 2 (controle 3) + 4 (vast en regel) + 2 (controle 4) + 6 (begeleide inoefening) + 11 (zelfstandig) + 3 (exit) = 50 minuten. De tijdstippen in de tabel zijn de beginmomenten.
 
 Loopt de les uit: verkort het zelfstandig werken tot 8 minuten en maak opdracht 3 of 2 huiswerk; sla slide 11 over (de uitleg van de regel op slide 12 volstaat) als controle 3 vlot ging. Het exit-ticket vervalt nooit.
 
@@ -101,7 +101,7 @@ Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | Hek, duw munt munt duw: welke toestand? | A (dicht) | voorkennis | Tabel nog eens samen lezen |
-| 2 | 8 | In de tabel staat: half, bij A, half. Wat teken je? | C (een lus bij half met A) | 1 | Nog één vakje samen tekenen (open bij A) |
+| 2 | 8 | Tabel: half, bij A, half. Wat teken je? | C (een lus bij half met A) | 1 | Nog één vakje samen tekenen (open bij A) |
 | 3 | 10 | Lamp uit; kort, lang, kort, kort | B (fel) | 2 | Nog één rij, nu met de vinger op het scherm |
 | 4 | 13 | Wat klopt er niet aan deze spelfiguur? | D (dood mist een pijl voor genees) | 3 | Per cirkel samen tellen, eerst dood, dan gewond |
 
@@ -118,7 +118,7 @@ Wat de foute antwoorden betekenen:
 - Moment 2, D: de leerling denkt dat "geen verandering" geen pijl nodig heeft.
 - Moment 3, C (zacht): de leerling mist de laatste kort. Antwoord A (uit): hij leest de lange druk bij zacht verkeerd.
 - Moment 3, D (geen pijl): hij heeft de pijlen niet per cirkel bekeken.
-- Moment 4, B of C: de leerling telt pijlen in plaats van symbolen per cirkel; "raak, genees" op één lus is twee overgangen.
+- Moment 4, B of C: de leerling telt niet per cirkel. B: telt de genees-pijl van gewond naar gezond bij gezond mee. C: ziet niet dat gewond raak én genees heeft.
 - Moment 4, A: de leerling vindt dat een dode spelfiguur niets meer hoeft te doen.
 
 ## Zelfstandig werken

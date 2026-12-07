@@ -1,0 +1,319 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "J1.1 Meer dan één manier van denken"
+info: Informatica havo/vwo, thema J Programmeerparadigma's, subdomein J1 Alternatief paradigma.
+layout: cover
+transition: fade
+---
+
+# Meer dan één manier
+
+Programmeerparadigma's
+
+<!--
+Les J1.1, eerste les van thema J. Vorige les uit de kern: D1.14. Volgende les: J1.2 Functioneel.
+Klaarleggen: wisbordjes en stiften, papier voor de robotopdracht, werkblad J1.1 (één per leerling), exit-tickets.
+-->
+
+---
+clicks: 1
+---
+
+# Wat print dit programma?
+
+```python
+cijfers = [7, 5, 8]
+totaal = 0
+for cijfer in cijfers:
+    totaal = totaal + cijfer
+print(totaal)
+```
+
+<Keuze :opties="['8', '15', '20', '0']" :goed="2" />
+
+<!--
+VOORKENNIS (0:00 tot 0:04). Ophalen uit D1.14. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Antwoord C, 20. Wie A kiest, overschrijft het totaal in plaats van op te tellen. Wie D kiest, denkt dat het vakje na de lus leeg is.
+Vervolgvraag mondeling: "Hoe vaak krijgt totaal een nieuwe waarde?" Drie keer. Zet "het vakje verandert" op het bord.
+-->
+
+---
+layout: statement
+---
+
+# Je bent de baas van een domme robot
+
+Hij ziet één prijs tegelijk en kan één getal onthouden. Schrijf de stappen om de laagste prijs te vinden.
+
+`14  9  21  6  17  11`
+
+<!--
+ONTDEKKEN (0:04 tot 0:07). Tweetallen, op papier, 3 minuten. Nog geen woorden als lus, hoe of wat.
+Daarna wisselen tweetallen van papier. Het andere tweetal voert de stappen uit, op een nieuwe rij: 8 3 12 5 9 4 (antwoord 3).
+Loop rond: waar loopt de robot vast? Vaak een stap als "kijk of er een lagere is" zonder te zeggen waarmee je vergelijkt.
+Zeg nog niets over imperatief of declaratief.
+-->
+
+---
+layout: statement
+---
+
+# Nu heb je een slimme assistent
+
+Je mag één zin zeggen. Schrijf hem op je wisbordje.
+
+<!--
+ONTDEKKEN (0:07 tot 0:09). Iedereen schrijft één zin, op mijn teken tegelijk omhoog.
+Verwacht: "Geef de laagste prijs." Laat twee verschillende zinnen zien en vraag: "Hoeveel stappen moest jij nu bedenken?"
+-->
+
+---
+clicks: 7
+---
+
+# Zelfde antwoord, twee manieren
+
+<TweeManieren />
+
+<!--
+ONTDEKKEN (0:09 tot 0:11). Bedien deze slide in het venster dat de klas ziet.
+Klik 1 tot en met 6: de robot loopt de prijzen af en het vakje links verandert. Laat de klas zeggen wat het vakje wordt voor je klikt.
+Voor klik 7 vraag ik: "Wat antwoordt de slimme assistent?" Klik 7: dezelfde 6.
+Vraag: "Wat is het verschil?" Wie bedenkt de stappen?
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Je zegt <Marker>hoe</Marker> of je zegt <Marker>wat</Marker>
+
+<!--
+ONTDEKKEN (0:11 tot 0:13). Een leerling zegt het verschil in eigen woorden. Dit is de ontdekking in één zin.
+Nog geen vakterm. Die komen op slide 8 en 10.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Uitleggen wat een paradigma is
+- Zien of een regel hoe of wat zegt
+- Eén opdracht op twee manieren oplossen
+
+</Stagger>
+
+<!--
+DOELEN (0:13 tot 0:14). De doelen komen bewust na het spel: ze hebben het verschil net zelf gevonden.
+Waarom dit ertoe doet: wie meer manieren van denken kent, kiest bewust, en leest ook andermans programma's.
+-->
+
+---
+clicks: 9
+---
+
+# Elke regel verandert een vakje
+
+<script setup>
+const codeI = `prijzen = [14, 9, 21, 6, 17, 11]
+laagste = prijzen[0]
+for prijs in prijzen:
+    if prijs < laagste:
+        laagste = prijs
+print(laagste)`
+const stappenI = [
+  { regel: 1, rijen: { prijzen: [14, 9, 21, 6, 17, 11] }, zeg: 'Het vakje prijzen met de hele lijst.' },
+  { regel: 2, vars: { laagste: 14 }, wijs: { prijzen: 0 }, zeg: 'Het eerste getal is mijn voorlopige laagste.' },
+  { regel: 4, vars: { prijs: 14 }, wijs: { prijzen: 0 }, zeg: '14 lager dan 14? Nee. Niets verandert.' },
+  { regel: 5, vars: { prijs: 9, laagste: 9 }, wijs: { prijzen: 1 }, zeg: '9 lager dan 14? Ja. Het vakje verandert.' },
+  { regel: 4, vars: { prijs: 21 }, wijs: { prijzen: 2 }, zeg: '21 is niet lager.' },
+  { regel: 5, vars: { prijs: 6, laagste: 6 }, wijs: { prijzen: 3 }, zeg: '6 is lager. Het vakje verandert.' },
+  { regel: 4, vars: { prijs: 17 }, wijs: { prijzen: 4 }, zeg: '17 is niet lager.' },
+  { regel: 4, vars: { prijs: 11 }, wijs: { prijzen: 5 }, zeg: '11 is niet lager.' },
+  { regel: 6, uit: '6', zeg: 'Alle vakjes samen heten de toestand. Stappen die de toestand veranderen: imperatief.' },
+]
+</script>
+
+<LijstSpoor :code="codeI" :stappen="stappenI" />
+
+<!--
+UITLEG stap 1 en VOORDOEN (0:14 tot 0:19). Eén klik per denkstap, ik zeg de zin uit het lesplan.
+Klik 2: "Ik kijk nu naar wat er in de vakjes staat." Na klik 9: "Alle vakjes samen, op één moment, zijn de toestand van het programma.
+Een programma als reeks opdrachten die de toestand veranderen, heet imperatief."
+Zet de woorden toestand en imperatief op het bord.
+-->
+
+---
+clicks: 1
+---
+
+# Hoe vaak krijgt laagste in de lus een nieuwe waarde?
+
+<Keuze :opties="['1', '2', '4', '6']" :goed="1" />
+
+<!--
+CONTROLE 1 (0:19 tot 0:20). Wisbordjes, tegelijk omhoog. Daarna klikken. Antwoord B: 2 keer (14 naar 9, 9 naar 6).
+D (6): telt elke ronde van de lus. C (4): telt de rondes met een vergelijking die iets deed. A (1): mist een verandering.
+Minder dan 80% goed: slide 8 terug, let alleen op het vakje laagste.
+-->
+
+---
+clicks: 1
+---
+
+# Je kunt ook zeggen wat je wilt
+
+```python
+prijzen = [14, 9, 21, 6, 17, 11]
+laagste = min(prijzen)
+```
+
+<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Een lus loopt er nog steeds. Jij schrijft hem niet. Dit heet declaratief.
+
+</div>
+
+<!--
+UITLEG stap 2 (0:20 tot 0:23). Eerst voorspellen: "Wat staat er in laagste?" (6). Dan klikken.
+"Er zijn nog steeds stappen, alleen bedenk ik ze niet. Python kiest het hoe. Ik zeg wat ik wil."
+Daarna noem ik declaratief: jij zegt wat, de taal bedenkt hoe.
+-->
+
+---
+clicks: 1
+---
+
+# Welke regel zegt alleen wat je wilt?
+
+<Keuze :opties="['<code>teller = 0</code>', '<code>for p in prijzen:</code>', '<code>i = i + 1</code>', '<code>rij = sorted(prijzen)</code>']" :goed="3" />
+
+<!--
+CONTROLE 2 (0:23 tot 0:24). Wisbordjes. Antwoord D: sorted(prijzen) zegt wat je wilt, niet hoe er gesorteerd wordt.
+A en C veranderen een vakje: stappen. B is een stap van een lus.
+Zeg vooraf in één zin wat sorted doet: de prijzen van klein naar groot. Python heeft het ingebouwd, net als min, max, sum en len.
+Minder dan 80% goed: terug naar slide 10: "Zie je een stap die jij moet bedenken?"
+-->
+
+---
+clicks: 4
+---
+
+# Er zijn meer manieren van denken
+
+Zo'n manier van denken heet een paradigma.
+
+<Stagger :at="1">
+
+- Imperatief: stappen die de toestand veranderen
+- Functioneel: functies zetten waarden om
+- Objectgeoriënteerd: gegevens en gedrag samen
+- Logisch: feiten en regels
+
+</Stagger>
+
+<!--
+UITLEG stap 3 (0:24 tot 0:27). Eén idee: paradigma is een manier van denken, geen programmeertaal. Python kan meerdere.
+Noem alleen de namen en de zin per paradigma. Elk krijgt een eigen les. Imperatief en objectgeoriënteerd zeggen vooral hoe, functioneel en logisch meer wat.
+Zeg erbij: de grens is een glijdende schaal, boeken delen het niet allemaal hetzelfde in.
+-->
+
+---
+clicks: 5
+---
+
+# Hoe of wat? Schrijf H of W
+
+<Voorspel :breed="500" :rijen="[
+  { code: 'for n in namen: print(n)', uit: 'H', bij: 'jij bepaalt de lus' },
+  { code: 'rij = sorted(namen)', uit: 'W', bij: 'de taal sorteert' },
+  { code: 'grootste = max(cijfers)', uit: 'W', bij: 'jij zegt alleen wat' },
+  { code: 'teller = teller + 1', uit: 'H', bij: 'een vakje verandert' },
+  { code: 'aantal = len(namen)', uit: 'W', bij: 'jij telt niet zelf' },
+]" />
+
+<!--
+CONTROLE 3 en BEGELEIDE INOEFENING (0:27 tot 0:31). Eerst alle vijf op het wisbordje: vijf letters achter elkaar (H W W H W). Daarna per klik één antwoord.
+Ik doe regel 1 voor: "Ik bepaal de stappen zelf, lus en print. Dus hoe." Regel 2 en 3 samen, 4 en 5 alleen.
+Wie bij regel 3 "H" schrijft, ziet de toekenning. Vraag: "Wie bedenkt hoe je het grootste vindt?" Dat zegt het antwoord.
+Minder dan 80% goed: per regel hardop "Bepaal ik de stappen?"
+-->
+
+---
+clicks: 1
+---
+
+# Zoek het grootste cijfer op twee manieren
+
+```python
+cijfers = [7, 5, 8]
+```
+
+<div v-click>
+
+```python
+grootste = cijfers[0]
+for cijfer in cijfers:
+    if cijfer > grootste:
+        grootste = cijfer
+
+grootste = max(cijfers)
+```
+
+</div>
+
+<!--
+CONTROLE 4 en BEGELEIDE INOEFENING (0:31 tot 0:35). Iedereen schrijft beide manieren op papier en houdt het omhoog. Dan klikken.
+Lus: uitkomst 8. max: 8. Wie grootste = 0 begint, klopt hier, maar de vaste aanpak uit D1.14 is het eerste element.
+Minder dan 80% goed: de lus samen op het bord, zin voor zin uit slide 8.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Havo: opdracht 1, 2a en 2b
+- Vwo: opdracht 1 en 2
+- Klaar? Opdracht 5
+
+<Timer :minuten="10" />
+
+<!--
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 3 en 4 goed gingen.
+Opdracht 1 op papier (3 min). Opdracht 2 heeft een computer nodig, start-up telt mee. Opdracht 3 en 2c (havo) zijn huiswerk.
+Loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Wat is een paradigma? Eén zin.
+2. Zegt <code>min(getallen)</code> hoe of wat?
+3. Tel de getallen in een lijst op twee manieren.
+4. Wat snap je nog niet?
+
+<!--
+EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+Antwoorden: 1 een manier van denken over programma's (geen taal). 2 wat, want de taal bedenkt hoe het kleinste gevonden wordt. 3 een teller in een for-lus, en len(getallen).
+Ik sorteer de briefjes na de les op vraag 1.
+-->
+
+---
+layout: end
+---
+
+# Wat als niets mag veranderen?
+
+Volgende les: functioneel
+
+<!--
+AFSLUITING (0:49). Vooruitblik op J1.2: een paradigma waarin een functie nooit iets verandert. Wat leveren we dan in?
+-->

@@ -86,9 +86,9 @@ Je mag zelf bedenken wat "de meeste" of "het beste" betekent, als je maar opschr
 
 ### Niveau 4 (vwo): rijen die ontbreken
 
-**4.1** Welke film heeft nog geen voorstelling? Een gewone `JOIN` toont die film niet. Schrijf een query die hem wel vindt, en leg uit waarom een `JOIN` hem verliest.
+**4.1** Welke film heeft nog geen voorstelling? Een gewone `JOIN` toont die film niet. Schrijf een query die hem wel vindt, en leg uit waarom een `JOIN` hem verliest. Tip: gebruik `LEFT JOIN`. Een rij zonder partner heeft in de kolommen van de andere tabel `NULL`; zoek die rijen met `WHERE kolom IS NULL`.
 
-**4.2** Welke klanten hebben nog nooit een kaartje gekocht?
+**4.2** Welke klanten hebben nog nooit een kaartje gekocht? Tip: zelfde idee als 4.1.
 
 **4.3** Hoeveel kaartjes verkoopt elke film gemiddeld per voorstelling? Rond af op één cijfer achter de komma. Tip: het aantal kaartjes gedeeld door het aantal verschillende voorstellingen. `COUNT(DISTINCT kolom)` telt elke waarde één keer.
 

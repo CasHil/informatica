@@ -7,7 +7,7 @@
 | **Eindtermen** | C5 (gestructureerde gegevens buiten de database kunnen lezen en gebruiken), C3 (dezelfde gegevens in verschillende representaties vergelijken en een geschikte kiezen) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken (havo: CSV en JSON in Python, XML met het oog; vwo: ook XML en `delimiter` in Python) |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | C5.5 Practicum: van vraag naar query |
 | **Volgende les** | E1.1 Een computer in lagen (het volgende domein) |
 | **Voorkennis** | een tekstbestand regel voor regel lezen met `with open(...)`, `for` en `strip()` (D1.18); `import` van een bibliotheek (D1.21); lijst, dictionary en lijst van dictionaries (D1.13, D1.16, D1.17); tabel, rij, kolom en sleutel (C5.1); dezelfde gegevens in meer representaties (C3.1, C3.2) |
@@ -24,7 +24,7 @@ Waarom dit ertoe doet: gegevens zitten niet altijd in een database. Een export u
 
 De doelen komen op slide 6, na de ontdekking: de klas probeert eerst zelf een tweede cijfer in drie bestanden te zetten en merkt dat CSV dat niet kan.
 
-**Aanname** over C5.1 tot en met C5.5, die tegelijk met deze les worden gebouwd: de schooldatabase `schooldb.sql` is bekend, en de klas weet dat een tabel plat is (rijen en kolommen, één waarde per cel). Dat is de aanname achter "CSV is plat". **Aanname** over C5.5: de klas heeft het practicum gedaan; ik neem de werkbladen in de eerste minuut van deze les in (daarom 4 minuten voor de voorkennis). Over D1.18 en D1.21: bestanden lezen met `with open` en `strip`, en `import` van `random` en dergelijke zijn bekend; de uitleg bij `import csv` is daarom één zin. `csv.reader`, `json.loads` en schrijven met `csv.writer` komen niet voor.
+**Voorkennis uit C5.1 tot en met C5.5 (nagekeken):** de schooldatabase `schooldb.sql` (dezelfde als in C5.1 en C5.5) is bekend, en de klas weet dat een tabel plat is (rijen en kolommen, één waarde per cel). Dat is de aanname achter "CSV is plat". C5.5 is het practicum van de vorige les; ik neem de werkbladen in de eerste minuut van deze les in (daarom 4 minuten voor de voorkennis). Over D1.18 en D1.21: bestanden lezen met `with open` en `strip`, en `import` van `random` en dergelijke zijn bekend; de uitleg bij `import csv` is daarom één zin. `csv.reader`, `json.loads` en schrijven met `csv.writer` komen niet voor.
 
 Woorden in deze les: **CSV** (tekstbestand met een rij per regel en waarden gescheiden door een teken, meestal een komma), **kopregel** (de eerste regel met de kolomnamen), **JSON** (tekstbestand met lijsten, dictionaries, getallen en tekst), **XML** (tekstbestand met tags: begintag, eindtag, daartussen de inhoud), **plat** (alleen rijen en kolommen) tegenover **dingen in dingen** (een lijst of ding in een ding; het vakwoord "genest" noem ik alleen als de klas het zelf zegt). Ik zeg "vorm" voor de drie en "representatie" voor wat in C3.1 zo heette.
 
@@ -73,7 +73,7 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 
 1. Slide 3 en het werkblad (opdracht 1): drie fragmenten met Sam en Noor in CSV, JSON en XML, in tweetallen, 5 minuten. Ik zeg "bestand 1, 2 en 3" en niet de namen.
 2. Opdracht 1a, 1b en 1c: Noors woonplaats aanstrepen, tellen hoe vaak het woord `woonplaats` erin staat, kiezen welk bestand je het makkelijkst leest.
-3. Opdracht 1d: Sam heeft twee cijfers. Zet ze erbij in alle drie. Dit is de ontdekking: in bestand 1 (CSV) past de lijst niet. De leerling herhaalt Sam of maakt extra kolommen.
+3. Opdracht 1d en 1e: Sam heeft twee cijfers. Zet ze erbij in alle drie. Dit is de ontdekking: in bestand 1 (CSV) past de lijst niet. De leerling herhaalt Sam of maakt extra kolommen.
 4. Slide 4: drie klikken, 2 minuten: Noors woonplaats licht op, het woord `woonplaats` licht op (1, 2 en 4 keer), Sam met twee cijfers.
 5. Slide 5: "CSV is plat, JSON en XML zetten dingen in dingen." Een leerling zegt het na in eigen woorden.
 
@@ -111,7 +111,7 @@ Vijf controlemomenten. Bij elk moment geldt: iedereen antwoordt tegelijk op een 
 
 Wat de foute antwoorden betekenen:
 
-- Moment 1, A (2): de leerling ziet niet dat een CSV-waarde tekst is. B (11): plakt twee teksten, maar het is tekst met een getal. D (1): denkt dat er niets verandert.
+- Moment 1, A (2): de leerling ziet niet dat een CSV-waarde tekst is. B (11): denkt dat Python "1" en 1 aan elkaar plakt, maar dat kan alleen tussen twee teksten. D (1): denkt dat er niets verandert.
 - Moment 2, A of B: de leerling telt vanaf 1 of pakt het verkeerde cijfer. C (6.0): de leerling pakt de sleutel `cijfer` in plaats van `vak`.
 - Moment 3, A of C: het eerste of laatste cijfer. D: Wiskunde komt niet voor bij Ravi.
 - Moment 4, B of C: de leerling kiest dingen in dingen, terwijl de klaslijst plat is. D: denkt dat een spreadsheet alleen eigen bestanden opent.
@@ -175,7 +175,7 @@ Ik sorteer de briefjes op vraag 3. Slide 18 sluit domein C af: we hebben gegeven
 
 - Deck: `slides.md` in deze map (`npm run les -- C5.6` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- De bestanden `leerlingen.csv`, `leerlingen.json`, `leerlingen.xml`, `cijfers.csv`, `cijfers.json` en `cijfers.xml` in deze map; `maak_bestanden.py` maakt ze uit `schooldb.sql` (een kopie van het script bij C5.1). Zet ze in één map op de computers. Alle gegevens zijn verzonnen.
+- De bestanden `leerlingen.csv`, `leerlingen.json`, `leerlingen.xml`, `cijfers.csv`, `cijfers.json` en `cijfers.xml` in deze map; `maak_bestanden.py` maakt ze uit `schooldb.sql` (een kopie van de schooldatabase van C5.1). Zet ze in één map op de computers. Alle gegevens zijn verzonnen.
 - Python 3.8 of nieuwer met de ingebouwde bibliotheken `csv`, `json` en `xml.etree.ElementTree` (geen installatie). `ET.indent` in `maak_bestanden.py` vraagt Python 3.9 of nieuwer; de les zelf niet.
 - De foutmelding `TypeError: can only concatenate str (not "int") to str` is gelijk in Python 3.8 en nieuwer.
 - nakijken: de uitspraak dat een spreadsheet CSV direct opent en een Nederlandse instelling een puntkomma gebruikt (zie opdracht 5b), op de schoolcomputers; de voorbeelden SVG en RSS op slide 13 als XML-toepassingen.

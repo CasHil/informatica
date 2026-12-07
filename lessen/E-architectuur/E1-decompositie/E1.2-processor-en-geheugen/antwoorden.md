@@ -2,7 +2,7 @@
 
 ## Opdracht 1
 
-Voorbeeld (vijf vragen): LEES 0, LEES 1, LEES 2, LEES 3, SCHRIJF 52 naar 9. De getallen zijn 14, 9, 23 en 6; het totaal is 52. Een tweetal dat 5 vragen nodig had, heeft de tussensom onthouden in zijn hoofd of op papier (de registers van de processor). Wie meer vragen had, heeft een getal twee keer gevraagd; dat kan, maar het is niet nodig.
+Voorbeeld (vijf vragen): LEES 0, LEES 1, LEES 2, LEES 3, SCHRIJF 52 naar 9. De getallen zijn 14, 9, 23 en 6; het totaal is 52. Het tussentotaal hield het tweetal vast in een hand of op papier (de registers van de processor). Wie meer vragen had, heeft een getal twee keer gevraagd; dat kan, maar het is niet nodig.
 
 Goed antwoord op de vraag "hoeveel keer": 5 (vier keer lezen, één keer schrijven). Bij minder dan 5 mist het tweetal een vraag, meestal de SCHRIJF.
 

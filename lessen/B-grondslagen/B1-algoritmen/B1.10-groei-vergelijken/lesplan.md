@@ -7,7 +7,7 @@
 | **Eindtermen** | B1 (efficiëntie van algoritmen onderzoeken en vergelijken: groeiklassen van lineair tot exponentieel, de betekenis van de O-notatie) |
 | **Niveau** | alleen vwo, met een eigen route bij het zelfstandig werken (basis en verdieping) |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet (een review door Claude Fable 5.2 is halverwege afgebroken) |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | B1.9 De kortste route: een algoritme op een graaf |
 | **Volgende les** | B2.1 Rij of keten |
 | **Voorkennis** | stappen tellen en de verdubbelproef: bij n verdubbelen wordt het werk bij n² vier keer zo groot, bij binair zoeken komt er één stap bij (B1.7); de namen O(n), O(n²) en O(log n) als namen (B1.7); een kleiner algoritme kan een snellere computer verslaan (B1.3); het aantal routes in een ruitenketen verdubbelt per ruit (B1.9, opdracht 5); machten van 2 en 2¹⁰ ongeveer 1000 (wiskunde) |
@@ -112,7 +112,7 @@ Wat de foute antwoorden betekenen:
 - Moment 4: antwoord B (100) is het gelijkspel: bij n = 100 zijn P en Q gelijk, Q heeft niet méér. Antwoord C en D zien niet dat Q bij kleine n minder heeft.
 - Moment 5: wie 1024 · 40 schrijft, denkt lineair. Wie 41 of 42 schrijft, telt niet door: 1024 is tien verdubbelingen.
 
-**Begeleide inoefening (slide 15, 4 minuten), werkblad opdracht 1.** Rij a doe ik op het bord (ik doe): grootste term 5n³, factor weg: O(n³). Rij b in tweetallen (wij doen): O(n²). Rij c alleen (jij doet): O(2ⁿ), want 2ⁿ wint van n⁵. Daarna klik op slide 15 en antwoordt iedereen op het wisbordje op opdracht 1d: 1024 is tien verdubbelingen, dus n = 50.
+**Begeleide inoefening (slide 15, 5 minuten), werkblad opdracht 1.** Rij a doe ik op het bord (ik doe): grootste term 5n³, factor weg: O(n³). Rij b in tweetallen (wij doen): O(n²). Rij c alleen (jij doet): O(2ⁿ), want 2ⁿ wint van n⁵. Daarna klik op slide 15 en antwoordt iedereen op het wisbordje op opdracht 1d: 1024 is tien verdubbelingen, dus n = 50.
 
 ## Zelfstandig werken
 
@@ -123,13 +123,13 @@ Wat de foute antwoorden betekenen:
 | 2 | Wachttijden n² en 2ⁿ invullen; een 1 000 000 keer snellere computer | in de les | niet | 4 |
 | 3 | Schrijf in O-notatie, waarom de factor weg mag | in de les | alleen 3a, in de les | basis 4; verdieping 2 |
 | 4 | Wat O precies zegt: c en n₀ | niet | a en b in de les, c huiswerk | 3 |
-| 5 | n¹⁰ tegenover 2ⁿ, vanaf n = 59 | niet | a in de les, b huiswerk | 3 |
+| 5 | n¹⁰ tegenover 2ⁿ, vanaf n = 59 | niet | a begin in de les (2), de rest huiswerk | 2 |
 | 6 | Cadeaus kiezen: 2ⁿ combinaties | huiswerk | huiswerk | 10 |
 | 7 | Python: `rugzak.py` draaien en voorspellen | extra | extra | 15 |
 
-Wat in acht minuten past. Basis: het werkblad klaarleggen (1 minuut), opdracht 2a en 2b (3 minuten) en opdracht 3 (4 minuten); 2c wordt huiswerk. Verdieping: opdracht 3a (2 minuten), 4a en 4b (3 minuten) en 5a (3 minuten). Alles gaat op papier, met een rekenmachine.
+Wat in acht minuten past. Basis: het werkblad klaarleggen (1 minuut), opdracht 2a en 2b (3 minuten) en opdracht 3 (4 minuten); 2c wordt huiswerk. Verdieping: het werkblad klaarleggen (1 minuut), opdracht 3a (2 minuten), 4a en 4b (3 minuten) en een begin met 5a (2 minuten); wie 5a niet af krijgt, maakt hem thuis af. Alles gaat op papier, met een rekenmachine.
 
-Huiswerk basis: opdracht 2c, wat van opdracht 3 niet af is en opdracht 6, ongeveer 15 minuten. Huiswerk verdieping: opdracht 4c, 5b en 6, ongeveer 20 minuten. Opdracht 7 is extra en vraagt een computer: ongeveer 15 minuten, opstarten meegeteld.
+Huiswerk basis: opdracht 2c, wat van opdracht 3 niet af is en opdracht 6, ongeveer 15 minuten. Huiswerk verdieping: opdracht 4c, de rest van 5a, 5b en 6, ongeveer 20 minuten. Opdracht 7 is extra en vraagt een computer: ongeveer 15 minuten, opstarten meegeteld.
 
 Ik loop eerst langs de leerlingen die bij controle 4 antwoord B of C hadden.
 

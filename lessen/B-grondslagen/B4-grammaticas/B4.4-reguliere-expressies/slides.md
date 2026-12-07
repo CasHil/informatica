@@ -103,17 +103,19 @@ clicks: 4
 
 <div style="font-size: var(--t-body)">
 
-| teken | hoe vaak | past bij |
-| --- | --- | --- |
-| <code>a?</code> | 0 of 1 keer | niets, a |
-| <code>a*</code> | 0 of meer keer | niets, a, aa, aaa |
-| <code>a+</code> | 1 of meer keer | a, aa, aaa |
-| <code>(ha)+</code> | de groep ha, 1 of meer keer | ha, haha, hahaha |
+<table>
+<thead><tr><th>teken</th><th>hoe vaak</th><th>past bij</th></tr></thead>
+<tbody>
+<tr><td><code>a?</code></td><td v-click="1">0 of 1 keer</td><td v-click="1">niets, a</td></tr>
+<tr><td><code>a*</code></td><td v-click="2">0 of meer keer</td><td v-click="2">niets, a, aa, aaa</td></tr>
+<tr><td><code>a+</code></td><td v-click="3">1 of meer keer</td><td v-click="3">a, aa, aaa</td></tr>
+<tr><td><code>(ha)+</code></td><td v-click="4">de groep ha, 1 of meer keer</td><td v-click="4">ha, haha, hahaha</td></tr>
+</tbody>
+</table>
 
 </div>
-
 <!--
-UITLEG stap 1 (0:12 tot 0:16). Eén nieuw idee: een teken ná een letter of groep zegt hoe vaak die er mag staan. Klik 1 tot 3 per rij. Het vraagteken is nieuw: eerst raden, dan klikken. De ster en de plus kennen ze uit B4.3 (digit* en "0"+ in de regel voor een getal in Python): "Waar zagen jullie deze twee vorige les? Wat betekenden ze daar?" Hier betekenen ze hetzelfde. Eén verschil: in BNF staan letterlijke tekens tussen aanhalingstekens, in een patroon niet.
+UITLEG stap 1 (0:12 tot 0:16). Eén nieuw idee: een teken ná een letter of groep zegt hoe vaak die er mag staan. Elke klik zet één rij erbij (klik 1 tot 4). Het vraagteken is nieuw: eerst raden wat a? betekent, dan klikken. De ster en de plus kennen ze uit B4.3 (digit* en "0"+ in de regel voor een getal in Python): "Waar zagen jullie deze twee vorige les? Wat betekenden ze daar?" Hier betekenen ze hetzelfde. Eén verschil: in BNF staan letterlijke tekens tussen aanhalingstekens, in een patroon niet.
 Hardop denken: "In ba+!? slaat de plus op de a ervoor. Dus: een b, dan een of meer a's. Het vraagteken slaat op het uitroepteken ervoor: mag, hoeft niet."
 Klik 4: haakjes maken van een stuk één eenheid. In (ha)+ is ha de eenheid: ha, haha. Zonder haakjes is ha+ een h met daarna een of meer a's: ha, haa, haaa. Dat is wat ik net vroeg bij "Waarom past haa niet?".
 Bewust nog niet erbij: |, [ ] en Python. Die komen straks.

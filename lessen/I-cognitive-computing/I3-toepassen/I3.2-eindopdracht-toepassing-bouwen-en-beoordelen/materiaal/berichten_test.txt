@@ -1,0 +1,12 @@
+sport|zaterdag is er een wedstrijd op het veld
+sport|ik ben te laat voor de training
+sport|de trainer heeft de ballen vergeten
+sport|we spelen het toernooi in de zaal
+sport|heb jij je schoenen mee
+sport|wij hebben gewonnen vandaag
+school|wanneer moet de opdracht ingeleverd worden
+school|ik heb het boek van wiskunde nodig
+school|het proefwerk is verplaatst naar morgen
+school|de les begint over een kwartier
+school|kun je me helpen met de som
+school|ik ben het huiswerk vergeten

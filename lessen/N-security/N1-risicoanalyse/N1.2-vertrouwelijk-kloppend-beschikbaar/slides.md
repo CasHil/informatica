@@ -1,0 +1,325 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "N1.2 Vertrouwelijk, kloppend, beschikbaar"
+info: Informatica havo/vwo, keuzethema N Security, subdomein N1 Risicoanalyse.
+layout: cover
+transition: fade
+---
+
+# Wat weegt het zwaarst?
+
+Vertrouwelijk, kloppend, beschikbaar
+
+<!--
+Les N1.2. Vorige les: N1.1 (denken als een aanvaller). Volgende les: N1.3 (kwetsbaarheden in software).
+Klaarleggen: wisbordjes en stiften, werkblad N1.2 (één per leerling), exit-tickets.
+De drie eigenschappen kennen de leerlingen uit E2.1. Vandaag gaat het erom hoe zwaar elke eigenschap weegt, en wat een maatregel kost.
+-->
+
+---
+clicks: 1
+---
+
+# Cijfer 7 wordt stil een 4. Wat is geraakt?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Vertrouwelijkheid (geheim)', 'Integriteit (kloppend)', 'Beschikbaarheid (bereikbaar)']" :goed="1" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). CONTROLE 1, uit E2.1. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+De korte namen (geheim, kloppend, bereikbaar) staan nu bij de opties: ze worden de rest van de les gebruikt. Zeg dat hardop.
+Goed: B, integriteit: de gegevens kloppen niet meer. Wie A kiest, denkt dat "niemand merkt het" geheim betekent: vraag "Heeft iemand het cijfer gelezen of veranderd?"
+Wie C kiest: vraag "Kon je erbij?"
+Minder dan 80% goed: de drie woorden met korte uitleg op het bord (geheim, kloppend, bereikbaar), dan door.
+Overgang: "Allemaal belangrijk. Maar even belangrijk? Dat gaan we uitzoeken."
+-->
+
+---
+layout: statement
+build: lines
+clicks: 1
+---
+
+# Tien punten, vier systemen
+
+Verdeel per systeem 10 punten over geheim, kloppend en bereikbaar.
+
+<!--
+ONTDEKKEN (0:03 tot 0:08). Werkblad opdracht 0. Vier systemen: het dossier op de spoedeisende hulp, een weer-app, het saldo in een bank-app, het rooster op de schoolsite.
+Regel: per systeem precies 10 punten, in tweetallen, 4 minuten. Hoe meer punten, hoe zwaarder het weegt. Niet allemaal 3-3-4: kies.
+Zeg niets over goed of fout. Loop rond en luister naar de redenen: "als dit uitvalt, dan ...".
+-->
+
+---
+
+# Wat kreeg de meeste punten?
+
+<Punten />
+
+<!--
+ONTDEKKEN (0:08 tot 0:11). Bedien deze slide in het venster dat de klas ziet. Per systeem: "Wat kreeg de meeste punten?" Handen omhoog; ik voer met + en - de verdeling in die de klas het vaakst koos.
+Wat meestal opvalt: bij het dossier is het niet te kiezen (geheim én bereikbaar), bij de weer-app valt alles laag uit, bij het bank-saldo komt kloppend bovenaan. Er is geen goed antwoord; de reden telt.
+Vraag: "Waarom kreeg het weer niets bij geheim?" (Er staat niets geheims in.) "Waarom het saldo wel bij kloppend?" (Een verkeerd saldo is erger dan even niet kijken.)
+Ontdekking in één zin, door een leerling: "Het hangt van het systeem af wat het zwaarst weegt."
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Per eigenschap hoog, midden of laag kiezen, met reden
+- Bij een maatregel zeggen wat omhoog en omlaag gaat
+- De uitvaltijd uit een percentage berekenen
+
+</Stagger>
+
+<!--
+DOELEN (0:11 tot 0:12). Bewust na de ontdekking: de klas heeft zelf gezien dat de verdeling per systeem verschilt.
+Waarom dit ertoe doet: wie alles even zwaar neemt, geeft geld en moeite uit aan de verkeerde plek. En een maatregel die één eigenschap beschermt, kan een andere schaden.
+Dit sluit aan op N1.1: een aanvaller wil een activum; vandaag kijken we welke eigenschap van dat activum het zwaarst telt.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Het <Marker>belang</Marker> hangt af van de schade bij uitval
+
+Per eigenschap: hoog, midden of laag. Met een reden.
+
+<!--
+UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: het belang van een eigenschap. De vraag is steeds: wat gebeurt er als dit misgaat, en voor wie?
+Hardop: "Bij het weer: een verkeerde temperatuur, jammer, laag. Bij het dossier: een verkeerde bloedgroep kan iemand doden, hoog." Het belang is dus geen gevoel, maar een reden in één zin.
+Dit is een schatting van mensen, geen meting. Twee goede mensen kunnen verschillen; ze moeten het wel kunnen uitleggen.
+-->
+
+---
+clicks: 1
+---
+
+# Een brandmelder op school. Welke eigenschap weegt het zwaarst?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Geheim', 'Kloppend', 'Bereikbaar']" :goed="2" />
+
+<!--
+CONTROLE 2 (0:14 tot 0:15), doel 1. Wisbordjes tegelijk omhoog, dan klikken.
+Goed: C. Een melder die niet werkt als het brandt, is de ergste uitval. Er is niets geheims aan een alarm.
+Wie B kiest: "een vals alarm" is ook vervelend, maar niet erger dan geen alarm. Vraag: "Wat is erger: één keer te veel of één keer te weinig?"
+Wie A kiest: vraag "Wie zou er iets willen weten van een alarm?"
+Minder dan 80% goed: nog één geval, de weer-app van slide 4, en laat de reden zeggen.
+-->
+
+---
+clicks: 3
+---
+
+# Elke maatregel kost iets
+
+<Afweging
+  :stappen="[
+    { naam: 'Begin: iedereen op de afdeling mag erbij met een pasje', v: 2, i: 3, b: 5 },
+    { naam: 'Maatregel: inloggen met pas én sms-code', v: 4, i: 3, b: 3 },
+    { naam: 'Maatregel: alleen de eigen arts mag erbij', v: 5, i: 3, b: 1 },
+    { naam: 'Maatregel: bij nood mag iedereen erbij, alles wordt vastgelegd', v: 4, i: 4, b: 4 },
+  ]"
+/>
+
+<!--
+UITLEG stap 2 (0:15 tot 0:19). Eén nieuw idee: een afweging. Het dossier op de spoedeisende hulp. Alle niveaus zijn een schatting om de afweging te laten zien, geen meting.
+Eerst voorspellen bij elke klik: "Wat gaat omhoog? Wat gaat omlaag?" Dan klikken.
+Klik 1: sms-code. Geheim omhoog. Bereikbaar omlaag: een arts met een bewusteloze patiënt heeft zijn telefoon niet bij de hand of geen bereik.
+Klik 2: alleen de eigen arts. Geheim nog hoger, maar bereikbaar bijna weg: de dienstdoende arts mag er niet bij. Zeg: "Veilig is niet hetzelfde als goed."
+Klik 3: noodtoegang met logboek. Iedereen mag er bij nood bij, maar alles wordt vastgelegd en achteraf bekeken. Geheim iets lager dan de strengste stand, bereikbaar weer hoog, en kloppend omhoog doordat je kunt zien wie iets deed.
+Zeg: een afweging los je niet altijd op door één eigenschap te kiezen; soms voeg je een tweede maatregel toe. Dat heet hier de afweging; N2 komt terug op maatregelen.
+-->
+
+---
+clicks: 1
+---
+
+# Bewaker bij het archief: wat gaat omhoog en omlaag?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Geheim omhoog, bereikbaar omlaag', 'Kloppend omhoog, geheim omlaag', 'Alles gaat omhoog', 'Bereikbaar omhoog, geheim omlaag']" :goed="0" />
+
+<!--
+CONTROLE 3 (0:19 tot 0:20), doel 2. Wisbordjes tegelijk omhoog, dan klikken.
+Goed: A. Alleen wie de bewaker toelaat komt erbij: geheim omhoog. Maar ook de leraar die even iets nodig heeft, moet wachten: bereikbaar omlaag.
+Wie C kiest, denkt dat een maatregel gratis is: terug naar slide 8.
+Wie B of D draait de eigenschappen om: vraag per eigenschap "Wie kan er nu wel of niet bij?"
+Minder dan 80% goed: nog één maatregel op het bord (een tweede kopie van de bestanden op een andere plek) en laat per eigenschap zeggen of het omhoog of omlaag gaat.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Beschikbaarheid meet je in <Marker>procenten</Marker>
+
+99% klinkt als bijna altijd. Hoeveel uur is dat per jaar?
+
+<!--
+UITLEG stap 3 (0:20 tot 0:22). Eén nieuw idee: een beschikbaarheidspercentage is een afspraak over de tijd dat het systeem werkt. Het resterende deel is de uitvaltijd.
+Eerst laten schatten: "Een jaar heeft 8760 uur. Hoeveel uur mag een dienst die 99% beschikbaar is uit de lucht zijn?" Schrijf drie schattingen op het bord, nog niet verbeteren.
+Dit gaat over de eigenschap bereikbaar, maar het idee (een eis meetbaar maken) geldt voor elke eis.
+-->
+
+---
+clicks: 3
+---
+
+# Voorspel: hoeveel uitval per jaar?
+
+<Voorspel :breed="200" :rijen="[
+  { code: '99 %', uit: '87,6', bij: 'uur: ruim 3,5 dag stil' },
+  { code: '99,9 %', uit: '8,76', bij: 'uur: ongeveer een werkdag' },
+  { code: '99,99 %', uit: '52,6', bij: 'minuten: minder dan een uur' },
+]" />
+
+<!--
+UITLEG stap 3, vervolg (0:22 tot 0:24). Per rij eerst iedereen op het wisbordje: hoeveel uur? Dan klikken.
+Rekenen: een jaar heeft 365 × 24 = 8760 uur. Bij 99% valt 1% uit: 8760 × 0,01 = 87,6 uur. Bij 99,9%: 0,1%, dus 8,76 uur. Bij 99,99%: 0,01%, dus 0,876 uur, ongeveer 52,6 minuten.
+Zeg: "Elke extra negen maakt de uitval tien keer kleiner. Dat kost ook tien keer meer moeite en geld." Dat is weer een afweging.
+Wie de uitkomsten ver ernaast schat, denkt dat 99% bijna 100% is: ja, maar 1% van een jaar is nog steeds ruim drie dagen.
+-->
+
+---
+class: code-compact
+clicks: 1
+---
+
+# Dezelfde som in Python
+
+```python
+def uitval_in_uren(percentage):
+    uren_per_jaar = 365 * 24
+    return uren_per_jaar * (100 - percentage) / 100
+
+print(round(uitval_in_uren(99), 2))
+print(round(uitval_in_uren(99.9), 2))
+```
+
+<div v-click class="les-bijschrift" style="font-size: 26px; color: var(--c-ink)">
+
+Uitvoer: <b>87.6</b> en <b>8.76</b>
+
+</div>
+
+<!--
+UITLEG stap 3, vervolg (0:24 tot 0:25). Drie ideeën van eerder: een functie met een parameter en return (D1.11), rekenen met haakjes (D1.4), round() om afrondfouten te verbergen (decimale getallen hebben soms een staartje; zonder round staat er 8.759999999999502).
+Laat eerst voorspellen wat er verschijnt, dan klikken. De uitvoer gebruikt een punt als decimaalteken: dat is Python, geen fout.
+-->
+
+---
+clicks: 1
+---
+
+# Dienst belooft 99,9%: hoeveel uur uit de lucht?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['0,9 uur', '8,8 uur', '87,6 uur', '876 uur']" :goed="1" />
+
+<!--
+CONTROLE 4 (0:25 tot 0:26), doel 3. Wisbordjes tegelijk omhoog, dan klikken.
+Goed: B (8,76 uur). Wie A kiest, rekent 0,1% van 8,76 uur in plaats van van 8760 uur. Wie C kiest, neemt 1% in plaats van 0,1%. Wie D vergeet het percentage helemaal: 10% van het jaar.
+Minder dan 80% goed: samen de rij op het bord: 100 min 99,9 is 0,1; 0,1% van 8760 is 8,76.
+-->
+
+---
+clicks: 3
+---
+
+# Voordoen: een digitale toets op school
+
+<Voorspel :breed="260" :rijen="[
+  { code: 'Geheim', uit: 'hoog', bij: 'Vragen mogen niet vooraf uitlekken' },
+  { code: 'Kloppend', uit: 'midden', bij: 'Antwoorden worden na elke vraag bewaard' },
+  { code: 'Bereikbaar', uit: 'hoog', bij: 'Tijdens de toets: uitval is opnieuw doen' },
+]" />
+
+<!--
+VOORDOEN (0:26 tot 0:30), hardop denken. Eerst de drie eigenschappen, dan de afweging. Eén klik per eigenschap.
+Klik 1: "Eerst geheim. Als de vragen vooraf uitlekken, is de toets niets meer waard. Hoog."
+Klik 2: "Dan kloppend. Wat als een antwoord verloren gaat of wordt veranderd? Het systeem bewaart na elke vraag, dus een verloren antwoord is zeldzaam. Midden."
+Klik 3: "Bereikbaar. Alleen tijdens het uur van de toets, maar dan is uitval een ramp: iedereen moet opnieuw. Dus hoog, maar alleen in dat uur."
+Dan de afweging, zonder klik, uit mijn hoofd: "Een maatregel: de toets alleen vanaf het schoolnetwerk. Dat verhoogt geheim, want niemand kan thuis meekijken. Het verlaagt bereikbaar: valt het schoolnetwerk uit, dan kan niemand toetsen. Mijn oplossing: antwoorden lokaal bewaren, dan kan de toets doorgaan."
+Laat vanaf klik 2 de klas het niveau eerst zeggen.
+-->
+
+---
+clicks: 1
+---
+
+# Kies een maatregel voor het dossier van de huisarts
+
+Schrijf op: de maatregel, wat omhoog gaat en wat omlaag kan.
+
+<div v-click class="les-bijschrift" style="font-size: 26px; color: var(--c-ink)">
+
+Hou je bordje omhoog. Ik loop langs.
+
+</div>
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:35), doel 2. Werkblad opdracht 1.
+Ik doe: de eerste rij van de tabel (versleutelen: geheim omhoog, bereikbaar omlaag als de sleutel kwijt is). Wij doen: de tweede (een back-up op een andere plek). Jij doet: op het wisbordje je eigen maatregel voor het huisartsdossier met wat omhoog gaat en wat omlaag kan (2 minuten).
+Klik: bordjes omhoog, ik loop langs en kies twee goede en één fout voorbeeld uit.
+Goed: versleutelen (geheim omhoog, bereikbaar omlaag bij kwijte sleutel); een back-up (bereikbaar en kloppend omhoog, geheim kan omlaag omdat er een kopie bij is); dubbele inlog (geheim omhoog, bereikbaar omlaag); streng wachtwoordbeleid (geheim omhoog, gemak omlaag).
+Fout: een maatregel zonder prijs ("een goed wachtwoord"): vraag "Wat kost het?". Of de eigenschap omdraaien.
+Minder dan 80% goed: opdracht 1b (ingevulde afwegingen) samen doen voor het zelfstandig werken.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Havo: opdracht 2 en 3
+- Vwo: opdracht 2, 3 en 7
+- Vond je 1 lastig? Begin met 1b
+
+<Timer :minuten="11" />
+
+<!--
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Alleen starten als controle 3 en 5 goed gingen; anders eerst opdracht 1b klassikaal.
+Havo: opdracht 2 (maatregelen en afwegingen, 5 minuten) en 3 (uitvaltijd uitrekenen, 6 minuten). Vwo: opdracht 2 (4 minuten), 3 (4 minuten) en 7 (twee onderdelen na elkaar, 3 minuten).
+Opdracht 4, 5 en 6 hebben een computer nodig of zijn extra: huiswerk. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Webagenda huisarts: hoog, midden of laag, met reden
+2. Alles met één sleutel versleuteld: wat omhoog, wat omlaag?
+3. 99,99%: hoeveel minuten uit de lucht per jaar?
+
+<!--
+EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+1: geheim hoog (medische gegevens), kloppend hoog (verkeerde medicijnen), bereikbaar midden of hoog: reden telt (doel 1). 2: geheim omhoog; bereikbaar omlaag want sleutel kwijt is alles kwijt (doel 2). 3: ongeveer 53 minuten (52,6) (doel 3).
+Ik sorteer de briefjes na de les op vraag 2: wie "alles omhoog" zegt, krijgt aan het begin van N1.3 één voorbeeld van mij op het bord.
+-->
+
+---
+layout: end
+---
+
+# Hoe komt een zwakke plek in een programma?
+
+Volgende les: kwetsbaarheden in software
+
+<!--
+AFSLUITING (0:49 tot 0:50). Vooruitblik N1.3. Vandaag zagen we wat er op het spel staat. Volgende les kijken we naar een van de meest voorkomende oorzaken: een programma dat iets invoert vertrouwt dat het niet had mogen vertrouwen. Dat doen we met kleine Python-voorbeelden op je eigen computer.
+-->

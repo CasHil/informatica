@@ -197,14 +197,18 @@ Hier komen de vaardigheden van domein A samen: **A1** ontwerpen en ontwikkelen, 
 
 | Code | Les | Eindtermen | Niveau |
 | --- | --- | --- | --- |
-| P.1 | Een kans zien: voor wie maak je wat? | A1, A6 | hv |
-| P.2 | Eisen opstellen | A1 | hv |
-| P.3 | Ontwerpen voor je bouwt | A1 | hv |
-| P.4 | Samenwerken: taken, planning en versiebeheer | A3, A5 | hv |
-| P.5 tot P.9 | Bouwen in rondes, met een tussentijdse demo | A1, A3, D1, D2 | hv |
-| P.10 | Testen met echte gebruikers | A1, F1 | hv |
-| P.11 | Presenteren en opleveren | A1, A3 | hv |
-| P.12 | Terugkijken: wat heb je gemaakt en wat doet het met mensen? | A4, A2 | hv (vwo: ethisch dilemma en wetenschappelijke context) |
+| P.1 | [Een kans zien: voor wie maak je wat?](lessen/P-eindproject/P-eindproject/P.1-een-kans-zien/lesplan.md) | A1, A6 | hv |
+| P.2 | [Eisen opstellen](lessen/P-eindproject/P-eindproject/P.2-eisen-opstellen/lesplan.md) | A1 | hv |
+| P.3 | [Ontwerpen voor je bouwt](lessen/P-eindproject/P-eindproject/P.3-ontwerpen-voor-je-bouwt/lesplan.md) | A1 | hv |
+| P.4 | [Samenwerken: taken, planning en versiebeheer](lessen/P-eindproject/P-eindproject/P.4-samenwerken-taken-en-versies/lesplan.md) | A3, A5 | hv |
+| P.5 | [Bouwronde 1: de kern](lessen/P-eindproject/P-eindproject/P.5-bouwronde-1-de-kern/lesplan.md) | A1, A3, D1, D2 | hv |
+| P.6 | [Bouwronde 2: verder bouwen en testen](lessen/P-eindproject/P-eindproject/P.6-bouwronde-2-verder-bouwen-en-testen/lesplan.md) | A1, A3, D1, D2 | hv |
+| P.7 | [Tussentijdse demo en feedback](lessen/P-eindproject/P-eindproject/P.7-demo-en-feedback/lesplan.md) | A1, A3, D1, D2 | hv |
+| P.8 | [Bouwronde 3: verwerken wat de demo opleverde](lessen/P-eindproject/P-eindproject/P.8-bouwronde-3-verwerken/lesplan.md) | A1, A3, D1, D2 | hv |
+| P.9 | [Bouwronde 4: afmaken en opruimen](lessen/P-eindproject/P-eindproject/P.9-afmaken-en-opruimen/lesplan.md) | A1, A3, D1, D2 | hv |
+| P.10 | [Testen met echte gebruikers](lessen/P-eindproject/P-eindproject/P.10-testen-met-echte-gebruikers/lesplan.md) | A1, F1 | hv |
+| P.11 | [Presenteren en opleveren](lessen/P-eindproject/P-eindproject/P.11-presenteren-en-opleveren/lesplan.md) | A1, A3 | hv |
+| P.12 | [Terugkijken: wat heb je gemaakt en wat doet het met mensen?](lessen/P-eindproject/P-eindproject/P.12-terugkijken/lesplan.md) | A4, A2 | hv (vwo: ethisch dilemma en wetenschappelijke context) |
 
 ## Keuzethema's
 
@@ -218,18 +222,18 @@ Eindtermen: **G1 Complexiteit van algoritmen** (havo: complexiteit van gegeven a
 
 | Code | Les | Niveau |
 | --- | --- | --- |
-| G1.1 | Hoe hard groeit het werk? | hv |
-| G1.2 | Algoritmen vergelijken op groei | hv |
-| G1.3 | Het handelsreizigersprobleem | hv |
-| G1.4 | Meer moeilijke problemen: rugzak, roosters, kleuren | hv |
-| G1.5 | Goed genoeg: heuristieken | hv |
-| G2.1 | Wat is rekenen? De Turingmachine | hv |
-| G2.2 | Een Turingmachine programmeren | hv |
-| G2.3 | Het stopprobleem: wat geen computer kan | hv |
-| G2.4 | Practicum: een moeilijk probleem aanpakken | hv |
-| G2.5 | Eindopdracht: is dit probleem haalbaar? | hv |
-| G1.6 | P en NP: makkelijk te controleren, moeilijk te vinden | v |
-| G3.1 | Logica: eigenschappen van een programma in formules | v |
+| G1.1 | [Hoe hard groeit het werk?](lessen/G-algoritmiek/G1-complexiteit/G1.1-hoe-hard-groeit-het-werk/lesplan.md) | hv |
+| G1.2 | [Algoritmen vergelijken op groei](lessen/G-algoritmiek/G1-complexiteit/G1.2-algoritmen-vergelijken-op-groei/lesplan.md) | hv |
+| G1.3 | [Het handelsreizigersprobleem](lessen/G-algoritmiek/G1-complexiteit/G1.3-het-handelsreizigersprobleem/lesplan.md) | hv |
+| G1.4 | [Meer moeilijke problemen: rugzak, roosters, kleuren](lessen/G-algoritmiek/G1-complexiteit/G1.4-rugzak-roosters-kleuren/lesplan.md) | hv |
+| G1.5 | [Goed genoeg: heuristieken](lessen/G-algoritmiek/G1-complexiteit/G1.5-goed-genoeg-heuristieken/lesplan.md) | hv |
+| G2.1 | [Wat is rekenen? De Turingmachine](lessen/G-algoritmiek/G2-berekenbaarheid/G2.1-wat-is-rekenen-turingmachine/lesplan.md) | hv |
+| G2.2 | [Een Turingmachine programmeren](lessen/G-algoritmiek/G2-berekenbaarheid/G2.2-een-turingmachine-programmeren/lesplan.md) | hv |
+| G2.3 | [Het stopprobleem: wat geen computer kan](lessen/G-algoritmiek/G2-berekenbaarheid/G2.3-het-stopprobleem/lesplan.md) | hv |
+| G2.4 | [Practicum: een moeilijk probleem aanpakken](lessen/G-algoritmiek/G2-berekenbaarheid/G2.4-practicum-moeilijk-probleem/lesplan.md) | hv |
+| G2.5 | [Eindopdracht: is dit probleem haalbaar?](lessen/G-algoritmiek/G2-berekenbaarheid/G2.5-eindopdracht-haalbaar/lesplan.md) | hv |
+| G1.6 | [P en NP: makkelijk te controleren, moeilijk te vinden](lessen/G-algoritmiek/G1-complexiteit/G1.6-p-en-np/lesplan.md) | v |
+| G3.1 | [Logica: eigenschappen van een programma in formules](lessen/G-algoritmiek/G3-logica/G3.1-logica-eigenschappen-in-formules/lesplan.md) | v |
 
 #### H: Databases
 
@@ -237,18 +241,18 @@ Eindtermen: **H1 Informatiemodellering** (een informatiemodel opstellen voor een
 
 | Code | Les | Niveau |
 | --- | --- | --- |
-| H1.1 | Van verhaal naar model: entiteiten en verbanden | hv |
-| H1.2 | Een ER-diagram tekenen | hv |
-| H1.3 | Van model naar tabellen | hv |
-| H1.4 | Dubbele gegevens voorkomen: normaliseren | hv |
-| H1.5 | Een database bouwen met SQL | hv |
-| H1.6 | Regels bewaken: sleutels en beperkingen | hv |
-| H2.1 | Niet alles is een tabel: documenten en grafen | hv |
-| H2.2 | Welk paradigma past bij welke toepassing? | hv |
-| H2.3 | Practicum: een database voor een echte situatie | hv |
-| H2.4 | Eindopdracht: model, database en verantwoording | hv |
-| H3.1 | Linked data: gegevens die naar elkaar wijzen | v |
-| H3.2 | Bronnen combineren met SPARQL | v |
+| H1.1 | [Van verhaal naar model: entiteiten en verbanden](lessen/H-databases/H1-informatiemodellering/H1.1-van-verhaal-naar-model/lesplan.md) | hv |
+| H1.2 | [Een ER-diagram tekenen](lessen/H-databases/H1-informatiemodellering/H1.2-een-er-diagram-tekenen/lesplan.md) | hv |
+| H1.3 | [Van model naar tabellen](lessen/H-databases/H1-informatiemodellering/H1.3-van-model-naar-tabellen/lesplan.md) | hv |
+| H1.4 | [Dubbele gegevens voorkomen: normaliseren](lessen/H-databases/H1-informatiemodellering/H1.4-dubbele-gegevens-voorkomen/lesplan.md) | hv |
+| H1.5 | [Een database bouwen met SQL](lessen/H-databases/H1-informatiemodellering/H1.5-een-database-bouwen-met-sql/lesplan.md) | hv |
+| H1.6 | [Regels bewaken: sleutels en beperkingen](lessen/H-databases/H1-informatiemodellering/H1.6-regels-bewaken-sleutels-en-beperkingen/lesplan.md) | hv |
+| H2.1 | [Niet alles is een tabel: documenten en grafen](lessen/H-databases/H2-paradigmas/H2.1-niet-alles-is-een-tabel/lesplan.md) | hv |
+| H2.2 | [Welk paradigma past bij welke toepassing?](lessen/H-databases/H2-paradigmas/H2.2-welk-paradigma-past-waarbij/lesplan.md) | hv |
+| H2.3 | [Practicum: een database voor een echte situatie](lessen/H-databases/H2-paradigmas/H2.3-practicum-database-voor-echte-situatie/lesplan.md) | hv |
+| H2.4 | [Eindopdracht: model, database en verantwoording](lessen/H-databases/H2-paradigmas/H2.4-eindopdracht-model-database-verantwoording/lesplan.md) | hv |
+| H3.1 | [Linked data: gegevens die naar elkaar wijzen](lessen/H-databases/H3-linked-data/H3.1-gegevens-die-naar-elkaar-wijzen/lesplan.md) | v |
+| H3.2 | [Bronnen combineren met SPARQL](lessen/H-databases/H3-linked-data/H3.2-bronnen-combineren-met-sparql/lesplan.md) | v |
 
 #### I: Cognitive computing
 
@@ -256,18 +260,18 @@ Eindtermen: **I1 Intelligent gedrag** (de processen beschrijven die nodig zijn v
 
 | Code | Les | Niveau |
 | --- | --- | --- |
-| I1.1 | Wat noemen we intelligent? | hv |
-| I1.2 | Waarnemen, leren, redeneren, handelen | hv |
-| I2.1 | Regels schrijven of laten leren | hv |
-| I2.2 | Leren van voorbeelden: een lijn door punten | hv |
-| I2.3 | Een neuraal netwerk van binnen | hv |
-| I2.4 | Trainen, testen en waarom het misgaat | hv |
-| I2.5 | Taalmodellen: het volgende woord voorspellen | hv |
-| I2.6 | Past dit probleem bij AI? Vooroordelen en grenzen | hv |
-| I3.1 | Practicum: een eigen model trainen | hv |
-| I3.2 | Eindopdracht: een toepassing bouwen en beoordelen | hv |
-| I2.7 | Leren door belonen | v |
-| I3.3 | Onder de motorkap: gradiënten volgen | v |
+| I1.1 | [Wat noemen we intelligent?](lessen/I-cognitive-computing/I1-intelligentie/I1.1-wat-noemen-we-intelligent/lesplan.md) | hv |
+| I1.2 | [Waarnemen, leren, redeneren, handelen](lessen/I-cognitive-computing/I1-intelligentie/I1.2-waarnemen-leren-redeneren-handelen/lesplan.md) | hv |
+| I2.1 | [Regels schrijven of laten leren](lessen/I-cognitive-computing/I2-machine-learning/I2.1-regels-schrijven-of-laten-leren/lesplan.md) | hv |
+| I2.2 | [Leren van voorbeelden: een lijn door punten](lessen/I-cognitive-computing/I2-machine-learning/I2.2-leren-van-voorbeelden/lesplan.md) | hv |
+| I2.3 | [Een neuraal netwerk van binnen](lessen/I-cognitive-computing/I2-machine-learning/I2.3-neuraal-netwerk/lesplan.md) | hv |
+| I2.4 | [Trainen, testen en waarom het misgaat](lessen/I-cognitive-computing/I2-machine-learning/I2.4-trainen-en-testen/lesplan.md) | hv |
+| I2.5 | [Taalmodellen: het volgende woord voorspellen](lessen/I-cognitive-computing/I2-machine-learning/I2.5-taalmodellen-het-volgende-woord/lesplan.md) | hv |
+| I2.6 | [Past dit probleem bij AI? Vooroordelen en grenzen](lessen/I-cognitive-computing/I2-machine-learning/I2.6-past-dit-bij-ai/lesplan.md) | hv |
+| I3.1 | [Practicum: een eigen model trainen](lessen/I-cognitive-computing/I3-toepassen/I3.1-practicum-eigen-model-trainen/lesplan.md) | hv |
+| I3.2 | [Eindopdracht: een toepassing bouwen en beoordelen](lessen/I-cognitive-computing/I3-toepassen/I3.2-eindopdracht-toepassing-bouwen-en-beoordelen/lesplan.md) | hv |
+| I2.7 | [Leren door belonen](lessen/I-cognitive-computing/I2-machine-learning/I2.7-leren-door-belonen/lesplan.md) | v |
+| I3.3 | [Onder de motorkap: gradiënten volgen](lessen/I-cognitive-computing/I3-toepassen/I3.3-gradienten-volgen/lesplan.md) | v |
 
 #### J: Programmeerparadigma's
 
@@ -275,18 +279,18 @@ Eindtermen: **J1 Alternatief paradigma** (van minstens één extra paradigma de 
 
 | Code | Les | Niveau |
 | --- | --- | --- |
-| J1.1 | Meer dan één manier van denken | hv |
-| J1.2 | Functioneel: functies zonder bijwerkingen | hv |
-| J1.3 | Functies als waarde: map, filter, reduce | hv |
-| J1.4 | Recursie in plaats van lussen | hv |
-| J1.5 | Objectgeoriënteerd: gegevens en gedrag samen | hv |
-| J1.6 | Overerving en polymorfie | hv |
-| J1.7 | Eén probleem, drie paradigma's | hv |
-| J2.1 | Welk paradigma past bij welk probleem? | hv |
-| J2.2 | Practicum: een programma in een nieuw paradigma | hv |
-| J2.3 | Eindopdracht: bouwen en de keuze verantwoorden | hv |
-| J1.8 | Logisch programmeren: feiten en regels | v |
-| J1.9 | Hogere-ordefuncties en luie evaluatie | v |
+| J1.1 | [Meer dan één manier van denken](lessen/J-programmeerparadigmas/J1-paradigmas/J1.1-meer-dan-een-manier-van-denken/lesplan.md) | hv |
+| J1.2 | [Functioneel: functies zonder bijwerkingen](lessen/J-programmeerparadigmas/J1-paradigmas/J1.2-functioneel-zonder-bijwerkingen/lesplan.md) | hv |
+| J1.3 | [Functies als waarde: map, filter, reduce](lessen/J-programmeerparadigmas/J1-paradigmas/J1.3-map-filter-reduce/lesplan.md) | hv |
+| J1.4 | [Recursie in plaats van lussen](lessen/J-programmeerparadigmas/J1-paradigmas/J1.4-recursie-in-plaats-van-lussen/lesplan.md) | hv |
+| J1.5 | [Objectgeoriënteerd: gegevens en gedrag samen](lessen/J-programmeerparadigmas/J1-paradigmas/J1.5-objecten-gegevens-en-gedrag/lesplan.md) | hv |
+| J1.6 | [Overerving en polymorfie](lessen/J-programmeerparadigmas/J1-paradigmas/J1.6-overerving-en-polymorfie/lesplan.md) | hv |
+| J1.7 | [Eén probleem, drie paradigma's](lessen/J-programmeerparadigmas/J1-paradigmas/J1.7-een-probleem-drie-paradigmas/lesplan.md) | hv |
+| J2.1 | [Welk paradigma past bij welk probleem?](lessen/J-programmeerparadigmas/J2-paradigma-kiezen/J2.1-welk-paradigma-past-bij-welk-probleem/lesplan.md) | hv |
+| J2.2 | [Practicum: een programma in een nieuw paradigma](lessen/J-programmeerparadigmas/J2-paradigma-kiezen/J2.2-practicum-nieuw-paradigma/lesplan.md) | hv |
+| J2.3 | [Eindopdracht: bouwen en de keuze verantwoorden](lessen/J-programmeerparadigmas/J2-paradigma-kiezen/J2.3-eindopdracht-bouwen-en-verantwoorden/lesplan.md) | hv |
+| J1.8 | [Logisch programmeren: feiten en regels](lessen/J-programmeerparadigmas/J1-paradigmas/J1.8-logisch-programmeren/lesplan.md) | v |
+| J1.9 | [Hogere-ordefuncties en luie evaluatie](lessen/J-programmeerparadigmas/J1-paradigmas/J1.9-hogere-ordefuncties-en-luie-evaluatie/lesplan.md) | v |
 
 #### K: Computerarchitectuur
 
@@ -294,18 +298,18 @@ Eindtermen: **K1 Booleaanse algebra** (rekenen met formules), **K2 Digitale scha
 
 | Code | Les | Niveau |
 | --- | --- | --- |
-| K1.1 | Waar of onwaar: rekenen met AND, OR en NOT | hv |
-| K1.2 | Waarheidstabellen en formules vereenvoudigen | hv |
-| K2.1 | Van formule naar poort | hv |
-| K2.2 | Optellen met poorten | hv |
-| K2.3 | Onthouden met poorten: de flipflop | hv |
-| K2.4 | Van optelsom tot rekeneenheid | hv |
-| K3.1 | De instructieset: wat een processor kan | hv |
-| K3.2 | Programmeren in machinetaal | hv |
-| K4.1 | Van telefoon tot supercomputer: waarom chips verschillen | hv |
-| K4.2 | Eindopdracht: een schakeling of een machinetaalprogramma | hv |
-| K3.3 | Sprongen, lussen en het geheugen in machinetaal | v |
-| K4.3 | Sneller dan één instructie tegelijk | v |
+| K1.1 | [Waar of onwaar: rekenen met AND, OR en NOT](lessen/K-computerarchitectuur/K1-logica/K1.1-waar-of-onwaar/lesplan.md) | hv |
+| K1.2 | [Waarheidstabellen en formules vereenvoudigen](lessen/K-computerarchitectuur/K1-logica/K1.2-tabellen-en-vereenvoudigen/lesplan.md) | hv |
+| K2.1 | [Van formule naar poort](lessen/K-computerarchitectuur/K2-schakelingen/K2.1-van-formule-naar-poort/lesplan.md) | hv |
+| K2.2 | [Optellen met poorten](lessen/K-computerarchitectuur/K2-schakelingen/K2.2-optellen-met-poorten/lesplan.md) | hv |
+| K2.3 | [Onthouden met poorten: de flipflop](lessen/K-computerarchitectuur/K2-schakelingen/K2.3-onthouden-met-poorten/lesplan.md) | hv |
+| K2.4 | [Van optelsom tot rekeneenheid](lessen/K-computerarchitectuur/K2-schakelingen/K2.4-van-optelsom-tot-rekeneenheid/lesplan.md) | hv |
+| K3.1 | [De instructieset: wat een processor kan](lessen/K-computerarchitectuur/K3-machinetaal/K3.1-de-instructieset/lesplan.md) | hv |
+| K3.2 | [Programmeren in machinetaal](lessen/K-computerarchitectuur/K3-machinetaal/K3.2-programmeren-in-machinetaal/lesplan.md) | hv |
+| K4.1 | [Van telefoon tot supercomputer: waarom chips verschillen](lessen/K-computerarchitectuur/K4-processoren/K4.1-waarom-chips-verschillen/lesplan.md) | hv |
+| K4.2 | [Eindopdracht: een schakeling of een machinetaalprogramma](lessen/K-computerarchitectuur/K4-processoren/K4.2-eindopdracht-schakeling-of-machinetaal/lesplan.md) | hv |
+| K3.3 | [Sprongen, lussen en het geheugen in machinetaal](lessen/K-computerarchitectuur/K3-machinetaal/K3.3-sprongen-lussen-en-geheugen/lesplan.md) | v |
+| K4.3 | [Sneller dan één instructie tegelijk](lessen/K-computerarchitectuur/K4-processoren/K4.3-sneller-dan-een-instructie/lesplan.md) | v |
 
 #### L: Netwerken
 
@@ -313,18 +317,18 @@ Eindtermen: **L1 Netwerkcommunicatie** (beschrijven en analyseren hoe netwerkcom
 
 | Code | Les | Niveau |
 | --- | --- | --- |
-| L1.1 | Afspraken om te kunnen praten: protocollen | hv |
-| L1.2 | Lagen: van kabel tot app | hv |
-| L1.3 | Betrouwbaar over een onbetrouwbaar net | hv |
-| L1.4 | Wat gebeurt er als het druk wordt? | hv |
-| L2.1 | Adressen en routes | hv |
-| L2.2 | Namen zoeken: DNS | hv |
-| L3.1 | Client-server, peer-to-peer en de cloud | hv |
-| L4.1 | Afluisteren, vervalsen en platleggen | hv |
-| L4.2 | Verdedigen: TLS, firewalls en VPN | hv |
-| L4.3 | Eindopdracht: een netwerk ontwerpen en beveiligen | hv |
-| L1.5 | Practicum: je eigen protocol | v |
-| L3.2 | Het eens worden zonder baas | v |
+| L1.1 | [Afspraken om te kunnen praten: protocollen](lessen/L-netwerken/L1-protocollen/L1.1-afspraken-om-te-kunnen-praten/lesplan.md) | hv |
+| L1.2 | [Lagen: van kabel tot app](lessen/L-netwerken/L1-protocollen/L1.2-lagen-van-kabel-tot-app/lesplan.md) | hv |
+| L1.3 | [Betrouwbaar over een onbetrouwbaar net](lessen/L-netwerken/L1-protocollen/L1.3-betrouwbaar-over-een-onbetrouwbaar-net/lesplan.md) | hv |
+| L1.4 | [Wat gebeurt er als het druk wordt?](lessen/L-netwerken/L1-protocollen/L1.4-druk-op-het-net/lesplan.md) | hv |
+| L2.1 | [Adressen en routes](lessen/L-netwerken/L2-adressering/L2.1-adressen-en-routes/lesplan.md) | hv |
+| L2.2 | [Namen zoeken: DNS](lessen/L-netwerken/L2-adressering/L2.2-namen-zoeken-dns/lesplan.md) | hv |
+| L3.1 | [Client-server, peer-to-peer en de cloud](lessen/L-netwerken/L3-architecturen/L3.1-client-server-peer-to-peer-cloud/lesplan.md) | hv |
+| L4.1 | [Afluisteren, vervalsen en platleggen](lessen/L-netwerken/L4-netwerkbeveiliging/L4.1-afluisteren-vervalsen-platleggen/lesplan.md) | hv |
+| L4.2 | [Verdedigen: TLS, firewalls en VPN](lessen/L-netwerken/L4-netwerkbeveiliging/L4.2-verdedigen-tls-firewall-vpn/lesplan.md) | hv |
+| L4.3 | [Eindopdracht: een netwerk ontwerpen en beveiligen](lessen/L-netwerken/L4-netwerkbeveiliging/L4.3-eindopdracht-netwerk-ontwerpen-beveiligen/lesplan.md) | hv |
+| L1.5 | [Practicum: je eigen protocol](lessen/L-netwerken/L1-protocollen/L1.5-practicum-je-eigen-protocol/lesplan.md) | v |
+| L3.2 | [Het eens worden zonder baas](lessen/L-netwerken/L3-architecturen/L3.2-het-eens-worden-zonder-baas/lesplan.md) | v |
 
 #### M: Physical computing
 
@@ -332,16 +336,18 @@ Eindtermen: **M1 Sensoren en actuatoren** (herkennen en functioneel beschrijven)
 
 | Code | Les | Niveau |
 | --- | --- | --- |
-| M1.1 | Een computer die voelt en beweegt | hv |
-| M1.2 | Sensoren: van de wereld naar een getal | hv |
-| M1.3 | Actuatoren: van een getal naar de wereld | hv |
-| M1.4 | Meten is niet weten: ruis en ijken | hv |
-| M2.1 | Een proces als toestandsdiagram | hv |
-| M2.2 | Meten, beslissen, bijsturen: de regelkring | hv |
-| M2.3 | Op tijd reageren | hv |
-| M2.4 tot M2.6 | Practicum en eindopdracht: een systeem dat een proces bestuurt | hv |
-| M2.7 | Soepel regelen | v |
-| M2.8 | Meer dingen tegelijk doen | v |
+| M1.1 | [Een computer die voelt en beweegt](lessen/M-physical-computing/M1-sensoren-actuatoren/M1.1-een-computer-die-voelt-en-beweegt/lesplan.md) | hv |
+| M1.2 | [Sensoren: van de wereld naar een getal](lessen/M-physical-computing/M1-sensoren-actuatoren/M1.2-sensoren-van-wereld-naar-getal/lesplan.md) | hv |
+| M1.3 | [Actuatoren: van een getal naar de wereld](lessen/M-physical-computing/M1-sensoren-actuatoren/M1.3-actuatoren-van-getal-naar-wereld/lesplan.md) | hv |
+| M1.4 | [Meten is niet weten: ruis en ijken](lessen/M-physical-computing/M1-sensoren-actuatoren/M1.4-meten-is-niet-weten/lesplan.md) | hv |
+| M2.1 | [Een proces als toestandsdiagram](lessen/M-physical-computing/M2-besturen/M2.1-een-proces-als-toestandsdiagram/lesplan.md) | hv |
+| M2.2 | [Meten, beslissen, bijsturen: de regelkring](lessen/M-physical-computing/M2-besturen/M2.2-de-regelkring/lesplan.md) | hv |
+| M2.3 | [Op tijd reageren](lessen/M-physical-computing/M2-besturen/M2.3-op-tijd-reageren/lesplan.md) | hv |
+| M2.4 | [Practicum: het proces modelleren en de opstelling bouwen](lessen/M-physical-computing/M2-besturen/M2.4-model-en-opstelling/lesplan.md) | hv |
+| M2.5 | [Practicum: de besturing programmeren en testen](lessen/M-physical-computing/M2-besturen/M2.5-besturing-programmeren-en-testen/lesplan.md) | hv |
+| M2.6 | [Eindopdracht: een systeem dat een proces bestuurt](lessen/M-physical-computing/M2-besturen/M2.6-eindopdracht-systeem-bestuurt-proces/lesplan.md) | hv |
+| M2.7 | [Soepel regelen](lessen/M-physical-computing/M2-besturen/M2.7-soepel-regelen/lesplan.md) | v |
+| M2.8 | [Meer dingen tegelijk doen](lessen/M-physical-computing/M2-besturen/M2.8-meer-dingen-tegelijk-doen/lesplan.md) | v |
 
 #### N: Security
 
@@ -349,18 +355,18 @@ Eindtermen: **N1 Risicoanalyse** (risico's, bedreigingen en kwetsbaarheden analy
 
 | Code | Les | Niveau |
 | --- | --- | --- |
-| N1.1 | Denken als een aanvaller | hv |
-| N1.2 | Vertrouwelijk, kloppend, beschikbaar | hv |
-| N1.3 | Kwetsbaarheden in software | hv |
-| N1.4 | Kwetsbaarheden in mensen | hv |
-| N1.5 | Een risicoanalyse maken | hv |
-| N2.1 | Geheimschrift met één sleutel | hv |
-| N2.2 | Geheimschrift met twee sleutels | hv |
-| N2.3 | Bewijzen wie je bent | hv |
-| N2.4 | Organisatie: beleid, back-ups en oefenen | hv |
-| N2.5 | Eindopdracht: analyse en advies voor een echte toepassing | hv |
-| N2.6 | Zo werkt RSA | v |
-| N1.6 | Practicum: een testomgeving aanvallen en dichten | v |
+| N1.1 | [Denken als een aanvaller](lessen/N-security/N1-risicoanalyse/N1.1-denken-als-een-aanvaller/lesplan.md) | hv |
+| N1.2 | [Vertrouwelijk, kloppend, beschikbaar](lessen/N-security/N1-risicoanalyse/N1.2-vertrouwelijk-kloppend-beschikbaar/lesplan.md) | hv |
+| N1.3 | [Kwetsbaarheden in software](lessen/N-security/N1-risicoanalyse/N1.3-kwetsbaarheden-in-software/lesplan.md) | hv |
+| N1.4 | [Kwetsbaarheden in mensen](lessen/N-security/N1-risicoanalyse/N1.4-kwetsbaarheden-in-mensen/lesplan.md) | hv |
+| N1.5 | [Een risicoanalyse maken](lessen/N-security/N1-risicoanalyse/N1.5-een-risicoanalyse-maken/lesplan.md) | hv |
+| N2.1 | [Geheimschrift met één sleutel](lessen/N-security/N2-cryptografie/N2.1-geheimschrift-met-een-sleutel/lesplan.md) | hv |
+| N2.2 | [Geheimschrift met twee sleutels](lessen/N-security/N2-cryptografie/N2.2-geheimschrift-met-twee-sleutels/lesplan.md) | hv |
+| N2.3 | [Bewijzen wie je bent](lessen/N-security/N2-cryptografie/N2.3-bewijzen-wie-je-bent/lesplan.md) | hv |
+| N2.4 | [Organisatie: beleid, back-ups en oefenen](lessen/N-security/N2-cryptografie/N2.4-organisatie-beleid-backups-oefenen/lesplan.md) | hv |
+| N2.5 | [Eindopdracht: analyse en advies voor een echte toepassing](lessen/N-security/N2-cryptografie/N2.5-eindopdracht-analyse-en-advies/lesplan.md) | hv |
+| N2.6 | [Zo werkt RSA](lessen/N-security/N2-cryptografie/N2.6-zo-werkt-rsa/lesplan.md) | v |
+| N1.6 | [Practicum: een testomgeving aanvallen en dichten](lessen/N-security/N1-risicoanalyse/N1.6-practicum-testomgeving-aanvallen-en-dichten/lesplan.md) | v |
 
 ### Groep 2: O tot en met R
 
@@ -370,18 +376,18 @@ Eindtermen: **O1 Gebruikersinterfaces** (de werking beschrijven en verklaren met
 
 | Code | Les | Niveau |
 | --- | --- | --- |
-| O1.1 | Hoe je ogen een scherm lezen | hv |
-| O1.2 | Geheugen en aandacht | hv |
-| O1.3 | Mikken en kiezen: de wetten van Fitts en Hick | hv |
-| O1.4 | Ontwerpen voor iedereen | hv |
-| O2.1 | Een gebruikerstest opzetten | hv |
-| O2.2 | Waarnemen en meten | hv |
-| O2.3 | Van resultaten naar verbeterpunten | hv |
-| O3.1 | Schetsen en prototypes | hv |
-| O3.2 | Practicum: ontwerpen, testen, verbeteren | hv |
-| O3.3 | Eindopdracht: een interface met onderbouwing | hv |
-| O2.4 | Twee versies vergelijken: wat mag je concluderen? | v |
-| O1.5 | Mentale modellen | v |
+| O1.1 | [Hoe je ogen een scherm lezen](lessen/O-usability/O1-mens-en-interface/O1.1-hoe-je-ogen-een-scherm-lezen/lesplan.md) | hv |
+| O1.2 | [Geheugen en aandacht](lessen/O-usability/O1-mens-en-interface/O1.2-geheugen-en-aandacht/lesplan.md) | hv |
+| O1.3 | [Mikken en kiezen: de wetten van Fitts en Hick](lessen/O-usability/O1-mens-en-interface/O1.3-mikken-en-kiezen/lesplan.md) | hv |
+| O1.4 | [Ontwerpen voor iedereen](lessen/O-usability/O1-mens-en-interface/O1.4-ontwerpen-voor-iedereen/lesplan.md) | hv |
+| O2.1 | [Een gebruikerstest opzetten](lessen/O-usability/O2-gebruikerstesten/O2.1-een-gebruikerstest-opzetten/lesplan.md) | hv |
+| O2.2 | [Waarnemen en meten](lessen/O-usability/O2-gebruikerstesten/O2.2-waarnemen-en-meten/lesplan.md) | hv |
+| O2.3 | [Van resultaten naar verbeterpunten](lessen/O-usability/O2-gebruikerstesten/O2.3-van-resultaten-naar-verbeterpunten/lesplan.md) | hv |
+| O3.1 | [Schetsen en prototypes](lessen/O-usability/O3-ontwerpen/O3.1-schetsen-en-prototypes/lesplan.md) | hv |
+| O3.2 | [Practicum: ontwerpen, testen, verbeteren](lessen/O-usability/O3-ontwerpen/O3.2-practicum-ontwerpen-testen-verbeteren/lesplan.md) | hv |
+| O3.3 | [Eindopdracht: een interface met onderbouwing](lessen/O-usability/O3-ontwerpen/O3.3-eindopdracht-interface-met-onderbouwing/lesplan.md) | hv |
+| O2.4 | [Twee versies vergelijken: wat mag je concluderen?](lessen/O-usability/O2-gebruikerstesten/O2.4-twee-versies-vergelijken/lesplan.md) | v |
+| O1.5 | [Mentale modellen](lessen/O-usability/O1-mens-en-interface/O1.5-mentale-modellen/lesplan.md) | v |
 
 #### P: User experience
 
@@ -391,18 +397,18 @@ Eindtermen: **P1 Analyse** (de relatie uitleggen tussen ontwerpkeuzes en de verw
 
 | Code | Les | Niveau |
 | --- | --- | --- |
-| UX1.1 | Wat voel je bij een app? | hv |
-| UX1.2 | Denken, doen en voelen: drie soorten effect | hv |
-| UX1.3 | Gewoontes bouwen: haken en beloningen | hv |
-| UX1.4 | Misleidend ontwerp herkennen | hv |
-| UX1.5 | Een bestaande app ontleden | hv |
-| UX2.1 | Voor wie ontwerp je? Persona's en scenario's | hv |
-| UX2.2 | De reis van een gebruiker | hv |
-| UX2.3 | Van schets naar klikbaar prototype | hv |
-| UX2.4 | Practicum: bouwen en bijsturen | hv |
-| UX2.5 | Eindopdracht: een toepassing met verantwoording | hv |
-| UX1.6 | Ethiek van beïnvloeden | v |
-| UX2.6 | Effecten meten | v |
+| UX1.1 | [Wat voel je bij een app?](lessen/UX-user-experience/UX1-effecten/UX1.1-wat-voel-je-bij-een-app/lesplan.md) | hv |
+| UX1.2 | [Denken, doen en voelen: drie soorten effect](lessen/UX-user-experience/UX1-effecten/UX1.2-denken-doen-voelen/lesplan.md) | hv |
+| UX1.3 | [Gewoontes bouwen: haken en beloningen](lessen/UX-user-experience/UX1-effecten/UX1.3-gewoontes-bouwen/lesplan.md) | hv |
+| UX1.4 | [Misleidend ontwerp herkennen](lessen/UX-user-experience/UX1-effecten/UX1.4-misleidend-ontwerp-herkennen/lesplan.md) | hv |
+| UX1.5 | [Een bestaande app ontleden](lessen/UX-user-experience/UX1-effecten/UX1.5-een-bestaande-app-ontleden/lesplan.md) | hv |
+| UX2.1 | [Voor wie ontwerp je? Persona's en scenario's](lessen/UX-user-experience/UX2-ontwerp/UX2.1-voor-wie-ontwerp-je/lesplan.md) | hv |
+| UX2.2 | [De reis van een gebruiker](lessen/UX-user-experience/UX2-ontwerp/UX2.2-de-reis-van-een-gebruiker/lesplan.md) | hv |
+| UX2.3 | [Van schets naar klikbaar prototype](lessen/UX-user-experience/UX2-ontwerp/UX2.3-van-schets-naar-klikbaar-prototype/lesplan.md) | hv |
+| UX2.4 | [Practicum: bouwen en bijsturen](lessen/UX-user-experience/UX2-ontwerp/UX2.4-practicum-bouwen-en-bijsturen/lesplan.md) | hv |
+| UX2.5 | [Eindopdracht: een toepassing met verantwoording](lessen/UX-user-experience/UX2-ontwerp/UX2.5-eindopdracht-toepassing-met-verantwoording/lesplan.md) | hv |
+| UX1.6 | [Ethiek van beïnvloeden](lessen/UX-user-experience/UX1-effecten/UX1.6-ethiek-van-beinvloeden/lesplan.md) | v |
+| UX2.6 | [Effecten meten](lessen/UX-user-experience/UX2-ontwerp/UX2.6-effecten-meten/lesplan.md) | v |
 
 #### Q: Maatschappelijke en individuele invloed van informatica
 
@@ -410,18 +416,18 @@ Eindtermen: **Q1 Maatschappelijke invloed** (positieve en negatieve effecten ver
 
 | Code | Les | Niveau |
 | --- | --- | --- |
-| Q1.1 | Elke techniek heeft winnaars en verliezers | hv |
-| Q1.2 | Werk, economie en automatisering | hv |
-| Q1.3 | Nieuws, bubbels en democratie | hv |
-| Q1.4 | Voorspellen: wat doet deze techniek over tien jaar? | hv |
-| Q2.1 | Van wie is het? Auteursrecht en licenties | hv |
-| Q2.2 | Wat mag wel en niet: computercriminaliteit en aansprakelijkheid | hv |
-| Q3.1 | Privacy beschermen: techniek, wet en gedrag | hv |
-| Q3.2 | Onderzoek: werkt deze maatregel? | hv |
-| Q4.1 | Kunst, muziek en games in een digitale wereld | hv |
-| Q4.2 | Eindopdracht: een onderbouwd standpunt | hv |
-| Q2.3 | Algoritmen die over mensen beslissen | v |
-| Q1.5 | Een toekomstscenario onderbouwen | v |
+| Q1.1 | [Elke techniek heeft winnaars en verliezers](lessen/Q-maatschappij/Q1-impact/Q1.1-winnaars-en-verliezers/lesplan.md) | hv |
+| Q1.2 | [Werk, economie en automatisering](lessen/Q-maatschappij/Q1-impact/Q1.2-werk-economie-en-automatisering/lesplan.md) | hv |
+| Q1.3 | [Nieuws, bubbels en democratie](lessen/Q-maatschappij/Q1-impact/Q1.3-nieuws-bubbels-en-democratie/lesplan.md) | hv |
+| Q1.4 | [Voorspellen: wat doet deze techniek over tien jaar?](lessen/Q-maatschappij/Q1-impact/Q1.4-voorspellen-over-tien-jaar/lesplan.md) | hv |
+| Q2.1 | [Van wie is het? Auteursrecht en licenties](lessen/Q-maatschappij/Q2-recht/Q2.1-van-wie-is-het/lesplan.md) | hv |
+| Q2.2 | [Wat mag wel en niet: computercriminaliteit en aansprakelijkheid](lessen/Q-maatschappij/Q2-recht/Q2.2-wat-mag-wel-en-niet/lesplan.md) | hv |
+| Q3.1 | [Privacy beschermen: techniek, wet en gedrag](lessen/Q-maatschappij/Q3-privacy/Q3.1-privacy-beschermen/lesplan.md) | hv |
+| Q3.2 | [Onderzoek: werkt deze maatregel?](lessen/Q-maatschappij/Q3-privacy/Q3.2-onderzoek-werkt-de-maatregel/lesplan.md) | hv |
+| Q4.1 | [Kunst, muziek en games in een digitale wereld](lessen/Q-maatschappij/Q4-cultuur/Q4.1-kunst-muziek-en-games/lesplan.md) | hv |
+| Q4.2 | [Eindopdracht: een onderbouwd standpunt](lessen/Q-maatschappij/Q4-cultuur/Q4.2-eindopdracht-onderbouwd-standpunt/lesplan.md) | hv |
+| Q2.3 | [Algoritmen die over mensen beslissen](lessen/Q-maatschappij/Q2-recht/Q2.3-algoritmen-die-over-mensen-beslissen/lesplan.md) | v |
+| Q1.5 | [Een toekomstscenario onderbouwen](lessen/Q-maatschappij/Q1-impact/Q1.5-een-toekomstscenario-onderbouwen/lesplan.md) | v |
 
 #### R: Computational science
 
@@ -429,18 +435,18 @@ Eindtermen: **R1 Modelleren** (aspecten van een andere wetenschap modelleren in 
 
 | Code | Les | Niveau |
 | --- | --- | --- |
-| R1.1 | Waarom zou je de werkelijkheid nabouwen? | hv |
-| R1.2 | Van verschijnsel naar regels | hv |
-| R1.3 | Stap voor stap in de tijd | hv |
-| R1.4 | Toeval in een model | hv |
-| R2.1 | Een epidemie simuleren | hv |
-| R2.2 | Eenvoudige regels, ingewikkeld gedrag | hv |
-| R2.3 | Klopt het model? Vergelijken met metingen | hv |
-| R2.4 | Proeven doen met een simulatie | hv |
-| R2.5 | Practicum: een eigen model | hv |
-| R2.6 | Eindopdracht: een vraag uit een ander vak beantwoorden | hv |
-| R1.5 | Hoe gevoelig is het model? | v |
-| R2.7 | Rekenfouten die oplopen | v |
+| R1.1 | [Waarom zou je de werkelijkheid nabouwen?](lessen/R-computational-science/R1-modelleren/R1.1-waarom-nabouwen/lesplan.md) | hv |
+| R1.2 | [Van verschijnsel naar regels](lessen/R-computational-science/R1-modelleren/R1.2-van-verschijnsel-naar-regels/lesplan.md) | hv |
+| R1.3 | [Stap voor stap in de tijd](lessen/R-computational-science/R1-modelleren/R1.3-stap-voor-stap-in-de-tijd/lesplan.md) | hv |
+| R1.4 | [Toeval in een model](lessen/R-computational-science/R1-modelleren/R1.4-toeval-in-een-model/lesplan.md) | hv |
+| R2.1 | [Een epidemie simuleren](lessen/R-computational-science/R2-simuleren/R2.1-een-epidemie-simuleren/lesplan.md) | hv |
+| R2.2 | [Eenvoudige regels, ingewikkeld gedrag](lessen/R-computational-science/R2-simuleren/R2.2-eenvoudige-regels/lesplan.md) | hv |
+| R2.3 | [Klopt het model? Vergelijken met metingen](lessen/R-computational-science/R2-simuleren/R2.3-klopt-het-model/lesplan.md) | hv |
+| R2.4 | [Proeven doen met een simulatie](lessen/R-computational-science/R2-simuleren/R2.4-proeven-doen-met-een-simulatie/lesplan.md) | hv |
+| R2.5 | [Practicum: een eigen model](lessen/R-computational-science/R2-simuleren/R2.5-practicum-een-eigen-model/lesplan.md) | hv |
+| R2.6 | [Eindopdracht: een vraag uit een ander vak beantwoorden](lessen/R-computational-science/R2-simuleren/R2.6-eindopdracht-een-vraag-uit-een-ander-vak/lesplan.md) | hv |
+| R1.5 | [Hoe gevoelig is het model?](lessen/R-computational-science/R1-modelleren/R1.5-hoe-gevoelig-is-het-model/lesplan.md) | v |
+| R2.7 | [Rekenfouten die oplopen](lessen/R-computational-science/R2-simuleren/R2.7-rekenfouten-die-oplopen/lesplan.md) | v |
 
 ## Bouwvolgorde
 

@@ -21,7 +21,9 @@ Klaarleggen: wisbordjes en stiften, werkblad E2.1 (één per leerling, opdracht 
 clicks: 1
 ---
 
-# Een telefoon valt op de grond en het scherm is stuk. Welke laag?
+# Het scherm is stuk. Welke laag?
+
+Een telefoon valt op de grond.
 
 <Keuze :opties="['De fysieke laag', 'De logische laag', 'De toepassingslaag']" :goed="0" />
 
@@ -99,7 +101,7 @@ clicks: 3
 
 <!--
 UITLEG stap 1 (0:12 tot 0:13). Eén nieuw idee: de drie eigenschappen. Per klik één eigenschap, met het kaartje van net erbij: "Welk kaartje was dit?"
-Ezelsbruggetje (zeg ik): BIV, Beschikbaarheid, Integriteit, Vertrouwelijkheid. In het Engels heet het de CIA-driehoek. Dat hoeven ze niet te kennen.
+Ik noem de afkorting BIV (Beschikbaarheid, Integriteit, Vertrouwelijkheid) alleen als ezelsbruggetje; ze hoeven hem niet te kennen.
 Bewust nog niet: hoe je ze beschermt. Dat komt in E2.2 en E2.3.
 -->
 
@@ -107,7 +109,9 @@ Bewust nog niet: hoe je ze beschermt. Dat komt in E2.2 en E2.3.
 clicks: 1
 ---
 
-# Een leerling kopieert stiekem het toetsbestand. De docent kan er nog bij. Wat is geraakt?
+# Wat is hier geraakt?
+
+Een leerling kopieert stiekem het toetsbestand. De docent kan er nog bij.
 
 <Keuze :opties="['Beschikbaarheid', 'Vertrouwelijkheid', 'Integriteit', 'Alle drie']" :goed="1" />
 
@@ -131,7 +135,7 @@ clicks: 3
 UITLEG stap 2 en VOORDOEN (0:15 tot 0:21). Eén nieuw idee: bij elk geval hoort een laag, waar de zwakke plek zit. Bedien in het venster dat de klas ziet.
 Voor de eerste klik: "Zet de zes kaartjes op de drie lagen." Een minuut denken, daarna klikken.
 Hardop denken bij kaartje "usb-stick": "Waar zit de zwakke plek? In het ding zelf: je kunt hem pakken. Dus de fysieke laag. Welke eigenschap? Vertrouwelijkheid."
-Bij "open wifi": "Er gaat een pakketje door de lucht. Wie meeluistert, ziet het. Dat is het netwerk, dus de logische laag."
+Bij "open wifi": "Het signaal gaat door de lucht, maar dat is niet de zwakke plek. De zwakke plek is dat de pakketjes leesbaar zijn voor wie meeluistert. Pakketjes horen bij de logische laag (E1.9)."
 Bij "4 wordt 8": "De zwakke plek zit in het programma zelf dat het cijfer opslaat: de toepassingslaag."
 Klik 1: de kaartjes staan op de lagen. Klik 2: vier lege vakjes. Vraag: "Bestaat dit ook? Bedenk een geval." Eén minuut, in tweetallen.
 Klik 3: onze voorbeelden. Zeg erbij dat elk vakje gevuld kan worden.
@@ -141,7 +145,9 @@ Klik 3: onze voorbeelden. Zeg erbij dat elk vakje gevuld kan worden.
 clicks: 1
 ---
 
-# Kat trekt de stekker uit de server van de webshop. Wat en waar?
+# Een kat trekt de stekker uit de server
+
+De webshop is weg. Welke laag en welke eigenschap?
 
 <Keuze :opties="['Fysieke laag, vertrouwelijkheid', 'Logische laag, beschikbaarheid', 'Fysieke laag, beschikbaarheid', 'Toepassingslaag, beschikbaarheid']" :goed="2" />
 
@@ -164,13 +170,13 @@ clicks: 4
 - Diefstal of verlies: fysieke laag
 - Afluisteren van pakketjes: logische laag
 - Overbelasting door nepverkeer: logische laag
-- Misbruik van een fout in een app: toepassingslaag
+- Misbruik van een fout: toepassingslaag
 
 </Stagger>
 
 <!--
 UITLEG stap 3 (0:23 tot 0:24). Eén nieuw idee: de bedreigingen hebben namen. Bij elke klik wijs ik het kaartje van slide 8 aan.
-Overbelasting met nepverkeer heet ook DDoS: veel computers vragen tegelijk iets, zodat de echte bezoekers er niet meer tussen komen. Alleen de naam, geen techniek.
+Overbelasting kan met nepverkeer, maar ook door een drukte die niemand bedoeld heeft. Alleen de naam, geen techniek.
 Bewust nog niet: malware. Dat is de volgende slide, omdat die in meer dan één vakje past.
 -->
 
@@ -178,7 +184,9 @@ Bewust nog niet: malware. Dat is de volgende slide, omdat die in meer dan één 
 clicks: 1
 ---
 
-# Een virus kopieert wachtwoorden, wijzigt bestanden en sluit je buiten. Wat is geraakt?
+# Een virus kopieert, wijzigt en sluit buiten
+
+Wat is geraakt?
 
 <Keuze :opties="['Alleen vertrouwelijkheid', 'Alleen beschikbaarheid', 'Vertrouwelijkheid en beschikbaarheid', 'Alle drie']" :goed="3" />
 
@@ -245,12 +253,12 @@ Huiswerk: opdracht 5 (alle leerlingen, ongeveer 10 minuten); vwo ook opdracht 4c
 # Laat zien wat je meeneemt
 
 1. Een leerling leest alle e-mailadressen in het beheerdersscherm. Welke eigenschap?
-2. Een server staat in de kelder. Bij hoogwater is hij weg. Welke laag, welke eigenschap?
-3. Wat snap je nog niet helemaal?
+2. Een server staat in de kelder. Bij hoogwater is hij weg. Zeg in één zin: welke laag, welke eigenschap, waarom?
+3. Wat snap je nog niet?
 
 <!--
 EXIT-TICKET (0:44 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
-Antwoorden: 1 vertrouwelijkheid (doel 1; toepassingslaag als je de laag wilt vragen). 2 fysieke laag, beschikbaarheid (doel 2 en 3).
+Antwoorden: 1 vertrouwelijkheid (doel 1; toepassingslaag als je de laag wilt vragen). 2 fysieke laag (de server is hardware), beschikbaarheid (niemand komt erbij) (doel 2 en 3).
 Ik sorteer de briefjes na de les op vraag 2. Veel fout bij de laag: begin E2.2 met één minuut lagen ophalen.
 -->
 

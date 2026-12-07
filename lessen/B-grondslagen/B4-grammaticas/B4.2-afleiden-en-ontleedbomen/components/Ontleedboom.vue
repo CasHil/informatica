@@ -10,6 +10,7 @@
  *
  * - `boom`: toon de ontleedboom (standaard ja); zet op false om alleen de afleiding te tonen.
  * - `regels`: toon bij elke afleidingsstap de regel die is gebruikt (standaard ja).
+ * - `afleiding`: toon de rijen met strings links van de boom (standaard ja).
  * - `alles`: toon altijd het eindresultaat (dan is geen `clicks:` nodig).
  */
 import { computed } from 'vue'
@@ -23,9 +24,10 @@ const props = withDefaults(defineProps<{
   stappen: { regel: string }[]
   boom?: boolean
   regels?: boolean
+  afleiding?: boolean
   /** Toon altijd de hele afleiding en boom, los van het kliknummer. */
   alles?: boolean
-}>(), { start: 'SOM', boom: true, regels: true, alles: false })
+}>(), { start: 'SOM', boom: true, regels: true, afleiding: true, alles: false })
 
 const { $clicks } = useSlideContext()
 const k = computed(() => (props.alles ? props.stappen.length : Math.min($clicks.value ?? 0, props.stappen.length)))
@@ -75,7 +77,7 @@ const bw = (n: Knoop) => Math.max(34, n.sym.length * 15 + 18)
 
 <template>
   <div class="ob" :class="{ 'ob-met-boom': boom }">
-    <div class="ob-rijen">
+    <div v-if="afleiding" class="ob-rijen">
       <div
         v-for="(r, i) in model.rijen"
         :key="i"

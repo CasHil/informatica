@@ -1,0 +1,251 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "I3.2 Eindopdracht"
+info: Informatica havo/vwo, domein I Cognitive computing, subdomein I3 Toepassen.
+layout: cover
+transition: fade
+---
+
+# Bouw en beoordeel
+
+Eindopdracht cognitive computing
+
+<!--
+Les I3.2. Vorige les: practicum eigen model trainen (I3.1). Dit is de laatste les van het thema.
+Klaarleggen: wisbordjes en stiften, werkblad I3.2 (één per tweetal), de map materiaal (model.py, tekst.py, voorbeeldprogramma's), briefjes voor het exit-ticket. Leerlingen nemen hun laptop mee met de bestanden van I3.1 (leer.py, voorbeelden.txt, test.txt, logboek).
+-->
+
+---
+clicks: 1
+---
+
+# Train 95%, test 70%. Welke score meld je?
+
+Het model scoort 95% op je trainingsdata en 70% op de testdata van een ander tweetal.
+
+<Keuze :opties="['Alleen 95%', 'Beide, en wat het verschil zegt', 'Alleen 70%', 'Het gemiddelde']" :goed="1" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit I3.1. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed: B. Wie A kiest, kiest de mooiste score: 95% zegt alleen dat het model de trainingsdata kent. Wie C kiest, laat de score op de trainingsdata weg, maar het verschil tussen de twee is het bewijs van overfitten (I2.4). Wie D kiest, maakt een getal zonder betekenis.
+Brugzin: "Vandaag begint jullie eindopdracht. Het gaat erom te laten zien wat je model kan en wat niet."
+-->
+
+---
+layout: statement
+---
+
+# Welk verslag is beter?
+
+Twee tweetallen trainden hetzelfde model
+
+<!--
+ONTDEKKEN (0:03 tot 0:04). Op de volgende slide staan twee verslagen. In tweetallen kiezen: welk is beter, en met welke reden? Twee minuten, dan pas klikken.
+Ik zeg niets over beoordelingsonderdelen.
+-->
+
+---
+clicks: 4
+---
+
+# Wat weet je na verslag A, en na verslag B?
+
+<Verslagen />
+
+<!--
+ONTDEKKEN (0:04 tot 0:09). Eerst twee minuten in tweetallen. Dan vraag ik: "Welk is beter, en waarom?" Daarna klik ik, steeds één rij.
+Vraag bij elke klik eerst: "Wat mist er bij A?" Klik 1: eerlijke test (98% op eigen, 71% op andermans tekeningen). Klik 2: fouten verklaard (de L in het midden). Klik 3: data genoemd. Klik 4: grens benoemd (weet ik niet, een mens kijkt).
+Zeg: "A klinkt mooier. B is beter, want je kunt B controleren en B zegt wat niet werkt."
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Een goed verslag laat zien <Marker>wat niet werkt</Marker>
+
+<!--
+ONTDEKKEN afgerond (0:09 tot 0:10). De ontdekking krijgt een zin. Dit zijn de vier dingen waar je op beoordeeld wordt, en ik laat straks zien hoe zwaar elk telt.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Een passend probleem kiezen met de drie vragen
+- Zeggen waar een goed verslag aan voldoet
+- Een plan met mijlpalen maken
+
+</Stagger>
+
+<!--
+DOELEN (0:10 tot 0:12). Waarom dit ertoe doet: wie alleen "het werkt" zegt, houdt anderen een mooier beeld voor dan klopt. Beoordelen is het deel van het vak waar je het verschil maakt.
+Doel 1 controleer ik bij controle 1 en mijlpaal 1, doel 2 bij controle 2 en het exit-ticket, doel 3 bij het planblad en het exit-ticket.
+-->
+
+---
+clicks: 4
+---
+
+# Jij bouwt een toepassing met een eigen model
+
+<Stagger :at="1">
+
+- Kies een probleem dat past
+- Maak eigen data, train het model
+- Test op andermans data
+- Beoordeel het in een verslag
+
+</Stagger>
+
+<!--
+UITLEG stap 1 (0:12 tot 0:14). De opdracht in vier stappen. Het model is dat van I3.1: één neuron, met de knoppen (gewichten en bias) die je traint. Het nieuwe is dat het programma ook zegt wanneer het niet zeker is: "weet ik niet", dan kijkt een mens.
+Alles staat op het werkblad. Het eindproduct: een programma, de data en een verslag.
+-->
+
+---
+
+# Twee routes, of een eigen idee
+
+- Route A: tekeningen van 5 bij 5 herkennen
+- Route B: berichten sorteren op onderwerp
+- Eigen idee: eerst met mij de drie vragen doen
+
+<!--
+UITLEG stap 1 (0:14 tot 0:16). Route A: je eigen leer.py en voorbeelden.txt uit I3.1; je kiest zelf twee letters of tekens en bouwt de toepassing eromheen (voorbeeld: herken_tekening.py).
+Route B: berichten omzetten in getallen met tekst.py en model.py (voorbeeld: herken_bericht.py). Je kiest zelf twee onderwerpen.
+Eigen idee mag, als de data uit getallen of tekst bestaan, het model hetzelfde blijft en de drie vragen kloppen. Ik keur het vooraf goed.
+Wie al een werkend model heeft van I3.1: route A, meteen verder.
+-->
+
+---
+clicks: 1
+---
+
+# Welk plan past volgens de drie vragen?
+
+<Keuze :opties="['De btw op een bon uitrekenen', 'Beslissen wie een boete krijgt', 'Berichten sorteren op onderwerp', 'Tafels van vermenigvuldiging uitrekenen']" :goed="2" />
+
+<!--
+CONTROLE 1 (0:16 tot 0:18). Wisbordjes, tegelijk omhoog. Goed: C.
+Wie A of D kiest: een regel is te schrijven (btw, tafels). Wie B kiest: grote gevolgen en kans op oneerlijkheid; een mens beslist (I2.6).
+Minder dan 80% goed: terug naar de drie vragen uit I2.6 (kun je de regel opschrijven, zijn er voorbeelden, wat kost een verkeerde uitkomst).
+-->
+
+---
+clicks: 4
+---
+
+# Een plan in vier regels
+
+<Stagger :at="1">
+
+- Probleem en de drie vragen
+- Data: eigen en van een ander tweetal
+- Test: score op train- en testdata
+- Grens: wanneer kijkt een mens?
+
+</Stagger>
+
+<!--
+VOORDOEN, hardop denken (0:18 tot 0:22). Voorbeeld: berichten in de klassenchat sorteren op sport en school.
+Klik 1: "Kan ik de regel opschrijven? Nee, een woord als 'training' hoort bij sport, maar 'de les' kan ook over gym gaan. Veel voorbeelden? Ja, twintig. Wat kost een verkeerde uitkomst? Weinig. Dus een model past."
+Klik 2: "Ik schrijf zelf twintig berichten en haal er twintig van een ander tweetal bij voor de test. Mijn berichten zijn allemaal van mij: een zwak punt, dat moet in het verslag."
+Klik 3: "Ik test op mijn eigen berichten (trainingsdata) en op die van het andere tweetal (testdata). Ik verwacht dat de tweede score lager is. Bij elke fout kijk ik welke woorden het model verleidden."
+Klik 4: "Als het model niet zeker is, zegt het weet ik niet en kijkt een mens. En ik noem wie het model benadeelt: berichten met veel typefouten of in een andere taal."
+-->
+
+---
+
+# Waar zitten de punten?
+
+| Onderdeel | Gewicht |
+| --- | --- |
+| Probleem en data | 25 |
+| Werking en test | 35 |
+| Fouten en grenzen | 25 |
+| Proces en uitleg | 15 |
+
+<!--
+UITLEG stap 3 (0:22 tot 0:25). Het beoordelingsmodel staat op het werkblad en in mijn antwoorden: acht onderdelen met vier niveaus, 0 tot en met 3. Niveau 2 is wat ik van iedereen verwacht. Deze vier groepen zijn de samenvatting: 100 punten.
+Zeg: "De helft van de punten gaat niet over of het werkt. Het gaat over wat je weet over wat het niet kan." Hoe zwaar de opdracht meetelt voor het schoolexamen, staat in het PTA.
+Proces en uitleg zijn individueel: ik stel ieder een paar vragen over de eigen code.
+-->
+
+---
+clicks: 1
+---
+
+# "Het model is eerlijk." Welk bewijs hoort erbij?
+
+<Keuze :opties="['De score per groep apart', 'Niets, een computer is neutraal', 'De totaalscore', 'Het aantal rondes']" :goed="0" />
+
+<!--
+CONTROLE 2 (0:25 tot 0:27). Wisbordjes, tegelijk omhoog. Goed: A.
+Wie B kiest, vergeet dat een model de data van mensen overneemt (I2.6). Wie C kiest: een totaalscore kan een groep verbergen die slecht scoort. Wie D kiest: zegt niets over eerlijkheid.
+Minder dan 80% goed: terug naar slide 4, klik 3 en 4: wie benadeelt het model?
+-->
+
+---
+
+# Maak je plan
+
+1. Kies je route en een probleem
+2. Beantwoord de drie vragen
+3. Schrijf de vier regels van je plan
+4. Maak de planning op het werkblad
+
+<Timer :minuten="6" />
+
+<!--
+BEGELEIDE INOEFENING (0:27 tot 0:33). Planblad op het werkblad. Ik loop rond en teken mijlpaal 1 af: (1) de drie vragen, antwoord is model of mens met hulp, geen regels; (2) een plan voor andermans data voor de test; (3) een grens; (4) planning die in de uren past.
+Een tweetal dat nog niet kan kiezen: twee voorbeelden uit het bord (route A en B). Een plan dat niet goed is: zeg wat ontbreekt en kom terug.
+-->
+
+---
+
+# Begin met je data
+
+- Open de bestanden uit de map `materiaal`
+- Route A: tekeningen, route B: berichten
+- Mijlpaal 1 is goedgekeurd? Doorgaan
+
+<Timer :minuten="11" />
+
+<!--
+ZELFSTANDIG WERKEN (0:33 tot 0:44). Alleen starten als controle 2 goed ging. Ik loop eerst langs de tweetallen die twijfelden en teken mijlpaal 1 af.
+Wat niet af komt, is thuiswerk: havo ongeveer 3 uur, vwo ongeveer 4 uur (zie lesplan). Maak bij het planblad meteen een afspraak over de inlevermomenten.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Je plan in drie zinnen: probleem, data en test, grens
+2. Twee dingen in je verslag, buiten de score
+3. Hoeveel uur thuis, en wanneer?
+
+<!--
+EXIT-TICKET (0:44 tot 0:48). Op een briefje, naam erop, inleveren bij de deur.
+Antwoorden: 1 een plan dat de drie vragen heeft doorlopen, met data van een ander tweetal en een grens. 2 Bijvoorbeeld de verklaarde fouten, de herkomst van de data, wie het model benadeelt, de grens waar een mens kijkt. 3 Een eerlijke schatting met een dag.
+Ik lees vraag 1: wie "het model beslist" schrijft bij een probleem met grote gevolgen, spreek ik aan voor het eerste inlevermoment.
+-->
+
+---
+layout: end
+---
+
+# Bouwen, testen, beoordelen
+
+Zo hoort elk AI-systeem beoordeeld te worden
+
+<!--
+AFSLUITING (0:48 tot 0:50). Verzamel de planbladen. Noem de inlevermomenten en de inleverdatum (de school bepaalt ze). Het thema Cognitive computing sluit hiermee af: er komt geen volgende les in dit thema.
+-->

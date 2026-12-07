@@ -7,7 +7,7 @@
 | **Eindtermen** | F1 (gebruikersinterfaces evalueren met heuristieken en vuistregels van goed ontwerp toepassen) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | F1.1 Goed en slecht ontwerp herkennen |
 | **Volgende les** | F1.3 Een interface beoordelen en verbeteren |
 | **Voorkennis** | de drie vragen van een gebruiker, de klacht in drie delen en de drie voorbeelden formulier, pictogrammen en deur (F1.1) |
@@ -61,6 +61,7 @@ Loopt de les uit: ronde 3 gaat dan zonder aparte uitleg per regel (alleen het re
 - Wie B kiest, verwart het met "er gebeurt niets na een tik"; hier is nog niets gedaan.
 - Wie C kiest, denkt aan een fout na een actie; hier is nog geen actie.
 - Vervolgvraag, mondeling: "Welke drie voorbeelden hadden we vorige les?" (formulier, pictogrammen, deur). Die drie komen vandaag terug.
+- Staat bij het exit-ticket van F1.1 vaak "de gebruiker" bij vraag 2, dan neem ik in ronde 1 (de deur) extra tijd voor de vraag wie de fout maakte, en haal ik dat een minuut uit ronde 3.
 
 ## Uitleg in kleine stappen
 
@@ -70,11 +71,11 @@ Loopt de les uit: ronde 3 gaat dan zonder aparte uitleg per regel (alleen het re
 | 1 | 6 | Een vuistregel is de naam van een soort probleem | Alle tien uit het hoofd leren |
 | 2 | 14 | Een regel is geen wet: regels kunnen botsen, jij kiest | Vakwoorden als affordance en signifier |
 
-**Ontdekken (slide 3 en 4, 8 minuten).**
+**Ontdekken (slide 3 en 4, 8 minuten: 5 + 1 + 2).**
 
-1. Sorteren (6 minuten). Slide 3 toont de tien problemen A tot en met J: precies de problemen uit F1.1, in korte zinnen. Tweetallen maken groepjes van problemen die op elkaar lijken. Ze bepalen zelf hoeveel groepjes, en geven elk groepje een naam (werkblad, opdracht 1). Twee minuten alleen, vier minuten samen. Ik loop rond en kijk welke problemen ze bij elkaar leggen.
+1. Sorteren (5 minuten). Slide 3 toont de tien problemen A tot en met J: precies de problemen uit F1.1, in korte zinnen. Tweetallen maken groepjes van problemen die op elkaar lijken. Ze bepalen zelf hoeveel groepjes, en geven elk groepje een naam (werkblad, opdracht 1). Twee minuten alleen, drie minuten samen. Ik loop rond en kijk welke problemen ze bij elkaar leggen.
 2. Vergelijken (1 minuut). Per tweetal een vingerstem: hoeveel groepjes? Ik schrijf de aantallen op het bord. Twee tweetallen noemen hun groepjes en namen. Verschillen zijn goed.
-3. De naam (2 minuten, slide 4). "Een onderzoeker deed hetzelfde met 249 echte problemen en kwam op tien groepen uit." Ik corrigeer niet: jullie groepjes zijn niet fout.
+3. De naam (2 minuten, slide 4). "Een onderzoeker bekeek 249 echte problemen en zocht welke regels ze het best verklaarden. Dat werden tien groepen." Ik corrigeer niet: jullie groepjes zijn niet fout.
 
 Welke regel hoort bij welk probleem (voor mijn eigen overzicht en voor werkblad 2): A=1, B=4, C=10, D=2, E=9, F=3, G=8, H=6, I=5, J=7. Precies één probleem per regel; de leerlingen vinden dat vaak niet zo, en dat is goed.
 
@@ -100,7 +101,7 @@ Ronde 2 (slide 9) is "wij doen", ronde 3 (slide 11) is "jij doet". Bij elk van d
 | 1 | 8 | Een wasmachine heeft een knop "Prog 7". Welke regel? | B (Spreek de taal van de gebruiker) | 1 | Nog een voorbeeld: een trein-app die vraagt naar je "origin station" |
 | 2 | 10 | Je kunt "min 1 broodje" bestellen. Welke regel? | C (Voorkom fouten) | 1 | Nog een voorbeeld: een datumveld dat 31 februari toelaat |
 | 3 | 12 | De terugknop zit steeds ergens anders. Welke regel? | A (Doe overal hetzelfde) | 1 | Vergelijk met het formulier: Verzenden zit steeds links |
-| 4 | 15 | Hulp bij elk veld maakt het scherm druk. Welke twee regels botsen? | B (Houd het eenvoudig, Geef hulp waar het nodig is) | 3 | Laat zien dat voorkomen en herstellen elkaar helpen en dat alleen 8 en 10 hier tegenover elkaar staan |
+| 4 | 15 | Hulp bij elk veld maakt alles druk. Welke twee regels botsen? | B (Houd het eenvoudig, Geef hulp waar het nodig is) | 3 | Laat zien dat voorkomen en herstellen elkaar helpen en dat alleen 8 en 10 hier tegenover elkaar staan |
 
 Antwoorden bij de acht problemen in de rondes: ronde 2: 1 (drie seconden niets), 3 (Wissen wist alles), 5 (elke datum mag), 9 ("Fout 17"). Ronde 3: 4 (twee gelijke kruisjes), 6 (zes pictogrammen zonder naam), 7 (vier tikken, elke keer), 10 (pdf van 212 pagina's).
 
@@ -112,7 +113,7 @@ Wat de foute antwoorden betekenen:
 - Ronde 2, 5 gekozen voor 9 (of andersom): 5 gaat over de fout voorkomen, 9 over wat je zegt als hij toch gemaakt is. Vraag: "Welke van de twee had het formulier moeten doen? Allebei."
 - Ronde 2, 3 en 5 verwarren: bij 3 kun je terug na een fout, bij 5 komt de fout niet eens voor.
 - Ronde 3, regel 6: wie 1 of 8 kiest, kijkt naar wat er op het scherm staat in plaats van naar wat de gebruiker moet onthouden.
-- Moment 4, antwoord A (Voorkom fouten, Help bij fouten): die twee regels helpen elkaar; voorkomen en herstellen horen bij elkaar. Antwoord C of D: ook die regels horen samen. Als veel leerlingen A kiezen: laat zien dat de meeste regels niet botsen en dat wat botst, juist botst omdat beide goed bedoeld zijn. Vraag: "Wat kies je, en waarom?" Een goede keuze noemt de gebruiker: een nieuwkomer heeft de hulp nodig, een expert niet.
+- Moment 4, antwoord A (Voorkom fouten, Help bij fouten): die twee regels helpen elkaar; voorkomen en herstellen horen bij elkaar. Antwoord C of D: ook die regels horen samen. Als veel leerlingen A kiezen: laat zien dat voorkomen en herstellen elkaar helpen. Twee regels botsen pas als je aan de ene niet kunt voldoen zonder de andere te schaden. Vraag: "Wat kies je, en waarom?" Een goede keuze noemt de gebruiker: een nieuwkomer heeft de hulp nodig, een expert niet.
 
 ## Zelfstandig werken
 
@@ -123,7 +124,7 @@ Wat de foute antwoorden betekenen:
 | 1 | De tien problemen groeperen | al gedaan (ontdekfase) | al gedaan | 0 |
 | 2 | Regelnummers bij de tien problemen noteren | tijdens de rondes | tijdens de rondes | 0 |
 | 3 | Zes nieuwe problemen, de regel noemen | in de les (met reden) | in de les (alleen nummer) | 6 |
-| 4 | Een eigen voorbeeld bij regel 5 plus verbeteringen | in de les | huiswerk | 6 |
+| 4 | Een eigen voorbeeld bij regel 5 met verbetering (4c voor wie klaar is) | in de les | huiswerk | 6 |
 | 5 | Twee regels botsen: kies en leg uit | huiswerk | in de les | 6 |
 | 6 | Drie problemen in een interface uit je eigen omgeving | huiswerk | huiswerk | 10 |
 
@@ -152,12 +153,12 @@ Na de les sorteer ik de briefjes op vraag 2. Dat bepaalt of ik F1.3 begin met ee
 
 | Misconceptie | Hoe je hem herkent | Wat helpt |
 | --- | --- | --- |
-| Elk probleem hoort bij precies één regel | Leerling raakt gefrustreerd bij een grensgeval | Zeg dat problemen soms twee regels raken; een goede uitleg is belangrijker dan de juiste nummer |
+| Elk probleem hoort bij precies één regel | Leerling raakt gefrustreerd bij een grensgeval | Zeg dat problemen soms twee regels raken; een goede uitleg is belangrijker dan het juiste nummer |
 | Vuistregels zijn wetten | Leerling zegt "dit mag niet van de regels" | Moment 4: twee goede regels kunnen botsen, de ontwerper kiest |
 | Je moet de tien uit je hoofd kennen | Leerling schrijft ze over of raakt in paniek | Zeg dat de kaart er altijd bij mag; wat telt is dat je bij een probleem de regel kunt vinden |
 | Regel 5 en regel 9 zijn hetzelfde | Verwisselde nummers in ronde 2 | Voorkomen gebeurt vóór de fout, helpen erna |
 | Regel 7 gaat over beginners | Antwoord "vier tikken is te veel" bij elke gebruiker | Beginners nemen de lange weg; regel 7 gaat om een snelle weg voor ervaren gebruikers |
-| Een regel volgen maakt een interface goed | Leerling vinkt tien regels af en is klaar | Vuistregels vinden problemen; of een interface goed is, zie je pas bij gebruikers (F1.3 en P.10) |
+| Een regel volgen maakt een interface goed | Leerling vinkt tien regels af en is klaar | Vuistregels vinden problemen; of een interface goed is, zie je pas bij gebruikers (P.10) |
 
 ## Materiaal
 
@@ -165,6 +166,6 @@ Na de les sorteer ik de briefjes op vraag 2. Dat bepaalt of ik F1.3 begin met ee
 - [Werkblad](werkblad.md), één per leerling, dubbelzijdig met de vuistregelkaart achterop, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Slide 3, 7, 9, 11 en 13 gebruiken twee eigen onderdelen (`Problemen.vue`, `Tien.vue`). Er staan geen echte merken of schermafbeeldingen van echte producten in.
-- Bron voor de tien vuistregels: Jakob Nielsen, "Enhancing the explanatory power of usability heuristics", Proceedings of ACM CHI'94 Conference (Boston, april 1994), pagina 152 tot 158, en "10 Usability Heuristics for User Interface Design" van Nielsen Norman Group (1994, laatst bijgewerkt in 2020), nngroup.com. De Nederlandse namen op de kaart zijn eigen vertalingen. nakijken: het getal 249 (aantal onderzochte problemen) en de exacte pagina's, op de website van de ACM of Nielsen Norman Group; ik kon ze vanuit deze sessie niet openen.
+- Bron voor de tien vuistregels: Jakob Nielsen, "Enhancing the explanatory power of usability heuristics", Proceedings of ACM CHI'94 Conference (Boston, april 1994), pagina 152 tot 158, en "10 Usability Heuristics for User Interface Design" van Nielsen Norman Group (gepubliceerd 1994, later bijgewerkt), nngroup.com. De Nederlandse namen op de kaart zijn eigen vertalingen. Nagekeken op 7 december 2026 (Nielsen, "How I Developed the 10 Usability Heuristics", jakobnielsenphd.substack.com): 249 problemen uit 11 projecten, 101 principes, een factoranalyse die tien factoren opleverde; die werden de tien heuristieken van 1994. Nog te controleren: de exacte pagina's in de ACM-uitgave.
 - De nummering 1 tot en met 10 volgt de lijst van Nielsen Norman Group: 1 zichtbaarheid van de systeemstatus, 2 aansluiting bij de echte wereld, 3 gebruikerscontrole en vrijheid, 4 consistentie en standaarden, 5 foutpreventie, 6 herkennen in plaats van onthouden, 7 flexibiliteit en efficiëntie, 8 esthetisch en minimalistisch ontwerp, 9 help gebruikers fouten herkennen, begrijpen en herstellen, 10 hulp en documentatie.
 - De koppeling van de acht problemen in de rondes aan de regels is mijn keuze; sommige problemen passen ook onder een tweede regel (zie voordoen).

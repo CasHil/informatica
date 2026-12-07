@@ -62,7 +62,7 @@ clicks: 3
   :kaarten="[
     { titel: 'Leerling', vanaf: 1, rijen: [{ k: 'naam', w: 'Noor', id: 'a', nodig: false }] },
     { titel: 'Fiets', vanaf: 1, rijen: [{ k: 'nummer', w: '14', id: 'c' }, { k: 'band', w: 'lek', id: 'e', nodig: false }] },
-    { titel: 'Lening', vanaf: 2, rijen: [{ k: 'weg om', w: '8:15', id: 'b' }, { k: 'terug om', w: '16:40', id: 'd' }, { k: 'wie', w: 'Noor', nodig: false }, { k: 'welke fiets', w: '14' }] },
+    { titel: 'Uitlening', vanaf: 2, rijen: [{ k: 'weg om', w: '8:15', id: 'b' }, { k: 'terug om', w: '16:40', id: 'd' }, { k: 'wie', w: 'Noor', nodig: false }, { k: 'welke fiets', w: '14' }] },
   ]"
   :nodigAt="3" doel="Welke fietsen zijn nu uit?" />
 
@@ -70,7 +70,7 @@ clicks: 3
 ONTDEKKEN (0:09 tot 0:11). Eerst vraag ik wat de tweetallen hebben. Daarna klik ik.
 Klik 1: Noor en de fiets krijgen een kaart. Drie gegevens passen. Twee blijven stippellijn: 8:15 en 16:40.
 Vraag voor klik 2: "Bij wie hoort 8:15? Bij Noor? Bij de fiets?" Het hoort bij geen van beide. Het hoort bij het lenen zelf.
-Klik 2: er komt een derde kaart: de lening. Die heeft zelf gegevens, en wijst naar Noor en naar fiets 14.
+Klik 2: er komt een derde kaart: de uitlening. Die heeft zelf gegevens, en wijst naar Noor en naar fiets 14.
 Klik 3: het doel verandert wat je nodig hebt. Voor "Welke fietsen zijn nu uit?" zijn de tijden en het fietsnummer nodig. Het grijze kan blijven liggen.
 Zeg niets over sleutels of tabellen. Dat is later.
 -->
@@ -83,7 +83,7 @@ build: words
 # Ook een <Marker>gebeurtenis</Marker> is een ding met gegevens
 
 <!--
-ONTDEKKEN (0:11 tot 0:12). De ontdekking in één zin: een lening is een ding, net als een leerling of een fiets.
+ONTDEKKEN (0:11 tot 0:12). De ontdekking in één zin: een uitlening is een ding, net als een leerling of een fiets.
 Een ding is iets waar je gegevens van wilt bijhouden: een persoon, een voorwerp of een gebeurtenis.
 -->
 
@@ -190,7 +190,7 @@ Minder dan 80% goed: de test van de vorige slide nog twee keer hardop op andere 
 -->
 
 ---
-clicks: 4
+clicks: 2
 ---
 
 # Het doel bepaalt wat je nodig hebt
@@ -202,11 +202,11 @@ clicks: 4
     { titel: 'Boek', vanaf: 1, rijen: [{ k: 'nummer', w: '207', id: 'b', nodig: false }, { k: 'kaft', w: 'gescheurd', id: 'e', nodig: false }] },
     { titel: 'Uitlening', vanaf: 1, rijen: [{ k: 'uitgeleend', w: 'maandag', id: 'c', nodig: false }, { k: 'inleveren', w: 'vrijdag', id: 'd' }, { k: 'wie', w: 'Daan' }, { k: 'welk boek', w: '207', nodig: false }, { k: 'terug op', w: '', mist: true }] },
   ]"
-  :nodigAt="4" doel="Welke leerlingen zijn te laat?" />
+  :nodigAt="2" doel="Welke leerlingen zijn te laat?" />
 
 <!--
 UITLEG stap 3 en voordoen (0:25 tot 0:28). Eén nieuw idee: het doel bepaalt welke gegevens je nodig hebt.
-Alle gegevens staan er al; klik 4 laat het doel zien. Hardop: "Het doel is: welke leerlingen zijn te laat? Wat heb ik nodig? Wie het is: Daan. Tot wanneer hij het moest inleveren: vrijdag. Het boeknummer en de kaft heb ik hiervoor niet nodig. Ze zijn grijs."
+Klik 1 toont de kaarten, klik 2 het doel. Hardop: "Het doel is: welke leerlingen zijn te laat? Wat heb ik nodig? Wie het is: Daan. Tot wanneer hij het moest inleveren: vrijdag. Het boeknummer en de kaft heb ik hiervoor niet nodig. Ze zijn grijs."
 Dan: "Maar ik mis iets. Om te weten of hij te laat is, moet ik weten wanneer hij het terugbracht. Dat staat niet in de situatie. Ik zet een vraagteken: dat gegeven moet het systeem nog gaan vastleggen."
 Zo vind je ook gegevens die er nog niet zijn.
 Niet in deze les: of je alles wat in de situatie staat ook mag bewaren. Dat is een ander vraagstuk.
@@ -276,11 +276,11 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat niet af 
 
 1. Wat is bij het lenen van een boek de gebeurtenis, en welk gegeven hoort erbij?
 2. Waar hoort "kaft gescheurd" bij: leerling, boek of uitlening?
-3. Doel: weten wie te laat is. Noem één gegeven dat je nodig hebt.
+3. Doel: weten wie te laat is. Noem één gegeven dat je nodig hebt en dat de tekst niet geeft.
 
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Doelen 1, 2 en 3.
-Antwoorden: 1 de uitlening, met bijvoorbeeld de uitleendatum. 2 boek. 3 de inleverdatum (of de datum waarop het boek terugkwam).
+Antwoorden: 1 de uitlening, met bijvoorbeeld de uitleendatum. 2 boek. 3 de datum waarop het boek terugkwam (de inleverdatum staat al in de tekst).
 Ik sorteer de briefjes na de les op vraag 1. Bij veel foute antwoorden begin ik C3.1 met één extra situatie.
 -->
 

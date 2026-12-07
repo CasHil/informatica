@@ -222,7 +222,7 @@ clicks: 3
 VOORDOEN (0:25 tot 0:29). Een scherm van 1920 bij 1080 pixels, drie bytes per pixel. Eerst voorspellen: "Ongeveer hoeveel megabyte? Eén, tien of honderd?" Dan klikken en hardop denken.
 Klik 1: "Eerst het aantal pixels. Een plaatje is een rooster, dus breedte keer hoogte. 1920 keer 1080 is 2 073 600 pixels."
 Klik 2: "Elke pixel is drie bytes: rood, groen en blauw. Dus keer 3. Dat is 6 220 800 bytes."
-Klik 3: "Is dat veel? Een megabyte is een miljoen bytes. Dus ongeveer 6,2 megabyte. Een enkel plaatje op je scherm, dat is meer dan een mp3 van een liedje bij lage kwaliteit." Ik spreek af: 1 kB is 1000 bytes en 1 MB is 1000 kB.
+Klik 3: "Is dat veel? Een megabyte is een miljoen bytes. Dus ongeveer 6,2 megabyte. Eén plaatje op je scherm, zonder compressie." Ik spreek af: 1 kB is 1000 bytes en 1 MB is 1000 kB.
 Drie vragen die de klas meezegt: "Hoeveel pixels? Hoeveel bytes per pixel? Pixels keer bytes." Dit is de grootte van het plaatje zonder compressie. Compressie is een ander onderwerp.
 -->
 
@@ -238,7 +238,7 @@ Drie bytes per pixel. Schrijf de letter op je wisbordje.
 
 <!--
 CONTROLE 4 (0:29 tot 0:30). Doel 3. Wisbordjes, tegelijk omhoog. Daarna klikken: 100 keer 50 is 5000 pixels, keer 3 is 15 000 bytes.
-Wie 1 500 kiest, heeft een nul te weinig (100 keer 50 keer 3 gedeeld door 10) of rekent met 100 keer 15. Wie 150 000 kiest, heeft een nul te veel. Wie 5 150 kiest, telt breedte en hoogte op in plaats van te vermenigvuldigen, en vergeet de bytes.
+Wie 1 500 kiest, heeft een nul te weinig (bijvoorbeeld 100 keer 15 in plaats van 100 keer 150). Wie 150 000 kiest, heeft een nul te veel. Wie 5 150 kiest, telt breedte en hoogte op in plaats van te vermenigvuldigen, en vergeet de bytes.
 Minder dan 80% goed: terug naar slide 14. De klas zegt de drie vragen mee en rekent samen 20 bij 10 uit.
 -->
 
@@ -248,9 +248,9 @@ clicks: 1
 
 # Samen: opdracht 2 op je werkblad
 
-- a. 640 × 480 zwart-wit: hoeveel bytes?
-- b. 10 × 10 met 3 bytes: hoeveel bytes?
-- c. 20 × 10 met 3 bytes: schrijf het getal
+- a. 640 × 480, zwart-wit
+- b. 10 × 10, 3 bytes per pixel
+- c. 20 × 10, 3 bytes per pixel
 
 <div v-click>
 
@@ -269,9 +269,9 @@ Minder dan 80% goed: nog één voorbeeld op het bord (30 bij 10, drie bytes: 900
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 3a, 3b, 4a, 4c en 5a
-- Vwo: opdracht 3b, 4a, 4b, 5a, 5b en 5e
-- Klaar? Opdracht 6 of 7
+- Havo: 3a, 3b, 4a, 4c, 5a
+- Vwo: 3b, 4a, 4b, 5a, 5b, 5e
+- Klaar? Havo opdracht 7, vwo opdracht 6
 
 <Timer :minuten="10" />
 

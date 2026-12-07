@@ -1,0 +1,384 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "H1.4 Dubbele gegevens voorkomen: normaliseren"
+info: Informatica havo/vwo, keuzethema H Databases, subdomein H1 Informatiemodellering.
+layout: cover
+transition: fade
+---
+
+# Eén feit, één plek
+
+Dubbele gegevens voorkomen
+
+<!--
+Les H1.4. Vorige les: H1.3 (van model naar tabellen). Volgende les: H1.5 (een database bouwen met SQL).
+Klaarleggen: wisbordjes en stiften, werkblad H1.4 (één per leerling, met de uitleenlijst erop), exit-tickets. Alles gaat op papier: geen computers vandaag.
+Alle namen, titels en gegevens zijn verzonnen.
+-->
+
+---
+clicks: 1
+---
+
+# Sam verhuist. Hoeveel rijen pas je aan?
+
+In de schooldatabase van C5. Sam staat in leerlingen en heeft vier cijfers.
+
+<Keuze :opties="['4', '14', '1', '24']" :goed="2" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit C5.1: de schooldatabase heeft de gegevens over de leerling op één plek.
+Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed: C (1). Alleen de rij van Sam in leerlingen. De cijfers wijzen met een nummer naar die rij.
+Wie A kiest, telt de cijfers van Sam: hij denkt dat de woonplaats bij elk cijfer staat. Wie B kiest, denkt aan de grote lijst uit C5.1 (14 regels). Wie D telt alle cijfers.
+Zeg erna: "In C5.1 kozen jullie zelf voor losse tabellen. Vorige les eindigde met de vraag hoe je voorkomt dat een feit op twee plekken staat en elkaar tegenspreekt. Vandaag zien jullie zelf wat er misgaat en leer je voor elke tabel te beslissen."
+-->
+
+---
+
+# Wat gaat er mis met deze lijst?
+
+<script setup lang="ts">
+import { lijst } from './bieb'
+</script>
+
+<SplitsSpoor :tabel="lijst" />
+
+<!--
+ONTDEKKEN (0:03 tot 0:08). Werkblad opdracht 1, in tweetallen, vier minuten. De bieb van school houdt de uitleningen bij in één lijst.
+Zeg: "Drie situaties. Jullie schrijven op wat je moet doen en wat er misgaat." Lees ze voor:
+a. Mevrouw Bakker wordt de nieuwe mentor van 4H. Hoeveel plekken pas je aan?
+b. De bieb koopt Het Vierde Raam van Anna Smid. Nog niemand heeft het geleend. Welke regel schrijf je op?
+c. Rij 4 wordt gewist, want het boek is teruggebracht en de lijst wordt opgeruimd. Wat weet je daarna niet meer?
+Loop rond. Noem nog niets over tabellen splitsen of normaliseren. Vragen die helpen: "Wat staat hier steeds opnieuw?" "Wat moet je verzinnen om de regel te kunnen schrijven?"
+-->
+
+---
+clicks: 3
+---
+
+# Dubbele gegevens geven drie soorten fouten
+
+<script setup lang="ts">
+import { lijst, rijen4H } from './bieb'
+const stappen = [
+  {},
+  { cellen: rijen4H.map(r => [r, 'mentor']), zeg: 'a. Zes plekken voor één nieuwe mentor. Vergeet je er één, dan spreekt de lijst zichzelf tegen.' },
+  { extra: [[11, '?', '?', '?', 'Het Vierde Raam', 'Anna Smid', '?']], zeg: 'b. Je moet een lid en een datum verzinnen, of je laat cellen leeg.' },
+  { weg: [3], zeg: 'c. Met rij 4 verdwijnt De Stille Stad en Tim Ouwens uit de lijst. Nergens anders staat het boek.' },
+]
+</script>
+
+<SplitsSpoor :tabel="lijst" :stappen="stappen" />
+
+<!--
+ONTDEKKEN (0:08 tot 0:10). Eerst laten horen wat de tweetallen hadden (30 seconden), daarna per klik het antwoord.
+Klik 1: a. Zes plekken (rijen 1, 2, 5, 8, 9 en 10). Vraag: "Wat gebeurt er als je er één vergeet?" Een leerling zegt: de lijst zegt twee dingen tegelijk.
+Klik 2: b. Het nieuwe boek past niet zonder verzonnen gegevens.
+Klik 3: c. Wissen haalt meer weg dan je bedoelt.
+Zeg niet "anomalie" en niet "redundantie". Vraag: "Alle drie komen door hetzelfde. Waardoor?" Antwoord: dingen die bij elkaar horen staan in één lijst, en gegevens staan dubbel.
+-->
+
+---
+clicks: 3
+---
+
+# Welke kolommen horen bij elkaar?
+
+<script setup lang="ts">
+import { lijst, metNamen, metNummers } from './bieb'
+const stappen = [
+  {},
+  { kleur: { nr: 3, datum: 3, lid: 0, klas: 1, mentor: 1, boek: 2, schrijver: 2 } },
+  { tabellen: metNamen },
+  { tabellen: metNummers, zeg: 'De gekleurde streep onder een kop wijst naar de tabel waar het nummer vandaan komt.' },
+]
+</script>
+
+<SplitsSpoor :tabel="lijst" :stappen="stappen" />
+
+<!--
+ONTDEKKEN (0:10 tot 0:12). Eerst voorspellen, dan kijken. Klik 0: "Knip de lijst in tabellen waarin niets dubbel staat. Welke kolommen blijven bij elkaar?" De klas tekent streepjes op het werkblad (opdracht 1d), tweetallen, één minuut.
+Klik 1: vier groepen: nr en datum (de uitlening zelf), lid, klas en mentor, boek en schrijver. "Klopt dit met jullie streepjes? Waar verschilt het?"
+Klik 2: de lijst is geknipt in vier tabellen. Elk lid, elke klas en elk boek staat één keer. Vraag: "Hoe weet je nu welk lid bij uitlening 4 hoort?" Een leerling: dat staat er niet meer. Dus...
+Klik 3: een nummer wijst naar de rij. Dat kennen ze uit C5.1 (verwijzing en primaire sleutel) en H1.2 (een naam kan dubbel zijn, dus de sleutel is een nummer). Dit zijn de tabellen die H1.5 bouwt.
+De volgende slide geeft het kernidee een naam.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Elke tabel gaat over <Marker>één soort ding</Marker>
+
+<!--
+ONTDEKKEN (0:12). Dit zei bijna elke leerling net in eigen woorden. Laat een leerling het in eigen woorden herhalen en zeg dan: "Dit knippen heet normaliseren: je zet elk feit op één plek."
+Daarna de leerdoelen.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Dubbele gegevens aanwijzen en hun fouten voorspellen
+- Per kolom bepalen bij welk ding ze hoort
+- Een tabel normaliseren zonder iets te verliezen
+
+</Stagger>
+
+<!--
+DOELEN (0:12 tot 0:13). Bewust na de ontdekking: jullie hebben het idee net zelf gevonden.
+Waarom dit ertoe doet: een database met dubbele gegevens spreekt zichzelf vroeg of laat tegen. Wie goed normaliseert, hoeft nooit op meer dan één plek te wijzigen. Het is ook de controle op je eigen model uit H1.1 tot en met H1.3.
+-->
+
+---
+layout: default
+---
+
+# Dubbele gegevens heten redundantie
+
+Hetzelfde feit staat op meer dan één plek. Dat geeft drie fouten:
+
+- Wijzigen: je vergeet een plek
+- Toevoegen: je moet iets verzinnen
+- Verwijderen: je raakt iets kwijt
+
+<!--
+UITLEG stap 1 (0:13 tot 0:14). Eén nieuw woord: redundantie. De drie fouten kennen ze al van opdracht 1 a, b en c: ik wijs terug naar de letters.
+Zeg erbij: "In het boek heet zo'n fout een anomalie. Die term staat op het werkblad, maar ik vraag er niet naar."
+Wat er bewust niet bij komt: bewust dubbele gegevens (werkblad opdracht 7).
+-->
+
+---
+clicks: 1
+---
+
+# Rij 3 wordt gewist. Wat weet je niet meer?
+
+| kaart | film | regisseur |
+| --- | --- | --- |
+| 1 | Zee | Aarts |
+| 2 | Zee | Aarts |
+| 3 | Wolk | Bos |
+| 4 | Zee | Aarts |
+
+<Keuze :opties="['Niets', 'Dat de film Wolk bestaat, en van wie', 'Wie de regisseur van Zee is', 'Hoeveel kaartjes er zijn']" :goed="1" />
+
+<!--
+CONTROLE 1 (0:14 tot 0:16). Doel 1. Wisbordjes, tegelijk omhoog. Daarna klikken.
+Goed: B. Wolk en Bos komen alleen in rij 3 voor. Zee en Aarts staan nog in rij 1, 2 en 4.
+Wie A kiest, denkt dat wissen alleen dat ene kaartje raakt: terug naar slide 4, klik 3.
+Wie C kiest, verwart wat dubbel staat (Zee, Aarts) met wat maar één keer staat (Wolk, Bos).
+Wie D kiest, telt kaartjes. Dat kan nog steeds (3 rijen).
+Minder dan 80% goed: nog een voorbeeld op het bord: rij 1 wissen. Wat weet je dan niet meer? (Niets: Zee staat er nog twee keer.)
+-->
+
+---
+layout: default
+---
+
+# Eén cel, één waarde
+
+<script setup lang="ts">
+const tabel = { naam: 'spelers', kolommen: ['naam', 'sporten', 'klas'], rijen: [['Sam', 'hockey', '4H'], ['Noor', 'tennis, judo', '4V'], ['Daan', 'voetbal', '4H']] }
+const stappen = [{ cellen: [[1, 'sporten']], zeg: 'Hoeveel sporten heeft Noor? En hoe zoek je iedereen die judo doet?' }]
+</script>
+
+<SplitsSpoor :tabel="tabel" :stappen="stappen" groot />
+
+<!--
+UITLEG stap 2 (0:16 tot 0:17). Eén nieuw idee: in een cel staat één waarde, geen lijstje. De markering ligt op "tennis, judo".
+Vraag aan de klas, mondeling: "Hoe zoek je iedereen die judo doet?" Je moet in de tekst zoeken: de database ziet "tennis, judo" als één waarde.
+Zeg: "Dit is de eerste regel van normaliseren: één waarde per cel." (Vwo: de officiële naam is eerste normaalvorm, op het werkblad.)
+-->
+
+---
+clicks: 1
+---
+
+# Hoe maak je er één waarde per cel van?
+
+| naam | sporten | klas |
+| --- | --- | --- |
+| Noor | tennis, judo | 4V |
+
+<Keuze :opties="['De cel breder maken', 'Een puntkomma gebruiken', 'De kolom sporten noemen', 'Noor twee rijen geven']" :goed="3" />
+
+<!--
+CONTROLE 2 (0:17 tot 0:19). Doel 3, eerste stap. Wisbordjes. Daarna klikken.
+Goed: D. Eén rij voor tennis, één voor judo. Dan staat in elke cel één waarde.
+Wie A, B of C kiest, laat de lijst in de cel staan: alleen de opmaak of de naam verandert. Vraag: "Staan er nu twee waarden in één cel?"
+Na de klik: "Klopt. Maar kijk: wat staat er nu twee keer?" (De klas 4V en de naam Noor.) "Dat lossen we met de volgende stap op: elk ding in een eigen tabel."
+Minder dan 80% goed: opnieuw de tabel van slide 10 en de vraag "hoe zoek je iedereen die judo doet?".
+-->
+
+---
+layout: default
+---
+
+# Een kolom hoort bij het ding dat ze beschrijft
+
+1. Waar gaat één rij over?
+2. Zeg: de kolom van dat ding
+3. Klinkt dat gek? Eigen tabel
+
+<!--
+UITLEG stap 3 (0:19 tot 0:21). Eén nieuw idee: de test met "de ... van de ...". Een "ding" is wat je in H1.1 een entiteit noemde: elke tabel hoort bij één entiteit. Zeg het voor met de uitleenlijst van slide 3:
+"Waar gaat één rij over? Over een uitlening. De datum van de uitlening: klinkt goed. De mentor van de uitlening? Dat klinkt gek. Het is de mentor van de klas. Dus: eigen tabel, met de klas als sleutel."
+Dit is bewust geen theorie van afhankelijkheden: dat staat in opdracht 6 voor vwo.
+Als de test twijfelt (de klas van de uitlening?): de klas hoort bij het lid, niet bij de uitlening. Dus ook een eigen tabel.
+-->
+
+---
+clicks: 1
+---
+
+# Welke kolom hoort niet bij de reis?
+
+| reis | bestemming | land | datum |
+| --- | --- | --- | --- |
+| 1 | Rome | Italië | 2026-03-12 |
+| 2 | Parijs | Frankrijk | 2026-04-02 |
+| 3 | Rome | Italië | 2026-05-21 |
+
+<Keuze :opties="['land', 'datum', 'bestemming', 'reis']" :goed="0" />
+
+<!--
+CONTROLE 3 (0:21 tot 0:23). Doel 2. Wisbordjes. Daarna klikken.
+Goed: A. Het land van de reis? Klinkt gek: het is het land van de bestemming. Rome staat twee keer met Italië.
+Wie B kiest: de datum van de reis klinkt prima. Wie C kiest: de bestemming van de reis ook. Laat ze de test hardop doen.
+Wie D kiest: reis is de sleutel, die hoort er altijd bij.
+Minder dan 80% goed: nog één kolom samen testen: "de mentor van de uitlening".
+-->
+
+---
+clicks: 7
+---
+
+# Ik doe voor: pizzabestellingen
+
+<script setup lang="ts">
+import { pizza, pizzaTabellen } from './bieb'
+const t = pizzaTabellen.map(x => ({ ...x }))
+const stappen = [
+  {},
+  { vet: ['bestel_id'], zeg: 'Waar gaat één rij over? Over één bestelling.' },
+  { vet: ['bestel_id', 'klant'], zeg: 'De klant van de bestelling. Klinkt goed.' },
+  { vet: ['bestel_id', 'adres'], cellen: [[0, 'adres'], [2, 'adres'], [5, 'adres']], zeg: 'Het adres van de bestelling? Nee: van de klant. Noor staat er drie keer.' },
+  { vet: ['bestel_id', 'pizza'], zeg: 'De pizza van de bestelling. Klinkt goed.' },
+  { vet: ['bestel_id', 'prijs'], cellen: [[0, 'prijs'], [3, 'prijs'], [4, 'prijs']], zeg: 'De prijs van de bestelling? Nee: van de pizza. Margherita staat er drie keer.' },
+  { tabellen: t, zeg: 'Elk ding in een eigen tabel. De bestelling wijst met klant en pizza naar de rest.' },
+  { tabellen: t.map((x, i) => ({ ...x, markeer: i === 0 ? [2] : i === 1 ? [0] : [1] })), zeg: 'Controle: bestelling 3 is nog helemaal terug te lezen.' },
+]
+</script>
+
+<SplitsSpoor :tabel="pizza" :stappen="stappen" groot />
+
+<!--
+VOORDOEN (0:23 tot 0:28). Hardop denken, één klik per denkstap. Ik zeg elke keer dezelfde test: "de ... van de bestelling".
+Klik 1: "Waar gaat één rij over? Over één bestelling. De sleutel is bestel_id, die is voor elke rij anders."
+Klik 2: "De klant van de bestelling. Dat klinkt goed, dus klant blijft."
+Klik 3: "Het adres van de bestelling? Hmm. Het is het adres van de klant. En kijk: Noor staat drie keer met hetzelfde adres. Dit hoort niet in deze tabel."
+Klik 4: "De pizza van de bestelling. Klinkt goed. Blijft."
+Klik 5: "De prijs van de bestelling? Nee, de prijs van de pizza. Margherita staat drie keer met 9. Hoort ook ergens anders."
+Klik 6: "Dus drie dingen: bestelling, klant, pizza. Elk een eigen tabel. De klant krijgt zijn adres, de pizza zijn prijs, en de bestelling houdt klant en pizza als verwijzing."
+Klik 7: "Nu controleer ik: kan ik bestelling 3 nog helemaal teruglezen? Noor, pizza Salami. Adres uit klanten: Kerkstraat 4. Prijs uit pizzas: 11. Niets verloren, niets dubbel."
+Vraag de klas bij klik 7 de controle mee te zeggen. Wat bewust niet: nummers als sleutel voor klant en pizza, klant met dezelfde naam. Zeg vooraf: "Hier is elke naam maar één keer te vinden. In het echt kies je een nummer, zoals in H1.2." De bieb krijgt het nummer op slide 5.
+-->
+
+---
+clicks: 2
+---
+
+# Wij doen: de sportclub
+
+<script setup lang="ts">
+import { sportclub, sportTabellen } from './bieb'
+const stappen = [
+  { zeg: 'Waar gaat één rij over? Test elke kolom: de ... van de inschrijving.' },
+  { vet: ['nr', 'trainer'], cellen: [[0, 'trainer'], [2, 'trainer'], [1, 'trainer'], [4, 'trainer']], zeg: 'De trainer van de inschrijving? Nee: van de sport.' },
+  { tabellen: sportTabellen, zeg: 'Twee tabellen. Controle: inschrijving 5 is Sam, judo, trainer Smid.' },
+]
+</script>
+
+<SplitsSpoor :tabel="sportclub" :stappen="stappen" groot />
+
+<!--
+BEGELEIDE INOEFENING, wij doen (0:28 tot 0:31). Werkblad opdracht 2. De klas zegt de test, ik klik.
+Klik 0: "Waar gaat een rij over?" (Een inschrijving.) De klas test sporter, sport en trainer hardop. Laat een leerling bij "trainer" zeggen dat het gek klinkt.
+Klik 1: de trainer hoort bij de sport. Bos staat twee keer bij voetbal, Smid twee keer bij judo.
+Klik 2: twee tabellen. Vraag: "Staat Sam nu nog dubbel?" Ja, in inschrijvingen, twee keer. Dat mag: Sam is hier alleen een naam en heeft geen eigen gegevens. Vwo kan zeggen dat een lid eigenlijk een eigen tabel verdient (werkblad opdracht 6).
+Controle: welke inschrijving, welke trainer: loop inschrijving 5 samen na.
+-->
+
+---
+clicks: 1
+---
+
+# Jij doet: concertkaartjes
+
+Een kaartje heeft: kaart, bezoeker, adres, concert, datum. Welke tabellen?
+
+<Keuze :opties="['<span style=&quot;font-size:0.72em;line-height:1.2;display:inline-block&quot;>kaartjes(kaart, bezoeker, adres, concert)<br>concerten(concert, datum)</span>', '<span style=&quot;font-size:0.72em;line-height:1.2;display:inline-block&quot;>bezoekers(bezoeker, adres, concert, datum)<br>kaartjes(kaart, bezoeker)</span>', '<span style=&quot;font-size:0.72em;line-height:1.2;display:inline-block&quot;>kaartjes(kaart, bezoeker, concert)<br>bezoekers(bezoeker, adres)<br>concerten(concert, datum)</span>', '<span style=&quot;font-size:0.72em;line-height:1.2;display:inline-block&quot;>kaartjes(kaart)<br>bezoekers(bezoeker, adres)<br>concerten(concert, datum)</span>']" :goed="2" />
+
+<!--
+CONTROLE 4 (0:31 tot 0:34). Doel 3. Eerst één minuut alleen nadenken met de test ("het adres van het kaartje?"), dan wisbordjes tegelijk omhoog.
+Goed: C. Het adres hoort bij de bezoeker, de datum bij het concert, en het kaartje wijst naar beide.
+A: het adres staat nog bij het kaartje: dubbel bij een bezoeker met meer kaartjes. B: de datum en het concert hangen aan de bezoeker.
+D: elke kolom heeft een plek, maar het kaartje wijst nergens meer naar: een kaart weet niet meer van wie hij is. Wijs op de controle: kan ik kaart 3 nog helemaal teruglezen?
+Minder dan 80% goed: opdracht 3 op het werkblad eerst klassikaal doen en het zelfstandig werken inkorten.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Havo: opdracht 3, daarna 4
+- Vwo: opdracht 3, daarna 6a en 6b
+- Klaar? Opdracht 5
+- Lastig? Begin met 3a en 3b
+
+<Timer :minuten="11" />
+
+<!--
+ZELFSTANDIG WERKEN (0:34 tot 0:45). Alleen starten als controle 3 en 4 goed gingen. Anders eerst opdracht 3 klassikaal.
+Budget: havo opdracht 3 in 7 minuten, opdracht 4 in 4. Vwo opdracht 3 in 5, opdracht 6 in 6. Papier: geen computer.
+Ik loop eerst langs de leerlingen die bij controle 3 of 4 een foute letter hadden.
+Wat niet af is, en opdracht 5 en 7, is huiswerk.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Noem twee fouten van dubbele gegevens
+2. Welke kolom hoort niet thuis? Waar zet je hem?
+3. Wat snap je nog niet helemaal?
+
+`afspraken(afspraak, patiënt, tandarts, kamer)`
+
+<!--
+EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+Vraag 1 (doel 1): twee van wijzigen (je vergeet een plek), toevoegen (je moet iets verzinnen) of verwijderen (je raakt iets kwijt).
+Vraag 2 (doel 2 en 3): kamer. De kamer hoort bij de tandarts: tandartsen(tandarts, kamer), en afspraken(afspraak, patiënt, tandarts) wijst ernaar.
+Na de les sorteer ik de briefjes op vraag 2. Dat bepaalt of ik H1.5 begin met één extra splitsopgave.
+-->
+
+---
+layout: end
+---
+
+# Hoe bouw je dit in een database?
+
+Volgende les: een database bouwen met SQL
+
+<!--
+AFSLUITING (0:49 tot 0:50). Vooruitblik op H1.5. We hebben nu vier tabellen op papier: leden, klassen, boeken en uitleningen. Volgende les typen we ze in met SQL, met een computer.
+-->

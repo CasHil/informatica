@@ -26,12 +26,12 @@ clicks: 1
 
 In het pakketjesspel van vorige les. Schrijf de letter op je wisbordje.
 
-<Keuze :opties="['Alleen de boodschap', 'De hele route die het neemt', 'Voor wie het is en van wie', 'Hoe snel het moet aankomen']" :goed="2" />
+<Keuze :opties="['Alleen de boodschap', 'De hele route die het neemt', 'Voor wie, van wie en welk stuk', 'Hoe snel het moet aankomen']" :goed="2" />
 
 <!--
 VOORKENNIS (0:00 tot 0:04). Ophaalvraag uit E1.6. Iedereen schrijft, op mijn teken tegelijk omhoog, daarna klik ik.
-Goed: C. Wie B kiest, denkt dat de afzender de hele route bepaalt: dat is precies wat we straks onderzoeken.
-Wie A kiest, vergeet de buitenkant van het pakketje. Koppel door: "Straks gaat het om de ontvanger: wat schrijf je daar eigenlijk op?"
+Goed: C (Aan, Van en het stuknummer, zoals in E1.6). Wie B kiest, denkt dat de afzender de hele route bepaalt: dat is precies wat we straks onderzoeken.
+Wie A kiest, vergeet de buitenkant van het pakketje. Wie D kiest, verwart de buitenkant met een snelheid. Koppel door: "Straks gaat het om de ontvanger: wat schrijf je daar eigenlijk op?"
 -->
 
 ---
@@ -49,6 +49,7 @@ ONTDEKKEN (0:04 tot 0:12). Rollenspel met de zeven kaarten uit kaarten.md: Sam, 
 De rest van de klas kijkt en heeft een opdracht: "Wie wist de hele route? Schrijf het op."
 Ronde 1 (3 minuten): Sam krijgt het briefje "Stuur Hoi naar example.com", schrijft Aan: example.com en geeft het aan R1. R1 heeft alleen een tabel met adressen en kan niets met een naam. Laat het even vastlopen en vraag de klas: "Wat mist er?"
 Zeg zelf niet dat het een telefoonboek is. Wacht tot iemand het zegt, geef dan het boek aan de DNS-leerling.
+Het adres 203.0.113.80 is verzonnen (voorbeeldreeks): het echte example.com heeft een ander adres. Zeg dat één keer hardop.
 Ronde 2 (3 minuten): Sam vraagt het adres, schrijft Aan: 203.0.113.80 en het pakketje gaat van hand tot hand. Elke router leest alleen zijn tabel.
 Ronde 3 (1 minuut): R2 gaat zitten. Wat doet R1?
 Nabespreking (1 minuut): de kijkers zeggen wat ze zagen. Ik klik pas op de volgende slide als iemand zelf "niemand kende de hele route" heeft gezegd.
@@ -97,6 +98,7 @@ clicks: 2
 UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: de vorm van het adres. Eerst alleen kijken.
 Klik 1: "Vier getallen met punten ertussen." Klik 2: "Elk getal past in één byte, dat zijn 8 bits. Wie weet nog hoeveel waarden dat zijn?" (256, van 0 tot en met 255).
 Deze adressen (192.0.2.x, 198.51.100.x en 203.0.113.x) zijn bij afspraak gereserveerd voor voorbeelden. Ze horen bij geen enkele echte computer, dus ik gebruik ze de hele les.
+Koppel aan E1.6: dit is wat de laag internet als Aan en Van op het pakketje zet. IP is de naam van de afspraak over deze adressen; de 4 is de versie.
 Nog niet: netwerkdeel en apparaatdeel, privéadressen.
 -->
 
@@ -112,7 +114,7 @@ clicks: 1
 CONTROLE 1 (0:16 tot 0:17). Wisbordjes, tegelijk omhoog, dan klikken. Goed: B, want 256 past niet in één byte (het grootste getal is 255).
 Wie A of C kiest, denkt dat een kort getal of een getal met één cijfer ongeldig is: terug naar slide 6, klik 2.
 Wie D kiest, vindt 250 te groot: 250 is kleiner dan 255.
-Minder dan 80% goed: twee voorbeelden op het bord (3.14.15.92 mag niet: te weinig getallen; 10.0.0.300 mag niet).
+Minder dan 80% goed: twee voorbeelden op het bord (3.14.15 mag niet: te weinig getallen; 10.0.0.300 mag niet: te groot).
 -->
 
 ---

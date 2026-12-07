@@ -10,7 +10,7 @@ De golf achter de lijsten is een toon met twee golven in 16 tijdstappen, met een
 
 **b.** Je weet niet wat de golf doet tussen twee metingen. Alles tussen de punten is geraden: de lijn is rechtgetrokken. Bij A kan er van alles gebeurd zijn tussen twee punten, bij C bijna niets.
 
-**c.** Een goed antwoord ligt bij **minstens 4 metingen per golf**. Bij B (4 metingen per golf van 8 stappen) herken je de golf nog, met hoeken. Bij A (2 metingen per golf) herken je hem niet. Neem 3 tot 8 aan als de leerling het kan uitleggen. De regel "meer dan 2 per golf" komt op slide 13 terug.
+**c.** Een goed antwoord ligt bij **minstens 4 metingen per golf**. Bij B (4 metingen per golf van 8 stappen) herken je de golf nog, met hoeken. Bij A (2 metingen per golf) herken je hem niet. Neem 3 tot 8 aan als de leerling het kan uitleggen. De regel "meer dan 2 per golf" komt op slide 13 terug: dat is het minimum om de toonhoogte te houden; voor een mooie vorm (zoals bij B en C) heb je er meer nodig.
 
 ## Opdracht 2
 

@@ -7,12 +7,12 @@
 | **Eindtermen** | F4 (bedreigingen en socio-technische maatregelen benoemen en relateren aan sociale en menselijke factoren), E2 (maatregelen relateren aan architectuurelementen) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | F4.1 De mens als zwakke plek: social engineering |
-| **Volgende les** | P.1 Een kans zien: voor wie maak je wat? (eindproject; deze les belooft daar niets over) |
-| **Voorkennis** | uit F4.1: de vijf hefbomen, "stop, controleer, meld" en schaamte als reden om niets te melden; uit E2: technische maatregelen (zie Aanname) |
+| **Volgende les** | P.1 Een kans zien: voor wie maak je wat? (eindproject; deze les bouwt daar niet op voor) |
+| **Voorkennis** | uit F4.1: de vijf hefbomen, "stop, controleer, meld" en schaamte als reden om niets te melden; uit E2.2 en E2.3: versleuteling, de tweede stap bij het inloggen, updates, back-up (en firewall, hash met zout) |
 
-**Aanname.** E2.1 tot en met E2.3 worden parallel gebouwd en E2.3 bestond nog niet toen ik deze les schreef. Ik neem aan dat E2 minstens deze maatregelen heeft genoemd: tweestapsverificatie, hashes en wachtwoorden, versleuteling, updates, back-up, toegangsbeheer (rollen) en logbestanden. Staat er een anders in E2, pas dan de rechterkant van `components/koppels.ts` aan; de slides lezen daaruit. De slide-notities van slide 2 zeggen hoe je een leerling helpt die niets uit E2 weet: de techniek wordt in slide 7, 9 en 11 opnieuw kort uitgelegd, zonder dat de les ervan afhangt. F4.1 is gebouwd: de hefbomen, de drie stappen en slide 17 (schaamte) komen hier terug.
+**Aansluiting met E2.** E2.2 leert versleuteling, E2.3 leert hash met zout, de tweede stap bij het inloggen, updates, firewall en back-up, elk gekoppeld aan een laag. Alleen die gebruikt de les als "techniek uit E2": de tweede stap (hier tweestapsverificatie genoemd), updates, back-up en versleuteling. Drie technieken in de les staan niet in E2 en zijn hier nieuw: de goedkeuringsstap (vierogenprincipe), accounts met rollen (minste rechten) en logbestanden (meldcultuur). Ook de wachtwoordmanager is nieuw, en E2.3 laat bewust weg hoe je een wachtwoord kiest ("dat is een gewoonte, F4"). De slides en het werkblad zeggen daarom bij elke techniek of hij uit E2 komt of nieuw is (`uitE2` in `components/koppels.ts`), en de drie nieuwe technieken krijgen één regel uitleg als "wat het systeem doet". Dat is de bewuste keuze: de les gaat over de afspraak, niet over de techniek. F4.1 is de vorige les: de hefbomen, de drie stappen en slide 17 (schaamte) komen hier terug.
 
 ## Leerdoelen
 
@@ -20,7 +20,7 @@ Aan het eind van deze les kan de leerling:
 
 1. bij een afspraak (zoals updatebeleid of vierogenprincipe) de technische maatregel noemen die hem steunt, en zeggen wat misgaat zonder de afspraak;
 2. uitleggen waarom een zware regel mislukt: mensen kiezen de weg met de minste moeite, dus de veilige weg moet de makkelijkste zijn;
-3. vijf concrete afspraken schrijven voor het gedeelde account van een schoolclub, getoetst met vier vragen.
+3. afspraken schrijven voor het gedeelde account van een schoolclub (wie, wat, wanneer, met techniek) en één ervan toetsen met vier vragen.
 
 Waarom dit ertoe doet: techniek alleen beschermt niet als mensen hem omzeilen, en afspraken zonder techniek worden vergeten. Wie beide kan combineren, kan een club of bedrijf echt beveiligen, zonder dat het van één klik of één persoon afhangt.
 
@@ -57,7 +57,7 @@ Tijden bij elkaar: 4 + 3 + 4 + 1 + 1 + 3 + 1 + 3 + 1 + 3 + 1 + 2 + 2 + 1 + 4 + 1
 **Slide 2, 4 minuten.** Iedereen schrijft op het wisbordje twee dingen: een hefboom uit F4.1 en een technische maatregel uit E2. Op mijn teken tegelijk omhoog.
 
 - Goed uit F4.1: haast, autoriteit, angst, beloning, vertrouwdheid.
-- Goed uit E2: bijvoorbeeld versleuteling, hash, tweestapsverificatie, updates, back-up (wat E2 behandelde).
+- Goed uit E2: versleuteling, hash met zout, de tweede stap (tweestapsverificatie), updates, firewall of back-up. Toegangsbeheer en logbestanden zijn niet uit E2 maar mogen als bonus.
 - Ik vraag twee leerlingen: "Hoe hangen die twee samen?" Een goed antwoord: een aanvaller gaat om de techniek heen via de mens. Dat is het punt van F4.1. Vandaag de andere kant: wat doet een club eraan?
 - Wie niets uit E2 kan noemen, krijgt dat later in de les opnieuw. Ik zeg alleen: "Dat komt zo."
 - Ik controleer ook of de klas "stop, controleer, meld" nog kent (kijk eerst naar de exit-tickets van F4.1).
@@ -69,9 +69,9 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | Stap | Slide | Het ene nieuwe idee | Wat er niet bij komt |
 | --- | --- | --- | --- |
 | 0 | 3 tot 5 | Mensen nemen de weg met de minste moeite; een zware regel wordt omzeild (zelf ontdekt) | Nog geen namen van afspraken; geen oordeel over leden |
-| 1 | 7 | Een afspraak en een techniek steunen elkaar: wachtwoordmanager en tweestapsverificatie, updatebeleid | Hoe tweestapsverificatie technisch werkt; dat is E2 |
-| 2 | 9 | Je beperkt de schade van één mens of één fout: vierogenprincipe, minste rechten | Rollen of rechten instellen in een echt systeem |
-| 3 | 11 | Je regelt vooraf wat er gebeurt als het misgaat: meldcultuur, incidentplan | Een volledig noodplan of juridische meldplicht |
+| 1 | 7 | Een afspraak en een techniek steunen elkaar: wachtwoordmanager en tweestapsverificatie, updatebeleid | Hoe de tweede stap technisch werkt; dat staat in E2.3 |
+| 2 | 9 | Je beperkt de schade van één mens of één fout: vierogenprincipe, minste rechten (de technieken daarbij zijn nieuw, niet uit E2; één regel uitleg) | Rollen of rechten instellen in een echt systeem |
+| 3 | 11 | Je regelt vooraf wat er gebeurt als het misgaat: meldcultuur, incidentplan (logbestand is nieuw, back-up en versleuteling kennen ze uit E2) | Een volledig noodplan of juridische meldplicht |
 | 4 | 13 | Vier vragen om een afspraak te toetsen: concreet, makkelijker dan de omweg, techniek erbij, zonder straf | Beleid voor een bedrijf of een school |
 
 **Ontdekken (slide 3 tot en met 5, 8 minuten).**
@@ -135,21 +135,21 @@ Wat de foute antwoorden betekenen:
 | --- | --- | --- | --- | --- |
 | 2 | Vijf afspraken voor het clubaccount (wie, wat, wanneer, techniek) | in de les, met zinsbouw | in de les, zonder zinsbouw | havo 10, vwo 7 |
 | 2b | Voor twee afspraken: de omweg die mensen kiezen, en hoe de veilige weg makkelijker wordt | extra | in de les | vwo 3 |
-| 3 | Koppel zes afspraken aan hun techniek en wat misgaat | huiswerk | huiswerk | 10 |
+| 3 | Koppel drie afspraken aan hun techniek en wat misgaat | huiswerk | huiswerk | 5 |
 | 4 | Drie slechte afspraken toetsen met de vier vragen en verbeteren | huiswerk | huiswerk | 10 |
 | 5 | Een incidentplan voor de Fotoclub in vijf regels | extra | extra | 8 |
 
 Opstarten (werkblad pakken, lezen): 1 minuut. Havo: 1 + 10 = 11. Vwo: 1 + 7 + 3 = 11. Een leerling die klaar is begint aan opdracht 5. Computer is niet nodig.
 
-Huiswerk: havo opdracht 3 en 4 (ongeveer 20 minuten, 2 x 10); vwo opdracht 3 en 4 (ongeveer 20 minuten) plus opdracht 5 als die niet af is (ongeveer 5 minuten).
+Huiswerk: havo opdracht 3 en 4 (ongeveer 15 minuten, 5 + 10); vwo opdracht 3 en 4 (ongeveer 15 minuten, met de vwo-vraag erbij 20) plus opdracht 5 als die niet af is (ongeveer 5 minuten).
 
 ## Afsluiting (exit-ticket)
 
 **Slide 18, 4 minuten, en slide 19 (1 minuut).** Drie vragen op een briefje, naam erop, inleveren bij de deur.
 
-1. Noem een afspraak, haar techniek en wat zonder de afspraak misgaat. (doel 1; bijvoorbeeld updatebeleid, updates dichten kwetsbaarheden, zonder de afspraak blijven de gaten open)
-2. "Wijzig je wachtwoord elke week": waarom mislukt dat? (doel 2; het is zwaar, mensen kiezen de omweg zoals Wachtwoord1, Wachtwoord2 of een geeltje; beter is een wachtwoordmanager met één sterk wachtwoord)
-3. Schrijf één afspraak die aan drie van de vier vragen voldoet. (doel 3; concreet, makkelijker dan de omweg, een techniek, zonder straf)
+1. Een afspraak, haar techniek, en wat zonder de afspraak misgaat. (doel 1; bijvoorbeeld updatebeleid, updates dichten kwetsbaarheden, zonder de afspraak blijven de gaten open)
+2. Waarom mislukt "elke week een nieuw wachtwoord"? (doel 2; het is zwaar, mensen kiezen de omweg zoals Wachtwoord1, Wachtwoord2 of een geeltje; beter is een wachtwoordmanager met één sterk wachtwoord)
+3. Schrijf één afspraak die aan drie van de vier vragen voldoet (op de slide: "drie vragen haalt"). (doel 3; concreet, makkelijker dan de omweg, een techniek, zonder straf)
 
 Na de les sorteer ik de briefjes op vraag 3. Wie bij vraag 3 meer dan één van de vier vragen mist, laat ik opdracht 4 thuis eerst maken en geef ik het briefje terug met een vraag.
 
@@ -178,7 +178,7 @@ Slide 19 sluit F4 af: techniek zonder afspraken wordt omzeild, afspraken zonder 
 - Deck: `slides.md` in deze map (`npm run les -- F4.2` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- De zes paren afspraak en techniek staan in `components/koppels.ts`; het beeld van slide 4 in `components/MinsteWeerstand.vue`. Wil je een afspraak aanpassen, doe dat in `koppels.ts`.
+- De zes paren afspraak en techniek staan in `components/koppels.ts`; het beeld van slide 4 in `components/MinsteWeerstand.vue`. Wil je een afspraak aanpassen, doe dat in `koppels.ts`; het label "Techniek uit E2" of "Techniek (nieuw)" volgt uit `uitE2`.
 - De Fotoclub, de leden (Noor, Sam, Yara, Daan) en de voorzitter zijn verzonnen. Er komen geen echte organisaties, wachtwoorden of cijferreeksen in voor.
-- Feitelijke uitspraken: dat tweestapsverificatie, updates, rollen, back-ups en logbestanden standaardmaatregelen zijn, staat in elke inleiding over informatiebeveiliging. Over de vraag of een wachtwoord regelmatig wisselen helpt (slide 17 en exit-ticket 2): de aanbeveling van onder andere het Nationaal Cyber Security Centrum en het Amerikaanse NIST is om niet te verplichten wisselen zonder reden, omdat het omwegen oplevert. nakijken: de actuele tekst op ncsc.nl en pages.nist.gov (NIST SP 800-63B), geraadpleegd december 2026; deze les noemt de bronnen niet op de slides.
+- Feitelijke uitspraken: dat tweestapsverificatie, updates, rollen, back-ups en logbestanden standaardmaatregelen zijn, staat in elke inleiding over informatiebeveiliging. Over de vraag of een wachtwoord regelmatig wisselen helpt (slide 3, slide 4 en exit-ticket 2): de aanbeveling van onder andere het Nationaal Cyber Security Centrum en het Amerikaanse NIST is om niet te verplichten wisselen zonder reden, omdat het omwegen oplevert. nakijken: de actuele tekst op ncsc.nl en pages.nist.gov (NIST SP 800-63B), geraadpleegd december 2026; deze les noemt de bronnen niet op de slides.
 - Taal: "wachtwoordmanager", "tweestapsverificatie", "vierogenprincipe", "minste rechten", "meldcultuur", "incidentplan", "updatebeleid". Dezelfde termen staan op de slides, het werkblad en de antwoorden.

@@ -1,0 +1,30 @@
+-- Repaircafe De Schroef: alle rijen. Alle namen en gegevens zijn verzonnen.
+-- Werkt alleen als je tabellen de namen van het namenblad hebben.
+INSERT INTO tafels (tafel, ruimte) VALUES ('Fietsen', 'Hal');
+INSERT INTO tafels (tafel, ruimte) VALUES ('Elektronica', 'Zaal 1');
+INSERT INTO tafels (tafel, ruimte) VALUES ('Kleding', 'Zaal 2');
+INSERT INTO vrijwilligers (vrijwilliger_id, naam, tafel) VALUES (1, 'Ties', 'Fietsen');
+INSERT INTO vrijwilligers (vrijwilliger_id, naam, tafel) VALUES (2, 'Lotte', 'Fietsen');
+INSERT INTO vrijwilligers (vrijwilliger_id, naam, tafel) VALUES (3, 'Milan', 'Elektronica');
+INSERT INTO vrijwilligers (vrijwilliger_id, naam, tafel) VALUES (4, 'Fenna', 'Elektronica');
+INSERT INTO vrijwilligers (vrijwilliger_id, naam, tafel) VALUES (5, 'Joris', 'Kleding');
+INSERT INTO bezoekers (bezoeker_id, naam, wijk) VALUES (1, 'Sam', 'Noord');
+INSERT INTO bezoekers (bezoeker_id, naam, wijk) VALUES (2, 'Noor', 'Zuid');
+INSERT INTO bezoekers (bezoeker_id, naam, wijk) VALUES (3, 'Daan', 'Noord');
+INSERT INTO bezoekers (bezoeker_id, naam, wijk) VALUES (4, 'Yara', 'Oost');
+INSERT INTO bezoekers (bezoeker_id, naam, wijk) VALUES (5, 'Ravi', 'Zuid');
+INSERT INTO bezoekers (bezoeker_id, naam, wijk) VALUES (6, 'Mila', 'Noord');
+INSERT INTO reparaties (reparatie_id, bezoeker_id, vrijwilliger_id, voorwerp, datum, uitkomst) VALUES (1, 1, 1, 'fiets', '2026-09-05', 'gerepareerd');
+INSERT INTO reparaties (reparatie_id, bezoeker_id, vrijwilliger_id, voorwerp, datum, uitkomst) VALUES (2, 2, 3, 'koptelefoon', '2026-09-05', 'niet gelukt');
+INSERT INTO reparaties (reparatie_id, bezoeker_id, vrijwilliger_id, voorwerp, datum, uitkomst) VALUES (3, 3, 5, 'jas', '2026-09-05', 'gerepareerd');
+INSERT INTO reparaties (reparatie_id, bezoeker_id, vrijwilliger_id, voorwerp, datum, uitkomst) VALUES (4, 4, 2, 'fiets', '2026-09-05', 'onderdeel besteld');
+INSERT INTO reparaties (reparatie_id, bezoeker_id, vrijwilliger_id, voorwerp, datum, uitkomst) VALUES (5, 1, 4, 'lamp', '2026-10-03', 'gerepareerd');
+INSERT INTO reparaties (reparatie_id, bezoeker_id, vrijwilliger_id, voorwerp, datum, uitkomst) VALUES (6, 4, 2, 'fiets', '2026-10-03', 'gerepareerd');
+INSERT INTO reparaties (reparatie_id, bezoeker_id, vrijwilliger_id, voorwerp, datum, uitkomst) VALUES (7, 5, 3, 'radio', '2026-10-03', 'gerepareerd');
+INSERT INTO reparaties (reparatie_id, bezoeker_id, vrijwilliger_id, voorwerp, datum, uitkomst) VALUES (8, 6, 5, 'broek', '2026-10-03', 'gerepareerd');
+INSERT INTO reparaties (reparatie_id, bezoeker_id, vrijwilliger_id, voorwerp, datum, uitkomst) VALUES (9, 1, 1, 'fiets', '2026-11-07', 'gerepareerd');
+INSERT INTO reparaties (reparatie_id, bezoeker_id, vrijwilliger_id, voorwerp, datum, uitkomst) VALUES (10, 2, 4, 'stofzuiger', '2026-11-07', 'niet gelukt');
+INSERT INTO reparaties (reparatie_id, bezoeker_id, vrijwilliger_id, voorwerp, datum, uitkomst) VALUES (11, 3, 1, 'fiets', '2026-11-07', 'gerepareerd');
+INSERT INTO reparaties (reparatie_id, bezoeker_id, vrijwilliger_id, voorwerp, datum, uitkomst) VALUES (12, 6, 4, 'speaker', '2026-11-07', 'gerepareerd');
+INSERT INTO reparaties (reparatie_id, bezoeker_id, vrijwilliger_id, voorwerp, datum, uitkomst) VALUES (13, 5, 5, 'rok', '2026-11-07', 'niet gelukt');
+INSERT INTO reparaties (reparatie_id, bezoeker_id, vrijwilliger_id, voorwerp, datum, uitkomst) VALUES (14, 1, 2, 'fiets', '2026-11-07', 'onderdeel besteld');

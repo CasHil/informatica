@@ -7,12 +7,12 @@
 | **Eindtermen** | F3 (redeneren over de gevolgen van informatica voor persoonlijke vrijheid) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | F3.1 Wat weten ze van jou? |
 | **Volgende les** | F3.3 Gemak tegen vrijheid: een dilemma |
 | **Voorkennis** | een profiel (wat je afleidt uit gegevens die je bij elkaar zet) en "een nummer zonder naam kan herleidbaar zijn" ([F3.1](../F3.1-wat-weten-ze-van-jou/lesplan.md)) |
 
-**Aanname:** F3.1 is gegeven. Taal van de les is Nederlands recht en de AVG; ik vergelijk niet met andere landen. Leerlingen van 15 of 16 zijn de doelgroep, daarom staat de leeftijd voor toestemming centraal. Ik neem aan dat de leerlingen de woorden persoonlijke levenssfeer en privacy uit F2.1 en F2.2 kennen, maar ik leun er niet op. Alle personen en bedrijven zijn verzonnen: Noor, Daan, Sam, Yara en Webwinkel Zonnebloem BV.
+**Aanname:** F3.1 is gegeven. Het recht in deze les is de AVG zoals die in Nederland geldt; ik vergelijk niet met andere landen. Leerlingen van 15 of 16 zijn de doelgroep, daarom staat de leeftijd voor toestemming centraal. Ik neem aan dat de leerlingen de woorden persoonlijke levenssfeer en privacy uit F2.1 en F2.2 kennen, maar ik leun er niet op. Alle personen en bedrijven zijn verzonnen: Noor, Daan, Sam, Yara en Webwinkel Zonnebloem BV.
 
 ## Leerdoelen
 
@@ -46,7 +46,7 @@ De doelen komen op slide 6, na de ontdekking: de leerlingen verzinnen eerst zelf
 
 Tijd: 3 + 8 + 1 + 2 + 3 + 3 + 3 + 3 + 4 + 1 + 5 + 8 + 5 + 1 = 50 minuten.
 
-Loopt de les uit: sla stap 3 over (slide 12 en 13, toestemming en de leeftijd) en laat de leerlingen de samenvatting onderaan het werkblad lezen; sla opdracht 3 over. Sla het exit-ticket nooit over. De les is vol; liever dan hollen, verschuif ik stap 3 naar huiswerk.
+Loopt de les uit: sla stap 3 over (slide 12 en 13, toestemming en de leeftijd) en laat de leerlingen de samenvatting onderaan het werkblad lezen; sla opdracht 3 over. Sla het exit-ticket nooit over. De les is vol; liever dan hollen, verschuif ik stap 3 naar huiswerk. Controle 4 vervalt dan ook.
 
 ## Voorkennis activeren
 
@@ -101,7 +101,7 @@ Zes controlemomenten. Elk moment: iedereen antwoordt tegelijk op een wisbordje, 
 | 3 | 11 | Webshop gebruikt je adres om te bezorgen: welke reden? | B (overeenkomst uitvoeren) | 2 | Slide 10 opnieuw: "Wat zou je zonder deze reden niet kunnen?" |
 | 4 | 13 | Welke is geldige toestemming? | D (zelf aanvinken, uitleg, intrekbaar) | 2 | Voorbeeld: "Accepteren" of "Meer opties" |
 | 5 | 17 | Hoeveel tijd heeft het bedrijf om te antwoorden? | C (een maand) | 3 | Slide 14, klik 4 |
-| 6 | 18 | Eerste zin van "wat wil ik" op het wisbordje (de hele brief in opdracht 4b heeft minstens vier vragen) | Kopie plus minstens twee van de vragen | 3 | Opdracht 4b klassikaal |
+| 6 | 18 | Eerste zin van "wat wil ik" op het wisbordje (de hele brief in opdracht 4b heeft de kopie en minstens drie van de vier vragen) | Kopie plus minstens twee van de vier vragen | 3 | Opdracht 4b klassikaal |
 
 **Begeleide inoefening (slide 18, 5 minuten), werkblad opdracht 4.**
 
@@ -127,12 +127,12 @@ Wat de foute antwoorden betekenen:
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
 | 4c, 4d | Bewijs, termijn en wat als er geen antwoord komt | afmaken | afmaken | 2 |
-| 2 | Persoonsgegeven of niet | in de les, alle acht | alleen het sterretje, 3 min | 5 havo, 3 vwo |
-| 3 | De reden (grondslag) | in de les | overslaan | 3 |
-| 5 | Wissen en bewaren: recht tegenover grondslag | extra | in de les | 5 |
+| 2 | Persoonsgegeven of niet | in de les, alle acht | alleen de sterretjes | 4 havo, 2 vwo |
+| 3 | De reden (grondslag) | in de les | overslaan | 2 |
+| 5a, 5b | Wissen en bewaren: recht tegenover grondslag | extra | in de les | 4 |
 | 6 | Kijk bij een echte dienst | huiswerk | huiswerk | 10 |
 
-Huiswerk: opdracht 6 voor iedereen, ongeveer 10 minuten, niet inleveren. Havo maakt opdracht 3 af als dat niet lukte (ongeveer 3 minuten extra). Vwo maakt opdracht 5 af (ongeveer 5 minuten extra).
+Per route: havo 2 + 4 + 2 = 8 minuten, vwo 2 + 2 + 4 = 8 minuten. Huiswerk: opdracht 6 voor iedereen, ongeveer 10 minuten, niet inleveren. Havo maakt opdracht 3 af als dat niet lukte (ongeveer 2 minuten extra). Vwo maakt opdracht 5c af (ongeveer 3 minuten extra).
 
 ## Afsluiting (exit-ticket)
 
@@ -152,7 +152,7 @@ Slide 21 is de vooruitblik: mag de school je gezicht scannen? Dat is F3.3.
 - **Havo:** de rechten en de redenen toepassen op herkenbare voorbeelden (opdracht 2 en 3). De brief is de kern.
 - **Vwo:** opdracht 5 laat zien dat een recht grenzen heeft: het recht op vergetelheid botst met een wettelijke bewaarplicht. De leerling redeneert met "recht" en "grondslag", en legt uit welke delen van Noors verzoek wel en niet kunnen. Dat is een voorproef op het afwegen in F3.3.
 - **Sneller klaar (beide):** opdracht 6 alvast beginnen.
-- **Meer steun nodig:** opdracht 4b klassikaal; de vijf vragen staan op slide 16.
+- **Meer steun nodig:** opdracht 4b klassikaal; de vier vragen staan op slide 16.
 
 ## Misconcepties
 

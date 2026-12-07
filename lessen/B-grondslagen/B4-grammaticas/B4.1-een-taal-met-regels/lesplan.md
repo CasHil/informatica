@@ -7,12 +7,12 @@
 | **Eindtermen** | B4 (grammatica's gebruiken om talen te beschrijven) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | B3.4 Van automaat naar programma (vwo: daarna B3.5 Wat een eindige automaat niet kan) |
 | **Volgende les** | B4.2 Afleiden en ontleedbomen |
-| **Voorkennis** | een SyntaxError is een fout in de vorm van de code (D1.1, D2.2); een string is een rij tekens (D1.15); een automaat accepteert of verwerpt een rij tekens (B3) |
+| **Voorkennis** | een SyntaxError is een fout in de vorm van de code (D1.1, D2.2); een string is een rij tekens (D1.15); een eindige automaat accepteert of wijst een rij tekens af (B3.1 tot en met B3.3) |
 
-**Aanname over B3.** B3 is parallel gebouwd en ik heb het niet gelezen. Ik ga ervan uit dat leerlingen een eindige automaat kennen die een rij tekens accepteert of verwerpt. Deze les leunt daar niet op: de ophaalvraag gaat over Python. Wie wil, legt in de uitleg het verband: een automaat beslist of een woord erbij hoort, een grammatica maakt de woorden. Dat verband werk ik hier niet uit; dat hoort bij B4.5.
+**Aansluiting op B3.** B3.3 en B3.5 lieten "alle woorden die een automaat accepteert" zien, zonder er een naam voor te geven. Op slide 5 zeg ik in één zin: "Dat waren ook woorden van een taal: een automaat beslist of een woord erbij hoort, een grammatica maakt de woorden." Verder leunt deze les niet op B3: de ophaalvraag gaat over Python. Havo komt van B3.4, vwo van B3.5; B3.5 belooft vwo dat opdracht 6 de taal ab, aabb, aaabbb pakt, en dat staat hier. Ik zeg "afgewezen", zoals in B3. Het verband tussen grammatica en automaat werk ik hier niet uit; dat is B4.5.
 
 ## Leerdoelen
 
@@ -133,14 +133,14 @@ Wat de foute antwoorden betekenen:
 | --- | --- | --- | --- | --- |
 | 2 | Hoort het erbij? | 3 | wie opdracht 1 lastig vond | wie opdracht 1 lastig vond |
 | 3 | Een regel aanpassen | 3 (a, b) | in de les | in de les, ook 3c |
-| 4 | De Somtaal uitbreiden | 3 | in de les | in de les |
-| 5 | Kloktijden | 4 | in de les | huiswerk |
+| 4 | De Somtaal uitbreiden | 3 (a, b) | in de les | in de les |
+| 5 | Kloktijden | 4 (alleen a) | in de les | huiswerk |
 | 6 | Grammatica's bedenken | 4 | extra | in de les |
 | 7 | Python zelf testen | 10 (met opstarten) | extra | extra |
 
 Havo: 3 + 3 + 4 = 10 minuten. Vwo: 3 + 3 + 4 = 10 minuten (opdracht 3, 4 en 6). Wie opdracht 2 doet, slaat opdracht 5 of 6 over. Opdracht 2 tot en met 6 kunnen op papier; opdracht 7 heeft een computer nodig en is extra of huiswerk.
 
-Huiswerk: havo opdracht 5 en 7 (ongeveer 15 minuten); vwo de rest van opdracht 6, 5 en 7 (ongeveer 20 minuten).
+Huiswerk: havo opdracht 4c, de rest van 5 en 7 (ongeveer 20 minuten); vwo de rest van opdracht 6, 5 en 7 (ongeveer 25 minuten).
 
 ## Afsluiting (exit-ticket)
 
@@ -179,5 +179,5 @@ Slide 19 is de vooruitblik: een woord maken is één ding, maar wat zegt de stru
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Een computer met Python voor slide 16 (de klas ziet het scherm van de docent) en voor opdracht 7 van het werkblad (mag ook als huiswerk).
 - Slide 4 is interactief en hangt niet aan het kliknummer. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
-- Foutmeldingen op slide 2 en 16 zijn van Python 3.11 en nieuwer. Slide 2: `cannot assign to literal here. Maybe you meant '==' instead of '='?` is er sinds Python 3.10; nakijken: in oudere versies staat er alleen `cannot assign to literal`. Slide 16: `leading zeros in decimal integer literals are not permitted; use an 0o prefix for octal integers` staat naar mijn weten ook in oudere Python 3-versies zo (nakijken); `4 2` geeft `invalid syntax`. Gecontroleerd alleen met Python 3.13.
+- Foutmeldingen op slide 2 en 16 zijn van Python 3.11 en nieuwer. Slide 2: `cannot assign to literal here. Maybe you meant '==' instead of '='?` is er sinds Python 3.10; in oudere versies staat er alleen `cannot assign to literal`. Slide 16: `leading zeros in decimal integer literals are not permitted; use an 0o prefix for octal integers` en `4 2` geeft `invalid syntax`. Gecontroleerd alleen met Python 3.13; in oudere 3.x-versies kan de tekst van de `007`-melding afwijken, dan is de boodschap nog dezelfde (voorloopnullen mogen niet).
 - De afspraak "hoofdletters zijn nonterminals" geldt in deze les en in B4.2. B4.3 laat een tweede schrijfwijze zien (BNF met `<...>`); noem dat dan een nieuwe notatie voor dezelfde regels.

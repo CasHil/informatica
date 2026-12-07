@@ -28,7 +28,7 @@ De ernst van een probleem bepaal je met drie vragen: **hoe vaak** komt het voor,
 | 3 | Groot | De taak mislukt of kost veel moeite |
 | 4 | Ramp | Schade aan geld of gegevens |
 
-## Opdracht 2: de beoordeling (havo minimaal 4 problemen, vwo minimaal 5)
+## Opdracht 2: de beoordeling (havo minimaal 3 problemen, vwo minimaal 4)
 
 Kies uit de problemen van opdracht 1 en beschrijf elk probleem in drie delen. Noem het nummer van de vuistregel, geef een ernst van 1 tot 4 en schrijf de reden. Vwo: noem in de reden alle drie de vragen.
 
@@ -37,9 +37,8 @@ Kies uit de problemen van opdracht 1 en beschrijf elk probleem in drie delen. No
 | 1 | | | | |
 | 2 | | | | |
 | 3 | | | | |
-| 4 | | | | |
-| 5 (vwo) | | | | |
-| 6 (havo: huiswerk) | | | | |
+| 4 (vwo) | | | | |
+| 5 (havo: huiswerk) | | | | |
 
 ## Opdracht 3: verbeter het ergste probleem (schets)
 

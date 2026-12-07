@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<title>Klikbaar prototype</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--
+  KLIKBAAR PROTOTYPE, zonder installeren. Dubbelklik op dit bestand: het opent in je browser.
+  Wat je mag aanpassen: alleen de teksten tussen de tekens > en <, en de namen achter href="#...".
+  Elk blok <section class="scherm" id="naam"> is één scherm. Een knop (<a>) leidt naar het scherm
+  waarvan de naam achter href="#" staat. Een scherm toevoegen: kopieer een blok en geef het een nieuwe id.
+-->
+<style>
+  body { font-family: system-ui, sans-serif; background: #F5EFE0; color: #1B1F1C; margin: 0; padding: 20px; }
+  .scherm { display: none; width: 320px; min-height: 480px; margin: 0 auto; background: #fff;
+            border: 4px solid #1E3A2B; border-radius: 18px; overflow: hidden; }
+  .scherm:target { display: block; }
+  body:not(:has(:target)) #lijst { display: block; }   /* begin op het scherm met id="lijst" */
+  h1 { margin: 0; padding: 12px 16px; background: #1E3A2B; color: #F5EFE0; font-size: 20px; }
+  p, .rij { margin: 14px 16px; font-size: 18px; }
+  .rij { background: #EDE5D0; border-radius: 6px; padding: 8px 10px; }
+  .knop { display: block; margin: 12px 16px; padding: 12px; text-align: center; font-size: 18px; font-weight: 700;
+          background: #1E3A2B; color: #F5EFE0; border-radius: 8px; text-decoration: none; }
+  .stil { background: #fff; color: #1E3A2B; border: 3px solid #1E3A2B; }
+</style>
+</head>
+<body>
+
+<section class="scherm" id="lijst">
+  <h1>Mijn leningen</h1>
+  <div class="rij">Oplader USB-C, tot 14 dec</div>
+  <a class="knop" href="#vraag">Verleng</a>
+  <div class="rij">HDMI-kabel, tot 17 dec</div>
+  <a class="knop" href="#vraag">Verleng</a>
+</section>
+
+<section class="scherm" id="vraag">
+  <h1>Verleng oplader</h1>
+  <p>Nieuwe datum: 21 dec</p>
+  <a class="knop" href="#klaar">Bevestig</a>
+  <a class="knop stil" href="#lijst">Annuleer</a>
+</section>
+
+<section class="scherm" id="klaar">
+  <h1>Gelukt</h1>
+  <p>Verlengd tot 21 dec.</p>
+  <a class="knop" href="#lijst">Naar mijn leningen</a>
+</section>
+
+</body>
+</html>

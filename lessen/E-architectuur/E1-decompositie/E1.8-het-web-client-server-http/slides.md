@@ -50,12 +50,15 @@ Content-Length: 1256
 ...
 ```
 
+Vereenvoudigd voorbeeld, afgekort. Het echte antwoord heeft meer regels.
+
 <!--
 ONTDEKKEN (0:04 tot 0:12). Dit is (afgekort) wat example.com terugstuurt als je de site opent. Nog geen woorden als verzoek, client of statuscode.
 Opdracht in tweetallen, 3 minuten: "Schrijf op een briefje het bericht dat de browser stuurde om dit terug te krijgen. Zo kort mogelijk, maar de server moet weten wat je wilt."
 Loop rond en luister: wie schrijft "geef me example.com" en wie noemt een pagina? Kies drie briefjes voor de klas: één kort, één met pagina, één met de computernaam.
 Vragen die helpen: "Wat moet de server weten?" "Welke van de twee is voldoende?"
-Liever live: laat het script uit het werkblad (opdracht 5) in de klas draaien en toon de uitvoer. Dit slide is de terugval.
+Dit is een vereenvoudigd voorbeeld, uit het hoofd opgeschreven en niet gemeten: het echte antwoord van example.com heeft meer kopregels en andere waarden. Zeg dat hardop.
+Liever live: laat het script uit het werkblad (opdracht 7) in de klas draaien en toon de uitvoer. Deze slide is de terugval.
 -->
 
 ---
@@ -80,12 +83,14 @@ Content-Length: 1256
 
 </v-click>
 
+Vereenvoudigd voorbeeld, afgekort.
+
 <!--
 ONTDEKKEN (nog 0:04 tot 0:12, minuut 7 tot 9). Eerst alleen het verzoek: vergelijk met de briefjes. Wat hadden jullie, wat niet? "GET" betekent: geef mij. "/" is de pagina (de voorpagina). "Host" is de computer.
 Klik 1: zet het begin van het antwoord eronder. Vraag: "Waar staat in het antwoord dat het gelukt is?" De klas wijst: de eerste regel, het getal 200.
 Beide zijn gewone tekst. Niemand hoeft het te raden: de browser en de server hebben afgesproken hoe die tekst eruitziet.
 Die afspraak heet HTTP: dat zeg ik pas op de volgende slide.
-Dit verzoek is wat het Python-script uit het werkblad stuurt. Een browser stuurt meer regels mee (bijvoorbeeld welke taal je wilt), maar de eerste twee zijn dezelfde.
+Dit verzoek is wat het Python-script uit het werkblad (opdracht 7) stuurt. Het antwoord is een vereenvoudigd voorbeeld, niet gemeten. Een browser stuurt meer regels mee (bijvoorbeeld welke taal je wilt), maar de eerste twee zijn dezelfde.
 -->
 
 ---
@@ -97,7 +102,7 @@ build: words
 
 <!--
 ONTDEKKEN (0:12). De ontdekking in één zin. Nu de namen: de browser is de client (degene die vraagt), de computer met de website is de server, het bericht van de browser is het verzoek, het bericht terug is het antwoord. De afspraak over hoe die berichten eruitzien heet HTTP.
-Eén zin over lagen: de browser is een programma in de toepassingslaag; in E1.9 zetten we alles in lagen.
+Eén zin over lagen: de browser is een programma in de toepassingslaag (E1.1), en HTTP is de afspraak van die laag (de laag toepassing uit E1.6). In E1.9 zetten we alles in lagen.
 -->
 
 ---

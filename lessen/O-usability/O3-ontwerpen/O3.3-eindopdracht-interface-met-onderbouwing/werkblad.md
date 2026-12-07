@@ -1,0 +1,118 @@
+# Werkblad O3.3: Eindopdracht, een interface met onderbouwing
+
+Naam: ............................................  Klas: ..............
+
+Je maakt vandaag de onderbouwing van het ontwerp uit O3.2. Het dossier van O3.2 ligt naast je. Het ontwerp en de test zijn van jullie tweetal; de onderbouwing, de terugblik en het logboek schrijf je alleen. De apps (Studieplek, Broodkar, Roosterbord, Fietsklik) zijn verzonnen.
+
+## Wat lever je in?
+
+- [ ] Het dossier uit O3.2: blad 1 tot en met 4 compleet, versie 2 getekend
+- [ ] Alle vier de mijlpalen afgetekend (of met een reden genoteerd)
+- [ ] Een onderbouwing van elke ontwerpkeuze (havo drie, vwo vier)
+- [ ] De terugblik
+- [ ] Het logboek, met je hulp genoteerd
+
+## De planning
+
+| Wanneer | Wat | Wie tekent af |
+| --- | --- | --- |
+| O3.2 (les) | Mijlpaal 1 en 2, zoveel mogelijk van 3 | docent, testers |
+| Thuis (ongeveer 15 minuten) | Dossier afmaken: blad 1 tot en met 3 | jij |
+| O3.3, 0:00 tot 0:15 | Instructie en uitleg van de beoordeling | |
+| O3.3, 0:15 tot 0:44 | Onderbouwing, terugblik en logboek schrijven, collegiale check om 0:30. Docent tekent mijlpaal 3 en 4 af, met een vraag aan jullie allebei | jij schrijft, docent tekent af |
+| O3.3, 0:44 | Inleveren, of een dag afspreken voor wat niet af is | docent |
+
+## Een onderbouwing in vier delen
+
+Gebruik per keuze dezelfde vier delen. Neem de keuzes en de verwachtingen uit blad 1 van je dossier en de uitslag uit blad 2 en 3.
+
+| Onderbouwing 1 | |
+| --- | --- |
+| **De keuze** (zo concreet dat je hem kunt tekenen) | |
+| **Het model, in eigen woorden** (wat voorspelt het model, en waarom past dat hier?) | |
+| **Verwachting en uitslag** (met een getal; klopt of klopt niet, met een reden uit de notities) | |
+| **Wat het betekent** (wat zegt de uitslag over het model of het ontwerp, en wat verander je?) | |
+
+| Onderbouwing 2 | |
+| --- | --- |
+| **De keuze** | |
+| **Het model, in eigen woorden** | |
+| **Verwachting en uitslag** | |
+| **Wat het betekent** | |
+
+| Onderbouwing 3 | |
+| --- | --- |
+| **De keuze** | |
+| **Het model, in eigen woorden** | |
+| **Verwachting en uitslag** | |
+| **Wat het betekent** | |
+
+| Onderbouwing 4 (vwo) | |
+| --- | --- |
+| **De keuze** | |
+| **Het model, in eigen woorden** | |
+| **Verwachting en uitslag** | |
+| **Wat het betekent, en wat twee testers hier niet kunnen zeggen** | |
+
+## Terugblik
+
+Schrijf een alinea. Havo: twee dingen die twee testers niet kunnen zeggen en één ding dat je nu anders zou doen. Vwo: drie dingen die twee testers niet kunnen zeggen, één ding dat je anders zou doen, en een volgende test (welke taak, hoeveel testers, wat meet je) die het antwoord zou geven, met de reden.
+
+..............................................................................................................................
+
+..............................................................................................................................
+
+..............................................................................................................................
+
+..............................................................................................................................
+
+## Collegiale check (om 0:30, 4 minuten)
+
+Ruil met je buur. Zoek drie dingen in de onderbouwing van je buur: een model in eigen woorden, een getal, een uitslag. Geef twee tips: één over wat al sterk is, één over wat nog mist.
+
+| Sterk (concreet) | Mist nog (concreet) |
+| --- | --- |
+| | |
+
+## Logboek
+
+**Wat deed ik en wat deed mijn partner?** ..........................................................................
+
+..............................................................................................................................
+
+**Welke hulp heb ik gebruikt (boek, filmpje, programma, AI)? Waarvoor, en wat deed ik zelf?** ..........................................................................
+
+..............................................................................................................................
+
+**Een moment waarop de test iets liet zien wat ik niet verwachtte, en wat ik daarna deed:** ..........................................................................
+
+..............................................................................................................................
+
+## Zo word je beoordeeld
+
+Er zijn acht onderdelen. Elk onderdeel krijgt een niveau van 0 tot en met 3 (0 nog niet, 1 begin, 2 op niveau, 3 sterk). Niveau 2 is wat ik van iedereen verwacht. Vijftig punten zijn voor het tweetal samen (onderdeel 1 tot en met 4), vijftig punten zijn alleen van jou (onderdeel 5 tot en met 8).
+
+| Onderdeel | 0 Nog niet | 1 Begin | 2 Op niveau | 3 Sterk |
+| --- | --- | --- | --- | --- |
+| **1 Opdracht en ontwerp** (15, samen) | Geen gebruiker of taak. Schermen ontbreken | Gebruiker en taak staan er, maar de taak bevat een aanwijzing, of er zijn te weinig schermen, of de toestand mislukt ontbreekt | Gebruiker, taak in één zin zonder aanwijzing en de beperking staan er. Havo: minstens vier schermen, vwo: vijf, met een scherm voor mislukt. Bij elk scherm staat waar de tik heen leidt | Als 2, en minstens twee keuzes volgen aantoonbaar uit de beperking. Bezig, gelukt en mislukt zijn uitgewerkt |
+| **2 Prototype** (10, samen) | Er is geen prototype waar iemand iets mee kan | Het prototype is een schets zonder pad, of de taak is niet te doen omdat schermen ontbreken | Een tester kan de taak van begin tot eind doen. Elke knop leidt ergens heen. Versie 1 en versie 2 zijn bewaard | Als 2, en versie 2 verwerkt het bovenste verbeterpunt (en de ramp, als die er is). Een nieuwe tester kan de taak zonder uitleg doen |
+| **3 Testopzet en waarnemen** (10, samen) | Geen test gedaan | Eén tester, of de taak had een aanwijzing, of de notities zijn meningen | Twee testers, taak zonder aanwijzing, de computer zweeg. De afspraak vooraf staat op het blad (wanneer is de taak gelukt, wat is een tik zonder scherm). Het notulistblad heeft waarnemingen zonder oordeel, taak gelukt en aantal tikken, en tikken zonder scherm, met handtekeningen | Als 2, en de notities scheiden wat de tester deed of zei van wat hij verwachtte. De afspraak is zo scherp dat een tweede waarnemer dezelfde aantallen zou tellen |
+| **4 Verbeterlijst** (15, samen) | Geen lijst | Een lijst van problemen zonder matrix, ernst of score. Verbeterpunten zonder bewijs of controle | De matrix klopt (een rij per oorzaak). Ernst met reden, score en volgorde kloppen, de ramp gaat mee. Havo twee, vwo drie verbeterpunten in drie delen, met een controle die je kunt uitvoeren | Als 2, en de keuze wat wel en niet wordt aangepakt is verdedigd, met een reden voor wat blijft liggen. De controles zijn getallen die de volgende test kan halen |
+| **5 Onderbouwing van keuzes** (25, alleen) | Geen onderbouwing, of alleen meningen ("mooi", "fijn") | Een model wordt genoemd zonder uitleg, of er is geen koppeling aan de test | Havo drie, vwo vier keuzes. Bij elke keuze: het model in eigen woorden, een verwachting met een getal, wat de test liet zien (klopt of klopt niet, met een reden uit de notities) en wat het betekent | Als 2, en bij een verwachting die niet klopte staat wat dat zegt over het model of het ontwerp en wat daarom veranderde (klopten alle verwachtingen: wat de test nog niet uitsluit). Elk model past bij zijn keuze |
+| **6 Terugblik** (10, alleen) | Geen terugblik | Algemene zinnen ("het ging goed") | Havo twee, vwo drie dingen die twee testers niet kunnen zeggen (zoals geen percentage, geen andere gebruikers), en één concreet ding dat je nu anders zou doen | Als 2, en een volgende test is beschreven (taak, aantal testers, wat meten) met de reden waarom hij het antwoord geeft |
+| **7 Proces en logboek** (5, alleen) | Logboek leeg | Logboek voor een deel ingevuld, mijlpalen niet bijgehouden | Logboek ingevuld met de eigen bijdrage en de gebruikte hulp. Mijlpalen afgetekend of met een reden genoteerd | Als 2, en de leerling beschrijft een moment waarop de uitslag van de test de planning of het ontwerp veranderde |
+| **8 Uitleg in gesprek** (10, alleen) | Kan een eigen keuze niet uitleggen | Zegt wat er staat, niet waarom | Legt in eigen woorden een eigen keuze uit met model, verwachting en uitslag, ook een keuze die de partner bedacht | Als 2, en voorspelt wat er zou gebeuren bij een andere beperking of een andere gebruiker |
+
+
+Punten per onderdeel = weging x niveau : 3. Het cijfer is 1 + 9 x (totaal aantal punten : 100), afgerond op één decimaal. Alles op niveau 2 geeft een 7,0. Alles op niveau 1 geeft een 4,0. De grens voor een 5,5 ligt bij 50 punten. Hoe zwaar dit cijfer meetelt, staat in het PTA van je school.
+
+**Eigen werk.** Het ontwerp, de notities, de verwachtingen en de zinnen zijn van jou en je partner. Gebruik je hulp, dan schrijf je in het logboek welke en waarvoor. Ik kan een keuze aanwijzen en vragen waarom die er is; kun je die niet uitleggen, dan krijg je eerst een gesprek en nog geen cijfer voor dat onderdeel.
+
+## Exit-ticket (op een los briefje)
+
+Uitslag bij vraag 1: 2 van 2 testers vonden Boek zonder te zoeken.
+
+1. Onderbouw in drie of vier zinnen de keuze "een menu van drie links in plaats van negen" (model Hick).
+2. Bij een andere keuze tikte 1 van 2 testers ernaast, terwijl je 2 van 2 goed verwachtte. Wat zegt dat?
+3. Noem iets wat twee testers niet bewijzen, en een volgende test die het wel zou doen.
+4. Wat neem je mee uit thema O?

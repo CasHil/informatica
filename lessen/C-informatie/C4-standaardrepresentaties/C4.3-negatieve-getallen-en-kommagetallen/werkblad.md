@@ -34,6 +34,8 @@ In dit werkblad hebben alle bytes acht bits. De plekken zijn **-128**, 64, 32, 1
 
 **d.** Een teller staat op 01111111 (127) en telt 1 op. Wat staat er daarna in de teller? Welk getal is dat? Wat is er met het getal gebeurd?
 
+## Deel 2: kommagetallen
+
 ## Opdracht 3: kommagetallen met kaarten
 
 De kaarten hebben een half, een kwart, een achtste, een zestiende, enzovoort. Elke kaart is de helft van de kaart ervoor.
@@ -57,7 +59,7 @@ De kaarten hebben een half, een kwart, een achtste, een zestiende, enzovoort. El
 
 **b.** Welke breuken zie je terug bij de getallen die wel passen? Kijk naar wat onder de streep staat als je er een breuk van maakt (0,375 is 3/8).
 
-**c.** Zet 0110,1100 om naar decimaal (vier bits voor de komma, vier erachter, kaarten 8, 4, 2, 1, een half, een kwart, een achtste, een zestiende).
+**c.** (huiswerk) Welke kaarten zet je open om 0,6875 precies te maken? Gebruik de kaarten van een half tot en met een zestiende. Tip: 0,6875 is 11/16.
 
 ## Opdracht 5: veilig vergelijken (havo en vwo)
 
@@ -67,10 +69,12 @@ De kaarten hebben een half, een kwart, een achtste, een zestiende, enzovoort. El
 print(0.5 + 0.25 == 0.75)
 print(0.1 + 0.2 == 0.3)
 print(round(0.1 + 0.2, 2) == 0.3)
-print(abs(0.1 + 0.2 - 0.3) < 0.000001)
+print(abs(0.1 + 0.2 - 0.3) < 0.000001)   # alleen vwo
 ```
 
-**b.** Schrijf een regel Python die veilig controleert of `0.1 * 3` gelijk is aan `0.3`.
+`abs(x)` geeft x zonder min-teken, dus het verschil tussen twee getallen. De vierde regel kijkt of dat verschil heel klein is: een marge.
+
+**b.** Schrijf een regel Python die veilig controleert of `0.1 * 3` gelijk is aan `0.3`. (Vwo: schrijf ook een versie met een marge.)
 
 **c.** Een webshop rekent met bedragen in euro's als kommagetal: 0.10 plus 0.20. Waarom kan dat misgaan? Wat is een beter idee? Geef een voorbeeld met centen.
 

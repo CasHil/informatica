@@ -21,7 +21,9 @@ Klaarleggen: wisbordjes en stiften, werkblad E2.3 (één per leerling, met opdra
 clicks: 1
 ---
 
-# Noor wil Sam iets sturen dat alleen hij leest. Wat gebruikt ze?
+# Wat gebruikt Noor om Sam iets te sturen?
+
+Het moet iets zijn dat alleen Sam leest.
 
 <Keuze :opties="['Haar eigen private sleutel', 'De private sleutel van Sam', 'De publieke sleutel van Sam', 'Geen sleutel']" :goed="2" />
 
@@ -154,7 +156,7 @@ uit = hashlib.sha256(t).hexdigest()
 print(uit[:12])`
 const stappen = [
   { regel: 1, zeg: 'Haal de bibliotheek hashlib erbij, net als random.' },
-  { regel: 2, vars: { t: '"pizza".encode()' }, zeg: 'Dit is het wachtwoord dat Sam typt, als bytes. Het is verzonnen.' },
+  { regel: 2, vars: { t: "b'pizza'" }, zeg: 'Dit is het wachtwoord dat Sam typt, als bytes. Het is verzonnen.' },
   { regel: 3, vars: { uit: '"9ed1515819de..."' }, zeg: 'De machine maakt de hash: 64 tekens. Hier staan er 12.' },
   { regel: 4, uit: '9ed1515819de', zeg: 'Laat alleen de eerste 12 tekens zien.' },
 ]
@@ -165,7 +167,6 @@ const stappen = [
 <!--
 UITLEG stap 1, code (0:15 tot 0:16). Eén klik per regel. Dit is geen nieuwe stof, alleen dezelfde machine in een programma.
 `.encode()` en `.hexdigest()` zijn recepten: Python wil tekst eerst als bytes en laat de uitkomst als hexadecimale tekst zien (C4.2). Ik leg ze niet uit, zoals `import random` in D1.9. Alleen: "Zo krijg je de hash van de vorige slides."
-Python wil de tekst eerst als bytes (`.encode()`); de uitkomst heet hier `uit`.
 Op het werkblad (opdracht 5, thuis of op een computer) typen ze dit zelf over.
 -->
 
@@ -173,9 +174,11 @@ Op het werkblad (opdracht 5, thuis of op een computer) typen ze dit zelf over.
 clicks: 1
 ---
 
-# Sam krijgt een mail met zijn wachtwoord erin. Wat zegt dat?
+# Sam krijgt zijn wachtwoord per mail
 
-<Keuze :opties="['De site bewaart het wachtwoord zelf, niet alleen de hash', 'De site rekent de hash terug naar het wachtwoord', 'Dat doen alle sites met een hash', 'Het zout verraadt het wachtwoord']" :goed="0" />
+Wat zegt dat over de site?
+
+<Keuze :opties="['De site bewaart het wachtwoord zelf', 'De site rekent de hash terug', 'Dat doen alle sites met een hash', 'Het zout verraadt het wachtwoord']" :goed="0" />
 
 <!--
 CONTROLE 2 (0:16 tot 0:17). Doel 1. Wisbordjes, tegelijk omhoog.
@@ -276,7 +279,7 @@ Tweede stap: naast je wachtwoord een tweede bewijs dat je het bent, zoals een co
 Updates: de maker van een programma of besturingssysteem repareert een fout. Een fout is een zwakke plek (E2.1: misbruik van een fout).
 Firewall: een filter dat pakketjes tegenhoudt volgens regels, bijvoorbeeld van adressen die er niet bij horen.
 Back-up: een kopie op een ander apparaat of een andere plek, zodat je niet alles kwijt bent.
-Klik 1: de kaartjes gaan op hun laag. "Waar zit de zwakke plek? Daar zet je de maatregel." Updates zitten in de toepassingslaag voor een app; voor een besturingssysteem is het de logische laag. Firewall filtert pakketjes: logische laag. Back-up: een kopie is hardware op een andere plek: fysieke laag. Tweede stap: het inloggen is onderdeel van de app: toepassingslaag.
+Klik 1: de kaartjes gaan op hun laag. Regel (zoals in E2.1): de laag is waar de zwakke plek zit. Updates: de fout zit in een app, dus toepassingslaag; zit hij in het besturingssysteem, dan is het de logische laag. Firewall filtert pakketjes: logische laag. Tweede stap: het inloggen is onderdeel van de app: toepassingslaag. Back-up is de uitzondering: hij dicht geen zwakke plek maar laat je herstellen; zijn laag is die van de kopie, hardware op een andere plek: fysieke laag. Zeg die uitzondering hardop.
 Klik 2: tegen welke bedreiging helpt elk. Een firewall houdt nepverkeer deels tegen, maar tegen een echte overbelasting is meer nodig (meer servers).
 Bewust nog niet: VPN, antivirus, inbraakdetectie. Een bedreiging kan door meer dan één maatregel worden opgevangen.
 -->
@@ -285,7 +288,9 @@ Bewust nog niet: VPN, antivirus, inbraakdetectie. Een bedreiging kan door meer d
 clicks: 1
 ---
 
-# Een fout in de app laat iemand andermans cijfers zien. Wat past?
+# Een fout in de app toont andermans cijfers
+
+Welke maatregel past?
 
 <Keuze :opties="['Een back-up', 'Een firewall', 'Een update', 'Een tweede stap bij het inloggen']" :goed="2" />
 
@@ -329,7 +334,7 @@ Water in de serverruimte.
 <!--
 BEGELEIDE INOEFENING en CONTROLE 6 (0:32 tot 0:36). Werkblad opdracht 1. Vooraf: "Pak je ideeën van het huiswerk. Wie had het al?" Wie het huiswerk niet heeft, werkt mee vanaf dit scherm.
 Ik doe: "Meekijken op open wifi. Wat is de zwakke plek? De pakketjes onderweg: logische laag. Welke maatregel? Versleutelen, HTTPS (E2.2)." Schrijf maatregel en laag op het bord.
-Wij doen: "Een virus versleutelt alle bestanden." Klas zegt voor, ik schrijf. Antwoord: updates (de fout dichten die het virus gebruikte, toepassings- of logische laag) en een back-up (een kopie op een andere plek: fysieke laag). Eén bedreiging, twee maatregelen in twee lagen. Zeg dat expliciet.
+Wij doen: "Een virus versleutelt alle bestanden." Klas zegt voor, ik schrijf. Antwoord: updates (de fout in het besturingssysteem dichten die het virus gebruikte: logische laag, zoals in E2.1) en een back-up (een kopie op een andere plek: fysieke laag). Eén bedreiging, twee maatregelen in twee lagen. Zeg dat expliciet.
 Jij doet (CONTROLE 6): "Water in de serverruimte." Wisbordje, twee woorden: maatregel en laag. Tegelijk omhoog. Antwoord: back-up op een andere plek, fysieke laag.
 Wie "updates" schrijft: updates repareren fouten, ze halen geen water uit de serverruimte. Wie "firewall" schrijft: pakketjes zijn hier niet het probleem.
 Minder dan 80% goed: nog een geval op het bord, bijvoorbeeld een gestolen laptop zonder schijfversleuteling (versleutelen, fysieke laag), voor ik de klas zelfstandig laat werken.

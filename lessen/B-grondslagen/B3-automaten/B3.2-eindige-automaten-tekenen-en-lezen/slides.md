@@ -77,7 +77,7 @@ clicks: 3
 ONTDEKKEN (0:07 tot 0:09). Eerst de tekeningen van de klas laten zien en vragen: "Wat hebben ze gemeen?" Daarna pas klikken.
 Klik 1: een cirkel per toestand. Klik 2: een pijl per vakje van de tabel, "van waar naar waar". Klik 3: het woord bij de pijl is de invoer.
 Zeg de namen: de cirkel is de toestand, de pijl is de overgang, het woord is het label. Lees één pijl voor: "Van dicht naar open, bij munt."
-Een pijl die naar dezelfde cirkel terugkeert noem ik een lus. Dat is de bonus van deze slide, zeg het één keer.
+Het woord lus komt pas op slide 7, waar de eerste lus getekend wordt.
 -->
 
 ---
@@ -167,7 +167,7 @@ clicks: 4
 <!--
 UITLEG stap 1 (0:11 tot 0:17). Voordoen van het tekenen, de kluis uit B3.1 (code A en dan B). Eén klik per denkstap:
 Klik 1: "Drie rijen in de tabel, dus drie cirkels. Ik zet de begintoestand erbij: de kluis begint in leeg."
-Klik 2: "Rij leeg. Bij A gaat hij naar half: een pijl van leeg naar half met A. Bij B blijft hij leeg: een pijl van leeg naar leeg, een lus, met B."
+Klik 2: "Rij leeg. Bij A gaat hij naar half: een pijl van leeg naar half met A. Bij B blijft hij leeg: een pijl van leeg naar leeg. Zo'n pijl heet een lus."
 Klik 3: "Rij half. Bij A blijft hij half: een lus. Bij B gaat hij naar open: een pijl van half naar open."
 Klik 4: "Rij open. Bij A blijft hij open, bij B ook. Twee keer dezelfde bestemming: ik teken één lus en zet er A, B bij, gescheiden door een komma."
 Nieuw idee op deze slide: elk vakje van de tabel is één overgang; een pijl mag meer dan één overgang dragen. Wat nog niet komt: eindtoestanden (B3.3).
@@ -177,7 +177,7 @@ Nieuw idee op deze slide: elk vakje van de tabel is één overgang; een pijl mag
 clicks: 1
 ---
 
-# In de tabel staat: half, bij A, half. Wat teken je?
+# Tabel: half, bij A, half. Wat teken je?
 
 <Keuze :opties="['Een pijl van half naar open met A', 'Een pijl van leeg naar half met A', 'Een lus bij half met A', 'Niets, want er verandert niets']" :goed="2" />
 
@@ -323,7 +323,7 @@ clicks: 1
 
 <!--
 CONTROLE 4 (0:28 tot 0:30). Doel 3. Tel per cirkel: gezond raak en genees, gewond raak en genees, dood alleen raak. Antwoord D.
-Wie B of C kiest, telt niet per cirkel maar kijkt naar de pijlen met twee labels: laat zien dat "raak, genees" op een lus twee overgangen is.
+Wie B kiest, telt de pijlen bij gezond én de pijl genees van gewond naar gezond mee: laat alleen de pijlen zien die uit gezond vertrekken (raak en genees, elk één). Wie C kiest, mist dat gewond raak én genees heeft: tel per cirkel de pijlen die eruit gaan.
 Wie A kiest, vindt dat de spelfiguur "toch dood blijft": ook dan moet er een pijl zijn, anders kan de machine niets doen.
 Minder dan 80% goed: tel dood samen, dan gewond.
 Verder met het begeleid tekenen alleen als dit goed gaat.
@@ -335,35 +335,29 @@ clicks: 1
 
 # Samen: teken de lamp
 
-<div class="cols-2">
-<div>
-
 | Toestand | kort | lang |
 | --- | --- | --- |
 | uit | zacht | uit |
 | zacht | fel | uit |
 | fel | uit | uit |
 
-</div>
 <div v-click>
 
 <Automaat
-  :breedte="500"
-  :hoogte="290"
   :toestanden="[
-    { id: 'uit', x: 100, y: 150, begin: true },
-    { id: 'zacht', x: 260, y: 150 },
-    { id: 'fel', x: 420, y: 150 },
+    { id: 'uit', x: 150, y: 90, begin: true },
+    { id: 'zacht', x: 430, y: 90 },
+    { id: 'fel', x: 710, y: 90 },
   ]"
   :overgangen="[
     { van: 'uit', naar: 'zacht', label: 'kort' },
     { van: 'zacht', naar: 'fel', label: 'kort' },
     { van: 'zacht', naar: 'uit', label: 'lang' },
-    { van: 'fel', naar: 'uit', label: 'kort, lang', buig: 140 },
+    { van: 'fel', naar: 'uit', label: 'kort, lang', buig: 150 },
     { van: 'uit', naar: 'uit', label: 'lang', lus: 'onder' },
-  ]" />
+  ]"
+  :hoogte="215" />
 
-</div>
 </div>
 
 <!--

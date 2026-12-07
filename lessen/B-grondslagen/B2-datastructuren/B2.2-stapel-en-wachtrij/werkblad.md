@@ -101,9 +101,9 @@ Kies en leg uit met de regel erbij (laatste erin of eerste erin).
 
 1. Hoeveel stappen kost het in totaal op een lijst? Tip: 1 + 2 + … + 1000 is 1000 × 1001 / 2.
 2. Hoeveel stappen kost het in totaal als keten?
-3. Er komen twee keer zoveel klanten (2000). Hoeveel keer zoveel stappen wordt het op een lijst? En als keten? (Denk aan de verdubbelproef van B1.7.)
+3. (huiswerk) Er komen twee keer zoveel klanten (2000). Hoeveel keer zoveel stappen wordt het op een lijst? En als keten? (Denk aan de verdubbelproef van B1.7.)
 
-**c.** Een wachtrij met 100 000 opdrachten: welke bouw kies je? Leg uit in twee zinnen.
+**c.** (huiswerk) Een wachtrij met 100 000 opdrachten: welke bouw kies je? Leg uit in twee zinnen.
 
 ## Opdracht 5: haakjes controleren (vwo)
 

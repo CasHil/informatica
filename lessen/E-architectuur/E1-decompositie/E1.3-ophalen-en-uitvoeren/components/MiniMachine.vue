@@ -45,7 +45,7 @@ interface Toestand {
 function rekenUit(start: Cel[]): Toestand[] {
   let mem = [...start]
   let pc = 0
-  let a: number | null = null
+  let a: number | null = 0
   let ir = ''
   const uit: Toestand[] = [{
     fase: 'rust', pc, ir, a, mem: [...mem], cel: null, nieuw: null,

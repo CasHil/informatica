@@ -65,7 +65,7 @@ clicks: 3
 <VormenDrie />
 
 <!--
-ONTDEKKEN (0:09 tot 0:11). Eerst een leerling zijn antwoord op vraag d laten laten zien, dan klikken. Eén klik per vraag.
+ONTDEKKEN (0:09 tot 0:11). Eerst een leerling zijn antwoord op vraag d laten zien, dan klikken. Eén klik per vraag.
 Klik 1: Noors woonplaats staat in elk bestand op een andere manier: na een komma, tussen aanhalingstekens achter een naam, tussen tags.
 Klik 2: het woord woonplaats staat in CSV 1 keer (de kopregel), in JSON 2 keer (bij elke leerling) en in XML 4 keer (begin en eind, bij elke leerling). Dat is de prijs van een bestand dat zichzelf uitlegt. De bestandsgrootte van acht leerlingen zie je later: 175, 805 en 1235 bytes.
 Klik 3: Sam met twee cijfers. CSV moet Sam herhalen (één rij per cijfer), JSON en XML zetten er gewoon een lijst in. Dit is het idee van de les.
@@ -262,7 +262,7 @@ clicks: 1
 CONTROLE 3 (0:23 tot 0:24). Doel 1. Wisbordjes, dan klikken.
 Goed: B. Het tweede cijfer-ding is Informatica 6.0.
 Wie A kiest, pakt het eerste cijfer. Wie C kiest, pakt het laatste. Wie D kiest, leest niet wat er staat: Wiskunde komt niet voor bij Ravi.
-Wie niets weet, herkent XML niet als dingen in dingen: terug naar de vorige slide, klik 4.
+Wie niets weet, herkent XML niet als dingen in dingen: terug naar de vorige slide, klik 3.
 Minder dan 80% goed: nog één voorbeeld op het bord met Fenna (geen cijfers): <cijfers></cijfers>.
 -->
 
@@ -356,13 +356,14 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 
 1. `<klas>4H</klas>`: welke vorm, en wat is de waarde?
 2. Welk type is `rij["leerling_id"]` uit een CSV?
-3. App leest leerlingen met een lijst cijfers: CSV of JSON?
+3. Leerling met lijst cijfers: CSV of JSON?
 4. Wat snap je nog niet helemaal?
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 1 is doel 1: XML; de waarde is 4H (de tekst tussen de tags). Een leerling die "HTML" zegt, ziet een lijkend idee: vertel dat HTML ook tags heeft, maar andere (voor een webpagina).
 2 is doel 2: tekst (str), ook al zijn het cijfers; int() maakt er een getal van.
+Vraag 3 lees ik voor als: "Een app leest leerlingen, elk met een lijst cijfers: CSV of JSON?"
 3 is doel 3: JSON, want de lijst zit in de leerling. CSV kan het met Sam herhaald, maar dan is het geen lijst meer. Zeg erbij: leg uit waarom.
 Ik sorteer de briefjes op vraag 3.
 -->

@@ -7,7 +7,7 @@
 | **Eindtermen** | C5 (een informatiebehoefte vertalen in een zoekopdracht: hier de vragen "in welke volgorde", "hoeveel" en "hoeveel per groep") |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken (vwo: ook sorteren op twee kolommen en `AVG`, `MAX`, `MIN`) |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | C5.2 Vragen stellen met SELECT en WHERE |
 | **Volgende les** | C5.4 Tabellen combineren met JOIN |
 | **Voorkennis** | `SELECT`, `FROM`, `WHERE` met vergelijken en `AND` (C5.2); de tabellen `leerlingen`, `vakken` en `cijfers` (C5.1); tellen met een dictionary (D1.16) voor opdracht 7 |

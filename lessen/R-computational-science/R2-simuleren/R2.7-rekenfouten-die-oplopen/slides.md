@@ -1,0 +1,319 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "R2.7 Rekenfouten die oplopen"
+info: Informatica vwo, keuzethema R Computational science, subdomein R2 Simuleren.
+layout: cover
+transition: fade
+---
+
+# Rekenfouten die oplopen
+
+Wanneer een kleine afronding groot wordt
+
+<!--
+Les R2.7 (alleen vwo). Bouwt voort op C4.3 (kommagetallen, afronden) en op de tijdstap uit R1.3 en de simulaties van R2.
+Klaarleggen: wisbordjes en stiften, werkblad R2.7 (één per leerling), exit-tickets. Computers met Python (bijvoorbeeld Thonny) voor het zelfstandig werken.
+-->
+
+---
+clicks: 1
+---
+
+# Wat geeft dit?
+
+```python
+print(0.1 + 0.2 == 0.3)
+```
+
+<Keuze :opties="['True', 'False', '0.3', 'foutmelding']" :goed="1" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit C4.3: een computer bewaart 0,1 niet precies. Brug naar R1.3: "Daar telden we geen 0,1 bij de tijd op. Vandaag zie je waarom."
+Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna klikken.
+Goed: B (False). Wie A kiest, rekent zoals op papier. Wie C kiest, ziet alleen de som: Python laat 0.30000000000000004 zien, niet 0.3. Wie D kiest, denkt dat een onmogelijke vergelijking een fout geeft; Python rekent gewoon door.
+Vervolgvraag: "Hoe groot is dat verschil ongeveer?" Heel klein, ongeveer 5,6 keer 10 tot de min 17. Vandaag: wat gebeurt er als je dat een miljoen keer herhaalt?
+-->
+
+---
+clicks: 1
+---
+
+# Tel tien keer 0,1 op
+
+```python
+som = 0.0
+for stap in range(10):
+    som = som + 0.1
+print(som == 1.0)
+print(abs(som - 1.0))
+```
+
+<div v-click>
+
+```text
+False
+1.1102230246251565e-16
+```
+
+</div>
+
+<!--
+ONTDEKKEN (0:03 tot 0:05). Eerst voorspellen: iedereen schrijft True of False op het wisbordje en steekt tegelijk op. Tel de stemmen. Dan pas klikken.
+De uitkomst: False. De afwijking is 1,1 keer 10 tot de min 16. abs() geeft het verschil zonder min-teken: "hoe ver zit je ernaast", niet "naar welke kant". Dat kennen ze uit C4.3 en R2.3, ik herhaal het in één zin.
+Vraag: "Is dat erg?" Nee, zo klein. Maar wat als je niet 10 keer optelt?
+-->
+
+---
+clicks: 6
+---
+
+# Hoe groot wordt de afwijking?
+
+<FoutSpoor />
+
+<!--
+ONTDEKKEN (0:05 tot 0:11). Eerst voorspellen: "Na een miljoen keer 0,1 optellen: hoe ver zit je naast 100000?" Wisbordje: een miljoenste, een duizendste of 1? Dan klikken.
+Eén klik per rij. Laat steeds eerst een leerling de afwijking schatten, dan klikken. Let op de tien-macht erachter: -16, -14, -12, -10, -8, -6.
+Vragen die helpen: "Wat gebeurt er met de afwijking als je tien keer zoveel stappen doet?" "Zie je een patroon in de exponenten?" Ze lopen telkens twee omhoog: dat is een factor 100.
+Ik zeg de naam van het idee nog niet.
+-->
+
+---
+layout: statement
+build: words
+---
+
+# Tien keer zoveel stappen, <Marker>honderd keer</Marker> zoveel fout
+
+<!--
+ONTDEKKEN (0:11). De ontdekking in één zin, net door de klas gevonden. Het is een ruwe regel: in deze som was de factor bij tien keer meer stappen steeds tussen 70 en 180.
+Naam: de fout loopt op. Waarom, zien we nu.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- De afwijking meten en voorspellen
+- Uitleggen waarom een lus een ronde te veel draait
+- Een tijdlus zonder oplopende fout schrijven
+
+</Stagger>
+
+<!--
+DOELEN (0:11 tot 0:12). Waarom: een simulatie rekent met een tijdstap en herhaalt hem duizenden of miljoenen keer. Wie weet hoe de afrondfout oploopt, vertrouwt een uitkomst niet blind en schrijft een lus die er niet in trapt.
+Doel 1 komt terug bij controle 1 en in het exit-ticket, doel 2 bij controle 2 en in het exit-ticket, doel 3 bij controle 3 en in het exit-ticket.
+-->
+
+---
+clicks: 4
+---
+
+# Elke stap rekent verder met de afgeronde som
+
+<div style="font-size: 28px; line-height: 2">
+
+<div v-click>som na 1 stap: <code>0.1</code></div>
+<div v-click>som na 3 stappen: <code>0.30000000000000004</code></div>
+<div v-click>som na 8 stappen: <code>0.7999999999999999</code></div>
+<div v-click>som na 10 stappen: <code>0.9999999999999999</code></div>
+
+</div>
+
+<!--
+UITLEG stap 1 (0:12 tot 0:15). Eén nieuw idee: de fout van een vorige stap wordt het begin van de volgende. Eén klik per rij; voor elke klik laat ik het getal voorspellen.
+Zeg bij klik 2: "Bij stap 3 rondt de computer voor het eerst naar boven af. Dat 0.30000000000000004 is nu mijn nieuwe som."
+Zeg bij klik 3: "Bij stap 8 zit ik eronder. Elke volgende stap telt 0,1 bij de som die er al staat en rondt weer af. De kleine fouten van vorige stappen zijn niet weg: ze zitten in de som."
+Wat ik weglaat: waar de afwijking precies vandaan komt in de bits (zie C4.3), en waarom de fouten soms elkaar opheffen.
+-->
+
+---
+clicks: 1
+---
+
+# Na 1000 stappen is de afwijking 1,4 · 10⁻¹². En na 10 000?
+
+<Keuze :opties="['1,4 · 10⁻¹⁰', '1,4 · 10⁻¹¹', '1,4 · 10⁻¹²', '1,4 · 10⁻⁹']" :goed="0" />
+
+<!--
+CONTROLE 1 (0:15 tot 0:16). Doel 1. Wisbordjes, tegelijk omhoog. Goed: A: tien keer zoveel stappen, honderd keer zoveel fout. De echte waarde is 1,6 keer 10 tot de min 10.
+Wie B kiest, rekent tien keer zoveel fout. Wie C kiest, denkt dat de fout gelijk blijft. Wie D kiest, rekent duizend keer zoveel.
+Minder dan 80% goed: slide 4 terug en de exponenten samen aflezen: -16, -14, -12.
+-->
+
+---
+clicks: 1
+---
+
+# Hoeveel stappen doet deze lus?
+
+```python
+t = 0.0
+stappen = 0
+while t < 1.0:
+    t = t + 0.1
+    stappen = stappen + 1
+print(stappen)
+```
+
+<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Antwoord: 11. De tijdlijn op de volgende slide laat zien waarom.
+
+</div>
+
+<!--
+UITLEG stap 2 (0:16 tot 0:17). Eerst voorspellen: iedereen schrijft het aantal stappen op het wisbordje. Verwacht: 10. Tel de antwoorden. Dan pas klikken.
+Dit is hoe een simulatie van 1 seconde met een tijdstap van 0,1 eruitziet (R1.3 telde stappen; hier telt de lus de tijd): de lus loopt "tot de tijd om is".
+-->
+
+---
+clicks: 11
+---
+
+# Bijna 1 is nog kleiner dan 1
+
+<TijdLus />
+
+<!--
+VOORDOEN, hardop denken (0:17 tot 0:20). Eén klik per stap, ik lees voor wat de computer doet. Rustig bij de eerste klikken, sneller tot klik 9, weer rustig vanaf klik 10.
+Klik 1 tot 9: "Stap k. t is nu ...; is dat kleiner dan 1,0? Ja, dus nog een ronde."
+Klik 10: "Stap 10. Het zou nu 1,0 moeten zijn. Maar kijk: t is 0.9999999999999999. Is dat kleiner dan 1,0? Ja! Dus de computer doet nog een ronde."
+Klik 11: "Stap 11. t is 1.0999999999999999. Nu pas is het niet meer kleiner. Elf stappen in plaats van tien."
+Zeg: "Een simulatie van één seconde draait nu 1,1 seconde. Het is geen afwijking van een paar cijfers: de simulatie is een stap te lang."
+-->
+
+---
+clicks: 1
+---
+
+# Hoe vaak draait de lus met while t < 0.8?
+
+```python
+t = 0.0
+while t < 0.8:
+    t = t + 0.1
+```
+
+<Keuze :opties="['7', '8', '9', '10']" :goed="2" />
+
+<!--
+CONTROLE 2 (0:20 tot 0:21). Doel 2. Wisbordjes, tegelijk omhoog. Goed: C, 9. Bij stap 8 is t 0.7999999999999999: kleiner dan 0,8, dus nog een ronde.
+Wie B kiest, rekent zoals op papier. Wie A telt tot 0,7. Wie D kiest, past het antwoord van 1,0 toe op 0,8.
+Vraag door: "Waarom is het bij 0.5 niet fout?" Stap 5 geeft precies 0.5. Soms klopt het, soms niet: je kunt er niet op bouwen.
+Minder dan 80% goed: slide 10 terug, klik 8.
+-->
+
+---
+clicks: 6
+---
+
+# Eén keer vermenigvuldigen laat de fout niet oplopen
+
+<FoutSpoor vergelijk />
+
+<!--
+UITLEG stap 3 (0:21 tot 0:23). Eén nieuw idee: bereken de tijd uit het aantal stappen in plaats van door op te tellen. Eén klik per rij: de rechterkolom laat de afwijking van aantal keer 0,1 zien. Voorspel eerst.
+Zeg: "Bij vermenigvuldigen rond je één keer af. Bij optellen rondt de som elke stap opnieuw af, op de som van de vorige stap."
+Let op: 0 is hier geen belofte. 3 * 0.1 geeft bijvoorbeeld 0.30000000000000004: ook vermenigvuldigen rondt af. Het verschil is dat de fout niet groeit. Voor deze zes aantallen is hij precies 0.
+-->
+
+---
+
+# Tel hele stappen, reken de tijd uit
+
+```python {all|2|3-4}
+dt = 0.1
+stappen = round(1.0 / dt)
+for stap in range(stappen):
+    t = (stap + 1) * dt
+    print(stap + 1, t)
+```
+
+<!--
+UITLEG stap 3 en VOORDOEN (0:23 tot 0:24). Eén klik per deel, hardop.
+Klik 1: "Het aantal stappen reken ik één keer uit: duur gedeeld door de tijdstap. 1,0 gedeeld door 0,1 is 10,0. Ik gebruik round, want 0.3 / 0.1 is 2.9999999999999996 en round maakt daar gewoon 3 van."
+Klik 2: "De lus telt hele stappen. Een geheel getal telt zonder afrondfout. De lus kan niet een ronde te veel doen."
+Zeg erbij: int(0.3 / 0.1) geeft 2, want int kapt af. Gebruik dus round.
+Eén ding blijft: t zelf is niet perfect (0.30000000000000004 bij stap 3). Maar die fout groeit niet.
+-->
+
+---
+clicks: 1
+---
+
+# Welke lus telt bij elke grens goed?
+
+<Keuze :opties="['while t < grens: t += dt', 'for stap in range(round(grens / dt))', 'for stap in range(int(grens / dt))', 'while t != grens: t += dt']" :goed="1" />
+
+<!--
+CONTROLE 3 (0:24 tot 0:25). Doel 3. Wisbordjes, tegelijk omhoog. Goed: B.
+Wie A kiest: draait een ronde te veel bij 0.8 (controle 2). Wie C kiest: int kapt af, bij 0.3 geeft dat 2 in plaats van 3. Wie D kiest: bij 1.0 wordt t nooit precies 1.0; de lus stopt niet (werkblad opdracht 3).
+Minder dan 80% goed: slide 13 terug en de drie tegenvoorbeelden noemen.
+-->
+
+---
+
+# Samen: loop door de tijdstappen
+
+Opdracht 1 op het werkblad. Hoe vaak draait `while t < grens` met tijdstap 0,1?
+
+| grens | wat je verwacht | wat de lus doet |
+| --- | --- | --- |
+| 0,8 | 8 | ? |
+| 0,9 | 9 | ? |
+| 0,5 | 5 | ? |
+
+<!--
+BEGELEIDE INOEFENING (0:25 tot 0:30) en CONTROLE 4. Opdracht 1. Op het werkblad staat de tabel met t na elke stap. 1a (grens 0,8: 9 ronden) doe ik voor, de klas zegt voor. 1b (grens 0,9: 10 ronden) in tweetallen. 1c (grens 0,5: 5 ronden, klopt wel) alleen.
+Na 1c op het wisbordje: het aantal ronden bij 0,5. Wie 6 schrijft, past de regel "altijd een te veel" toe. Dat klopt niet: soms is de som net goed.
+Minder dan 80% goed: opdracht 1c samen doen en het zelfstandig werken inkorten.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Basis: opdracht 2 en 3
+- Verdieping: opdracht 2, 3a, 3b en 5a
+- Opdracht 4 en 6: huiswerk
+- Opstarten van de computer duurt 2 minuten
+
+<Timer :minuten="16" />
+
+<!--
+ZELFSTANDIG WERKEN (0:30 tot 0:46). Alleen starten als controle 3 en 4 goed gingen. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Opdracht 4 en 6 zijn huiswerk, bij verdieping ook 3c.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Schrijf de regel die de afwijking van `som` ten opzichte van 100000.0 uitrekent.
+2. Waarom draait `while t < 0.8` met tijdstap 0,1 negen keer?
+3. Herschrijf die lus met een stapteller.
+
+<!--
+EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+Antwoorden: 1) abs(som - 100000.0). Doel 1. 2) De som rondt elke stap af en na 8 stappen is t 0.7999999999999999, kleiner dan 0,8: een ronde extra. Doel 2. 3) for stap in range(round(0.8 / 0.1)): met t = (stap + 1) * 0.1. Doel 3.
+Ik sorteer de briefjes na de les op vraag 2.
+-->
+
+---
+layout: end
+---
+
+# Tel hele stappen
+
+Reken de tijd uit, tel hem niet op
+
+<!--
+AFSLUITING (0:49). Eén zin om mee te nemen. Ik beloof niets over een volgende les; het thema gaat verder met de andere lessen van R2.
+-->

@@ -14,7 +14,7 @@ Pariteit en controlegetallen
 
 <!--
 Les C4.8. Vorige les: compressie (C4.7). Volgende les: tabellen en hun verbanden (C5.1).
-Klaarleggen: wisbordjes en stiften, werkblad C4.8 (één per leerling), exit-tickets, per tweetal een rooster van 6 bij 6 op papier (werkblad opdracht 1) en eventueel een stuk of dertig muntjes of kaarten met een zwart-witte kant.
+Klaarleggen: wisbordjes en stiften, werkblad C4.8 (één per leerling), exit-tickets, per tweetal kladpapier en eventueel een stuk of dertig muntjes of kaarten met een zwart-witte kant.
 De les heeft drie ideeën na elkaar: een fout ontdekken met één extra bit, een fout vinden en herstellen met twee richtingen, en het controlegetal van een streepjescode.
 -->
 
@@ -59,7 +59,7 @@ Als het kan: leg een rooster van 6 bij 6 kaartjes of muntjes op het bord. Dit lu
 ONTDEKKEN (0:04 tot 0:07). Bedien deze slide in het venster dat de klas ziet. Zwart is 1, wit is 0. De rij en kolom met P heb ik erbij gelegd.
 Rond 1: de klas kiest een leerling, die klikt op één kaart. Ik zet "Toon de controle" aan: de gele kaart verschijnt. Doe het twee keer met een nieuw rooster.
 Ik zeg nog niets over hoe het werkt. Vragen die helpen: "Zie je iets bijzonders aan de getallen rechts en onder?" Laat ze ook de controle aanzetten voor een rooster waar niets is omgedraaid: alle getallen zijn even.
-Wissel dan naar een tweetal dat de truc wil doen met de pennen en het werkblad (opdracht 1a).
+Wissel dan naar een tweetal dat de truc wil doen met muntjes of kaartjes.
 -->
 
 ---
@@ -71,7 +71,7 @@ clicks: 1
 <KaartTruc modus="vast" :fout="[1, 2]" :at="1" />
 
 <!--
-ONTDEKKEN (0:07 tot 0:10). Tweetallen, twee minuten, werkblad opdracht 1a of de slide. De opdracht: "Welke kaart is omgedraaid? Hoe weet je dat?" Voor de klik: schrijf je antwoord en je reden.
+ONTDEKKEN (0:07 tot 0:10). Tweetallen, twee minuten, op de slide. De opdracht: "Welke kaart is omgedraaid? Hoe weet je dat?" Voor de klik: schrijf je antwoord en je reden.
 Wat ik verwacht: leerlingen tellen de zwarte kaarten per rij en per kolom. Sommigen zien het meteen: elke rij en kolom had een even aantal, en nu zijn precies één rij en één kolom oneven. Loop rond en luister naar "even" en "oneven".
 Klik 1: de totalen en het kruispunt. De omgedraaide kaart zit in rij 2, kolom 3.
 Vraag: "Wat is de truc?" Een leerling zegt het in eigen woorden. Pas daarna slide 6.
@@ -106,7 +106,7 @@ clicks: 3
 
 <!--
 DOELEN (0:11 tot 0:12). Ze volgen bewust na het ontdekken, anders verklap ik de truc.
-Waarom dit ertoe doet: elk bestand dat je downloadt, elke streepjescode en elke betaalpas gebruikt dit idee. Zonder dit gaat er onderweg stilletjes iets mis.
+Waarom dit ertoe doet: elk bestand dat je downloadt en elke streepjescode in de winkel gebruikt dit idee. Zonder dit gaat er onderweg stilletjes iets mis.
 Doel 1 controleren we op slide 9 en 10. Doel 2 op slide 12 en 13. Doel 3 op slide 16, 17 en 18, en in het exit-ticket.
 -->
 
@@ -200,7 +200,7 @@ Ze liggen in verschillende rijen en kolommen.
 
 <!--
 CONTROLE 4 (0:22 tot 0:23). Doel 2, de grens van herstellen. Denk eerst even, dan wisbordjes, tegelijk omhoog. Daarna klikken: C.
-Twee rijen en twee kolommen zijn oneven. Er zijn dan vier kruispunten: je ziet dat het fout is, maar niet welke twee. Ontdekken kan, herstellen niet. Bij een fout in één rij en twee in een andere is het ook zo.
+Twee rijen en twee kolommen zijn oneven. Er zijn dan vier kruispunten: je ziet dat het fout is, maar niet welke twee. Ontdekken kan, herstellen niet.
 Wie A kiest, denkt dat even blijft even: dat geldt alleen voor het totaal. Wie B kiest, ziet één fout. Wie D kiest, vergeet de kolommen.
 Minder dan 80% goed: twee kaarten omdraaien op slide 4 en de totalen tonen.
 -->
@@ -242,7 +242,7 @@ Gewichten 1 en 3, het eerste cijfer maal 1.
 <Keuze :opties="['7', '0', '9', '3']" :goed="3" />
 
 <!--
-CONTROLE 5 (0:27 tot 0:28). Doel 3, uitrekenen. Iedereen rekent zelf, anderhalve minuut, wisbordje, tegelijk omhoog. Daarna klikken: D, 3.
+CONTROLE 5 (0:27 tot 0:29). Doel 3, uitrekenen. Iedereen rekent zelf, anderhalve minuut, wisbordje, tegelijk omhoog. Daarna klikken: D, 3.
 De producten zijn 2, 0, 0, 3, 2, 9, 4, 15, 6, 21, 8, 27 en de som is 97. Van 97 naar 100 is 3.
 Wie 7 kiest, rondt 97 af naar beneden (90) en neemt het verschil van 7. Wie 9 of 0 kiest, heeft een telfout in de producten gemaakt of een gewicht verkeerd gezet: laat ze de producten uitschrijven.
 Minder dan 80% goed: samen de producten uitschrijven, dan de som.
@@ -259,7 +259,7 @@ Goed: 2005813746921. Getypt: 2005813746291.
 <Keuze :opties="['Ja, alle cijfers staan er nog', 'Nee, het controlegetal klopt niet meer', 'Alleen een scanner ziet dat', 'Ja, de som blijft gelijk']" :goed="1" />
 
 <!--
-CONTROLE 6 (0:28 tot 0:29). Doel 3, uitleggen wat het vangt. Iedereen rekent of redeneert, wisbordjes, tegelijk omhoog. Daarna klikken: B.
+CONTROLE 6 (0:29 tot 0:30). Doel 3, uitleggen wat het vangt. Iedereen rekent of redeneert, wisbordjes, tegelijk omhoog. Daarna klikken: B.
 De eerste twaalf cijfers geven nu controlegetal 7, maar er staat 1. De som is niet meer een veelvoud van 10: het nummer wordt afgekeurd. Het verschil zit in 9 maal 1 plus 2 maal 3 (15) tegen 2 maal 1 plus 9 maal 3 (29).
 Wie A of D kiest, denkt dat alle cijfers hetzelfde zijn dus ook de som. De gewichten 1 en 3 maken juist dat de plek ertoe doet. Wie C kiest, verwart "de scanner" met de som: iedereen kan het uitrekenen.
 Zeg: bijna alle typfouten worden gevangen. Een uitzondering komt in het vwo-werkblad.
@@ -274,37 +274,38 @@ clicks: 3
 
 <div style="font-size: 30px; line-height: 2.2">
 
-`200123456789`  <span v-click="1">Ik doe: **3**</span>
+`200319758264`  <span v-click="1">Ik doe: **7**</span>
 
-`200472015836`  <span v-click="2">Wij doen: **0**</span>
+`200651730482`  <span v-click="2">Wij doen: **0**</span>
 
-`200264810739`  <span v-click="3">Jij doet: **2**</span>
+`200906417352`  <span v-click="3">Jij doet: **9**</span>
 
 </div>
 
 <!--
-BEGELEIDE INOEFENING (0:29 tot 0:34). Doel 3. Werkblad opdracht 3a, 3b en 3c.
-Eerste nummer, ik doe voor en denk hardop: "Gewichten 1, 3, 1, 3 ... Producten: 2, 0, 0, 3, 2, 9, 4, 15, 6, 21, 8, 27." Laat de klas de som uitrekenen: 97, naar 100 is 3.
-Tweede nummer, wij doen: producten 2, 0, 0, 12, 7, 6, 0, 3, 5, 24, 3, 18, som 80, dus 0. Let op: het controlegetal is 0 als de som al een tiental is. Vaak vergeten.
-Derde nummer, jij doet, alleen, wisbordje, tegelijk omhoog: 88, dus 2. Klik 3.
-Wie bij het tweede nummer 10 zegt, vergeet dat 80 al een tiental is. Wie 8 zegt, geeft het verschil naar beneden.
-Minder dan 80% goed: nog één nummer op het bord, 200651730482, uitkomst 0.
+BEGELEIDE INOEFENING (0:30 tot 0:35). Doel 3. Werkblad opdracht 3a, 3b en 3c.
+Dit zijn de nummers van werkblad opdracht 3a, in dezelfde volgorde. Controle 5 had een ander nummer (200123456789), zodat dit echt nieuw is.
+Eerste nummer, ik doe voor en denk hardop: "Gewichten 1, 3, 1, 3 ... Producten: 2, 0, 0, 9, 1, 27, 7, 15, 8, 6, 6, 12." Laat de klas de som uitrekenen: 93, naar 100 is 7.
+Tweede nummer, wij doen: producten 2, 0, 0, 18, 5, 3, 7, 9, 0, 12, 8, 6, som 70, dus 0. Let op: het controlegetal is 0 als de som al een tiental is. Vaak vergeten.
+Derde nummer, jij doet, alleen, wisbordje, tegelijk omhoog: producten 2, 0, 0, 27, 0, 18, 4, 3, 7, 9, 5, 6, som 81, dus 9. Klik 3.
+Wie bij het tweede nummer 10 zegt, vergeet dat 70 al een tiental is. Wie bij het derde nummer 1 zegt, geeft het verschil naar beneden (81 naar 80).
+Minder dan 80% goed: nog één nummer op het bord, 200472015836, uitkomst 0.
 -->
 
 ---
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2 en 3
-- Vwo: opdracht 3 en 4
-- Vond je opdracht 1 lastig? Begin met 2
+- Havo: opdracht 2 en 3b, 3c
+- Vwo: opdracht 3b, 3c, 2c en 4
+- Twijfel je over pariteit? Begin met 1
 
-<Timer :minuten="11" />
+<Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:45). Alleen starten als controle 3, 5 en 6 goed gingen.
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 3, 5 en 6 goed gingen.
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
-Budget: havo opdracht 2 (4 min), 3a en 3b (4 min), 3c (3 min). Vwo: 3a en 3b (3 min), 3c (2 min), 4 (6 min). Opdracht 5 en 6 en de rest zijn huiswerk. Opdracht 6 (Python) heeft een computer nodig en is extra.
+Budget: havo opdracht 2a en 2b (4 min), 2c (2 min), 3b en 3c (4 min). Vwo: 3b en 3c (3 min), 2c (2 min), 4a en 4b (5 min). De rest is huiswerk. Opdracht 6 (Python) heeft een computer nodig en is extra.
 -->
 
 ---

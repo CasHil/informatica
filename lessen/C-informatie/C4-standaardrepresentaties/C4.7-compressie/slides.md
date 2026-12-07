@@ -64,7 +64,7 @@ ONTDEKKEN (0:06 tot 0:09). Eerst voorspellen: "Hoeveel getallen heeft de hele af
 Klik 1: de eerste drie rijen. De witte en zwarte vakjes wisselen. "11, 2, 11": elke rij is een paar stukken.
 Klik 2: acht rijen. Klik 3: alle rijen. De onderste rij begint met zwart: dat is het getal 0 vooraan.
 Klik 4: 39 getallen. Een getal tot en met 24 past in 5 bits (2 tot de macht 5 is 32, dat weten we uit C4.1). Dus 39 maal 5 is 195 bits tegen 288.
-Vraag: "Wie had minder getallen dan 39 gezegd?" Dat is mooi: wie slimmer stukken koos. Maar dit is een goed antwoord.
+Vraag: "Wie had minder dan 39 getallen gezegd?" Dat kan: rij 7 en 8 zijn gelijk, en ook rij 9, 10 en 11. Wie dat zei ("zelfde als de vorige"), gebruikte een ander trucje. Het idee van deze les is stukken tellen per rij.
 -->
 
 ---
@@ -78,7 +78,7 @@ Dit heet run-length encoding
 
 <!--
 ONTDEKKEN (0:09 tot 0:10). De ontdekking krijgt een naam: run-length encoding. Een "run" is een stuk gelijke pixels achter elkaar, "length" is de lengte ervan. Je bewaart de lengtes in plaats van de pixels.
-Dit is compressie: dezelfde plaat in minder bits. En je kunt het plaatje er precies mee terugkrijgen. Zeg dat nu alvast, daar komt het woord "lossless" straks bij.
+Dit is compressie: hetzelfde plaatje in minder bits. En je kunt het plaatje er precies mee terugkrijgen. Zeg dat nu alvast; de naam "zonder verlies" komt op slide 15.
 Het is dezelfde gedachte als "5 keer zon" in plaats van "zon zon zon zon zon".
 -->
 
@@ -132,7 +132,7 @@ UITLEG stap 1 en CONTROLE 2 (0:13 tot 0:15). Doel 1, wanneer helpt het? Eerst vo
 Klik 1: A (vlak) 140 bits, B (dambord) 1470 bits, C (huis) 195 bits. Het dambord heeft op elke pixel een nieuw stuk: 294 getallen van 5 bits, dat is meer dan 288.
 Wie A kiest, ziet dat het vlak weinig zwart heeft maar niet dat de stukken groot zijn. Wie C kiest, ziet de details van het huis.
 Zeg: run-length helpt bij lange stukken, het schaadt bij steeds wisselende pixels. Dit is geen foutje: er bestaat geen truc die alles kleiner maakt (vwo, opdracht 7).
-Minder dan 80% goed: terug naar slide 4, tel de stukken van één rij van het dambord.
+Minder dan 80% goed: schrijf één rij van het dambord als stukken op het bord (0 1 1 1 1 ...), dan zien ze dat elke pixel een stuk is.
 -->
 
 ---
@@ -207,7 +207,7 @@ clicks: 10
 <CodeBoom />
 
 <!--
-VOORDOEN, hardop denken (0:23 tot 0:26). Dezelfde boom kennen ze uit B2.3: wortel, kant, blad. Hier betekent links 0 en rechts 1. De symbolen hangen alleen aan bladeren. Daarom is geen code het begin van een andere.
+VOORDOEN, hardop denken (0:23 tot 0:26). Een boom met wortel, kant en blad kennen ze uit B2.3. Nieuw is alleen: links is 0 en rechts is 1. De symbolen hangen alleen aan bladeren. Daarom is geen code het begin van een andere.
 Eén klik per bit. Ik zeg elke bit dezelfde zin: "Welk bit? Welke kant op? Ben ik bij een blad?" Bij een blad: "Opschrijven, en terug naar de wortel."
 Klik 1: "Een 1: rechts. Nog geen blad, ik ga door." Klik 2: "Een 0: links. Nu ben ik bij wolk. Opschrijven, terug naar de wortel." (10 is wolk)
 Klik 3: "Een 0. Meteen een blad: zon." Klik 4: "1, rechts." Klik 5: "1, weer rechts." Klik 6: "0, links: regen." Klik 7, 8, 9: "1, 1, 1: storm." Klik 10: "0: zon."
@@ -258,8 +258,10 @@ Minder dan 80% goed: samen de bits van wolk uitrekenen (6 keer 2 is 12) en de kl
 
 <GrijsBeeld />
 
+Afronden en dan weggooien heet compressie met verlies.
+
 <!--
-UITLEG stap 3 (0:29 tot 0:32). Eén idee: je mag informatie weggooien die je nauwelijks mist. Dat heet compressie met verlies (lossy).
+UITLEG stap 3 (0:29 tot 0:32). Eén idee: je mag informatie weggooien die je nauwelijks mist. Dat heet compressie met verlies (lossy). Run-length en de codeboom waren compressie zonder verlies (lossless): je krijgt precies het origineel terug.
 Dit is een grijs plaatje van 24 bij 12 pixels, elke pixel 8 bits: 2304 bits. Na run-length is een stuk een waarde (8 bits) en een lengte (5 bits): 13 bits per stuk. Bedien deze slide in het venster dat de klas ziet.
 Eerst "niet": 288 stukken, 3744 bits: 163%. Run-length maakt het plaatje groter, want de pixels verschillen steeds een beetje (de korrel).
 Vraag voor ik klik: "Wat gebeurt er als ik alle waarden afrond op stappen van 32?" Laat ze voorspellen. Klik 32: 49 stukken, 637 bits, 28%. De lucht is een paar vlakken geworden.
@@ -282,7 +284,8 @@ layout: stats
 UITLEG stap 3 (0:32 tot 0:34). Dezelfde gedachte bij geluid, zonder nieuw begrip. Uit C4.6: 44 100 samples per seconde, 16 bits per sample, 2 kanalen: 44 100 maal 16 maal 2 is 1 411 200 bits per seconde, dus ongeveer 1411 kbit per seconde. Laat de klas het uitrekenen als ze het nog weten.
 Een mp3 van 128 kbit per seconde is 1411,2 gedeeld door 128, ongeveer 11 keer kleiner. Een liedje van drie minuten: ongeveer 31,8 MB op een cd tegen 2,9 MB als mp3.
 Wat weggaat: geluiden die je oor toch niet hoort, zoals een zacht geluid vlak na een hard geluid, en hele hoge tonen. Dat is afronden, maar dan op wat je hoort. (nakijken: het exacte werk van de codec valt buiten de les.)
-Verlies bij geluid is hetzelfde als bij het plaatje: weg is weg. Pas als je de mp3 weer afspeelt, krijg je niet je opname terug.
+Verlies bij geluid is hetzelfde als bij het plaatje: weg is weg. Speel je de mp3 af, dan krijg je niet je opname terug.
+Terugkoppeling naar C4.6: daar eindigde de les met de vraag hoe een liedje van 40 MB als 4 of 5 MB op je telefoon past. Dit is het antwoord.
 -->
 
 ---
@@ -304,16 +307,16 @@ Minder dan 80% goed: nog drie voorbeelden: een zip met je programmeercode (zonde
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2, 3 en 4a
-- Vwo: opdracht 3 en 5
-- Vond je opdracht 1 lastig? Begin met 2
+- Havo: opdracht 2a, 2b, 3 en 4a
+- Vwo: opdracht 3a, 3b en 5
+- Opdracht 1 lastig? Begin met 1d
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 3, 5 en 6 goed gingen.
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
-Havo: opdracht 2 (3 min), 3 (4 min), 4a (2 min). Vwo: opdracht 3 (3 min), 5 (6 min). Opdracht 4b, 6 (Python) en 7 zijn huiswerk. De computer opstarten kost te veel van deze tien minuten.
+Havo: opdracht 2a en 2b (3 min), 3 (4 min), 4a (3 min). Vwo: eerst één minuut aan het bord voor de vwo-leerlingen: de vier aantallen 5, 2, 1, 1 samenvoegen tot 2, 4, 9 en de codes aflezen (A 0, B 10, C 110, D 111). Daarna opdracht 3a en 3b (3 min) en 5a tot en met 5d (6 min). De rest is huiswerk (havo 2c en 4b, vwo 3c, 5e, 4a, 4b en 7), opdracht 6 (Python) is extra. De computer opstarten kost te veel van deze tien minuten.
 -->
 
 ---
@@ -342,5 +345,5 @@ layout: end
 Volgende les: fouten ontdekken en herstellen
 
 <!--
-AFSLUITING (0:49 tot 0:50). Vooruitblik op C4.8. We hebben bits weggehaald. Nu andersom: wat als een bit onderweg verandert? Een gecomprimeerd bestand is gevoelig: één bit fout en alles erna is onleesbaar. Kunnen we fouten ontdekken en zelfs herstellen?
+AFSLUITING (0:49 tot 0:50). Vooruitblik op C4.8. We hebben bits weggehaald. Nu andersom: wat als een bit onderweg verandert? Lees 110010 met de boom van slide 12 en laat één bit omvallen: alle codes erna schuiven op. Kunnen we fouten ontdekken en zelfs herstellen? C4.8 begint met een letter waarvan één bit omvalt.
 -->

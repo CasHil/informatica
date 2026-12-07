@@ -62,7 +62,7 @@ Bij n = 7 is 202 groter dan 196, bij n = 8 en n = 9 niet. Daarna blijft het zo: 
 
 **a.** n = 20 is vier keer één erbij na n = 16: 2⁴ = 16 keer zoveel, dus ongeveer 16 · 0,09 = 1,4 seconden. Op een andere computer is 0,09 een ander getal; de factor 16 blijft.
 
-**b.** De tijden verdubbelen ongeveer bij elke n erbij, maar steeds iets meer dan dat: n = 20 kost eerder 20 dan 16 keer zoveel als n = 16 (nagelopen: 0,09 s bij n = 16 en ongeveer 1,8 s bij n = 20; de getallen verschillen per computer en per keer). Twee oorzaken. De computer doet ook andere dingen, dus elke meting schommelt. En het programma bekijkt bij elke combinatie alle n cadeaus: het doet n · 2ⁿ stappen, niet 2ⁿ. In O-notatie is dat O(n · 2ⁿ); de 2ⁿ bepaalt het beeld.
+**b.** De tijden verdubbelen ongeveer bij elke n erbij, maar steeds iets meer dan dat: n = 20 kost eerder 20 dan 16 keer zoveel als n = 16 (bij het nalopen gemeten op een drukke computer: 0,065 s bij n = 16 en 1,5 s bij n = 20, een factor 23; de getallen verschillen per computer en per keer). Twee oorzaken. De computer doet ook andere dingen, dus elke meting schommelt. En het programma bekijkt bij elke combinatie alle n cadeaus: het doet n · 2ⁿ stappen, niet 2ⁿ. In O-notatie is dat O(n · 2ⁿ); de 2ⁿ bepaalt het beeld.
 
 **c.** Met 1,4 seconden bij n = 20 en steeds een verdubbeling: n = 30 is 2¹⁰ = 1024 keer zoveel, ongeveer 1400 seconden; n = 31 ongeveer 2900 seconden; n = 32 ongeveer 5800 seconden, en dat is meer dan een uur. Je komt dus tot n = 31. Reken je de extra factor n mee, dan is het n = 30. Hoe dan ook: een uur wachten in plaats van een seconde levert maar ongeveer elf cadeaus extra op.
 

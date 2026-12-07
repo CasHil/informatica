@@ -133,7 +133,7 @@ clicks: 4
 <!--
 UITLEG stap 2 (0:17 tot 0:21). Eén nieuw idee: interactie. Wie praat met wie? Eerst voorspellen: "Praat de rooster-app rechtstreeks met de wifi-chip?"
 Klik 1: "Op de telefoon vraagt elke laag alleen aan de laag eronder. De app vraagt het besturingssysteem, dat vraagt de wifi-chip. Het antwoord gaat omhoog." Klik 2: "Op de server precies zo."
-Klik 3: "Tussen de twee computers loopt alleen de fysieke laag: signalen via routers." Klik 4: "Toch praat elke laag in gedachten met zijn tegenhanger: de app met het server-programma in HTTP, het besturingssysteem met het besturingssysteem in IP-pakketjes. Dat zijn de afspraken van E1.7 en E1.8."
+Klik 3: "Tussen de twee computers reizen de pakketjes als signalen over kabels en radio, via routers. Een router is zelf ook een computer met lagen; die laten we nu weg." Klik 4: "Toch praat elke laag in gedachten met zijn tegenhanger: de app met het server-programma in HTTP (de laag toepassing uit E1.6), het besturingssysteem met het besturingssysteem in IP-pakketjes (de laag internet). Dat zijn de afspraken van E1.7 en E1.8."
 Bewust niet: meer lagen of namen van protocollen.
 -->
 
@@ -246,7 +246,7 @@ Let op de tijd: stop na 12 minuten, ook als opdracht 4 of 5 niet af is. Wat niet
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1. Bijvoorbeeld chatvenster (toepassing), besturingssysteem (logisch), wifi-chip (fysiek). (doel 1) 2. Omlaag op de telefoon (toepassing, logisch, fysiek), over het netwerk, omhoog en omlaag op de server, en het bericht gaat verder naar de telefoon van de ander. (doel 2) 3. De toepassingslaag, de app zelf (doel 3). 4. Vrije keuze, met reden: dit is een terugblik op E1 en laat zien welke les nog een extra ronde nodig heeft.
-Ik sorteer de briefjes op vraag 2 en 3 en begin E2.1 met wat niet goed ging.
+Ik sorteer de briefjes op vraag 2 en 3 en pak wat niet goed ging kort aan in de volgende les.
 -->
 
 ---

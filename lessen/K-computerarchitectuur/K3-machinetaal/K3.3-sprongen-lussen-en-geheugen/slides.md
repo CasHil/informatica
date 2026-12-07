@@ -1,0 +1,285 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "K3.3 Sprongen, lussen en het geheugen"
+info: Informatica vwo, keuzethema K Computerarchitectuur, subdomein K3 Machinetaal.
+layout: cover
+transition: fade
+---
+
+# Een lus in machinetaal
+
+Sprongen, lussen en het geheugen
+
+<!--
+Les K3.3 (alleen vwo). Vorige les: K3.2 programmeren in machinetaal. Volgende les: K4.3 sneller dan één instructie tegelijk.
+Klaarleggen: wisbordjes en stiften, werkblad K3.3 (één per leerling, met de instructiekaart van K3.1 op de achterkant), exit-tickets. Voor het huiswerk: machine.py uit deze map in de leeromgeving.
+Dezelfde machine als in K3.1 en K3.2: 20 cellen, elke instructie is een getal.
+-->
+
+---
+clicks: 1
+---
+
+# In cel 2 staat 504. Welke cel volgt?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Cel 3', 'Cel 2', 'Cel 4', 'Cel 5']" :goed="2" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit E1.3. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed: C. 504 is opcode 5 (SPRING) met operand 04: de teller wordt 4. A (cel 3) vergeet de sprong. B blijft staan. D leest de opcode 5 als celnummer.
+Mondeling daarna: "In Python herhaal je iets met while. Welke instructie herhaalt iets in de machine?" Verwacht: SPRING naar een eerdere cel.
+-->
+
+---
+layout: statement
+---
+
+# Hoe tel je 1000 keer iets op?
+
+De machine heeft maar 20 cellen.
+
+<!--
+ONTDEKKEN (0:03 tot 0:05). Eerst: "4 keer 2 past met LAAD en TEL. 1000 keer 2 niet in 20 cellen."
+Een leerling noemt SPRING terug naar een eerdere cel. Goed, dat kennen ze uit E1.3. Ik vraag nog niet naar het stoppen.
+-->
+
+---
+
+# Dit moet 4 keer 2 uitrekenen. Cel 1 doet nog niets.
+
+<Machine programma="gat" modus="kaal" />
+
+<!--
+ONTDEKKEN (0:05 tot 0:09). Uitleggen: cel 1 bevat 700, dat is TEL #0: A plus 0. Die instructie doet niets, ik heb hem als plaatsvervanger gezet. De machine loopt gewoon door.
+Cel 12 is de uitkomst (begint op 0), 13 het aantal keer (2), 14 het getal 1, 15 het getal dat erbij komt (4). Lees de getallen met de instructiekaart: 113 is LAAD 13, 314 is AFTREK 14.
+Tweetallen voeren vier rondes uit op het werkblad, opdracht 1a: na elke ronde opschrijven wat er in aantal en uitkomst staat.
+Ik zeg niets over wat in cel 1 moet. Loop rond: wie ziet dat het niet stopt?
+-->
+
+---
+clicks: 5
+---
+
+# Na vijf rondes loopt hij nog steeds door
+
+<Machine programma="gat" modus="ronde" />
+
+<!--
+ONTDEKKEN (0:09 tot 0:11). Eén klik per ronde. Eerst laat ik de klas hun tabel vergelijken: klopt het?
+Uitkomst 4, 8, 12, 16 en aantal 1, 0, -1, -2.
+Vraag: "Na welke ronde had hij moeten stoppen? Wat zag je op dat moment?" Verwacht: na ronde 2, aantal is 0.
+Dan: "Wat moet cel 1 doen?" Een leerling zegt: kijken of het 0 is en dan naar STOP. Ik zeg het in één zin terug: cel 1 moet alleen springen als het getal nul is.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Voorspellen wat SPRING0 doet
+- Een lus in machinetaal aanvullen
+- Zeggen welke cellen een programma mag gebruiken
+
+</Stagger>
+
+<!--
+DOELEN (0:11 tot 0:12). Ze hebben zelf bedacht dat de machine een "soms springen" nodig heeft; nu krijgt het een naam.
+Doel 1 controleer ik bij CONTROLE 1 en 4, doel 2 bij CONTROLE 2 en 4, doel 3 bij CONTROLE 3. Alle drie komen terug in het exit-ticket.
+Waarom dit ertoe doet: while en for bestaan niet in de processor. Er is alleen een sprong die soms springt. En een programma en zijn gegevens wonen in hetzelfde geheugen.
+-->
+
+---
+clicks: 2
+---
+
+# Eén nieuwe instructie: SPRING0
+
+<Kaart />
+
+<!--
+UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee. Dit is de kaart van K3.1. Klik 1: een nieuwe instructie, SPRING0 n: is A nul, dan wordt de teller n. Is A niet nul, dan gaat de machine gewoon naar de volgende cel.
+Klik 2: het getal. Opcode 10 is nieuw, want 0 tot en met 9 zijn bezet. Dus 1008 is opcode 10, operand 08. Let op: niet opcode 1 (LAAD). De opcode is alles voor de laatste twee cijfers.
+Zeg erbij: SPRING0 kijkt alleen naar A en verandert A niet. Elke chip kiest zijn eigen getallen: de MAAL van K3.1 (opdracht 5) had op een andere chip ook opcode 10.
+Er zijn geen andere voorwaarden (zoals kleiner dan nul): dat komt alleen terug in opdracht 5.
+-->
+
+---
+clicks: 1
+---
+
+# A is 0. In cel 3 staat 1009. Welke cel volgt?
+
+<Keuze :opties="['Cel 4', 'Cel 3', 'Cel 10', 'Cel 9']" :goed="3" />
+
+<!--
+CONTROLE 1 (0:14 tot 0:15). Wisbordjes, tegelijk omhoog.
+Goed: D. 1009 is SPRING0 9 en A is nul, dus de teller wordt 9. A (cel 4) leest 1009 als LAAD 9, of denkt dat bij nul niet gesprongen wordt. B (cel 3) denkt dat de machine blijft staan. C (cel 10) leest de opcode als celnummer.
+Mondeling erachter: "En als A 5 was?" Cel 4. Minder dan 80% goed: slide 9 klik 2 en klik 18 naast elkaar laten zien.
+-->
+
+---
+clicks: 19
+---
+
+# Volg de lus: 4 keer 2 uitrekenen
+
+<Machine programma="product" />
+
+<!--
+VOORDOEN (0:15 tot 0:21). Eén klik per instructie, 19 klikken. Bij elke klik zeg ik het getal, de opcode en de operand. Voor elke sprong vraag ik: "Waar staat de teller straks?"
+Klik 1: 113, opcode 1 (LAAD), operand 13. A wordt 2, het aantal keer dat ik nog moet.
+Klik 2: 1008, opcode 10 (SPRING0), operand 8. A is 2, niet nul, dus gewoon naar cel 2. Dit is de test: kan ik eruit?
+Klik 3 en 4: 314 en 413. Een keer minder, en terugzetten in cel 13.
+Klik 5 tot 7: uitkomst laden, 4 erbij, terugzetten. Klik 8: 500, SPRING 0, altijd springen.
+Klik 9 tot 16: zelfde cellen, nieuwe getallen. Klas voorspelt de teller bij klik 10 en 16. Na ronde twee: aantal 0, uitkomst 8.
+Klik 17 en 18: A is 0, nu springt SPRING0 wel. Klik 19: STOP (0), cel 12 is 8. Negentien instructies uit een programma van negen.
+Zeg twee keer: SPRING0 kijkt alleen naar A, het verandert A niet.
+-->
+
+---
+clicks: 4
+---
+
+# Een lus heeft vier delen
+
+<LusDelen />
+
+<!--
+UITLEG stap 2 (0:21 tot 0:23). Per klik één deel: test, aftellen, werk, terug. Links machinetaal met de getallen, rechts Python.
+Vraag bij elke klik: "Welke regel in Python is dit?" Bij klik 4: terug staat niet in Python, dat doet while zelf aan het einde van het blok.
+Welke instructie herhaalt? SPRING 0 (500). Welke stopt? SPRING0 8 (1008). Dit komt terug in het exit-ticket.
+-->
+
+---
+clicks: 1
+---
+
+# aantal begint op 5. Hoe vaak voert de machine 215 uit?
+
+<Keuze :opties="['5', '6', '1', '4']" :goed="0" />
+
+<!--
+CONTROLE 2 (0:23 tot 0:24). Goed: A. 215 is TEL 15. Bij aantal 2 twee keer (slide 9), dus bij 5 vijf keer.
+B (6) telt de laatste test mee. C ziet één ronde. D is een te weinig.
+Minder dan 80% goed: slide 9 opnieuw, tel het aantal keer dat 215 voorbij komt.
+-->
+
+---
+
+# Programma en gegevens delen één geheugen
+
+<Machine programma="product" modus="kaal" zones />
+
+<!--
+UITLEG stap 3 (0:24 tot 0:26). Eén nieuw idee: de machine kent geen verschil tussen instructies en gegevens, het zijn allemaal getallen. Jij bepaalt waar wat staat.
+Cel 0 tot en met 8 programma, 12 tot en met 15 gegevens, de rest (9 tot en met 11 en 16 tot en met 19) vrij. Een vrije cel bevat 0.
+Vraag: "Welke cellen mag BEWAAR veilig beschrijven?" Gegevens en vrije cellen. Laat de klas het zeggen voor de volgende slide.
+-->
+
+---
+clicks: 8
+---
+
+# Wat gaat er mis met BEWAAR 7?
+
+<Machine programma="bug" />
+
+<!--
+UITLEG stap 3 vervolg (0:26 tot 0:27). Eerst voorspellen: in cel 6 staat nu BEWAAR 7 in plaats van BEWAAR 12. Wat gebeurt er? Hand omhoog: loopt door, stopt, vastloper.
+Dan klikken. Klik 7: BEWAAR 7 (407) schrijft de uitkomst 4 in cel 7. Cel 7 was 500, SPRING 0.
+Klik 8: de machine haalt het getal 4 op als instructie, snapt er niets van en stopt met een foutmelding: 4 is geen instructie.
+Opdracht 4b gaat hierover.
+-->
+
+---
+clicks: 1
+---
+
+# Je wilt een nieuwe variabele bewaren. Welke cel?
+
+<Keuze :opties="['Cel 13', 'Cel 7', 'Cel 10', 'Cel 15']" :goed="2" />
+
+<!--
+CONTROLE 3 (0:27 tot 0:28). Goed: C, cel 10 is vrij.
+A (13) bevat het aantal. B (7) is een instructie: 500, SPRING 0. D (15) bevat het getal 4 dat je nog nodig hebt.
+Minder dan 80% goed: slide 12 terug en vraag "wat staat er in cel 7, en wat in cel 10?"
+-->
+
+---
+clicks: 3
+---
+
+# Samen: tel 3 + 2 + 1 op met een lus
+
+<Machine programma="som" modus="kaal" :verberg="[0,1,2,3,4,5,6,7]" :groepen="[[0,1],[2,3],[4,5,6,7]]" />
+
+<!--
+BEGELEIDE INOEFENING (0:28 tot 0:34), werkblad opdracht 2. Cel 12 is de som (0), cel 13 is n (3), cel 14 is een (1). Cel 8 is STOP. De klas schrijft bij elke cel de instructie én het getal (kaart erbij).
+Ik doe (2 min): cel 0 en 1. "Een lus begint met de test. LAAD 13 is 113, SPRING0 8 is 1008. De test doet niets met A, dus A is nog steeds n." Klik 1 laat het zien.
+Wij doen (2 min): cel 2 en 3, het werk. "A is nog n. TEL 12 is 212: de som erbij. BEWAAR 12 is 412: terugzetten." Klas zegt voor. Klik 2.
+Jij doet (2 min): cel 4 tot en met 7, het aftellen en het terugspringen. Dat kennen ze van slide 10. Wie het getal niet haalt, schrijft eerst de woorden en vult de getallen bij klik 3 in. Klik 3 na twee minuten.
+-->
+
+---
+clicks: 1
+---
+
+# n begint op 3. Wat staat aan het eind in de som?
+
+<Keuze :opties="['3', '6', '9', '0']" :goed="1" />
+
+<!--
+CONTROLE 4 (0:34 tot 0:35). Goed: B. 3 plus 2 plus 1 is 6.
+A leest alleen de eerste ronde. C rekent 3 keer 3. D is de beginwaarde van de som.
+Minder dan 80% goed: opdracht 2 samen nalopen, ronde voor ronde, met aantal en som op het bord.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Basis: opdracht 3 en 4
+- Verdieping: opdracht 4 en 5
+- Huiswerk: opdracht 6, Python
+
+<Timer :minuten="10" />
+
+<!--
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 3 en 4 goed gingen.
+Basis: opdracht 3 (5 min) en 4 (4 min). Verdieping: opdracht 4 (3 min) en 5 (6 min). Wat niet af is, is huiswerk.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Op papier; opdracht 6 heeft een computer nodig.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. A is 0, cel 4 bevat 1009. Welke cel volgt?
+2. Wat doet de SPRING terug, wat doet SPRING0?
+3. Wat kan er misgaan bij BEWAAR 3 in een programma in cel 0 tot 8?
+4. Wat snap je nog niet?
+
+<!--
+EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+Antwoorden: 1 cel 9 (bij A is 3: cel 5). 2 terug herhaalt, SPRING0 stopt als A nul is. 3 cel 3 is een instructie en wordt overschreven door een getal.
+Ik sorteer de briefjes op vraag 2.
+-->
+
+---
+layout: end
+---
+
+# Hoe lang duurt dit alles?
+
+Volgende les: sneller dan één instructie tegelijk
+
+<!--
+AFSLUITING (0:49 tot 0:50). Een programma van negen instructies voerde er 19 uit. Elke instructie kost drie stappen. Hoeveel stappen zijn dat? Daar begint K4.3 mee.
+-->

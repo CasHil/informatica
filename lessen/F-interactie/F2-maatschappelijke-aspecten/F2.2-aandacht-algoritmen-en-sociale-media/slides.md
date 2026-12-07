@@ -13,7 +13,7 @@ transition: fade
 Aandacht, algoritmen en sociale media
 
 <!--
-Les F2.2. Vorige les: F2.1 (hoe techniek ons contact veranderde). Volgende les: F3.1 (privacy), die een andere bouwer maakt; ik beloof daar geen onderdeel van.
+Les F2.2. Vorige les: F2.1 (hoe techniek ons contact veranderde). Volgende les: F3.1 (wat weten ze van jou?). Deze les belooft daar niets van.
 Klaarleggen: wisbordjes en stiften, werkblad F2.2 (één per leerling, met de argumentkaarten), exit-tickets.
 In deze les zijn de drie contexten verzonnen: generieke apps, verzonnen bedragen, verzonnen gebruikers (Sam, Noor).
 -->
@@ -56,6 +56,8 @@ clicks: 8
 
 <Feed doel="tijd" />
 
+<p class="les-bijschrift">Verzonnen model. Aanname: berichten met ophef houden iedereen langer vast.</p>
+
 <!--
 ONTDEKKEN (0:05 tot 0:08). Bedien deze slide in het venster dat de klas ziet. Eén klik is één ronde van tien berichten.
 Klik langzaam: bij elke klik vraag ik "Welke balk groeit? Welke krimpt?" en "Wat doet het getal rechtsonder?"
@@ -76,7 +78,7 @@ clicks: 8
 ONTDEKKEN (0:08 tot 0:11). Zelfde onderwerpen, zelfde jij. Alleen het doel verandert.
 Vraag vóór klikken: "Wat gaat er nu groeien?" Dan klik voor klik. Na acht rondes: 98% past bij je keuze, kijktijd 20 seconden.
 Laat de klas de twee slides naast elkaar zeggen: bij doel kijktijd 25 seconden en 26% passend; bij doel keuze 20 seconden en 98% passend.
-Optioneel: tik op een onderwerp (bijvoorbeeld Ophef) om het als interesse te kiezen en laat zien wat er dan gebeurt: de twee doelen liggen dichter bij elkaar.
+Optioneel: tik op een onderwerp (bijvoorbeeld Ophef) om het als interesse te kiezen. Dan past na acht rondes bij beide doelen 98 tot 99% bij de keuze; de kijktijd blijft verschillen (44 tegen 28 seconden).
 -->
 
 ---
@@ -341,13 +343,13 @@ Ik loop rond en vraag bij elk standpunt: "Wat is het sterkste argument van de an
 
 # Laat zien wat je meeneemt
 
-1. De app stuurt op kijktijd. Wat verandert in je feed, en waarom wil de app dat?
-2. Is "sociale media sluiten ons op" een feit? Hoe toets je het?
-3. Mijn standpunt nu, met een argument ervoor en ertegen
+1. Sturen op kijktijd: wat verandert, en waarom?
+2. Is een filterbubbel een feit? Hoe toets je dat?
+3. Mijn standpunt, met argument ervoor en ertegen
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
-Vraag 1 (doel 1): de feed laat meer zien van wat het langst vasthoudt; de app verdient aan elke advertentie die je ziet.
+Vraag 1 (doel 1): de feed laat meer zien van wat het langst vasthoudt (in ons model); de app verdient aan elke advertentie die je ziet.
 Vraag 2 (doel 2): een claim, geen feit; toets met een meting (bijvoorbeeld het aantal verschillende onderwerpen, voor en na) en kijk of onderzoekers dat vinden; het is omstreden.
 Vraag 3 (doel 3): geen goed standpunt, wel een met reden en een argument van de andere kant. Beoordeel alleen de redenering.
 Vraag 3 is ook mijn tweede meting van het standpunt (A4): zelfde of veranderd, het gaat om de reden. Ik sorteer de briefjes op vraag 1 en 2 en kijk of de doelen gehaald zijn.

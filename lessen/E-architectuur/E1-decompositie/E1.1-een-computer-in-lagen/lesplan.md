@@ -7,12 +7,12 @@
 | **Eindtermen** | E1 (structuur en werking van digitale artefacten uitleggen met de lagen fysiek, logisch en toepassing, hun componenten en de interactie daartussen) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
-| **Vorige les** | geen (eerste les van domein E) |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
+| **Vorige les** | C5.6 Gegevens als bestand: CSV, JSON en XML (laatste les van domein C; geen inhoudelijke voorkennis) |
 | **Volgende les** | E1.2 Processor en geheugen |
 | **Voorkennis** | een variabele is een vakje in het geheugen (D1.2); een programma is tekst die de computer uitvoert (D1.1) |
 
-**Aanname over de buren.** Deze les legt de woorden vast die elke les van E1 en E2 gebruikt: **fysieke laag, logische laag, toepassingslaag**. De andere bouwers van E1.4 tot en met E1.9 en E2 zijn gevraagd precies deze woorden te gebruiken. Ik neem aan dat E1.4 uitlegt wat het besturingssysteem doet, dat E1.5 het vertalen van broncode behandelt, en dat E1.6 tot en met E1.8 het netwerk behandelen met een eigen indeling in lagen. Ik zeg in deze les alleen dat er "andere indelingen in lagen" bestaan en laat het daarbij. Ik neem ook aan dat de leerlingen nog nooit iets over processor of geheugen hebben gehad in dit vak; ze kennen de woorden uit het dagelijks leven en uit D1.2 (geheugen).
+**Hand-over naar de volgende lessen.** Deze les legt de woorden vast die elke les van E1 en E2 gebruikt: **fysieke laag, logische laag, toepassingslaag**. E1.2 en E1.3 blijven helemaal in de fysieke laag. E1.4 werkt het besturingssysteem uit (de logische laag), E1.5 laat zien hoe een programma wordt vertaald, en E1.6 tot en met E1.8 behandelen het netwerk met een eigen indeling in vier lagen. E1.6 gaat ervan uit dat deze les zegt dat er "andere indelingen in lagen" bestaan: dat zeg ik op slide 5, meer niet. Ik neem aan dat de leerlingen nog niets over processor of geheugen hebben gehad in dit vak; ze kennen de woorden uit het dagelijks leven en uit D1.2 (geheugen als vakje).
 
 ## Leerdoelen
 
@@ -22,7 +22,7 @@ Aan het eind van deze les kan de leerling:
 2. uitleggen hoe een actie (opslaan in Word) door de drie lagen gaat: de vraag gaat omlaag, het antwoord omhoog, en elke laag praat alleen met zijn buren;
 3. bij een verandering (een nieuwe app, een update, meer geheugen) zeggen welke laag verandert en welke niet.
 
-Waarom dit ertoe doet: een computer, een telefoon of een pinautomaat is te groot om in één keer te begrijpen. Wie het apparaat in lagen kan ophakken, weet bij een storing waar hij moet zoeken, en bij een verbetering wat hij moet vervangen. Dit is ook de taal waarmee de rest van het domein een app, een netwerk en een beveiligingsprobleem beschrijft.
+Waarom dit ertoe doet: een computer, een telefoon of een pinautomaat is te groot om in één keer te begrijpen. Wie het apparaat in lagen kan opdelen, weet bij een storing waar hij moet zoeken, en bij een verbetering wat hij moet vervangen. Dit is ook de taal waarmee de rest van het domein een app, een netwerk en een beveiligingsprobleem beschrijft.
 
 De doelen komen op slide 6, na de stapel. Dat is een bewuste keuze: de leerlingen vinden de lagen eerst zelf, daarna geef ik ze een naam en zeg ik wat ze ermee gaan kunnen.
 
@@ -44,7 +44,7 @@ De doelen komen op slide 6, na de stapel. Dat is een bewuste keuze: de leerlinge
 
 De tijden tellen op tot 50 minuten: 3 + 9 + 2 + 1 + 2 + 6 + 2 + 4 + 6 + 10 + 4 + 1 = 50.
 
-**Loopt de les uit:** laat slide 10 vervallen en doe de vraag van slide 11 direct na slide 9; de les erna hoort dan één minuut extra uitleg over "een laag vervangen". Kort daarna het zelfstandig werken in tot opdracht 3 (havo) of opdracht 4 (vwo). Sla controle 2 en het exit-ticket nooit over.
+**Loopt de les uit:** toon van slide 10 alleen de eerste en de derde regel (nieuw spel, meer werkgeheugen) en doe slide 11 meteen daarna; dat scheelt één minuut. Kort daarna het zelfstandig werken in tot opdracht 4 (havo en vwo), en laat opdracht 3 (havo) of 5 (vwo) vervallen. Sla controle 2 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -70,7 +70,7 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 **Ontdekken (slide 3 en 4, 9 minuten).**
 
 1. Slide 3: ik deel per tweetal een set van twaalf kaartjes uit (werkblad, bijlage) en zeg alleen de regel: "Onderaan ligt wat niets anders nodig heeft. Bovenaan ligt wat alles eronder nodig heeft. Je mag rijen maken." Drie minuten.
-2. Ik loop rond en vraag: "Heeft Minecraft Windows nodig, of Windows Minecraft?" en "Wat heeft Windows zelf nodig om te kunnen draaien?" Ik noem de woorden hardware, software en laag niet.
+2. Ik loop rond en vraag: "Heeft Minecraft Windows nodig, of Windows Minecraft?" en "Wat heeft Windows zelf nodig om te kunnen draaien?" Ik noem de woorden hardware, software en laag niet. Vraagt iemand wat een stuurprogramma is: "een klein programma dat weet hoe één onderdeel werkt, bijvoorbeeld de printer". Meer niet; de naam komt op slide 5.
 3. Twee tweetallen laten hun stapel zien en zeggen waarom. Verwacht: sommigen maken twee rijen (onderdelen en programma's), anderen vier. Beide zijn bruikbaar.
 4. Slide 4: ik klik de drie rijen open, van onderaf: klik 1 onderdelen die je kunt aanraken, klik 2 de rij daarboven, klik 3 de bovenste rij. Bij elke rij vraag ik: "Waarom ligt dit onder dat?" Een leerling zegt de drie rijen in eigen woorden.
 5. Wie twee rijen had, vraag ik: "Wat is het verschil tussen Windows en WhatsApp?" Windows regelt de onderdelen en laat andere programma's draaien. WhatsApp doet iets voor jou. Zo komt de middelste rij.
@@ -83,7 +83,7 @@ De kaartjes: Processor, Scherm, Accu, Werkgeheugen (onderste rij); Windows, Andr
 - **logische laag:** de software die de onderdelen aanstuurt en beheert: het besturingssysteem en de stuurprogramma's;
 - **toepassingslaag:** de programma's waar jij zelf mee werkt: apps, spelletjes, jouw eigen Python-programma's.
 
-Ik zeg erbij dat "stuurprogramma" een klein programma is dat weet hoe één onderdeel bediend wordt (ook wel *driver*). De leerlingen schrijven de drie woorden op, want ze komen in elke les van dit blok terug.
+Ik zeg erbij dat "stuurprogramma" een klein programma is dat weet hoe één onderdeel bediend wordt (ook wel *driver*). Ik zeg ook één zin: "Er bestaan ook andere indelingen in lagen, bijvoorbeeld voor netwerken. Die komen later; deze drie gebruiken we steeds." De leerlingen schrijven de drie woorden op, want ze komen in elke les van dit blok terug.
 
 ## Voordoen (hardop denken)
 
@@ -112,7 +112,7 @@ Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 | 1 | 7 | In welke laag zit de camera-app? | C (toepassingslaag) | 1 | Twee voorbeelden op het bord (Spotify, de accu), dan opnieuw |
 | 2 | 9 | Welke software praat met de opslagchip? | B (het besturingssysteem) | 2 | De reis van slide 8 nog eens afspelen, de klas noemt bij elke klik de laag |
 | 3 | 11 | Een snellere processor: welke laag verandert? | A (de fysieke laag) | 3 | Slide 10 herhalen en bij elk voorbeeld vragen "wat blijft hetzelfde?" |
-| 4 | 12 | Nummer 5 en nummer 3 van de pinautomaat: welke laag? | beide logische laag | 1 | Opdracht 3 niet alleen laten doen, eerst samen de reis van de pinpas bekijken |
+| 4 | 12 | Nummer 5 en nummer 3 van de pinautomaat: welke laag? | beide logische laag | 1 | Havo: opdracht 3 eerst klassikaal beginnen (de reis van de foto, stap 1 tot 3); vwo: slide 8 nog eens, de klas noemt de laag bij elke klik |
 
 Wat de foute antwoorden betekenen:
 
@@ -122,7 +122,7 @@ Wat de foute antwoorden betekenen:
 - Moment 2, antwoord C: de leerling bedoelt de gebruiker. Jij zit boven de toepassingslaag en praat alleen met de app.
 - Moment 2, antwoord D: het scherm is een onderdeel, geen software.
 - Moment 3, antwoord D: de leerling denkt dat alles meeverandert. Vraag: "Moet je WhatsApp opnieuw installeren?" Nee, de app werkt gewoon sneller.
-- Moment 3, antwoord B: het besturingssysteem gebruikt de processor, maar de processor zelf is een onderdeel.
+- Moment 3, antwoord B: het besturingssysteem gebruikt de processor, maar de processor zelf is een onderdeel. Antwoord C: de leerling bedoelt dat apps sneller worden; dat klopt voor de gebruiker, maar de verandering zit in het onderdeel.
 - Moment 4, "fysiek" bij het stuurprogramma van de kaartlezer: de leerling ziet de naam "kaartlezer" en denkt aan het onderdeel. Het stuurprogramma is software.
 
 **Begeleide inoefening (slide 12, 6 minuten), werkblad opdracht 2.** Een pinautomaat in drie lagen, zes onderdelen.
@@ -157,7 +157,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 3. Je koopt meer opslag. Welke laag verandert? (doel 3; de fysieke laag)
 4. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 2. Bij veel foute antwoorden leg ik de reis aan het begin van E1.2 in één minuut opnieuw uit.
+Na de les sorteer ik de briefjes op vraag 2. Bij veel foute antwoorden speel ik aan het begin van E1.2 de reis van slide 8 in één minuut opnieuw af (staat in het lesplan van E1.2 bij Voorkennis activeren).
 
 Slide 15 is de vooruitblik: we hebben in de fysieke laag een blokje "processor" gezien zonder erin te kijken. Volgende les kijken we erin (E1.2).
 
@@ -184,6 +184,6 @@ Slide 15 is de vooruitblik: we hebben in de fysieke laag een blokje "processor" 
 - [Werkblad](werkblad.md), één per leerling (met kaartjes in de bijlage), en de [antwoorden](antwoorden.md).
 - Per tweetal een set van twaalf kaartjes, uit de bijlage van het werkblad geknipt. Vooraf te knippen; reken op vijf minuten voorbereiding.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Geen computer nodig.
+- Geen computer nodig. Geen foutmeldingen in de les, dus geen verschil tussen Python-versies.
 - Bron voor de drie lagen: de eindterm E1 in het examenprogramma informatica havo/vwo (examenblad.nl, examenjaar 2026), zoals weergegeven in `curriculum.md`. **nakijken:** de letterlijke omschrijving van elke laag in het examenprogramma of in de SLO-handreiking; ik kon de pdf niet letterlijk lezen. De omschrijvingen in deze les zijn mijn uitwerking: fysiek is wat je kunt aanraken, logisch is software die de onderdelen aanstuurt, toepassing is wat de gebruiker zelf gebruikt.
 - Slide 4 en slide 8 hangen aan het kliknummer, dus terugklikken en direct springen werken.

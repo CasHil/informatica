@@ -55,7 +55,7 @@ Veelgemaakte fouten:
 
 **b.** Voor de toepassingslaag: de database is software van de dienst zelf, en de app-maker kiest en beheert hem. Voor de logische laag: een database beheert gegevens, net zoals het besturingssysteem onderdelen beheert, en andere programma's gebruiken hem. Beide antwoorden zijn goed als de reden klopt. In deze les staat hij in de toepassingslaag.
 
-**c.** Met drie lagen kun je grof zeggen waar iets zit en wat er verandert. Een netwerk heeft meer lagen (E1.6): daarvoor is drie te grof. De lagenbril laat zien dat je een groot systeem kunt begrijpen door het in stukken met één taak te hakken, en dat een storing of verandering in één laag de rest vaak ongemoeid laat. Dat werkt ook voor een school, een bedrijf of een auto. (Geen vast antwoord; beoordeel op redenering.)
+**c.** Met drie lagen kun je grof zeggen waar iets zit en wat er verandert. Een netwerk heeft vier lagen (E1.6): in de drie lagen van E1.1 horen transport en internet allebei bij de logische laag, dus drie lagen zijn voor het netwerk te grof. De lagenbril laat zien dat je een groot systeem kunt begrijpen door het in stukken met één taak te hakken, en dat een storing of verandering in één laag de rest vaak ongemoeid laat. Dat werkt ook voor een school, een bedrijf of een auto. (Geen vast antwoord; beoordeel op redenering.)
 
 ## Opdracht 6
 

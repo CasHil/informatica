@@ -1,0 +1,278 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "M2.3 Op tijd reageren"
+info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M2 Besturen.
+layout: cover
+transition: fade
+---
+
+# Op tijd reageren
+
+Hoe snel moet een besturing zijn?
+
+<!--
+Les M2.3. Vorige les: de regelkring (M2.2). Volgende les: M2.4, practicum modelleren en de opstelling bouwen.
+Klaarleggen: wisbordjes en stiften, een groene kaart (A4), werkblad M2.3 (één per leerling), exit-tickets.
+Computers: voor opdracht 3, 4d en 6 van het werkblad. Zet sim_microbit.py, scenarios.py en slagboom_les.py (map materiaal) klaar op een gedeelde plek.
+-->
+
+---
+clicks: 1
+---
+
+# Hoe vaak per seconde meet dit programma?
+
+```python
+while True:
+    meting = pin0.read_analog()
+    if meting < 400:
+        pin1.write_digital(1)
+    else:
+        pin1.write_digital(0)
+    sleep(500)
+```
+
+<Keuze :opties="['500 keer', '2 keer', '0,5 keer', '1 keer']" :goed="1" />
+
+<!--
+VOORKENNIS (0:00 tot 0:04). Ophalen uit M2.2 (de regelkring: meten, beslissen, bijsturen) en D1.7 (while).
+Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed is B: sleep(500) is een halve seconde wachten, dus twee rondes per seconde.
+Wie A kiest, leest 500 als een aantal. Wie C kiest, deelt 500 door 1000 en draait het om.
+Vraag door: "Wat doet het programma in die halve seconde?" Niets. Dat is straks de kern.
+Brug: "Dit programma kijkt twee keer per seconde. Hoe erg is dat? Dat hangt af van de wereld. We spelen de wereld na."
+-->
+
+---
+layout: statement
+---
+
+# Ik ben de wereld. Jullie zijn de besturing.
+
+<!--
+ONTDEKKEN (0:04 tot 0:07). Niets zeggen over reactietijd of sleep. Het spel, met de hele klas, 3 minuten.
+Ronde 1: "Ogen dicht, jullie slapen drie tellen." Ik tel hardop langzaam: één, twee, drie. Tijdens "twee" houd ik de groene kaart één tel omhoog en laat hem weer zakken. Na "drie": "Ogen open. Wie zag de kaart? Hand omhoog." Bijna niemand: de kaart was al weg.
+Ronde 2: "Slaap één tel." Ik houd de kaart op een willekeurig moment één tel omhoog en laat hem zakken. Nu zien de meesten hem, maar pas als ze hun ogen openen. Ik vraag: "Hoe lang stond de kaart er al toen je hem zag?"
+Ronde 3 (alleen als er tijd is): zelfde slaap van drie tellen, maar de kaart blijft nu staan tot iemand hem ziet. Iedereen ziet hem, alleen veel later.
+Vragen die helpen: "Waarom zag niemand de kaart in ronde 1?" "Wat is het verschil tussen ronde 1 en 2?" "Wat zou een echte besturing kunnen doen?"
+Ik zeg niet "sleep" en niet "reactietijd". Een leerling mag het zeggen: "je moet vaker kijken".
+-->
+
+---
+clicks: 3
+---
+
+# Haalt elke auto de deadline?
+
+<Tijdlijn />
+
+<!--
+ONTDEKKEN (0:07 tot 0:12). Bedien deze slide in het venster dat de klas ziet. Eerst voorspellen, dan klikken.
+De deadline is 3,5 seconde wachten. Klik 0 (staat er al): twee auto's komen aan, op 1,3 s en op 9,5 s. De boom heeft 2 s nodig om te openen. De gele streepjes zijn 3,5 s na aankomst.
+VOORSPEL op het wisbordje: ronde van 3000 ms, wachten beide auto's korter dan 3,5 s? Ja of nee per auto. Dan klikken.
+Klik 1: ronde 3000. Auto 1: 3,7 s, auto 2: 4,5 s. Beide te laat (geel). De auto stond er gewoon, maar de lus keek niet.
+Klik 2: ronde 1000. 2,7 s en 2,5 s. Beide halen het. Vraag vooraf: "Wat verwachten jullie bij 1000?"
+Klik 3: ronde 250. 2,2 s en 2,0 s. Sneller, maar niet veel sneller: de boom heeft altijd 2 s nodig. Vraag: "Waarom gaat het niet naar 0?" Hier komt de boom, de actuator, in beeld.
+Voor ik doorga zegt een leerling in eigen woorden wat de ronde met de wachttijd doet.
+-->
+
+---
+layout: statement
+---
+
+# De tijd van aankomst tot open boom heet <Marker>reactietijd</Marker>
+
+<!--
+ONTDEKKEN (0:12). De naam voor wat ze net zelf zagen. Reactietijd: van gebeurtenis tot effect in de wereld.
+Pauze. Dan: "Auto 1 bij ronde 3000 had een reactietijd van 3,7 s."
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- De slechtste reactietijd van een lus uitrekenen
+- Een sleep kiezen die de deadline haalt
+- Iets op vaste tijden doen zonder te blokkeren
+
+</Stagger>
+
+<!--
+DOELEN (0:12 tot 0:13). De doelen komen na het spel, zodat ze het idee zelf al gevonden hebben.
+Waarom dit ertoe doet: een slagboom, een airbag, een liftdeur en een robotarm hebben allemaal een tijd waarbinnen het moet gebeuren. Een besturing die te laat is, is net zo fout als een besturing die niets doet.
+-->
+
+---
+clicks: 1
+---
+
+# Een deadline is de uiterste reactietijd
+
+Een auto mag hoogstens 3500 ms wachten. Je auto komt aan op 4000 ms. De boom is open op 8000 ms. Wat is de reactietijd?
+
+<Keuze :opties="['3500 ms', '8000 ms', '4000 ms', '500 ms']" :goed="2" />
+
+<!--
+UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: de deadline. De eis in de opdracht ("hoogstens 3500 ms") is de deadline.
+Een systeem dat zo'n deadline moet halen, heet een realtime systeem. Zeg dat één keer, het woord hoeft niet geleerd.
+CONTROLE 1: wisbordjes, tegelijk omhoog. Goed is C: 8000 min 4000.
+Wie A kiest, noemt de deadline in plaats van de reactietijd: de deadline is de eis, de reactietijd is wat het systeem doet.
+Wie B kiest, leest de eindtijd af zonder het begin af te trekken.
+Vervolgvraag: "Haalt dit systeem de deadline?" Nee, 4000 is groter dan 3500.
+Minder dan 80% goed: op het bord een tijdlijn tekenen met twee streepjes en de afstand ertussen.
+-->
+
+---
+clicks: 4
+---
+
+# Hoe groot mag de sleep zijn?
+
+<Budget />
+
+<!--
+VOORDOEN, hardop denken, stap 2 (0:16 tot 0:21). Eén klik per denkstap.
+Klik 0: "De auto mag hoogstens 3500 ms wachten. Dat is mijn hele tijd."
+Klik 1: "Eerst wat ik niet kan veranderen. De boom heeft 2000 ms nodig om te openen. Die 2000 gaat er dus altijd vanaf."
+Klik 2: "Wat overblijft is voor mijn sleep: 3500 min 2000 is 1500 ms. Waarom de hele sleep? De auto kan net na mijn blik aankomen. Dan wacht hij een hele sleep op de volgende blik. Dat is het slechtste geval."
+Klik 3: "Ik test sleep(1000). Slechtste geval: 1000 wachten op de blik en 2000 openen is 3000. Dat is minder dan 3500. Past."
+Klik 4: "Ik test sleep(2000). Slechtste geval 2000 plus 2000 is 4000. Dat is meer dan 3500. Past niet."
+Zeg erbij: "Ik reken met het slechtste geval. Een run waarin het toevallig goed gaat, bewijst niets." (Terug naar opdracht 3 op het werkblad.)
+Zeg ook: "Met sleep bedoel ik de hele ronde. Rekent je programma 20 ms, dan is de ronde sleep plus 20." (Ronde = sleep plus rekentijd; de rekentijd is meestal klein.)
+Formule uitspreken: slechtste reactietijd is ronde plus de tijd van de actuator, en die moet kleiner zijn dan of gelijk zijn aan de deadline.
+-->
+
+---
+clicks: 1
+---
+
+# De boom opent in 2000 ms, de deadline is 4500 ms
+
+Wat is de grootste sleep die de deadline zeker haalt?
+
+<Keuze :opties="['2500 ms', '2000 ms', '1500 ms', '4500 ms']" :goed="0" />
+
+<!--
+CONTROLE 2 (0:21 tot 0:23). Wisbordjes, tegelijk omhoog.
+Goed is A: 4500 min 2000 is 2500.
+Wie B kiest, haalt de tijd van de boom en de sleep door elkaar: 2000 is de actuator, niet de sleep.
+Wie C kiest, neemt het antwoord van het vorige voorbeeld over (3500 min 2000); vraag welke deadline hier staat. Wie D kiest, vergeet de boom helemaal.
+Minder dan 80% goed: terug naar de vorige slide, klik 2, en doe dit voorbeeld samen.
+-->
+
+---
+clicks: 3
+---
+
+# Wat als je ook iets wilt melden?
+
+<Blind />
+
+<!--
+UITLEG stap 3 (0:23 tot 0:26). Eén nieuw idee: een lange sleep maakt je blind, ook als je hem nodig hebt voor iets anders.
+Situatie: het programma moet elke 5 s melden dat het werkt, maar de auto mag niet 5 s wachten.
+Eerst voorspellen: "Ik zet sleep(5000) in de lus, zodat de melding elke 5 s komt. Wat gebeurt er met de auto op 1,3 s?" Dan klikken.
+Klik 1: de lus kijkt op 0 s en op 5 s en slaapt ertussen. Alles daartussen is blind.
+Klik 2: de auto op 1,3 s wordt pas op 5 s gezien: 3,7 s wachten, te laat.
+Klik 3: de oplossing. Korte rondes, en de klok bekijken in plaats van erop te wachten. Dat zien ze op de volgende slide.
+-->
+
+---
+clicks: 1
+---
+
+# Kijk op de klok in plaats van te wachten
+
+```python
+laatste = running_time()
+while True:
+    pin1.write_digital(pin0.read_digital())
+    sleep(100)
+    if running_time() - laatste >= 5000:
+        print("alles werkt")
+        laatste = running_time()
+```
+
+<Keuze :opties="['5', '10', '500', '50']" :goed="3" />
+
+<!--
+UITLEG stap 4 en CONTROLE 3 (0:26 tot 0:28). running_time() geeft het aantal milliseconden sinds het starten. De lus draait steeds, en elke ronde kijkt hij of er 5000 ms voorbij zijn.
+Hardop: "laatste onthoudt wanneer ik voor het laatst meldde. Elke ronde reken ik uit: hoe lang geleden was dat? Is het 5000 of meer, dan meld ik en onthoud ik het nieuwe tijdstip."
+Vraag voor de klik: "Hoe vaak kijkt de lus naar de auto tussen twee meldingen?" Goed is D: 5000 gedeeld door 100 is 50.
+Wie C kiest, deelt niet: 500 is 5000 gedeeld door 10. Wie A kiest, telt de seconden.
+Zeg ook: de melding komt iets later dan 5000 (tot 5100), want hij wacht op een ronde. Dat is hier geen probleem.
+Zeg ook: dit is het antwoord op de vraag over het trappenhuislicht uit M2.1. Een tijd in een diagram (na 25 seconden uit) programmeer je met de klok, niet met een lange sleep.
+Minder dan 80% goed: stap voor stap tellen op het bord: elke 100 ms een ronde, 10 rondes per seconde.
+-->
+
+---
+clicks: 1
+---
+
+# Samen: een liftdeur sluit en ziet een hand
+
+Binnen 600 ms moet de deur stilstaan. De motor stopt 150 ms nadat het programma het zegt. Grootste sleep?
+
+<Keuze :opties="['150 ms', '450 ms', '600 ms', '750 ms']" :goed="1" />
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 4 (0:28 tot 0:34). Werkblad opdracht 1a, daarna 1b.
+Ik doe, wij doen, jij doet. Ik deed de slagboom. Nu doen we de lift samen: de klas zegt de stappen, ik schrijf ze op het bord: deadline, minus actuator, is de grootste sleep.
+Wisbordjes, tegelijk omhoog. Goed is B: 600 min 150 is 450.
+Wie A kiest, neemt de tijd van de motor als sleep. Wie C kiest, vergeet de motor. Wie D telt erbij op in plaats van af.
+Dan klikken, en 1a afmaken: welke van sleep 1000, 500, 400, 100 voldoen? (400 en 100; 500 is te lang.)
+Daarna 1b alleen (2 minuten): een robotarm, deadline 300, motor 100. Antwoord 200. Rond rond en kijk of ze 300 min 100 doen.
+Minder dan 80% goed bij 1b: nog één voorbeeld op het bord voor het zelfstandig werken.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Havo: opdracht 2, 3a en 4a, 4b
+- Vwo: opdracht 2, 3a en 5a
+- De rest van het werkblad is huiswerk
+- Klaar? Opdracht 6
+
+<Timer :minuten="12" />
+
+<!--
+ZELFSTANDIG WERKEN (0:34 tot 0:46). Alleen starten als controle 3 en 4 goed gingen. Anders eerst opdracht 1b klassikaal.
+Opdracht 3 heeft een computer nodig met sim_microbit.py, scenarios.py en slagboom_les.py in één map. Eerst papier (opdracht 2), computer starten in de tweede helft.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Zonder computer: ik draai de simulatie op het scherm voor opdracht 3a en de leerling noteert.
+Havo: 2a tot en met 2d (3 min), 3a (6 min), 4a en 4b (3 min). Vwo: 2a tot en met 2d, 3a, 5a. De rest is huiswerk (havo ongeveer 15 minuten, vwo ongeveer 25).
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. sleep(800), klep 1200 ms: slechtste reactietijd?
+2. Deadline 2500, klep 1000: grootste sleep?
+3. Regel voor elke 2000 ms, zonder sleep
+4. Wat snap je nog niet helemaal?
+
+<!--
+EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+Volledige vragen: 1. Een lus met sleep(800) bestuurt een klep die 1200 ms nodig heeft. Wat is de slechtste reactietijd, en haalt dat een deadline van 2500 ms? (doel 1: 2000 ms, ja) 2. De deadline is 2500 ms en de klep heeft 1000 ms nodig. Grootste sleep? (doel 2: 1500 ms) 3. Schrijf de regel die iets elke 2000 ms laat gebeuren zonder sleep(2000). (doel 3: if running_time() - laatste >= 2000:)
+Ik sorteer de briefjes op vraag 1 en 3. Wie vraag 1 mist, rekent in M2.4 nog eens een slechtste geval uit bij het kiezen van de eisen. Wie vraag 3 mist, krijgt in M2.5 een extra voorbeeld bij het uitwerken van de lus.
+-->
+
+---
+layout: end
+---
+
+# Volgende les: kies je eigen proces
+
+Je maakt het model en bouwt de opstelling
+
+<!--
+AFSLUITING (0:49). Vooruitblik op M2.4, het eerste practicum van drie lessen. Jullie kiezen een proces (een kamer, een plantenbak of een slagboom), maken een model en bouwen de opstelling.
+Wat jullie vandaag leerden, de deadline en de ronde, komt terug in jullie eisen en in de keuze van de sleep in M2.5.
+-->

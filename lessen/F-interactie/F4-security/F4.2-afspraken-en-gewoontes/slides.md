@@ -13,7 +13,7 @@ transition: fade
 Mensen en techniek samen
 
 <!--
-Les F4.2. Vorige les: F4.1 (social engineering). Volgende les in de kaart: P.1 (eindproject). Deze les belooft daar niets over.
+Les F4.2. Vorige les: F4.1 (social engineering). Daarna volgt in de kaart het eindproject (P.1); deze les bouwt daar niet op voor.
 Klaarleggen: wisbordjes en stiften, werkblad F4.2 (één per leerling), exit-tickets.
 Vooraf: kijk bij de exit-tickets van F4.1 (vraag 2) of de klas "stop, controleer, meld" nog kent.
 -->
@@ -26,9 +26,9 @@ Schrijf beide op je wisbordje. Eén uit F4.1, één uit E2.
 
 <!--
 VOORKENNIS (0:00 tot 0:04). Iedereen schrijft, op mijn teken tegelijk omhoog.
-Goed uit F4.1: haast, autoriteit, angst, beloning, vertrouwdheid. Goed uit E2: versleuteling, hash, tweestapsverificatie, update, back-up, toegangsbeheer, logbestand (afhankelijk van wat E2 behandelde; zie Aanname in het lesplan).
+Goed uit F4.1: haast, autoriteit, angst, beloning, vertrouwdheid. Goed uit E2 (E2.2 en E2.3): versleuteling, hash met zout, de tweede stap (tweestapsverificatie), updates, firewall, back-up. Toegangsbeheer en logbestanden komen niet uit E2: neem ze aan als bonus, ze komen in de les.
 Vraag aan twee leerlingen: "En hoe hangen die twee samen?" Antwoord: een aanvaller omzeilt de techniek via de mens. Dat is het punt van vandaag, aan de andere kant: wat doet een club eraan?
-Wie niets kan noemen uit E2: dat is een signaal voor slide 7, daar komt de techniek terug.
+Wie niets kan noemen uit E2: dat is een signaal voor slide 7, daar komen tweede stap en updates kort terug.
 -->
 
 ---
@@ -59,7 +59,7 @@ clicks: 5
 ONTDEKKEN (0:07 tot 0:11). Eén klik per weg. Voorspellen voor klik 3: "Welke weg nemen de meeste leden na een week?"
 Klik 1: de weg volgens de regel: zes stappen, en elke maand opnieuw. Klik 2: de omweg met het geeltje: drie stappen.
 Stem op het wisbordje: regel of geeltje, voor ik klik. Klik 3: de omweg wint, de regel bestaat nog wel, maar niemand volgt hem.
-Klik 4: een wachtwoordmanager: twee stappen. Klik 5: nu is veilig ook het makkelijkst. Dat is de ontdekking: leden zijn niet lui of slecht, mensen nemen de weg met de minste moeite.
+Klik 4: een wachtwoordmanager (een programma dat wachtwoorden bewaart en invult; jij onthoudt er één): twee stappen. Klik 5: nu is veilig ook het makkelijkst. Dat is de ontdekking: leden zijn niet lui of slecht, mensen nemen de weg met de minste moeite.
 -->
 
 ---
@@ -84,7 +84,7 @@ clicks: 3
 
 - Bij een afspraak de techniek noemen
 - Uitleggen waarom een zware regel mislukt
-- Vijf afspraken voor een club schrijven
+- Afspraken voor een club schrijven
 
 </Stagger>
 
@@ -103,9 +103,10 @@ clicks: 2
 <Koppel :stap="1" />
 
 <!--
-UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: een afspraak en een techniek steunen elkaar. Eerst voorspellen: lees links de afspraak en vraag "Welke techniek uit E2 hoort hierbij?" Wisbordjes of mondeling.
+UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: een afspraak en een techniek steunen elkaar. Eerst voorspellen: lees links de afspraak en vraag "Welke techniek uit E2.3 hoort hierbij?" Wisbordjes of mondeling. De wachtwoordmanager zag de klas al op slide 4: een programma dat wachtwoorden bewaart en invult, zelf beschermd met één sterk wachtwoord.
 Klik 1: wachtwoordmanager en tweestapsverificatie. De techniek doet de stap; de afspraak zorgt dat iedereen hem aanzet. Zonder afspraak staat hij uit.
 Klik 2: updatebeleid. Een update dicht een bekend gat; de afspraak zorgt dat hij gedaan wordt.
+Koppel aan E2.3: de tweede stap en updates horen bij de toepassingslaag (voor een besturingssysteem: de logische laag), een back-up bij de fysieke laag.
 Nog niet: hoe je zo'n afspraak schrijft. Dat komt bij slide 13.
 -->
 
@@ -133,7 +134,7 @@ clicks: 2
 <Koppel :stap="2" />
 
 <!--
-UITLEG stap 2 (0:17 tot 0:20). Eén nieuw idee: je beperkt de schade van één persoon of één fout. Voorspel eerst de techniek.
+UITLEG stap 2 (0:17 tot 0:20). Eén nieuw idee: je beperkt de schade van één persoon of één fout. Voorspel eerst de techniek. Let op: deze twee technieken (goedkeuringsstap, rollen) komen niet uit E2. Zeg dat, en leg ze kort uit als "wat het systeem doet"; leerlingen hoeven ze niet te onthouden, wel de afspraak.
 Klik 1: vierogenprincipe. Het systeem laat een betaling alleen door als een tweede persoon goedkeurt. Koppel aan F4.1: een nepbericht van "de voorzitter" werkt dan niet in je eentje.
 Klik 2: minste rechten. Accounts met rollen: een nieuw lid kan foto's plaatsen, niet het account verwijderen. Als een account gekaapt wordt, is de schade klein.
 -->
@@ -162,7 +163,7 @@ clicks: 2
 <Koppel :stap="3" />
 
 <!--
-UITLEG stap 3 (0:21 tot 0:24). Eén nieuw idee: je regelt vooraf wat er gebeurt als het mis is.
+UITLEG stap 3 (0:21 tot 0:24). Eén nieuw idee: je regelt vooraf wat er gebeurt als het mis is. Het logbestand is nieuw (niet uit E2); back-up en versleuteling kennen ze uit E2.2 en E2.3.
 Klik 1: meldcultuur. Het logbestand laat zien wat er gebeurde; een melding vertelt waarom en wanneer. Koppel aan F4.1: wie zich schaamt, meldt niet (de derde stap van "stop, controleer, meld"). De afspraak is "zonder straf".
 Klik 2: incidentplan. Eén A4: wie belt wie, welk wachtwoord wijzig je eerst, waar staat de back-up. De techniek (back-up) herstelt; de afspraak zorgt dat iemand weet wat te doen.
 -->
@@ -279,9 +280,9 @@ Opdracht 3 en 4 zijn huiswerk. Ik loop eerst langs de leerlingen die bij control
 
 # Laat zien wat je meeneemt
 
-1. Noem een afspraak, haar techniek en wat zonder de afspraak misgaat
-2. "Wijzig je wachtwoord elke week": waarom mislukt dat?
-3. Schrijf één afspraak die aan drie van de vier vragen voldoet
+1. Een afspraak, haar techniek, wat misgaat zonder
+2. Waarom mislukt "elke week nieuw wachtwoord"?
+3. Schrijf één afspraak die drie vragen haalt
 
 <!--
 EXIT-TICKET (0:45 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.

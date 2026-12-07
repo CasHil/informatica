@@ -86,9 +86,9 @@ build: words
 Hier was de sleutel 7. Je ontsleutelt met dezelfde.
 
 <!--
-UITLEG stap 1 (0:12 tot 0:13). Eén nieuw idee: de sleutel. Versleutelen is met de sleutel van gewoon naar onleesbaar, ontsleutelen is met dezelfde sleutel terug. Dit heet symmetrisch: één sleutel voor allebei.
+UITLEG stap 1 (0:12 tot 0:13). Eén nieuw idee: de sleutel. Versleutelen is met de sleutel van gewoon naar onleesbaar, ontsleutelen is met dezelfde sleutel terug. Beide kanten gebruiken dezelfde sleutel.
 Iedereen mag weten hoe de methode werkt. Alleen de sleutel moet geheim blijven.
-Bewust nog niet: waarom 25 sleutels te weinig zijn (komt over twee slides).
+Bewust nog niet: waarom 25 sleutels te weinig zijn (komt bij slide 9).
 -->
 
 ---
@@ -100,8 +100,8 @@ clicks: 3
 <Stagger :at="1">
 
 - Een bericht versleutelen en ontsleutelen
-- Uitleggen hoe je een sleutel afspreekt met een vreemde
-- Op een HTTPS-schets laten zien wat een meeluisteraar ziet
+- Een sleutel afspreken met een vreemde uitleggen
+- Zeggen wat een meeluisteraar bij HTTPS ziet
 
 </Stagger>
 
@@ -149,9 +149,9 @@ clicks: 3
 UITLEG stap 2 (0:15 tot 0:18). Eén nieuw idee: hoe meer mogelijke sleutels, hoe langer proberen duurt. Eerst voorspellen, dan klikken: "Hoe lang duurt het alle sleutels te proberen?" Schrijf je gok op een briefje.
 Reken voor bij 2^56: 7,2 · 10^16 sleutels gedeeld door 10^12 per seconde is ongeveer 72 000 seconden, dat is 20 uur.
 2^128 is ongeveer 3,4 · 10^38 sleutels: 3,4 · 10^26 seconden, ongeveer 10^19 jaar. Het heelal is ongeveer 1,4 · 10^10 jaar oud: de duur is ongeveer 800 miljoen keer zo lang.
-Een computer van nu: DES was in 1998 in ongeveer twee dagen te kraken, daarom gebruiken we nu AES. Eén bit erbij verdubbelt het aantal sleutels.
+Een computer van nu: DES was in 1998 met speciale hardware in minder dan drie dagen te kraken, daarom gebruiken we nu AES. Eén bit erbij verdubbelt het aantal sleutels.
 Bewust nog niet: hoe AES werkt.
-Is er weinig tijd: dit is de slide die ik laat vervallen; het werkblad bevat de rekenopdracht (opdracht 5).
+Is er weinig tijd: dit is de slide die ik laat vervallen; het werkblad bevat de rekenopdracht (opdracht 6), die dan voor iedereen huiswerk is.
 -->
 
 ---
@@ -175,11 +175,11 @@ clicks: 1
 
 # Wie heeft dit probleem?
 
-<Keuze :opties="['Noor en Sam, die elkaar elke dag zien', 'Twee vrienden met dezelfde school', 'Jij en een webshop die je nog nooit bezocht', 'Niemand, het is opgelost']" :goed="2" />
+<Keuze :opties="['Noor en Sam, elke dag samen', 'Twee vrienden op dezelfde school', 'Jij en een webshop', 'Niemand, het is opgelost']" :goed="2" />
 
 <!--
 CONTROLE 3 (0:19 tot 0:21). Doel 2. Wisbordjes.
-Goed: C. Bij A en B kun je de sleutel in persoon afspreken. Bij C is dat onmogelijk: dit is het geval bij elke website.
+Goed: C. Bij A en B kun je de sleutel in persoon afspreken. Bij C is dat onmogelijk: je hebt de webshop nog nooit gezien. Dit is het geval bij elke website.
 Wie D kiest, bedoelt: het is opgelost, en dat klopt, maar met een idee dat we nog moeten bekijken. Dat is de volgende slide.
 -->
 
@@ -198,7 +198,7 @@ Klik 1: "Sam stuurt het open slot naar Noor. De meeluisteraar ziet het slot ook.
 Klik 2: "Noor stopt haar bericht in een kistje en klikt het slot dicht. Nu kan zelfs Noor het niet meer open krijgen."
 Klik 3: "Het kistje reist. De meeluisteraar ziet het kistje, maar hij heeft Sams sleutel niet."
 Klik 4: "Sam gebruikt zijn sleutel. Alleen Sam kan het open maken."
-Bewust nog niet: hoe zo'n slot in een computer werkt (dat zijn grote priemgetallen; vwo-uitbreiding op slide 19).
+Bewust nog niet: hoe zo'n slot in een computer werkt (twee getallen die bij elkaar horen). Slide 19 laat vwo iets anders zien: een andere manier om zonder geheim kanaal een sleutel af te spreken.
 -->
 
 ---
@@ -208,7 +208,7 @@ build: lines
 
 # Open slot: publieke sleutel. Sams sleutel: private sleutel
 
-Dit heet versleuteling met een sleutelpaar.
+Het slot mag iedereen hebben. De sleutel blijft van jou.
 
 <!--
 UITLEG stap 4 (0:26 tot 0:27). Eén nieuw idee: de twee namen. De publieke sleutel is het open slot: iedereen mag hem hebben, ook de meeluisteraar. De private sleutel is de sleutel van het slot: blijft bij de eigenaar, wordt nooit gestuurd.
@@ -222,7 +222,7 @@ clicks: 1
 
 # Wat mag de meeluisteraar zien zonder dat het onveilig wordt?
 
-<Keuze :opties="['De sleutel van Sam', 'Het open slot', 'Het bericht, vóór het in het kistje gaat', 'Niets']" :goed="1" />
+<Keuze :opties="['De sleutel van Sam', 'Het open slot', 'Het bericht vóór het kistje', 'Niets']" :goed="1" />
 
 <!--
 CONTROLE 4 (0:27 tot 0:29). Doel 2. Wisbordjes.
@@ -256,11 +256,11 @@ clicks: 1
 
 # Open wifi, HTTPS. Wat ziet de meeluisteraar?
 
-<Keuze :opties="['Je wachtwoord', 'De pagina die je opent', 'De inhoud van de pagina', 'Dat je met een server praat, maar niet wat erin staat']" :goed="3" />
+<Keuze :opties="['Je wachtwoord', 'De pagina die je opent', 'De inhoud van de pagina', 'Alleen dat je met een server praat']" :goed="3" />
 
 <!--
 CONTROLE 5 (0:32 tot 0:33). Doel 3. Wisbordjes.
-Goed: D. Dat er pakketjes naar een server gaan, kan niet verborgen worden; de inhoud wel.
+Goed: D. Dat er pakketjes naar een server gaan, kan niet verborgen worden; de inhoud wel (dus niet het wachtwoord en niet de pagina).
 Wie A of C kiest, denkt dat HTTPS alleen het wachtwoord beschermt, of dat hij inhoud nog ziet.
 Wie B kiest, denkt dat de naam van de pagina zichtbaar is. Meer of minder: dat hangt af van de uitvoering. Hier is "dat je met een server praat" het eerlijke antwoord.
 Daarna vraag ik: "Welke eigenschap beschermt versleuteling?" (vertrouwelijkheid). "In welke laag zit het gevaar dat het tegenhoudt?" (logische laag, afluisteren).
@@ -303,15 +303,15 @@ Wie het eerste woord fout heeft, schuift de verkeerde kant op of telt een letter
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: opdracht 2 en 3
-- Vwo: opdracht 3 en 4
+- Vwo: opdracht 4a en 4b
 - Rekenmachine mag
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:45). Alleen starten als controle 6 goed ging.
-Eerste minuut: opstarten, opdracht opzoeken. Havo: opdracht 2a tot en met 2c (4 minuten) en opdracht 3a tot en met 3c (3 minuten). Vwo: opdracht 3a tot en met 3c (3 minuten) en 4a en 4b (4 minuten); voor de vwo-groep sta ik de eerste twee minuten bij slide 19 voor de uitleg.
-Huiswerk: opdracht 5 (computer, ongeveer 15 minuten) en opdracht 6 (rekenen met sleutelruimte, ongeveer 10 minuten); vwo ook 4c en 4d (ongeveer 10 minuten); 2d en 3d zijn voor wie vooruit werkt.
+Eerste minuut: opstarten, opdracht opzoeken. Havo: opdracht 2a tot en met 2c (4 minuten) en opdracht 3a tot en met 3c (3 minuten). Vwo: de eerste twee minuten sta ik bij slide 19 voor de uitleg, daarna 4a en 4b (4 minuten); 3a tot en met 3c is voor vwo huiswerk.
+Huiswerk: opdracht 5 (computer, ongeveer 15 minuten) en 3d (ongeveer 3 minuten); vwo ook 3a tot en met 3c (3 minuten) en 4c en 4d (ongeveer 10 minuten). Opdracht 6 (rekenen met sleutelruimte, 10 minuten) is extra; alleen als slide 9 is vervallen is opdracht 6 voor iedereen huiswerk.
 -->
 
 ---

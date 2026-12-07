@@ -1,0 +1,357 @@
+---
+theme: ../../../../../slidev-brand/theme
+addons:
+  - ../../../addon
+title: "R2.3 Klopt het model? Vergelijken met metingen"
+info: Informatica havo/vwo, keuzethema R Computational science, subdomein R2 Simuleren.
+layout: cover
+transition: fade
+---
+
+# Klopt het model?
+
+Een model vergelijken met metingen
+
+<!--
+Les R2.3. Vorige les: R2.2 Eenvoudige regels, ingewikkeld gedrag. Volgende les: R2.4 Proeven doen met een simulatie.
+Klaarleggen: wisbordjes en stiften, werkblad R2.3 (één per leerling), briefjes voor het exit-ticket.
+De metingen in deze les zijn verzonnen (zie het lesplan, Materiaal). Zeg dat hardop als de klas ernaar vraagt.
+-->
+
+---
+clicks: 1
+---
+
+# Thee van 90 graden: wat is temp na één minuut?
+
+```python
+temp = 90
+temp = temp - 0.03 * (temp - 20)
+```
+
+<Keuze :opties="['90', '87,9', '2,1', '70']" :goed="1" />
+
+<!--
+VOORKENNIS (0:00 tot 0:03). Ophalen uit R1.3 (een toestand verandert per tijdstap) en D1.4 (rekenen met expressies).
+Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed is B: 90 min 0,03 keer 70 is 87,9. De kamer is 20 graden, het verschil is 70.
+Wie A kiest, ziet niet dat de regel de waarde verandert. Wie C kiest, geeft alleen de daling. Wie D kiest, geeft het verschil met de kamer.
+Brug: "Dit is een model van afkoelende thee. Maar klopt het ook? Daar gaat deze les over."
+-->
+
+---
+clicks: 2
+---
+
+# Welk past beter: donker (A) of geel (B)?
+
+<Afkoeling :stappen="[
+  { punten: 'alle' },
+  { punten: 'alle', modellen: [{ k: 0.02, kleur: 'bos' }] },
+  { punten: 'alle', modellen: [{ k: 0.02, kleur: 'bos' }, { k: 0.035, kleur: 'zon' }] },
+]" />
+
+<!--
+ONTDEKKEN (0:03 tot 0:07). De punten zijn metingen van een kop thee, elke vijf minuten. Zeg erbij dat ze verzonnen zijn, maar gemaakt zoals echte metingen.
+Klik 1: model A (donker). Klik 2: model B (geel). Voor de tweede klik vraag ik: "Wat verwacht je van een tweede model met een andere factor?"
+Na klik 2 schrijft iedereen op het wisbordje A of B, op mijn teken tegelijk omhoog. Ik tel de bordjes hardop. Waarschijnlijk is de klas verdeeld.
+Zeg nog niet wat goed is. Vraag één leerling per kamp: "Waarom?" Verwachte argumenten: "A zit boven, B zit eronder", "B zit aan het begin dichterbij".
+-->
+
+---
+clicks: 3
+---
+
+# Hoe ver zit elk model ernaast?
+
+<Afkoeling :stappen="[
+  { punten: 'alle', modellen: [{ k: 0.02, kleur: 'bos' }, { k: 0.035, kleur: 'zon' }] },
+  { punten: 'alle', modellen: [{ k: 0.02, kleur: 'bos' }, { k: 0.035, kleur: 'zon' }], gaten: 0.02, getallen: true },
+  { punten: 'alle', modellen: [{ k: 0.02, kleur: 'bos' }, { k: 0.035, kleur: 'zon' }], gaten: 0.035, getallen: true },
+  { punten: 'alle', modellen: [{ k: 0.02, kleur: 'bos' }, { k: 0.035, kleur: 'zon' }], afw: true },
+]" />
+
+<!--
+ONTDEKKEN (0:07 tot 0:10). Klik 1: het streepje tussen model A en elke meting, met het verschil erbij (model min meting). Klik 2: hetzelfde voor model B.
+Vraag na klik 2, aan tweetallen, 30 seconden: "Je hebt nu twaalf getallen per model. Hoe maak je er één getal van, zodat je kunt kiezen?" Laat twee of drie ideeën horen (optellen, gemiddelde). Het idee "optellen met plus en min" komt zeker: laat het even liggen.
+Noteer niet wat goed is. Klik 3 toont de uitkomst van één manier: B wint, met 5,1 tegen 6,1. Met het oog was dat niet te zien. Dat is de ontdekking: je hebt een getal nodig.
+-->
+
+---
+clicks: 3
+---
+
+# Na deze les kun je drie dingen
+
+<Stagger :at="1">
+
+- Afwijkingen berekenen en twee modellen vergelijken
+- Een instelling afstellen op metingen
+- Uitleggen waarom je op nieuwe metingen toetst
+
+</Stagger>
+
+<!--
+DOELEN (0:10 tot 0:11). De doelen komen na de ontdekking: de leerlingen hebben net zelf gemerkt dat het oog niet genoeg is.
+Waarom dit ertoe doet: een model is pas bruikbaar als je weet hoe ver je het mag geloven. Dat is het verschil tussen een mooi plaatje en een antwoord.
+Doel 1 controleer ik bij CONTROLE 1 en 2 en bij opdracht 1, doel 2 bij opdracht 2 en in het exit-ticket, doel 3 bij CONTROLE 3 en in het exit-ticket.
+-->
+
+---
+
+# De afwijking: model min meting
+
+Model A, minuut 20.
+
+<div style="font-size: 60px; font-weight: 900; margin: 28px 0; font-variant-numeric: tabular-nums">66,7 − 60,0 = <span style="background: var(--c-sunflower); padding: 0 12px; border-radius: 6px">+6,7</span></div>
+
+Plus: het model zit te hoog. Min: te laag.
+
+<!--
+UITLEG stap 1 (0:11 tot 0:12). Eén nieuw idee: de afwijking van één meetpunt. Wijs terug naar de getallen bij het streepje op de vorige slide.
+Vraag: "Wat is de afwijking van B in minuut 20?" Antwoord: 54,3 min 60,0 is min 5,7. Laat ze het teken uitleggen.
+Het teken zegt de richting. Dat komt zo meteen nog van pas.
+-->
+
+---
+
+# Eén getal: de gemiddelde afwijking
+
+Zonder plus of min. Tel op. Deel door het aantal.
+
+<div style="font-size: 52px; font-weight: 900; margin: 28px 0">abs(−3) geeft 3</div>
+
+`abs` haalt het teken weg.
+
+<!--
+UITLEG stap 2 (0:12 tot 0:14). Eén nieuw idee: de gemiddelde afwijking. Elke afwijking telt als afstand: abs haalt het teken weg.
+Waarom geen teken? Zeg: "Straks laat ik zien wat er gebeurt als plus en min elkaar opheffen." Dat is meteen CONTROLE 1.
+Python: abs(-3) is 3. Dit is nieuw voor de klas; één voorbeeld is genoeg.
+-->
+
+---
+clicks: 1
+---
+
+# Afwijkingen: +3, −3, +3, −3. Past dit model goed?
+
+<Keuze :opties="['Ja, de som is 0', 'Ja, het gemiddelde is 0', 'Nee, het zit steeds 3 ernaast', 'Nee, het model rekent te snel']" :goed="2" />
+
+<!--
+CONTROLE 1 (0:14 tot 0:15). Wisbordjes, tegelijk omhoog. Goed is C: elke afwijking is 3 graden, de gemiddelde afwijking is 3.
+Wie A of B kiest, laat plus en min elkaar opheffen: terug naar slide 7, abs haalt het teken weg.
+Wie D kiest, maakt van een afwijking een snelheid: vraag welk getal hij bedoelt.
+Minder dan 80% goed: één voorbeeld op het bord met +2 en -2 en de gemiddelde afwijking uitrekenen.
+-->
+
+---
+clicks: 12
+---
+
+<script setup>
+const code = `model = [72, 58, 48, 41]
+meting = [72.0, 60.0, 51.0, 43.5]
+totaal = 0
+for i in range(4):
+    verschil = model[i] - meting[i]
+    totaal = totaal + abs(verschil)
+print(totaal / 4)`
+const stappen = [
+  { regel: 1, zeg: 'Wat het model zegt op minuut 10, 20, 30 en 40, afgerond.' },
+  { regel: 2, zeg: 'Wat we maten, op dezelfde minuten.' },
+  { regel: 3, vars: { totaal: 0 }, zeg: 'Begin met totaal 0.' },
+  { regel: 5, vars: { i: 0, verschil: 0.0 }, zeg: 'i is 0: 72 min 72. Geen verschil.' },
+  { regel: 6, vars: { totaal: 0.0 }, zeg: 'abs van 0 erbij: totaal blijft 0.' },
+  { regel: 5, vars: { i: 1, verschil: -2.0 }, zeg: 'i is 1: 58 min 60 is min 2.' },
+  { regel: 6, vars: { totaal: 2.0 }, zeg: 'abs maakt er 2 van. Totaal is 2.' },
+  { regel: 5, vars: { i: 2, verschil: -3.0 }, zeg: 'i is 2: 48 min 51 is min 3.' },
+  { regel: 6, vars: { totaal: 5.0 }, zeg: 'abs maakt er 3 van. Totaal is 5.' },
+  { regel: 5, vars: { i: 3, verschil: -2.5 }, zeg: 'i is 3: 41 min 43,5 is min 2,5.' },
+  { regel: 6, vars: { totaal: 7.5 }, zeg: 'abs maakt er 2,5 van. Totaal is 7,5.' },
+  { regel: 7, uit: '1.875', zeg: '7,5 gedeeld door 4 punten.' },
+]
+</script>
+
+# Zo rekent de computer de gemiddelde afwijking
+
+<CodeSpoor :code="code" :stappen="stappen" />
+
+<!--
+VOORDOEN, hardop denken (0:15 tot 0:20). Eén klik per denkstap; de teksten staan in het lesplan. Het model is hier afgerond op hele graden, zodat de sommen kloppen op papier. Het is model factor = 0,03.
+Zeg bij elke ronde dezelfde zin: "Eerst het verschil van dit punt, dan abs, dan erbij."
+Klik 12 (print): 1,875. Zeg erbij: "Gemiddeld zit dit model 1,9 graden ernaast."
+Benoem expliciet: dit is dezelfde lus met een totaal die leerlingen kennen uit D1.8, en `i` is de plek in beide lijsten (D1.14): "model[i] en meting[i] horen bij elkaar". Zie je bij de voorspelling vanaf klik 6 dat veel leerlingen de index verkeerd lezen: leg kort uit dat de eerste plek 0 is.
+-->
+
+---
+clicks: 1
+---
+
+# Afwijkingen: −2, +1, −1, +4, +2. Gemiddelde afwijking?
+
+<Keuze :opties="['2', '0,8', '10', '4']" :goed="0" />
+
+<!--
+CONTROLE 2 (0:20 tot 0:22). Wisbordjes. Goed is A: (2 + 1 + 1 + 4 + 2) gedeeld door 5 is 2.
+Wie B kiest, rekent met plus en min: 4 gedeeld door 5 is 0,8. Terug naar CONTROLE 1.
+Wie C kiest, vergeet te delen door het aantal. Wie D kiest, pakt de grootste afwijking.
+Minder dan 80% goed: de som stap voor stap op het bord, met abs per getal.
+-->
+
+---
+clicks: 5
+---
+
+# Probeer factoren: welke past het best?
+
+<Afkoeling :stappen="[
+  { punten: 'alle' },
+  { punten: 'alle', modellen: [{ k: 0.02, kleur: 'bos' }], afw: true },
+  { punten: 'alle', modellen: [{ k: 0.025, kleur: 'bos' }], afw: true },
+  { punten: 'alle', modellen: [{ k: 0.03, kleur: 'bos' }], afw: true },
+  { punten: 'alle', modellen: [{ k: 0.035, kleur: 'bos' }], afw: true },
+  { punten: 'alle', modellen: [{ k: 0.027, kleur: 'zon' }], afw: true },
+]" />
+
+<!--
+UITLEG stap 3 (0:22 tot 0:24). Eén nieuw idee: afstellen. Elke klik is één proef met een andere factor; onder de grafiek staat de gemiddelde afwijking.
+Voorspel vóór klik 2 (factor = 0,025): "Hoger of lager dan 6,1?" Klik 3 (0,030): zelfde vraag t.o.v. 1,7. De afwijking daalt en stijgt weer: het beste zit ertussen.
+Klik 5 laat factor = 0,027 zien, met 0,6 graden: bijna door alle punten. Zeg: "De factor is een instelling. Je kiest hem zo dat het model bij de metingen past. Dat heet afstellen."
+-->
+
+---
+class: code-compact
+---
+
+# De computer probeert alle factoren
+
+```python
+beste_factor = 0.01
+beste_afwijking = gemiddelde_afwijking(0.01)
+for duizendste in range(11, 60):
+    factor = duizendste / 1000
+    afwijking = gemiddelde_afwijking(factor)
+    if afwijking < beste_afwijking:
+        beste_factor = factor
+        beste_afwijking = afwijking
+print(beste_factor, round(beste_afwijking, 2))
+```
+
+`0.027 0.57`
+
+<!--
+UITLEG stap 3, vervolg (0:24 tot 0:26). Geen nieuw idee, wel een vertaling: de handeling van de vorige slide in een lus. gemiddelde_afwijking(factor) is de functie van het voordoen, nu met de factor als invoer (zie het werkblad, opdracht 5).
+Vraag: "Welke regel onthoudt de beste tot nu toe?" De if. Wijs op het patroon: "kleinste zoeken" met een lus en een bijhouder, bekend uit D1.14.
+Loopt de les uit: sla deze slide over, opdracht 5 op het werkblad is huiswerk.
+-->
+
+---
+clicks: 2
+---
+
+# Stel af op de eerste metingen, toets op de rest
+
+<Afkoeling :stappen="[
+  { punten: 'afstellen' },
+  { punten: 'afstellen', modellen: [{ k: 0.028, kleur: 'bos' }], afw: true, afwDeel: 'afstellen' },
+  { punten: 'toets', modellen: [{ k: 0.028, kleur: 'bos' }], afw: true, afwDeel: 'toets' },
+]" />
+
+<!--
+UITLEG stap 4 (0:26 tot 0:28). Eén nieuw idee: toetsen op nieuwe metingen. Klik 0: alleen de eerste zeven punten (tot 30 minuten) tellen mee; de rest bewaren we.
+Klik 1: afgesteld op die zeven: factor = 0,028, gemiddelde afwijking 0,5. Zeg: "Natuurlijk past het: ik heb factor zo gekozen dat het past."
+Klik 2: nu tellen alleen de zes metingen die het model nooit heeft gezien. Afwijking 1,3. Iets slechter, nog steeds klein. Dat getal vertrouw je meer.
+Zeg: "Wie alleen kijkt naar de metingen waarop hij afstelde, test eigenlijk zichzelf."
+-->
+
+---
+clicks: 1
+---
+
+# Wanneer vertrouw je een afgesteld model?
+
+<Keuze :opties="['Als de computer geen foutmelding geeft', 'Als de afwijking klein is op de metingen van het afstellen', 'Als de lijn mooi door alle punten gaat', 'Als de afwijking ook klein is op nieuwe metingen']" :goed="3" />
+
+<!--
+CONTROLE 3 (0:28 tot 0:29). Wisbordjes. Goed is D.
+Wie B of C kiest, vertrouwt op wat het model al kende: terug naar de laatste klik van de vorige slide (0,5 en 1,3).
+Wie A kiest, verwart "het draait" met "het klopt": een programma zonder fout kan toch iets verkeerds uitrekenen.
+Minder dan 80% goed: de vorige slide nog eens afspelen en vragen welk getal je meer vertrouwt.
+-->
+
+---
+clicks: 2
+---
+
+# Dezelfde factor, een ander glas
+
+<Afkoeling :stappen="[
+  { glas: true, punten: 'alle' },
+  { glas: true, punten: 'alle', modellen: [{ k: 0.028, kleur: 'bos' }], afw: true },
+  { glas: true, punten: 'alle', modellen: [{ k: 0.028, kleur: 'bos' }, { k: 0.039, kleur: 'zon' }], afw: true },
+]" />
+
+<!--
+UITLEG stap 4, vervolg (0:29 tot 0:31). Dezelfde thee, nu in een glas (nieuwe, verzonnen metingen). Voor klik 1: "Past factor = 0,028 ook hier?" Wisbordje ja of nee, of laat handen opsteken.
+Klik 1: nee, gemiddelde afwijking 6,9 graden. Het model zit steeds te hoog: het glas koelt sneller af.
+Klik 2: met factor = 0,039 past het weer (0,3). De formule blijft gelden, maar factor hoort bij de beker en de omstandigheden waar je hem voor bepaalde. Dat is dezelfde les als de vorige slide: nieuwe metingen kunnen een nieuwe situatie zijn.
+-->
+
+---
+clicks: 1
+---
+
+# Samen: welk model past beter, 0,025 of 0,030?
+
+| minuut | meting | factor = 0,025 | factor = 0,030 |
+| --- | --- | --- | --- |
+| 10 | 72,0 | 74,3 | 71,6 |
+| 20 | 60,0 | 62,2 | 58,1 |
+| 30 | 51,0 | 52,8 | 48,1 |
+| 40 | 43,5 | 45,4 | 40,7 |
+| 50 | 38,5 | 39,7 | 35,3 |
+
+<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Gemiddelde afwijking: 0,025 geeft 1,9. 0,030 geeft 2,2.
+
+</div>
+
+<!--
+BEGELEIDE INOEFENING en CONTROLE 4 (0:31 tot 0:37). Werkblad opdracht 1. Ik doe: afwijking van minuut 10 bij factor = 0,025 (74,3 min 72,0 is +2,3). Wij doen: de rest van factor = 0,025 en het gemiddelde, de klas zegt voor. Jij doet: factor = 0,030, alleen.
+Na het werken: wisbordje, de gemiddelde afwijking van factor = 0,030 op één decimaal. Daarna klikken: 2,2 (11,2 gedeeld door 5). 0,025 geeft 1,9 (9,4 gedeeld door 5).
+Wie 0,0 of een klein getal schrijft, rekent met plus en min. Wie 11,2 schrijft, vergat te delen. Minder dan 80% goed: opdracht 1 nog een keer samen, met factor = 0,030 op het bord.
+-->
+
+---
+
+# Nu jij: werk alleen verder op het werkblad
+
+- Opdracht 2: een factor kiezen
+- Opdracht 3: toetsen op nieuwe metingen
+- Vwo: ook opdracht 4, het glas
+
+<Timer :minuten="9" />
+
+<!--
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Alleen starten als controle 3 en 4 goed gingen. Anders eerst opdracht 1 samen afmaken en de tijd inkorten.
+Havo: opdracht 2 en 3 (samen ongeveer 8 minuten). Vwo: opdracht 2, 3 en 4a (ongeveer 9 minuten). Opdracht 5 (computer) en 6 zijn huiswerk.
+Ik loop eerst langs wie bij controle 2 of 4 twijfelde.
+-->
+
+---
+
+# Laat zien wat je meeneemt
+
+1. Afwijkingen 1, −3, 2, 0. Gemiddelde afwijking?
+2. Drie factoren: 1,7, 2,0, 5,1. Wat nu?
+3. Waarom meet je ook opnieuw?
+
+Bij vraag 2: de factoren 0,025, 0,030 en 0,035 geven die gemiddelde afwijkingen.
+
+<!--
+EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Alleen schrijven.
+Vraag 1 (doel 1): 6 gedeeld door 4 is 1,5. Vraag 2 (doel 2): factor = 0,025 geeft 1,7, 0,030 geeft 2,0, 0,035 geeft 5,1. Probeer een waarde tussen 0,025 en 0,030. Goed is ook: "kleiner dan 0,030 maar groter dan 0,020".
+Vraag 3 (doel 3): omdat het model al klopt voor de metingen waarmee je afstelde; of omdat de situatie anders kan zijn.
+Ik sorteer de briefjes na de les op vraag 1 en 3. Vooruitblik (0:49 tot 0:50): vandaag klopte de uitkomst steeds. Volgende les is er toeval in het model, en geeft een run elke keer iets anders.
+-->

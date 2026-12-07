@@ -7,12 +7,12 @@
 | **Eindtermen** | C4 (standaardrepresentaties van getallen en media gebruiken en aan elkaar relateren), D1 (bestanden lezen en schrijven: waarom `encoding="utf-8"`) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
-| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
+| **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | C4.3 Negatieve getallen en kommagetallen |
 | **Volgende les** | C4.5 Beeld: pixels en kleur |
 | **Voorkennis** | bit, byte en `2 ** n` codes in n bits (C4.1), hex (C4.2), tekst als rij tekens met `len` (D1.15), `with open(..., encoding="utf-8")` (D1.18) |
 
-Aanname over de buren: ik neem aan dat C4.3 eindigt met de vraag "hoeveel bits heeft een letter minstens nodig?" (zo staat het op de laatste slide van C4.3) en dat leerlingen een byte als rij van acht bits en als twee hextekens kunnen lezen. Ik neem aan dat C4.5 (beeld) en C4.6 (geluid) op dezelfde manier met bits omgaan en dat C4.7 (compressie) en C4.8 (foutdetectie) pas daarna komen: deze les gaat niet over kleiner maken of over fouten in bytes. In D1.15 kennen de leerlingen `len`, een index en een teken. De les bouwt op de belofte uit D1.18 ("hoe tekens als bytes worden bewaard, hoort bij domein C"): ze laat zien waarom `encoding="utf-8"` er stond. B2.6 gebruikt `ord()` als gegeven; deze les verklaart het.
+Aansluiting op de buren: C4.3 eindigt met de vraag "hoeveel bits heeft een letter minstens nodig?" (laatste slide van C4.3); deze les pakt die vraag op. Leerlingen kunnen een byte lezen als acht bits en als twee hextekens (C4.1 en C4.2). C4.5 (beeld) begint met de vraag hoe je een plaatje in nummers zet en gebruikt het exit-ticket van deze les (vraag 3) om te kiezen waar het begint. Deze les gaat niet over kleiner maken (C4.7) of over fouten in bytes (C4.8). In D1.15 kennen de leerlingen `len`, een index en een teken. De les bouwt op de belofte uit D1.18 ("hoe tekens als bytes worden bewaard, hoort bij domein C"): ze laat zien waarom `encoding="utf-8"` er stond. B2.6 gebruikt `ord()` als gegeven; deze les verklaart het.
 
 ## Leerdoelen
 
@@ -56,6 +56,7 @@ Loopt de les uit: sla slide 15 (tekens tellen is niet bytes tellen) over en laat
 - Wie B (25) kiest, rekent 5 keer 5 (de macht omgedraaid).
 - Wie C (10) kiest, rekent 5 keer 2.
 - Wie D (5) kiest, telt de bits in plaats van de codes.
+- Vooraf: C4.3 beloofde dat wie bij het exit-ticket van C4.3 vraag 3 (waarom is 0,1 + 0,2 niet 0,3?) niets of iets fouts schreef, de uitleg nog een keer krijgt. Dat doe ik niet hier maar tijdens de tweetallen van slide 3: ik loop eerst naar die leerlingen en teken 1 minuut een eindeloze breuk (1/3 in decimalen) naast 0,1 in bits.
 - Vervolgvraag, mondeling: "Aan het eind van vorige les vroeg ik: hoeveel bits heeft een letter minstens nodig?" Ik zeg dat ze het nu gaan uitzoeken. Dat getal 32 heb ik zo nodig bij de ontdekking.
 
 ## Uitleg in kleine stappen
@@ -120,7 +121,7 @@ Wat de foute antwoorden betekenen:
 - Moment 1, antwoord A (3): de leerling geeft de plek in het alfabet. Antwoord B (43): de leerling kijkt niet naar de ankers, 43 is een leesteken. Antwoord D (99): de leerling telt vanaf de kleine a (97): de kleine c is 99.
 - Moment 2, antwoord A (een byte in een bestand): de leerling haalt het nummer door elkaar met de bytes, en dat is precies het idee van stap 3. Antwoord C (een lettertype): de leerling denkt aan het uiterlijk; het nummer is hetzelfde, het lettertype tekent het alleen anders. Antwoord D (het aantal bits van een teken): de leerling haalt het nummer door elkaar met de lengte.
 - Moment 3, antwoord A (5): de leerling telt tekens in plaats van bytes. Antwoord B (7): de é als drie bytes of dubbel geteld. Antwoord C (10): alle tekens als twee bytes.
-- Moment 4, antwoord 3: tekens in plaats van bytes. Antwoord 4: de € als twee bytes. Antwoord 7: de spatie of de € verkeerd geteld.
+- Moment 4, antwoord 3: tekens in plaats van bytes. Antwoord 4: de € als twee bytes, of de spatie vergeten. Antwoord 6: de spatie dubbel geteld of de € als vier bytes.
 
 ## Zelfstandig werken
 
@@ -135,13 +136,13 @@ Wat de foute antwoorden betekenen:
 | 4a | Bytes tellen: havo de eerste drie regels (3 minuten), vwo alle vijf (2 minuten) | in de les | in de les |
 | 4b | Waarom ASCII-tekst in UTF-8 even groot is (1 minuut) | in de les | in de les |
 | 4c en 4d | Emoji tellen en de ZoÃ«-fout (4 minuten samen) | huiswerk | huiswerk |
-| 5 | UTF-8 met de hand: a (2,5 minuten in de les); b tot en met d | geen | in de les (a), de rest huiswerk |
+| 5 | UTF-8 met de hand: a (2,5 minuten); b tot en met d | geen | beginnen met a in de les, rest huiswerk |
 | 6 | Python: ord, geheimschrift, bytes, schrijven en lezen (computer starten kost zelf al twee minuten) | huiswerk | huiswerk |
 | 7 | Hoe Python sorteert (verklaring met nummers) | extra | extra |
 
-Haalbaarheid: havo doet 3a, 3b, 3c (4 minuten), 4a (3 minuten) en 4b (1 minuut): samen 8 minuten. Vwo doet 3a, 3b (2 minuten), 3d (2 minuten), 4a en 4b (3 minuten) en 5a (de rest van de tijd, ongeveer 2 minuten voor de 11 bits); de rest is huiswerk.
+Haalbaarheid: havo doet 3a, 3b, 3c (4 minuten), 4a (3 minuten) en 4b (1 minuut): samen 8 minuten. Vwo doet 3a en 3b (2 minuten), 3d (2 minuten), 4a en 4b (3 minuten): samen 7 minuten. De laatste minuut is om 5a te beginnen (de 11 plekken invullen); afmaken is huiswerk.
 
-Huiswerk: havo ongeveer 20 minuten (4a afmaken, 4c, 4d en opdracht 6a, 6b1 en 6b2), vwo ongeveer 25 minuten (4c, 4d, 5b tot en met 5d en opdracht 6, inclusief 6b3).
+Huiswerk: havo ongeveer 20 minuten (4a afmaken, 4c, 4d en opdracht 6a, 6b1 en 6b2), vwo ongeveer 30 minuten (4c, 4d, 5a afmaken, 5b tot en met 5d en opdracht 6; 6c en 6d mogen vervallen als het te veel is).
 
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel zie: hoofdletters en kleine letters door elkaar halen (G is 71, g is 103), en tekens tellen in plaats van bytes.
 
