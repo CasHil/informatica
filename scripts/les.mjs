@@ -40,6 +40,13 @@ const args = {
   build: ['build', entry, '--out', join(root, 'dist', code), ...rest],
   export: ['export', entry, '--output', join(root, 'dist', `${code}.pdf`), '--with-clicks', ...rest],
 }[cmd]
-const bin = join(root, 'node_modules', '.bin', 'slidev')
-const r = spawnSync(bin, args, { stdio: 'inherit', cwd: root })
+// Start Slidev's own JS entry with this node: node_modules/.bin/slidev is a
+// shell script that Windows cannot spawn (only slidev.cmd runs there).
+const bin = join(root, 'node_modules', '@slidev', 'cli', 'bin', 'slidev.mjs')
+if (!existsSync(bin)) {
+  console.error('Slidev ontbreekt: draai eerst npm install in deze map')
+  process.exit(1)
+}
+const r = spawnSync(process.execPath, [bin, ...args], { stdio: 'inherit', cwd: root })
+if (r.error) console.error(`Slidev starten mislukt: ${r.error.message}`)
 process.exit(r.status ?? 1)
