@@ -31,6 +31,29 @@ Externe lesmaterialen die bij lessen uit `curriculum.md` passen. Elke les die hi
 
 Alle zeventien werkvormen hebben een les. Zeeslag, Sorteren met kaarten en Nooddienstregeling staan bij twee lessen.
 
-## ieni.org
+## ieni.org en keuzethemas.nl
 
-**[open: ieni.org was vanuit de cloud niet bereikbaar op 7 december 2026; inhoud nog niet bekeken]**
+[ieni.org](https://ieni.org/) is de site van Vakvereniging i&i, de vakvereniging voor informatica en digitale geletterdheid. Zelf heeft de site geen lessen. De pagina "Leermateriaal" verwijst naar [keuzethemas.nl](https://keuzethemas.nl/): één module per keuzethema van het examenprogramma 2019, met bronnen in [github.com/ieni/keuzethemas](https://github.com/ieni/keuzethemas) (die repository heeft geen LICENSE-bestand). Bekeken op 7 december 2026.
+
+Gebruik deze modules als achtergrond, extra oefenstof of eindopdracht bij het thema met dezelfde letter in `curriculum.md` (UX heet daar P).
+
+| Thema | Module | Onderwerp | Niveau | Waar | Licentie |
+|---|---|---|---|---|---|
+| G | Algoritmiek | efficiëntie van algoritmen | vooral vwo 5–6, ook havo 5 | [Notion](https://timjs.notion.site/Kwaliteit-van-algoritmen-be645e7fd6ea42aca882b5b77a09b5d0), docentenhandleiding op [forum.ieni.org/t/895](https://forum.ieni.org/t/895) | niet vermeld |
+| H | Databases | SQL, relationeel en noSQL | havo 5, vwo 5–6 | [online boek](https://infvo.github.io/db-0/html/index.html), oefenen op [sql.informaticavo.nl](https://sql.informaticavo.nl) | niet vermeld |
+| I | Cognitive Computing | AI: geschiedenis, technieken, ethiek, eenvoudige ML | havo 5, vwo 5–6 | [slo-ai.github.io/website](https://slo-ai.github.io/website/) | niet vermeld (SLO) |
+| J en P | Games maken en ervaren | objectgeoriënteerd programmeren in p5js/Processing en gamedesign | havo 4–5, vwo 4–6 | [ieni.github.io/inf2019/themas/oo-games](https://ieni.github.io/inf2019/themas/oo-games) | CC BY (SLO) |
+| J | Functioneel programmeren | Elm in Jupyter | vwo 5–6 | [Jupyter Book](https://keuzethemas.github.io/functioneelElm/) | CC BY (boek), CC0 (repository) |
+| K | Computerarchitectuur | geen module ("komt terug in digitale geletterdheid") | | | |
+| L | Internet of Things | Node-RED | havo 5, vwo 5–6 | [infvo.github.io/iot-0](https://infvo.github.io/iot-0) | niet vermeld |
+| M | Physical Computing | sensoren en actuatoren, Raspberry Pi | havo 5, vwo 5–6 | [Wikiwijs](https://maken.wikiwijs.nl/135434/Physical_Computing_geheel), eindopdracht /135433, docentenhandleiding /136757 | CC BY 4.0 |
+| N | Security | security, crypto, wifi, recht | havo 5, vwo 5–6 | pdf's in de map "N - Security" van de repository, uitwerkingen op [forum.ieni.org/t/334](https://forum.ieni.org/t/334) | niet vermeld |
+| O | Usability | usabilitytesten | havo 5, vwo 5–6 | Word en PowerPoint in de map "O - Usability" | niet vermeld |
+| P (UX) | User Experience | UX-ontwerp van een app | havo 4–5, vwo 4–6 | leeswijzer in de map "P - User experience" | niet vermeld |
+| P (UX) | User Experience Gaming | 3D-game in Unity/C# | havo 5, vwo 5–6 | Word-documenten in de repository | niet vermeld |
+| Q | Maatschappelijke en individuele invloed | waarden in techniek, invloed op de samenleving | havo 4–5, vwo 4–6 | [ieni.github.io/inf2019/themas/q-maatschappij-individu](https://ieni.github.io/inf2019/themas/q-maatschappij-individu) | CC BY (SLO) |
+| R | Modelleren | agentgebaseerd pandemiemodel | havo 5, vwo 5–6 | pdf via [ieni.github.io/inf2019/themas/r-computational-science](https://ieni.github.io/inf2019/themas/r-computational-science) | CC BY (SLO) |
+
+Voor digitale geletterdheid verwijst ieni.org door naar Wikiwijs/Impuls, het Expertisepunt digitale geletterdheid, mediawijsheid.nl en [Beauty and Joy of Computing NL](https://bjoc.nl) (Snap!). Leden hebben ook een Discord.
+
+Let op: ieni.org blokkeert scripts (Cloudflare) en was vanuit de cloud niet bereikbaar; in een gewone browser werkt de site.
