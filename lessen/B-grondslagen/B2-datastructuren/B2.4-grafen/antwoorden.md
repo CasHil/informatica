@@ -30,7 +30,7 @@ Volgorde: **Tim, Lieke, Yara, Mees, Noor, Daan, Sam**. Lieke brengt Yara en Mees
 
 Volgorde: **Yara, Noor, Lieke, Sam, Mees, Tim, Daan**.
 
-Veelgemaakte fouten: nieuwe buren vooraan zetten (stapel); buren op alfabet pakken; een buur die al bezocht is toch weer in de rij zetten.
+Veelgemaakte fouten: nieuwe buren vooraan zetten (stapel); buren in alfabetische volgorde pakken; een buur die al bezocht is toch weer in de rij zetten.
 
 ## Opdracht 2
 
@@ -46,7 +46,7 @@ vriendengroep = {
 }
 ```
 
-Een andere volgorde in een lijst is ook goed. Een kant moet bij beide knopen staan: tel de namen in alle lijsten samen, dat moeten er 10 zijn (5 kanten, elk twee keer).
+Een andere volgorde in een lijst is ook goed. Een kant moet bij beide knopen staan. Tel de namen in alle lijsten samen: dat moeten er 10 zijn (5 kanten, elk twee keer).
 
 Veelgemaakte fout: een kant maar bij één van de twee knopen zetten (wel Jip bij Ravi, niet Ravi bij Jip).
 
@@ -66,7 +66,7 @@ Veelgemaakte fout: een kant maar bij één van de twee knopen zetten (wel Jip bi
 
 **a.** Matrix: 600 × 600 = 360 000 vakjes. Lijsten: 600 × 10 = 6 000 plekken. De lijsten zijn 60 keer kleiner.
 
-**b.** Een klas van 20 waar bijna iedereen elkaar kent: hoogstens 20 × 19 = 380 plekken in de lijsten, 20 × 20 = 400 vakjes in de matrix. Dat scheelt bijna niets, en de matrix beantwoordt "zijn x en y vrienden?" met één vakje. Dus de matrix. (Lijsten ook goed, mits de redenering met getallen klopt.)
+**b.** Een klas van 20 waarin bijna iedereen elkaar kent: hoogstens 20 × 19 = 380 plekken in de lijsten, 20 × 20 = 400 vakjes in de matrix. Dat scheelt bijna niets, en de matrix beantwoordt "zijn x en y vrienden?" met één vakje. Dus de matrix. (Lijsten ook goed, mits de redenering met getallen klopt.)
 
 **c.** Matrix: n × n vakjes. Lijsten: n × d plekken. Ze zijn even groot als d ongeveer n is, dus als bijna iedereen met iedereen verbonden is. Bij d veel kleiner dan n winnen de lijsten, met een factor n gedeeld door d.
 
@@ -95,9 +95,9 @@ Veelgemaakte fout: Jesse in ronde 2 zetten omdat hij als derde uit de wachtrij k
 
 ## Opdracht 5
 
-**a.** `['Tim', 'Lieke', 'Yara', 'Mees', 'Noor', 'Daan', 'Sam']` (nagelopen met Python 3.13). Het is de volgorde van opdracht 1a: de lijst bezocht vult zich in dezelfde volgorde als waarin de knopen in de wachtrij komen, en dus ook eruit gaan.
+**a.** `['Tim', 'Lieke', 'Yara', 'Mees', 'Noor', 'Daan', 'Sam']` (nagelopen met Python 3.13). Het is de volgorde van opdracht 1a: de lijst bezocht vult zich in dezelfde volgorde waarin de knopen in de wachtrij komen, en dus ook eruit gaan.
 
-**b.** Zonder `if` komt elke buur altijd in de wachtrij, ook als hij al bezocht is. Bij `{"A": ["B"], "B": ["A"]}` zet A de B in de rij, B zet A in de rij, enzovoort: de wachtrij raakt nooit leeg en het programma stopt niet. Bezocht voorkomt dat een knoop twee keer in de rij komt, en zorgt dat de lus stopt.
+**b.** Zonder `if` komt elke buur altijd in de wachtrij, ook als hij al bezocht is. Bij `{"A": ["B"], "B": ["A"]}` zet A de B in de rij, B zet A in de rij, enzovoort: de wachtrij raakt nooit leeg en het programma stopt niet. Bezocht voorkomt dat een knoop twee keer in de rij komt, en zorgt ervoor dat de lus stopt.
 
 **c.**
 
@@ -120,7 +120,7 @@ Voor Tim geeft dit `{'Tim': 0, 'Lieke': 1, 'Yara': 2, 'Mees': 2, 'Noor': 3, 'Daa
 
 **a.** `wegen["B"]["D"]` is 5. De buren van C zijn A, B en D. De route A, B, D is 4 + 5 = 9 lang.
 
-**b.** Nee. De vier routes: A, B, D = 4 + 5 = 9; A, C, D = 2 + 8 = 10; A, C, B, D = 2 + 1 + 5 = 8; A, B, C, D = 4 + 1 + 8 = 13. De kortste is A, C, B, D met lengte 8, en die heeft drie kanten. Breedte eerst vindt een route met de minste kanten (twee: A, B, D of A, C, D), niet de route met het kleinste totaalgewicht. Daarvoor is het algoritme van Dijkstra uit B1.9: steeds de dichtstbijzijnde knoop vastzetten en de buren bijwerken.
+**b.** Nee. De vier routes: A, B, D = 4 + 5 = 9; A, C, D = 2 + 8 = 10; A, C, B, D = 2 + 1 + 5 = 8; A, B, C, D = 4 + 1 + 8 = 13. De kortste is A, C, B, D met lengte 8, en die heeft drie kanten. Breedte eerst vindt een route met de minste kanten (twee: A, B, D of A, C, D), niet de route met het kleinste totaalgewicht. Daarvoor heb je het algoritme van Dijkstra uit B1.9 nodig: steeds de dichtstbijzijnde knoop vastzetten en de buren bijwerken.
 
 ## Opdracht 7
 

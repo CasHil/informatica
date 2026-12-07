@@ -34,8 +34,8 @@ import { aPlusBPlus } from './components/automaten'
 <Keuze :opties="['ba', 'aab', 'abab', 'b']" :goed="1" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophaalvraag uit B3.3 en B3.4: een woord door een getekende automaat laten lopen. Afspraak uit B3.4: geen pijl betekent afgewezen. Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op. Daarna pas klikken.
-Goed: B (aab). q0 naar q1 met a, q1 blijft met a, dan b naar q2, een eindtoestand.
+VOORKENNIS (0:00 tot 0:03). Ophaalvraag uit B3.3 en B3.4: een woord door een getekende automaat laten lopen. Afspraak uit B3.4: geen pijl betekent afgewezen. Iedereen schrijft een letter op het wisbordje en steekt het bordje op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed: B (aab). q0 gaat met a naar q1, q1 blijft bij a, dan gaat het met b naar q2, een eindtoestand.
 Wie A of D kiest, begint met b: q0 heeft geen pijl voor b, dus de automaat zit vast en wijst af. Wie C kiest, leest abab: na ab zit je in q2, en q2 heeft geen pijl voor a.
 Zeg erbij: onthoud deze automaat, we komen er aan het eind van de les op terug.
 -->
@@ -44,10 +44,10 @@ Zeg erbij: onthoud deze automaat, we komen er aan het eind van de les op terug.
 layout: statement
 ---
 
-# Ik verberg een regel. Raad hem met woorden.
+# Ik verberg een regel. Raad hem aan de hand van woorden.
 
 <!--
-ONTDEKKEN (0:03). Ik leg uit: ik heb een geheime regel voor woorden. Jullie noemen een woord, ik typ het in en jullie zien of het past. Wie weet wat de regel is, zegt het niet hardop: eerst op het wisbordje, daarna laat iedereen tegelijk zien.
+ONTDEKKEN (0:03). Ik leg uit: ik heb een geheime regel voor woorden. Jullie noemen een woord, ik typ het in en jullie zien of het past. Wie weet wat de regel is, zegt het niet hardop: eerst op het wisbordje, daarna laat iedereen het tegelijk zien.
 -->
 
 ---
@@ -61,7 +61,7 @@ ONTDEKKEN (0:03 tot 0:10). Bedien deze slide in het venster dat de klas ziet. Ik
 Ronde 1 (verborgen: ba+!?). Wacht met ingrijpen. Gaan ze alleen raden? Vraag: "Wat zeggen de woorden die niet passen?" Goede voorbeelden: ba, baaa, baa! (past); b, ab, ba!! (past niet). Laat ze minstens één woord noemen met een uitroepteken.
 Na ongeveer drie minuten: wisbordjes, iedereen schrijft de regel in eigen woorden: "een b, dan een of meer a's, dan eventueel een uitroepteken". Toon het patroon pas na de wisbordjes.
 Ronde 2 ("Volgend patroon", verborgen: (ha)+). Dit gaat sneller. Voorbeelden: ha, haha, hahaha past; hah, haa, hhaa past niet. Vraag: "Waarom past haa niet?" Het herhaalde stuk is ha, niet de a.
-Ik zeg nog niets over plus of haakjes. De klas heeft het zelf nodig gehad.
+Ik zeg nog niets over plus of haakjes: de klas moet ze eerst zelf missen.
 -->
 
 ---
@@ -72,8 +72,8 @@ build: words
 # Eén korte regel voor een <Marker>heel rijtje</Marker> woorden
 
 <!--
-ONTDEKKEN (0:10 tot 0:11). De ontdekking in één zin, net door leerlingen bedacht. Dit is wat we een reguliere expressie noemen: een patroon dat een hele taal beschrijft, zoals een grammatica dat ook kan (B4.1 tot en met B4.3).
-Ik laat de naam vallen: reguliere expressie, in het kort regex. Het patroon van zojuist stond er als ba+!? en (ha)+. Wat die tekens betekenen, volgt nu.
+ONTDEKKEN (0:10 tot 0:11). De ontdekking in één zin, net door de leerlingen zelf bedacht. Dit is wat we een reguliere expressie noemen: een patroon dat een hele taal beschrijft, zoals een grammatica dat ook kan (B4.1 tot en met B4.3).
+Ik laat de naam vallen: reguliere expressie, in het kort regex. De patronen van zojuist waren ba+!? en (ha)+. Wat die tekens betekenen, volgt nu.
 -->
 
 ---
@@ -115,7 +115,7 @@ clicks: 4
 
 </div>
 <!--
-UITLEG stap 1 (0:12 tot 0:16). Eén nieuw idee: een teken ná een letter of groep zegt hoe vaak die er mag staan. Elke klik zet één rij erbij (klik 1 tot 4). Het vraagteken is nieuw: eerst raden wat a? betekent, dan klikken. De ster en de plus kennen ze uit B4.3 (digit* en "0"+ in de regel voor een getal in Python): "Waar zagen jullie deze twee vorige les? Wat betekenden ze daar?" Hier betekenen ze hetzelfde. Eén verschil: in BNF staan letterlijke tekens tussen aanhalingstekens, in een patroon niet.
+UITLEG stap 1 (0:12 tot 0:16). Eén nieuw idee: een teken ná een letter of groep zegt hoe vaak die er mag staan. Elke klik zet één rij erbij (klik 1 tot 4). Het vraagteken is nieuw: eerst raden wat a? betekent, dan klikken. De ster en de plus kennen ze uit B4.3 (digit* en "0"+ in de regel voor een getal in Python): "Waar zagen jullie deze twee in de vorige les? Wat betekenden ze daar?" Hier betekenen ze hetzelfde. Eén verschil: in BNF staan letterlijke tekens tussen aanhalingstekens, in een patroon niet.
 Hardop denken: "In ba+!? slaat de plus op de a ervoor. Dus: een b, dan een of meer a's. Het vraagteken slaat op het uitroepteken ervoor: mag, hoeft niet."
 Klik 4: haakjes maken van een stuk één eenheid. In (ha)+ is ha de eenheid: ha, haha. Zonder haakjes is ha+ een h met daarna een of meer a's: ha, haa, haaa. Dat is wat ik net vroeg bij "Waarom past haa niet?".
 Bewust nog niet erbij: |, [ ] en Python. Die komen straks.
@@ -138,8 +138,8 @@ clicks: 1
 
 <!--
 CONTROLE 1 (0:16 tot 0:17), doel 1. Wisbordjes, tegelijk omhoog, dan klikken.
-Goed: C (ac). Het patroon is: een a, een of meer b's, en eventueel een c. In ac staat geen b, en er is er minstens één nodig.
-Het vraagteken hoort bij het patroon, het is niet het vraagteken van mijn vraag. Daarom staat het patroon apart.
+Goed: C (ac). Het patroon is: een a, een of meer b's, en eventueel een c. In ac staat geen b, en er is minstens één b nodig.
+Het vraagteken hoort bij het patroon; het is niet het vraagteken van mijn vraag. Daarom staat het patroon apart.
 Wie A kiest, denkt dat de c verplicht is: het vraagteken slaat op de c, dus die mag ontbreken, en abb past. Wie B of D kiest, heeft de vraag omgedraaid gelezen (welk woord past wel).
 Minder dan 80% goed: nog twee voorbeelden op het bord: ab+c? past bij abc en abbb; past niet bij a en abcc.
 -->
@@ -148,7 +148,7 @@ Minder dan 80% goed: nog twee voorbeelden op het bord: ab+c? past bij abc en abb
 clicks: 2
 ---
 
-# Of, en één teken uit een rij
+# Twee manieren om te kiezen
 
 <div class="cols-2">
 <div>
@@ -162,7 +162,7 @@ clicks: 2
 </div>
 <div v-click>
 
-**Een uit de rij**
+**Eén uit de rij**
 
 `[0-9]` is één cijfer
 
@@ -175,7 +175,7 @@ clicks: 2
 
 <!--
 UITLEG stap 2 (0:17 tot 0:20). Eén nieuw idee: kiezen. Het streepje | kennen ze uit B4.1 en B4.3 (CIJFER → 0 | 1 | 2, "+" | "-"): het betekent "of" tussen hele stukken. Nieuw zijn de rechte haken. De haakjes bepalen waar de keuze ophoudt: ja|nee is ja of nee, en (ja|nee)! is ja! of nee!.
-Klik 1: de rechte haken. [0-9] is geen tien tekens maar één teken uit die rij. Een rij zoals a-c betekent a tot en met c. [aeiou] zou één klinker zijn.
+Klik 1: de rechte haken. [0-9] is geen tien tekens maar één teken uit die rij. Een rij zoals a-c betekent a tot en met c. [aeiou] is één klinker.
 Klik 2: [0-9]+ is één of meer cijfers, een getal. Dat is hoe je met + een tekenklasse herhaalt.
 Hardop denken bij [a-c]+: "Eén teken uit a, b of c. De plus erachter: één of meer van die tekens. Dus abc, cab, aaa. Niet abcd."
 -->
@@ -198,8 +198,8 @@ clicks: 1
 <!--
 CONTROLE 2 (0:20 tot 0:21), doel 1. Wisbordjes.
 Goed: A (7abc). Eén cijfer, dan een of meer tekens uit a tot en met c.
-Wie B kiest, ziet twee cijfers: het patroon heeft één [0-9], zonder plus. Wie C kiest, mist het cijfer vooraan. Wie D kiest, ziet de d niet als buiten a-c.
-Minder dan 80% goed: [0-9][a-c]+ vertalen als "één cijfer, dan een of meer van a b c" en alle vier de woorden opnieuw nalopen.
+Wie B kiest, denkt dat er meer cijfers mogen: het patroon heeft één [0-9], zonder plus. Wie C kiest, mist het cijfer vooraan. Wie D kiest, ziet niet dat de d buiten a-c valt.
+Minder dan 80% goed: vertaal [0-9][a-c]+ als "één cijfer, dan een of meer van a, b, c" en loop alle vier de woorden opnieuw na.
 -->
 
 ---
@@ -222,10 +222,10 @@ def past(patroon, tekst):
 ]" :breed="560" />
 
 <!--
-UITLEG stap 3 (0:21 tot 0:25). Eén nieuw idee: re.fullmatch(patroon, tekst) kijkt of de héle tekst bij het patroon past. Geeft een resultaat als het past, anders None. Ik zet het in een functie past, zodat het True of False wordt.
+UITLEG stap 3 (0:21 tot 0:25). Eén nieuw idee: re.fullmatch(patroon, tekst) kijkt of de héle tekst bij het patroon past. Het geeft een resultaat als de tekst past, anders None. Ik zet het in een functie met de naam past, zodat het True of False wordt.
 Hardop denken: "import re haalt de bibliotheek erbij, zoals import random in D1.21. fullmatch: het hele woord moet passen, niet een stukje. Past het niet, dan komt er None terug, het niets van een functie zonder return (D1.11). is not None lees je als: er kwam wel iets terug."
 Eerst voorspellen, dan klikken. Klik 1: baa! past: b, a's, uitroepteken. True. Klik 2: janee past niet: ja of nee, niet allebei achter elkaar. False. Hier zeg ik: dat komt door "hele woord". Klik 3: 2025 past bij een of meer cijfers. True.
-Het patroon staat tussen aanhalingstekens, het is gewoon een tekst. Er is meer dan fullmatch, maar de andere varianten (zoeken in een tekst) laat ik bewust weg.
+Het patroon staat tussen aanhalingstekens; het is gewoon tekst. Er bestaat meer dan fullmatch, maar de andere varianten (zoeken in een tekst) laat ik bewust weg.
 -->
 
 ---
@@ -239,8 +239,8 @@ clicks: 1
 <!--
 CONTROLE 3 (0:25 tot 0:26), doel 2. Wisbordjes.
 Goed: B (False). De d valt buiten a tot en met c, dus het hele woord past niet. fullmatch geeft intern None; onze functie maakt er False van.
-Wie A kiest, kijkt alleen naar het begin abc: fullmatch kijkt naar het hele woord. Wie C kiest, verwacht een fout: een woord dat niet past is geen fout. Wie D kiest, ziet dat fullmatch None geeft, maar vergeet het is not None in de functie.
-Minder dan 80% goed: slide 11, klik 2 nog eens (janee).
+Wie A kiest, kijkt alleen naar het begin abc: fullmatch kijkt naar het hele woord. Wie C kiest, verwacht een fout: een woord dat niet past is geen fout. Wie D kiest, ziet dat fullmatch None geeft, maar vergeet is not None in de functie.
+Minder dan 80% goed: doe slide 11, klik 2 (janee) nog eens.
 -->
 
 ---
@@ -272,10 +272,10 @@ import { aVraag, aSter, aPlus } from './components/automaten'
 </div>
 
 <!--
-UITLEG stap 4 (0:26 tot 0:28). Eén nieuw idee: elk patroon is een automaat. Eerst de drie kleine. Voor elke klik: "Teken zelf de automaat bij a?" op het wisbordje, dan klik ik.
-Klik 1 a?: begin is ook eindtoestand (het lege woord mag), en één pijl met a naar een tweede eindtoestand. Daarna kan er niets meer: aa zit vast, afgewezen.
-Klik 2 a*: één toestand die zowel begin als eind is, met een lus voor a: nul keer, of keer op keer.
-Klik 3 a+: begin is geen eindtoestand (er moet minstens één a zijn); na de eerste a ben je in een eindtoestand met een lus voor a.
+UITLEG stap 4 (0:26 tot 0:28). Eén nieuw idee: elk patroon is een automaat. Eerst de drie kleine. Voor elke klik vraag ik: "Teken zelf de automaat bij a?" Dat doen ze op het wisbordje, daarna klik ik.
+Klik 1, a?: de begintoestand is ook een eindtoestand (het lege woord mag), met één pijl a naar een tweede eindtoestand. Daarna kan er niets meer: bij aa zit de automaat vast en wordt het woord afgewezen.
+Klik 2, a*: één toestand die zowel begin- als eindtoestand is, met een lus voor a: nul keer, of telkens opnieuw.
+Klik 3, a+: de begintoestand is geen eindtoestand (er moet minstens één a zijn); na de eerste a zit je in een eindtoestand met een lus voor a.
 De onderdelen kennen ze uit B3: een lus betekent blijven (B3.2), en dat is hier de * of de +. Overslaan, de ?, is een begintoestand die ook eindtoestand is. Pijlen die er niet staan, betekenen afgewezen (B3.4). Daarna volgt het hele patroon ba+!?.
 -->
 
@@ -287,13 +287,13 @@ clicks: 5
 import { baPlus } from './components/automaten'
 </script>
 
-# ba+!? is deze automaat
+# Dit is de automaat van ba+!?
 
 <AutomaatSpoor :automaat="baPlus" woord="baa!" />
 
 <!--
 UITLEG stap 4, vervolg (0:28 tot 0:30). Het patroon uit het spel als automaat. Eerst voorspellen: "Welke pijlen verwacht je? Wat is de eindtoestand?"
-Klik 1: de b is een pijl naar q1. Klik 2: de eerste a naar q2; q2 is een eindtoestand, want ba past al. Klik 3: de tweede a is de lus op q2: dat is de plus. Klik 4: het uitroepteken is een pijl naar q3; q3 is ook eindtoestand (het vraagteken: mag, hoeft niet). Klik 5: geaccepteerd.
+Klik 1: de b is een pijl naar q1. Klik 2: de eerste a is een pijl naar q2; q2 is een eindtoestand, want ba past al. Klik 3: de tweede a is de lus op q2: dat is de plus. Klik 4: het uitroepteken is een pijl naar q3; q3 is ook een eindtoestand (het vraagteken: mag, hoeft niet). Klik 5: geaccepteerd.
 Zeg het verband hardop: elke letter is een pijl, + is een lus, ? is een toestand die ook een eindtoestand is. Daarom herkent een patroon alleen wat een automaat kan. Dat komt in B4.5 (vwo) terug.
 -->
 
@@ -314,8 +314,8 @@ import { aPlusBPlus } from './components/automaten'
 <!--
 CONTROLE 4 (0:30 tot 0:31), doel 3. Dit is de automaat van de ophaalvraag. Wisbordjes.
 Goed: C (a+b+). Eén of meer a's (pijl plus lus), dan één of meer b's.
-Wie A kiest, staat een leeg woord of alleen b's toe: bij a*b* is q0 zelf een eindtoestand, in de tekening niet. Wie B kiest, leest ab als eenheid: de automaat heeft lussen op a en b apart. Wie D kiest, ziet één teken: a|b is a of b.
-Minder dan 80% goed: slide 13, klik 3 nog eens, en de woorden aab en abb naspelen op de automaat.
+Wie A kiest, laat een leeg woord of alleen b's toe: bij a*b* is q0 zelf een eindtoestand, in de tekening niet. Wie B kiest, leest ab als eenheid: de automaat heeft lussen op a en b apart. Wie D kiest, denkt aan één teken: a|b is a of b.
+Minder dan 80% goed: doe slide 13, klik 3 nog eens en speel aab en abb na op de automaat.
 -->
 
 ---
@@ -338,7 +338,7 @@ clicks: 3
 </div>
 <div>
 
-Schrijf één patroon dat alle goede woorden pakt en geen foute.
+Schrijf één patroon dat bij alle goede woorden past en bij geen enkel foute.
 
 <div v-click="1"><code>[1-9]</code> eerste cijfer</div>
 <div v-click="2"><code>[0-9][0-9][0-9]</code> drie cijfers</div>
@@ -348,16 +348,16 @@ Schrijf één patroon dat alle goede woorden pakt en geen foute.
 </div>
 
 <!--
-BEGELEIDE INOEFENING (0:31 tot 0:36), werkblad opdracht 1. Een Nederlandse postcode heeft vier cijfers, het eerste geen 0, dan een spatie die vaak wegblijft, en twee hoofdletters. De combinaties SA, SD en SS worden niet gebruikt; onze versie laat elke combinatie van twee hoofdletters toe.
+BEGELEIDE INOEFENING (0:31 tot 0:36), werkblad opdracht 1. Een Nederlandse postcode heeft vier cijfers (het eerste is geen 0), dan een spatie die vaak wegblijft, en twee hoofdletters. De combinaties SA, SD en SS worden niet gebruikt; onze versie laat elke combinatie van twee hoofdletters toe.
 Ik doe: het eerste deel. "Eerste cijfer: niet nul, dus [1-9]. Eén teken uit de rij, één keer." Klik 1.
-Wij doen, CONTROLE 5 (schrijf-en-laat-zien): de rest. Iedereen schrijft het volledige patroon op het wisbordje en laat het zien. Dan klik ik 2 en 3 en we kijken hoe iedereen er is gekomen. Goed: [1-9][0-9][0-9][0-9] ?[A-Z][A-Z]. Let op de spatie voor het vraagteken: de spatie mag er zijn of niet.
-Fouten: [A-z] in plaats van [A-Z]; spatie vergeten (dan past 1234 AB niet); [0-9]+ in plaats van drie keer [0-9] (dan past 12345 AB wel). Minder dan 80% goed: het patroon deel voor deel op het bord, daarna schrijft iedereen het opnieuw.
-Jij doet, straks in het zelfstandig werken: werkblad opdracht 3b, het patroon testen in Python met alle woorden uit de lijst.
+Wij doen, CONTROLE 5 (schrijf-en-laat-zien): de rest. Iedereen schrijft het volledige patroon op het wisbordje en laat het zien. Dan klik ik 2 en 3 en we kijken hoe iedereen het heeft aangepakt. Goed: [1-9][0-9][0-9][0-9] ?[A-Z][A-Z]. Let op de spatie met het vraagteken erachter: de spatie mag er zijn of niet.
+Fouten: [A-z] in plaats van [A-Z]; spatie vergeten (dan past 1234 AB niet); [0-9]+ in plaats van drie keer [0-9] (dan past 12345 AB wel). Minder dan 80% goed: zet het patroon deel voor deel op het bord; daarna schrijft iedereen het opnieuw.
+Jij doet, straks bij het zelfstandig werken: opdracht 3b op het werkblad, het patroon testen in Python met alle woorden uit de lijst.
 -->
 
 ---
 
-# Nu jij: werk alleen verder op het werkblad
+# Nu jij: werk zelfstandig verder op het werkblad
 
 - Havo: opdracht 2 en 3
 - Vwo: opdracht 3, dan 4a tot en met 4c
@@ -366,8 +366,8 @@ Jij doet, straks in het zelfstandig werken: werkblad opdracht 3b, het patroon te
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 4 en 5 goed gingen; anders eerst het postcodepatroon deel voor deel op het bord en de tijd inkorten tot 7 minuten.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 3 heeft een computer nodig: zet ze aan voordat ze eraan toe zijn.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Start alleen als controle 4 en 5 goed gingen; anders loop ik eerst het postcodepatroon deel voor deel na op het bord en kort ik de tijd in tot 7 minuten.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 3 heeft een computer nodig: zet de computers aan voordat ze eraan toe zijn.
 Huiswerk havo: opdracht 4a tot en met 4c en 5a. Huiswerk vwo: opdracht 2, 4d en 5. Opdracht 6 is extra voor vwo.
 -->
 
@@ -375,14 +375,14 @@ Huiswerk havo: opdracht 4a tot en met 4c en 5a. Huiswerk vwo: opdracht 2, 4d en 
 
 # Laat zien wat je meeneemt
 
-1. Schrijf een patroon voor a, ab, abb, maar niet b of ba
+1. Schrijf een patroon voor a, ab en abb, niet voor b of ba
 2. Teken de automaat bij dat patroon
 3. Wat snap je nog niet helemaal?
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoord 1 (doel 2): ab*. Ook goed: ab?b? en a|ab|abb. Fout: ab+ (past niet bij a), a*b* (past wel bij b).
-Antwoord 2 (doel 3), bij ab*: q0 met een pijl a naar q1; q1 is eindtoestand en heeft een lus met b. q0 is geen eindtoestand en heeft geen pijl voor b.
+Antwoord 2 (doel 3), bij ab*: q0 heeft een pijl a naar q1; q1 is een eindtoestand met een lus voor b. q0 is geen eindtoestand en heeft geen pijl voor b.
 Ik sorteer de briefjes na de les op vraag 1: wie + en * door elkaar haalt, krijgt het briefje terug met de woorden a en b erbij, die het verschil laten zien.
 -->
 
@@ -392,7 +392,7 @@ layout: end
 
 # Een patroon is een automaat
 
-Vwo, volgende les: de grammatica erbij
+Vwo: volgende les komt de grammatica erbij
 
 <!--
 AFSLUITING (0:49). Elk patroon is een automaat. Vwo: in B4.5 komt de grammatica erbij: drie beschrijvingen van één taal. Havo: dit was de laatste les over automaten en grammatica's.

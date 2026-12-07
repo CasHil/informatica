@@ -16,7 +16,7 @@
 
 Uitvoer: `8`, `5`, `3`.
 
-Veelgemaakte fout: `3`, `8`, `5`. De leerling geeft de volgorde van erop leggen: dat is de wachtrij.
+Veelgemaakte fout: `3`, `8`, `5`. De leerling geeft de volgorde van het erop leggen: dat is de wachtrij.
 
 **b.** `3`, `8`, `5`. Na regel 4 staat `[8]` in de wachtrij, na regel 5 `[8, 5]`, na regel 6 `[5]`, na regel 7 `[]`.
 
@@ -24,7 +24,7 @@ Veelgemaakte fout: `3`, `8`, `5`. De leerling geeft de volgorde van erop leggen:
 
 Uitleg: de stapel haalt met `pop()` de 6 eraf en krijgt de 7 erbovenop: `[2, 4, 7]`. De wachtrij haalt met `pop(0)` de 2 eruit en krijgt de 7 achteraan: `[4, 6, 7]`.
 
-Veelgemaakte fouten: `[2, 4, 7]` bij beide (de leerling laat `pop(0)` en `pop()` samenvallen), of `[4, 6, 7]` bij de stapel (de leerling doet `pop(0)` bij de stapel).
+Veelgemaakte fouten: `[2, 4, 7]` bij beide (de leerling haalt `pop(0)` en `pop()` door elkaar), of `[4, 6, 7]` bij de stapel (de leerling doet `pop(0)` bij de stapel).
 
 ## Opdracht 2
 
@@ -69,7 +69,7 @@ Uitleg wachtrij op een lijst, eruit: het voorste eruit halen (1) en de 999 ander
 2. 1000 keer 2 stappen = **2000** stappen als keten.
 3. Bij 2000 klanten: op een lijst 2000 × 2001 / 2 = 2 001 000 stappen, ongeveer **vier keer zoveel**. Als keten 4000 stappen, **twee keer zoveel**. Dat is de verdubbelproef van B1.7: lijst kwadratisch, keten lineair.
 
-Veelgemaakte fout bij 1: 1000 × 1000 = 1 000 000. Dat telt niet dat de wachtrij korter wordt. Een leerling die dit schrijft, heeft het goede idee; de uitkomst is bijna het dubbele.
+Veelgemaakte fout bij 1: 1000 × 1000 = 1 000 000. Daarbij vergeet de leerling dat de wachtrij korter wordt. Een leerling die dit schrijft, heeft het goede idee; de uitkomst is bijna het dubbele.
 
 **c.** De keten met kop en staart (of `deque`). Bij 100 000 opdrachten kost elke keer eruit op een lijst ongeveer 100 000 stappen, in de keten 2. Het totaal is dan ongeveer 5 miljard stappen tegen 200 000.
 

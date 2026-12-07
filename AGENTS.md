@@ -13,6 +13,7 @@ A complete, ready-to-teach Dutch computer science (informatica) curriculum for h
 1. [`lesmodel.md`](lesmodel.md): the lesson model. Six principles of explicit instruction plus 3Blue1Brown-style discovery, the fixed lesson-plan headings and the reviewer checklist. **Every lesson follows it.**
 2. [`curriculum.md`](curriculum.md): the map of all 258 lessons with codes, eindtermen, level (havo/vwo) and status. Sources and open questions are at the top.
 3. The exemplar: [`lessen/B-grondslagen/B1-algoritmen/B1.3-binair-zoeken/`](lessen/B-grondslagen/B1-algoritmen/B1.3-binair-zoeken/lesplan.md). Copy its structure, depth and tone.
+4. [`bronnen.md`](bronnen.md): external materials (Informatica Unplugged) linked to lessons. When a lesson covers the same idea, mention the werkvorm under "Materiaal"; never copy their files into the repo.
 
 ## Layout
 

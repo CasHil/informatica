@@ -74,10 +74,10 @@ clicks: 3
 <Machines soort="beide" :vanaf="5" />
 
 <!--
-ONTDEKKEN (0:11 tot 0:12). De ontdekking krijgt een naam, en nu zie je ook wat erin zit. We staan bij opdracht 5 van de eerdere reeks (erin 4): in de stapel liggen 1, 2 en 4, in de wachtrij 2, 3 en 4.
-Een stapel is een stapel borden: je pakt het bovenste, en dat is het laatste dat erop kwam. Een wachtrij is de kassa: wie het eerst komt, gaat het eerst weg.
+ONTDEKKEN (0:11 tot 0:12). De ontdekking krijgt een naam, en nu zie je ook wat erin zit. We zijn bij de vijfde opdracht van de reeks (erin 4): in de stapel liggen 1, 2 en 4, in de wachtrij 2, 3 en 4.
+Een stapel is een stapel borden: je pakt het bovenste, en dat is het laatste dat erop kwam. Een wachtrij is de kassa: wie als eerste komt, gaat als eerste weg.
 Klik 1 tot en met 3: de laatste drie keer eruit. Ik laat de klas voor elke klik zeggen wat eruit komt.
-Vakterm erbij als geheugensteun, niet leren: LIFO (last in, first out) en FIFO (first in, first out). Je ziet het in andere bronnen.
+Vakterm erbij als geheugensteun, niet leren: LIFO (last in, first out) en FIFO (first in, first out). Je komt het in andere bronnen tegen.
 Eindterm B2: dit zijn abstracte datastructuren. We zeggen alleen wat ze doen. Hoe ze gebouwd zijn, komt straks.
 -->
 
@@ -145,7 +145,7 @@ Welke getallen komen eraf, in volgorde? Schrijf de letter.
 <!--
 CONTROLE 1 (0:16 tot 0:17), doel 1. Wisbordjes, tegelijk omhoog.
 Goed is C: eraf 6 (bovenop), erop 9, eraf 9, eraf 4. De stapel is dan leeg.
-Wie A kiest, geeft de volgorde van erop leggen: dat is de wachtrij-regel. Wie B kiest, leest alle opdrachten eerst en pakt dan pas af: de tussenopdrachten tellen ook.
+Wie A kiest, geeft de volgorde van het erop leggen: dat is de wachtrij-regel. Wie B kiest, legt eerst alles erop en pakt pas daarna af: de tussenliggende opdrachten tellen ook.
 Wie D kiest, pakt het eerste en het laatste door elkaar: teken de stapel op het bord, getal voor getal.
 Minder dan 80% goed: de reeks samen op het bord tekenen, met een stapel als blokjes.
 -->
@@ -178,7 +178,7 @@ const stappenW = [
 <!--
 UITLEG stap 2 en BEGELEIDE INOEFENING, wij doen (0:17 tot 0:20). Eén nieuw idee: pop(0) haalt het voorste element uit de lijst. Dezelfde programma-opbouw als de stapel, één getal anders.
 Voor klik 4: de klas zegt wat x wordt (7). Voor klik 6: de klas zegt wat y wordt (2). Daarna: "Wat is het verschil met de vorige slide?" Alleen de 0 tussen de haakjes.
-Zeg bij klik 4: "Let op wat er met 2 gebeurt: het schuift op. Onthoud dat, dat is straks belangrijk."
+Zeg bij klik 4: "Let op wat er met 2 gebeurt: het schuift op. Onthoud dat; het is straks belangrijk."
 -->
 
 ---
@@ -224,7 +224,7 @@ Stapel en wachtrij zijn **abstract**: ze zeggen wat je kunt doen, niet hoe ze ge
 
 <!--
 UITLEG stap 3, vervolg (0:24 tot 0:25). De kernzin van eindterm B2. Wie een wachtrij gebruikt, hoeft niet te weten of hij op een lijst of op een keten is gebouwd. Wie hem bouwt, kiest de bouw op efficiëntie: hier de keten met kop en staart, of deque.
-Een abstracte datastructuur is dus een lijst van bewerkingen met een regel. De bouw is de implementatie. Dat woord gebruik ik niet verplicht, ik zeg "bouw".
+Een abstracte datastructuur is dus een lijst van bewerkingen met een regel. De bouw is de implementatie. Dat woord hoeven de leerlingen niet te gebruiken; ik zeg "bouw".
 -->
 
 ---
@@ -258,7 +258,7 @@ Welke structuur onthoudt de streken? Schrijf de letter.
 CONTROLE 4 (0:26 tot 0:28), doel 1 en 3. Wisbordjes, tegelijk omhoog.
 Goed is B: de laatste streek moet het eerst eraf. Dat is laatste erin, eerste eruit.
 Wie A kiest, denkt "in de volgorde van tekenen". Dan zou ongedaan maken je eerste streek wegvegen.
-Vervolgvraag, mondeling: "En printopdrachten van de hele klas?" Wachtrij: wie het eerst klikt, print het eerst. "En de terugknop van een browser?" Stapel.
+Vervolgvraag, mondeling: "En printopdrachten van de hele klas?" Wachtrij: wie als eerste klikt, print als eerste. "En de terugknop van een browser?" Stapel.
 Een leerling die vraagt of dit ook met een wachtrij kan: nee, want dan verdwijnt je eerste streek eerst.
 -->
 
@@ -289,7 +289,7 @@ BEGELEIDE INOEFENING en CONTROLE 5 (0:28 tot 0:34). Werkblad opdracht 1: drie pr
 1a, ik doe: de stapel met erop 3, erop 8, eraf, erop 5, eraf, eraf. Ik schrijf de stapel na elke regel op het bord. Antwoord: 8, 5, 3.
 1b, wij doen: dezelfde opdrachten, nu met een wachtrij en pop(0), in tweetallen, twee minuten. Antwoord: 3, 8, 5.
 1c, jij doet: dit programma alleen. Na twee minuten op het wisbordje: wat staat er nu in stapel en in wachtrij? Pas dan klikken: [2, 4, 7] en [4, 6, 7].
-Wie [2, 4, 7] voor beide schrijft, laat pop(0) en pop() samenvallen: terug naar slide 9.
+Wie [2, 4, 7] voor beide schrijft, haalt pop(0) en pop() door elkaar: terug naar slide 9.
 Wie [4, 6, 7] voor de stapel schrijft, doet pop(0) bij de stapel: teken de stapel.
 Minder dan 80% goed: opdracht 1c samen op het bord, regel voor regel.
 -->
@@ -305,8 +305,8 @@ Minder dan 80% goed: opdracht 1c samen op het bord, regel voor regel.
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:46). Alleen starten als controle 3, 4 en 5 goed gingen. Anders eerst opdracht 1c klassikaal.
-Begroting: havo opdracht 2 duurt 4 minuten, 3 duurt 3, 4 duurt 5. Vwo: 2 duurt 3 minuten, 4 duurt 3, 5 duurt 6.
+ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 3, 4 en 5 goed gingen. Anders eerst opdracht 1c klassikaal.
+Tijdsindeling: havo opdracht 2 duurt 4 minuten, opdracht 3 duurt 3 en opdracht 4 duurt 5. Vwo: opdracht 2 duurt 3 minuten, opdracht 4 duurt 3 en opdracht 5 duurt 6.
 Ik loop eerst langs de leerlingen die bij controle 2 of 3 twijfelden. Opdracht 6 (omkeren) is huiswerk voor iedereen, opdracht 3 ook voor vwo. Havo slaat opdracht 5 over. Opdracht 7 heeft een computer nodig.
 -->
 
@@ -343,5 +343,5 @@ layout: end
 Volgende les: bomen
 
 <!--
-AFSLUITING (0:49 tot 0:50). Vooruitblik op B2.3. In een keten wijst elke knoop naar één volgende. Wat als je knopen twee wijzers geeft? Dan krijg je geen rij maar een boom. Daar zoeken we in B2.3 mee.
+AFSLUITING (0:49 tot 0:50). Vooruitblik op B2.3. In een keten wijst elke knoop naar één volgende. Wat als je knopen twee wijzers geeft? Dan krijg je geen rij maar een boom. Daar gaan we in B2.3 mee aan de slag.
 -->

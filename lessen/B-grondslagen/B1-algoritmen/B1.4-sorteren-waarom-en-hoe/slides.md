@@ -15,7 +15,7 @@ Sorteren: waarom en hoe
 <!--
 VOORAF. Les B1.4. Vorige les: binair zoeken (B1.3). Volgende les: twee sorteeralgoritmen vergelijken (B1.5).
 Klaarleggen: per tweetal een setje van acht kaartjes (61, 18, 4, 37, 12, 29, 85, 50), vooraf geknipt. Wisbordjes en stiften, werkblad B1.4 (één per leerling), briefjes voor het exit-ticket. Geen computers.
-Exit-ticket B1.3 vraag 2 (100 getallen: 7) slecht gemaakt? Dan eerst op het bord: "60 gesorteerde getallen, hoeveel vergelijkingen hoogstens?" 60, 30, 15, 7, 3, 1: zes. Twee minuten; het zelfstandig werken wordt 5 minuten (havo opdracht 5 en vwo opdracht 6 worden huiswerk).
+Ging vraag 2 van het exit-ticket van B1.3 (100 getallen: 7) slecht? Dan eerst op het bord: "60 gesorteerde getallen, hoeveel vergelijkingen hoogstens?" 60, 30, 15, 7, 3, 1: zes. Twee minuten; het zelfstandig werken wordt 5 minuten (havo opdracht 5 en vwo opdracht 6 worden huiswerk).
 -->
 
 ---
@@ -32,7 +32,7 @@ Met binair zoeken. Schrijf de letter op je wisbordje.
 VOORKENNIS (0:00 tot 0:03). Ophalen uit B1.3. Iedereen schrijft, op mijn teken tegelijk omhoog.
 Goed is A: 1000, 500, 250, 125, 62, 31, 15, 7, 3, 1. Tien stappen.
 Wie B kiest, denkt aan het gemiddelde van lineair zoeken. Wie C kiest, aan lineair zoeken in het ergste geval. Wie D kiest, verwart het met een miljoen.
-Mondeling: "En als die 1000 getallen door elkaar staan?" Binair kan niet, lineair kost tot 1000.
+Mondeling: "En als diezelfde 1000 getallen door elkaar staan?" Binair kan niet, lineair kost tot 1000.
 "Van 1000 naar 10. Maar alleen als iemand eerst de volgorde maakt. Wie doet dat, en hoe?"
 -->
 
@@ -40,7 +40,7 @@ Mondeling: "En als die 1000 getallen door elkaar staan?" Binair kan niet, lineai
 
 # Sorteer met zo weinig mogelijk wissels
 
-- Leg de kaartjes zo op plek 0 tot 7
+- Leg de kaartjes op plek 0 tot en met 7
 - Je mag alleen twee kaartjes wisselen
 - Je buur turft elke wissel
 
@@ -49,7 +49,7 @@ Mondeling: "En als die 1000 getallen door elkaar staan?" Binair kan niet, lineai
 <!--
 ONTDEKKEN (0:03 tot 0:11). Tweetallen, setje van acht kaartjes, in deze volgorde op de plekken bovenaan het werkblad. Van klein naar groot.
 Vier minuten spelen. Wie klaar is: terug naar deze beginvolgorde en nog een keer, met minder wissels.
-Ik zeg niets over een aanpak. Help-vragen: "Welk kaartje hoort op plek 0? Hoe weet je dat zeker?" "Is er een wissel waarna een kaartje meteen goed ligt?"
+Ik zeg niets over de aanpak. Hulpvragen: "Welk kaartje hoort op plek 0? Hoe weet je dat zeker?" "Is er een wissel waarna een kaartje meteen goed ligt?"
 Nabespreken (3 minuten): "Wie had er minder dan 10? Minder dan 8?" Het minimum is 7: elke wissel zet hier één kaartje goed, en het laatste ligt vanzelf goed.
 Twee tweetallen vertellen hun aanpak. Ik luister naar: de kleinste zoeken en op plek 0 zetten, dan de kleinste van de rest op plek 1.
 "Hoe vond je de kleinste?" "Ik zag het." "Een computer ziet het niet in één keer. Hoe moet hij het doen?" Het kaartspel van D1.14: de kleinste tot nu toe.
@@ -83,7 +83,7 @@ clicks: 3
 
 <!--
 DOELEN (0:12 tot 0:13). De doelen komen bewust na het kaartjesspel.
-Waarom: binair zoeken is enorm snel, maar alleen als de lijst gesorteerd is. Je contacten, je bestanden en de producten in een webwinkel worden voortdurend gesorteerd. Vandaag: een manier om dat te doen, en wanneer het de moeite waard is.
+"Waarom? Binair zoeken is enorm snel, maar alleen als de lijst gesorteerd is. Je contacten, je bestanden en de producten in een webwinkel worden voortdurend gesorteerd. Vandaag leren we een manier om dat te doen, en wanneer het de moeite waard is."
 -->
 
 ---
@@ -158,7 +158,7 @@ Schrijf de rij na ronde 3 op je wisbordje.
 BEGELEIDE INOEFENING en CONTROLE 3 (0:23 tot 0:28). Ronde 1 doe ik op het bord, de klas zegt voor: 8 op plek 3, wissel met plek 0: 8 16 33 41 27 12.
 Ronde 2 in tweetallen: 12 op plek 5: 8 12 33 41 27 16. Ronde 3 tot en met 5 alleen.
 Klik: de rij na ronde 3. Goed: 8 12 16 41 27 33.
-Een ronde te weinig: 8 12 33 41 27 16. Doorgesorteerd in het hoofd: 8 12 16 27 33 41. Een kaart weg of dubbel: overschreven in plaats van gewisseld.
+Een ronde te weinig: 8 12 33 41 27 16. Doorgesorteerd in het hoofd: 8 12 16 27 33 41. Een kaart weg of dubbel: de leerling heeft overschreven in plaats van gewisseld.
 Minder dan 80% goed: opdracht 1 samen afmaken, zelfstandig werken inkorten.
 -->
 
@@ -205,7 +205,7 @@ Klik 1, regel 2: één ronde per plek, behalve de laatste. Daarom len(lijst) - 1
 Klik 2, regel 3: zoek de kleinste in het ongesorteerde deel, vanaf plek.
 Klik 3, regel 4 tot en met 6: de wisselpuzzel uit D1.2, met een hulpvakje.
 "sorteer geeft niets terug. Hij verandert de lijst zelf, net als shuffle uit D1.21."
-Vraagt iemand naar een kleinste die al vooraan ligt: dan is k gelijk aan plek en wisselt de code de kaart met zichzelf. Er verandert niets. Met de hand slaan we die wissel over en tellen we hem niet.
+Vraagt iemand wat er gebeurt als de kleinste al vooraan ligt? Dan is k gelijk aan plek en wisselt de code de kaart met zichzelf. Er verandert dan niets. Met de hand slaan we die wissel over en tellen we hem niet.
 -->
 
 ---
@@ -258,7 +258,7 @@ UITLEG stap 3 (0:34 tot 0:37). Eén nieuw idee: sorteren kost meer dan één kee
 Klik 1: één keer lineair zoeken in 1000 getallen door elkaar: hoogstens 1000.
 Klik 2: "Wat kost alleen ronde 1 van sorteren door selectie?" 999: de eerste kaart is de kleinste tot nu toe, de andere 999 vergelijk je ermee. "Dat is al net zoveel werk als één keer lineair zoeken. En dan komen er nog 998 rondes." Zoek je één keer: niet sorteren.
 Klik 3: duizend keer zoeken zonder sorteren: duizend keer 1000 is een miljoen.
-Klik 4: duizend keer binair zoeken: duizend keer 10 is 10 000. "Daar komt het sorteren bij, maar dat doe je één keer. Met sorteren door selectie is dat hier ongeveer een half miljoen vergelijkingen. Samen ruim een half miljoen tegen een miljoen, en bij elke zoekvraag erbij wordt het verschil groter."
+Klik 4: duizend keer binair zoeken: duizend keer 10 is 10 000. "Daar komt het sorteren bij, maar dat doe je één keer. Met sorteren door selectie is dat hier ongeveer een half miljoen vergelijkingen. Samen ruim een half miljoen tegen een miljoen, en bij elke extra zoekvraag wordt het verschil groter."
 Hoe je de vergelijkingen van sorteren telt, komt volgende les.
 -->
 
@@ -291,7 +291,7 @@ Minder dan 80% goed: de vorige slide nog een keer: regel 1 en 2 tegenover regel 
 <!--
 ZELFSTANDIG WERKEN (0:39 tot 0:46). Alleen starten als controle 3 en 5 goed gingen.
 Alles op papier. Huiswerk havo: 2b en 3. Huiswerk vwo: 2b, 4 (computer) en 5.
-Ik loop eerst langs wie twijfelde. Veel gezien: wisselen met plek 0 in plaats van met het begin van het ongesorteerde deel, en kaarten die verdwijnen. "Tel je kaarten: zijn het er nog zes?"
+Ik loop eerst langs wie twijfelde. Dat zie ik vaak: wisselen met plek 0 in plaats van met het begin van het ongesorteerde deel, en kaarten die verdwijnen. "Tel je kaarten: zijn het er nog zes?"
 -->
 
 ---

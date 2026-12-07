@@ -33,7 +33,7 @@ const gem = computed(() => gemiddeld(vakjes.value))
       </div>
     </div>
     <p class="rd-uitkomst" :class="{ 'is-aan': regel }">
-      Meeste namen in één vakje: <strong>{{ meeste }}</strong>.
+      Drukste vakje: <strong>{{ meeste }}</strong> {{ meeste === 1 ? 'naam' : 'namen' }}.
       Gemiddeld <strong>{{ komma(gem) }}</strong> vergelijkingen om een naam te vinden.
     </p>
   </div>

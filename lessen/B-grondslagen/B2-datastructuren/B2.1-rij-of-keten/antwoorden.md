@@ -42,11 +42,11 @@ Opmerking voor de docent: de rij en de keten zijn elkaars spiegelbeeld. Wat de e
 
 ## Opdracht 3
 
-**a.** De rij. Opvragen van nummer 3000 is 1 stap (index 2999 of 3000, maakt niet uit). In een keten zijn dat 3000 of 3001 stappen. Het weinig toevoegen speelt geen rol.
+**a.** De rij. Opvragen van nummer 3000 is 1 stap (index 2999 of 3000, maakt niet uit). In een keten zijn dat 3000 of 3001 stappen. Dat er zelden een nummer bij komt, speelt geen rol.
 
 **b.** De keten. Een nieuwe regel voorin kost 2 stappen, in een rij 100 001 stappen (100 000 verplaatsen en één neerzetten), elke seconde opnieuw. De tien bovenste regels lezen kost bij een keten 10 stappen, bij een rij ook 10 (10 keer 1).
 
-Een goed antwoord mag ook zijn: "een rij met de nieuwste regel achteraan". Dan kost invoegen 1 stap en lees je de laatste tien. Dat is geen keten, maar een slimme manier om de rij te gebruiken. Geef er een compliment voor en zeg dat dit in B2.2 terugkomt: de stapel op een lijst zet het nieuwste ook achteraan. Een antwoord "rij" zonder die slimmigheid is fout: dan kost elke regel 100 001 stappen.
+Een goed antwoord mag ook zijn: "een rij met de nieuwste regel achteraan". Dan kost invoegen 1 stap en lees je de laatste tien. Dat is geen keten, maar een slimme manier om de rij te gebruiken. Complimenteer de leerling hiermee en zeg dat dit in B2.2 terugkomt: de stapel op een lijst zet het nieuwste ook achteraan. Een antwoord "rij" zonder die slimmigheid is fout: dan kost elke regel 100 001 stappen.
 
 **c.** Geen groot verschil, dus kies de rij. Midden invoegen in een rij van 8 kost hoogstens 8 stappen. In een keten moet je eerst zoeken (maximaal 8 knopen) en daarna twee wijzers aanpassen: hoogstens 10. Omdat niemand ooit op nummer opvraagt, heeft de keten ook geen voordeel. De rij is eenvoudiger (elegant): minder om fout te doen, geen volgorde van wijzers om te onthouden.
 
@@ -139,7 +139,7 @@ Er wordt gekopieerd bij toevoeging 2, 3 en 5: 1 + 2 + 4 = **7** elementen.
 
 **b.** 8 toevoegingen: 8 neerzetten + 7 kopiëren = **15** stappen. 16 toevoegingen: er komt bij toevoeging 9 een kopieeractie van 8 bij: 7 + 8 = 15 kopieën, 16 + 15 = **31** stappen. Gedeeld door het aantal toevoegingen: 15 / 8 = 1,9 en 31 / 16 = 1,9: vrijwel hetzelfde, minder dan 2.
 
-**c.** Het kopiëren wordt steeds zeldzamer: de rij wordt elke keer twee keer zo groot, dus er zijn steeds meer toevoegingen tot de volgende keer. Het totaal aantal kopieën blijft kleiner dan twee keer n, dus gemiddeld per toevoeging minder dan 3 stappen (voor elke n, ook als je net na een verdubbeling stopt: bij 1025 toevoegingen zijn het 1025 + 2047 = 3072 stappen, minder dan 3 × 1025). Het gemiddelde per toevoeging groeit dus niet als n groter wordt. Daarom heet `append` "ongeveer één stap". Python maakt de rij in het echt telkens ongeveer een achtste groter in plaats van twee keer zo groot. Dan wordt er vaker gekopieerd, maar het gemiddelde per toevoeging blijft een vast getal: het idee is hetzelfde.
+**c.** Het kopiëren wordt steeds zeldzamer: de rij wordt elke keer twee keer zo groot, dus er zijn steeds meer toevoegingen tot de volgende keer. Het totale aantal kopieën blijft kleiner dan twee keer n, dus gemiddeld per toevoeging minder dan 3 stappen (voor elke n, ook als je net na een verdubbeling stopt: bij 1025 toevoegingen zijn het 1025 + 2047 = 3072 stappen, minder dan 3 × 1025). Het gemiddelde per toevoeging groeit dus niet als n groter wordt. Daarom heet `append` "ongeveer één stap". Python maakt de rij in werkelijkheid telkens ongeveer een achtste groter in plaats van twee keer zo groot. Dan wordt er vaker gekopieerd, maar het gemiddelde per toevoeging blijft een vast getal: het idee is hetzelfde.
 
 ## Opdracht 7
 

@@ -24,7 +24,7 @@ Wortel: **40**. Bladeren: **10, 30, 50 en 70**.
 
 **45:** 45 is groter dan 40: rechts, naar 60. 45 is kleiner dan 60: links, naar 50. 45 is kleiner dan 50: links. Daar is niets: 45 komt **links van 50**. Drie knopen bekijken en één maken: **4 stappen**.
 
-Veelgemaakte fouten: 45 rechts van 50 (de leerling vergelijkt niet met 50) of links van 60 (de leerling stopt te vroeg). Een leerling die 45 naast 40 zet, vergeet dat alles rechts van 40 groter dan 40 moet zijn, en 45 ook bij 60 en 50 moet worden vergeleken.
+Veelgemaakte fouten: 45 rechts van 50 (de leerling vergelijkt niet met 50) of links van 60 (de leerling stopt te vroeg). Een leerling die 45 naast 40 zet, vergeet dat alles rechts van 40 groter dan 40 moet zijn, en dat 45 ook met 60 en 50 vergeleken moet worden.
 
 ## Opdracht 2
 
@@ -173,5 +173,5 @@ Veelgemaakte fouten: `knoop = maak(getal, None, None)` (dan verandert alleen de 
 ## Exit-ticket
 
 1. 5 is de wortel, 3 het linkerkind, 8 het rechterkind (3 en 8 zijn bladeren). De leerling schrijft de woorden wortel en blad erbij. Invoegvolgorde: 5; 3 < 5: links; 8 > 5: rechts.
-2. 4 komt **rechts van 3**: 4 is kleiner dan 5 (links), groter dan 3 (rechts), en daar is niets. **3 stappen**: twee knopen bekijken (5 en 3) en één maken. Wie 2 schrijft, vergeet het maken van de knoop; wie links van 8 schrijft, gaat bij de wortel de verkeerde kant op.
+2. 4 komt **rechts van 3**: 4 is kleiner dan 5 (links), groter dan 3 (rechts), en daar is niets. **3 stappen**: twee knopen bekijken (5 en 3) en één maken. Wie 2 schrijft, vergeet de knoop te maken; wie links van 8 schrijft, gaat bij de wortel de verkeerde kant op.
 3. **6** knopen. De getallen komen op volgorde, dus de boom is scheef: één keten van zes knopen.

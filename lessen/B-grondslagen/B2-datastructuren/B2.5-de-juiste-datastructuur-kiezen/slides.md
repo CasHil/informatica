@@ -47,9 +47,9 @@ clicks: 4
 <!--
 VOORKENNIS 2 (0:03 tot 0:07). De tabel van B2.1, nu bij 10 000 in plaats van 1000, met de dictionary erbij. Eerst voorspellen: iedereen schrijft per rij de drie getallen op het wisbordje, daarna klik ik.
 Telregels van B2.1: een vakje of knoop bekijken is een stap, een element verplaatsen is een stap, een knoop maken of een wijzer aanpassen is een stap.
-Rij 1: zoeken op naam. Lijst en keten lopen in het ergste geval alles langs: 10 000. Een dictionary vindt een sleutel in één stap. Dat is het gewone geval; hoe het kan, is B2.6 (alleen vwo). Havo neemt het aan, zoals in D1.16.
-Rij 2: opvragen op index. Lijst 1: de vakjes liggen naast elkaar. Keten: van de kop langs de knopen, voor de laatste 10 000. Dictionary: kan niet, er is geen index, alleen sleutels.
-Rij 3: toevoegen als de plek niet uitmaakt. Lijst: append, 1. Keten: voorin, een nieuwe knoop en de kop aanpassen, 2. Dictionary 1. Deze bewerking maakt bijna nooit het verschil.
+Rij 1: zoeken op naam. Lijst en keten lopen in het ergste geval alles langs: 10 000. Een dictionary vindt een sleutel in één stap. Dat is het gewone geval; hoe dat kan, komt in B2.6 aan bod (alleen vwo). Havo neemt het aan, zoals in D1.16.
+Rij 2: opvragen op index. Lijst 1: de vakjes liggen naast elkaar. Keten: van de kop langs de knopen; voor de laatste knoop 10 000. Dictionary: kan niet, er is geen index, alleen sleutels.
+Rij 3: toevoegen als de plek niet uitmaakt. Lijst: append, 1. Keten: voorin, een nieuwe knoop en de kop aanpassen, 2. Dictionary 1. Deze bewerking beslist bijna nooit de keuze.
 Rij 4: voorin invoegen. Lijst: 10 000 opschuiven en 1 neerzetten, 10 001. Keten: 2. Dictionary: kan niet, geen voorkant.
 "Kan niet" is geen groot getal: de structuur heeft de bewerking niet en valt dan af. We tellen stappen, geen seconden, en doen alsof er steeds 10 000 elementen zijn.
 -->
@@ -63,7 +63,7 @@ clicks: 1
 <Duel :scenario="0" />
 
 <!--
-ONTDEKKEN (0:07 tot 0:09). Eerst voorspellen. Steek je hand op bij de structuur die het minste stappen nodig heeft. Tel de handen, noteer ze op het bord.
+ONTDEKKEN (0:07 tot 0:09). Eerst voorspellen. Laat de klas een hand opsteken bij de structuur met de minste stappen. Tel de handen en noteer ze op het bord.
 Daarna klikken: dictionary, 1010 stappen. De lijst 10 000 010 en de keten 10 000 020: bijna tienduizend keer zoveel.
 Vraag: "Welke bewerking beslist? Het toevoegen of het zoeken?" Zoeken: 1000 × 10 000 is tien miljoen, toevoegen is 10.
 -->
@@ -93,7 +93,7 @@ clicks: 1
 <!--
 ONTDEKKEN (0:11 tot 0:14). Zelfde werkwijze. De klus: het overzicht "laatst geopend", het nieuwste bestand komt steeds voorin. Nu wint de keten, met 20 000 stappen, tegen ruim 100 miljoen voor de lijst.
 Een derde winnaar in drie duels. Vraag: "Welke structuur is de beste?" Laat de klas zelf zeggen dat die niet bestaat; het hangt af van wat je het vaakst doet.
-Zegt een leerling: "zet het nieuwste dan achteraan met append en lees van achter naar voor"? Geef hem gelijk: zo doet een programmeur het, en dan is de dure bewerking weg. Het duel telt de bewerking voorin invoegen zoals B2.1 die telde. Slim kiezen wat je bewaart en waar, is precies het onderwerp van vandaag.
+Zegt een leerling: "Zet het nieuwste dan achteraan met append en lees van achteren naar voren"? Geef die leerling gelijk: zo doet een programmeur het, en dan is de dure bewerking weg. Het duel telt de bewerking voorin invoegen zoals B2.1 die telde. Slim kiezen wat je bewaart en waar je het bewaart, is precies het onderwerp van vandaag.
 -->
 
 ---
@@ -137,10 +137,10 @@ clicks: 1
 
 <!--
 UITLEG stap 1 (0:16 tot 0:19). Eén nieuw idee: de vorm van de gegevens geeft een eerste keuze.
-Voor de klik: de klas schrijft bij elk plaatje de structuur op (zes woorden op het wisbordje). Alle zes kennen ze al: lijst en dictionary uit D1, stapel en wachtrij uit B2.2, boom uit B2.3, graaf uit B1.9 en B2.4. Dan klik 1: de namen.
+Vóór de klik: de klas schrijft bij elk plaatje de structuur op (zes woorden op het wisbordje). Alle zes kennen ze al: lijst en dictionary uit D1, stapel en wachtrij uit B2.2, boom uit B2.3, graaf uit B1.9 en B2.4. Dan klik 1: de namen.
 Bij de boom: in B2.3 was de boom een zoekboom, met hoogstens twee kinderen per knoop. Zeg hier uitdrukkelijk: elke hiërarchie is een boom, ook met meer kinderen per knoop. Een map bevat mappen, die weer mappen bevatten.
 Zeg erbij: bij dezelfde vorm kunnen twee structuren passen (een rij dingen in volgorde kan een lijst of een keten zijn). Dan kijk je naar wat je het vaakst doet: dat is stap 2.
-Elegant noemen we een keuze die past bij de vorm: de code is kort en er zit weinig kans op fouten. Dat komt terug op slide 13.
+Een keuze noemen we elegant als hij bij de vorm past: de code is kort en er is weinig kans op fouten. Dat komt terug op slide 13.
 -->
 
 ---
@@ -154,7 +154,7 @@ clicks: 1
 <!--
 CONTROLE 1 (0:19 tot 0:20). Wisbordjes, tegelijk omhoog. Doel 2.
 Goed: C. Een boek bevat hoofdstukken, een hoofdstuk bevat paragrafen, een paragraaf subparagrafen: een hiërarchie, dus een boom. Het boek is de wortel.
-Wie A kiest, ziet alleen de volgorde van de bladzijden en mist dat een hoofdstuk paragrafen bevat. Wie B kiest, denkt aan de titels: maar de vorm van de gegevens is de hiërarchie. Wie D kiest, verwart de vorm met de volgorde waarin je leest.
+Wie A kiest, ziet alleen de volgorde van de bladzijden en mist dat een hoofdstuk paragrafen bevat. Wie B kiest, denkt aan de titels, terwijl de vorm van de gegevens de hiërarchie is. Wie D kiest, verwart de vorm met de volgorde waarin je leest.
 Minder dan 80% goed: terug naar slide 9 en bij elk plaatje de zin hardop zeggen.
 -->
 
@@ -172,7 +172,7 @@ De klus: een nieuwsfeed met de nieuwste bovenaan. 1000 keer voorin invoegen, 200
 Klik 1: "Voorin invoegen, 1000 keer. Bij de lijst schuift alles op en zet ik de nieuwe neer: 10 001 stappen per keer, keer 1000 is 10 001 000. Bij de keten een nieuwe knoop en de kop: 2 stappen, keer 1000 is 2000. Een dictionary heeft geen voorkant: kan niet."
 Klik 2: "Opvragen op index, 200 keer. De lijst springt er direct heen: 200 stappen. De keten loopt langs de knopen, hoogstens 10 000: 200 keer 10 000 is 2 000 000."
 Klik 3: "Optellen. Lijst: 10 001 000 plus 200 is 10 001 200. Keten: 2000 plus 2 000 000 is 2 002 000."
-Klik 4: "Wie heeft het minste? De keten, maar niet met een groot gat: vijf keer zo weinig. Elke structuur wint één bewerking en verliest de andere. De dictionary valt af, want hij kan geen van de twee bewerkingen."
+Klik 4: "Wie heeft het minste? De keten, maar het verschil is kleiner: vijf keer zo weinig. Elke structuur wint één bewerking en verliest de andere. De dictionary valt af, want hij kan geen van de twee bewerkingen."
 Zeg erbij: met 2000 keer opvragen in plaats van 200 kost de keten 20 002 000 en wint de lijst. Daarom tel je en gok je niet.
 -->
 
@@ -220,13 +220,13 @@ print(cijfers["Noor"])
 </div>
 </div>
 
-Allebei printen 9. De rechter is korter, en naam en cijfer blijven bij elkaar.
+Allebei printen ze 9. De code rechts is korter, en naam en cijfer blijven bij elkaar.
 
 <!--
 UITLEG stap 3 (0:25 tot 0:28). Eén nieuw idee: efficiëntie is niet het enige. Een keuze is elegant als hij past bij de vorm, korte code geeft en weinig fouten toelaat.
 Bij twee namen scheelt het één stap: dat merkt niemand. Dan beslist de elegantie. Links kan het ook nog misgaan: verandert iemand de volgorde in één van de twee lijsten, dan hoort Noor niet meer bij de 9 (het probleem waarmee D1.16 begon).
 Bij 10 000 namen telt efficiëntie wel: dan is zoeken in de dictionary 10 000 keer zo snel. Dus: kleine n, kies de elegantste. Grote n, tel.
-De regel in één zin: eerst de vorm, dan tellen wat je het vaakst doet, en kies bij een kleine n de eenvoudigste.
+De regel in één zin: eerst de vorm, dan tellen wat je het vaakst doet, en kies bij een kleine n voor de eenvoudigste.
 -->
 
 ---
@@ -257,7 +257,7 @@ clicks: 3
 <span>Webwinkel: 20&nbsp;000 keer per dag zoeken op productnummer</span>
 <span v-click="1"><strong>Dictionary</strong>: zoeken kost 1 stap</span>
 <strong>Wij doen</strong>
-<span>Telefoon: nieuwste venster bovenop, terug sluit het bovenste</span>
+<span>Telefoon: nieuwste venster bovenop, de terugknop sluit het bovenste</span>
 <span v-click="2"><strong>Stapel</strong>: erop en eraf aan één kant</span>
 <strong>Jij doet</strong>
 <span>Toernooi met 8 teams in vaste volgorde, één keer doorlopen</span>
@@ -266,7 +266,7 @@ clicks: 3
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:35). Werkblad opdracht 1. Elk geval: de vorm, dan de bewerking die het vaakst voorkomt, dan de structuur.
-Ik doe, hardop: "Webwinkel. Wat is de vorm? Een productnummer met een product erbij: een naam met een waarde. Wat doe ik het vaakst? Zoeken op nummer, 20 000 keer. Dictionary: 1 stap per keer. Dat is 20 000 stappen in totaal; met een lijst was het 200 miljoen." Dan klik 1.
+Ik doe, hardop: "Webwinkel. Wat is de vorm? Een productnummer met een product erbij: een naam met een waarde. Wat doe ik het vaakst? Zoeken op nummer, 20 000 keer. Dictionary: 1 stap per keer. Dat is 20 000 stappen in totaal; met een lijst zouden het er 200 miljoen zijn." Dan klik 1.
 Wij doen: de klas zegt voor, ik schrijf. Eerst de vorm (laatste erop, eerste eraf), dan de bewerking (erop en eraf aan dezelfde kant). Dan klik 2. Vraag: hoe bouwde je die in B2.2? Op een lijst met append en pop(), allebei 1 stap.
 Jij doet: CONTROLE 4. Op het wisbordje: structuur en één woord waarom. Daarna klik 3.
 Wie Dictionary kiest bij het toernooi, kiest de snelste ondanks de kleine n: terug naar slide 13. Wie Wachtrij kiest, kiest op de volgorde van wedstrijden: dat is een goede gedachte, maar je loopt maar één keer door de lijst en je haalt niets weg; een lijst is dan genoeg.
@@ -285,7 +285,7 @@ Minder dan 80% goed: nog één geval samen doen voor het zelfstandig werken.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 2, 3 en 4 goed gingen.
-Begroting, alles op papier, een rekenmachine mag. Havo: 2a en 2b 4 minuten, opdracht 3 (zes situaties) 6 minuten. Vwo: 2a en 2b 3 minuten, opdracht 3 4 minuten, 5a 3 minuten.
+Alles op papier, een rekenmachine mag. Havo: 2a en 2b 4 minuten, opdracht 3 (zes situaties) 6 minuten. Vwo: 2a en 2b 3 minuten, opdracht 3 4 minuten, 5a 3 minuten.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Klaar? Opdracht 6.
 Huiswerk: 2c en opdracht 4 voor iedereen (4c op de computer); vwo ook 5b en 5c.
 -->
@@ -303,7 +303,7 @@ Huiswerk: 2c en opdracht 4 voor iedereen (4c op de computer); vwo ook 5b en 5c.
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Bij 10 000 elementen, tabel van slide 3.
 Vraag 1 (doel 1), met de rekensom erbij: lijst 5000 × 10 001 + 5 × 1 = 50 005 005. Keten 5000 × 2 + 5 × 10 000 = 60 000. De keten wint.
 Vraag 2 (doel 2): een graaf (haltes zijn knopen, verbindingen zijn kanten, B2.4).
-Vraag 3 (doel 3): met 10 namen scheelt het geen merkbare stappen; dan kies je de structuur die het best past bij de vorm: een lijst (elegantie).
+Vraag 3 (doel 3): met 10 namen merk je het verschil in stappen niet; dan kies je de structuur die het best past bij de vorm: een lijst (elegantie).
 Ik sorteer de briefjes na de les op vraag 1. Wie dat fout heeft, doet opdracht 2 nog een keer als huiswerk.
 -->
 

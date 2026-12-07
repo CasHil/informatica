@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 We rekenen met een computer die 1 miljard (10⁹) stappen per seconde doet. Een rekenmachine mag.
 
-**Exponentieel**: een algoritme met 2ⁿ stappen. Eén n erbij is twee keer zoveel stappen.
+**Exponentieel**: een algoritme met 2ⁿ stappen. Groeit n met 1, dan verdubbelt het aantal stappen.
 **Polynomiaal**: een macht van n (n, n², n³, ...).
 **O-notatie**: houd de grootste term, laat de vaste factor weg. 3n² + 5n + 20 is O(n²).
 
@@ -53,7 +53,7 @@ Schrijf de tijd in de eenheid die past (microseconde, milliseconde, seconde, min
 
 ## Opdracht 4: wat O precies zegt (verdieping)
 
-3n² + 5n + 20 is O(n²) omdat er een vaste factor c en een grens n₀ zijn, zo dat vanaf n₀ het aantal stappen hoogstens c · n² is. In de les zagen we c = 4 en n₀ = 8.
+3n² + 5n + 20 is O(n²) omdat er een vaste factor c en een grens n₀ bestaan waarvoor het aantal stappen vanaf n₀ hoogstens c · n² is. In de les zagen we c = 4 en n₀ = 8.
 
 **a.** Controleer voor n = 7, 8 en 9 dat 3n² + 5n + 20 ≤ 4n² vanaf n = 8 geldt, en niet bij n = 7.
 
@@ -61,7 +61,7 @@ Schrijf de tijd in de eenheid die past (microseconde, milliseconde, seconde, min
 
 **c.** (huiswerk) Is n² ook O(n³)? Is n² ook O(n)? Leg uit met c en n₀. Is binair zoeken O(n)? Waarom zeggen we toch O(log n) en niet O(n)?
 
-## Opdracht 5: wie wint op den duur? (verdieping)
+## Opdracht 5: wie wint uiteindelijk? (verdieping)
 
 Voor kleine n is n¹⁰ veel groter dan 2ⁿ (bij n = 10: 10¹⁰ tegenover 1024).
 
@@ -83,8 +83,8 @@ Je hebt n cadeaus en wilt alle combinaties bekijken die in je budget passen. Elk
 
 Open `rugzak.py`. Het bekijkt alle combinaties van n cadeaus en meet de tijd.
 
-**a.** Voorspel: n = 16 kost ongeveer 0,09 seconde. Hoeveel seconden verwacht je bij n = 20? Hint: vier keer één erbij.
+**a.** Voorspel: n = 16 kost ongeveer 0,09 seconde. Hoeveel seconden verwacht je bij n = 20? Hint: dat is vier keer één cadeau erbij.
 
 **b.** Verander `range(10, 17)` in `range(10, 21)` en voer het programma uit. Klopt je voorspelling? Waarom niet precies?
 
-**c.** Tot welke n kom je binnen een uur (3600 seconden)? Ga uit van je antwoord bij a en van: één erbij is twee keer zo lang.
+**c.** Tot welke n kom je binnen een uur (3600 seconden)? Ga uit van je antwoord bij a en van het gegeven dat één erbij twee keer zo lang duurt.

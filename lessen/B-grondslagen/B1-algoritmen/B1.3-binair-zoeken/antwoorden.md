@@ -46,7 +46,7 @@ Ronde 5 is er niet.
 
 **c.** `laag` is groter dan `hoog`: er is geen plek meer over waar 60 kan staan. In de code is de voorwaarde `laag <= hoog` dan niet meer waar, de lus stopt en de functie geeft -1 terug.
 
-**d.** 15. Lineair zoeken uit B1.2 bekijkt elk element. Een leerling die opmerkt dat je in een gesorteerde lijst al bij 72 kunt stoppen (11 vergelijkingen), heeft een goed punt: geef daar een compliment voor.
+**d.** 15. Lineair zoeken uit B1.2 bekijkt elk element. Een leerling die opmerkt dat je in een gesorteerde lijst al bij 72 kunt stoppen (11 vergelijkingen), heeft een goed punt. Geef daar een compliment voor.
 
 ## Opdracht 3
 
@@ -63,7 +63,7 @@ Veelgemaakte fout: de laatste stap niet meetellen (3, 5, 8 en 19). Ook als er no
 
 **b.** Lineair: 1 000 000 erbij. Binair: 1 erbij (21 in totaal).
 
-**c.** Voorbeeld van een goed antwoord: de contacten staan op alfabet, dus de telefoon kan binair zoeken. Voor duizenden namen zijn dan maar een stuk of twaalf vergelijkingen nodig.
+**c.** Voorbeeld van een goed antwoord: de contacten staan op alfabetische volgorde, dus de telefoon kan binair zoeken. Voor duizenden namen zijn dan maar een stuk of twaalf vergelijkingen nodig.
 
 Punten om op te letten: de leerling noemt dat de lijst gesorteerd is, en dat het aantal stappen klein blijft.
 
@@ -156,7 +156,7 @@ else:
     print("Dat kan niet kloppen. Heb je steeds eerlijk geantwoord?")
 ```
 
-Tien gokken zijn altijd genoeg: 1000, 500, 250, 125, 62, 31, 15, 7, 3, 1 is tien stappen. Anders gezegd: 2¹⁰ = 1024 is meer dan 1000.
+Tien gokken zijn altijd genoeg: 1000, 500, 250, 125, 62, 31, 15, 7, 3, 1 zijn tien stappen. Anders gezegd: 2¹⁰ = 1024 is meer dan 1000.
 
 ## Exit-ticket
 

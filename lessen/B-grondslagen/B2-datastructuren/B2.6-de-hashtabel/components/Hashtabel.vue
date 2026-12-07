@@ -61,7 +61,7 @@ const gedachte = computed(() => {
   const gevonden = e.includes(doel.value as string)
   return gevonden
     ? `${vergeleken.value.length} ${vergeleken.value.length === 1 ? 'vergelijking' : 'vergelijkingen'}: ${doel.value} gevonden.`
-    : `${vergeleken.value.length} vergelijking, ${e.join(' en ')} is niet ${doel.value}: zit er niet in.`
+    : `${vergeleken.value.length} ${vergeleken.value.length === 1 ? 'vergelijking' : 'vergelijkingen'}: ${e.join(' en ')} ${e.length > 1 ? 'zijn' : 'is'} niet ${doel.value}, dus ${doel.value} zit er niet in.`
 })
 function stijl(emmerNr: number, naam: string) {
   return {

@@ -56,7 +56,7 @@ layout: statement
 build: words
 ---
 
-# Verdubbel n en kijk wat het <Marker>werk</Marker> doet
+# Verdubbel n en kijk wat er met het <Marker>werk</Marker> gebeurt
 
 <!--
 ONTDEKKEN (0:11 tot 0:12). De ontdekking in één zin. Dit heet een verdubbelproef.
@@ -70,14 +70,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Stappen in een verdubbeltabel zetten
+- Stappen in een verdubbeltabel invullen
 - Zien hoe het werk groeit, en waarom
-- Voorspellen wie wint bij grote n
+- Voorspellen welk algoritme wint bij grote n
 
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). Waarom dit ertoe doet: de hoeveelheid gegevens groeit harder dan computers sneller worden. Met een verdubbelproef zie je aankomen wat er bij een miljoen getallen gebeurt, zonder een uur te wachten.
+DOELEN (0:12 tot 0:13). Waarom dit ertoe doet: de hoeveelheid gegevens groeit sneller dan computers sneller worden. Met een verdubbelproef zie je van tevoren wat er bij een miljoen getallen gebeurt, zonder een uur te wachten.
 Dit is de belofte uit B1.3: een slimmer idee levert meer op dan een snellere computer.
 -->
 
@@ -85,7 +85,7 @@ Dit is de belofte uit B1.3: een slimmer idee levert meer op dan een snellere com
 
 # Seconden zeggen iets over de computer
 
-Sam laat selection sort 1000 getallen sorteren: 2 seconden. Noor doet hetzelfde op haar oude laptop: 6 seconden.
+Sam sorteert 1000 getallen met selection sort: 2 seconden. Noor doet hetzelfde op haar oude laptop: 6 seconden.
 
 Wie heeft het snellere algoritme?
 
@@ -93,7 +93,7 @@ Wie heeft het snellere algoritme?
 UITLEG stap 1 (0:13 tot 0:15). Mondeling, een paar leerlingen.
 Antwoord: hetzelfde algoritme. De seconden zeggen iets over de laptop.
 "Daarom tellen we stappen: vergelijkingen. Die zijn op elke computer hetzelfde: 499 500, bij Sam en bij Noor."
-Loopt de les uit: sla deze slide over en zeg deze zin bij het raadsel.
+Loopt de les uit, sla dan deze slide over en zeg deze zin bij het raadsel.
 -->
 
 ---
@@ -105,11 +105,11 @@ clicks: 4
 <Driehoek />
 
 <!--
-VOORDOEN, hardop denken (0:15 tot 0:21). Eerst: "B is twee keer zoveel, dat snap je. Maar waarom is A vier keer zoveel?"
-Klik 0: elke stip is één vergelijking, elke rij één ronde. 7, 6, 5 ... samen 28.
+VOORDOEN, hardop denken (0:15 tot 0:21). Eerst: "B is twee keer zoveel, dat snap je wel. Maar waarom is A vier keer zoveel?"
+Klik 0: elke stip is één vergelijking en elke rij is één ronde. 7, 6, 5 ... samen 28.
 Klik 1: 16 getallen. Twee keer zo breed, en twee keer zoveel rondes: twee keer zo hoog. 120.
-Klik 2: onderin precies de driehoek van 8. Klik 3: rechtsboven nog een.
-Klik 4: het vierkant 8 × 8 = 64, ruim twee driehoeken. Samen ongeveer vier.
+Klik 2: onderin zit precies de driehoek van 8. Klik 3: rechtsboven zit er nog een.
+Klik 4: het vierkant van 8 × 8 = 64 is ruim twee driehoeken. Samen zijn het er ongeveer vier.
 De naam: vier keer zoveel bij twee keer zo groot heet kwadratisch, zoals de oppervlakte van een vierkant. Twee keer zoveel heet lineair.
 Vwo, één zin: 28 is 8 × 7 / 2, in het algemeen n(n − 1)/2, ongeveer de helft van n².
 -->
@@ -162,7 +162,7 @@ Bij n = 10, 20, 40 en 80. Schrijf de letter op je wisbordje.
 CONTROLE 2 (0:28 tot 0:30), doel 2. Wisbordjes, tegelijk omhoog.
 Goed is B: elke verdubbeling van n geeft × 2.
 Wie C kiest, kijkt naar de verschillen (+50, +100, +200) in plaats van te delen. Wie A kiest, ziet alleen dat er steeds iets bij komt. Wie D kiest, denkt dat je een formule nodig hebt.
-Minder dan 80% goed: op het bord delen: 100 / 50, 200 / 100.
+Heeft minder dan 80% het goed, deel dan op het bord: 100 / 50, 200 / 100.
 -->
 
 ---
@@ -181,16 +181,16 @@ Werkblad opdracht 1. Verdubbel steeds vanuit de eerste kolom.
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Insertion sort, ergste geval, bij n = 800: ongeveer hoeveel? Schrijf het op je wisbordje.
+Hoeveel stappen doet insertion sort in het ergste geval bij n = 800, ongeveer? Schrijf het op je wisbordje.
 
 </div>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 3 (0:30 tot 0:36), doel 1. Lineair zoeken doe ik voor op het bord: 100, 200, 400, 800.
 Binair zoeken in tweetallen: 7, 8, 9, 10. Insertion sort alleen: 4950, dan steeds × 4.
-Na klikken op het wisbordje. Goed: ongeveer 317 000 (alles tussen 300 000 en 320 000). Precies is het 319 600.
-Rond 39 600: × 2 gebruikt. Rond 4953: binair gedacht.
-Minder dan 80% goed: de rij samen op het bord, met de pijlen × 4.
+Eerst schrijft iedereen het op het wisbordje, dan klik ik. Goed: ongeveer 317 000 (alles tussen 300 000 en 320 000). Precies is het 319 600.
+Wie rond 39 600 uitkomt, rekent × 2. Wie rond 4953 uitkomt, denkt aan binair zoeken.
+Heeft minder dan 80% het goed, maak dan de rij samen op het bord, met de pijlen × 4.
 -->
 
 ---
@@ -206,8 +206,8 @@ K: 100 stappen bij n = 10, groeit lineair. L: 30 stappen bij n = 10, groeit kwad
 <!--
 CONTROLE 4 (0:36 tot 0:38), doel 3. Wisbordjes, tegelijk omhoog. Rekenen mag op het bordje.
 Goed is A. K: 100, 200, 400, 800. L: 30, 120, 480, 1920. Bij n = 20 is L nog zuiniger, vanaf n = 40 niet meer.
-Wie B kiest, kijkt alleen naar het begin. Wie D kiest: terug naar Sam en Noor.
-Minder dan 80% goed: de twee rijen samen op het bord verdubbelen.
+Wie B kiest, kijkt alleen naar het begin. Wie D kiest, gaat terug naar Sam en Noor.
+Heeft minder dan 80% het goed, verdubbel dan de twee rijen samen op het bord.
 -->
 
 ---
@@ -221,9 +221,9 @@ Minder dan 80% goed: de twee rijen samen op het bord verdubbelen.
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:38 tot 0:47). Alleen starten als controle 3 en 4 goed gingen. Op papier, rekenmachine mag.
-Ik loop eerst langs wie bij controle 4 antwoord B koos.
-Havo maakt van opdracht 3 a tot en met d; 3e is huiswerk.
+ZELFSTANDIG WERKEN (0:38 tot 0:47). Pas starten als controle 3 en 4 goed gingen. Ze werken op papier; een rekenmachine mag.
+Ik loop eerst langs de leerlingen die bij controle 4 antwoord B kozen.
+Havo maakt van opdracht 3 onderdeel a tot en met d; 3e is huiswerk.
 Huiswerk havo: opdracht 3e en 6a (ongeveer 20 minuten). Vwo: opdracht 3, 6a en 6b (ongeveer 30 minuten).
 -->
 
@@ -231,14 +231,14 @@ Huiswerk havo: opdracht 3e en 6a (ongeveer 20 minuten). Vwo: opdracht 3, 6a en 6
 
 # Laat zien wat je meeneemt
 
-1. Lineair zoeken in 500: 500 stappen, binair: 9. En bij 1000 en 2000?
-2. Selection sort: 4950 stappen bij n = 100. Ongeveer hoeveel bij 200? Waarom?
-3. K: 300 stappen bij n = 10, lineair. L: 20, kwadratisch. Wie wint bij n = 320?
+1. Lineair zoeken in 500 getallen: 500 stappen, binair zoeken: 9. En bij 1000 en bij 2000?
+2. Selection sort doet 4950 stappen bij n = 100. Ongeveer hoeveel bij 200? Waarom?
+3. K doet 300 stappen bij n = 10 en groeit lineair. L doet er 20 en groeit kwadratisch. Wie wint bij n = 320?
 
 <!--
 EXIT-TICKET (0:47 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1000 en 2000; 10 en 11. Ongeveer 19 800 (precies 19 900), kwadratisch: twee keer zoveel rondes en elke ronde twee keer zo lang. K: 9600 tegen 20 480.
-Ik sorteer op vraag 3: wie L kiest, kijkt nog naar het begin in plaats van naar de groei.
+Ik sorteer de briefjes op vraag 3: wie L kiest, kijkt nog naar het begin in plaats van naar de groei.
 -->
 
 ---
@@ -250,6 +250,6 @@ layout: end
 Volgende les: correctheid
 
 <!--
-AFSLUITING (0:49). Eerst de vraag van B1.6 afsluiten: "En bij een miljoen? Selection sort ruim 8 minuten, merge sort twee honderdste seconde." (opdracht 3)
-Vooruitblik op B1.8: we weten hoe snel een algoritme is. Maar geeft het ook altijd het goede antwoord, voor elke rij?
+AFSLUITING (0:49). Eerst de vraag van B1.6 beantwoorden: "En bij een miljoen? Selection sort ruim 8 minuten, merge sort twee honderdste seconde." (opdracht 3)
+Vooruitblik op B1.8: we weten nu hoe snel een algoritme is. Maar geeft het ook altijd het goede antwoord, bij elke rij?
 -->

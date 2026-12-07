@@ -97,7 +97,7 @@ Kies en leg uit met de regel erbij (laatste erin of eerste erin).
 | wachtrij op een lijst (`append` en `pop(0)`) | | | |
 | wachtrij als keten met kop en staart | | | |
 
-**b.** In de wachtrij staan 1000 klanten. Elke klant komt één keer aan de beurt: 1000 keer eruit. De wachtrij wordt daardoor steeds korter: de eerste keer eruit kost 1000 stappen (op een lijst), de tweede keer 999, en zo door.
+**b.** In de wachtrij staan 1000 klanten. Elke klant komt één keer aan de beurt: 1000 keer eruit. De wachtrij wordt daardoor steeds korter: de eerste keer eruit kost 1000 stappen (op een lijst), de tweede keer 999, enzovoort.
 
 1. Hoeveel stappen kost het in totaal op een lijst? Tip: 1 + 2 + … + 1000 is 1000 × 1001 / 2.
 2. Hoeveel stappen kost het in totaal als keten?

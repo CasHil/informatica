@@ -16,7 +16,7 @@
 
 Drie tekens zijn niet nieuw. In B4.3 lazen de leerlingen de regel voor een geheel getal in Python, `decinteger ::= nonzerodigit digit* | "0"+`: daar is `*` nul of meer keer, `+` één of meer keer en `|` "of". In een reguliere expressie betekenen ze hetzelfde. Ik haal ze op slide 7 en 9 op in plaats van ze opnieuw uit te leggen; nieuw zijn alleen `?`, de haakjes en de rechte haken. Eén verschil zeg ik erbij: in BNF staat een letterlijk teken tussen aanhalingstekens (`"0"+`), in een patroon niet (`0+`). Opdracht 4e sluit de cirkel: het getal van Python als patroon.
 
-B4.3 belooft dat wie op het exit-ticket de BNF van een lus niet kon schrijven, bij de start van deze les een korte uitleg krijgt. Dat staat hieronder bij Voorkennis activeren. De koppeling tussen patroon en grammatica komt in B4.5 (alleen vwo); hier noem ik haar in één zin op slide 5.
+B4.3 belooft dat wie op het exit-ticket de BNF van een lus niet kon schrijven, bij de start van deze les een korte uitleg krijgt. Dat staat hieronder bij Voorkennis activeren. De koppeling tussen patroon en grammatica komt in B4.5 (alleen vwo); hier noem ik die in één zin op slide 5.
 
 ## Leerdoelen
 
@@ -26,7 +26,7 @@ Aan het eind van deze les kan de leerling:
 2. een reguliere expressie schrijven voor een eenvoudig patroon (bijvoorbeeld een postcode van vier cijfers en twee hoofdletters) en die met `re.fullmatch` in Python testen;
 3. een eenvoudige reguliere expressie omzetten in een automaat, en bij een eenvoudige automaat de bijbehorende expressie kiezen.
 
-Waarom dit ertoe doet: een formulier dat een postcode afkeurt, een zoekopdracht met een jokerteken, een spamfilter: allemaal controleren een tekst met zo'n patroon. En een patroon is niets anders dan een automaat in een korte schrijfwijze, zodat je weet wat een patroon wel en niet kan.
+Waarom dit ertoe doet: een formulier dat een postcode afkeurt, een zoekopdracht met een jokerteken, een spamfilter: allemaal controleren ze een tekst met zo'n patroon. En een patroon is niets anders dan een automaat in een korte schrijfwijze, zodat je weet wat een patroon wel en niet kan.
 
 De doelen komen op slide 6, na het raadspel. Dat is een bewuste keuze: de leerlingen bedenken eerst zelf hoe je een heel rijtje woorden kort beschrijft. Daarna krijgt het een naam.
 
@@ -53,12 +53,12 @@ Loopt de les uit: sla de tweede ronde van het raadspel over (slide 4, "Volgend p
 
 ## Voorkennis activeren
 
-**Slide 2, 3 minuten.** Eén ophaalvraag uit B3.3 en B3.4: een automaat met drie toestanden staat getekend (het is de automaat van het patroon `a+b+`, maar dat zeg ik nog niet). Welk woord accepteert hij? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
+**Slide 2, 3 minuten.** Eén ophaalvraag uit B3.3 en B3.4: een automaat met drie toestanden staat getekend (het is de automaat van het patroon `a+b+`, maar dat zeg ik nog niet). Welk woord accepteert hij? Iedereen schrijft een letter op het wisbordje en steekt het bordje op mijn teken tegelijk omhoog.
 
 - Goed antwoord: B (aab). q0 naar q1 met a, q1 blijft met a, dan b naar q2.
 - Wie A (ba) of D (b) kiest, begint met een b: q0 heeft geen pijl voor b, de automaat zit vast, het woord is afgewezen.
 - Wie C (abab) kiest, ziet niet dat q2 geen pijl voor a heeft.
-- Vervolg: "Onthoud deze automaat. We komen er aan het eind van de les op terug." Hij is straks de vraag van moment 4.
+- Vervolg: "Onthoud deze automaat. We komen er aan het eind van de les op terug." Die is straks de vraag bij moment 4.
 - Belofte uit B4.3: lieten de briefjes van die les zien dat een deel van de klas de BNF van een lus niet kon schrijven, dan schrijf ik vóór de ophaalvraag het goede antwoord op het bord (`<lijst> ::= <cijfer> | <cijfer> "," <lijst>`, of korter `<cijfer> ("," <cijfer>)*`) en loop het in één minuut na. Die minuut haal ik uit ronde 2 van het raadspel.
 
 ## Uitleg in kleine stappen
@@ -87,12 +87,12 @@ Vragen die helpen: "Wat zeggen de woorden die niet passen?", "Wat verandert er a
 | --- | --- |
 | 1 | "a met een vraagteken: de a mag er zijn of niet. Nul of één keer. Past bij niets en bij a." |
 | 2 | "a met een ster: nul of meer keer, net als in B4.3. Past bij niets, a, aa, aaa. Het verschil met het vraagteken: er is geen grens aan hoe vaak." |
-| 3 | "a met een plus: één of meer keer, ook uit B4.3. Past niet bij niets, want er moet minstens één a zijn. Plus en ster verschillen alleen in dat minimum." |
-| 4 | "Haakjes maken van een stuk één eenheid. (ha) met een plus: de eenheid ha, één of meer keer. Dus ha, haha, hahaha. Zonder haakjes was ha+ een h met daarna een of meer a's: ha, haa, haaa. Dat is waarom haa net niet paste bij het tweede patroon." |
+| 3 | "a met een plus: één of meer keer, ook uit B4.3. Past niet bij niets, want er moet minstens één a zijn. Plus en ster verschillen alleen in het minimum." |
+| 4 | "Haakjes maken van een stuk één eenheid. (ha) met een plus: de eenheid ha, één of meer keer. Dus ha, haha, hahaha. Zonder haakjes is ha+ een h met daarna een of meer a's: ha, haa, haaa. Daarom paste haa net niet bij het tweede patroon." |
 
 **Slide 11, 3 minuten.** Eerst voorspellen, dan klikken.
 
-- "`import re` haalt de bibliotheek erbij, zoals `import random` in D1.21. `re.fullmatch` kijkt of de héle tekst bij het patroon past. Past hij, dan komt er iets terug; zo niet, dan komt er None terug, het niets dat jullie kennen van een functie zonder return (D1.11). `is not None` lees je als: er kwam wel iets terug. Mijn functie `past` maakt er zo True of False van."
+- "`import re` haalt de bibliotheek erbij, zoals `import random` in D1.21. `re.fullmatch` kijkt of de héle tekst bij het patroon past. Past de tekst, dan komt er iets terug; zo niet, dan komt er None terug, het niets dat jullie kennen van een functie zonder return (D1.11). `is not None` lees je als: er kwam wel iets terug. Mijn functie `past` maakt er zo True of False van."
 - Klik 1: "baa! past: een b, een a erbij, een uitroepteken. True."
 - Klik 2: "janee past niet. Het patroon is ja of nee, niet allebei. False. Dat komt door het woord *hele*: het hele woord moet passen."
 - Klik 3: "2025 is één of meer cijfers. True."
@@ -112,20 +112,20 @@ Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 Wat de foute antwoorden betekenen:
 
 - Moment 1, antwoord A (abb): de leerling denkt dat de c verplicht is. Het vraagteken hoort bij het patroon en slaat op de c: die mag ontbreken. Antwoord B of D: de leerling heeft de vraag omgedraaid gelezen (welk woord past).
-- Moment 2, antwoord B (77a): de leerling ziet twee cijfers; het patroon heeft één `[0-9]`, zonder plus. Antwoord C: de leerling mist het cijfer vooraan. Antwoord D: de leerling ziet niet dat d buiten a tot en met c valt.
+- Moment 2, antwoord B (77a): de leerling laat twee cijfers toe; het patroon heeft één `[0-9]`, zonder plus. Antwoord C: de leerling mist het cijfer vooraan. Antwoord D: de leerling ziet niet dat d buiten a tot en met c valt.
 - Moment 3, antwoord A: de leerling kijkt alleen naar het begin abc; `fullmatch` kijkt naar het hele woord. Antwoord C: de leerling verwacht een fout, maar een woord dat niet past is geen fout. Antwoord D: de leerling weet dat `fullmatch` `None` geeft maar vergeet `is not None`.
-- Moment 4, antwoord A (`a*b*`): bij dat patroon is q0 zelf een eindtoestand, in de tekening niet. Antwoord B (`(ab)+`): de leerling leest ab als eenheid; de automaat heeft lussen op a en b apart. Antwoord D (`a|b`): één teken.
-- Moment 5: `[A-z]` in plaats van `[A-Z]` (laat zien dat dat ook kleine letters toelaat), spatie vergeten (1234 AB past niet), of `[0-9]+` in plaats van drie keer `[0-9]` (12345 AB past dan wel).
+- Moment 4, antwoord A (`a*b*`): bij dat patroon is q0 zelf een eindtoestand, in de tekening niet. Antwoord B (`(ab)+`): de leerling leest ab als eenheid; de automaat heeft lussen op a en b apart. Antwoord D (`a|b`): de leerling denkt aan één teken.
+- Moment 5: `[A-z]` in plaats van `[A-Z]` (dat laat ook kleine letters toe), spatie vergeten (1234 AB past niet), of `[0-9]+` in plaats van drie keer `[0-9]` (12345 AB past dan wel).
 
 **Begeleide inoefening (slide 16, 5 minuten), werkblad opdracht 1.** Een Nederlandse postcode heeft vier cijfers, waarvan het eerste geen 0 is, dan een spatie die vaak wordt weggelaten, en twee hoofdletters. De lettercombinaties SA, SD en SS worden niet gebruikt. Onze versie is een vereenvoudiging: elke combinatie van twee hoofdletters mag.
 
 - Ik doe: het eerste cijfer. "Niet nul, dus één teken uit de rij 1 tot en met 9: `[1-9]`." Klik 1.
-- Wij doen (controle 5): de rest. Iedereen schrijft het volledige patroon op het wisbordje en laat het zien. Dan klik ik 2 en 3 en kijken we hoe iedereen er is gekomen.
+- Wij doen (controle 5): de rest. Iedereen schrijft het volledige patroon op het wisbordje en laat het zien. Dan klik ik 2 en 3 en kijken we hoe iedereen het heeft aangepakt.
 - Jij doet: opdracht 3b op de computer, in het zelfstandig werken: het patroon testen met de woorden uit de lijst.
 
 ## Zelfstandig werken
 
-**Slide 17, 10 minuten.** Alleen starten als moment 4 en 5 goed gingen. Anders eerst het postcodepatroon deel voor deel op het bord en de tijd inkorten tot 7 minuten.
+**Slide 17, 10 minuten.** Start alleen als moment 4 en 5 goed gingen. Anders loop ik eerst het postcodepatroon deel voor deel na op het bord en kort ik de tijd in tot 7 minuten.
 
 | Opdracht | Inhoud | Minuten havo | Minuten vwo |
 | --- | --- | --- | --- |
@@ -146,7 +146,7 @@ Opdracht 2 en 5 kunnen op papier; opdracht 3 en 4 hebben een computer met Python
 **Slide 18, 4 minuten.** Drie vragen op een briefje, naam erop, inleveren bij de deur:
 
 1. Schrijf een patroon dat past bij a, ab en abb, maar niet bij b of ba. (doel 2; antwoord: `ab*`; ook goed zijn `ab?b?` en `a|ab|abb`)
-2. Teken de automaat bij dat patroon. (doel 3; antwoord bij `ab*`: q0 met pijl a naar q1; q1 is eindtoestand en heeft een lus voor b; q0 is geen eindtoestand en heeft geen pijl voor b)
+2. Teken de automaat bij dat patroon. (doel 3; antwoord bij `ab*`: q0 heeft een pijl a naar q1; q1 is een eindtoestand met een lus voor b; q0 is geen eindtoestand en heeft geen pijl voor b)
 3. Wat snap je nog niet helemaal?
 
 Doel 1 is gecontroleerd bij moment 1 en 2. Na de les sorteer ik de briefjes op vraag 1. Wie `+` en `*` door elkaar haalt (`ab+`, `a*b*`), krijgt het briefje terug met de twee woorden erbij die het verschil laten zien (a en b). Vwo: B4.5 begint met een patroon en zijn automaat, daar haal ik het op.
@@ -156,7 +156,7 @@ Slide 19: elk patroon is een automaat. Vwo: in B4.5 komt de grammatica erbij, de
 ## Differentiatie havo/vwo
 
 - **Havo:** opdracht 2 en 3 in de les: patronen lezen, en in Python voorspellen en testen. Thuis patronen schrijven (4a tot en met 4c) en bij een patroon de automaat tekenen (5a), met de voorbeelden van slide 13 en 14 erbij.
-- **Vwo:** opdracht 3 en 4a tot en met 4c in de les. Thuis opdracht 2, 4d en 5; in 5b zoekt de leerling bij een automaat zelf het patroon `a(a|b)*b`. Opdracht 6 is extra en koppelt aan B3.5: een patroon is een automaat en een automaat kan niet tellen zonder grens, dus is er geen patroon voor a<sup>n</sup>b<sup>n</sup>.
+- **Vwo:** opdracht 3 en 4a tot en met 4c in de les. Thuis opdracht 2, 4d en 5; in 5b zoekt de leerling bij een automaat zelf het patroon `a(a|b)*b`. Opdracht 6 is extra en sluit aan op B3.5: een patroon is een automaat en een automaat kan niet tellen zonder grens, dus is er geen patroon voor a<sup>n</sup>b<sup>n</sup>.
 - **Sneller klaar (beide):** opdracht 4d (geldbedrag) en 4e (het getal van Python uit B4.3 als patroon).
 - **Meer steun nodig:** bij opdracht 2 per woord het patroon in woorden zeggen ("een a, dan nul of meer b's"), en de hulpkaart bovenaan het werkblad erbij.
 

@@ -49,7 +49,7 @@ const rijen = ns.map((n) => {
         </tr>
       </tbody>
     </table>
-    <p class="les-bijschrift" :class="{ 'is-aan': klik >= 4 }">Het totaal is bijna drie keer n². De 5n en de 20 tellen niet meer mee.</p>
+    <p class="les-bijschrift" :class="{ 'is-aan': klik >= 4 }">Het totaal is ongeveer drie keer n². De 5n en de 20 tellen niet meer mee.</p>
   </div>
 </template>
 

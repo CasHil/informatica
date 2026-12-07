@@ -40,7 +40,7 @@ Wie open kiest, stopt na de munten of vergeet de laatste duw. Vraag: "In welke t
 
 # Teken het hek zonder tabel
 
-Zo dat iemand die de tabel niet kent het snapt. Geen zinnen.
+Zorg dat iemand die de tabel niet kent het snapt. Schrijf geen zinnen.
 
 | Toestand | munt | duw |
 | --- | --- | --- |
@@ -77,7 +77,7 @@ clicks: 3
 ONTDEKKEN (0:07 tot 0:09). Eerst de tekeningen van de klas laten zien en vragen: "Wat hebben ze gemeen?" Daarna pas klikken.
 Klik 1: een cirkel per toestand. Klik 2: een pijl per vakje van de tabel, "van waar naar waar". Klik 3: het woord bij de pijl is de invoer.
 Zeg de namen: de cirkel is de toestand, de pijl is de overgang, het woord is het label. Lees één pijl voor: "Van dicht naar open, bij munt."
-Het woord lus komt pas op slide 7, waar de eerste lus getekend wordt.
+Het woord lus komt pas op slide 7, waar de eerste lus wordt getekend.
 -->
 
 ---
@@ -102,7 +102,7 @@ clicks: 1
 <!--
 ONTDEKKEN (0:09 tot 0:10). Zonder klik zie je het plaatje van de vorige slide. Vraag: "Is het hek aan het begin dicht of open? Wat zegt de tekening?" De tekening zegt het niet.
 Klik: de pijl van nergens. Dat is de begintoestand. Zonder die pijl weet een lezer niet waar hij zijn vinger moet neerzetten.
-Wie dit al in de eigen tekening had, laat dat zien.
+Wie dit al in de eigen tekening had, mag dat laten zien.
 -->
 
 ---
@@ -165,11 +165,11 @@ clicks: 4
 </div>
 
 <!--
-UITLEG stap 1 (0:11 tot 0:17). Voordoen van het tekenen, de kluis uit B3.1 (code A en dan B). Eén klik per denkstap:
+UITLEG stap 1 (0:11 tot 0:17). Ik doe het tekenen voor met de kluis uit B3.1 (code A gevolgd door B). Eén klik per denkstap:
 Klik 1: "Drie rijen in de tabel, dus drie cirkels. Ik zet de begintoestand erbij: de kluis begint in leeg."
 Klik 2: "Rij leeg. Bij A gaat hij naar half: een pijl van leeg naar half met A. Bij B blijft hij leeg: een pijl van leeg naar leeg. Zo'n pijl heet een lus."
 Klik 3: "Rij half. Bij A blijft hij half: een lus. Bij B gaat hij naar open: een pijl van half naar open."
-Klik 4: "Rij open. Bij A blijft hij open, bij B ook. Twee keer dezelfde bestemming: ik teken één lus en zet er A, B bij, gescheiden door een komma."
+Klik 4: "Rij open. Bij A blijft hij open, bij B ook. A en B hebben dezelfde bestemming: ik teken één lus en zet er A, B bij, gescheiden door een komma."
 Nieuw idee op deze slide: elk vakje van de tabel is één overgang; een pijl mag meer dan één overgang dragen. Wat nog niet komt: eindtoestanden (B3.3).
 -->
 
@@ -177,7 +177,7 @@ Nieuw idee op deze slide: elk vakje van de tabel is één overgang; een pijl mag
 clicks: 1
 ---
 
-# Tabel: half, bij A, half. Wat teken je?
+# Tabel: half geeft bij A weer half. Wat teken je?
 
 <Keuze :opties="['Een pijl van half naar open met A', 'Een pijl van leeg naar half met A', 'Een lus bij half met A', 'Niets, want er verandert niets']" :goed="2" />
 
@@ -185,7 +185,7 @@ clicks: 1
 CONTROLE 2 (0:17 tot 0:18). Doel 1. Wisbordjes, tegelijk omhoog.
 Antwoord C: een lus is een overgang van een toestand naar zichzelf.
 Wie D kiest, denkt dat "geen verandering" geen pijl nodig heeft. Terug naar slide 7, klik 2: ook B in leeg is een lus.
-Wie A of B kiest, draait van en naar om of pakt de verkeerde rij: wijs de rij en de kolom in de tabel aan.
+Wie A of B kiest, verwisselt van en naar of pakt de verkeerde rij: wijs de rij en de kolom in de tabel aan.
 Minder dan 80% goed: nog één vakje samen tekenen (open, bij A).
 -->
 
@@ -212,13 +212,13 @@ clicks: 4
   :hoogte="250" />
 
 <!--
-VOORDOEN, hardop denken (0:18 tot 0:22). Lezen, de andere kant op. Invoer B A A B, de kluis begint in leeg. Eén klik per symbool. Drie zinnen, steeds hetzelfde:
+VOORDOEN, hardop denken (0:18 tot 0:22). Nu lezen, de andere kant op. Invoer B A A B, de kluis begint in leeg. Eén klik per symbool. Drie zinnen, steeds hetzelfde:
 "Waar staat mijn vinger?" "Wat is het volgende symbool?" "Welke pijl uit deze cirkel heeft dat label?"
-Klik 1: "Mijn vinger staat op leeg, de begintoestand. Volgende symbool: B. Uit leeg heb ik een pijl met B, die gaat terug naar leeg."
+Klik 1: "Mijn vinger staat op leeg, de begintoestand. Volgende symbool: B. Uit leeg gaat een pijl met B; die gaat terug naar leeg."
 Klik 2: "Vinger op leeg. Volgende: A. De pijl met A gaat naar half."
 Klik 3: "Vinger op half. A. De lus met A: ik blijf op half."
-Klik 4: "Vinger op half. B. De pijl met B gaat naar open. Rij uit: ik ben in open."
-Benoem: je kijkt alleen naar de pijlen die uit je cirkel vertrekken. Vanaf klik 3 zegt de klas de toestand voor ik klik.
+Klik 4: "Vinger op half. B. De pijl met B gaat naar open. De invoer is op: ik ben in open."
+Zeg erbij: je kijkt alleen naar de pijlen die uit je cirkel vertrekken. Vanaf klik 3 zegt de klas de toestand voor ik klik.
 -->
 
 ---
@@ -246,8 +246,8 @@ clicks: 1
 
 <!--
 CONTROLE 3 (0:22 tot 0:24). Doel 2, met een nieuw plaatje. Weg: uit, zacht, uit (lang), zacht, fel. Antwoord: fel.
-Wie zacht kiest, mist de laatste kort. Wie uit kiest, leest "lang" bij zacht niet of blijft bij de lus hangen.
-Wie "geen pijl" kiest: elke toestand heeft hier een pijl voor kort en voor lang; wijs het aan.
+Wie zacht kiest, mist de laatste kort. Wie uit kiest, leest bij zacht het label "lang" verkeerd of blijft bij de lus hangen.
+Wie "geen pijl" kiest, ziet over het hoofd dat elke toestand hier een pijl heeft voor kort en voor lang; wijs dat aan.
 Minder dan 80% goed: nog één rij, nu met de vinger op het scherm.
 -->
 
@@ -273,9 +273,9 @@ clicks: 2
   :hoogte="250" />
 
 <!--
-ONTDEKKEN deel 2 (0:24 tot 0:27). Dezelfde kluis, maar iemand vergat een pijl te tekenen (half bij B). Eerst voorspellen: "Wat doet de machine?" Antwoorden noteren (open? blijft half? kapot?).
+ONTDEKKEN deel 2 (0:24 tot 0:27). Dezelfde kluis, maar iemand vergat een pijl te tekenen (die van half bij B). Eerst voorspellen: "Wat doet de machine?" Noteer de antwoorden (open? blijft half? kapot?).
 Klik 1: A, de kluis gaat naar half. Klik 2: B, geen pijl. De machine zit vast. Een echt apparaat doet dan iets onvoorspelbaars.
-Vraag: "Welke pijl moet erbij?" (half naar open met B.) "Hoe had je dit kunnen zien aan de tabel?" (een vakje is leeggebleven)
+Vraag: "Welke pijl moet erbij?" (half naar open met B.) "Hoe had je dit kunnen zien aan de tabel?" (er is een vakje leeg gebleven)
 -->
 
 ---
@@ -284,17 +284,17 @@ clicks: 1
 
 # Elke cirkel heeft per symbool precies één pijl
 
-3 toestanden en 2 symbolen: 6 overgangen.
+Drie toestanden en twee symbolen: zes overgangen.
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Twee pijlen voor hetzelfde symbool mag ook niet: dan weet de machine niet welke.
+Twee pijlen voor hetzelfde symbool mogen ook niet: dan weet de machine niet welke.
 
 </div>
 
 <!--
-UITLEG stap 2 (0:27 tot 0:28). Eén nieuw idee: compleet. Tel per cirkel de symbolen op de pijlen die eruit gaan. Dat moet de hele reeks symbolen zijn, elk één keer.
-Tellen: 3 toestanden keer 2 symbolen is 6 overgangen. Een pijl met "A, B" telt voor twee. Ik tel de kluis op slide 7 samen met de klas: 6.
+UITLEG stap 2 (0:27 tot 0:28). Eén nieuw idee: compleet. Tel per cirkel de symbolen op de pijlen die eruit gaan. Je moet alle symbolen tegenkomen, elk precies één keer.
+Tellen: drie toestanden keer twee symbolen is zes overgangen. Een pijl met "A, B" telt voor twee. Ik tel de kluis op slide 7 samen met de klas: zes.
 Klik: het tweede geval, dubbel. Het mag niet, want "wat doet de machine bij B?" moet één antwoord hebben. Dit geldt voor de automaten in deze lessen.
 -->
 
@@ -319,14 +319,14 @@ clicks: 1
   ]"
   :hoogte="185" />
 
-<Keuze :opties="['Niets', 'Gezond: twee pijlen voor genees', 'Gewond: pijl voor raak mist', 'Dood: pijl voor genees mist']" :goed="3" />
+<Keuze :opties="['Niets', 'Gezond: twee pijlen voor genees', 'Gewond: de pijl voor raak ontbreekt', 'Dood: de pijl voor genees ontbreekt']" :goed="3" />
 
 <!--
 CONTROLE 4 (0:28 tot 0:30). Doel 3. Tel per cirkel: gezond raak en genees, gewond raak en genees, dood alleen raak. Antwoord D.
-Wie B kiest, telt de pijlen bij gezond én de pijl genees van gewond naar gezond mee: laat alleen de pijlen zien die uit gezond vertrekken (raak en genees, elk één). Wie C kiest, mist dat gewond raak én genees heeft: tel per cirkel de pijlen die eruit gaan.
-Wie A kiest, vindt dat de spelfiguur "toch dood blijft": ook dan moet er een pijl zijn, anders kan de machine niets doen.
-Minder dan 80% goed: tel dood samen, dan gewond.
-Verder met het begeleid tekenen alleen als dit goed gaat.
+Wie B kiest, telt de pijl genees van gewond naar gezond bij gezond mee: wijs alleen de pijlen aan die uit gezond vertrekken (raak en genees, elk één). Wie C kiest, ziet niet dat gewond zowel raak als genees heeft: tel per cirkel de pijlen die eruit gaan.
+Wie A kiest, vindt dat de spelfiguur toch dood blijft. Ook dan moet er een pijl zijn, anders weet de machine niet wat hij moet doen.
+Minder dan 80% goed: tel samen de pijlen bij dood en daarna bij gewond.
+Ga alleen verder met het begeleid tekenen als dit goed gaat.
 -->
 
 ---
@@ -361,43 +361,43 @@ clicks: 1
 </div>
 
 <!--
-BEGELEIDE INOEFENING (0:30 tot 0:36). Werkblad opdracht 1. Alleen de tabel staat er. Klik pas om te controleren.
+BEGELEIDE INOEFENING (0:30 tot 0:36). Werkblad opdracht 1. Er staat alleen een tabel. Klik pas om te controleren.
 Ik doe: de drie cirkels en de begintoestand op het bord, plus de rij "uit" (kort naar zacht, lang een lus), met de zinnen van slide 7.
-Wij doen: de rij "zacht". Klas zegt de pijlen: kort naar fel, lang naar uit.
-Jij doet: de rij "fel" alleen, daarna de hele tekening afmaken. Klas 2 minuten alleen. Daarna controleren met de klik.
+Wij doen: de rij "zacht". De klas zegt de pijlen: kort naar fel, lang naar uit.
+Jij doet: de rij "fel" zelf, daarna maak je de hele tekening af. De klas werkt twee minuten alleen. Daarna controleren met de klik.
 Let op: bij fel zijn kort en lang allebei "naar uit": één pijl met "kort, lang". Wie twee pijlen tekent, heeft het ook goed.
-Op het werkblad staat een controle: tel de overgangen (3 toestanden, 2 symbolen: 6).
+Op het werkblad staat een controle: tel de overgangen (drie toestanden, twee symbolen: zes).
 -->
 
 ---
 
-# Nu jij: werk alleen verder op het werkblad
+# Nu jij: werk zelfstandig verder op het werkblad
 
 - Havo: opdracht 2 en 3
 - Vwo: opdracht 3 en 4
-- Vond je opdracht 1 lastig? Maak hem af
+- Vond je opdracht 1 lastig? Maak die eerst af
 
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:47). Alleen starten als controle 3 en 4 goed gingen. Zo niet, eerst de lamp klassikaal afmaken.
+ZELFSTANDIG WERKEN (0:36 tot 0:47). Pas beginnen als controle 3 en 4 goed gingen. Zo niet, eerst de lamp klassikaal afmaken.
 Ik loop rond en begin bij de leerlingen die bij de wisbordjes twijfelden. Geen computer nodig.
-Opdracht 2 is voor vwo huiswerk. Klaar? Opdracht 5, 6.
+Opdracht 2 is voor vwo huiswerk. Klaar? Opdracht 5 en 6.
 -->
 
 ---
 
 # Laat zien wat je meeneemt
 
-1. Teken: een lamp met knop en tik. Knop wisselt tussen uit en aan, tik doet niets. Begin uit.
-2. Hoeveel overgangen heeft een automaat met 4 toestanden en 3 symbolen?
+1. Teken een lamp met een knop en een tik. De knop wisselt tussen uit en aan, een tik doet niets. De lamp begint uit.
+2. Hoeveel overgangen heeft een automaat met vier toestanden en drie symbolen?
 3. Hoe weet je waar een automaat begint?
 
 <!--
-EXIT-TICKET (0:47 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
-Antwoorden: 1 twee cirkels uit (begin) en aan, pijlen knop heen en terug, lus tik bij beide (doel 1). Zie het figuur in antwoorden.md.
-2 Twaalf (4 keer 3). Ik zie wie "een pijl per toestand" antwoordt (doel 3). 3 De pijl van nergens naar de begintoestand (doel 2: lezen begint bij de begintoestand).
-Ik sorteer de briefjes na de les op vraag 1 en bepaal daarmee hoeveel tekenen ik herhaal in B3.3.
+EXIT-TICKET (0:47 tot 0:50). Op een briefje met je naam; inleveren bij de deur.
+Antwoorden: 1 twee cirkels, uit (begin) en aan; pijlen met knop heen en terug; bij beide een lus met tik (doel 1). Zie de figuur in antwoorden.md.
+2 Twaalf (4 keer 3). Ik let op wie "een pijl per toestand" antwoordt (doel 3). 3 De pijl van nergens naar de begintoestand (doel 2: lezen begint bij de begintoestand).
+Ik sorteer de briefjes na de les op vraag 1 en bepaal daarmee hoeveel van het tekenen ik herhaal in B3.3.
 -->
 
 ---

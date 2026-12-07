@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 ## Opdracht 1: de kluis
 
-Een kluis gaat open met de code A en dan B. Hij begint in `leeg`. Zo reageert hij:
+Een kluis gaat open met de code A gevolgd door B. Hij begint in `leeg`. Zo reageert hij:
 
 | Toestand | A | B |
 | --- | --- | --- |
@@ -57,7 +57,7 @@ De lamp begint uit.
 
 **b.** Lang, kort, kort, lang. Welke toestand? ..................
 
-**c.** Op kort drukken geeft soms zacht, soms fel en soms uit. Hoe kan dat, terwijl de invoer hetzelfde is?
+**c.** Kort drukken geeft soms zacht, soms fel en soms uit. Hoe kan dat, terwijl de invoer hetzelfde is?
 
 ..................................................................................
 
@@ -67,7 +67,7 @@ De lamp begint uit.
 
 ## Opdracht 3: het rolluik
 
-Een rolluik staat boven, midden of onder. De knop **op** zet het één stand omhoog. De knop **neer** zet het één stand omlaag. Bovenaan blijft het bij **op** staan, onderaan blijft het bij **neer** staan.
+Een rolluik staat boven, midden of onder. De knop **op** zet het één stand omhoog. De knop **neer** zet het één stand omlaag. Bovenaan blijft het bij **op** staan en onderaan blijft het bij **neer** staan.
 
 **a.** Vul de tabel in.
 
@@ -83,7 +83,7 @@ Een rolluik staat boven, midden of onder. De knop **op** zet het één stand omh
 
 ## Opdracht 4: kluis met een langere code (vwo)
 
-Een nieuwe kluis gaat open na de code A, A, B (direct na elkaar, in die volgorde). Daarna blijft hij open. Hij begint in `leeg`. Je hebt vier toestanden nodig: `leeg`, `A`, `AA` en `open`. In `A` is de laatste invoer een A en dat is alles wat telt; in `AA` waren de laatste twee invoeren allebei A.
+Een nieuwe kluis gaat open na de code A, A, B (direct na elkaar, in die volgorde). Daarna blijft hij open. Hij begint in `leeg`. Je hebt vier toestanden nodig: `leeg`, `A`, `AA` en `open`. In `A` is de laatste invoer een A en meer telt niet; in `AA` waren de laatste twee invoeren allebei een A.
 
 **a.** Vul de tabel in.
 
@@ -104,7 +104,7 @@ Een nieuwe kluis gaat open na de code A, A, B (direct na elkaar, in die volgorde
 
 ## Opdracht 5: wat onthoudt een toestand?
 
-Het draaihek van de metro heeft twee toestanden: dicht en open. Sam zegt: "Dat kan niet kloppen, het hek moet toch tellen hoeveel munten erin zijn gegooid?" Wat zou jij antwoorden? Schrijf twee zinnen.
+Het draaihek van de metro heeft twee toestanden: dicht en open. Sam zegt: "Dat kan niet kloppen. Het hek moet toch tellen hoeveel munten erin zijn gegooid?" Wat zou jij antwoorden? Schrijf twee zinnen.
 
 ..................................................................................
 

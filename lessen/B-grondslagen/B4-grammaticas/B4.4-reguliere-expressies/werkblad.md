@@ -7,16 +7,16 @@ Hulpkaart. Een patroon past bij een woord als het **hele** woord eraan voldoet.
 | teken | betekenis | voorbeeld |
 | --- | --- | --- |
 | letter | die letter, één keer | `ab` past bij ab |
-| `?` | 0 of 1 keer het ervoor | `ab?` past bij a en ab |
-| `*` | 0 of meer keer het ervoor | `ab*` past bij a, ab, abb |
-| `+` | 1 of meer keer het ervoor | `ab+` past bij ab, abb |
+| `?` | 0 of 1 keer wat ervoor staat | `ab?` past bij a en ab |
+| `*` | 0 of meer keer wat ervoor staat | `ab*` past bij a, ab, abb |
+| `+` | 1 of meer keer wat ervoor staat | `ab+` past bij ab, abb |
 | `( )` | een groep als één eenheid | `(ab)+` past bij ab, abab |
 | `\|` | of | `ja\|nee` past bij ja en bij nee |
 | `[ ]` | één teken uit de rij | `[0-9]` is één cijfer, `[a-c]` is a, b of c |
 
 ## Opdracht 1: samen (een postcode)
 
-Een Nederlandse postcode heeft vier cijfers en twee hoofdletters, zoals `1234 AB`. De spatie mag ook ontbreken (`1234AB`). Het eerste cijfer is geen 0. In het echt worden de lettercombinaties SA, SD en SS niet gebruikt. Wij maken het eenvoudig: elke combinatie van twee hoofdletters mag.
+Een Nederlandse postcode heeft vier cijfers en twee hoofdletters, zoals `1234 AB`. De spatie mag ook ontbreken (`1234AB`). Het eerste cijfer is geen 0. In het echt worden de lettercombinaties SA, SD en SS niet gebruikt. Wij houden het eenvoudig: elke combinatie van twee hoofdletters mag.
 
 **a.** Het eerste cijfer doen we samen: `[1-9]`.
 
@@ -52,7 +52,7 @@ def past(patroon, tekst):
     return re.fullmatch(patroon, tekst) is not None
 ```
 
-**a.** Voorspel eerst, draai dan. Gebruik `print(past("ab*", "abbb"))` en zo verder.
+**a.** Voorspel eerst, draai dan. Gebruik voor elke regel een print, zoals `print(past("ab*", "abbb"))`.
 
 | patroon | woord | mijn voorspelling | uitkomst |
 | --- | --- | --- | --- |
@@ -74,7 +74,7 @@ def past(patroon, tekst):
 | `12345 AB` | | |
 | `1234 ab` | | |
 
-Verzin zelf nog twee woorden die je patroon wel of niet moet pakken. Klopt het?
+Verzin zelf nog twee woorden die bij je patroon moeten passen, en twee die er niet bij mogen passen. Klopt het?
 
 ## Opdracht 4: patronen schrijven
 
@@ -94,7 +94,7 @@ Schrijf een patroon bij elke beschrijving. Test het met `past`.
 
 **a.** Teken de automaat bij `ab*` en bij `(ab)+`. Geef de eindtoestanden een dubbele cirkel. Een pijl die je niet tekent, betekent: afgewezen.
 
-**b.** Welk patroon hoort bij deze automaat? Het zijn woorden die ergens mee beginnen en ergens mee eindigen.
+**b.** Welk patroon hoort bij deze automaat? De woorden beginnen met een vaste letter en eindigen op een vaste letter.
 
 ![Automaat met q0, q1 en q2: een a, dan a of b, eindigend op b](afb/begint-a-eindigt-b.svg)
 
@@ -102,6 +102,6 @@ Patroon: ..............................  Tip: begin met de pijl van q0 naar q1.
 
 ## Opdracht 6: extra (vwo, na B3.5)
 
-**a.** Probeer een patroon te schrijven voor a<sup>n</sup>b<sup>n</sup>: evenveel b's als a's, eerst alle a's en dan alle b's (ab, aabb, aaabbb). Welk patroon komt het dichtst bij? Welk woord past er dan toch bij wat er niet bij hoort?
+**a.** Probeer een patroon te schrijven voor a<sup>n</sup>b<sup>n</sup>: evenveel b's als a's, eerst alle a's en dan alle b's (ab, aabb, aaabbb). Welk patroon komt het dichtst bij? Welk woord past er dan toch bij, terwijl het niet bij a<sup>n</sup>b<sup>n</sup> hoort?
 
 **b.** Leg uit waarom het nooit lukt. Gebruik wat je weet van B3.5 en van de les: een patroon is een automaat.

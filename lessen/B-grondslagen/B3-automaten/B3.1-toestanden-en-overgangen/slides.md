@@ -15,7 +15,7 @@ Toestanden en overgangen
 <!--
 Les B3.1. Vorige les in dit domein: B2 (datastructuren). Volgende les: B3.2 Eindige automaten tekenen en lezen.
 Klaarleggen: wisbordjes en stiften, werkblad B3.1 (één per leerling), exit-tickets.
-Voorlees-rijtjes voor de ontdekking staan in de notities van slide 3 en 4.
+De rijtjes om voor te lezen staan in de notities van slide 3 en 4.
 -->
 
 ---
@@ -35,7 +35,7 @@ x = x * 2
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophaalvraag uit D1.2: variabelen en `x = x + 1`.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
-Wie 5 kiest, laat de laatste regel weg. Wie 7 kiest, telt 2 erbij in plaats van keer 2.
+Wie 5 kiest, laat de laatste regel weg. Wie 7 kiest, telt er 2 bij op in plaats van keer 2 te doen.
 Ik zeg erbij: "Na elke regel is x iets anders. Het programma onthoudt iets, en elke regel verandert dat." Ik zeg het woord toestand nog niet.
 -->
 
@@ -57,20 +57,20 @@ Het hek begint dicht. Schrijf op wat je wilt.
 <Keuze :opties="['open', 'dicht']" :goed="0" />
 
 <!--
-ONTDEKKEN (0:03 tot 0:07). Ronde 1. Het draaihek in de metro: munt erin opent het, een duw sluit het weer.
-Eerst de vier regels laten lezen. Dan lees ik de rij langzaam voor, één woord per twee seconden, niet herhalen, niet op het bord:
+ONTDEKKEN (0:03 tot 0:07). Ronde 1. Het draaihek in de metro: een munt erin opent het, een duw sluit het weer.
+Eerst de vier regels laten lezen. Dan lees ik de rij langzaam voor, één woord per twee seconden. Ik herhaal niets en schrijf niets op het bord:
 munt, duw, duw, munt, munt, duw, munt, munt, munt (negen invoeren). Antwoord: open.
 Leerlingen mogen opschrijven wat ze willen. Ik loop rond en kijk wat ze opschrijven: de hele rij? een tel? een pijltje?
-Iedereen steekt tegelijk op, dan klik ik. Ik zeg nog niets over wat ze moesten onthouden.
+Iedereen houdt tegelijk zijn bordje omhoog, dan klik ik. Ik zeg nog niets over wat ze moesten onthouden.
 -->
 
 ---
 clicks: 1
 ---
 
-# Nu mag je één woord op je bordje hebben
+# Nu mag er maar één woord op je bordje staan
 
-Je veegt het weg en schrijft een nieuw woord als het verandert.
+Verandert het? Veeg het weg en schrijf een nieuw woord.
 
 | Het hek is | Dan komt er | Daarna is het |
 | --- | --- | --- |
@@ -85,7 +85,7 @@ Je veegt het weg en schrijft een nieuw woord als het verandert.
 ONTDEKKEN (0:07 tot 0:10). Ronde 2, langer en met één woord geheugen.
 Het hek begint weer dicht. Ik lees voor: munt, munt, duw, munt, duw, duw, munt, duw, munt, munt, munt, duw (twaalf invoeren). Antwoord: dicht.
 De meeste leerlingen merken dat het kan: één woord is genoeg. Daarna vraag ik: "Wie had in ronde 1 meer opgeschreven dan nodig was? Wat had je echt nodig?"
-Ik zeg het nog niet voor ze: de klas zegt "alleen of het open of dicht is".
+Ik zeg het niet voor: de klas komt zelf met "alleen of het open of dicht is".
 -->
 
 ---
@@ -109,7 +109,7 @@ clicks: 12
 ONTDEKKEN (0:10 tot 0:12). Het woord krijgt een naam: de toestand. Het hek onthoudt alleen zijn toestand.
 Eén klik per invoer van ronde 2. De gele cirkel is de toestand van nu; de strook onderaan is de invoer (bekend uit D1.3: wat er binnenkomt).
 Ik doe de eerste vier klikken langzaam, de rest de klas laten zeggen: "open, open, dicht ..."
-Zeg bij de laatste klik: "Dicht. Dat had jullie bordje ook." Het plaatje leren tekenen is de volgende les; nu is het alleen een lampje voor de toestand.
+Zeg bij de laatste klik: "Dicht. Dat stond ook op jullie bordje." Het plaatje leren tekenen doen we volgende les; nu is het alleen een lampje voor de toestand.
 -->
 
 ---
@@ -144,13 +144,13 @@ clicks: 1
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Eén vakje is één <Marker>overgang</Marker>: dicht en munt geeft open.
+Eén vakje is één <Marker>overgang</Marker>: bij dicht en munt volgt open.
 
 </div>
 
 <!--
 UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: de overgang. Ik lees het vakje voor: "Rij dicht, kolom munt: open."
-Dezelfde vier regels als op slide 3, nu in een tabel. Wijs de kolommen aan: de invoer. Wijs de rijen aan: de toestand.
+Dezelfde vier regels als op slide 3, nu in een tabel. Wijs de kolommen aan: dat is de invoer. Wijs de rijen aan: dat is de toestand.
 Klik 1: de zin met het woord overgang. Laat daarna een leerling een tweede vakje voorlezen (rij open, kolom duw).
 Wat nog niet komt: een plaatje met pijlen (volgende les).
 -->
@@ -159,13 +159,13 @@ Wat nog niet komt: een plaatje met pijlen (volgende les).
 clicks: 1
 ---
 
-# Welke is een invoer, geen toestand?
+# Welk woord is een invoer en geen toestand?
 
 <Keuze :opties="['dicht', 'open', 'duw', 'geen van drie']" :goed="2" />
 
 <!--
 CONTROLE 1 (0:16 tot 0:17). Doel 1: toestand en invoer uit elkaar houden.
-Wie A of B kiest, noemt iets wat het hek onthoudt: dat is een toestand. Terug naar slide 7: kolommen zijn invoer, rijen zijn toestand.
+Wie A of B kiest, noemt iets wat het hek onthoudt, en dat is een toestand. Terug naar slide 7: kolommen zijn invoer, rijen zijn toestand.
 Wie D kiest, heeft de woorden niet gekoppeld aan de tabel: wijs de kolomkop aan.
 Minder dan 80% goed: nog een voorbeeld, de lift (toestanden: verdieping 0, 1, 2; invoer: knop omhoog, knop omlaag).
 -->
@@ -184,7 +184,7 @@ Kort drukken: de volgende stand. Lang drukken: uit.
 
 <!--
 UITLEG stap 2 (0:17 tot 0:18). Een tweede machine, met drie toestanden en twee soorten invoer. De lamp begint uit.
-Vraag: "Wat doet kort drukken bij uit? En bij zacht?" Dezelfde invoer, een andere uitkomst, want de toestand verschilt. Zeg dat nu alvast, ik kom erop terug op de volgende slide.
+Vraag: "Wat doet kort drukken bij uit? En bij zacht?" Dezelfde invoer, een andere uitkomst, want de toestand verschilt. Zeg dat nu alvast; ik kom er op de volgende slide op terug.
 -->
 
 ---
@@ -216,7 +216,7 @@ Klik 1: "Ik ben uit. Er komt kort. Tabel: rij uit, kolom kort: zacht."
 Klik 2: "Ik ben zacht. Er komt weer kort. Rij zacht, kolom kort: fel. Dezelfde invoer als net, maar nu fel, want ik was ergens anders."
 Klik 3: "Ik ben fel. Er komt lang. Rij fel, kolom lang: uit. Ik ben alles kwijt, en dat is prima: de lamp weet niet meer hoe ver hij was."
 Klik 4 en 5: de klas zegt de toestand voor ik klik.
-Het plaatje is dezelfde tabel in een andere vorm. Tekenen en lezen is de volgende les; hier alleen kijken welke cirkel brandt.
+Het plaatje is dezelfde tabel in een andere vorm. Tekenen en lezen doen we volgende les; hier kijken we alleen welke cirkel brandt.
 -->
 
 ---
@@ -266,9 +266,9 @@ clicks: 2
 </div>
 
 <!--
-BEGELEIDE INOEFENING (0:24 tot 0:28). Werkblad opdracht 1. Een kluis met de code A en dan B. Begin: leeg.
-Alleen de tabel is zichtbaar bij het binnenkomen. Ik doe: A A B op het bord, met de vinger op de tabel, drie zinnen zoals bij de lamp.
-Wij doen: B A A. De klas zegt per invoer de toestand, ik schrijf. Klikken onthult mijn antwoord.
+BEGELEIDE INOEFENING (0:24 tot 0:28). Werkblad opdracht 1. Een kluis die opengaat met een A gevolgd door een B. Begin: leeg.
+Als de klas binnenkomt, is alleen de tabel zichtbaar. Ik doe: A A B op het bord, met de vinger op de tabel, drie zinnen zoals bij de lamp.
+Wij doen: B A A. De klas zegt per invoer de toestand, ik schrijf. Met elke klik verschijnt mijn antwoord.
 Vraag erbij: "Wat gebeurt er met B als je in leeg staat?" De toestand blijft leeg: de kluis wacht op een A.
 Daarna naar slide 13: jij doet.
 -->
@@ -288,16 +288,16 @@ clicks: 1
 <Keuze :opties="['leeg', 'half', 'kapot', 'open']" :goed="3" />
 
 <!--
-CONTROLE 3 (0:28 tot 0:30). Doel 2, nu zonder hulp van mij. Werkblad opdracht 1c is dezelfde rij: eerst zelf uitrekenen, dan bordje.
+CONTROLE 3 (0:28 tot 0:30). Doel 2, nu zonder hulp van mij. Werkblad opdracht 1c is dezelfde rij: eerst zelf uitrekenen, dan het bordje.
 Weg: leeg, leeg, half, half, open, open. Antwoord: open.
 Wie half kiest, stopt na de derde invoer of laat de B in half niets doen. Wie leeg kiest, zet bij elke B terug naar leeg. Wie kapot kiest: elke toestand heeft voor elke invoer een uitkomst.
-Minder dan 80% goed: werkblad opdracht 1b nog een keer klassikaal, nu met hun woorden, en dan pas verder.
-Alleen verder naar de volgende slide als dit goed gaat.
+Minder dan 80% goed: opdracht 1b van het werkblad nog een keer klassikaal doen, nu met hun woorden, en dan pas verder.
+Ga alleen verder als dit goed gaat.
 -->
 
 ---
 
-# Zelfde toestand, zelfde toekomst
+# Dezelfde toestand, dezelfde toekomst
 
 <Automaat
   bedien
@@ -317,10 +317,10 @@ Alleen verder naar de volgende slide als dit goed gaat.
 
 <!--
 UITLEG stap 3 (0:30 tot 0:34). Eén nieuw idee: de toestand is het hele geheugen. Bedien dit in het venster dat de klas ziet (de knoppen werken niet met klikken).
-Opdracht aan de klas: "Maak twee heel verschillende rijen die allebei in half eindigen." Voorbeelden: B B A A en A (allebei half), of B A en A A A (allebei half).
-Voer ze achter elkaar in (Opnieuw ertussen). Vraag: "Wat gebeurt er als daarna een B komt?" Beide keren: open.
+Opdracht aan de klas: "Maak twee heel verschillende rijen die allebei in half eindigen." Voorbeelden: B B A A en A, of B A en A A A (alle vier eindigen ze in half).
+Voer ze achter elkaar in, met Opnieuw ertussen. Vraag: "Wat gebeurt er als daarna een B komt?" Beide keren: open.
 Zeg: "De kluis weet niet meer hoe je in half kwam. Dat hoeft ook niet: alles wat telt voor wat er nu komt, zit in de toestand."
-Wat nog niet komt: een vraag waar je wel meer moet onthouden dan een kleine toestand kan (vwo, B3.5).
+Wat nog niet komt: een vraag waarvoor je meer moet onthouden dan in een kleine toestand past (vwo, B3.5).
 -->
 
 ---
@@ -334,14 +334,14 @@ clicks: 1
 <!--
 CONTROLE 4 (0:34 tot 0:36). Doel 3: uitleggen wat een toestand onthoudt.
 Rij 1 is B B A A, rij 2 is A. Beide in half, dus beide krijgen open na een B.
-Wie B, C of D kiest, denkt dat de geschiedenis nog meetelt: terug naar de demo en dezelfde twee rijen nog eens invoeren, nu met B erachter.
+Wie B, C of D kiest, denkt dat de geschiedenis nog meetelt: ga terug naar de demo en voer dezelfde twee rijen nog eens in, nu met een B erachter.
 Vraag door aan een leerling met A: "Waarom maakt het niet uit hoe de kluis in half kwam?"
-Minder dan 80% goed: kort herhalen en het exit-ticket vraag 3 extra bekijken.
+Minder dan 80% goed: kort herhalen en bij het exit-ticket extra letten op vraag 3.
 -->
 
 ---
 
-# Nu jij: werk alleen verder op het werkblad
+# Nu jij: werk zelfstandig verder op het werkblad
 
 - Havo: opdracht 2, 3 en 5
 - Vwo: opdracht 3 en 4
@@ -350,7 +350,7 @@ Minder dan 80% goed: kort herhalen en het exit-ticket vraag 3 extra bekijken.
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 3 en 4 goed gingen. Zo niet, eerst opdracht 1b klassikaal.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Pas beginnen als controle 3 en 4 goed gingen. Zo niet, eerst opdracht 1b klassikaal.
 Ik loop rond en begin bij de leerlingen die bij de wisbordjes twijfelden.
 Geen computer nodig. Opdracht 2 en 5 zijn voor vwo huiswerk. Klaar? Opdracht 6.
 -->
@@ -360,11 +360,11 @@ Geen computer nodig. Opdracht 2 en 5 zijn voor vwo huiswerk. Klaar? Opdracht 6.
 # Laat zien wat je meeneemt
 
 1. Een garagedeur heeft één knop. Elke druk wisselt tussen open en dicht. Noem de toestanden en de invoer.
-2. Rolluik: op is een stand omhoog, neer een stand omlaag, aan de rand blijft het staan. Start midden: op, op, neer, neer, neer. Waar staat het?
-3. Moet het rolluik onthouden hoe vaak je op op drukte? Leg uit.
+2. Een rolluik: op zet het één stand omhoog, neer één stand omlaag, aan de rand blijft het staan. Het begint in het midden: op, op, neer, neer, neer. Waar staat het nu?
+3. Moet het rolluik onthouden hoe vaak je op "op" hebt gedrukt? Leg uit.
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:46 tot 0:50). Op een briefje met je naam; inleveren bij de deur.
 Antwoorden: 1 toestanden open en dicht, invoer: drukken op de knop (doel 1). 2 onder: midden, boven, boven, midden, onder, onder (doel 2).
 3 Nee, alleen de stand (boven, midden of onder) telt: de toestand is het hele geheugen (doel 3).
 Ik sorteer de briefjes na de les op vraag 3 en begin B3.2 met een voorbeeld van een goed antwoord.
@@ -379,5 +379,5 @@ layout: end
 Volgende les: automaten tekenen en lezen
 
 <!--
-AFSLUITING (0:49). Vooruitblik op B3.2. Het plaatje met de gele cirkel op slide 5 en 10 kunnen jullie dan zelf tekenen en lezen.
+AFSLUITING (0:49). Vooruitblik op B3.2. Het plaatje met de gele cirkel op slide 5 en 10 leren jullie dan zelf tekenen en lezen.
 -->

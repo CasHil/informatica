@@ -50,7 +50,7 @@ def samenvoegen(links, rechts):
     return uitkomst
 ```
 
-De eerste lus stopt zodra één rij op is. In de andere rij staan dan nog getallen. Zonder de twee lussen onderaan ontbreken die in de uitkomst: `samenvoegen([1, 4, 6], [2, 3, 9])` geeft dan `[1, 2, 3, 4, 6]`, de 9 is weg. Van de twee lussen onderaan doet er altijd hoogstens één iets.
+De eerste lus stopt zodra één rij op is. In de andere rij staan dan nog getallen. Zonder de twee lussen onderaan ontbreken die getallen in de uitkomst: `samenvoegen([1, 4, 6], [2, 3, 9])` geeft dan `[1, 2, 3, 4, 6]`, de 9 is weg. Van de twee lussen onderaan doet er altijd hoogstens één iets.
 
 Ook goed: `i += 1` in plaats van `i = i + 1`.
 

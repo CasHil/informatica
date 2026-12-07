@@ -166,13 +166,13 @@ Minder dan 80% goed: nog één voorbeeld op het bord (laag = 5, hoog = 8) voor i
 clicks: 1
 ---
 
-# Op midden staat 20, je zoekt 35. Wat verandert?
+# Op midden staat 20 en je zoekt 35. Wat verandert?
 
 <Keuze :opties="['laag = midden', 'laag = midden + 1', 'hoog = midden − 1', 'hoog = midden']" :goed="1" />
 
 <!--
 CONTROLE 3 (0:23 tot 0:25). 20 is te klein, dus de linkerhelft en midden zelf vallen af.
-Wie A kiest, snapt de richting maar vergeet dat midden al bekeken is: laat zien dat de lus dan kan blijven hangen.
+Wie A kiest, snapt de richting, maar vergeet dat midden al bekeken is: laat zien dat de lus dan kan blijven hangen.
 Wie C of D kiest, draait de richting om: terug naar de rij met wijzers.
 -->
 
@@ -223,7 +223,7 @@ Hoeveel vergelijkingen had je nodig? Schrijf het getal op je wisbordje.
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:34). Ronde 1 vul ik op het bord in, de klas zegt voor. Ronde 2 in tweetallen, ronde 3 alleen.
 Na ronde 3 op het wisbordje: laag, hoog en midden van die ronde (4, 6, 5). Daarna klikken: het aantal vergelijkingen (3).
-Wie 4 schrijft, zoekt door na de vondst. Wie 2 schrijft, telt de ronde waarin je het vindt niet mee.
+Wie 4 schrijft, zoekt door na de vondst. Wie 2 schrijft, telt de ronde waarin hij het vindt niet mee.
 Minder dan 80% goed: opdracht 1b samen doen.
 -->
 
@@ -249,7 +249,7 @@ clicks: 1
 <Keuze :opties="['1', '2', 'Twee keer zoveel', 'De helft erbij']" :goed="0" />
 
 <!--
-CONTROLE 5 (0:36 tot 0:37). Eén extra halvering maakt de dubbele lijst weer even lang als de oude.
+CONTROLE 5 (0:36 tot 0:37). Eén extra halvering brengt de dubbele lijst terug naar de oude lengte.
 Wie C kiest, denkt nog lineair: terug naar de balken, vergelijk 1000 en 1 miljoen.
 Wie B kiest, ziet dat het weinig is, maar koppelt verdubbelen nog niet aan één extra halvering.
 -->
@@ -280,7 +280,7 @@ Opdracht 4c is huiswerk (computer nodig). Klaar? Opdracht 6.
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
-Antwoord vraag 2: 7 (100, 50, 25, 12, 6, 3, 1). Ik sorteer de briefjes na de les op vraag 2: dat bepaalt de start van B1.4.
+Antwoord op vraag 2: 7 (100, 50, 25, 12, 6, 3, 1). Ik sorteer de briefjes na de les op vraag 2: dat bepaalt de start van B1.4.
 -->
 
 ---

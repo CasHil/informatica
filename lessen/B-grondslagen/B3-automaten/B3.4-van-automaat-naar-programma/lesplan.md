@@ -15,7 +15,7 @@
 **Aansluiting op B3.1 tot en met B3.3.** Uit die lessen komt: een cirkel per toestand, een pijl per overgang met het symbool erbij, de pijl van nergens naar de begintoestand, een lus, en de dubbele cirkel (de "ring") voor een eindtoestand. Een woord is geaccepteerd als je na het laatste symbool in een eindtoestand staat, anders is het afgewezen (B3.3). Twee dingen zijn in deze les anders dan daar, en ik zeg ze allebei hardop:
 
 - **Namen van toestanden.** In B3.1 tot en met B3.3 heet een toestand naar wat hij onthoudt (even en oneven, start, b en bb). Hier heten ze q0, q1, q2. De reden zeg ik bij slide 2: de namen worden straks sleutels in een dictionary, en een toestand die "a" of "b" heet, verwar je daar met het symbool a of b. Bij de automaat voor een even aantal a's (slide 13, opdracht 1) zeg ik erbij: q0 is de toestand die in B3.3 even heette, q1 heette oneven.
-- **Een ontbrekende pijl.** In B3.2 is een tekening compleet als elke toestand voor elk symbool precies één pijl heeft; ontbreekt er een, dan zit de automaat vast. Alle automaten van B3.3 zijn compleet, zo nodig met een toestand fout waar je nooit meer uit komt. Vanaf slide 11 spreek ik af: een pijl mag ontbreken, en vastzitten betekent afgewezen. Dat is een korte schrijfwijze voor een pijl naar zo'n toestand fout. Tot slide 11 zijn alle automaten in deze les compleet.
+- **Een ontbrekende pijl.** In B3.2 is een tekening compleet als elke toestand voor elk symbool precies één pijl heeft; ontbreekt er een, dan zit de automaat vast. Alle automaten van B3.3 zijn compleet, zo nodig met een toestand fout waar je nooit meer uit komt. Vanaf slide 11 spreek ik af: een pijl mag ontbreken, en vastzitten betekent afgewezen. Dat is een korte schrijfwijze voor een pijl naar een toestand fout. Tot slide 11 zijn alle automaten in deze les compleet.
 
 ## Leerdoelen
 
@@ -58,7 +58,7 @@ Loopt de les uit: sla de tweede en derde klik van slide 5 over (de leerlingen ze
 - Wie D kiest, denkt dat de automaat vast zit: hier heeft elke toestand voor a en b een pijl.
 - Vervolgvraag: "Is aab dan geaccepteerd?" Ja, q2 is een eindtoestand. Zeg erbij dat deze automaat woorden accepteert die op ab eindigen; die automaat gebruiken we de hele les.
 - Ik zeg bij deze slide waarom de toestanden nu q0, q1 en q2 heten (zie de aansluiting hierboven) en vraag: "Welke naam zou je q1 geven naar wat hij onthoudt, zoals in de vorige les?" Bijvoorbeeld: a gezien.
-- Uit B3.3: bleek uit de briefjes van die les dat het kiezen van eindtoestanden (vraag 3, de lamp) nog niet goed ging, dan vraag ik hier ook: "Waarom heeft q2 de dubbele cirkel en q1 niet?".
+- Uit B3.3: bleek uit de briefjes van die les dat het kiezen van eindtoestanden (vraag 3, de lamp) nog niet goed ging? Dan vraag ik hier ook: "Waarom heeft q2 de dubbele cirkel en q1 niet?".
 
 ## Uitleg in kleine stappen
 

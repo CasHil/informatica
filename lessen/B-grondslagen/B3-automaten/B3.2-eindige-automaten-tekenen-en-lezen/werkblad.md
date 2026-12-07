@@ -14,7 +14,7 @@ De lamp begint uit.
 | zacht | fel | uit |
 | fel | uit | uit |
 
-**a.** Teken de automaat in het vak hieronder. Begin met de cirkels en de beginpijl. Ik doe de rij uit, wij doen zacht, jij doet fel.
+**a.** Teken de automaat in het vak hieronder. Begin met de cirkels en de beginpijl. Ik doe de rij uit voor, wij doen zacht samen, en jij doet fel zelf.
 
 &nbsp;
 
@@ -68,7 +68,7 @@ Wat ontbreekt? ..................................................
 
 **b.** Tekening B. Tel opnieuw per cirkel. Wat is er mis? ..................................................
 
-**c.** Hoeveel overgangen moet een compleet diagram met 3 toestanden en 2 symbolen hebben? ........ Hoeveel zie je in A? ........ En in B? ........
+**c.** Hoeveel overgangen moet een compleet diagram met drie toestanden en twee symbolen hebben? ........ Hoeveel zie je in A? ........ En in B? ........
 
 ## Opdracht 4: de koffieautomaat ontwerpen (vwo)
 
@@ -93,7 +93,7 @@ Een koffieautomaat neemt munten van 10 of 20 cent. Bij 30 cent of meer is hij **
 
 ## Opdracht 5: tellen
 
-**a.** Een automaat heeft 5 toestanden en de symbolen a, b en c. Hoeveel overgangen moet hij hebben? ..................
+**a.** Een automaat heeft vijf toestanden en de symbolen a, b en c. Hoeveel overgangen moet hij hebben? ..................
 
 **b.** Een pijl heeft het label "a, c". Hoeveel overgangen dekt die ene pijl? ..................
 
@@ -103,4 +103,4 @@ Een koffieautomaat neemt munten van 10 of 20 cent. Bij 30 cent of meer is hij **
 
 ## Opdracht 6: bedenk er zelf een (extra, huiswerk)
 
-Kies een apparaat (een deurslot, een verwarming, een spelletje) met drie toestanden en twee soorten invoer. Maak de tabel en teken de automaat. Laat iemand thuis een rij van vier invoeren volgen en kijk of jullie bij dezelfde toestand eindigen.
+Kies een apparaat (een deurslot, een verwarming, een spelletje) met drie toestanden en twee soorten invoer. Maak de tabel en teken de automaat. Laat iemand thuis een rij van vier invoeren volgen en kijk of jullie in dezelfde toestand eindigen.

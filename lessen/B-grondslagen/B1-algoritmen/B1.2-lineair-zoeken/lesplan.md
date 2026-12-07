@@ -10,7 +10,7 @@
 | **Gemaakt door** | gebouwd: Claude Opus 5.5; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | B1.1 Wat is een algoritme? |
 | **Volgende les** | B1.3 Binair zoeken |
-| **Voorkennis** | de drie eisen van een algoritme, invoer en uitvoer (B1.1); lijsten, index en `len()` (D1.13); `for i in range(len(lijst))` als je de index nodig hebt (D1.14); functies met parameters en `return` (D1.10, D1.11), en dat `return` de functie beëindigt (vwo in D1.11, opdracht 4; een `return` midden in een lus zag alleen wie D1.17 opdracht 7 maakte, dus voor de meeste havoleerlingen is dat nieuw in deze les); spoortabel en sporen (D1.7, D2.1); gewoon geval, randgeval en ongeldig (D2.3) |
+| **Voorkennis** | de drie eisen van een algoritme, invoer en uitvoer (B1.1); lijsten, index en `len()` (D1.13); `for i in range(len(lijst))` als je de index nodig hebt (D1.14); functies met parameters en `return` (D1.10, D1.11), en dat `return` de functie beëindigt (vwo in D1.11, opdracht 4; een `return` midden in een lus zag alleen wie D1.17 opdracht 7 maakte, dus voor de meeste havo-leerlingen is dat nieuw in deze les); spoortabel en sporen (D1.7, D2.1); gewoon geval, randgeval en ongeldig (D2.3) |
 
 ## Leerdoelen
 
@@ -20,7 +20,7 @@ Aan het eind van deze les kan de leerling:
 2. tellen hoeveel vergelijkingen lineair zoeken doet voor een gegeven doel, en het beste en het ergste geval noemen voor een lijst van n elementen;
 3. voorspellen hoe het ergste geval groeit als de lijst langer wordt: twee keer zo lang is twee keer zoveel vergelijkingen.
 
-Waarom dit ertoe doet: zoeken is het meest gebruikte wat een computer doet. Lineair zoeken is het eenvoudigste zoekalgoritme en het werkt altijd, ook als de lijst door elkaar staat. Door vergelijkingen te tellen meet je voor het eerst hoeveel werk een algoritme doet. Dat getal heb je volgende les nodig, als binair zoeken het veel beter blijkt te doen.
+Waarom dit ertoe doet: zoeken is wat een computer het vaakst doet. Lineair zoeken is het eenvoudigste zoekalgoritme en het werkt altijd, ook als de lijst door elkaar staat. Door vergelijkingen te tellen meet je voor het eerst hoeveel werk een algoritme doet. Dat getal heb je volgende les nodig, als binair zoeken het veel beter blijkt te doen.
 
 De doelen komen op slide 5, na het kaartspel. De leerlingen merken eerst zelf dat bij een rij door elkaar geen slimme truc helpt, en dat je voor "zit er niet in" alle kaarten om moet draaien.
 
@@ -55,10 +55,10 @@ Loopt de les uit: eerst vervalt ronde 3 van het kaartspel (scheelt 1 minuut). Da
 - Goed antwoord: C (nee, zonder 7 gaat het mis). Een algoritme moet voor elke invoer werken, ook voor een rij zonder 7. Dan zijn de kaarten op en staat er niet wat je doet: er komt geen uitvoer.
 - Wie A kiest, test alleen het gewone geval: er ligt een 7. Vraag: "En als er geen 7 ligt?" Dat is het randgeval uit D2.3.
 - Wie B kiest, vindt omdraaien vaag. Het is precies genoeg: één kaart, de volgende.
-- Wie D kiest, ziet dat het plan alleen de 7 zoekt. Dat is waar, maar geen fout: de invoer is hier de rij kaarten. Een plan voor elk doel maken we straks.
+- Wie D kiest, ziet dat het plan alleen de 7 zoekt. Dat klopt, maar het is geen fout: de invoer is hier de rij kaarten. Een plan voor elk doel maken we straks.
 - Vervolgvraag, mondeling: "Hoe maak je het af?" Een leerling zegt: "Zijn de kaarten op, dan zeg je: hij zit er niet in." Dat zinnetje gebruik ik straks bij de -1.
 
-Lag het exit-ticket van B1.1 op vraag 1 slecht, dan neem ik voor deze vervolgvraag een minuut extra en laat ik de drie eisen nog één keer opnoemen. Die minuut gaat van het kaartspel af (ronde 3 vervalt).
+Ging vraag 1 van het exit-ticket van B1.1 slecht, dan neem ik voor deze vervolgvraag een minuut extra en laat ik de drie eisen nog één keer opnoemen. Die minuut gaat van het kaartspel af (ronde 3 vervalt).
 
 ## Uitleg in kleine stappen
 
@@ -72,7 +72,7 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 3 | 12 | Het aantal vergelijkingen hangt af van de plek: beste geval 1, ergste geval n | Geen gemiddeld geval (vwo, opdracht 5) |
 | 4 | 13 | Het ergste geval groeit even hard als de lijst: twee keer zo lang, twee keer zoveel | Geen formule, geen vergelijking met andere algoritmen (B1.3) |
 
-Bewust niet in deze les: gebruikmaken van een lijst die op volgorde staat. Lineair zoeken kijkt nooit naar de volgorde, ook niet als die er is. Dat is precies de vraag van de vooruitblik en van B1.3. Ook niet: de ingebouwde `in` en `index()` van Python; wie die kent, mag ze noemen ("die doen intern hetzelfde").
+Bewust niet in deze les: profiteren van een lijst die op volgorde staat. Lineair zoeken kijkt nooit naar de volgorde, ook niet als die er is. Dat is precies de vraag van de vooruitblik en van B1.3. Ook niet: de ingebouwde `in` en `index()` van Python; wie die kent, mag ze noemen ("die doen intern hetzelfde").
 
 **Ontdekken (slide 3 en 4, 9 minuten).** Ik bedien de kaarten in het venster dat de klas ziet.
 
@@ -167,7 +167,7 @@ Wat de leerling in acht minuten doet. Havo: opdracht 2 (5 minuten) en 3a en 3b (
 
 Huiswerk havo: opdracht 3c en wat niet af is, ongeveer 20 minuten. Huiswerk vwo: opdracht 3c en 5, ongeveer 25 minuten.
 
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel verwacht: de plek tellen in plaats van de vergelijkingen (één te weinig), en bij opdracht 4 de `return` in de lus laten staan. Mijn vraag: "Wanneer stopt de functie?"
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik vaak verwacht: leerlingen tellen de plek in plaats van de vergelijkingen (één te weinig) en laten bij opdracht 4 de `return` in de lus staan. Mijn vraag: "Wanneer stopt de functie?"
 
 ## Afsluiting (exit-ticket)
 

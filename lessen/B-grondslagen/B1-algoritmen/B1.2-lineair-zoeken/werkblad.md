@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-**Lineair zoeken:** begin op plek 0. Kijk steeds of het element op die plek het doel is. Zo ja: stop, de uitvoer is de plek. Zo nee: ga naar de volgende plek. Zijn de plekken op, dan is de uitvoer -1: het doel zit er niet in.
+**Lineair zoeken:** begin op plek 0. Kijk steeds of het element op die plek het doel is. Zo ja: stop. De uitvoer is de plek. Zo nee: ga naar de volgende plek. Zijn de plekken op, dan is de uitvoer -1: het doel zit er niet in.
 
 Elke keer dat je een element met het doel vergelijkt, is **één vergelijking**. De plek is hetzelfde als de index.
 

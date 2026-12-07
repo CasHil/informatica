@@ -18,10 +18,10 @@ export const regels: Regel[] = [
   { titel: 'Aantal letters', uitleg: 'Het vakje is het aantal letters van de naam.', vakje: n => n.length % 10 },
   {
     titel: 'Eerste letter',
-    uitleg: 'Plek van de eerste letter in het alfabet, het laatste cijfer.',
+    uitleg: 'Plek van de eerste letter in het alfabet; neem het laatste cijfer.',
     vakje: n => (n.toLowerCase().charCodeAt(0) - 96) % 10,
   },
-  { titel: 'Som van de lettercodes', uitleg: 'Alle lettercodes opgeteld, het laatste cijfer.', vakje: n => som(n) % 10 },
+  { titel: 'Som van de lettercodes', uitleg: 'Alle lettercodes opgeteld; neem het laatste cijfer.', vakje: n => som(n) % 10 },
 ]
 
 /** Per vakje de namen die erin komen, in volgorde van de lijst. */

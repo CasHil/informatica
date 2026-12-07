@@ -26,7 +26,7 @@ De kostentabel staat bij **n = 10 000** en volgt dezelfde telregels:
 - Toevoegen als de plek niet uitmaakt: lijst 1 (`append`), keten 2 (voorin: nieuwe knoop en de kop), dictionary 1.
 - Voorin invoegen: lijst 10 001 (10 000 opschuiven en 1 neerzetten), keten 2, dictionary kan niet.
 
-Zoeken in een dictionary kost 1 stap in de tabel. Dat is het gewone geval, niet het ergste: als heel veel sleutels in de tabel van de dictionary botsen, kost het meer, in het uiterste geval n. Hoe dat zit, is B2.6 (alleen vwo; slide 12 daar zegt wanneer de 1 niet klopt). Havo neemt de 1 aan, zoals in D1.16. De afspraak in deze les: de tabel geeft het ergste geval voor de lijst en de keten, en het gewone geval voor de dictionary. Ik zeg dat hardop bij slide 3.
+Zoeken in een dictionary kost 1 stap in de tabel. Dat is het gewone geval, niet het ergste: als heel veel sleutels in de tabel van de dictionary botsen, kost het meer, in het uiterste geval n. Hoe dat zit, komt in B2.6 aan bod (alleen vwo; slide 12 daar zegt wanneer de 1 niet klopt). Havo neemt de 1 aan, zoals in D1.16. De afspraak in deze les: de tabel geeft het ergste geval voor de lijst en de keten, en het gewone geval voor de dictionary. Ik zeg dat hardop bij slide 3.
 
 De tabel is een model: we doen alsof er steeds 10 000 elementen zijn, ook als een klus er duizend toevoegt. Dat houdt de sommen eenvoudig en verandert geen enkele winnaar.
 
@@ -38,7 +38,7 @@ Woorden in deze les: **bewerking** (iets wat je met de gegevens doet: zoeken, op
 
 Aan het eind van deze les kan de leerling:
 
-1. met een kostentabel het aantal stappen van een mix van bewerkingen uitrekenen voor een lijst, een keten en een dictionary, en zeggen welke structuur het minste stappen nodig heeft;
+1. met een kostentabel het aantal stappen van een mix van bewerkingen uitrekenen voor een lijst, een keten en een dictionary, en zeggen welke structuur de minste stappen nodig heeft;
 2. bij een beschreven situatie de vorm van de gegevens benoemen (volgorde, naam met waarde, stapel, wachtrij, hiërarchie, netwerk) en daarbij een structuur kiezen;
 3. een keuze onderbouwen met de bewerking die het vaakst voorkomt, en uitleggen waarom bij een kleine n de elegantste structuur genoeg is.
 
@@ -52,7 +52,7 @@ De doelen komen op slide 8, na de duels. Dat is een bewuste keuze: de klas ziet 
 | --- | --- | --- | --- | --- |
 | 0:00 | Voorkennis activeren | 2 | Ophaalvraag over zoeken en een index, wisbordjes | Schrijft een letter, steekt het bordje op |
 | 0:03 | Voorkennis: de kostentabel | 3 | Klikt rij voor rij, de klas voorspelt | Schrijft per rij de drie getallen op het wisbordje |
-| 0:07 | Ontdekken: drie duels | 4, 5, 6 | Laat drie klussen zien, de klas voorspelt de winnaar | Steekt de hand op bij de structuur die volgens haar wint |
+| 0:07 | Ontdekken: drie duels | 4, 5, 6 | Laat drie klussen zien, de klas voorspelt de winnaar | Steekt de hand op bij de structuur die volgens de leerling wint |
 | 0:14 | Naam geven | 7 | Zegt het in één zin | Luistert |
 | 0:15 | Leerdoelen | 8 | Benoemt de drie doelen en het waarom | Luistert |
 | 0:16 | Uitleg stap 1 en controle 1 | 9, 10 | Zes vormen, de klas noemt de structuur | Voorspelt, schrijft, steekt op |
@@ -68,7 +68,7 @@ Loopt de les uit: laat duel 2 vallen (slide 5); kort het zelfstandig werken in t
 
 ## Voorkennis activeren
 
-**Slide 2, 3 minuten.** Eén ophaalvraag: een lijst met 10 000 namen. Wat kost zoeken op naam (hoogstens) en wat kost `namen[500]`? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
+**Slide 2, 3 minuten.** Eén ophaalvraag: een lijst met 10 000 namen. Wat kost zoeken op naam (hoogstens) en wat kost `namen[500]`? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk het bordje omhoog.
 
 - Goed antwoord: B (10 000 en 1).
 - Wie A kiest, draait de twee om.
@@ -85,7 +85,7 @@ Loopt de les uit: laat duel 2 vallen (slide 5); kort het zelfstandig werken in t
 | Toevoegen, plek maakt niet uit | 1 | 2 | 1 |
 | Voorin invoegen | 10 001 | 2 | kan niet |
 
-"Kan niet" betekent: de structuur heeft die bewerking niet. Een dictionary heeft geen index en geen voorkant: je zoekt er op sleutel. Dat is geen traag antwoord maar geen antwoord, en die structuur valt dus af.
+"Kan niet" betekent: de structuur heeft die bewerking niet. Een dictionary heeft geen index en geen voorkant: je zoekt op sleutel. Dat is geen traag antwoord maar geen antwoord, en die structuur valt dus af.
 
 Wat ik erbij zeg: de 10 001 en de 2 zijn de 1001 en de 2 van B2.1, nu bij 10 000. Wie 10 000 schrijft bij voorin invoegen, vergeet het neerzetten; dat reken ik goed, het gaat om de grootte. En de 1 van de dictionary is het gewone geval (vwo ziet in B2.6 wanneer het meer is).
 
@@ -102,12 +102,12 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 
 **Ontdekken: drie duels (slide 4 tot en met 6, 7 minuten).**
 
-1. Ik lees de klus voor. De klas steekt de hand op bij de structuur waarvan zij denkt dat die het minste stappen nodig heeft. Ik tel de handen en schrijf ze op het bord.
+1. Ik lees de klus voor. De klas steekt de hand op bij de structuur waarvan ze denkt dat die de minste stappen nodig heeft. Ik tel de handen en schrijf ze op het bord.
 2. Ik klik: de totalen en de winnaar verschijnen. Per duel stel ik de vraag: "Welke bewerking beslist hier?"
 3. Duel 1 is het telefoonboek (1000 keer zoeken, 10 keer toevoegen): dictionary, 1010 stappen, tegen 10 000 010 voor de lijst en 10 000 020 voor de keten. Duel 2 is een afspeellijst (5000 keer een nummer opvragen op index, 10 keer toevoegen): lijst, 5010, tegen 50 000 020 voor de keten; de dictionary kan het niet. Duel 3 is "laatst geopend", een overzicht met het nieuwste bestand voorin (10 000 keer voorin invoegen): keten, 20 000, tegen 100 010 000 voor de lijst.
 4. Na duel 3 vraag ik: "Welke structuur is nu de beste?" De klas zegt zelf dat het afhangt van wat je doet. Dat is de ontdekking. Slide 7 zegt het in één zin.
 
-Een kanttekening die een goede leerling zelf maakt: zet het nieuwste dan achteraan in de lijst, met `append`, en lees de lijst van achter naar voor. Dat klopt, en zo doet een programmeur het ook: dezelfde gegevens, een andere afspraak over waar "voorin" is, en de dure bewerking is weg. Het duel gaat over de bewerking "voorin invoegen" zoals B2.1 die telde. Ik geef de leerling gelijk en zeg dat dit precies het soort keuze is waar de les over gaat.
+Een kanttekening die een goede leerling zelf maakt: zet het nieuwste dan achteraan in de lijst, met `append`, en lees de lijst van achteren naar voren. Dat klopt, en zo doet een programmeur het ook: dezelfde gegevens, een andere afspraak over waar "voorin" is, en de dure bewerking is weg. Het duel gaat over de bewerking "voorin invoegen" zoals B2.1 die telde. Ik geef de leerling gelijk en zeg dat dit precies het soort keuze is waar de les over gaat.
 
 ## Voordoen (hardop denken)
 
@@ -121,7 +121,7 @@ Een kanttekening die een goede leerling zelf maakt: zet het nieuwste dan achtera
 | --- | --- |
 | 1 | "Welke bewerking is dit, en hoe vaak? Voorin invoegen, 1000 keer. Wat kost één keer? Bij de lijst schuift alles één vakje op en dan zet ik de nieuwe neer: 10 001 stappen. Keer 1000 is 10 001 000. Bij de keten een nieuwe knoop en de kop aanpassen: 2 stappen, keer 1000 is 2000. Een dictionary heeft geen voorkant: die kan dit niet en valt af." |
 | 2 | "Welke bewerking, hoe vaak? Opvragen op index, 200 keer. Wat kost één keer? De lijst springt er direct heen: 1 stap, dus 200. De keten loopt van de kop langs de knopen, hoogstens 10 000: 200 keer 10 000 is 2 000 000." |
-| 3 | "Keer het aantal heb ik gedaan, nu optellen. Lijst: 10 001 000 plus 200 is 10 001 200. Keten: 2000 plus 2 000 000 is 2 002 000." |
+| 3 | "Het vermenigvuldigen met het aantal heb ik gedaan, nu optellen. Lijst: 10 001 000 plus 200 is 10 001 200. Keten: 2000 plus 2 000 000 is 2 002 000." |
 | 4 | "Wie heeft het minste? De keten. Maar kijk: dat is maar vijf keer zo weinig, niet duizend keer. Elke structuur wint één bewerking en verliest de andere. Zou ik 2000 keer opvragen in plaats van 200, dan kost de keten 20 002 000 en wint de lijst." |
 
 Ik benoem expliciet: tellen wint van gokken, want de uitkomst kantelt als de mix verandert. Controle 2 volgt direct met een nieuwe mix.
@@ -148,8 +148,8 @@ Wat de foute antwoorden betekenen:
 
 **Begeleide inoefening (slide 15, 6 minuten), werkblad opdracht 1.** Drie gevallen met dezelfde werkwijze: de vorm, de bewerking die het vaakst voorkomt, de structuur.
 
-- Ik doe (webwinkel): "Wat is de vorm? Een productnummer met een product erbij: een naam met een waarde. Wat doe ik het vaakst? Zoeken op nummer, 20 000 keer. Dictionary: 1 stap per keer, dus 20 000 stappen. Met een lijst waren het 200 miljoen."
-- Wij doen (telefoon, nieuwste venster bovenop, terug sluit het bovenste): de klas zegt voor, ik schrijf op. Vorm: laatste erop, eerste eraf. Bewerking: erop en eraf aan dezelfde kant. Structuur: stapel. Vraag erbij: "Hoe bouwde je die in B2.2?" Op een lijst met `append` en `pop()`, allebei 1 stap.
+- Ik doe (webwinkel): "Wat is de vorm? Een productnummer met een product erbij: een naam met een waarde. Wat doe ik het vaakst? Zoeken op nummer, 20 000 keer. Dictionary: 1 stap per keer, dus 20 000 stappen. Met een lijst zouden het er 200 miljoen zijn."
+- Wij doen (telefoon, nieuwste venster bovenop, de terugknop sluit het bovenste): de klas zegt voor, ik schrijf op. Vorm: laatste erop, eerste eraf. Bewerking: erop en eraf aan dezelfde kant. Structuur: stapel. Vraag erbij: "Hoe bouwde je die in B2.2?" Op een lijst met `append` en `pop()`, allebei 1 stap.
 - Jij doet (toernooi met 8 teams): alleen. Op het wisbordje de structuur en één woord waarom. Dat is controle 4.
 
 ## Zelfstandig werken
@@ -209,6 +209,6 @@ Na de les sorteer ik de briefjes op vraag 1. Wie het fout heeft, maakt opdracht 
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python voor opdracht 4c, als huiswerk.
-- Slide 3, 4, 5, 6, 9 en 11 hangen aan het kliknummer: ze tonen bij terug klikken en springen hetzelfde beeld. Bedien ze in het venster dat de klas ziet.
+- Slide 3, 4, 5, 6, 9 en 11 hangen aan het kliknummer: ze tonen bij teruggaan of overslaan van klikken hetzelfde beeld. Bedien ze in het venster dat de klas ziet.
 - Python 3.11 of nieuwer; er staan geen foutmeldingen in deze les.
 - De kostentabel is een model in stappen bij n = 10 000, met de telregels van B2.1; het zijn geen seconden. Het is het ergste geval voor de lijst en de keten en het gewone geval voor de dictionary. Echte tijd hangt af van de computer en van de Python-versie.

@@ -31,7 +31,7 @@ Uitvoer: **6**. Aantal vergelijkingen: **7**.
 
 **c.** Zoek 30: alle tien plekken geven "nee". Uitvoer: **-1**. Aantal vergelijkingen: **10**.
 
-Veelgemaakte fouten: het aantal vergelijkingen gelijk aan de plek (3 en 6): de plekken beginnen bij 0. Bij c: 9 vergelijkingen (plek 9 vergeten), of geen -1 maar "niets".
+Veelgemaakte fouten: het aantal vergelijkingen gelijkstellen aan de plek (3 en 6): de plekken beginnen bij 0. Bij c: 9 vergelijkingen (plek 9 vergeten), of geen -1 maar "niets".
 
 ## Opdracht 2
 
@@ -91,7 +91,7 @@ Python vergelijkt tekst teken voor teken, en `"yara"` met een kleine y is niet g
 
 Bij de lege lijst levert `range(0)` niets: de lus begint niet en de functie geeft meteen -1, na nul vergelijkingen.
 
-Veelgemaakte fout bij het overtypen: `return -1` één stap te ver ingesprongen, in de lus. Dan geeft de functie al na plek 0 op: `lineair_zoeken(getallen, 62)` geeft -1.
+Veelgemaakte fout bij het overtypen: `return -1` een niveau te ver ingesprongen, in de lus. Dan geeft de functie al na plek 0 -1 terug: `lineair_zoeken(getallen, 62)` geeft -1.
 
 ## Opdracht 4
 
@@ -131,7 +131,7 @@ plek = zoek_leerling(leerlingen, "Noor")
 print(leerlingen[plek]["cijfer"])
 ```
 
-Uitvoer: `5.0`. `zoek_leerling(leerlingen, "Daan")` geeft 2 en `zoek_leerling(leerlingen, "Yara")` geeft -1. Let op: met een naam die er niet in zit, geeft `leerlingen[-1]` geen fout maar de laatste leerling. Wie dat ziet, verdient een compliment: controleer eerst of de plek niet -1 is.
+Uitvoer: `5.0`. `zoek_leerling(leerlingen, "Daan")` geeft 2 en `zoek_leerling(leerlingen, "Yara")` geeft -1. Let op: met een naam die er niet in zit, geeft `leerlingen[-1]` geen fout maar de laatste leerling. Wie dat ziet, verdient een compliment. Controleer dus eerst of de plek niet -1 is.
 
 ## Exit-ticket
 

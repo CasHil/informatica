@@ -20,7 +20,7 @@ Aan het eind van deze les kan de leerling:
 2. sorteren door selectie met de hand uitvoeren op een rij van hoogstens acht getallen en na elke ronde de rij opschrijven;
 3. in de Python-code van sorteren door selectie aanwijzen welke regels de kleinste zoeken en welke regels wisselen.
 
-Waarom dit ertoe doet: vorige les bleek binair zoeken enorm snel, maar alleen als iemand de lijst eerst op volgorde zet. Je contacten, de bestanden op je computer en de producten in een webwinkel worden voortdurend gesorteerd. Vandaag ontdek je zelf een manier om dat te doen, en wanneer het de moeite waard is.
+Waarom dit ertoe doet: in de vorige les bleek binair zoeken enorm snel, maar alleen als iemand de lijst eerst op volgorde zet. Je contacten, de bestanden op je computer en de producten in een webwinkel worden voortdurend gesorteerd. Vandaag ontdek je zelf een manier om dat te doen, en wanneer het de moeite waard is.
 
 De doelen komen op slide 5, na het kaartjesspel. De leerlingen vinden eerst zelf hoe je met zo weinig mogelijk wissels sorteert, daarna krijgt de aanpak een naam.
 
@@ -47,7 +47,7 @@ De tijden per fase: 3 + 9 + 1 + 6 + 4 + 5 + 4 + 2 + 3 + 2 + 7 + 4 = 50 minuten.
 
 Loopt de les uit: eerst vervalt het nabespreken van de tweede aanpak bij het kaartjesspel (ik laat één tweetal vertellen in plaats van twee, scheelt 1 minuut). Dan klik ik ronde 2 tot en met 5 op slide 6 sneller door: de klas zegt alleen de kleinste (scheelt 2 minuten). Is dat niet genoeg, dan kort ik het zelfstandig werken in tot 5 minuten: havo maakt opdracht 5 thuis, vwo opdracht 6. Controle 3, 5 en het exit-ticket sla ik nooit over.
 
-**Wat er uit B1.3 kan liggen.** B1.3 belooft: bij veel foute antwoorden op vraag 2 van het exit-ticket (100 getallen, hoeveel vergelijkingen hoogstens? Antwoord 7) begin ik deze les met één extra halveeropgave. Dan doe ik vóór slide 2 op het bord: "Een gesorteerde lijst heeft 60 getallen. Hoeveel vergelijkingen hoogstens?" Ik halveer met de klas: 60, 30, 15, 7, 3, 1. Zes getallen, dus zes vergelijkingen. "Ook de laatste, als er nog één over is, moet je bekijken." Dat kost 2 minuten. Die haal ik uit het zelfstandig werken (5 minuten in plaats van 7): havo maakt opdracht 5 thuis, vwo opdracht 6. In een gewone les gebeurt dit niet.
+**Wat er uit B1.3 kan blijven liggen.** B1.3 belooft: bij veel foute antwoorden op vraag 2 van het exit-ticket (100 getallen, hoeveel vergelijkingen hoogstens? Antwoord 7) begin ik deze les met één extra halveeropgave. Dan doe ik vóór slide 2 op het bord: "Een gesorteerde lijst heeft 60 getallen. Hoeveel vergelijkingen hoogstens?" Ik halveer met de klas: 60, 30, 15, 7, 3, 1. Zes getallen, dus zes vergelijkingen. "Ook de laatste, als er nog één over is, moet je bekijken." Dat kost 2 minuten. Die tijd haal ik uit het zelfstandig werken (5 minuten in plaats van 7): havo maakt opdracht 5 thuis, vwo opdracht 6. In een gewone les gebeurt dit niet.
 
 ## Voorkennis activeren
 
@@ -68,7 +68,7 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 2 | 10, 11 | De code: een functie die de plek van de kleinste vanaf een startplek geeft, en een functie die per ronde wisselt met een hulpvakje | Geen `a, b = b, a`, geen lus in een lus in één functie, geen `sort()` |
 | 3 | 13 | Sorteren kost meer dan één keer lineair zoeken; het loont als je vaak zoekt | Geen formule voor het aantal vergelijkingen; alleen ronde 1 wordt geteld |
 
-Bewust niet in deze les: andere manieren om te sorteren. Leerlingen die bij het kaartjesspel een andere aanpak vinden (kaarten naar links laten schuiven tot ze goed liggen, of steeds twee buren ruilen), krijg ik te horen; ik zeg dan: "Mooi, die bewaren we. Volgende les vergelijken we twee manieren." Wat ik daar niet beloof: dat hun aanpak in B1.5 terugkomt; dat hangt af van welke manier B1.5 kiest. Ook niet: de ingebouwde `sorted()` en `.sort()` van Python. Wie ze kent, mag ze noemen; vandaag gaat het om wat erachter zit, zoals bij `max()` in D1.14.
+Bewust niet in deze les: andere manieren om te sorteren. Leerlingen die bij het kaartjesspel een andere aanpak vinden (kaarten naar links laten schuiven tot ze goed liggen, of steeds twee buren ruilen), hoor ik dat graag; ik zeg dan: "Mooi, die bewaren we. Volgende les vergelijken we twee manieren." Wat ik niet beloof: dat hun aanpak in B1.5 terugkomt. Dat hangt ervan af welke manier B1.5 kiest. Ook niet aan bod: de ingebouwde `sorted()` en `.sort()` van Python. Wie ze kent, mag ze noemen; vandaag gaat het om wat erachter zit, zoals bij `max()` in D1.14.
 
 **Ontdekken (slide 3 en 4, 9 minuten).**
 
@@ -91,7 +91,7 @@ Bewust niet in deze les: andere manieren om te sorteren. Leerlingen die bij het 
 | 3 | 1000 keer lineair zoeken | 1 000 000 | "Duizend keer 1000." |
 | 4 | 1000 keer binair zoeken | 10 000 | "Duizend keer 10. Het sorteren komt erbij, maar dat doe je één keer. Met sorteren door selectie is dat hier ongeveer een half miljoen vergelijkingen (999 + 998 + ... + 1 = 499 500). Samen ruim een half miljoen tegen een miljoen, en bij elke zoekvraag erbij wordt het verschil groter." |
 
-Het half miljoen noem ik alleen als getal. Hoe je de vergelijkingen van sorteren telt, doet B1.5; hoe dat aantal groeit, komt in B1.7. Eerlijk blijven: bij honderd zoekvragen in deze lijst zou sorteren door selectie nog niet lonen. "Vaak" hangt af van hoe duur het sorteren is; daarom zoeken we in B1.5 en B1.6 naar snellere manieren.
+Het half miljoen noem ik alleen als getal. Hoe je de vergelijkingen van sorteren telt, doet B1.5; hoe dat aantal groeit, komt in B1.7. Ik blijf eerlijk: bij honderd zoekvragen in deze lijst zou sorteren door selectie nog niet lonen. "Vaak" hangt af van hoe duur het sorteren is; daarom zoeken we in B1.5 en B1.6 naar snellere manieren.
 
 ## Voordoen (hardop denken)
 
@@ -145,7 +145,7 @@ Wat de foute antwoorden betekenen:
 
 - Moment 1, antwoord A (1 5 2 8 9 3): de leerling schuift alles een plek op in plaats van te wisselen; dat is een andere manier van sorteren, niet deze. Antwoord B (2 5 8 1 9 3): de leerling wisselt de eerste twee, zoals bij buren ruilen. Antwoord D: de leerling sorteert alles in één keer en ziet de rondes niet.
 - Moment 2, antwoord A (8): de laatste ronde zou een kaart met zichzelf vergelijken. Antwoord C (4): de leerling denkt aan halveren uit B1.3. Antwoord D (28): de leerling telt vergelijkingen in plaats van rondes; dat is een goed getal, maar voor een andere vraag.
-- Moment 3, `8 12 33 41 27 16` (rij na ronde 2): een ronde te weinig gedaan. `8 12 16 27 33 41`: de leerling sorteert in zijn hoofd door. Een rij waarin een kaart is verdwenen of dubbel staat: de leerling overschrijft in plaats van wisselt.
+- Moment 3, `8 12 33 41 27 16` (rij na ronde 2): een ronde te weinig gedaan. `8 12 16 27 33 41`: de leerling sorteert in zijn hoofd door. Een rij waarin een kaart is verdwenen of dubbel staat: de leerling overschrijft in plaats van te wisselen.
 - Moment 4, antwoord A (regel 2): dat is de lus over de rondes. Antwoord B (regel 3): daar wordt de kleinste gezocht, niet gewisseld. Antwoord C (regel 5): één van de drie regels; zonder regel 4 en 6 ben je een kaart kwijt, zoals in de wisselpuzzel.
 - Moment 5, antwoord A of C: de leerling denkt dat sorteren altijd loont. Vraag: "Hoeveel werk is ronde 1 alleen al?" Antwoord D: als de lijst steeds verandert, moet je steeds opnieuw sorteren; dan wint lineair zoeken.
 
@@ -167,7 +167,7 @@ Wat de leerling in zeven minuten doet. Havo: opdracht 2a (4 minuten) en 5 (3 min
 
 Huiswerk havo: opdracht 2b en 3, ongeveer 12 minuten, plus wat niet af is. Huiswerk vwo: opdracht 2b, 4 en 5, ongeveer 20 minuten.
 
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel verwacht: een wissel met de verkeerde plek (de kleinste naar plek 0 in plaats van naar het begin van het ongesorteerde deel), en kaarten die verdwijnen omdat de leerling overschrijft in plaats van wisselt. Mijn vraag: "Tel je kaarten: zijn het er nog zes?"
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik vaak verwacht te zien: een wissel met de verkeerde plek (de kleinste naar plek 0 in plaats van naar het begin van het ongesorteerde deel), en kaarten die verdwijnen omdat de leerling overschrijft in plaats van te wisselen. Mijn vraag: "Tel je kaarten: zijn het er nog zes?"
 
 ## Afsluiting (exit-ticket)
 
@@ -177,7 +177,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel 
 2. Een app zoekt elke seconde in dezelfde lijst van een miljoen namen. Waarom loont het om die lijst één keer te sorteren? (doel 1, antwoord: daarna kan de app binair zoeken, zo'n 20 vergelijkingen per zoekvraag in plaats van een miljoen; het sorteren gebeurt maar één keer)
 3. Wat snap je nog niet helemaal?
 
-Doel 3 heb ik bij moment 4 bij iedereen gezien; het komt terug in werkblad opdracht 3 (havo als huiswerk).
+Of iedereen doel 3 haalt, zie ik bij moment 4; het komt terug in werkblad opdracht 3 (havo als huiswerk).
 
 Na de les sorteer ik de briefjes op vraag 1. Wie na ronde 1 `1 6 4 7 3` schrijft, schuift op in plaats van te wisselen. Wie na ronde 2 al `1 3 4 6 7` schrijft, sorteert in zijn hoofd door en ziet de rondes niet. B1.5 opent met een wisbordvraag over ronde 1 van selection sort; bij veel fouten hier neem ik daar de tijd voor.
 
@@ -203,6 +203,7 @@ Na de les sorteer ik de briefjes op vraag 1. Wie na ronde 1 `1 6 4 7 3` schrijft
 
 ## Materiaal
 
+- Unplugged-alternatief: [Sorteren met kaarten](https://www.informaticaunplugged.nl/de-werkvormen/sorteren-met-kaarten/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-SA 4.0, ongeveer 25 minuten). Gebruik: groepjes van drie sorteren negen speelkaarten en tellen vergelijkingen; past bij het ontdekken. Haal de PowerPoint en het werkblad van de site; ze staan bewust niet in deze map.
 - Deck: `slides.md` in deze map (`npm run les -- B1.4` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - Per tweetal een setje van acht kaartjes met 61, 18, 4, 37, 12, 29, 85 en 50. De kaartjes staan onderaan het werkblad; knip ze vooraf uit (één werkblad per tweetal is genoeg) of schrijf ze op acht systeemkaartjes. Leerlingen knippen niet in de les: dat kost te veel tijd.

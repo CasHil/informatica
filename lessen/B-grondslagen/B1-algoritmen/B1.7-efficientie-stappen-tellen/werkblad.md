@@ -2,9 +2,9 @@
 
 Naam: ............................................  Klas: ..............
 
-We tellen **stappen**: één vergelijking is één stap. We kijken steeds naar het ergste geval. **n** is het aantal getallen.
+We tellen **stappen**: één vergelijking is één stap. We nemen steeds het ergste geval. **n** is het aantal getallen.
 
-Een **verdubbelproef**: maak n twee keer zo groot en kijk wat het aantal stappen doet.
+Een **verdubbelproef**: maak n twee keer zo groot en kijk wat er met het aantal stappen gebeurt.
 
 | als n verdubbelt, dan … | zo heet die groei | voorbeeld |
 | --- | --- | --- |
@@ -24,7 +24,7 @@ Vul de tabel in. Verdubbel steeds vanuit de eerste kolom. De eerste rij doen we 
 
 ## Opdracht 2: welke groei? (havo en vwo)
 
-Drie onbekende algoritmen. Hoe groeit elk? Vul ook de laatste kolom in.
+Drie onbekende algoritmen. Hoe groeit elk van de drie? Vul ook de laatste kolom in.
 
 | n | 1000 | 2000 | 4000 | 8000 | 16 000 |
 | --- | --- | --- | --- | --- | --- |
@@ -36,7 +36,7 @@ P groeit ......................  Q groeit ......................  R groeit .....
 
 ## Opdracht 3: een miljoen getallen (havo: a tot en met d in de les, e huiswerk; vwo: huiswerk)
 
-Een computer doet 1 miljard (1 000 000 000) vergelijkingen per seconde. Je hebt een lijst van 1 miljoen getallen.
+Een computer doet 1 miljard (1 000 000 000) vergelijkingen per seconde. Je hebt een lijst met 1 miljoen getallen.
 
 **a.** Hoe lang duurt lineair zoeken in het ergste geval?
 
@@ -44,7 +44,7 @@ Een computer doet 1 miljard (1 000 000 000) vergelijkingen per seconde. Je hebt 
 
 **c.** Selection sort doet bij 1 miljoen getallen ongeveer 500 000 000 000 vergelijkingen. Hoe lang duurt dat? Reken om naar minuten.
 
-**d.** Vorige les vroegen we: 17 tegen 28, en bij een miljoen? Merge sort doet bij 1 miljoen getallen hoogstens ongeveer 20 000 000 vergelijkingen. Hoe lang duurt dat? Vergelijk met je antwoord bij c.
+**d.** Vorige les vroegen we: 17 tegen 28, en bij een miljoen getallen? Merge sort doet bij 1 miljoen getallen hoogstens ongeveer 20 000 000 vergelijkingen. Hoe lang duurt dat? Vergelijk het met je antwoord bij c.
 
 **e.** Daan zegt: "Koop gewoon een computer die 1000 keer zo snel is." Hoe lang duurt selection sort dan? En als de lijst daarna 1000 keer zo lang wordt (1 miljard getallen)? Tip: 1000 keer zo lang is ongeveer tien keer verdubbelen.
 
@@ -73,7 +73,7 @@ Algoritme P doet 500 stappen bij n = 10 en groeit lineair. Algoritme Q doet 5 st
 
 ## Opdracht 6: de verdubbelproef met Python (huiswerk)
 
-Open het bestand `verdubbelproef.py`. Je docent heeft het klaargezet. Het telt de vergelijkingen van lineair zoeken, binair zoeken en selection sort bij 500, 1000, 2000 en 4000 getallen.
+Open het bestand `verdubbelproef.py`. Je docent heeft het voor je klaargezet. Het telt de vergelijkingen van lineair zoeken, binair zoeken en selection sort bij 500, 1000, 2000 en 4000 getallen.
 
 **a.** (havo en vwo) Voorspel eerst de tabel, vul hem dan in met de uitvoer. Reken in de laatste rij de verhouding uit (deel door de waarde erboven).
 
@@ -85,7 +85,7 @@ Open het bestand `verdubbelproef.py`. Je docent heeft het klaargezet. Het telt d
 | 4000 | | | |
 | verhouding 4000 / 2000 | | | |
 
-**b.** (vwo) Zet de telversie van merge sort hieronder in het bestand, vóór het hoofdprogramma. Het is de recursieve functie uit B1.6, opdracht 4, met het samenvoegen erin en een teller. Hij geeft twee dingen terug: de gesorteerde lijst en het aantal vergelijkingen. De regel `links, v_links = ...` vangt die twee in twee vakjes op.
+**b.** (vwo) Zet de telversie van merge sort hieronder in het bestand, vóór het hoofdprogramma. Het is de recursieve functie uit B1.6, opdracht 4, met het samenvoegen erin en een teller. De functie geeft twee dingen terug: de gesorteerde lijst en het aantal vergelijkingen. De regel `links, v_links = ...` vangt die twee in twee vakjes op.
 
 ```python
 def samenvoeg_tel(lijst):
@@ -115,11 +115,11 @@ def samenvoeg_tel(lijst):
     return uitkomst, v
 ```
 
-Roep hem aan in de lus van het hoofdprogramma op een geschudde rij, en print het aantal vergelijkingen als vijfde kolom. Wat is de verhouding bij verdubbelen? Is merge sort lineair, kwadratisch, of iets daartussen?
+Roep de functie in de lus van het hoofdprogramma aan met een geschudde rij en print het aantal vergelijkingen als vijfde kolom. Wat is de verhouding bij verdubbelen? Is merge sort lineair, kwadratisch of iets daartussen?
 
 ## Opdracht 7: extra, seconden meten
 
-Seconden zeggen iets over de computer, maar de verhouding bij verdubbelen zegt iets over het algoritme. Meet dat zelf. `time.perf_counter()` geeft een tijd in seconden; het verschil tussen twee metingen is hoe lang het stuk ertussen duurde.
+Seconden zeggen iets over de computer, maar de verhouding bij verdubbelen zegt iets over het algoritme. Meet dat zelf. `time.perf_counter()` geeft een tijd in seconden; het verschil tussen twee metingen is de tijd die het stuk ertussen kostte.
 
 ```python
 import time
@@ -130,4 +130,4 @@ eind = time.perf_counter()
 print(round(eind - begin, 3), "seconden")
 ```
 
-Meet hoe lang selection sort doet over 1000, 2000, 4000 en 8000 getallen. Wat is de verhouding bij verdubbelen? Vergelijk met een klasgenoot: zijn de seconden gelijk? En de verhoudingen?
+Meet hoe lang selection sort erover doet om 1000, 2000, 4000 en 8000 getallen te sorteren. Wat is de verhouding bij verdubbelen? Vergelijk met een klasgenoot: zijn de seconden gelijk? En de verhoudingen?

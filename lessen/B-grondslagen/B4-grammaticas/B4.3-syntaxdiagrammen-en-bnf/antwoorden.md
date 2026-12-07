@@ -60,11 +60,11 @@ Het tweede mag alleen als de leerling de haakjes uitlegt: de groep tussen haakje
 
 ## Opdracht 6 (vwo)
 
-**a.** `(1+2)` ja. `(1+2+3)` nee (tussen de haakjes staan precies twee expr met één plus ertussen). `((1+2)+3)` ja. `1+2` nee (zonder haakjes is er alleen een cijfer). `(1+(2+3))` ja. Aantallen en ontleding nagelopen met een eigen parser.
+**a.** `(1+2)` ja. `(1+2+3)` nee (tussen de haakjes staat twee keer expr met precies één plus ertussen). `((1+2)+3)` ja. `1+2` nee (zonder haakjes is er alleen een cijfer). `(1+(2+3))` ja. Dit is nagelopen met een eigen parser.
 
 **b.** Twee banen: boven een rechthoek `cijfer`, onder achter elkaar de ovalen en rechthoeken `( ( )`, `[ expr ]`, `( + )`, `[ expr ]`, `( ) )`. Er staat een rechthoek `expr` in het diagram van `expr` zelf. Er is geen lus: de herhaling zit in het diagram dat zichzelf aanroept.
 
-**c.** Nee. Haakjes moeten bij elkaar passen (evenveel openen als sluiten, netjes in elkaar). Een lus kan een stuk herhalen, maar onthoudt niet hoe vaak: er is dan geen manier om bij `((((1+2)+3)+4)+5)` precies evenveel haakjes te sluiten. Een regel die zichzelf noemt kan dat wel. (Dit is een voorproefje: of een eindige automaat dit kan, hoort bij B4.5.)
+**c.** Nee. Haakjes moeten bij elkaar passen (evenveel openen als sluiten, en netjes in elkaar geschoven). Een lus kan een stuk herhalen, maar onthoudt niet hoe vaak, dus bij `((((1+2)+3)+4)+5)` kun je niet afdwingen dat er precies evenveel haakjes sluiten. Een regel die zichzelf noemt kan dat wel. (Dit is een voorproefje: of een eindige automaat dit kan, hoort bij B4.5.)
 
 ## Opdracht 7
 
@@ -78,7 +78,7 @@ Het tweede mag alleen als de leerling de haakjes uitlegt: de groep tussen haakje
 
 1. Je komt binnen bij `cijfer` (4), neemt de lus via de komma, `cijfer` (2), weer de lus via de komma, `cijfer` (9) en gaat naar buiten: 4,2,9.
 2. `<lijst> ::= <cijfer> | <cijfer> "," <lijst>` (of met `*`).
-3. Nee. De regel: een decinteger is een niet-nul cijfer gevolgd door nul of meer cijfers, of alleen nullen. 0042 begint met een nul en heeft daarna een niet-nul cijfer. Python geeft hier een SyntaxError.
+3. Nee. De regel: een decinteger is een niet-nul cijfer gevolgd door nul of meer cijfers, of alleen nullen. 0042 begint met een nul, maar daarna staat een cijfer dat geen nul is. Python geeft hier een SyntaxError.
 
 ## Controlemomenten in de les
 
@@ -88,4 +88,4 @@ Het tweede mag alleen als de leerling de haakjes uitlegt: de groep tussen haakje
 | Controle 1 (slide 8) | A (3,4,5) | B: ziet niet dat na de komma weer een cijfer moet komen; C: begint met de lus; D: ziet de komma over het hoofd |
 | Controle 2 (slide 11) | C (aab) | A: zet b in het midden; B: begint met b, maar x is dan af; D: denkt dat b herhaald mag worden |
 | Controle 3 (slide 14) | D (007) | A: denkt dat getallen niet op nul eindigen; B: vergeet de plus (één nul mag); C: ziet 000 niet als "een of meer nullen" |
-| Controle 4 (slide 15) | ja, nee, nee, ja | a1=5 ja: vergeet dat de naam alleen letters heeft; x=007 ja: vergeet de nietnulregel |
+| Controle 4 (slide 15) | ja, nee, nee, ja | a1=5 ja: vergeet dat de naam alleen letters heeft; x=007 ja: vergeet de regel voor niet_nul |

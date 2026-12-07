@@ -57,7 +57,7 @@ De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de leerl
 | 0:37 | Zelfstandig werken | 18 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:46 | Afsluiting | 19, 20 | Exit-ticket, vooruitblik | Vult briefje in |
 
-Tijdsom (één getal per rij van de tabel): 3 + 3 + 3 + 1 + 1 + 2 + 1 + 3 + 1 + 3 + 4 + 1 + 3 + 1 + 2 + 5 + 9 + 4 = 50 minuten (de laatste rij is exit-ticket 3 plus vooruitblik 1).
+Optelsom van de tijden (één getal per rij van de tabel): 3 + 3 + 3 + 1 + 1 + 2 + 1 + 3 + 1 + 3 + 4 + 1 + 3 + 1 + 2 + 5 + 9 + 4 = 50 minuten (de laatste rij is exit-ticket 3 plus vooruitblik 1).
 
 Loopt de les uit: sla slide 11 (de code) over; de leerlingen lezen `zoek` dan in opdracht 6a. Scheelt dat te weinig, dan wordt het zelfstandig werken 7 minuten en vervalt opdracht 4 voor havo (huiswerk). Controle 4 en het exit-ticket sla ik nooit over: daar zit doel 3.
 
@@ -69,7 +69,7 @@ Loopt de les uit: sla slide 11 (de code) over; de leerlingen lezen `zoek` dan in
 - Wie B (7) kiest, geeft de index van het midden of het aantal getallen in een helft.
 - Wie C (8) kiest, rondt 15 gedeeld door 2 naar boven af.
 - Wie D (15) kiest, denkt aan lineair zoeken.
-- Brug: "Vier. Onthoud dat getal, het komt zo terug in een plaatje." De vorige les eindigde met "wat als elke knoop twee volgende heeft?". Dat plaatje maken we vandaag.
+- Brug: "Vier. Onthoud dat getal; het komt zo terug in een plaatje." De vorige les eindigde met "wat als elke knoop twee volgende heeft?". Dat plaatje maken we vandaag.
 
 ## Uitleg in kleine stappen
 
@@ -80,12 +80,12 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 0 | 3 tot 5 | De routes van binair zoeken vormen een boom: elk getal heeft precies één route (zelf ontdekt) | Nog geen namen behalve boom |
 | 1 | 7 | De woorden wortel, kind en blad | Geen diepte of hoogte (ik zeg niveau), geen ouders |
 | 2 | 9, 11 | Zoeken in een zoekboom: kleiner naar links, groter naar rechts. Een knoop is een dictionary | Geen invoegen in code (vwo) |
-| 3 | 12 | Invoegen is zoeken tot er een lege plek is, daar komt de nieuwe knoop | Geen verwijderen |
+| 3 | 12 | Invoegen is zoeken tot je een lege plek vindt; daar komt de nieuwe knoop | Geen verwijderen |
 | 4 | 14, 16 | De volgorde van invoegen bepaalt de vorm: in balans of scheef, en dat zie je aan het aantal stappen | Geen balanceren, geen formules |
 
 **Ontdekken (slide 3 tot en met 5, 9 minuten).**
 
-1. Slide 3 (3 minuten): zeven getallen, `3 7 11 14 19 23 28`. "Binair zoeken kijkt eerst naar 14. Teken elke plek waar het kunt kijken, en trek een lijn van waar je was naar waar je daarna kijkt." Tweetallen, op kladpapier. Ik zeg geen woorden als boom of wortel. Vragen die helpen: "Wat kijk je als 14 te klein is?" "Welke getallen kun je daarna nog tegenkomen?" "Hoeveel plekken zijn er in totaal?"
+1. Slide 3 (3 minuten): zeven getallen, `3 7 11 14 19 23 28`. "Binair zoeken kijkt eerst naar 14. Teken elke plek waar het kunt kijken, en trek een lijn van waar je was naar waar je daarna kijkt." Tweetallen, op kladpapier. Ik zeg geen woorden als boom of wortel. Vragen die helpen: "Waar kijk je als 14 te klein is?" "Welke getallen kun je daarna nog tegenkomen?" "Hoeveel plekken zijn er in totaal?"
 2. Slide 4 (3 minuten): de kaart per niveau, daarna de route naar 19. Ik vergelijk met wat de klas tekende. Bij elke stap van de route zegt de klas links of rechts. Een leerling zegt dat elk getal precies één route heeft.
 3. Slide 5 (1 minuut): de ontdekking in één zin. Nu krijgt het plaatje zijn naam: een boom, op zijn kop, met de wortel bovenaan.
 
@@ -148,15 +148,15 @@ Wat de foute antwoorden betekenen:
 
 - Moment 1, antwoord A (2): de leerling telt de kinderen van de wortel. Antwoord B (3): de leerling telt de niveaus. Antwoord D (7): de leerling telt alle knopen.
 - Moment 2, antwoord A (2): de leerling telt de kanten in plaats van de knopen. Antwoord C (4): de leerling loopt door na het vinden. Antwoord D (7): de leerling zoekt lineair.
-- Moment 3, antwoord A of B (links of rechts van 11): de leerling gaat bij de wortel naar links, maar 15 is groter dan 14. Soms zit hier de gedachte achter dat 15 "zo dicht mogelijk bij 14" moet komen. Antwoord D (rechts van 19): de leerling vergelijkt niet met 19.
+- Moment 3, antwoord A of B (links of rechts van 11): de leerling gaat bij de wortel naar links, maar 15 is groter dan 14. Soms is de gedachte dat 15 "zo dicht mogelijk bij 14" moet komen. Antwoord D (rechts van 19): de leerling vergelijkt niet met 19.
 - Moment 4, antwoord A of B: de leerling denkt aan een boom in balans (drie niveaus voor vijf knopen). Antwoord C (4): de leerling mist de laatste knoop.
 - Moment 5, rechts van 50: de leerling vergelijkt niet met 50. Links van 60: de leerling stopt bij 60 en vergelijkt 45 niet met 50.
 
 ## Zelfstandig werken
 
-**Slide 18, 9 minuten.** Alleen starten als moment 3, 4 en 5 goed gingen. Ging moment 5 slecht, dan doe ik opdracht 1c eerst klassikaal en wordt opdracht 4 voor havo huiswerk.
+**Slide 18, 9 minuten.** Begin pas als moment 3, 4 en 5 goed gingen. Ging moment 5 slecht, dan doe ik opdracht 1c eerst klassikaal en wordt opdracht 4 voor havo huiswerk.
 
-Begroting per route (in de les gaat alles op papier; de computer is alleen thuis nodig, voor het testen van 6c en voor opdracht 7):
+Tijdsindeling per route (in de les gaat alles op papier; de computer is alleen thuis nodig, voor het testen van 6c en voor opdracht 7):
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
@@ -189,7 +189,7 @@ Slide 20 is de vooruitblik: in een boom is er van de wortel naar elke knoop prec
 ## Differentiatie havo/vwo
 
 - **Havo:** tekenen en tellen op papier (opdracht 2, 3, 4) en de code lezen en volgen (6a, 6b). De zoekboom wordt niet zelf geschreven. Opdracht 5 (kiezen) is huiswerk.
-- **Vwo:** daarnaast `invoegen` schrijven met een `while`-lus (6c). Hier gebruiken ze dat een variabele naar dezelfde dictionary kan wijzen (D1.13, vwo-opdracht 5): `knoop["links"] = ...` verandert de boom zelf. Als extra de diepte met een recursieve functie (opdracht 7, alleen voor wie D1.28 heeft gehad).
+- **Vwo:** daarnaast `invoegen` schrijven met een `while`-lus (6c). Hier maken ze gebruik van het feit dat een variabele naar dezelfde dictionary kan wijzen (D1.13, vwo-opdracht 5): `knoop["links"] = ...` verandert de boom zelf. Als extra de diepte met een recursieve functie (opdracht 7, alleen voor wie D1.28 heeft gehad).
 - **Sneller klaar (beide):** opdracht 5c: waarom een gesorteerde lijst met `append` beter is dan een zoekboom als de getallen altijd op volgorde binnenkomen.
 - **Meer steun nodig:** bij opdracht 1 de boom van 40, 20 en 60 al getekend, en bij opdracht 3 de eerste route voorgedaan.
 
@@ -212,6 +212,6 @@ Slide 20 is de vooruitblik: in een boom is er van de wortel naar elke knoop prec
 - Computers met Python zijn in de les niet nodig; thuis voor het testen van 6c en voor opdracht 7. Er komt geen foutmelding in de les voor.
 - De code op slide 11 past zonder verkleinen op de slide (11 regels).
 - Het woord kring valt één keer, bij slide 5: een boom heeft geen kringen. B2.4 bouwt daarop.
-- Slide 4, 7, 9, 12 en 14 zijn animaties die alleen aan het kliknummer hangen: vooruit, terug en direct naar de slide springen geven hetzelfde beeld. Het pad dat oplicht (met een kleine vertraging per knoop) is alleen versiering van die ene stand.
+- Slide 4, 7, 9, 12 en 14 zijn animaties waarvan de stand alleen van het kliknummer afhangt: vooruit, terug en direct naar de slide springen geven hetzelfde beeld. Het pad dat oplicht (met een kleine vertraging per knoop) is alleen versiering van die ene stand.
 - De getallen op slide 16 zijn nageteld met code die de stappen telt: een boom in balans met 1023 knopen heeft tien niveaus (1 + 2 + 4 + … + 512 = 1023), en binair zoeken in 1023 getallen kost hoogstens ⌊log₂ 1023⌋ + 1 = 10 vergelijkingen (B1.3). Invoegen in de gesorteerde lijst is in het ergste geval 10 (plek zoeken) + 1023 (opschuiven) + 1 (neerzetten) = 1034. Wie het zoeken vergeet, komt op 1024; het beeld verandert daar niet door.
 - "Willekeurige volgorde" (opdracht 5b): een zoekboom van 1000 getallen in willekeurige volgorde wordt in de praktijk ruim 20 niveaus diep (uitgeprobeerd met 200 bomen: 18 tot 29, gemiddeld 22), dus ongeveer twee keer zo diep als een boom in balans, en lang niet 1000.

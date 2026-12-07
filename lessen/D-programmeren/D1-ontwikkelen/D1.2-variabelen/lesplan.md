@@ -208,6 +208,7 @@ Na de les sorteer ik de briefjes op vraag 1. Wie `9 9` schrijft, denkt nog dat `
 
 ## Materiaal
 
+- Unplugged-alternatief: [Steen-schaar-papier](https://www.informaticaunplugged.nl/de-werkvormen/steen-schaar-papier/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-NC-SA 4.0, ongeveer 10 minuten). Gebruik: standen bijhouden: wat verandert (variabele) en wat niet (constante). Haal de PowerPoint en het werkblad van de site; ze staan bewust niet in deze map.
 - Deck: `slides.md` in deze map (`npm run les -- D1.2` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.

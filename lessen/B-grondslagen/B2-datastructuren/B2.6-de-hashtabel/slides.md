@@ -31,22 +31,22 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit B2.5, de kostentabel bij n = 10 000.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: C. Zoeken op naam kost in een lijst hoogstens 10 000 stappen en in een dictionary 1.
 Wie A kiest, kijkt naar de lijst, niet naar het verschil: opvragen op index is bij een lijst al 1 stap, en een dictionary kan het niet. Wie B kiest, verwart de dictionary met de keten: voorin invoegen kost bij de keten 2 en bij de lijst 10 001, en een dictionary kan het niet. Wie D kiest, ziet niet dat toevoegen overal maar 1 of 2 stappen kost.
-Vervolgvraag: "Hoe kan een dictionary een naam vinden zonder alle namen langs te lopen?" Dat is vandaag het raadsel. In B2.5 namen we het aan.
+Vervolgvraag: "Hoe kan een dictionary een naam vinden zonder alle namen langs te lopen?" Dat is vandaag het raadsel. In B2.5 hebben we dat aangenomen.
 -->
 
 ---
 
 # Verzin een regel: van naam naar vakje
 
-Dezelfde naam, altijd hetzelfde vakje. Zo min mogelijk namen samen.
+Dezelfde naam, altijd hetzelfde vakje. Zo min mogelijk namen in één vakje.
 
 <RegelDemo />
 
 <!--
-ONTDEKKEN (0:03 tot 0:08). Het spel. Op het bord of de dia staan tien namen en tien vakjes, 0 tot en met 9. Elke naam moet zonder zoeken in één vakje komen.
+ONTDEKKEN (0:03 tot 0:08). Het spel. Op het bord of op de slide staan tien namen en tien vakjes, 0 tot en met 9. Elke naam moet zonder zoeken in één vakje komen.
 In tweetallen, vier minuten, op papier. De regel moet een getal van 0 tot en met 9 geven voor elke naam. Rekenen mag.
-Doel: de meeste namen in één vakje zo laag mogelijk. Wie klaar is, telt dat getal en schrijft het boven zijn regel.
-Loop rond. Verwachte regels: aantal letters, eerste letter, letters optellen. Ik zeg nog niets over hashfunctie.
+Doel: zo min mogelijk namen in het drukste vakje. Wie klaar is, telt dat getal en schrijft het boven zijn regel.
+Loop rond. Verwachte regels: aantal letters, eerste letter, letters optellen. Ik zeg nog niets over een hashfunctie.
 Vraag aan een paar tweetallen: "Wat is jullie regel, en hoeveel namen zitten in je drukste vakje?" Schrijf de getallen op het bord.
 -->
 
@@ -59,7 +59,7 @@ clicks: 3
 <RegelDemo />
 
 <!--
-ONTDEKKEN (0:08 tot 0:11). Drie regels, één per klik. Voor elke klik: "Wat denk je dat het drukste vakje wordt?"
+ONTDEKKEN (0:08 tot 0:11). Drie regels, één per klik. Vóór elke klik: "Wat denk je dat het drukste vakje wordt?"
 Klik 1, aantal letters: vakje 4 krijgt vijf namen (Iris, Finn, Roos, Luuk, Daan). Gemiddeld 2,4 vergelijkingen per naam.
 Klik 2, eerste letter: drukste vakje 9 met drie namen (Iris, Sam, Sem). Gemiddeld 1,4.
 Klik 3, som van de lettercodes, laatste cijfer: nergens meer dan twee. Gemiddeld 1,2.
@@ -130,7 +130,7 @@ const stappen = [
 <!--
 UITLEG stap 1 en VOORDOEN (0:13 tot 0:17). Eén nieuw idee: de hashfunctie is een som van lettercodes en een rest bij delen.
 Nieuw: ord(letter) geeft het nummer van een teken. S is 83, e is 101, m is 109. Dat is een vaste code (C4.4); we gebruiken hem alleen als getal. De rest bij delen (%) kennen ze uit D1.4.
-Ik zeg bij elke ronde: "Welke letter? Wat is zijn code? Wat is het totaal?"
+Ik zeg bij elke ronde: "Welke letter? Wat is de code? Wat is het totaal?"
 Klik 9: "Totaal 293. Rest bij delen door 10: 3. Sem gaat naar emmer 3." Het getal 10 is het aantal emmers; met % komt er altijd een getal van 0 tot en met 9 uit, dus altijd een emmer die bestaat.
 Zeg: dezelfde naam geeft altijd hetzelfde getal. Dat is wat we nodig hebben om hem straks terug te vinden. Sam is 289, dus emmer 9; Sem is 293, dus emmer 3: bijna dezelfde naam, andere emmer.
 -->
@@ -149,7 +149,7 @@ E = 69, v = 118, a = 97.
 CONTROLE 1 (0:17 tot 0:18). Wisbordjes, tegelijk omhoog. Doel 1.
 Goed: B. 69 + 118 + 97 = 284. 284 gedeeld door 10 geeft rest 4.
 Wie D kiest, vergeet de rest bij delen: het totaal is geen emmer. Wie A kiest, telt de letters: dat was de eerste regel uit de ontdekking. Wie C kiest, deelt door 10 en neemt de uitkomst (28) in plaats van de rest.
-Minder dan 80% goed: Sem nog één keer, maar nu zonder animatie op het bord, de klas zegt de som voor.
+Minder dan 80% goed: Sem nog één keer, maar nu zonder animatie op het bord; de klas zegt de som voor.
 -->
 
 ---
@@ -168,7 +168,7 @@ Klik 2: "Sem: 293, emmer 3. Leeg, erin."
 Klik 3: "Roos: 419, emmer 9. Daar zit Sam al. Wat nu? Een emmer is een lijstje: Roos komt erachter. Dit is een botsing, en niemand gaat verloren."
 Klik 4: "Luuk: 417, emmer 7. Daar zit Iris. Weer een botsing: Luuk komt achter Iris."
 Klik 5: "Daan: 372, emmer 2. Leeg."
-Nadruk: een emmer mag meer dan één naam bevatten. Dat is het hele idee, anders waren we de naam kwijt.
+Nadruk: een emmer mag meer dan één naam bevatten. Dat is het hele idee, anders zouden we de naam kwijt zijn.
 -->
 
 ---
@@ -202,7 +202,7 @@ clicks: 1
 CONTROLE 2 (0:25 tot 0:26). Doel 2. Wisbordjes, tegelijk omhoog. Roos staat in emmer 9, achter Sam.
 Goed: A. Emmer 9 bevat Sam en Roos. Sam is het niet, Roos wel: 2 vergelijkingen.
 Wie B kiest, ziet de botsing niet (denkt dat het altijd 1 is). Wie C kiest, loopt alle namen langs. Wie D kiest, verwart het emmernummer met het aantal vergelijkingen.
-Minder dan 80% goed: Roos samen op het bord, met rekenen en kijken naar emmer 9.
+Minder dan 80% goed: Roos samen op het bord: eerst rekenen, dan alleen emmer 9 bekijken.
 -->
 
 ---
@@ -220,7 +220,7 @@ clicks: 3
 <!--
 UITLEG stap 3 (0:26 tot 0:28). Eén nieuw idee: de snelheid hangt af van hoe goed de namen over de emmers verdeeld zijn.
 In een emmer met k namen zoek je gemiddeld halverwege, dus (k + 1) gedeeld door 2 vergelijkingen: 500,5 bij 1000 namen en 50,5 bij 100.
-Voor elke klik: "Wat denk je dat er in de laatste kolom komt?"
+Vóór elke klik: "Wat denk je dat er in de laatste kolom komt?"
 Rij 1: de hashfunctie "altijd 0" stuurt alles naar emmer 0. Dan is de tabel een lijst en zoeken kost hoogstens n.
 Rij 2: goede spreiding, maar te weinig emmers.
 Rij 3: gemiddeld één naam per emmer. Zeg eerlijk: ook een goede functie geeft niet precies één naam per emmer. Sommige emmers blijven leeg, in andere zitten er twee of drie. Onze tien namen in tien emmers kwamen op 1,2. Het blijft een klein, vast getal, hoe groot de tabel ook is. Dat noemde B2.5 "1 stap".
@@ -240,7 +240,7 @@ clicks: 1
 <!--
 CONTROLE 3 (0:28 tot 0:29). Doel 3. Wisbordjes, tegelijk omhoog.
 Goed: D. Veel sleutels in één emmer betekent veel vergelijkingen.
-Wie A kiest, denkt dat de hashfunctie van een lange sleutel traag is; dat kost wat rekentijd, maar geen vergelijkingen. Wie B kiest, ziet dat lege emmers niets kosten (je kijkt er niet naar). Wie C kiest: Sam en Sem liepen uiteen, dus dat hoeft niet.
+Wie A kiest, denkt dat de hashfunctie van een lange sleutel traag is; dat kost wat rekentijd, maar geen vergelijkingen. Wie B kiest, ziet dat lege emmers niets kosten (je kijkt er niet naar). Wie C kiest, vergeet dat Sam en Sem in verschillende emmers kwamen: dat hoeft dus niet.
 Minder dan 80% goed: terug naar de tabel van de vorige slide, rij 1 en rij 3.
 -->
 
@@ -266,8 +266,8 @@ Lars zoeken: emmer 3 met Ravi en Lars. **2 vergelijkingen**.
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:35). Werkblad opdracht 1, met de tabel met lettercodes. Zeven emmers, 0 tot en met 6.
 Ik doe: Bo. "Codes opzoeken: 66 en 111. Samen 177. 177 gedeeld door 7 is 25, rest 2. Emmer 2." Wij doen: Ravi (82, 97, 118, 105: 402, rest 3) en Kai (75, 97, 105: 277, rest 4).
-Jij doet: Mila (387, rest 2: botsing met Bo), Fenna (488, rest 5) en Lars (402, rest 3: botsing met Ravi). Let op: Ravi en Lars hebben dezelfde som door toeval, dat is een leuk voorbeeld van een botsing.
-CONTROLE 4: op het wisbordje "emmer en aantal vergelijkingen" voor Lars: 3 en 2. Daarna klik 1 en klik 2 laten pas zien na het schrijven.
+Jij doet: Mila (387, rest 2: botsing met Bo), Fenna (488, rest 5) en Lars (402, rest 3: botsing met Ravi). Let op: Ravi en Lars hebben dezelfde som door toeval: een leuk voorbeeld van een botsing.
+CONTROLE 4: op het wisbordje "emmer en aantal vergelijkingen" voor Lars: 3 en 2. Laat klik 1 en klik 2 pas na het schrijven zien.
 Wie 1 vergelijking schrijft, ziet Ravi niet staan: Lars is na Ravi in de emmer gezet. Wie een andere emmer heeft, rekent mis: let op de som van 76 + 97 + 114 + 115.
 Minder dan 80% goed: Lars samen op het bord.
 -->
@@ -284,7 +284,7 @@ Minder dan 80% goed: Lars samen op het bord.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 2, 3 en 4 goed gingen.
-Begroting, alles op papier, een rekenmachine mag. Basis: opdracht 2 (zes namen in 7 emmers, drie sommen staan er al) 5 minuten, 3a en 3b 3 minuten, 3c en 3d 2 minuten. Verdieping: opdracht 2 (4 minuten), 3c en 3d (2 minuten), 5 (4 minuten).
+Alles op papier, een rekenmachine mag. Basis: opdracht 2 (zes namen in 7 emmers, drie sommen staan er al) 5 minuten, 3a en 3b 3 minuten, 3c en 3d 2 minuten. Verdieping: opdracht 2 (4 minuten), 3c en 3d (2 minuten), 5 (4 minuten).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Klaar? Opdracht 7.
 Huiswerk, met een computer voor opdracht 4 en 6d. Basis: 4a, 4b en 6a tot en met 6c. Verdieping: 3a, 3b, 4 en 6.
 -->

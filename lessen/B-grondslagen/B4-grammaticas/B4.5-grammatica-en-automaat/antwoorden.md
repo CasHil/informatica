@@ -1,6 +1,6 @@
 # Antwoorden B4.5: Grammatica en automaat
 
-Alle afleidingen zijn nagerekend. Elke grammatica is met een programma vergeleken met haar automaat of haar beschrijving, voor alle woorden tot en met lengte 7 (even aantal a's, a+b+, de grammatica van opdracht 2, haakjes en palindromen).
+Alle afleidingen zijn nagerekend. Elke grammatica is met een programma vergeleken met de bijbehorende automaat of beschrijving, voor alle woorden tot en met lengte 7 (even aantal a's, a+b+, de grammatica van opdracht 2, haakjes en palindromen).
 
 ## Opdracht 1
 
@@ -24,7 +24,7 @@ Veelgemaakte fouten: de richting omgedraaid (`T → Sa`), de lus `T → bT` niet
 
 ## Opdracht 2
 
-**a.** Twee toestanden S en T. S is de begintoestand en heeft een lus met a, en een pijl b naar T. T is een eindtoestand (regel `T → ε`) en heeft een lus met a en b.
+**a.** Twee toestanden S en T. S is de begintoestand en heeft een lus voor a en een pijl b naar T. T is een eindtoestand (regel `T → ε`) en heeft een lus voor a en b.
 
 **b.**
 
@@ -36,7 +36,7 @@ Veelgemaakte fouten: de richting omgedraaid (`T → Sa`), de lus `T → bT` niet
 | ab | S, S, T | ja |
 | het lege woord | S | nee |
 
-**c.** Woorden die minstens één b bevatten (eerst nul of meer a's, dan een b, dan alles). Reguliere expressie: `a*b[ab]*`. Ook goed: `a*b(a|b)*`.
+**c.** Woorden die minstens één b bevatten (eerst nul of meer a's, dan een b, daarna alles). Reguliere expressie: `a*b[ab]*`. Ook goed: `a*b(a|b)*`.
 
 ## Opdracht 3
 

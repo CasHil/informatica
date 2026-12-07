@@ -65,6 +65,22 @@ Bovenaan staat een tabel met code, domein, eindtermen, niveau, duur, vorige en v
 
 Practicumlessen en projectlessen wijken hiervan af; het lesplan zegt dan waarom.
 
+## Taal
+
+Casper vond veel zinnen stroef (december 2026). Een taalronde over domein B, met Onze Taal en de Woordenlijst als norm, vond steeds dezelfde fouten. Schrijf meteen zo:
+
+- **Geen kommaschakels.** Twee hoofdzinnen krijgen een punt, puntkomma, dubbele punt of "en", "want", "dus" ertussen. Fout: "De kleinste gaat erachter, die wijzer schuift door."
+- **Een bijzin vooraan krijgt een komma voor de hoofdzin** ("Wat overblijft, is een terminal"). Geen komma tussen onderwerp en werkwoord in een gewone zin.
+- **Docentnotities zijn hele zinnen met "ik".** Niet "Klas zegt voor", "Alleen starten als …", "Minder dan 80% goed: slide 4" of een kale infinitief. Wel "De klas zegt het mee", "Begin pas als …", "Heeft minder dan 80% het goed, laat dan slide 4 nog eens zien."
+- **Citaten van de docent klinken als gesproken Nederlands** tegen vijftienjarigen, niet als een vertaling.
+- **Koppen en lijstpunten blijven kort, maar zijn natuurlijke zinsdelen** met lidwoord: "Het ergste geval", niet "Ergste geval"; "Dat kan, maar …", niet "Kan, maar …".
+- **"Dezelfde" of "hetzelfde"**, nooit een kaal "zelfde". De/het-woorden en "die/dat" kloppen.
+- **"Voordat"** als voegwoord, niet "voor ik klik". **"Vóór"** met accent als het voorzetsel verwarring geeft.
+- **Aaneen:** veelgemaakt, zoekapp, woordenboekapp, klikgestuurd, hulpvragen. **Met streepje:** havo-leerling, vwo-route.
+- **Geen leenvertalingen:** "begroting" voor tijd (wel "tijdsindeling"), "Tijdsom" (wel "Samen:" of "Totale tijd:"), "op alfabet" (wel "in alfabetische volgorde"), "buurman" voor een kaart (wel "buur"), "het eerst/het laatst" voor volgorde (wel "als eerste/als laatste"), "steekt op" zonder lijdend voorwerp (wel "houdt het bordje omhoog").
+- **Een getal rekent niet:** "wordt eerst uitgerekend". Een zin heeft een onderwerp: "Daarom staat Python alleen … toe".
+- **Getallen onder de tien voluit in lopende tekst**, nooit een zin met een cijfer beginnen. Code en uitvoer van code blijven precies zoals ze zijn.
+
 ## Checklist voor de reviewer
 
 Een les is klaar als alle punten kloppen.
@@ -99,6 +115,7 @@ Een les is klaar als alle punten kloppen.
 **Vorm**
 
 - [ ] Nederlands, korte zinnen, "je" en "jij" voor de leerling.
+- [ ] De taal volgt de regels onder "Taal": geen kommaschakels, notities in hele zinnen, geen leenvertalingen.
 - [ ] Elke slide is één bewering of één vraag. De koptekst is een zin van hoogstens tien woorden.
 - [ ] Een slide die naar "regel N" verwijst, toont regelnummers bij de code.
 - [ ] De tijden in het lesplan tellen op tot de lesduur.

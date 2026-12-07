@@ -36,7 +36,7 @@ function test() {
   const delen = invoer.value.split(/[\s,;]+/).filter(d => d !== '')
   const lijst = delen.map(Number)
   if (lijst.length > 8 || lijst.some(g => !Number.isInteger(g) || g < 1 || g > 99)) {
-    melding.value = 'Alleen hele getallen van 1 tot en met 99, hoogstens 8.'
+    melding.value = 'Alleen hele getallen van 1 tot en met 99, hoogstens 8 getallen.'
     return
   }
   melding.value = ''

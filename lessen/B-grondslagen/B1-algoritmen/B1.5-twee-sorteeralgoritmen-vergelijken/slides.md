@@ -33,7 +33,7 @@ VOORKENNIS (0:00 tot 0:04). Ophalen uit B1.4. Iedereen schrijft, op mijn teken t
 Goed is B: het kleinste getal is 1, dat wisselt met de 5 vooraan.
 Wie A kiest, schuift alles op in plaats van te wisselen: "Dat is een andere manier. Daar komen we zo op."
 Wie C kiest, ruilt buren. Wie D kiest, doet alles in één keer.
-Vervolgvraag: "Hoeveel vergelijkingen kostte het om zeker te weten dat 1 de kleinste is?" Vier. Schrijf op het bord: ronde 1, 4 vergelijkingen.
+Vervolgvraag: "Hoeveel vergelijkingen had je nodig om zeker te weten dat 1 de kleinste is?" Vier. Ik schrijf op het bord: ronde 1, 4 vergelijkingen.
 -->
 
 ---
@@ -42,15 +42,15 @@ Vervolgvraag: "Hoeveel vergelijkingen kostte het om zeker te weten dat 1 de klei
 
 - Pak de bovenste kaart van je stapel
 - Leg hem meteen op zijn plek
-- Je maatje zegt hardop wat je doet
+- Je buur zegt hardop wat je doet
 - Daarna wisselen jullie
 
 <!--
 ONTDEKKEN (0:04 tot 0:10). Per tweetal een geschudde, dichte stapel van 8 kaartjes.
 Drie minuten. Ik loop rond en luister. Nog geen naam noemen.
 Vragen die helpen: "Waar begin je te kijken als er een kaart bij komt?" "Moet je de kaarten links nog bekijken als je de plek al weet?"
-Klassikaal: "Wat deed je met een nieuwe kaart?" Schrijf de woorden van een leerling op het bord.
-Dan: "Is dit hetzelfde als vorige les?" Nee: daar zocht je het kleinste in de rest. Hier pak je wat er komt en zoek je de plek in het deel dat al klaar is.
+Klassikaal: "Wat deed je met een nieuwe kaart?" Ik schrijf de woorden van een leerling op het bord.
+Dan: "Is dit hetzelfde als in de vorige les?" Nee: daar zocht je het kleinste in de rest. Hier pak je de volgende kaart en zoek je de plek in het deel dat al klaar is.
 -->
 
 ---
@@ -88,13 +88,13 @@ Waarom dit ertoe doet: "welk sorteeralgoritme is het snelst?" heeft geen vast an
 clicks: 12
 ---
 
-# Laat de kaart zakken tot de buurman kleiner is
+# Laat de kaart zakken tot de buur links kleiner is
 
 <InvoegSpoor />
 
 <!--
 VOORDOEN, hardop denken (0:12 tot 0:18). Eerst afspreken wat ik tel: "Een vergelijking is twee getallen bekijken en zeggen welke groter is. Een wissel is twee kaarten ruilen van plek."
-Elke ronde dezelfde twee zinnen: "Ik pak de volgende kaart." en "Is de buurman links groter?" Ja: wissel. Nee: ligt goed, ronde klaar.
+Elke ronde dezelfde twee zinnen: "Ik pak de volgende kaart." en "Is de buur links groter?" Ja: wissel. Nee: ligt goed, ronde klaar.
 Klik 5: "Ik hoef de 3 niet meer te bekijken: links van de 5 is alles nog kleiner."
 Vanaf klik 6 zegt de klas "wissel" of "ligt goed" voor ik klik.
 Klik 12: zeven vergelijkingen, vijf wissels. Selection sort deed op deze rij 10 vergelijkingen en 3 wissels (op het bord). "Is dat altijd zo? Dat zoeken we uit."
@@ -116,7 +116,7 @@ Goed is C. Ronde 1: 3 6 8 2 5 4. Ronde 2: de 8 ligt goed. Ronde 3: de 2 zakt hel
 Wie A kiest, telt de rondes verkeerd: ronde 1 pakt de tweede kaart.
 Wie B kiest, doet selection sort: "Pak je het kleinste, of de volgende?"
 Wie D kiest, sorteert alles in één keer.
-Minder dan 80% goed: ronde 1 tot en met 3 samen met kaarten vooraan.
+Minder dan 80% goed: ronde 1 tot en met 3 samen doen met kaartjes vooraan in de klas.
 -->
 
 ---
@@ -149,7 +149,7 @@ Klik 1: insertion sort laat de 7 helemaal naar voren zakken.
 Klik 4: "Bij selection sort staat na vier rondes alles al goed, maar hij blijft zoeken."
 Eindstand: selection sort 28 en 4, insertion sort 28 en 28.
 Slotzin: "Nu is insertion sort niet sneller. En hij wisselt veel vaker: elke kaart moet langs alle anderen."
-Loopt de les uit: klik 1 tot en met 3, dan "en zo gaat het door", en de eindstand noemen.
+Loopt de les uit: klik 1 tot en met 3, dan zeg ik "en zo gaat het door" en noem ik de eindstand.
 -->
 
 ---
@@ -228,7 +228,7 @@ Hoeveel vergelijkingen en wissels in totaal? Schrijf allebei op je wisbordje.
 BEGELEIDE INOEFENING en CONTROLE 4 (0:34 tot 0:39), doel 1 en 2. Ronde 1 doe ik voor op het bord: "Ik pak de 7. Is 4 groter? Nee: ligt goed. Eén vergelijking, nul wissels."
 Ronde 2 en 3 in tweetallen, ronde 4 en 5 alleen. Daarna klikken: totaal op het wisbordje.
 Goed: 12 vergelijkingen, 9 wissels.
-Wie 11 heeft, vergat een vergelijking die "nee" opleverde. Ook "nee" is een vergelijking.
+Wie 11 heeft, is een vergelijking vergeten waarop het antwoord "nee" was. Ook "nee" is een vergelijking.
 Minder dan 80% goed: ronde 4 en 5 samen op het bord.
 -->
 
@@ -254,7 +254,7 @@ Huiswerk havo: opdracht 5 (ongeveer 15 minuten). Vwo: 4d en opdracht 5 (ongeveer
 
 1. Voer insertion sort uit op 4 1 3 2. Schrijf de rij na elke ronde.
 2. Hoeveel vergelijkingen en wissels deed je?
-3. Een rij van 1000 staat al op volgorde. Welk algoritme is sneller? Waarom?
+3. Een rij van 1000 getallen staat al op volgorde. Welk algoritme is sneller? Waarom?
 
 <!--
 EXIT-TICKET (0:47 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.

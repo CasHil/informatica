@@ -2,7 +2,7 @@
 
 ## Opdracht 1
 
-Kaart 3. De tabel toont wat er na elke ronde in de cel staat (verbeterde waarden vet; de oude stond erdoor).
+Kaart 3. De tabel toont wat er na elke ronde in de cel staat (verbeterde waarden vet; de oude waarde stond erdoor).
 
 | ronde | vast gezet | B | C | D | E | F |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -57,11 +57,11 @@ Controle: A 0, D 2, B 4, E 6, F 9, C 11.
 
 **b.** n = 30: 1 073 741 824 routes bij een miljoen per seconde is ongeveer 1074 seconden, dus bijna 18 minuten. n = 50: 2⁵⁰ is ongeveer 1,1 · 10¹⁵ routes: ongeveer 1,1 · 10⁹ seconden, dat is ongeveer 36 jaar.
 
-**c.** 3 · 50 + 1 = 151 knopen, dus hoogstens 151 rondes. Per ronde kijkt de tabel naar hooguit 151 knopen: ruim 20 000 kleine stappen in totaal. Alle routes proberen groeit met elke ruit twee keer zo snel; Dijkstra groeit veel langzamer. Hoe je zulke groei vergelijkt, is B1.10 (vwo).
+**c.** 3 · 50 + 1 = 151 knopen, dus hoogstens 151 rondes. Per ronde kijkt de tabel naar hooguit 151 knopen: ruim 20 000 kleine stappen in totaal. Het aantal routes wordt met elke ruit twee keer zo groot; het werk van Dijkstra groeit veel langzamer. Hoe je zulke groei vergelijkt, is B1.10 (vwo).
 
 ## Opdracht 6
 
-**a.** `{'A': 0, 'B': 3, 'C': 5, 'D': 8, 'E': 9, 'F': 11}` en `['A', 'B', 'C', 'E', 'F'] 11`. Dat zijn de afstanden van de ontdekking.
+**a.** `{'A': 0, 'B': 3, 'C': 5, 'D': 8, 'E': 9, 'F': 11}` en `['A', 'B', 'C', 'E', 'F'] 11`. Dat zijn de afstanden uit de ontdekking.
 
 **b.** Ja. 10 is korter dan 11, dus de kortste route van A naar F is nu direct: `['A', 'F']` met afstand 10. De afstanden van B tot en met E blijven gelijk.
 

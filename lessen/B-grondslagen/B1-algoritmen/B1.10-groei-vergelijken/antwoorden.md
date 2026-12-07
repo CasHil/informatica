@@ -2,7 +2,7 @@
 
 ## Opdracht 1
 
-a. O(n³). b. O(n²). c. O(2ⁿ): elke macht van n verliest op den duur van 2ⁿ.
+a. O(n³). b. O(n²). c. O(2ⁿ): elke macht van n verliest uiteindelijk van 2ⁿ.
 
 **d.** 1024 keer sneller is tien keer verdubbelen van het budget (2¹⁰ = 1024), dus tien n erbij: **n = 50**. Controle: 2⁵⁰ stappen is ongeveer 1,13 · 10¹⁵; op een computer van 1024 · 10⁹ stappen per seconde is dat ongeveer 1100 seconden, ruim 18 minuten.
 
@@ -18,7 +18,7 @@ a. O(n³). b. O(n²). c. O(2ⁿ): elke macht van n verliest op den duur van 2ⁿ
 
 **b.** Eén miljoen keer sneller: 1,15 · 10⁹ / 10⁶ = ongeveer 1150 seconden, dus ongeveer 19 minuten.
 
-**c.** 2⁸⁰ is 2²⁰ ≈ 10⁶ keer zoveel als 2⁶⁰. Het voordeel van de snelle computer is weer weg: 1,2 · 10²⁴ / (10⁹ · 10⁶) = 1,2 · 10⁹ seconden, dus ongeveer 38 jaar. Twintig erbij bij n doet een miljoen keer snellere computer teniet.
+**c.** 2⁸⁰ is 2²⁰ ≈ 10⁶ keer zoveel als 2⁶⁰. Het voordeel van de snelle computer is weer weg: 1,2 · 10²⁴ / (10⁹ · 10⁶) = 1,2 · 10⁹ seconden, dus ongeveer 38 jaar. Bij n gaan er twintig bij: dat maakt het voordeel van een miljoen keer snellere computer weer ongedaan.
 
 ## Opdracht 3
 
@@ -48,7 +48,7 @@ Bij n = 7 is 202 groter dan 196, bij n = 8 en n = 9 niet. Daarna blijft het zo: 
 
 **a.** n = 50: 2⁵⁰ ≈ 1,13 · 10¹⁵; 50¹⁰ ≈ 9,8 · 10¹⁶, dus n¹⁰ is groter. n = 58: 2⁵⁸ ≈ 2,88 · 10¹⁷; 58¹⁰ ≈ 4,31 · 10¹⁷, dus n¹⁰ is nog groter. n = 59: 2⁵⁹ ≈ 5,76 · 10¹⁷; 59¹⁰ ≈ 5,11 · 10¹⁷, dus 2ⁿ is groter. Vanaf n = 59 (en daarna blijft dat zo).
 
-**b.** Een exponentiële groei haalt elke macht van n in, ook een hoge, alleen bij een grotere n. Op den duur wint exponentieel altijd.
+**b.** Een exponentiële groei haalt elke macht van n in, ook een hoge, alleen bij een grotere n. Uiteindelijk wint exponentieel altijd.
 
 ## Opdracht 6
 
@@ -56,13 +56,13 @@ Bij n = 7 is 202 groter dan 196, bij n = 8 en n = 9 niet. Daarna blijft het zo: 
 
 **b.** n = 40: ongeveer 1100 seconden, dus 18 minuten. n = 50: ongeveer 1,1 · 10⁶ seconden, dus ongeveer 13 dagen.
 
-**c.** Bij 100 cadeaus zijn het 2¹⁰⁰ combinaties: bijna 3000 keer de leeftijd van het heelal. Je zoekt een slimmer algoritme dat niet alle combinaties bekijkt (bijvoorbeeld door na te denken welke combinaties je al kunt overslaan). Voor dit soort problemen (rugzakprobleem) is een snel algoritme niet altijd bekend; dat komt terug in keuzethema G (les G1.6, P en NP), als je klas dat thema kiest.
+**c.** Bij 100 cadeaus zijn het 2¹⁰⁰ combinaties: bijna 3000 keer de leeftijd van het heelal. Je zoekt een slimmer algoritme dat niet alle combinaties bekijkt (bijvoorbeeld door na te gaan welke combinaties je kunt overslaan). Voor dit soort problemen (rugzakprobleem) is een snel algoritme niet altijd bekend; dat komt terug in keuzethema G (les G1.6, P en NP), als de klas dat thema kiest.
 
 ## Opdracht 7
 
 **a.** n = 20 is vier keer één erbij na n = 16: 2⁴ = 16 keer zoveel, dus ongeveer 16 · 0,09 = 1,4 seconden. Op een andere computer is 0,09 een ander getal; de factor 16 blijft.
 
-**b.** De tijden verdubbelen ongeveer bij elke n erbij, maar steeds iets meer dan dat: n = 20 kost eerder 20 dan 16 keer zoveel als n = 16 (bij het nalopen gemeten op een drukke computer: 0,065 s bij n = 16 en 1,5 s bij n = 20, een factor 23; de getallen verschillen per computer en per keer). Twee oorzaken. De computer doet ook andere dingen, dus elke meting schommelt. En het programma bekijkt bij elke combinatie alle n cadeaus: het doet n · 2ⁿ stappen, niet 2ⁿ. In O-notatie is dat O(n · 2ⁿ); de 2ⁿ bepaalt het beeld.
+**b.** De tijden verdubbelen ongeveer bij elke n erbij, maar steeds iets meer dan dat: n = 20 kost eerder 20 dan 16 keer zoveel als n = 16 (bij het nalopen gemeten op een drukke computer: 0,065 s bij n = 16 en 1,5 s bij n = 20, een factor 23; de getallen verschillen per computer en per keer). Er zijn twee oorzaken. De computer doet ook andere dingen, dus elke meting schommelt. En het programma bekijkt bij elke combinatie alle n cadeaus: het doet n · 2ⁿ stappen, niet 2ⁿ. In O-notatie is dat O(n · 2ⁿ); de 2ⁿ bepaalt het beeld.
 
 **c.** Met 1,4 seconden bij n = 20 en steeds een verdubbeling: n = 30 is 2¹⁰ = 1024 keer zoveel, ongeveer 1400 seconden; n = 31 ongeveer 2900 seconden; n = 32 ongeveer 5800 seconden, en dat is meer dan een uur. Je komt dus tot n = 31. Reken je de extra factor n mee, dan is het n = 30. Hoe dan ook: een uur wachten in plaats van een seconde levert maar ongeveer elf cadeaus extra op.
 

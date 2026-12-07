@@ -236,6 +236,7 @@ Slide 17 is de vooruitblik, in de laatste minuut: je programma kan nu kiezen, ma
 
 ## Materiaal
 
+- Unplugged-alternatief: [Dobbelen met booleans](https://www.informaticaunplugged.nl/de-werkvormen/dobbelen-met-booleans/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-NC-SA 4.0, ongeveer 20 minuten). Gebruik: Yahtzee-achtig spel met regels als NIET (3 OF 6). Haal de PowerPoint en het werkblad van de site; ze staan bewust niet in deze map.
 - Deck: `slides.md` in deze map (`npm run les -- D1.6` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.

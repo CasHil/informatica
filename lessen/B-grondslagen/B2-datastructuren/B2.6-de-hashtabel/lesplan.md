@@ -20,7 +20,7 @@
 - **B1.2** en **B1.7**: zoeken in een emmer is lineair zoeken; "gemiddeld halverwege" kennen ze van daar.
 - `ord(letter)` is nieuw: ik geef het als gegeven regel, de leerlingen gebruiken alleen het getal dat eruit komt, en op het werkblad staat de tabel met alle lettercodes. De betekenis (het nummer van een teken in de standaardcode) hoort bij C4.4; deze les belooft daar niets over.
 
-**Wat deze les niet doet.** Geen echte hashfuncties van Python, geen bewijs over gemiddelde kosten, geen open adressering. Python lost botsingen anders op dan deze les (hij zoekt in dezelfde tabel een andere plek in plaats van een lijstje per emmer) en hij gebruikt voor tekst een hashwaarde die per programmastart verschilt. Het idee, hashfunctie, botsing en een tabel die meegroeit, is hetzelfde. Dat zeg ik tegen de klas bij slide 12. Ik laat daarom `hash("Sam")` in Python niet zien: de uitkomst verschilt per keer en dat leidt af.
+**Wat deze les niet doet.** Geen echte hashfuncties van Python, geen bewijs over gemiddelde kosten, geen open adressering. Python lost botsingen anders op dan deze les (hij zoekt in dezelfde tabel een andere plek in plaats van een lijstje per emmer) en hij gebruikt voor tekst een hashwaarde die per programmastart verschilt. Het idee (hashfunctie, botsing en een tabel die meegroeit) is hetzelfde. Dat zeg ik tegen de klas bij slide 12. Ik laat daarom `hash("Sam")` in Python niet zien: de uitkomst verschilt per keer en dat leidt af.
 
 Woorden in deze les: **hashfunctie** (de regel van naam naar nummer), **emmer** (een vakje dat meer dan één sleutel kan bevatten), **botsing** (twee sleutels in dezelfde emmer), **hashtabel** (de rij emmers). De sleutels in de les zijn namen; de waarde laat ik in de slides weg, alleen de sleutel verhuist.
 
@@ -32,7 +32,7 @@ Aan het eind van deze les kan de leerling:
 2. uitleggen wat een botsing is, hoe een emmer die oplost, en het aantal vergelijkingen bepalen dat een zoektocht kost (ook als de emmer leeg is);
 3. verklaren waarom zoeken in een dictionary gemiddeld 1 stap kost en wanneer dat niet zo is (slechte hashfunctie, een tabel met te weinig emmers).
 
-Waarom dit ertoe doet: de dictionary is een van de meest gebruikte datastructuren in Python, en bijna elke programmeertaal heeft er een. Wie begrijpt hoe zoeken in één stap kan, weet ook wanneer het geen één stap is en waarom een lijst geen sleutel mag zijn. Het is ook de laatste structuur van B2 die we vergelijken: snel zoeken, maar zonder volgorde.
+Waarom dit ertoe doet: de dictionary is een van de meest gebruikte datastructuren in Python, en bijna elke programmeertaal heeft er een. Wie begrijpt hoe zoeken in één stap kan, weet ook wanneer het niet in één stap kan en waarom een lijst geen sleutel mag zijn. Het is ook de laatste structuur van B2 die we vergelijken: snel zoeken, maar zonder volgorde.
 
 De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de klas verzint eerst zelf een regel en ziet dat sommige regels beter spreiden dan andere. Daarna geef ik dat een naam.
 
@@ -57,13 +57,13 @@ Loopt de les uit: sla de tweede rij van slide 12 over (de eerste en de derde dra
 
 ## Voorkennis activeren
 
-**Slide 2, 3 minuten.** Eén ophaalvraag uit B2.5: welke bewerking kost bij een dictionary 1 stap en bij een lijst 10 000? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
+**Slide 2, 3 minuten.** Eén ophaalvraag uit B2.5: welke bewerking kost bij een dictionary 1 stap en bij een lijst 10 000? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk het bordje omhoog.
 
 - Goed antwoord: C (zoeken op naam).
 - Wie A kiest, kijkt naar de lijst, niet naar het verschil: opvragen op index is bij een lijst ook 1 stap, en bij een dictionary kan het niet.
 - Wie B kiest, verwart de dictionary met de keten: voorin invoegen kost bij de keten 2 stappen en bij de lijst 10 001; een dictionary kan het niet.
 - Wie D kiest, ziet niet dat toevoegen overal maar 1 of 2 stappen kost.
-- Vervolgvraag, mondeling: "Hoe kan een dictionary een naam vinden zonder alle namen langs te lopen?" Dat is het raadsel van vandaag. In B2.5 namen we het aan.
+- Vervolgvraag, mondeling: "Hoe kan een dictionary een naam vinden zonder alle namen langs te lopen?" Dat is het raadsel van vandaag. In B2.5 hebben we dat aangenomen.
 
 ## Uitleg in kleine stappen
 
@@ -74,24 +74,24 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 0 | 3, 4 | Een regel die van een naam een nummer maakt, en sommige regels spreiden beter (zelf ontdekt) | Nog geen namen voor dingen, geen Python |
 | 1 | 7 | De hashfunctie van de les: som van de lettercodes, rest bij delen door het aantal emmers | Geen botsingen, geen tabel |
 | 2 | 9, 10 | Een emmer kan meer dan één sleutel bevatten; zoeken is rekenen en dan één emmer bekijken | Geen groeien van de tabel |
-| 3 | 12 | Zoeken is snel zolang de emmers kort zijn: slechte functie of volle tabel maakt het traag | Geen bewijs, geen open adressering |
+| 3 | 12 | Zoeken is snel zolang de emmers kort zijn: een slechte functie of een volle tabel maakt het traag | Geen bewijs, geen open adressering |
 
 **Ontdekken: het spel (slide 3 en 4, 8 minuten).**
 
-1. Slide 3: tien namen en tien vakjes, 0 tot en met 9. Opdracht: verzin een regel die van elke naam een vakje maakt, zodat je een naam kunt terugvinden zonder te zoeken. Dezelfde naam moet altijd in hetzelfde vakje komen. Doel: de meeste namen in één vakje zo laag mogelijk.
+1. Slide 3: tien namen en tien vakjes, 0 tot en met 9. Opdracht: verzin een regel die van elke naam een vakje maakt, zodat je een naam kunt terugvinden zonder te zoeken. Dezelfde naam moet altijd in hetzelfde vakje komen. Doel: zo min mogelijk namen in het drukste vakje.
 2. In tweetallen, vier minuten, op papier. Ik loop rond en luister naar de regels: aantal letters, eerste letter, letters optellen.
 3. Een paar tweetallen noemen hun regel en hun drukste vakje. Ik schrijf de getallen op het bord.
-4. Slide 4: de drie regels, één per klik. Voor elke klik voorspelt de klas het drukste vakje. De uitkomsten: aantal letters 5 (vakje 4), eerste letter 3 (vakje 9), som van de lettercodes 2. Het gemiddeld aantal vergelijkingen: 2,4, 1,4 en 1,2.
-5. Een leerling zegt in eigen woorden wat er gebeurt: "als de regel de namen goed spreidt, hoef je maar in één vakje te kijken." Slide 5 geeft het de namen.
+4. Slide 4: de drie regels, één per klik. Vóór elke klik voorspelt de klas het drukste vakje. De uitkomsten: aantal letters 5 (vakje 4), eerste letter 3 (vakje 9), som van de lettercodes 2. Het gemiddelde aantal vergelijkingen is 2,4, 1,4 en 1,2.
+5. Een leerling zegt in eigen woorden wat er gebeurt: "als de regel de namen goed spreidt, hoef je maar in één vakje te kijken." Slide 5 geeft er de namen aan.
 
-Ik zeg tot slide 5 niets over hashfunctie, emmer of botsing. Vragen die helpen: "Wat gebeurt er met Sam en Sem?" (Bij de derde regel gaan ze uiteen.) "Wat kost zoeken in een lijst van tien namen?" (Gemiddeld 5,5.)
+Ik zeg tot slide 5 niets over een hashfunctie, emmers of botsingen. Vragen die helpen: "Wat gebeurt er met Sam en Sem?" (Bij de derde regel gaan ze uiteen.) "Wat kost zoeken in een lijst van tien namen?" (Gemiddeld 5,5.)
 
 ## Voordoen (hardop denken)
 
 **Slide 7, 4 minuten, plus controle 1.** De hashfunctie voor "Sem", 10 emmers. Eén klik per stap. Ik zeg elke ronde dezelfde drie zinnen:
 
 1. "Welke letter is aan de beurt?"
-2. "Wat is zijn code?"
+2. "Wat is de code?"
 3. "Wat is het totaal nu?"
 
 | Klik | Wat ik zeg |
@@ -118,7 +118,7 @@ Ik zeg erbij dat Sam 289 geeft, dus emmer 9, en Sem 293, dus emmer 3: bijna deze
 | 4 | "Luuk: 417, emmer 7. Daar zit Iris. Weer een botsing: Luuk komt achter Iris." |
 | 5 | "Daan: 372, emmer 2. Leeg, erin." |
 
-**Slide 10, 3 minuten.** Zoeken gaat zoals invoegen: reken de emmer uit en kijk alleen daar. Klik 1: Luuk, emmer 7, twee vergelijkingen. Klik 2: Nina, emmer 0, Lieke is niet Nina: een vergelijking, niet gevonden. Klik 3: Jip, emmer 1 is leeg: nul vergelijkingen. Ik benoem: we hebben nooit de andere emmers bekeken.
+**Slide 10, 3 minuten.** Zoeken gaat zoals invoegen: reken de emmer uit en kijk alleen daar. Klik 1: Luuk, emmer 7, twee vergelijkingen. Klik 2: Nina, emmer 0, Lieke is Nina niet: één vergelijking, niet gevonden. Klik 3: Jip, emmer 1 is leeg: nul vergelijkingen. Ik benoem: we hebben nooit de andere emmers bekeken.
 
 **Slide 12, 2 minuten.** De tabel met drie rijen (altijd 0: 1000 namen in één emmer, gemiddeld ongeveer 500 vergelijkingen; goede functie met 10 emmers: ongeveer 100 per emmer, ongeveer 50 vergelijkingen; goede functie met 1000 emmers: gemiddeld 1 per emmer, tussen 1 en 2 vergelijkingen). In een emmer met k namen zoek je gemiddeld halverwege, (k + 1) gedeeld door 2. Bij de derde rij zeg ik eerlijk dat ook een goede functie niet precies één naam per emmer geeft: sommige emmers blijven leeg, in andere zitten er twee of drie. Onze tien namen in tien emmers kwamen op 1,2. Het blijft een klein, vast getal, hoe groot de tabel ook is, en dat is wat B2.5 "1 stap" noemde. Ik zeg er twee dingen bij. Eén: daarom laat Python de tabel van een dictionary groeien zodra hij ongeveer twee derde vol is, en dan krijgt elke sleutel een nieuwe plek (opdracht 6). Twee: Python lost botsingen net anders op dan ons lijstje per emmer, en gebruikt een andere hashfunctie. De 1 uit B2.5 is dus het gewone geval bij een goede functie en een niet te volle tabel; in het ergste geval, alle sleutels in één emmer, kost zoeken n.
 
@@ -128,8 +128,8 @@ Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Welke emmer krijgt Eva (E = 69, v = 118, a = 97) bij 10 emmers? Opties 3, 4, 28, 284 | B (4) | 1 | Sem nog een keer, zonder animatie, de klas zegt de som voor |
-| 2 | 11 | Je zoekt Roos: hoeveel namen vergelijk je? | A (2) | 2 | Roos samen op het bord, kijken naar emmer 9 |
+| 1 | 8 | Welke emmer krijgt Eva (E = 69, v = 118, a = 97) bij 10 emmers? Opties 3, 4, 28, 284 | B (4) | 1 | Sem nog een keer, zonder animatie; de klas zegt de som voor |
+| 2 | 11 | Je zoekt Roos: hoeveel namen vergelijk je? | A (2) | 2 | Roos samen op het bord, alleen emmer 9 bekijken |
 | 3 | 13 | Wat maakt zoeken in een dictionary traag? | D (veel sleutels in dezelfde emmer) | 3 | Terug naar slide 12, rij 1 en rij 3 |
 | 4 | 14 | Lars in 7 emmers: welke emmer en hoeveel vergelijkingen? | emmer 3 en 2 vergelijkingen | 1 en 2 | Lars samen op het bord |
 
@@ -173,7 +173,7 @@ Minuten in de les: basis 5 + 3 + 2 = 10; verdieping 4 + 2 + 4 = 10. Een rekenmac
 
 1. Lot (L = 76, o = 111, t = 116): welke emmer bij 7 emmers? (doel 1). Antwoord: 76 + 111 + 116 = 303, 303 % 7 = 2 (7 × 43 = 301), emmer 2. Een nieuwe naam, niet Eva van controle 1: daar kwam bij 10 emmers ook 4 uit, dus dat zou niets meten.
 2. Wat is een botsing, en wat doet de tabel ermee? (doel 2). Antwoord: twee sleutels met dezelfde emmer; ze staan allebei in die emmer en bij zoeken vergelijk je ze één voor één.
-3. Waarom zoekt een dictionary meestal in 1 stap, en wanneer niet? (doel 3). Antwoord: de hashfunctie wijst direct de emmer aan met maar een paar sleutels; het is traag als bijna alle sleutels in één emmer zitten.
+3. Waarom zoekt een dictionary meestal in 1 stap, en wanneer niet? (doel 3). Antwoord: de hashfunctie wijst direct de emmer aan, en daarin staan maar een paar sleutels; het is traag als bijna alle sleutels in één emmer zitten.
 4. Wat snap je nog niet helemaal?
 
 Na de les sorteer ik de briefjes op vraag 3. Wie alleen "de hashfunctie" schrijft zonder "wanneer niet", krijgt opdracht 3d terug als huiswerk.
@@ -193,7 +193,7 @@ Na de les sorteer ik de briefjes op vraag 3. Wie alleen "de hashfunctie" schrijf
 | Misconceptie | Hoe je hem herkent | Wat helpt |
 | --- | --- | --- |
 | Een dictionary vindt altijd in 1 stap | Zegt "altijd 1" bij opdracht 3d | Slide 12, rij 1: alles in één emmer |
-| Twee namen in één emmer gaat fout of is een fout | Verwijdert de eerste naam bij een botsing | Slide 9, klik 3: Roos komt achter Sam, niemand verdwijnt |
+| Twee namen in één emmer is een fout | Verwijdert de eerste naam bij een botsing | Slide 9, klik 3: Roos komt achter Sam, niemand verdwijnt |
 | De hashwaarde is het aantal vergelijkingen | Antwoord D bij moment 2 | Slide 10: emmer 7 is een plek, de vergelijkingen zijn het aantal namen dat je bekijkt |
 | Namen die op elkaar lijken komen in dezelfde emmer | Zegt dit bij moment 3 (antwoord C) | Slide 7: Sam en Sem komen in emmer 9 en 3 |
 | De hashfunctie van Python is de som van de lettercodes | Neemt het over buiten de les | Slide 12: Python gebruikt een andere functie en lost botsingen anders op |
@@ -202,11 +202,12 @@ Na de les sorteer ik de briefjes op vraag 3. Wie alleen "de hashfunctie" schrijf
 
 ## Materiaal
 
+- Unplugged-alternatief: [Zeeslag](https://www.informaticaunplugged.nl/de-werkvormen/zeeslag/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-NC-SA 4.0, ongeveer 20 minuten). Gebruik: ronde 3 (hashing) als ontdekopening. Haal de PowerPoint en het werkblad van de site; ze staan bewust niet in deze map.
 - Deck: `slides.md` in deze map (`npm run les -- B2.6` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, met de tabel met lettercodes, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python voor opdracht 4, 6d en 7, als huiswerk.
-- Slide 4, 7, 9, 10 en 12 hangen aan het kliknummer: ze tonen bij terug klikken en springen hetzelfde beeld. Bedien ze in het venster dat de klas ziet.
+- Slide 4, 7, 9, 10 en 12 hangen aan het kliknummer: ze tonen bij teruggaan of overslaan van klikken hetzelfde beeld. Bedien ze in het venster dat de klas ziet.
 - Rekenmachines (de gewone van wiskunde) voor het optellen van de lettercodes en de rest bij delen door 7.
 - Foutmelding in opdracht 5: `TypeError: unhashable type: 'list'` (nagelopen met Python 3.11, 3.12 en 3.13). De laatste regel is in alle versies van Python 3 gelijk; vanaf Python 3.11 staat er in de melding ook een regel met `^` onder het stuk code waar het misging, in oudere versies ontbreekt die regel. Vanaf Python 3.14 is de laatste regel langer: `TypeError: cannot use 'list' as a dict key (unhashable type: 'list')`; dat is niet nagelopen, er was bij het nakijken geen 3.14 beschikbaar. Het werkblad noemt daarom alleen het stuk `unhashable type: 'list'`, dat in elke versie staat.
 - De som van de lettercodes is geen hashfunctie die Python gebruikt; hij is gekozen omdat leerlingen hem met de hand kunnen uitrekenen. Python heeft een eigen functie en lost botsingen anders op. De uitspraak "een dictionary groeit als hij ongeveer twee derde vol is" is nagelopen met `sys.getsizeof` in CPython 3.11, 3.12 en 3.13 (het programma van opdracht 6d): de dictionary wordt groter bij de 1e sleutel (de lege dictionary krijgt zijn eerste tabel) en daarna bij de 6e, 11e, 22e, 43e en 86e sleutel. Dat past bij een tabel van 8, 16, 32, 64 en 128 plekken die groeit zodra er meer dan twee derde gevuld zou raken (5 van 8, 10 van 16, 21 van 32, 42 van 64, 85 van 128). Andere Python-implementaties en toekomstige versies kunnen andere getallen geven.

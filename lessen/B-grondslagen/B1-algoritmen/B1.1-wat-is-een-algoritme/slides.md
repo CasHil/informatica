@@ -32,7 +32,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit S.2, de les over het stappenplan aan het
 Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is B: een van de drie opdrachten die hij kent, op één manier uit te voeren.
 Wie A kiest, denkt dat de robot weet waar hij heen moet. Wie C kiest, ziet niet dat "een stukje" op meer manieren kan. Wie D kiest, is het huisje vergeten: de robot vult nooit iets in.
-Mondeling: "Hoe heette zo'n lijst opdrachten?" Een stappenplan. "En als de computer het uitvoert?" Een programma.
+Mondeling: "Hoe heette zo'n lijst met opdrachten?" Een stappenplan. "En als de computer het uitvoert?" Een programma.
 Brug: "Je hoort vaak: het algoritme van TikTok. Vandaag zoeken we uit wat dat woord precies betekent. Het begint bij de kassa."
 -->
 
@@ -63,7 +63,7 @@ ONTDEKKEN (0:04 tot 0:11). Drie minuten schrijven. Ik zeg NIET "voor elk bedrag"
 Daarna ben ik de kassa (4 minuten). "Er komt een nieuwe klant. Die krijgt 140 cent terug." Ik voer het plan van een tweetal letterlijk uit op het bord.
 "Geef 50, 20, 10, 5": ik geef 85 cent. "Maar de klant krijgt 140." Werkt alleen voor 85.
 "Pak de grootste munt": ik pak 2 euro. Te veel. Er mist "die past".
-Een plan zonder einde: na 100, 20, 20 blijf ik bij de la staan. "Er staat niet wanneer ik ophoud."
+Een plan zonder einde: na 100, 20, 20 blijf ik bij de la staan. "Er staat nergens wanneer ik moet ophouden."
 Een plan dat werkt: 100, 20, 20. "Werkt het ook voor 35?" 20, 10, 5.
 Loopt de les uit: maar één plan uitvoeren.
 -->
@@ -73,7 +73,7 @@ layout: statement
 build: words
 ---
 
-# Een goed plan werkt voor <Marker>elk</Marker> bedrag, en stopt
+# Een goed plan werkt voor <Marker>elk</Marker> bedrag en stopt
 
 <!--
 ONTDEKKEN (0:11 tot 0:13). Eerst de wisbordjes: "Wat moet een goed stappenplan kunnen, behalve precies zijn? Een paar woorden."
@@ -138,8 +138,8 @@ Je doet precies wat er op de shampoofles staat.
 CONTROLE 1 (0:16 tot 0:18). Wisbordjes, tegelijk omhoog. Doel 1.
 Goed is C. Vraag: "Welke eis mist?" Het stopt niet.
 Wie A of B kiest, vult zelf een einde in. Precies wat de robot nooit doet.
-Wie D kiest, zoekt een andere fout ("wat is inwrijven?"). Dat is waar, maar het grote probleem: nergens staat wanneer je stopt.
-Minder dan 80% goed: "Waar staat wanneer je ophoudt?" Vergelijk met stap 2 van het wisselgeld, straks.
+Wie D kiest, zoekt een andere fout ("wat is inwrijven?"). Dat klopt, maar het grote probleem is dat nergens staat wanneer je stopt.
+Minder dan 80% goed: "Waar staat wanneer je ophoudt?" Vergelijk het met stap 2 van het wisselgeld, zo meteen.
 -->
 
 ---

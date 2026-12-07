@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Eén klus, drie structuren: wie heeft het minste stappen nodig?
+ * Eén klus, drie structuren: wie heeft de minste stappen nodig?
  * `scenario`: nummer in kosten.ts (0 telefoonboek, 1 afspeellijst, 2 laatst geopend, 3 nieuwsfeed).
  * Zonder `rekenen`: klik 1 toont de totalen en de winnaar (zet `clicks: 1`).
  * Met `rekenen`: één klik per deel van de som, daarna de totalen en de winnaar

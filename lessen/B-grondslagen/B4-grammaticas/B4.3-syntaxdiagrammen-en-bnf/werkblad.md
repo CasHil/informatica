@@ -81,7 +81,7 @@ In Python mag een naam ook cijfers bevatten, zoals `a1`, zolang hij maar met een
 
 ## Opdracht 6: haakjes (vwo)
 
-Een taal van sommen met haakjes. Een cijfer is 0 tot en met 9.
+Een taal voor sommen met haakjes. Een cijfer is 0 tot en met 9.
 
 ```text
 <expr> ::= <cijfer> | "(" <expr> "+" <expr> ")"
@@ -91,12 +91,12 @@ Een taal van sommen met haakjes. Een cijfer is 0 tot en met 9.
 
 **b.** Teken het diagram van `<expr>`. Wat valt op aan het diagram?
 
-**c.** Kun je deze taal ook met alleen lussen (`*` en `+`) en zonder dat `<expr>` zichzelf noemt beschrijven? Leg uit waarom wel of niet. Denk aan de haakjes.
+**c.** Kun je deze taal ook beschrijven met alleen lussen (`*` en `+`), zonder dat `<expr>` zichzelf noemt? Leg uit waarom wel of niet. Denk aan de haakjes.
 
 ## Opdracht 7: Python zelf testen (extra of huiswerk, computer nodig)
 
-**a.** Typ in Thonny (of de Python-omgeving van school) deze regels, een voor een: `x=007`, `a1=5`, `x=0`, `ab=42`. Welke geven een SyntaxError? Past dat bij de regels van de minitaal?
+**a.** Typ in Thonny (of de Python-omgeving van school) deze regels, één voor één: `x=007`, `a1=5`, `x=0`, `ab=42`. Welke geven een SyntaxError? Past dat bij de regels van de minitaal?
 
-**b.** Waar is Python's taal groter dan de minitaal? Noem twee verschillen die je bij opdracht 7a of 5 hebt gezien.
+**b.** Waar is de taal van Python groter dan de minitaal? Noem twee verschillen die je bij opdracht 5 of 7a hebt gezien.
 
-**c.** Zoek in de documentatie van Python (docs.python.org, bij "Lexical analysis", het stukje "Integer literals") de echte regel voor `decinteger`. Welk teken staat er in dat in onze versie ontbreekt?
+**c.** Zoek in de documentatie van Python (docs.python.org, bij "Lexical analysis", het stukje "Integer literals") de echte regel voor `decinteger`. Welk teken staat in die regel dat in onze versie ontbreekt?

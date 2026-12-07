@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-Afspraak: een hoofdletterwoord is een nonterminal (moet nog worden vervangen). Alles anders is een terminal (blijft staan). Je vervangt steeds het meest linkse hoofdletterwoord. Een streepje `|` betekent "of".
+Afspraak: een hoofdletterwoord is een nonterminal (moet nog worden vervangen). Al het andere is een terminal (blijft staan). Je vervangt steeds het meest linkse hoofdletterwoord. Een streepje `|` betekent "of".
 
 ## Opdracht 1: samen woorden maken
 
@@ -96,6 +96,6 @@ Het startsymbool is TIJD. De dubbele punt is een terminal.
 
 **a.** Typ in Thonny (of de Python-omgeving van school) elk van deze getallen apart in de shell en schrijf op wat er gebeurt: `0`, `00`, `07`, `70`, `700`, `4 2`.
 
-**b.** Schrijf in één zin op wat jij denkt dat Python's regel voor een getal is.
+**b.** Schrijf in één zin op wat jij denkt dat de regel van Python voor een getal is.
 
 **c.** Bedenk zelf een regel in Python die met een SyntaxError stopt, en leg uit welke regel van Python je overtreedt.

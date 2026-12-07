@@ -18,7 +18,7 @@ Na stap 4 staan er alleen terminals: A07 is een woord.
 
 **b.** C99: PLEK → LETTER CIJFER CIJFER, LETTER → C, CIJFER → 9, CIJFER → 9. Dat zijn vier regeltoepassingen in totaal. Let op de volgorde: steeds het meest linkse hoofdletterwoord.
 
-**c.** Elk woord met een letter A, B of C gevolgd door twee cijfers, bijvoorbeeld B42. Bijna-woorden: A7 (te weinig cijfers), D12 (D is geen LETTER), 12A (verkeerde volgorde), AB1 (twee letters). Laat de leerling zeggen welke regel er niet te gebruiken is.
+**c.** Elk woord met een letter A, B of C gevolgd door twee cijfers, bijvoorbeeld B42. Bijna-woorden: A7 (te weinig cijfers), D12 (D is geen LETTER), 12A (verkeerde volgorde), AB1 (twee letters). Laat de leerling zeggen welke regel niet past.
 
 ## Opdracht 2
 

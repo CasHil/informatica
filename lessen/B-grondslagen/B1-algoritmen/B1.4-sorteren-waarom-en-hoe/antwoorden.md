@@ -14,7 +14,7 @@ Beginvolgorde 61, 18, 4, 37, 12, 29, 85, 50. Het kan met **7 wissels**, en niet 
 | 6 | 50 (plek 7) | 5 en 7 | 4 12 18 29 37 50 85 61 |
 | 7 | 61 (plek 7) | 6 en 7 | 4 12 18 29 37 50 61 85 |
 
-Voor de docent: in deze beginvolgorde zet elke wissel precies één kaartje goed (wiskundig: de kaartjes vormen één kringetje van acht). Daarom is 7 het minimum.
+Voor de docent: in deze beginvolgorde zet elke wissel precies één kaartje goed (de kaartjes vormen één cyclus van acht). Daarom is 7 het minimum.
 
 ## Opdracht 1
 
@@ -42,7 +42,7 @@ Veelgemaakte fouten: in ronde 2 de kleinste naar plek 0 wisselen (dan raak je 8 
 
 Vier wissels.
 
-**b.** Vier rondes en nul wissels. Het algoritme merkt niet dat de rij al klaar was: het zoekt in elke ronde toch de kleinste, en kijkt daarvoor alle kaarten van het ongesorteerde deel langs.
+**b.** Vier rondes en nul wissels. Het algoritme merkt niet dat de rij al klaar was: het zoekt in elke ronde toch de kleinste, en bekijkt daarvoor alle kaarten van het ongesorteerde deel.
 
 ## Opdracht 3
 
@@ -78,7 +78,7 @@ Veelgemaakte fout: `print(sorteer(getallen))`. Dat print `None`, want `sorteer` 
 
 ## Opdracht 5
 
-**a.** Nee. Eén keer lineair zoeken kost hoogstens 28 vergelijkingen; sorteren kost meer, want ronde 1 bekijkt alle 28 al.
+**a.** Nee. Eén keer lineair zoeken kost hoogstens 28 vergelijkingen; sorteren kost meer, want de eerste ronde bekijkt alle 28 namen al (27 vergelijkingen).
 
 **b.** Ja. De app zoekt heel vaak in dezelfde lijst. Eén keer sorteren, daarna elke zoekvraag binair: ongeveer 18 vergelijkingen in plaats van tot 200 000.
 
@@ -94,13 +94,13 @@ Bij b: 200 000 halveren tot 1 gaat 18 keer (2¹⁷ = 131 072 is kleiner dan 200 
 
 **b.** Elke ronde doet hoogstens één wissel, en er zijn n − 1 rondes.
 
-**c.** Bijvoorbeeld 4, 12, 18, 29, 37, 50, 85, 61: alleen 85 en 61 staan verkeerd. Ja: in ronde 1 tot en met 6 ligt de kleinste al vooraan, er wordt niet gewisseld. In ronde 7 wisselen 85 en 61. Wel kijkt het algoritme in elke ronde alle kaarten rechts langs.
+**c.** Bijvoorbeeld 4, 12, 18, 29, 37, 50, 85, 61: alleen 85 en 61 staan verkeerd. Ja: in ronde 1 tot en met 6 ligt de kleinste al vooraan, er wordt niet gewisseld. In ronde 7 wisselen 85 en 61. Het algoritme bekijkt wel in elke ronde alle kaarten rechts.
 
 ## Opdracht 7
 
 **a.** `["Daan", "Noor", "Sam", "Yara"]`. Python kan teksten vergelijken met `<`: op alfabet, teken voor teken. Let op: hoofdletters komen voor kleine letters, dus `"yara"` zou achter `"Yara"` en ook achter `"Sam"` komen.
 
-**b.** In `plek_van_kleinste`, regel 4: `<` wordt `>` (zie opdracht 3b). Netter is ook de namen te veranderen (`plek_van_grootste`).
+**b.** In `plek_van_kleinste`, regel 4: `<` wordt `>` (zie opdracht 3b). Netter is het ook om de naam aan te passen (`plek_van_grootste`).
 
 ## Exit-ticket
 

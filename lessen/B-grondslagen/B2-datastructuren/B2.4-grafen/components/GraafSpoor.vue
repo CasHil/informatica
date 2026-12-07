@@ -59,7 +59,7 @@ const beelden = computed<Beeld[]>(() => {
       ronde: { ...ronde }, gedachte: delen.join(' '), gekozenKanten: ks,
     })
   }
-  uit[uit.length - 1].gedachte += ' De wachtrij is leeg: klaar.'
+  uit[uit.length - 1].gedachte += ' De wachtrij is leeg, dus ik ben klaar.'
   return uit
 })
 

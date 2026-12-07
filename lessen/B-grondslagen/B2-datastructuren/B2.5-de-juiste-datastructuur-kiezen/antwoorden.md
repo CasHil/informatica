@@ -75,7 +75,7 @@ Namen van nummers en steden mogen anders zijn.
 
 **b.** Gewone lijst: z × 10 000 + t × 1. Gesorteerde lijst: z × 14 + t × 10 015. De gesorteerde lijst wint als 14z + 10 015t < 10 000z + t, dus als 10 014t < 9986z, dus als z groter is dan ongeveer 1,003 × t. Kort: de gesorteerde lijst wint zodra je iets vaker zoekt dan toevoegt. Een leerling die "als je vaker zoekt dan toevoegt" schrijft, heeft het.
 
-**c.** Een gesorteerde lijst en een zoekboom houden de sleutels op volgorde. Dat levert iets op wat een dictionary niet kan: alle namen van K tot en met M ophalen, de eerste tien alfabetisch, of de eerstvolgende naam na "Mees". Een dictionary zoekt alleen op de exacte sleutel. De zwakke plek van de zoekboom: hij is alleen snel als hij in balans is. Voeg je de namen op volgorde in, dan wordt hij scheef, een keten, en kost zoeken weer hoogstens 10 000 stappen (B2.3).
+**c.** Een gesorteerde lijst en een zoekboom houden de sleutels op volgorde. Dat levert iets op wat een dictionary niet kan: alle namen van K tot en met M ophalen, de eerste tien alfabetisch, of de eerstvolgende naam na "Mees". Een dictionary zoekt alleen op de exacte sleutel. De zwakke plek van de zoekboom: hij is alleen snel als hij in balans is. Voeg je de namen op volgorde in, dan wordt hij scheef: een keten, en zoeken kost weer hoogstens 10 000 stappen (B2.3).
 
 ## Opdracht 6
 

@@ -38,7 +38,7 @@ Veelgemaakte fouten: een lettercode verkeerd opzoeken (de hoofdletter en de klei
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | namen | Max | Anne, Bram, Noor | | | | Nina | Cato |
 
-**c.** Emmer 1, met drie namen (Anne, Bram, Noor). Anne en Bram hebben dezelfde som (386), dat is toeval.
+**c.** Emmer 1, met drie namen (Anne, Bram, Noor). Anne en Bram hebben dezelfde som (386): dat is toeval.
 
 **d.** Noor: emmer 1, de derde naam: **3 vergelijkingen**. Tim: 84 + 105 + 109 = 298, 298 % 7 = 4 (7 × 42 = 294). Emmer 4 is leeg: **0 vergelijkingen**, Tim zit er niet in.
 
@@ -79,7 +79,7 @@ Veelgemaakte fout: `vergeleken` pas na de `if` ophogen. Dan telt de vergelijking
 
 **a.** Nieuwe som: 289 + 284 = 573 (Sam is 289, Eva is 284). 573 % 10 = 3. Python zoekt nu in emmer 3, terwijl de sleutel nog in emmer 9 staat.
 
-**b.** Python kijkt in de verkeerde emmer en vindt de sleutel niet meer: de waarde is kwijt, ook al staat hij nog in de tabel. Daarom staan alleen sleutels toe die niet kunnen veranderen.
+**b.** Python kijkt in de verkeerde emmer en vindt de sleutel niet meer: de waarde is kwijt, ook al staat hij nog in de tabel. Daarom staat Python alleen sleutels toe die niet kunnen veranderen.
 
 **c.** Een tekst of getal verandert niet nadat je hem hebt gemaakt. Zijn hashwaarde blijft dus gelijk, en hij blijft in de goede emmer.
 
@@ -89,7 +89,7 @@ Veelgemaakte fout: `vergeleken` pas na de `if` ophogen. Dan telt de vergelijking
 
 **b.** Bij 10 emmers: 293 % 10 = 3. Bij 20 emmers: 293 % 20 = 13 (20 × 14 = 280, rest 13). De emmer hangt af van het aantal emmers, dus als de tabel groter wordt, moet elke sleutel opnieuw uitgerekend en verplaatst worden. Laat je hem staan, dan zoekt Python bij de nieuwe tabel in de verkeerde emmer.
 
-**c.** De tabel groeit steeds minder vaak: 10, 20, 40, 80 enzovoort. Groeien kost veel stappen, maar als je die over alle toevoegingen verdeelt, komt er maar een paar stappen per sleutel bij. Zo blijft de tabel dun gevuld en kost zoeken gemiddeld ongeveer 1 stap. Het is dezelfde redenering als bij `append` in B2.1, opdracht 6: bij verdubbelen verhuist elke sleutel gemiddeld maar een paar keer.
+**c.** De tabel groeit steeds minder vaak: 10, 20, 40, 80 enzovoort. Groeien kost veel stappen, maar als je die over alle toevoegingen verdeelt, komen er maar een paar stappen per sleutel bij. Zo blijft de tabel dun gevuld en kost zoeken gemiddeld ongeveer 1 stap. Het is dezelfde redenering als bij `append` in B2.1, opdracht 6: bij verdubbelen verhuist elke sleutel gemiddeld maar een paar keer.
 
 **d.** De dictionary groeit bij sleutel 1, 6, 11, 22, 43 en 86 (nagelopen met CPython 3.11, 3.12 en 3.13; het aantal bytes verschilt per versie, de sleutels niet). Bij sleutel 1 krijgt de lege dictionary zijn eerste tabel, van 8 plekken. Daarna: de tabel van 8 groeit als de 6e sleutel komt, er staan er dan 5 in. De tabel van 16 groeit bij 10 sleutels, die van 32 bij 21, die van 64 bij 42, die van 128 bij 85. Dat is steeds ongeveer twee derde van de tabel: Python wacht niet tot de tabel vol is, want een volle tabel geeft veel botsingen.
 

@@ -18,7 +18,7 @@ vrienden = {
 
 ## Opdracht 1: samen breedte eerst
 
-Regels: pak de eerste uit de wachtrij. Kijk naar zijn buren, in de volgorde van de lijst. Een buur die nog niet bij bezocht staat, komt achteraan in de wachtrij en bij bezocht.
+Regels: pak de eerste uit de wachtrij. Bekijk zijn buren, in de volgorde van de lijst. Een buur die nog niet bij bezocht staat, komt achteraan in de wachtrij en bij bezocht.
 
 **a.** Begin bij **Tim**. De eerste regel is ingevuld.
 
@@ -34,7 +34,7 @@ Regels: pak de eerste uit de wachtrij. Kijk naar zijn buren, in de volgorde van 
 
 Volgorde waarin de knopen uit de wachtrij kwamen: ..........................................
 
-**b.** Begin nu alleen bij **Yara**. Gebruik dezelfde tabel op de achterkant.
+**b.** Begin nu alleen bij **Yara**. Maak dezelfde tabel op de achterkant.
 
 Volgorde: ..........................................
 
@@ -65,7 +65,7 @@ Hoeveel enen staan er in totaal? ........ Hoeveel kanten heeft de graaf? .......
 
 **a.** Een school heeft 600 leerlingen. Elke leerling is bevriend met ongeveer 10 anderen. Hoeveel vakjes heeft de matrix? Hoeveel plekken hebben alle lijsten samen?
 
-**b.** (huiswerk) Een klas van 20 leerlingen waar bijna iedereen elkaar kent. Welke opslag past? Reken met getallen en leg in twee zinnen uit waarom.
+**b.** (huiswerk) Een klas van 20 leerlingen waarin bijna iedereen elkaar kent. Welke opslag past? Reken met getallen en leg in twee zinnen uit waarom.
 
 **c.** (vwo) Een graaf heeft n knopen en elke knoop heeft gemiddeld d buren. Hoeveel vakjes heeft de matrix? Hoeveel plekken hebben de lijsten samen? Bij welke d zijn ze ongeveer even groot?
 
@@ -111,7 +111,7 @@ def breedte_eerst(graaf, start):
 
 **a.** Voorspel wat `print(breedte_eerst(vrienden, "Tim"))` laat zien. Typ de code met de dictionary `vrienden` van de eerste bladzijde over en controleer.
 
-**b.** Wat zou er gebeuren als je de regel `if buur not in bezocht:` weglaat (de twee regels eronder blijven, nu zonder inspringen naar de `if`)? Voorspel eerst. Test het daarna op `{"A": ["B"], "B": ["A"]}` met start `"A"` en stop het programma met de stopknop.
+**b.** Wat zou er gebeuren als je de regel `if buur not in bezocht:` weglaat (de twee regels eronder blijven staan, maar springen niet meer in)? Voorspel eerst. Test het daarna op `{"A": ["B"], "B": ["A"]}` met start `"A"` en stop het programma met de stopknop.
 
 **c.** (vwo) Pas de functie aan. Hij geeft nu een dictionary terug met per knoop de ronde (het aantal kanten vanaf de start), bijvoorbeeld `{"Tim": 0, "Lieke": 1, ...}`. Tip: begin met `afstand = {start: 0}`, en gebruik `buur not in afstand`.
 

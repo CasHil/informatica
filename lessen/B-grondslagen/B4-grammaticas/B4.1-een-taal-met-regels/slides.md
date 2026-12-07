@@ -114,7 +114,7 @@ build: words
 
 # Een grammatica is een stel <Marker>regels</Marker> die woorden maakt
 
-De woorden samen vormen de taal.
+Alle woorden samen vormen de taal.
 
 <!--
 ONTDEKKEN, de naam (0:11). Net hebben ze het zelf gedaan: twee regels, honderden woorden. Nu krijgt het een naam: grammatica. Alle woorden die de regels kunnen maken samen heten de taal.
@@ -131,8 +131,8 @@ clicks: 3
 <Stagger :at="1">
 
 - Met regels een woord maken
-- Nonterminals aanwijzen; uitleggen waarom het eindeloos kan
-- Een regel aanvullen zodat de taal verandert
+- Nonterminals aanwijzen en uitleggen waarom het eindeloos kan
+- Een regel aanvullen, zodat de taal verandert
 
 </Stagger>
 
@@ -144,7 +144,7 @@ Doel 1 controleer ik met controle 2 en 4, doel 2 met controle 1, doel 3 met cont
 
 ---
 
-# Een regel zegt: vervang het linker door het rechter
+# Een regel zegt: vervang de linkerkant door de rechterkant
 
 <div class="rg">
 
@@ -209,7 +209,7 @@ Minder dan 80% goed: terug naar de twee slides ervoor, met de vraag "kun je dit 
 clicks: 4
 ---
 
-# Begin bij SOM en stop bij alleen terminals
+# Begin bij SOM en stop als er alleen terminals staan
 
 <Bouwen
   start="SOM"
@@ -272,7 +272,7 @@ Minder dan 80% goed: nog één keer samen bouwen op het bord: 5+1.
 <!--
 UITLEG stap 3 (0:23 tot 0:25). Eén nieuw idee: een regel waar dezelfde nonterminal rechts weer in staat.
 "Kijk naar rechts: daar staat SOM weer. Elke keer dat ik die regel kies, komt er een plus en een cijfer bij. Ik mag dat zo vaak doen als ik wil."
-Klik: dit zijn woorden die uit één cijfer worden gebouwd. De regel is een herhaling in één regel, net als een while in Python.
+Klik: dit zijn woorden die uit één cijfer worden gebouwd. De regel is een herhaling in één regel, net als een while-lus in Python.
 Een regel maakt zo een taal die nooit af is, terwijl de grammatica zelf maar twee regels heeft.
 -->
 
@@ -311,7 +311,7 @@ Startsymbool: PLEK. Zoals A07 of C99.
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:26 tot 0:30), doel 1. Werkblad opdracht 1 en 2.
 Ik doe, wij doen, jij doet: ik bouw A07 hardop op het bord. Dan bouwen de tweetallen C99 (wij doen). Dan schrijft iedereen alleen een woord van de Stallingtaal en een bijna-woord dat er niet in zit, op het wisbordje (jij doet).
-Controle: ik loop langs de bordjes. Goede woorden hebben een letter A, B of C en daarna twee cijfers. Veel gemaakte fouten: A7 (te kort), D12 (D is geen LETTER), 12A (volgorde omgedraaid).
+Controle: ik loop langs de bordjes. Goede woorden hebben een letter A, B of C en daarna twee cijfers. Veelgemaakte fouten: A7 (te kort), D12 (D is geen LETTER), 12A (volgorde omgedraaid).
 Klik: het startsymbool en twee voorbeelden, na de controle.
 Minder dan 80% goed: opdracht 1 samen doen, ronde voor ronde met de regels op het bord.
 -->
@@ -351,7 +351,7 @@ clicks: 4
 <!--
 UITLEG echte taal (0:33 tot 0:36). Geen nieuw begrip: we passen het idee van de les toe op Python zelf.
 Per rij: de klas zegt ja of nee (duim omhoog of omlaag), dan klik ik. Daarna typ ik 007 echt in Python om de foutmelding te laten zien. Python 3.11 en nieuwer geeft: SyntaxError: leading zeros in decimal integer literals are not permitted; use an 0o prefix for octal integers.
-"Python heeft ook een regelboek, en dat stelt het getal 007 niet toe. Wij schrijven de echte regel in B4.3 op." Dat is een belofte aan B4.3, dat die les inderdaad invult.
+"Python heeft ook een regelboek, en dat staat het getal 007 niet toe. Wij schrijven de echte regel in B4.3 op." Dat is een belofte aan B4.3, die die les moet inlossen.
 Vraag: "Wat denk je dat de regel voor een getal is?" Laat twee leerlingen gokken, zonder te beoordelen.
 -->
 

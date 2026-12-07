@@ -19,9 +19,9 @@ Alle code is met Python 3.13 uitgevoerd en alle uitkomsten zijn nagerekend. Dat 
 | | taal | kan het? | reden |
 | --- | --- | --- | --- |
 | a | hoogstens 3 a's | ja | Er is een grens (3): vier toestanden (0, 1, 2 of 3 a's gezien). Een vierde a heeft geen pijl. |
-| b | evenveel a's als b's | nee | Het aantal a's kan elk getal zijn, dus er is geen grens. Zelfde argument als bij a<sup>n</sup>b<sup>n</sup>: a<sup>i</sup> en a<sup>j</sup> samen, staart b<sup>i</sup>. |
-| c | begint met aa, eindigt op bb | ja | Alleen het begin (de eerste twee symbolen) en de laatste twee symbolen telt; dat is een vaste, kleine hoeveelheid. |
-| d | precies 1000 symbolen | ja | Er is een grens: 1000. Dat zijn ongeveer 1001 toestanden, veel maar eindig. |
+| b | evenveel a's als b's | nee | Het aantal a's kan elk getal zijn, dus er is geen grens. Hetzelfde argument als bij a<sup>n</sup>b<sup>n</sup>: a<sup>i</sup> en a<sup>j</sup> samen, staart b<sup>i</sup>. |
+| c | begint met aa, eindigt op bb | ja | Alleen het begin (de eerste twee symbolen) en de laatste twee symbolen tellen; dat is een vaste, kleine hoeveelheid. |
+| d | precies 1000 symbolen | ja | Er is een grens: 1000. Dat zijn ruim 1000 toestanden, veel maar eindig. |
 | e | omgekeerd gelijk (palindroom) | nee | Je moet de eerste helft onthouden om de tweede helft te vergelijken, en die kan elke lengte hebben. Argument: a<sup>i</sup>b en a<sup>j</sup>b met dezelfde toestand; de staart a<sup>i</sup> maakt a<sup>i</sup>ba<sup>i</sup> een palindroom en a<sup>j</sup>ba<sup>i</sup> niet. |
 
 Veelgemaakte fout bij d: "te groot". 1000 is een eindig getal, een automaat met 1001 toestanden bestaat. Het gaat niet om hoe groot, maar om of er een grens is.
@@ -45,7 +45,7 @@ Veelgemaakte fout bij d: "te groot". 1000 is een eindig getal, een automaat met 
 4. Dezelfde toestand, dezelfde staart b<sup>i</sup>: dus hetzelfde antwoord (allebei geaccepteerd of allebei afgewezen).
 5. Een tegenspraak; er bestaat geen eindige automaat voor a<sup>n</sup>b<sup>n</sup>.
 
-**b.** Zelfde voorvoegsels a<sup>0</sup>, ..., a<sup>k</sup>; staart b<sup>i</sup>. a<sup>i</sup>b<sup>i</sup> heeft evenveel a's als b's, a<sup>j</sup>b<sup>i</sup> niet.
+**b.** Dezelfde voorvoegsels a<sup>0</sup>, ..., a<sup>k</sup>; staart b<sup>i</sup>. a<sup>i</sup>b<sup>i</sup> heeft evenveel a's als b's, a<sup>j</sup>b<sup>i</sup> niet.
 
 **c.** Ook hier eindigen twee van de voorvoegsels a<sup>0</sup> tot en met a<sup>k</sup> in dezelfde toestand. Maar nu is er een automaat waarbij dat geen kwaad kan: als de twee voorvoegsels allebei een even of allebei een oneven aantal a's hebben, bijvoorbeeld a<sup>i</sup> en a<sup>i+2</sup>, is er geen staart die het ene woord goed en het andere fout maakt. Voor elke staart horen ze hetzelfde antwoord te krijgen. Er is dus geen tegenspraak; het argument loopt vast bij stap 3. Dat past bij de automaat met twee toestanden: de toestand onthoudt alleen even of oneven, en dat is genoeg. (Eindigen een even en een oneven voorvoegsel samen, dan is die automaat wel fout: de lege staart verraadt het.)
 
@@ -81,6 +81,6 @@ Veelgemaakte fout bij d: "te groot". 1000 is een eindig getal, een automaat met 
 
 ## Exit-ticket
 
-1. Alleen zijn toestand. Hij weet niet wat er voor die toestand gelezen is, behalve wat de toestand zelf onthoudt.
+1. Alleen zijn toestand. Hij weet niet wat er vóór die toestand gelezen is, behalve wat de toestand zelf onthoudt.
 2. "Precies 50 a's": ja, met 51 toestanden, want er is een grens. "Evenveel a's als b's": nee, want het getal heeft geen grens en een eindige automaat heeft een eindig aantal toestanden. Een leerling die "te groot" noemt in plaats van "geen grens", krijgt in B4.5 een extra voorbeeld.
 3. Eigen antwoord.

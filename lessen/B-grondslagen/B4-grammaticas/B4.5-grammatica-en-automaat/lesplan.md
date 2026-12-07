@@ -27,9 +27,9 @@ Aan het eind van deze les kan de leerling:
 
 1. een eindige automaat met hoogstens drie toestanden omzetten in een grammatica met regels van de vorm `A → aB` en `A → ε`, en een grammatica van die vorm omzetten in een automaat (toestand = nonterminal, pijl = regel, eindtoestand = regel met ε);
 2. uitleggen waarom een grammatica een taal als a<sup>n</sup>b<sup>n</sup> of "haakjes die kloppen" wel kan beschrijven en een eindige automaat niet: bij `S → aSb` staat de nonterminal in het midden, en de regel mag onbegrensd vaak worden toegepast;
-3. van een gegeven taal kiezen of een patroon of automaat volstaat, of dat een grammatica met nesten nodig is, en dat beargumenteren met "heeft het getal een grens?".
+3. van een gegeven taal kiezen of een patroon of een automaat volstaat, of dat een grammatica met nesten nodig is, en dat beargumenteren met "heeft het getal een grens?".
 
-Waarom dit ertoe doet: een patroon, een automaat en een grammatica beschrijven dezelfde eenvoudige talen. Wie dat weet, kan een probleem in het gereedschap gieten dat past, en kent de grens ertussen. Compilers gebruiken patronen voor de woorden van een programma en een grammatica voor de opbouw ervan: haakjes, blokken, functies in functies.
+Waarom dit ertoe doet: een patroon, een automaat en een grammatica beschrijven dezelfde eenvoudige talen. Wie dat weet, kan voor een probleem het passende gereedschap kiezen, en kent de grens ertussen. Compilers gebruiken patronen voor de woorden van een programma en een grammatica voor de opbouw ervan: haakjes, blokken, functies in functies.
 
 De doelen komen op slide 5, na de ontdekking. Dat is een bewuste keuze: de leerlingen zoeken eerst zelf bij elke regel de pijl. Daarna krijgt het een naam.
 
@@ -51,11 +51,11 @@ Vaste woorden in deze les: **nonterminal** (hoofdletter, nog niet af), **termina
 
 Tijden: 3 + 8 + 1 + 5 + 8 + 6 + 5 + 10 + 4 = 50 minuten.
 
-Loopt de les uit: laat de derde klik van slide 10 (compiler) weg, doe slide 12 alleen als ik-doe en wij-doen (klik 1 tot en met 3) en laat de leerlingen de laatste twee regels als eerste onderdeel van het zelfstandig werken schrijven, en kort het zelfstandig werken in tot opdracht 2 en 3; opdracht 5 wordt dan huiswerk. Sla het exit-ticket nooit over.
+Loopt de les uit: laat de derde klik van slide 10 (compiler) weg, doe van slide 12 alleen het ik-doe- en wij-doen-deel (klik 1 tot en met 3) en laat de leerlingen de laatste twee regels als eerste onderdeel van het zelfstandig werken schrijven, en kort het zelfstandig werken in tot opdracht 2 en 3; opdracht 5 wordt dan huiswerk. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
-**Slide 2, 3 minuten.** Eén ophaalvraag uit B4.2: de regels `S → aS` en `S → b`. Welk woord kun je afleiden? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
+**Slide 2, 3 minuten.** Eén ophaalvraag uit B4.2: de regels `S → aS` en `S → b`. Welk woord kun je afleiden? Iedereen schrijft een letter op het wisbordje en steekt het bordje op mijn teken tegelijk omhoog.
 
 - Goed antwoord: A (aab). S ⇒ aS ⇒ aaS ⇒ aab.
 - Wie B, C of D kiest, zet de b niet aan het eind: de enige regel die S laat verdwijnen is `S → b`, dus de b komt altijd laatste.
@@ -88,7 +88,7 @@ Vragen die helpen: "Wat is er bijzonder aan B in de tekening?", "Welke taal is d
 | 1 | "S → aSb. S wordt a, dan S, dan b. Let op: S staat nu in het midden, met links een a en rechts een b." |
 | 2 | "Nog een keer op de S in het midden. Links nu aa, rechts bb. S blijft in het midden." |
 | 3 | "En nog een keer. Drie a's links, drie b's rechts. Elke keer komt er één a en één b bij, tegelijk, aan weerszijden." |
-| 4 | "Nu S → ε: S verdwijnt. Wat overblijft is aaabbb." |
+| 4 | "Nu S → ε: S verdwijnt. Wat overblijft, is aaabbb." |
 
 Dan haal ik B4.1 op: "In opdracht 6 schreven jullie voor deze taal zelf S → a b | a S b. Dit is dezelfde regel; met S → ε in plaats van S → a b hoort ook het lege woord erbij."
 
@@ -122,7 +122,7 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 13, 10 minuten.** Alleen starten als moment 3 en 4 goed gingen. Anders eerst opdracht 1c en 1d klassikaal en de tijd inkorten tot 7 minuten. Alles kan op papier; er is geen computer nodig.
+**Slide 13, 10 minuten.** Start alleen als moment 3 en 4 goed gingen. Anders doe ik eerst opdracht 1c en 1d klassikaal en kort ik de tijd in tot 7 minuten. Alles kan op papier; er is geen computer nodig.
 
 | Opdracht | Inhoud | Minuten basis | Minuten verdieping |
 | --- | --- | --- | --- |
@@ -139,7 +139,7 @@ Huiswerk: basis opdracht 4 en de rest van opdracht 5, ongeveer 10 minuten. Verdi
 **Slide 14, 4 minuten.** Drie vragen op een briefje, naam erop, inleveren bij de deur:
 
 1. Een automaat heeft een pijl met a van S naar A en een lus met b op A; A is de eindtoestand. Schrijf de regels. (doel 1; antwoord: `S → aA`, `A → bA`, `A → ε`)
-2. Haakjes die kloppen: past een automaat of heb je een grammatica nodig? Leg uit. (doel 2 en 3; antwoord: een grammatica; hoe diep je in haakjes zit kan elk getal zijn, een eindige automaat heeft een eindig geheugen; de regel `S → (S)S` doet het wel)
+2. Haakjes die kloppen: past een automaat of heb je een grammatica nodig? Leg uit. (doel 2 en 3; antwoord: een grammatica; hoe diep je in haakjes zit, kan elk getal zijn, een eindige automaat heeft een eindig geheugen; de regel `S → (S)S` doet het wel)
 3. Wat snap je nog niet helemaal?
 
 Na de les sorteer ik de briefjes op vraag 2. Wie "te lang" of "te groot" noemt in plaats van "geen grens", krijgt het briefje terug met de vraag "hoe lang is een postcode, en heeft die een automaat?" erbij; een volgende les over dit onderwerp is er niet. Slide 15: drie jassen, één taal. Dit is het einde van B3 en B4.
@@ -158,7 +158,7 @@ Na de les sorteer ik de briefjes op vraag 2. Wie "te lang" of "te groot" noemt i
 | --- | --- | --- |
 | Een grammatica is altijd krachtiger dan een automaat | Leerling zegt dat elke grammatica meer kan | Slide 4 en 6: een grammatica in pijlvorm kan precies wat een automaat kan; pas met nesten kan hij meer |
 | Een regel met een nonterminal is altijd een pijl | Antwoord A of D bij moment 2 | Slide 8 en 9: de nonterminal moet helemaal achteraan staan |
-| De pijlrichting van een regel mag omgedraaid | `T → Sa` bij moment 4 | Slide 6: links van de pijl staat waar je vandaan komt |
+| De pijlrichting van een regel mag omgedraaid worden | `T → Sa` bij moment 4 | Slide 6: links van de pijl staat waar je vandaan komt |
 | `A → ε` betekent dat A weggaat of stopt met bestaan | Leerling schrijft geen ε-regel bij een eindtoestand | Slide 6: ε is "hier mag het woord stoppen" |
 | De grammatica kan tellen | Leerling zegt dat S "telt" hoeveel a's er zijn | Slide 8: er wordt niet geteld, het zit in de regel: een a en een b komen samen |
 | Een regel die geen pijl kan zijn, bewijst dat de taal geen automaat heeft | Leerling zegt bij opdracht 3 "dus kan een automaat dit niet" | De regel kan niet rechtstreeks worden vertaald; of er een andere automaat is, weet je pas met het argument uit B3.5. Voorbeeld: `S → aSa` met `S → a` maakt een oneven aantal a's, en dat kan met twee toestanden |

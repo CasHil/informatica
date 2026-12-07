@@ -39,7 +39,7 @@ De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de leerl
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
 | 0:00 | Voorkennis activeren | 2 | Ophaalvraag over de wachtrij, wisbordjes | Schrijft een letter, steekt het bordje op |
-| 0:03 | Ontdekken: opschrijven | 3, 4, 5 | Geeft de opdracht, laat drie vormen zien, haalt dan de woorden uit B1.9 op | Bedenkt in tweetallen een manier om de graaf op te schrijven, stemt welke vorm het snelst is, zegt de woorden bij de tekening |
+| 0:03 | Ontdekken: opschrijven | 3, 4, 5 | Geeft de opdracht, laat drie vormen zien, haalt dan de woorden uit B1.9 op | Bedenkt in tweetallen een manier om de graaf op te schrijven, stemt over welke vorm het snelst is, zegt de woorden bij de tekening |
 | 0:10 | Leerdoelen | 6 | Benoemt de drie doelen en het waarom | Luistert |
 | 0:11 | Uitleg stap 1 en controle 1 | 7, 8 | Dictionary van lijsten, rij voor rij | Zegt de volgende rij voor, wisbordje |
 | 0:15 | Uitleg stap 2 en controle 2 | 9, 10 | De matrix | Leest een rij, telt de enen, wisbordje |
@@ -63,7 +63,7 @@ wachtrij = ["Sam", "Noor", "Daan"]
 print(wachtrij.pop(0))
 ```
 
-Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
+Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk het bordje omhoog.
 
 - Goed antwoord: C (Sam).
 - Wie A (Daan) kiest, denkt aan een stapel: wie het laatst komt, gaat het eerst eruit.
@@ -72,7 +72,7 @@ Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk o
 - Vervolgvraag, mondeling: "Wat staat er daarna nog in de wachtrij?" Noor, Daan. Die wachtrij is de bouwsteen van het laatste deel van de les.
 - Viel vraag 3 van het exit-ticket van B2.3 tegen (zie het lesplan daar), dan stel ik hierna eerst de extra wisbordvraag over slide 14 van B2.3: "10, 20, 30, 40 in die volgorde ingevoegd in een zoekboom: hoeveel knopen bekijk je voor 40?" (4: de boom is scheef, een keten). Dat kost één minuut, die gaat van de ontdekking af.
 
-Daarna slide 3: dat haalt voorkennis van buiten school op. Iedere leerling weet wie met wie bevriend is.
+Daarna slide 3: die haalt voorkennis van buiten school op. Iedere leerling weet wie met wie bevriend is.
 
 ## Uitleg in kleine stappen
 
@@ -90,7 +90,7 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 
 1. Slide 3: ik laat de graaf van zeven vrienden zien en geef de opdracht: schrijf het zo op dat een ander het kan lezen, zonder tekening. Tweetallen, drie minuten, op papier of op een wisbordje (met de uitleg erbij vier minuten).
 2. Ik loop rond en zoek drie soorten antwoorden: een lijst met paren, een regel per persoon, een tabel met kruisjes.
-3. Slide 4: de drie soorten staan op het scherm. Ik vraag: "Zoek de vrienden van Mees. Welke vorm is het snelst?" Hand opsteken per vorm. Meestal wint "per persoon" of de tabel. Bij paren moet je alle acht paren langs.
+3. Slide 4: de drie soorten staan op het scherm. Ik vraag: "Zoek de vrienden van Mees. Welke vorm is het snelst?" Handen omhoog per vorm. Meestal wint "per persoon" of de tabel. Bij paren moet je alle acht paren langs.
 4. Slide 5: de woorden uit B1.9 komen terug. Ik vraag: "Hoe heet zo'n tekening? Hoe heet een punt, hoe heet een lijn?" De klas zegt graaf, knoop, kant en buren; daarna pas klik ik. Nieuw is hier niets, behalve de vraag van B2.3: is dit een boom? Nee, want er zit een kring in.
 
 De ontdekking van dit deel is de opslag, niet de woorden: de klas bedenkt zelf "per knoop zijn buren" en "een tabel met kruisjes". De namen daarvoor (dictionary van lijsten, matrix) komen pas op slide 7 en 9. Ik zeg tot dan niets over "dictionary" of "matrix". Vragen die helpen: "Kan een ander dit lezen zonder het plaatje?" "Staat de vriendschap van Sam en Noor één keer of twee keer?"
@@ -102,7 +102,7 @@ De ontdekking van dit deel is de opslag, niet de woorden: de klas bedenkt zelf "
 **Slide 14, 4 minuten, plus controle 4.** De graaf van zeven vrienden, begin bij Sam. Eén klik per knoop die uit de wachtrij komt. Ik zeg elke ronde dezelfde drie zinnen, zodat de klas het patroon hoort:
 
 1. "Wie is de eerste in de rij?"
-2. "Wie zijn zijn buren?"
+2. "Wie zijn de buren?"
 3. "Wie is nieuw?"
 
 Wat ik hardop zeg per klik:
@@ -112,15 +112,15 @@ Wat ik hardop zeg per klik:
 | 0 | "Ik begin bij Sam. Hij gaat in de wachtrij en op de lijst bezocht. Bezocht is mijn geheugen: wie ik al gezien heb." |
 | 1 | "Wie is de eerste in de rij? Sam, die haal ik eruit. Zijn buren zijn Noor en Daan. Allebei nieuw, dus achteraan in de rij en op bezocht." |
 | 2 | "De eerste is nu Noor. Haar buren: Sam, Yara, Mees. Sam staat al bij bezocht, die sla ik over. Yara en Mees zijn nieuw: achteraan." |
-| 3 | "Daan is de eerste. Zijn buren: Sam en Mees. Mees heb ik net al gezien, via Noor. Niemand nieuw. Dit is waarvoor bezocht dient: zonder bezocht kwam Mees twee keer in de rij." |
+| 3 | "Daan is de eerste. Zijn buren: Sam en Mees. Mees heb ik net al gezien, via Noor. Niemand nieuw. Daar dient bezocht voor: zonder bezocht zou Mees twee keer in de rij komen." |
 | 4 | "Yara. Noor is al geweest, Lieke is nieuw." |
 | 5 | "Mees. Noor, Daan en Lieke heb ik allemaal al gezien." |
 | 6 | "Lieke. Yara en Mees zijn bekend, Tim is nieuw." |
 | 7 | "Tim. Alleen Lieke als buur, en die ken ik. De wachtrij is leeg, dus ik ben klaar." |
 
-Na klik 7 zeg ik: "Kijk naar de volgorde waarin ze uit de rij kwamen: Sam, Noor, Daan, Yara, Mees, Lieke, Tim. Eerst de ronde-0-knoop, dan alle ronde-1-knopen, dan ronde 2. Dat is breedte eerst: laag na laag." Het getal bij elke knoop in het plaatje is de ronde.
+Na klik 7 zeg ik: "Let op de volgorde waarin ze uit de rij kwamen: Sam, Noor, Daan, Yara, Mees, Lieke, Tim. Eerst Sam zelf (ronde 0), dan alle knopen van ronde 1, dan die van ronde 2. Dat is breedte eerst: laag na laag." Het getal bij elke knoop in het plaatje is de ronde.
 
-Wat ik expliciet benoem: nieuwe buren gaan achteraan, en wie het eerst in de rij kwam, gaat het eerst eruit. Als je steeds de nieuwste zou pakken (een stapel, B2.2), dook je eerst diep de graaf in; dat is een ander algoritme en dat doe ik hier niet.
+Wat ik expliciet benoem: nieuwe buren gaan achteraan, en wie het eerst in de rij kwam, gaat het eerst eruit. Pak je steeds de nieuwste (een stapel, B2.2), dan duik je eerst diep de graaf in; dat is een ander algoritme en dat doe ik hier niet.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -140,7 +140,7 @@ Wat de foute antwoorden betekenen:
 - Moment 2, A (8): telt de kanten en ziet de symmetrie niet. C (7): telt de knopen. D (49): telt alle vakjes.
 - Moment 3, A: denkt dat de matrix één vakje per knoop heeft. B: draait de twee om. C: ziet geen verschil.
 - Moment 4, A (Yara, Mees, Daan): zet nieuwe knopen vooraan, dat is een stapel. C: laat Noor in de rij staan. D: draait de volgorde van de buren om (de lijst van Noor is Sam, Yara, Mees).
-- Moment 5: wie op alfabet werkt, of een eigen volgorde kiest, mist de regel "buren in de volgorde van de dictionary, nieuwe achteraan". Wie Daan te vroeg zet, haalt Mees of Sam te vroeg uit de rij.
+- Moment 5: wie in alfabetische volgorde werkt of een eigen volgorde kiest, mist de regel "buren in de volgorde van de dictionary, nieuwe achteraan". Wie Daan te vroeg zet, haalt Mees of Sam te vroeg uit de rij.
 
 **Begeleide inoefening (slide 16, 5 minuten), werkblad opdracht 1.** De graaf van zeven vrienden, nu begin je bij een andere knoop, met de tabel "uit de wachtrij, nieuwe buren, wachtrij daarna".
 
@@ -197,16 +197,18 @@ Na de les sorteer ik de briefjes op vraag 3. Wie het fout heeft, maakt opdracht 
 | Een kant staat één keer in de opslag | Antwoord A bij moment 2: 8 enen in plaats van 16 | Slide 9, klik 3: Sam-Noor en Noor-Sam |
 | Een wachtrij is een stapel | Nieuwe knopen worden vooraan gezet | De ophaalvraag van slide 2; "wie het eerst komt, gaat het eerst eruit" |
 | Bezocht is overbodig | Mees komt twee keer in de rij | Slide 14 klik 3: Daan ziet Mees al staan |
-| De matrix is altijd slecht | Zegt "de matrix is verspilling" bij het exit-ticket | Opdracht 3b: een groep waarin bijna iedereen elkaar kent; en één vakje kijken is snel |
+| De matrix is altijd slecht | Zegt "de matrix is verspilling" bij het exit-ticket | Opdracht 3b: een groep waarin bijna iedereen elkaar kent; en in één vakje kijken is snel |
 | Breedte eerst vindt altijd de kortste route | Zegt dit bij slide 13 of bij opdracht 6b | Alleen als elke kant even zwaar telt; met gewichten heb je Dijkstra nodig (B1.9) |
 | Een graaf is een boom | Zegt "geen kringen" of tekent een boom | Slide 5: Sam, Noor, Mees en Daan vormen een kring; in een boom (B2.3) kan dat niet |
 
 ## Materiaal
 
+- Unplugged-alternatief: [Stadsgids en paardensprong](https://www.informaticaunplugged.nl/de-werkvormen/stadsgids-en-paardensprong/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-NC-SA 4.0, ongeveer 20 minuten). Gebruik: twee puzzels blijken dezelfde graaf: een probleem als graaf modelleren. Haal de PowerPoint en het werkblad van de site; ze staan bewust niet in deze map.
+- Unplugged-alternatief: [Modderdorp](https://www.informaticaunplugged.nl/de-werkvormen/modderdorp/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-NC-SA 4.0, ongeveer 20 minuten). Gebruik: goedkoopste wegennet (minimale opspannende boom); verdieping na grafen. Haal de PowerPoint en het werkblad van de site; ze staan bewust niet in deze map.
 - Deck: `slides.md` in deze map (`npm run les -- B2.4` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md). De figuren staan in `figuren/` (SVG); print het werkblad met de figuren erbij.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python voor opdracht 5 en 7, als huiswerk.
-- Slide 7, 9, 13 en 14 hangen aan het kliknummer: ze reageren op de pijltjestoetsen en tonen bij terug klikken en springen hetzelfde beeld. Bedien ze in het venster dat de klas ziet.
+- Slide 7, 9, 13 en 14 hangen aan het kliknummer: ze reageren op de pijltjestoetsen en tonen bij teruggaan of overslaan van klikken hetzelfde beeld. Bedien ze in het venster dat de klas ziet.
 - Python 3.11 of nieuwer. Op de slides staat geen foutmelding; `KeyError` komt alleen voor als antwoordoptie (zoals in D1.16).
-- De term: "breedte eerst" is de Nederlandse naam voor breadth-first search; in sommige schoolboeken heet het "breedte-eerst zoeken" of staat de afkorting BFS.
+- De term "breedte eerst" is de Nederlandse naam voor breadth-first search; in sommige schoolboeken heet het "breedte-eerst zoeken" of staat de afkorting BFS.

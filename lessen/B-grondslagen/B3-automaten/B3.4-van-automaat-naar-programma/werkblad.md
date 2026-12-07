@@ -14,7 +14,7 @@ def accepteert(woord):
     return toestand in eind
 ```
 
-Een laatje in de tabel is de toestand waar je vertrekt. Daarin staat per symbool de toestand waar je heen gaat.
+Elk laatje hoort bij een toestand waarin je zit. Daarin staat per symbool de toestand waar je dan naartoe gaat.
 
 ## Opdracht 1: samen (even aantal a's)
 
@@ -88,7 +88,7 @@ begin = "q0"
 eind = ["q2"]
 ```
 
-**b.** Voorspel eerst, draai dan. Gebruik `print(accepteert("ab"))` en zo verder.
+**b.** Voorspel eerst, draai dan. Gebruik bijvoorbeeld `print(accepteert("ab"))`.
 
 | woord | mijn voorspelling | uitkomst |
 | --- | --- | --- |
@@ -99,7 +99,7 @@ eind = ["q2"]
 | abaab | | |
 | (leeg woord, `""`) | | |
 
-**c.** Vervang `tabel`, `begin` en `eind` door die van opdracht 2 en test vier woorden. Laat de functie ongemoeid. Klopt het met je antwoorden van 2b en 2c?
+**c.** Vervang `tabel`, `begin` en `eind` door die van opdracht 2 en test vier woorden. Verander de functie niet. Klopt het met je antwoorden van 2b en 2c?
 
 ## Opdracht 4: geen pijl (huiswerk)
 

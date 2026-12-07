@@ -18,7 +18,7 @@ Test: aab ........ aba ........ het lege woord ........
 
 Test: aab ........ baa ........ het lege woord ........
 
-**c.** Je wilt woorden die op **a** eindigen. Je zet de ring om niet b. Welk woord wordt dan ook geaccepteerd terwijl het niet op a eindigt? ..................
+**c.** Je wilt woorden die op **a** eindigen. Je zet de ring om niet b. Welk woord wordt dan ook geaccepteerd, hoewel het niet op a eindigt? ..................
 
 ## Opdracht 2: woorden volgen (havo)
 
@@ -68,11 +68,11 @@ Zet bij elke regel de ring(en). Schrijf de toestanden op.
 | c. minstens één a | |
 | d. twee of meer a's | |
 
-**e.** Een leerling zet alleen een ring om een. Welke van de woorden bab, aab, bbb accepteert zijn automaat? ..................
+**e.** Een leerling zet alleen een ring om een. Welke van de woorden bab, aab en bbb accepteert zijn automaat? ..................
 
 ## Opdracht 5: zelf ontwerpen (vwo)
 
-Ontwerp een automaat voor de woorden die met **a beginnen** (over a en b). Je hebt drie toestanden: **start**, **goed** en **fout**.
+Ontwerp een automaat voor de woorden die met **a beginnen** (woorden van alleen a en b). Je hebt drie toestanden: **start**, **goed** en **fout**.
 
 **a.** Welke toestand is begintoestand, welke krijgt een ring? ..................
 
@@ -84,7 +84,7 @@ Ontwerp een automaat voor de woorden die met **a beginnen** (over a en b). Je he
 | goed | | |
 | fout | | |
 
-**c.** Teken de automaat op een los blaadje. Controleer: 3 toestanden keer 2 symbolen is ........ overgangen.
+**c.** Teken de automaat op een los blaadje. Controleer: drie toestanden keer twee symbolen is ........ overgangen.
 
 **d.** Test: ab ........ ba ........ aab ........ het lege woord ........
 
@@ -94,4 +94,4 @@ Ontwerp een automaat voor de woorden die met **a beginnen** (over a en b). Je he
 
 ## Opdracht 6: bedenk er zelf een (extra, huiswerk)
 
-Bedenk een regel voor woorden van a en b, bijvoorbeeld "een even aantal tekens". Teken een automaat die precies die woorden accepteert. Test hem met vier woorden die erin horen en vier die er niet in horen.
+Bedenk een regel voor woorden van a en b, bijvoorbeeld "een even aantal tekens". Teken een automaat die precies die woorden accepteert. Test hem met vier woorden die erbij horen en vier die er niet bij horen.

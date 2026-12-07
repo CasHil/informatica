@@ -32,7 +32,7 @@ Rij: ........ Keten: ........
 
 Rij: ........ Keten: ........
 
-Zet bij de keten op papier een streepje voor elke knoop die je bekijkt: ........
+Zet bij de keten een streepje voor elke knoop die je bekijkt: ........
 
 **d.** (huiswerk) Mo moet na Eva komen, midden in de keten. Welke twee wijzers pas je aan, en in welke volgorde? Hoeveel stappen kost het in de rij en in de keten?
 
@@ -64,7 +64,7 @@ Kies een rij of een keten. Schrijf er het aantal stappen bij dat je keuze verded
 
 **b.** Een logboek krijgt elke seconde een nieuwe regel, en die komt **voorin**. Het programma leest alleen de bovenste tien regels. Er zijn 100 000 regels.
 
-**c.** Acht spelers zitten in een kring en spelen om de beurt. Steeds komt er iemand tussen twee spelers in. Niemand vraagt ooit "wie is de vijfde?" op.
+**c.** Acht spelers zitten in een kring en spelen om de beurt. Steeds komt er iemand tussen twee spelers in. Niemand vraagt ooit: "Wie is de vijfde?"
 
 ## Opdracht 4: een keten in Python
 

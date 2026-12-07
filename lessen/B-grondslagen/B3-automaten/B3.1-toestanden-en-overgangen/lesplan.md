@@ -28,34 +28,34 @@ De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de leerl
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over `x = x + 3`, wisbordjes | Schrijft een letter, steekt op |
+| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over `x = x + 3`, wisbordjes | Schrijft een letter, houdt hem omhoog |
 | 0:03 | Ontdekken | 3, 4 | Leest twee rijen invoer voor bij het draaihek | Houdt bij wat hij nodig heeft, schrijft open of dicht |
 | 0:10 | Naam geven | 5 | Speelt ronde 2 af, noemt het woord toestand | Zegt de toestand voor de klik |
 | 0:12 | Leerdoelen | 6 | Benoemt de drie doelen en het waarom | Luistert |
 | 0:13 | Uitleg stap 1 | 7 | De overgang in een tabel | Leest een vakje voor |
-| 0:16 | Controle 1 | 8 | Wisbordvraag invoer of toestand | Schrijft, steekt op |
+| 0:16 | Controle 1 | 8 | Wisbordvraag invoer of toestand | Schrijft, houdt het bordje omhoog |
 | 0:17 | Uitleg stap 2 | 9 | Tweede machine: de lamp | Leest de tabel |
 | 0:18 | Voordoen | 10 | Volgt de lamp met drie zinnen | Zegt vanaf klik 4 de toestand mee |
-| 0:22 | Controle 2 | 11 | Wisbordvraag lamp | Schrijft, steekt op |
+| 0:22 | Controle 2 | 11 | Wisbordvraag lamp | Schrijft, houdt het bordje omhoog |
 | 0:24 | Begeleide inoefening | 12 | Kluis: ik doe, wij doen | Werkblad opdracht 1a en 1b |
-| 0:28 | Controle 3 | 13 | Wisbordvraag kluis (jij doet) | Rekent zelf uit, schrijft, steekt op |
+| 0:28 | Controle 3 | 13 | Wisbordvraag kluis (jij doet) | Rekent zelf uit, schrijft, houdt het bordje omhoog |
 | 0:30 | Uitleg stap 3 | 14 | Bedient de kluis-demo met rijen van de klas | Bedenkt twee rijen met dezelfde toestand |
-| 0:34 | Controle 4 | 15 | Wisbordvraag geheugen | Schrijft, steekt op |
+| 0:34 | Controle 4 | 15 | Wisbordvraag geheugen | Schrijft, houdt het bordje omhoog |
 | 0:36 | Zelfstandig werken | 16 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:46 | Afsluiting | 17, 18 | Exit-ticket, vooruitblik | Vult briefje in |
 
 Tijdsom: 3 (voorkennis) + 9 (ontdekken en naam geven) + 1 (doelen) + 3 + 1 (controle 1) + 1 + 4 (voordoen) + 2 (controle 2) + 4 (begeleid) + 2 (controle 3) + 4 + 2 (controle 4) + 10 + 4 = 50 minuten.
 
-Loopt de les uit: kort slide 14 in tot twee minuten (één paar rijen), maak opdracht 3 van het werkblad huiswerk en en laat het voordoen van de lamp na klik 3 stoppen. Controle 1 tot en met 4 en het exit-ticket vervallen nooit.
+Loopt de les uit: kort slide 14 in tot twee minuten (één paar rijen), maak opdracht 3 van het werkblad huiswerk en laat het voordoen van de lamp na klik 3 stoppen. Controle 1 tot en met 4 en het exit-ticket vervallen nooit.
 
 ## Voorkennis activeren
 
-**Slide 2, 3 minuten.** Eén ophaalvraag uit D1.2: `x = 2`, `x = x + 3`, `x = x * 2`. Wat is x? Iedereen schrijft een letter en steekt op mijn teken tegelijk op.
+**Slide 2, 3 minuten.** Eén ophaalvraag uit D1.2: `x = 2`, `x = x + 3`, `x = x * 2`. Wat is x? Iedereen schrijft een letter en houdt die op mijn teken tegelijk omhoog.
 
 - Goed antwoord: B (10).
 - Wie A (5) kiest, laat de laatste regel weg.
-- Wie C (7) kiest, telt 2 erbij in plaats van keer 2.
-- Ik zeg erbij: "Na elke regel is x iets anders. Het programma onthoudt iets en elke regel verandert dat." Het woord toestand zeg ik nog niet; dat komt uit de leerlingen.
+- Wie C (7) kiest, telt er 2 bij op in plaats van keer 2 te doen.
+- Ik zeg erbij: "Na elke regel is x iets anders. Het programma onthoudt iets, en elke regel verandert dat." Het woord toestand zeg ik nog niet; dat komt uit de leerlingen.
 
 ## Uitleg in kleine stappen
 
@@ -70,8 +70,8 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 
 **Ontdekken (slide 3 en 4, 7 minuten).**
 
-1. Slide 3, ronde 1. De vier regels van het draaihek staan op het bord. Het hek begint dicht. Ik lees negen invoeren voor, langzaam en zonder herhalen: munt, duw, duw, munt, munt, duw, munt, munt, munt. De leerlingen mogen opschrijven wat ze willen. Antwoord: open. Ik loop rond en kijk wat ze opschrijven.
-2. Slide 4, ronde 2. Het hek begint weer dicht. Nu mag het bordje maar één woord bevatten, dat je mag wegvegen en vervangen. Ik lees twaalf invoeren voor: munt, munt, duw, munt, duw, duw, munt, duw, munt, munt, munt, duw. Antwoord: dicht.
+1. Slide 3, ronde 1. De vier regels van het draaihek staan op het bord. Het hek begint dicht. Ik lees negen invoeren voor, langzaam en zonder iets te herhalen: munt, duw, duw, munt, munt, duw, munt, munt, munt. De leerlingen mogen opschrijven wat ze willen. Antwoord: open. Ik loop rond en kijk wat ze opschrijven.
+2. Slide 4, ronde 2. Het hek begint weer dicht. Nu mag er op het bordje maar één woord staan, dat je mag wegvegen en vervangen. Ik lees twaalf invoeren voor: munt, munt, duw, munt, duw, duw, munt, duw, munt, munt, munt, duw. Antwoord: dicht.
 3. Vraag: "Wat had je echt nodig om te onthouden?" De klas zegt: alleen of het hek open of dicht is.
 
 Slide 5 speelt ronde 2 af en geeft het woord een naam: de toestand.
@@ -84,11 +84,11 @@ Slide 5 speelt ronde 2 af en geeft het woord een naam: de toestand.
 | --- | --- |
 | 1 | "Ik ben uit. Er komt kort. Tabel: rij uit, kolom kort: zacht." |
 | 2 | "Ik ben zacht. Er komt weer kort. Rij zacht, kolom kort: fel. Dezelfde invoer als net, een andere uitkomst, want ik was ergens anders." |
-| 3 | "Ik ben fel. Er komt lang. Rij fel, kolom lang: uit. Ik ben alles kwijt en dat is prima: de lamp weet niet meer hoe ver hij was." |
+| 3 | "Ik ben fel. Er komt lang. Rij fel, kolom lang: uit. Ik ben alles kwijt, en dat is prima: de lamp weet niet meer hoe ver hij was." |
 | 4 | De klas zegt de toestand vóór ik klik: zacht. |
 | 5 | De klas zegt: fel. |
 
-Het plaatje met de cirkels is dezelfde tabel in een andere vorm. Tekenen en lezen ervan is de volgende les; nu kijken leerlingen alleen welke cirkel brandt.
+Het plaatje met de cirkels is dezelfde tabel in een andere vorm. Tekenen en lezen doen we volgende les; nu kijken de leerlingen alleen welke cirkel brandt.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -96,16 +96,16 @@ Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Welke is een invoer, geen toestand? (dicht, open, duw) | C (duw) | 1 | Terug naar slide 7: kolommen zijn invoer, rijen zijn toestand. Nog een voorbeeld met een lift |
+| 1 | 8 | Welk woord is een invoer en geen toestand? (dicht, open, duw) | C (duw) | 1 | Terug naar slide 7: kolommen zijn invoer, rijen zijn toestand. Geef nog een voorbeeld met een lift |
 | 2 | 11 | Lamp uit, invoer kort, kort, kort, lang, kort | B (zacht) | 2 | Nog één rij samen, vinger op de tabel |
-| 3 | 13 | Kluis leeg, invoer B, A, A, B, A | D (open) | 2 | Werkblad 1b klassikaal herhalen voor je verder gaat |
+| 3 | 13 | Kluis leeg, invoer B, A, A, B, A | D (open) | 2 | Werkblad 1b klassikaal herhalen voordat je verder gaat |
 | 4 | 15 | Twee rijen eindigen in half: wat doet een B daarna? | A (beide openen) | 3 | Terug naar de demo op slide 14 en dezelfde rijen met een B erachter |
 
-**Begeleide inoefening (slide 12 en 13, 6 minuten), werkblad opdracht 1.** De kluis met de code A en dan B.
+**Begeleide inoefening (slide 12 en 13, 6 minuten), werkblad opdracht 1.** De kluis die opengaat met een A gevolgd door een B.
 
 - Ik doe: A A B op het bord, vinger op de tabel, de drie zinnen van de lamp.
 - Wij doen: B A A. De klas zegt de toestanden, ik schrijf. Vraag: "Wat gebeurt er met een B in leeg?" De kluis blijft leeg.
-- Jij doet: B A A B A (slide 13, controle 3). Eerst zelf uitrekenen op het werkblad (1c), dan op het bordje.
+- Jij doet: B A A B A (slide 13, controle 3). Eerst zelf uitrekenen op het werkblad (1c), dan opschrijven op het bordje.
 
 Wat de foute antwoorden betekenen:
 
@@ -118,7 +118,7 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 16, 10 minuten.** Alleen starten als controle 3 en 4 goed gingen. Anders eerst opdracht 1b klassikaal en de tijd inkorten. Geen computer nodig.
+**Slide 16, 10 minuten.** Pas beginnen als controle 3 en 4 goed gingen. Anders eerst opdracht 1b klassikaal doen en de tijd inkorten. Geen computer nodig.
 
 | Opdracht | Inhoud | Minuten | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -135,15 +135,15 @@ Havo in de les: 2, 3, 5 (3 + 4 + 2 = 9 minuten, plus een minuut om te beginnen).
 
 ## Afsluiting (exit-ticket)
 
-**Slide 17, 4 minuten.** Drie vragen op een briefje, naam erop, inleveren bij de deur:
+**Slide 17, 4 minuten.** Drie vragen op een briefje met je naam; inleveren bij de deur:
 
 1. Een garagedeur heeft één knop; elke druk wisselt tussen open en dicht. Noem de toestanden en de invoer. (doel 1; goed: open en dicht, en drukken op de knop)
-2. Rolluik, start midden: op, op, neer, neer, neer. Waar staat het? (doel 2; goed: onder)
-3. Moet het rolluik onthouden hoe vaak je op op drukte? Leg uit. (doel 3; goed: nee, de stand is genoeg)
+2. Een rolluik begint in het midden: op, op, neer, neer, neer. Waar staat het nu? (doel 2; goed: onder)
+3. Moet het rolluik onthouden hoe vaak je op "op" hebt gedrukt? Leg uit. (doel 3; goed: nee, de stand is genoeg)
 
-Na de les sorteer ik de briefjes op vraag 3. Bij veel foute antwoorden begin ik B3.2 met het voorbeeld van een goed antwoord en de kluis-demo.
+Na de les sorteer ik de briefjes op vraag 3. Bij veel foute antwoorden begin ik B3.2 met een voorbeeld van een goed antwoord en de kluis-demo.
 
-Slide 18 is de vooruitblik: het plaatje met de gele cirkel leren tekenen en lezen.
+Slide 18 is de vooruitblik: het plaatje met de gele cirkel leren de leerlingen volgende les tekenen en lezen.
 
 ## Differentiatie havo/vwo
 
@@ -164,9 +164,10 @@ Slide 18 is de vooruitblik: het plaatje met de gele cirkel leren tekenen en leze
 
 ## Materiaal
 
+- Unplugged-alternatief: [Nooddienstregeling bij de spoorwegen](https://www.informaticaunplugged.nl/de-werkvormen/nooddienstregeling-bij-de-spoorwegen/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-NC-SA 4.0, ongeveer 15 minuten). Gebruik: kaart met treinverbindingen A en B als toestandsdiagram. Haal de PowerPoint en het werkblad van de site; ze staan bewust niet in deze map.
 - Deck: `slides.md` in deze map (`npm run les -- B3.1` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Het onderdeel `Automaat` in `components/` is klikgestuurd (slide 5 en 10) of door de docent bediend (slide 14). Bedien slide 14 in het venster dat de klas ziet, niet in de presentatorweergave. Dezelfde `Automaat.vue` staat identiek in B3.2 en B3.3.
+- Het onderdeel `Automaat` in `components/` werkt met klikken (slide 5 en 10) of wordt door de docent bediend (slide 14). Bedien slide 14 in het venster dat de klas ziet, niet in de presentatorweergave. Dezelfde `Automaat.vue` staat identiek in B3.2 en B3.3.
 - De invoerreeksen van de ontdekking staan alleen in de notities van slide 3 en 4; print ze of schrijf ze op een kaartje.
-- Aanname: B2 is gedaan; B3.1 leunt er niet op. Over B3.2 tot en met B3.5 neem ik alleen de titels uit het curriculum aan; B3.2 pakt het tekenen en lezen van de plaatjes op die op slide 5 en 10 al te zien zijn.
+- Aanname: B2 is gedaan, maar B3.1 leunt er niet op. Over B3.2 tot en met B3.5 ga ik alleen uit van de titels in het curriculum; B3.2 pakt het tekenen en lezen van de plaatjes op die op slide 5 en 10 al te zien zijn.

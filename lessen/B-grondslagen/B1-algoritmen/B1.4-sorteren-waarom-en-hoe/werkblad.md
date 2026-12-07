@@ -86,9 +86,9 @@ print(getallen)
 
 Zeg bij elke situatie of het loont om de lijst eerst te sorteren. Geef in één zin de reden.
 
-**a.** Je kijkt één keer of Daan in de klassenlijst van 28 leerlingen staat.
+**a.** Je zoekt één keer of Daan in de klassenlijst van 28 leerlingen staat.
 
-**b.** Een woordenboek-app zoekt bij elke letter die je typt in 200 000 woorden.
+**b.** Een woordenboekapp zoekt bij elke letter die je typt in 200 000 woorden.
 
 **c.** Een spel laat de tien hoogste scores zien, van hoog naar laag.
 
@@ -96,7 +96,7 @@ Zeg bij elke situatie of het loont om de lijst eerst te sorteren. Geef in één 
 
 ## Opdracht 6: redeneren (vwo)
 
-**a.** Na elke ronde van sorteren door selectie zijn twee dingen waar over het linkerdeel (de plekken voor de grenslijn). Welke twee? Kijk naar slide 6 of je kaartjes.
+**a.** Na elke ronde van sorteren door selectie gelden er twee dingen voor het linkerdeel (de plekken voor de grenslijn). Welke twee? Kijk naar slide 6 of je kaartjes.
 
 **b.** Leg uit waarom sorteren door selectie bij n getallen nooit meer dan n − 1 wissels doet.
 

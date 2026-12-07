@@ -34,7 +34,7 @@ print(lijst[len(lijst) - 1])
 VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.13: index, len en het laatste element. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna klikken.
 Goed is B: len is 5, de laatste index is 4, dat is Lars.
 Wie A kiest, telt vanaf 1 of vergeet de min één. Wie C kiest, weet niet wat de index doet. Wie D kiest, gebruikt len(lijst) als index: die bestaat niet (IndexError).
-Zeg erbij: "Python springt hier in één keer naar vakje 4. Onthoud dat, het komt zo terug."
+Zeg erbij: "Python springt hier in één keer naar vakje 4. Onthoud dat; het komt zo terug."
 -->
 
 ---
@@ -106,7 +106,7 @@ De rij heet **array**. De keten heet **gekoppelde lijst**.
 <!--
 ONTDEKKEN (0:12 tot 0:13). De ontdekking in één zin, net door de klas gezien: de rij is snel bij opvragen, de keten is snel bij voorin invoegen.
 Nu krijgen de twee hun vakterm. Een Python-lijst is een array, geen keten: dat is waarom lijst[4] zo snel is.
-Een leerling zegt de ontdekking in eigen woorden voor ik verder ga.
+Een leerling zegt de ontdekking in eigen woorden voordat ik verder ga.
 -->
 
 ---
@@ -124,8 +124,8 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:13 tot 0:14). Waarom dit ertoe doet: elke app bewaart rijen gegevens, en de keuze hoe je ze bewaart bepaalt of de app snel blijft bij 100 of bij 100 000 namen.
-Eindterm B2: datastructuren vergelijken op elegantie en efficiëntie. Vandaag vergelijken we twee. Elke les hierna in B2 komt met zo'n vergelijking.
+DOELEN (0:13 tot 0:14). Waarom dit ertoe doet: elke app bewaart rijen gegevens, en de manier waarop je ze bewaart bepaalt of de app snel blijft bij 100 of bij 100 000 namen.
+Eindterm B2: datastructuren vergelijken op elegantie en efficiëntie. Vandaag vergelijken we twee. Elke volgende les in B2 bevat zo'n vergelijking.
 -->
 
 ---
@@ -138,9 +138,9 @@ clicks: 4
 
 <!--
 UITLEG stap 1 (0:14 tot 0:16). Eén nieuw idee: de bouwstenen van een keten. Bij elke klik één woord.
-Klik 1: een knoop is een naam met een wijzer. Klik 2: de wijzer wijst naar de volgende knoop. Klik 3: de kop is de enige plek die je kent: van daar begin je altijd.
+Klik 1: een knoop is een naam met een wijzer. Klik 2: de wijzer wijst naar de volgende knoop. Klik 3: de kop is de enige plek die je kent: van daaruit begin je altijd.
 Klik 4: de laatste knoop heeft geen volgende. Dat tekenen we met een kruis. In Python heet dat None (D1.11).
-Er komt bewust nog niet bij: verwijderen, dubbel gekoppelde ketens, de kop en de staart.
+Bewust nog niet aan bod: verwijderen, dubbel gekoppelde ketens, de kop en de staart.
 -->
 
 ---
@@ -193,7 +193,7 @@ clicks: 1
 CONTROLE 2 (0:21 tot 0:22), doel 1. Wisbordjes, tegelijk omhoog.
 Goed is A: de wijzer van Noor was de enige plek die Daan kende. Als die wijst naar Mila voordat Mila naar Daan wijst, kan niemand Daan, Eva en Lars nog vinden.
 Wie C kiest, ziet de wijzers als losse dingen: laat de klas het op papier proberen met één potlood.
-Wie B of D kiest, leest de vraag niet precies: terug naar klik 5 en 6 van de vorige slide.
+Wie B of D kiest, leest de vraag niet nauwkeurig: terug naar klik 5 en 6 van de vorige slide.
 Minder dan 80% goed: nog één keer klik 5 en 6, deze keer in omgekeerde volgorde, en laat de klas zeggen wat er gebeurt.
 -->
 
@@ -222,7 +222,7 @@ def pak(geheugen, kop, index):
 UITLEG stap 2 (0:22 tot 0:25). Eén nieuw idee: hoe je een keten in Python namaakt, zonder klassen. De lijst geheugen is het geheugen: elk vakje is een knoop.
 Klik 1 (regel 1 tot 7): "Sam staat in vakje 0, en zijn wijzer is 2. Kijk in vakje 2: Noor. Noor wijst naar 1: Daan. Daan wijst naar 3: Eva. Eva wijst naar None: het einde." Teken de pijlen mee op het bord. De volgorde in de keten is niet de volgorde in het geheugen.
 Klik 2 (regel 8 tot 12): "pak loopt index keer één wijzer langs. pak(geheugen, 0, 3) begint bij vakje 0, gaat naar 2, naar 1, naar 3. Daar staat Eva."
-Vraag mondeling: "Wat geeft pak(geheugen, 0, 2)?" Daan. Dat is een mondelinge vraag, geen controlemoment: antwoord Daan.
+Vraag mondeling: "Wat geeft pak(geheugen, 0, 2)?" Daan. Dit is geen controlemoment; het antwoord is Daan.
 Dit is een model, geen echte Python-keten: Python heeft zelf geen gekoppelde lijst. Voor vwo: wie D1.26 heeft gehad, kan dit ook als klasse Knoop (werkblad opdracht 5c).
 -->
 
@@ -240,11 +240,11 @@ clicks: 6
 
 <!--
 UITLEG stap 3 (0:25 tot 0:28). Eén nieuw idee: dezelfde taken, nu bij n = 1000. Telregels: een vakje of knoop bekijken is een stap, een element verplaatsen is een stap, een nieuwe knoop maken of een wijzer aanpassen is een stap.
-Voor elke klik: de klas schrijft het getal op het wisbordje, dan pas klikken. Dat is het vooruitkijken van B1.7.
+Voor elke klik: de klas schrijft het getal op het wisbordje, dan pas klikken. Dat is het vooruitkijken uit B1.7.
 Rij: index 500 opvragen is één stap. Keten: de 501 knopen van de eerste tot en met die met index 500.
 Rij voorin: 1000 verplaatsen en één neerzetten: 1001. Keten voorin: twee stappen, hoe lang de keten ook is.
 Achteraan: Python doet append in ongeveer één stap, af en toe moet Python alles naar een grotere plek kopiëren (vwo-opdracht 6). Keten achteraan: 1000 knopen bekijken, een nieuwe knoop, één wijzer: 1002.
-Dit is het eindterm-B2-moment: wie wint hangt af van de taak. Er is geen beste structuur, er is een beste structuur voor deze taak.
+Dit is het moment van eindterm B2: wie wint, hangt af van de taak. Er is geen beste structuur, er is een beste structuur voor deze taak.
 -->
 
 ---
@@ -257,7 +257,7 @@ clicks: 1
 
 <!--
 CONTROLE 3 (0:28 tot 0:29), doel 2. Wisbordjes, tegelijk omhoog. Dit is de verdubbelproef van B1.7 op een nieuwe situatie.
-Goed is D: n + 1 stappen, dus twee keer zo lang is twee keer zoveel (2001). Het werk groeit lineair.
+Goed is D: n + 1 stappen, dus bij 2000 namen is het 2001. Het werk groeit lineair: twee keer zoveel namen, ongeveer twee keer zoveel stappen.
 Wie A kiest, denkt "er komt één stap bij" zoals bij binair zoeken. Wie B kiest, denkt dat het gelijk blijft (dat geldt voor de keten, niet voor de rij). Wie C kiest, denkt kwadratisch.
 Minder dan 80% goed: teken een rij van 4 en een rij van 8 op het bord en tel de verplaatsingen.
 -->
@@ -266,7 +266,7 @@ Minder dan 80% goed: teken een rij van 4 en een rij van 8 op het bord en tel de 
 clicks: 1
 ---
 
-# Nieuwste bericht voorin, je leest de eerste tien
+# Het nieuwste bericht komt voorin; je leest de eerste tien
 
 1000 berichten. Welke structuur kies je? Schrijf de letter.
 
@@ -276,7 +276,7 @@ clicks: 1
 CONTROLE 4 (0:29 tot 0:31), doel 3. Wisbordjes, tegelijk omhoog.
 Goed is B. Een nieuw bericht voorin kost bij een rij 1001 stappen, bij een keten 2. De tien nieuwste lezen kost bij een keten 10 stappen.
 Wie A kiest, kijkt naar één taak (opvragen) en vergeet de andere taak die steeds terugkomt.
-Wie C kiest, telt niet: laat de stappen van het invoegen uitschrijven. Wie D kiest, denkt dat je in een keten kunt springen: dat kan alleen in een rij (slide 6).
+Wie C kiest, telt niet na: laat de stappen van het invoegen uitschrijven. Wie D kiest, denkt dat je in een keten kunt springen: dat kan alleen in een rij (slide 6).
 Een slimme leerling zegt: "Zet de nieuwste achteraan in de rij." Klopt: dan is append één stap. Zeg: "Slim: dan gebruik je de rij aan de kant waar hij snel is. Daar gaat de volgende les over."
 -->
 
@@ -319,8 +319,8 @@ Minder dan 80% goed: opdracht 1c samen op het bord uitschrijven voor het zelfsta
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 3, 4 en 5 goed gingen. Ging controle 5 slecht: eerst opdracht 1c klassikaal, en opdracht 3 wordt voor havo huiswerk.
-Begroting: opdracht 2 duurt 4 minuten, opdracht 3 3 minuten, opdracht 4a 3 minuten (havo). Vwo: 2 duurt 3, 3 duurt 2, 5a en 5b samen 5 minuten.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 3, 4 en 5 goed gingen. Ging controle 5 slecht: eerst opdracht 1c klassikaal, en opdracht 3 wordt voor havo huiswerk.
+Tijdsindeling: opdracht 2 duurt 4 minuten, opdracht 3 duurt 3 minuten en opdracht 4a 3 minuten (havo). Vwo: opdracht 2 duurt 3 minuten, opdracht 3 duurt 2 minuten en 5a en 5b samen 5 minuten.
 Ik loop eerst langs de leerlingen die bij controle 2 of 3 twijfelden. Opdracht 4b is huiswerk, voor vwo ook 4a en 6. Opdracht 5c is extra. Opdracht 7 heeft een computer nodig.
 -->
 
@@ -351,5 +351,5 @@ layout: end
 Volgende les: stapel en wachtrij
 
 <!--
-AFSLUITING (0:49 tot 0:50). Vooruitblik op B2.2. Een rij en een keten laten je overal bij. Soms is dat te veel: een stapel borden pak je alleen van boven. Wat levert die beperking op?
+AFSLUITING (0:49 tot 0:50). Vooruitblik op B2.2. Bij een rij en een keten kom je overal bij. Soms is dat te veel: een stapel borden pak je alleen van boven. Wat levert die beperking op?
 -->

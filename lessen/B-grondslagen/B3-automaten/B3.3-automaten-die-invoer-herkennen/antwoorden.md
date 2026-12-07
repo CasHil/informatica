@@ -1,6 +1,6 @@
 # Antwoorden B3.3: Automaten die invoer herkennen
 
-Alle woorden zijn nagerekend met een kort Python-script dat de tabellen als dictionary gebruikt.
+Alle woorden zijn nagerekend met een kort Python-script waarin de tabellen een dictionary zijn.
 
 ## Slide 2 en de ontdekking
 
@@ -15,7 +15,7 @@ Alle woorden zijn nagerekend met een kort Python-script dat de tabellen als dict
 
 ![Ring om b](figuren/eindigt-op-b-eind.svg)
 
-**c.** Het lege woord. Het eindigt niet op a, maar je staat in niet b, dus het wordt geaccepteerd. De automaat accepteert dus "woorden die niet op b eindigen", en dat is iets anders dan "woorden die op a eindigen". Voor die tweede regel heb je een derde toestand nodig (de begintoestand krijgt geen ring).
+**c.** Het lege woord. Het eindigt niet op a, maar je staat in niet b, dus het wordt geaccepteerd. De automaat accepteert dus "woorden die niet op b eindigen", en dat is iets anders dan "woorden die op a eindigen". Voor die tweede regel heb je een derde toestand nodig; de begintoestand krijgt dan geen ring.
 
 ## Opdracht 2
 
@@ -38,9 +38,9 @@ Alle woorden zijn nagerekend met een kort Python-script dat de tabellen als dict
 
 **b.** Alle woorden waarin twee b's direct achter elkaar staan.
 
-**c.** Zodra je bb gezien hebt, mag er niets meer fout gaan: het woord bevat bb en blijft dat. Daarom gaan zowel a als b terug naar bb.
+**c.** Zodra je bb gezien hebt, kan er niets meer misgaan: het woord bevat bb en dat blijft zo. Daarom gaan zowel a als b terug naar bb.
 
-Veelgemaakte fout: "woorden die op bb eindigen": bba laat zien dat dat niet klopt.
+Veelgemaakte fout: "woorden die op bb eindigen". Het woord bba laat zien dat dat niet klopt.
 
 ## Opdracht 4
 
@@ -73,13 +73,13 @@ Veelgemaakte fout: "woorden die op bb eindigen": bba laat zien dat dat niet klop
 
 **d.** ab: ja. ba: nee. aab: ja. Het lege woord: nee (je blijft in start, geen eindtoestand).
 
-**e.** Als het woord met b begint, is het al afgewezen, wat er ook volgt. Toch moet elke toestand voor elk symbool een pijl hebben (B3.2). Fout is de plek waar je blijft: je komt er nooit meer uit.
+**e.** Als het woord met b begint, is het al afgewezen, wat er ook op volgt. Toch moet elke toestand voor elk symbool een pijl hebben (B3.2). In fout blijf je hangen: je komt er nooit meer uit.
 
 Veelgemaakte fout: twee toestanden, zonder fout. Dan heeft start bij b geen overgang.
 
 ## Opdracht 6
 
-Eigen antwoord. Voorbeeld: "een even aantal tekens". Twee toestanden even (begin, ring) en oneven; zowel a als b gaan naar de andere toestand. Controleer: een begintoestand, minstens één ring, per toestand per symbool precies één pijl, en de testwoorden kloppen.
+Eigen antwoord. Voorbeeld: "een even aantal tekens". Twee toestanden, even (begin, ring) en oneven; zowel a als b gaat naar de andere toestand. Controleer: een begintoestand, minstens één ring, per toestand per symbool precies één pijl, en de testwoorden kloppen.
 
 ## Exit-ticket
 

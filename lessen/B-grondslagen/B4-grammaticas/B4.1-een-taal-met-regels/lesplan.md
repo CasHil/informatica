@@ -12,7 +12,7 @@
 | **Volgende les** | B4.2 Afleiden en ontleedbomen |
 | **Voorkennis** | een SyntaxError is een fout in de vorm van de code (D1.1, D2.2); een string is een rij tekens (D1.15); een eindige automaat accepteert of wijst een rij tekens af (B3.1 tot en met B3.3) |
 
-**Aansluiting op B3.** B3.3 en B3.5 lieten "alle woorden die een automaat accepteert" zien, zonder er een naam voor te geven. Op slide 5 zeg ik in één zin: "Dat waren ook woorden van een taal: een automaat beslist of een woord erbij hoort, een grammatica maakt de woorden." Verder leunt deze les niet op B3: de ophaalvraag gaat over Python. Havo komt van B3.4, vwo van B3.5; B3.5 belooft vwo dat opdracht 6 de taal ab, aabb, aaabbb pakt, en dat staat hier. Ik zeg "afgewezen", zoals in B3. Het verband tussen grammatica en automaat werk ik hier niet uit; dat is B4.5.
+**Aansluiting op B3.** B3.3 en B3.5 lieten "alle woorden die een automaat accepteert" zien, zonder er een naam voor te geven. Op slide 5 zeg ik in één zin: "Dat waren ook woorden van een taal: een automaat beslist of een woord erbij hoort, een grammatica maakt de woorden." Verder leunt deze les niet op B3: de ophaalvraag gaat over Python. Havo komt van B3.4, vwo van B3.5; B3.5 belooft vwo dat opdracht 6 de taal ab, aabb, aaabbb behandelt, en dat staat hier. Ik zeg "afgewezen", zoals in B3. Het verband tussen grammatica en automaat werk ik hier niet uit; dat is B4.5.
 
 ## Leerdoelen
 
@@ -46,7 +46,7 @@ De doelen komen op slide 6, na de regelmachine. De leerlingen ontdekken eerst ze
 
 Tijden samen: 3 + 8 + 1 + 4 + 5 + 2 + 3 + 7 + 3 + 10 + 4 = 50 minuten (voorkennis, ontdekken, doelen, uitleg met controle 1, voordoen, controle 2, uitleg stap 3 met controle 3, inoefening, echte taal, zelfstandig, afsluiting).
 
-Loopt de les uit: sla slide 16 (Python) over en doe hem aan het begin van B4.2 of laat hem vervallen; kort het zelfstandig werken in op 6 minuten. Opdracht 4 en 5 zijn dan huiswerk. Sla het exit-ticket nooit over.
+Loopt de les uit: sla slide 16 (Python) over en doe hem aan het begin van B4.2 of laat hem vervallen; kort het zelfstandig werken in tot 6 minuten. Opdracht 4 en 5 zijn dan huiswerk. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -65,7 +65,7 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | --- | --- | --- | --- |
 | 0 | 3, 4, 5 | Twee regels kunnen alle woorden van een taal maken (zelf ontdekt), en dat heet een grammatica | Nog geen symbolen, geen pijl |
 | 1 | 7 | Een regel vervangt een nonterminal door iets anders | Nog geen terminal, nog geen startsymbool |
-| 2 | 8 | Wat niet vervangen wordt is een terminal | Geen afleidingspijl |
+| 2 | 8 | Wat niet vervangen wordt, is een terminal | Geen afleidingspijl |
 | 3 | 10 | Begin bij het startsymbool, stop bij alleen terminals | Geen volgorde-keuze (dat is B4.2) |
 | 4 | 12 | Een regel die zichzelf noemt maakt oneindig veel woorden | Geen boom, geen dubbelzinnigheid |
 | 5 | 16 | Python heeft zo'n regelboek (een voorproefje) | De echte regel (B4.3) |
@@ -152,7 +152,7 @@ Huiswerk: havo opdracht 4c, de rest van 5 en 7 (ongeveer 20 minuten); vwo de res
 
 Na de les sorteer ik de briefjes op vraag 1. Wie stopt terwijl er nog een hoofdletterwoord staat, krijgt in B4.2 de afleiding eerst op papier.
 
-Slide 19 is de vooruitblik: een woord maken is één ding, maar wat zegt de structuur van een woord als 2+3*4? Dat is B4.2.
+Slide 19 is de vooruitblik: een woord maken is één ding, maar wat zegt de structuur van een woord zoals 2+3*4? Dat is B4.2.
 
 ## Differentiatie havo/vwo
 
@@ -179,5 +179,5 @@ Slide 19 is de vooruitblik: een woord maken is één ding, maar wat zegt de stru
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Een computer met Python voor slide 16 (de klas ziet het scherm van de docent) en voor opdracht 7 van het werkblad (mag ook als huiswerk).
 - Slide 4 is interactief en hangt niet aan het kliknummer. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
-- Foutmeldingen op slide 2 en 16 zijn van Python 3.11 en nieuwer. Slide 2: `cannot assign to literal here. Maybe you meant '==' instead of '='?` is er sinds Python 3.10; in oudere versies staat er alleen `cannot assign to literal`. Slide 16: `leading zeros in decimal integer literals are not permitted; use an 0o prefix for octal integers` en `4 2` geeft `invalid syntax`. Gecontroleerd alleen met Python 3.13; in oudere 3.x-versies kan de tekst van de `007`-melding afwijken, dan is de boodschap nog dezelfde (voorloopnullen mogen niet).
+- Foutmeldingen op slide 2 en 16 zijn van Python 3.11 en nieuwer. Slide 2: `cannot assign to literal here. Maybe you meant '==' instead of '='?` is er sinds Python 3.10; in oudere versies staat er alleen `cannot assign to literal`. Slide 16: `leading zeros in decimal integer literals are not permitted; use an 0o prefix for octal integers` en `4 2` geeft `invalid syntax`. Alleen gecontroleerd met Python 3.13; in oudere 3.x-versies kan de tekst van de `007`-melding afwijken, dan is de boodschap nog dezelfde (voorloopnullen mogen niet).
 - De afspraak "hoofdletters zijn nonterminals" geldt in deze les en in B4.2. B4.3 laat een tweede schrijfwijze zien (BNF met `<...>`); noem dat dan een nieuwe notatie voor dezelfde regels.

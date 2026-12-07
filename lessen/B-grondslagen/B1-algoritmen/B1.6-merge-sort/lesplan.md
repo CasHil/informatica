@@ -48,9 +48,9 @@ De doelen komen op slide 5, na het eerste kaartspel. Dat is een bewuste keuze: d
 | 0:40 | Zelfstandig werken | 15 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:47 | Afsluiting | 16, 17 | Exit-ticket, vooruitblik | Vult briefje in |
 
-Tijdsom: 4 + 6 + 1 + 4 + 2 + 4 + 5 + 2 + 6 + 4 + 2 + 7 + 3 = 50 minuten.
+Samen: 4 + 6 + 1 + 4 + 2 + 4 + 5 + 2 + 6 + 4 + 2 + 7 + 3 = 50 minuten.
 
-Loopt de les uit: dan laat ik bij opdracht 1 laag 3 (rijtjes van acht) weg; controle 3 gaat over de rijtjes van vier, en die zijn dan al af. Scheelt dat te weinig, dan wordt het zelfstandig werken korter en is opdracht 2b voor havo huiswerk (op papier). Controle 4 en het exit-ticket sla ik nooit over: daar wordt doel 3 gecontroleerd.
+Loopt de les uit: dan laat ik bij opdracht 1 laag 3 (rijtjes van acht) weg; controle 3 gaat over de rijtjes van vier, en die zijn dan al af. Scheelt dat te weinig, dan wordt het zelfstandig werken korter en wordt opdracht 2b voor havo huiswerk (op papier). Controle 4 en het exit-ticket sla ik nooit over: daar wordt doel 3 gecontroleerd.
 
 ## Voorkennis activeren
 
@@ -81,24 +81,24 @@ Bewust niet in deze les: de recursieve functie in de les zelf (vwo krijgt hem in
 
 1. Elk tweetal pakt de kaartjes 1 tot en met 8 van B1.5. Ze maken twee stapels, open, kleinste boven: Noor heeft 2 5 6 8, Daan heeft 1 3 4 7 (staat op slide 3). Opdracht: "Maak er één gesorteerde stapel van. Je mag alleen een bovenste kaart pakken." (2 minuten)
 2. Ik loop rond. Vragen die helpen: "Welke kaart komt als eerste op de nieuwe stapel? Hoe weet je dat zo zeker?" "Moest je naar de kaarten onderin kijken?"
-3. Klassikaal (3 minuten): "Hoeveel kaarten moest je steeds bekijken?" Twee, de bovenste van elke stapel. "Waarom is dat genoeg?" Omdat elke stapel gesorteerd is: de bovenste is de kleinste van die stapel. Dan: "Wat als één stapel op is?" De rest van de andere stapel gaat erachter, zonder te kijken.
+3. Klassikaal (3 minuten): "Hoeveel kaarten moest je steeds bekijken?" Twee, de bovenste van elke stapel. "Waarom is dat genoeg?" Omdat elke stapel gesorteerd is: de bovenste is de kleinste van die stapel. Dan: "Wat als één stapel op is?" De rest van de andere stapel gaat erachter, zonder nog te vergelijken.
 4. Slide 4 (1 minuut): de zin "Vergelijk alleen de twee bovenste kaarten". Dit heet samenvoegen.
 
-**Ontdekken 2 (slide 8 en 9, 4 minuten).** Na controle 1. Slide 8: "Samenvoegen werkt alleen met gesorteerde stapels. Mijn 8 kaarten liggen door elkaar. Waar haal ik gesorteerde stapels vandaan?" Tweetallen, met de kaarten op tafel, 2 minuten.
+**Ontdekken 2 (slide 8 en 9, 4 minuten).** Na controle 1. Slide 8: "Samenvoegen werkt alleen met gesorteerde stapels. Mijn acht kaarten liggen door elkaar. Waar haal ik gesorteerde stapels vandaan?" Tweetallen, met de kaarten op tafel, 2 minuten.
 
-- Vaak eerste idee: "Eerst de helften sorteren met selection sort." Ik zeg: "Kan, maar dan doe je nog steeds selection sort. Kan het zonder ander algoritme?"
+- Vaak eerste idee: "Eerst de helften sorteren met selection sort." Ik zeg: "Dat kan, maar dan doe je nog steeds selection sort. Kan het zonder ander algoritme?"
 - Helpende vraag als het stil blijft: "Welke stapel is altijd gesorteerd, wat je ook doet?" Een stapel van één kaart. En twee stapels van één kun je samenvoegen.
 - Slide 9: de zin "Een rijtje van één is altijd gesorteerd". "Dus: knip tot je losse kaarten hebt, en voeg dan steeds twee rijtjes samen."
 
 ## Voordoen (hardop denken)
 
-**Slide 6, 4 minuten.** Links is 4 9 12 20, rechts is 3 7 15 18. Eén klik per stap. Elke stap zeg ik dezelfde twee zinnen, zodat de leerlingen het patroon horen: "Welke twee wijzen i en j aan?" en "De kleinste gaat erachter, en die wijzer schuift door."
+**Slide 6, 4 minuten.** Links is 4 9 12 20, rechts is 3 7 15 18. Eén klik per stap. Elke stap zeg ik dezelfde twee zinnen, zodat de leerlingen het patroon horen: "Welke twee getallen wijzen i en j aan?" en "De kleinste gaat erachter, en die wijzer schuift een plek op."
 
 | Klik | Wat ik zeg |
 | --- | --- |
 | 0 | "Allebei gesorteerd. i wijst naar het eerste getal van links, j naar het eerste van rechts. De uitkomst is leeg." |
-| 1 | "4 of 3? 3 is kleiner. De 3 gaat erachter in de uitkomst. Rechts is de 3 gebruikt, dus j schuift door: j wordt 1." |
-| 2 | "4 of 7? 4 is kleiner. Erachter, en nu schuift i door." |
+| 1 | "4 of 3? 3 is kleiner. De 3 gaat erachter in de uitkomst. De 3 is nu gebruikt, dus j schuift een plek op: j wordt 1." |
+| 2 | "4 of 7? 4 is kleiner. Erachter, en nu schuift i een plek op." |
 | 3 | "9 of 7? 7." (vanaf hier zegt de klas het getal voor ik klik) |
 | 4 | "9 of 15? 9." |
 | 5 | "12 of 15? 12." |
@@ -121,7 +121,7 @@ Daarna: "Kan het meer dan zeven zijn?" Nee: elke vergelijking zet één getal in
 | 9 | De klas zegt het voor: 1 3 5 7, drie vergelijkingen. |
 | 10 | "Laatste keer samenvoegen: zeven vergelijkingen. Samen 17. Selection sort deed er 28." |
 
-Nu krijgt het de naam: "Dit heet merge sort, sorteren door samenvoegen, en de aanpak heet verdeel en heers. Je knipt een groot probleem in kleine stukjes die vanzelf opgelost zijn, en zet de stukjes slim weer in elkaar."
+Nu krijgt het de naam: "Dit heet merge sort, sorteren door samenvoegen, en de aanpak heet verdeel en heers. Je knipt een groot probleem in stukjes die zo klein zijn dat ze vanzelf opgelost zijn, en zet de stukjes slim weer in elkaar."
 
 ## Begeleide inoefening en controle van begrip
 
@@ -130,7 +130,7 @@ Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | Links 2 5 9, rechts 3 4 10. Hoeveel vergelijkingen kost samenvoegen? | D (5) | 1 | Samen met de kaarten van een tweetal vooraan, i en j hardop |
-| 2 | 11 | Rij 5 1 7 3 8 2 6 4. Welke rijtjes van vier krijg je bij merge sort? | A (1 3 5 7 en 2 4 6 8) | 2 | Slide 10 klik 4 tot en met 9 opnieuw, de klas zegt voor |
+| 2 | 11 | Rij 5 1 7 3 8 2 6 4. Welke rijtjes van vier krijg je bij merge sort? | A (1 3 5 7 en 2 4 6 8) | 2 | Slide 10 opnieuw, klik 4 tot en met 9, de klas zegt voor |
 | 3 | 12 | Werkblad opdracht 1: de twee rijtjes van vier | 3 9 14 21 en 2 7 11 18 | 1, 2 | Laag 2 samen op het bord |
 | 4 | 14 | links = [2, 5], rechts = [3, 4], i = 1, j = 0. Wat doet de volgende ronde van de lus? | B (`append(3)`, j wordt 1) | 3 | Terug naar slide 13, één ronde samen met de animatie van slide 6 |
 
@@ -147,7 +147,7 @@ Wat de foute antwoorden betekenen:
 - Moment 1, antwoord B (6): de leerling telt ook de laatste kaart (10) als vergelijking. Die gaat er zonder vergelijken achter.
 - Moment 1, antwoord C (9): de leerling vergelijkt elk getal van links met elk getal van rechts (3 × 3). Dat is precies wat samenvoegen niet hoeft.
 - Moment 2, antwoord B: de leerling stopt na de rijtjes van twee.
-- Moment 2, antwoord C: de leerling verdeelt de getallen op waarde (klein links, groot rechts) in plaats van op plek. Splitsen kijkt niet naar de getallen. Dat is de belangrijkste fout om hier te vangen.
+- Moment 2, antwoord C: de leerling verdeelt de getallen op waarde (klein links, groot rechts) in plaats van op plek. Splitsen kijkt niet naar de getallen. Dat is de belangrijkste fout om hier op te vangen.
 - Moment 2, antwoord D: de leerling splitst alleen en voegt niet samen.
 - Moment 3, 3 14 9 21 of iets dergelijks: de leerling plakt de rijtjes achter elkaar in plaats van samen te voegen.
 - Moment 4, antwoord A: de leerling leest `links[i]` als het eerste getal (2) in plaats van het getal op index 1. Antwoord C: goed getal, maar de verkeerde wijzer schuift door. Wijs naar de regels in het `else`-blok. Antwoord D: beide fouten.
@@ -174,7 +174,7 @@ Wat de foute antwoorden betekenen:
 | 4b, 4c | De aanroepen voor [5, 1, 7, 3] naspelen, aanroepen tellen | overslaan | huiswerk | 10 |
 | 5 | Vergelijkingen bij 16 kaarten | extra | extra | 5 |
 
-Tellen wat er in zeven minuten past. Havo: 2a (3 minuten) en 2b (4 minuten). Vwo: 2b (4 minuten) en 4a (3 minuten). Alles gaat op papier; in de les gaat geen computer aan.
+Wat er in zeven minuten past: Havo: 2a (3 minuten) en 2b (4 minuten). Vwo: 2b (4 minuten) en 4a (3 minuten). Alles gaat op papier; in de les gaat geen computer aan.
 
 Huiswerk: havo ongeveer 15 minuten (opdracht 3, inclusief computer opstarten). Vwo ongeveer 25 minuten (opdracht 3, 4b en 4c).
 
@@ -188,7 +188,7 @@ Ik loop eerst langs de leerlingen die bij moment 2 antwoord C kozen: die moeten 
 2. Merge sort op 7 3 5 1. Schrijf de rijtjes na het splitsen en na elke samenvoegronde. (doel 2; antwoord: 7 3 en 5 1; 7, 3, 5, 1; 3 7 en 1 5; 1 3 5 7)
 3. Wat geeft `samenvoegen([1, 4], [2, 3])` terug, en hoe vaak draait de eerste `while`-lus? (doel 3; antwoord: `[1, 2, 3, 4]`, drie keer)
 
-Na de les sorteer ik de briefjes op vraag 2. Wie bij het splitsen op waarde verdeelt (1 3 en 5 7), krijgt van mij werkblad opdracht 1 nog een keer mee met een lege ruit.
+Na de les sorteer ik de briefjes op vraag 2. Wie bij het splitsen op waarde verdeelt (1 3 en 5 7), krijgt van mij werkblad opdracht 1 nog een keer mee, met een lege ruit.
 
 Slide 17 is de vooruitblik: 17 tegen 28 is mooi, maar wat gebeurt er bij een miljoen getallen? Volgende les: stappen tellen. (B1.7 komt hierop terug in werkblad opdracht 3 en bij de afsluiting.)
 
@@ -206,11 +206,12 @@ Slide 17 is de vooruitblik: 17 tegen 28 is mooi, maar wat gebeurt er bij een mil
 | Splitsen verdeelt op waarde (klein links, groot rechts) | Antwoord C bij moment 2; 1 3 en 5 7 op het exit-ticket | Klik 1 van slide 10: "Ik kijk nog niet naar de getallen, ik knip in het midden" |
 | Bij samenvoegen moet je elk getal met elk getal vergelijken | Antwoord C bij moment 1 | De kaartstapels: je ziet alleen de bovenste kaart, en dat is genoeg |
 | De laatste kaart kost ook een vergelijking | Antwoord B bij moment 1 | Klik 8 van slide 6: er is niets meer om mee te vergelijken |
-| Na de lus is de functie klaar | Vergeet de rest-lussen in opdracht 2b; test met rijen van ongelijke lengte faalt | Opdracht 2a en de test met een lege lijst in opdracht 3 |
-| Merge sort is altijd sneller, ook bij een gesorteerde rij | Zegt dit bij de afsluiting | Insertion sort doet op 8 gesorteerde getallen 7 vergelijkingen, merge sort 12. Het hangt weer van de invoer af (B1.5) |
+| Na de lus is de functie klaar | Vergeet de rest-lussen in opdracht 2b; de test met rijen van ongelijke lengte mislukt | Opdracht 2a en de test met een lege lijst in opdracht 3 |
+| Merge sort is altijd sneller, ook bij een gesorteerde rij | Zegt dat bij de afsluiting | Insertion sort doet op 8 gesorteerde getallen 7 vergelijkingen, merge sort 12. Het hangt weer van de invoer af (B1.5) |
 
 ## Materiaal
 
+- Unplugged-alternatief: [Slim tellen](https://www.informaticaunplugged.nl/de-werkvormen/leren-tellen/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-SA 4.0, ongeveer 10 minuten). Gebruik: de klas telt zichzelf door steeds in tweetallen op te tellen: verdeel en heers in tien minuten. Haal de PowerPoint en het werkblad van de site; ze staan bewust niet in deze map.
 - Deck: `slides.md` in deze map (`npm run les -- B1.6` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - Per tweetal de stapel kaartjes 1 tot en met 8 uit B1.5.

@@ -15,7 +15,7 @@ Lineair zoeken
 <!--
 VOORAF. Les B1.2. Vorige les: wat is een algoritme (B1.1). Volgende les: binair zoeken (B1.3).
 Klaarleggen: wisbordjes en stiften, werkblad B1.2 (één per leerling), briefjes voor het exit-ticket. Geen computers nodig.
-Exit-ticket B1.1 op vraag 1 slecht? Dan een minuut extra voor de vervolgvraag bij slide 2; ronde 3 van het kaartspel vervalt.
+Ging vraag 1 van het exit-ticket van B1.1 slecht? Dan een minuut extra voor de vervolgvraag bij slide 2; ronde 3 van het kaartspel vervalt.
 -->
 
 ---
@@ -33,13 +33,13 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit B1.1: de drie eisen.
 Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is C: het moet voor elke invoer werken, ook voor een rij zonder 7. Dan zijn de kaarten op en staat er niet wat je doet: er komt geen uitvoer.
 Wie A kiest, test alleen het gewone geval. "En als er geen 7 ligt?" Het randgeval uit D2.3.
-Wie B kiest: omdraaien is precies genoeg. Wie D kiest: dat het plan alleen de 7 zoekt, is geen fout; een plan voor elk doel maken we straks.
+Wie B kiest, vindt omdraaien vaag, maar het is precies genoeg. Wie D kiest, ziet dat het plan alleen de 7 zoekt. Dat is geen fout: een plan voor elk doel maken we straks.
 Mondeling: "Hoe maak je het af?" Zijn de kaarten op, dan zeg je: hij zit er niet in. Dat zinnetje komt straks terug.
 -->
 
 ---
 
-# Zoek het getal in zo weinig mogelijk kaarten
+# Zoek het getal met zo weinig mogelijk kaarten
 
 <ZoekKaarten />
 
@@ -48,7 +48,7 @@ ONTDEKKEN (0:03 tot 0:11). Bedien deze slide in het venster dat de klas ziet. De
 Ronde 1: zoek 58 (plek 11). Ik draai om wat ze roepen en tel hardop.
 Ronde 2: zoek 44. Zit er NIET in; dat zeg ik niet. "Wanneer mag je zeggen dat hij er niet in zit?" Pas als alle zestien om zijn. "Hoe zorg je dat je er geen overslaat?" Van links naar rechts.
 Ronde 3: zoek 8, met de knop Van voor naar achter. Plek 3, vier kaarten. (Vervalt als de les uitloopt.)
-Daarna: "Is er een slimmere manier?" Midden beginnen? "Wat weet je als in het midden 50 ligt?" Niets. "Hoeveel kaarten met pech?" Alle zestien.
+Daarna: "Is er een slimmere manier?" Midden beginnen? "Wat weet je als in het midden 50 ligt?" Niets. "Hoeveel kaarten heb je nodig met pech?" Alle zestien.
 -->
 
 ---
@@ -92,8 +92,8 @@ clicks: 7
 <!--
 UITLEG stap 1 en VOORDOEN, hardop denken (0:13 tot 0:18).
 Eerst één keer: "De nummers onder de vakjes zijn de plekken. Plek en index betekenen hetzelfde: in D1 zeiden we index, hier zeggen we meestal plek."
-Bij elke klik dezelfde drie vragen: "Welke plek is aan de beurt?" "Wat staat daar?" "Is het mijn doel?" Elke keer kijken is één vergelijking.
-Klik 2: "Ik ga niet springen: de rij staat door elkaar, 8 zegt niets over de rest."
+Bij elke klik dezelfde drie vragen: "Welke plek is aan de beurt?" "Wat staat daar?" "Is het mijn doel?" Elke keer dat je kijkt, is dat één vergelijking.
+Klik 2: "Ik ga niet springen. De rij staat door elkaar en 8 zegt niets over de rest."
 Vanaf klik 3 zegt de klas mee. Klik 7: gevonden op plek 6, zeven vergelijkingen: de plek plus één.
 Na klik 7: "En als ik 45 had gezocht?" Alle tien, en dan pas weet ik dat hij er niet in zit.
 -->
@@ -172,9 +172,9 @@ const stappenN = [
 
 <!--
 UITLEG stap 2, vervolg (0:22 tot 0:25). Eerst voorspellen, hardop: "Wat print dit?"
-Bij klik 2: lijst is de parameter. Het beeld toont hem als eigen rij; het is dezelfde rij onder de naam van de functie.
+Bij klik 2: lijst is de parameter. Het beeld toont hem als eigen rij; het is dezelfde rij, met de naam die de functie eraan geeft.
 Dan klikken. Klik 9 en 10 zijn waar het om gaat: pas als de lus helemaal klaar is, komt regel 5.
-"Regel 5 staat tegen de rand van de for, niet in de if. Stond hij in de lus, wat dan?" Dan gaf de functie al na plek 0 op.
+"Regel 5 staat tegen de rand van de for, niet in de if. Stond hij in de lus, wat dan?" Dan zou de functie al na plek 0 -1 teruggeven.
 Loopt de les uit: snel doorklikken, alleen klik 9 tot en met 11 vertellen.
 -->
 
@@ -291,7 +291,7 @@ Minder dan 80% goed: terug naar de vorige slide. "Hoeveel keer zo lang? Dus hoev
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Alleen starten als controle 3 en 4 goed gingen.
 Alles op papier. Opdracht 3c is huiswerk op de computer, voor vwo ook opdracht 5.
-Ik loop eerst langs wie twijfelde. Veel gezien: de plek tellen in plaats van de vergelijkingen, en bij opdracht 4 de return in de lus laten staan. "Wanneer stopt de functie?"
+Ik loop eerst langs wie twijfelde. Veelgemaakte fouten: de plek tellen in plaats van de vergelijkingen, en bij opdracht 4 de return in de lus laten staan. "Wanneer stopt de functie?"
 -->
 
 ---
@@ -320,5 +320,5 @@ layout: end
 Volgende les: binair zoeken
 
 <!--
-AFSLUITING (0:49). Lineair zoeken kijkt nooit naar de volgorde. Maar de namen in je contacten staan op alfabet. Kan het dan sneller? Ik laat de vraag open.
+AFSLUITING (0:49). Lineair zoeken kijkt nooit naar de volgorde. Maar de namen in je contacten staan op alfabetische volgorde. Kan het dan sneller? Ik laat de vraag open.
 -->

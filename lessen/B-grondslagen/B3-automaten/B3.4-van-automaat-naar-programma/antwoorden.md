@@ -28,7 +28,7 @@ Veelgemaakte fouten: de eindtoestand is niet q1 maar q0 (de laatste toestand op 
 | a | q1 | q0 |
 | a | q0 | q1 |
 
-Na het laatste symbool is de automaat in q1, geen eindtoestand: `False`. Het woord heeft drie a's, dus een oneven aantal.
+Na het laatste symbool zit de automaat in q1, geen eindtoestand: `False`. Het woord heeft drie a's, dus een oneven aantal.
 
 ## Opdracht 2
 
@@ -44,7 +44,7 @@ begin = "q0"
 eind = ["q2"]
 ```
 
-**b.** aabba: q0, q0, q0, q1, q1, q2. Het eindigt in q2: geaccepteerd.
+**b.** aabba: q0, q0, q0, q1, q1, q2. Het woord eindigt in q2: geaccepteerd.
 
 **c.** abab: q0, q0, q1, q2, q2. Geaccepteerd.
 
@@ -78,7 +78,7 @@ Het lege woord laat de lus nul keer lopen. De functie blijft in q0, en q0 staat 
 | `accepteert("abb")` | False | in q2 is geen pijl voor b (leeg laatje), dus `return False` |
 | `accepteert("ba")` | False | in q0 is geen pijl voor b |
 
-**c.** Zonder de twee regels: `KeyError: 'b'`. In Python 3.11 en nieuwer staat in de foutmelding de regel `toestand = tabel[toestand][symbool]` met daaronder `~~~~~~~~~~~~~~~^^^^^^^^^`, dat aanwijst waar het misgaat; oudere versies laten die aanwijzing weg. Python zocht in het laatje q0 naar de sleutel `"b"` en die staat er niet. Dezelfde fout als in D1.16.
+**c.** Zonder de twee regels: `KeyError: 'b'`. In Python 3.11 en nieuwer staat in de foutmelding de regel `toestand = tabel[toestand][symbool]` met daaronder `~~~~~~~~~~~~~~~^^^^^^^^^`, waarmee Python aanwijst waar het misgaat; oudere versies laten die aanwijzing weg. Python zocht in het laatje q0 naar de sleutel `"b"` en die staat er niet. Dezelfde fout als in D1.16.
 
 **d.** De regels kijken eerst of de sleutel in het laatje staat. Zo niet, dan stopt de functie met `False` (de automaat zit vast, het woord is afgewezen) in plaats van met een foutmelding.
 

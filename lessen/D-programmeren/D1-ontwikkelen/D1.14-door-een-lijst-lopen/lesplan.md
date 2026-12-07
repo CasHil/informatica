@@ -220,6 +220,7 @@ Slide 19 is de vooruitblik: een woord is ook een rij. Uit hoeveel vakjes bestaat
 
 ## Materiaal
 
+- Unplugged-alternatief: [Tellen met kaarten](https://www.informaticaunplugged.nl/de-werkvormen/tellen-met-kaarten/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-SA 4.0, ongeveer 30 minuten). Gebruik: uitvoerder en geheugen zoeken samen het minimum, maximum of gemiddelde: variabelen in een lus. Haal de PowerPoint en het werkblad van de site; ze staan bewust niet in deze map.
 - Deck: `slides.md` in deze map (`npm run les -- D1.14` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften (ook nodig voor het kaartspel), briefjes voor het exit-ticket.

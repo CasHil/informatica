@@ -12,7 +12,7 @@ Alle getallen zijn nagerekend met Python 3.13 (`verdubbelproef.py` uit deze map 
 
 Precies is insertion sort in het ergste geval n(n − 1)/2: 19 900, 79 800 en 319 600. Met × 4 schat je steeds iets te laag; dat is goed genoeg. Goed bij controle 3: alles tussen 300 000 en 320 000.
 
-Veelgemaakte fouten: × 2 bij insertion sort (39 600 bij n = 800); bij binair zoeken × 2 in plaats van + 1.
+Veelgemaakte fouten: × 2 gebruiken bij insertion sort (39 600 bij n = 800), en bij binair zoeken × 2 gebruiken in plaats van + 1.
 
 ## Opdracht 2
 
@@ -45,9 +45,9 @@ P groeit zoals binair zoeken (+ 1), Q groeit kwadratisch (× 4), R groeit lineai
 | P | 500 | 1000 | 2000 | 4000 | 8000 | 16 000 | 32 000 | 64 000 |
 | Q | 5 | 20 | 80 | 320 | 1280 | 5120 | 20 480 | 81 920 |
 
-**b.** Bij n = 100 kies je Q: Q zit tussen 320 en 1280, P tussen 4000 en 8000 (precies: Q 500, P 5000). Bij n = 1 miljoen kies je P: in de tabel heeft Q P al bij 1280 ingehaald, en daarna wordt Q bij elke verdubbeling × 4 en P maar × 2. Een goed antwoord noemt dat het om de groei gaat, niet om het begin.
+**b.** Bij n = 100 kies je Q: Q zit tussen 320 en 1280, P tussen 4000 en 8000 (precies: Q 500, P 5000). Bij n = 1 miljoen kies je P: in de tabel heeft Q P al bij 1280 ingehaald, en daarna wordt Q bij elke verdubbeling × 4 en P maar × 2. Een goed antwoord zegt dat het om de groei gaat en niet om het beginpunt.
 
-**c.** Controle: n = 10 geeft 50 × 10 = 500 en 100 / 20 = 5; n = 640 geeft 32 000 en 409 600 / 20 = 20 480. Evenveel als 50n = n² / 20, dus n = 1000 (beide 50 000).
+**c.** Controle: n = 10 geeft 50 × 10 = 500 en 100 / 20 = 5; n = 640 geeft 32 000 en 409 600 / 20 = 20 480. Ze doen evenveel stappen als 50n = n² / 20, dus bij n = 1000 (beide 50 000).
 
 ## Opdracht 5
 
@@ -55,7 +55,7 @@ P groeit zoals binair zoeken (+ 1), Q groeit kwadratisch (× 4), R groeit lineai
 
 **b.** 200 naar 100: 19 900 / 4950 ≈ 4,02. 2000 naar 1000: 1 999 000 / 499 500 ≈ 4,002. Met de formule: (2n)(2n − 1)/2 gedeeld door n(n − 1)/2 is 2(2n − 1)/(n − 1). Voor grote n is 2n − 1 bijna 2(n − 1), dus de verhouding is bijna 2 × 2 = 4.
 
-**c.** P: O(log n), Q: O(n²), R: O(n). De "/ 2" valt weg bij het delen: als je 2000 en 1000 vergelijkt, staat die / 2 boven en onder de deelstreep. Een vast getal ervoor of erachter verandert niet wat verdubbelen doet. (Wat de notatie precies betekent, hoort niet bij deze les.)
+**c.** P: O(log n), Q: O(n²), R: O(n). De "/ 2" valt weg bij het delen: als je 2000 en 1000 vergelijkt, staat die / 2 boven en onder de deelstreep. Een vast getal ervoor of erachter verandert niets aan wat verdubbelen doet. (Wat de notatie precies betekent, komt in deze les niet aan bod.)
 
 ## Opdracht 6
 
@@ -69,7 +69,7 @@ P groeit zoals binair zoeken (+ 1), Q groeit kwadratisch (× 4), R groeit lineai
 | 4000 | 4000 | 12 | 7 998 000 |
 | verhouding 4000 / 2000 | 2 | 12 / 11 ≈ 1,09 (+ 1) | ≈ 4,00 |
 
-Deze getallen zijn bij elke uitvoering hetzelfde: lineair en binair zoeken zoeken een getal dat er niet in zit, en selection sort doet altijd evenveel vergelijkingen. Bij binair zoeken is de verhouding een vreemde maat; beter is het verschil: steeds + 1.
+Deze getallen zijn bij elke uitvoering hetzelfde: lineair en binair zoeken zoeken een getal dat er niet in zit, en selection sort doet altijd evenveel vergelijkingen. Bij binair zoeken is de verhouding een vreemde maat; het verschil is beter: steeds + 1.
 
 **b.** Eén mogelijke aanpassing van de lus in het hoofdprogramma:
 
@@ -81,14 +81,14 @@ Deze getallen zijn bij elke uitvoering hetzelfde: lineair en binair zoeken zoeke
     print(n, lineair, binair, selectie, v_merge, sep="\t")
 ```
 
-Uitvoer van merge sort in een proef (de getallen verschillen per keer een beetje): 3874, 8731, 19 447, 42 821. Verhoudingen ongeveer 2,25, 2,23 en 2,20. Merge sort groeit dus iets sneller dan lineair, maar veel langzamer dan kwadratisch. Een goed antwoord zegt: "iets meer dan × 2, dus tussen lineair en kwadratisch in, veel dichter bij lineair". (Informatici noemen dit n log n; dat hoeft niet.)
+Uitvoer van merge sort in een proef (de getallen verschillen per keer een beetje): 3874, 8731, 19 447, 42 821. Verhoudingen ongeveer 2,25, 2,23 en 2,20. Merge sort groeit dus iets sneller dan lineair, maar veel langzamer dan kwadratisch. Een goed antwoord is: "iets meer dan × 2, dus tussen lineair en kwadratisch in, veel dichter bij lineair". (Informatici noemen dit n log n; dat hoeft de leerling niet te weten.)
 
 ## Opdracht 7
 
-Bijvoorbeeld (op de computer waarop dit is nagemeten): 1000: 0,015 s, 2000: 0,07 s, 4000: 0,33 s, 8000: 1,3 s. De verhoudingen schommelen tussen ongeveer 3,5 en 5, rond de 4. Bij een klasgenoot zijn de seconden anders, maar de verhouding is ook ongeveer 4. Precies de reden om stappen te tellen: die schommelen niet.
+Bijvoorbeeld (op de computer waarop dit is nagemeten): 1000: 0,015 s, 2000: 0,07 s, 4000: 0,33 s, 8000: 1,3 s. De verhoudingen schommelen tussen ongeveer 3,5 en 5, rond de 4. Bij een klasgenoot zijn de seconden anders, maar de verhouding is ook ongeveer 4. Dat is precies waarom we stappen tellen: die schommelen niet.
 
 ## Exit-ticket
 
 1. Lineair zoeken: 1000 en 2000. Binair zoeken: 10 en 11.
-2. Ongeveer 4 × 4950 = 19 800 (precies 19 900). De groei heet kwadratisch. Waarom: bij twee keer zoveel getallen zijn er twee keer zoveel rondes, en elke ronde is ook twee keer zo lang. In de stippendriehoek: twee keer zo breed en twee keer zo hoog. Goed is een antwoord tussen 19 000 en 20 000 met een van deze twee redenen.
+2. Ongeveer 4 × 4950 = 19 800 (precies 19 900). De groei heet kwadratisch. Waarom: bij twee keer zoveel getallen zijn er twee keer zoveel rondes, en elke ronde is ook twee keer zo lang. In de stippendriehoek: twee keer zo breed en twee keer zo hoog. Een antwoord tussen 19 000 en 20 000 met een van deze twee redenen is goed.
 3. K. K: 300, 600, 1200, 2400, 4800, 9600. L: 20, 80, 320, 1280, 5120, 20 480. Bij n = 320 doet K 9600 stappen en L 20 480.

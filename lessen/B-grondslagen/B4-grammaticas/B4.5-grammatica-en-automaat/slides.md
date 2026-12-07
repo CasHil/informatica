@@ -31,8 +31,8 @@ S → b
 <Keuze :opties="['aab', 'aba', 'baa', 'abb']" :goed="0" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophaalvraag uit B4.2: afleiden met regels. Dit is geen genummerd controlemoment. Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op. Daarna pas klikken.
-Goed: A (aab). S ⇒ aS ⇒ aaS ⇒ aab. Elke keer dat je de eerste regel gebruikt komt er een a bij, en met de tweede regel stop je met een b.
+VOORKENNIS (0:00 tot 0:03). Ophaalvraag uit B4.2: afleiden met regels. Dit is geen genummerd controlemoment. Iedereen schrijft een letter op het wisbordje en steekt het bordje op mijn teken tegelijk omhoog. Daarna pas klikken.
+Goed: A (aab). S ⇒ aS ⇒ aaS ⇒ aab. Elke keer dat je de eerste regel gebruikt, komt er een a bij, en met de tweede regel stop je met een b.
 Wie B, C of D kiest, zet de b niet aan het eind: de enige regel die S laat verdwijnen is S → b, dus b komt altijd laatste.
 Zeg erbij: hoofdletters zijn nonterminals, kleine letters zijn terminals (B4.1). Nieuw vandaag: een nonterminal is één letter (S in plaats van een woord als SOM) en de symbolen staan zonder spaties aan elkaar. Dat blijft zo de hele les.
 Vervolgvraag: "Welke taal is dit?" Nul of meer a's en dan één b. "En als patroon?" a*b (B4.4).
@@ -55,7 +55,7 @@ ONTDEKKEN (0:03 tot 0:10). Links een grammatica, rechts een automaat. Beide besc
 Eerst zelf, 3 minuten, op kladpapier: "Neem de vijf regels over en schrijf achter elke regel bij welke pijl hij hoort. Eén regel hoort bij iets anders dan een pijl." Tweetallen, geen hulp. Eén teken is nieuw: ε is het lege woord. B → ε betekent: B mag verdwijnen, hier mag het woord stoppen.
 Loop rond. Veel leerlingen vinden de eerste vier regels snel. De regel B → ε is het lastigst: vraag "Wat is er bijzonder aan B in de tekening?" (de dubbele cirkel).
 Dan klik ik, één regel per klik: de regel licht op, de pijl ook. Klik 1: S → aA is de pijl van S naar A met a. Klik 2: A → aA, de lus. Klik 3: A → bB. Klik 4: B → bB, de lus. Klik 5: B → ε: B is een eindtoestand.
-Vraag daarna: "Welke taal is dit?" Eén of meer a's, dan één of meer b's: a+b+, de automaat uit B4.4 (daar heetten de toestanden q0, q1 en q2). Uit het exit-ticket van B4.4: wie daar + en * door elkaar haalde, vraag ik hier: "Waarom is dit a+b+ en niet a*b*?" (S en A zijn geen eindtoestand: er moet minstens één a en één b komen.)
+Vraag daarna: "Welke taal is dit?" Eén of meer a's, dan één of meer b's: a+b+, de automaat uit B4.4 (daar heetten de toestanden q0, q1 en q2). Uit het exit-ticket van B4.4: wie daar + en * door elkaar haalde, vraag ik hier: "Waarom is dit a+b+ en niet a*b*?" (S en A zijn geen eindtoestanden: er moet minstens één a en één b komen.)
 -->
 
 ---
@@ -66,9 +66,9 @@ build: words
 # Elke regel is een <Marker>stuk</Marker> van de automaat
 
 <!--
-ONTDEKKEN (0:10 tot 0:11). De ontdekking in één zin, door leerlingen zelf gevonden. Nu de namen.
+ONTDEKKEN (0:10 tot 0:11). De ontdekking in één zin, door de leerlingen zelf gevonden. Nu de namen.
 Een nonterminal is een toestand. Het startsymbool S is de begintoestand. Een regel A → aB is een pijl van A naar B met a. Een regel A → ε maakt A tot eindtoestand.
-Dit is dezelfde taal in drie jassen: een patroon (B4.4), een automaat (B3), een grammatica (B4). Vanaf hier is het een gereedschap: wat je in de ene taal kunt, kun je in de andere.
+Dit is dezelfde taal in drie jassen: een patroon (B4.4), een automaat (B3), een grammatica (B4). Vanaf hier is het gereedschap: wat je met de ene beschrijving kunt, kun je ook met de andere.
 -->
 
 ---
@@ -87,7 +87,7 @@ clicks: 3
 
 <!--
 DOELEN (0:11 tot 0:12). De doelen komen na de ontdekking: ze hebben zelf gezien dat regel en pijl bij elkaar horen.
-Waarom dit ertoe doet: in B3.5 zagen we dat een eindige automaat iets niet kan. Hier kijken we welk gereedschap het dan wel kan, en wanneer je dat nodig hebt: haakjes in een som, tags in een webpagina, blokken in Python.
+Waarom dit ertoe doet: in B3.5 zagen we dat een eindige automaat iets niet kan. Hier kijken we welk gereedschap dat dan wel kan, en wanneer je dat nodig hebt: haakjes in een som, tags in een webpagina, blokken in Python.
 -->
 
 ---
@@ -98,7 +98,7 @@ clicks: 3
 import { pijlRegel, eindRegel, startRegel } from './components/automaten'
 </script>
 
-# Elke regel hoort bij één stuk tekening
+# Elke regel hoort bij één stuk van de tekening
 
 <div style="display: grid; grid-template-columns: repeat(3, 270px); gap: 19px; margin-top: 14px">
 <div v-click="1">
@@ -136,8 +136,8 @@ clicks: 1
 <!--
 CONTROLE 1 (0:16 tot 0:17), doel 1. Wisbordjes, tegelijk omhoog, dan klikken.
 Goed: B. Links van de pijl staat waar je vandaan komt (A), rechts wat je leest (b) en waar je heen gaat (C).
-Wie A kiest, verwart een regel met ε: die maakt een eindtoestand, deze regel leest een b. Wie C kiest, draait de richting om. Wie D kiest, ziet b als toestand: kleine letters zijn symbolen, hoofdletters toestanden.
-Minder dan 80% goed: terug naar slide 3, klik 3 (A → bB) en de regel hardop in woorden zeggen.
+Wie A kiest, verwart deze regel met een ε-regel: die maakt een eindtoestand, deze regel leest een b. Wie C kiest, draait de richting om. Wie D kiest, ziet b als toestand: kleine letters zijn symbolen, hoofdletters toestanden.
+Minder dan 80% goed: ga terug naar slide 3, klik 3 (A → bB) en zeg de regel hardop in woorden.
 -->
 
 ---
@@ -153,9 +153,9 @@ VOORDOEN, hardop denken (0:17 tot 0:23). Eén nieuw idee: een regel waarbij de n
 Klik 0: "We beginnen met het startsymbool S."
 Klik 1: "S → aSb. S wordt a, dan S, dan b. Let op: S staat nu in het midden, met links een a en rechts een b."
 Klik 2: "Nog een keer op de S in het midden. Links nu aa, rechts bb. S blijft in het midden."
-Klik 3: "En nog een keer. Drie a's links, drie b's rechts. Elke keer komt er één a en één b bij, tegelijk, aan weerszijden."
-Klik 4: "Nu S → ε: S verdwijnt. Wat overblijft is aaabbb."
-Daarna zeg ik het verband met B3.5 hardop: "De automaat kon dit niet: tellen zonder grens past niet in een eindig aantal toestanden. De grammatica hoeft niet te tellen. Het zit in de regel: elke a komt samen met een b. En je mag de regel zo vaak toepassen als je wilt, er is geen grens."
+Klik 3: "En nog een keer. Drie a's links, drie b's rechts. Elke keer komen er een a en een b bij, tegelijk, aan weerszijden."
+Klik 4: "Nu S → ε: S verdwijnt. Wat overblijft, is aaabbb."
+Daarna zeg ik het verband met B3.5 hardop: "De automaat kon dit niet: tellen zonder grens past niet in een eindig aantal toestanden. De grammatica hoeft niet te tellen. Het zit in de regel: elke a komt samen met een b. En je mag de regel zo vaak toepassen als je wilt: er is geen grens."
 Haal B4.1 op: "In opdracht 6 schreven jullie zelf S → a b | a S b. Dit is die regel; met S → ε hoort ook het lege woord erbij."
 Bewust nog niet erbij: de ontleedboom (B4.2), en een bewijs dat geen enkele automaat dit kan (dat hebben we in B3.5 gezien).
 -->
@@ -172,7 +172,7 @@ clicks: 1
 CONTROLE 2 (0:23 tot 0:25), doel 2. Wisbordjes.
 Goed: C (S → aSb). Bij een pijl komt na het gelezen symbool precies één toestand. Hier staat S in het midden, met nog een b erachter: de automaat moet onthouden dat er nog een b moet komen, en dat zijn er onbegrensd veel. Dat kan een eindige automaat niet (B3.5). Zeg het precies: de regel kan geen pijl worden; dat er voor deze taal ook geen andere automaat is, weten we uit B3.5.
 Wie A of D kiest, ziet niet dat die regels pijlen worden (A → aB: pijl met a; S → bS: lus). Wie B kiest, vergeet dat een regel met ε wel in de automaat past: niet als pijl, maar als eindtoestand.
-Minder dan 80% goed: slide 8, klik 1 nog eens: "waar staat de S? In het midden, met een b erachter."
+Minder dan 80% goed: doe slide 8, klik 1 nog eens: "waar staat de S? In het midden, met een b erachter."
 -->
 
 ---
@@ -208,8 +208,8 @@ clicks: 3
 UITLEG stap 3 (0:25 tot 0:29). Eén nieuw idee: welke beschrijving past bij welke taal. Vragen per regel: "Heeft dit een grens aan het onthouden?"
 Klik 1: links. Een postcode heeft een vaste vorm: vier cijfers, twee letters. (Uit B3.5: wie daar "te groot" schreef in plaats van "geen grens", krijgt hier de beurt: "Een postcode is zes tekens lang. Is dat een probleem voor een automaat?" Nee: lang is niet onbegrensd.) Even aantal a's: twee toestanden. Een datum: dag, maand, jaar, een vaste vorm. Dat past in een patroon (B4.4) of een automaat (B3).
 Klik 2: rechts. Haakjes: je moet onthouden hoe diep je zit, en dat kan elk getal zijn. Evenveel a's als b's: B3.5. Een som met haakjes: haakjes in haakjes, zo diep als je wilt. Dat vraagt een regel zoals S → aSb, of S → (S).
-Klik 3: een compiler (het programma dat jouw code omzet) knipt de tekst eerst in woorden, en dat kan met patronen (is dit een getal, een naam?). Daarna bouwt hij met een grammatica de opbouw (haakjes, blokken). De taalreferentie van Python is ook zo ingedeeld: eerst de woorden, zoals de regel voor een getal uit B4.3, dan de grammatica.
-De vakwoorden zeg ik één keer: wiskundigen noemen de linkertaal "regulier" en de rechter "contextvrij". Niet toetsen, wel herkennen als ze het ergens lezen.
+Klik 3: een compiler (het programma dat jouw code omzet) knipt de tekst eerst in woorden, en dat kan met patronen (is dit een getal, een naam?). Daarna haalt hij met een grammatica de opbouw eruit (haakjes, blokken). De taalreferentie van Python is ook zo ingedeeld: eerst de woorden, zoals de regel voor een getal uit B4.3, dan de grammatica.
+De vakwoorden zeg ik één keer: wiskundigen noemen de talen links "regulier" en de talen rechts "contextvrij". Niet toetsen, wel herkennen als ze het ergens lezen.
 -->
 
 ---
@@ -223,8 +223,8 @@ clicks: 1
 <!--
 CONTROLE 3 (0:29 tot 0:31), doel 3. Wisbordjes.
 Goed: B (haakjes die kloppen). Hoe diep je in haakjes zit, kan elk getal zijn: dat past niet in een eindig aantal toestanden. De andere drie hebben een vaste vorm of onthouden maar een begrensd stukje.
-Wie A kiest, ziet de postcode als lang en dus "ingewikkeld"; maar de vorm is vast: vier cijfers, twee letters. Wie C kiest, vergeet dat even of oneven met twee toestanden kan (B3.3). Wie D kiest, ziet een patroon als "te simpel" voor een regel, maar patronen zijn juist de eenvoudige talen.
-Minder dan 80% goed: per taal de vraag stellen "heeft het getal een grens?" (B3.5, slide 12).
+Wie A kiest, ziet de postcode als lang en dus "ingewikkeld"; de vorm is vast: vier cijfers, twee letters. Wie C kiest, vergeet dat even of oneven met twee toestanden kan (B3.3). Wie D kiest, ziet een patroon als "te simpel" voor een regel, maar patronen beschrijven juist de eenvoudige talen.
+Minder dan 80% goed: stel per taal de vraag "heeft het getal een grens?" (B3.5, slide 12).
 -->
 
 ---
@@ -240,16 +240,16 @@ import { evenA, regelsEvenA } from './components/automaten'
 <GrammaticaAutomaat :regels="regelsEvenA" :automaat="evenA" :onthul="true" />
 
 <!--
-BEGELEIDE INOEFENING (0:31 tot 0:36), werkblad opdracht 1. Dezelfde automaat als in B3.3, B3.4 en B3.5 (even aantal a's), nu met de toestanden S en T. De tekening is zichtbaar, de regels komen pas bij de klik.
+BEGELEIDE INOEFENING (0:31 tot 0:36), werkblad opdracht 1. Dezelfde automaat als in B3.3, B3.4 en B3.5 (even aantal a's), nu met de toestanden S en T. De tekening is zichtbaar; de regels komen pas bij de klik.
 Ik doe: de pijl van S naar T met a. "Links van de pijl komt waar ik vandaan kom, rechts wat ik lees en waar ik heen ga: S → aT." Klik 1.
 Wij doen, CONTROLE 4 (schrijf-en-laat-zien): de regels voor de pijlen uit T. Iedereen schrijft ze op het wisbordje en laat ze zien. Goed: T → aS en T → bT. Dan klik ik 2 en 3 (de pijlen verschijnen mee).
-Jij doet: de rest, S → bS en een regel voor de eindtoestand. Schrijf op het werkblad (opdracht 1c) en controleer met klik 4 (S → bS) en klik 5 (S → ε, S wordt een eindtoestand). Vraag: "Waarom is S de eindtoestand?" Het lege woord heeft nul a's en dat is even.
-Fouten: de richting omgedraaid (T → Sa), de ε-regel vergeten, of de lus (S → bS) niet als regel herkennen. Minder dan 80% goed: terug naar slide 6, klik 1, en de twee regels samen pijl voor pijl; daarna schrijft de klas de regels voor S zelf.
+Jij doet: de rest, S → bS en een regel voor de eindtoestand. Zij schrijven dat op het werkblad (opdracht 1c); ik controleer met klik 4 (S → bS) en klik 5 (S → ε, S wordt een eindtoestand). Vraag: "Waarom is S de eindtoestand?" Het lege woord heeft nul a's en dat is even.
+Fouten: de richting omgedraaid (T → Sa), de ε-regel vergeten, of de lus (S → bS) niet als regel herkend. Minder dan 80% goed: ga terug naar slide 6, klik 1, en doe de twee regels samen pijl voor pijl; daarna schrijft de klas de regels voor S zelf.
 -->
 
 ---
 
-# Nu jij: werk alleen verder op het werkblad
+# Nu jij: werk zelfstandig verder op het werkblad
 
 - Basis: opdracht 2, 3 en 5
 - Verdieping: opdracht 2, 4 en 5
@@ -258,7 +258,7 @@ Fouten: de richting omgedraaid (T → Sa), de ε-regel vergeten, of de lus (S �
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 3 en 4 goed gingen; anders eerst opdracht 1c en 1d klassikaal en de tijd inkorten tot 7 minuten.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Start alleen als controle 3 en 4 goed gingen; anders doe ik eerst opdracht 1c en 1d klassikaal en kort ik de tijd in tot 7 minuten.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Alles kan op papier; er is geen computer nodig.
 Huiswerk basis: opdracht 4 en de rest van 5. Huiswerk verdieping: opdracht 6 en de rest van 5.
 -->
@@ -274,7 +274,7 @@ Huiswerk basis: opdracht 4 en de rest van 5. Huiswerk verdieping: opdracht 6 en 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoord 1 (doel 1): S → aA, A → bA, A → ε. Fout: de ε-regel vergeten (A is dan geen eindtoestand), of de richting omgedraaid.
-Antwoord 2 (doel 2 en 3): grammatica. Hoe diep je in haakjes zit kan elk getal zijn; een eindige automaat heeft een eindig geheugen. Een regel zoals S → (S)S doet het wel. Goed als de leerling "onbegrensd" of "geen grens" noemt.
+Antwoord 2 (doel 2 en 3): grammatica. Hoe diep je in haakjes zit, kan elk getal zijn; een eindige automaat heeft een eindig geheugen. Een regel zoals S → (S)S doet het wel. Goed als de leerling "onbegrensd" of "geen grens" noemt.
 Ik sorteer de briefjes na de les op vraag 2. Wie "te lang" noemt in plaats van "geen grens", krijgt het briefje terug met de vraag erbij: "Hoe lang is een postcode, en heeft die een automaat?"
 -->
 
@@ -287,5 +287,5 @@ layout: end
 Patroon, automaat en grammatica
 
 <!--
-AFSLUITING (0:49). Een reguliere taal heeft drie beschrijvingen die elkaar vertalen: een patroon, een automaat en een grammatica met pijlvorm. Een grammatica met nesten kan meer, maar is dan geen automaat meer. Dat is het eind van domein B3 en B4.
+AFSLUITING (0:49). Een reguliere taal heeft drie beschrijvingen die elkaar vertalen: een patroon, een automaat en een grammatica in pijlvorm. Een grammatica met nesten kan meer, maar is dan geen automaat meer. Dat is het eind van domein B3 en B4.
 -->

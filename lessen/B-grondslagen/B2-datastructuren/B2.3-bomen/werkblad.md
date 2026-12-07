@@ -86,7 +86,7 @@ Hoeveel knopen bekijk je nu hoogstens bij het zoeken?
 | 7e getal | | |
 | samen | | |
 
-**d.** Waar lijkt de boom van onderdeel a op uit B2.1?
+**d.** Waaraan uit B2.1 doet de boom van onderdeel a denken?
 
 **e.** (huiswerk) Hoe moet je de zeven getallen invoegen zodat de boom in balans is? Welke binaire zoekregel uit B1.3 herken je?
 

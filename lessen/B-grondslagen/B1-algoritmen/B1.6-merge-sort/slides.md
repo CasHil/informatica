@@ -23,7 +23,7 @@ clicks: 1
 
 # Selection sort op 8 getallen: hoeveel vergelijkingen?
 
-Op elke rij. Schrijf de letter op je wisbordje.
+Het maakt niet uit welke rij. Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['7', '8', '28', '64']" :goed="2" />
 
@@ -38,7 +38,7 @@ Vervolgvraag: "En insertion sort op een omgekeerde rij?" Ook 28. "Vandaag: kan h
 
 # Maak van twee gesorteerde stapels één stapel
 
-Open, de kleinste kaart boven. Je mag alleen een bovenste kaart pakken.
+De kaarten liggen open, de kleinste bovenop. Je mag alleen de bovenste kaart pakken.
 
 <div class="cols-2 stapels">
 <div>
@@ -66,7 +66,7 @@ Open, de kleinste kaart boven. Je mag alleen een bovenste kaart pakken.
 ONTDEKKEN 1 (0:04 tot 0:09). Tweetallen, de kaartjes uit B1.5. Twee minuten.
 Ik loop rond: "Welke kaart komt als eerste op de nieuwe stapel? Hoe weet je dat zo zeker?" "Moest je naar de kaarten onderin kijken?"
 Klassikaal: "Hoeveel kaarten moest je steeds bekijken?" Twee, de bovenste. "Waarom is dat genoeg?" De bovenste is de kleinste van zijn stapel.
-"Wat als één stapel op is?" De rest gaat erachter, zonder te kijken.
+"Wat als één stapel op is?" De rest gaat erachter, zonder nog te vergelijken.
 -->
 
 ---
@@ -95,7 +95,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:10 tot 0:11). Waarom dit ertoe doet: selection sort en insertion sort doen in het ergste geval 28 vergelijkingen voor 8 getallen. Vandaag vinden we er een met hoogstens 17. Hoe langer de rij, hoe groter het verschil.
+DOELEN (0:10 tot 0:11). Waarom dit ertoe doet: selection sort en insertion sort doen in het ergste geval 28 vergelijkingen voor 8 getallen. Vandaag leren we er een die met hoogstens 17 toekomt. Hoe langer de rij, hoe groter het verschil.
 Vwo leest daarnaast de recursieve functie, in het werkblad.
 -->
 
@@ -103,12 +103,12 @@ Vwo leest daarnaast de recursieve functie, in het werkblad.
 clicks: 8
 ---
 
-# De kleinste gaat erachter, die wijzer schuift door
+# De kleinste gaat erachter; schuif die wijzer één plek op
 
 <Samenvoegen />
 
 <!--
-VOORDOEN, hardop denken (0:11 tot 0:15). Elke stap twee zinnen: "Welke twee wijzen i en j aan?" en "De kleinste gaat erachter, en die wijzer schuift door."
+VOORDOEN, hardop denken (0:11 tot 0:15). Elke stap twee zinnen: "Welke twee getallen wijzen i en j aan?" en "De kleinste gaat erachter, en die wijzer schuift een plek op."
 Vanaf klik 3 zegt de klas het getal voor ik klik.
 Klik 7: rechts is op, j staat voorbij het eind. Klik 8: de 20 gaat er zonder vergelijken achter.
 Daarna: "Kan het meer dan zeven zijn?" Nee: elke vergelijking zet één getal in de uitkomst, het laatste gaat er altijd zo achter.
@@ -133,13 +133,13 @@ Minder dan 80% goed: samen met de kaarten van een tweetal vooraan, i en j hardop
 
 ---
 
-# Mijn 8 kaarten liggen door elkaar. Wat nu?
+# Mijn acht kaarten liggen door elkaar. Wat nu?
 
 Samenvoegen werkt alleen met gesorteerde stapels. Waar haal je die vandaan?
 
 <!--
 ONTDEKKEN 2 (0:17 tot 0:20). Tweetallen, kaarten door elkaar op tafel, twee minuten.
-Eerste idee is vaak: "eerst de helften sorteren met selection sort." Dan: "Kan, maar dan doe je nog steeds selection sort. Kan het zonder ander algoritme?"
+Eerste idee is vaak: "eerst de helften sorteren met selection sort." Dan: "Dat kan, maar dan doe je nog steeds selection sort. Kan het zonder ander algoritme?"
 Als het stil blijft: "Welke stapel is altijd gesorteerd, wat je ook doet?" Een stapel van één kaart.
 -->
 
@@ -169,7 +169,7 @@ Klik 3: "Losse kaarten. Nu begint het echte werk."
 Klik 5 tot en met 7 en klik 9: de klas zegt het samengevoegde rijtje voor.
 Klik 8: hardop samenvoegen zoals op slide 6: 2 of 4, 6 of 4, 6 of 8, de 8 erachter.
 Klik 10: samen 17 vergelijkingen. Selection sort: 28.
-Nu de naam: merge sort, in het Nederlands sorteren door samenvoegen (beide op het bord). De aanpak heet verdeel en heers: knip een groot probleem in stukjes die vanzelf opgelost zijn, en zet ze slim weer in elkaar.
+Nu de naam: merge sort, in het Nederlands sorteren door samenvoegen (beide op het bord). De aanpak heet verdeel en heers: knip een groot probleem in stukjes die zo klein zijn dat ze vanzelf opgelost zijn, en zet ze slim weer in elkaar.
 -->
 
 ---
@@ -185,7 +185,7 @@ Merge sort, na de tweede samenvoegronde. Schrijf de letter op je wisbordje.
 <!--
 CONTROLE 2 (0:26 tot 0:28), doel 2. Wisbordjes, tegelijk omhoog.
 Goed is A. Splitsen op plek: 5 1 7 3 en 8 2 6 4. Paren: 1 5, 3 7, 2 8, 4 6. Rijtjes van vier: 1 3 5 7 en 2 4 6 8.
-Wie C kiest, verdeelt op waarde: klein links, groot rechts. Splitsen kijkt niet naar de getallen. Dit is de fout om te vangen.
+Wie C kiest, verdeelt op waarde: klein links, groot rechts. Splitsen kijkt niet naar de getallen. Op deze fout let ik het meest.
 Wie B kiest, stopt na de paren. Wie D kiest, splitst alleen.
 Minder dan 80% goed: slide 10, klik 4 tot en met 9 opnieuw, de klas zegt voor.
 -->

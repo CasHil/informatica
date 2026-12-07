@@ -32,7 +32,7 @@ print(wachtrij.pop(0))
 <Keuze :opties="['Daan', 'Noor', 'Sam', '[&quot;Noor&quot;, &quot;Daan&quot;]']" :goed="2" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit B2.2: een wachtrij, wie het eerst komt, gaat het eerst eruit.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit B2.2: een wachtrij. Wie het eerst komt, gaat het eerst eruit.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 pop(0) haalt het eerste element uit de lijst en geeft het terug: zo bouwde B2.2 de wachtrij op een lijst (append erbij, pop(0) eruit).
 Wie A kiest, denkt aan een stapel (de laatste eruit). Wie D kiest, ziet niet dat print alleen het weggehaalde element toont.
@@ -109,8 +109,8 @@ Daan  x  .  .  .
 <!--
 ONTDEKKEN (0:07 tot 0:09). Dit zijn de drie soorten die leerlingen meestal bedenken. Toon de vorm van de klas als die anders is.
 Klik na klik één vorm. Daarna de vraag: "Zoek de vrienden van Mees. Welke vorm is het snelst?"
-Bij paren moet je alle acht paren langs en zoeken naar Mees (aan beide kanten). Bij "per persoon" lees je één regel. Bij de tabel lees je één rij.
-Laat de klas stemmen met een hand. Zeg: de tweede en de derde vorm hebben namen, die krijgen we zo.
+Bij paren moet je alle acht paren langs om Mees te zoeken (aan beide kanten). Bij "per persoon" lees je één regel. Bij de tabel lees je één rij.
+Laat de klas stemmen door een hand op te steken. Zeg: de tweede en de derde vorm hebben namen, die krijgen we zo.
 Een paar staat maar één keer, een regel per persoon noemt elke vriendschap twee keer. Dat komt terug bij het tellen van vakjes.
 -->
 
@@ -136,7 +136,7 @@ ONTDEKKEN (0:09 tot 0:10). Ophalen uit B1.9, daar was het een kaart met kruising
 Na de klik aanwijzen: Sam is een knoop. De lijn Sam-Noor is een kant. Noor en Daan zijn de buren van Sam.
 In B2.1 was een knoop een element van een keten, met een wijzer. Hier is een knoop een punt van de graaf; de kanten zijn de verbindingen.
 De vraag van het eind van B2.3: is dit een boom? Nee. Sam, Noor, Mees en Daan vormen een kring: je kunt Mees via Noor en via Daan bereiken. In een boom kan dat niet.
-Een kant heeft hier geen richting en geen gewicht. Gewichten kende B1.9; vandaag komen ze alleen voor vwo terug op het werkblad (opdracht 6).
+Een kant heeft hier geen richting en geen gewicht. Gewichten kende B1.9; vandaag komen ze alleen terug op het werkblad voor vwo (opdracht 6).
 -->
 
 ---
@@ -148,7 +148,7 @@ clicks: 3
 <Stagger :at="1">
 
 - Een graaf opslaan als lijsten of als matrix
-- Kiezen welke opslag past, met tellen
+- Met tellen kiezen welke opslag past
 - Een graaf doorlopen met een wachtrij
 
 </Stagger>
@@ -242,7 +242,7 @@ clicks: 3
 
 <!--
 UITLEG stap 3 (0:19 tot 0:21). Eén nieuw idee: de opslag bepaalt wat snel is. Dit is de vergelijking die bij eindterm B2 hoort.
-Voor elke klik: "Wat denk je?" Laat de klas eerst zeggen, dan klikken.
+Vóór elke klik: "Wat denk je?" Laat de klas eerst zeggen, dan klikken.
 Rij 1: in de dictionary staan de buren bij elkaar. In de matrix moet je alle n vakjes van de rij langs, ook de nullen.
 Rij 2: in de matrix kijk je in één vakje. In de lijst zoek je tot je Tim vindt: hoogstens zoveel stappen als Yara buren heeft.
 Rij 3: 8 kanten, elk bij twee knopen: 16 plekken in de lijsten. De matrix heeft voor elke knoop een rij en een kolom: 7 × 7 = 49 vakjes, waarvan 33 een 0. Wacht met de grote getallen tot de volgende slide.
@@ -293,7 +293,7 @@ clicks: 7
 <GraafSpoor />
 
 <!--
-VOORDOEN, hardop denken (0:25 tot 0:29). Eén klik per knoop die uit de wachtrij komt. Ik zeg elke keer dezelfde drie zinnen: "Wie is de eerste in de rij?" "Wie zijn zijn buren?" "Wie is nieuw?"
+VOORDOEN, hardop denken (0:25 tot 0:29). Eén klik per knoop die uit de wachtrij komt. Ik zeg elke keer dezelfde drie zinnen: "Wie is de eerste in de rij?" "Wie zijn de buren?" "Wie is nieuw?"
 Begin (klik 0): "Ik begin bij Sam. Hij gaat in de wachtrij en op de lijst bezocht. Bezocht is mijn geheugen: wie ik al gezien heb."
 Klik 1: "Sam komt eruit. Buren: Noor en Daan. Allebei nieuw, dus achteraan in de rij en op bezocht. Dat zijn de mensen van ronde 1."
 Klik 2: "Noor is de eerste in de rij. Buren: Sam, Yara, Mees. Sam staat al bij bezocht, dus die sla ik over. Yara en Mees zijn nieuw."
@@ -318,7 +318,7 @@ Voorste eerst.
 CONTROLE 4 (0:29 tot 0:30). Doel 3. De buren van Noor staan in de dictionary in de volgorde Sam, Yara, Mees.
 Goed: B. Na Sam: Noor, Daan. Noor eruit, Yara en Mees achteraan: Daan, Yara, Mees.
 Wie A kiest, zet nieuwe knopen vooraan: dat is een stapel, geen wachtrij. Terug naar de vraag van het begin van de les.
-Wie C kiest, laat Noor in de rij staan: vergeet dat wie eruit is, weg is. Wie D kiest, draait de volgorde van de buren om: kijk in de lijst van Noor.
+Wie C kiest, laat Noor in de rij staan: die is er al uit. Wie D kiest, draait de volgorde van de buren om: kijk in de lijst van Noor.
 Minder dan 80% goed: klik de vorige slide terug naar klik 2 en vul de rij samen opnieuw.
 -->
 
@@ -353,7 +353,7 @@ Opdracht 1 op het werkblad.
 BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:35). Werkblad opdracht 1: een tabel met kolommen "uit de wachtrij", "nieuwe buren", "wachtrij daarna".
 Ik doe: de eerste regel vanaf Tim op het bord. Wij doen: de klas zegt de rest voor, ik schrijf. Jij doet: Yara, alleen.
 Na Yara op het wisbordje: de volgorde van alle zeven namen. Daarna klik 2. Klik 1 toont de volgorde vanaf Tim; laat die pas zien na het samen doen.
-Wie "Yara, Noor, Sam, Mees, Lieke ..." schrijft, pakt de buren op alfabet of kiest zelf een volgorde: de volgorde van de lijst in de dictionary telt, en nieuwe knopen komen achteraan.
+Wie "Yara, Noor, Sam, Mees, Lieke ..." schrijft, pakt de buren in alfabetische volgorde of kiest zelf een volgorde: de volgorde van de lijst in de dictionary telt, en nieuwe knopen komen achteraan.
 Wie Daan te vroeg zet, heeft Mees of Sam te vroeg uit de wachtrij gehaald. Laat de tabel nalopen.
 Minder dan 80% goed: nog één keer samen vanaf Tim, regel voor regel, voor het zelfstandig werken.
 -->
@@ -370,7 +370,7 @@ Minder dan 80% goed: nog één keer samen vanaf Tim, regel voor regel, voor het 
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 4 en 5 goed gingen.
-Begroting op papier, zonder computer. Havo: opdracht 2 (5 minuten: lijsten 2, matrix 3), 4a en 4b (5: een eigen tabel van acht regels). Vwo: opdracht 2 (4), 4a en 4b (4), 3c (2).
+Tijdsindeling, alles op papier en zonder computer. Havo: opdracht 2 (5 minuten: lijsten 2, matrix 3), 4a en 4b (5: een eigen tabel van acht regels). Vwo: opdracht 2 (4), 4a en 4b (4), 3c (2).
 Ik loop eerst langs de leerlingen die bij controle 1 tot en met 5 twijfelden. Klaar? Vwo 4c, daarna opdracht 7.
 Huiswerk: havo 3a, 3b, 5a en 5b; vwo 3a, 3b, 5 en 6. Opdracht 5 heeft een computer nodig.
 -->
@@ -398,7 +398,7 @@ Huiswerk: havo 3a, 3b, 5a en 5b; vwo 3a, 3b, 5 en 6. Opdracht 5 heeft een comput
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Vraag 1 (doel 1): {"Eva": ["Bo"], "Bo": ["Eva", "Fenna", "Ravi"], "Fenna": ["Bo", "Ravi"], "Ravi": ["Bo", "Fenna"]}. De volgorde in een lijst mag anders zijn.
-Vraag 2 (doel 2): elke van de 10 000 gebruikers heeft ongeveer 20 vrienden; zeg dat erbij. Met de rekensom: lijsten. De matrix heeft 10 000 × 10 000 = 100 000 000 vakjes, de lijsten samen 10 000 × 20 = 200 000 plekken.
+Vraag 2 (doel 2): elke gebruiker heeft ongeveer 20 vrienden; zeg dat erbij. Met de rekensom: lijsten. De matrix heeft 10 000 × 10 000 = 100 000 000 vakjes, de lijsten samen 10 000 × 20 = 200 000 plekken.
 Vraag 3 (doel 3): Eva, Bo, Fenna, Ravi. Eva's enige buur is Bo. Bo heeft Fenna en Ravi als nieuwe buren, in die volgorde.
 Ik sorteer de briefjes na de les op vraag 3. Wie die fout heeft, krijgt opdracht 4 van het werkblad nog een keer als huiswerk.
 -->

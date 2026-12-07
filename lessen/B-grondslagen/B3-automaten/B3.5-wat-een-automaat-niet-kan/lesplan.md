@@ -12,7 +12,7 @@
 | **Volgende les** | B4.1 Een taal met regels: wat is een grammatica? (havo gaat van B3.4 direct naar B4.1) |
 | **Voorkennis** | een eindige automaat lezen en tekenen: toestand, overgang, begintoestand, eindtoestand, accepteren en afwijzen (B3.1 tot en met B3.3); dat een ontbrekende pijl afwijzen betekent (B3.4); een functie met een lus en een variabele die groeit (D1.8, D1.14); `for teken in tekst` (D1.15) |
 
-**Aansluiting op B3.1 tot en met B3.4.** De leerling kan een automaat lezen en tekenen, kent de eindtoestand (dubbele cirkel) en weet dat een woord is afgewezen als je na het laatste symbool niet in een eindtoestand staat (B3.3). Uit B3.1 komt het idee waar deze les op bouwt: zelfde toestand, zelfde toekomst (daar met de kluis). Uit B3.4 komen twee afspraken die ik hier aanhoud: toestanden heten q0, q1, ... (in B3.3 heetten ze naar wat ze onthouden; de automaat voor een even aantal a's had daar de toestanden even en oneven, hier q0 en q1), en een pijl mag ontbreken: de automaat zit dan vast en het woord is afgewezen. De toestanden waarin de telmachine b's terugtelt, heten r0, r1, .... Het lege woord (geen symbolen) hoort bij de taal a<sup>n</sup>b<sup>n</sup>, met n = 0; in de ontdekking mogen de leerlingen zelf kiezen of hun automaat het accepteert.
+**Aansluiting op B3.1 tot en met B3.4.** De leerling kan een automaat lezen en tekenen, kent de eindtoestand (dubbele cirkel) en weet dat een woord is afgewezen als je na het laatste symbool niet in een eindtoestand staat (B3.3). Uit B3.1 komt het idee waar deze les op bouwt: dezelfde toestand, dezelfde toekomst (daar met de kluis). Uit B3.4 komen twee afspraken die ik hier aanhoud: toestanden heten q0, q1, ... (in B3.3 heetten ze naar wat ze onthouden; de automaat voor een even aantal a's had daar de toestanden even en oneven, hier q0 en q1), en een pijl mag ontbreken: de automaat zit dan vast en het woord is afgewezen. De toestanden waarin de telmachine b's terugtelt, heten r0, r1, .... Het lege woord (geen symbolen) hoort bij de taal a<sup>n</sup>b<sup>n</sup>, met n = 0; in de ontdekking mogen de leerlingen zelf kiezen of hun automaat het accepteert.
 
 **Klopt het argument ook als een pijl mag ontbreken?** Ja. Een automaat die a<sup>n</sup>b<sup>n</sup> herkent, kan op een voorvoegsel met alleen a's niet vastzitten: achter a<sup>i</sup> past nog b<sup>i</sup>, en dat woord moet hij accepteren. Elk voorvoegsel a<sup>i</sup> eindigt dus in een echte toestand, en daar zijn er maar k van. Een leerling die hiernaar vraagt, heeft goed opgelet; het antwoord staat ook bij opdracht 4a.
 
@@ -28,7 +28,7 @@ Waarom dit ertoe doet: wie weet wat een eindig geheugen niet kan, weet ook wanne
 
 De doelen komen op slide 7, na het spel. Dat is een bewuste keuze: de leerlingen tekenen eerst zelf een automaat, zien hem breken op een langer woord, en zeggen zelf dat er altijd zo'n woord is. Pas daarna krijgt het een naam.
 
-Vaste woorden in deze les: **geheugen** (alles wat de automaat weet staat in zijn toestand), **voorvoegsel** (het begin van een woord: leeg woord, a, aa, aaa), **achtervoegsel** of **staart** (wat erachter komt), **duivenhokargument** (meer voorvoegsels dan toestanden; bij wiskunde heet het duivenhokprincipe ook wel ladenprincipe of duiventilprincipe). Ik zeg "eindige automaat" en vermijd "eindige toestandsmachine".
+Vaste woorden in deze les: **geheugen** (alles wat de automaat weet staat in zijn toestand), **voorvoegsel** (het begin van een woord: leeg woord, a, aa, aaa), **achtervoegsel** of **staart** (wat erachter komt), **duivenhokargument** (meer voorvoegsels dan toestanden; in de wiskunde heet het duivenhokprincipe ook wel ladenprincipe of duiventilprincipe). Ik zeg "eindige automaat" en vermijd "eindige toestandsmachine".
 
 ## Lesverloop in één oogopslag
 
@@ -54,7 +54,7 @@ Loopt de les uit: sla slide 5 over en vertel het bij slide 4 (k = 3 is dezelfde 
 
 - Goed antwoord: B (q1). Elke a wisselt van toestand; een oneven aantal brengt je in q1.
 - Wie C ("nergens, het getal is te groot") of D ("hij raakt de tel kwijt") kiest, denkt dat een automaat echt telt en dat 1001 een probleem is. Dat is een goede aanloop: "dit kan hij wel, met twee toestanden; hij onthoudt alleen even of oneven."
-- Vervolgvraag, mondeling: "Weet de automaat na 1001 a's hoeveel a's het waren?" Nee. Hij weet alleen even of oneven. Dat noteer ik op het bord: *de toestand is alles wat hij weet*. Dat is de zin van de kluis uit B3.1: zelfde toestand, zelfde toekomst.
+- Vervolgvraag, mondeling: "Weet de automaat na 1001 a's hoeveel a's het waren?" Nee. Hij weet alleen even of oneven. Dat noteer ik op het bord: *de toestand is alles wat hij weet*. Dat is de les van de kluis uit B3.1: dezelfde toestand, dezelfde toekomst.
 
 ## Uitleg in kleine stappen
 
@@ -63,7 +63,7 @@ Loopt de les uit: sla slide 5 over en vertel het bij slide 4 (k = 3 is dezelfde 
 | 0 | 3, 4, 5, 6 | Hoe groot je een automaat ook maakt, er is een te lang woord (zelf ontdekt) | Nog geen bewijs, geen naam |
 | 1 | 8 | De toestand is het enige geheugen: dezelfde toestand betekent dezelfde toekomst | Nog geen voorvoegsels |
 | 2 | 10 | Duivenhokargument: k toestanden, k + 1 voorvoegsels, dus twee delen er een | Geen formeel bewijs, geen "pompend lemma" |
-| 3 | 12, 14 | Wat een grens heeft kan wel, onbegrensd tellen niet; een programma onthoudt een getal | Geen classificatie van alle talen, geen grammatica's (B4) |
+| 3 | 12, 14 | Wat een grens heeft, kan wel; onbegrensd tellen kan niet; een programma onthoudt een getal | Geen classificatie van alle talen, geen grammatica's (B4) |
 
 **Ontdekken (slide 3 tot en met 6, 9 minuten).**
 
@@ -91,7 +91,7 @@ Daarna zeg ik de algemene vorm: met k toestanden zijn er k + 1 voorvoegsels a<su
 
 **Slide 14, 2 minuten.** Een programma kan het wel (nieuw is alleen dat `"a" * 3` de tekst `"aaa"` geeft; dat staat op de slide): `n = len(woord) // 2` en dan `woord == "a" * n + "b" * n`. Hardop: "n is de helft van de lengte. Het woord moet precies n a's en dan n b's zijn. Het vakje n kan elk getal bewaren, ook duizend. Een automaat heeft alleen zijn toestand." Eerst laten voorspellen, dan klikken.
 
-Een scherpe leerling zegt: "Een computer heeft ook maar eindig veel geheugen." Dat klopt. Mijn antwoord: "Het programma is niet aan één grens gebonden: bij een langer woord gebruikt het meer geheugen, en dat hoef ik niet vooraf te weten. Een automaat ligt vast op het moment dat ik hem teken. En kijk naar de prijs: voor duizend a's heeft de teller tien bits nodig, de telmachine tweeduizend-en-één toestanden."
+Een scherpe leerling zegt: "Een computer heeft ook maar eindig veel geheugen." Dat klopt. Mijn antwoord: "Het programma is niet aan één grens gebonden: bij een langer woord gebruikt het meer geheugen, en dat hoef ik niet vooraf te weten. Een automaat ligt vast op het moment dat ik hem teken. En kijk naar de prijs: voor duizend a's heeft de teller tien bits nodig, de telmachine 2001 toestanden."
 
 ## Begeleide inoefening en controle van begrip
 

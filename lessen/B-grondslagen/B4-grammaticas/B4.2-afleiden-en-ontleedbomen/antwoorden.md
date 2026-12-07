@@ -36,7 +36,7 @@ SOM
          └─ 4
 ```
 
-**c.** 3 \* 2 rekent eerst (het hangt onder een eigen TERM): 6. Daarna + 4: 10. Veelgemaakte fout: 2 + 4 als eerste nemen, dat geeft 18. In de boom zitten 2 en 4 in verschillende takken en 3 \* 2 hangt dieper.
+**c.** 3 \* 2 wordt eerst uitgerekend (dat stuk hangt onder een eigen TERM): 6. Daarna + 4: 10. Veelgemaakte fout: 2 + 4 als eerste nemen; dat geeft 18. In de boom zitten 2 en 4 in verschillende takken en 3 \* 2 hangt dieper.
 
 ## Opdracht 2
 
@@ -70,7 +70,7 @@ Er hangt geen tweede SOM in, want SOM → TERM gebruikt geen plusteken: er is da
 
 **a.** 6+2\*3.
 
-**b.** Het stuk 2 \* 3 (de onderste TERM met drie kinderen). Het rekent eerst.
+**b.** Het stuk 2 \* 3 (de onderste TERM met drie kinderen). Dat wordt eerst uitgerekend.
 
 **c.** 2 \* 3 = 6, dan 6 + 6 = 12. Wie links naar rechts rekent, krijgt (6 + 2) \* 3 = 24: fout.
 
@@ -86,7 +86,7 @@ Er hangt geen tweede SOM in, want SOM → TERM gebruikt geen plusteken: er is da
 
 ## Opdracht 5 (havo)
 
-Open. Controleer: (1) de afleiding gebruikt elke stap één regel, op het meest linkse hoofdletterwoord, (2) de bladeren van de boom geven van links naar rechts het woord, (3) de uitkomst klopt: het stuk met \* rekent eerst. Een voorbeeld: 2+3\*4 geeft 14 (bomen: zie de les). Veelgemaakte fouten: een stap overslaan, twee symbolen in één stap vervangen, vergeten dat na \* een TERM komt.
+Open. Controleer: (1) elke stap van de afleiding gebruikt één regel, op het meest linkse hoofdletterwoord, (2) de bladeren van de boom geven van links naar rechts het woord, (3) de uitkomst klopt: het stuk met \* rekent eerst. Een voorbeeld: 2+3\*4 geeft 14 (de boom staat in de les). Veelgemaakte fouten: een stap overslaan, twee symbolen in één stap vervangen, vergeten dat na \* een TERM komt.
 
 ## Opdracht 6 (vwo)
 
@@ -131,13 +131,13 @@ SOM
          └─ 5
 ```
 
-**b.** In deze boom rekent 4 + 5 eerst (het diepste stuk met een operator), daarna 3 \* 9 = 27. Met de Rekentaal rekent 3 \* 4 eerst: 12 + 5 = 17. Dat zijn verschillende uitkomsten.
+**b.** In deze boom wordt 4 + 5 eerst uitgerekend (het diepste stuk met een operator), daarna 3 \* 9 = 27. Met de Rekentaal wordt 3 \* 4 eerst uitgerekend: 12 + 5 = 17. Dat zijn verschillende uitkomsten.
 
 **c.** De woorden zijn gelijk, de structuur niet. De boom bepaalt de betekenis. De platte grammatica kent geen voorrang van maal boven plus; de Rekentaal doet dat met de extra regel voor TERM. (Gecontroleerd: beide grammatica's maken dezelfde woorden tot en met zeven terminals.)
 
 ## Opdracht 8
 
-**a.** Python geeft `Expression(body=BinOp(left=BinOp(left=Constant(value=3), op=Mult(), right=Constant(value=2)), op=Add(), right=Constant(value=4)))`, met inspringen verdeeld over regels. Het diepste stuk is het product 3 \* 2: klopt met de boom uit opdracht 1.
+**a.** Python geeft `Expression(body=BinOp(left=BinOp(left=Constant(value=3), op=Mult(), right=Constant(value=2)), op=Add(), right=Constant(value=4)))`, verdeeld over regels met inspringing. Het diepste stuk is het product 3 \* 2; dat klopt met de boom uit opdracht 1.
 
 **b.** `4**5` geeft 1024: het is een machtsverheffing. `*4+5` geeft een SyntaxError (`invalid syntax`). `4**5` staat niet in de Rekentaal (de regels hebben geen `**`), maar wel in Python. De taal van Python is dus groter dan de Rekentaal; ze heeft meer regels.
 
@@ -155,4 +155,4 @@ SOM
 | Controle 1 (slide 9) | A (`5 * TERM + SOM`) | B: vervangt een symbool dat er niet staat; C: vervangt iets aan het eind; D: drie stappen in één |
 | Controle 2 (slide 11) | D (2 \* 5) | A: rekent van links naar rechts; B: pakt niet-buren; C: noemt de wortel |
 | Controle 3 (slide 14) | A (`2+*3`) | B: denkt dat een enkel cijfer geen woord is; C, D: ziet de herhaling niet |
-| Controle 4 (slide 15) | 3 \* 2, uitkomst 10 | 2 + 4, of 18: rekent links naar rechts |
+| Controle 4 (slide 15) | 3 \* 2, uitkomst 10 | 2 + 4, of 18: pakt twee getallen die in de boom geen buren zijn |

@@ -20,7 +20,7 @@ Per geval: wat is de vorm van de gegevens, welke bewerking komt het vaakst voor,
 | Geval | Vorm | Vaakste bewerking | Structuur |
 | --- | --- | --- | --- |
 | Webwinkel: 20 000 keer per dag zoeken op productnummer | naam met waarde | zoeken op naam | Dictionary |
-| Telefoon: nieuwste venster bovenop, terug sluit het bovenste | | | |
+| Telefoon: nieuwste venster bovenop, de terugknop sluit het bovenste | | | |
 | Toernooi met 8 teams in vaste volgorde, één keer doorlopen | | | |
 
 Hoeveel stappen kost het webwinkelgeval met een lijst? En met een dictionary?
@@ -77,7 +77,7 @@ Zeg bij elk waarom je die structuur koos.
 
 ## Opdracht 5: twee structuren erbij (vwo)
 
-Twee structuren die je kent, staan niet in de kostentabel. Bij 10 000 elementen:
+Twee structuren die je kent staan niet in de kostentabel. Bij 10 000 elementen:
 
 | Bewerking | Gesorteerde lijst | Zoekboom in balans |
 | --- | --- | --- |

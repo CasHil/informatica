@@ -23,14 +23,14 @@ clicks: 1
 
 # Bij één invoer is de uitkomst fout. Wat weet je?
 
-Een algoritme slaagde eerst voor honderd tests. Schrijf de letter op je wisbordje.
+Een algoritme slaagde voor honderd tests. Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Het klopt voor alle andere invoer', 'Het is waarschijnlijk fout', 'Het is zeker fout', 'Je weet nog niets zeker']" :goed="2" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit B1.8: één tegenvoorbeeld is genoeg. Iedereen schrijft, tegelijk omhoog, dan klikken.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit B1.8: één tegenvoorbeeld is genoeg. Iedereen schrijft een letter en steekt het bordje tegelijk omhoog, dan klikken.
 Goed is C. Wie D kiest, denkt aan geslaagde tests (die bewijzen niets), maar bij een tegenvoorbeeld is het wel bewezen. Wie A kiest, kijkt naar de honderd tests die slaagden. Wie B kiest, weet dat er iets mis is, maar ziet niet dat één tegenvoorbeeld al een bewijs is.
-Vervolgvraag: "Waar gebruikt een routeplanner een algoritme voor?" Straks zoeken we er zelf een.
+Vervolgvraag: "Waarvoor gebruikt een routeplanner een algoritme?" Zo meteen zoeken we er zelf een.
 -->
 
 ---
@@ -54,9 +54,9 @@ clicks: 5
 <Kaart :kaart="1" modus="gulzig" />
 
 <!--
-ONTDEKKEN (0:05 tot 0:07). Wie koos in zijn tweetal steeds de kortste weg? Laat dat precies zien: klik voor klik.
-Eerst voorspellen: "Hoe lang wordt het als je steeds de kortste kant neemt?" Dan klikken: 3, 2, 3 en 6, totaal 14.
-Klik 5: er is een route van 11 (A, B, C, E, F). Wie had die? Dit is een tegenvoorbeeld, zoals in B1.8: steeds de kortste weg nemen klopt niet altijd.
+ONTDEKKEN (0:05 tot 0:07). Wie koos in zijn tweetal steeds de kortste weg? Laat dat zien, klik voor klik.
+Eerst voorspellen: "Hoe lang wordt het als je steeds de kortste kant neemt?" Dan klikken: 3, 2, 3 en 6, samen 14.
+Klik 5: er is een route van 11 (A, B, C, E, F). Wie had die? Dit is een tegenvoorbeeld, zoals in B1.8: steeds de kortste weg nemen geeft niet altijd de kortste route.
 Vraag: "Waarom ging het mis?" Bij C ging het naar D (3), maar E (4) was de slimmere keuze.
 -->
 
@@ -69,11 +69,11 @@ clicks: 11
 <Kaart :kaart="1" modus="dijkstra" />
 
 <!--
-ONTDEKKEN (0:07 tot 0:12). Bedien deze slide klik voor klik. Voor elke "vast"-klik (2, 4, 6, 8, 10) eerst de vraag: "Van welke kruising weet je nu zeker hoe ver hij is?" De klas schrijft op of zegt het.
+ONTDEKKEN (0:07 tot 0:12). Bedien deze slide klik voor klik. Stel bij elke "vast"-klik (2, 4, 6, 8, 10) eerst de vraag: "Van welke kruising weet je nu zeker hoe ver hij is?" De klas schrijft het op of zegt het.
 Klik 0: A is 0. Klik 1: de buren van A: B krijgt 3, C krijgt 6. Vraag: welke weet je zeker? B (3): elke andere weg naar B is minstens 6. Klik 2: B ligt vast.
 Klik 3: vanaf B: C wordt 5, korter dan 6, en D krijgt 10. Vraag: welke weet je zeker? C (5): rechtstreeks vanuit A is het 6, vanuit B is het 5, en elke omweg loopt eerst langs D, en D is al 10 ver. Klik 4: C ligt vast.
 Klik 5 en 6: D wordt 8, E wordt 9; D ligt vast. Klik 7 en 8: F krijgt 14; E ligt vast. Klik 9: F wordt 11, korter. Klik 10: F ligt vast. Klik 11: de route.
-Ik zeg nog niet "Dijkstra" en niet "afstandstabel". De klas zegt de regel in eigen woorden: "De dichtstbijzijnde die nog niet vastligt, ligt vast."
+Ik zeg nog niet "Dijkstra" en ook niet "afstandstabel". De klas zegt de regel in eigen woorden: "De dichtstbijzijnde die nog niet vastligt, ligt vast."
 -->
 
 ---
@@ -85,8 +85,8 @@ clicks: 1
 # De nieuwe kruising het dichtst bij A <Marker>ligt vast</Marker>
 
 <!--
-ONTDEKKEN (0:12 tot 0:13). De ontdekking in één zin, net door een leerling gezegd. Let op het verschil met slide 4: daar koos je de kruising het dichtst bij waar je staat, hier de kruising het dichtst bij het begin. Zeg dat hardop; "dichtstbijzijnde" betekent vanaf nu altijd: de kleinste afstand vanaf A. Nu krijgt het een naam: het algoritme van Dijkstra, bedacht door de Nederlandse informaticus Edsger Dijkstra (bedacht in 1956, gepubliceerd in 1959).
-Wat het algoritme doet: steeds de kruising met de kleinste afstand vanaf het begin die nog niet vastligt, vastzetten, en de afstanden van de kruisingen ernaast bijwerken.
+ONTDEKKEN (0:12 tot 0:13). De ontdekking in één zin, zojuist door een leerling gezegd. Let op het verschil met slide 4: daar koos je de kruising het dichtst bij waar je staat, hier de kruising het dichtst bij het begin. Zeg dat hardop; "dichtstbijzijnde" betekent vanaf nu altijd: de kleinste afstand vanaf A. Nu krijgt het een naam: het algoritme van Dijkstra, genoemd naar de Nederlandse informaticus Edsger Dijkstra (bedacht in 1956, gepubliceerd in 1959).
+Wat het algoritme doet: steeds de kruising vastzetten die de kleinste afstand vanaf het begin heeft en nog niet vastligt, en de afstanden van de kruisingen ernaast bijwerken.
 -->
 
 ---
@@ -139,7 +139,7 @@ clicks: 3
 UITLEG stap 1 (0:14 tot 0:16). Eén nieuw idee: de woorden voor wat jullie al deden. Klik 1: wijs een knoop aan, klik 2: een kant, klik 3: een gewicht (hier minuten).
 Een tekening van knopen, kanten en gewichten heet een graaf. Gewichten kunnen ook kilometers of euro's zijn. Twee knopen met een kant ertussen heten buren.
 Let op het woord afstand: in deze les is dat altijd hoe ver een knoop van het begin ligt, nooit het getal bij één kant.
-Hoe een programma zo'n graaf opslaat (lijsten, een dictionary of iets anders) is B2.4. Hier tekenen we de graaf en rekenen we met de hand; meer heb ik niet nodig.
+Hoe een programma zo'n graaf opslaat (lijsten, een dictionary of iets anders), komt in B2.4 aan bod. Hier tekenen we de graaf en rekenen we met de hand; meer is niet nodig.
 -->
 
 ---
@@ -153,9 +153,9 @@ clicks: 1
 <Keuze :opties="['11', '12', '10', '13']" :goed="1" />
 
 <!--
-CONTROLE 1 (0:16 tot 0:17), doel 3. Wisbordjes, tegelijk omhoog. Gewichten bij elkaar: 6 + 4 + 2 = 12.
+CONTROLE 1 (0:16 tot 0:17), doel 3. Wisbordjes, tegelijk omhoog. Tel de gewichten op: 6 + 4 + 2 = 12.
 Wie 11 kiest, geeft de kortste route in plaats van deze. Wie 10 of 13 kiest, rekent fout of leest een gewicht verkeerd: wijs de kanten één voor één aan.
-Minder dan 80% goed: nog een route samen uitrekenen, bijvoorbeeld A, B, D, F (3 + 7 + 6 = 16).
+Heeft minder dan 80% het goed, reken dan samen nog een route uit, bijvoorbeeld A, B, D, F (3 + 7 + 6 = 16).
 -->
 
 ---
@@ -169,11 +169,11 @@ clicks: 11
 <!--
 VOORDOEN, hardop denken (0:17 tot 0:24). Nieuwe kaart, nu met de afstandstabel. Drie vragen die ik steeds stel: "Wie ligt vast?" "Wat zijn de buren?" "Is het via mij korter?"
 Klik 0: "A is het begin, afstand 0, en vast. De rest is onbekend."
-Klik 1: "Buren van A zijn de knopen met een kant naar A. B is 0 + 3 = 3, C is 0 + 5 = 5, D is 0 + 7 = 7. Ik schrijf afstand en via A op."
+Klik 1: "Buren van A zijn de knopen met een kant naar A. B is 0 + 3 = 3, C is 0 + 5 = 5, D is 0 + 7 = 7. Ik schrijf de afstand en via A op."
 Klik 2: "Wie ligt nu vast? De kleinste afstand van de rest: B met 3." Klik 3: "Buren van B: E is 3 + 9 = 12. Nieuw, dus ik schrijf het op."
 Klik 4: "De kleinste van wat niet vastligt: C met 5." Klik 5: "Buren van C: D wordt 5 + 1 = 6, korter dan 7, dus ik verbeter D en via wordt C. E wordt 5 + 3 = 8, korter dan 12: verbeterd."
 Klik 6 en 7: D (6) ligt vast; F wordt 6 + 4 = 10. Klik 8 en 9: E (8) ligt vast; F via E is 13, niet korter. Klik 10: F (10) ligt vast. Klik 11: de route A, C, D, F, afgelezen via de kolom via, van achter naar voren.
-Zeg bij klik 5 expliciet: een afstand die ik eerder opschreef, kan ik nog verbeteren zolang de knoop niet vastligt. Hoe lang? Zolang hij niet vastligt.
+Zeg bij klik 5 met zoveel woorden: een afstand die ik eerder opschreef, kan ik nog verbeteren zolang de knoop niet vastligt.
 -->
 
 ---
@@ -205,10 +205,10 @@ table { margin-top: 2px; width: auto; }
 </style>
 
 <!--
-CONTROLE 2 (0:24 tot 0:26), doel 1. Wisbordjes, tegelijk omhoog. Geen meerkeuze: de knopen heten zelf A tot en met F, dus iedereen schrijft de naam van de knoop. De tabel is de stand van de voordoen-slide na klik 3.
+CONTROLE 2 (0:24 tot 0:26), doel 1. Wisbordjes, tegelijk omhoog. Geen meerkeuze: de knopen heten zelf A tot en met F, dus iedereen schrijft de naam van de knoop op. De tabel is de stand van de voordoen-slide na klik 3.
 Goed is knoop C: 5 is de kleinste afstand van wat nog niet vastligt.
-Wie B schrijft, kiest een knoop die al vastligt. Wie D schrijft, pakt de volgende buur van A of leest de tabel van boven naar beneden zonder te vergelijken. Wie E schrijft, pakt de knoop die het laatst is bijgewerkt of de grootste afstand. Wie F schrijft, wil naar het einddoel.
-Minder dan 80% goed: slide 10 terug naar klik 4 en de regel hardop zeggen: kleinste afstand van wat nog niet vastligt.
+Wie B schrijft, kiest een knoop die al vastligt. Wie D schrijft, pakt de volgende buur van A of leest de tabel van boven naar beneden zonder te vergelijken. Wie E schrijft, pakt de knoop die het laatst is bijgewerkt of die met de grootste afstand. Wie F schrijft, wil meteen naar het einddoel.
+Heeft minder dan 80% het goed, ga dan op slide 10 terug naar klik 4 en zeg de regel hardop: kleinste afstand van wat nog niet vastligt.
 -->
 
 ---
@@ -223,8 +223,8 @@ De kant tussen X en Y heeft gewicht 4. Y heeft nu afstand 11.
 
 <!--
 CONTROLE 3 (0:26 tot 0:27), doel 1. Wisbordjes, tegelijk omhoog. Via X is het 5 + 4 = 9, dat is korter dan 11: Y wordt 9, via X.
-Wie B kiest, vergeet te vergelijken. Wie C kiest, neemt alleen het gewicht. Wie D telt 11 + 4.
-Minder dan 80% goed: slide 10 klik 5 terug, "is het via mij korter?".
+Wie B kiest, vergeet te vergelijken. Wie C kiest, neemt alleen het gewicht. Wie D kiest, telt 11 + 4.
+Heeft minder dan 80% het goed, ga dan op slide 10 terug naar klik 5 en vraag: "is het via mij korter?"
 -->
 
 ---
@@ -256,11 +256,11 @@ clicks: 4
 </div>
 
 <!--
-UITLEG stap 2 (0:27 tot 0:29). Eén nieuw idee: waarom mag je de kleinste afstand vastzetten. Dit is de zin die na elke ronde waar blijft (B1.8): alle knopen die vastliggen, hebben hun echte kortste afstand.
-Stand: A en B liggen vast; C heeft 5 en D heeft 10. Eerst de vraag, dan pas klikken: "Kan er nog een kortere weg naar C bestaan?" Laat twee leerlingen een poging doen.
+UITLEG stap 2 (0:27 tot 0:29). Eén nieuw idee: waarom je de kleinste afstand mag vastzetten. Dit is de zin die na elke ronde waar blijft (B1.8): alle knopen die vastliggen, hebben hun echte kortste afstand.
+Stand: A en B liggen vast; C heeft 5 en D heeft 10. Eerst de vraag, dan pas klikken: "Kan er nog een kortere weg naar C bestaan?" Laat twee leerlingen het proberen.
 Klik 2: de wegen die rechtstreeks uit een vaste knoop komen, zijn al meegeteld: vanuit A is het 6, vanuit B is het 3 + 2 = 5. Klik 3 en 4: elke andere weg naar C moet eerst het vaste gebied uit, naar een knoop die nog niet vastligt. Dat kan hier alleen D zijn, en D is al 10 ver.
-Hardop: "Een omweg naar C loopt eerst langs een andere knoop die nog niet vastligt. Die knoop is minstens zo ver als C, want C had de kleinste afstand. En daarna komt er alleen maar weg bij. Dus niets wint het van 5."
-Waar dit stilzwijgend van uitgaat: gewichten zijn nooit negatief (vwo, opdracht 3).
+Hardop: "Een omweg naar C loopt eerst langs een andere knoop die nog niet vastligt. Die knoop is minstens zo ver als C, want C had de kleinste afstand. En daarna wordt de weg alleen maar langer. Dus niets is korter dan 5."
+Dit gaat er stilzwijgend van uit dat gewichten nooit negatief zijn (vwo, opdracht 3).
 -->
 
 ---
@@ -274,10 +274,10 @@ Alleen het begin ligt vast. P heeft afstand 4, Q heeft 6, R heeft 9.
 <Keuze :opties="['Q, want hij ligt in het midden', 'R, want hij is het verst', 'P, want elke andere weg is minstens 6', 'Geen: je moet eerst alles weten']" :goed="2" />
 
 <!--
-CONTROLE 4 (0:29 tot 0:31), doel 2. Wisbordjes, tegelijk omhoog. De knopen heten hier P, Q en R, zodat de letter op het wisbordje (A tot en met D) niet door elkaar loopt met de naam van een knoop.
+CONTROLE 4 (0:29 tot 0:31), doel 2. Wisbordjes, tegelijk omhoog. De knopen heten hier P, Q en R, zodat de letter op het wisbordje (A tot en met D) niet verward wordt met de naam van een knoop.
 Goed is C (knoop P): elke andere weg naar P begint met een stuk naar Q (6) of R (9), dus is minstens 6.
 Wie A of B kiest, kiest om een reden die niets met de afstand te maken heeft. Wie D kiest, ziet niet dat de kleinste afstand genoeg is.
-Minder dan 80% goed: slide 13 nog een keer, met de vraag "Waar zou een kortere weg moeten beginnen?"
+Heeft minder dan 80% het goed, laat dan slide 13 nog een keer zien, met de vraag "Waar zou een kortere weg moeten beginnen?"
 -->
 
 ---
@@ -297,10 +297,10 @@ Hoe ver is F van A? Schrijf het getal op je wisbordje.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:37), doel 1. Werkblad opdracht 1. Zeg eerst: de tabel op het werkblad is die van slide 10, maar nu krijgt elke ronde een eigen regel. Zo zie je terug welke afstand je hebt verbeterd.
-Ronde 1 en 2 doe ik op het bord, de klas zegt voor: A vast, B is 5 en D is 2; D vast, B wordt 4 (verbeterd) en E wordt 6. Ronde 3 en 4 in tweetallen. Ronde 5 en 6 alleen.
-Na de tabel op het wisbordje: afstand van F. Goed: 9 (route A, D, E, F). Wie 11 schrijft, geeft de afstand van C, de knoop die het laatst vast kwam. Wie 15 schrijft, nam steeds de kortste kant (A, D, B, C, F). Wie 16 schrijft, liep A, B, C, F en heeft B niet verbeterd.
-Minder dan 80% goed: samen de tabel rij voor rij op het bord afmaken.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:37), doel 1. Werkblad opdracht 1. Zeg eerst: de tabel op het werkblad is die van slide 10, maar nu krijgt elke ronde een eigen regel. Zo kun je terugzien welke afstand je hebt verbeterd.
+Ronde 1 en 2 doe ik op het bord en de klas zegt mee: A vast, B is 5 en D is 2; D vast, B wordt 4 (verbeterd) en E wordt 6. Ronde 3 en 4 in tweetallen. Ronde 5 en 6 alleen.
+Na de tabel schrijft de klas de afstand van F op het wisbordje. Goed: 9 (route A, D, E, F). Wie 11 schrijft, geeft de afstand van C, de knoop die het laatst vast kwam. Wie 15 schrijft, nam steeds de kortste kant (A, D, B, C, F). Wie 16 schrijft, nam A, B, C, F en heeft B niet verbeterd.
+Heeft minder dan 80% het goed, maak dan samen de tabel rij voor rij op het bord af.
 -->
 
 ---
@@ -328,9 +328,9 @@ class: cols-2-slide
 </div>
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:45). Kaart 4 staat op de slide, voor opdracht 2. Alleen starten als controle 2, 3 en 5 goed gingen. Op papier.
-Ik loop eerst langs wie bij controle 5 niet het goede getal had.
-Huiswerk havo: de rest van opdracht 2 en opdracht 4 (ongeveer 15 minuten). Vwo: de rest van opdracht 3, opdracht 4a en 5 (ongeveer 20 minuten). Opdracht 6 is extra en vraagt een computer.
+ZELFSTANDIG WERKEN (0:37 tot 0:45). Kaart 4 staat op de slide, voor opdracht 2. Pas beginnen als controle 2, 3 en 5 goed gingen. Ze werken op papier.
+Ik loop eerst langs de leerlingen die bij controle 5 niet het goede getal hadden.
+Huiswerk havo: de rest van opdracht 2 en opdracht 4 (ongeveer 15 minuten). Vwo: de rest van opdracht 3, opdracht 4a en 5 (ongeveer 20 minuten). Opdracht 6 is extra en heeft een computer nodig.
 -->
 
 ---
@@ -358,7 +358,7 @@ class: cols-2-slide
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Vraag 2 en 3 gaan over de kaart op de slide (A-B 1, B-D 9, A-C 2, C-D 3).
 Antwoorden. 1 (doel 3): knopen zijn de stations, kanten de verbindingen, gewichten de reistijden. 2 (doel 2): steeds de kortste kant geeft A, B, D = 10, maar A, C, D = 5. 3 (doel 1): D = 5 via C (via B was het 10).
-Ik sorteer de briefjes na de les op vraag 2: wie "het kost meer" schrijft zonder voorbeeld, heeft het tegenvoorbeeld nog niet.
+Ik sorteer de briefjes na de les op vraag 2: wie "het kost meer" schrijft zonder voorbeeld, heeft het tegenvoorbeeld nog niet begrepen.
 -->
 
 ---

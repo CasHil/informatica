@@ -166,6 +166,7 @@ Slide 18 is de vooruitblik: werkt een maatregel ook echt? Dat onderzoeken ze in 
 
 ## Materiaal
 
+- Unplugged-alternatief: [Geheimen delen](https://www.informaticaunplugged.nl/de-werkvormen/geheimen-delen/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-NC-SA 4.0, ongeveer 10 minuten). Gebruik: het totale zakgeld van de klas berekenen zonder dat iemand zijn bedrag prijsgeeft. Haal de PowerPoint en het werkblad van de site; ze staan bewust niet in deze map.
 - Deck: `slides.md` in deze map (`npm run les -- Q3.1` vanuit `tooling/projects/informatica`). Slide 4, 9 en 12 zijn klik-aangedreven (`components/Ledenlijst.vue`, drie modi: zoek, grover, homogeen); het beeld hangt alleen af van het kliknummer.
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket, bord voor de voorspellingen.

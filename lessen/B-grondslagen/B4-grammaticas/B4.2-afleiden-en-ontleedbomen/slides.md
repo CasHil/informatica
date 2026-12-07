@@ -28,7 +28,7 @@ clicks: 1
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit B4.1: terminal en nonterminal. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: C. Wie A of B kiest, ziet hoofdletters als "belangrijk" en niet als "nog te vervangen". Wie D kiest, telt alles rechts van de pijl.
-Daarna mondeling: "Wat doe je met een regel zoals deze als je een woord maakt?" Het meest linkse SOM vervangen door TERM + SOM. Dat heb ik zo nodig.
+Daarna mondeling: "Wat doe je met zo'n regel als je een woord maakt?" Je vervangt het meest linkse SOM door TERM + SOM. Dat heb ik zo nodig.
 -->
 
 ---
@@ -57,7 +57,7 @@ Schrijf het getal op je wisbordje.
 
 <!--
 ONTDEKKEN (0:03 tot 0:05). Eerst wisbordjes: de meeste leerlingen schrijven 14. Een enkeling 20. Vraag aan iemand met 20: "Hoe kom je daaraan?" (2 + 3 = 5, keer 4).
-Klik: 14, want 3 * 4 gaat eerst. Dan de vraag: de tekens 2 + 3 * 4 zelf vertellen niet wat bij wat hoort. Waar zit die kennis dan?
+Klik: 14, want 3 * 4 gaat voor. Dan de vraag: de tekens zelf vertellen niet wat bij wat hoort. Waar zit die kennis dan?
 -->
 
 ---
@@ -70,7 +70,7 @@ Teken een plaatje waarin je ziet dat 3 en 4 eerst samenkomen.
 ONTDEKKEN (0:05 tot 0:09). Tweetallen, drie minuten, scrappapier. Eén eis: geen haakjes. Ik loop rond.
 Wat ik zie: haakjes (daar zeg ik: "Zonder haakjes"), pijlen, nummers, een rekenboompje, een boom met 2 + (3 * 4) onderaan. Ik laat twee verschillende tekeningen zien, liefst een boom.
 Vragen: "Wat zie ik in jouw plaatje dat niet in de tekst stond?" "Waar staat wat als eerste gaat?"
-Ik zeg niets over ontleedbomen. Daarna slide 5.
+Ik zeg niets over ontleedbomen. Daarna naar slide 5.
 -->
 
 ---
@@ -96,10 +96,10 @@ Ik zeg niets over ontleedbomen. Daarna slide 5.
 />
 
 <!--
-ONTDEKKEN, de naam (0:09 tot 0:11). Hier is de boom die de Rekentaal bij 2+3*4 maakt. Wijs: 3 * 4 hangt onder één TERM, die eerst klaar is. De som komt daarna.
-"Dit heet een ontleedboom. Kijk onderaan, van links naar rechts: 2 + 3 * 4. Dat is het woord. Hoe dieper in de boom, hoe eerder het rekent."
+ONTDEKKEN, de naam (0:09 tot 0:11). Dit is de boom die de Rekentaal bij 2+3*4 maakt. Wijs: 3 * 4 hangt onder één TERM, die eerst klaar is. De som komt daarna.
+"Dit heet een ontleedboom. Kijk onderaan, van links naar rechts: 2 + 3 * 4. Dat is het woord. Hoe dieper in de boom, hoe eerder het wordt uitgerekend."
 Vergelijk met de tekeningen van de leerlingen: waar zit het verband?
-Hoe de boom ontstaat, zien ze zo, bij de afleiding.
+Hoe de boom ontstaat, zien ze zo meteen bij de afleiding.
 -->
 
 ---
@@ -118,7 +118,7 @@ clicks: 3
 
 <!--
 DOELEN (0:11 tot 0:12). Ze hebben de boom net gezien; nu zeg ik wat ze zelf gaan kunnen.
-Waarom dit ertoe doet: elke compiler en elke rekenmachine maakt zo'n boom van wat jij typt. Past je tekst niet, dan krijg je een SyntaxError. Het is ook de manier waarop een computer weet dat 3 * 4 eerst gaat.
+Waarom dit ertoe doet: elke compiler en elke rekenmachine maakt zo'n boom van wat jij typt. Past je tekst niet, dan krijg je een SyntaxError. Zo weet een computer ook dat 3 * 4 eerst moet.
 Doel 1 controleer ik met controle 1, doel 2 met controle 2 en opdracht 1, doel 3 met controle 3. Alles komt terug op het exit-ticket.
 -->
 
@@ -137,7 +137,7 @@ Startsymbool: SOM.
 <!--
 UITLEG stap 1 (0:12 tot 0:14). Geen nieuw begrip, wel nieuwe regels. Alleen lezen: "Wat is hier anders dan in de Somtaal?" Er is een TERM erbij. Ik laat de vraag even hangen.
 "Een SOM is een of meer TERMen met plussen ertussen. Een TERM is een of meer cijfers met sterretjes ertussen." Het sterretje * is het maalteken in Python.
-Nog niet zeggen waarom: dat zien ze straks in de boom. Alleen even laten opmerken dat dit dezelfde woorden maakt als de platte regel van B4.1 opdracht 4: dat is een vraag voor vwo (werkblad opdracht 7).
+Ik zeg nog niet waarom: dat zien ze straks in de boom. De Rekentaal maakt dezelfde woorden als de platte regel uit B4.1 opdracht 4; die vergelijking is een vraag voor vwo (werkblad opdracht 7).
 -->
 
 ---
@@ -165,14 +165,14 @@ clicks: 8
 <!--
 VOORDOEN, hardop denken (0:14 tot 0:18). Eén klik per stap. Nieuw: de schrijfwijze ⇒ ("leidt tot") en de afspraak dat ik steeds het meest linkse hoofdletterwoord vervang. Ik zeg per klik:
 Klik 1: "Ik wil 2+3*4. Ik begin bij SOM. Er is een plus in het woord, dus SOM → TERM + SOM. Ik schrijf een dubbele pijl en de nieuwe string."
-Klik 2: "Meest links staat TERM. Voor de 2 is geen sterretje nodig, dus TERM → CIJFER."
+Klik 2: "Het meest linkse hoofdletterwoord is TERM. Voor de 2 is geen sterretje nodig, dus TERM → CIJFER."
 Klik 3: "CIJFER → 2. Links is nu een terminal, dus ik schuif door naar rechts."
 Klik 4: "Nu SOM. Na de plus komt geen tweede plus, dus SOM → TERM."
 Klik 5: "Ik wil 3 * 4: TERM → CIJFER * TERM. Het sterretje staat nu vast."
 Klik 6: "CIJFER → 3."
 Klik 7: "TERM → CIJFER, want na 3 * komt maar één cijfer."
 Klik 8: "CIJFER → 4. Alleen terminals: 2 + 3 * 4 is een woord. Acht stappen."
-Benoem: elke stap is één regel, op één plek. De rij strings is de afleiding.
+Ik benoem: elke stap is één regel, op één plek. De rij strings is de afleiding.
 -->
 
 ---
@@ -214,7 +214,7 @@ clicks: 8
 UITLEG stap 2 (0:20 tot 0:25). Eén nieuw idee: elke regeltoepassing hangt kinderen onder één knoop. Klik per stap; de gele knoop is de plek die net is vervangen.
 Zeg per klik kort: "Welke knoop gaat open? Wat hangt eronder?" Klik 1: SOM krijgt drie kinderen: TERM, plus, SOM. Klik 3: de 2 is een blad: daar valt niets meer te vervangen. Klik 5: TERM krijgt drie kinderen, het sterretje is een blad.
 Na klik 8: "Lees de bladeren van links naar rechts: 2 + 3 * 4. Dat is het woord."
-Dan de vraag: "Welk stuk is het diepst?" 3 * 4. "En wat rekent dus eerst?" Dat stuk. De structuur zit in de boom, niet in de tekens.
+Dan de vraag: "Welk stuk hangt het diepst?" 3 * 4. "En wat rekent dus eerst?" Dat stuk. De structuur zit in de boom, niet in de tekens.
 Termen uit B2.3: wortel (bovenaan, startsymbool), knoop, kind, kant (tak), blad (een terminal). Nieuw ten opzichte van B2.3: een knoop heeft hier drie kinderen, en hun volgorde is de volgorde van het woord.
 -->
 
@@ -227,9 +227,9 @@ clicks: 1
 <Keuze :opties="['4 + 2', '4 * 5', 'De hele som', '2 * 5']" :goed="3" />
 
 <!--
-CONTROLE 2 (0:25 tot 0:27), doel 2. Wisbordjes. Vraag ze het zelf even te schetsen als het niet lukt.
-Goed: D. 2 * 5 hangt onder één TERM, dat is het diepste stuk. Wie A kiest, rekent van links naar rechts: terug naar slide 3. Wie B kiest, haalt 4 en 5 samen: dat zijn geen buren in de boom, 2 staat ertussen. Wie C kiest, noemt de wortel, niet het diepste stuk.
-Minder dan 80% goed: tekenen op het bord: 4 + 2 * 5 met de boom, dan hardop wijzen.
+CONTROLE 2 (0:25 tot 0:27), doel 2. Wisbordjes. Laat ze de boom even schetsen als ze het niet zien.
+Goed: D. 2 * 5 hangt onder één TERM, dat is het diepste stuk. Wie A kiest, rekent van links naar rechts: terug naar slide 3. Wie B kiest, koppelt 4 en 5: dat zijn geen buren in de boom, want de 2 staat ertussen. Wie C kiest, noemt de wortel, niet het diepste stuk.
+Minder dan 80% goed: teken de boom van 4 + 2 * 5 op het bord en wijs hardop aan wat eerst wordt uitgerekend.
 -->
 
 ---
@@ -251,8 +251,8 @@ Lukt het niet om een boom te maken, dan is het geen woord.
 <!--
 UITLEG stap 3 (0:27 tot 0:29). Eén nieuw idee: de omgekeerde richting. Tot nu toe: van regels naar woord. Nu: van woord naar boom. Dat heet ontleden (parsen).
 Voor `2 + * 3`: "Begin bij SOM. Er is een plus, dus TERM + SOM. TERM wordt CIJFER wordt 2. Dan blijft SOM over voor `* 3`. Maar elke SOM begint met een CIJFER, niet met een sterretje. Er is geen boom."
-"Als Python dit leest, zegt het: SyntaxError. Python kon geen boom maken."
-Vraag: "Wie weet waar de computer het zonder boom zou kunnen weten?" De computer probeert regels uit; lukt dat niet, dan is het fout.
+"Als Python dit leest, zegt het: SyntaxError. Python kan geen boom maken."
+Vraag: "Hoe merkt de computer dat er geen boom is?" Hij probeert de regels uit; lukt dat niet, dan is het fout.
 -->
 
 ---
@@ -276,9 +276,9 @@ Expression(
 ```
 
 <!--
-UITLEG echte taal (0:29 tot 0:31). Geen nieuw begrip. Voer hem live uit; de boom die Python bouwt is wat afgeslankt (Constant en Add in plaats van SOM, TERM en CIJFER), maar de vorm is dezelfde: het keer-stuk hangt dieper dan het plus-stuk.
+UITLEG echte taal (0:29 tot 0:31). Geen nieuw begrip. Voer de code live uit. De boom van Python is wat soberder (Constant en Add in plaats van SOM, TERM en CIJFER), maar de vorm is dezelfde: het stuk met maal hangt dieper dan het stuk met plus.
 Lees voor: "BinOp: twee getallen en een teken. Rechts hangt weer een BinOp: 3 maal 4. Links staat de 2."
-Als ik 2+*3 invoer: SyntaxError. Python kan geen boom maken.
+Typ ik 2+*3, dan krijg ik een SyntaxError: Python kan geen boom maken.
 Ik leg niet uit wat ast is. Het gaat om de vorm. Voor wie het wil proberen: werkblad opdracht 8.
 -->
 
@@ -293,7 +293,7 @@ clicks: 1
 <!--
 CONTROLE 3 (0:31 tot 0:33), doel 3. Wisbordjes.
 Goed: A. Na de plus staat een sterretje, maar elke SOM begint met een cijfer. Wie B kiest, denkt dat een enkel cijfer geen woord is: SOM → TERM → CIJFER → 5. Wie C of D kiest, ziet de rij tekens niet als herhaling van TERMen.
-Minder dan 80% goed: nog één woord samen proberen te ontleden, bijvoorbeeld `2**3`.
+Minder dan 80% goed: nog één woord samen ontleden, bijvoorbeeld `2**3`.
 -->
 
 ---
@@ -310,13 +310,13 @@ Werkblad opdracht 1. Wat rekent eerst? Schrijf het op je wisbordje.
 
 <div v-click class="les-bijschrift" style="font-size: 30px; color: var(--c-forest)">
 
-3 * 2, dus 6. Daarna + 4. Uitkomst: 10.
+3 * 2 eerst, dus 6. Daarna + 4: de uitkomst is 10.
 
 </div>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:33 tot 0:38), doel 1 en 2. Werkblad opdracht 1. Ik doe de eerste drie stappen op het bord (de eerste drie regels van de afleiding staan al op het werkblad), de tweetallen maken de afleiding af (wij doen), daarna tekent iedereen de boom alleen (jij doet).
-Controle: wisbordje met wat eerst rekent. Daarna klik ik het antwoord. Wie 4 + 2 of 2 + 4 schrijft, haalt twee getallen bij elkaar die in de boom geen buren zijn. Wie 10 en 18 verwart (3 * (2 + 4)), rekent van links naar rechts: terug naar de boom.
+Controle: wisbordje met wat eerst rekent. Daarna klik ik het antwoord. Wie 4 + 2 of 2 + 4 schrijft, haalt twee getallen bij elkaar die in de boom geen buren zijn. Wie 18 antwoordt (3 * (2 + 4)), rekent 2 + 4 eerst: terug naar de boom.
 Minder dan 80% goed: nog één woord samen, bijvoorbeeld 6+2*3 (werkblad opdracht 3).
 -->
 
@@ -326,13 +326,13 @@ Minder dan 80% goed: nog één woord samen, bijvoorbeeld 6+2*3 (werkblad opdrach
 
 - Havo: opdracht 3, 4 en 5
 - Vwo: opdracht 3, 4 en 6
-- Vond je opdracht 1 lastig? Eerst 2
+- Opdracht 1 lastig? Begin met opdracht 2
 - Klaar? Opdracht 7 of 8
 
 <Timer :minuten="8" />
 
 <!--
-ZELFSTANDIG WERKEN (0:38 tot 0:46). Alleen starten als controle 4 goed ging. Anders eerst opdracht 2 klassikaal.
+ZELFSTANDIG WERKEN (0:38 tot 0:46). Pas starten als controle 4 goed ging; anders eerst opdracht 2 klassikaal.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 7 en 8 zijn huiswerk of extra (8 heeft een computer nodig).
 -->
 

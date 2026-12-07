@@ -184,6 +184,8 @@ Slide 21 is de vooruitblik (1 minuut): fouten vangen kost bits. Eén extra bit o
 
 ## Materiaal
 
+- Unplugged-alternatief: [Fouten opsporen](https://www.informaticaunplugged.nl/de-werkvormen/fouten-opsporen/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-SA 4.0, ongeveer 15 minuten). Gebruik: het ontbrekende cijfer van EAN-13-barcodes berekenen (controlecijfer). Haal de PowerPoint en het werkblad van de site; ze staan bewust niet in deze map.
+- Unplugged-alternatief: [Magische bits](https://www.informaticaunplugged.nl/de-werkvormen/magische-bits/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-NC-SA 4.0, ongeveer 20 minuten). Gebruik: pariteitsraster met tweekleurige plakbriefjes; de docent vindt het omgedraaide briefje. Haal de PowerPoint en het werkblad van de site; ze staan bewust niet in deze map.
 - Deck: `slides.md` in deze map (`npm run les -- C4.8` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket. Voor slide 3 en 4 mag je een rooster van 6 bij 6 met muntjes of kaarten op het bord leggen.

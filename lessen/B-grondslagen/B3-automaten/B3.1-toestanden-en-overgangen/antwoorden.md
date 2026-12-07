@@ -1,6 +1,6 @@
 # Antwoorden B3.1: Toestanden en overgangen
 
-Alle rijen zijn nagerekend met een kort Python-script dat de tabellen als dictionary gebruikt.
+Alle rijen zijn nagerekend met een kort Python-script waarin de tabellen een dictionary zijn.
 
 ## Slide 2 en de ontdekking
 
@@ -12,9 +12,9 @@ Alle rijen zijn nagerekend met een kort Python-script dat de tabellen als dictio
 
 **a.** Zie het werkblad: half, half, open.
 
-**b.** B A A: leeg, half, half. Na de B blijft de kluis leeg, na de eerste A staat hij op half, de tweede A houdt hem op half.
+**b.** B A A: leeg, half, half. Na de B blijft de kluis leeg, na de eerste A staat hij op half en de tweede A houdt hem op half.
 
-**c.** B A A B A: leeg, half, half, open, open. Antwoord: **open**. Veelgemaakte fout: half, omdat de leerling denkt dat de laatste A hem terugzet. In `open` doet elke invoer niets meer.
+**c.** B A A B A: leeg, half, half, open, open. Antwoord: **open**. Veelgemaakte fout: half, omdat de leerling denkt dat de laatste A de kluis terugzet. In `open` doet elke invoer niets meer.
 
 **d.** A B (twee invoeren). Een korter woord bestaat niet: één invoer brengt hem hoogstens naar half.
 
@@ -55,15 +55,15 @@ Alle rijen zijn nagerekend met een kort Python-script dat de tabellen als dictio
 
 **b.** A B A A B: A, leeg, A, AA, open. Antwoord: **open**.
 
-**c.** A A A B: A, AA, AA, open. Ja, hij gaat open: de laatste twee A's en de B vormen de code.
+**c.** A A A B: A, AA, AA, open. Ja, hij gaat open: de laatste twee A's en de B vormen samen de code.
 
-**d.** In AA zijn de laatste twee invoeren al A. Een derde A verandert niets aan wat er nodig is (nog één B), dus AAA hoort bij dezelfde toestand: de tabel voor AA zegt A leidt weer naar AA. Dat is het geheugen: de toestand onthoudt alleen "laatste twee zijn A, A".
+**d.** In AA zijn de laatste twee invoeren al A. Een derde A verandert niets aan wat er nog nodig is (één B), dus AAA hoort bij dezelfde toestand: volgens de tabel gaat AA bij een A weer naar AA. Dat is het geheugen: de toestand onthoudt alleen "de laatste twee zijn A, A".
 
-Veelgemaakte fout: bij B in A teruggaan naar `A` in plaats van `leeg`. Na A B is de laatste invoer een B en die helpt niet bij de code.
+Veelgemaakte fout: bij een B in `A` terugkeren naar `A` in plaats van naar `leeg`. Na A B is de laatste invoer een B en die helpt niet bij de code.
 
 ## Opdracht 5
 
-Voorbeeld: "Nee, het hek hoeft alleen te weten of het open of dicht is. Wat er eerder gebeurd is, maakt niet uit voor wat er nu gebeurt." Goed is ook: de toestand is al het geheugen dat het hek nodig heeft. Fout: "het hek onthoudt alle munten" (dat zou veel meer toestanden nodig maken en is niet nodig).
+Voorbeeld: "Nee, het hek hoeft alleen te weten of het open of dicht is. Wat er eerder gebeurd is, maakt niet uit voor wat er nu gebeurt." Goed is ook: de toestand is al het geheugen dat het hek nodig heeft. Fout: "het hek onthoudt alle munten" (dat zou veel meer toestanden vragen en dat is niet nodig).
 
 ## Opdracht 6
 
@@ -73,4 +73,4 @@ Eigen antwoord. Controleer: elke toestand heeft voor elke invoer precies één u
 
 1. Toestanden: open en dicht. Invoer: drukken op de knop (één soort).
 2. Midden, boven, boven, midden, onder, onder: **onder**.
-3. Nee. De toestand (boven, midden of onder) is genoeg; hoe vaak je op op drukte, maakt niet uit.
+3. Nee. De toestand (boven, midden of onder) is genoeg; hoe vaak je op "op" hebt gedrukt, maakt niet uit.

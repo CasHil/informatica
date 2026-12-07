@@ -13,21 +13,21 @@ Eén mogelijke tabel (andere lijsten van dezelfde soort zijn goed):
 | 5 | met dubbele getallen, op volgorde | [4, 4, 7] | True | C |
 | 6 | alleen het laatste paar staat verkeerd | [1, 3, 2] | False | A |
 
-**a.** Rij 6. Versie A loopt tot `range(len(lijst) - 2)`, dus het laatste paar wordt nooit vergeleken. Bij [1, 3, 2] geeft A `True`, het hoort `False` te zijn. Ook [5, 2] vangt A: bij twee getallen draait de lus nul keer en geeft A `True`.
+**a.** Rij 6. Versie A loopt tot `range(len(lijst) - 2)`, dus het laatste paar wordt nooit vergeleken. Bij [1, 3, 2] geeft A `True`, het hoort `False` te zijn. Ook [5, 2] vangt A: bij twee getallen draait de lus nul keer en geeft A dus `True`.
 
 **b.** Rij 5. Versie C gebruikt `>=` in plaats van `>`, dus twee gelijke buren tellen als fout. [4, 4, 7] geeft `False`, het hoort `True` te zijn.
 
 **c.** Rij 3. Versie D begint met `lijst[0]`, en een lege lijst heeft geen plek 0: `IndexError`.
 
-**d.** Nee. Zes soorten lijsten slagen, maar er zijn oneindig veel lijsten. Je weet het pas zeker met een redenering (bijvoorbeeld: de lus vergelijkt elk buurpaar en stopt bij het eerste dat niet goed is).
+**d.** Nee. Alle zes soorten slagen, maar er zijn oneindig veel lijsten. Je weet het pas zeker met een redenering (bijvoorbeeld: de lus vergelijkt elk buurpaar en stopt bij het eerste dat niet goed is).
 
 ## Opdracht 2
 
-**a.** Tegenvoorbeeld [250]: verwacht 250, gekregen 100. Elke lijst met alleen getallen vanaf 100 faalt. De fout zit in de startwaarde.
+**a.** Tegenvoorbeeld [250]: verwacht 250, gekregen 100. Elke lijst met alleen getallen van 100 of hoger faalt. De fout zit in de startwaarde.
 
 **b.** Tegenvoorbeeld [5, 3, 1]: verwacht plek 2, gekregen plek 1. Het laatste getal wordt nooit bekeken (`range(1, len(lijst) - 1)`). Elke lijst waarvan het kleinste getal achteraan staat, faalt.
 
-**c.** Geen tegenvoorbeeld te vinden, en de functie klopt ook. Maar "ik vind er geen" is geen bewijs. Wel een redenering: `aantal` groeit met 1 precies als het bekeken getal groter is dan `grens`; na elk bekeken getal is `aantal` het aantal grotere getallen onder de bekeken getallen. Na het laatste getal zijn alle getallen bekeken. Dat is weer een zin die na elke ronde waar blijft.
+**c.** Geen tegenvoorbeeld te vinden, en de functie klopt ook. Maar "ik vind er geen" is geen bewijs. Een redenering is dat wel: `aantal` groeit met 1 precies als het bekeken getal groter is dan `grens`; na elk bekeken getal is `aantal` het aantal grotere getallen onder de bekeken getallen. Na het laatste getal zijn alle getallen bekeken. Dat is weer een zin die na elke ronde waar blijft.
 
 ## Opdracht 3
 
@@ -58,7 +58,7 @@ Na ronde 5 staan de 5 kleinste vooraan, dus het laatste getal (9) is het grootst
 | 3 | 3 4 1 5 2 |
 | 4 | 3 4 5 1 2 |
 
-Na ronde 1 klopt de zin (1 vooraan). In ronde 2 zoekt de functie de kleinste in de hele lijst: dat is weer de 1 op plek 0. Die wisselt met plek 1. Vooraan staat nu 3 1, het hadden 1 2 moeten zijn. De zin klopt voor het eerst niet meer in ronde 2. Eindresultaat: 3 4 5 1 2, niet gesorteerd.
+Na ronde 1 klopt de zin (1 vooraan). In ronde 2 zoekt de functie de kleinste in de hele lijst: dat is weer de 1 op plek 0. Die wisselt met plek 1. Vooraan staat nu 3 1; het hadden 1 2 moeten zijn. De zin klopt voor het eerst niet meer in ronde 2. Eindresultaat: 3 4 5 1 2, niet gesorteerd.
 
 **b.** `sorteer_fout([1, 2, 3])` geeft [2, 1, 3]: faalt. `sorteer_fout([2, 1])` geeft [1, 2]: slaagt. De randlijst "al gesorteerd" vangt de fout. Een lijst van twee getallen heeft maar één ronde, en ronde 1 zoekt de kleinste vanaf plek 0, dus daar gaat het nog goed. Pas in ronde 2 gaat het mis.
 
@@ -116,7 +116,7 @@ def plaats_sorteer(lijst):
 
 Elk getal krijgt nu een eigen plek: gelijke getallen worden op volgorde van voorkomen geteld.
 
-Ook goed, en korter: laat de oorspronkelijke functie staan en zet vóór `uitkomst[plek] = getal` de regels `while uitkomst[plek] != 0:` en `plek = plek + 1` (is de plek bezet, schuif dan één op). Vraag wie dit inlevert waarom het ook klopt als er een 0 in de lijst zelf staat: een 0 "bezet" zijn plek niet, maar de plekken die leeg blijven, staan al op 0. Dat is een redenering, geen test.
+Ook goed, en korter: laat de oorspronkelijke functie staan en zet vóór `uitkomst[plek] = getal` de regels `while uitkomst[plek] != 0:` en `plek = plek + 1` (is de plek bezet, schuif dan één op). Vraag de leerling die dit inlevert waarom het ook klopt als er een 0 in de lijst zelf staat: een 0 "bezet" zijn plek niet, maar de plekken die leeg blijven, staan al op 0. Dat is een redenering, geen test.
 
 **c.** Uitvoer: `aantal fouten: 0`. (Nagelopen: alle lijsten tot en met lengte 6 met getallen 1 tot en met 5 geven de juiste uitvoer.) Dit is geen bewijs: 10 000 lijsten zijn niet alle lijsten, en de lijsten waren kort. Het is wel een sterke test, omdat dubbele getallen er vaak in zitten. Een bewijs is een redenering: elk getal krijgt een unieke plek van 0 tot n − 1, en de plekken zijn op volgorde van grootte.
 

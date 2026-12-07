@@ -69,9 +69,9 @@ Werk het uit op papier, samen met je buur.
 </div>
 
 <!--
-ONTDEKKEN (0:04 tot 0:08). Slide 2 weg, tekening weg: ik zeg "stel dat je de tekening niet hebt, alleen deze zes regels". Tweetallen, geen hulp.
+ONTDEKKEN (0:04 tot 0:08). Ik haal de tekening weg en zeg: "Stel dat je de tekening niet hebt, alleen deze zes regels." Tweetallen, geen hulp.
 Loop rond en kijk hoe ze het doen: de meesten schrijven de toestand na elk symbool op. Dat is hun spoortabel, nog zonder naam.
-Wie klaar is, schrijft op wat hij of zij steeds opnieuw deed. Ik zeg nog niets over een dictionary.
+Wie klaar is, schrijft op wat hij of zij steeds weer deed. Ik zeg nog niets over een dictionary.
 -->
 
 ---
@@ -100,8 +100,8 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Kijk: welke toestand, welk symbool?
-- Zoek de regel voor die twee
+- Kijk waar je bent en wat je leest
+- Zoek de bijbehorende regel
 - Ga naar de nieuwe toestand
 
 </Stagger>
@@ -120,7 +120,7 @@ clicks: 3
 <Stagger :at="1">
 
 - Een automaat opschrijven als dictionary
-- Een lus een woord laten controleren
+- Met een lus een woord controleren
 - Voorspellen wat er zonder pijl gebeurt
 
 </Stagger>
@@ -171,7 +171,7 @@ tabel = {
 CONTROLE 1 (0:16 tot 0:17), doel 1. De tabel van slide 7 staat op de slide. Wisbordjes, tegelijk omhoog, dan klikken.
 Goed: C (q2). Laatje q1, daarin de sleutel "b": de pijl met b uit q1 gaat naar q2.
 Wie A of B kiest, leest de verkeerde sleutel of toestand: terug naar slide 7, klik 3.
-Wie D kiest, ziet de sleutel als antwoord: het antwoord is de waarde bij die sleutel.
+Wie D kiest, geeft de sleutel als antwoord: het antwoord is de waarde bij die sleutel.
 Minder dan 80% goed: nog één voorbeeld, tabel["q2"]["a"] (q1), voor ik verder ga.
 -->
 
@@ -240,7 +240,7 @@ import { preciesAbKlein, tabelPreciesAb } from './components/automaten'
 UITLEG stap 3 (0:25 tot 0:28). Eén nieuw idee: wat als de tabel voor dit symbool niets heeft? Deze automaat accepteert alleen het woord ab; de meeste pijlen ontbreken.
 Eerst voorspellen: "Wat gebeurt er met b in q0? Zie je een pijl?" Dan klikken.
 Klik 1: begin q0. Klik 2: de lus pakt b. Klik 3: "Staat b in tabel q0? Het laatje q0 heeft alleen a. Nee." Klik 4: return False, de functie stopt meteen. Zonder deze regel zou tabel["q0"]["b"] een KeyError geven, zoals in D1.16.
-Een ontbrekende pijl betekent vanaf nu: afgewezen. In B3.2 heette dat: de automaat zit vast. In B3.3 tekenden we er een toestand fout voor waar je nooit meer uit komt. Een pijl weglaten is hetzelfde, met minder tekenwerk.
+Een ontbrekende pijl betekent vanaf nu: afgewezen. In B3.2 heette dat: de automaat zit vast. In B3.3 tekenden we daarvoor een toestand fout waar je nooit meer uit komt. Een pijl weglaten is hetzelfde, met minder tekenwerk.
 -->
 
 ---
@@ -281,7 +281,7 @@ import { evenAKlein, tabelEvenA } from './components/automaten'
 BEGELEIDE INOEFENING (0:29 tot 0:33), werkblad opdracht 1a tot en met 1c. De automaat accepteert woorden met een even aantal a's. Het is de automaat uit B3.3: q0 heette daar even, q1 oneven.
 Ik doe: de regel van q0, hardop. "q0: bij a ga ik naar q1, bij b blijf ik in q0." Schrijf op het bord, klik dan 1.
 Wij doen, CONTROLE 4 (schrijf-en-laat-zien): de regel van q1. Iedereen schrijft hem op het wisbordje en laat hem zien, dan klik ik 2. Goed: "q1": {"a": "q0", "b": "q1"}. Let op: de eindtoestand is nu q0, niet q2.
-Fout: a en b omgedraaid, of een toestand zonder aanhalingstekens: laat zien dat de sleutels teksten zijn. Minder dan 80% goed: nog een laatje samen, voor de pijlen van q0.
+Fout: a en b omgedraaid, of een toestand zonder aanhalingstekens. Laat dan zien dat de sleutels teksten zijn. Minder dan 80% goed: nog een laatje samen, voor de pijlen van q0.
 Jij doet: klik 3 geeft begin en eind. Daarna schrijft iedereen op het werkblad (opdracht 1d) de spoortabel van abaa, voor CONTROLE 5.
 -->
 
@@ -337,17 +337,17 @@ Opdracht 4 is huiswerk voor beide routes.
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoord 1 (doel 1): "q1": {"a": "q1", "b": "q2"}. Fout: de sleutels en waarden omgedraaid, of de toestand als sleutel vergeten.
 Antwoord 2 (doel 3): de lus stopt en geeft False terug, het woord is afgewezen.
-Ik sorteer de briefjes na de les op vraag 1: wie het laatje niet goed heeft, krijgt het briefje bij het binnenkomen terug met het goede laatje erbij en maakt opdracht 1 thuis nog een keer.
+Ik sorteer de briefjes na de les op vraag 1: wie het laatje niet goed heeft, krijgt het briefje bij binnenkomst terug met het goede laatje erbij en maakt opdracht 1 thuis nog een keer.
 -->
 
 ---
 layout: end
 ---
 
-# Zelfde functie, andere tabel
+# Dezelfde functie, andere tabel
 
 Vwo: wat een automaat niet kan. Havo: grammatica's
 
 <!--
-AFSLUITING (0:49). Eén functie werkt voor elke automaat: je verandert alleen de tabel. Vwo: in B3.5 kijken we wat een automaat niet kan, omdat hij maar een vast aantal toestanden heeft. Havo: B4.1 gaat over grammatica's.
+AFSLUITING (0:49). Eén functie werkt voor elke automaat: je verandert alleen de tabel. Vwo: in B3.5 zien we wat een automaat niet kan, omdat hij maar een vast aantal toestanden heeft. Havo: B4.1 gaat over grammatica's.
 -->

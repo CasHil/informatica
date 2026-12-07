@@ -16,7 +16,7 @@ Insertion sort op 4 7 2 9 5 1.
 
 Totaal: **12 vergelijkingen en 9 wissels**.
 
-Veelgemaakte fouten: in ronde 1, 3 of 4 de vergelijking met antwoord "nee" niet tellen (dan kom je op 11, 10 of 9). In ronde 2 en 5 is er geen "nee": de kaart komt vooraan en er is geen buurman meer.
+Veelgemaakte fouten: in ronde 1, 3 of 4 de vergelijking met antwoord "nee" niet tellen (dan kom je op 11, 10 of 9). In ronde 2 en 5 is er geen "nee": de kaart komt vooraan en er is geen buur meer.
 
 ## Opdracht 2
 
@@ -52,7 +52,7 @@ Nagerekend: omgekeerde rij van 20 geeft selection sort (190, 10) en insertion so
 
 **b.** Beste geval: een gesorteerde rij, **99** vergelijkingen (één per ronde). Ergste geval: een omgekeerde rij, **4950** vergelijkingen (in ronde i zakt de kaart i plekken, zonder "nee" aan het eind).
 
-**c.** In ronde i heeft insertion sort links van de kaart i getallen staan. Hij kan dus hoogstens i vergelijkingen doen. Samen hoogstens 1 + 2 + … + (n − 1) = n(n − 1)/2. Selection sort doet altijd precies dat aantal. Insertion sort kan dus gelijk eindigen, nooit hoger.
+**c.** In ronde i heeft insertion sort links van de kaart i getallen staan. Hij kan dus hoogstens i vergelijkingen doen. Samen hoogstens 1 + 2 + … + (n − 1) = n(n − 1)/2. Selection sort doet altijd precies dat aantal. Insertion sort doet dus hooguit evenveel, nooit meer.
 
 **d.** Selection sort doet hoogstens één wissel per ronde, en er zijn n − 1 rondes. (Vwo heeft dit in B1.4, opdracht 6b, al beredeneerd; hier is het herhaling.)
 

@@ -228,6 +228,7 @@ Slide 17 is de vooruitblik, in de laatste minuut: met `if` en `else` kiest je pr
 
 ## Materiaal
 
+- Unplugged-alternatief: [Kiezen met kaarten](https://www.informaticaunplugged.nl/de-werkvormen/kiezen-met-kaarten/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-SA 4.0, ongeveer 15 minuten). Gebruik: kaartspel waarin steeds ingewikkelder keuzeregels bepalen wie scoort. Haal de PowerPoint en het werkblad van de site; ze staan bewust niet in deze map.
 - Deck: `slides.md` in deze map (`npm run les -- D1.5` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.

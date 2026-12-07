@@ -12,11 +12,11 @@ De hashfunctie van de les: tel de codes van alle letters van de sleutel op en ne
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 97 | 98 | 99 | 100 | 101 | 102 | 103 | 104 | 105 | 106 | 107 | 108 | 109 | 110 | 111 | 112 | 113 | 114 | 115 | 116 | 117 | 118 | 119 | 120 | 121 | 122 |
 
-Zo reken je met `%`: 177 % 7 is de rest bij 177 delen door 7. 7 × 25 = 175, dus de rest is 2.
+Zo reken je met `%`: 177 % 7 is de rest bij het delen van 177 door 7. 7 × 25 = 175, dus de rest is 2.
 
 ## Opdracht 1: samen vullen
 
-Een tabel met **7 emmers** (0 tot en met 6). Zet de namen er in deze volgorde in. Bij een botsing zet je de naam achter de naam die er al staat. Bo is voorgedaan.
+Een tabel met **7 emmers** (0 tot en met 6). Zet de namen er in deze volgorde in. Bij een botsing zet je de naam achter de naam die er al staat. Bo is als voorbeeld al ingevuld.
 
 | naam | codes | som | som % 7 = emmer |
 | --- | --- | --- | --- |
@@ -62,7 +62,7 @@ Weer 7 emmers. Zet deze zes namen erin, in deze volgorde: Max, Anne, Cato, Nina,
 
 **a.** Een hashfunctie geeft altijd 0. Er staan 1000 namen in de tabel. Hoeveel namen vergelijk je gemiddeld als je een naam zoekt? Leg uit waarom dit net zo traag is als zoeken in een lijst.
 
-**b.** Nu een goede hashfunctie die de 1000 namen gelijk over 10 emmers verdeelt. Hoeveel namen staan er per emmer, en hoeveel vergelijk je gemiddeld?
+**b.** Nu een goede hashfunctie die de 1000 namen gelijkmatig over 10 emmers verdeelt. Hoeveel namen staan er per emmer, en hoeveel vergelijk je gemiddeld?
 
 **c.** Twee verschillende namen kunnen in dezelfde emmer komen, ook bij een goede hashfunctie. Leg uit waarom dat niet te voorkomen is.
 
@@ -109,7 +109,7 @@ print(zoek(tabel, "Tim"))
 
 Elke emmer is een lijst. Een sleutel en zijn waarde staan samen in een lijstje van twee: `paar[0]` is de sleutel, `paar[1]` de waarde.
 
-**a.** Voorspel eerst wat `print(tabel)` laat zien (kijk naar je antwoord bij opdracht 2). Draai het daarna.
+**a.** Voorspel eerst wat `print(tabel)` laat zien (kijk naar je antwoord bij opdracht 2). Voer de code daarna uit.
 
 **b.** Pas `zoek` aan zodat hij een lijst van twee teruggeeft: de waarde en het aantal paren dat hij vergeleken heeft, bijvoorbeeld `[9, 3]` voor Noor. Test met "Noor", "Anne" en "Tim".
 
@@ -133,13 +133,13 @@ Dat geeft een `TypeError`. In de laatste regel van de melding staat `unhashable 
 
 ## Opdracht 6: de tabel groeit (huiswerk)
 
-**a.** Een tabel heeft 10 emmers en 30 sleutels, gelijk verdeeld. Hoeveel vergelijkingen kost zoeken gemiddeld? En na groeien naar 30 emmers, als de sleutels weer gelijk verdeeld zijn?
+**a.** Een tabel heeft 10 emmers en 30 sleutels, gelijkmatig verdeeld. Hoeveel vergelijkingen kost zoeken gemiddeld? En na groeien naar 30 emmers, als de sleutels weer gelijkmatig verdeeld zijn?
 
 **b.** Bij groeien krijgt elke sleutel een nieuwe emmer. Reken het uit voor "Sem" (som 293): welke emmer bij 10 emmers, welke bij 20? Waarom kun je de sleutels niet gewoon laten staan?
 
 **c.** Groeien kost veel stappen, want alle sleutels verhuizen. Toch is een dictionary gemiddeld snel. Leg in twee zinnen uit waarom, als de tabel steeds twee keer zo groot wordt. Denk aan `append` in B2.1, opdracht 6.
 
-**d.** (verdieping; basis: extra) Kijk hoe een echte dictionary groeit. `sys.getsizeof(d)` geeft het aantal bytes geheugen dat de dictionary `d` gebruikt.
+**d.** (verdieping; basis: extra) Bekijk hoe een echte dictionary groeit. `sys.getsizeof(d)` geeft het aantal bytes geheugen dat de dictionary `d` gebruikt.
 
 ```python
 import sys
@@ -158,4 +158,4 @@ Bij welke sleutels groeit de dictionary? Python begint met een tabel van 8 plekk
 
 ## Opdracht 7: extra
 
-Zoek twee namen die niet op elkaar lijken en bij 10 emmers in dezelfde emmer komen. Controleer met Python. Hoeveel namen moet je proberen voor je er twee vindt?
+Zoek twee namen die niet op elkaar lijken en bij 10 emmers in dezelfde emmer komen. Controleer met Python. Hoeveel namen moet je proberen voordat je er twee vindt?

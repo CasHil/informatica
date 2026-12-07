@@ -9,7 +9,7 @@ Zo werkt het algoritme van Dijkstra. Je houdt per knoop de **afstand** bij (de l
 1. Zet het begin vast met afstand 0.
 2. Werk de buren bij van de knoop die je net vastzette (buren die al vastliggen sla je over): is afstand + gewicht korter dan wat er staat, of staat er nog niets? Schrijf het nieuwe getal en via op.
 3. Zet de knoop met de kleinste afstand van wat nog niet vastligt vast. Terug naar 2, tot alles vastligt.
-4. De route lees je af achterstevoren met via.
+4. Lees de route van achter naar voren af met via.
 
 ## Opdracht 1: samen kaart 3
 
@@ -50,19 +50,19 @@ De kaart staat op het bord (slide 16). Teken hem zelf over als dat helpt: A–B 
 
 ## Opdracht 3: wat als een gewicht negatief is? (vwo)
 
-Drie plaatsen A, B en C. De gewichten zijn euro's: A–B kost 3, A–C kost 4. Op de rit van C naar B loopt een actie waarbij je 3 euro terugkrijgt: het gewicht is −3. Die kant mag je alleen van C naar B gebruiken.
+Drie plaatsen A, B en C. De gewichten zijn euro's: A–B kost 3, A–C kost 4. Op de rit van C naar B loopt een actie waarbij je 3 euro terugkrijgt, dus het gewicht is −3. Die kant mag je alleen van C naar B gebruiken.
 
-**a.** Voer het algoritme uit vanaf A. Zet je B vast voor je vanuit C verder kijkt? Welke afstand krijgt B?
+**a.** Voer het algoritme uit vanaf A. Zet je B vast voordat je vanuit C verder kijkt? Welke afstand krijgt B?
 
 **b.** Wat is de echte kortste route van A naar B?
 
-**c.** Welke zin uit de les (waarom de dichtstbijzijnde knoop vastligt) klopt hier niet meer? Waarom is dat dan bij gewichten van 0 of meer wel waar?
+**c.** Welke zin uit de les (waarom de dichtstbijzijnde knoop vastligt) klopt hier niet meer? Waarom klopt die zin wel bij gewichten van 0 of meer?
 
 ## Opdracht 4: een graaf in het echt (huiswerk; 4b is voor vwo extra)
 
-**a.** Noem drie situaties waar een graaf bij past. Zeg bij elke situatie wat de knopen, de kanten en het gewicht zijn.
+**a.** Noem drie situaties waarbij een graaf past. Zeg bij elke situatie wat de knopen, de kanten en het gewicht zijn.
 
-**b.** Een school heeft vijf plekken: A (ingang), B, C, D (kantine) en E (aula). Gangen in meters: A–B 20, A–C 35, B–C 10, B–D 40, C–D 15, C–E 30, D–E 20. Teken de graaf, maak de tabel (zelf een tabel tekenen) en geef de kortste route van A naar E.
+**b.** Een school heeft vijf plekken: A (ingang), B, C, D (kantine) en E (aula). Gangen in meters: A–B 20, A–C 35, B–C 10, B–D 40, C–D 15, C–E 30, D–E 20. Teken de graaf, maak de tabel (teken die zelf) en geef de kortste route van A naar E.
 
 ## Opdracht 5: alle routes proberen? (vwo, huiswerk)
 
@@ -76,7 +76,7 @@ Een kaart bestaat uit n ruiten achter elkaar. In elke ruit kun je bovenlangs of 
 
 ## Opdracht 6: Dijkstra in Python (extra)
 
-Open het bestand `kortste_route.py`. Het is het algoritme van de les, met de eerste kaart van de les (van A naar F) als dictionary: bij elke knoop staan zijn buren met het gewicht. Hoe je een graaf in een programma opslaat, leer je later (B2.4). Nu hoef je het alleen te lezen en te draaien.
+Open het bestand `kortste_route.py`. Het is het algoritme van de les, met de eerste kaart van de les (van A naar F) als dictionary: bij elke knoop staan zijn buren met het gewicht. Hoe je een graaf in een programma opslaat, leer je later (B2.4). Nu hoef je het alleen te lezen en uit te voeren.
 
 **a.** Voorspel de uitvoer. Draai het programma en controleer.
 

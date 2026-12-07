@@ -34,13 +34,13 @@ T → ε
 
 **a.** Teken de automaat. Welke toestand is de begintoestand? Welke is een eindtoestand?
 
-**b.** Welke woorden worden geaccepteerd? Zet een kruisje: abba, aaa, b, ab, het lege woord. Schrijf voor elk woord de toestanden op.
+**b.** Welke woorden accepteert de automaat? Zet een kruisje bij die woorden: abba, aaa, b, ab, het lege woord. Schrijf voor elk woord de toestanden op.
 
 **c.** Beschrijf de taal in één zin. Schrijf er ook een reguliere expressie voor op (zie B4.4).
 
 ## Opdracht 3: kan een regel een pijl zijn?
 
-Een regel wordt een pijl (of een eindtoestand) als de nonterminal alleen helemaal achteraan staat. Kruis aan.
+Een regel wordt een pijl (of een eindtoestand) alleen als de nonterminal helemaal achteraan staat. Kruis aan.
 
 | regel | pijl of eindtoestand? | reden |
 | --- | --- | --- |
@@ -69,7 +69,7 @@ S → ε
 
 ## Opdracht 5: kies de beschrijving die past
 
-Kies voor elke taal: **patroon of automaat** volstaat, of je hebt een **grammatica met nesten** nodig. Schrijf in één zin waarom, met het woord "grens" of "onbegrensd".
+Kies voor elke taal: volstaat een **patroon of automaat**, of heb je een **grammatica met nesten** nodig? Schrijf in één zin waarom en gebruik het woord "grens" of "onbegrensd".
 
 | | taal | past | reden |
 | --- | --- | --- | --- |
@@ -79,10 +79,10 @@ Kies voor elke taal: **patroon of automaat** volstaat, of je hebt een **grammati
 | d | evenveel a's als b's, eerst alle a's | patroon / grammatica | |
 | e | HTML-tags die netjes sluiten, zoals `<b><i>tekst</i></b>` | patroon / grammatica | |
 | f | een tijd zoals 9:05 | patroon / grammatica | |
-| g | woorden die hetzelfde zijn achterstevoren (abba, aba) | patroon / grammatica | |
+| g | woorden die achterstevoren hetzelfde zijn (abba, aba) | patroon / grammatica | |
 
 ## Opdracht 6: extra (palindromen)
 
-Schrijf een grammatica voor alle woorden van a's en b's die hetzelfde zijn als je ze omdraait: het lege woord, a, b, aa, bb, aba, abba, bab, ...
+Schrijf een grammatica voor alle woorden van a's en b's die hetzelfde blijven als je ze omdraait: het lege woord, a, b, aa, bb, aba, abba, bab, ...
 
-Tip: een palindroom begint en eindigt met dezelfde letter, en wat ertussen zit is zelf weer een palindroom. Leid **abba** af met je regels. Waar staat de S?
+Tip: een palindroom begint en eindigt met dezelfde letter, en wat ertussen zit, is zelf weer een palindroom. Leid **abba** af met je regels. Waar staat de S?

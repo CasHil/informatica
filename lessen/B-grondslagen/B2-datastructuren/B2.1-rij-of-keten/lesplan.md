@@ -30,7 +30,7 @@ Aan het eind van deze les kan de leerling:
 2. het aantal stappen tellen voor opvragen op index, voorin invoegen en achteraan toevoegen, in een rij en in een keten, en voorspellen wat er gebeurt als n twee keer zo groot wordt;
 3. bij een gegeven taak een rij of een keten kiezen en die keuze met stappen verdedigen.
 
-Waarom dit ertoe doet: elk programma bewaart rijen gegevens, en hoe je ze bewaart bepaalt of het programma snel blijft bij 100 of bij 100 000 namen. Er is geen structuur die overal wint. Dat is de kern van eindterm B2: vergelijken op efficiëntie (de stappen) en op elegantie (hoe eenvoudig is de structuur te gebruiken en hoe makkelijk gaat er iets mis).
+Waarom dit ertoe doet: elk programma bewaart rijen gegevens, en de manier waarop je ze bewaart bepaalt of het programma snel blijft bij 100 of bij 100 000 namen. Er is geen structuur die overal wint. Dat is de kern van eindterm B2: vergelijken op efficiëntie (de stappen) en op elegantie (hoe eenvoudig is de structuur te gebruiken en hoe makkelijk gaat er iets mis).
 
 De doelen komen op slide 8, na de ontdekking. Dat is een bewuste keuze: de leerlingen zien eerst zelf dat de ene structuur snel is waar de andere traag is. Daarna krijgt elke structuur een naam.
 
@@ -54,7 +54,7 @@ De doelen komen op slide 8, na de ontdekking. Dat is een bewuste keuze: de leerl
 | 0:36 | Zelfstandig werken | 18 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:46 | Afsluiting | 19, 20 | Exit-ticket, vooruitblik | Vult briefje in |
 
-Tijdsom (één getal per rij van de tabel): 3 + 2 + 2 + 2 + 3 + 1 + 1 + 3 + 5 + 3 + 4 + 2 + 5 + 10 + 4 = 50 minuten.
+Optelsom van de tijden (één getal per rij van de tabel): 3 + 2 + 2 + 2 + 3 + 1 + 1 + 3 + 5 + 3 + 4 + 2 + 5 + 10 + 4 = 50 minuten.
 
 Loopt de les uit: sla slide 13 (de code) over en doe `pak` op het bord op een kaartje; de code staat dan in opdracht 4 van het werkblad. Scheelt dat te weinig, dan wordt het zelfstandig werken 7 minuten en vervalt opdracht 3c voor beide routes (huiswerk). Controle 4 en het exit-ticket sla ik nooit over: daar zit doel 3.
 
@@ -129,16 +129,16 @@ Wat de foute antwoorden betekenen:
 - Moment 1, antwoord B (3): de leerling telt de wijzers in plaats van de knopen. Je bekijkt ook de laatste knoop zelf.
 - Moment 1, antwoord A (1): de leerling denkt aan een rij.
 - Moment 1, antwoord D (5): de leerling loopt te ver, tot Lars.
-- Moment 2, antwoord C (de volgorde maakt niet uit): de leerling ziet de wijzers als losse dingen. Laat de klas het op papier proberen met één potlood. Antwoord B of D: de leerling leest de vraag niet precies; terug naar slide 11, klik 5 en 6.
+- Moment 2, antwoord C (de volgorde maakt niet uit): de leerling ziet de wijzers als losse dingen. Laat de klas het op papier proberen met één potlood. Antwoord B of D: de leerling leest de vraag niet nauwkeurig; terug naar slide 11, klik 5 en 6.
 - Moment 3, antwoord A (1002): de leerling denkt aan "één erbij" zoals bij binair zoeken (B1.3). Antwoord B (1001): de leerling denkt dat het gelijk blijft. Dat geldt voor de keten, niet voor de rij. Antwoord C (4002): de leerling denkt kwadratisch.
 - Moment 4, antwoord A: de leerling kijkt naar één taak en vergeet het invoegen, dat steeds terugkomt. Antwoord C: de leerling telt niet. Antwoord D (keten: opvragen is één stap): de leerling denkt dat je in een keten kunt springen; dat kan alleen in een rij.
 - Moment 5, rij 6 of keten 2: de leerling kopieert opdracht 1b. Bij een rij is achteraan één stap (er is nog een leeg vakje). Bij een keten moet je eerst het einde vinden. Keten 5 of 6: de leerling bekijkt de knopen wel, maar vergeet de nieuwe knoop of de wijzer van Lars.
 
 ## Zelfstandig werken
 
-**Slide 18, 10 minuten.** Alleen starten als moment 3, 4 en 5 goed gingen. Ging moment 5 slecht, dan doe ik opdracht 1c eerst klassikaal op het bord, en wordt opdracht 3 voor havo huiswerk.
+**Slide 18, 10 minuten.** Begin pas als moment 3, 4 en 5 goed gingen. Ging moment 5 slecht, dan doe ik opdracht 1c eerst klassikaal op het bord, en wordt opdracht 3 voor havo huiswerk.
 
-Begroting per route (de computer is nodig voor opdracht 7; alles anders op papier):
+Tijdsindeling per route (de computer is nodig voor opdracht 7; alles anders op papier):
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
@@ -167,7 +167,7 @@ Ik loop eerst langs de leerlingen die bij moment 2 of 3 twijfelden.
 
 Na de les sorteer ik de briefjes op vraag 2. Wie bij de rij 2 en bij de keten 501 schrijft, heeft de twee structuren omgedraaid. Bij veel van die briefjes begin ik B2.2 met slide 6 van deze les als ophaalvraag.
 
-Slide 20 is de vooruitblik: een rij en een keten laten je overal bij. Soms is dat te veel. Een stapel borden pak je alleen van boven. Wat levert die beperking op? Dat is B2.2.
+Slide 20 is de vooruitblik: bij een rij en een keten kom je overal bij. Soms is dat te veel. Een stapel borden pak je alleen van boven. Wat levert die beperking op? Dat is B2.2.
 
 ## Differentiatie havo/vwo
 
@@ -193,7 +193,7 @@ Slide 20 is de vooruitblik: een rij en een keten laten je overal bij. Soms is da
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python voor opdracht 7, en voor wie opdracht 4 en 5 wil uitproberen (mag ook als huiswerk). Opdracht 7 gebruikt `lijst.insert(0, x)` (nieuw, in één zin uitgelegd op het werkblad) en `time.perf_counter()` (B1.7, opdracht 7; het werkblad legt het opnieuw uit).
-- Foutmelding in de antwoorden (opdracht 4b): `TypeError: list indices must be integers or slices, not NoneType`. Dit is de 3.11+ tekst. Op Python 3.10 en ouder is de tekst hetzelfde, maar staan er geen `^^^^`-tekens onder de regel in de traceback.
+- Foutmelding in de antwoorden (opdracht 4b): `TypeError: list indices must be integers or slices, not NoneType`. Dit is de tekst van Python 3.11 en nieuwer. Op Python 3.10 en ouder is de tekst hetzelfde, maar staan er geen `^^^^`-tekens onder de regel in de traceback.
 - De code op slide 13 past zonder verkleinen op de slide (12 regels).
-- Slide 3, 5, 6, 9, 11 en 14 zijn animaties die alleen aan het kliknummer hangen: vooruit, terug en direct naar de slide springen geven hetzelfde beeld. De schuifbeweging van de rij is alleen versiering van die ene stand; het getal erbij verandert niet.
+- Slide 3, 5, 6, 9, 11 en 14 zijn animaties waarvan de stand alleen van het kliknummer afhangt: vooruit, terug en direct naar de slide springen geven hetzelfde beeld. De schuifbeweging van de rij is alleen versiering van die ene stand; het getal erbij verandert niet.
 - "Een Python-lijst is een array" klopt voor CPython: een rij verwijzingen die Python bij het vol raken naar een grotere plek kopieert. Opdracht 6 rekent met verdubbelen. CPython maakt de rij telkens ongeveer een achtste groter (`list_resize` in `Objects/listobject.c`); dan wordt er vaker gekopieerd, maar het gemiddelde per `append` blijft een vast getal. Het idee is hetzelfde.

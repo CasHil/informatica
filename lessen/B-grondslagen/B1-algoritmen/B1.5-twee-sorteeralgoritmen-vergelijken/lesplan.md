@@ -16,7 +16,7 @@
 
 1. B1.4 noemt het algoritme **sorteren door selectie (selection sort)** en zet beide namen op het bord. Ik zeg vanaf nu selection sort, en noem de Nederlandse naam bij de ophaalvraag en op het werkblad. Het nieuwe algoritme krijgt op dezelfde manier twee namen: **insertion sort (sorteren door invoegen)**.
 2. De werkwijze uit B1.4: in elke **ronde** zoek je het kleinste getal in het **ongesorteerde deel** en **wissel** je het met het eerste getal van dat deel. Het **gesorteerde deel** groeit van links naar rechts. Een rij van n getallen heeft n − 1 rondes. Ook het woord **plek** voor de index komt uit B1.4.
-3. B1.4 heeft het totaal aantal vergelijkingen van selection sort niet geteld (dat laat B1.4 bewust over aan later in B1). Het tellen doe ik in deze les voor; de ophaalvraag gaat alleen over de werkwijze.
+3. B1.4 heeft het totale aantal vergelijkingen van selection sort niet geteld (dat laat B1.4 bewust over aan later in B1). Het tellen doe ik in deze les voor; de ophaalvraag gaat alleen over de werkwijze.
 4. Een wissel tel ik alleen als er echt twee kaarten van plek ruilen, net als B1.4 (slide 6: "wisselen met zichzelf hoeft niet"; werkblad opdracht 2b). Op een gesorteerde rij doet selection sort dus 0 wissels.
 5. B1.4 heeft de functies `plek_van_kleinste` en `sorteer` laten zien, maar alleen vwo heeft ze in de les gespoord. Het programma in opdracht 5 is daarom gegeven en wordt alleen uitgevoerd.
 6. De kaartjes van B1.4 hebben andere getallen (61, 18, 4, …). Voor deze les en B1.6 maak ik per tweetal een nieuw setje met 1 tot en met 8: met kleine getallen zie je sneller waar een kaart hoort.
@@ -53,16 +53,16 @@ De doelen komen op slide 5, na het kaartspel. Dat is een bewuste keuze: de leerl
 | 0:39 | Zelfstandig werken | 14 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:47 | Afsluiting | 15, 16 | Exit-ticket, vooruitblik | Vult briefje in |
 
-Tijdsom: 4 + 7 + 1 + 6 + 2 + 4 + 3 + 2 + 3 + 2 + 5 + 8 + 3 = 50 minuten.
+Samen: 4 + 7 + 1 + 6 + 2 + 4 + 3 + 2 + 3 + 2 + 5 + 8 + 3 = 50 minuten.
 
-Loopt de les uit: dan laat ik de wedstrijd op de omgekeerde rij (slide 9) maar voor de helft spelen (klik 1 tot en met 3, dan "en zo gaat het door") en noem ik de eindstand. Scheelt dat te weinig, dan wordt het zelfstandig werken korter en is opdracht 2 en 3 helemaal huiswerk. Controle 3 en het exit-ticket sla ik nooit over: daar zit doel 3.
+Loopt de les uit: dan laat ik de wedstrijd op de omgekeerde rij (slide 9) maar voor de helft spelen (klik 1 tot en met 3, dan "en zo gaat het door") en noem ik de eindstand. Scheelt dat te weinig, dan wordt het zelfstandig werken korter en zijn opdracht 2 en 3 helemaal huiswerk. Controle 3 en het exit-ticket sla ik nooit over: daar zit doel 3.
 
 ## Voorkennis activeren
 
 **Slide 2, 4 minuten.** Eén ophaalvraag uit B1.4. De rij is 5 3 8 1 6. Hoe ziet de rij eruit na ronde 1 van selection sort? Iedereen schrijft een letter, op mijn teken tegelijk omhoog.
 
 - Goed antwoord: B (1 3 8 5 6). Het kleinste getal is 1, dat wisselt met de 5 vooraan.
-- Wie A (1 5 3 8 6) kiest, schuift alles op in plaats van te wisselen. Dat is geen fout gedacht, het is zelfs precies het idee van vandaag. Ik zeg: "Dat is een andere manier. Daar komen we zo op."
+- Wie A (1 5 3 8 6) kiest, schuift alles op in plaats van te wisselen. Dat is niet fout gedacht, het is zelfs precies het idee van vandaag. Ik zeg: "Dat is een andere manier. Daar komen we zo op."
 - Wie C (3 5 1 6 8) kiest, ruilt buren. Terug naar de regel van B1.4: zoek eerst het kleinste.
 - Wie D (1 3 5 6 8) kiest, sorteert alles in één keer en ziet de ronde nog niet als één stap.
 - Vervolgvraag, mondeling: "Hoeveel getallen moest je bekijken om zeker te weten dat 1 de kleinste is?" Alle vijf, dus vier vergelijkingen. Ik schrijf "ronde 1: 4 vergelijkingen" op het bord. Dat tellen komt straks terug.
@@ -92,15 +92,15 @@ Bewust niet in deze les: Python-code in de les zelf (het programma is huiswerk e
 **Slide 6, 6 minuten.** Dezelfde rij als bij de ophaalvraag: 5 3 8 1 6. Eén klik per denkstap. Eerst spreek ik af wat ik tel, want dat moet voor beide algoritmen hetzelfde zijn:
 
 - "Een **vergelijking** is: twee getallen bekijken en zeggen welke groter is. Een **wissel** is: twee kaarten ruilen van plek."
-- "Bij insertion sort laat ik de nieuwe kaart naar links zakken. Steeds vraag ik: is de buurman links groter? Ja: wissel. Nee: hij ligt goed, de ronde is klaar. Elke keer dat ik die vraag stel, is één vergelijking."
+- "Bij insertion sort laat ik de nieuwe kaart naar links zakken. Steeds vraag ik: is de buur links groter? Ja: wissel. Nee: hij ligt goed, de ronde is klaar. Elke keer dat ik die vraag stel, is één vergelijking."
 
-Elke ronde zeg ik dezelfde twee zinnen, zodat de leerlingen het patroon horen: "Ik pak de volgende kaart." en "Is de buurman links groter?"
+Elke ronde zeg ik dezelfde twee zinnen, zodat de leerlingen het patroon horen: "Ik pak de volgende kaart." en "Is de buur links groter?"
 
 | Klik | Wat ik zeg |
 | --- | --- |
 | 1 | "Eén kaart alleen is altijd gesorteerd. Het gesorteerde deel is de 5. Donker betekent: gesorteerd." |
 | 2 | "Ronde 1. Ik pak de volgende kaart: de 3." |
-| 3 | "Is de buurman links groter? 5 is groter dan 3: wissel. De 3 staat vooraan, verder kan niet. Eén vergelijking, één wissel." |
+| 3 | "Is de buur links groter? 5 is groter dan 3: wissel. De 3 staat vooraan, verder kan niet. Eén vergelijking, één wissel." |
 | 4 | "Ronde 2. Ik pak de 8." |
 | 5 | "Is 5 groter dan 8? Nee. De 8 ligt goed. Ik hoef de 3 niet meer te bekijken: links van de 5 is alles nog kleiner." |
 | 6 | "Ronde 3. Ik pak de 1." |
@@ -119,9 +119,9 @@ Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 7 | Rij 6 3 8 2 5 4. Hoe ziet de rij eruit na ronde 3 van insertion sort? | C (2 3 6 8 5 4) | 1 | Ronde 1 tot en met 3 samen met kaarten op de tafel van een leerling, onder de camera of vooraan |
-| 2 | 10 | Selection sort op 6 getallen die al gesorteerd zijn. Hoeveel vergelijkingen? | A (15) | 2 | Slide 8 terug, en op het bord 5 + 4 + 3 + 2 + 1 uitschrijven |
-| 3 | 12 | Een gesorteerde lijst van 1000 namen krijgt achteraan één naam erbij. Welk algoritme is het snelst klaar? | B (insertion sort) | 3 | Slide 11 terug: welke rij lijkt hierop? |
+| 1 | 7 | Rij 6 3 8 2 5 4. Hoe ziet de rij eruit na ronde 3 van insertion sort? | C (2 3 6 8 5 4) | 1 | Ronde 1 tot en met 3 samen doen met kaartjes vooraan in de klas |
+| 2 | 10 | Selection sort op 6 getallen die al gesorteerd zijn. Hoeveel vergelijkingen? | A (15) | 2 | Terug naar slide 8, en op het bord 5 + 4 + 3 + 2 + 1 uitschrijven |
+| 3 | 12 | Een gesorteerde lijst van 1000 namen krijgt achteraan één naam erbij. Welk algoritme is het snelst klaar? | B (insertion sort) | 3 | Terug naar slide 11: welke rij lijkt hierop? |
 | 4 | 13 | Werkblad opdracht 1: na ronde 5 het totaal aantal vergelijkingen en wissels | 12 vergelijkingen, 9 wissels | 1, 2 | Ronde 4 en 5 samen op het bord |
 
 **Uitleg stap 2: de wedstrijd (slide 8 en 9, 7 minuten).** Slide 8 krijgt 4 minuten, slide 9 gaat sneller (3 minuten): de klas kent de animatie dan al. Selection sort en insertion sort sorteren tegelijk dezelfde 8 getallen. Eén klik is één ronde voor allebei.
@@ -153,11 +153,11 @@ Wat de foute antwoorden betekenen:
 - Moment 1, antwoord D: de leerling sorteert alles in één keer en kijkt niet per ronde.
 - Moment 2, antwoord B (5): dit is insertion sort. De leerling denkt dat elk algoritme merkt dat de rij klaar is.
 - Moment 2, antwoord C (0): dezelfde gedachte, nog sterker. Terug naar klik 1 van slide 8.
-- Moment 2, antwoord D (36): de leerling rekent 6 × 6, alles met alles. Schrijf de rondes uit: 5, 4, 3, 2, 1.
-- Moment 3, antwoord A: de leerling onthoudt dat selection sort weinig wissels doet, maar ziet niet dat het zoeken hier het werk is (meer dan 500 000 vergelijkingen tegen hoogstens 1999).
-- Moment 3, antwoord C: de leerling denkt dat het werk alleen van de lengte afhangt. Dat is precies wat deze les weerlegt: slide 11 terug.
+- Moment 2, antwoord D (36): de leerling rekent 6 × 6, alles met alles. Laat de rondes uitschrijven: 5, 4, 3, 2, 1.
+- Moment 3, antwoord A: de leerling onthoudt dat selection sort weinig wissels doet, maar ziet niet dat het zoeken hier het meeste werk is (meer dan 500 000 vergelijkingen tegen hoogstens 1999).
+- Moment 3, antwoord C: de leerling denkt dat het werk alleen van de lengte afhangt. Dat is precies wat deze les weerlegt: terug naar slide 11.
 - Moment 3, antwoord D: half goed. Het werk van insertion sort hangt van de naam af (hoe ver hij naar voren moet), maar het is altijd minder dan bij selection sort.
-- Moment 4, 11 vergelijkingen: in ronde 5 is de laatste vergelijking vergeten, of in ronde 1 de vergelijking die "ligt goed" opleverde. Ook "nee" is een vergelijking. 10 of 8 wissels: een wissel in ronde 5 vergeten.
+- Moment 4, 11 vergelijkingen: de leerling is in ronde 5 de laatste vergelijking vergeten, of in ronde 1 de vergelijking waarbij de kaart goed lag. Ook "nee" is een vergelijking. 10 of 8 wissels: een wissel in ronde 5 vergeten.
 
 ## Zelfstandig werken
 
@@ -171,7 +171,7 @@ Wat de foute antwoorden betekenen:
 | 5 | Python: het telprogramma uitvoeren op 100 getallen | huiswerk | huiswerk | 15 |
 | 6 | Bijna gesorteerd | extra | extra | 10 |
 
-Tellen wat er in acht minuten past. Havo: opdracht 2 (4 minuten) en opdracht 3 (4 minuten). Vwo: opdracht 3 (3 minuten) en 4a tot en met 4c (5 minuten). Alles gebeurt op papier; in de les gaat geen computer aan.
+Wat er in acht minuten past: Havo: opdracht 2 (4 minuten) en opdracht 3 (4 minuten). Vwo: opdracht 3 (3 minuten) en 4a tot en met 4c (5 minuten). Alles gebeurt op papier; in de les gaat geen computer aan.
 
 Huiswerk: havo ongeveer 15 minuten (opdracht 5, inclusief computer opstarten en het bestand openen). Vwo ongeveer 20 minuten (4d en opdracht 5). Het bestand `sorteertellen.py` uit deze map zet ik vooraf klaar in de digitale leeromgeving; overtypen hoeft niet.
 
@@ -204,10 +204,11 @@ Slide 16 is de vooruitblik: op een omgekeerde rij doen allebei 28 vergelijkingen
 | Een algoritme doet voor n getallen altijd evenveel werk | Antwoord C bij moment 3; "even snel" op het exit-ticket | Slide 8 en 9 naast elkaar: zelfde getallen, 7 tegen 28 |
 | Een algoritme merkt vanzelf dat de rij al klaar is | Antwoord B of C bij moment 2 | Klik 1 van slide 8: selection sort weet pas dat 1 de kleinste is als hij alle anderen heeft bekeken |
 | Minder vergelijkingen betekent altijd beter | Kiest insertion sort bij opdracht 3b (zware dozen) | Opdracht 3b: als wisselen het dure werk is, wint selection sort |
-| Een vergelijking die "nee" oplevert, telt niet | 11 in plaats van 12 bij moment 4 | De vraag "is de buurman groter?" kost evenveel werk, wat het antwoord ook is |
+| Een vergelijking die "nee" oplevert, telt niet | 11 in plaats van 12 bij moment 4 | De vraag "is de buur groter?" kost evenveel werk, wat het antwoord ook is |
 
 ## Materiaal
 
+- Unplugged-alternatief: [Sorteren met kaarten](https://www.informaticaunplugged.nl/de-werkvormen/sorteren-met-kaarten/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-SA 4.0, ongeveer 25 minuten). Gebruik: werkbladen II tot IV vergelijken andere sorteermethodes; als extra oefening. Haal de PowerPoint en het werkblad van de site; ze staan bewust niet in deze map.
 - Deck: `slides.md` in deze map (`npm run les -- B1.5` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - Per tweetal een stapel van 8 kaartjes met de getallen 1 tot en met 8 (een nieuw setje; de kaartjes van B1.4 hebben andere getallen). Bewaar ze: B1.6 gebruikt dezelfde stapels.

@@ -7,7 +7,7 @@ Zo tellen we in deze les:
 - Een **vergelijking** is: twee getallen bekijken en zeggen welke groter is. Ook als het antwoord "nee" is, telt het.
 - Een **wissel** is: twee kaarten ruilen van plek. Staat een kaart al goed, dan wissel je niet.
 
-**Insertion sort (sorteren door invoegen):** pak in elke ronde de volgende kaart en laat hem naar links zakken. Vraag steeds: is de buurman links groter? Ja: wissel. Nee: de kaart ligt goed, de ronde is klaar. Ronde 1 pakt de tweede kaart.
+**Insertion sort (sorteren door invoegen):** pak in elke ronde de volgende kaart en laat hem naar links zakken. Vraag steeds: is de buur links groter? Ja: wissel. Nee: de kaart ligt goed, de ronde is klaar. Ronde 1 pakt de tweede kaart.
 
 **Selection sort (sorteren door selectie, uit B1.4):** zoek in elke ronde het kleinste getal in het ongesorteerde deel en wissel het met het eerste getal van dat deel.
 

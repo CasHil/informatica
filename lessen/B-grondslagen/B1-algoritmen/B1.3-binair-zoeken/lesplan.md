@@ -22,7 +22,7 @@ Aan het eind van deze les kan de leerling:
 
 Waarom dit ertoe doet: bijna elke zoekfunctie in een app, database of zoekmachine leunt op dit idee. Het is ook het eerste algoritme waarbij leerlingen zien dat een slimmer idee meer oplevert dan een snellere computer.
 
-De doelen komen op slide 6, na het raadspel. Dat is een bewuste keuze: de leerlingen ontdekken het halveren eerst zelf, daarna geef ik het een naam en zeg ik wat ze ermee gaan kunnen.
+De doelen komen op slide 6, na het raadspel. Dat is een bewuste keuze: de leerlingen ontdekken het halveren eerst zelf. Daarna geef ik het een naam en zeg ik wat ze ermee gaan kunnen.
 
 ## Lesverloop in één oogopslag
 
@@ -88,7 +88,7 @@ Wat ik hardop zeg per klik:
 | --- | --- |
 | 1 | "Het kan nog overal zitten. Ik zet een wijzer op het begin en een op het eind: laag is 0, hoog is 14." |
 | 2 | "Waar is het midden? 0 plus 14 is 14, gedeeld door 2 is 7. Wat staat daar? 31." |
-| 3 | "31 is kleiner dan 37. Alles links van 31 is nog kleiner, dat valt dus af. En 31 zelf heb ik al bekeken, die valt ook af. Laag wordt 8." |
+| 3 | "31 is kleiner dan 37. Alles links van 31 is nog kleiner en valt dus af. En 31 zelf heb ik al bekeken, die valt ook af. Laag wordt 8." |
 | 4 | "Weer: waar is het midden? 8 plus 14 is 22, de helft is 11. Daar staat 52." |
 | 5 | "52 is te groot. Alles rechts ervan is nog groter. Hoog wordt 10." |
 | 6 | "Midden: 8 plus 10 is 18, de helft is 9. Daar staat 41." |
@@ -102,7 +102,7 @@ Vanaf klik 4 laat ik de klas de drie zinnen meezeggen. Ik benoem expliciet dat m
 - "Midden is 3, daar staat 14. Te klein, laag wordt 4."
 - "Midden is 5, daar staat 23. Te groot, hoog wordt 4."
 - "Midden is 4, daar staat 19. Te klein, laag wordt 5."
-- "Nu is laag 5 en hoog 4. Laag is hoog voorbijgelopen: er is geen vakje meer over. 20 zit er niet in, de functie geeft -1 terug."
+- "Nu is laag 5 en hoog 4. Laag is hoog voorbijgelopen: er is geen vakje meer over. 20 zit er niet in. De functie geeft -1 terug."
 
 ## Begeleide inoefening en controle van begrip
 
@@ -112,7 +112,7 @@ Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | Kan binair zoeken op een rij die door elkaar staat? Ja of nee, en één woord waarom | Nee, je weet niet wat wegvalt | 2 | De rechterkolom van slide 7 samen nalopen |
 | 2 | 9 | laag = 0, hoog = 9. Wat is midden? | A (4) | 1 | Nog één voorbeeld op het bord: laag = 5, hoog = 8 |
-| 3 | 10 | Op midden staat 20, je zoekt 35. Wat verandert? | B (laag = midden + 1) | 1 | Terug naar slide 8, klik 2 en 3 opnieuw |
+| 3 | 10 | Op midden staat 20 en je zoekt 35. Wat verandert? | B (laag = midden + 1) | 1 | Terug naar slide 8, klik 2 en 3 opnieuw |
 | 4 | 12 | laag, hoog en midden in ronde 3, daarna het aantal vergelijkingen | 4, 6, 5 en 3 | 1 | Opdracht 1b samen doen |
 | 5 | 14 | Lijst twee keer zo lang: hoeveel erbij? | A (1) | 3 | Terug naar slide 13: vergelijk 1000 en 1 miljoen |
 
@@ -158,7 +158,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 4a 
 2. Een lijst heeft 100 elementen. Hoeveel vergelijkingen hoogstens? (doel 3, antwoord: 7)
 3. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 2. Dat bepaalt de start van B1.4: bij veel foute antwoorden begin ik daar met één extra halveeropgave.
+Na de les sorteer ik de briefjes op vraag 2. Dat bepaalt de start van B1.4: bij veel foute antwoorden begin ik daar met één extra opgave over halveren.
 
 Slide 17 is de vooruitblik: binair zoeken is snel, maar iemand moet de lijst eerst sorteren. Wat kost dat?
 
@@ -181,6 +181,8 @@ Slide 17 is de vooruitblik: binair zoeken is snel, maar iemand moet de lijst eer
 
 ## Materiaal
 
+- Unplugged-alternatief: [Communiceren met knipperen](https://www.informaticaunplugged.nl/de-werkvormen/communiceren-met-knipperen/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-NC-SA 4.0, ongeveer 15 minuten). Gebruik: halveren als strategie ("Wie is het?"); goed als ophaalactiviteit of verdieping. Haal de PowerPoint en het werkblad van de site; ze staan bewust niet in deze map.
+- Unplugged-alternatief: [Zeeslag](https://www.informaticaunplugged.nl/de-werkvormen/zeeslag/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-NC-SA 4.0, ongeveer 20 minuten). Gebruik: ronde 1 en 2 (gokken, dan in het midden beginnen) als ontdekopening of als herhaling in de volgende les. Haal de PowerPoint en het werkblad van de site; ze staan bewust niet in deze map.
 - Deck: `slides.md` in deze map (`npm run les -- B1.3` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.

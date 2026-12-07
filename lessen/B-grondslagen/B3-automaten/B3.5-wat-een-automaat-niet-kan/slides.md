@@ -78,7 +78,7 @@ clicks: 3
 <Telmachine :k="2" :n="3" />
 
 <!--
-ONTDEKKEN (0:07 tot 0:09). Dit is de automaat die de meeste tweetallen tekenden: vijf toestanden, tot twee a's. Ik klik er het woord aaabbb door. Afspraak uit B3.4: geen pijl betekent vastzitten, en dat is afgewezen.
+ONTDEKKEN (0:07 tot 0:09). Dit is de automaat die de meeste tweetallen tekenden: vijf toestanden, tot twee a's. Ik laat het woord aaabbb erdoorheen lopen. Afspraak uit B3.4: geen pijl betekent vastzitten, en dat is afgewezen.
 De dubbele cirkel om q0 betekent dat deze automaat ook het lege woord accepteert (nul a's, nul b's); wie dat niet tekende, heeft het ook goed.
 Klik 1 en 2: twee a's gaan goed. Klik 3: de derde a heeft geen pijl. Hij zit vast, het woord is afgewezen, maar aaabbb hoort erbij.
 Vraag: "Wat moeten jullie veranderen?" Antwoord: één toestand erbij voor een derde a, en een toestand voor de derde b.
@@ -154,7 +154,7 @@ import { evenA } from './components/automaten'
 <!--
 UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: de toestand is het enige geheugen.
 Klik 1: "Ik lees aa. Elke a wisselt, twee keer wisselen brengt me terug in q0." Klik 2: "Ik lees bb. b doet niets, ik blijf in q0." Klik 3: "Twee verschillende woorden, dezelfde toestand. Vanaf nu behandelt de automaat ze precies hetzelfde."
-Dit is het hele idee van de les. Alles wat hierna komt is een gevolg: hetzelfde begin in de toestand, dus hetzelfde gedrag bij alles wat erna komt.
+Dit is het hele idee van de les. Alles wat hierna komt is een gevolg: dezelfde toestand, dus hetzelfde gedrag bij alles wat erna komt.
 Daarna CONTROLE 1 op de volgende slide.
 -->
 
@@ -162,7 +162,7 @@ Daarna CONTROLE 1 op de volgende slide.
 clicks: 1
 ---
 
-# Zelfde toestand na abb en bab. En na een a?
+# Dezelfde toestand na abb en bab. En na een a?
 
 <Keuze :opties="['Allebei hetzelfde: beide geaccepteerd of beide afgewezen', 'abba hoort erbij, baba niet', 'Dat hangt van de lengte af', 'Dat weet je niet zonder de tekening']" :goed="0" />
 
@@ -187,7 +187,7 @@ Klik 0: "Ik geef hem alleen de a's: eerst niets, dan a, aa, aaa. Vier voorvoegse
 Klik 1: "Het lege woord eindigt in het begin: q0." Klik 2: "Eén a: q1." Klik 3: "Twee a's: q2. Tot nu toe verschillend."
 Klik 4: "Drie a's. Hij heeft maar drie toestanden en we hebben vier voorvoegsels. Een van de toestanden is dubbel. Hier is dat q1: a en aaa eindigen allebei in q1." (Het kan elk paar zijn; dit is een voorbeeld.)
 Klik 5: "Nu zet ik b's erachter. ab hoort erbij: één a, één b. aaab hoort er niet bij: drie a's, één b. Maar a en aaa staan in dezelfde toestand. De automaat leest dezelfde b vanuit dezelfde toestand: hij kan niet ja zeggen voor ab en nee voor aaab. Dat kan niet kloppen."
-Zeg expliciet dat de toestanden bij een andere automaat anders liggen, het argument blijft. "Met k toestanden heb je k + 1 voorvoegsels; één te veel." De naam: het duivenhokprincipe. Doel 2 wordt in controle 2 en 4 gecontroleerd.
+Zeg er nadrukkelijk bij dat de toestanden bij een andere automaat anders kunnen liggen. Het argument blijft hetzelfde. "Met k toestanden heb je k + 1 voorvoegsels; één te veel." De naam: het duivenhokprincipe. Doel 2 wordt in controle 2 en 4 gecontroleerd.
 -->
 
 ---
@@ -201,7 +201,7 @@ clicks: 1
 <!--
 CONTROLE 2 (0:23 tot 0:25), doel 2. Wisbordjes. De voorvoegsels zijn het lege woord, a, aa, aaa, aaaa en aaaaa.
 Goed: B. Zes voorvoegsels, vijf toestanden: minstens twee delen er een. Meer weten we niet.
-Wie A kiest, telt de toestanden niet. Wie C kiest, kent het begin van de rij: alleen het lege woord eindigt zeker in q0, de rest kan overal komen. Wie D kiest, haalt er een idee uit de tekening van de les: de eindtoestand speelt in dit argument geen rol.
+Wie A kiest, telt de toestanden niet. Wie C kiest, kent het begin van de rij: alleen het lege woord eindigt zeker in q0, de rest kan overal komen. Wie D kiest, mengt er een idee uit de tekening van de les doorheen: de eindtoestand speelt in dit argument geen rol.
 Minder dan 80% goed: nog een keer klik 4 van slide 10, nu met tel hardop: "vier voorvoegsels, drie toestanden".
 -->
 
@@ -238,7 +238,7 @@ clicks: 2
 UITLEG stap 3 (0:25 tot 0:28). Eén nieuw idee: de grens tussen wat wel en niet kan. Eerst linkerkolom, vraag per regel: "hoeveel toestanden?" Even of oneven: twee. Tot 100 tellen: ongeveer honderd, veel maar eindig. De laatste twee symbolen: hoogstens zeven (nog niets gelezen, a, b, aa, ab, ba, bb).
 Klik 1: rechterkolom. "Evenveel a's als b's: de a's kunnen groeien tot elk getal, dus elke grens is te klein." Haakjes: hoe diep je zit, kan elk getal zijn. Spiegelbeeld: de eerste helft moet je onthouden, en die kan elk getal lang zijn.
 Klik 2: de regel. "Honderd is een grens, dus kan het. Een getal zonder grens kan niet." Dat is dezelfde reden als net: een eindig aantal toestanden is een eindig geheugen.
-Let op de misvatting: "honderd is te groot voor een automaat" klopt niet. 1001 toestanden mag. Alleen oneindig niet.
+Let op de misvatting: "honderd is te groot voor een automaat" klopt niet. 1001 toestanden kan wel. Alleen oneindig veel niet.
 -->
 
 ---

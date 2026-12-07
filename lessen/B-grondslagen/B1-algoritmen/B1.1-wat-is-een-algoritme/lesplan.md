@@ -31,7 +31,7 @@ S.2 belooft dat het woord **algoritme** pas in deze les komt, met een echte defi
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
 | 0:00 | Voorkennis activeren | 2 | Vraag over de robot van S.2, wisbordjes | Schrijft een letter, steekt op |
-| 0:03 | Ontdekken | 3, 4, 5 | Wisselgeld: laat 85 cent teruggeven, laat het opschrijven, is daarna de kassa voor 140 cent | Rekent, schrijft in tweetallen een stappenplan, ziet het misgaan |
+| 0:03 | Ontdekken | 3, 4, 5 | Wisselgeld: laat 85 cent teruggeven, laat het stappenplan opschrijven en speelt daarna de kassa voor 140 cent | Rekent, schrijft in tweetallen een stappenplan, ziet het misgaan |
 | 0:13 | Leerdoelen | 6 | Benoemt de drie doelen en het waarom | Luistert |
 | 0:14 | Uitleg stap 1, controle 1 | 7, 8 | De drie eisen, daarna de shampoofles | Schrijft een letter, steekt op |
 | 0:18 | Uitleg stap 2 en voordoen | 9 | Voert het wisselgeld-algoritme uit voor 140 cent, hardop | Kijkt, zegt mee vanaf klik 4 |
@@ -77,7 +77,7 @@ Bewust niet in deze les: of een algoritme het beste antwoord geeft (correctheid,
 3. Ik ben de kassa (4 minuten). "Er komt een nieuwe klant. Die krijgt 140 cent terug." Ik neem het papier van een tweetal en voer het letterlijk uit op het bord, net zo dom als de robot uit S.2. Wat ik verwacht, en wat ik dan doe:
    - "Geef 50, dan 20, dan 10, dan 5": ik geef 85 cent. "Maar de klant krijgt 140." Dit plan werkt alleen voor 85.
    - "Pak de grootste munt": ik pak 2 euro. "Nu krijgt de klant te veel." Er mist "die past".
-   - "Pak steeds de grootste munt die past" zonder einde: ik geef 100, 20, 20, en daarna? "Er staat niet wanneer ik ophoud. Ik blijf staan bij de la." Of: ik pak nog steeds munten van 0 cent.
+   - "Pak steeds de grootste munt die past" zonder einde: ik geef 100, 20, 20, en daarna? "Er staat nergens wanneer ik moet ophouden. Ik blijf bij de la staan." Of: ik pak nog steeds munten van 0 cent.
    - Een plan dat werkt (grootste munt die past, tot er niets meer over is): ik voer het uit en geef 100, 20, 20. "Werkt. Zou het voor 35 cent ook werken?" Ja: 20, 10, 5.
    Daarna, als er tijd is, een tweede plan van een ander tweetal.
 4. Slide 5 (2 minuten). Eerst de wisbordjes: "Wat moet een goed stappenplan kunnen, behalve precies zijn? Schrijf het in een paar woorden." Ik verzamel op het bord en haal er twee dingen uit, in hun woorden: het moet werken **voor elk bedrag**, en het moet **ophouden**. Dan pas de zin van slide 5.
@@ -143,10 +143,10 @@ Direct daarna moment 4 (slide 12): Sams plan. Iedereen schrijft een letter en ee
 
 Wat de foute antwoorden betekenen:
 
-- Moment 1, antwoord A (één keer wassen): de leerling leest "herhalen" als "doe het nog één keer" en vult zelf een einde in. Precies wat de robot niet doet. Antwoord B: idem, met één herhaling. Antwoord D: de leerling zoekt een andere fout ("wat is inwrijven?"). Zeg: dat is waar, maar het grote probleem is dat er nergens staat wanneer je stopt.
+- Moment 1, antwoord A (één keer wassen): de leerling leest "herhalen" als "doe het nog één keer" en vult zelf een einde in. Precies wat de robot niet doet. Antwoord B: idem, met één herhaling. Antwoord D: de leerling zoekt een andere fout ("wat is inwrijven?"). Zeg: dat klopt, maar het grote probleem is dat er nergens staat wanneer je stopt.
 - Moment 2, antwoord B (50, 10, 10, 5): de leerling slaat 20 over; hij pakt na 50 meteen de volgende munt in plaats van de grootste die past. Antwoord C (20, 20, 20, 10, 5): de leerling begint niet bij de grootste munt. Antwoord D (50, 25): de leerling verzint een munt die niet in de la ligt.
 - Moment 3, 100, 50, 20, 10: de leerling probeert 20 maar één keer (de fout van klik 7). Uitvoer met 200: de leerling vergelijkt niet of de munt past.
-- Moment 4, antwoord A: de leerling vindt het plan vaag; het is juist heel precies, alleen voor één bedrag. Antwoord C: het plan stopt wel, na vier munten. Antwoord D: de leerling test alleen met 85. Elk bedrag dat niet 85 is, is goed bij het tweede deel; met 85 erbij weet de leerling het verschil tussen een gewoon geval en een geval dat het plan breekt nog niet.
+- Moment 4, antwoord A: de leerling vindt het plan vaag; het is juist heel precies, alleen voor één bedrag. Antwoord C: het plan stopt wel, na vier munten. Antwoord D: de leerling test alleen met 85. Elk bedrag behalve 85 is goed bij het tweede deel. Wie 85 invult, ziet het verschil tussen een gewoon geval en een geval dat het plan breekt nog niet.
 - Moment 5, antwoord A (regel 4): dat is stap 1, de grootste munt nemen (`i = 0`). Antwoord B (regel 6): dat is de vraag of de munt past. Antwoord C (regel 8): dat is het aftrekken.
 
 ## Zelfstandig werken
@@ -167,7 +167,7 @@ Wat de leerling in tien minuten doet. Havo: opdracht 2 (4 minuten), 3a en 3b (3 
 
 Huiswerk havo: opdracht 4d en wat van de eigen route niet af is, ongeveer 15 minuten. Huiswerk vwo: opdracht 4d en 5, ongeveer 25 minuten.
 
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel verwacht bij opdracht 2: een plan "niet precies" noemen omdat het in gewone taal staat. Mijn vraag: "Kun je deze stap op twee manieren uitvoeren?"
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Bij opdracht 2 zie ik vaak dat leerlingen een plan "niet precies" noemen omdat het in gewone taal staat. Mijn vraag: "Kun je deze stap op twee manieren uitvoeren?"
 
 ## Afsluiting (exit-ticket)
 
@@ -177,7 +177,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel 
 2. Voer het wisselgeld-algoritme uit voor 160 cent. Welke munten geeft het? (doel 2, antwoord: 100, 50, 10)
 3. Wat snap je nog niet helemaal?
 
-Doel 3 heb ik bij moment 5 bij iedereen gezien; het komt terug in werkblad opdracht 4.
+Doel 3 heb ik bij moment 5 bij iedereen gecontroleerd; het komt terug in werkblad opdracht 4.
 
 Na de les sorteer ik de briefjes op vraag 1. De ophaalvraag van B1.2 gaat weer over de eisen, met een stappenplan dat misgaat als het gezochte er niet is (het werkt niet voor elke invoer). Bij veel fouten op vraag 1 neem ik daar de tijd voor de vervolgvraag.
 

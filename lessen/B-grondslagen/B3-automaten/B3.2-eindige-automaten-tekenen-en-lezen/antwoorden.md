@@ -1,10 +1,10 @@
 # Antwoorden B3.2: Eindige automaten tekenen en lezen
 
-Alle rijen en tellingen zijn nagerekend met een kort Python-script dat de tabellen als dictionary gebruikt.
+Alle rijen en tellingen zijn nagerekend met een kort Python-script waarin de tabellen een dictionary zijn.
 
 ## Slide 2
 
-Hek begint dicht: duw, munt, munt, duw geeft dicht, open, open, dicht. Antwoord: dicht (A).
+Het hek begint dicht: duw, munt, munt, duw geeft dicht, open, open, dicht. Antwoord: dicht (A).
 
 ## Opdracht 1
 
@@ -18,11 +18,11 @@ Hek begint dicht: duw, munt, munt, duw geeft dicht, open, open, dicht. Antwoord:
 
 ![De lamp](figuren/lamp.svg)
 
-**b.** 3 keer 2 is 6 overgangen. In de tekening: 1 + 1 + 1 + 1 + 2 = 6 labels. Wie twee aparte pijlen bij fel tekent, telt ook 6.
+**b.** 3 keer 2 is 6 overgangen. In de tekening: 1 + 1 + 1 + 1 + 2 = 6 labels. Wie bij fel twee aparte pijlen tekent, komt ook op 6.
 
 **c.** Kort, kort, lang, kort: zacht, fel, uit, zacht. Antwoord: **zacht**.
 
-Veelgemaakte fouten: de beginpijl vergeten; bij een lus de pijl niet terug laten keren in dezelfde cirkel; bij fel maar één van de twee symbolen tekenen (dan is de tekening niet compleet).
+Veelgemaakte fouten: de beginpijl vergeten; bij een lus de pijl niet in dezelfde cirkel laten terugkeren; bij fel maar één van de twee symbolen tekenen (dan is de tekening niet compleet).
 
 ## Opdracht 2
 
@@ -44,7 +44,7 @@ Veelgemaakte fouten: de beginpijl vergeten; bij een lus de pijl niet terug laten
 
 **a.** Tekening A: gezond heeft raak en genees; gewond heeft raak en genees; dood heeft alleen raak. Er ontbreekt een pijl voor **genees** bij dood (een lus bij dood met genees).
 
-**b.** Tekening B: gezond heeft twee pijlen voor raak (een naar gewond en een naar dood) en één voor genees. Het diagram is niet eenduidig: bij raak in gezond weet je niet naar welke toestand. De pijl van gezond naar dood met raak moet weg.
+**b.** Tekening B: gezond heeft twee pijlen voor raak (een naar gewond en een naar dood) en één voor genees. De tekening is niet eenduidig: bij raak in gezond weet je niet naar welke toestand je gaat. De pijl van gezond naar dood met raak moet weg.
 
 **c.** 3 keer 2 is 6 overgangen. In A zie je er 5 (gezond 2, gewond 2, dood 1). In B zie je er 7 (gezond 3, gewond 2, dood 2).
 
@@ -71,7 +71,7 @@ Andere indelingen zijn goed zolang de overgangen kloppen: de tekening heeft een 
 
 **e.** Twee munten: 10 en 10 geeft 20 (niet klaar). 10 en 20 geeft 10, klaar. 20 en 10 geeft 20, klaar. 20 en 20 geeft 20, klaar. Antwoord: **10 20, 20 10 en 20 20**; alleen 10 10 niet.
 
-Veelgemaakte fout: 20 en 20 als "te veel" zien. Hier blijft de automaat gewoon klaar, wisselgeld is niet gemodelleerd.
+Veelgemaakte fout: 20 en 20 als "te veel" zien. Hier blijft de automaat gewoon klaar; wisselgeld zit niet in het model.
 
 ## Opdracht 5
 
@@ -79,11 +79,11 @@ Veelgemaakte fout: 20 en 20 als "te veel" zien. Hier blijft de automaat gewoon k
 
 **b.** Twee: een voor a en een voor c.
 
-**c.** Voorbeeld: dan weet je altijd wat het apparaat doet, ook bij een invoer die je niet bedoeld had; er is geen situatie waarin het niet weet wat het moet doen of tussen twee dingen moet kiezen.
+**c.** Voorbeeld: dan weet je altijd wat het apparaat doet, ook bij een invoer die je niet bedoeld had. Het komt nooit in een situatie waarin het niet weet wat het moet doen of tussen twee dingen moet kiezen.
 
 ## Opdracht 6
 
-Eigen antwoord. Controleer: een beginpijl, per cirkel per symbool precies één overgang, en de gevolgde rij leidt bij beide lezers tot dezelfde toestand.
+Eigen antwoord. Controleer: een beginpijl, per cirkel per symbool precies één overgang, en de gevolgde rij brengt beide lezers in dezelfde toestand.
 
 ## Exit-ticket
 

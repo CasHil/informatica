@@ -75,7 +75,7 @@ Uitvoer: **3**.
 | 4. Past hij niet? Neem de volgende munt. | 9 en 10 |
 | de uitvoer | 11 |
 
-Regel 3 (`terug = []`) hoort bij geen stap: dat is het lege bakje waarin de uitvoer komt. Wie hem bij stap 1 of bij de uitvoer zet, rekenen we goed.
+Regel 3 (`terug = []`) hoort bij geen stap: dat is het lege bakje waarin de uitvoer komt. Zet een leerling hem bij stap 1 of bij de uitvoer, dan rekenen we dat goed.
 
 **b.**
 
@@ -127,7 +127,7 @@ Eigen antwoorden. Voorbeelden:
 
 **b.** De volgende video (of een rij video's).
 
-**c.** De invoer is enorm en verandert steeds, je ziet de stappen niet en je weet niet wat "de goede uitvoer" is volgens de makers. Je kunt het dus niet sporen of testen zoals in deze les.
+**c.** De invoer is enorm en verandert steeds. Je ziet de stappen niet en je weet niet wat "de goede uitvoer" is volgens de makers. Je kunt het dus niet sporen of testen zoals in deze les.
 
 ## Exit-ticket
 

@@ -31,7 +31,7 @@ Schrijf de letter op je wisbordje.
 VOORKENNIS (0:00 tot 0:03). Ophalen uit B1.3. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken.
 Goed is A: halveren 15, 7, 3, 1 geeft vier keer kijken, ⌊log₂ 15⌋ + 1 = 4.
 Wie B kiest, geeft de index van het midden of het aantal getallen in de helft. Wie C kiest, rondt 15 gedeeld door 2 naar boven af. Wie D kiest, denkt aan lineair zoeken.
-Brug: "Vier. Onthoud dat getal, het komt zo terug in een plaatje." De vorige les eindigde met: wat als elke knoop twee volgende heeft? Daar komen we vandaag.
+Brug: "Vier. Onthoud dat getal; het komt zo terug in een plaatje." De vorige les eindigde met: wat als elke knoop twee volgende heeft? Daar komen we vandaag.
 -->
 
 ---
@@ -78,8 +78,8 @@ Elk getal heeft precies één route van boven naar beneden.
 
 <!--
 ONTDEKKEN (0:09 tot 0:10). De ontdekking in één zin, door een leerling in eigen woorden. Nu krijgt het plaatje zijn naam: een boom.
-Een boom staat in de informatica op zijn kop: de wortel bovenaan. Net zoals een keten (B2.1) bestaat een boom uit knopen. Het verschil: een knoop heeft hier twee wijzers, links en rechts. Dat is het antwoord op de vraag van vorige les.
-Zeg erbij: "In een boom kun je nooit een rondje lopen: er zijn geen kringen. Daarom is er naar elk getal maar één route." Dat heeft B2.4 nodig.
+Een boom staat in de informatica op zijn kop: de wortel bovenaan. Net als een keten (B2.1) bestaat een boom uit knopen. Het verschil: een knoop heeft hier twee wijzers, links en rechts. Dat is het antwoord op de vraag van vorige les.
+Zeg erbij: "In een boom kun je nooit een rondje lopen: er zijn geen kringen. Daarom is er naar elk getal maar één route." Dat komt in B2.4 van pas.
 -->
 
 ---
@@ -118,7 +118,7 @@ UITLEG stap 1 (0:11 tot 0:13). Eén nieuw idee: de woorden bij een boom. Knoop k
 Klik 1: wortel. Klik 2: kinderen van 14 zijn 7 en 23. Zeg erbij: elke knoop heeft hoogstens twee kinderen, een linker en een rechter. Een lijn tussen een knoop en zijn kind heet een kant (soms tak).
 Klik 3: bladeren zijn de knopen zonder kinderen: 3, 11, 19 en 28. De kinderen van 7 zijn 3 en 11.
 Vraag: "Welke zijn de kinderen van 23?" 19 en 28. "Is 7 een blad?" Nee.
-Bewust nog niet: de woorden diepte of hoogte (ik zeg niveau), bomen met meer dan twee kinderen, het woord ouder. Mappen op je computer vormen ook een boom, maar met meer dan twee kinderen: dat noem ik hooguit in een zin.
+Bewust nog niet: de woorden diepte of hoogte (ik zeg niveau), bomen met meer dan twee kinderen, het woord ouder. Mappen op je computer vormen ook een boom, maar dan met meer dan twee kinderen per knoop: dat noem ik hooguit in een zin.
 -->
 
 ---
@@ -151,7 +151,7 @@ UITLEG stap 2 en VOORDOEN, hardop denken (0:14 tot 0:17). Eén nieuw idee: de re
 Klik 1, zoek 19: "Ik begin bij de wortel. 19 is groter dan 14, dus rechts. 23. 19 is kleiner dan 23, dus links. 19: gevonden. Drie knopen bekeken."
 Klik 2, zoek 20: "14: rechts. 23: links. 19: 20 is groter dan 19, dus rechts. Daar is niets. 20 zit er niet in. Ook drie knopen bekeken."
 Zeg: "In een zoekboom staat links van elke knoop alles wat kleiner is en rechts alles wat groter is. Daarom werkt dit." Dat is dezelfde reden als bij binair zoeken (B1.3): na elke stap valt een helft af.
-Voor klik 1: de klas zegt "links" of "rechts" op elke stap voor ik klik.
+Voor klik 1: de klas zegt "links" of "rechts" op elke stap, voordat ik klik.
 -->
 
 ---
@@ -198,7 +198,7 @@ Klik 2 (regel 3 en 4): "Ik begin bij de wortel. Zolang er een knoop is, ga ik do
 Klik 3 (regel 5 en 6): "Is dit het getal? Dan klaar: True."
 Klik 4 (regel 7 tot 10): "Te klein? Dan naar links. Anders naar rechts."
 Klik 5 (regel 11): "Als de lus stopt, was er geen knoop meer: het getal zit er niet in. False."
-Mondelinge vraag: "Wat doet zoek(boom, 20) bij de boom van slide 9?" Eerst 14 (rechts), dan 23 (links), dan 19 (rechts), dan None: False. Dat is een mondelinge vraag, geen controlemoment.
+Mondelinge vraag: "Wat doet zoek(boom, 20) bij de boom van slide 9?" Eerst 14 (rechts), dan 23 (links), dan 19 (rechts), dan None: False. Dit is geen controlemoment.
 Bewust nog niet: invoegen in code (vwo, werkblad opdracht 6c), recursie (vwo-extra, opdracht 7).
 -->
 
@@ -206,7 +206,7 @@ Bewust nog niet: invoegen in code (vwo, werkblad opdracht 6c), recursie (vwo-ext
 clicks: 7
 ---
 
-# Invoegen is zoeken tot er een leeg plekje is
+# Invoegen is zoeken tot je een leeg plekje vindt
 
 <ZoekBoom modus="invoegen" :waarden="[14, 7, 23, 3, 11, 19, 28]" />
 
@@ -232,7 +232,7 @@ clicks: 1
 <!--
 CONTROLE 3 (0:25 tot 0:26), doel 2. Wisbordjes, tegelijk omhoog.
 Goed is C: 15 is groter dan 14, dus rechts naar 23. 15 is kleiner dan 23, dus links naar 19. 15 is kleiner dan 19, dus links. Daar is niets: links van 19.
-Wie A of B kiest, gaat de linkerkant in: 15 is groter dan 14. Wie D kiest, vergeet bij 19 te vergelijken.
+Wie A of B kiest, gaat naar links: 15 is groter dan 14. Wie D kiest, vergeet bij 19 te vergelijken.
 Minder dan 80% goed: slide 12 opnieuw, klik 5 en 6, en laat de klas de route voor 15 zeggen.
 -->
 
@@ -249,7 +249,7 @@ UITLEG stap 4 (0:26 tot 0:29). Eén nieuw idee: de volgorde van invoegen bepaalt
 Klik 1: 3 wortel. Klik 2: 7 is groter, dus rechts van 3. Klik 3: 11 gaat rechts van 7. Het wordt een rij: elke knoop heeft alleen een rechterkind.
 Klik 7: zeven knopen onder elkaar, samen 28 stappen tegen 17 net.
 Klik 8: zoek 28: alle zeven knopen bekeken. Dit is geen boom meer die iets uitspaart: dit is een keten (B2.1). Zeg: "Een boom die zo scheef is, heeft geen voordeel meer."
-Wat de klas moet zeggen: de boom in balans heeft drie niveaus, de scheve zeven.
+De klas moet zeggen: de boom in balans heeft drie niveaus, de scheve boom zeven.
 -->
 
 ---
@@ -273,7 +273,7 @@ Minder dan 80% goed: slide 14 opnieuw tot en met klik 4, en laat een leerling de
 clicks: 6
 ---
 
-# Ergste geval bij 1023 getallen: hoeveel stappen?
+# Het ergste geval bij 1023 getallen: hoeveel stappen?
 
 <KostenTabel :breed="190" :kolommen="['Lijst', 'Boom in balans', 'Boom scheef']" :rijen="[
   { taak: 'zoeken', waarden: ['10', '10', '1023'] },
@@ -284,7 +284,7 @@ clicks: 6
 UITLEG stap 4, vervolg (0:30 tot 0:32). De vergelijking van eindterm B2. De lijst is gesorteerd en je zoekt er binair in. 1023 is bijna 1024, een macht van twee: een boom in balans met 1023 knopen heeft precies tien niveaus.
 Per rij van de tabel schrijft de klas drie getallen op het wisbordje (lijst, boom in balans, scheve boom). Dan klik ik de drie cellen open. Twee rondes dus, niet zes.
 Zoeken in de lijst: tien vergelijkingen (B1.3). Zoeken in een boom in balans: tien knopen. Zoeken in een scheve boom: 1023, zoals in een keten.
-Invoegen in de lijst: eerst de plek zoeken met binair zoeken (10), dan 1023 opschuiven en één neerzetten (B2.1): 1034. Wie 1024 schrijft, heeft het opschuiven goed en vergeet het zoeken: benoem het, het beeld blijft hetzelfde. Invoegen in een boom in balans: tien knopen bekijken en één maken, 11. Invoegen in een scheve boom: 1023 bekijken en één maken, 1024.
+Invoegen in de lijst: eerst de plek zoeken met binair zoeken (10), dan 1023 opschuiven en één neerzetten (B2.1): 1034. Wie 1024 schrijft, heeft het opschuiven goed en vergeet het zoeken: benoem dat; het beeld blijft hetzelfde. Invoegen in een boom in balans: tien knopen bekijken en één maken, 11. Invoegen in een scheve boom: 1023 bekijken en één maken, 1024.
 Slotzin: "De boom in balans is de enige die allebei snel kan. Daarom is hij slim. Maar alleen als de boom in balans blijft."
 -->
 
@@ -326,8 +326,8 @@ Minder dan 80% goed: 1c samen op het bord, route zeggen bij elke knoop.
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:46). Alleen starten als controle 3, 4 en 5 goed gingen. Anders eerst opdracht 1c klassikaal.
-Begroting: havo opdracht 2 duurt 3 minuten, 3 duurt 3, 4 duurt 3. Vwo: 3 duurt 2 minuten, 4 duurt 3, 6c duurt 4.
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 3, 4 en 5 goed gingen. Anders eerst opdracht 1c klassikaal.
+Tijdsindeling: havo opdracht 2 duurt 3 minuten, opdracht 3 duurt 3 en opdracht 4 duurt 3. Vwo: opdracht 3 duurt 2 minuten, opdracht 4 duurt 3 en opdracht 6c duurt 4.
 Ik loop eerst langs de leerlingen die bij controle 2 of 3 twijfelden. Vwo maakt 6c op papier af; testen is huiswerk. Opdracht 5, 6a en 6b zijn huiswerk, opdracht 7 is extra voor vwo (thuis, computer).
 -->
 

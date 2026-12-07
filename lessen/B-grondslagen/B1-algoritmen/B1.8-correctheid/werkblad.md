@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-Een **tegenvoorbeeld** is één invoer waarbij een programma het verkeerde doet. Eén tegenvoorbeeld bewijst dat het fout is. Geslaagde tests bewijzen niet dat het goed is.
+Een **tegenvoorbeeld** is één invoer waarbij een programma een verkeerde uitvoer geeft. Eén tegenvoorbeeld bewijst dat het fout is. Geslaagde tests bewijzen niet dat het goed is.
 
 De zes soorten **randlijsten**: leeg, één getal, al gesorteerd, omgekeerd, dubbele getallen, allemaal gelijk.
 
@@ -10,7 +10,7 @@ De **zin** bij selection sort (een invariant): *na ronde k staan de k kleinste g
 
 ## Opdracht 1: samen een testtabel maken
 
-De eis voor `is_gesorteerd(lijst)`: de functie geeft `True` als geen getal kleiner is dan het getal ervoor, anders `False`. Kies zelf een lijst bij elke soort en vul verwacht in uit de eis, vóór je code leest. Rij 1 doen we samen.
+De eis voor `is_gesorteerd(lijst)`: de functie geeft `True` als geen getal kleiner is dan het getal ervoor, anders `False`. Kies zelf een lijst bij elke soort en vul de kolom "verwacht" in met behulp van de eis, voordat je de code leest. Rij 1 doen we samen.
 
 | | soort | invoer | verwacht | vangt versie |
 | --- | --- | --- | --- | --- |
@@ -21,7 +21,7 @@ De eis voor `is_gesorteerd(lijst)`: de functie geeft `True` als geen getal klein
 | 5 | met dubbele getallen, op volgorde | | | |
 | 6 | alleen het laatste paar staat verkeerd | | | |
 
-Op het bord zie je drie foute versies, A, C en D. Schrijf in de laatste kolom bij elke rij op welke versie die rij vangt (of laat leeg).
+Op het bord zie je drie foute versies, A, C en D. Schrijf in de laatste kolom bij elke rij welke versie die rij vangt (of laat de kolom leeg).
 
 **a.** Welke rij vangt versie A? Wat doet A fout?
 
@@ -33,7 +33,7 @@ Op het bord zie je drie foute versies, A, C en D. Schrijf in de laatste kolom bi
 
 ## Opdracht 2: tegenvoorbeelden zoeken
 
-Bij elke functie hoort een eis. Zoek een lijst waarbij de functie het verkeerde doet. Schrijf op wat je verwacht en wat de functie geeft. Lukt het niet? Schrijf "geen gevonden".
+Bij elke functie hoort een eis. Zoek een lijst waarbij de functie een verkeerde uitkomst geeft. Schrijf op wat je verwacht en wat de functie geeft. Lukt het niet? Schrijf "geen gevonden".
 
 **a.** (havo) Eis: geef het kleinste getal van een lijst met minstens één getal.
 
@@ -68,11 +68,11 @@ def aantal_groter(lijst, grens):
     return aantal
 ```
 
-Probeer minstens vier van de zes randlijsten. Heb je geen tegenvoorbeeld gevonden: weet je dan zeker dat de functie klopt? Wat kun je nog doen?
+Probeer minstens vier van de zes randlijsten. Heb je geen tegenvoorbeeld gevonden, weet je dan zeker dat de functie klopt? Wat kun je nog doen?
 
 ## Opdracht 3: de zin bij selection sort
 
-**a.** Voer selection sort uit op `8 5 2 6 9 3`. Schrijf na elke ronde de hele rij op en de getallen die vooraan staan vast. Controleer of dat de k kleinste getallen zijn, op volgorde.
+**a.** Voer selection sort uit op `8 5 2 6 9 3`. Schrijf na elke ronde de hele rij op en ook de getallen die vooraan vaststaan. Controleer of dat de k kleinste getallen zijn, op volgorde.
 
 | na ronde | de hele rij | vooraan (k getallen) | de k kleinste, op volgorde? |
 | --- | --- | --- | --- |
@@ -110,7 +110,7 @@ Hier is `plek_van_kleinste(lijst, start)` de functie uit B1.4: de plek van de kl
 
 ## Opdracht 5: een ander algoritme, een andere zin (vwo)
 
-Insertion sort (B1.5): in ronde k haal je het getal op plek k en schuif je het naar links tot het goed ligt in het deel vóór dat getal.
+Insertion sort (B1.5): in ronde k haal je het getal op plek k en schuif je het naar links tot het op de goede plek ligt in het deel vóór dat getal.
 
 **a.** Voer insertion sort uit op `7 2 9 4 1` en schrijf de rij na elke ronde op (ronde 1 gebruikt het getal op plek 1, ronde 4 het getal op plek 4).
 
@@ -118,17 +118,17 @@ Insertion sort (B1.5): in ronde k haal je het getal op plek k en schuif je het n
 
 **c.** (huiswerk) Leg uit waarom jouw zin waar blijft na elke ronde en wat hij zegt na de laatste ronde.
 
-**d.** (extra) Het wisselgeld-algoritme uit B1.1 kiest steeds de grootste munt die past. Met munten van 4, 3 en 1 cent: geef het kleinste bedrag onder de 10 cent waarvoor het niet het kleinste aantal munten geeft. In het bestand `munten.py` staat een functie `minimaal` die het echte kleinste aantal berekent (je hoeft niet te snappen hoe). Test met die functie of het algoritme voor alle bedragen tot en met 1000 cent klopt met de euromunten 200, 100, 50, 20, 10, 5, 2, 1. Is dat een bewijs?
+**d.** (extra) Het wisselgeld-algoritme uit B1.1 kiest steeds de grootste munt die past. Met munten van 4, 3 en 1 cent: geef het kleinste bedrag onder de 10 cent waarvoor het niet het kleinste aantal munten geeft. In het bestand `munten.py` staat een functie `minimaal` die het echte kleinste aantal berekent (je hoeft niet te snappen hoe). Test met die functie of het algoritme voor alle bedragen tot en met 1000 cent klopt, met de euromunten 200, 100, 50, 20, 10, 5, 2 en 1. Is dat een bewijs?
 
 ## Opdracht 6: klopt het én stopt het? (vwo, huiswerk)
 
-Uit B1.3 weet je: bij binair zoeken blijft altijd waar *als het doel in de lijst zit, staat het van `laag` tot en met `hoog`*.
+Uit B1.3 weet je dat bij binair zoeken altijd waar blijft: *als het doel in de lijst zit, staat het van `laag` tot en met `hoog`*.
 
 **a.** Een klasgenoot schreef `laag = midden` in plaats van `laag = midden + 1`. Blijft de zin dan waar? Stopt het programma altijd? Gebruik je spoortabel van B1.3 opdracht 4b.
 
 **b.** Bij de goede versie wordt het aantal plekken tussen `laag` en `hoog` (hoog − laag + 1) bij elke ronde kleiner. Leg uit waarom. Waarom geldt dat niet voor de foute versie?
 
-**c.** Een algoritme klopt als twee dingen waar zijn. Welke twee? Welke was er bij de foute versie niet?
+**c.** Een algoritme klopt als twee dingen waar zijn. Welke twee? Welke van de twee gold niet voor de foute versie?
 
 ## Opdracht 7: Python (huiswerk)
 

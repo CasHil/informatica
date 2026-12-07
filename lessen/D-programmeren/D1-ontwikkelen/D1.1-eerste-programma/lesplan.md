@@ -198,6 +198,7 @@ Doel 2 (zelf schrijven en uitvoeren) heb ik in de les al bij iedereen gezien, bi
 
 ## Materiaal
 
+- Unplugged-alternatief: [Papier programmeren](https://www.informaticaunplugged.nl/de-werkvormen/papier-programmeren/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-NC-SA 4.0, ongeveer 15 minuten). Gebruik: figuren op een 5×5-rooster programmeren en ruilen: precieze instructies. Haal de PowerPoint en het werkblad van de site; ze staan bewust niet in deze map.
 - Deck: `slides.md` in deze map (`npm run les -- D1.1` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
