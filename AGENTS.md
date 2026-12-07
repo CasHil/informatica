@@ -64,7 +64,7 @@ In frontmatter the theme path is relative to the lesson folder (`../../../../../
 
 `site.json` holds Casper's choices (7 December 2026): no answer keys (`antwoorden: false`), licence CC BY-NC-SA 4.0, `nakijken: markeer` (each `nakijken:` note shows as "nog niet gecontroleerd" until the fact check has removed them). Decks on the site always use the free Nunito instead of the theme's Museo Sans Rounded: Casper may not share Museo, so the build fails if a Museo file or font name ends up in `dist/site/`.
 
-`npm run publiceer` deploys to production, only from a clean main that matches origin/main. `--voorbeeld` deploys a preview instead, `--droog` only builds. It needs `npx wrangler login` once on the machine, and Chromium for Playwright (`npx playwright install chromium`, already there if `kiek.mjs` works). Builds run locally, never in GitHub Actions or a Cloudflare build: the repo is private and the free minutes are spent. Going live and DNS changes need Casper's go.
+The Cloudflare Pages project is `informatica` (https://informatica-3jf.pages.dev), live since 7 December 2026. `npm run publiceer` deploys to production, only from a clean main that matches origin/main. `--voorbeeld` deploys a preview instead, `--droog` only builds. It needs `npx wrangler login` once on the machine, and Chromium for Playwright (`npx playwright install chromium`, already there if `kiek.mjs` works). Builds run locally, never in GitHub Actions or a Cloudflare build: the repo is private and the free minutes are spent. Going live and DNS changes need Casper's go.
 
 ## Building a lesson
 

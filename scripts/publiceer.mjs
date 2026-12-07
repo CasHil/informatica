@@ -49,9 +49,10 @@ if (droog) process.exit(0)
 const project = config.cloudflare.project
 const lijst = draai('npx', ['--yes', 'wrangler@4', 'pages', 'project', 'list'])
 if (lijst.status !== 0) stop(`wrangler werkt niet (eerst: npx wrangler login):\n${lijst.stderr}`)
-if (!new RegExp(`(^|[\s│|])${project}([\s│|]|$)`, 'm').test(lijst.stdout)) {
+if (!lijst.stdout.split(/\r?\n/).some((regel) => regel.split(/[\s│|]+/).includes(project))) {
   console.log(`Pages-project ${project} bestaat nog niet; aanmaken`)
-  const maak = draai('npx', ['--yes', 'wrangler@4', 'pages', 'project', 'create', project, '--production-branch', 'main'], { stdio: 'inherit' })
+  // --force: newer wrangler versions otherwise offer to make a Workers project instead.
+  const maak = draai('npx', ['--yes', 'wrangler@4', 'pages', 'project', 'create', project, '--production-branch', 'main', '--force'], { stdio: 'inherit' })
   if (maak.status !== 0) stop('project aanmaken mislukt')
 }
 const sha = git('rev-parse', 'HEAD')
