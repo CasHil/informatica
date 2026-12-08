@@ -20,13 +20,13 @@ Nieuwe woorden: **gewoonte** (gedrag dat je herhaalt zonder erbij na te denken),
 
 Aan het eind van deze les kan de leerling:
 
-1. de vier delen van een haak (prikkel, actie, beloning, investering) aanwijzen in een voorbeeld;
-2. uitleggen waarom een variabele beloning moeilijker los te laten kan zijn dan een vaste, met het woord onzekerheid;
-3. een haak met vier delen bedenken voor een gewoonte die de gebruiker zelf wil en opschrijven als verwacht effect met de soorten erbij.
+1. de vier delen van een haak (prikkel, actie, beloning, investering) in een voorbeeld **aanwijzen** (toepassen). Je laat het zien door bij elke zin van een verzonnen app te zeggen welk deel het is, en in het exit-ticket een eigen voorbeeld bij elk deel te geven;
+2. **uitleggen** waarom een variabele beloning moeilijker los te laten kan zijn dan een vaste, met het woord onzekerheid (begrijpen). Je laat het zien door dat in twee zinnen op te schrijven;
+3. een haak met vier delen voor een gewoonte die de gebruiker zelf wil **ontwerpen** en opschrijven als verwacht effect met de soorten erbij (creëren). Je laat het zien door de vier delen en het verwacht effect op te schrijven.
 
 Waarom dit ertoe doet: veel apps zijn gebouwd om gewoontes te maken. Wie het patroon ziet, snapt waarom hij terugkomt, en kan het ook voor een goed doel gebruiken: water drinken, oefenen, bewegen.
 
-De doelen komen op slide 6, na het ontdekken: de leerlingen hebben dan zelf gevonden dat onzekerheid vasthoudt.
+De doelen komen op slide 6, na het ontdekken: de leerlingen hebben dan zelf gevonden dat onzekerheid vasthoudt. De slide toont per doel het werkwoord en het criterium. Doel 1 wordt gecontroleerd bij moment 2 en in vraag 1 van het exit-ticket (en in werkblad opdracht 2), doel 2 bij moment 3 en in vraag 2, doel 3 bij moment 4 en 5 en in vraag 3.
 
 ## Lesverloop in één oogopslag
 
@@ -50,6 +50,8 @@ Tijden: 4 + 2 + 6 + 1 + 1 + 4 + 1 + 2 + 1 + 4 + 4 + 1 + 14 + 4 + 1 = **50 minute
 | 0:45 | Afsluiting (exit-ticket) | 15 | Deelt briefjes uit | Vult briefje in |
 | 0:49 | Vooruitblik | 16 | Eén vraag om mee te nemen | Luistert |
 
+Het langste stuk uitleg achter elkaar is slide 5 tot en met 7: 6 minuten, met op slide 7 een vraag bij elk deel die de klas zegt.
+
 Loopt de les uit: laat slide 9 over aan de leerlingen (lees hem voor als huiswerk, 2 minuten) en kort het zelfstandig werken in tot 10 minuten (havo alleen opdracht 3, vwo alleen opdracht 3). Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
@@ -58,8 +60,9 @@ Loopt de les uit: laat slide 9 over aan de leerlingen (lees hem voor als huiswer
 
 - Goed: D (gedragsmatig). De camera kan het filmen.
 - Wie A (cognitief) kiest, verwart denken met doen. Wie B (affectief) kiest, verwart een gevoel met het gedrag dat erop volgt. Wie C kiest, ziet niet dat doen ook een effect is.
+- Tweede vraag, mondeling, uit F2.2 (een eerdere unit): "Een feed werkt als een lus. Wat zijn de drie stappen?" Tonen, meten, meer van wat scoort. Ik kies de leerling met een naamstokje en laat een tweede leerling het in eigen woorden herhalen. Wie het niet weet, hoort het van een buur; ik heb de lus straks nodig bij slide 7.
 - Brug: "Vandaag gaat het om gedrag dat steeds terugkomt. Hoe vaak open jij een app zonder erbij na te denken?"
-- Als vraag 2 van het exit-ticket van UX1.2 slecht ging (een gevoel stuurt gedrag): doe eerst slide 10 van UX1.2 nog één keer, 2 minuten, en kort de ontdekking in tot 6 minuten.
+- Was bij vraag 2 van het exit-ticket van UX1.2 minder dan 80% goed (een gevoel stuurt gedrag): doe eerst slide 10 van UX1.2 nog één keer, 2 minuten, en kort de ontdekking in tot 6 minuten.
 
 ## Uitleg in kleine stappen
 
@@ -79,7 +82,9 @@ Elke stap brengt één nieuw idee. Tussen de stappen doet de leerling iets.
 2. Slide 4 (6 minuten): één klik is één tik in beide apps. Tot en met tik 12 klik ik rustig door. A geeft sterren bij tik 3, 6, 9 en 12. B geeft sterren bij tik 2, 3, 9 en 11. Dan stop ik en zeg: "Vanaf nu geven ze geen ster meer, maar dat weet je niet. Hoeveel tikken zonder ster wacht je in A? En in B?" Twee getallen op het wisbordje (werkblad 1). Daarna klik 13 tot 20: onder elke rij staat hoeveel tikken zonder ster achter elkaar, en wanneer dat langer is dan de langste stilte tot dan. In A weet je het na tik 15 (stilte 3, de langste eerder was 2). In B pas na tik 17 (stilte 6, de langste eerder was 5).
 3. Slide 5 (1 minuut): de naam variabele beloning.
 
-Vragen die helpen: "Waarom duurt het in B langer om te weten dat het voorbij is?" (de stilte hoort erbij.) Ik zeg eerlijk: dit is een model, geen meting. Mensen verschillen. Het laat zien wat onzekerheid doet met de vraag "is het voorbij?".
+**Verbinding:** op slide 7 zeg ik dat de haak dezelfde lus is als die van de feed uit F2.2 (tonen, meten, meer van wat scoort), nu vanuit de gebruiker (van een eerdere les naar vandaag).
+
+Voordat ik klik, voorspelt de klas de twee getallen. De klas let op de teller onder elke rij; een leerling verklaart daarna wat het verschil is. Vragen die helpen: "Waarom duurt het in B langer om te weten dat het voorbij is?" (de stilte hoort erbij.) Ik zeg eerlijk: dit is een model, geen meting. Mensen verschillen. Het laat zien wat onzekerheid doet met de vraag "is het voorbij?".
 
 ## Voordoen (hardop denken)
 
@@ -97,7 +102,7 @@ Daarna hardop: "Wil Sam dit zelf? Dat weet ik niet. Misschien wil hij juist mind
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje en ga ik pas verder als ongeveer 80% het goed heeft. Ik doe voor (slide 7 en 11), wij doen samen (slide 12), jij doet (het werkblad).
+Vijf controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje en ga ik pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Ik doe voor (slide 7 en 11), wij doen samen (slide 12), jij doet (het werkblad).
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -107,7 +112,7 @@ Vijf controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbord
 | 4 | 12 | Looptijd: bedenk een beloning of investering en zeg welk deel | Deel en idee passen bij elkaar | 1 en 3 | Nog één voorbeeld op het bord (een leer-app) |
 | 5 | 13 | Looptijd: welke investering past? | B (je routes en records bewaren) | 3 | De vraag "Blijft het hier als jij stopt?" |
 
-**Begeleide inoefening (slide 12, 4 minuten).** Looptijd is een verzonnen hardloop-app voor een gewoonte die de gebruiker zelf wil. Prikkel en actie staan op de slide. Iedereen schrijft een beloning of een investering op het wisbordje en zet erbij welk deel het is. Ik kies twee antwoorden en vraag: "Beloning of investering?" Beloning: je krijgt iets nadat je gerend hebt. Investering: je stopt er iets in dat blijft. Eigen ideeën zijn goed als het deel klopt. Daarna klik ik de voorbeelden.
+**Begeleide inoefening (slide 12, 4 minuten).** Looptijd is een verzonnen hardloop-app voor een gewoonte die de gebruiker zelf wil. Prikkel en actie staan op de slide. Iedereen schrijft een beloning of een investering op het wisbordje en zet erbij welk deel het is. Ik kies twee antwoorden en vraag: "Beloning of investering?" Beloning: je krijgt iets nadat je gerend hebt. Investering: je stopt er iets in dat blijft. Eigen ideeën zijn goed als het deel klopt. Daarna klik ik de voorbeelden; een leerling verklaart waarom het deel een beloning of een investering is.
 
 Wat de foute antwoorden betekenen:
 
@@ -118,19 +123,28 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 14, 14 minuten.** Alleen starten als controle 2 tot en met 5 goed gingen. Anders eerst opdracht 2 klassikaal en de tijd inkorten. De minuten zijn inclusief opstarten en nakijken door de leerling.
+**Slide 14, 14 minuten.** Begin pas als controle 2 tot en met 5 goed gingen. Anders eerst opdracht 2 klassikaal en de tijd inkorten. De minuten zijn inclusief opstarten en nakijken door de leerling.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 1 | Voorspellen en twee getallen | al gedaan (ontdekken) | al gedaan | 0 |
-| 2 | Zes zinnen over Leesvuur: welk deel van de haak? | in de les | overslaan (controle 2 was genoeg) | 5 |
-| 3 | Een haak ontwerpen voor een gewoonte die je zelf wilt | in de les | in de les | 7 |
-| 4 | Dezelfde haak, twee kanten, en een meting | extra | in de les | 5 |
-| 5 | Eigen app: haak met vier delen | huiswerk | huiswerk | 10 |
+De instructie telt mee in de veertien minuten en staat ook op de slide:
+
+- Wat: havo opdracht 2 en 3; vwo opdracht 3 en 4.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: veertien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Opdracht 5 doe je thuis.
+- Klaar: begin aan opdracht 5, of aan opdracht 4 als je havo hebt.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 1 | verdieping | Voorspellen en twee getallen | al gedaan (ontdekken) | al gedaan | 0 |
+| 2 | vastzetting | Zes zinnen over Leesvuur: welk deel van de haak? | in de les | overslaan (controle 2 was genoeg) | 5 |
+| 3 | synthese | Een haak ontwerpen voor een gewoonte die je zelf wilt | in de les | in de les | 7 |
+| 4 | verdieping | Dezelfde haak, twee kanten, en een meting | extra | in de les | 5 |
+| 5 | verdieping | Eigen app: haak met vier delen | huiswerk | huiswerk | 10 |
 
 Havo in de les: 5 + 7 = 12 minuten plus 2 minuten opstarten en rondlopen. Vwo: 7 + 5 = 12 minuten plus 2 minuten opstarten. Huiswerk: ongeveer 10 minuten (opdracht 5) voor beide routes.
 
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Alles kan op papier; er is geen computer nodig.
+Wie bij controle 2 tot en met 5 fout had, werkt de eerste minuten met mij aan opdracht 2, de makkelijkste, en gaat daarna zelfstandig verder. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 vraag ik "Hoe weet je dat dit dat deel is?", bij opdracht 3 en 4 "Hoe controleer je dat?". Alles kan op papier; er is geen computer nodig.
 
 ## Afsluiting (exit-ticket)
 
@@ -138,29 +152,35 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Alles kan op
 
 1. Noem de vier delen van een haak, met een voorbeeld. (doel 1)
 2. Waarom blijft een variabele beloning vasthouden? (doel 2)
-3. Bedenk een haak voor een app die je helpt bij een gewoonte die je zelf wilt, en schrijf je verwachting op met de soorten effect. (doel 3)
+3. Bedenk een haak voor een app die je helpt bij een gewoonte die je zelf wilt, en schrijf je verwacht effect op met de soorten effect. (doel 3)
 4. Wat snap je nog niet?
 
-Antwoorden staan in antwoorden.md. Na de les sorteer ik op vraag 3: wie alle vier de delen heeft en een gewoonte kiest die de gebruiker zelf wil, heeft het idee.
+Antwoorden staan in antwoorden.md, met de veelgemaakte foute antwoorden per vraag. Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: onzekerheid genoemd … %, alleen "het is leuk" … %, anders … %. Vraag 3: alle vier de delen en een gewenste gewoonte … %, een deel mist … %, investering als beloning … %. Is minder dan 80% goed bij vraag 3, dan klik ik aan het begin van de volgende les slide 7 van deze les nog eens door en laat ik de klas bij elk deel de vraag zeggen.
 
 Slide 16 is de afsluiting: "Wie wil de gewoonte eigenlijk?" Ik stel de vraag en laat hem open. Ik beloof niet dat een volgende les hem beantwoordt.
 
 ## Differentiatie havo/vwo
 
-- **Havo:** de vier delen herkennen en een haak invullen (opdracht 2 en 3), en een eigen app beschrijven (opdracht 5).
-- **Vwo:** opdracht 4: dezelfde haak heeft een effect dat de gebruiker wil en een effect dat hij misschien niet wil, en een meting die laat zien dat de haak werkt. De leerling ziet dat "vaker openen" meetbaar is maar niet hetzelfde als "wil dit" (terug naar F2.2: toetsbaar).
+- **Havo:** de vier delen herkennen (opdracht 2, vastzetting) en een haak invullen (opdracht 3, synthese), en een eigen app beschrijven (opdracht 5, verdieping).
+- **Vwo:** opdracht 4 (verdieping): dezelfde haak heeft een effect dat de gebruiker wil en een effect dat hij misschien niet wil, en een meting die laat zien dat de haak werkt. De leerling ziet dat "vaker openen" meetbaar is maar niet hetzelfde als "wil dit" (terug naar F2.2: toetsbaar).
 - **Sneller klaar (beide):** opdracht 4 voor havo, of een haak voor een gewoonte die je zou willen afleren.
 - **Meer steun nodig:** opdracht 2, en bij opdracht 3 de vier vragen van slide 7 op het werkblad gebruiken.
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een haak is altijd slecht | Leerling zegt "apps manipuleren je" | Looptijd en Drinkie: dezelfde vier delen, een gewoonte die de gebruiker zelf wil |
-| Variabel is hetzelfde als willekeurig of kapot | Leerling zegt "dan werkt de app niet" | Het is een keuze van de ontwerper: een beloning die wisselt |
-| Een beloning is geld of een prijs | Leerling noemt alleen geschenken | Slide 7 en 12: een druppel, een waterfeitje, een kaart met je route |
-| Investering is geld | Moment 5 | Een investering is wat je erin stopt en wat blijft: tijd, gegevens, vrienden |
-| Dit werkt bij iedereen | Leerling zegt "dan kun je iedereen verslaven" | Slide 9, regel 4: niet bij iedereen even sterk; een verwachting, geen garantie |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Haak | haak | Een ontwerp dat een gewoonte bouwt, met vier delen: prikkel, actie, beloning, investering | De melding, tik, druppel en reeks van Drinkie | Eén losse melding |
+| Variabele beloning | variabele beloning | Een beloning waarvan je vooraf niet weet of en wanneer hij komt | Soms een verrassend waterfeitje | Elke dag een ster |
+| Investering | investering | Wat je erin stopt en wat blijft als jij stopt | Je reeks, routes en records | Een confetti-animatie (dat is een beloning) |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een haak is altijd slecht | Leerling zegt "apps manipuleren je" | Op slide 6 zeggen dat ik vandaag niet beantwoord of het mag | Looptijd en Drinkie: dezelfde vier delen, een gewoonte die de gebruiker zelf wil | Hypothese |
+| Variabel is hetzelfde als willekeurig of kapot | Leerling zegt "dan werkt de app niet" | Op slide 5 zeggen dat variabel een keuze van de ontwerper is | Het is een keuze van de ontwerper: een beloning die wisselt | Hypothese |
+| Een beloning is geld of een prijs | Leerling noemt alleen geschenken | Op slide 7 een druppel als beloning laten zien | Slide 7 en 12: een druppel, een waterfeitje, een kaart met je route | Hypothese |
+| Investering is geld | Moment 5 | Bij slide 7 de vraag "Wat stop je erin dat blijft?" stellen | Een investering is wat je erin stopt en wat blijft: tijd, gegevens, vrienden | Hypothese |
+| Dit werkt bij iedereen | Leerling zegt "dan kun je iedereen verslaven" | Slide 9, regel 4 laten zien en "ik verwacht" zeggen | Slide 9, regel 4: niet bij iedereen even sterk; een verwacht effect, geen garantie | Hypothese |
 
 ## Materiaal
 
@@ -170,4 +190,4 @@ Slide 16 is de afsluiting: "Wie wil de gewoonte eigenlijk?" Ik stel de vraag en 
 - Slide 4 (tikken), 7, 11 en 12 hangen alleen af van het kliknummer; vooruit, terug en springen werkt.
 - Bronnen: de vier delen van de haak komen uit Nir Eyal, Hooked: How to Build Habit-Forming Products (2014); daar heten ze trigger, action, variable reward en investment. nakijken: de uitgave en de exacte termen. Het idee van variabele beloning komt uit het onderzoek van B. F. Skinner naar bekrachtiging (jaren 1950, vooral met dieren). Bij mensen is het effect per persoon en situatie verschillend; ik zeg dat in de les. nakijken: recente overzichtsstudies als je meer wilt zeggen dan "kan".
 - De stilte-regel in slide 4 (langer dan de langste stilte tot tik 12) is een eenvoudig rekenmodel van mij, geen onderzoeksuitkomst. Ik zeg dat in de les.
-- De apps en alle getallen zijn verzonnen. Geen echte merken.
+- De apps en alle getallen zijn verzonnen. Geen echte merken. Dagster, Verras en de tikken (slide 4) dienen de ontdekking van doel 2, Drinkie en Fotoplek doel 1, Looptijd doel 3.

@@ -31,6 +31,7 @@ Schrijf de letter op je wisbordje.
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit F2.2: het verdienmodel van aandacht.
 Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken.
+Tweede vraag mondeling, uit F1.2: "Welke vuistregel gaat over ongedaan maken en terug kunnen?" Regel 3, laat de gebruiker de baas zijn. Ik kies de leerling met een naamstokje en wacht minstens drie seconden.
 Wie B kiest, denkt aan betaalde apps: de app is gratis, dus er is een ander verdienmodel. Wie C kiest: wachtwoorden verkopen mag niet en is geen verdienmodel.
 Brug: "Wie aan jouw aandacht verdient, wil dat jij blijft. Vorige les eindigde met de vraag: wie wil de gewoonte eigenlijk? Vandaag een test die dat vraagt. Eerst voorspellen."
 -->
@@ -60,10 +61,10 @@ clicks: 11
 <Opzegdemo />
 
 <!--
-ONTDEKKEN (0:04 tot 0:09). Klik 1 tot en met 3: aanmelden. Klik 4 tot en met 11: opzeggen.
+ONTDEKKEN (0:04 tot 0:09). Zeg waarop de klas let: hoeveel schermen kost het, en wat doet elk scherm met je gevoel. Klik 1 tot en met 3: aanmelden. Klik 4 tot en met 11: opzeggen.
 Per klik de klas laten zeggen wat ze zien. Bij klik 7 (scherm "Liever pauzeren?") wijs ik op de grote knop en de kleine tekstlink. Bij klik 8: "Wat doet de zin over de reeks met je gevoel?" (de reeks is de investering uit UX1.3: wat je erin stopt, wordt nu tegen je gebruikt). Bij klik 9 het verplichte formulier, bij klik 10 de korting, bij klik 11 pas de bevestiging per e-mail.
 Vragen na klik 11: "Wie wil dat opzeggen zo gaat?" "Wie wil dat het zo gaat?" Laat een leerling zeggen: de app wil dat je blijft, jij wilt weg, en het ontwerp heeft de kant van de app gekozen.
-Ik noem het woord misleidend nog niet.
+Een leerling verklaart het verschil tussen 3 en 8 schermen. Ik noem het woord misleidend nog niet.
 -->
 
 ---
@@ -107,14 +108,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Met drie vragen misleidend ontwerp herkennen
-- Zeggen welke soort het is
-- Eerlijk overtuigen en misleiden uit elkaar houden
+- Beoordelen: de drie vragen invullen
+- Indelen: soort en effect noemen
+- Onderscheiden: twee grensvragen stellen
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). De doelen komen na de ontdekking, anders had ik de ontdekking verklapt.
+Per doel staan het werkwoord en het criterium op de slide: ik kom er bij de controles en het exit-ticket op terug.
 Waarom dit ertoe doet: wie dit herkent, kiest zelf in plaats van dat een scherm kiest. En wie later zelf ontwerpt, weet waar de grens ligt.
 -->
 
@@ -265,15 +267,23 @@ Voor vwo komt dit terug in opdracht 4.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 1 en 2, begin met 3
+- Havo: opdracht 1, 2, daarna 3
 - Vwo: opdracht 1, 2 en 4
-- Opdracht 1A en 1B eerst, 1C en 1D daarna
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 5. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="14" />
 
 <!--
-ZELFSTANDIG WERKEN (0:31 tot 0:45). Alleen starten als controle 2, 3 en 4 goed gingen. Zo niet: opdracht 1A en 1B klassikaal.
-Ik loop eerst langs de leerlingen die bij een controle twijfelden, en vraag steeds: "Wat zeg je bij vraag 3 van de test?"
+ZELFSTANDIG WERKEN (0:31 tot 0:45). Begin pas als controle 2, 3 en 4 goed gingen. Gingen ze niet goed, doe dan opdracht 1A en 1B klassikaal.
+Ik zeg de zes punten: wat (de route; eerst 1A en 1B, dan 1C en 1D), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5).
+Wie bij controle 2, 3 of 4 fout had, werkt eerst met mij aan opdracht 1A. Ik loop eerst langs de leerlingen die bij een controle twijfelden, en vraag steeds: "Wat zeg je bij vraag 3 van de test?"
 Opdracht 3 (havo, rest) en opdracht 4 (vwo, rest) zijn huiswerk. Geen computer nodig.
 -->
 
@@ -288,7 +298,7 @@ Opdracht 3 (havo, rest) en opdracht 4 (vwo, rest) zijn huiswerk. Geen computer n
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 (doel 1) de app wil dat je blijft, jij wilt weg, ja het ontwerp duwt tegen je in. 2 (doel 2) druk, effect voelen: een verzonnen getal maakt je gehaast. 3 (doel 3) nee, het klopt en nee zeggen is makkelijk.
-Ik sorteer de briefjes op vraag 3: dat bepaalt of ik UX1.5 begin met één extra voorbeeld van eerlijk overtuigen.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 3, dan begin ik UX1.5 met één extra voorbeeld van eerlijk overtuigen.
 -->
 
 ---

@@ -31,7 +31,10 @@ Schrijf de letter op je wisbordje.
 <!--
 VOORKENNIS (0:00 tot 0:04). Ophaalvraag uit E1.7. Iedereen schrijft, op mijn teken tegelijk omhoog, daarna klik ik.
 Goed: B. Eerst een adres, dan pas een pakketje. Wie A of D kiest, slaat de opzoekstap over: een router kan niets met een naam (rollenspel van vorige les).
-Wie C kiest, ziet alleen het eindresultaat. Koppel door: "Het pakketje is er. Maar wat staat erin? Dat gaan we nu zien."
+Wie C kiest, ziet alleen het eindresultaat.
+Tweede vraag mondeling, uit C4.4: "Een HTTP-bericht is gewone tekst. Hoe bewaart een computer de letter A?" (als een nummer, 65, in een byte). Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
+Was minder dan 80% goed bij vraag 3 van het exit-ticket van E1.7: vraag mondeling "Welk deel van het adres leest een router?" (het begin).
+Koppel door: "Het pakketje is er. Maar wat staat erin? Dat gaan we nu zien."
 -->
 
 ---
@@ -113,14 +116,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een URL in delen opdelen
-- Een verzoek en antwoord lezen
-- De stappen van een browser ordenen
+- Opdelen: een URL in drie delen
+- Aanwijzen: pad, host en statuscode
+- Uitleggen: waarom een pagina meerdere verzoeken kost
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). Waarom: elke app die iets van internet haalt, praat zo. Wie de berichten kan lezen, ziet waarom een pagina niet laadt.
+Per doel staat het werkwoord op de slide, de rest zeg ik: je laat het zien door een URL te splitsen, in een uitwisseling pad, host en code aan te wijzen, en de stappen van de browser te ordenen met een reden.
 Doel 1 controleren we met controle 2. Doel 2 met controle 1, 3 en 5. Doel 3 met controle 4.
 -->
 
@@ -209,7 +213,7 @@ clicks: 4
 ]" />
 
 <!--
-UITLEG stap 3 (0:23 tot 0:26). Eerst voorspellen. Ik zeg een code, de klas zegt wat ze denken dat het betekent, dan klik ik. Bij 404 weten bijna alle leerlingen het al.
+UITLEG stap 3 (0:23 tot 0:26). Eerst voorspellen. Ik zeg een code, de klas zegt wat ze denken dat het betekent, dan klik ik. Let op: het eerste cijfer van elke code. Een leerling verklaart waarom 404 een fout van de vrager is. Bij 404 weten bijna alle leerlingen het al.
 Eén nieuw idee: de statuscode in de eerste regel van het antwoord zegt of het gelukt is. Alleen de vier codes die ze vaak tegenkomen.
 Bewust niet: 403, 401, 502 en alle andere codes.
 -->
@@ -262,7 +266,7 @@ VOORDOEN (0:28 tot 0:33). Eén klik per denkstap. Zo ziet het tabblad Netwerk in
 Klik 0: "Ik typ www.example.nl/nieuws.html. Wat doet de browser?"
 Klik 1: "Eerst DNS: de naam moet een adres worden. Dat is nog geen HTTP." Klik 2: "Nu het verzoek om de HTML. Hij leest die pas als hij binnen is, want daar staat wat er nog meer nodig is."
 Klik 3: "In de HTML staan drie bestanden: een stijlbestand, een logo en een foto. Voor elk stuurt de browser een nieuw verzoek. Die lopen tegelijk." Klik 4: "Pas als alles binnen is, tekent hij de pagina. Eén pagina, vier verzoeken."
-Vanaf klik 3 laat ik de klas voorspellen wat de volgende regel is. Ik zeg erbij: de browser weet niet vooraf welke bestanden erbij horen; dat leest hij in de HTML.
+Vanaf klik 3 laat ik de klas voorspellen wat de volgende regel is. Let op: welk verzoek pas begint nadat de HTML binnen is; een leerling verklaart waarom dat niet eerder kon. Ik zeg erbij: de browser weet niet vooraf welke bestanden erbij horen; dat leest hij in de HTML.
 -->
 
 ---
@@ -311,16 +315,24 @@ Minder dan 80% goed: 1c klassikaal op het bord.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2, 3 en 4
-- Vwo: opdracht 2, 3 en 5
-- Klaar? Opdracht 6 en 7
+- Havo: 2, 3, 4
+- Vwo: 2, 3, 5
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 3e of 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Alleen starten als controle 4 en 5 goed gingen. Anders eerst 1c klassikaal.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 3e of 6).
 Opdracht 2 tot en met 4 kunnen op papier. Opdracht 6 (ontwikkelaarstools) en 7 (Python) hebben een computer nodig: dat is huiswerk of voor wie klaar is.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 1c. Daarna loop ik rond en vraag ik bij opdracht 2 en 3 "Hoe controleer je dat?" en bij 4 en 5 "Wat is je volgende stap?".
 -->
 
 ---
@@ -337,7 +349,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1. Schema https, host www.example.nl, pad /nieuws.html (doel 1). 2. Niet gevonden: de server werkt, maar de pagina bestaat niet; de vraag klopte niet (doel 2). 3. De HTML noemt andere bestanden (plaatjes, stijl); voor elk stuurt de browser een nieuw verzoek (doel 3).
-Ik sorteer de briefjes op vraag 2.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan stel ik aan het begin van E1.9 één extra mondelinge vraag: "Bij een 4xx ligt het aan de vrager en bij een 5xx aan de server. Welke is 404?"
 -->
 
 ---

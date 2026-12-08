@@ -33,6 +33,7 @@ VOORKENNIS (0:00 tot 0:04). Ophalen uit E1.1: de drie lagen. Iedereen schrijft, 
 Goed is C: de chat-app is een programma dat jij zelf gebruikt.
 Wie B kiest, verwart de app met het besturingssysteem (E1.4): het besturingssysteem beheert, de app doe jij mee.
 Wie A kiest, denkt dat alles wat je ziet hardware is.
+Tweede vraag mondeling, uit C4.8: "Eén bit valt onderweg om. Hoe merkt de ontvanger dat met één extra bit?" Goed: hij telt de enen en komt op een oneven aantal (de pariteitsbit klopt niet). Wie zegt dat hij het zo ziet, heeft C4.8 vergeten: ik geef het antwoord en ga door. Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 Zeg na de klik: "Die app zit in de toepassingslaag. Maar de foto moet naar een telefoon aan de andere kant van de stad. Hoe komt die daar? Dat gaan jullie zelf uitzoeken."
 -->
 
@@ -105,15 +106,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen waarom pakketjes een buitenkant hebben
-- Zeggen wat de ontvanger doet bij verlies
-- Vier netwerklagen noemen, een klus aanwijzen
+- Uitleggen: wat Aan, Van en nummer doen
+- Beschrijven: wat de ontvanger bij verlies doet
+- Noemen: de vier lagen met elk één klus
 
 </Stagger>
 
 <!--
 DOELEN (0:14 tot 0:15). De doelen komen na het spel: de klas heeft de buitenkant en het opnieuw vragen zelf gevonden.
 Waarom dit ertoe doet: elk bericht, elke foto en elke video die je ontvangt is eerst in stukjes door het netwerk gegaan. Wie dat snapt, snapt ook waarom beeld soms hapert en waarom een foto toch heel aankomt.
+Per doel staat het werkwoord op de slide, de rest zeg ik: je laat het zien door op te schrijven wat Aan, Van en nummer doen, wat de ontvanger bij "pakketje 2 van 5 mist" doet, en de vier lagen met een klus.
 Doel 1 controleer ik met controle 1, doel 2 met controle 2 en het exit-ticket, doel 3 met controle 3, controle 4 en het exit-ticket.
 -->
 
@@ -129,6 +131,7 @@ clicks: 4
 UITLEG stap 1 (0:15 tot 0:18). Eén nieuw idee: de buitenkant van een pakketje, regel voor regel. Eerst voorspellen.
 Voor de eerste klik: "Pak jullie ronde 2 erbij. Welke drie dingen stonden op bijna elke buitenkant?" Twee leerlingen antwoorden.
 Klik 1: de inhoud, drie woorden. Klik 2: Aan. "Zonder Aan weet geen tussenstation waarheen." Klik 3: Van. "Zo kan Yara antwoorden en iets opnieuw vragen." Klik 4: Stuk 2 van 4. "Zo kan Yara de volgorde herstellen en weten wanneer ze klaar is."
+Let op: elke regel die erbij komt, en wat die regel oplost. Een leerling verklaart waarom het stuknummer erop moet.
 Nog niet erbij: hoe het adres er echt uitziet (E1.7).
 -->
 
@@ -164,6 +167,7 @@ UITLEG stap 2 (0:19 tot 0:22). Eén nieuw idee: elk pakketje zoekt zijn eigen we
 Voor klik 1: "Elk pakketje mag zijn eigen weg kiezen. Welk pakketje komt het eerst aan?" Handen omhoog voor 1, 2, 3 of 4. (Het is pakketje 4: de kortste weg.)
 De R's zijn de tussenstations, de routers. Elke klik is één stap over een verbinding. Laat de klas hardop meetellen.
 Klik 3: "Pakketje 4 is er al. Pakketje 3 is verdwenen, een storm of een kapotte verbinding." Klik 5: "Yara heeft 4, 2 en 1. Stuk 3 mist." Klik 6: Yara vraagt het opnieuw. Klik 7 tot 9: stuk 3 neemt een andere weg en komt aan.
+Let op: de weg die elk pakketje neemt, en welk pakketje het eerst aankomt. Na klik 9 verklaart een leerling waarom de volgorde van aankomst niet klopt.
 Zeg: in het echt gebeurt dit duizenden keren per seconde. Verlies is gewoon, niet bijzonder.
 Nog niet erbij: hoe de routers de weg kiezen (E1.7).
 -->
@@ -218,6 +222,7 @@ clicks: 4
 UITLEG stap 3 (0:26 tot 0:28). Eén nieuw idee: een netwerk is in vier lagen verdeeld, elk met één klus. Eerst voorspellen.
 Voor klik 1: "Wie moet in je telefoon de zin in stukken knippen en tellen? De chat-app of iets anders?" Laat twee leerlingen gokken.
 Klik 1: toepassing. De app maakt het bericht. Klik 2: transport. Knipt in stukken, telt, vraagt een gemist stuk opnieuw: dat was het werk van Yara bij de ontvangst. Klik 3: internet. Zet Aan en Van erop en kiest de weg (hoe, dat is E1.7). Klik 4: verbinding. Brengt het pakketje naar de volgende buur, over wifi of kabel.
+Let op: de klus per laag. Een leerling verklaart waarom de app de zin niet zelf knipt.
 Aan de ontvangstkant gaat het omgekeerd: van verbinding terug naar toepassing. Elke laag pakt zijn eigen buitenkant uit.
 Verbind met E1.1: dit zijn de lagen van het netwerk, een andere indeling dan fysiek, logisch en toepassing. De app is de toepassingslaag van E1.1. Wifi en kabel zijn fysieke laag. Transport en internet zijn software in de logische laag.
 Nog niet erbij: het woord protocol, andere modellen met meer lagen.
@@ -280,15 +285,23 @@ Starten met zelfstandig werken als ongeveer 80% goed heeft. Anders: opdracht 1e 
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 1e en 1f, 2 en 3
-- Vwo: opdracht 2, 3 en 4
-- Klaar? Opdracht 5 is huiswerk
+- Havo: 1e, 1f, 2, 3
+- Vwo: 2, 3, 4
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Havo opdracht 4, vwo 5.
+
+</div>
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Alleen starten als controle 4 goed ging.
-Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (havo opdracht 4, vwo opdracht 5).
+Wie bij de wisbordjes twijfelde, werkt eerst met mij aan opdracht 1e. Daarna loop ik rond en vraag ik bij opdracht 2 "Hoe controleer je dat?" en bij opdracht 3 "Wat is je volgende stap?".
 Opdracht 5 is huiswerk (havo 8 minuten, vwo 8 plus opdracht 6, samen ongeveer 14).
 -->
 
@@ -304,7 +317,7 @@ Opdracht 5 is huiswerk (havo 8 minuten, vwo 8 plus opdracht 6, samen ongeveer 14
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1. Aan zodat tussenstations weten waarheen, Van zodat de ontvanger kan antwoorden, stuknummer zodat de volgorde en het ontbrekende stuk te zien zijn (doel 1). 2. Alleen stuk 2 opnieuw vragen en pas lezen als alles er is (doel 2). 3. Toepassing, transport, internet, verbinding, met bijvoorbeeld transport knipt en telt (doel 3).
-Ik sorteer de briefjes na de les op vraag 2: dat bepaalt of ik E1.7 begin met één extra minuut over het opnieuw vragen.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan stel ik aan het begin van E1.7 één extra mondelinge vraag over het opnieuw vragen.
 -->
 
 ---

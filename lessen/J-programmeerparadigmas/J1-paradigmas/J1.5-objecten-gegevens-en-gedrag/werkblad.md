@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Een kaart is een rekening met een eigenaar en een saldo. In dit werkblad werk je met deze klasse. Je hebt hem ook op het scherm gezien.
 
 ```python
@@ -24,9 +26,9 @@ class Rekening:
 
 Noor heeft een kaart met saldo 20.
 
-**a.** In ronde 1 pakte de docent de kaart af en schreef -30 op. Noem twee dingen die zo mis kunnen gaan bij een echte bank.
+**a.** (uitleggen) In ronde 1 pakte de docent de kaart af en schreef -30 op. Noem twee dingen die zo mis kunnen gaan bij een echte bank.
 
-**b.** In ronde 2 mocht de docent alleen iets tegen Noor roepen. Noor beslist zelf. Vul in wat er op haar kaart staat.
+**b.** (uitleggen) In ronde 2 mocht de docent alleen iets tegen Noor roepen. Noor beslist zelf. Vul in wat er op haar kaart staat.
 
 | bericht | mag het? | saldo daarna |
 | --- | --- | --- |
@@ -34,7 +36,7 @@ Noor heeft een kaart met saldo 20.
 | Noor, neem 80 op | | |
 | Noor, neem 15 op | | |
 
-**c.** Wie weet bij ronde 2 het saldo van Noor, en wie beslist of een opname mag?
+**c.** (uitleggen) Wie weet bij ronde 2 het saldo van Noor, en wie beslist of een opname mag?
 
 ## Opdracht 1: samen schrijven (Boek)
 
@@ -50,11 +52,11 @@ class Boek:
         ........
 ```
 
-**a.** Vul `__init__` in. Een nieuw boek is niet uitgeleend.
+**a.** (schrijven) Vul `__init__` in. Een nieuw boek is niet uitgeleend.
 
-**b.** Schrijf de methode `uitlenen`. Als het boek al is uitgeleend, geeft hij `False` terug. Anders wordt `uitgeleend` waar en geeft hij `True` terug.
+**b.** (schrijven) Schrijf de methode `uitlenen`. Als het boek al is uitgeleend, geeft hij `False` terug. Anders wordt `uitgeleend` waar en geeft hij `True` terug.
 
-**c.** Wat staat er op het scherm na dit programma? Schrijf eerst op, voordat je gaat kijken.
+**c.** (traceren) Wat staat er op het scherm na dit programma? Schrijf eerst op, voordat je gaat kijken.
 
 ```python
 b = Boek("Max")
@@ -63,7 +65,7 @@ print(b.uitlenen(), b.uitlenen())
 
 Antwoord: ........
 
-## Opdracht 2: kaarten volgen
+## Opdracht 2: kaarten volgen (traceren)
 
 Gebruik de klasse `Rekening` van het begin. Teken zo nodig twee kaarten naast elkaar.
 
@@ -90,7 +92,7 @@ Vul in na elke aanroep. Wat geeft de aanroep terug? Een methode die niets terugg
 
 ## Opdracht 3: zoek de fout
 
-**a.** Dit programma geeft een foutmelding.
+**a.** (uitleggen) Dit programma geeft een foutmelding.
 
 ```python
 class Rekening:
@@ -107,7 +109,7 @@ sam.storten(30)
 
 Welke foutmelding krijg je? Wat is er mis met `saldo = saldo + bedrag`? Schrijf de goede regel op.
 
-**b.** In deze klasse is `self` vergeten.
+**b.** (uitleggen) In deze klasse is `self` vergeten.
 
 ```python
 class Rekening:
@@ -124,7 +126,7 @@ sam.storten(30)
 
 Welke foutmelding krijg je? Hoeveel waarden geeft Python mee aan `storten`, en hoeveel parameters heeft de methode? Hoe maak je het goed?
 
-**c.** (verdieping) Een klasgenoot schrijft `opnemen` zo:
+**c.** (uitleggen, verdieping) Een klasgenoot schrijft `opnemen` zo:
 
 ```python
 def opnemen(self, bedrag):
@@ -136,7 +138,7 @@ def opnemen(self, bedrag):
 
 Het programma lijkt te werken. Bedenk een aanroep waarbij het fout gaat: een rekening met saldo 20, en een bedrag. Wat zou er moeten gebeuren, en wat gebeurt er?
 
-## Opdracht 4: zelf typen (computer)
+## Opdracht 4: zelf typen (schrijven, computer)
 
 Typ de klasse `Rekening` van het begin in je editor. Test met:
 
@@ -151,7 +153,7 @@ print(sam.saldo)
 
 Schrijf eerst op wat je verwacht en vergelijk dan met de uitvoer.
 
-## Opdracht 5: overboeken (verdieping)
+## Opdracht 5: overboeken (schrijven, verdieping)
 
 Een methode kan ook met een tweede object werken. Schrijf `overboeken(self, ander, bedrag)` in de klasse `Rekening`: het bedrag gaat van deze rekening (`self`) naar de rekening `ander`. Lukt het niet omdat het saldo te laag is, dan verandert niets en geeft de methode `False` terug. Anders `True`. Hint: gebruik `opnemen` en `storten`, die kennen de regels al.
 
@@ -170,11 +172,11 @@ print(sam.saldo, noor.saldo)
 
 Ontwerp de klasse `Thermostaat`. De thermostaat heeft een `instelling` (de gewenste temperatuur) die begint op 18. De methode `warmer` zet hem 1 omhoog, maar niet hoger dan 25. De methode `koeler` zet hem 1 omlaag, maar niet lager dan 10.
 
-**a.** Schrijf de klasse. Test met tien keer `warmer()` en daarna twintig keer `koeler()`. Wat zijn de instellingen na die twee reeksen?
+**a.** (schrijven) Schrijf de klasse. Test met tien keer `warmer()` en daarna twintig keer `koeler()`. Wat zijn de instellingen na die twee reeksen?
 
-**b.** Maak twee thermostaten. Roep bij één `warmer` aan. Wat is de instelling van de ander?
+**b.** (traceren) Maak twee thermostaten. Roep bij één `warmer` aan. Wat is de instelling van de ander?
 
-## Opdracht 7: sneller klaar
+## Opdracht 7: sneller klaar (schrijven)
 
 Geef elke `Rekening` een lijst `geschiedenis`. In `__init__` begint hij leeg (`[]`). Bij elke geslaagde storting of opname komt er een tupel achteraan, bijvoorbeeld `("storten", 30)`. Wat staat er na het programma van opdracht 2 in de geschiedenis van `noor`?
 

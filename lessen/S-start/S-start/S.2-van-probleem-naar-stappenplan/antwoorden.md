@@ -4,9 +4,9 @@ Alle stappenplannen zijn nagerekend met een script dat de robot opdracht voor op
 
 ## Opdracht 1
 
-**a.** Drie stukken: omhoog lopen tot rij 4, draaien, naar rechts lopen tot kolom D.
+**a.** (T1) Drie stukken: omhoog lopen tot rij 4, draaien, naar rechts lopen tot kolom D.
 
-**b.** Het kortste stappenplan heeft 7 opdrachten:
+**b.** (T1) Het kortste stappenplan heeft 7 opdrachten:
 
 ```text
 vooruit
@@ -22,7 +22,7 @@ De robot eindigt op D4 en kijkt naar rechts.
 
 Ook goed, met 8 opdrachten: eerst `draai rechts`, drie keer `vooruit`, `draai links`, drie keer `vooruit`. De robot eindigt dan op D4 en kijkt omhoog. Een trap (om en om vooruit en draaien) kan ook, maar is langer.
 
-**c.** Eigen antwoord. Let erop dat de leerling die de robot speelt niets zelf invult.
+**c.** (T1) Eigen antwoord. Let erop dat de leerling die de robot speelt niets zelf invult.
 
 Veelgemaakte fouten:
 
@@ -33,19 +33,19 @@ Veelgemaakte fouten:
 
 ## Opdracht 2
 
-**a.** A3, de robot kijkt omhoog. (C1, C2, draaien, B2, A2, draaien, A3.)
+**a.** (T1) A3, de robot kijkt omhoog. (C1, C2, draaien, B2, A2, draaien, A3.)
 
-**b.** B4, de robot kijkt naar links. (A5, B5, C5, draaien naar omlaag, C4, draaien naar links, B4.)
+**b.** (T1) B4, de robot kijkt naar links. (A5, B5, C5, draaien naar omlaag, C4, draaien naar links, B4.)
 
-**c.** Botsing bij regel 2. Na `draai rechts` kijkt de robot naar rechts, en E is de laatste kolom. Hij blijft op E1 staan, kijkt naar rechts en stopt.
+**c.** (T2) Botsing bij regel 2. Na `draai rechts` kijkt de robot naar rechts, en E is de laatste kolom. Hij blijft op E1 staan, kijkt naar rechts en stopt.
 
 Veelgemaakte fout bij b: de robot kijkt omlaag, en "rechts" is dan voor de lezer links. Wie B4 met "kijkt naar rechts" of D4 antwoordt, draait vanuit zichzelf. Laat het werkblad een kwartslag draaien.
 
 ## Opdracht 3
 
-**a.** Op D3. De robot kijkt naar rechts en staat één vakje voor de vlag.
+**a.** (T1) Op D3. De robot kijkt naar rechts en staat één vakje voor de vlag.
 
-**b.** Eén keer `vooruit` aan het eind. Van kolom B naar kolom E zijn drie stappen, Noor schreef er twee.
+**b.** (T2) Eén keer `vooruit` aan het eind. Van kolom B naar kolom E zijn drie stappen, Noor schreef er twee.
 
 ```text
 vooruit
@@ -56,11 +56,11 @@ vooruit
 vooruit
 ```
 
-**c.** Ja, de robot van Daan komt ook op E3. Hij loopt eerst naar rechts en dan omhoog, en kijkt aan het eind omhoog in plaats van naar rechts. Zijn stappenplan heeft 7 opdrachten, dat van Noor 6: Daan moet twee keer draaien. Er is dus meer dan één goed stappenplan, maar niet elk goed stappenplan is even kort.
+**c.** (T2) Ja, de robot van Daan komt ook op E3. Hij loopt eerst naar rechts en dan omhoog, en kijkt aan het eind omhoog in plaats van naar rechts. Zijn stappenplan heeft 7 opdrachten, dat van Noor 6: Daan moet twee keer draaien. Er is dus meer dan één goed stappenplan, maar niet elk goed stappenplan is even kort.
 
 ## Opdracht 4
 
-**a.**
+**a.** (T1)
 
 1. ```text
    herhaal 3 keer:
@@ -72,12 +72,12 @@ vooruit
 2. Op D4, de robot kijkt omhoog.
 3. Een trap met drie treden.
 
-**b.**
+**b.** (T1)
 
 1. 4 × 4 = 16 opdrachten.
 2. Een vierkant met zijden van 3 vakjes (van E1 naar E4, B4, B1 en terug naar E1). De robot eindigt op E1 en kijkt omhoog, precies zoals hij begon.
 
-**c.** Bijvoorbeeld:
+**c.** (T2) Bijvoorbeeld:
 
 ```text
 herhaal 2 keer:
@@ -93,7 +93,7 @@ Twee keer `draai links` in plaats van twee keer `draai rechts` is even goed. Vee
 
 ## Opdracht 5
 
-**a.**
+**a.** (T2)
 
 ```text
 herhaal 2 keer:
@@ -107,15 +107,15 @@ herhaal 2 keer:
 
 De robot loopt A1, A4, B4, B1, A1 en kijkt aan het eind weer omhoog. `herhaal 4 keer` kan hier niet, want de zijden zijn niet even lang: het stuk dat zich herhaalt is een lange zijde plus een korte zijde.
 
-**b.** De kijkrichting: de robot draait vier keer een kwartslag naar rechts. Dat is samen een hele draai, dus hij kijkt weer zoals aan het begin. De plek: hij loopt n vakjes in elk van de vier richtingen. De n vakjes omhoog en de n vakjes omlaag heffen elkaar op, en de n vakjes naar rechts en naar links ook.
+**b.** (I) De kijkrichting: de robot draait vier keer een kwartslag naar rechts. Dat is samen een hele draai, dus hij kijkt weer zoals aan het begin. De plek: hij loopt n vakjes in elk van de vier richtingen. De n vakjes omhoog en de n vakjes omlaag heffen elkaar op, en de n vakjes naar rechts en naar links ook.
 
-**c.** Ja. Drie keer `draai rechts` komt op hetzelfde neer als één keer `draai links`. De stappenplannen worden langer, maar alles blijft mogelijk. Eén van de twee draaiopdrachten is dus genoeg. `vooruit` kan de robot niet missen: zonder die opdracht komt hij nooit van zijn vakje af. Ook minstens één draaiopdracht is nodig, anders kan hij alleen rechtdoor.
+**c.** (I) Ja. Drie keer `draai rechts` komt op hetzelfde neer als één keer `draai links`. De stappenplannen worden langer, maar alles blijft mogelijk. Eén van de twee draaiopdrachten is dus genoeg. `vooruit` kan de robot niet missen: zonder die opdracht komt hij nooit van zijn vakje af. Ook minstens één draaiopdracht is nodig, anders kan hij alleen rechtdoor.
 
-**d.** m + k + 1 opdrachten: m keer `vooruit`, één keer `draai rechts` en k keer `vooruit`. Korter kan niet. Elke `vooruit` verplaatst de robot één vakje, en de vlag ligt m + k vakjes weg, dus er zijn minstens m + k keer `vooruit` nodig. En omdat de robot zowel omhoog als naar rechts moet, moet hij minstens één keer draaien. Controle met opdracht 1: k = 3 en m = 3 geeft 7.
+**d.** (I) m + k + 1 opdrachten: m keer `vooruit`, één keer `draai rechts` en k keer `vooruit`. Korter kan niet. Elke `vooruit` verplaatst de robot één vakje, en de vlag ligt m + k vakjes weg, dus er zijn minstens m + k keer `vooruit` nodig. En omdat de robot zowel omhoog als naar rechts moet, moet hij minstens één keer draaien. Controle met opdracht 1: k = 3 en m = 3 geeft 7.
 
 ## Opdracht 6
 
-**a.**
+**a.** (T2)
 
 ```text
 herhaal 4 keer:
@@ -127,7 +127,7 @@ herhaal 4 keer:
 
 De robot eindigt op E5 en kijkt omhoog.
 
-**b.** Eigen antwoord. Controleer het door het stappenplan van de maker zelf uit te voeren.
+**b.** (T2) Eigen antwoord. Controleer het door het stappenplan van de maker zelf uit te voeren.
 
 ## Controlemomenten in de les
 
@@ -143,10 +143,14 @@ De robot eindigt op E5 en kijkt omhoog.
 
 ## Exit-ticket
 
-1. Op C2, de robot kijkt naar rechts. (A1, A2, draaien, B2, C2.)
-2. `vooruit, vooruit, draai rechts, vooruit`. Regel 2 en 3 wisselen van plek: de robot moet eerst naar rij 3 en dan pas draaien. De robot eindigt dan op B3.
-3. ```text
+1. (T1) Doel 1. Op C2, de robot kijkt naar rechts. (A1, A2, draaien, B2, C2.) Veelgemaakte fouten: B2 (één `vooruit` gemist) of C1 (de eerste `vooruit` gemist), of "naar links" (links en rechts vanuit jezelf).
+2. (T2) Doel 2. `vooruit, vooruit, draai rechts, vooruit`. Regel 2 en 3 wisselen van plek: de robot moet eerst naar rij 3 en dan pas draaien. De robot eindigt dan op B3. Veelgemaakte fouten: "ga naar rechts" schrijven (die opdracht kent de robot niet), of de draai vergeten.
+3. (T2) Doel 3. Goed:
+
+   ```text
    herhaal 2 keer:
        vooruit
        draai links
    ```
+
+   Veelgemaakte fouten: `herhaal 4 keer` (het aantal regels in plaats van het aantal rondes), of de regels er niet onder laten inspringen.

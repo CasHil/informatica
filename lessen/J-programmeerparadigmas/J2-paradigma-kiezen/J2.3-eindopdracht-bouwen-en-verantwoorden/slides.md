@@ -31,6 +31,8 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit J2.1. Iedereen schrijft een letter, op m
 Goed: A. Een keuze zonder het probleem is een gok: de zin zegt niet waar het probleem om vraagt (J2.1: "Je kiest op grond van het probleem").
 Wie B, C of D kiest, zoekt een stuk code. De vraag gaat over de redenering: ook al staat er een klasse of een lus in, het probleem blijft ontbreken.
 Vervolgvraag: "Wat is er nog meer zwak aan deze zin?" "Sneller": zonder meting, en zonder reden. Ophalen van J2.1: zwak argument.
+Tweede vraag, mondeling, uit D2.3: de functie gemiddelde uit J2.2 krijgt een lege lijst. Wat gebeurt er? Goed: ZeroDivisionError, want len is 0. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Dit is het randgeval dat straks in de tests hoort.
+Was bij het exit-ticket van J2.2 vraag 3 minder dan 80% goed? Dan laat ik hierna een vergelijking met reden uit de antwoorden van J2.2 zien.
 Brugzin: "Vandaag begint jouw eindopdracht. Het gaat vooral om dit: een keuze kunnen verdedigen."
 -->
 
@@ -49,6 +51,7 @@ Stap 2 (0:06 tot 0:10). Ik vraag: "Wat heeft Noor wat Sam niet heeft?" Leerlinge
 Rij 1: probleem. Rij 2: twee criteria met reden (Sam noemt "nieuwer en sneller": zwak argument uit J2.1). Rij 3: nadeel. Rij 4: alternatief. Rij 5: bewijs ("ik heb het getest" is een bewering; "zes tests, alle groen" is een bewijs).
 Stap 3 (0:10 tot 0:11). Een leerling vat samen: wat moet jouw verantwoording hebben? Ik schrijf de vijf woorden op het bord. Pas daarna slide 4.
 Beide programma's werken even goed. Het verschil zit alleen in de verantwoording. Dat is de les van deze eindopdracht.
+Zeg waarop de klas let: welke van de vijf dingen staat in de tekst. Een leerling verklaart waarom Noors rij een vinkje krijgt.
 -->
 
 ---
@@ -71,14 +74,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een probleem kiezen en je paradigma verdedigen
-- Zeggen waarop je werk wordt beoordeeld
-- Een plan maken dat in je uren past
+- Kiezen: drie vragen en een reden
+- Uitleggen: waarop je werk wordt beoordeeld
+- Opstellen: een plan dat in je uren past
 
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). De doelen komen na de ontdekking: de klas heeft zelf de vijf dingen gevonden.
+DOELEN (0:11 tot 0:12). De doelen komen na de ontdekking: de klas heeft zelf de vijf dingen gevonden. Per doel een werkwoord en hoe je het laat zien: kiezen (analyseren), uitleggen (begrijpen), opstellen (creëren).
 Waarom dit ertoe doet: je werkt nu thuis aan een groot stuk werk, zonder dat ik naast je zit. Wie een plan en een beoordeling heeft, weet elke avond wat de volgende stap is.
 Koppel: doel 1 hoort bij controle 4 (drie vragen) en het exit-ticket, doel 2 bij controle 1 en 2, doel 3 bij controle 3 en het planblad.
 -->
@@ -95,7 +98,7 @@ Koppel: doel 1 hoort bij controle 4 (drie vragen) en het exit-ticket, doel 2 bij
 UITLEG stap 1 (0:12 tot 0:15). Eén nieuw idee: de opdracht heeft drie onderdelen, en één regel.
 Onderdeel 1: de kern van het programma, in het paradigma dat bij je probleem past. Onderdeel 2: één onderdeel (havo: één functie of methode; vwo: de kern) ook in een tweede paradigma, om te vergelijken. Onderdeel 3: een verantwoording van één pagina (havo) of anderhalf (vwo) met de vijf dingen.
 De regel: minstens één van de twee versies is functioneel of objectgeoriënteerd. Een programma dat alleen imperatief is, past niet bij eindterm J1.
-Het kan dat je tot de conclusie komt dat imperatief eigenlijk het best past. Dat mag, mits je het goed verdedigt en je vergelijkingsstuk functioneel of objectgeoriënteerd is.
+Het kan dat je tot de conclusie komt dat imperatief eigenlijk het best past. Dat mag, mits je het goed verdedigt en je tweede versie functioneel of objectgeoriënteerd is.
 Wijs op het werkblad: het menu met vijf problemen, elk met gegevens en eisen.
 -->
 
@@ -211,7 +214,7 @@ Klik 1: "Eerst het probleem in één zin: een sportclub houdt leden en hun aanwe
 Klik 2: "Dan de drie vragen. Blijven er dingen bestaan die veranderen? Ja: elk lid heeft een aanwezigheid die groeit. Gaan gegevens door een reeks bewerkingen? Nee, niet vooral. Vaste volgorde van stappen? Nee. Eén keer ja."
 Klik 3: "Dus objectgeoriënteerd, en ik zeg erbij waarom: elk lid heeft een toestand."
 Klik 4: "Wat kost het? Meer regels vooraf. En wat is het alternatief? Een lijst van dictionaries; voor tien leden kan dat ook, maar de regels over aanwezigheid verspreiden zich. Ik schrijf beide op, want zonder nadeel heb ik hoogstens niveau 1."
-Klik 5: "Dan de uren. Ik heb drie uur. Eerste uur de kern met tests. Tweede uur het vergelijkingsstuk. Derde uur de verantwoording en de controle. Ik zet erbij wanneer ik de kern aan jou laat zien: dat is mijlpaal 2."
+Klik 5: "Dan de uren. Ik heb drie uur. Eerste uur de kern met tests. Tweede uur de tweede versie. Derde uur de verantwoording en de controle. Ik zet erbij wanneer ik de kern aan jou laat zien: dat is mijlpaal 2."
 Wat er niet bij komt: geen volledige oplossing van het sportclub-probleem.
 -->
 
@@ -251,14 +254,23 @@ Mijlpaal 1: ik loop langs, lees het planblad (probleem, drie vragen, keuze met r
 
 # Zelfstandig: begin met de gegevens
 
-1. Zet de gegevens in je programma
-2. Schrijf de eerste functie of klasse
-3. Schrijf er één test bij
+- Gegevens, eerste functie, één test
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, buur, dan ik
+- Klaar? Schrijf een tweede test
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Wat niet af is, is huiswerk.
+
+</div>
 
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG (0:37 tot 0:46). Alleen starten als controle 3 en 4 goed gingen. Anders eerst planblad klassikaal en dit deel inkorten.
+ZELFSTANDIG (0:37 tot 0:46). Begin pas als controle 3 en 4 goed gingen. Anders eerst planblad klassikaal en dit deel inkorten.
+Ik zeg de zes punten: wat (gegevens, eerste functie of klasse, één test), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is, is huiswerk) en klaar (een tweede test).
+Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan het planblad. Ik vraag onderweg: "Hoe controleer je dat je eerste functie klopt?"
 Reken drie minuten voor opstarten van computer en Python. Daarna: gegevens (de lijst), de eerste functie of klasse, één test. Wat niet af is, is huiswerk.
 Ik loop eerst langs wie bij een controle twijfelde.
 -->
@@ -275,5 +287,6 @@ AFSLUITING (0:46 tot 0:50). Briefje, naam erop, bij de deur inleveren. 4 minuten
 Vraag 1 (doel 1 en 3): probleem, drie vragen, keuze, uren in drie zinnen. Vraag 2: de data van mijlpaal 2 en 3 (zie de inleverdata op het werkblad).
 Mijlpaal 2: de kern draait en de tests staan, digitaal ingeleverd op de afgesproken datum; ik geef binnen drie werkdagen één opmerking. Mijlpaal 3: alles ingeleverd. Mijlpaal 4: het gesprek (5 minuten) staat gepland door mij; ik zeg wanneer.
 Laatste woord: je mag hulp vragen om iets te begrijpen; je code en je verantwoording zijn van jou. Mocht je vastlopen: mail me met je test en wat je al hebt geprobeerd, voor de tweede inleverdatum.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 1, dan bespreek ik de plannen apart met die leerlingen, voor mijlpaal 2.
 Dit is de laatste les van thema J. Geen vooruitblik op een volgende les in dit thema.
 -->

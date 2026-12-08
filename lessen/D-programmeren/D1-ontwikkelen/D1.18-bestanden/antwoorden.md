@@ -11,7 +11,7 @@ In deze antwoorden staat `\n` voor het regeleinde, als het ertoe doet waar het p
 
 ## Opdracht 1
 
-**a.**
+**a.** (T1)
 
 ```text
 - brood
@@ -21,7 +21,7 @@ In deze antwoorden staat `\n` voor het regeleinde, als het ertoe doet waar het p
 
 Geen lege regels ertussen: `strip()` haalt het regeleinde van elke regel af, en `print` zet er zelf één.
 
-**b.** Vijf regels:
+**b.** (T1) Vijf regels:
 
 ```text
 brood
@@ -33,7 +33,7 @@ thee
 
 `"a"` laat de drie regels staan. Achter melk staat een regeleinde, achter thee niet. Precies: `brood\nkaas\nappels\nmelk\nthee`.
 
-**c.** Twee regels:
+**c.** (T1) Twee regels:
 
 ```text
 brood
@@ -50,15 +50,15 @@ Veelgemaakte fouten:
 
 ## Opdracht 2
 
-**a.** In `hobbys.txt` staan drie regels: voetbal, gamen, tekenen. Op het scherm staat alleen `Klaar`: `write` schrijft naar het bestand, niet naar het scherm.
+**a.** (T1) In `hobbys.txt` staan drie regels: voetbal, gamen, tekenen. Op het scherm staat alleen `Klaar`: `write` schrijft naar het bestand, niet naar het scherm.
 
 Kan de leerling het bestand niet vinden, dan is het programma niet bewaard, of in een andere map bewaard dan gedacht.
 
-**b.** Na nog een keer uitvoeren met `"w"`: nog steeds 3 regels. `"w"` maakt het bestand eerst leeg en schrijft dan de drie hobby's opnieuw. Met `"a"`, twee keer uitgevoerd: 9 regels (3, dan 6, dan 9). `"a"` laat staan wat er staat en schrijft erachter.
+**b.** (T2) Na nog een keer uitvoeren met `"w"`: nog steeds 3 regels. `"w"` maakt het bestand eerst leeg en schrijft dan de drie hobby's opnieuw. Met `"a"`, twee keer uitgevoerd: 9 regels (3, dan 6, dan 9). `"a"` laat staan wat er staat en schrijft erachter.
 
-**c.** Eén regel: `voetbalgamentekenen`. `write` schrijft precies de tekens die je geeft. Zonder `\n` komt de volgende tekst er direct achter.
+**c.** (T2) Eén regel: `voetbalgamentekenen`. `write` schrijft precies de tekens die je geeft. Zonder `\n` komt de volgende tekst er direct achter.
 
-**d.**
+**d.** (T1)
 
 ```python
 with open("hobbys.txt", encoding="utf-8") as bestand:
@@ -72,7 +72,7 @@ Veelgemaakte fout: `print(regel)` zonder `strip()`. Dan staat er een lege regel 
 
 ## Opdracht 3
 
-**a.** Eén mogelijke oplossing:
+**a.** (T2) Eén mogelijke oplossing:
 
 ```python
 naam = input("Wie ben jij? ")
@@ -98,7 +98,7 @@ De modus is `"a"`: de namen van de vorige keren moeten blijven staan. Met `"w"` 
 
 Punten om op te letten: twee keer `with open`, eerst om te schrijven en daarna om te lezen. Lezen en schrijven in hetzelfde blok doen we niet.
 
-**b.**
+**b.** (T2)
 
 ```python
 naam = input("Wie ben jij? ")
@@ -116,7 +116,7 @@ print("Er zijn", teller, "gasten.")
 
 `teller = 0` staat vóór de lus, zoals het totaal in D1.8. De teller staat na het blok van `with` nog gewoon in het geheugen.
 
-**c.** Eén mogelijke oplossing:
+**c.** (I) Eén mogelijke oplossing:
 
 ```python
 naam = input("Wie ben jij? ")
@@ -151,7 +151,7 @@ Zonder tip 2 geeft de eerste keer uitvoeren in een lege map: `FileNotFoundError:
 
 ## Opdracht 4
 
-**a.** Twee regels:
+**a.** (T1) Twee regels:
 
 ```text
 eentwee
@@ -160,15 +160,15 @@ drie
 
 Precies: `eentwee\ndrie\n`. Achter `een` staat geen regeleinde.
 
-**b.** Eén regel: `vier`. `"w"` maakt het bestand elke keer eerst leeg. Twee keer uitvoeren geeft hetzelfde als één keer.
+**b.** (T1) Eén regel: `vier`. `"w"` maakt het bestand elke keer eerst leeg. Twee keer uitvoeren geeft hetzelfde als één keer.
 
-**c.** `5 4`. In `regel` zit `"vier\n"`: vier letters en het regeleinde, samen vijf tekens. `strip()` haalt het regeleinde eraf: vier tekens.
+**c.** (T2) `5 4`. In `regel` zit `"vier\n"`: vier letters en het regeleinde, samen vijf tekens. `strip()` haalt het regeleinde eraf: vier tekens.
 
-**d.** Het bestand is geopend zonder modus, dus om te lezen. Dan mag je er niet in schrijven. Oplossing: de modus erbij zetten, `"a"` om erachter te schrijven of `"w"` om opnieuw te beginnen.
+**d.** (T2) Het bestand is geopend zonder modus, dus om te lezen. Dan mag je er niet in schrijven. Oplossing: de modus erbij zetten, `"a"` om erachter te schrijven of `"w"` om opnieuw te beginnen.
 
 ## Opdracht 5
 
-**a.**
+**a.** (T2)
 
 1. De laatste regel van de foutmelding:
 
@@ -187,7 +187,7 @@ Precies: `eentwee\ndrie\n`. Achter `een` staat geen regeleinde.
 
    Daarna print het eerste programma `De highscore is 0`.
 
-**b.** Eén mogelijke oplossing:
+**b.** (T2) Eén mogelijke oplossing:
 
 ```python
 with open("highscore.txt", encoding="utf-8") as bestand:
@@ -208,7 +208,7 @@ Met de scores 12, 8 en 20 achter elkaar: eerst `De highscore is 0` en `Nieuw rec
 
 `int(regel.strip())` maakt van de tekst `"12"` het getal 12. (`int("12\n")` werkt toevallig ook, omdat `int` witruimte aan de randen negeert. We schrijven `strip()` toch, zodat het patroon bij lezen altijd hetzelfde is.)
 
-**c.**
+**c.** (I)
 
 1. De foutmelding eindigt met:
 
@@ -222,7 +222,7 @@ Met de scores 12, 8 en 20 achter elkaar: eerst `De highscore is 0` en `Nieuw rec
 
 ## Opdracht 6
 
-**a, b en c.** Eén mogelijke oplossing:
+**a, b en c.** (T2) Eén mogelijke oplossing:
 
 ```python
 leerlingen = []
@@ -251,7 +251,7 @@ Bij b: zonder `float()` print Python `'cijfer': '6.5'`, met aanhalingstekens. Da
 
 `regel.strip().split(";")` lees je van links naar rechts: eerst het regeleinde eraf, dan knippen. Zonder `strip()` zou het laatste stuk `"6.5\n"` zijn. (`float` kan daar toevallig tegen, een vergelijking als `delen[1] == "4A"` op het laatste stuk van een regel niet.)
 
-**d.** Onderaan het programma:
+**d.** (T2) Onderaan het programma:
 
 ```python
 with open("cijfers.txt", "a", encoding="utf-8") as bestand:
@@ -262,13 +262,13 @@ Bij de tweede keer uitvoeren leest het programma vijf leerlingen en is het gemid
 
 Valkuil: staat er in `cijfers.txt` geen regeleinde achter de laatste regel (de leerling drukte in de teksteditor niet op Enter na `Yara;4B;7.0`), dan komt Tess achter Yara op dezelfde regel: `Yara;4B;7.0Tess;4A;7.5`. De tweede keer uitvoeren stopt dan met `ValueError: could not convert string to float: '7.0Tess'`. Het werkblad waarschuwt hiervoor. Het is dezelfde fout als bij moment 2 in de les: `"a"` schrijft precies achter het laatste teken. Herstellen: het bestand openen in de teksteditor en de regel op de goede plaats splitsen.
 
-**e.** Een spatie kan ook in een gegeven zelf voorkomen, bijvoorbeeld in een naam als "Anne Fleur" of "Van Dijk". `split(" ")` zou die naam in twee stukken knippen, en dan staat de klas op de verkeerde plek. Een puntkomma komt in namen, klassen en cijfers niet voor.
+**e.** (I) Een spatie kan ook in een gegeven zelf voorkomen, bijvoorbeeld in een naam als "Anne Fleur" of "Van Dijk". `split(" ")` zou die naam in twee stukken knippen, en dan staat de klas op de verkeerde plek. Een puntkomma komt in namen, klassen en cijfers niet voor.
 
 Voor de docent: dit is in het klein wat een csv-bestand is. De `csv`-module en databases komen later; hier gaat het erom dat leerlingen zien dat een tabel in een tekstbestand past, en dat lezen het omgekeerde is van schrijven.
 
 ## Opdracht 7
 
-Eén mogelijke oplossing:
+(I) Eén mogelijke oplossing:
 
 ```python
 def lees_lijst():
@@ -308,7 +308,7 @@ Dit is het hele patroon van de les in één programma: teruglezen bij de start, 
 
 ## Exit-ticket
 
-1. Een lijst staat in het geheugen van het programma, en het geheugen wordt leeg als het programma stopt. Een bestand staat op de schijf en blijft daar tot iemand het weghaalt of overschrijft.
-2. `["kat", "hond"]`: een lijst met twee teksten, zonder regeleinde, dankzij `strip()`. Fout die veel zegt: `["kat\n", "hond\n"]` (strip vergeten) of `"kat hond"` (één tekst in plaats van een lijst).
-3. Eén regel: vis. `"w"` maakt het bestand eerst leeg; kat en hond zijn weg. Wie drie dieren opschrijft, haalt `"w"` en `"a"` door elkaar.
+1. (R) Doel 1. Een lijst staat in het geheugen van het programma, en het geheugen wordt leeg als het programma stopt. Een bestand staat op de schijf en blijft daar tot iemand het weghaalt of overschrijft. Veelgemaakte fouten: alleen "een lijst verdwijnt" zonder reden, of denken dat een bestand ook verdwijnt als het programma stopt.
+2. (T1) Doel 2. `["kat", "hond"]`: een lijst met twee teksten, zonder regeleinde, dankzij `strip()`. Fout die veel zegt: `["kat\n", "hond\n"]` (strip vergeten) of `"kat hond"` (één tekst in plaats van een lijst).
+3. (T1) Doel 3. Eén regel: vis. `"w"` maakt het bestand eerst leeg; kat en hond zijn weg. Wie drie dieren opschrijft, haalt `"w"` en `"a"` door elkaar.
 4. Eigen antwoord.

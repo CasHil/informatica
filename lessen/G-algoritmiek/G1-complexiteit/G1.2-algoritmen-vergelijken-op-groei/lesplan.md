@@ -24,13 +24,13 @@ Wat deze les niet doet: n!, grafen en echt moeilijke problemen (G1.3 en verder),
 
 Aan het eind van deze les kan de leerling:
 
-1. de groeiklassen log₂ n, n, n · log₂ n, n², n³ en 2ⁿ van langzaam naar snel groeiend ordenen en lineair zoeken, binair zoeken, selection sort en merge sort aan hun groeiklasse koppelen;
-2. berekenen tot welk n een algoritme met een gegeven groeiklasse binnen een gegeven aantal stappen klaar is, en uitleggen wat een snellere computer per groeiklasse oplevert;
-3. twee algoritmen vergelijken door het n te berekenen waar ze evenveel stappen doen, en uitleggen dat voor grote n de groeiklasse zwaarder weegt dan de vaste factor.
+1. de groeiklassen log₂ n, n, n · log₂ n, n², n³ en 2ⁿ van langzaam naar snel groeiend **ordenen** (begrijpen). Je laat het zien door ze op volgorde te schrijven;
+2. **berekenen** tot welk n een algoritme met een gegeven groeiklasse binnen een gegeven aantal stappen klaar is (toepassen). Je laat het zien door dat n op te schrijven na wortel, verdubbelen of proberen;
+3. twee algoritmen **vergelijken** door bij een gegeven n hun aantal stappen te berekenen en het kruispunt te vinden (toepassen). Je laat het zien door op te schrijven welk algoritme wint en met hoeveel stappen.
 
 Waarom dit ertoe doet: wie een algoritme kiest voor veel gegevens, moet eerst naar de groei kijken. Een slimmer algoritme levert meer op dan een snellere computer, en dat is de reden dat informatici zoveel moeite doen voor de algoritmen die we kennen.
 
-De doelen komen op slide 6, na de ontdekking: de leerlingen zien eerst zelf dat merge sort in dezelfde seconde bijna 900 keer zoveel getallen sorteert.
+De doelen komen op slide 6, na de ontdekking: de leerlingen zien eerst zelf dat merge sort in dezelfde seconde bijna 900 keer zoveel getallen sorteert. De slide toont per doel het werkwoord en het criterium. Het koppelen van algoritmen aan hun groeiklasse (opdracht 2a) en wat een snellere computer oplevert (slide 12) horen bij de uitleg, maar zijn geen doelen die ik toets.
 
 ## Lesverloop in één oogopslag
 
@@ -47,7 +47,9 @@ De doelen komen op slide 6, na de ontdekking: de leerlingen zien eerst zelf dat 
 | 0:34 | Zelfstandig werken | 16 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:46 | Afsluiting | 17, 18 | Exit-ticket, vooruitblik | Vult briefje in |
 
-Tijdsom: 3 + 8 + 1 + 5 + 6 + 2 + 4 + 5 + 12 + 4 = 50 minuten (ontdekken 8: slide 3 twee, slide 4 vijf, slide 5 één; uitleg stap 1 vijf met controle 1 erin; voordoen vijf plus controle 2 is zes; stap 2 twee; stap 3 drie plus controle 3 is vier; begeleide inoefening vijf met controle 4 erin; zelfstandig twaalf; afsluiting vier).
+Samen: 3 + 8 + 1 + 5 + 6 + 2 + 4 + 5 + 12 + 4 = 50 minuten (ontdekken 8: slide 3 twee, slide 4 vijf, slide 5 één; uitleg stap 1 vijf met controle 1 erin; voordoen vijf plus controle 2 is zes; stap 2 twee; stap 3 drie plus controle 3 is vier; begeleide inoefening vijf met controle 4 erin; zelfstandig twaalf; afsluiting vier).
+
+Het langste stuk uitleg achter elkaar is 5 minuten: het voordoen op slide 10, en ook slide 12 en 13 samen (0:23 tot 0:28), waarin de klas bij elke klik voorspelt.
 
 **Loopt de les uit.** Eerst vervalt slide 12 (de computer die 1000 keer sneller is): ik laat alleen de rij n² en 2ⁿ zien en noem de rest. Dan vervalt de proef n = 44 000 en n = 30 000 000 op slide 4 (ik zeg de uitkomst). Het zelfstandig werken wordt dan tien minuten: opdracht 2 en 4. Controle 1 tot en met 4 en het exit-ticket sla ik nooit over: daar zitten alle drie de doelen.
 
@@ -60,6 +62,7 @@ Tijdsom: 3 + 8 + 1 + 5 + 6 + 2 + 4 + 5 + 12 + 4 = 50 minuten (ontdekken 8: slide
 - C: de leerling koppelt "exponentieel" aan "groot", de fout die ik na het exit-ticket van G1.1 verwachtte ("heel snel").
 - D: de leerling denkt aan een andere naam voor een macht.
 - Als minder dan 80% goed heeft: twee proefjes van G1.1 op het bord, bij n² en 2ⁿ, met n = 10, 11, 20.
+- Tweede vraag, mondeling, uit B1.3: "Je zoekt met binair zoeken in 1000 getallen. Hoeveel vergelijkingen heb je hoogstens nodig?" Tien. Ik wacht minstens drie seconden, kies een leerling met een naamstokje en laat een tweede leerling het in eigen woorden herhalen. Wie 500 of 1000 zegt, denkt aan lineair zoeken. Dit getal heb ik straks nodig bij het halveren op slide 7.
 
 ## Uitleg in kleine stappen
 
@@ -78,6 +81,10 @@ Elke stap brengt één nieuw idee. Tussen de stappen doet de leerling iets.
 2. Slide 4, 5 minuten: zeven proeven met een klik per proef. Voor elke klik zeg ik n, de klas steekt duim omhoog of omlaag voor "past in een seconde". A: 10 000 past, 100 000 niet, 44 000 past net. B: 1 000 000 past, 10 miljoen past, 100 miljoen niet, 30 miljoen past.
 3. Slide 5, 1 minuut: "Bijna 900 keer zoveel." 39 620 077 gedeeld door 44 721 is ongeveer 886.
 
+**Verbinding:** op slide 7 en 8 koppel ik elke groeiklasse aan een algoritme dat ze kennen: binair zoeken (B1.3) is het halveren, lineair zoeken (B1.2), merge sort (B1.6), selection sort (B1.5) en alle teams langslopen (G1.1) staan op de ladder (van vorige lessen naar deze les).
+
+**Demo's.** Bij elke demo voorspelt de klas eerst. Slide 4: de klas let op de as, waar elk streepje tien keer zoveel is; een leerling verklaart waarom B zoveel meer getallen haalt. Slide 7: de klas let op hoe klein het getal blijft; een leerling verklaart waarom een miljard maar dertig keer halveert. Slide 8: de klas let op welke balk het langst wordt; een leerling verklaart waarom 2ⁿ de pagina afloopt. Slide 12: de klas let op hoeveel groter n wordt; een leerling verklaart waarom 2ⁿ er maar 10 bij krijgt. Slide 13: de klas let op wie de minste stappen heeft; een leerling verklaart waarom de winnaar na n = 1000 wisselt.
+
 Ik zeg tot slide 5 niets over n log n. Vragen die helpen: "Waarom past B zoveel meer?" en "Wat gebeurt er met de balk als n tien keer zo groot wordt?"
 
 ## Voordoen (hardop denken)
@@ -95,7 +102,7 @@ Daarna eerlijk: "Ik vraag steeds eerst: wat is het omgekeerde van wat dit algori
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -115,21 +122,30 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 16, 12 minuten.** Alleen starten als moment 3 en 4 goed gingen. Ging moment 4 slecht, dan doe ik opdracht 1c opnieuw klassikaal en de leerlingen doen alleen opdracht 2 en 4.
+**Slide 16, 12 minuten.** Begin pas als moment 3 en 4 goed gingen. Ging moment 4 slecht, dan doe ik opdracht 1c opnieuw klassikaal en de leerlingen doen alleen opdracht 2 en 4.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 2 | Groeiklassen koppelen en n = 1024 invullen | in de les | in de les | 4 |
-| 3 | Een uur: grootste n bij n² en een 100 keer snellere computer | 3a en 3b in de les, 3c huiswerk | niet | 5 |
-| 4 | A: 100 n, B: n²; kruispunt | 4a en 4b in de les, 4c huiswerk | 4a en 4b in de les, 4c huiswerk | 3 |
-| 5 | 20 n log₂ n tegen n²; winst van snellere computers | niet | 5a en 5b in de les, 5c huiswerk | 5 |
-| 6 | Python: vergelijkingen tellen bij selection sort en merge sort | huiswerk | huiswerk | 15 |
+De instructie telt mee in de twaalf minuten en staat ook op de slide:
+
+- Wat: havo opdracht 2, 3a, 3b en 4; vwo opdracht 2, 4, 5a en 5b.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: twaalf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat huiswerk is, doe je thuis.
+- Klaar: opdracht 3c of 6.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 2 | vastzetting | Groeiklassen koppelen en n = 1024 invullen | in de les | in de les | 4 |
+| 3 | verdieping | Een uur: grootste n bij n² en een 100 keer snellere computer | 3a en 3b in de les, 3c huiswerk | niet | 5 |
+| 4 | vastzetting | A: 100 n, B: n²; kruispunt | 4a en 4b in de les, 4c huiswerk | 4a en 4b in de les, 4c huiswerk | 3 |
+| 5 | synthese | 20 n log₂ n tegen n²; winst van snellere computers | niet | 5a en 5b in de les, 5c huiswerk | 5 |
+| 6 | verdieping | Python: vergelijkingen tellen bij selection sort en merge sort | huiswerk | huiswerk | 15 |
 
 Wat in twaalf minuten past, opstarten meegeteld. Havo: werkblad pakken (1 minuut), opdracht 2 (3 minuten), opdracht 3a en 3b (5 minuten), opdracht 4a en 4b (3 minuten). Vwo: werkblad pakken (1 minuut), opdracht 2 (3 minuten), opdracht 4a en 4b (3 minuten), opdracht 5a en 5b (5 minuten). Alles gaat op papier; een rekenmachine mag.
 
 Huiswerk havo: opdracht 3c (4 minuten), 4c (2 minuten) en 6 (15 minuten, computer opstarten meegeteld): ongeveer 20 tot 25 minuten. Huiswerk vwo: opdracht 4c (2 minuten), 5c (6 minuten) en 6 (15 minuten): ongeveer 25 minuten. Opdracht 6 heeft een computer nodig; het bestand [`sorteren.py`](sorteren.py) staat klaar.
 
-Ik loop eerst langs de leerlingen die bij moment 3 of 4 twijfelden.
+Ik loop eerst langs de leerlingen die bij moment 3 of 4 twijfelden. Wie bij moment 3 of 4 onder de balk zat, werkt de eerste minuten met mij aan opdracht 2a, de makkelijkste, en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 en 3 vraag ik "Hoe controleer je dat?", bij 4 en 5 "Wat is je volgende stap?".
 
 ## Afsluiting (exit-ticket)
 
@@ -139,7 +155,7 @@ Ik loop eerst langs de leerlingen die bij moment 3 of 4 twijfelden.
 2. Een algoritme doet n² stappen. De computer doet 10⁹ stappen per seconde. Grootste n in 10 seconden? (doel 2; 10¹⁰ stappen, n = 100 000)
 3. P doet 50 · n² stappen, Q doet 2000 · n. Wie wint bij n = 1000, en met hoeveel stappen? (doel 3; Q: 2 000 000 tegen 50 000 000)
 
-Na de les sorteer ik op vraag 3. Wie P kiest omdat 50 kleiner is dan 2000, heeft niet naar n gekeken. Die leerlingen krijgen aan het begin van G1.3 de ophaalvraag over het kruispunt, die ik in G1.3 op slide 2 heb staan.
+Na de les noteer ik per vraag het percentage. Vraag 1: goed … %, fout … %. Vraag 2: 100 000 … %, 10¹⁰ of 10⁵ zonder n … %, anders … %. Vraag 3: Q … %, P … %. Is minder dan 80% goed bij vraag 3, dan hebben die leerlingen niet naar n gekeken (ze kiezen P omdat 50 kleiner is dan 2000). Ik begin G1.3 dan met de ophaalvraag over het kruispunt op slide 2 van G1.3 en geef daar extra tijd aan.
 
 **Slide 18, 1 minuut.** Vooruitblik: "Wat staat er boven 2ⁿ?" Dat is het begin van G1.3.
 
@@ -152,19 +168,25 @@ Na de les sorteer ik op vraag 3. Wie P kiest omdat 50 kleiner is dan 2000, heeft
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| n · log₂ n is bijna hetzelfde als n² | Zet n · log₂ n naast n² bij ordenen | Ladder bij n = 1000: 9966 tegen een miljoen |
-| Kleine getallen in de tabel bepalen de keuze | Antwoord B op controle 3, of P kiezen op het exit-ticket | Kruising op slide 13: verder rekenen tot n = 1 000 000 |
-| Wortel gebruiken bij elke macht | Antwoord C bij controle 2 | Wat is het omgekeerde van n³? |
-| 2ⁿ en n² zijn bij n = 10 ongeveer gelijk, dus altijd | Antwoord D bij controle 1 | Verdubbelen: n = 20 geeft 400 en ruim een miljoen |
-| Een snellere computer is de oplossing | Zegt dit bij slide 12 | Per klasse laten zien: 2ⁿ maar 10 erbij |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Soort groei van het aantal stappen | groeiklasse | De soort groei waar een algoritme bij hoort, zoals n of n² | Merge sort: n · log₂ n | Het aantal seconden op mijn computer |
+| Hoe vaak je kunt halveren | log₂ n | Hoe vaak je n kunt halveren tot er 1 overblijft | log₂ 1024 = 10 | n gedeeld door 2 |
+| Waar twee algoritmen evenveel doen | kruispunt | Het n waarbij twee algoritmen evenveel stappen doen | 50 · n² en 2000 · n bij n = 40 | Het n waarbij één algoritme klaar is |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| n · log₂ n is bijna hetzelfde als n² | Zet n · log₂ n naast n² bij ordenen | De ladder bij n = 1000 laten zien voordat ze ordenen | Ladder bij n = 1000: 9966 tegen een miljoen | Hypothese |
+| Kleine getallen in de tabel bepalen de keuze | Antwoord B op controle 3, of P kiezen op het exit-ticket | Bij elke tabel vragen "en bij grotere n?" | Kruising op slide 13: verder rekenen tot n = 1 000 000 | Hypothese |
+| Wortel gebruiken bij elke macht | Antwoord C bij controle 2 | Eerst vragen "wat is het omgekeerde van wat dit algoritme doet?" | Wat is het omgekeerde van n³? | Hypothese |
+| 2ⁿ en n² zijn bij n = 10 ongeveer gelijk, dus altijd | Antwoord D bij controle 1 | Altijd twee waarden van n naast elkaar zetten | Verdubbelen: n = 20 geeft 400 en ruim een miljoen | Hypothese |
+| Een snellere computer is de oplossing | Zegt dit bij slide 12 | Eerst laten voorspellen wat 1000 keer sneller oplevert | Per klasse laten zien: 2ⁿ maar 10 erbij | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- G1.2` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachines.
-- [`sorteren.py`](sorteren.py) voor opdracht 6, klaar te zetten in de digitale leeromgeving (bijvoorbeeld Thonny). Er komt geen foutmelding voor, dus er is geen verschil tussen Python 3.11 en oudere versies.
+- Wisbordjes en stiften (de controlemomenten), briefjes voor het exit-ticket, rekenmachines (doel 2: wortel en machten).
+- [`sorteren.py`](sorteren.py) voor opdracht 6 (doel 3: twee algoritmen vergelijken op echte tellingen), klaar te zetten in de digitale leeromgeving (bijvoorbeeld Thonny). Er komt geen foutmelding voor, dus er is geen verschil tussen Python 3.11 en oudere versies.
 - Slide 4, 7, 8, 10, 12 en 13 hangen alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.
 - Gebruikte feiten: 10⁹ stappen per seconde is de rekenafspraak van G1.1. n · log₂ n is een bovengrens voor merge sort (bij 8 getallen 24, de echte telling in B1.6 is 17). Het aantal atomen in het heelal, ongeveer 10⁸⁰, is een veelgebruikte schatting; nakijken: de bron is niet geraadpleegd.

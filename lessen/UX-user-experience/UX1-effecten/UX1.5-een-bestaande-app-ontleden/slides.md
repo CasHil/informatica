@@ -32,6 +32,7 @@ Schrijf de letter op je wisbordje.
 VOORKENNIS (0:00 tot 0:03). Ophalen uit UX1.4: de drie soorten misleidend ontwerp.
 Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken. Goed: A (druk, effect voelen).
 Wie B kiest: moeite gaat over hoe lastig iets is; hier is het een getal. Wie C kiest: het staat er juist heel zichtbaar. Wie D kiest: het klopt niet, dus niet eerlijk.
+Tweede vraag mondeling, uit F2.2: "Waaraan verdient een gratis app, en wat wil die app dan van jouw kijktijd?" Aan je aandacht, via advertenties; hij wil dat je langer blijft. Ik kies de leerling met een naamstokje en wacht minstens drie seconden. Ik heb dit straks nodig bij "voor wie".
 Brug: "Vorige les zochten we ontwerp dat tegen je werkt. Vandaag gaan we alle ontwerpkeuzes zoeken, ook de gewone."
 -->
 
@@ -56,7 +57,7 @@ clicks: 8
 <Ontleedscherm />
 
 <!--
-ONTDEKKEN (0:05 tot 0:09). Eén klik per keuze. De klas zegt eerst of ze hem hadden.
+ONTDEKKEN (0:05 tot 0:09). Eén klik per keuze. De klas zegt eerst of ze hem hadden. Zeg waarop de klas let: welke keuzes had je gemist, en wat staat er juist niet. Een leerling verklaart waarom de twee ontbrekende keuzes het moeilijkst te vinden zijn.
 Bij klik 1 tot en met 6: dit zijn dingen die er staan. Bij klik 7 en 8: dingen die er juist niet staan (geen klok, geen einde). Vraag bij klik 7: "Hoe weet je hoe lang je al kijkt?" Bij klik 8: "Wanneer houdt Flitsfilm vanzelf op?"
 Telling op het bord: hoeveel hadden er 6 of meer? Wie wel alle zes die er staan vond maar niet de twee die ontbreken: dat is de ontdekking.
 Ik noem nog geen effecten; dat komt na de volgende slide.
@@ -119,14 +120,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Zes ontwerpkeuzes op een scherm aanwijzen
-- Bij een keuze het effect en de winnaar noemen
-- Zeggen hoe je een verwacht effect controleert
+- Aanwijzen: zes keuzes, ook weggelaten
+- Ontleden: keuze, effect, voor wie
+- Beschrijven: wat je zou tellen
 
 </Stagger>
 
 <!--
-DOELEN (0:14 tot 0:15). De doelen komen bewust na de ontdekking: de klas heeft het idee dat alles een keuze is dan zelf gevonden.
+DOELEN (0:14 tot 0:15). De doelen komen bewust na de ontdekking: de klas heeft het idee dat alles een keuze is dan zelf gevonden. De slide toont per doel het werkwoord en het criterium.
 Waarom dit ertoe doet: eindterm P1 vraagt dat je de relatie tussen ontwerpkeuzes en effecten uitlegt. Wie een app kan ontleden, kan uitleggen waarom hij werkt zoals hij werkt, en kan het beter doen in UX2.
 -->
 
@@ -200,7 +201,7 @@ clicks: 4
 UITLEG stap 3 (0:22 tot 0:25). Eén nieuw idee: het meetteken. Dat een verwacht effect geen bewijs is, kennen ze uit UX1.1; nu zeg je hoe je het zou controleren.
 Per klik één rij. Bij klik 2 zeg ik letterlijk: "Ik verwacht. Ik heb het niet gemeten."
 Bij klik 4: een meetteken is iets wat je kunt zien of tellen: hier de kijktijd van twee groepen. Hoe je zo'n test goed doet, komt hier niet aan bod.
-Zeg erbij: het effect kan bij jou anders zijn dan bij je buurman. Een verwacht effect is een gemiddelde gok.
+Zeg erbij: het effect kan bij jou anders zijn dan bij je buur. Een verwacht effect is een gemiddelde gok.
 -->
 
 ---
@@ -244,13 +245,21 @@ Minder dan 80% goed: stap 1 nog eens op het bord, met de ketting "omdat, daardoo
 
 - Havo: opdracht 1 en 2
 - Vwo: opdracht 1 tot en met 3
-- Gebruik: keuze, effect, voor wie
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 4. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="14" />
 
 <!--
-ZELFSTANDIG WERKEN (0:31 tot 0:45). Alleen starten als controle 2 tot en met 5 goed gingen. Zo niet: opdracht 1, keuze 1 klassikaal.
-Ik loop eerst langs de leerlingen die bij een controle twijfelden. Ik vraag: "Zeg het in de vorm omdat, daardoor."
+ZELFSTANDIG WERKEN (0:31 tot 0:45). Begin pas als controle 2 tot en met 5 goed gingen. Gingen ze niet goed, doe dan opdracht 1, deel 1 klassikaal.
+Ik zeg de zes punten: wat (de route; steeds keuze, effect, voor wie), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4).
+Wie bij controle 2 tot en met 5 fout had, werkt eerst met mij aan opdracht 1, deel 1. Ik loop eerst langs de leerlingen die bij een controle twijfelden. Ik vraag: "Zeg het in de vorm omdat, daardoor." en "Hoe controleer je dat het effect bij de keuze past?"
 De rest van opdracht 1 en opdracht 4 zijn huiswerk. Geen computer nodig.
 -->
 
@@ -265,7 +274,7 @@ De rest van opdracht 1 en opdracht 4 zijn huiswerk. Geen computer nodig.
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 (doel 2) keuze: de reeks met een vlam. Effect: voelen (je wilt de reeks niet kwijt) en doen (je gaat nog even lopen). Voor wie: de app, jij als je hierdoor echt vaker loopt. 2 (doel 1) bijvoorbeeld: een rustdag, een einde van de dag, een knop om de reeks te pauzeren. 3 (doel 3) tel hoeveel dagen mensen lopen met en zonder reeks.
-Ik sorteer de briefjes op vraag 3. Veel fouten betekent: UX2 begin ik met één extra voorbeeld van "ik verwacht".
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 3, dan begin ik UX2.1 met één minuut waarin de klas een verwachting omzet in "ik verwacht dat … en ik tel …".
 -->
 
 ---

@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Je hebt een liniaal en een potlood nodig. Een rekenmachine mag bij opdracht 2d.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: snel of zoeken? (huiswerk, of in de les als je moment 2 lastig vond)
 
 Valt het doel direct op (één kenmerk is anders), of moet je zoeken (een combinatie)? Vul in en noem het kenmerk.
@@ -77,4 +79,4 @@ Een webshop kleurt vijf elementen op de pagina geel: de knop, de korting, de tit
 
 ## Opdracht 6: je eigen app (extra)
 
-Kies een scherm uit een app die je vaak gebruikt. Voorspel in welke volgorde de blik gaat (nummer 1 tot 5) en schrijf per nummer het kenmerk. Laat je buurman het scherm drie seconden zien en vraag wat hij nog weet. Klopt het met je voorspelling? Schrijf in twee zinnen waarom wel of niet.
+Kies een scherm uit een app die je vaak gebruikt. Voorspel in welke volgorde de blik gaat (nummer 1 tot 5) en schrijf per nummer het kenmerk. Laat je buur het scherm drie seconden zien en vraag wat hij nog weet. Klopt het met je voorspelling? Schrijf in twee zinnen waarom wel of niet.

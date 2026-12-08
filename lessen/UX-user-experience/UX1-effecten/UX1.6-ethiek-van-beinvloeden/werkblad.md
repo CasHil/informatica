@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Alle apps, winkels en personen op dit blad zijn verzonnen.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 **De drie toetsen** voor een ontwerp dat je iets laat denken, doen of voelen:
 
 1. **Hardop:** werkt het nog als de maker het hardop zegt?

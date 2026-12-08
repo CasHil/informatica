@@ -33,6 +33,8 @@ VOORKENNIS (0:00 tot 0:04). Ophalen uit E1.3: de processor voert instructies van
 Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Wie A kiest, denkt dat de processor Python leest. Dat is de vraag van vandaag: je gaat zelf ontdekken waarom dat niet kan.
 Wie D kiest, verwart processor en besturingssysteem (E1.4): het besturingssysteem is ook een programma en heeft ook instructies nodig.
+Tweede vraag mondeling, een traceervraag uit D1.2: "n = 4, daarna n = n + 1, daarna print(n). Wat komt er op het scherm?" (5). Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
+Was minder dan 80% goed bij vraag 1 van het exit-ticket van E1.4, dan besteed ik eerst één minuut aan de beurten van Spel en Muziek.
 Zeg na de klik: "Maar jij schrijft print(b). Hoe komt dat bij de processor?"
 -->
 
@@ -92,15 +94,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen waarom een programma vertaald moet worden
-- Een interpreter en een compiler vergelijken
-- Vertellen wat Python tussendoor maakt
+- Uitleggen: waarom een programma vertaald moet worden
+- Vergelijken: een interpreter en een compiler
+- Benoemen: wat Python tussendoor maakt
 
 </Stagger>
 
 <!--
 DOELEN (0:13 tot 0:14). De doelen komen bewust na het spel: de leerlingen hebben beide manieren zelf gedaan.
 Waarom dit ertoe doet: elk programma dat je ooit schrijft of installeert, is eerst vertaald. Het verklaart waarom een app voor een iPhone niet op een Windows-laptop draait en waarom Python-programma's langzamer kunnen zijn dan spellen.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria voor het exit-ticket.
 Doel 1 controleer ik met controle 1, doel 2 met controle 2 en 4 en het exit-ticket, doel 3 met controle 3.
 -->
 
@@ -122,6 +125,7 @@ clicks: 3
 UITLEG stap 1 (0:14 tot 0:17). Eén nieuw idee: wat de processor uitvoert heet machinecode; wat jij schrijft heet broncode.
 Wijs terug op de kaartjes uit het spel: LAAD, TEL en BEWAAR zijn de instructies van de kleine machine uit E1.3. Twee kleine aanpassingen, zeg ze hardop: een # voor een getal betekent het getal zelf (LAAD #3: zet 3 in A), zonder # is het een celnummer zoals in E1.3 (LAAD 0: de inhoud van cel 0 naar A). En TOON laat een cel op het scherm zien.
 Eén klik per regel. Vraag vooraf bij elke klik: "Hoeveel kaartjes denk je dat hier nodig zijn?" Eén regel Python wordt meestal meer dan één instructie.
+Verbinding: dezelfde berekening als broncode en als machinecode.
 Benoem na klik 3: elke soort processor heeft zijn eigen machinecode. Een telefoon (meestal ARM), een oudere laptop (vaak x86-64) en een nieuwere Mac (ARM) hebben niet dezelfde instructies. Dezelfde broncode geeft dus verschillende machinecode.
 Nog niet erbij: compilers en interpreters. Dat is de volgende stap.
 -->
@@ -156,6 +160,7 @@ clicks: 5
 UITLEG stap 2, deel 1 (0:18 tot 0:20). Eén nieuw idee: wanneer wordt er vertaald? Eerst voorspellen.
 Voor de eerste klik: "Een vergeten haakje in regel 3. Aan de linkerkant wordt er per regel vertaald en meteen uitgevoerd. Aan de rechterkant eerst alles vertaald. Wie meldt de fout eerst, en hoeveel regels zijn dan al uitgevoerd?" Klas voorspelt met handopsteken.
 Klik 1 tot 5, let op de telling onderaan. Dit zijn de twee rondes van het spel.
+De klas let op de telling onderaan en op welke regels er al zijn uitgevoerd als de fout komt. Na klik 5 verklaart een leerling (naamstokje) waarom rechts niets is uitgevoerd.
 Zeg: bovenaan ronde 1, onderaan ronde 2. De namen interpreter en compiler krijgen ze pas op slide 11.
 -->
 
@@ -170,6 +175,7 @@ clicks: 12
 <!--
 UITLEG stap 2, deel 2 (0:20 tot 0:21). Voorspel eerst: "Hoeveel regels vertaalt ronde 1 in totaal? En ronde 2?" (6 en 3)
 Klik door tot 12. Let op: ronde 2 is eerder klaar omdat er bij de tweede keer niet opnieuw vertaald wordt.
+De klas let op de twee tellingen; na klik 12 verklaart een leerling waarom de tweede keer rechts sneller klaar is.
 Eerlijk zijn: vertalen kost bij de compiler één keer veel tijd. Bij een programma dat één keer draait, verlies je dat. Bij een programma dat duizend keer draait, win je het terug.
 -->
 
@@ -223,6 +229,7 @@ Let op: de precieze uitvoer van `dis` verschilt per Python-versie (bij 3.13 staa
 Klik 1: "LOAD_FAST zet de waarde van a op een werkplek, LOAD_CONST een getal, BINARY_OP + telt ze op." Dat lijkt op LAAD 0, LAAD #1 en TEL van de kleine machine.
 Klik 2: "Bytecode is machinecode voor een denkbeeldige machine. Je processor kent hem niet. Een programma dat de interpreter heet (geschreven in C en zelf gecompileerd) voert de bytecode uit."
 Dan de demo met een bestand met drie regels `print("een")`, `print("twee")`, `print("drie"` (haakje vergeten). Draai het: er verschijnt niets uit regel 1 en 2, alleen "SyntaxError: '(' was never closed". Dat is precies wat een compiler doet: alles vooraf vertalen. Verander regel 3 in `pritn("drie")` en draai opnieuw: dit keer verschijnt "een" en "twee", dan pas de NameError. Een onbekende naam ziet Python pas als hij die regel uitvoert.
+Bij de demo voorspelt de klas eerst welke regels verschijnen. Ze let op of "een" en "twee" op het scherm komen. Daarna verklaart een leerling (naamstokje) het verschil tussen SyntaxError en NameError.
 Nog niet erbij: wat de bytecode precies per instructie doet, de stapel, `.pyc`-bestanden.
 -->
 
@@ -287,6 +294,7 @@ LAAD #9, AFTREK #4, BEWAAR 0, LAAD 0, TEL #1, BEWAAR 1, TOON 1. Op het scherm st
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:35), doel 1 en 2. Werkblad opdracht 1.
+Ik loop de code regel voor regel na en noem de waarden hardop; haakt iemand af, dan doe ik die regel nog eens met de kaartjes op het bord.
 Ik doe regel 1 hardop: "x = 9 - 4. Eerst LAAD #9, dan AFTREK #4, dan BEWAAR 0, want x is cel 0. Het getal 9 krijgt een hekje, de 0 is een celnummer."
 Wij doen regel 2: de klas zegt voor, ik schrijf. Jij doet regel 3 en voert alles uit: wat staat er op het scherm? Schrijf het getal op je wisbordje, dan klikken (antwoord 6).
 Wie 5 schrijft, heeft de laatste regel niet meegenomen (x is 5, y is 6). Wie 4 schrijft, heeft TEL #1 vergeten. Wie iets anders schrijft, let op het verschil tussen LAAD 0 en LAAD #0.
@@ -300,12 +308,21 @@ Valt het tegen: regel 2 nog eens hardop en dan pas opdracht 1b.
 
 - Havo: opdracht 1b, 2 en 3
 - Vwo: opdracht 2, 3 en 4
-- Klaar? Opdracht 5 is huiswerk
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Begin aan opdracht 5. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Alleen starten als controle 4 goed ging.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 5 doe je thuis) en klaar (begin aan opdracht 5).
+Wie bij controle 4 onder de balk zat, werkt eerst met mij aan opdracht 1b. Ik vraag bij opdracht 1b en 2 "Wat is je volgende stap?" en bij opdracht 3 "Hoe controleer je dat?".
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
 Opdracht 5 heeft een computer nodig en is huiswerk.
 -->
@@ -322,7 +339,7 @@ Opdracht 5 heeft een computer nodig en is huiswerk.
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1. De processor kent alleen machinecode (zijn eigen instructies), en Python is geen machinecode (doel 1). 2. Bijvoorbeeld: de compiler vertaalt alles vooraf, de interpreter tijdens het draaien; of: bij de compiler zie je fouten vóór het draaien (doel 2). 3. Bytecode (doel 3).
-Ik sorteer de briefjes na de les op vraag 1.
+Ik sorteer de briefjes na de les op vraag 1 en noteer per antwoord het percentage. Is minder dan 80% goed bij vraag 1, dan begin ik E1.6 met één minuut terug naar de kleine machine.
 -->
 
 ---

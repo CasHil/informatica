@@ -34,6 +34,7 @@ clicks: 1
 VOORKENNIS (0:00 tot 0:03). Ophalen uit B3.1: de overgangstabel van het draaihek.
 Weg: dicht, dicht, open, open, dicht. Antwoord: dicht.
 Wie open kiest, stopt na de munten of vergeet de laatste duw. Vraag: "In welke toestand begin je?" (dicht) en "Wat is de invoer?"
+Tweede vraag, mondeling, uit B1.9: "Je tekende een graaf. Hoe heten de punten en hoe heten de lijnen ertussen?" Knopen en kanten. Ik wacht minstens drie seconden en kies een leerling met een naamstokje; een tweede leerling herhaalt het antwoord.
 -->
 
 ---
@@ -77,6 +78,8 @@ clicks: 3
 ONTDEKKEN (0:07 tot 0:09). Eerst de tekeningen van de klas laten zien en vragen: "Wat hebben ze gemeen?" Daarna pas klikken.
 Klik 1: een cirkel per toestand. Klik 2: een pijl per vakje van de tabel, "van waar naar waar". Klik 3: het woord bij de pijl is de invoer.
 Zeg de namen: de cirkel is de toestand, de pijl is de overgang, het woord is het label. Lees één pijl voor: "Van dicht naar open, bij munt."
+Verbinding: dit lijkt op de graaf uit B1.9 (knopen en kanten); hier staat bij elke pijl ook een label.
+Voor de klik voorspelt de klas wat ze gemeen hebben, ik zeg waar ze op let (cirkel, pijl, woord), en een leerling verklaart waarom elk onderdeel nodig is.
 Het woord lus komt pas op slide 7, waar de eerste lus wordt getekend.
 -->
 
@@ -102,7 +105,7 @@ clicks: 1
 <!--
 ONTDEKKEN (0:09 tot 0:10). Zonder klik zie je het plaatje van de vorige slide. Vraag: "Is het hek aan het begin dicht of open? Wat zegt de tekening?" De tekening zegt het niet.
 Klik: de pijl van nergens. Dat is de begintoestand. Zonder die pijl weet een lezer niet waar hij zijn vinger moet neerzetten.
-Wie dit al in de eigen tekening had, mag dat laten zien.
+Wie dit al in de eigen tekening had, mag dat laten zien. Een leerling verklaart waarom de beginpijl nodig is.
 -->
 
 ---
@@ -113,15 +116,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een tabel omzetten in een tekening
-- Met je vinger een rij invoer volgen
-- Zien of een tekening compleet is
+- Omzetten: cirkels, pijlen en beginpijl tekenen
+- Volgen: met je vinger, eindtoestand noemen
+- Aanwijzen: wat ontbreekt, door te tellen
 
 </Stagger>
 
 <!--
 DOELEN (0:10 tot 0:11). Waarom dit ertoe doet: een tekening zie je in één blik, een tabel moet je lezen. Ontwerpers van apparaten, spellen en apps tekenen eerst, en een ontbrekende pijl is een fout die je ziet.
-Elk doel komt terug: controle 2 (doel 1), controle 3 (doel 2), controle 4 (doel 3) en het exit-ticket.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria. Elk doel komt terug: controle 2 (doel 1), controle 3 (doel 2), controle 4 (doel 3) en het exit-ticket.
 -->
 
 ---
@@ -170,6 +173,7 @@ Klik 1: "Drie rijen in de tabel, dus drie cirkels. Ik zet de begintoestand erbij
 Klik 2: "Rij leeg. Bij A gaat hij naar half: een pijl van leeg naar half met A. Bij B blijft hij leeg: een pijl van leeg naar leeg. Zo'n pijl heet een lus."
 Klik 3: "Rij half. Bij A blijft hij half: een lus. Bij B gaat hij naar open: een pijl van half naar open."
 Klik 4: "Rij open. Bij A blijft hij open, bij B ook. A en B hebben dezelfde bestemming: ik teken één lus en zet er A, B bij, gescheiden door een komma."
+Verbinding: bij elke klik zeg ik welke rij van de tabel bij welke pijlen hoort (van tabel naar tekening).
 Nieuw idee op deze slide: elk vakje van de tabel is één overgang; een pijl mag meer dan één overgang dragen. Wat nog niet komt: eindtoestanden (B3.3).
 -->
 
@@ -218,7 +222,8 @@ Klik 1: "Mijn vinger staat op leeg, de begintoestand. Volgende symbool: B. Uit l
 Klik 2: "Vinger op leeg. Volgende: A. De pijl met A gaat naar half."
 Klik 3: "Vinger op half. A. De lus met A: ik blijf op half."
 Klik 4: "Vinger op half. B. De pijl met B gaat naar open. De invoer is op: ik ben in open."
-Zeg erbij: je kijkt alleen naar de pijlen die uit je cirkel vertrekken. Vanaf klik 3 zegt de klas de toestand voor ik klik.
+Zeg erbij: je kijkt alleen naar de pijlen die uit je cirkel vertrekken. Vanaf klik 3 zegt de klas de toestand voor ik klik (voorspellen); ik zeg dat ze alleen naar de pijlen uit hun eigen cirkel kijken (waarnemen). Een leerling verklaart waarom een lus geen stap terug is.
+Verbinding: ik lees de tekening terug naar de invoer, de andere kant op dan op slide 7.
 -->
 
 ---
@@ -273,9 +278,9 @@ clicks: 2
   :hoogte="250" />
 
 <!--
-ONTDEKKEN deel 2 (0:24 tot 0:27). Dezelfde kluis, maar iemand vergat een pijl te tekenen (die van half bij B). Eerst voorspellen: "Wat doet de machine?" Noteer de antwoorden (open? blijft half? kapot?).
+ONTDEKKEN deel 2 (0:24 tot 0:27). Dezelfde kluis, maar iemand vergat een pijl te tekenen (die van half bij B). Eerst voorspellen: "Wat doet de machine?" Noteer de antwoorden (open? blijft half? kapot?). Ik zeg dat ze letten op de cirkel waar de machine blijft hangen.
 Klik 1: A, de kluis gaat naar half. Klik 2: B, geen pijl. De machine zit vast. Een echt apparaat doet dan iets onvoorspelbaars.
-Vraag: "Welke pijl moet erbij?" (half naar open met B.) "Hoe had je dit kunnen zien aan de tabel?" (er is een vakje leeg gebleven)
+Een leerling verklaart waarom de machine vastzit. Vraag: "Welke pijl moet erbij?" (half naar open met B.) "Hoe had je dit kunnen zien aan de tabel?" (er is een vakje leeg gebleven)
 -->
 
 ---
@@ -373,16 +378,23 @@ Op het werkblad staat een controle: tel de overgangen (drie toestanden, twee sym
 
 # Nu jij: werk zelfstandig verder op het werkblad
 
-- Havo: opdracht 2 en 3
-- Vwo: opdracht 3 en 4
-- Vond je opdracht 1 lastig? Maak die eerst af
+- Havo 2, 3. Vwo 3, 4
+- Alleen. Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Lastig? Maak opdracht 1 af. Klaar? Opdracht 5 en 6.
+
+</div>
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:47). Pas beginnen als controle 3 en 4 goed gingen. Zo niet, eerst de lamp klassikaal afmaken.
-Ik loop rond en begin bij de leerlingen die bij de wisbordjes twijfelden. Geen computer nodig.
-Opdracht 2 is voor vwo huiswerk. Klaar? Opdracht 5 en 6.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5 en 6).
+Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 1. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Geen computer nodig.
+Opdracht 2 is voor vwo huiswerk.
 -->
 
 ---
@@ -397,7 +409,7 @@ Opdracht 2 is voor vwo huiswerk. Klaar? Opdracht 5 en 6.
 EXIT-TICKET (0:47 tot 0:50). Op een briefje met je naam; inleveren bij de deur.
 Antwoorden: 1 twee cirkels, uit (begin) en aan; pijlen met knop heen en terug; bij beide een lus met tik (doel 1). Zie de figuur in antwoorden.md.
 2 Twaalf (4 keer 3). Ik let op wie "een pijl per toestand" antwoordt (doel 3). 3 De pijl van nergens naar de begintoestand (doel 2: lezen begint bij de begintoestand).
-Ik sorteer de briefjes na de les op vraag 1 en bepaal daarmee hoeveel van het tekenen ik herhaal in B3.3.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 1, dan teken ik aan het begin van de volgende les de lamp nog eens met de klas.
 -->
 
 ---

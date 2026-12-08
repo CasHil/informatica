@@ -31,6 +31,7 @@ Schrijf de letter op je wisbordje.
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit C4.1 en C4.4: n bits geven 2 tot de macht n codes. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken: 2 ** 3 is 8.
 Wie 6 kiest, rekent 3 keer 2. Wie 9 kiest, rekent 3 keer 3. Wie 3 kiest, telt de bits in plaats van de codes.
+Tweede vraag mondeling, uit C3.1: "Je zet gegevens in een andere vorm. Wat kan er dan verloren gaan?" (gegevens die in de nieuwe vorm niet meer staan). Ik kom hier straks op terug bij de breedte.
 Vervolgvraag mondeling: "Vorige les zetten we letters om in nummers. Wat denk je dat we nu in nummers gaan zetten?" Ze noemen een plaatje of een foto. Dit getal 8 hebben ze straks nodig bij de kleuren.
 -->
 
@@ -65,6 +66,7 @@ ONTDEKKEN (0:07 tot 0:10). Ik bedien de slide met klikken en vraag voor elke kli
 Klik 0: alleen de rij van 64 bits. "Zie je hier een plaatje?" Nee.
 Klik 1: de bits in rijen van 8. Klik 2: een 1 is donker, een 0 is licht: een gezichtje. Voorspel eerst: "Wat gebeurt er met breedte 7?"
 Klik 3: breedte 7: het plaatje is scheef en klopt niet. Klik 4: breedte 9: ook scheef, anders scheef.
+Waarop de klas let: waar de rijen scheef gaan lopen. Na klik 4 verklaart een leerling waarom dezelfde bits een ander plaatje geven.
 Conclusie die de klas zelf zegt: de bits alleen zijn niet genoeg, je moet ook de breedte weten. Een bestand met een plaatje heeft die breedte dus erbij staan.
 -->
 
@@ -90,15 +92,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een plaatje van bits lezen en tekenen
-- Uitleggen hoe bits kleuren geven
-- De grootte van een plaatje uitrekenen
+- Lezen: de hoogte uit bits en breedte
+- Bepalen: tinten bij n bits per pixel
+- Uitrekenen: de bytes van een plaatje
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). Ze volgen bewust na het ontdekken: de leerlingen hebben pixel en breedte dan zelf gevonden.
 Waarom dit ertoe doet: elk plaatje, elke foto en elk scherm is uiteindelijk een rij getallen. Wie dat weet, snapt waarom een foto van je telefoon zoveel ruimte kost, en waarom je scherm kleuren kan mengen.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Doel 1 controleren we op slide 7 en in het exit-ticket, doel 2 op slide 9 en 12, doel 3 op slide 15, 16 en in het exit-ticket.
 -->
 
@@ -130,6 +133,7 @@ clicks: 5
 UITLEG stap 2 (0:13 tot 0:16). Eén nieuw idee: het aantal bits per pixel bepaalt het aantal tinten (de kleurdiepte). Dit is dezelfde bol, steeds met meer bits per pixel. Voor elke klik voorspelt de klas: "Hoeveel tinten past er in 2 bits? Wat verandert er aan de bol?"
 Klik 1: 1 bit, 2 tinten: licht en donker, zoals het gezichtje. Klik 2: 2 bits, 4 tinten: je ziet ringen. Klik 3: 3 bits, 8 tinten. Klik 4: 4 bits, 16 tinten: bijna glad. Klik 5: 8 bits, 256 tinten: je ziet geen stappen meer.
 Hardop denken bij klik 2: "Twee bits geven twee tot de macht twee is vier codes. Dus vier tinten. De bol heeft meer tinten nodig dan er zijn, dus de computer rondt af: ringen."
+Waarop de klas let: de ringen in de bol. Na klik 5 verklaart een leerling waarom meer bits de trap fijner maken.
 Bewust niet: kleuren in plaats van tinten. Dat is de volgende stap. Ook niet: kleurenpaletten (vwo, opdracht 6c).
 -->
 
@@ -162,6 +166,7 @@ UITLEG stap 3 (0:17 tot 0:20). Eén nieuw idee: een scherm maakt elke kleur van 
 Veel leerlingen zeggen bruin, want zo werkt verf. Licht werkt andersom: hoe meer licht, hoe lichter.
 Klik 1: rood licht. Klik 2: groen erbij: waar ze overlappen is het geel. Klik 3: ook blauw: cyaan (groen en blauw), magenta (rood en blauw), in het midden wit. Klik 4: de namen. Geen licht is zwart.
 Hardop denken: "Eén lampje per kleur. Hoe sterker het lampje, hoe meer van die kleur. Alle drie vol aan geeft wit, alle drie uit geeft zwart."
+Waarop de klas let: waar de lichtvlakken over elkaar vallen. Na klik 4 verklaart een leerling waarom rood en groen samen geel geven.
 Bewust niet: waarom je oog juist drie soorten heeft, en mengen met verf.
 -->
 
@@ -176,6 +181,8 @@ clicks: 5
 <!--
 UITLEG stap 3 (0:20 tot 0:22). Eén nieuw idee: elk lampje krijgt een byte, van 0 (uit) tot 255 (vol). Dat is dezelfde kleurcode #RRGGBB als in C4.2.
 Voorspel per klik: "Welke drie getallen horen bij deze kleur?" Klik 1: rood (255, 0, 0). Klik 2: geel: rood en groen vol, blauw uit (255, 255, 0). Klik 3: zonnebloem (242, 183, 5), een mengsel. Klik 4: grijs (128, 128, 128): alle drie gelijk is altijd grijs. Klik 5: 256 keer 256 keer 256 is 16 777 216 kleuren.
+Waarop de klas let: welk van de drie getallen bij welk lampje hoort. Een leerling verklaart waarom (128, 128, 128) grijs is.
+Verbinding: dit zijn dezelfde drie bytes als de kleurcode #RRGGBB uit C4.2.
 Drie bytes zijn 24 bits per pixel. Dat getal gebruiken we straks om de grootte uit te rekenen.
 -->
 
@@ -207,6 +214,7 @@ clicks: 4
 UITLEG stap 4 (0:23 tot 0:25). Eén nieuw idee: de resolutie is het aantal pixels in de breedte en de hoogte. Eerst voorspellen: "Hoeveel pixels heeft 8 bij 8? Wat denk je dat 16 bij 16 doet?"
 Klik 0: 4 bij 4, je ziet niets. Klik 1: 8 bij 8, dit is precies het gezichtje van de ontdekking. Klik 2: 16 bij 16. Klik 3: 32 bij 32. Klik 4: 64 bij 64, nu zie je het gezicht goed.
 Elke keer verdubbelen breedte en hoogte, dus het aantal pixels wordt vier keer zo groot. Zeg dit hardop, het komt terug in het rekenvoorbeeld.
+Waarop de klas let: hoe het gezichtje scherper wordt en hoeveel kleuren het houdt. Een leerling verklaart waarom 16 bij 16 vier keer zoveel pixels heeft als 8 bij 8.
 Let op: meer pixels is niet meer kleuren. Het gezichtje blijft twee kleuren. De resolutie en de kleurdiepte zijn twee aparte keuzes.
 -->
 
@@ -271,13 +279,22 @@ Minder dan 80% goed: nog één voorbeeld op het bord (30 bij 10, drie bytes: 900
 
 - Havo: 3a, 3b, 4a, 4c, 5a
 - Vwo: 3b, 4a, 4b, 5a, 5b, 5e
-- Klaar? Havo opdracht 7, vwo opdracht 6
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Havo opdracht 7, vwo opdracht 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:44). Alleen starten als controle 5 goed ging.
-Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden. Wat ik veel zie: bits en bytes door elkaar halen, de bytes per pixel vergeten, en breedte en hoogte optellen in plaats van vermenigvuldigen.
+ZELFSTANDIG WERKEN (0:34 tot 0:44). Begin pas als controle 5 goed ging.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7 of 6).
+Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 4a.
+Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?". Wat ik veel zie: bits en bytes door elkaar halen, de bytes per pixel vergeten, en breedte en hoogte optellen in plaats van vermenigvuldigen.
 Opdracht 7 (Python) is huiswerk. Computer opstarten kost te veel van deze tien minuten.
 -->
 
@@ -294,7 +311,7 @@ Opdracht 7 (Python) is huiswerk. Computer opstarten kost te veel van deze tien m
 <!--
 EXIT-TICKET (0:44 tot 0:48). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: de breedte (of de afmetingen, de breedte en de hoogte); 8 (2 tot de macht 3); rood, groen en blauw, elk een byte; 3 000 (50 keer 20 is 1000, keer 3).
-Vraag 1 is doel 1, vraag 2 en 3 doel 2, vraag 4 doel 3. Ik sorteer de briefjes na de les op vraag 4. Dat bepaalt de start van C4.6: bij veel foute antwoorden begin ik daar met één rekenvoorbeeld op het bord.
+Vraag 1 is doel 1, vraag 2 en 3 doel 2, vraag 4 doel 3. Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 4, dan reken ik aan het begin van C4.6 die som op het bord uit, terwijl de leerlingen de ophaalvraag maken.
 -->
 
 ---

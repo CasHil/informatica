@@ -29,11 +29,28 @@ Een munt opent een dicht hek. Een duw sluit een open hek.
 <Keuze :opties="['Open', 'Dicht', 'Eerst open, dan dicht', 'Dat weet je niet']" :goed="0" />
 
 <!--
-VOORKENNIS (0:00 tot 0:04). Ophalen uit B3.1: toestand en overgang.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit B3.1: toestand en overgang. Dit is een traceervraag: de klas rekent het hek stap voor stap door.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Dicht, munt: open. Open, duw: dicht. Dicht, munt: open. Antwoord A.
 Wie D kiest, vergeet dat het hek zijn toestand onthoudt. Vraag: "Wat moet het hek onthouden?" Alleen open of dicht.
+Tweede vraag mondeling, uit M1.1: "Wat doet sleep(2000) in een programma?" Ik wacht minstens drie seconden, kies de leerling met een naamstokje en laat een tweede leerling het antwoord herhalen. Antwoord: twee seconden wachten. Wie "twee milliseconden" zegt, kent de eenheid nog niet: ik heb straks twee, vijf en vier seconden in de code nodig.
 Brugzin: "Een draaihek is een machine met een toestand. Vandaag bouwen we er zelf een voor een straat."
+-->
+
+---
+
+# Dit komt er in M2: van proces tot systeem
+
+- M2.1 en M2.2: toestand, dan regelkring
+- M2.3: op tijd reageren
+- M2.4 en M2.5: model, opstelling, besturing
+- M2.6: de eindopdracht
+
+<!--
+OVERZICHT (0:03 tot 0:04). Eerste les van de unit, dus eerst de lijn van het geheel.
+Ik zeg: "Aan het eind van M2 bouw je een systeem dat een proces bestuurt, zoals een verwarming of een voetgangerslicht. Vandaag begin je met het model: een toestandsdiagram."
+Daarna: de regelkring (meten, beslissen, bijsturen), op tijd reageren, dan in het practicum zelf een model en een opstelling maken en de besturing programmeren en testen. De eindopdracht sluit de unit af. Het vwo heeft daarna nog twee lessen: soepel regelen en meer dingen tegelijk doen.
+Ik kondig niets aan dat niet in de lessen van deze unit staat.
 -->
 
 ---
@@ -46,6 +63,7 @@ clicks: 7
 
 <!--
 ONTDEKKEN (0:04 tot 0:11). Een voetgangerslicht met één knop. Eén klik is één gebeurtenis. Voor elke klik vraag ik: "Wat gebeurt er? Schrijf op."
+Dit is voorspellen, waarnemen, verklaren. De klas let op twee dingen: wat de lichten doen en of de knop iets verandert. Aan het eind verklaart een leerling in eigen woorden waarom de knop op 11 s niets doet en op 15 s wel.
 Klik 1 (3 s, knop): oranje. Klik 2 (2 s voorbij): auto rood, voetganger groen. Dat gaat zonder gedoe.
 Klik 3 (7 s, knop tijdens oversteken): vooraf voorspellen op het wisbordje. Niets. Vraag: "Waarom niet?"
 Klik 4 (10 s, 5 s voorbij): auto weer groen. Klik 5 (11 s, knop): vooraf voorspellen. Het licht is groen, de knop is ingedrukt, maar er gebeurt niets.
@@ -75,15 +93,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een proces tekenen als toestandsdiagram
-- Met het diagram voorspellen wat er gebeurt
-- Het diagram omzetten in MicroPython
+- Aanwijzen: toestand, gebeurtenis en actie noteren
+- Voorspellen: de eindtoestand na een reeks
+- Omzetten: elke cirkel en pijl in code
 
 </Stagger>
 
 <!--
 DOELEN (0:13 tot 0:14). De doelen komen na de ontdekking, zodat de klas het probleem zelf heeft gevoeld.
 Waarom dit ertoe doet: een systeem dat een proces bestuurt, moet weten waar het in het proces zit. Met een diagram bedenk je dat voordat je code schrijft, en je kunt het met een klant of klasgenoot controleren.
+Per doel een werkwoord en hoe je het laat zien: aanwijzen (de tabel van opdracht 1 en 2), voorspellen (controle 2) en omzetten (controle 3 en 4). Bij het exit-ticket kom ik erop terug.
 -->
 
 ---
@@ -117,7 +136,7 @@ CONTROLE 1 (0:18 tot 0:19), doel 1. Wisbordjes, tegelijk omhoog.
 Goed: B. Gebeurtenissen staan op de pijlen, toestanden en hun acties in de cirkels.
 Wie A kiest, draait het om: de actie gebeurt zolang het systeem in de toestand is, de gebeurtenis zet het systeem in beweging.
 Wie D kiest, ziet tijd als iets wat in de cirkel hoort: tijd is een gebeurtenis ("na 2 s"), dus een pijl.
-Minder dan 80% goed: slide 6 op klik 3 nog eens, wijs per onderdeel aan.
+Minder dan 80% goed: slide 7 op klik 3 nog eens, wijs per onderdeel aan.
 -->
 
 ---
@@ -129,7 +148,7 @@ clicks: 1
 <Keuze :opties="['Oranje', 'Oversteken', 'Herstel', 'Groen']" :goed="2" />
 
 <!--
-CONTROLE 2 (0:19 tot 0:21), doel 2. Wisbordjes, tegelijk omhoog. Loop de reeks samen op slide 6 na met je vinger.
+CONTROLE 2 (0:19 tot 0:21), doel 2. Wisbordjes, tegelijk omhoog. Loop de reeks samen op slide 7 na met je vinger.
 Goed: C. Groen, knop: oranje. Knop in oranje: er is geen pijl, dus niets. Na 2 s: oversteken. Na 5 s: herstel.
 Wie A kiest, telt de tweede knop als een nieuwe stap vooruit: er staat geen pijl bij oranje voor de knop, dus blijft het oranje.
 Wie B kiest, vergeet de 5 s. Wie D kiest, springt al terug naar groen (dat kost nog 4 s).
@@ -156,7 +175,7 @@ while True:
 ```
 
 <!--
-UITLEG stap 2 en VOORDOEN (0:21 tot 0:25). Eén nieuw idee: de toestand is een variabele, elke toestand een tak met `elif`. Dit is de code van de eerste twee cirkels van slide 6. Eén klik per denkstap.
+UITLEG stap 2 en VOORDOEN (0:21 tot 0:25). Eén nieuw idee: de toestand is een variabele, elke toestand een tak met `elif`. Dit is de code van de eerste twee cirkels van slide 7. Eén klik per denkstap.
 Klik 1 (regel 1 en 2): "Het systeem onthoudt een toestand. Dat wordt een variabele: toestand, en die begint op groen. De lus blijft eeuwig draaien: een systeem dat een proces bewaakt, stopt niet."
 Klik 2 (regel 3 tot en met 6): "Ben ik in groen? Dan laat ik G zien, dat is de actie van de cirkel. En dan kijk ik naar de pijl: is de knop ingedrukt? Dan verander ik de toestand in oranje. De pijl wordt een if."
 Klik 3 (regel 7 tot en met 10): "Oranje: actie O. De pijl is geen knop maar tijd: 2 seconden wachten, dan naar oversteken. Een pijl met tijd wordt een sleep."
@@ -205,7 +224,7 @@ Nieuwe toestand: knipperen, tussen oversteken en herstel.
 CONTROLE 3 (0:28 tot 0:29), doel 3. Wisbordjes, tegelijk omhoog.
 Goed: A. Een nieuwe cirkel is een nieuwe tak, en de pijl van oversteken moet naar de nieuwe toestand wijzen (regel 14) en de nieuwe tak wijst zelf naar herstel.
 Wie B kiest, vergeet dat de oude pijl moet veranderen: dan komt knipperen nooit aan de beurt. Laat dat zien op regel 14.
-Wie C kiest, denkt dat elke toestand zijn eigen lus nodig heeft. Terug naar slide 9: één lus, één variabele.
+Wie C kiest, denkt dat elke toestand zijn eigen lus nodig heeft. Terug naar slide 10: één lus, één variabele.
 Wie D kiest, ziet code als iets wat na het tekenen komt. Maar elke cirkel of pijl heeft een regel.
 Minder dan 80% goed: samen op het bord de nieuwe tak schrijven.
 -->
@@ -263,15 +282,23 @@ Bewust niet erbij: hoe je dit met sleep programmeert. Tijdens een sleep van 25 s
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Opdracht 2: de slagboom tekenen
-- Opdracht 3a: van code naar diagram (havo)
-- Vwo: opdracht 2c en 2d erbij
-- Klaar? Opdracht 4 met de computer
+- Havo: 2a, 2b, 3a
+- Vwo: 2a tot en met 2d
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Ik kijk mee. Klaar? Opdracht 4 met de computer.
+
+</div>
 
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:46). Alleen starten als controle 3 tot en met 5 goed gingen.
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 3 tot en met 5 goed gingen.
+Ik zeg de zes punten: wat (de route: havo 2a, 2b en 3a; vwo 2a tot en met 2d; vond je opdracht 1 lastig, begin daar), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4 met de computer).
+Wie bij controle 3 tot en met 5 fout had, werkt eerst met mij aan opdracht 1. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" en "Wat is je volgende stap?".
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Opdracht 2 en 3 kunnen op papier (havo: 2a, 2b en 3a; vwo: 2a tot en met 2d, en 3a is huiswerk). Opdracht 4 en 5 (oversteek.py in de nagebootste micro:bit) zijn huiswerk, of in de les voor wie klaar is en een computer heeft. Computers pas opstarten voor wie klaar is met opdracht 2 en 3.
 -->

@@ -4,6 +4,8 @@ Naam: ............................................  Groep: ..............
 
 Dit werkblad heeft acht opdrachten. Opdracht 1, 3, 5 en 8 doe je met je groep op het groepsblad. Opdracht 4 en 7 doe je ook met je groep, maar die schrijf je op je eigen blad. Opdracht 2 en 6 doe je eerst alleen.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: drie vakjes (groep, 1 minuut)
 
 Jullie bouwen in ronde 1 maar drie vakjes. Kleur er drie.

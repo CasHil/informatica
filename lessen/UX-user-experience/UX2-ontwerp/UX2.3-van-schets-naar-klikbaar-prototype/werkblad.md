@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Je werkt in een tweetal, met het ontwerpidee uit je reis (UX2.2).
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: code lezen (op papier, huiswerk)
 
 Hier is een stukje van het bestand van Fietsklaar.
@@ -16,15 +18,15 @@ Hier is een stukje van het bestand van Fietsklaar.
 </section>
 ```
 
-**a.** Welke naam heeft dit scherm? ........................
+**a.** (traceren) Welke naam heeft dit scherm? ........................
 
-**b.** Waar leidt de knop Terug heen? ........................
+**b.** (traceren) Waar leidt de knop Terug heen? ........................
 
-**c.** Wat moet je in het bestand zeker hebben, zodat de knop Woensdag 16:00 werkt?
+**c.** (uitleggen) Wat moet je in het bestand zeker hebben, zodat de knop Woensdag 16:00 werkt?
 
 ........................................................
 
-## Opdracht 2: het bestand aanpassen (met de docent)
+## Opdracht 2: het bestand aanpassen (met de docent, schrijven)
 
 1. Maak een kopie van `klikbaar.html` en noem hem `fietsklaar-v1.html`.
 2. Open hem met een dubbelklik in de browser. Tik door alle schermen.
@@ -56,7 +58,7 @@ Gaat er iets mis? Kijk eerst naar de twee namen: het scherm en de knop. Ze moete
 
 Het ontwerpidee uit mijn reis zit in scherm: ............ Het meetteken dat ik hier kan tellen: ............
 
-## Opdracht 4: bouw het in je bestand
+## Opdracht 4: bouw het in je bestand (schrijven)
 
 Gebruik een eigen kopie van `klikbaar.html`. Pas teksten en namen aan en voeg schermen toe, zoals bij opdracht 2. Het scherm `start` blijft het eerste scherm.
 
@@ -68,7 +70,7 @@ Zet een vinkje als het klopt:
 
 ## Opdracht 5: de twee controlevragen
 
-**Vraag 1.** Leidt elke knop naar een scherm dat bestaat? Schrijf per knop op waar hij heen leidt en of dat scherm bestaat.
+**Vraag 1.** (traceren) Leidt elke knop naar een scherm dat bestaat? Schrijf per knop op waar hij heen leidt en of dat scherm bestaat.
 
 | Knop | Leidt naar | Bestaat dat scherm? |
 | --- | --- | --- |
@@ -77,7 +79,7 @@ Zet een vinkje als het klopt:
 | | | |
 | | | |
 
-**Vraag 2.** Wijst er een knop naar elk scherm, behalve `start`? Zet per scherm de knop die ernaar wijst.
+**Vraag 2.** (traceren) Wijst er een knop naar elk scherm, behalve `start`? Zet per scherm de knop die ernaar wijst.
 
 | Scherm | Knop die ernaar wijst |
 | --- | --- |
@@ -100,23 +102,23 @@ Dit is een schermenlijst van een andere app (een klimhal, verzonnen). De scherme
 | gegevens | Annuleer | begin |
 | betaald | Naar het begin | start |
 
-**a.** Er zijn twee fouten. Zoek ze met de twee controlevragen. Schrijf op: welke vraag, en wat is er mis.
+**a.** (traceren) Er zijn twee fouten. Zoek ze met de twee controlevragen. Schrijf op: welke vraag, en wat is er mis.
 
 Fout 1: ........................................................
 
 Fout 2: ........................................................
 
-**b.** Hoe repareer je ze? ........................................................
+**b.** (schrijven) Hoe repareer je ze? ........................................................
 
 ## Opdracht 7: het script (vwo, huiswerk)
 
 Het script `padcheck.py` leest een bestand en doet dezelfde twee controles.
 
-**a.** Open `padcheck.py` en lees het (de regels met `re.` hoef je niet te begrijpen: ze zoeken de namen). Welke twee dingen haalt het uit het bestand? ........................
+**a.** (uitleggen) Open `padcheck.py` en lees het (de regels met `re.` hoef je niet te begrijpen: ze zoeken de namen). Welke twee dingen haalt het uit het bestand? ........................
 
-**b.** Verander in een kopie van je bestand één naam achter `href="#` en draai `python3 padcheck.py jouwbestand.html`. Schrijf op wat het meldt, en voorspel het eerst.
+**b.** (traceren) Verander in een kopie van je bestand één naam achter `href="#` en draai `python3 padcheck.py jouwbestand.html`. Schrijf op wat het meldt, en voorspel het eerst.
 
-**c.** Hier zijn vier schermen: start wijst naar b, b wijst naar start, c wijst naar d, d wijst naar c. Wat meldt padcheck? Is dat terecht? Leg uit welke fout het script niet vindt.
+**c.** (uitleggen) Hier zijn vier schermen: start wijst naar b, b wijst naar start, c wijst naar d, d wijst naar c. Wat meldt padcheck? Is dat terecht? Leg uit welke fout het script niet vindt.
 
 ........................................................
 

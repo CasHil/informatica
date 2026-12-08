@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: ontwerp het toetsenbord
 
 Elk teken krijgt een eigen code van evenveel bits. Je wilt alles kunnen typen wat je voor Nederlandse tekst nodig hebt. Werk in tweetallen.
@@ -108,14 +110,14 @@ UTF-8 zet de bits van het code point in een vast patroon. De x'en zijn de bits v
 
 ## Opdracht 6: Python (huiswerk, computer nodig)
 
-**a.** Voorspel wat dit programma op het scherm zet. Draai het daarna.
+**a.** (traceren) Voorspel wat dit programma op het scherm zet. Draai het daarna.
 
 ```python
 for teken in "Hoi!":
     print(teken, ord(teken))
 ```
 
-**b.** Een geheimschrift van Julius Caesar schuift elke letter een aantal plekken op.
+**b.** (uitleggen en schrijven) Een geheimschrift van Julius Caesar schuift elke letter een aantal plekken op.
 
 ```python
 def versleutel(tekst, stap):
@@ -131,9 +133,9 @@ print(versleutel("hallo", 3))
 2. Probeer `versleutel("xyz", 3)`. Wat gaat er mis, en waarom?
 3. (vwo) Pas de functie aan zodat na de z weer de a komt. Hint: `(ord(teken) - ord("a") + stap) % 26 + ord("a")` werkt voor kleine letters.
 
-**c.** Bereken met `len(tekst.encode("utf-8"))` hoeveel bytes je voornaam heeft, en hoeveel een zin met een emoji.
+**c.** (schrijven) Bereken met `len(tekst.encode("utf-8"))` hoeveel bytes je voornaam heeft, en hoeveel een zin met een emoji.
 
-**d.** Schrijf en lees een bestand met twee verschillende afspraken:
+**d.** (uitleggen) Schrijf en lees een bestand met twee verschillende afspraken:
 
 ```python
 with open("test.txt", "w", encoding="utf-8") as bestand:
@@ -150,7 +152,7 @@ Wat zie je? Open `test.txt` ook in een teksteditor.
 
 ## Opdracht 7: extra, zo sorteert Python tekst
 
-**a.** Voorspel de uitvoer. Draai het daarna.
+**a.** (traceren) Voorspel de uitvoer. Draai het daarna.
 
 ```python
 print(sorted(["appel", "Banaan", "Citroen"]))

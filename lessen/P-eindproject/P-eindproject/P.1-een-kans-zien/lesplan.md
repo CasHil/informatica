@@ -22,13 +22,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. een interview met een gebruiker voeren waarin je naar verhalen vraagt (de laatste keer dat het misging) in plaats van naar wensen, en in zo'n verhaal een feit aanwijzen dat het probleem laat zien;
-2. de context van een gebruiker beschrijven: wie er meedoen, welke woorden en regels erbij horen en welke gegevens erin voorkomen;
-3. een probleemstelling in één zin schrijven (wie, situatie, wat misgaat, gevolg) en met drie toetsen beoordelen of het een kans is voor dit project.
+1. in een interview naar verhalen **vragen** (de laatste keer dat het misging) in plaats van naar wensen, en in zo'n verhaal een feit **aanwijzen** dat het probleem laat zien (toepassen). Je laat het zien door een vraag te schrijven die om een verhaal vraagt en in het groepsinterview het ene feit op te schrijven;
+2. de context van een gebruiker **beschrijven** (begrijpen): wie er meedoen, welke woorden en regels erbij horen en welke gegevens erin voorkomen. Je laat het zien door één persoon, twee woorden met uitleg en één gegeven uit zijn wereld op te schrijven;
+3. een probleemstelling in één zin **schrijven** (toepassen): wie, situatie, wat misgaat, gevolg. Je laat het zien door die zin zonder oplossing op te schrijven en met de drie toetsen te laten zien dat het een kans is voor dit project.
 
 Waarom dit ertoe doet: de beste code lost het verkeerde probleem niet op. Wie eerst het juiste probleem vindt, bouwt later niets voor niets. En een product voor een echt iemand dwingt tot keuzes die in een oefenopdracht niet nodig zijn: wat is belangrijk, wat laat je weg, wanneer is het goed.
 
-De doelen komen op slide 7, na de ontdekking. Dat is een bewuste keuze: de klas heeft dan zelf gemerkt dat een vraag naar een wens een oplossing oplevert en een vraag naar een verhaal het probleem. De woorden "gebruiker", "context" en "probleemstelling" vallen pas daarna. Bij slide 7 zeg ik ook de korte versie van het project en de keuze over AI-hulp die ik vooraf heb gemaakt (zie [antwoorden](antwoorden.md#eigen-werk-en-ai-hulp)).
+De doelen komen op slide 8, na de ontdekking. Dat is een bewuste keuze: de klas heeft dan zelf gemerkt dat een vraag naar een wens een oplossing oplevert en een vraag naar een verhaal het probleem. De woorden "gebruiker", "context" en "probleemstelling" vallen pas daarna. Bij slide 8 zeg ik ook de korte versie van het project en de keuze over AI-hulp die ik vooraf heb gemaakt (zie [antwoorden](antwoorden.md#eigen-werk-en-ai-hulp)). De slide toont per doel het werkwoord en het criterium. Elk doel wordt na de uitleg gecontroleerd: doel 1 bij moment 2 en 3 en in vraag 2 van het exit-ticket, doel 2 in vraag 3 van het exit-ticket, doel 3 bij moment 1 en 4 en in vraag 1 van het exit-ticket.
 
 **Dit is een startles voor een project en wijkt af van het lesmodel.** Er komt geen nieuwe Python bij. Nieuw is één werkwijze (een probleem opsporen met een interview) met twee hulpmiddelen (de contextkaart en de probleemstelling). De groepen werken 10 minuten zelfstandig; het eigenlijke interview met een echte gebruiker is huiswerk, omdat de gebruiker niet in de klas zit.
 
@@ -36,19 +36,21 @@ De doelen komen op slide 7, na de ontdekking. Dat is een bewuste keuze: de klas 
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Vraag over de klacht in drie delen, wisbordjes | Schrijft een letter, steekt het bordje op |
-| 0:03 | Ontdekken | 3, 4, 5, 6 | Speelt Noor, laat de twee soorten vragen en antwoorden zien | Tekent wat hij zou maken, stelt als groep één vraag aan Noor |
-| 0:13 | Leerdoelen | 7 | Benoemt de doelen en de korte versie van het project | Luistert |
-| 0:14 | Uitleg stap 1 en controle 1 | 8, 9 | Probleem tegenover oplossing, wisbordvraag | Schrijft een letter |
-| 0:17 | Uitleg stap 2, voordoen en controle 2 | 10, 11, 12 | Denkt hardop bij een interview, wisbordvraag | Kijkt, zegt de gedachte mee, schrijft een letter |
-| 0:24 | Begeleide inoefening en controle 3 | 13 | Verdeelt de rollen, laat een interview van drie minuten doen | Interviewt in de groep, schrijft één feit op |
-| 0:30 | Uitleg stap 3 en controle 4 | 14, 15, 16, 17 | Contextkaart, probleemstelling, drie toetsen, wisbordvraag | Schrijft een letter |
-| 0:36 | Zelfstandig werken (groep) | 18 | Loopt langs, keurt de keuze van de gebruiker goed | Kiest een gebruiker, vult blad 1 en 2 in |
-| 0:46 | Afsluiting | 19, 20 | Exit-ticket, huiswerk, vooruitblik | Vult briefje in, alleen |
+| 0:00 | Voorkennis activeren | 2, 3 | Vraag over de klacht in drie delen, wisbordjes, een mondelinge vraag over gegevens, het overzicht van het project | Schrijft een letter, steekt het bordje op |
+| 0:03 | Ontdekken | 4, 5, 6, 7 | Speelt Noor, laat de twee soorten vragen en antwoorden zien | Tekent wat hij zou maken, stelt als groep één vraag aan Noor |
+| 0:13 | Leerdoelen | 8 | Benoemt de doelen en de korte versie van het project | Luistert |
+| 0:14 | Uitleg stap 1 en controle 1 | 9, 10 | Probleem tegenover oplossing, wisbordvraag | Schrijft een letter |
+| 0:17 | Uitleg stap 2, voordoen en controle 2 | 11, 12, 13 | Denkt hardop bij een interview, wisbordvraag | Kijkt, zegt de gedachte mee, schrijft een letter |
+| 0:24 | Begeleide inoefening en controle 3 | 14 | Verdeelt de rollen, laat een interview van drie minuten doen | Interviewt in de groep, schrijft één feit op |
+| 0:30 | Uitleg stap 3 en controle 4 | 15, 16, 17, 18 | Contextkaart, probleemstelling, drie toetsen, wisbordvraag | Schrijft een letter |
+| 0:36 | Zelfstandig werken (groep) | 19 | Loopt langs, keurt de keuze van de gebruiker goed | Kiest een gebruiker, vult blad 1 en 2 in |
+| 0:46 | Afsluiting | 20, 21 | Exit-ticket, huiswerk, vooruitblik | Vult briefje in, alleen |
 
-Optelling: 3 + 10 + 1 + 3 + 7 + 6 + 6 + 10 + 4 = 50 minuten. Slide 14 duurt 2 minuten, slide 15 2, slide 16 1 en slide 17 1.
+Het langste stuk uitleg achter elkaar is het voordoen van het interview op slide 12: 4 minuten, waarin de klas de gedachte per klik meezegt.
 
-Loopt de les uit: de tekening op slide 3 wordt dan 1 minuut in plaats van 2 en het nabespreken van de begeleide inoefening vervalt. Daarna gaat stap 3a (slide 14, de contextkaart) af: de contextkaart staat op het werkblad (stap 3 van het zelfstandig werken) en de groepen lezen de vragen daar zelf. Dat scheelt 2 minuten. De controles 2 en 4, de goedkeuring van de gebruiker en het exit-ticket sla ik nooit over: een groep die met een gebruiker naar huis gaat die niet bereikbaar is, verliest de eerste les van het project.
+Optelling: 3 + 10 + 1 + 3 + 7 + 6 + 6 + 10 + 4 = 50 minuten. Slide 15 duurt 2 minuten, slide 16 2, slide 17 1 en slide 18 1.
+
+Loopt de les uit: de tekening op slide 4 wordt dan 1 minuut in plaats van 2 en het nabespreken van de begeleide inoefening vervalt. Daarna gaat stap 3a (slide 15, de contextkaart) af: de contextkaart staat op het werkblad (stap 3 van het zelfstandig werken) en de groepen lezen de vragen daar zelf. Dat scheelt 2 minuten. De controles 2 en 4, de goedkeuring van de gebruiker en het exit-ticket sla ik nooit over: een groep die met een gebruiker naar huis gaat die niet bereikbaar is, verliest de eerste les van het project.
 
 ## Voorkennis activeren
 
@@ -57,10 +59,13 @@ Loopt de les uit: de tekening op slide 3 wordt dan 1 minuut in plaats van 2 en h
 - Goed antwoord: A (wat ze deed, verwachtte en zag gebeuren). Dat zijn de drie delen van een klacht.
 - Wie B (haar leeftijd) kiest, zoekt een kenmerk van de persoon. Dat is soms handig, maar het vertelt niet wat er misging.
 - Wie C (een cijfer) kiest, denkt aan een beoordeling. Een cijfer zegt niet waarom.
-- Wie D (een betere app) kiest, springt naar een oplossing. Dat gebeurt de rest van de les nog vaker; ik noem het hier niet en kom erop terug bij slide 8.
+- Wie D (een betere app) kiest, springt naar een oplossing. Dat gebeurt de rest van de les nog vaker; ik noem het hier niet en kom erop terug bij slide 9.
 - Vervolgvraag, mondeling: "Hoe heette de drie delen ook weer?" Wat ik deed, wat ik verwachtte, wat er gebeurde (F1.1).
+- Ophaalvraag uit een eerdere unit, mondeling, uit C2.1: "Een bakkerij houdt bestellingen bij. Noem één ding waar gegevens bij horen, en één gegeven op de kaart van dat ding." Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Goed: bijvoorbeeld de bestelling met het tijdstip, of de klant met zijn telefoonnummer. Noemt iemand een gegeven als ding, dan weet de klas het verschil nog niet goed; ik zeg "een ding is wie of wat, een gegeven is één feit erover". Dat heb ik straks nodig bij de contextkaart (slide 15).
 
 Brugzin: "Een klacht in drie delen is eigenlijk een klein verhaal. Vandaag halen we verhalen op bij iemand die zelf iets nodig heeft."
+
+**Overzicht van de unit (slide 3, ongeveer een halve minuut binnen deze drie minuten).** Voorstructurering: het eindproject in drie stukken. P.1 tot P.3 zijn onderzoeken en ontwerpen, P.4 tot P.9 plannen, bouwen en bijsturen, P.10 tot P.12 testen, presenteren en terugkijken. Elke les levert één mijlpaal op. Ik zeg erbij dat we vandaag in het eerste stuk zitten.
 
 ## Uitleg in kleine stappen
 
@@ -68,12 +73,12 @@ Elke stap brengt één nieuw idee. Tussen de stappen doet de leerling iets.
 
 | Stap | Slide | Het ene nieuwe idee | Wat er niet bij komt |
 | --- | --- | --- | --- |
-| 0 | 3, 4, 5, 6 | Een vraag naar een verhaal laat het probleem zien, een vraag naar een wens een oplossing (zelf ontdekt) | Nog geen namen, nog geen regels |
-| 1 | 8 | Een probleem zit in het leven van de gebruiker, een oplossing in jouw hoofd | Nog niet: eisen (P.2) |
-| 2 | 10, 11 | Drie vragen halen het verhaal naar boven: de laatste keer, wat deed je, wat gebeurde er daarna | Geen vragenlijst met honderd vragen; geen enquête |
-| 3a | 14 | Een context heeft eigen mensen, woorden en gegevens | Geen stakeholderanalyse, geen persona's |
-| 3b | 15 | Een probleemstelling is één zin met vier delen, zonder oplossing | Geen eisen (P.2) |
-| 3c | 16 | Een kans voldoet aan drie toetsen: bereikbaar, software, klein | Geen beoordeling van het idee zelf; geen eisen (P.2) |
+| 0 | 4, 5, 6, 7 | Een vraag naar een verhaal laat het probleem zien, een vraag naar een wens een oplossing (zelf ontdekt) | Nog geen namen, nog geen regels |
+| 1 | 9 | Een probleem zit in het leven van de gebruiker, een oplossing in jouw hoofd | Nog niet: eisen (P.2) |
+| 2 | 11, 12 | Drie vragen halen het verhaal naar boven: de laatste keer, wat deed je, wat gebeurde er daarna | Geen vragenlijst met honderd vragen; geen enquête |
+| 3a | 15 | Een context heeft eigen mensen, woorden en gegevens | Geen stakeholderanalyse, geen persona's |
+| 3b | 16 | Een probleemstelling is één zin met vier delen, zonder oplossing | Geen eisen (P.2) |
+| 3c | 17 | Een kans voldoet aan drie toetsen: bereikbaar, software, klein | Geen beoordeling van het idee zelf; geen eisen (P.2) |
 
 Bewust niet in deze les:
 
@@ -81,20 +86,22 @@ Bewust niet in deze les:
 - **Eisen en prioriteiten.** Dat is P.2. Het interviewblad is het materiaal ervoor.
 - **Code.** Niemand typt vandaag.
 
-**Ontdekken (slide 3 tot en met 6, 10 minuten).**
+**Ontdekken (slide 4 tot en met 7, 10 minuten).**
 
-1. Slide 3, 2 minuten. "Noor is trainer van een jeugdteam. Ze zegt: maak een app voor mijn team. Teken in één minuut wat jij zou maken." Ik loop rond en kijk. Bordjes omhoog: er zijn bijna evenveel verschillende apps als leerlingen, en niemand heeft Noor iets gevraagd.
-2. Slide 4, 4 minuten. "Noor zit hier. Elke groep schrijft één vraag." Ik kies vier vragen, het liefst twee over wensen of meningen en twee over een gebeurtenis, en antwoord volgens het script in de [antwoorden](antwoorden.md#het-noor-script). Ik zet de vier vragen op het bord in twee kolommen en geef de kolommen geen naam. Vraag: "Met welk antwoord kun je aan de slag?"
-3. Slide 5, 3 minuten. Het beeld herhaalt de twee soorten en laat het verschil zien. Voor elke klik voorspellen de leerlingen wat Noor gaat zeggen. Bij klik 7: het echte probleem. Een leerling zegt het in eigen woorden.
-4. Slide 6, 1 minuut. De zin: vraag niet wat iemand wil, vraag wat er gebeurde. Dan pas krijgen "gebruiker", "context" en "probleem" een naam.
+1. Slide 4, 2 minuten. "Noor is trainer van een jeugdteam. Ze zegt: maak een app voor mijn team. Teken in één minuut wat jij zou maken." Ik loop rond en kijk. Bordjes omhoog: er zijn bijna evenveel verschillende apps als leerlingen, en niemand heeft Noor iets gevraagd.
+2. Slide 5, 4 minuten. "Noor zit hier. Elke groep schrijft één vraag." Ik kies vier vragen, het liefst twee over wensen of meningen en twee over een gebeurtenis, en antwoord volgens het script in de [antwoorden](antwoorden.md#het-noor-script). Ik zet de vier vragen op het bord in twee kolommen en geef de kolommen geen naam. Vraag: "Met welk antwoord kun je aan de slag?"
+3. Slide 6, 3 minuten. Het beeld herhaalt de twee soorten en laat het verschil zien. Voor elke klik voorspellen de leerlingen wat Noor gaat zeggen. Bij klik 7: het echte probleem. De klas let op de getallen in Noors verhaal. Een willekeurige leerling verklaart waarom het tweede antwoord meer oplevert dan het eerste, en een tweede leerling zegt dat in eigen woorden na.
+4. Slide 7, 1 minuut. De zin: vraag niet wat iemand wil, vraag wat er gebeurde. Dan pas krijgen "gebruiker", "context" en "probleem" een naam.
+
+**Verbinding:** op slide 2 zeg ik dat de klacht in drie delen uit F1.1 al een klein verhaal is (van de vorige unit naar deze les), en op slide 15 laat ik zien dat de gegevens op de contextkaart de kaarten van C2.1 zijn (van weergave naar weergave).
 
 Vragen die helpen: "Wat weet je na het eerste antwoord dat je niet al wist?" (niets) en "Wat weet je na het tweede?" (de getallen, en dat ze te laat weet wie er komt).
 
 ## Voordoen (hardop denken)
 
-**Slide 8, 2 minuten. Probleem tegenover oplossing.** "Dit is een probleem: ouders reageren te laat. Het zit in Noors leven. Dit is een oplossing: een chat met een herinnering. Dat bedenk ik, of zij. Het kan goed zijn, maar ik weet nog niet of het het probleem oplost. Ik begin dus bij het probleem."
+**Slide 9, 2 minuten. Probleem tegenover oplossing.** "Dit is een probleem: ouders reageren te laat. Het zit in Noors leven. Dit is een oplossing: een chat met een herinnering. Dat bedenk ik, of zij. Het kan goed zijn, maar ik weet nog niet of het het probleem oplost. Ik begin dus bij het probleem."
 
-**Slide 11, 4 minuten. Een interview voordoen.** Ik speel de interviewer, Daan beheert de kantine van een hockeyclub. Eén klik per regel; de gedachte rechts zeg ik hardop.
+**Slide 12, 4 minuten. Een interview voordoen.** Ik speel de interviewer, Daan beheert de kantine van een hockeyclub. Eén klik per regel; de gedachte rechts zeg ik hardop.
 
 | Klik | Wat ik zeg |
 | --- | --- |
@@ -107,22 +114,22 @@ Vragen die helpen: "Wat weet je na het eerste antwoord dat je niet al wist?" (ni
 
 Slotzin: "Ik heb nog geen probleemstelling, maar ik heb wat ik nodig heb: te weinig voorraad op drukke momenten. Dat schrijf ik straks in één zin."
 
-**Slide 15 en 16, 3 minuten. Van verhaal naar probleemstelling en kans.** Slide 15 (2 minuten): ik laat Noors zin in delen verschijnen en wijs aan: wie (Noor, trainer van een jeugdteam), situatie (bij regen), wat misgaat (weet te laat wie er komt), gevolg (kinderen gaan voor niets naar het veld). "Er staat geen app in. Dat is de proef: staat er een oplossing in, dan is het geen probleemstelling." Slide 16 (1 minuut): de drie toetsen, met Noor als voorbeeld: kan ik hem drie keer spreken, past het in een Python-programma op een laptop, is de kern in vier bouwronden klaar? Een bekende influencer zakt voor de eerste toets.
+**Slide 16 en 17, 3 minuten. Van verhaal naar probleemstelling en kans.** Slide 16 (2 minuten): ik laat Noors zin in delen verschijnen en wijs aan: wie (Noor, trainer van een jeugdteam), situatie (bij regen), wat misgaat (weet te laat wie er komt), gevolg (kinderen gaan voor niets naar het veld). "Er staat geen app in. Dat is de proef: staat er een oplossing in, dan is het geen probleemstelling." Slide 17 (1 minuut): de drie toetsen, met Noor als voorbeeld: kan ik hem drie keer spreken, past het in een Python-programma op een laptop, is de kern in vier bouwronden klaar? Een bekende influencer zakt voor de eerste toets.
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag op slide 2. Bij moment 1 tot en met 4 ga ik pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag op slide 2. Bij moment 1 tot en met 4 ga ik pas verder als ongeveer 80% het goed heeft. Iedereen antwoordt tegelijk op een wisbordje. Bij een mondelinge vraag wacht ik minstens drie seconden en geef ik de beurt willekeurig met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgt de actie uit de laatste kolom en een extra opgave van hetzelfde soort voordat de groepen zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 9 | Welke zin is een probleem, geen oplossing? | B (kinderen staan voor niets op het veld) | 3 | Nog twee zinnen op het bord sorteren; vraag steeds: "Kun je zien of het gelukt is?" |
-| 2 | 12 | Welke vraag levert een verhaal op? | C (vertel over de laatste keer dat de kassa uitviel) | 1 | A, B en D samen omschrijven naar "de laatste keer dat ..." |
-| 3 | 13 | Het ene feit uit het verhaal dat het probleem laat zien (schrijf en toon) | een getal, tijd of naam uit het interview, bijvoorbeeld "12 minuten in de rij" | 1 | Eén groep leest het verhaal voor, de klas zoekt samen het feit |
-| 4 | 17 | Welke probleemstelling is bruikbaar? | D (Yara vergeet telefonische bestellingen, waardoor klanten soms niets krijgen) | 3 | Zin A samen herschrijven met de vier delen |
+| 1 | 10 | Welke zin is een probleem, geen oplossing? | B (kinderen staan voor niets op het veld) | 3 | Nog twee zinnen op het bord sorteren; vraag steeds: "Kun je zien of het gelukt is?" |
+| 2 | 13 | Welke vraag levert een verhaal op? | C (vertel over de laatste keer dat de kassa uitviel) | 1 | A, B en D samen omschrijven naar "de laatste keer dat ..." |
+| 3 | 14 | Het ene feit uit het verhaal dat het probleem laat zien (schrijf en toon) | een getal, tijd of naam uit het interview, bijvoorbeeld "12 minuten in de rij" | 1 | Eén groep leest het verhaal voor, de klas zoekt samen het feit |
+| 4 | 18 | Welke probleemstelling is bruikbaar? | D (Yara vergeet telefonische bestellingen, waardoor klanten soms niets krijgen) | 3 | Zin A samen herschrijven met de vier delen |
 
 De goede letters zijn B, C, (geen letter) en D, dus niet steeds dezelfde; bij de ophaalvraag is het A. De drie toetsen van doel 3 oefent elke groep op blad 1 en ik controleer ze bij het goedkeuren van de gebruiker (zelfstandig werken, stap 2) en in vraag 1 van het exit-ticket.
 
-**Ik doe, wij doen, jij doet.** Het interview met Daan doe ik voor (slide 11). Wij doen: de klas bedenkt in één minuut de eerste vraag voor een nieuwe gebruiker ("Vertel over de laatste keer dat ..."). Jij doet: in de groep, drie minuten, met een gebruikerskaart. Elke groep krijgt van mij een kaart (de drie kaarten staan onderaan de [antwoorden](antwoorden.md#de-gebruikerskaarten)). Rollen: interviewer, gebruiker (leest alleen de kaart, zegt niets van de kaart tot hij erom gevraagd wordt), schrijver. Bij vier leerlingen telt de vierde de verhaalvragen. Na drie minuten klikt de docent: moment 3 op het wisbordje. Daarna twee minuten nabespreken: "Welke vraag gaf het beste verhaal? Welke gaf niets?"
+**Ik doe, wij doen, jij doet.** Het interview met Daan doe ik voor (slide 12). Wij doen: de klas bedenkt in één minuut de eerste vraag voor een nieuwe gebruiker ("Vertel over de laatste keer dat ..."). Jij doet: in de groep, drie minuten, met een gebruikerskaart. Elke groep krijgt van mij een kaart (de drie kaarten staan onderaan de [antwoorden](antwoorden.md#de-gebruikerskaarten)). Rollen: interviewer, gebruiker (leest alleen de kaart, zegt niets van de kaart tot hij erom gevraagd wordt), schrijver. Bij vier leerlingen telt de vierde de verhaalvragen. Na drie minuten klikt de docent: moment 3 op het wisbordje. Daarna twee minuten nabespreken: "Welke vraag gaf het beste verhaal? Welke gaf niets?"
 
 Wat de foute antwoorden betekenen:
 
@@ -133,14 +140,25 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 18, 10 minuten, in de groep.** Alleen starten als moment 2 en 4 goed gingen. Anders eerst stap 3b klassikaal herhalen en het werken inkorten. Op papier: geen computers, dus geen opstarttijd.
+**Slide 19, 10 minuten, in de groep.** Alleen starten als moment 2 en 4 goed gingen. Anders eerst stap 3b klassikaal herhalen en het werken inkorten. Op papier: geen computers, dus geen opstarttijd.
 
-| Stap op het werkblad | Inhoud | Richttijd | Havo | Vwo |
-| --- | --- | --- | --- | --- |
-| 1 | Elk groepslid noemt twee mensen die hij kan bereiken | 1 minuut | in de les | in de les |
-| 2 | Kiezen met de drie toetsen en laten goedkeuren | 3 minuten | in de les | in de les |
-| 3 | De contextkaart en de probleemstelling (concept) | 3 minuten | in de les, de eerste vier regels | in de les, de eerste vier regels; de wetenschappelijke vraag (vijfde regel) is huiswerk |
-| 4 | Het interviewplan: vijf vragen, wie vraagt, wie schrijft, wanneer | 3 minuten | in de les | in de les |
+De instructie telt mee in de tien minuten en staat ook op de slide:
+
+- Wat: blad 1 en 2, stap 1 tot en met 4, voor havo en vwo hetzelfde (alleen de vijfde regel van de contextkaart is voor vwo huiswerk).
+- Hoe: in de groep. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: tien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik keur de gebruiker van elke groep goed (mijlpaal 1, deel a). Wat niet af is, is huiswerk.
+- Klaar: het interviewplan uitbreiden met een tweede situatie.
+
+| Stap op het werkblad | Soort | Inhoud | Richttijd | Havo | Vwo |
+| --- | --- | --- | --- | --- | --- |
+| 1 | vastzetting | Elk groepslid noemt twee mensen die hij kan bereiken | 1 minuut | in de les | in de les |
+| 2 | verdieping | Kiezen met de drie toetsen en laten goedkeuren | 3 minuten | in de les | in de les |
+| 3 | synthese | De contextkaart en de probleemstelling (concept) | 3 minuten | in de les, de eerste vier regels | in de les, de eerste vier regels; de wetenschappelijke vraag (vijfde regel) is huiswerk |
+| 4 | synthese | Het interviewplan: vijf vragen, wie vraagt, wie schrijft, wanneer | 3 minuten | in de les | in de les |
+
+Wie bij moment 2 of 4 onder de balk zat, werkt de eerste minuten met mij aan stap 1, de makkelijkste opdracht, en gaat daarna met de groep verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij stap 2 vraag ik "Hoe controleer je dat je hem drie keer kunt spreken?", bij stap 3 "Hoe weet je dat er geen oplossing in je zin staat?".
 
 Haalbaarheid: 10 minuten voor 10 minuten werk. Dat is krap en dat weet ik: wat niet af is, is huiswerk. De keuze van de gebruiker (stap 2) is het enige wat vandaag af moet. Ik tel de goedkeuring ("mijlpaal 1, deel a") bij stap 2.
 
@@ -166,15 +184,15 @@ Wat ik veel zie, en wat ik dan vraag:
 
 ## Afsluiting (exit-ticket)
 
-**Slide 19, 3 minuten, en slide 20, 1 minuut.** Drie vragen op een briefje, alleen, naam en groep erop, inleveren bij de deur:
+**Slide 20, 3 minuten, en slide 21, 1 minuut.** Drie vragen op een briefje, alleen, naam en groep erop, inleveren bij de deur:
 
 1. Schrijf jullie probleemstelling in één zin, en zeg hoe je de gebruiker bereikt. (doel 3; goed als er wie, situatie, wat en gevolg in staan, geen oplossing, en een echt iemand buiten de groep met een manier om hem te spreken)
 2. Schrijf een vraag die om een verhaal vraagt. (doel 1; goed als hij begint met "Vertel over de laatste keer ..." of hetzelfde vraagt)
 3. Schrijf uit zijn wereld één persoon die meedoet, twee woorden met uitleg en één gegeven. (doel 2; goed als de woorden uit de wereld van de gebruiker komen en niet uit informatica)
 
-Na de les leg ik de briefjes per groep naast elkaar. Noemen twee groepsleden een andere gebruiker of een andere probleemstelling, dan weten ze het nog niet samen: ik begin bij die groep bij het begin van P.2. Wie bij vraag 2 een wensvraag schrijft, zoek ik op in P.2 bij het werken.
+Na de les noteer ik per vraag het percentage. Vraag 1: goed … %, fout … %. Vraag 2: goed … %, fout … %. Vraag 3: goed … %, fout … %. Is bij vraag 2 minder dan 80% goed, dan besteed ik aan het begin van P.2 één minuut aan het omzetten van een wensvraag in een vraag naar "de laatste keer dat ...", voordat de klas aan de ophaalvraag over de interviewzin begint. Noemen twee groepsleden een andere gebruiker of een andere probleemstelling, dan weten ze het nog niet samen: ik begin bij die groep bij het begin van P.2 met de vraag welke gebruiker het wordt. Wie bij vraag 2 een wensvraag schrijft, zoek ik op in P.2 bij het werken.
 
-Slide 20 is de vooruitblik: eerst het interview, dan maken we er eisen van.
+Slide 21 is de vooruitblik: eerst het interview, dan maken we er eisen van.
 
 ## Differentiatie havo/vwo
 
@@ -185,16 +203,22 @@ Slide 20 is de vooruitblik: eerst het interview, dan maken we er eisen van.
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Het begint met een idee voor een app | "Wij maken een app voor …" | Slide 3 en 5: iedereen tekende iets anders. Wat weet je over Noor? |
-| De gebruiker weet wat hij nodig heeft | Antwoord D bij moment 2 | Slide 5: de wens was een rooster en een chat, die had ze al |
-| "Zou een app je helpen?" is een goede vraag | Antwoord B bij moment 2 | Het antwoord is altijd ja. Wat leer je ervan? |
-| Wij zijn zelf de gebruiker | De gebruiker staat in de groep | De gebruiker test het product in P.10; hij moet buiten de groep staan |
-| Een probleem is groot of algemeen | "Mensen zijn vergeetachtig" | Eén gebruiker, één situatie, één gevolg |
-| Een goede probleemstelling noemt de oplossing | "App om de bestellingen bij te houden" | De proef: staat er een oplossing in? Dan terug naar wat er misgaat |
-| Interviewen is vragen stellen tot je klaar bent | Tien vragen over het product, geen verhaal | De drie vragen van slide 10 en één feit per verhaal |
-| Persoonsgegevens van echte mensen horen in het product | De groep wil namen van de spelers erin zetten | Afspraak vanaf vandaag: alle gegevens in het product zijn verzonnen; de gebruiker krijgt een product met proefgegevens |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Gebruiker | gebruiker | Een echt iemand buiten de groep voor wie je maakt en die je drie keer kunt spreken | Noor, trainer van een jeugdteam | Een groepslid, een bekende influencer |
+| Context | context | De wereld van de gebruiker: wie meedoet, welke woorden en gegevens erbij horen | De contextkaart van Noor | De oplossing die je zelf bedenkt |
+| Probleemstelling | probleemstelling | Eén zin met wie, situatie, wat misgaat en gevolg, zonder oplossing | "Noor weet bij regen te laat wie er komt, waardoor kinderen voor niets naar het veld gaan" | "Een app voor de trainer" |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Het begint met een idee voor een app | "Wij maken een app voor …" | Slide 4: iedereen tekent iets, maar niemand vraagt Noor iets | Slide 4 en 6: iedereen tekende iets anders. Wat weet je over Noor? | Hypothese |
+| De gebruiker weet wat hij nodig heeft | Antwoord D bij moment 2 | Slide 6: de klas voorspelt vóór elke klik wat Noor zegt | Slide 6: de wens was een rooster en een chat, die had ze al | Fitzpatrick, *The Mom Test* (2013) |
+| "Zou een app je helpen?" is een goede vraag | Antwoord B bij moment 2 | De regel bij slide 11: noem zelf geen oplossing | Het antwoord is altijd ja. Wat leer je ervan? | Fitzpatrick, *The Mom Test* (2013) |
+| Wij zijn zelf de gebruiker | De gebruiker staat in de groep (stap 2 van het zelfstandig werken) | De afspraken over je gebruiker op het werkblad, vooraf gezegd bij de goedkeuring | De gebruiker test het product in P.10; hij moet buiten de groep staan | Hypothese |
+| Een probleem is groot of algemeen | "Mensen zijn vergeetachtig" (exit-ticket, vraag 1) | De vier delen van de probleemstelling op slide 16 | Eén gebruiker, één situatie, één gevolg | Hypothese |
+| Een goede probleemstelling noemt de oplossing | "App om de bestellingen bij te houden" (moment 4, antwoord A of C) | De proef op slide 16: staat er een oplossing in? | Terug naar wat er misgaat | Hypothese |
+| Interviewen is vragen stellen tot je klaar bent | Tien vragen over het product, geen verhaal (moment 3 en exit-ticket, vraag 2) | De drie vragen van slide 11 en één feit per verhaal | Terug naar de drie vragen van slide 11 | Hypothese |
+| Persoonsgegevens van echte mensen horen in het product | De groep wil namen van de spelers erin zetten | Afspraak vanaf vandaag op het werkblad: alle gegevens zijn verzonnen | De gebruiker krijgt een product met proefgegevens | Hypothese |
 
 ## Materiaal
 
@@ -202,7 +226,7 @@ Slide 20 is de vooruitblik: eerst het interview, dan maken we er eisen van.
 - [Werkblad](werkblad.md), één per leerling: de korte versie van het project en de beoordeling, de afspraken over gebruikers (toestemming, verzonnen gegevens), en per groep blad 1 (gebruiker kiezen), blad 2 (contextkaart en probleemstelling), blad 3 (interviewblad, huiswerk), en een logboek per leerling.
 - [Antwoorden](antwoorden.md): het Noor-script, de drie gebruikerskaarten, uitwerkingen van de controles en het exit-ticket, een ingevuld voorbeeld van een kansblad en een interviewblad, en onderaan de **[Beoordeling eindproject](antwoorden.md#beoordeling-eindproject)**: het beoordelingsmodel voor alle twaalf lessen.
 - De groepsindeling, vooraf gemaakt en bij de deur.
-- Wisbordjes en stiften, briefjes voor het exit-ticket, drie of vier uitgeprinte gebruikerskaarten per klas (knip ze en deel ze uit).
+- Wisbordjes en stiften, briefjes voor het exit-ticket, drie of vier uitgeprinte gebruikerskaarten per klas (knip ze en deel ze uit); ze dienen doel 1: het interview oefenen met een gebruiker die zich aan een kaart houdt.
 - Geen computers voor de leerlingen vandaag.
-- Slide 5 gebruikt het eigen onderdeel `Verhaal`, slide 11 het eigen onderdeel `Gesprek` (beide in `components/`, voor een volgende les met een gesprek herbruikbaar: dan verhuizen naar `addon/`). Beide hangen alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.
+- Slide 6 gebruikt het eigen onderdeel `Verhaal` (dient doel 1: het verschil tussen wens en verhaal zien), slide 12 het eigen onderdeel `Gesprek` (dient doel 1: het interview voordoen) (beide in `components/`, voor een volgende les met een gesprek herbruikbaar: dan verhuizen naar `addon/`). Beide hangen alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.
 - Deze les toont geen foutmeldingen.

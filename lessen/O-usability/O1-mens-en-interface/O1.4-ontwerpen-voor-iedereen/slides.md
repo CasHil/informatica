@@ -32,6 +32,7 @@ Welke vuistregel wordt het meest overtreden?
 VOORKENNIS (0:00 tot 0:03). Ophalen uit F1.2: de vuistregelkaart mag erbij. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: C. Een rood randje zegt niet wat er mis is en wat je kunt doen.
 Wie A kiest: het scherm laat wel iets zien, maar niet wat er mis is.
+Tweede vraag, mondeling, uit C4.5: "Een kleur op een scherm is een mengsel van drie getallen. Welke drie?" (rood, groen en blauw). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Dat heb ik straks bij de kegeltjes.
 Vervolgvraag, nog zonder antwoord: "Wie ziet dat rode randje niet?" Laat de vraag hangen, ik kom er op slide 3 op terug.
 -->
 
@@ -48,6 +49,7 @@ ONTDEKKEN (0:03 tot 0:08). Het bord staat op klik 0. Schrijf het aantal op je wi
 Klik 1: "Zo ziet iemand zonder werkende M-kegeltjes het bord (een benadering)." Opnieuw schrijven en omhoog. Het wordt een gok.
 Klik 2: grijstinten, zoals een zwart-wit print of een scherm in fel zonlicht. Opnieuw gokken.
 Klik 3: dezelfde grijstinten, maar nu staan er tekst en een vorm bij de kleur. Wie kan het nu zien?
+De klas let op wat er tussen klik 0 en klik 1 verandert; een leerling (naamstokje) verklaart waarom het bord ineens een gok is.
 Vragen die helpen: "Wat veranderde er tussen klik 0 en klik 1?" "Wat stond er op het bord behalve kleur?" (niets: alleen kleur).
 Zeg nog niet "kleurenblind" of "contrast": eerst laten merken dat de informatie verdween. Bij klik 2 hebben rood en groen bewust dezelfde grijswaarde: ook in grijstinten is het dan een gok.
 -->
@@ -62,7 +64,7 @@ build: words
 <!--
 ONTDEKKEN (0:08 tot 0:09). De ontdekking in één zin, nu krijgt het een naam. Een leerling zegt het eerst in eigen woorden.
 Vraag: "Wie heeft dit weleens meegemaakt zonder kleurenblind te zijn?" Zonlicht, nachtstand, een oud scherm, een zwart-wit print.
-Het rode randje van slide 2 is hetzelfde probleem.
+Verbinding: het rode randje van slide 2 is hetzelfde probleem.
 -->
 
 ---
@@ -73,15 +75,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen waarom rood en groen kunnen verdwijnen
-- Een contrast beoordelen met de grens 4,5 : 1
-- Bij een beperking een aanpassing noemen
+- Rood-groen uitleggen met kegeltjes, in twee zinnen
+- Beoordelen: haalt dit contrast 4,5 : 1?
+- Aanpassing noemen en wie het ook helpt
 
 </Stagger>
 
 <!--
 DOELEN (0:09 tot 0:10). Waarom dit ertoe doet: wat voor jou vanzelf werkt, werkt niet voor iedereen, en bijna iedereen zit weleens in zo'n situatie.
-Elk doel komt terug: doel 1 bij controle 1, doel 2 bij controle 2 en 4, doel 3 bij controle 3 en 5 en in het exit-ticket.
+Per doel staan het werkwoord en het criterium op de slide. Elk doel komt terug: doel 1 bij controle 1, doel 2 bij controle 2 en 4, doel 3 bij controle 3 en 5 en in het exit-ticket.
 -->
 
 ---
@@ -94,8 +96,8 @@ clicks: 2
 
 <!--
 UITLEG stap 1 (0:10 tot 0:13). Eén nieuw idee: je ziet kleur doordat drie soorten kegeltjes samen een verschil meten.
-Je weet uit C4.5 dat een scherm kleuren mengt uit rood, groen en blauw. Je oog doet iets vergelijkbaars: L (lang), M (middel) en S (kort).
-Klik 0: twee lampjes. Voorspel: "Wat gebeurt er als de M-kegeltjes niet werken?" Wisbordje: dezelfde kleur of een andere?
+Verbinding: je weet uit C4.5 dat een scherm kleuren mengt uit rood, groen en blauw. Je oog doet iets vergelijkbaars: L (lang), M (middel) en S (kort).
+Klik 0: twee lampjes. De klas let op welk lampje bij L of bij M het grootst is; na klik 2 verklaart een leerling waarom het verschil weg is. Voorspel: "Wat gebeurt er als de M-kegeltjes niet werken?" Wisbordje: dezelfde kleur of een andere?
 Klik 1: de hersenen vergelijken L en M. Bij rood is L groter, bij groen is M groter. Dat verschil is "rood" tegenover "groen".
 Klik 2: zonder M blijft alleen L over. Beide lampjes geven hier 70. Het verschil is weg.
 Eerlijk zeggen: de getallen zijn gekozen om het idee te laten zien. In het echt werkt het bij de meeste mensen met rood-groenkleurenblindheid niet zo zwart-wit: een soort kegeltje werkt anders of niet.
@@ -132,7 +134,7 @@ clicks: 5
 
 <!--
 UITLEG stap 2 (0:14 tot 0:18). Eén nieuw idee: contrast is een getal, geen gevoel.
-Voor de eerste klik: elke leerling schrijft op welke teksten (A tot D) goed te lezen zijn. Een projector wast kleuren uit: zeg dat erbij.
+Voor de eerste klik: elke leerling schrijft op welke teksten (A tot D) goed te lezen zijn. De klas let op welke teksten het getal haalt; na klik 5 verklaart een leerling (naamstokje) waarom C net goed is. Een projector wast kleuren uit: zeg dat erbij.
 Klik 1 tot 4 onthult de verhouding van A tot D. De verhouding is helderheid van de lichtste kleur gedeeld door die van de donkerste (met 0,05 erbij).
 Klik 5 zet de grens erbij: 4,5 tegen 1 voor gewone tekst, 3 tegen 1 voor grote tekst (vanaf 24 px of 18,7 px vet). Bron: WCAG 2.2, W3C, 2023.
 "C is net goed: 4,54. Maar die kleur op een crèmeachtergrond is 3,96: de achtergrond telt mee."
@@ -171,7 +173,7 @@ clicks: 4
 
 <!--
 UITLEG stap 3 (0:19 tot 0:21). Eén nieuw idee: een beperking is niet alleen van een groep mensen, maar ook van een moment.
-Eerst voorspellen: "Wie van jullie heeft in de afgelopen week één van de vier rechterkolommen meegemaakt?" Handen.
+Eerst voorspellen: "Wie van jullie heeft in de afgelopen week één van de vier rechterkolommen meegemaakt?" Handen. De klas let op de kolom "Nu even"; een leerling (naamstokje) verklaart waarom dit ook voor jou geldt.
 Een klik per rij. Zeg de vier groepen hardop: zien, horen, bewegen, denken. Bij denken: je werkgeheugen is klein (O1.2), bij haast is het nog kleiner.
 Bron voor de indeling (altijd, tijdelijk, situatie): Microsoft Inclusive Design Toolkit, 2016 (nakijken: pagina en jaartal).
 Er komt bewust niet bij: namen van aandoeningen of wat je wel of niet mag zeggen over mensen; houd het bij wat het ontwerp kan doen.
@@ -278,16 +280,24 @@ Alleen verder naar het zelfstandig werken als ongeveer 80% groep en aanpassing g
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2 en 3
+- Havo: opdracht 2a en 3
 - Vwo: opdracht 2b en 3
-- Sneller klaar? Opdracht 4: Python
+- Alleen. Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 4. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:33 tot 0:45). Alleen starten als controle 5 goed ging. Anders eerst geval 3 klassikaal.
+ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 5 goed ging. Ging die niet goed, doe dan eerst geval 3 klassikaal.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4).
 Havo: 2a (4 min), 3 (7 min). Vwo: 2b (6 min), 3 (5 min). Opstarten en lezen: 1 minuut.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 4 (Python, computer nodig) en 5 (de wet) zijn huiswerk.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2a. Daarna vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 4 (Python, computer nodig) en 5 (de wet) zijn huiswerk.
 -->
 
 ---
@@ -301,7 +311,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 4 (
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 (doel 1) twee kleuren geven bij het L-kegeltje hetzelfde signaal als het M-kegeltje niet werkt; je hebt dan geen verschil meer. 2 (doel 2) voor gewone tekst niet (onder 4,5), voor grote tekst wel (boven 3). 3 (doel 3) ondertitels, helpen wie in een stille of lawaaiige ruimte kijkt.
-Ik sorteer de briefjes na de les op vraag 2: dat bepaalt of ik O2.1 begin met nog één contrastvraag.
+Na de les noteer ik per antwoord het percentage goed en fout. Is minder dan 80% goed bij vraag 2, dan begin ik de volgende les met nog één contrastvraag op het bord.
 -->
 
 ---

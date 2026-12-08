@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Alle namen en cijfers zijn verzonnen. Bij de opdrachten gebruik je deze drie tabellen.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 **leerlingen**
 
 | leerling_id | voornaam | klas | woonplaats |
@@ -156,8 +158,8 @@ print(len(cijfers))
 print(cijfers[0])
 ```
 
-**a.** Voorspel wat dit programma print. Voer het daarna uit. Klopte je voorspelling?
+**a.** (traceren) Voorspel wat dit programma print. Voer het daarna uit. Klopte je voorspelling?
 
-**b.** Schrijf een `for`-lus die alleen de cijfers van leerling 3 print (`if`).
+**b.** (schrijven) Schrijf een `for`-lus die alleen de cijfers van leerling 3 print (`if`).
 
-**c.** (vwo) Schrijf een lus die voor de eerste vijf cijfers print: `Sam haalde een 6.5 voor Wiskunde`. Zoek de naam en het vak op met twee kleine lussen of een functie.
+**c.** (vwo, schrijven) Schrijf een lus die voor de eerste vijf cijfers print: `Sam haalde een 6.5 voor Wiskunde`. Zoek de naam en het vak op met twee kleine lussen of een functie.

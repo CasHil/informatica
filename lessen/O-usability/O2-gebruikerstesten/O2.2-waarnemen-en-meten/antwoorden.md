@@ -2,7 +2,7 @@
 
 ## Opdracht 1
 
-Goede voorbeelden (ook andere formuleringen zijn goed als twee waarnemers ze op dezelfde manier toepassen):
+(T1) Goede voorbeelden (ook andere formuleringen zijn goed als twee waarnemers ze op dezelfde manier toepassen):
 
 | Regel | Afspraak |
 | --- | --- |
@@ -14,7 +14,7 @@ Veelgemaakte fouten: "start als de tester begint" (geen gebeurtenis die je ziet)
 
 ## Opdracht 2
 
-| Telblad | Mees |
+(T1) | Telblad | Mees |
 | --- | --- |
 | Start | 0:09 |
 | Stop | 1:26 |
@@ -24,7 +24,7 @@ Veelgemaakte fouten: "start als de tester begint" (geen gebeurtenis die je ziet)
 
 Nagerekend: 1:26 is 86 seconden, min 9 is 77. De tik op Menu en Mijn pas en Nieuwe pas aanvragen leiden naar het doel; Terug (twee keer) is herstel.
 
-**b.** De zin komt in de kolom "opmerkingen" bij 1:10. Het is een waarneming (wat Mees zegt), geen tik, dus geen fout volgens de regel. Het is wel nuttig voor later: het kan wijzen op een probleem met de betaling.
+**b.** (T2) De zin komt in de kolom "opmerkingen" bij 1:10. Het is een waarneming (wat Mees zegt), geen tik, dus geen fout volgens de regel. Het is wel nuttig voor later: het kan wijzen op een probleem met de betaling.
 
 Veelgemaakte fouten: de tijd van 0:00 af rekenen (86 in plaats van 77), Terug als fout tellen (4 fouten), de uitspraak van Mees als fout tellen.
 
@@ -45,26 +45,26 @@ Punten per stelling (oneven: antwoord min 1; even: 5 min antwoord):
 | 9 | 3 | 1 |
 | 10 | 4 | 1 |
 
-**a.**
+**a.** (T1)
 
 | | Noor | Daan |
 | --- | --- | --- |
 | Totaal van de punten | 34 | 13 |
 | Score (maal 2,5) | 85 | 32,5 |
 
-**b.** (85 + 32,5) / 2 = 58,75 (afgerond 58,8).
+**b.** (T1) (85 + 32,5) / 2 = 58,75 (afgerond 58,8).
 
-**c.** Eerst iets anders doen. Een gemiddelde van twee testers zegt weinig; de twee scores liggen ver uit elkaar. Zoek op het telblad en in de waarnemingen bij Daan wat er misging, en kijk of dat bij Noor niet gebeurde. Rapporteer ook het aantal testers.
+**c.** (I) Eerst iets anders doen. Een gemiddelde van twee testers zegt weinig; de twee scores liggen ver uit elkaar. Zoek op het telblad en in de waarnemingen bij Daan wat er misging, en kijk of dat bij Noor niet gebeurde. Rapporteer ook het aantal testers.
 
 Veelgemaakte fouten: de even stellingen niet omdraaien (dan krijgt Daan een veel te hoge score), vergeten maal 2,5 te doen, het gemiddelde zonder het aantal testers noemen.
 
 ## Opdracht 4
 
-**a.** Gemiddelde: (62 + 70 + 75 + 80 + 240) / 5 = 527 / 5 = 105,4 seconden. Mediaan: 75 seconden.
+**a.** (T1) Gemiddelde: (62 + 70 + 75 + 80 + 240) / 5 = 527 / 5 = 105,4 seconden. Mediaan: 75 seconden.
 
-**b.** Ja. Vier testers (62, 70, 75, 80) deden het binnen 120 seconden, de vijfde (240) niet: 4 van de 5.
+**b.** (T1) Ja. Vier testers (62, 70, 75, 80) deden het binnen 120 seconden, de vijfde (240) niet: 4 van de 5.
 
-**c.** Rapporteer "4 van de 5 binnen 120 seconden, de langste tijd 240 seconden", en noem de mediaan (75 s). Het gemiddelde (105,4 s) lijkt dicht bij de grens, maar bijna alle testers zaten er ruim onder: één tester trekt het op. Zoek bij de tester met 240 seconden op wat er gebeurde: de waarnemingen op het telblad. Dat is waarschijnlijk een probleem dat de anderen niet raakten.
+**c.** (I) Rapporteer "4 van de 5 binnen 120 seconden, de langste tijd 240 seconden", en noem de mediaan (75 s). Het gemiddelde (105,4 s) lijkt dicht bij de grens, maar bijna alle testers zaten er ruim onder: één tester trekt het op. Zoek bij de tester met 240 seconden op wat er gebeurde: de waarnemingen op het telblad. Dat is waarschijnlijk een probleem dat de anderen niet raakten.
 
 Veelgemaakte fout: alleen het gemiddelde rapporteren ("105 seconden, dus bijna te traag") of de vijfde tester wegstrepen als "uitschieter".
 
@@ -87,15 +87,19 @@ def gemiddelde_sus(lijst_met_testers):
     return sum(scores) / len(scores)
 ```
 
-**b.** `sus([4, 2, 5, 1, 4, 3, 3, 3, 4, 2])` geeft `72.5`. Ook goed: `sus` van Noor geeft `85.0` en van Daan `32.5`; `gemiddelde_sus` van die twee geeft `58.75`.
+**a.** (T2) De functie hierboven.
+
+**b.** (T1) `sus([4, 2, 5, 1, 4, 3, 3, 3, 4, 2])` geeft `72.5`. Ook goed: `sus` van Noor geeft `85.0` en van Daan `32.5`; `gemiddelde_sus` van die twee geeft `58.75`.
 
 Veelgemaakte fout: `plek % 2 == 1` voor de oneven stellingen. Plek 0 is stelling 1, dus plek 0, 2, 4 enzovoort hebben `% 2 == 0`.
 
+**c.** (T2) `gemiddelde_sus` hierboven.
+
 ## Exit-ticket
 
-1. Anders vinden twee waarnemers voor dezelfde sessie een ander getal. Een meting is een getal dat iedere waarnemer vindt, en dat kan alleen met regels vooraf.
-2. De tijd (met een meetregel voor start en stop). Dat is gedrag: de tester doet het, hij zegt het niet. Wie ook "taak gelukt" noemt, heeft ook gelijk.
-3. 4 punten samen: stelling 1 is antwoord min 1 is 0, stelling 2 is 5 min antwoord is 4. Wie erbij zegt dat je alle tien de punten optelt en maal 2,5 doet, heeft het hele recept.
+1. (R) Doel 1. Anders vinden twee waarnemers voor dezelfde sessie een ander getal. Een meting is een getal dat iedere waarnemer vindt, en dat kan alleen met regels vooraf. Veelgemaakte fout: "dan is het eerlijker" of "dan weet je wanneer je moet beginnen", zonder het idee van twee waarnemers.
+2. (T2) Doel 2. De tijd (met een meetregel voor start en stop). Dat is gedrag: de tester doet het, hij zegt het niet. Wie ook "taak gelukt" noemt, heeft ook gelijk. Veelgemaakte fouten: tevredenheid kiezen (een mening, geen tijd) of "de tester zegt het" bij een tijd.
+3. (T1) Doel 3. 4 punten samen: stelling 1 is antwoord min 1 is 0, stelling 2 is 5 min antwoord is 4. Wie erbij zegt dat je alle tien de punten optelt en maal 2,5 doet, heeft het hele recept. Veelgemaakte fouten: 0 (stelling 2 niet omgedraaid: 0 + 0) of 8 (stelling 1 omgedraaid: 4 + 4).
 
 ## Wat bij de controlemomenten hoort
 

@@ -18,13 +18,13 @@ Aansluiting op de buren: C4.4 eindigt met de vraag "hoeveel bits kost één stip
 
 Aan het eind van deze les kan de leerling:
 
-1. een zwart-witplaatje lezen en tekenen als rij bits met een breedte, en uitleggen waarom de breedte nodig is;
-2. uitleggen hoe het aantal bits per pixel het aantal kleuren bepaalt (2 tot de macht n) en dat een kleurenpixel uit drie bytes bestaat: rood, groen en blauw;
-3. de grootte van een plaatje zonder compressie uitrekenen uit breedte, hoogte en bytes per pixel.
+1. een zwart-witplaatje als rij bits met een breedte **lezen** (toepassen). Je laat het zien door de hoogte uit het aantal bits en de breedte uit te rekenen en te zeggen waarom je de breedte nodig hebt;
+2. het aantal tinten bij n bits per pixel **bepalen** (2 tot de macht n) en de drie bytes van een kleurenpixel noemen (toepassen). Je laat het zien door de tinten bij 3 en 4 bits uit te rekenen en rood, groen en blauw te noemen;
+3. de grootte van een plaatje zonder compressie **uitrekenen** uit breedte, hoogte en bytes per pixel (toepassen). Je laat het zien door de bytes van 100 bij 50 pixels met drie bytes per pixel uit te rekenen.
 
 Waarom dit ertoe doet: elk plaatje, elke foto en elk scherm is een rij getallen. Wie dat weet, snapt waarom een foto zoveel ruimte kost, waarom een scherm kleuren kan mengen en wat een resolutie betekent.
 
-De doelen komen op slide 6, na het ontdekken. Dat is een bewuste keuze: de leerlingen vinden zelf dat bits alleen niet genoeg zijn en dat je de breedte moet weten. Daarna krijgt het een naam (pixel) en zeg ik wat ze ermee gaan kunnen.
+De doelen komen op slide 6, na het ontdekken. Dat is een bewuste keuze: de leerlingen vinden zelf dat bits alleen niet genoeg zijn en dat je de breedte moet weten. Daarna krijgt het een naam (pixel) en zeg ik wat ze ermee gaan kunnen. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -44,6 +44,8 @@ De doelen komen op slide 6, na het ontdekken. Dat is een bewuste keuze: de leerl
 
 De tijden tellen op tot 50 minuten: 3 + 8 + 1 + 1 + 4 + 6 + 6 + 1 + 4 + 10 + 6 = 50 (voorkennis 3, ontdekken 8, doelen 1, controle 1 in 1, stap 2 in 4, stap 3 in 6, stap 4 met voordoen in 6, controle 4 in 1, begeleid in 4, zelfstandig in 10, afsluiting in 6 inclusief vooruitblik). Het is een volle les met vier ideeën (bitmap en breedte, kleurdiepte, RGB, resolutie en grootte); het tempo is hoog tussen slide 8 en slide 15.
 
+Het langste stuk uitleg achter elkaar is stap 4 met het voordoen op slide 13 en 14: 6 minuten, met voorspellingen van de klas erin.
+
 Loopt de les uit: sla slide 13 (resolutie) over en laat dat verschil terugkomen in opdracht 5d; kort het zelfstandig werken in tot opdracht 3a, 4a en 5a. De controles 1 tot en met 4 en het exit-ticket sla ik nooit over.
 
 ## Voorkennis activeren
@@ -55,6 +57,7 @@ Loopt de les uit: sla slide 13 (resolutie) over en laat dat verschil terugkomen 
 - Wie C (9) kiest, rekent 3 keer 3.
 - Wie D (3) kiest, telt de bits in plaats van de codes.
 - Vooraf: als veel briefjes van C4.4 bij vraag 3 fout waren ("Zoë!" is 5 bytes), zet ik "Zoë!" met de bytes 5A 6F C3 AB 21 op het bord terwijl de leerlingen schrijven (1 minuut, binnen deze 3 minuten) en zeg: een teken is niet altijd een byte; hier gaat het om bits per vakje.
+- Tweede vraag, mondeling, uit C3.1: "Je zet gegevens in een andere vorm. Wat kan er dan verloren gaan?" Gegevens die in de nieuwe vorm niet meer staan. Ik gebruik dat straks bij de bits: wat zou verloren gaan als je alleen de bits bewaart? Zegt een leerling "niets", dan weet die nog niet dat een vorm gegevens kan weglaten; dat komt terug bij slide 4.
 - Vervolgvraag, mondeling: "Vorige les zetten we letters om in nummers. Wat zouden we nu in nummers kunnen zetten?" Ik hoop op een plaatje of een foto. Ik schrijf het getal 8 op het bord voor stap 2.
 
 ## Uitleg in kleine stappen
@@ -67,6 +70,8 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 1 | 8, 9 | Meer bits per pixel geven meer tinten: 2 tot de macht n | Nog geen kleuren, geen paletten |
 | 2 | 10, 11, 12 | Een scherm mengt licht uit rood, groen en blauw; elk een byte, dus 24 bits per pixel | Geen verf, geen CMYK, geen kleurmodellen als HSL |
 | 3 | 13, 14 | De resolutie is breedte keer hoogte; grootte is pixels keer bytes per pixel | Geen compressie, geen bestandsformaten, geen kopregels in een bestand |
+
+**Verbinding:** op slide 11 zeg ik dat de drie bytes van een pixel dezelfde kleurcode `#RRGGBB` zijn als in C4.2 (twee weergaven van hetzelfde), en op slide 13 zet ik het gezichtje van slide 4 naast de resolutie.
 
 Slide 13 (resolutie) en slide 14 (het rekenvoorbeeld) horen bij stap 3: slide 13 laat zien wat meer pixels doen, slide 14 rekent het uit. Er komt geen nieuw begrip bij op slide 14.
 
@@ -98,7 +103,7 @@ Daarna vraag ik: "Wat gebeurt er met de grootte als ik de hoogte en de breedte a
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje; een goed antwoord laat ik door een tweede leerling in eigen woorden herhalen. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -124,30 +129,39 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 17, 10 minuten.** Alleen starten als moment 5 goed ging. Anders eerst 2c klassikaal en iedereen doet alleen opdracht 3a, 4a en 5a.
+**Slide 17, 10 minuten.** Begin pas als moment 5 goed ging. Anders eerst 2c klassikaal en iedereen doet alleen opdracht 3a, 4a en 5a.
 
-| Opdracht | Inhoud | Havo | Vwo |
-| --- | --- | --- | --- |
-| 3a | Plusteken tekenen en als 25 bits schrijven (2,5 minuten) | in de les | overslaan |
-| 3b | Bits lezen met breedte 6 (2 minuten voor havo, 1,5 voor vwo) | in de les | in de les |
-| 3c | Welke breedtes passen bij 24 bits (vwo) | geen | huiswerk |
-| 4a | Tinten bij 1, 2, 4, 8 en 24 bits (1,5 minuten, vwo 1) | in de les | in de les |
-| 4b | Bits voor 100 kleuren (vwo, 1,5 minuten) | geen | in de les |
-| 4c | Kleuren bij drie getallen lezen (1,5 minuten) | in de les | huiswerk |
-| 4d | Waarom 24 bits (vwo) | geen | huiswerk |
-| 5a | 800 bij 600 met 3 bytes (2,5 minuten, vwo 2) | in de les | in de les |
-| 5b | 1920 bij 1080 in grijstinten (vwo 1,5 minuten) | huiswerk | in de les |
-| 5c | 12 megapixel foto | huiswerk | huiswerk |
-| 5d | Resolutie verdubbelen: wat gebeurt er met de grootte? | huiswerk | huiswerk |
-| 5e | 4K-video, bytes per seconde (vwo, 2,5 minuten begin, afmaken thuis) | geen | in de les, afmaken thuis |
-| 6 | Kleiner maken: kleurdiepte, resolutie en palet (vwo) | geen | huiswerk |
-| 7 | Python: bits tekenen, grootte, kleuren (computer starten kost zelf al twee minuten) | huiswerk | huiswerk |
+De instructie telt mee in de tien minuten en staat ook op de slide:
+
+- Wat: havo opdracht 3a, 3b, 4a, 4c en 5a; vwo opdracht 3b, 4a, 4b, 5a, 5b en 5e.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: tien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: havo opdracht 7, vwo opdracht 6.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo |
+| --- | --- | --- | --- | --- |
+| 3a | vastzetting | Plusteken tekenen en als 25 bits schrijven (2,5 minuten) | in de les | overslaan |
+| 3b | vastzetting | Bits lezen met breedte 6 (2 minuten voor havo, 1,5 voor vwo) | in de les | in de les |
+| 3c | verdieping | Welke breedtes passen bij 24 bits (vwo) | geen | huiswerk |
+| 4a | vastzetting | Tinten bij 1, 2, 4, 8 en 24 bits (1,5 minuten, vwo 1) | in de les | in de les |
+| 4b | verdieping | Bits voor 100 kleuren (vwo, 1,5 minuten) | geen | in de les |
+| 4c | vastzetting | Kleuren bij drie getallen lezen (1,5 minuten) | in de les | huiswerk |
+| 4d | verdieping | Waarom 24 bits (vwo) | geen | huiswerk |
+| 5a | vastzetting | 800 bij 600 met 3 bytes (2,5 minuten, vwo 2) | in de les | in de les |
+| 5b | vastzetting | 1920 bij 1080 in grijstinten (vwo 1,5 minuten) | huiswerk | in de les |
+| 5c | vastzetting | 12 megapixel foto | huiswerk | huiswerk |
+| 5d | verdieping | Resolutie verdubbelen: wat gebeurt er met de grootte? | huiswerk | huiswerk |
+| 5e | verdieping | 4K-video, bytes per seconde (vwo, 2,5 minuten begin, afmaken thuis) | geen | in de les, afmaken thuis |
+| 6 | synthese | Kleiner maken: kleurdiepte, resolutie en palet (vwo) | geen | huiswerk |
+| 7 | synthese | Python: bits tekenen, grootte, kleuren (computer starten kost zelf al twee minuten) | huiswerk | huiswerk |
 
 Haalbaarheid in de les: havo doet 3a, 3b, 4a, 4c en 5a: 2,5 + 2 + 1,5 + 1,5 + 2,5 = 10 minuten. Vwo doet 3b, 4a, 4b, 5a, 5b en 5e: 1,5 + 1 + 1,5 + 2 + 1,5 + 2,5 = 10 minuten.
 
 Huiswerk: havo ongeveer 15 tot 20 minuten (5b, 5c, 5d, opdracht 7a en 7b), vwo ongeveer 35 minuten (3c, 4c, 4d, 5c, 5d, 5e afmaken, opdracht 6 en 7; opdracht 7c en 7d mogen vervallen als het te veel is).
 
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel zie: bits en bytes door elkaar (vergeten te delen door 8), de bytes per pixel vergeten, en breedte en hoogte optellen.
+Wie bij moment 4 of 5 onder de balk zat, werkt na de extra opgave eerst met mij aan opdracht 4a, de makkelijkste, en gaat daarna zelfstandig verder. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 3 en 4 vraag ik "Wat is je volgende stap?", bij 5 "Hoe controleer je dat?". Wat ik veel zie: bits en bytes door elkaar (vergeten te delen door 8), de bytes per pixel vergeten, en breedte en hoogte optellen.
 
 ## Afsluiting (exit-ticket)
 
@@ -159,7 +173,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel 
 4. Hoeveel bytes is 50 bij 20 pixels met 3 bytes per pixel? (doel 3; antwoord: 3 000)
 5. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 4. Dat bepaalt de start van C4.6: bij veel foute antwoorden begin ik daar met één rekenvoorbeeld op het bord.
+Na de les noteer ik per vraag het percentage: goed … %, fout … %. Bij vraag 4 let ik op 300 (een nul te weinig), 1 000 (de bytes per pixel vergeten) en 70 (opgeteld). Is minder dan 80% goed bij vraag 4, dan reken ik aan het begin van C4.6 die som op het bord uit, terwijl de leerlingen de ophaalvraag maken (zo staat het in C4.6 onder "Voorkennis activeren").
 
 **Slide 19, 2 minuten.** Vooruitblik: een plaatje is een rooster van metingen. Geluid is één rij metingen. "Als je geluid wilt opslaan, wat meet je dan, en hoe vaak per seconde?" Dat is de volgende les, C4.6. Ik laat een paar antwoorden horen zonder commentaar.
 
@@ -172,22 +186,28 @@ Na de les sorteer ik de briefjes op vraag 4. Dat bepaalt de start van C4.6: bij 
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| De bits alleen zijn genoeg voor een plaatje | Tekent bij opdracht 1c met breedte 7 en vindt dat het klopt | Slide 4, klik 3 en 4: dezelfde bits geven een ander plaatje |
-| Een plaatje is altijd vierkant | Antwoord B (8) bij moment 1 | Slide 4: 64 bits kunnen ook 4 bij 16 zijn; voorbeeld 48 bits met breedte 8 is 6 hoog |
-| Rood plus groen licht is bruin | Zegt bruin bij slide 10 | Slide 10: licht en verf werken andersom, meer licht is lichter |
-| Meer pixels is meer kleuren | Verwart resolutie en kleurdiepte | Slide 13: het gezichtje blijft twee kleuren hoeveel pixels het ook heeft |
-| Bits en bytes zijn hetzelfde | 307 200 als antwoord bij 2a | Slide 16, 2a: zwart-wit is bits, eerst delen door acht |
-| Een foto is altijd even groot | "Mijn foto is maar 3 MB" bij 36 MB | Dit is zonder compressie; ik zeg dat een andere les uitlegt hoe dat kleiner kan |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Pixel | pixel | Eén vakje van een plaatje, met een eigen kleur | Eén van de 64 vakjes van het gezichtje | De hele rij bits |
+| Kleurdiepte | kleurdiepte | Het aantal bits per pixel; dat bepaalt het aantal tinten | 4 bits per pixel geeft 16 tinten | Het aantal pixels |
+| Resolutie | resolutie | Het aantal pixels in de breedte en de hoogte | 1920 bij 1080 | Het aantal kleuren |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| De bits alleen zijn genoeg voor een plaatje | Tekent bij opdracht 1c met breedte 7 en vindt dat het klopt | Eerst zelf laten tekenen met breedte 8 en 7, voordat het woord pixel valt (slide 3 en 4) | Slide 4, klik 3 en 4: dezelfde bits geven een ander plaatje | Hypothese |
+| Een plaatje is altijd vierkant | Antwoord B (8) bij moment 1 | Bij het voorbeeld ook een breedte noemen die niet gelijk is aan de hoogte | Slide 4: 64 bits kunnen ook 4 bij 16 zijn; voorbeeld 48 bits met breedte 8 is 6 hoog | Hypothese |
+| Rood plus groen licht is bruin | Zegt bruin bij slide 10 | De klas eerst laten voorspellen voor de klik | Slide 10: licht en verf werken andersom, meer licht is lichter | Hypothese |
+| Meer pixels is meer kleuren | Verwart resolutie en kleurdiepte | Resolutie en kleurdiepte hardop twee aparte keuzes noemen | Slide 13: het gezichtje blijft twee kleuren hoeveel pixels het ook heeft | Hypothese |
+| Bits en bytes zijn hetzelfde | 307 200 als antwoord bij 2a | Bij elke som zeggen of je in bits of in bytes rekent | Slide 16, 2a: zwart-wit is bits, eerst delen door acht | Hypothese |
+| Een foto is altijd even groot | "Mijn foto is maar 3 MB" bij 36 MB | Bij elke grootte zeggen dat het zonder compressie is (slide 14) | Dit is zonder compressie; ik zeg dat een andere les uitlegt hoe dat kleiner kan | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- C4.5` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md). Het werkblad heeft een rooster van 8 bij 8 en een van 7 bij 10 voor opdracht 1; ruitjespapier kan ook.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Wisbordjes en stiften, briefjes voor het exit-ticket. Doel: bij elk controlemoment antwoordt iedereen (doel 1, 2 en 3).
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 7, mag thuis.
-- Slide 4, 8, 10, 11, 13 en 14 hangen aan het kliknummer en geven hetzelfde beeld bij vooruit, terug en direct naar de slide springen. De onderdelen staan in `components/`: `Pixelraster`, `Kleurdiepte`, `Menglicht`, `Pixelbytes`, `Resolutie` en `Beeldgrootte`.
+- Slide 4, 8, 10, 11, 13 en 14 hangen aan het kliknummer en geven hetzelfde beeld bij vooruit, terug en direct naar de slide springen. De onderdelen staan in `components/`: `Pixelraster` (dient doel 1), `Kleurdiepte`, `Menglicht` en `Pixelbytes` (dienen doel 2), `Resolutie` en `Beeldgrootte` (dienen doel 3).
 - Er staat geen foutmelding in deze les; er is dus niets wat op oudere versies van Python anders is. Opdracht 7 gebruikt `%`, `range`, `len` en `def` uit D1.
 - De kleuren in `Menglicht` (rood, groen en blauw licht op zwart) en `Pixelbytes` zijn de gegevens zelf. In `Kleurdiepte` en `Resolutie` zijn alleen de kleuren van de brand gebruikt.
 - Feiten die kunnen veranderen: geen. Het rekenen is vast. De afspraak 1 MB is 1 000 000 bytes (SI) is een keuze van deze les; sommige programma's rekenen met 1024 (MiB).

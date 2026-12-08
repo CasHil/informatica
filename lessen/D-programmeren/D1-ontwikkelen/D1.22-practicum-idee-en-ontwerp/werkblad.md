@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............  Partner: ............................................
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 **Bewaar dit werkblad.** Je gebruikt het vier lessen en levert het in les 4 in, samen met je programma.
 
 ## De opdracht

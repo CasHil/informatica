@@ -22,13 +22,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. voor een systeem per eigenschap (geheim, kloppend, bereikbaar) hoog, midden of laag kiezen en dat met één zin motiveren door te zeggen wat er misgaat bij uitval;
-2. bij een maatregel zeggen welke eigenschap omhoog gaat en welke omlaag kan, en die afweging in één zin verwoorden;
-3. uit een beschikbaarheidspercentage de uitvaltijd per jaar berekenen en beoordelen of een eis als 99,9% genoeg is.
+1. voor een systeem per eigenschap (geheim, kloppend, bereikbaar) hoog, midden of laag **kiezen** en dat met één zin motiveren door te zeggen wat er misgaat bij uitval (beoordelen). Je laat het zien door bij de webagenda van de huisarts per eigenschap een niveau met één zin reden op te schrijven;
+2. bij een maatregel **noemen** welke eigenschap omhoog gaat en welke omlaag kan, en die afweging in één zin verwoorden (toepassen). Je laat het zien door dat bij een maatregel voor het huisartsdossier op het wisbordje te schrijven;
+3. uit een beschikbaarheidspercentage de uitvaltijd per jaar **berekenen** (toepassen). Je laat het zien door de uitvaltijd bij 99,9% en 99,99% uit te rekenen.
 
 Waarom dit ertoe doet: wie alles even zwaar neemt, geeft tijd en geld uit aan de verkeerde plek. En een maatregel is geen gratis cadeau: wie hem kiest zonder te kijken wat hij kost, maakt het soms erger.
 
-De doelen komen op slide 5, na de ontdekking. Dat is bewust: de klas heeft dan zelf gezien dat de verdeling per systeem verschilt, en doel 1 zou dat verklappen.
+De doelen komen op slide 5, na de ontdekking. De slide toont per doel het werkwoord en het criterium. Dat is bewust: de klas heeft dan zelf gezien dat de verdeling per systeem verschilt, en doel 1 zou dat verklappen.
 
 ## Lesverloop in één oogopslag
 
@@ -47,6 +47,8 @@ De doelen komen op slide 5, na de ontdekking. Dat is bewust: de klas heeft dan z
 
 Tijdsom: 3 + 8 + 1 + 3 + 5 + 6 + 4 + 5 + 11 + 4 = 50 minuten.
 
+Het langste stuk uitleg achter elkaar is stap 2 op slide 8 en 9: 5 minuten, waarin de klas bij elke klik eerst voorspelt.
+
 **Loopt de les uit:** sla slide 12 (de code) over en laat de uitkomst op slide 11 voor zich spreken; kort daarna het zelfstandig werken in tot opdracht 2. Het exit-ticket gaat nooit weg.
 
 ## Voorkennis activeren
@@ -56,6 +58,7 @@ Tijdsom: 3 + 8 + 1 + 3 + 5 + 6 + 4 + 5 + 11 + 4 = 50 minuten.
 - Goed antwoord: B, integriteit (E2.1).
 - Wie A kiest (vertrouwelijkheid), denkt dat "niemand merkt het" geheim betekent. Vraag: "Heeft iemand het cijfer gelezen of veranderd?"
 - Wie C kiest (beschikbaarheid): "Kon je erbij?"
+- Ophaalvraag uit een eerdere unit, mondeling (D1.4): "Wat geeft `(100 - 99) / 100` in Python?" Nul komma nul één (`0.01`). Ik wacht drie seconden en kies een leerling met een naamstokje; een tweede leerling zegt in eigen woorden in welke volgorde Python rekent. Wie het niet weet, is nog niet klaar voor slide 12: ik loop die som dan eerst op het bord na, haakjes eerst.
 - Overgang: "Alle drie belangrijk. Maar even belangrijk? Dat gaan we uitzoeken."
 
 ## Uitleg in kleine stappen
@@ -75,6 +78,12 @@ Elke stap brengt één nieuw idee. Tussen de stappen doet de leerling iets.
 2. Slide 4, 3 minuten: de klas stemt. Per systeem vraag ik: "Wat kreeg de meeste punten?" en voer met de knoppen de meest gekozen verdeling in. Bij het dossier is er geen duidelijke winnaar (geheim én bereikbaar), bij de weer-app valt alles laag uit, bij het bank-saldo staat kloppend meestal bovenaan. Er is geen goed antwoord, de reden telt.
 3. Een leerling zegt de ontdekking in één zin: "Het hangt van het systeem af wat het zwaarst weegt."
 
+**Afweging (slide 8, 4 minuten).** Bij elke klik voorspelt de klas eerst wat omhoog en omlaag gaat. Ze let op de balken die veranderen; na de klik verklaart een leerling waarom de ene balk zakt.
+
+**Uitvaltijd (slide 10 tot en met 12, 5 minuten).** De klas schat eerst per percentage de uitval in uren en let daarna op hoe elke extra negen de uitval tien keer kleiner maakt. Een leerling verklaart waarom 99% toch ruim drie dagen is.
+
+**Verbinding:** op slide 12 laat ik zien dat de code dezelfde som is als op slide 11, dus van rekenen met de hand naar Python (twee weergaven van hetzelfde).
+
 Ik zeg tot slide 5 niets over goed of fout. Vragen die helpen: "Waarom kreeg het weer niets bij geheim?" "Waarom het saldo wel bij kloppend?"
 
 ## Voordoen (hardop denken)
@@ -89,9 +98,11 @@ Ik zeg tot slide 5 niets over goed of fout. Vragen die helpen: "Waarom kreeg het
 
 Daarna de afweging, zonder klik: "Een maatregel: de toets alleen vanaf het schoolnetwerk. Dat verhoogt geheim, want niemand kan thuis meekijken. Het verlaagt bereikbaar: valt het schoolnetwerk uit, dan kan niemand toetsen. Mijn oplossing: antwoorden lokaal bewaren, dan kan de toets doorgaan." Vanaf klik 2 laat ik de klas het niveau eerst zeggen.
 
+**Slide 12 (de code), 1 minuut.** Ik loop de code regel voor regel na en zeg de waarden hardop: "percentage is 99. Een jaar is 365 keer 24, dat is 8760 uur. 100 min 99 is 1. 8760 keer 1 is 8760, gedeeld door 100 is 87,6." Haken leerlingen af, dan reken ik dezelfde som op het bord met de hand en loop ik de code daarna nog een keer na.
+
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -116,19 +127,28 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 16, 11 minuten.** Alleen starten als controle 3 en 5 goed gingen. Anders eerst opdracht 1b klassikaal en het zelfstandig werken inkorten.
+**Slide 16, 11 minuten.** Begin pas als controle 3 en 5 goed gingen. Anders eerst opdracht 1b klassikaal en het zelfstandig werken inkorten.
 
-| Opdracht | Inhoud | Min | Havo | Vwo |
-| --- | --- | --- | --- | --- |
-| 1b | Afwegingen aanvullen | 3 | wie 1 lastig vond | wie 1 lastig vond |
-| 2 | Vijf maatregelen: omhoog en omlaag | 5 | in de les | in de les (4 minuten) |
-| 3 | Uitvaltijd uitrekenen, kosten van uitval | 6 | in de les | in de les (4 minuten) |
-| 4 | Python: de uitvaltijd | 10 | huiswerk (4a tot en met 4c) | huiswerk (4a tot en met 4d) |
-| 5 | Python: kloppend controleren met een hash | 10 | extra | huiswerk |
-| 6 | Een eigen systeem afwegen | 10 | extra | extra |
-| 7 | Twee onderdelen na elkaar | 3 | overslaan | in de les |
+De instructie telt mee in de elf minuten en staat ook op de slide:
 
-Het zelfstandig werken is 11 minuten en telt de opstarttijd van een computer niet: opdracht 4, 5 en 6 zijn huiswerk of extra. Huiswerk: havo ongeveer 10 minuten (opdracht 4a tot en met 4c), vwo ongeveer 20 minuten (opdracht 4 en 5). Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+- Wat: havo opdracht 2 en 3; vwo opdracht 2, 3 en 7. Vond je 1 lastig, begin dan met 1b.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: elf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 6.
+
+| Opdracht | Soort | Inhoud | Min | Havo | Vwo |
+| --- | --- | --- | --- | --- | --- |
+| 1b | vastzetting | Afwegingen aanvullen | 3 | wie 1 lastig vond | wie 1 lastig vond |
+| 2 | vastzetting | Vijf maatregelen: omhoog en omlaag | 5 | in de les | in de les (4 minuten) |
+| 3 | vastzetting | Uitvaltijd uitrekenen, kosten van uitval | 6 | in de les | in de les (4 minuten) |
+| 4 | synthese | Python: de uitvaltijd | 10 | huiswerk (4a tot en met 4c) | huiswerk (4a tot en met 4d) |
+| 5 | verdieping | Python: kloppend controleren met een hash | 10 | extra | huiswerk |
+| 6 | synthese | Een eigen systeem afwegen | 10 | extra | extra |
+| 7 | verdieping | Twee onderdelen na elkaar | 3 | overslaan | in de les |
+
+Het zelfstandig werken is 11 minuten en telt de opstarttijd van een computer niet: opdracht 4, 5 en 6 zijn huiswerk of extra. Huiswerk: havo ongeveer 10 minuten (opdracht 4a tot en met 4c), vwo ongeveer 20 minuten (opdracht 4 en 5). Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 3 of 5 onder de balk zat, werkt de eerste minuten met mij aan opdracht 1b en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 1 en 2 vraag ik "Wat is je volgende stap?", bij opdracht 3 "Hoe controleer je dat?".
 
 ## Afsluiting (exit-ticket)
 
@@ -138,7 +158,7 @@ Het zelfstandig werken is 11 minuten en telt de opstarttijd van een computer nie
 2. Je versleutelt alle bestanden met één sleutel. Wat gaat omhoog en wat kan omlaag? (doel 2, antwoord: geheim omhoog, bereikbaar omlaag, want een kwijte sleutel betekent dat alles weg is)
 3. Een dienst belooft 99,99%. Hoeveel minuten per jaar uit de lucht? (doel 3, antwoord: ongeveer 53 minuten, precies 52,6)
 
-Na de les sorteer ik de briefjes op vraag 2: wie "alles gaat omhoog" zegt, krijgt aan het begin van N1.3 één voorbeeld van mij op het bord (dat staat niet in het lesplan van N1.3 en kost 1 minuut).
+Na de les noteer ik per antwoord het percentage. Vraag 1: per eigenschap niveau met reden goed … %, zonder reden … %. Vraag 2: geheim omhoog en bereikbaar omlaag … %, "alles omhoog" … %, anders … %. Vraag 3: 52,6 … %, anders … %. Is minder dan 80% goed bij vraag 2, dan geef ik aan het begin van N1.3 één voorbeeld van een maatregel met wat omhoog en omlaag gaat op het bord (dat staat niet in het lesplan van N1.3 en kost 1 minuut).
 
 Slide 18 is de vooruitblik: vandaag zagen we wat er op het spel staat en wat een maatregel kost. In N1.3 kijken we naar een van de oorzaken van zwakke plekken: een programma dat zijn invoer te veel vertrouwt.
 
@@ -151,21 +171,27 @@ Slide 18 is de vooruitblik: vandaag zagen we wat er op het spel staat en wat een
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Alles is even belangrijk | "alle drie 3, 3 en 4" bij slide 3 | Slide 4: het weer en het dossier naast elkaar |
-| Een maatregel is altijd goed | Antwoord C bij moment 3 | Slide 8: elke stap kost een eigenschap |
-| Veilig is hetzelfde als goed | "alleen de eigen arts mag erbij, perfect" | Slide 8, klik 2: bereikbaar bijna weg |
-| 99% is bijna 100%, dus genoeg | schat 99% op een paar minuten | Slide 11: 87,6 uur is ruim 3,5 dag |
-| Beschikbaarheid gaat alleen over de computer | noemt alleen "de server is stuk" | Ook een sleutel die kwijt is of een bewaker die er niet is |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Hoe zwaar een eigenschap weegt | belang | De schade bij uitval, hoog, midden of laag, met een reden | Het dossier: bereikbaar hoog, want zonder dossier geen zorg | "Ik vind geheim belangrijk" |
+| Wat een maatregel kost | afweging | Een maatregel verhoogt de ene eigenschap en kan een andere verlagen | Versleutelen: geheim omhoog, bereikbaar omlaag | Een maatregel waar alles omhoog gaat |
+| Het deel van de tijd dat het werkt | beschikbaarheidspercentage | Het deel van de tijd dat het systeem werkt | 99,9% is 8,76 uur uitval per jaar | De uitvaltijd zelf |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Alles is even belangrijk | "alle drie 3, 3 en 4" bij slide 3 (opdracht 0) | De klas eerst kiezen laten met precies tien punten (slide 3) | Slide 4: het weer en het dossier naast elkaar | Hypothese |
+| Een maatregel is altijd goed | Antwoord C bij moment 3 | Bij elke klik eerst laten voorspellen wat omlaag gaat (slide 8) | Slide 8: elke stap kost een eigenschap | Hypothese |
+| Veilig is hetzelfde als goed | "alleen de eigen arts mag erbij, perfect" bij de voorspelling op slide 8 | De vraag "wie kan er nu niet bij?" bij elke stap | Slide 8, klik 2: bereikbaar bijna weg | Hypothese |
+| 99% is bijna 100%, dus genoeg | Een schatting van een paar minuten bij slide 11 | Eerst laten schatten en pas dan rekenen (slide 11) | Slide 11: 87,6 uur is ruim 3,5 dag | Hypothese |
+| Beschikbaarheid gaat alleen over de computer | Noemt alleen "de server is stuk" (exit-ticket vraag 2) | Een voorbeeld met een kwijte sleutel of een afwezige bewaker (moment 3) | Ook een sleutel die kwijt is of een bewaker die er niet is | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- N1.2` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Wisbordjes en stiften voor de controle van begrip (alle doelen), briefjes voor het exit-ticket (doel 1 tot en met 3).
 - Een computer met Python voor het huiswerk (opdracht 4, 5 en 6).
-- Slide 4 is een interactief onderdeel dat de docent bedient, ook in het venster dat de klas ziet. Slide 8, 11 en 14 zijn click-driven: één klik per stap, ook terug klikken kan.
+- Slide 4 is een interactief onderdeel dat de docent bedient, ook in het venster dat de klas ziet. Slide 8, 11 en 14 zijn click-driven: één klik per stap, ook terug klikken kan. De afwegingsbalken van slide 8 dienen doel 2 en de voorspelrijen van slide 11 doel 3.
 - De rekening: een jaar heeft 365 × 24 = 8760 uur (schrikkeljaren negeren we). Python print `8.76`, met een punt als decimaalteken: dat is geen fout.
 
 Aanname: N1.1 heeft de woorden activum, aanvaller, kwetsbaarheid, bedreiging en aanvalsoppervlak ingevoerd (ik heb die les zelf gebouwd). Wat N1.4 en N1.5 precies bevatten, weet ik niet; ik noem N1.5 alleen met de titel uit `curriculum.md`, "Een risicoanalyse maken", en beloof geen onderdeel daarvan.

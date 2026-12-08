@@ -10,12 +10,14 @@ Voor de docent: wat er bij elke mijlpaal moet liggen, een uitgewerkt dossier als
 
 ## Wat moet er liggen bij elke mijlpaal
 
+Dit is een practicum zonder genummerde opdrachten; het RTTI-label staat daarom bij de mijlpaal.
+
 | Mijlpaal | Controleer | Veelgemaakte fouten |
 | --- | --- | --- |
-| 1 | De taak staat in één zin en zegt niet waar de knop zit. Minstens vier schermen (vwo vijf), met een scherm voor mislukt. Bij elk scherm: waar tikt de tester, waar gaat hij heen? Drie keuzes (vwo vier) met model en een verwachting met een getal | Taak met aanwijzing ("tik op Boek"). Alleen gelukt-schermen. Verwachting als mening ("het is fijn"). Model genoemd zonder uitleg ("Fitts") |
-| 2 | Twee notulistbladen met tests, de afspraak vooraf (wanneer is de taak gelukt, wat is een tik zonder scherm), waarnemingen zonder oordeel, tikken zonder scherm genoteerd, handtekeningen | Oordelen ("slecht scherm"). De notulist helpt de tester. De tester kent het prototype al (zat erbij). Eén tester in plaats van twee |
-| 3 | Matrix: één rij per probleem, stip per tester, aantal als "x van 2". Ernst 1 tot 4 met reden. Score en volgorde kloppen. Ramp gaat mee. Twee (vwo drie) verbeterpunten in drie delen, met een controle die je kunt uitvoeren | Een rij per notitie. Percentage bij twee testers. Score opgeteld. Een verbeterpunt zonder bewijs of controle |
-| 4 | Minstens één scherm opnieuw getekend, genoteerd bij welk verbeterpunt. In blad 1 staat bij elke ontwerpkeuze "klopt" of "klopt niet" met reden | Versie 2 is hetzelfde scherm, mooier. "Klopt" zonder reden. Het ontwerp is veranderd zonder dat de test dat vroeg |
+| 1 (T2) | De taak staat in één zin en zegt niet waar de knop zit. Minstens vier schermen (vwo vijf), met een scherm voor mislukt. Bij elk scherm: waar tikt de tester, waar gaat hij heen? Drie keuzes (vwo vier) met model en een verwachting met een getal | Taak met aanwijzing ("tik op Boek"). Alleen gelukt-schermen. Verwachting als mening ("het is fijn"). Model genoemd zonder uitleg ("Fitts") |
+| 2 (T1) | Twee notulistbladen met tests, de afspraak vooraf (wanneer is de taak gelukt, wat is een tik zonder scherm), waarnemingen zonder oordeel, tikken zonder scherm genoteerd, handtekeningen | Oordelen ("slecht scherm"). De notulist helpt de tester. De tester kent het prototype al (zat erbij). Eén tester in plaats van twee |
+| 3 (T1) | Matrix: één rij per probleem, stip per tester, aantal als "x van 2". Ernst 1 tot 4 met reden. Score en volgorde kloppen. Ramp gaat mee. Twee (vwo drie) verbeterpunten in drie delen, met een controle die je kunt uitvoeren | Een rij per notitie. Percentage bij twee testers. Score opgeteld. Een verbeterpunt zonder bewijs of controle |
+| 4 (T2) | Minstens één scherm opnieuw getekend, genoteerd bij welk verbeterpunt. In blad 1 staat bij elke ontwerpkeuze "klopt" of "klopt niet" met reden | Versie 2 is hetzelfde scherm, mooier. "Klopt" zonder reden. Het ontwerp is veranderd zonder dat de test dat vroeg |
 
 Vragen bij mijlpaal 3 (een per leerling, ik kies): "Waarom staat dit probleem bovenaan?" "Welk probleem heeft ernst 4, en wat doe je ermee?" "Hoe weet je dat je verbetering werkt?" "Welke verwachting klopte niet, en wat zegt dat over je model?"
 
@@ -97,7 +99,7 @@ Opmerking bij het voorbeeld: de verwachting bij keuze 1 klopte niet, en dat is e
 
 X: ernst 3, bij 2 van 2 testers. Y: ernst 4, bij 1 van 2.
 
-1. **Hick:** hoe meer keuzes, hoe langer het kiezen duurt; met drie links kiest de gebruiker sneller. Verwachting, bijvoorbeeld: "Beide testers vinden Boek zonder te zoeken." Een model zonder verwachting, of een verwachting zonder getal, is half goed.
-2. **Wat de tester deed en zei,** zonder oordeel, bijvoorbeeld: "Tikt drie keer op de titel, zegt: 'dit is raar'; verwachtte dat de titel een knop is." Eventueel de vraag "Wat verwachtte je?" achteraf. "Het scherm is raar" of "de tester snapt het niet" is een oordeel.
-3. **Beide aanpakken.** X: score 3 keer 2 is 6. Y: score 4 keer 1 is 4. X staat bovenaan; Y gaat mee omdat het een ramp is (ernst 4), ook al zag maar één van twee testers het. Wie Y laat liggen, behandelt de score als wet.
-4. Vrije vraag; sorteer op vraag 1 (zie het lesplan).
+1. (T2) Doel 1. **Hick:** hoe meer keuzes, hoe langer het kiezen duurt; met drie links kiest de gebruiker sneller. Verwachting, bijvoorbeeld: "Beide testers vinden Boek zonder te zoeken." Een model zonder verwachting, of een verwachting zonder getal, is half goed. Fout: "Gebruikers vinden het sneller" zonder getal (een mening).
+2. (T1) Doel 2. **Wat de tester deed en zei,** zonder oordeel, bijvoorbeeld: "Tikt drie keer op de titel, zegt: 'dit is raar'; verwachtte dat de titel een knop is." Eventueel de vraag "Wat verwachtte je?" achteraf. "Het scherm is raar" of "de tester snapt het niet" is een oordeel.
+3. (T1) Doel 3. **Beide aanpakken.** X: score 3 keer 2 is 6. Y: score 4 keer 1 is 4. X staat bovenaan; Y gaat mee omdat het een ramp is (ernst 4), ook al zag maar één van twee testers het. Wie Y laat liggen, behandelt de score als wet. Fout: X en Y optellen, of alleen X doen.
+4. Vrije vraag, geen label; noteer het percentage per antwoord op vraag 1 tot en met 3 (zie het lesplan).

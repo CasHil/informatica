@@ -33,6 +33,7 @@ Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna klikken.
 Goed: C. Tien voorwerpen erbij is 2¹⁰ = 1024 keer zoveel werk: 18 minuten × 1000 is ongeveer 13 dagen.
 Wie A kiest, rekent lineair (tien erbij, tien keer zoveel). Wie B kiest, schat 100 keer zoveel. Wie D heeft 60 voorwerpen onthouden.
 Mondeling erachteraan: "Kunnen we dit probleem dan ooit oplossen?" Laat ze een paar seconden zoeken: het wordt de vraag van de les.
+Tweede vraag mondeling, uit B1.2: "Je zoekt met lineair zoeken in 1000 getallen. Hoeveel vergelijkingen in het ergste geval?" (1000). Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
 -->
 
 ---
@@ -58,7 +59,7 @@ Na twee minuten rekenen: ieder schrijft de lengte op het wisbordje en steekt op.
 
 <!--
 ONTDEKKEN (0:07 tot 0:10). Bedien dit in het venster dat de klas ziet.
-Ik laat twee of drie routes van leerlingen intikken (laagste, hoogste, een tussenin): de lengte klopt met hun getal.
+De klas voorspelt of de lengte klopt met hun getal en let op welke regel de routes volgen. Ik laat twee of drie routes van leerlingen intikken (laagste, hoogste, een tussenin). Een leerling verklaart waarom de ene route korter is.
 Dan vraag ik: "Welke regel volgde je?" en schrijf de antwoorden op het bord (dichtstbij, geen kruisingen).
 Dan klik ik "Toon de beste": 21,8. "Er zijn 20 160 verschillende rondes. Wie zat er in de buurt?" Mensen zijn hier goed in; een computer heeft een regel nodig.
 Zeg: "Een computer kan niet kijken. Hij heeft een regel nodig. Welke regel maakt een goede ronde, zonder 20 160 rondes na te kijken?" Geen naam voor de aanpak: die komt op slide 6.
@@ -73,15 +74,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een gulzige regel stap voor stap uitvoeren
-- Uitrekenen hoeveel procent een route langer is
-- Een kruising weghalen en de route verbeteren
+- Uitvoeren: de gulzige regel, stap voor stap
+- Uitrekenen: hoeveel procent langer of korter
+- Uitleggen: wat een ruil doet, wanneer stoppen
 
 </Stagger>
 
 <!--
 DOELEN (0:10 tot 0:11). De doelen komen bewust na het zoeken: jullie vonden zelf al dat je met een regel een goede ronde krijgt.
 Waarom dit ertoe doet: bezorgdiensten, roosters en chips-ontwerp lossen dit soort problemen elke dag op, bijna altijd niet met "alles proberen" maar met een goede regel. Wie dat kan, weet ook hoe goed de uitkomst is.
+Per doel een werkwoord en hoe je het laat zien (criterium): ik kom er bij de controles en het exit-ticket op terug.
 Doel 1 wordt gecontroleerd bij controle 1 en 5 en in het exit-ticket (vraag 1). Doel 2 bij controle 3 en 5 en in het exit-ticket (vraag 2). Doel 3 bij controle 4 en in het exit-ticket (vraag 3).
 -->
 
@@ -99,6 +101,7 @@ Hardop denken, bij elke klik dezelfde twee zinnen: "Welke steden heb ik nog niet
 Klik 1: "Ik sta in A. Dichtstbij is C, 1,0. Ik ga naar C." Klik 2: "Vanuit C: B is 4,0, D is 4,1. B is net het dichtst. A tel ik niet mee: die had ik al." Klik 3: B naar F, 2,2. Klik 4: F naar I, 3,0 (B is dichterbij, maar die had ik al). Klik 5: I naar H, 3,2.
 Klik 6: H naar D, 1,0. Klik 7: "Nu zit ik in D. Nog twee steden: G (7,3) en E (7,6). Dat is een lange stap, maar de regel zegt: de kleinste." Klik 8: G naar E, 1,0. Klik 9: "Alles bezocht. Terug naar A: 5,7." Totaal 28,3.
 Dan de naam: "Een regel die steeds het beste van nu kiest, heet een gulzige regel. Een regel die snel een goede oplossing geeft, zonder garantie dat hij de beste is, heet een heuristiek." Zeg erbij dat de beste ronde 21,8 was.
+De klas let op de steden die al bezocht zijn; een leerling verklaart waarom die niet meer meedoen.
 Wat ik nog niet laat zien: een slimmere regel, of beginnen in een andere stad.
 -->
 
@@ -140,6 +143,8 @@ def dichtstbij(huidige, bezocht):
 
 <!--
 UITLEG stap 2 (0:17 tot 0:20). Eén nieuw idee: de gulzige regel is snel, omdat je maar één keer langs alle steden loopt per stap. Python zoals in D1: `steden` is een dictionary, `bezocht` is een dictionary met waar of onwaar per stad, `afstand` is een functie die gegeven is.
+Ik loop de code regel voor regel na en zeg de waarden van kortste en beste hardop. Haakt een leerling af, dan ga ik terug naar slide 6.
+Verbinding: elke regel hoort bij een zin die ik op slide 6 zei (route op de kaart en programma zijn twee weergaven van dezelfde regel).
 Hardop denken, per klik:
 Klik 1 (regel 2 en 3): "Ik begin met een beste afstand die ik zeker kan verbeteren: 1000. En nog geen beste stad."
 Klik 2 (regel 4 tot 8): "Ik loop langs alle steden. Is deze stad nog niet bezocht, en ligt hij dichterbij dan de kortste tot nu toe? Dan onthoud ik hem."
@@ -175,7 +180,7 @@ clicks: 3
 
 <!--
 UITLEG stap 3 (0:21 tot 0:24). Eén nieuw idee: je kunt een heuristiek beoordelen door hem te vergelijken met de beste oplossing, in procenten. Eerst voorspellen, dan klikken.
-Klik 0: vraag: "Hoe zouden de 20 160 rondes verdeeld zijn?" Verwacht: ergens in het midden. Klik 1: de beste is 21,8, helemaal links.
+Klik 0: vraag: "Hoe zouden de 20 160 rondes verdeeld zijn?" De klas let op waar 28,3 tussen de rondes valt; een leerling verklaart waarom dat zo ver naar links is. Verwacht: ergens in het midden. Klik 1: de beste is 21,8, helemaal links.
 Klik 2: de gulzige route (28,3) is korter dan 20 085 van de 20 160 rondes (74 rondes zijn korter). "Een regel van drie zinnen verslaat 99,6% van alle rondes." Daarna eerlijk: "Maar hij is niet de beste."
 Hoeveel procent langer? (28,3 − 21,8) gedeeld door 21,8 is ongeveer 0,30, dus 30%. Schrijf de som op het bord.
 Klik 3: gemiddeld is een willekeurige route 41,9, bijna twee keer de beste.
@@ -209,7 +214,7 @@ clicks: 6
 <Verbeteren />
 
 <!--
-UITLEG stap 4 en VOORDOEN (0:25 tot 0:30). Eén nieuw idee: een route die zichzelf kruist, kan altijd korter. Twee klikken per ronde: eerst de kruising, dan de ruil. Eerst voorspellen: "Welke twee kanten kruisen?"
+UITLEG stap 4 en VOORDOEN (0:25 tot 0:30). Eén nieuw idee: een route die zichzelf kruist, kan altijd korter. Twee klikken per ronde: eerst de kruising, dan de ruil. Eerst voorspellen: "Welke twee kanten kruisen?" De klas let op de lengte voor en na de ruil; een leerling verklaart waarom de route korter wordt.
 Klik 1: "Ik zoek kruisingen. C–B en D–G kruisen elkaar. Als twee kanten kruisen, kan ik ze ruilen en wordt het korter." Klik 2: "Ik haal die twee kanten weg en maak twee nieuwe. Het stuk ertussen loop ik nu omgekeerd. Nieuwe lengte: 24,3."
 Klik 3: "Nog een kruising: C–D en E–A." Klik 4: "Nu 22,7." Klik 5: "C–E en G–B kruisen." Klik 6: "Nu 21,8 en geen kruising meer. Ik stop."
 Zeg erbij: "Dit was de beste route. Dat is geluk. Een route zonder kruisingen hoeft niet de beste te zijn." Noem de naam: dit is verbeteren door kleine ruilen. Waarom werkt het? Een rechte lijn is de kortste weg: wie kruist, loopt een omweg.
@@ -254,7 +259,7 @@ clicks: 8
 <GulzigRugzak regel="perkilo" />
 
 <!--
-BEGELEIDE INOEFENING, wij doen (0:32 tot 0:34). Andere regel: punten per kilo. Eerst voorspellen: werkblad opdracht 2: de kolom "per kilo" invullen (camera 5, regenjas 4, waterfles 3, eten 2,67, kookset 2,5, slaapzak 2,33, tent 2,25, boek 1,5). Daarna klikken.
+BEGELEIDE INOEFENING, wij doen (0:32 tot 0:34). Andere regel: punten per kilo. Eerst voorspellen: de klas let op wat de kolom per kilo verandert aan de volgorde; een leerling verklaart waarom de uitkomst beter is. Werkblad opdracht 2: de kolom "per kilo" invullen (camera 5, regenjas 4, waterfles 3, eten 2,67, kookset 2,5, slaapzak 2,33, tent 2,25, boek 1,5). Daarna klikken.
 Camera (1 kg), regenjas (2 kg), waterfles (4 kg), eten (7 kg), kookset (9 kg). Slaapzak past niet meer (12), tent niet (13), boek niet (11). Totaal 28 punten, 9 kilo.
 Zeg: "Dezelfde aanpak, een andere regel, en een veel betere uitkomst. De keuze van de regel doet ertoe."
 -->
@@ -280,13 +285,21 @@ Minder dan 80% goed: opdracht 3a samen doen voor het zelfstandig werken.
 
 - Havo: opdracht 3, 4 en 5
 - Vwo: opdracht 4, 5 en 6
-- Twijfel je? Begin met opdracht 3
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Twijfel je? Begin met opdracht 3. Klaar? Volgende onderdeel, dan 7b. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 1, 3 en 5 goed gingen.
-Ik loop rond en begin bij de leerlingen die bij de wisbordjes twijfelden. Opdracht 7 (Python met rondes.py) is huiswerk: daar is een computer voor nodig.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (het volgende onderdeel, dan 7b).
+Wie bij controle 1, 3 of 5 fout had, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 7 (Python met rondes.py) is huiswerk: daar is een computer voor nodig.
 -->
 
 ---
@@ -300,7 +313,7 @@ Ik loop rond en begin bij de leerlingen die bij de wisbordjes twijfelden. Opdrac
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Achterkant: wat snap je nog niet?
 Antwoorden: 1 naar D, op 1,0 (doel 1). 2 24 gedeeld door 30 is 0,80, dus 80% van het beste (doel 2). 3 hij wordt korter, en je stopt als geen ruil de route nog korter maakt (doel 3): twee kruisende kanten zijn altijd langer dan de twee die je ervoor terugzet.
-Ik sorteer de briefjes na de les op vraag 2: wie 6, 20% of 25% schrijft, rekent met het verschil in plaats van met het beste. Zij krijgen opdracht 4 nog een keer.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik de volgende les met één extra percentageopgave. Wie 6, 20% of 25% schrijft, rekent met het verschil in plaats van met het beste. Zij krijgen opdracht 4 nog een keer.
 -->
 
 ---

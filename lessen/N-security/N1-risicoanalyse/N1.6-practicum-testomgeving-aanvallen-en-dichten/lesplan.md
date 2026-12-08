@@ -29,13 +29,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. de spelregels voor veilig oefenen noemen (alleen je eigen programma, nooit school of echte systemen, melden in plaats van proberen) en toepassen op een voorbeeld;
-2. in een eigen kluis twee gaten aantonen met een meting: onbeperkt pogingen en een melding die verraadt welke namen bestaan;
-3. beide gaten dichten, met dezelfde tests en dezelfde probes opnieuw bewijzen dat ze dicht zijn, en het nadeel van de oplossing noemen.
+1. de spelregels voor veilig oefenen **toepassen** op een voorbeeld: alleen je eigen programma, nooit school of echte systemen, melden in plaats van proberen (toepassen). Je laat het zien door bij een geval te zeggen wat wel en niet mag en waarom;
+2. in een eigen kluis twee gaten **aantonen** met een meting: onbeperkt pogingen en een melding die verraadt welke namen bestaan (analyseren). Je laat het zien door voor elk gat de uitkomst van de probe op te schrijven;
+3. beide gaten **dichten**, met dezelfde tests en dezelfde probes opnieuw bewijzen dat ze dicht zijn, en het nadeel van de oplossing noemen (creëren). Je laat het zien door de hertest te draaien, de probe te laten stoppen en het nadeel in één zin op te schrijven.
 
 Waarom dit ertoe doet: wie leert denken als een aanvaller, bouwt betere dingen. Het mag alleen op je eigen spullen, en alleen zo word je er een goede verdediger van. Dit is ook de manier waarop echte beveiligers werken: meten, dichten, opnieuw meten, melden.
 
-De doelen komen op slide 7, na de ontdekking. Dat is bewust: de klas ziet eerst zelf dat een programma met alle tests groen toch binnen een fractie van een seconde open kan, en dat verklapt doel 2.
+De doelen komen op slide 7, na de ontdekking. Dat is bewust: de klas ziet eerst zelf dat een programma met alle tests groen toch binnen een fractie van een seconde open kan, en dat verklapt doel 2. De slide toont per doel het werkwoord en het criterium.
 
 Vaste woorden: **kluis** (het eigen testprogramma), **gat** (een kwetsbaarheid in je eigen programma), **probe** (een stukje code dat één zwakke plek test en meet), **testomgeving**, **melding**, **hertest** (alle tests en alle probes opnieuw na een verandering).
 
@@ -62,7 +62,9 @@ Vaste woorden: **kluis** (het eigen testprogramma), **gat** (een kwetsbaarheid i
 | 0:46 | 3 | Afsluiting | 17 | Exit-ticket | Vult briefje in |
 | 0:49 | 1 | Afsluiting | 18 | Zegt de regel | Luistert |
 
-Tijdsom: 3 + 2 + 2 + 2 + 3 + 1 + 7 + 3 + 4 + 3 + 7 + 2 + 3 + 4 + 3 + 1 = 50 minuten (de minuten staan in de sprekersnotities per slide). Slide 16 heeft geen eigen minuten: hij staat aan tijdens het schrijven van de melding.
+Totale tijd: 3 + 2 + 2 + 2 + 3 + 1 + 7 + 3 + 4 + 3 + 7 + 2 + 3 + 4 + 3 + 1 = 50 minuten (de minuten staan in de sprekersnotities per slide). Slide 16 heeft geen eigen minuten: hij staat aan tijdens het schrijven van de melding.
+
+Het langste stuk uitleg achter elkaar is 3 minuten (slide 9, de drie aanvallersvragen); daarna doet de klas weer iets.
 
 **Loopt de les uit:** slide 11 (de namenprobe) wordt samengevoegd met slide 10: ik laat alleen de voorspelrij van slide 11 zien en de leerlingen draaien beide probes in één keer (2 minuten winst). Daarna vervalt de laatste rij van slide 9 (leesbare pins, alleen verdieping). De melding wordt dan ook huiswerk (nu in de les 4 minuten). Spelregels, controle 2, controle 4 en het exit-ticket gaan nooit weg.
 
@@ -73,6 +75,7 @@ Tijdsom: 3 + 2 + 2 + 2 + 3 + 1 + 7 + 3 + 4 + 3 + 7 + 2 + 3 + 4 + 3 + 1 = 50 minu
 - Goed antwoord: B (een zwakke plek in het systeem).
 - Wie A kiest, noemt de bedreiging (wat een aanvaller wil bereiken). Wie C kiest, noemt de aanvaller. Wie D kiest, noemt het activum.
 - Minder dan 80% goed: de vier woorden op het bord, elk met één voorbeeld uit N1.1 (de fietsenstalling), en nog een keer vragen.
+- Opener als traceervraag (programmeerles), uit een eerdere unit (D1.16), direct na controle 1. Ik schrijf op het bord `gebruikers = {"sam": "4821"}` en vraag: "Wat is `gebruikers["sam"]`, en wat geeft `"eva" in gebruikers`?" Goed: `"4821"` en `False`. Iedereen schrijft het op het wisbordje, ik wacht minstens drie seconden en kies een leerling met een naamstokje. Wie dit fout heeft, kan een opzoeking in een dictionary nog niet volgen: dan is het bouwen bij slide 8 te vroeg, en doe ik eerst één voorbeeld met `in` op het bord.
 - Overgang: "Vandaag zoek je zelf een kwetsbaarheid. Eerst de spelregels."
 
 ## Uitleg in kleine stappen
@@ -92,6 +95,10 @@ Elke stap brengt één nieuw idee. Tussen de stappen doet de leerling iets (zelf
 1. Slide 5, 2 minuten: "Dit is mijn eigen kluis, een programma dat alleen op mijn computer draait. Alle drie de tests slagen. Is hij veilig?" In tweetallen: "Jullie zijn de aanvaller en kennen de code niet. Wat zou je proberen?" Ik schrijf de ideeën op het bord (pins proberen, namen proberen). Dan vraag ik hoeveel pins er zijn van vier cijfers (tienduizend).
 2. Slide 6, 3 minuten: `PogingenTeller`, alleen de linkerkant. Voor klik 1 vraag ik: "Hoeveel pogingen heeft deze probe nodig bij Sam?" (wisbordje, een getal). Klik 1: drie pogingen, fout. Klik 2: duizend pogingen. Klik 3: gevonden na 4822 pogingen (Sam, pin 4821). Ik draai de probe ook echt in mijn editor: 0,007 seconde (nakijken: de precieze tijd hangt van de computer af).
 3. Vragen die helpen: "Welke test zei dat dit kon?" (geen enkele). "Is er een fout in de code?" (nee, elke regel doet wat hij moet). "Wat ontbreekt?" (een eis: het aantal pogingen beperken).
+
+**Wat de klas let op bij `PogingenTeller` (slide 6).** De klas voorspelt het aantal pogingen, let op hoe snel de teller loopt, en een leerling verklaart waarom geen enkele test dit zag. Bij de rijen van `bestaat` (slide 11) voorspelt de klas True of False en verklaart een leerling wat de melding verraadt.
+
+**Verbinding:** op slide 9 wijst de klas bij elke aanvallersvraag de regel code aan die het gat veroorzaakt (van vraag naar code), en op slide 14 zet ik het beeld van slide 6 naast het beeld na de fix (dezelfde probe, voor en na).
 
 Het woord "gat" gebruik ik pas vanaf slide 7. Het kernidee dat de leerlingen ontdekken: een kwetsbaarheid is vaak geen fout in de code, maar een eis die ontbrak. Tests bewijzen alleen wat je bedacht.
 
@@ -116,6 +123,8 @@ Het woord "gat" gebruik ik pas vanaf slide 7. Het kernidee dat de leerlingen ont
 
 Ik zeg erbij: dit zijn drie vragen die je bij elk programma kunt stellen, ook bij je eigen werk.
 
+Bij de code loop ik de regels een voor een na en zeg ik de waarden hardop, bijvoorbeeld: "naam is `"eva"`, die staat niet in `gebruikers`, dus ik krijg `"Onbekende gebruiker"`." Haakt een leerling af, dan ga ik terug naar de dictionary en laat ik hem voorspellen wat `inloggen("sam", "0000")` teruggeeft.
+
 **Slide 12, 2 minuten (dichten, vier standen).** Ik loop de standen af:
 
 | Klik | Wat ik zeg |
@@ -127,7 +136,7 @@ Ik zeg erbij: dit zijn drie vragen die je bij elk programma kunt stellen, ook bi
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten met een wisbordje en vier aftekenmomenten. Bij elke wisbordvraag geldt dezelfde regel: iedereen antwoordt tegelijk, en ik ga pas verder als ongeveer 80% het goed heeft. De goede letters zijn B, C, A, C: nooit twee dezelfde na elkaar.
+Vier controlemomenten met een wisbordje en vier aftekenmomenten. Bij elke wisbordvraag geldt dezelfde regel: iedereen antwoordt tegelijk, en ik ga pas verder als ongeveer 80% het goed heeft. Na elke vraag wacht ik minstens drie seconden en bij een mondelinge vraag kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom, een andere uitleg en een extra opgave, voordat het bouwen of meten verdergaat. De goede letters zijn B, C, A, C: nooit twee dezelfde na elkaar.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -146,7 +155,7 @@ Wat de foute antwoorden betekenen:
 
 | Moment | Rond | Wat ik zie | Als het niet lukt |
 | --- | --- | --- | --- |
-| M1 | 0:20 | De kluis draait en de drie tests slagen zonder `AssertionError`; geen `import` van een netwerkmodule | Het voorbeeld op het werkblad overtypen; wie na 0:25 nog niet draait, gaat naast een buurman zitten voor de probes |
+| M1 | 0:20 | De kluis draait en de drie tests slagen zonder `AssertionError`; geen `import` van een netwerkmodule | Het voorbeeld op het werkblad overtypen; wie na 0:25 nog niet draait, gaat naast een buur zitten voor de probes |
 | M2 | 0:30 | Twee metingen opgeschreven: Noor na 1591 pogingen; sam en daan bestaan, eva en joep niet; de probes roepen alleen het eigen `inloggen` aan | Probe 1 opnieuw met mij erbij; controleer eerst de pin van Noor in de dictionary |
 | M3 | 0:42 | Alle vier de tests groen; `raad_pin("noor")` geeft ("geblokkeerd na", 3); `bestaat` geeft True voor alle vier de namen | Eerst de tests laten slagen, pas dan de probes |
 | M4 | 0:46 | Eén melding met drie delen: meting, wat een aanvaller kon, wat is gedaan en bewezen | Het voorbeeld uit de notities van slide 15 gebruiken als mal |
@@ -155,17 +164,30 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-Het zelfstandig werken is het practicum zelf: de leerlingen werken per fase alleen op het werkblad en ik teken af. Alleen verder als controle 3 en M2 goed gingen; de basisroute vraagt niet meer dan wat hier staat. Computers: iedereen start Python in de eerste minuut van slide 8. Wie dat niet snel lukt, schrijft de eerste regels op papier.
+Het zelfstandig werken is het practicum zelf: de leerlingen werken per fase alleen op het werkblad en ik teken af. Begin pas met meten als controle 3 en M2 goed gingen; de basisroute vraagt niet meer dan wat hier staat. Computers: iedereen start Python in de eerste minuut van slide 8. Wie dat niet snel lukt, schrijft de eerste regels op papier.
 
-| Opdracht | Inhoud | Basis | Verdieping | Tijd |
-| --- | --- | --- | --- | --- |
-| 1 | De kluis bouwen en testen (M1) | in de les | in de les | 7 min |
-| 2 | De drie aanvallersvragen invullen voor je eigen kluis | in de les (tijdens slide 9) | in de les | 2 min |
-| 3 | Twee metingen met de probes (M2) | in de les | in de les | 7 min |
-| 4 | Dichten en hertest (M3) | in de les | in de les | 12 min (7 + 2 + 3, de wisbordvraag erbij) |
-| 5 | Een melding schrijven (M4) | 5a in de les, 5b huiswerk | 5a in de les, 5b huiswerk | 4 min in de les |
-| 6 | Het derde gat: pins als hash met zout | extra | begin in de les, rest huiswerk | 4 min in de les, 12 min huiswerk |
-| 7 | Is hij nu veilig? De afweging opschrijven | huiswerk | huiswerk | 10 min |
+Een practicum heeft geen aparte "Nu jij"-slide met timer: de instructie voor het zelfstandig werken zeg ik in vier korte stukken, bij slide 8 (bouwen), 10 en 11 (meten) en 12 (dichten), en staat in de notities van die slides. Het werk is individueel, dus er zijn geen tweetallen met bestuurder en navigator. Alleen het ontdekken op slide 5 doen ze in tweetallen. Per fase zeg ik de zes punten:
+
+- Wat: de opdracht van die fase op het werkblad, voor beide routes hetzelfde; verdieping krijgt daarna opdracht 6.
+- Hoe: alleen, op je eigen computer. De eerste twee minuten van elke fase werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: de minuten uit de tabel hieronder; ik zeg ze hardop en zet de klok op het grote scherm.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik teken af bij M1 tot en met M4 en kijk mee; de kluis en de meldingen lever je een dag na de les in.
+- Klaar: het volgende deel van het werkblad, of opdracht 6 (verdieping) of 7.
+
+De volgorde op het werkblad is bouwen, dan lezen en voorspellen, dan dichten. Omdat de les met mijn eigen voorbeeld begint, laat ik die volgorde staan; achter elke opdrachtletter staat of het gaat om traceren, uitleggen of schrijven. De steun bouwt af: eerst het voorbeeld in opdracht 1, dan de gegeven probes in opdracht 3, dan de stap-voor-stap-lijst in opdracht 4, dan een eigen melding.
+
+| Opdracht | Soort | Inhoud | Basis | Verdieping | Tijd |
+| --- | --- | --- | --- | --- | --- |
+| 1 | vastzetting | De kluis bouwen en testen (M1) | in de les | in de les | 7 min |
+| 2 | vastzetting | De drie aanvallersvragen invullen voor je eigen kluis | in de les (tijdens slide 9) | in de les | 2 min |
+| 3 | vastzetting | Twee metingen met de probes (M2) | in de les | in de les | 7 min |
+| 4 | synthese | Dichten en hertest (M3) | in de les | in de les | 12 min (7 + 2 + 3, de wisbordvraag erbij) |
+| 5 | synthese | Een melding schrijven (M4) | 5a in de les, 5b huiswerk | 5a in de les, 5b huiswerk | 4 min in de les |
+| 6 | verdieping | Het derde gat: pins als hash met zout | extra | begin in de les, rest huiswerk | 4 min in de les, 12 min huiswerk |
+| 7 | synthese | Is hij nu veilig? De afweging opschrijven | huiswerk | huiswerk | 10 min |
+
+Wie bij controle 3 of M1 onder de balk zat, werkt de eerste minuten met mij aan opdracht 1, de makkelijkste, en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 3 vraag ik "Wat verwacht je voordat je draait?", bij opdracht 4 "Hoe weet je dat het dicht is?". Het cijfer volgt pas na de les, met het beoordelingsmodel.
 
 **Huiswerk:** basis ongeveer 16 minuten (5b: 6, 7: 10). Verdieping ongeveer 28 minuten (5b: 6, rest van 6: 12, 7: 10). Ik laat de leerlingen de kluis en hun meldingen een dag na de les inleveren.
 
@@ -179,7 +201,7 @@ Het zelfstandig werken is het practicum zelf: de leerlingen werken per fase alle
 2. Noem een gat uit je kluis en hoe je het mat. (doel 2, antwoord: bijvoorbeeld onbeperkt pogingen, gemeten met de probe: Noor na 1591 pogingen; of de melding verraadt welke namen bestaan, gemeten met `bestaat`)
 3. Noem een nadeel van blokkeren na drie pogingen. (doel 3, antwoord: een aanvaller kan Sam buitensluiten door drie keer iets fout in te vullen; of Sam komt zelf niet binnen na een typefout)
 
-Na de les sorteer ik de briefjes op vraag 1. Wie daar iets anders schrijft dan "niet proberen, melden", spreek ik persoonlijk aan voor de volgende les.
+Na de les noteer ik per vraag het percentage: vraag 1 goed … %, fout … % ("even proberen" of "een programma schrijven"); vraag 2 goed … %, fout … % (een gat zonder meting); vraag 3 goed … %, fout … % ("trager" of "niets"). Dit is de laatste les van het thema. Is minder dan 80% goed bij vraag 1, dan bespreek ik de spelregels aan het begin van de eerstvolgende les met de hele klas, en wie iets anders schrijft dan "niet proberen, melden" spreek ik persoonlijk aan.
 
 **Slide 18, 1 minuut.** Ik zeg: "Jullie hebben vandaag gedaan wat een beveiligingsonderzoeker doet: een systeem aanvallen dat van henzelf is en daarna dichten. Zonder toestemming doet niemand dat bij een ander." Inleveren: kluis.py en de meldingen.
 
@@ -194,22 +216,31 @@ Alleen vwo heeft deze les; havo slaat hem over. De routes hieronder zijn het ver
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Alle tests groen betekent veilig | Antwoordt "ja" bij slide 5 | Slide 6: 4822 pogingen; tests bewijzen alleen wat je bedacht |
-| Een kwetsbaarheid is een fout in de code | Zoekt op slide 5 naar een bug | Elke regel doet wat hij moet; een eis ontbrak |
-| Als ik het meld, mag ik het eerst proberen | Antwoord A bij controle 2 | De wet: zonder toestemming is het strafbaar; melden is het goede einde |
-| De probe is hacken | Zegt dit of is trots/ongerust | Het is een meting in je eigen programma; zonder toestemming doe je dit nooit bij een ander |
-| Na een fix hoef je niets opnieuw te testen | Draait alleen de probes of alleen de tests | Slide 12: twee tests werden rood; slide 14: hertest is tests én probes |
-| Blokkeren lost het volledig op | Antwoord D bij controle 4 | Een aanvaller kan Sam buitensluiten; de oplossing opent een ander gat (beschikbaarheid) |
-| Een hash van een pin is veilig | Opdracht 6, meting | Er zijn maar 10 000 pins: tienduizend hashes zijn in een fractie van een seconde gemaakt |
-| De tests moeten altijd hetzelfde blijven | Past de tests niet aan na fix 1 | Slide 12 klik 1 en 2: bij een veranderde eis pas je de tests aan, bewust |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Een kwetsbaarheid in je eigen programma | gat | Een zwakke plek in je eigen kluis, vaak een eis die ontbrak | Onbeperkt pogingen | Een typefout in de code |
+| Een meting van één zwakke plek | probe | Een stukje code dat één zwakke plek test en meet in je eigen programma | `raad_pin("noor")` | Een programma dat een echte site aanvalt |
+| Alles opnieuw draaien na een verandering | hertest | Alle tests en alle probes opnieuw na een fix | Na de teller de tests én `raad_pin` draaien | Alleen de nieuwe test draaien |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Alle tests groen betekent veilig | Antwoordt "ja" bij slide 5 | Op slide 5 eerst de vraag "wat zou je proberen?" stellen, voordat ik iets laat zien | Slide 6: 4822 pogingen; tests bewijzen alleen wat je bedacht | Hypothese |
+| Een kwetsbaarheid is een fout in de code | Zoekt op slide 5 naar een bug | Vragen "Is er een fout in de code?" na slide 6 | Elke regel doet wat hij moet; een eis ontbrak | Hypothese |
+| Als ik het meld, mag ik het eerst proberen | Antwoord A bij controle 2 | De spelregels vóór het bouwen (slide 3) | De wet: zonder toestemming is het strafbaar; melden is het goede einde | Hypothese |
+| De probe is hacken | Zegt dit of is trots/ongerust | De probe alleen op de eigen kluis laten draaien (regel 2) | Het is een meting in je eigen programma; zonder toestemming doe je dit nooit bij een ander | Hypothese |
+| Na een fix hoef je niets opnieuw te testen | Draait alleen de probes of alleen de tests | Hertest als vaste vierde stap van elke fix (opdracht 4) | Slide 12: twee tests werden rood; slide 14: hertest is tests én probes | Hypothese |
+| Blokkeren lost het volledig op | Antwoord D bij controle 4 | Na de fix vragen "wat kan een aanvaller nu?" | Een aanvaller kan Sam buitensluiten; de oplossing opent een ander gat (beschikbaarheid) | Hypothese |
+| Een hash van een pin is veilig | Opdracht 6, meting | De meting laten voorspellen voordat hij draait | Er zijn maar 10 000 pins: tienduizend hashes zijn in een fractie van een seconde gemaakt | Hypothese |
+| De tests moeten altijd hetzelfde blijven | Past de tests niet aan na fix 1 | Slide 12 klik 1 laten voorspellen: welke tests worden rood? | Slide 12 klik 1 en 2: bij een veranderde eis pas je de tests aan, bewust | Hypothese |
+
+Controle 2 toetst de derde rij, controle 4 de zesde en het exit-ticket de eerste drie doelen; de overige rijen toets ik met de aftekenmomenten.
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- N1.6` vanuit `tooling/projects/informatica`). Slide 6 en 14 gebruiken het eigen onderdeel `PogingenTeller`, slide 5 en 12 het gedeelde `Vangnet`, slide 11 het gedeelde `Voorspel`, de wisbordvragen het gedeelde `Keuze`. Het beeld hangt alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md) met alle code, het beoordelingsmodel en de meldingen. De codeblokken van het werkblad digitaal klaar (kopieerbaar), anders gaan er minuten op aan overtypen.
 - Wisbordjes en stiften, briefjes voor het exit-ticket. Computers met Python 3.11 of nieuwer; voor verdieping `hashlib` en `random` (standaard aanwezig).
-- Mijn eigen kluis (de versie uit de antwoorden) klaar in de editor op het grote scherm, voor slide 6 en 8.
+- Mijn eigen kluis (de versie uit de antwoorden) klaar in de editor op het grote scherm, voor slide 6 en 8 (doel 2: de klas ziet eerst een werkend voorbeeld).
+- Doel van de hulpmiddelen: `PogingenTeller` dient doel 2 (slide 6) en doel 3 (slide 14), `Vangnet` doel 3 (slide 12) en `Voorspel` doel 2 (slide 11). De spelregelslide dient doel 1.
 - Foutmelding: een test die niet slaagt geeft `AssertionError`. Op Python 3.11 en nieuwer staat er een regel met dakjes (`^^^^`) onder de `assert`; op 3.10 en ouder ontbreekt die. De rest is gelijk. De les toont geen foutmelding op een slide.
 - Feiten en bronnen (nakijken: de actuele tekst): binnendringen in een geautomatiseerd werk zonder toestemming heet computervredebreuk, artikel 138ab Wetboek van Strafrecht (wetten.overheid.nl). Over het melden van een zwakke plek: ncsc.nl (Nationaal Cyber Security Centrum), zoek naar coördineerde kwetsbaarheidsmelding (CVD). De metingen op slide 6 (4822 pogingen, 0,007 seconde) en bij de verdieping (10 000 hashes in ongeveer 0,01 seconde) komen van mijn eigen computer met Python 3.13; die tijden verschillen per computer.

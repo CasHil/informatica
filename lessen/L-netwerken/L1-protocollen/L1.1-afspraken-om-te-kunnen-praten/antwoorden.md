@@ -6,7 +6,9 @@ Er is geen goed antwoord op ronde 1: elk briefje is goed zolang je weet wat de s
 
 ## Opdracht 1
 
-**b.** Yara bestelt 5 appel. De prijs is 3 × 5 = 15.
+**a.** (R) Het voorbeeld van Sam, dat de klas samen bekijkt.
+
+**b.** (T1) Yara bestelt 5 appel. De prijs is 3 × 5 = 15.
 
 | nr | wie | bericht |
 | --- | --- | --- |
@@ -17,11 +19,13 @@ Er is geen goed antwoord op ronde 1: elk briefje is goed zolang je weet wat de s
 | 5 | klant | `DAG` |
 | 6 | server | `DAG` |
 
-**c.** Daan: `HOI Daan`, `OK`, `BESTEL 4 kaas`, `OK 12`, `BESTEL 1 spek`, `OK 3`, `DAG`, `DAG`. Dat zijn **8 berichten**. Totaal 12 + 3 = **15 euro**.
+**c.** (T1) Daan: `HOI Daan`, `OK`, `BESTEL 4 kaas`, `OK 12`, `BESTEL 1 spek`, `OK 3`, `DAG`, `DAG`. Dat zijn **8 berichten**. Totaal 12 + 3 = **15 euro**.
 
 Veelgemaakte fouten: de antwoorden van de server vergeten (dan tel je 4 berichten); `BESTEL 5 kaas` in één bericht (de afspraak geeft één soort per BESTEL); HOI zonder naam. Het totaal klopt ook als je alle stuks optelt: 4 + 1 = 5 stuks, 5 × 3 = 15 euro.
 
 ## Opdracht 2
+
+(T1) Alle zes de berichten.
 
 | bericht | geldig of fout | welke regel? |
 | --- | --- | --- |
@@ -36,17 +40,17 @@ Veelgemaakte fouten: `BESTEL 9 wafel` fout noemen ("9 is veel"); `HOI Noor Janse
 
 ## Opdracht 3
 
-**a.** Bericht **5** (`HOI Sam`). Regel: eerst `HOI`, en maar één keer. De server antwoordt dan terecht `FOUT volgorde`.
+**a.** (T1) Bericht **5** (`HOI Sam`). Regel: eerst `HOI`, en maar één keer. De server antwoordt dan terecht `FOUT volgorde`.
 
-**b.** Berichten **1** en **7**. Bericht 1 komt voor `HOI`: eerst `HOI`. Bericht 7 komt na `DAG`: daarna mag er niets meer. De antwoorden van de server (2 en 8) kloppen, ze zijn zelf geen fout.
+**b.** (T2) Berichten **1** en **7**. Bericht 1 komt voor `HOI`: eerst `HOI`. Bericht 7 komt na `DAG`: daarna mag er niets meer. De antwoorden van de server (2 en 8) kloppen, ze zijn zelf geen fout.
 
-**c.** Bericht 5 (klant): `BESTEL 1 kaas`. Bericht 6 (server): `OK 3`.
+**c.** (T2) Bericht 5 (klant): `BESTEL 1 kaas`. Bericht 6 (server): `OK 3`.
 
 Veelgemaakte fouten: bericht 3 of 4 aanwijzen omdat er een prijs in staat; bij b alleen bericht 7 zien (bericht 1 begint al fout); de server beschuldigen.
 
 ## Opdracht 4
 
-Er is geen vaste oplossing; controleer op deze punten: (1) minstens drie soorten berichten met een vaste vorm, (2) duidelijk wie begint en wanneer het stopt, (3) een voorbeeldgesprek dat de eigen regels volgt, (4) een formaatfout en een volgordefout die echt anders zijn.
+(I) Er is geen vaste oplossing; controleer op deze punten: (1) minstens drie soorten berichten met een vaste vorm, (2) duidelijk wie begint en wanneer het stopt, (3) een voorbeeldgesprek dat de eigen regels volgt, (4) een formaatfout en een volgordefout die echt anders zijn.
 
 Voorbeeld:
 
@@ -59,7 +63,7 @@ Veelgemaakte fouten: alleen de berichten noemen en niet zeggen wie wanneer praat
 
 ## Opdracht 5
 
-**a.**
+**a.** (T1)
 
 | aanroep | verwacht antwoord |
 | --- | --- |
@@ -71,7 +75,7 @@ Veelgemaakte fouten: alleen de berichten noemen en niet zeggen wie wanneer praat
 
 `"vier".isdigit()` is `False`, daarom `FOUT aantal`. Kleine letters zijn een andere opdracht dan `BESTEL`, dus de laatste `return` wordt gebruikt. `DAG nu` heeft twee delen, `DAG` hoort er één te hebben.
 
-**b.** Voeg toe vóór de laatste `return`:
+**b.** (T2) Voeg toe vóór de laatste `return`:
 
 ```python
     if opdracht == "KAART" and len(delen) == 1:
@@ -80,7 +84,7 @@ Veelgemaakte fouten: alleen de berichten noemen en niet zeggen wie wanneer praat
 
 `antwoord("KAART")` geeft `OK appel jam kaas spek`, `antwoord("KAART nu")` geeft `FOUT bericht`.
 
-**c. (vwo)**
+**c. (vwo)** (I)
 
 ```python
 def praat(gesprek, bericht):
@@ -104,17 +108,17 @@ Veelgemaakte fouten: het bericht aan de lijst toevoegen vóór de controle, waar
 
 ## Opdracht 6
 
-**a.** De server begint, met `220`. Bij BESTEL begint de klant. Elk protocol heeft zijn eigen volgorde.
+**a.** (T1) De server begint, met `220`. Bij BESTEL begint de klant. Elk protocol heeft zijn eigen volgorde.
 
-**b.** Een getal van drie cijfers (`220`, `250`, `354`, `221`) gevolgd door een korte tekst. Het getal is voor de computer, de tekst is voor mensen.
+**b.** (T1) Een getal van drie cijfers (`220`, `250`, `354`, `221`) gevolgd door een korte tekst. Het getal is voor de computer, de tekst is voor mensen.
 
-**c.** De server weigert. In SMTP is dat een foutcode over de volgorde (503, nakijken: RFC 5321). Het is een fout in de volgorde, want het bericht zelf heeft een goed formaat.
+**c.** (T2) De server weigert. In SMTP is dat een foutcode over de volgorde (503, nakijken: RFC 5321). Het is een fout in de volgorde, want het bericht zelf heeft een goed formaat.
 
-**d.** Allebei volgen ze dezelfde openbare standaard (RFC 5321). Het merk of het bedrijf doet er niet toe.
+**d.** (I) Allebei volgen ze dezelfde openbare standaard (RFC 5321). Het merk of het bedrijf doet er niet toe.
 
 ## Exit-ticket
 
-1. Een protocol is een afspraak over het formaat (hoe een bericht eruitziet) en de volgorde (wie wanneer wat zegt). Goed is beide noemen; alleen "een afspraak" is te weinig.
-2. Fout: het aantal moet een cijfer van 1 tot en met 9 zijn, 12 is er twee. De server antwoordt `FOUT aantal`.
-3. Allebei volgen ze dezelfde openbare standaard, dus het merk maakt niet uit.
-4. Open vraag: sorteer op vraag 1.
+1. (R) Doel 1. Een protocol is een afspraak over het formaat (hoe een bericht eruitziet) en de volgorde (wie wanneer wat zegt). Goed is beide noemen; alleen "een afspraak" is te weinig. Veelgemaakte antwoorden: "een afspraak" zonder meer, "een programma" of "een soort taal".
+2. (T1) Doel 2. Fout: het aantal moet een cijfer van 1 tot en met 9 zijn, 12 is er twee. De server antwoordt `FOUT aantal`. Veelgemaakte antwoorden: "geldig" omdat er een getal staat, of "fout" met als reden de hoofdletters of de volgorde.
+3. (T2) Doel 3. Allebei volgen ze dezelfde openbare standaard, dus het merk maakt niet uit. Veelgemaakte antwoorden: "ze zijn van hetzelfde merk", "de router vertaalt het" of "de telefoon raadt het".
+4. Open vraag, geen label. Noteer wat leerlingen zeggen en gebruik het aan het begin van L1.2.

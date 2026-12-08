@@ -20,13 +20,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. uitleggen waarom het veilig is dat n en e openbaar zijn: om uit n en e de sleutel d te vinden, moet je n ontbinden in twee priemgetallen, en dat kost bij grote getallen te veel werk;
-2. met `pow(m, e, n)` een getal versleutelen en met `pow(c, d, n)` ontsleutelen;
-3. met p, q en e de private sleutel d uitrekenen: `phi = (p - 1) * (q - 1)` en het getal d waarvoor `e * d % phi == 1`.
+1. **uitleggen** waarom het veilig is dat n en e openbaar zijn (begrijpen): om uit n en e de sleutel d te vinden, moet je n ontbinden in twee priemgetallen, en dat kost bij grote getallen te veel werk. Je laat het zien door dat in twee zinnen op te schrijven;
+2. met `pow(m, e, n)` een getal **versleutelen** en met `pow(c, d, n)` **ontsleutelen** (toepassen). Je laat het zien door de uitkomst van een versleuteling en een ontsleuteling uit te rekenen;
+3. met p, q en e de private sleutel d **uitrekenen** (toepassen): `phi = (p - 1) * (q - 1)` en het getal d waarvoor `e * d % phi == 1`. Je laat het zien door n, phi en d voor een nieuw paar priemgetallen op te schrijven.
 
 Waarom dit ertoe doet: in E2.2 was het slot een plaatje. Wie weet hoe het uit getallen is gemaakt, ziet waarom het veilig is, en ook waar het niet veilig is: te kleine getallen, of een aanvaller die n toch kan ontbinden. Dat is de redenering waarmee je een keuze voor een maatregel verantwoordt.
 
-De doelen komen op slide 6, na de ontdekking. Dat is bewust: de leerlingen vinden eerst zelf dat vermenigvuldigen makkelijk is en ontbinden moeilijk. Dat verklapt het eerste doel, dus het komt pas daarna.
+De slide toont per doel het werkwoord en het criterium. De doelen komen op slide 6, na de ontdekking. Dat is bewust: de leerlingen vinden eerst zelf dat vermenigvuldigen makkelijk is en ontbinden moeilijk. Dat verklapt het eerste doel, dus het komt pas daarna.
 
 Vaste woorden: **n** (de klok, het product van twee priemgetallen), **e** (hoort bij het slot), **d** (de private sleutel), **p en q** (de twee priemgetallen), **phi** (uitspraak "fie": (p - 1) maal (q - 1)), **m** (de letter als getal, A is 1), **c** (het versleutelde getal), **open slot** voor n en e samen, **ontbinden** voor een getal schrijven als een product van priemgetallen.
 
@@ -49,6 +49,8 @@ Vaste woorden: **n** (de klok, het product van twee priemgetallen), **e** (hoort
 | 0:46 | Afsluiting | 15 | Exit-ticket | Vult briefje in |
 | 0:49 | Afsluiting | 16 | Zegt dat dit speelgoed is en wat echt RSA doet | Luistert |
 
+Het langste stuk uitleg achter elkaar is stap 2 op slide 9: 5 minuten, met een voorspelling van de klas bij klik 6. Daarna volgt direct controle 4.
+
 Tijdsom: 2 + 2 + 3 + 5 + 1 + 4 + 2 + 5 + 2 + 5 + 2 + 5 + 8 + 3 + 1 = 50 minuten (de minuten staan in de sprekersnotities per slide).
 
 **Loopt de les uit:** de tweede en derde rij van de voorspelrij op slide 7 vervallen (alleen de H wordt uitgerekend), de laatste klik van slide 5 (de 300 cijfers) ook; het zelfstandig werken wordt 6 minuten en alles na opdracht 2b is huiswerk. Het exit-ticket en slide 16 gaan nooit weg.
@@ -61,8 +63,9 @@ Tijdsom: 2 + 2 + 3 + 5 + 1 + 4 + 2 + 5 + 2 + 5 + 2 + 5 + 8 + 3 + 1 = 50 minuten 
 - Wie A of B kiest, denkt dat wie het slot heeft ook de sleutel heeft. Dat zijn twee verschillende dingen.
 - Wie D kiest, ziet over het hoofd dat de meeluisteraar het slot wel heeft, maar de sleutel niet.
 - Vervolgvraag, mondeling: "Wat is er open, en wat is geheim?" Open: het slot. Geheim: de sleutel. Dit is de zin waar de les op draait.
+- Traceervraag, mondeling, uit D1.15 (een eerdere unit): "`for letter in "AB": print(letter)`. Wat staat er op het scherm?" A en daarna B, onder elkaar. Wie dit fout naloopt, kan het programma van opdracht 2 nog niet lezen: ik loop het met die leerling regel voor regel na. Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 
-**Slide 3, 2 minuten (controle 2).** Wat is `37 % 12`? Goed: A (1). Wie B kiest, geeft 3 (het aantal keer dat 12 erin past, `37 // 12`). Wie C kiest, noemt de deler. Wie D trekt 12 één keer af. Als minder dan 80% het goed heeft: een klok van 12 tekenen en 37 uur doorlopen. Zeg: "De rest is waar de klok staat."
+**Slide 3, 2 minuten (controle 2).** Wat is `37 % 12`? Goed: A (1). Wie B kiest, geeft 3 (het aantal keer dat 12 erin past, `37 // 12`). Wie C kiest, noemt de deler. Wie D trekt 12 één keer af. Als minder dan 80% het goed heeft: een klok van 12 tekenen en 37 uur doorlopen. Zeg: "De rest is waar de klok staat." Deze vraag is ook een traceervraag: de klas rekent de code `37 % 12` na.
 
 ## Uitleg in kleine stappen
 
@@ -75,12 +78,16 @@ Elke stap brengt één nieuw idee. Tussen de stappen doet de leerling iets.
 | 2 | 9, 10 | Een tweede getal d draait het slot terug: `pow(c, d, n)` | Waarom d werkt |
 | 3 | 11, 12 | d volgt uit p, q en e via phi; zonder p en q kom je er niet | Het bewijs, Euclides, het kiezen van e anders dan "geen gemeenschappelijke deler met phi" |
 
+**Verbinding:** op slide 9 koppel ik n, e en d aan het kistje met het open slot en de sleutel van Sam uit N2.2 (van weergave naar weergave: plaatje en getallen), en op slide 11 aan de valdeur die N2.2 beloofde.
+
 **Ontdekken (slide 4 en 5, 8 minuten).**
 
 1. Slide 4, 3 minuten: de klas in twee helften. Kant A rekent 53 × 47 uit, kant B zoekt twee priemgetallen met product 2491. Timer 2 minuten. Ik zeg niet dat het hetzelfde getal is.
 2. Daarna: "Hand omhoog: wie is klaar?" Ik tel per kant. Kant A is klaar met 2491; kant B nog niet. Ik laat de leerlingen zelf zien dat 53 × 47 en "twee priemgetallen met product 2491" elkaars begin en eind zijn.
 3. Slide 5, 5 minuten: `EenRichting`. Voor elke klik schrijft iedereen op het wisbordje hoeveel pogingen het ontbinden bij 4, 6 en 8 cijfers kost. De getallen zijn 1008, 100 002 en 10 000 018. De vermenigvuldiging blijft 16, 36 en 64 cijferstappen. Klik 4: bij 300 cijfers is het 10 tot de macht 300.
 4. Eerlijke kanttekening: dit is delen tot het lukt. Slimmere methoden zijn veel sneller, maar komen niet aan 2048 bits. Dat zeg ik hardop, zodat niemand "onkraakbaar" onthoudt.
+
+Bij slide 5 let de klas op twee dingen: hoe de balk van het ontbinden groeit en hoe de balk van het vermenigvuldigen. Na elke klik verklaart een leerling, gekozen met een naamstokje, waarom het getal zo groeit.
 
 Ik zeg tot slide 5 het woord RSA niet. Na klik 4 zeg ik: "Dit is de som die N2.2 beloofde: de valdeur van een echt slot." Vragen die helpen: "Hoeveel pogingen als de priemgetallen drie cijfers langer worden?" (ongeveer duizend keer zoveel), "Wat zou je met zo'n eenrichtingsstraat kunnen bouwen?"
 
@@ -98,6 +105,8 @@ Ik zeg tot slide 5 het woord RSA niet. Na klik 4 zeg ik: "Dit is de som die N2.2
 | 6 | "Sam doet het open: 17 tot de 27, rest bij 55. Wat komt er uit? Ik vraag het eerst aan jullie." (Voorspellen; daarna klikken: 8.) |
 | 7 | "De 17 was onderweg te zien, de 8 niet. Wie alleen het slot heeft, kan van 17 niet terug naar 8." |
 
+De klas let bij klik 6 op de waarde van `terug` ten opzichte van `m`; een leerling verklaart waarom ze gelijk zijn. Ik loop de code regel voor regel na en zeg de waarden hardop: n, e, d, m, c en terug. Haken leerlingen af, dan ga ik terug naar de klok van slide 3 en reken één voorbeeld met de hand.
+
 Na klik 6: "Waarom niet gewoon `17 ** 27 % 55`?" Antwoord: 17 tot de 27 heeft 34 cijfers. Bij echte getallen zijn dat er duizenden. `pow` neemt de rest onderweg, zodat de getallen klein blijven.
 
 **Slide 11, 5 minuten.** Ik doe Sams kant voor.
@@ -113,11 +122,11 @@ Na klik 6: "Waarom niet gewoon `17 ** 27 % 55`?" Antwoord: 17 tot de 27 heeft 34
 | 7 | "De lus probeert 1, 2, 3, tot e maal d, rest bij 40, gelijk is aan 1. Bij 27: 3 maal 27 is 81, en 81 min 2 maal 40 is 1. Stop." |
 | 8 | "Dat is de d van de vorige slide. Wie phi niet kent, kan hem niet zo vinden." |
 
-Ik zeg erbij dat waarom dit werkt wiskunde is (de stelling van Euler) en dat wij het testen met Python: voor alle m van 0 tot 54 komt `pow(pow(m, 3, 55), 27, 55)` weer m uit (werkblad opdracht 2c).
+Ook hier loop ik de lus regel voor regel na en noem ik de waarden van `d` hardop. Ik zeg erbij dat waarom dit werkt wiskunde is (de stelling van Euler) en dat wij het testen met Python: voor alle m van 0 tot 54 komt `pow(pow(m, 3, 55), 27, 55)` weer m uit (werkblad opdracht 2c).
 
 ## Begeleide inoefening en controle van begrip
 
-Zes controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. De goede letters zijn C, A, B, D, A, C: nooit twee dezelfde na elkaar.
+Zes controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Na een vraag wacht ik minstens drie seconden en bij een mondelinge vraag kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna werkt de klas zelfstandig. De goede letters zijn C, A, B, D, A, C: nooit twee dezelfde na elkaar.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -145,38 +154,47 @@ Wat de foute antwoorden betekenen:
 
 **Slide 14, 8 minuten.** Alleen starten als moment 5 en 6 goed gingen (ongeveer 80%). Anders eerst opdracht 1b klassikaal en de tijd inkorten tot 6 minuten.
 
+De instructie telt mee in de acht minuten en staat ook op de slide:
+
+- Wat: basis opdracht 1c, 2a en 2b; verdieping opdracht 2a, 4a en 4b.
+- Hoe: opdracht 1c alleen op papier; opdracht 2 en 4 in een tweetal met een bestuurder (typt en zegt wat hij doet) en een navigator (denkt mee en let op fouten). Ik stel de tweetallen samen op route, zodat ze gelijk opgaan, en ze wisselen na ongeveer vier minuten. De eerste twee minuten werkt iedereen zonder hulp.
+- Hoe lang: acht minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat huiswerk is, doe je thuis.
+- Klaar: opdracht 3, 5 of 6.
+
 Het beginprogramma van opdracht 2 staat in het werkblad. Het moet digitaal te kopiëren zijn (de elektronische leeromgeving), anders gaan er minuten op aan overtypen. Computers: iedereen start Python in de eerste minuut. Wie dat niet snel lukt, begint met opdracht 1c op papier.
 
-| Opdracht | Inhoud | Basis | Verdieping | Tijd |
-| --- | --- | --- | --- | --- |
-| 1c | d uitrekenen voor p = 3, q = 23 | in de les | overslaan | 2 min |
-| 1d | Versleutelen en ontsleutelen met n = 33 | huiswerk | huiswerk | 3 min |
-| 2a | Het programma starten, `versleutel("HI")` voorspellen en testen | in de les | in de les | 3 min (met opstarten) |
-| 2b | Een bericht ontsleutelen | in de les | overslaan | 2 min |
-| 2c | Controleren dat het voor alle m werkt | huiswerk | huiswerk | 3 min |
-| 2d | Wat valt op bij `[23, 23]`? | huiswerk | huiswerk | 2 min |
-| 3 | Een eigen sleutel met p = 7 en q = 11 | huiswerk | extra | 8 min |
-| 4a en 4b | n = 143 ontbinden, phi en d uitrekenen | huiswerk | in de les | 5 min |
-| 4c | Het bericht ontsleutelen | huiswerk | huiswerk | 2 min |
-| 4d | De rekentijd meten en schatten | niet | huiswerk | 6 min |
-| 5 | Zonder d lezen: de tabel van alle 26 letters | extra | huiswerk | 8 min |
-| 6 | Een handtekening: omgekeerd gebruiken | extra | extra | 10 min |
+| Opdracht | Soort | Inhoud | Basis | Verdieping | Tijd |
+| --- | --- | --- | --- | --- | --- |
+| 1c | vastzetting | d uitrekenen voor p = 3, q = 23 | in de les | overslaan | 2 min |
+| 1d | vastzetting | Versleutelen en ontsleutelen met n = 33 | huiswerk | huiswerk | 3 min |
+| 2a | vastzetting | Het programma starten, `versleutel("HI")` voorspellen en testen | in de les | in de les | 3 min (met opstarten) |
+| 2b | vastzetting | Een bericht ontsleutelen | in de les | overslaan | 2 min |
+| 2c | verdieping | Controleren dat het voor alle m werkt | huiswerk | huiswerk | 3 min |
+| 2d | verdieping | Wat valt op bij `[23, 23]`? | huiswerk | huiswerk | 2 min |
+| 3 | synthese | Een eigen sleutel met p = 7 en q = 11 | huiswerk | extra | 8 min |
+| 4a en 4b | verdieping | n = 143 ontbinden, phi en d uitrekenen | huiswerk | in de les | 5 min |
+| 4c | vastzetting | Het bericht ontsleutelen | huiswerk | huiswerk | 2 min |
+| 4d | verdieping | De rekentijd meten en schatten | niet | huiswerk | 6 min |
+| 5 | verdieping | Zonder d lezen: de tabel van alle 26 letters | extra | huiswerk | 8 min |
+| 6 | verdieping | Een handtekening: omgekeerd gebruiken | extra | extra | 10 min |
 
 In de les: basis 1c 2 + 2a 3 + 2b 2 = 7 minuten plus 1 minuut ruimte = 8. Verdieping: 2a 3 + 4a en 4b 5 = 8 (de functie `ontbind` is half gegeven en de lus voor d staat op slide 11).
 
 **Huiswerk:** basis ongeveer 23 minuten (1d, 2c, 2d, 3, 4a, 4b en 4c: 3 + 3 + 2 + 8 + 5 + 2 = 23). Verdieping ongeveer 24 minuten (1d, 2c, 2d, 4c, 4d en 5: 3 + 3 + 2 + 2 + 6 + 8). Opdracht 6 is extra (10 minuten); het is de uitwerking van wat N2.3 over de handtekening beloofde.
 
-Ik loop eerst langs de leerlingen die bij moment 5 of 6 twijfelden. Waar ik op let: wie phi en n door elkaar haalt, en wie `ord(letter) - 64` niet snapt (A wordt 1, B wordt 2, want `ord("A")` is 65).
+Wie bij moment 5 of 6 onder de balk bleef, werkt de eerste minuten met mij aan opdracht 1c en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 1 en 2 vraag ik "Hoe controleer je dat?", bij opdracht 4 "Wat is je volgende stap?". Ik loop eerst langs de leerlingen die bij moment 5 of 6 twijfelden. Waar ik op let: wie phi en n door elkaar haalt, en wie `ord(letter) - 64` niet snapt (A wordt 1, B wordt 2, want `ord("A")` is 65).
 
 ## Afsluiting (exit-ticket)
 
 **Slide 15, 3 minuten.** Drie vragen op een briefje, naam erop, inleveren bij de deur:
 
-1. Waarom mag iedereen n en e kennen? (doel 1)
-2. n = 33, e = 3. Versleutel m = 4. (doel 2, antwoord: 31, want 4 tot de 3 is 64 en 64 min 33 is 31)
-3. p = 5, q = 13, e = 5. Is d = 29 goed? (doel 3, antwoord: ja; phi is 4 maal 12 is 48, 5 maal 29 is 145 en 145 % 48 is 1)
+1. Waarom mag iedereen n en e kennen? (doel 1, uitleggen)
+2. n = 33, e = 3. Versleutel m = 4. (doel 2, toepassen; antwoord: 31, want 4 tot de 3 is 64 en 64 min 33 is 31)
+3. p = 5, q = 13, e = 5. Is d = 29 goed? (doel 3, toepassen; antwoord: ja; phi is 4 maal 12 is 48, 5 maal 29 is 145 en 145 % 48 is 1)
 
-Na de les sorteer ik de briefjes op vraag 3. Wie phi niet kan uitrekenen, doet opdracht 1c nog een keer met mij erbij.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: 31 … %, 64 … %, anders … %. Vraag 3: ja … %, nee … %, phi als 65 … %. Er is geen volgende les in het thema. Is bij vraag 3 minder dan 80% goed, dan doe ik in de eerstvolgende vwo-les opdracht 1c nog een keer met de leerlingen die phi niet konden uitrekenen. Is vraag 1 onder de 80%, dan zet ik slide 12 nog een keer op het scherm en laat ik de vraag opnieuw beantwoorden.
 
 **Slide 16, 1 minuut.** Ik zeg: wat we deden is speelgoed, en dat is ook het restrisico van RSA in de taal van N1.5: een te kleine n is een kwetsbaarheid, een aanvaller die ontbindt de bedreiging, het gevolg is altijd groot (alles leesbaar), en de kans wordt kleiner met elke twee cijfers erbij (honderd keer zoveel werk). Wat we deden is dus speelgoed. Bij n = 55 is ontbinden in een seconde gedaan; een echte n van 2048 bit heeft 617 cijfers. Echte RSA versleutelt ook niet letter voor letter. Dat is met 26 letters te kraken zonder d (opdracht 5). In de praktijk versleutelt RSA een korte sessiesleutel, en een snel geheimschrift doet daarna het werk (E2.2, HTTPS).
 
@@ -191,19 +209,25 @@ Alleen vwo heeft deze les; havo slaat hem over. De routes hieronder zijn het ver
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een open slot is open voor iedereen, dus onveilig | Zegt bij ontdekken dat het geheim in het slot zit | Controle 1 en slide 9: openmaken kan alleen met d |
-| De 17 is "H in code": wie de tabel kent, leest het | Denkt dat de verwisseling een vaste tabel is | Het kan wel, bij 26 letters (opdracht 5); echte RSA doet het niet per letter |
-| `**` en dan `%` is hetzelfde als `pow`, dus het maakt niet uit | Gebruikt `m ** d % n` voor grote getallen | Na klik 6: 17 tot de 27 heeft 34 cijfers; echt RSA duizenden |
-| phi en n zijn hetzelfde getal | Rekent phi = p maal q | Controle 6: n en phi apart opschrijven |
-| d is zomaar een getal | Typt een willekeurige d | Slide 11: `e * d % phi` moet 1 zijn |
-| RSA is onkraakbaar | Zegt het bij de afsluiting | De kanttekening bij slide 5: delen tot het lukt kan sneller, maar niet snel genoeg voor 617 cijfers |
-| Hoe groter n, hoe sneller de computer ontbindt | Raadt bij slide 5 een kleiner aantal | Elke klik: pogingen worden honderd keer zoveel |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Open slot | open slot | n en e samen: wat iedereen mag kennen | n = 55 en e = 3 | d, of p en q |
+| Ontbinden | ontbinden | Een getal schrijven als product van priemgetallen | 2491 is 47 maal 53 | 47 maal 53 uitrekenen |
+| Phi | phi | (p - 1) maal (q - 1), nodig om d te vinden | p = 5, q = 11 geeft phi = 40 | n = p maal q |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een open slot is open voor iedereen, dus onveilig | Zegt bij ontdekken dat het geheim in het slot zit | Bij de voorspelling op slide 2 eerst vragen wie het slot heeft en wie de sleutel | Controle 1 en slide 9: openmaken kan alleen met d | Hypothese |
+| De 17 is "H in code": wie de tabel kent, leest het | Denkt dat de verwisseling een vaste tabel is | Bij slide 9 benoemen dat elke letter een eigen getal geeft | Het kan wel, bij 26 letters (opdracht 5); echte RSA doet het niet per letter | Hypothese |
+| `**` en dan `%` is hetzelfde als `pow`, dus het maakt niet uit | Gebruikt `m ** d % n` voor grote getallen | Op slide 9 eerst vragen hoeveel cijfers 17 tot de 27 heeft | Na klik 6: 17 tot de 27 heeft 34 cijfers; echt RSA duizenden | Hypothese |
+| phi en n zijn hetzelfde getal | Rekent phi = p maal q | Bij slide 11 n en phi in twee kleuren op het bord zetten | Controle 6: n en phi apart opschrijven | Hypothese |
+| d is zomaar een getal | Typt een willekeurige d | Bij slide 11 zeggen dat d een eis heeft | Slide 11: `e * d % phi` moet 1 zijn | Hypothese |
+| RSA is onkraakbaar | Zegt het bij de afsluiting | De kanttekening bij slide 5 hardop zeggen | Delen tot het lukt kan sneller, maar niet snel genoeg voor 617 cijfers | Hypothese |
+| Hoe groter n, hoe sneller de computer ontbindt | Raadt bij slide 5 een kleiner aantal | Eerst laten voorspellen (slide 5) | Elke klik: pogingen worden honderd keer zoveel | Hypothese |
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- N2.6` vanuit `tooling/projects/informatica`). Slide 5 gebruikt het eigen onderdeel `EenRichting`, slide 9 en 11 het gedeelde `CodeSpoor`, slide 7 het gedeelde `Voorspel`. Het beeld hangt alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.
+- Deck: `slides.md` in deze map (`npm run les -- N2.6` vanuit `tooling/projects/informatica`). Slide 5 gebruikt het eigen onderdeel `EenRichting` (dient doel 1), slide 9 het gedeelde `CodeSpoor` (doel 2), slide 11 `CodeSpoor` (doel 3) en slide 7 het gedeelde `Voorspel` (doel 2). Het beeld hangt alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md). Het beginprogramma van opdracht 2 digitaal klaar (kopieerbaar).
 - Wisbordjes en stiften, briefjes voor het exit-ticket, een timer (staat in de slides).
 - Computers met Python 3.11 of nieuwer. `pow(e, -1, phi)` (modulair omgekeerde) werkt vanaf Python 3.8; in de les staat alleen de lus. Deze les toont geen foutmelding op een slide.

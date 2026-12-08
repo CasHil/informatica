@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 De vuistregelkaart staat op de achterkant. Je mag hem bij elke opdracht gebruiken.
 
 ## Opdracht 1: sorteer de tien problemen (tijdens de les)

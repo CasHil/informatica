@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Afspraak: we gebruiken **even pariteit**. Het aantal enen in een rij bits, de pariteitsbit meegeteld, is even. Alle nummers in dit werkblad zijn verzonnen, behalve het ISBN-voorbeeld in opdracht 4c, dat uit de officiële rekenvoorbeelden komt.
 
 ## Opdracht 1: pariteitsbit (havo)
@@ -106,6 +108,6 @@ def controlegetal(getal):
     return (10 - som % 10) % 10
 ```
 
-**a.** Voorspel en controleer: `pariteit("1000101")` en `controlegetal("200472015836")`.
+**a.** (traceren) Voorspel en controleer: `pariteit("1000101")` en `controlegetal("200472015836")`.
 
-**b.** Schrijf `klopt(nummer)`, die True teruggeeft als een nummer van dertien cijfers klopt. Test met `2003197582647` en `2009064173521`.
+**b.** (schrijven) Schrijf `klopt(nummer)`, die True teruggeeft als een nummer van dertien cijfers klopt. Test met `2003197582647` en `2009064173521`.

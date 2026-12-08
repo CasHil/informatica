@@ -18,13 +18,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. voor een halve opteller bij elke combinatie van twee bits de som en de overdracht geven, en zeggen welke twee poorten hem maken (XOR en AND);
-2. uitleggen waarom een volledige opteller een derde ingang heeft;
-3. een volledige opteller doorrekenen: bij gegeven A, B en overdracht-in de waarde op elke draad opschrijven, en daarmee twee getallen van twee bits optellen.
+1. voor een halve opteller bij elke combinatie van twee bits de som en de overdracht **geven**, en de twee poorten **noemen** die hem maken (toepassen). Je laat het zien door bij A en B som en overdracht op te schrijven en XOR en AND te noemen;
+2. **uitleggen** waarom een volledige opteller een derde ingang heeft (begrijpen). Je laat het zien door in één zin te zeggen waar de derde ingang voor dient;
+3. een volledige opteller **doorrekenen** (toepassen). Je laat het zien door bij gegeven A, B en overdracht-in (`Oin`) de som en `Ouit` op te schrijven.
 
 Waarom dit ertoe doet: elke processor rekent met deze schakeling. Wie ziet dat optellen uit twee poortjes bestaat, snapt dat een computer niet "denkt" maar schakelt, en ziet waarom een chip miljarden van zulke poortjes heeft.
 
-De doelen komen op slide 6, na de ontdekking: de leerlingen vinden eerst zelf dat optellen uit een AND en een nieuwe poort bestaat.
+De doelen komen op slide 6, na de ontdekking: de leerlingen vinden eerst zelf dat optellen uit een AND en een nieuwe poort bestaat. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -46,6 +46,8 @@ De doelen komen op slide 6, na de ontdekking: de leerlingen vinden eerst zelf da
 | 0:34 | Zelfstandig werken | 15 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:46 | Afsluiting | 16, 17 | Exit-ticket, vooruitblik | Vult briefje in |
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 11: 7 minuten, met een voorspelvraag vóór elke klik.
+
 De tijden tellen op tot 50 minuten: 3 + 3 + 3 + 2 + 1 + 1 + 3 + 1 + 2 + 7 + 1 + 6 + 1 + 12 + 4 = 50.
 
 **Loopt de les uit:** laat eerst klik 4 en 5 van slide 11 vallen (de twee laatste voorbeelden) en doe alleen 1 + 1 + 1. Daarna kort ik het zelfstandig werken in tot opdracht 1 en 2 (havo) of 1, 2b en 4a (vwo). Sla controle 3, controle 4 en het exit-ticket nooit over.
@@ -58,6 +60,7 @@ De tijden tellen op tot 50 minuten: 3 + 3 + 3 + 2 + 1 + 1 + 3 + 1 + 2 + 7 + 1 + 
 - Wie B (012) kiest, gebruikt een cijfer dat in binair niet bestaat. Zeg: "Als je 1 + 1 hebt, schrijf je 0 en onthoud je 1."
 - Wie C (010) kiest, vergeet de overdracht door te geven. Dat is precies wat de schakeling vandaag moet kunnen.
 - Vervolgvraag, mondeling: "Hoeveel bits tel je in de middelste kolom op?" De nul en de één van de cijfers plus de overdracht: drie. Ik laat dit even staan; slide 10 komt erop terug.
+- Tweede ophaalvraag, mondeling, uit K1.1 (andere unit): "Wat geeft A OR B als A = 1 en B = 1?" Eén. Dat heb ik straks nodig bij slide 4, waar XOR juist 0 geeft. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie het niet weet, krijgt het antwoord van een buur en ik kijk dan naar de tabel van OR.
 
 ## Uitleg in kleine stappen
 
@@ -78,6 +81,10 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 
 Ik zeg tot slide 5 niets over XOR.
 
+**Verbinding:** op slide 3 en 4 verbind ik het optellen op papier (C4.1) met de waarheidstabellen van K1 (van rekenen naar tabel), en op slide 10 en 11 de optelsom op papier met de schakeling: de kolom met drie bits is de volledige opteller.
+
+**Demo's.** Op slide 8 en 11 voorspelt de klas eerst. Slide 8: de klas let op de draad die aan gaat, en een leerling verklaart waarom de overdracht bij 1 + 1 aan gaat. Slide 11: de klas let op welke halve opteller de overdracht maakt, en een leerling verklaart waarom er een OR nodig is.
+
 ## Voordoen (hardop denken)
 
 **Slide 11, 7 minuten.** Eén klik per denkstap. Ik bouw de volledige opteller op en zeg mijn gedachte hardop. De klas voorspelt vóór elke klik de som en de overdracht-uit (`Ouit`). `Oin` is de overdracht die van rechts binnenkomt.
@@ -95,7 +102,7 @@ Na klik 3 vraag ik: "Kunnen beide halve optellers tegelijk een overdracht maken?
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten, plus de ophaalvraag aan het begin. Bij elk moment geldt: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten, plus de ophaalvraag aan het begin. Bij elk moment antwoordt iedereen tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -125,20 +132,31 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 15, 12 minuten.** Alleen starten als moment 4 goed ging. Anders eerst rij 5 tot en met 8 samen doen en het zelfstandig werken inkorten tot 8 minuten.
+**Slide 15, 12 minuten.** Begin pas als moment 4 goed ging. Ging dat niet goed, doe dan eerst rij 5 tot en met 8 samen en kort het zelfstandig werken in tot 8 minuten.
 
-| Opdracht | Inhoud | Minuten | Havo | Vwo |
-| --- | --- | --- | --- | --- |
-| 1 | Tabel van de volledige opteller afmaken (rij 1, 3, 5 en 7, met Oin = 0; de andere vier zijn gedaan) | 3 | in de les | in de les, snel |
-| 2a | 01 + 11 met een halve en een volledige opteller | 3 | in de les | overslaan |
-| 2b | 10 + 11 met een halve en een volledige opteller | 3 | in de les | in de les |
-| 2c | 11 + 11 | 2 | huiswerk | huiswerk |
-| 3 | Een fout in de schakeling vinden (OR in plaats van XOR) | 3 | in de les | overslaan |
-| 4a | De formules van som en overdracht opschrijven | 3 | extra | in de les |
-| 4b | De volledige opteller in Python en controleren | 12 | extra | huiswerk |
-| 4c | Poorten tellen voor 8 en 32 bits | 3 | extra | huiswerk |
-| 5 | Kunnen beide overdrachten tegelijk 1 zijn? | 3 | extra | in de les |
-| 6 | 5 + 6 met drie optellers | 5 | extra | extra |
+De instructie telt mee in de twaalf minuten en staat ook op de slide:
+
+- Wat: havo opdracht 1, 2 en 3; vwo opdracht 1 (snel), 2b, 4 en 5.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: twaalf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 6.
+
+| Opdracht | Soort | Inhoud | Minuten | Havo | Vwo |
+| --- | --- | --- | --- | --- | --- |
+| 1 | vastzetting | Tabel van de volledige opteller afmaken (rij 1, 3, 5 en 7, met Oin = 0; de andere vier zijn gedaan) | 3 | in de les | in de les, snel |
+| 2a | vastzetting | 01 + 11 met een halve en een volledige opteller | 3 | in de les | overslaan |
+| 2b | vastzetting | 10 + 11 met een halve en een volledige opteller | 3 | in de les | in de les |
+| 2c | verdieping | 11 + 11 | 2 | huiswerk | huiswerk |
+| 3 | verdieping | Een fout in de schakeling vinden (OR in plaats van XOR) | 3 | in de les | overslaan |
+| 4a | verdieping | De formules van som en overdracht opschrijven | 3 | extra | in de les |
+| 4b | synthese | De volledige opteller in Python en controleren | 12 | extra | huiswerk |
+| 4c | verdieping | Poorten tellen voor 8 en 32 bits | 3 | extra | huiswerk |
+| 5 | verdieping | Kunnen beide overdrachten tegelijk 1 zijn? | 3 | extra | in de les |
+| 6 | synthese | 5 + 6 met drie optellers | 5 | extra | extra |
+
+Wie bij moment 4 onder de balk zat, werkt de eerste minuten met mij aan opdracht 1 (rij 1, 3, 5 en 7) en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 1 en 2 vraag ik "Wat is je volgende stap?", bij 3 en 5 "Hoe controleer je dat?" (met de handige regel: tel de enen).
 
 Havo in de les: 3 + 3 + 3 + 3 = 12 minuten (opdracht 1, 2a, 2b en 3). Vwo in de les: 3 + 3 + 3 + 3 = 12 minuten (opdracht 1, 2b, 4a en 5). Huiswerk havo: 2c en 6, ongeveer 8 minuten (6 is vrijwillig). Huiswerk vwo: 2c, 4b en 4c, ongeveer 17 minuten, de computer meegerekend; 6 is vrijwillig.
 
@@ -150,7 +168,7 @@ Havo in de les: 3 + 3 + 3 + 3 = 12 minuten (opdracht 1, 2a, 2b en 3). Vwo in de 
 2. Waarom heeft een volledige opteller drie ingangen? (doel 2, antwoord: voor de overdracht van de kolom ernaast)
 3. Reken door: A = 1, B = 1, Oin = 1. Wat zijn som en Ouit? (doel 3, antwoord: som 1, Ouit 1)
 
-Na de les sorteer ik de briefjes op vraag 3. Bij veel fouten begin ik K2.3 met één rij 1 + 1 + 1 op het bord.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: goed … %, fout … %. Vraag 3: som 1 en Ouit 1 … %, anders … %. Is minder dan 80% goed bij vraag 3, dan begin ik K2.3 met één rij 1 + 1 + 1 op het bord.
 
 Slide 17 is de vooruitblik: één opteller telt één kolom. In K2.4 zetten we er vier achter elkaar. Eerst K2.3: kan een schakeling iets onthouden?
 
@@ -163,13 +181,19 @@ Slide 17 is de vooruitblik: één opteller telt één kolom. In K2.4 zetten we e
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| XOR is hetzelfde als OR | Antwoord B bij moment 1 | Slide 4: bij 1 en 1 geeft XOR 0, OR geeft 1 |
-| 1 + 1 = 11 | Antwoord C bij moment 2 | Slide 3: 1 + 1 is twee, binair 10 |
-| Een volledige opteller telt drie getallen op | Antwoord B bij moment 3 | Slide 10: twee getallen en één overdracht |
-| De overdracht verdwijnt op het einde | Laat de Ouit weg bij 1 + 1 + 1 | Het werkblad, opdracht 2: ook de overdracht uit de linker kolom hoort bij de uitkomst |
-| Poorten rekenen één voor één, in tijd | Vraagt "wie rekent eerst?" | Alle poorten werken tegelijk; het signaal moet alleen even door de rij. Dit speelt in K2.4 weer |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| XOR | XOR | Een poort die 1 geeft als de twee bits verschillen | A = 1 en B = 0 geeft 1 | A = 1 en B = 1 (dan geeft XOR 0) |
+| Halve opteller | halve opteller | Een XOR en een AND naast elkaar, die twee bits optellen tot een som en een overdracht | 1 + 1 geeft som 0 en overdracht 1 | Een schakeling met een ingang voor de overdracht van rechts |
+| Volledige opteller | volledige opteller | Een opteller met drie ingangen: A, B en de overdracht van de kolom rechts ernaast (`Oin`) | 1 + 0 + 1 geeft som 0 en `Ouit` 1 | Een schakeling die drie getallen optelt |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| XOR is hetzelfde als OR | Antwoord B bij moment 1 | Bij de ontdekking eerst rij voor rij vergelijken (slide 4) | Slide 4: bij 1 en 1 geeft XOR 0, OR geeft 1 | Hypothese |
+| 1 + 1 = 11 | Antwoord C bij moment 2 | Bij elke som hardop zeggen "twee is binair 10" | Slide 3: 1 + 1 is twee, binair 10 | Hypothese |
+| Een volledige opteller telt drie getallen op | Antwoord B bij moment 3 | Zeggen dat het twee getallen zijn en één overdracht | Slide 10: twee getallen en één overdracht | Hypothese |
+| De overdracht verdwijnt op het einde | Laat de Ouit weg bij 1 + 1 + 1 (exit-ticket vraag 3) | Bij elke uitkomst vragen: "En de overdracht?" | Het werkblad, opdracht 2: ook de overdracht uit de linker kolom hoort bij de uitkomst | Hypothese |
+| Poorten rekenen één voor één, in tijd | Vraagt "wie rekent eerst?" | Zeggen dat alle poorten tegelijk werken | Alle poorten werken tegelijk; het signaal moet alleen even door de rij. Dit speelt in K2.4 weer | Hypothese |
 
 ## Materiaal
 
@@ -177,5 +201,5 @@ Slide 17 is de vooruitblik: één opteller telt één kolom. In K2.4 zetten we e
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python voor opdracht 4b (mag ook als huiswerk).
-- Slide 8 en 11 gebruiken het onderdeel `<Schakeling>` (map `components/`), met poorten in dezelfde vorm als K2.1 en de naam erin. De klik bepaalt de ingangen. Je kunt ook zelf een ingang aanklikken als `eigen` aan staat; die ingreep verdwijnt bij de volgende klik.
+- Slide 8 en 11 gebruiken het onderdeel `<Schakeling>` (doel 1 en doel 3) (map `components/`), met poorten in dezelfde vorm als K2.1 en de naam erin. De klik bepaalt de ingangen. Je kunt ook zelf een ingang aanklikken als `eigen` aan staat; die ingreep verdwijnt bij de volgende klik.
 - Geen foutmeldingen op de slides, dus geen versieverschil in Python.

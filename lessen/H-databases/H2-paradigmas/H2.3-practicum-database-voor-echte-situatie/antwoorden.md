@@ -6,17 +6,19 @@ Alle SQL is uitgevoerd met SQLite 3.53.1 (Python 3.11 of nieuwer, `PRAGMA foreig
 
 | | vraag | antwoord | waarom |
 | --- | --- | --- | --- |
-| 1 | Hoeveel bestellingen deed elke leerling? | J | `bestellingen` heeft `leerling_id`; het pad leerlingen, bestellingen loopt |
-| 2 | Hoe vaak is broodje kaas besteld? | N | `bestellingen` heeft geen kolom die naar `broodjes` wijst: het pad stopt |
-| 3 | Welke leerlingen bestelden hummus? | N | het pad loopt van leerlingen naar bestellingen en stopt daar |
+| 1 (T1) | Hoeveel bestellingen deed elke leerling? | J | `bestellingen` heeft `leerling_id`; het pad leerlingen, bestellingen loopt |
+| 2 (T1) | Hoe vaak is broodje kaas besteld? | N | `bestellingen` heeft geen kolom die naar `broodjes` wijst: het pad stopt |
+| 3 (T1) | Welke leerlingen bestelden hummus? | N | het pad loopt van leerlingen naar bestellingen en stopt daar |
 
-**b.** Een verwijzing `broodje_id` in `bestellingen` (de tabel aan de N-kant: één broodje komt in veel bestellingen voor).
+**b.** (T1) Een verwijzing `broodje_id` in `bestellingen` (de tabel aan de N-kant: één broodje komt in veel bestellingen voor).
 
-**c.** Twee (vraag 2 en 3). Eén ontbrekende verwijzing breekt dus meer dan één vraag. Vraag 1 werkt wel.
+**c.** (T1) Twee (vraag 2 en 3). Eén ontbrekende verwijzing breekt dus meer dan één vraag. Vraag 1 werkt wel.
 
 Als leerlingen bij vraag 2 "ja" zeggen: "het broodje staat toch in het model?" Het broodje wel, maar niet bij welke bestelling. Zonder verwijzing weet de database niet wie wat bestelde.
 
 ## Opdracht 2: van pad naar SELECT
+
+**a.** (T1)
 
 ```sql
 SELECT leerlingen.naam, broodjes.broodje
@@ -27,7 +29,7 @@ JOIN broodjes ON bestellingen.broodje_id = broodjes.broodje_id;
 
 Uitkomst met de kantinegegevens van het deck: Sam kaas, Noor hummus, Sam ham, Daan kaas, Noor hummus (vijf rijen).
 
-**b.** Vier: vijf tabellen, dus vijf min één. Een pad met n tabellen heeft n min 1 `JOIN`s.
+**b.** (T1) Vier: vijf tabellen, dus vijf min één. Een pad met n tabellen heeft n min 1 `JOIN`s.
 
 Veelgemaakte fouten:
 
@@ -37,7 +39,7 @@ Veelgemaakte fouten:
 
 ## Opdracht 3: het model op papier (mijlpaal 1)
 
-**a.** Het ER-diagram. Vier entiteiten, met sleutel (onderstreept):
+**a.** (T2) Het ER-diagram. Vier entiteiten, met sleutel (onderstreept):
 
 | entiteit | attributen | sleutel |
 | --- | --- | --- |
@@ -56,7 +58,7 @@ Lijnen:
 
 Het getal staat bij het kader waar je naartoe kijkt: bij één tafel horen veel vrijwilligers, bij één vrijwilliger hoort één tafel. Zo is het ook in H1.2 gebruikt.
 
-**b.** De vragentest:
+**b.** (T2) De vragentest:
 
 | vraag | pad | loopt het door? |
 | --- | --- | --- |
@@ -64,7 +66,7 @@ Het getal staat bij het kader waar je naartoe kijkt: bij één tafel horen veel 
 | 2 Hoeveel repareerde elke vrijwilliger? | vrijwilligers, reparaties (met `WHERE uitkomst = 'gerepareerd'`) | ja |
 | 3 Hoeveel per ruimte gerepareerd? | reparaties, vrijwilligers, tafels | ja (alleen als `reparaties` een verwijzing naar vrijwilligers heeft) |
 
-**c.** `reparaties` is de tussentabel tussen `bezoekers` en `vrijwilligers`: een bezoeker kan door veel vrijwilligers geholpen worden, en een vrijwilliger helpt veel bezoekers (veel-op-veel). De tussentabel heeft eigen gegevens van de combinatie: voorwerp, datum en uitkomst. Leerlingen die dit zien, noemen het meestal pas bij het schrijven van `reparaties` met twee verwijzingen.
+**c.** (I) `reparaties` is de tussentabel tussen `bezoekers` en `vrijwilligers`: een bezoeker kan door veel vrijwilligers geholpen worden, en een vrijwilliger helpt veel bezoekers (veel-op-veel). De tussentabel heeft eigen gegevens van de combinatie: voorwerp, datum en uitkomst. Leerlingen die dit zien, noemen het meestal pas bij het schrijven van `reparaties` met twee verwijzingen.
 
 ### Mijlpaal 1: wat ik zie en wat ik vraag
 
@@ -80,9 +82,9 @@ Het getal staat bij het kader waar je naartoe kijkt: bij één tafel horen veel 
 
 ## Opdracht 4: de database bouwen (mijlpaal 2)
 
-**a.** De pijlen: `vrijwilligers` wijst naar `tafels`; `reparaties` wijst naar `bezoekers` en `vrijwilligers`. Vullen van wat niemand aanwijst of alleen wijst naar iets dat er al is: `tafels` eerst, dan `vrijwilligers` en `bezoekers` (in elke volgorde), `reparaties` als laatste. `rijen.sql` doet dit.
+**a.** (T1) De pijlen: `vrijwilligers` wijst naar `tafels`; `reparaties` wijst naar `bezoekers` en `vrijwilligers`. Vullen van wat niemand aanwijst of alleen wijst naar iets dat er al is: `tafels` eerst, dan `vrijwilligers` en `bezoekers` (in elke volgorde), `reparaties` als laatste. `rijen.sql` doet dit.
 
-**b.** `tabellen.sql` (de uitwerking van het sjabloon; het mag ook in een andere volgorde):
+**b.** (T2) `tabellen.sql` (de uitwerking van het sjabloon; het mag ook in een andere volgorde):
 
 ```sql
 CREATE TABLE tafels (
@@ -111,7 +113,7 @@ CREATE TABLE reparaties (
 
 De sleutel van `tafels` is een tekst: `NOT NULL` erbij (SQLite laat een tekstsleutel anders leeg toe, H1.6 opdracht 6). De wijk heeft geen `NOT NULL`: het verhaal zegt dat niet iedereen hem opgeeft.
 
-**c.** `nieuw`, `@tabellen.sql`, `@rijen.sql`, `tabellen`:
+**c.** (T1) `nieuw`, `@tabellen.sql`, `@rijen.sql`, `tabellen`:
 
 ```
 bezoekers(bezoeker_id INTEGER (sleutel), naam TEXT NOT NULL, wijk TEXT)  6 rijen
@@ -135,7 +137,7 @@ Controle voor het buurtweetal: vier tabellen; 6, 14, 3 en 5 rijen (alfabetische 
 
 ## Opdracht 5: bewijs dat het werkt (mijlpaal 3)
 
-**a.**
+**a.** (T2)
 
 | rij | melding | welke regel hield hem tegen? |
 | --- | --- | --- |
@@ -143,7 +145,7 @@ Controle voor het buurtweetal: vier tabellen; 6, 14, 3 en 5 rijen (alfabetische 
 | 2 vrijwilliger zonder tafel | `Fout: NOT NULL constraint failed: vrijwilligers.tafel` | `NOT NULL` achter `tafel` |
 | 3 tweede tafel Kleding | `Fout: UNIQUE constraint failed: tafels.tafel` | de sleutel van `tafels`: elke waarde één keer |
 
-**b.** Vraag 1:
+**b.** (T2) Vraag 1:
 
 ```sql
 SELECT bezoekers.naam, COUNT(*)
@@ -164,7 +166,7 @@ Yara  2
 (6 rijen)
 ```
 
-**c.** Vraag 2:
+**c.** (T2) Vraag 2:
 
 ```sql
 SELECT vrijwilligers.naam, COUNT(*)
@@ -185,7 +187,7 @@ Ties   3
 (5 rijen)
 ```
 
-**d.** Vraag 3: twee `JOIN`s (reparaties, vrijwilligers, tafels).
+**d.** (T2) Vraag 3: twee `JOIN`s (reparaties, vrijwilligers, tafels).
 
 ```sql
 SELECT tafels.ruimte, COUNT(*)
@@ -219,9 +221,9 @@ Zonder `WHERE` zijn de aantallen 6, 5 en 3 (alle reparaties, ook de mislukte). W
 
 ## Opdracht 6 (vwo)
 
-**a.** `CHECK (uitkomst IN ('gerepareerd', 'niet gelukt', 'onderdeel besteld'))` achter de kolom, in de `CREATE TABLE`. De rij met `kapot` geeft: `CHECK constraint failed: uitkomst IN ('gerepareerd', 'niet gelukt', 'onderdeel besteld')`. Een typefout in de uitkomst (`gerepareed`) wordt zo ook geweigerd; de rij zou anders in de telling van vraag 2 verloren gaan.
+**a.** (T2) `CHECK (uitkomst IN ('gerepareerd', 'niet gelukt', 'onderdeel besteld'))` achter de kolom, in de `CREATE TABLE`. De rij met `kapot` geeft: `CHECK constraint failed: uitkomst IN ('gerepareerd', 'niet gelukt', 'onderdeel besteld')`. Een typefout in de uitkomst (`gerepareed`) wordt zo ook geweigerd; de rij zou anders in de telling van vraag 2 verloren gaan.
 
-**b.** Nieuw stuk van het model: tussen `reparaties` en `vrijwilligers` komt een tussentabel `helpers`: één reparatie heeft één of meer helpers, een vrijwilliger helpt bij veel reparaties. De 1 staat bij reparatie en vrijwilliger, de N bij helpers.
+**b.** (I) Nieuw stuk van het model: tussen `reparaties` en `vrijwilligers` komt een tussentabel `helpers`: één reparatie heeft één of meer helpers, een vrijwilliger helpt bij veel reparaties. De 1 staat bij reparatie en vrijwilliger, de N bij helpers.
 
 ```sql
 CREATE TABLE helpers (
@@ -246,9 +248,9 @@ Met de rijen van `rijen.sql` omgezet naar `helpers` (veertien rijen, één helpe
 
 ## Exit-ticket
 
-1. Het pad van "welke klanten kochten een fietsbel" stopt bij `bestellingen`: er is geen verwijzing naar `producten`. Goed antwoord: `product_id` in `bestellingen` (of: een kolom die naar `producten` wijst). Fout: "`naam` van het product" (die staat er al in `producten`).
-2. `klanten` en `producten` eerst, in elke volgorde; `bestellingen` als laatste.
-3. `JOIN vrijwilligers ON reparaties.vrijwilliger_id = vrijwilligers.vrijwilliger_id` en `JOIN tafels ON vrijwilligers.tafel = tafels.tafel`. Een veelgemaakte fout is de kanten omdraaien (`ON tafels.tafel = reparaties.tafel`): vraag "heeft `reparaties` een kolom `tafel`?"
+1. (T1) Doel 1. Het pad van "welke klanten kochten een fietsbel" stopt bij `bestellingen`: er is geen verwijzing naar `producten`. Goed antwoord: `product_id` in `bestellingen` (of: een kolom die naar `producten` wijst). Veelgemaakte fouten: "`naam` van het product" (die staat er al in `producten`) en een extra kolom in `klanten`: dat volgt het pad niet.
+2. (T1) Doel 2. `klanten` en `producten` eerst, in elke volgorde; `bestellingen` als laatste. Veelgemaakte fouten: `bestellingen` als eerste (de volgorde van weggooien, of het eerste in de lijst) en `klanten` als laatste.
+3. (T1) Doel 3. `JOIN vrijwilligers ON reparaties.vrijwilliger_id = vrijwilligers.vrijwilliger_id` en `JOIN tafels ON vrijwilligers.tafel = tafels.tafel`. Veelgemaakte fouten: de tweede `JOIN` weglaten en de kanten omdraaien (`ON tafels.tafel = reparaties.tafel`): vraag "heeft `reparaties` een kolom `tafel`?"
 
 ## Wat ik na de les doe
 

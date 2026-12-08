@@ -33,10 +33,11 @@ import { eindigtOpAb } from './components/automaten'
 
 <!--
 VOORKENNIS (0:00 tot 0:04). Dit is de ophaalvraag (geen genummerd controlemoment) over B3.3: een woord door een getekende automaat laten lopen. De automaat is nieuw, de handeling niet.
-Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op. Daarna pas klikken.
+Iedereen schrijft een letter op het wisbordje en houdt die op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: B (q2). a gaat van q0 naar q1, de tweede a laat hem in q1, b gaat naar q2. q2 is een eindtoestand, dus aab is geaccepteerd.
 Wie A of C kiest, leest de pijlen verkeerd: zeg "begin bij q0, volg bij elk symbool één pijl". Wie D kiest: elke toestand heeft hier voor a en b een pijl (de tekening is compleet), nergens zit hij vast.
-Zeg erbij: deze automaat accepteert woorden die eindigen op ab.
+Zeg erbij: deze automaat accepteert woorden die eindigen op ab. Dit is een traceervraag: wie hier fout naloopt, is nog niet klaar om te schrijven.
+Tweede vraag, mondeling, uit D1.16: d = {"a": 1, "b": 2}. Wat geeft d["b"]? Twee, de waarde bij de sleutel. Ik wacht minstens drie seconden en kies een leerling met een naamstokje; een tweede leerling herhaalt het antwoord.
 Nieuw vandaag: de toestanden heten q0, q1, q2 en niet meer naar wat ze onthouden (even, oneven). "Deze namen typen we straks in Python. Een toestand die a heet, verwar je dan met het symbool a." Vraag: "Welke naam zou je q1 geven naar wat hij onthoudt, zoals vorige les?" (a gezien.)
 -->
 
@@ -88,6 +89,7 @@ import { eindigtOpAb } from './components/automaten'
 
 <!--
 ONTDEKKEN (0:08 tot 0:10). Eerst zegt een tweetal zijn uitkomst (q2, geaccepteerd) en de toestanden die het onderweg had: q0, q1, q2, q1, q1, q2.
+Verbinding: de tekening en de regels zijn twee weergaven van hetzelfde. Ik zeg dat ze hun rijtje vergelijken met de lichtende cirkel (waarnemen); een leerling verklaart waarom de tekening hetzelfde antwoord geeft.
 Dan klik ik: elke klik leest één symbool. Zij controleren hun rijtje met de cirkel die oplicht.
 Laat bij de laatste klik zien: dezelfde uitkomst als zij uit de regels haalden, zonder dat ze de tekening nodig hadden.
 -->
@@ -119,14 +121,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een automaat opschrijven als dictionary
-- Met een lus een woord controleren
-- Voorspellen wat er zonder pijl gebeurt
+- Opschrijven: tabel, begin en eind
+- Uitvoeren: de spoortabel, dan True of False
+- Voorspellen: wat er zonder pijl gebeurt
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). De doelen komen na het spel: ze hebben zelf ontdekt dat een tabel en een lus genoeg zijn.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria voor controle 1 tot en met 5 en het exit-ticket.
 Waarom dit ertoe doet: een automaat op papier controleert niets. Pas als hij een programma is, kan hij een wachtwoord, een postcode of een commando in een spel controleren. En één functie werkt voor elke automaat, je verandert alleen de tabel.
 -->
 
@@ -146,7 +149,8 @@ import { eindigtOpAbKlein, tabelEindigtOpAb } from './components/automaten'
 
 <!--
 UITLEG stap 1 (0:12 tot 0:16). Eén nieuw idee: de overgangstabel als dictionary in een dictionary. Je kent het uit D1.16 en D1.17.
-Hardop denken bij elke klik (de zinnen staan in het lesplan); de klas voorspelt de regel voor ik klik. Klik 1: "q0 heeft twee pijlen, a naar q1 en b terug naar q0. Dat zijn twee paren in het laatje q0."
+Hardop denken bij elke klik (de zinnen staan in het lesplan); de klas voorspelt de regel voor ik klik, ik zeg dat ze letten op de pijlen die uit één cirkel vertrekken, en een leerling verklaart waarom q0 twee paren heeft.
+Verbinding: bij elke klik zeg ik welke pijl bij welk paar in het laatje hoort (van tekening naar code). Klik 1: "q0 heeft twee pijlen, a naar q1 en b terug naar q0. Dat zijn twee paren in het laatje q0."
 Klik 2 en 3 hetzelfde. Klik 4: begin en eind zijn losse gegevens. Klik 5: lees tabel["q1"]["b"] van links naar rechts, zoals bij een lijst van dictionaries.
 Daarna CONTROLE 1 op de volgende slide.
 -->
@@ -195,7 +199,8 @@ Klik 0: "Aanroep: de functie krijgt het woord aab." Klik 1 (regel 2): "Ik begin 
 Per symbool drie klikken, steeds dezelfde zinnen. Regel 3: "De lus pakt het volgende symbool." Regel 4: "Is er een pijl voor dit symbool in deze toestand?" Regel 6: "Zoek in de tabel de nieuwe toestand en bewaar die in hetzelfde vakje."
 Klik 2 tot 4 (eerste a): "q0 en a. Staat a in het laatje q0? Ja. De tabel zegt q1." Klik 5 tot 7 (tweede a): "q1 en a: de tabel zegt weer q1." Klik 8 tot 10 (b): "q1 en b: de tabel zegt q2."
 Klik 11 (regel 7): "Het woord is op. Zit ik in een eindtoestand? q2 staat in eind: True." Benoem dat de lus niet zelf beslist: hij houdt alleen de toestand bij, de laatste regel beslist.
-Vanaf klik 5 laat ik de klas de drie zinnen meezeggen. Daarna CONTROLE 2.
+Ik loop de code regel voor regel na en noem de waarden hardop. Haakt een leerling af, dan ga ik terug naar de tekening, noem ik bij de lichtende cirkel de waarde van toestand en begin ik de ronde met de a opnieuw.
+Vanaf klik 5 laat ik de klas de drie zinnen meezeggen (voorspellen). Ik zeg dat ze letten op de waarde van toestand en de cirkel die oplicht (waarnemen), en een leerling verklaart waarom toestand na elk symbool verandert. Verbinding: de cirkel die oplicht is de waarde van toestand (van code terug naar tekening). Daarna CONTROLE 2.
 -->
 
 ---
@@ -238,7 +243,7 @@ import { preciesAbKlein, tabelPreciesAb } from './components/automaten'
 
 <!--
 UITLEG stap 3 (0:25 tot 0:28). Eén nieuw idee: wat als de tabel voor dit symbool niets heeft? Deze automaat accepteert alleen het woord ab; de meeste pijlen ontbreken.
-Eerst voorspellen: "Wat gebeurt er met b in q0? Zie je een pijl?" Dan klikken.
+Eerst voorspellen: "Wat gebeurt er met b in q0? Zie je een pijl?" Ik zeg dat ze letten op het laatje q0. Een leerling verklaart wat er zonder deze regel zou gebeuren. Dan klikken.
 Klik 1: begin q0. Klik 2: de lus pakt b. Klik 3: "Staat b in tabel q0? Het laatje q0 heeft alleen a. Nee." Klik 4: return False, de functie stopt meteen. Zonder deze regel zou tabel["q0"]["b"] een KeyError geven, zoals in D1.16.
 Een ontbrekende pijl betekent vanaf nu: afgewezen. In B3.2 heette dat: de automaat zit vast. In B3.3 tekenden we daarvoor een toestand fout waar je nooit meer uit komt. Een pijl weglaten is hetzelfde, met minder tekenwerk.
 -->
@@ -313,16 +318,23 @@ Minder dan 80% goed: opdracht 1d eerst klassikaal, dan pas zelfstandig werken.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2 en 3
-- Vwo: opdracht 2, 3 en 5
-- Klaar? Opdracht 6
+- Havo 2, 3. Vwo 2, 3, 5
+- Opdracht 3: tweetal, wissel halverwege
+- Eerste twee minuten: geen hulp van mij
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 6.
+
+</div>
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:46). Alleen starten als controle 4 en 5 goed gingen; anders eerst opdracht 1d klassikaal en de tijd inkorten.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 3 heeft een computer nodig: zet ze aan voordat ze eraan toe zijn.
-Opdracht 4 is huiswerk voor beide routes.
+ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 4 en 5 goed gingen; anders eerst opdracht 1d klassikaal en de tijd inkorten.
+Ik zeg de zes punten: wat (de route), hoe (opdracht 2 en 5 alleen op papier, opdracht 3 in een tweetal met bestuurder en navigator; de eerste twee minuten zonder hulp van mij), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 4 is huiswerk) en klaar (opdracht 6).
+Wie bij controle 4 of 5 onder de balk zat, werkt eerst met mij aan opdracht 1d. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 3 heeft een computer nodig: zet ze aan voordat ze eraan toe zijn.
 -->
 
 ---
@@ -337,7 +349,7 @@ Opdracht 4 is huiswerk voor beide routes.
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoord 1 (doel 1): "q1": {"a": "q1", "b": "q2"}. Fout: de sleutels en waarden omgedraaid, of de toestand als sleutel vergeten.
 Antwoord 2 (doel 3): de lus stopt en geeft False terug, het woord is afgewezen.
-Ik sorteer de briefjes na de les op vraag 1: wie het laatje niet goed heeft, krijgt het briefje bij binnenkomst terug met het goede laatje erbij en maakt opdracht 1 thuis nog een keer.
+Na de les noteer ik per antwoord het percentage. Wie het laatje niet goed heeft, krijgt het briefje bij binnenkomst terug met het goede laatje erbij en maakt opdracht 1 thuis nog een keer.
 -->
 
 ---

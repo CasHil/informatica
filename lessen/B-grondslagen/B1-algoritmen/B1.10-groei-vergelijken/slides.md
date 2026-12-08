@@ -32,6 +32,8 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit B1.7: de verdubbelproef. Iedereen schrij
 Goed is C: elke verdubbeling van n geeft × 4 (5, 20, 80, 320). Wie B kiest, ziet dat het meer wordt, maar deelt niet: 20 / 5 is 4, niet 2. Wie A kiest, ziet "er komt steeds iets bij". Bij binair zoeken komt er steeds één bij, hier steeds meer. Wie D kiest, denkt dat je een formule nodig hebt: de verdubbelproef is juist de manier zonder formule.
 B1.7 is lang geleden. Laat na de klik één leerling de verdubbelproef navertellen: verdubbel n en kijk wat er met de stappen gebeurt. × 2 is lineair, × 4 is kwadratisch, één erbij is zoals binair zoeken (logaritmisch).
 Vervolgvraag: "In B1.7 verdubbelden we n. Vandaag doen we iets anders: n + 1." Zeg daar verder niets over.
+Tweede vraag mondeling, een traceervraag uit D1.8. Schrijf op het bord: stappen = 0, for i in range(5): for j in range(5): stappen = stappen + 1. "Welke waarde heeft stappen aan het eind?" (25). Wie 10 zegt, telt de twee lussen op. Wie 5 zegt, ziet de binnenste lus niet. Ik heb dit straks nodig bij n² stappen.
+Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 -->
 
 ---
@@ -44,9 +46,9 @@ clicks: 4
 
 <!--
 ONTDEKKEN (0:03 tot 0:07). Eerst de vraag, dan klikken. "Een computer doet 1 miljard stappen per seconde. Een algoritme doet n, n², n³ of 2ⁿ stappen. Hoe groot mag n zijn als je 1 seconde wacht?"
-Laat per rij eerst voorspellen: de tweetallen schrijven een getal op en een paar leerlingen zeggen het hardop. Dan klikken.
+Laat per rij eerst voorspellen: de tweetallen schrijven een getal op en een paar leerlingen zeggen het hardop. De klas let op hoe de grootste n krimpt van de eerste naar de laatste rij. Dan klikken.
 Klik 1: n: 1 miljard (dat verwachtten ze). Klik 2: n²: 31 622 (wortel van 10⁹). Klik 3: n³: 1000. Klik 4: 2ⁿ: 29. Dat is de verrassing: bijna iedereen gokt veel hoger.
-Vraag: "Waarom zo klein?" 2¹⁰ is ongeveer 1000, dus 2³⁰ is ongeveer 10⁹. Nog geen naam: noem het "2ⁿ".
+Vraag: "Waarom zo klein?" Een leerling verklaart het: 2¹⁰ is ongeveer 1000, dus 2³⁰ is ongeveer 10⁹. Nog geen naam: noem het "2ⁿ".
 -->
 
 ---
@@ -58,9 +60,9 @@ clicks: 4
 <Wacht snel />
 
 <!--
-ONTDEKKEN (0:07 tot 0:11). De eerste twee kolommen staan er al. Voorspellen vóór elke klik: "Wat wordt de grootste n nu?" Iedereen schrijft een getal op het wisbordje.
+ONTDEKKEN (0:07 tot 0:11). De eerste twee kolommen staan er al. Voorspellen vóór elke klik: "Wat wordt de grootste n nu?" Iedereen schrijft een getal op het wisbordje. De klas let op de kolom van 2ⁿ.
 Klik 1: n wordt 1000 keer zo groot (1 biljoen). Klik 2: n² wordt 32 keer zo groot (1 miljoen, wortel van 1000 is 31,6). Klik 3: n³ wordt 10 keer zo groot. Klik 4: 2ⁿ wordt 39: tien erbij.
-Vraag: "Zouden jullie voor dit algoritme een computer kopen die 1000 keer zo snel is?" Laat ze het in eigen woorden zeggen.
+Vraag: "Zouden jullie voor dit algoritme een computer kopen die 1000 keer zo snel is?" Een leerling verklaart in eigen woorden waarom wel of niet.
 -->
 
 ---
@@ -86,9 +88,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitrekenen hoe groot n mag zijn
-- Groeiklassen ordenen en O-notatie schrijven
-- Uitleggen wat O(n²) precies zegt
+- Uitrekenen: de grootste n bij een tijd
+- Bepalen: de O-notatie van een formule
+- Uitleggen: O(n²) met c en n₀
 
 </Stagger>
 
@@ -108,9 +110,9 @@ Dat heet **exponentiële** groei.
 <Exp />
 
 <!--
-UITLEG stap 1 (0:13 tot 0:15). Eén nieuw idee: exponentieel. Groei waarbij n + 1 het werk verdubbelt. In B1.7 verdubbelden we n; hier gaat n steeds met 1 omhoog en verdubbelt het werk. Voor elke klik: "Hoe lang duurt deze?" De klas roept het of schrijft het op.
+UITLEG stap 1 (0:13 tot 0:15). Eén nieuw idee: exponentieel. Groei waarbij n + 1 het werk verdubbelt. In B1.7 verdubbelden we n; hier gaat n steeds met 1 omhoog en verdubbelt het werk. Voor elke klik: "Hoe lang duurt deze?" De klas roept het of schrijft het op en let op de tijd bij elke klik. Een leerling verklaart waarom één erbij twee keer zoveel is.
 Klik 1 en 2: n = 29 paste nog net in een seconde; 30 geeft 1,1 seconde, 31 geeft 2,1 seconden. Hier zeg ik het hardop: "Eén erbij, twee keer zoveel." Klik 3: n = 40: 18 minuten. Klik 4: n = 50: 13 dagen. Klik 5: n = 60: 37 jaar. Klik 6: n = 100: 4 · 10¹³ jaar, bijna 3000 keer de leeftijd van het heelal (ongeveer 13,8 miljard jaar; bron in het lesplan).
-Bij binair zoeken was het precies andersom: n verdubbelen gaf één stap erbij. Exponentieel is de spiegel van logaritmisch.
+Bij binair zoeken was het precies andersom: n verdubbelen gaf één stap erbij. Exponentieel is de spiegel van logaritmisch. Verbinding: B1.3 en deze les als twee kanten van hetzelfde.
 -->
 
 ---
@@ -141,7 +143,7 @@ Een macht van n heet **polynomiaal**; 2ⁿ is exponentieel.
 <Groei />
 
 <!--
-UITLEG stap 2 (0:16 tot 0:20). Eén nieuw idee: bij grote n wint exponentieel van elke macht van n. Beide assen staan vast. Voor elke klik: "Waar gaat deze lijn heen? Wijs maar aan."
+UITLEG stap 2 (0:16 tot 0:20). Eén nieuw idee: bij grote n wint exponentieel van elke macht van n. Beide assen staan vast. Voor elke klik: "Waar gaat deze lijn heen? Wijs maar aan." De klas let op de plek waar 2ⁿ de andere lijnen inhaalt; een leerling verklaart waarom dat gebeurt.
 Klik 1 tot en met 3: n, n² en n³ stijgen rustig. Klik 4: 2ⁿ ligt onder n³ en schiet daarna weg: bij n = 13 is hij al uit de grafiek. Klik 5: de grens ligt bij n = 10: 2ⁿ = 1024, n³ = 1000.
 De namen: machten van n heten polynomiaal (n, n², n³, ...); 2ⁿ is exponentieel. Bij kleine n kan een exponentieel algoritme prima zijn, bij n = 10 doet het nog niet meer dan n³. Maar uiteindelijk wint exponentieel altijd van polynomiaal: ook van n¹⁰, pas vanaf n = 59 (werkblad opdracht 5).
 Hardop: "Bij n³ maakt één erbij steeds minder uit: van 10 naar 11 komt er een derde bij, van 100 naar 101 nog maar 3 procent. Bij 2ⁿ is één erbij altijd een verdubbeling. Daarom haalt 2ⁿ elke macht in."
@@ -225,7 +227,7 @@ Vaste factor c = 4, grens n₀ = 8: vanaf n₀ hoogstens c · n² stappen.
 UITLEG stap 4 (0:27 tot 0:31). Eén nieuw idee: wat O precies betekent. Ik denk hardop: "Zojuist zag ik dat het totaal ongeveer 3 keer n² is. Is het ook hoogstens 3 keer n²? Nee: er komt altijd 5n + 20 bij. Dan neem ik een iets grotere factor: 4. Is het hoogstens 4 keer n²? Ik reken het na."
 Eerst rekent iedereen n = 7 na op het wisbordje (147 + 35 + 20 = 202, en 4 · 49 = 196), dan klik 1: nog te veel. Dan n = 8 en n = 9 (klik 2 en 3): 252 tegen 256, 308 tegen 324. Klik 4: de zin met c en n₀. "Vanaf 8 blijft het eronder, want n² groeit harder dan 5n + 20."
 "Is O(n²)" zegt precies dit: er bestaan een vaste factor c en een grens n₀ waarvoor het aantal stappen vanaf n₀ hoogstens c keer n² is. Hier c = 4 en n₀ = 8. Andere paren mogen ook (c = 5 en n₀ = 5, werkblad opdracht 4b): het gaat erom dat er een paar bestaat.
-Dus O zegt niets over kleine n. Daarom kan een O(n²)-algoritme bij kleine n beter zijn dan een O(n)-algoritme (K en L uit B1.7).
+Dus O zegt niets over kleine n. Daarom kan een O(n²)-algoritme bij kleine n beter zijn dan een O(n)-algoritme (K en L uit B1.7). Verbinding: de betekenis van O naast K en L uit de vorige les van deze unit.
 Voor wie doorvraagt: O is een bovengrens. Binair zoeken is ook O(n²), maar dat zegt weinig. We noemen steeds de kleinste klasse die past.
 -->
 
@@ -278,14 +280,22 @@ Heeft minder dan 80% het goed, ga dan terug naar slide 7 en laat de rij 30, 31, 
 # Nu jij: werk alleen verder op het werkblad
 
 - Basis: opdracht 2 en 3
-- Verdieping: opdracht 3a, 4 en 5
-- Klaar? Opdracht 6
+- Verdieping: opdracht 3a, 4, 5
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:45). Pas beginnen als controle 3, 4 en 5 goed gingen. Ze werken op papier; een rekenmachine mag.
-Ik loop eerst langs de leerlingen die bij controle 4 antwoord B of C kozen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Wie bij controle 3, 4 of 5 onder de balk zat, werkt eerst met mij aan opdracht 2a (basis) of 3a (verdieping). Ik loop eerst langs de leerlingen die bij controle 4 antwoord B of C kozen en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Huiswerk basis: de rest van opdracht 2 en 3 en opdracht 6 (ongeveer 15 minuten). Verdieping: opdracht 4c, 5b en 6 (ongeveer 20 minuten). Opdracht 7 is extra en heeft een computer nodig.
 -->
 
@@ -300,7 +310,7 @@ Huiswerk basis: de rest van opdracht 2 en 3 en opdracht 6 (ongeveer 15 minuten).
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden. 1 (doel 1): bij 2ⁿ ongeveer 10 erbij; bij n² wordt n ongeveer 32 keer zo groot. 2 (doel 2): n, n², n³, 2ⁿ; O(n³). 3 (doel 3): vanaf een zekere n hoogstens een vaste factor keer n²; bij kleine n kan een O(n²)-algoritme minder stappen doen dan een O(n)-algoritme (n² tegenover 100n bij n < 100).
-Ik sorteer de briefjes op vraag 3: wie schrijft dat O(n) altijd wint, ziet niet dat O alleen iets zegt over grote n.
+Ik noteer per antwoord het percentage. Ik sorteer de briefjes op vraag 3: wie schrijft dat O(n) altijd wint, ziet niet dat O alleen iets zegt over grote n. Is bij een vraag minder dan 80% goed, dan begin ik de volgende les met één wisbordvraag van dat soort.
 -->
 
 ---

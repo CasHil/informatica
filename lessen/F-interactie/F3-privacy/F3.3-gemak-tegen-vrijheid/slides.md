@@ -33,6 +33,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit F3.2. Iedereen schrijft, op mijn teken t
 Goed: C. Wie A kiest, noemt één grondslag: toestemming is er één van, naast een overeenkomst en een wet. Wie B kiest, noemt een recht. Wie D kiest, haalt F3.1 erbij.
 Was vraag 2 van het exit-ticket van F3.2 slecht, dan is dit het extra voorbeeld.
 Daarna: "Een bedrijf mag iets omdat het een reden heeft. Is het dan ook goed?" Twee antwoorden, niet beantwoorden.
+Tweede vraag mondeling, uit F2.2 (een eerdere unit): "In F2.2 noemde je het sterkste argument van de andere kant. Waarom doe je dat?" Goed: dan laat je zien dat je de andere kant begrijpt, en wordt je eigen keuze sterker. Naamstokje, minstens drie seconden wachten, een tweede leerling herhaalt het in eigen woorden.
 -->
 
 ---
@@ -86,14 +87,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Zeggen wie wat wil in een dilemma
-- Een argument voor en tegen geven
-- Je keuze onderbouwen
+- Noemen: belanghebbenden met hun waarde
+- Formuleren: argument voor en tegen, met reden
+- Onderbouwen: keuze, argument, tegenargument
 
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). Ze komen na de ontdekking. Doel 1: belanghebbenden en waarden. Doel 2: argument voor en tegen, plus een voorwaarde. Doel 3: eigen keuze met het sterkste tegenargument (vwo: ook langs drie lenzen).
+DOELEN (0:12 tot 0:13). Ze komen na de ontdekking. Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug. Doel 1: belanghebbenden en waarden. Doel 2: argument voor en tegen, plus een voorwaarde. Doel 3: eigen keuze met het sterkste tegenargument (vwo: ook langs drie lenzen).
 Waarom dit ertoe doet: de wet zegt wat mag, niet wat goed is. Wie later een systeem bouwt of kiest, moet kunnen uitleggen wie wint, wie inlevert en waarom dat te verantwoorden is.
 -->
 
@@ -299,16 +300,18 @@ Minder dan 80% goed: opdracht 3c klassikaal.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2 en 4
-- Vwo: opdracht 5a en 5b
-- Opdracht 3 nog niet klaar? Maak die af
+- Eerst opdracht 3 afmaken
+- Havo 2 en 4, vwo 5a en 5b
+- Alleen; twee minuten zonder hulp
+- Vast? Hulpkaart, dan buur, dan ik
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:45). Alleen starten als controle 3 en 5 goed gingen. Anders eerst opdracht 3c klassikaal en korter zelfstandig werken.
 Havo: opdracht 2 (3 min), opdracht 4 (5 min). Vwo: 5a en 5b (8 min). Opdracht 5c, 5d en opdracht 6 zijn huiswerk.
-Ik loop rond en begin bij wie bij controle 3 of 5 twijfelde. Bij vwo vraag ik: "Welke lens geeft het andere antwoord?"
+Ik zeg de zes punten: wat (eerst opdracht 3 afmaken, dan de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee en lever niets in; 5c, 5d en 6 zijn huiswerk) en klaar (begin alvast aan opdracht 6).
+Wie bij controle 3 of 5 onder de 80% bleef, werkt eerst met mij aan opdracht 3c. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat je argument een reden heeft?". Bij vwo vraag ik: "Welke lens geeft het andere antwoord?"
 -->
 
 ---
@@ -323,7 +326,7 @@ Ik loop rond en begin bij wie bij controle 3 of 5 twijfelde. Bij vwo vraag ik: "
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Volledige vragen (bij de gezichtsdeur): 1 Noem twee belanghebbenden en bij elk de waarde. 2 Geef één argument voor en één tegen. 3 Wat kies je, waarom, en wat is het sterkste tegenargument? Vwo: welke lens gebruik je? 4 Wat snap je nog niet helemaal? Vraag 1 hoort bij doel 1, vraag 2 bij doel 2, vraag 3 bij doel 3 (vwo: ook welke lens).
 Antwoorden: 1 bijvoorbeeld school (veiligheid) en leerling (privacy). 2 voor: vreemden komen er niet in, want de deur kent alleen leerlingen; tegen: een gelekt gezicht kun je niet vervangen. Argument heeft altijd een reden. 3 een keuze met een reden en een tegenargument van een andere belanghebbende; een voorwaarde uit slide 11 (alleen een pasje, alleen met toestemming, gegevens snel wissen) is een mooie extra.
-Ik sorteer de briefjes na de les op vraag 2: zit er een reden bij?
+Na de les noteer ik per vraag het percentage goed en fout. Bij vraag 2 let ik op de reden bij het argument. Is minder dan 80% goed bij vraag 2, dan oefen ik "bewering, want reden" in de eerste minuut van de volgende les.
 -->
 
 ---

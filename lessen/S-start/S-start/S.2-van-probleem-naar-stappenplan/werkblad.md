@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 **De robot.** De robot staat op een raster van 5 bij 5 vakjes. De kolommen heten A tot en met E, de rijen 1 tot en met 5. Rij 1 is de onderste rij. Het pijltje laat zien waar de robot staat en waar hij heen kijkt.
 
 De robot kent precies drie opdrachten:
@@ -28,9 +30,9 @@ De robot staat op A1 en kijkt omhoog. De vlag staat op D4.
 | **2** | | | | | |
 | **1** | ▲ | | | | |
 
-**a.** Splits het probleem eerst in stukken. Uit welke stukken bestaat de route?
+**a.** (uitleggen) Splits het probleem eerst in stukken. Uit welke stukken bestaat de route?
 
-**b.** Schrijf het stappenplan. Eén opdracht per regel.
+**b.** (schrijven) Schrijf het stappenplan. Eén opdracht per regel.
 
 | regel | opdracht | | regel | opdracht |
 | --- | --- | --- | --- | --- |
@@ -40,7 +42,7 @@ De robot staat op A1 en kijkt omhoog. De vlag staat op D4.
 | 4 | | | 9 | |
 | 5 | | | 10 | |
 
-**c.** Ruil met je buur. Jij bent de robot: voer het stappenplan van je buur letterlijk uit met je vinger. Komt de robot op de vlag?
+**c.** (traceren) Ruil met je buur. Jij bent de robot: voer het stappenplan van je buur letterlijk uit met je vinger. Komt de robot op de vlag?
 
 Aantal opdrachten in mijn stappenplan: ........
 
@@ -48,7 +50,7 @@ Aantal opdrachten in mijn stappenplan: ........
 
 Voer elk stappenplan uit. Schrijf op in welk vakje de robot eindigt en waar hij heen kijkt (omhoog, naar rechts, omlaag of naar links).
 
-**a.** De robot staat op C1 en kijkt omhoog.
+**a.** (traceren) De robot staat op C1 en kijkt omhoog.
 
 ```text
 vooruit
@@ -59,7 +61,7 @@ draai rechts
 vooruit
 ```
 
-**b.** De robot staat op A5 en kijkt naar rechts.
+**b.** (traceren) De robot staat op A5 en kijkt naar rechts.
 
 ```text
 vooruit
@@ -70,7 +72,7 @@ draai rechts
 vooruit
 ```
 
-**c.** De robot staat op E1 en kijkt omhoog.
+**c.** (traceren) De robot staat op E1 en kijkt omhoog.
 
 ```text
 draai rechts
@@ -101,11 +103,11 @@ vooruit
 vooruit
 ```
 
-**a.** Voer het stappenplan van Noor uit. Waar eindigt de robot?
+**a.** (traceren) Voer het stappenplan van Noor uit. Waar eindigt de robot?
 
-**b.** Wat is Noor vergeten? Verbeter het stappenplan.
+**b.** (schrijven) Wat is Noor vergeten? Verbeter het stappenplan.
 
-**c.** Daan schrijft voor dezelfde opdracht:
+**c.** (uitleggen) Daan schrijft voor dezelfde opdracht:
 
 ```text
 draai rechts
@@ -130,7 +132,7 @@ herhaal 4 keer:
     draai rechts
 ```
 
-**a.** De robot staat op A1 en kijkt omhoog. Dit stappenplan heeft twaalf regels:
+**a.** (schrijven) De robot staat op A1 en kijkt omhoog. Dit stappenplan heeft twaalf regels:
 
 ```text
 vooruit
@@ -151,7 +153,7 @@ draai links
 2. Waar eindigt de robot, en waar kijkt hij heen?
 3. Op welke figuur lijkt het spoor van de robot?
 
-**b.** De robot staat op E1 en kijkt omhoog.
+**b.** (traceren) De robot staat op E1 en kijkt omhoog.
 
 ```text
 herhaal 4 keer:
@@ -164,13 +166,13 @@ herhaal 4 keer:
 1. Hoeveel opdrachten voert de robot in totaal uit?
 2. Welke figuur loopt de robot? Waar eindigt hij, en waar kijkt hij heen?
 
-**c.** De robot staat op A1 en kijkt omhoog. Hij moet naar A5 lopen en weer terug naar A1, en aan het eind weer omhoog kijken. Schrijf een stappenplan met `herhaal`.
+**c.** (schrijven) De robot staat op A1 en kijkt omhoog. Hij moet naar A5 lopen en weer terug naar A1, en aan het eind weer omhoog kijken. Schrijf een stappenplan met `herhaal`.
 
 ## Opdracht 5: redeneren (vwo)
 
-**a.** De robot staat op A1 en kijkt omhoog. Laat hem een rechthoek lopen van 3 vakjes omhoog en 1 vakje opzij, zodat hij weer op A1 eindigt. Gebruik `herhaal`.
+**a.** (schrijven) De robot staat op A1 en kijkt omhoog. Laat hem een rechthoek lopen van 3 vakjes omhoog en 1 vakje opzij, zodat hij weer op A1 eindigt. Gebruik `herhaal`.
 
-**b.** Bekijk dit stappenplan. Achter `vooruit` staat hoe vaak die regel onder elkaar staat: n keer.
+**b.** (uitleggen) Bekijk dit stappenplan. Achter `vooruit` staat hoe vaak die regel onder elkaar staat: n keer.
 
 ```text
 herhaal 4 keer:
@@ -180,12 +182,12 @@ herhaal 4 keer:
 
 Leg uit waarom de robot altijd eindigt waar hij begon, met dezelfde kijkrichting, wat n ook is. Ga ervan uit dat hij nergens botst.
 
-**c.** De opdracht `draai links` gaat kapot. Kan de robot nog steeds elk vakje bereiken en elke kant op kijken? Leg uit. Welke van de drie opdrachten kan de robot echt niet missen?
+**c.** (uitleggen) De opdracht `draai links` gaat kapot. Kan de robot nog steeds elk vakje bereiken en elke kant op kijken? Leg uit. Welke van de drie opdrachten kan de robot echt niet missen?
 
-**d.** De robot staat op A1 en kijkt omhoog. De vlag staat k kolommen naar rechts en m rijen omhoog (k en m zijn allebei minstens 1). Uit hoeveel opdrachten bestaat het kortste stappenplan zonder `herhaal`? Leg uit waarom het niet korter kan.
+**d.** (uitleggen) De robot staat op A1 en kijkt omhoog. De vlag staat k kolommen naar rechts en m rijen omhoog (k en m zijn allebei minstens 1). Uit hoeveel opdrachten bestaat het kortste stappenplan zonder `herhaal`? Leg uit waarom het niet korter kan.
 
 ## Opdracht 6: extra
 
-**a.** De robot staat op A1 en kijkt omhoog. Laat hem met een stappenplan van hoogstens vijf regels een trap lopen naar E5.
+**a.** (schrijven) De robot staat op A1 en kijkt omhoog. Laat hem met een stappenplan van hoogstens vijf regels een trap lopen naar E5.
 
-**b.** Bedenk zelf een opdracht voor je buur: kies een beginvakje, een kijkrichting en een vlag, en zet kruisjes in drie vakjes waar de robot niet mag komen. Schrijf zelf eerst het kortste stappenplan op.
+**b.** (schrijven) Bedenk zelf een opdracht voor je buur: kies een beginvakje, een kijkrichting en een vlag, en zet kruisjes in drie vakjes waar de robot niet mag komen. Schrijf zelf eerst het kortste stappenplan op.

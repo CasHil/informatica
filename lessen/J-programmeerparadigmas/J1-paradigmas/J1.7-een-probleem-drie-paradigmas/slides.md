@@ -30,6 +30,7 @@ VOORKENNIS (0:00 tot 0:03). CONTROLE 0, ophalen uit J1.2. Iedereen schrijft een 
 Goed: C. noteer verandert iets buiten de functie: de lijst. De andere drie geven alleen een waarde terug.
 Wie A, B of D kiest, ziet "doet iets" als bijwerking. Een return is geen bijwerking.
 Vervolgvraag mondeling: "Welk van de drie paradigma's uit J1.1 vermijdt bijwerkingen?" Functioneel.
+Tweede vraag mondeling, uit D1.14: "Wat print som = 0, for x in [4, 6]: som = som + x, print(som)?" (10). Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 Brugzin: "Vandaag lossen we één probleem op in drie paradigma's. Dan zie je het verschil."
 -->
 
@@ -160,6 +161,7 @@ ONTDEKKEN (0:10 tot 0:12). Bedien in het venster dat de klas ziet. Eerst voorspe
 Klik 1, Sam: het vakje som krijgt vier keer een nieuwe waarde: 0, 3, 9, 10, 18. De oude waarden zijn weg. Dat is de toestand uit J1.1: ze verandert bij elke stap.
 Klik 2, Noor: geen vakje krijgt een nieuwe waarde; elke stap maakt een nieuwe lijst. Zonder bijwerking.
 Klik 3, Daan: de regel zit niet in de lus maar bij het product. Elk product weet zijn eigen prijs na korting.
+De klas let op welk vakje een nieuwe waarde krijgt. Een leerling verklaart waarom bij Noor niets verandert.
 Klik 4: de vergelijking. Zeg: "Alle drie geven 18. Wat verschilt, is wat verandert en waar de regel woont. Dat zijn kenmerken van een paradigma."
 -->
 
@@ -171,15 +173,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Zien welk paradigma een programma gebruikt
-- Een lus omzetten naar filter en len
-- Zeggen waar een nieuwe eis ingrijpt
+- Aanwijzen: het kenmerk van een paradigma
+- Omzetten: een lus naar filter en len
+- Benoemen: waar een nieuwe eis ingrijpt
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). De doelen komen na de ontdekking: de klas heeft zelf gezien waar de drie programma's verschillen.
 Waarom dit ertoe doet: wie meer dan één manier van denken kent, hoeft niet elk probleem met dezelfde hamer te lijf. Dat is de basis voor J2.1, waar je gaat kiezen.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij de controlemomenten en het exit-ticket op terug.
 Koppel: doel 1 hoort bij controle 1, doel 2 bij controle 2 en 4, doel 3 bij controle 3. Alle drie komen terug in het exit-ticket.
 -->
 
@@ -257,6 +260,7 @@ Klik 1: "Stap 1: de voorwaarde krijgt een eigen functie. Waarom? In filter heb i
 Voor klik 2 vraag ik: "Ik zet de lus om naar filter. Wat gaat er mis als ik > typ in plaats van >=?" Eerst voorspellen. Dan klikken.
 Klik 2: "Rood. 5,5 is nu geen voldoende meer. De test van de grens ving het. Dit is het vangnet."
 Klik 3: "Terug naar >=. Groen. Kijk: nergens verandert een variabele. filter houdt de voldoendes over, len telt ze. De regel voor aantal = aantal + 1 is weg, want len doet het tellen."
+De klas let op de testkolom. Een leerling verklaart waarom de test van de grens rood werd. Ik loop de code regel voor regel na en zeg de waarden hardop.
 Benoem wat er niet bij komt: geen map, geen reduce, geen lambda; alleen filter, len en list.
 -->
 
@@ -339,9 +343,10 @@ Op de computer testen kan thuis.
 
 # Zelfstandig werken: kies je route
 
-- Havo: opdracht 3 en 4
-- Vwo: opdracht 4 en 5
-- Klaar: opdracht 6
+- Havo: opdracht 3a, 4. Vwo: 4, 5
+- Alleen; eerste twee minuten geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Ik kijk mee. Klaar? Opdracht 6
 
 <Timer :minuten="11" />
 
@@ -349,7 +354,8 @@ Op de computer testen kan thuis.
 ZELFSTANDIG (0:35 tot 0:46). Alleen starten als controle 4 voor ongeveer 80% goed ging.
 Havo: opdracht 3 (5 minuten) en opdracht 4 (5 minuten). Vwo: opdracht 4 (5 minuten) en opdracht 5 op papier (5 minuten). Eén minuut om te starten. Uitvoeren op de computer is huiswerk.
 Wat niet af is, is huiswerk: havo ongeveer 15 minuten, vwo ongeveer 20 minuten.
-Loop eerst langs wie bij een controle twijfelde.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee, geen cijfer; huiswerk doe je thuis) en klaar (opdracht 6).
+Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 2b. Over de aanpak vraag ik: "Hoe controleer je dat?" Loop eerst langs wie bij een controle twijfelde.
 -->
 
 ---
@@ -363,6 +369,6 @@ Loop eerst langs wie bij een controle twijfelde.
 <!--
 AFSLUITING (0:46 tot 0:50). Briefje, naam erop, bij de deur inleveren. 4 minuten.
 Vraag 1 (doel 1): objectgeoriënteerd; gegevens en gedrag samen in het product. Vraag 2 (doel 2): functie met is_even en len(list(filter(...))). Vraag 3 (doel 3): bij Daan met een klasse Fles.
-Na de les sorteer ik op vraag 1 en 2. Veel fouten bij vraag 1: J2.1 begint met een extra herkenningsronde.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 1, dan laat ik aan het begin van J2.1 eerst één extra programma herkennen.
 Vooruitblik: volgende les kies je zelf welk paradigma bij welk probleem past.
 -->

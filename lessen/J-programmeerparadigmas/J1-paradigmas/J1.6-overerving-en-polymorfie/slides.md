@@ -36,6 +36,7 @@ VOORKENNIS (0:00 tot 0:04). Ophalen uit J1.5: de klasse Rekening met storten en 
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is C: na storten is het saldo 130; opnemen(200) is meer dan 130, dus False en het saldo blijft 130. Wie A kiest, vergeet de controle. Wie B kiest, vergeet de storting. Wie D telt de 200 erbij.
 Vervolgvraag, mondeling: "Wie is self bij sam.opnemen(200)?" De kaart van sam.
+Tweede vraag, mondeling, uit D1.14: "Wat print for x in [2, 5, 7]: print(x + 1)?" (3, 6 en 8). Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 -->
 
 ---
@@ -65,6 +66,7 @@ clicks: 3
 ONTDEKKEN (0:08 tot 0:11). Eerst voorspellen bij elke klik, de klas zegt wat ze zien.
 Klik 0: drie klassen, elk met init, storten en opnemen. Klik 1: alleen opnemen is anders (geel). Klik 2: de bank verandert storten. Dat moet op drie plekken, en bij één vergeten is de bank niet meer gelijk. Klik 3: wat als de twee nieuwe klassen alleen opschrijven wat anders is, en de rest van Rekening halen?
 Vraag aan de klas: "Wat zou Python moeten kunnen om dat te doen?" Een klasse die zegt: ik ben een Rekening, behalve dat.
+De klas let op welke regels in de drie klassen gelijk zijn. Een leerling verklaart waarom een verbetering in storten op drie plekken moet.
 -->
 
 ---
@@ -86,14 +88,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een subklasse schrijven die een methode overschrijft
-- Voorspellen welke methode Python kiest
-- Uitleggen wat polymorfie is
+- Schrijven: kop en regel van Bonusrekening
+- Voorspellen: de klasse waar Python zoekt
+- Uitleggen: polymorfie, in één zin
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). De doelen komen bewust na de ontdekking: de klas heeft het idee dan zelf gevonden.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij de controlemomenten en het exit-ticket op terug.
 Waarom dit ertoe doet: zonder overerving kopieer je code en moet je elke verbetering op meerdere plekken doen. Met overerving kan een programma met allerlei soorten dingen werken zonder te weten welke soort het voor zich heeft. In J1.7 zie je wat dat oplevert.
 -->
 
@@ -184,6 +187,7 @@ class Betaalrekening(Rekening):
 UITLEG stap 2 (0:20 tot 0:24). Eén nieuw idee: overschrijven. Staat een methode met dezelfde naam in de subklasse, dan wint die, want Python zoekt daar eerst. De methode van de bovenklasse blijft bestaan voor de andere soorten.
 Aan de code: regel 3 is het enige verschil met Rekening: het saldo mag tot 100 onder nul. Dat is de regel waar de klas in de ontdekking naar wees.
 Eerst voorspellen: "Sam heeft een gewone Rekening met saldo 20, Noor een Betaalrekening met saldo 20." Klik 1: noor.opnemen(100). Python zoekt in Betaalrekening, vindt het direct. 20 min 100 is -80, niet onder -100, dus True. Klik 2: sam.opnemen(100): Sam is een gewone Rekening, de eigen opnemen van Rekening beslist: 100 is meer dan 20, False. Klik 3: noor.storten(5): Betaalrekening heeft geen storten, dus Rekening: -80 plus 5 is -75.
+De klas let op de klasse waar de pijl van de zoekweg eindigt. Een leerling verklaart waarom sam.opnemen niet verandert. Ik loop de code regel voor regel na en zeg de waarden hardop.
 Het woord overschrijven: de methode in de subklasse overschrijft die van de bovenklasse, alleen voor objecten van de subklasse.
 -->
 
@@ -256,7 +260,7 @@ UITLEG stap 3 (0:26 tot 0:30). Eén nieuw idee: polymorfie. Eén aanroep in een 
 Sam heeft een Rekening, Noor een Betaalrekening, Daan een Spaarrekening, alle drie met saldo 80. Eerst voorspellen: "Wat print de lus?" Dan klikken.
 Klik 1: de regel is r.opnemen(120). r is nu sam: Rekening, 120 is meer dan 80: False. Klik 2: r is noor: Betaalrekening, 80 min 120 is -40, niet onder -100: True. Klik 3: r is daan: Spaarrekening, 120 is meer dan 50: False.
 Wijs op de lus: de regel in de lus is bij alle drie dezelfde. De lus hoeft niet te weten welke soort rekening het is. Dat is polymorfie: veel vormen, één aanroep.
-Het alternatief: een if per soort in de lus. Dan moet de lus aangepast worden bij elke nieuwe soort. Dat is waar de vraag van controle 3 over gaat.
+De klas let op de regel in de lus: bij alle drie hetzelfde. Een leerling verklaart waarom de uitkomst toch verschilt. Het alternatief: een if per soort in de lus. Dan moet de lus aangepast worden bij elke nieuwe soort. Dat is waar de vraag van controle 3 over gaat.
 -->
 
 ---
@@ -314,17 +318,25 @@ Minder dan 80% goed: 1b samen afmaken op het bord en het zelfstandig werken inko
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Basisroute: opdracht 2, dan 3a en 3b
-- Verdiepingsroute: opdracht 3c en 5
-- Opdracht 4 en verder is huiswerk
+- Basis: 2, 3a, 3b. Verdieping: 3c, 5
+- Alleen; eerste twee minuten geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Ik kijk mee; opdracht 4 is huiswerk
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 7.
+
+</div>
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Alleen starten als controle 3 en 4 goed gingen.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Bijna alles is op papier: de computer opstarten kost al twee minuten.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee, geen cijfer; huiswerk doe je thuis) en klaar (opdracht 7).
+Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 1b. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Bijna alles is op papier: de computer opstarten kost al twee minuten.
 Basisroute: opdracht 2 (4 minuten) en 3a en 3b (4 minuten). Verdiepingsroute: 3c (3 minuten) en 5 op papier (5 minuten). Wat niet af is, wordt huiswerk.
-Vaste vraag aan wie vastloopt: "Welke klasse zoekt Python eerst?"
+Vaste vraag aan wie vastloopt: "Welke klasse zoekt Python eerst?" Over de aanpak vraag ik: "Hoe controleer je dat?"
 -->
 
 ---
@@ -344,8 +356,8 @@ class Kluisrekening(Rekening):
 
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
-Antwoorden: 1. Niets (storten geeft None, er staat geen return): storten komt uit Rekening, het saldo is 120 (doel 1 en 2). 2. False; de opnemen van Kluisrekening, want Python zoekt eerst in de klasse van het object (doel 1 en 2). 3. Een lus of functie roept dezelfde methode aan op objecten van verschillende soorten, en elk object doet wat bij zijn soort hoort (doel 3).
-Ik sorteer de briefjes na de les op vraag 2. Wie Rekening noemt, ziet de zoekweg nog niet; die leerlingen krijgen hun briefje terug met de vraag "Welke klasse zoekt Python eerst?"
+Antwoorden: 1. Niets (storten geeft None, er staat geen return): storten komt uit Rekening, het saldo is 120 (doel 2). 2. False; de opnemen van Kluisrekening, want Python zoekt eerst in de klasse van het object (doel 2). 3. Een lus of functie roept dezelfde methode aan op objecten van verschillende soorten, en elk object doet wat bij zijn soort hoort (doel 3).
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik de volgende les met de zoekweg en de vraag "Welke klasse zoekt Python eerst?" Wie Rekening noemt, ziet de zoekweg nog niet; die leerlingen krijgen hun briefje terug met de vraag "Welke klasse zoekt Python eerst?"
 -->
 
 ---

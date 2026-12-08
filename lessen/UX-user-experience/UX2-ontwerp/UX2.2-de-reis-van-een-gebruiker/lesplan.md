@@ -20,15 +20,15 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. een scenario in vijf stappen knippen en per stap opschrijven wat de persona doet, denkt en voelt;
-2. met een gevoelslijn het dalpunt aanwijzen en de oorzaak ervan in de rij Denkt vinden;
-3. bij een dalpunt een ontwerpidee noemen, het verwachte effect (denken, doen of voelen) en een meetteken dat je in een test kunt zien.
+1. een scenario in vijf stappen **knippen** en per stap opschrijven wat de persona doet, denkt en voelt (toepassen). Je laat het zien door de reis in de tabel in te vullen;
+2. met een gevoelslijn het dalpunt **aanwijzen** en de oorzaak ervan in de rij Denkt vinden (toepassen). Je laat het zien door het laagste cijfer te markeren en de oorzaak op te schrijven;
+3. bij een dalpunt een ontwerpidee **bedenken**, met het verwachte effect (denken, doen of voelen) en een meetteken dat je in een test kunt zien (toepassen). Je laat het zien door idee, effect en meetteken op te schrijven.
 
 Waarom dit ertoe doet: een ontwerper die niet weet waar de gebruiker zich slecht voelt, verbetert op de gok. De reis zegt waar je moet beginnen, en het effect dat je wilt bereiken is wat eindterm P1 vraagt uit te leggen.
 
-De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de leerlingen tekenen eerst zelf de gevoelslijn van Noor en zien dat de lijnen op dezelfde plek zakken, voordat ik het dalpunt een naam geef.
+De doelen komen op slide 6, na de ontdekking. De slide toont per doel het werkwoord en het criterium. Dat is een bewuste keuze: de leerlingen tekenen eerst zelf de gevoelslijn van Noor en zien dat de lijnen op dezelfde plek zakken, voordat ik het dalpunt een naam geef.
 
-Vaste woorden in deze les: **stap** (een deel van het scenario; in het vak: fase of touchpoint, die woorden laat ik vallen), **reis** (het scenario in stappen met per stap doet, denkt en voelt), **gevoelslijn** (een lijn die per stap het gevoel van 1 tot 5 laat zien), **dalpunt** (de stap met het laagste gevoel), **oorzaak**, **ontwerpidee**, **effect** (denken, doen of voelen) en **meetteken** (wat je in een test kunt zien of tellen). Niet in deze les: interviews met echte gebruikers, een reis voor meerdere persona's, schermen tekenen (UX2.3).
+Vaste woorden in deze les (de kernbegrippen staan in de tabel onder Misconcepties): **stap** (een deel van het scenario; in het vak: fase of touchpoint, die woorden laat ik vallen), **reis** (het scenario in stappen met per stap doet, denkt en voelt), **gevoelslijn** (een lijn die per stap het gevoel van 1 tot 5 laat zien), **dalpunt** (de stap met het laagste gevoel), **oorzaak**, **ontwerpidee**, **effect** (denken, doen of voelen) en **meetteken** (wat je in een test kunt zien of tellen). Niet in deze les: interviews met echte gebruikers, een reis voor meerdere persona's, schermen tekenen (UX2.3).
 
 ## Lesverloop in één oogopslag
 
@@ -49,6 +49,8 @@ Vaste woorden in deze les: **stap** (een deel van het scenario; in het vak: fase
 | 0:32 | Zelfstandig werken | 14 | Loopt rond, tekent mijlpaal 1 af | Reis van het eigen tweetal |
 | 0:45 | Afsluiting | 15, 16 | Exit-ticket, route naar de eindopdracht | Vult briefje in |
 
+Het langste stuk uitleg achter elkaar loopt van slide 5 tot en met 7 (0:10 tot 0:16): 6 minuten, met een voorspelling en de klas die meekijkt bij elke klik.
+
 Tijdsom: 3 + 4 + 3 + 1 + 1 + 4 + 1 + 3 + 1 + 3 + 1 + 7 + 13 + 5 = 50 minuten (voorkennis 3, ontdekken 8, doelen 1, uitleg met controle 5 + 4 + 4, begeleide inoefening 7, zelfstandig werken 13, afsluiting 5 met de vooruitblik).
 
 Loopt de les uit: slide 5 en de zin onder slide 4 vervallen (de naam kan op slide 4 vallen), en het zelfstandig werken wordt 9 minuten met alleen opdracht 2 en 3; 4a, 4b en 5 worden huiswerk. Sla controle 2 en 3 en het exit-ticket niet over: ze toetsen doel 2 en 3.
@@ -60,7 +62,7 @@ Loopt de les uit: slide 5 en de zin onder slide 4 vervallen (de naam kan op slid
 - Goed antwoord: A (een kort verhaal over wat de persona wil doen).
 - Wie B kiest, maakt er een lijst eisen van; een scenario is een verhaal met een doel en een plek.
 - Wie C kiest, springt naar het ontwerp; wie D kiest, naar de test.
-- Vervolgvraag, mondeling, met wisbordje: "Welke drie soorten effect hadden we in UX1.2?" (denken, doen, voelen).
+- Vervolgvraag, mondeling, uit UX1.2 (een eerdere unit), met wisbordje: "Welke drie soorten effect hadden we in UX1.2?" (denken, doen, voelen). Ik wacht minstens drie seconden en kies met een naamstokje. Wie dit niet weet, mist straks de namen van de rijen op slide 7.
 - Ging vraag 3 van het exit-ticket van UX2.1 vaak fout (persona of smaak)? Zet dan in plaats van de vervolgvraag twee besluiten uit UX2.1 op het bord en laat de klas bij elk "persona of smaak?" zeggen (1 minuut).
 - Brug: "Een scenario is een verhaal. Vandaag knippen we dat verhaal in stappen en kijken we waar het misgaat."
 
@@ -80,6 +82,10 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 1. Gevoelslijn (slide 3, 4 minuten). Ik lees het scenario van Noor voor (werkblad opdracht 0, vijf zinnen). Opdracht: "Zet bij elke zin een punt op de strook: hoe voelt Noor zich? Boven is blij, onderin is boos. Verbind de punten." Drie minuten, alleen. Wie klaar is, schrijft bij het laagste punt één woord waarom. Dan één minuut vergelijken met de buur: waar lijken jullie lijnen op elkaar?
 2. Waar zakken ze (slide 4, 3 minuten). Voorspelling vooraf: "Op welke stap liggen de lijnen van de klas het dichtst bij elkaar?" Vingerstem. Klik 1 toont vier verzonnen lijnen, klik 2 de gele band om stap 3 en de zin eronder. Ik teken er ook een of twee van onze klas op het bord.
 3. De naam (slide 5, 1 minuut). "Het laagste punt heet het dalpunt."
+
+Waar de klas op let en wie verklaart: bij slide 4 letten ze op de stap waar de lijnen zakken, en een leerling verklaart waarom ze op dezelfde plek zakken. Bij slide 7 letten ze op wat een camera ziet en wat niet; een leerling verklaart waarom "gefrustreerd" niet bij Doet staat. Bij slide 9 letten ze op het laagste cijfer; een leerling verklaart waarom de oorzaak in de rij Denkt staat. Bij slide 11 letten ze op welke oorzaak het idee aanpakt; een leerling verklaart welk effect het idee heeft.
+
+**Verbinding:** op slide 7 koppel ik de drie rijen Doet, Denkt en Voelt aan de drie soorten effect uit UX1.2, en op slide 11 gebruik ik die soorten weer voor het effect van het idee (van de vorige unit naar deze les).
 
 Ik zeg tot slide 5 niets over stappen, rijen of oorzaken. Vragen die helpen: "Waarom zakken bijna alle lijnen op dezelfde plek?", "Wat staat daar in het scenario?", "Wat zou Noor liever hebben?"
 
@@ -111,7 +117,7 @@ Ik zeg tot slide 5 niets over stappen, rijen of oorzaken. Vragen die helpen: "Wa
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje en ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort, vóór het zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -136,17 +142,28 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 14, 13 minuten.** Alleen starten als controle 3 en 4 goed gingen. Anders eerst stap 4 van Daan samen en de tijd inkorten tot 10 minuten. In tweetallen, met de persona en het scenario uit UX2.1 of de reservekaart. Papier en stiften, geen computer.
+**Slide 14, 13 minuten.** Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, doe dan eerst stap 4 van Daan samen en kort het zelfstandig werken in tot 10 minuten. Papier en stiften, geen computer.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 1 | Daan (begeleid) | al gedaan | al gedaan | 0 |
-| 2 | Eigen scenario in vijf stappen, doet, denkt, voelt | in de les | in de les | 6 (havo), 5 (vwo) |
-| 3 | Gevoelslijn met cijfers | in de les | in de les | 2 |
-| 4a | Dalpunt, oorzaak, ontwerpidee | in de les | in de les | 3 (havo), 2 (vwo) |
-| 4b | Effect en meetteken van het idee | huiswerk | in de les | 3 (vwo) |
-| 5 | De reis van een tweede persona, of een tweede dalpunt | huiswerk | huiswerk | 10 |
-| 6 | Twee ontwerpideeën vergelijken: welke eerst? | extra | huiswerk | 8 |
+De instructie telt mee in de dertien minuten en staat ook op de slide:
+
+- Wat: havo opdracht 2, 3 en 4a; vwo opdracht 2, 3, 4a en 4b.
+- Hoe: in een tweetal, met de persona en het scenario uit UX2.1 of de reservekaart. De eerste twee minuten werkt het tweetal zonder hulp en loop ik alleen rond.
+- Hoe lang: dertien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk mee en teken mijlpaal 1 af bij wie klaar is. Wat niet af is, is huiswerk.
+- Klaar: opdracht 5.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 1 | demo | Daan (begeleid) | al gedaan | al gedaan | 0 |
+| 2 | vastzetting | Eigen scenario in vijf stappen, doet, denkt, voelt | in de les | in de les | 6 (havo), 5 (vwo) |
+| 3 | vastzetting | Gevoelslijn met cijfers | in de les | in de les | 2 |
+| 4a | verdieping | Dalpunt, oorzaak, ontwerpidee | in de les | in de les | 3 (havo), 2 (vwo) |
+| 4b | verdieping | Effect en meetteken van het idee | huiswerk | in de les | 3 (vwo) |
+| 5 | synthese | De reis van een tweede persona, of een tweede dalpunt | huiswerk | huiswerk | 10 |
+| 6 | verdieping | Twee ontwerpideeën vergelijken: welke eerst? | extra | huiswerk | 8 |
+
+Wie bij controle 3 of 4 fout had, werkt de eerste minuten met mij aan opdracht 2, de makkelijkste, met Daan ernaast, en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 en 3 vraag ik "Wat is je volgende stap?", bij 4a "Hoe controleer je dat dit idee de oorzaak aanpakt?".
 
 Havo: 6 + 2 + 3 + 2 minuten overgang = 13. Vwo: 5 + 2 + 2 + 3 + 1 = 13. Huiswerk havo: opdracht 4b en 5, ongeveer 15 minuten. Huiswerk vwo: opdracht 5 en 6, ongeveer 18 minuten. De leerlingen halen niet altijd alles in de les; dat is de bedoeling.
 
@@ -161,31 +178,37 @@ Havo: 6 + 2 + 3 + 2 minuten overgang = 13. Vwo: 5 + 2 + 2 + 3 + 1 = 13. Huiswerk
 3. Bedenk een ontwerpidee bij dat dalpunt, met een meetteken dat je in een test kunt zien. (doel 3)
 4. Wat snap je nog niet?
 
-Na de les sorteer ik de briefjes op vraag 3. Noemen meer dan een kwart alleen "mooier maken", dan neem ik in UX2.3 bij de ophaalvraag extra tijd voor antwoord A en D en vraag ik: "Welke oorzaak lost dit op?" Slide 16 laat de route zien: UX2.3 (mijlpaal 2), UX2.4 (mijlpaal 3 tot en met 5) en UX2.5 (mijlpaal 6, met cijfer). Die lessen bestaan: zie hun lesplannen.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: goed … %, fout … %. Vraag 3: goed … %, fout … % (alleen "mooier maken" … %). Noemen meer dan een kwart alleen "mooier maken", dan neem ik in UX2.3 bij de ophaalvraag extra tijd voor antwoord A en D en vraag ik: "Welke oorzaak lost dit op?" Slide 16 laat de route zien: UX2.3 (mijlpaal 2), UX2.4 (mijlpaal 3 tot en met 5) en UX2.5 (mijlpaal 6, met cijfer). Die lessen bestaan: zie hun lesplannen.
 
 ## Differentiatie havo/vwo
 
-- **Havo:** een reis van vijf stappen, een gevoelslijn, één dalpunt met oorzaak en een ontwerpidee. Effect en meetteken (4b) komen thuis.
-- **Vwo:** hetzelfde in iets minder tijd, plus in de les het effect (denken, doen of voelen, met reden) en het meetteken. In huiswerkopdracht 6 kiezen ze tussen twee ideeën en verdedigen dat.
-- **Sneller klaar (beide):** opdracht 5, een tweede persona met een heel andere reis (bijvoorbeeld iemand die de dienst vaak gebruikt).
+- **Havo:** een reis van vijf stappen, een gevoelslijn, één dalpunt met oorzaak en een ontwerpidee (opdracht 2, 3 en 4a: vastzetting en verdieping). Effect en meetteken (4b, verdieping) komen thuis.
+- **Vwo:** hetzelfde in iets minder tijd, plus in de les het effect (denken, doen of voelen, met reden) en het meetteken (4b, verdieping). In huiswerkopdracht 6 (verdieping) kiezen ze tussen twee ideeën en verdedigen dat.
+- **Sneller klaar (beide):** opdracht 5 (synthese), een tweede persona met een heel andere reis (bijvoorbeeld iemand die de dienst vaak gebruikt).
 - **Meer steun nodig:** de reservekaart met Yara, en per rij de vraag: "Kan een camera het zien?" (Doet), "Wat zegt ze in haar hoofd?" (Denkt), "Eén woord" (Voelt).
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een reis is een lijst functies van de app | Stappen als "inloggen", "betalen" | Een stap is iets wat de persona doet, in het scenario; vraag "wat wil Noor op dat moment?" |
-| Doet, denkt en voelt zijn hetzelfde | Antwoord A of C bij controle 1 | De camera-test van slide 7 |
-| Het dalpunt is de laatste of de moeilijkste stap | Antwoord A of D bij controle 2 | Het laagste cijfer wint |
-| Het dalpunt is de schuld van de gebruiker | "Ze moet beter lezen" | De oorzaak staat in wat ze denkt, en dat is de uitkomst van het ontwerp |
-| Een ontwerpidee is "mooier maken" | Antwoord A bij controle 3, exit-ticket | Vraag: "Welke oorzaak lost dit op, en wat zie je in de test?" |
-| Eén gevoelslijn geldt voor iedereen | "Iedereen voelt dit zo" | Slide 4: de lijnen verschillen, ze zakken op dezelfde plek; de reis hoort bij deze persona |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Reis | reis | Het scenario in stappen, met per stap wat de persona doet, denkt en voelt | De reis van Noor in vijf stappen | Een lijst met functies van de app |
+| Dalpunt | dalpunt | De stap met het laagste gevoel | Stap 4 bij gevoel 4, 3, 5, 2, 4 | De laatste stap of de moeilijkste stap |
+| Meetteken | meetteken | Wat je in een test kunt zien of tellen | Het aantal tikken tot de bevestiging | "Ze vindt het fijner" |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een reis is een lijst functies van de app | Mijlpaal 1: stappen als "inloggen", "betalen" | Slide 3 begint bij het verhaal van Noor, niet bij schermen | Een stap is iets wat de persona doet, in het scenario; vraag "wat wil Noor op dat moment?" | Hypothese |
+| Doet, denkt en voelt zijn hetzelfde | Antwoord A of C bij controle 1 | Eerst voorspellen op slide 7: "wat doet Noor?" | De camera-test van slide 7 | Hypothese |
+| Het dalpunt is de laatste of de moeilijkste stap | Antwoord A of D bij controle 2 | Slide 9 klik 1: eerst cijfers geven, dan de lijn | Het laagste cijfer wint | Hypothese |
+| Het dalpunt is de schuld van de gebruiker | "Ze moet beter lezen" bij opdracht 4a | Slide 9 klik 3: de oorzaak staat in de rij Denkt | De oorzaak staat in wat ze denkt, en dat is de uitkomst van het ontwerp | Hypothese |
+| Een ontwerpidee is "mooier maken" | Antwoord A bij controle 3, exit-ticket vraag 3 | Slide 11: eerst de oorzaak, dan het idee | Vraag: "Welke oorzaak lost dit op, en wat zie je in de test?" | Hypothese |
+| Eén gevoelslijn geldt voor iedereen | "Iedereen voelt dit zo" bij het vergelijken met de buur | Slide 3: eerst alleen tekenen, dan vergelijken | Slide 4: de lijnen verschillen, ze zakken op dezelfde plek; de reis hoort bij deze persona | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- UX2.2` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, met de strook voor opdracht 0 en de reservekaart met Yara, en de [antwoorden](antwoorden.md).
-- De persona en het scenario van elk tweetal uit UX2.1, wisbordjes en stiften, briefjes voor het exit-ticket. Geen computers.
+- [Werkblad](werkblad.md), één per leerling, met de strook voor opdracht 0 (dient doel 2: de klas ontdekt het dalpunt zelf) en de reservekaart met Yara (dient doel 1 voor een tweetal zonder scenario), en de [antwoorden](antwoorden.md).
+- De persona en het scenario van elk tweetal uit UX2.1, wisbordjes en stiften (de controlemomenten, doel 1 tot en met 3), briefjes voor het exit-ticket. Geen computers.
 - Eigen onderdelen: `Reis.vue` (de reis van Noor in vier fasen: lijnen, rijen, dalpunt, idee; hangt alleen aan het kliknummer) en `Planning.vue` (de route UX2.2 tot en met UX2.5; een kopie van `addon/components/Route.vue` met andere teksten, ook in de map van de andere drie lessen). Beide kunnen naar `addon/components/` als thema UX ze breder gebruikt.
 - Fietsklaar en de webwinkel van Daan zijn verzonnen; er staan geen echte merken in. De verzonnen gevoelslijnen van vier leerlingen op slide 4 zijn geen onderzoek.
 - De reis als ontwerpmiddel (in het vak "customer journey map" of "user journey") is gangbaar in ontwerpopleidingen. nakijken: de naam van de schaal 1 tot 5 en de rijen doet, denkt, voelt zijn mijn eigen vereenvoudiging, geen vaste norm.

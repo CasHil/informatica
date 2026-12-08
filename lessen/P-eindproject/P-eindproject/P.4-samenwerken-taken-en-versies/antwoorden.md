@@ -4,9 +4,9 @@ De uitvoer is gemaakt met Python 3.13 en git 2.43 in een proefmap. De id's in de
 
 ## Deel A: de oefenmap
 
-**Stap 2.** Verwacht 10 (3 + 5 + 2). Het klopt.
+**Stap 2.** (T1) Verwacht 10 (3 + 5 + 2). Het klopt.
 
-**Stap 3.** Uitvoer:
+**Stap 3.** (T1) Uitvoer:
 
 ```
 10
@@ -15,7 +15,7 @@ De uitvoer is gemaakt met Python 3.13 en git 2.43 in een proefmap. De id's in de
 
 Een goede boodschap zegt wat er nu werkt, bijvoorbeeld `Gemiddelde toegevoegd` of `Gemiddelde van een lijst punten werkt`. Niet goed: `update`, `nieuw`, `def2`.
 
-**Stap 4.** Uitvoer na de verandering:
+**Stap 4.** (T1) Uitvoer na de verandering:
 
 ```
 13
@@ -26,16 +26,16 @@ Het had 10 (en 3.3333333333333335) moeten zijn. Elk van de drie cijfers krijgt �
 
 **Stap 5.**
 
-a. Regel 4: `som = som + p` werd `som = som + p + 1`. In een geschiedenis met knoppen staat de oude regel rood (min) en de nieuwe groen (plus). In de terminal geeft `git show HEAD` of `git diff HEAD~1 HEAD` dit:
+a. (T1) Regel 4: `som = som + p` werd `som = som + p + 1`. In een geschiedenis met knoppen staat de oude regel rood (min) en de nieuwe groen (plus). In de terminal geeft `git show HEAD` of `git diff HEAD~1 HEAD` dit:
 
 ```
 -        som = som + p
 +        som = som + p + 1
 ```
 
-b. Na het terugdraaien geeft het programma weer `10` en `3.3333333333333335`.
+b. (T1) Na het terugdraaien geeft het programma weer `10` en `3.3333333333333335`.
 
-**Stap 6.** De geschiedenis, nieuwste bovenaan. Zo ziet `git log --oneline` er uit:
+**Stap 6.** (T1) De geschiedenis, nieuwste bovenaan. Zo ziet `git log --oneline` er uit:
 
 ```
 fb44e3b Revert "Bonuspunt per cijfer"
@@ -53,13 +53,13 @@ fb44e3b Revert "Bonuspunt per cijfer"
 
 **Vragen.**
 
-c. Vier.
+c. (R) Vier.
 
-d. Ja. Terugdraaien maakt een nieuwe versie die de wijziging ongedaan maakt; de oude versie blijft in de lijst staan.
+d. (R) Ja. Terugdraaien maakt een nieuwe versie die de wijziging ongedaan maakt; de oude versie blijft in de lijst staan.
 
-e. Een oude map terugzetten vervangt alles, ook wat daarna goed was, en je weet niet meer wat er verloren is. Een nieuwe commit maakt precies één wijziging ongedaan en laat zien dat je dat deed. Elk antwoord dat twee van deze drie dingen noemt (alleen die wijziging, de rest blijft, je ziet het in de geschiedenis) is goed.
+e. (I) Een oude map terugzetten vervangt alles, ook wat daarna goed was, en je weet niet meer wat er verloren is. Een nieuwe commit maakt precies één wijziging ongedaan en laat zien dat je dat deed. Elk antwoord dat twee van deze drie dingen noemt (alleen die wijziging, de rest blijft, je ziet het in de geschiedenis) is goed.
 
-### A7 (vwo)
+### A7 (vwo) (T2)
 
 `git show <id van de eerste commit>:punten.py` toont het bestand van toen: 7 regels (de `def totaal`, de lus, `return som`, een lege regel en de `print`). Wie knoppen gebruikt, klikt in de geschiedenis de eerste commit aan en kijkt naar het bestand. Een leerling die ook ziet dat het bestand in zijn werkmap niet is veranderd, heeft het idee: kijken is niet hetzelfde als terugzetten.
 
@@ -74,7 +74,7 @@ Per leerling, met een groepsgenoot als eerste controleur en mij als steekproef:
 
 Niet aftekenen als er maar drie versies staan (de terugdraaiing ontbreekt); de leerling doet stap 5 af. Een zwakke boodschap bespreek ik; opnieuw beginnen hoeft niet.
 
-## Deel B: rollen en afspraken
+## Deel B: rollen en afspraken (T2)
 
 Goede voorbeelden van afspraken (een afspraak is goed als je kunt zien of hij is gehouden):
 
@@ -88,7 +88,7 @@ Niet goed: "we helpen elkaar" (geen controle mogelijk), "we doen ons best", "ied
 
 Een groep die al een afspraak heeft die niet past bij een groep van drie of vier (bijvoorbeeld "de planner beslist"): vraag "Wat als de planner er een les niet is?" Gedeelde afspraken die ook zonder die persoon werken, zijn beter.
 
-## Deel C: het takenbord, een ingevuld voorbeeld
+## Deel C: het takenbord, een ingevuld voorbeeld (T2)
 
 De aanwezigheidslijst voor Noor, ronde 1 en 2. Bij een groep van vier:
 
@@ -112,7 +112,7 @@ Wat ik zoek bij het aftekenen:
 
 **Vraag bij afteken-punt 2:** "Waar zie ik dat de taak van Lotte klaar is?" Een goed antwoord: de kaart staat in Klaar en het klaar-als (8 van 10 geeft 80) is te controleren. Een zwak antwoord: "Ze zegt het".
 
-## Deel D: planning, een voorbeeld
+## Deel D: planning, een voorbeeld (T2)
 
 | Les | Ronde | Wat er klaar moet zijn | Eisen |
 | --- | --- | --- | --- |
@@ -130,17 +130,17 @@ Deel D begint in de les (5 minuten) en wordt thuis afgemaakt. Nakijken bij de pl
 
 Voor het voorbeeldbord: `toon_percentages()` hangt af van `percentage(speler)` en van de proefspelers, de test hangt af van `percentage(speler)`.
 
-a. `percentage(speler)` (twee pijlen naar zich toe, van de test en van het scherm).
+a. (T1) `percentage(speler)` (twee pijlen naar zich toe, van de test en van het scherm).
 
-b. Sam en Daan kunnen hun taak niet afmaken, of alleen met een voorlopige versie. Ronde 1 loopt uit.
+b. (I) Sam en Daan kunnen hun taak niet afmaken, of alleen met een voorlopige versie. Ronde 1 loopt uit.
 
-c. Een voorlopige versie van `percentage` (die altijd 0 teruggeeft, zoals in D1.19) laat Sam en Daan eerder beginnen. Of: Lotte begint met de functie waar anderen op wachten. Beide zijn goed.
+c. (I) Een voorlopige versie van `percentage` (die altijd 0 teruggeeft, zoals in D1.19) laat Sam en Daan eerder beginnen. Of: Lotte begint met de functie waar anderen op wachten. Beide zijn goed.
 
 ## Exit-ticket
 
-1. Een boodschap die zegt wat er nu werkt, bijvoorbeeld "Percentage per speler geeft 80 bij 8 van 10". Fout: `update`, `fix`, `klaar`, `def2`.
-2. Terugdraaien. Ja, commit 7 blijft in de geschiedenis staan, en er komt een nieuwe commit bij die de wijziging ongedaan maakt. Een leerling die "weggooien" of "overtypen" zegt, heeft de geschiedenis niet als hulpmiddel gezien.
-3. Een taakkaart met een taak, één eigenaar met naam, een klaar-als dat een ander kan controleren, en een ronde.
+1. (T1) Doel 1. Een boodschap die zegt wat er nu werkt, bijvoorbeeld "Percentage per speler geeft 80 bij 8 van 10". Veelgemaakte foute antwoorden: `update`, `fix`, `klaar`, `def2`.
+2. (T1) Doel 2. Terugdraaien. Ja, commit 7 blijft in de geschiedenis staan, en er komt een nieuwe commit bij die de wijziging ongedaan maakt. Een leerling die "weggooien" of "overtypen" zegt, heeft de geschiedenis niet als hulpmiddel gezien.
+3. (T2) Doel 3. Een taakkaart met een taak, één eigenaar met naam, een klaar-als dat een ander kan controleren, en een ronde.
 
 Veel gemaakte fouten bij vraag 3: "iedereen" als eigenaar; "het werkt" als klaar-als; een eis die twee lessen werk is.
 

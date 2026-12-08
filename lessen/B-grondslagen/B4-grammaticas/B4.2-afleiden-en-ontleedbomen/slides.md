@@ -29,6 +29,8 @@ clicks: 1
 VOORKENNIS (0:00 tot 0:03). Ophalen uit B4.1: terminal en nonterminal. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: C. Wie A of B kiest, ziet hoofdletters als "belangrijk" en niet als "nog te vervangen". Wie D kiest, telt alles rechts van de pijl.
 Daarna mondeling: "Wat doe je met zo'n regel als je een woord maakt?" Je vervangt het meest linkse SOM door TERM + SOM. Dat heb ik zo nodig.
+Tweede ophaalvraag, mondeling, uit B2.3 (een eerdere unit): "Wat is een blad van een boom?" Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Goed: een knoop zonder kinderen. Een tweede leerling zegt het in eigen woorden na. Ik heb dit straks nodig bij slide 5, waar de bladeren het woord vormen.
+Is bij de vorige les op het exit-ticket vraag 1 minder dan 80% goed gegaan, dan bouw ik eerst samen één woord van de Somtaal op het bord (bijvoorbeeld 4+5) en stel ik daarna de ophaalvraag.
 -->
 
 ---
@@ -100,6 +102,7 @@ ONTDEKKEN, de naam (0:09 tot 0:11). Dit is de boom die de Rekentaal bij 2+3*4 ma
 "Dit heet een ontleedboom. Kijk onderaan, van links naar rechts: 2 + 3 * 4. Dat is het woord. Hoe dieper in de boom, hoe eerder het wordt uitgerekend."
 Vergelijk met de tekeningen van de leerlingen: waar zit het verband?
 Hoe de boom ontstaat, zien ze zo meteen bij de afleiding.
+Verbinding: de boom is een tweede weergave van het woord dat ze net zelf tekenden.
 -->
 
 ---
@@ -110,15 +113,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een woord afleiden, regel voor regel
-- De ontleedboom van een afleiding tekenen en lezen
-- Beslissen of een woord een ontleedboom heeft
+- Afleiden: een woord, elke stap opgeschreven
+- Tekenen: boom, en aanwijzen wat eerst rekent
+- Uitleggen: waarom een woord geen boom heeft
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). Ze hebben de boom net gezien; nu zeg ik wat ze zelf gaan kunnen.
 Waarom dit ertoe doet: elke compiler en elke rekenmachine maakt zo'n boom van wat jij typt. Past je tekst niet, dan krijg je een SyntaxError. Zo weet een computer ook dat 3 * 4 eerst moet.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Doel 1 controleer ik met controle 1, doel 2 met controle 2 en opdracht 1, doel 3 met controle 3. Alles komt terug op het exit-ticket.
 -->
 
@@ -214,6 +218,8 @@ clicks: 8
 UITLEG stap 2 (0:20 tot 0:25). Eén nieuw idee: elke regeltoepassing hangt kinderen onder één knoop. Klik per stap; de gele knoop is de plek die net is vervangen.
 Zeg per klik kort: "Welke knoop gaat open? Wat hangt eronder?" Klik 1: SOM krijgt drie kinderen: TERM, plus, SOM. Klik 3: de 2 is een blad: daar valt niets meer te vervangen. Klik 5: TERM krijgt drie kinderen, het sterretje is een blad.
 Na klik 8: "Lees de bladeren van links naar rechts: 2 + 3 * 4. Dat is het woord."
+Voor elke klik voorspelt de klas welke knoop opengaat. Ze letten op wat er onder de gele knoop komt te hangen, en een leerling verklaart waarom de boom na klik 8 het woord geeft.
+Verbinding: dezelfde acht stappen als op slide 8, nu als boom (van afleiding naar boom).
 Dan de vraag: "Welk stuk hangt het diepst?" 3 * 4. "En wat rekent dus eerst?" Dat stuk. De structuur zit in de boom, niet in de tekens.
 Termen uit B2.3: wortel (bovenaan, startsymbool), knoop, kind, kant (tak), blad (een terminal). Nieuw ten opzichte van B2.3: een knoop heeft hier drie kinderen, en hun volgorde is de volgorde van het woord.
 -->
@@ -279,6 +285,7 @@ Expression(
 UITLEG echte taal (0:29 tot 0:31). Geen nieuw begrip. Voer de code live uit. De boom van Python is wat soberder (Constant en Add in plaats van SOM, TERM en CIJFER), maar de vorm is dezelfde: het stuk met maal hangt dieper dan het stuk met plus.
 Lees voor: "BinOp: twee getallen en een teken. Rechts hangt weer een BinOp: 3 maal 4. Links staat de 2."
 Typ ik 2+*3, dan krijg ik een SyntaxError: Python kan geen boom maken.
+De klas voorspelt eerst of de boom op die van slide 10 lijkt en let op welk stuk dieper hangt. Een leerling verklaart waarom 3 maal 4 rechts hangt.
 Ik leg niet uit wat ast is. Het gaat om de vorm. Voor wie het wil proberen: werkblad opdracht 8.
 -->
 
@@ -324,16 +331,23 @@ Minder dan 80% goed: nog één woord samen, bijvoorbeeld 6+2*3 (werkblad opdrach
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 3, 4 en 5
-- Vwo: opdracht 3, 4 en 6
-- Opdracht 1 lastig? Begin met opdracht 2
-- Klaar? Opdracht 7 of 8
+- Havo: opdracht 3, 4, 5
+- Vwo: opdracht 3, 4, 6
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Lastig? Begin met 2. Klaar? 7 of 8.
+
+</div>
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Pas starten als controle 4 goed ging; anders eerst opdracht 2 klassikaal.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 7 en 8 zijn huiswerk of extra (8 heeft een computer nodig).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7 of 8).
+Wie bij controle 4 fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 7 en 8 zijn huiswerk of extra (8 heeft een computer nodig).
 -->
 
 ---
@@ -346,7 +360,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 7 e
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Antwoorden staan in het lesplan.
-Vraag 1: doel 1. Vraag 2: doel 2. Vraag 3: doel 3.
+Vraag 1: doel 1 (afleiden). Vraag 2: doel 2 (tekenen). Vraag 3: doel 3 (uitleggen).
 -->
 
 ---

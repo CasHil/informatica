@@ -29,6 +29,9 @@ Ik verwacht: print, input, int, len, range. Ik schrijf ze op het bord.
 Wie een eigen functie noemt (gemiddelde, bereken_totaal), vraag ik: "Wie heeft die geschreven?" Wie if of for noemt: dat zijn woorden van de taal, geen functies. Een functie herken je aan de haakjes.
 Vervolgvraag: "Weet iemand hoe print vanbinnen werkt?" Nee, en dat hoeft niet: je kent de naam, wat erin gaat en wat eruit komt. De functiekaart van D1.19.
 Brug: "In D1.9 gebruikte je er nog een. Wie weet hem nog?" random.randint. "Die stond er niet zomaar: er moest een regel boven."
+Ophaalvraag uit een eerdere unit (S.2), mondeling: "De robot kende maar drie opdrachten. Wat deed je als je 'twee keer vooruit' wilde?" De regel twee keer opschrijven. "Een computer kent alleen wat hem verteld is. Dat geldt vandaag ook voor Python."
+Traceervraag uit D1.13, mondeling, met op het bord x = len(["a", "b", "c"]) en print(x + 1): "Wat staat er op het scherm?" Vier. Wie 3 zegt, vergeet de + 1. Wie een foutmelding zegt, weet nog niet dat len een getal teruggeeft: dat heb ik straks nodig bij "eruit" op de kaart.
+Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 -->
 
 ---
@@ -86,14 +89,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een bibliotheek importeren en gebruiken
-- Documentatie lezen: wat gaat erin en eruit
-- Zien of een functie iets teruggeeft
+- Importeren: schrijf `import` en de aanroep
+- Aflezen: zeg wat erin en eruit gaat
+- Bepalen: geeft de functie iets terug?
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). De doelen komen bewust na de drie wensen: de leerlingen hebben dan al drie functies uit een bibliotheek gebruikt.
+Per doel zie je het werkwoord en hoe je het laat zien: dat zijn de criteria, en ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: volgende les begint je eigen programma. Wil je een dobbelsteen, een willekeurige vraag of een wortel, dan hoef je die niet zelf te bouwen. Programmeurs zoeken eerst of iets al bestaat.
 -->
 
@@ -107,8 +111,9 @@ clicks: 5
 
 <!--
 UITLEG stap 1 en VOORDOEN, hardop denken (0:12 tot 0:17). Eén nieuw idee: Python kent een bibliotheek pas na import, en je pakt een functie eruit met bibliotheek, punt, functie.
-Stand 0: "Python kent print en input altijd. Ik wil een dobbelsteen gooien. Kent hij random ook?" Laat de klas voorspellen.
-Klik 1: NameError. In Python 3.12 en nieuwer staat er een hint achter: Did you forget to import 'random'? Lees foutmeldingen altijd tot het eind.
+Ik loop de code regel voor regel na en zeg de waarden hardop. Haakt een leerling af, dan klik ik terug en vraag ik: "Wat ligt er nu op tafel?"
+Stand 0: "Python kent print en input altijd. Ik wil een dobbelsteen gooien. Kent hij random ook?" De klas voorspelt, en let op wat Python al kent en wat nog in de kast staat.
+Klik 1: NameError. Een leerling verklaart waarom regel 3 faalt. In Python 3.12 en nieuwer staat er een hint achter: Did you forget to import 'random'? Lees foutmeldingen altijd tot het eind.
 Klik 2: "import random betekent: pak de bibliotheek random uit de kast. Die regel staat helemaal bovenaan, nog boven de constanten." Dat is de regel die ik vorige les beloofde.
 Klik 3: "Ik lees van links naar rechts. random: ga naar de bibliotheek. De punt: daarin. randint: deze functie." De punt kennen ze van scores.append(12) uit D1.13: eerst waar je moet zijn, dan wat je daar wilt.
 Klik 4: "De functie geeft een getal terug, net als een eigen functie met return. Ik vang het op in worp."
@@ -215,6 +220,7 @@ Eerst de kaart op het werkblad: bij shuffle staat onder "eruit": niets. De echte
 Klik 1 en 2: de import en de lijst.
 Voor klik 3: "Er staat geen = op regel 4. Wat gebeurt er met het vakje namen?" Klik: het vakje verandert toch. shuffle schudt de lijst die je hem geeft.
 Klik 4: de nieuwe volgorde. Bij een volgende uitvoering een andere.
+Voor klik 3 voorspelt de klas wat er met het vakje namen gebeurt. Ze let op de lijst in het vakje na regel 4, en een leerling verklaart na de klik waarom het vakje toch veranderde. Ik noem de waarden in het vakje hardop.
 Link met D1.13: "Waar zag je eerder een regel zonder = die toch een lijst verandert?" Bij append. shuffle doet hetzelfde: de lijst zelf verandert, er komt niets terug.
 Vergelijk met choice: die geeft een naam terug en laat de lijst met rust. Die uitkomst moet je dus opvangen.
 -->
@@ -271,14 +277,17 @@ Minder dan 80% goed: 1c samen op het bord, en opdracht 2a doe ik voor op het gro
 
 # Nu jij: laat het toeval meedoen
 
-- Havo: opdracht 2 en 3
-- Vwo: opdracht 2 en 5
+- Havo 2, 3. Vwo 2, 5
+- Alleen; eerste twee minuten geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
 - Klaar? Opdracht 6
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:46). Alleen starten als controle 4 goed ging.
+ZELFSTANDIG WERKEN (0:34 tot 0:46). Ik begin pas als controle 4 goed ging.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 2a. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Opdracht 2 is op de computer: een loting bouwen met choice, randint en shuffle. Opdracht 3 (havo): vier kapotte programma's repareren, eerst de foutmelding lezen. Opdracht 5 (vwo): datetime, een tweede manier van importeren en een valkuil.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Ik kijk bij iedereen naar de naam van het bestand: wie zijn bestand random.py noemt, krijgt een rare fout.
 Opdracht 4 is huiswerk voor iedereen.
@@ -298,6 +307,7 @@ De documentatie zegt: `math.floor(x)` geeft x naar beneden afgerond.
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Vraag 1 hoort bij doel 1 (import random en getal = random.randint(1, 10)), vraag 2 bij doel 2 (7), vraag 3 bij doel 3 (None: shuffle geeft niets terug).
+Na de les noteer ik per antwoord het percentage. Is vraag 3 onder de 80% goed, dan laat ik aan het begin van de volgende les kaarten = random.shuffle(kaarten) zien en vraag ik wat er in kaarten zit.
 Na de les sorteer ik op vraag 1. Wie de import vergeet of de naam van de bibliotheek weglaat, krijgt het briefje terug met de foutmelding erbij geschreven die Python zou geven.
 -->
 

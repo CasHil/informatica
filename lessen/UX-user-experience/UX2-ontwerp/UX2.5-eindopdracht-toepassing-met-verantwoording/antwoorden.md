@@ -138,9 +138,11 @@ Bij niveau 1 vraag ik door: "Wat staat er in je werkblad bij verwachting?" en ge
 
 De goede letters zijn A, D, C en B: ze volgen elkaar niet op dezelfde letter.
 
+**Opdrachten op het werkblad.** Verantwoording 1 en 2 (T2), verantwoording 3 (T2), verantwoording 4 voor vwo (I), de collegiale check (T2), de terugblik (I). Het logboek krijgt geen label.
+
 **Exit-ticket.** Gegeven bij vraag 1: persona Noor, scherm gegevens, verwachting 3 tikken.
 
-1. **Een goede verantwoording.** "Ik maak Andere tijd kiezen een tekstlinkje, geen knop. Noor haast zich op het scherm gegevens en wil alleen bevestigen. Het effect is op doen: minder per ongeluk tikken; ik verwacht 3 tikken. De test gaf 4 tikken: het linkje is weg, maar de tik op de titel is gebleven." Vier delen: keuze, voor wie en waar, effect met getal, bewijs. Drie zinnen volstaan, als de vier delen erin zitten.
-2. **Een probleem is weg en een ander bleef.** De verwachting klopte niet: dat zegt iets over het ontwerp (er was meer dan één probleem). Niet goed: "de tester deed het fout."
-3. **Voorbeelden:** hoe vaak het voorkomt, of andere gebruikers het ook zo doen, of een percentage. Volgende test: meer testers (bijvoorbeeld vijf), een nieuwe tester die de app niet kent, of een meting (aantal tikken, afhaken).
-4. Vrije reflectie; ik noteer wat leerlingen noemen voor mijn eigen lesplan.
+1. (T2) Doel 1. **Een goede verantwoording.** "Ik maak Andere tijd kiezen een tekstlinkje, geen knop. Noor haast zich op het scherm gegevens en wil alleen bevestigen. Het effect is op doen: minder per ongeluk tikken; ik verwacht 3 tikken. De test gaf 4 tikken: het linkje is weg, maar de tik op de titel is gebleven." Vier delen: keuze, voor wie en waar, effect met getal, bewijs. Drie zinnen volstaan, als de vier delen erin zitten. Veelgemaakt: "Het is beter voor gebruikers" zonder persona, getal of uitslag; of de uitslag zonder te zeggen wat die betekent.
+2. (I) Doel 2. **Een probleem is weg en een ander bleef.** De verwachting klopte niet: dat zegt iets over het ontwerp (er was meer dan één probleem). Niet goed: "de tester deed het fout" (de schuld buiten het ontwerp) of "niets, het klopte bijna".
+3. (I) Doel 3. **Voorbeelden:** hoe vaak het voorkomt, of andere gebruikers het ook zo doen, of een percentage. Volgende test: meer testers (bijvoorbeeld vijf), een nieuwe tester die de app niet kent, of een meting (aantal tikken, afhaken). Veelgemaakt: een percentage geven ("100 procent kon het"), of alleen schrijven dat één tester weinig is zonder te zeggen wat er ontbreekt.
+4. Geen label. Vrije reflectie; ik noteer wat leerlingen noemen voor mijn eigen lesplan.

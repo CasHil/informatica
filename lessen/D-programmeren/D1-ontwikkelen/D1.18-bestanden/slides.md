@@ -38,6 +38,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.13 en D1.14: append zet een element a
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is A. Wie B kiest, denkt dat append de lijst niet verandert. Wie C kiest, denkt dat append de lijst vervangt. Wie D kiest, twijfelt aan de for over een lijst.
 Vervolgvraag, mondeling: "Waar staan Sam, Noor en Daan terwijl het programma loopt?" In het geheugen, in het vakje namen. Die vraag heb ik zo nodig.
+Tweede vraag, mondeling, uit S.2: "Waarom moest het stappenplan voor de robot zo precies zijn?" Een computer doet wat er staat, niet wat je bedoelt. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Dat heb ik straks nodig bij het regeleinde.
 Deze twee bouwstenen komen vandaag terug: een lus die regel voor regel leest, en append om de regels te bewaren.
 -->
 
@@ -71,9 +72,9 @@ const stappen = [
 ONTDEKKEN (0:03 tot 0:07). Een gastenboek van vier regels. Niets nieuws in de code: lijst, input, append, print.
 Klik 1 tot en met 4: de eerste keer. Ik typ Sam.
 Na klik 4, voor ik verder klik: iedereen schrijft op het wisbordje wat er op het scherm komt als ik het programma opnieuw start en Noor typ. Ik turf: wie heeft Sam en Noor, wie alleen Noor?
-Klik 5: het programma stopt. Alle vakjes zijn weg. Laat dit even staan.
+De klas let op wat er na de herstart in de lijst zit. Klik 5: het programma stopt. Alle vakjes zijn weg. Laat dit even staan.
 Klik 6 tot en met 9: de tweede keer. Alleen Noor.
-Vraag: "Waarom is Sam weg?" Het geheugen wordt leeg als het programma stopt, en regel 1 begint weer met een lege lijst. Ik leg de link met D1.12: het kader van een functie verdwijnt als de functie klaar is. De vakjes van het hoofdprogramma verdwijnen als het programma klaar is.
+Vraag: "Waarom is Sam weg?" Een leerling verklaart het in eigen woorden. Het geheugen wordt leeg als het programma stopt, en regel 1 begint weer met een lege lijst. Ik leg de link met D1.12: het kader van een functie verdwijnt als de functie klaar is. De vakjes van het hoofdprogramma verdwijnen als het programma klaar is.
 -->
 
 ---
@@ -119,9 +120,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen waarom een bestand blijft bestaan
-- Een tekstbestand regel voor regel lezen
-- Tekst naar een bestand schrijven
+- Uitleggen: waarom een bestand blijft
+- Lezen: opschrijven wat er in de lijst zit
+- Schrijven: opschrijven wat er in het bestand staat
 
 </Stagger>
 
@@ -159,7 +160,7 @@ const stappen = [
 UITLEG stap 1 en VOORDOEN, hardop denken (0:11 tot 0:15). Eén nieuw idee: met with open(...) as bestand doe je een bestand open, en met een for-lus krijg je de regels één voor één.
 Onder de code staat het bestand op de schijf: drie regels. Iemand heeft het met een teksteditor gemaakt.
 Voor klik 1: ik lees regel 1 hardop voor als een zin: "Met het bestand gasten.txt open, onder de naam bestand." encoding="utf-8" zet ik er altijd bij: dan gaan letters als é en ë op elke computer goed.
-Voor klik 2: iedereen schrijft op het wisbordje wat er op het scherm komt. Dit is een voorspelling, geen controle.
+Voor klik 2: iedereen schrijft op het wisbordje wat er op het scherm komt. Dit is een voorspelling, geen controle. De klas let op wat er tussen de regels op het scherm staat.
 Klik 2 tot en met 7: per ronde één regel van het bestand. De klas zegt de regel voor ik klik.
 Na klik 3 vraag ik: "Wat is er anders dan je voorspelde?" De lege regels. Ik leg het nog niet uit: "Onthoud die lege regels. Daar is de volgende slide voor."
 Klik 8: with is een blok, net als if en for. Na het blok is het bestand dicht. Je hoeft het niet zelf te sluiten.
@@ -196,7 +197,7 @@ const stappen = [
 
 <!--
 UITLEG stap 2 en VOORDOEN, hardop denken (0:15 tot 0:19). Eén nieuw idee: aan het eind van elke regel in een bestand staat een regeleinde. In Python schrijf je dat als \n. Met strip() haal je het eraf.
-Eerst de vraag van net: "Waar kwamen de lege regels vandaan?" Laat ze gokken.
+Eerst de vraag van net: "Waar kwamen de lege regels vandaan?" Laat ze gokken. Na klik 2 verklaart een leerling het in eigen woorden.
 Klik 1: het bestand met de regeleinden zichtbaar. In een teksteditor zie je ze niet: je ziet alleen dat de tekst op een nieuwe regel verdergaat.
 Klik 2: het geheugen erbij. In regel zit "Sam\n". Het zijn vier tekens: S, a, m en het regeleinde. De schuine streep en de n samen zijn één teken. Net als de spatie in D1.15: je ziet hem niet, maar hij telt mee.
 Dan de verklaring: print zet zelf ook een Enter achter wat hij print. Eén uit het bestand en één van print: samen een lege regel.
@@ -292,7 +293,7 @@ const stappen = [
 <!--
 UITLEG stap 4 (0:25 tot 0:28). Eén nieuw idee: de modus "w" maakt het bestand eerst leeg, de modus "a" schrijft achter wat er al staat.
 Het bestand heeft al twee regels. Het programma schrijft Daan erbij met "w".
-Voor klik 1: iedereen schrijft op het wisbordje wat er na afloop in het bestand staat. Dit is een voorspelling, geen controle. De meesten verwachten drie namen.
+Voor klik 1: iedereen schrijft op het wisbordje wat er na afloop in het bestand staat. Dit is een voorspelling, geen controle. De klas let op welke namen er na afloop in het bestand staan. De meesten verwachten drie namen. Na klik 2 verklaart een leerling waarom Sam en Noor weg zijn.
 Klik 1 en 2: het bestand is leeg zodra het opengaat. Alleen Daan blijft over.
 Klik 3: terug naar het begin, nu met "a". Klik 4 en 5: Daan komt erachter.
 Wanneer welke? "w" als je programma de hele lijst in het geheugen heeft en alles opnieuw opschrijft. "a" als je er alleen iets bij wilt zetten.
@@ -360,11 +361,18 @@ Minder dan 80% goed: 1c samen op het bord, met de lijst als rij vakjes, daarna p
 
 ---
 
-# Nu jij: werk verder op het werkblad
+# Nu jij: werk alleen verder op het werkblad
 
 - Havo: opdracht 2, dan 3a
 - Vwo: opdracht 3a, dan 5a en 5b
-- Klaar? Opdracht 7
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 7. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="10" />
 
@@ -373,6 +381,8 @@ ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 2 en 3 goed ging
 Alles is op de computer. Eerst zeggen: "Bewaar je programma in je eigen map voor je het start. Het tekstbestand komt in dezelfde map."
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden, en langs wie bij het exit-ticket van D1.17 de lus fout had.
 Veel gezien: het programma niet bewaard (het tekstbestand staat dan ergens anders), de dubbele punt achter de regel met with vergeten, het regeleinde vergeten, en schrijven naar een bestand dat is geopend om te lezen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Wie bij controle 2 of 3 fout had, werkt eerst met mij aan opdracht 2a of 3a. Ik vraag bij het rondlopen "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Huiswerk havo, ongeveer 25 minuten: 3a afmaken, 3b, 3c en 4. Huiswerk vwo, ongeveer 30 minuten: 4, 5c en 6.
 -->
 
@@ -395,7 +405,7 @@ with open("dieren.txt", encoding="utf-8") as bestand:
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1) Een lijst staat in het geheugen van het programma en dat wordt leeg als het programma stopt. Een bestand staat op de schijf en blijft. 2) ["kat", "hond"]: twee teksten zonder regeleinde, dankzij strip. 3) Alleen vis. "w" maakt het bestand eerst leeg.
-Ik sorteer de briefjes na de les op vraag 3. Wie drie dieren opschrijft, haalt "w" en "a" door elkaar.
+Na de les noteer ik per antwoord het percentage. Wie drie dieren opschrijft, haalt "w" en "a" door elkaar. Is minder dan 80% goed bij vraag 3, dan zet ik aan het begin van de volgende les, voordat die begint, de twee modi nog eens op het bord.
 -->
 
 ---

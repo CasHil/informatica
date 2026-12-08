@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Alle apps, scholen en personen op dit werkblad zijn verzonnen.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Zo zet je een onderzoek op
 
 Drie vragen:
@@ -25,7 +27,7 @@ Voorspelling: welke letter deelt vaker? A / B / gelijk
 
 Verschil: ........ procentpunten.
 
-Na het schudden: in ........ van de ........ keer was het verschil even groot of groter.
+Na de schudtest: in ........ van de ........ keer was het verschil even groot of groter.
 
 Wat zeg ik hierover? ........................................................
 
@@ -110,7 +112,7 @@ def kleinste_groep(leden, velden):
     return min(groepen.values())
 ```
 
-**a. Voorspel** zonder te runnen, en schrijf op wat de functie teruggeeft:
+**a. (traceren)** Voorspel zonder te runnen, en schrijf op wat de functie teruggeeft:
 
 | Aanroep | Mijn voorspelling | Uitkomst |
 | --- | --- | --- |
@@ -119,9 +121,9 @@ def kleinste_groep(leden, velden):
 | `kleinste_groep(leden, ["jaar"])` | | |
 | `kleinste_groep(leden, ["geslacht", "bijzonderheid"])` | | |
 
-**b.** Draai het programma en vul de uitkomst in. Klopte je voorspelling? Welke ene kolom geeft de grootste k? ........
+**b. (uitleggen)** Draai het programma en vul de uitkomst in. Klopte je voorspelling? Welke ene kolom geeft de grootste k? ........
 
-**c. (vwo)** Schrijf een functie `aantal_alleen(leden, velden)` die teruggeeft hoeveel groepen uit precies één lid bestaan. Test met `["jaar", "geslacht"]` en `["jaar", "postcode"]`. Wat valt op? ........................................................
+**c. (schrijven, vwo)** Schrijf een functie `aantal_alleen(leden, velden)` die teruggeeft hoeveel groepen uit precies één lid bestaan. Test met `["jaar", "geslacht"]` en `["jaar", "postcode"]`. Wat valt op? ........................................................
 
 ## Bijlage: de kaartjes (voor de docent: knippen, half A en half B)
 

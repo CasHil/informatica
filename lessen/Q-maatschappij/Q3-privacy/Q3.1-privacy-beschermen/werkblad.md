@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Alle clubs, apps en personen op dit werkblad zijn verzonnen.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Zo bekijk je een maatregel
 
 Drie vragen bij elke maatregel:

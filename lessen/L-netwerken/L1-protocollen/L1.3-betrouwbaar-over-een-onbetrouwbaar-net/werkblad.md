@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Alle woorden en getallen op dit blad zijn verzonnen.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Ontdekken: het kanaalspel (doe pas mee als de docent het zegt)
 
 Jullie zijn met zijn drieën: zender (Z), kanaal (K) en ontvanger (O). Het kanaal gebruikt de kanaalkaart: per strookje het volgende getal. Bij 1 of 2 raakt het strookje kwijt, anders geeft K het door.
@@ -121,8 +123,8 @@ def stuur_woord(kans, stukken):
     return totaal
 ```
 
-**a.** Wat geeft `stuur_stuk(0)` terug? Waarom? Wat geeft `stuur_woord(0, 6)` terug?
+**a. (traceren)** Wat geeft `stuur_stuk(0)` terug? Waarom? Wat geeft `stuur_woord(0, 6)` terug?
 
-**b.** Schrijf een functie `gemiddeld(kans, stukken, herhalingen)` die `stuur_woord` zo vaak aanroept als `herhalingen` aangeeft en het gemiddelde teruggeeft. Roep `gemiddeld(0.25, 6, 1000)` een paar keer aan. Welke waarde zit er ongeveer tussen?
+**b. (schrijven)** Schrijf een functie `gemiddeld(kans, stukken, herhalingen)` die `stuur_woord` zo vaak aanroept als `herhalingen` aangeeft en het gemiddelde teruggeeft. Roep `gemiddeld(0.25, 6, 1000)` een paar keer aan. Welke waarde zit er ongeveer tussen?
 
-**c. (vwo)** Per stuk is het verwachte aantal keer sturen gelijk aan 1 / (1 − kans)², dus 1 gedeeld door (1 min kans) in het kwadraat. Bereken dat voor kans 0,25 en voor zes stukken. Komt het in de buurt van wat je in b vond? Reken ook uit wat het is bij kans 0,5.
+**c. (vwo, uitleggen)** Per stuk is het verwachte aantal keer sturen gelijk aan 1 / (1 − kans)², dus 1 gedeeld door (1 min kans) in het kwadraat. Bereken dat voor kans 0,25 en voor zes stukken. Komt het in de buurt van wat je in b vond? Reken ook uit wat het is bij kans 0,5.

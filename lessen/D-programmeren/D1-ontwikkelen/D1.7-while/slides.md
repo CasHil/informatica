@@ -40,6 +40,7 @@ Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is A: het blok onder if wordt één keer uitgevoerd, daarna gaat de computer verder onder het blok.
 Wie B kiest, vergeet dat regel 4 het vakje verandert. Wie D kiest, slaat de print in het blok over.
 Wie C kiest, denkt dat if het blok herhaalt. "Onthoud dit antwoord. Vandaag leer je het woord dat dit wel doet."
+Ophaalvraag uit S.2, mondeling, beurt willekeurig: "In S.2 schreef je herhaal 4 keer voor het vierkant. Wat wist je daar vooraf over de herhaling?" Hoe vaak het blok moest draaien. Vandaag weet je dat niet vooraf.
 -->
 
 ---
@@ -111,9 +112,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een lus met de hand uitvoeren
-- Zelf een lus schrijven die telt
-- Een lus die nooit stopt herstellen
+- Uitvoeren: de lus met de hand volgen
+- Schrijven: een tellus met start, voorwaarde, stap
+- Verklaren: waarom een lus nooit stopt
 
 </Stagger>
 
@@ -155,7 +156,7 @@ const stappenA = [
 <!--
 UITLEG stap 1 en VOORDOEN, hardop denken (0:11 tot 0:17). Eén nieuw idee: na het blok springt de computer terug naar de vraag.
 Ik speel de computer. Eén klik per stap, de zinnen staan in het lesplan.
-Voor klik 5: "Het blok is uit. Naar welke regel ga ik nu?" Iedereen steekt het regelnummer op met de vingers. Veel leerlingen zeggen 5. Dan klikken: de gemarkeerde regel springt omhoog. Dat is de lus.
+Voor klik 5: "Het blok is uit. Naar welke regel ga ik nu?" De klas let op naar welke regel de markering springt. Een leerling verklaart waarom. Iedereen steekt het regelnummer op met de vingers. Veel leerlingen zeggen 5. Dan klikken: de gemarkeerde regel springt omhoog. Dat is de lus.
 Bij elke terugkeer dezelfde drie zinnen: "Ik ben terug bij de vraag. Wat zit er nu in het vakje? Is het nog waar?" Vanaf klik 8 zegt de klas mee.
 Klik 10: teller is 0, maar de lus stopt pas als de vraag opnieuw gesteld is.
 Klik 12: de vraag is één keer vaker gesteld dan het blok is uitgevoerd.
@@ -263,6 +264,7 @@ const stappenB = [
 UITLEG stap 3 (0:24 tot 0:28). Eén nieuw idee: verandert er niets aan de voorwaarde, dan stopt de lus nooit.
 Eerst voorspellen op het wisbordje: "Wat komt er op het scherm?" Ik verwacht "3 en Start!", "een foutmelding" en soms "allemaal drieën".
 Dan klikken. Bij klik 4: "Wat zit er nu in het vakje? Wie heeft er iets aan veranderd?" Niemand.
+De klas let op wat er in het vakje teller staat bij elke terugkeer naar de vraag. Een leerling verklaart waarom de lus nooit stopt.
 Na klik 7: "Hoe vaak moet ik nog klikken?" Dit heet een oneindige lus. Regel 4 wordt nooit bereikt.
 Dan echt laten zien in de editor: het scherm loopt vol. Stoppen met de stopknop van de editor (in Thonny de rode knop Stop) of met Ctrl + C in het venster met de uitvoer.
 "Je computer gaat er niet kapot van. Je stopt hem, en je zoekt welke regel de voorwaarde had moeten veranderen."
@@ -326,14 +328,17 @@ Minder dan 80% goed: opdracht 1 klassikaal afmaken en het zelfstandig werken ink
 
 # Nu jij: werk verder op het werkblad
 
-- Havo: opdracht 2, dan 3a, 3b, 3c
-- Vwo: opdracht 3, dan opdracht 5
+- Havo: 2, 3a-3c. Vwo: 3, 5
+- Alleen; eerste twee minuten geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
 - Klaar? Opdracht 7
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 4 en 5 goed gingen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Opdracht 2 is op papier. Opdracht 3 en 5 zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Veel gezien: de stap staat niet ingesprongen (oneindige lus), de dubbele punt ontbreekt.
 Wie in een oneindige lus zit: eerst zelf laten stoppen. Dan: "Welke regel moet het antwoord op de vraag veranderen? Wordt die regel uitgevoerd?"

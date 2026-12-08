@@ -2,11 +2,13 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht Ontdekken: voorspel (in tweetallen)
 
 Schrijf bij elk programma op wat er volgens jullie op het scherm komt. Niet uitproberen: het gaat om jullie voorspelling.
 
-**a.**
+**a.** (traceren)
 
 ```python
 def feest():
@@ -18,7 +20,7 @@ feest()
 print("Buiten:", leeftijd)
 ```
 
-**b.**
+**b.** (traceren)
 
 ```python
 def bereken():
@@ -28,7 +30,7 @@ bereken()
 print(totaal)
 ```
 
-**c.**
+**c.** (traceren)
 
 ```python
 def verhoog(x):
@@ -39,7 +41,7 @@ verhoog(score)
 print(score)
 ```
 
-**d.** Na de bespreking: wat hebben deze drie programma's gemeen? Schrijf de regel op in één zin.
+**d.** (uitleggen) Na de bespreking: wat hebben deze drie programma's gemeen? Schrijf de regel op in één zin.
 
 ## Dit heb je nodig
 
@@ -63,7 +65,7 @@ score = verhoog(score)      # de waarde 10 gaat erin, de waarde 11 komt terug
 
 Vul bij elk moment in welke vakjes er zijn en wat erin zit. Bestaat een kader niet (meer), zet er dan een streep door.
 
-**a.** Deze doen we samen.
+**a.** (traceren) Deze doen we samen.
 
 ```python
 1  def korting(prijs):
@@ -83,7 +85,7 @@ Vul bij elk moment in welke vakjes er zijn en wat erin zit. Bestaat een kader ni
 
 Uitvoer: ..........
 
-**b.** In tweetallen.
+**b.** (traceren) In tweetallen.
 
 ```python
 1  def wissel(a, b):
@@ -105,7 +107,7 @@ Uitvoer: ..........
 
 Uitvoer: ..........
 
-**c.** Alleen.
+**c.** (traceren) Alleen.
 
 ```python
 1  def verdubbel(getal):
@@ -124,7 +126,7 @@ Uitvoer: ..........
 
 Op papier. Schrijf bij elk programma op wat er op het scherm komt. Is het een foutmelding, schrijf dan op welke regel hem geeft en waarom.
 
-**a.**
+**a.** (traceren)
 
 ```python
 1  def reset():
@@ -135,7 +137,7 @@ Op papier. Schrijf bij elk programma op wat er op het scherm komt. Is het een fo
 6  print(score)
 ```
 
-**b.**
+**b.** (traceren)
 
 ```python
 1  def maak_groet():
@@ -145,7 +147,7 @@ Op papier. Schrijf bij elk programma op wat er op het scherm komt. Is het een fo
 5  print(groet)
 ```
 
-**c.**
+**c.** (traceren)
 
 ```python
 1  def plus(a):
@@ -157,7 +159,7 @@ Op papier. Schrijf bij elk programma op wat er op het scherm komt. Is het een fo
 7  print(a, b)
 ```
 
-**d.**
+**d.** (traceren)
 
 ```python
 1  def toon():
@@ -179,13 +181,13 @@ Op de computer.
 5  print("Je betaalt", totaal)
 ```
 
-**a.** Typ het programma over en start het. Welke foutmelding krijg je, en op welke regel?
+**a.** (traceren) Typ het programma over en start het. Welke foutmelding krijg je, en op welke regel?
 
-**b.** De functie heeft `totaal` toch uitgerekend. Leg uit waarom regel 5 er niet bij kan.
+**b.** (uitleggen) De functie heeft `totaal` toch uitgerekend. Leg uit waarom regel 5 er niet bij kan.
 
-**c.** Verbeter het programma zonder `print` in de functie te zetten. Je moet op twee plekken iets veranderen. Er moet `Je betaalt 12` komen te staan.
+**c.** (schrijven) Verbeter het programma zonder `print` in de functie te zetten. Je moet op twee plekken iets veranderen. Er moet `Je betaalt 12` komen te staan.
 
-**d.** Daan voegt alleen `return totaal` toe aan de functie. De foutmelding blijft. Wat is hij vergeten?
+**d.** (uitleggen) Daan voegt alleen `return totaal` toe aan de functie. De foutmelding blijft. Wat is hij vergeten?
 
 ## Opdracht 4: een functie die naar buiten kijkt (huiswerk; onderdeel d alleen vwo)
 
@@ -201,13 +203,13 @@ geef_bonus()
 print(punten)
 ```
 
-**a.** Wat komt er op het scherm? Welke vakjes van het hoofdprogramma leest de functie?
+**a.** (traceren) Wat komt er op het scherm? Welke vakjes van het hoofdprogramma leest de functie?
 
-**b.** Na de aanroep moet `punten` echt 10 zijn. Herschrijf het programma: de functie krijgt `punten` en `bonus` als parameters en geeft de nieuwe punten terug. De functie print zelf niets.
+**b.** (schrijven) Na de aanroep moet `punten` echt 10 zijn. Herschrijf het programma: de functie krijgt `punten` en `bonus` als parameters en geeft de nieuwe punten terug. De functie print zelf niets.
 
-**c.** Kijk naar de aanroep in jouw nieuwe programma. Wat kun je daaraan zien, wat je aan `geef_bonus()` niet kon zien?
+**c.** (uitleggen) Kijk naar de aanroep in jouw nieuwe programma. Wat kun je daaraan zien, wat je aan `geef_bonus()` niet kon zien?
 
-**d.** (vwo) Noor probeert het zo:
+**d.** (traceren, uitleggen en schrijven; vwo) Noor probeert het zo:
 
 ```python
 teller = 0
@@ -235,13 +237,13 @@ Op papier.
 7  print(som_kwadraten(3, 4))
 ```
 
-**a.** Wat komt er op het scherm?
+**a.** (traceren) Wat komt er op het scherm?
 
-**b.** Python is voor de tweede keer op regel 2. Teken de kaders die er op dat moment zijn, met de vakjes en hun waarden. Bij welke regels liggen de bladwijzers?
+**b.** (traceren) Python is voor de tweede keer op regel 2. Teken de kaders die er op dat moment zijn, met de vakjes en hun waarden. Bij welke regels liggen de bladwijzers?
 
-**c.** Er zijn op dat moment twee vakjes die `x` heten. Welke gebruikt regel 2? Hoe weet Python dat?
+**c.** (uitleggen) Er zijn op dat moment twee vakjes die `x` heten. Welke gebruikt regel 2? Hoe weet Python dat?
 
-**d.** Vooruitblik. Een functie mag ook zichzelf aanroepen:
+**d.** (traceren) Vooruitblik. Een functie mag ook zichzelf aanroepen:
 
 ```python
 def aftellen(n):
@@ -256,7 +258,7 @@ Wat komt er op het scherm? Hoeveel kaders van `aftellen` liggen er op de stapel 
 
 ## Opdracht 6: twee keer dezelfde naam (huiswerk)
 
-**a.** Dit programma geeft een foutmelding. Welke, en waarom? Verbeter het door één regel te veranderen.
+**a.** (uitleggen en schrijven) Dit programma geeft een foutmelding. Welke, en waarom? Verbeter het door één regel te veranderen.
 
 ```python
 def maak_naam():
@@ -267,7 +269,7 @@ maak_naam()
 print(naam)
 ```
 
-**b.** Twee functies gebruiken allebei een variabele `uitkomst`. Voorspel wat er op het scherm komt. Zitten de twee elkaar in de weg?
+**b.** (traceren) Twee functies gebruiken allebei een variabele `uitkomst`. Voorspel wat er op het scherm komt. Zitten de twee elkaar in de weg?
 
 ```python
 def som(a, b):
@@ -281,14 +283,14 @@ def product(a, b):
 print(som(2, 3), product(2, 3))
 ```
 
-**c.** Stel dat twee klasgenoten elk een van deze functies hebben geschreven, zonder met elkaar te overleggen. Waarom is het prettig dat variabelen in een functie lokaal zijn?
+**c.** (uitleggen) Stel dat twee klasgenoten elk een van deze functies hebben geschreven, zonder met elkaar te overleggen. Waarom is het prettig dat variabelen in een functie lokaal zijn?
 
 ## Opdracht 7: extra, raad het getal met functies
 
 Bouw het spel uit D1.9 om, zodat het uit functies bestaat en geen enkele functie een vakje van het hoofdprogramma gebruikt.
 
-**a.** Schrijf een functie `vraag_gok()` die om een getal vraagt en het teruggeeft als heel getal.
+**a.** (schrijven) Schrijf een functie `vraag_gok()` die om een getal vraagt en het teruggeeft als heel getal.
 
-**b.** Schrijf een functie `speel(geheim)` die het spel speelt tot het getal geraden is, en die het aantal pogingen teruggeeft.
+**b.** (schrijven) Schrijf een functie `speel(geheim)` die het spel speelt tot het getal geraden is, en die het aantal pogingen teruggeeft.
 
-**c.** Het hoofdprogramma kiest het geheime getal, roept `speel` aan en print in hoeveel keer het geraden is. Welke variabelen in jouw programma zijn lokaal, en welke globaal?
+**c.** (uitleggen) Het hoofdprogramma kiest het geheime getal, roept `speel` aan en print in hoeveel keer het geraden is. Welke variabelen in jouw programma zijn lokaal, en welke globaal?

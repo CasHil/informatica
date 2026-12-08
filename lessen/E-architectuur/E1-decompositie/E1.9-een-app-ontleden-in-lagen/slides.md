@@ -32,6 +32,8 @@ VOORKENNIS (0:00 tot 0:03). Ophaalvraag uit E1.1 en E1.4. Iedereen schrijft, op 
 Goed: B. Het besturingssysteem beheert de onderdelen en laat apps draaien: de logische laag.
 Wie A kiest, denkt dat alles wat je niet ziet "fysiek" is: fysiek is wat je kunt aanraken. Wie C kiest, haalt apps en besturingssysteem door elkaar: een app doet iets voor jou, het besturingssysteem doet iets voor de apps.
 Vervolgvraag mondeling: "En de browser?" (toepassingslaag).
+Tweede vraag mondeling, uit D1.11: "Een functie roept een andere functie aan. Waar komt het antwoord van de tweede functie terecht?" (bij de functie die haar aanriep, via return). Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
+Was minder dan 80% goed bij vraag 2 van het exit-ticket van E1.8: vraag mondeling "Bij een 4xx ligt het aan de vrager en bij een 5xx aan de server. Welke is 404?" (de vrager).
 -->
 
 ---
@@ -81,14 +83,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een app ontleden in lagen en onderdelen
-- Uitleggen hoe een tik door de lagen reist
-- Met de lagen een storing opsporen
+- Indelen: onderdelen van een app per laag
+- Uitleggen: de reis van een tik
+- Bepalen: in welke laag de storing zit
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). Waarom: elke app die je gebruikt is een stapel van onderdelen op twee computers. Wie ze kan ontleden, ziet waar iets stuk is en wat er verandert bij een update.
+Per doel staat het werkwoord op de slide, de rest zeg ik: je laat het zien door een onderdeel per laag te noemen, de lagen op te noemen waar een bericht doorheen gaat, en bij een storing de laag te noemen.
 Doel 1 controleren we met controle 1 en 4, doel 2 met controle 2, doel 3 met controle 3. Alle drie komen terug in het exit-ticket.
 -->
 
@@ -131,7 +134,7 @@ clicks: 4
 <Ontleedkaart :begin="2" />
 
 <!--
-UITLEG stap 2 (0:17 tot 0:21). Eén nieuw idee: interactie. Wie praat met wie? Eerst voorspellen: "Praat de rooster-app rechtstreeks met de wifi-chip?"
+UITLEG stap 2 (0:17 tot 0:21). Eén nieuw idee: interactie. Wie praat met wie? Eerst voorspellen: "Praat de rooster-app rechtstreeks met de wifi-chip?" Let op: wie met wie praat. Na klik 2 verklaart een leerling waarom de app de wifi-chip niet zelf bedient.
 Klik 1: "Op de telefoon vraagt elke laag alleen aan de laag eronder. De app vraagt het besturingssysteem, dat vraagt de wifi-chip. Het antwoord gaat omhoog." Klik 2: "Op de server precies zo."
 Klik 3: "Tussen de twee computers reizen de pakketjes als signalen over kabels en radio, via routers. Een router is zelf ook een computer met lagen; die laten we nu weg." Klik 4: "Toch praat elke laag in gedachten met zijn tegenhanger: de app met het server-programma in HTTP (de laag toepassing uit E1.6), het besturingssysteem met het besturingssysteem in IP-pakketjes (de laag internet). Dat zijn de afspraken van E1.7 en E1.8."
 Bewust niet: meer lagen of namen van protocollen.
@@ -164,7 +167,7 @@ clicks: 3
 ]" />
 
 <!--
-UITLEG stap 3 (0:22 tot 0:25). Eén nieuw idee: bij een storing vraag je wat nog wel werkt. Eerst voorspellen: "Welke laag is het?" per rij, dan klikken.
+UITLEG stap 3 (0:22 tot 0:25). Eén nieuw idee: bij een storing vraag je wat nog wel werkt. Eerst voorspellen: "Welke laag is het?" per rij, dan klikken. Let op: wat er nog wel werkt. Een leerling verklaart waarom dat de laag aanwijst.
 Rij 1: de andere apps werken, dus het besturingssysteem en de telefoon zijn in orde: het zit in de app. Rij 2: je kunt het aanraken en het is kapot: fysiek. Rij 3: alles deed het, tot de update van het besturingssysteem: logisch.
 Redeneer hardop: "Als alle apps stuk zijn, kijk ik onder de apps. Als één app stuk is, kijk ik in die app."
 Bewust niet: storingen op de server of in het netwerk. Dat komt in de controle en op het werkblad.
@@ -222,15 +225,24 @@ Minder dan 80% goed: opdracht 1c klassikaal, het server-programma en de database
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2, 3 en 4
-- Vwo: opdracht 2, 3 en 5
-- Klaar? Opdracht 6
+- Havo: 2, 3, 4
+- Vwo: 2, 3, 5
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 3e of 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Alleen starten als controle 3 en 4 goed gingen. Anders eerst 1c klassikaal en de tijd inkorten.
-Alles kan op papier; opdracht 6 (thuis) heeft niets nodig. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 3e of 6).
+Alles kan op papier; opdracht 6 (thuis) heeft niets nodig.
+Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 1c. Daarna loop ik rond en vraag ik bij opdracht 2 en 3 "Hoe controleer je dat?" en bij 4 en 5 "Wat is je volgende stap?".
 Let op de tijd: stop na 12 minuten, ook als opdracht 4 of 5 niet af is. Wat niet af is, is huiswerk.
 -->
 
@@ -246,7 +258,7 @@ Let op de tijd: stop na 12 minuten, ook als opdracht 4 of 5 niet af is. Wat niet
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1. Bijvoorbeeld chatvenster (toepassing), besturingssysteem (logisch), wifi-chip (fysiek). (doel 1) 2. Omlaag op de telefoon (toepassing, logisch, fysiek), over het netwerk, omhoog en omlaag op de server, en het bericht gaat verder naar de telefoon van de ander. (doel 2) 3. De toepassingslaag, de app zelf (doel 3). 4. Vrije keuze, met reden: dit is een terugblik op E1 en laat zien welke les nog een extra ronde nodig heeft.
-Ik sorteer de briefjes op vraag 2 en 3 en pak wat niet goed ging kort aan in de volgende les.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2 of 3, dan pak ik dat aan het begin van E2.1 kort aan met één mondelinge vraag over de lagen.
 -->
 
 ---

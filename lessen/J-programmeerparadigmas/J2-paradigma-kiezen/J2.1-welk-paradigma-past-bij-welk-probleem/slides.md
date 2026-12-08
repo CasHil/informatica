@@ -30,7 +30,25 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit J1.7. Iedereen schrijft een letter, op m
 Goed: B. Sam, Noor en Daan gaven allemaal 18; ze verschilden in wat er verandert (een variabele, niets, een object) en waar de kortingsregel woont (in de lus, in een functie, in het product).
 Wie A kiest, kijkt naar de uitkomst: die was gelijk. Wie C kiest, denkt dat een paradigma een taal is: alle drie waren Python. Wie D kiest: dat hebben we niet gemeten, en bij zo'n kleine mand is er geen verschil te zien.
 Had meer dan een kwart van de klas bij J1.7 vraag 1 of 2 van het exit-ticket fout? Dan doe ik eerst één herkenningsronde met het fragment op het bord: een functie met map en sum (functioneel). Wat is het kenmerk? Daarna pas verder.
+Tweede vraag, mondeling, uit D1.17: leden = [{"naam": "Sam"}, {"naam": "Noor"}]. Wat geeft leden[1]["naam"]? Goed: Noor. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie Sam zegt, telt vanaf 1 of leest de lijst als dictionary: dan laat ik de index zien.
 Brugzin: "Vorige les zag je drie manieren. Vandaag kies je er één, en je zegt waarom."
+-->
+
+---
+layout: default
+---
+
+# Drie lessen, één vaardigheid: kiezen
+
+- J2.1: een paradigma kiezen en verantwoorden
+- J2.2: een programma omzetten
+- J2.3: zelf bouwen en verantwoorden
+- Elke les gebruikt de keuzekaart
+
+<!--
+OVERZICHT (0:02 tot 0:03). De voorstructurering van de unit: wat levert hij op en hoe hangen de lessen samen. Ik klik niet; dit duurt één minuut.
+Zeg: "Vandaag leer je kiezen en je keuze uitleggen. Daarmee ga je in J2.2 een programma omzetten, en in J2.3 bouw je zelf iets en verantwoord je het."
+Loop de vier punten langs. De keuzekaart van vandaag komt in beide lessen terug.
 -->
 
 ---
@@ -46,6 +64,7 @@ ONTDEKKEN (0:03 tot 0:12). Eerst kiezen, dan kijken. Klik 0: de zes problemen li
 Stap 1 (0:03 tot 0:06). In tweetallen, werkblad opdracht 1: per probleem één letter (I, F of O) en vijf woorden waarom. Niet overleggen met andere tweetallen.
 Stap 2 (0:06 tot 0:11). Per klik legt de kaart zich in zijn kolom. Voor elke klik vraag ik: "Wie zei imperatief? Functioneel? Objectgeoriënteerd?" Handen. Dan klikken en de reden lezen.
 Bij kaart 4 en 5 verschillen de meningen: dat is goed. Vraag: "Wat zou jij nodig hebben om hierover te beslissen?"
+De klas voorspelt de kolom en let op de kolom waar de kaart in valt en op de reden eronder. Bij een twijfelgeval verklaart een leerling, gekozen met een naamstokje, waarom de kaart daar ligt.
 Stap 3 (0:11 tot 0:12). Een leerling zegt: waar keken jullie naar bij het kiezen? Verwacht: of er dingen zijn die veranderen, of gegevens door bewerkingen gaan, of er stappen na elkaar komen. Schrijf drie woorden op het bord. Ik zeg nog niets over criteria.
 -->
 
@@ -69,14 +88,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een paradigma kiezen op grond van het probleem
-- Je keuze onderbouwen met twee criteria
-- Een zwak argument herkennen
+- Kiezen: noem de vraag die ja was
+- Onderbouwen: twee criteria en een nadeel
+- Aanwijzen: zeg wat het zwakke argument mist
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). De doelen komen na het sorteren: de klas heeft de kern zelf gevonden.
+Elk doel heeft zijn werkwoord en criterium: kiezen (toepassen), onderbouwen (evalueren) en aanwijzen (analyseren). Ik lees ze voor en zeg erbij waaraan ik ze straks zie.
 Waarom dit ertoe doet: in een bedrijf of bij het schoolexamen telt niet welk paradigma je kiest, maar of je kunt uitleggen waarom. Wie dat kan, kiest ook beter.
 Koppel: doel 1 hoort bij controle 1, doel 2 bij controle 2 en de keuzekaart, doel 3 bij controle 3. Alle drie in het exit-ticket.
 -->
@@ -230,7 +250,7 @@ clicks: 1
 CONTROLE 3 (0:29 tot 0:31). Doel 3. Wisbordjes.
 Goed: D. Het zegt niets over het probleem.
 Wie A, B of C kiest, ziet een criterium (testbaar, wijzigbaar, begrijpelijk) als zwak. Dat zijn sterke argumenten, als het probleem erbij past. Vraag: "Welk criterium is het?"
-Minder dan 80% goed: slide 11 nog eens met één voorbeeld per zwak argument.
+Minder dan 80% goed: slide 12 nog eens met één voorbeeld per zwak argument.
 -->
 
 ---
@@ -254,14 +274,23 @@ Ook goed als iemand imperatief kiest met een goede reden, bijvoorbeeld begrijpel
 
 # Zelfstandig werken: kies je route
 
-- Havo: opdracht 3a en 3b
-- Vwo: opdracht 3a en 4
-- Klaar: opdracht 5
+- Havo: 3a en 3b
+- Vwo: 3a en 4
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 5. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG (0:36 tot 0:46). Alleen starten als controle 3 en 4 goed gingen. Anders eerst opdracht 2 klassikaal, en de tijd inkorten.
+ZELFSTANDIG (0:36 tot 0:46). Begin pas als controle 3 en 4 goed gingen. Anders eerst opdracht 2 klassikaal, en de tijd inkorten.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5).
+Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 3a. Tijdens het rondlopen vraag ik "Hoe controleer je dat je keuze bij het probleem past?"
 Havo: opdracht 3a en 3b, twee problemen, elk een keuzekaart, 5 minuten per probleem. Vwo: opdracht 3a (5 minuten) en opdracht 4 (5 minuten, de afweging bij een probleem waar de drie vragen twee keer ja zeggen). Alles op papier: geen computer nodig.
 Huiswerk: havo ongeveer 10 minuten (3b afmaken, of opdracht 5). Vwo ongeveer 15 minuten (3b en 4 afmaken, of opdracht 5).
 Loop eerst langs wie bij een controle twijfelde.
@@ -278,6 +307,6 @@ Loop eerst langs wie bij een controle twijfelde.
 <!--
 AFSLUITING (0:46 tot 0:50). Briefje, naam erop, bij de deur inleveren. 4 minuten.
 Vraag 1 (doel 1): objectgeoriënteerd, want elke rekening heeft een saldo dat verandert. Ook goed: imperatief met een duidelijke reden. Vraag 2 (doel 2): twee criteria van de drie, en een echt nadeel (meer regels vooraf, of je test één klasse tegelijk). Vraag 3 (doel 3): "Dat is een zwak argument. Waar zit de snelheid? Dat hangt vooral van het algoritme af."
-Na de les sorteer ik op vraag 2: wie geen nadeel noemt, krijgt in J2.2 een extra vraag aan tafel.
-Vooruitblik: volgende les bouw je zelf een programma in een nieuw paradigma, met tests als vangnet.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik J2.2 met de keuzekaart van de bibliotheek en vraag ik de klas het nadeel aan te wijzen.
+Vooruitblik: volgende les bouw je zelf een programma in een nieuw paradigma, met de uitvoer als vangnet.
 -->

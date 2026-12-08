@@ -4,16 +4,16 @@ Alle code is uitgevoerd met Python 3.13; de uitkomsten kloppen ook met 3.11.
 
 ## Opdracht 1
 
-**a.** Eén rij vakjes met `"Sam"`, `"Noor"` en `"Yara"`. Aan die rij hangen de kaartjes `namen` (hoofdprogramma) en tijdens de aanroep ook `lijst`. `naam` is een apart vakje met `"Yara"`. `aantal` is een apart vakje met 3.
+**a.** (T1) Eén rij vakjes met `"Sam"`, `"Noor"` en `"Yara"`. Aan die rij hangen de kaartjes `namen` (hoofdprogramma) en tijdens de aanroep ook `lijst`. `naam` is een apart vakje met `"Yara"`. `aantal` is een apart vakje met 3.
 
-**b.**
+**b.** (T1)
 
 ```
 3
 ['Sam', 'Noor', 'Yara']
 ```
 
-**c.** Ja: de lijst `namen` van de aanroeper is veranderd. Dat is een bijwerking.
+**c.** (T1) Ja: de lijst `namen` van de aanroeper is veranderd. Dat is een bijwerking.
 
 Veelgemaakte fout: `['Sam', 'Noor']` als tweede regel. Dan denkt de leerling dat de functie een kopie van de lijst krijgt. Terug naar slide 4.
 
@@ -21,16 +21,16 @@ Veelgemaakte fout: `['Sam', 'Noor']` als tweede regel. Dan denkt de leerling dat
 
 | | Z of N | Reden |
 | --- | --- | --- |
-| a | Z | Rekent alleen |
-| b | N | Toont iets: een bijwerking |
-| c | N | Verandert de lijst van de aanroeper |
-| d | Z | Geeft alleen een uitkomst; `min` verandert niets |
-| e | N | `reverse` keert de meegegeven lijst om. De aanroeper ziet het ook |
-| f | N | Dezelfde aanroep geeft elke keer iets anders; niet zuiver, ook al verandert er niets in het geheugen |
+| a (T1) | Z | Rekent alleen |
+| b (T1) | N | Toont iets: een bijwerking |
+| c (T1) | N | Verandert de lijst van de aanroeper |
+| d (T1) | Z | Geeft alleen een uitkomst; `min` verandert niets |
+| e (T1) | N | `reverse` keert de meegegeven lijst om. De aanroeper ziet het ook |
+| f (T2) | N | Dezelfde aanroep geeft elke keer iets anders; niet zuiver, ook al verandert er niets in het geheugen |
 
 ## Opdracht 3
 
-**a.**
+**a.** (T1)
 
 ```python
 def voeg_toe(lijst, x):
@@ -42,7 +42,7 @@ print(a)    # [1, 2]
 print(b)    # [1, 2, 3]
 ```
 
-**b.**
+**b.** (T2)
 
 ```python
 def keer(lijst):
@@ -55,11 +55,11 @@ print(z)         # [1, 2, 3]
 
 Een leerling zonder `[::-1]` mag een lus gebruiken: `resultaat = []`, dan `for getal in lijst: resultaat.insert(0, getal)`, en `return resultaat`. Ook goed.
 
-**c.** Ja, zuiver. De lijst `resultaat` is van de functie zelf. Niemand buiten de functie kan hem zien voordat hij klaar is, dus `append` erop verandert niets wat van buiten komt. De lijst `lijst` blijft ongemoeid.
+**c.** (I) Ja, zuiver. De lijst `resultaat` is van de functie zelf. Niemand buiten de functie kan hem zien voordat hij klaar is, dus `append` erop verandert niets wat van buiten komt. De lijst `lijst` blijft ongemoeid.
 
 ## Opdracht 4
 
-**a.**
+**a.** (T1)
 
 ```
 [1, 2, 3]
@@ -70,7 +70,7 @@ None
 
 `sort` verandert de lijst zelf (bijwerking) en geeft `None` terug. `sorted` maakt een nieuwe lijst: dat is de zuivere versie.
 
-**b.**
+**b.** (T2)
 
 ```python
 def gemiddelde(cijfers):
@@ -81,9 +81,9 @@ print("Gemiddelde:", gemiddelde([7, 5, 8, 6, 9]))   # Gemiddelde: 7.0
 
 Je kunt `gemiddelde` testen zonder naar het scherm te kijken: `gemiddelde([7, 5, 8, 6, 9]) == 7.0`.
 
-**c.** Een programma moet iets doen met de buitenwereld: invoer lezen, iets tonen, iets opslaan. Dat zijn bijwerkingen. Je zet ze aan de rand van het programma (de invoer, het tonen), en houdt de kern zuiver.
+**c.** (I) Een programma moet iets doen met de buitenwereld: invoer lezen, iets tonen, iets opslaan. Dat zijn bijwerkingen. Je zet ze aan de rand van het programma (de invoer, het tonen), en houdt de kern zuiver.
 
-## Opdracht 5
+## Opdracht 5 (T2)
 
 ```python
 def alleen_even(lijst):
@@ -113,5 +113,6 @@ Tussenresultaten: `alleen_even` geeft `[2, 4, 6]`, `kwadrateer` geeft `[4, 16, 3
 
 ## Exit-ticket
 
-1. Een bijwerking is alles wat een functie doet buiten zijn `return`. Drie soorten: een meegegeven lijst veranderen, een globale variabele veranderen, iets tonen (`print`) of opslaan.
-2. Nee, die functie verandert de lijst van de aanroeper. Zuivere versie: `def f(l): return l + [1]`.
+1. (R) Een bijwerking is alles wat een functie doet buiten zijn `return`. Drie soorten: een meegegeven lijst veranderen, een globale variabele veranderen, iets tonen (`print`) of opslaan. Veelgemaakte fouten: "een fout in de functie" of alleen `print` noemen.
+2. (T1) Nee, die functie verandert de lijst van de aanroeper. Zuivere versie: `def f(l): return l + [1]`. Veelgemaakte fouten: "ja, want er staat geen `print`", of `l.append(1)` houden en `return l` toevoegen (de oude lijst is dan nog steeds veranderd).
+3. Eigen antwoord, geen label.

@@ -18,13 +18,13 @@ Aansluiting op de buren: C4.5 heeft de grootteformule van een plaatje (breedte k
 
 Aan het eind van deze les kan de leerling:
 
-1. uitleggen wat een sample, de samplefrequentie en de bitdiepte zijn en wat ze met het geluid doen;
-2. de grootte van een ongecomprimeerd geluidsbestand uitrekenen uit samplefrequentie, bytes per sample, kanalen en seconden;
-3. uitleggen wat er gebeurt als je te weinig samples neemt, en de regel gebruiken dat je meer dan twee keer de hoogste frequentie moet meten.
+1. de samplefrequentie en de bitdiepte **uitleggen** (begrijpen). Je laat het zien door te zeggen wat elk van de twee met het geluid doet, en wat er verandert als je de bitdiepte verhoogt;
+2. de grootte van een ongecomprimeerd geluidsbestand **uitrekenen** uit samplefrequentie, bytes per sample, kanalen en seconden (toepassen). Je laat het zien door de bytes van 10 seconden telefoongeluid uit te rekenen;
+3. met de regel dat je meer dan twee keer de hoogste frequentie moet meten **bepalen** of een samplefrequentie genoeg is (toepassen). Je laat het zien door bij een toon van 1 000 Hz de te lage samplefrequentie aan te wijzen en te zeggen wat er bij te weinig samples misgaat.
 
 Waarom dit ertoe doet: elk liedje, spraakbericht en filmgeluid is een rij getallen. Wie dat weet, snapt waarom een telefoon dof klinkt, waarom een cd zoveel ruimte kost en waarom nauwkeuriger meten altijd iets kost.
 
-De doelen komen op slide 7, na het ontdekken. Dat is een bewuste keuze: de leerlingen vinden zelf dat je vaak genoeg moet meten, daarna krijgt het een naam (sample, samplefrequentie) en zeg ik wat ze ermee gaan kunnen.
+De doelen komen op slide 7, na het ontdekken. Dat is een bewuste keuze: de leerlingen vinden zelf dat je vaak genoeg moet meten, daarna krijgt het een naam (sample, samplefrequentie) en zeg ik wat ze ermee gaan kunnen. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -43,6 +43,8 @@ De doelen komen op slide 7, na het ontdekken. Dat is een bewuste keuze: de leerl
 
 De tijden tellen op tot 50 minuten: 3 + 10 + 1 + 1 + 4 + 5 + 4 + 4 + 12 + 4 + 2 = 50 (voorkennis 3, ontdekken 10, doelen 1, controle 1 in 1, stap 2 met controle in 4, stap 3 met controle in 5, stap 4 met controle in 4, begeleid in 4, zelfstandig in 12, exit-ticket in 4, afsluiting in 2). Het is een volle les met vier ideeën (sample en frequentie, bitdiepte, grootte, te weinig samples); het tempo is hoog tussen slide 9 en slide 14.
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 11: 4 minuten, met een voorspelling vooraf en de klas die de drie vragen meezegt.
+
 Loopt de les uit: sla slide 13 en 14 over (te weinig samples) en geef opdracht 6a en 6b als huiswerk (de regel "meer dan twee keer de frequentie" leg je dan in één zin uit op het bord); kort het zelfstandig werken in tot opdracht 3a, 4a en 5a. Controle 1, 2, 3 en 5 en het exit-ticket sla ik nooit over.
 
 ## Voorkennis activeren
@@ -54,6 +56,7 @@ Loopt de les uit: sla slide 13 en 14 over (te weinig samples) en geef opdracht 6
 - Wie B (200) kiest, vergeet de bytes per pixel.
 - Wie D (30) kiest, telt 20 en 10 op.
 - Vooraf: waren er bij het exit-ticket van C4.5 veel fouten bij vraag 4 (50 × 20 pixels, 3 bytes: 3 000)? Dan reken ik die som terwijl de leerlingen schrijven op het bord uit (1 minuut, binnen deze 3 minuten): pixels eerst, dan keer 3.
+- Tweede vraag, mondeling, uit D1.8: "Welke getallen geeft `range(0, 10, 4)`?" Nul, vier en acht. Dat heb ik straks nodig: een lijst met metingen elke vier stappen is hetzelfde als `range` met stap 4. Noemt een leerling 0, 4, 8, 10 of 4, 8, dan begrijpt die de stap nog niet; ik let daar extra op bij opdracht 7b.
 - Vervolgvraag, mondeling: "Vorige les zetten we een plaatje in getallen. Wat zou je meten als je geluid in getallen wilt zetten?" Ik laat het open.
 
 ## Uitleg in kleine stappen
@@ -66,6 +69,8 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 1 | 9, 10 | Bitdiepte: n bits geven 2 tot de macht n niveaus om elke meting op af te ronden | Geen volume of amplitude, geen ruis- of dithertheorie |
 | 2 | 11, 12 | Grootte is samples per seconde keer bytes per sample keer kanalen keer seconden | Geen compressie, geen bestandsformaten als wav of mp3 |
 | 3 | 13, 14 | Te weinig samples geven een geluid dat er niet was; meet meer dan twee keer de hoogste frequentie | De naam aliasing, filters voor het meten, het bewijs van de regel |
+
+**Verbinding:** op slide 9 zeg ik dat de bitdiepte dezelfde regel volgt als de kleurdiepte van C4.5 (2 tot de macht n niveaus), en op slide 6 dat de samplefrequentie voor geluid is wat de resolutie voor een plaatje is (van de vorige les naar deze).
 
 Bewust niet in deze les: wat geluid fysiek is (luchtdruk, microfoon), amplitude en volume, de Fourier-ontleding, het woord Nyquist, mp3 en andere compressie, en bestandskoppen. In de les zeg ik "een golf" en "een toon van 8 hertz"; de leerlingen kennen hertz waarschijnlijk al van natuurkunde als trillingen per seconde; anders zeg ik dat op slide 6 (aanname: dat is niet zeker, het hangt af van het curriculum van de school).
 
@@ -96,7 +101,7 @@ Daarna vraag ik: "Wat gebeurt er met de grootte als ik naar mono ga?" Ze zeggen:
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje; een goed antwoord laat ik door een tweede leerling in eigen woorden herhalen. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -122,31 +127,40 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 16, 12 minuten.** Alleen starten als moment 5 goed ging. Anders eerst 2c klassikaal en iedereen doet alleen opdracht 3a, 4a en 5a.
+**Slide 16, 12 minuten.** Begin pas als moment 5 goed ging. Anders eerst 2c klassikaal en iedereen doet alleen opdracht 3a, 4a en 5a.
 
-| Opdracht | Inhoud | Havo | Vwo |
-| --- | --- | --- | --- |
-| 3a | Samples in een minuut (1,5 minuut) | in de les | overslaan |
-| 3b | Tijd tussen twee samples (vwo, 1,5 minuut) | geen | in de les |
-| 4a | Niveaus bij 1, 2, 8 en 16 bits (1,5 minuut) | in de les | in de les |
-| 4b | Bits voor 1000 niveaus (vwo, 2 minuten) | geen | in de les |
-| 4c | Noor en Daan, 4 of 16 bits (havo) | huiswerk | geen |
-| 5a | Spraakbericht van 2 minuten (havo, 2 minuten) | in de les | overslaan |
-| 5b | Een liedje van 3 minuten op cd (3 minuten) | in de les | in de les |
-| 5c | Studioopname van een uur (vwo) | geen | huiswerk |
-| 5d | Hoeveel minuten passen in 1 GB (vwo, 3 minuten) | geen | in de les |
-| 5e | Mono in plaats van stereo | huiswerk | huiswerk |
-| 6a | Hoe vaak meten voor een toon van 500 Hz (havo, 2 minuten) | in de les | overslaan |
-| 6b | Waarom 44 100 Hz | huiswerk | huiswerk |
-| 6c | Toon van 900 Hz bij 1 000 samples (vwo) | geen | huiswerk |
-| 6d | Telefoongeluid is dof | huiswerk | huiswerk |
-| 7 | Python: functie, lijst C maken, vwo ook afronden (computer starten kost zelf al twee minuten) | huiswerk | huiswerk |
+De instructie telt mee in de twaalf minuten en staat ook op de slide:
+
+- Wat: havo opdracht 3a, 4a, 5a, 5b en 6a; vwo opdracht 3b, 4a, 4b, 5b en 5d.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: twaalf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 7, als de computer er staat.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo |
+| --- | --- | --- | --- | --- |
+| 3a | vastzetting | Samples in een minuut (1,5 minuut) | in de les | overslaan |
+| 3b | verdieping | Tijd tussen twee samples (vwo, 1,5 minuut) | geen | in de les |
+| 4a | vastzetting | Niveaus bij 1, 2, 8 en 16 bits (1,5 minuut) | in de les | in de les |
+| 4b | verdieping | Bits voor 1000 niveaus (vwo, 2 minuten) | geen | in de les |
+| 4c | verdieping | Noor en Daan, 4 of 16 bits (havo) | huiswerk | geen |
+| 5a | vastzetting | Spraakbericht van 2 minuten (havo, 2 minuten) | in de les | overslaan |
+| 5b | vastzetting | Een liedje van 3 minuten op cd (3 minuten) | in de les | in de les |
+| 5c | verdieping | Studioopname van een uur (vwo) | geen | huiswerk |
+| 5d | verdieping | Hoeveel minuten passen in 1 GB (vwo, 3 minuten) | geen | in de les |
+| 5e | vastzetting | Mono in plaats van stereo | huiswerk | huiswerk |
+| 6a | vastzetting | Hoe vaak meten voor een toon van 500 Hz (havo, 2 minuten) | in de les | overslaan |
+| 6b | verdieping | Waarom 44 100 Hz | huiswerk | huiswerk |
+| 6c | verdieping | Toon van 900 Hz bij 1 000 samples (vwo) | geen | huiswerk |
+| 6d | verdieping | Telefoongeluid is dof | huiswerk | huiswerk |
+| 7 | synthese | Python: functie, lijst C maken, vwo ook afronden (computer starten kost zelf al twee minuten) | huiswerk | huiswerk |
 
 Haalbaarheid in de les: havo doet 3a, 4a, 5a, 5b en 6a: 1,5 + 1,5 + 2 + 3 + 2 = 10 minuten, met 2 minuten ruimte voor de rekenmachine of een vraag. Vwo doet 3b, 4a, 4b, 5b en 5d: 1,5 + 1,5 + 2 + 3 + 3 = 11 minuten; ik zeg bij 5d "begin eraan, afmaken is huiswerk".
 
 Huiswerk: havo ongeveer 20 minuten (4c, 5e, 6b, 6d, opdracht 7a en 7b), vwo ongeveer 30 minuten (5c, 5e, 6b, 6c, 6d, 5d afmaken en opdracht 7).
 
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel zie: een factor vergeten (vooral het tweede kanaal), bytes en bits door elkaar, en de samplefrequentie en de bitdiepte verwisselen.
+Wie bij moment 4 of 5 onder de balk zat, werkt na de extra opgave eerst met mij aan opdracht 4a, de makkelijkste, en gaat daarna zelfstandig verder. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 3 en 4 vraag ik "Wat is je volgende stap?", bij 5 en 6 "Hoe controleer je dat?". Wat ik veel zie: een factor vergeten (vooral het tweede kanaal), bytes en bits door elkaar, en de samplefrequentie en de bitdiepte verwisselen.
 
 ## Afsluiting (exit-ticket)
 
@@ -158,7 +172,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel 
 4. Hoeveel bytes is 3 seconden mono, 8 000 Hz, 1 byte per sample? (doel 2; antwoord: 24 000)
 5. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 4. Bij veel foute antwoorden op vraag 4 krijgen die leerlingen één extra rekenvoorbeeld als huiswerk (de volgende les, C4.7, begint met een andere ophaalvraag).
+Na de les noteer ik per vraag het percentage: goed … %, fout … %. Bij vraag 4 let ik op 8 000 (de seconden vergeten), 3 000 (de samples per seconde vergeten) en 192 000 (met bits gerekend). Is minder dan 80% goed bij vraag 4, dan reken ik aan het begin van C4.7 een som met vier factoren op het bord uit, terwijl de leerlingen de ophaalvraag maken, en geef ik die leerlingen één extra rekenvoorbeeld als huiswerk.
 
 **Slide 18, 2 minuten.** Een open vraag, de brug naar C4.7: een minuut cd-geluid is ruim 10 MB, een liedje op je telefoon is vaak 4 of 5 MB. Hoe kan dat? Ik laat een paar gokken horen zonder commentaar. De volgende les, C4.7 (compressie), neemt de vraag op; ik leg het hier niet uit.
 
@@ -171,23 +185,29 @@ Na de les sorteer ik de briefjes op vraag 4. Bij veel foute antwoorden op vraag 
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Samplefrequentie en bitdiepte zijn hetzelfde | Antwoord B bij moment 2: "twee keer zoveel metingen" | Slide 4 (hoe vaak meten) en slide 9 (hoe fijn afronden) naast elkaar: tijdrichting tegenover hoogterichting |
-| Meer bits is harder geluid | Antwoord C bij moment 2 | Slide 9: de golf blijft even hoog, alleen de trap wordt fijner |
-| Digitaal geluid is gewoon de echte golf | Verbaasd bij slide 4 klik 1 | Slide 4: alles tussen twee metingen is geraden |
-| Te weinig samples betekent alleen minder mooi | Antwoord bij exit-vraag 3: "iets minder scherp" | Slide 13, klik 3 en 4: er komt een geluid dat er niet was |
-| De samplefrequentie kies je zonder naar de toon te kijken | Antwoord A, B of D bij moment 4 | Slide 13: samples per golf tellen, niet het aantal samples per seconde |
-| De samplefrequentie is de hoogste toon | "44 100 Hz is de hoogste toon" | Slide 13: de hoogste toon is minder dan de helft van de samplefrequentie |
-| Stereo is twee keer zo goed | "Stereo klinkt beter dus is het hoger" | Slide 11: een kanaal erbij is alleen een factor 2 in de grootte |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Sample | sample | Eén meting van de hoogte van de golf op één moment | De hoogte 3 op tijdstip 5 | De hele golf |
+| Samplefrequentie | samplefrequentie | Het aantal samples per seconde, in hertz | 44 100 Hz | Het aantal bits per sample |
+| Bitdiepte | bitdiepte | Het aantal bits per sample; dat bepaalt het aantal niveaus | 16 bits geven 65 536 niveaus | Het volume |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Samplefrequentie en bitdiepte zijn hetzelfde | Antwoord B bij moment 2: "twee keer zoveel metingen" | Beide termen steeds met hun eigen richting noemen: hoe vaak (tijd) en hoe fijn (hoogte) | Slide 4 (hoe vaak meten) en slide 9 (hoe fijn afronden) naast elkaar: tijdrichting tegenover hoogterichting | Hypothese |
+| Meer bits is harder geluid | Antwoord C bij moment 2 | Bij slide 9 zeggen dat de golf even hoog blijft | Slide 9: de golf blijft even hoog, alleen de trap wordt fijner | Hypothese |
+| Digitaal geluid is gewoon de echte golf | Verbaasd bij slide 4 klik 1 | De klas eerst laten voorspellen vóór elke klik op slide 4 | Slide 4: alles tussen twee metingen is geraden | Hypothese |
+| Te weinig samples betekent alleen minder mooi | Antwoord bij exit-vraag 3: "iets minder scherp" | Slide 13 eerst laten voorspellen hoeveel golven er te zien zijn | Slide 13, klik 3 en 4: er komt een geluid dat er niet was | Hypothese |
+| De samplefrequentie kies je zonder naar de toon te kijken | Antwoord A, B of D bij moment 4 | Bij moment 4 eerst "twee keer de toon" laten uitrekenen | Slide 13: samples per golf tellen, niet het aantal samples per seconde | Hypothese |
+| De samplefrequentie is de hoogste toon | "44 100 Hz is de hoogste toon" | Het verschil tussen samplefrequentie en toon steeds noemen | Slide 13: de hoogste toon is minder dan de helft van de samplefrequentie | Hypothese |
+| Stereo is twee keer zo goed | "Stereo klinkt beter dus is het hoger" | Bij slide 11 stereo een factor in de som noemen | Slide 11: een kanaal erbij is alleen een factor 2 in de grootte | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- C4.6` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md). Opdracht 1 vraagt ruitjespapier en een liniaal of potlood.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Wisbordjes en stiften, briefjes voor het exit-ticket. Doel: bij elk controlemoment antwoordt iedereen (doel 1, 2 en 3).
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 7, mag thuis. Opdracht 7 gebruikt `import math`, `math.sin`, `round`, `range` met een stap en `def`.
-- Slide 4, 9, 11 en 13 hangen aan het kliknummer en geven hetzelfde beeld bij vooruit, terug en direct naar de slide springen. De onderdelen staan in `components/`: `Bemonster`, `Bitdiepte`, `Geluidgrootte` en `Alias`.
+- Slide 4, 9, 11 en 13 hangen aan het kliknummer en geven hetzelfde beeld bij vooruit, terug en direct naar de slide springen. De onderdelen staan in `components/`: `Bemonster` en `Bitdiepte` (dienen doel 1), `Geluidgrootte` (dient doel 2) en `Alias` (dient doel 3).
 - Er staat geen foutmelding in deze les; er is dus niets wat op oudere versies van Python anders is.
 - Feiten die kunnen veranderen, met bron en jaar:
   - Een cd gebruikt 44 100 Hz, 16 bits en twee kanalen (de standaard die Philips en Sony begin jaren tachtig vastlegden, "Red Book"); nakijken: het jaartal en de naam van de standaard, in de les noem ik alleen de getallen.

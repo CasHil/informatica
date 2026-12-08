@@ -22,15 +22,15 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. een versie van het werk vastleggen (een commit) met een boodschap die zegt wat er nu werkt;
-2. in de geschiedenis zien wat er in een versie veranderde, en een versie terugdraaien zonder de geschiedenis te wissen;
-3. de eisen van de groep verdelen over een takenbord: elke taak heeft één eigenaar, een "klaar als" dat een ander kan controleren, en een ronde.
+1. een versie van het werk **vastleggen** (toepassen): een commit met een boodschap die zegt wat er nu werkt. Je laat het zien door in de oefenmap drie commits met een goede boodschap te maken en in het exit-ticket een boodschap te schrijven;
+2. in de geschiedenis **aanwijzen** wat er in een versie veranderde, en een versie **terugdraaien** zonder de geschiedenis te wissen (toepassen). Je laat het zien door de commit met de fout terug te draaien en te zeggen of die commit in de geschiedenis blijft staan;
+3. de eisen van de groep **verdelen** over een takenbord (toepassen): elke taak heeft één eigenaar, een "klaar als" dat een ander kan controleren, en een ronde. Je laat het zien door een taakkaart voor een eis van je eigen project te schrijven.
 
 Waarom dit ertoe doet: de groep bouwt negen lessen aan één product met drie of vier mensen. Zonder afspraken wist iemand zonder het te merken het werk van een ander, en zonder bord weet niemand wat er van hem verwacht wordt. Met versiebeheer kan je altijd terug, en je ziet wie wat veranderde. Dit is ook A3 en A5 in de praktijk: samenwerken en een hulpmiddel kiezen dat bij het werk past.
 
-De doelen komen op slide 7, na de ontdekking. De leerlingen vinden eerst zelf dat opslaan in één bestand werk van anderen wist en dat bestandsnamen met `def2` geen oplossing zijn. Daarna krijgt het een naam.
+De doelen komen op slide 7, na de ontdekking. De leerlingen vinden eerst zelf dat opslaan in één bestand werk van anderen wist en dat bestandsnamen met `def2` geen oplossing zijn. Daarna krijgt het een naam. De slide toont per doel het werkwoord en het criterium.
 
-**Dit is een kennismakingsles met een hulpmiddel en met werkafspraken, en de tijdsverdeling wijkt af van het lesmodel.** De klassikale uitleg is verdeeld in drie stukken vlak voor de handeling waar ze over gaan: 10 minuten aan het begin (ophalen, ontdekken, doelen, vastleggen), 3 minuten voor terugdraaien (0:18) en 3 minuten voor het takenbord (0:26), samen 16 minuten, nooit meer dan 10 minuten achter elkaar. De rest is oefenen: 13 minuten alleen op de computer en 17 minuten met de groep. Eerst stond de uitleg in één blok van 30 minuten; dat is bewust opgeknipt, omdat leerlingen een commando pas onthouden als ze het direct daarna zelf doen. Eén ding is bewust niet in deze les: het delen van versies tussen computers (ophalen en doorsturen). Elke leerling werkt vandaag op de eigen computer in een oefenmap. Het delen in de groep zet ik in de eerste minuten van P.5 op; dat lesplan heeft daar een slot voor.
+**Dit is een kennismakingsles met een hulpmiddel en met werkafspraken, en de tijdsverdeling wijkt af van het lesmodel.** De klassikale uitleg is verdeeld in drie stukken vlak voor de handeling waar ze over gaan: 10 minuten aan het begin (ophalen, ontdekken, doelen, vastleggen), 3 minuten voor terugdraaien (0:18) en 3 minuten voor het takenbord (0:26), samen 16 minuten, nooit meer dan 10 minuten achter elkaar. De rest is oefenen: 13 minuten alleen op de computer en 17 minuten met de groep. Eerst stond de uitleg in één blok van 30 minuten; dat is bewust opgeknipt, omdat leerlingen een commando pas onthouden als ze het direct daarna zelf doen. Eén ding is bewust niet in deze les: het delen van versies tussen computers (ophalen en doorsturen). Elke leerling werkt vandaag op de eigen computer in een oefenmap. Het delen in de groep zet ik in P.5 op; dat lesplan heeft daar een slot voor.
 
 ## Lesverloop in één oogopslag
 
@@ -50,6 +50,8 @@ De doelen komen op slide 7, na de ontdekking. De leerlingen vinden eerst zelf da
 | 0:29 | Groepswerk, deel B, C en D | 16 | Loopt rond, tekent afteken-punt 2 | Rollen en afspraken, takenbord, planning |
 | 0:46 | Afsluiting (exit-ticket) | 17, 18 | Exit-ticket, vooruitblik | Vult briefje in |
 
+Het langste stuk uitleg achter elkaar is het begin van de les tot en met slide 9: ongeveer 10 minuten, met een voorspelling, een animatie met vragen aan de klas en twee wisbordvragen ertussen.
+
 Optelling: 2 + 4 + 1 + 2 + 1 + 8 + 2 + 1 + 5 + 2 + 1 + 17 + 4 = 50 minuten (voorkennis, ontdekken, doelen, uitleg 1, controle 2, A1, uitleg 2, controle 3, A2, uitleg 3, controle 4, groepswerk, exit-ticket met de vooruitblik). Het groepswerk is B 5 + C 7 + D 5 = 17 minuten.
 
 Loopt de les uit: slide 5 (de map met kopieën) doe ik in één zin tijdens slide 4; deel D van het groepswerk wordt huiswerk (dat scheelt 5 minuten) en A7 en E vervallen. Controle 3 en 4 en het exit-ticket sla ik nooit over, want zonder bord begint P.5 niet.
@@ -61,6 +63,7 @@ Loopt de les uit: slide 5 (de map met kopieën) doe ik in één zin tijdens slid
 - Goed antwoord: C (als het misgaat, kun je terug).
 - Wie A of B kiest, ziet de kopie als een regel in plaats van een hulpmiddel. Dat komt terug als de kopieën zich ophopen.
 - Wie D kiest, denkt dat een kopie iets met snelheid te maken heeft. Een kopie kost niets en maakt niets sneller.
+- Ophaalvraag uit een eerdere unit, mondeling, uit D1.23: "Je programma werkte vorige les en nu niet meer. Waar zoek je de fout?" In wat nieuw is sinds het laatst werkte (het zoekgebied). Ik wacht minstens drie seconden en kies de leerling met een naamstokje; een tweede leerling zegt het in eigen woorden na. Wie "overal" zegt, heeft slide 11 extra nodig, waar het zoekgebied terugkomt.
 - Vervolgvraag, mondeling: "Hoe heette jouw kopie? En wat gebeurt er als je vijf kopieën hebt?" Ik laat het hangen. Dat is de ontdekking van straks.
 
 ## Uitleg in kleine stappen
@@ -81,9 +84,15 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds een controle van
 3. Slide 5 (een halve minuut): de map met kopieën. "Welke werkt?" Niemand weet het. Ik koppel aan de voorstellen: ieder zijn eigen bestand lost het overschrijven op, maar niet de rommel. "Wat zou een systeem moeten kunnen?" Twee leerlingen antwoorden. Ik schrijf op: alle versies bewaren, bij elke versie zeggen wat er veranderde, terug kunnen.
 4. Slide 6 (een halve minuut): de naam, versiebeheer.
 
+**Verbinding:** op slide 11 zeg ik dat het zoekgebied uit D1.23 hier de versie is waarin de fout zit (van een eerdere les naar deze les), en op slide 14 dat elke moet-eis uit P.2 en elke functiekaart uit P.3 een taak op het bord wordt (van vorige lessen naar deze les).
+
+Bij de animatie op slide 4 voorspelt de klas bij elke klik wat er in het bestand staat. De klas let op welke functies er na elke keer opslaan nog in staan. Na klik 2 verklaart een willekeurige leerling waarom Sams functie weg is, en een tweede leerling zegt dat in eigen woorden na.
+
 Ik zeg tot slide 6 niets over git. Vragen die helpen: "Wie zou dit merken?", "Wat zou jij willen weten als je een map als deze erft?"
 
 ## Voordoen (hardop denken)
+
+Dit is geen programmeerles. De code (`punten.py`) is alleen de drager van de versies. Ik loop hem niet regel voor regel na; alleen bij slide 11 noem ik de uitvoer (13 in plaats van 10) en wijs ik de ene regel aan die veranderde. Haken leerlingen af, dan ga ik terug naar de twee uitvoeren op het scherm.
 
 **Slide 8, 2 minuten. Een versie vastleggen.** Op de slide staat de stap in beeld. Het echte gereedschap laat ik in de eerste minuut van deel A zien (slide 10).
 
@@ -115,7 +124,7 @@ Ik zeg tot slide 6 niets over git. Vragen die helpen: "Wie zou dit merken?", "Wa
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten, naast de ophaalvraag. Bij moment 2, 3 en 4 ga ik pas verder als ongeveer 80% het goed heeft. Moment 1 is een voorspelling en heeft geen norm.
+Vier controlemomenten, naast de ophaalvraag. Bij moment 2, 3 en 4 ga ik pas verder als ongeveer 80% het goed heeft. Moment 1 is een voorspelling en heeft geen norm. Iedereen antwoordt tegelijk op een wisbordje. Bij een mondelinge vraag wacht ik minstens drie seconden en geef ik de beurt willekeurig met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgt de actie uit de laatste kolom en een extra opgave van hetzelfde soort voordat de leerlingen verder gaan.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -141,15 +150,26 @@ Wat de foute antwoorden betekenen:
 
 **Slides 10, 13 en 16, samen 30 minuten oefenen** (A1 8, A2 5, groepswerk 17), met de twee korte uitlegmomenten van slide 11 en 14 ertussen. Elk deel start pas na een controle: A1 na moment 2, A2 na moment 3, het groepswerk na moment 4. Valt een controle tegen, dan herhaal ik het stuk uit de kolom "Als het tegenvalt" voordat de leerlingen verder gaan.
 
-| Deel | Opdracht | Richttijd | Havo | Vwo |
-| --- | --- | --- | --- | --- |
-| A1 | De oefenmap: starten, drie commits (stap 1 tot en met 4) | 8 minuten, opstarten en gereedschap meegeteld | in de les | in de les |
-| A2 | Terugdraaien en de geschiedenis invullen (stap 5 en 6), afteken-punt 1 | 5 minuten | in de les | in de les |
-| A7 | Een oude versie van één bestand bekijken | 3 minuten | overslaan | in A2 als je eerder klaar bent, anders huiswerk |
-| B | Rolkaart en vier werkafspraken | 5 minuten | in de les | in de les |
-| C | Takenbord voor ronde 1 en 2 uit de eigen eisenlijst (afteken-punt 2) | 7 minuten | in de les | in de les |
-| D | Planning van P.5 tot en met P.11 beginnen; het bord voor ronde 3 en 4 | 5 minuten in de les, de rest huiswerk | in de les en huiswerk | in de les en huiswerk |
-| E | Afhankelijkheden tekenen: welke taak moet eerst klaar zijn? | 5 minuten | overslaan | huiswerk |
+De instructie voor het zelfstandig werken geldt voor de drie blokken (slide 10, 13 en 16) en staat voluit op slide 16. Ze telt mee in de minuten van elk blok:
+
+- Wat: deel A1 en A2 voor iedereen, daarna deel B, C en D in de groep (A7 en E alleen voor vwo, zie de tabel).
+- Hoe: deel A alleen, deel B, C en D in de groep. De eerste twee minuten van elk blok werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik teken af (afteken-punt 1 en 2) en lees het bord en de planning aan het begin van P.5. Wat niet af is, is huiswerk.
+- Klaar: het bord voor ronde 3 en 4 beginnen.
+
+| Deel | Soort | Opdracht | Richttijd | Havo | Vwo |
+| --- | --- | --- | --- | --- | --- |
+| A1 | vastzetting | De oefenmap: starten, drie commits (stap 1 tot en met 4) | 8 minuten, opstarten en gereedschap meegeteld | in de les | in de les |
+| A2 | vastzetting | Terugdraaien en de geschiedenis invullen (stap 5 en 6), afteken-punt 1 | 5 minuten | in de les | in de les |
+| A7 | verdieping | Een oude versie van één bestand bekijken | 3 minuten | overslaan | in A2 als je eerder klaar bent, anders huiswerk |
+| B | synthese | Rolkaart en vier werkafspraken | 5 minuten | in de les | in de les |
+| C | synthese | Takenbord voor ronde 1 en 2 uit de eigen eisenlijst (afteken-punt 2) | 7 minuten | in de les | in de les |
+| D | synthese | Planning van P.5 tot en met P.11 beginnen; het bord voor ronde 3 en 4 | 5 minuten in de les, de rest huiswerk | in de les en huiswerk | in de les en huiswerk |
+| E | verdieping | Afhankelijkheden tekenen: welke taak moet eerst klaar zijn? | 5 minuten | overslaan | huiswerk |
+
+Wie bij moment 2, 3 of 4 onder de balk zat, werkt de eerste minuten met mij aan stap 1 van de oefenmap, de makkelijkste opdracht, en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij deel A vraag ik "Hoe controleer je dat het programma weer 10 geeft?", bij deel C "Hoe weet iemand anders dat deze taak klaar is?".
 
 Haalbaarheid: dit is krap, vooral A1. Deel A1 is voor een leerling die het gereedschap al kent 5 minuten, voor een leerling die het voor het eerst opent 10. Zet daarom `punten_1.py` en `punten_2.py` klaar in de gedeelde map (typen is niet het doel), plan één leerling per groep die het gereedschap kent als hulp voor de rest, en laat bij de langzaamste leerlingen stap 6 en vraag e over aan het huiswerk. Een takenbord voor ronde 1 en 2 kost een groep van vier ongeveer 6 minuten als de eisen uit P.2 en de kaarten uit P.3 klaarliggen. De werkafspraken lokken discussie uit; ik kap die niet af maar bewaak de 5 minuten.
 
@@ -171,9 +191,9 @@ Tijdbewaking:
 3. Schrijf een taakkaart voor eis M1 van jullie project (doel 3). Goed: één taak, één eigenaar met naam, een klaar-als dat een ander kan controleren, een ronde.
 4. Wat snap je nog niet?
 
-Na de les sorteer ik de briefjes op vraag 3. Groepen met kaarten zonder klaar-als of met "iedereen" als eigenaar bezoek ik in P.5 het eerst, tijdens de stand-up en het delen (P.5 laat daar ruimte voor: de docent loopt rond). Bij vraag 2 geef ik een leerling die "weggooien" zegt als huiswerk een extra opdracht: stap 5 van de oefenmap opnieuw doen.
+Na de les noteer ik per vraag het percentage. Vraag 1: goed … %, fout … %. Vraag 2: goed … %, fout … %. Vraag 3: goed … %, fout … %. Is bij vraag 1 minder dan 80% goed, dan begin ik P.5 met één boodschap op het bord die ik samen met de klas verbeter, voordat de groepen het delen opzetten. Na de les sorteer ik de briefjes op vraag 3. Groepen met kaarten zonder klaar-als of met "iedereen" als eigenaar bezoek ik in P.5 het eerst, tijdens de stand-up en het delen (P.5 laat daar ruimte voor: de docent loopt rond). Bij vraag 2 geef ik een leerling die "weggooien" zegt als huiswerk een extra opdracht: stap 5 van de oefenmap opnieuw doen.
 
-Slide 18 is de vooruitblik: P.5 begint met het delen van de versies in de groep, en dan de dunste lijn door het product.
+Slide 18 is de vooruitblik: in P.5 bouwt de groep de dunste lijn door het product en zet ze het delen van de versies op.
 
 ## Differentiatie havo/vwo
 
@@ -184,15 +204,21 @@ Slide 18 is de vooruitblik: P.5 begint met het delen van de versies in de groep,
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Versiebeheer is een slimmere kopie van de map | "Dan kopieer ik gewoon de map" | Slide 4 en 5: wie veranderde wat, en welke werkt? Een map met kopieën zegt niets |
-| De computer voegt wijzigingen van anderen zelf samen | Antwoord A bij moment 1 | Slide 4: opslaan in één bestand vervangt het bestand, het voegt niets samen |
-| Terugdraaien wist de commit | "Dan is commit 3 weg" | Slide 11, klik 3: er komt een commit bij, de lijst wordt langer |
-| Een goede boodschap beschrijft wat je deed | `fix`, `update` | Slide 8, klik 1: de boodschap zegt wat er nu werkt |
-| Vastleggen is een vorm van opslaan; wat je niet vastlegt, is toch bewaard | Werkt uren zonder commit en verliest een wijziging | Slide 8, klik 2: wat niet in de geschiedenis staat, kan je niet terughalen |
-| "Iedereen" is een eigenaar | Kaart met eigenaar "iedereen" | Moment 4: als iedereen het doet, doet niemand het |
-| Een rol maakt je de baas of je werk lichter | "Ik ben planner, dus ik bouw niet" | De rolkaart zegt: alle rollen bouwen mee. Een rol bewaakt iets, hij vervangt niets |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Commit | commit | Een versie van het werk die je vastlegt, met een boodschap | "Percentage per speler geeft 80 bij 8 van 10" | Opslaan in hetzelfde bestand |
+| Geschiedenis | geschiedenis | De lijst van alle vastgelegde versies, de nieuwste bovenaan | De vier regels na het terugdraaien | Een map met kopieën als `def2` |
+| Takenbord | takenbord | Een bord met per taak één eigenaar, een klaar-als en een ronde | De kaart "percentage(speler), Lotte, 8 van 10 geeft 80" | Een lijst met eisen |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Versiebeheer is een slimmere kopie van de map | "Dan kopieer ik gewoon de map" | Slide 5: de klas ziet zelf dat een map met kopieën niets zegt | Slide 4 en 5: wie veranderde wat, en welke werkt? | Hypothese |
+| De computer voegt wijzigingen van anderen zelf samen | Antwoord A bij moment 1 | Eerst voorspellen op slide 3, dan de animatie van slide 4 | Slide 4: opslaan in één bestand vervangt het bestand, het voegt niets samen | Hypothese |
+| Terugdraaien wist de commit | "Dan is commit 3 weg" (moment 3, exit-ticket vraag 2) | Slide 11: de geschiedenis wordt bij klik 3 langer in beeld | Slide 11, klik 3: er komt een commit bij, de lijst wordt langer | Hypothese |
+| Een goede boodschap beschrijft wat je deed | `fix`, `update` (moment 2, exit-ticket vraag 1) | Slide 8, klik 1: eerst denken "wat werkt er nu?" | Slide 8, klik 1: de boodschap zegt wat er nu werkt | Hypothese |
+| Vastleggen is een vorm van opslaan; wat je niet vastlegt, is toch bewaard | Werkt uren zonder commit en verliest een wijziging | De regel op slide 8: leg vast als iets werkt | Slide 8, klik 2: wat niet in de geschiedenis staat, kan je niet terughalen | Hypothese |
+| "Iedereen" is een eigenaar | Kaart met eigenaar "iedereen" (moment 4, exit-ticket vraag 3) | Slide 14, klik 3: één eigenaar per taak | Moment 4: als iedereen het doet, doet niemand het | Hypothese |
+| Een rol maakt je de baas of je werk lichter | "Ik ben planner, dus ik bouw niet" | De rolkaart in deel B: iedereen bouwt | De rolkaart zegt: alle rollen bouwen mee. Een rol bewaakt iets, hij vervangt niets | Hypothese |
 
 ## Materiaal
 
@@ -204,5 +230,5 @@ Slide 18 is de vooruitblik: P.5 begint met het delen van de versies in de groep,
 - Per groep één blad A3 voor het bord (of een digitaal bord als de school dat heeft: **nakijken:** welke tool de school toestaat). Kleine briefjes, vier kleuren.
 - Python op elke computer, voor de oefenmap. Zet `punten_1.py` (stap 1) en `punten_2.py` (stap 3) klaar in de gedeelde map; de code staat in het werkblad.
 - **In de terminal:** `git revert` opent zonder `--no-edit` een teksteditor (vaak vim) waar leerlingen in vastlopen; het werkblad geeft daarom `git revert --no-edit <id>`. `git show` kan een paginaprogramma openen: afsluiten met `q`. De uitvoer in de antwoorden is gemaakt met git 2.43; oudere versies tonen dezelfde regels.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Wisbordjes en stiften (dienen de controle van elk doel), briefjes voor het exit-ticket.
 - Deze les toont geen foutmelding op een slide. De uitvoer in de antwoorden is gemaakt met Python 3.13 en git 2.x.

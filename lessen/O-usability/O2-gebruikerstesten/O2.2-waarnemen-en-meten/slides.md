@@ -31,6 +31,7 @@ Uit O2.1. Tijden van vijf testers: 1:30, 1:50, 3:30, 1:40, 1:55.
 VOORKENNIS (0:00 tot 0:03). Ophalen uit O2.1: het succescriterium staat vooraf in de testvraag. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: A. De vraag zei: gelukt bij 4 van de 5 testers, elk binnen 2 minuten. Vier tijden zijn onder 2:00 (1:30, 1:50, 1:40, 1:55); alleen 3:30 niet.
 Wie B kiest: leest 4 van de 5 niet als het criterium. Wie C kiest: rekent met het gemiddelde (2:05), maar het gemiddelde was het criterium niet; één trage tester tilt het op. Wie D kiest: vergeet dat het criterium vooraf is gezet.
+Tweede vraag mondeling, uit F1.3 (een eerdere unit): "Welke drie vragen gebruik je om de ernst van een probleem te bepalen?" (hoe vaak, hoe erg, te omzeilen). Naamstokje, minstens drie seconden wachten, een tweede leerling herhaalt het in eigen woorden.
 Vervolgvraag, nog zonder antwoord: "Hoe weet je dat die 1:50 echt 1:50 was? Wanneer begon de klok?" Die vraag laat ik hangen.
 -->
 
@@ -62,6 +63,7 @@ Klik 1 tot en met 12: de gebeurtenissen. Laat ze meeschrijven. Bij klik 2 (Yara 
 Voor klik 13: "Slaagde Yara binnen 2 minuten? Ja of nee, en hoeveel fouten." Wisbordje omhoog: de klas zal verschillen.
 Klik 13: twee waarnemers met elk hun eigen regel. A start bij het uitreiken van de kaart (125 seconden, nee, 4 fouten omdat Terug ook telt). B start bij het neerleggen (115 seconden, ja, 2 fouten).
 Vraag: "Wie heeft gelijk?" Allebei, volgens hun eigen regel. Het probleem is dat er geen regel was.
+De klas let op de klok en de Terug-tikken. Na klik 13 verklaart een leerling waarom A en B een andere uitslag vinden.
 Zeg nog niet "meetregel" of "meting". Eerst laten merken dat dezelfde test twee uitslagen kan geven.
 -->
 
@@ -85,9 +87,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Meetregels opstellen voor een taak
-- Kiezen wat je meet bij je vraag
-- Een tevredenheidsscore uitrekenen
+- Opstellen: drie meetregels voor een taak
+- Kiezen: welke meting bij je vraag past
+- Uitrekenen: een SUS-score uit tien antwoorden
 
 </Stagger>
 
@@ -152,6 +154,7 @@ clicks: 4
 
 <!--
 UITLEG stap 2 (0:15 tot 0:18). Eén nieuw idee: de vier metingen. Een klik per rij; eerst de klas laten zeggen wat de volgende rij is.
+De klas voorspelt de volgende rij en let op: doet hij het, of zegt hij het? Een leerling verklaart per rij waarom het gedrag of een mening is.
 Eerste drie: wat de tester doet (gedrag). Vierde: wat de tester vindt (mening), met een vaste vraag omgezet in een getal.
 Naam voor het vak: effectiviteit, efficiëntie en tevredenheid, uit de norm ISO 9241-11 (nakijken: jaar). Ik noem het één keer en gebruik verder de woorden op de slide.
 Rapporteer bij vijf testers "4 van de 5" en niet "80 procent": bij vijf testers is één tester al 20 procent.
@@ -185,7 +188,7 @@ clicks: 4
 
 <!--
 UITLEG stap 3 (0:19 tot 0:23). Eén nieuw idee: tien stellingen, antwoord 1 (helemaal oneens) tot 5 (helemaal eens), en een vaste rekenregel. Het is de System Usability Scale, John Brooke, 1996 (nakijken). De stellingen op de slide zijn een eigen verkorte vertaling.
-Eerst voorspellen: "Wat denk je dat deze tester van de app vindt?" Dan klikken.
+Eerst voorspellen: "Wat denk je dat deze tester van de app vindt?" Dan klikken. De klas let op de cursieve stellingen: die draaien om. Na klik 2 verklaart een leerling waarom.
 Klik 1: oneven stellingen (positief): punten = antwoord min 1. Klik 2: even stellingen (negatief, cursief): punten = 5 min antwoord. Waarom omdraaien? Een tester die overal 5 invult, krijgt dan geen hoge score. Dat trekt "ja zeggen" tegen.
 Klik 3: tel de punten bij elkaar: 29. Klik 4: maal 2,5, zodat het bereik 0 tot 100 is: 72,5.
 Vergelijk: een score rond 68 geldt in de literatuur als gemiddeld (nakijken: Sauro). Eén tester zegt weinig; rapporteer het gemiddelde van de testers.
@@ -283,14 +286,17 @@ Alleen verder naar het zelfstandig werken als ongeveer 80% regels heeft die twee
 
 # Nu jij: vul de telbladen in
 
-- Havo: opdracht 2 en 3
-- Vwo: opdracht 2, 3 en 4
-- Sneller klaar? Opdracht 5: Python
+- Opdracht 2 en 3; vwo ook 4
+- Alleen. Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Opdracht 5: Python
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:33 tot 0:45). Alleen starten als controle 5 goed ging. Anders eerst twee regels klassikaal verbeteren.
+ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 5 goed ging. Anders verbeter ik eerst twee regels klassikaal.
+Ik zeg de zes punten: wat (havo opdracht 2 en 3, vwo ook 4), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (hulpkaart, buur, ik), het werk (ik kijk de telbladen mee na; opdracht 4 en 5 zijn huiswerk) en klaar (opdracht 5 of een derde tester).
+Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Ik vraag "Hoe controleer je dat je start en stop uit de regel haalt?".
 Havo: opdracht 2 (5 min), 3 (6 min). Vwo: 2 (4 min), 3 (4 min), 4 (3 min). Opstarten en lezen: 1 minuut.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 5 (Python, computer nodig) is huiswerk; opdracht 4 is voor havo huiswerk.
 -->
@@ -306,7 +312,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 5 (
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 (doel 1) anders vinden twee waarnemers een ander getal; een meting is een getal dat iedere waarnemer vindt. 2 (doel 2) de tijd, met een meetregel voor start en stop; dat is gedrag (de tester doet het). 3 (doel 3) 0 + 4 = 4 punten: stelling 1 is antwoord min 1 = 0, stelling 2 is 5 min antwoord = 4. Wie ook zegt dat je het totaal van alle tien maal 2,5 doet, heeft het hele recept.
-Ik sorteer de briefjes op vraag 1. Antwoorden als "dan is het eerlijker" zonder het twee-waarnemers-idee: begin O2.3 met de twee waarnemers van slide 3.
+Na de les noteer ik per vraag het percentage goed en fout. Heeft minder dan 80% vraag 1 goed ("dan is het eerlijker" zonder het twee-waarnemers-idee), dan begin ik O2.3 met de twee waarnemers van slide 3 van O2.2.
 -->
 
 ---

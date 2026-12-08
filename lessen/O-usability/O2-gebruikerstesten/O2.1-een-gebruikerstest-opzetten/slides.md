@@ -31,7 +31,22 @@ Zoals in P.10: wat je ziet en hoort, zonder oordeel.
 VOORKENNIS (0:00 tot 0:03). Ophalen uit P.10 (of uit de test van het eindproject). Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: B. Het is te zien en te tellen. A is wat de notulist denkt dat Ria denkt, C is een mening over het product, D is een oordeel over de tester.
 Vervolgvraag, nog zonder antwoord: "Maar wat zei je tegen de tester voor de test begon, en waarom?" Laat het hangen. Vandaag gaat het over alles wat vóór de eerste tik gebeurt.
+Tweede vraag mondeling, uit F3.2 (een eerdere unit): "Een tester van 15 doet mee. Wie moet er dan ook toestemming geven?" Goed: een ouder of verzorger (onder de 16). Naamstokje, minstens drie seconden wachten, een tweede leerling herhaalt het in eigen woorden.
 Brug uit O1.4: regels en getallen zeggen wat een ontwerp zou moeten kunnen; of echte mensen het kunnen, zie je pas als je het ze laat doen. Ging O1.4 exit-ticket vraag 2 slecht: zet nu één contrastvraag op het bord (#888888 op wit, 3,54 : 1: haalt gewone tekst 4,5 : 1? Nee). Dat kost 1 minuut van het zelfstandig werken.
+-->
+
+---
+
+# Na deze unit evalueer je een interface met een test
+
+- O2.1: een test opzetten
+- O2.2: waarnemen en meten
+- O2.3: resultaten omzetten in verbeterpunten
+- O2.4: twee versies vergelijken (vwo)
+
+<!--
+OVERZICHT (binnen de eerste drie minuten, een halve minuut). Ik klik niet. De voorstructurering van de unit: wat levert hij op en hoe hangen de lessen samen.
+Zeg: "Aan het eind van deze unit kun je een interface evalueren met een test. Eerst plan je de test, dan kijk je en meet je, dan maak je er verbeterpunten van. Vwo vergelijkt daarna twee versies."
 -->
 
 ---
@@ -48,6 +63,7 @@ Klik 0: laat de app zien. Vertel: een boek houd je vast om het te komen ophalen,
 Klik 1: taak A. Voor de klik: "Hoeveel van de zes slagen?" Wisbordje, omhoog. Uitkomst: 6 van 6.
 Klik 2: taak B, dezelfde app. Voor de klik: opnieuw schrijven. Uitkomst: 2 van 6. Laat de leerlingen zeggen waarom: Noor en Mees tikten op Leen af, Daan zocht bij Mijn boeken.
 Vragen die helpen: "Welke taak vertelt je iets over de app?" "Wat stond er in taak A dat de tester hielp?" (de naam van de knop).
+De klas voorspelt, en let op wat taak A bevat dat taak B niet heeft. Na taak B verklaart een leerling het verschil.
 Zeg nog niet "scenario" of "onderzoeksvraag". Eerst zelf laten merken: wat je vraagt, bepaalt wat je vindt.
 -->
 
@@ -71,9 +87,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een taak schrijven als doel in een situatie
-- Een testvraag stellen die je kunt beantwoorden
-- Kiezen wie je test en wat je zegt
+- Schrijven: een taak zonder schermwoorden
+- Opstellen: testvraag met wie, taak, tijd, aantal
+- Kiezen: wie je test, en een draaiboekzin
 
 </Stagger>
 
@@ -113,7 +129,7 @@ clicks: 1
 CONTROLE 1 (0:13 tot 0:14). Doel 1. Wisbordjes, tegelijk omhoog, dan klikken.
 Goed: C. Een doel in een situatie, zonder woorden van het scherm.
 Wie A kiest: dat is een aanwijzing, een stap voor stap. Wie B kiest: dit noemt de pagina bij naam. Wie D kiest: dit is een vraag aan het product, geen taak voor een mens.
-Minder dan 80% goed: slide 6, derde rij, samen nalopen met taak A van slide 3.
+Minder dan 80% goed: slide 7, derde rij, samen nalopen met taak A van slide 4.
 -->
 
 ---
@@ -144,7 +160,7 @@ CONTROLE 2 (0:17 tot 0:18). Doel 2. Wisbordjes, tegelijk omhoog.
 Goed: A. Wie, welke taak, wanneer gelukt, hoeveel.
 Wie B kiest: smaak is niet te toetsen met een taak. Wie C kiest: dit vraagt een mening van een ander, niet wat een gebruiker doet. Wie D kiest: "alles" en "goed" zijn niet te beantwoorden.
 Vervolgvraag: "Wat zou je veranderen aan A als de doelgroep scholieren was?" (de leeftijd, misschien de tijd).
-Minder dan 80% goed: slide 8 klik 3 laten staan en de vier delen aanwijzen.
+Minder dan 80% goed: slide 9 klik 3 laten staan en de vier delen aanwijzen.
 -->
 
 ---
@@ -160,6 +176,7 @@ UITLEG stap 3 (0:18 tot 0:21). Eén nieuw idee: de testers moeten bij de doelgro
 Klik 0: de leden van de bibliotheek. Vraag: "Voor wie is de app?" (60 jaar en ouder). Wie zijn de donkere stippen?
 Klik 1: vijf klasgenoten. Vraag: "Wat leer je van hen?" Ze zijn jong, ze kennen apps, ze weten wat een knop is. Ze slagen vaker dan de echte leden. Plan B uit P.10 mag, maar zeg het dan in het verslag.
 Klik 2: vijf leden uit de doelgroep die de app niet kennen. Waarom vijf? Eén zin: vijf testers vinden ongeveer vier van de vijf problemen (Nielsen en Landauer), en elke tester daarna vindt weinig nieuws. Vwo rekende dit in P.10 al uit; voor havo is dit nieuw. Eén zin over O1.4: bij 60-plussers zijn zien en bewegen vaker een beperking, ook daarom test je met hen.
+De klas voorspelt wat klasgenoten opleveren en let op de donkere stippen (wie slaagt waar). Een leerling verklaart waarom klasgenoten vaker slagen dan de leden.
 Er komt bewust niet bij: een steekproef trekken, statistiek over groepen (vwo, opdracht 3: een zeldzaam probleem).
 -->
 
@@ -175,7 +192,7 @@ clicks: 1
 CONTROLE 3 (0:21 tot 0:22). Doel 3. Wisbordjes, tegelijk omhoog.
 Goed: B. De doelgroep, en mensen voor wie de app nieuw is.
 Wie A kiest: de testers komen niet uit de doelgroep. Wie C kiest: een tester die je helpt of kent, geeft je andere uitkomsten, en je zou zwijgen en toch helpen. Wie D kiest: meer is niet altijd beter, en voor twintig tests heb je geen tijd.
-Minder dan 80% goed: slide 10, klik 1 en 2 naast elkaar leggen.
+Minder dan 80% goed: slide 11, klik 1 en 2 naast elkaar leggen.
 -->
 
 ---
@@ -265,15 +282,18 @@ Alleen verder naar het zelfstandig werken als ongeveer 80% een taak zonder scher
 
 # Nu jij: maak je eigen testplan
 
-- Havo: opdracht 2 met de zinnen erbij
-- Vwo: opdracht 2 en 3a
-- Sneller klaar? Opdracht 4
+- Havo: opdracht 2. Vwo: 2 en 3a
+- Alleen. Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Tweede taak of opdracht 4
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:33 tot 0:45). Alleen starten als controle 5 goed ging. Anders eerst twee taken klassikaal verbeteren.
+ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 5 goed ging. Anders verbeter ik eerst twee taken klassikaal.
+Ik zeg de zes punten: wat (havo opdracht 2 met zinnen, vwo opdracht 2 en 3a), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (hulpkaart, buur, ik), het werk (ik kijk mee bij opdracht 2; 3b en 4 zijn huiswerk) en klaar (een tweede taak of opdracht 4).
 Havo: opdracht 2 (11 min). Vwo: opdracht 2 (8 min) en 3a (3 min). Opstarten en lezen: 1 minuut.
+Wie bij controle 3 tot en met 5 fout had, werkt eerst met mij aan opdracht 2 met de zinnen erbij. Ik vraag "Hoe controleer je dat er geen schermwoord in je taak staat?".
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 3b (Python) en 4 (proefronde met iemand thuis) zijn huiswerk.
 -->
 
@@ -288,7 +308,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 3b 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 (doel 1) Je bent je pas kwijt. Zorg dat er een nieuwe komt. Een doel en een situatie, geen woorden van het scherm. 2 (doel 2) Kunnen leden binnen 3 minuten zonder hulp ... gelukt bij 4 van de 5 testers. Wie, taak, tijd en aantal. 3 (doel 3) Klasgenoten zijn jong en kennen apps, dus ze lopen niet vast waar de doelgroep vastloopt. Zin: ik test de app, niet jou; denk hardop; je mag altijd stoppen; je naam komt niet in het verslag.
-Ik sorteer de briefjes op vraag 1 en 2. Veel leerlingen met een aanwijzing in plaats van een doel: begin O2.2 met één taak verbeteren.
+Na de les noteer ik per vraag het percentage goed en fout. Heeft minder dan 80% vraag 1 goed (een aanwijzing in plaats van een doel), dan begin ik O2.2 met één taak verbeteren.
 -->
 
 ---

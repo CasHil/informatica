@@ -4,9 +4,9 @@ Alle afleidingen zijn nagerekend. Elke grammatica is met een programma vergeleke
 
 ## Opdracht 1
 
-**b.** `T → aS` en `T → bT`
+**b.** (T1) `T → aS` en `T → bT`
 
-**c.** `S → bS`. De eindtoestand: `S → ε`.
+**c.** (T1) `S → bS`. De eindtoestand: `S → ε`.
 
 De hele grammatica:
 
@@ -18,15 +18,15 @@ T → aS
 T → bT
 ```
 
-**d.** S ⇒ aT ⇒ abT ⇒ abaS ⇒ ababS ⇒ abab. Regels: `S → aT`, `T → bT`, `T → aS`, `S → bS`, `S → ε`. Het woord heeft twee a's: even, en de afleiding eindigt in S, de eindtoestand.
+**d.** (T1) S ⇒ aT ⇒ abT ⇒ abaS ⇒ ababS ⇒ abab. Regels: `S → aT`, `T → bT`, `T → aS`, `S → bS`, `S → ε`. Het woord heeft twee a's: even, en de afleiding eindigt in S, de eindtoestand.
 
 Veelgemaakte fouten: de richting omgedraaid (`T → Sa`), de lus `T → bT` niet als regel herkend, de ε-regel vergeten.
 
 ## Opdracht 2
 
-**a.** Twee toestanden S en T. S is de begintoestand en heeft een lus voor a en een pijl b naar T. T is een eindtoestand (regel `T → ε`) en heeft een lus voor a en b.
+**a.** (T1) Twee toestanden S en T. S is de begintoestand en heeft een lus voor a en een pijl b naar T. T is een eindtoestand (regel `T → ε`) en heeft een lus voor a en b.
 
-**b.**
+**b.** (T1)
 
 | woord | toestanden | geaccepteerd? |
 | --- | --- | --- |
@@ -36,9 +36,11 @@ Veelgemaakte fouten: de richting omgedraaid (`T → Sa`), de lus `T → bT` niet
 | ab | S, S, T | ja |
 | het lege woord | S | nee |
 
-**c.** Woorden die minstens één b bevatten (eerst nul of meer a's, dan een b, daarna alles). Reguliere expressie: `a*b[ab]*`. Ook goed: `a*b(a|b)*`.
+**c.** (T2) Woorden die minstens één b bevatten (eerst nul of meer a's, dan een b, daarna alles). Reguliere expressie: `a*b[ab]*`. Ook goed: `a*b(a|b)*`.
 
 ## Opdracht 3
+
+(T2)
 
 | regel | pijl of eindtoestand? | reden |
 | --- | --- | --- |
@@ -52,31 +54,31 @@ Let op wat hier wel en niet uit volgt. "Nee" betekent: deze regel kun je niet re
 
 ## Opdracht 4
 
-**a.** S ⇒ (S)S ⇒ ()S ⇒ ()(S)S ⇒ ()()S ⇒ ()(). Regels: eerst `S → (S)S`, dan `S → ε`, dan `S → (S)S`, `S → ε` en `S → ε`.
+**a.** (T1) S ⇒ (S)S ⇒ ()S ⇒ ()(S)S ⇒ ()()S ⇒ ()(). Regels: eerst `S → (S)S`, dan `S → ε`, dan `S → (S)S`, `S → ε` en `S → ε`.
 
-**b.** S ⇒ (S)S ⇒ ((S)S)S ⇒ (()S)S ⇒ (())S ⇒ (()). Er zijn ook andere volgordes; die zijn goed als elke stap één regel op één S toepast.
+**b.** (T1) S ⇒ (S)S ⇒ ((S)S)S ⇒ (()S)S ⇒ (())S ⇒ (()). Er zijn ook andere volgordes; die zijn goed als elke stap één regel op één S toepast.
 
-**c.** `S → (S)S`: S staat in het midden en erachter. De automaat moet bij elke `(` onthouden dat er een `)` bij hoort, en dat zijn er onbegrensd veel.
+**c.** (T2) `S → (S)S`: S staat in het midden en erachter. De automaat moet bij elke `(` onthouden dat er een `)` bij hoort, en dat zijn er onbegrensd veel.
 
-**d.** Voorbeeld van een goed antwoord: stel dat een eindige automaat met k toestanden alle goede haakjeswoorden accepteert. Neem de k + 1 voorvoegsels `(`<sup>0</sup> tot en met `(`<sup>k</sup>: er zijn k toestanden, dus twee ervan, `(`<sup>i</sup> en `(`<sup>j</sup> met i kleiner dan j, eindigen in dezelfde toestand. Plak `)`<sup>i</sup> erachter: `(`<sup>i</sup>`)`<sup>i</sup> klopt, `(`<sup>j</sup>`)`<sup>i</sup> niet. Dezelfde toestand en dezelfde staart geven hetzelfde antwoord: tegenspraak.
+**d.** (I) Voorbeeld van een goed antwoord: stel dat een eindige automaat met k toestanden alle goede haakjeswoorden accepteert. Neem de k + 1 voorvoegsels `(`<sup>0</sup> tot en met `(`<sup>k</sup>: er zijn k toestanden, dus twee ervan, `(`<sup>i</sup> en `(`<sup>j</sup> met i kleiner dan j, eindigen in dezelfde toestand. Plak `)`<sup>i</sup> erachter: `(`<sup>i</sup>`)`<sup>i</sup> klopt, `(`<sup>j</sup>`)`<sup>i</sup> niet. Dezelfde toestand en dezelfde staart geven hetzelfde antwoord: tegenspraak.
 
 ## Opdracht 5
 
 | | taal | past | reden |
 | --- | --- | --- | --- |
-| a | postcode | patroon | vaste vorm van vier cijfers en twee letters; er is een grens aan wat je onthoudt |
-| b | even aantal b's | patroon | twee toestanden volstaan: even en oneven; er is een grens |
-| c | haakjes die kloppen | grammatica | hoe diep je zit kan elk getal zijn: onbegrensd, past niet in een eindig aantal toestanden |
-| d | evenveel a's als b's | grammatica | je moet onthouden hoeveel a's er waren: onbegrensd (B3.5) |
-| e | tags die netjes sluiten | grammatica | tags kunnen in elkaar zitten, zo diep als je wilt; je moet onthouden welke tag open staat |
-| f | een tijd zoals 9:05 | patroon | vaste vorm: één of twee cijfers, een dubbele punt, twee cijfers: `[0-9][0-9]?:[0-5][0-9]` |
-| g | palindromen | grammatica | de eerste helft moet je onthouden om de tweede helft te vergelijken, en die kan elke lengte hebben |
+| a (T2) | postcode | patroon | vaste vorm van vier cijfers en twee letters; er is een grens aan wat je onthoudt |
+| b (T2) | even aantal b's | patroon | twee toestanden volstaan: even en oneven; er is een grens |
+| c (I) | haakjes die kloppen | grammatica | hoe diep je zit kan elk getal zijn: onbegrensd, past niet in een eindig aantal toestanden |
+| d (I) | evenveel a's als b's | grammatica | je moet onthouden hoeveel a's er waren: onbegrensd (B3.5) |
+| e (T2) | tags die netjes sluiten | grammatica | tags kunnen in elkaar zitten, zo diep als je wilt; je moet onthouden welke tag open staat |
+| f (T2) | een tijd zoals 9:05 | patroon | vaste vorm: één of twee cijfers, een dubbele punt, twee cijfers: `[0-9][0-9]?:[0-5][0-9]` |
+| g (I) | palindromen | grammatica | de eerste helft moet je onthouden om de tweede helft te vergelijken, en die kan elke lengte hebben |
 
 Veelgemaakte fout bij a: "een postcode is lang, dus een grammatica". Lang is niet onbegrensd. Een patroon met een vaste vorm volstaat.
 
 ## Opdracht 6
 
-Eén goede grammatica:
+(I) Eén goede grammatica:
 
 ```text
 S → aSa
@@ -90,6 +92,6 @@ abba: S ⇒ aSa ⇒ abSba ⇒ abba. De laatste stap is `S → ε`. De S staat st
 
 ## Exit-ticket
 
-1. `S → aA`, `A → bA` en `A → ε`.
-2. Een grammatica. Hoe diep je in haakjes zit, kan elk getal zijn; een eindige automaat heeft een eindig geheugen en kan dat niet onthouden. Een regel zoals `S → (S)S` doet het wel. Goed als de leerling "onbegrensd" of "geen grens" noemt.
-3. Eigen antwoord.
+1. (T1) Doel 1. `S → aA`, `A → bA` en `A → ε`. Veelgemaakte fouten: de ε-regel vergeten (A is dan geen eindtoestand), of de richting omgedraaid (`A → Sa`).
+2. (I) Doel 2 en 3. Een grammatica. Hoe diep je in haakjes zit, kan elk getal zijn; een eindige automaat heeft een eindig geheugen en kan dat niet onthouden. Een regel zoals `S → (S)S` doet het wel. Goed als de leerling "onbegrensd" of "geen grens" noemt. Veelgemaakte fout: "een automaat is te klein" of "te groot" zonder het begrip "geen grens".
+3. Eigen antwoord, geen label.

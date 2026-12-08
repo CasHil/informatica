@@ -25,19 +25,19 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. in een systeem de onderdelen van een regelkring aanwijzen (sensor, regelaar met doel, actuator, proces) en uitleggen waarom een kring een verstoring corrigeert die een vast schema niet kent;
-2. een aan/uit-regelaar schrijven als functie `regel(temperatuur)` die 1 of 0 teruggeeft, en voorspellen wat hij geeft bij een gegeven meting;
-3. uit een grafiek van meting en verwarming aflezen wat de regelaar doet (hoogste waarde, aantal keer schakelen) en verklaren waarom de temperatuur om het doel schommelt.
+1. in een systeem de onderdelen van een regelkring (sensor, regelaar met doel, actuator, proces) **aanwijzen** (begrijpen). Je laat het zien door op je wisbordje te kiezen welk onderdeel de verstoring het eerst merkt en wat er bij een koudere dag verandert (controle 1 en 4), en in het exit-ticket de onderdelen te noemen;
+2. **voorspellen** wat de aan/uit-regelaar `regel(temperatuur)` teruggeeft, 1 of 0, bij een gegeven meting (toepassen). Je laat het zien door de uitkomst bij vier metingen op te schrijven (controle 2 en 5, en exit-ticket vraag 2);
+3. **verklaren** waarom de temperatuur bij aan/uit regelen om het doel schommelt, met de grafiek van meting en verwarming erbij (begrijpen). Je laat het zien door bij controle 3 de juiste zin te kiezen en in het exit-ticket in een of twee zinnen de traagheid van de verwarming te noemen.
 
 Waarom dit ertoe doet: thermostaten, cruisecontrol, koelkasten en de lamp die zich aan het daglicht aanpast zijn allemaal zo gebouwd. Wie de kring ziet, kan hem bouwen en weet waarom hij soms schommelt.
 
-De doelen komen op slide 5, na de ontdekking. Dat is een bewuste keuze: de leerlingen zien eerst dat een vast schema blind is en kijken niet, daarna geef ik het idee een naam en zeg ik wat ze ermee gaan kunnen.
+De doelen komen op slide 5, na de ontdekking. Dat is een bewuste keuze: de leerlingen zien eerst dat een vast schema blind is en kijken niet, daarna geef ik het idee een naam en zeg ik wat ze ermee gaan kunnen. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Min | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- | --- |
-| 0:00 | 4 | Voorkennis activeren | 2 | Ophaalvraag over ijken, wisbordjes | Schrijft een letter, steekt op |
+| 0:00 | 4 | Voorkennis activeren | 2 | Ophaalvraag over ijken, wisbordjes, en een mondelinge traceervraag over een functie | Schrijft een letter, steekt op |
 | 0:04 | 9 | Ontdekken | 3, 4 | Twee plannen voor een kamer, drie klikken, de naam regelkring | Voorspelt waar de temperatuur eindigt, zegt waarom plan 2 werkt |
 | 0:13 | 1 | Leerdoelen | 5 | Benoemt de drie doelen en het waarom | Luistert |
 | 0:14 | 5 | Uitleg stap 1 (de kring) | 6, 7 | Bouwt de kring op, controle 1 | Zegt de volgende stap voor, schrijft, steekt op |
@@ -47,18 +47,21 @@ De doelen komen op slide 5, na de ontdekking. Dat is een bewuste keuze: de leerl
 | 0:35 | 11 | Zelfstandig werken | 14 | Loopt rond, begint bij de twijfelaars | Werkblad opdracht 2 en 3 |
 | 0:46 | 4 | Afsluiting | 15, 16 | Exit-ticket, vooruitblik | Vult briefje in |
 
-Tijdsom: 4 + 9 + 1 + 5 + 6 + 5 + 5 + 11 + 4 = 50 minuten.
+Totale tijd: 4 + 9 + 1 + 5 + 6 + 5 + 5 + 11 + 4 = 50 minuten.
+
+Het langste stuk uitleg achter elkaar is het voordoen van de code op slide 8: 4 minuten. Daarna doet de klas controle 2.
 
 Loopt de les uit: sla controle 4 (slide 12) over (de kou-redenering zit al in slide 3, klik 3) en kort het zelfstandig werken in tot opdracht 2; opdracht 3 wordt huiswerk (havo ongeveer 4 minuten erbij, vwo ongeveer 7 minuten). Controle 1, 2, 3 en 5 en het exit-ticket sla ik nooit over.
 
 ## Voorkennis activeren
 
-**Slide 2, 4 minuten.** Eén ophaalvraag uit M1.4: de sensor geeft ruw 220, 0 graden is 140 en 40 graden is 268. Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
+**Slide 2, 4 minuten.** Eén ophaalvraag uit M1.4: de sensor geeft ruw 220, 0 graden is 140 en 40 graden is 268. Dat is een rekenvraag: de klas volgt de omrekening van ruw naar graden stap voor stap. Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
 
 - Goed antwoord: A (25 graden): 220 min 140 is 80, keer 40 is 3200, gedeeld door 128 is 25.
 - B (80): de leerling vergeet de verhouding.
 - C (35): hij rekent met de ruwe waarde 252 van M1.4.
 - D (20): hij rekent met de ruwe waarde 204 van M1.4.
+- Tweede vraag, mondeling, uit D1.10 en D1.11: "Wat geeft `dubbel(7)` terug bij `def dubbel(x): return x * 2`?" Veertien. Ik wacht minstens drie seconden, kies de leerling met een naamstokje en laat een tweede leerling het antwoord in eigen woorden herhalen. Wie "x * 2" of "7" zegt, ziet nog niet dat een functie een waarde teruggeeft: dat heb ik straks nodig bij `regel`.
 - Brugzin: "Vandaag gebruiken we die graden om iets te besturen: de verwarming van een kamer."
 
 ## Uitleg in kleine stappen
@@ -80,11 +83,15 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 4. Klik 3: plan 2 op de koude dag eindigt op 20,0, zonder dat iemand iets heeft aangepast. "Hoe weet plan 2 dat het koud is?" Het kijkt naar de thermometer.
 5. Slide 4: de naam regelkring.
 
+Dit is voorspellen, waarnemen, verklaren. De klas let op waar de lijn na een uur eindigt en of iemand iets heeft aangepast. Aan het eind verklaart een leerling waarom plan 2 de kou wel aankan.
+
+**Verbinding:** op slide 4 zet ik de regelkring naast het voetgangerslicht van M2.1 (reageren op een knop, of op iets wat het systeem zelf veroorzaakt), en op slide 8 koppel ik de regel met `(ruw - 140) * 40 / 128` aan de ijking van M1.4.
+
 Ik zeg tot slide 4 niets over onderdelen. Vragen die helpen: "Wat doet plan 2 anders?", "Wat moet plan 1 weten om te kunnen werken?"
 
 ## Voordoen (hardop denken)
 
-**Slide 8, 4 minuten.** De aan/uit-regelaar. Eén klik per denkstap, ik zeg:
+**Slide 8, 4 minuten.** De aan/uit-regelaar. Eén klik per denkstap. Ik loop de code regel voor regel na en noem de waarden hardop, bijvoorbeeld "temperatuur is 17,5, dat is kleiner dan 20, dus `regel` geeft 1". Haakt een leerling af, dan laat ik hem op het bord de waarde van `temperatuur` en de uitkomst van `regel` in een tabelletje zetten. Ik zeg:
 
 | Klik | Wat ik zeg |
 | --- | --- |
@@ -96,11 +103,11 @@ Ik zeg tot slide 4 niets over onderdelen. Vragen die helpen: "Wat doet plan 2 an
 
 Ik wijs erop dat er geen variabele `toestand` is: de meting zegt alles. In M2.1 had het voetgangerslicht geheugen nodig omdat dezelfde knop verschillend moest reageren.
 
-**Slide 10, 3 minuten.** Eerst voorspellen: "Teken op je wisbordje hoe de temperatuur gaat lopen, vanaf 15." Klik 1: de curve. Klik 2: de hoogste temperatuur, 21,9: "Waarom gaat het door het doel heen?" De verwarming gaat bij 20 uit, maar is nog warm en de kamer warmt nog even door. Klik 3: 7 keer aan of uit in een uur.
+**Slide 10, 3 minuten.** Eerst voorspellen: "Teken op je wisbordje hoe de temperatuur gaat lopen, vanaf 15." De klas let op de top van de curve en op de strook van de verwarming. Een leerling verklaart waarom de temperatuur door het doel gaat. Klik 1: de curve. Klik 2: de hoogste temperatuur, 21,9: "Waarom gaat het door het doel heen?" De verwarming gaat bij 20 uit, maar is nog warm en de kamer warmt nog even door. Klik 3: 7 keer aan of uit in een uur.
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vijf controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -122,16 +129,27 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 14, 11 minuten.** Alleen starten als controle 3 tot en met 5 goed gingen. Anders eerst opdracht 1b klassikaal en de tijd inkorten.
+**Slide 14, 11 minuten.** Begin pas als controle 3 tot en met 5 goed gingen. Gingen ze niet goed, doe dan eerst opdracht 1b klassikaal en kort de tijd in.
 
-| Opdracht | Inhoud | Minuten | Havo | Vwo |
-| --- | --- | --- | --- | --- |
-| 2a tot en met 2d | Regelkringen herkennen in drie systemen en een kring tegenover een vast schema | 5 | in de les | in de les |
-| 2e | Waarom is een vast schema soms prima? | 2 | extra | in de les |
-| 3a | De regelaar volgen: ruw naar graden naar 1 of 0 | 4 | in de les | in de les |
-| 3b | Wat doet ruis bij een meting vlak bij het doel? | 3 | extra | huiswerk |
-| 4 | `regelkring.py` draaien, een koude dag en een ander doel proberen | 15, met computer | huiswerk (klaar? in de les) | huiswerk |
-| 5 | Minder vaak meten (`sleep(5000)`) en een idee voor minder slingeren | 15, met computer | extra | huiswerk |
+De instructie telt mee in de elf minuten en staat ook op de slide:
+
+- Wat: havo opdracht 2a tot en met 2d en 3a; vwo opdracht 2a tot en met 2e en 3a. Vond je opdracht 1b lastig, begin dan daar.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: elf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 4 met de computer.
+
+| Opdracht | Soort | Inhoud | Minuten | Havo | Vwo |
+| --- | --- | --- | --- | --- | --- |
+| 2a tot en met 2d | verdieping | Regelkringen herkennen in drie systemen en een kring tegenover een vast schema | 5 | in de les | in de les |
+| 2e | verdieping | Waarom is een vast schema soms prima? | 2 | extra | in de les |
+| 3a | vastzetting | De regelaar volgen: ruw naar graden naar 1 of 0 | 4 | in de les | in de les |
+| 3b | verdieping | Wat doet ruis bij een meting vlak bij het doel? | 3 | extra | huiswerk |
+| 4 | vastzetting | `regelkring.py` draaien, een koude dag en een ander doel proberen | 15, met computer | huiswerk (klaar? in de les) | huiswerk |
+| 5 | synthese | Minder vaak meten (`sleep(5000)`) en een idee voor minder slingeren | 15, met computer | extra | huiswerk |
+
+Wie bij controle 3, 4 of 5 fout had, werkt de eerste minuten met mij aan opdracht 1b (de makkelijkste opdracht) en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 vraag ik "Hoe controleer je dat?" (zit er een pijl terug van het resultaat naar de sensor?) en bij 3a "Wat is je volgende stap?".
 
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Computers gaan pas aan bij wie klaar is met opdracht 2 en 3: opstarten kost al snel twee minuten.
 
@@ -147,33 +165,41 @@ In de les past dit: havo 5 plus 4 is 9 minuten, vwo 5 plus 2 plus 4 is 11 minute
 2. DOEL is 20. Wat geven `regel(19.9)` en `regel(20.0)`? (doel 2; antwoord: 1 en 0)
 3. Waarom schommelt de temperatuur bij aan/uit regelen? (doel 3; antwoord: de verwarming reageert traag, dus de kamer warmt na het uitzetten nog door en koelt na het aanzetten nog even af)
 
-Na de les sorteer ik de briefjes op vraag 3. Slide 16 is de vooruitblik: in de nagebootste kamer was een minuut meten genoeg, bij een slagboom of een robot is een seconde te laat. Dat is M2.3.
+Na de les noteer ik per antwoord het percentage. Vraag 1: alle drie en de terugkoppeling goed … %, onderdelen zonder terugkoppeling … %, anders … %. Vraag 2: 1 en 0 … %, 1 en 1 … %, anders … %. Vraag 3: traagheid genoemd … %, "de regelaar maakt een fout" … %, anders … %. Is minder dan 80% goed bij vraag 3, dan laat ik aan het begin van M2.3 eerst slide 10 van deze les zien en een leerling verklaren waarom de temperatuur door het doel gaat. Is minder dan 80% goed bij vraag 2, dan laat ik daar `regel(20.1)` en `regel(19.99)` op het bord invullen.
+
+Slide 16 is de vooruitblik: in de nagebootste kamer was een minuut meten genoeg, bij een slagboom of een robot is een seconde te laat. Dat is M2.3.
 
 ## Differentiatie havo/vwo
 
-- **Havo:** opdracht 2a tot en met 2d en 3a in de les. Slingeren herkennen en verklaren in woorden. Geen wiskunde bij de traagheid.
-- **Vwo:** opdracht 2e in de les: een vast schema is soms goed genoeg. Opdracht 3b als huiswerk: ruis vlak bij het doel laat de verwarming heen en weer schakelen (terug naar M1.4: middelen). Opdracht 5: wat gebeurt er als je maar eens in de 5 minuten meet, en een eigen idee om minder te slingeren.
+- **Havo:** opdracht 2a tot en met 2d (verdieping) en 3a (vastzetting) in de les. Slingeren herkennen en verklaren in woorden. Geen wiskunde bij de traagheid.
+- **Vwo:** opdracht 2e (verdieping) in de les: een vast schema is soms goed genoeg. Opdracht 3b (verdieping) als huiswerk: ruis vlak bij het doel laat de verwarming heen en weer schakelen (terug naar M1.4: middelen). Opdracht 5 (synthese): wat gebeurt er als je maar eens in de 5 minuten meet, en een eigen idee om minder te slingeren.
 - **Sneller klaar (beide):** opdracht 4 in de les, op de micro:bit als er een staat.
 - **Meer steun nodig:** opdracht 1b, en slide 6 op het bord naast het werkblad.
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een regelaar moet weten waarom het koud is | Antwoord A of B bij controle 4 | Slide 3, klik 3: plan 2 kent de kou niet, hij ziet alleen de meting |
-| De regelaar stuurt de sensor | Antwoord C bij controle 1 | Slide 6: de pijl gaat van sensor naar regelaar, niet andersom |
-| Aan/uit regelen houdt het precies op 20 | Antwoord A bij controle 3 | Slide 10: de curve gaat door het doel heen |
-| Slingeren betekent een fout in de code | Antwoord B bij controle 3 | De regelaar doet wat zijn code zegt; de traagheid zit in de verwarming |
-| `<` en `<=` doen hetzelfde | `regel(20.0)` geeft 1 bij controle 2 | `20.0 < 20` is False; bij een kommagetal valt de grens zelden samen |
-| Een vast schema is nooit goed | Zegt dit bij opdracht 2e | Waar de wereld voorspelbaar is, is een vast schema simpel en goedkoop |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Regelkring | regelkring | Een systeem waarin de sensor meet wat de actuator veroorzaakt | De thermostaat van een kamer | Een tuinlamp met een klok |
+| Regelaar | regelaar | Het deel dat de meting met het doel vergelijkt en beslist | De functie `regel(temperatuur)` | De verwarming zelf |
+| Terugkoppeling | terugkoppeling | Wat de actuator doet, meet de sensor weer | De kamer die warmer wordt en dat de thermometer meldt | De pijl van regelaar naar actuator |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een regelaar moet weten waarom het koud is | Antwoord A of B bij controle 4 | Slide 3 laten voorspellen voordat plan 2 verschijnt | Slide 3, klik 3: plan 2 kent de kou niet, hij ziet alleen de meting | Hypothese |
+| De regelaar stuurt de sensor | Antwoord C bij controle 1 | Op slide 6 per klik de pijl benoemen | Slide 6: de pijl gaat van sensor naar regelaar, niet andersom | Hypothese |
+| Aan/uit regelen houdt het precies op 20 | Antwoord A bij controle 3 | Op slide 10 eerst laten voorspellen | Slide 10: de curve gaat door het doel heen | Hypothese |
+| Slingeren betekent een fout in de code | Antwoord B bij controle 3 | Zeggen dat de code doet wat hij zegt | De regelaar doet wat zijn code zegt; de traagheid zit in de verwarming | Hypothese |
+| `<` en `<=` doen hetzelfde | `regel(20.0)` geeft 1 bij controle 2 | De grens bewust in de vraag zetten (slide 9) | `20.0 < 20` is False; bij een kommagetal valt de grens zelden samen | Hypothese |
+| Een vast schema is nooit goed | Zegt dit bij opdracht 2e | Opdracht 2d laat zowel kring als schema zien | Waar de wereld voorspelbaar is, is een vast schema simpel en goedkoop | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- M2.2` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
-- `materiaal/`: `sim_microbit.py` (identieke kopie van het bestand van M1.1), `kamer_wereld.py` (de nagebootste kamer met verwarming) en `regelkring.py` (opdracht 4 en 5). Zet alle drie in één map; `python3 regelkring.py` werkt op elke computer met Python 3.11 of nieuwer, ook in Thonny. In de nabootsing is 1 seconde slapen 1 minuut in de kamer; na 60 minuten stopt het programma met een samenvatting. De uitkomsten zijn elke run gelijk. Op een echte micro:bit kopieer je alleen het programma vanaf `DOEL = 20`.
-- Met hardware (optioneel): een micro:bit met een temperatuursensor op pin0 (bijvoorbeeld een TMP36) en een verwarmingselement of lampje op pin1 via een transistor of relais, in een afgesloten doos. Geen netspanning aan de leerlingopstelling. Laat de sensor eerst ijken zoals in M1.4: de getallen 140 en 128 in het programma horen bij de nagebootste sensor.
+- Wisbordjes en stiften voor de controlemomenten (alle doelen), briefjes voor het exit-ticket.
+- `materiaal/`: `sim_microbit.py` (identieke kopie van het bestand van M1.1), `kamer_wereld.py` (de nagebootste kamer met verwarming) en `regelkring.py` (opdracht 4 en 5; dient doel 2 en 3). Zet alle drie in één map; `python3 regelkring.py` werkt op elke computer met Python 3.11 of nieuwer, ook in Thonny. In de nabootsing is 1 seconde slapen 1 minuut in de kamer; na 60 minuten stopt het programma met een samenvatting. De uitkomsten zijn elke run gelijk. Op een echte micro:bit kopieer je alleen het programma vanaf `DOEL = 20`.
+- Met hardware (optioneel, dient doel 2): een micro:bit met een temperatuursensor op pin0 (bijvoorbeeld een TMP36) en een verwarmingselement of lampje op pin1 via een transistor of relais, in een afgesloten doos. Geen netspanning aan de leerlingopstelling. Laat de sensor eerst ijken zoals in M1.4: de getallen 140 en 128 in het programma horen bij de nagebootste sensor.
 - Er staan geen foutmeldingen op de slides, dus er is geen verschil met oudere Python-versies.
 - nakijken: dat `pin1.write_digital(1)` op de micro:bit de pin op 3,3 V zet en dat een pin maar weinig stroom kan leveren (microbit-micropython.readthedocs.io, pagina "Pins"); een verwarming of lamp hoort dus via een transistor of module te lopen.
 - De kamer is een model (traagheid 0,1 per minuut, afkoeling 0,03 per graad verschil per minuut, verwarming geeft 0,01 graad per procent per minuut). Het is verzonnen en niet bedoeld als natuurkunde, wel zodat een uur in 60 stappen past. Dezelfde regels staan in `regelaar.py` van M2.7.

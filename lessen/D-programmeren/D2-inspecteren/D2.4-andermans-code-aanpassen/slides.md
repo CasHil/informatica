@@ -34,6 +34,7 @@ Goed is B: een uitbreiding die zelf goed werkt, kan iets anders stukmaken. Dat z
 Wie A kiest, is dat vergeten. Wie C kiest, gelooft een programma dat bij één voorbeeld werkt. Wie D kiest, haalt soorten testgevallen en momenten door elkaar.
 Vervolgvraag mondeling: "Wie voerde die tests in het practicum uit?" Jijzelf, met de hand. "En sinds vorige les?" De computer, met assert.
 Brug: "In het practicum was het jouw programma. Je wist waar alles stond. Vandaag krijg je het programma van iemand anders."
+Tweede vraag mondeling, uit D1.17, als traceervraag: op het bord een lijst `groep` met twee personen (Sam 30, Lot 8), `som = 0`, een lus over `groep` en `som = som + persoon["leeftijd"]`. "Wat is som na de lus?" Goed: 38. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Wie 30 of 8 zegt, ziet maar één persoon. Dan loop ik de lus eerst met de klas na.
 -->
 
 ---
@@ -139,7 +140,7 @@ const standenO = [
 
 <!--
 ONTDEKKEN (0:05 tot 0:09). Vijf tests: drie die Sam al had, twee nieuwe voor de wens. Werkblad, opdracht Ontdekken b: de leerlingen vullen per plek in wat er gebeurt.
-Vóór elke klik: "Welke tests gaan mis op deze plek?" Eerst voorspellen, dan klikken.
+Vóór elke klik: "Welke tests gaan mis op deze plek?" Eerst voorspellen, dan klikken. De klas let op de lijst met tests: welke worden rood, en welk getal komt er dan uit?
 Klik 1, plek A: de nieuwe tests kloppen niet. "Hoe kan dat? De regel staat er toch?" Laat een leerling hardop sporen: bedrag wordt 0, en de regel erna maakt er weer 4 van.
 Klik 2, plek B: vier tests kloppen. Een kind van 3 met een pas betaalt min 1 euro: het zwembad betaalt de peuter. Laat dat even hangen. "Als ik alleen de test zonder pas had gedaan?" Dan had ik gedacht dat het af was.
 Klik 3, plek C: alle vijf goed.
@@ -167,9 +168,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een onbekend programma verkennen met functiekaarten
-- De plek voor een verandering aanwijzen
-- Klein veranderen, met tests als vangnet
+- Verkennen: per functie de kaart invullen
+- Aanwijzen: functie en regel noemen, met uitleg
+- Doorvoeren: tests vóór en na uitvoeren
 
 </Stagger>
 
@@ -258,7 +259,7 @@ const stappenP = [
 VOORDOEN, hardop denken (0:17 tot 0:21). Uitleg stap 2. Eén nieuw idee: de plek zoek je vanaf de wens. Welke functie gaat hierover? Volg de aanroep, en spoor dan alleen die functie.
 De wens: een groep van 5 of meer personen krijgt 3 euro korting op het totaal.
 Klik 0: "Waar zou jij beginnen te zoeken? Niet bij regel 1. Ik begin bij wat ik op het scherm zie veranderen."
-Vóór klik 1 en vóór klik 2 zegt de klas welke functie het is; daarna klik ik.
+Vóór klik 1 en vóór klik 2 zegt de klas welke functie het is; daarna klik ik. Een leerling verklaart waarom het die functie is.
 Klik 1: de tekst Totaal staat op regel 27. De zoekfunctie van de editor vindt die tekst, maar zegt niet of je op de goede plek bent: bon print alleen wat totaal teruggeeft.
 Klik 2: volg de aanroep naar totaal.
 Klik 3: sporen, alleen deze vijf regels. Noor 5, Daan 4, Yara 0. Regel 17 geeft 9 terug. Dat klopt met de bon.
@@ -313,7 +314,7 @@ const standenT = [
 <!--
 VOORDOEN, hardop denken (0:23 tot 0:27). Uitleg stap 3. Eén nieuw idee: de tests zijn je vangnet. De bestaande tests eerst, dan de nieuwe test uit de wens, dan één kleine verandering, dan alle tests opnieuw.
 Klik 0: "Eerst voer ik uit wat er al is. Gaat er straks iets mis, dan ligt het aan mij. En ik bewaar een kopie, zoals in het practicum."
-Vóór klik 1: "De wens zegt: vanaf 5 personen. Welke twee groepen test ik?" De rand, als paar: 4 en 5 (D2.3).
+Vóór klik 1: "De wens zegt: vanaf 5 personen. Welke twee groepen test ik?" De rand, als paar: 4 en 5 (D2.3). De klas voorspelt welke test niet klopt en let op de lijst met tests; na klik 1 verklaart een leerling waarom die ene test rood is.
 Klik 1: vier en vijf zijn lijsten met vier en vijf volwassenen zonder pas (ze staan in de antwoorden). Vier keer 6 is 24. Vijf keer 6 is 30, min 3 is 27. Dat haal ik uit de wens, niet uit de code. De laatste klopt nog niet: ik weet nu dat mijn test een fout kan vinden.
 Klik 2: de verandering, op regel 17 en 18. "De naam som zou ik zelf anders kiezen. Maar dat is een andere klus: opknappen doe ik niet tegelijk."
 Klik 3: alle tests opnieuw.
@@ -401,7 +402,7 @@ De wens: wie 65 jaar of ouder is, betaalt 5 euro. Een pas geeft ook dan 1 euro k
 1c: de plek, alleen (jij doet).
 CONTROLE 4 op het wisbordje: "Na welke regel zet je de twee nieuwe regels? Schrijf ook de test op voor een senior met een pas." Goed: na regel 6 (na regel 4 is ook goed), en prijs(70, True) == 4.
 Wie "na regel 10" of "na regel 8" schrijft, doet de vorige verandering na. Wie bij de senior met pas 5 verwacht, heeft de tweede zin van de wens niet gebruikt.
-Dan pas klikken. Klik 1: de regels onderaan. Eén test klopt niet. Klik 2: na regel 6. Alles goed.
+Dan pas klikken. De klas let op welke test rood wordt. Klik 1: de regels onderaan. Eén test klopt niet. Klik 2: na regel 6. Alles goed.
 "Vorige keer was onderaan goed. Nu niet. Waarom?" De regel voor gratis moest de pas overschrijven. De regel voor senioren moet vóór de pas komen.
 Minder dan 80% goed bij het wisbordje: eerst samen prijs(70, True) sporen met de regels onderaan, dan pas de demo.
 -->
@@ -410,15 +411,18 @@ Minder dan 80% goed bij het wisbordje: eerst samen prijs(70, True) sporen met de
 
 # Nu jij: bouw de wens, met vangnet
 
-- Opdracht 2: eerst tests, dan de regels
-- Havo: daarna opdracht 3a en 3b
-- Vwo: daarna opdracht 4a en 4b
+- Eerst opdracht 2; daarna havo 3, vwo 4
+- Alleen; eerste twee minuten geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Ik kijk mee. Klaar? Opdracht 6
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 4 goed ging. Anders bouw ik opdracht 2 klassikaal op mijn scherm.
+Ik zeg de zes punten: wat (opdracht 2, daarna havo 3a en 3b, vwo 4a en 4b), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer van tien minuten), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat huiswerk is, zeg ik erbij) en klaar (opdracht 6).
 Schermen omhoog: zwembad.py staat open. Eerst een kopie bewaren onder een nieuwe naam.
+Wie bij controle 4 onder de balk bleef, werkt eerst met mij aan opdracht 2.
 Ik loop eerst langs de leerlingen die bij controle 4 "na regel 10" schreven.
 Mijn vaste vragen: "Heb je de tests uitgevoerd vóór je iets veranderde?" "Welke functie maakt dit getal?" "Wat doen de regels vóór en na jouw plek met bedrag?" "Welke tests voer je nu uit?"
 Huiswerk: havo opdracht 3c tot en met 3e. Vwo opdracht 3, de rest van opdracht 4 en opdracht 5. Klaar? Opdracht 6.

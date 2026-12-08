@@ -4,7 +4,7 @@ Bronnen: AVG (Verordening (EU) 2016/679) en autoriteitpersoonsgegevens.nl. nakij
 
 ## Opdracht 1
 
-| situatie | goede wens | recht |
+(T1) | situatie | goede wens | recht |
 | --- | --- | --- |
 | 1 | Ik wil zien wat ze van me hebben | Inzage (art. 15) |
 | 2 | Ik wil het laten verbeteren | Rectificatie (art. 16) |
@@ -16,7 +16,7 @@ Alle wensen in eigen woorden zijn goed. Bij 4 kan een leerling "weg" schrijven: 
 
 ## Opdracht 2
 
-| gegeven | P of N | * |
+(T1) | gegeven | P of N | * |
 | --- | --- | --- |
 | Noors voornaam en klas | P | |
 | Het aantal vermiste fietsen vorige maand: 14 | N | |
@@ -31,7 +31,7 @@ Toelichting: een groepsgemiddelde of een aantal zegt niets over één herkenbaar
 
 ## Opdracht 3
 
-| situatie | reden |
+(T1) | situatie | reden |
 | --- | --- |
 | Pakket naar je adres | een overeenkomst uitvoeren |
 | Facturen zeven jaar bewaren | een wet (nakijken: zeven jaar is de fiscale bewaartermijn) |
@@ -39,32 +39,32 @@ Toelichting: een groepsgemiddelde of een aantal zegt niets over één herkenbaar
 
 ## Opdracht 4
 
-**a.** Bijvoorbeeld: "Onderwerp: verzoek om inzage (artikel 15 AVG). Ik ben Noor. Mijn account is noor@example.org."
+**a.** (T1) Bijvoorbeeld: "Onderwerp: verzoek om inzage (artikel 15 AVG). Ik ben Noor. Mijn account is noor@example.org."
 
-**b.** Bijvoorbeeld: "Ik wil een kopie van alle persoonsgegevens die u van mij hebt. Ik wil ook weten waarvoor u ze gebruikt, met wie u ze deelt, hoe lang u ze bewaart en waar ze vandaan komen." De kopie en minstens drie van de vier vragen: waarvoor, met wie gedeeld, hoe lang bewaard, waar vandaan. Mag ook noemen: of er geautomatiseerd wordt besloten (art. 15 lid 1 sub h), maar dat komt niet op de slide.
+**b.** (T2) Bijvoorbeeld: "Ik wil een kopie van alle persoonsgegevens die u van mij hebt. Ik wil ook weten waarvoor u ze gebruikt, met wie u ze deelt, hoe lang u ze bewaart en waar ze vandaan komen." De kopie en minstens drie van de vier vragen: waarvoor, met wie gedeeld, hoe lang bewaard, waar vandaan. Mag ook noemen: of er geautomatiseerd wordt besloten (art. 15 lid 1 sub h), maar dat komt niet op de slide.
 
-**c.** Een kopie van haar identiteitsbewijs, met BSN en pasfoto afgeschermd (nakijken: AP-advies). Termijn: binnen een maand (art. 12 lid 3).
+**c.** (T1) Een kopie van haar identiteitsbewijs, met BSN en pasfoto afgeschermd (nakijken: AP-advies). Termijn: binnen een maand (art. 12 lid 3).
 
-**d.** Een herinnering sturen en daarna een klacht indienen bij de Autoriteit Persoonsgegevens. Noor kan ook naar de rechter. Het bedrijf mag de termijn alleen verlengen met hooguit twee maanden (dus tot drie maanden) als het dat binnen de eerste maand meldt, met een reden. Zonder zo'n bericht is de maand verstreken en kan Noor de klacht indienen. Heeft het bedrijf wel verlengd, dan moet ze nog wachten. nakijken: art. 12 lid 3, art. 77 en 79.
+**d.** (T2) Een herinnering sturen en daarna een klacht indienen bij de Autoriteit Persoonsgegevens. Noor kan ook naar de rechter. Het bedrijf mag de termijn alleen verlengen met hooguit twee maanden (dus tot drie maanden) als het dat binnen de eerste maand meldt, met een reden. Zonder zo'n bericht is de maand verstreken en kan Noor de klacht indienen. Heeft het bedrijf wel verlengd, dan moet ze nog wachten. nakijken: art. 12 lid 3, art. 77 en 79.
 
 ## Opdracht 5 (vwo)
 
-**a.** Redelijk. Het recht op vergetelheid heeft grenzen: als het bedrijf een andere grondslag heeft voor een gegeven, zoals een wet die bewaren eist, hoeft het niet te wissen (art. 17 lid 3). De factuur mag dus blijven, de nieuwsbrief en het klantprofiel hebben die grondslag niet meer als Noor zich afmeldt. nakijken: de zeven jaar (fiscale bewaarplicht) en de uitzonderingen in art. 17 lid 3.
+**a.** (I) Redelijk. Het recht op vergetelheid heeft grenzen: als het bedrijf een andere grondslag heeft voor een gegeven, zoals een wet die bewaren eist, hoeft het niet te wissen (art. 17 lid 3). De factuur mag dus blijven, de nieuwsbrief en het klantprofiel hebben die grondslag niet meer als Noor zich afmeldt. nakijken: de zeven jaar (fiscale bewaarplicht) en de uitzonderingen in art. 17 lid 3.
 
-**b.** Wel: nieuwsbrief en klantprofiel (reclame) wissen. Niet: de factuur zolang de wet bewaren eist.
+**b.** (T2) Wel: nieuwsbrief en klantprofiel (reclame) wissen. Niet: de factuur zolang de wet bewaren eist.
 
-**c.** Bijvoorbeeld: een wet eist bewaren (belastinggegevens, medisch dossier), je gegevens zijn nodig voor een rechtszaak, of je hebt iets gepubliceerd waar iemand anders recht op heeft (vrijheid van meningsuiting). Eén goed voorbeeld is genoeg.
+**c.** (I) Bijvoorbeeld: een wet eist bewaren (belastinggegevens, medisch dossier), je gegevens zijn nodig voor een rechtszaak, of je hebt iets gepubliceerd waar iemand anders recht op heeft (vrijheid van meningsuiting). Eén goed voorbeeld is genoeg.
 
 ## Opdracht 6
 
-Eigen onderzoek. Goed antwoord: noemt de verantwoordelijke, minstens één grondslag (bijvoorbeeld overeenkomst of toestemming) en waar je inzage vraagt. Is de tekst onduidelijk, dan is dat zelf een bevinding.
+(T2) Eigen onderzoek. Goed antwoord: noemt de verantwoordelijke, minstens één grondslag (bijvoorbeeld overeenkomst of toestemming) en waar je inzage vraagt. Is de tekst onduidelijk, dan is dat zelf een bevinding.
 
 ## Exit-ticket
 
-1. Recht op vergetelheid (wissen, art. 17).
-2. Een reden uit de wet om gegevens te gebruiken: overeenkomst, wet of toestemming.
-3. Twee van: wie je bent; de kopie; waarvoor, met wie, hoe lang, waar vandaan; bewijs van identiteit; termijn.
-4. Eigen antwoord; sorteer op vraag 2.
+1. (R) Doel 1. Recht op vergetelheid (wissen, art. 17). Fout: inzage (kijken, niet wissen) of rectificatie (verbeteren).
+2. (R) Doel 2. Een reden uit de wet om gegevens te gebruiken: overeenkomst, wet of toestemming. Fout: alleen "toestemming" noemen alsof het de enige reden is, of "een reden van het bedrijf zelf".
+3. (R) Doel 3. Twee van: wie je bent; de kopie; waarvoor, met wie, hoe lang, waar vandaan; bewijs van identiteit; termijn. Fout: alleen "mijn naam" of "mijn klacht".
+4. Eigen antwoord; geen label.
 
 ## Veelgemaakte fouten
 

@@ -31,6 +31,7 @@ clicks: 1
 VOORKENNIS (0:00 tot 0:03). Ophalen uit R1.2: de modelregel temp = temp - factor * (temp - kamer). Iedereen schrijft een letter op het wisbordje, op mijn teken tegelijk omhoog. Daarna klikken.
 Goed is B: 80 min 0,1 keer 60 is 74. Wie A kiest, neemt 10% van 80: de factor hoort bij het verschil met de kamer. Wie C kiest, rekent 0,1 keer 40. Wie D kiest, geeft het verschil.
 Brug: "Dit was één stap van 5 minuten. Vandaag vragen we: waarom 5 minuten? Mocht het ook anders?"
+Tweede vraag mondeling, uit B1.7, aan een leerling die ik met een naamstokje kies: "Een lineair algoritme doet bij 100 getallen 100 stappen. Hoeveel bij 200?" (200, twee keer zoveel). Een tweede leerling herhaalt het antwoord. Ik heb dat straks nodig bij slide 7.
 -->
 
 ---
@@ -57,6 +58,7 @@ Volgorde in elke stap: eerst de afstand, met de snelheid van het begin van de st
 
 <!--
 ONTDEKKEN (0:07 tot 0:12). Bedien deze slide in het venster dat de klas ziet. Eerst voorspellen, dan klikken.
+Waarop de klas let: hoe dicht het antwoord bij de gele lijn komt. Een leerling verklaart waarom 1 stap 0 meter geeft.
 Zeg: "In het echt valt de bal 4,9 meter in 1 seconde. Dat is de gele lijn." Klik 1 stap: 0 meter. Klik 2 stappen: 2,45 meter. Dat hebben de klassen net zelf uitgerekend: laat ze het zeggen.
 Vraag: "Wat gebeurt er met 10 stappen?" Wisbordje met een getal, tegelijk omhoog. Klik: 4,41. Vraag: "En met 100?" Klik: 4,85.
 Vraag door: "Wat valt je op?" Hoe kleiner de stap, hoe dichter bij 4,9. Maar de antwoorden komen nooit helemaal op 4,9.
@@ -83,15 +85,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Voorspellen wat een kleinere tijdstap kost en oplevert
-- Een model met twee toestanden narekenen
-- De tijdstap in een Python-lus aanpassen
+- Voorspellen: stappen en fout bij kleinere tijdstap
+- Narekenen: plaats en snelheid na twee ronden
+- Aanpassen: de regel voor een andere tijdstap
 
 </Stagger>
 
 <!--
 DOELEN (0:13 tot 0:14). De doelen komen na de ontdekking: de klas heeft zelf gezien dat de tijdstap het antwoord verandert.
 Waarom dit ertoe doet: weermodellen, ziektemodellen en spelfysica rekenen allemaal in tijdstappen. Een te grote stap geeft een fout antwoord, een te kleine kost te veel rekentijd.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Controle: doel 1 bij controle 1, doel 2 bij controle 2, 3 en 5, doel 3 bij controle 4. Alle drie staan ze in het exit-ticket.
 -->
 
@@ -120,6 +123,7 @@ De echte afstand is 4,9 meter.
 UITLEG stap 1 (0:14 tot 0:17). Eén nieuw idee: wat een kleinere tijdstap kost en oplevert. Per rij eerst voorspellen, dan klikken.
 Rij 1: tijdstap 1 s, een stap, de bal valt 0 meter: de fout is 4,9. Rij 2: "Wat is de fout bij 10 stappen?" 4,9 min 4,41 is 0,49. Rij 3: bij 100 stappen 4,9 min 4,851 is 0,049.
 Het patroon: de tijdstap wordt tien keer kleiner, het aantal stappen tien keer groter en de fout ongeveer tien keer kleiner.
+Waarop de klas let: de kolom met het aantal stappen. Een leerling verklaart wat er met de fout gebeurt.
 Link naar B1.7: "Dit is een verdubbelproef: maak n tien keer zo groot en kijk wat het aantal stappen doet." Het aantal stappen is lineair in 1 gedeeld door de tijdstap.
 Bewust niet: waarom de fout precies zo groeit (het werkblad vraagt dat vwo in opdracht 4).
 -->
@@ -184,7 +188,7 @@ const stappen = [
 </script>
 
 <!--
-UITLEG stap 2 (0:18 tot 0:23). Doel 2. Eén klik per denkstap; ik zeg de zin op de slide hardop en de klas zegt mee vanaf klik 6. Twee toestanden: plaats en snelheid.
+UITLEG stap 2 (0:18 tot 0:23). Doel 2. Eén klik per denkstap; ik zeg de zin op de slide hardop en de klas zegt mee vanaf klik 6. Ik loop de code regel voor regel na en zeg de waarden van plaats en snelheid hardop. Haakt iemand af, dan laat ik de tabel van slide 3 terugkomen en ga ik een klik terug. Twee toestanden: plaats en snelheid.
 Klik 1 tot 3: de instellingen, de tijdstap volgt uit het aantal stappen. Klik 4 en 5: de twee toestanden. Klik 6 tot 8: ronde 1. Klik 9 tot 11: ronde 2. Klik 12: de uitvoer.
 Vraag bij klik 7: "Welke snelheid gebruik ik, de oude of de nieuwe?" De oude, die van het begin van de stap.
 Waarom dt = 1 / stappen en niet steeds 0.1 optellen: kommagetallen zijn niet precies (C4.3), na tien keer 0.1 optellen is het resultaat niet precies 1. Zo vermijden we dat.
@@ -333,16 +337,23 @@ Eindresultaat na stap 4: 0,6 meter. Echt: 0,8. Dezelfde fout als op de aarde.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2a, 2b en 3
-- Vwo: opdracht 2a, 2b, 4a en 4c
-- Opdracht 1 eerst afmaken
-- Thuis: opdracht 5
+- Havo: 2a, 2b, 3
+- Vwo: 2a, 2b, 4a, 4c
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Eerst opdracht 1 afmaken. Klaar? Opdracht 6. Thuis: opdracht 5.
+
+</div>
 
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:45). Alleen starten als controle 5 voor ongeveer 80% goed ging; anders eerst opdracht 1 klassikaal.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. De les kan helemaal op papier met een rekenmachine; opdracht 5 (Python) is huiswerk, omdat het opstarten van de computer anders de tijd opeet.
+ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 5 voor ongeveer 80% goed ging; anders doe ik eerst opdracht 1 klassikaal.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 5 doe je thuis) en klaar (opdracht 6).
+Wie bij controle 5 onder de balk bleef, werkt eerst met mij aan opdracht 1b. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?". De les kan helemaal op papier met een rekenmachine; opdracht 5 (Python) is huiswerk, omdat het opstarten van de computer anders de tijd opeet.
 Klaar? Opdracht 6.
 -->
 
@@ -358,7 +369,7 @@ Klaar? Opdracht 6.
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1. Tien keer zoveel stappen, ongeveer tien keer kleinere fout. 2. Snelheid na stap 1: 1,6 maal 0,5 is 0,8; plaats na stap 1 is 0; plaats na stap 2 is 0 plus 0,8 maal 0,5 is 0,4. 3. Regel 2: stappen = 100.
-Doel 1 is vraag 1, doel 2 vraag 2, doel 3 vraag 3. Ik sorteer de briefjes na de les op vraag 2.
+Doel 1 is vraag 1, doel 2 vraag 2, doel 3 vraag 3. Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan reken ik aan het begin van R1.4 eerst één stap van de maan op het bord voor.
 -->
 
 ---

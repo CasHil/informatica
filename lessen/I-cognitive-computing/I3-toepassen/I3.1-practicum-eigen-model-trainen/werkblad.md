@@ -6,6 +6,8 @@ In dit practicum train je een klein model: één neuron dat op een raster van 5 
 
 Je krijgt twee bestanden uit de map `materiaal`: `leer.py` (het model, met een gat) en `voorbeelden.txt` (zes startvoorbeelden). Bewaar alles in één map. Het model draait met gewoon Python; je hebt geen extra bibliotheken nodig.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## De mijlpalen
 
 Laat de docent elke mijlpaal aftekenen. Zonder paraaf ga je niet verder.
@@ -47,7 +49,7 @@ Alle voorbeelden van de letter T beginnen met de regel `T`, alle voorbeelden van
 
 Let op: elk blok heeft precies 5 regels van 5 tekens, met een lege regel erna. Een foutmelding van het programma vertelt je welke letter niet klopt.
 
-**Stap 3 (3 minuten).** Zoek de functie `voorspel` in `leer.py`. Het model rekent voor elk vakje uit hoeveel dat vakje meetelt: het gewicht keer het vakje (1 voor zwart, 0 voor wit). Alles bij elkaar plus de bias is `som`. Schrijf de regels die ontbreken:
+**Stap 3 (3 minuten, schrijven).** Zoek de functie `voorspel` in `leer.py`. Het model rekent voor elk vakje uit hoeveel dat vakje meetelt: het gewicht keer het vakje (1 voor zwart, 0 voor wit). Alles bij elkaar plus de bias is `som`. Schrijf de regels die ontbreken:
 
 1. Een `for`-lus die `i` van 0 tot en met 24 langs gaat (`range(AANTAL)`).
 2. Een regel in de lus die bij `som` het gewicht van vakje `i` keer vakje `i` optelt.
@@ -77,7 +79,7 @@ Vraag mijlpaal 1 en 2 aan.
 | Score op de testdata (tekeningen van het andere tweetal) | |
 | Welke tekeningen gaan fout? Teken er één na. | |
 
-**Stap 7 (3 minuten).** Kies één fout. Kijk naar het gewichtenraster dat het programma bovenaan toont.
+**Stap 7 (3 minuten, uitleggen).** Kies één fout. Kijk naar het gewichtenraster dat het programma bovenaan toont.
 
 1. Welk vakje of welke vakjes hebben het model verleid? Schrijf de plek op (rij en kolom).
 2. Is dit vakje positief (trekt naar T) of negatief (trekt naar L)? Past dat bij de fout?
@@ -98,7 +100,7 @@ Vraag mijlpaal 3 aan.
 
 Wat verandert er, en wat niet? Eén zin.
 
-## Vwo: een verwarringstabel
+## Vwo: een verwarringstabel (schrijven)
 
 Een score van 90% zegt niet welke fouten het model maakt. Maak in `leer.py` een functie `verwarring(gewichten, bias, voorbeelden, letters)` die telt:
 

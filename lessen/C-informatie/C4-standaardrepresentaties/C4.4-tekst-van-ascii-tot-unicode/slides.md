@@ -32,6 +32,7 @@ Schrijf de letter op je wisbordje.
 VOORKENNIS (0:00 tot 0:03). Ophalen uit C4.1: n bits geven 2 tot de macht n codes. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken: 2 ** 5 is 32.
 Wie 25 kiest, rekent 5 keer 5. Wie 10 kiest, rekent 5 keer 2. Wie 5 kiest, telt de bits in plaats van de codes.
 Vervolgvraag mondeling: "Aan het eind van vorige les vroeg ik: hoeveel bits heeft een letter minstens nodig?" Laat ze zeggen dat ze dat zo gaan uitzoeken.
+Tweede vraag mondeling, uit D1.15: "Wat geeft len(\"Zoë\")?" (3). Ik heb dat straks nodig op slide 15.
 -->
 
 ---
@@ -60,7 +61,7 @@ clicks: 5
 <Tekenbalk />
 
 <!--
-ONTDEKKEN (0:07 tot 0:11). Ik bedien deze slide met klikken. Voor elke klik voorspelt de klas: "Past dit nog in 6 bits?" Duim omhoog of omlaag.
+ONTDEKKEN (0:07 tot 0:11). Ik bedien deze slide met klikken. Ik zeg waarop de klas let: het aantal tekens naast 32, 64 en 128. Een leerling verklaart na klik 5 waarom het er zeven zijn. Voor elke klik voorspelt de klas: "Past dit nog in 6 bits?" Duim omhoog of omlaag.
 Klik 1: 26 kleine letters. 5 bits is genoeg (32 plekken). Klik 2: de hoofdletters erbij, 52: nu is 5 bits te weinig, 6 bits (64) is genoeg. Klik 3: cijfers erbij, 62: bijna vol.
 Klik 4: spatie en leestekens (33), samen 95: past niet meer in 6 bits. Zeven bits dus. Klik 5: de stuurcodes (33), zoals Enter en Tab: samen precies 128. Het past tot op het laatste vakje.
 Vraag: "Is dat toeval?" Nee, ze hebben het zo ontworpen. Ik zeg dit niet eerder dan na klik 5.
@@ -90,15 +91,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Tekst omzetten naar ASCII-nummers en bytes
-- Uitleggen wat Unicode en een code point zijn
-- UTF-8-bytes tellen en `encoding` uitleggen
+- Omzetten: tekst naar nummers, bits en hex
+- Uitleggen: wat een code point is
+- Uitrekenen: bytes in UTF-8 en waarom encoding
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). Ze volgen bewust na het ontdekken: de leerlingen hebben ASCII dan zelf gevonden.
 Waarom dit ertoe doet: elke tekst op een computer is een rij nummers, en als schrijver en lezer het niet eens zijn over de afspraak, krijg je rommel op je scherm. Je hebt dat in D1.18 bijna meegemaakt: daarom stond er encoding="utf-8".
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij de controlemomenten en het exit-ticket op terug.
 Doel 1 controleren we op slide 9 en 18, doel 2 op slide 13 en in het exit-ticket, doel 3 op slide 16, 18 en in het exit-ticket.
 -->
 
@@ -171,7 +173,7 @@ clicks: 3
 <!--
 UITLEG stap 2 (0:20 tot 0:23). Eén nieuw idee: ASCII is te klein, en zonder afspraak weet je niet welk teken bij een byte hoort.
 Eerst het probleem: "ASCII heeft geen é, ë, ç, en geen €. Wat hebben ze gedaan?" Een byte heeft acht bits: 128 nummers extra. Elk land vulde die tweede helft op zijn eigen manier.
-Voorspel: "Wat staat er bij byte E9 in een westerse tabel?" Klik 1: é. Klik 2: in een Cyrillische tabel (ISO 8859-5) is dezelfde byte щ. Klik 3: in een Griekse tabel (ISO 8859-7) is het ι.
+Voorspel: "Wat staat er bij byte E9 in een westerse tabel?" Ik zeg waarop de klas let: dezelfde byte in drie tabellen. Een leerling verklaart daarna waarom je zonder afspraak rommel krijgt. Klik 1: é. Klik 2: in een Cyrillische tabel (ISO 8859-5) is dezelfde byte щ. Klik 3: in een Griekse tabel (ISO 8859-7) is het ι.
 Een tekst met é uit Nederland, geopend op een computer in Rusland, werd dus een tekst met щ. Zonder afspraak weet je niet welke tabel bedoeld is. Niemand kon één bestand met Nederlands, Grieks en Russisch maken.
 Bewust niet: de namen van alle codetabellen. Voor Windows bestond er voor Russisch weer een andere (E9 is daar й). Het gaat om het idee.
 -->
@@ -238,7 +240,7 @@ clicks: 4
 <Utf8Bytes />
 
 <!--
-UITLEG stap 3 (0:26 tot 0:29). Eén nieuw idee: een code point moet nog in bytes. Dat doet een encoding, en de bekendste heet UTF-8. Voorspel eerst: "Hoeveel bytes heeft de é?"
+UITLEG stap 3 (0:26 tot 0:29). Eén nieuw idee: een code point moet nog in bytes. Dat doet een encoding, en de bekendste heet UTF-8. Voorspel eerst: "Hoeveel bytes heeft de é?" Ik zeg waarop de klas let: de beginbits. Een leerling verklaart waarom een vervolgbyte met 10 begint.
 Klik 1: A. ASCII-tekens zijn één byte, met een 0 vooraan. Het zijn precies dezelfde bits als in ASCII.
 Klik 2: é. Twee bytes. De eerste begint met 110 (dat zegt: dit is een teken van twee bytes), de tweede met 10 (dat zegt: ik ben een vervolgbyte). De overige bits zijn het nummer.
 Klik 3: €. Drie bytes: 1110, daarna twee keer 10.
@@ -271,7 +273,7 @@ const stappen = [
 <CodeSpoor :code="code" :stappen="stappen" />
 
 <!--
-UITLEG stap 3 (0:29 tot 0:30). Eén klik per regel. Eerst voorspellen voor regel 3 en 4: "Hoeveel tekens heeft Zoë? En hoeveel bytes?" Wisbordjes mogen, maar het is een voorspelling, nog geen controle.
+UITLEG stap 3 (0:29 tot 0:30). Eén klik per regel. Eerst voorspellen voor regel 3 en 4: "Hoeveel tekens heeft Zoë? En hoeveel bytes?" Wisbordjes mogen, maar het is een voorspelling, nog geen controle. Ik loop de regels na en zeg de waarden hardop. Een leerling verklaart waarom de twee getallen verschillen.
 Klik 1 en 2: encode("utf-8") maakt van de tekst een rij bytes. Klik 3: len van de tekst telt tekens, zoals bij D1.15: drie. Klik 4: len van de bytes telt bytes: vier, want de ë heeft er twee. Klik 5: de bytes zelf. Z en o zie je als letters, de ë staat als \xc3\xab: twee bytes in hex.
 De b voor de aanhalingstekens betekent: dit is een rij bytes, geen tekst. Voor een bestand maakt dat verschil: een schijf rekent in bytes.
 -->
@@ -300,7 +302,7 @@ clicks: 3
 
 <!--
 UITLEG toepassing (0:31 tot 0:34). Geen nieuw idee, een verklaring voor iets wat ze al deden. Een bestand bevat alleen bytes, geen letters. De schrijver kiest een encoding, de lezer moet dezelfde kiezen.
-In het bestand staat gasten.txt met de gast Zoë: 5A 6F C3 AB. Voorspel eerst: "Wat leest een lezer met een andere afspraak?"
+In het bestand staat gasten.txt met de gast Zoë: 5A 6F C3 AB. Voorspel eerst: "Wat leest een lezer met een andere afspraak?" Ik zeg waarop de klas let: de bytes blijven gelijk. Een leerling verklaart waarom ZoÃ« verschijnt.
 Klik 1: dezelfde afspraak (UTF-8): Zoë. Klik 2: een westerse tabel (Latin-1) leest C3 en AB als twee losse tekens: Ã en «. Dat geeft ZoÃ«. Klik 3: ASCII kent geen byte boven 127: UnicodeDecodeError.
 Daarom zet je in open altijd encoding="utf-8" erbij: dan is de afspraak niet afhankelijk van de computer. Op sommige computers (vooral Windows) kiest Python zonder dit argument een andere, westerse tabel.
 -->
@@ -334,13 +336,21 @@ Minder dan 80% goed: nog één voorbeeld op het bord ("10 €" is 1 + 1 + 1 + 3 
 
 - Havo: opdracht 3 en 4a, 4b
 - Vwo: opdracht 3a, 3b, 3d, 4a, 4b
-- Klaar? Vwo begint aan 5a, havo aan 7
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Vwo begint aan 5a, havo aan 7. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Alleen starten als controle 4 goed ging.
-Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (vwo 5a, havo 7).
+Wie bij controle 4 onder de balk bleef, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en kijk ik eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 6 (Python) is huiswerk. Computer opstarten kost te veel van deze acht minuten.
 -->
 
@@ -357,7 +367,7 @@ Opdracht 6 (Python) is huiswerk. Computer opstarten kost te veel van deze acht m
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 69 (A B C D E, dus 65 plus 4); het nummer van één teken in Unicode (ook goed: het nummer waaronder het teken in de Unicode-lijst staat); 5 (Z, o en ! zijn één byte, ë twee); zodat schrijver en lezer dezelfde afspraak gebruiken en letters als é en ë goed blijven.
-Vraag 1 is doel 1, vraag 2 doel 2, vraag 3 en 4 doel 3. Ik sorteer de briefjes na de les op vraag 3: dat bepaalt de start van C4.5.
+Vraag 1 is doel 1, vraag 2 doel 2, vraag 3 en 4 doel 3. Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 3, dan zet ik aan het begin van C4.5 eerst één voorbeeld op het bord waarin tekens en bytes naast elkaar staan.
 -->
 
 ---

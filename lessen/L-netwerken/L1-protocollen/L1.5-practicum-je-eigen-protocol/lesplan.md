@@ -20,13 +20,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. een zender en een ontvanger in Python schrijven die een bericht compleet laten aankomen over een kanaal dat pakketjes en bevestigingen kwijtraakt;
-2. met de testgetallen (goed aangekomen, rondes, aantal berichten) twee protocollen vergelijken en een keuze met getallen onderbouwen;
-3. uit een mislukte test afleiden welk deel van het protocol ontbreekt of fout is.
+1. een zender en een ontvanger in Python **schrijven** die een bericht compleet laten aankomen over een kanaal dat pakketjes en bevestigingen kwijtraakt (creëren). Je laat het zien door `test_alles` op wisselvallig 20 van 20 te halen;
+2. met de testgetallen (goed aangekomen, rondes, aantal berichten) twee protocollen **vergelijken** en een keuze met getallen onderbouwen (analyseren). Je laat het zien door bij twee testregels het protocol te kiezen en in één zin te zeggen waarom;
+3. uit een mislukte test **afleiden** welk deel van het protocol ontbreekt of fout is (analyseren). Je laat het zien door bij een testregel op te schrijven wat er in zender of ontvanger mist.
 
 Waarom dit ertoe doet: een protocol bedenken is makkelijk, een protocol bedenken dat het slechte weer overleeft is het echte werk. Wie zelf een zender en ontvanger schrijft, snapt waarom echte protocollen zoals TCP bevestigingen, time-outs en vensters hebben.
 
-De doelen komen op slide 6, na het dobbelsteenspel. Dat is een bewuste keuze: de leerlingen vinden eerst zelf dat je moet bevestigen en alleen opnieuw moet sturen wat mist, en dat één keer geluk niets bewijst. Daarna zeg ik wat ze ermee gaan doen.
+De doelen komen op slide 6, na het dobbelsteenspel. Dat is een bewuste keuze: de leerlingen vinden eerst zelf dat je moet bevestigen en alleen opnieuw moet sturen wat mist, en dat één keer geluk niets bewijst. Daarna zeg ik wat ze ermee gaan doen. De slide toont per doel het werkwoord en het criterium. Elk doel is op hetzelfde niveau gecontroleerd: doel 1 bij controle 4 en mijlpaal M1, doel 2 bij controle 5 en in vraag 2 van het exit-ticket, doel 3 bij controle 2 en in vraag 1.
 
 ## Lesverloop in één oogopslag
 
@@ -42,13 +42,17 @@ De doelen komen op slide 6, na het dobbelsteenspel. Dat is een bewuste keuze: de
 | 0:30 | Zelfstandig werken | 16 | Loopt rond, tekent milestones af | Werkblad opdracht 2 en 3 (verdieping: 4) |
 | 0:45 | Afsluiting | 17, 18 | Exit-ticket | Vult briefje in |
 
-Tijden bij elkaar: 3 (voorkennis) + 9 (ontdekken) + 1 (doelen) + 3 (stap 1) + 2 (stap 2) + 4 (voordoen) + 8 (begeleide inoefening) + 15 (zelfstandig) + 5 (afsluiting) = 50 minuten.
+Totale tijd: 3 (voorkennis) + 9 (ontdekken) + 1 (doelen) + 3 (stap 1) + 2 (stap 2) + 4 (voordoen) + 8 (begeleide inoefening) + 15 (zelfstandig) + 5 (afsluiting) = 50 minuten.
+
+Het langste stuk uitleg achter elkaar is het voordoen op slide 10: 4 minuten, met een voorspelling van de klas bij elke klik.
+
+Dit is een practicumles; daarom is er geen overzichtsslide en wijkt de verdeling af van de gewone les: meer zelfstandig werken en bouwen, minder uitleg.
 
 **Loopt de les uit?** Eerst kort ik de nabespreking van het spel in (slide 5 in één zin). Daarna wordt opdracht 3 van het werkblad (fouten zoeken) huiswerk en doen alleen de snelle leerlingen opdracht 2d. Het voordoen op slide 10 doe ik nooit in minder dan de negen klikken, en het exit-ticket sla ik nooit over.
 
 ## Voorkennis activeren
 
-**Slide 2, 3 minuten.** Eén ophaalvraag: er komt geen bevestiging voor pakketje 3. Wat doet de zender? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
+**Slide 2, 3 minuten.** Opener, een traceervraag uit D1.16, mondeling: ik schrijf `d = {}`, `d[2] = "a"`, `d[2] = "b"`, `print(len(d))` op het bord en vraag wat er wordt afgedrukt. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Goed: 1, want het tweede `d[2]` overschrijft het eerste. Wie 2 zegt, denkt dat een dictionary alles bewaart; ik laat het stap voor stap zien. Dat gebruik ik bij de ontvanger op slide 12. Daarna één ophaalvraag uit L1.3: er komt geen bevestiging voor pakketje 3. Wat doet de zender? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
 
 - Goed antwoord: C (alleen pakketje 3 opnieuw sturen), zoals in L1.3 (slide 8, het herstel van één kwijt stuk).
 - Wie A kiest (eindeloos wachten), denkt dat het pakketje nog komt. Vraag: "Hoe lang dan?"
@@ -74,6 +78,8 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 1. **Regels bedenken (2 minuten).** Elk tweetal schrijft op een strookje hoogstens drie regels: wat de zender doet en wat de ontvanger doet. Ik zeg niet welke regels nodig zijn. Eén vaste regel voor iedereen: de zender zegt "klaar" als hij denkt dat alles binnen is.
 2. **Spelen (4 minuten).** Elke ronde legt de zender hoogstens drie strookjes in het midden; meer past er niet in de brievenbus. De ontvanger dobbelt voor elk strookje dat hij krijgt: 1 of 2 is kwijt (onder de tafel), 3 tot en met 6 komt aan. De ontvanger mag strookjes terugleggen met nummers (bevestigingen). De zender dobbelt voor elke bevestiging die hij krijgt, ook 1 of 2 is kwijt. Ze tellen alle strookjes en bevestigingen die ze hebben neergelegd. Is het bericht compleet als de zender "klaar" zegt? Zo ja, dan telt het getal; anders is het mislukt.
 3. **Nabespreking (slide 5, 3 minuten).** Ik vraag het getal van een paar tweetallen en schrijf op het bord: wie slaagde, wie had de minste strookjes, welke regels ze hadden. Verwacht: nummers en "ontvanger meldt wat binnen is" (alle slagers), "zender stuurt alleen opnieuw wat niet gemeld is" (de zuinigen). Daarna: "Wie heeft geluk gehad? Zou jullie protocol het ook de tweede keer halen?" Dat is de ontdekking: één keer geluk bewijst niets, je moet vaak testen. Dan slide 5: een computer kan het spel twintig keer spelen.
+
+**Verbinding:** op slide 12 en 13 zeg ik bij elke regel code welke klik van slide 10 het is (van animatie naar code), en op slide 10 dat de bevestiging, de time-out en het venster uit L1.3 en L1.4 nu zelf in de code komen.
 
 Ik zeg tot slide 5 niets over bevestigingen, time-outs of vensters. Vragen die helpen: "Wat doet de ontvanger als hij hetzelfde strookje twee keer krijgt?", "Hoe weet de zender dat hij klaar is?", "Waarom legde je er niet gewoon alle zes in?"
 
@@ -103,13 +109,15 @@ Slide 10 (met bevestigingen):
 | 8 | "De ontvanger krijgt 4 voor de tweede keer. Moet hij zeggen: dat had ik al? Nee: hij bevestigt gewoon opnieuw, want zijn eerste bevestiging was misschien kwijt." |
 | 9 | "Ronde 5. Niets staat meer open. Nu pas zegt de zender: klaar. Negentien berichten voor zes woorden." |
 
+De klas voorspelt bij elke klik wat de zender ziet en let op wat open blijft staan. Na klik 8 verklaart een leerling waarom de ontvanger het dubbele pakketje toch bevestigt.
+
 Na klik 9: "Twee regels samengevat: de ontvanger bevestigt alles wat binnenkomt, ook een tweede keer. De zender stuurt alleen wat nog niet bevestigd is."
 
-**Slide 12 en 13, in de begeleide inoefening.** Daar denk ik hardop bij de code: "De ontvanger krijgt een lijst pakketjes. Voor elk pakketje bewaar ik het woord onder zijn nummer. Een tweede keer overschrijft hetzelfde nummer, dat kan geen kwaad. En dan zet ik het nummer in de lijst bevestigingen." En bij de zender: "Eerst haal ik weg wat bevestigd is. Dat moet met `if nummer in open`, want een bevestiging kan twee keer komen. Dan kijk ik of er nog iets open staat: zo niet, klaar. En wat open staat, stuur ik."
+**Slide 12 en 13, in de begeleide inoefening.** Ik loop de code regel voor regel na en noem de waarden hardop. Haakt een leerling af, dan ga ik terug naar de klik van slide 10 die bij de regel hoort en laat ik hem de waarden van `binnen`, `bevestigingen` en `open` zeggen. Daar denk ik hardop bij de code: "De ontvanger krijgt een lijst pakketjes. Voor elk pakketje bewaar ik het woord onder zijn nummer. Een tweede keer overschrijft hetzelfde nummer, dat kan geen kwaad. En dan zet ik het nummer in de lijst bevestigingen." En bij de zender: "Eerst haal ik weg wat bevestigd is. Dat moet met `if nummer in open`, want een bevestiging kan twee keer komen. Dan kijk ik of er nog iets open staat: zo niet, klaar. En wat open staat, stuur ik."
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -144,18 +152,29 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 16, 15 minuten.** Alleen starten als moment 4 en 5 goed gingen. Anders neem ik opdracht 1c klassikaal en kort ik het zelfstandig werken in tot 10 minuten (opdracht 2d en 3 vervallen). Elke leerling heeft protocol.py al open; opstarten kost dus geen tijd meer. Mijlpalen die ik aftrek: **M1** wisselvallig 20 van 20 (klaar uit de begeleide inoefening, ik teken het onderweg af), **M2** druk 20 van 20 met minder dan 40 berichten, **M3** (verdieping) ver weg 20 van 20 met minder dan 40 berichten.
+**Slide 16, 15 minuten.** Begin pas als moment 4 en 5 goed gingen. Gingen ze niet goed, neem dan opdracht 1c klassikaal en kort het zelfstandig werken in tot 10 minuten (opdracht 2d en 3 vervallen). De instructie telt mee in de minuten en staat ook op de slide:
 
-| Opdracht | Inhoud | Basis | Verdieping | Minuten |
-| --- | --- | --- | --- | --- |
-| 2a, 2b | Op "druk": eerst meten, dan een venster toevoegen (3 regels) | in de les | in de les | 4 |
-| 2c | Tabel invullen voor venster 1 tot en met 8 (een lus) | in de les | in de les | 3 |
-| 2d | Beste venster kiezen en uitleggen | in de les | in de les | 2 |
-| 3 | Drie mislukte tests lezen en de fout benoemen | in de les | huiswerk | 4 |
-| 4 | Time-out op "ver weg": M3 | huiswerk | in de les | 10 (verdieping), 12 (thuis) |
-| 5 | Eén instelling voor alle vier de kanalen, en een eigen kanaal bedenken | extra | huiswerk | 10 (thuis) |
+- Wat: basis opdracht 2 en 3; verdieping opdracht 2 en 4. De mijlpalen M1 tot en met M3 staan op de slide.
+- Hoe: in het tweetal dat ik heb samengesteld, met twee rollen: de bestuurder typt en zegt wat hij doet, de navigator denkt mee en let op fouten. Ze wisselen elke vijf minuten. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond. Ik zeg erbij waarom ik de tweetallen zo samenstel: zo helpen een snellere en een minder snelle leerling elkaar.
+- Hoe lang: vijftien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik teken de mijlpalen af tijdens het rondlopen. Wat huiswerk heet, doe je thuis.
+- Klaar: opdracht 5.
+
+Elke leerling heeft protocol.py al open; opstarten kost dus geen tijd meer. Mijlpalen die ik aftrek: **M1** wisselvallig 20 van 20 (klaar uit de begeleide inoefening, ik teken het onderweg af), **M2** druk 20 van 20 met minder dan 40 berichten, **M3** (verdieping) ver weg 20 van 20 met minder dan 40 berichten.
+
+| Opdracht | Soort | Inhoud | Basis | Verdieping | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 2a, 2b | verdieping | Op "druk": eerst meten, dan een venster toevoegen (3 regels) | in de les | in de les | 4 |
+| 2c | synthese | Tabel invullen voor venster 1 tot en met 8 (een lus) | in de les | in de les | 3 |
+| 2d | verdieping | Beste venster kiezen en uitleggen | in de les | in de les | 2 |
+| 3 | verdieping | Drie mislukte tests lezen en de fout benoemen | in de les | huiswerk | 4 |
+| 4 | synthese | Time-out op "ver weg": M3 | huiswerk | in de les | 10 (verdieping), 12 (thuis) |
+| 5 | synthese | Eén instelling voor alle vier de kanalen, en een eigen kanaal bedenken | extra | huiswerk | 10 (thuis) |
 
 Telt per route: basis 4 + 3 + 2 + 4 = 13 minuten, plus 2 voor tekenen en oplossen van fouten; verdieping 4 + 3 + 2 + 10 = 19 minuten, dus de verdieping start opdracht 4 in de les en maakt hem thuis af. Realistisch is dat niet iedereen in de basisroute opdracht 2c in drie minuten doet: de eerste test na elke wijziging duurt een seconde, het typen van de lus is het werk.
+
+Wie bij moment 4 of 5 onder de balk bleef, werkt de eerste minuten met mij aan opdracht 1c en gaat daarna zelfstandig verder. Ik geef opmerkingen over de aanpak, geen cijfer: bij opdracht 2 vraag ik "Wat is je volgende stap?", bij 3 en 4 "Hoe controleer je dat?".
 
 **Huiswerk:** basis opdracht 4 (ongeveer 12 minuten); verdieping de rest van 4, opdracht 3 en opdracht 5 (ongeveer 20 minuten). Opdracht 5 is voor wie klaar is extra.
 
@@ -176,7 +195,7 @@ Telt per route: basis 4 + 3 + 2 + 4 = 13 minuten, plus 2 voor tekenen en oplosse
 2. Protocol P: 20 van 20, 51,0 berichten. Protocol Q: 20 van 20, 33,6 berichten, even snel. Welk kies je en waarom? (doel 2, antwoord: Q)
 3. Wat snap je nog niet helemaal?
 
-Doel 1 is gecontroleerd in moment 4 (iedereen schrijft zijn getal) en door milestone M1 op het werkblad. Na de les sorteer ik de briefjes op vraag 1: antwoorden als "het kanaal is slecht" of "Python" laten zien dat de leerling de testregel niet kan lezen; die leerling begint de volgende keer met opdracht 3.
+Doel 1 is gecontroleerd in moment 4 (iedereen schrijft zijn getal) en door milestone M1 op het werkblad. Na de les noteer ik per vraag het percentage. Vraag 1: bevestigingen of opnieuw sturen … %, "het kanaal is slecht" of "Python" … %. Vraag 2: Q met reden … %, P … %. Bij antwoorden als "het kanaal is slecht" of "Python" laten zien dat de leerling de testregel niet kan lezen; die leerling begint de volgende keer met opdracht 3. Er is geen vaste volgende les die hierop voortbouwt (havo slaat deze les over): ik gebruik de percentages om te zien of vwo de testregel kan lezen.
 
 ## Differentiatie havo/vwo
 
@@ -188,15 +207,21 @@ Doel 1 is gecontroleerd in moment 4 (iedereen schrijft zijn getal) en door miles
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Als het één keer lukt, is het protocol goed | Leerling stopt na één test | De test draait twintig keer; laat zien dat 14 van 20 mogelijk is bij een protocol dat te vroeg "klaar" zegt |
-| Een tweede pakketje met hetzelfde nummer kun je negeren | Moment 3, antwoord A | Slide 10, klik 6 tot 8: de eerste bevestiging was kwijt |
-| De ontvanger hoeft alleen nieuwe pakketjes te bevestigen | Testuitkomst: 0 van 20 op wisselvallig | Opdracht 3a: de zender blijft eindeloos wachten |
-| Meer sturen is veiliger | Moment 5, antwoord B | Beide zijn 20 van 20; het kost 51 tegen 34 berichten |
-| `remove` mag altijd | `ValueError: list.remove(x): x not in list` op "ver weg" | Een bevestiging kan twee keer komen; eerst `if nummer in open` |
-| Het venster maakt het sneller | Venster 1 tot 4 is trager | Venster 4 en groter: even snel, maar hoe groter, hoe meer berichten |
-| Een lange time-out is veilig | Time-out 5 | Het kost rondes: 16,0 in plaats van 11,2 |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Bevestiging | bevestiging | Een bericht van de ontvanger dat een pakketje is aangekomen | `bevestigingen.append(nummer)` | Het pakketje zelf |
+| Venster | venster | Het aantal pakketjes dat de zender per ronde mag sturen | Venster 4: hoogstens vier per ronde | Het aantal plekken in de rij van de router |
+| Time-out | time-out | Het aantal rondes dat de zender wacht voor hij opnieuw stuurt | Time-out 3 op "ver weg" | De duur van de hele test |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Als het één keer lukt, is het protocol goed | Leerling stopt na één test | Eerst het spel: één keer geluk bewijst niets (slide 5) | De test draait twintig keer; laat zien dat 14 van 20 mogelijk is bij een protocol dat te vroeg "klaar" zegt | Hypothese |
+| Een tweede pakketje met hetzelfde nummer kun je negeren | Moment 3, antwoord A | Slide 10 laten voorspellen wat er met de bevestiging gebeurt | Slide 10, klik 6 tot 8: de eerste bevestiging was kwijt | Hypothese |
+| De ontvanger hoeft alleen nieuwe pakketjes te bevestigen | Testuitkomst: 0 van 20 op wisselvallig | Opener met `d[2]` (slide 2): hetzelfde nummer overschrijft zichzelf | Opdracht 3a: de zender blijft eindeloos wachten | Hypothese |
+| Meer sturen is veiliger | Moment 5, antwoord B | Eerst "goed aangekomen" vergelijken, dan het aantal berichten | Beide zijn 20 van 20; het kost 51 tegen 34 berichten | Hypothese |
+| `remove` mag altijd | `ValueError: list.remove(x): x not in list` op "ver weg" | Op slide 13 zeggen dat een bevestiging twee keer kan komen | Eerst `if nummer in open` | Hypothese |
+| Het venster maakt het sneller | Venster 1 tot 4 is trager | De tabel van opdracht 2c laten voorspellen | Venster 4 en groter: even snel, maar hoe groter, hoe meer berichten | Hypothese |
+| Een lange time-out is veilig | Time-out 5 | Opdracht 4c eerst laten voorspellen | Het kost rondes: 16,0 in plaats van 11,2 | Hypothese |
 
 ## Materiaal
 
@@ -204,6 +229,7 @@ Doel 1 is gecontroleerd in moment 4 (iedereen schrijft zijn getal) en door miles
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - In `materiaal/`: [kanaal.py](materiaal/kanaal.py) (de simulator, niet aanpassen) en [protocol.py](materiaal/protocol.py) (het beginbestand). Zet beide in de leeromgeving of op een gedeelde schijf klaar, in dezelfde map voor elke leerling. Python 3.11 of nieuwer; Thonny is een voorbeeld, elke editor volstaat. Er staat geen versieverschil in de foutmeldingen die in de les voorkomen (`TypeError: 'NoneType' object is not iterable` en `ValueError: list.remove(x): x not in list`).
 - Nieuw in de code: `lijst.remove(x)` (haalt x uit een lijst) staat in geen eerdere D-les; leg het op slide 13 in één zin uit. `import` en `from kanaal import ...` komen uit D1.21; `dict.get` uit D1.16; `break` en `continue` uit D1.7.
+- Het dobbelsteenspel (slide 3 tot en met 5) dient doel 1 en 2: de leerlingen ontdekken dat je moet bevestigen en dat één keer geluk niets bewijst. De simulator `kanaal.py` dient doel 2 en 3.
 - Per tweetal: een dobbelsteen, zes strookjes met 0 Yara, 1 kom, 2 vanavond, 3 om, 4 zeven, 5 uur en twee lege strookjes. Wisbordjes en stiften, briefjes voor het exit-ticket.
 - De vier kanalen in de simulator: **rustig** (niets kwijt), **wisselvallig** (30% van de pakketjes en 30% van de bevestigingen kwijt), **druk** (20% kwijt en hoogstens vier pakketjes per ronde komen door), **ver weg** (20% kwijt, en een pakketje en een bevestiging doen er elk een ronde langer over). Een ronde: de zender stuurt, het kanaal laat door, de ontvanger bevestigt, het kanaal laat door, en de bevestiging komt aan het begin van de volgende ronde (bij "ver weg" twee rondes later).
 - Een test draait twintig keer met vaste dobbelzaden 1 tot en met 20. Dat maakt de uitkomst herhaalbaar: twee leerlingen met hetzelfde protocol krijgen dezelfde getallen. Getallen van een afwijkende maar goede oplossing mogen een paar tienden verschillen.

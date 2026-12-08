@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Gevoeligheid = hoeveel procent de uitkomst verandert als je één instelling 10% verandert. Het recept: draai het model met de basiswaarden, verander één instelling, draai opnieuw, en reken (nieuw min basis) delen door basis, keer 100.
 
 ## Opdracht 1: samen rekenen
@@ -52,7 +54,7 @@ print("groei  ", gevoeligheid(basis, simuleer(10, 0.55, 1000, dagen)))
 print("maximum", gevoeligheid(basis, simuleer(10, 0.5, 1100, dagen)))
 ```
 
-**a.** Draai het programma voor `dagen = 5`, `dagen = 12` en `dagen = 30`. Vul de tabel in.
+**a.** (traceren) Draai het programma voor `dagen = 5`, `dagen = 12` en `dagen = 30`. Vul de tabel in.
 
 | dagen | start +10% | groei +10% | maximum +10% | gevoeligste |
 | --- | --- | --- | --- | --- |
@@ -60,23 +62,23 @@ print("maximum", gevoeligheid(basis, simuleer(10, 0.5, 1100, dagen)))
 | 12 | | | | |
 | 30 | | | | |
 
-**b.** Op dag 5 is de gevoeligste instelling dezelfde als op dag 12, maar op dag 30 niet. Leg in één of twee zinnen uit wat er op dag 30 met het meer is, en waarom daardoor de groei niet meer uitmaakt.
+**b.** (uitleggen) Op dag 5 is de gevoeligste instelling dezelfde als op dag 12, maar op dag 30 niet. Leg in één of twee zinnen uit wat er op dag 30 met het meer is, en waarom daardoor de groei niet meer uitmaakt.
 
 ## Opdracht 3: een uitkomst als bereik
 
 Gebruik `simuleer` uit opdracht 2.
 
-**a.** De groei is gemeten als "tussen 0,4 en 0,6". Wat voorspel je voor het aantal algen na 12 dagen? Schrijf het op als "tussen ... en ...".
+**a.** (traceren) De groei is gemeten als "tussen 0,4 en 0,6". Wat voorspel je voor het aantal algen na 12 dagen? Schrijf het op als "tussen ... en ...".
 
-**b.** Het maximum is "tussen 900 en 1100". Wat voorspel je na 30 dagen?
+**b.** (traceren) Het maximum is "tussen 900 en 1100". Wat voorspel je na 30 dagen?
 
-**c.** De start is "tussen 9 en 11". Wat voorspel je na 5 dagen? Rond af op één decimaal.
+**c.** (traceren) De start is "tussen 9 en 11". Wat voorspel je na 5 dagen? Rond af op één decimaal.
 
 **d.** Bij welke van a, b en c is het bereik van de uitkomst het breedst? En bij welke is meten van die instelling dus het meest de moeite waard? (Kijk naar het bereik als percentage van de beste schatting.)
 
 ## Opdracht 4: is 10% overal gelijk? (verdieping)
 
-**a.** Draai de groei voor 12 dagen met 1%, 10% en 50% hoger dan 0,5 (dus 0,505, 0,55 en 0,75). Vul de tabel in.
+**a.** (traceren) Draai de groei voor 12 dagen met 1%, 10% en 50% hoger dan 0,5 (dus 0,505, 0,55 en 0,75). Vul de tabel in.
 
 | groei hoger met | groei | uitkomst na 12 dagen | verschil in % |
 | --- | --- | --- | --- |
@@ -90,9 +92,9 @@ Gebruik `simuleer` uit opdracht 2.
 
 ## Opdracht 5: twee dingen tegelijk (verdieping)
 
-**a.** Verander de groei naar 0,55 (10% hoger) én het maximum naar 900 (10% lager). Wat is de uitkomst na 12 dagen en hoeveel procent verschilt dat met de basis?
+**a.** (traceren) Verander de groei naar 0,55 (10% hoger) én het maximum naar 900 (10% lager). Wat is de uitkomst na 12 dagen en hoeveel procent verschilt dat met de basis?
 
-**b.** Draai los: alleen het maximum 10% lager. Hoeveel procent verschilt dat?
+**b.** (traceren) Draai los: alleen het maximum 10% lager. Hoeveel procent verschilt dat?
 
 **c.** Tel de twee losse effecten bij elkaar op (groei +10% geeft 18,2%). Komt dat uit op het effect van a? Geef een verklaring.
 
@@ -110,8 +112,8 @@ for stap in range(1, 31):
         print(stap, round(x, 3), round(y, 3))
 ```
 
-**a.** Draai het programma. Bij welke stap zie je voor het eerst dat x en y duidelijk verschillen?
+**a.** (traceren) Draai het programma. Bij welke stap zie je voor het eerst dat x en y duidelijk verschillen?
 
-**b.** Pas het programma aan zodat het de eerste stap zoekt waarbij `abs(x - y)` groter is dan 0,01. Welke stap is dat? (`abs()` geeft de waarde zonder min-teken: `abs(-3)` is 3.)
+**b.** (schrijven) Pas het programma aan zodat het de eerste stap zoekt waarbij `abs(x - y)` groter is dan 0,01. Welke stap is dat? (`abs()` geeft de waarde zonder min-teken: `abs(-3)` is 3.)
 
 **c.** Het startverschil is 0,0001. Wat zou dit betekenen als x een weersverwachting is en het beginverschil een meetfout van een thermometer?

@@ -16,36 +16,38 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. met de vraag "wat doet het systeem bij iets nieuws?" beoordelen of gedrag intelligent is, en dat onderbouwen;
-2. bij een voorbeeld aangeven of het een programma met vaste regels is of kunstmatige intelligentie (AI);
-3. kunstmatige intelligentie en cognitive computing in eigen woorden omschrijven.
+1. met de vraag "wat doet het systeem bij iets nieuws?" **beoordelen** of gedrag intelligent is, en dat onderbouwen (evalueren). Je laat het zien door bij een systeem op te schrijven of het gedrag intelligent is, met één reden (controle 1, opdracht 2b);
+2. bij een voorbeeld **aanwijzen** of het een programma met vaste regels is of kunstmatige intelligentie (AI) (toepassen). Je laat het zien door bij vier systemen V of A te kiezen en te zeggen wat nieuw is (controle 2 en 4);
+3. cognitive computing in eigen woorden **omschrijven** (begrijpen). Je laat het zien door het in één zin op te schrijven (exit-ticket 3).
 
 Waarom dit ertoe doet: in dit keuzethema bouw je zelf iets met AI. Dan moet je weten wat "intelligent" betekent, wat zo'n systeem anders maakt dan een gewoon programma, en wat het niet kan.
 
-De doelen komen op slide 7, na de ontdekking. Een leerling die het gesprek doorziet, heeft het kernidee zelf gevonden voordat ik de doelen noem.
+De doelen komen op slide 8, na de ontdekking. Een leerling die het gesprek doorziet, heeft het kernidee zelf gevonden voordat ik de doelen noem. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Wisbordvraag over groet() | Schrijft een letter, steekt op |
-| 0:04 | Ontdekken | 3, 4, 5, 6 | Twee gesprekken, stemming, daarna de code van P | Stemt, noemt waarom, zegt de ontdekking in eigen woorden |
-| 0:14 | Leerdoelen | 7 | Noemt de drie doelen en het waarom | Luistert |
-| 0:15 | Uitleg stap 1 en controle 1 | 8, 9 | Vier systemen, klas voorspelt | Voorspelt, wisbordje |
-| 0:20 | Uitleg stap 2, voordoen, controle 2 | 10, 11, 12 | Twee namen, hardop denken bij de foto-app | Zegt de drie vragen mee, wisbordje |
-| 0:28 | Uitleg stap 3 en controle 3 | 13, 14 | Cognitive computing | Wisbordje |
-| 0:32 | Begeleide inoefening | 15 | Opdracht 1: ik doe, wij doen, jij doet | Vult werkblad in |
-| 0:37 | Zelfstandig werken | 16 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
-| 0:45 | Afsluiting | 17 | Exit-ticket | Vult briefje in |
-| 0:49 | Vooruitblik | 18 | Zegt wat er volgende les komt | Luistert |
+| 0:00 | Voorkennis activeren en overzicht van de unit | 2, 3 | Wisbordvraag over groet(), een mondelinge vraag over B1.1, daarna een minuut voor het overzicht | Schrijft een letter, steekt op, luistert |
+| 0:04 | Ontdekken | 4, 5, 6, 7 | Twee gesprekken, stemming, daarna de code van P | Stemt, noemt waarom, zegt de ontdekking in eigen woorden |
+| 0:14 | Leerdoelen | 8 | Noemt de drie doelen en het waarom | Luistert |
+| 0:15 | Uitleg stap 1 en controle 1 | 9, 10 | Vier systemen, klas voorspelt | Voorspelt, wisbordje |
+| 0:20 | Uitleg stap 2, voordoen, controle 2 | 11, 12, 13 | Twee namen, hardop denken bij de foto-app | Zegt de drie vragen mee, wisbordje |
+| 0:28 | Uitleg stap 3 en controle 3 | 14, 15 | Cognitive computing | Wisbordje |
+| 0:32 | Begeleide inoefening | 16 | Opdracht 1: ik doe, wij doen, jij doet | Vult werkblad in |
+| 0:37 | Zelfstandig werken | 17 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
+| 0:45 | Afsluiting | 18 | Exit-ticket | Vult briefje in |
+| 0:49 | Vooruitblik | 19 | Zegt wat er volgende les komt | Luistert |
 
-Tijdsom: 4 + 10 + 1 + 5 + 8 + 4 + 5 + 8 + 4 + 1 = 50 minuten.
+Samen: 4 + 10 + 1 + 5 + 8 + 4 + 5 + 8 + 4 + 1 = 50 minuten. De overzichtsslide (slide 3) valt binnen de vier minuten van de opener: de ophaalvragen duren ongeveer drie minuten, het overzicht één.
 
-Loopt de les uit: laat slide 5 (de code van P) vervallen en vertel in één zin dat P vier regels had. Kort daarna het zelfstandig werken in; opdracht 3 en 4 worden dan huiswerk. Het exit-ticket vervalt nooit.
+Het langste stuk uitleg achter elkaar is slide 11 en 12 samen (0:20 tot 0:26): 6 minuten, waarin de klas vanaf klik 2 de vraag zelf zegt. Daarna volgt controle 2.
+
+Loopt de les uit: laat slide 6 (de code van P) vervallen en vertel in één zin dat P vier regels had. Kort daarna het zelfstandig werken in; opdracht 3 en 4 worden dan huiswerk. Het exit-ticket vervalt nooit.
 
 ## Voorkennis activeren
 
-**Slide 2, 4 minuten.** Wat print `groet("Noor")`? Iedereen schrijft een letter en steekt op mijn teken tegelijk op.
+**Slide 2, 3 minuten.** Wat print `groet("Noor")`? Iedereen schrijft een letter en steekt op mijn teken tegelijk op.
 
 - Goed antwoord: B (`Goedendag.`).
 - A (`Hoi Noor!`): de leerling denkt dat het programma de naam overneemt. Dat staat nergens.
@@ -54,28 +56,36 @@ Loopt de les uit: laat slide 5 (de code van P) vervallen en vertel in één zin 
 
 Ik zeg erbij: "Dit programma doet alleen wat de schrijver heeft bedacht. Onthoud dat." Dat is de basis voor de rest van de les: een algoritme is een vaste lijst stappen (B1.1).
 
+Mondelinge ophaalvraag uit een eerdere unit (B1.1): "Wat is een algoritme?" Goed: een stappenplan met precieze stappen dat voor elke invoer werkt en altijd stopt. Ik wacht minstens drie seconden, kies de leerling met een naamstokje en laat een tweede leerling het antwoord in eigen woorden herhalen.
+
+**Slide 3, overzicht van de unit (binnen dezelfde vier minuten).** I1.1 is de eerste les van unit I1, dus ik laat in één minuut zien wat de unit oplevert: eerst wat intelligent gedrag is (vandaag), dan uit welke vier processen het bestaat (I1.2). Daarna komt leren van voorbeelden (I2). Ik klik niet en verklap de ontdekking niet.
+
 ## Uitleg in kleine stappen
 
 | Stap | Slide | Het ene nieuwe idee | Wat er niet bij komt |
 | --- | --- | --- | --- |
-| 0 | 3 tot 6 | Je ontdekt dat je intelligent gedrag test met iets nieuws (zelf ontdekt) | Nog geen namen |
-| 1 | 8 | De test: wat doet het systeem bij een situatie die niemand uitschreef? | Nog niets over hoe het werkt |
-| 2 | 10 | Programma met vaste regels tegenover kunstmatige intelligentie (AI) | Nog geen leren van voorbeelden (I2.1) |
-| 3 | 13 | Cognitive computing: AI die menselijke denkprocessen nabootst en met een mens samenwerkt | Waarnemen, leren, redeneren komen in I1.2 uitgewerkt |
+| 0 | 4 tot 7 | Je ontdekt dat je intelligent gedrag test met iets nieuws (zelf ontdekt) | Nog geen namen |
+| 1 | 9 | De test: wat doet het systeem bij een situatie die niemand uitschreef? | Nog niets over hoe het werkt |
+| 2 | 11 | Programma met vaste regels tegenover kunstmatige intelligentie (AI) | Nog geen leren van voorbeelden (I2.1) |
+| 3 | 14 | Cognitive computing: AI die menselijke denkprocessen nabootst en met een mens samenwerkt | Waarnemen, leren, redeneren komen in I1.2 uitgewerkt |
 
-**Ontdekken (slide 3 tot en met 6, 10 minuten).**
+**Ontdekken (slide 4 tot en met 7, 10 minuten).**
 
-1. Slide 3: ik typ twee zinnen naar twee onbekenden, P en Q. Na twee zinnen stemmen de leerlingen op een wisbordje: P, Q of "weet ik niet". Een van beiden is een programma. Ik zeg niet welk.
+1. Slide 4: ik typ twee zinnen naar twee onbekenden, P en Q. Na twee zinnen stemmen de leerlingen op een wisbordje: P, Q of "weet ik niet". Een van beiden is een programma. Ik zeg niet welk.
 2. Vraag: "Hoe weten we het zeker?" Ik wil horen: stel een vraag die het niet verwacht.
-3. Slide 4: de olifantvraag en de rekensom. P blijft "Wat denk jij zelf?" zeggen. Vóór de laatste klik stemmen ze opnieuw. P is het programma.
-4. Slide 5: de code van P, vier stukken. Ik laat zien dat het geen enkel antwoord begrijpt.
-5. Slide 6: één leerling zegt in eigen woorden wat we deden. Het antwoord dat ik zoek: "We vroegen iets wat niemand had voorzien."
+3. Slide 5: de olifantvraag en de rekensom. P blijft "Wat denk jij zelf?" zeggen. Vóór de laatste klik stemmen ze opnieuw. P is het programma.
+4. Slide 6: de code van P, vier stukken. Ik laat zien dat het geen enkel antwoord begrijpt.
+5. Slide 7: één leerling zegt in eigen woorden wat we deden. Het antwoord dat ik zoek: "We vroegen iets wat niemand had voorzien."
 
-Ik zeg tot slide 6 niets over "intelligent gedrag". Vragen die helpen: "Waarom denk je dat?", "Wat deed je oordeel omslaan?"
+**Verbinding:** op slide 11 wijs ik terug naar `groet` van slide 2 en naar P van slide 6: dat zijn de programma's met vaste regels, tegenover AI. Op slide 12 koppel ik de test van slide 9 aan de foto-app uit de leefwereld van de leerling.
+
+**Demo's (slide 4, 5 en 9).** Bij het gesprek op slide 4 en 5 voorspelt de klas door te stemmen en let ze op wat P zegt bij iets onverwachts; een leerling verklaart wat haar oordeel deed omslaan. Op slide 9 zegt de klas voor elke klik wat ze verwacht, let ze op of de situatie nieuw is, en een leerling verklaart waarom het schaakprogramma wel nieuwe situaties aankan en de rekenmachine niet.
+
+Ik zeg tot slide 7 niets over "intelligent gedrag". Vragen die helpen: "Waarom denk je dat?", "Wat deed je oordeel omslaan?"
 
 ## Voordoen (hardop denken)
 
-**Slide 11, 3 minuten.** Systeem: een app die foto's met een hond vindt. Eén klik per denkstap. Dit zeg ik:
+**Slide 12, 3 minuten.** Systeem: een app die foto's met een hond vindt. Eén klik per denkstap. Dit zeg ik:
 
 | Klik | Wat ik zeg |
 | --- | --- |
@@ -86,16 +96,18 @@ Ik zeg tot slide 6 niets over "intelligent gedrag". Vragen die helpen: "Waarom d
 
 Vanaf klik 2 laat ik de klas de vraag zelf zeggen vóór ik klik. Het is bewust de volgorde doel, nieuw, wie voorzag dat: die gebruiken de leerlingen straks zelf.
 
+Op slide 6 loop ik de code van P regel voor regel na met de zin "Ik ben moe" en noem ik de waarden hardop: "zin wordt `ik ben moe`, begint met `ik ben `, dus `zin[7:]` is `moe`." Haken leerlingen af, dan laat ik de zin zelf kiezen door de regels en vraag ik bij elke regel "past deze zin?".
+
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten met een wisbordje; moment 4 hoort bij de begeleide inoefening. Ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten; moment 4 hoort bij de begeleide inoefening. Bij elk moment antwoordt iedereen tegelijk op een wisbordje en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 9 | Welk systeem laat het meeste intelligent gedrag zien? | C (schaakprogramma) | 1 | Slide 8 opnieuw, per rij de vraag "voorzien of niet?" |
-| 2 | 12 | Lift: programma of AI? | A (programma met vaste regels) | 2 | Tweede voorbeeld op het bord: een sluisdeur op een timer |
-| 3 | 14 | Welke omschrijving past bij cognitive computing? | D | 3 | Slide 13 opnieuw met de drie werkwoorden hardop |
-| 4 | 15 | Systeem 3 uit opdracht 1: vaste regels (V) of AI (A)? | V | 2 | Systeem 4 klassikaal voor het zelfstandig werken |
+| 1 | 10 | Welk systeem laat het meeste intelligent gedrag zien? | C (schaakprogramma) | 1 | Slide 9 opnieuw, per rij de vraag "voorzien of niet?" |
+| 2 | 13 | Lift: programma of AI? | A (programma met vaste regels) | 2 | Tweede voorbeeld op het bord: een sluisdeur op een timer |
+| 3 | 15 | Welke omschrijving past bij cognitive computing? | D | 3 | Slide 14 opnieuw met de drie werkwoorden hardop |
+| 4 | 16 | Systeem 3 uit opdracht 1: vaste regels (V) of AI (A)? | V | 2 | Systeem 4 klassikaal voor het zelfstandig werken |
 
 Wat de foute antwoorden betekenen:
 
@@ -104,32 +116,41 @@ Wat de foute antwoorden betekenen:
 - Moment 3, A: snelheid wordt verward met intelligentie. B of C: de leerling denkt aan een traditioneel programma.
 - Moment 4, A: de leerling weet niet dat een door een mens geschreven lijstje vaste regels zijn. Vraag: "Wie schreef de regel?"
 
-**Begeleide inoefening (slide 15, 5 minuten), werkblad opdracht 1.** Systeem 1 doe ik voor op het bord (verkeerslicht, de drie vragen), systeem 2 doen we samen in tweetallen (stemassistent), systeem 3 doet iedereen alleen, daarna moment 4. Systeem 4 bespreken we klassikaal.
+**Begeleide inoefening (slide 16, 5 minuten), werkblad opdracht 1.** Systeem 1 doe ik voor op het bord (verkeerslicht, de drie vragen), systeem 2 doen we samen in tweetallen (stemassistent), systeem 3 doet iedereen alleen, daarna moment 4. Systeem 4 bespreken we klassikaal.
 
 ## Zelfstandig werken
 
-**Slide 16, 8 minuten.** Alleen starten als moment 1 tot 4 goed gingen. Anders eerst systeem 4 klassikaal en de tijd inkorten.
+**Slide 17, 8 minuten.** Begin pas als moment 1 tot 4 goed gingen. Gingen ze niet goed, doe dan eerst systeem 4 klassikaal en kort de tijd in.
 
-| Opdracht | Inhoud | Havo | Vwo | Tijd |
-| --- | --- | --- | --- | --- |
-| 2 | De test in eigen woorden en drie systemen beoordelen | in de les | in de les | 5 min havo, 4 min vwo |
-| 3 | Waar of niet waar | in de les | overslaan | 3 min |
-| 4 | Schaken en het AI-effect | extra | in de les (a en b), c huiswerk | 4 min in de les |
-| 5 | Het programma P op de computer | huiswerk | huiswerk | 15 min (inclusief opstarten) |
+De instructie telt mee in de acht minuten en staat ook op de slide:
 
-Huiswerk: havo ongeveer 15 minuten (opdracht 5), vwo ongeveer 20 minuten (opdracht 4c en 5). Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+- Wat: havo opdracht 2 en 3; vwo opdracht 2 en 4.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: acht minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat je niet afkrijgt, en opdracht 5, doe je thuis.
+- Klaar: opdracht 5.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Tijd |
+| --- | --- | --- | --- | --- | --- |
+| 2 | vastzetting | De test in eigen woorden en drie systemen beoordelen | in de les | in de les | 5 min havo, 4 min vwo |
+| 3 | vastzetting | Waar of niet waar | in de les | overslaan | 3 min |
+| 4 | verdieping | Schaken en het AI-effect | extra | in de les (a en b), c huiswerk | 4 min in de les |
+| 5 | synthese | Het programma P op de computer | huiswerk | huiswerk | 15 min (inclusief opstarten) |
+
+Huiswerk: havo ongeveer 15 minuten (opdracht 5), vwo ongeveer 20 minuten (opdracht 4c en 5). Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij moment 1 tot 4 onder de balk zat, werkt de eerste minuten met mij aan de makkelijkste opdracht (opdracht 2a en b) en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 vraag ik "Wat is je volgende stap?", bij 3 en 4 "Hoe controleer je dat?".
 
 ## Afsluiting (exit-ticket)
 
-**Slide 17, 4 minuten.** Drie vragen op een briefje, naam erop, inleveren bij de deur:
+**Slide 18, 4 minuten.** Drie vragen op een briefje, naam erop, inleveren bij de deur:
 
 1. Wat is de test voor intelligent gedrag? (doel 1)
 2. Noem een programma met vaste regels en een AI-systeem. (doel 2)
 3. Wat is cognitive computing, in één zin? (doel 3)
 
-Na de les sorteer ik op vraag 1 en 2. Veel fout bij vraag 1: ik begin I1.2 met de olifantvraag nog een keer.
+Na de les noteer ik per vraag het percentage. Vraag 1: goed … %, fout … %. Vraag 2: goed … %, fout … %. Vraag 3: goed … %, fout … %. Is minder dan 80% goed bij vraag 1, dan stel ik aan het begin van I1.2 de ophaalvraag over de test (slide 2 van I1.2) nog een keer en laat ik een leerling met een voorbeeld uitleggen wat "iets nieuws" is.
 
-Slide 18 is de vooruitblik: we ontleden het gedrag van zo'n systeem in vier processen (I1.2).
+Slide 19 is de vooruitblik: we ontleden het gedrag van zo'n systeem in vier processen (I1.2).
 
 ## Differentiatie havo/vwo
 
@@ -140,23 +161,31 @@ Slide 18 is de vooruitblik: we ontleden het gedrag van zo'n systeem in vier proc
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Slim is snel | Antwoord A bij moment 3 | Een rekenmachine is snel en heeft alleen vaste regels |
-| Een lang gesprek bewijst intelligentie | Eerste stemming op P in een verdeelde klas | Slide 4: de vraag die niemand voorzag |
-| AI is een robot | Tekent een mensfiguur | AI is gedrag, een robot is een lichaam |
-| Intelligent gedrag betekent leren | Zegt dat het schaakprogramma geen AI is | Schaakprogramma: gedrag intelligent, regels van mensen |
-| Automatisch is intelligent | Antwoord C bij moment 2 | Automatisch is niet nieuw: de lift heeft één regel per knop |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Gedrag dat bij iets nieuws goed uitpakt | intelligent gedrag | Goed omgaan met een situatie die niemand specifiek uitschreef | Het schaakprogramma in een nieuwe stand | Een lift die een knop volgt |
+| Een lijstje dat een mens schreef | programma met vaste regels | Een mens schreef een regel voor elk geval; iets nieuws gaat mis | `groet` en P | Een foto-app die nieuwe honden vindt |
+| Systeem met intelligent gedrag | kunstmatige intelligentie (AI) | Een systeem dat ook bij iets nieuws gedrag laat zien dat wij bij mensen intelligent noemen | Een stemassistent | Een verkeerslicht |
+| AI die met een mens meedenkt | cognitive computing | AI die menselijke denkprocessen nabootst en met een mens samenwerkt | Een systeem dat de arts een lijst met kansen geeft | Een rekenmachine |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Slim is snel | Antwoord A bij moment 3 | Bij elk voorbeeld de test stellen, niet de snelheid noemen | Een rekenmachine is snel en heeft alleen vaste regels | Hypothese |
+| Een lang gesprek bewijst intelligentie | Eerste stemming op P in een verdeelde klas | Eerst laten stemmen, dan pas de vraag die niemand voorzag stellen | Slide 5: de vraag die niemand voorzag | Hypothese |
+| AI is een robot | Tekent een mensfiguur | Voorbeelden kiezen die alleen software zijn | AI is gedrag, een robot is een lichaam | Hypothese |
+| Intelligent gedrag betekent leren | Zegt dat het schaakprogramma geen AI is | Het schaakprogramma bij slide 9 benoemen als gedrag zonder leren | Schaakprogramma: gedrag intelligent, regels van mensen | Hypothese |
+| Automatisch is intelligent | Antwoord C bij moment 2 | Bij elk voorbeeld vragen "wat is hier nieuw?" | Automatisch is niet nieuw: de lift heeft één regel per knop | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- I1.1` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, briefjes voor het exit-ticket. Een computer is alleen nodig voor opdracht 5 (huiswerk).
-- Gesprek op slide 3 en 4 is verzonnen; het programma P op slide 5 is uitgevoerd met Python 3 en geeft precies de getoonde antwoorden. Het is een eenvoudige versie van ELIZA (1966), een bekend gespreksprogramma met sleutelwoorden.
+- Wisbordjes en stiften, briefjes voor het exit-ticket. Doel: controle van begrip bij alle controlemomenten (doel 1 tot en met 3). Een computer is alleen nodig voor opdracht 5 (huiswerk); die dient doel 2, omdat de leerling zelf ziet dat een programma met vaste regels bij iets nieuws vastloopt.
+- Het gesprek met P en Q (slide 4 en 5) dient doel 1: de leerling ontdekt zelf dat je intelligent gedrag test met iets nieuws.
+- Gesprek op slide 4 en 5 is verzonnen; het programma P op slide 6 is uitgevoerd met Python 3 en geeft precies de getoonde antwoorden. Het is een eenvoudige versie van ELIZA (1966), een bekend gespreksprogramma met sleutelwoorden.
 - Feit: in 1997 versloeg een schaakcomputer de wereldkampioen (werkblad opdracht 4). nakijken: jaartal en formulering indien je het aan de klas voorleest.
-- nakijken: de omschrijving van cognitive computing (slide 13) tegen de tekst van het examenprogramma, examenblad.nl, examenjaar 2026, en de voorbeeldmodule op ieni.github.io/inf2019. Ik kon de eindtermtekst niet zelf inzien.
+- nakijken: de omschrijving van cognitive computing (slide 14) tegen de tekst van het examenprogramma, examenblad.nl, examenjaar 2026, en de voorbeeldmodule op ieni.github.io/inf2019. Ik kon de eindtermtekst niet zelf inzien.
 - Aanname over I1.2: die les werkt de vier processen waarnemen, leren, redeneren en handelen uit. Aanname over I2.1: die les behandelt "regels schrijven of laten leren"; I1.1 noemt leren van voorbeelden alleen bij naam. Aanname over I2.6: kritiek op AI komt later; hier blijft het bij de test.
 - Er staan geen foutmeldingen in de les; versieverschillen tussen Python 3.11 en ouder spelen niet.
-- Opdracht 5 gebruikt `startswith`, `strip` en `zin[7:]`, die in D1.15 niet zijn behandeld. Het werkblad legt ze in één regel uit; bij de slide (5) zeg je alleen wat de regels doen.
+- Opdracht 5 gebruikt `startswith`, `strip` en `zin[7:]`, die in D1.15 niet zijn behandeld. Het werkblad legt ze in één regel uit; bij de slide (6) zeg je alleen wat de regels doen.
 - Alle beelden hangen alleen van het kliknummer af.

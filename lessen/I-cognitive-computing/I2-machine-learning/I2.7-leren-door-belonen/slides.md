@@ -30,6 +30,7 @@ VOORKENNIS (0:00 tot 0:04). Ophalen uit I2.2. Iedereen schrijft een letter op he
 Goed: B. Elk voorbeeld had uren én het goede cijfer. Daarom kon je de fout uitrekenen.
 Wie A kiest, kent het woord beloning nog niet: dat is het begin van vandaag. Wie C kiest, vergeet dat het cijfer erbij stond. Wie D kiest, vergeet dat het model leerde uit de acht voorbeelden.
 Vraag mondeling: "Wat zou er gebeuren als er geen goed cijfer bij stond?" Houd het antwoord kort: dan is er geen fout om uit te rekenen.
+Tweede vraag mondeling, uit D1.5: "Wat zet dit op het scherm: x = 4, if x < 3: print("a"), else: print("b")?" (b). Ik wacht minstens drie seconden, kies met een naamstokje en laat een tweede leerling het in eigen woorden herhalen. Ik heb dit straks nodig bij de code.
 -->
 
 ---
@@ -81,16 +82,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Verschil uitleggen tussen voorbeelden en beloning
-- Een schatting bijstellen na een beloning
-- Uitleggen waarom een systeem soms iets anders probeert
+- Uitleggen: het verschil, in twee zinnen
+- Bijstellen: nieuwe schatting uitrekenen na beloning
+- Uitleggen: waarom verkennen, en aanwijzen in code
 
 </Stagger>
 
 <!--
 DOELEN (0:13 tot 0:14). De doelen komen bewust na het spel: de klas heeft het idee dan zelf gevonden.
 Waarom dit ertoe doet: een robot die leert lopen, een computer die een spel leert winnen en een aanbeveling die zich aanpast aan wat je aanklikt leren op deze manier.
-Controle: doel 1 bij controle 1, doel 2 bij controle 2 en 3, doel 3 bij controle 4 en 5. Alle drie komen terug in het exit-ticket.
+Per doel staat het werkwoord en hoe je het laat zien (twee zinnen, een getal, een reden en een regel code). Controle: doel 1 bij controle 1, doel 2 bij controle 2 en 3, doel 3 bij controle 4 en 5. Alle drie komen terug in het exit-ticket.
 -->
 
 ---
@@ -151,6 +152,7 @@ clicks: 8
 
 <!--
 VOORDOEN, hardop denken (0:17 tot 0:22). Eén klik per trekking. Voor de eerste klik vraag ik: "Wat verwacht je dat de balk van A doet, als A een munt geeft?" Daarna klikken.
+Zeg waarop de klas let: de grootte van de stap bij een grote en een kleine verrassing. Een leerling verklaart aan het eind waarom een grote verrassing een grote stap geeft.
 Elke trekking zeg ik dezelfde vier zinnen: "Welke automaat is getrokken, en wat gaf hij?" "Wat dacht ik van hem?" "Hoeveel verschilt dat van wat ik kreeg? Dat is de verrassing." "De schatting schuift een vijfde van de verrassing op."
 Klik 0: "Ik weet nog niets, dus elke schatting is 0,5."
 Klik 1: "A gaf een munt. Ik dacht 0,5, kreeg 1. Verrassing plus 0,5. Een vijfde daarvan is 0,1. A wordt 0,6."
@@ -225,6 +227,7 @@ clicks: 3
 
 <!--
 UITLEG stap 3 (0:29 tot 0:32). Eén nieuw idee: soms verkennen. Eerst voorspellen: "Een systeem trekt altijd de automaat met de hoogste schatting. Begint met drie schattingen op 0. Wat gebeurt er?" Laat ze gokken en klik dan.
+Zeg waarop de klas let: het eindgetal van elke lijn. Een leerling verklaart waarom soms verkennen meer munten geeft dan alleen de beste kiezen.
 Alle lijnen komen uit hetzelfde Python-programma met random.seed(212): 100 trekkingen, automaten met 30, 50 en 70 procent.
 Klik 1: nooit verkennen. Alle schattingen zijn 0, dus het systeem begint met A. Elke munt maakt A positief; zonder munt blijft A op 0 en gelijk aan B en C. In dit spel trekt het alle 100 keer A: 30 munten. In 1000 keer spelen gebeurt dat altijd: de gemiddelde opbrengst is 30. C probeert het systeem nooit.
 Klik 2: soms verkennen. Bij elke trekking 20 procent kans op een willekeurige automaat. 57 munten in dit spel, gemiddeld 57 over 1000 keer spelen. Het systeem vindt C.
@@ -271,7 +274,7 @@ for ronde in range(100):
 ```
 
 <!--
-UITLEG stap 4 (0:34 tot 0:37). Geen nieuw idee, dezelfde stappen in code. Eén klik per deel.
+UITLEG stap 4 (0:34 tot 0:37). Geen nieuw idee, dezelfde stappen in code. Eén klik per deel. Ik loop de code regel voor regel na en zeg de waarden hardop: random.random() geeft 0,13, dat is kleiner dan 0,2, dus verkennen. Per regel vraag ik: "Welke zin van slide 9 is dit?" Wie afhaakt, gaat terug naar slide 9 met dezelfde getallen op het bord.
 Klik 0 (alles): "Dit is de hele machine. kans is wat de automaten echt doen; het systeem mag dat niet weten."
 Klik 1: de keuze. random.random() geeft een toevallig kommagetal tussen 0 en 1. Is het kleiner dan 0,2? Dan verkennen: een willekeurige automaat met random.randint(0, 2). Anders benutten: beste(schatting) geeft het nummer van de automaat met de hoogste schatting (die functie staat in het bestand van opdracht 6).
 Klik 2: de beloning. De automaat geeft een munt met zijn eigen kans.
@@ -299,14 +302,16 @@ Minder dan 80% goed: de vier regels hardop lezen: "als het toeval kleiner is dan
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Basis: opdracht 3, dan 4
-- Verdieping: opdracht 5, dan 4a
-- Klaar? Opdracht 6 met Python
+- Basis 3, 4. Verdieping 5, 4a.
+- Alleen; eerste twee minuten geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Opdracht 6. Ik kijk mee.
 
 <Timer :minuten="8" />
 
 <!--
-ZELFSTANDIG WERKEN (0:38 tot 0:46). Alleen starten als controle 3 en 5 goed gingen. Anders eerst opdracht 2 nog eens klassikaal.
+ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 3 en 5 goed gingen. Gingen ze niet goed, doe dan eerst opdracht 2 nog eens klassikaal.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Basis: 3 (4 minuten) en 4 (4 minuten). Verdieping: 5 (6 minuten, een beloning die pas aan het eind komt) en 4a (2 minuten). Opdracht 4b en 6 zijn huiswerk. Opdracht 6 heeft een computer met Python nodig.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 -->
@@ -322,7 +327,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1. Bij voorbeelden staat het goede antwoord erbij; bij belonen krijgt het systeem alleen achteraf een beloning en hoort het nooit wat het beste was (doel 1). 2. Verrassing 1 min 0,30 is 0,70. Een vijfde is 0,14. Nieuwe schatting 0,44 (doel 2). 3. Om te ontdekken of een andere keuze beter is dan de schatting zegt; in de code de if met random.random() < 0.2 (doel 3).
-Ik sorteer de briefjes na de les op vraag 2: wie 0,50 of 1,00 antwoordt, mist het stapje.
+Na de les noteer ik per antwoord het percentage. Is bij vraag 2 minder dan 80% goed (wie 0,50 of 1,00 antwoordt, mist het stapje), dan begin ik I3.3 met één rekenvoorbeeld op het bord.
 -->
 
 ---

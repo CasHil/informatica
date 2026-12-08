@@ -38,6 +38,7 @@ GROUP BY vakken.naam;
 VOORKENNIS (0:00 tot 0:03). Ophalen uit C5.4 (schooldb): een JOIN houdt alleen rijen met een partner. Wisbordjes, tegelijk omhoog, dan klikken.
 Goed: D. Biologie heeft geen cijfers, dus geen partner in cijfers, dus geen rij. Resultaat: Engels 6, Informatica 8, Wiskunde 10.
 Wie een ander vak kiest, kijkt naar de tabel vakken en niet naar de JOIN: terug naar de gele rijen van C5.4.
+Tweede vraag mondeling, uit C1.1: "Een bioscoop telt hoeveel kaartjes er vandaag zijn verkocht. Welk doel is dat: bewaren, terugvinden, samenvatten of besturen?" (samenvatten: er wordt geteld). Wie "terugvinden" zegt, denkt aan één rij opzoeken.
 Dan: "Vandaag is er geen schooldatabase: een filmhuis, en jullie krijgen de vragen in gewone woorden."
 -->
 
@@ -66,6 +67,7 @@ clicks: 3
 
 <!--
 ONTDEKKEN (0:06 tot 0:10). Eerst een paar opvattingen uit de klas ophalen, dan klikken. Eén klik per opvatting.
+Zeg waarop de klas let: de film verandert, de vraag niet. Na de laatste klik verklaart een leerling waarom de winnaar per opvatting verschilt.
 Klik 1: meeste kaartjes: Pixelpret (447). Klik 2: meeste opbrengst: Zilveren Maan (4004 euro). Klik 3: hoogste gemiddelde sterren: Stofjes (4,45; 67 beoordelingen).
 Vraag na klik 3: "Welke film is nu echt het populairst?" Antwoord: dat hangt af van wat jij met het antwoord wilt. Eén vraag in gewone woorden, drie vragen aan de database.
 Opdracht aan de klas: wie wil weten welke film hij vaker moet draaien, wie voor een prijsverhoging en wie voor een tevredenheidsrapport? Dat zijn drie doelen (C1).
@@ -91,15 +93,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een vraag precies maken voor een database
-- Met vier vragen een query bouwen
-- Controleren en zeggen waarvoor het dient
+- Precies maken: je noemt tabellen en rijen
+- Bouwen: je query werkt en klopt
+- Controleren: je gebruikt een tweede manier
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). De doelen komen na de ontdekking: de klas heeft het zelf gemerkt.
 Waarom dit ertoe doet: dit is wat het examenprogramma bij C5 vraagt: een informatiebehoefte vertalen in een zoekopdracht. In het echt komt een vraag nooit als query binnen.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket en het inleverblad op terug.
 Doel 3 heeft twee kanten: controleren, en zeggen wie het antwoord waarvoor gebruikt (C1: het doel van de gegevensverwerking).
 Bewust niet: HAVING, subqueries en LIKE. Wie het mist, krijgt het in een keuzethema (G, H).
 -->
@@ -155,6 +158,7 @@ Klik 2: "Per film: ik wil één rij per film. Dus de titel in SELECT, en dezelfd
 Klik 3: "De titel staat niet in kaartjes. Wat verwijst waarnaar? Kaartjes naar voorstellingen, voorstellingen naar films. Twee keer JOIN, elke keer met ON."
 Klik 4: "De meeste bovenaan: ORDER BY aantal DESC."
 Klik 5: "Klopt het? Als ik alle aantallen optel, moet er 1814 uitkomen: zoveel kaartjes zijn er. Dat controleer ik met SELECT COUNT(*) FROM kaartjes. Ik kijk ook naar de bovenste regel: Pixelpret 447. Dat is wat we net zagen."
+Ik loop de query regel voor regel na en zeg de waarden hardop. Wie afhaakt, ziet eerst de route van slide 7 terug.
 Zeg het woord "controle" hardop als een stap: dat is doel 3.
 Als de som niet klopt: een JOIN zonder goede ON-regel (te veel) of een JOIN die rijen kwijtraakt (te weinig). Daar komt de klas straks op terug.
 -->
@@ -237,15 +241,23 @@ Het doel is terugvinden (rijen laten zien) of samenvatten (tellen, optellen). Da
 
 # Nu jij: kies drie vragen en werk
 
-- Niveau 1: vraag 1.2 of 1.3
-- Niveau 2: vraag 2.3
-- Niveau 3: vraag 3.1 of 3.2
-- Vwo kiest ook één vraag uit niveau 4
+- Kies 1.2 of 1.3, dan 2.3
+- Daarna 3.1 of 3.2
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Alleen. Vwo: ook één vraag uit niveau 4. Klaar? Dan 5.1.
+
+</div>
 
 <Timer :minuten="16" />
 
 <!--
-ZELFSTANDIG WERKEN (0:29 tot 0:45). Alleen starten als controle 3 goed ging. Anders eerst 2.2 samen opbouwen en de tijd inkorten.
+ZELFSTANDIG WERKEN (0:29 tot 0:45). Begin pas als controle 3 goed ging. Anders bouw ik eerst 2.2 samen op en kort ik de tijd in.
+Ik zeg de zes punten: wat (de vragen per niveau), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (je levert per vraag het inleverblad in) en klaar (vraag 5.1).
+Wie bij controle 2 of 3 onder de balk zat, werkt eerst met mij aan 1.2. Daarna vraag ik "Wat is je volgende stap?" en "Hoe controleer je dat?".
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Vragen die ik stel: "Welk woord staat na per?" "Waar staat dat gegeven?" "Hoe weet je dat het klopt?"
 Geef geen query. Geef de vier vragen terug. Een leerling die vastloopt op een foutmelding: lees hem samen voor; meestal is het een tabelnaam of ON-regel.
 In 16 minuten haalt de klas niveau 1, niveau 2 en het begin van niveau 3. Wat niet af is, is huiswerk: havo ongeveer 25 minuten, vwo ongeveer 40. Inleveren aan het begin van C5.6 (daar staat de eerste minuut voor).
@@ -265,7 +277,7 @@ EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 1 is doel 1: elke precieze opvatting is goed (meeste kaartjes, hoogste gemiddelde sterren) als de leerling zegt wat hij telt of middelt en uit welke tabel.
 2 is doel 2: films, voorstellingen, kaartjes en klanten (vier tabellen).
 3 is doel 3: vergelijk met SELECT COUNT(*) FROM kaartjes (1814); te veel rijen betekent meestal een ON-regel die ontbreekt of niet klopt, of een kolom die twee keer meetelt.
-Ik sorteer de briefjes op vraag 3 en lees die voor het nakijken van het practicum.
+Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 3 goed, dan loop ik aan het begin van C5.6 één voorbeeld van een te hoge telling door. Ik lees de briefjes ook voor het nakijken van het practicum.
 -->
 
 ---

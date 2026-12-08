@@ -37,6 +37,7 @@ Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 pop(0) haalt het eerste element uit de lijst en geeft het terug: zo bouwde B2.2 de wachtrij op een lijst (append erbij, pop(0) eruit).
 Wie A kiest, denkt aan een stapel (de laatste eruit). Wie D kiest, ziet niet dat print alleen het weggehaalde element toont.
 Vervolgvraag mondeling: "Wat staat er daarna nog in?" (Noor, Daan). Die wachtrij heb ik straks nodig.
+Ophaalvraag uit een eerdere unit, mondeling: "Welk algoritme gebruikten we in B1.9 voor de kortste route in een graaf met gewichten?" (Dijkstra). Ik kies de leerling met een naamstokje, wacht minstens drie seconden en laat een tweede leerling het antwoord herhalen.
 -->
 
 ---
@@ -147,14 +148,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een graaf opslaan als lijsten of als matrix
-- Met tellen kiezen welke opslag past
-- Een graaf doorlopen met een wachtrij
+- Opschrijven: dictionary van lijsten en matrix
+- Kiezen: vakjes tellen, kleinste opslag nemen
+- Doorlopen: volgorde breedte eerst opschrijven
 
 </Stagger>
 
 <!--
 DOELEN (0:10 tot 0:11). Bewust na de ontdekking: de leerlingen hebben net zelf drie opschrijfvormen bedacht.
+Per doel noem ik het werkwoord en hoe je het laat zien (het criterium): ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: wegennetwerken, vriendschappen, het internet en routeplanners zijn grafen. In B1.9 zocht je de kortste route met de hand, in een tekening. Een programma heeft geen tekening: vandaag zie je hoe het een graaf bewaart en afloopt.
 Wat er niet bij komt: kanten met een gewicht in de uitleg, kanten met een richting, en het doorlopen in de diepte.
 -->
@@ -173,6 +175,7 @@ De sleutel is de knoop, de waarde is de lijst met zijn buren. Dat is "per persoo
 Klik 1: Sam. "Sleutel Sam, en achter de dubbele punt de lijst met zijn buren: Noor en Daan." De kanten lichten op in de tekening.
 Klik 2: Noor. Laat de klas de lijst voorzeggen vóór je klikt. Klik 3: alle rijen.
 Eerder zat een dictionary in een lijst (D1.17), nu zit een lijst in een dictionary.
+Verbinding: laat een leerling dezelfde kant aanwijzen in de tekening van slide 3, in deze dictionary van lijsten en straks in de matrix.
 Wat staat er in de lijst van Tim? Alleen Lieke. En in de lijst van Lieke staat Tim. Elke kant staat dus twee keer.
 In de vakliteratuur heet deze opslag een adjacentielijst. Dat woord noem ik één keer; wij zeggen dictionary van lijsten.
 -->
@@ -207,6 +210,7 @@ UITLEG stap 2 (0:15 tot 0:18). Eén nieuw idee: dezelfde graaf als een tabel van
 Klik 1: rij Sam. "Zeven kolommen, één per knoop. Een 1 als Sam en die knoop buren zijn: Noor en Daan." De rij licht op en de kanten ook.
 Klik 2: alle rijen. Vraag: "Waar staat de 1 voor Yara en Tim? Waar staat de 0?"
 Klik 3: Sam-Noor en Noor-Sam zijn allebei 1. Elke kant staat twee keer. Dat geldt ook voor de dictionary van lijsten.
+Verbinding: de matrix is dezelfde graaf als de dictionary van de vorige slide en de tekening van slide 3. Een leerling wijst de kant Sam-Noor aan in alle drie.
 De kolomkoppen zijn de eerste twee letters van de naam. Op het werkblad staat de volgorde van de rijen en kolommen erbij.
 -->
 
@@ -277,9 +281,10 @@ Sam vertelt het door. In elke ronde vertelt iedereen die het weet het aan al zij
 
 <!--
 ONTDEKKEN 2 (0:22 tot 0:25). Eerst voorspellen, dan kijken. De klas schrijft op het wisbordje in welke ronde Tim het hoort, ik tel de antwoorden. Daarna klikken.
+Zeg waarop de klas let: in welke ronde elke persoon het hoort, en wie het eerst hoort.
 Klik 1 (ronde 1): Noor en Daan. Klik 2: Yara en Mees (Mees hoort het van Noor en van Daan, in dezelfde ronde). Klik 3: Lieke. Klik 4: Tim.
 Goed: ronde 4. Vraag door: "Wie hoort het eerst, de buren of de buren van de buren?" De buren. Het geheim gaat in lagen naar buiten.
-Laat een leerling zeggen wat het getal bij een knoop betekent: het aantal kanten tussen Sam en die persoon.
+Een leerling verklaart wat het getal bij een knoop betekent: het aantal kanten tussen Sam en die persoon.
 Let op: dit is de kortste route in aantal kanten. Met gewichten (B1.9) heb je Dijkstra nodig; hier telt elke kant even zwaar.
 Vraag: "Hoe zou een computer dit bijhouden? Hij kan maar één knoop tegelijk doen." Dat is de volgende slide.
 -->
@@ -362,16 +367,25 @@ Minder dan 80% goed: nog één keer samen vanaf Tim, regel voor regel, voor het 
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2, dan 4a en 4b
-- Vwo: opdracht 2, 4a en 4b, dan 3c
-- De rest is huiswerk
+- Opdracht 2, 4a, 4b; vwo ook 3c
+- Alleen; de eerste twee minuten geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Opdracht 7
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Ik kijk mee. De rest is huiswerk.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 4 en 5 goed gingen.
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 4 en 5 goed gingen.
+Ik zeg de zes punten: wat (de opdrachten per route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7, vwo eerst 4c).
+Wie bij controle 4 of 5 onder de balk zat, werkt eerst met mij aan opdracht 2a.
 Tijdsindeling, alles op papier en zonder computer. Havo: opdracht 2 (5 minuten: lijsten 2, matrix 3), 4a en 4b (5: een eigen tabel van acht regels). Vwo: opdracht 2 (4), 4a en 4b (4), 3c (2).
-Ik loop eerst langs de leerlingen die bij controle 1 tot en met 5 twijfelden. Klaar? Vwo 4c, daarna opdracht 7.
+Ik loop eerst langs de leerlingen die bij controle 1 tot en met 5 twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Huiswerk: havo 3a, 3b, 5a en 5b; vwo 3a, 3b, 5 en 6. Opdracht 5 heeft een computer nodig.
 -->
 
@@ -383,7 +397,7 @@ Huiswerk: havo 3a, 3b, 5a en 5b; vwo 3a, 3b, 5 en 6. Opdracht 5 heeft een comput
 <div style="flex: 1">
 
 1. Schrijf deze graaf als dictionary van lijsten
-2. Lijsten of matrix? 10 000 mensen, 20 vrienden
+2. Dictionary van lijsten of matrix? 10 000 mensen, 20 vrienden
 3. Breedte eerst vanaf Eva: welke volgorde?
 4. Wat snap je nog niet?
 
@@ -400,7 +414,7 @@ EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Vraag 1 (doel 1): {"Eva": ["Bo"], "Bo": ["Eva", "Fenna", "Ravi"], "Fenna": ["Bo", "Ravi"], "Ravi": ["Bo", "Fenna"]}. De volgorde in een lijst mag anders zijn.
 Vraag 2 (doel 2): elke gebruiker heeft ongeveer 20 vrienden; zeg dat erbij. Met de rekensom: lijsten. De matrix heeft 10 000 × 10 000 = 100 000 000 vakjes, de lijsten samen 10 000 × 20 = 200 000 plekken.
 Vraag 3 (doel 3): Eva, Bo, Fenna, Ravi. Eva's enige buur is Bo. Bo heeft Fenna en Ravi als nieuwe buren, in die volgorde.
-Ik sorteer de briefjes na de les op vraag 3. Wie die fout heeft, krijgt opdracht 4 van het werkblad nog een keer als huiswerk.
+Ik sorteer de briefjes na de les op vraag 3 en noteer per antwoord het percentage. Wie die fout heeft, krijgt opdracht 4 van het werkblad nog een keer als huiswerk. Is minder dan 80% goed, dan begin ik B2.5 met één wisbordvraag over de volgorde uit de wachtrij.
 -->
 
 ---

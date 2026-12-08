@@ -18,34 +18,36 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. de stappen ophalen, decoderen en uitvoeren in de goede volgorde noemen en zeggen wat de accumulator en de programmateller doen;
-2. een programma van de oefenmachine uitvoeren en bij elke opdracht opschrijven wat A, de teller en het geheugen worden;
-3. voorspellen wat een sprong met de teller doet en wat er daarna wordt uitgevoerd.
+1. de stappen ophalen, decoderen en uitvoeren in de goede volgorde **noemen** en zeggen wat de teller doet (begrijpen). Je laat het zien door de drie stappen op te schrijven en te zeggen wat de teller doet;
+2. een programma van de oefenmachine **uitvoeren** (toepassen). Je laat het zien door bij elke opdracht op te schrijven wat A, de teller en het geheugen worden;
+3. **voorspellen** wat een sprong met de teller doet en wat er daarna wordt uitgevoerd (toepassen). Je laat het zien door op te schrijven uit welke cel de volgende opdracht komt.
 
 Waarom dit ertoe doet: elk programma, ook je Python-programma's uit D1, wordt uiteindelijk zo uitgevoerd: een opdracht tegelijk, door een processor die ophaalt en uitvoert. Wie dit snapt, ziet dat een computer niets "van zichzelf" begrijpt en waarom een programma precies doet wat er staat.
 
-De doelen komen op slide 8, na het spel: de leerlingen hebben de drie stappen dan zelf gedaan.
+De doelen komen op slide 8, na het spel: de leerlingen hebben de drie stappen dan zelf gedaan. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over SCHRIJF | Schrijft een letter, steekt op |
+| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over SCHRIJF | Schrijft een letter, houdt het bordje omhoog |
 | 0:03 | Ontdekken: spelregels | 3 | Legt het spel uit | Luistert |
 | 0:04 | Ontdekken: de zes opdrachten | 4 | Leest de opdrachtenkaart voor | Leest mee |
 | 0:06 | Ontdekken: speel de processor | 5 | Loopt rond, zegt niets over hoe het moet | Speelt in tweetallen twee rondes (opdracht 1) |
 | 0:13 | Uitleg stap 1 | 6 | Vraagt wat ze bijhielden, geeft de namen | Zegt het in eigen woorden |
 | 0:15 | Uitleg stap 2 | 7 | Geeft de drie stappen hun naam | Zegt wat hij deed bij elke stap |
 | 0:17 | Leerdoelen | 8 | Benoemt de doelen en het waarom | Luistert |
-| 0:18 | Controle 1 | 9 | Wisbordvraag volgorde | Schrijft, steekt op |
+| 0:18 | Controle 1 | 9 | Wisbordvraag volgorde | Schrijft, houdt het bordje omhoog |
 | 0:20 | Voordoen | 10 | Speelt het programma door de machine, denkt hardop | Voorspelt, noemt de teller |
-| 0:25 | Controle 2 | 11 | Wisbordvraag teller na ophalen | Schrijft, steekt op |
+| 0:25 | Controle 2 | 11 | Wisbordvraag teller na ophalen | Schrijft, houdt het bordje omhoog |
 | 0:27 | Begeleide inoefening: ik doe | 12 | Doet drie opdrachten met een sprong voor | Vult de tabel van opdracht 2 mee in |
-| 0:30 | Controle 3 | 13 | Wisbordvraag na de sprong | Schrijft, steekt op |
+| 0:30 | Controle 3 | 13 | Wisbordvraag na de sprong | Schrijft, houdt het bordje omhoog |
 | 0:31 | Begeleide inoefening: wij doen, jij doet | 12 (terug) | Doet cel 4 samen, laat STOP alleen doen | Maakt opdracht 2 af |
-| 0:34 | Controle 4 | 14 | Wisbordvraag uitkomst | Schrijft, steekt op |
+| 0:34 | Controle 4 | 14 | Wisbordvraag uitkomst | Schrijft, houdt het bordje omhoog |
 | 0:35 | Zelfstandig werken | 15 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:45 | Afsluiting | 16, 17 | Exit-ticket, vooruitblik | Vult briefje in |
+
+Het langste stuk uitleg achter elkaar is het voordoen op slide 10: 5 minuten, waarin de klas bij elke opdracht voorspelt waar de teller staat.
 
 De tijden tellen op tot 50 minuten: 3 + 1 + 2 + 7 + 2 + 2 + 1 + 2 + 5 + 2 + 3 + 1 + 3 + 1 + 10 + 4 + 1 = 50.
 
@@ -61,6 +63,8 @@ De tijden tellen op tot 50 minuten: 3 + 1 + 2 + 7 + 2 + 2 + 1 + 2 + 5 + 2 + 3 + 
 - Wie D kiest, denkt dat schrijven A leeg maakt. A houdt zijn getal; alleen adres 4 verandert.
 - Bij minder dan 80% goed: één voorbeeld op het bord (A is 6, SCHRIJF A naar 2: wat staat in cel 2?).
 - Mondeling: "Vorige les gaf ik jullie de opdrachten. Een echte processor krijgt ze niet van mij. Van wie dan?"
+- Tweede vraag, mondeling, uit D1.7 (een eerdere unit): "Wanneer stopt een `while`-lus?" Als de voorwaarde onwaar wordt. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Dat heb ik straks nodig bij STOP en bij vwo-opdracht 5.
+- Was minder dan 80% goed bij vraag 2 van het exit-ticket van E1.2 (LEES, A = A + A, SCHRIJF), dan doe ik hier eerst één extra reeks van drie regels op het bord: LEES 1 naar A (adres 1 bevat 3), A = A + A, SCHRIJF A naar 4. Wat staat op adres 4? 6.
 
 ## Uitleg in kleine stappen
 
@@ -70,6 +74,8 @@ De tijden tellen op tot 50 minuten: 3 + 1 + 2 + 7 + 2 + 2 + 1 + 2 + 5 + 2 + 3 + 
 | 1 | 6 | Twee dingen houdt de processor zelf bij: de accumulator A en de programmateller | Hoe de teller in de chip is gebouwd |
 | 2 | 7 | Elke opdracht gaat in drie stappen: ophalen, decoderen, uitvoeren | Snelheid (klokfrequentie), meerdere kernen |
 | 3 | 12 | SPRING zet de teller ergens anders en slaat daarmee opdrachten over | Voorwaardelijke sprongen (alleen in vwo-opdracht 5 genoemd) |
+
+**Verbinding:** op slide 4 zeg ik dat een cel het vakje van E1.2 is en het celnummer het adres (de vorige les naar deze). Op slide 7 koppel ik elke stap aan wat de leerlingen zelf deden in het spel van slide 5 (van spel naar begrip).
 
 **Ontdekken: speel de processor (slide 3, 4 en 5, 10 minuten).** Dit is de kern van de les. De leerlingen vinden het ophaal- en uitvoerschema zelf.
 
@@ -99,11 +105,13 @@ De tijden tellen op tot 50 minuten: 3 + 1 + 2 + 7 + 2 + 2 + 1 + 2 + 5 + 2 + 3 + 
 | 10 tot 12 | "Teller 3, cel 3: BEWAAR 11. Teller wordt 4. Nu schrijf ik: cel 11 krijgt de 9. Alleen hier verandert het geheugen." |
 | 13 tot 15 | "Teller 4, cel 4: STOP. Teller wordt 5. De machine houdt op." |
 
+**Demo: voorspellen, waarnemen, verklaren.** De klas voorspelt vóór klik 1, 4, 7, 10 en 13 welke opdracht ik ophaal en waar de teller daarna staat. Ik zeg waar ze op moet letten: de teller en A. Na klik 15 verklaart een leerling, gekozen met een naamstokje, waarom de teller al bij het ophalen een verder gaat; een tweede leerling zegt het in eigen woorden na. Bij de opdrachten van de machine loop ik elke regel na en noem ik de waarden van A en de teller hardop. Haakt een leerling af, dan doe ik die opdracht nog eens in drie stappen, met de klas die de stap noemt.
+
 Ik zeg het zelf twee keer hardop: "Ophalen: de teller zegt waar. Decoderen: wat moet ik doen? Uitvoeren: doen." En: opdrachten en getallen staan allebei in het geheugen; de processor weet het verschil omdat de teller naar de opdrachten wijst.
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -130,20 +138,29 @@ Antwoord op opdracht 2: stap 1 teller 1/1, A 6; stap 2 teller 2/2, A 12; stap 3 
 
 ## Zelfstandig werken
 
-**Slide 15, 10 minuten.** Alleen starten als controle 3 en 4 goed gingen. Anders eerst opdracht 2 klassikaal afmaken en de tijd inkorten. De opdrachten zijn op papier; er is geen computer nodig in de les.
+**Slide 15, 10 minuten.** Begin pas als controle 3 en 4 goed gingen. Anders eerst opdracht 2 klassikaal afmaken en de tijd inkorten. De opdrachten zijn op papier; er is geen computer nodig in de les.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 3 | Een programma uitvoeren (tel drie keer op), vijf regels in de tabel | in de les | overslaan | 5 |
-| 4 | Zelf een programma schrijven en een fout in een programma vinden | in de les | in de les | 4 havo, 3 vwo |
-| 5 | Een lus met SPRING en het risico van opdrachten en getallen in één geheugen | extra | in de les | 6 |
-| 6 | De machine nabouwen in Python | huiswerk | huiswerk | 15 |
+De instructie telt mee in de tien minuten en staat ook op de slide:
+
+- Wat: havo opdracht 3 en 4; vwo opdracht 4 en 5.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: tien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Opdracht 6 is huiswerk.
+- Klaar: opdracht 6, onderdeel a en c op papier.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 3 | vastzetting | Een programma uitvoeren (tel drie keer op), vijf regels in de tabel | in de les | overslaan | 5 |
+| 4 | synthese | Zelf een programma schrijven en een fout in een programma vinden | in de les | in de les | 4 havo, 3 vwo |
+| 5 | verdieping | Een lus met SPRING en het risico van opdrachten en getallen in één geheugen | extra | in de les | 6 |
+| 6 | verdieping | De machine nabouwen in Python | huiswerk | huiswerk | 15 |
 
 Havo: opdracht 3 (5) en 4 (4), één minuut ruimte. Vwo: opdracht 4 (3) en 5 (6), één minuut ruimte. Wie klaar is, begint aan opdracht 6 op papier (a en c).
 
 **Huiswerk:** opdracht 6, ongeveer 15 minuten inclusief het opstarten van de computer en Thonny, voor beide routes. Havo: wat van opdracht 4 niet af is erbij (hoogstens 3 minuten). Vwo: wat van opdracht 5 niet af is erbij (hoogstens 4 minuten). De code gebruikt `while`, `if`, `elif`, lijsten en indexen (D1.5 tot en met D1.14) en één ding dat nog niet is behandeld: een lijst in een lijst (D1.13 laat dat bewust weg). Het werkblad legt het in twee zinnen uit (`geheugen[0][1]`), en de leerlingen hoeven het niet zelf te schrijven.
 
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 3 of 4 onder de balk zat, werkt de eerste minuten met mij aan opdracht 3 (de makkelijkste) en gaat daarna zelfstandig verder. Ik geef opmerkingen over de aanpak, geen cijfer: bij opdracht 3 vraag ik "Wat is je volgende stap?", bij opdracht 4 "Hoe controleer je dat?".
 
 ## Afsluiting (exit-ticket)
 
@@ -154,7 +171,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 3. Wat doet SPRING 7 met de teller? (doel 3; de teller wordt 7, de volgende opdracht komt uit cel 7)
 4. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 2: wie 4 schrijft, vergeet de TEL; wie 9 schrijft, telt 4 en 5 (het adres als getal). Bij veel foute antwoorden leg ik aan het begin van E1.4 de drie stappen in één minuut opnieuw uit. Slide 17 is de vooruitblik: op een telefoon draaien tientallen programma's tegelijk en ze delen de processor en het geheugen. Wie regelt dat? Dat is de logische laag (E1.4).
+Na de les sorteer ik de briefjes op vraag 2 en noteer ik per antwoord het percentage. Vraag 2: 8 … %, 4 … %, 9 … %, anders … %. Vraag 1 en 3: goed … %, fout … %. Wie 4 schrijft, vergeet de TEL; wie 9 schrijft, telt 4 en 5 (het adres als getal). Is minder dan 80% goed bij vraag 2, dan leg ik aan het begin van E1.4 de drie stappen in één minuut opnieuw uit en laat ik de klas één opdracht uitvoeren (zie E1.4, Voorkennis activeren). Slide 17 is de vooruitblik: op een telefoon draaien tientallen programma's tegelijk en ze delen de processor en het geheugen. Wie regelt dat? Dat is de logische laag (E1.4).
 
 ## Differentiatie havo/vwo
 
@@ -165,20 +182,26 @@ Na de les sorteer ik de briefjes op vraag 2: wie 4 schrijft, vergeet de TEL; wie
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| De processor "weet" het programma | Leerling zegt "de computer snapt wat er moet gebeuren" | Slide 10: bij elke opdracht gaat hij eerst naar het geheugen om te lezen wat hij moet doen |
-| De teller blijft staan tot de opdracht klaar is | Antwoord B bij controle 2 | Slide 10, klik 4: de teller gaat bij het ophalen vooruit |
-| Het getal bij de opdracht is de teller | Antwoord C bij controle 2 | Het getal bij LAAD zegt waar de gegevens staan; de teller zegt waar de opdracht staat |
-| Een sprong gaat naar de volgende cel | Antwoord A of B bij controle 3 | SPRING zet de teller op een getal dat in de opdracht staat; teken de teller op het bord |
-| Opdrachten en gegevens zijn verschillende dingen | Leerling zoekt de opdrachten "ergens anders" | Slide 12: ze staan in dezelfde cellen, de teller wijst naar de opdrachten |
-| De machine voert alles tegelijk uit | Leerling zegt dat TEL en BEWAAR "gelijktijdig" gaan | Slide 10: één opdracht per ronde, in volgorde |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Het rekenvakje van de processor | accumulator (A) | Het register waarin de machine rekent | A na LAAD 8 | Cel 8 |
+| Het register met het nummer van de volgende opdracht | teller | Een getal dat naar de cel met de volgende opdracht wijst | Teller 3 na het ophalen van cel 2 | Het getal in A |
+| Wat de machine uitvoert | opdracht | Eén regel van het programma, zoals LAAD 8 | TEL 9 in cel 1 | Het getal 7 in cel 8 |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| De processor "weet" het programma | Een leerling zegt "de computer snapt wat er moet gebeuren" | Eerst het spel laten spelen met een blad dat de processor niet mag zien (slide 5) | Slide 10: bij elke opdracht gaat hij eerst naar het geheugen om te lezen wat hij moet doen | Hypothese |
+| De teller blijft staan tot de opdracht klaar is | Antwoord B bij controle 2 | Bij elke klik laten voorspellen waar de teller daarna staat | Slide 10, klik 4: de teller gaat bij het ophalen vooruit | Hypothese |
+| Het getal bij de opdracht is de teller | Antwoord C bij controle 2 | Steeds zeggen: "het getal bij LAAD zegt waar de gegevens staan" | Het getal bij LAAD zegt waar de gegevens staan; de teller zegt waar de opdracht staat | Hypothese |
+| Een sprong gaat naar de volgende cel | Antwoord A of B bij controle 3 | De sprong eerst voordoen met de teller op het bord (slide 12) | SPRING zet de teller op een getal dat in de opdracht staat; teken de teller op het bord | Hypothese |
+| Opdrachten en gegevens zijn verschillende dingen | Een leerling zoekt de opdrachten "ergens anders" | Het spel met één blad voor opdrachten en getallen | Slide 12: ze staan in dezelfde cellen, de teller wijst naar de opdrachten | Hypothese |
+| De machine voert alles tegelijk uit | Een leerling zegt dat TEL en BEWAAR "gelijktijdig" gaan | Eén klik per stap (slide 10) | Slide 10: één opdracht per ronde, in volgorde | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- E1.3` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, met de zes opdrachten bovenaan en de geheugenbladen in de bijlage, en de [antwoorden](antwoorden.md).
-- Kladpapier per tweetal, wisbordjes en stiften, briefjes voor het exit-ticket.
+- Kladpapier per tweetal, wisbordjes en stiften, briefjes voor het exit-ticket. Het kladpapier en de geheugenbladen dienen het spel van doel 1 en 2; de wisbordjes dienen de controlemomenten.
 - De oefenmachine is verzonnen: de namen LAAD, TEL, AFTREK, BEWAAR, SPRING en STOP komen niet uit een bestaande processor. Echte processors hebben veel meer opdrachten (en meestal meer registers), maar volgen hetzelfde ophalen, decoderen en uitvoeren. Ik doe geen uitspraken over een bepaalde chip, dus er is hier niets nakijken.
 - Component `MiniMachine.vue` (in `components/`): `programma="som"` voor slide 6 en 10, `programma="sprong"` met `modus="kaal"` voor slide 12, `modus="kaart"` voor slide 4. Slide 10 hangt aan het kliknummer, dus terugklikken en direct springen werken. Als een tweede les de machine gebruikt (bijvoorbeeld K3), verhuis dit onderdeel naar de gedeelde addon.
 - Opdracht 6 (huiswerk) heeft Python nodig (3.11 of nieuwer; elke Python 3 werkt voor deze code, er staan geen foutmeldingen in).

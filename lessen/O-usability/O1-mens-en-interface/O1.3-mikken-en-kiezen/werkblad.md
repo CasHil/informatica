@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Je hebt een rekenmachine en een liniaal nodig. Afstand (D) en breedte (W) staan steeds in mm. D is de afstand van het begin tot het midden van het doel. W is de breedte van het doel in de richting van de beweging.
 
 ## Opdracht 1: de tikproef

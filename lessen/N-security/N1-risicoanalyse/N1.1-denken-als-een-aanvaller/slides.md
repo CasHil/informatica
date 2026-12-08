@@ -29,11 +29,31 @@ Schrijf de letter op je wisbordje.
 <Keuze :opties="['Vertrouwelijkheid', 'Integriteit', 'Beschikbaarheid']" :goed="0" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). CONTROLE 1, uit E2.1. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+VOORKENNIS (0:00 tot 0:02). CONTROLE 1, uit E2.1. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: A. Er verandert niets en alles blijft bereikbaar; iemand ziet wat hij niet mag zien.
 Wie B kiest: denkt dat "meelezen" ook "aanpassen" is. Vraag: "Is er iets veranderd?"
 Wie C kiest: denkt aan "het ging mis". Vraag: "Kon Noor erbij?"
 Minder dan 80% goed: teken de drie eigenschappen als drie woorden op het bord en vraag per woord een voorbeeld uit E2.1.
+Daarna een mondelinge ophaalvraag uit D1.13: "Wat geeft len(["slot", "camera"])?" (twee). Ik wacht drie seconden, kies een leerling met een naamstokje en laat een tweede leerling in eigen woorden zeggen wat len doet. Wie het niet weet, is nog niet klaar voor de teller van slide 9: ik laat dan len([7, 5, 8]) zien (drie).
+-->
+
+---
+clicks: 4
+---
+
+# Zes lessen naar een eigen risicoanalyse
+
+<Stagger :at="1">
+
+- Les 1: kijken zoals een aanvaller
+- Les 2: wegen wat het zwaarst telt
+- Les 3 en 4: zwakke plekken zoeken
+- Les 5 en 6: analyseren en testen
+
+</Stagger>
+
+<!--
+OVERZICHT (0:02 tot 0:03). Eén minuut voorstructurering: wat het thema oplevert en hoe de lessen samenhangen. Ik wijs per punt aan wat erbij hoort: vandaag de blik, dan wat het zwaarst weegt, dan zwakke plekken in software (les 3) en in mensen (les 4), dan een risicoanalyse maken (les 5) en in een testomgeving uitproberen (les 6). Niet meer uitleggen dan dit.
 Overgang: "Vandaag draaien we het om. Wij zijn de aanvaller, op papier."
 -->
 
@@ -88,7 +108,7 @@ clicks: 9
 ONTDEKKEN (0:07 tot 0:10). Eén klik per plek. Vraag bij elke klik: "Wie had dit ook?" Handen omhoog, tel hardop mee.
 Wat ze missen is leerzaam: meestal de mens (1 en 9) en de database (7). Zeg niet dat ze iets vergeten zijn, zeg: "Dit zijn er negen. Welke miste jij?"
 Let op de soorten: 1 en 9 gaan over mensen, 3 over code, 4 over het netwerk, 6 over de hardware. Dat zijn de lagen uit E2.1 en de mens uit F4.
-Na de laatste klik: "Elke plek is een plek waar iemand iets kan proberen." Nog geen naam: die komt op slide 7.
+Na de laatste klik: "Elke plek is een plek waar iemand iets kan proberen." Nog geen naam: die komt op slide 8.
 -->
 
 ---
@@ -110,7 +130,7 @@ clicks: 4
 ONTDEKKEN (0:10 tot 0:12). Vier personen met elk een eigen doel; per klik één. Vraag eerst: "Welke plek van de kaart kiest deze persoon?"
 Dief: het slot of de qr-code. Buurtbewoner: de app of de betaling. Scholier: de code van de app. Ex-medewerker: de beheerpagina.
 De ontdekking: hetzelfde systeem, maar elk doel kiest een andere plek. Zeg het niet voor, laat een leerling het zeggen: "Wat je wilt bepaalt waar je kijkt."
-Het woord aanvaller en het woord motief gebruik ik pas bij slide 11.
+Het woord aanvaller en het woord motief gebruik ik pas bij slide 12.
 -->
 
 ---
@@ -121,15 +141,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Het aanvalsoppervlak van een systeem tellen
-- Activum, aanvaller, kwetsbaarheid, bedreiging onderscheiden
-- De aanvallersblik toepassen op een nieuw systeem
+- Tellen: de ingangen van de kantine
+- Aanwijzen: vier woorden in een geval
+- Toepassen: buit en zwakke plek noemen
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). Bewust na de ontdekking: de leerlingen hebben net zelf plekken en doelen gevonden.
 Waarom dit ertoe doet: je kunt alleen beschermen wat je ziet. Wie de zwakke plekken van zijn eigen systeem niet kent, ontdekt ze pas als een ander ze vindt.
+Per doel zeg ik het werkwoord en het criterium: tellen (de ingangen van de kantine), aanwijzen (elk woord aan het goede deel van een geval hangen), toepassen (bij de deurbel een activum en een kwetsbaarheid noemen).
 Doel 3 zegt ook: dit doen we alleen op papier of met toestemming. Dat komt terug op de laatste slides en in het exit-ticket.
 Dit is het eerste uur van keuzethema N: alle woorden van vandaag gebruiken we in elke volgende les.
 -->
@@ -181,6 +202,7 @@ Uitvoer: <b>7</b> ingangen
 
 <!--
 UITLEG stap 1, vervolg (0:15 tot 0:16). Eerst laten voorspellen: "Wat print dit?" Laat ze tellen: 3 + 1 + 3. Dan klikken: 7.
+De klas let op de lus en op `len(...)`. Ik loop de code daarna regel voor regel na en zeg de waarden hardop: totaal is 0; de app heeft drie ingangen, totaal 3; het slot één, totaal 4; de beheerpagina drie, totaal 7. Een leerling verklaart waarom het 7 is. Haakt iemand af bij de lus, dan tel ik 3 + 1 + 3 op het bord en loop ik de code nog een keer na.
 Wijs naar de lus: dit is de lus van D1.14 over een lijst van dictionaries (D1.17), met een totaal dat oploopt (D1.8). `onderdeel` is één kaart, `onderdeel["ingangen"]` de lijst op die kaart en `len(...)` het aantal.
 Een "ingang" is een plek waar iets binnenkomt: invoer, een knop, een verbinding. Dit is de telbare vorm van het oppervlak: grover dan de negen plekken van de kaart (de mens en de database staan hier niet bij) en ze zegt niets over hoe gevaarlijk een plek is.
 -->
@@ -228,7 +250,7 @@ Geld, nieuwsgierigheid, wraak, gemak: zijn motief.
 
 <!--
 UITLEG stap 2, vervolg (0:19 tot 0:20). Eén nieuw begrip: de aanvaller. Het motief is gewoon het woord "waarom"; ik noem het zo omdat het in het examen zo staat, maar het is geen apart begrip: alleen de aanvaller is nieuw (op de slide staat motief daarom niet gemarkeerd).
-Terug naar slide 5: dief (geld, fiets), buurtbewoner (gemak), scholier (nieuwsgierigheid, trots), ex-medewerker (wraak). Wijs elke persoon aan.
+Terug naar slide 6: dief (geld, fiets), buurtbewoner (gemak), scholier (nieuwsgierigheid, trots), ex-medewerker (wraak). Wijs elke persoon aan.
 Zeg: "Een aanvaller is geen genie met een capuchon. Het kan een gebruiker zijn die iets wil wat niet mag."
 -->
 
@@ -294,7 +316,7 @@ De code moet met ST beginnen. Daarna maakt het slot open. Schrijf de letter op.
 CONTROLE 4 (0:24 tot 0:25), doel 2. Wisbordjes tegelijk omhoog, dan klikken.
 Goed: D. Het slot (een onderdeel van het systeem) heeft een zwakke plek: het controleert te weinig.
 Wie C kiest, noemt wat ermee kan gebeuren: iemand maakt een code die met ST begint en zo binnenkomt. Dat is de bedreiging, de kwetsbaarheid is de zwakke controle.
-Wie A of B kiest: terug naar de vier woorden van slide 10 tot en met 14.
+Wie A of B kiest: terug naar de vier woorden van slide 11 tot en met 15.
 Minder dan 80% goed: nog één geval op het bord: "Het wachtwoord van de beheerpagina is welkom1". Kwetsbaarheid? (Ja, zwak wachtwoord.) Bedreiging? (Iemand raadt het en kijkt mee.)
 -->
 
@@ -363,15 +385,23 @@ Minder dan 80% goed: opdracht 1b (ingevuld voorbeeld) samen doen voor het zelfst
 
 - Havo: opdracht 2 en 3
 - Vwo: opdracht 2 en 5
-- Vond je 1 lastig? Begin met 1b
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Lastig? Begin met 1b. Klaar? Opdracht 6.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 4 en 5 goed gingen; anders eerst opdracht 1b klassikaal.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 en 5 goed gingen; anders eerst opdracht 1b klassikaal.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 4 doe je thuis) en klaar (opdracht 6).
+Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 1b. Daarna loop ik rond, eerst langs de leerlingen die bij de wisbordjes twijfelden, en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Havo: opdracht 2 (kantine-app, 6 minuten) en 3 (oppervlak tellen en verkleinen, 4 minuten). Vwo: opdracht 2 (5 minuten) en 5 (afwegen, 5 minuten).
-Opdracht 4 (Python) is huiswerk voor iedereen. Klaar? Opdracht 6.
+Opdracht 4 (Python) is huiswerk voor iedereen.
 -->
 
 ---
@@ -386,7 +416,7 @@ Opdracht 4 (Python) is huiswerk voor iedereen. Klaar? Opdracht 6.
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. De kantine-code en de tekst van vraag 2 en 3 staan op het briefje.
 Antwoord 1: 6 (3 + 1 + 2), doel 1. Antwoord 2: kwetsbaarheid = het slot controleert te weinig; bedreiging = iemand maakt een nepcode die begint met ST en stalt gratis of loopt met een fiets weg (doel 2). Antwoord 3: nee, niet zonder toestemming (strafbaar); wel melden bij de school of het NCSC (doel 3). Vraag 4 laat zien wat ik volgende les moet herhalen.
-Ik sorteer de briefjes na de les op vraag 2: wie kwetsbaarheid en bedreiging omdraait, krijgt aan het begin van N1.2 één extra voorbeeld van mij op het bord, voor de ophaalvraag.
+Na de les noteer ik per antwoord het percentage (goed … %, fout … %). Is minder dan 80% goed bij vraag 2, dan geef ik aan het begin van N1.2 één extra voorbeeld van kwetsbaarheid en bedreiging op het bord, voor de ophaalvraag.
 -->
 
 ---

@@ -25,13 +25,13 @@ De leerlingen kennen geen statistiek: geen gemiddelde-spreiding, geen kansrekeni
 
 Aan het eind van deze les kan de leerling:
 
-1. uitleggen waarom een verschil tussen twee kleine testgroepen door toeval kan komen, ook als de twee versies precies gelijk zijn;
-2. met een schudtest in Python vaststellen hoe vaak toeval een even groot verschil geeft als het gevonden verschil (de toevalskans), en die kans uit de uitvoer aflezen;
-3. een conclusie kiezen die klopt met de toevalskans en de groepsgrootte: "aangetoond" of "niet aangetoond", en niet "bewezen" of "gelijk".
+1. **uitleggen** waarom een verschil tussen twee kleine testgroepen door toeval kan komen, ook als de twee versies precies gelijk zijn (begrijpen). Je laat het zien door bij "A 4 van 10, B 7 van 10" bij twee gelijke knoppen te zeggen waarom dat kan;
+2. met een schudtest in Python de toevalskans (hoe vaak toeval een even groot verschil geeft als het gevonden verschil) **aflezen** en zeggen wat die betekent (begrijpen). Je laat het zien door bij de uitvoer 0.032 in een zin te zeggen wat dat getal is;
+3. een conclusie **kiezen** die klopt met de toevalskans en de groepsgrootte: "aangetoond" of "niet aangetoond", en niet "bewezen" of "gelijk" (toepassen). Je laat het zien door bij een toevalskans en een groepsgrootte de goede conclusie te schrijven en te zeggen wat het team doet.
 
 Waarom dit ertoe doet: een ontwerpteam beslist op zo'n test of een nieuwe versie live gaat. Wie een toevalsverschil voor winst aanziet, bouwt een versie om die niets oplevert. Wie een echte winst wegstopt, laat iets liggen. Gebruikersonderzoek (eindterm O2) vraagt om conclusies die je kunt verantwoorden.
 
-De doelen komen op slide 8, na het dobbelspel. Dat is een bewuste keuze: de leerlingen ontdekken eerst zelf dat gelijke knoppen toch een verschil kunnen geven, daarna zeg ik wat ze ermee gaan doen.
+De doelen komen op slide 8, na het dobbelspel. Dat is een bewuste keuze: de leerlingen ontdekken eerst zelf dat gelijke knoppen toch een verschil kunnen geven, daarna zeg ik wat ze ermee gaan doen. De slide toont per doel het werkwoord en het criterium.
 
 Vaste woorden in deze les: **versie A en versie B**, **gelukt** ("taak gelukt" uit O2.2: de taak lukte bij een gebruiker, volgens de meetregels), **B min A** (het verschil in aantal geslaagden, zelfde groepsgrootte), **toeval**, **schudtest**, **pot**, **toevalskans** (het deel van de schudrondes waarin toeval een even groot verschil geeft), **aangetoond** en **niet aangetoond**. Het woord "p-waarde" noem ik één keer in de notities van slide 12 en niet daarna; "significant" en "betrouwbaarheid" gebruik ik niet.
 
@@ -56,7 +56,9 @@ Vaste woorden in deze les: **versie A en versie B**, **gelukt** ("taak gelukt" u
 | 0:35 | Zelfstandig werken | 18 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route, computer |
 | 0:45 | Afsluiting | 19, 20 | Exit-ticket, werkblad ophalen | Vult briefje in, levert in |
 
-Tijdsom: 4 + 2 + 4 + 3 + 1 + 1 + 4 + 1 + 5 + 2 + 1 + 3 + 1 + 3 + 10 + 5 = 50 minuten (tot 0:04, 0:06, 0:10, 0:13, 0:14, 0:15, 0:19, 0:20, 0:25, 0:27, 0:28, 0:31, 0:32, 0:35, 0:45, 0:50).
+Totale tijd: 4 + 2 + 4 + 3 + 1 + 1 + 4 + 1 + 5 + 2 + 1 + 3 + 1 + 3 + 10 + 5 = 50 minuten (tot 0:04, 0:06, 0:10, 0:13, 0:14, 0:15, 0:19, 0:20, 0:25, 0:27, 0:28, 0:31, 0:32, 0:35, 0:45, 0:50).
+
+Het langste stuk uitleg achter elkaar is het voordoen op slide 11 en 12: 5 minuten, waarin de klas bij elke klik zegt wat de teller doet.
 
 Loopt de les uit: laat de ophaalvraag over `shuffle` (slide 3) vervallen en zeg de goede letter mondeling (bespaart 1 minuut); kort het dobbelspel in tot 2 minuten en laat slechts de helft van het bord invullen (bespaart 1 minuut); dan kan het zelfstandig werken 8 minuten worden en blijft 2b huiswerk. Sla controle 1, 2, 3 en het exit-ticket nooit over: ze toetsen de drie doelen. Controle 4 mag gedeeltelijk mondeling.
 
@@ -72,6 +74,7 @@ Vraag 2 (slide 3, D1.21). "Wat doet `random.shuffle(pot)`?" Goed: B (schudt de l
 - A: de leerling verwacht een nieuwe lijst en schrijft straks `pot = random.shuffle(pot)`, waarna `pot` de waarde `None` heeft. Herhaal D1.21.
 - C: verwart met `random.choice`. D: verwart met `len`.
 - Brug: "Die functie gebruiken we vandaag om gebruikers door elkaar te gooien."
+- Mondelinge vraag uit D1.2 en D1.14 (een eerdere unit): "`vaker` is 0. Een lus telt drie keer `vaker = vaker + 1`. Wat is `vaker` daarna?" Goed: 3. Ik geef de beurt met een naamstokje, wacht minstens drie seconden en laat een tweede leerling het in eigen woorden herhalen. Wie hier een ander getal zegt, loopt straks vast bij de teller op slide 11; ik loop dat ene voorbeeld dan met de klas na op het bord.
 
 ## Uitleg in kleine stappen
 
@@ -81,6 +84,10 @@ Vraag 2 (slide 3, D1.21). "Wat doet `random.shuffle(pot)`?" Goed: B (schudt de l
 | 1 | 9 | De schudtest: alle uitkomsten in één pot, schudden, in twee groepen delen, en kijken hoe vaak toeval zo'n verschil geeft | Waarom dit mag (permutatietest), tweezijdig toetsen, de p-waarde als formele term |
 | 2 | 13 | Onder 5% is het aangetoond; erboven is het niet aangetoond, en dat is niet "gelijk" | Waarom 5%, de term significant, effectgrootte (alleen verdieping, opdracht 5) |
 | 3 | 15 | Bij hetzelfde verschil maakt een grotere groep toeval onwaarschijnlijker | Hoeveel gebruikers je nodig hebt, steekproeven en wie de gebruikers zijn |
+
+**Verbinding:** op slide 12 laat ik zien dat het diagram de uitvoer is van de code van slide 11 (van weergave naar weergave). Op slide 6 koppel ik de duizend rondes aan de worpen van de klas op het bord (de leefwereld van de leerling: hun eigen dobbelsteen).
+
+**Demo's.** Bij slide 6 voorspelt de klas met de letter van slide 4. Ik zeg waarop ze let: hoe vaak geel en donker voorkomen bij gelijke knoppen. Een leerling verklaart waarom er toch een verschil is. Bij slide 9 voorspelt de klas of B beter is, let ze op de eerste schudronde en verklaart een leerling waarom die al +4 kan geven. Bij slide 15 voorspelt de klas de kans bij 50 en 100 gebruikers, let ze op het getal in de rij en verklaart een leerling waarom de kans daalt terwijl het verschil gelijk blijft.
 
 **Ontdekken (slide 4 tot en met 7, 9 minuten).**
 
@@ -95,7 +102,7 @@ Cijfers die ik nagerekend heb (O2.4, 7 december 2026): bij 10 gebruikers per ver
 
 ## Voordoen (hardop denken)
 
-**Slide 11 en 12, 5 minuten.** De code van de schudtest, één klik per denkstap, en daarna de uitvoer. Mijn punt: de computer doet duizend keer wat wij met de pot net drie keer deden.
+**Slide 11 en 12, 5 minuten.** De code van de schudtest, één klik per denkstap, en daarna de uitvoer. Ik loop de code regel voor regel na en noem de waarden hardop: 28 enen en 12 nullen, `vaker` begint op 0, `a` en `b` zijn het aantal enen in de eerste 20 en in de rest. Haakt een leerling af (bij de wisbordvraag "wat doet de teller" of een vragende blik), dan ga ik terug naar de pot van slide 9, klik 1 en 2, en doe ik één schudronde met de klas. Mijn punt: de computer doet duizend keer wat wij met de pot net drie keer deden.
 
 | Klik | Wat ik zeg |
 | --- | --- |
@@ -111,7 +118,7 @@ Slide 12. Klik 0: tien rondes. "Is dit genoeg om iets te zeggen?" Nee, het diagr
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje en ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en geef ik de beurt willekeurig met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -129,20 +136,34 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 18, 10 minuten.** Alleen starten als moment 2 en 3 goed gingen en minstens de helft van de zinnen bij moment 4 goed was. Anders eerst 2a samen op het bord invullen en het zelfstandig werken inkorten tot 8 minuten. De computer is nodig. Het bestand `schudtest.py` (in deze map) staat klaar in de digitale leeromgeving; de code staat ook op het werkblad, maar overtypen kost ongeveer 4 minuten die er dan af gaan.
+**Slide 18, 10 minuten.** Begin pas als moment 2 en 3 goed gingen en minstens de helft van de zinnen bij moment 4 goed was. Anders eerst 2a samen op het bord invullen en het zelfstandig werken inkorten tot 8 minuten. De computer is nodig.
 
-| Opdracht | Inhoud | Basis | Verdieping | Minuten |
-| --- | --- | --- | --- | --- |
-| 1 | Het dobbelspel noteren | al gedaan | al gedaan | 0 |
-| 2a | Schudtest: 30 per versie, A 18, B 26 | in de les | in de les | 2 |
-| 2b | Schudtest: 30 per versie, A 18, B 22 | in de les | huiswerk | 2 |
-| 2c | Schudtest: 60 per versie, A 36, B 44 | in de les | in de les | 2 |
-| 3 | Vals alarm: `valsalarm.py` draaien en uitleggen | niet nodig | 3a in de les, 3b en 3c huiswerk | 3 |
-| 4 | Advies in drie zinnen voor 2b en 2c | huiswerk | niet nodig | 10 huiswerk |
-| 5 | Aangetoond maar klein: 5000 gebruikers per versie | niet nodig | huiswerk | 8 huiswerk |
-| 6 | Sneller klaar: vijf keer dezelfde test draaien | als je klaar bent | als je klaar bent | 2 |
+De instructie telt mee in de tien minuten en staat ook op de slide:
+
+- Wat: basisroute opdracht 2a, 2b en 2c; verdiepingsroute 2a, 2c en daarna opdracht 3.
+- Hoe: alleen, achter een eigen computer. De eerste twee minuten werkt iedereen zonder hulp (ook het opstarten) en loop ik alleen rond.
+- Hoe lang: tien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik loop rond en lees de conclusies mee. Het werkblad lever je aan het eind in; wat niet af is, is huiswerk.
+- Klaar: opdracht 6.
+
+Het werkblad laat de code draaien en de uitvoer in woorden uitleggen; leerlingen schrijven zelf geen code. Opdrachten waarin ze iets uitleggen, hebben daarom het label (uitleggen).
+ Het bestand `schudtest.py` (in deze map) staat klaar in de digitale leeromgeving; de code staat ook op het werkblad, maar overtypen kost ongeveer 4 minuten die er dan af gaan.
+
+| Opdracht | Soort | Inhoud | Basis | Verdieping | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 1 | demo | Het dobbelspel noteren | al gedaan | al gedaan | 0 |
+| 2a | vastzetting | Schudtest: 30 per versie, A 18, B 26 | in de les | in de les | 2 |
+| 2b | vastzetting | Schudtest: 30 per versie, A 18, B 22 | in de les | huiswerk | 2 |
+| 2c | verdieping | Schudtest: 60 per versie, A 36, B 44 | in de les | in de les | 2 |
+| 3 | verdieping | Vals alarm: `valsalarm.py` draaien en uitleggen | niet nodig | 3a in de les, 3b en 3c huiswerk | 3 |
+| 4 | synthese | Advies in drie zinnen voor 2b en 2c | huiswerk | niet nodig | 10 huiswerk |
+| 5 | verdieping | Aangetoond maar klein: 5000 gebruikers per versie | niet nodig | huiswerk | 8 huiswerk |
+| 6 | verdieping | Sneller klaar: vijf keer dezelfde test draaien | als je klaar bent | als je klaar bent | 2 |
 
 Basis: 2 minuten opstarten, 2a, 2b en 2c elk 2 minuten, 2 minuten om per uitkomst de conclusie te schrijven = 10. Verdieping: 2 opstarten, 2a en 2c samen 4, de conclusies 1, 3a 3 = 10. Huiswerk basis: opdracht 4, ongeveer 10 minuten. Huiswerk verdieping: 2b (2 minuten), 3b en 3c, en opdracht 5, samen ongeveer 15 minuten. De antwoorden staan in antwoorden.md. De uitvoer van een leerling wijkt iets af van de antwoorden (de schudtest is toeval); een uitvoer binnen 0,03 van het antwoord is goed, en de conclusie moet bij de grens van 5% hetzelfde zijn. Alle uitkomsten van opdracht 2 liggen ver genoeg van 5% (2%, 21% en 9%).
+
+Wie bij moment 2 tot en met 4 onder de balk zat, werkt de eerste minuten met mij aan opdracht 2a en gaat daarna zelfstandig verder. Ik geef opmerkingen over de aanpak, geen cijfer: bij opdracht 2 vraag ik "Hoe controleer je dat je conclusie bij de toevalskans past?" en "Wat is je volgende stap?".
 
 ## Afsluiting (exit-ticket)
 
@@ -152,7 +173,7 @@ Basis: 2 minuten opstarten, 2a, 2b en 2c elk 2 minuten, 2 minuten om per uitkoms
 2. De schudtest drukt 0.032 af. Wat betekent dat? (doel 2; antwoord: in 3,2% van de schudrondes was toeval minstens zo groot als het gevonden verschil, dus aangetoond.)
 3. 15 per versie, toevalskans 0,18. Wat concludeer je en wat doe je dan? (doel 3; antwoord: niet aangetoond; meer gebruikers testen. Niet: "gelijk" of "bewezen".)
 
-Na de les sorteer ik de briefjes op vraag 3. Zegt een kwart of meer "A en B zijn gelijk", dan open ik de volgende keer met de rechter-vergelijking van slide 13.
+Na de les noteer ik per vraag het percentage. Vraag 1: toeval genoemd … %, "dan is B beter" … %. Vraag 2: aangetoond … %, "3,2% zeker" of "3,2% beter" … %. Vraag 3: niet aangetoond en meer testen … %, "gelijk" … %, "bewezen" … %. Zegt een kwart of meer "A en B zijn gelijk", dan neem ik aan het begin van de volgende les (O1.5) één minuut om de rechter-vergelijking van slide 13 te herhalen. O1.5 zelf gaat daar niet over.
 
 ## Differentiatie havo/vwo
 
@@ -167,22 +188,28 @@ Binnen vwo zijn er twee routes:
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een verschil in de test is een verschil tussen de versies | "B scoort hoger, dus B is beter" | Het dobbelspel en slide 6: gelijke knoppen geven vaak een verschil |
-| Niet aangetoond betekent gelijk | "Er is geen verschil" | Slide 13 en de rechter-vergelijking; moment 2 |
-| De toevalskans is de kans dat B beter is | "Er is 97,6% kans dat B beter is" | Moment 3, antwoord A; de pot: "als A en B gelijk zijn, hoe vaak ...?" |
-| Aangetoond is bewezen | "Nu is het zeker" | Zeg: "bij deze groep gebruikers, en in 1 op 20 gevallen toch toeval" |
-| Meer gebruikers geeft een groter verschil | "Met 100 gebruikers is B nog beter" | Slide 15: het verschil is gelijk, de zekerheid wordt groter |
-| 5% is een natuurwet | "Bij 5,1% is het niet waar" | Slide 13, bijschrift; opdracht 3 laat zien wat de grens doet |
-| Aangetoond betekent belangrijk | "Aangetoond, dus we bouwen het" | Opdracht 5: een klein verschil kan aangetoond en toch de moeite niet waard zijn |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Hoe vaak toeval zo'n verschil geeft | toevalskans | Het deel van de schudrondes waarin toeval een even groot verschil geeft | 0,15 bij A 12 en B 16 van 20 | De kans dat B beter is |
+| De test met de pot en het schudden | schudtest | Alle uitkomsten in één pot, schudden, delen, en tellen hoe vaak het verschil zo groot is | `schudtest.py` | Twee groepen vergelijken zonder te schudden |
+| Toeval is een slechte verklaring | aangetoond | De toevalskans is 5% of lager | 0,032 | 0,18 (dan is het niet aangetoond, en niet "gelijk") |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een verschil in de test is een verschil tussen de versies | Exit-ticket vraag 1: "B is beter" bij A 4 en B 7 van 10 | Eerst het dobbelspel (slide 5) voordat het woord toeval valt | Het dobbelspel en slide 6: gelijke knoppen geven vaak een verschil | Hypothese |
+| Niet aangetoond betekent gelijk | Moment 2, antwoord C; exit-ticket vraag 3 met "gelijk" | Slide 13: de rechter-vergelijking meteen bij de tweede zin | Slide 13 en de rechter-vergelijking; moment 2 | Greenland e.a. (2016), "Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations", European Journal of Epidemiology (uit het geheugen, nakijken) |
+| De toevalskans is de kans dat B beter is | Moment 3, antwoord A; exit-ticket vraag 2: "B is 3,2% beter" | De zin "het deel van de schudrondes waarin toeval ..." steeds hetzelfde zeggen | Moment 3, antwoord A; de pot: "als A en B gelijk zijn, hoe vaak ...?" | Greenland e.a. (2016), zelfde artikel (uit het geheugen, nakijken) |
+| Aangetoond is bewezen | Moment 2, antwoord B; moment 4: "B is bewezen beter" | In elke zin "bij deze groep gebruikers" laten zeggen | Zeg: "bij deze groep gebruikers, en in 1 op 20 gevallen toch toeval" | Hypothese |
+| Meer gebruikers geeft een groter verschil | Slide 15, voorspelling bij 50 en 100 gebruikers | Slide 15 laat het verschil in elke rij gelijk (60% tegenover 80%) | Slide 15: het verschil is gelijk, de zekerheid wordt groter | Hypothese |
+| 5% is een natuurwet | "Bij 5,1% is het niet waar" bij opdracht 3b of 4 | Slide 13, bijschrift: "5% is een afspraak" | Slide 13, bijschrift; opdracht 3 laat zien wat de grens doet | Hypothese |
+| Aangetoond betekent belangrijk | Opdracht 5c: "aangetoond, dus we bouwen het" | De drie vragen van opdracht 5c vooraf noemen | Opdracht 5: een klein verschil kan aangetoond en toch de moeite niet waard zijn | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- O2.4` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), [antwoorden](antwoorden.md), het bestand `schudtest.py` voor opdracht 2 en `valsalarm.py` voor opdracht 3. Zet beide op de digitale leeromgeving (schoolkeuze) of print de code van het werkblad.
-- Een dobbelsteen per tweetal (of een dobbelsteen-app op de telefoon als de school dat toestaat), wisbordjes en stiften, briefjes voor het exit-ticket.
-- Eigen onderdelen in `components/`: `Identiek.vue` (twee gelijke versies, 1 tot 1000 rondes uit een vaste reeks), `Schudden.vue` (de pot en de schudrondes, met een staafdiagram) en `Groepsgrootte.vue` (hetzelfde verschil bij 10, 20, 50 en 100 gebruikers). Alle drie hangen alleen af van het kliknummer; de schudrondes komen uit een vaste reeks (seed), zodat vooruit en terug klikken hetzelfde beeld geeft. De getallen op slide 15 zijn exact uitgerekend (de schudtest benadert die).
+- [Werkblad](werkblad.md), [antwoorden](antwoorden.md), het bestand `schudtest.py` voor opdracht 2 (dient doel 2) en `valsalarm.py` voor opdracht 3 (verdieping bij doel 3). Zet beide op de digitale leeromgeving (schoolkeuze) of print de code van het werkblad.
+- Een dobbelsteen per tweetal (of een dobbelsteen-app op de telefoon als de school dat toestaat); dient doel 1: de klas ziet zelf dat gelijke knoppen een verschil geven. Wisbordjes en stiften voor de controlemomenten (doel 1 tot en met 3), briefjes voor het exit-ticket.
+- Eigen onderdelen in `components/`: `Identiek.vue` (doel 1; twee gelijke versies, 1 tot 1000 rondes uit een vaste reeks), `Schudden.vue` (doel 2; de pot en de schudrondes, met een staafdiagram) en `Groepsgrootte.vue` (doel 3; hetzelfde verschil bij 10, 20, 50 en 100 gebruikers). Alle drie hangen alleen af van het kliknummer; de schudrondes komen uit een vaste reeks (seed), zodat vooruit en terug klikken hetzelfde beeld geeft. De getallen op slide 15 zijn exact uitgerekend (de schudtest benadert die).
 - Bronnen en nagerekende cijfers: de kansen op slide 4 en 6 zijn met de binomiale verdeling uitgerekend (kans 2/3, 10 gebruikers per versie); de toevalskansen van de vier voorbeelden (31,4%, 15,0%, 2,4%, 0,16%) en van de werkbladopdrachten (2a 1,95%, 2b 20,6%, 2c 8,7%, opdracht 5: 2,1%) zijn exact uitgerekend met de hypergeometrische verdeling en met een run van de schudtest gecontroleerd (uitvoer valt binnen 0,01 van de exacte waarde). Python 3.11 of nieuwer; er worden geen foutmeldingen getoond.
 - De schudtest hier is een permutatietoets; de gebruikelijke naam voor de toevalskans is p-waarde en voor de grens van 5% significantieniveau. De grens van 0,05 gaat terug op R.A. Fisher (jaren twintig van de vorige eeuw); ik noem dat niet in de les. nakijken: de herkomst van de 5%-grens ken ik uit mijn geheugen en ik heb hem niet kunnen controleren.
 - Over A/B-testen in de praktijk: in het bedrijfsleven testen teams vaak met duizenden gebruikers, en een resultaat na een paar dagen kijken en stoppen zodra het "aangetoond" is, maakt de kans op een vals alarm groter. Dat laat ik buiten de les; opdracht 3 raakt er een stukje van. nakijken: ik heb hier geen bron bij kunnen opzoeken.

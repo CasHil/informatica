@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Deze les gaat over wat je mag zeggen als je twee versies van een ontwerp hebt getest. Elke gebruiker in een test slaagt (gelukt) of slaagt niet (mislukt). **B min A** is het aantal geslaagden bij B min het aantal geslaagden bij A, als de groepen even groot zijn.
 
 ## Opdracht 1: het dobbelspel (in de les)
@@ -49,7 +51,7 @@ Vul de tabel in. Schrijf in de laatste kolom één zin met "aangetoond" of "niet
 | **2b** | 30 | 18 | 22 | | | |
 | **2c** | 60 | 36 | 44 | | | |
 
-**2d.** In 2b en 2c is het niet aangetoond. Wat kan het team doen om het wel te weten te komen? Schrijf het in één zin.
+**2d.** (uitleggen) In 2b en 2c is het niet aangetoond. Wat kan het team doen om het wel te weten te komen? Schrijf het in één zin.
 
 ## Opdracht 3: een vals alarm (verdieping)
 
@@ -57,9 +59,9 @@ Een team test twee versies die in werkelijkheid gelijk zijn: bij allebei slaagt 
 
 **a.** Draai `valsalarm.py` drie keer. Schrijf de drie uitvoeren op: ........ ........ ........ (van 200)
 
-**b.** Het team test 20 versies van een knop tegen de oude knop. Geen enkele nieuwe knop is echt beter. Hoe groot is de kans dat toch minstens één knop "aangetoond beter" lijkt? Schat het met je uitvoer bij a. (huiswerk)
+**b.** (uitleggen) Het team test 20 versies van een knop tegen de oude knop. Geen enkele nieuwe knop is echt beter. Hoe groot is de kans dat toch minstens één knop "aangetoond beter" lijkt? Schat het met je uitvoer bij a. (huiswerk)
 
-**c.** Het team kiest de beste van die 20 en zegt: "Deze knop is aangetoond beter." Wat is er mis met die zin? (huiswerk)
+**c.** (uitleggen) Het team kiest de beste van die 20 en zegt: "Deze knop is aangetoond beter." Wat is er mis met die zin? (huiswerk)
 
 ## Opdracht 4: een advies in drie zinnen (basis, huiswerk)
 
@@ -71,9 +73,9 @@ Een webwinkel test twee versies van de bestelknop met 5000 gebruikers per versie
 
 **a.** Zet in `schudtest.py` `GROEP = 5000`, `GELUKT_A = 3000` en `GELUKT_B = 3100` en draai het. Het duurt een paar seconden. Toevalskans: ........
 
-**b.** Is het aangetoond?
+**b.** (uitleggen) Is het aangetoond?
 
-**c.** B kost de webwinkel drie dagen werk en een duurder abonnement. Het verschil is 2 procentpunt. Welke vraag moet het team nog beantwoorden voor ze B kiezen? Noem er twee.
+**c.** (uitleggen) B kost de webwinkel drie dagen werk en een duurder abonnement. Het verschil is 2 procentpunt. Welke vraag moet het team nog beantwoorden voor ze B kiezen? Noem er twee.
 
 ## Opdracht 6: sneller klaar
 
@@ -81,7 +83,7 @@ Draai opdracht 2a vijf keer en schrijf de vijf uitvoeren op: ........ ........ .
 
 **a.** Wat is de kleinste en de grootste?
 
-**b.** Zet `RONDES = 100` en draai nog vijf keer. Wat gebeurt er met het verschil tussen de uitvoeren? Waarom?
+**b.** (uitleggen) Zet `RONDES = 100` en draai nog vijf keer. Wat gebeurt er met het verschil tussen de uitvoeren? Waarom?
 
 ## Zelfcheck
 

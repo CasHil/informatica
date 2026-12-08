@@ -31,6 +31,7 @@ Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: A. De tussenman zit onderweg, de firewall staat bij de server (L4.2, opdracht 1d).
 Wie D kiest, vergeet "wat dekt het, wat niet". Zeg de vier vragen op: dreiging, maatregel, wat dekt het, wat niet. Die zijn straks de kolommen van het advies.
 Wie B of C kiest, kent de begrippen niet meer: laat de klas L4.1 en L4.2 in twee zinnen samenvatten.
+Ophaalvraag uit een eerdere unit, mondeling (L2.2): "Een bezoeker typt een naam. Wat levert DNS op?" Het IP-adres bij die naam. Ik wacht minstens drie seconden, kies een leerling met een naamstokje en laat een tweede leerling het antwoord in eigen woorden herhalen. Wie "de website" zegt, verwart de naam met het adres. Dit komt terug in stap 7.
 -->
 
 ---
@@ -57,7 +58,8 @@ clicks: 5
 <BeweegwijsNet />
 
 <!--
-ONTDEKKEN (0:05 tot 0:08). Eerst de klas het netwerk laten lezen (klik 0): wat staat er, wat doet de server, wie zit op de wifi. Dan per klik een merkteken en de zin rechts. Vraag bij elke klik eerst: "Welke eigenschap raakt dit? Passief of actief?" voor ik de eigenschap onthul.
+ONTDEKKEN (0:05 tot 0:08). Ik zeg waarop de klas let: op welke plekken een aanvaller kan zitten. Na elke klik verklaart een leerling waarom die plek een dreiging is en welke eigenschap het raakt.
+Eerst de klas het netwerk laten lezen (klik 0): wat staat er, wat doet de server, wie zit op de wifi. Dan per klik een merkteken en de zin rechts. Vraag bij elke klik eerst: "Welke eigenschap raakt dit? Passief of actief?" voor ik de eigenschap onthul.
 1: één wifi voor iedereen: een patiënt op dezelfde wifi als de medewerkers kan meekijken (vertrouwelijkheid).
 2: alles op één server: de zwakke schakel van L3.1 (beschikbaarheid).
 3: beheer op afstand (poort 22) voor elk adres open: een vreemde kan proberen binnen te komen (vertrouwelijkheid en integriteit).
@@ -85,14 +87,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een netwerk ontwerpen en je keuze uitleggen
-- Dreigingen koppelen aan maatregelen en grenzen
-- Zeggen wat er overblijft
+- Ontwerpen: netwerk met een onderbouwde keuze
+- Adviseren: maatregel met grens per dreiging
+- Uitleggen: wat overblijft, en één rij
 
 </Stagger>
 
 <!--
 DOELEN (0:09 tot 0:10). Na het spel: de klas ziet de keten.
+Per doel een werkwoord en hoe je het laat zien: ontwerpen (schema en keuze, M1), adviseren (dreigingen met maatregel en grens, M2) en uitleggen (restrisico en één rij, M4).
 Waarom dit ertoe doet: dit is wat een beveiligingsadviseur doet. Eén advies van een A4, met reden bij elke keuze. En je legt het zelf uit.
 -->
 
@@ -175,6 +178,7 @@ Klik 3: "Maatregel: de firewall uit L4.2. Eén regel: poort 22 alleen toelaten v
 Klik 4: "Wat dekt het, wat niet? Het houdt vreemde adressen buiten. Maar een gelekt wachtwoord van de beheerder helpt de firewall niet: die leest alleen de koppen internet en transport. Dat staat in de kolom grens."
 Klik 5: "En wat blijft er over? Een beheerder die zich vergist, of wiens wachtwoord gelekt is. Een tweede stap (E2.3) maakt het kleiner. Het kost een extra handeling per keer: dat noem ik, zodat de praktijk kan kiezen."
 Ik schrijf bij elke klik de rij in de tabel van het werkblad; de leerlingen zien mijn voorbeeld erbij.
+Bij elke klik zeg ik uit welke les het onderdeel komt: plek en eigenschap uit L4.1, maatregel en grens uit L4.2. Alleen het restrisico is nieuw.
 -->
 
 ---
@@ -211,14 +215,16 @@ Laat bij een foutief antwoord de klas de rubric op het werkblad openslaan: maatr
 
 # Deel 1: ontwerp en dreigingen
 
-- Kies een scenario en teken het netwerk
-- Kies client-server, peer-to-peer of cloud, met reden
-- Schrijf minstens vier dreigingen op
+- Wat: scenario, schema, keuze, vier dreigingen
+- Hoe: tweetal; eerste twee minuten geen hulp
+- Hulp: hulpkaart, dan ander tweetal, dan ik
+- Klaar? Begin aan stap 5
 
 <Timer :minuten="10" />
 
 <!--
 PRACTICUM DEEL 1 (0:18 tot 0:28). Mijlpaal 1 om 0:28.
+Ik zeg de zes punten, ook voor deel 2 en het afronden: wat (scenario, schema, keuze en minstens vier dreigingen; daarna maatregelen en restrisico), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timers op de slides), hulp (hulpkaart, ander tweetal, ik), het werk (ik teken af bij M1 en M2; wat niet af is, is thuiswerk) en klaar (stap 5 of 7). Wie bij controle 3 of 4 onder de balk zat, doet de eerste rij samen met mij.
 CONTROLE 4 (0:18 tot 0:20), schrijf-en-toon. Eerst alleen: "Schrijf op het wisbordje de eerste dreiging van jouw scenario in drie delen: plek, wat doet de aanvaller, welke eigenschap." Op mijn teken omhoog. Ik scan de bordjes: goed als de eigenschap past bij wat de aanvaller doet (lezen is vertrouwelijkheid, veranderen en vervalsen is integriteit, tegenhouden of platleggen is beschikbaarheid). Minder dan 80%: twee voorbeelden op het bord (plek 2 en 4 van Beweegwijs) en nog een bordje.
 Dan wisbordjes weg, werken in tweetallen. Zeg: "Tekening eerst, dan de keuze, dan de dreigingen."
 Mijlpaal 1: ik teken af als het schema, de keuze (client-server, peer-to-peer of cloud) met één reden, en één dreiging helemaal kloppen (de tweede mag begonnen zijn). Ik stel één regelvraag aan elk van de twee: "Waarom kies je deze indeling?" of "Welke eigenschap raakt dit, en passief of actief?"
@@ -273,6 +279,7 @@ EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. H
 2. Doel 2: dreiging, maatregel, grens in één zin.
 3. Doel 3: een restrisico dat bij de maatregel hoort.
 4. Planning: wat blijft voor thuis (in minuten). Ik gebruik het om de planning te bewaken.
+Na de les noteer ik per antwoord het percentage. Is bij een vraag minder dan 80% goed, dan stel ik bij M3 en in het gesprek (M4) juist die regelvraag.
 -->
 
 ---

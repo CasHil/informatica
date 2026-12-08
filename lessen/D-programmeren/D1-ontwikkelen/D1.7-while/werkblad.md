@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Dit heb je nodig:
 
 ```python
@@ -16,7 +18,7 @@ print("Start!")         # hier gaat het programma verder als de lus klaar is
 - Na het blok springt hij terug naar de vraag.
 - Blijft je programma hangen? Stop het met de stopknop van je editor of met Ctrl + C.
 
-## Opdracht 1: samen, een spoortabel invullen
+## Opdracht 1: samen, een spoortabel invullen (traceren)
 
 Noor heeft 50 euro. Ze spaart 15 euro per week. Na hoeveel weken heeft ze minstens 100 euro?
 
@@ -55,7 +57,7 @@ while n > 0:
 print("klaar")
 ```
 
-**a.** Vul de spoortabel in. Ronde 1 is al ingevuld.
+**a.** (traceren) Vul de spoortabel in. Ronde 1 is al ingevuld.
 
 | ronde | de vraag: `n > 0`? | uitvoer | `n` na het blok |
 | --- | --- | --- | --- |
@@ -66,13 +68,13 @@ print("klaar")
 | 4 | | | |
 | 5 | | | |
 
-**b.** Wat staat er op het scherm als het programma klaar is? Schrijf alle regels op.
+**b.** (traceren) Wat staat er op het scherm als het programma klaar is? Schrijf alle regels op.
 
-**c.** Hoe vaak is de vraag gesteld? En hoe vaak is het blok uitgevoerd?
+**c.** (traceren) Hoe vaak is de vraag gesteld? En hoe vaak is het blok uitgevoerd?
 
 ## Opdracht 3: tellussen schrijven (havo en vwo, computer)
 
-**a.** Typ het aftelprogramma over en voer het uit.
+**a.** (traceren) Typ het aftelprogramma over, voorspel de uitvoer en voer het uit.
 
 ```python
 teller = 5
@@ -82,21 +84,21 @@ while teller > 0:
 print("Start!")
 ```
 
-**b.** Laat het programma aftellen vanaf 100. Hoeveel regels moest je veranderen?
+**b.** (schrijven) Laat het programma aftellen vanaf 100. Hoeveel regels moest je veranderen?
 
-**c.** Schrijf een nieuw programma dat **optelt**: 1, 2, 3, tot en met 20. Schrijf eerst op:
+**c.** (schrijven) Schrijf een nieuw programma dat **optelt**: 1, 2, 3, tot en met 20. Schrijf eerst op:
 
 - start: ........................
 - voorwaarde: ........................
 - stap: ........................
 
-**d.** Schrijf een programma dat de tafel van 7 print: 7, 14, 21, tot en met 70.
+**d.** (schrijven) Schrijf een programma dat de tafel van 7 print: 7, 14, 21, tot en met 70.
 
 ## Opdracht 4: lussen die niet doen wat de schrijver wil (havo: a tot en met d, vwo: alles)
 
 Voer deze programma's **niet** uit. Schrijf bij elk programma op wat er op het scherm komt, wat er mis is, en hoe je het herstelt.
 
-**a.** De schrijver wil 1 tot en met 5 printen.
+**a.** (uitleggen) De schrijver wil 1 tot en met 5 printen.
 
 ```python
 teller = 1
@@ -104,7 +106,7 @@ while teller <= 5:
     print(teller)
 ```
 
-**b.** De schrijver wil aftellen van 10 naar 1.
+**b.** (uitleggen) De schrijver wil aftellen van 10 naar 1.
 
 ```python
 teller = 10
@@ -113,7 +115,7 @@ while teller > 0:
     teller = teller + 1
 ```
 
-**c.** De schrijver wil 0 tot en met 5 printen.
+**c.** (uitleggen) De schrijver wil 0 tot en met 5 printen.
 
 ```python
 teller = 0
@@ -123,7 +125,7 @@ while teller > 5:
 print("klaar")
 ```
 
-**d.** De schrijver wil 1 tot en met 5 printen.
+**d.** (uitleggen) De schrijver wil 1 tot en met 5 printen.
 
 ```python
 teller = 1
@@ -132,7 +134,7 @@ while teller <= 5:
 teller = teller + 1
 ```
 
-**e.** (vwo) De schrijver wil de oneven getallen onder de 10 printen.
+**e.** (vwo, uitleggen) De schrijver wil de oneven getallen onder de 10 printen.
 
 ```python
 i = 1
@@ -153,23 +155,23 @@ while wachtwoord != "sesam":
 print("Welkom!")
 ```
 
-**a.** Voorspel eerst. Je typt `open`, daarna `Sesam` en daarna `sesam`. Wat staat er op het scherm?
+**a.** (traceren) Voorspel eerst. Je typt `open`, daarna `Sesam` en daarna `sesam`. Wat staat er op het scherm?
 
-**b.** Typ het programma over en controleer je voorspelling. Waarom staat de regel met `input` er twee keer in?
+**b.** (uitleggen) Typ het programma over en controleer je voorspelling. Waarom staat de regel met `input` er twee keer in?
 
-**c.** Pas het programma aan zodat het telt hoe vaak je een wachtwoord hebt ingetypt. Aan het eind print het bijvoorbeeld: `Welkom! Je had 3 pogingen nodig.`
+**c.** (schrijven) Pas het programma aan zodat het telt hoe vaak je een wachtwoord hebt ingetypt. Aan het eind print het bijvoorbeeld: `Welkom! Je had 3 pogingen nodig.`
 
 ## Opdracht 6: wanneer is je spaargeld verdubbeld? (vwo, computer)
 
 Je zet 1000 euro op een spaarrekening. Elk jaar komt er 3% rente bij. Dat reken je uit met `saldo = saldo * 1.03`.
 
-**a.** Schrijf een programma dat uitrekent na hoeveel jaar je saldo minstens 2000 euro is.
+**a.** (schrijven) Schrijf een programma dat uitrekent na hoeveel jaar je saldo minstens 2000 euro is.
 
-**b.** Begin nu met 500 euro en zoek uit wanneer je minstens 1000 euro hebt. Voorspel eerst: duurt het korter, langer of even lang? Leg uit wat je ziet.
+**b.** (uitleggen) Begin nu met 500 euro en zoek uit wanneer je minstens 1000 euro hebt. Voorspel eerst: duurt het korter, langer of even lang? Leg uit wat je ziet.
 
-**c.** De bank verlaagt de rente naar 0%. Wat doet jouw programma dan? Leg uit waarom, zonder het te proberen.
+**c.** (uitleggen) De bank verlaagt de rente naar 0%. Wat doet jouw programma dan? Leg uit waarom, zonder het te proberen.
 
-**d.** Waarom kun je bij deze opdracht niet vooraf zeggen hoeveel rondes de lus maakt?
+**d.** (uitleggen) Waarom kun je bij deze opdracht niet vooraf zeggen hoeveel rondes de lus maakt?
 
 ## Opdracht 7: extra, de rij van 3n + 1
 
@@ -177,8 +179,8 @@ Kies een heel getal groter dan 1. Is het even, deel het dan door 2. Is het oneve
 
 Voorbeeld met 6: 6, 3, 10, 5, 16, 8, 4, 2, 1. Dat zijn 8 stappen.
 
-**a.** Schrijf een programma dat een getal vraagt, de rij print en aan het eind zegt hoeveel stappen het waren. Even of oneven controleer je met `% 2`. Delen doe je met `//`, zodat het een heel getal blijft.
+**a.** (schrijven) Schrijf een programma dat een getal vraagt, de rij print en aan het eind zegt hoeveel stappen het waren. Even of oneven controleer je met `% 2`. Delen doe je met `//`, zodat het een heel getal blijft.
 
-**b.** Hoeveel stappen kost het getal 27?
+**b.** (traceren) Hoeveel stappen kost het getal 27?
 
 Niemand heeft ooit een getal gevonden waarbij deze lus niet stopt. Niemand heeft ook kunnen bewijzen dat zo'n getal niet bestaat.

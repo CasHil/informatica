@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Bij alle opdrachten mag je een rekenmachine gebruiken. Een computer doet **10⁹ stappen per seconde**. De zes groeiklassen van de les, van langzaam naar snel groeiend: **log₂ n**, **n**, **n · log₂ n**, **n²**, **n³**, **2ⁿ**. Hierin is log₂ n hoe vaak je n kunt halveren tot er 1 overblijft (op je rekenmachine: log(n) / log(2)).
 
 ## Opdracht 1: het grootste n (samen)
@@ -56,7 +58,7 @@ Algoritme A doet 100 · n stappen. Algoritme B doet n² stappen.
 | B: n² | | | | |
 | minste stappen | | | | |
 
-**b.** Bij welke n doen ze evenveel stappen?
+**b.** Bij welke n doen ze evenveel stappen (het kruispunt)?
 
 **c.** Je moet 1 000 000 getallen verwerken. Welk algoritme kies je? Hoeveel stappen scheelt dat ongeveer?
 
@@ -72,9 +74,9 @@ Algoritme A doet 100 · n stappen. Algoritme B doet n² stappen.
 
 Open `sorteren.py`. Het telt de vergelijkingen van selection sort en merge sort bij een lijst met willekeurige getallen, voor n = 250, 500, 1000, 2000 en 4000.
 
-**a.** Voorspel eerst: hoeveel vergelijkingen doet selection sort bij n = 2000? (Gebruik n(n − 1) / 2.) En ongeveer hoeveel merge sort (n · log₂ n)?
+**a.** (traceren) Voorspel eerst: hoeveel vergelijkingen doet selection sort bij n = 2000? (Gebruik n(n − 1) / 2.) En ongeveer hoeveel merge sort (n · log₂ n)?
 
-**b.** Draai het programma en vul de tabel in. De laatste kolom is selection sort gedeeld door merge sort.
+**b.** (traceren) Draai het programma en vul de tabel in. De laatste kolom is selection sort gedeeld door merge sort.
 
 | n | selection sort | merge sort | deling |
 | --- | --- | --- | --- |
@@ -82,6 +84,6 @@ Open `sorteren.py`. Het telt de vergelijkingen van selection sort en merge sort 
 | 2000 | | | |
 | 4000 | | | |
 
-**c.** Bij elke verdubbeling van n: met welke factor groeit selection sort? En merge sort? Klopt dat met n² en n · log₂ n?
+**c.** (uitleggen) Bij elke verdubbeling van n: met welke factor groeit selection sort? En merge sort? Klopt dat met n² en n · log₂ n?
 
-**d.** Schat hoeveel keer zoveel vergelijkingen selection sort nodig heeft als merge sort bij n = 1 000 000. Gebruik de formules.
+**d.** (uitleggen) Schat hoeveel keer zoveel vergelijkingen selection sort nodig heeft als merge sort bij n = 1 000 000. Gebruik de formules.

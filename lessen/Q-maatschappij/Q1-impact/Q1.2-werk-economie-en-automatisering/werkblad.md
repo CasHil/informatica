@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 De supermarkt, de bibliotheek, de bakker, de beroepen met hun percentages en alle personen op dit blad zijn verzonnen. De getallen zijn verzonnen.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: Noors week
 
 Noor werkt 36 uur per week in een supermarkt.

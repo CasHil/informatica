@@ -16,15 +16,15 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. vóór het typen de eisen van een programma opschrijven en een plan in gewone woorden maken, en bij een nieuwe uitbreiding een eis formuleren die te testen is;
-2. een `while`-lus en `if`, `elif`, `else` combineren in één werkend programma: een raadspel dat doorgaat tot het getal geraden is en de pogingen telt (vwo: met een grens aan het aantal pogingen);
-3. per fase met tests laten zien dat het programma aan de eisen voldoet, en uitleggen wat een regel in het eigen programma doet.
+1. **opstellen** (creëren): vóór het typen de eisen van een fase en een plan in gewone woorden opschrijven, en bij een nieuwe uitbreiding een eis formuleren die te testen is. Je laat het zien door per fase het plan op het werkblad in te vullen en in het exit-ticket één eis met een test te schrijven;
+2. **bouwen** (toepassen): een `while`-lus en `if`, `elif`, `else` combineren in één werkend programma: een raadspel dat doorgaat tot het getal geraden is en de pogingen telt (vwo: met een grens aan het aantal pogingen). Je laat het zien door een programma dat de tests van de fase doorstaat en dat ik aftrek;
+3. **testen** (toepassen): per fase met tests laten zien dat het programma aan de eisen voldoet. Je laat het zien door de testtabel van elke fase in te vullen en bij het aftekenen uit te leggen wat een regel van je eigen programma doet.
 
 Waarom dit ertoe doet: tot nu toe waren de opdrachten los en klein. Een echt programma is groter dan je in één keer kunt overzien. Programmeurs schrijven daarom eerst op wat het moet kunnen, bouwen een klein stuk, testen het en bouwen dan verder. Wie dat nu leert met dertien regels, kan het straks met driehonderd.
 
-De doelen komen op slide 5, nadat de klas het spel heeft gespeeld en zelf heeft opgeschreven wat het programma moet kunnen. Het woord "eis" valt pas daarna.
+De doelen komen op slide 5, nadat de klas het spel heeft gespeeld en zelf heeft opgeschreven wat het programma moet kunnen. De slide toont per doel het werkwoord en het criterium. Het woord "eis" valt pas daarna.
 
-**Dit is een practicum, en de tijdsverdeling wijkt af van het lesmodel.** Er komt geen nieuwe programmeerstof bij: alles wat nodig is, zat in D1.3 tot en met D1.8. Nieuw is de werkwijze (eisen, plan, bouwen, testen) en het samenvoegen. Dat leer je door het te doen. Daarom is de uitleg kort (7 minuten voordoen), is er geen aparte begeleide inoefening op papier, en bouwen de leerlingen 23 minuten zelf. De controle van begrip verdwijnt niet: hij zit in twee wisbordvragen vóór het bouwen, één wisbordvraag halverwege, en in het aftekenen per fase.
+**Dit is een practicum, en de tijdsverdeling wijkt af van het lesmodel.** Bij een aantal punten van de didactiekronde geldt dat ook: de instructie voor het zelfstandig werken staat op slide 11, de opdrachten zijn de fasen, en de feedback komt vooral bij het aftekenen. Er komt geen nieuwe programmeerstof bij: alles wat nodig is, zat in D1.3 tot en met D1.8. Nieuw is de werkwijze (eisen, plan, bouwen, testen) en het samenvoegen. Dat leer je door het te doen. Daarom is de uitleg kort (7 minuten voordoen), is er geen aparte begeleide inoefening op papier, en bouwen de leerlingen 23 minuten zelf. De controle van begrip verdwijnt niet: hij zit in twee wisbordvragen vóór het bouwen, één wisbordvraag halverwege, en in het aftekenen per fase.
 
 ## Lesverloop in één oogopslag
 
@@ -39,6 +39,8 @@ De doelen komen op slide 5, nadat de klas het spel heeft gespeeld en zelf heeft 
 | 0:32 | Controle van begrip | 12 | Wisbordvraag over de teller | Handen van het toetsenbord, schrijft, steekt op |
 | 0:34 | Practicum, deel 2 | 13 | Loopt rond, tekent fasen af | Bouwt verder: havo fase 3, vwo fase 4 of 5 |
 | 0:45 | Afsluiting | 14, 15 | Exit-ticket, huiswerk, vooruitblik | Bewaart het programma, vult briefje in |
+
+Het langste stuk uitleg achter elkaar is het voordoen op slide 6 tot en met 8: 7 minuten (0:09 tot 0:16), met een voorspelling van de klas bij klik 5 van slide 6 en een test na elk stukje code op slide 8.
 
 Optelling: 3 + 5 + 1 + 7 + 4 + 12 + 2 + 11 + 5 = 50 minuten.
 
@@ -60,6 +62,8 @@ Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk o
 - Wie C kiest, herhaalt niet: `if` voert het blok één keer uit.
 - Wie D kiest, schrijft op wanneer de lus stopt.
 - Vervolgvraag, mondeling: "Hoe lees je `!=` hardop?" Is niet gelijk aan.
+- Traceervraag, mondeling: "Het geheim is 5 en `gok` is 0. Is `gok != geheim` waar of niet waar? Gaat de lus dan draaien?" Waar, dus ja. Dit heb ik straks nodig bij planvraag c van fase 2. Wie hier fout zit, kan de lus van vandaag nog niet nalopen: ik loop `while gok != geheim:` dan eerst samen na met een paar waarden voor `gok`.
+- Ophaalvraag uit een eerdere unit (S.2), mondeling: "In S.2 vond je de fout in het stappenplan van Sam door het zelf regel voor regel uit te voeren. Hoe heet dat bij een programma?" Testen, of nalopen met een spoortabel. Ik geef de beurt willekeurig. Vandaag test je elke fase voordat je verdergaat.
 
 Met deze regel hebben de leerlingen het moeilijkste stuk van fase 2 al in handen. Dat is de bedoeling: het practicum gaat over het samenvoegen, niet over het bedenken van deze regel.
 
@@ -75,6 +79,8 @@ Er komt geen nieuwe programmeerstof bij. De nieuwe ideeën gaan over de werkwijz
 | 1 | 6 | Een plan in een plaatje: wat doet de computer één keer, en wat steeds opnieuw | Geen officiële symbolen van een stroomschema |
 | 2 | 7, 8 | Klein beginnen: fase 1 heeft geen lus. Elke eis wordt een stukje code, en elk stukje test je meteen | Hoe `import` en `random` werken (D1.21): die twee regels zijn een cadeau |
 | 3 | 11 tot en met 13 | Per fase: plan, bouwen, testen, aftekenen. Een test heeft een invoer en een verwachte uitkomst | Geen functies, geen `break`, geen invoercontrole |
+
+**Verbinding:** op slide 8 koppel ik elk stuk code aan een eis van slide 7 en aan een blokje van het schema van slide 6 (van weergave naar weergave): de eis, het blokje en de regel zijn drie weergaven van hetzelfde.
 
 Bewust niet in deze les:
 
@@ -104,7 +110,7 @@ Het voordoen gaat over de volgorde: eerst het plan, dan de eisen van één klein
 | 2 | "Ik vraag een gok. De speler zegt 50." |
 | 3 | "Ik vergelijk. 50 is groter dan 37." |
 | 4 | "De gok is te hoog, dus het geheim is lager. Ik zeg Lager." |
-| 5 | Eerst vragen: "Naar welk blokje ga ik nu?" Dan klikken. "Niet helemaal naar boven: dan zou ik een nieuw getal kiezen. Ik ga terug naar Vraag een gok. Deze pijl is de lus." |
+| 5 | Eerst vragen: "Naar welk blokje ga ik nu?" Dan klikken. "Niet helemaal naar boven: dan zou ik een nieuw getal kiezen. Ik ga terug naar Vraag een gok. Deze pijl is de lus." De klas let op waar de pijl terugkomt. Een leerling verklaart waarom hij niet naar het begin gaat. |
 | 6, 7 | "25 is kleiner dan 37. Ik zeg Hoger." |
 | 8 | "Weer terug langs de pijl. Dezelfde blokjes, een nieuwe gok: 37." |
 | 9, 10 | "Gelijk. Ik zeg Goed geraden, en nu ga ik niet terug. Drie gokken, één geheim getal." |
@@ -131,11 +137,13 @@ Het voordoen gaat over de volgorde: eerst het plan, dan de eisen van één klein
 
 "Drie tests, voor elke tak één. Nu weet ik zeker dat fase 1 werkt, en ik bewaar hem. Als fase 2 straks stukgaat, weet ik dat de fout in het nieuwe stuk zit."
 
+Ik typ de code regel voor regel en zeg bij elke uitvoering de waarden hardop ("het spiekgetal is 18, ik typ 50, 50 is groter dan 18, dus Lager"). Haken leerlingen af (ze zeggen na een test niet meer mee welke tak draait, of typen al door), dan stop ik, zet ik slide 8 terug op het stuk waar het misging en laat ik een leerling vertellen welke tak nu draait.
+
 De regel met `while` doe ik niet voor. Die stond op slide 2, en het plan voor fase 2 controleer ik op slide 10.
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag op slide 2. Daarbovenop komt het aftekenen: elke leerling beantwoordt per fase één vraag aan mij. Bij moment 2 tot en met 4 ga ik pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag op slide 2. Daarbovenop komt het aftekenen: elke leerling beantwoordt per fase één vraag aan mij. Bij moment 2 tot en met 4 ga ik pas verder als ongeveer 80% het goed heeft. Bij elke wisbordvraag antwoordt iedereen tegelijk. Bij een mondelinge vraag wacht ik minstens drie seconden en geef ik de beurt willekeurig met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort, voordat het bouwen begint.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -176,17 +184,28 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 11 en 13, samen 23 minuten**, met de wisbordvraag van slide 12 ertussen. Alleen starten als moment 3 goed ging.
+**Slide 11 en 13, samen 23 minuten**, met de wisbordvraag van slide 12 ertussen. Begin pas als moment 3 goed ging. Ging het niet goed, ga dan terug naar slide 6, klik 5, voordat iemand typt. Wie daarna nog onder de balk zit, bouwt fase 1 de eerste minuten met mij, met slide 8 erbij.
 
-| Fase | Inhoud | Havo | Vwo | Richttijd |
-| --- | --- | --- | --- | --- |
-| 1 | Eén gok: Lager, Hoger of Goed | in de les | in de les | 6 minuten (overtypen van wat is voorgedaan, drie tests) |
-| 2 | Raden tot het goed is | in de les | in de les | 6 minuten |
-| 3 | De pogingen tellen | in de les, anders huiswerk | in de les | 4 minuten |
-| 4 | Hoogstens zeven pogingen, eigen eisen en tests | extra | in de les beginnen, thuis afmaken | 12 minuten |
-| 5 | Nog een keer spelen | extra | extra, of thuis | 8 minuten |
-| Extra | Gok buiten de grenzen, enkelvoud, niveaus | extra | extra | |
-| Terugblik | Twee vragen over testen in fasen | huiswerk | huiswerk | |
+De instructie telt mee in de 23 minuten en staat ook op slide 11:
+
+- Wat: fase 1, 2 en 3 van het werkblad. Vwo gaat daarna door met fase 4 en 5, havo met fase 4 als extra (slide 13).
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond. Wie in een tweetal wil werken, zie onder de tabel.
+- Hoe lang: twaalf minuten voor slide 11, en elf minuten voor slide 13, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik teken elke fase af bij je tafel. Wat niet af is, is huiswerk.
+- Klaar: laat de fase aftekenen en ga door met de volgende fase of met de extra opdrachten.
+
+| Fase | Soort | Inhoud | Havo | Vwo | Richttijd |
+| --- | --- | --- | --- | --- | --- |
+| 1 | vastzetting | Eén gok: Lager, Hoger of Goed | in de les | in de les | 6 minuten (overtypen van wat is voorgedaan, drie tests) |
+| 2 | verdieping | Raden tot het goed is | in de les | in de les | 6 minuten |
+| 3 | verdieping | De pogingen tellen | in de les, anders huiswerk | in de les | 4 minuten |
+| 4 | synthese | Hoogstens zeven pogingen, eigen eisen en tests | extra | in de les beginnen, thuis afmaken | 12 minuten |
+| 5 | synthese | Nog een keer spelen | extra | extra, of thuis | 8 minuten |
+| Extra | synthese | Gok buiten de grenzen, enkelvoud, niveaus | extra | extra | |
+| Terugblik | verdieping | Twee vragen over testen in fasen | huiswerk | huiswerk | |
+
+Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij het plan vraag ik "Wat is je volgende stap?", bij een test "Hoe controleer je dat?".
 
 Haalbaarheid: fase 1 tot en met 3 is samen 16 minuten voor een leerling die doorwerkt. Er zijn 23 minuten. Havo haalt fase 3 dus in de les, met ruimte voor een fout. Vwo is na ongeveer 14 minuten bij fase 4 en heeft daar nog 9 minuten voor. Fase 4 kost meer dan de vorige fasen, omdat de leerling de eisen en de tests zelf schrijft: reken op 12 minuten. Afmaken is huiswerk; fase 5 is extra.
 
@@ -211,16 +230,16 @@ Wie in tweetallen wil werken, mag dat aan één computer, met de afspraak: wie n
 
 **Slide 14, 5 minuten.** Eerst bewaren. Dan vier vragen op een briefje, naam erop, inleveren bij de deur:
 
-1. Een nieuwe fase: het programma zegt `Warm` bij een bijna goede gok. Schrijf één eis en één test op. (doel 1 en 3; voorbeeld: "Zit de gok minder dan 5 naast het geheim, dan zegt het programma Warm." Test: geheim 37, gok 40, verwacht Warm)
-2. Waarom staat de regel met `randint` niet in de lus? (doel 2; antwoord: dan kiest de computer elke ronde een nieuw getal)
-3. Welke fase is afgetekend? (doel 2 en 3)
+1. Een nieuwe fase: het programma zegt `Warm` bij een bijna goede gok. Schrijf één eis en één test op. (doel 1, opstellen; voorbeeld: "Zit de gok minder dan 5 naast het geheim, dan zegt het programma Warm." Test: geheim 37, gok 40, verwacht Warm)
+2. Waarom staat de regel met `randint` niet in de lus? (doel 2, bouwen; antwoord: dan kiest de computer elke ronde een nieuw getal)
+3. Welke fase is afgetekend? (doel 2 en 3, bouwen en testen)
 4. Wat snap je nog niet helemaal?
 
 Bij vraag 1 let ik op twee dingen: kun je de eis testen (er staat een getal in, niet "bijna"), en heeft de test een invoer én een verwachte uitkomst.
 
 Huiswerk: het spel afmaken tot en met de eigen fase (havo 3, vwo 4), en de terugblik onderaan het werkblad. Dat is voor havo ongeveer 15 minuten (5 minuten als fase 3 in de les is afgetekend) en voor vwo ongeveer 25 minuten. Fase 5 en de extra's zijn vrijwillig. Inleveren: het programma en het werkblad. Het beoordelingsmodel staat in de antwoorden.
 
-Na de les sorteer ik de briefjes op vraag 3. Wie fase 2 niet heeft gehaald, krijgt de oplossing van fase 2 mee met de opdracht er thuis een spoortabel bij te maken (geheim 37, gokken 50, 25 en 37). In D1.10 is aan het begin geen ruimte; ik loop daar tijdens het zelfstandig werken eerst bij deze leerlingen langs. D1.10 bouwt niet verder op het spel, dus niemand loopt daar vast op een onaf raadspel.
+Na de les noteer ik per antwoord het percentage. Vraag 1: eis te testen met een test met invoer en verwachte uitkomst … %, eis zonder test … %, eis die niet te testen is ("bijna goed") … %. Vraag 2: nieuw getal elke ronde … %, anders … %. Vraag 3: fase 3 of hoger … %, fase 2 … %, fase 1 of niets … %. Wie fase 2 niet heeft gehaald, krijgt de oplossing van fase 2 mee met de opdracht er thuis een spoortabel bij te maken (geheim 37, gokken 50, 25 en 37). In D1.10 is aan het begin geen ruimte; ik loop daar tijdens het zelfstandig werken eerst bij deze leerlingen langs en teken dan ook de programma's af die ik in de les niet haalde. D1.10 bouwt niet verder op het spel, dus niemand loopt daar vast op een onaf raadspel. Is minder dan 80% goed bij vraag 1, dan neem ik de eis en de test van de beste leerling klassikaal door op het bord, als ik de programma's aftrek.
 
 Slide 15 is de vooruitblik: het programma is één lang stuk code geworden. Volgende les geef je een stuk code een naam.
 
@@ -233,17 +252,24 @@ Slide 15 is de vooruitblik: het programma is één lang stuk code geworden. Volg
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Alles wat bij het spel hoort, moet in de lus | Antwoord A bij moment 3; `randint` in het blok | Slide 6: wat doe ik één keer, wat steeds opnieuw? |
-| Een vakje hoeft pas te bestaan als je het vult | NameError bij `while gok != geheim:` | Planvraag 2c: de vraag wordt al vóór de eerste gok gesteld |
-| De voorwaarde zegt wanneer de lus stopt | `while gok == geheim:`; antwoord D op slide 2 | Hardop lezen: "zolang … ga ik door" |
-| "Lager" betekent dat mijn gok te laag is | Antwoord A bij moment 2; takken omgedraaid | De afspraak op het werkblad: de melding zegt waar het geheim zit |
-| Als het één keer werkt, werkt het | Test alleen de goede gok, of speelt zonder spiekregel | De testtabel: voor elke tak één test |
-| De teller hoort bij de goede gok | `pogingen + 1` staat in de `else` | Spoortabel met drie gokken |
-| `and` en `or` maken hier niets uit (fase 4) | Na een goede gok vraagt het spel door | Lees de voorwaarde hardop voor de situatie "geraden bij poging 3" |
-| Eerst alles typen, dan testen gaat sneller | Slaat fasen over, tientallen regels zonder één keer uitvoeren | Niet aftekenen zonder de tests van elke fase; terugblik vraag b |
-| Een eis is een stukje code | Schrijft "while gok != geheim" als eis | Een eis begint met "Het programma …" en zegt wat de speler merkt |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Eis | eis | Een zin die zegt wat het programma moet kunnen, zodat je het kunt testen | "Het programma zegt Lager als de gok groter is dan het geheim" | `while gok != geheim` |
+| Plan | plan | In gewone woorden opschrijven wat je gaat bouwen, voordat je typt | "Herhaal zolang de gok niet gelijk is aan het geheim" | De code zelf |
+| Fase | fase | Een klein stuk van het spel dat je bouwt, test en laat aftekenen | Fase 1: één gok | Het hele spel in één keer |
+| Test | test | Een invoer met de uitkomst die je verwacht | Geheim 18, gok 50, verwacht `Lager` | "Ik heb het gespeeld en het werkte" |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Alles wat bij het spel hoort, moet in de lus | Antwoord A bij moment 3; `randint` in het blok | Slide 6 laten voorspellen: waar gaat de pijl naartoe? | Slide 6: wat doe ik één keer, wat steeds opnieuw? | Hypothese |
+| Een vakje hoeft pas te bestaan als je het vult | NameError bij `while gok != geheim:` | Planvraag 2c voor het typen laten beantwoorden | Planvraag 2c: de vraag wordt al vóór de eerste gok gesteld | Hypothese |
+| De voorwaarde zegt wanneer de lus stopt | `while gok == geheim:`; antwoord D op slide 2 | De regel op slide 2 hardop laten lezen | Hardop lezen: "zolang … ga ik door" | Hypothese |
+| "Lager" betekent dat mijn gok te laag is | Antwoord A bij moment 2; takken omgedraaid | De afspraak vooraf zeggen (slide 7) | De afspraak op het werkblad: de melding zegt waar het geheim zit | Hypothese |
+| Als het één keer werkt, werkt het | Test alleen de goede gok, of speelt zonder spiekregel | De testtabel invullen voor het aftekenen | De testtabel: voor elke tak één test | Hypothese |
+| De teller hoort bij de goede gok | `pogingen + 1` staat in de `else` | Planvraag 3b voor het typen | Spoortabel met drie gokken | Hypothese |
+| `and` en `or` maken hier niets uit (fase 4) | Na een goede gok vraagt het spel door | Planvraag 4a voor het typen | Lees de voorwaarde hardop voor de situatie "geraden bij poging 3" | Hypothese |
+| Eerst alles typen, dan testen gaat sneller | Slaat fasen over, tientallen regels zonder één keer uitvoeren | Per fase aftekenen vereisen | Niet aftekenen zonder de tests van elke fase; terugblik vraag b | Hypothese |
+| Een eis is een stukje code | Schrijft "while gok != geheim" als eis | Het voorbeeld van slide 7 laten zien | Een eis begint met "Het programma …" en zegt wat de speler merkt | Hypothese |
 
 ## Materiaal
 
@@ -251,6 +277,7 @@ Slide 15 is de vooruitblik: het programma is één lang stuk code geworden. Volg
 - [Werkblad](werkblad.md), één per leerling: de opdracht in fasen met eisen, planvragen, testtabellen en ruimte om af te tekenen.
 - [Antwoorden](antwoorden.md): een werkende oplossing per fase met testspel, de aftekenvragen, veelgemaakte fouten en het beoordelingsmodel.
 - Een computer met Python per leerling (bijvoorbeeld Thonny), of per tweetal. Controleer vooraf dat leerlingen een bestand kunnen bewaren.
-- Het eindspel (oplossing van fase 3) klaar in de editor op het grote scherm, voor slide 3.
+- Het eindspel (oplossing van fase 3) klaar in de editor op het grote scherm, voor slide 3. Doel 1: de klas ontdekt aan het spel wat het programma moet kunnen.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, een pen om af te tekenen.
+- De spiekregel (`print("Spiek:", geheim)`) dient doel 3: je kunt alleen testen als je het geheime getal ziet.
 - Slide 6 hangt aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld. Het schema is het onderdeel `components/Spelverloop.vue`.

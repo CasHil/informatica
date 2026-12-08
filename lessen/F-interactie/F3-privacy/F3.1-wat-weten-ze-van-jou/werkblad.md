@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Alle personen op dit blad zijn verzonnen.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: Daan, laag voor laag
 
 Je krijgt drie lagen gegevens over Daan (16). Na elke laag schrijf je één zin op: wat weet je nu over hem? Geef ook een cijfer van 1 (niet privé) tot 5 (heel privé).

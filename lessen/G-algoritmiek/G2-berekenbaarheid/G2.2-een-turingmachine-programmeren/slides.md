@@ -32,6 +32,7 @@ Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is C: 1011 is elf, plus één is twaalf, en dat is 1100.
 Wie B kiest, zet er gewoon een 1 bij: dat is "plus één" als tekst. Wie A kiest, trekt één af. Wie D kiest, voegt een 0 toe: dat is keer twee.
 Vervolgvraag: "Welke cijfers veranderden en waarom?" Het rechtse 1-tje werd 0 en gaf een 1 door aan links: de overdracht. Die heb ik zo meteen nodig.
+Tweede vraag mondeling, uit B3 (een eerdere unit): "Wat onthoudt een eindige automaat tussen twee symbolen?" Goed: alleen zijn toestand. Naamstokje, minstens drie seconden wachten, een tweede leerling herhaalt het in eigen woorden. Dat heb ik straks nodig bij de naam toestand.
 -->
 
 ---
@@ -92,15 +93,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een plan omzetten in een regeltabel
-- Een machine uitvoeren met een spoortabel
-- Een machine testen en fouten vinden
+- Omzetten: een plan in een regeltabel
+- Uitvoeren: een spoortabel invullen
+- Testen: gewoon geval en randgeval kiezen
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). De doelen komen bewust na het spel: jullie hebben het idee van de fasen zelf gevonden.
 Waarom dit ertoe doet: elk programma in elke taal doet uiteindelijk zoiets. Wie een Turingmachine kan programmeren, begrijpt wat rekenen met alleen lezen, schrijven en stappen betekent. En vandaag leren jullie ook hoe je zo'n machine test: dat heb je nodig voor G2.3 en G2.4.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Doel 1 wordt gecontroleerd bij moment 4 en in het exit-ticket (vraag 1). Doel 2 bij moment 1, 2 en 4. Doel 3 bij moment 3 en in het exit-ticket (vraag 2).
 -->
 
@@ -206,6 +208,7 @@ const regels = ['q0 0 0 → q0', 'q0 1 1 → q0', 'q0 _ _ ← q1', 'q1 1 0 ← q
 VOORDOEN (0:20 tot 0:22). Zelfde machine, andere invoer. Klas wijst de regel aan, ik klik.
 Stap 4: "Leeg vakje rechts, ik draai om." Stap 5 tot 7: "Elke 1 wordt een 0 en de overdracht blijft staan."
 Stap 8: "Nu leest q1 een leeg vakje links van het getal. Regel zes: schrijf 1. Het getal is langer geworden: 1000."
+Zeg waarop de klas let: welke regel wordt nu voor het eerst gebruikt, en waar komt de 1? Een leerling verklaart waarom het getal langer wordt.
 Zeg hardop: "Dit was de rand. 1011 ging goed, 111 gebruikt een regel die 1011 nooit gebruikte. Dat is waarom je ook de rand test."
 Ook 8 stappen, net als 1011. Dat is toeval: 1111 kost er tien.
 -->
@@ -286,18 +289,27 @@ Pas doorgaan als ongeveer 80% het goed heeft. Anders: nog een keer met 111 (drie
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2, 3 en 4
-- Vwo: opdracht 3, 5 en 6
-- Klaar? Opdracht 7
+- Havo: opdracht 2, 3, 4
+- Vwo: opdracht 3, 5, 6
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 7. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="13" />
 
 <!--
 ZELFSTANDIG WERKEN (0:31 tot 0:44). Alleen starten als controle 4 goed ging.
 Opdracht 1 (de even-oneven-machine) hebben ze net samen gedaan. Wie nog twijfelt, begint bij opdracht 2.
-Begroting, 13 minuten met opstarten (1 minuut): havo opdracht 2 vijf minuten, 3a tot en met 3c vijf minuten, 4a alleen het plan twee minuten. Vwo: 3a tot en met 3c vijf minuten, 5a en 5b vier minuten, 6a drie minuten. Alles op papier.
+Tijdsindeling, 13 minuten met opstarten (1 minuut): havo opdracht 2 vijf minuten, 3a tot en met 3c vijf minuten, 4a alleen het plan twee minuten. Vwo: 3a tot en met 3c vijf minuten, 5a en 5b vier minuten, 6a drie minuten. Alles op papier.
+Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee, geen cijfer; wat niet af is, is huiswerk) en klaar (opdracht 7).
+Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "In welke fase zit je nu?".
 Wat niet af is, is huiswerk (zie lesplan). Opdracht 8 (Python met turing.py) is huiswerk en heeft een computer nodig.
-Gingen controle 3 en 4 slecht, dan doe ik opdracht 2 nog een keer klassikaal.
+Gingen controle 3 en 4 slecht, dan doe ik opdracht 2 nog een keer klassikaal. Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 2.
 Ik loop eerst langs wie bij controle 3 en 4 twijfelde.
 -->
 
@@ -314,7 +326,7 @@ EXIT-TICKET (0:44 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoord 1: fase 1, naar rechts lopen tot het lege vakje (regels q0 1 1 → q0 en q0 _ _ ← q1); fase 2, een stap terug en de laatste 1 wissen (q1 1 _ → stop). (doel 1)
 Antwoord 2: een invoer waar een 0 in staat, bijvoorbeeld 101: de machine leest een 0 in q0 en heeft daar geen regel voor. Dat is een ontbrekende regel: een symbool dat de tabel niet kent. Een test met zo'n symbool vindt dat. (doel 3)
 Doel 2 is bij controle 1, 2 en 4 gecontroleerd.
-Ik sorteer de briefjes na de les op vraag 1: wie hier geen fasen noemt, praat ik de volgende les even bij en laat ik hem de fasen van de plus-één-machine benoemen.
+Na de les noteer ik per vraag het percentage goed en fout. Ik sorteer de briefjes op vraag 1: wie hier geen fasen noemt, praat ik de volgende les even bij en laat ik hem de fasen van de plus-één-machine benoemen.
 -->
 
 ---

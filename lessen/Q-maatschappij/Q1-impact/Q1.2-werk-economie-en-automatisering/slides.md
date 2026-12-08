@@ -32,6 +32,7 @@ Uit Q1.1. Schrijf de letter op je wisbordje.
 VOORKENNIS (0:00 tot 0:03). Ophalen uit Q1.1. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken.
 Goed: B. Wie A kiest, noemt het bedoelde effect. Wie C kiest, denkt dat een effect bij de gebruikers hoort: onthoud de bewoners van de woonstraat. Wie D kiest, denkt dat een neveneffect altijd slecht is: ook wie geen app had, werd sneller.
 Brug: "Vandaag kijken we naar werk. Wie wint er en wie verliest er als een machine werk overneemt?"
+Tweede vraag, mondeling, uit F2.1: "Een programma kan een taak overnemen. Of de winkel dat ook doet, is dat een kan of een vinden?" Een vinden: mensen kiezen het. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie het niet weet, hoort het verschil tussen kan en vinden uit F2.1 nog één keer.
 -->
 
 ---
@@ -90,6 +91,7 @@ clicks: 2
 <!--
 ONTDEKKEN (0:07 tot 0:12). Bedien deze slide in het venster dat de klas ziet. Werkblad opdracht 1b en 1c.
 Klik 0: de week, 36 uur in zes taken. Vraag: "Welke balk gaat krimpen?"
+Ik zeg waarop de klas let: welke balk krimpt en wat er onderaan overblijft. Na klik 2 verklaart een leerling waarom de baan niet verdwijnt.
 Klik 1: de zelfscankassa neemt 10 van de 12 uur over. Er blijven 2 uur over: iemand houdt toezicht. Noors baan verdwijnt niet, de balk krimpt. Vraag: "Wat gebeurt er met de 10 uur?" (laat de klas gokken, nog niet beantwoorden)
 Klik 2: 10 van 36 uur is 28%. De andere 26 uur blijven bestaan.
 De getallen zijn verzonnen en het model is een speelgoedmodel: een echte winkel kiest zelf hoeveel uur toezicht nodig is. Zeg: "Dit laat zien wat er kan gebeuren, niet wat in elke winkel gebeurt" (kan en vinden uit F2.1).
@@ -114,15 +116,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Het deel van de uren uitrekenen
-- Drie uitkomsten voor vrije uren noemen
-- Uitleggen waarom percentages verschillen
+- Berekenen: het deel van de uren
+- Onderscheiden: drie uitkomsten voor vrije uren
+- Uitleggen: waarom percentages verschillen
 
 </Stagger>
 
 <!--
 DOELEN (0:13 tot 0:14). Ze komen na de ontdekking, zodat de klas niet vooraf weet wat ze gaan zien.
-Waarom dit ertoe doet: bijna elke week staat er een bericht over "banen die verdwijnen". Wie weet hoe zo'n getal is gemaakt, schrikt minder snel en vraagt beter door. Doel 1 wordt gecontroleerd bij controle 1 en 4, doel 2 bij controle 2, doel 3 bij controle 3 en in het exit-ticket.
+Per doel een werkwoord en hoe je het laat zien (berekenen, onderscheiden en uitleggen): dat zijn de criteria voor het exit-ticket. Waarom dit ertoe doet: bijna elke week staat er een bericht over "banen die verdwijnen". Wie weet hoe zo'n getal is gemaakt, schrikt minder snel en vraagt beter door. Doel 1 wordt gecontroleerd bij controle 1 en 4, doel 2 bij controle 2, doel 3 bij controle 3 en in het exit-ticket.
 -->
 
 ---
@@ -264,6 +266,7 @@ clicks: 4
 
 <!--
 VOORDOEN, hardop denken (0:23 tot 0:27). Acht verzonnen beroepen met het deel van de uren dat een programma kan overnemen. Bedien deze slide in het venster. De klas zegt het getal vóór elke klik.
+Ik zeg waarop de klas let: welke balken geel zijn en hoeveel het er worden. Na klik 4 verklaart een leerling waarom dezelfde gegevens vier percentages geven.
 Klik 0: "Ik zie acht balken. Ik tel nog niet. Eerst moet ik beslissen wanneer een beroep 'in gevaar' is."
 Klik 1: "Ik kies drempel 30%: in gevaar als minstens 30% van de uren kan. Ik tel de gele balken: kassamedewerker, magazijnmedewerker, administratief medewerker, bezorger. Vier van acht, dus 50%."
 Klik 2: "Nu drempel 50%. De bezorger valt af: drie van acht, 37,5%."
@@ -315,15 +318,23 @@ Minder dan 80% goed: 2a nog een keer klassikaal en het zelfstandig werken inkort
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: opdracht 3 en 4
-- Vwo: opdracht 4 en 5a, 5b
-- Klaar? Begin aan opdracht 6
+- Vwo: opdracht 4, 5a, 5b
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:33 tot 0:45). Alleen starten als controle 3 en 4 goed gingen. Zo niet: eerst opdracht 2c klassikaal.
+ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, doe dan eerst opdracht 2c klassikaal.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6). Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 4a.
 Havo: opdracht 3 (4 minuten), opdracht 4 (6 minuten). Vwo: opdracht 4 (5 minuten), opdracht 5a en 5b (5 minuten). Opstarten en pakken: 2 minuten, reken niet méér in. Opdracht 5c en 6 zijn huiswerk.
-Ik loop rond en begin bij wie bij controle 1 of 3 twijfelde. Bij vwo vraag ik: "Wie maakt de keuze voor de vrije uren, en wat zou je willen meten?"
+Ik loop rond en begin bij wie bij controle 1 of 3 twijfelde. Ik vraag naar de aanpak: "Hoe controleer je dat?" Bij vwo vraag ik: "Wie maakt de keuze voor de vrije uren, en wat zou je willen meten?"
 -->
 
 ---
@@ -337,7 +348,7 @@ Ik loop rond en begin bij wie bij controle 1 of 3 twijfelde. Bij vwo vraag ik: "
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Volledige vragen: 1 Een bakker (verzonnen) werkt 40 uur: brood bakken 20, verkopen 12, bestellen 8. Een bestel-app neemt 6 van de 8 uur bestellen over. Welk deel van de uren neemt de app over? (doel 1) 2 Noem de drie uitkomsten voor de vrije 6 uur, en bij één een winnaar en een verliezer. (doel 2) 3 Een bericht zegt: "Een kwart van alle banen verdwijnt." Welke vraag stel je eerst? (doel 3)
 Antwoorden: 1 6 van 40 is 15%. 2 minder uren, andere taken, groei; bijvoorbeeld bij minder uren: de bakker wint (lagere kosten), de medewerker verliest (minder inkomen). 3 Hoe is het geteld? Wat telt als verdwijnen, welk land, welke periode, hele banen of taken?
-Ik sorteer de briefjes na de les op vraag 3: staat er "wie zegt het?" in plaats van "hoe is het geteld?"
+Ik sorteer de briefjes na de les op vraag 3: staat er "wie zegt het?" in plaats van "hoe is het geteld?" Ik noteer per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 3, dan begin ik Q1.3 met één minuut voor de vraag "hoe is dit getal gemaakt?"
 -->
 
 ---

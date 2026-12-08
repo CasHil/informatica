@@ -2,13 +2,13 @@
 
 ## Opdracht 1
 
-a. O(n³). b. O(n²). c. O(2ⁿ): elke macht van n verliest uiteindelijk van 2ⁿ.
+**a.** (T1) O(n³). **b.** (T1) O(n²). **c.** (T1) O(2ⁿ): elke macht van n verliest uiteindelijk van 2ⁿ.
 
-**d.** 1024 keer sneller is tien keer verdubbelen van het budget (2¹⁰ = 1024), dus tien n erbij: **n = 50**. Controle: 2⁵⁰ stappen is ongeveer 1,13 · 10¹⁵; op een computer van 1024 · 10⁹ stappen per seconde is dat ongeveer 1100 seconden, ruim 18 minuten.
+**d.** (T2) 1024 keer sneller is tien keer verdubbelen van het budget (2¹⁰ = 1024), dus tien n erbij: **n = 50**. Controle: 2⁵⁰ stappen is ongeveer 1,13 · 10¹⁵; op een computer van 1024 · 10⁹ stappen per seconde is dat ongeveer 1100 seconden, ruim 18 minuten.
 
 ## Opdracht 2
 
-**a.**
+**a.** (T1)
 
 | n | n² stappen | tijd | 2ⁿ stappen | tijd |
 | --- | --- | --- | --- | --- |
@@ -16,21 +16,21 @@ a. O(n³). b. O(n²). c. O(2ⁿ): elke macht van n verliest uiteindelijk van 2�
 | 40 | 1600 | 1,6 microseconde | 1 099 511 627 776 | ongeveer 1100 seconden, dus 18 minuten |
 | 60 | 3600 | 3,6 microseconde | 1,15 · 10¹⁸ | 1,15 · 10⁹ seconden, dus ongeveer 37 jaar |
 
-**b.** Eén miljoen keer sneller: 1,15 · 10⁹ / 10⁶ = ongeveer 1150 seconden, dus ongeveer 19 minuten.
+**b.** (T1) Eén miljoen keer sneller: 1,15 · 10⁹ / 10⁶ = ongeveer 1150 seconden, dus ongeveer 19 minuten.
 
-**c.** 2⁸⁰ is 2²⁰ ≈ 10⁶ keer zoveel als 2⁶⁰. Het voordeel van de snelle computer is weer weg: 1,2 · 10²⁴ / (10⁹ · 10⁶) = 1,2 · 10⁹ seconden, dus ongeveer 38 jaar. Bij n gaan er twintig bij: dat maakt het voordeel van een miljoen keer snellere computer weer ongedaan.
+**c.** (T2) 2⁸⁰ is 2²⁰ ≈ 10⁶ keer zoveel als 2⁶⁰. Het voordeel van de snelle computer is weer weg: 1,2 · 10²⁴ / (10⁹ · 10⁶) = 1,2 · 10⁹ seconden, dus ongeveer 38 jaar. Bij n gaan er twintig bij: dat maakt het voordeel van een miljoen keer snellere computer weer ongedaan.
 
 ## Opdracht 3
 
-**a.** O(n); O(n²); O(n²); O(n³); O(2ⁿ); O(2ⁿ) (2ⁿ wint van n¹⁰, en de 5 is een vaste factor).
+**a.** (T1) O(n); O(n²); O(n²); O(n³); O(2ⁿ); O(2ⁿ) (2ⁿ wint van n¹⁰, en de 5 is een vaste factor).
 
-**b.** Een vaste factor verandert niet wat verdubbelen doet (twee keer zoveel n geeft nog steeds vier keer zoveel stappen). De O-notatie zegt hoe de groei is, niet hoe groot de stappen zijn.
+**b.** (T2) Een vaste factor verandert niet wat verdubbelen doet (twee keer zoveel n geeft nog steeds vier keer zoveel stappen). De O-notatie zegt hoe de groei is, niet hoe groot de stappen zijn.
 
-**c.** Het grootste getal is niet de grootste term bij grote n. Voor grote n wint 100n² van 5000. Het antwoord is O(n²). De constante 5000 telt alleen bij kleine n.
+**c.** (I) Het grootste getal is niet de grootste term bij grote n. Voor grote n wint 100n² van 5000. Het antwoord is O(n²). De constante 5000 telt alleen bij kleine n.
 
 ## Opdracht 4
 
-**a.**
+**a.** (T1)
 
 | n | 3n² + 5n + 20 | 4n² |
 | --- | --- | --- |
@@ -40,34 +40,34 @@ a. O(n³). b. O(n²). c. O(2ⁿ): elke macht van n verliest uiteindelijk van 2�
 
 Bij n = 7 is 202 groter dan 196, bij n = 8 en n = 9 niet. Daarna blijft het zo: het verschil 4n² − (3n² + 5n + 20) = n² − 5n − 20 is bij n = 8 gelijk aan 4 en wordt bij elke grotere n groter.
 
-**b.** n = 4: 3 · 16 + 20 + 20 = 88, en 5n² = 80: 88 > 80. n = 5: 75 + 25 + 20 = 120, en 5n² = 125: 120 ≤ 125. Dus vanaf n = 5 geldt het (n₀ = 5, c = 5).
+**b.** (T2) n = 4: 3 · 16 + 20 + 20 = 88, en 5n² = 80: 88 > 80. n = 5: 75 + 25 + 20 = 120, en 5n² = 125: 120 ≤ 125. Dus vanaf n = 5 geldt het (n₀ = 5, c = 5).
 
-**c.** n² is O(n³): neem c = 1, n₀ = 1: n² ≤ n³ voor n ≥ 1. n² is niet O(n): n² / n = n wordt willekeurig groot, dus geen vaste c werkt. Binair zoeken is ook O(n), want log n ≤ n; het is een bovengrens, maar niet de strakste. We schrijven O(log n) omdat het de kleinste passende klasse is en dus iets zegt over de echte groei.
+**c.** (I) n² is O(n³): neem c = 1, n₀ = 1: n² ≤ n³ voor n ≥ 1. n² is niet O(n): n² / n = n wordt willekeurig groot, dus geen vaste c werkt. Binair zoeken is ook O(n), want log n ≤ n; het is een bovengrens, maar niet de strakste. We schrijven O(log n) omdat het de kleinste passende klasse is en dus iets zegt over de echte groei.
 
 ## Opdracht 5
 
-**a.** n = 50: 2⁵⁰ ≈ 1,13 · 10¹⁵; 50¹⁰ ≈ 9,8 · 10¹⁶, dus n¹⁰ is groter. n = 58: 2⁵⁸ ≈ 2,88 · 10¹⁷; 58¹⁰ ≈ 4,31 · 10¹⁷, dus n¹⁰ is nog groter. n = 59: 2⁵⁹ ≈ 5,76 · 10¹⁷; 59¹⁰ ≈ 5,11 · 10¹⁷, dus 2ⁿ is groter. Vanaf n = 59 (en daarna blijft dat zo).
+**a.** (T1) n = 50: 2⁵⁰ ≈ 1,13 · 10¹⁵; 50¹⁰ ≈ 9,8 · 10¹⁶, dus n¹⁰ is groter. n = 58: 2⁵⁸ ≈ 2,88 · 10¹⁷; 58¹⁰ ≈ 4,31 · 10¹⁷, dus n¹⁰ is nog groter. n = 59: 2⁵⁹ ≈ 5,76 · 10¹⁷; 59¹⁰ ≈ 5,11 · 10¹⁷, dus 2ⁿ is groter. Vanaf n = 59 (en daarna blijft dat zo).
 
-**b.** Een exponentiële groei haalt elke macht van n in, ook een hoge, alleen bij een grotere n. Uiteindelijk wint exponentieel altijd.
+**b.** (I) Een exponentiële groei haalt elke macht van n in, ook een hoge, alleen bij een grotere n. Uiteindelijk wint exponentieel altijd.
 
 ## Opdracht 6
 
-**a.** 2¹⁰ = 1024; 2²⁰ = 1 048 576; 2³⁰ = 1 073 741 824; 2⁴⁰ ≈ 1,1 · 10¹². Bij elk cadeau erbij kun je elke bestaande combinatie met of zonder dat cadeau maken, dus twee keer zoveel.
+**a.** (T1) 2¹⁰ = 1024; 2²⁰ = 1 048 576; 2³⁰ = 1 073 741 824; 2⁴⁰ ≈ 1,1 · 10¹². Bij elk cadeau erbij kun je elke bestaande combinatie met of zonder dat cadeau maken, dus twee keer zoveel.
 
-**b.** n = 40: ongeveer 1100 seconden, dus 18 minuten. n = 50: ongeveer 1,1 · 10⁶ seconden, dus ongeveer 13 dagen.
+**b.** (T1) n = 40: ongeveer 1100 seconden, dus 18 minuten. n = 50: ongeveer 1,1 · 10⁶ seconden, dus ongeveer 13 dagen.
 
-**c.** Bij 100 cadeaus zijn het 2¹⁰⁰ combinaties: bijna 3000 keer de leeftijd van het heelal. Je zoekt een slimmer algoritme dat niet alle combinaties bekijkt (bijvoorbeeld door na te gaan welke combinaties je kunt overslaan). Voor dit soort problemen (rugzakprobleem) is een snel algoritme niet altijd bekend; dat komt terug in keuzethema G (les G1.6, P en NP), als de klas dat thema kiest.
+**c.** (I) Bij 100 cadeaus zijn het 2¹⁰⁰ combinaties: bijna 3000 keer de leeftijd van het heelal. Je zoekt een slimmer algoritme dat niet alle combinaties bekijkt (bijvoorbeeld door na te gaan welke combinaties je kunt overslaan). Voor dit soort problemen (rugzakprobleem) is een snel algoritme niet altijd bekend; dat komt terug in keuzethema G (les G1.6, P en NP), als de klas dat thema kiest.
 
 ## Opdracht 7
 
-**a.** n = 20 is vier keer één erbij na n = 16: 2⁴ = 16 keer zoveel, dus ongeveer 16 · 0,09 = 1,4 seconden. Op een andere computer is 0,09 een ander getal; de factor 16 blijft.
+**a.** (T2) n = 20 is vier keer één erbij na n = 16: 2⁴ = 16 keer zoveel, dus ongeveer 16 · 0,09 = 1,4 seconden. Op een andere computer is 0,09 een ander getal; de factor 16 blijft.
 
-**b.** De tijden verdubbelen ongeveer bij elke n erbij, maar steeds iets meer dan dat: n = 20 kost eerder 20 dan 16 keer zoveel als n = 16 (bij het nalopen gemeten op een drukke computer: 0,065 s bij n = 16 en 1,5 s bij n = 20, een factor 23; de getallen verschillen per computer en per keer). Er zijn twee oorzaken. De computer doet ook andere dingen, dus elke meting schommelt. En het programma bekijkt bij elke combinatie alle n cadeaus: het doet n · 2ⁿ stappen, niet 2ⁿ. In O-notatie is dat O(n · 2ⁿ); de 2ⁿ bepaalt het beeld.
+**b.** (I) De tijden verdubbelen ongeveer bij elke n erbij, maar steeds iets meer dan dat: n = 20 kost eerder 20 dan 16 keer zoveel als n = 16 (bij het nalopen gemeten op een drukke computer: 0,065 s bij n = 16 en 1,5 s bij n = 20, een factor 23; de getallen verschillen per computer en per keer). Er zijn twee oorzaken. De computer doet ook andere dingen, dus elke meting schommelt. En het programma bekijkt bij elke combinatie alle n cadeaus: het doet n · 2ⁿ stappen, niet 2ⁿ. In O-notatie is dat O(n · 2ⁿ); de 2ⁿ bepaalt het beeld.
 
-**c.** Met 1,4 seconden bij n = 20 en steeds een verdubbeling: n = 30 is 2¹⁰ = 1024 keer zoveel, ongeveer 1400 seconden; n = 31 ongeveer 2900 seconden; n = 32 ongeveer 5800 seconden, en dat is meer dan een uur. Je komt dus tot n = 31. Reken je de extra factor n mee, dan is het n = 30. Hoe dan ook: een uur wachten in plaats van een seconde levert maar ongeveer elf cadeaus extra op.
+**c.** (T2) Met 1,4 seconden bij n = 20 en steeds een verdubbeling: n = 30 is 2¹⁰ = 1024 keer zoveel, ongeveer 1400 seconden; n = 31 ongeveer 2900 seconden; n = 32 ongeveer 5800 seconden, en dat is meer dan een uur. Je komt dus tot n = 31. Reken je de extra factor n mee, dan is het n = 30. Hoe dan ook: een uur wachten in plaats van een seconde levert maar ongeveer elf cadeaus extra op.
 
 ## Exit-ticket
 
-1. Bij 2ⁿ ongeveer 10 erbij (1000 keer sneller is bijna 10 verdubbelingen). Bij n² wordt de grootste n ongeveer 32 keer zo groot.
-2. Op volgorde: n, n², n³, 2ⁿ. 7n³ + 100n is O(n³).
-3. "O(n²)" zegt: vanaf een zekere n zijn het hoogstens een vaste factor keer n² stappen. Niet altijd sneller dan O(n): bij kleine n kan een O(n²)-algoritme minder stappen doen, bijvoorbeeld n² tegenover 100n bij n < 100.
+1. (T1, doel 1) Bij 2ⁿ ongeveer 10 erbij (1000 keer sneller is bijna 10 verdubbelingen). Bij n² wordt de grootste n ongeveer 32 keer zo groot. Veelgemaakte fouten: "1000 erbij" of "1000 keer zo groot" bij 2ⁿ (lineair denken).
+2. (T1, doel 2) Op volgorde: n, n², n³, 2ⁿ. 7n³ + 100n is O(n³). Veelgemaakte fouten: 2ⁿ vóór n³ zetten (kijken naar kleine n), O(7n³) (de factor niet weglaten) en O(n⁴) (de machten optellen).
+3. (I, doel 3) "O(n²)" zegt: vanaf een zekere n zijn het hoogstens een vaste factor keer n² stappen. Niet altijd sneller dan O(n): bij kleine n kan een O(n²)-algoritme minder stappen doen, bijvoorbeeld n² tegenover 100n bij n < 100. Veelgemaakte fouten: "O(n) is altijd sneller" of "O(n²) is altijd trager", en "het is precies n²" (O als gelijkheid).

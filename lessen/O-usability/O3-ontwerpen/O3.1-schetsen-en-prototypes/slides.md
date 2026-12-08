@@ -14,7 +14,7 @@ Schetsen en prototypes
 
 <!--
 Les O3.1. Vorige les: O2.3 Van resultaten naar verbeterpunten. Volgende les: O3.2 Practicum: ontwerpen, testen, verbeteren.
-Klaarleggen: per leerling twee vellen papier (half A4 of A5) en een stift, werkblad O3.1, wisbordjes, briefjes voor het exit-ticket. Voor mijn demo: drie kaartjes (A6) met de schermen van slide 8, zelf getekend, plus een vierde met het scherm "Verlengen kan niet". Geen computers voor de leerlingen.
+Klaarleggen: per leerling twee vellen papier (half A4 of A5) en een stift, werkblad O3.1, wisbordjes, briefjes voor het exit-ticket. Voor mijn demo: drie kaartjes (A6) met de schermen van slide 9, zelf getekend, plus een vierde met het scherm "Verlengen kan niet". Geen computers voor de leerlingen.
 Leenbox is de verzonnen app van O2.3.
 -->
 
@@ -33,7 +33,23 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit O2.3.
 Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is C. Wie A of B kiest, kent de drie delen niet meer: pak het werkblad van O2.3 erbij. Wie D kiest, haalt het door elkaar met de bouwcyclus (D1.9): dat is een andere driehoek.
 Vervolgvraag: "Wat was het verbeterpunt voor de klok bij Verlengen in Leenbox?" (de klok kreeg het woord Verleng erbij; controle: 5 van 5 slagen binnen 20 seconden).
+Tweede vraag mondeling, uit O1.3 (een eerdere unit): "Je maakt een knop twee keer zo breed. Raak je hem sneller of langzamer, en welke wet hoort daarbij?" (sneller, de wet van Fitts). Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 Brug: "Een verbeterpunt zegt wat er moet veranderen. Vandaag: hoe laat je zien hoe het eruitziet, voor je het bouwt?"
+-->
+
+---
+
+# Drie lessen naar één eindopdracht
+
+- Vandaag: schetsen en prototypes
+- Volgende les: ontwerpen, testen, verbeteren
+- Daarna: je keuzes onderbouwen met modellen
+- Elke les levert bewijs voor de volgende
+
+<!--
+OVERZICHT (binnen 0:00 tot 0:03, een halve minuut). Ik zeg wat de unit oplevert en hoe de lessen samenhangen.
+Vandaag leer je een ontwerp op papier uitproberen. In de volgende les ontwerpt, test en verbetert elk tweetal een eigen ontwerp. In de laatste les leg je uit waarom jouw keuzes werken, en daar gebruik je wat je in de les ervoor hebt gemaakt.
+Dan de overgang: "Eerst vandaag: hoe laat je zien hoe het eruitziet, voor je het bouwt?"
 -->
 
 ---
@@ -75,7 +91,7 @@ Zijn tik maakt iets gebeuren. Teken dat scherm. Je buur tikt opnieuw.
 <!--
 ONTDEKKEN, ronde 3 (0:09 tot 0:12). Tweede vel papier. Elke ontwerper tekent het scherm dat verschijnt na de tik van de buur. Dan komt de buur terug, tikt opnieuw, en de ontwerper legt het tweede vel op het eerste: de buur ziet nu een volgend scherm.
 Weer zwijgen en opschrijven (werkblad opdracht 1c). Ik loop rond en zie hoe vaak een buur tikt op iets waarvoor geen scherm is.
-Voorspellen: "Hoeveel problemen vond je buur de eerste keer? En nu?" Schrijf twee getallen op het werkblad.
+Voorspellen: "Hoeveel problemen vond je buur de eerste keer? En nu?" Schrijf twee getallen op het werkblad. De klas let erop of de buur nu meer of minder problemen vindt; op de volgende slide verklaart een leerling het verschil.
 -->
 
 ---
@@ -100,16 +116,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een papieren prototype maken bij een taak
-- Het goedkoopste prototype kiezen voor je vraag
-- De toestanden van een scherm vinden
+- Maken: schermen met tik en pijl tekenen
+- Kiezen: het goedkoopste prototype, met reden
+- Aanwijzen: de toestand die mist
 
 </Stagger>
 
 <!--
-DOELEN (0:13 tot 0:14). Eén klik per doel.
+DOELEN (0:13 tot 0:14). Eén klik per doel. Per doel staan het werkwoord en het criterium (hoe je het laat zien) op de slide.
 Waarom dit ertoe doet: bouwen is duur en een fout in een ontwerp ontdek je met een prototype in een kwartier in plaats van in een week. Eindterm O3 vraagt elementen van een interface te ontwerpen.
-Doel 1 wordt gecontroleerd op slide 9 en 15, doel 2 op slide 11, doel 3 op slide 13. Alle drie komen terug in het exit-ticket.
+Doel 1 wordt gecontroleerd op slide 10 en 16, doel 2 op slide 12, doel 3 op slide 14. Alle drie komen terug in het exit-ticket.
 -->
 
 ---
@@ -127,7 +143,8 @@ Klik 0: "Dit is scherm 1, mijn schets. Wat de gebruiker moet tikken, zie ik: de 
 Klik 1: "Ik tik op Verleng. Er moet iets gebeuren: een tweede scherm, waar je de nieuwe datum ziet en bevestigt. Ik teken de pijl en het scherm. Zonder dit scherm weet mijn tester niet wat Verleng doet."
 Klik 2: "Bevestig leidt naar scherm 3: Gelukt. Nu heb ik een pad voor één taak."
 Klik 3: "Elke knop heeft een pijl. Ook Annuleer. Als ik een knop teken en niet weet waar hij heen gaat, ontbreekt er een scherm."
-Wat niet: nog geen toestanden (slide 12) en geen soorten (slide 10).
+De klas let op de pijl bij elke knop: waar gaat een tik heen? Na klik 3 verklaart een leerling, door mij gekozen met een naamstokje, waarom het tweede scherm nodig is.
+Wat niet: nog geen toestanden (slide 13) en geen soorten (slide 11).
 -->
 
 ---
@@ -141,7 +158,7 @@ clicks: 1
 <!--
 CONTROLE 1 (0:17 tot 0:18). Doel 1. Wisbordjes, tegelijk omhoog. Daarna klikken.
 Goed is B. Wie A kiest, denkt dat een prototype een nettere schets is: hij kan lelijk en toch werken. Wie C kiest, wil al bouwen: echte gegevens komen pas op de hoogste trede. Wie D kiest, denkt dat een prototype een app is; papier is een prima prototype.
-Als het tegenvalt: slide 8 klik 1 nog een keer en vraag: "Wat weet je tester nu, wat hij eerst niet wist?"
+Als het tegenvalt: slide 9 klik 1 nog een keer en vraag: "Wat weet je tester nu, wat hij eerst niet wist?"
 -->
 
 ---
@@ -159,6 +176,7 @@ Klik 1: "Een schets. Eén minuut. Je ziet of iemand begrijpt wat het is."
 Klik 2: "Papier met schermen. Een kwartier. Je ziet of iemand weet wat hij moet tikken."
 Klik 3: "Klikbaar op een scherm, in HTML of Python. Een uur. Nu kun je meten: hoe lang duurt de taak? Op papier schuif ik de schermen zelf, en ik ben trager dan een computer. Seconden meten op papier klopt niet; tikken tellen wel."
 Klik 4: "Echt gebouwd. Dagen. Pas dan weet je hoe het met echte gegevens en een trage verbinding gaat. Maar een fout ontdek je hier duurder."
+De klas let op de vraag die bij elke trede hoort en op de kosten. Na klik 4 verklaart een leerling waarom je niet altijd de hoogste trede kiest.
 Hardop: "Ik kies de laagste trede die mijn vraag kan beantwoorden. Ik ga niet hoger dan nodig, want elke trede kost tijd en maakt het moeilijker om iets weg te gooien."
 -->
 
@@ -173,7 +191,7 @@ clicks: 1
 <!--
 CONTROLE 2 (0:21 tot 0:22). Doel 2. Wisbordjes, tegelijk omhoog.
 Goed is D: klikbaar, want de computer reageert zelf. Op papier schuif jij de schermen en meet je je eigen traagheid. Wie B kiest, zegt "papier is het goedkoopst": dat klopt voor vragen over plek en betekenis, niet voor tijd. Wie C kiest, bouwt te vroeg. Wie A kiest, heeft geen pad van schermen.
-Als het tegenvalt: slide 10 nog een keer, trede 3 en de vraag die erbij staat.
+Als het tegenvalt: slide 11 nog een keer, trede 3 en de vraag die erbij staat.
 Vervolgvraag, mondeling: "En als je wilt weten of testers de knop Verleng vinden?" Papier.
 -->
 
@@ -192,6 +210,7 @@ Klik 1: "Bezig: de app denkt na. Zonder dit scherm tikt de gebruiker twee keer. 
 Klik 2: "Gelukt: het scherm dat zegt wat er is veranderd."
 Klik 3: "Mislukt: iemand anders heeft de oplader gereserveerd. Dit scherm vergeten de meeste ontwerpers. Je buur liep er in ronde 3 tegenaan toen hij verlengde en er was geen scherm."
 Zeg: de mislukte toestand is de plek waar de tien vuistregels uit F1.2 gebruikt worden: regel 9, help bij fouten, in gewone taal.
+De klas let op wat er op elk scherm verandert. Na klik 3 verklaart een leerling waarom Mislukt een eigen scherm nodig heeft.
 Wat niet: geen tien vuistregels herhalen.
 -->
 
@@ -206,7 +225,7 @@ clicks: 1
 <!--
 CONTROLE 3 (0:25 tot 0:26). Doel 3. Wisbordjes, tegelijk omhoog.
 Goed is A. Wie B kiest, tekent meer van hetzelfde. Wie C kiest, mist niets: het beginscherm is er al. Wie D bedenkt iets dat niet bij de taak hoort.
-Als het tegenvalt: slide 12 klik 3 nog een keer en vraag: "Wat gebeurt er als iemand anders net sneller was?"
+Als het tegenvalt: slide 13 klik 3 nog een keer en vraag: "Wat gebeurt er als iemand anders net sneller was?"
 -->
 
 ---
@@ -224,12 +243,13 @@ clicks: 3
 </Stagger>
 
 <!--
-VOORDOEN (0:26 tot 0:29). Ik speel computer met een leerling als tester en de drie kaartjes van slide 8. Dit is papieren prototype testen. (In het vak: de ontwerper speelt de computer.) Drie klikken voor de drie regels.
+VOORDOEN (0:26 tot 0:29). Ik speel computer met een leerling als tester en de drie kaartjes van slide 9. Dit is papieren prototype testen. (In het vak: de ontwerper speelt de computer.) Drie klikken voor de drie regels.
 Hardop denken, terwijl ik het doe:
 - "De tester zegt: ik tik op Verleng. Ik zeg niets en leg scherm 2 neer."
 - "Nu tikt hij naast de knop op de regel zelf. Daar is geen scherm voor. Ik zeg niets, er gebeurt niets. Ik schrijf op: verwachtte dat de hele regel een knop is."
 - "Hij zegt: en wat doet Bevestig? Ik antwoord niet. Ik schrijf op: onduidelijk wat Bevestig doet. Dat is een waarneming voor mijn verbeterlijst."
-- "Daarna tikt hij op Bevestig en ik leg scherm 3 neer. Nu pak ik het vierde kaartje: wat als de oplader net weg is? Dat is de test van slide 12."
+- "Daarna tikt hij op Bevestig en ik leg scherm 3 neer. Nu pak ik het vierde kaartje: wat als de oplader net weg is? Dat is de test van slide 13."
+De klas let op wat ik zeg (niets) en wat ik opschrijf. Een leerling verklaart waarom ik de tester niet help.
 Wat niet: geen uitleg geven als de tester vastloopt. Dat is de les van O2.1 (zwijgen, hardop denken).
 -->
 
@@ -244,7 +264,7 @@ clicks: 1
 <!--
 CONTROLE 4 (0:29 tot 0:30). Doel 1 (het prototype gebruiken). Wisbordjes, tegelijk omhoog.
 Goed is C: een tik zonder scherm is een waarneming. Wie A kiest, legt uit en verpest de test. Wie B helpt: dan merk je nooit dat de knop niet te vinden is. Wie D tekent halverwege een scherm: hij verandert het prototype tijdens de test, dus de tester ziet iets wat de volgende tester niet ziet.
-Als het tegenvalt: de drie regels van slide 14 samen herhalen en één voor één met een voorbeeld.
+Als het tegenvalt: de drie regels van slide 15 samen herhalen en één voor één met een voorbeeld.
 Daarna begeleide inoefening. Mijn doel: nog niet zelf aan de slag voor minstens 80% C had.
 -->
 
@@ -269,22 +289,21 @@ Als minder dan 80% het goed heeft: scherm 4 samen tekenen, dan pas zelfstandig.
 
 # Aan het werk, op jouw route
 
-Alleen starten na controle 5.
-
-| Route | Opdrachten | Tijd |
-| --- | --- | --- |
-| Havo | 3a, 3b, 3c | 10 min |
-| Vwo | 3a, 3b, 3c, 4 | 10 min |
+- Havo: 3a, 3b, 3c. Vwo: ook 4
+- Alleen; eerste twee minuten geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Opdracht 6. Ik kijk mee
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen als controle 5 goed ging. Anders eerst scherm 4 samen en de tijd inkorten tot 7 minuten.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 5 goed ging. Anders eerst scherm 4 samen en de tijd inkorten tot 7 minuten.
+Ik zeg de zes punten: wat (de route), hoe (alleen, 3c met je buur, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 6).
 Opdracht 3: een papieren prototype voor "Zeg een reservering af" met minstens vier schermen, dus ook de bevestiging en ongedaan maken (dat was probleem E in O2.3).
 Havo: 3a schermen tekenen (5 minuten), 3c testen met de buur (3 minuten), 2 minuten overgang.
 Vwo: 3a (4 minuten), 3c (3 minuten), 4: schrijf bij twee ontwerpkeuzes het model van de modellenkaart (O1) dat erbij past, met wat je verwacht (3 minuten).
 Huiswerk: havo opdracht 4 en 5 (ongeveer 14 minuten), vwo opdracht 5 en 6 (ongeveer 14 minuten).
-Ik loop eerst langs de leerlingen die bij controle 3 of 4 twijfelden.
+Ik loop eerst langs de leerlingen die bij controle 3 of 4 twijfelden. Wie bij controle 5 onder de balk zat, werkt eerst met mij aan scherm 4. Daarna vraag ik bij 3a "Wat is je volgende stap?" en bij 3c en 4 "Hoe controleer je dat?".
 -->
 
 ---
@@ -299,6 +318,6 @@ Ik loop eerst langs de leerlingen die bij controle 3 of 4 twijfelden.
 <!--
 AFSLUITING (0:46 tot 0:50). Briefje met naam, inleveren bij de deur.
 Vraag 1 toetst doel 1 (een prototype laat zien wat er na een tik gebeurt, je kunt ermee tikken). Vraag 2 toetst doel 2 (papier of zelfs een schets: dit is een vraag over plek en betekenis; klikbaar of gebouwd is niet nodig). Vraag 3 toetst doel 3 (de toestand mislukt: het betalen lukt niet, of het product is op).
-Na de les sorteer ik de briefjes op vraag 3. Noemen meer dan een kwart geen mislukte toestand, dan begin ik O3.2 met slide 12.
+Na de les noteer ik per vraag het percentage goed en fout. Noemen meer dan een kwart geen mislukte toestand bij vraag 3, dan loop ik aan het begin van O3.2 de vier toestanden nog eens langs met het voorbeeld Tosti bestellen.
 Vooruitblik, in de laatste minuut zeg ik: "Volgende les werken jullie in tweetallen aan een eigen ontwerp: schetsen, prototype, test door een ander tweetal, verbeteren. Het product gaat in de eindopdracht."
 -->

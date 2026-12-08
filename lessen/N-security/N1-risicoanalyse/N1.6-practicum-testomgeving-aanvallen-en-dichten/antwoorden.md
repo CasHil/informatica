@@ -4,7 +4,7 @@ Alle code en alle uitvoer zijn met Python 3.13 gedraaid. De tests lopen eerst, d
 
 ## Opdracht 1: de kluis (M1)
 
-Het hele bestand na M1 (versie 1):
+**b.** (T1) en **c.** (T1): het hele bestand na M1 (versie 1):
 
 ```python
 gebruikers = {"sam": "4821", "noor": "1590", "daan": "7305"}
@@ -36,15 +36,15 @@ Veelgemaakte fouten:
 
 ## Opdracht 2: de drie aanvallersvragen
 
-1. De melding verraadt of de naam bestaat: "Onbekende gebruiker" betekent dat er geen account is, "Verkeerde pin" betekent dat het account wel bestaat.
-2. Zo vaak als je wilt: er is geen teller.
-3. De pins zelf, in de code (de dictionary `gebruikers`).
+1. (T1) De melding verraadt of de naam bestaat: "Onbekende gebruiker" betekent dat er geen account is, "Verkeerde pin" betekent dat het account wel bestaat.
+2. (R) Zo vaak als je wilt: er is geen teller.
+3. (R) De pins zelf, in de code (de dictionary `gebruikers`).
 
 ## Opdracht 3: de metingen (M2)
 
-**a.** `raad_pin("noor")` geeft `('gevonden na', 1591)`. Noors pin is `"1590"`, de 1591e pin vanaf `"0000"`. Wie 1590 voorspelt, vergeet dat tellen bij 1 begint.
+**a.** (T2) `raad_pin("noor")` geeft `('gevonden na', 1591)`. Noors pin is `"1590"`, de 1591e pin vanaf `"0000"`. Wie 1590 voorspelt, vergeet dat tellen bij 1 begint.
 
-**b.**
+**b.** (T1)
 
 | naam | uitvoer | waarom |
 | --- | --- | --- |
@@ -53,7 +53,7 @@ Veelgemaakte fouten:
 | daan | True | idem |
 | joep | False | idem |
 
-**c.** Gat 1: de melding verraadt welke namen bestaan (`bestaat` geeft True voor sam en daan, False voor eva en joep). Gat 2: er is geen grens aan het aantal pogingen (Noors pin gevonden na 1591 pogingen, in een fractie van een seconde).
+**c.** (R) Gat 1: de melding verraadt welke namen bestaan (`bestaat` geeft True voor sam en daan, False voor eva en joep). Gat 2: er is geen grens aan het aantal pogingen (Noors pin gevonden na 1591 pogingen, in een fractie van een seconde).
 
 Voor de leerling zonder `bestaat`-meting: de melding "Onbekende gebruiker" is al genoeg om gat 1 aan te tonen, maar de meting laat zien hoeveel namen je zo kunt controleren.
 
@@ -90,11 +90,11 @@ print("tests goed")
 
 Uitvoer: `tests goed`.
 
-**a.** Na alleen de gelijke melding falen twee tests: die van de foute pin en die van de onbekende naam, want ze verwachten nog de oude meldingen. De eis is veranderd; de tests beschreven het gat. Een leerling die de code terugdraait in plaats van de tests aan te passen, begrijpt de vraag niet: laat hem de eis hardop zeggen.
+**a.** (T1) Na alleen de gelijke melding falen twee tests: die van de foute pin en die van de onbekende naam, want ze verwachten nog de oude meldingen. De eis is veranderd; de tests beschreven het gat. Een leerling die de code terugdraait in plaats van de tests aan te passen, begrijpt de vraag niet: laat hem de eis hardop zeggen.
 
-**b.** Zie hierboven. Op de derde foute poging geeft de functie nog `"Naam of pin klopt niet"`; pas de vierde poging geeft `"Geblokkeerd"`. Dat zijn drie echte pogingen. De probe ziet de blokkade bij de vierde poging (getal 3) en meldt daarom `('geblokkeerd na', 3)`.
+**b.** (T2) Zie hierboven. Op de derde foute poging geeft de functie nog `"Naam of pin klopt niet"`; pas de vierde poging geeft `"Geblokkeerd"`. Dat zijn drie echte pogingen. De probe ziet de blokkade bij de vierde poging (getal 3) en meldt daarom `('geblokkeerd na', 3)`.
 
-**c.**
+**c.** (T1)
 
 | | voor de fix | na de fix |
 | --- | --- | --- |
@@ -106,23 +106,23 @@ Na de fix geeft `bestaat` voor alle namen True: de melding verraadt niets meer. 
 
 Een leerling die `pogingen` pas aanmaakt voor namen in `gebruikers`, laat gat 1 half open: `bestaat("sam")` geeft na vier pogingen `"Geblokkeerd"`, `bestaat("eva")` blijft `"Naam of pin klopt niet"`. De namen komen dan toch terug. Dat is de hertest van opdracht 4c in actie. Let op: `bestaat` zelf geeft hier nog steeds True voor beide namen, want hij vergelijkt alleen met de oude melding. Laat hem `inloggen("sam", "0000")` en `inloggen("eva", "0000")` vier keer aanroepen en de antwoorden naast elkaar zetten: bij sam staat er de vierde keer "Geblokkeerd", bij eva niet.
 
-**d.** Een aanvaller die Sams naam kent, kan drie keer iets fout invullen en Sam is buitengesloten. Dat raakt de beschikbaarheid. Je dicht een gat voor vertrouwelijkheid en maakt er een voor beschikbaarheid. Goed is ook: Sam typt zelf drie keer fout en komt niet meer binnen.
+**d.** (I) Een aanvaller die Sams naam kent, kan drie keer iets fout invullen en Sam is buitengesloten. Dat raakt de beschikbaarheid. Je dicht een gat voor vertrouwelijkheid en maakt er een voor beschikbaarheid. Goed is ook: Sam typt zelf drie keer fout en komt niet meer binnen.
 
 ## Opdracht 5: de melding (M4)
 
-Voorbeeld voor gat 2, zo ongeveer verwacht ik het (ik lees op drie dingen):
+**a.** (T2) Voorbeeld voor gat 2, zo ongeveer verwacht ik het (ik lees op drie dingen):
 
 > **Wat ik vond.** De kluis liet onbeperkt pogingen toe. Met een probe van tienduizend pins vond ik Noors pin na 1591 pogingen, in minder dan een seconde.
 > **Wat een aanvaller kon.** Elk account met een pin van vier cijfers kon in een fractie van een seconde worden geopend.
 > **Wat ik deed.** Ik heb een teller per naam gemaakt die na drie fouten blokkeert. Mijn probe stopt nu na drie pogingen (`geblokkeerd na 3`) en alle tests slagen. Nadeel: een aanvaller kan een gebruiker buitensluiten.
 
-Voorbeeld voor gat 1: "De melding bij een onbekende naam was anders dan bij een foute pin. Met `bestaat` kon ik zien dat sam en daan bestaan en eva en joep niet. Een aanvaller kan zo een lijst met namen opbouwen. Ik heb één melding voor beide gemaakt; `bestaat` geeft nu voor alle namen True en de tests zijn aangepast."
+**b.** (T2) Voorbeeld voor gat 1: "De melding bij een onbekende naam was anders dan bij een foute pin. Met `bestaat` kon ik zien dat sam en daan bestaan en eva en joep niet. Een aanvaller kan zo een lijst met namen opbouwen. Ik heb één melding voor beide gemaakt; `bestaat` geeft nu voor alle namen True en de tests zijn aangepast."
 
 Waar ik op let: staat er een meting in (een aantal, geen "veel")? Staat er wat een aanvaller kon? Staat er hoe de leerling weet dat het dicht is (de probe die nu stopt)? Het nadeel noemen hoort bij een eerlijke melding.
 
 ## Opdracht 6: het derde gat (verdieping)
 
-**a.** Het hele bestand (versie 3):
+**a.** (T2) Het hele bestand (versie 3):
 
 ```python
 import hashlib
@@ -173,13 +173,13 @@ De tests slagen. Met de probes eronder geeft `raad_pin("noor")` weer `('geblokke
 
 Let op: de pins staan nog in de aanroepen van `registreren` onderaan. In een echt programma typt de gebruiker zijn pin bij het aanmaken en komt hij nooit in de code. Voor deze oefening is dat goed genoeg; het hoort bij de bespreking.
 
-**b.** Ongeveer **0,01 seconde** voor tienduizend hashes (0,005 tot 0,05 seconde is goed; het hangt van de computer af).
+**b.** (T1) Ongeveer **0,01 seconde** voor tienduizend hashes (0,005 tot 0,05 seconde is goed; het hangt van de computer af).
 
-**c.** Er zijn maar tienduizend pins van vier cijfers, en tienduizend hashes maken kost ongeveer 0,01 seconde. Wie de hashes en het zout in handen heeft, kan dus alle pins in een blink nalopen: een hash redt een korte pin niet. De teller helpt hier niet, want die staat in je programma en niet bij iemand die de hashes heeft gekopieerd. Een betere maatregel: een langer wachtwoord (lengte weegt zwaarder, E2.3) en een trage hash. Een extra stap bij het inloggen (tweede stap) helpt ook. Ik verwacht een van deze.
+**c.** (I) Er zijn maar tienduizend pins van vier cijfers, en tienduizend hashes maken kost ongeveer 0,01 seconde. Wie de hashes en het zout in handen heeft, kan dus alle pins in een blink nalopen: een hash redt een korte pin niet. De teller helpt hier niet, want die staat in je programma en niet bij iemand die de hashes heeft gekopieerd. Een betere maatregel: een langer wachtwoord (lengte weegt zwaarder, E2.3) en een trage hash. Een extra stap bij het inloggen (tweede stap) helpt ook. Ik verwacht een van deze.
 
 ## Opdracht 7: is hij nu veilig? (huiswerk)
 
-Een goed antwoord noemt twee risico's, de eigenschap erbij, kans en gevolg (1 tot 3), de keuze (verkleinen, vermijden, overdragen of accepteren) en een maatregel met een prijs. Bijvoorbeeld (kans en gevolg zijn een schatting, een stap verschil is goed als er een reden bij staat):
+(I) Een goed antwoord noemt twee risico's, de eigenschap erbij, kans en gevolg (1 tot 3), de keuze (verkleinen, vermijden, overdragen of accepteren) en een maatregel met een prijs. Bijvoorbeeld (kans en gevolg zijn een schatting, een stap verschil is goed als er een reden bij staat):
 
 1. Buitensluiten: een aanvaller blokkeert Sam door drie keer fout in te vullen (beschikbaarheid). Maatregel: de blokkade vervalt na tien minuten; prijs: een aanvaller krijgt na tien minuten weer drie pogingen.
 2. De pins zijn kort: tienduizend mogelijkheden (vertrouwelijkheid). Maatregel: een langer wachtwoord; prijs: de gebruiker moet het onthouden.
@@ -189,9 +189,9 @@ Elk antwoord dat een risico, een eigenschap, kans en gevolg met reden en een maa
 
 ## Exit-ticket
 
-1. Niet proberen, wel melden bij de eigenaar (de ICT-beheerder, een docent). Zonder toestemming binnendringen is computervredebreuk, ook als je het goed bedoelt. Alleen "niet doen" zonder reden is half goed.
-2. Bijvoorbeeld: onbeperkt pogingen, gemeten met de probe (Noor na 1591 pogingen); of de melding verraadt welke namen bestaan, gemeten met `bestaat` (sam en daan ja, eva en joep nee).
-3. Een aanvaller kan Sam buitensluiten door drie keer iets fout in te vullen; of Sam sluit zichzelf buiten na een typefout.
+1. (T1) Niet proberen, wel melden bij de eigenaar (de ICT-beheerder, een docent). Zonder toestemming binnendringen is computervredebreuk, ook als je het goed bedoelt. Alleen "niet doen" zonder reden is half goed. (Doel 1.) Veelgemaakte fouten: "even proberen en daarna melden" (een goede bedoeling zet de wet niet opzij) en "een programma schrijven dat pins probeert".
+2. (T1) Bijvoorbeeld: onbeperkt pogingen, gemeten met de probe (Noor na 1591 pogingen); of de melding verraadt welke namen bestaan, gemeten met `bestaat` (sam en daan ja, eva en joep nee). (Doel 2.) Veelgemaakte fouten: een gat noemen zonder meting ("het is onveilig") en "de pin staat in de code" zonder te zeggen hoe je dat mat.
+3. (R) Een aanvaller kan Sam buitensluiten door drie keer iets fout in te vullen; of Sam sluit zichzelf buiten na een typefout. (Doel 3.) Veelgemaakte fouten: "het programma wordt trager" of "niets, nu is hij veilig".
 
 ## Beoordelingsmodel
 

@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Alle berichten, namen en wachtwoorden in dit werkblad zijn verzonnen. Gebruik in je eigen briefjes nooit een echt wachtwoord.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 **Alfabetstrook.** Een letter schuift zoveel plekken als het getal van de sleutelletter. A is 0, B is 1, enzovoort. Na Z begin je weer bij A.
 
 | A | B | C | D | E | F | G | H | I | J | K | L | M | N | O | P | Q | R | S | T | U | V | W | X | Y | Z |
@@ -157,11 +159,11 @@ def versleutel(tekst, sleutelwoord):
     return uit
 ```
 
-**a.** Voorspel wat `print(versleutel("GEEN", "BED"))` geeft. Typ de code over en controleer.
+**a.** (traceren) Voorspel wat `print(versleutel("GEEN", "BED"))` geeft. Typ de code over en controleer.
 
-**b.** Roep `tel_letters` aan met het briefje van opdracht 1 (zonder de regelovergang, als één tekst). Print daarna alleen de letters die voorkomen, in alfabetische volgorde, met `for letter in ALFABET:` en `if letter in telling:`. Welke letter komt het vaakst voor?
+**b.** (schrijven) Roep `tel_letters` aan met het briefje van opdracht 1 (zonder de regelovergang, als één tekst). Print daarna alleen de letters die voorkomen, in alfabetische volgorde, met `for letter in ALFABET:` en `if letter in telling:`. Welke letter komt het vaakst voor?
 
-**c.** Schrijf een functie `ontsleutel(tekst, sleutelwoord)`. Test hem met `ontsleutel("HIHO", "BED")`.
+**c.** (schrijven) Schrijf een functie `ontsleutel(tekst, sleutelwoord)`. Test hem met `ontsleutel("HIHO", "BED")`.
 
 **d.** Versleutel `EENEENEEN` met je functie en het sleutelwoord `BED`. Klopt het met opdracht 5c?
 

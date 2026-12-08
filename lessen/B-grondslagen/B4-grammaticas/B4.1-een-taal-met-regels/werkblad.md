@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Afspraak: een hoofdletterwoord is een nonterminal (moet nog worden vervangen). Al het andere is een terminal (blijft staan). Je vervangt steeds het meest linkse hoofdletterwoord. Een streepje `|` betekent "of".
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: samen woorden maken
 
 De regels van de **Stallingtaal** (de plekken in een fietsenstalling). Het startsymbool is PLEK.

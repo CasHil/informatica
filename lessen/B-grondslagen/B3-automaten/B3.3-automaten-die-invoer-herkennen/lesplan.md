@@ -16,13 +16,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. voor een gegeven automaat en een woord bepalen of de automaat het woord accepteert of afwijst, door te kijken of de automaat na het laatste symbool in een eindtoestand staat;
-2. in gewone woorden zeggen welke woorden een gegeven automaat accepteert;
-3. bij een gegeven regel in een tekening de eindtoestanden kiezen (vwo: zelf een kleine automaat tekenen).
+1. voor een gegeven automaat en een woord **bepalen** of de automaat het woord accepteert of afwijst (toepassen). Je laat het zien door de toestand na het laatste symbool te noemen en te zeggen of dat een eindtoestand is;
+2. in gewone woorden **beschrijven** welke woorden een gegeven automaat accepteert (begrijpen). Je laat het zien door de regel in één zin op te schrijven;
+3. bij een gegeven regel in een tekening de eindtoestanden **kiezen** (toepassen; vwo: zelf een kleine automaat tekenen). Je laat het zien door de ringen te zetten en met twee testwoorden te controleren.
 
 Waarom dit ertoe doet: een wachtwoordcontrole, een e-mailcheck en een zoekopdracht zeggen allemaal ja of nee over wat je intypt. Zo'n controle is vaak een automaat, en met een tekening zie je precies welke invoer erdoor komt.
 
-De doelen komen op slide 6, na de ontdekking: de leerlingen hebben de geheime regel dan zelf gevonden.
+De doelen komen op slide 6, na de ontdekking: de leerlingen hebben de geheime regel dan zelf gevonden. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -42,7 +42,9 @@ De doelen komen op slide 6, na de ontdekking: de leerlingen hebben de geheime re
 | 0:34 | Zelfstandig werken | 14 | Loopt rond | Werkblad, eigen route |
 | 0:45 | Afsluiting | 15, 16 | Exit-ticket, vooruitblik | Vult briefje in |
 
-Tijdsom: 3 (voorkennis) + 8 (ontdekken en voorspellen: 6 + 2) + 2 (naam geven) + 1 (doelen) + 3 + 2 (voordoen) + 2 (controle 1) + 3 (uitleg stap 2) + 2 (controle 2) + 6 (begeleid) + 2 (controle 3) + 11 (zelfstandig) + 5 (exit) = 50 minuten.
+Samen: 3 (voorkennis) + 8 (ontdekken en voorspellen: 6 + 2) + 2 (naam geven) + 1 (doelen) + 3 + 2 (voordoen) + 2 (controle 1) + 3 (uitleg stap 2) + 2 (controle 2) + 6 (begeleid) + 2 (controle 3) + 11 (zelfstandig) + 5 (exit) = 50 minuten.
+
+Het langste stuk uitleg achter elkaar is het voordoen op slide 7 en 8: 5 minuten, waarin de klas vanaf klik 2 de toestand voor mij zegt.
 
 Loopt de les uit: sla slide 8 over (een afgewezen woord laat controle 1 al zien) en kort het zelfstandig werken in tot 8 minuten; opdracht 2 en 4 worden dan huiswerk. Het exit-ticket vervalt nooit.
 
@@ -52,6 +54,7 @@ Loopt de les uit: sla slide 8 over (een afgewezen woord laat controle 1 al zien)
 
 - Goed antwoord: D (6).
 - Wie A (5) kiest, telt de pijlen in een tekening in plaats van de overgangen. Wie C (9) vermenigvuldigt toestanden met toestanden.
+- Tweede vraag, mondeling, uit D1.4: "Wat is `7 % 2`?" Eén: de rest. Ik kies de leerling met een naamstokje, wacht minstens drie seconden en laat een tweede leerling het antwoord in eigen woorden herhalen. Wie het niet weet, krijgt het woord rest terug; de les rekent verder niet met `%`, maar "even of oneven" is straks het geheugen van de automaat.
 - Vraag erbij: "Wat gebeurt er als een overgang ontbreekt?" De automaat zit vast. Dat heb ik straks nodig: een automaat die woorden beoordeelt, moet bij elk woord kunnen doorlopen.
 
 ## Uitleg in kleine stappen
@@ -72,6 +75,10 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 3. Slide 4: iedereen voorspelt baabab zonder plaatje. Antwoord: nee (drie a's). Wie ja zegt, telt de lengte (zes, even): ab is ook even lang en geeft toch nee.
 4. Slide 5: nu pas het plaatje, met de toestanden even en oneven. De klas zegt welke toestand bij ja hoort. Klik: de ring. Ik noem de naam eindtoestand, en "de ring" als alledaags woord voor de dubbele cirkel.
 
+**Verbinding:** op slide 5 zeg ik dat even en oneven het geheugen is uit B3.1 (de toestand onthoudt niet hoeveel, alleen of het even is) en dat het plaatje is getekend zoals in B3.2. Op slide 10 laat ik hetzelfde plaatje met een andere ring zien: dezelfde tekening, andere woorden.
+
+**Demo's.** Slide 3: de klas voorspelt bij elk woord ja of nee, ik zeg dat ze letten op wat de ja-woorden gemeen hebben (waarnemen), en een leerling verklaart de regel. Slide 5: een leerling zegt waarom even bij ja hoort. Slide 8: de klas zegt de toestand voor ik klik, ik zeg dat ze letten op wanneer het woord eindigt, en een leerling verklaart waarom het woord toch wordt afgewezen. Slide 10: de klas voorspelt of baab nu wordt geaccepteerd, let op de verplaatste ring, en een leerling verklaart het verschil.
+
 ## Voordoen (hardop denken)
 
 **Slide 7 en 8, 5 minuten.** Dezelfde drie zinnen als in de vorige les, plus één: "Waar staat mijn vinger?" "Wat is het volgende symbool?" "Welke pijl heeft dat label?" En aan het eind: "Het woord is op. In welke toestand sta ik? Is dat een eindtoestand?"
@@ -87,7 +94,7 @@ Slide 8 (baaba): bij klik 1 tot en met 5 zegt de klas de toestand voordat ik kli
 
 ## Begeleide inoefening en controle van begrip
 
-Drie controlemomenten, plus de voorspelling op slide 4. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Drie controlemomenten, plus de voorspelling op slide 4. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort, en pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -113,16 +120,27 @@ Wat de foute antwoorden betekenen:
 
 **Slide 14, 11 minuten.** Pas beginnen als moment 2 en 3 goed gingen. Anders opdracht 1c klassikaal doen. Geen computer nodig; de figuren staan op het werkblad.
 
-| Opdracht | Inhoud | Minuten | Havo | Vwo |
-| --- | --- | --- | --- | --- |
-| 1 | Ring plaatsen (begeleid) | zie boven | in de les | in de les |
-| 2 | Woorden accepteren of afwijzen (even aantal a's) | 3 | in de les | huiswerk |
-| 3 | Beschrijven wat de automaat accepteert (bevat bb) | 4 | in de les | in de les |
-| 4 | Ringen kiezen bij vier regels (nul, een, meer) | 3 | in de les | huiswerk |
-| 5 | Een automaat ontwerpen: woorden die met a beginnen | 6 | extra | in de les |
-| 6 | Zelf een regel en automaat bedenken | 10 | extra, huiswerk | extra, huiswerk |
+De instructie telt mee in de elf minuten en staat ook op de slide:
+
+- Wat: havo opdracht 2, 3 en 4; vwo opdracht 3 en 5. Vond je opdracht 1 lastig, maak die dan eerst af.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: elf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 6.
+
+| Opdracht | Soort | Inhoud | Minuten | Havo | Vwo |
+| --- | --- | --- | --- | --- | --- |
+| 1 | demo | Ring plaatsen (begeleid) | zie boven | in de les | in de les |
+| 2 | vastzetting | Woorden accepteren of afwijzen (even aantal a's) | 3 | in de les | huiswerk |
+| 3 | verdieping | Beschrijven wat de automaat accepteert (bevat bb) | 4 | in de les | in de les |
+| 4 | vastzetting | Ringen kiezen bij vier regels (nul, een, meer) | 3 | in de les | huiswerk |
+| 5 | synthese | Een automaat ontwerpen: woorden die met a beginnen | 6 | extra | in de les |
+| 6 | synthese | Zelf een regel en automaat bedenken | 10 | extra, huiswerk | extra, huiswerk |
 
 Havo in de les: 2, 3 en 4 (3 + 4 + 3 = 10 minuten, plus een minuut om te beginnen). Vwo in de les: 3 en 5 (4 + 6 = 10 minuten, plus een minuut).
+
+Wie bij moment 2 of 3 onder de balk zat, werkt de eerste minuten met mij aan opdracht 1, de makkelijkste opdracht, en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 1 en 2 vraag ik "Wat is je volgende stap?", bij 3 en 4 "Hoe controleer je dat?".
 
 **Huiswerk:** havo ongeveer 10 minuten (opdracht 5 of 6), vwo ongeveer 8 minuten (opdracht 2 en 4).
 
@@ -130,33 +148,39 @@ Havo in de les: 2, 3 en 4 (3 + 4 + 3 = 10 minuten, plus een minuut om te beginne
 
 **Slide 15, 5 minuten.** Drie vragen op een briefje met je naam; inleveren bij de deur. De automaat staat op de slide:
 
-1. Accepteert hij abbaab? (doel 1; goed: ja)
-2. Welke woorden accepteert hij? (doel 2; goed: woorden met twee b's direct achter elkaar)
-3. Een lamp (uit, zacht, fel) moet ja zeggen als hij brandt. Welke toestanden krijgen een ring? (doel 3; goed: zacht en fel)
+1. Accepteert hij abbaab? (doel 1; goed: ja; fout: nee, door tussendoor of de lengte te tellen)
+2. Welke woorden accepteert hij? (doel 2; goed: woorden met twee b's direct achter elkaar; fout: woorden die op bb eindigen)
+3. Een lamp (uit, zacht, fel) moet ja zeggen als hij brandt. Welke toestanden krijgen een ring? (doel 3; goed: zacht en fel; fout: alleen fel, of ook uit)
 
-Na de les sorteer ik de briefjes op vraag 3 en begin B3.4 met een voorbeeld. Slide 16 is de vooruitblik: dit als programma.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: goed … %, "eindigt op bb" … %, anders … %. Vraag 3: zacht en fel … %, anders … %. Is minder dan 80% goed bij vraag 3, dan begin ik de volgende les met een nieuw voorbeeld op het bord: een regel, en de klas zet de ringen. Is minder dan 80% goed bij vraag 1, dan volg ik samen nog een woord met de vinger. Slide 16 is de vooruitblik: dit als programma.
 
 ## Differentiatie havo/vwo
 
-- **Havo:** woorden volgen, accepteren of afwijzen, beschrijven in woorden en een of twee ringen kiezen in een gegeven tekening (opdracht 1 tot en met 4).
-- **Vwo:** zelf een automaat ontwerpen uit een regel, met een "foutstoestand" waar je nooit meer uit komt (opdracht 5). Dat is de aanloop naar de vraag in B3.5: welke regels kan een automaat niet aan?
-- **Sneller klaar (beide):** opdracht 6.
+- **Havo:** woorden volgen, accepteren of afwijzen, beschrijven in woorden en een of twee ringen kiezen in een gegeven tekening (opdracht 1: demo, 2 en 4: vastzetting, 3: verdieping).
+- **Vwo:** zelf een automaat ontwerpen uit een regel, met een "foutstoestand" waar je nooit meer uit komt (opdracht 5, synthese). Dat is de aanloop naar de vraag in B3.5: welke regels kan een automaat niet aan?
+- **Sneller klaar (beide):** opdracht 6 (synthese).
 - **Meer steun nodig:** opdracht 1 met alle woorden stap voor stap en de tabel naast de tekening.
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een woord wordt geaccepteerd als je tussendoor in een eindtoestand komt | Antwoord B bij moment 1 | Slide 8: tussendoor in even, toch afgewezen |
-| De begintoestand is nooit een eindtoestand | Zegt dat het lege woord altijd wordt afgewezen | Slide 10: ring om even accepteert het lege woord |
-| De laatste letter bepaalt alles | Antwoord B bij moment 2 | Vraag: waarom accepteert hij ab wel of niet? |
-| De ring is een stap of een pijl | Tekent de ring als een extra pijl | Slide 5: de ring is een eigenschap van een toestand |
-| Er is precies één eindtoestand | Tekent altijd één dubbele cirkel | Opdracht 4c: twee ringen (een en meer) |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Eindtoestand | eindtoestand | Een toestand met een dubbele cirkel (de ring) | `even` in het geheime spel | Een toestand waar je alleen langs komt |
+| Accepteren | accepteren | Het woord is op en je staat in een eindtoestand: ja | baab bij de ring om `even` | baaba bij de ring om `even` |
+| Het lege woord | het lege woord | Geen enkel symbool, dus je blijft in de begintoestand | Wordt geaccepteerd als de begintoestand een ring heeft | Het woord a |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een woord wordt geaccepteerd als je tussendoor in een eindtoestand komt | Antwoord B bij moment 1 | Bij elk woord de zin "Het woord is op. In welke toestand sta ik?" zeggen | Slide 8: tussendoor in even, toch afgewezen | Hypothese |
+| De begintoestand is nooit een eindtoestand | Zegt dat het lege woord altijd wordt afgewezen | Op slide 10 het lege woord expliciet laten volgen | Slide 10: ring om even accepteert het lege woord | Hypothese |
+| De laatste letter bepaalt alles | Antwoord B bij moment 2 | Bij het geheime spel woorden met dezelfde laatste letter en een ander antwoord naast elkaar zetten | Vraag: waarom accepteert hij ab wel of niet? | Hypothese |
+| De ring is een stap of een pijl | Tekent de ring als een extra pijl | Slide 5: eerst zonder ring, dan de ring om een toestand | Slide 5: de ring is een eigenschap van een toestand | Hypothese |
+| Er is precies één eindtoestand | Tekent altijd één dubbele cirkel | Bij elke regel vragen: welke toestanden horen bij ja? | Opdracht 4c: twee ringen (een en meer) | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- B3.3` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md) met figuren uit `figuren/` (SVG), één per leerling, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Slide 3 is een door de docent bediende demo: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. Het onderdeel `Automaat` is identiek aan het onderdeel in B3.1 en B3.2.
+- De geheime automaat op slide 3 dient doel 2 (de regel zelf vinden), het onderdeel `Automaat` dient doel 1 en 3. Slide 3 is een door de docent bediende demo: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. Het onderdeel `Automaat` is identiek aan het onderdeel in B3.1 en B3.2.
 - Aanname: B3.1 en B3.2 zijn gegeven, met de woorden toestand, overgang, begintoestand en lus. Van B3.4 ga ik alleen uit van de titel; ik beloof alleen dat het daar gaat om een programma dat dit ja of nee laat zeggen.

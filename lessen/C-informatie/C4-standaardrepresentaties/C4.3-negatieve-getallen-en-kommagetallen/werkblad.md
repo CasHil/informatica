@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Deel 1: negatieve getallen in een byte
 
 In dit werkblad hebben alle bytes acht bits. De plekken zijn **-128**, 64, 32, 16, 8, 4, 2, 1. Staat er vooraan een 1, dan telt -128 mee.
@@ -63,7 +65,7 @@ De kaarten hebben een half, een kwart, een achtste, een zestiende, enzovoort. El
 
 ## Opdracht 5: veilig vergelijken (havo en vwo)
 
-**a.** Voorspel zonder Python of het `True` of `False` is:
+**a.** (traceren) Voorspel zonder Python of het `True` of `False` is:
 
 ```python
 print(0.5 + 0.25 == 0.75)
@@ -74,9 +76,9 @@ print(abs(0.1 + 0.2 - 0.3) < 0.000001)   # alleen vwo
 
 `abs(x)` geeft x zonder min-teken, dus het verschil tussen twee getallen. De vierde regel kijkt of dat verschil heel klein is: een marge.
 
-**b.** Schrijf een regel Python die veilig controleert of `0.1 * 3` gelijk is aan `0.3`. (Vwo: schrijf ook een versie met een marge.)
+**b.** (schrijven) Schrijf een regel Python die veilig controleert of `0.1 * 3` gelijk is aan `0.3`. (Vwo: schrijf ook een versie met een marge.)
 
-**c.** Een webshop rekent met bedragen in euro's als kommagetal: 0.10 plus 0.20. Waarom kan dat misgaan? Wat is een beter idee? Geef een voorbeeld met centen.
+**c.** (uitleggen) Een webshop rekent met bedragen in euro's als kommagetal: 0.10 plus 0.20. Waarom kan dat misgaan? Wat is een beter idee? Geef een voorbeeld met centen.
 
 ## Opdracht 6: waarom werkt dit? (vwo)
 
@@ -90,11 +92,11 @@ print(abs(0.1 + 0.2 - 0.3) < 0.000001)   # alleen vwo
 
 ## Opdracht 7: Python laat het zien (huiswerk, computer nodig)
 
-**a.** Draai: `print(format(0.1, ".20f"))`, `print(format(0.5, ".20f"))` en `print(format(0.3, ".20f"))`. Welk getal is precies en welke niet? Hoe past dat bij opdracht 4a?
+**a.** (uitleggen) Draai: `print(format(0.1, ".20f"))`, `print(format(0.5, ".20f"))` en `print(format(0.3, ".20f"))`. Welk getal is precies en welke niet? Hoe past dat bij opdracht 4a?
 
-**b.** Voorspel en draai: `print(0.1 * 3)`, `print(1.1 + 2.2)` en `print(0.5 * 3)`.
+**b.** (traceren) Voorspel en draai: `print(0.1 * 3)`, `print(1.1 + 2.2)` en `print(0.5 * 3)`.
 
-**c.** Schrijf een functie `bijna_gelijk(a, b)` die `True` teruggeeft als het verschil van a en b kleiner is dan 0.000001. Test met `0.1 + 0.2` en `0.3`.
+**c.** (schrijven) Schrijf een functie `bijna_gelijk(a, b)` die `True` teruggeeft als het verschil van a en b kleiner is dan 0.000001. Test met `0.1 + 0.2` en `0.3`.
 
 ## Opdracht 8: extra, een teller die omklapt
 

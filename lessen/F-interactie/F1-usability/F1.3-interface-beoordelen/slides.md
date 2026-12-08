@@ -30,7 +30,8 @@ Schrijf het nummer of de letter op je wisbordje. De vuistregelkaart mag erbij.
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit F1.2. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is C (regel 3): wie per ongeluk iets doet, moet eruit kunnen. Wie A kiest, denkt aan "wat gebeurt er": maar hier gaat het om terug kunnen. Wie B kiest, kijkt naar het scherm, niet naar de actie. Wie D kiest, verwart terug kunnen met snel zijn.
-Vervolgvraag: "Welke regel past bij 'Fout 17'?" (regel 9). Brug: "Vorige les zochten we de regel bij een probleem dat al gegeven was. Vandaag zoeken jullie zelf de problemen in een hele app."
+Vervolgvraag: "Welke regel past bij 'Fout 17'?" (regel 9).
+Tweede vraag mondeling, uit D2.6: "Welke drie dingen staan in een opmerking waar de maker iets mee kan?" (waar, wat ik merkte, een voorstel). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Een tweede leerling herhaalt het antwoord in eigen woorden. Brug: "Vorige les zochten we de regel bij een probleem dat al gegeven was. Vandaag zoeken jullie zelf de problemen in een hele app."
 -->
 
 ---
@@ -68,8 +69,8 @@ clicks: 8
 <Pauzehap modus="onthul" />
 
 <!--
-ONTDEKKEN (0:09 tot 0:12). Per klik één probleem, met de regel erbij. Voor de eerste klik: "Hoeveel zijn het er volgens jullie?" Dan klikken; na elk probleem: "Wie van jullie had deze?" Handen omhoog, ik tel mee op het bord.
-Zeg bij de laatste klik: "Acht. Wie vond ze allemaal?" Niemand. "Wie van jullie samen?" Dan: "Eén beoordelaar mist veel. Een groep vindt meer." Dat is het eerste idee van vandaag.
+ONTDEKKEN (0:09 tot 0:12). Per klik één probleem, met de regel erbij. Voor de eerste klik voorspelt de klas: "Hoeveel zijn het er volgens jullie?" Waarop de klas let: welke problemen ze zelf misten. Dan klikken; na elk probleem: "Wie van jullie had deze?" Handen omhoog, ik tel mee op het bord.
+Zeg bij de laatste klik: "Acht. Wie vond ze allemaal?" Niemand. "Wie van jullie samen?" Dan: "Eén beoordelaar mist veel. Een groep vindt meer." Dat is het eerste idee van vandaag. Een leerling verklaart waarom niemand alle acht vond.
 De acht, met de regel: 1 Voeg toe geeft geen teken (regel 1). 2 Namen als M-3 (regel 2). 3 De reclamebalk (regel 8). 4 Hulp is een pdf (regel 10). 5 Mand legen zonder vraag (regel 3). 6 Fout E-12 en het veld leeg (regel 9). 7 Geen overzicht bij Betalen (regel 6). 8 Betaal schrijft meteen af, ook twee keer (regel 5).
 Regel 4 en regel 7 zijn niet overtreden: de Terug-knop staat overal links boven en "Zelfde als gisteren" is de snelle weg voor experts. Zeg dat: een beoordeling zegt ook wat goed gaat.
 -->
@@ -96,14 +97,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Problemen noteren in drie delen met regel
-- De ernst van een probleem bepalen
-- Een verbetering schetsen die het oplost
+- Noteren: problemen in drie delen met regel
+- Bepalen: de ernst van een probleem
+- Schetsen: een verbetering die het oplost
 
 </Stagger>
 
 <!--
 DOELEN (0:13 tot 0:14). De doelen komen bewust na het zoeken: jullie hebben zelf gezien dat een beoordelaar niet alles vindt en dat je niet weet welk probleem eerst moet.
+Per doel een werkwoord en hoe je het laat zien: elk probleem in drie delen met een regelnummer opschrijven, bij elk probleem een cijfer met een reden opschrijven, en een schets met labels en de drie delen maken. Dat zijn de criteria voor het exit-ticket en de rubric.
 Waarom dit ertoe doet: een ontwerper heeft weinig tijd en geld. Een goede beoordeling zegt welk probleem er is, hoe erg het is en hoe het beter kan. Dat is het begin van een beter ontwerp. Je maakt aan het eind van de les een eigen beoordeling die ik nakijk met een rubric; die staat op het werkblad.
 -->
 
@@ -115,6 +117,7 @@ Zo vind je meer. Dit heet een <Marker>heuristische evaluatie</Marker>.
 
 <!--
 UITLEG stap 1 (0:14 tot 0:15). Eén nieuw idee: de werkwijze. Elke beoordelaar loopt de interface alleen door met de tien vuistregels, schrijft elk probleem op in drie delen (wat deed ik, wat verwachtte ik, wat gebeurde er) en noemt de regel. Pas daarna leg je de lijsten samen.
+Verbinding: de klacht in drie delen uit F1.1 en de tien regels uit F1.2 komen hier samen in één beoordeling.
 Zeg: "Een heuristiek is wat jullie vorige les vuistregel noemden. Een evaluatie is een beoordeling. Dus: een beoordeling met vuistregels. Jullie deden net precies dat, zonder de naam."
 Waarom alleen eerst: anders zeggen anderen wat jij vindt en vind je minder. Nielsen en Landauer rekenden uit dat een enkele beoordelaar maar een deel van de problemen vindt en dat enkele beoordelaars samen het meeste vinden. nakijken: de getallen staan niet op de slides; zie Materiaal.
 Bewust niet: formele rapporten, het aantal beoordelaars uitrekenen.
@@ -221,7 +224,7 @@ clicks: 3
 
 <!--
 UITLEG stap 4 en voordoen (0:25 tot 0:28). Eén nieuw idee: een verbetering heeft drie delen, en zij lost het probleem op zelf, niet een ander probleem.
-Voor de eerste klik: "Dit is het ergste probleem van Pauzehap: Betaal schrijft meteen af, ook twee keer. Wat zou jij veranderen? Zeg het aan je buurman." Dan:
+Voor de eerste klik: "Dit is het ergste probleem van Pauzehap: Betaal schrijft meteen af, ook twee keer. Wat zou jij veranderen? Zeg het aan je buurman." Waarop de klas let: lost de verandering het probleem zelf op? Een leerling verklaart waarom een grotere knop het probleem niet oplost. Dan:
 Klik 1: "Mijn eerste gedachte: ik laat zien wat je betaalt. Overzicht, totaal en het bedrag op de knop. Dat lost ook probleem 7 op."
 Klik 2: "Mijn tweede gedachte: na de eerste tik moet de knop uit. Dat is het eigenlijke probleem: dubbel betalen. Nu staat er Betaald en de knop doet niets meer."
 Klik 3: "Mijn schets heeft drie delen: het probleem, wat ik verander, en wat de gebruiker ziet. Dat schrijf ik bij elke schets."
@@ -246,16 +249,17 @@ Minder dan 80% goed: nog één voorbeeld voor het alleen werken: "Fout E-12": wa
 
 # Nu jij: beoordeel Pauzehap
 
-- Havo: 3 problemen en 1 schets
-- Vwo: 4 problemen en 1 schets
-- Klaar? Controleer met de rubric
-- Niet af? Huiswerk, inleveren volgende les
+- Havo 3 problemen, vwo 4, plus schets
+- Alleen; eerste twee minuten geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Rubric. Niet af? Huiswerk.
 
 <Timer :minuten="15" />
 
 <!--
-ZELFSTANDIG WERKEN (0:29 tot 0:44). Alleen starten als controle 1 en 5 en minstens twee van de controles 2 tot 4 goed gingen. Zo niet: eerst het eerste probleem van opdracht 2 samen met de klas doen en de tijd inkorten tot 12 minuten.
-Geen computer nodig. Ik loop rond en kijk eerst bij de leerlingen die twijfelden. Havo: opdracht 2 (7 minuten), opdracht 3 (6 minuten), zelfcheck (1 minuut), overgang (1). Vwo: opdracht 2 met motivering bij de ernst (8 minuten), opdracht 3 (6), zelfcheck (1).
+ZELFSTANDIG WERKEN (0:29 tot 0:44). Begin pas als controle 1 en 5 en minstens twee van de controles 2 tot 4 goed gingen. Zo niet, doe dan eerst het eerste probleem van opdracht 2 samen met de klas en kort de tijd in tot 12 minuten.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik beoordeel het werkblad met de rubric; wat niet af is, is huiswerk) en klaar (rubric, of twee dingen die Pauzehap goed doet).
+Geen computer nodig. Ik loop rond en kijk eerst bij de leerlingen die twijfelden. Wie onder de balk zat, werkt eerst met mij aan het eerste probleem van opdracht 2. Ik vraag "Welke van de drie vragen bepaalt jouw cijfer?". Havo: opdracht 2 (7 minuten), opdracht 3 (6 minuten), zelfcheck (1 minuut), overgang (1). Vwo: opdracht 2 met motivering bij de ernst (8 minuten), opdracht 3 (6), zelfcheck (1).
 Wat niet af is, is huiswerk: havo maakt opdracht 2 af tot 5 problemen (ongeveer 8 minuten), vwo doet opdracht 5 (ongeveer 8 minuten). Het werkblad wordt ingeleverd en beoordeeld met de rubric.
 -->
 
@@ -270,7 +274,7 @@ Wat niet af is, is huiswerk: havo maakt opdracht 2 af tot 5 problemen (ongeveer 
 <!--
 EXIT-TICKET (0:44 tot 0:48). Op een briefje, naam erop, inleveren bij de deur.
 Vraag 1 meet doel 1: "Ik tikte twee keer op Betaal, ik verwachtte één keer betalen, ik betaalde twee keer. Regel 5." Vraag 2 meet doel 2: 1, want het komt vaak voor maar hindert niet, en je kunt alles doen. Vraag 3 meet doel 3: een verbetering die het probleem zelf oplost: korte hulp op het scherm waar je bent, doorzoekbaar, bij de taak.
-Ik sorteer de briefjes op vraag 2 en vraag 3. Een kwart of meer dat bij vraag 2 een hoog cijfer geeft omdat "iedereen het ziet", mis ik de drie vragen: bespreek die opnieuw bij het nakijken.
+Na de les noteer ik per antwoord het percentage. Geeft een kwart of meer bij vraag 2 een hoog cijfer omdat "iedereen het ziet", dan mis ik de drie vragen: ik bespreek die opnieuw als ik de werkbladen teruggeef.
 -->
 
 ---

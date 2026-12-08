@@ -31,6 +31,20 @@ Jouw programma gebruikt `int(input())`, zoals in D1.3. Schrijf de letter op je w
 VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.3. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is B: int("dertien") geeft een ValueError. Wie A kiest, denkt dat Python woorden voor getallen kent. Wie C kiest, beschrijft wat een goed programma zou doen, niet wat dit programma doet. Wie D kiest, verwart int met een standaardwaarde.
 Vervolgvraag mondeling, nog geen antwoord geven: "Wie heeft hier de fout gemaakt: de gebruiker of de maker van het programma?" Laat een paar mensen kiezen. Brug: "Dat gaan we vandaag uitzoeken, met drie ontwerpen die niet werken."
+Tweede vraag mondeling, uit E2.1: "Welke drie eigenschappen kan een bedreiging aantasten?" (vertrouwelijkheid, integriteit, beschikbaarheid). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Een tweede leerling herhaalt het antwoord in eigen woorden.
+-->
+
+---
+
+# Drie lessen: zien, benoemen, beoordelen
+
+- F1.1 (vandaag): zien wat er misgaat
+- F1.2: tien vuistregels geven het een naam
+- F1.3: zelf een interface beoordelen
+
+<!--
+OVERZICHT (binnen 0:00 tot 0:03, ongeveer 30 seconden). De voorstructurering van de unit Usability: vandaag kijken we, in F1.2 krijgt wat we zien een naam, in F1.3 beoordeel en verbeter je zelf een interface.
+Ik zeg erbij dat de ontwerpen vandaag nog geen regels hebben: de klas ontdekt eerst zelf wat misgaat.
 -->
 
 ---
@@ -55,7 +69,7 @@ De knop "Docent: de verborgen regel" laat alleen ik zien, pas als de klas er ech
 
 <!--
 ONTDEKKEN voorbeeld 2 (0:07 tot 0:10). Eerst voorspellen. De klas ziet zes pictogrammen zonder naam. Schrijf op het wisbordje wat het tweede, derde en vierde doet (één woord per pictogram), steek op.
-Dan tik ik: de prullenbak archiveert, het kruisje in het vierkant sluit zonder op te slaan, het losse kruisje verwijdert voorgoed. Tel met handen op hoeveel leerlingen alle drie goed hadden (de meesten niet).
+Dan tik ik: de prullenbak archiveert, het kruisje in het vierkant sluit zonder op te slaan, het losse kruisje verwijdert voorgoed. Tel met handen op hoeveel leerlingen alle drie goed hadden (de meesten niet). Waarop de klas let: welk pictogram ze verkeerd hadden, en wat dat pictogram hun vertelde. Een leerling verklaart waarom ze dat niet konden weten.
 Daarna: "Maak een kopie van de notitie." Een leerling doet het via het menu: vier tikken, en de teller loopt mee. Klik op het vraagteken: een pdf van 212 pagina's.
 "Toon namen" laat zien hoe het had gekund. Schrijf op het werkblad bij voorbeeld 2 in eigen woorden wat er misging.
 -->
@@ -68,11 +82,11 @@ Daarna: "Maak een kopie van de notitie." Een leerling doet het via het menu: vie
 
 <!--
 ONTDEKKEN voorbeeld 3 (0:10 tot 0:13). Eerst kiezen: wisbordje met T (trekken) of D (duwen). Steek tegelijk op. Ik tik op "Trek aan de deur": de deur zit dicht. Dan "Duw tegen de deur": hij gaat open.
-Vraag: "Waarom kozen de meesten van jullie T?" Antwoord: het handvat is een staaf, en zo'n staaf nodigt uit om te trekken.
+Waarop de klas let: de vorm van het handvat en de plek van het bordje. Vraag: "Waarom kozen de meesten van jullie T?" Een leerling verklaart het. Antwoord: het handvat is een staaf, en zo'n staaf nodigt uit om te trekken.
 Vraag: "Waar staat dat je moet duwen?" Het bordje "duwen" is klein, tussen vier stickers.
 Dan "Betere deur": één plaat met DUWEN erop. Je trekt hier bijna nooit.
 Vraag aan de klas: "Wie had hier de fout gemaakt: de bezoeker of de deur?" Schrijf op het werkblad bij voorbeeld 3 in eigen woorden wat er misging.
-Zeg het woord "uitnodiging" nog niet; dat komt op slide 8.
+Zeg het woord "uitnodiging" nog niet; dat komt op slide 9.
 -->
 
 ---
@@ -97,14 +111,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een probleem in drie delen beschrijven
-- Uitleggen waarom het aan het ontwerp ligt
-- Problemen sorteren onder drie vragen
+- Beschrijven: een klacht in drie delen
+- Uitleggen: waarom het aan het ontwerp ligt
+- Sorteren: klachten onder de drie vragen
 
 </Stagger>
 
 <!--
 DOELEN (0:14 tot 0:15). De doelen komen bewust na de voorbeelden: jullie hebben het zelf gezien voor het een naam krijgt.
+Per doel een werkwoord en hoe je het laat zien: een klacht opschrijven in drie delen, in twee zinnen uitleggen waarom het aan het ontwerp ligt, en elke klacht onder een van de drie vragen zetten. Dat zijn de criteria voor het exit-ticket.
 Waarom dit ertoe doet: iedereen gebruikt dagelijks tientallen ontwerpen, en bijna iedereen denkt dat een verwarrend scherm aan hemzelf ligt. Wie leert zien dat het aan het ontwerp ligt, kan het beter maken. Dat is het begin van de eindterm Usability: interfaces beoordelen en verbeteren. In de volgende twee lessen doen jullie dat met vaste regels.
 -->
 
@@ -117,7 +132,7 @@ Het handvat **nodigt uit** om te trekken. Dat is de <Marker>uitnodiging</Marker>
 <!--
 UITLEG stap 1 (0:15 tot 0:18). Eén nieuw idee: een gebruikersfout die vaak voorkomt is een ontwerpfout.
 Zeg: "De meeste van jullie trokken. Niet omdat jullie dom zijn, maar omdat de vorm van het handvat zegt: trek. Dat heet in het vak een affordance; in het Nederlands zeg ik uitnodiging: wat de vorm je uitnodigt te doen."
-Terug naar slide 2: "Wie maakte daar de fout? Het programma zei niet wat het wilde. Dat was een ontwerpkeuze van de maker."
+Verbinding: terug naar slide 2 (van het programma naar de deur, het is dezelfde soort fout): "Wie maakte daar de fout? Het programma zei niet wat het wilde. Dat was een ontwerpkeuze van de maker."
 Wat er bewust niet bij komt: een precieze definitie van affordance of signifier; dat is vak voor het keuzethema Usability.
 Let op het woord "iedereen": als één leerling de deur verkeerd opent, is dat toeval. Als bijna iedereen het doet, is het het ontwerp.
 -->
@@ -133,7 +148,7 @@ clicks: 1
 <!--
 CONTROLE 1 (0:18 tot 0:19). Doel 2. Wisbordjes, tegelijk omhoog. Daarna pas klikken.
 Goed is C. Wie A kiest, legt de schuld bij de gebruiker: vraag "Hoe vaak moet het gebeuren voor het toeval is?" Wie B kiest, ziet niet dat het patroon het bewijs is. Wie D kiest, vindt dat de gebruiker zich moet aanpassen: "Wie van jullie heeft geleerd hoe je een nieuwe deur opendoet voor je ertegenaan duwde?"
-Minder dan 80% goed: terug naar slide 5 en laat "Betere deur" zien.
+Minder dan 80% goed: terug naar slide 6 en laat "Betere deur" zien.
 -->
 
 ---
@@ -235,16 +250,17 @@ Minder dan 80% goed: samen klacht C ombouwen tot een melding in drie delen, voor
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Opdracht 2: klachten sorteren
-- Havo: opdracht 3
-- Vwo: opdracht 4
-- Klaar? Opdracht 5
+- Opdracht 2, dan havo 3 of vwo 4
+- Alleen; eerste twee minuten geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Opdracht 5. Ik kijk mee.
 
 <Timer :minuten="14" />
 
 <!--
-ZELFSTANDIG WERKEN (0:31 tot 0:45). Alleen starten als controle 2, 3 en 4 goed gingen. Zo niet: opdracht 2 eerst klassikaal en de tijd inkorten.
-Geen computer nodig. Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
+ZELFSTANDIG WERKEN (0:31 tot 0:45). Begin pas als controle 2, 3 en 4 goed gingen. Zo niet, doe dan opdracht 2 eerst klassikaal en kort de tijd in.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 5).
+Geen computer nodig. Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 2, 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 2. Ik vraag "Hoe controleer je dat?".
 Havo: opdracht 2 (4 minuten) en 3 (8 minuten). Vwo: opdracht 2 (3 minuten) en 4 (9 minuten). Opdracht 3 voor vwo en 5 voor iedereen is huiswerk.
 -->
 
@@ -259,7 +275,7 @@ Havo: opdracht 2 (4 minuten) en 3 (8 minuten). Vwo: opdracht 2 (3 minuten) en 4 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Vraag 1 meet doel 1: wat ik deed, verwachtte, kreeg. Vraag 2 meet doel 2: bij veel gebruikers is het het ontwerp. Vraag 3 meet doel 3: "Wat gebeurt er nu?"
-Ik sorteer de briefjes op vraag 2. Als meer dan een kwart "de gebruiker" schrijft, begin ik F1.2 met de deur nog een keer.
+Ik sorteer de briefjes op vraag 2 en noteer na de les per vraag: goed … %, fout … %. Schrijft meer dan een kwart "de gebruiker", dan begin ik F1.2 met de deur nog een keer.
 -->
 
 ---

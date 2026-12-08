@@ -30,6 +30,7 @@ Het model scoort 95% op je trainingsdata en 70% op de testdata van een ander twe
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit I3.1. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: B. Wie A kiest, kiest de mooiste score: 95% zegt alleen dat het model de trainingsdata kent. Wie C kiest, laat de score op de trainingsdata weg, maar het verschil tussen de twee is het bewijs van overfitten (I2.4). Wie D kiest, maakt een getal zonder betekenis.
+Mondelinge ophaalvraag uit I2.6: "Welke drie vragen stel je om te beslissen of een model past?" (kun je de regel opschrijven, zijn er veel goede voorbeelden, wat kost een verkeerde uitkomst). Ik wacht minstens drie seconden en kies de beurt met een naamstokje.
 Brugzin: "Vandaag begint jullie eindopdracht. Het gaat erom te laten zien wat je model kan en wat niet."
 -->
 
@@ -57,6 +58,7 @@ clicks: 4
 <!--
 ONTDEKKEN (0:04 tot 0:09). Eerst twee minuten in tweetallen. Dan vraag ik: "Welk is beter, en waarom?" Daarna klik ik, steeds één rij.
 Vraag bij elke klik eerst: "Wat mist er bij A?" Klik 1: eerlijke test (98% op eigen, 71% op andermans tekeningen). Klik 2: fouten verklaard (de L in het midden). Klik 3: data genoemd. Klik 4: grens benoemd (weet ik niet, een mens kijkt).
+Waarop de klas let: bij welke rij van A iets ontbreekt dat B wel heeft. Na elke klik verklaart een leerling waarom dat onderdeel het verslag betrouwbaarder maakt. Verbinding: de L in het midden is dezelfde soort fout als bij stap 7 van I3.1.
 Zeg: "A klinkt mooier. B is beter, want je kunt B controleren en B zegt wat niet werkt."
 -->
 
@@ -79,15 +81,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een passend probleem kiezen met de drie vragen
-- Zeggen waar een goed verslag aan voldoet
-- Een plan met mijlpalen maken
+- Kiezen: een probleem en plan in vier regels
+- Benoemen: wat een goed verslag bevat
+- Plannen: mijlpalen die in de uren passen
 
 </Stagger>
 
 <!--
 DOELEN (0:10 tot 0:12). Waarom dit ertoe doet: wie alleen "het werkt" zegt, houdt anderen een mooier beeld voor dan klopt. Beoordelen is het deel van het vak waar je het verschil maakt.
-Doel 1 controleer ik bij controle 1 en mijlpaal 1, doel 2 bij controle 2 en het exit-ticket, doel 3 bij het planblad en het exit-ticket.
+Per doel een werkwoord en hoe je het laat zien. Doel 1 controleer ik bij controle 1 en mijlpaal 1, doel 2 bij controle 2 en het exit-ticket, doel 3 bij het planblad en het exit-ticket.
 -->
 
 ---
@@ -213,14 +215,15 @@ Een tweetal dat nog niet kan kiezen: twee voorbeelden uit het bord (route A en B
 
 # Begin met je data
 
-- Open de bestanden uit de map `materiaal`
-- Route A: tekeningen, route B: berichten
-- Mijlpaal 1 is goedgekeurd? Doorgaan
+- Data maken, route A of B
+- Tweetal; eerste twee minuten geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Train je model; rest thuis
 
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:33 tot 0:44). Alleen starten als controle 2 goed ging. Ik loop eerst langs de tweetallen die twijfelden en teken mijlpaal 1 af.
+ZELFSTANDIG WERKEN (0:33 tot 0:44). Begin pas als controle 2 goed ging. Ik zeg de zes punten: wat (data maken, de bestanden uit de map materiaal openen), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, ander tweetal, ik), het werk (ik teken mijlpaal 1 af; wat niet af komt, is thuiswerk) en klaar (train je model). Ik loop eerst langs de tweetallen die twijfelden en teken mijlpaal 1 af.
 Wat niet af komt, is thuiswerk: havo ongeveer 3 uur, vwo ongeveer 4 uur (zie lesplan). Maak bij het planblad meteen een afspraak over de inlevermomenten.
 -->
 
@@ -235,7 +238,7 @@ Wat niet af komt, is thuiswerk: havo ongeveer 3 uur, vwo ongeveer 4 uur (zie les
 <!--
 EXIT-TICKET (0:44 tot 0:48). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 een plan dat de drie vragen heeft doorlopen, met data van een ander tweetal en een grens. 2 Bijvoorbeeld de verklaarde fouten, de herkomst van de data, wie het model benadeelt, de grens waar een mens kijkt. 3 Een eerlijke schatting met een dag.
-Ik lees vraag 1: wie "het model beslist" schrijft bij een probleem met grote gevolgen, spreek ik aan voor het eerste inlevermoment.
+Na de les noteer ik per vraag het percentage goed en fout. Ik lees vraag 1: wie "het model beslist" schrijft bij een probleem met grote gevolgen, spreek ik aan voor het eerste inlevermoment.
 -->
 
 ---

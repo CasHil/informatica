@@ -10,6 +10,10 @@ Code lezen doe je in drie stappen:
 
 Bij dit werkblad heb je geen computer nodig.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
+Tussen haakjes staat wat je doet: traceren (de code uitvoeren in een tabel), uitleggen (in woorden zeggen wat de code doet) of schrijven (zelf iets opschrijven of bedenken).
+
 ## Ontdekken: wat print dit?
 
 ```python
@@ -25,7 +29,7 @@ print(t)
 
 **a.** Je krijgt twintig seconden. Wat print het programma, denk je? ........
 
-**b.** Speel nu de computer. Vul de tabel in, regel voor regel.
+**b.** (traceren) Speel nu de computer. Vul de tabel in, regel voor regel.
 
 | ronde | `g` | `g > t`? | `t` na deze ronde |
 | --- | --- | --- | --- |
@@ -36,9 +40,9 @@ print(t)
 | 4 | | | |
 | 5 | | | |
 
-**c.** Wat print het programma? ........
+**c.** (traceren) Wat print het programma? ........
 
-**d.** Had je bij a iets anders? Schrijf op wat je de tweede keer anders deed.
+**d.** (uitleggen) Had je bij a iets anders? Schrijf op wat je de tweede keer anders deed.
 
 ## Opdracht 1: samen sporen
 
@@ -55,9 +59,9 @@ def g(rij):
 print(g([3, 5, 4, 8, 6, 7]))
 ```
 
-**a.** Eerst kijken. Op welke regel begint het programma? Wat gaat er in de functie `g`?
+**a.** (uitleggen) Eerst kijken. Op welke regel begint het programma? Wat gaat er in de functie `g`?
 
-**b.** Dan sporen. Ronde 1 doen we samen.
+**b.** (traceren) Dan sporen. Ronde 1 doen we samen.
 
 | ronde | `x` | `x < p`? | `k` | `p` na deze ronde |
 | --- | --- | --- | --- | --- |
@@ -69,11 +73,11 @@ print(g([3, 5, 4, 8, 6, 7]))
 | 5 | | | | |
 | 6 | | | | |
 
-**c.** Wat print het programma? ........
+**c.** (traceren) Wat print het programma? ........
 
-**d.** Dan benoemen. Kijk naar de kolommen `p` en `k`. Wat doet de functie `g`? Schrijf één zin.
+**d.** (uitleggen) Dan benoemen. Kijk naar de kolommen `p` en `k`. Wat doet de functie `g`? Schrijf één zin.
 
-**e.** Bedenk een betere naam voor `g`, voor `p` en voor `k`.
+**e.** (schrijven) Bedenk een betere naam voor `g`, voor `p` en voor `k`.
 
 ## Opdracht 2: sparen (havo)
 
@@ -89,7 +93,7 @@ while saldo < 100:
 print(weken, saldo)
 ```
 
-**a.** Vul de spoortabel in. Stop als de voorwaarde van de `while` niet meer waar is.
+**a.** (traceren) Vul de spoortabel in. Stop als de voorwaarde van de `while` niet meer waar is.
 
 | ronde | `saldo < 100`? | `weken % 2 == 0`? | `saldo` na deze ronde | `weken` na deze ronde |
 | --- | --- | --- | --- | --- |
@@ -99,11 +103,11 @@ print(weken, saldo)
 | 3 | | | | |
 | 4 | | | | |
 
-**b.** Wat print het programma?
+**b.** (traceren) Wat print het programma?
 
-**c.** Wat doet dit programma? Schrijf één zin.
+**c.** (uitleggen) Wat doet dit programma? Schrijf één zin.
 
-**d.** Daan zegt: "Elke week komt er 25 euro bij." Welke regel heeft Daan niet gelezen?
+**d.** (uitleggen) Daan zegt: "Elke week komt er 25 euro bij." Welke regel heeft Daan niet gelezen?
 
 ## Opdracht 3: eerst kijken (havo en vwo)
 
@@ -129,22 +133,22 @@ for leerling in klas:
     toon(leerling["naam"], is_geslaagd(leerling["cijfers"]))
 ```
 
-**a.** Op welke regel begint het programma? (De regels zijn genummerd vanaf 1; de lege regels tellen mee.)
+**a.** (traceren) Op welke regel begint het programma? (De regels zijn genummerd vanaf 1; de lege regels tellen mee.)
 
-**b.** Vul voor elke functie de functiekaart in.
+**b.** (uitleggen) Vul voor elke functie de functiekaart in.
 
 | naam | wat gaat erin? | wat komt eruit? |
 | --- | --- | --- |
 | `is_geslaagd` | | |
 | `toon` | | |
 
-**c.** Op de laatste regel staan twee aanroepen. Welke functie draait het eerst?
+**c.** (traceren) Op de laatste regel staan twee aanroepen. Welke functie draait het eerst?
 
-**d.** Wat print het programma? Spoor `is_geslaagd` voor elke leerling in het klad.
+**d.** (traceren) Wat print het programma? Spoor `is_geslaagd` voor elke leerling in het klad.
 
-**e.** Er komt een leerling bij: Yara, met de cijfers 5.4, 5.5 en 9.0. Is Yara geslaagd volgens dit programma? Leg uit.
+**e.** (traceren) Er komt een leerling bij: Yara, met de cijfers 5.4, 5.5 en 9.0. Is Yara geslaagd volgens dit programma? Leg uit.
 
-**f.** Schrijf in één zin op wanneer je volgens dit programma geslaagd bent.
+**f.** (uitleggen) Schrijf in één zin op wanneer je volgens dit programma geslaagd bent.
 
 ## Opdracht 4: een raadselfunctie (vwo; havo a tot en met c als huiswerk)
 
@@ -159,7 +163,7 @@ def m(tekst):
     return r
 ```
 
-**a.** Spoor de aanroep `m("aabba")`.
+**a.** (traceren) Spoor de aanroep `m("aabba")`.
 
 | ronde | `t` | `t != v`? | `r` | `v` na deze ronde |
 | --- | --- | --- | --- | --- |
@@ -170,13 +174,13 @@ def m(tekst):
 | 4 | | | | |
 | 5 | | | | |
 
-**b.** Wat geeft `m("koffiezeep")` terug? Je hoeft geen hele tabel te maken als je het patroon ziet. Controleer je antwoord wel bij twee letters.
+**b.** (traceren) Wat geeft `m("koffiezeep")` terug? Je hoeft geen hele tabel te maken als je het patroon ziet. Controleer je antwoord wel bij twee letters.
 
-**c.** Wat doet de functie `m`? Schrijf één zin.
+**c.** (uitleggen) Wat doet de functie `m`? Schrijf één zin.
 
-**d.** Sam zegt: "De functie haalt alle dubbele letters uit een woord." Laat met één aanroep zien dat die zin niet precies klopt. Schrijf de aanroep en de uitkomst op.
+**d.** (uitleggen) Sam zegt: "De functie haalt alle dubbele letters uit een woord." Laat met één aanroep zien dat die zin niet precies klopt. Schrijf de aanroep en de uitkomst op.
 
-**e.** Geef `m`, `r` en `v` een naam die past bij wat ze doen.
+**e.** (schrijven) Geef `m`, `r` en `v` een naam die past bij wat ze doen.
 
 ## Opdracht 5: doen ze hetzelfde? (vwo huiswerk, havo extra)
 
@@ -196,15 +200,15 @@ def b(rij):
     return n
 ```
 
-**a.** Spoor `a([3, 8, 6, 5])` en `b([3, 8, 6, 5])`. Maak voor elke functie een eigen tabel.
+**a.** (traceren) Spoor `a([3, 8, 6, 5])` en `b([3, 8, 6, 5])`. Maak voor elke functie een eigen tabel.
 
-**b.** Wat doet functie `a`, in één zin? En functie `b`?
+**b.** (uitleggen) Wat doet functie `a`, in één zin? En functie `b`?
 
-**c.** Geven `a` en `b` voor elke lijst met hele getallen dezelfde uitkomst? Leg uit waarom wel of niet.
+**c.** (uitleggen) Geven `a` en `b` voor elke lijst met hele getallen dezelfde uitkomst? Leg uit waarom wel of niet.
 
-**d.** En voor de lijst `[2.5]`? Reken na: `2.5 % 2` is `0.5`.
+**d.** (traceren) En voor de lijst `[2.5]`? Reken na: `2.5 % 2` is `0.5`.
 
-**e.** Welke van de twee functies vind je het makkelijkst te lezen? Geef één reden.
+**e.** (uitleggen) Welke van de twee functies vind je het makkelijkst te lezen? Geef één reden.
 
 ## Opdracht 6: extra
 

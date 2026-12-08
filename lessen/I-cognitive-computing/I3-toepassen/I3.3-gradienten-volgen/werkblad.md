@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: dalen in de mist
 
 De fout hangt af van één knop *a* (de andere knop *b* staat vast op 2,7). Je ziet de kromme niet. Elke meting geeft de fout bij *a* en bij *a* + 0,01. Doel: een fout onder 2,5, met zo weinig mogelijk metingen.
@@ -127,12 +129,12 @@ a, b = daal(0.002, 1000)
 print(round(a, 3), round(b, 3), round(fout(a, b), 3))
 ```
 
-**a.** Voer het uit. Wat zijn *a*, *b* en de fout? Vergelijk met de beste lijn uit I2.2.
+**a (uitleggen).** Voer het uit. Wat zijn *a*, *b* en de fout? Vergelijk met de beste lijn uit I2.2.
 
-**b.** Verander `0.002` in `0.0005` en in `0.005`. Wat gebeurt er met de fout? Verklaar dat met slide 12.
+**b (uitleggen).** Verander `0.002` in `0.0005` en in `0.005`. Wat gebeurt er met de fout? Verklaar dat met slide 12.
 
-**c.** Hoeveel rondes zijn nodig voordat de fout onder 2,3 komt (stapgrootte 0,002)? Pas `daal` aan: laat `daal` na elke ronde `fout(a, b)` testen en stop met `print(ronde + 1)` als de fout onder 2,3 komt.
+**c (schrijven).** Hoeveel rondes zijn nodig voordat de fout onder 2,3 komt (stapgrootte 0,002)? Pas `daal` aan: laat `daal` na elke ronde `fout(a, b)` testen en stop met `print(ronde + 1)` als de fout onder 2,3 komt.
 
-**d.** (Verdieping) Elke ronde roept `fout` drie keer aan. Hoeveel aanroepen kost deze methode tot de fout onder 2,3 is? De toevalslus van I2.4 deed er 200 voor een fout van 2,16. Wat valt je op bij twee knoppen?
+**d (uitleggen).** (Verdieping) Elke ronde roept `fout` drie keer aan. Hoeveel aanroepen kost deze methode tot de fout onder 2,3 is? De toevalslus van I2.4 deed er 200 voor een fout van 2,16. Wat valt je op bij twee knoppen?
 
-**e.** (Verdieping) Een netwerk met 9 knoppen, elk met 7 standen: hoeveel lijnen kost alles proberen? Hoeveel aanroepen kost deze methode bij 9 knoppen en 1000 rondes? Welke methode kies je bij een miljoen knoppen, en waarom komt er toch een andere methode bij (zie slide 16)?
+**e (uitleggen).** (Verdieping) Een netwerk met 9 knoppen, elk met 7 standen: hoeveel lijnen kost alles proberen? Hoeveel aanroepen kost deze methode bij 9 knoppen en 1000 rondes? Welke methode kies je bij een miljoen knoppen, en waarom komt er toch een andere methode bij (zie slide 16)?

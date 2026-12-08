@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: de dag en jouw drempel
 
 Een lichtsensor in een kamer geeft elk uur een getal van 0 (donker) tot 255 (fel).
@@ -16,7 +18,7 @@ Een lichtsensor in een kamer geeft elk uur een getal van 0 (donker) tot 255 (fel
 
 De lamp gaat aan als het licht **kleiner dan** `DREMPEL` is.
 
-**a.** `DREMPEL` is 100. Op welke uren brandt de lamp? Hoeveel uur is dat in totaal?
+**a.** (traceren) `DREMPEL` is 100. Op welke uren brandt de lamp? Hoeveel uur is dat in totaal?
 
 ......................................................
 
@@ -24,7 +26,7 @@ De lamp gaat aan als het licht **kleiner dan** `DREMPEL` is.
 
 Drempel: ........  Uren: ......................................................
 
-**c.** Doe het nu met de micro:bit of de simulatie. Gebruik het programma van de les met `print(licht)` erbij. Op de micro:bit: leg je hand op het display en haal hem weg. Schrijf op:
+**c.** (schrijven) Doe het nu met de micro:bit of de simulatie. Gebruik het programma van de les met `print(licht)` erbij. Op de micro:bit: leg je hand op het display en haal hem weg. Schrijf op:
 
 licht met hand erop: ........  licht zonder hand: ........
 
@@ -62,7 +64,7 @@ De sensor op pin0 geeft een getal van 0 tot en met 1023. De formule is `procent 
 | --- | --- | --- | --- | --- | --- | --- |
 | **procent** | | | | | | |
 
-**b.** Schrijf een functie `naar_procent(waarde, maximum)` die `round(waarde * 100 / maximum)` teruggeeft. Controleer in Python met deze drie aanroepen en schrijf op wat er uitkomt:
+**b.** (schrijven) Schrijf een functie `naar_procent(waarde, maximum)` die `round(waarde * 100 / maximum)` teruggeeft. Controleer in Python met deze drie aanroepen en schrijf op wat er uitkomt:
 
 - `naar_procent(512, 1023)`: ........
 - `naar_procent(128, 255)`: ........
@@ -72,15 +74,15 @@ De sensor op pin0 geeft een getal van 0 tot en met 1023. De formule is `procent 
 
 ## Opdracht 4: een drempel in code
 
-**a.** Schrijf een functie `lamp_aan(licht, drempel)` die `True` teruggeeft als het licht kleiner is dan de drempel, en anders `False`.
+**a.** (schrijven) Schrijf een functie `lamp_aan(licht, drempel)` die `True` teruggeeft als het licht kleiner is dan de drempel, en anders `False`.
 
-**b.** Wat geeft `lamp_aan(meting, 100)` voor elke meting uit deze rij? Schrijf `True` of `False`.
+**b.** (traceren) Wat geeft `lamp_aan(meting, 100)` voor elke meting uit deze rij? Schrijf `True` of `False`.
 
 | meting | 50 | 100 | 99 | 101 | 12 |
 | --- | --- | --- | --- | --- | --- |
 | **lamp_aan** | | | | | |
 
-**c.** Welke meting uit de rij is het randgeval? Waarom is dat er een?
+**c.** (uitleggen) Welke meting uit de rij is het randgeval? Waarom is dat er een?
 
 ......................................................
 
@@ -98,7 +100,7 @@ Een verzonnen oefensensor geeft 0 bij 0 °C en 1023 bij 40 °C, en alles ertusse
 
 ......................................................
 
-**c.** Schrijf een functie `naar_graden(waarde)` en controleer je antwoord op a.
+**c.** (schrijven) Schrijf een functie `naar_graden(waarde)` en controleer je antwoord op a.
 
 ## Opdracht 6: hoe fijn is een stap? (vwo, huiswerk)
 

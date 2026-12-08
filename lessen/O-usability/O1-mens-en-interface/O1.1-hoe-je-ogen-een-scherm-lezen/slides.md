@@ -29,11 +29,26 @@ Een knop lijkt niet op een knop.
 <Keuze :opties="['Wat kan ik hier doen?', 'Wat gebeurt er nu?', 'Wat als ik iets fout doe?', 'Geen van de drie']" :goed="0" />
 
 <!--
-VOORKENNIS (0:00 tot 0:04). CONTROLE 1. Ophalen uit F1.1: de drie vragen van een gebruiker.
+VOORKENNIS (0:00 tot 0:03). CONTROLE 1. Ophalen uit F1.1: de drie vragen van een gebruiker.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: A. Wie B kiest, verwart het met terugkoppeling (de knop doet iets, maar je ziet het niet).
 Wie C kiest, denkt aan fouten. Vraag: "Waarom is dit geen fout van de gebruiker?" (F1.1: het ligt aan het ontwerp.)
+Tweede vraag, mondeling, uit F1.2: "Waarom heten het vuistregels en geen wetten?" (ze kloppen meestal; twee regels kunnen botsen). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Dat heb ik straks nodig bij het woord model.
 Brug: "In F1 zeiden we wát er misgaat. Vandaag: waarom je ogen en brein dat ontwerp zo lezen."
+-->
+
+---
+
+# Thema O: wat doen oog en brein met een scherm?
+
+- Elke les een model van de gebruiker
+- Vandaag het oog
+- Dan geheugen en aandacht
+- Dan mikken, kiezen en ontwerpen voor iedereen
+
+<!--
+OVERZICHT (0:03 tot 0:04). Eén minuut. In F1 beoordeelde je met vuistregels. Hier vragen we waarom ze kloppen, en elke les levert één model van de gebruiker waarmee je een ontwerp voorspelt.
+Noem alleen de volgorde, niet de inhoud. Zeg nog niets over opvallen: dat ontdekt de klas bij de volgende slide.
 -->
 
 ---
@@ -71,16 +86,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen waarom je maar een klein stuk scherp ziet
-- Voorspellen wat op een scherm het eerst opvalt
-- Met afstand en kleur aangeven wat bij elkaar hoort
+- Uitleggen waarom je blik springt, in twee zinnen
+- Voorspellen wat opvalt: zoeken of direct
+- Afstand en kleur: drie veranderingen opschrijven
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). De doelen komen bewust na het spel: de klas heeft zelf gemerkt dat sommige dingen opvallen en andere niet.
 Waarom dit ertoe doet: een ontwerper kan niet kiezen wat een gebruiker ziet. Hij kan wel voorspellen waar de blik heen gaat, en dat verbeteren.
-Eerst opvallen (doel 2), dan het oog (doel 1), dan groeperen (doel 3). Doel 1 komt dus na doel 2 aan bod.
+Per doel staan het werkwoord en het criterium op de slide: ik kom er bij het exit-ticket op terug. Eerst opvallen (doel 2), dan het oog (doel 1), dan groeperen (doel 3). Doel 1 komt dus na doel 2 aan bod.
 -->
 
 ---
@@ -125,7 +140,7 @@ Bewust niet: kegeltjes en staafjes. Dat is biologie die hier niet nodig is.
 UITLEG stap 2 (0:19 tot 0:22). Bedien deze slide in het venster dat de klas ziet.
 Beweeg de muis: alleen de cirkel is scherp. Vraag: "Kun je de prijs lezen als je naar de knop kijkt?" Probeer het.
 Dan "Speel blik af": de blik springt in vijf stappen over de pagina en staat steeds heel even stil. Een blik is dus geen glijbeweging maar sprongen. Een stilstand heet een fixatie: ongeveer 0,2 tot 0,3 seconde. Tijdens de sprong zie je bijna niets.
-Het oog is hier het model: het beschrijft hoe het lichaam werkt en voorspelt dat een ontwerper kan rekenen op drie à vier fixaties per seconde. De naam "biologisch model" geef ik pas op slide 13.
+Het oog is hier het model: het beschrijft hoe het lichaam werkt en voorspelt dat een ontwerper kan rekenen op drie à vier fixaties per seconde. De naam "biologisch model" geef ik pas op slide 14.
 Als de klas wil: "Alles scherp" laat zien wat je denkt dat je ziet.
 -->
 
@@ -155,7 +170,7 @@ clicks: 3
 
 <!--
 UITLEG stap 3 (0:23 tot 0:27). Eén nieuw idee: je brein groepeert wat dichtbij of gelijk is. De woorden nabijheid en gelijkheid staan in het bijschrift (Gestalt-psychologie; twee woorden, niet meer).
-Voorspel vóór elke klik: "Wat gebeurt er als ik de rijen dichter bij elkaar zet?"
+Voorspel vóór elke klik: "Wat gebeurt er als ik de rijen dichter bij elkaar zet?" De klas let op wat er verandert: de stippen zelf niet, alleen afstand en kleur. Na elke klik verklaart een leerling (naamstokje) waarom de groepen veranderen.
 Klik 1: rijen. Klik 2: kolommen, zonder iets aan de stippen te veranderen. Klik 3: de afstand is weer gelijk, maar de kleur maakt de groepen.
 De stippen zelf zijn nooit veranderd, alleen de afstand en de kleur. Dat is de macht van een ontwerper.
 Bewust niet: de andere Gestalt-wetten (omsluiting, continuïteit).
@@ -170,9 +185,9 @@ clicks: 1
 <Label />
 
 <!--
-UITLEG stap 3 (0:27 tot 0:28). Vóór de klik: "Bij welk veld hoort Huisnummer?" Het staat even ver van beide.
+UITLEG stap 3 (0:27 tot 0:28). Vóór de klik voorspelt de klas: "Bij welk veld hoort Huisnummer?" Het staat even ver van beide. Ze let op de afstand. Na de klik verklaart een leerling waarom het nu wel duidelijk is.
 Klik: het label staat dicht bij zijn eigen veld en tussen de paren is meer ruimte. Niets is gegroeid of van kleur veranderd: alleen afstand.
-Koppel aan F1.1: het formulier dat niet duidelijk was. Nu weet je waarom.
+Verbinding: koppel aan F1.1, het formulier dat niet duidelijk was. In F1 zagen we dát het misging; nu weet je waarom.
 -->
 
 ---
@@ -205,7 +220,7 @@ clicks: 2
 
 <!--
 UITLEG stap 4, de woorden van thema O (0:29 tot 0:30). Eén nieuw idee: wat we vandaag deden heet een model. Een model is een vereenvoudigd plaatje van hoe iets werkt, waarmee je iets kunt voorspellen.
-Klik 1: biologisch model. Hoe het lichaam werkt, hier het oog (slides 7 tot en met 9; in O1.3 ook hand en oog bij Fitts). Klik 2: cognitief model. Opvallen en groeperen: hoe het brein informatie verwerkt (slides 4 en 10).
+Klik 1: biologisch model. Hoe het lichaam werkt, hier het oog (slides 8 tot en met 10; in O1.3 ook hand en oog bij Fitts). Klik 2: cognitief model. Opvallen en groeperen: hoe het brein informatie verwerkt (slides 5 en 11).
 Vraag er nu niet naar: de klas antwoordt hierop in het exit-ticket (vraag 4). Zeg: "Een model klopt niet altijd en niet voor iedereen. Het voorspelt wat meestal gebeurt." Dit komt terug in elke les van thema O.
 -->
 
@@ -219,7 +234,7 @@ clicks: 6
 
 <!--
 VOORDOEN, hardop denken (0:30 tot 0:34). Eén klik per stap. Het is een voorspelling uit het model, geen meting met een oogvolger. Zeg dat ook.
-Vóór klik 1: "Wat valt het eerst op?" Even kort stemmen met handen.
+Vóór klik 1: "Wat valt het eerst op?" Even kort stemmen met handen. De klas let op welk kenmerk de blik trekt. Na klik 1 verklaart een leerling (naamstokje) waarom de blik daar begint.
 Klik 1: "Eerst zoek ik: wat heeft een kenmerk dat de rest niet heeft? De knop is de enige gele vlek. Dat valt op, dus mijn eerste fixatie is daar."
 Klik 2: "Dan het grootste: de titel. Grootte valt op."
 Klik 3: "Wat staat dicht bij de titel? De prijs. Nabijheid: hij hoort bij de titel, dus ik lees hem mee."
@@ -249,17 +264,24 @@ Wie alleen "kleuren toevoegen" schrijft: "Als alles kleur heeft, valt niets op."
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Begin met opdracht 2
-- Havo: opdracht 3, daarna 4
-- Vwo: opdracht 3, daarna 5
-- Klaar? Opdracht 6
+- Havo: opdracht 2, 3, daarna 4
+- Vwo: opdracht 2, 3, daarna 5
+- Alleen. Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:46). Alleen starten als controle 3 tot en met 5 goed gingen.
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 3 tot en met 5 goed gingen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Havo en vwo beginnen allebei met opdracht 2 (de duim, 3 minuten). Havo daarna 3 (4 minuten) en begin van 4. Vwo daarna 3 (3 minuten) en 5 (3 minuten).
-Ik loop eerst langs wie bij de wisbordjes twijfelde.
+Ik loop eerst langs wie bij de wisbordjes twijfelde. Wie bij controle 3, 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Daarna vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Opdracht 1 is huiswerk, evenals de rest van opdracht 4 (havo) of 5 (vwo). Opdracht 6 is extra.
 -->
 
@@ -277,7 +299,7 @@ Schrijf onderaan wat je nog niet helemaal snapt.
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 (doel 1): je scherpe plekje is heel klein, je ogen springen. 2 (doel 2): een kenmerk dat de andere drie niet hebben (kleur of grootte), maar alleen bij die ene. 3 (doel 3): de afstand tot het veld is kleiner dan tot het andere veld. 4 (de woorden van thema O): het oog is een biologisch model, opvallen een cognitief model.
-Ik sorteer de briefjes na de les op vraag 2: dat bepaalt of ik O1.2 begin met één voorbeeld extra.
+Na de les noteer ik per antwoord het percentage goed en fout. Is minder dan 80% goed bij vraag 2, dan begin ik O1.2 met één voorbeeld extra van opvallen.
 -->
 
 ---
@@ -289,6 +311,6 @@ layout: end
 Volgende les: geheugen en aandacht
 
 <!--
-AFSLUITING (0:49). Vat in één zin samen: je oog ziet maar een klein stuk scherp en je brein groepeert wat bij elkaar staat. Dat zijn de twee soorten modellen (slide 13) waarmee we thema O doen.
+AFSLUITING (0:49). Vat in één zin samen: je oog ziet maar een klein stuk scherp en je brein groepeert wat bij elkaar staat. Dat zijn de twee soorten modellen (slide 14) waarmee we thema O doen.
 Volgende les: O1.2, geheugen en aandacht: wat kan je brein vasthouden terwijl je een scherm gebruikt?
 -->

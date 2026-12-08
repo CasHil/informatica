@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Bij alle opdrachten mag je een rekenmachine gebruiken. Een computer doet **10⁹ stappen per seconde** (1 000 000 000). Een dag heeft 86 400 seconden. Een algoritme is **haalbaar** als het binnen een dag klaar is.
 
 Zo onderzoek je de groei van een algoritme met twee proefjes:
@@ -100,14 +102,14 @@ Open het bestand `teams.py` in je programmeeromgeving (bijvoorbeeld Thonny). Het
 
 **Let op:** zet de grens niet hoger dan n = 21. Bij n = 25 loopt het geheugen vol.
 
-**a.** Voorspel: hoeveel teams bekijkt het programma bij n = 20? En ongeveer hoeveel keer zo lang duurt n = 20 vergeleken met n = 19?
+**a.** (traceren) Voorspel: hoeveel teams bekijkt het programma bij n = 20? En ongeveer hoeveel keer zo lang duurt n = 20 vergeleken met n = 19?
 
-**b.** Draai het programma. Schrijf de tijden voor n = 17 tot en met 21 over. Kijk ook naar de kolom `2 ** n`.
+**b.** (traceren) Draai het programma. Schrijf de tijden voor n = 17 tot en met 21 over. Kijk ook naar de kolom `2 ** n`.
 
 | n | 17 | 18 | 19 | 20 | 21 |
 | --- | --- | --- | --- | --- | --- |
 | seconden | | | | | |
 
-**c.** Deel bij elke n de tijd door de tijd van de n ervoor. Wat valt op? Waarom is het niet precies 2?
+**c.** (uitleggen) Deel bij elke n de tijd door de tijd van de n ervoor. Wat valt op? Waarom is het niet precies 2?
 
-**d.** Schat hoe lang n = 30 zou duren. Reken met de tijd van n = 21 en de verdubbeling per n. Is dat haalbaar? (Doe niet echt n = 30.)
+**d.** (uitleggen) Schat hoe lang n = 30 zou duren. Reken met de tijd van n = 21 en de verdubbeling per n. Is dat haalbaar? (Doe niet echt n = 30.)

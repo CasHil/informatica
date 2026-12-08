@@ -4,7 +4,7 @@ Alle programma's zijn uitgevoerd met Python 3.13. De meldingen van `SyntaxError`
 
 ## Opdracht 1
 
-**a.** B D E A C.
+**a.** (T1) B D E A C.
 
 ```python
 print("Klop klop.")
@@ -14,7 +14,7 @@ print("Boe wie?")
 print("Niet huilen, joh!")
 ```
 
-**b.**
+**b.** (T1)
 
 ```
 Klop klop.
@@ -26,7 +26,7 @@ Niet huilen, joh!
 
 Veelgemaakte fouten: de aanhalingstekens mee opschrijven, of het woord `print` en de haakjes. Dat is hier niet erg: het is de ontdekking van de les.
 
-**c.** Bijvoorbeeld twee van deze:
+**c.** (R) Bijvoorbeeld twee van deze:
 
 - De computer voert de regels uit van boven naar beneden.
 - De computer verandert de volgorde niet, ook niet als die onlogisch is.
@@ -35,14 +35,14 @@ Veelgemaakte fouten: de aanhalingstekens mee opschrijven, of het woord `print` e
 
 ## Opdracht 2
 
-**a.** Uitvoer:
+**a.** (R) Uitvoer:
 
 ```
 Hallo, ik ben er!
 Dit is mijn eerste programma.
 ```
 
-**b.**
+**b.** (T1)
 
 1. Regel 2.
 2. `SyntaxError: unterminated string literal (detected at line 2)`. In gewoon Nederlands: de tekst is niet afgesloten.
@@ -57,7 +57,7 @@ De hele melding:
 SyntaxError: unterminated string literal (detected at line 2)
 ```
 
-**c.** Regel 1, met op de laatste regel `SyntaxError: '(' was never closed`: het haakje is nooit gesloten.
+**c.** (T1) Regel 1, met op de laatste regel `SyntaxError: '(' was never closed`: het haakje is nooit gesloten.
 
 ```
   File "eerste.py", line 1
@@ -68,7 +68,7 @@ SyntaxError: '(' was never closed
 
 ## Opdracht 3
 
-**a.**
+**a.** (T1)
 
 ```
 Een
@@ -78,7 +78,7 @@ Vier
 
 Veelgemaakte fout: `Twee` en `Drie` op twee regels, of `TweeDrie` zonder spatie.
 
-**b.**
+**b.** (T1)
 
 ```
 Goedemiddag
@@ -87,7 +87,7 @@ Sam en Noor
 
 Regel 1 is commentaar en wordt overgeslagen. Veelgemaakte fout: `Goedemorgen` toch opschrijven.
 
-**c.**
+**c.** (I)
 
 ```
 Regel 1
@@ -101,14 +101,14 @@ Komma, in de tekst en erbuiten
 
 ## Opdracht 4
 
-**a.**
+**a.** (T1)
 
 1. Regel 2.
 2. Het aanhalingsteken aan het eind van de tekst.
 3. `print("Wachten tot een programma")`
 4. Niets. Bij deze fout voert Python geen enkele regel uit.
 
-**b.**
+**b.** (T2)
 
 1. Regel 2: het haakje sluiten aan het eind. Regel 3: het aanhalingsteken aan het eind van de tekst.
 2. Eén. Na het herstellen van de eerste fout komt de tweede pas in beeld. De leerling krijgt dus twee keer een melding.
@@ -131,7 +131,7 @@ Het begint om acht uur.
 Groetjes, Daan
 ```
 
-**c.**
+**c.** (I)
 
 1. Op het scherm staat `Een`, en daarna de melding:
 
@@ -154,7 +154,7 @@ Groetjes, Daan
 
 ## Opdracht 5
 
-Eigen programma. Een voorbeeld dat aan alle eisen voldoet:
+(T2) Eigen programma. Een voorbeeld dat aan alle eisen voldoet:
 
 ```python
 # Visitekaartje van Noor, gemaakt door Noor
@@ -179,7 +179,7 @@ Nakijken: commentaar op regel 1, minstens vijf keer `print`, minstens één `pri
 
 ## Opdracht 6
 
-**a.** Uitvoer:
+**a.** (I) Uitvoer:
 
 ```
 3 + 4
@@ -188,7 +188,7 @@ Nakijken: commentaar op regel 1, minstens vijf keer `print`, minstens één `pri
 
 Met aanhalingstekens is `3 + 4` tekst: Python zet het letterlijk op het scherm. Zonder aanhalingstekens rekent Python de som eerst uit. De aanhalingstekens zeggen dus: dit is tekst, niet uitrekenen. Rekenen komt terug in D1.4.
 
-**b.** In `print("Zij zei: "Hoi!"")` denkt Python dat de tekst ophoudt bij het tweede aanhalingsteken, vlak voor `Hoi`. Wat daarna komt, snapt hij niet meer. Oplossing: zet de tekst tussen enkele aanhalingstekens.
+**b.** (T2) In `print("Zij zei: "Hoi!"")` denkt Python dat de tekst ophoudt bij het tweede aanhalingsteken, vlak voor `Hoi`. Wat daarna komt, snapt hij niet meer. Oplossing: zet de tekst tussen enkele aanhalingstekens.
 
 ```python
 print('Zij zei: "Hoi!"')
@@ -196,10 +196,10 @@ print('Zij zei: "Hoi!"')
 
 Uitvoer: `Zij zei: "Hoi!"`
 
-**c.** `print()` zet een lege regel op het scherm.
+**c.** (T2) `print()` zet een lege regel op het scherm.
 
 ## Exit-ticket
 
-1. `Tot morgen` en daaronder `Sam`. De regel met het hekje wordt overgeslagen. Fouten om op te letten: `Doei` erbij, of `Totmorgen` zonder spatie.
-2. Naar regel 4 gaan, kijken waar een tekst begint zonder dat hij wordt afgesloten, en het ontbrekende aanhalingsteken erbij zetten.
-3. `print("Ik ben Noor")` of `print("Ik ben", "Noor")`. Let op: haakjes en aanhalingstekens compleet, `print` met kleine letter.
+1. (T1, doel 1) `Tot morgen` en daaronder `Sam`. De regel met het hekje wordt overgeslagen. Veelgemaakte fouten: `Doei` erbij (de leerling denkt dat `print` achter het hekje toch wordt uitgevoerd), `Totmorgen` zonder spatie (de spatie van de komma vergeten) en `Tot, morgen` (de komma hoort bij de tekst).
+2. (T1, doel 3) Naar regel 4 gaan, kijken waar een tekst begint zonder dat hij wordt afgesloten, en het ontbrekende aanhalingsteken erbij zetten. Veelgemaakte fouten: "het programma opnieuw starten" of "regel 4 weghalen" (de leerling leest de melding niet als aanwijzing), of een haakje toevoegen (de leerling leest `unterminated string` niet).
+3. (T1, doel 2) `print("Ik ben Noor")` of `print("Ik ben", "Noor")`. Let op: haakjes en aanhalingstekens compleet, `print` met kleine letter. Veelgemaakte fouten: `print(Ik ben Noor)` zonder aanhalingstekens, `Print("Ik ben Noor")` met hoofdletter, of alleen de tekst `Ik ben Noor` zonder `print`.

@@ -26,13 +26,13 @@ Is een van de vorige lessen niet gegeven, dan verandert er niets aan het verloop
 
 Aan het eind van deze les kan de leerling:
 
-1. uitleggen wat een mentaal model is, en met het voorbeeld van de thermostaat laten zien dat twee modellen dezelfde waarnemingen kunnen verklaren en toch iets anders voorspellen;
-2. bij een fout van een gebruiker aanwijzen waar het mentale model en het ontwerpmodel van elkaar verschillen, en wat de interface daaraan bijdroeg;
-3. een aanpassing aan wat de interface laat zien voorstellen waardoor het mentale model van de gebruiker dichter bij het ontwerpmodel komt.
+1. **uitleggen** wat een mentaal model is, en met het voorbeeld van de thermostaat uitleggen dat twee modellen dezelfde waarnemingen kunnen verklaren en toch iets anders voorspellen (begrijpen). Je laat het zien door in twee zinnen op te schrijven wat een mentaal model is, met een voorbeeld;
+2. bij een fout van een gebruiker **aanwijzen** waar het mentale model en het ontwerpmodel van elkaar verschillen, en wat de interface daaraan bijdroeg (analyseren). Je laat het zien door bij een geval de drie dozen in te vullen;
+3. een aanpassing aan wat de interface laat zien **voorstellen** waardoor het mentale model van de gebruiker dichter bij het ontwerpmodel komt (creëren). Je laat het zien door op te schrijven wat de interface anders laat zien.
 
 Waarom dit ertoe doet: gebruikers maken fouten die dom lijken, maar logisch zijn voor het plaatje in hun hoofd. Wie dat ziet, geeft de gebruiker niet de schuld en verbetert het scherm. Dit hoort bij eindterm O1: de werking van een interface verklaren met een model van de gebruiker.
 
-De doelen komen op slide 8, na de ontdekking. Dat is een bewuste keuze: de leerlingen merken eerst zelf dat hun verwachting niet klopte, en ontdekken dat daar een plaatje achter zat, voordat het een naam en een doel krijgt.
+De doelen komen op slide 8, na de ontdekking. Dat is een bewuste keuze: de leerlingen merken eerst zelf dat hun verwachting niet klopte, en ontdekken dat daar een plaatje achter zat, voordat het een naam en een doel krijgt. De slide toont per doel het werkwoord en het criterium.
 
 Vaste woorden in deze les: **mentaal model** (het plaatje in je hoofd van hoe iets werkt, waarmee je voorspelt wat het doet), **ontwerpmodel** (hoe het echt werkt, zoals de ontwerper het bedoelde), **de interface** (wat de gebruiker ziet en kan doen), **botsen** (het mentale model en het ontwerpmodel verschillen), **voorspellen**. Ik zeg "kraanmodel" en "aan-uit-model" voor de twee modellen van de thermostaat. De termen "systeembeeld" en "gebruikersmodel" van Norman noem ik niet; "interface" is wat daar bedoeld wordt.
 
@@ -42,7 +42,7 @@ Vaste woorden in deze les: **mentaal model** (het plaatje in je hoofd van hoe ie
 | --- | --- | --- | --- | --- |
 | 0:00 | Voorkennis activeren | 2, 3 | Twee ophaalvragen (model, regel 1), wisbordjes | Schrijft een letter, steekt op |
 | 0:04 | Ontdekken: voorspellen | 4 | Stelt de thermostaatvraag, telt de handen, geeft het antwoord niet | Kiest een letter |
-| 0:06 | Ontdekken: waarom? | 5 | Zet de timer, haalt drie redenen op | Zegt aan de buurman waarom |
+| 0:06 | Ontdekken: waarom? | 5 | Zet de timer, haalt drie redenen op | Zegt aan de buur waarom |
 | 0:08 | Ontdekken: de grafiek | 6 | Bedient de grafiek, vier klikken | Vergelijkt met eigen voorspelling |
 | 0:11 | Ontdekken: de naam | 7 | Zegt de ontdekking in één zin | Zegt hem mee |
 | 0:12 | Leerdoelen | 8 | Benoemt de drie doelen en het waarom | Luistert |
@@ -57,9 +57,11 @@ Vaste woorden in deze les: **mentaal model** (het plaatje in je hoofd van hoe ie
 | 0:33 | Zelfstandig werken | 17 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:45 | Afsluiting | 18, 19 | Exit-ticket, werkblad ophalen | Vult briefje in, levert in |
 
-Tijdsom: 4 + 2 + 2 + 3 + 1 + 1 + 4 + 1 + 4 + 1 + 2 + 4 + 1 + 3 + 12 + 5 = 50 minuten (tot 0:04, 0:06, 0:08, 0:11, 0:12, 0:13, 0:17, 0:18, 0:22, 0:23, 0:25, 0:29, 0:30, 0:33, 0:45, 0:50).
+Samen: 4 + 2 + 2 + 3 + 1 + 1 + 4 + 1 + 4 + 1 + 2 + 4 + 1 + 3 + 12 + 5 = 50 minuten (tot 0:04, 0:06, 0:08, 0:11, 0:12, 0:13, 0:17, 0:18, 0:22, 0:23, 0:25, 0:29, 0:30, 0:33, 0:45, 0:50).
 
 Loopt de les uit: laat de ophaalvraag over regel 1 (slide 3) vervallen (bespaart 2 minuten); kort slide 5 in tot een halve minuut (bespaart 0,5); laat het zelfstandig werken 9 minuten duren: opdracht 2 wordt dan huiswerk. Sla controle 1, 2, 3 en het exit-ticket niet over: ze toetsen de drie doelen. Controle 4 mag mondeling.
+
+Het langste stuk uitleg achter elkaar is 4 minuten: stap 1 (slide 9), stap 2 (slide 11) en het voordoen (slide 14) duren elk 4 minuten, met voorspellen of meekijken per klik.
 
 ## Voorkennis activeren
 
@@ -71,6 +73,7 @@ Vraag 1 (slide 2, O1.1). "Wat is een model?" Goed: B (een vereenvoudigd plaatje 
 
 Vraag 2 (slide 3, F1.2). "Een app toont na Opslaan niets. Welke regel?" Goed: A (regel 1, laat zien wat er gebeurt).
 - B past bij terug kunnen, C bij pictogrammen die je moet onthouden, D bij een melding na een fout.
+- Tweede vraag, mondeling, uit F1.1 (eerdere unit): "Regel 1 zegt: laat zien wat er gebeurt. Welke van de drie vragen van een gebruiker beantwoordt dat?" Goed: "Wat gebeurt er nu?". Ik kies de leerling met een naamstokje, wacht minstens drie seconden en laat een tweede leerling het in eigen woorden herhalen.
 - Brug: "Regel 1 hebben we gebruikt om te beoordelen. Vandaag zie je waarom regel 1 werkt."
 
 ## Uitleg in kleine stappen
@@ -82,11 +85,13 @@ Vraag 2 (slide 3, F1.2). "Een app toont na Opslaan niets. Welke regel?" Goed: A 
 | 2 | 11 | Drie dozen: ontwerpmodel, interface, mentaal model; de fout zit tussen ontwerpmodel en mentaal model | De termen van Norman, wie de schuld heeft |
 | 3 | 13 | De interface is het enige wat de ontwerper de gebruiker kan laten zien, dus daarmee stuur je het model | Een heel ontwerp maken (O3.1), testen met gebruikers (O2) |
 
+**Verbinding:** op slide 13 koppel ik de nieuwe thermostaatknop aan regel 1 van F1.2 (van het begrip naar een regel die de klas kent), en op slide 14 gebruik ik de drie dozen van slide 11 voor een nieuw voorbeeld (van weergave naar weergave).
+
 **Ontdekken (slide 4 tot en met 7, 8 minuten).**
 
 1. Voorspellen (slide 4, 2 minuten). "De kamer is 12 graden. Je wilt hem zo snel mogelijk 20 graden. Een gewone thermostaat met een draaiknop. Welke instelling is het snelst?" Wisbordje; ik tel de handen per letter en schrijf de aantallen op het bord. Ik zeg niet welke letter goed is.
 2. Waarom? (slide 5, 2 minuten). Eén minuut in tweetallen: waarom dacht je dat? Dan haal ik drie redenen op en schrijf ze letterlijk op het bord. Ik let op woorden als "meer warmte", "harder stoken", "als een kraan".
-3. De grafiek (slide 6, 3 minuten). Klik 0: kamer 12, doel 20. Klik 1: de stippellijn die de meeste leerlingen verwachtten bij 30. Klik 2: de echte lijn bij 20 (4 graden per uur, na 2 uur 20 graden). Klik 3: de echte lijn bij 30, die er dezelfde lijn over ligt. Klik 4: de cirkel op 2 uur, "even snel". Het goede antwoord van slide 4 is D (maakt voor de snelheid niet uit). Ik zeg hardop dat dit een gewone aan-uit-thermostaat is en dat sommige moderne ketels en slimme thermostaten het anders doen.
+3. De grafiek (slide 6, 3 minuten). Klik 0: kamer 12, doel 20. Klik 1: de stippellijn die de meeste leerlingen verwachtten bij 30. Klik 2: de echte lijn bij 20 (4 graden per uur, na 2 uur 20 graden). Klik 3: de echte lijn bij 30, die er dezelfde lijn over ligt. Klik 4: de cirkel op 2 uur, "even snel". Het goede antwoord van slide 4 is D (maakt voor de snelheid niet uit). De klas let op waar de lijnen bij 20 en 30 samenvallen; een leerling (naamstokje) verklaart waarom de ketel bij 30 niet sneller gaat. Ik zeg hardop dat dit een gewone aan-uit-thermostaat is en dat sommige moderne ketels en slimme thermostaten het anders doen.
 4. De naam (slide 7, 1 minuut). "Een mentaal model is het plaatje in je hoofd van hoe iets werkt." Ik vraag: "Wat was jouw mentale model?" Ik haal het woord "kraan" van het bord erbij.
 
 Vragen die helpen zonder te verklappen: "Waarom dacht je dat?", "Wat zie je als je de knop hoger zet?", "Waar komt dat plaatje vandaan?" (van een kraan, een gaspedaal, een volumeknop).
@@ -109,7 +114,7 @@ nakijken: wat er precies tijdens het slepen op het scherm verschijnt, verschilt 
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje en ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje en ik ga pas verder als ongeveer 80% het goed heeft. Na een mondelinge vraag wacht ik minstens drie seconden en geef ik de beurt willekeurig (naamstokjes); "zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -127,19 +132,30 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 17, 12 minuten.** Alleen starten als moment 2 en 3 goed gingen en minstens de helft van de zinnen bij moment 4 goed was. Anders eerst opdracht 1a samen op het bord invullen en het zelfstandig werken inkorten tot 9 minuten (opdracht 2 wordt dan huiswerk). Geen computer nodig.
+**Slide 17, 12 minuten.** Begin pas als moment 2 en 3 goed gingen en minstens de helft van de zinnen bij moment 4 goed was. Ging dat niet goed, doe dan eerst opdracht 1a samen op het bord en kort het zelfstandig werken in tot 9 minuten (opdracht 2 wordt dan huiswerk). Geen computer nodig.
 
-| Opdracht | Inhoud | Basis | Verdieping | Minuten |
-| --- | --- | --- | --- | --- |
-| 1a | Prullenbak: drie dozen invullen | in de les | niet nodig | 4 |
-| 1b | Parkeer-app: drie dozen invullen | in de les | niet nodig | 4 |
-| 1c | Foto weghalen: drie dozen invullen | niet nodig | in de les | 3 |
-| 2 | Een eigen voorbeeld in drie dozen | in de les | in de les | 4 (basis), 3 (verdieping) |
-| 3 | Waarom een model logisch lijkt, en wat een ontwerper doet | niet nodig | in de les | 6 |
-| 4 | De thermostaat in Python (`thermostaat.py`, computer nodig) | niet nodig | huiswerk | 15 |
-| 5 | Vraag een huisgenoot wat hij denkt van de thermostaat | huiswerk | als je klaar bent | 10 |
+De instructie telt mee in de twaalf minuten en staat ook op de slide:
+
+- Wat: basisroute opdracht 1a, 1b en 2; verdiepingsroute opdracht 1c, 3 en 2.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: twaalf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik haal het werkblad aan het eind op. Wat niet af is, is huiswerk.
+- Klaar: opdracht 5.
+
+| Opdracht | Soort | Inhoud | Basis | Verdieping | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 1a | vastzetting | Prullenbak: drie dozen invullen | in de les | niet nodig | 4 |
+| 1b | vastzetting | Parkeer-app: drie dozen invullen | in de les | niet nodig | 4 |
+| 1c | verdieping | Foto weghalen: drie dozen invullen | niet nodig | in de les | 3 |
+| 2 | synthese | Een eigen voorbeeld in drie dozen | in de les | in de les | 4 (basis), 3 (verdieping) |
+| 3 | verdieping | Waarom een model logisch lijkt, en wat een ontwerper doet | niet nodig | in de les | 6 |
+| 4 | verdieping | De thermostaat in Python (`thermostaat.py`, computer nodig) | niet nodig | huiswerk | 15 |
+| 5 | verdieping | Vraag een huisgenoot wat hij denkt van de thermostaat | huiswerk | als je klaar bent | 10 |
 
 Basis: 4 + 4 + 4 = 12 minuten. Verdieping: 3 + 3 + 6 = 12 minuten. Huiswerk basis: opdracht 5, ongeveer 10 minuten. Huiswerk verdieping: opdracht 4, ongeveer 15 minuten (opstarten van de computer meegeteld). De antwoorden staan in antwoorden.md.
+
+Wie bij moment 2, 3 of 4 fout had, werkt de eerste minuten met mij aan opdracht 1a en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 1 vraag ik "Wat is je volgende stap?", bij opdracht 2 en 3 "Hoe controleer je dat?".
 
 ## Afsluiting (exit-ticket)
 
@@ -149,7 +165,7 @@ Basis: 4 + 4 + 4 = 12 minuten. Verdieping: 3 + 3 + 6 = 12 minuten. Huiswerk basi
 2. Noor deelt een document met "iedereen met de link". Wat denkt zij, en wat is het ontwerpmodel? (doel 2; antwoord: ze denkt dat alleen wie de link van haar krijgt het kan lezen; het ontwerpmodel is dat iedereen met de link het kan lezen, ook als iemand de link doorstuurt.)
 3. Wat laat de interface zien om dat te verbeteren? (doel 3; antwoord: een zichtbare tekst of pictogram bij het delen, zoals "iedereen met de link kan dit lezen, ook als de link wordt doorgestuurd". Niet: een andere kleur.)
 
-Na de les sorteer ik de briefjes op vraag 2. Beschrijft een kwart of meer alleen het gedrag in plaats van het plaatje, dan bespreek ik de drie dozen nog eens bij het teruggeven van de briefjes.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … % ("een mening"). Vraag 2: goed … %, fout … % (alleen één van de twee modellen, of "Noor doet iets fout"). Vraag 3: goed … %, fout … % ("een andere kleur"). Beschrijft een kwart of meer bij vraag 2 alleen het gedrag in plaats van het plaatje, dan zet ik de drie dozen nog eens op het bord bij het teruggeven van de briefjes.
 
 ## Differentiatie havo/vwo
 
@@ -164,15 +180,21 @@ Binnen vwo zijn er twee routes:
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een gebruiker die iets fout doet, is dom of let niet op | "Daan moet beter kijken" | Slide 9: het foute model werd steeds bevestigd; het plaatje in zijn hoofd is logisch |
-| Een mentaal model is een mening die je kunt weglachen | "Dat is gewoon wat hij denkt" | Het model voorspelt: Daan drukt vijf keer en de liftknop reageert; hij gebruikt zijn model elke dag |
-| Het mentale model is altijd fout | "Een gebruiker snapt het nooit" | Sams model klopt bijna altijd; een mentaal model is goed of fout voor een systeem, niet in het algemeen |
-| De fout zit in het scherm of in de gebruiker | Leerling zoekt één schuldige | Slide 11: de fout zit tussen twee dozen |
-| Een handleiding lost het op | "Leg het gewoon uit" | Controle 3: antwoord C; niemand leest een handleiding voor een sleepactie |
-| Een grotere of fellere knop is een verbetering | "Maak de knop groter" | Controle 4 en 3: het model verandert alleen als de interface iets anders laat zien |
-| Twee modellen die hetzelfde voorspellen zijn gelijk | "Allebei goed" | Slide 9: ze kunnen pas verschillen bij een waarneming die je bijna nooit maakt |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Mentaal model | mentaal model | Het plaatje in je hoofd van hoe iets werkt, waarmee je voorspelt wat het doet | De thermostaat als kraan | Een mening over een product |
+| Ontwerpmodel | ontwerpmodel | Hoe het echt werkt, zoals de ontwerper het bedoelde | De thermostaat als aan-uit-schakelaar | Wat de gebruiker denkt |
+| Botsen | botsen | Het mentale model en het ontwerpmodel verschillen | Sam denkt dat slepen verplaatst, het kopieert | Een knop die stuk is |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een gebruiker die iets fout doet, is dom of let niet op | "Daan moet beter kijken" | Op slide 9 laten zien dat het foute model steeds bevestigd werd | Slide 9: het plaatje in zijn hoofd is logisch | Hypothese; vergelijk Norman, The Design of Everyday Things, 2013 (nakijken) |
+| Een mentaal model is een mening die je kunt weglachen | "Dat is gewoon wat hij denkt" | De klas eerst haar eigen model van de thermostaat laten noemen (slide 7) | Het model voorspelt: Daan drukt vijf keer en de liftknop reageert; hij gebruikt zijn model elke dag | Hypothese |
+| Het mentale model is altijd fout | "Een gebruiker snapt het nooit" | Op slide 14 zeggen dat Sams model bijna altijd klopt | Sams model klopt bijna altijd; een mentaal model is goed of fout voor een systeem, niet in het algemeen | Hypothese |
+| De fout zit in het scherm of in de gebruiker | Leerling zoekt één schuldige | De drie dozen per klik laten vullen (slide 11) | Slide 11: de fout zit tussen twee dozen | Hypothese |
+| Een handleiding lost het op | "Leg het gewoon uit" | Bij moment 3 eerst vragen "wat staat er nu anders op het scherm?" | Controle 3: antwoord C; niemand leest een handleiding voor een sleepactie | Hypothese |
+| Een grotere of fellere knop is een verbetering | "Maak de knop groter" | Bij moment 4 om een verbetering van wat de knop laat zien vragen | Controle 4 en 3: het model verandert alleen als de interface iets anders laat zien | Hypothese |
+| Twee modellen die hetzelfde voorspellen zijn gelijk | "Allebei goed" | Op slide 9 de derde rij pas na het stoppen tonen | Slide 9: ze kunnen pas verschillen bij een waarneming die je bijna nooit maakt | Hypothese |
 
 ## Materiaal
 

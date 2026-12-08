@@ -18,13 +18,13 @@ De opzet van het hele practicum (mijlpalen, tweetallen, beoordeling) staat in he
 
 Aan het eind van deze les kan de leerling:
 
-1. het geraamte van het eigen programma laten draaien: het hoofdprogramma, voor elke functie een voorlopige versie die past bij de functiekaart, en proefgegevens;
-2. een functie afmaken en los testen met tests die vooraf zijn opgeschreven: een gewoon geval en een randgeval;
-3. bij een fout het zoekgebied aanwijzen: wat er veranderd is sinds het programma voor het laatst werkte.
+1. het geraamte van het eigen programma **laten draaien** (toepassen): het hoofdprogramma, voor elke functie een voorlopige versie die past bij de functiekaart, en proefgegevens. Je laat het zien door het programma zonder foutmelding uit te voeren en de voorlopige versie van één functie te schrijven;
+2. een functie **afmaken** en los **testen** met tests die vooraf zijn opgeschreven: een gewoon geval en een randgeval (toepassen). Je laat het zien door voor één functie twee tests met een verwachting op te schrijven en de functie daarna af te maken;
+3. bij een fout het zoekgebied **aanwijzen** (analyseren): wat er veranderd is sinds het programma voor het laatst werkte. Je laat het zien door te zeggen waar je als eerste zoekt en waarom.
 
 Waarom dit ertoe doet: een eigen programma is groter dan alles wat de leerlingen tot nu toe hebben gebouwd, en er is geen antwoordblad. Wie alles typt en dan pas uitvoert, zoekt een fout in dertig regels. Wie na elke functie test, zoekt in zes. Dat verschil bepaalt of de kern vandaag af komt.
 
-De doelen komen op slide 4, nadat de klas zelf heeft gezien bij wie de fout het snelst gevonden is. Het woord "zoekgebied" valt pas daarna.
+De doelen komen op slide 4, nadat de klas zelf heeft gezien bij wie de fout het snelst gevonden is. Het woord "zoekgebied" valt pas daarna. De slide toont per doel het werkwoord en het criterium.
 
 **Dit is een practicumles, en de tijdsverdeling wijkt af van het lesmodel.** Er komt geen nieuwe Python bij. De werkwijze is die van D1.19; nieuw zijn drie kleine ideeën die het bouwen van een eigen programma makkelijker maken (zoekgebied, proefgegevens, een randgeval als test). De instructie duurt 17 minuten, er is geen aparte begeleide inoefening op papier, en de tweetallen bouwen 27 minuten. De controle van begrip zit in drie wisbordvragen, waarvan één halverwege het bouwen, en in het aftekenen van mijlpaal 2 en 3.
 
@@ -41,6 +41,8 @@ De doelen komen op slide 4, nadat de klas zelf heeft gezien bij wie de fout het 
 | 0:30 | Controle van begrip | 11 | Wisbordvraag over de volgorde | Handen van het toetsenbord, schrijft, steekt op |
 | 0:32 | Practicum, deel 2 | 12 | Loopt rond, tekent mijlpaal 3 af met een regelvraag | Maakt de functies één voor één af en test ze |
 | 0:46 | Afsluiting | 13, 14 | Exit-ticket, huiswerk, vooruitblik | Bewaart, stuurt het programma naar de partner, vult briefje in |
+
+Het langste stuk uitleg achter elkaar is het voordoen op slide 6 en 7: 6 minuten, met een voorspelling van de klas bij klik 1 en klik 3 van slide 7.
 
 Optelling: 3 + 4 + 1 + 6 + 3 + 13 + 2 + 14 + 4 = 50 minuten.
 
@@ -62,6 +64,8 @@ Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk o
 - Wie C kiest: een kale `return` geeft ook `None`.
 - Wie D kiest, heeft de regel van D1.19 onthouden maar niet de kaart gelezen: er moet een getal uit komen. Met een tekst loopt het hoofdprogramma vast zodra het met de uitkomst wil rekenen.
 - Vervolgvraag, mondeling: "En een functie waar niets uit komt, zoals `toon_lijst`?" Die print in zijn voorlopige versie dat hij nog niet af is: `print("toon_lijst: nog niet af")`.
+
+- Ophaalvraag uit een eerdere unit (S.2), mondeling: "In S.2 voerde je het foute stappenplan van Sam uit. Hoe vond je de foute regel?" Door het plan regel voor regel uit te voeren tot het misging. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie dat niet weet, heeft nog geen manier om een fout te zoeken; dat heb ik straks nodig bij het zoekgebied.
 
 Mijn brugzin: "Vandaag doe je dit voor je eigen functiekaarten. Over tien minuten draait je programma."
 
@@ -88,6 +92,10 @@ Bewust niet in deze les:
 3. Klik 1: bij Finn is alles geel, 31 regels. "Finn weet van geen enkel stuk of het werkt." Klik 2: bij Yara alleen `tel_spullen`, 6 regels.
 4. Een leerling zegt in eigen woorden waarom Yara minder hoeft te lezen. Dan klik 3 en de naam: het zoekgebied is wat nieuw is sinds de laatste keer dat het werkte.
 
+De klas let op welke blokken geel zijn (nog niet getest) en een leerling verklaart waarom Yara minder hoeft te lezen.
+
+**Verbinding:** op slide 6 en 7 koppel ik het geraamte en de voorlopige versies aan D1.19, en bij klik 3 van slide 7 de `None` aan `print` tegenover `return` uit D1.11.
+
 Vragen die helpen: "Kan de fout bij Yara in `toon_lijst` zitten?" (bijna zeker niet: die werkte, en ze heeft hem niet veranderd), "Wat moet Finn doen om zijn zoekgebied kleiner te maken?"
 
 ## Voordoen (hardop denken)
@@ -106,11 +114,13 @@ Vragen die helpen: "Kan de fout bij Yara in `toon_lijst` zitten?" (bijna zeker n
 | 3 | Eerst vragen: "Waar zoek ik?" Dan klikken. "De rest werkte al, dus in deze zes regels. `None` ken ik uit D1.11: de functie is geëindigd zonder bij een `return` te komen. Bij een lege lijst doet de lus niets. Mijn `return` staat dus ín de lus. En bij Noor gaat hij na het eerste spul al terug. Eén oorzaak, twee fouten: regel 6 staat één stap te ver naar rechts." |
 | 4 | "Ik zet de `return` onder de lus. En dan niet alleen de test van Noor: alle drie opnieuw. 2, 0, 0. Nu is deze functie af en getest. Ik kruis hem aan op mijn werkblad, voer het hele programma nog één keer uit en bewaar." |
 
+Ik loop de code regel voor regel na en zeg de waarden hardop ("Noor: de lus pakt het eerste spul, de teller is 1, en dan staat er `return`"). De klas voorspelt bij klik 1 wat de tests moeten geven en bij klik 3 waar ik zoek, en een leerling verklaart waarom de `return` te ver naar rechts staat. Haakt een tweetal af, dan ga ik een klik terug en laat ik één test met de hand nalopen.
+
 Slotzin: "Eerst de tests opschrijven, dan uitvoeren. Dat is het hele werk van vandaag, voor elke functie opnieuw."
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag op slide 2. Bij moment 2 tot en met 4 ga ik pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag op slide 2. Bij moment 2 tot en met 4 ga ik pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaan de tweetallen aan het werk.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -141,15 +151,26 @@ Wie mijlpaal 3 in deze les niet haalt, laat hem aftekenen in D1.24 tijdens pract
 
 ## Zelfstandig werken
 
-**Slide 10 en 12, samen 27 minuten**, met de wisbordvraag van slide 11 ertussen. Alleen starten als moment 2 goed ging.
+**Slide 10 en 12, samen 27 minuten**, met de wisbordvraag van slide 11 ertussen. Begin pas als moment 2 goed ging. Ging het niet goed, dan neem ik eerst moment 2 nog eens door met een tweede voorbeeld.
 
-| Stap op het werkblad | Inhoud | Richttijd | Deel |
-| --- | --- | --- | --- |
-| 1 | Het hoofdprogramma typen, alsof de functies bestaan | 5 minuten | 1 |
-| 2 | Voor elke functie een voorlopige versie | 3 minuten | 1 |
-| 3 | Proefgegevens erin, uitvoeren, mijlpaal 2 | 5 minuten | 1 |
-| 4 | Per functie: tests opschrijven, afmaken, los testen, hele programma uitvoeren | 5 tot 7 minuten per functie | 2 |
-| 5 | Alle tests van de kern-eisen; mijlpaal 3 | 4 minuten | 2 of thuis |
+De instructie telt mee in de 27 minuten en staat ook op slide 10 en 12:
+
+- Wat: deel 1 stap 1 tot en met 3 van het werkblad, deel 2 stap 4 en 5. Havo en vwo hebben eigen basiseisen (zie Differentiatie).
+- Hoe: in het tweetal, typer en meelezer, na elke functie wisselen. De eerste twee minuten van elk deel werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: deel 1 dertien minuten, deel 2 veertien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan een ander tweetal, dan ik.
+- Het werk: een buurtweetal tekent mijlpaal 2 af, ik teken mijlpaal 3 af. Wat niet af is, is huiswerk.
+- Klaar: de eis en de test van de eerste uitbreiding uitschrijven.
+
+| Stap op het werkblad | Soort | Inhoud | Richttijd | Deel |
+| --- | --- | --- | --- | --- |
+| 1 | synthese | Het hoofdprogramma typen, alsof de functies bestaan | 5 minuten | 1 |
+| 2 | synthese | Voor elke functie een voorlopige versie | 3 minuten | 1 |
+| 3 | synthese | Proefgegevens erin, uitvoeren, mijlpaal 2 | 5 minuten | 1 |
+| 4 | synthese | Per functie: tests opschrijven, afmaken, los testen, hele programma uitvoeren | 5 tot 7 minuten per functie | 2 |
+| 5 | vastzetting | Alle tests van de kern-eisen; mijlpaal 3 | 4 minuten | 2 of thuis |
+
+Alle stappen zijn het eigen programma van het tweetal; mijn voorbeeld van de uitleenlijst op slide 7 is de demo. Wie bij moment 2 fout had, werkt de eerste minuten met mij aan stap 2, de makkelijkste stap, en gaat daarna zelfstandig verder. Ik geef opmerkingen over de aanpak, geen cijfer: bij stap 1 tot en met 3 vraag ik "Wat is jullie volgende stap?", bij stap 4 en 5 "Welke uitkomst had je vooraf opgeschreven, en hoe controleer je dat?".
 
 Haalbaarheid: het geraamte van de uitleenlijst is 22 regels. Een tweetal typt dat in 13 minuten als het ontwerp klaarligt. In deel 2 (14 minuten) komen twee functies af. De derde functie en de laatste tests zijn voor de meeste tweetallen huiswerk. Dat is zo gepland: mijlpaal 3 kan tot in D1.24.
 
@@ -175,10 +196,12 @@ Ik geef geen code. Ik wijs naar de functiekaart of naar de test.
 
 **Slide 13, 4 minuten.** Eerst bewaren en doorsturen. Dan vier vragen op een briefje, alleen, naam erop, inleveren bij de deur:
 
-1. Schrijf de voorlopige versie op van één functie uit jullie programma. (doel 1)
-2. Schrijf voor één functie twee tests op: een gewoon geval en een randgeval, met wat je verwacht. (doel 2)
-3. Je programma werkte. Je typt een nieuwe functie en nu klopt de uitvoer niet. Waar zoek je het eerst, en waarom? (doel 3)
+1. Schrijf de voorlopige versie op van één functie uit jullie programma. (doel 1, laten draaien)
+2. Schrijf voor één functie twee tests op: een gewoon geval en een randgeval, met wat je verwacht. (doel 2, testen)
+3. Je programma werkte. Je typt een nieuwe functie en nu klopt de uitvoer niet. Waar zoek je het eerst, en waarom? (doel 3, aanwijzen)
 4. Welke functies zijn af en getest? Waar liep je vast?
+
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, `print` of een tekst waar een getal moet … %, anders … %. Vraag 2: gewoon geval en randgeval met verwachting … %, twee gewone gevallen of geen verwachting … %, anders … %. Vraag 3: de nieuwe functie … %, in het hoofdprogramma of overal … %, anders … %. Is minder dan 80% goed bij vraag 3, dan begin ik de volgende les met de vraag "Wanneer werkte het voor het laatst, en wat is er sindsdien bij gekomen?" bij een fout in een eigen programma. Is minder dan 80% goed bij vraag 2, dan vraag ik aan het begin van de volgende les bij een functie naar het randgeval.
 
 Na de les sorteer ik de briefjes op vraag 4. De tweetallen die nog geen functie af hebben, bezoek ik in D1.24 het eerst. Wie bij vraag 2 twee gewone gevallen opschrijft, krijgt bij mijlpaal 3 de vraag: "Wat doet deze functie met een lege lijst?"
 
@@ -193,15 +216,22 @@ Slide 14 is de vooruitblik: de kern werkt, volgende les komt er iets bij. En dan
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Eerst alles typen, dan testen gaat sneller | Twintig nieuwe regels zonder één keer uitvoeren | Slide 3: 31 regels tegenover 6. "Wanneer werkte het voor het laatst?" |
-| Testen is kijken of het goed voelt | Klikt het menu door zonder verwachting | Slide 7, klik 1: eerst opschrijven wat je verwacht |
-| Als het gewone geval werkt, werkt het | Alleen tests met "gewone" invoer | Slide 7, klik 2: het randgeval liet een tweede fout zien |
-| De fout zit waar ik hem zie | Zoekt in het hoofdprogramma omdat daar de uitvoer verschijnt | Moment 3: zoek waar iets veranderd is |
-| Een voorlopige versie mag alles teruggeven | `return "nog niet af"` voor een functie die een getal belooft | Slide 2: de kaart bepaalt de soort |
-| Proefgegevens zijn vals spelen | "Maar de gebruiker moet het toch zelf typen?" | Proefgegevens zijn er voor het testen. Het toevoegen test je met een eigen test |
-| Na een reparatie alleen de mislukte test opnieuw doen | Voert één test uit na het herstellen | Slide 7, klik 4: alle drie opnieuw. In D1.24 wordt dit het hoofdidee |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Geraamte | geraamte | Het hoofdprogramma met voor elke functie een voorlopige versie, dat draait maar nog niets nuttigs doet | De uitleenlijst met drie voorlopige versies | Een programma met alle functies af |
+| Proefgegevens | proefgegevens | Vaste gegevens in je programma, zodat je bij een test niet alles opnieuw typt | Noor met twee spullen, Daan met één | Gegevens die de gebruiker typt |
+| Randgeval | randgeval | Een test op de rand van wat kan | `tel_spullen([], "Noor")` | `tel_spullen(spullen, "Noor")` met een gewone lijst |
+| Zoekgebied | zoekgebied | Het stuk code dat nieuw is sinds de laatste keer dat het werkte | De zes regels van `tel_spullen` | Het hele programma |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Eerst alles typen, dan testen gaat sneller | Twintig nieuwe regels zonder één keer uitvoeren | Slide 3: 31 regels tegenover 6 | "Wanneer werkte het voor het laatst?" | Hypothese |
+| Testen is kijken of het goed voelt | Klikt het menu door zonder verwachting | Slide 7, stand 0: eerst opschrijven wat je verwacht | Vraag: "Welke uitkomst had je vooraf opgeschreven?" | Hypothese |
+| Als het gewone geval werkt, werkt het | Alleen tests met "gewone" invoer; antwoord A, B of D bij moment 2 | Slide 7, klik 1: ook de rand testen | Slide 7, klik 2: het randgeval liet een tweede fout zien | Hypothese |
+| De fout zit waar ik hem zie | Zoekt in het hoofdprogramma omdat daar de uitvoer verschijnt; antwoord B of C bij moment 3 | Slide 3: wie zoekt in alles, leest 31 regels | Moment 3: zoek waar iets veranderd is | Hypothese |
+| Een voorlopige versie mag alles teruggeven | `return "nog niet af"` voor een functie die een getal belooft; antwoord D bij de ophaalvraag | Slide 2: de kaart bepaalt de soort | De functiekaart erbij pakken | Hypothese |
+| Proefgegevens zijn vals spelen | "Maar de gebruiker moet het toch zelf typen?" | Slide 6: proefgegevens zijn er om niet steeds te typen | Het toevoegen test je met een eigen test | Hypothese |
+| Na een reparatie alleen de mislukte test opnieuw doen | Voert één test uit na het herstellen | Slide 7, klik 4: alle drie opnieuw | Alle tests opnieuw laten uitvoeren | Hypothese |
 
 ## Materiaal
 
@@ -211,5 +241,6 @@ Slide 14 is de vooruitblik: de kern werkt, volgende les komt er iets bij. En dan
 - Een computer met Python per tweetal (bijvoorbeeld Thonny). Controleer vooraf hoe leerlingen een bestand naar elkaar sturen of in een gedeelde map zetten.
 - Het geraamte van de uitleenlijst klaar in de editor op het grote scherm, voor slide 6.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, mijn lijst voor de regelvragen (in de antwoorden van D1.25).
+- Het onderdeel `Zoekgebied` (slide 3) dient doel 3, het onderdeel `FunctieTest` (slide 7) dient doel 2 en de proefgegevens op slide 6 dienen doel 1.
 - Slide 3 gebruikt het eigen onderdeel `Zoekgebied`, slide 7 het eigen onderdeel `FunctieTest`, slide 5 het gedeelde onderdeel `Route` (in `addon/components/`). Het beeld hangt alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.
 - Deze les toont geen foutmelding op een slide. In de antwoorden staan een `NameError` en een `ZeroDivisionError`; de laatste regel daarvan is in elke versie van Python 3 gelijk. De uitvoer in de antwoorden is gemaakt met Python 3.13.

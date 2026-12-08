@@ -22,19 +22,19 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. een firewall met een lijst regels laten beslissen over pakketjes en zeggen wat hij niet kan zien of tegenhouden;
-2. uitleggen wat het slotje van TLS drie dingen zegt (versleuteld, niet veranderd, echte naam) en wat het niet zegt;
-3. uitleggen wat een VPN doet en bij een aanval uit L4.1 een maatregel kiezen, met de grens ervan.
+1. met een lijst firewallregels **beslissen** wat er met een pakketje gebeurt en zeggen wat een firewall niet ziet (toepassen). Je laat het zien door bij zes pakketjes de beslissing en de winnende regel te noteren (controle 2, opdracht 2a) en een eigen regel te schrijven (exit-ticket vraag 1);
+2. **uitleggen** wat het slotje van TLS belooft (versleuteld, niet veranderd, echte naam) en wat het niet zegt (begrijpen). Je laat het zien door de drie beloften en één grens te noemen (controle 3, exit-ticket vraag 2);
+3. **uitleggen** wat een VPN doet en bij een aanval uit L4.1 een maatregel **kiezen**, met de grens ervan (toepassen). Je laat het zien door te zeggen wat een VPN verandert en wat niet (controle 4, exit-ticket vraag 3) en de maatregel te kiezen die niet helpt (controle 5).
 
 Waarom dit ertoe doet: elke aanval uit L4.1 heeft een maatregel, en elke maatregel een grens. Wie de grens kent, kan een goed advies geven in de eindopdracht (L4.3).
 
-De doelen komen op slide 6, na de portier. Dat is bewust: de klas ontdekt eerst zelf dat je op de koppen kunt beslissen met regels, daarna krijgt het een naam.
+De doelen komen op slide 6, na de portier. Dat is bewust: de klas ontdekt eerst zelf dat je op de koppen kunt beslissen met regels, daarna krijgt het een naam. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over L4.1 (controle 1) | Schrijft een letter, steekt op |
+| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over L4.1 (controle 1) en een vraag over L2.1 | Schrijft een letter, steekt op |
 | 0:03 | Ontdekken | 3, 4, 5 | De portier met zes pakketjes, dan de naam firewall | Beslist in tweetallen, schrijft de regels op |
 | 0:10 | Leerdoelen | 6 | Benoemt de drie doelen en het waarom | Luistert |
 | 0:11 | Uitleg stap 1 | 7, 8 | Volgorde van regels, controle 2 | Voorspelt, schrijft, steekt op |
@@ -47,6 +47,8 @@ De doelen komen op slide 6, na de portier. Dat is bewust: de klas ontdekt eerst 
 
 Tijdsom: 3 (voorkennis) + 7 (ontdekken) + 1 (doelen) + 6 (stap 1) + 6 (stap 2) + 5 (stap 3) + 3 (voordoen) + 5 (begeleid) + 10 (zelfstandig) + 4 (afsluiting) = 50 minuten.
 
+Het langste stuk uitleg achter elkaar is stap 1 of stap 2 (slide 7 en 9): elk ongeveer 4 minuten, met een voorspelling van de klas bij elke klik. Daarna volgt een controlemoment.
+
 **Loopt de les uit:** eerst vervalt slide 10 (controle 3 over het slotje): ik zeg de grens van TLS in één zin bij slide 9. Daarna vervalt slide 12 (controle 4); de vraag staat in het exit-ticket. Dan kort ik het zelfstandig werken in tot opdracht 2. Ontdekken en exit-ticket sla ik nooit over.
 
 ## Voorkennis activeren
@@ -55,8 +57,9 @@ Tijdsom: 3 (voorkennis) + 7 (ontdekken) + 1 (doelen) + 6 (stap 1) + 6 (stap 2) +
 
 - Goed antwoord: B (integriteit).
 - Wie A kiest (vertrouwelijkheid), denkt aan lezen. Wie C kiest (beschikbaarheid), denkt aan tegenhouden: het bericht komt hier wel aan, maar anders.
-- Bij veel foute briefjes van L4.1 op vraag 1 laat ik één minuut `BriefReis` zien (slide 4 van L4.1: lezen, veranderen, vervalsen, tegenhouden met de eigenschap erbij) voor ik verder ga.
+- Bij veel foute briefjes van L4.1 op vraag 1 laat ik één minuut `BriefReis` zien (slide 5 van L4.1: lezen, veranderen, vervalsen, tegenhouden met de eigenschap erbij) voor ik verder ga.
 - Vervolgvraag, mondeling: "Welke aanval raakt de beschikbaarheid, en welke maatregel zou je daar bedenken?" Overgang: "Vandaag drie maatregelen."
+- Ophaalvraag uit een eerdere unit (L2.1), mondeling: "Hoeveel adressen heeft een netwerk met /24?" 256 (2 tot de macht 32 min 24). Ik wacht minstens drie seconden, kies een leerling met een naamstokje en laat een tweede leerling het antwoord in eigen woorden herhalen. Wie 24 zegt, leest /24 als een aantal; ik herhaal in één zin dat n het aantal vaste bits is. Opdracht 2e heeft dit nodig.
 
 ## Uitleg in kleine stappen
 
@@ -75,6 +78,10 @@ Elke stap brengt één nieuw idee. Tussen de stappen doet de leerling iets.
 2. Slide 4, 5 minuten: zes pakketjes en de wens van de school (iedereen mag de beveiligde site, alleen 10.0.0.5 mag beheren, de rest niet). In tweetallen schrijft elke leerling per pakketje toelaten of blokkeren op het wisbordje, en daarna de regels die hij gebruikte. Dan klik ik de besluiten één voor één en laat de klas eerst tonen.
 3. Slide 5: "Een firewall beslist met regels over de koppen." Een leerling noemt de onderste regel: "al het andere blokkeren".
 
+Bij de demo's zeg ik vooraf waarop de klas let en laat ik achteraf een leerling verklaren. Slide 7: let op de eerste regel die past; een leerling verklaart waarom pakketje 4 bij regel 3 uitkomt. Slide 9: let op welke belofte bij welke aanval uit L4.1 hoort; een leerling verklaart wat het slotje van een nepsite wel en niet zegt. Slide 11: let op wie het verkeer nog kan lezen; een leerling verklaart waarom een VPN je niet anoniem maakt.
+
+**Verbinding:** op slide 9 (klik 3) verbind ik het slotje met L2.2: een naam wordt via DNS een adres, maar het certificaat hoort bij de naam. Op slide 13 pas ik de vier vragen toe op Daan op de café-wifi, het geval van L4.1.
+
 Vragen die helpen: "Welke regel gebruikte je bij pakketje 4?", "Wat doe je met een pakketje waar je geen regel voor hebt?", "Welke koppen lees je, en welke kop niet (toepassing)?"
 
 ## Voordoen (hardop denken)
@@ -92,7 +99,7 @@ Afsluitende zin: "Dreiging, maatregel, wat dekt het, wat niet. Die vier vragen g
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje; ik ga pas verder als ongeveer 80% het goed heeft.
+Vijf controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje; ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort, voordat het zelfstandig werken begint.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -113,18 +120,29 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 15, 10 minuten.** Alleen starten als moment 4 en 5 goed gingen. Anders eerst 1d samen en de tijd inkorten tot 6 minuten.
+**Slide 15, 10 minuten.** Begin pas als moment 4 en 5 goed gingen. Anders eerst 1d samen doen en de tijd inkorten tot 6 minuten.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 2a tot en met d | Firewall: zes pakketjes, een regel toevoegen, volgorde | in de les | in de les | 5 |
-| 2e | Firewallregel met een netwerk (/24, L2.1) | huiswerk | huiswerk | 2 |
-| 3 | Het slotje: wat weet Sam zeker, wat niet | in de les | in de les | 4 |
-| 4 | VPN: wie ziet wat, wanneer wel of niet | huiswerk | huiswerk | 4 |
-| 5 | Python: de firewall als functie | extra | extra | 15 (computer, opstarten meegeteld) |
-| 6 | Waarom kan een tussenman geen certificaat krijgen (vwo) | niet | huiswerk | 6 |
+De instructie telt mee in de tien minuten en staat ook op de slide:
 
-Huiswerk: havo opdracht 2e en 4, ongeveer 6 minuten. Vwo opdracht 2e, 4 en 6, ongeveer 12 minuten. Opdracht 5 is extra en heeft een computer nodig.
+- Wat: opdracht 2a tot en met 2d en 3, voor havo en vwo.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: tien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 2e, of opdracht 5 als je een computer hebt.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 2a tot en met d | vastzetting | Firewall: zes pakketjes, een regel toevoegen, volgorde | in de les | in de les | 5 |
+| 2e | verdieping | Firewallregel met een netwerk (/24, L2.1) | huiswerk | huiswerk | 2 |
+| 3 | vastzetting | Het slotje: wat weet Sam zeker, wat niet | in de les | in de les | 4 |
+| 4 | vastzetting | VPN: wie ziet wat, wanneer wel of niet | huiswerk | huiswerk | 4 |
+| 5 | synthese | Python: de firewall als functie | extra | extra | 15 (computer, opstarten meegeteld) |
+| 6 | verdieping | Waarom kan een tussenman geen certificaat krijgen (vwo) | niet | huiswerk | 6 |
+
+Huiswerk: havo opdracht 2e en 4, ongeveer 6 minuten. Vwo opdracht 2e, 4 en 6, ongeveer 12 minuten. Opdracht 5 is extra en heeft een computer nodig. De opdracht laat code lezen en schrijven: a is traceren en schrijven (voorspel de uitvoer, schrijf `beslis`), b is uitleggen en c is schrijven.
+
+Wie bij moment 4 of 5 onder de balk zat, werkt eerst met mij aan 1d, de makkelijkste opdracht van deze les, en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 vraag ik "Hoe controleer je dat?", bij opdracht 3 "Wat is je volgende stap?".
 
 ## Afsluiting (exit-ticket)
 
@@ -135,7 +153,7 @@ Huiswerk: havo opdracht 2e en 4, ongeveer 6 minuten. Vwo opdracht 2e, 4 en 6, on
 3. Wat verandert er door een VPN, en wat niet? (doel 3)
 4. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 3. In L4.3 komt elke maatregel terug in het advies, en bij te veel foute antwoorden herhaal ik daar de vier vragen van slide 13.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: goed … %, fout … %. Vraag 3: goed … %, fout … %. In L4.3 komt elke maatregel terug in het advies. Is bij een vraag minder dan 80% goed, dan neem ik aan het begin van L4.3 één minuut voor de vier vragen van slide 13 en het antwoord op die vraag, voordat de ophaalvraag begint.
 
 **Slide 17, vooruitblik.** "Ontwerp zelf een netwerk, en beveilig het." L4.3 is de eindopdracht en begint met een ophaalvraag op de vier vragen van de voordoen (dreiging, maatregel, wat dekt het, wat niet).
 
@@ -144,26 +162,32 @@ Na de les sorteer ik de briefjes op vraag 3. In L4.3 komt elke maatregel terug i
 - **Havo:** met regels beslissen, de drie beloften van het slotje, de tunnel van een VPN, en per aanval één maatregel met één grens.
 - **Vwo:** daarnaast waarom een certificaat een tussenman tegenhoudt (opdracht 6, met de publieke en private sleutel uit E2.2), en bij elk advies meer dan één maatregel afwegen.
 - **Sneller klaar (beide):** opdracht 5, de firewall als Python-functie.
-- **Meer steun nodig:** de vier vragen op een hulpkaartje; opdracht 1d samen met mij.
+- **Meer steun nodig:** de vier vragen op een kaartje naast het werkblad; opdracht 1d samen met mij.
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| De meest precieze regel wint | Antwoord D bij moment 2 | Slide 7: de eerste die past wint, de volgorde is alles |
-| Een firewall ziet wat er in een pakketje zit | "Dan ziet hij toch dat het een virus is" | Hij leest de koppen internet en transport (L1.2); het bericht zit in de laag toepassing en is bij HTTPS versleuteld |
-| Een slotje betekent dat de site te vertrouwen is | Antwoord A bij moment 3 | Slide 9, klik 4: een nepsite kan een slotje hebben |
-| Het certificaat hoort bij het adres, dus een ander adres is niet erg | "De tussenman stuurt mij naar zijn adres" | Slide 9, klik 3: het certificaat hoort bij de naam; een ander adres met die naam krijgt geen geldig certificaat |
-| Een VPN maakt je onzichtbaar | Antwoord B bij moment 4 | Slide 11, klik 2: het vertrouwen verschuift |
-| Één maatregel lost alles op | "Ik zet een firewall en dan is het veilig" | De vier vragen: wat dekt het, wat niet? |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Firewall | firewall | Een lijst regels over de koppen internet en transport; de eerste regel die past, beslist | Poort 22 alleen toelaten voor 10.0.0.5 | Een programma dat in het bericht naar virussen zoekt |
+| Slotje | slotje (TLS) | Belooft drie dingen: versleuteld, niet veranderd, de naam klopt | `https://` met een certificaat op de naam van de bank | Een bewijs dat de site te vertrouwen is |
+| VPN | VPN | Een versleutelde tunnel naar een server van de VPN-aanbieder | Op café-wifi alles door de tunnel naar school | Een middel om anoniem te worden |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| De meest precieze regel wint | Antwoord D bij moment 2 | Slide 7: bij elk pakketje eerst voorspellen welke regel past | Slide 7: de eerste die past wint, de volgorde is alles | Hypothese |
+| Een firewall ziet wat er in een pakketje zit | "Dan ziet hij toch dat het een virus is" | Slide 3: de portier leest alleen de koppen | Hij leest de koppen internet en transport (L1.2); het bericht zit in de laag toepassing en is bij HTTPS versleuteld | Hypothese |
+| Een slotje betekent dat de site te vertrouwen is | Antwoord A bij moment 3 | Slide 9: eerst voorspellen wat het slotje betekent | Slide 9, klik 4: een nepsite kan een slotje hebben | Hypothese |
+| Het certificaat hoort bij het adres, dus een ander adres is niet erg | "De tussenman stuurt mij naar zijn adres" | Slide 9, klik 3: de naam uit L2.2 erbij halen | Slide 9, klik 3: het certificaat hoort bij de naam; een ander adres met die naam krijgt geen geldig certificaat | Hypothese |
+| Een VPN maakt je onzichtbaar | Antwoord B bij moment 4 | Slide 11: eerst voorspellen wie nu je sites ziet | Slide 11, klik 2: het vertrouwen verschuift | Hypothese |
+| Één maatregel lost alles op | "Ik zet een firewall en dan is het veilig"; of antwoord A of B bij moment 5 | Slide 13: elke keer de vierde vraag "wat niet?" | De vier vragen: wat dekt het, wat niet? | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- L4.2` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Computers met Python voor opdracht 5 (mag huiswerk zijn).
-- Slide 7, 9 en 11 gebruiken de eigen onderdelen `FirewallSpoor`, `SlotBeeld` en `Tunnel`. Het beeld hangt alleen aan het kliknummer, dus vooruit, terug en springen geven hetzelfde.
+- Wisbordjes en stiften (de controlemomenten bij doel 1 tot en met 3), briefjes voor het exit-ticket (alle doelen).
+- Computers met Python voor opdracht 5 (doel 1, mag huiswerk zijn).
+- Slide 7, 9 en 11 gebruiken de eigen onderdelen `FirewallSpoor` (doel 1), `SlotBeeld` (doel 2) en `Tunnel` (doel 3). Het beeld hangt alleen aan het kliknummer, dus vooruit, terug en springen geven hetzelfde.
 - De adressen zijn verzonnen: 203.0.113.x, 198.51.100.x en 192.0.2.x zijn de bereiken die in RFC 5737 voor voorbeelden zijn gereserveerd, 10.0.0.x is een intern bereik. De poorten 22, 80, 443 en 3389 zijn de gangbare nummers (IANA).
 - Bronnen voor de docent: RFC 8446 (TLS 1.3, 2018) voor TLS; NIST SP 800-77 (richtlijn voor VPN, 2005, nakijken: actuele versie) voor het begrip VPN. nakijken: de leerlingtekst blijft op hoofdlijnen.
 - Deze les toont geen foutmelding. Opdracht 5 draait op elke Python 3.

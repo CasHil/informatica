@@ -4,6 +4,8 @@ Namen: ............................................ en .........................
 
 Dit werkblad is je dossier. Je bewaart het, vult het in deze les in, maakt het thuis af en neemt het mee naar O3.3, de eindopdracht. De apps in de opdrachten zijn verzonnen. `klikbaar.html` en `prototype.py` bevatten als voorbeeld de app Leenbox uit O2.3.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## De planning en de mijlpalen
 
 | Mijlpaal | Wanneer | Wat moet er liggen | Wie tekent af | Afgetekend |

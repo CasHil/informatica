@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Drie dingen die je nodig hebt:
 
 - Een adres met streep, zoals `10.4.8.77/22`, heeft een **netwerkdeel** (de eerste 22 bits) en een **apparaatdeel** (de rest).
@@ -110,7 +112,7 @@ Het adres is `10.4.8.77/22`. Het derde getal is 8, in bits `00001000`.
 
 Je hebt een computer met Python nodig. De module `ipaddress` zit in Python zelf.
 
-**a.** Voorspel wat dit afdrukt en voer het dan uit.
+**a.** (traceren) Voorspel wat dit afdrukt en voer het dan uit.
 
 ```python
 import ipaddress
@@ -122,7 +124,7 @@ print(ipaddress.ip_address("10.4.10.200") in netwerk)
 print(ipaddress.ip_address("10.4.12.1") in netwerk)
 ```
 
-**b.** Dit programma kiest de route uit opdracht 1. Voorspel de uitvoer en voer het uit. Voeg daarna de regel `"10.4.9.0/24": "R5"` toe. Waar gaat 10.4.9.1 nu heen?
+**b.** (traceren) Dit programma kiest de route uit opdracht 1. Voorspel de uitvoer en voer het uit. Voeg daarna de regel `"10.4.9.0/24": "R5"` toe. Waar gaat 10.4.9.1 nu heen?
 
 ```python
 import ipaddress
@@ -142,4 +144,4 @@ def kies(adres):
 print(kies("10.4.8.200"), kies("10.4.9.1"), kies("10.7.7.7"), kies("198.51.100.77"))
 ```
 
-**c.** Leg in één zin uit wat de regel `netwerk.prefixlen > beste.prefixlen` doet.
+**c.** (uitleggen) Leg in één zin uit wat de regel `netwerk.prefixlen > beste.prefixlen` doet.

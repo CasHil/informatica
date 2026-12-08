@@ -31,6 +31,7 @@ Uit L1.2. Schrijf de letter op je wisbordje.
 VOORKENNIS (0:00 tot 0:04). Ophalen uit L1.2: de reis van het pakketje. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is A (verbinding). Wie B kiest, denkt dat het adres onderweg verandert: de kop internet blijft gelijk tot de server. Wie C of D kiest, ziet niet welke kop over de volgende buur gaat.
 L1.2 beloofde: wie op het exit-ticket "internet" schreef, krijgt nu één minuut herhaling. Laat dan L1.2 slide 10 zien (klik 1 en 2) en zeg: "De router vervangt alleen de kop verbinding."
+Tweede ophaalvraag, mondeling, uit C4.8: "Bij 1000101 hoort even pariteit. Welk bit komt erbij?" Wacht minstens drie seconden en kies de leerling met een naamstokje. Goed: 1 (er zijn drie enen, met dit bit vier). Zegt de leerling 0, dan telde hij de enen niet; ik laat het op het bord zien. Ik gebruik dit straks: ook een ontvanger moet kunnen merken dat er iets mis is.
 Zeg na de klik: "Die reis ging goed. Vandaag gaat het mis: wat als een pakketje onderweg zoekraakt? Dat gaan jullie zelf uitzoeken."
 -->
 
@@ -106,15 +107,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen hoe verlies wordt hersteld
-- Tellen wat de zender verstuurt
-- Kiezen tussen betrouwbaar en snel
+- Uitleggen: wat zender en ontvanger doen
+- Tellen: hoeveel stukken de zender verstuurt
+- Kiezen: TCP of UDP, met een reden
 
 </Stagger>
 
 <!--
 DOELEN (0:15 tot 0:16). De doelen komen bewust na het spel: de leerlingen hebben net zelf een bevestiging bedacht.
 Waarom dit ertoe doet: elke foto, elke pagina en elk bericht komt over een net dat dingen kwijtraakt. Wie weet hoe dat wordt hersteld, snapt ook waarom het soms even stilvalt.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Doel 1 wordt gecontroleerd bij controle 1 en 2 en in het exit-ticket (vraag 1), doel 2 bij controle 3 en in het exit-ticket (vraag 2), doel 3 bij controle 4 en in het exit-ticket (vraag 3).
 -->
 
@@ -127,7 +129,7 @@ clicks: 5
 <Herstel scenario="een" />
 
 <!--
-UITLEG stap 1 (0:16 tot 0:20). Eén nieuw idee: bevestiging, time-out en opnieuw sturen samen herstellen het verlies. De zender stuurt het woord KANAAL in zes stukken. Eén klik per stap. Voor elke klik vraag ik: "Wat gebeurt er nu?" De klas voorspelt.
+UITLEG stap 1 (0:16 tot 0:20). Eén nieuw idee: bevestiging, time-out en opnieuw sturen samen herstellen het verlies. De zender stuurt het woord KANAAL in zes stukken. Eén klik per stap. Voor elke klik vraag ik: "Wat gebeurt er nu?" De klas voorspelt. De klas let op wat de zender wel en niet ziet. Na klik 4 verklaart een leerling waarom alleen stuk 2 opnieuw gaat. Ik zeg erbij: wat jullie in ronde 2 terugstuurden, heet nu bevestiging.
 Klik 1: de zender stuurt alle zes en wacht op een bevestiging per stuk.
 Klik 2: stuk 2 raakt kwijt. De ontvanger heeft vijf stukken en een gat.
 Klik 3: de ontvanger bevestigt de vijf stukken die hij heeft. Het gat blijft een gat.
@@ -160,7 +162,7 @@ clicks: 7
 <Herstel scenario="twee" />
 
 <!--
-VOORDOEN, hardop denken (0:21 tot 0:26). Dezelfde zes stukken, nu raakt ook een bevestiging kwijt. Eén klik per denkstap. Voor elke klik vraag ik: "Wat denk je dat er nu gebeurt?"
+VOORDOEN, hardop denken (0:21 tot 0:26). Dezelfde zes stukken, nu raakt ook een bevestiging kwijt. Eén klik per denkstap. Voor elke klik vraag ik: "Wat denk je dat er nu gebeurt?" De klas let op wat de zender wel en niet ziet. Na klik 5 verklaart een leerling waarom de zender beide stukken opnieuw stuurt.
 Klik 1: "De zender stuurt alle zes en wacht."
 Klik 2: "Stuk 2 raakt zoek. Dat gaat net als zonet."
 Klik 3: "De ontvanger bevestigt vijf stukken. Maar kijk: de bevestiging van stuk 5 raakt zoek. Dat stuk is wel aangekomen."
@@ -235,7 +237,7 @@ class: cols-2-slide
 
 <!--
 UITLEG stap 3 (0:29 tot 0:31). Eén nieuw idee: de laag transport heeft twee protocollen, en je kiest wat bij de toepassing past. TCP is wat we net zagen: bevestigen, wachten, opnieuw sturen. UDP stuurt en vergeet.
-Eerst links, dan na de klik rechts. Vraag voor de klik: "Zou je altijd TCP willen?" Laat een paar leerlingen antwoorden, dan klikken.
+Eerst links, dan na de klik rechts. Ik zeg: TCP is wat we net zagen (de brug naar slide 8); UDP lijkt op telefoneren. Vraag voor de klik: "Zou je altijd TCP willen?" Laat een paar leerlingen antwoorden, dan klikken.
 Vergelijk met telefoneren tegenover een aangetekende brief: bij de brief weet je zeker dat het aankomt, bij een gesprek is een kwijt woord minder erg dan wachten.
 Wat er bewust niet bij komt: hoe UDP of TCP verder is opgebouwd, en wat de app doet met de gaten.
 -->
@@ -265,17 +267,24 @@ Minder dan 80% goed: nog één rij op het bord: "een foto versturen".
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Begin met opdracht 1: een tijdlijn lezen
-- Havo: opdracht 2 en 3
-- Vwo: opdracht 3 en 4
-- Klaar? Ga naar opdracht 5 (computer)
+- Havo: 1, 2, 3
+- Vwo: 1, 3, 4
+- Alleen. Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 5 (computer). Ik kijk mee.
+
+</div>
 
 <Timer :minuten="13" />
 
 <!--
-ZELFSTANDIG WERKEN (0:33 tot 0:46). Alleen starten als controle 2 tot en met 4 goed gingen.
+ZELFSTANDIG WERKEN (0:33 tot 0:46). Begin pas als controle 2 tot en met 4 goed gingen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5).
 Opdracht 1 voor iedereen (3 minuten). Havo daarna opdracht 2 (4 minuten) en 3 (3 minuten). Vwo slaat 2 over, doet 3 (3 minuten) en 4 (5 minuten).
-Ik loop eerst langs de leerlingen die bij controle 1, 2 of 3 twijfelden.
+Ik loop eerst langs de leerlingen die bij controle 1, 2 of 3 twijfelden. Wie onder de balk bleef, werkt eerst met mij aan opdracht 1. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?", en geef geen cijfer.
 Huiswerk: opdracht 5 (computer) voor allebei; havo doet a en b, vwo ook c.
 -->
 
@@ -291,7 +300,7 @@ Huiswerk: opdracht 5 (computer) voor allebei; havo doet a en b, vwo ook c.
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 Hij wacht (time-out) en stuurt het stuk opnieuw. 2 Zes plus stuk 2 en stuk 4 opnieuw is 8. 3 Bijvoorbeeld videobellen of een online spel: een stukje dat te laat komt is niets meer waard, wachten is erger dan een gat.
-Vraag 1 hoort bij doel 1, vraag 2 bij doel 2, vraag 3 bij doel 3. Ik sorteer de briefjes na de les op vraag 2: wie 7 schrijft, telt het stuk bij de verloren bevestiging niet mee: de zender weet niet dat dat stuk wel aankwam.
+Vraag 1 hoort bij doel 1, vraag 2 bij doel 2, vraag 3 bij doel 3. Na de les noteer ik per vraag het percentage goed. Wie 7 schrijft, telt het stuk bij de verloren bevestiging niet mee: de zender weet niet dat dat stuk wel aankwam. Heeft minder dan 80% vraag 2 goed, dan begin ik L1.4 met één extra telopgave.
 -->
 
 ---

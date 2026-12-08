@@ -35,11 +35,11 @@ Elk argument heeft een zwak punt, dat de andere kant kan noemen. Dit zijn voorbe
 
 ## Deel B
 
-**Opdracht 1.** Eigen antwoord. Een goed antwoord: een standpunt, een kaart (of een eigen argument) en een reden die niet alleen de kaart herhaalt. Fout: "omdat ik het vind".
+**Opdracht 1 (I).** Eigen antwoord. Een goed antwoord: een standpunt, een kaart (of een eigen argument) en een reden die niet alleen de kaart herhaalt. Fout: "omdat ik het vind".
 
-**Opdracht 2.** Eigen antwoord. Een goed antwoord noemt het sterkste argument van de andere kant en zegt eerlijk wat het nog niet wegneemt, of wat de leerling zou overtuigen. Wie schrijft "niets overtuigt mij": vraag naar een geval waarin de andere kant wel gelijk zou hebben.
+**Opdracht 2 (I).** Eigen antwoord. Een goed antwoord noemt het sterkste argument van de andere kant en zegt eerlijk wat het nog niet wegneemt, of wat de leerling zou overtuigen. Wie schrijft "niets overtuigt mij": vraag naar een geval waarin de andere kant wel gelijk zou hebben.
 
-**Opdracht 3.**
+**Opdracht 3 (T2).**
 
 | | V3 | T2 |
 | --- | --- | --- |
@@ -49,18 +49,24 @@ Elk argument heeft een zwak punt, dat de andere kant kan noemen. Dit zijn voorbe
 
 Een goed antwoord noemt een meting die verschilt van de bewering, bijvoorbeeld "vond het leuk" apart van "bleef kijken", en een andere verklaring.
 
-**Opdracht 4 (vwo).** Eigen antwoord. Beoordeel:
+**Opdracht 4 (vwo, I).** Eigen antwoord. Beoordeel:
 
 1. Een keuze met wie wint en verliest. Bijvoorbeeld a: het bedrijf en de baas winnen, gebruikers die ophef lastig vinden verliezen. c verlaagt de kijktijd en daarmee de opdracht, dus je moet je baas overtuigen. Eigen belang: je baan, je bonus, of niet willen meewerken.
 2. Een concrete app en een echte reden, bijvoorbeeld "de volgende video start vanzelf" of "mijn vrienden zitten erop".
 3. Consistent of niet: beide zijn goed als de leerling het ziet. Bijvoorbeeld: "Ik vind sturing op kijktijd ongewenst, maar ik zou zelf nooit stoppen." Dat is geen fout, het is de les: wat je vindt en wat je doet, kunnen verschillen. Dat is kritisch naar eigen handelen kijken (A4).
 
-## Deel C (opdracht 5)
+## Deel C (opdracht 5, T2)
 
 Eigen antwoord. Een goed antwoord voorspelt de balken. Bij "elk onderwerp even vaak" blijven alle balken op 17% (33% passend), omdat niets de feed meer verschuift. Het doel verdient waarschijnlijk minder als kijktijd daalt. Wie "wat je vrienden delen" kiest, ziet dat de vraag verschuift: wie bepaalt dan wat er gedeeld wordt?
 
 ## Exit-ticket
 
-1. De feed laat meer zien van wat het langst vasthoudt (bijvoorbeeld ophef), omdat de app verdient aan elke advertentie die je ziet.
-2. Het is een claim, geen feit. Je toetst met een meting (bijvoorbeeld het aantal verschillende onderwerpen dat mensen zien, voor en na) en onderzoekers zijn het er niet over eens.
-3. Eigen antwoord: een standpunt, een argument ervoor, en het sterkste argument ertegen. Zelfde of veranderd mag allebei.
+1. (doel 1, T1) De feed laat meer zien van wat het langst vasthoudt (bijvoorbeeld ophef), omdat de app verdient aan elke advertentie die je ziet.
+2. (doel 2, T2) Het is een claim, geen feit. Je toetst met een meting (bijvoorbeeld het aantal verschillende onderwerpen dat mensen zien, voor en na) en onderzoekers zijn het er niet over eens.
+3. (doel 3, I) Eigen antwoord: een standpunt, een argument ervoor, en het sterkste argument ertegen. Zelfde of veranderd mag allebei.
+
+Veelgemaakte fouten:
+
+- Vraag 1: alleen "hij laat meer zien" zonder te zeggen waarom, of alleen het verdienmodel zonder wat er in de feed verandert.
+- Vraag 2: "ja, het is een feit" of "nee, het is onzin" zonder een meting, of "gevaarlijk" meten zonder te zeggen wat dat is.
+- Vraag 3: een standpunt zonder het sterkste argument van de andere kant, of alleen "omdat ik het vind".

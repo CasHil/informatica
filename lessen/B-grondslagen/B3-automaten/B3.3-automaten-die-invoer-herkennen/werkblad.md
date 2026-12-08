@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Een automaat **accepteert** een woord als je na het laatste symbool in een **eindtoestand** (dubbele cirkel, ook "de ring") staat. Anders **wijst hij het woord af**. Het lege woord (geen enkel symbool) laat je in de begintoestand.
 
 ## Opdracht 1: waar zet je de ring?

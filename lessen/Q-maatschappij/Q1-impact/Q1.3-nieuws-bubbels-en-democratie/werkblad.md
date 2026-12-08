@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 De groep van 36, de gemeente Lindeveen, de burgemeester, de app en alle personen op dit blad zijn verzonnen. De getallen komen uit een speelgoedmodel.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: het nepbericht en de correctie
 
 **a.** Voorspelling vóór de klas kijkt: wie bereikt na acht rondes meer mensen? Mijn letter: ........ (A: het nepbericht, B: de correctie, C: evenveel, D: geen van beide)

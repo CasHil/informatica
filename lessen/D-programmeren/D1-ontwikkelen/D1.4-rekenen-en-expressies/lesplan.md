@@ -16,13 +16,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. de uitkomst voorspellen van een som met `+`, `-`, `*`, `/`, `//`, `%` en `**`, en daarbij zeggen of het een heel getal of een kommagetal is;
-2. een expressie met meerdere tekens stap voor stap uitrekenen in de volgorde van Python, en haakjes zetten om die volgorde te veranderen;
-3. `//` en `%` gebruiken om een aantal te verdelen in hele keren en een rest, zoals minuten in uren en minuten.
+1. de uitkomst van een som met `+`, `-`, `*`, `/`, `//`, `%` en `**` **voorspellen**, en daarbij zeggen of het een heel getal of een kommagetal is (toepassen). Je laat het zien door de uitkomst en het type op te schrijven;
+2. een expressie met meerdere tekens stap voor stap **uitrekenen** in de volgorde van Python, en haakjes zetten om die volgorde te veranderen (toepassen). Je laat het zien door elke stap op een nieuwe regel te schrijven;
+3. een aantal **verdelen** in hele keren en een rest met `//` en `%`, zoals minuten in uren en minuten (toepassen). Je laat het zien door voor 135 minuten de expressies voor de uren en de minuten te schrijven.
 
 Waarom dit ertoe doet: elk programma rekent. Een prijs met korting, een score, de tijd die nog over is. Python rekent precies volgens vaste regels en doet wat er staat, niet wat je bedoelt. Wie de regels kent, schrijft sommen die kloppen, en ziet waarom een gemiddelde van 7, 8 en 6 ineens 17 is.
 
-De doelen komen op slide 6, na de puzzel met de filmmarathon. Dat is een bewuste keuze: de leerlingen hebben "hoe vaak past het" en "wat blijft over" dan zelf nodig gehad, daarna krijgen die twee hun teken.
+De doelen komen op slide 6, na de puzzel met de filmmarathon. Dat is een bewuste keuze: de leerlingen hebben "hoe vaak past het" en "wat blijft over" dan zelf nodig gehad, daarna krijgen die twee hun teken. De slide toont per doel het werkwoord en het criterium. Elk doel wordt na de uitleg gecontroleerd op hetzelfde niveau: doel 1 bij moment 2 en 4, doel 2 bij moment 3, 4 en 5, doel 3 bij moment 1; alle drie in het exit-ticket.
 
 ## Lesverloop in één oogopslag
 
@@ -43,6 +43,8 @@ De doelen komen op slide 6, na de puzzel met de filmmarathon. Dat is een bewuste
 
 De tijden tellen op tot 50 minuten: 3 + 8 + 1 + 2 + 3 + 6 + 4 + 1 + 3 + 5 + 10 + 4. De les is vol: zeven tekens, de volgorde en het woord expressie. Loopt hij uit, dan kort ik slide 15 in tot de eerste twee klikken en de zin "eerst uitrekenen, dan bewaren", en komt 1b van de begeleide inoefening te vervallen. Het zelfstandig werken en het exit-ticket kort ik niet in.
 
+Het langste stuk uitleg achter elkaar loopt van slide 9 tot en met 13 (0:17 tot 0:27): 10 minuten, met een wisbordvraag op slide 10 en een voorspelling bij elke klik.
+
 ## Voorkennis activeren
 
 **Slide 2, 3 minuten.** Eén ophaalvraag uit D1.3. Je typt 7. Wat komt er op het scherm?
@@ -60,6 +62,8 @@ Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk o
 - Wie A (`77`) kiest, slaat regel 2 over: zonder `int()` was het 77 geweest. Vraag: "Welk type zit er in het vakje getal?"
 - Wie D (een foutmelding) kiest, haalt het door elkaar met tekst plus getal.
 - Vervolgvraag, mondeling: "Welke som kan dit programma nog meer, behalve optellen?" Geen: tot nu toe kennen we alleen de plus.
+- De opener is een traceervraag over code. Wie hier fout zit, is nog niet klaar voor sommen met meer tekens.
+- Tweede vraag, mondeling, uit S.2 (een eerdere unit): "In S.2 voerde je het stappenplan stap voor stap uit. Wat deed je na elke stap met de plek van de robot?" Je schrijft de nieuwe plek op en gaat verder met die plek. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Zegt iemand dat hij alles in één keer deed, dan weet ik dat stap voor stap uitrekenen (slide 10 en 12) extra aandacht nodig heeft. Brug: "Python rekent ook stap voor stap uit."
 
 Daarna de filmmarathon (slide 3): die haalt voorkennis van buiten de informaticales op. Iedereen kan 200 minuten omrekenen naar uren en minuten, en iedereen heeft op de basisschool gedeeld met rest.
 
@@ -84,13 +88,17 @@ Slide 9 brengt geen idee maar twee tekens: keer is `*` en een macht is `**`. Het
 3. Slide 5. De balk van 200 minuten. Klik 1 tot en met 3: steeds een heel uur eraf, ik vraag telkens "past er nog een in?". Klik 4: 20 over.
 4. Nu pas de namen: klik 5 (`200 // 60` is 3) en klik 6 (`200 % 60` is 20).
 
+**Verbinding:** op slide 5 (klik 5 en 6) koppel ik de balk aan `//` en `%`: dezelfde verdeling in twee weergaven, plaatje en code. Op slide 15 koppel ik de expressie aan `x = x + 1` uit D1.2: eerst rechts uitrekenen, dan bewaren (van de vorige les naar deze).
+
+Voor klik 1 van slide 5 voorspelt de klas hoeveel hele uren erin passen. Ik zeg waar ze op let: wat er over is als er geen heel uur meer in past. Een leerling verklaart waarom er twee antwoorden zijn.
+
 Ik zeg tot klik 5 van slide 5 niets over `//` of `%`. Vragen die helpen: "Hoe wist je dat het geen 4 uur was?", "Wat doe je met die laatste 20?"
 
 Over de 5 aan het eind van `3.3333333333333335`: dat is een afrondverschil van de computer. Wie ernaar vraagt, krijgt als antwoord dat de computer een kommagetal met een beperkt aantal cijfers bewaart. Meer niet.
 
 ## Voordoen (hardop denken)
 
-**Slide 10, 3 minuten.** `2 + 3 * 4`. De klas kiest eerst op het wisbordje: 20 of 14. Elke stap is twee klikken: eerst licht het stuk op dat aan de beurt is, dan komt de kortere som eronder.
+**Slide 10, 3 minuten.** Ik loop de som stap voor stap na en noem elke tussenwaarde hardop. Haken leerlingen af (ze kiezen bij het wisbordje nog 20), dan loop ik de som nog eens na met een leerling die het stuk aanwijst dat aan de beurt is. `2 + 3 * 4`. De klas kiest eerst op het wisbordje: 20 of 14. Elke stap is twee klikken: eerst licht het stuk op dat aan de beurt is, dan komt de kortere som eronder.
 
 | Klik | Wat ik zeg |
 | --- | --- |
@@ -130,7 +138,7 @@ Ik benoem expliciet: bij twijfel zet je haakjes. Te veel haakjes is nooit fout.
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf momenten waarop iedereen antwoordt. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij moment 3 is een fout antwoord het begin van de uitleg en geldt die norm niet. Bij moment 2 geldt hij voor de rijen 1, 3 en 4; rij 2 is de verrassing.
+Vijf momenten waarop iedereen antwoordt. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken. Bij moment 3 is een fout antwoord het begin van de uitleg en geldt die norm niet. Bij moment 2 geldt hij voor de rijen 1, 3 en 4; rij 2 is de verrassing.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -143,7 +151,7 @@ Vijf momenten waarop iedereen antwoordt. Bij elk moment geldt dezelfde regel: ie
 **Begeleide inoefening (slide 16, 5 minuten), werkblad opdracht 1.** Vier sommen uitrekenen zoals Python: elke stap op een nieuwe regel, het stuk dat aan de beurt is onderstreept.
 
 - 1a (`20 - 4 * 3`): ik schrijf de regels op het bord, de klas zegt voor (ik doe, jullie helpen).
-- 1b (`(20 - 4) * 3`) en 1c (`17 // 5 + 17 % 5`): in tweetallen (wij doen).
+- 1b (`(20 - 4) * 3`) en 1c (`17 // 5 + 17 % 5`): in tweetallen (wij doen). Ik stel de tweetallen samen; de een zegt hardop welk stuk aan de beurt is, de ander schrijft.
 - 1d (`1 + 2 ** 3 / 4`): alleen (jij doet).
 - Na 1d op het wisbordje: de uitkomst.
 
@@ -163,54 +171,69 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 17, 10 minuten.** Alleen starten als moment 4 en 5 goed gingen. Anders eerst opdracht 1d klassikaal en de tijd voor zelfstandig werken inkorten: iedereen doet dan alleen opdracht 3.
+**Slide 17, 10 minuten.** Begin pas als moment 4 en 5 goed gingen. Anders doe ik eerst opdracht 1d klassikaal en kort ik de tijd voor zelfstandig werken in: iedereen doet dan alleen opdracht 3.
 
-| Opdracht | Inhoud | Havo | Vwo |
-| --- | --- | --- | --- |
-| 2 | Negen sommen voorspellen, met het type (papier) | in de les | overslaan |
-| 3 | Programma: minuten omrekenen naar uren en minuten | in de les | in de les |
-| 4 | Haakjes zetten zodat de uitkomst klopt (papier) | in de les beginnen, thuis afmaken | in de les |
-| 5 | Seconden omrekenen naar uren, minuten en seconden; even en oneven met `%` | extra | 5a in de les, 5b en 5c huiswerk |
-| 6 | Programma's: pizzapunten verdelen, en een fout in een gemiddelde opsporen | huiswerk | huiswerk |
-| 7 | De korte schrijfwijze `+=` | extra | extra |
-| 8 | Wisselgeld in munten | extra | extra |
+De instructie telt mee in de tien minuten en staat ook op de slide:
+
+- Wat: havo opdracht 2, 3 en 4; vwo opdracht 3, 4 en 5a. Vond je moment 4 of 5 lastig, begin dan met 3.
+- Hoe: alleen. Opdracht 2 en 4 zijn op papier, opdracht 3 op de computer. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: tien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Havo maakt opdracht 4 thuis af, vwo doet 5b en 5c thuis, en opdracht 6 is voor iedereen huiswerk.
+- Klaar: opdracht 7 of 8.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo |
+| --- | --- | --- | --- | --- |
+| 2 | vastzetting | Negen sommen voorspellen, met het type (papier) | in de les | overslaan |
+| 3 | synthese | Programma: minuten omrekenen naar uren en minuten | in de les | in de les |
+| 4 | verdieping | Haakjes zetten zodat de uitkomst klopt (papier) | in de les beginnen, thuis afmaken | in de les |
+| 5 | verdieping | Seconden omrekenen naar uren, minuten en seconden; even en oneven met `%` | extra | 5a in de les, 5b en 5c huiswerk |
+| 6 | synthese | Programma's: pizzapunten verdelen, en een fout in een gemiddelde opsporen | huiswerk | huiswerk |
+| 7 | verdieping | De korte schrijfwijze `+=` | extra | extra |
+| 8 | synthese | Wisselgeld in munten | extra | extra |
 
 Haalbaarheid: opdracht 2 kost drie minuten, opdracht 3 vijf minuten (twee regels aanvullen, typen en vier keer testen). Havo begint daarna aan opdracht 4 en maakt die thuis af. Vwo doet opdracht 3 in vier minuten, opdracht 4 in drie minuten en rekent daarna 5a met de hand. Thuis is dat voor havo ongeveer een kwartier (opdracht 4 afmaken en opdracht 6) en voor vwo ongeveer twintig minuten (5b, 5c en opdracht 6).
 
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel zie: `/` gebruiken waar `//` moet, en `int()` vergeten bij de invoer, waardoor het programma stopt met een TypeError.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij moment 4 of 5 onder de balk zat, werkt de eerste minuten met mij aan opdracht 3 en gaat daarna zelfstandig verder. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?" Ik geef opmerkingen, geen cijfer. Wat ik veel zie: `/` gebruiken waar `//` moet, en `int()` vergeten bij de invoer, waardoor het programma stopt met een TypeError.
 
 ## Afsluiting (exit-ticket)
 
 **Slide 18, 4 minuten.** Vier vragen op een briefje, naam erop, inleveren bij de deur:
 
-1. Wat is de uitkomst van `3 + 4 * 2`? En van `(3 + 4) * 2`? (doel 2; antwoord: 11 en 14)
-2. Wat print `print(9 / 3)`? En `print(9 // 2, 9 % 2)`? (doel 1; antwoord: `3.0` en `4 1`)
-3. Een film duurt 135 minuten. Schrijf de expressie voor de hele uren en die voor de minuten die overblijven. (doel 3; antwoord: `135 // 60` en `135 % 60`, dat is 2 en 15)
+1. Wat is de uitkomst van `3 + 4 * 2`? En van `(3 + 4) * 2`? (doel 2, uitrekenen; antwoord: 11 en 14)
+2. Wat print `print(9 / 3)`? En `print(9 // 2, 9 % 2)`? (doel 1, voorspellen; antwoord: `3.0` en `4 1`)
+3. Een film duurt 135 minuten. Schrijf de expressie voor de hele uren en die voor de minuten die overblijven. (doel 3, verdelen; antwoord: `135 // 60` en `135 % 60`, dat is 2 en 15)
 4. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 3. Dat bepaalt de start van D1.5: daar is `getal % 2` nodig om even en oneven te onderscheiden. Bij veel foute antwoorden begin ik daar met één extra balk op het bord.
+Na de les noteer ik per antwoord het percentage. Vraag 1: 11 en 14 goed … %, 14 en 14 … %, anders … %. Vraag 2: `3.0` en `4 1` goed … %, `3` … %, anders … %. Vraag 3: goed … %, `//` en `%` omgewisseld … %, anders … %. Heeft minder dan 80% vraag 3 goed, dan teken ik bij de ophaalvraag aan het begin van D1.5 (`getal % 2`) de balk op het bord, omdat die vraag op `%` leunt.
 
 Slide 19 is de vooruitblik: je programma kan nu vragen en rekenen, maar doet altijd hetzelfde. Volgende les laat je het kiezen.
 
 ## Differentiatie havo/vwo
 
-- **Havo:** uitkomsten voorspellen (opdracht 2) hoort bij de basis. Bij `//` en `%` blijft het bij één keer verdelen: minuten in uren en minuten.
-- **Vwo:** slaat opdracht 2 over en verdeelt in opdracht 5 twee keer achter elkaar (seconden in uren, minuten en seconden), waarbij de rest van de eerste deling de invoer van de tweede is.
-- **Sneller klaar (beide):** opdracht 7, de korte schrijfwijze `+=`, met de vraag waarom `x *= 2 + 3` eerst de rechterkant uitrekent, of opdracht 8, wisselgeld in munten. `+=` hoort niet bij de kern van deze les: wie opdracht 7 niet maakt, mist niets voor D1.5.
+- **Havo:** uitkomsten voorspellen (opdracht 2, vastzetting) hoort bij de basis. Bij `//` en `%` blijft het bij één keer verdelen: minuten in uren en minuten.
+- **Vwo:** slaat opdracht 2 over en verdeelt in opdracht 5 (verdieping) twee keer achter elkaar (seconden in uren, minuten en seconden), waarbij de rest van de eerste deling de invoer van de tweede is.
+- **Sneller klaar (beide):** opdracht 7 (verdieping), de korte schrijfwijze `+=`, met de vraag waarom `x *= 2 + 3` eerst de rechterkant uitrekent, of opdracht 8 (synthese), wisselgeld in munten. `+=` hoort niet bij de kern van deze les: wie opdracht 7 niet maakt, mist niets voor D1.5.
 - **Meer steun nodig:** bij opdracht 3 staat het programma al klaar op twee regels na. Wie vastloopt, tekent eerst de balk van slide 5 voor 135 minuten.
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Python rekent van links naar rechts | Kiest 20 op slide 10; antwoord A bij moment 4 | Slide 10 en 12: het sterkste teken eerst |
-| `6 / 2` is 3 | Schrijft 3 bij rij 2 op slide 8; antwoord C bij moment 4 | Slide 8, rij 2: `/` geeft altijd een kommagetal |
-| `%` heeft iets met procenten te maken | Rekent `200 % 60` uit als 60 procent van 200 | Slide 5: het gele stuk van de balk is de rest |
-| `//` rondt af | Zegt dat `7 // 2` 4 is (3,5 afgerond) | `//` telt hele keren: 2 past 3 keer in 7 |
-| De rest is wat er achter de komma staat | Zegt dat `200 % 60` 33 is | Balk tekenen: wat blijft over in minuten? |
-| `2 ** 3` is 2 keer 3 | Zegt 6 op slide 9; antwoord 2.5 bij moment 5 | Slide 9: 2 keer 2 keer 2 |
-| In het vakje zit de som | Denkt dat `uren` verandert als `minuten` later verandert | Slide 15, klik 5: alleen de 3 gaat het vakje in |
-| Keer mag je weglaten of als x schrijven | Typt `2x` of `2(3 + 4)` en krijgt een foutmelding | Keer is altijd een sterretje: `2 * (3 + 4)` |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Expressie | expressie | Een stukje code dat Python uitrekent tot één waarde | `minuten // 60` | Een regel met `print`, die laat alleen zien |
+| Rest | rest | Wat overblijft als je in hele keren verdeelt, met `%` | `200 % 60` is 20 | Het stuk achter de komma |
+| Kommagetal | kommagetal (type `float`) | Een getal met een punt erin | `3.0` | `3` |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Python rekent van links naar rechts | Kiest 20 op slide 10; antwoord A bij moment 4 | Eerst laten kiezen tussen 20 en 14 (slide 10) | Slide 10 en 12: het sterkste teken eerst | Hypothese |
+| `6 / 2` is 3 | Schrijft 3 bij rij 2 op slide 8; antwoord C bij moment 4 | Slide 8 eerst laten voorspellen | Slide 8, rij 2: `/` geeft altijd een kommagetal | Hypothese |
+| `%` heeft iets met procenten te maken | Rekent `200 % 60` uit als 60 procent van 200 | Eerst de balk (slide 5), dan pas het teken | Slide 5: het gele stuk van de balk is de rest | Hypothese |
+| `//` rondt af | Zegt dat `7 // 2` 4 is (3,5 afgerond) | Bij `//` altijd "hoe vaak past het" zeggen | `//` telt hele keren: 2 past 3 keer in 7 | Hypothese |
+| De rest is wat er achter de komma staat | Zegt dat `200 % 60` 33 is | Bij `%` altijd "wat blijft over" zeggen | Balk tekenen: wat blijft over in minuten? | Hypothese |
+| `2 ** 3` is 2 keer 3 | Zegt 6 op slide 9; antwoord 2.5 bij moment 5 | Slide 9 hardop: "2 keer 2 keer 2" | Slide 9: 2 keer 2 keer 2 | Hypothese |
+| In het vakje zit de som | Denkt dat `uren` verandert als `minuten` later verandert | Op slide 15 zeggen: "eerst uitrekenen, dan bewaren" | Slide 15, klik 5: alleen de 3 gaat het vakje in | Hypothese |
+| Keer mag je weglaten of als x schrijven | Typt `2x` of `2(3 + 4)` en krijgt een foutmelding | Slide 9: keer is een sterretje | Keer is altijd een sterretje: `2 * (3 + 4)` | Hypothese |
 
 ## Materiaal
 

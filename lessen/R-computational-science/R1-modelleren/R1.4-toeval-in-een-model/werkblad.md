@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Begin: jouw rit
 
 Sam fietst langs 5 stoplichten. Rood bij 1 of 2 op de dobbelsteen. Rood is 1 minuut wachten.
@@ -20,7 +22,7 @@ Een fietser komt langs 4 stoplichten. Elk licht is rood met kans 0,3. De compute
 
 `0.52   0.18   0.91   0.27`
 
-**a.** Zet bij elk licht rood of groen. Een licht is rood als het getal **kleiner** is dan 0,3.
+**a.** (traceren) Zet bij elk licht rood of groen. Een licht is rood als het getal **kleiner** is dan 0,3.
 
 | licht | getal | rood of groen? |
 | --- | --- | --- |
@@ -31,9 +33,9 @@ Een fietser komt langs 4 stoplichten. Elk licht is rood met kans 0,3. De compute
 
 Hoeveel minuten wacht de fietser? ........
 
-**b.** Een tweede rit krijgt de getallen `0.04   0.61   0.33   0.30`. Hoeveel minuten wacht de fietser nu? Let op het laatste getal.
+**b.** (traceren) Een tweede rit krijgt de getallen `0.04   0.61   0.33   0.30`. Hoeveel minuten wacht de fietser nu? Let op het laatste getal.
 
-**c.** Schrijf de regel op die een licht met kans 0,3 rood maakt. Begin met `if`.
+**c.** (schrijven) Schrijf de regel op die een licht met kans 0,3 rood maakt. Begin met `if`.
 
 ## Opdracht 2: het model draaien (alle routes, 6 minuten, computer)
 
@@ -60,9 +62,9 @@ for keer in range(RITTEN):
 print(totaal / RITTEN)
 ```
 
-**a.** Wat komt er op het scherm? Draai nog een keer. Komt er hetzelfde uit? Waarom?
+**a.** (uitleggen) Wat komt er op het scherm? Draai nog een keer. Komt er hetzelfde uit? Waarom?
 
-**b.** Verander `random.seed(3)` in `random.seed(4)`, daarna in 5 en 6. Schrijf de uitkomsten op. Wat valt je op?
+**b.** (traceren) Verander `random.seed(3)` in `random.seed(4)`, daarna in 5 en 6. Schrijf de uitkomsten op. Wat valt je op?
 
 | seed | gemiddelde wachttijd |
 | --- | --- |
@@ -71,7 +73,7 @@ print(totaal / RITTEN)
 | 5 | |
 | 6 | |
 
-**c.** Zet `random.seed(3)` terug. Verander de instelling `KANS_ROOD` in `0.5`. Voorspel eerst het gemiddelde, draai dan. Mijn voorspelling: ........ Uitkomst: ........
+**c.** (traceren) Zet `random.seed(3)` terug. Verander de instelling `KANS_ROOD` in `0.5`. Voorspel eerst het gemiddelde, draai dan. Mijn voorspelling: ........ Uitkomst: ........
 
 ## Opdracht 3: hoeveel ritten zijn genoeg? (havo, 6 minuten, computer)
 
@@ -85,24 +87,24 @@ Zet `RITTEN = 10`. Draai het programma met seed 1, 2, 3, 4 en 5 en schrijf de ui
 | 4 | | |
 | 5 | | |
 
-**a.** Bij welke kolom liggen de getallen dichter bij elkaar?
+**a.** (uitleggen) Bij welke kolom liggen de getallen dichter bij elkaar?
 
-**b.** Met de hand rekenen geeft 5 × 1/3 = 1,67. Welke kolom komt daar het best bij in de buurt?
+**b.** (uitleggen) Met de hand rekenen geeft 5 × 1/3 = 1,67. Welke kolom komt daar het best bij in de buurt?
 
-**c.** Je wilt aan iemand laten zien dat jouw uitkomst klopt. Wat moet je aan die persoon geven, behalve het programma?
+**c.** (uitleggen) Je wilt aan iemand laten zien dat jouw uitkomst klopt. Wat moet je aan die persoon geven, behalve het programma?
 
 ## Opdracht 4: een uitkomst die je kunt narekenen (vwo, 8 minuten, computer en papier)
 
 Hoe vaak is een rit helemaal zonder wachten? Pas het programma aan zodat het telt hoeveel van de ritten 0 minuten waren.
 
-**a.** Voeg een teller `nul` toe. Zet `nul = 0` boven de lus. Zet in de lus de uitkomst van `rit()` in een vakje `wachttijd`, en tel `nul` één op als dat 0 is. Print `nul / RITTEN` aan het eind. Draai met seed 3, 4 en 5 en 1000 ritten.
+**a.** (schrijven) Voeg een teller `nul` toe. Zet `nul = 0` boven de lus. Zet in de lus de uitkomst van `rit()` in een vakje `wachttijd`, en tel `nul` één op als dat 0 is. Print `nul / RITTEN` aan het eind. Draai met seed 3, 4 en 5 en 1000 ritten.
 
 **b.** Reken het met de hand uit. Elk licht is groen met kans 2/3. De aanname is dat de lichten elkaar niet beïnvloeden. Kans dat alle vijf groen zijn: (2/3) × (2/3) × (2/3) × (2/3) × (2/3). Bereken dit als decimaal getal.
 
-**c.** Vergelijk a en b. Waarom is de simulatie niet precies gelijk aan het gerekende getal? En welke aanname zit in allebei? Wanneer is rekenen beter, en wanneer is simuleren beter?
+**c.** (uitleggen) Vergelijk a en b. Waarom is de simulatie niet precies gelijk aan het gerekende getal? En welke aanname zit in allebei? Wanneer is rekenen beter, en wanneer is simuleren beter?
 
 ## Opdracht 5: eigen model (extra of huiswerk, 15 minuten)
 
 Een bus stopt bij 10 haltes. Bij elke halte wil met kans 0,5 iemand uitstappen, en dan duurt de stop 1 minuut. Hoeveel minuten duurt de rit in totaal extra, gemiddeld over 1000 ritten?
 
-Pas het programma aan en voorspel eerst met de hand. Noem de functie `busrit`. Maak een eigen versie en schrijf op wat jij als gemiddelde vindt.
+(schrijven) Pas het programma aan en voorspel eerst met de hand. Noem de functie `busrit`. Maak een eigen versie en schrijf op wat jij als gemiddelde vindt.

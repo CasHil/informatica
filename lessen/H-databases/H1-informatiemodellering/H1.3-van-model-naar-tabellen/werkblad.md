@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Alle clubs, personen en gegevens in dit werkblad zijn verzonnen.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: Smash in de database
 
 De club heeft deze drie tabellen. Van het team weet de club nog niet welk lid erin speelt.

@@ -2,11 +2,11 @@
 
 ## Opdracht 0
 
-Open vraag. De kaart op slide 4 heeft negen plekken: 1 een zwak wachtwoord of gedeelde login (mens), 2 het inloggen, 3 de code van de app, 4 de verbinding, 5 de qr-code, 6 het slot zelf, 7 de database, 8 de camera, 9 de beheerder (mens). Goed werk noemt plekken, geen losse onderdelen: "de app" is te grof, "een fout in de code van de app" is goed. Het is geen fout als een leerling een plek noemt die niet op de kaart staat (bijvoorbeeld de stroom van het slot). Het hoort bij het aanvalsoppervlak.
+(T2) Open vraag. De kaart op slide 5 heeft negen plekken: 1 een zwak wachtwoord of gedeelde login (mens), 2 het inloggen, 3 de code van de app, 4 de verbinding, 5 de qr-code, 6 het slot zelf, 7 de database, 8 de camera, 9 de beheerder (mens). Goed werk noemt plekken, geen losse onderdelen: "de app" is te grof, "een fout in de code van de app" is goed. Het is geen fout als een leerling een plek noemt die niet op de kaart staat (bijvoorbeeld de stroom van het slot). Het hoort bij het aanvalsoppervlak.
 
 ## Opdracht 1
 
-**a.** Voorbeelden, er zijn meer goede antwoorden:
+**a.** (T2) Voorbeelden, er zijn meer goede antwoorden:
 
 | | Activum | Aanvaller en motief | Kwetsbaarheid | Bedreiging |
 | --- | --- | --- | --- | --- |
@@ -16,35 +16,35 @@ Open vraag. De kaart op slide 4 heeft negen plekken: 1 een zwak wachtwoord of ge
 
 Let op bij het nakijken: de kwetsbaarheid is een zwakke plek ("de app deelt beelden zonder versleuteling"), niet wat er daarna gebeurt ("iemand ziet ze"). Dat laatste is de bedreiging.
 
-**b.** De thermostaat: de eerste zin is een **activum** (de gegevens over wanneer niemand thuis is); de tweede een **aanvaller** met een motief (wil weten wanneer het huis leeg is); de derde een **kwetsbaarheid** (geen versleuteling); de vierde een **bedreiging** (iemand ziet mee wanneer je weg bent).
+**b.** (T1) De thermostaat: de eerste zin is een **activum** (de gegevens over wanneer niemand thuis is); de tweede een **aanvaller** met een motief (wil weten wanneer het huis leeg is); de derde een **kwetsbaarheid** (geen versleuteling); de vierde een **bedreiging** (iemand ziet mee wanneer je weg bent).
 
 ## Opdracht 2
 
-**a.** Voorbeelden: de saldo's en betaalgegevens van leerlingen; het menu met de prijzen; de werking van de bestelapp (hij moet bereikbaar zijn tijdens de pauze). Ook goed: de bestelgeschiedenis.
+**a.** (T1) Voorbeelden: de saldo's en betaalgegevens van leerlingen; het menu met de prijzen; de werking van de bestelapp (hij moet bereikbaar zijn tijdens de pauze). Ook goed: de bestelgeschiedenis.
 
-**b.** Voorbeeld: aanvaller een leerling, motief gratis broodjes, kwetsbaarheid de app rekent een negatief aantal broodjes uit als negatief bedrag (komt in N1.3), bedreiging de leerling krijgt saldo erbij in plaats van eraf. Andere voorbeeld: aanvaller een ex-beheerder, motief wraak, kwetsbaarheid het wachtwoord van de beheerpagina is nooit gewijzigd, bedreiging het menu wordt veranderd of leeggehaald. De vier moeten op elkaar aansluiten.
+**b.** (T2) Voorbeeld: aanvaller een leerling, motief gratis broodjes, kwetsbaarheid de app rekent een negatief aantal broodjes uit als negatief bedrag (komt in N1.3), bedreiging de leerling krijgt saldo erbij in plaats van eraf. Andere voorbeeld: aanvaller een ex-beheerder, motief wraak, kwetsbaarheid het wachtwoord van de beheerpagina is nooit gewijzigd, bedreiging het menu wordt veranderd of leeggehaald. De vier moeten op elkaar aansluiten.
 
-**c.** Antwoord hangt van b af. Bij het eerste voorbeeld: integriteit, want de saldo's kloppen niet meer. Bij het tweede: integriteit (menu veranderd) of beschikbaarheid (menu leeg). Vertrouwelijkheid raakt het alleen als iemand gegevens leest die hij niet mag zien.
+**c.** (T2) Antwoord hangt van b af. Bij het eerste voorbeeld: integriteit, want de saldo's kloppen niet meer. Bij het tweede: integriteit (menu veranderd) of beschikbaarheid (menu leeg). Vertrouwelijkheid raakt het alleen als iemand gegevens leest die hij niet mag zien.
 
 ## Opdracht 3
 
-**a.** 3 + 1 + 2 = **6** ingangen.
+**a.** (T1) 3 + 1 + 2 = **6** ingangen.
 
-**b.** "menu aanpassen" vervalt: 3 + 1 + 1 = **5**.
+**b.** (T1) "menu aanpassen" vervalt: 3 + 1 + 1 = **5**.
 
-**c.** De beheerder moet naar de kantine toe om het menu aan te passen. Kleiner oppervlak kost gemak. Elke goede zin over gemak, tijd of kosten is goed.
+**c.** (T2) De beheerder moet naar de kantine toe om het menu aan te passen. Kleiner oppervlak kost gemak. Elke goede zin over gemak, tijd of kosten is goed.
 
 ## Opdracht 4
 
 Getest met Python 3.13 (de code werkt ook op 3.11): de uitvoer voor 4a is `6`. De dictionary-lus uit D1.16 (vwo) is hier niet nodig: het zijn een lus over een lijst en een opzoeking met een sleutel.
 
-**a.** Uitvoer: 6.
+**a.** (T1) Uitvoer: 6.
 
-**b.** `kantine[1]["ingangen"].append("saldo opwaarderen")` (of de lijst direct aanpassen in de code). Uitvoer: 7. Het oppervlak is gegroeid doordat er een ingang bij is gekomen.
+**b.** (T1) `kantine[1]["ingangen"].append("saldo opwaarderen")` (of de lijst direct aanpassen in de code). Uitvoer: 7. Het oppervlak is gegroeid doordat er een ingang bij is gekomen.
 
-**c.** `print(len(kantine[0]["ingangen"]))`. Uitvoer: 3.
+**c.** (T1) `print(len(kantine[0]["ingangen"]))`. Uitvoer: 3.
 
-**d.**
+**d.** (T2)
 
 ```python
 def meeste_ingangen(systeem):
@@ -61,22 +61,22 @@ Bij `kantine` geeft hij `"app"` (3 ingangen). Bij een gelijke stand geeft hij he
 
 ## Opdracht 5
 
-**a.** Voorbeelden: de verbinding naar internet en de plek waar je iets kunt invoeren vervallen; er is geen app om te hacken; minder code om te onderhouden; geen app-winkel nodig.
+**a.** (T2) Voorbeelden: de verbinding naar internet en de plek waar je iets kunt invoeren vervallen; er is geen app om te hacken; minder code om te onderhouden; geen app-winkel nodig.
 
-**b.** Voorbeelden: leerlingen kunnen niet meer bestellen en staan in de rij; de kantine verdient minder; het gemak is weg en leerlingen bedenken omwegen; er komt toch iets anders voor in de plaats (een kassa met een eigen netwerk).
+**b.** (T2) Voorbeelden: leerlingen kunnen niet meer bestellen en staan in de rij; de kantine verdient minder; het gemak is weg en leerlingen bedenken omwegen; er komt toch iets anders voor in de plaats (een kassa met een eigen netwerk).
 
-**c.** Kleiner is goed als de ingang weinig oplevert en veel risico geeft (een beheerpagina die iedereen vanaf internet kan bereiken). Het is niet goed als de ingang het hele doel van het systeem is (bestellen). Een goed antwoord noemt dat je een afweging maakt tussen veiligheid en gebruik; dat komt terug in N1.2.
+**c.** (I) Kleiner is goed als de ingang weinig oplevert en veel risico geeft (een beheerpagina die iedereen vanaf internet kan bereiken). Het is niet goed als de ingang het hele doel van het systeem is (bestellen). Een goed antwoord noemt dat je een afweging maakt tussen veiligheid en gebruik; dat komt terug in N1.2.
 
 ## Opdracht 6
 
-Open vraag. Kijk of de drie vragen in de goede volgorde staan (buit, zwakste plek, wat kan hij daar doen), of er een zwakke plek staat en geen bedreiging als zwakke plek, en of er niets is uitgeprobeerd op het echte systeem.
+(I) Open vraag. Kijk of de drie vragen in de goede volgorde staan (buit, zwakste plek, wat kan hij daar doen), of er een zwakke plek staat en geen bedreiging als zwakke plek, en of er niets is uitgeprobeerd op het echte systeem.
 
 ## Exit-ticket
 
-1. **6** ingangen (3 + 1 + 2).
-2. Kwetsbaarheid: het slot controleert te weinig (alleen het begin van de code). Bedreiging: iemand maakt een code die met ST begint en kan de stalling zonder te betalen gebruiken, of een fiets meenemen. Veelgemaakt: de bedreiging als kwetsbaarheid noemen ("iemand maakt een nepcode"), of het slot zelf de kwetsbaarheid noemen (te grof).
-3. Nee, niet zonder toestemming: dat is strafbaar (computervredebreuk). Wel melden bij de school (of via het NCSC), en eventueel samen met de school oefenen op een testversie. Fout: "ja, even kijken kan geen kwaad".
-4. Open. Sorteer de briefjes op vraag 2 en geef de verwisselaars aan het begin van N1.2 één extra voorbeeld op het bord.
+1. (T1, doel 1) **6** ingangen (3 + 1 + 2). Veelgemaakt: 3 (het aantal onderdelen in plaats van het aantal ingangen).
+2. (T2, doel 2) Kwetsbaarheid: het slot controleert te weinig (alleen het begin van de code). Bedreiging: iemand maakt een code die met ST begint en kan de stalling zonder te betalen gebruiken, of een fiets meenemen. Veelgemaakt: de bedreiging als kwetsbaarheid noemen ("iemand maakt een nepcode"), of het slot zelf de kwetsbaarheid noemen (te grof).
+3. (R, doel 3) Nee, niet zonder toestemming: dat is strafbaar (computervredebreuk). Wel melden bij de school (of via het NCSC), en eventueel samen met de school oefenen op een testversie. Fout: "ja, even kijken kan geen kwaad".
+4. Open, geen label. Noteer per vraag het percentage. Is minder dan 80% goed bij vraag 2, dan geef ik aan het begin van N1.2 één extra voorbeeld op het bord.
 
 ## Veelgemaakte fouten
 

@@ -4,7 +4,7 @@ Alle patronen zijn met `re.fullmatch` in Python 3.13 getest en alle uitkomsten z
 
 ## Opdracht 1
 
-**b.** `[1-9][0-9][0-9][0-9] ?[A-Z][A-Z]`
+**b.** (T2) `[1-9][0-9][0-9][0-9] ?[A-Z][A-Z]`
 
 Veelgemaakte fouten:
 
@@ -17,6 +17,8 @@ Korter kan ook, met `{3}` en `{2}` (het getal tussen accolades zegt hoe vaak): `
 Voor wie doorvraagt: de echte postcode gebruikt SA, SD en SS niet. Een patroon dat die drie uitsluit, is `[1-9][0-9][0-9][0-9] ?([A-RT-Z][A-Z]|S[BCE-RT-Z])`: de eerste letter is geen S, of het is een S met daarna geen A, D of S. Getest: 1234 SA, 1234 SD en 1234 SS passen niet; 1234 SB, 1234 AS en 1234 ST wel. Dit patroon sluit alleen SA, SD en SS uit. Volgens Wikipedia worden ook de letters F, I, O, Q, U en Y niet gebruikt; controleer beide bij PostNL (postnl.nl) voor je dit aan de klas vertelt.
 
 ## Opdracht 2
+
+(T1)
 
 | patroon | woord | past? |
 | --- | --- | --- |
@@ -37,7 +39,7 @@ Waarom: `ab*` is een a met nul of meer b's erachter. `(ab)+` is ab, één of mee
 
 ## Opdracht 3
 
-**a.**
+**a.** (T1)
 
 | patroon | woord | uitkomst |
 | --- | --- | --- |
@@ -48,7 +50,7 @@ Waarom: `ab*` is een a met nul of meer b's erachter. `(ab)+` is ab, één of mee
 | `(ha)+` | hahah | False |
 | `a+b+` | aab | True |
 
-**b.**
+**b.** (T2)
 
 | woord | uitkomst |
 | --- | --- |
@@ -63,33 +65,33 @@ Een correct patroon geeft deze zes uitkomsten. Als er een afwijkt, ligt het mees
 
 ## Opdracht 4
 
-**a.** `(ha)+!?`
+**a.** (T2) `(ha)+!?`
 
-**b.** `[0-9][0-9]?:[0-5][0-9]`. Test: 9:05 en 12:30 passen; 9:5, 123:00, 12:60 en 12:3 niet.
+**b.** (T2) `[0-9][0-9]?:[0-5][0-9]`. Test: 9:05 en 12:30 passen; 9:5, 123:00, 12:60 en 12:3 niet.
 
-**c.** `(ja|nee)!*`. Zonder haakjes (`ja|nee!*`) zou het ja zijn of nee met uitroeptekens: dan past ja!! niet.
+**c.** (T2) `(ja|nee)!*`. Zonder haakjes (`ja|nee!*`) zou het ja zijn of nee met uitroeptekens: dan past ja!! niet.
 
-**d.** `[0-9]+(,[0-9][0-9])?`. Test: 12, 12,50 en 7,05 passen; 12,5 en ,50 niet.
+**d.** (T2) `[0-9]+(,[0-9][0-9])?`. Test: 12, 12,50 en 7,05 passen; 12,5 en ,50 niet.
 
-**e.** `[1-9][0-9]*|0+`. De nonzerodigit wordt `[1-9]`, `digit*` wordt `[0-9]*`, en `"0"+` wordt `0+`: in een patroon staan letterlijke tekens zonder aanhalingstekens. Test: 0, 000, 700 en 7 passen; 007 en 0042 niet. Dat is precies wat Python zelf als getal toelaat.
+**e.** (I) `[1-9][0-9]*|0+`. De nonzerodigit wordt `[1-9]`, `digit*` wordt `[0-9]*`, en `"0"+` wordt `0+`: in een patroon staan letterlijke tekens zonder aanhalingstekens. Test: 0, 000, 700 en 7 passen; 007 en 0042 niet. Dat is precies wat Python zelf als getal toelaat.
 
 ## Opdracht 5
 
-**a.**
+**a.** (T1)
 
 - `ab*`: q0 (begintoestand, geen eindtoestand) heeft een pijl a naar q1. q1 is een eindtoestand en heeft een lus voor b. q0 heeft geen pijl voor b.
 - `(ab)+`: q0 heeft een pijl a naar q1, q1 een pijl b naar q2. q2 is een eindtoestand en heeft een pijl a terug naar q1. Zo past abab: q0, q1, q2, q1, q2.
 
-**b.** `a(a|b)*b`: een a, dan nul of meer keer a of b, dan een b. Ook goed: `a[ab]*b`. Het patroon beschrijft woorden die met a beginnen en op b eindigen. De automaat: q1 (na de eerste a) herhaalt a of b, en gaat bij een b naar de eindtoestand q2. Komt er in q2 een a, dan terug naar q1.
+**b.** (T2) `a(a|b)*b`: een a, dan nul of meer keer a of b, dan een b. Ook goed: `a[ab]*b`. Het patroon beschrijft woorden die met a beginnen en op b eindigen. De automaat: q1 (na de eerste a) herhaalt a of b, en gaat bij een b naar de eindtoestand q2. Komt er in q2 een a, dan terug naar q1.
 
 ## Opdracht 6
 
-**a.** `a*b*` komt het dichtst bij, maar past ook bij aab, abb en a, die niet bij a<sup>n</sup>b<sup>n</sup> horen. Een patroon dat telt hoeveel a's er waren, bestaat niet.
+**a.** (I) `a*b*` komt het dichtst bij, maar past ook bij aab, abb en a, die niet bij a<sup>n</sup>b<sup>n</sup> horen. Een patroon dat telt hoeveel a's er waren, bestaat niet.
 
-**b.** Elk patroon is een automaat (slide 13 en 14). Een eindige automaat heeft een eindig geheugen en kan niet tellen zonder grens (B3.5, duivenhokargument). Dus geen enkel patroon kan a<sup>n</sup>b<sup>n</sup> beschrijven. Daarvoor is iets sterkers nodig, zoals een grammatica (B4.5).
+**b.** (I) Elk patroon is een automaat (slide 13 en 14). Een eindige automaat heeft een eindig geheugen en kan niet tellen zonder grens (B3.5, duivenhokargument). Dus geen enkel patroon kan a<sup>n</sup>b<sup>n</sup> beschrijven. Daarvoor is iets sterkers nodig, zoals een grammatica (B4.5).
 
 ## Exit-ticket
 
-1. `ab*`. Ook goed: `ab?b?` en `a|ab|abb` (die passen bij precies de drie genoemde woorden; `ab*` past ook bij abbb en langer, en dat mag). Fout: `ab+` (past niet bij a), `a*b*` (past wel bij b, wat niet mag).
-2. Bij `ab*`: q0 heeft een pijl a naar q1; q1 is een eindtoestand met een lus voor b. q0 is geen eindtoestand en heeft geen pijl voor b. Bij `ab?b?` of `a|ab|abb`: q0 gaat met a naar q1, q1 met b naar q2 en q2 met b naar q3; q1, q2 en q3 zijn eindtoestanden.
-3. Eigen antwoord.
+1. (T2) Doel 2. `ab*`. Ook goed: `ab?b?` en `a|ab|abb` (die passen bij precies de drie genoemde woorden; `ab*` past ook bij abbb en langer, en dat mag). Fout: `ab+` (past niet bij a), `a*b*` (past wel bij b, wat niet mag).
+2. (T1) Doel 3. Bij `ab*`: q0 heeft een pijl a naar q1; q1 is een eindtoestand met een lus voor b. q0 is geen eindtoestand en heeft geen pijl voor b. Bij `ab?b?` of `a|ab|abb`: q0 gaat met a naar q1, q1 met b naar q2 en q2 met b naar q3; q1, q2 en q3 zijn eindtoestanden. Veelgemaakte fouten: q0 ook als eindtoestand tekenen (dan past het lege woord), of een pijl voor b vanuit q0.
+3. Eigen antwoord, geen label.

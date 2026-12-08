@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Je kiest één van twee kanten: een **schakeling** (met poorten) of een **machinetaalprogramma** (voor de oefenmachine). Je bouwt twee versies van hetzelfde ontwerp, test ze, vergelijkt ze met getallen en legt uit welke je kiest voor welk apparaat. Je levert in: het ontwerp, de tests, de vergelijking en een verantwoording.
 
 ## Opdracht 1: twee verantwoordingen (in de les, in tweetallen)

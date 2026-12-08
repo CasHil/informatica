@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Alle adressen op dit blad zijn verzonnen voorbeeldadressen. Ze horen bij geen echte computer.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: een pakketje volgen
 
 Vier routers A, B, C en D. Noor zit met haar laptop (198.51.100.25) achter router A. Elke router leest het begin van het adres in de regel Aan (de eerste drie getallen) en kijkt in zijn eigen tabel.
@@ -108,7 +110,7 @@ Een traceroute laat zien langs welke routers een pakketje gaat en hoe lang het d
 
 ## Opdracht 6: Python (extra, thuis)
 
-Schrijf een functie `geldig_ipv4(adres)` die `True` teruggeeft als de tekst een geldig IPv4-adres is en anders `False`.
+(schrijven) Schrijf een functie `geldig_ipv4(adres)` die `True` teruggeeft als de tekst een geldig IPv4-adres is en anders `False`.
 
 Hulp: `adres.split(".")` maakt een lijst van de stukken tussen de punten; `deel.isdigit()` is `True` als een stuk alleen uit cijfers bestaat; `int(deel)` maakt er een getal van.
 

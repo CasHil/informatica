@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 We rekenen met een computer die 1 miljard (10⁹) stappen per seconde doet. Een rekenmachine mag.
 
 **Exponentieel**: een algoritme met 2ⁿ stappen. Groeit n met 1, dan verdubbelt het aantal stappen.
@@ -83,8 +85,8 @@ Je hebt n cadeaus en wilt alle combinaties bekijken die in je budget passen. Elk
 
 Open `rugzak.py`. Het bekijkt alle combinaties van n cadeaus en meet de tijd.
 
-**a.** Voorspel: n = 16 kost ongeveer 0,09 seconde. Hoeveel seconden verwacht je bij n = 20? Hint: dat is vier keer één cadeau erbij.
+**a.** (traceren) Voorspel: n = 16 kost ongeveer 0,09 seconde. Hoeveel seconden verwacht je bij n = 20? Hint: dat is vier keer één cadeau erbij.
 
-**b.** Verander `range(10, 17)` in `range(10, 21)` en voer het programma uit. Klopt je voorspelling? Waarom niet precies?
+**b.** (schrijven) Verander `range(10, 17)` in `range(10, 21)` en voer het programma uit. Klopt je voorspelling? Waarom niet precies?
 
-**c.** Tot welke n kom je binnen een uur (3600 seconden)? Ga uit van je antwoord bij a en van het gegeven dat één erbij twee keer zo lang duurt.
+**c.** (uitleggen) Tot welke n kom je binnen een uur (3600 seconden)? Ga uit van je antwoord bij a en van het gegeven dat één erbij twee keer zo lang duurt.

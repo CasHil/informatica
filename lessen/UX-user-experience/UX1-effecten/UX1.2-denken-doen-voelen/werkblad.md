@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: De melding van Taaltik (in de les)
 
 De taalapp Taaltik stuurt: *"Noor, je reeks van 12 dagen is bijna weg! Nog 2 uur."*
@@ -76,7 +78,7 @@ De ontwerpkeuze: Taaltik meldt dat je reeks van 12 dagen bijna weg is.
 
 **b.** De ontwerper wil dat mensen vaker oefenen. Noem een effect van deze melding dat de ontwerper **niet** wilde, en zeg welke soort het is: ......................................................................................
 
-**c.** Waarom kun je niet zeker weten of de melding bij iedereen werkt? Gebruik de woorden *effect* en *verwachting*: ......................................................................................
+**c.** Waarom kun je niet zeker weten of de melding bij iedereen werkt? Gebruik de woorden *effect* en *verwacht effect*: ......................................................................................
 
 ## Opdracht 5: Je eigen app (huiswerk, ongeveer 10 minuten)
 

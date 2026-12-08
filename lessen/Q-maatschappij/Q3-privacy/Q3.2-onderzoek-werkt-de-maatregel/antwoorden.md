@@ -6,13 +6,13 @@ Alle getallen in deze antwoorden zijn met python3 berekend (schudtest met een va
 
 ## Opdracht 1
 
-De uitslag hangt van de klas af. Bij echte klassen met tien tot dertig kaartjes per groep is de verwachting dat A (standaard AAN) vaker D heeft dan B, omdat mensen een standaard vaak laten staan. Maar het verschil is bij kleine groepen vaak toeval. Een goed antwoord van de leerling noemt het verschil én zegt dat het met zo weinig kaartjes ook toeval kan zijn, of zegt wat de schudtest liet zien. Valt het verschil tegen of keert het om, dan is dat net zo goed een resultaat: het is een steekproef van een klas, geen wet.
+(T1) De uitslag hangt van de klas af. Bij echte klassen met tien tot dertig kaartjes per groep is de verwachting dat A (standaard AAN) vaker D heeft dan B, omdat mensen een standaard vaak laten staan. Maar het verschil is bij kleine groepen vaak toeval. Een goed antwoord van de leerling noemt het verschil én zegt dat het met zo weinig kaartjes ook toeval kan zijn, of zegt wat de schudtest liet zien. Valt het verschil tegen of keert het om, dan is dat net zo goed een resultaat: het is een steekproef van een klas, geen wet.
 
 Controleer samen met de klas dat het percentage = aantal D : aantal kaartjes, en dat het verschil in procentpunten is (niet in procent).
 
 ## Opdracht 2
 
-Voorbeeldantwoorden (elk antwoord met een doel, een meting over dat doel en een vergelijking is goed):
+(T2) Voorbeeldantwoorden (elk antwoord met een doel, een meting over dat doel en een vergelijking is goed):
 
 | Maatregel | Doel | Meting | Vergelijking | Wat kan er anders zijn geweest? |
 | --- | --- | --- | --- | --- |
@@ -24,33 +24,33 @@ Veelgemaakte fout: de meting meet iets naast het doel, bijvoorbeeld "hoe tevrede
 
 ## Opdracht 3
 
-**a. Doel:** minder gehackte leerlingaccounts.
+**a. (T1) Doel:** minder gehackte leerlingaccounts.
 
-**b. Meting:** het aantal gehackte accounts per 100 (of 1000) leerlingen per kwartaal.
+**b. (T1) Meting:** het aantal gehackte accounts per 100 (of 1000) leerlingen per kwartaal.
 
-**c. Vergelijking:** één van: dezelfde school in het kwartaal ervoor; een andere school zonder tweede stap; de helft van de klassen met en de helft zonder, willekeurig verdeeld (het sterkste, want dan verschillen de groepen niet al van elkaar). Niet goed: "kijken of het lukt" of "het aantal nu" (er is niets om het mee te vergelijken).
+**c. (T1) Vergelijking:** één van: dezelfde school in het kwartaal ervoor; een andere school zonder tweede stap; de helft van de klassen met en de helft zonder, willekeurig verdeeld (het sterkste, want dan verschillen de groepen niet al van elkaar). Niet goed: "kijken of het lukt" of "het aantal nu" (er is niets om het mee te vergelijken).
 
-**d.** Voorbeelden: de toetsweek (leerlingen delen dan wachtwoorden), een lek bij een andere dienst waardoor wachtwoorden bekend zijn, een nieuwe lichting die wachtwoorden anders kiest, een mailing van de school over veilig wachtwoord. Elke andere oorzaak die in het ene kwartaal anders kan zijn dan in het andere, is goed.
+**d.** (T2) Voorbeelden: de toetsweek (leerlingen delen dan wachtwoorden), een lek bij een andere dienst waardoor wachtwoorden bekend zijn, een nieuwe lichting die wachtwoorden anders kiest, een mailing van de school over veilig wachtwoord. Elke andere oorzaak die in het ene kwartaal anders kan zijn dan in het andere, is goed.
 
 ## Opdracht 4
 
-**Uitkomst:** 30 gehackte accounts per 1000 leerlingen voor de maatregel, 12 per 1000 erna (een daling van 18 per 1000).
+**Uitkomst (T1):** 30 gehackte accounts per 1000 leerlingen voor de maatregel, 12 per 1000 erna (een daling van 18 per 1000).
 
-**Bewijst wel:** na het invoeren van de tweede stap werden er minder accounts gehackt dan in het kwartaal ervoor.
+**Bewijst wel (T1):** na het invoeren van de tweede stap werden er minder accounts gehackt dan in het kwartaal ervoor.
 
-**Bewijst niet:** dat de tweede stap de oorzaak is. In het kwartaal ervoor zat de toetsweek, waarin leerlingen vaak wachtwoorden delen, dus dat kwartaal was misschien al slechter. Ook: het is één school en twee kwartalen, en we weten niet of het verschil toeval is.
+**Bewijst niet (T2):** dat de tweede stap de oorzaak is. In het kwartaal ervoor zat de toetsweek, waarin leerlingen vaak wachtwoorden delen, dus dat kwartaal was misschien al slechter. Ook: het is één school en twee kwartalen, en we weten niet of het verschil toeval is.
 
 Een conclusie als "de tweede stap werkt" is te sterk. Goed is een formulering als "er waren erna minder gehackte accounts; dat past bij het effect van de tweede stap, maar bewijst het niet". Een conclusie die alleen "weet ik niet" zegt, is te zwak: de uitkomst en wat het wel bewijst moeten er staan.
 
 ## Opdracht 5 (vwo)
 
-**a.** Bij 12 tegen 12 komt een verschil van 25 procentpunten bij willekeurig verdelen in ongeveer 40% van de beurten voor (2000 van 5000 keer; python3: 0,402 bij 5000 keer). Bij 120 tegen 120 komt het in 0 of 1 van 5000 keer voor (python3: ongeveer 1 op 10.000). Het verschil is hetzelfde, maar met meer kaartjes is toeval veel minder waarschijnlijk. Meer kaartjes betekent sterker bewijs. (Voor mijzelf: het verschil tussen de verdeling van een klein en een groot aantal wordt smaller.)
+**a.** (I) Bij 12 tegen 12 komt een verschil van 25 procentpunten bij willekeurig verdelen in ongeveer 40% van de beurten voor (2000 van 5000 keer; python3: 0,402 bij 5000 keer). Bij 120 tegen 120 komt het in 0 of 1 van 5000 keer voor (python3: ongeveer 1 op 10.000). Het verschil is hetzelfde, maar met meer kaartjes is toeval veel minder waarschijnlijk. Meer kaartjes betekent sterker bewijs. (Voor mijzelf: het verschil tussen de verdeling van een klein en een groot aantal wordt smaller.)
 
-**b.** Het aantal meldingen meet hoeveel lekken er worden gemeld, niet hoeveel er zijn. De meldplicht maakt dat organisaties lekken die ze vroeger verzwegen nu melden. Een stijging van het aantal meldingen kan dus komen doordat de wet werkt (meer lekken zichtbaar), niet doordat er meer lekken zijn. De politicus meet iets naast het doel van de wet. Om te weten of Nederland onveiliger werd, heb je een meting nodig die niet van de meldplicht afhangt, bijvoorbeeld hoeveel mensen schade hebben door een lek. nakijken: de meldplicht datalekken geldt in Nederland sinds 1 januari 2016; het aantal meldingen steeg daarna sterk (autoriteitpersoonsgegevens.nl).
+**b.** (I) Het aantal meldingen meet hoeveel lekken er worden gemeld, niet hoeveel er zijn. De meldplicht maakt dat organisaties lekken die ze vroeger verzwegen nu melden. Een stijging van het aantal meldingen kan dus komen doordat de wet werkt (meer lekken zichtbaar), niet doordat er meer lekken zijn. De politicus meet iets naast het doel van de wet. Om te weten of Nederland onveiliger werd, heb je een meting nodig die niet van de meldplicht afhangt, bijvoorbeeld hoeveel mensen schade hebben door een lek. nakijken: de meldplicht datalekken geldt in Nederland sinds 1 januari 2016; het aantal meldingen steeg daarna sterk (autoriteitpersoonsgegevens.nl).
 
 ## Opdracht 6 (huiswerk)
 
-**a en b.** Uitkomsten (python3):
+**a en b.** (T1) Uitkomsten (python3):
 
 | Aanroep | Uitkomst |
 | --- | --- |
@@ -61,7 +61,7 @@ Een conclusie als "de tweede stap werkt" is te sterk. Goed is een formulering al
 
 Eén kolom alleen geeft de grootste k bij geslacht (5): twee soorten waarden, goed gespreid. Meer kolommen geven altijd een gelijke of kleinere k, nooit een grotere.
 
-**c. (vwo)**
+**c. (vwo)** (T2)
 
 ```python
 def aantal_alleen(leden, velden):
@@ -82,10 +82,10 @@ Uitkomsten (python3): `["jaar", "geslacht"]` geeft 3; `["jaar", "postcode"]` gee
 
 ## Het exit-ticket
 
-1. Doel: minder wachtwoorden gedeeld; meting: hoeveel leerlingen zeggen dat ze een wachtwoord deelden (of het aantal gemelde gevallen); vergelijking: klassen zonder de les, of dezelfde klas ervoor. Elke meting die over het doel gaat en een vergelijking met iets is goed.
-2. Het verschil is 25 procentpunten. Bij 12 tegen 12 komt zo'n verschil bij toeval in ongeveer 40% van de beurten voor. Dit bewijst niets, je hebt meer kaartjes nodig.
-3. Elke zin met een echte grens: toeval, te weinig leerlingen, een andere oorzaak, het meet iets naast het doel.
-4. Wat de leerling nog niet snapt: noteer en neem mee.
+1. (T2) Doel 1. Doel: minder wachtwoorden gedeeld; meting: hoeveel leerlingen zeggen dat ze een wachtwoord deelden (of het aantal gemelde gevallen); vergelijking: klassen zonder de les, of dezelfde klas ervoor. Elke meting die over het doel gaat en een vergelijking met iets is goed. Veelgemaakte fouten: een meting over tevredenheid met de les; geen vergelijking ("kijken of het lukt").
+2. (I) Doel 2. Het verschil is 25 procentpunten. Bij 12 tegen 12 komt zo'n verschil bij toeval in ongeveer 40% van de beurten voor. Dit bewijst niets, je hebt meer kaartjes nodig. Veelgemaakte fouten: "A deelt meer, dus de standaard werkt"; het verschil in procent in plaats van procentpunten.
+3. (T1) Doel 3. Elke zin met een echte grens: toeval, te weinig leerlingen, een andere oorzaak, het meet iets naast het doel. Veelgemaakte fouten: "het bewijst niet dat het werkt" zonder reden; "het is niet zeker".
+4. Geen label: wat de leerling nog niet snapt; noteer en neem mee.
 
 ## Controle van de getallen (python3)
 

@@ -4,7 +4,7 @@ De afleidingen, bomen en de aantallen bomen zijn nagelopen met een programma dat
 
 ## Opdracht 1
 
-**a.** Woord 3\*2+4, acht stappen.
+**a.** (T1) Woord 3\*2+4, acht stappen.
 
 | stap | regel die ik gebruik | wat er nu staat |
 | --- | --- | --- |
@@ -18,7 +18,7 @@ De afleidingen, bomen en de aantallen bomen zijn nagelopen met een programma dat
 | 7 | TERM → CIJFER | 3 * 2 + CIJFER |
 | 8 | CIJFER → 4 | 3 * 2 + 4 |
 
-**b.**
+**b.** (T1)
 
 ```text
 SOM
@@ -36,11 +36,11 @@ SOM
          └─ 4
 ```
 
-**c.** 3 \* 2 wordt eerst uitgerekend (dat stuk hangt onder een eigen TERM): 6. Daarna + 4: 10. Veelgemaakte fout: 2 + 4 als eerste nemen; dat geeft 18. In de boom zitten 2 en 4 in verschillende takken en 3 \* 2 hangt dieper.
+**c.** (T1) 3 \* 2 wordt eerst uitgerekend (dat stuk hangt onder een eigen TERM): 6. Daarna + 4: 10. Veelgemaakte fout: 2 + 4 als eerste nemen; dat geeft 18. In de boom zitten 2 en 4 in verschillende takken en 3 \* 2 hangt dieper.
 
 ## Opdracht 2
 
-**a.** Woord 5\*6, vijf stappen.
+**a.** (T1) Woord 5\*6, vijf stappen.
 
 | stap | regel | wat er nu staat |
 | --- | --- | --- |
@@ -51,7 +51,7 @@ SOM
 | 4 | TERM → CIJFER | 5 * CIJFER |
 | 5 | CIJFER → 6 | 5 * 6 |
 
-**b.**
+**b.** (T1)
 
 ```text
 SOM
@@ -68,13 +68,15 @@ Er hangt geen tweede SOM in, want SOM → TERM gebruikt geen plusteken: er is da
 
 ## Opdracht 3
 
-**a.** 6+2\*3.
+**a.** (T1) 6+2\*3.
 
-**b.** Het stuk 2 \* 3 (de onderste TERM met drie kinderen). Dat wordt eerst uitgerekend.
+**b.** (T1) Het stuk 2 \* 3 (de onderste TERM met drie kinderen). Dat wordt eerst uitgerekend.
 
-**c.** 2 \* 3 = 6, dan 6 + 6 = 12. Wie links naar rechts rekent, krijgt (6 + 2) \* 3 = 24: fout.
+**c.** (T1) 2 \* 3 = 6, dan 6 + 6 = 12. Wie links naar rechts rekent, krijgt (6 + 2) \* 3 = 24: fout.
 
 ## Opdracht 4
+
+(T2)
 
 | woord | boom? | waarom niet / opmerking |
 | --- | --- | --- |
@@ -86,11 +88,11 @@ Er hangt geen tweede SOM in, want SOM → TERM gebruikt geen plusteken: er is da
 
 ## Opdracht 5 (havo)
 
-Open. Controleer: (1) elke stap van de afleiding gebruikt één regel, op het meest linkse hoofdletterwoord, (2) de bladeren van de boom geven van links naar rechts het woord, (3) de uitkomst klopt: het stuk met \* rekent eerst. Een voorbeeld: 2+3\*4 geeft 14 (de boom staat in de les). Veelgemaakte fouten: een stap overslaan, twee symbolen in één stap vervangen, vergeten dat na \* een TERM komt.
+(T2) Open. Controleer: (1) elke stap van de afleiding gebruikt één regel, op het meest linkse hoofdletterwoord, (2) de bladeren van de boom geven van links naar rechts het woord, (3) de uitkomst klopt: het stuk met \* rekent eerst. Een voorbeeld: 2+3\*4 geeft 14 (de boom staat in de les). Veelgemaakte fouten: een stap overslaan, twee symbolen in één stap vervangen, vergeten dat na \* een TERM komt.
 
 ## Opdracht 6 (vwo)
 
-**a.** De twee bomen van 8-3-2 met `SOM → SOM - SOM | CIJFER`:
+**a.** (I) De twee bomen van 8-3-2 met `SOM → SOM - SOM | CIJFER`:
 
 ```text
 Boom 1 (8-3 eerst)           Boom 2 (3-2 eerst)
@@ -109,13 +111,13 @@ SOM                          SOM
       └─ 2                            └─ 2
 ```
 
-**b.** Boom 1: (8 - 3) - 2 = 3. Boom 2: 8 - (3 - 2) = 7.
+**b.** (T2) Boom 1: (8 - 3) - 2 = 3. Boom 2: 8 - (3 - 2) = 7.
 
-**c.** Een woord met twee bomen heeft twee betekenissen, en de computer weet niet welke jij bedoelt. Bij 8-3-2 is de uitkomst 3 of 7, afhankelijk van de boom. Een grammatica voor een programmeertaal moet dat voorkomen.
+**c.** (I) Een woord met twee bomen heeft twee betekenissen, en de computer weet niet welke jij bedoelt. Bij 8-3-2 is de uitkomst 3 of 7, afhankelijk van de boom. Een grammatica voor een programmeertaal moet dat voorkomen.
 
 ## Opdracht 7 (extra, vwo)
 
-**a.** Met de platte grammatica heeft 3\*4+5 één boom:
+**a.** (T2) Met de platte grammatica heeft 3\*4+5 één boom:
 
 ```text
 SOM
@@ -131,21 +133,21 @@ SOM
          └─ 5
 ```
 
-**b.** In deze boom wordt 4 + 5 eerst uitgerekend (het diepste stuk met een operator), daarna 3 \* 9 = 27. Met de Rekentaal wordt 3 \* 4 eerst uitgerekend: 12 + 5 = 17. Dat zijn verschillende uitkomsten.
+**b.** (I) In deze boom wordt 4 + 5 eerst uitgerekend (het diepste stuk met een operator), daarna 3 \* 9 = 27. Met de Rekentaal wordt 3 \* 4 eerst uitgerekend: 12 + 5 = 17. Dat zijn verschillende uitkomsten.
 
-**c.** De woorden zijn gelijk, de structuur niet. De boom bepaalt de betekenis. De platte grammatica kent geen voorrang van maal boven plus; de Rekentaal doet dat met de extra regel voor TERM. (Gecontroleerd: beide grammatica's maken dezelfde woorden tot en met zeven terminals.)
+**c.** (I) De woorden zijn gelijk, de structuur niet. De boom bepaalt de betekenis. De platte grammatica kent geen voorrang van maal boven plus; de Rekentaal doet dat met de extra regel voor TERM. (Gecontroleerd: beide grammatica's maken dezelfde woorden tot en met zeven terminals.)
 
 ## Opdracht 8
 
-**a.** Python geeft `Expression(body=BinOp(left=BinOp(left=Constant(value=3), op=Mult(), right=Constant(value=2)), op=Add(), right=Constant(value=4)))`, verdeeld over regels met inspringing. Het diepste stuk is het product 3 \* 2; dat klopt met de boom uit opdracht 1.
+**a.** (T2) Python geeft `Expression(body=BinOp(left=BinOp(left=Constant(value=3), op=Mult(), right=Constant(value=2)), op=Add(), right=Constant(value=4)))`, verdeeld over regels met inspringing. Het diepste stuk is het product 3 \* 2; dat klopt met de boom uit opdracht 1.
 
-**b.** `4**5` geeft 1024: het is een machtsverheffing. `*4+5` geeft een SyntaxError (`invalid syntax`). `4**5` staat niet in de Rekentaal (de regels hebben geen `**`), maar wel in Python. De taal van Python is dus groter dan de Rekentaal; ze heeft meer regels.
+**b.** (I) `4**5` geeft 1024: het is een machtsverheffing. `*4+5` geeft een SyntaxError (`invalid syntax`). `4**5` staat niet in de Rekentaal (de regels hebben geen `**`), maar wel in Python. De taal van Python is dus groter dan de Rekentaal; ze heeft meer regels.
 
 ## Exit-ticket
 
-1. 2\*3 afleiden: SOM ⇒ TERM ⇒ CIJFER \* TERM ⇒ 2 \* TERM ⇒ 2 \* CIJFER ⇒ 2\*3 (vijf stappen). Fout: stappen overslaan of twee regels in één stap.
-2. Boom van 2+3: SOM met drie kinderen TERM, + en SOM; TERM → CIJFER → 2; SOM → TERM → CIJFER → 3. Zes regeltoepassingen.
-3. Nee. Na de plus moet een SOM komen, en die begint met een CIJFER. Er is niets, dus geen boom. Python geeft hier een SyntaxError.
+1. (T1) Doel 1. 2\*3 afleiden: SOM ⇒ TERM ⇒ CIJFER \* TERM ⇒ 2 \* TERM ⇒ 2 \* CIJFER ⇒ 2\*3 (vijf stappen). Veelgemaakte fouten: stappen overslaan, of twee regels in één stap.
+2. (T1) Doel 2. Boom van 2+3: SOM met drie kinderen TERM, + en SOM; TERM → CIJFER → 2; SOM → TERM → CIJFER → 3. Zes regeltoepassingen. Veelgemaakte fouten: de strings van de afleiding in een rij tekenen, of de bladeren niet van links naar rechts zetten.
+3. (T2) Doel 3. Nee. Na de plus moet een SOM komen, en die begint met een CIJFER. Er is niets, dus geen boom. Python geeft hier een SyntaxError. Veelgemaakte fout: "ja", of "nee" zonder reden.
 
 ## Controlemomenten in de les
 

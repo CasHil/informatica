@@ -31,13 +31,13 @@ De rollen en de regels over eigen werk staan op het werkblad van M2.4 en gelden 
 
 Aan het eind van deze les kan de leerling:
 
-1. een toestandsdiagram omzetten naar een programma met een variabele `toestand`, per pijl een `if` of `elif`, en per toestand een actie op een pin;
-2. de besturing testen met een testtabel: bij elke eis een gewoon geval, een randgeval en een ongeldig geval, met de verwachting opgeschreven vóór het uitvoeren;
-3. een fout inperken door één ding tegelijk te veranderen en de uitkomst van de toets te vergelijken.
+1. een toestandsdiagram **omzetten** naar een programma met een variabele `toestand`, per pijl een `if` of `elif`, en per toestand een actie op een pin (toepassen). Je laat het zien door in tabel 1b bij elke pijl de regel aan te wijzen en het programma te draaien (mijlpaal 3);
+2. de besturing **testen** met een testtabel: bij elke eis een gewoon geval, een randgeval en een ongeldig geval, met de verwachting opgeschreven vóór het uitvoeren (toepassen). Je laat het zien door zes tests in te vullen, met de verwachting vóór de uitkomst;
+3. een fout **inperken** door één ding tegelijk te veranderen en de uitkomst van de toets te vergelijken (toepassen). Je laat het zien door op te schrijven wat je veranderde en wat het getal van de toets deed.
 
 Waarom dit ertoe doet: een besturing die "werkt" kan toch te vaak schakelen, te laat reageren of bij een kapotte sensor schade doen. De toets maakt het een getal, en een fout kun je alleen vinden als je weet welke verandering iets deed.
 
-De doelen komen op slide 5, na de ontdekking: de klas vindt zelf dat een besturing een geheugen nodig heeft.
+De doelen komen op slide 5, na de ontdekking: de klas vindt zelf dat een besturing een geheugen nodig heeft. De slide toont per doel het werkwoord en het criterium.
 
 **Dit is een practicumles, en de tijdsverdeling wijkt af van het lesmodel.** De uitleg duurt 27 minuten en bevat veel controlemomenten; de leerlingen werken 19 minuten aan hun eigen besturing, met het sjabloon als hulp. Alleen het typen van de lus en het invullen van de testtabel zijn nieuw werk.
 
@@ -57,6 +57,8 @@ De doelen komen op slide 5, na de ontdekking: de klas vindt zelf dat een besturi
 
 Optelling: 3 + 6 + 2 + 6 + 2 + 4 + 4 + 19 + 4 = 50 minuten.
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 7: 6 minuten, waarin de klas de volgende stap meezegt.
+
 Loopt de les uit: op slide 7 doe ik klik 7 tot en met 9 samen (het alarm) en klik 10 tot en met 13 in twee zinnen; slide 9 gaat in twee minuten (alleen de eerste en de derde rij); en stap 3 van het werkblad wordt huiswerk. Nooit overslaan: controle 1 (slide 8) en 2 (slide 10), het aftekenen van mijlpaal 3 en het exit-ticket.
 
 ## Voorkennis activeren
@@ -68,6 +70,7 @@ Loopt de les uit: op slide 7 doe ik klik 7 tot en met 9 samen (het alarm) en kli
 - Wie C kiest (430), laat de omrekening weg: de sensorwaarde is geen graden.
 - Wie D kiest (20), neemt de ijkfactor als antwoord.
 - Vervolgvraag, mondeling: "Waar staat zo'n regel in jullie programma?" Bovenaan de lus, met de factor in een constante.
+- Tweede vraag, mondeling, uit D1.6: "Je hebt drie losse `if`'s onder elkaar en meer dan één voorwaarde is waar. Hoeveel blokken draaien er? En bij `if`, `elif`, `else`?" Meer dan één, en bij een keten hoogstens één. Wie dat nog niet weet, kiest straks `if` waar `elif` hoort (zie Misconcepties). Ik kies de leerling met een naamstokje en wacht minstens drie seconden.
 
 Brugzin: "In jullie programma staat zo'n regel bovenaan de lus. Vandaag komt de rest."
 
@@ -97,6 +100,10 @@ Bewust niet in deze les:
 
 Vragen die helpen: "Wat staat er in jullie diagram dat dit mogelijk maakt?" (de toestanden) "Wat gebeurt er als je het geheugen weghaalt?" (de verwarming wisselt bij elke meting rond 20: 115 omschakelingen in plaats van 21).
 
+**Wat de klas voorspelt, waarop ze let en wie verklaart (slide 3).** De klas voorspelt per meting aan of uit. Ze let op de gele rijen: dezelfde meting met twee antwoorden. Een leerling verklaart wat de rechter besturing weet wat de linker niet weet. Dezelfde opbouw geldt voor slide 9 (per rij voorspellen, een leerling verklaart waarom die rij bij die soort hoort) en slide 11 (voorspellen of het getal beter of slechter wordt, een leerling verklaart waarom één verandering tegelijk iets laat zien).
+
+**Verbinding:** op slide 7 koppel ik elke bol en pijl uit het toestandsdiagram van M2.4 aan een waarde van `toestand` en een `if` of `elif` in de code (van weergave naar weergave), en op slide 3 koppel ik het geheugen aan de toestanden uit dat diagram.
+
 ## Voordoen (hardop denken)
 
 **Slide 7, 6 minuten.** Ik zet het diagram van de koelkastdeur uit M2.4 om in code (dicht, open, alarm). Het is een ander proces dan de drie van het werkblad, zodat niemand het kan kopiëren. Ik zeg eerst de regel: "Elke bol is een waarde van de variabele `toestand`. Elke pijl is een `if` of `elif`. De actie staat onderaan, voor de sleep." Eén klik per denkstap:
@@ -119,9 +126,11 @@ Vragen die helpen: "Wat staat er in jullie diagram dat dit mogelijk maakt?" (de 
 
 Ik zeg erbij: ik test met 3000 ms, in een echt programma staat dat getal als constante bovenaan. En: ik sla de rondes tussen twee klikken over; regel 3 en regel 11 gelden in elke ronde.
 
+Ik loop de code regel voor regel na en noem de waarden hardop: "toestand is dicht, deur is 1, start is 500." Vóór elke klik zegt de klas de volgende stap. Haken leerlingen af, bijvoorbeeld omdat ze de volgorde van de `if`'s kwijt zijn, dan ga ik terug naar de pijl in het diagram en laat ik een leerling zeggen welke pijl bij deze regel hoort, voordat ik verder klik.
+
 ## Begeleide inoefening en controle van begrip
 
-Drie controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag. Bij elk moment ga ik verder als ongeveer 80% het goed heeft.
+Drie controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag. Bij elk moment ga ik verder als ongeveer 80% het goed heeft. Iedereen schrijft een antwoord op het wisbordje. Bij een mondelinge vraag wacht ik minstens drie seconden en geef ik de beurt willekeurig met een naamstokje. "Zijn er vragen?" is geen controlemoment. Heeft de klas minder dan 80% goed, dan volgt de actie uit de laatste kolom en een extra opgave van hetzelfde soort; pas daarna gaan de tweetallen aan het werk.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -148,14 +157,25 @@ Wat de foute antwoorden betekenen:
 
 **Slide 13, 19 minuten.** Alleen starten als moment 2 en 3 goed gingen. Zo niet, doe eerst één voorbeeld klassikaal en kort het practicum in tot 15 minuten.
 
-| Stap op het werkblad | Inhoud | Richttijd | Opmerking |
-| --- | --- | --- | --- |
-| Voorbereiden | Map met de drie bestanden, sjabloon openen | 2 minuten | Computer starten telt mee; zonder map begint niemand |
-| 1a, 1b, 1c | Instellingen, pijlen naar regels, acties | 6 minuten | Typer en meelezer wisselen na 1b |
-| Mijlpaal 3 | Uitvoeren met `SCENARIO = 0`, uitkomst noteren | 2 minuten | Buurtweetal tekent af |
-| 2 | Testtabel met zes tests | 5 minuten | Verwachting vóór uitvoeren |
-| 3 | Eén fout inperken | 3 minuten | Als alles goed is: oefening met opzet gemaakte fout |
-| Mijlpaal 4 | Regelvraag aan elke leerling | tussendoor | Ik loop langs |
+De instructie telt mee in de 19 minuten en staat ook op de slide (vier punten):
+
+- Wat: stap 1, 2 en 3 van het werkblad, met het sjabloon van jullie eigen proces.
+- Hoe: in het tweetal, met de rollen van M2.4 (typer en meelezer, wisselen na 1b). De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond. De tweetallen zijn die van M2.4.
+- Hoe lang: 19 minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan het buurtweetal, dan ik.
+- Het werk: het buurtweetal tekent mijlpaal 3 af, ik teken mijlpaal 4 af met een regelvraag, en wat niet af is, is huiswerk.
+- Klaar: het logboek, daarna een van de sneller-klaar-opdrachten uit Differentiatie.
+
+| Stap op het werkblad | Soort | Inhoud | Richttijd | Opmerking |
+| --- | --- | --- | --- | --- |
+| Voorbereiden | n.v.t. | Map met de drie bestanden, sjabloon openen | 2 minuten | Computer starten telt mee; zonder map begint niemand |
+| 1a, 1b, 1c | vastzetting | Instellingen, pijlen naar regels, acties (dezelfde omzetting als op slide 7, nu voor het eigen proces) | 6 minuten | Typer en meelezer wisselen na 1b |
+| Mijlpaal 3 | vastzetting | Uitvoeren met `SCENARIO = 0`, uitkomst noteren | 2 minuten | Buurtweetal tekent af |
+| 2 | synthese | Testtabel met zes tests | 5 minuten | Verwachting vóór uitvoeren |
+| 3 | verdieping | Eén fout inperken | 3 minuten | Als alles goed is: oefening met opzet gemaakte fout |
+| Mijlpaal 4 | n.v.t. | Regelvraag aan elke leerling | tussendoor | Ik loop langs |
+
+Feedback tijdens het werk gaat over de aanpak, niet over de persoon of een cijfer. Bij stap 1 vraag ik: "Hoe weet je dat deze regel bij die pijl hoort?" Bij stap 2 en 3: "Hoe controleer je dat?" Een tweetal dat bij controle 2 of 3 onder de 80% zat, werkt de eerste minuten met mij aan de makkelijkste opdracht: stap 1b, pijl voor pijl, met mijn eerste regel als start.
 
 Haalbaarheid: 18 minuten voor 19 minuten werk, met de regelvraag als spelingsruimte. Het is krap: een tweetal dat bij 1b vastloopt, haalt stap 3 niet. Wat niet af is, is huiswerk, en mijlpaal 4 kan tot in M2.6 worden afgetekend.
 
@@ -185,7 +205,7 @@ Wat ik veel zie, en wat ik dan vraag:
 3. Wat veranderde je, en wat deed dat met een getal van de toets? (doel 3)
 4. Wat is nog onduidelijk?
 
-Na de les leg ik de briefjes per tweetal naast elkaar. Schrijven twee partners een andere regel op, of kunnen ze geen pijl aanwijzen, dan begin ik in M2.6 bij dat tweetal. Slide 15 is de vooruitblik: volgende les (M2.6) draait de toets met een andere dag en een storing, verbeteren de leerlingen wat fout is, en laten ze het zien. Het eerste blok van M2.6 is het afmaken van mijlpaal 4.
+Na de les leg ik de briefjes per tweetal naast elkaar en noteer ik het percentage per vraag. Vraag 1: goed … %, fout … % (een regel zonder toestand, of een `if` waar `elif` hoort). Vraag 2: goed … %, fout … % (een test zonder verwachting vooraf). Vraag 3: goed … %, fout … % (twee dingen tegelijk veranderd). Schrijven twee partners een andere regel op, of kunnen ze geen pijl aanwijzen, dan begin ik in M2.6 bij dat tweetal: in het eerste blok loop ik eerst langs hen, voordat ik andere tweetallen afteken. Is minder dan 80% goed bij een vraag, dan begin ik M2.6 met één extra voorbeeld bij dat doel op het bord. Slide 15 is de vooruitblik: volgende les (M2.6) draait de toets met een andere dag en een storing, verbeteren de leerlingen wat fout is, en laten ze het zien. Het eerste blok van M2.6 is het afmaken van mijlpaal 4.
 
 ## Differentiatie havo/vwo
 
@@ -196,15 +216,21 @@ Na de les leg ik de briefjes per tweetal naast elkaar. Schrijven twee partners e
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| De besturing hoeft niets te onthouden | Alleen `if graden < 20: aan else: uit` | Slide 3: dezelfde meting, twee antwoorden; 115 omschakelingen |
-| Elke pijl is een `if`, ook achter elkaar | Meerdere `if` in één ronde, toestand verspringt | `elif`: één pijl per ronde |
-| De toestand hoort binnen de lus | `toestand = "uit"` als eerste regel van de lus | Eén keer vóór de lus; de lus is de tijd |
-| Een test is een poging die lukt | Verwachting wordt achteraf opgeschreven | Een afwijking tussen verwachting en uitkomst is een gevonden fout |
-| Als het in één run goed gaat, klopt het | "Het werkt, de eis is goed" | Scenario 1 in M2.6; slagboom met ronde 2000 (3000 goed, 3900 fout) |
-| Veel dingen tegelijk veranderen gaat sneller | Twee wijzigingen na één fout | Slide 11 en 12: één ding tegelijk |
-| De sensorfout is zeldzaam, dus onbelangrijk | De `fout`-tak ontbreekt | 150 s verwarming zonder een sensor; wat doet de kamer dan? |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Het geheugen van de besturing | toestand | Een variabele die onthoudt in welke bol van het diagram de besturing zit | `toestand = "open"` | De meting van de sensor |
+| De grens van een eis | randgeval | Een test precies op de grens van een eis | de deur precies 3000 ms open | De deur 10 s open (gewoon geval) |
+| Een fout kleiner maken | inperken | Eén ding veranderen en met het getal van de toets vergelijken | alleen `BOVEN` veranderen | `BOVEN` en `ONDER` tegelijk veranderen |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| De besturing hoeft niets te onthouden | Alleen `if graden < 20: aan else: uit` | Slide 3 eerst laten voorspellen: dezelfde meting, twee antwoorden | 115 omschakelingen tegenover 21 laten zien | Hypothese |
+| Elke pijl is een `if`, ook achter elkaar | Meerdere `if` in één ronde, toestand verspringt; ook het antwoord op de ophaalvraag over losse `if`'s | De ophaalvraag uit D1.6 vooraf stellen | `elif`: één pijl per ronde | Hypothese |
+| De toestand hoort binnen de lus | `toestand = "uit"` als eerste regel van de lus | Bij slide 7 zeggen: de toestand begint vóór de lus | Eén keer vóór de lus; de lus is de tijd | Hypothese |
+| Een test is een poging die lukt | Verwachting wordt achteraf opgeschreven | Op de tabel de kolom "verwachting" vóór "uitkomst" laten invullen | Een afwijking tussen verwachting en uitkomst is een gevonden fout | Hypothese |
+| Als het in één run goed gaat, klopt het | "Het werkt, de eis is goed" | De rij met `SCENARIO = 2` verplicht stellen in de testtabel | Scenario 1 in M2.6; slagboom met ronde 2000 (3000 goed, 3900 fout) | Hypothese |
+| Veel dingen tegelijk veranderen gaat sneller | Twee wijzigingen na één fout; antwoord A, B of C bij moment 3 | Slide 11 eerst laten voorspellen | Slide 11 en 12: één ding tegelijk | Hypothese |
+| De sensorfout is zeldzaam, dus onbelangrijk | De `fout`-tak ontbreekt | Het ongeldige geval als eigen rij in de testtabel | 150 s verwarming zonder een sensor; wat doet de kamer dan? | Hypothese |
 
 ## Materiaal
 
@@ -213,5 +239,5 @@ Na de les leg ik de briefjes per tweetal naast elkaar. Schrijven twee partners e
 - Map `materiaal/`: `sjabloon_kamer.py`, `sjabloon_plantenbak.py`, `sjabloon_slagboom.py` voor de leerlingen en `oplossing_kamer.py`, `oplossing_plantenbak.py`, `oplossing_slagboom.py` voor mij. Daarnaast hebben de leerlingen `sim_microbit.py` (de versie van M1.1) en `scenarios.py` uit `materiaal/` van M2.4 nodig, in dezelfde map als het programma.
 - Computers met Python 3.11 of nieuwer en een editor (bijvoorbeeld Thonny), één per tweetal. Wisbordjes en stiften, briefjes voor het exit-ticket, mijn lijst voor de regelvragen.
 - Het programma werkt zonder aanpassing op een echte micro:bit: de `try`-regel pakt dan de echte `microbit`-module en slaat de simulatie over. Wie een echte opstelling heeft, test daarmee ook; de toets van de simulatie ontbreekt dan, dus de testtabel doen ze met eigen metingen. nakijken: dat `sleep`, `running_time` en `pinN.read_analog()` op de micro:bit hetzelfde doen als in de simulatie (microbit-micropython.readthedocs.io).
-- Slide 3 is click-driven (`Geheugen`), slide 7 gebruikt de gedeelde `CodeSpoor`, slide 9 `Voorspel`, slide 11 `Vangnet`, slide 6 `Practicumroute`. Het beeld hangt alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.
+- Slide 3 is click-driven (`Geheugen`), slide 7 gebruikt de gedeelde `CodeSpoor`, slide 9 `Voorspel`, slide 11 `Vangnet`, slide 6 `Practicumroute`. Het beeld hangt alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld. Doel per hulpmiddel: `Geheugen` (slide 3) en `CodeSpoor` (slide 7) dienen doel 1, `Voorspel` (slide 9) en de toets van `sim_microbit.py` en `scenarios.py` dienen doel 2, `Vangnet` (slide 11) dient doel 3.
 - Deze les toont geen foutmeldingen. Er is dus geen verschil tussen Python-versies in de voorbeelden.

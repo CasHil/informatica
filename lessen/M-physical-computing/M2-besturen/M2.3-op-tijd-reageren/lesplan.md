@@ -22,19 +22,19 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. de slechtste reactietijd van een lus met een sleep uitrekenen (ronde plus de tijd van de actuator) en zeggen of die een gegeven deadline haalt;
-2. bij een deadline de grootste sleep berekenen die de deadline zeker haalt;
-3. in code iets op vaste tijden laten gebeuren met `running_time()`, zonder de lus stil te zetten.
+1. de slechtste reactietijd van een lus met een sleep **uitrekenen** (ronde plus de tijd van de actuator) en zeggen of die een gegeven deadline haalt (toepassen). Je laat het zien door de som op te schrijven bij opdracht 1b en 2 en bij exit-ticket vraag 1;
+2. bij een deadline de grootste sleep **berekenen** die de deadline zeker haalt (toepassen). Je laat het zien door de aftrekking op te schrijven bij controle 2 en 4 en bij exit-ticket vraag 2;
+3. in code iets op vaste tijden laten gebeuren met `running_time()`, zonder de lus stil te zetten: de regel **schrijven** (toepassen). Je laat het zien door in het exit-ticket vraag 3 de regel met `running_time()` op te schrijven (controle 3 en opdracht 4b bereiden dat voor).
 
 Waarom dit ertoe doet: een slagboom, een airbag, een liftdeur en een robotarm moeten binnen een bepaalde tijd reageren. Een besturing die te laat is, is net zo fout als een besturing die niets doet. Zo'n systeem heet een realtime systeem, de term uit de eindterm.
 
-De doelen komen op slide 6, na het spel en de tijdlijn. Dat is bewust: de leerlingen ontdekken eerst zelf dat een lange sleep je blind maakt.
+De doelen komen op slide 6, na het spel en de tijdlijn. Dat is bewust: de leerlingen ontdekken eerst zelf dat een lange sleep je blind maakt. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over `sleep(500)`, wisbordjes | Schrijft een letter, steekt het bordje op |
+| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over `sleep(500)`, wisbordjes, en een mondelinge vraag over een pin | Schrijft een letter, steekt het bordje op |
 | 0:04 | Ontdekken (spel) | 3 | Is de wereld: houdt een kaart omhoog tijdens hun slaap | Slaapt met gesloten ogen, kijkt, steekt een hand op |
 | 0:07 | Ontdekken (tijdlijn) | 4 | Laat voorspellen, klikt door drie rondes | Voorspelt ja of nee, vergelijkt |
 | 0:12 | Naam en leerdoelen | 5, 6 | Geeft de naam reactietijd, benoemt de doelen | Luistert |
@@ -49,16 +49,19 @@ De doelen komen op slide 6, na het spel en de tijdlijn. Dat is bewust: de leerli
 
 Optelling: 4 + 3 + 5 + 1 + 3 + 5 + 2 + 3 + 2 + 6 + 12 + 4 = 50 minuten.
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 8: 5 minuten. Daarna doet de klas controle 2.
+
 Loopt de les uit: sla de derde ronde van het spel over (3 minuten wordt 2), neem op slide 10 alleen klik 1 en 2 en laat de oplossing (klik 3) naar slide 11 doorschuiven, en maak opdracht 3 van het werkblad huiswerk. Sla het exit-ticket en controle 2 nooit over.
 
 ## Voorkennis activeren
 
-**Slide 2, 4 minuten.** Eén ophaalvraag uit M2.2 en D1.7: een regelkring in code, met `sleep(500)`. Hoe vaak per seconde meet het programma? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
+**Slide 2, 4 minuten.** Eén ophaalvraag uit M2.2 en D1.7: een regelkring in code, met `sleep(500)`. Hoe vaak per seconde meet het programma? De klas rekent de lus dus na (traceren). Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
 
 - Goed antwoord: B (2 keer).
 - Wie A kiest (500 keer), leest de 500 als een aantal en niet als een tijd.
 - Wie C kiest (0,5 keer), deelt 500 door 1000 en draait het om.
 - Vervolgvraag, mondeling: "Wat doet het programma in die halve seconde?" Niets. Dat is de kern van vandaag.
+- Tweede vraag, mondeling, uit M1.3: "Wat doet `pin1.write_digital(1)`?" De pin gaat aan: de lamp of de boom krijgt stroom. Ik wacht minstens drie seconden, kies de leerling met een naamstokje en laat een tweede leerling het antwoord in eigen woorden herhalen. Wie "leest de pin" zegt, haalt lezen en schrijven door elkaar: dat heb ik nodig bij de code van deze les.
 
 Brugzin: "Dit programma kijkt twee keer per seconde. Of dat genoeg is, hangt af van de wereld. We spelen de wereld na."
 
@@ -84,7 +87,9 @@ Bewust niet in deze les: een tweede sensor, meerdere gebeurtenissen die elkaar o
 
 Ik zeg tot slide 5 niets over reactietijd. Vragen die helpen: "Waarom zag niemand de kaart in ronde 1?" "Wat is het verschil met ronde 2?"
 
-**Ontdekken, de tijdlijn (slide 4, 5 minuten).** De klas voorspelt eerst op het wisbordje: haalt elke auto de deadline van 3,5 s bij een sleep van 3000 ms? Daarna klik ik door 3000, 1000 en 250 ms. De auto blijft staan, dus hij wordt niet gemist, maar wel te laat gezien. Bij 250 ms gaat de wachttijd niet naar nul: de boom heeft 2 s nodig. Dat is de eerste aanwijzing voor de som van stap 2. De getallen van de slide (3,7 s en 4,5 s; 2,7 s en 2,5 s; 2,2 s en 2,0 s) komen uit dezelfde stappen als de Python-simulatie en zijn daarmee vergeleken (opnieuw gedraaid met de simulatie van M1.1).
+**Ontdekken, de tijdlijn (slide 4, 5 minuten).** De klas voorspelt eerst op het wisbordje: haalt elke auto de deadline van 3,5 s bij een sleep van 3000 ms? Daarna klik ik door 3000, 1000 en 250 ms. De auto blijft staan, dus hij wordt niet gemist, maar wel te laat gezien. Bij 250 ms gaat de wachttijd niet naar nul: de boom heeft 2 s nodig. Dat is de eerste aanwijzing voor de som van stap 2. De getallen van de slide (3,7 s en 4,5 s; 2,7 s en 2,5 s; 2,2 s en 2,0 s) komen uit dezelfde stappen als de Python-simulatie en zijn daarmee vergeleken (opnieuw gedraaid met de simulatie van M1.1). De klas let op de gele streepjes en op de lengte van elke wachttijd. Na de laatste klik verklaart een leerling in eigen woorden wat de ronde met de wachttijd doet.
+
+**Verbinding:** op slide 4 koppel ik de tijdlijn aan het spel van slide 3 (van ervaring naar tijdlijn), en op slide 11 koppel ik de klok aan het trappenhuislicht van M2.1, de vraag die daar open bleef.
 
 ## Voordoen (hardop denken)
 
@@ -100,11 +105,11 @@ Ik zeg tot slide 5 niets over reactietijd. Vragen die helpen: "Waarom zag nieman
 
 Daarna zeg ik de formule hardop: de slechtste reactietijd is ronde plus actuator, en die moet kleiner zijn dan of gelijk zijn aan de deadline. Ik leg de ronde uit: de sleep plus de tijd die je programma rekent, meestal klein. Het woord realtime noem ik één keer.
 
-**Slide 10 en 11, 5 minuten (stap 3 en 4).** Op slide 10 vraag ik eerst: "Ik wil elke 5 seconden melden dat het werkt. Ik zet sleep(5000) in de lus. Wat gebeurt er met de auto op 1,3 s?" De klas voorspelt, ik klik. Op slide 11 loop ik de code langs, regel voor regel (en zeg: "dit is het antwoord op de vraag over het trappenhuislicht uit M2.1"): "`laatste` onthoudt wanneer ik voor het laatst meldde. Elke ronde reken ik uit hoe lang geleden dat was. Is het 5000 of meer, dan meld ik en onthoud ik het nieuwe tijdstip."
+**Slide 10 en 11, 5 minuten (stap 3 en 4).** Op slide 10 vraag ik eerst: "Ik wil elke 5 seconden melden dat het werkt. Ik zet sleep(5000) in de lus. Wat gebeurt er met de auto op 1,3 s?" De klas voorspelt, ik klik. De klas let op wat de lus tussen twee blikken doet; een leerling verklaart waarom de auto op 1,3 s te laat wordt gezien. Op slide 11 loop ik de code regel voor regel na en noem ik de waarden hardop, zoals "laatste is 0, nu is het 100, het verschil is 100, dat is kleiner dan 5000" (en zeg: "dit is het antwoord op de vraag over het trappenhuislicht uit M2.1"). Haakt een leerling af, dan tel ik op het bord de rondes van 100 ms tot 5000 met hem door. Ik zeg: "`laatste` onthoudt wanneer ik voor het laatst meldde. Elke ronde reken ik uit hoe lang geleden dat was. Is het 5000 of meer, dan meld ik en onthoud ik het nieuwe tijdstip."
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten, naast de ophaalvraag op slide 2. Bij elk moment antwoordt iedereen tegelijk op een wisbordje en ga ik verder als ongeveer 80% het goed heeft.
+Vier controlemomenten, naast de ophaalvraag op slide 2. Bij elk moment antwoordt iedereen tegelijk op een wisbordje en ga ik verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -127,20 +132,31 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 13, 12 minuten.** Alleen starten als moment 3 en 4 goed gingen. Zo niet, doe eerst opdracht 1b klassikaal en kort het zelfstandig werken in tot 8 minuten (alleen opdracht 2 en 3a).
+**Slide 13, 12 minuten.** Begin pas als moment 3 en 4 goed gingen. Zo niet, doe eerst opdracht 1b klassikaal en kort het zelfstandig werken in tot 8 minuten (alleen opdracht 2 en 3a).
 
-| Opdracht | Inhoud | Minuten | Havo | Vwo |
-| --- | --- | --- | --- | --- |
-| 2a tot en met 2d | Rekenen met het slechtste geval (papier) | 3 | in de les | in de les |
-| 3a | Slagboom draaien met drie waarden voor `RONDE` (computer starten telt mee) | 6, waarvan 3 om te starten | in de les, drie waarden | in de les, drie waarden |
-| 4a, 4b | `running_time()` invullen | 3 | in de les | huiswerk |
-| 5a | De formule met rekentijd | 3 | extra | in de les |
-| 2e, 3b, 3c | Waarom lager dan de som; waarom niet `sleep(10)`; 4000 bij de sproeier | 4 | huiswerk | huiswerk |
-| 4c, 4d | Slechtste reactietijd van deze lus; meldingen tellen (computer) | 5 | huiswerk | huiswerk |
-| 5b, 5c, 5d | Drift, korte knopdruk, snel is niet altijd goed | 8 | extra | huiswerk |
-| 6 | `is_pressed` en `was_pressed` | 5 | extra, voor wie klaar is | extra, voor wie klaar is |
+De instructie telt mee in de twaalf minuten en staat ook op de slide:
+
+- Wat: havo opdracht 2, 3a, 4a en 4b; vwo opdracht 2, 3a en 5a. Vond je opdracht 1b lastig, begin dan daar.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: twaalf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. De rest van het werkblad is huiswerk.
+- Klaar: opdracht 6.
+
+| Opdracht | Soort | Inhoud | Minuten | Havo | Vwo |
+| --- | --- | --- | --- | --- | --- |
+| 2a tot en met 2d | vastzetting | Rekenen met het slechtste geval (papier) | 3 | in de les | in de les |
+| 3a | vastzetting | Slagboom draaien met drie waarden voor `RONDE` (computer starten telt mee) | 6, waarvan 3 om te starten | in de les, drie waarden | in de les, drie waarden |
+| 4a, 4b | vastzetting | `running_time()` invullen | 3 | in de les | huiswerk |
+| 5a | verdieping | De formule met rekentijd | 3 | extra | in de les |
+| 2e, 3b, 3c | verdieping | Waarom lager dan de som; waarom niet `sleep(10)`; 4000 bij de sproeier | 4 | huiswerk | huiswerk |
+| 4c, 4d | verdieping | Slechtste reactietijd van deze lus; meldingen tellen (computer) | 5 | huiswerk | huiswerk |
+| 5b, 5c, 5d | verdieping | Drift, korte knopdruk, snel is niet altijd goed | 8 | extra | huiswerk |
+| 6 | synthese | `is_pressed` en `was_pressed` | 5 | extra, voor wie klaar is | extra, voor wie klaar is |
 
 In de les: havo 3 + 6 + 3 = 12 minuten, vwo 3 + 6 + 3 = 12 minuten. Zonder computer: ik draai 3a op het scherm en zij schrijven de uitkomsten op; dan is er tijd over voor 2e en 3b.
+
+Wie bij moment 3 of 4 fout had, werkt de eerste minuten met mij aan opdracht 1b (de makkelijkste opdracht) en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 vraag ik "Hoe controleer je dat?" (reken na met het slechtste geval) en bij 3a "Wat is je volgende stap?".
 
 **Huiswerk:** havo ongeveer 15 minuten (2e, 3b, 3c, 4c, 4d, met computer voor 4d). Vwo ongeveer 25 minuten (2e, 3b, 3c, 4a tot en met 4d en 5b tot en met 5d).
 
@@ -153,34 +169,40 @@ In de les: havo 3 + 6 + 3 = 12 minuten, vwo 3 + 6 + 3 = 12 minuten. Zonder compu
 3. Schrijf de regel die iets elke 2000 ms laat gebeuren zonder `sleep(2000)`. (doel 3: `if running_time() - laatste >= 2000:`)
 4. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 1 en 3. Wie vraag 1 mist, rekent in M2.4 nog eens een slechtste geval uit bij het opstellen van de eisen (daar staat het in de planning). Wie vraag 3 mist, krijgt in M2.5 een extra voorbeeld bij het uitwerken van de lus.
+Na de les noteer ik per antwoord het percentage. Vraag 1: 2000 ms en ja … %, 2000 ms zonder te zeggen of het past … %, 1200 of 800 … %, anders … %. Vraag 2: 1500 ms … %, 3500 ms … %, anders … %. Vraag 3: `>= 2000` met `running_time()` … %, `sleep(2000)` of `==` … %, anders … %. Is minder dan 80% goed bij vraag 1 of 2, dan loop ik in M2.4 bij stap 2c (de ronde uitrekenen) eerst langs de tweetallen met die fout. Is minder dan 80% goed bij vraag 3, dan laat ik aan het begin van de volgende les de regel van slide 11 nog eens zien en schrijft een leerling hem na voor elke 3000 ms.
 
 Slide 15 is de vooruitblik: volgende les (M2.4, het eerste van drie practicumlessen) kiezen de leerlingen een eigen proces en maken ze het model en de opstelling. De deadline en de ronde van vandaag komen daar terug in de eisen.
 
 ## Differentiatie havo/vwo
 
-- **Havo:** rekenen met het slechtste geval en de sleep kiezen (opdracht 2 en 3). Het tijdsvak met `running_time()` in een ingevuld voorbeeld (opdracht 4a en 4b). Rekentijd per ronde (opdracht 2d) is de enige uitbreiding.
-- **Vwo:** de formule met rekentijd (opdracht 5a), de afweging tussen `laatste = running_time()` en `laatste = laatste + 2000` (5b), en het verschil tussen een toestand en een korte gebeurtenis (5c).
+- **Havo:** rekenen met het slechtste geval en de sleep kiezen (opdracht 2 en 3, vastzetting). Het tijdsvak met `running_time()` in een ingevuld voorbeeld (opdracht 4a en 4b). Rekentijd per ronde (opdracht 2d) is de enige uitbreiding.
+- **Vwo:** de formule met rekentijd (opdracht 5a, verdieping), de afweging tussen `laatste = running_time()` en `laatste = laatste + 2000` (5b), en het verschil tussen een toestand en een korte gebeurtenis (5c).
 - **Sneller klaar (beide):** opdracht 6, een korte knopdruk.
 - **Meer steun nodig:** opdracht 1b en 2a tot en met 2c, die een enkele aftrekking zijn.
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een snelle processor lost het op | "Dan zet ik de sleep gewoon op nul" | Slide 8: de boom heeft 2000 ms nodig, hoe snel de lus ook is |
-| Als de run goed ging, voldoet het systeem | "Bij mij was het 2700, dat is toch goed?" | Slide 8, klik 4: het slechtste geval, niet één run; opdracht 3b |
-| De sleep is de reactietijd | Antwoord A bij moment 4 | Reactietijd = sleep plus actuator; de actuator doet niets terwijl het programma wacht |
-| `sleep` is neutraal: het programma wacht gewoon | Zet `sleep(5000)` in een bewakingslus | Slide 10: de lus is dan 5 s blind |
-| Met `==` kijk je of de klok precies op 5000 staat | `if running_time() == 5000` | Een ronde kan er overheen springen; `>=` gebruiken |
-| Een korte gebeurtenis ziet je lus altijd | Opdracht 5c | Spel ronde 1, opdracht 6 |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Reactietijd | reactietijd | De tijd van de gebeurtenis tot het effect in de wereld | 3,7 s van de aankomst van de auto tot de open boom | De sleep alleen |
+| Deadline | deadline | De uiterste reactietijd die de opdracht toestaat | 3500 ms voor de slagboom | De reactietijd die je programma haalt |
+| Ronde | ronde | Eén keer door de lus: de sleep plus de rekentijd | `sleep(1000)` plus 20 ms rekenen | De tijd van de actuator |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een snelle processor lost het op | "Dan zet ik de sleep gewoon op nul" | Het spel van slide 3 laten spelen voordat er een getal valt | Slide 8: de boom heeft 2000 ms nodig, hoe snel de lus ook is | Hypothese |
+| Als de run goed ging, voldoet het systeem | "Bij mij was het 2700, dat is toch goed?" | Bij slide 8 zeggen dat ik met het slechtste geval reken | Slide 8, klik 4: het slechtste geval, niet één run; opdracht 3b | Hypothese |
+| De sleep is de reactietijd | Antwoord A bij moment 4 | De formule "ronde plus actuator" op het bord laten staan | Reactietijd = sleep plus actuator; de actuator doet niets terwijl het programma wacht | Hypothese |
+| `sleep` is neutraal: het programma wacht gewoon | Zet `sleep(5000)` in een bewakingslus | Eerst laten voorspellen op slide 10 | Slide 10: de lus is dan 5 s blind | Hypothese |
+| Met `==` kijk je of de klok precies op 5000 staat | `if running_time() == 5000` | Bij slide 11 `>=` hardop zeggen als "5000 of meer" | Een ronde kan er overheen springen; `>=` gebruiken | Hypothese |
+| Een korte gebeurtenis ziet je lus altijd | Opdracht 5c | Het spel in ronde 1: de kaart was al weg | Spel ronde 1, opdracht 6 | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- M2.3` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md) en [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, een groene kaart, briefjes voor het exit-ticket.
-- Computers met Python 3.11 of nieuwer en een editor (bijvoorbeeld Thonny) voor opdracht 3, 4d en 6, met `materiaal/sim_microbit.py`, `materiaal/scenarios.py` en `materiaal/slagboom_les.py` in één map. Zonder computer kan opdracht 3 klassikaal.
+- Wisbordjes en stiften voor de controlemomenten (alle doelen), een groene kaart voor het spel (dient doel 1), briefjes voor het exit-ticket.
+- Computers met Python 3.11 of nieuwer en een editor (bijvoorbeeld Thonny) voor opdracht 3, 4d en 6 (dient doel 1 en 2 bij opdracht 3, doel 3 bij 4d en 6), met `materiaal/sim_microbit.py`, `materiaal/scenarios.py` en `materiaal/slagboom_les.py` in één map. Zonder computer kan opdracht 3 klassikaal.
 - Echte micro:bit (niet nodig): `slagboom_les.py` draait ook op een micro:bit zonder de `try`-regel te veranderen. Sluit een LED aan op pin1 als boom en een drukknop op pin0 als auto (met `pin0.set_pull(pin0.PULL_DOWN)`). nakijken: de aansluiting en de naam `set_pull` in de MicroPython-documentatie van de micro:bit (microbit-micropython.readthedocs.io).
 - De uitvoer van de simulatie (regels als `pin1: digitaal 1`) staat in de antwoorden. Deze les toont geen foutmeldingen. Er is dus geen verschil tussen Python-versies in de voorbeelden.
 - micro:bit-regels in deze les (nakijken: elke regel in de documentatie van de micro:bit-MicroPython, versie van je school): `sleep(ms)`, `running_time()` (ms sinds het opstarten), `pinN.read_digital()`, `pinN.write_digital(0 of 1)`, `button_a.is_pressed()`, `button_a.was_pressed()`.

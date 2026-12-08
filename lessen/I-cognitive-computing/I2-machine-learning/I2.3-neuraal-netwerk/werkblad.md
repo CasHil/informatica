@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Een **neuron** rekent zo: `som = w1 · x1 + w2 · x2 + b`. Is de som **groter dan 0**, dan is de uitvoer 1. Anders is de uitvoer 0.
 
 ## Opdracht 1: knopstanden zoeken
@@ -104,11 +106,11 @@ for x1 in [0, 1]:
         print(x1, x2, netwerk(x1, x2))
 ```
 
-**a.** Schrijf eerst op wat het programma volgens jou print. Voer het dan uit.
+**a.** (traceren) Schrijf eerst op wat het programma volgens jou print. Voer het dan uit.
 
-**b.** Verander het laatste neuron zoals in opdracht 5a en voer het opnieuw uit. Klopt de uitvoer 1, 0, 0, 1?
+**b.** (schrijven) Verander het laatste neuron zoals in opdracht 5a en voer het opnieuw uit. Klopt de uitvoer 1, 0, 0, 1?
 
-**c.** Dit programma telt hoeveel standen van w1, w2 en b (van −3 tot en met 3) een doel halen. Voer het uit voor EN, OF en XOR door de tabel te veranderen.
+**c.** (schrijven) Dit programma telt hoeveel standen van w1, w2 en b (van −3 tot en met 3) een doel halen. Voer het uit voor EN, OF en XOR door de tabel te veranderen.
 
 ```python
 tabel = [[0, 0, 0], [0, 1, 0], [1, 0, 0], [1, 1, 1]]   # EN
@@ -130,4 +132,4 @@ print(aantal)
 
 Elke rij van `tabel` is `[x1, x2, gewenste uitvoer]`.
 
-**d.** Leg uit waarom de uitkomst voor XOR 0 is, ook al probeert de computer alle 343 standen.
+**d.** (uitleggen) Leg uit waarom de uitkomst voor XOR 0 is, ook al probeert de computer alle 343 standen.

@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Alle namen en cijfers zijn verzonnen. Bij de opdrachten gebruik je deze drie tabellen. Het zijn dezelfde als vorige les.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 **leerlingen**
 
 | leerling_id | voornaam | klas | woonplaats |
@@ -79,7 +81,7 @@ Op het scherm licht een stuk van de tabel leerlingen op: de kolommen voornaam en
 
 ## Opdracht 2: van vraag naar zoekopdracht (samen, daarna alleen)
 
-**a.** (wij doen) Geef cijfer_id, vak_id en cijfer van alle cijfers onder 5.5.
+**a.** (wij doen, schrijven) Geef cijfer_id, vak_id en cijfer van alle cijfers onder 5.5.
 
 ```sql
 SELECT ...........................
@@ -87,13 +89,13 @@ FROM ..............................
 WHERE .............................;
 ```
 
-**b.** (jij doet) Geef voornaam en klas van de leerlingen uit Utrecht die in 4V zitten. Schrijf de hele zoekopdracht op je wisbordje en hier:
+**b.** (jij doet, schrijven) Geef voornaam en klas van de leerlingen uit Utrecht die in 4V zitten. Schrijf de hele zoekopdracht op je wisbordje en hier:
 
 ........................................................................................................
 
 ## Opdracht 3: zoekopdrachten schrijven (iedereen, op papier)
 
-Schrijf de hele zoekopdracht en voorspel hoeveel rijen hij geeft. Controleer het straks in opdracht 4.
+Schrijf de hele zoekopdracht (schrijven) en voorspel hoeveel rijen hij geeft (traceren). Controleer het straks in opdracht 4.
 
 | | Vraag | Jouw zoekopdracht | Voorspeld aantal rijen |
 | --- | --- | --- | --- |
@@ -106,9 +108,9 @@ Schrijf de hele zoekopdracht en voorspel hoeveel rijen hij geeft. Controleer het
 
 Start `vraag.py` (of de browsertool met `schooldb.sql`).
 
-**a.** Voer 3a tot en met 3d uit. Klopte je voorspelling? Zo niet: wat had je anders moeten lezen?
+**a.** (traceren) Voer 3a tot en met 3d uit. Klopte je voorspelling? Zo niet: wat had je anders moeten lezen?
 
-**b.** Maak met opzet twee fouten en schrijf de melding op.
+**b.** (uitleggen) Maak met opzet twee fouten en schrijf de melding op.
 
 | Wat je typt | Melding of resultaat |
 | --- | --- |
@@ -120,23 +122,23 @@ Leg bij elk uit wat de oorzaak is.
 
 ## Opdracht 5: zelf zoekopdrachten maken (havo)
 
-**a.** cijfer_id en cijfer van alle cijfers voor Engels (vak_id 2) van 8 of hoger.
+**a.** (schrijven) cijfer_id en cijfer van alle cijfers voor Engels (vak_id 2) van 8 of hoger.
 
-**b.** Alle kolommen van de cijfers van na 31 oktober. De datum staat als tekst, jaar-maand-dag: `'2026-10-31'`. Waarom werkt `>` bij zo'n datum?
+**b.** (schrijven) Alle kolommen van de cijfers van na 31 oktober. De datum staat als tekst, jaar-maand-dag: `'2026-10-31'`. Waarom werkt `>` bij zo'n datum?
 
 *Huiswerk of extra:*
 
-**c.** Alle kolommen van de cijfers van leerling 3 die lager dan 6 zijn.
+**c.** (schrijven) Alle kolommen van de cijfers van leerling 3 die lager dan 6 zijn.
 
-**d.** De voornamen van de leerlingen die niet in Zeist wonen. Gebruik `<>`.
+**d.** (schrijven) De voornamen van de leerlingen die niet in Zeist wonen. Gebruik `<>`.
 
 ## Opdracht 6: OR en haakjes (vwo)
 
 Met `OR` is het genoeg dat één van de twee voorwaarden klopt.
 
-**a.** De voornamen van de leerlingen die in 4V zitten of in Bunnik wonen. Voorspel eerst het aantal rijen.
+**a.** (schrijven) De voornamen van de leerlingen die in 4V zitten of in Bunnik wonen. Voorspel eerst het aantal rijen.
 
-**b.** Voorspel bij beide zoekopdrachten hoeveel rijen er komen en welke voornamen. Voer ze daarna uit.
+**b.** (traceren, uitleggen) Voorspel bij beide zoekopdrachten hoeveel rijen er komen en welke voornamen. Voer ze daarna uit.
 
 ```sql
 SELECT voornaam FROM leerlingen
@@ -150,7 +152,7 @@ Wat doen de haakjes? Welke regel volgt hieruit?
 
 *Huiswerk of extra:*
 
-**c.** Alle kolommen van de cijfers voor Wiskunde (vak_id 1) of Informatica (vak_id 3) die onvoldoende zijn (onder 5.5). Schrijf de zoekopdracht met haakjes. Hoeveel rijen? Hoeveel rijen krijg je als je de haakjes weglaat, en waarom?
+**c.** (schrijven) Alle kolommen van de cijfers voor Wiskunde (vak_id 1) of Informatica (vak_id 3) die onvoldoende zijn (onder 5.5). Schrijf de zoekopdracht met haakjes. Hoeveel rijen? Hoeveel rijen krijg je als je de haakjes weglaat, en waarom?
 
 ## Opdracht 7: dezelfde vraag in Python (huiswerk, computer)
 
@@ -163,11 +165,11 @@ leerlingen = lees_tabel("leerlingen")
 cijfers = lees_tabel("cijfers")
 ```
 
-**a.** Schrijf een lus die de voornamen print van de leerlingen uit 4H die in Zeist wonen. Vergelijk met je antwoord op 3d.
+**a.** (schrijven) Schrijf een lus die de voornamen print van de leerlingen uit 4H die in Zeist wonen. Vergelijk met je antwoord op 3d.
 
-**b.** Schrijf een lus die van alle cijfers onder 5.5 het cijfer_id en het cijfer print. Vergelijk met het resultaat van 2a.
+**b.** (schrijven) Schrijf een lus die van alle cijfers onder 5.5 het cijfer_id en het cijfer print. Vergelijk met het resultaat van 2a.
 
-**c.** (vwo) Doe hetzelfde als 6b (tweede zoekopdracht, met haakjes) in Python met `and`, `or` en haakjes. Vul daarna in:
+**c.** (vwo, schrijven) Doe hetzelfde als 6b (tweede zoekopdracht, met haakjes) in Python met `and`, `or` en haakjes. Vul daarna in:
 
 | SQL | Python |
 | --- | --- |

@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Bij alle opdrachten gebruik je deze kostentabel. Het zijn stappen bij **n = 10 000** elementen, geteld zoals in B2.1. De keten is de gekoppelde lijst van B2.1, met alleen een kop. "Kan niet" betekent: de structuur heeft die bewerking niet.
 
 | Bewerking | Lijst | Keten | Dictionary |
@@ -64,11 +66,11 @@ Noem bij elke situatie de vorm en kies een structuur uit: lijst, dictionary, sta
 
 Een school wil per dag de lessen van een klas bewaren: maandag informatica en wiskunde, dinsdag Nederlands, woensdag gym en informatica.
 
-**a.** Bewaar dit op twee manieren in Python: met twee lijsten naast elkaar (de dagen en de lessen per dag), en met één dictionary.
+**a.** (schrijven) Bewaar dit op twee manieren in Python: met twee lijsten naast elkaar (de dagen en de lessen per dag), en met één dictionary.
 
-**b.** Je wilt de lessen van dinsdag opvragen. Beschrijf per manier wat je doet. Welke manier is korter? Wat gaat er mis als iemand in de lijst met dagen twee dagen omwisselt?
+**b.** (uitleggen) Je wilt de lessen van dinsdag opvragen. Beschrijf per manier wat je doet. Welke manier is korter? Wat gaat er mis als iemand in de lijst met dagen twee dagen omwisselt?
 
-**c.** Bewaar deze gegevens in Python in de structuur die het best past, en test met `print`:
+**c.** (schrijven) Bewaar deze gegevens in Python in de structuur die het best past, en test met `print`:
 1. de top 3 van je favoriete nummers, in volgorde;
 2. de cijfers van Sam (7), Noor (9) en Daan (6);
 3. het spoornet: Utrecht heeft een verbinding met Amersfoort, Arnhem en Gouda, en elk van die drie heeft alleen een verbinding met Utrecht.

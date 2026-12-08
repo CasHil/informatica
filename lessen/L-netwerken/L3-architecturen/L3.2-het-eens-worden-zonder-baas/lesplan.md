@@ -12,7 +12,7 @@
 | **Volgende les** | L4.1 Afluisteren, vervalsen en platleggen |
 | **Voorkennis** | een zwakke schakel (één computer met alles) en kopieën op meer computers (L3.1, ook opdracht 4d), bevestiging en time-out als manier om uitval te merken (L1.3, alleen als zin), de eigenschappen integriteit en beschikbaarheid (E2.1); Python: functies met return (D1.10, D1.11), `//` en gehele deling (D1.4) |
 
-**Aansluiting op L3.1 en op L1 en L2.** L3.1 liet zien dat één computer met alles een zwakke schakel is (slide 5) en dat kopieën alleen bestaan als iemand ze maakt en bijhoudt. Vwo-leerlingen kregen in opdracht 4d van L3.1 (huiswerk) al de vraag welke van twee verschillende kopieën klopt, met twee regels als antwoord ("de laatste wint", "iemand beslist"). Deze les geeft de derde regel: laat de meerderheid beslissen. L3.1 zegt "computer" en "peer"; hier is het woord **knoop** nieuw: een computer in de groep die samen één lijst bewaart (in de cloud een server, in peer-to-peer een peer). De eigenschappen integriteit en beschikbaarheid komen uit E2.1.
+**Aansluiting op L3.1 en op L1 en L2.** L3.1 liet zien dat één computer met alles een zwakke schakel is (slide 6 van L3.1) en dat kopieën alleen bestaan als iemand ze maakt en bijhoudt. Vwo-leerlingen kregen in opdracht 4d van L3.1 (huiswerk) al de vraag welke van twee verschillende kopieën klopt, met twee regels als antwoord ("de laatste wint", "iemand beslist"). Deze les geeft de derde regel: laat de meerderheid beslissen. L3.1 zegt "computer" en "peer"; hier is het woord **knoop** nieuw: een computer in de groep die samen één lijst bewaart (in de cloud een server, in peer-to-peer een peer). De eigenschappen integriteit en beschikbaarheid komen uit E2.1.
 
 Uit L1 en L2 gebruik ik drie dingen, steeds in één zin:
 
@@ -28,19 +28,19 @@ Vooruit: de meerderheid werkt alleen als knopen eerlijk zijn (controle 3, antwoo
 
 Aan het eind van deze les kan de leerling:
 
-1. uitleggen waarom een besluit pas telt bij een meerderheid van alle knopen, en waarom twee verschillende besluiten dan niet allebei kunnen slagen;
-2. voor een groep van n knopen uitrekenen hoeveel ja's een meerderheid is en hoeveel knopen mogen uitvallen;
-3. voorspellen of een groep met uitgevallen knopen nog kan besluiten, en zeggen wat er gebeurt als dat niet kan.
+1. **uitleggen** waarom een besluit pas telt bij een meerderheid van alle knopen, en waarom twee verschillende besluiten dan niet allebei kunnen slagen (begrijpen). Je laat het zien door dat in twee zinnen op te schrijven;
+2. voor een groep van n knopen **uitrekenen** hoeveel ja's een meerderheid is en hoeveel knopen mogen uitvallen (toepassen). Je laat het zien door die twee getallen op te schrijven voor 7 knopen;
+3. **voorspellen** of een groep met uitgevallen knopen nog kan besluiten, en zeggen wat er gebeurt als dat niet kan (toepassen). Je laat het zien door bij 6 knopen en 3 uitvallers "ja" of "nee" op te schrijven, met wat er dan gebeurt.
 
 Waarom dit ertoe doet: elke cloud-database, elke betaalsite en elke dienst met meer dan één server moet het eens worden over wat waar is, zonder dat één computer de baas is. Wie het idee van de meerderheid snapt, snapt waarom zulke systemen een oneven aantal servers hebben en waarom ze soms liever stilvallen dan een fout maken.
 
-De doelen komen op slide 6, na de kaartverkoop. Dat is een bewuste keuze: de leerlingen ontdekken eerst zelf dat "een ja is genoeg" een kaart twee keer verkoopt. Daarna geef ik het een naam (meerderheid, en het vakwoord consensus) en zeg ik wat ze ermee gaan doen.
+De doelen komen op slide 6, na de kaartverkoop. Dat is een bewuste keuze: de leerlingen ontdekken eerst zelf dat "een ja is genoeg" een kaart twee keer verkoopt. Daarna geef ik het een naam (meerderheid, en het vakwoord consensus) en zeg ik wat ze ermee gaan doen. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over de zwakke schakel, controle 1 | Schrijft een letter, steekt het bordje op |
+| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over de zwakke schakel (controle 1) en een traceervraag over `//` | Schrijft een letter, steekt het bordje op |
 | 0:03 | Ontdekken | 3, 4, 5 | Vertelt het verhaal, laat de kaartverkoop zien, stelt de puzzel | Voorspelt bij elke stap, puzzelt in tweetallen |
 | 0:12 | Leerdoelen | 6 | Benoemt de drie doelen en het waarom, noemt consensus | Luistert |
 | 0:13 | Uitleg stap 1 | 7, 8 | De meerderheid van n, controle 2 | Voorspelt de rij, antwoordt op controle 2 |
@@ -49,6 +49,8 @@ De doelen komen op slide 6, na de kaartverkoop. Dat is een bewuste keuze: de lee
 | 0:25 | Begeleide inoefening | 13, 14, 15 | Ik doe `meerderheid`, wij doen `kan_besluiten`, jij draait `proef`; controle 5 | Typt mee, draait de simulatie, schrijft twee getallen |
 | 0:32 | Zelfstandig werken | 16 | Loopt rond | Werkblad opdracht 2 tot en met 4 (verdieping: 5) |
 | 0:45 | Afsluiting | 17, 18 | Exit-ticket | Vult briefje in |
+
+Het langste stuk uitleg achter elkaar is het voordoen op slide 9: 4 minuten, waarin de klas de vorm meezegt en controle 3 direct volgt.
 
 Tijden bij elkaar: 3 (voorkennis) + 9 (ontdekken) + 1 (doelen) + 3 (stap 1) + 5 (stap 2 en voordoen) + 4 (stap 3) + 7 (begeleide inoefening) + 13 (zelfstandig) + 5 (afsluiting) = 50 minuten.
 
@@ -62,7 +64,8 @@ Tijden bij elkaar: 3 (voorkennis) + 9 (ontdekken) + 1 (doelen) + 3 (stap 1) + 5 
 - Wie A kiest (een peer), verwart het met peer-to-peer: bij een peer doet iedereen mee, hier doet één computer alles.
 - Wie B kiest (een client), denkt aan de bezoeker en niet aan de computer die alles heeft.
 - Wie D kiest (een router), haalt het tussenstation erbij. Dat is een andere vraag.
-- Bij minder dan 80% goed: ik laat in één minuut slide 5 van L3.1 zien (een computer met alles is een zwakke schakel).
+- Bij minder dan 80% goed: ik laat in één minuut slide 6 van L3.1 zien (een computer met alles is een zwakke schakel).
+- Tweede vraag, mondeling, uit D1.4 (traceren): "Welke waarde heeft `x` na `x = 9 // 2`? En na `x = 9 // 2 + 1`?" Vier en vijf. Ik wacht minstens drie seconden en kies de leerling met een naamstokje; een tweede leerling spoort de regel in eigen woorden na. Wie 4,5 zegt, rondt niet naar beneden af: ik herhaal dat `//` altijd naar beneden afkapt. Wie dit niet kan, is nog niet klaar om `meerderheid` te schrijven. Dat heb ik straks nodig bij slide 13.
 - Na de klik: "Dus we zetten de lijst op vijf computers. Dan valt er niemand meer uit. Maar nu staan er vijf kopieën van de lijst. Wat als ze niet hetzelfde zeggen? Dat was ook opdracht 4d van vorige les: welke kopie klopt? Daar gaat het vandaag over." Wie 4d maakte, noemt een van de twee regels; de rest hoort ze nu.
 
 ## Uitleg in kleine stappen
@@ -82,6 +85,14 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 2. **Kaartverkoop (slide 4, 5 minuten).** Zes klikken. Bij klik 1 en 2 stel ik de vraag: "Wat gebeurt er nu?" Voor klik 3 vraag ik: "Als één ja genoeg is, wie heeft de kaart?" De klas voorspelt met een handopsteking. Klik 3 laat het zien: beide. Bij klik 4 en 5 voorspellen ze weer: "En bij twee ja's? En bij drie?" Klik 6: knoop 3 antwoordt Sam (zijn antwoord stond nog in de rij, zoals in L1.4). Ik zeg dit pas na klik 3: "Dubbel verkocht. Dat kan niet: de lijst klopt niet meer."
 3. **Puzzel (slide 5, 3 minuten).** In tweetallen op papier: vijf cirkels, Sam en Noor. "Vind het kleinste aantal ja's waarbij Sam en Noor nooit allebei genoeg hebben. Elke knoop zegt maar één keer ja." Verwacht: 3. Een tweetal dat sneller is, probeert het met 4 en 6 knopen: 3 en 4.
 
+**Verbinding:** op slide 14 koppel ik elke regel van `kan_besluiten` aan een klik van de animatie op slide 11 (van code naar beeld), en op slide 2 koppel ik de kopieën aan opdracht 4d van L3.1 (vorige les).
+
+**Demo's.** Waarop de klas let en wie verklaart:
+
+- Slide 4 (de kaartverkoop): de klas let op het aantal ja's van Sam en van Noor. Een leerling verklaart waarom de kaart bij twee ja's dubbel wordt verkocht.
+- Slide 9 (twee groepen): de klas let op de knoop die in beide groepen zit. Een leerling verklaart waarom een van de twee groepen er een ja mist.
+- Slide 11 (de uitval): de klas let op het aantal werkende knopen tegenover het aantal dat nodig is. Een leerling verklaart waarom de groep bij twee werkende knopen niets besluit.
+
 Ik zeg tot slide 6 niets over meerderheid. Vragen die helpen: "Wat is het kleinste aantal dat altijd past?", "Waarom 2 niet?"
 
 ## Voordoen (hardop denken)
@@ -97,15 +108,15 @@ Ik zeg tot slide 6 niets over meerderheid. Vragen die helpen: "Wat is het kleins
 
 Na klik 4: "Dat is het hele idee. Is een groep groter dan de helft, dan raakt hij elke andere zo'n groep. Daarom zegt een meerderheid: niemand anders heeft er ook een."
 
-**Slide 13 en 14, in de begeleide inoefening.** Daar denk ik hardop bij de code: "Meer dan de helft van n. De helft van 5 is 2,5; hele knopen, dus `5 // 2` is 2. Meer dan de helft is 3: dus plus 1. Bij 4 is de helft 2, en 2 is precies de helft, niet meer dan de helft. Dus 3: `4 // 2 + 1`. Klopt." En: "Hoeveel knopen werken er nog? n min uitgevallen. Moeten die minstens een meerderheid zijn van álle n knopen, niet van de knopen die nog werken."
+**Slide 13 en 14, in de begeleide inoefening.** Ik loop de code regel voor regel na en noem de waarden hardop (n is 5, levend is 3). Haken leerlingen af, dan ga ik terug naar de rij van slide 7 en laat ik de klas het getal 3 daar aanwijzen voordat ik de regel opnieuw lees. Daar denk ik hardop bij de code: "Meer dan de helft van n. De helft van 5 is 2,5; hele knopen, dus `5 // 2` is 2. Meer dan de helft is 3: dus plus 1. Bij 4 is de helft 2, en 2 is precies de helft, niet meer dan de helft. Dus 3: `4 // 2 + 1`. Klopt." En: "Hoeveel knopen werken er nog? n min uitgevallen. Moeten die minstens een meerderheid zijn van álle n knopen, niet van de knopen die nog werken."
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 2 | Eén server met de hele lijst valt uit. Wat is hij? | C (een zwakke schakel) | voorkennis | Slide 5 van L3.1 in één minuut |
+| 1 | 2 | Eén server met de hele lijst valt uit. Wat is hij? | C (een zwakke schakel) | voorkennis | Slide 6 van L3.1 in één minuut |
 | 2 | 8 | 9 knopen: hoeveel ja's is een meerderheid? | B (5) | 2 | Slide 7 nog eens: de rij voorspellen met 7 en 8 erbij |
 | 3 | 10 | Waarom kunnen Sam en Noor niet allebei winnen? | D (hun meerderheden delen een knoop die één keer ja zegt) | 1 | Slide 9 nog eens: klik 3 en 4 |
 | 4 | 12 | 6 knopen: hoeveel mogen er uitvallen? | A (2) | 2 en 3 | Terug naar slide 11: tel de knopen na elke klik |
@@ -134,17 +145,28 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 16, 13 minuten.** Alleen starten als moment 4 en 5 goed gingen. Anders neem ik opdracht 2 klassikaal en kort ik het zelfstandig werken in tot 8 minuten. Elke leerling heeft knopen.py al open; opstarten kost geen tijd meer.
+**Slide 16, 13 minuten.** Begin pas als moment 4 en 5 goed gingen. Gingen ze niet goed, doe dan eerst opdracht 2 klassikaal en kort het zelfstandig werken in tot 8 minuten. Elke leerling heeft knopen.py al open; opstarten kost geen tijd meer.
 
-| Opdracht | Inhoud | Basis | Verdieping | Minuten |
-| --- | --- | --- | --- | --- |
-| 2 | Tabel met meerderheid en maximale uitval voor n van 3 tot en met 9 (een lus) | in de les | in de les | 3 |
-| 3 | `proef` voor drempel 1 tot en met 5 en voor uitval 0 tot en met 3 | in de les | in de les | 5 |
-| 4 | Op papier: 3 of 4 knopen, en een netwerk dat in tweeën breekt | in de les | huiswerk | 3 |
-| 5 | `pat_kans`: twee knopen willen tegelijk leider zijn | huiswerk (extra) | in de les (5a en 5b) | 5 (verdieping), 8 (thuis) |
-| 6 | Lees- en schrijfgroepen: waarom R + W > n | extra | huiswerk | 10 (thuis) |
+De instructie telt mee in de dertien minuten en staat ook op de slide:
+
+- Wat: basis opdracht 2, 3 en 4; verdieping opdracht 2, 3 en 5a en 5b.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: dertien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 6.
+
+| Opdracht | Soort | Inhoud | Basis | Verdieping | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 2 | vastzetting | Tabel met meerderheid en maximale uitval voor n van 3 tot en met 9 (een lus) | in de les | in de les | 3 |
+| 3 | vastzetting (3c en 3d: verdieping) | `proef` voor drempel 1 tot en met 5 en voor uitval 0 tot en met 3 | in de les | in de les | 5 |
+| 4 | verdieping | Op papier: 3 of 4 knopen, en een netwerk dat in tweeën breekt | in de les | huiswerk | 3 |
+| 5 | verdieping | `pat_kans`: twee knopen willen tegelijk leider zijn | huiswerk (extra) | in de les (5a en 5b) | 5 (verdieping), 8 (thuis) |
+| 6 | synthese | Lees- en schrijfgroepen: waarom R + W > n | extra | huiswerk | 10 (thuis) |
 
 Telt per route: basis 3 + 5 + 3 = 11 minuten plus 2 voor typen en vastlopen; verdieping 3 + 5 + 5 = 13 minuten. Realistisch: opdracht 3 kost de meeste tijd, want elk getal komt uit een run van enkele seconden en leerlingen willen die lezen.
+
+Wie bij moment 4 of 5 onder de balk zat, werkt de eerste minuten met mij aan opdracht 2 en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 en 3a vraag ik "Hoe controleer je dat?", bij opdracht 4 en 5 "Wat is je volgende stap?".
 
 **Huiswerk:** basis wat niet af is, plus eventueel opdracht 5 (ongeveer 8 minuten); verdieping opdracht 4, 5c en 6 (ongeveer 20 minuten). Opdracht 6 is voor wie klaar is extra.
 
@@ -157,7 +179,7 @@ Telt per route: basis 3 + 5 + 3 = 11 minuten plus 2 voor typen en vastlopen; ver
 3. Zes knopen, drie vallen uit. Kan de groep nog besluiten? Wat gebeurt er? (doel 3, antwoord: nee, 3 is minder dan 4; er wordt niets besloten, de kaart blijft vrij)
 4. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 1. Antwoorden als "een meerderheid is eerlijker" of "dan zijn de meeste knopen blij" laten zien dat de leerling de kern mist (twee meerderheden delen een knoop). Die leerling begint de volgende keer met opdracht 4.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed (de gedeelde knoop) … %, "eerlijker" of vergelijkbaar … %, anders … %. Vraag 2: 4 en 3 … %, anders … %. Vraag 3: nee, niets besloten … %, anders … %. Is minder dan 80% goed bij vraag 1, dan begin ik de volgende les met de animatie van slide 9 en vraag ik: "Welke knoop zit in beide groepen?" Antwoorden als "een meerderheid is eerlijker" of "dan zijn de meeste knopen blij" laten zien dat de leerling de kern mist (twee meerderheden delen een knoop). Die leerling begint met opdracht 4.
 
 **Slide 18, 1 minuut.** Eén zin: een groep zonder baas is veilig als elk besluit een meerderheid van alle knopen nodig heeft, en dat kost soms beschikbaarheid. Dan de brug naar L4.1: "Dit werkt als alle knopen eerlijk zijn. Wat als één knoop liegt of een kopie verandert? Dat is opdracht 4 van de volgende les, voor vwo." Havo-leerlingen hebben deze les niet gehad en beginnen L4.1 vanuit L3.1.
 
@@ -171,21 +193,27 @@ Na de les sorteer ik de briefjes op vraag 1. Antwoorden als "een meerderheid is 
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een ja van één knoop is genoeg | Bij slide 4, klik 3: "Sam heeft het toch gevraagd" | Slide 4, klik 3: dubbel verkocht |
-| De helft is een meerderheid | Moment 2, antwoord A; puzzel met 2 bij 5 of 3 bij 6 | Slide 9, klik 2: twee helften passen naast elkaar |
-| De meerderheid telt alleen de knopen die nog werken | `meerderheid(levend)` in kan_besluiten | Opdracht 4b: een netwerk dat in tweeën breekt, beide kanten denken dat ze een meerderheid zijn |
-| Meer knopen is altijd beter | Antwoord bij opdracht 2b | De tabel: 4 knopen verdragen één uitvaller, net als 3 |
-| Een knoop die uitvalt, verandert de uitslag | Vraag bij slide 11 | Slide 11: alleen het aantal ja's telt, de meerderheid blijft die van n |
-| Als niemand wint, is er iets stuk | Reactie bij slide 4, klik 6 | "Liever geen besluit dan een fout besluit." Er komt een nieuwe poging (verdieping, opdracht 5) |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Knoop | knoop | Een computer in de groep die samen één lijst bewaart | Een van de vijf computers in de kaartverkoop | Een client die alleen een vraag stelt |
+| Meerderheid | meerderheid | Meer dan de helft van alle n knopen: n // 2 + 1 | 3 van 5, en 3 van 4 | 2 van 4 |
+| Consensus | consensus | Het eens worden over één waarde zonder dat een knoop de baas is | De groep besluit dat Sam de kaart heeft | Een baas die voor iedereen beslist |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een ja van één knoop is genoeg | Bij slide 4, klik 3: "Sam heeft het toch gevraagd" | Eerst laten voorspellen wie de kaart heeft (slide 4) | Slide 4, klik 3: dubbel verkocht | Hypothese |
+| De helft is een meerderheid | Moment 2, antwoord A; puzzel met 2 bij 5 of 3 bij 6 | Bij n = 4 stilstaan op slide 7: 2 is precies de helft | Slide 9, klik 2: twee helften passen naast elkaar | Hypothese |
+| De meerderheid telt alleen de knopen die nog werken | `meerderheid(levend)` in `kan_besluiten` | De valkuil zelf benoemen op slide 14 | Opdracht 4b: een netwerk dat in tweeën breekt, beide kanten denken dat ze een meerderheid hebben | Hypothese |
+| Meer knopen is altijd beter | Antwoord bij opdracht 2b | Opdracht 2 laten maken met de tabel van 3 tot 9 | De tabel: 4 knopen verdragen één uitvaller, net als 3 | Hypothese |
+| Een knoop die uitvalt, verandert de uitslag | Vraag bij slide 11 | Voor elke klik voorspellen (slide 11) | Slide 11: alleen het aantal ja's telt, de meerderheid blijft die van n | Hypothese |
+| Als niemand wint, is er iets stuk | Reactie bij slide 4, klik 6 | Vooraf zeggen dat geen besluit ook een uitkomst is | "Liever geen besluit dan een fout besluit." Er komt een nieuwe poging (verdieping, opdracht 5) | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- L3.2` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- In `materiaal/`: [consensus.py](materiaal/consensus.py) (de simulaties `proef` en `pat_kans`, niet aanpassen) en [knopen.py](materiaal/knopen.py) (het beginbestand met `meerderheid` en `kan_besluiten`). Zet beide in dezelfde map voor elke leerling. Python 3.11 of nieuwer; Thonny is een voorbeeld. Foutmelding die kan voorkomen: `TypeError: '>=' not supported between instances of 'int' and 'NoneType'`, zo in alle versies vanaf 3.8.
-- Papier voor de puzzel op slide 5 (vijf cirkels per tweetal), wisbordjes en stiften, briefjes voor het exit-ticket.
+- In `materiaal/`: [consensus.py](materiaal/consensus.py) (dient doel 1 en 3: de simulaties `proef` en `pat_kans`, niet aanpassen) en [knopen.py](materiaal/knopen.py) (dient doel 2 en 3: het beginbestand met `meerderheid` en `kan_besluiten`). Zet beide in dezelfde map voor elke leerling. Python 3.11 of nieuwer; Thonny is een voorbeeld. Foutmelding die kan voorkomen: `TypeError: '>=' not supported between instances of 'int' and 'NoneType'`, zo in alle versies vanaf 3.8.
+- Papier voor de puzzel op slide 5 (vijf cirkels per tweetal; dient doel 1), wisbordjes en stiften (controle van begrip bij alle drie de doelen), briefjes voor het exit-ticket.
 - De simulaties gebruiken vaste zaden (`zaad=1`): twee leerlingen met dezelfde opdracht krijgen dezelfde getallen. De getallen in het antwoordenblad komen daaruit. `proef(n, drempel, uitval)`: elke werkende knoop zegt ja tegen de eerste vrager (een muntworp tussen Sam en Noor); 10000 runs. `pat_kans(n, kandidaten, uitval)`: elke kandidaat stemt op zichzelf, elke andere werkende knoop op een willekeurige kandidaat.
 - Achtergrond voor de docent: het idee van de meerderheid ("quorum") zit in echte consensusprotocollen zoals Paxos (Lamport) en Raft (Ongaro en Ousterhout). Raft laat knopen een willekeurige tijd wachten voor ze zich kandidaat stellen, om patstellingen te vermijden: dat is opdracht 5c. Het model hier is een sterke vereenvoudiging (geen verloren of vertraagde berichten, geen knoop die tijdelijk wegvalt en terugkomt). nakijken: welke namen en voorbeelden jouw schoolboek gebruikt.
 - Slide 4, 9 en 11 zijn click-driven (`<Kaartverkoop>`, `<Overlap>`, `<Uitval>`): klik in het venster dat de klas ziet; terug en springen werkt.

@@ -32,6 +32,7 @@ Schrijf de letter op je wisbordje.
 VOORKENNIS (0:00 tot 0:03). Ophalen uit F2.2 (en Q1.1: elk effect heeft een groep). Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken.
 Goed: B. Wie A kiest, neemt de bubbel als feit: F2.2 zei bewust "claim". Wie C of D kiest, weet het begrip niet meer: slide 13 van F2.2 erbij pakken. Vraag bij A: "Wat zou je meten om het te toetsen?"
 Brug: "Vandaag niet de vraag of bubbels bestaan. Vandaag: wat doet het delen van berichten met wat een groep weet, en dus met een democratie?"
+Tweede vraag, mondeling, uit F3.3: "Wat is een belanghebbende?" Iemand die iets wint of inlevert door een maatregel. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Een tweede leerling zegt het in eigen woorden na. Wie het niet weet, hoort het woord nog één keer met een voorbeeld uit F3.3.
 -->
 
 ---
@@ -87,6 +88,7 @@ clicks: 8
 <!--
 ONTDEKKEN (0:07 tot 0:13). Bedien deze slide in het venster dat de klas ziet. Eén klik is één ronde. Werkblad opdracht 1b: de tabel invullen.
 Klik 0: één geel punt, het bericht. Klik 1 en 2: het bericht groeit (5 en 13 mensen). Klik 3: 25 mensen zien het bericht; nu komt de correctie (1 persoon). Klik 4: 32 en 5. Klik 5: 36 en 11. Het bericht heeft iedereen bereikt. Klik 6 en 7: de correctie groeit (17, 25). Klik 8: 36 en 28.
+Ik zeg waarop de klas let: welk getal het snelst groeit en wie beide berichten ziet. Na klik 8 verklaart een leerling waarom de correctie achterblijft, en een tweede leerling zegt dat in eigen woorden na.
 Vragen per klik: "Welk getal groeit snelst?" "Wie ziet nu beide? Wie zag het bericht eerst?" Een donker punt met gele rand zag eerst het bericht en daarna de correctie.
 Gemiddeld zagen de 28 mensen die beide zagen de correctie ongeveer 3 rondes na het bericht. In het model.
 Zeg: dit is een speelgoedmodel. Het laat zien wat er kan gebeuren, niet wat in een echte groep gebeurt (kan en vinden uit F2.1). Of in het echt gelogen berichten verder reizen dan correcties, is onderzocht: één bekende studie (2018) vond van wel. nakijken: zie Materiaal.
@@ -111,15 +113,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen waarom een correctie achterloopt
-- Een effect bij een schakel zetten
-- Bij een maatregel winnaar en verliezer noemen
+- Uitleggen: twee redenen voor de achterstand
+- Onderscheiden: de schakel en plus of min
+- Noemen: winnaar en verliezer van een maatregel
 
 </Stagger>
 
 <!--
 DOELEN (0:14 tot 0:15). Ze komen na de ontdekking, zodat de klas niet vooraf weet wat ze gaan zien.
-Waarom dit ertoe doet: in een democratie kiezen mensen op wat ze weten. Wie begrijpt hoe berichten zich verspreiden, ziet beter waar het mis kan gaan en welke maatregelen echt helpen. Doel 1 wordt gecontroleerd bij controle 1, doel 2 bij controle 2 en 4, doel 3 bij controle 3, en alle drie in het exit-ticket.
+Per doel een werkwoord en hoe je het laat zien (uitleggen, onderscheiden en noemen): dat zijn de criteria voor het exit-ticket. Waarom dit ertoe doet: in een democratie kiezen mensen op wat ze weten. Wie begrijpt hoe berichten zich verspreiden, ziet beter waar het mis kan gaan en welke maatregelen echt helpen. Doel 1 wordt gecontroleerd bij controle 1, doel 2 bij controle 2 en 4, doel 3 bij controle 3, en alle drie in het exit-ticket.
 -->
 
 ---
@@ -316,15 +318,23 @@ Minder dan 80% goed: opdracht 2a klassikaal, het zelfstandig werken inkorten.
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: opdracht 3 en 4
-- Vwo: opdracht 4 en 5a, 5b
-- Klaar? Begin aan opdracht 6
+- Vwo: opdracht 4, 5a, 5b
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:45). Alleen starten als controle 3 en 4 goed gingen. Zo niet: eerst opdracht 2b klassikaal.
+ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, doe dan eerst opdracht 2b klassikaal.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6). Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 4.
 Havo: opdracht 3 (5 minuten), opdracht 4 (4 minuten). Vwo: opdracht 4 (4 minuten), opdracht 5a en 5b (5 minuten). Opstarten en pakken: 2 minuten, reken niet méér in. Opdracht 5c en 6 zijn huiswerk.
-Ik loop rond en begin bij wie bij controle 1 of 3 twijfelde. Bij vwo vraag ik: "Welke maatregel kost de vrijheid van wie?"
+Ik loop rond en begin bij wie bij controle 1 of 3 twijfelde. Ik vraag naar de aanpak: "Hoe controleer je dat?" Bij vwo vraag ik: "Welke maatregel kost de vrijheid van wie?"
 -->
 
 ---
@@ -338,7 +348,7 @@ Ik loop rond en begin bij wie bij controle 1 of 3 twijfelde. Bij vwo vraag ik: "
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Volledige vragen: 1 Noem twee redenen waarom de correctie in het model achterliep. (doel 1) 2 Een app laat gebruikers met één knop een nepfoto maken van een gebouw dat brandt (verzonnen). Welke schakel, en plus of min? Leg uit. (doel 2) 3 Een gemeente laat alleen berichten van erkende kranten zien in haar nieuws-app (verzonnen). Noem een winnaar en een verliezer. (doel 3)
 Antwoorden: 1 later begonnen en minder doorgevers. 2 maken, min (iemand kan goedkoop misleiden); een plus kan ook met reden. 3 bijvoorbeeld winnaar: inwoners die betrouwbaar nieuws willen; verliezer: een nieuwe lokale nieuwssite of buurtblog die er niet bij mag, of inwoners die zo minder stemmen horen. Geef elk antwoord met een reden credit.
-Ik sorteer de briefjes na de les op vraag 3: komt er een groep die de maatregel niet kiest, maar wel merkt?
+Ik sorteer de briefjes na de les op vraag 3: komt er een groep die de maatregel niet kiest, maar wel merkt? Ik noteer per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 3, dan geef ik aan het begin van Q1.4 één extra voorbeeld van een groep die een maatregel niet koos maar er last van heeft.
 -->
 
 ---

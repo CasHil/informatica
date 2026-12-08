@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Alle personen, de school (het Lindehof) en de systemen op dit blad zijn verzonnen.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: de slimme deur, stap voor stap
 
 Bij elke stap schrijf je **J** (ik doe mee) of **N** (hier stop ik). Doe het voordat de klas de volgende stap ziet.

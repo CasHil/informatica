@@ -32,6 +32,7 @@ Uit Q1.1. Schrijf de letter op je wisbordje.
 VOORKENNIS (0:00 tot 0:03). Ophalen uit Q1.1: het neveneffect.
 Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: B. Wie A kiest, noemt het bedoelde effect: vraag "Waarvoor was de routeapp gemaakt?" Wie C kiest: ook wie geen app had, werd sneller. Wie D kiest: denk aan de bewoners van de woonstraat.
+Tweede vraag, mondeling, uit F2.2: "Wat betekent het dat een uitspraak toetsbaar is?" Je kunt zeggen wat je zou meten om te zien of hij klopt. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Een tweede leerling zegt het in eigen woorden na. Dit heb ik straks nodig bij het signaal.
 Link naar vandaag: Q1.3 eindigde met de vraag wat dit betekent voor over tien jaar. In Q1.1 verklaarde je een effect dat al bestond. Vandaag kijken we vooruit: wat verandert er straks, en waarom is dat moeilijker?
 -->
 
@@ -79,6 +80,7 @@ clicks: 5
 
 <!--
 ONTDEKKEN (0:07 tot 0:11). Eén klik per knoop. Voor elke klik: "Wat komt hierna?" De klas zegt het, daarna klik ik.
+Ik zeg waarop de klas let: welke gevolgen niemand had voorspeld. Na klik 5 verklaart een leerling waarom de vervolggevolgen moeilijker te raden zijn dan de eerste.
 Klik 1 en 2: de eerste gevolgen. Klik 3 tot 5: de vervolggevolgen. Die zijn moeilijker te bedenken: wie de eerste auto's zag, dacht aan sneller reizen, niet aan de file.
 Zeg: "Niemand heeft files bedoeld. Het is een neveneffect, zoals in Q1.1: het volgde uit wat mensen met de auto gingen doen." Dit is algemeen bekende geschiedenis, geen cijfers.
 Laat 2 of 3 leerlingen zeggen welk van hun eigen gevolgen op het scherm staat.
@@ -104,9 +106,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een keten van gevolgen opschrijven
-- Elk gevolg een zekerheid geven
-- Bedenken hoe je een voorspelling toetst
+- Opschrijven: een keten van gevolgen
+- Beoordelen: zekerheid en aanname per gevolg
+- Bedenken: een signaal om te toetsen
 
 </Stagger>
 
@@ -115,6 +117,7 @@ DOELEN (0:11 tot 0:12). Bewust na de ontdekking: jullie ketenden net zelf.
 1) Bij een techniek een eerste gevolg en minstens twee vervolggevolgen opschrijven.
 2) Per gevolg zeggen: zeker, waarschijnlijk of mogelijk, en welke aanname erachter zit.
 3) Bij een voorspelling een signaal bedenken waaraan je over een paar jaar ziet of hij klopt.
+Per doel een werkwoord en hoe je het laat zien (opschrijven, beoordelen en bedenken): dat zijn de criteria voor het exit-ticket.
 Waarom: bedrijven, scholen en de overheid kiezen nu al voor wat over tien jaar gebeurt. Wie alleen het eerste gevolg ziet, wordt verrast.
 -->
 
@@ -166,6 +169,7 @@ clicks: 4
 UITLEG stap 2 (0:20 tot 0:23). Eén nieuw idee: de zekerheid. Eén klik per gevolg: eerst voorspelt de klas het label, dan klik ik.
 Zeker: volgt direct uit de techniek zelf, of gebeurt al. Waarschijnlijk: past bij een trend die al loopt. Mogelijk: hangt af van keuzes van mensen of van regels.
 Per klik de zin: "Dit is ... , want als ..." De aanname is het stuk na "als".
+Ik zeg waarop de klas let: of het label klopt met wat de techniek zelf doet of met wat mensen kiezen. Een leerling verklaart bij elke klik waarom dat label past.
 Let op: een label is geen cijfer. Het zegt waar de voorspelling op leunt. Er komt niet bij: percentages of kansberekening.
 -->
 
@@ -251,14 +255,22 @@ Zeg: "Wie kan nu zonder mij een keten met drie delen maken? Steek je hand op." P
 
 - Havo: opdracht 2 en 3
 - Vwo: opdracht 3 en 4
-- Klaar? Opdracht 5, een interview
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 5. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als de handen bij het wij-doen-moment omhoog gingen.
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als de handen bij het wij-doen-moment omhoog gingen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5). Wie bij controle 4 onder de balk zat, werkt eerst met mij aan opdracht 2.
 Ik loop eerst langs de leerlingen die bij de controles twijfelden. Havo kiest een techniek uit opdracht 3 en maakt één keten; vwo maakt twee takken en doet opdracht 4.
-Opdracht 2 is voor vwo huiswerk. Opdracht 5 is huiswerk.
+Opdracht 2 is voor vwo huiswerk. Opdracht 5 is huiswerk. Ik vraag naar de aanpak: "Hoe controleer je dat?"
 -->
 
 ---
@@ -273,7 +285,7 @@ Opdracht 2 is voor vwo huiswerk. Opdracht 5 is huiswerk.
 EXIT-TICKET (0:45 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Doel 1, 2 en 3 in die volgorde.
 Goed: eerste gevolg, daarna minstens twee vervolggevolgen, elk met zeker, waarschijnlijk of mogelijk, en een signaal met getal, plek of moment.
 Een slimme bril is verzonnen: hij filmt en toont je alles om je heen. Voorbeeld: "Mensen filmen elkaar zonder dat het opvalt" (zeker), "Winkels vragen een bril af te doen" (mogelijk), signaal: aantal winkels met een bordje.
-Ik sorteer de briefjes na de les op vraag 3: wie nog geen signaal met een getal, plek of moment kan bedenken, krijgt bij de terugkoppeling een extra voorbeeld.
+Ik sorteer de briefjes na de les op vraag 3: wie nog geen signaal met een getal, plek of moment kan bedenken, krijgt bij de terugkoppeling een extra voorbeeld. Ik noteer per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 3, dan begin ik de volgende les met één minuut over goede en slechte signalen.
 -->
 
 ---

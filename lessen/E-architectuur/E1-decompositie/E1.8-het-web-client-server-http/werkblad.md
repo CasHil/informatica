@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Alle websites en adressen op dit blad zijn verzonnen of horen bij het voorbeelddomein example.com en example.nl. Een uitwisseling bestaat uit het verzoek van de browser (bovenaan) en het antwoord van de server (onderaan).
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: een uitwisseling lezen
 
 **a. (ik doe)**
@@ -136,7 +138,7 @@ print(antwoord.read().decode()[:200])
 
 **a.** Welke statuscode krijg je? Welke kopregels staan er?
 
-**b.** Verander `"/"` in `"/bestaat-niet"`. Voorspel eerst welke statuscode je krijgt, en voer het dan uit.
+**b.** (traceren) Verander `"/"` in `"/bestaat-niet"`. Voorspel eerst welke statuscode je krijgt, en voer het dan uit.
 
 **Geen internet of geblokkeerd?** Dan werkt het programma niet. Gebruik dan deze voorbeelduitvoer bij a. Het is een vereenvoudigd voorbeeld, niet echt gemeten: bij een echte uitvoer staan meer kopregels (bijvoorbeeld de datum) en kunnen de waarden anders zijn.
 

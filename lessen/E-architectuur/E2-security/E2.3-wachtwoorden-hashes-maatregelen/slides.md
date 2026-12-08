@@ -32,6 +32,7 @@ VOORKENNIS (0:00 tot 0:03). CONTROLE 1. Ophalen uit E2.2: het open slot. Iederee
 Goed: C. Het open slot van Sam is de publieke sleutel; alleen Sam heeft de private sleutel.
 Wie B kiest, wisselt publiek en privé om: de private sleutel verlaat Sam nooit. Wie A kiest, vergeet dat Sam het kistje open moet krijgen.
 Mondeling: "In welke laag zit de meeluisteraar?" (logische laag). Minder dan 80% goed: slide 12 van E2.2 in gedachten: het slot, het kistje, de sleutel.
+Ophaalvraag uit een eerdere unit (D1.4): "Wat geeft 5 ** 3 in Python?" (125). Ik wacht minstens drie seconden, kies de leerling met een naamstokje en laat een tweede leerling het in eigen woorden herhalen. Ik heb dit straks nodig bij de raadtijden.
 Overgang: "Onderweg is het veilig. Maar wat gebeurt er met je wachtwoord als het bij de site is aangekomen?"
 -->
 
@@ -87,6 +88,7 @@ clicks: 5
 ONTDEKKEN (0:07 tot 0:10). Eerst voorspellen, dan klikken. Dit is de machine die Sams wachtwoord in de database veranderde. We laten de eerste 12 van 64 tekens zien.
 Per rij: "Wat komt eruit?" Klas schrijft een gok, ik klik. Klik 1: pizza geeft 9ed1515819de. Klik 2: nog een keer pizza: precies hetzelfde (dat zagen we bij Sam en Daan). Klik 3: Pizza met hoofdletter: totaal anders, hoewel bijna hetzelfde. Klik 4: één teken erbij: weer totaal anders. Klik 5: een lange zin: toch even lange uitkomst.
 Vragen: "Kun je uit 9ed1515819de zien dat het pizza was?" (nee) "Kun je zien dat het dicht bij pizza ligt?" (nee). Zeg nog niets over de naam.
+Ik zeg waarop de klas let: wat gelijk blijft en wat totaal verandert. Een leerling verklaart waarom een kleine verandering een heel andere hash geeft.
 -->
 
 ---
@@ -97,15 +99,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen hoe een site je wachtwoord veilig bewaart
-- Voorspellen hoe lang raden van een wachtwoord duurt
-- Bij een bedreiging een maatregel en de laag noemen
+- Uitleggen: waarom een hash, in twee zinnen
+- Voorspellen: hoe lang raden duurt, uitgerekend
+- Noemen: bij een bedreiging maatregel en laag
 
 </Stagger>
 
 <!--
 DOELEN (0:10 tot 0:11). De doelen komen na de ontdekking: de klas heeft zelf gezien dat er geen wachtwoord in de database staat.
 Waarom dit ertoe doet: bijna elke site slaat wachtwoorden op, en bijna elke site lekt weleens. Hoe goed het is bewaard, bepaalt of jouw wachtwoord er na het lek nog veilig is.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Goed om te zeggen: alle maatregelen van vandaag horen bij een bedreiging uit E2.1 en bij een laag. Het eindterm-woord is "relateren aan architectuurelementen": dat doen we met de lagen.
 -->
 
@@ -141,6 +144,7 @@ Klik 2: "De server doet met wat Sam typte dezelfde machine: hij maakt er een has
 Klik 3: "Ik leg de twee hashes naast elkaar. Gelijk? Dan heeft Sam hetzelfde getypt als toen hij zijn wachtwoord koos. De server hoeft het wachtwoord nergens te lezen."
 Klik 4: "Typt iemand Pizza met een hoofdletter? Andere hash, geweigerd."
 Zeg: de site bewaart dus de vingerafdruk, niet het wachtwoord. Als de database lekt, ligt er geen wachtwoord op straat.
+De klas let erop welke twee hashes naast elkaar liggen. Een leerling verklaart waarom Sam binnenkomt zonder dat de site zijn wachtwoord kent.
 -->
 
 ---
@@ -167,6 +171,7 @@ const stappen = [
 <!--
 UITLEG stap 1, code (0:15 tot 0:16). Eén klik per regel. Dit is geen nieuwe stof, alleen dezelfde machine in een programma.
 `.encode()` en `.hexdigest()` zijn recepten: Python wil tekst eerst als bytes en laat de uitkomst als hexadecimale tekst zien (C4.2). Ik leg ze niet uit, zoals `import random` in D1.9. Alleen: "Zo krijg je de hash van de vorige slides."
+Ik loop de code regel voor regel na en noem de waarden hardop (t is b'pizza', uit begint met 9ed1515819de). Haakt iemand af, dan ga ik terug naar slide 8.
 Op het werkblad (opdracht 5, thuis of op een computer) typen ze dit zelf over.
 -->
 
@@ -243,6 +248,7 @@ clicks: 4
 <!--
 UITLEG stap 3 (0:21 tot 0:24). Eén nieuw idee: je kunt uitrekenen hoe lang raden duurt. Eerst voorspellen: "Een computer probeert alle wachtwoorden van deze soort. Hoe lang duurt het?" Per rij een gok op een briefje, dan klikken.
 Reken per rij voor op het bord: 26^8 = 208 827 064 576, gedeeld door 10^10 per seconde is 21 seconden. 94^8 is ongeveer 6,1 · 10^15: 609 569 seconden is ongeveer 7 dagen. 26^12 is ongeveer 9,5 · 10^16: 110 dagen. 26^16 is ongeveer 4,4 · 10^22: ongeveer 138 000 jaar.
+De klas voorspelt elke rij en let erop met hoeveel keer zoveel de tijd groeit. Een leerling verklaart waarom.
 Wat valt op: elke letter erbij maakt het 26 keer zoveel. Lengte wint van ingewikkeld. Net als in E2.2: de sleutelruimte is de bescherming.
 Eerlijk: dit klopt alleen als je het wachtwoord willekeurig kiest. Een woord uit een woordenboek of een naam staat op een lijst en is veel sneller te raden. Hoe je een wachtwoord kiest en bewaart, is een gewoonte, geen techniek (F4).
 Vwo: echte sites gebruiken een trage hashfunctie, zodat 10 miljard pogingen per seconde niet haalbaar zijn. Dat staat op het werkblad (opdracht 3d).
@@ -280,6 +286,7 @@ Updates: de maker van een programma of besturingssysteem repareert een fout. Een
 Firewall: een filter dat pakketjes tegenhoudt volgens regels, bijvoorbeeld van adressen die er niet bij horen.
 Back-up: een kopie op een ander apparaat of een andere plek, zodat je niet alles kwijt bent.
 Klik 1: de kaartjes gaan op hun laag. Regel (zoals in E2.1): de laag is waar de zwakke plek zit. Updates: de fout zit in een app, dus toepassingslaag; zit hij in het besturingssysteem, dan is het de logische laag. Firewall filtert pakketjes: logische laag. Tweede stap: het inloggen is onderdeel van de app: toepassingslaag. Back-up is de uitzondering: hij dicht geen zwakke plek maar laat je herstellen; zijn laag is die van de kopie, hardware op een andere plek: fysieke laag. Zeg die uitzondering hardop.
+De klas voorspelt de laag per kaartje. Een leerling verklaart waarom de laag is waar de zwakke plek zit.
 Klik 2: tegen welke bedreiging helpt elk. Een firewall houdt nepverkeer deels tegen, maar tegen een echte overbelasting is meer nodig (meer servers).
 Bewust nog niet: VPN, antivirus, inbraakdetectie. Een bedreiging kan door meer dan één maatregel worden opgevangen.
 -->
@@ -344,16 +351,18 @@ Minder dan 80% goed: nog een geval op het bord, bijvoorbeeld een gestolen laptop
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2, 3 en 4
-- Vwo: opdracht 3 en 4
-- Computer? Opdracht 5 is huiswerk
+- Havo: 2, 3 en 4. Vwo: 3 en 4
+- Alleen. Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, buur, dan ik
+- Klaar? Begin aan het huiswerk
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 6 goed ging.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 6 goed ging.
+Ik zeg de zes punten: wat (de route; een rekenmachine mag), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis, ook opdracht 5 met de computer) en klaar (begin aan het huiswerk 3e).
 Eerste minuut: opstarten, opdracht opzoeken. Havo: opdracht 2 (2 minuten), 3a tot en met 3c (4 minuten), 4 (3 minuten). Vwo: opdracht 3a tot en met 3d (5 minuten), 4 (4 minuten). Rekenmachine mag.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Geen computer nodig in de les.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 5 of 6 onder de balk bleef, werkt eerst met mij aan opdracht 2. Daarna vraag ik bij opdracht 2 en 4 "Wat is je volgende stap?" en bij 3 "Hoe controleer je dat?". Geen computer nodig in de les.
 Huiswerk: opdracht 5 (computer, ongeveer 15 minuten, beide routes). Vwo ook 5e (ongeveer 5 minuten).
 -->
 
@@ -369,7 +378,7 @@ Huiswerk: opdracht 5 (computer, ongeveer 15 minuten, beide routes). Vwo ook 5e (
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 een hash is niet terug te rekenen, dus bij een lek ligt er geen wachtwoord op straat; de site hasht wat je typt en vergelijkt met de hash in de database (doel 1). 2 26 keer zoveel (doel 2). 3 een back-up op een andere plek, fysieke laag (doel 3).
-Ik sorteer de briefjes op vraag 3. Veel fouten: begin de volgende les over beveiliging met één minuut lagen en maatregelen.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 3, dan begin ik de volgende les over beveiliging met één minuut lagen en maatregelen.
 -->
 
 ---

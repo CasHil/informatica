@@ -22,13 +22,13 @@ Woorden in deze les: **graaf**, **knoop**, **kant**, **buren**, **gewicht**, **r
 
 Aan het eind van deze les kan de leerling:
 
-1. de kortste route in een gewogen graaf van hoogstens zeven knopen vinden met het algoritme van Dijkstra, met een tabel van afstand en via, en de route aflezen;
-2. met een tegenvoorbeeld uitleggen waarom "steeds de kortste kant nemen" niet altijd de kortste route geeft, en uitleggen waarom Dijkstra de knoop met de kleinste afstand wel vast mag zetten;
-3. een situatie (kaart, netwerk) beschrijven als graaf: knopen, kanten en gewichten noemen en de lengte van een route uitrekenen.
+1. de kortste route in een gewogen graaf van hoogstens zeven knopen **vinden** met het algoritme van Dijkstra (toepassen). Je laat het zien door de tabel van afstand en via in te vullen en de route van achter naar voren op te schrijven;
+2. **uitleggen** waarom "steeds de kortste kant nemen" niet altijd de kortste route geeft, en waarom Dijkstra de knoop met de kleinste afstand wel vast mag zetten (begrijpen). Je laat het zien door een tegenvoorbeeld uit te rekenen en bij een knoop te zeggen waarom geen andere weg korter is;
+3. een situatie (kaart, netwerk) als graaf **beschrijven** (begrijpen). Je laat het zien door de knopen, kanten en gewichten te noemen en de lengte van een route erover op te tellen.
 
 Waarom dit ertoe doet: routeplanners, het internet en de bezorger van een webwinkel zoeken de kortste route in een graaf. Het is ook een algoritme waarbij de eerste gedachte (steeds de kortste kant) fout blijkt, net als bij het wisselgeld met munten van 4, 3 en 1 in B1.1 en B1.8: het tegenvoorbeeld van B1.8 in de praktijk.
 
-De doelen komen op slide 7, na de ontdekking. Dat is een bewuste keuze: de leerlingen vinden eerst zelf de regel "de dichtstbijzijnde nieuwe knoop ligt vast".
+De doelen komen op slide 7, na de ontdekking. Dat is een bewuste keuze: de leerlingen vinden eerst zelf de regel "de dichtstbijzijnde nieuwe knoop ligt vast". De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -47,6 +47,8 @@ De doelen komen op slide 7, na de ontdekking. Dat is een bewuste keuze: de leerl
 
 Samen: 3 + 10 + 1 + 3 + 7 + 3 + 4 + 6 + 8 + 5 = 50 minuten (ontdekken 10 minuten: slide 3 en 4 elk 2, slide 5 vijf, slide 6 één; exit-ticket 4 en vooruitblik 1).
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 10: 7 minuten, met bij elke klik de vraag "Wie ligt vast?" aan de klas.
+
 Loopt de les uit, dan sla ik controle 3 (slide 12) over en doe ik op slide 13 alleen klik 1 en 4, met controle 4 erachteraan. Levert dat te weinig tijd op, dan doe ik bij opdracht 1 alleen ronde 1 tot en met 4 klassikaal en kort ik het zelfstandig werken in tot 6 minuten; opdracht 2 wordt dan voor havo gedeeltelijk huiswerk. Controle 2, controle 5 en het exit-ticket sla ik nooit over.
 
 ## Voorkennis activeren
@@ -57,6 +59,7 @@ Loopt de les uit, dan sla ik controle 3 (slide 12) over en doe ik op slide 13 al
 - Wie D kiest, haalt geslaagde tests en een tegenvoorbeeld door elkaar: bij een tegenvoorbeeld is het wel bewezen.
 - Wie A kiest, kijkt naar de honderd tests die slaagden. Wie B kiest, weet dat er iets mis is, maar ziet niet dat één tegenvoorbeeld al een bewijs is.
 - Vervolgvraag, mondeling: "Waarvoor gebruikt een routeplanner een algoritme?" Dan de ontdekking.
+- Tweede vraag, mondeling, uit D1.7. Ik schrijf op het bord: `x = 10`, dan `while x > 4:` met daarin `x = x - 3`. "Welke waarde heeft `x` als de lus klaar is?" Vier. Wie zeven zegt, stopt na één ronde. Wie één zegt, trekt door tot onder de vier. Een tabel stap voor stap bijhouden heb ik straks nodig voor de afstandstabel.
 
 ## Uitleg in kleine stappen
 
@@ -69,18 +72,20 @@ Elke stap brengt één nieuw idee. Tussen de stappen doet de leerling steeds iet
 | 2 | 10 | De afstandstabel met afstand, via en vast; een afstand verbeteren zolang de knoop niet vastligt | Geen code; geen wachtrij |
 | 3 | 13 | Waarom de dichtstbijzijnde vastligt: een andere weg loopt via een verdere knoop | Geen formeel bewijs; negatieve gewichten alleen vwo (opdracht 3) |
 
+**Verbinding:** op slide 4 en 13 koppel ik deze les aan B1.8 (vorige les): het tegenvoorbeeld voor "steeds de kortste kant" en de zin die na elke ronde waar blijft, nu voor de knopen die vastliggen.
+
 Bewust niet in deze les: hoe een programma de graaf opslaat (B2.4), hoe snel Dijkstra is (vwo telt in opdracht 5c alleen het aantal rondes; groei vergelijken is B1.10), andere routealgoritmen en kanten met een richting.
 
 **Ontdekken (slide 3 tot en met 6, 10 minuten).**
 
 1. Slide 3: de kaart van A naar F. De getallen zijn minuten fietsen. Tweetallen, twee minuten: "Zoek de kortste route. Schrijf op hoe je het deed." Ik zeg nog geen woorden als knoop of kant.
-2. Slide 4: wie koos steeds de kortste weg? Eerst voorspellen hoe lang die route wordt (14), dan klik voor klik. Klik 5 laat de echte kortste route (11) zien. Vraag: "Waarom ging het mis?" Bij C ging je naar D (3), maar E (4) was slimmer.
-3. Slide 5: klik voor klik de afstanden. Voor elke "vast"-klik vraag ik: "Van welke kruising weet je nu zeker hoe ver hij is?" Bij B (3): elke andere weg naar B begint met de kant naar C, en die is al 6. Bij C (5): rechtstreeks vanuit A is het 6 en vanuit B 5, en elke omweg loopt eerst langs D, en D is al 10 ver. Ik zeg de naam Dijkstra nog niet.
+2. Slide 4: wie koos steeds de kortste weg? Eerst voorspellen hoe lang die route wordt (14), dan klik voor klik. Klik 5 laat de echte kortste route (11) zien. De klas let op welke kant bij elke kruising wordt gekozen. Een leerling verklaart waarom het mis ging: bij C ging je naar D (3), maar E (4) was slimmer.
+3. Slide 5: klik voor klik de afstanden. De klas let op de afstand bij elke kruising. Voor elke "vast"-klik vraag ik: "Van welke kruising weet je nu zeker hoe ver hij is?" Een leerling verklaart waarom. Bij B (3): elke andere weg naar B begint met de kant naar C, en die is al 6. Bij C (5): rechtstreeks vanuit A is het 6 en vanuit B 5, en elke omweg loopt eerst langs D, en D is al 10 ver. Ik zeg de naam Dijkstra nog niet.
 4. Slide 6: een leerling zegt de regel in eigen woorden: "De dichtstbijzijnde die nog niet vastligt, ligt vast." Ik zeg erbij wat het verschil met slide 4 is: daar was het de kruising het dichtst bij waar je staat, hier de kruising het dichtst bij het begin. Dan pas de naam (Edsger Dijkstra, Nederlandse informaticus; zie Materiaal voor de bron).
 
 ## Voordoen (hardop denken)
 
-**Slide 10, 7 minuten.** Nieuwe kaart met de afstandstabel. Ik stel mezelf steeds dezelfde drie vragen: "Wie ligt vast?" "Wat zijn de buren?" "Is het via mij korter?"
+**Slide 10, 7 minuten.** Nieuwe kaart met de afstandstabel. De klas let op welke afstand verbetert, en een leerling verklaart waarom D bij klik 5 verbeterd wordt. Ik stel mezelf steeds dezelfde drie vragen: "Wie ligt vast?" "Wat zijn de buren?" "Is het via mij korter?"
 
 | Klik | Wat ik zeg |
 | --- | --- |
@@ -98,7 +103,7 @@ Bij klik 5 zeg ik: een afstand die ik eerder opschreef, kan ik nog verbeteren zo
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje en ga ik pas verder als ongeveer 80% het goed heeft.
+Vijf controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje en ga ik pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -128,21 +133,30 @@ Wat de foute antwoorden betekenen:
 
 **Slide 16, 8 minuten.** Pas beginnen als moment 2, 3 en 5 goed gingen. Anders doe ik de eerste vier rondes van opdracht 2 klassikaal en wordt de rest huiswerk.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 2a, 2b | Kaart 4 (zeven knopen): tabel en route | in de les | in de les | 6 (havo), 5 (vwo) |
-| 2c | Steeds de kortste kant: hoe lang wordt het? | in de les | overslaan (1b was dezelfde vraag) | 1 |
-| 3 | Negatief gewicht: Dijkstra faalt | extra | in de les | 2 in de les, de rest thuis |
-| 4a | Een graaf in het echt: drie situaties | huiswerk | huiswerk | 4 |
-| 4b | De schoolkaart: tekenen, tabel en route | huiswerk | extra | 8 |
-| 5 | Alle routes proberen tegenover Dijkstra | extra | huiswerk | 8 |
-| 6 | Python: `kortste_route.py` lezen en draaien | extra | extra | 15 |
+De instructie telt mee in de acht minuten en staat ook op de slide:
+
+- Wat: havo opdracht 2; vwo opdracht 2a, 2b en 3.
+- Hoe: alleen, op papier. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: acht minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee en geef opmerkingen, geen cijfer. Wat huiswerk is, doe je thuis.
+- Klaar: opdracht 4a.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 2a, 2b | vastzetting | Kaart 4 (zeven knopen): tabel en route | in de les | in de les | 6 (havo), 5 (vwo) |
+| 2c | verdieping | Steeds de kortste kant: hoe lang wordt het? | in de les | overslaan (1b was dezelfde vraag) | 1 |
+| 3 | verdieping | Negatief gewicht: Dijkstra faalt | extra | in de les | 2 in de les, de rest thuis |
+| 4a | verdieping | Een graaf in het echt: drie situaties | huiswerk | huiswerk | 4 |
+| 4b | synthese | De schoolkaart: tekenen, tabel en route | huiswerk | extra | 8 |
+| 5 | verdieping | Alle routes proberen tegenover Dijkstra | extra | huiswerk | 8 |
+| 6 | synthese | Python: `kortste_route.py` lezen en draaien | extra | extra | 15 |
 
 Wat past er in acht minuten? Het werkblad en de tabel klaarleggen kost 1 minuut. Havo: 2a en 2b (6 minuten) en 2c (1 minuut). Vwo: 2a en 2b (5 minuten) en een begin met 3 (2 minuten). Zeven rondes in zes minuten is krap: wie 2a niet af heeft, maakt de laatste rondes thuis af. Wie klaar is, begint aan 4a.
 
 Huiswerk havo: de rest van opdracht 2 en opdracht 4, ongeveer 15 minuten. Huiswerk vwo: de rest van opdracht 3, opdracht 4a en 5, ongeveer 20 minuten. Opdracht 6 is extra en heeft een computer nodig: ongeveer 15 minuten, opstarten meegeteld.
 
-Ik loop eerst langs de leerlingen die bij moment 5 een ander getal dan 9 hadden.
+Wie bij moment 2, 3 of 5 onder de balk zat, werkt de eerste minuten met mij aan de eerste rondes van opdracht 2, de makkelijkste, en gaat daarna zelfstandig verder. Ik loop eerst langs de leerlingen die bij moment 5 een ander getal dan 9 hadden. Tijdens het rondlopen vraag ik naar de aanpak, niet naar het antwoord: bij opdracht 2 "Hoe controleer je dat?", bij opdracht 3 en 4 "Wat is je volgende stap?".
 
 ## Afsluiting (exit-ticket)
 
@@ -152,7 +166,7 @@ Ik loop eerst langs de leerlingen die bij moment 5 een ander getal dan 9 hadden.
 2. De kaart op de slide (A-B 1, B-D 9, A-C 2, C-D 3). Van A naar D: waarom is steeds de kortste kant fout? (doel 2; A, B, D is 10, A, C, D is 5)
 3. Dezelfde kaart: welke afstand geeft Dijkstra aan D, en via welke knoop? (doel 1; 5 via C)
 
-Na de les sorteer ik de briefjes op vraag 2. Wie "het kost meer" schrijft zonder voorbeeld, heeft het tegenvoorbeeld uit B1.8 nog niet begrepen.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: met getallen … %, zonder … %. Vraag 3: 5 via C … %, anders … %. Ik sorteer de briefjes op vraag 2. Wie "het kost meer" schrijft zonder voorbeeld, heeft het tegenvoorbeeld uit B1.8 nog niet begrepen. Is bij een vraag minder dan 80% goed, dan begin ik de volgende les (B1.10 of B2.1) met één wisbordvraag van dat soort, hoogstens twee minuten.
 
 **Slide 18, 1 minuut.** Vooruitblik. Vwo: B1.10 rekent uit hoe snel het werk groeit als je alle mogelijkheden zou proberen (opdracht 5 begint daar al mee; B1.10 pakt het op met 2ⁿ en noemt de ruitenketen in de voorkennis). Iedereen: B2.4 laat zien hoe een programma een graaf opslaat; dat staat in het lesplan van B2.4. Volgens de voorgestelde volgorde zit er een zomervakantie tussen deze les en die twee lessen, dus ik beloof de klas niets voor "volgende week".
 
@@ -165,15 +179,21 @@ Na de les sorteer ik de briefjes op vraag 2. Wie "het kost meer" schrijft zonder
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| De kortste kant bij elke kruising geeft de kortste route | De leerlingen kiezen steeds de kleinste kant (slide 3) | Slide 4: 14 tegenover 11, en opdracht 2c: 27 tegenover 12 |
-| "Dichtstbijzijnde" is de knoop het dichtst bij de knoop die net vast kwam | De leerling zet de buur met de kleinste kant vast in plaats van de kleinste afstand in de tabel (D bij moment 2 komt hier soms vandaan) | Slide 6: het dichtst bij het begin. In de tabel: de kleinste afstand, niet het kleinste gewicht |
-| Een eenmaal opgeschreven afstand is definitief | De leerling verbetert D niet bij klik 5 van slide 10 | Zeg: pas als hij vastligt is hij definitief |
-| De dichtstbijzijnde knoop van het begin ligt vast, ook de buren van die knoop | De leerling zet na het vastzetten van B ook zijn buren vast | De regel: de kleinste afstand van de hele rest, niet van de buren van B |
-| De route lees je voorwaarts af | De leerling begint bij A en volgt via | Via wijst terug: begin bij F |
-| Een graaf is een plattegrond | De leerling zegt dat de tekening op schaal moet zijn | Een graaf zegt alleen wat verbonden is en wat het kost |
-| Dijkstra werkt altijd | De leerling zegt dit bij opdracht 3 | Negatieve gewichten maken de redenering van slide 13 onwaar: een omweg kan dan korter worden |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Graaf | graaf | Knopen met kanten ertussen, en bij elke kant een gewicht | Een metrokaart: stations, verbindingen en reistijden | Een plattegrond op schaal |
+| Afstand | afstand | De lengte van de kortste route vanaf het begin die je tot nu toe kent | D heeft op slide 10 uiteindelijk afstand 6 | Het gewicht van één kant |
+| Vast | vast | Een knoop waarvan de afstand niet meer kan verbeteren | B met 3 op slide 10 | D met 7 na klik 1: die wordt later nog 6 |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| De kortste kant bij elke kruising geeft de kortste route | De leerlingen kiezen steeds de kleinste kant (slide 3) | Eerst zelf laten zoeken (slide 3), pas daarna de naam van het algoritme | Slide 4: 14 tegenover 11, en opdracht 2c: 27 tegenover 12 | Hypothese |
+| "Dichtstbijzijnde" is de knoop het dichtst bij de knoop die net vast kwam | De leerling zet de buur met de kleinste kant vast in plaats van de kleinste afstand in de tabel (D bij moment 2 komt hier soms vandaan) | Op slide 6 het verschil met slide 4 hardop zeggen | Slide 6: het dichtst bij het begin. In de tabel: de kleinste afstand, niet het kleinste gewicht | Hypothese |
+| Een eenmaal opgeschreven afstand is definitief | De leerling verbetert D niet bij klik 5 van slide 10 | Bij klik 1 al zeggen dat een afstand nog kan verbeteren | Zeg: pas als hij vastligt is hij definitief | Hypothese |
+| De dichtstbijzijnde knoop van het begin ligt vast, ook de buren van die knoop | De leerling zet na het vastzetten van B ook zijn buren vast | Bij elke ronde "Wie ligt vast?" vragen aan de klas | De regel: de kleinste afstand van de hele rest, niet van de buren van B | Hypothese |
+| De route lees je voorwaarts af | De leerling begint bij A en volgt via | Bij klik 11 van slide 10 hardop van achter naar voren lezen | Via wijst terug: begin bij F | Hypothese |
+| Een graaf is een plattegrond | De leerling zegt dat de tekening op schaal moet zijn | Gewichten als getal naast de kant laten zien (slide 8) | Een graaf zegt alleen wat verbonden is en wat het kost | Hypothese |
+| Dijkstra werkt altijd | De leerling zegt dit bij opdracht 3 | Op slide 13 zeggen dat de redenering gewichten van 0 of meer aanneemt | Negatieve gewichten maken de redenering van slide 13 onwaar: een omweg kan dan korter worden | Hypothese |
 
 ## Materiaal
 

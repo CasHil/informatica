@@ -4,7 +4,9 @@ Naam: ............................................  Klas: ..............
 
 Je werkt op een micro:bit of in de simulatie. Begin je programma met de regels uit `start.py`. Een ledje op pin1 is mooi, maar niet nodig: in de simulatie staat wat de pin doet in de uitvoer.
 
-## Opdracht 1: de dimmer uitrekenen
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
+## Opdracht 1: de dimmer uitrekenen (traceren)
 
 De dimmer maakt de lamp feller als het donkerder wordt:
 
@@ -30,13 +32,13 @@ Wat zegt de tabel over de lamp bij licht 0 en licht 255?
 
 ## Opdracht 2: aan, wachten, uit
 
-**a.** Schrijf een programma dat pin1 twee seconden aanzet en daarna uitzet.
+**a.** (schrijven) Schrijf een programma dat pin1 twee seconden aanzet en daarna uitzet.
 
-**b.** Laat pin1 drie keer knipperen: een halve seconde aan, een halve seconde uit. Gebruik een `for`-lus. Hoeveel regels `pin1.write_digital` komen er in de uitvoer van de simulatie?
+**b.** (schrijven) Laat pin1 drie keer knipperen: een halve seconde aan, een halve seconde uit. Gebruik een `for`-lus. Hoeveel regels `pin1.write_digital` komen er in de uitvoer van de simulatie?
 
 ......................................................
 
-**c.** Wat gebeurt er als je het `sleep` tussen aan en uit weglaat? Waarom zie je dan niets?
+**c.** (uitleggen) Wat gebeurt er als je het `sleep` tussen aan en uit weglaat? Waarom zie je dan niets?
 
 ......................................................
 
@@ -50,19 +52,19 @@ De formule is `waarde = round(procent * 1023 / 100)`.
 | --- | --- | --- | --- | --- | --- | --- |
 | **waarde** | | | | | | |
 
-**b.** Schrijf een functie `procent_naar_waarde(procent)` die dit uitrekent. Controleer met je tabel.
+**b.** (schrijven) Schrijf een functie `procent_naar_waarde(procent)` die dit uitrekent. Controleer met je tabel.
 
 ## Opdracht 4: de dimmer als functie
 
-**a.** Schrijf een functie `dimmer(licht)` die de waarde voor de pin teruggeeft, met de formule van opdracht 1.
+**a.** (schrijven) Schrijf een functie `dimmer(licht)` die de waarde voor de pin teruggeeft, met de formule van opdracht 1.
 
-**b.** Roep hem aan voor deze waarden en schrijf op wat er uitkomt:
+**b.** (traceren) Roep hem aan voor deze waarden en schrijf op wat er uitkomt:
 
 | licht | 0 | 100 | 128 | 255 |
 | --- | --- | --- | --- | --- |
 | **dimmer(licht)** | | | | |
 
-**c.** Zet de functie in een programma met `while True`, `pin1.write_analog(dimmer(licht))` en `sleep(200)`. Test het (op de micro:bit: hand op het display, in de simulatie: verander `sim.wereld.licht`).
+**c.** (schrijven) Zet de functie in een programma met `while True`, `pin1.write_analog(dimmer(licht))` en `sleep(200)`. Test het (op de micro:bit: hand op het display, in de simulatie: verander `sim.wereld.licht`).
 
 ## Opdracht 5: een nachtlamp met drempel en helderheid (havo, huiswerk)
 
@@ -72,9 +74,9 @@ Schrijf een programma voor een nachtlamp: als het licht kleiner is dan `DREMPEL`
 
 ......................................................
 
-**b.** Schrijf de functie `nachtlamp(licht)` die de waarde voor de pin teruggeeft (0 of de waarde uit a).
+**b.** (schrijven) Schrijf de functie `nachtlamp(licht)` die de waarde voor de pin teruggeeft (0 of de waarde uit a).
 
-**c.** Vul de tabel in.
+**c.** (traceren) Vul de tabel in.
 
 | licht | 20 | 59 | 60 | 200 |
 | --- | --- | --- | --- | --- |
@@ -88,22 +90,22 @@ for waarde in range(0, 1024, 64):
     sleep(100)
 ```
 
-**a.** Hoeveel waarden loopt de lus door, en wat is de laatste waarde? Is dat de felste stand?
+**a.** (traceren) Hoeveel waarden loopt de lus door, en wat is de laatste waarde? Is dat de felste stand?
 
 ......................................................
 
-**b.** Hoeveel seconden duurt het aangaan?
+**b.** (traceren) Hoeveel seconden duurt het aangaan?
 
 ......................................................
 
-**c.** Pas het programma aan zodat het aangaan ongeveer 3 seconden duurt, met hetzelfde aantal stappen. Welke waarde zet je bij `sleep`?
+**c.** (schrijven) Pas het programma aan zodat het aangaan ongeveer 3 seconden duurt, met hetzelfde aantal stappen. Welke waarde zet je bij `sleep`?
 
 ......................................................
 
-**d.** Pas de `range` aan zodat de lamp aan het eind op de felste stand staat (1023).
+**d.** (schrijven) Pas de `range` aan zodat de lamp aan het eind op de felste stand staat (1023).
 
 ......................................................
 
-**e.** Op `pin1.write_analog(512)` staat de pin op de helft van de spanning. Klopt dat? Leg uit in twee zinnen wat de pin wel doet.
+**e.** (uitleggen) Op `pin1.write_analog(512)` staat de pin op de helft van de spanning. Klopt dat? Leg uit in twee zinnen wat de pin wel doet.
 
 ......................................................

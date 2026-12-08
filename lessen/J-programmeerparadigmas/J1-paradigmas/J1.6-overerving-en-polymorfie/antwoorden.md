@@ -4,27 +4,29 @@ Alle code is uitgevoerd met Python 3.13; de foutmeldingen zijn die van 3.11 en n
 
 ## Ophaalvraag (slide 2)
 
-Antwoord C: `False 130`. Na `storten(30)` is het saldo 130; `opnemen(200)` is meer dan 130, dus `False` en het saldo blijft 130. Veelgemaakte fouten: A (de controle vergeten), B (de storting vergeten), D (de 200 erbij tellen).
+(T1) Antwoord C: `False 130`. Na `storten(30)` is het saldo 130; `opnemen(200)` is meer dan 130, dus `False` en het saldo blijft 130. Veelgemaakte fouten: A (de controle vergeten), B (de storting vergeten), D (de 200 erbij tellen).
 
 ## Ontdekken
 
-**a.** De methode `opnemen`. De regel `if bedrag > self.saldo:` wordt `if self.saldo - bedrag < -100:`. Alles wat daarna komt kan hetzelfde blijven.
+**a.** (T1) De methode `opnemen`. De regel `if bedrag > self.saldo:` wordt `if self.saldo - bedrag < -100:`. Alles wat daarna komt kan hetzelfde blijven.
 
-**b.** Ook `opnemen`. De regel wordt `if bedrag > 50 or bedrag > self.saldo:`.
+**b.** (T1) Ook `opnemen`. De regel wordt `if bedrag > 50 or bedrag > self.saldo:`.
 
-**c.** Twee van de drie methoden: `__init__` en `storten`.
+**c.** (T1) Twee van de drie methoden: `__init__` en `storten`.
 
-**d.** Op drie plekken. Als je er één vergeet, gedraagt die soort rekening zich anders dan de andere twee, terwijl de bank dat niet wil. Dat is het nadeel van kopiëren.
+**d.** (I) Op drie plekken. Als je er één vergeet, gedraagt die soort rekening zich anders dan de andere twee, terwijl de bank dat niet wil. Dat is het nadeel van kopiëren.
 
 ## Opdracht 1
 
-**a.** `class Bonusrekening(Rekening):`
+**a.** (T1) `class Bonusrekening(Rekening):`
 
-**b.** `self.saldo = self.saldo + bedrag + bedrag // 10`
+**b.** (T1) `self.saldo = self.saldo + bedrag + bedrag // 10`
 
-**c.** 133: 100 + 30 + 30 // 10 = 100 + 30 + 3. Veelgemaakte fouten: 130 (de eigen `storten` van de subklasse niet gebruikt), 100 (de storting niet gezien), 163 (10 procent van 100 in plaats van van 30).
+**c.** (T1) 133: 100 + 30 + 30 // 10 = 100 + 30 + 3. Veelgemaakte fouten: 130 (de eigen `storten` van de subklasse niet gebruikt), 100 (de storting niet gezien), 163 (10 procent van 100 in plaats van van 30).
 
 ## Opdracht 2
+
+(T1)
 
 | aanroep | klasse waar de methode staat | uitkomst |
 | --- | --- | --- |
@@ -38,15 +40,15 @@ Veelgemaakte fout: `y.opnemen(10)` bij Bonusrekening zoeken: die klasse heeft ge
 
 ## Opdracht 3
 
-**a.** `TypeError: Betaalrekening() takes no arguments`. Achter de klassenaam ontbreekt `(Rekening)`. Zonder de bovenklasse heeft de klasse geen `__init__` en zijn er dus geen parameters. Goed: `class Betaalrekening(Rekening):`.
+**a.** (T1) `TypeError: Betaalrekening() takes no arguments`. Achter de klassenaam ontbreekt `(Rekening)`. Zonder de bovenklasse heeft de klasse geen `__init__` en zijn er dus geen parameters. Goed: `class Betaalrekening(Rekening):`.
 
-**b.** `False`. Er had `True` moeten staan: 20 - 100 is -80, niet onder -100. Python geeft geen foutmelding, want `opnemen` bestaat gewoon in de bovenklasse `Rekening`, en die wordt uitgevoerd omdat de subklasse geen methode met precies die naam heeft: 100 is meer dan 20, dus `False`. Een typfout in de naam geeft dus geen overschrijving en geen fout.
+**b.** (T2) `False`. Er had `True` moeten staan: 20 - 100 is -80, niet onder -100. Python geeft geen foutmelding, want `opnemen` bestaat gewoon in de bovenklasse `Rekening`, en die wordt uitgevoerd omdat de subklasse geen methode met precies die naam heeft: 100 is meer dan 20, dus `False`. Een typfout in de naam geeft dus geen overschrijving en geen fout.
 
-**c.** `AttributeError: 'SpaarKapot' object has no attribute 'saldo'`. De `__init__` van de subklasse overschrijft die van `Rekening`, en zet alleen `rente`. `saldo` wordt nooit gezet. Wat er mist: `super().__init__(eigenaar, saldo)` als eerste regel.
+**c.** (I) `AttributeError: 'SpaarKapot' object has no attribute 'saldo'`. De `__init__` van de subklasse overschrijft die van `Rekening`, en zet alleen `rente`. `saldo` wordt nooit gezet. Wat er mist: `super().__init__(eigenaar, saldo)` als eerste regel.
 
 ## Opdracht 4
 
-Uitvoer:
+(T2) Uitvoer:
 
 ```
 60 Sam True 20
@@ -72,7 +74,7 @@ class Jeugdrekening(Rekening):
 
 ## Opdracht 5
 
-**a.**
+**a.** (T2)
 
 ```python
 class Spaarrekening(Rekening):
@@ -84,7 +86,7 @@ class Spaarrekening(Rekening):
         self.saldo = self.saldo + self.saldo * self.rente // 100
 ```
 
-**b.**
+**b.** (T2)
 
 ```
 210
@@ -95,11 +97,13 @@ True 200
 
 ## Opdracht 6
 
-**a.** In de `if`-versie moet je in `opnemen` een `elif` bijschrijven en alle plaatsen waar `soort` wordt gecontroleerd nalopen (hier één methode, maar bij meer methoden is het elke methode). In de versie met subklassen schrijf je een nieuwe subklasse en pas je niets aan wat er al staat. De lus bij de aanroep verandert in beide gevallen niet, maar alleen bij subklassen blijft de bestaande code onaangeroerd.
+**a.** (I) In de `if`-versie moet je in `opnemen` een `elif` bijschrijven en alle plaatsen waar `soort` wordt gecontroleerd nalopen (hier één methode, maar bij meer methoden is het elke methode). In de versie met subklassen schrijf je een nieuwe subklasse en pas je niets aan wat er al staat. De lus bij de aanroep verandert in beide gevallen niet, maar alleen bij subklassen blijft de bestaande code onaangeroerd.
 
-**b.** Bijvoorbeeld: als er maar twee soorten zijn die nooit veranderen, en het verschil één regel is, kan één klasse met een `if` korter en overzichtelijker zijn. Of: als je alle soorten bij elkaar wilt zien om te vergelijken. Overerving loont bij veel soorten die nog groeien, of als elke soort meerdere methoden anders doet.
+**b.** (I) Bijvoorbeeld: als er maar twee soorten zijn die nooit veranderen, en het verschil één regel is, kan één klasse met een `if` korter en overzichtelijker zijn. Of: als je alle soorten bij elkaar wilt zien om te vergelijken. Overerving loont bij veel soorten die nog groeien, of als elke soort meerdere methoden anders doet.
 
 ## Opdracht 7
+
+(T2)
 
 ```python
 class Dier:
@@ -119,7 +123,7 @@ class Kat(Dier):
 
 ## Exit-ticket (slide 15)
 
-1. `k.storten(20)` geeft niets terug (er staat geen `return` in `storten`), en `k.saldo` is daarna 120. De methode komt uit `Rekening`.
-2. `k.opnemen(5)` geeft `False`. Python voert de `opnemen` van Kluisrekening uit, want die zoekt hij eerst: in de klasse van het object.
-3. Polymorfie: dezelfde aanroep op objecten van verschillende soorten, en elk object doet wat bij zijn eigen soort hoort.
-4. Vrije vraag.
+1. (T1, doel 2) `k.storten(20)` geeft niets terug (er staat geen `return` in `storten`), en `k.saldo` is daarna 120. De methode komt uit `Rekening`. Veelgemaakte fouten: een foutmelding (de leerling zoekt `storten` alleen in `Kluisrekening`), 20 of 100 in `k.saldo`, of `True` als terugkeerwaarde.
+2. (T1, doel 2) `k.opnemen(5)` geeft `False`. Python voert de `opnemen` van Kluisrekening uit, want die zoekt hij eerst: in de klasse van het object. Veelgemaakte fout: `True`, met de `opnemen` van `Rekening` als methode (de bovenklasse wint volgens de leerling).
+3. (R, doel 3) Polymorfie: dezelfde aanroep op objecten van verschillende soorten, en elk object doet wat bij zijn eigen soort hoort.
+4. Vrije vraag (geen label).

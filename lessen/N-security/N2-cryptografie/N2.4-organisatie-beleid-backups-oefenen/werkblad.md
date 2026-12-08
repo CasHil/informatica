@@ -17,7 +17,9 @@ Alle organisaties, namen en bedragen in dit werkblad zijn verzonnen. Je probeert
 | beleid | een afspraak op papier: wie, wat en wanneer |
 | draaiboek | de handelingen, in volgorde en met namen, voor als het misgaat |
 
-**De vier vragen bij een back-upschema** (hulpkaart):
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
+**De vier vragen bij een back-upschema:**
 
 1. Wat mag ik kwijt?
 2. Hoe lang mag het stil?
@@ -126,11 +128,11 @@ print(dataverlies(2, 16))
 print(dataverlies(22, 3))
 ```
 
-**a.** Voorspel de twee uitvoerregels. Typ de code en controleer. Waarom staat er `% 24`?
+**a. (traceren, uitleggen)** Voorspel de twee uitvoerregels. Typ de code en controleer. Waarom staat er `% 24`?
 
-**b.** Schrijf een `for`-lus die voor elk uur van de storing (0 tot en met 23) het dataverlies bij een back-up om 02:00 print. Wat is het grootste dataverlies?
+**b. (schrijven)** Schrijf een `for`-lus die voor elk uur van de storing (0 tot en met 23) het dataverlies bij een back-up om 02:00 print. Wat is het grootste dataverlies?
 
-**c. (vwo)** Pas de functie aan voor een back-up elke `interval` uur, met de eerste om uur `begin`:
+**c. (vwo, schrijven)** Pas de functie aan voor een back-up elke `interval` uur, met de eerste om uur `begin`:
 
 ```python
 def dataverlies_elke(interval, begin, storing):

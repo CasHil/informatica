@@ -18,19 +18,19 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. uitleggen wat een bijwerking is en drie soorten noemen (een meegegeven lijst veranderen, een globale variabele veranderen, iets tonen of opslaan);
-2. van een functie bepalen of hij zuiver is (zelfde invoer, zelfde uitkomst, geen bijwerking) en dat motiveren;
-3. een functie die een lijst verandert, herschrijven tot een zuivere functie die een nieuwe lijst teruggeeft.
+1. **uitleggen** wat een bijwerking is (begrijpen). Je laat het zien door de drie soorten te noemen: een meegegeven lijst veranderen, een globale variabele veranderen, iets tonen of opslaan;
+2. van een functie **bepalen** of hij zuiver is: zelfde invoer, zelfde uitkomst, geen bijwerking (toepassen). Je laat het zien door Z of N te schrijven en bij N de reden;
+3. een functie die een lijst verandert **herschrijven** tot een zuivere functie die een nieuwe lijst teruggeeft (toepassen). Je laat het zien door de functie op te schrijven.
 
 Waarom dit ertoe doet: een zuivere functie is een kleine rekenmachine. Je kunt hem testen zonder de rest van het programma, en je hoeft nooit bang te zijn dat hij ergens iets stuk maakt. Het functionele paradigma bouwt programma's alleen uit zulke functies.
 
-De doelen komen op slide 7, na de ontdekking. De leerlingen ervaren eerst zelf dat een functie meer kan doen dan een waarde teruggeven.
+De doelen komen op slide 7, na de ontdekking. De leerlingen ervaren eerst zelf dat een functie meer kan doen dan een waarde teruggeven. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Wisbordvraag over een getal en een functie | Schrijft een letter, steekt op |
+| 0:00 | Voorkennis activeren | 2 | Wisbordvraag over een getal en een functie, mondelinge vraag uit B3.1 | Schrijft een letter, houdt het bordje omhoog, antwoordt |
 | 0:03 | Ontdekken | 3, 4, 5, 6 | Twee programma's voorspellen, dan de animatie met naamkaartjes | Voorspelt twee uitvoeren, ziet de verrassing |
 | 0:12 | Leerdoelen | 7 | Benoemt de drie doelen en het waarom | Luistert |
 | 0:13 | Uitleg stap 1 en controle 1 | 8, 9 | Bijwerking en drie soorten | Schrijft, steekt op |
@@ -41,6 +41,8 @@ De doelen komen op slide 7, na de ontdekking. De leerlingen ervaren eerst zelf d
 | 0:32 | Begeleide inoefening, controle 4 | 15 | Herschrijven samen, dan alleen | Schrijft de functie op papier |
 | 0:36 | Zelfstandig werken | 16 | Loopt rond | Werkblad, eigen route |
 | 0:45 | Afsluiting | 17, 18 | Exit-ticket, vooruitblik | Vult briefje in |
+
+Het langste stuk uitleg achter elkaar is het voordoen op slide 12: 5 minuten, waarin de klas hardop zegt wat er in het geheugen staat.
 
 Optelling: 3 + 9 + 1 + 4 + 6 + 5 + 2 + 2 + 4 + 9 + 4 + 1 = 50 minuten.
 
@@ -56,6 +58,8 @@ Loopt de les uit: sla slide 14 over (de naam "functioneel" komt ook in de voorui
 
 Als de briefjes van J1.1 (vraag 1) laten zien dat veel leerlingen "paradigma" voor een programmeertaal houden, begin dan met één zin: "Een paradigma is een manier van denken, geen taal. Python kan er meer dan één."
 
+Tweede ophaalvraag, mondeling, uit B3.1: "Een garagedeur heeft één knop. Wat zijn de twee toestanden en wat is de invoer?" Open en dicht, en drukken op de knop. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie de knop als toestand noemt, verwart toestand en invoer; dat verschil heb ik straks nodig bij "zelfde invoer, zelfde uitkomst".
+
 Brugzin: "Een getal in een functie kan niets veranderen buiten de functie. Geldt dat voor alles wat je meegeeft?"
 
 ## Uitleg in kleine stappen
@@ -68,11 +72,13 @@ Brugzin: "Een getal in een functie kan niets veranderen buiten de functie. Geldt
 | 3 | 12 | Een nieuwe lijst teruggeven in plaats van de oude te veranderen | Geen `map` en `filter` (J1.3), geen recursie (J1.4) |
 | 4 | 14 | Functioneel: een programma van alleen zuivere functies | Geen programmeertalen als Haskell |
 
+**Verbinding:** op slide 12 zeg ik hardop dat `+` een nieuwe rij maakt, tegenover de gedeelde rij van slide 4 (van code naar geheugenbeeld en terug), en op slide 14 koppel ik "functioneel" aan het imperatief van J1.1.
+
 **Ontdekken (slide 3 tot en met 6, 9 minuten).**
 
 1. Slide 3 (3 minuten). Functie `verdubbel` die in de lijst die hij krijgt elk getal verdubbelt en de lijst teruggeeft. Aanroep met `punten = [3, 5]`. Iedereen schrijft twee lijsten op: wat print `nieuw` en wat print `punten`? Dan klik: `[6, 10]` en `[6, 10]`. De helft van de klas denkt `[3, 5]` voor `punten`; laat de verrassing even staan.
-2. Slide 4 (3 minuten). De animatie met naamkaartjes laat zien waarom: `punten` en `lijst` wijzen naar dezelfde rij vakjes. Dit is het idee van D1.13 opdracht 5, hier hardop voor de hele klas. Ik zeg: "Bij een getal krijgt de functie de waarde. Bij een lijst krijgt hij de lijst zelf."
-3. Slide 5 (2 minuten). Een tweede `verdubbel`, nu met een nieuwe lijst `resultaat` en `append`. Voorspel weer twee uitvoeren: `[6, 10]` en `[3, 5]`.
+2. Slide 4 (3 minuten). De animatie met naamkaartjes laat zien waarom: `punten` en `lijst` wijzen naar dezelfde rij vakjes. Dit is het idee van D1.13 opdracht 5, hier hardop voor de hele klas. Ik zeg: "Bij een getal krijgt de functie de waarde. Bij een lijst krijgt hij de lijst zelf." De klas let op de kaartjes: aan welke rij hangen `punten` en `lijst`? Na de laatste klik verklaart een leerling waarom ook `punten` is veranderd.
+3. Slide 5 (2 minuten). Een tweede `verdubbel`, nu met een nieuwe lijst `resultaat` en `append`. Voorspel weer twee uitvoeren: `[6, 10]` en `[3, 5]`. De klas let op het aantal rijen in het geheugen. Een leerling verklaart waarom `punten` nu niet verandert.
 4. Slide 6 (1 minuut). Een leerling zegt in eigen woorden het verschil tussen de twee functies. Pas daarna het woord bijwerking.
 
 ## Voordoen (hardop denken)
@@ -88,11 +94,13 @@ Brugzin: "Een getal in een functie kan niets veranderen buiten de functie. Geldt
 | 5 | "`print(a)`: `[1, 2]`. Niets veranderd." |
 | 6 | "`print(b)`: `[1, 2, 3]`. De uitkomst is nieuw." |
 
+Ik loop de code regel voor regel na en noem de kaartjes en rijen hardop. Haken leerlingen af (ze kunnen niet zeggen aan welke rij `a` nog hangt), dan zet ik de klik terug en vraag ik een leerling aan te wijzen welke rij bij `a` hoort.
+
 Na klik 6: "Ik heb de regel verteld: een zuivere functie maakt nieuwe waarden en verandert er geen." Dat is de kern van het functionele paradigma, op slide 14 met een naam.
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment antwoordt iedereen tegelijk, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten. Bij elk moment antwoordt iedereen tegelijk, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje; een tweede leerling herhaalt een goed antwoord in eigen woorden. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -112,17 +120,26 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 16, 9 minuten.** Alleen starten als moment 3 en 4 goed gingen. Anders eerst moment 4 klassikaal met een tweede voorbeeld (`verwijder_laatste`) en de zelfstandige tijd inkorten.
+**Slide 16, 9 minuten.** Begin pas als moment 3 en 4 goed gingen. Gingen ze niet goed, doe dan eerst moment 4 klassikaal met een tweede voorbeeld (`verwijder_laatste`) en kort het zelfstandig werken in.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 1 | Naamkaartjes tekenen en uitvoer voorspellen | in de les | skip | 4 |
-| 2 | Zuiver of niet, zes functies, op papier | in de les | in de les | 5 |
-| 3 | Functies zuiver maken in Python (computer opstarten telt 2 min) | huiswerk | 3a in de les, 3b huiswerk | 12 havo, 4 plus 5 vwo |
-| 4 | `sort` tegenover `sorted`; een functie die telt en toont splitsen | skip | huiswerk | 10 |
-| 5 | Drie zuivere functies samenstellen (extra) | extra | extra | 10 |
+De instructie telt mee in de negen minuten en staat ook op de slide:
 
-Huiswerk: havo ongeveer 15 minuten (opdracht 3), vwo ongeveer 15 minuten (3b en 4).
+- Wat: havo opdracht 1 en 2; vwo opdracht 2 en 3a.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: negen minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat huiswerk heet, doe je thuis.
+- Klaar: opdracht 5.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 1 | vastzetting | Naamkaartjes tekenen en uitvoer voorspellen | in de les | skip | 4 |
+| 2 | vastzetting | Zuiver of niet, zes functies, op papier | in de les | in de les | 5 |
+| 3 | synthese | Functies zuiver maken in Python (computer opstarten telt 2 min) | huiswerk | 3a in de les, 3b huiswerk | 12 havo, 4 plus 5 vwo |
+| 4 | verdieping | `sort` tegenover `sorted`; een functie die telt en toont splitsen | skip | huiswerk | 10 |
+| 5 | synthese | Drie zuivere functies samenstellen (extra) | extra | extra | 10 |
+
+Huiswerk: havo ongeveer 15 minuten (opdracht 3), vwo ongeveer 15 minuten (3b en 4). Wie bij moment 3 of 4 fout had, werkt de eerste minuten met mij aan opdracht 2 en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 1 en 2 vraag ik "Waar zie je dat?", bij opdracht 3 "Hoe controleer je dat de oude lijst ongemoeid blijft?".
 
 ## Afsluiting (exit-ticket)
 
@@ -132,29 +149,36 @@ Huiswerk: havo ongeveer 15 minuten (opdracht 3), vwo ongeveer 15 minuten (3b en 
 2. `def f(l): l.append(1)`: is die functie zuiver? Schrijf een zuivere versie. (doel 2 en 3; antwoord: nee; `def f(l): return l + [1]`)
 3. Wat snap je nog niet helemaal?
 
-Ik sorteer de briefjes op vraag 2. Slide 18 is de vooruitblik: als functies zuiver zijn, kun je ze als waarde doorgeven, en dat is J1.3.
+Na de les noteer ik per antwoord het percentage. Vraag 1: alle drie de soorten goed … %, twee … %, minder … %. Vraag 2: nee en een goede zuivere versie … %, nee zonder goede versie … %, ja … %. Is minder dan 80% goed bij vraag 2, dan begin ik de volgende les met één extra functie om zuiver te maken op het bord. Slide 18 is de vooruitblik: als functies zuiver zijn, kun je ze als waarde doorgeven, en dat is J1.3.
 
 ## Differentiatie havo/vwo
 
-- **Havo:** het idee van naamkaartjes en een bijwerking herkennen en wegwerken met een nieuwe lijst (opdracht 1 tot en met 3).
-- **Vwo:** daarnaast de subtiliteit dat `append` op een lijst die de functie zelf maakt geen bijwerking is, en `sort` tegenover `sorted` (opdracht 4). Ook het idee dat je bijwerkingen niet kunt wegdenken (een programma moet iets tonen) en ze daarom naar de rand van het programma verplaatst.
-- **Sneller klaar (beide):** opdracht 5, drie zuivere functies samenstellen.
+- **Havo:** het idee van naamkaartjes en een bijwerking herkennen en wegwerken met een nieuwe lijst (opdracht 1 en 2, vastzetting; opdracht 3, synthese).
+- **Vwo:** daarnaast de subtiliteit dat `append` op een lijst die de functie zelf maakt geen bijwerking is, en `sort` tegenover `sorted` (opdracht 4, verdieping). Ook het idee dat je bijwerkingen niet kunt wegdenken (een programma moet iets tonen) en ze daarom naar de rand van het programma verplaatst.
+- **Sneller klaar (beide):** opdracht 5 (synthese), drie zuivere functies samenstellen.
 - **Meer steun nodig:** bij opdracht 3 de vorm van slide 12 overnemen.
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een functie kan niets buiten zichzelf veranderen | Verrassing op slide 3 | Slide 4: twee namen, één rij |
-| `+` verandert de lijst, net als `append` | Moment 1, antwoord B | Slide 12: er komt een nieuwe rij |
-| `print` is geen bijwerking | Moment 2, regel 3 | Het scherm staat buiten de functie |
-| Zuiver is hetzelfde als goed of slim | Zegt "bijwerkingen zijn slecht" | Programma's moeten iets doen; je houdt ze aan de rand en de rest zuiver |
-| Een functie die zelf een lijst maakt en `append`'t heeft een bijwerking | Vwo, opdracht 3 | De lijst is van de functie zelf; niemand buiten merkt het |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Bijwerking | bijwerking | Alles wat een functie doet buiten zijn `return` | `lijst.append(5)` op een meegegeven lijst | `return x + 1` |
+| Zuivere functie | zuivere functie | Zelfde invoer geeft dezelfde uitkomst, zonder bijwerking | `sorted(lijst)` | `random()` |
+| Functioneel | functioneel | Een programma van alleen zuivere functies | `som(kwadrateer(lijst))` | Een lus die `totaal` steeds verandert |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een functie kan niets buiten zichzelf veranderen | De verrassing op slide 3 | Eerst voorspellen op slide 3, dan pas de animatie | Slide 4: twee namen, één rij | Hypothese |
+| `+` verandert de lijst, net als `append` | Moment 1, antwoord B | Slide 12 laat de nieuwe rij zien | Slide 12 nog eens, klik 3 | Hypothese |
+| `print` is geen bijwerking | Moment 2, regel 3 | Slide 8: "het scherm staat buiten de functie" | Het scherm staat buiten de functie: vraag "Wat verandert er buiten?" | Hypothese |
+| Zuiver is hetzelfde als goed of slim | Een leerling zegt "bijwerkingen zijn slecht" | Slide 8: bijwerkingen zijn niet slecht, je moet weten waar ze zitten | Programma's moeten iets doen; je houdt ze aan de rand en de rest zuiver | Hypothese |
+| Een functie die zelf een lijst maakt en `append` doet, heeft een bijwerking | Vwo, opdracht 3c | Slide 5: de nieuwe lijst is van de functie zelf | De lijst is van de functie zelf; niemand buiten merkt het | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- J1.2` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md) en [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket, computers met Python 3.11 of nieuwer (bijvoorbeeld Thonny) voor opdracht 3.
+- Slide 4 en 12 gebruiken de naamkaartjes van `DeelLijst`; ze dienen doel 1 en 3 (zien dat een lijst gedeeld wordt en dat `+` een nieuwe rij maakt).
 - Op slide 8 komt `global` alleen als naam voor (D1.12 raadde het af); leerlingen schrijven het niet.
 - Slide 4 en 12 zijn click-driven (`DeelLijst`, in de map `components/`): bedien ze in het venster dat de klas ziet. Er worden in deze les geen foutmeldingen getoond.

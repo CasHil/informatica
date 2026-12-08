@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 De hashfunctie van de les: tel de codes van alle letters van de sleutel op en neem de rest bij delen door het aantal emmers. De code van een letter is het getal dat `ord` geeft:
 
 | A | B | C | D | E | F | G | H | I | J | K | L | M | N | O | P | Q | R | S | T | U | V | W | X | Y | Z |
@@ -16,7 +18,7 @@ Zo reken je met `%`: 177 % 7 is de rest bij het delen van 177 door 7. 7 × 25 = 
 
 ## Opdracht 1: samen vullen
 
-Een tabel met **7 emmers** (0 tot en met 6). Zet de namen er in deze volgorde in. Bij een botsing zet je de naam achter de naam die er al staat. Bo is als voorbeeld al ingevuld.
+(traceren) Een tabel met **7 emmers** (0 tot en met 6). Zet de namen er in deze volgorde in. Bij een botsing zet je de naam achter de naam die er al staat. Bo is als voorbeeld al ingevuld.
 
 | naam | codes | som | som % 7 = emmer |
 | --- | --- | --- | --- |
@@ -37,7 +39,7 @@ Zoek **Lars**. In welke emmer kijk je en hoeveel namen vergelijk je? ........
 
 Weer 7 emmers. Zet deze zes namen erin, in deze volgorde: Max, Anne, Cato, Nina, Bram, Noor.
 
-**a.** Vul de tabel in. Van drie namen staat de som er al.
+**a.** (traceren) Vul de tabel in. Van drie namen staat de som er al.
 
 | naam | codes | som | emmer |
 | --- | --- | --- | --- |
@@ -48,7 +50,7 @@ Weer 7 emmers. Zet deze zes namen erin, in deze volgorde: Max, Anne, Cato, Nina,
 | Bram | | | |
 | Noor | | | |
 
-**b.** Zet de namen in de emmers.
+**b.** (traceren) Zet de namen in de emmers.
 
 | emmer | 0 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -109,11 +111,11 @@ print(zoek(tabel, "Tim"))
 
 Elke emmer is een lijst. Een sleutel en zijn waarde staan samen in een lijstje van twee: `paar[0]` is de sleutel, `paar[1]` de waarde.
 
-**a.** Voorspel eerst wat `print(tabel)` laat zien (kijk naar je antwoord bij opdracht 2). Voer de code daarna uit.
+**a.** (traceren) Voorspel eerst wat `print(tabel)` laat zien (kijk naar je antwoord bij opdracht 2). Voer de code daarna uit.
 
-**b.** Pas `zoek` aan zodat hij een lijst van twee teruggeeft: de waarde en het aantal paren dat hij vergeleken heeft, bijvoorbeeld `[9, 3]` voor Noor. Test met "Noor", "Anne" en "Tim".
+**b.** (schrijven) Pas `zoek` aan zodat hij een lijst van twee teruggeeft: de waarde en het aantal paren dat hij vergeleken heeft, bijvoorbeeld `[9, 3]` voor Noor. Test met "Noor", "Anne" en "Tim".
 
-**c.** (verdieping) Laat `mijn_hash` altijd `0` teruggeven. Wat verandert er in `print(tabel)`? Hoeveel vergelijkingen kost Noor nu?
+**c.** (schrijven, verdieping) Laat `mijn_hash` altijd `0` teruggeven. Wat verandert er in `print(tabel)`? Hoeveel vergelijkingen kost Noor nu?
 
 ## Opdracht 5: waarom een lijst geen sleutel mag zijn (verdieping)
 
@@ -125,11 +127,11 @@ cijfers = {["Sam"]: 7}
 
 Dat geeft een `TypeError`. In de laatste regel van de melding staat `unhashable type: 'list'`: van een lijst kan Python geen hashwaarde maken.
 
-**a.** Stel dat Python dit wel toeliet, met een hashfunctie die de codes van alle letters in de lijst optelt. De sleutel `["Sam"]` komt in emmer 9 (tabel van 10). Daarna doe je `sleutel.append("Eva")`. Wat is de nieuwe som, en in welke emmer zoekt Python nu naar de sleutel?
+**a.** (traceren) Stel dat Python dit wel toeliet, met een hashfunctie die de codes van alle letters in de lijst optelt. De sleutel `["Sam"]` komt in emmer 9 (tabel van 10). Daarna doe je `sleutel.append("Eva")`. Wat is de nieuwe som, en in welke emmer zoekt Python nu naar de sleutel?
 
-**b.** Wat gaat er mis met de waarde die je erbij bewaarde?
+**b.** (uitleggen) Wat gaat er mis met de waarde die je erbij bewaarde?
 
-**c.** Waarom kunnen teksten en getallen wel een sleutel zijn?
+**c.** (uitleggen) Waarom kunnen teksten en getallen wel een sleutel zijn?
 
 ## Opdracht 6: de tabel groeit (huiswerk)
 
@@ -139,7 +141,7 @@ Dat geeft een `TypeError`. In de laatste regel van de melding staat `unhashable 
 
 **c.** Groeien kost veel stappen, want alle sleutels verhuizen. Toch is een dictionary gemiddeld snel. Leg in twee zinnen uit waarom, als de tabel steeds twee keer zo groot wordt. Denk aan `append` in B2.1, opdracht 6.
 
-**d.** (verdieping; basis: extra) Bekijk hoe een echte dictionary groeit. `sys.getsizeof(d)` geeft het aantal bytes geheugen dat de dictionary `d` gebruikt.
+**d.** (uitleggen, verdieping; basis: extra) Bekijk hoe een echte dictionary groeit. `sys.getsizeof(d)` geeft het aantal bytes geheugen dat de dictionary `d` gebruikt.
 
 ```python
 import sys

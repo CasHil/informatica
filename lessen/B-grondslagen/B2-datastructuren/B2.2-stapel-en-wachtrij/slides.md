@@ -21,17 +21,23 @@ Klaarleggen: wisbordjes en stiften, werkblad B2.2 (één per leerling), exit-tic
 clicks: 1
 ---
 
-# In een keten van 1000: hoeveel stappen voorin invoegen?
+# Wat print dit programma?
 
-Schrijf de letter op je wisbordje.
+```python
+namen = ["Sam", "Noor", "Daan"]
+namen.append("Eva")
+print(namen[len(namen) - 1])
+```
 
-<Keuze :opties="['1', '2', '1000', '1001']" :goed="1" />
+<Keuze :opties="['Sam', 'Eva', 'Daan', 'Een foutmelding']" :goed="1" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit B2.1. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken.
-Goed is B: een nieuwe knoop met een wijzer naar de oude eerste, en de kop aanpassen. Twee stappen, hoe lang de keten ook is.
-Wie D kiest, past de rij-regel toe (1001 bij een rij van 1000). Wie C kiest, denkt dat je alles langs moet. Wie A kiest, vergeet de kop.
-Mondeling: "En bij een rij?" 1001. Die telregels heb ik straks weer nodig.
+VOORKENNIS (0:00 tot 0:03). Traceervraag uit D1.13. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna klikken.
+Goed is B: na append heeft de lijst vier namen, de laatste index is 3, dat is Eva.
+Wie A kiest, pakt index 0 of denkt dat append voorin zet. Wie C kiest, ziet de regel met append over het hoofd en loopt de code niet regel voor regel na. Wie D kiest, gebruikt len(namen) als index: IndexError.
+Daarna twee ophaalvragen, mondeling, met een naamstokje en minstens drie seconden wachttijd.
+Uit B2.1: "Een keten van 1000, een nieuwe naam voorin: hoeveel stappen?" Twee. "En bij een rij?" 1001. Die telregels heb ik straks weer nodig.
+Uit B1.7: "Een algoritme is kwadratisch. De invoer wordt twee keer zo groot. Hoeveel keer zoveel stappen?" Vier.
 -->
 
 ---
@@ -49,6 +55,7 @@ Klik 4: A geeft 3, B geeft 1. "Ze doen niet hetzelfde." Vraag: "Welke regel zou 
 Klik 5: erin 4. Voor klik 6: de klas schrijft op wat er nu uit A en uit B komt. Nu moeten ze een regel gebruiken. Klik 6: A geeft 4, B geeft 2. Wie beide goed had, heeft de regels gevonden.
 Klik 7 en 8: A geeft 2 en 1, B geeft 3 en 4. Samen: A levert 3, 4, 2, 1. B levert 1, 2, 3, 4.
 Ik zeg niets over stapels en wachtrijen. Vragen die helpen: "Waarom 4 bij A?" "Wie staat er bij B het langst in de machine?"
+Zeg waarop de klas let: welk getal als eerste uit A komt en welk uit B, en welke opdracht daarvoor net is geweest. Op de volgende slide verklaart een leerling het verschil.
 -->
 
 ---
@@ -89,14 +96,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Voorspellen wat uit stapel en wachtrij komt
-- Code met `append` en `pop` voorspellen
-- Stappen tellen en een bouw kiezen
+- Voorspellen: volgorde bij stapel en wachtrij
+- Voorspellen: uitvoer van `append` en `pop`
+- Tellen en kiezen: stappen per bouw
 
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). Waarom dit ertoe doet: in elk programma wacht werk op zijn beurt (een wachtrij), en elk "ongedaan maken" of "terug" is een stapel. Wie dit kent, ziet het overal terug.
+DOELEN (0:12 tot 0:13). Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, en ik kom er bij het exit-ticket op terug. Waarom dit ertoe doet: in elk programma wacht werk op zijn beurt (een wachtrij), en elk "ongedaan maken" of "terug" is een stapel. Wie dit kent, ziet het overal terug.
 Doel 1 gaat over de regels, doel 2 over dezelfde regels in Python op een lijst. Het derde doel is de eindterm B2: dezelfde regel kun je op verschillende manieren bouwen, en die manieren kosten niet evenveel stappen.
 -->
 
@@ -208,7 +215,7 @@ clicks: 4
 
 <!--
 UITLEG stap 3 (0:21 tot 0:24). Eén nieuw idee: dezelfde regel, andere bouw, andere kosten. Telregels uit B2.1: een element naar een ander vakje zetten is een stap, een wijzer aanpassen is een stap. Eén regel erbij: een element eruit halen is een stap.
-Voor elke klik: de klas zegt eerst het aantal stappen. Klik 1: stapel, pop(): één stap, het laatste is weg, niets schuift. Klik 2: wachtrij, pop(0): het voorste is weg, één stap. Klik 3: de rest schuift op: nog vier stappen, samen vijf. Dat is B2.1 weer: een rij die opschuift.
+Voor elke klik: de klas zegt eerst het aantal stappen. Ik zeg waarop ze let: wat er schuift en wat niet. Na elke klik verklaart een leerling waarom het aantal zo is. Klik 1: stapel, pop(): één stap, het laatste is weg, niets schuift. Klik 2: wachtrij, pop(0): het voorste is weg, één stap. Klik 3: de rest schuift op: nog vier stappen, samen vijf. Dat is B2.1 weer: een rij die opschuift.
 Bij 1000 elementen: 1000 stappen per persoon die eruit gaat. Een wachtrij van 1000 afhandelen kost dan ongeveer 500 000 stappen: de klas ziet de verdubbelproef van B1.7 (twee keer zo lang, vier keer zoveel).
 Klik 4: een andere bouw: een keten met een kop én een staart. De staart wijst naar de laatste knoop. Eruit: de voorste knoop bekijken en de kop opschuiven: twee stappen. Erbij gaat ook zonder te lopen, dankzij de staart (drie stappen: nieuwe knoop, wijzer van de oude staart, de staart zelf).
 Bewust nog niet: hoe je een ringbuffer bouwt, verwijderen midden in de rij. Python heeft dit klaar: collections.deque (zie opdracht 7).
@@ -300,12 +307,21 @@ Minder dan 80% goed: opdracht 1c samen op het bord, regel voor regel.
 
 - Havo: opdracht 2, 3 en 4
 - Vwo: opdracht 2, 4 en 5
-- Klaar? Opdracht 7 (computer)
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 7. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 3, 4 en 5 goed gingen. Anders eerst opdracht 1c klassikaal.
+Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7, met computer).
+Wie bij controle 3, 4 of 5 onder de balk zat, werkt eerst met mij aan opdracht 2, de makkelijkste. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Tijdsindeling: havo opdracht 2 duurt 4 minuten, opdracht 3 duurt 3 en opdracht 4 duurt 5. Vwo: opdracht 2 duurt 3 minuten, opdracht 4 duurt 3 en opdracht 5 duurt 6.
 Ik loop eerst langs de leerlingen die bij controle 2 of 3 twijfelden. Opdracht 6 (omkeren) is huiswerk voor iedereen, opdracht 3 ook voor vwo. Havo slaat opdracht 5 over. Opdracht 7 heeft een computer nodig.
 -->
@@ -331,7 +347,7 @@ EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. H
 Vraag 1 (doel 1): erop 1, erop 2, eraf (2), erop 3, eraf (3). Er staat nog 1 in.
 Vraag 2 (doel 2): 5. De voorste komt eruit, niet de laatste (dat zou 4 zijn).
 Vraag 3 (doel 3): 500 stappen (1 eruit halen en 499 opschuiven). Wie wil, noemt de keten met kop en staart (2 stappen) als betere bouw.
-Ik sorteer de briefjes na de les op vraag 2: wie 4 schrijft, haalt pop(0) en pop() door elkaar.
+Na de les noteer ik per antwoord het percentage. Wie 4 schrijft bij vraag 2, haalt pop(0) en pop() door elkaar.
 -->
 
 ---

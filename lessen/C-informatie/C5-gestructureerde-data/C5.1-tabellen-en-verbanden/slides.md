@@ -39,7 +39,24 @@ print(leerlingen[1]["woonplaats"])
 VOORKENNIS (0:00 tot 0:04). Ophalen uit D1.17: lijst van dictionaries, eerst de index, dan de sleutel.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: B (Utrecht). Index 1 is de tweede dictionary, dus Noor. Wie A kiest, telt vanaf 1. Wie C kiest, pakt de waarde bij "voornaam" in plaats van bij "woonplaats". Wie D kiest, denkt dat "woonplaats" geen sleutel is.
+Loop de code regel voor regel na en zeg de waarden hardop: "Index 1 is de tweede dictionary. Daarin zoek ik de sleutel woonplaats." Wie fout antwoordt, kan nog niet traceren en haakt straks af bij de tabel.
+Mondelinge ophaalvraag uit C3.2 (een eerdere unit): "Je zet in een dictionary twee keer dezelfde sleutel. Wat gebeurt er?" Het tweede paar overschrijft het eerste, er blijft één paar over. Dat heb ik straks nodig bij de primaire sleutel. Wacht minstens drie seconden en kies de leerling met een naamstokje.
 Zeg erna: "Zo'n lijst is vandaag ons onderwerp. Ze heet ook wel een tabel."
+-->
+
+---
+
+# Na deze unit stel je een database vragen
+
+- C5.1: lezen hoe gegevens in tabellen staan
+- C5.2: een vraag stellen met SELECT en WHERE
+- C5.3: sorteren, tellen en groeperen
+- C5.4 tot en met C5.6: combineren, oefenen, uitwisselen
+
+<!--
+OVERZICHT (0:03 tot 0:04). De voorstructurering van de unit: wat levert hij op en hoe hangen de lessen samen. Ik klik niet; dit duurt één minuut.
+Zeg: "Aan het eind van deze unit kun je een vraag aan een database stellen en het antwoord lezen. Vandaag is de eerste stap: zonder te weten hoe de gegevens erin staan, kun je geen goede vraag stellen."
+Loop de vier punten langs: eerst lezen (vandaag), dan vragen stellen (C5.2 en C5.3), dan tabellen combineren met JOIN, een eigen vraag vertalen in een practicum en bestanden uitwisselen (C5.4, C5.5 en C5.6).
 -->
 
 ---
@@ -82,6 +99,7 @@ ONTDEKKEN (0:08 tot 0:11). Klik 1: de vier regels van Sam (de kolom woonplaats).
 Klik 2: ook de docent van wiskunde wisselt: 10 regels. Samen 14 aanpassingen.
 Vraag: "Wat gebeurt er als je er één vergeet?" Sam woont dan in Zeist én in Bunnik. De lijst spreekt zichzelf tegen.
 Vraag: "Wat staat hier steeds opnieuw?" Laat ze zelf zeggen: de woonplaats van Sam en de docent van wiskunde, bij elk cijfer.
+De klas let op de regels die oplichten en op wat daar steeds hetzelfde is. Een leerling verklaart waarom een vergeten regel de lijst laat tegenspreken.
 -->
 
 ---
@@ -98,7 +116,8 @@ const zie = [1, 4, 6, 11, 13, 17, 18, 24]
 <!--
 ONTDEKKEN (0:11 tot 0:12). Drie lijsten in plaats van één: leerlingen, vakken en cijfers. Sam staat nu één keer, Wiskunde ook.
 Sam verhuizen: 1 plek. Smit vervangen: 1 plek. Samen 2 in plaats van 14.
-Vraag in tweetallen, 1 minuut: "Hoe weet je nu welk cijfer bij wie hoort? Er staat geen naam meer in de cijferlijst." Laat ze het nummer zelf vinden.
+Voorspel eerst in tweetallen, 1 minuut: "Hoe weet je nu welk cijfer bij wie hoort? Er staat geen naam meer in de cijferlijst." Laat ze het nummer zelf vinden.
+De klas let op de plek waar Sam en Wiskunde nu staan en op de kolommen met nummers. Een leerling verklaart waarom twee aanpassingen genoeg zijn.
 In de cijferlijst staat maar een stukje (8 van de 24 cijfers); de hele tabel staat op het werkblad.
 -->
 
@@ -122,14 +141,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Rijen, kolommen en primaire sleutel aanwijzen
-- Uitleggen waarom gegevens in aparte tabellen staan
-- Met een verwijzing een rij opzoeken
+- Aanwijzen: rij, kolom en primaire sleutel
+- Uitleggen: waarom aparte tabellen, in één zin
+- Opzoeken: wie en welk vak erbij hoort
 
 </Stagger>
 
 <!--
 DOELEN (0:13 tot 0:14). De doelen komen bewust na de ontdekking.
+Per doel een werkwoord en hoe je het laat zien: aanwijzen op de tabel, uitleggen in een zin, opzoeken bij een cijfer. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: bijna elke app en website bewaart zijn gegevens zo, in tabellen die naar elkaar wijzen. Wie dat leest, kan er straks vragen aan stellen.
 -->
 
@@ -176,7 +196,7 @@ De tabel heeft 8 rijen en 4 kolommen.
 <!--
 CONTROLE 1 (0:17 tot 0:19). Doel 1. Wisbordjes, tegelijk omhoog, dan klikken.
 Goed: D (8 rijen maal 4 kolommen = 32 cellen). Wie A of B kiest, noemt het aantal rijen of kolommen: vraag "Wat telde je?". Wie C kiest, telt op in plaats van te vermenigvuldigen: teken een rooster van 2 bij 3.
-Minder dan 80% goed: nog één voorbeeld op het bord: 3 rijen, 2 kolommen.
+Heeft minder dan 80% het goed, geef dan nog één voorbeeld op het bord: 3 rijen en 2 kolommen.
 -->
 
 ---
@@ -217,7 +237,7 @@ CONTROLE 2 (0:21 tot 0:23). Doel 1 en voorbereiding op doel 3. Kijk in de tabel 
 Goed: A. In cijfers komt leerling_id 1 vier keer voor (cijfer 1, 2, 3 en 19). De primaire sleutel van cijfers is cijfer_id.
 Wie B kiest, denkt dat een getal altijd een sleutel kan zijn: wijs op klas of cijfer. Wie C kiest, zoekt een naam: een sleutel is een nummer, geen naam.
 Daarna: "Wat doet leerling_id dan in cijfers?" Laat ze het zelf zeggen: het wijst naar een rij in leerlingen. Dat is de volgende slide.
-Minder dan 80% goed: slide 10 nog een keer, klik 2 en 3.
+Heeft minder dan 80% het goed, laat dan slide 11 nog eens zien, klik 2 en 3.
 -->
 
 ---
@@ -262,7 +282,7 @@ leerling_id is 7 en vak_id is 2. Zoek ze op in je werkblad.
 CONTROLE 3 (0:27 tot 0:29). Doel 3. Iedereen zoekt op het werkblad, schrijft de letter, tegelijk omhoog.
 Goed: C (Ravi en Engels). leerling_id 7 is Ravi; vak_id 2 is Engels.
 Wie A kiest, zoekt vak_id 3 in plaats van 2 (verkeerde rij in vakken). Wie B kiest, zoekt het vak_id (2) op in leerlingen in plaats van het leerling_id (7): Noor. Wie D kiest, zoekt vak_id 1 op (verkeerde rij in vakken).
-Minder dan 80% goed: slide 12 nog een keer, nu met cijfer 17, en de klas zegt de stappen voor.
+Heeft minder dan 80% het goed, laat dan slide 13 nog eens zien, nu met cijfer 17, en laat de klas de stappen voorzeggen.
 -->
 
 ---
@@ -291,22 +311,24 @@ BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:34). Werkblad opdracht 2.
 Wij doen: klik 1, de klas zegt de drie stappen (nummer pakken, sleutel zoeken, rij lezen). Klik 2 en 3 onthullen.
 Jij doet: klik 4, iedereen zoekt cijfer 24 alleen. Op het wisbordje: wie en welk vak. Tegelijk omhoog. Dan klik 5.
 Goed: Ravi, Informatica (5.0). Wie Ravi en Engels schrijft, zoekt bij vak_id 2 (leest cijfer 17 nog); wie een ander getal opschrijft, kijkt naar de verkeerde rij.
-Minder dan 80% goed: nog één cijfer samen (cijfer 6) voor ik ze laat werken.
+Heeft minder dan 80% het goed, doe dan eerst nog één cijfer samen (cijfer 6) voordat ik ze laat werken.
 -->
 
 ---
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 3, dan opdracht 4
-- Vwo: opdracht 3, dan opdracht 5
-- Klaar? Opdracht 6 (computer)
+- Havo: opdracht 3 en 4
+- Vwo: opdracht 3 en 5
+- Eerst twee minuten zonder hulp
+- Hulp: kaart, buur, docent. Klaar: opdracht 6
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:46). Alleen starten als controle 3 en 4 goed gingen; anders eerst cijfer 6 en 13 klassikaal.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 3 en 4 goed gingen; ging dat niet goed, doe dan eerst cijfer 6 en 13 klassikaal.
+De instructie zeg ik hardop, in deze volgorde: wat (opdrachten per route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (eerst de hulpkaart op het werkblad, dan je buur, dan ik), het werk (ik kijk mee en loop rond; wat niet af is, is huiswerk) en klaar (opdracht 6).
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 3 of 4 onder de balk bleef, werkt eerst met mij aan opdracht 3a. Feedbackvraag onderweg: "Hoe controleer je dat de nummers kloppen?"
 Havo: opdracht 3 (5 minuten) en opdracht 4a tot en met 4c (7 minuten, ontwerp op papier). Vwo: opdracht 3 en opdracht 5 (7 minuten: 4a tot en met 4c en 5e, 5f).
 Opdracht 4d, 5g en 6 zijn huiswerk of extra; opdracht 6 heeft een computer nodig.
 -->
@@ -322,7 +344,7 @@ Opdracht 4d, 5g en 6 zijn huiswerk of extra; opdracht 6 heeft een computer nodig
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Plus: "Wat snap je nog niet helemaal?"
 Antwoorden: 1. vak_id (doel 1). 2. leerlingen, één rij; in de platte lijst waren het er 4 (doel 2). 3. Yara en Informatica (doel 3).
-Na de les sorteer ik de briefjes op vraag 3. Bij veel fouten begin ik C5.2 met één extra opzoekopdracht.
+Na de les sorteer ik de briefjes op vraag 3 en noteer ik het percentage goed per vraag. Is minder dan 80% goed bij vraag 3, dan laat ik aan het begin van C5.2 de klas eerst nog een cijfer opzoeken met de drie stappen.
 -->
 
 ---

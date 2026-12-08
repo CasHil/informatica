@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Je bouwt een spel. De computer neemt een getal van 1 tot en met 100 in gedachten. De speler raadt. Na elke gok zegt de computer **Lager** (het geheime getal is lager dan je gok) of **Hoger** (het geheime getal is hoger dan je gok), tot het goed is.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Je bouwt het spel in fasen. Bij elke fase doe je vier dingen, in deze volgorde:
 
 1. **Eisen** lezen: wat moet het programma na deze fase kunnen?
@@ -67,9 +69,9 @@ Haal de spiekregel weg als de fase is afgetekend en je het spel echt gaat spelen
 
 .......................................................................................
 
-**Bouwen.** Typ het programma. Begin met de regels die je cadeau krijgt en de spiekregel.
+**Bouwen** (schrijven). Typ het programma. Begin met de regels die je cadeau krijgt en de spiekregel.
 
-**Testen.** Start het programma drie keer. Kijk naar het spiekgetal en kies je gok zo dat elke test een andere uitkomst heeft.
+**Testen** (traceren). Start het programma drie keer. Kijk naar het spiekgetal en kies je gok zo dat elke test een andere uitkomst heeft.
 
 | test | spiekgetal | mijn gok | verwacht | klopt het? |
 | --- | --- | --- | --- | --- |
@@ -89,13 +91,13 @@ Afgetekend: ............
 
 **Plan.** Beantwoord deze vragen voordat je typt.
 
-**a.** Welke regels van fase 1 moeten herhaald worden? Welke regel juist niet?
+**a.** (uitleggen) Welke regels van fase 1 moeten herhaald worden? Welke regel juist niet?
 
 .......................................................................................
 
-**b.** Maak de zin af: "Herhaal zolang ......................................................"
+**b.** (schrijven) Maak de zin af: "Herhaal zolang ......................................................"
 
-**c.** De computer stelt de vraag van de lus al vóór de eerste gok. Dan moet het vakje `gok` al bestaan. Welke waarde zet je er vooraf in, zodat de speler altijd minstens één keer mag raden? Leg uit waarom juist die waarde.
+**c.** (uitleggen) De computer stelt de vraag van de lus al vóór de eerste gok. Dan moet het vakje `gok` al bestaan. Welke waarde zet je er vooraf in, zodat de speler altijd minstens één keer mag raden? Leg uit waarom juist die waarde.
 
 .......................................................................................
 
@@ -121,11 +123,11 @@ Afgetekend: ............
 
 **Plan.** Je hebt een nieuw vakje nodig: `pogingen`. Schrijf bij elke vraag op waar de regel komt: boven de lus, in de lus of onder de lus.
 
-**a.** Waar krijgt `pogingen` zijn startwaarde, en welke waarde is dat? ........................................
+**a.** (uitleggen) Waar krijgt `pogingen` zijn startwaarde, en welke waarde is dat? ........................................
 
-**b.** Waar komt er 1 bij? ........................................
+**b.** (uitleggen) Waar komt er 1 bij? ........................................
 
-**c.** Waar laat je het aantal zien? ........................................
+**c.** (uitleggen) Waar laat je het aantal zien? ........................................
 
 **Bouwen.** Pas je programma aan. Meer waarden achter elkaar printen doe je met komma's: `print("Je bent", leeftijd, "jaar")`.
 
@@ -154,11 +156,11 @@ De speler krijgt hoogstens zeven pogingen. Zijn die op, dan heeft de speler verl
 
 **Plan**
 
-**a.** De lus moet nu doorgaan zolang twee dingen allebei waar zijn. Welke twee? Welk woord uit D1.6 zet je ertussen?
+**a.** (uitleggen) De lus moet nu doorgaan zolang twee dingen allebei waar zijn. Welke twee? Welk woord uit D1.6 zet je ertussen?
 
 .......................................................................................
 
-**b.** Na de lus weet je nog niet waarom hij gestopt is: geraden of pogingen op. Hoe kom je daar na de lus achter?
+**b.** (uitleggen) Na de lus weet je nog niet waarom hij gestopt is: geraden of pogingen op. Hoe kom je daar na de lus achter?
 
 .......................................................................................
 
@@ -192,11 +194,11 @@ Na elk spel vraagt het programma: `Nog een keer? (j/n)`. Bij `j` begint een nieu
 
 **Plan**
 
-**a.** Het hele spel wordt het blok van een nieuwe lus. Welke regels moeten bij elk nieuw spel opnieuw worden uitgevoerd? Let op de startwaarden.
+**a.** (uitleggen) Het hele spel wordt het blok van een nieuwe lus. Welke regels moeten bij elk nieuw spel opnieuw worden uitgevoerd? Let op de startwaarden.
 
 .......................................................................................
 
-**b.** Maak de zin af: "Herhaal het spel zolang ......................................................"
+**b.** (schrijven) Maak de zin af: "Herhaal het spel zolang ......................................................"
 
 **Bouwen.** Pas je programma aan. Let op het inspringen: het blok van de binnenste lus springt twee keer in.
 
@@ -213,14 +215,14 @@ Afgetekend: ............
 
 Kies er één. Schrijf eerst de eis op, dan pas de code.
 
-**a.** Een gok onder de 1 of boven de 100 telt niet als poging. Het programma zegt dan: `Kies een getal van 1 tot en met 100.`
+**a.** (schrijven) Een gok onder de 1 of boven de 100 telt niet als poging. Het programma zegt dan: `Kies een getal van 1 tot en met 100.`
 
-**b.** Bij één poging zegt het programma `Goed geraden in 1 poging!`, zonder "en".
+**b.** (schrijven) Bij één poging zegt het programma `Goed geraden in 1 poging!`, zonder "en".
 
-**c.** De speler kiest aan het begin een niveau: makkelijk (1 tot en met 20), gewoon (1 tot en met 100) of moeilijk (1 tot en met 1000).
+**c.** (schrijven) De speler kiest aan het begin een niveau: makkelijk (1 tot en met 20), gewoon (1 tot en met 100) of moeilijk (1 tot en met 1000).
 
 ## Terugblik (huiswerk, twee zinnen per vraag)
 
-**a.** Bij welke fase vond je een fout met een test? Wat was de fout?
+**a.** (uitleggen) Bij welke fase vond je een fout met een test? Wat was de fout?
 
-**b.** Wat was er gebeurd als je het hele spel in één keer had getypt en pas aan het eind had getest?
+**b.** (uitleggen) Wat was er gebeurd als je het hele spel in één keer had getypt en pas aan het eind had getest?

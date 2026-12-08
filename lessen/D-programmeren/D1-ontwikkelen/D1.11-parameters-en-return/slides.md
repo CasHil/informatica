@@ -38,6 +38,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.10: definiëren is onthouden, aanroep
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is C: twee aanroepen, dus twee keer.
 Wie D kiest, telt de definitie mee als uitvoering. Wie B kiest, denkt dat een functie maar één keer werkt.
+Tweede vraag mondeling, uit S.2: "herhaal 3 keer: vooruit, draai links. Hoeveel opdrachten voert de robot uit?" (zes). Je schrijft een stuk één keer op en laat het vaker uitvoeren; een functie doet dat ook. Wie drie zegt, telt de opdrachten één keer: laat hem de zes uitschrijven.
 Brug: "groet() zegt elke keer precies hetzelfde. Ik wil Sam groeten, en daarna Noor. Moet ik dan twee functies schrijven?" Laat de vraag even hangen. Eerst een spel.
 -->
 
@@ -70,7 +71,8 @@ clicks: 5
 ONTDEKKEN (0:05 tot 0:10). Klik 1 en 2: twee voorbeelden. Klik 3: 10 gaat erin. Wisbordje, tegelijk omhoog, dan klik 4: 21.
 Wie 11 of 15 schrijft, heeft een regel die maar bij één voorbeeld past. "Klopt jouw regel ook bij de 4?"
 Dan in tweetallen, twee minuten: de een bedenkt een machine, de ander geeft getallen en raadt de regel. Wissel.
-Daarna klik 5: de doos gaat open. Er zit een Python-functie in. "Wat herken je?" def en de naam, dat is van vorige les. Nieuw: er staat iets tussen de haakjes, en er staat return.
+Daarna klik 5: de doos gaat open. De klas let op wat er in de doos gebeurt, en een leerling verklaart wat erin zit.
+Mijn zin hierbij: "Dit kennen jullie van wiskunde: bij elke invoer hoort één uitkomst."  Er zit een Python-functie in. "Wat herken je?" def en de naam, dat is van vorige les. Nieuw: er staat iets tussen de haakjes, en er staat return.
 "Waar gaat het getal naar binnen? Waar komt het eruit?" Laat ze wijzen: bij x erin, bij return eruit. Namen komen zo.
 -->
 
@@ -92,14 +94,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een functie iets meegeven met parameters
-- Een functie iets laten teruggeven met return
-- Het verschil tussen print en return uitleggen
+- Schrijven: functie met parameters en return
+- Voorspellen: uitvoer van een som met aanroep
+- Uitleggen: het verschil tussen print en return
 
 </Stagger>
 
 <!--
 DOELEN (0:10 tot 0:11). De doelen komen bewust na het spel: de leerlingen hebben de machine dan al zelf bediend.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: een functie die iets meekrijgt en iets teruggeeft, kun je overal gebruiken. Je schrijft één keer hoe je iets uitrekent en gebruikt de uitkomst waar je wilt: in een som, in een if, in een andere functie.
 -->
 
@@ -180,6 +183,7 @@ Eén klik per denkstap, de zinnen staan in het lesplan.
 Klik 1: de aanroep licht op. Klik 2: de 4 gaat het vakje x in. Klik 3 en 4: de functie rekent. Klik 5: de 8 komt terug, op de plek waar dubbel(4) stond. Klik 6: nu is het een gewone som uit D1.4.
 De kern zeg ik twee keer: "De aanroep wordt vervangen door de waarde die terugkomt."
 Wijs op het scherm: de functie zelf heeft niets geprint. De 9 komt van de print in het programma.
+De klas let op waar de 8 terechtkomt. Een leerling verklaart waarom er 9 op het scherm komt. Verbinding met D1.4: daar werd een stuk som vervangen door zijn uitkomst, hier wordt de aanroep vervangen door de waarde.
 -->
 
 ---
@@ -289,6 +293,7 @@ UITLEG stap 4 (0:27 tot 0:30). Eén nieuw idee: print en return zijn twee versch
 Klik 1 en 2: de aanroep, "Sam" gaat het vakje in. Klik 3: de functie print. Kijk waar het heen gaat: naar het scherm, niet terug naar het programma.
 Klik 4: de pijl terug is leeg. Er staat geen return, dus er komt niets terug. Python zet dan None op de plek van de aanroep.
 Klik 5: in resultaat zit None, en dat print de laatste regel.
+De klas let op waar de uitvoer heen gaat en wat er op de pijl terug staat. Een leerling verklaart waarom resultaat None is.
 Vuistregel: wil je met de uitkomst verder rekenen, gebruik dan return. De aanroeper beslist of er iets geprint wordt.
 -->
 
@@ -328,14 +333,17 @@ Minder dan 80% goed: de vorige slide opnieuw vanaf klik 3, en ook vwo maakt eers
 
 # Nu jij: werk verder op het werkblad
 
-- Havo: opdracht 2 en 3
-- Vwo: opdracht 3 en 4
-- Klaar? Opdracht 7
+- Havo: opdracht 2, 3. Vwo: 3, 4
+- Alleen; eerste twee minuten zonder hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Opdracht 7. Ik kijk mee
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 5 goed ging.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 5 goed ging.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 7).
+Wie bij controle 5 of 6 fout had, werkt eerst met mij aan opdracht 3a. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 2 is op papier, opdracht 3 en 4 zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Veel gezien: print in de functie waar return moet, de functie aanroepen zonder iets met de uitkomst te doen (er komt dan niets op het scherm), en de argumenten in de verkeerde volgorde.
 Huiswerk: opdracht 3d en 6 (havo, ongeveer 20 minuten), opdracht 3d, 5 en 6 (vwo, ongeveer 30 minuten).
@@ -353,7 +361,7 @@ Huiswerk: opdracht 3d en 6 (havo, ongeveer 20 minuten), opdracht 3d, 5 en 6 (vwo
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1) def drievoud(x): met daaronder ingesprongen return x * 3. 2) 7. 3) print zet iets op het scherm, return geeft een waarde terug aan het programma, zodat je ermee verder kunt.
-Ik sorteer de briefjes na de les op vraag 1: staat er print of return? Dat bepaalt hoe lang ik in D1.12 bij de ophaalvraag stilsta.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 1 of 3, dan geef ik aan het begin van D1.12 extra tijd aan de ophaalvraag.
 -->
 
 ---

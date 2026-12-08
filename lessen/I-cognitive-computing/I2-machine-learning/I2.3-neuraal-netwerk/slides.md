@@ -32,6 +32,7 @@ VOORKENNIS (0:00 tot 0:04). Ophalen uit I2.2: een model met twee knoppen, voorsp
 Iedereen schrijft een letter op het wisbordje, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: B. 2 maal 1 is 2, min 3 is min 1. Wie A kiest, telt de min bij b niet mee (2 + 3). Wie C kiest, rekent 2 · 1 − 3 verkeerd of vergeet de min.
 Vraag mondeling: "Hoe heette het getal dat zegt hoe slecht een lijn past?" De fout. "En wat deden we met de knoppen a en b?" Zoeken naar de laagste fout. Vandaag draaien we aan meer knoppen, en de uitvoer is geen cijfer maar aan of uit.
+Mondelinge vraag uit een eerdere unit (D1.6): "Wat geeft `True and False`, en wat geeft `True or False`?" Goed: False en True. Naamstokje, minstens drie seconden wachten, een tweede leerling herhaalt het antwoord in eigen woorden. Zeg erbij: "Zo meteen zoeken we een knopstand die precies zo werkt."
 -->
 
 ---
@@ -89,14 +90,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- De uitvoer van een neuron uitrekenen
-- Uitleggen waarom XOR twee lagen nodig heeft
-- De uitvoer van een netwerk uitrekenen en lezen
+- Uitrekenen: som en uitvoer van een neuron
+- Uitleggen: waarom XOR twee lagen nodig heeft
+- Doorrekenen: een netwerk, laag voor laag
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). De doelen komen bewust na de puzzel: de klas heeft zelf gemerkt dat één neuron XOR niet haalt.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: elk neuraal netwerk, van een spamfilter tot een taalmodel, is opgebouwd uit precies dit soort neuronen. Als je er één snapt, snap je ze allemaal: alleen het aantal verschilt.
 -->
 
@@ -110,7 +112,7 @@ clicks: 1
 
 <!--
 VOORDOEN, hardop denken (0:13 tot 0:16). Eén klik. Neuron met w1 = 1, w2 = 1 en b = −1 (het EN-neuron van net), invoer 1 en 0.
-Voor de klik: "Wat geeft dit neuron, denk je?" Laat ze eerst zeggen.
+Voor de klik: "Wat geeft dit neuron, denk je?" Laat ze eerst zeggen. De klas let op de som en op de uitvoer. Een leerling verklaart na de klik waarom de uitvoer 0 is.
 Klik 1: "Eerst vermenigvuldig ik elke invoer met zijn gewicht: 1 maal 1 is 1, 1 maal 0 is 0. Dan tel ik op en voeg de bias toe: 1 plus 0 plus min 1 is 0. Is nul groter dan nul? Nee. Dus de uitvoer is 0."
 Benadruk: de som is 0 en de uitvoer is 0, maar dat zijn twee verschillende dingen. De uitvoer is alleen 1 als de som echt groter is dan 0.
 Drie zinnen die ik elke keer zeg: "Maal de gewichten." "Tel op en doe de bias erbij." "Is het groter dan nul?"
@@ -143,7 +145,7 @@ Minder dan 80% goed: nog één voorbeeld op het bord: w1 = 1, w2 = −2, b = 0 e
 UITLEG stap 2 (0:17 tot 0:19). Eén nieuw idee: waarom lukt XOR niet. Bedien in het venster dat de klas ziet.
 De vier invoeren zijn de hoeken van een vierkant (x1 horizontaal, x2 verticaal). Geel is "moet 1 zijn", wit is "moet 0 zijn". De lijn is de plek waar de som precies 0 is: aan de ene kant 1, aan de andere kant 0.
 Eerst doel EN: "Eén gele hoek. Kan één lijn die afknippen?" Ja, zet w1 = 1, w2 = 1, b = −1: de lijn gaat schuin door het vierkant en het gekleurde gebied bevat alleen (1, 1). Dan OF: één witte hoek afknippen.
-Dan XOR: "De gele hoeken zijn schuin tegenover elkaar. Kan één rechte lijn ze scheiden van de witte?" Probeer het: nee. Dat is de reden dat geen enkele van de 343 standen werkte.
+Dan XOR: "De gele hoeken zijn schuin tegenover elkaar. Kan één rechte lijn ze scheiden van de witte?" Probeer het: nee. De klas let op welke gele hoek altijd aan de verkeerde kant ligt. Een leerling verklaart waarom dat bij elke lijn zo is. Dat is de reden dat geen enkele van de 343 standen werkte.
 Link naar I2.2: dit is dezelfde lijn y = ax + b, nu als scheidslijn.
 -->
 
@@ -256,6 +258,7 @@ UITLEG stap 4 (0:31 tot 0:34). Geen nieuw idee, dezelfde stappen in code. Dit is
 Klik 1: de functie neuron. "Welke zin van net is dit? Maal de gewichten, tel op en doe de bias erbij. Is het groter dan nul? Dan 1, anders 0." Dit is de som en de keuze aan of uit.
 Klik 2: het netwerk. h1 is het OF-neuron (gewichten 1, 1, bias 0), h2 het EN-neuron (gewichten 1, 1, bias −1). Het laatste neuron krijgt h1 en h2 als invoer: gewichten 1 en −1, bias 0.
 Klik 3: de aanroep. netwerk(1, 0) print 1. Vraag: "Wat print netwerk(1, 1)?" Antwoord 0. Python geeft dus XOR: 0, 1, 1, 0 voor de vier invoeren.
+Ik loop de code regel voor regel na en zeg de waarden hardop: bij netwerk(1, 0) is h1 gelijk aan neuron(1, 0, 1, 1, 0), dus de som is 1 maal 1 plus 1 maal 0 plus 0, dat is 1, groter dan 0, uitvoer 1. Haakt iemand af, dan ga ik terug naar de neuronen van slide 11.
 Python hoeft geen aparte code voor "laag": een laag is gewoon een rij aanroepen van neuron(), waarvan de uitvoer in de volgende aanroepen terugkomt.
 -->
 
@@ -287,7 +290,7 @@ Elke knop mag de waarden −3 tot en met 3 hebben.
 <Voorspel :rijen="[{ code: '7 ** 3', uit: '343', bij: '343 standen bij 3 knoppen' }, { code: '7 ** 9', uit: '40 mln', bij: '40.353.607 standen bij 9 knoppen' }]" :breed="170" />
 
 <!--
-UITLEG (0:35 tot 0:37). Voorspellen: "Eén neuron heeft 3 knoppen, elk 7 waarden: 343 standen, dat deed Python in een seconde. Dit netwerk heeft 9 knoppen. Hoeveel standen?" Laat ze gokken: tienduizend? een miljoen? Klik: 40 miljoen.
+UITLEG (0:35 tot 0:37). Voorspellen: "Eén neuron heeft 3 knoppen, elk 7 waarden: 343 standen, dat deed Python in een seconde. Dit netwerk heeft 9 knoppen. Hoeveel standen?" Laat ze gokken: tienduizend? een miljoen? De klas let op het aantal knoppen in de exponent. Klik: 40 miljoen. Een leerling verklaart waarom het zo snel groeit.
 Tel samen: h1 heeft w1, w2 en b (3), h2 ook (3), het laatste neuron ook (3): 9.
 "In I2.2 probeerden we 1281 lijnen: dat ging. Hier 40 miljoen, en echte netwerken hebben miljoenen knoppen. Alles proberen kan niet meer. Er is een slimmere manier nodig om de knoppen te vinden." Dat is het begin van de volgende les: trainen.
 -->
@@ -296,15 +299,23 @@ Tel samen: h1 heeft w1, w2 en b (3), h2 ook (3), het laatste neuron ook (3): 9.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2, dan 4a en 4b
+- Havo: opdracht 2, 4a en 4b
 - Vwo: opdracht 2, dan 5
-- Klaar? Opdracht 6 met Python
+- Alleen. Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Alleen starten als controle 3 en 5 goed gingen. Anders eerst opdracht 2 voor één neuron klassikaal.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Wie bij een controle fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 6 (Python) heeft een computer nodig en is huiswerk, tenzij iemand snel klaar is.
 -->
 
@@ -319,7 +330,7 @@ Opdracht 6 (Python) heeft een computer nodig en is huiswerk, tenzij iemand snel 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1. Som 1 + 0 − 2 = −1, niet groter dan 0, uitvoer 0 (doel 1). 2. Eén neuron trekt één rechte lijn, en bij XOR liggen de enen schuin tegenover elkaar: er zijn twee lijnen nodig (doel 2). 3. 1 · 1 + (−1) · 1 + 0 = 0, niet groter dan 0, uitvoer 0 (doel 3).
-Ik sorteer de briefjes na de les op vraag 1 en 3. Wie bij 3 de som 0 als uitvoer 1 geeft, kreeg de grens "groter dan nul" nog niet: I2.4 begint dan met één neuron als opwarmer.
+Na de les noteer ik per antwoord het percentage. Ik sorteer de briefjes op vraag 1 en 3. Wie bij 3 de som 0 als uitvoer 1 geeft, kreeg de grens "groter dan nul" nog niet: is minder dan 80% goed, dan laat ik aan het begin van I2.4 eerst één neuron uitrekenen.
 -->
 
 ---

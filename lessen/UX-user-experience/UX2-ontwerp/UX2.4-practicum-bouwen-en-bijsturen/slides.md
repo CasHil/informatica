@@ -33,6 +33,7 @@ Uit UX2.3. Schrijf de letter op je wisbordje.
 VOORKENNIS (0:00 tot 0:03). Ophalen uit UX2.3. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is C. Wie A kiest, haalt de twee fouten door elkaar: onbereikbaar is een scherm zonder knop die ernaar wijst. Wie B kiest, denkt aan het scherm mislukt uit UX2.3 (een toestand van de app); wie D kiest, kijkt naar iets uit UX2.1.
 Terwijl ze schrijven, loop ik langs en teken ik mijlpaal 2 af bij wie die nog niet had (schermenlijst klopt).
+Ophaalvraag uit een eerdere unit, mondeling (UX1.2): "Een melding laat je je schuldig voelen. Is dat een effect op denken, doen of voelen?" Voelen (affectief). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie dit niet weet, kent de drie soorten effect nog niet goed; dan herhaal ik ze kort bij slide 6, klik 4.
 Brug: "Een prototype dat klopt, is nog niet een prototype dat werkt voor een ander. Dat testen we vandaag."
 -->
 
@@ -50,6 +51,7 @@ Ik als maker: 3. Schrijf jouw voorspelling voor een tester die het nooit zag.
 ONTDEKKEN (0:03 tot 0:06). Prototype van Noor uit UX2.3: start, tijd, gegevens, klaar. Ik als maker tik in 3: Afspraak maken, Woensdag 16:00, Bevestig. Eerst voorspellen op het wisbordje: hoeveel tikken heeft een tester nodig die het nooit zag? Ik tel de verdeling op het bord. Daarna pas klikken.
 Klik 1: tikken 1 en 2. De tweede (geel) is een tik op de titel: er gebeurt niets. Klik 2: tikken 3 en 4. De vierde is Andere tijd kiezen op het scherm gegevens. Klik 3: tikken 5 en 6 en de samenvatting: 6 tikken, 3 nodig. Dit is een verzonnen test.
 Vragen die helpen zonder te verklappen: "Waarom 6 en niet 3?", "Waar zitten de gele cirkels?", "Wat zei de tester volgens jou op dat moment?"
+Waarop de klas let: de gele cirkels. Een leerling verklaart waarom het er zes zijn en geen drie.
 Ik zeg nog niet dat dit een test is; dat komt op de volgende slide.
 -->
 
@@ -72,16 +74,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een tester een taak laten doen en noteren
-- Uit de notitie één wijziging met verwachting halen
-- Versie 1 bewaren en versie 2 vergelijken
+- Afnemen: tikken, plek, uitspraak, gevoel noteren
+- Kiezen: probleem en verwachting als getal
+- Uitleggen: waarom één wijziging per versie
 
 </Stagger>
 
 <!--
 DOELEN (0:07 tot 0:08). Eén klik per doel.
 Waarom dit ertoe doet: een prototype dat alleen jij kunt gebruiken, zegt niets. Met één tester, één taak en één wijziging per keer leer je wat het ontwerp doet, en je kunt het later verantwoorden in UX2.5. Dat is eindterm P2 (ontwerpbeslissingen verantwoorden) met P1 (het effect dat je verwacht).
-Doel 1 controleer ik op slide 7 en 12, doel 2 en 3 op slide 9 en in het exit-ticket.
+Elk doel heeft een werkwoord en een criterium (Je laat het zien door …). Doel 1 controleer ik op slide 7 en 12, doel 3 op slide 9, doel 2 en 3 ook in het exit-ticket.
 -->
 
 ---
@@ -101,6 +103,8 @@ Klik 2: "Waar zocht hij? Ik schrijf op wat ik zie: hij tikte op Andere tijd kiez
 Klik 3: "Wat zei hij? Ik laat hem hardop denken. Als hij vraagt wat hij moet doen, antwoord ik niet; ik schrijf op wat hij vroeg."
 Klik 4: "Achteraf vraag ik: hoe voelde dit, van 1 tot 5? Vergelijk met het cijfer uit de reis. Dat zegt of het dalpunt is opgelost."
 Wat niet: geen statistiek, één tester is geen bewijs. Dat zeg ik hardop: dit is een eerste signaal.
+Waarop de klas let: wat ik wel en niet opschrijf. Een leerling verklaart waarom ik de tester niet zeg waar hij moet tikken.
+Verbinding: klik 1 en 4 zijn het meetteken en het dalpunt uit de reis van UX2.2.
 -->
 
 ---
@@ -132,6 +136,7 @@ Klik 1: "Het grootste probleem zit bij Andere tijd kiezen. Mijn ene wijziging: e
 Klik 2: "Mijn verwachting: 3 tikken. Ik schrijf het op voor de test. Anders kan ik achteraf altijd zeggen dat ik het wist."
 Klik 3: "De uitslag: 4 tikken. De verwachting klopte niet: de tik op de titel is gebleven. Dat is geen mislukking: ik heb een nieuw probleem gevonden, en het eerste is weg. In UX2.5 schrijf ik hier iets over."
 Wat niet: nog niet twee dingen tegelijk veranderen. Dan weet je niet welke wijziging hielp.
+Waarop de klas let: het aantal tikken in versie 2. Een leerling verklaart waarom het er vier zijn en niet drie.
 -->
 
 ---
@@ -165,15 +170,23 @@ Rooster: bouwen 11 minuten, testen 9, bijsturen 8. Ik zeg de overgangen hardop e
 
 # Bouw versie 1 af
 
-- Minstens vijf schermen, vwo zes
-- Elke knop leidt ergens heen
-- Bewaar als v1, schrijf je taakkaart
+- Maak versie 1 af, bewaar als v1
+- Tweetal; eerste twee minuten zonder hulp
+- Vast? Hulpkaart, dan buur, dan ik
 - Laat mij mijlpaal 3 aftekenen
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Havo minstens vijf schermen, vwo zes. Klaar? Is je meetteken telbaar?
+
+</div>
 
 <Timer :minuten="11" />
 
 <!--
 PRACTICUM A: BOUWEN (0:16 tot 0:27). Werkblad opdracht 1. Tweetallen werken in hun bestand uit UX2.3. Opstarten en bestand terugvinden: reken op 2 minuten.
+Ik zeg de zes punten: wat (versie 1 afmaken, per niveau), hoe (tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer, 11 minuten), hulp (hulpkaart, buur, ik), het werk (ik teken mijlpaal 3 af; wat niet af is, is huiswerk) en klaar (is het meetteken telbaar). Elke knop leidt ergens heen en elk scherm is bereikbaar: dat zijn de twee controlevragen uit UX2.3.
+Onder de balk bij controle 2 of 3? Dan werk ik eerst met die tweetallen aan de taakkaart en het bewaren als v1. Ik vraag tijdens het rondlopen: "Hoe controleer je dat elke knop ergens heen leidt?"
 Havo: minstens vijf schermen, een scherm voor mislukt, de twee controlevragen goed (schermenlijst uit UX2.3), bewaard als v1 (een kopie die niet meer verandert). Vwo: minstens zes schermen, ook een scherm voor mislukt, padcheck.py gedraaid (wie opdracht 7 van UX2.3 niet deed, draait het nu).
 Taakkaart: in de laatste twee minuten schrijft elk tweetal één zin uit het scenario zonder aanwijzing (werkblad opdracht 2). Controle 3 toetst die zin.
 Ik loop eerst langs de tweetallen die in UX2.3 niet af waren. Mijlpaal 3 teken ik af zodra een tweetal klaar is: ze tikken de hele taak voor mij. Dat kost ongeveer een halve minuut per tweetal.
@@ -243,7 +256,7 @@ Achterkant: wat snap je nog niet?
 
 <!--
 AFSLUITING (0:45 tot 0:49). Briefje met naam, inleveren bij de deur. Vraag 1 toetst doel 1 (dan zie je waar hij zoekt; helpen verbergt het probleem). Vraag 2 toetst doel 1 (4 extra tikken; het verschil tussen het aantal tikken en het aantal nodige tikken). Vraag 3 toetst doel 2 (kies het probleem met de meeste extra tikken: B). Vraag 4 toetst doel 2 en 3 (één wijziging en een verwachting in een getal, voor de test).
-Na de les sorteer ik de briefjes op vraag 4. Noemen meer dan een kwart geen getal, dan begin ik UX2.5 met slide 8 van deze les.
+Na de les noteer ik per antwoord het percentage (goed … %, fout … %). Noemen meer dan een kwart geen getal, dan begin ik UX2.5 met slide 8 van deze les.
 -->
 
 ---

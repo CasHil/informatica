@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: Zadel en Rit vergelijken (in de les, tweetallen)
 
 Je hebt twee verzonnen apps gezien waarmee je een fiets reserveert. Allebei hebben 3 schermen en 2 tikken. Schrijf vier verschillen op en bij elk verschil wat jij erbij voelt.

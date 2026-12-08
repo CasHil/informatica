@@ -33,6 +33,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit K3.2. Iedereen schrijft, op mijn teken t
 Goed: B. Je voert uit wat er staat en kijkt waar A voor het eerst iets anders is dan je verwachtte.
 Wie A kiest, begint opnieuw zonder te weten wat er misging; de fout kan terugkomen. Wie C kiest, geeft de machine de schuld; die deed precies wat er stond. Wie D kiest, raadt.
 Minder dan 80% goed: slide 13 van K3.2 nog eens (het hekje dat ontbrak).
+Tweede vraag, mondeling, uit K2.1: "Wanneer is de uitgang van een AND-poort 1?" (alleen als beide ingangen 1 zijn). Ik wacht minstens drie seconden, kies een leerling met een naamstokje en laat een tweede leerling het in eigen woorden herhalen.
 Brugzin: "Vandaag begint je eindopdracht. Het gaat niet alleen om werken. Het gaat om kunnen laten zien dat het werkt."
 -->
 
@@ -78,7 +79,7 @@ build: words
 
 <!--
 ONTDEKKEN (0:08 tot 0:10). Een leerling zegt wat hij ontdekte; dan komt de zin. Drie dingen die 2 had en 1 niet: getallen (5 en 4 poorten), een keuze (versie 2) en een reden (minder energie). Dit zijn de dingen waarop je beoordeeld wordt, dus nu krijg je het model.
-Het sluit aan bij K4.1: drie vragen (grens, werk, instructies). Vandaag pas je ze toe op je eigen ontwerp.
+Het sluit aan bij K4.1: drie vragen (grens, werk, instructies). Vandaag pas je ze toe op je eigen ontwerp. Ik zeg erbij: dezelfde drie vragen van vorige les komen terug in je verantwoording.
 -->
 
 ---
@@ -89,14 +90,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Zeggen waarop je wordt beoordeeld
-- Een opdracht kiezen en een plan maken
-- Vooraf opschrijven wat je test
+- Noemen: waarop je wordt beoordeeld
+- Kiezen: opdracht en plan met vier regels
+- Opschrijven: testwaarden met uitkomsten vooraf
 
 </Stagger>
 
 <!--
-DOELEN (0:10 tot 0:11). Waarom dit ertoe doet: wie vooraf weet waarop hij wordt beoordeeld en wat hij gaat testen, bouwt anders en beter. En wie een plan heeft, haalt de deadline.
+DOELEN (0:10 tot 0:11). Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria. Waarom dit ertoe doet: wie vooraf weet waarop hij wordt beoordeeld en wat hij gaat testen, bouwt anders en beter. En wie een plan heeft, haalt de deadline.
 Doel 1 controleer ik bij CONTROLE 2, doel 2 bij CONTROLE 4 (opdracht kiezen, plan), doel 3 bij CONTROLE 1 en 3. Alle drie komen terug in het exit-ticket.
 -->
 
@@ -207,11 +208,11 @@ clicks: 8
 <Meerderheid />
 
 <!--
-VOORDOEN, hardop denken (0:20 tot 0:25). Eén klik per rij van de waarheidstabel. Voor klik 1 zeg ik wat ik ga doen en laat de klas de uitkomst raden.
+VOORDOEN, hardop denken (0:20 tot 0:25). Eén klik per rij van de waarheidstabel. Voor klik 1 zeg ik wat ik ga doen en laat de klas de uitkomst raden. Waarop de klas let: welke AND-poort 1 geeft. Na klik 4 verklaart een leerling waarom de uitgang 1 is.
 Voor klik 1: "Dit is mijn ontwerp, versie 1: drie AND-poorten en twee OR-poorten, vijf poorten. De uitgang moet 1 zijn als minstens twee van de drie ingangen 1 zijn. Dat is mijn specificatie. Voordat ik de schakeling bouwde, schreef ik de tabel op: uitgang 1 bij 011, 101, 110 en 111, anders 0. De schakeling controleer ik tegen die tabel, rij voor rij."
 Klik 1 (000): "Geen ingang is 1. Alle AND-poorten geven 0, uitgang 0. Klopt." Klik 2 (001): "Eén ingang 1. Geen enkele AND heeft twee enen, uitgang 0. Klopt." Klik 3 (010): idem, 0. Klik 4 (011): "B en C zijn 1. De AND van B en C geeft 1, de OR-poorten geven 1: uitgang 1. Klopt met mijn tabel." Klik 5 (100): 0. Klik 6 (101): 1 via AND van a en c. Klik 7 (110): 1 via AND van a en b. Klik 8 (111): "Alle drie 1: alle AND-poorten geven 1, uitgang 1."
 Zeg: "Acht rijen, acht keer klopt het. Met drie ingangen kan ik álle rijen testen, dus ik weet dat het klopt." Daarna: "Versie 2 heeft vier poorten: (A AND B) OR (C AND (A OR B)). Dezelfde tabel, andere schakeling. Dat zet ik in mijn vergelijking: 5 tegen 4 poorten. Diepte is een nieuw woord: het grootste aantal poorten dat een signaal achter elkaar passeert. Versie 1: AND, OR, OR, dus drie. Versie 2: OR, AND, OR, ook drie."
-Zelfde aanpak bij machinetaal: eerst de uitkomsten vooraf, dan uitvoeren.
+Zelfde aanpak bij machinetaal: eerst de uitkomsten vooraf, dan uitvoeren. Ik loop dan het programma regel voor regel na en noem de waarde van A na elke instructie hardop.
 -->
 
 ---
@@ -292,14 +293,21 @@ Mijlpaal 4: een gesprek van 5 minuten: ik wijs twee dingen in je werk aan en vra
 
 # Nu jij: maak je plan af
 
-- Kies, vul het planblad in
-- Laat mij mijlpaal 1 aftekenen
-- Begin bij de test, niet de bouw
+- Wat: planblad, test vooraf, begin ontwerp
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Ga verder met versie 1
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Alleen of in een tweetal. Ik teken mijlpaal 1 af.
+
+</div>
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:33 tot 0:45). Alleen starten als controle 3 en 4 goed gingen. Ik loop de klas rond en teken mijlpaal 1 af bij elk plan met de vier regels: opdracht, test vooraf met verwachte uitkomsten, twee versies, uren.
+ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Ik zeg de zes punten: wat (planblad, test vooraf, begin), hoe (alleen of in een tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik teken mijlpaal 1 af; wat niet af is, maak je thuis) en klaar (verder met versie 1). Begin bij de test, niet bij de bouw. Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan A1 of B1 en de eerste test. Ik loop de klas rond en teken mijlpaal 1 af bij elk plan met de vier regels: opdracht, test vooraf met verwachte uitkomsten, twee versies, uren.
 Richttijd: planblad 4 minuten; test vooraf (waarheidstabel of testwaarden met uitkomsten) 4 minuten; eerste ontwerp beginnen 4 minuten. Wie klaar is, begint met bouwen (schakeling: formule en tekening; machinetaal: geheugenplan en woorden).
 Vragen die ik stel: "Hoe weet je dat de uitkomst klopt?" "Wat is je tweede versie, en wat verandert daarin?" "Past dit in je uren?"
 Thuis: zie het werkblad. Geen computer nodig in de les; thuis is Python nodig voor de controle (schakeling) of machine.py (machinetaal).
@@ -317,7 +325,7 @@ Thuis: zie het werkblad. Geen computer nodig in de les; thuis is Python nodig vo
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Elke vraag hoort bij een doel: 1 en 3 bij doel 2 (kiezen en plannen), 2 bij doel 3 (vooraf opschrijven wat je test). Doel 1 (waarop je beoordeeld wordt) is gecontroleerd bij controle 2 en komt terug in de verantwoording.
 Goed bij 2: een invoer met een uitkomst die niet uit het ontwerp komt, bijvoorbeeld "ingangen 1, 1, 0, uitgang 1" of "2, 3, 4, scherm 25".
-Ik lees de briefjes na de les. Wie geen mijlpaal 2 weet, krijgt een mail of een herinnering; wie vraag 2 niet kan beantwoorden, praat ik bij in de eerste minuut van de volgende ontmoeting.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik de volgende ontmoeting met controle 3 (testwaarden voor 5 × x). Ik lees de briefjes na de les. Wie geen mijlpaal 2 weet, krijgt een mail of een herinnering; wie vraag 2 niet kan beantwoorden, praat ik bij in de eerste minuut van de volgende ontmoeting.
 -->
 
 ---

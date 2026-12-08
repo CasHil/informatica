@@ -2,13 +2,13 @@
 
 ## Opdracht 1
 
-Voorbeeld (vijf vragen): LEES 0, LEES 1, LEES 2, LEES 3, SCHRIJF 52 naar 9. De getallen zijn 14, 9, 23 en 6; het totaal is 52. Het tussentotaal hield het tweetal vast in een hand of op papier (de registers van de processor). Wie meer vragen had, heeft een getal twee keer gevraagd; dat kan, maar het is niet nodig.
+(T1) Voorbeeld (vijf vragen): LEES 0, LEES 1, LEES 2, LEES 3, SCHRIJF 52 naar 9. De getallen zijn 14, 9, 23 en 6; het totaal is 52. Het tussentotaal hield het tweetal vast in een hand of op papier (de registers van de processor). Wie meer vragen had, heeft een getal twee keer gevraagd; dat kan, maar het is niet nodig.
 
 Goed antwoord op de vraag "hoeveel keer": 5 (vier keer lezen, één keer schrijven). Bij minder dan 5 mist het tweetal een vraag, meestal de SCHRIJF.
 
 ## Opdracht 2
 
-| regel | A | B | wat verandert er in het geheugen? |
+(T1) | regel | A | B | wat verandert er in het geheugen? |
 | --- | --- | --- | --- |
 | 1 | 9 | | |
 | 2 | 9 | 2 | |
@@ -24,7 +24,7 @@ Veelgemaakte fouten: regel 4 de 11 vergeten te schrijven (dan staat adres 3 nog 
 
 ## Opdracht 3
 
-| situatie | onderdeel |
+(T1) | situatie | onderdeel |
 | --- | --- |
 | a. alinea nog niet opgeslagen | werkgeheugen |
 | b. foto's na uitzetten | opslag |
@@ -49,27 +49,27 @@ Rekenen met geheugen 6, 2, 9, 4, 0, 7, 1, 5:
 | 6 | 13 | 9 | |
 | 7 | 13 | 9 | adres 5 wordt 13 |
 
-**a.** A = 13, B = 9.
+**a.** (T1) A = 13, B = 9.
 
-**b.** 6, 2, 9, 4, 15, 13, 1, 5.
+**b.** (T1) 6, 2, 9, 4, 15, 13, 1, 5.
 
-**c.** In regel 6 zijn het 4 (nu in A) en 9 (in B), dus 13. B blijft 9 omdat niets B verandert na regel 2: regel 5 vult A, niet B. Een LEES overschrijft alleen het vakje waar je naartoe leest.
+**c.** (T2) In regel 6 zijn het 4 (nu in A) en 9 (in B), dus 13. B blijft 9 omdat niets B verandert na regel 2: regel 5 vult A, niet B. Een LEES overschrijft alleen het vakje waar je naartoe leest.
 
 ## Opdracht 5 (vwo)
 
-**a.** LEES 0 naar A, LEES 1 naar B, SCHRIJF B naar 0, SCHRIJF A naar 1. Daarna staat op adres 0 de 8 en op adres 1 de 3. Beide LEES moeten voor de eerste SCHRIJF staan, anders is een getal al overschreven.
+**a.** (T2) LEES 0 naar A, LEES 1 naar B, SCHRIJF B naar 0, SCHRIJF A naar 1. Daarna staat op adres 0 de 8 en op adres 1 de 3. Beide LEES moeten voor de eerste SCHRIJF staan, anders is een getal al overschreven.
 
-**b.** Met alleen A: LEES 0 naar A (3), SCHRIJF A naar 1 overschrijft de 8 op adres 1, en die is nu weg. Je hebt een tweede vakje nodig om de 8 vast te houden terwijl je de 3 verplaatst.
+**b.** (I) Met alleen A: LEES 0 naar A (3), SCHRIJF A naar 1 overschrijft de 8 op adres 1, en die is nu weg. Je hebt een tweede vakje nodig om de 8 vast te houden terwijl je de 3 verplaatst.
 
-**c.** Goede redenen: snel geheugen is duur per stuk (je koopt veel minder GB voor hetzelfde geld); er past maar weinig van in een computer; snel werkgeheugen vergeet bij stroomuitval, dus je hebt toch opslag nodig die onthoudt; opslag is goedkoper per GB, dus daar kan veel in. Een goed antwoord noemt dat werkgeheugen snel en klein is en vergeet, en opslag groot en trager en onthoudt.
+**c.** (I) Goede redenen: snel geheugen is duur per stuk (je koopt veel minder GB voor hetzelfde geld); er past maar weinig van in een computer; snel werkgeheugen vergeet bij stroomuitval, dus je hebt toch opslag nodig die onthoudt; opslag is goedkoper per GB, dus daar kan veel in. Een goed antwoord noemt dat werkgeheugen snel en klein is en vergeet, en opslag groot en trager en onthoudt.
 
 ## Opdracht 6
 
-**a en b.** `[4, 9, 2, 11, 8, 1, 7, 3]`. Dit klopt met opdracht 2: het is hetzelfde programma, elke Python-regel is één opdracht en `geheugen[1]` is "adres 1".
+**a en b.** (T1 en T2) `[4, 9, 2, 11, 8, 1, 7, 3]`. Dit klopt met opdracht 2: het is hetzelfde programma, elke Python-regel is één opdracht en `geheugen[1]` is "adres 1".
 
-**c.** "LEES 2 naar B" is regel 3 (`b = geheugen[2]`). "SCHRIJF A naar 6" is regel 8 (`geheugen[6] = a`).
+**c.** (T1) "LEES 2 naar B" is regel 3 (`b = geheugen[2]`). "SCHRIJF A naar 6" is regel 8 (`geheugen[6] = a`).
 
-**d.**
+**d.** (T2)
 
 ```python
 a = geheugen[3]
@@ -83,9 +83,7 @@ Python 3.11 of nieuwer is voor dit programma niet nodig; elke Python 3 werkt.
 
 ## Exit-ticket
 
-1. De processor rekent en voert opdrachten uit. Het werkgeheugen bewaart tijdelijk wat nu gebruikt wordt. De opslag bewaart blijvend, ook zonder stroom.
-2. LEES 2 naar A: A = 8. A = A + A: A = 16. SCHRIJF A naar 5: op adres 5 staat 16.
-3. Alles wat je niet had opgeslagen. In de opslag staat nog de oude versie.
+1. (R) Doel 1. De processor rekent en voert opdrachten uit. Het werkgeheugen bewaart tijdelijk wat nu gebruikt wordt. De opslag bewaart blijvend, ook zonder stroom. Veelgemaakte fouten: het geheugen rekent mee, of het werkgeheugen bewaart blijvend.
+2. (T1) Doel 2. LEES 2 naar A: A = 8. A = A + A: A = 16. SCHRIJF A naar 5: op adres 5 staat 16. Veelgemaakte fouten: 8 (de optelling is gemist) en 4 (het adres 2 verdubbeld in plaats van de inhoud 8).
+3. (T1) Doel 3. Alles wat je niet had opgeslagen. In de opslag staat nog de oude versie. Veelgemaakte fouten: "alles" (ook de oude versie) of "niets".
 4. Vrij.
-
-Veelgemaakte fouten bij vraag 2: 8 (de optelling is gemist) en 4 (het adres 2 verdubbeld in plaats van de inhoud 8).

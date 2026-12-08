@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 **De puzzel.** Een boer staat links van een rivier met een wolf, een geit en een kool. Alles moet naar de rechterkant.
 
 - In de boot past naast de boer één ding.

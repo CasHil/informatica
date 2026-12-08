@@ -32,6 +32,7 @@ Denk aan de testronde van D1.24. Schrijf de letter op je wisbordje.
 VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.24. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is B: wat ik deed, wat ik verwachtte, wat er gebeurde.
 Wie A kiest, herkent het gevoel, maar de makers weten niet waar ze moeten kijken. Wie C kiest, denkt dat een tester in de code zoekt; en "fout" zegt niet wat er gebeurde. Wie D kiest, wil aardig zijn. Aardig en bruikbaar gaan samen.
+Tweede vraag mondeling, uit D1.8, als traceervraag: op het bord s = 0 en w = 0, while s < 25 met s = s + 10 en w = w + 1. "Wat is w na de lus?" Goed: 3. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Wie 2 zegt, stopt de lus bij 25; wie 30 zegt, geeft s in plaats van w.
 Vervolgvraag: "Wat waren de drie delen?" Brug: "Vandaag kijk je niet alleen naar wat het programma doet, maar ook naar de code."
 -->
 
@@ -144,9 +145,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Code beoordelen op werkt, leesbaar, getest
-- Een opmerking schrijven waar de maker iets mee kan
-- Feedback ontvangen en verwerken
+- Bepalen: bij welk criterium hoort dit?
+- Schrijven: tip met waar, merkte, voorstel
+- Verwerken: besluit kiezen, dan stap voor stap
 
 </Stagger>
 
@@ -239,7 +240,7 @@ VOORDOEN, hardop denken (0:16 tot 0:21). Uitleg stap 2. Eén nieuw idee: een bru
 Drie vragen bij elke opmerking: "Waar kijk ik?" "Wat merkte ik?" "Wat zou helpen?"
 Klik 0: "De eisen van Sem: hoeveel weken sparen, en lukt het binnen tien weken? Ik voer het uit: 5 True. Klopt."
 Klik 1: de top. Niet "goed gedaan", maar wat Sem moet houden.
-Vóór klik 2: "Wat gebeurt er bij 0 euro per week?" De klas spoort (D2.1): s blijft 0, de lus stopt nooit. Klik 2: opgeschreven als een melding uit D1.24, met een voorstel erbij.
+Vóór klik 2: "Wat gebeurt er bij 0 euro per week?" De klas spoort (D2.1): s blijft 0, de lus stopt nooit. Ik loop regel 6 tot 8 regel voor regel na en zeg de waarden hardop. De klas let op het regelnummer dat oplicht en op de drie delen; na klik 4 zegt een leerling welk deel in welke opmerking zit. Klik 2: opgeschreven als een melding uit D1.24, met een voorstel erbij.
 Klik 3: vraag 2 van de vijf vragen. Waarom 10?
 Vóór klik 4: "Welk randgeval zou jij testen?" Klik 4: 100 euro is precies 10 weken (True), 101 euro is 11 weken (False).
 Na klik 4: "Wat schreef ik niet? Mooi, slordig, ik zou een for-lus gebruiken. Elke opmerking heeft een regel, wat ik merkte en een voorstel. Niets gaat over Sem zelf."
@@ -350,15 +351,17 @@ Minder dan 80% goed: drie bordjes overschrijven op het bord, de klas wijst per b
 
 # Beoordeel het programma van een ander tweetal
 
-- Schuif twee computers door, zie de lijst
-- Werkt: 3 min, leesbaar: 3 min, getest: 2 min
-- Per criterium één tip, en minstens één top
-- Vwo: ook een tip over de opbouw
+- Beoordeel een ander tweetal; vwo ook opbouw
+- Samen; eerste twee minuten geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Formulier blijft liggen. Klaar? Opdracht 6
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN deel 1 (0:31 tot 0:41). Werkblad opdracht 2. Alleen starten als controle 4 goed ging. Anders eerst één goede tip bij getest op het bord, de klas wijst de drie delen aan.
+Ik zeg de zes punten: wat (opdracht 2, per criterium één tip en minstens één top; vwo ook de opbouw), hoe (samen, de eerste twee minuten zonder hulp), hoe lang (de timer van tien minuten, daarna vier minuten voor opdracht 3), hulp (hulpkaart, buur, ik), het werk (het formulier blijft liggen en gaat naar de makers, zonder cijfer) en klaar (opdracht 6). Schuif twee computers door, zie de lijst.
+Wie bij controle 4 onder de balk bleef, schrijft eerst met mij één tip bij getest uit.
 Tweetal 1 beoordeelt 3, 2 beoordeelt 4, enzovoort (de lijst bij de deur). De eindbalans van D1.25 ligt naast elke computer.
 Werkt: gebruik twee eisen van de eindbalans, een rand en iets ongeldigs. Leesbaar: de vijf vragen, en is er iets dubbel? Getest: de tests in de code en op de eindbalans. Laatste twee minuten: opschrijven en nalezen.
 Vaste vragen: "Op welke regel?" "Wat merkte je?" "Wat zou de makers helpen?" "Gaat deze zin over de code of over de makers?"

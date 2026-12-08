@@ -29,6 +29,7 @@ Uit jullie interview. Schrijf het op je wisbordje.
 VOORKENNIS (0:00 tot 0:03). Iedereen schrijft één zin uit het interviewverhaal: wat deed de gebruiker de laatste keer dat het misging. Op mijn teken tegelijk omhoog.
 Ik kijk of er een feit in staat (een getal, een tijd). Een zin als "het is druk" is een mening: vraag "wanneer was dat?".
 Groepen die het interview niet hebben kunnen doen: zij schrijven de zin van Noor (9 van de 14 ouders om zes uur). Ze doen vandaag het reserveblad (werkblad, onderaan).
+Tweede vraag mondeling, uit D1.9: "Wat is het verschil tussen een gewoon geval en een randgeval bij een test?" Ik wacht minstens drie seconden, kies de leerling met een naamstokje en laat een tweede leerling het in eigen woorden herhalen. Goed: een gewoon geval is een invoer die je verwacht, een randgeval zit op of net naast de grens. Wie dat niet weet, heeft de slides over het criterium extra nodig.
 Brugzin: "Uit zo'n verhaal komen wensen. Vandaag leren we welke wensen echt nodig zijn."
 -->
 
@@ -61,6 +62,7 @@ Klik 3 en 6: een ander probleem of onmogelijk: doelpunten en berichten sturen.
 Klik 4, 7 en 8: de drie wensen die het probleem zelf oplossen.
 Klik 5: tonen wie nog niet reageerde. Opgelost, maar lastiger. Klik 9: kleuren en logo, leuk, lost niets op.
 Klik 10: de vier namen. Een leerling zegt in eigen woorden wat het verschil is voor ik verder ga.
+Waarop de klas let: is Noors probleem nog opgelost zonder deze wens? Wie verklaart: bij klik 10 een willekeurige leerling, en een tweede leerling zegt het na in eigen woorden.
 -->
 
 ---
@@ -82,14 +84,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Wensen sorteren met de schrapproef
-- Een moet-eis testbaar maken
-- Controleren of je lijst het probleem oplost
+- Sorteren: zet wensen in de goede soort
+- Schrijven: criterium met test op de grens
+- Controleren: lost je lijst het probleem op?
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). Bewust na de ontdekking: de klas heeft het sorteren net zelf gedaan.
+Per doel een werkwoord en hoe je het laat zien: wensen sorteren en zeggen waarom, een criterium met twee bedragen op de grens schrijven, en zeggen welke eis welk deel van de probleemstelling oplost.
 Waarom: je hebt vier bouwronden. Wie alles wil, is niet klaar. Wie weet wat moet, bouwt dat eerst.
 Eén zin over het project: dit is mijlpaal 2, de eisenlijst. Hij telt voor 10 procent van het cijfer, voor de hele groep.
 -->
@@ -232,15 +235,23 @@ Wie B of C kiest, test ver van de grens. Wie D kiest, test niet net eronder: dan
 
 # Maak jullie eisenlijst
 
-1. Elk verhaal wordt wensen op briefjes
-2. Schrap en sorteer, noem de vier soorten
-3. Criterium bij elke moet-eis
-4. Wissel en lees: kan ik dit testen?
+- Blad 4, in de groep
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Criterium bij zou-moeten-eisen
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Niet af? Huiswerk.
+
+</div>
 
 <Timer :minuten="15" />
 
 <!--
 ZELFSTANDIG WERKEN, in de groep (0:30 tot 0:45). Alleen starten als controle 2 tot en met 4 goed gingen. Werkblad blad 4. Tijden: stap 1 3 minuten, stap 2 3 minuten, stap 3 7 minuten, stap 4 2 minuten.
+Ik zeg de zes punten: wat (blad 4, stap 1 tot en met 4), hoe (in de groep, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik lees de eisenlijst na de les; wat niet af is, is huiswerk) en klaar (ook bij de zou-moeten-eisen een criterium schrijven).
+Wie bij controle 2, 3 of 4 fout had, werkt eerst met mij aan stap 1. Tijdens het rondlopen vraag ik "Hoe weet je dat het probleem nog is opgelost?" of "Hoe controleer je dat twee mensen hetzelfde zien?".
 Elk groepslid schrijft de criteria bij een deel van de moet-eisen (parallel, dan wisselen). Wat niet af is, is huiswerk.
 Ik loop langs en kijk: is de moet-lijst vier tot zes lang? Lost hij de probleemstelling op? Staat er bij elk criterium een getal?
 Groepen zonder eigen interview doen het reserveblad (Noor).
@@ -255,7 +266,7 @@ Groepen zonder eigen interview doen het reserveblad (Noor).
 3. Lost je moet-lijst het probleem op?
 
 <!--
-EXIT-TICKET (0:45 tot 0:49). Alleen, op een briefje, naam en groep erop, inleveren bij de deur. Antwoorden en wat ik zoek staan in de antwoorden.
+EXIT-TICKET (0:45 tot 0:49). Alleen, op een briefje, naam en groep erop, inleveren bij de deur. Per vraag het doel: vraag 1 doel 1, vraag 2 doel 2, vraag 3 doel 3. Na de les noteer ik per vraag het percentage goed en fout (zie het lesplan). Antwoorden en wat ik zoek staan in de antwoorden.
 Ik leg de briefjes per groep naast elkaar: noemen twee groepsleden een andere moet-eis of zijn ze het oneens over wat het probleem oplost, dan loop ik daar eerst langs in P.3.
 -->
 

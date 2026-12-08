@@ -6,7 +6,7 @@ Alle code is uitgevoerd met Python 3. De foutmeldingen zijn letterlijk overgenom
 
 De gebruiker typt steeds 8.
 
-**a.**
+**a.** (T1)
 
 | na regel | x | y |
 | --- | --- | --- |
@@ -15,7 +15,7 @@ De gebruiker typt steeds 8.
 
 Op het scherm komt: `88`
 
-**b.**
+**b.** (T1)
 
 | na regel | x | y |
 | --- | --- | --- |
@@ -25,7 +25,7 @@ Op het scherm komt: `88`
 
 Op het scherm komt: `16`
 
-**c.**
+**c.** (T2)
 
 | na regel | x | y |
 | --- | --- | --- |
@@ -44,6 +44,8 @@ Veelgemaakte fouten:
 
 ## Opdracht 2
 
+(T1)
+
 | waarde | type |
 | --- | --- |
 | `42` | `int` |
@@ -59,9 +61,9 @@ Veelgemaakte fouten: `"42"` en `"4.2"` een getal noemen (kijk naar de aanhalings
 
 ## Opdracht 3
 
-**a.** Alleen de leeftijd, want daar wil je mee rekenen. De naam is tekst en moet tekst blijven.
+**a.** (T1) Alleen de leeftijd, want daar wil je mee rekenen. De naam is tekst en moet tekst blijven.
 
-**b.** Eén mogelijke oplossing:
+**b.** (T1) Eén mogelijke oplossing:
 
 ```python
 naam = input("Hoe heet je? ")
@@ -75,7 +77,7 @@ Ook goed: de leeftijd in twee regels vragen en omzetten (`tekst = input(...)` en
 
 Veelgemaakte fouten: ook de naam door `int()` halen (ValueError), de tweede haak aan het eind vergeten (SyntaxError), en geen spatie na het vraagteken zetten, waardoor het antwoord tegen de vraag aan staat.
 
-**c.** Het programma stopt op de regel met `int()`. De laatste regel van de foutmelding:
+**c.** (T2) Het programma stopt op de regel met `int()`. De laatste regel van de foutmelding:
 
 ```text
 ValueError: invalid literal for int() with base 10: 'vijftien'
@@ -85,15 +87,15 @@ ValueError: invalid literal for int() with base 10: 'vijftien'
 
 ## Opdracht 4
 
-**a.** Het programma stopt op regel 3 (`totaal = punten + bonus`). De laatste regel van de foutmelding:
+**a.** (T1) Het programma stopt op regel 3 (`totaal = punten + bonus`). De laatste regel van de foutmelding:
 
 ```text
 TypeError: can only concatenate str (not "int") to str
 ```
 
-**b.** Voorbeeld van een goed antwoord: `punten` is tekst, want het komt van `input()`, en `bonus` is een getal. Tekst en een getal kun je niet bij elkaar optellen.
+**b.** (T2) Voorbeeld van een goed antwoord: `punten` is tekst, want het komt van `input()`, en `bonus` is een getal. Tekst en een getal kun je niet bij elkaar optellen.
 
-**c.** Regel 1 wordt:
+**c.** (T1) Regel 1 wordt:
 
 ```python
 punten = int(input("Hoeveel punten heb je? "))
@@ -101,11 +103,11 @@ punten = int(input("Hoeveel punten heb je? "))
 
 Bij 25 punten komt er `Totaal: 35` op het scherm.
 
-**d.** Er komt `Totaal: 2510` op het scherm. Nu zijn beide waarden tekst en plakt Python ze aan elkaar. De foutmelding is weg, maar het antwoord is fout. Een programma zonder foutmelding is nog geen goed programma: dit is lastiger te vinden dan een programma dat stopt.
+**d.** (I) Er komt `Totaal: 2510` op het scherm. Nu zijn beide waarden tekst en plakt Python ze aan elkaar. De foutmelding is weg, maar het antwoord is fout. Een programma zonder foutmelding is nog geen goed programma: dit is lastiger te vinden dan een programma dat stopt.
 
 ## Opdracht 5
 
-**a.**
+**a.** (T2)
 
 | code | wat Python doet |
 | --- | --- |
@@ -118,17 +120,17 @@ Bij 25 punten komt er `Totaal: 35` op het scherm.
 | `float("2,5")` | ValueError |
 | `str(3) + str(4)` | `34` (de tekst `"34"`) |
 
-**b.** Bij een TypeError klopt het type niet: `+` kan niet werken met een tekst en een getal samen. Bij een ValueError klopt het type wel (`int()` mag een tekst krijgen), maar de waarde niet: in deze tekst staat geen heel getal.
+**b.** (I) Bij een TypeError klopt het type niet: `+` kan niet werken met een tekst en een getal samen. Bij een ValueError klopt het type wel (`int()` mag een tekst krijgen), maar de waarde niet: in deze tekst staat geen heel getal.
 
-**c.** `int()` kapt alles achter de punt af. Het rondt niet af: `int(2.9)` is 2.
+**c.** (T2) `int()` kapt alles achter de punt af. Het rondt niet af: `int(2.9)` is 2.
 
 Let op het verschil met `int("2.9")`: een kommagetal omzetten kan, maar een tekst met een punt erin niet. Wie dat toch wil, schrijft `int(float("2.9"))`.
 
-**d.** `int("2 stuks")` geeft een ValueError en het programma stopt. Een goed programma controleert de invoer en vraagt het opnieuw, met een duidelijke uitleg ("Typ alleen een getal"). Dat leren we later met `if` en `while`.
+**d.** (I) `int("2 stuks")` geeft een ValueError en het programma stopt. Een goed programma controleert de invoer en vraagt het opnieuw, met een duidelijke uitleg ("Typ alleen een getal"). Dat leren we later met `if` en `while`.
 
 ## Opdracht 6
 
-**a.** Eén mogelijke oplossing:
+**a.** (T1) Eén mogelijke oplossing:
 
 ```python
 eerste = float(input("Eerste prijs? "))
@@ -139,17 +141,17 @@ print("Samen:", totaal)
 
 Met 2.50 en 1.25 komt er `Samen: 3.75` op het scherm.
 
-**b.** `Samen: 7.0`. Het totaal is een `float`, en Python laat bij een `float` altijd een punt zien, ook als er niets achter de komma staat.
+**b.** (T2) `Samen: 7.0`. Het totaal is een `float`, en Python laat bij een `float` altijd een punt zien, ook als er niets achter de komma staat.
 
-**c.** `Samen: 2.501.25`. Zonder `float()` zijn het twee teksten, en die worden aan elkaar geplakt.
+**c.** (T2) `Samen: 2.501.25`. Zonder `float()` zijn het twee teksten, en die worden aan elkaar geplakt.
 
 Voor de docent: bij sommige bedragen laat een `float` een heel klein afrondverschil zien (probeer 0.1 en 0.2). Dat is geen fout van de leerling. Het komt in deze les bewust niet aan bod.
 
 ## Opdracht 7
 
-**a.** `naam` is tekst en `leeftijd` is een getal. Tekst plus getal kan niet: TypeError.
+**a.** (T2) `naam` is tekst en `leeftijd` is een getal. Tekst plus getal kan niet: TypeError.
 
-**b.**
+**b.** (T1)
 
 ```python
 naam = "Noor"
@@ -157,7 +159,7 @@ leeftijd = 15
 print("Gebruikersnaam:", naam + str(leeftijd))
 ```
 
-**c.**
+**c.** (T2)
 
 ```python
 naam = input("Naam? ")
@@ -169,6 +171,6 @@ Omzetten hoeft niet: `input()` geeft al tekst terug, en je wilt hier plakken, ni
 
 ## Exit-ticket
 
-1. `x` heeft het type `str`. Er komt `1212` op het scherm: twee teksten worden aan elkaar geplakt.
-2. `leeftijd = int(input("Leeftijd? "))`, of in twee regels: eerst `tekst = input("Leeftijd? ")`, dan `leeftijd = int(tekst)`. De tekst van de vraag mag anders zijn.
+1. (T1, doel 2) `x` heeft het type `str`. Er komt `1212` op het scherm: twee teksten worden aan elkaar geplakt. Veelgemaakte fouten: `int` als type (de leerling ziet cijfers), `24` als uitvoer (de leerling denkt dat `+` optelt) en `12 12` (verward met `print` met een komma).
+2. (T1, doel 1 en 3) `leeftijd = int(input("Leeftijd? "))`, of in twee regels: eerst `tekst = input("Leeftijd? ")`, dan `leeftijd = int(tekst)`. De tekst van de vraag mag anders zijn. Veelgemaakte fouten: `int()` vergeten (dan blijft het tekst), de tweede haak vergeten, `leeftijd = int(leeftijd)` zonder `input()`, of `str(input(...))` (de richting is omgedraaid).
 3. Eigen antwoord. Gebruik deze antwoorden voor de start van D1.4.

@@ -32,6 +32,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit K1.1: een formule uitrekenen voor gegeve
 Goed: B (NOT A AND B): NOT 0 is 1, 1 AND 1 is 1. De andere drie geven 0.
 Wie D kiest, heeft A en B verwisseld. Wie A kiest, vergeet het NOT. Wie C kiest, rekent NOT B (0) niet uit.
 Mondeling: "Hoeveel rijen heeft een tabel met twee variabelen?" (vier, in de volgorde 00, 01, 10, 11).
+Tweede vraag, mondeling, uit C4.1: "Je telt binair: 010, 011. Wat komt daarna?" Goed: 100. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Wie 020 of 012 zegt, rekent met tientallen: ik tel samen 000 tot 011 hardop.
 -->
 
 ---
@@ -66,7 +67,7 @@ clicks: 6
 <!--
 ONTDEKKEN (0:04 tot 0:11). Eerst werken de leerlingen aan opdracht 1 (ongeveer 5 minuten); de tabel blijft dicht tot ze klaar zijn. Daarna klik ik per kolom: de klas controleert haar eigen kolom.
 Na kolom f: "Welke twee kolommen zijn hetzelfde?" Paren: a en d (1 1 1 0), b en f (1 0 0 0), c en e (0 0 1 1).
-Vragen die helpen: "Zien de formules er hetzelfde uit?" (nee), "Waarom doen ze toch hetzelfde? Voor elke stand dezelfde uitkomst." Een leerling zegt de regel in eigen woorden: twee formules zijn hetzelfde als de laatste kolom hetzelfde is.
+De klas let op de laatste kolom van haar eigen formule en op welke twee kolommen gelijk zijn. Vragen die helpen: "Zien de formules er hetzelfde uit?" (nee), "Waarom doen ze toch hetzelfde? Voor elke stand dezelfde uitkomst." Een leerling zegt de regel in eigen woorden: twee formules zijn hetzelfde als de laatste kolom hetzelfde is.
 Loopt het uit: laat de leerlingen alleen a, b, c en d invullen en doe e en f klassikaal.
 -->
 
@@ -90,14 +91,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een tabel met drie variabelen maken
-- Met tabellen zien of formules gelijk zijn
-- Een formule vereenvoudigen met een regel
+- Maken: een tabel met drie variabelen
+- Bepalen: gelijk of niet, met tabellen
+- Vereenvoudigen: schrijf de kortere formule op
 
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). Waarom dit ertoe doet: een kortere formule is een kleinere schakeling, met minder poorten en dus minder chip, stroom en rekentijd. Drie schakelaars is wat een optelschakeling nodig heeft (K2.2). En met een tabel kun je altijd controleren of een omgeschreven formule nog klopt.
+DOELEN (0:11 tot 0:12). Per doel een werkwoord en hoe je het laat zien: maken (toepassen), bepalen (analyseren), vereenvoudigen (toepassen).
+Waarom dit ertoe doet: een kortere formule is een kleinere schakeling, met minder poorten en dus minder chip, stroom en rekentijd. Drie schakelaars is wat een optelschakeling nodig heeft (K2.2). En met een tabel kun je altijd controleren of een omgeschreven formule nog klopt.
 Bewust niet vandaag: schakelingen tekenen (K2.1) en alle regels van de Booleaanse algebra uit je hoofd leren: de regelkaart op het werkblad mag je gebruiken.
 -->
 
@@ -131,7 +133,7 @@ clicks: 4
 
 <!--
 UITLEG stap 2 en VOORDOEN (0:14 tot 0:19). Eén nieuw idee: bij drie variabelen zijn er acht rijen.
-Eerst voorspellen: "Bij twee schakelaars waren er vier rijen. Hoeveel bij drie?" Laat ze het zeggen, dan klik 1: de acht rijen.
+Eerst voorspellen: "Bij twee schakelaars waren er vier rijen. Hoeveel bij drie?" Laat ze het zeggen, dan klik 1: de acht rijen. De klas let op de volgorde van de rijen; een leerling verklaart waarom het er acht zijn.
 Hardop: "De rijen tellen binair op: 000, 001, 010, 011, 100, 101, 110, 111. Dat is tellen van 0 tot 7, zoals in C4.1. Elke extra variabele verdubbelt het aantal rijen: 2, 4, 8, dus 2 tot de macht n."
 Klik 2 (A AND B): "Ik begin met het deel binnen de haakjes. Alleen de laatste twee rijen hebben A en B allebei 1."
 Klik 3 (NOT C): "Elke rij waar C 0 is, wordt 1." Klik 4: "Nu de OR van die twee kolommen: 1 0 1 0 1 0 1 1."
@@ -271,14 +273,22 @@ Pas bij ongeveer 80% goed start het zelfstandig werken. Minder: opdracht 3 nog e
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2, 4a en 5a
-- Vwo: opdracht 4b, 5a en 5b
-- Klaar? Opdracht 6 is Python
+- Havo: 2, 4a en 5a
+- Vwo: 4b, 5a en 5b
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 4 goed ging.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 goed ging.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, regelkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6). Wie bij controle 4 onder de balk zat, werkt eerst met mij aan opdracht 3. Onderweg vraag ik: "Hoe controleer je je tabel?"
 Havo: opdracht 2 (4 minuten, acht rijen met drie kolommen), 4a (3 minuten), 5a (3 minuten). Vwo: 4b (5 minuten, acht rijen met vier kolommen), 5a (2 minuten), 5b (3 minuten).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 6 is huiswerk (computer).
 Huiswerk: havo ongeveer 15 minuten (5b en 6), vwo ongeveer 12 minuten (6 en wat nog niet af is).
@@ -295,7 +305,7 @@ Huiswerk: havo ongeveer 15 minuten (5b en 6), vwo ongeveer 12 minuten (6 en wat 
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 (doel 1): 32. 2 (doel 2): ja, de tabel geeft voor elke rij dezelfde uitkomst (0 0 1 1). 3 (doel 3): A OR NOT B, via De Morgan en de dubbele ontkenning.
-Vraag 3 en wat ze nog niet snappen zegt wat ik in K2.1 moet herhalen.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 1 of 3, dan laat ik aan het begin van K2.1 eerst één opgave zien (acht rijen invullen, of een formule met De Morgan omschrijven).
 -->
 
 ---

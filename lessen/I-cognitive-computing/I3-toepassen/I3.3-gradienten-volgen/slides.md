@@ -31,6 +31,7 @@ Stapgrootte 0,2, zoals in I2.7.
 VOORKENNIS (0:00 tot 0:04). Ophalen uit I2.7. Iedereen schrijft een letter op het wisbordje, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: C. Verrassing is 1 min 0,60 is 0,40. Een vijfde daarvan is 0,08. 0,60 plus 0,08 is 0,68.
 Wie A kiest, telt de stapgrootte 0,2 erbij zonder te vermenigvuldigen met de verrassing. Wie B kiest, rekent met een verkeerde verrassing. Wie D kiest, zet de schatting op de beloning: dat is geen stapje.
+Mondelinge ophaalvraag uit D1.8: "Wat doet for ronde in range(1000)? Hoe vaak loopt de lus, en welke waarde heeft ronde de laatste keer?" (1000 keer, laatste waarde 999). Ik wacht minstens drie seconden en kies de beurt met een naamstokje. Ik heb dit straks nodig bij de code.
 Brug: "In I2.7 wisten we hoe ver we ernaast zaten: de verrassing. En de stap was een vijfde daarvan. Vandaag weten we niet hoe ver we ernaast zitten. We kunnen alleen de fout meten. Hoe weet je dan welke kant op en hoe ver?"
 -->
 
@@ -48,6 +49,7 @@ Opdracht: vind de a met de laagste fout in zo weinig mogelijk metingen. Het doel
 Start bij a = 0. Typ 0 in het veld en klik Meet. Dan vraag ik: "De helling is min 286. Wat betekent dat? Welke a meten we nu?" Laat ze eerst kiezen op het wisbordje (werkblad opdracht 1a: schrijf je volgende a), turf, en kies de meest gekozen.
 Wat ik verwacht: de eerste keuze is vaak ver (0,5 tot 1) of vaak klein (0,1). Vraag steeds: "Waarom die a? Waar zegt de helling dat je heen moet?" De ontdekking: een grote negatieve helling betekent een lange stap naar rechts, een kleine helling een korte stap. Laat ze de verhouding zelf zeggen; ik zeg het niet.
 Zet het landschap pas aan het eind aan ("Toon het landschap") en vergelijk: wij gebruikten X metingen. Alles proberen, van 0 tot 2 in stapjes van 0,01, zou 201 metingen kosten.
+Waarop de klas let: de helling in de eerste regel en hoe ver de stap daarna is. Een leerling verklaart bij elke gekozen a waarom die a past bij de helling.
 Tijd: 2 minuten uitleg en eerste meting, 5 minuten metingen, 1 minuut terugkijken. Werkblad opdracht 1: noteer elke meting.
 -->
 
@@ -71,16 +73,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- De helling van de fout meten
-- Een stap tegen de helling in rekenen
-- Zien waar Python de hellingen meet
+- Bepalen: de helling uit twee fouten
+- Uitrekenen: een stap tegen de helling in
+- Aanwijzen: waar Python de hellingen meet
 
 </Stagger>
 
 <!--
 DOELEN (0:13 tot 0:14). De doelen komen bewust na het spel: de klas heeft zelf gevonden hoe je stapt.
 Waarom dit ertoe doet: elk groot model, ook een taalmodel, leert door steeds de helling te meten en een stukje omlaag te stappen. Wie dit snapt, ziet wat training is.
-Controle: doel 1 bij controle 1, doel 2 bij controle 2, 3 en 4, doel 3 bij controle 5 en 6. Alle drie komen terug in het exit-ticket.
+Per doel een werkwoord en hoe je het laat zien. Controle: doel 1 bij controle 1, doel 2 bij controle 2, 3 en 4, doel 3 bij controle 5 en 6. Alle drie komen terug in het exit-ticket.
 -->
 
 ---
@@ -196,6 +198,7 @@ clicks: 8
 UITLEG stap 3 (0:28 tot 0:31). Eén nieuw idee: de stapgrootte is een knop die jij kiest. Eerst voorspellen: "We doen drie keer hetzelfde, met een stapgrootte van 0,0005, 0,002 en 0,006. Welke komt het eerst beneden?" Wisbordje: links, midden of rechts. Dan klikken. Alle drie beginnen bij a = 0.
 Klik 1 tot 3: de linker kruipt, de middelste is al bijna beneden, de rechter springt over het dal (a = 1,72, dan min 0,78).
 Klik 4 tot 8: links is na 8 stappen nog niet beneden (0,59). Midden staat stil op 0,70. Rechts springt steeds verder weg: de fout wordt groter in plaats van kleiner.
+Waarop de klas let: waar elke bol na een klik landt ten opzichte van de bodem. Een leerling (naamstokje) verklaart waarom de rechter wegspringt.
 Zeg: te klein is te langzaam. Te groot springt over het dal heen, en aan de andere kant is het steiler, dus de volgende stap is nog groter. Dat is geen toeval: het gebeurt altijd als de stapgrootte te groot is voor deze kromme.
 In I2.4 en I2.7 had de stap ook zo'n knop (bij I2.7: 0,2). Het goede getal vind je door proberen. Vaktaal: stapgrootte is hier de leersnelheid uit I3.1.
 -->
@@ -236,6 +239,7 @@ for ronde in range(1000):
 
 <!--
 UITLEG stap 4 (0:32 tot 0:35). Geen nieuw idee, dezelfde stappen met twee knoppen. De functie fout(a, b) is die van I2.2. Eén klik per deel.
+Ik loop de code regel voor regel na en noem de waarden hardop: ronde 1, f is 299,00, helling_a is min 480, helling_b is min 94, a wordt 0,96 en b 0,19. Haakt de klas af, dan ga ik terug naar rij 1 van opdracht 2. Verbinding: elke regel hoort bij een kolom van de tabel van opdracht 2.
 Klik 0 (alles): "Dit is de hele machine. Begin bij a is 0 en b is 0. Duizend rondes."
 Klik 1: de hellingen. "f is de fout hier. Dan de fout een stapje verder in a, en de fout een stapje verder in b. Twee hellingen: één per knop. Samen heten ze de gradiënt." Benoem: h is nu 0,001, nauwkeuriger dan 0,01.
 Klik 2: de stap. "Elke knop gaat tegen zijn eigen helling in, met dezelfde stapgrootte." Belangrijk: eerst beide hellingen uitrekenen, dan pas a en b veranderen. Wie dat omdraait, meet b op een andere a.
@@ -280,12 +284,13 @@ Brug naar I3.1: het recept daar was gewicht min leersnelheid maal fout maal invo
 
 - Basis: opdracht 3, dan 4
 - Verdieping: opdracht 4, dan 5
-- Klaar? Opdracht 6 met Python
+- Alleen; eerste twee minuten geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
 
 <Timer :minuten="8" />
 
 <!--
-ZELFSTANDIG WERKEN (0:38 tot 0:46). Alleen starten als controle 3 en 5 goed gingen. Anders eerst opdracht 2 nog eens klassikaal.
+ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 3 en 5 goed gingen. Ik zeg de zes punten: wat (de opdrachten per route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af komt is huiswerk) en klaar (opdracht 6 met Python). Anders eerst opdracht 2 nog eens klassikaal.
 Basis: 3 (4 minuten) en 4 (4 minuten). Verdieping: 4 (4 minuten) en 5a, 5b (4 minuten); 5c en 5d zijn huiswerk. Opdracht 6 is huiswerk en heeft een computer met Python nodig.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 -->
@@ -302,7 +307,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1. Verschil 5,30, gedeeld door 0,01 is helling 530. Positief, dus a omlaag (doel 1). 2. Stap is min 0,002 maal 530 is min 1,06. 2,00 min 1,06 is 0,94 (doel 2). 3. De stap springt over het dal heen en de fout wordt groter in plaats van kleiner; de bol vliegt weg (doel 2).
 Doel 3 is gecontroleerd met controle 5 en 6 en komt terug in opdracht 6. Schrijf op het bord een vierde regel: "Wat snap je nog niet?"
-Ik sorteer de briefjes na de les op vraag 1: wie 5,30 of 1,06 antwoordt, mist het delen door 0,01 of het minteken.
+Na de les noteer ik per vraag het percentage goed en fout. Ik sorteer de briefjes op vraag 1: wie 5,30 of 1,06 antwoordt, mist het delen door 0,01 of het minteken.
 -->
 
 ---

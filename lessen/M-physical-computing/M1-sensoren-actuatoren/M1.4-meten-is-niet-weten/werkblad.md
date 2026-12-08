@@ -16,6 +16,8 @@ Zo reken je een ruwe waarde om naar graden:
 
 In Python: `graden = (ruw - 140) * 40 / 128`
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: samen omrekenen
 
 Vul de tabel in. Het eerste voorbeeld doen we samen op het bord, het tweede ook, het derde doe je alleen.
@@ -45,7 +47,7 @@ ruwe waarde bij 0 graden: ........  ruwe waarde bij 40 graden: ........
 
 **d.** Waarom neemt Noor het gemiddelde van zes metingen als ijkpunt, en niet gewoon de eerste meting?
 
-**e.** (vwo) Schrijf de ijkregel voor Noors sensor in woorden, en ook als Python-regel `graden = ...`.
+**e.** (vwo, schrijven) Schrijf de ijkregel voor Noors sensor in woorden, en ook als Python-regel `graden = ...`.
 
 ## Opdracht 3: ruis, afwijking of allebei?
 
@@ -68,7 +70,7 @@ Zet `sim_microbit.py`, `sensor_wereld.py` en `meten.py` in één map en open `me
 
 Het programma meet 20 keer een uitkomst. Die uitkomst is het gemiddelde van 1, 4 of 16 metingen. Daarna print het de spreiding van die 20 uitkomsten. Regel `round(x, 1)` rondt af op één decimaal. `max` en `min` geven het grootste en het kleinste getal van een lijst.
 
-**a.** Vul de tabel in met wat het programma print.
+**a.** (traceren) Vul de tabel in met wat het programma print.
 
 | metingen per uitkomst | spreiding van 20 uitkomsten |
 | --- | --- |
@@ -76,23 +78,23 @@ Het programma meet 20 keer een uitkomst. Die uitkomst is het gemiddelde van 1, 4
 | 4 | |
 | 16 | |
 
-**b.** Verander de lijst `[1, 4, 16]` in `[1, 4, 16, 64]`. Voorspel eerst: wordt de spreiding bij 64 kleiner dan 1? Draai dan en schrijf op wat er staat.
+**b.** (schrijven) Verander de lijst `[1, 4, 16]` in `[1, 4, 16, 64]`. Voorspel eerst: wordt de spreiding bij 64 kleiner dan 1? Draai dan en schrijf op wat er staat.
 
-**c.** Elke meting heeft `sleep(10)` erna. Hoeveel milliseconden duurt één uitkomst van 64 metingen?
+**c.** (traceren) Elke meting heeft `sleep(10)` erna. Hoeveel milliseconden duurt één uitkomst van 64 metingen?
 
-**d.** Je wilt de ruis zo klein mogelijk, maar je hebt hoogstens 200 ms per uitkomst. Welk van de vier aantallen uit de tabel kies je? Leg uit.
+**d.** (uitleggen) Je wilt de ruis zo klein mogelijk, maar je hebt hoogstens 200 ms per uitkomst. Welk van de vier aantallen uit de tabel kies je? Leg uit.
 
 ## Opdracht 5: een eigen ijkfunctie in Python (huiswerk, computer nodig)
 
 Open `ijken.py`. Bovenaan staan twee lijsten met ijkpunten. De functie `gemiddelde` en de functie `graden` doen het werk.
 
-**a.** Draai het programma. Wat print het voor "ruw 236" en "ruw 172"? Klopt dat met opdracht 1 en met de slides?
+**a.** (traceren) Draai het programma. Wat print het voor "ruw 236" en "ruw 172"? Klopt dat met opdracht 1 en met de slides?
 
-**b.** De nagebootste kamer is 25 graden. Wat verwacht je dat de sensor ruw geeft? Kijk daarna naar de laatste regel van de uitvoer: hoeveel graden meet het programma, en hoeveel scheelt dat met 25?
+**b.** (uitleggen) De nagebootste kamer is 25 graden. Wat verwacht je dat de sensor ruw geeft? Kijk daarna naar de laatste regel van de uitvoer: hoeveel graden meet het programma, en hoeveel scheelt dat met 25?
 
-**c.** Vervang de twee lijsten door Noors metingen uit opdracht 2. Draai opnieuw en kijk wat `graden(206)` geeft. Welke regels moest je aanpassen en welke niet?
+**c.** (schrijven) Vervang de twee lijsten door Noors metingen uit opdracht 2. Draai opnieuw en kijk wat `graden(206)` geeft. Welke regels moest je aanpassen en welke niet?
 
-**d.** (extra) In de les stond `(ruw - 140) * 40 / 128` in de functie. In het bestand staat `RUW_0` en `RUW_40`. Waarom is dat handiger als je een andere sensor krijgt?
+**d.** (uitleggen, extra) In de les stond `(ruw - 140) * 40 / 128` in de functie. In het bestand staat `RUW_0` en `RUW_40`. Waarom is dat handiger als je een andere sensor krijgt?
 
 ## Opdracht 6: een sensor die niet recht loopt (vwo, huiswerk)
 

@@ -38,6 +38,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.11: de aanroep wordt vervangen door d
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is A: dubbel(5) wordt 10, die gaat in getal, en 10 + 1 is 11.
 Wie C kiest, haalt print en return door elkaar: deze functie heeft een return. Wie D kiest, telt eerst 1 op en verdubbelt dan.
+Tweede vraag mondeling, uit S.1: "Je schreef daar een toestand op, zoals WK | BG. Wat zegt zo'n toestand?" (wie er op dat moment waar staat: een momentopname). Vandaag tekenen we ook een momentopname: welke vakjes bestaan er op dit punt? Wie "de oplossing" zegt, vraag ik: "Was dat één moment, of de hele weg?"
 Brug: "Tijdens de aanroep zat er een 5 in het vakje x. Waar is dat vakje nu? Kan regel 5 erbij?" Laat de vraag hangen.
 -->
 
@@ -164,14 +165,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Voorspellen wat een functie buiten verandert
-- Een NameError bij een lokale variabele herstellen
-- Gegevens doorgeven met parameters en return
+- Voorspellen: uitvoer en de twee kaders tekenen
+- Herstellen: NameError met return en toekenning
+- Uitleggen: hoe een functie gegevens krijgt
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). De doelen komen bewust na de drie programma's: de leerlingen hebben de regel dan zelf gevonden.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: omdat elke functie zijn eigen vakjes heeft, kun je een functie gebruiken zonder te weten welke namen erin staan. Niets van binnen lekt naar buiten. Zo kunnen tien mensen aan één programma werken zonder elkaars variabelen te slopen.
 -->
 
@@ -206,6 +208,8 @@ const stappenA = [
 UITLEG stap 1 en VOORDOEN, hardop denken (0:12 tot 0:17). Eén nieuw idee: een functie krijgt bij de aanroep een eigen kader met vakjes, en dat kader verdwijnt als de functie klaar is.
 Dit is het eerste programma van het werkblad. Ik speel de computer, één klik per denkstap, de zinnen staan in het lesplan.
 Bij elke regel stel ik dezelfde vraag: "In welk kader ben ik nu?" Voor klik 4: "Waar komt dit vakje?" Voor klik 6: "Wat gebeurt er met het kader?"
+De klas let op welk kader actief is. Een leerling verklaart na klik 7 waarom leeftijd buiten nog 15 is.
+Verbinding: de code links en de kaders rechts zijn twee weergaven van dezelfde toestand.
 Na klik 4 staan er twee vakjes met dezelfde naam op het scherm. Dat is het hele idee: twee vakjes, twee plekken.
 Na klik 6: daarom gaf het tweede programma een NameError. Het vakje totaal zat in een kader dat al weg was.
 Woorden: een vakje in het kader is lokaal, een vakje van het hoofdprogramma is globaal.
@@ -269,6 +273,7 @@ const stappenB = [
 UITLEG stap 2 en VOORDOEN (0:19 tot 0:23). Eén nieuw idee: een parameter is ook een lokaal vakje. Er gaat een waarde in, geen vakje. De enige weg terug is return.
 Dit is het derde programma van het werkblad, nu gerepareerd: regel 3 is erbij gekomen, en op regel 6 staat score = ervoor.
 Voor klik 4: "Wat gaat er de functie in: het vakje score, of de 10?" Voor klik 5: "Verandert score nu?" Voor klik 7: "Wat blijft er over als het kader weg is?"
+De klas voorspelt vooraf wat score wordt en let op de waarde die het kader in gaat en eruit komt. Een leerling verklaart waarom x en score niet gelijk blijven. Verbinding met D1.2: de waarde gaat erin, geen draadje, net als bij b = a.
 Na klik 9: "Zonder regel 3 en zonder score = was de 11 samen met het kader verdwenen. Dat zagen jullie net: de score bleef 10."
 Vuistregel: een functie krijgt wat hij nodig heeft via zijn parameters, en geeft zijn uitkomst terug met return.
 -->
@@ -357,7 +362,7 @@ Een toekenning in een functie maakt altijd een eigen vakje.
 
 <!--
 UITLEG stap 3 (0:27 tot 0:29). Eén nieuw idee: lezen van een globale variabele kan, er iets in stoppen niet. Een regel met = in een functie maakt een lokaal vakje, ook als er buiten al een vakje met die naam is.
-Eerst voorspellen: "Wat print dit?" Hardop, dan klikken: 0. Dit is hetzelfde als het programma met leeftijd.
+Eerst voorspellen: "Wat print dit?" Hardop, dan klikken: 0. De klas let op het vakje dat bij de toekenning in de functie ontstaat; een leerling verklaart waarom punten 0 blijft. Dit is hetzelfde als het programma met leeftijd.
 Python heeft een woord om dit toch te doen: global. Dat gebruiken wij niet. Een functie die stiekem vakjes van het hoofdprogramma verandert, is niet te vertrouwen: je ziet aan de aanroep niet wat hij doet.
 Ook het kijken naar buiten van de vorige slide vermijd ik. Aan tel_op(10) zie je niet dat de uitkomst van bonus afhangt. Beter: tel_op(10, bonus).
 -->
@@ -402,14 +407,17 @@ Minder dan 80% goed: 1c samen op het bord met kaders, daarna pas zelfstandig wer
 
 # Nu jij: werk verder op het werkblad
 
-- Havo: opdracht 2 en 3
-- Vwo: bord, dan opdracht 3 en 5
-- Klaar? Opdracht 7
+- Havo: 2, 3. Vwo: bord, 3, 5
+- Alleen; eerste twee minuten zonder hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Opdracht 7. Ik kijk mee
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 4 goed ging.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 goed ging.
+Ik zeg de zes punten: wat (de route; opdracht 2, 3 en 5), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 7).
+Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 2a. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Havo begint meteen. De vwo-leerlingen komen drie minuten bij het bord voor de volgende slide en beginnen daarna aan opdracht 3 en 5.
 Opdracht 2 en 5 zijn op papier, opdracht 3 is op de computer. Ik loop na de vwo-instructie eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Veel gezien bij opdracht 3: wel return toevoegen, maar de waarde bij de aanroep niet opvangen. Dan blijft de NameError.
@@ -455,6 +463,7 @@ ZELFSTANDIG WERKEN, instructie voor vwo (0:36 tot 0:39). Alleen voor de vwo-groe
 Eén nieuw idee: als een functie een andere functie aanroept, komt er een kader bovenop. De kaders vormen een stapel: wat er het laatst bij kwam, gaat er het eerst weer af.
 Klik 6 is de klik waar het om gaat: twee bladwijzers, twee kaders. Klik 7 en 8: twee vakjes x met een verschillende waarde.
 Voor klik 10: "Naar welke bladwijzer ga ik terug?" De laatste.
+De klas let op de twee vakjes x; een leerling verklaart welke de bovenste functie gebruikt.
 Vooruitblik: een functie mag ook zichzelf aanroepen. Dan krijg je een stapel kaders van dezelfde functie. Dat heet recursie, en dat is les D1.28. Opdracht 5d laat er alvast een zien.
 -->
 
@@ -488,7 +497,7 @@ print(getal)
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1) 7. De functie maakt een eigen vakje getal in zijn kader; dat verdwijnt. Het vakje van het hoofdprogramma verandert niet. 2) Laat de functie de waarde teruggeven met return, en vang hem op bij de aanroep: totaal = bereken(). 3) Erin via parameters, eruit via return.
-Ik sorteer de briefjes na de les op vraag 1: wie 100 schrijft, krijgt bij de start van D1.13 nog één keer de twee kaders.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 1, dan zet ik aan het begin van D1.13 dit programma met de twee kaders op het bord.
 -->
 
 ---

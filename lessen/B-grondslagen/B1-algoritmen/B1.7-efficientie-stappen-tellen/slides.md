@@ -33,6 +33,8 @@ VOORKENNIS (0:00 tot 0:04). Ophalen uit B1.3. Iedereen schrijft, tegelijk omhoog
 Goed is A: één halvering extra maakt 2000 weer 1000.
 Wie C kiest, denkt lineair. Wie D kiest, verwart het met lineair zoeken. Wie B kiest, koppelt verdubbelen nog niet aan precies één halvering.
 Vervolgvraag: "En lineair zoeken, van 1000 naar 2000?" Schrijf op het bord: binair +1, lineair × 2.
+Tweede vraag mondeling, uit D1.8: "Hoe vaak draait de lus bij for i in range(5)?" (vijf keer: 0 tot en met 4). Tellen hoe vaak iets gebeurt, heb ik straks nodig bij de rondes van selection sort.
+Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 -->
 
 ---
@@ -46,6 +48,7 @@ clicks: 3
 <!--
 ONTDEKKEN (0:04 tot 0:11). Tweetallen, drie minuten: "Voorspel de kolom n = 160. Schrijf erbij hoe je dat deed."
 Nog geen woorden als lineair of kwadratisch. Hulpvragen: "Wat gebeurt er met A als n verdubbelt? Deel eens 190 door 45." "Lijkt C op iets wat je kent?"
+Zeg waarop de klas let: wat er met elke rij gebeurt als n verdubbelt. Een leerling verklaart hoe hij tot zijn voorspelling kwam.
 Klik 1: de kolom 160. Wie zat in de buurt? Hoe deed je het?
 Klik 2: wat verdubbelen doet: × 4, × 2, + 1.
 "Welke algoritmen ken je die zo groeien?" C is binair zoeken, B lineair zoeken. A: wie herkent 45 of 28? Klik 3: de namen.
@@ -70,15 +73,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Stappen in een verdubbeltabel invullen
-- Zien hoe het werk groeit, en waarom
-- Voorspellen welk algoritme wint bij grote n
+- Invullen: een verdubbeltabel afmaken
+- Uitleggen: de groei noemen, met één reden
+- Voorspellen: wie wint, door te verdubbelen
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). Waarom dit ertoe doet: de hoeveelheid gegevens groeit sneller dan computers sneller worden. Met een verdubbelproef zie je van tevoren wat er bij een miljoen getallen gebeurt, zonder een uur te wachten.
 Dit is de belofte uit B1.3: een slimmer idee levert meer op dan een snellere computer.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 -->
 
 ---
@@ -105,13 +109,14 @@ clicks: 4
 <Driehoek />
 
 <!--
-VOORDOEN, hardop denken (0:15 tot 0:21). Eerst: "B is twee keer zoveel, dat snap je wel. Maar waarom is A vier keer zoveel?"
+VOORDOEN, hardop denken (0:15 tot 0:21). Eerst: "B is twee keer zoveel, dat snap je wel. Maar waarom is A vier keer zoveel?" De klas voorspelt en let op de breedte en de hoogte van de driehoek.
 Klik 0: elke stip is één vergelijking en elke rij is één ronde. 7, 6, 5 ... samen 28.
 Klik 1: 16 getallen. Twee keer zo breed, en twee keer zoveel rondes: twee keer zo hoog. 120.
 Klik 2: onderin zit precies de driehoek van 8. Klik 3: rechtsboven zit er nog een.
 Klik 4: het vierkant van 8 × 8 = 64 is ruim twee driehoeken. Samen zijn het er ongeveer vier.
 De naam: vier keer zoveel bij twee keer zo groot heet kwadratisch, zoals de oppervlakte van een vierkant. Twee keer zoveel heet lineair.
 Vwo, één zin: 28 is 8 × 7 / 2, in het algemeen n(n − 1)/2, ongeveer de helft van n².
+Verbinding: de × 4 bij A in de tabel van het raadsel is nu een driehoek die twee keer zo breed en twee keer zo hoog is. Een leerling verklaart waarom het vier keer zoveel is.
 -->
 
 ---
@@ -145,6 +150,7 @@ Klik 1, binair zoeken: zo plat dat je hem bijna niet ziet.
 Klik 2, lineair zoeken: een rechte lijn, bij 1000 getallen 1000.
 Klik 3, selection sort: eerst voorspellen. Bij 45 getallen 990 vergelijkingen, bij 46 al 1035: uit beeld.
 Klik 4: bij n = 1000 zou de grafiek 500 keer zo hoog moeten zijn.
+Zeg waarop de klas let: de hoogte van elke lijn bij n = 1000. Na klik 3 verklaart een leerling waarom selection sort uit beeld verdwijnt.
 Slotzin: "Een snellere computer schuift de lijn een beetje, maar verandert de vorm niet."
 -->
 
@@ -216,13 +222,21 @@ Heeft minder dan 80% het goed, verdubbel dan de twee rijen samen op het bord.
 
 - Havo: opdracht 2, 3 en 4
 - Vwo: opdracht 2, 4 en 5
-- Klaar? Opdracht 7
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 7. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:47). Pas starten als controle 3 en 4 goed gingen. Ze werken op papier; een rekenmachine mag.
-Ik loop eerst langs de leerlingen die bij controle 4 antwoord B kozen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 2. Ik loop eerst langs de leerlingen die bij controle 4 antwoord B kozen en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Havo maakt van opdracht 3 onderdeel a tot en met d; 3e is huiswerk.
 Huiswerk havo: opdracht 3e en 6a (ongeveer 20 minuten). Vwo: opdracht 3, 6a en 6b (ongeveer 30 minuten).
 -->
@@ -238,7 +252,7 @@ Huiswerk havo: opdracht 3e en 6a (ongeveer 20 minuten). Vwo: opdracht 3, 6a en 6
 <!--
 EXIT-TICKET (0:47 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1000 en 2000; 10 en 11. Ongeveer 19 800 (precies 19 900), kwadratisch: twee keer zoveel rondes en elke ronde twee keer zo lang. K: 9600 tegen 20 480.
-Ik sorteer de briefjes op vraag 3: wie L kiest, kijkt nog naar het begin in plaats van naar de groei.
+Ik noteer per antwoord het percentage. Ik sorteer de briefjes op vraag 3: wie L kiest, kijkt nog naar het begin in plaats van naar de groei. Is bij vraag 1 of 2 minder dan 80% goed, dan begin ik B1.8 met één verdubbelvraag op het bord.
 -->
 
 ---

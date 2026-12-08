@@ -1,6 +1,6 @@
 # Antwoorden UX1.1: Wat voel je bij een app?
 
-## Opdracht 1
+## Opdracht 1 (T1)
 
 De vier verschillen en een voorbeeldgevoel (leerlingen mogen andere woorden gebruiken, als het maar een gevoel is):
 
@@ -13,7 +13,7 @@ De vier verschillen en een voorbeeldgevoel (leerlingen mogen andere woorden gebr
 
 Let op: een leerling die "A is beter" schrijft, noemt een oordeel. Vraag: "Wat voel je dan?". De boodschap van de foutmelding is in beide apps gelijk; het gaat om de woorden, niet om de inhoud.
 
-## Opdracht 2
+## Opdracht 2 (T1)
 
 | Klacht | Antwoord | Reden |
 | --- | --- | --- |
@@ -28,25 +28,25 @@ Twijfelgeval: f kan ook een bruikbaarheidsprobleem worden, als de leerling door 
 
 ## Opdracht 3
 
-Mogelijke ontwerpkeuzes: rustige, lichte kleuren; één vraag per scherm; grote letters; kalme, korte zinnen zonder uitroeptekens; geen geluid en geen bewegende plaatjes; steeds zichtbaar waar je bent en hoeveel stappen er nog zijn; tijd om te lezen (niets verdwijnt vanzelf).
+**Drie ontwerpkeuzes en het verwacht effect** (T2). Mogelijke ontwerpkeuzes: rustige, lichte kleuren; één vraag per scherm; grote letters; kalme, korte zinnen zonder uitroeptekens; geen geluid en geen bewegende plaatjes; steeds zichtbaar waar je bent en hoeveel stappen er nog zijn; tijd om te lezen (niets verdwijnt vanzelf).
 
 Voorbeeld verwacht effect: "Ik verwacht dat één vraag per scherm bij ouderen een gevoel van rust geeft." Controleer de vorm: keuze, bij wie, gevoel.
 
 Niet goed: "Ik maak een mooie app" (geen keuze), "Ouderen zijn dan blij" (geen keuze, andere gevoel dan gevraagd), "Felle kleuren" (past niet bij rust).
 
-Waarom verwachten en niet beloven: de gebruiker is niet te voorspellen; een gevoel hangt af van wie het ziet en van wat hij eerder meemaakte. Je kunt het wel toetsen: vraag gebruikers erna hoe zij zich voelden.
+**Waarom verwachten en niet beloven** (I): de gebruiker is niet te voorspellen; een gevoel hangt af van wie het ziet en van wat hij eerder meemaakte. Je kunt het wel toetsen: vraag gebruikers erna hoe zij zich voelden.
 
 ## Opdracht 4 (vwo)
 
-a. Daan: waarschijnlijk beloond, trots. Een kleine stap voelt als een succes.
+**a.** (T1) Daan: waarschijnlijk beloond, trots. Een kleine stap voelt als een succes.
 
-b. Sara: waarschijnlijk niets of een beetje ongeduld; zij spaart al jaren en de confetti voegt niets toe. Sommige gebruikers vinden het kinderachtig.
+**b.** (T1) Sara: waarschijnlijk niets of een beetje ongeduld; zij spaart al jaren en de confetti voegt niets toe. Sommige gebruikers vinden het kinderachtig.
 
-c. De ontwerper kiest de ontwerpkeuze, niet het gevoel. Het effect komt tot stand tussen de keuze en een bepaald persoon. Daarom schrijf je een verwacht effect op, bij een bepaalde groep.
+**c.** (I) De ontwerper kiest de ontwerpkeuze, niet het gevoel. Het effect komt tot stand tussen de keuze en een bepaald persoon. Daarom schrijf je een verwacht effect op, bij een bepaalde groep.
 
-d. Een goed antwoord noemt: twee groepen (bijvoorbeeld 20 beginners en 20 mensen die al lang sparen), dezelfde melding, daarna dezelfde vraag ("Hoe voelde je je bij deze melding? Geef een cijfer van 1 tot 5") en de gemiddelden of verdelingen vergelijken. Een eerlijke toets laat beide groepen dezelfde taak doen. Voorbeeld van een te zwakke aanpak: alleen aan Sara vragen, want dan heb je geen vergelijking.
+**d.** (I) Een goed antwoord noemt: twee groepen (bijvoorbeeld 20 beginners en 20 mensen die al lang sparen), dezelfde melding, daarna dezelfde vraag ("Hoe voelde je je bij deze melding? Geef een cijfer van 1 tot 5") en de gemiddelden of verdelingen vergelijken. Een eerlijke toets laat beide groepen dezelfde taak doen. Voorbeeld van een te zwakke aanpak: alleen aan Sara vragen, want dan heb je geen vergelijking.
 
-## Opdracht 5 (huiswerk)
+## Opdracht 5 (huiswerk) (T2)
 
 Eigen antwoorden. Controleer per keten:
 
@@ -57,10 +57,19 @@ Eigen antwoorden. Controleer per keten:
 
 ## Exit-ticket
 
-1. Bruikbaarheid gaat over of het lukt (snel, zonder fouten). Gebruikerservaring gaat ook over wat het met je doet. Twee apps kunnen even goed werken en door andere ontwerpkeuzes (toon, kleur, vorm) toch anders voelen. Telt goed: een zin die dat verschil noemt, met minstens één voorbeeld van een keuze.
-2. Eigen antwoord. Goed: een concrete keuze (bijvoorbeeld "de rode stip met een getal op het icoon") en een gevoel of reactie ("ik word onrustig tot ik hem weg heb"). Niet goed: "de app is leuk" of "ik vind het mooi".
-3. Bijvoorbeeld: rustige kleuren, een kalme stem of kalme woorden, langzame beweging, geen meldingen tijdens de sessie, veel witruimte. Niet goed: felle kleuren, snelle beweging, geluid dat opschrikt. Een leerling die erbij schrijft "ik verwacht" of "waarschijnlijk" laat zien dat hij het als verwachting ziet.
-4. Wat de leerling nog niet snapt. Sorteer en bepaal de start van UX1.2.
+**1.** (T1) Doel 1. Bruikbaarheid gaat over of het lukt (snel, zonder fouten). Gebruikerservaring gaat ook over wat het met je doet. Twee apps kunnen even goed werken en door andere ontwerpkeuzes (toon, kleur, vorm) toch anders voelen. Telt goed: een zin die dat verschil noemt, met minstens één voorbeeld van een keuze.
+
+Veelgemaakte foute antwoorden: "Een van de twee is mooier" (een oordeel, geen verschil in keuze); "Een app is stuk" (verwart bruikbaarheid met gebruikerservaring); alleen "ze zien er anders uit" zonder keuze te noemen.
+
+**2.** (T2) Doel 2. Eigen antwoord. Goed: een concrete keuze (bijvoorbeeld "de rode stip met een getal op het icoon") en een gevoel of reactie ("ik word onrustig tot ik hem weg heb"). Niet goed: "de app is leuk" of "ik vind het mooi".
+
+Veelgemaakte foute antwoorden: een oordeel zonder keuze ("de app is leuk"); een keuze zonder effect ("de knop is groen"); een effect zonder keuze ("ik word er blij van").
+
+**3.** (T2) Doel 3. Bijvoorbeeld: rustige kleuren, een kalme stem of kalme woorden, langzame beweging, geen meldingen tijdens de sessie, veel witruimte. Niet goed: felle kleuren, snelle beweging, geluid dat opschrikt. Een leerling die erbij schrijft "ik verwacht" of "waarschijnlijk" laat zien dat hij het als verwacht effect ziet.
+
+Veelgemaakte foute antwoorden: een keuze die "leuk" is maar niet rustig (een grapje, een geluidje, felle kleuren); alleen een gevoel noemen ("dat het rustig is") zonder keuze.
+
+**4.** Wat de leerling nog niet snapt. Sorteer en kijk of er een patroon is voor UX1.2. Geen label: dit is geen toetsvraag.
 
 ## Antwoorden op de controlemomenten
 

@@ -18,13 +18,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. bij een sensor zeggen of hij digitaal (twee waarden) of analoog (veel waarden) is, en het bereik van `read_analog()` en `read_light_level()` noemen;
-2. met een drempel in een `if` van een sensorgetal een besluit maken, en voorspellen wat er gebeurt als het getal gelijk is aan de drempel;
-3. een ruwe sensorwaarde omrekenen naar procent, met de hand en in Python.
+1. bij een sensor **bepalen** of hij digitaal (twee waarden) of analoog (veel waarden) is, en het bereik van `read_analog()` en `read_light_level()` noemen (begrijpen). Je laat het zien door bij vijf sensoren digitaal of analoog en het bereik op te schrijven;
+2. met een drempel in een `if` van een sensorgetal een besluit maken, en **voorspellen** wat er gebeurt als het getal gelijk is aan de drempel (toepassen). Je laat het zien door bij een drempel en een meting op te schrijven of de lamp aan of uit is;
+3. een ruwe sensorwaarde **omrekenen** naar procent, met de hand en in Python (toepassen). Je laat het zien door een gegeven waarde om te rekenen en de berekening op te schrijven.
 
 Waarom dit ertoe doet: een computer begrijpt alleen getallen. Elke sensor, van een thermostaat tot een telefoon, geeft er één. Wat dat getal betekent, en welke grens een besluit maakt, bepaal jij. Zonder dit stuur je alleen op een gok.
 
-De doelen komen op slide 6, na het kiezen van een grens. Dat is een bewuste keuze: de leerlingen ontdekken dat er geen "goed getal" is, daarna geef ik het een naam en zeg ik wat ze ermee gaan kunnen.
+De doelen komen op slide 6, na het kiezen van een grens. Dat is een bewuste keuze: de leerlingen ontdekken dat er geen "goed getal" is, daarna geef ik het een naam en zeg ik wat ze ermee gaan kunnen. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -32,7 +32,7 @@ Tijden: 4 + 8 + 1 + 5 + 5 + 7 + 6 + 10 + 4 = 50 minuten.
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Vraag over de sensor van een nachtlamp, wisbordjes | Schrijft een letter, steekt op |
+| 0:00 | Voorkennis activeren | 2 | Traceervraag over het knopprogramma, wisbordjes, drie mondelinge vragen | Schrijft een letter, steekt op |
 | 0:04 | Ontdekken | 3, 4, 5 | Dag aan lichtmetingen, "onder welk getal gaat de lamp aan?", schuif voor de grens | Schrijft een getal op, ziet wat het gevolg is |
 | 0:12 | Leerdoelen | 6 | Benoemt de drie doelen en het waarom | Luistert |
 | 0:13 | Uitleg stap 1 en controle 1 | 7, 8 | De drempel in code, wisbordvraag over het randgeval | Voorspelt, schrijft, steekt op |
@@ -42,18 +42,23 @@ Tijden: 4 + 8 + 1 + 5 + 5 + 7 + 6 + 10 + 4 = 50 minuten.
 | 0:36 | Zelfstandig werken | 15 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:46 | Afsluiting | 16, 17 | Exit-ticket, vooruitblik | Vult briefje in |
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 7: 4 minuten, met een klik per denkstap. Daarna beantwoordt de klas slide 8.
+
 Loopt de les uit: sla slide 9 en 10 samen in één minuut af (de leerlingen lezen de bereiken zelf van het scherm; doel 1 komt dan terug in het exit-ticket) en maak opdracht 3b en 4 huiswerk. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
-**Slide 2, 4 minuten.** Eén ophaalvraag uit M1.1: een nachtlamp gaat aan als het donker wordt; wat is de sensor? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
+**Slide 2, 4 minuten.** Eén ophaalvraag uit M1.1, als traceervraag: knop A is niet ingedrukt, wat zie je op het display? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
 
-- Goed antwoord: B (de lichtsensor).
-- Wie A kiest (de lamp), noemt de actuator.
-- Wie C kiest (het donker), noemt wat de sensor merkt, niet het onderdeel.
-- Wie D kiest (het besluit), noemt wat in de microcontroller zit.
-- Zaten bij het exit-ticket van M1.1 veel fouten in vraag 3 (de knopregel)? Zet dan eerst `if button_a.is_pressed():` op het bord en vraag waar de haakjes en de dubbele punt horen. Dat kost één minuut.
-- Vervolgvraag mondeling: "Wat geeft de sensor aan de computer door?" Laat de klas zoeken. Het antwoord is een getal; dat is de les van vandaag.
+- Goed antwoord: B (leeg): `is_pressed()` is onwaar, dus de `else` draait.
+- Wie A kiest (blij gezicht), leest de `if` als "altijd".
+- Wie C kiest (foutmelding), ziet geen fout: de code is goed, alleen de knop is los.
+- Wie D kiest (verdrietig), haalt het gezicht uit M1.1 erbij dat hier niet in staat.
+- Wat een fout antwoord zegt: wie dit niet kan nalopen, kan straks de drempel in een `if` niet lezen. Dan doe ik bij slide 7 extra tijd per regel.
+- Vraag, mondeling: "Een nachtlamp gaat aan als het donker wordt. Wat is de sensor en wat de actuator?" (de lichtsensor en de lamp, M1.1). Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
+- Ophaalvraag uit D1.4, mondeling: "Wat geeft `7 / 2` in Python?" (3,5; delen met `/` geeft een kommagetal). Dat heb ik bij het omrekenen op slide 12 nodig. Een fout antwoord (3) betekent dat `/` en `//` nog door elkaar lopen.
+- Zaten bij het exit-ticket van M1.1 veel fouten in vraag 3 (de knopregel)? Zet dan eerst `if button_a.is_pressed():` op het bord en vraag waar de haakjes en de dubbele punt horen. Dat kost één minuut. Zaten er veel fouten in vraag 1 of 2? Vraag dan bij de nachtlamp ook naar de actuator en laat een leerling een sensor van de micro:bit noemen.
+- Vervolgvraag mondeling: "Een knop geeft ja of nee. Wat geeft een lichtsensor aan de computer door?" Laat de klas zoeken. Het antwoord is een getal; dat is de les van vandaag.
 
 ## Uitleg in kleine stappen
 
@@ -72,11 +77,15 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 2. Slide 4: de schuif is de grens, de gele staafjes zijn de uren waarop de lamp aan zou gaan. Ik zet de schuif op de getallen van de klas, een voor een, en vraag steeds: "Is dit wat jullie wilden?" Bij 20 gaat de lamp laat aan. Bij 100 gaat hij ook om 13 uur aan, midden op de dag, want er trok een wolk voorbij (95). Bij 150 brandt hij al om 8 uur.
 3. De klas zegt: "Er is niet één goed getal; het hangt ervan af wat je wilt." Pas dan slide 5: "Een getal is geen oordeel. Jij kiest de drempel."
 
+**Demo's.** Op slide 3 voorspelt de klas een grens, op slide 4 de uitkomst bij een grens. De klas let op welke uren geel worden. Een leerling verklaart waarom de lamp bij 100 om 13 uur aan gaat: het getal klopt, de grens maakt het besluit. Op slide 11 voorspelt de klas het procent bij 512, let ze op wat de uitvoer doet bij een andere schuifstand, en verklaart een leerling hoe 512 bij 50 komt.
+
+**Verbinding:** op slide 7 wijs ik bij `licht < DREMPEL` de schuif van slide 4 aan: dezelfde grens in twee weergaven, de schuif en de code (van weergave naar weergave). Bij slide 12 koppel ik de formule aan de schaal van slide 11.
+
 Ik zeg tot slide 5 niets over de term drempel. Vragen die helpen: "Waarom 20? Waarom 100?", "Is dit een fout van de sensor, of van de grens?" (de grens; het getal om 13 uur klopt gewoon).
 
 ## Voordoen (hardop denken)
 
-**Slide 7, 4 minuten.** De drempel in code, één klik per denkstap.
+**Slide 7, 4 minuten.** De drempel in code, één klik per denkstap. Ik loop de code regel voor regel na en noem de waarden hardop: bij `licht` 80 en `DREMPEL` 100 is `80 < 100` waar, dus het hartje. Haakt een leerling af, dan ga ik een klik terug en laat ik een leerling de regel in eigen woorden zeggen voordat ik doorga.
 
 | Klik | Wat ik zeg |
 | --- | --- |
@@ -99,7 +108,7 @@ Ik zeg erbij: "Waarde gedeeld door het maximum is een deel van het geheel. Keer 
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -113,6 +122,7 @@ Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 - Ik doe: ik voeg `print(licht)` toe aan het programma van slide 7, start het en laat zien waar de uitvoer verschijnt (micro:bit: seriële console in de editor, nakijken, zie Materiaal; simulatie: in de gewone uitvoer).
 - Wij doen: één tweetal laat zijn getal zien, eerst zonder en dan met de hand op het display (op de micro:bit). In de simulatie geeft `sim.wereld.licht` een vaste reeks; dan lezen we samen een paar getallen uit de uitvoer.
 - Jij doet: iedereen meet en schrijft het getal op het wisbordje, met de hand erop. Controle 4: op mijn teken omhoog. Daarna kiest ieder een drempel tussen het donkerste en het lichtste getal.
+- Tweetallen: ik stel ze samen en leg uit waarom. De bestuurder typt en zegt wat hij doet, de navigator denkt mee en let op fouten. Ze wisselen na ongeveer vijf minuten.
 
 Wat de foute antwoorden betekenen:
 
@@ -130,20 +140,29 @@ Wat de foute antwoorden betekenen:
 
 **Slide 15, 10 minuten.** Alleen starten als moment 3 en 4 goed gingen. Anders eerst opdracht 3 klassikaal en de tijd voor zelfstandig werken inkorten.
 
+De instructie telt mee in de tien minuten en staat ook op de slide:
+
+- Wat: opdracht 1 tot en met 4 voor iedereen; thuis havo opdracht 5, vwo opdracht 6.
+- Hoe: alleen, behalve opdracht 1c in je tweetal. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: tien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Opdracht 5 of 6 en wat niet af is, doe je thuis.
+- Klaar: opdracht 5 of 6.
+
 Budget (de computer en de editor staan al aan vanaf de begeleide inoefening):
 
-| Opdracht | Inhoud | Minuten | Havo | Vwo |
-| --- | --- | --- | --- | --- |
-| 1a, 1b | De dag met drempel 100 en een eigen drempel (1c is de meting in de begeleide inoefening; de simulatieregels en de vraag naar de tijden zijn extra) | 3 | in de les | in de les |
-| 2 | Vijf sensoren: digitaal of analoog, met bereik | 1 | in de les | in de les |
-| 3a, 3c | Omrekentabel en een losse som | 3 | in de les | in de les |
-| 3b, 4 | De functies `naar_procent` en `lamp_aan` schrijven en testen | 3 | begin in de les | begin in de les |
-| 5 | Een andere eenheid: graden uit een ruwe waarde | 10 | huiswerk | extra |
-| 6 | Hoe fijn is een stap? Het aantal bits en de stapgrootte | 10 | extra | huiswerk |
+| Opdracht | Soort | Inhoud | Minuten | Havo | Vwo |
+| --- | --- | --- | --- | --- | --- |
+| 1a, 1b | vastzetting | De dag met drempel 100 en een eigen drempel (1c is de meting in de begeleide inoefening; de simulatieregels en de vraag naar de tijden zijn extra) | 3 | in de les | in de les |
+| 2 | vastzetting | Vijf sensoren: digitaal of analoog, met bereik | 1 | in de les | in de les |
+| 3a, 3c | vastzetting | Omrekentabel en een losse som | 3 | in de les | in de les |
+| 3b, 4 | synthese | De functies `naar_procent` en `lamp_aan` schrijven en testen | 3 | begin in de les | begin in de les |
+| 5 | verdieping | Een andere eenheid: graden uit een ruwe waarde | 10 | huiswerk | extra |
+| 6 | verdieping | Hoe fijn is een stap? Het aantal bits en de stapgrootte | 10 | extra | huiswerk |
 
 Huiswerk: havo ongeveer 10 minuten (opdracht 5), vwo ongeveer 10 minuten (opdracht 6). Wie opdracht 3b of 4 niet af heeft, maakt die eerst af (ongeveer 8 minuten erbij).
 
-Ik loop eerst langs de tweetallen die bij de wisbordjes twijfelden. Opdracht 3b en 4 kunnen op elke computer met Python; alleen 1c gebruikt de micro:bit of de simulatie.
+Ik loop eerst langs de tweetallen die bij de wisbordjes twijfelden. Wie bij moment 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 1b, de makkelijkste. Opdracht 3b en 4 kunnen op elke computer met Python; alleen 1c gebruikt de micro:bit of de simulatie. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 1 en 2 vraag ik "Wat is je volgende stap?", bij 3 en 4 "Hoe controleer je dat?".
 
 ## Afsluiting (exit-ticket)
 
@@ -153,7 +172,7 @@ Ik loop eerst langs de tweetallen die bij de wisbordjes twijfelden. Opdracht 3b 
 2. `DREMPEL` is 60 en de sensor geeft 59. Lamp aan of uit? Waarom? (doel 2; antwoord: aan, want 59 < 60 is waar)
 3. De sensor geeft 1023. Hoeveel procent is dat? (doel 3; antwoord: 100)
 
-Na de les sorteer ik de briefjes op vraag 2. Bij veel fouten begin ik M1.3 met één herhaling van `<` en `<=`.
+Na de les noteer ik per vraag het percentage: goed … %, fout … %. Is minder dan 80% goed bij vraag 2, dan begin ik M1.3 met één herhaling van `<` en `<=`. Is het bij vraag 3 minder dan 80%, dan begin ik M1.3 met één omrekenvoorbeeld.
 
 Slide 17 is de vooruitblik: nu is de wereld een getal. Hoe maak je van een getal licht, geluid of beweging? Dat is M1.3.
 
@@ -166,14 +185,20 @@ Slide 17 is de vooruitblik: nu is de wereld een getal. Hoe maak je van een getal
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Het sensorgetal is zelf het besluit of "de" waarheid | Leerling zoekt "het goede getal" voor een grens | Slide 4: dezelfde getallen, een andere grens, een ander gedrag |
-| `<` en `<=` doen hetzelfde | Antwoord A bij moment 1 | `<` en `<=` onder elkaar, met 100 als voorbeeld |
-| Een sensor geeft altijd 0 tot 100 | Leerling kent de procentschaal van het scherm | Slide 9: elke sensor heeft een eigen bereik, daarom rekenen we om |
-| Omrekenen is delen door 10 of 100 | Antwoord B bij moment 3 | Teken de schaal van 0 tot 1023 en zet er 256 en 512 op |
-| De lichtsensor is een apart onderdeel | Zoekt het ding op het bord | Het display meet zelf licht met zijn lampjes (nakijken, zie Materiaal) |
-| Een groter getal betekent iets "beters" | Verwart licht en donker | Het getal is hoger bij meer licht; de richting is een afspraak van de sensor |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Drempel | drempel | Het getal waarbij een besluit omslaat | `DREMPEL = 100` in `licht < DREMPEL` | Het getal dat de sensor geeft |
+| Digitaal | digitaal | Een sensor met twee waarden | `button_a.is_pressed()`: `True` of `False` | `pin0.read_analog()` |
+| Analoog | analoog | Een sensor met een heel bereik aan waarden | `pin0.read_analog()`: 0 tot en met 1023 | `pin0.read_digital()` |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Het sensorgetal is zelf het besluit of "de" waarheid | Leerling zoekt "het goede getal" voor een grens | Slide 3 en 4: de klas kiest eerst zelf een grens | Slide 4: dezelfde getallen, een andere grens, een ander gedrag | Hypothese |
+| `<` en `<=` doen hetzelfde | Antwoord A bij moment 1 | Controle 1 vraagt naar het getal gelijk aan de drempel | `<` en `<=` onder elkaar, met 100 als voorbeeld | Hypothese |
+| Een sensor geeft altijd 0 tot 100 | Leerling kent de procentschaal van het scherm | Slide 9 toont per sensor een eigen bereik | Slide 9: elke sensor heeft een eigen bereik, daarom rekenen we om | Hypothese |
+| Omrekenen is delen door 10 of 100 | Antwoord B bij moment 3 | Slide 11: eerst voorspellen bij 512 | Teken de schaal van 0 tot 1023 en zet er 256 en 512 op | Hypothese |
+| De lichtsensor is een apart onderdeel | Zoekt het ding op het bord | Ik zeg bij slide 7 dat het display zelf licht meet | Het display meet zelf licht met zijn lampjes (nakijken, zie Materiaal) | Hypothese |
+| Een groter getal betekent iets "beters" | Verwart licht en donker | De dag op slide 3 laat zien dat 0 donker is en 255 fel | Het getal is hoger bij meer licht; de richting is een afspraak van de sensor | Hypothese |
 
 ## Materiaal
 
@@ -183,7 +208,8 @@ Slide 17 is de vooruitblik: nu is de wereld een getal. Hoe maak je van een getal
 - Micro:bits met USB-kabels, of computers met `start.py` en `sim_microbit.py` uit M1.1 (`materiaal/` van M1.1). Een draaiknop (potmeter) op pin0 is een mooi extra, maar niet nodig: de les werkt met de lichtsensor van het display.
 - De simulatie voor de docent (`MicrobitSim`, slide 11) en de afspraken over de Python-simulatie staan in het lesplan van M1.1. Dit deck laadt `MicrobitSim.vue` uit de map van M1.1.
 - Slide 3, 4 en 11 zijn interactief of tonen een schuif en hangen niet aan het kliknummer: bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
-- Eigen onderdeel: `components/DrempelDag.vue` (een dag aan metingen met een schuif voor de grens; de uitkomst klopt met opdracht 1 en antwoorden).
+- Eigen onderdeel: `components/DrempelDag.vue` (een dag aan metingen met een schuif voor de grens; de uitkomst klopt met opdracht 1 en antwoorden). Het dient doel 2: de klas ziet wat een grens met het besluit doet.
+- De micro:bit of de simulatie dient doel 2 en 3 (zelf een getal meten en een drempel kiezen); `MicrobitSim` op slide 11 dient doel 3.
 - De dag aan lichtmetingen is verzonnen (24 getallen, met een wolk om 13 uur) en geen echte meting.
 - nakijken: voor een echte micro:bit gelden deze punten. Het bereik van `display.read_light_level()` (0 tot 255) en van `pin0.read_analog()` (0 tot 1023) staat in de MicroPython-documentatie van de micro:bit (microbit-micropython.readthedocs.io); controleer ze voor jouw type. Of het display tegelijk als lamp en als lichtsensor werkt: bij flikkeren neemt de leerling `print(licht)` in plaats van het hartje. `print` gaat op de micro:bit naar de seriële console van de editor (in python.microbit.org te openen; controleer hoe in jouw versie).
 - Python 3.11 of nieuwer. De les toont geen foutmeldingen, dus er is geen verschil met oudere versies.

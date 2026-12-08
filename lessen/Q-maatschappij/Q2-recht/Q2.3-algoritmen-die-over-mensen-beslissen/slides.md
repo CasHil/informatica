@@ -33,6 +33,7 @@ Schrijf de letter op je wisbordje.
 VOORKENNIS (0:00 tot 0:03). Ophalen uit I2.6: een kolom weghalen haalt het vooroordeel niet weg, want een andere kolom (postcode, club, school) verraadt de wijk.
 Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: A. Wie B kiest, denkt dat bias een storing is. Wie C kiest, verwart bias met te weinig gegevens. Wie D kiest, geeft de computer een eigen wil.
+Mondelinge ophaalvraag uit F3.2 (andere unit): "Welk recht uit de AVG geeft je de kans om te zien welke gegevens een organisatie van je heeft?" Goed: inzage. Ik wacht minstens drie seconden, kies een leerling met een naamstokje en laat een tweede leerling het in eigen woorden herhalen. Inzage komt terug op slide 12.
 Brugzin: "In I2.6 ging het erom dat het misgaat. Vandaag: wat mag de burger daarna eisen?"
 Ook uit I2.6: bij grote gevolgen moet een mens kunnen nakijken en herstellen (risicoklasse hoog). Dat is de aanloop naar slide 7.
 -->
@@ -60,6 +61,7 @@ Eerst speel ik de burger: één aanvraag, één uitkomst. Daarna mogen jullie on
 <!--
 ONTDEKKEN (0:04 tot 0:11). Bedien deze slide in het venster dat de klas ziet. Het beeld hangt niet aan het kliknummer.
 Stap 1, modus Burger (2 minuten): zet 2 verhuizingen, wisselend inkomen, wijk Zuid, geen fout en klik "Beoordeel". Uitkomst: extra controle. Meer zien ze niet.
+Waar let de klas op: welk kenmerk de uitkomst verandert. Een leerling verklaart waarom dezelfde aanvraag in Zuid anders uitvalt dan in Noord.
 Vraag in tweetallen: "Waarom wordt Noor gecontroleerd? Schrijf je gok op." Laat twee gokken horen.
 Stap 2, modus Onderzoeker (5 minuten): de klas dicteert aanvragen. Vraag steeds: "Wat verander je, en wat verwacht je?" Verander één ding tegelijk. Goede reeks: 2 verhuizingen, wisselend, Noord (score 40, geen controle); dezelfde aanvraag in Zuid (65, controle); 0 verhuizingen, vast, Zuid (25).
 De klas ontdekt: wijk Zuid telt zwaar, en dezelfde persoon in een andere wijk krijgt een andere uitkomst. Alleen onbeperkt proberen laat je dat zien.
@@ -88,15 +90,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Bepalen of een mens echt meebeslist
-- Beoordelen of een afwijzing genoeg uitlegt
-- Herstelroutes en de verantwoordelijke noemen
+- Bepalen: beslist een mens echt mee?
+- Beoordelen: beantwoordt de brief de vier vragen?
+- Noemen: vier stappen en de verantwoordelijke
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). Ze komen na de ontdekking: jullie hebben zelf gezien dat de burger blind is.
 Waarom dit ertoe doet: steeds meer overheden en bedrijven laten systemen over mensen meebeslissen. Wie de regels kent, kan eisen dat er een mens meekijkt, dat het besluit uit te leggen is en dat er een weg terug is. Het hoort ook bij het examen: juridische aspecten analyseren.
+Per doel een werkwoord en hoe je het laat zien: bepalen (bij een beschrijving ja of nee met een reden), beoordelen (per brief zeggen welke van de vier vragen beantwoord wordt) en noemen (de vier stappen en de verantwoordelijke opschrijven). Dat zijn de criteria.
 Controle: doel 1 bij controle 1, doel 2 bij controle 2, doel 3 bij controle 3 en 4. Alles komt terug in het exit-ticket.
 -->
 
@@ -110,7 +113,7 @@ clicks: 4
 
 <!--
 UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: een mens in de keten maakt het besluit nog niet menselijk.
-Voor elke klik: iedereen schrijft op het wisbordje "ja" of "nee" op de vraag "uitsluitend geautomatiseerd?" Steek tegelijk op, dan klik ik.
+Voor elke klik: iedereen schrijft op het wisbordje "ja" of "nee" op de vraag "uitsluitend geautomatiseerd?" Steek tegelijk op, dan klik ik. Waar let de klas op: of de mens echt kan afwijken. Na lijn 2 verklaart een leerling waarom de stempel niet telt.
 Lijn 1: zonder mens, dus ja. Lijn 2: een medewerker die in 3 seconden akkoord klikt, geen dossier ziet en niet kan afwijken, stempelt alleen: ook ja. Lijn 3: een mens die het dossier leest en mag afwijken beslist echt mee: nee.
 Betekenisvol meebeslissen: de mens heeft de bevoegdheid om af te wijken, de informatie en de tijd. Zeg: "Als een mens in de praktijk altijd het systeem volgt, telt hij niet."
 Klik 4: AVG artikel 22, het recht om niet alleen aan een systeem te worden onderworpen als het besluit grote gevolgen heeft (rechtsgevolg of anderszins aanmerkelijk). Uitzonderingen (nodig voor een overeenkomst, toegestaan bij wet, uitdrukkelijke toestemming) komen alleen voor het vwo-werkblad terug; zeg ze hardop, zet ze niet op de slide.
@@ -285,13 +288,21 @@ Minder dan 80% goed: werkblad opdracht 1a samen doen voor je ze laat beginnen.
 
 - Basis: opdracht 1 en 2
 - Verdieping: opdracht 1 en 5
-- Klaar? Opdracht 3
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 3. Ik kijk tijdens het rondlopen mee.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 3 en 4 goed gingen. Anders eerst opdracht 1a klassikaal en het zelfstandig werken inkorten tot 7 minuten.
-Ik loop rond en begin bij wie bij controle 3 of 4 twijfelde.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 3 is huiswerk) en klaar (opdracht 3).
+Ik loop rond, begin bij wie bij controle 3 of 4 twijfelde en vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Alles is op papier; geen computer nodig. Opdracht 4 (Python) is huiswerk voor de verdieping.
 -->
 
@@ -307,7 +318,7 @@ Alles is op papier; geen computer nodig. Opdracht 4 (Python) is huiswerk voor de
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Vraag 1 hoort bij doel 1, vraag 2 bij doel 2, vraag 3 bij doel 3.
 Antwoorden: 1 als de mens alleen afstempelt: geen bevoegdheid om af te wijken, geen dossier, geen tijd. 2 twee van: wie besliste, welke feiten telden mee, hoe zwaar telde elk feit, wat de burger kan doen. 3 de organisatie die het systeem inzet; de burger kan uitleg of inzage vragen, bezwaar maken, naar de rechter, of een klacht indienen bij de Autoriteit Persoonsgegevens.
-Ik sorteer de briefjes op vraag 3. Wie "de leverancier" of "het algoritme" schrijft, krijgt een kort voorbeeld bij de start van de volgende les.
+Ik sorteer de briefjes op vraag 3 en noteer per antwoord het percentage. Wie "de leverancier" of "het algoritme" schrijft, krijgt een kort voorbeeld schriftelijk terug op het briefje, aan het begin van Q3.1 (die les begint met een ophaalvraag uit F3.1).
 -->
 
 ---

@@ -7,6 +7,8 @@ Dit is de eindopdracht van thema UX. Je levert in: je dossier uit UX2.2 tot en m
 
 Havo: drie verantwoorde keuzes. Vwo: vier.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Zo verantwoord je één keuze
 
 Een verantwoording heeft vier delen, met drie schakels erin: effect, gebruiker, bewijs.

@@ -18,13 +18,13 @@ Aanname: F1.1 en F1.2 zijn gegeven en de leerlingen hebben de vuistregelkaart va
 
 Aan het eind van deze les kan de leerling:
 
-1. een interface met de tien vuistregels doorlopen en elk gevonden probleem noteren in drie delen (wat deed ik, wat verwachtte ik, wat gebeurde er) met het nummer van een vuistregel;
-2. de ernst van een probleem bepalen op een schaal van 1 tot 4 met de vragen: hoe vaak, hoe erg, te omzeilen;
-3. een verbetering schetsen die het probleem zelf oplost, en beschrijven in drie delen: het probleem, wat er verandert, wat de gebruiker ziet.
+1. een interface met de tien vuistregels doorlopen en elk gevonden probleem **noteren** in drie delen (wat deed ik, wat verwachtte ik, wat gebeurde er) met het nummer van een vuistregel (toepassen). Je laat het zien door elk probleem in drie delen met een regelnummer op te schrijven;
+2. de ernst van een probleem **bepalen** op een schaal van 1 tot 4 met de vragen: hoe vaak, hoe erg, te omzeilen (toepassen). Je laat het zien door bij elk probleem een cijfer met een reden op te schrijven;
+3. een verbetering **schetsen** die het probleem zelf oplost, en beschrijven in drie delen: het probleem, wat er verandert, wat de gebruiker ziet (creëren). Je laat het zien door een schets met labels en de drie delen te maken.
 
 Waarom dit ertoe doet: een ontwerper heeft weinig tijd en geld en kan niet alles tegelijk verbeteren. Een goede beoordeling zegt welk probleem er is, hoe erg het is en hoe het beter kan. Daarmee wordt "dit is raar" een bruikbaar advies. Dit is wat eindterm F1 vraagt (evalueren met heuristieken) en het ontwerpen van A1.
 
-De doelen komen op slide 7, na de ontdekking. Dat is een bewuste keuze: de leerlingen hebben dan zelf gemerkt dat een beoordelaar niet alles vindt en dat de klas het niet eens is over welk probleem eerst moet.
+De doelen komen op slide 7, na de ontdekking. Dat is een bewuste keuze: de leerlingen hebben dan zelf gemerkt dat een beoordelaar niet alles vindt en dat de klas het niet eens is over welk probleem eerst moet. De slide toont per doel het werkwoord en het criterium. Doel 1 wordt gecontroleerd bij moment 1 en in vraag 1 van het exit-ticket, doel 2 bij moment 2 tot en met 4 en in vraag 2, doel 3 bij moment 5 en in vraag 3.
 
 Vaste woorden in deze les: **beoordelen** (een interface doorlopen en problemen zoeken), **heuristische evaluatie** (beoordelen met vuistregels, één keer genoemd), **ernst** (hoe erg een probleem is, cijfer 1 tot 4), **verbetering** en **schets**. De woorden en regels uit F1.2 blijven gelijk.
 
@@ -49,9 +49,11 @@ Vaste woorden in deze les: **beoordelen** (een interface doorlopen en problemen 
 | 0:29 | Zelfstandig werken | 16 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route (wordt beoordeeld) |
 | 0:44 | Afsluiting | 17, 18 | Exit-ticket, werkblad ophalen | Vult briefje in, levert in |
 
-Tijdsom: 3 + 3 + 3 + 3 + 1 + 1 + 1 + 1 + 1 + 1 + 3 + 4 + 3 + 1 + 15 + 4 + 2 = 50 minuten.
+Samen: 3 + 3 + 3 + 3 + 1 + 1 + 1 + 1 + 1 + 1 + 3 + 4 + 3 + 1 + 15 + 4 + 2 = 50 minuten.
 
 Loopt de les uit: sla de ophaalvraag over als de klas F1.2 net had (bespaart 2 minuten), kort de ontdekfase in door slide 6 mondeling te doen (1 minuut) en kort het zelfstandig werken in tot 12 minuten; opdracht 3 (de schets) blijft, een van de problemen uit opdracht 2 wordt huiswerk. Sla controle 1 en 5 en het exit-ticket niet over: ze toetsen doel 1 en 3.
+
+Het langste stuk uitleg achter elkaar is het voordoen op slide 12: 3 minuten, met bij elke vraag een stem van de klas.
 
 ## Voorkennis activeren
 
@@ -62,6 +64,7 @@ Loopt de les uit: sla de ophaalvraag over als de klas F1.2 net had (bespaart 2 m
 - Wie B kiest, kijkt naar het scherm in plaats van naar de actie.
 - Wie D kiest, verwart terug kunnen met snel zijn.
 - Vervolgvraag, mondeling: "Welke regel past bij Fout 17?" (regel 9). Brug: "Vorige les kregen jullie het probleem. Vandaag zoeken jullie zelf de problemen in een hele app."
+- Tweede vraag, mondeling, uit D2.6 (een eerdere unit): "Welke drie dingen staan in een opmerking waar de maker iets mee kan?" Goed: waar (de regel), wat ik merkte en een voorstel. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Een tweede leerling herhaalt het antwoord in eigen woorden. Ik laat het open staan: vandaag schrijven ze zo'n opmerking over een app in plaats van over code.
 - Vorige les beloofde ik extra aandacht voor regel 5 en 9 als de exit-tickets van F1.2 daar om vroegen: heb ik die gezien, dan gebruik ik bij de voordoen en bij controle 5 vooral Mand legen (regel 3 en 5) en Fout E-12 (regel 9).
 
 ## Uitleg in kleine stappen
@@ -74,11 +77,14 @@ Loopt de les uit: sla de ophaalvraag over als de klas F1.2 net had (bespaart 2 m
 | 3 | 11 | De schaal van 1 (cosmetisch) tot 4 (ramp) | De schaal van 0 tot 4 van Nielsen; hier begint hij bij 1 |
 | 4 | 14 | Een verbetering lost het probleem zelf op en heeft drie delen | Ontwerpen van een hele nieuwe app, gebruikerstests (P.10) |
 
+**Verbinding:** op slide 8 zeg ik dat de klacht in drie delen uit F1.1 en de tien regels uit F1.2 nu samenkomen in één beoordeling (van de vorige lessen naar vandaag). Op slide 10 koppel ik de woorden van de klas op het bord van slide 6 aan de drie vragen voor de ernst.
+
 **Ontdekken (slide 3 tot en met 6, 10 minuten).**
 
 1. De app (3 minuten, slide 3). Pauzehap is een verzonnen bestel-app van een schoolkantine met vier schermen. Een leerling doet de taak "bestel een tosti en haal hem om 10:25 op" op het scherm dat de klas ziet. Ik zeg dat de app bewust niet af is. Wat er gebeurt: Voeg toe laat niets zien, Mand legen wist alles zonder vraag, op Afhalen geeft 10.25 (punt) Fout E-12 en een leeg veld, op Betalen staat alleen een knop en een tweede tik betaalt nog eens.
 2. Alleen zoeken (3 minuten, slide 4). Werkblad, opdracht 1: de plaat met de vier schermen. Iedereen zoekt alleen en schrijft elk probleem in een korte regel. Niet overleggen. Daarna telt iedereen en geven ze met een vingerstem aan: 1 tot 2, 3 tot 4, 5 of meer. Ik schrijf de getallen op het bord.
 3. Samen vergelijken (3 minuten, slide 5). Per klik één probleem, met de vuistregel. Na elk probleem: "Wie had deze?" Handen. Bij de laatste klik: "Acht. Wie vond ze allemaal?" Niemand. Dat is idee 1: één beoordelaar mist veel.
+   Bij slide 5 voorspelt de klas eerst hoeveel problemen het zijn. Ze let op welke problemen ze zelf misten, en een leerling verklaart waarom niemand alle acht vond.
 4. Eerst oplossen? (1 minuut, slide 6). Tweetallen kiezen twee van de acht. Stemming per nummer. De klas is het niet eens. Dat is de overgang naar de ernst: "We hebben een gezamenlijke maat nodig."
 
 Vragen die helpen zonder te verklappen: "Wat dacht je dat er zou gebeuren?", "Waar zag je dat aan?", "Welke vuistregel hoort hierbij?".
@@ -113,7 +119,7 @@ Slide 14, 3 minuten, het schetsen van een verbetering voor het ergste probleem (
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje en ik ga pas verder als ongeveer 80% het goed heeft.
+Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -134,20 +140,29 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 16, 15 minuten.** Alleen starten als moment 1 en 5 goed gingen en minstens twee van moment 2 tot 4. Anders eerst het eerste probleem van opdracht 2 samen met de klas en de tijd inkorten tot 12 minuten. Geen computer nodig. De vuistregelkaart en de plaat staan op het werkblad. Het werkblad wordt ingeleverd en beoordeeld met de rubric (opdracht 4).
+**Slide 16, 15 minuten.** Begin pas als moment 1 en 5 goed gingen en minstens twee van moment 2 tot 4. Gingen ze niet goed, doe dan eerst het eerste probleem van opdracht 2 samen met de klas en kort de tijd in tot 12 minuten. Geen computer nodig. De vuistregelkaart en de plaat staan op het werkblad. Het werkblad wordt ingeleverd en beoordeeld met de rubric (opdracht 4).
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 1 | Alleen problemen zoeken op de plaat | al gedaan (ontdekfase) | al gedaan | 0 |
-| 2 | Beoordeling: minimaal 3 problemen (havo) of 4 (vwo), elk in drie delen, regel, ernst en reden | in de les | in de les, met uitgebreide reden bij elke ernst | 7 (havo), 8 (vwo) |
-| 3 | Een verbetering voor het ergste probleem: schets en drie delen | in de les | in de les | 6 |
-| 4 | Zelfcheck met de rubric | in de les | in de les | 1 |
-| 5 | Prioriteren met een beperkt budget (alleen vwo) | niet nodig | huiswerk | 8 |
-| 2 (afmaken) | Beoordeling afmaken tot 5 problemen | huiswerk | niet nodig | 8 |
+De instructie telt mee in de 15 minuten en staat ook op de slide:
+
+- Wat: havo drie problemen en een schets, vwo vier problemen en een schets.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: 15 minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart bovenaan het werkblad, dan je buur, dan ik.
+- Het werk: je levert het werkblad in en ik beoordeel het met de rubric. Wat niet af is, is huiswerk.
+- Klaar: controleer met de rubric, of noem twee dingen die Pauzehap goed doet.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 1 | verdieping | Alleen problemen zoeken op de plaat | al gedaan (ontdekfase) | al gedaan | 0 |
+| 2 | synthese | Beoordeling: minimaal 3 problemen (havo) of 4 (vwo), elk in drie delen, regel, ernst en reden | in de les | in de les, met uitgebreide reden bij elke ernst | 7 (havo), 8 (vwo) |
+| 3 | synthese | Een verbetering voor het ergste probleem: schets en drie delen | in de les | in de les | 6 |
+| 4 | vastzetting | Zelfcheck met de rubric | in de les | in de les | 1 |
+| 5 | synthese | Prioriteren met een beperkt budget (alleen vwo) | niet nodig | huiswerk | 8 |
+| 2 (afmaken) | synthese | Beoordeling afmaken tot 5 problemen | huiswerk | niet nodig | 8 |
 
 Havo: 7 + 6 + 1 + 1 minuut overgang = 15. Vwo: 8 + 6 + 1 = 15. Huiswerk havo: opdracht 2 afmaken, ongeveer 8 minuten. Huiswerk vwo: opdracht 5, ongeveer 8 minuten. Alles wordt ingeleverd bij de volgende les als het in de les niet af was (beoordeling na inleveren).
 
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. De rubric (vier criteria, elk 0 tot 3 punten, samen 12) staat op het werkblad en in antwoorden.md. Suggestie voor het cijfer: 1 + 9 × punten ÷ 12, afgerond op een tiende; het schoolbeleid gaat voor.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij moment 1, 2, 3, 4 of 5 onder de balk zat, werkt de eerste minuten met mij aan het eerste probleem van opdracht 2, de makkelijkste, en gaat daarna zelfstandig verder. Tijdens het rondlopen vraag ik naar de aanpak: bij opdracht 2 "Welke van de drie vragen bepaalt jouw cijfer?", bij opdracht 3 "Hoe controleer je dat je verbetering het probleem zelf oplost?". De rubric (vier criteria, elk 0 tot 3 punten, samen 12) staat op het werkblad en in antwoorden.md. Suggestie voor het cijfer: 1 + 9 × punten ÷ 12, afgerond op een tiende; het schoolbeleid gaat voor.
 
 ## Afsluiting (exit-ticket)
 
@@ -157,7 +172,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. De rubric (v
 2. Op elk scherm staat het lettertype een beetje anders. Welke ernst? Leg uit met de drie vragen. (doel 2; antwoord: 1)
 3. Hulp is een pdf van 64 pagina's. Geef een verbetering. (doel 3)
 
-Daarna 2 minuten (slide 18): werkblad inleveren, ook wat niet af is, met op de rand wat je thuis nog doet. Na de les sorteer ik de briefjes op vraag 2 en 3; blijkt dat een kwart of meer bij vraag 2 een hoog cijfer geeft "omdat iedereen het ziet", dan bespreek ik de drie vragen opnieuw bij het nakijken.
+Daarna 2 minuten (slide 18): werkblad inleveren, ook wat niet af is, met op de rand wat je thuis nog doet. Na de les noteer ik per antwoord het percentage. Vraag 1: alle drie de delen en regel 5 goed … %, fout … %. Vraag 2: cijfer 1 … %, een hoog cijfer "omdat iedereen het ziet" … %, anders … %. Vraag 3: verbetering lost het probleem op … %, alleen een kleiner bestand … %, anders … %. F2.1 leunt niet op deze les. Geeft een kwart of meer bij vraag 2 een hoog cijfer, dan bespreek ik de drie vragen opnieuw als ik de werkbladen teruggeef.
 
 ## Differentiatie havo/vwo
 
@@ -168,20 +183,29 @@ Daarna 2 minuten (slide 18): werkblad inleveren, ook wat niet af is, met op de r
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Hoe vaak het gebeurt, bepaalt de ernst | Elk probleem dat iedereen ziet krijgt een 4 | Slide 12: lettertype (altijd, cijfer 1) tegenover account wissen (zelden, cijfer 4) |
-| Een grotere of fellere knop is een verbetering | Schets met een groter knopje | Controle 5: een verbetering moet het probleem zelf wegnemen |
-| Een beoordeling is mijn mening | "Ik vind het lelijk" | Controle 1: drie delen en een regel maken van een mening een bevinding |
-| Meer regels overtreden is ernstiger | Leerling telt regels in plaats van de drie vragen | Een probleem bij één regel kan een ramp zijn; de ernst staat los van het aantal regels |
-| Als er niets is gevonden bij een regel is de beoordeling slecht | Leerling verzint een probleem bij elke regel | Zeg hardop dat regel 4 en 7 in orde zijn; zeg wat goed gaat |
-| Eén beoordelaar is genoeg | Leerling vindt vijf problemen en is klaar | Slide 5: niemand vond alle acht |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Een interface met vuistregels doorlopen | heuristische evaluatie | Beoordelen met de tien vuistregels, eerst alleen en dan samen | Pauzehap beoordelen met de kaart | "Ik vind het mooi of lelijk" |
+| Hoe erg een probleem is | ernst | Een cijfer van 1 tot 4, bepaald met hoe vaak, hoe erg en te omzeilen | Dubbel betalen: 4 | Het aantal mensen dat het ziet |
+| Een oplossing voor het probleem zelf | verbetering | Een verandering die het probleem wegneemt, in drie delen | Na de eerste tik gaat Betaal uit | Een grotere knop |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Hoe vaak het gebeurt, bepaalt de ernst | Elk probleem dat iedereen ziet krijgt een 4 | Slide 10: drie vragen, niet één | Slide 12: lettertype (altijd, cijfer 1) tegenover account wissen (zelden, cijfer 4) | Hypothese |
+| Een grotere of fellere knop is een verbetering | Schets met een groter knopje | Slide 14: een verbetering neemt het probleem zelf weg | Controle 5: een verbetering moet het probleem zelf wegnemen | Hypothese |
+| Een beoordeling is mijn mening | "Ik vind het lelijk" | Slide 8: elk probleem in drie delen met een regel | Controle 1: drie delen en een regel maken van een mening een bevinding | Hypothese |
+| Meer regels overtreden is ernstiger | Leerling telt regels in plaats van de drie vragen | Slide 10: de ernst komt uit de drie vragen | Een probleem bij één regel kan een ramp zijn; de ernst staat los van het aantal regels | Hypothese |
+| Als er niets is gevonden bij een regel is de beoordeling slecht | Leerling verzint een probleem bij elke regel | Slide 5: zeggen dat regel 4 en 7 in orde zijn | Zeg hardop wat goed gaat | Hypothese |
+| Eén beoordelaar is genoeg | Leerling vindt vijf problemen en is klaar | Slide 5: niemand vond alle acht | Zeg dat een groep meer vindt dan één beoordelaar | Nielsen en Landauer (1993), zie Materiaal (nakijken) |
+
+Getoetst worden de eerste twee bij moment 2 tot 4 en bij moment 5 en vraag 2 en 3 van het exit-ticket, de derde bij moment 1. De laatste drie komen alleen in gesprek naar voren.
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- F1.3` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md) met de plaat [pauzehap.svg](pauzehap.svg) en de rubric, [antwoorden](antwoorden.md). Het werkblad en de plaat zijn bedoeld om te printen (de plaat past op A4 liggend, zwart-wit leesbaar); op het scherm bedien ik dezelfde app in slide 3.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Wisbordjes en stiften (voor de controlemomenten, doel 1 tot en met 3), briefjes voor het exit-ticket.
+- Pauzehap in de ontdekfase (slide 3 tot en met 5) dient doel 1: de klas ziet dat één beoordelaar niet alles vindt.
 - Eigen onderdelen: `Pauzehap.vue` met `PauzehapScherm.vue` (de verzonnen app, drie standen: live, onthul en beter) en `Ernst.vue` (de drie vragen en de schaal). Slide 3 is interactief en hangt niet aan het kliknummer; bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. Pauzehap is verzonnen; er staan geen echte merken of schermafbeeldingen van echte producten in.
 - De plaat toont de vier schermen met wat er gebeurt na een tik in de zin eronder, zodat leerlingen het zonder de app kunnen beoordelen. De plaat is hetzelfde als de schermen in de app; verandert er iets in `Pauzehap.vue`, pas dan `pauzehap.svg` aan.
 - Bron voor de heuristieken: Jakob Nielsen, "Enhancing the explanatory power of usability heuristics", Proceedings of ACM CHI'94 (1994), en "10 Usability Heuristics for User Interface Design", Nielsen Norman Group (gepubliceerd 1994, later bijgewerkt), nngroup.com. Bron voor de werkwijze en de schaal: Jakob Nielsen en Robert Mack (red.), Usability Inspection Methods (Wiley, 1994), en "Severity Ratings for Usability Problems", Nielsen Norman Group (nngroup.com); de schaal daar loopt van 0 (geen probleem) tot 4 (ramp). Deze les begint bij 1 omdat een probleem dat geen probleem is, niet op de lijst staat. nakijken: de uitspraak dat één beoordelaar maar een deel van de problemen vindt komt uit Nielsen en Landauer (1993, "A mathematical model of the finding of usability problems"); de percentages staan niet in de les. Ik kon deze bronnen niet openen vanuit deze sessie, dus de titels en jaartallen zijn uit mijn geheugen: nakijken voor je ze aan de klas noemt.

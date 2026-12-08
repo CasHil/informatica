@@ -27,13 +27,13 @@ De mijlpalen 2 tot en met 4 teken ik niet af, want er is geen les waarin ik dat 
 
 Aan het eind van deze les kan de leerling:
 
-1. een eigen situatie uitwerken tot een model en de eerste tabellen: entiteiten, sleutels, verbanden met 1 en N, de tussentabel, en de vragentest op drie vragen;
-2. een afweging in vier delen schrijven (eis uit de situatie, voordeel, prijs, keuze) voor het relationele paradigma tegenover een ander paradigma;
-3. het eigen werk toetsen aan de beoordeling: bij een onderdeel zeggen welk niveau een tekst heeft en wat er nodig is voor het volgende niveau.
+1. een eigen situatie **uitwerken** tot een model en de eerste tabellen: entiteiten, sleutels, verbanden met 1 en N, de tussentabel, en de vragentest op drie vragen (creëren). Je laat het zien door het model met drie paden te laten aftekenen (mijlpaal 1) en in het exit-ticket je tussentabel aan te wijzen;
+2. de vier delen van een afweging (eis uit de situatie, voordeel, prijs, keuze) **aanwijzen** voor het relationele paradigma tegenover een ander paradigma (analyseren). Je laat het zien door de zin te kiezen die de prijs is (controlemoment 2) en in het exit-ticket de eis voor je eigen situatie te schrijven. De hele afweging schrijf je thuis (stap 6);
+3. het niveau van een tekst **bepalen** met de beoordeling en zeggen wat er nodig is voor het volgende niveau (beoordelen). Je laat het zien door bij controlemoment 3 het niveau te kiezen en in het exit-ticket je zwakste onderdeel met een actie te noemen.
 
 Waarom dit ertoe doet: dit is de afsluiting van het thema. Een database maken is het eerste; kunnen zeggen waarom deze vorm past, en wat hij kost, is wat een opdrachtgever van een informaticus vraagt. En de beoordeling vooraf kennen geeft de leerling houvast bij het werken.
 
-De doelen komen op slide 6, na de ontdekking: de klas kiest tussen twee uitleggen (A zonder reden, B met), zoekt in B zelf de vier delen en ziet dat A er geen heeft. Het woord "afweging" valt pas op slide 5.
+De doelen komen op slide 6, na de ontdekking: de klas kiest tussen twee uitleggen (A zonder reden, B met), zoekt in B zelf de vier delen en ziet dat A er geen heeft. Het woord "afweging" valt pas op slide 5. De slide met de doelen toont per doel het werkwoord en het criterium.
 
 **Dit is een eindopdrachtles, en de tijdsverdeling wijkt af van het lesmodel.** Er komt geen nieuwe SQL bij. De instructie duurt 22 minuten (ophalen, ontdekken, de opdracht en de beoordeling, voordoen, drie controles), daarna werken de leerlingen 24 minuten alleen aan model en eerste tabellen, en 4 minuten gaan naar het exit-ticket. De rest van het werk is thuis.
 
@@ -57,6 +57,8 @@ Nieuw in deze les: **de afweging** en haar vier delen (eis, voordeel, prijs, keu
 
 Tijden: 3 + 6 + 1 + 5 + 4 + 3 + 12 + 12 + 4 = 50 minuten (slide 3 telt 2 minuten, slide 4 drie, slide 5 één: samen de 6 van het ontdekken).
 
+Het langste stuk uitleg achter elkaar is van 0:10 tot 0:19 (de opdracht, de planning, de beoordeling en het voordoen, slide 7 tot en met 10): 9 minuten, onderbroken doordat de klas twee onderdelen van de beoordeling kiest (slide 9) en bij het voordoen meezegt. Controle 2 volgt direct daarna. Een eindopdrachtles wijkt af van het lesmodel; de instructie duurt hier 22 minuten in totaal, met drie controles ertussen.
+
 Loopt de les uit: laat controle 4 (slide 13) vallen en verkort het voordoen tot twee klikken (eis en prijs); het werken in de les wordt dan 11 + 11. Mijlpaal 1, het exit-ticket en de uitleg van de beoordeling sla ik nooit over: zonder model geen database, en wie de beoordeling niet kent, werkt thuis zonder richting.
 
 ## Voorkennis activeren
@@ -67,6 +69,7 @@ Loopt de les uit: laat controle 4 (slide 13) vallen en verkort het voordoen tot 
 - Wie B kiest, denkt aan gegevens die per ding verschillen: dat is hier niet zo.
 - Wie C kiest, denkt aan "wie kent wie via wie". Dat is niet de hoofdvraag van het café.
 - Wie D kiest, zegt dat het niet uitmaakt. Het maakt wel uit, en vandaag leer je zeggen waarom.
+- Tweede vraag, mondeling, uit H1.3: "Wat is een tussentabel, en wanneer heb je er een nodig?" Een tabel met twee verwijzingen, bij een veel-op-veel verband; ze bewaart ook de gegevens van de combinatie, zoals een datum. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Dat heb ik straks nodig bij mijlpaal 1. Weet de klas het niet meer, dan laat ik `reserveringen` uit H2.3 zien (reparaties, tussen bezoekers en vrijwilligers) en vraag ik opnieuw.
 
 Mijn brugzin: "Vorige les bouwde je het café. Vandaag moet je ook kunnen uitleggen waarom een tabel hier goed is. Kijk naar twee uitleggen."
 
@@ -86,6 +89,10 @@ Bewust niet in deze les:
 - **Linked data.** H3 is een apart (vwo-)onderwerp.
 - **Nieuwe SQL.** Wie `ALTER TABLE`, views of triggers wil gebruiken, mag dat als hij elke regel kan uitleggen.
 
+**Verbinding:** op slide 10 zet ik elk van de vier delen naast een van de drie vragen van H2.2 (de eis komt uit vraag 1 en 2, de prijs uit vraag 2 en 3), en op slide 4 zet ik de zinnen van uitleg B naast de vier delen.
+
+**Demo (slide 4).** De klas voorspelt bij elke klik welke zin het gevraagde deel is en let daarna op wat oplicht. Een leerling verklaart waarom die zin bij dat deel hoort en wat A mist.
+
 **Ontdekken (slide 3, 4 en 5, 6 minuten).**
 
 1. Slide 3, 2 minuten, werkblad opdracht 1. "Het repaircafé wil weten welk paradigma het kiest. Twee leerlingen schrijven hun uitleg. Ik lees ze voor. Welke overtuigt? Schrijf A of B." Wisbordjes, tegelijk omhoog. Bijna iedereen kiest B. Ik vraag twee leerlingen: "Wat doet B wat A niet doet?" Ik schrijf hun woorden op het bord, zonder de naam te noemen.
@@ -103,11 +110,13 @@ Bewust niet in deze les:
 | 3 | "Nu de prijs. Dit is het deel dat ik moet durven schrijven. Wat wordt moeilijker? Tellen per vrijwilliger en per ruimte: de vragen die het café echt had. En de regels van vorige les. Ik schrijf 'meestal', want het hangt van het systeem af." |
 | 4 | "De keuze volgt uit eis, voordeel en prijs. Ik zeg erbij wanneer ik van mening zou veranderen: als 'wie kent wie' de hoofdvraag wordt." |
 
+De code komt in deze les in de werktijd: bij het langslopen loop ik `tabellen.sql` regel voor regel na en laat ik de leerling elke regel voorlezen. Haakt een leerling af, dan doe ik de eerste tabel samen met hem en schrijf ik de waarden op het bord.
+
 Dan zeg ik: "Eerst de eis, want die kies jij. Dan het voordeel, dan de prijs, en dan pas de keuze. Wie met de keuze begint, schrijft naar het antwoord toe."
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten, plus de ophaalvraag en de keuze A of B in de ontdekking. Elke keer schrijft iedereen op een wisbordje en steekt tegelijk op. Ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten, plus de ophaalvraag en de keuze A of B in de ontdekking. Elke keer schrijft iedereen op een wisbordje en steekt tegelijk op. Ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas aan het werk.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -144,16 +153,27 @@ Wat ik vaak zie en wat ik vraag:
 
 ## Zelfstandig werken
 
-De eindopdracht is het zelfstandig werken: 24 minuten in de les, de rest thuis. Alleen beginnen als moment 4 goed ging (dat gaat over het model, het eerste wat gebeurt).
+De eindopdracht is het zelfstandig werken: 24 minuten in de les, de rest thuis. Begin pas als moment 4 goed ging (dat gaat over het model, het eerste wat gebeurt).
 
-| Onderdeel | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| Stap 1 en 2 | Situatie kiezen, model, vragentest | in de les | in de les | 12 |
-| Stap 3 | Van model naar tabellen op papier | in de les, bij tijd over | idem | 3 |
-| Stap 4 | `tabellen.sql`, bouwen, rijen | de eerste twee tabellen in de les, rest thuis | idem, met `CHECK` en een vierde tabel | 9 in de les; thuis havo 20, vwo 30 |
-| Stap 5 | Vragen en foute rijen | thuis | thuis | havo 15, vwo 20 |
-| Stap 6 | Verantwoording | thuis | thuis | havo 25 (één paradigma), vwo 35 (twee) |
-| Stap 7 | Inleverlijst en logboek | thuis | thuis | 5 |
+De instructie telt mee in de twaalf minuten van mijlpaal 1 en staat ook op de slide (slide 14):
+
+- Wat: stap 1 en 2 (situatie kiezen, model en vragentest); daarna stap 3 en 4, zoals de slides zeggen.
+- Hoe: alleen, want het is een individuele opdracht. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: twaalf minuten per deel, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik teken mijlpaal 1 af; de rest plak je als bewijs in het werkblad en lever je op de inleverdatum in. Wat huiswerk heet, doe je thuis.
+- Klaar: een vierde vraag van jezelf bedenken (niveau 3 bij onderdeel 4).
+
+| Onderdeel | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| Stap 1 en 2 | synthese | Situatie kiezen, model, vragentest | in de les | in de les | 12 |
+| Stap 3 | vastzetting | Van model naar tabellen op papier | in de les, bij tijd over | idem | 3 |
+| Stap 4 | synthese | `tabellen.sql`, bouwen, rijen | de eerste twee tabellen in de les, rest thuis | idem, met `CHECK` en een vierde tabel | 9 in de les; thuis havo 20, vwo 30 |
+| Stap 5 | verdieping | Vragen en foute rijen | thuis | thuis | havo 15, vwo 20 |
+| Stap 6 | synthese | Verantwoording | thuis | thuis | havo 25 (één paradigma), vwo 35 (twee) |
+| Stap 7 | n.v.t. | Inleverlijst en logboek | thuis | thuis | 5 |
+
+Wie bij moment 3 of 4 onder de balk zat, werkt de eerste minuten met mij aan de makkelijkste opdracht: het model van de Padelclub, met de paden erbij. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij stap 1 en 2 vraag ik "Wat is je volgende stap?", bij stap 3 en 4 "Hoe controleer je dat?".
 
 Haalbaarheid: de les is 12 + 12 minuten voor 12 + 12 minuten werk. Dat is krap voor stap 4: veel leerlingen halen één tabel, niet twee. Dat is goed; het staat als doel, niet als eis. Wat niet af is, is thuis.
 
@@ -171,6 +191,8 @@ Ik loop eerst langs de leerlingen die bij H2.3 mijlpaal 3 niet hadden afgerond e
 
 Doel 1 is ook gecontroleerd bij moment 4 en mijlpaal 1; doel 2 bij moment 1 en 2; doel 3 bij moment 3. Ik zeg de inleverdatum en wat er in moet (werkblad stap 7).
 
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … % (een tabel met alleen eigen gegevens … %). Vraag 2: goed … %, fout … % (een kenmerk van het paradigma in plaats van een eis … %). Vraag 3: onderdeel met actie … %, zonder actie … %. Heeft minder dan 80% vraag 1 goed, dan voer ik voor het inleveren een gesprek van twee minuten met die leerlingen (zie antwoorden). Er is geen volgende les in dit thema.
+
 **Slide 17, 1 minuut:** afsluiting van het thema. Dit was de laatste les van thema H. De vragen "wanneer is hij af" en "wat kan ik nog" beantwoordt de planning.
 
 ## Differentiatie havo/vwo
@@ -182,21 +204,27 @@ Doel 1 is ook gecontroleerd bij moment 4 en mijlpaal 1; doel 2 bij moment 1 en 2
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een afweging is een lijstje voordelen | Zin zonder prijs, "omdat het makkelijk is" | Slide 4: de prijs is het deel dat reclame van onderzoek onderscheidt |
-| Een ander paradigma is "slechter" | "Documenten zijn slecht" | Slechter waarvoor? Zoek de eis; met een andere eis wint een ander paradigma |
-| De keuze volgt uit de voorkeur van de bouwer | De afweging begint bij de keuze | Eerst eis, dan voordeel, dan prijs, dan keuze |
-| De afweging is een extra, los van de database | Niets in de verantwoording verwijst naar de eigen vragen | De eis komt uit de drie vragen van jouw situatie |
-| Als het in tabellen kan, is dat altijd beter | Antwoord A bij moment 1 zonder reden | De eis kan wisselende gegevens per ding zijn (documenten) of een netwerkvraag (graaf) |
-| Het model is af zodra de tekening er is | Geen paden bij de vragen | Mijlpaal 1 vraagt de vragentest (H2.3) |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Het geheel van eis, voordeel, prijs en keuze | afweging | Een tekst waarin je uit de situatie een paradigma kiest en zegt wat het kost | Slide 4, uitleg B | "Ik kies tabellen, want die zijn makkelijk." |
+| Wat de situatie nodig heeft | eis | Een zin uit de situatie over wat de database moet kunnen | "Het café telt per vrijwilliger" | "Tabellen zijn handig" |
+| Wat een paradigma voor deze situatie lastiger maakt | prijs | Het nadeel van de keuze, voor deze eis | Een baan wijzigen betekent alle documenten aanpassen | "Het is minder mooi" |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een afweging is een lijstje voordelen | Zin zonder prijs, "omdat het makkelijk is" (controle 3) | Slide 4: de klas zoekt zelf de prijs in uitleg B | Slide 4: de prijs is het deel dat reclame van onderzoek onderscheidt | Hypothese |
+| Een ander paradigma is "slechter" | "Documenten zijn slecht", of A bij controle 1 | Op slide 4 vragen "Kan B ook zeggen: kies documenten?" | Slechter waarvoor? Zoek de eis; met een andere eis wint een ander paradigma | Hypothese |
+| De keuze volgt uit de voorkeur van de bouwer | De afweging begint bij de keuze | Slide 10: eerst de eis, de keuze als laatste | Eerst eis, dan voordeel, dan prijs, dan keuze | Hypothese |
+| De afweging is een extra, los van de database | Niets in de verantwoording verwijst naar de eigen vragen | Stap 6 vraagt de drie vragen van H2.2 | De eis komt uit de drie vragen van jouw situatie | Hypothese |
+| Als het in tabellen kan, is dat altijd beter | Antwoord A bij moment 1 zonder reden | Slide 10 laat een eis zien waarbij een graaf past | De eis kan wisselende gegevens per ding zijn (documenten) of een netwerkvraag (graaf) | Hypothese |
+| Het model is af zodra de tekening er is | Geen paden bij de vragen, of een fout bij controle 4 | Controle 4: de vragentest in één vraag | Mijlpaal 1 vraagt de vragentest (H2.3) | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- H2.4` vanuit `tooling/projects/informatica`). Slide 4 en 10 gebruiken `<Afweging>`; slide 8, 14 en 15 gebruiken `<Mijlpalen>` (beide in `components/`; het beeld hangt alleen aan het kliknummer). `Mijlpalen` staat ook in H2.3: kandidaat voor `addon/`.
 - [Werkblad](werkblad.md), één per leerling: de regels, de planning, de opdracht in zeven stappen, de beoordeling met niveaus en de bijlage met vier situaties (Padelclub, Dierenopvang, Schoolradio, Boekenruilkast). [Antwoorden](antwoorden.md): per situatie een uitwerking met `CREATE TABLE`, rijen, drie vragen en uitkomsten (gecontroleerd met een Python-programma dat de SQL echt uitvoerde), een afwegingsvoorbeeld per situatie, het beoordelingsmodel met cijferformule, de voorwaarden, de regels over eigen werk en AI-hulp en het gesprek.
-- `bouw.py` van H2.3 (ingebouwde `sqlite3`, Python 3.11 of nieuwer; verwijzingen staan aan). Voor deze opdracht nemen leerlingen `bouw.py` mee naar een eigen map; het databasebestand heet daar nog `cafe.db`, wat niet uitmaakt voor het werk (nakijken: of de naam stoort; wijzigen kan in één regel).
+- `bouw.py` van H2.3 (dient doel 1; ingebouwde `sqlite3`, Python 3.11 of nieuwer; verwijzingen staan aan). Voor deze opdracht nemen leerlingen `bouw.py` mee naar een eigen map; het databasebestand heet daar nog `cafe.db`, wat niet uitmaakt voor het werk (nakijken: of de naam stoort; wijzigen kan in één regel).
 - Meldingen (`UNIQUE`, `NOT NULL`, `FOREIGN KEY constraint failed`, `CHECK constraint failed`) zijn van SQLite 3.53.1; oudere versies gebruiken soms andere woorden. Er staan geen Python-foutmeldingen in de les.
-- Wisbordjes, briefjes voor het exit-ticket, een pen om af te tekenen, de bijlage met situaties (op papier of in de leeromgeving).
+- Wisbordjes (controle van begrip, doel 2 en 3), briefjes voor het exit-ticket, een pen om af te tekenen (mijlpaal 1, doel 1), de bijlage met situaties (op papier of in de leeromgeving; dient doel 1).
 - Facts die kunnen veranderen: de PTA-eisen van de school voor de weging van deze opdracht (nakijken: examenreglement en PTA). De eindtermen H1 en H2 komen uit `curriculum.md` (examenprogramma informatica, nakijken: of de formulering die de school gebruikt daarmee overeenkomt).
 - Alle namen, clubs en gegevens zijn verzonnen.

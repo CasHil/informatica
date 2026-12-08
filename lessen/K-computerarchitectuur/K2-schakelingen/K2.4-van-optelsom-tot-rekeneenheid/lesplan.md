@@ -18,13 +18,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. twee getallen van vier bits optellen met vier volledige optellers achter elkaar, met de overdracht van kolom naar kolom;
-2. een aftrekking van vier bits uitrekenen met dezelfde schakeling: B omdraaien en de overdracht-in op 1 zetten;
-3. zeggen wat de opdrachtcode van een rekeneenheid doet en bij gegeven A, B en opdrachtcode de uitkomst en de nul-vlag bepalen.
+1. twee getallen van vier bits **optellen** met vier volledige optellers achter elkaar, met de overdracht van kolom naar kolom (toepassen). Je laat het zien door per kolom som en overdracht op te schrijven;
+2. een aftrekking van vier bits **uitrekenen** met dezelfde schakeling: B omdraaien en de overdracht-in op 1 zetten (toepassen). Je laat het zien door B en Oin op te schrijven en de uitkomst te geven;
+3. bij gegeven A, B en opdrachtcode de uitkomst en de nul-vlag **bepalen** (toepassen). Je laat het zien door beide op te schrijven. Het exit-ticket vraagt ook wat de opdrachtcode en de nul-vlag doen: dat is de uitleg waar dit doel op rust.
 
 Waarom dit ertoe doet: elke opdracht die een processor uitvoert, van TEL tot vergelijken, gaat door een rekeneenheid. Wie ziet dat één schakeling optelt, aftrekt en vergelijkt, snapt waarom een processor zo klein kan zijn en toch alles rekent.
 
-De doelen komen op slide 6, na de ontdekking: de leerlingen vinden eerst zelf dat aftrekken niets nieuws vraagt.
+De doelen komen op slide 6, na de ontdekking: de leerlingen vinden eerst zelf dat aftrekken niets nieuws vraagt. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -47,6 +47,8 @@ De doelen komen op slide 6, na de ontdekking: de leerlingen vinden eerst zelf da
 | 0:35 | Zelfstandig werken | 16 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:46 | Afsluiting | 17, 18 | Exit-ticket, vooruitblik | Vult briefje in |
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 11: 5 minuten, met een voorspelvraag vóór elke klik.
+
 De tijden tellen op tot 50 minuten: 3 + 3 + 3 + 1 + 1 + 3 + 1 + 2 + 1 + 5 + 1 + 4 + 1 + 6 + 11 + 4 = 50.
 
 **Loopt de les uit** (ook als de eerste vijf minuten naar een herhaling van slide 11 van K2.3 gingen): laat eerst klik 4 en 5 van slide 13 vallen (de nul-vlag; controle 4 vraagt het dan niet) en doe slide 7 in twee kolommen per klik. Daarna kort ik het zelfstandig werken in tot opdracht 2 en 3 (havo) of 3 en 5 (vwo). Sla controle 1, controle 3 en het exit-ticket nooit over.
@@ -60,6 +62,7 @@ De tijden tellen op tot 50 minuten: 3 + 3 + 3 + 1 + 1 + 3 + 1 + 2 + 1 + 5 + 1 + 
 - Wie C (1011) kiest, trekt 1 af in plaats van er 1 bij te tellen.
 - Wie D (0011) kiest, schrijft alleen het getal 3.
 - Vervolgvraag, mondeling: "Wat is 0011 + 1101?" 10000, de vijfde bit valt weg, er blijft 0000 over: het is -3 + 3. Dit gebruik ik zo.
+- Tweede ophaalvraag, mondeling, uit K1.1 (andere unit): "Wat geeft 1 AND 0, en wat geeft 1 OR 0?" Nul en één. Dat heb ik straks nodig bij AND en OR op slide 13. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie het niet weet, krijgt het antwoord van een buur en ik kijk dan naar de tabellen van K1.1.
 
 ## Uitleg in kleine stappen
 
@@ -80,6 +83,10 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 
 Ik zeg tot slide 5 niets over "aftrekken met een opteller". Vragen die helpen: "Wat is 5 min 3 als je er een optelling van maakt?" en "Wat weet je over -3?"
 
+**Verbinding:** op slide 4 en 9 verbind ik aftrekken met het twee-complement uit C4.3 (van het getal naar de schakeling), en op slide 7 de vier optellers met de volledige opteller van K2.2 (de vorige les).
+
+**Demo's.** Bij elke demo voorspelt de klas eerst. Slide 7 en 11: de klas let op de overdracht die naar links loopt, en een leerling verklaart waarom een kolom een overdracht krijgt of niet; op slide 11 verklaart een leerling ook waarom de overdracht links van kolom 4 vervalt. Slide 13: de klas let op welke uitkomst naar buiten gaat, en een leerling verklaart waarom de code alleen kiest.
+
 ## Voordoen (hardop denken)
 
 **Slide 11, 5 minuten.** Eén klik per denkstap. A is 0110 (6), B is 0011 (3). De klas voorspelt vóór elke klik de som en de overdracht van de kolom.
@@ -95,7 +102,7 @@ Ik zeg tot slide 5 niets over "aftrekken met een opteller". Vragen die helpen: "
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vijf controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -121,19 +128,30 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 16, 11 minuten.** Alleen starten als moment 5 goed ging. Anders eerst opdracht 1b klassikaal en het zelfstandig werken inkorten tot 7 minuten.
+**Slide 16, 11 minuten.** Begin pas als moment 5 goed ging. Ging dat niet goed, doe dan eerst opdracht 1b klassikaal en kort het zelfstandig werken in tot 7 minuten.
 
-| Opdracht | Inhoud | Minuten | Havo | Vwo |
-| --- | --- | --- | --- | --- |
-| 1b | Alle vier de uitkomsten voor A = 1001, B = 0011 | 2 | in de les | overslaan |
-| 2 | Optellen met vier optellers; overloop | 3 | in de les | overslaan |
-| 3 | Aftrekken, ook met een negatieve uitkomst | 3 | in de les | in de les |
-| 4 | Uitvoer en nul-vlag bij vier opdrachten | 3 | in de les | overslaan |
-| 5 | Vergelijken met alleen een rekeneenheid | 4 | extra | in de les |
-| 6 | Poortjes tellen en wachten op de overdracht | 4 | extra | in de les |
-| 7 | De rekeneenheid in Python | 12 | huiswerk | huiswerk |
+De instructie telt mee in de elf minuten en staat ook op de slide:
+
+- Wat: havo opdracht 1b, 2, 3 en 4; vwo opdracht 3, 5 en 6.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: elf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat niet af is, is huiswerk.
+- Klaar: opdracht 7.
+
+| Opdracht | Soort | Inhoud | Minuten | Havo | Vwo |
+| --- | --- | --- | --- | --- | --- |
+| 1b | vastzetting | Alle vier de uitkomsten voor A = 1001, B = 0011 | 2 | in de les | overslaan |
+| 2 | vastzetting | Optellen met vier optellers; overloop | 3 | in de les | overslaan |
+| 3 | verdieping | Aftrekken, ook met een negatieve uitkomst | 3 | in de les | in de les |
+| 4 | vastzetting | Uitvoer en nul-vlag bij vier opdrachten | 3 | in de les | overslaan |
+| 5 | verdieping | Vergelijken met alleen een rekeneenheid | 4 | extra | in de les |
+| 6 | verdieping | Poortjes tellen en wachten op de overdracht | 4 | extra | in de les |
+| 7 | verdieping | De rekeneenheid in Python | 12 | huiswerk | huiswerk |
 
 Havo in de les: 2 + 3 + 3 + 3 = 11 minuten (opdracht 1b, 2, 3 en 4). Vwo in de les: 3 + 4 + 4 = 11 minuten (opdracht 3, 5 en 6). Huiswerk havo: opdracht 7 of wat niet af is, ongeveer 12 minuten. Huiswerk vwo: opdracht 7 en wat niet af is, ongeveer 15 minuten, de computer meegerekend. Opdracht 1 tot en met 6 kan op papier.
+
+Wie bij moment 5 onder de balk zat, werkt de eerste minuten met mij aan opdracht 1b (havo) of 3a (vwo) en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 1b, 2 en 6 vraag ik "Wat is je volgende stap?", bij 3, 4 en 5 "Hoe controleer je dat?" (bijvoorbeeld door de uitkomst als gewone som na te rekenen).
 
 ## Afsluiting (exit-ticket)
 
@@ -143,7 +161,7 @@ Havo in de les: 2 + 3 + 3 + 3 = 11 minuten (opdracht 1b, 2, 3 en 4). Vwo in de l
 2. Wat gaat in B en Oin als je 0011 aftrekt? (doel 2, antwoord: B wordt 1100 en Oin wordt 1)
 3. Wat doet de opdrachtcode? En de nul-vlag? (doel 3, antwoord: de opdrachtcode kiest welke van de uitkomsten naar buiten gaat; de nul-vlag is 1 als de uitkomst 0000 is)
 
-Na de les sorteer ik de briefjes op vraag 3. Slide 18 is de vooruitblik: de rekeneenheid doet wat de opdracht zegt, en een code van twee bits kiest de bewerking. In welke vorm een opdracht in het geheugen staat en welke opdrachten een processor kent, is K3.1 (de instructieset, de volgende les). De klas hoort de vraag; K3.1 begint met het antwoord (een getal).
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: goed … %, fout … %. Vraag 3: opdrachtcode én nul-vlag goed … %, één van de twee … %, geen … %. Is minder dan 80% goed bij vraag 3, dan begin ik K3.1 met één keer slide 13 van deze les (de code kiest één uitkomst), voordat de klas aan de instructieset begint. Slide 18 is de vooruitblik: de rekeneenheid doet wat de opdracht zegt, en een code van twee bits kiest de bewerking. In welke vorm een opdracht in het geheugen staat en welke opdrachten een processor kent, is K3.1 (de instructieset, de volgende les). De klas hoort de vraag; K3.1 begint met het antwoord (een getal).
 
 ## Differentiatie havo/vwo
 
@@ -154,21 +172,27 @@ Na de les sorteer ik de briefjes op vraag 3. Slide 18 is de vooruitblik: de reke
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Aftrekken heeft een eigen schakeling nodig | Gok bij slide 3: twee | Slide 4: 5 min 3 is 5 plus -3 |
-| Bij aftrekken tel je 1 bij het getal op | Antwoord D bij moment 2 | De 1 gaat als overdracht in de eerste kolom |
-| De overdracht uit hoort bij de uitkomst | Schrijft 10010 als vierbits-uitkomst | Vierbits: de vijfde bit valt weg (C4.3) |
-| De rekeneenheid kiest eerst en rekent daarna | Zegt "hij rekent alleen wat nodig is" | Slide 13: alle vier worden steeds uitgerekend, de code kiest |
-| De nul-vlag is hetzelfde als de uitkomst nul | Zegt "vlag is het getal" | De vlag is één bit: 1 als de uitkomst nul is |
-| Alle poorten werken één voor één | Vraagt "welke kolom rekent eerst?" | Alle poorten werken tegelijk; de overdracht moet alleen van kolom naar kolom (opdracht 6) |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Rekeneenheid | rekeneenheid | Eén schakeling die optelt, aftrekt, AND en OR doet, waarbij de opdrachtcode één uitkomst kiest | De schakeling van slide 13 | Een opteller die alleen optelt |
+| Opdrachtcode | opdrachtcode | Twee bits die kiezen welke uitkomst naar buiten gaat | 01 kiest AFTREK | De uitkomst zelf |
+| Nul-vlag | nul-vlag | Eén bit dat 1 is als de uitkomst 0000 is | AFTREK met A = B = 0100 geeft vlag 1 | De uitkomst 0000 zelf |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Aftrekken heeft een eigen schakeling nodig | Gok bij slide 3: twee | Eerst laten gokken en de gok opschrijven (slide 3) | Slide 4: 5 min 3 is 5 plus -3 | Hypothese |
+| Bij aftrekken tel je 1 bij het getal op | Antwoord D bij moment 2 | Bij slide 9 zeggen: "de 1 gaat in de eerste kolom" | De 1 gaat als overdracht in de eerste kolom | Hypothese |
+| De overdracht uit hoort bij de uitkomst | Schrijft 10010 als vierbits-uitkomst (moment 3, antwoord B) | Bij slide 11 zeggen dat de overdracht links vervalt | Vierbits: de vijfde bit valt weg (C4.3) | Hypothese |
+| De rekeneenheid kiest eerst en rekent daarna | Zegt "hij rekent alleen wat nodig is" | Op slide 13 eerst alle vier de uitkomsten laten zien | Slide 13: alle vier worden steeds uitgerekend, de code kiest | Hypothese |
+| De nul-vlag is hetzelfde als de uitkomst nul | Zegt "vlag is het getal" (moment 4, antwoord B) | Zeggen "de vlag is één bit" bij elke uitkomst | De vlag is één bit: 1 als de uitkomst nul is | Hypothese |
+| Alle poorten werken één voor één | Vraagt "welke kolom rekent eerst?" | Zeggen dat alle poorten tegelijk werken | Alle poorten werken tegelijk; de overdracht moet alleen van kolom naar kolom (opdracht 6) | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- K2.4` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Wisbordjes en stiften voor de controlemomenten (alle doelen), briefjes voor het exit-ticket.
 - Computers met Python voor opdracht 7 (mag ook als huiswerk).
-- Slide 7, 9 en 11 gebruiken `<Optelketen>`, slide 13 gebruikt `<Rekeneenheid>`; beide staan in `components/`.
+- Slide 7, 9 en 11 gebruiken `<Optelketen>` (doel 1 en 2), slide 13 gebruikt `<Rekeneenheid>` (doel 3); beide staan in `components/`.
 - Echte rekeneenheden hebben ook sneller-optellende schakelingen dan de "doorgegeven overdracht". Dat komt hier niet aan bod (nakijken: bron zoals een handboek digitale techniek, als een leerling erom vraagt).
 - Geen foutmeldingen, dus geen versieverschil in Python.

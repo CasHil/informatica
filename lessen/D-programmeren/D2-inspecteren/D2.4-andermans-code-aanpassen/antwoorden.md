@@ -6,7 +6,7 @@ Alle programma's zijn uitgevoerd met Python 3.13 op 2026-12-06. De uitvoer is in
 
 **a.** Eigen antwoord. Veel leerlingen kiezen A ("eerst kijken of het gratis is"). Goed is C.
 
-**b.**
+**b.** (T1)
 
 | test | verwacht | plek A | plek B | plek C |
 | --- | --- | --- | --- | --- |
@@ -16,11 +16,13 @@ Alle programma's zijn uitgevoerd met Python 3.13 op 2026-12-06. De uitvoer is in
 | `prijs(3, False)` | 0 | ✗ (gekregen 4) | ✓ | ✓ |
 | `prijs(3, True)` | 0 | ✗ (gekregen 3) | ✗ (gekregen -1) | ✓ |
 
-**c.** Op plek A zet de regel `bedrag` op 0, maar de regel erna (`leeftijd < 12`) maakt er weer 4 van. Op plek B is `bedrag` 0, en daarna haalt de pas er nog 1 euro af: -1. Op plek C hebben alle regels ervoor `bedrag` al veranderd; de regel voor gratis komt als laatste en niets verandert `bedrag` daarna nog. Gratis moet alles overschrijven, dus hij moet als laatste.
+**c.** (I) Op plek A zet de regel `bedrag` op 0, maar de regel erna (`leeftijd < 12`) maakt er weer 4 van. Op plek B is `bedrag` 0, en daarna haalt de pas er nog 1 euro af: -1. Op plek C hebben alle regels ervoor `bedrag` al veranderd; de regel voor gratis komt als laatste en niets verandert `bedrag` daarna nog. Gratis moet alles overschrijven, dus hij moet als laatste.
 
 Veelgemaakte fout: "C, want nieuwe regels horen onderaan." Dat klopt hier toevallig. In opdracht 1 is onderaan fout.
 
 ## Verkennen
+
+**Kaarten.** (T1)
 
 | functie | erin | eruit | roept aan |
 | --- | --- | --- | --- |
@@ -28,7 +30,7 @@ Veelgemaakte fout: "C, want nieuwe regels horen onderaan." Dat klopt hier toeval
 | `totaal(groep)` | een lijst met personen | een getal: wat de hele groep betaalt | `prijs` (voor elke persoon één keer) |
 | `prijs(leeftijd, heeft_pas)` | een getal en `True` of `False` | een getal: wat één persoon betaalt | niemand |
 
-Het programma begint op regel 29: de lijst `familie` wordt gemaakt. Daarna draaien de tests van Sam (regel 36 tot en met 43), en daarom staat `Alle tests geslaagd` bovenaan de uitvoer. Regel 46 is het hoofdprogramma: die roept `bon` aan. De regels met `def` worden alleen opgeslagen (D2.1).
+**Begin.** (T1) Het programma begint op regel 29: de lijst `familie` wordt gemaakt. Daarna draaien de tests van Sam (regel 36 tot en met 43), en daarom staat `Alle tests geslaagd` bovenaan de uitvoer. Regel 46 is het hoofdprogramma: die roept `bon` aan. De regels met `def` worden alleen opgeslagen (D2.1).
 
 Uitvoer van `zwembad.py`:
 
@@ -74,9 +76,9 @@ Vóór de verandering geeft `totaal(vijf)` 30; na de verandering kloppen alle vi
 
 ## Opdracht 1
 
-**a.** In `prijs`: die functie maakt het bedrag van één persoon.
+**a.** (T1) In `prijs`: die functie maakt het bedrag van één persoon.
 
-**b.**
+**b.** (T1)
 
 | | soort | aanroep | verwacht |
 | --- | --- | --- | --- |
@@ -85,7 +87,7 @@ Vóór de verandering geeft `totaal(vijf)` 30; na de verandering kloppen alle vi
 | 3 | rand | `prijs(65, False)` | 5 |
 | 4 | met pas | `prijs(70, True)` | 4 |
 
-**c.** Na regel 6 (ook goed: na regel 4). De regels erna moeten nog iets met het seniorenbedrag doen: de pas haalt er 1 euro af (regel 7 en 8). Daarom moeten de seniorenregels vóór de pas staan. Gratis (regel 9 en 10) kan een senior niet raken.
+**c.** (T2) Na regel 6 (ook goed: na regel 4). De regels erna moeten nog iets met het seniorenbedrag doen: de pas haalt er 1 euro af (regel 7 en 8). Daarom moeten de seniorenregels vóór de pas staan. Gratis (regel 9 en 10) kan een senior niet raken.
 
 Zo werken de vier plekken (de tests van Sam slagen op elke plek):
 
@@ -105,11 +107,11 @@ Veelgemaakte fouten:
 
 ## Opdracht 2
 
-**b.** `Alle tests geslaagd`. Het programma werkte dus voordat je begon.
+**b.** (T1) `Alle tests geslaagd`. Het programma werkte dus voordat je begon.
 
-**c.** Met de tests erbij en nog zonder de nieuwe regels stopt het programma bij de eerste test die niet klopt: `assert prijs(70, False) == 5` (er komt 6 uit). Dat is niet erg: de wens is nog niet gebouwd. Het laat zien dat je test een fout kan vinden.
+**c.** (T1) Met de tests erbij en nog zonder de nieuwe regels stopt het programma bij de eerste test die niet klopt: `assert prijs(70, False) == 5` (er komt 6 uit). Dat is niet erg: de wens is nog niet gebouwd. Het laat zien dat je test een fout kan vinden.
 
-**d.** De functie na de verandering:
+**d.** (T1) De functie na de verandering:
 
 ```python
 def prijs(leeftijd, heeft_pas):
@@ -136,7 +138,7 @@ assert prijs(70, True) == 4
 
 De uitvoer begint weer met `Alle tests geslaagd`, en de bon van de familie is hetzelfde als eerst (niemand in de familie is 65 of ouder).
 
-**e.** Alleen test 4, `prijs(70, True) == 4`: daar komt dan 5 uit. Geen enkele test van Sam vangt het, want Sam had geen tests met iemand van 65 of ouder. De melding (regels onderaan, tests na regel 44):
+**e.** (T2) Alleen test 4, `prijs(70, True) == 4`: daar komt dan 5 uit. Geen enkele test van Sam vangt het, want Sam had geen tests met iemand van 65 of ouder. De melding (regels onderaan, tests na regel 44):
 
 ```text
 Traceback (most recent call last):
@@ -150,11 +152,11 @@ Op het scherm staat bij `File` het volledige pad. In Python 3.10 en ouder ontbre
 
 Wat dit laat zien: het vangnet vangt alleen wat je test. Zonder test 4 had de fout erin gezeten met alleen maar groene tests.
 
-**Papieren route.** Met de regels na regel 6: `prijs(70, True)`: `bedrag` 6, niet onder de 12, wel 65 of ouder: 5, pas: 4, niet onder de 4. Uitkomst 4. `prijs(64, False)`: 6, niet onder de 12, niet 65 of ouder, geen pas, niet onder de 4. Uitkomst 6.
+**Papieren route.** (T1) Met de regels na regel 6: `prijs(70, True)`: `bedrag` 6, niet onder de 12, wel 65 of ouder: 5, pas: 4, niet onder de 4. Uitkomst 4. `prijs(64, False)`: 6, niet onder de 12, niet 65 of ouder, geen pas, niet onder de 4. Uitkomst 6.
 
 ## Opdracht 3
 
-**a.**
+**a.** (T2)
 
 ```text
 Zwembad De Plons
@@ -165,7 +167,7 @@ Totaal: 8
 
 Lies betaalt 4: 5 als senior, min 1 voor de pas (opdracht 2 is al gebouwd).
 
-**b.** In `bon`, tussen regel 23 en 24: een `elif` na de regel voor kinderen.
+**b.** (T2) In `bon`, tussen regel 23 en 24: een `elif` na de regel voor kinderen.
 
 ```python
         if persoon["leeftijd"] < 12:
@@ -178,19 +180,19 @@ Lies betaalt 4: 5 als senior, min 1 voor de pas (opdracht 2 is al gebouwd).
 
 Ook goed: na regel 25 (nog in de lus, vóór de print op regel 26) een losse `if persoon["leeftijd"] >= 65:` met `soort = "senior"`. Fout: na regel 26, want dan is de regel al geprint. Fout is ook een verandering in `prijs`: die gaat over het bedrag, niet over de tekst op de bon.
 
-**c en d.** De bon van 3a, met bovenaan `Alle tests geslaagd` en daaronder ook de bon van de familie.
+**c en d.** (T1) De bon van 3a, met bovenaan `Alle tests geslaagd` en daaronder ook de bon van de familie.
 
-**e.** Ja, de tests van `prijs` en `totaal` slagen nog; aan die functies is niets veranderd. Het getal 65 staat nu op twee plekken: in `prijs` en in `bon`. (Het getal 12 stond er al twee keer in: regel 5 en regel 22.) Daar gaat D2.5 over.
+**e.** (T2) Ja, de tests van `prijs` en `totaal` slagen nog; aan die functies is niets veranderd. Het getal 65 staat nu op twee plekken: in `prijs` en in `bon`. (Het getal 12 stond er al twee keer in: regel 5 en regel 22.) Daar gaat D2.5 over.
 
 ## Opdracht 4
 
-**a.**
+**a.** (T1)
 
 | functie | erin | eruit | roept aan |
 | --- | --- | --- | --- |
 | `tel_kinderen(groep)` | een lijst met personen | een getal: hoeveel personen jonger dan 12 zijn | niemand |
 
-**b.**
+**b.** (T2)
 
 ```python
 assert tel_kinderen(familie) == 2
@@ -201,7 +203,7 @@ assert tel_kinderen([]) == 0
 
 Het paar randgevallen ligt bij de grens van `prijs` en `bon`: 11 is een kind, 12 niet. De grens haal je uit wat het programma al "kind" noemt.
 
-**c.**
+**c.** (T2)
 
 ```python
 def tel_kinderen(groep):
@@ -212,7 +214,7 @@ def tel_kinderen(groep):
     return aantal
 ```
 
-**d.** Na regel 26 (na de lus, vóór `print("Totaal:", ...)` op regel 27), ingesprongen zoals de regels van `bon` zelf:
+**d.** (T2) Na regel 26 (na de lus, vóór `print("Totaal:", ...)` op regel 27), ingesprongen zoals de regels van `bon` zelf:
 
 ```python
     print("Aantal kinderen:", tel_kinderen(groep))
@@ -231,21 +233,21 @@ Aantal kinderen: 2
 Totaal: 9
 ```
 
-**e.** Alle tests: die van Sam, die van opdracht 2 en de vier nieuwe. En de bon vergelijken met wat je verwacht.
+**e.** (T1) Alle tests: die van Sam, die van opdracht 2 en de vier nieuwe. En de bon vergelijken met wat je verwacht.
 
 Veelgemaakte fout: `tel_kinderen` laten printen in plaats van `return`. Dan kun je hem niet testen met `assert` en staat er `Aantal kinderen: None` op de bon (D1.11).
 
 ## Opdracht 5
 
-**a.** Regel 5 (`if leeftijd < 12:` in `prijs`) en regel 22 (`if persoon["leeftijd"] < 12:` in `bon`). Wie opdracht 4 heeft gedaan: ook de regel in `tel_kinderen`. En als je het programma met de hand doorzoekt: de test op regel 38.
+**a.** (T2) Regel 5 (`if leeftijd < 12:` in `prijs`) en regel 22 (`if persoon["leeftijd"] < 12:` in `bon`). Wie opdracht 4 heeft gedaan: ook de regel in `tel_kinderen`. En als je het programma met de hand doorzoekt: de test op regel 38.
 
-**b.** `assert prijs(12, False) == 6`. Na de wens is iemand van 12 een kind en betaalt 4. De test moet worden `assert prijs(12, False) == 4`. Dat mag nu, omdat de wens de eis verandert: de test volgt de eis. In de les ging het om een test die niet meer klopte terwijl de eis hetzelfde bleef; dan heeft de test gelijk en zit de fout in je verandering. Een goed paar voor de nieuwe grens is 12 en 13: `assert prijs(13, False) == 6` erbij.
+**b.** (I) `assert prijs(12, False) == 6`. Na de wens is iemand van 12 een kind en betaalt 4. De test moet worden `assert prijs(12, False) == 4`. Dat mag nu, omdat de wens de eis verandert: de test volgt de eis. In de les ging het om een test die niet meer klopte terwijl de eis hetzelfde bleef; dan heeft de test gelijk en zit de fout in je verandering. Een goed paar voor de nieuwe grens is 12 en 13: `assert prijs(13, False) == 6` erbij.
 
-**c.** Regel 22. Een kind van 12 betaalt dan 4 euro (regel 5 is wel veranderd), maar staat op de bon als `volwassene`. Geen test merkt het: `bon` heeft geen asserts. Als hij regel 5 vergeet, vangt de veranderde test van 5b het wel. Les voor D2.5: wat op twee plekken staat, vergeet je op één plek.
+**c.** (I) Regel 22. Een kind van 12 betaalt dan 4 euro (regel 5 is wel veranderd), maar staat op de bon als `volwassene`. Geen test merkt het: `bon` heeft geen asserts. Als hij regel 5 vergeet, vangt de veranderde test van 5b het wel. Les voor D2.5: wat op twee plekken staat, vergeet je op één plek.
 
 ## Opdracht 6
 
-**a.** Na regel 8 (na de pas, vóór gratis), of na regel 6:
+**a.** (T2) Na regel 8 (na de pas, vóór gratis), of na regel 6:
 
 ```python
     if maandag:
@@ -254,9 +256,9 @@ Veelgemaakte fout: `tel_kinderen` laten printen in plaats van `return`. Dan kun 
 
 Na regel 10 is fout: dan betaalt een peuter op maandag -1 euro.
 
-**b.** `prijs` wordt aangeroepen op regel 16 (in `totaal`), regel 26 (in `bon`) en in de vijf tests op regel 36 tot en met 40. Overal moet een derde argument bij. Maar `totaal` en `bon` weten zelf niet of het maandag is. Die krijgen dus ook een parameter `maandag` (regel 13 en 19), en dan veranderen hun aanroepen mee: regel 27 (`totaal` in `bon`), de twee tests van `totaal` (regel 41 en 42) en het hoofdprogramma (regel 46).
+**b.** (T2) `prijs` wordt aangeroepen op regel 16 (in `totaal`), regel 26 (in `bon`) en in de vijf tests op regel 36 tot en met 40. Overal moet een derde argument bij. Maar `totaal` en `bon` weten zelf niet of het maandag is. Die krijgen dus ook een parameter `maandag` (regel 13 en 19), en dan veranderen hun aanroepen mee: regel 27 (`totaal` in `bon`), de twee tests van `totaal` (regel 41 en 42) en het hoofdprogramma (regel 46).
 
-**c.** Twee nieuwe regels in `prijs` en ongeveer veertien veranderde regels: 3, 13, 16, 19, 26, 27, 36 tot en met 42 en 46. Tests, bijvoorbeeld:
+**c.** (T2) Twee nieuwe regels in `prijs` en ongeveer veertien veranderde regels: 3, 13, 16, 19, 26, 27, 36 tot en met 42 en 46. Tests, bijvoorbeeld:
 
 ```python
 assert prijs(30, False, True) == 5
@@ -279,9 +281,9 @@ def bezorgkosten(afstand, spoed):
 
 De wens: binnen 1 kilometer is bezorgen gratis. Spoed kost ook dan 2 euro.
 
-1. Erin: een afstand (een getal, in kilometers) en of het spoed is (`True` of `False`). Eruit: de kosten, een getal. (doel 1)
-2. Na regel 4 (of na regel 2): vóór de regels over spoed, want spoed moet er daarna nog 2 euro bij kunnen doen. (doel 2) Onderaan, na regel 6, maakt ook spoed gratis.
-3. Bijvoorbeeld `assert bezorgkosten(0.5, True) == 2` of `assert bezorgkosten(0.5, False) == 0`. Daarna voer je alle tests uit, ook de oude. (doel 3)
+1. (T1) Erin: een afstand (een getal, in kilometers) en of het spoed is (`True` of `False`). Eruit: de kosten, een getal. (doel 1) Veelgemaakte fouten: spoed vergeten bij "erin", of bij "eruit" schrijven dat de functie de kosten print.
+2. (T2) Na regel 4 (of na regel 2): vóór de regels over spoed, want spoed moet er daarna nog 2 euro bij kunnen doen. (doel 2) Onderaan, na regel 6, maakt ook spoed gratis. Veelgemaakte fout: "na regel 6", omdat onderaan bij de zwembadles goed was.
+3. (T2) Bijvoorbeeld `assert bezorgkosten(0.5, True) == 2` of `assert bezorgkosten(0.5, False) == 0`. Daarna voer je alle tests uit, ook de oude. (doel 3) Veelgemaakte fouten: het verwachte getal uit de code halen in plaats van uit de wens, en alleen de nieuwe test uitvoeren.
 
 De nieuwe regels: `if afstand < 1:` met daaronder `kosten = 0`. Wie "binnen 1 kilometer" leest als "1 kilometer of minder" en `<=` schrijft, is ook goed; dat is een vraag voor wie de wens stelde.
 

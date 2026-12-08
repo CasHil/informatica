@@ -32,6 +32,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit H1.3: het veel-op-veel verband. Een lid 
 Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op. Daarna klikken.
 Goed is B: de tussentabel uitleningen heeft een verwijzing naar leden en een naar boeken, plus de gegevens van de combinatie (datum).
 Wie A of C kiest, zet meer waarden in één cel of herhaalt rijen (H1.3, H1.4). Wie D kiest, kent de tussentabel nog niet: terug naar H1.3 slide 11 tot 13.
+Tweede vraag mondeling, uit C5.3: "Wat doet GROUP BY in een vraag met COUNT?" (telt per groep: één regel per waarde van de kolom). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Ik heb dit straks nodig bij mijlpaal 3.
 Brug: "Vandaag bouw je zo'n database helemaal zelf, voor een situatie die je nog niet kent. Eerst kijken we naar de kantine."
 -->
 
@@ -55,6 +56,7 @@ Klik 1: vraag 1 staat er. Voorspel. Klik 2: het pad loopt van leerlingen naar be
 Klik 3: vraag 2. Voorspel. Klik 4: het pad stopt: bestellingen heeft geen kolom die naar broodjes wijst. De gele ? staat op de plek van de lijn.
 Klik 5: vraag 3. Voorspel. Klik 6: het pad komt tot bestellingen en stopt. Eén ontbrekende verwijzing breekt twee vragen.
 Vraag aan de klas: "Wat ontbreekt en in welke tabel?" Laat twee leerlingen antwoorden, dan klik 7: broodje_id in bestellingen.
+De klas let op de plek waar het pad stopt (de gele ?). Een leerling verklaart waarom één ontbrekende verwijzing twee vragen breekt.
 Zeg nog niets over een naam voor wat we deden. Alleen: "Wie had dit gezien voor er iets gebouwd was?"
 -->
 
@@ -80,15 +82,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een model testen met vragen
-- Een database bouwen met regels
-- Van pad naar SELECT met JOIN
+- Testen: een model met vragen
+- Bouwen: een database met regels
+- Omzetten: een pad naar SELECT
 
 </Stagger>
 
 <!--
 DOELEN (0:09 tot 0:10). Bewust na de ontdekking.
 Waarom dit ertoe doet: een database die je zonder test bouwt, ontdek je pas als iemand een vraag stelt die hij niet aankan. Vandaag doe je het in de goede volgorde: eerst vragen, dan model, dan bouwen, dan bewijzen.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Doel 1 controleren we bij controle 3 en bij mijlpaal 1. Doel 2 bij controle 4 en mijlpaal 2 en 3. Doel 3 bij controle 2 en in het exit-ticket.
 -->
 
@@ -159,6 +162,8 @@ Klik 2: "Eerste stap van het pad: naar leerlingen. De verwijzing is leerling_id 
 Klik 3: "Tweede stap: naar broodjes, met broodje_id. Dezelfde vorm. Twee stappen, twee JOINs."
 Klik 4: "Nu pas het SELECT, bovenaan. Ik weet nu welke tabellen er zijn en kan kiezen wat ik wil zien: de naam van de leerling en het broodje. Dat is makkelijker dan begin met SELECT en dan gokken."
 Klik 5: de uitkomst. "Vijf bestellingen, vijf regels. Klopt: Noor bestelde twee keer hummus."
+Ik lees de SELECT regel voor regel hardop en zeg bij elke JOIN welke tabel en welke kolommen ik pak. Haakt een leerling af, dan teken ik het pad op het bord met pijlen en laat ik hem de volgende regel zeggen.
+Verbinding: het pad van de kantine (de tekening) naast de SELECT: een regel per stap van het pad.
 Zeg het patroon: "Een pad met n tabellen heeft n min 1 JOINs."
 Bewust niet erbij: LEFT JOIN, subvragen. Tellen (COUNT, GROUP BY) komt in het practicum bij vraag 1 uit C5.3.
 -->
@@ -207,9 +212,9 @@ Daarna: "Hierna begint het practicum. Pennen en papier, geen computers."
 
 <Mijlpalen :nu="1" :stappen="[{ titel: 'Het model op papier', tijd: '8 minuten', tekent: 'docent' }, { titel: 'De database draait', tijd: '11 minuten', tekent: 'buurtweetal' }, { titel: 'Regels en vragen getest', tijd: '7 minuten', tekent: 'docent' }]" />
 
-- Entiteiten, attributen, sleutels
-- Verbanden met 1 en N
-- Loop de drie vragen erdoor
+- Teken het model, loop de vragen door
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan partner, dan ik
 
 <Timer :minuten="8" />
 
@@ -217,6 +222,8 @@ Daarna: "Hierna begint het practicum. Pennen en papier, geen computers."
 PRACTICUM, deel 1 (0:18 tot 0:26). Werkblad opdracht 3. Geen computers. Het tweetal leest het verhaal, tekent het ER-diagram (H1.2) en doet de vragentest met een potlood: bij elke vraag het pad opschrijven en zien of het doorloopt.
 Ik loop langs elk tweetal en teken mijlpaal 1 af als: (1) vier entiteiten met een sleutel, (2) alle lijnen hebben een 1 en een N, (3) het model heeft een tussentabel-situatie goed: bezoekers en vrijwilligers horen via reparaties bij elkaar, (4) de drie paden lopen door. Zie het lesplan voor wat ik zie en wat ik vraag.
 Bij het aftekenen geef ik het namenblad (laatste bladzijde van het werkblad, knip af): de namen voor tabellen en kolommen, zodat rijen.sql past. Wie ik niet heb gezien, krijgt het om 0:26 toch; die tweetallen loop ik tijdens mijlpaal 2 langs.
+Ik zeg de zes punten: wat (het model en de vragentest, daarna mijlpaal 2 en 3), hoe (in het tweetal dat ik heb samengesteld, typer en meelezer; de eerste twee minuten zonder hulp), hoe lang (de timer: acht, elf en zeven minuten), hulp (hulpkaart, partner, ik), het werk (ik teken de mijlpalen af; geen cijfer; huiswerk doe je thuis) en klaar (een vierde vraag voor het café bedenken en zijn pad volgen).
+Wie bij controle 3 of 4 fout had, werkt eerst met mij aan het model van het bord. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Timer starten op 8 minuten. Wie klaar is en afgetekend, begint met opdracht 4a op papier (de volgorde van de rijen) en wacht op de computer tot 0:28.
 -->
 
@@ -287,6 +294,7 @@ AFSLUITING (0:46 tot 0:50). Op een briefje, alleen, naam erop, inleveren bij de 
 1 (doel 1): model klanten, bestellingen en producten waarin bestellingen geen verwijzing naar producten heeft; de vraag "Welke klanten kochten een fietsbel?" Goed: de verwijzing product_id in bestellingen ontbreekt.
 2 (doel 2): vul klanten, bestellingen en producten. Goed: klanten en producten eerst, in elke volgorde, bestellingen als laatste.
 3 (doel 3): voor het pad reparaties, vrijwilligers en tafels: schrijf de twee JOIN-regels. Goed: JOIN vrijwilligers ON reparaties.vrijwilliger_id = vrijwilligers.vrijwilliger_id en JOIN tafels ON vrijwilligers.tafel = tafels.tafel.
+Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 1 of 3 goed, dan loop ik in H2.4 eerst langs die leerlingen.
 Zeg tot slot wat huiswerk is (zie lesplan) en dat de volgende les de eindopdracht is: dezelfde stappen, nu individueel, voor een situatie naar keuze.
 -->
 

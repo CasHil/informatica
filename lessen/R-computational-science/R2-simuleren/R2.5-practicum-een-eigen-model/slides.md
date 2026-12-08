@@ -34,6 +34,7 @@ temp = temp - factor * (temp - kamer)
 VOORKENNIS (0:00 tot 0:03). Ophalen uit R1.2: toestand, modelregel en instelling. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is C: temp is het getal dat verandert. Factor en kamer zijn instellingen: je kiest ze en ze blijven gelijk. Stap komt niet in de regel voor.
 Wie A of B kiest, verwart toestand en instelling: "Welk getal staat links van het is-teken en verandert elke ronde?" Wie D kiest, noemt iets uit de lus.
+Tweede vraag mondeling, uit D1.8: "Wat print for s in range(3): print(s)?" (0, 1, 2). Ik heb dat straks nodig bij het voordoen. Wie 1, 2, 3 zegt, telt vanaf één: laat het zien met range(3) op het bord. Ik wacht minstens drie seconden en kies met een naamstokje.
 Brug: "Vandaag bouw je zo'n model zelf, voor een verschijnsel dat je kiest. De les erna ga je er een vraag mee beantwoorden."
 -->
 
@@ -64,7 +65,7 @@ clicks: 5
 <Modelkaart />
 
 <!--
-ONTDEKKEN (0:06 tot 0:09). De modelkaart van het programma dat 55 m/s gaf. Het verschijnsel staat er al. Vóór elke klik zeggen tweetallen op het wisbordje wat ze op die regel verwachten; ik loop langs en kies er één.
+ONTDEKKEN (0:06 tot 0:09). De modelkaart van het programma dat 55 m/s gaf. Het verschijnsel staat er al. Vóór elke klik zeggen tweetallen op het wisbordje wat ze op die regel verwachten; ik loop langs en kies er één. Ik zeg waarop de klas let: past mijn antwoord bij wat er verschijnt? Na klik 5 verklaart een leerling waarom de laatste regel erbij hoort.
 Klik 1: de toestand, het getal dat verandert. Klik 2: de modelregel. Klik 3: de instellingen: g en c, en de tijdstap van 1 seconde (R1.3). Klik 4: het begin en hoe lang. Klik 5: de controle. Die regel vergeten de meeste tweetallen; vraag: "Wat is dit en waarom staat het erbij?"
 Zeg: "Vijf dingen op één kaart. Als je die kunt invullen, kun je het programma schrijven. Als je de laatste regel niet kunt invullen, weet je straks niet of je programma klopt."
 c is zo gekozen dat de eindsnelheid ongeveer 55 m/s is: wortel uit 9,8 gedeeld door 0,0032 is 55,3.
@@ -78,16 +79,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een modelkaart maken voor een verschijnsel
-- Een model bouwen en elke stap controleren
-- De mijlpalen en de beoordeling noemen
+- Maken: een modelkaart invullen
+- Bouwen: elke stap tegen je handrekening leggen
+- Noemen: wat af is bij mijlpaal 2
 
 </Stagger>
 
 <!--
 DOELEN (0:09 tot 0:10). De doelen komen na de ontdekking: de leerlingen hebben net zelf het controlefeit gevonden.
 Waarom dit ertoe doet: wie een model bouwt zonder kaart en zonder controle, weet na een uur niet of het klopt. Wie dat wel doet, kan er in R2.6 een vraag mee beantwoorden.
-Doel 1 controleer ik bij CONTROLE 2 en bij mijlpaal 1, doel 2 bij CONTROLE 1 en 3 en bij mijlpaal 2, doel 3 in het exit-ticket.
+Per doel een werkwoord en hoe je het laat zien. Doel 1 controleer ik bij CONTROLE 2 en bij mijlpaal 1, doel 2 bij CONTROLE 1 en 3 en bij mijlpaal 2, doel 3 in het exit-ticket.
 -->
 
 ---
@@ -120,7 +121,7 @@ const stappen = [
 
 <!--
 VOORDOEN, hardop denken (0:10 tot 0:15). Eén klik per denkstap. Het programma is het model van de modelkaart, drie stappen lang. Het is dezelfde indeling als bij het thee-model van R1.2; de lus is die van R1.3, met een tijdstap van 1 seconde.
-Ik zeg bij klik 4 en 6 eerst de handrekening hardop en vergelijk dan met het getal in het vakje:
+Ik loop de code regel voor regel na en noem de waarden hardop. Bij klik 4 en 6 rekent de klas mee op het wisbordje; ze letten op of hun getal gelijk is aan dat in het vakje, en een leerling verklaart waarom de winst per seconde kleiner wordt. Haakt iemand af, dan doe ik één stap nog eens op het bord. Ik zeg bij klik 4 en 6 eerst de handrekening hardop en vergelijk dan met het getal in het vakje:
 Klik 1 tot 3: "Eerst de toestand, dan de twee instellingen. Dat is de kaart."
 Klik 4: "Nieuwe snelheid is oude snelheid plus 9,8 min de luchtweerstand. De luchtweerstand is nul, want ik val nog niet. Dus 9,8."
 Klik 5: "En de print laat 1 en 9,8 zien. Dit klopt met mijn handrekening."
@@ -246,16 +247,16 @@ Daarna starten de tweetallen. Wie nog geen model heeft gekozen, kiest nu.
 
 # Deel 1: kaart en handrekening
 
-- Kies een model
-- Vul de modelkaart in (werkblad)
-- Reken twee stappen met de hand
-- Laat mijlpaal 1 aftekenen
+- Wat: model kiezen, kaart, handrekening
+- Hoe: tweetal, eerste twee minuten zonder hulp
+- Hulp: hulpkaart, dan partner, dan ik
+- Klaar? Laat mijlpaal 1 aftekenen
 
 <Timer :minuten="10" />
 
 <!--
 PRACTICUM, deel 1 (0:24 tot 0:34). Tweetallen, op papier. Typer en meelezer: nu schrijft één de kaart, de ander rekent de stappen na; wissel bij de handrekening.
-Tijd: model kiezen 2 minuten, kaart 5 minuten, handrekening 3 minuten.
+Tijd: model kiezen 2 minuten, kaart 5 minuten, handrekening 3 minuten. Ik zeg de zes punten: wat (kaart en handrekening), hoe (tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, partner, ik), het werk (ik teken mijlpaal 1 af) en klaar (alvast de computer).
 Ik loop langs elk tweetal en teken mijlpaal 1 af (zie het lesplan): is de toestand één getal dat verandert, staan de instellingen met getallen, is er een controlefeit dat je zonder het model weet, en staat de handrekening van twee stappen op papier?
 Wie klaar is voor 0:34, begint alvast met de computer.
 -->
@@ -279,15 +280,15 @@ Daarna gaan de computers aan.
 
 # Deel 2: typ stap 1 en maak er een lus van
 
-- Typ één stap, controleer met je handrekening
-- Maak een lus, print elke stap
-- Print niet elke stap
-- Laat het model draaien tot de duur
+- Wat: stap 1 en 2 uit het werkblad
+- Hoe: tweetal, eerste twee minuten zonder hulp
+- Hulp: hulpkaart, dan partner, dan ik
+- Klaar? Stap 3 en 4 zijn huiswerk
 
 <Timer :minuten="11" />
 
 <!--
-PRACTICUM, deel 2 (0:35 tot 0:46). Computers aan; opstarten kost ongeveer 3 minuten. Typer en meelezer wisselen na stap 2.
+PRACTICUM, deel 2 (0:35 tot 0:46). Computers aan; opstarten kost ongeveer 3 minuten. Ik zeg de zes punten: wat (stap 1 en 2: typ één stap, controleer met je handrekening, maak er dan een lus van), hoe (tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, partner, ik), het werk (stap 3 en 4 zijn huiswerk; mijlpaal 2 toon je in R2.6) en klaar (stap 3 beginnen). Typer en meelezer wisselen na stap 2.
 Wat ik zie: een lus van honderd stappen zonder eerst één stap te controleren. Dan zeg ik: "Laat de lus eerst drie keer draaien; klopt dat met je handrekening?"
 Wie in deze les klaar is met stap 3 en 4, begint thuis niet opnieuw: mijlpaal 2 vraagt dat het model draait en dat de uitvoer tegen het controlefeit is gehouden. Dat is het huiswerk.
 0:44: "Leg je pen neer. Schrijf in je logboek wat af is en wat je thuis doet."
@@ -304,6 +305,6 @@ Wie in deze les klaar is met stap 3 en 4, begint thuis niet opnieuw: mijlpaal 2 
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, ieder voor zich; ook als je in een tweetal werkt. Inleveren bij de deur.
 Vraag 1 (doel 1): één getal dat verandert, en een feit dat je zonder het model weet. Vraag 2 (doel 3): het model draait, de uitvoer is naast het controlefeit gelegd, het logboek is bijgewerkt. Vraag 3 (doel 2): beide nalopen, stap voor stap.
-Na de les leg ik de briefjes per tweetal naast elkaar. Schrijven twee partners een andere toestand of een ander controlefeit op, dan begin ik in R2.6 bij dat tweetal.
+Na de les leg ik de briefjes per tweetal naast elkaar en noteer ik het percentage per antwoord. Schrijven twee partners een andere toestand of een ander controlefeit op, dan tik ik dat tweetal in R2.6 als eerste aan bij het aftekenen van mijlpaal 2.
 Vooruitblik (0:49 tot 0:50): "Aan het begin van de volgende les laat je zien dat je model draait. Dan beantwoord je er een vraag mee, met proeven zoals vorige week."
 -->

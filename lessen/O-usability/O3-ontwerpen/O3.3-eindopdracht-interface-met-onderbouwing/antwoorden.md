@@ -72,7 +72,7 @@ Beide leerlingen kregen dezelfde punten voor het ontwerp en de test. Het verschi
 
 ## Een uitgewerkte onderbouwing
 
-Voorbeeld bij het uitgewerkte dossier Studieplek uit [de antwoorden van O3.2](../O3.2-practicum-ontwerpen-testen-verbeteren/antwoorden.md). Voor niveau 2 (en 3 bij keuze 1 en 3).
+(I) Voorbeeld bij het uitgewerkte dossier Studieplek uit [de antwoorden van O3.2](../O3.2-practicum-ontwerpen-testen-verbeteren/antwoorden.md). Voor niveau 2 (en 3 bij keuze 1 en 3).
 
 **Keuze 1 (niveau 3).**
 
@@ -94,7 +94,7 @@ Voorbeeld bij het uitgewerkte dossier Studieplek uit [de antwoorden van O3.2](..
 
 **Keuze 3 (niveau 1, wat je niet wilt):** "Ik koos Fitts omdat de knop groot moet zijn. Het werkte goed." Het model wordt genoemd, niet uitgelegd; er is geen verwachting en geen uitslag.
 
-Wat een goede terugblik bevat (niveau 2): "Met twee testers kan ik niet zeggen hoe vaak dit voorkomt, en geen percentage geven. Beide testers zijn leerlingen uit mijn klas, dus ze kennen de mediatheek al. Ik zou volgende keer een tester kiezen die de app niet kent. Een volgende test (niveau 3): vijf testers, taak 'boek een plek voor morgen om tien uur', meten hoeveel van de vijf de eerste keer op Kies tikken, omdat mijn versie 2 daar iets aan veranderde."
+**Terugblik.** (I) Wat een goede terugblik bevat (niveau 2): "Met twee testers kan ik niet zeggen hoe vaak dit voorkomt, en geen percentage geven. Beide testers zijn leerlingen uit mijn klas, dus ze kennen de mediatheek al. Ik zou volgende keer een tester kiezen die de app niet kent. Een volgende test (niveau 3): vijf testers, taak 'boek een plek voor morgen om tien uur', meten hoeveel van de vijf de eerste keer op Kies tikken, omdat mijn versie 2 daar iets aan veranderde."
 
 ## Eigen werk en AI-hulp
 
@@ -134,7 +134,7 @@ Bij niveau 1 vraag ik door: "Wat staat er in je tabel bij verwachting?" en geef 
 
 **Exit-ticket.** Gegeven bij vraag 1: 2 van 2 testers vonden Boek zonder te zoeken.
 
-1. **Hick** zegt dat kiezen langer duurt als er meer keuzes zijn; met drie links kiest de gebruiker sneller. Verwachting: "Beide testers vinden Boek zonder te zoeken." Uitslag: dat klopte (2 van 2). Het model is hier bevestigd; bij twee testers is het geen bewijs. Drie zinnen volstaan: de keuze, het model in eigen woorden, de uitslag.
-2. **Het model of het ontwerp moet anders.** De verwachting klopte niet: dat zegt iets over het model (past het hier?) of over iets anders op het scherm (vergelijk de uitgewerkte keuze 1). Niet: de tester deed het fout. Wat verander je: iets wat bij de uitslag past.
-3. **Voorbeelden:** hoe vaak het voorkomt, of andere gebruikers het ook zo doen, of dat het ontwerp voor iedereen werkt, of een percentage. Volgende test: meer testers (bijvoorbeeld vijf), een nieuwe tester die de app niet kent, of een meting (aantal tikken, taak gelukt).
-4. Vrije reflectie; ik noteer wat leerlingen noemen voor mijn eigen lesplan.
+1. (T2) Doel 1. **Hick** zegt dat kiezen langer duurt als er meer keuzes zijn; met drie links kiest de gebruiker sneller. Verwachting: "Beide testers vinden Boek zonder te zoeken." Uitslag: dat klopte (2 van 2). Het model is hier bevestigd; bij twee testers is het geen bewijs. Drie zinnen volstaan: de keuze, het model in eigen woorden, de uitslag. Fout: "Hick" noemen zonder uitleg (niveau 1) of schrijven dat de leerling het mooi vindt.
+2. (I) Doel 2. **Het model of het ontwerp moet anders.** De verwachting klopte niet: dat zegt iets over het model (past het hier?) of over iets anders op het scherm (vergelijk de uitgewerkte keuze 1). Niet: de tester deed het fout. Wat verander je: iets wat bij de uitslag past. Fout: "de tester deed het fout" of de verwachting verzwijgen.
+3. (I) Doel 3. **Voorbeelden:** hoe vaak het voorkomt, of andere gebruikers het ook zo doen, of dat het ontwerp voor iedereen werkt, of een percentage. Volgende test: meer testers (bijvoorbeeld vijf), een nieuwe tester die de app niet kent, of een meting (aantal tikken, taak gelukt). Fout: een percentage geven bij twee testers.
+4. Vrije reflectie, geen label; ik noteer wat leerlingen noemen voor mijn eigen lesplan.

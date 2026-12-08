@@ -28,12 +28,34 @@ Schrijf de letter op je wisbordje.
 <Keuze :opties="['loop naar de vlag', 'vooruit', 'ga een stukje naar rechts', 'teken een dak']" :goed="1" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit S.2, de les over het stappenplan aan het begin van het jaar: de robot op het raster.
+VOORKENNIS (0:00 tot 0:02). Ophalen uit S.2, de les over het stappenplan aan het begin van het jaar: de robot op het raster.
 Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is B: een van de drie opdrachten die hij kent, op één manier uit te voeren.
 Wie A kiest, denkt dat de robot weet waar hij heen moet. Wie C kiest, ziet niet dat "een stukje" op meer manieren kan. Wie D kiest, is het huisje vergeten: de robot vult nooit iets in.
 Mondeling: "Hoe heette zo'n lijst met opdrachten?" Een stappenplan. "En als de computer het uitvoert?" Een programma.
+Mondeling, uit D1.7, een traceervraag: i = 0, dan while i < 3 met i = i + 1 erin. "Welke waarde heeft i als de lus stopt?" Drie. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Wie 2 of 4 zegt, loopt een while-lus nog niet goed na.
 Brug: "Je hoort vaak: het algoritme van TikTok. Vandaag zoeken we uit wat dat woord precies betekent. Het begint bij de kassa."
+-->
+
+---
+clicks: 4
+---
+
+# Dit leer je in de hele unit
+
+<Stagger :at="1">
+
+- Vandaag: wat een goed stappenplan is
+- Dan: zoeken in een lijst
+- Daarna: sorteren, snel en langzaam
+- Aan het eind: klopt het, en hoe snel?
+
+</Stagger>
+
+<!--
+OVERZICHT (0:02 tot 0:03). Voorstructurering: wat B1 oplevert en hoe de lessen samenhangen. Ik zeg het woord algoritme nog niet.
+"Alles in B1 draait om stappenplannen die altijd werken. Vandaag: wat is zo'n plan precies. Dan zoeken, dan sorteren, en aan het eind: klopt het, en hoe snel is het?"
+Eén klik per punt. Daarna meteen door naar het wisselgeld.
 -->
 
 ---
@@ -89,14 +111,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Zeggen wanneer een stappenplan een algoritme is
-- Een algoritme stap voor stap uitvoeren
-- Stappen terugvinden in Python
+- Beoordelen: noem de eis en een invoer
+- Uitvoeren: vul de spoortabel in
+- Aanwijzen: noem de regel bij elke stap
 
 </Stagger>
 
 <!--
 DOELEN (0:13 tot 0:14). De doelen komen bewust na het wisselgeld: de klas heeft de eisen dan al zelf gevonden.
+Per doel een werkwoord en hoe je het laat zien: ik kom er bij de controle en het exit-ticket op terug.
 Waarom: "het algoritme" van een app hoor je elke dag. Een algoritme is geen geheim apparaat maar een stappenplan dat altijd werkt. Heel B1 gaat over algoritmen: zoeken, sorteren, en bewijzen dat ze kloppen en snel zijn.
 -->
 
@@ -153,7 +176,7 @@ clicks: 8
 <!--
 UITLEG stap 2 en VOORDOEN, hardop denken (0:18 tot 0:23). Eén nieuw idee: een algoritme in woorden uitvoeren. Eén klik per denkstap. Bij elke stap dezelfde drie vragen:
 "Hoeveel moet er nog terug?" "Welke munt heb ik in mijn hand?" "Past hij?"
-Vanaf klik 4 zegt de klas de vragen mee en voorspelt het antwoord voor ik klik.
+Vanaf klik 4 zegt de klas de vragen mee en voorspelt het antwoord voor ik klik. Waarop de klas let: de munt in mijn hand en of hij past. Na klik 8 verklaart een leerling waarom 20 twee keer wordt gegeven.
 Klik 7: na een munt die paste, probeer ik dezelfde munt nog een keer. Daarom kan 20 twee keer.
 Klik 8: stap 2 is de rem. Zonder die stap stopt het algoritme nooit.
 Daarna: zo komt het in een spoortabel, één regel per klik. Dat is werkblad opdracht 1.
@@ -292,14 +315,23 @@ Minder dan 80% goed: de vorige slide nog een keer; de klas zegt bij elke groep r
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: opdracht 2, 3a, 3b, 4a, 4b
-- Vwo: opdracht 2, 3a, 3c, 4a tot 4c
-- Klaar? Opdracht 6
+- Vwo: opdracht 2, 3a, 3c, 4a–4c
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Alleen. Klaar? Opdracht 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 4 en 5 goed gingen. Anders opdracht 2a klassikaal en korter zelfstandig werken.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 6).
 Alles op papier. Opdracht 4d is huiswerk op de computer, vwo ook opdracht 5.
+Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2a.
 Ik loop eerst langs wie bij de wisbordjes twijfelde. Bij opdracht 2: "Kun je deze stap op twee manieren uitvoeren?"
 -->
 
@@ -315,7 +347,7 @@ Ik loop eerst langs wie bij de wisbordjes twijfelde. Bij opdracht 2: "Kun je dez
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 1: nee, het stopt nooit. 50, 47, ..., 5, 2, -1: op 0 kom je nooit uit. (doel 1)
 2: 100, 50, 10. (doel 2)
-Ik sorteer de briefjes na de les op vraag 1: de ophaalvraag van B1.2 gaat weer over de eisen.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 1, dan neem ik aan het begin van B1.2 een minuut extra voor de ophaalvraag over de eisen.
 Doel 3 zag ik bij controle 5; het komt terug in werkblad opdracht 4.
 -->
 

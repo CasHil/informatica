@@ -30,6 +30,19 @@ Tel hardop: hoeveel mail, hoeveel app, hoeveel telefoon, hoeveel nooit. De meest
 Vraag aan twee leerlingen: "Hoe wist je dat het nep was?" Schrijf hun woorden op het bord; ze komen straks terug.
 Brug uit F3.3: "Vorige keer ging het erom wat een bedrijf of school van je mag weten. Vandaag: wat als iemand het gewoon aan jou vraagt?"
 Wie "nooit" schrijft: "Dan heb je ze misschien niet herkend." Zeg niets over hoe het werkt, dat ontdekken ze zo.
+Tweede vraag mondeling, uit F3.2 (een eerdere unit): "Een bedrijf heeft een reden nodig om je gegevens te gebruiken. Hoe heet die reden?" Goed: grondslag. Naamstokje, minstens drie seconden wachten, een tweede leerling herhaalt het in eigen woorden. Zeg erbij: "Een vreemde die je een bericht stuurt, heeft die reden niet. Hij vraagt er gewoon om."
+-->
+
+---
+
+# Beveiliging begint bij mensen, en bij afspraken
+
+- F4.1: neppe berichten herkennen en melden
+- F4.2: afspraken zodat het niet aan één klik hangt
+
+<!--
+OVERZICHT (binnen de vier minuten van de opener, een halve minuut). Ik klik niet. De voorstructurering van de unit: wat levert hij op en hoe de lessen samenhangen.
+Zeg: "Aan het eind van deze unit weet je waarom beveiliging bij mensen begint en bij afspraken helpt. Vandaag herkennen we neppe berichten, de volgende keer maken we afspraken."
 -->
 
 ---
@@ -57,6 +70,7 @@ clicks: 1
 <!--
 ONTDEKKEN (0:07 tot 0:12, zes berichten in vijf minuten, dus ongeveer 50 seconden per bericht).
 Eerst iedereen op het wisbordje: E of N, tegelijk omhoog. Tel. Vraag een twijfelaar: "Waarom?"
+Waarop de klas let: de afzender, de zin die haast of druk zet en of het bericht iets vraagt. Na de klik verklaart een leerling waarom zijn oordeel klopte of niet.
 Dan klikken: het oordeel en alle aanwijzingen verschijnen. Noem de hefbomen nog NIET, dat doet de matrix straks.
 Een leerling mag zelf een stukje aantikken. Niet langer dan een minuut per bericht; wat afloopt, haal je bij de matrix in.
 -->
@@ -139,6 +153,7 @@ clicks: 6
 <!--
 ONTDEKKEN (0:12 tot 0:14, twee minuten). Eerst vragen, dan klikken. Voor klik 1 vraag ik: "Wat denk je: welke kolom heeft de meeste stippen?"
 Klik 1 tot en met 5: één kolom per klik. Zeg bij elke kolom de naam en laat een leerling een zin uit een bericht noemen die erbij hoort.
+Waarop de klas let: de stippen per kolom. Een leerling verklaart waarom haast in alle vier de neppe berichten zit.
 Haast zit in alle vier de neppe berichten. De naam voor zo'n gevoel dat iemand bij jou oproept is een hefboom.
 Klik 6: de echte mail met de tijdslimiet (lege ring). Ook echte berichten zetten soms druk. Dus druk is een alarm, geen bewijs.
 -->
@@ -151,14 +166,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Hefbomen in een bericht aanwijzen
-- Veilig reageren: stop, controleer, meld
-- Uitleggen waarom schaamte melden tegenhoudt
+- Aanwijzen: hefbomen in een bericht
+- Reageren: stop, controleer, meld
+- Uitleggen: waarom schaamte meldingen tegenhoudt
 
 </Stagger>
 
 <!--
-DOELEN (0:14 tot 0:15). De doelen staan na de ontdekking, omdat de hefbomen er anders al te veel van weggeven.
+DOELEN (0:14 tot 0:15). De doelen staan na de ontdekking, omdat de hefbomen er anders al te veel van weggeven. Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Waarom: bijna elke inbraak begint niet met een slim programma maar met iemand die iets aanklikt. Wie dat herkent, kan het stoppen.
 Eén zin over wat we NIET doen: we leren geen berichten bedenken die mensen misleiden. We leren ze herkennen en melden.
 -->
@@ -242,7 +257,7 @@ clicks: 1
 CONTROLE 2 (0:25 tot 0:26). Doel 2. Wisbordjes.
 Goed: C (controleer via een andere weg en meld). Wie A kiest, gaat mee in de hefboom autoriteit en haast.
 Wie B kiest, verspreidt het zonder te controleren. Wie D kiest, stopt wel, maar meldt niet: de volgende krijgt hetzelfde bericht.
-Minder dan 80% goed: terug naar slide 14, de drie woorden. Laat een leerling ze in eigen woorden zeggen.
+Minder dan 80% goed: terug naar slide 15, de drie woorden. Laat een leerling ze in eigen woorden zeggen.
 -->
 
 ---
@@ -296,16 +311,17 @@ Minder dan 80% goed: opdracht 3a samen doen voor ze zelfstandig werken.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 3 (twee berichten) en 4
-- Vwo: opdracht 3a, 4 en 5
-- Klaar? Opdracht 6 alvast
+- Havo 3, 4. Vwo 3a, 4, 5.
+- Alleen; twee minuten zonder hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Begin aan opdracht 6
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Alleen starten als controle 3 en 4 goed gingen.
-Ik loop eerst langs de leerlingen die bij controle 4 twijfelden.
-Opdracht 6 is huiswerk (ongeveer 10 minuten). Computer is niet nodig.
+Ik zeg de zes punten: wat (havo opdracht 3 en 4, vwo opdracht 3a, 4 en 5a en 5b), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee en lever niets in; opdracht 6 is huiswerk, ongeveer 10 minuten, computer niet nodig) en klaar (begin alvast aan opdracht 6).
+Wie bij controle 3 of 4 onder de 80% bleef, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Als de les uitloopt: opdracht 5 wordt huiswerk.
 -->
 
@@ -321,7 +337,7 @@ Als de les uitloopt: opdracht 5 wordt huiswerk.
 EXIT-TICKET (0:45 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Het bericht staat op het briefje:
 "Hoi, met de helpdesk. Je account is gehackt. Geef me nu je wachtwoord, dan herstel ik het."
 Antwoorden: 1 autoriteit, angst en haast; 2 niet antwoorden (stop), de helpdesk zelf bellen of op school langsgaan (controleer), meld het bij ICT-beheer; 3 schaamte en bang voor straf, dus de aanvaller heeft meer tijd.
-Na de les sorteer ik de briefjes op vraag 2. Dat bepaalt hoe ik F4.2 begin.
+Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 2, dan herhaal ik aan het begin van F4.2 "stop, controleer, meld" met één voorbeeld.
 -->
 
 ---

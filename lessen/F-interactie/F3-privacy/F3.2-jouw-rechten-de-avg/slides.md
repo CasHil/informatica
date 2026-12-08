@@ -33,6 +33,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit F3.1. Iedereen schrijft, op mijn teken t
 Goed: A. Wie B kiest, haalt C2.1 erbij (een gebeurtenis is een ding); wie C kiest, bedoelt de verzameling gegevens, niet wat je eruit afleidt.
 Vervolgvraag mondeling: "Wie had van de week een gedachte over wat een bedrijf van jou weet?" Eén of twee antwoorden.
 Zeg erbij: "Vandaag: wat mag jij daar zelf aan doen?"
+Tweede vraag mondeling, uit F2.1 (een eerdere unit): "Bij chatten bewaart een bedrijf een kopie van je bericht. Welke van de drie vragen uit F2.1 is dat: snelheid, bereik of blijvendheid?" Goed: blijvendheid. Naamstokje, minstens drie seconden wachten, een tweede leerling herhaalt het in eigen woorden.
 -->
 
 ---
@@ -61,6 +62,7 @@ Rij 2: "Ik wil het laten verbeteren." Klik: Rectificatie, artikel 16.
 Rij 3: "Ik wil dat het weg is." Klik: Vergetelheid, artikel 17. Zeg erbij dat dit recht grenzen heeft (bewaarplicht).
 Rij 4: "Ik wil het meenemen." Klik: Dataportabiliteit, artikel 20. Alleen voor gegevens die jij zelf gaf.
 Rij 5: "Ik wil dat ze ophouden." Klik: Bezwaar, artikel 21.
+Waarop de klas let: past het recht dat verschijnt bij wat ze zelf hadden opgeschreven? Na elke klik verklaart een leerling in eigen woorden wat dat recht doet.
 Wie een recht al zelf bedacht heeft, laat ik de naam zeggen voor ik klik. De namen zijn lastig: ze krijgen ze door te raden en daarna te zien, niet door ze te leren.
 -->
 
@@ -85,14 +87,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Bij een situatie het recht noemen
-- Uitleggen wanneer een bedrijf je gegevens mag gebruiken
-- Een inzageverzoek schrijven
+- Noemen: het recht bij een situatie
+- Uitleggen: persoonsgegeven en grondslag
+- Schrijven: kopie en minstens twee vragen
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). Ze komen na de ontdekking, zodat de rechten van de leerlingen zelf zijn.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: iedereen laat gegevens achter. Wie zijn rechten kent, kan er iets mee: vragen wat er is, laten verbeteren, stoppen.
 -->
 
@@ -147,7 +150,7 @@ Minder dan 80% goed: werkblad opdracht 2 klassikaal beginnen, drie regels.
 clicks: 3
 ---
 
-# Een bedrijf heeft een goede reden nodig
+# Een bedrijf heeft een grondslag nodig
 
 <Stagger :at="1">
 
@@ -167,7 +170,7 @@ Wat er niet bij komt: de afweging bij gerechtvaardigd belang.
 clicks: 1
 ---
 
-# Een webshop gebruikt je adres om te bezorgen. Welke reden?
+# Een webshop gebruikt je adres om te bezorgen. Welke grondslag?
 
 Schrijf de letter op je wisbordje.
 
@@ -320,15 +323,17 @@ Minder dan 80% goed: opdracht 4b klassikaal doen.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2 en 3
-- Vwo: opdracht 2 (alleen de gevoelige), dan 5a en 5b
-- Opdracht 4 nog niet klaar? Maak die af
+- Eerst opdracht 4c en 4d afmaken
+- Havo 2 en 3, vwo 2 en 5
+- Alleen; twee minuten zonder hulp
+- Vast? Hulpkaart, dan buur, dan ik
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:44). Alleen starten als controle 5 en 6 goed gingen. Anders eerst opdracht 4b klassikaal en het zelfstandig werken inkorten.
-Ik loop rond en begin bij wie bij controle 5 of 6 twijfelde. Opdracht 6 is huiswerk (computer of telefoon nodig).
+Ik zeg de zes punten: wat (eerst 4c en 4d, dan de route; vwo doet bij opdracht 2 alleen de sterretjes en daarna 5a en 5b), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee en lever niets in; opdracht 6 is huiswerk, computer of telefoon nodig) en klaar (begin alvast aan opdracht 6).
+Wie bij controle 5 of 6 onder de 80% bleef, werkt eerst met mij aan opdracht 4b. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 -->
 
 ---
@@ -343,7 +348,7 @@ Ik loop rond en begin bij wie bij controle 5 of 6 twijfelde. Opdracht 6 is huisw
 <!--
 EXIT-TICKET (0:44 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Vraag 1 volledig: welk recht gebruik je om gegevens te laten weghalen? Vraag 1 hoort bij doel 1, vraag 2 bij doel 2, vraag 3 bij doel 3.
 Antwoorden: 1 vergetelheid (wissen, artikel 17). 2 een reden uit de wet voor het gebruik van gegevens; voorbeelden: overeenkomst, wet, toestemming. 3 bijvoorbeeld: wie je bent, wat je vraagt (kopie, waarvoor, met wie, hoe lang, waar vandaan), bewijs van identiteit, termijn.
-Ik sorteer de briefjes op vraag 2. Bij veel fouten begin ik F3.3 met één voorbeeld extra.
+Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 2, dan begin ik F3.3 met één voorbeeld van een grondslag die geen toestemming is.
 -->
 
 ---

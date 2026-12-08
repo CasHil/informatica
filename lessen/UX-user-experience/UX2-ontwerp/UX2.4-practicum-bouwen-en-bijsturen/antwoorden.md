@@ -4,9 +4,9 @@ Voor de docent: een uitgewerkt voorbeeld van het dossier, de checklists voor mij
 
 ## Een uitgewerkt voorbeeld (Fietsklaar, Noor)
 
-**Opdracht 1.** Versie 1 heeft de schermen `start`, `tijd`, `gegevens`, `klaar`, `mislukt` (vijf). Elke knop leidt naar een bestaand scherm; `mislukt` wordt bereikt vanaf `tijd` (Donderdag 10:00, die tijd is net weg). `padcheck.py` meldt dat het pad klopt.
+**Opdracht 1.** (T1) Versie 1 heeft de schermen `start`, `tijd`, `gegevens`, `klaar`, `mislukt` (vijf). Elke knop leidt naar een bestaand scherm; `mislukt` wordt bereikt vanaf `tijd` (Donderdag 10:00, die tijd is net weg). `padcheck.py` meldt dat het pad klopt.
 
-**Opdracht 2.** Taak: "Maak een afspraak voor woensdag." De tester (naam ingevuld) tikt:
+**Opdracht 2.** (T2) Taak: "Maak een afspraak voor woensdag." De tester (naam ingevuld) tikt:
 
 | Tik | Scherm | Waar tikte hij | Nodig? |
 | --- | --- | --- | --- |
@@ -19,7 +19,7 @@ Voor de docent: een uitgewerkt voorbeeld van het dossier, de checklists voor mij
 
 Aantal tikken: 6. Nodig: 3. Extra: 3 (tik 2, 4 en 5). Waar zocht hij: op `gegevens` tikte hij op de knop Andere tijd kiezen en kwam terug bij `tijd`. Op `tijd` tikte hij eerst op de titel. Wat zei hij: "Wat doet dit? Ik wil toch bevestigen?" Gevoel: 3. In de reis was het cijfer voor deze stap 1 en hoopten we op 4.
 
-**Opdracht 3.**
+**Opdracht 3.** (T2)
 
 | Probleem | Extra tikken | Gevoelscijfer | Past bij dalpunt? |
 | --- | --- | --- | --- |
@@ -28,7 +28,7 @@ Aantal tikken: 6. Nodig: 3. Extra: 3 (tik 2, 4 en 5). Waar zocht hij: op `gegeve
 
 Gekozen probleem: het eerste (2 extra tikken). Vwo: "Eerst het eerste: het kost twee extra tikken en het zit in het dalpunt van de reis. De titel kost één tik en zit niet in het dalpunt."
 
-**Opdracht 4.** Eén wijziging in `v2`: Andere tijd kiezen wordt een klein tekstlinkje in plaats van een knop (de knop Bevestig blijft de enige grote knop). Verwachting: 3 tikken. Meten: tikken tellen bij de volgende test.
+**Opdracht 4.** (T2) Eén wijziging in `v2`: Andere tijd kiezen wordt een klein tekstlinkje in plaats van een knop (de knop Bevestig blijft de enige grote knop). Verwachting: 3 tikken. Meten: tikken tellen bij de volgende test.
 
 Voor de leerling bij de hertest (zoals op slide 8): uitslag 4 tikken; de tik op de titel is gebleven. De verwachting klopte niet, wat zegt dat het eerste probleem is opgelost en dat het volgende (de titel) zichtbaar wordt. Dit voorbeeld komt terug in UX2.5.
 
@@ -69,13 +69,13 @@ Ik haal in de les ongeveer twaalf tweetallen. Wie niet aan de beurt komt, laat h
 
 ## Opdracht 6 (vwo)
 
-**a.** Het aantal hangt van de tweede tester af; de leerling schrijft zijn echte getal. Een kloppend antwoord noemt tikken én nodige tikken.
-**b.** Een goed antwoord noemt ten minste één verschil (een andere plek waar hij zocht, een ander aantal tikken) en één overeenkomst (bijvoorbeeld dezelfde knop). Een tweede tester die op dezelfde plek zoekt, is sterker bewijs voor het probleem; een tweede tester die ergens anders zoekt, laat zien dat het niet maar één probleem is.
-**c.** Eén tester kan toeval zijn: twee testers geven geen percentage en geen zekerheid, wel een eerste signaal waar je moet kijken. Een leerling die zegt "een tweede tester bewijst het" krijgt de vraag: "Wat zou je zeggen bij twee verschillende uitkomsten?"
+**a.** (T1) Het aantal hangt van de tweede tester af; de leerling schrijft zijn echte getal. Een kloppend antwoord noemt tikken én nodige tikken.
+**b.** (T2) Een goed antwoord noemt ten minste één verschil (een andere plek waar hij zocht, een ander aantal tikken) en één overeenkomst (bijvoorbeeld dezelfde knop). Een tweede tester die op dezelfde plek zoekt, is sterker bewijs voor het probleem; een tweede tester die ergens anders zoekt, laat zien dat het niet maar één probleem is.
+**c.** (I) Eén tester kan toeval zijn: twee testers geven geen percentage en geen zekerheid, wel een eerste signaal waar je moet kijken. Een leerling die zegt "een tweede tester bewijst het" krijgt de vraag: "Wat zou je zeggen bij twee verschillende uitkomsten?"
 
 ## Opdracht 7 (extra)
 
-De hertest levert een getal. Klopt het met de verwachting, dan is het gekozen probleem op te lossen gebleken (bij één tester). Klopt het niet, dan staat er in het logboek wat het zegt: het probleem was niet de enige oorzaak, of de wijziging werkte anders dan gedacht. Beide zijn bruikbaar voor de verantwoording van UX2.5.
+(I) De hertest levert een getal. Klopt het met de verwachting, dan is het gekozen probleem op te lossen gebleken (bij één tester). Klopt het niet, dan staat er in het logboek wat het zegt: het probleem was niet de enige oorzaak, of de wijziging werkte anders dan gedacht. Beide zijn bruikbaar voor de verantwoording van UX2.5.
 
 ## Controlevragen
 
@@ -91,8 +91,8 @@ De goede letters zijn C, B, D en C: de laatste twee volgen elkaar niet op, de ee
 
 ## Exit-ticket
 
-1. **Dan zie je waar hij zoekt.** Helpen verbergt het probleem, en je weet niet of de volgende tester dezelfde fout maakt.
-2. **4 extra tikken** (7 tegenover 3), of het verschil. Niet goed: "7", want dat is het aantal tikken zonder de nodige tikken ernaast.
-3. **Scherm B**: 3 extra tikken is meer dan 1. Vwo zet het gevoelscijfer erbij. Niet goed: "A, die is makkelijk" (kiezen op gemak in plaats van op extra tikken).
-4. **Eén wijziging, en een verwachting in een getal**, bijvoorbeeld "4 tikken of minder". Niet goed: "dat het beter wordt", of twee wijzigingen.
-5. Vrije reflectie; ik sorteer de briefjes op vraag 4.
+1. (R) Doel 1. **Dan zie je waar hij zoekt.** Helpen verbergt het probleem, en je weet niet of de volgende tester dezelfde fout maakt.
+2. (T1) Doel 1. **4 extra tikken** (7 tegenover 3), of het verschil. Niet goed: "7", want dat is het aantal tikken zonder de nodige tikken ernaast.
+3. (T1) Doel 2. **Scherm B**: 3 extra tikken is meer dan 1. Vwo zet het gevoelscijfer erbij. Niet goed: "A, die is makkelijk" (kiezen op gemak in plaats van op extra tikken).
+4. (T2) Doel 2 en 3. **Eén wijziging, en een verwachting in een getal**, bijvoorbeeld "4 tikken of minder". Niet goed: "dat het beter wordt", of twee wijzigingen.
+5. Geen label. Vrije reflectie; ik sorteer de briefjes op vraag 4.

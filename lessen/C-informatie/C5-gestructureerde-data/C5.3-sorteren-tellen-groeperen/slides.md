@@ -37,6 +37,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit C5.2: WHERE met een vergelijking en AND.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: A. Leerling 7 heeft cijfer 17 (4.0), 18 (6.0) en 24 (5.0). Onder 5.5 zijn 17 en 24.
 Wie B kiest, leest alleen de eerste voorwaarde. Wie C of D kiest, mist één rij: de leerling kijkt de tabel niet helemaal door.
+Mondelinge traceervraag uit D1.16 (een eerdere unit): "`d = {"Sam": 2}`. Wat is `"Noor" in d`, en wat doe je om Noor toe te voegen met de waarde 1?" Eerst False, dan `d["Noor"] = 1`. Dat heb ik straks nodig bij opdracht 7 (tellen met een dictionary). Wacht minstens drie seconden en kies de leerling met een naamstokje. Zegt iemand True, dan loop ik de dictionary sleutel voor sleutel na en noem ik de waarden hardop.
 Zeg erna: "Je kreeg rijen terug. Vandaag laten we de database sorteren en tellen."
 -->
 
@@ -80,6 +81,7 @@ ONTDEKKEN (0:06 tot 0:09). Eerst voorspellen, dan kijken. Vraag: "Wat zou jij me
 Klik 1: de rijen schuiven: gesorteerd op vak_id. Klik 2: elke hoop een kleur. Tel het aantal rijen per kleur: 10, 6 en 8. Klik 3: het antwoord, één regel per hoop.
 Vraag: "Wat is het verschil tussen klik 2 en klik 3?" Klik 2: alle rijen nog zichtbaar. Klik 3: nog maar één regel per vak.
 Vraag: "Waar is vak 4?" Er zijn geen cijfers voor vak 4, dus er is geen hoop. Dit komt straks terug.
+De klas let op welke rijen bij elkaar komen te staan. Een leerling verklaart het verschil tussen klik 2 en klik 3.
 Je ziet maar drie kolommen van de tabel (leerling_id en datum vallen weg om ruimte te maken).
 -->
 
@@ -103,15 +105,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Rijen sorteren met ORDER BY
-- Rijen tellen met COUNT(*)
-- Per groep tellen met GROUP BY
+- Sorteren: ORDER BY schrijven, volgorde voorspellen
+- Tellen: COUNT(*) schrijven, uitkomst noemen
+- Groeperen: aantal resultaatrijen voorspellen
 
 </Stagger>
 
 <!--
 DOELEN (0:10 tot 0:11). De doelen komen bewust na de ontdekking.
 Waarom dit ertoe doet: bijna elke vraag in een bedrijf is een hoeveel-vraag: hoeveel bestellingen, hoeveel bezoekers, welke het meest. Dat is sorteren, tellen en groeperen.
+Per doel een werkwoord en hoe je het laat zien: sorteren door de zoekopdracht te schrijven en de bovenste rij te noemen, tellen door het getal en het aantal resultaatrijen te noemen, groeperen door te zeggen hoeveel resultaatrijen er komen.
 Doel 1 wordt gecontroleerd bij controle 1 en 4. Doel 2 bij controle 2 en in het exit-ticket. Doel 3 bij controle 3 en in het exit-ticket.
 -->
 
@@ -139,6 +142,7 @@ UITLEG stap 1 (0:11 tot 0:14). Eén nieuw idee: ORDER BY sorteert het resultaat 
 Voorspel bij elke klik eerst: "Wie staat bovenaan?" Klik 1: ORDER BY voornaam: Daan bovenaan, Yara onderaan. Klik 2: DESC: omgekeerd. ASC (oplopend) is de standaard en hoeft er niet bij.
 Klik 3: ORDER BY klas. Vier leerlingen hebben 4H. Zeg: "De database belooft niet wie van die vier bovenaan staat." Wie een vaste volgorde wil, geeft een tweede kolom (vwo, opdracht 6).
 ORDER BY staat altijd aan het eind van de zoekopdracht, na WHERE. Getallen sorteer je op waarde (4.5 komt voor 10), tekst op alfabet.
+De klas let op wie bovenaan staat. Een leerling verklaart waarom Daan bovenaan staat en wat DESC verandert.
 Niet erbij: sorteren op twee kolommen (alleen vwo), LIMIT.
 -->
 
@@ -160,7 +164,7 @@ ORDER BY cijfer;
 CONTROLE 1 (0:14 tot 0:16). Doel 1. Tabel cijfers op het werkblad: de cijfers van vak 2 zijn 7.0, 9.0, 6.0, 5.5, 8.0 en 4.0. Wisbordjes, tegelijk omhoog.
 Goed: D (4.0). Zonder DESC is de volgorde oplopend, dus het laagste cijfer staat bovenaan.
 Wie A kiest, denkt dat de standaard aflopend is (hoogste eerst). Wie B kiest, ziet geen sortering: de leerling neemt het eerste cijfer uit de tabel (7.0). Wie C kiest, pakt een cijfer uit het midden van de rij.
-Minder dan 80% goed: slide 7 klik 1 en 2 nog eens; laat de leerlingen de zes cijfers zelf op volgorde schrijven.
+Heeft minder dan 80% het goed, laat dan slide 7 klik 1 en 2 nog eens zien en laat de leerlingen de zes cijfers zelf op volgorde schrijven.
 -->
 
 ---
@@ -187,6 +191,7 @@ const stappen = [
 UITLEG stap 2 (0:16 tot 0:18). Eén nieuw idee: COUNT(*) vervangt de rijen door één getal: het aantal.
 Voorspel eerst bij klik 1: "Hoeveel rijen geeft deze zoekopdracht?" Veel leerlingen zeggen 24. Antwoord: één rij, met het getal 24.
 Klik 2: WHERE eerst, dan tellen: 4 onvoldoendes. Klik 3: AS onvoldoendes geeft de kolom een naam. Anders heet de kolom COUNT(*). AS is nieuw maar hoort bij COUNT: een naam geven aan wat je telt.
+De klas let op het aantal rijen van het resultaat. Een leerling verklaart waarom dat er maar één is.
 Het ster-teken in COUNT(*) betekent hier: tel rijen, ongeacht welke kolom.
 Niet erbij: AVG, MAX en MIN (alleen vwo, opdracht 6), COUNT(kolom), DISTINCT.
 -->
@@ -208,7 +213,7 @@ WHERE vak_id = 1;
 CONTROLE 2 (0:18 tot 0:19). Doel 2. Vak 1 heeft 10 cijfers (uit opdracht 1). Wisbordjes, tegelijk omhoog.
 Goed: B. WHERE kiest de rijen van vak 1, COUNT(*) telt ze: één rij met het getal 10.
 Wie A kiest, ziet COUNT(*) niet als aantal: de leerling verwacht de rijen zelf. Wie C kiest, vergeet WHERE (telt alles). Wie D kiest, verwart het aantal rijen van het resultaat (1) met het getal in die rij.
-Minder dan 80% goed: slide 9 klik 1 en 2 nog eens; vraag "hoeveel rijen telt het resultaat zelf?"
+Heeft minder dan 80% het goed, laat dan slide 9 klik 1 en 2 nog eens zien en vraag: "Hoeveel rijen telt het resultaat zelf?"
 -->
 
 ---
@@ -234,7 +239,7 @@ const stappen = [
 <!--
 UITLEG stap 3 (0:19 tot 0:22). Eén nieuw idee: GROUP BY maakt van rijen met dezelfde waarde één groep, en COUNT(*) telt per groep. Dit is de ontdekking van slide 4 met de echte zoekopdracht.
 Klik 1: de kleuren staan in de tabel verspreid: de computer verplaatst niets, hij onthoudt de groep. Klik 2: naast elkaar, zoals bij het sorteren. Klik 3: het resultaat: een regel per groep.
-Vraag: "Hoeveel rijen telt het resultaat? Hoeveel rijen telt de tabel?" 3 tegen 24. Een groep wordt één resultaatrij.
+Vraag: "Hoeveel rijen telt het resultaat? Hoeveel rijen telt de tabel?" 3 tegen 24. Een groep wordt één resultaatrij. De klas let op de kleuren; een leerling verklaart waarom 24 rijen er 3 worden.
 Vraag: "Waar is vak 4?" Er zijn geen cijfers voor, dus geen groep. In C5.4 komt dit terug.
 Alles wat in SELECT staat, is óf de kolom waarop je groepeert (vak_id), óf een telling (COUNT(*)). Een andere kolom erbij heeft geen betekenis: een groep heeft meer dan één waarde daarvan.
 Niet erbij: HAVING (filteren op de telling), groeperen op twee kolommen (alleen als vwo-vraag).
@@ -258,7 +263,7 @@ GROUP BY klas;
 CONTROLE 3 (0:22 tot 0:24). Doel 3. Tabel leerlingen op het werkblad: vier leerlingen in 4H, vier in 4V. Wisbordjes, tegelijk omhoog.
 Goed: C (2): één rij per klas: 4H met 4 en 4V met 4.
 Wie A kiest, denkt dat GROUP BY alle rijen laat staan (8). Wie B kiest, neemt het aantal per groep voor het aantal rijen. Wie D kiest, ziet de telling als totaal.
-Minder dan 80% goed: slide 11 klik 3 nog eens, en laat per klas de leerlingen noemen die in de groep zitten.
+Heeft minder dan 80% het goed, laat dan slide 11 klik 3 nog eens zien en laat per klas de leerlingen noemen die in de groep zitten.
 -->
 
 ---
@@ -342,25 +347,27 @@ const stappen = [
 CONTROLE 4 (0:32 tot 0:35). Doel 1: sorteren, samen met WHERE. Werkblad opdracht 2b. Iedereen schrijft de hele zoekopdracht op het wisbordje, 90 seconden, zonder te kijken. Op mijn teken tegelijk omhoog. Dan klik.
 Goed: SELECT voornaam FROM leerlingen WHERE klas = '4H' ORDER BY voornaam DESC; Resultaat: Sam, Ravi, Milan, Daan.
 Fouten: ORDER BY vóór WHERE (syntax error), geen DESC (Daan bovenaan), klas = 4H zonder aanhalingstekens, SELECT * (te veel kolommen), twee keer ORDER BY.
-Minder dan 80% goed: doe nog één vraag samen: "De cijfers van vak 3, het hoogste bovenaan." Pas dan het zelfstandig werken.
+Heeft minder dan 80% het goed, doe dan nog één vraag samen: "De cijfers van vak 3, het hoogste bovenaan." Pas daarna begint het zelfstandig werken.
 -->
 
 ---
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Iedereen: opdracht 3 op papier, dan opdracht 4 op de computer
-- Havo: opdracht 5a en 5b
-- Vwo: opdracht 6a en 6b
+- Iedereen: opdracht 3, dan 4 (computer)
+- Havo 5a en 5b, vwo 6a en 6b
+- Eerst twee minuten zonder hulp
+- Hulp: kaart, buur, docent. Klaar: opdracht 7
 
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:46). Alleen starten als controle 3 en 4 goed gingen; anders eerst "De cijfers van vak 3, het hoogste bovenaan" klassikaal en korter werken.
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 3 en 4 goed gingen; ging dat niet goed, doe dan eerst "De cijfers van vak 3, het hoogste bovenaan" klassikaal en werk korter.
+De instructie zeg ik hardop: wat (opdracht 3 en 4 voor iedereen, daarna havo 5a en 5b of vwo 6a en 6b), hoe (alleen; de eerste twee minuten zonder hulp), hoe lang (de timer, elf minuten), hulp (eerst de hulpkaart op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; wat niet af is, is huiswerk) en klaar (opdracht 7).
 Zeg: "Zet je computer nu aan en open vraag.py. Begin ondertussen met opdracht 3 op papier." Opstarten kost zo'n 3 minuten.
-Begroting: opdracht 3 vijf minuten (papier, computer start ondertussen), opdracht 4 vier minuten (invoeren en vergelijken), opdracht 5 of 6 twee minuten.
+Tijdsindeling: opdracht 3 vijf minuten (papier, computer start ondertussen), opdracht 4 vier minuten (invoeren en vergelijken), opdracht 5 of 6 twee minuten.
 Valt de computer uit: opdracht 4 doe ik klassikaal op het scherm, de leerlingen schrijven de uitvoer op.
-Ik loop eerst langs de leerlingen die bij controle 4 twijfelden. Wat niet af is: huiswerk.
+Ik loop eerst langs de leerlingen die bij controle 4 twijfelden. Wie onder de balk bleef, werkt eerst met mij aan opdracht 3a. Feedbackvraag onderweg: "Hoe controleer je dat je telling klopt?" Wat niet af is, is huiswerk.
 -->
 
 ---
@@ -379,7 +386,7 @@ FROM leerlingen GROUP BY woonplaats;
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Plus: "Wat snap je nog niet helemaal?"
 Antwoorden: 1. Eén rij met het getal 8 (doel 2). 2. SELECT voornaam FROM leerlingen ORDER BY voornaam DESC; (doel 1). 3. Drie rijen: Bunnik 2, Utrecht 3, Zeist 3 (doel 3). De volgorde van de rijen mag anders zijn.
-Na de les sorteer ik de briefjes op vraag 3. Bij veel fouten begin ik C5.4 met één groepeer-vraag samen.
+Na de les noteer ik per vraag het percentage goed. Is minder dan 80% goed bij vraag 3, dan laat ik aan het begin van C5.4 eerst één groepeer-vraag samen oplossen, voordat ik verder ga.
 -->
 
 ---

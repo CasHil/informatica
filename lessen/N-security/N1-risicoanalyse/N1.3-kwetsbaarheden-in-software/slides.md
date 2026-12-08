@@ -33,6 +33,7 @@ VOORKENNIS (0:00 tot 0:03). CONTROLE 1, uit D2.3. Iedereen schrijft, op mijn tek
 Goed: C. De eis is een aantal van 1 tot en met 10, dus -3 hoort er niet bij. Een randgeval zit op de grens (0, 1, 10, 11).
 Wie B kiest, verwart "raar" met "grens". Vraag: "Is -3 een grens of ver daarbuiten?"
 Minder dan 80% goed: de drie soorten op het bord met een getal erbij (5, 10, -3).
+Eerst een mondelinge traceervraag uit D1.16: bij cijfers = {"Sam": 7.5, "Noor": 8.1} vraag ik "Wat geeft cijfers["Noor"]?" (8.1). Ik wacht drie seconden, kies een leerling met een naamstokje en laat een tweede leerling in eigen woorden zeggen wat er tussen de haken staat. Wie het niet weet, is nog niet klaar voor de code van vandaag: ik loop cijfers["Sam"] dan op het bord na.
 Overgang: "Bij testen zoek jij zelf de ongeldige invoer. Vandaag: wat als iemand anders hem zoekt?"
 -->
 
@@ -75,7 +76,7 @@ clicks: 5
 ]" />
 
 <!--
-ONTDEKKEN (0:07 tot 0:10). Per rij eerst iedereen zeggen wat eruit komt, dan klikken.
+ONTDEKKEN (0:07 tot 0:10). Per rij eerst iedereen zeggen wat eruit komt, dan klikken. De klas let op wat het saldo doet; bij -3 verklaart een leerling waarom het omhoog gaat.
 De klik bij -3 is het moment: "saldo = saldo - bestel(-3)" is 10 - (-7,5) = 17,5. Het programma doet precies wat er staat. De maker had alleen niet bedacht dat iemand -3 zou intypen.
 Bij het woord "2": TypeError: can't multiply sequence by non-int of type 'float'. Het programma stopt: dat raakt de beschikbaarheid (N1.2).
 Vraag: "Wie heeft de fout gemaakt? De gebruiker, of de maker?" Laat ze praten. Sturing: niet "een fout in de code", maar "iets dat de maker niet bedacht".
@@ -103,15 +104,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Bij code zeggen welke invoer hem breekt
-- Een invoercontrole schrijven en testen
-- Uitleggen waarom invoer nooit een opdracht mag zijn
+- Noemen: de invoer die code breekt
+- Schrijven: een invoercontrole met tests
+- Uitleggen: wat injectie is
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). Bewust na de ontdekking: de leerlingen hebben zelf gezien dat -3 het programma breekt.
 Waarom dit ertoe doet: de meeste kwetsbaarheden in software zijn geen slimme trucs, maar plekken waar een maker niet nadacht over wat er kan binnenkomen. Wie dat leert zien, schrijft betere code en kan code van anderen beoordelen.
+Per doel zeg ik het werkwoord en het criterium: noemen (bij de korting een invoer die breekt), schrijven (bij de korting de controle en in opdracht 4b de tests), uitleggen (injectie in één zin en kiezen voor updaten).
 Dit sluit aan op N1.1 (kwetsbaarheid en bedreiging) en op D2.3 (ongeldige testgevallen).
 -->
 
@@ -152,7 +154,7 @@ clicks: 2
 
 <!--
 UITLEG stap 1, vervolg (0:14 tot 0:16). Eerst voorspellen: "Wat doet bestel_veilig met -3?" Dan klik 1 (zonder controle, de schadelijke uitkomsten geel) en klik 2 (met controle).
-Het enige geldige geval, 2, blijft 5.0. Alle andere invoer wordt afgewezen. 2.5 broodjes is geen heel getal.
+De klas let op de gele cellen; een leerling verklaart waarom 2.5 wordt afgewezen. Het enige geldige geval, 2, blijft 5.0. Dit is dezelfde tabel als op slide 4, nu met controle. Alle andere invoer wordt afgewezen. 2.5 broodjes is geen heel getal.
 Wijs op de gele cellen: hier zat de kwetsbaarheid. Die zijn nu weg.
 -->
 
@@ -210,7 +212,7 @@ clicks: 3
 ]" />
 
 <!--
-UITLEG stap 2, vervolg (0:19 tot 0:21). Eerst voorspellen, dan klikken. De derde rij is het moment: de regel wordt naam=Sam;rol=beheerder;rol=gast, en "rol=beheerder" staat erin.
+UITLEG stap 2, vervolg (0:19 tot 0:21). Eerst voorspellen, dan klikken. De klas let op de puntkomma in de naam; een leerling verklaart hoe de naam een opdracht werd. De derde rij is het moment: de regel wordt naam=Sam;rol=beheerder;rol=gast, en "rol=beheerder" staat erin.
 De gebruiker typde een naam en schreef er een opdracht in. Het programma kan niet zien wat naam is en wat opdracht is: alles is tekst.
 Zeg: dit werkt zo in kleine vorm. In echte systemen gaat het om andere opmaaktalen (vragen aan een database, webpagina's), maar het idee is hetzelfde: gegevens en opdrachten door elkaar.
 Ik laat niet zien hoe je dit in een echt systeem zou doen. Dat is geen doel van deze les.
@@ -319,6 +321,7 @@ Vooraf: "Invoer komt binnen bij naam. De code neemt aan dat de naam in de dictio
 Klik 1: "Sam staat erin. 7.5. Goed."
 Klik 2: "Daan staat er niet in. KeyError. Het programma stopt. Wat raakt dat? Beschikbaarheid: het hele programma valt om voor iedereen." (N1.2)
 Klik 3: "En de lege naam? Ook een KeyError. Wie leeg intypt, kan het programma stilleggen."
+Ik loop de code regel voor regel na en zeg de waarden hardop: naam is Daan, die sleutel staat er niet in, dus KeyError. Haken leerlingen af, dan ga ik terug naar slide 3 (bestel(2)) en loop ik die code eerst nog een keer na.
 Dan de reparatie, hardop: "Ik controleer eerst: if naam in cijfers (D1.16). Zo niet, dan geef ik een nette melding terug en het programma draait door."
 Vanaf klik 2 laat ik de klas de uitkomst eerst zeggen.
 -->
@@ -356,12 +359,21 @@ Minder dan 80% goed: opdracht 1b samen doen voor het zelfstandig werken.
 
 - Havo: opdracht 2 en 3
 - Vwo: opdracht 2, 3 en 5
-- Vond je 1 lastig? Begin met 1b
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Lastig? Begin met 1b. Klaar? Opdracht 6.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 2, 3 en 5 goed gingen; anders eerst opdracht 1b klassikaal.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 2, 3 en 5 goed gingen; anders eerst opdracht 1b klassikaal.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 4 doe je thuis) en klaar (opdracht 6).
+Wie bij controle 2, 3 of 5 fout had, werkt eerst met mij aan opdracht 1b. Daarna loop ik rond, eerst langs de leerlingen die bij de wisbordjes twijfelden, en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Havo: opdracht 2 (de invoer van een registratieformulier doorlichten, 5 minuten) en 3 (de naamcontrole lezen en testen op papier, 5 minuten). Vwo: opdracht 2 (3 minuten), 3 (3 minuten) en 5 (waarom een controle niet genoeg is, 4 minuten).
 Opdracht 4 (Python uitvoeren en uitbreiden) is huiswerk: daar is een computer voor nodig. Opdracht 6 is extra.
 -->
@@ -381,7 +393,7 @@ def half(x): return 100 / x
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 1: x = 0 geeft een ZeroDivisionError; het programma stopt, dat raakt de beschikbaarheid. Ook goed: een tekst (TypeError). (doel 1) 2: gegevens die door het programma als opdracht worden gelezen, omdat het gegeven en opdracht niet uit elkaar houdt (doel 3). Doel 2 is gecontroleerd bij moment 2 en 5 en zit in opdracht 3 van het werkblad.
-Ik sorteer de briefjes na de les op vraag 2: wie dit niet kan, krijgt in N1.4 een korte uitleg als aanloop.
+Na de les noteer ik per antwoord het percentage (goed … %, fout … %). Is minder dan 80% goed bij vraag 2, dan begin ik N1.4 met een korte herhaling van injectie op het bord.
 -->
 
 ---

@@ -14,7 +14,7 @@ Wat is een grammatica?
 
 <!--
 Les B4.1. Vorige les: B3 (eindige automaten). Volgende les: B4.2 Afleiden en ontleedbomen.
-Klaarleggen: wisbordjes en stiften, werkblad B4.1 (één per leerling), exit-tickets, een computer met Python (Thonny of de editor van school) voor slide 16.
+Klaarleggen: wisbordjes en stiften, werkblad B4.1 (één per leerling), exit-tickets, een computer met Python (Thonny of de editor van school) voor slide 17.
 -->
 
 ---
@@ -31,6 +31,21 @@ Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Wie D kiest, denkt aan een NameError: dat komt pas bij het uitvoeren. Wie A of C kiest, ziet niet dat links van = een getal staat.
 Laat één leerling zeggen hoe Python dit weet. Ik vang op: "Python heeft regels voor hoe een regel eruit mag zien." Daar gaat deze les over.
 Python 3.11 en nieuwer zegt bij B: cannot assign to literal here. Maybe you meant '==' instead of '='?
+Tweede ophaalvraag, mondeling, uit B3.3: "Wanneer accepteert een automaat een woord?" Wacht minstens drie seconden en kies de leerling met een naamstokje. Goed: als hij na het laatste symbool in een eindtoestand staat. Ik heb dit straks nodig bij slide 6, waar ik zeg dat een automaat beslist en een grammatica maakt.
+-->
+
+---
+
+# Deze unit gaat over regels voor talen
+
+- Nu: met regels woorden maken
+- Daarna: een boom toont de structuur
+- Dan: dezelfde regels als diagram en patroon
+- Vwo: grammatica en automaat vergeleken
+
+<!--
+OVERZICHT (0:03, een halve minuut). Dit is de eerste les van de unit. Ik zeg in één adem wat de vijf lessen opleveren: B4.1 woorden maken met regels, B4.2 de boom bij een woord, B4.3 en B4.4 dezelfde regels als diagram, als BNF en als patroon, B4.5 (alleen vwo) hoe grammatica en automaat samenhangen.
+Het hoofdidee van vandaag is het eerste punt. Ik ga er niet op in: de rest komt in de volgende lessen.
 -->
 
 ---
@@ -105,6 +120,7 @@ ONTDEKKEN (0:08 tot 0:11). Bedien deze slide in het venster dat de klas ziet.
 "Wat jullie net deden met woorden, doet deze machine met regels." De klas zegt welke knop. Eerst 3+4. Dan 1+2+3.
 Vraag: "Kan de machine 34 maken? Probeer maar." Nee: na een cijfer kan alleen een plus volgen. De machine kan dus geen enkel woord van de rechterkolom maken. Dat is wat een regelboek doet.
 Stop als er een woord staat: de machine meldt het zelf. Wie weet waarom hij eerder niet klaar was? Er stond nog een hoofdletterwoord.
+De klas zegt eerst welke knop en welk woord eruit komt. Ze letten op wat er met het gele hoofdletterwoord gebeurt. Een leerling verklaart waarom de machine 34 niet kan maken.
 -->
 
 ---
@@ -130,15 +146,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Met regels een woord maken
-- Nonterminals aanwijzen en uitleggen waarom het eindeloos kan
-- Een regel aanvullen, zodat de taal verandert
+- Maken: een woord, elke stap opgeschreven
+- Uitleggen: verschil tussen terminal en nonterminal
+- Aanpassen: een regel, zodat de taal verandert
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). Ze hebben de regelmachine net gezien; nu zeg ik wat ze er zelf mee gaan kunnen.
 Waarom dit ertoe doet: Python, een rekenmachine, een zoekopdracht en je chatprogramma beslissen allemaal aan de hand van regels als deze wat mag. Wie de regels kan lezen, snapt waarom een SyntaxError komt.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Doel 1 controleer ik met controle 2 en 4, doel 2 met controle 1, doel 3 met controle 5. Alles komt terug op het exit-ticket.
 -->
 
@@ -285,9 +302,9 @@ clicks: 1
 <Keuze :opties="['10', '100', 'Oneindig veel', '1000']" :goed="2" />
 
 <!--
-CONTROLE 3 (0:25 tot 0:26), doel 2 (regel die zichzelf noemt) en doel 1. Wisbordjes.
+CONTROLE 3 (0:25 tot 0:26), uitleg stap 3 (een regel die zichzelf noemt). Wisbordjes.
 Goed: C. Wie A kiest, telt alleen de woorden met één cijfer. Wie B of D kiest, stopt bij twee of drie cijfers: vraag "wat houdt me tegen om er nog een plus aan te hangen?"
-Minder dan 80% goed: nog één keer klikken op slide 4 en een lang woord maken, bijvoorbeeld met tien cijfers.
+Minder dan 80% goed: nog één keer klikken op slide 5 en een lang woord maken, bijvoorbeeld met tien cijfers.
 -->
 
 ---
@@ -353,22 +370,30 @@ UITLEG echte taal (0:33 tot 0:36). Geen nieuw begrip: we passen het idee van de 
 Per rij: de klas zegt ja of nee (duim omhoog of omlaag), dan klik ik. Daarna typ ik 007 echt in Python om de foutmelding te laten zien. Python 3.11 en nieuwer geeft: SyntaxError: leading zeros in decimal integer literals are not permitted; use an 0o prefix for octal integers.
 "Python heeft ook een regelboek, en dat staat het getal 007 niet toe. Wij schrijven de echte regel in B4.3 op." Dat is een belofte aan B4.3, die die les moet inlossen.
 Vraag: "Wat denk je dat de regel voor een getal is?" Laat twee leerlingen gokken, zonder te beoordelen.
+De klas zegt eerst ja of nee en let op wat bij 007 en 4 2 misgaat. Een leerling verklaart welk deel van de regel overtreden wordt. Ik wacht minstens drie seconden en kies met een naamstokje.
 -->
 
 ---
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 3 en 4, daarna 5
-- Vwo: opdracht 3, 4 en 6
-- Klaar? Opdracht 7 met Python
-- Vond je opdracht 1 lastig? Eerst 2
+- Havo: opdracht 3, 4, 5
+- Vwo: opdracht 3, 4, 6
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Lastig? Begin met 2. Klaar? Opdracht 7.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 4 en 5 goed gingen.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 7 heeft een computer nodig en is extra of huiswerk.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 7 heeft een computer nodig en is extra of huiswerk.
 -->
 
 ---
@@ -381,7 +406,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 7 h
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Antwoorden staan in het lesplan.
-Vraag 1: doel 1. Vraag 2: doel 2. Vraag 3: doel 3. Goed: er komt een regel bij, SOM → CIJFER - SOM. Wie alleen CIJFER → - schrijft, heeft de plek van het minteken niet in de regel gezet.
+Vraag 1: doel 1 (maken). Vraag 2: doel 2 (uitleggen). Vraag 3: doel 3 (aanpassen). Goed: er komt een regel bij, SOM → CIJFER - SOM. Wie alleen CIJFER → - schrijft, heeft de plek van het minteken niet in de regel gezet.
 -->
 
 ---

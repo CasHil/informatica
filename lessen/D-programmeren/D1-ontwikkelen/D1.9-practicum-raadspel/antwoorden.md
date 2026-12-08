@@ -8,6 +8,8 @@ Een oplossing die er anders uitziet maar aan de eisen voldoet en de tests doorst
 
 ## Fase 1: één gok
 
+Opdracht (T1): de leerling bouwt na wat is voorgedaan.
+
 ```python
 import random
 
@@ -35,6 +37,8 @@ else:
 
 ## Fase 2: raden tot het goed is
 
+Opdracht (T2): bekende onderdelen in een nieuwe combinatie.
+
 ```python
 import random
 
@@ -52,9 +56,9 @@ while gok != geheim:
 
 **Plan**
 
-- **a.** Het vragen en het vergelijken worden herhaald (regel 4 tot en met 10 van fase 1). De regel met `randint` niet: het geheime getal wordt één keer gekozen.
-- **b.** "Herhaal zolang de gok niet gelijk is aan het geheime getal": `while gok != geheim:`.
-- **c.** Bijvoorbeeld 0. Het geheime getal is minstens 1, dus 0 is nooit goed. De vraag `gok != geheim` is de eerste keer dan zeker waar, en de speler mag raden. Elke waarde buiten 1 tot en met 100 is goed.
+- **a.** (T1) Het vragen en het vergelijken worden herhaald (regel 4 tot en met 10 van fase 1). De regel met `randint` niet: het geheime getal wordt één keer gekozen.
+- **b.** (T1) "Herhaal zolang de gok niet gelijk is aan het geheime getal": `while gok != geheim:`.
+- **c.** (I) Bijvoorbeeld 0. Het geheime getal is minstens 1, dus 0 is nooit goed. De vraag `gok != geheim` is de eerste keer dan zeker waar, en de speler mag raden. Elke waarde buiten 1 tot en met 100 is goed.
 
 **Testspel** met geheim 18:
 
@@ -83,6 +87,8 @@ Goed geraden!
 
 ## Fase 3: de pogingen tellen
 
+Opdracht (T2): een teller toevoegen aan een bestaande lus.
+
 ```python
 import random
 
@@ -102,9 +108,9 @@ while gok != geheim:
 
 **Plan**
 
-- **a.** Boven de lus: `pogingen = 0`.
-- **b.** In de lus, één keer per gok: `pogingen = pogingen + 1`. Niet in een van de takken van de `if`.
-- **c.** In de tak `else`, of onder de lus. Allebei goed: als de lus klaar is, is het getal geraden.
+- **a.** (T1) Boven de lus: `pogingen = 0`.
+- **b.** (T1) In de lus, één keer per gok: `pogingen = pogingen + 1`. Niet in een van de takken van de `if`.
+- **c.** (T1) In de tak `else`, of onder de lus. Allebei goed: als de lus klaar is, is het getal geraden.
 
 **Testspel** met geheim 18 en de gokken 50, 25, 12, 18: de laatste regel is `Goed geraden in 4 pogingen!`. Met alleen de gok 18: `Goed geraden in 1 pogingen!`.
 
@@ -118,6 +124,8 @@ while gok != geheim:
 - Plakken met `+`: `"Goed geraden in " + pogingen` geeft een TypeError (D1.3). Met komma's gaat het goed.
 
 ## Fase 4: hoogstens zeven pogingen
+
+Opdracht (I): eisen, plan en tests zelf bedenken.
 
 ```python
 import random
@@ -149,8 +157,8 @@ Een eis als "het spel is moeilijker" is niet te testen en telt niet.
 
 **Plan**
 
-- **a.** De gok is nog niet goed **en** er zijn nog pogingen over: `gok != geheim and pogingen < 7`.
-- **b.** Na de lus opnieuw vragen: is de gok gelijk aan het geheim? Zo niet, dan zijn de pogingen op.
+- **a.** (T2) De gok is nog niet goed **en** er zijn nog pogingen over: `gok != geheim and pogingen < 7`.
+- **b.** (T2) Na de lus opnieuw vragen: is de gok gelijk aan het geheim? Zo niet, dan zijn de pogingen op.
 
 **Tests** met geheim 18:
 
@@ -175,6 +183,8 @@ Bij de laatste test staat na de zevende gok eerst nog `Hoger`. Dat mag. Wie dat 
 **Denkvraag.** Veel leerlingen merken dat het handig is om in het midden te beginnen en dan steeds het midden te kiezen van wat overblijft. Met die tactiek zijn zeven pogingen altijd genoeg voor 1 tot en met 100. Ik laat dit staan als waarneming en leg het niet uit: in B1.3 (binair zoeken) komt het terug, en dan raadt de computer.
 
 ## Fase 5: nog een keer spelen
+
+Opdracht (I): het hele spel in een nieuwe lus zetten.
 
 ```python
 import random
@@ -207,8 +217,8 @@ print("Tot ziens!")
 
 **Plan**
 
-- **a.** Alles behalve `import random`: het kiezen van het geheim en de startwaarden `gok = 0` en `pogingen = 0` horen in de buitenste lus.
-- **b.** "Herhaal het spel zolang het antwoord j is": `while opnieuw == "j":`, met `opnieuw = "j"` als startwaarde.
+- **a.** (T2) Alles behalve `import random`: het kiezen van het geheim en de startwaarden `gok = 0` en `pogingen = 0` horen in de buitenste lus.
+- **b.** (T1) "Herhaal het spel zolang het antwoord j is": `while opnieuw == "j":`, met `opnieuw = "j"` als startwaarde.
 
 **Testspel.** Met `random.seed(1)` zijn de geheime getallen 18 en 73. Invoer: 50, 25, 12, 18, j, 50, 75, 73, n.
 
@@ -242,7 +252,7 @@ Tot ziens!
 
 ## Extra
 
-Eén programma met alle drie de uitbreidingen:
+**a.** (T2), **b.** (T2) en **c.** (T2). Eén programma met alle drie de uitbreidingen:
 
 ```python
 import random
@@ -284,8 +294,8 @@ Getest met `random.seed(1)`: op niveau makkelijk is het geheim 5. De gokken 50, 
 
 ## Exit-ticket
 
-1. Bijvoorbeeld. Eis: "Zit de gok minder dan 5 naast het geheime getal en is hij niet goed, dan zegt het programma ook `Warm`." Test: geheim 37, gok 40, verwacht `Warm` (met of zonder `Lager` ervoor, als de eis dat maar zegt). Goed is elke eis die je kunt testen, met een test waarin invoer en verwachte uitvoer allebei genoemd zijn.
-2. Dan kiest de computer elke ronde een nieuw getal. De aanwijzing van de vorige ronde zegt dan niets meer, en gericht raden kan niet.
+1. (T2) Bijvoorbeeld. Eis: "Zit de gok minder dan 5 naast het geheime getal en is hij niet goed, dan zegt het programma ook `Warm`." Test: geheim 37, gok 40, verwacht `Warm` (met of zonder `Lager` ervoor, als de eis dat maar zegt). Goed is elke eis die je kunt testen, met een test waarin invoer en verwachte uitvoer allebei genoemd zijn. Veelgemaakte fouten: een eis die je niet kunt testen ("bij een bijna goede gok zegt het programma iets leuks"), een eis die code is (`if gok - geheim < 5`) en een test zonder verwachte uitkomst.
+2. (T1) Dan kiest de computer elke ronde een nieuw getal. De aanwijzing van de vorige ronde zegt dan niets meer, en gericht raden kan niet. Veelgemaakte fout: "dan wordt het spel te moeilijk" of "dan werkt randint niet" (de leerling weet niet wat er in de lus gebeurt).
 3. Havo: fase 3 is het doel. Vwo: fase 4.
 4. Eigen antwoord.
 
@@ -293,7 +303,7 @@ Getest met `random.seed(1)`: op niveau makkelijk is het geheim 5. De gokken 50, 
 
 **a.** Eigen antwoord. Ik let erop of de leerling een echte fout noemt en de test waarmee hij hem vond.
 
-**b.** Dan zitten er meerdere fouten tegelijk in en weet je niet in welk deel je moet zoeken. Bij bouwen in fasen zit een nieuwe fout bijna altijd in het stukje dat je net hebt toegevoegd.
+**b.** (I) Dan zitten er meerdere fouten tegelijk in en weet je niet in welk deel je moet zoeken. Bij bouwen in fasen zit een nieuwe fout bijna altijd in het stukje dat je net hebt toegevoegd.
 
 ## Beoordelingsmodel
 

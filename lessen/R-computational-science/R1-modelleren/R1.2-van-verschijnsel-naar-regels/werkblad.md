@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Zo reken je met een stap: de **daling** is het verschil tussen twee metingen. Het **verschil met de kamer** neem je **vóór** de stap: de temperatuur waarmee de stap begon, min de kamertemperatuur. Daarna deel je de daling door dat verschil.
 
 ## Opdracht 1: chocolademelk (samen)
@@ -42,7 +44,7 @@ Een glas cola komt uit de koelkast (5 graden) en staat in een kamer van 20 grade
 
 **c.** Noem de toestand, de instellingen en de modelregel van dit model. Schrijf de modelregel in woorden.
 
-**d.** (vwo) Schrijf de modelregel als één regel Python, met de namen `temp`, `kamer` en `factor`. Let op het teken.
+**d.** (schrijven) (vwo) Schrijf de modelregel als één regel Python, met de namen `temp`, `kamer` en `factor`. Let op het teken.
 
 ## Opdracht 3: een emmer met een gat
 
@@ -50,7 +52,7 @@ Een emmer bevat 50 liter water. Elke minuut loopt 10% van het water weg dat er o
 
 **a.** Wat is de toestand? Welke instelling heeft dit model?
 
-**b.** Schrijf de modelregel als één regel Python met de namen `water` en `weglopen`.
+**b.** (schrijven) Schrijf de modelregel als één regel Python met de namen `water` en `weglopen`.
 
 **c.** Hoeveel water zit er na 1, 2 en 3 minuten in de emmer?
 
@@ -76,11 +78,11 @@ for stap in range(12):
     print((stap + 1) * 5, round(temp), gemeten[stap])
 ```
 
-**a.** Voorspel de eerste drie regels van de uitvoer. Typ de code over en controleer.
+**a.** (traceren) Voorspel de eerste drie regels van de uitvoer. Typ de code over en controleer.
 
-**b.** Op welke regel van de uitvoer verschillen model en meting? Met hoeveel graden?
+**b.** (uitleggen) Op welke regel van de uitvoer verschillen model en meting? Met hoeveel graden?
 
-**c.** Verander `factor` in 0.2. Wat gebeurt er met het getal in de tweede kolom na 60 minuten? Welke factor past beter bij de metingen: 0.1 of 0.2?
+**c.** (traceren) Verander `factor` in 0.2. Wat gebeurt er met het getal in de tweede kolom na 60 minuten? Welke factor past beter bij de metingen: 0.1 of 0.2?
 
 ## Opdracht 6: extra
 

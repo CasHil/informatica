@@ -33,6 +33,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit Q1.4: zeker = volgt direct uit de techni
 Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: B. Wie A kiest, verwart zeker met een lopende trend. Wie C kiest, ziet geen verschil met keuzes van mensen. Wie D kiest: onmogelijk is geen label in Q1.4.
 Brugzin: "In Q1.4 maakten jullie één keten met labels. Vandaag: wat als je niet weet welke keten gebeurt?"
+Tweede vraag, mondeling, uit D1.21: "Wat moet bovenaan je programma staan om `math.exp` te gebruiken?" `import math`; zonder die regel krijg je een NameError. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Ik heb dit nodig bij huiswerkopdracht 5. Wie het niet weet, hoort het kort opnieuw.
 -->
 
 ---
@@ -60,6 +61,7 @@ clicks: 4
 <!--
 ONTDEKKEN (0:05 tot 0:11). Eerst de klas: "Wie heeft een rechte lijn? Een lijn die steeds steiler wordt? Een lijn die afvlakt?" Handen. Noteer de aantallen op het bord.
 Klik 1: lineair, elk jaar 70 erbij (160 min 90). In 2036: 860 scholen. Klik 2: exponentieel, elk jaar ongeveer 1,93 keer zoveel (de factor van 2021 naar 2026). In 2028 al meer dan 1000 scholen, en dat kan niet: er zijn er maar 1000. Klik 3: verzadiging, er is een grens van 400 (budget en lessen); in 2036 zit het bij 400. Alle drie lopen door de zes punten (of dichtbij).
+Ik zeg waarop de klas let: waar elke lijn in 2036 uitkomt en welke aanname erbij hoort. Na klik 4 verklaart een leerling waarom de exponentiële lijn onmogelijk is, en een tweede leerling zegt dat in eigen woorden na.
 Vraag: "Welke is de goede?" Laat ze stemmen en verdedigen. Pas daarna klik 4: de aannames.
 De ontdekking: de gegevens geven geen antwoord. De aanname geeft het antwoord.
 Controleer na klik 4: "Waarom is exponentieel hier onmogelijk?" (er zijn maar 1000 scholen, dus die aanname botst op een grens).
@@ -86,15 +88,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen hoe een aanname een lijn bepaalt
-- Een scenario kiezen met twee onzekerheden
-- Een scenario onderbouwen met een kans
+- Uitleggen: de aanname achter elke lijn
+- Kiezen: twee onzekerheden voor vier scenario's
+- Onderbouwen: de kans op het hele verhaal
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). Na de ontdekking: jullie hebben zelf gezien dat één lijn een aanname verbergt.
-Waarom dit ertoe doet: besluiten over techniek (wat een school aanschaft, welke wet er komt) worden genomen voor een toekomst die niemand kent. Wie met meerdere scenario's werkt en ze kan onderbouwen, wordt minder verrast en kan een ander beter overtuigen.
+Per doel een werkwoord en hoe je het laat zien (uitleggen, kiezen en onderbouwen): dat zijn de criteria voor het exit-ticket. Waarom dit ertoe doet: besluiten over techniek (wat een school aanschaft, welke wet er komt) worden genomen voor een toekomst die niemand kent. Wie met meerdere scenario's werkt en ze kan onderbouwen, wordt minder verrast en kan een ander beter overtuigen.
 Controle: doel 1 bij de ontdekking en het exit-ticket, doel 2 bij controle 1, doel 3 bij controle 2 en 3. Alles komt terug in het exit-ticket.
 -->
 
@@ -147,6 +149,7 @@ clicks: 5
 UITLEG stap 2 (0:20 tot 0:24). Eén nieuw idee: een lang verhaal is minder waarschijnlijk dan elke schakel.
 Voor de eerste klik: "Elke schakel is 80% waarschijnlijk, als de vorige gebeurt. Schrijf op je wisbordje de kans op een verhaal van vier schakels." Laat ze raden; dat staat nog niet op de slide. Dan klik ik één voor één: 80%, 64%, 51%, 41%, 33%.
 Rekenen: de kans op het hele verhaal is het product van de kansen (0,8 keer 0,8 enzovoort). Voorwaarde: elke kans is de kans op die schakel, gegeven dat de vorige gebeurde.
+Ik zeg waarop de klas let: de balk wordt bij elke schakel korter. Een leerling verklaart waarom dat gebeurt.
 Vraag: "Waarom klinkt een lang verhaal toch aannemelijker?" Omdat details een verhaal levendiger maken. Dat is een bekende denkfout (aan het verhaal, niet aan de wiskunde).
 Verband met Q1.4: daar gaf je elk gevolg een label; het hele verhaal is zwakker dan zijn zwakste schakel.
 Gevolg: houd je scenario kort, benoem de zwakste schakel, en schrijf op welke aannames er in zitten.
@@ -249,14 +252,22 @@ Minder dan 80% goed: werkblad opdracht 3a samen doen voor je ze laat beginnen.
 # Nu jij: werk alleen verder op het werkblad
 
 - Basis: opdracht 2 en 3
-- Verdieping: opdracht 2 en 3, met eigen assen
-- Klaar? Opdracht 4
+- Verdieping: opdracht 2 en 3, eigen assen
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 4. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:45). Alleen starten als controle 2 tot en met 4 goed gingen. Anders eerst opdracht 3a klassikaal en het zelfstandig werken inkorten tot 8 minuten.
-Ik loop rond en begin bij wie bij controle 2 of 4 twijfelde.
+ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 2 tot en met 4 goed gingen. Gingen ze niet goed, doe dan eerst opdracht 3a klassikaal en kort het zelfstandig werken in tot 8 minuten.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4). Wie bij controle 2 tot en met 4 onder de balk zat, werkt eerst met mij aan opdracht 3a.
+Ik loop rond en begin bij wie bij controle 2 of 4 twijfelde. Ik vraag naar de aanpak: "Hoe controleer je dat?"
 Alles op papier. Opdracht 5 (Python) is huiswerk voor de verdieping.
 -->
 
@@ -272,7 +283,7 @@ Alles op papier. Opdracht 5 (Python) is huiswerk voor de verdieping.
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Vraag 1 hoort bij doel 1, vraag 2 bij doel 2, vraag 3 bij doel 3.
 Antwoorden: 1 elke lijn is een aanname (evenveel erbij, evenveel keer zoveel, een grens); dezelfde gegevens passen bij meerdere. 2 onzeker én van grote invloed. 3 je vermenigvuldigt de kansen van de schakels, dus elke schakel erbij maakt de kans kleiner.
-Ik sorteer de briefjes op vraag 3. Bij fouten (gemiddelde of optellen) begin ik de volgende les met één voorbeeld.
+Ik sorteer de briefjes op vraag 3. Ik noteer per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 3 (gemiddelde of optellen), dan geef ik de vwo-leerlingen aan het begin van Q2.1 één voorbeeld van het vermenigvuldigen van kansen.
 -->
 
 ---

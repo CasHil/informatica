@@ -16,13 +16,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. een klasse schrijven waarvan een attribuut andere objecten vasthoudt (een lijst met objecten), en een uitdrukking met meer punten van links naar rechts lezen (`rood.spelers[1].naam`);
-2. een methode schrijven die de objecten langsloopt die het object vasthoudt en van elk een methode aanroept of een attribuut leest, en bij elke aanroep zeggen welk object `self` is;
-3. voorspellen wat een programma doet als twee plekken hetzelfde object vasthouden: het object is gedeeld, niet gekopieerd.
+1. een uitdrukking met meer punten van links naar rechts **lezen** (`rood.spelers[1].naam`), in een klasse waarvan een attribuut een lijst met objecten vasthoudt (toepassen). Je laat het zien door te zeggen wat zo'n uitdrukking oplevert (controlemoment 1 en exit-ticket vraag 1);
+2. een methode **schrijven** die de objecten langsloopt die het object vasthoudt en van elk een methode aanroept of een attribuut leest (toepassen). Je laat het zien door de regel te schrijven die een speler vraagt of hij leeft (controlemoment 2, opdracht 1a en 1b en exit-ticket vraag 2);
+3. **voorspellen** wat een programma doet als twee plekken hetzelfde object vasthouden: het object is gedeeld, niet gekopieerd (toepassen). Je laat het zien door de uitvoer op te schrijven (controlemoment 3 en exit-ticket vraag 3).
 
 Waarom dit ertoe doet: geen enkel programma van enige omvang bestaat uit één klasse. Een spel heeft teams met spelers, een winkel een wagen met producten, een muziekapp afspeellijsten met nummers. Wie objecten kan laten samenwerken, bouwt een groot programma op uit kleine stukken die elk hun eigen werk doen. Dat is het opdelen van D1.19, nu met gegevens erbij.
 
-De doelen komen op slide 5, na het rollenspel. Dat is een bewuste keuze: de leerlingen bedenken eerst zelf dat het team het aan de spelers moet vragen, en merken zelf dat het team de spelers vasthoudt en geen kopie van hun gegevens.
+De doelen komen op slide 5, na het rollenspel. Dat is een bewuste keuze: de leerlingen bedenken eerst zelf dat het team het aan de spelers moet vragen, en merken zelf dat het team de spelers vasthoudt en geen kopie van hun gegevens. De slide toont per doel het werkwoord en het criterium.
 
 Vaste woorden in deze les: een object **houdt** een ander object **vast** (ik zeg niet "bevat" en niet "verwijst naar"). Een object **vraagt** iets aan een ander object: het roept een methode van dat object aan. Een object dat op twee plekken wordt vastgehouden is **gedeeld**. De woorden klasse, object, attribuut, methode, kaart en naamkaartje gebruik ik zoals in D1.26. Het vakwoord compositie noem ik één keer, bij de afsluiting.
 
@@ -44,6 +44,8 @@ Vaste woorden in deze les: een object **houdt** een ander object **vast** (ik ze
 
 Optelling: 3 + 8 + 1 + 6 + 2 + 6 + 2 + 4 + 5 + 9 + 4 = 50 minuten.
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 6 of slide 8: 6 minuten, met bij elke klik een vraag aan de klas.
+
 Loopt de les uit: eerst klik ik op slide 8 de tweede speler (klik 8 en 9) vlot door met alleen de vraag "Aan welke kaart hangt self nu?" (scheelt een minuut). Daarna vervalt opdracht 1b uit de begeleide inoefening: ik geef `raak_iedereen` dan kant en klaar op het bord (scheelt anderhalve minuut). Is dat niet genoeg, dan kort ik het zelfstandig werken in tot zes minuten; de basisroute maakt dan alleen opdracht 2 en doet 3a helemaal thuis. Stap 3 (slide 10 en 11) en het exit-ticket sla ik nooit over: het gedeelde object is het idee dat leerlingen het vaakst verkeerd voorspellen.
 
 ## Voorkennis activeren
@@ -64,6 +66,7 @@ Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk o
 - Wie B (1) kiest, geeft het attribuut `levens` in plaats van wat `leeft` teruggeeft.
 - Wie C (None) kiest, denkt dat `leeft` niets teruggeeft.
 - Vervolgvraag, mondeling: "Wat is self op het moment dat Python in raak is?" Het object van `noor`: het object voor de punt. Die vraag stel ik eerst aan de leerlingen die bij het exit-ticket van D1.26 op vraag 2 vastliepen. Dat heb ik daar beloofd, en ik heb `self` vandaag in elke stap nodig.
+- Tweede vraag, mondeling, uit B1.2 (een eerdere unit): "Een lijst heeft 500 namen. Hoeveel vergelijkingen kost lineair zoeken hoogstens, in het ergste geval?" 500: elke naam wordt bekeken. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie dit niet weet, loopt een lijst nog niet als rij af: ik laat het kort op het bord zien. Dat langslopen heb ik straks nodig, want het team loopt zijn spelers op dezelfde manier langs.
 
 Waar deze les op bouwt, nagelopen in de lessen zelf:
 
@@ -103,9 +106,15 @@ De regels staan op slide 3: een object doet alleen wat op zijn kaart staat, het 
 4. (1 minuut) Werkblad c: "Wat houdt het team vast: de spelers zelf, of een lijstje met hun levens?" De spelers zelf. Met een lijstje had het team 2 gezegd.
 5. (1 minuut) Slide 4. De ontdekking in één zin: een object vraagt het aan een ander object.
 
+**Wat de klas voorspelt bij de animaties (slide 6, 8 en 10).** Op slide 6 voorspelt de klas voor klik 7 wat er op het scherm komt, op slide 8 zegt ze voor klik 9 aan welke kaart `self` hangt, en op slide 10 voorspelt ze bij klik 0 wat regel 7 en 8 printen. Ik zeg waarop ze moet letten: welke kaart houdt wie vast, en aan welke kaart hangt `self`? Na slide 10 verklaart een leerling waarom Rood en Blauw hetzelfde zien.
+
+**Verbinding:** op slide 8 laat ik het rollenspel van slide 3 terugkomen als code (van weergave naar weergave: het team dat elke speler vraagt of hij leeft), en op slide 6 lees ik `rood.spelers[1].naam` zoals `leerlingen[1]["cijfer"]` uit D1.17.
+
 Ik zeg tot slide 4 niets over attributen of lijsten. Vragen die helpen: "Wie weet het antwoord?", "Hoe kom je erachter zonder te kijken?".
 
 ## Voordoen (hardop denken)
+
+Bij code loop ik elke regel na en noem ik de waarden hardop: welke kaart de lijst vasthoudt, hoeveel levens een speler heeft en aan welke kaart `self` hangt. Zie ik leerlingen afhaken (ze kijken weg of kunnen niet zeggen aan welke kaart `self` hangt), dan stop ik, stel ik de vaste vraag aan een leerling die ik met een naamstokje kies en ga ik één klik terug.
 
 Op slide 6, 8 en 10 heeft elke kaart een nummer. Een lijst die kaarten vasthoudt, toont de nummers van die kaarten. Eén klik per denkstap.
 
@@ -152,7 +161,7 @@ Na klik 11 vraag ik: "En met dertig spelers?" Dertig keer `leeft`, en de regel m
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. De voorspellingen in het rollenspel en op slide 6, 8 en 10 zijn geen controlemomenten.
+Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken. De voorspellingen in het rollenspel en op slide 6, 8 en 10 zijn geen controlemomenten.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -182,20 +191,32 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 13, 9 minuten.** Alleen starten als moment 3 en 4 goed gingen. Anders doe ik 1c samen op het bord met vier kaarten en kort ik het zelfstandig werken in; wat dan niet lukt, wordt huiswerk.
+**Slide 13, 9 minuten.** Begin pas als moment 3 en 4 goed gingen. Anders doe ik 1c samen op het bord met vier kaarten en kort ik het zelfstandig werken in; wat dan niet lukt, wordt huiswerk.
 
-| Opdracht | Inhoud | Basisroute | Verdiepingsroute |
-| --- | --- | --- | --- |
-| 2 | Een afspeellijst met nummers lezen op papier: kaarten tekenen, uitdrukkingen met punten, een `AttributeError` uitleggen | in de les | overslaan |
-| 3a | De klasse `Afspeellijst` op de computer, met `totale_duur` | in de les; thuis afmaken | in de les |
-| 3b, 3c | `langste` (geeft een object terug) en `toon` (roept `minuten` aan) | huiswerk | huiswerk |
-| 4 | Eén nummer in twee afspeellijsten: gedeeld of gekopieerd? | huiswerk (a tot en met c) | huiswerk (a tot en met d) |
-| 5a | Een strijder met een wapen: een object als attribuut, en objecten die elkaar aanroepen | overslaan | in de les |
-| 5b, 5c | Wie is `self` in welke methode; een gedeeld wapen | overslaan | huiswerk |
-| 6 | Zelf twee samenwerkende klassen ontwerpen: een winkelwagen | overslaan | huiswerk |
-| 7 | Overerving (buiten de lesstof) | extra | extra |
+De instructie telt mee in de negen minuten en staat ook op de slide:
+
+- Wat: basisroute opdracht 2, dan 3a; verdiepingsroute 3a, dan 5a.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: negen minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 7.
+
+| Opdracht | Soort | Inhoud | Basisroute | Verdiepingsroute |
+| --- | --- | --- | --- | --- |
+| 2 | vastzetting | Een afspeellijst met nummers lezen op papier: kaarten tekenen, uitdrukkingen met punten, een `AttributeError` uitleggen | in de les | overslaan |
+| 3a | synthese | De klasse `Afspeellijst` op de computer, met `totale_duur` | in de les; thuis afmaken | in de les |
+| 3b | verdieping | `langste` (geeft een object terug) | huiswerk | huiswerk |
+| 3c | vastzetting | `toon` (roept `minuten` aan) | huiswerk | huiswerk |
+| 4 | verdieping | Eén nummer in twee afspeellijsten: gedeeld of gekopieerd? | huiswerk (a tot en met c) | huiswerk (a tot en met d) |
+| 5a | verdieping | Een strijder met een wapen: een object als attribuut, en objecten die elkaar aanroepen | overslaan | in de les |
+| 5b, 5c | verdieping | Wie is `self` in welke methode; een gedeeld wapen | overslaan | huiswerk |
+| 6 | synthese | Zelf twee samenwerkende klassen ontwerpen: een winkelwagen | overslaan | huiswerk |
+| 7 | verdieping | Overerving (buiten de lesstof) | extra | extra |
 
 Wat de leerling in negen minuten doet. Basisroute: opdracht 2 op papier (6 minuten: vier kaarten tekenen en vier vragen), daarna een begin met 3a (3 minuten); 3a maken ze thuis af. Verdiepingsroute: 3a (4 minuten), daarna 5a op papier (5 minuten); 5b is huiswerk. De klassen `Nummer` en `Afspeellijst` hoeven ze niet over te typen als ik ze klaarzet als bestand `afspeellijst.py`; anders kost het overtypen drie minuten en wordt de rest van 3a huiswerk.
+
+Wie bij moment 3 of 4 nog onder de balk zat, werkt de eerste minuten met mij aan opdracht 2, de makkelijkste, en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 en 3a vraag ik "Wat is je volgende stap?", bij 3b en 5a "Hoe controleer je dat?".
 
 Wie welke route neemt: ik wijs de basisroute aan voor wie bij moment 2 of 3 twijfelde, de rest kiest zelf.
 
@@ -212,6 +233,8 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel 
 3. Daarna: `b.paginas = 250`. Wat geeft `kast.totaal_paginas()`? (doel 3, antwoord: 450)
 4. Wat snap je nog niet?
 
+Na de les noteer ik per antwoord het percentage. Vraag 1: Zeewind … %, Duinpad … %, anders … %. Vraag 2: `boek.paginas` … %, `boek` of `paginas` … %, anders … %. Vraag 3: 450 … %, 350 … %, anders … %. Ik spreek de leerlingen met een fout antwoord bij vraag 3 aan het begin van D1.28 kort aan (zie hieronder).
+
 Na de les sorteer ik de briefjes op vraag 3. Wie 350 antwoordt, denkt dat de kast een kopie van het boek heeft. Die leerlingen spreek ik aan het begin van D1.28 kort aan terwijl de klas de ophaalvraag maakt, met de tekening van slide 10; dat staat ook in het lesplan van D1.28. D1.28 zelf leunt niet op objecten.
 
 Bij het inleveren noem ik het vakwoord: een object opbouwen uit andere objecten heet compositie.
@@ -224,29 +247,35 @@ Deze les is alleen voor vwo. Havo slaat D1.26, D1.27 en D1.28 over en gaat na he
 
 Binnen vwo zijn er twee routes in het zelfstandig werken:
 
-- **Basisroute:** een programma met twee samenwerkende klassen lezen (opdracht 2), een klasse schrijven die een lijst objecten vasthoudt en langsloopt (opdracht 3), en thuis onderzoeken wat er gebeurt met een gedeeld object (opdracht 4a tot en met 4c). Dat is wat doel 1 tot en met 3 vragen.
-- **Verdiepingsroute:** slaat de leesopdracht over en gaat verder met twee dingen die de les niet behandelt. Een attribuut dat precies één ander object vasthoudt, en objecten die elkaar over en weer aanroepen (`noor.val_aan(daan)` roept `daan.krijg_schade(...)` aan; opdracht 5, in de les 5a en thuis 5b en 5c). En de keuze tussen delen en kopiëren (opdracht 4d). In opdracht 6 ontwerpen ze zelf twee klassen en beslissen ze welke klasse wat weet en wat doet.
-- **Sneller klaar (beide):** opdracht 7, overerving. Die is uitdrukkelijk buiten de lesstof: de leerling ziet één voorbeeld en onderzoekt het. Ik toets het niet.
+- **Basisroute:** een programma met twee samenwerkende klassen lezen (opdracht 2, vastzetting), een klasse schrijven die een lijst objecten vasthoudt en langsloopt (opdracht 3, synthese en verdieping), en thuis onderzoeken wat er gebeurt met een gedeeld object (opdracht 4a tot en met 4c, verdieping). Dat is wat doel 1 tot en met 3 vragen.
+- **Verdiepingsroute:** slaat de leesopdracht over en gaat verder met twee dingen die de les niet behandelt. Een attribuut dat precies één ander object vasthoudt, en objecten die elkaar over en weer aanroepen (`noor.val_aan(daan)` roept `daan.krijg_schade(...)` aan; opdracht 5, verdieping; in de les 5a en thuis 5b en 5c). En de keuze tussen delen en kopiëren (opdracht 4d, verdieping). In opdracht 6 (synthese) ontwerpen ze zelf twee klassen en beslissen ze welke klasse wat weet en wat doet.
+- **Sneller klaar (beide):** opdracht 7 (verdieping), overerving. Die is uitdrukkelijk buiten de lesstof: de leerling ziet één voorbeeld en onderzoekt het. Ik toets het niet.
 - **Meer steun nodig:** de kaarten tekenen met een nummer in de hoek, zoals op de slides, en bij elke punt in een uitdrukking de vinger op de kaart leggen waar je dan bent.
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een object dat je toevoegt wordt gekopieerd | Antwoord B bij moment 3; 350 bij vraag 3 van het exit-ticket; `4 2 3` bij moment 4 | Slide 10, klik 4: twee lijsten met hetzelfde nummer. "Waar staat een tweede keer Speler met haakjes?" |
-| In een methode van het team is `self` de speler | Antwoord B bij moment 2; `self.levens` in `totaal_levens` | Slide 8, klik 5: twee kaartjes `self`, elk in een eigen methode. "Wie staat er voor de punt bij deze aanroep?" |
-| De lijst heeft de attributen van zijn elementen | `rood.spelers.naam`, `self.nummers.seconden` | "Welke van de twee is één speler?" (D1.17). Eerst een index of een lus, dan de punt |
-| Het team moet de gegevens van de spelers zelf bijhouden | Geeft `Team` een attribuut `levens_van_spelers`, of een lijst met namen in plaats van objecten | Het rollenspel, stap 3: een lijstje raakt verouderd. Het team houdt de spelers vast en vraagt het als het nodig is |
-| Twee punten achter elkaar kan niet | Antwoord D bij moment 1 | Slide 6, klik 7: van links naar rechts lezen, bij elke punt sta je op een kaart |
-| Een speler kan maar in één team zitten | Antwoord D bij moment 3 | Slide 10: een kaart kan op zoveel plekken worden vastgehouden als je wilt |
-| Je moet de klasse `Speler` in de klasse `Team` schrijven | Springt `class Speler` in onder `class Team` | Twee mallen naast elkaar. Het team houdt objecten vast, niet de mal |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Vasthouden | vasthouden | Een attribuut van een object is een ander object (of een lijst ervan), geen kopie | `self.spelers` met kaart 1 en 2 | Een lijstje met de levens van de spelers |
+| Vragen | vragen | Een methode van het ene object roept een methode van een ander object aan | `speler.leeft()` in `aantal_levend` | `speler.levens > 0` in het team (de kaart zelf lezen) |
+| Gedeeld | gedeeld | Eén object dat op twee of meer plekken wordt vastgehouden | Noor in team Rood en team Blauw | Twee spelers die allebei Sam heten |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een object dat je toevoegt wordt gekopieerd | Antwoord B bij moment 3; 350 bij vraag 3 van het exit-ticket; `4 2 3` bij moment 4 | Op slide 6 (klik 5) zeg ik dat er geen kopie van Noor in de lijst komt: de lijst houdt kaart 1 zelf vast | Slide 10, klik 4: twee lijsten met hetzelfde nummer. "Waar staat een tweede keer Speler met haakjes?" | Hypothese |
+| In een methode van het team is `self` de speler | Antwoord B bij moment 2; `self.levens` in `totaal_levens` | De vaste vraag "Wie staat er voor de punt?" bij elke aanroep | Slide 8, klik 5: twee kaartjes `self`, elk in een eigen methode. "Wie staat er voor de punt bij deze aanroep?" | Hypothese |
+| De lijst heeft de attributen van zijn elementen | `rood.spelers.naam`, `self.nummers.seconden` (opdracht 3, tijdens het rondlopen) | Op slide 6 (klik 7) lees ik de uitdrukking in stappen en zeg ik "[1]: de kaart op index 1" | "Welke van de twee is één speler?" (D1.17). Eerst een index of een lus, dan de punt | Hypothese |
+| Het team moet de gegevens van de spelers zelf bijhouden | Geeft `Team` een attribuut `levens_van_spelers`, of een lijst met namen in plaats van objecten (opdracht 6) | Het rollenspel, stap 3, vóór er code is | Het rollenspel, stap 3: een lijstje raakt verouderd. Het team houdt de spelers vast en vraagt het als het nodig is | Hypothese |
+| Twee punten achter elkaar kan niet | Antwoord D bij moment 1 | Op slide 6 (klik 7) lees ik van links naar rechts, zoals in D1.17 | Slide 6, klik 7: van links naar rechts lezen, bij elke punt sta je op een kaart | Hypothese |
+| Een speler kan maar in één team zitten | Antwoord D bij moment 3 | Op slide 10 (klik 4) zeg ik dat het één kaart is met drie plekken die hem vasthouden | Slide 10: een kaart kan op zoveel plekken worden vastgehouden als je wilt | Hypothese |
+| Je moet de klasse `Speler` in de klasse `Team` schrijven | Springt `class Speler` in onder `class Team` (opdracht 3 of 6; geen controlemoment) | Op slide 6 (klik 1) zeg ik dat het een tweede mal is en laat ik `Speler` weg | Twee mallen naast elkaar. Het team houdt objecten vast, niet de mal | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- D1.27` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Vier rolkaarten op A4 voor het rollenspel (drie keer Speler, één keer Team), met een stift per speler. De tekst staat hierboven bij Ontdekken.
+- Wisbordjes en stiften (de controlemomenten, doel 1 tot en met 3), briefjes voor het exit-ticket.
+- Vier rolkaarten op A4 voor het rollenspel (drie keer Speler, één keer Team), met een stift per speler; het doel is dat de klas zelf ontdekt dat het team het aan de spelers vraagt (voorbereiding op doel 2). De tekst staat hierboven bij Ontdekken.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 3, 4, 5b, 5c, 6 en 7. De opdracht Ontdekken en opdracht 1, 2 en 5a zijn op papier.
 - Scheelt tijd: zet de klassen `Nummer` en `Afspeellijst` van opdracht 2 en 3 vooraf klaar als bestand `afspeellijst.py`. Ze staan in de [antwoorden](antwoorden.md) bij opdracht 3.
 - Deze les toont geen foutmelding op een slide. De meldingen in het werkblad en de antwoorden (`AttributeError: 'Afspeellijst' object has no attribute 'titel'`, `AttributeError: 'list' object has no attribute 'seconden'`, `AttributeError: 'Team' object has no attribute 'leeft'`) zijn die van Python 3.11 en nieuwer (nagelopen met Python 3.13); de laatste regel is in oudere versies van Python 3 gelijk. Vanaf 3.11 staat er in het venster boven de melding ook een regel met `~` en `^` onder het stuk code waar het misging.

@@ -32,6 +32,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit M2.2, de regelkring: meten, beslissen, b
 Iedereen schrijft een letter op het wisbordje, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is B: het programma meet (via de sensor), beslist en stuurt bij (via de actuator). Dat is de regelaar.
 Wie A of C kiest, denkt aan wat het programma aanraakt in plaats van wat het is. Wie D kiest: het proces is wat bestuurd wordt (de kamer, de plant, de deur).
+Tweede vraag mondeling, uit M1.4: "De sensor geeft ruw 220. Waarom is dat nog geen temperatuur?" (er is een ijking met twee metingen nodig). Ik wacht minstens drie seconden, kies de leerling met een naamstokje en laat een tweede leerling het antwoord herhalen. Wie "de sensor is stuk" zegt, ziet nog niet dat een sensor een getal geeft en geen graden.
 Brug: "Vandaag kies je een proces en maak je het model. Eerst: wanneer is een besturing goed?"
 -->
 
@@ -48,6 +49,7 @@ ONTDEKKEN (0:03 tot 0:09). Bedien deze slide in het venster dat de klas ziet. Ee
 Klik 0: twee thermostaten in dezelfde kamer, 300 seconden. De wens: "de kamer moet lekker warm zijn." Vraag: "Welke is beter? Wisbordje A of B, en schrijf één woord waarom." Bordjes omhoog. Verwacht: een deel zegt A (rustiger), een deel B (blijft dichter bij 20). Ze kunnen het niet echt beslissen.
 Klik 1: de eis "na 60 s hoogstens 2 s buiten 19 tot 21 graden". Beide halen hem. "De wens zag geen verschil. Waarom niet?" Omdat "lekker warm" niet te meten is.
 Klik 2: de eis "de verwarming schakelt hoogstens 40 keer in 300 s". A: 21 keer, goed. B: 115 keer, fout. Vraag: "Waarom is dit een eis die ertoe doet?" Een relais of een verwarmingselement slijt als het steeds schakelt.
+Dit is voorspellen, waarnemen, verklaren. De klas let op twee getallen: hoe lang de kamer buiten de grens zit en hoe vaak de verwarming schakelt. Een leerling verklaart waarom de wens het verschil niet zag.
 Voor ik doorga zegt een leerling in eigen woorden wat een eis meetbaar maakt. Ik zeg zelf nog niets over "getal, grens en moment".
 De gegevens komen uit de nagebootste kamer van dit practicum (Kamer met ruis, scenarios.py met sim_microbit.py).
 -->
@@ -71,15 +73,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Meetbare eisen voor een proces opstellen
-- Het proces modelleren met een diagram en een regelkring
-- Een sensor ijken en de opstelling controleren
+- Opstellen: meetbare eisen met getal, grens, moment
+- Modelleren: diagram en regelkring van je proces
+- Ijken: de sensor, en de opstelling controleren
 
 </Stagger>
 
 <!--
 DOELEN (0:09 tot 0:10). De doelen komen na de ontdekking, zodat ze die niet verklappen.
 Waarom dit ertoe doet: een besturing bouw je pas als je weet wat goed is (de eisen) en hoe het proces zich gedraagt (het model). Wie meteen gaat programmeren, weet na een uur niet of het werkt. Over drie lessen laat je zien dat jouw systeem de eisen haalt.
+Per doel een werkwoord en hoe je het laat zien: opstellen (stap 1 en exit-ticket 1), modelleren (controle 2 en mijlpaal 1) en ijken (controle 3 en mijlpaal 2). Bij het exit-ticket kom ik erop terug.
 -->
 
 ---
@@ -130,6 +133,7 @@ Klik 2: "Nu de overgangen. Van dicht naar open: de deur gaat open. Dat kan de se
 Klik 3: "De regelkring. De sensor meldt aan mijn programma, dat is de regelaar. Het programma stuurt de zoemer aan, de actuator. De zoemer werkt op de deur, het proces. De deur levert weer sensorwaarden: de kring is rond."
 Klik 4: "Een verstoring komt van buiten en maakt dat het proces anders gaat dan ik wil: iemand laat de deur open. En ik zet de deadline bij de pijl waar hij bij hoort: 60 s."
 Slotzin: "Dit blad is mijn bouwtekening. Ik programmeer pas in de volgende les."
+Er is vandaag geen code om na te lopen. Ik noem bij elke klik de waarden hardop, zoals "60 seconden open, dus naar alarm". Haakt een leerling af, dan wijs ik de pijl aan en vraag ik wat de sensor op dat moment ziet.
 -->
 
 ---
@@ -183,14 +187,23 @@ Slagboom-tweetallen ijken geen getal: zij meten hoe lang de boom nodig heeft om 
 
 # Nu jij: kies, modelleer en bouw
 
-- Stap 1: proces kiezen, eisen schrijven
-- Stap 2: toestanden, regelkring, ronde
-- Stap 3: aansluiten en ijken
+- Stap 1, 2 en 3 in je tweetal
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan tweetal, dan ik
+- Klaar? Logboek en testverwachting
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Ik loop langs en teken af.
+
+</div>
 
 <Timer :minuten="24" />
 
 <!--
-PRACTICUM (0:22 tot 0:46). Alleen starten als controle 2 en 3 goed gingen. Zo niet, doe eerst een voorbeeld klassikaal.
+PRACTICUM (0:22 tot 0:46). Begin pas als controle 2 en 3 goed gingen. Gingen ze niet goed, doe dan eerst een voorbeeld klassikaal.
+Ik zeg de zes punten: wat (stap 1, 2 en 3 voor het eigen proces), hoe (in het tweetal, typer en meelezer, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, ander tweetal, ik), het werk (ik loop langs en teken mijlpaal 1 en 2 af; wat niet af is, is huiswerk) en klaar (logboek en testverwachting).
+Wie bij controle 2 of 3 fout had, werkt eerst met mij aan stap 1 met het ingevulde blad van de koelkastdeur. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" en "Wat is je volgende stap?".
 Ik loop langs elk tweetal. Mijlpaal 1 teken ik af tijdens stap 3 (zie het lesplan voor de criteria); mijlpaal 2 aan het eind of in M2.5.
 Tijdbewaking: 0:28 elk tweetal heeft een proces en eisen; 0:36 elk tweetal werkt aan het model of aan stap 3; 0:44 "Leg je pen neer. Schrijf in je logboek wat af is en wat je thuis doet."
 -->
@@ -207,7 +220,7 @@ Tijdbewaking: 0:28 elk tweetal heeft een proces en eisen; 0:36 elk tweetal werkt
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, alleen, naam erop, ook als je in een tweetal werkt. Inleveren bij de deur.
 Antwoorden. 1: een eis met getal, grens en moment (doel 1). 2: ten minste drie toestanden, waarvan bij kamer en plantenbak ook fout (doel 2). 3: kamer ongeveer 20 per graad, plantenbak ongeveer 10 per procent, slagboom: de boom opent in 2000 ms (doel 3).
-Na de les leg ik de briefjes per tweetal naast elkaar. Schrijven twee partners iets anders op, dan begin ik in M2.5 bij dat tweetal.
+Na de les noteer ik per antwoord het percentage. Dan leg ik de briefjes per tweetal naast elkaar. Schrijven twee partners iets anders op, dan begin ik in M2.5 bij dat tweetal. Is minder dan 80% goed bij vraag 3, dan laat ik aan het begin van M2.5 bij de ijkgetallen eerst één tweetal de berekening op het bord voordoen.
 -->
 
 ---

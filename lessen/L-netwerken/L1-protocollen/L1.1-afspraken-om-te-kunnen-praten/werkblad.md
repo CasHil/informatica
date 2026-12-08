@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Alle namen, adressen en berichten op dit blad zijn verzonnen.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Ontdekken: briefjes (voor de les, doe pas mee als de docent het zegt)
 
 **Ronde 1.** Schrijf de reservering zo kort mogelijk op, alleen met cijfers en de naam. Schuif het blad naar je buurman. Hij vult het formulier in.
@@ -145,7 +147,7 @@ def antwoord(bericht):
     return "FOUT bericht"
 ```
 
-**a.** Wat geeft de functie terug? Voorspel eerst, controleer daarna op de computer.
+**a. (traceren)** Wat geeft de functie terug? Voorspel eerst, controleer daarna op de computer.
 
 | aanroep | verwacht antwoord |
 | --- | --- |
@@ -155,9 +157,9 @@ def antwoord(bericht):
 | `antwoord("bestel 4 kaas")` | |
 | `antwoord("DAG nu")` | |
 
-**b.** Voeg de opdracht `KAART` toe. Zonder woorden erachter. De server antwoordt `OK appel jam kaas spek`. Test met `antwoord("KAART")` en `antwoord("KAART nu")`.
+**b. (schrijven)** Voeg de opdracht `KAART` toe. Zonder woorden erachter. De server antwoordt `OK appel jam kaas spek`. Test met `antwoord("KAART")` en `antwoord("KAART nu")`.
 
-**c. (vwo)** De functie `antwoord` let niet op de volgorde. Schrijf `praat(gesprek, bericht)` die dat wel doet. De lijst `gesprek` bevat de opdrachten die al goed zijn gegaan. Je functie roept `antwoord` aan, geeft `FOUT volgorde` terug als de volgorde niet klopt, en voegt anders de opdracht aan `gesprek` toe. Test met een lege lijst en het gesprek uit opdracht 3b.
+**c. (vwo, schrijven)** De functie `antwoord` let niet op de volgorde. Schrijf `praat(gesprek, bericht)` die dat wel doet. De lijst `gesprek` bevat de opdrachten die al goed zijn gegaan. Je functie roept `antwoord` aan, geeft `FOUT volgorde` terug als de volgorde niet klopt, en voegt anders de opdracht aan `gesprek` toe. Test met een lege lijst en het gesprek uit opdracht 3b.
 
 ## Opdracht 6: een echt protocol lezen (vwo, extra voor havo)
 

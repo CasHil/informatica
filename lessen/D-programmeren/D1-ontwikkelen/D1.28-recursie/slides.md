@@ -42,6 +42,7 @@ Goed is B: het kader van plus_kwadraat (met a en b, bladwijzer bij regel 7) en d
 Wie A kiest, denkt dat het onderste kader verdwijnt zodra de functie een andere aanroept. Wie C kiest, telt het hoofdprogramma mee als kader. Wie D kiest, denkt dat een kader pas bij return ontstaat.
 Vervolgvraag: "Welk kader verdwijnt het eerst?" Het bovenste. "Wat doet plus_kwadraat intussen?" Wachten bij zijn bladwijzer.
 Terwijl de klas schrijft, spreek ik kort de leerlingen die bij het exit-ticket van D1.27 op vraag 3 het antwoord 350 gaven: één kaart, twee plekken die hem vasthouden.
+Tweede vraag mondeling, uit B1.3 (een eerdere unit): "Een gesorteerde lijst heeft 100 getallen. Hoeveel vergelijkingen kost binair zoeken hoogstens?" Zeven: 100, 50, 25, 12, 6, 3, 1. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. De les leunt er niet op. Ik zeg erbij dat er na elke vergelijking een kleinere versie van hetzelfde probleem overblijft: dat komt vandaag terug.
 -->
 
 ---
@@ -102,6 +103,7 @@ ONTDEKKEN (0:09 tot 0:10). Hetzelfde spel, nu in beeld voor hoogte 5. Eerst voor
 Klik 1 tot en met 4: steeds maak ik de hoogste kolom los. Geel is een vraag die wacht. De rest is weer een trap, één lager.
 Klik 5: de trap van hoogte 1. Dat weet je zo: 1.
 Klik 6 tot en met 9: de antwoorden komen terug, van onder naar boven: 3, 6, 10, 15. Voor elke klik zegt de klas het getal.
+Waar de klas op let: in welke volgorde komen de antwoorden terug? Na klik 9 verklaart een leerling waarom het antwoord van onderen komt.
 De regels rechts zijn de vier leerlingen van net. Straks zijn het kaders.
 -->
 
@@ -124,14 +126,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een recursieve functie met de hand naspelen
-- Basisgeval en recursieve stap invullen
-- Kiezen tussen een lus en recursie
+- Naspelen: een recursieve functie, met kaders
+- Aanwijzen: basisgeval en recursieve stap
+- Beargumenteren: lus of recursie
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). De doelen komen bewust na het spel: de klas heeft het idee dan zelf gevonden.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij de controlemomenten en het exit-ticket op terug.
 Waarom dit ertoe doet: veel dingen bevatten een kleinere versie van zichzelf. Een map met mappen erin, een reactie op een reactie, een doos in een doos. Met een lus alleen kom je daar niet doorheen. En wie recursie kan naspelen, snapt de stapel kaders echt.
 -->
 
@@ -174,7 +177,7 @@ const stappen = [
 
 <!--
 UITLEG stap 1 en VOORDOEN, hardop denken (0:12 tot 0:19). Eén nieuw idee: een functie mag zichzelf aanroepen. Elke aanroep krijgt een eigen kader met een eigen n, en wacht bij zijn bladwijzer.
-Ik speel de computer, één klik per denkstap, de zinnen staan in het lesplan. Vaste vragen: "In welk kader ben ik?" en "Weet dit kader het antwoord al?"
+Ik speel de computer, één klik per denkstap, de zinnen staan in het lesplan. Vaste vragen: "In welk kader ben ik?" en "Weet dit kader het antwoord al?" Waar de klas op let: welk kader ligt bovenop en wat is n daar? Bij elk kader zeg ik welke leerling uit het spel het is. Na klik 11 verklaart een leerling waarom de antwoorden van boven naar beneden terugkomen.
 Klik 4 is de klik waar het om gaat: de functie is nog niet klaar en begint opnieuw, in een nieuw kader. De n van 3 is niet weg: hij ligt eronder.
 Na klik 6: drie kaders, drie vakjes n. Dat zijn de drie leerlingen die wachtten.
 Voor klik 9 en 10: "Naar welk kader ga ik terug? Wat is n daar?" De klas rekent mee.
@@ -255,6 +258,7 @@ RecursionError: maximum recursion depth exceeded
 
 <!--
 UITLEG stap 2, vervolg (0:23 tot 0:25). Eerst voorspellen, hardop: "Ik haal regel 2 en 3 weg. Wat gebeurt er bij blokjes(3)?" Veel gehoord: het loopt eeuwig door, of het geeft 6.
+Waar de klas op let: groeit de stapel, en weet ergens een kader het antwoord? Na de klik verklaart een leerling waarom Python stopt.
 Dan klikken. Mijn zinnen: "blokjes(3) vraagt blokjes(2), die vraagt blokjes(1), die vraagt blokjes(0), dan -1, -2. Niemand weet het antwoord. Elk kader wacht. De stapel groeit tot Python ingrijpt: na ongeveer duizend kaders stopt hij met een RecursionError."
 Maximum recursion depth: de grootste hoogte van de stapel. Het is geen eeuwige lus: elke wachtende aanroep kost geheugen, en dat raakt op.
 Bij het spel: iedereen vraagt het aan zijn buur, en de rij houdt nooit op.
@@ -375,13 +379,22 @@ Minder dan 80% goed: de tabel van 1b samen afmaken op het bord, zelfstandig werk
 # Nu jij: werk verder op het werkblad
 
 - Basisroute: 2a, 2b, dan 3a, 3b, 3d
-- Verdiepingsroute: 3b, 3c, 3d, dan 5a, 5b
-- Klaar? Opdracht 7
+- Verdieping: 3b, 3c, 3d, dan 5a, 5b
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 7.
+
+</div>
 
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:46). Alleen starten als controle 2 en 4 goed gingen.
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 2 en 4 goed gingen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Wie bij controle 2 of 4 twijfelde, werkt eerst met mij aan opdracht 2a. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Opdracht 2, 3 en 5a zijn op papier, 5b is op de computer. De verdiepingsroute slaat 3a over (dat is de vorige slide met het basisgeval weg) en maakt 5b thuis af. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Veel gezien: bij 2b de uitvoer 3 2 1 (de leerling vergeet dat print pas na de terugkeer komt), en bij 3 het basisgeval wel vinden maar niet nagaan of de stap er komt.
 Mijn vraag: "Teken de stapel. Welk kader is als eerste klaar?" Bij opdracht 2: "Welk kader print het eerst?"
@@ -417,6 +430,7 @@ def keer(a, b):
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. keer(a, b) rekent a keer b uit door a steeds op te tellen.
 Antwoorden: 1: b - 1; regel 2 en 3. 2: 12 (4 + 4 + 4 + 0). 3: een lus, of gewoon a * b: het is een rij optellingen, er zit niets genests in.
 Ik sorteer de briefjes na de les op vraag 1. Wie b + 1 of b schrijft, ziet nog niet dat de stap naar het basisgeval toe moet.
+Na de les noteer ik per antwoord het percentage: vraag 1 b - 1, b + 1 of b, of anders; vraag 2 de 12 of anders; vraag 3 lus of recursie. Is bij vraag 1 minder dan 80% goed, dan geef ik de briefjes terug met de vraag keer(4, 2) na te spelen. D2.1 gebruik ik daar niet voor.
 -->
 
 ---

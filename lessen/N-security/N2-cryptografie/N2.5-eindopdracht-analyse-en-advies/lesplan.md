@@ -22,13 +22,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. een toepassing analyseren: gegevens, gebruikers en onderdelen tekenen en bij zwakke plekken kans en gevolg met een reden, de score (kans maal gevolg) en de soort (mens, techniek of organisatie) bepalen;
-2. bij de hoogste risico's (havo de twee hoogste, vwo alle met score 6 of meer) een technische en een organisatorische maatregel kiezen, koppelen aan het risico en de grens ervan noemen;
-3. het restrisico met een nieuwe score noemen, daarbij kiezen tussen verkleinen en accepteren (N1.5) met een reden, en één rij van het eigen advies in twee minuten uitleggen.
+1. een toepassing **analyseren** (analyseren): gegevens, gebruikers en onderdelen tekenen en bij zwakke plekken kans en gevolg met een reden, de score (kans maal gevolg) en de soort (mens, techniek of organisatie) bepalen. Je laat het zien door een risico met plek, soort en score op te schrijven;
+2. bij de hoogste risico's (havo de twee hoogste, vwo alle met score 6 of meer) een technische en een organisatorische maatregel **kiezen** (toepassen), koppelen aan het risico en de grens ervan noemen. Je laat het zien door per risico twee maatregelen met hun grens in de tabel te zetten;
+3. het restrisico **beoordelen** (evalueren): een nieuwe score geven en kiezen tussen verkleinen en accepteren (N1.5) met een reden. Je laat het zien door dat bij een rij op te schrijven en die rij in twee minuten uit te leggen.
 
 Waarom dit ertoe doet: dit is wat een beveiligingsadviseur doet. Een leerling die losse maatregelen kent, kan nog niet kiezen. In dit advies laat hij zien dat hij begint bij het grootste risico, de maatregel er bij zoekt en eerlijk zegt wat overblijft.
 
-De doelen komen op slide 6, na de ontdekking. Dat is bewust: de klas ziet eerst zelf dat de versleuteling onderaan staat en de mensen bovenaan.
+De doelen komen op slide 6, na de ontdekking. Dat is bewust: de klas ziet eerst zelf dat de versleuteling onderaan staat en de mensen bovenaan. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -44,6 +44,8 @@ De doelen komen op slide 6, na de ontdekking. Dat is bewust: de klas ziet eerst 
 | 0:40 | Afronden | 14 | Loopt rond | Controlelijst, uitleg voorbereiden |
 | 0:45 | Afsluiting (exit-ticket) | 15, 16 | Haalt briefjes op | Vult het briefje in, noteert thuiswerk |
 
+Het langste stuk uitleg achter elkaar zijn slide 7 tot en met 9 (route, beoordeling en voordoen): 6 minuten, met daarna direct controle 2.
+
 Tijdsom: 3 (voorkennis) + 7 (ontdekken) + 1 (doelen) + 3 (route en beoordeling) + 5 (voordoen met controle 2 en 3) + 10 (deel 1) + 11 (deel 2) + 5 (afronden) + 4 (exit-ticket) + 1 (inleveren) = 50 minuten.
 
 **Loopt de les uit:** eerst vervalt slide 8 (de beoordeling): de leerlingen lezen het blok "Hierop word je beoordeeld" zelf op het werkblad. Daarna vervalt controle 3 (slide 11). Het afronden kort ik in tot 3 minuten. De ontdekking, controle 4, de aftekenmomenten en het exit-ticket sla ik nooit over.
@@ -55,6 +57,7 @@ Tijdsom: 3 (voorkennis) + 7 (ontdekken) + 1 (doelen) + 3 (route en beoordeling) 
 - Goed antwoord: B (kans 3, gevolg 2: score 6; de andere zijn 2, 2 en 3).
 - Wie D kiest, kijkt naar het gevolg alleen. Wie A of C kiest, kijkt naar één getal.
 - Bij minder dan 80% goed geef ik twee voorbeelden op het bord. Dit is het gereedschap van de hele opdracht.
+- Tweede vraag, mondeling, uit N1.4: "Welke drie soorten kwetsbaarheid zijn er?" Mens, techniek en organisatie. Dat heb ik straks nodig bij de kolom "Soort". Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 - Overgang: "Met scores begint elk advies. Kijk nu naar een echte zaak."
 
 ## Uitleg in kleine stappen
@@ -72,7 +75,11 @@ Er komt geen nieuwe stof bij. Eén idee komt, op het moment dat de leerlingen he
 2. Slide 4, 4 minuten: `FietsdeelNet`. Klik 0: de klas leest het systeem (telefoon, server, beheerportaal, back-up). Klik 1 tot en met 6: per plek eerst "soort en score?" en dan de onthulling (de plekken komen in gemengde volgorde: nepmail, versleuteling, fout in de app, slot, server, beheerder; hun nummers 3, 6, 2, 5, 4, 1 zijn die van het advies); elke plek is een kwetsbaarheid en wat er gebeurt is de bedreiging (N1.1). Voor klik 7: "Welke soort staat straks bovenaan, en waar staat de versleuteling?" op het bordje. Klik 7: de lijst springt in volgorde van score. Eindstand: 9, 6, 6, 6, 4, 3. De versleuteling staat onderaan.
 3. Slide 5, 1 minuut: "Het grootste risico is zelden de versleuteling zelf." Een leerling zegt het in eigen woorden. Geen aanval wordt uitgevoerd: de zwakke plekken zijn verzonnen en staan op papier.
 
+Bij de voorspelling let de klas op de soort en de score van elke plek, en op waar de versleuteling uiteindelijk staat. Na klik 7 verklaart een leerling, gekozen met een naamstokje, waarom de versleuteling onderaan staat.
+
 Vragen die helpen: "Wie maakt de fout, de computer of een mens?" "Wat gebeurt er als de server uitvalt?" "Waarom is de score van de versleuteling laag?" (kans 1, want de gebruikte versleuteling is door velen getest.)
+
+**Verbinding:** op slide 9 koppel ik elke maatregel aan de les waar hij vandaan komt: de passkey aan N2.3 en minste rechten aan N2.4 (van vorige lessen naar deze les), en de laatste klik aan de keuze verkleinen of accepteren uit N1.5.
 
 ## Voordoen (hardop denken)
 
@@ -91,7 +98,7 @@ Elke klik koppel ik aan de vier vragen die straks de kolommen zijn: welk risico,
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten waarbij iedereen antwoordt, naast de aftekenmomenten. Bij elk moment ga ik pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten waarbij iedereen antwoordt, naast de aftekenmomenten. Bij elk moment ga ik pas verder als ongeveer 80% het goed heeft. Na een vraag wacht ik minstens drie seconden, en bij een mondelinge vraag kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort, en pas daarna werkt de klas zelfstandig.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -125,14 +132,25 @@ Leerlingen die bij M1 achterlopen, krijgen de tip: "Eerst een schets en twee ris
 
 **Slides 12, 13 en 14, 26 minuten, alleen of met overleg.** De opdracht is individueel: elke leerling schrijft zijn eigen advies, maar overleggen mag. Alleen starten als moment 2, 3 en 4 goed gingen; anders eerst een rij samen doen. Geen computer in de les (papier is genoeg).
 
-| Stap op het werkblad | Inhoud | Richttijd in de les | Niveau |
-| --- | --- | --- | --- |
-| 1 | Planningsblad invullen | 1 minuut | beide |
-| 2 | Scenario kiezen, schets en gegevens | 3 minuten | beide |
-| 3 | Risicotabel: drie eigen rijen voor M1, één rij ongeveer anderhalve minuut met korte reden; de rest thuis (havo vier in totaal, vwo vijf); de voorbeeldrij telt niet mee | 4 minuten (na controle 4) | beide |
-| 4 | Maatregelentabel met grens, één rij (één maatregel) ongeveer drie minuten: drie rijen voor M2 | 9 minuten | beide |
-| 5 | Cryptokeuze en restrisico (nieuwe score, klasse en de keuze verkleinen of accepteren) | 2 minuten beginnen, daarna thuis | beide |
-| 6 | Controlelijst, eigen werk en uitleg voorbereiden | 5 minuten in de les, thuis afmaken | beide |
+De instructie staat op slide 12, telt mee in de minuten van deel 1 en zegt zes dingen:
+
+- Wat: kies een scenario, teken de toepassing en schrijf drie risico's (deel 1); in deel 2 de maatregelen met grens en het restrisico. Havo en vwo hebben hun eigen aantallen (zie "Differentiatie").
+- Hoe: alleen of met overleg, en de eerste twee minuten na controle 4 werkt iedereen zonder hulp.
+- Hoe lang: tien minuten voor deel 1 en elf voor deel 2, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik teken af bij M1 en M2; wat niet af is, maak je thuis.
+- Klaar: de controlelijst van stap 6 en de uitleg van één rij voorbereiden.
+
+| Stap op het werkblad | Soort | Inhoud | Richttijd in de les | Niveau |
+| --- | --- | --- | --- | --- |
+| 1 | – | Planningsblad invullen | 1 minuut | beide |
+| 2 | synthese | Scenario kiezen, schets en gegevens | 3 minuten | beide |
+| 3 | vastzetting | Risicotabel: drie eigen rijen voor M1, één rij ongeveer anderhalve minuut met korte reden; de rest thuis (havo vier in totaal, vwo vijf); de voorbeeldrij telt niet mee | 4 minuten (na controle 4) | beide |
+| 4 | verdieping | Maatregelentabel met grens, één rij (één maatregel) ongeveer drie minuten: drie rijen voor M2 | 9 minuten | beide |
+| 5 | synthese | Cryptokeuze en restrisico (nieuwe score, klasse en de keuze verkleinen of accepteren) | 2 minuten beginnen, daarna thuis | beide |
+| 6 | – | Controlelijst, eigen werk en uitleg voorbereiden | 5 minuten in de les, thuis afmaken | beide |
+
+Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij stap 3 vraag ik "Hoe controleer je dat de score klopt?", bij stap 4 "Wat is je volgende stap?". Wie bij controle 2, 3 of 4 onder de balk bleef, werkt de eerste minuten met mij aan de eerste rij van stap 3 en gaat daarna zelfstandig verder. Bij stap 2 kiest de leerling zelf het scenario; dat is de keuze in deze les.
 
 Samen is dat 24 minuten werk plus 2 minuten voor controle 4 (slide 12): de 26 minuten van deel 1, deel 2 en afronden. Wat niet past, is thuiswerk.
 
@@ -149,7 +167,7 @@ Samen is dat 24 minuten werk plus 2 minuten voor controle 4 (slide 12): de 26 mi
 3. Wat blijft er over, met een nieuwe score? Verklein je nog of accepteer je het, en waarom? (doel 3)
 4. Hoeveel minuten denk je thuis nog nodig te hebben, en wat moet je nog doen?
 
-Na de les lees ik de briefjes: bij vraag 4 zie ik wie achterloopt, bij vraag 2 of de leerling twee soorten kiest. Ik schrijf bij wie achterloopt een korte aantekening voor M3.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, score fout … %, soort fout … %. Vraag 2: twee soorten … %, één soort … %. Vraag 3: nieuwe score met keuze en reden … %, zonder reden … %. Vraag 4: wie achterloopt zie ik hier; ik schrijf bij wie achterloopt een korte aantekening voor M3. Is bij vraag 1, 2 of 3 minder dan 80% goed, dan begin ik de volgende contactmomenten (M3 en M4) met een voorbeeld op het bord van wat daar misging.
 
 **Slide 16, 1 minuut.** Ik noem de plek en de datum van M3 en zeg dat het gesprek volgt op een moment dat ik zelf kies. Het thema Security is hiermee afgesloten voor havo en vwo; vwo kan N2.6 (RSA) en N1.6 (testomgeving) los doen.
 
@@ -158,24 +176,30 @@ Na de les lees ik de briefjes: bij vraag 4 zie ik wie achterloopt, bij vraag 2 o
 - **Havo:** een scenario met vier risico's (score en soort), voor de twee hoogste een technische en een organisatorische maatregel met een grens, een restrisico met nieuwe score en de keuze accepteren of nog iets doen, met een reden. Het werkblad geeft de tabellen en een gedeeltelijk ingevulde eerste rij.
 - **Vwo:** vijf risico's, bij alle hoge risico's (score 6 of meer) twee soorten maatregel, een cryptokeuze met reden (welke techniek waar en waarom niet een andere) en bij het restrisico een afweging tussen veiligheid en gemak of kosten, met een keuze uit de vier van N1.5 (ook overdragen of vermijden mag, met reden). Dit staat bij de niveaus van het beoordelingsmodel.
 - **Sneller klaar (beide):** het advies voorlezen aan een andere leerling en vragen: "Welke aanval komt er nog doorheen?" Vwo: bij één risico uit de lijst de keuze overdragen of vermijden onderzoeken (N1.5) en zeggen waarom je het niet kiest.
-- **Meer steun nodig:** de eerste rij van de risico- en maatregelentabel staat half ingevuld; de vier vragen op een hulpkaartje; een rij samen met mij.
+- **Meer steun nodig:** de eerste rij van de risico- en maatregelentabel staat half ingevuld; de vier vragen bij elke rij; een rij samen met mij.
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Het grootste risico is de versleuteling | Alles heet "kraken" | Slide 4: de versleuteling staat onderaan, de mensen bovenaan |
-| Versleuteling lost alles op | "Versleuteling" als antwoord bij elk risico | Controle 2: koppel aan het risico; tegen welk risico? |
-| Een maatregel dekt alle risico's | Eén maatregel voor alles | Vraag: "Welke aanval komt er nog doorheen?" |
-| Een restrisico is een nadeel | "Het kost veel" | Een restrisico is wat overblijft, met een nieuwe score; kosten staan in de afweging |
-| Na een maatregel is het risico weg | Nieuwe score 0 of kans 0 | N1.4: bij mensen is de kans nooit nul; de schaal begint bij 1 |
-| Een back-up voorkomt de aanval | Back-up bij een nepmail | Een back-up herstelt; hij voorkomt niets (N2.4) |
-| Meer maatregelen is beter | "Alles beveiligen" | Controle 2: bij elk hoog risico één techniek en één regel, met grens |
-| Mensen zijn de zwakke schakel dus is er niets aan te doen | "Dat blijft altijd" | Minste rechten en een geoefend draaiboek verkleinen de schade van een fout (N2.4) |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Risico | risico | De score kans maal gevolg van één zwakke plek | Kans 3, gevolg 3: score 9 | Alleen het gevolg |
+| Grens | grens | Wat een maatregel niet dekt: de aanval die nog doorkomt | Passkey: de telefoon raakt kwijt | Een nadeel zoals de kosten |
+| Restrisico | restrisico | Wat overblijft na de maatregel, met een nieuwe score | Kans 1, gevolg 2: score 2 | Dat alle risico's weg zijn |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Het grootste risico is de versleuteling | Alles heet "kraken" | Eerst laten voorspellen waar de versleuteling komt te staan (slide 4) | Slide 4: de versleuteling staat onderaan, de mensen bovenaan | Hypothese |
+| Versleuteling lost alles op | "Versleuteling" als antwoord bij elk risico | Bij elke maatregel vragen: tegen welk risico? | Controle 2: koppel aan het risico; tegen welk risico? | Hypothese |
+| Een maatregel dekt alle risico's | Eén maatregel voor alles | Bij elke rij de grens laten schrijven | Vraag: "Welke aanval komt er nog doorheen?" | Hypothese |
+| Een restrisico is een nadeel | "Het kost veel" | Het woord restrisico alleen gebruiken met een nieuwe score (slide 9, klik 4) | Een restrisico is wat overblijft, met een nieuwe score; kosten staan in de afweging | Hypothese |
+| Na een maatregel is het risico weg | Nieuwe score 0 of kans 0 | De schaal laten zien: die begint bij 1 | N1.4: bij mensen is de kans nooit nul; de schaal begint bij 1 | Hypothese |
+| Een back-up voorkomt de aanval | Back-up bij een nepmail | Back-up bij de vraag "herstellen of voorkomen?" zetten | Een back-up herstelt; hij voorkomt niets (N2.4) | Hypothese |
+| Meer maatregelen is beter | "Alles beveiligen" | Per risico precies twee maatregelen vragen, één van elke soort | Controle 2: bij elk hoog risico één techniek en één regel, met grens | Hypothese |
+| Mensen zijn de zwakke schakel dus is er niets aan te doen | "Dat blijft altijd" | Slide 9 klik 3 laten zien: minste rechten werkt op mensen | Minste rechten en een geoefend draaiboek verkleinen de schade van een fout (N2.4) | Hypothese |
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- N2.5` vanuit `tooling/projects/informatica`). Slide 4 gebruikt het eigen onderdeel `FietsdeelNet`, slide 7 `Planning` (stilstaand beeld). Het beeld hangt alleen aan het kliknummer.
+- Deck: `slides.md` in deze map (`npm run les -- N2.5` vanuit `tooling/projects/informatica`). Slide 4 gebruikt het eigen onderdeel `FietsdeelNet` (dient doel 1), slide 7 `Planning` (stilstaand beeld; dient doel 2 en 3, want de mijlpalen bewaken dat de maatregelen en het restrisico er komen). Het beeld hangt alleen aan het kliknummer.
 - [Werkblad](werkblad.md), één per leerling (planningsblad, scenariokaarten, tabellen, controlelijst, logboek), en de [antwoorden](antwoorden.md) met een uitgewerkt voorbeeld, het volledige beoordelingsmodel met niveaus en weging, het cijfer berekenen en de regelvragen.
 - Wisbordjes en stiften, mijn lijst voor aftekenen en regelvragen, briefjes voor het exit-ticket, papier voor de schets.
 - De plek waar de leerlingen inleveren, vooraf klaargezet (de elektronische leeromgeving of een gedeelde map), met de datum voor M3.

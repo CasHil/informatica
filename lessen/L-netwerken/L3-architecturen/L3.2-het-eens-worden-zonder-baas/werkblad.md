@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Je hebt `consensus.py` en `knopen.py` in dezelfde map. In `knopen.py` schrijf je twee functies. Twee simulaties staan klaar:
 
 - `proef(n, drempel, uitval)`: Sam en Noor vragen tegelijk alle `n` knopen om de laatste kaart. Elke knoop die nog werkt zegt ja tegen de eerste die vraagt. Wie minstens `drempel` ja's heeft, denkt dat hij de kaart heeft. De simulatie draait 10000 keer en laat zien hoe vaak de kaart **dubbel verkocht** is, **een koper** heeft of **niemand**.
@@ -9,11 +11,11 @@ Je hebt `consensus.py` en `knopen.py` in dezelfde map. In `knopen.py` schrijf je
 
 ## Opdracht 1: samen bouwen
 
-**a.** Typ `meerderheid(n)` van slide 13. Welk getal geeft `meerderheid(4)`? ........
+**a.** (schrijven) Typ `meerderheid(n)` van slide 13. Welk getal geeft `meerderheid(4)`? ........
 
-**b.** Typ `kan_besluiten(n, uitgevallen)` van slide 14. Wat geeft `kan_besluiten(5, 3)`? ........
+**b.** (schrijven) Typ `kan_besluiten(n, uitgevallen)` van slide 14. Wat geeft `kan_besluiten(5, 3)`? ........
 
-**c.** Draai `proef(5, 2)` en `proef(5, 3)`.
+**c.** (traceren) Draai `proef(5, 2)` en `proef(5, 3)`.
 
 | drempel | dubbel verkocht | een koper | niemand |
 | --- | --- | --- | --- |
@@ -22,14 +24,14 @@ Je hebt `consensus.py` en `knopen.py` in dezelfde map. In `knopen.py` schrijf je
 
 ## Opdracht 2: de tabel
 
-**a.** Schrijf een lus over `n` van 3 tot en met 9 die voor elke `n` print: de meerderheid en het grootste aantal knopen dat mag uitvallen. Vul de tabel in.
+**a.** (schrijven) Schrijf een lus over `n` van 3 tot en met 9 die voor elke `n` print: de meerderheid en het grootste aantal knopen dat mag uitvallen. Vul de tabel in.
 
 | n | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | meerderheid | | | | | | | |
 | hoogstens uit | | | | | | | |
 
-**b.** Kijk naar 3 en 4, naar 5 en 6 en naar 7 en 8. Wat valt je op? Waarom is een vierde knoop bij drie knopen geen goede koop?
+**b.** (uitleggen) Kijk naar 3 en 4, naar 5 en 6 en naar 7 en 8. Wat valt je op? Waarom is een vierde knoop bij drie knopen geen goede koop?
 
 ........................................................................................
 
@@ -37,7 +39,7 @@ Je hebt `consensus.py` en `knopen.py` in dezelfde map. In `knopen.py` schrijf je
 
 ## Opdracht 3: de drempel kiezen
 
-**a.** Draai `proef(5, drempel)` voor drempel 1 tot en met 5 (zonder uitval) en vul de tabel in.
+**a.** (traceren) Draai `proef(5, drempel)` voor drempel 1 tot en met 5 (zonder uitval) en vul de tabel in.
 
 | drempel | 1 | 2 | 3 | 4 | 5 |
 | --- | --- | --- | --- | --- | --- |
@@ -45,7 +47,7 @@ Je hebt `consensus.py` en `knopen.py` in dezelfde map. In `knopen.py` schrijf je
 | een koper | | | | | |
 | niemand | | | | | |
 
-**b.** Draai `proef(5, 3, uitval)` voor uitval 0, 1, 2 en 3.
+**b.** (traceren) Draai `proef(5, 3, uitval)` voor uitval 0, 1, 2 en 3.
 
 | uitval | 0 | 1 | 2 | 3 |
 | --- | --- | --- | --- | --- |
@@ -53,13 +55,13 @@ Je hebt `consensus.py` en `knopen.py` in dezelfde map. In `knopen.py` schrijf je
 | een koper | | | | |
 | niemand | | | | |
 
-**c.** Welke drempel is het laagste dat nooit dubbel verkoopt? Waarom kies je niet een hogere drempel, bijvoorbeeld 5? Gebruik de getallen.
+**c.** (uitleggen) Welke drempel is het laagste dat nooit dubbel verkoopt? Waarom kies je niet een hogere drempel, bijvoorbeeld 5? Gebruik de getallen.
 
 ........................................................................................
 
 ........................................................................................
 
-**d.** Bij uitval 1 is `kan_besluiten(5, 1)` waar, maar `proef(5, 3, 1)` geeft toch bij ongeveer vier op de tien keer "niemand". Hoe kan dat? Wat moeten Sam en Noor dan doen?
+**d.** (uitleggen) Bij uitval 1 is `kan_besluiten(5, 1)` waar, maar `proef(5, 3, 1)` geeft toch bij ongeveer vier op de tien keer "niemand". Hoe kan dat? Wat moeten Sam en Noor dan doen?
 
 ........................................................................................
 
@@ -81,20 +83,20 @@ Je hebt `consensus.py` en `knopen.py` in dezelfde map. In `knopen.py` schrijf je
 
 Soms willen twee knopen tegelijk de leider zijn. Elke kandidaat stemt op zichzelf, elke andere knoop stemt op een willekeurige kandidaat. Wie een meerderheid van alle `n` knopen heeft, wint. Haalt niemand het, dan is er een **patstelling** en volgt een nieuwe ronde.
 
-**a.** Draai `pat_kans(n, 2)` voor n van 3 tot en met 8 en vul de tabel in.
+**a.** (traceren) Draai `pat_kans(n, 2)` voor n van 3 tot en met 8 en vul de tabel in.
 
 | n | 3 | 4 | 5 | 6 | 7 | 8 |
 | --- | --- | --- | --- | --- | --- | --- |
 | patstelling (%) | | | | | | |
 | gemiddeld aantal rondes | | | | | | |
 
-**b.** Wat valt je op bij oneven en even `n`? Leg uit waarom twee kandidaten bij oneven `n` nooit een patstelling krijgen.
+**b.** (uitleggen) Wat valt je op bij oneven en even `n`? Leg uit waarom twee kandidaten bij oneven `n` nooit een patstelling krijgen.
 
 ........................................................................................
 
 ........................................................................................
 
-**c.** Draai ook `pat_kans(5, 3)`. Wat gebeurt er met de kans op patstelling bij drie kandidaten? In het echt wachten knopen een willekeurige tijd voor ze zich kandidaat stellen. Waarom helpt dat?
+**c.** (uitleggen) Draai ook `pat_kans(5, 3)`. Wat gebeurt er met de kans op patstelling bij drie kandidaten? In het echt wachten knopen een willekeurige tijd voor ze zich kandidaat stellen. Waarom helpt dat?
 
 ........................................................................................
 

@@ -22,13 +22,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. uitleggen hoe een digitale handtekening werkt (de hash van het bericht, afgesloten met de private sleutel, gecontroleerd met de publieke sleutel) en wat hij bewijst: van wie het komt en dat het niet is veranderd;
-2. uitleggen wat een certificaat is (een handtekening van een vertrouwde partij onder een naam en een open slot), een keten van certificaten volgen tot een partij die al in het apparaat staat, en zeggen wat het slotje wel en niet bewijst;
-3. uitleggen hoe inloggen met uitdaging en antwoord werkt, waarom daarbij geen geheim over de lijn gaat, en bij een situatie kiezen tussen handtekening, certificaat en uitdaging met antwoord.
+1. **uitleggen** hoe een digitale handtekening werkt (de hash van het bericht, afgesloten met de private sleutel, gecontroleerd met de publieke sleutel) en wat hij bewijst: van wie het komt en dat het niet is veranderd (begrijpen). Je laat het zien door op te schrijven wat Noor ziet als Eve één teken verandert, en waarom;
+2. **uitleggen** wat een certificaat is (een handtekening van een vertrouwde partij onder een naam en een open slot), een keten van certificaten volgen tot een partij die al in het apparaat staat, en zeggen wat het slotje wel en niet bewijst (begrijpen). Je laat het zien door op te schrijven wat erin zit en wat het slotje bewijst;
+3. **uitleggen** hoe inloggen met uitdaging en antwoord werkt en waarom daarbij geen geheim over de lijn gaat, en bij een situatie het middel kiezen: handtekening, certificaat of uitdaging met antwoord (begrijpen). Je laat het zien door op te schrijven wat over de lijn gaat en bij twee situaties het juiste middel te noemen.
 
 Waarom dit ertoe doet: elke keer dat je een app of update installeert of een site opent, draait een handtekening of certificaat mee. Het beantwoordt de vraag "van wie is dit, en is het veranderd?". In de eindopdracht (N2.5) kies je daaruit de maatregel die bij een risico past en leg je die keuze uit.
 
-De doelen komen op slide 7, na de ontdekking. Dat is bewust: de klas vindt eerst zelf dat een handtekening van de inhoud moet afhangen en dat iedereen moet kunnen controleren zonder dat iedereen kan maken.
+De doelen komen op slide 7, na de ontdekking, en de slide toont per doel het werkwoord en het criterium. Dat is bewust: de klas vindt eerst zelf dat een handtekening van de inhoud moet afhangen en dat iedereen moet kunnen controleren zonder dat iedereen kan maken.
 
 ## Lesverloop in één oogopslag
 
@@ -44,7 +44,9 @@ De doelen komen op slide 7, na de ontdekking. Dat is bewust: de klas vindt eerst
 | 0:34 | Zelfstandig werken | 16 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:45 | Afsluiting | 17, 18 | Exit-ticket, vooruitblik | Vult briefje in |
 
-Tijdsom: 3 (voorkennis) + 1 (open vraag) + 4 (briefje) + 4 (stempel en de zin) + 1 (doelen) + 7 (stap 1 met voordoen en controle 2) + 5 (stap 2) + 4 (stap 3) + 5 (begeleide inoefening) + 11 (zelfstandig) + 4 (afsluiting) + 1 (vooruitblik en inleveren) = 50 minuten (de minuten staan in de sprekersnotities per slide).
+Totale tijd: 3 (voorkennis) + 1 (open vraag) + 4 (briefje) + 4 (stempel en de zin) + 1 (doelen) + 7 (stap 1 met voordoen en controle 2) + 5 (stap 2) + 4 (stap 3) + 5 (begeleide inoefening) + 11 (zelfstandig) + 4 (afsluiting) + 1 (vooruitblik en inleveren) = 50 minuten (de minuten staan in de sprekersnotities per slide).
+
+Het langste stuk uitleg achter elkaar is het voordoen van de handtekening op slide 8: 6 minuten, waarin de klas voorspelt en meezegt, met controle 2 direct erna.
 
 **Loopt de les uit:** eerst vervalt slide 12 en 13 (uitdaging en antwoord): ik doe het in één minuut mondeling en het staat dan op het werkblad als opdracht 5; doel 3 bestaat dan uit het kiezen van het middel (controle 5) en het exit-ticket vraag 3 vervalt. Daarna vervalt slide 4 (het briefje): ik doe het als demonstratie met één leerling. Het zelfstandig werken kort ik in tot opdracht 3 en 4a. Het stempel (slide 5), de handtekening (slide 8) en het exit-ticket gaan nooit weg.
 
@@ -54,6 +56,7 @@ Tijdsom: 3 (voorkennis) + 1 (open vraag) + 4 (briefje) + 4 (stempel en de zin) +
 
 - Goed antwoord: C (de hash is totaal anders).
 - Wie A of B kiest, denkt dat een kleine verandering een kleine uitwerking heeft. Wie D kiest, verwart de hash met een label.
+- Ophaalvraag uit een eerdere unit, mondeling, uit E2.3: "Waarom bewaart een site een hash en niet je wachtwoord?" Bij een lek vindt een aanvaller geen wachtwoorden. Ik kies de leerling met een naamstokje en wacht minstens drie seconden. Een tweede leerling zegt het in eigen woorden na. Dat heb ik straks nodig bij controle 4.
 - Bij minder dan 80% goed laat ik de hashes van twee bijna gelijke teksten nog een keer zien (E2.3, de machine) en zeg: dit is vandaag het gereedschap.
 
 ## Uitleg in kleine stappen
@@ -66,6 +69,10 @@ Elke stap brengt één nieuw idee. Tussen de stappen doet de leerling iets.
 | 1 | 8 | Een handtekening is de hash, afgesloten met de private sleutel, en iedereen controleert met de publieke | Hoe het afsluiten in getallen gaat (N2.6) |
 | 2 | 10 | Een certificaat is een handtekening van een vertrouwde partij onder naam en slot; de keten eindigt in het apparaat | Hoe een certificaat is opgemaakt; intrekken (alleen vwo, 4c) |
 | 3 | 12 | Uitdaging en antwoord: inloggen met een handtekening onder een willekeurig getal | De standaard WebAuthn |
+
+**Verbinding:** op slide 8 (klik 0) koppel ik de handtekening aan het hangslot van N2.2: dezelfde sleutels, nu andersom. Bij het hangslot sluit iedereen af en opent alleen Sam, bij de handtekening sluit alleen Sam af en opent iedereen (van de vorige les naar deze).
+
+**Bij elke demo** (slide 5, 8, 10 en 12) voorspelt de klas eerst, zeg ik waarop ze let (wie het geheim kent, de twee hashes naast elkaar, de ketting tot het apparaat, wat er over de lijn gaat) en verklaart een leerling na afloop wat er gebeurde.
 
 **Ontdekken (slide 3 tot en met 6, 9 minuten).**
 
@@ -95,7 +102,7 @@ Ik zeg erbij: "De handtekening houdt het bericht niet geheim. Iedereen mag het l
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort; pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -115,24 +122,35 @@ Wat de foute antwoorden betekenen:
 
 **Begeleide inoefening (slide 14 en 15, 5 minuten), werkblad opdracht 1.**
 
-- Ik doe: de voordoen op slide 8 en slide 10, met de drie vragen van de hulpkaart: gaat het om van wie en niet veranderd (handtekening), om van wie een slot is (certificaat), om inloggen zonder geheim (uitdaging en antwoord).
+- Ik doe: de voordoen op slide 8 en slide 10, met de drie vragen bij elke situatie: gaat het om van wie en niet veranderd (handtekening), om van wie een slot is (certificaat), om inloggen zonder geheim (uitdaging en antwoord).
 - Wij doen (slide 14, 2 minuten): een gedownloade update. De klas zegt de keuze, ik schrijf: een handtekening, de maker sluit de hash af met zijn private sleutel.
 - Jij doet (slide 15, 3 minuten, controle 5): twee situaties op het wisbordje, daarna werkblad opdracht 1b.
 
 ## Zelfstandig werken
 
-**Slide 16, 11 minuten.** Alleen starten als controle 4 en 5 goed gingen. Anders eerst een geval samen en het zelfstandig werken inkorten tot opdracht 3 en 4a. Geen computer in de les.
+**Slide 16, 11 minuten.** Begin pas als controle 4 en 5 goed gingen. Gingen ze niet goed, doe dan eerst een geval samen en kort het zelfstandig werken in tot opdracht 3 en 4a. Geen computer in de les.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 3a | Hash vergelijken: geldig of ongeldig | in de les | in de les | 2 |
-| 3b en 3c | Waarom Eve niet kan vervalsen; wie kan wat | in de les | in de les | 2 |
-| 4a en 4b | Welke sites geven een waarschuwing; waarom een tussenpartij | in de les | in de les | 3 |
-| 4c | Een gestolen sleutel van een tussenpartij | niet | in de les | 3 |
-| 4d | Wat zegt het slotje wel en niet | in de les | in de les | 2 |
-| 2 | Python: een stempel maken en controleren | huiswerk | huiswerk | 12 |
-| 5 | Python: uitdaging en antwoord | huiswerk | huiswerk | 12 |
-| 6 | Drie manieren van inloggen vergelijken | extra | extra | 8 |
+De instructie telt mee in de elf minuten en staat ook op de slide:
+
+- Wat: opdracht 3 en 4 (havo 3a, 3b, 3c, 4a, 4b en 4d; vwo ook 4c). Vond je het lastig, begin dan met 3a.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: elf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Opdracht 2 en 5 (Python) zijn huiswerk.
+- Klaar: opdracht 6.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 3a | vastzetting | Hash vergelijken: geldig of ongeldig | in de les | in de les | 2 |
+| 3b en 3c | verdieping | Waarom Eve niet kan vervalsen; wie kan wat | in de les | in de les | 2 |
+| 4a en 4b | verdieping | Welke sites geven een waarschuwing; waarom een tussenpartij | in de les | in de les | 3 |
+| 4c | verdieping | Een gestolen sleutel van een tussenpartij | niet | in de les | 3 |
+| 4d | verdieping | Wat zegt het slotje wel en niet | in de les | in de les | 2 |
+| 2 | synthese | Python: een stempel maken en controleren | huiswerk | huiswerk | 12 |
+| 5 | verdieping | Python: uitdaging en antwoord | huiswerk | huiswerk | 12 |
+| 6 | synthese | Drie manieren van inloggen vergelijken | extra | extra | 8 |
+
+Wie bij controle 4 of 5 fout had, werkt de eerste minuten met mij aan opdracht 3a en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 3 vraag ik "Wat is je volgende stap?", bij 4 "Hoe controleer je dat?".
 
 De eerste minuut gaat op aan opstarten (werkblad pakken). Havo: 1 + 2 (3a) + 2 (3b en 3c) + 3 (4a en 4b) + 2 (4d) = 10, een minuut speling. Vwo: 1 + 2 (3a) + 1 (3b en 3c, korter) + 2 (4a en 4b) + 3 (4c) + 2 (4d) = 11. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 
@@ -147,36 +165,43 @@ De eerste minuut gaat op aan opstarten (werkblad pakken). Havo: 1 + 2 (3a) + 2 (
 3. Waarom stuurt inloggen met een sleutelpaar geen geheim over de lijn? (doel 3; alleen een handtekening onder een willekeurige uitdaging)
 4. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 1. Bij veel fouten geef ik vóór N2.4 een extra minuut handtekening (N2.4 plant die niet zelf in).
+Na de les noteer ik per antwoord het percentage. Vraag 1: ongeldig, met de reden … %, anders … %. Vraag 2: naam, open slot en handtekening … %, anders … %. Vraag 3: uitdaging en handtekening … %, anders … %. Heeft minder dan 80% vraag 1 goed, dan begin ik de volgende les met één minuut handtekening: één teken verandert, wat ziet Noor? Is vraag 2 of 3 onder de 80%, dan vraag ik het aan het begin van de volgende les nog eens aan een willekeurige leerling.
 
 Slide 18 is de vooruitblik: "Wie draait de maatregelen?" Techniek lost maar een deel op: een organisatie heeft ook afspraken nodig, een back-up die werkt en iets wat je hebt geoefend. Dat is N2.4, die ik zelf heb gebouwd.
 
 ## Differentiatie havo/vwo
 
-- **Havo:** hash vergelijken (opdracht 3), de keten volgen (opdracht 4a, 4b en 4d), en met de hulpkaart het juiste middel kiezen (opdracht 1). Het stempel in Python (opdracht 2a tot en met 2c) en de uitdaging in Python (5a en 5b) als huiswerk.
+- **Havo:** hash vergelijken (opdracht 3), de keten volgen (opdracht 4a, 4b en 4d), en met de drie vragen het juiste middel kiezen (opdracht 1). Het stempel in Python (opdracht 2a tot en met 2c) en de uitdaging in Python (5a en 5b) als huiswerk.
 - **Vwo:** daarnaast 4c (wat als de sleutel van een tussenpartij gestolen wordt, met de koppeling aan risico: kans laag, gevolg hoog, uit N1), 2d (hmac) en 5c (waarom een sleutelpaar de server niets laat bewaren dat een lek erger maakt).
 - **Sneller klaar (beide):** opdracht 6, drie manieren van inloggen vergelijken, technisch en menselijk (N1).
-- **Meer steun nodig:** de hulpkaart met de drie vragen; opdracht 3a samen met mij, met de hashes naast elkaar.
+- **Meer steun nodig:** de drie vragen bij elke situatie; opdracht 3a samen met mij, met de hashes naast elkaar.
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een handtekening houdt het bericht geheim | "Dan kan niemand het lezen" | Slide 8: het bericht reist open; geheim houden is versleutelen (N2.2) |
-| De sleutels zijn bij een handtekening hetzelfde als bij versleutelen | Moment 2, antwoord B | Hangslot en handtekening naast elkaar tekenen: bij het slot sluit iedereen, bij de handtekening iedereen opent |
-| Een handtekening is een plaatje dat je kunt kopiëren | Slide 4 en 5 | De handtekening hangt van de inhoud af (hash); bij een ander bericht klopt hij niet |
-| Een certificaat zegt dat de site veilig of eerlijk is | "Het slotje, dus kan ik betalen" | Opdracht 4d: een oplichter kan een certificaat voor zijn eigen naam krijgen; het slotje bewijst de naam |
-| Het vertrouwen komt uit de site zelf | "De site zegt dat hij echt is" | Slide 10: het vertrouwen begint bij een partij die al in je apparaat staat |
-| Inloggen met een sleutelpaar kan ook gestolen worden | "Maar de private sleutel dan?" | Dat kan, als het apparaat wordt gestolen; daarom hoort er een vingerafdruk of pincode bij. De sleutel zelf gaat niet over de lijn |
-| Een tweede stap is hetzelfde als een passkey | Opdracht 6 | Een tweede stap voegt iets toe aan het wachtwoord; een passkey vervangt het wachtwoord |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Handtekening | handtekening | De hash van een bericht, afgesloten met de private sleutel van de maker | Sam ondertekent "Betaal Noor 5 euro" | Een plaatje van je naam onder een tekst |
+| Certificaat | certificaat | Een handtekening van een vertrouwde partij onder een naam en een open slot | Het certificaat van schoolportaal.example | Het open slot zelf |
+| Keten | keten | Certificaat onder certificaat, tot een partij die al in je apparaat staat | Site, tussenpartij, root | Een certificaat dat Eve zelf tekent |
+| Uitdaging en antwoord | uitdaging en antwoord | De server stuurt een willekeurig getal en het apparaat ondertekent het | Inloggen met een passkey | Inloggen met een wachtwoord |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een handtekening houdt het bericht geheim | "Dan kan niemand het lezen" | Op slide 8 hardop zeggen dat het bericht open reist | Slide 8: het bericht reist open; geheim houden is versleutelen (N2.2) | Hypothese |
+| De sleutels zijn bij een handtekening hetzelfde als bij versleutelen | Moment 2, antwoord B | Op slide 8 klik 0 het hangslot en de handtekening naast elkaar zetten | Hangslot en handtekening naast elkaar tekenen: bij het slot sluit iedereen af, bij de handtekening opent iedereen | Hypothese |
+| Een handtekening is een plaatje dat je kunt kopiëren | Slide 4 en 5: de ruil van de briefjes | De klas eerst zelf laten vervalsen (slide 4) | De handtekening hangt van de inhoud af (hash); bij een ander bericht klopt hij niet | Hypothese |
+| Een certificaat zegt dat de site veilig of eerlijk is | "Het slotje, dus kan ik betalen" | Bij slide 10 zeggen dat het slotje de naam bewijst | Opdracht 4d: een oplichter kan een certificaat voor zijn eigen naam krijgen; het slotje bewijst de naam | Hypothese |
+| Het vertrouwen komt uit de site zelf | "De site zegt dat hij echt is" | Bij slide 10 klik 2 de keten tot het apparaat laten volgen | Slide 10: het vertrouwen begint bij een partij die al in je apparaat staat | Hypothese |
+| Inloggen met een sleutelpaar kan ook gestolen worden | "Maar de private sleutel dan?" | Op slide 12 zeggen dat de sleutel het apparaat nooit verlaat | Dat kan, als het apparaat wordt gestolen; daarom hoort er een vingerafdruk of pincode bij. De sleutel zelf gaat niet over de lijn | Hypothese |
+| Een tweede stap is hetzelfde als een passkey | Opdracht 6 | Bij slide 12 zeggen dat een passkey het wachtwoord vervangt | Een tweede stap voegt iets toe aan het wachtwoord; een passkey vervangt het wachtwoord | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- N2.3` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Strookjes papier voor slide 4, wisbordjes en stiften, briefjes voor het exit-ticket.
+- Strookjes papier voor slide 4 (de ontdekking van doel 1), wisbordjes en stiften (controle van begrip bij alle doelen), briefjes voor het exit-ticket (controle van doel 1, 2 en 3).
 - Opdracht 2 en 5 vragen een computer met Python (mag thuis); in de les is geen computer nodig. Thonny is een voorbeeld; elke Python-omgeving werkt.
-- Slide 5, 8, 10 en 12 zijn kliksgestuurd (`Stempel`, `Ondertekenen`, `Keten`, `Uitdaging`) en dus terug te klikken; het beeld hangt alleen aan het kliknummer.
+- Slide 5, 8, 10 en 12 zijn kliksgestuurd (`Stempel` voor de ontdekking, `Ondertekenen` voor doel 1, `Keten` voor doel 2, `Uitdaging` voor doel 3) en dus terug te klikken; het beeld hangt alleen aan het kliknummer.
 - Alle hashes (8 tekens) en stempels zijn berekend met Python 3 (`hashlib.sha256`, `hmac`). Alle namen, sites, bedragen, het geheim `kersen-42` en de uitdagingen zijn verzonnen; sites eindigen op `.example`, een domein dat voor voorbeelden is gereserveerd (RFC 2606). Er zijn geen echte gegevens gebruikt.
 - Het stempel (slide 5) is `hash(geheim + bericht)`, een model. In de praktijk gebruikt men HMAC (RFC 2104). nakijken: waarom plakken van geheim en bericht bij sommige hashfuncties zwak is (lengteuitbreiding).
 - Slide 8 laat afsluiten en openen met de sleutels zien als doosje; echte handtekeningen gebruiken bijvoorbeeld RSA (N2.6) of elliptische krommen. De 8 tekens van de hash zijn een inkorting om te lezen; echte hashes zijn langer.

@@ -15,12 +15,13 @@ Berekening: Sam (7,0 + 5,0 + 6,5) : 3 = 6,17, afgerond 6,2. Noor (4,5 + 5,0 + 5,
 
 ## Ophaalvraag (slide 2) en controles
 
-- Ophaalvraag: B (het gedrag).
-- Controle 1: D (Yara).
-- Controle 2: A (`self.` voor `cijfers`).
-- Controle 3: C (de laatste stap bekijken).
+- Ophaalvraag: (R) B (het gedrag).
+- Mondelinge vraag uit D1.8: (T1) `totaal` is 10.0 en de functie geeft 5.0 terug. Wie 10.0 teruggeeft, vergeet de deling door `len`.
+- Controle 1: (T1) D (Yara).
+- Controle 2: (T1) A (`self.` voor `cijfers`).
+- Controle 3: (T1) C (de laatste stap bekijken).
 
-## De functionele route
+## De functionele route (stap 3 tot en met 5: T2)
 
 ```python
 from functools import reduce
@@ -78,7 +79,7 @@ for lijn in rapport(leerlingen):
 
 Wat dit laat zien: elke functie geeft een waarde terug en verandert niets buiten zichzelf. `rapport` geeft een lijst met tekstregels terug; het hoofdprogramma print. Alternatief voor `beste` zonder `reduce` (voor wie verder wil; `key=` is niet geleerd): `max(leerlingen, key=gemiddelde_van)` met een functie `gemiddelde_van(leerling)`; dit geeft hier dezelfde uitkomst, ook bij gelijke gemiddelden (de eerste blijft staan). Ook goed: een `beste` die een lus gebruikt, maar dan staat er een veranderende variabele in het programma: het wordt een gemengde oplossing. Dat mag, maar zeg het in de vergelijking.
 
-## De objectgeoriënteerde route
+## De objectgeoriënteerde route (stap 3 tot en met 5: T2)
 
 ```python
 class Leerling:
@@ -144,7 +145,7 @@ Wat dit laat zien: de gegevens (`naam`, `cijfers`) en het gedrag (`gemiddelde`, 
 - Objectgeoriënteerd: "Hier, `class Leerling`: de naam en de cijfers horen bij het object, en `is_voldoende` gebruikt `self.cijfers`." Of: "`klas.beste()` roept `leerling.gemiddelde()` aan."
 - Niet goed: "Hier staat `def`" (dat staat overal) of "Het is nieuwer".
 
-## De vergelijking (stap 6): een voorbeeld en wat ik beoordeel
+## De vergelijking (stap 6, I): een voorbeeld en wat ik beoordeel
 
 Voorbeeld (objectgeoriënteerd):
 
@@ -157,7 +158,7 @@ Voorbeeld (objectgeoriënteerd):
 
 Een vergelijking is goed als ze een criterium noemt met een reden, een nadeel noemt dat echt een nadeel is, en niet zegt dat de nieuwe versie "gewoon beter" is. Dat laatste is een zwak argument uit J2.1. "Sneller" zonder meting: zwak.
 
-## De wijzigingstest (stap 7, vwo)
+## De wijzigingstest (stap 7, vwo, I)
 
 Nieuwe eis: 5,0 tot 5,5 is "herkansing". Een werkende invoer per versie, met uitvoer "Noor 5.0 herkansing":
 
@@ -213,6 +214,6 @@ Gevaar bij de oude versie: de regel `if not is_voldoende(...)` blijft misschien 
 
 ## Exit-ticket
 
-1. Het gedrag, dus de uitvoer, bleef gelijk. De code veranderde.
-2. Functioneel: een regel met `map` of `filter`, of een functie zonder bijwerking. Objectgeoriënteerd: een klasse met attribuut en methode, of `self.cijfers`.
-3. Een criterium met een reden. Onvoldoende: "beter" zonder reden.
+1. (R, doel 1) Het gedrag, dus de uitvoer, bleef gelijk. De code veranderde. Veelgemaakt fout: "het aantal regels" of "de uitvoer veranderde".
+2. (T2, doel 2) Functioneel: een regel met `map` of `filter`, of een functie zonder bijwerking. Objectgeoriënteerd: een klasse met attribuut en methode, of `self.cijfers`. Veelgemaakt fout: "hier staat `def`", dat staat overal.
+3. (I, doel 3) Een criterium met een reden. Onvoldoende: "beter" zonder reden, of "sneller" zonder meting.

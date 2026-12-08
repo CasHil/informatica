@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 De vier groepen: **zien**, **horen**, **bewegen**, **denken**. De regel van vandaag: zeg nooit alleen met kleur wat iets betekent. Gewone tekst heeft een contrast van minstens **4,5 : 1**, grote tekst (vanaf ongeveer 24 px) minstens **3 : 1**.
 
 ## Opdracht 1: groep en aanpassing (samen met slide 15)
@@ -111,11 +113,11 @@ def haalt_aa(tekst, achtergrond, groot=False):
 
 `int(kleur[1:3], 16)` leest twee tekens van een kleurcode als hexadecimaal getal.
 
-**a.** Maak de drie functies af.
+**a.** (schrijven) Maak de drie functies af.
 
-**b.** Test met `contrast("#767676", "#FFFFFF")` en `contrast("#000000", "#FFFFFF")`. Wat horen er uit te komen? (Zie opdracht 2.)
+**b.** (traceren) Test met `contrast("#767676", "#FFFFFF")` en `contrast("#000000", "#FFFFFF")`. Wat horen er uit te komen? (Zie opdracht 2.)
 
-**c.** Schrijf een lus die de grijzen `#000000` tot en met `#FFFFFF` af loopt (R = G = B van 0 tot en met 255) en het lichtste grijs print dat nog 4,5 : 1 op wit haalt.
+**c.** (schrijven) Schrijf een lus die de grijzen `#000000` tot en met `#FFFFFF` af loopt (R = G = B van 0 tot en met 255) en het lichtste grijs print dat nog 4,5 : 1 op wit haalt.
 
 ## Opdracht 5: de wet (huiswerk havo, extra vwo)
 

@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Zo werkt een zoekboom: bij elke knoop ga je naar **links** als je getal kleiner is en naar **rechts** als het groter is. Is er geen knoop meer, dan zit het getal er niet in (zoeken) of komt hier de nieuwe knoop (invoegen).
 
 Stappen tellen: een knoop bekijken is **1 stap**, een nieuwe knoop maken is **1 stap**. Zoeken kost dus het aantal knopen dat je bekijkt. Invoegen kost het aantal knopen dat je bekijkt plus 1.
@@ -132,7 +134,7 @@ def zoek(boom, doel):
 
 `knoop is not None` betekent: `knoop` is niet `None`, er is dus nog een knoop.
 
-**a.** Volg `zoek(boom, 50)` met een spoortabel.
+**a.** (traceren) Volg `zoek(boom, 50)` met een spoortabel.
 
 | ronde | `knoop["waarde"]` | `doel` vergeleken met de waarde | `knoop` wordt |
 | --- | --- | --- | --- |
@@ -140,14 +142,14 @@ def zoek(boom, doel):
 | 2 | | | |
 | 3 | | | |
 
-**b.** Wat geven deze regels? Schrijf op wat Python teruggeeft.
+**b.** (traceren) Wat geven deze regels? Schrijf op wat Python teruggeeft.
 
 1. `zoek(boom, 35)`
 2. `boom["links"]["waarde"]`
 3. `boom["rechts"]["links"]["waarde"]`
 4. `boom["links"]["rechts"]["waarde"]`
 
-**c.** (vwo) Maak `invoegen(boom, getal)` af: een functie die een nieuw getal op de goede plek in de boom zet. Gelijke getallen mogen naar rechts. Gebruik `maak` om de nieuwe knoop te maken. Schrijf de drie regels in de les op papier. `knoop["links"] is None` betekent: er is links geen kind.
+**c.** (schrijven, vwo) Maak `invoegen(boom, getal)` af: een functie die een nieuw getal op de goede plek in de boom zet. Gelijke getallen mogen naar rechts. Gebruik `maak` om de nieuwe knoop te maken. Schrijf de drie regels in de les op papier. `knoop["links"] is None` betekent: er is links geen kind.
 
 ```python
 def invoegen(boom, getal):
@@ -181,6 +183,6 @@ def diepte(knoop):
     return 1 + max(diepte(knoop["links"]), diepte(knoop["rechts"]))
 ```
 
-**a.** Wat geeft `diepte(boom)` voor de boom van opdracht 6, voor en na `invoegen(boom, 45)`?
+**a.** (traceren) Wat geeft `diepte(boom)` voor de boom van opdracht 6, voor en na `invoegen(boom, 45)`?
 
-**b.** Bouw met `invoegen` de scheve boom van opdracht 4a (10, 20, 30, 40, 50, 60, 70). Wat geeft `diepte` nu? Wat betekent die uitkomst voor het aantal stappen bij zoeken?
+**b.** (uitleggen) Bouw met `invoegen` de scheve boom van opdracht 4a (10, 20, 30, 40, 50, 60, 70). Wat geeft `diepte` nu? Wat betekent die uitkomst voor het aantal stappen bij zoeken?

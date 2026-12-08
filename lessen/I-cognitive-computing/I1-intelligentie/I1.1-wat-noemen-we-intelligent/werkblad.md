@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Je gebruikt drie vragen om een systeem te beoordelen:
 
 1. **Wat is het doel?**
@@ -51,7 +53,7 @@ In 1997 versloeg een schaakcomputer de wereldkampioen. Het programma zocht vooru
 
 ## Opdracht 5: extra, met computer (huiswerk, ongeveer 15 minuten)
 
-Typ het programma `antwoord` van slide 5 over en draai het. Hulp: `zin.startswith("ik ben ")` is waar als de zin zo begint, `strip(".?! ")` haalt die tekens van het begin en eind weg, en `zin[7:]` is de zin vanaf teken 7, dus zonder "ik ben ".
+Typ het programma `antwoord` van slide 6 over en draai het. Hulp: `zin.startswith("ik ben ")` is waar als de zin zo begint, `strip(".?! ")` haalt die tekens van het begin en eind weg, en `zin[7:]` is de zin vanaf teken 7, dus zonder "ik ben ".
 
 ```python
 def antwoord(zin):
@@ -67,11 +69,11 @@ def antwoord(zin):
 print(antwoord("Ik ben blij."))
 ```
 
-**a.** Wat geeft `antwoord("Ik heb honger")` terug? Voorspel eerst, draai daarna.
+**a.** (traceren) Wat geeft `antwoord("Ik heb honger")` terug? Voorspel eerst, draai daarna.
 
-**b.** Voeg een regel toe voor zinnen met het woord "school". Welke zin typ je om hem te testen?
+**b.** (schrijven) Voeg een regel toe voor zinnen met het woord "school". Welke zin typ je om hem te testen?
 
-**c.** Bedenk drie zinnen waar het programma een raar antwoord op geeft. Wat zegt dat over een programma met vaste regels?
+**c.** (uitleggen) Bedenk drie zinnen waar het programma een raar antwoord op geeft. Wat zegt dat over een programma met vaste regels?
 
 ## Afsluiting: exit-ticket
 

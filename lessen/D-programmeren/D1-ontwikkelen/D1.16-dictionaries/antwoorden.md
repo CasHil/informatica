@@ -10,11 +10,11 @@ Alle code is uitgevoerd met Python 3.13. Foutmeldingen zijn die van Python 3.11 
 
 ## Opdracht 1
 
-**a.** Uitvoer: `7`. De dictionary is nu `{"appel": 12, "banaan": 7, "koek": 18}`. De sleutel `koek` bestond al, dus de waarde is veranderd.
+**a.** (T1) Uitvoer: `7`. De dictionary is nu `{"appel": 12, "banaan": 7, "koek": 18}`. De sleutel `koek` bestond al, dus de waarde is veranderd.
 
-**b.** `{"appel": 11, "banaan": 7, "koek": 18, "wrap": 5}`. De sleutel `wrap` bestond nog niet en komt erbij. Bij `appel`: eerst rechts uitrekenen (12 - 1 = 11), dan bewaren bij dezelfde sleutel.
+**b.** (T1) `{"appel": 11, "banaan": 7, "koek": 18, "wrap": 5}`. De sleutel `wrap` bestond nog niet en komt erbij. Bij `appel`: eerst rechts uitrekenen (12 - 1 = 11), dan bewaren bij dezelfde sleutel.
 
-**c.** Uitvoer: `10 11`. De sleutel `peer` zit er niet in, dus de voorwaarde is False en het blok onder `else` maakt het paar `"peer": 10`. De laatste regel staat buiten de `if` en wordt altijd uitgevoerd.
+**c.** (T1) Uitvoer: `10 11`. De sleutel `peer` zit er niet in, dus de voorwaarde is False en het blok onder `else` maakt het paar `"peer": 10`. De laatste regel staat buiten de `if` en wordt altijd uitgevoerd.
 
 Veelgemaakte fouten:
 
@@ -24,31 +24,31 @@ Veelgemaakte fouten:
 
 ## Opdracht 2
 
-**a.** `Brussel`
+**a.** (T1) `Brussel`
 
-**b.** `Madrid`. De dictionary heeft daarna 4 paren. De eerste toekenning voegt Spanje toe, de tweede verandert de waarde. Er komt geen tweede paar met Spanje.
+**b.** (T1) `Madrid`. De dictionary heeft daarna 4 paren. De eerste toekenning voegt Spanje toe, de tweede verandert de waarde. Er komt geen tweede paar met Spanje.
 
-**c.** Een foutmelding. De laatste regel is:
+**c.** (T2) Een foutmelding. De laatste regel is:
 
 ```text
 KeyError: 'belgië'
 ```
 
-**d.** `nee`. `in` kijkt of iets een sleutel is. Parijs is een waarde.
+**d.** (T2) `nee`. `in` kijkt of iets een sleutel is. Parijs is een waarde.
 
-**e.** Een foutmelding. De laatste regel is:
+**e.** (T2) Een foutmelding. De laatste regel is:
 
 ```text
 KeyError: 0
 ```
 
-**f.** Bij c: de sleutel moet teken voor teken gelijk zijn, en `belgië` met een kleine letter is een andere tekst dan `België`. Bij e: een dictionary heeft geen indexen. Python zoekt een sleutel die 0 heet, en die is er niet.
+**f.** (I) Bij c: de sleutel moet teken voor teken gelijk zijn, en `belgië` met een kleine letter is een andere tekst dan `België`. Bij e: een dictionary heeft geen indexen. Python zoekt een sleutel die 0 heet, en die is er niet.
 
 Veelgemaakte fout bij e: `Amsterdam`. De leerling behandelt de dictionary als een lijst.
 
 ## Opdracht 3
 
-**a.** Eén mogelijke oplossing:
+**a.** (T1) Eén mogelijke oplossing:
 
 ```python
 prijzen = {"cola": 2.5, "thee": 2.0, "tosti": 3.5}
@@ -65,7 +65,7 @@ Let op: tussen de haken staat hier de variabele `keuze`, zonder aanhalingstekens
 
 Veelgemaakte fout: de prijs opzoeken vóór de `if`. Dan komt de `KeyError` toch, bij `pizza`.
 
-**b.** Direct onder regel 1:
+**b.** (T1) Direct onder regel 1:
 
 ```python
 prijzen["soep"] = 3.0
@@ -74,7 +74,7 @@ prijzen["tosti"] = 4.0
 
 Met `soep`: `Dat kost 3.0 euro`. Met `tosti`: `Dat kost 4.0 euro`.
 
-**c.**
+**c.** (T2)
 
 1. Eén mogelijke oplossing, al met de verbetering van vraag 3 erin:
 
@@ -99,23 +99,23 @@ Met `soep`: `Dat kost 3.0 euro`. Met `tosti`: `Dat kost 4.0 euro`.
 
 ## Opdracht 4
 
-**a.** Lijst: de volgorde is belangrijk en je zoekt op dag 1, dag 2, enzovoort.
+**a.** (T1) Lijst: de volgorde is belangrijk en je zoekt op dag 1, dag 2, enzovoort.
 
-**b.** Dictionary: je zoekt op naam.
+**b.** (T1) Dictionary: je zoekt op naam.
 
-**c.** Lijst: het gaat om de volgorde.
+**c.** (T1) Lijst: het gaat om de volgorde.
 
-**d.** Dictionary: bij elke naam hoort een aantal, en je zoekt op naam.
+**d.** (T1) Dictionary: bij elke naam hoort een aantal, en je zoekt op naam.
 
-**e.** Lijst: de volgorde is de zin.
+**e.** (T1) Lijst: de volgorde is de zin.
 
-**f.** Dictionary: je zoekt op de naam van het product.
+**f.** (T1) Dictionary: je zoekt op de naam van het product.
 
-**g.** Voorbeeld van een goed antwoord: gaat het om de volgorde, of zoek je op een nummer, dan kies je een lijst. Hoort bij elke naam een waarde en zoek je op die naam, dan kies je een dictionary.
+**g.** (I) Voorbeeld van een goed antwoord: gaat het om de volgorde, of zoek je op een nummer, dan kies je een lijst. Hoort bij elke naam een waarde en zoek je op die naam, dan kies je een dictionary.
 
 Punten om op te letten: de leerling noemt hoe je opzoekt (met een index of met een naam), en niet alleen wat erin zit.
 
-**h.** Bijvoorbeeld:
+**h.** (T2) Bijvoorbeeld:
 
 ```python
 doelpunten = {"Sam": 3, "Noor": 5, "Daan": 0}
@@ -124,7 +124,7 @@ doelpunten["Noor"] = doelpunten["Noor"] + 1
 
 ## Opdracht 5
 
-**a.**
+**a.** (T2)
 
 | ronde | `stem` | sleutel bestaat al? | `telling` na deze ronde |
 | --- | --- | --- | --- |
@@ -135,9 +135,9 @@ doelpunten["Noor"] = doelpunten["Noor"] + 1
 | 5 | "pizza" | ja | `{"pizza": 3, "friet": 1, "sushi": 1}` |
 | 6 | "friet" | ja | `{"pizza": 3, "friet": 2, "sushi": 1}` |
 
-**b.** Uitvoer: `{'pizza': 3, 'friet': 2, 'sushi': 1}`. De rest van het programma hoeft niet aangepast: een nieuwe keuze krijgt vanzelf een eigen paar, omdat het blok onder `else` die sleutel aanmaakt. Dat is de kracht van dit patroon: je hoeft vooraf niet te weten welke antwoorden er komen.
+**b.** (T2) Uitvoer: `{'pizza': 3, 'friet': 2, 'sushi': 1}`. De rest van het programma hoeft niet aangepast: een nieuwe keuze krijgt vanzelf een eigen paar, omdat het blok onder `else` die sleutel aanmaakt. Dat is de kracht van dit patroon: je hoeft vooraf niet te weten welke antwoorden er komen.
 
-**c.** Het programma stopt al in de eerste ronde, bij de stem "pizza":
+**c.** (I) Het programma stopt al in de eerste ronde, bij de stem "pizza":
 
 ```text
 KeyError: 'pizza'
@@ -147,7 +147,7 @@ Eerst rechts uitrekenen: Python wil `telling["pizza"]` opzoeken om er 1 bij op t
 
 ## Opdracht 6
 
-**a.**
+**a.** (T1)
 
 ```text
 Sam 6.5
@@ -158,7 +158,7 @@ Yara 7.0
 
 De lusvariabele `naam` krijgt elke ronde een sleutel. De waarde zoek je daarna op met `cijfers[naam]`. De paren komen in de volgorde waarin ze in de dictionary zijn gezet.
 
-**b.**
+**b.** (T2)
 
 ```python
 totaal = 0
@@ -169,7 +169,7 @@ print(totaal / len(cijfers))
 
 Uitvoer: `6.75` (27.0 gedeeld door 4).
 
-**c.**
+**c.** (T2)
 
 ```python
 hoogste = 0
@@ -187,11 +187,11 @@ Veelgemaakte fout: alleen `hoogste` bijhouden. Dan weet je aan het eind wel dat 
 
 Over de startwaarde: D1.14 leert "begin met het eerste element", omdat 0 misgaat bij negatieve getallen. Een dictionary heeft geen eerste element dat je met een index pakt. Hier is 0 veilig, omdat een cijfer nooit lager is dan 0. Het werkblad zegt dat erbij; vraag een leerling die het overslaat wat er bij temperaturen onder nul zou gebeuren.
 
-**d.** `cijfers["Daan"]` geeft het cijfer in één stap. Een dictionary zoekt zelf de sleutel op. Een lus heb je alleen nodig als je alle paren langs wilt.
+**d.** (I) `cijfers["Daan"]` geeft het cijfer in één stap. Een dictionary zoekt zelf de sleutel op. Een lus heb je alleen nodig als je alle paren langs wilt.
 
 ## Opdracht 7
 
-Eén mogelijke oplossing:
+(I) Eén mogelijke oplossing:
 
 ```python
 woorden = {"hond": "dog", "kat": "cat", "vis": "fish"}
@@ -219,7 +219,7 @@ De regel met `input` staat er twee keer: één keer voor de start en één keer 
 
 ## Exit-ticket
 
-1. `{"Sam": 4, "Noor": 5, "Daan": 1}`. Sam bestond al en is veranderd, Daan is erbij gekomen. Fout die veel zegt: twee keer Sam opschrijven. Een sleutel komt maar één keer voor.
-2. Python stopt met `KeyError: 'Yara'`, want de sleutel Yara bestaat niet. Voorkomen: eerst vragen met `if "Yara" in punten:` en alleen in dat blok opzoeken.
-3. Een dictionary. Je zoekt de prijs op met de naam van het product, niet met een index.
+1. (T1) Doel 1 en 2. `{"Sam": 4, "Noor": 5, "Daan": 1}`. Sam bestond al en is veranderd, Daan is erbij gekomen. Veelgemaakte fouten: twee keer Sam opschrijven, want een sleutel komt maar één keer voor; of de oude waarde 3 laten staan.
+2. (T1) Doel 3. Python stopt met `KeyError: 'Yara'`, want de sleutel Yara bestaat niet. Voorkomen: eerst vragen met `if "Yara" in punten:` en alleen in dat blok opzoeken. Veelgemaakte fouten: "0 of niets" (de leerling denkt dat een sleutel die er niet is een standaardwaarde heeft) en "een `IndexError`" (de fout van een lijst).
+3. (T2) Eindtermen B2 en C3. Een dictionary. Je zoekt de prijs op met de naam van het product, niet met een index.
 4. Eigen antwoord. Gebruik deze antwoorden voor de start van D1.17.

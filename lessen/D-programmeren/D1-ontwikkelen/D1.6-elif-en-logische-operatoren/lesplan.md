@@ -16,13 +16,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. bij een keten van `if`, `elif` en `else` en een gegeven invoer voorspellen welk blok draait, en uitleggen waarom de volgorde van de vragen ertoe doet;
-2. de uitkomst bepalen van een voorwaarde waarin twee vergelijkingen met `and` of `or` zijn gecombineerd;
-3. een programma schrijven of aanpassen dat met `elif`, `and` of `or` kiest uit meer dan twee mogelijkheden.
+1. bij een keten van `if`, `elif` en `else` en een gegeven invoer het blok **voorspellen** dat draait (toepassen). Je laat het zien door op te schrijven wat er op het scherm komt en in één zin te zeggen waarom de rest van de keten wordt overgeslagen;
+2. de uitkomst van een voorwaarde met `and` of `or` **bepalen** (toepassen). Je laat het zien door onder elke vergelijking True of False te schrijven en dan de uitkomst van het geheel;
+3. een voorwaarde met `and` of `or` voor een regel in gewone taal **schrijven** (toepassen). Je laat het zien door die voorwaarde op te schrijven, bijvoorbeeld "jonger dan 12 of 65 of ouder".
 
 Waarom dit ertoe doet: echte regels hebben bijna nooit maar twee uitkomsten of maar één voorwaarde. Een cijfer is onvoldoende, voldoende of goed. Je mag naar binnen als je oud genoeg bent en een kaartje hebt. Wie alleen losse ifs kent, schrijft programma's die twee antwoorden tegelijk geven.
 
-De doelen komen op slide 6, na de fout met de kaartjes. Dat is een bewuste keuze: de leerlingen hebben dan zelf gezien dat losse ifs niet genoeg zijn, en zelf bedacht dat het programma moet stoppen bij de eerste vraag die klopt.
+De doelen komen op slide 6, na de fout met de kaartjes. De slide toont per doel het werkwoord en het criterium. Dat is een bewuste keuze: de leerlingen hebben dan zelf gezien dat losse ifs niet genoeg zijn, en zelf bedacht dat het programma moet stoppen bij de eerste vraag die klopt.
 
 **Wat deze les bewust niet uitlegt.** De titel van de les noemt ook `not`, en een if in een if hoort inhoudelijk ook bij dit onderwerp. Dat past niet eerlijk in 50 minuten: de les heeft al vier nieuwe ideeën (de keten, de volgorde, `and`, `or`). `not` en een if in een if staan daarom met een korte uitleg op het werkblad (opdracht 5 en 6). Vwo maakt opdracht 5 in de les en opdracht 6 thuis, havo maakt opdracht 5 thuis. De leerdoelen en het exit-ticket vragen er niet naar. D1.7 tot en met D1.9 gebruiken `not` niet; `and` en `or` komen terug in D1.9. Het lesplan van D1.7 heeft geen tijd ingeruimd om opdracht 5 te bespreken: ik zet de antwoorden van opdracht 5 bij het binnenkomen van D1.7 op het bord, de leerlingen kijken zelf na, en ik neem alleen 5c klassikaal door als daar vragen over zijn.
 
@@ -43,6 +43,8 @@ De doelen komen op slide 6, na de fout met de kaartjes. Dat is een bewuste keuze
 | 0:30 | Begeleide inoefening | 14 | 1a op het bord, daarna loslaten | Werkblad opdracht 1 |
 | 0:35 | Zelfstandig werken | 15 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route, deels op de computer |
 | 0:45 | Afsluiting | 16, 17 | Exit-ticket, vooruitblik | Vult briefje in |
+
+Het langste stuk uitleg achter elkaar is het voordoen op slide 7: 4 minuten, met een voorspelling van de klas bij elke munt.
 
 De tijden tellen op tot 50 minuten: 3 + 6 + 1 + 4 + 2 + 3 + 3 + 3 + 3 + 2 + 5 + 10 + 5. De les is vol: vier nieuwe ideeën.
 
@@ -67,6 +69,8 @@ Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk o
 - Wie C (allebei) kiest, denkt dat beide blokken draaien.
 - Wie D (niets) kiest, denkt dat het programma stopt bij False.
 - Vervolgvraag, mondeling: "Hoeveel wegen heeft dit programma?" Twee. "Vandaag hebben we er meer nodig."
+- Ophaalvraag uit een eerdere unit (S.2), mondeling: "Bij de robot van S.2 merkte de robot een fout in je stappenplan niet op. Wat gebeurt er dan als je twee opdrachten in de verkeerde volgorde zet?" Hij voert ze gewoon in die volgorde uit. Dat heb ik straks nodig bij de volgorde van de vragen in een keten (slide 9). Ik geef de beurt willekeurig. Een antwoord als "de robot snapt het zelf wel" laat zien dat de leerling denkt dat de computer de bedoeling kent.
+- De opener is een traceervraag. Wie hem fout heeft, kan de keten van vandaag nog niet nalopen: dan teken ik eerst het diagram van D1.5, zie hieronder.
 
 Als het exit-ticket van D1.5 op vraag 2 tegenviel, teken ik hier eerst het diagram van D1.5 (één vraag, twee wegen) op het bord met 12 als balletje.
 
@@ -84,13 +88,15 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 3 | 10 | `and`: alleen True als allebei True zijn (eerst met ja en nee ontdekt) | Geen `and` en `or` door elkaar in één voorwaarde |
 | 4 | 11, 12 | `or`: True als er minstens één True is; links en rechts staat een hele vergelijking | Geen `not`, geen voorrang van `and` boven `or`, geen variabelen van het type bool |
 
+**Verbinding:** op slide 12 koppel ik de tabellen van slide 10 en 11 aan de voorwaarde in de code (van weergave naar weergave): de vier rijen worden True and False, en de klas leest de uitkomst in de tabel af.
+
 De woorden: ik zeg de hele les "keten" voor `if`, `elif`, `else` samen, "blok" voor de ingesprongen regels (zoals in D1.5) en "voorwaarde" voor alles tussen `if` of `elif` en de dubbele punt. De vier gevallen van slide 10 en 11 noem ik "de tabel"; het woord waarheidstabel valt alleen op het werkblad van vwo.
 
 **Ontdekken 1: de fout (slide 3 tot en met 5, 6 minuten).**
 
 1. Slide 3. De prijzen: onder de 12 betaal je 5 euro, van 12 tot en met 17 betaal je 8 euro, vanaf 18 betaal je 12 euro. Het programma heeft drie losse ifs. In tweetallen, op het wisbordje, zonder computer: voer het programma met de hand uit voor 30, 15 en 8.
 2. Na twee minuten: bordjes omhoog voor 8. Er komen twee regels, `5 euro` en `8 euro`. Ik vraag: "Waarom gaat het bij 30 en 15 goed?" en "Hoe zou jij dit oplossen?" Ik schrijf de voorstellen op het bord.
-3. Slide 4. De muntsorteerder met losse ifs. De munt 30 komt langs drie vragen en geeft één regel uitvoer. Voor de munt 8 voorspelt de klas eerst: langs hoeveel vragen komt hij? Langs alle drie, en bij twee is het antwoord True.
+3. Slide 4. De muntsorteerder met losse ifs. De munt 30 komt langs drie vragen en geeft één regel uitvoer. Voor de munt 8 voorspelt de klas eerst: langs hoeveel vragen komt hij? Langs alle drie, en bij twee is het antwoord True. De klas let op bij welke vragen de munt True krijgt en hoeveel regels er op het scherm komen. Een leerling verklaart waarom de 8 twee regels geeft.
 4. Ik vraag: "Welke vraag had Python voor de 8 niet meer hoeven stellen?" Daarna pas slide 5: "Stop bij de eerste True", en de naam `elif`.
 
 Leerlingen stellen bij stap 2 vaak een andere oplossing voor: de tweede vraag strenger maken ("12 of ouder en jonger dan 18"). Die werkt ook. Ik schrijf hem op het bord en kom erop terug bij slide 10: dat is precies `and`. Vragen die helpen: "Wat weet je al over de 8 na de eerste vraag?", "Wat zou een mens aan de kassa doen na het eerste ja?"
@@ -123,7 +129,7 @@ Leerlingen stellen bij stap 2 vaak een andere oplossing voor: de tweede vraag st
 | 10 | "False, door. Is 30 kleiner dan 18?" |
 | 11 | "False, door. Er zijn geen vragen meer. Dan draait het blok onder else: '12 euro'. else vangt alles op wat overblijft." |
 
-Vanaf klik 5 zegt de klas de twee vragen mee. Voor de laatste klik van elke munt voorspelt de klas het bakje. Ik benoem expliciet: er draait altijd precies één blok, net als bij `if` en `else`.
+Ik loop de code regel voor regel na en noem de waarde van `leeftijd` en van elke vergelijking hardop. Haken leerlingen af (ze noemen bij de munt 15 het verkeerde bakje, of kijken niet meer mee), dan ga ik terug naar de muntsorteerder van slide 4 en laat ik een leerling de munt zelf op het bord laten vallen. Vanaf klik 5 zegt de klas de twee vragen mee. Voor de laatste klik van elke munt voorspelt de klas het bakje. De klas let op welke vragen nog gesteld worden na de eerste True (geen). Een leerling verklaart waarom de munt 15 niet in het eerste bakje komt. Ik benoem expliciet: er draait altijd precies één blok, net als bij `if` en `else`.
 
 **Slide 12, 3 minuten.** De regel van de zaal als programma. Ik typ 17 en nee.
 
@@ -138,7 +144,7 @@ Bij klik 3 schrijf ik op het bord `True and False` en daaronder `False`, net zoa
 
 ## Begeleide inoefening en controle van begrip
 
-Zes momenten waarop iedereen antwoordt, plus de voorkennisvraag. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij moment 3 en 4 is elke rij een eigen vraag.
+Zes momenten waarop iedereen antwoordt, plus de voorkennisvraag. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en geef ik de beurt willekeurig met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken. Bij moment 3 en 4 is elke rij een eigen vraag.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -168,17 +174,28 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 15, 10 minuten.** Alleen starten als moment 5 en 6 goed gingen. Anders eerst opdracht 1c klassikaal en de tijd voor zelfstandig werken inkorten: iedereen doet dan alleen opdracht 3a en 3b.
+**Slide 15, 10 minuten.** Begin pas als moment 5 en 6 goed gingen. Gingen ze niet goed, doe dan eerst opdracht 1c klassikaal en kort het zelfstandig werken in: iedereen doet dan alleen opdracht 3a en 3b.
 
-| Opdracht | Inhoud | Havo | Vwo |
-| --- | --- | --- | --- |
-| 2 | Acht voorwaarden met `and` en `or`: True of False (papier) | in de les | overslaan |
-| 3 | Programma: de kaartjes repareren met `elif`, testen op de grenzen, een vierde prijs toevoegen | 3a en 3b in de les, 3c en 3d thuis afmaken | in de les |
-| 4 | Programma met `and`; een bekende fout met `or` opsporen | huiswerk | huiswerk |
-| 5 | `not`: korte uitleg en drie vragen | huiswerk | in de les |
-| 6 | Een if in een if tegenover `and` | extra | huiswerk |
-| 7 | Een voorwaarde met `not` herschrijven (de regels van De Morgan, informeel) | niet | huiswerk |
-| 8 | Programma: schrikkeljaar | extra | extra |
+De instructie telt mee in de tien minuten en staat ook op de slide:
+
+- Wat: havo opdracht 2 en 3; vwo opdracht 3 en 5.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: tien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 4, daarna 8.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo |
+| --- | --- | --- | --- | --- |
+| 2 | vastzetting | Acht voorwaarden met `and` en `or`: True of False (papier) | in de les | overslaan |
+| 3 | vastzetting (3a, 3b), verdieping (3c, 3d) | Programma: de kaartjes repareren met `elif`, testen op de grenzen, een vierde prijs toevoegen | 3a en 3b in de les, 3c en 3d thuis afmaken | in de les |
+| 4 | synthese (4a), verdieping (4b) | Programma met `and`; een bekende fout met `or` opsporen | huiswerk | huiswerk |
+| 5 | verdieping | `not`: korte uitleg en drie vragen | huiswerk | in de les |
+| 6 | verdieping | Een if in een if tegenover `and` | extra | huiswerk |
+| 7 | verdieping | Een voorwaarde met `not` herschrijven (de regels van De Morgan, informeel) | niet | huiswerk |
+| 8 | synthese | Programma: schrikkeljaar | extra | extra |
+
+Wie bij moment 5 of 6 fout had, werkt de eerste minuten met mij aan opdracht 3a, de makkelijkste opdracht, en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 vraag ik "Wat is je volgende stap?", bij opdracht 3 en 4 "Hoe controleer je dat?".
 
 Haalbaarheid: de laatste twee rijen van 1c kosten één minuut. Opdracht 2 kost drie minuten. Opdracht 3a en 3b kosten zes minuten (twee woorden veranderen, één voorwaarde weghalen, vijf keer testen). Havo is daarmee klaar met de les. Vwo doet opdracht 3 in zes minuten, inclusief de vierde prijs, en leest en maakt opdracht 5 in drie minuten. Wie eerder klaar is, begint aan het huiswerk (opdracht 4) en maakt daarna opdracht 8.
 
@@ -204,12 +221,12 @@ else:
     print("brons")
 ```
 
-1. In `punten` zit 25. Wat print het programma, en waarom maar één regel? (doel 1; antwoord: `goud`, want de eerste vraag is True en de rest van de keten wordt overgeslagen)
-2. True of False: `3 > 5 or 3 < 4` en `3 > 5 and 3 < 4`? (doel 2; antwoord: True en False)
-3. Schrijf de voorwaarde: jonger dan 12 of 65 of ouder. (doel 3; antwoord: `leeftijd < 12 or leeftijd >= 65`)
+1. In `punten` zit 25. Wat print het programma, en waarom maar één regel? (doel 1, voorspellen; antwoord: `goud`, want de eerste vraag is True en de rest van de keten wordt overgeslagen)
+2. True of False: `3 > 5 or 3 < 4` en `3 > 5 and 3 < 4`? (doel 2, bepalen; antwoord: True en False)
+3. Schrijf de voorwaarde: jonger dan 12 of 65 of ouder. (doel 3, schrijven; antwoord: `leeftijd < 12 or leeftijd >= 65`)
 4. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 3. Dat bepaalt de start van D1.7: de voorwaarde achter `while` werkt precies zoals die achter `if`. Bij veel foute antwoorden begin ik daar met één voorwaarde die de klas samen opschrijft. De antwoorden van opdracht 5 (`not`) staan dan al op het bord.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goud … %, zilver of "goud en zilver" … %, anders … %. Vraag 2: True en False … %, andersom … %, anders … %. Vraag 3: `or` met twee hele vergelijkingen … %, `and` … %, rechts geen hele vergelijking … %. Is minder dan 80% goed bij vraag 3, dan laat ik aan het begin van D1.7 de klas eerst één voorwaarde samen opschrijven, namelijk die voor het aftellen (`teller > 0`), voordat ik de eerste slide van D1.7 laat zien. De antwoorden van opdracht 5 (`not`) zet ik bij het binnenkomen op het bord.
 
 Slide 17 is de vooruitblik, in de laatste minuut: je programma kan nu kiezen, maar loopt nog steeds één keer van boven naar beneden. Hoe laat je iets herhalen?
 
@@ -222,21 +239,28 @@ Slide 17 is de vooruitblik, in de laatste minuut: je programma kan nu kiezen, ma
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| `elif` is hetzelfde als nog een `if` | Antwoord B bij moment 1 | Slide 4 naast slide 7: de munt valt door of stopt |
-| Python kiest de vraag die het best past | 5 euro bij moment 2 | Slide 9: de eerste True wint, de rest wordt niet gesteld |
-| `else` draait altijd aan het eind | Antwoord D bij moment 1 | Slide 7, munt 8: het else-blok vervaagt |
-| "of" betekent: één van de twee, niet allebei | Nee bij rij 1 van moment 4 | Slide 11: `or` is True als er minstens één True is |
-| Bij `and` is één True genoeg | Ja bij rij 2 of 3 van moment 3; antwoord A bij moment 5 | Slide 10: één nee is genoeg om buiten te blijven |
-| Je hoeft de variabele maar één keer te noemen | Schrijft `dag == "zaterdag" or "zondag"` of `x > 5 and < 10` | Slide 12: links en rechts een hele vergelijking; werkblad opdracht 4b |
-| Achter `else` hoort een voorwaarde | Schrijft `else leeftijd >= 18:` | `else` betekent: alles wat overblijft |
-| Na een `elif` moet je de vorige vraag herhalen | Schrijft `elif leeftijd >= 12 and leeftijd < 18:` | Slide 7, klik 7: je komt hier alleen als de vorige False was. Het is niet fout, wel dubbel |
-| `else if` werkt ook | Typt `else if` en krijgt een SyntaxError | In Python is het één woord: `elif` |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Keten | keten | `if`, `elif` en `else` samen, waarvan hoogstens één blok draait | `if leeftijd < 12:` met daaronder `elif` en `else` | Drie losse `if`s onder elkaar |
+| Voorwaarde | voorwaarde | Alles tussen `if` of `elif` en de dubbele punt, met als uitkomst True of False | `leeftijd >= 16 and kaartje == "ja"` | `print("5 euro")` |
+| and | `and` | True als allebei de kanten True zijn | `3 < 5 and 4 < 5` | `3 < 5 and 4 > 5` (dat is False) |
+| or | `or` | True als minstens één kant True is | `3 < 5 or 4 > 5` | `dag == "zaterdag" or "zondag"` (rechts geen hele vergelijking) |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| `elif` is hetzelfde als nog een `if` | Antwoord B bij moment 1 | Eerst de losse ifs met de munt 8 laten voorspellen (slide 4) | Slide 4 naast slide 7: de munt valt door of stopt | Hypothese |
+| Python kiest de vraag die het best past | 5 euro bij moment 2 | Het woord "eerste" vaak zeggen: de eerste True wint | Slide 9: de eerste True wint, de rest wordt niet gesteld | Hypothese |
+| `else` draait altijd aan het eind | Antwoord D bij moment 1 | Bij slide 7 laten zien dat het else-blok vervaagt als een eerdere vraag True is | Slide 7, munt 8: het else-blok vervaagt | Hypothese |
+| "of" betekent: één van de twee, niet allebei | Nee bij rij 1 van moment 4 | Rij 1 van slide 11 eerst laten voorspellen | Slide 11: `or` is True als er minstens één True is | Hypothese |
+| Bij `and` is één True genoeg | Ja bij rij 2 of 3 van moment 3; antwoord A bij moment 5 | De regel van slide 10 hardop lezen met nadruk op "en" | Slide 10: één nee is genoeg om buiten te blijven | Hypothese |
+| Je hoeft de variabele maar één keer te noemen | Schrijft `dag == "zaterdag" or "zondag"` of `x > 5 and < 10` | Bij slide 12 zeggen dat links en rechts een hele vergelijking staat | Slide 12 en werkblad opdracht 4b | Hypothese |
+| Achter `else` hoort een voorwaarde | Schrijft `else leeftijd >= 18:` | Bij slide 7 zeggen: `else` heeft geen eigen vraag | `else` betekent: alles wat overblijft | Hypothese |
+| Na een `elif` moet je de vorige vraag herhalen | Schrijft `elif leeftijd >= 12 and leeftijd < 18:` | Slide 7, klik 7 laten zien | Slide 7, klik 7: je komt hier alleen als de vorige False was. Het is niet fout, wel dubbel | Hypothese |
+| `else if` werkt ook | Typt `else if` en krijgt een SyntaxError | `elif` als één woord laten typen bij opdracht 3a | In Python is het één woord: `elif` | Hypothese |
 
 ## Materiaal
 
-- Unplugged-alternatief: [Dobbelen met booleans](https://www.informaticaunplugged.nl/de-werkvormen/dobbelen-met-booleans/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-NC-SA 4.0, ongeveer 20 minuten). Gebruik: Yahtzee-achtig spel met regels als NIET (3 OF 6). Haal de PowerPoint en het werkblad van de site; ze staan bewust niet in deze map.
+- Unplugged-alternatief: [Dobbelen met booleans](https://www.informaticaunplugged.nl/de-werkvormen/dobbelen-met-booleans/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-NC-SA 4.0, ongeveer 20 minuten). Gebruik: Yahtzee-achtig spel met regels als NIET (3 OF 6), dient doel 2. Haal de PowerPoint en het werkblad van de site; ze staan bewust niet in deze map.
 - Deck: `slides.md` in deze map (`npm run les -- D1.6` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.

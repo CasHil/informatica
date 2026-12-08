@@ -33,6 +33,21 @@ Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken.
 Goed: B. De eerste vergelijking is False, dus de hele and is False.
 Wie A kiest, kijkt alleen naar heeft_kaart: and vraagt dat beide waar zijn. Wie C of D kiest, heeft de vergelijking niet als True of False gelezen.
 Zeg: "and, or en not geven True of False. Daar gaat vandaag over: hoe schrijf je precies op wat een programma moet doen?"
+Tweede vraag, mondeling, uit B1.8: "Een functie slaagt voor drie tests. Is hij dan goed?" Nee: drie tests zeggen niet dat hij altijd klopt, en één tegenvoorbeeld bewijst wel dat hij fout is. Ik wacht minstens drie seconden, kies een leerling met een naamstokje en laat een tweede leerling het antwoord in eigen woorden herhalen. Wie ja zegt, denkt dat tests bewijzen: dat heb ik straks nodig bij slide 16.
+-->
+
+---
+
+# Vandaag: eisen precies opschrijven
+
+- Gewone taal kan twee dingen betekenen
+- Een formule heeft maar één lezing
+- Met een eis zoek je het tegenvoorbeeld
+- Dat tegenvoorbeeld wordt je test
+
+<!--
+OVERZICHT (0:02 tot 0:03). Direct na de opener: wat de les oplevert en hoe de stappen op elkaar volgen.
+Ik zeg: "Eerst voelen we dat een zin twee kanten op kan. Dan leren we de tekens. Dan de eis aan een programma en de invoer die hem schendt." Ik kondig niets aan dat niet in deze les staat.
 -->
 
 ---
@@ -73,7 +88,7 @@ ONTDEKKEN (0:06 tot 0:09). W betekent waar (ja), O onwaar (nee). Bedien de klikk
 Klik 1: lezing A. "Eerst pas én lesuur, daarna of alarm." Dit is hoe leerlingen die voor situatie 3 open kozen, de zin lazen.
 Klik 2: lezing B. "Pas moet altijd geldig zijn, daarna lesuur of alarm." Zo lazen de leerlingen die dicht kozen.
 Klik 3: de gele rijen. Alleen daar verschillen de lezingen: pas ongeldig en alarm aan. Vraag: "Welke lezing wil je bij brand?" en "Zou jij dat aan een programmeur overlaten?"
-Voorspel vóór klik 3: "In hoeveel van de acht rijen verschillen ze?" (twee).
+Voorspel vóór klik 3: "In hoeveel van de acht rijen verschillen ze?" (twee). Ik zeg waarop de klas let: de gele rijen. Daarna verklaart een leerling waarom de lezingen precies daar verschillen.
 -->
 
 ---
@@ -96,14 +111,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een zin omzetten in een formule
-- Een waarheidstabel invullen
-- Bij een eis een tegenvoorbeeld vinden
+- Omzetten: een zin wordt een formule
+- Bepalen: wanneer p → q onwaar is
+- Vinden: de invoer die een eis schendt
 
 </Stagger>
 
 <!--
 DOELEN (0:10 tot 0:11). Waarom dit ertoe doet: wie opschrijft wat een programma moet doen, moet het zo opschrijven dat twee mensen hetzelfde lezen. Eisen aan pinautomaten, liften en vliegtuigen staan in formules, en met een formule kun je zoeken naar de invoer die de eis schendt.
+Per doel staan het werkwoord en hoe je het laat zien op de slide: omzetten (een formule opschrijven), bepalen (de onware rij aanwijzen) en vinden (een invoer opschrijven). Ik kom er bij de controlemomenten en het exit-ticket op terug.
 Bewust niet vandaag: bewijzen dat een programma altijd klopt, en formules met "voor alle" en "er bestaat".
 -->
 
@@ -162,7 +178,7 @@ d: deur open. l: lesuur.
 <!--
 CONTROLE 1 (0:16 tot 0:18). Wisbordjes, tegelijk omhoog. Doel 1.
 Goed: C. Open én geen lesuur.
-Wie A kiest, leest "en" als "of": terug naar slide 7, de tabel. Wie B kiest, vergeet "geen" (de ontkenning). Wie D draait d en l om.
+Wie A kiest, leest "en" als "of": terug naar slide 8, de tabel. Wie B kiest, vergeet "geen" (de ontkenning). Wie D draait d en l om.
 Minder dan 80% goed: nog één zin samen vertalen, nu zonder ontkenning ("de deur is open en het is lesuur") en dan met.
 -->
 
@@ -186,6 +202,7 @@ UITLEG stap 2 (0:18 tot 0:21). Eén nieuw idee: als-dan. Per rij eerst iedereen 
 Rij 1 doe ik voor. Rij 2: iedereen is het eens. Rij 3 en 4 zorgen voor discussie: "Ik beloofde alleen wat er bij regen gebeurt. Als het droog is, heb ik niets beloofd, dus kan ik niets breken."
 Zeg: "Een belofte breek je op één manier: het regent, en er is geen paraplu."
 Vraag leerlingen die rij 3 of 4 gebroken noemen: "Wat beloofde ik precies voor droog weer?" Niets.
+Ik zeg waarop de klas let: de rij met regen en geen paraplu. Daarna verklaart een leerling waarom alleen die rij de belofte breekt.
 -->
 
 ---
@@ -202,7 +219,7 @@ p: het regent. q: ik heb een paraplu.
 ]" :onwaar="0" />
 
 <!--
-UITLEG stap 2 vervolg (0:21 tot 0:23). Het teken → lees je "als p, dan q".
+UITLEG stap 2 vervolg (0:21 tot 0:23). Het teken → heet een implicatie; je leest het "als p, dan q".
 Klik 1: de kolom p → q. Dezelfde rijen als net: alleen W, O is onwaar. Zeg: "Onwaar betekent: de belofte is gebroken."
 Klik 2: de kolom ¬p ∨ q: precies dezelfde waarden. "Niet p, of q" zegt hetzelfde als "als p, dan q". In Python schrijf je dus: not p or q.
 Klik 3: gele rij: de enige onwaarde. "Als p onwaar is, is p → q waar. Dat voelt vreemd, maar het is de belofte: niets beloofd, niets gebroken."
@@ -222,7 +239,7 @@ p: het regent (nee). q: ik heb een paraplu (nee).
 <!--
 CONTROLE 2 (0:23 tot 0:24). Wisbordjes, tegelijk omhoog. Doel 2.
 Goed: A. Het regent niet, dus de belofte is niet gebroken: rij "droog, geen paraplu".
-Wie B kiest, leest → als "p is onwaar, dus de zin is onwaar": terug naar slide 10, rij 4. Wie C kiest, twijfelt: zeg "Elke rij heeft een uitkomst".
+Wie B kiest, leest → als "p is onwaar, dus de zin is onwaar": terug naar slide 11, rij 4. Wie C kiest, twijfelt: zeg "Elke rij heeft een uitkomst".
 Wie D kiest, zoekt een uitzondering die er niet is.
 Minder dan 80% goed: hardop de rijen van de belofte nalopen en vragen "gebroken of niet?".
 -->
@@ -243,7 +260,7 @@ def mag_opnemen(saldo, bedrag, geblokkeerd):
 ```
 
 <!--
-UITLEG stap 3 (0:24 tot 0:26). Eén nieuw idee: een eis is een formule over wat er in en uit het programma gebeurt.
+UITLEG stap 3 (0:24 tot 0:26). Eén nieuw idee: een eis is een formule over wat er in en uit het programma gebeurt. Ik loop de functie regel voor regel na en noem de waarden hardop: "Saldo 50, bedrag 20, geblokkeerd: 20 is kleiner dan 50, dus bedrag <= saldo is True, en dan is de hele or al True." Haakt een leerling af, dan ga ik terug naar de tabel van de volgende slide.
 Zeg: "g gaat over de invoer, m over de uitvoer. De eis zegt hoe die twee bij elkaar horen: als g, dan niet m."
 Laat de klas eerst de functie lezen: "Zie je een probleem?" Niet verklappen. Ze kijken na de tabel opnieuw.
 Let op: m is de uitvoer van de functie, niet het woord "mag". "m waar" betekent dat de functie True teruggeeft.
@@ -264,7 +281,7 @@ clicks: 3
 UITLEG stap 3 vervolg (0:26 tot 0:28). Vul de tabel met de klas.
 Klik 1: ¬m. Klik 2: g → ¬m, in alle rijen behalve één. Klik 3: die rij wordt geel.
 Zeg: "De gele rij is een zoekopdracht: vind een invoer waarbij de pas geblokkeerd is, en de functie toch True geeft."
-Vraag: "Welke invoer?" Bijvoorbeeld saldo 50, bedrag 20, geblokkeerd. Voorspel voor de volgende slide: wat geeft de functie?
+Vraag: "Welke invoer?" Bijvoorbeeld saldo 50, bedrag 20, geblokkeerd. Voorspel voor de volgende slide: wat geeft de functie? Ik zeg waarop de klas let: de drie tests, en welke de fout vindt. Daarna verklaart een leerling waarom alleen de eerste test de fout vindt.
 -->
 
 ---
@@ -293,7 +310,7 @@ clicks: 1
 ]" />
 
 <!--
-UITLEG stap 3 afronding (0:28 tot 0:30). Klik 0: de test uit de gele rij (g waar, m waar) vindt de fout; de andere twee tests vinden niets. Dat is B1.8: één tegenvoorbeeld is genoeg om te zeggen dat het fout is.
+UITLEG stap 3 afronding (0:28 tot 0:30). Klik 0: de test uit de gele rij (g waar, m waar) vindt de fout; de andere twee tests vinden niets. Dat is B1.8: één tegenvoorbeeld is genoeg om te zeggen dat het fout is. Verbinding: de gele rij uit de tabel van slide 15 is hetzelfde als het tegenvoorbeeld uit B1.8.
 Klik 1: or wordt and; nu slagen alle drie.
 Zeg: "De formule vertelt waar ik moet zoeken. Zonder de tabel had ik misschien alleen de twee andere tests gedaan, en niets gemerkt."
 Zeg erbij: "Met drie of vier ja-nee-vragen kun je alle gevallen doen. Dat kon bij sorteren niet."
@@ -363,15 +380,18 @@ Minder dan 80% goed bij zin 3: "alleen als" samen bespreken: r kan alleen waar z
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Basis: opdracht 2 en 3
-- Verdieping: opdracht 3 en 4
+- Basis: opdracht 2, 3. Verdieping: 3, 4
+- Alleen; eerste twee minuten geen hulp
+- Vast? Hulpkaart, buur, dan ik
+- Klaar? Basis: opdracht 4. Verdieping: 5
 
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:46). Alleen starten als controle 1 tot en met 5 goed gingen.
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 2, 4 en 5 goed gingen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, elf minuten), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (basis opdracht 4, verdieping begint aan opdracht 5).
 Basis: opdracht 2 (5 minuten) en 3a tot en met 3c (6 minuten). Verdieping: opdracht 3a tot en met 3c (6 minuten) en opdracht 4 (5 minuten).
-Opdracht 3d (Python) en opdracht 5 (verdieping) zijn huiswerk. Ik loop eerst langs wie bij de wisbordjes twijfelde.
+Opdracht 3d (Python) en opdracht 5 (verdieping) zijn huiswerk. Wie bij de wisbordjes onder de balk zat, werkt eerst met mij aan opdracht 1. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 -->
 
 ---
@@ -385,6 +405,7 @@ Opdracht 3d (Python) en opdracht 5 (verdieping) zijn huiswerk. Ik loop eerst lan
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Doel 1 tot en met 3.
 Goed: 1 a → d. 2 Alleen als p waar is en q onwaar. 3 Een invoer met g waar en m waar: de pas is geblokkeerd, en de functie geeft toch True.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik mijn volgende les met de belofte-tabel en een wisbordvraag.
 -->
 
 ---

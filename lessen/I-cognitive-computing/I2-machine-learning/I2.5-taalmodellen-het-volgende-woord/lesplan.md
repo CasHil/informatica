@@ -18,13 +18,15 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. uit een korte tekst een tabel maken van de woorden die op een woord volgen, met hoe vaak, en daaruit een kans in de vorm "3 van 14" aflezen;
-2. met zo'n tabel zin voor zin een nieuwe zin laten bouwen, en uitleggen waarom altijd het meest voorkomende woord kiezen tot herhaling leidt;
-3. uitleggen waarom een taalmodel een overtuigende zin kan schrijven die niet waar is.
+1. uit een korte tekst een tabel **maken** van de woorden die op een woord volgen, met hoe vaak, en daaruit een kans in de vorm "3 van 14" aflezen (toepassen). Je laat het zien door de tabel voor "eet" in te vullen en de kans op "het" op te schrijven;
+2. met zo'n tabel woord voor woord een zin **bouwen**, en voorspellen wat er gebeurt als je altijd het meest voorkomende woord kiest (toepassen). Je laat het zien door de eerste tien woorden van die keten op te schrijven en te zeggen waarom ze zich herhalen;
+3. **uitleggen** waarom een taalmodel een overtuigende zin kan schrijven die niet waar is (begrijpen). Je laat het zien door in twee zinnen op te schrijven hoe een chatbot een bron kan noemen die niet bestaat.
+
+Elk doel wordt op dit niveau gecontroleerd: doel 1 bij controle 1 en 4 en in exit-ticket 1, doel 2 bij controle 2, in opdracht 3a en in exit-ticket 2, doel 3 bij controle 3 en in exit-ticket 3.
 
 Waarom dit ertoe doet: leerlingen gebruiken dagelijks chatbots en voorspeltekst. Wie weet dat zo'n systeem het volgende woord voorspelt, begrijpt waarom het vloeiend schrijft, waarom het fouten maakt en waarom je een antwoord moet controleren.
 
-De doelen komen op slide 7, na de ontdekking: de klas heeft dan zelf gezien dat het volgende woord uit een telling komt.
+De doelen komen op slide 7, na de ontdekking: de klas heeft dan zelf gezien dat het volgende woord uit een telling komt. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -44,6 +46,8 @@ De doelen komen op slide 7, na de ontdekking: de klas heeft dan zelf gezien dat 
 
 Optelling: 3 + 7 + 2 + 3 + 5 + 3 + 3 + 6 + 5 + 9 + 4 = 50 minuten.
 
+Het langste stuk uitleg achter elkaar is stap 4 (slide 12 tot en met 14): ongeveer 6 minuten, met controle 3 erin. Het voordoen op slide 9 duurt 5 minuten, met een voorspelvraag bij elke klik.
+
 Loopt de les uit: slide 11 (Python) vervalt als eerste en wordt huiswerk-opdracht 4; daarna kort ik het zelfstandig werken in en wordt opdracht 3 huiswerk. Het exit-ticket sla ik nooit over.
 
 ## Voorkennis activeren
@@ -55,6 +59,7 @@ Loopt de les uit: slide 11 (Python) vervalt als eerste en wordt huiswerk-opdrach
 - Wie B kiest (het model is te simpel), draait het om: een te simpel model scoort ook slecht op de trainingsdata.
 - Wie C kiest (de testdata zijn fout), zoekt de fout bij de data. Soms kan dat, maar hier is er geen reden voor.
 - Vervolgvraag, mondeling: "Wat doe je om dat te zien?" Testen op testdata: voorbeelden die het model nooit zag. Dat idee komt vandaag terug bij de zinnen die het model nooit las.
+- Ophaalvraag uit een eerdere unit, mondeling (D1.16): "In `punten = {"Sam": 7}`: wat is de sleutel en wat is de waarde?" Sleutel "Sam", waarde 7. Ik kies de leerling met een naamstokje, wacht minstens drie seconden en laat een tweede leerling het antwoord in eigen woorden herhalen. Een fout antwoord zegt dat de klas de tabel op slide 11 straks als losse regels ziet: dan loop ik die code langzamer na. Dit is de brug naar de teller (`teller[volgend]`) op slide 11.
 - Brugzin: "Een model leert uit voorbeelden. Vandaag kijken we naar het model waar je elke dag mee praat: wat is zijn trainingsdata, en wat leert het eigenlijk?"
 
 ## Uitleg in kleine stappen
@@ -76,6 +81,10 @@ Loopt de les uit: slide 11 (Python) vervalt als eerste en wordt huiswerk-opdrach
 
 Ik zeg tot slide 6 niets over kansen. Vragen die helpen: "Welk woord komt vaakst na de?" en "Is dat een regel of een telling?"
 
+**Zin bouwen (slide 9).** De klas voorspelt bij elke klik welke woorden kunnen volgen. Ik laat de klas letten op de tabel: die kijkt alleen naar het laatste woord en is na "op de" weer gelijk aan het begin. Een leerling verklaart waarom het model "de kat slaapt op de mat" kan bouwen terwijl die zin nergens stond.
+
+**Verbinding:** op slide 11 wijst een leerling bij elke regel van de Python-functie de stap van de tabel aan (van weergave naar weergave: tabel en code), en op slide 6 zeg ik hardop dat de tabel het model is, de negen zinnen de trainingsdata en het tellen het trainen (de woorden van I2.2 tot en met I2.4).
+
 ## Voordoen (hardop denken)
 
 **Slide 9, 5 minuten.** Ik bouw de zin "de kat slaapt op de mat". Die staat niet in de tekst. Eén klik per woord. De component toont na elke klik wat er in de tekst op het laatste woord volgde.
@@ -94,9 +103,11 @@ Ik zeg tot slide 6 niets over kansen. Vragen die helpen: "Welk woord komt vaakst
 
 Slotzin: "Zo werkt een taalmodel: kijk wat er op het laatste woord volgde, kies een woord, herhaal."
 
+**Slide 11, 3 minuten (code).** Ik loop de functie regel voor regel na met `wat_volgt(woorden, "de")` en noem de waarden hardop: "De teller is nog leeg. Het eerste woord in de lijst is 'de', dus ik pak het woord erna: 'kat'. Kat staat nog niet in de teller, dus die wordt 0 en dan 1." Afhakers merk ik aan het wisbordje bij de vraag "Welke stap van de tabel is dit?". Dan ga ik terug naar slide 5 en maak ik de teller op het bord stap voor stap na, voordat ik doorga.
+
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment antwoordt iedereen tegelijk op het wisbordje en ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten. Bij elk moment antwoordt iedereen tegelijk op het wisbordje en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -118,17 +129,28 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 16, 9 minuten.** Alleen starten als controle 3 en 4 goed gingen. Anders eerst opdracht 1b klassikaal, en dan het zelfstandig werken inkorten.
+**Slide 16, 9 minuten.** Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, doe dan eerst opdracht 1b klassikaal en kort het zelfstandig werken in.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 2 | De kans op een hele zin uitrekenen | in de les | in de les, ook de langere zin | 5 (havo), 6 (vwo) |
-| 3 | Altijd het vaakste woord: schrijf de zin op | in de les | in de les | 3 |
-| 4 | Python: de tellende functie draaien en uitbreiden | huiswerk | huiswerk | 15 |
-| 5 | Twee woorden als context | extra | in de les | 8 |
-| 6 | Wat betekent "voorspellen" bij een chatbot? Stellingen | in de les als er tijd is | huiswerk | 6 |
+De instructie telt mee in de negen minuten en staat ook op de slide:
+
+- Wat: havo opdracht 2 en 3; vwo opdracht 2, 3 en daarna 5. Opdracht 4 is huiswerk.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: negen minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat huiswerk heet, doe je thuis.
+- Klaar: opdracht 6.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 2 | vastzetting | De kans op een hele zin uitrekenen | in de les | in de les, ook de langere zin | 5 (havo), 6 (vwo) |
+| 3 | vastzetting | Altijd het vaakste woord: schrijf de zin op | in de les | in de les | 3 |
+| 4 | verdieping | Python: de tellende functie draaien en uitbreiden (traceren en uitleggen, geen code schrijven) | huiswerk | huiswerk | 15 |
+| 5 | verdieping | Twee woorden als context | extra | in de les | 8 |
+| 6 | synthese | Wat betekent "voorspellen" bij een chatbot? Stellingen | in de les als er tijd is | huiswerk | 6 |
 
 Havo in de les: opdracht 2 en 3 (8 minuten). Vwo in de les: opdracht 2, 3 (9 minuten) en daarna 5 als je klaar bent; 5 mag huiswerk zijn. Opdracht 4 vraagt een computer (opstarten en Thonny openen kost ongeveer 3 minuten) en is huiswerk.
+
+Wie bij controle 3 of 4 fout had, werkt de eerste minuten met mij aan opdracht 1b en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 vraag ik "Hoe controleer je dat de kansen kloppen?", bij 3 "Wat is je volgende stap?".
 
 **Huiswerk:** havo ongeveer 15 minuten (opdracht 4), vwo ongeveer 30 minuten (opdracht 4, 5 en 6 voor wie ze nog niet af had).
 
@@ -141,7 +163,7 @@ Havo in de les: opdracht 2 en 3 (8 minuten). Vwo in de les: opdracht 2, 3 (9 min
 3. Een chatbot geeft een mooi antwoord met een bron die niet bestaat. Leg in twee zinnen uit hoe dat kan. (doel 3; antwoord: het voorspelt wat bij zo'n antwoord past, een bron met een echte uitstraling past, het model controleert niet of hij bestaat)
 4. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 3. Wie schrijft dat het model "liegt" of "het op internet opzoekt", pak ik aan het begin van I2.6 aan.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed (1 van 2) … %, fout … %. Vraag 2: goed (herhaling) … %, fout … %. Vraag 3: past/voorspelt … %, "liegt" of "opzoeken" … %. Is bij vraag 3 minder dan 80% goed, dan laat ik aan het begin van I2.6 de ophaalvraag op slide 2 (dezelfde vraag, met de letters) langer duren en bespreek ik de antwoorden A en B (zoeken, liegen) met de klas.
 
 Slide 18 is de vooruitblik: een model dat zo goed praat, wanneer kun je het dan vertrouwen? I2.6 begint met de ophaalvraag over de bron die niet bestaat.
 
@@ -154,21 +176,27 @@ Slide 18 is de vooruitblik: een model dat zo goed praat, wanneer kun je het dan 
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een taalmodel zoekt het antwoord op | Antwoord A bij controle 3 | Slide 9: het model bouwt een zin die nergens stond |
-| Een taalmodel weet wat het zegt | "Het snapt mijn vraag" | Slide 9, klik 4: na "op de" is de tabel gelijk aan het begin, het model heeft geen geheugen voor de zin |
-| Een taalmodel liegt | "De chatbot loog tegen me" | Liegen vraagt een bedoeling. Het model voorspelt wat past |
-| Een model kiest altijd het meest waarschijnlijke woord | Antwoord B, C of D bij controle 2 | Slide 10: dan krijg je steeds dezelfde zin en een herhaling |
-| Kans is een voorgevoel | "Kat heeft de meeste kans omdat het logisch is" | Slide 8: de kans is geteld, niet gevoeld |
-| Meer woorden in het model betekent meer begrip | Gebruikt "slimmer" voor "groter" | Slide 12: meer knoppen is meer rekenwerk en meer wat het kan opslaan; of het klopt is een andere vraag |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Taalmodel | taalmodel | Een model dat het volgende woord voorspelt uit wat het in de trainingsdata telde | De tabel van "de" met kat 4, bank 3 | Een zoekmachine die een pagina opzoekt |
+| Kans | kans | Hoe vaak een woord volgde, van alle keren dat er iets volgde | "3 van 14" voor "mat" na "de" | Een voorgevoel dat iets logisch is |
+| Trainingsdata | trainingsdata | De tekst waaruit het model telt | De negen zinnen | Een zin die het model zelf bouwt |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een taalmodel zoekt het antwoord op | Antwoord A bij controle 3 | Op slide 6 zeggen dat de tabel een telling is, geen archief | Slide 9: het model bouwt een zin die nergens stond | Hypothese |
+| Een taalmodel weet wat het zegt | "Het snapt mijn vraag" | Op slide 9 hardop zeggen dat het model alleen het laatste woord ziet | Slide 9, klik 4: na "op de" is de tabel gelijk aan het begin, het model heeft geen geheugen voor de zin | Hypothese |
+| Een taalmodel liegt | "De chatbot loog tegen me"; "liegt" in exit-ticket 3 | Het woord "voorspellen" gebruiken en "liegen" niet | Liegen vraagt een bedoeling. Het model voorspelt wat past | Hypothese |
+| Een model kiest altijd het meest waarschijnlijke woord | Antwoord B, C of D bij controle 2 | Eerst laten voorspellen op slide 10 | Slide 10: dan krijg je steeds dezelfde zin en een herhaling | Hypothese |
+| Kans is een voorgevoel | "Kat heeft de meeste kans omdat het logisch is" | De kans altijd als "3 van 14" zeggen | Slide 8: de kans is geteld, niet gevoeld | Hypothese |
+| Meer woorden in het model betekent meer begrip | Gebruikt "slimmer" voor "groter" | Op slide 12 "meer knoppen" zeggen, niet "slimmer" | Slide 12: meer knoppen is meer rekenwerk en meer wat het kan opslaan; of het klopt is een andere vraag | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- I2.5` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md) en [antwoorden](antwoorden.md). Het werkblad heeft de tekst van negen zinnen en de code van opdracht 4.
-- Wisbordjes en stiften, briefjes voor het exit-ticket. Een computer met Python voor opdracht 4 (huiswerk).
-- Slide 5 en 9 gebruiken het eigen onderdeel `Volgwoord`. Het beeld hangt alleen aan het kliknummer: vooruit, terug en springen geven hetzelfde beeld.
+- Wisbordjes en stiften (iedereen antwoordt bij de controlemomenten, doel 1 tot en met 3), briefjes voor het exit-ticket (doel 1 tot en met 3). Een computer met Python voor opdracht 4 (huiswerk, doel 1).
+- Slide 5 en 9 gebruiken het eigen onderdeel `Volgwoord` (doel 1 en 2). Het beeld hangt alleen aan het kliknummer: vooruit, terug en springen geven hetzelfde beeld.
 - Python 3.11 of nieuwer. Er staat geen foutmelding op een slide.
 - **Bronnen en jaartallen (feiten over taalmodellen veranderen snel).** Alles hieronder heb ik uit mijn eigen kennis; ik heb geen bron kunnen openen.
   - Claude Shannon, "A Mathematical Theory of Communication" (1948): hij bouwde Engelse tekst door woordparen te tellen en verder te gaan met het volgende woord. Dit is de oudste bekende vorm van wat we in de les doen. Nakijken: de exacte bladzijde en het voorbeeld.

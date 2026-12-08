@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Rijen in de volgorde van tellen: bij twee variabelen 00, 01, 10, 11; bij drie variabelen 000 tot en met 111.
 
 ## Regelkaart (mag je altijd gebruiken)
@@ -110,8 +112,8 @@ for a in [False, True]:
         print(a, b, links == rechts)
 ```
 
-**a.** Voorspel de uitvoer. Voer het uit.
+**a.** (traceren) Voorspel de uitvoer. Voer het uit.
 
-**b.** Verander `rechts` in `(not a) and (not b)`. Wat verandert er, en waarom?
+**b.** (uitleggen) Verander `rechts` in `(not a) and (not b)`. Wat verandert er, en waarom?
 
-**c.** (vwo) Voeg een derde lus toe voor `c` en controleer de verdeelwet uit opdracht 4b.
+**c.** (vwo, schrijven) Voeg een derde lus toe voor `c` en controleer de verdeelwet uit opdracht 4b.

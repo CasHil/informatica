@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Je werkt in een tweetal. Opdracht 0 en 1 doen we samen met de klas.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 0: Noor en haar fiets
 
 Lees de vijf zinnen. Zet bij elke zin een punt in de strook: hoe voelt Noor zich? Verbind de punten.

@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............  Groep:
 
 Leg je feedbacklijst van P.7 (deel B en C) ernaast.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Dit heb je nodig
 
 **Een taak** heeft een werkwoord, één eigenaar, een schatting van hoogstens 12 minuten en een **klaar-als** dat je kunt zien. Waarom 12? Keer 1,5 is dat 18 minuten, en dat past in de 20 bouwminuten van één lid.

@@ -39,6 +39,7 @@ VOORKENNIS (0:00 tot 0:04). Ophalen uit D1.14: een totaal dat elke ronde groeit.
 Iedereen schrijft een letter op het wisbordje, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: B (1 + 9 + 4 = 14). Wie A kiest, telt de elementen op zonder te kwadrateren. Wie C kiest, kwadrateert het totaal in plaats van elk element.
 Brug naar I2.1, na het antwoord: "Vorige les haalde het spamprogramma uit voorbeelden een score per woord: gratis kreeg 1, koffie min 1. Andere voorbeelden, andere scores. De vraag aan het eind was: hoe leer je met getallen, zoals de prijs van een tweedehandsfiets? Vandaag: uren oefenen tegen cijfer, zelfde idee. We beginnen met een lijn."
+Mondelinge vraag uit een eerdere unit (I1.2): "Welk van de vier processen doet ons model vandaag?" Goed: leren. Naamstokje, minstens drie seconden wachten, een tweede leerling herhaalt het antwoord in eigen woorden.
 -->
 
 ---
@@ -68,6 +69,7 @@ Stap 1, zonder getallen: de klas stuurt. "Steiler? Hoger?" Ik draai tot ze tevre
 Stap 2: vink "Toon afstanden" aan. "Wat zie je? Hoe lang zijn de streepjes?" Leerlingen zeggen: tel de lengtes op.
 Stap 3: vink "Toon totale fout" aan. Zeg: "Dit getal telt per punt het kwadraat van de afstand. Waarom een kwadraat doen we zo meteen." Bewaar een paar lijnen.
 Spel: leerlingen lezen a en b van hun eigen lijn af (a is de stijging per uur, b het cijfer bij nul uur) en roepen die. Ik voer in en bewaar. Wie komt onder 3?
+De klas let op het getal van de totale fout. Een leerling verklaart waarom een lijn een lager getal heeft dan een andere.
 Ik verklap niet wat de laagste fout is (voor mij: 2,16 bij a = 0,7 en b = 2,7). Laat ze zoeken. Bij de volgende slide zeg ik waar ze mee bezig waren.
 -->
 
@@ -91,14 +93,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- De fout van een lijn uitrekenen
-- Uitleggen wat leren hier betekent
-- Een getrainde lijn gebruiken om te voorspellen
+- Berekenen: de fout van een lijn
+- Uitleggen: wat leren hier betekent
+- Voorspellen: een cijfer met het model
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). De doelen komen bewust na het spel: de klas heeft de kern net zelf gevonden.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: elke app die iets "leert", van aanbevelingen tot spraakherkenning, doet dit in het groot: knoppen zoeken waarbij de fout klein is. Als je dit snapt, is de rest geen magie meer.
 -->
 
@@ -212,6 +215,7 @@ Eerst voorspellen: "Hoeveel lijnen denk je dat de computer probeert? Tien? Honde
 Hardop: "Begin: a is 0 en b is 0. De fout is bijna 300." Klik 1: "Alle waarden van b bij a = 0 geprobeerd, de beste is b = 5,9."
 Klik 2 tot 8: telkens een nieuwe a, de beste lijn tot nu toe draait steeds beter bij de punten. Het getal "kleinste fout" zakt.
 Klik 9: "In totaal 1281 lijnen. Na a = 0,7 vond hij niets beters meer: a = 0,7, b = 2,7, fout 2,16." Dat is wat jullie net met de hand zochten.
+De klas let op het getal "kleinste fout": het zakt. Een leerling verklaart waarom de beste lijn steeds beter bij de punten past.
 Zeg: "Dit heet het model trainen. Het model leert niet door na te denken, maar door te proberen en de beste knopstand te onthouden."
 -->
 
@@ -235,6 +239,7 @@ def fout(a, b):
 
 <!--
 UITLEG (0:31 tot 0:32). Geen nieuw idee, alleen dezelfde berekening in code. Ik vraag steeds: "Welke stap van het bord is dit?"
+Ik loop de code regel voor regel na en zeg de waarden hardop: bij fout(0.5, 3) is i eerst 0, uren[0] is 1, voorspeld is 0,5 maal 1 plus 3 is 3,5, en totaal wordt 0 plus 3,5 min 3,5 in het kwadraat, dus 0. Haakt iemand af, dan ga ik terug naar de tabel op slide 9.
 Het totaal begint bij 0 (zoals in de ophaalvraag). Lijn min echt is hier voorspeld min cijfers[i]. Dan kwadrateren en erbij optellen.
 fout(0.5, 3) geeft 7.0, precies wat we net op het bord vonden. Bij kommagetallen schrijft Python een punt, geen komma.
 -->
@@ -304,13 +309,21 @@ Waarschuw mondeling: bij 14 uur geeft het model 12,5. Dat is geen cijfer meer: h
 
 - Havo: opdracht 3, dan 4
 - Vwo: opdracht 3, dan 5
-- Klaar? Opdracht 6 met Python
+- Alleen. Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Alleen starten als controle 3 en 4 goed gingen. Anders eerst opdracht 3a klassikaal.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Wie bij een controle fout had, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 6 (Python) heeft een computer nodig en is huiswerk, tenzij iemand snel klaar is.
 -->
 
@@ -327,7 +340,7 @@ Lijn: voorspeld = 2 · uren, punten (1, 3) en (2, 3). Model: a = 0,7 en b = 2,7.
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1. Voorspeld 2 en 4; verschillen −1 en 1; kwadraten 1 en 1; fout 2 (doel 1). 2. De knoppen a en b zo zetten dat de fout zo klein mogelijk is, door veel te proberen (doel 2). 3. 0,7 maal 4 is 2,8, plus 2,7 is 5,5 (doel 3).
-Ik sorteer de briefjes na de les op vraag 1: wie het verschil niet kwadrateert, krijgt in I2.3 geen extra uitleg maar wel één rekenvoorbeeld bij de start.
+Na de les noteer ik per antwoord het percentage. Ik sorteer de briefjes op vraag 1: is minder dan 80% goed, dan begin ik I2.3 met één rekenvoorbeeld van de fout.
 -->
 
 ---
@@ -339,5 +352,5 @@ layout: end
 Volgende les: een neuraal netwerk van binnen
 
 <!--
-AFSLUITING (0:49). Vooruitblik op I2.3: een lijn heeft twee knoppen. Een neuraal netwerk heeft er veel meer, en dezelfde gedachte: draai aan de knoppen tot de fout klein is. Hoe ziet zo'n netwerk eruit van binnen? Daar beginnen we mee.
+AFSLUITING (0:49). Vooruitblik op I2.3: een lijn heeft twee knoppen. Een neuraal netwerk heeft er veel meer, en dezelfde gedachte: draai aan de knoppen tot de fout klein is. Hoe ziet zo'n netwerk eruit van binnen? Daar gaat de volgende les over.
 -->

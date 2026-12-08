@@ -22,13 +22,13 @@ Woorden in deze les: **n** (het aantal getallen), **stap** (we tellen vergelijki
 
 Aan het eind van deze les kan de leerling:
 
-1. voor lineair zoeken, binair zoeken en selection sort het aantal stappen bij n, 2n, 4n en 8n in een tabel zetten, door te verdubbelen vanuit één bekende waarde;
-2. met een verdubbelproef herkennen hoe een aantal stappen groeit (er komt één bij, het wordt twee keer zoveel, of vier keer zoveel), en met de stippendriehoek uitleggen waarom selection sort vier keer zoveel werk doet;
-3. met een tabel of groeigrafiek voorspellen welk van twee algoritmen bij grote n het minste werk doet, ook als het bij kleine n meer werk doet.
+1. voor lineair zoeken, binair zoeken en selection sort het aantal stappen bij n, 2n, 4n en 8n **invullen**, door te verdubbelen vanuit één bekende waarde (toepassen). Je laat het zien door de verdubbeltabel van opdracht 1 af te maken;
+2. met een verdubbelproef en de stippendriehoek **uitleggen** hoe een aantal stappen groeit (er komt één bij, het wordt twee keer zoveel, of vier keer zoveel) en waarom selection sort vier keer zoveel werk doet (begrijpen). Je laat het zien door de groei te noemen en in één zin te zeggen waarom;
+3. met een tabel of groeigrafiek **voorspellen** welk van twee algoritmen bij grote n het minste werk doet, ook als het bij kleine n meer werk doet (toepassen). Je laat het zien door beide rijen te verdubbelen tot de getallen elkaar inhalen.
 
 Waarom dit ertoe doet: computers worden sneller, maar de hoeveelheid gegevens groeit nog veel harder. Een algoritme dat bij 1000 getallen prima werkt, kan bij een miljoen getallen uren duren. Met een verdubbelproef zie je dat aankomen voordat het misgaat, zonder het programma een uur te laten draaien. Dit is ook de belofte uit B1.3: een slimmer idee levert meer op dan een snellere computer.
 
-De doelen komen op slide 5, na het raadsel. Dat is een bewuste keuze: de leerlingen vinden de drie soorten groei eerst zelf in een tabel. Daarna krijgen ze namen.
+De doelen komen op slide 5, na het raadsel. Dat is een bewuste keuze: de leerlingen vinden de drie soorten groei eerst zelf in een tabel. Daarna krijgen ze namen. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -49,6 +49,8 @@ De doelen komen op slide 5, na het raadsel. Dat is een bewuste keuze: de leerlin
 
 Samen: 4 + 8 + 1 + 2 + 6 + 2 + 5 + 2 + 6 + 2 + 9 + 3 = 50 minuten.
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 7: 6 minuten, met een voorspelling vooraf en een klik per denkstap.
+
 Loopt de les uit, dan sla ik slide 6 (seconden of stappen) over en zeg ik die ene zin bij het raadsel. Levert dat te weinig tijd op, dan doe ik bij opdracht 1 alleen de rij van insertion sort klassikaal (controle 3) en wordt het zelfstandig werken korter; opdracht 3 wordt dan huiswerk voor havo. Controle 4 en het exit-ticket sla ik nooit over: daar zit doel 3.
 
 ## Voorkennis activeren
@@ -60,6 +62,7 @@ Loopt de les uit, dan sla ik slide 6 (seconden of stappen) over en zeg ik die en
 - Wie C (20) kiest, denkt lineair: twee keer zo lang, twee keer zoveel.
 - Wie D (2000) kiest, verwart binair zoeken met lineair zoeken.
 - Vervolgvraag, mondeling: "En lineair zoeken, van 1000 naar 2000 getallen?" Ik schrijf beide antwoorden op het bord: "binair: +1", "lineair: × 2". Die twee heb ik straks nodig bij het raadsel.
+- Tweede vraag, mondeling, uit D1.8: "Hoe vaak draait de lus bij `for i in range(5)`?" Vijf keer: `i` is 0, 1, 2, 3 en 4. Wie vier of zes zegt, weet nog niet dat `range(5)` vijf getallen geeft, vanaf nul. Tellen hoe vaak iets gebeurt, heb ik straks nodig bij de rondes van selection sort.
 
 ## Uitleg in kleine stappen
 
@@ -72,20 +75,22 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 2 | 7 | Selection sort doet × 4, omdat de driehoek twee keer zo breed én twee keer zo hoog wordt: kwadratisch | Havo: geen formule |
 | 3 | 9 | In een groeigrafiek wint bij grote n altijd de langzaamste groei | Geen O-notatie voor havo; geen exponentiële groei (B1.10) |
 
+**Verbinding:** op slide 7 koppel ik de driehoek aan de tabel van het raadsel: de × 4 bij algoritme A in de tabel wordt een driehoek die twee keer zo breed en twee keer zo hoog is (van tabel naar beeld). Op slide 3 en 9 zet ik binair en lineair zoeken uit B1.3 naast de nieuwe groeisoorten.
+
 Bewust niet in deze les: de O-notatie als wiskunde (vwo hoort alleen de namen), het beste en het gemiddelde geval (we tellen steeds het ergste geval, zoals in B1.3), geheugengebruik, en de precieze groei van merge sort. Merge sort komt twee keer kort terug: in opdracht 3 rekent iedereen uit hoe lang merge sort over een miljoen getallen doet (het aantal vergelijkingen is gegeven), en vwo meet in het huiswerk (opdracht 6b) dat het bij verdubbelen "iets meer dan twee keer zoveel" wordt.
 
 **Ontdekken (slide 3 en 4, 8 minuten).**
 
 1. Slide 3, de tabel met drie geheime algoritmen A, B en C. Bij elk staat het aantal stappen bij n = 10, 20, 40 en 80. In de kolom n = 160 staat een vraagteken. Opdracht in tweetallen, 3 minuten: "Voorspel de kolom n = 160. Schrijf erbij hoe je dat deed."
 2. Ik loop rond. Ik zeg nog geen woorden als lineair of kwadratisch. Vragen die helpen: "Wat gebeurt er met A als n verdubbelt? Deel eens 190 door 45." "Lijkt C op iets wat je kent?"
-3. Klassikaal (4 minuten): klik 1, de kolom n = 160 (12 720, 160 en 8). Wie zat in de buurt? "Hoe deed je het?" Bij B: twee keer zoveel. Bij C: steeds één erbij. Bij A: ongeveer vier keer zoveel. Klik 2: de kolom "verdubbel n" met × 4, × 2, + 1. Dan: "Welke algoritmen ken je die zo groeien?" C is binair zoeken (de ophaalvraag), B lineair zoeken. En A? Als iemand 45 of 28 herkent: selection sort. Klik 3: de namen.
+3. Klassikaal (4 minuten): klik 1, de kolom n = 160 (12 720, 160 en 8). Wie zat in de buurt? "Hoe deed je het?" Bij B: twee keer zoveel. Bij C: steeds één erbij. Bij A: ongeveer vier keer zoveel. Ik zeg vooraf waarop de klas let: wat er met elke rij gebeurt als n verdubbelt. Een leerling verklaart hoe hij tot zijn voorspelling kwam. Klik 2: de kolom "verdubbel n" met × 4, × 2, + 1. Dan: "Welke algoritmen ken je die zo groeien?" C is binair zoeken (de ophaalvraag), B lineair zoeken. En A? Als iemand 45 of 28 herkent: selection sort. Klik 3: de namen.
 4. Slide 4 (1 minuut): de zin "Verdubbel n en kijk wat het werk doet". Dat heet een verdubbelproef.
 
 ## Voordoen (hardop denken)
 
 **Slide 6, 2 minuten: stappen of seconden.** "Sam laat selection sort draaien op 1000 getallen: 2 seconden. Noor doet hetzelfde op haar oude laptop: 6 seconden. Wie heeft het snellere algoritme?" Mondeling, een paar leerlingen. Antwoord: hetzelfde algoritme; de seconden zeggen iets over de laptop. "Daarom tellen we stappen. Die zijn op elke computer hetzelfde: 499 500 vergelijkingen, bij Sam en bij Noor."
 
-**Slide 7, 6 minuten: de stippendriehoek.** Eerst voorspellen: "B is twee keer zoveel, dat snap je wel: elk getal komt één keer aan de beurt. Maar waarom is A vier keer zoveel?" Eén klik per denkstap.
+**Slide 7, 6 minuten: de stippendriehoek.** Eerst voorspellen: "B is twee keer zoveel, dat snap je wel: elk getal komt één keer aan de beurt. Maar waarom is A vier keer zoveel?" Ik zeg waarop de klas let: de breedte en de hoogte van de driehoek bij 16 getallen. Eén klik per denkstap. Aan het eind verklaart een leerling waarom het vier keer zoveel is.
 
 | Klik | Wat ik zeg |
 | --- | --- |
@@ -99,7 +104,7 @@ Daarna de naam: "Wat vier keer zo groot wordt als n twee keer zo groot wordt, gr
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje en ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -108,7 +113,7 @@ Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 | 3 | 11 | Werkblad opdracht 1: insertion sort, ergste geval, bij n = 800 | ongeveer 317 000 (goed: alles tussen 300 000 en 320 000) | 1 | De rij samen op het bord, met de pijlen × 4 |
 | 4 | 12 | K: 100 stappen bij n = 10, groeit lineair. L: 30 stappen bij n = 10, groeit kwadratisch. Welke doet minder bij n = 80? | A (K) | 3 | De twee rijen samen op het bord verdubbelen |
 
-**Uitleg stap 3 (slide 9, 5 minuten): de groeigrafiek.** Beide assen lopen tot 1000 en staan vast. Voor elke klik vraag ik: "Waar gaat deze lijn heen? Wijs maar aan."
+**Uitleg stap 3 (slide 9, 5 minuten): de groeigrafiek.** Beide assen lopen tot 1000 en staan vast. Voor elke klik vraag ik: "Waar gaat deze lijn heen? Wijs maar aan." De klas let op de hoogte van elke lijn bij n = 1000. Na klik 3 verklaart een leerling waarom selection sort uit beeld verdwijnt.
 
 - Klik 1, binair zoeken: "Bij 1000 getallen 10 vergelijkingen. De lijn is zo plat dat je hem bijna niet ziet."
 - Klik 2, lineair zoeken: "Een rechte lijn, schuin omhoog: bij 1000 getallen zijn het 1000 vergelijkingen."
@@ -139,21 +144,30 @@ Wat de foute antwoorden betekenen:
 
 **Slide 13, 9 minuten.** Pas beginnen als moment 3 en 4 goed gingen. Ging moment 4 slecht, dan schrijf ik de twee rijen van K en L samen uit op het bord, en wordt opdracht 4 voor havo huiswerk.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 2 | Drie tabellen: welke groei? | in de les | in de les | 2 |
-| 3 | Een miljoen getallen: hoe lang duurt het? (ook merge sort) | 3a tot en met 3d in de les, 3e huiswerk | huiswerk | 3 |
-| 4 | Een inhaalrace: P tegen Q | in de les | in de les | 4 (havo), 3 (vwo) |
-| 5 | Formules en de O-notatie als naam | overslaan | in de les | 4 |
-| 6a | Het programma `verdubbelproef.py` uitvoeren | huiswerk | huiswerk | 15 |
-| 6b | Merge sort aan de verdubbelproef toevoegen | overslaan | huiswerk | 10 |
-| 7 | Seconden meten | extra | extra | 10 |
+De instructie telt mee in de negen minuten en staat ook op de slide:
+
+- Wat: havo opdracht 2, 3 en 4; vwo opdracht 2, 4 en 5.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: negen minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee en geef opmerkingen, geen cijfer. Wat huiswerk is, doe je thuis.
+- Klaar: opdracht 7.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 2 | vastzetting | Drie tabellen: welke groei? | in de les | in de les | 2 |
+| 3 | verdieping | Een miljoen getallen: hoe lang duurt het? (ook merge sort) | 3a tot en met 3d in de les, 3e huiswerk | huiswerk | 3 |
+| 4 | verdieping | Een inhaalrace: P tegen Q | in de les | in de les | 4 (havo), 3 (vwo) |
+| 5 | verdieping | Formules en de O-notatie als naam | overslaan | in de les | 4 |
+| 6a | vastzetting | Het programma `verdubbelproef.py` uitvoeren | huiswerk | huiswerk | 15 |
+| 6b | synthese | Merge sort aan de verdubbelproef toevoegen | overslaan | huiswerk | 10 |
+| 7 | synthese | Seconden meten | extra | extra | 10 |
 
 Wat past er in negen minuten? Havo: 2 (2 minuten), 3a tot en met 3d (3 minuten: vier keer delen met de rekenmachine), 4 (4 minuten). Vwo: 2 (2 minuten), 4 (3 minuten), 5 (4 minuten). Alles gaat op papier; een rekenmachine mag.
 
 Huiswerk: havo ongeveer 20 minuten (opdracht 3e: 3 minuten, en 6a: 15 minuten, inclusief computer opstarten; het bestand staat klaar). Vwo ongeveer 30 minuten (opdracht 3: 5 minuten, 6a: 15 minuten, 6b: 10 minuten).
 
-Ik loop eerst langs de leerlingen die bij moment 4 antwoord B kozen.
+Wie bij moment 3 of 4 onder de balk zat, werkt de eerste minuten met mij aan opdracht 2, de makkelijkste, en gaat daarna zelfstandig verder. Ik loop eerst langs de leerlingen die bij moment 4 antwoord B kozen. Tijdens het rondlopen vraag ik naar de aanpak, niet naar het antwoord: bij opdracht 2 en 3 "Hoe controleer je dat?", bij opdracht 4 "Wat is je volgende stap?".
 
 ## Afsluiting (exit-ticket)
 
@@ -163,7 +177,7 @@ Ik loop eerst langs de leerlingen die bij moment 4 antwoord B kozen.
 2. Selection sort doet bij 100 getallen 4950 stappen. Ongeveer hoeveel bij 200? Hoe heet die groei, en waarom is het zoveel? (doel 2; ongeveer 19 800, precies 19 900; kwadratisch; twee keer zoveel rondes en elke ronde is twee keer zo lang, of: de driehoek wordt twee keer zo breed en twee keer zo hoog)
 3. Bij n = 10 doet K 300 stappen en groeit lineair. L doet 20 stappen en groeit kwadratisch. Welke doet minder werk bij n = 320? (doel 3; K: 9600 tegen 20 480)
 
-Na de les sorteer ik de briefjes op vraag 3. Wie L kiest, kijkt nog naar het begin in plaats van naar de groei. Die leerlingen krijgen hun briefje terug met één extra verdubbelvraag erop (K en L met andere getallen), om thuis te maken. In de volgende les trek ik daar geen tijd voor uit.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: goed … %, fout … %. Vraag 3: K … %, L … %. Ik sorteer de briefjes op vraag 3. Wie L kiest, kijkt nog naar het begin in plaats van naar de groei. Die leerlingen krijgen hun briefje terug met één extra verdubbelvraag erop (K en L met andere getallen), om thuis te maken. Daar trek ik in de volgende les geen tijd voor uit. Is bij vraag 1 of 2 minder dan 80% goed, dan begin ik B1.8 met één verdubbelvraag van dat soort op het bord, hoogstens twee minuten, voordat de les over correctheid begint.
 
 Voor de vooruitblik sluit ik de vraag van B1.6 af: "17 tegen 28, en bij een miljoen? Selection sort: ruim 8 minuten. Merge sort: twee honderdste seconde." (opdracht 3; vwo maakt die thuis en hoort hier het antwoord vast.)
 
@@ -178,13 +192,19 @@ Slide 15 is de vooruitblik: we weten nu hoe snel een algoritme is. Maar is het o
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Twee keer zoveel getallen is altijd twee keer zoveel werk | Antwoord B bij moment 1 | Slide 7: twee keer zo breed én twee keer zo hoog |
-| Het algoritme met de kleinste getallen in de tabel is het snelst | Antwoord B bij moment 4; L op het exit-ticket | De rij verder verdubbelen tot de getallen elkaar inhalen |
-| Een snellere computer lost het wel op | De leerling zegt dit bij slide 9 of bij opdracht 3 | Opdracht 3e: een 1000 keer snellere computer maakt van 8 minuten een halve seconde, maar bij 1000 keer zoveel getallen wordt het weer een miljoen keer zoveel werk |
-| Groei zie je aan de verschillen | Antwoord A of C bij moment 2 (de verschillen worden groter) | Delen in plaats van aftrekken: 100 / 50, 200 / 100 |
-| Stappen en seconden zijn hetzelfde | De leerling zegt: "het kost 28 seconden" | Slide 6: Sam en Noor, zelfde stappen, andere seconden |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Verdubbelproef | verdubbelproef | n twee keer zo groot maken en kijken wat het aantal stappen doet | Selection sort: van 100 naar 200 getallen is ongeveer × 4 | De stappen tellen bij maar één waarde van n |
+| Lineaire groei | lineair | Het aantal stappen wordt twee keer zoveel als n twee keer zo groot wordt | Lineair zoeken: 500, 1000, 2000 | Binair zoeken: er komt één stap bij |
+| Kwadratische groei | kwadratisch | Het aantal stappen wordt vier keer zoveel als n twee keer zo groot wordt | Selection sort: 4950, ongeveer 19 800 | Merge sort: iets meer dan × 2 |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Twee keer zoveel getallen is altijd twee keer zoveel werk | Antwoord B bij moment 1 | Bij het raadsel (slide 3) zelf laten ontdekken dat de groei per algoritme verschilt | Slide 7: twee keer zo breed én twee keer zo hoog | Hypothese |
+| Het algoritme met de kleinste getallen in de tabel is het snelst | Antwoord B bij moment 4; L op het exit-ticket | Moment 4 laten voorspellen voordat de rijen worden uitgeschreven | De rij verder verdubbelen tot de getallen elkaar inhalen | Hypothese |
+| Een snellere computer lost het wel op | De leerling zegt dit bij slide 9 of bij opdracht 3 | Slide 6 (Sam en Noor): seconden zeggen iets over de computer | Opdracht 3e: een 1000 keer snellere computer maakt van 8 minuten een halve seconde, maar bij 1000 keer zoveel getallen wordt het weer een miljoen keer zoveel werk | Hypothese |
+| Groei zie je aan de verschillen | Antwoord A of C bij moment 2 (de verschillen worden groter) | Altijd eerst delen: wat is de factor bij verdubbelen? | Delen in plaats van aftrekken: 100 / 50, 200 / 100 | Hypothese |
+| Stappen en seconden zijn hetzelfde | De leerling zegt: "het kost 28 seconden" | Steeds "stappen" of "vergelijkingen" zeggen, niet "tijd" | Slide 6: Sam en Noor, zelfde stappen, andere seconden | Hypothese |
 
 ## Materiaal
 

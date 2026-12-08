@@ -2,11 +2,11 @@
 
 Bij persona's en scenario's zijn er meer goede antwoorden. Kijk of de onderdelen er zijn, of de persona één persoon is (geen groep, niet de leerling zelf) en of het scenario één taak beschrijft met een aanleiding en een hindernis.
 
-## Opdracht 1 en 2
+## Opdracht 1 en 2 (geen label)
 
 Geen vast antwoord. Voor opdracht 2: let erop dat de leerlingen de antwoorden in eigen woorden opschrijven, zonder naam van de ondervraagde. De twee antwoorden zijn de bron voor opdracht 3.
 
-## Opdracht 3: de persona
+## Opdracht 3: de persona (T2)
 
 Voorbeeld voor Haltepraat (uit een gesprek met een leerling die elke ochtend de bus pakt):
 
@@ -23,7 +23,7 @@ Wat telt: een verzonnen naam, een doel dat een taak is (niet "naar school gaan")
 - Een frustratie die niets met de app te maken heeft ("het is koud").
 - Een naam van een bestaande klasgenoot of bekende.
 
-## Opdracht 4: het scenario
+## Opdracht 4: het scenario (T2)
 
 Voorbeeld bij Fenna:
 
@@ -35,7 +35,7 @@ Voorbeeld bij Fenna:
 
 Wat telt: één persona, één taak, een aanleiding (zin 1), een hindernis (zin 3 en 4) en een afloop (zin 5). Geen schermnamen of lijsten met functies. Een tweetal dat "Fenna kan zoeken, inloggen en filteren" schrijft, heeft een lijst functies en geen verhaal.
 
-## Opdracht 5: drie besluiten met "want" (huiswerk)
+## Opdracht 5: drie ontwerpbesluiten met "want" (huiswerk) (T1)
 
 Voorbeelden bij Fenna:
 
@@ -45,16 +45,16 @@ Voorbeelden bij Fenna:
 
 Goed is: een besluit met een "want" dat naar de persona wijst. Fout is: "want ik vind het mooi" of "want gebruikers willen het".
 
-## Opdracht 6 (vwo)
+## Opdracht 6 (vwo) (I)
 
 Voorbeeld: tweede persona Joost, 45, forens, wil alle lijnen en alternatieven zien om een slimme route te kiezen. Dit botst met Fenna (alleen haar lijn, eenvoudig). Keuze: Fenna eerst, want haar taak (een bus controleren) komt het vaakst voor en is het eenvoudigst. Daarna kan Joost een uitgebreide weergave krijgen. Er is geen vast goed antwoord; de keuze moet een reden hebben die naar de personen verwijst. Een leerling die ook noemt dat de eerste keuze Joost kan benadelen, heeft meer gedaan dan gevraagd.
 
-## Opdracht 7 (vwo)
+## Opdracht 7 (vwo) (I)
 
 Voorbeeld voor Fenna: leeftijd 16 komt uit het gesprek (het was een leerling van 16); het doel komt uit het gesprek; de frustratie "alle lijnen" is deels aanname. Controleren: nog twee leerlingen vragen of zij dit ook ervaren. Goed is: onderscheid tussen gevraagd en aangenomen, en een concrete vervolgvraag.
 
 ## Exit-ticket
 
-1. Voorbeeld: Lieke, 17, wil weten of haar bus van 8:05 op tijd is; ze ergert zich eraan dat de app elke keer vraagt in te loggen. (doel 1)
-2. Voorbeeld: Lieke staat bij de halte en heeft haast. Ze opent de app en moet eerst inloggen. Hierdoor mist ze haar bus. (doel 2)
-3. Voorbeeld: Houd de ingelogde sessie vast, want Lieke heeft haast. (doel 3) Fout: "Maak de app mooi, want gebruikers houden daarvan."
+1. (T2) Voorbeeld: Lieke, 17, wil weten of haar bus van 8:05 op tijd is; ze ergert zich eraan dat de app elke keer vraagt in te loggen. (doel 1) Veelgemaakte antwoorden: een groep ("scholieren"), een doel dat geen taak is ("naar school gaan") of geen frustratie.
+2. (T2) Voorbeeld: Lieke staat bij de halte en heeft haast. Ze opent de app en moet eerst inloggen. Hierdoor mist ze haar bus. (doel 2) Veelgemaakte antwoorden: een lijst functies, of een verhaal zonder hindernis.
+3. (T1) Voorbeeld: Houd de ingelogde sessie vast, want Lieke heeft haast. (doel 3) Veelgemaakte antwoorden: "Maak de app mooi, want gebruikers houden daarvan" (een groep, geen persoon) of "want ik vind het mooi" (smaak).

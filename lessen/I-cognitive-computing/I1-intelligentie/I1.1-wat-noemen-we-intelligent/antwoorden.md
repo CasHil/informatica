@@ -2,6 +2,8 @@
 
 ## Opdracht 1
 
+Systeem 1 en 2 (T1), systeem 3 en 4 (T2).
+
 | Systeem | Wat is nieuw? | Doet het daar iets goeds mee? | Vaste regels (V) of AI (A)? |
 | --- | --- | --- | --- |
 | 1. Verkeerslicht | Niets: het wisselt altijd op dezelfde tijd | Er is niets nieuws om mee om te gaan | V: vaste regels |
@@ -13,42 +15,42 @@ Let op bij systeem 3: een lijstje dat een mens schreef zijn vaste regels, en een
 
 ## Opdracht 2
 
-**a.** Voorbeeld: "Kijk wat het systeem doet bij een situatie die niemand specifiek had uitgeschreven. Komt het daar goed uit, dan is het gedrag intelligent." Goed is elke versie met "nieuwe situatie" en "goed omgaan".
+**a.** (R) Voorbeeld: "Kijk wat het systeem doet bij een situatie die niemand specifiek had uitgeschreven. Komt het daar goed uit, dan is het gedrag intelligent." Goed is elke versie met "nieuwe situatie" en "goed omgaan".
 
-**b.**
+**b.** (T1)
 1. Kassa: niet intelligent. Elk artikel staat in de lijst, er is niets nieuws.
 2. Spamfilter: intelligent gedrag. Een nieuwe mail die niemand had voorzien wordt toch herkend.
 3. Rolluik: niet intelligent. Eén regel (om 22:00 uur) dekt alles.
 
-**c.** P deed alleen wat de vier regels voorzagen. Bij de olifantvraag en de rekensom was er geen regel en kwam er een nietszeggend antwoord. P kon dus niet omgaan met iets nieuws. Het leek in het begin slim doordat de eerste zinnen toevallig onder een regel vielen.
+**c.** (I) P deed alleen wat de vier regels voorzagen. Bij de olifantvraag en de rekensom was er geen regel en kwam er een nietszeggend antwoord. P kon dus niet omgaan met iets nieuws. Het leek in het begin slim doordat de eerste zinnen toevallig onder een regel vielen.
 
 ## Opdracht 3 (havo)
 
-1. Klopt niet. Snelheid zegt niets over omgaan met iets nieuws. Een rekenmachine is snel en heeft alleen vaste regels.
-2. Klopt niet. Meer regels dekken meer gevallen, maar nieuwe gevallen blijven misgaan. Het blijft een programma met vaste regels.
-3. Klopt niet altijd. Een systeem dat leert, kan van te weinig voorbeelden leren en dan toch mislukken bij iets nieuws. Ook kan intelligent gedrag ontstaan zonder leren (schaakprogramma).
+1. (T2) Klopt niet. Snelheid zegt niets over omgaan met iets nieuws. Een rekenmachine is snel en heeft alleen vaste regels.
+2. (T2) Klopt niet. Meer regels dekken meer gevallen, maar nieuwe gevallen blijven misgaan. Het blijft een programma met vaste regels.
+3. (T2) Klopt niet altijd. Een systeem dat leert, kan van te weinig voorbeelden leren en dan toch mislukken bij iets nieuws. Ook kan intelligent gedrag ontstaan zonder leren (schaakprogramma).
 
 ## Opdracht 4 (vwo)
 
-**a.** Ja. In een stand die nog nooit is gespeeld, kiest het toch een goede zet. Dat is omgaan met iets nieuws.
+**a.** (T2) Ja. In een stand die nog nooit is gespeeld, kiest het toch een goede zet. Dat is omgaan met iets nieuws.
 
-**b.** Nee. De regels waren door mensen geschreven, het programma leerde niet zelf. AI wordt gedefinieerd door het gedrag, niet door de manier waarop het gedrag ontstaat. Wel is het zo dat de meeste hedendaagse AI-systemen leren van voorbeelden; dat komt in I2 terug.
+**b.** (I) Nee. De regels waren door mensen geschreven, het programma leerde niet zelf. AI wordt gedefinieerd door het gedrag, niet door de manier waarop het gedrag ontstaat. Wel is het zo dat de meeste hedendaagse AI-systemen leren van voorbeelden; dat komt in I2 terug.
 
-**c.** Zodra we begrijpen hoe iets werkt, lijkt het niet meer "echt" intelligent. Dit heet het AI-effect. Andere voorbeelden die goed zijn: tekst op een foto omzetten naar letters (tekstherkenning), een route kiezen in een navigatie-app, een spamfilter.
+**c.** (I) Zodra we begrijpen hoe iets werkt, lijkt het niet meer "echt" intelligent. Dit heet het AI-effect. Andere voorbeelden die goed zijn: tekst op een foto omzetten naar letters (tekstherkenning), een route kiezen in een navigatie-app, een spamfilter.
 
 ## Opdracht 5 (extra)
 
-**a.** `Hoe lang heb je al honger?`
+**a.** (T1) `Hoe lang heb je al honger?`
 
-**b.** Bijvoorbeeld vóór de laatste regel: `if "school" in zin: return "Hoe gaat het op school?"`. Test met `antwoord("Ik vind school moeilijk")`. Let op: `Ik vind` begint niet met "ik ben" of "ik heb", dus de nieuwe regel wordt bereikt.
+**b.** (T2) Bijvoorbeeld vóór de laatste regel: `if "school" in zin: return "Hoe gaat het op school?"`. Test met `antwoord("Ik vind school moeilijk")`. Let op: `Ik vind` begint niet met "ik ben" of "ik heb", dus de nieuwe regel wordt bereikt.
 
-**c.** Voorbeelden: `antwoord("Ik ben bang voor mijn vader")` geeft "Waarom ben je bang voor mijn vader?" (het woord "mijn" klopt niet), `antwoord("Hallo")` en `antwoord("Wat is 2 + 2?")` geven allebei "Wat denk jij zelf?". Conclusie: een programma met vaste regels doet alleen goed wat de schrijver bedacht, en elke nieuwe situatie vraagt een nieuwe regel.
+**c.** (I) Voorbeelden: `antwoord("Ik ben bang voor mijn vader")` geeft "Waarom ben je bang voor mijn vader?" (het woord "mijn" klopt niet), `antwoord("Hallo")` en `antwoord("Wat is 2 + 2?")` geven allebei "Wat denk jij zelf?". Conclusie: een programma met vaste regels doet alleen goed wat de schrijver bedacht, en elke nieuwe situatie vraagt een nieuwe regel.
 
 ## Exit-ticket
 
-1. Wat doet het systeem bij een situatie die niemand specifiek voorzag? (Komt het daar goed uit, dan is het gedrag intelligent.)
-2. Bijvoorbeeld een lift of verkeerslicht (programma) en een stemassistent of foto-app (AI).
-3. AI die waarneemt, leert en redeneert en die samenwerkt met een mens, die de eindbeslissing houdt.
+1. (R) Doel 1. Wat doet het systeem bij een situatie die niemand specifiek voorzag? (Komt het daar goed uit, dan is het gedrag intelligent.) Veelgemaakte fouten: "het is snel" of "het geeft antwoord".
+2. (T1) Doel 2. Bijvoorbeeld een lift of verkeerslicht (programma) en een stemassistent of foto-app (AI). Veelgemaakte fouten: een robot als voorbeeld van AI, of een rekenmachine als AI omdat hij snel is.
+3. (R) Doel 3. AI die waarneemt, leert en redeneert en die samenwerkt met een mens, die de eindbeslissing houdt. Veelgemaakte fouten: "een snellere computer" of "een computer die alles zelf beslist".
 
 ## Veelgemaakte fouten
 

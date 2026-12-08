@@ -18,13 +18,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. een subklasse schrijven die van een bovenklasse erft, en daarin een methode overschrijven;
-2. bij een aanroep van een methode op een object voorspellen welke methode Python uitvoert (eerst de klasse van het object, daarna omhoog);
-3. uitleggen wat polymorfie is en laten zien in een lus over een lijst met objecten van verschillende soorten.
+1. een subklasse **schrijven** die van een bovenklasse erft, en daarin een methode overschrijven (toepassen). Je laat het zien door in opdracht 1 de kop en de regel in `storten` van een Bonusrekening in te vullen. Controle 4 toetst dat: het antwoord 133 klopt alleen als jouw regel klopt;
+2. bij een aanroep van een methode op een object **voorspellen** welke methode Python uitvoert: eerst de klasse van het object, daarna omhoog (toepassen). Je laat het zien door de klasse te noemen waar Python de methode vindt (controle 1 en 2, exit-ticket vraag 1 en 2);
+3. **uitleggen** wat polymorfie is en laten zien in een lus over een lijst met objecten van verschillende soorten (begrijpen). Je laat het zien door in één zin te zeggen wat polymorfie is en waarom de lus niet verandert bij een nieuwe soort (controle 3, exit-ticket vraag 3).
 
 Waarom dit ertoe doet: zonder overerving kopieer je code, en moet je elke verbetering op meerdere plekken doen. Met overerving schrijf je alleen op wat een soort anders doet. En met polymorfie kan een programma werken met allerlei soorten dingen zonder te weten welke soort het voor zich heeft: een nieuwe soort erbij betekent een nieuwe klasse, niet een aangepaste lus. In J1.7 zie je wat dat oplevert.
 
-De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de leerlingen zien eerst zelf dat bijna alles gelijk blijft, en dan pas krijgt het een naam.
+De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de leerlingen zien eerst zelf dat bijna alles gelijk blijft, en dan pas krijgt het een naam. De slide toont per doel het werkwoord en het criterium.
 
 Vaste woorden in deze les: **overerving**, de **bovenklasse** (de klasse waar je van erft) en de **subklasse** (de klasse die erft; ik zeg niet "kindklasse"). **Overschrijven**: een methode met dezelfde naam in de subklasse, die die van de bovenklasse vervangt voor objecten van de subklasse. **Polymorfie**: dezelfde aanroep, ander gedrag per soort object. De **zoekweg** is de volgorde waarin Python een methode zoekt: eerst de klasse van het object, daarna omhoog. Klasse, object, methode, attribuut en `self` zoals in J1.5.
 
@@ -44,6 +44,8 @@ Vaste woorden in deze les: **overerving**, de **bovenklasse** (de klasse waar je
 | 0:32 | Begeleide inoefening en controle 4 | 13 | 1a op het bord, daarna loslaten | Werkblad opdracht 1 |
 | 0:38 | Zelfstandig werken | 14 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route, op papier |
 | 0:46 | Afsluiting | 15, 16 | Exit-ticket, vooruitblik | Vult briefje in |
+
+Het langste stuk uitleg achter elkaar is het voordoen op slide 7: 5 minuten, met een leerling die de zoekweg aanwijst. Daarna volgt controle 1.
 
 Optelling: 4 + 8 + 1 + 5 + 2 + 4 + 2 + 4 + 2 + 6 + 8 + 3 + 1 = 50 minuten.
 
@@ -68,6 +70,7 @@ Wat print dit? Iedereen schrijft een letter op het wisbordje en steekt op mijn t
 - Wie B (`False 100`) kiest, vergeet de storting.
 - Wie D (`False 230`) kiest, telt de 200 erbij.
 - Vervolgvraag, mondeling: "Wie is `self` bij `sam.opnemen(200)`?" De kaart van `sam`.
+- Tweede vraag, mondeling, uit D1.14 (een eerdere unit): "Wat print `for x in [2, 5, 7]: print(x + 1)`?" Drie regels: 3, 6 en 8. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie dit niet weet, loopt de lus op slide 11 nog niet zelf na; dan loop ik die daar langzamer na.
 
 Valt de ophaalvraag tegen (minder dan 80% goed), dan teken ik de kaart van `sam` en loop ik de drie regels na. Zonder `self` en de controle in `opnemen` is overerving niet te volgen.
 
@@ -88,6 +91,10 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 2 | 9, 10 | Een methode met dezelfde naam in de subklasse overschrijft die van de bovenklasse, alleen voor die subklasse | Geen `super()`, geen overschreven `__init__` (verdiepingsroute, opdracht 5) |
 | 3 | 11, 12 | Polymorfie: dezelfde aanroep in een lus, elk object doet wat bij zijn soort hoort | Geen `isinstance`, geen meervoudige overerving |
 
+**Verbinding:** op slide 9 wijst een leerling bij regel 3 de regel aan die de klas in de ontdekking onderstreepte (van de vorige les en de ontdekking naar de code), en op slide 11 is de lus dezelfde `for`-lus over een lijst als in D1.14, nu met objecten erin.
+
+**Demo's (slide 4, 9 en 11).** De klas voorspelt per klik. Bij slide 4 let ze op welke regels in de drie klassen gelijk zijn, en een leerling verklaart waarom een verbetering in `storten` op drie plekken moet. Bij slide 9 en 11 let ze op de klasse waar de pijl van de zoekweg eindigt, en een leerling verklaart waarom `sam.opnemen` niet verandert.
+
 Bewust niet in deze les: `super()`, meervoudige overerving, abstracte klassen, en de vraag wanneer overerving een slechte keuze is (J2.1 en de verdieping in opdracht 6). Wat J1.7 daarvan nodig heeft, vult J1.7 zelf in.
 
 **Ontdekken (slide 3, 4 en 5, 8 minuten).**
@@ -99,6 +106,8 @@ Bewust niet in deze les: `super()`, meervoudige overerving, abstracte klassen, e
 Ik zeg tot slide 5 de woorden overerving, subklasse en overschrijven niet.
 
 ## Voordoen (hardop denken)
+
+Ik loop de code bij elke aanroep regel voor regel na en zeg de waarden van `saldo` en `bedrag` hardop. Haakt een leerling af (kan de zoekweg niet aanwijzen), dan ga ik terug naar het schema van slide 7 en laat ik de leerling de zoekweg met een vinger volgen.
 
 **Slide 7, 5 minuten.** `class Betaalrekening(Rekening): pass`. Ik speel de computer, één klik per aanroep. Vaste vraag: "Welke klasse zoekt Python eerst?" Ik wijs op het schema: bovenaan `Rekening` met drie methoden, eronder `Betaalrekening` zonder methoden.
 
@@ -129,7 +138,7 @@ Na klik 3: "Kijk naar de regel in de lus. Hij is bij alle drie dezelfde. De lus 
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. De ophaalvraag (slide 2) en de voorspellingen op slide 4, 9 en 11 zijn geen controlemomenten.
+Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. De ophaalvraag (slide 2) en de voorspellingen op slide 4, 9 en 11 zijn geen controlemomenten.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -156,33 +165,42 @@ Wat de foute antwoorden betekenen:
 
 **Slide 14, 8 minuten.** Alleen starten als moment 3 en 4 goed gingen. Anders maak ik 1b samen af op het bord en kort ik het zelfstandig werken in; wat dan niet lukt, wordt huiswerk.
 
-| Opdracht | Inhoud | Basisroute | Verdiepingsroute |
-| --- | --- | --- | --- |
-| 2 | Per aanroep zeggen welke klasse de methode levert (tabel) | in de les (4 min) | overslaan |
-| 3a | Een fout: `(Rekening)` vergeten achter de klassenaam (TypeError) | in de les (2 min) | overslaan |
-| 3b | Een fout: een typfout in de naam van de methode, zonder foutmelding | in de les (2 min) | overslaan |
-| 3c | Een fout: een overschreven `__init__` die de bovenklasse niet aanroept (AttributeError) | huiswerk (3 min) | in de les (3 min) |
-| 4 | De klassen en de lus zelf typen, en een Jeugdrekening toevoegen (computer) | huiswerk (15 min) | huiswerk (10 min) |
-| 5 | `Spaarrekening` met een eigen `rente` en `super()` | extra | in de les (5 min), op papier |
-| 6 | Overerving of een `if` per soort: vergelijk en beargumenteer | extra | huiswerk (10 min) |
-| 7 | Dieren met `geluid()` | extra | extra |
+De instructie telt mee in de acht minuten en staat ook op de slide:
+
+- Wat: basisroute opdracht 2, 3a en 3b; verdiepingsroute opdracht 3c en 5. Opdracht 4 en verder is huiswerk.
+- Hoe: alleen, op papier. De eerste twee minuten werkt iedereen zonder hulp.
+- Hoe lang: acht minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee en geef geen cijfer. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 7, of begin aan opdracht 4.
+
+| Opdracht | Soort | Inhoud | Basisroute | Verdiepingsroute |
+| --- | --- | --- | --- | --- |
+| 2 | vastzetting | Per aanroep zeggen welke klasse de methode levert (tabel) | in de les (4 min) | overslaan |
+| 3a | verdieping | Een fout: `(Rekening)` vergeten achter de klassenaam (TypeError) | in de les (2 min) | overslaan |
+| 3b | verdieping | Een fout: een typfout in de naam van de methode, zonder foutmelding | in de les (2 min) | overslaan |
+| 3c | verdieping | Een fout: een overschreven `__init__` die de bovenklasse niet aanroept (AttributeError) | huiswerk (3 min) | in de les (3 min) |
+| 4 | synthese | De klassen en de lus zelf typen, en een Jeugdrekening toevoegen (computer) | huiswerk (15 min) | huiswerk (10 min) |
+| 5 | synthese | `Spaarrekening` met een eigen `rente` en `super()` | extra | in de les (5 min), op papier |
+| 6 | verdieping | Overerving of een `if` per soort: vergelijk en beargumenteer | extra | huiswerk (10 min) |
+| 7 | synthese | Dieren met `geluid()` | extra | extra |
 
 Wat de leerling in acht minuten doet. Basisroute: opdracht 2 (4 minuten) en 3a en 3b (4 minuten), alles op papier. Verdiepingsroute: 3c (3 minuten) en 5 (5 minuten) op papier. Wie sneller is, begint aan 4, maar de computer opstarten kost twee minuten, dus de rest wordt huiswerk. Wie welke route neemt: ik wijs de basisroute aan voor wie bij moment 1 of 4 twijfelde, de rest kiest zelf.
 
 Huiswerk basisroute: 3c en 4, ongeveer 25 minuten. Huiswerk verdiepingsroute: 4, 5 (op de computer proberen) en 6, ongeveer 40 minuten.
 
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel zie: bij 2 de bovenklasse laten winnen terwijl de subklasse zelf een methode heeft, bij 3b geen foutmelding vinden en denken dat het goed gaat, en bij 3c niet zien dat `saldo` nooit wordt gezet. Mijn vaste vraag: "Welke klasse zoekt Python eerst?"
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel zie: bij 2 de bovenklasse laten winnen terwijl de subklasse zelf een methode heeft, bij 3b geen foutmelding vinden en denken dat het goed gaat, en bij 3c niet zien dat `saldo` nooit wordt gezet. Mijn vaste vraag: "Welke klasse zoekt Python eerst?" Daarnaast een vraag op het niveau van de aanpak: "Hoe controleer je dat?" (bij 3b en 5: loop het programma na met de waarden). Wie bij moment 3 of 4 onder de balk zat, werkt de eerste minuten met mij aan de makkelijkste opdracht, 1b, en gaat daarna zelfstandig verder met opdracht 2.
 
 ## Afsluiting (exit-ticket)
 
 **Slide 15, 3 minuten.** Vier vragen op een briefje, naam erop, inleveren bij de deur. Op de slide staat `class Kluisrekening(Rekening)` met één methode: `opnemen` geeft altijd `False`.
 
-1. Je maakt `k = Kluisrekening("Sam", 100)`. Wat geeft `k.storten(20)` en wat staat daarna in `k.saldo`? (doel 1 en 2; antwoord: niets, `storten` heeft geen `return`; 120; de `storten` van Rekening)
-2. Wat geeft `k.opnemen(5)`, en welke methode voert Python uit? (doel 1 en 2; antwoord: `False`; die van Kluisrekening, want Python zoekt eerst in de klasse van het object)
+1. Je maakt `k = Kluisrekening("Sam", 100)`. Wat geeft `k.storten(20)` en wat staat daarna in `k.saldo`? (doel 2; antwoord: niets, `storten` heeft geen `return`; 120; de `storten` van Rekening)
+2. Wat geeft `k.opnemen(5)`, en welke methode voert Python uit? (doel 2; antwoord: `False`; die van Kluisrekening, want Python zoekt eerst in de klasse van het object)
 3. Wat is polymorfie, in één zin? (doel 3; antwoord: een aanroep op objecten van verschillende soorten, en elk object doet wat bij zijn eigen soort hoort)
 4. Wat snap je nog niet?
 
-Na de les sorteer ik de briefjes op vraag 2. Wie `Rekening` noemt, ziet de zoekweg nog niet; die leerlingen krijgen hun briefje terug met de vraag "Welke klasse zoekt Python eerst?" Ik beloof geen tijd in J1.7: die les gaat over een ander idee.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: goed (`False`, de `opnemen` van Kluisrekening) … %, `Rekening` genoemd … %, anders … %. Vraag 3: goed … %, fout … %. Is minder dan 80% goed bij vraag 2, dan begin ik J1.7 met de tekening van een bovenklasse en een subklasse en de vraag "Welke klasse zoekt Python eerst?" Wie `Rekening` noemt, ziet de zoekweg nog niet; die leerlingen krijgen hun briefje terug met diezelfde vraag.
 
 Slide 16 is de vooruitblik: je kent nu drie manieren om te denken (lussen met een veranderend vakje, functies zonder bijwerkingen, objecten). In J1.7 los je één probleem op alle drie de manieren op.
 
@@ -196,23 +214,29 @@ Slide 16 is de vooruitblik: je kent nu drie manieren om te denken (lussen met ee
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een methode moet in de subklasse zelf staan | Antwoord A bij moment 1 | Slide 7: de lege subklasse kan toch alles; Python zoekt omhoog |
-| De bovenklasse wint altijd | Antwoord A bij moment 2 | Slide 9: de zoekweg begint bij de klasse van het object |
-| Overschrijven verandert de bovenklasse zelf | Zegt "Rekening is nu anders" bij slide 9 | Slide 9, klik 2: `sam.opnemen` gebruikt nog steeds de gewone methode |
-| Een typfout in de methodenaam geeft een foutmelding | Verwacht een fout in opdracht 3b | Opdracht 3b: Python vindt `opnemen` gewoon in de bovenklasse, het gedrag klopt alleen niet |
-| Een subklasse en een zusterklasse erven van elkaar | Antwoord C bij moment 1 | Het schema van slide 7: Betaalrekening en Spaarrekening hangen aan Rekening, niet aan elkaar |
-| Polymorfie is dat elke klasse andere methodenamen heeft | Zegt "veel soorten, veel namen" | Slide 11: juist dezelfde naam, `opnemen`, in alle soorten |
-| Overerving is altijd beter dan een `if` per soort | Zegt dit bij de afsluiting | Opdracht 6 en J2.1: bij een soort die zelden verandert kan een `if` korter zijn; overerving loont bij veel soorten die nog groeien |
-| Als `__init__` in de subklasse staat, wordt die van de bovenklasse ook uitgevoerd | Opdracht 3c: `AttributeError` is een raadsel | Opdracht 3c en 5: je moet de bovenklasse zelf aanroepen met `super()` |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Overerving | overerving (bovenklasse, subklasse) | Een subklasse krijgt alle methoden van de bovenklasse mee | `class Betaalrekening(Rekening):` | Een kopie van `Rekening` met een andere naam |
+| Overschrijven | overschrijven | Een methode met dezelfde naam in de subklasse vervangt die van de bovenklasse, alleen voor die subklasse | `opnemen` in `Betaalrekening` | Een methode met een andere naam, zoals `opnemn` |
+| Polymorfie | polymorfie | Dezelfde aanroep, ander gedrag per soort object | `r.opnemen(120)` in een lus over drie soorten | Een `if` per soort in de lus |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een methode moet in de subklasse zelf staan | Antwoord A bij moment 1 | Eerst de lege subklasse laten zien (slide 7) | Slide 7: de lege subklasse kan toch alles; Python zoekt omhoog | Hypothese |
+| De bovenklasse wint altijd | Antwoord A bij moment 2 | Bij elke aanroep vragen "Welke klasse zoekt Python eerst?" | Slide 9: de zoekweg begint bij de klasse van het object | Hypothese |
+| Overschrijven verandert de bovenklasse zelf | Zegt "Rekening is nu anders" bij slide 9 | Eerst voorspellen wat `sam.opnemen` doet (slide 9) | Slide 9, klik 2: `sam.opnemen` gebruikt nog steeds de gewone methode | Hypothese |
+| Een typfout in de methodenaam geeft een foutmelding | Verwacht een fout in opdracht 3b | Zeggen dat een nieuwe naam gewoon een nieuwe methode is | Opdracht 3b: Python vindt `opnemen` gewoon in de bovenklasse, het gedrag klopt alleen niet | Hypothese |
+| Een subklasse en een zusterklasse erven van elkaar | Antwoord C bij moment 1 | Het schema met alle klassen tekenen (slide 7) | Het schema van slide 7: Betaalrekening en Spaarrekening hangen aan Rekening, niet aan elkaar | Hypothese |
+| Polymorfie is dat elke klasse andere methodenamen heeft | Zegt "veel soorten, veel namen" | De lus met één regel laten zien (slide 11) | Slide 11: juist dezelfde naam, `opnemen`, in alle soorten | Hypothese |
+| Overerving is altijd beter dan een `if` per soort | Zegt dit bij de afsluiting | Opdracht 6 laten maken vóór ik er iets over zeg | Opdracht 6 en J2.1: bij een soort die zelden verandert kan een `if` korter zijn; overerving loont bij veel soorten die nog groeien | Hypothese |
+| Als `__init__` in de subklasse staat, wordt die van de bovenklasse ook uitgevoerd | Opdracht 3c: `AttributeError` is een raadsel | Opdracht 3c eerst voorspellen laten | Opdracht 3c en 5: je moet de bovenklasse zelf aanroepen met `super()` | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- J1.6` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Wisbordjes en stiften (de controlemomenten: iedereen antwoordt), briefjes voor het exit-ticket (de doelen 2 en 3).
 - De klasse `Rekening` van J1.5 op het bord of op papier bij de hand.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 4, 5 en 7. De opdracht Ontdekken en opdracht 1, 2, 3 en 6 zijn op papier.
 - De foutmeldingen in opdracht 3 zijn die van Python 3.11 en nieuwer (nagelopen met 3.13): `TypeError: Betaalrekening() takes no arguments` en `AttributeError: 'SpaarKapot' object has no attribute 'saldo'`. Beide zijn in elke versie van Python 3 gelijk of vrijwel gelijk.
-- Slide 4 gebruikt het eigen onderdeel `Kopieen` (drie klassen als schema). Slide 7, 9 en 11 gebruiken het eigen onderdeel `Zoekweg` (een klassenschema met per aanroep de weg die Python volgt). Beide hangen alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.
+- Slide 4 gebruikt het eigen onderdeel `Kopieen` (drie klassen als schema, dient de ontdekking vóór doel 1). Slide 7, 9 en 11 gebruiken het eigen onderdeel `Zoekweg` (een klassenschema met per aanroep de weg die Python volgt, dient doel 2). Beide hangen alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.

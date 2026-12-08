@@ -30,7 +30,7 @@ Achter elkaar uitgevoerd. Schrijf de letter op je wisbordje.
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit E1.3: ophalen, decoderen, uitvoeren. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: B. A telt instructies. C is 4 + 3: dat is het antwoord als ze overlappen, bewaar die gedachte. D is 4 keer 4.
-Mondeling uit K3.3: "4 keer 2 voerde 19 instructies uit. Hoeveel stappen?" 57. "Kan dat sneller?"
+Mondeling uit K3.3: "4 keer 2 voerde 19 instructies uit. Hoeveel stappen?" 57. Ik wacht minstens drie seconden, kies een leerling met een naamstokje en laat een tweede leerling het herhalen. "Kan dat sneller?"
 -->
 
 ---
@@ -82,14 +82,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Instructies laten overlappen en klokslagen tellen
-- Uitleggen wat een sprong kost
-- Zeggen welke taken tegelijk kunnen
+- Uitrekenen: klokslagen van een pijplijn
+- Uitleggen: waarom een sprong twee kost
+- Bepalen: welke taken tegelijk kunnen
 
 </Stagger>
 
 <!--
-DOELEN (0:10 tot 0:11). De klas heeft het overlappen zelf gevonden; nu krijgt het een naam.
+DOELEN (0:10 tot 0:11). Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria. De klas heeft het overlappen zelf gevonden; nu krijgt het een naam.
 Waarom dit ertoe doet: bijna elke chip gebruikt deze trucs. Ze verklaren waarom chips verschillen, en waarom een programma met veel sprongen en afhankelijkheden minder wint.
 -->
 
@@ -109,6 +109,7 @@ n instructies kosten n + 2 klokslagen.
 
 <!--
 UITLEG stap 1 (0:11 tot 0:14). Eén nieuw idee. Nu met instructies in plaats van ladingen: ophalen, decoderen, uitvoeren, elk een klokslag.
+Ik zeg erbij dat dit dezelfde band is als de wasserette, met instructies in plaats van ladingen.
 Bij klik 3: "Kijk naar klokslag 3. Drie instructies tegelijk, elk in een andere stap. Welke?"
 "Eén instructie is niet sneller: instructie 1 doet er nog steeds drie klokslagen over. Maar per klokslag komt er één klaar, zodra de band vol is."
 Klik 7: de formule. De eerste doet er 3 over, daarna komt er elke klokslag één bij: n + 2.
@@ -137,7 +138,7 @@ clicks: 9
 <Band scenario="sprong" />
 
 <!--
-UITLEG stap 2 en VOORDOEN (0:15 tot 0:21). Eerst voorspellen bij klik 3 en 4: "Welke cel haalt hij nu op, en weet hij al dat hij springt?"
+UITLEG stap 2 en VOORDOEN (0:15 tot 0:21). Eerst voorspellen bij klik 3 en 4: "Welke cel haalt hij nu op, en weet hij al dat hij springt?" Waarop de klas let: de teller en de gele vakjes. Na klik 5 verklaart een leerling waarom cel 2 en 3 weg moeten. Ik loop de cellen regel voor regel na en noem de teller hardop.
 Klik 3: SPRING 4 wordt gedecodeerd, maar de teller staat nog op 2: de machine haalt cel 2 op. Hij hoopt dat het geen sprong is.
 Klik 4: SPRING 4 wordt uitgevoerd, de teller wordt 4. Cel 2 en 3 zitten al in de band, ze zijn fout en gaan weg (gele vakjes).
 Klik 5: nu pas wordt cel 4 opgehaald. Twee klokslagen kwijt.
@@ -171,7 +172,7 @@ clicks: 3
 UITLEG stap 3 (0:22 tot 0:25). Eén nieuw idee. Zeg eerst: "Een kern is één complete processor. Een chip kan er meer hebben."
 Vijf taken. C heeft A en B nodig, E heeft C en D nodig.
 Klik 1: één kern, 5 vakken. Voor klik 2: "Wie ziet wat tegelijk kan?" (A en B; ook D).
-Klik 2: twee kernen, 3 vakken. Waarom staat C pas in vak 2? Het wacht op A en B.
+Klik 2: twee kernen, 3 vakken. Waarom staat C pas in vak 2? Het wacht op A en B. Een leerling verklaart dat; de klas let op welke vakken gevuld zijn.
 Klik 3: de keten A, C, E. Hoeveel kernen je ook hebt, minder dan 3 vakken kan niet.
 -->
 
@@ -241,13 +242,20 @@ Minder dan 80% goed: opdracht 2b samen nalopen, de sprongen aanwijzen in het spo
 # Nu jij: werk alleen verder op het werkblad
 
 - Basis: opdracht 3 en 4
-- Verdieping: opdracht 3, 4d en 5
-- Huiswerk: opdracht 6, Python
+- Verdieping: 3, 4d en 5
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:33 tot 0:45). Alleen starten als controle 3 en 4 goed gingen.
+ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6). Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 3.
 Basis: opdracht 3 (6 min) en 4 (5 min). Verdieping: opdracht 3 (5 min), 4d (2 min) en het begin van 5 (5 min). De rest is huiswerk.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Op papier; opdracht 6 heeft een computer nodig.
 -->
@@ -264,7 +272,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Op papier; o
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 tien klokslagen. 2 de twee instructies erachter zitten al in de band en zijn fout. 3 twee vakken.
-Ik sorteer de briefjes op vraag 2.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik de volgende les met de vraag van controle 2 en doe ik slide 9 nog eens klik voor klik.
 -->
 
 ---

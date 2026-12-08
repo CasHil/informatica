@@ -31,6 +31,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit O3.2.
 Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is A. Wie B kiest, haalt het aantal testers erbij: de verwachting verandert dat niet. Wie C kiest, ziet de verwachting als een regel van de docent en niet als een manier om te leren. Wie D kiest, denkt dat opschrijven het ontwerp verbetert; het maakt alleen de test bruikbaar.
 Vervolgvraag, mondeling: "Wat gebeurt er met een verwachting die niet klopte?" (je leert iets: het model of het ontwerp moet anders; dat staat in je onderbouwing).
+Tweede vraag mondeling, uit O1.3 (een eerdere unit): "Wat zegt de wet van Hick over een menu met meer links?" (meer keuzes, dus langer kiezen). Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 Tijdens deze les teken ik de mijlpalen af die ik nog niet heb gezien (mijlpaal 3 en 4 uit O3.2), terwijl jullie schrijven.
 -->
 
@@ -46,6 +47,7 @@ clicks: 2
 ONTDEKKEN (0:03 tot 0:06). Vier uitspraken over dezelfde knop, door elkaar, met de letters A tot en met D. Eerst wisbordje: schrijf de vier letters van sterkst naar zwakst. Ik tel op het bord hoe de klas ordent.
 Klik 1: de rijen schuiven. Sterkst is B (model, test en aanpassing), dan D (model en test), dan A (alleen model), zwakst C (mening). Vraag: "Waarom staat C onderaan?" (niemand kan het nakijken).
 Klik 2: "Elke laag kan de lezer nakijken. Een mening kan dat niet." Vraag: "Welke laag kost de ontwerper meer werk?" (de test).
+De klas let op welke laag je kunt nakijken. Een leerling, door mij gekozen met een naamstokje, verklaart waarom B bovenaan staat en C onderaan.
 Ik zeg niets over de woorden onderbouwing of dossier; die komen op de volgende slide.
 -->
 
@@ -70,14 +72,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een ontwerpkeuze onderbouwen met model en test
-- Uitleggen wat een niet-kloppende verwachting zegt
-- Zeggen wat twee testers niet bewijzen
+- Onderbouwen: keuze, model, uitslag, betekenis
+- Uitleggen: wat "klopt niet" je vertelt
+- Formuleren: wat twee testers niet bewijzen
 
 </Stagger>
 
 <!--
-DOELEN (0:07 tot 0:08). Eén klik per doel.
+DOELEN (0:07 tot 0:08). Eén klik per doel. Per doel staan het werkwoord en het criterium (hoe je het laat zien) op de slide.
 Waarom dit ertoe doet: een ontwerp dat werkt zonder dat de maker weet waarom, is toeval; een ontwerp waarvan de maker kan zeggen waarom het werkt en waar hij het niet zeker weet, kan een volgende maker leren. Dit sluit thema O af: de modellen van O1, het onderzoek van O2 en het ontwerp van O3 in één verhaal.
 Doel 1 wordt gecontroleerd op slide 7 en 12, doel 2 op slide 11, doel 3 in je terugblik en in het exit-ticket.
 -->
@@ -101,6 +103,7 @@ Klik 0: "De keuze, zo concreet dat je hem kunt tekenen." (De keuze is waar het o
 Klik 1: "Het model in eigen woorden. Niet alleen 'Fitts', maar wat Fitts voorspelt en waarom dat hier past. Als ik het niet in eigen woorden kan zeggen, snap ik het model nog niet."
 Klik 2: "De verwachting uit mijn tabel, en wat de test liet zien. Hier klopte hij niet. Dat schrijf ik gewoon op."
 Klik 3: "Wat het betekent. Dit is het belangrijkste deel: ik leg uit wat een niet-kloppende verwachting me vertelt. Hier: mijn model voorspelde de knoppen goed, maar de fout zat op scherm 1. En ik zeg wat ik daarom verander."
+Verbinding: ik zeg hardop dat de vier delen drie onderdelen samenbrengen: het model uit O1, de uitslag uit het onderzoek van O2, de keuze en versie 2 uit het ontwerp van O3.
 Wat niet: geen nieuwe modellen, geen statistiek (O2.4 voor vwo).
 -->
 
@@ -151,15 +154,18 @@ Eigen werk: ontwerp, notities en zinnen zijn van jullie. Mag je hulp gebruiken, 
 
 # Schrijf de onderbouwing van twee keuzes
 
-Werkblad O3.3, onderbouwing 1 en 2. Havo: drie keuzes, vwo: vier.
+- Onderbouwing 1 en 2 op het werkblad
+- Alleen; eerste twee minuten geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Volgende keuze. Ik kijk mee
 
 <Timer :minuten="13" />
 
 <!--
-SCHRIJVEN 1 (0:15 tot 0:28). Alleen. Ik teken af (mijlpaal 3 en 4 van O3.2) en stel mijn korte vragen. Wie klaar is met twee keuzes, gaat door met de volgende.
+SCHRIJVEN 1 (0:15 tot 0:28). Alleen. Begin pas als controle 1 goed ging. Ik zeg de zes punten: wat (onderbouwing 1 en 2; havo schrijft er in totaal drie, vwo vier), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik; de zinnen schrijf je zelf), het werk (ik teken af; aan het eind lever je dossier en werkblad in) en klaar (de volgende keuze en de rubric). Ik teken af (mijlpaal 3 en 4 van O3.2) en stel mijn korte vragen. Wie klaar is met twee keuzes, gaat door met de volgende.
 Controleer zelf (op het werkblad): staat het model in eigen woorden, heeft de verwachting een getal, staat er wat de test liet zien (ook als hij niet klopt), en staat er wat het betekent?
 Havo: elke keuze vier zinnen. Vwo: ook bij elke keuze wat twee testers niet kunnen zeggen.
-Ik loop eerst langs de leerlingen die mijlpaal 3 of 4 nog niet hebben.
+Ik loop eerst langs de leerlingen die mijlpaal 3 of 4 nog niet hebben. Wie bij controle 1 onder de balk zat, schrijft eerst met mij de eerste onderbouwing. Ik vraag "Wat is je volgende stap?" en bij de uitslag "Hoe controleer je dat?".
 -->
 
 ---
@@ -250,6 +256,6 @@ Uitslag bij vraag 1: 2 van 2 testers vonden Boek zonder te zoeken.
 
 <!--
 AFSLUITING (0:46 tot 0:50). Briefje met naam, inleveren bij de deur. Gegeven voor vraag 1: de uitslag was 2 van 2 testers vonden Boek zonder te zoeken. Vraag 1 toetst doel 1 (een onderbouwing in drie zinnen: de keuze, het model in eigen woorden, de verwachting met uitslag). Vraag 2 toetst doel 2 (de verwachting klopt niet: wat zegt dat over model of ontwerp, wat verander je). Vraag 3 toetst doel 3 (geen percentage, geen andere gebruikers, alleen deze twee personen; een volgende test met meer testers of een meting). Vraag 4 is een reflectie op het hele thema O.
-Na de les lees ik de briefjes. Dit is de laatste les van thema O: wat leerlingen bij vraag 4 meenemen, noteer ik voor mezelf.
+Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 1, dan neem ik in de gesprekken voor het cijfer eerst de uitgewerkte onderbouwing door. Dit is de laatste les van thema O: wat leerlingen bij vraag 4 meenemen, noteer ik voor mezelf.
 Vooruitblik: dit thema is klaar. De vwo-lessen O2.4 (twee versies vergelijken) en O1.5 (mentale modellen) staan apart; wie ze niet krijgt, mist niets voor de eindopdracht.
 -->

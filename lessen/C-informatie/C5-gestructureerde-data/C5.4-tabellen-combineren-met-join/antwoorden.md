@@ -4,7 +4,7 @@ Alle uitkomsten zijn uitgevoerd op `schooldb.sql` (SQLite 3, via Python `sqlite3
 
 ## Opdracht 1
 
-**a.**
+**a.** (T1)
 
 | cijfer_id | leerling_id | vak_id | cijfer | voornaam | naam van het vak |
 | --- | --- | --- | --- | --- | --- |
@@ -13,13 +13,13 @@ Alle uitkomsten zijn uitgevoerd op `schooldb.sql` (SQLite 3, via Python `sqlite3
 | 17 | 7 | 2 | 4,0 | Ravi | Engels |
 | 24 | 7 | 3 | 5,0 | Ravi | Informatica |
 
-**b.** Ravi heeft twee onvoldoendes (Engels 4,0 en Informatica 5,0). Er is één resultaatrij per cijfer, en dus twee voor Ravi.
+**b.** (T1) Ravi heeft twee onvoldoendes (Engels 4,0 en Informatica 5,0). Er is één resultaatrij per cijfer, en dus twee voor Ravi.
 
-**c.** Bijvoorbeeld: "Ik zag leerling_id 3 in cijfers en zocht het getal 3 in de kolom leerling_id van leerlingen; daar staat Daan." Goed is elk antwoord waarin de leerling het nummer in de andere tabel opzoekt. Zeggen "ik zocht de naam" zonder het nummer te noemen: vraag door naar hoe hij wist dat het Daan was.
+**c.** (T1) Bijvoorbeeld: "Ik zag leerling_id 3 in cijfers en zocht het getal 3 in de kolom leerling_id van leerlingen; daar staat Daan." Goed is elk antwoord waarin de leerling het nummer in de andere tabel opzoekt. Zeggen "ik zocht de naam" zonder het nummer te noemen: vraag door naar hoe hij wist dat het Daan was.
 
 ## Opdracht 2
 
-**a.**
+**a.** (T1)
 
 ```sql
 SELECT vakken.naam, cijfers.cijfer
@@ -38,7 +38,7 @@ WHERE leerlingen.voornaam = 'Noor';
 
 4 rijen. Veelgemaakt: `WHERE voornaam = 'Noor'` zonder tabelnaam werkt ook, want `voornaam` bestaat maar in één tabel. Goed, maar leg uit dat de tabelnaam er altijd bij mag.
 
-**b.**
+**b.** (T1)
 
 ```sql
 SELECT leerlingen.voornaam, cijfers.cijfer
@@ -62,7 +62,7 @@ ORDER BY cijfers.cijfer DESC;
 
 8 rijen. Noor en Ravi staan twee keer: ze hebben twee cijfers voor Informatica. De tekst `'Informatica'` staat tussen enkele aanhalingstekens, het cijfer niet.
 
-**c.**
+**c.** (T2)
 
 ```sql
 SELECT vakken.docent, vakken.naam, cijfers.cijfer
@@ -82,7 +82,7 @@ WHERE leerlingen.voornaam = 'Ravi';
 
 ## Opdracht 3
 
-**a.**
+**a.** (T1)
 
 | voornaam | naam |
 | --- | --- |
@@ -92,13 +92,13 @@ WHERE leerlingen.voornaam = 'Ravi';
 
 3 rijen, in elke volgorde. Cijfers van 9 of hoger zijn 9,0 (Noor, Engels), 9,5 (Yara, Informatica) en 9,0 (Lotte, Wiskunde). Fout: ook 8,5 meenemen (dan is `>=` met `>` verward, of 9 met 8,5).
 
-**b.** 32 rijen: 4 onvoldoendes keer 8 leerlingen. Elke onvoldoende staat dan achter elke voornaam, ook achter namen die niets met dat cijfer te maken hebben. De regel `ON cijfers.leerling_id = leerlingen.leerling_id` ontbreekt na `JOIN leerlingen`. Zonder `WHERE` zouden het er 24 keer 8 = 192 zijn. Let op: SQLite geeft hier geen foutmelding. Andere databases soms wel; dat is geen reden om de ON-regel weg te laten.
+**b.** (T2) 32 rijen: 4 onvoldoendes keer 8 leerlingen. Elke onvoldoende staat dan achter elke voornaam, ook achter namen die niets met dat cijfer te maken hebben. De regel `ON cijfers.leerling_id = leerlingen.leerling_id` ontbreekt na `JOIN leerlingen`. Zonder `WHERE` zouden het er 24 keer 8 = 192 zijn. Let op: SQLite geeft hier geen foutmelding. Andere databases soms wel; dat is geen reden om de ON-regel weg te laten.
 
-**c.** De kolom `leerling_id` bestaat in twee tabellen (`cijfers` en `leerlingen`), dus de database weet niet welke je bedoelt. Oplossing: zet de tabelnaam ervoor, `cijfers.leerling_id` of `leerlingen.leerling_id`. Het maakt hier niet uit welke, want de waarden zijn gelijk.
+**c.** (T2) De kolom `leerling_id` bestaat in twee tabellen (`cijfers` en `leerlingen`), dus de database weet niet welke je bedoelt. Oplossing: zet de tabelnaam ervoor, `cijfers.leerling_id` of `leerlingen.leerling_id`. Het maakt hier niet uit welke, want de waarden zijn gelijk.
 
 ## Opdracht 4 (havo)
 
-**a.**
+**a.** (T1)
 
 ```sql
 SELECT vakken.naam, COUNT(*) AS aantal
@@ -115,7 +115,7 @@ GROUP BY vakken.naam;
 
 Biologie komt niet voor: er is geen cijfer met `vak_id` 4, dus geen partner. De volgorde mag anders zijn.
 
-**b.**
+**b.** (T2)
 
 ```sql
 SELECT leerlingen.voornaam, vakken.naam, cijfers.cijfer
@@ -136,7 +136,7 @@ WHERE leerlingen.woonplaats = 'Utrecht' AND cijfers.cijfer >= 8;
 
 6 rijen. De plaats Utrecht heeft Noor, Daan en Lotte; Daan heeft geen cijfer van 8 of hoger.
 
-**c.**
+**c.** (T2)
 
 ```sql
 SELECT vakken.docent, COUNT(*) AS aantal
@@ -157,7 +157,7 @@ Smit (Wiskunde: Daan 4,5 en Milan 5,0). Visser en Bakker hebben elk één onvold
 
 ## Opdracht 5 (vwo)
 
-**a.**
+**a.** (T2)
 
 ```sql
 SELECT vakken.naam, COUNT(cijfers.cijfer_id) AS aantal
@@ -175,9 +175,9 @@ GROUP BY vakken.naam;
 
 `vakken` staat links van `LEFT JOIN`, omdat je alle vakken wilt houden. Zet je `cijfers` links, dan houd je alle cijfers en verandert er niets.
 
-**b.** Biologie krijgt 1 in plaats van 0. `LEFT JOIN` maakt voor Biologie toch een resultaatrij, met lege waarden in de kolommen van `cijfers`. `COUNT(*)` telt rijen, en die ene rij is er. `COUNT(cijfers.cijfer_id)` telt alleen rijen waar die kolom een waarde heeft, en dat is hier nooit.
+**b.** (I) Biologie krijgt 1 in plaats van 0. `LEFT JOIN` maakt voor Biologie toch een resultaatrij, met lege waarden in de kolommen van `cijfers`. `COUNT(*)` telt rijen, en die ene rij is er. `COUNT(cijfers.cijfer_id)` telt alleen rijen waar die kolom een waarde heeft, en dat is hier nooit.
 
-**c.**
+**c.** (I)
 
 ```sql
 SELECT leerlingen.voornaam
@@ -196,13 +196,13 @@ WHERE cijfers.cijfer_id IS NULL;
 
 ## Opdracht 6 (huiswerk)
 
-Controle van de aantallen: 2a 4 rijen, 2b 8, 2c 3, 3a 3, 3b 32, 4a 3, 4b 6, 4c 3, 5a 4, 5c 2. Een afwijkend aantal betekent meestal: een ON-regel met twee verkeerde kolommen, een vergeten ON-regel (te veel rijen) of een vergeten JOIN (een kolom die niet bestaat).
+(T1) Controle van de aantallen: 2a 4 rijen, 2b 8, 2c 3, 3a 3, 3b 32, 4a 3, 4b 6, 4c 3, 5a 4, 5c 2. Een afwijkend aantal betekent meestal: een ON-regel met twee verkeerde kolommen, een vergeten ON-regel (te veel rijen) of een vergeten JOIN (een kolom die niet bestaat).
 
 ## Exit-ticket
 
-1. `cijfers.vak_id = vakken.vak_id` (doel 1). Wie `vakken.vak_id = cijfers.vak_id` schrijft, heeft het ook goed: de volgorde van de twee kanten maakt niet uit.
-2. De regel zegt welke rijen bij elkaar horen: de sleutel in de ene tabel is gelijk aan de sleutel in de andere (doel 2). Niet goed genoeg: "het koppelt de tabellen" zonder te zeggen waaraan je koppelt. Vraag: "Welke kolommen?"
-3. Nee, Fenna zit er niet in. Ze heeft geen cijfers, dus er is geen rij in `cijfers` met haar `leerling_id`: geen partner, geen resultaatrij (doel 3). Vwo: met `LEFT JOIN` blijft ze wel staan, met lege waarden. Wie "ja" zegt: laat de query van slide 11 zien en tel de rijen.
+1. (T1) `cijfers.vak_id = vakken.vak_id` (doel 1). Wie `vakken.vak_id = cijfers.vak_id` schrijft, heeft het ook goed: de volgorde van de twee kanten maakt niet uit. Veelgemaakte fouten: `cijfers.cijfer = vakken.vak_id` (een cijfer met een nummer vergeleken) en `cijfers.vak_id = vakken.naam` (een sleutel met een naam).
+2. (R) De regel zegt welke rijen bij elkaar horen: de sleutel in de ene tabel is gelijk aan de sleutel in de andere (doel 2). Niet goed genoeg: "het koppelt de tabellen" zonder te zeggen waaraan je koppelt. Vraag: "Welke kolommen?"
+3. (T2) Nee, Fenna zit er niet in. Ze heeft geen cijfers, dus er is geen rij in `cijfers` met haar `leerling_id`: geen partner, geen resultaatrij (doel 3). Vwo: met `LEFT JOIN` blijft ze wel staan, met lege waarden. Veelgemaakte fout: "ja, alle leerlingen staan erin" (de leerling kijkt naar `leerlingen` en negeert de JOIN). Wie "ja" zegt: laat de query van slide 11 zien en tel de rijen.
 
 ## Veelgemaakte fouten
 

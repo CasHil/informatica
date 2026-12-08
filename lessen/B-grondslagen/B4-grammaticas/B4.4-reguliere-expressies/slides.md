@@ -38,6 +38,8 @@ VOORKENNIS (0:00 tot 0:03). Ophaalvraag uit B3.3 en B3.4: een woord door een get
 Goed: B (aab). q0 gaat met a naar q1, q1 blijft bij a, dan gaat het met b naar q2, een eindtoestand.
 Wie A of D kiest, begint met b: q0 heeft geen pijl voor b, dus de automaat zit vast en wijst af. Wie C kiest, leest abab: na ab zit je in q2, en q2 heeft geen pijl voor a.
 Zeg erbij: onthoud deze automaat, we komen er aan het eind van de les op terug.
+Dit is een traceervraag: de klas loopt het woord door de automaat.
+Tweede ophaalvraag, mondeling, uit D1.11 (een eerdere unit): "Wat geeft een functie zonder return terug?" Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Goed: None, het niets. Ik heb dit straks nodig bij slide 12, waar fullmatch None geeft als het woord niet past.
 -->
 
 ---
@@ -84,15 +86,17 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een patroon lezen: past dit woord?
-- Een patroon schrijven en testen in Python
-- Een patroon omzetten in een automaat
+- Lezen: past dit woord bij het patroon?
+- Schrijven: een patroon, getest in Python
+- Omzetten: een patroon naar een automaat
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). De doelen komen na het spel: ze hebben zelf ervaren dat een korte regel een heel rijtje woorden beschrijft.
 Waarom dit ertoe doet: in een formulier, een zoekopdracht of een spamfilter wordt elke tekst met zo'n patroon gecontroleerd. En de link met B3: elk patroon is een automaat.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
+Doel 1 controleer ik met controle 1 en 2, doel 2 met controle 3 en 5, doel 3 met controle 4. Alles komt terug op het exit-ticket.
 -->
 
 ---
@@ -117,6 +121,7 @@ clicks: 4
 <!--
 UITLEG stap 1 (0:12 tot 0:16). Eén nieuw idee: een teken ná een letter of groep zegt hoe vaak die er mag staan. Elke klik zet één rij erbij (klik 1 tot 4). Het vraagteken is nieuw: eerst raden wat a? betekent, dan klikken. De ster en de plus kennen ze uit B4.3 (digit* en "0"+ in de regel voor een getal in Python): "Waar zagen jullie deze twee in de vorige les? Wat betekenden ze daar?" Hier betekenen ze hetzelfde. Eén verschil: in BNF staan letterlijke tekens tussen aanhalingstekens, in een patroon niet.
 Hardop denken: "In ba+!? slaat de plus op de a ervoor. Dus: een b, dan een of meer a's. Het vraagteken slaat op het uitroepteken ervoor: mag, hoeft niet."
+Voor elke klik voorspelt de klas bij welke woorden de rij past, en ze letten op wat het teken doet met het stuk ervoor. Na klik 3 verklaart een leerling het verschil tussen ster en plus.
 Klik 4: haakjes maken van een stuk één eenheid. In (ha)+ is ha de eenheid: ha, haha. Zonder haakjes is ha+ een h met daarna een of meer a's: ha, haa, haaa. Dat is wat ik net vroeg bij "Waarom past haa niet?".
 Bewust nog niet erbij: |, [ ] en Python. Die komen straks.
 -->
@@ -223,6 +228,7 @@ def past(patroon, tekst):
 
 <!--
 UITLEG stap 3 (0:21 tot 0:25). Eén nieuw idee: re.fullmatch(patroon, tekst) kijkt of de héle tekst bij het patroon past. Het geeft een resultaat als de tekst past, anders None. Ik zet het in een functie met de naam past, zodat het True of False wordt.
+Ik loop de functie regel voor regel na en noem de waarden hardop: patroon is `ba+!?`, tekst is `baa!`, fullmatch geeft iets terug, dus is not None is True. Haken leerlingen af, dan doe ik één voorbeeld nog eens met de waarden onder elkaar.
 Hardop denken: "import re haalt de bibliotheek erbij, zoals import random in D1.21. fullmatch: het hele woord moet passen, niet een stukje. Past het niet, dan komt er None terug, het niets van een functie zonder return (D1.11). is not None lees je als: er kwam wel iets terug."
 Eerst voorspellen, dan klikken. Klik 1: baa! past: b, a's, uitroepteken. True. Klik 2: janee past niet: ja of nee, niet allebei achter elkaar. False. Hier zeg ik: dat komt door "hele woord". Klik 3: 2025 past bij een of meer cijfers. True.
 Het patroon staat tussen aanhalingstekens; het is gewoon tekst. Er bestaat meer dan fullmatch, maar de andere varianten (zoeken in een tekst) laat ik bewust weg.
@@ -294,6 +300,8 @@ import { baPlus } from './components/automaten'
 <!--
 UITLEG stap 4, vervolg (0:28 tot 0:30). Het patroon uit het spel als automaat. Eerst voorspellen: "Welke pijlen verwacht je? Wat is de eindtoestand?"
 Klik 1: de b is een pijl naar q1. Klik 2: de eerste a is een pijl naar q2; q2 is een eindtoestand, want ba past al. Klik 3: de tweede a is de lus op q2: dat is de plus. Klik 4: het uitroepteken is een pijl naar q3; q3 is ook een eindtoestand (het vraagteken: mag, hoeft niet). Klik 5: geaccepteerd.
+De klas voorspelt de pijlen en let op wat de b, de a, de lus en het uitroepteken worden. Een leerling verklaart waarom q3 ook een eindtoestand is.
+Verbinding: patroon en automaat zijn twee weergaven van dezelfde taal.
 Zeg het verband hardop: elke letter is een pijl, + is een lus, ? is een toestand die ook een eindtoestand is. Daarom herkent een patroon alleen wat een automaat kan. Dat komt in B4.5 (vwo) terug.
 -->
 
@@ -360,14 +368,22 @@ Jij doet, straks bij het zelfstandig werken: opdracht 3b op het werkblad, het pa
 # Nu jij: werk zelfstandig verder op het werkblad
 
 - Havo: opdracht 2 en 3
-- Vwo: opdracht 3, dan 4a tot en met 4c
-- Klaar? Opdracht 4d en 4e
+- Vwo: opdracht 3, 4a, 4b, 4c
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 4d en 4e.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Start alleen als controle 4 en 5 goed gingen; anders loop ik eerst het postcodepatroon deel voor deel na op het bord en kort ik de tijd in tot 7 minuten.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 3 heeft een computer nodig: zet de computers aan voordat ze eraan toe zijn.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4d en 4e).
+Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 3 heeft een computer nodig: zet de computers aan voordat ze eraan toe zijn.
 Huiswerk havo: opdracht 4a tot en met 4c en 5a. Huiswerk vwo: opdracht 2, 4d en 5. Opdracht 6 is extra voor vwo.
 -->
 
@@ -381,9 +397,10 @@ Huiswerk havo: opdracht 4a tot en met 4c en 5a. Huiswerk vwo: opdracht 2, 4d en 
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+Vraag 1: doel 2 (schrijven). Vraag 2: doel 3 (omzetten).
 Antwoord 1 (doel 2): ab*. Ook goed: ab?b? en a|ab|abb. Fout: ab+ (past niet bij a), a*b* (past wel bij b).
 Antwoord 2 (doel 3), bij ab*: q0 heeft een pijl a naar q1; q1 is een eindtoestand met een lus voor b. q0 is geen eindtoestand en heeft geen pijl voor b.
-Ik sorteer de briefjes na de les op vraag 1: wie + en * door elkaar haalt, krijgt het briefje terug met de woorden a en b erbij, die het verschil laten zien.
+Na de les noteer ik per antwoord het percentage. Wie + en * door elkaar haalt, krijgt het briefje terug met de woorden a en b erbij, die het verschil laten zien.
 -->
 
 ---

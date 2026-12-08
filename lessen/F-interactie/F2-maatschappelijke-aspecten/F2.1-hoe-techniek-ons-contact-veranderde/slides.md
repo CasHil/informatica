@@ -28,6 +28,20 @@ VOORKENNIS (0:00 tot 0:03). Iedereen schrijft één middel (bellen, appen, sms, 
 Ik turf op het bord per middel. Verwacht: chat en bellen domineren, brief en telegram komt niet voor.
 Vraag: "Wat deed jouw ouder of grootouder vroeger?" Dat wordt de rode draad: elk middel kwam ergens vandaan.
 Geen goed of fout. Wie niets op heeft, krijgt de beurt bij het turven.
+Tweede vraag mondeling, uit E1.6: "Waarom gaat een bericht in genummerde pakketjes met Aan en Van door een netwerk?" (Aan en Van zeggen waarheen en van wie, het nummer laat de ontvanger de volgorde herstellen en zien welk pakketje mist). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Een tweede leerling herhaalt het antwoord in eigen woorden.
+-->
+
+---
+
+# Twee lessen over techniek en omgang
+
+- F2.1 (vandaag): drie vragen over elk contactmiddel
+- F2.2: wat een feed met je aandacht doet
+- Samen: wat techniek kan, wat mensen ervan maken
+
+<!--
+OVERZICHT (binnen 0:00 tot 0:03, ongeveer 30 seconden). De voorstructurering van de unit Maatschappelijke aspecten: vandaag leren jullie drie vragen waarmee je elk middel beschrijft, en het onderscheid tussen wat de techniek kan en wat mensen ervan maken. In F2.2 gebruiken we dat voor sociale media.
+Ik zeg erbij dat ze vandaag eerst zelf kaarten gaan leggen, voordat de vragen een naam hebben.
 -->
 
 ---
@@ -55,7 +69,7 @@ clicks: 1
 <!--
 ONTDEKKEN ronde 1, onthulling (0:06 tot 0:07). Bij klik 0 staan de namen door elkaar. Voor de klik: "Hoeveel kaarten stonden bij jullie op de goede plek?" (handen).
 Klik: de namen schuiven op plek, het jaartal verschijnt.
-Zeg erbij: jaartallen zijn bij benadering. Het gaat om de volgorde en de afstanden: van brief naar telegram duurde het eeuwen, van sms naar videobellen een paar jaar.
+Waarop de klas let: de afstanden tussen de jaartallen, en welke kaarten ze verkeerd had. Een leerling verklaart waarom zijn volgorde klopte of niet. Zeg erbij: jaartallen zijn bij benadering. Het gaat om de volgorde en de afstanden: van brief naar telegram duurde het eeuwen, van sms naar videobellen een paar jaar.
 Chat is vanaf de jaren negentig op de computer, videobellen vanaf ongeveer 2003; op de telefoon rond 2010. Zie lesplan, Materiaal.
 -->
 
@@ -85,15 +99,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Zes middelen beschrijven met drie vragen
-- Die vragen op een nieuw middel toepassen
-- Een gevolg uitleggen: kan of vinden
+- Beschrijven: zes middelen met drie vragen
+- Bepalen: de drie cijfers voor een nieuw middel
+- Uitleggen: een gewoonte, kan of vinden
 
 </Stagger>
 
 <!--
 DOELEN (0:13 tot 0:14). Ze hebben net zelf kaarten gelegd, dus de drie vragen zijn al bekend. Nu krijgen ze namen: snelheid, bereik, blijvendheid.
 Waarom dit ertoe doet: elk nieuw middel dat jij gebruikt, verandert iets aan hoe mensen met elkaar omgaan. Wie de drie vragen kan stellen, ziet dat bij het volgende middel ook.
+Per doel een werkwoord en hoe je het laat zien: de drie cijfers per middel opschrijven, drie cijfers met een reden voor een nieuw middel opschrijven, en bij een gewoonte zeggen of het kan of vinden is. Dat zijn de criteria voor het exit-ticket.
 Doel 1 wordt gecontroleerd bij CONTROLE 1 tot 3, doel 3 bij CONTROLE 4, doel 2 bij CONTROLE 5. Alle drie komen terug in het exit-ticket.
 -->
 
@@ -253,6 +268,7 @@ Klik 2: "Bereik. Dit gaat naar Sam, één persoon, waar hij ook is. Niveau 2. St
 Klik 3: "Blijvendheid. Het staat in de app, bij Sam en bij Noor, en bij het bedrijf. Sam kan het morgen nog eens horen. Niveau 3, en anders dan bij de telefoon."
 Klik 4: "Wat is nu nieuw? Het is de stem van de telefoon met de blijvendheid van een brief. Sam hoeft er niet bij te zijn."
 Zeg erbij: ik stel steeds dezelfde drie vragen, in dezelfde volgorde. Dat doen jullie zo ook.
+Verbinding: het spraakbericht is de stem van kaart 3 (telefoon) met de blijvendheid van kaart 1 (brief). Waarop de klas let: welk cijfer anders is dan bij de telefoon. Na klik 3 verklaart een leerling waarom blijvendheid hier 3 is.
 -->
 
 ---
@@ -283,15 +299,17 @@ Opmerking: e-mail is al 1971 uitgevonden maar werd pas in de jaren negentig gewo
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht B1, B2 en B3
-- Vwo: opdracht B3 en B4
-- Begin met B1 als e-mail lastig was
+- Havo: B1, B2, B3. Vwo: B3, B4.
+- Alleen; eerste twee minuten geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Opdracht C. Ik kijk mee.
 
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:46). Alleen starten als controle 4 en 5 goed gingen.
-Ik loop eerst langs de tweetallen die bij controle 5 twijfelden.
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 4 en 5 goed gingen.
+Ik zeg de zes punten: wat (de route; begin met B1 als e-mail lastig was), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht C).
+Ik loop eerst langs de tweetallen die bij controle 5 twijfelden. Wie bij controle 4 of 5 onder de balk zat, werkt eerst met mij aan B1. Ik vraag "Hoe controleer je dat je cijfer bij de kaart past?".
 Havo: B1 3 min, B2 3 min, B3 4 min, plus 1 minuut beginnen. Vwo: B3 4 min, B4 6 min, plus 1 minuut beginnen; B2 is huiswerk. Huiswerk: havo wat niet af is (ongeveer 5 minuten), vwo B2 plus wat van B4 niet af is (ongeveer 10 minuten).
 Klaar? Opdracht C op het werkblad.
 -->
@@ -309,7 +327,7 @@ EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Vraag 1 (doel 1): bij de telefoon en bij videobellen, omdat het live gebeurt en er niets overblijft.
 Vraag 2 (doel 2): snelheid 3, bereik 2 of 3 (eis: reden), blijvendheid 1 mits niemand een schermafbeelding maakt, anders 3. Goed is: een cijfer met een reden.
 Vraag 3 (doel 3): een voorbeeld van een gewoonte, met erbij of het wat de techniek kan is of wat mensen ervan maken.
-Ik sorteer de briefjes na de les op vraag 3. Dat bepaalt of F2.2 begint met een extra voorbeeld van "kan" tegenover "gebeurt".
+Vraag 1 meet doel 1, vraag 2 doel 2, vraag 3 doel 3. Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 3, dan begin ik F2.2 met twee zinnen op het bord die de klas sorteert in kan en vinden.
 -->
 
 ---

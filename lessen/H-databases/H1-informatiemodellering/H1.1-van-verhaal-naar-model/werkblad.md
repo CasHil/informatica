@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Alle clubs, personen en gegevens in dit werkblad zijn verzonnen.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Het verhaal van Smash
 
 Volleybalclub Smash uit Zeist heeft acht leden in drie teams. Van elk lid bewaart de club de naam, het geboortejaar en de woonplaats.

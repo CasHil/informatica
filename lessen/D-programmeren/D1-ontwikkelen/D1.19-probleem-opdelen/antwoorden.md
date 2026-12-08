@@ -14,9 +14,9 @@ Een goede klus begint met een werkwoord en zegt wat er moet gebeuren, niet hoe. 
 
 ## Opdracht 1
 
-**a.** Reken het gemiddelde uit, tel de onvoldoendes, bepaal of Sam over is. Andere woorden zijn goed als elke deeltaak één ding doet. "Laat het rapport zien" als vierde deeltaak is ook goed; in deze uitwerking zijn dat de regels met `print` in het hoofdprogramma.
+**a.** (T1) Reken het gemiddelde uit, tel de onvoldoendes, bepaal of Sam over is. Andere woorden zijn goed als elke deeltaak één ding doet. "Laat het rapport zien" als vierde deeltaak is ook goed; in deze uitwerking zijn dat de regels met `print` in het hoofdprogramma.
 
-**b.**
+**b.** (T1)
 
 | naam van de functie | erin (parameters) | eruit (return) |
 | --- | --- | --- |
@@ -28,7 +28,7 @@ Veelgemaakte fout: bij "eruit" schrijven dat de functie iets print. Een functie 
 
 Ook goed bij `is_over`: de lijst met cijfers erin. De functie moet dan zelf het gemiddelde en de onvoldoendes uitrekenen, door de andere twee functies aan te roepen.
 
-**c.**
+**c.** (T1)
 
 ```python
 cijfers = [6.5, 4.5, 7.0, 5.0, 8.0]
@@ -48,7 +48,7 @@ Veelgemaakte fouten: `if is_over(gem, onvoldoendes) == "True":` (`True` is iets 
 
 ## Opdracht 2
 
-**a.**
+**a.** (T1)
 
 ```text
 Gemiddelde: 0
@@ -57,7 +57,7 @@ Onvoldoendes: 0
 
 Het programma draait, met de voorlopige uitkomsten.
 
-**b.**
+**b.** (T1)
 
 1. `7.0` (6 + 8 = 14, gedeeld door 2). Een leerling die 7 schrijft, heeft het goed gerekend; Python laat 7.0 zien omdat `/` altijd een kommagetal geeft (D1.4).
 2. Eén mogelijke oplossing:
@@ -75,7 +75,7 @@ Het programma draait, met de voorlopige uitkomsten.
 
 Veelgemaakte fouten: `return` ingesprongen in de lus zetten (de functie stopt dan na het eerste cijfer: de test geeft 3.0 en het programma print `Gemiddelde: 1.3`); `print` in plaats van `return` (het hoofdprogramma print dan `Gemiddelde: None`); delen door 5 in plaats van door `len(cijfers)` (de test met twee cijfers geeft dan 2.8).
 
-**c.**
+**c.** (T1)
 
 1. `2`. 5,5 zelf is geen onvoldoende: de eis is lager dan 5,5.
 2. Eén mogelijke oplossing:
@@ -99,13 +99,13 @@ Veelgemaakte fouten: `return` ingesprongen in de lus zetten (de functie stopt da
 
 Veelgemaakte fout: `<=` in plaats van `<`. De test met 5.5 erin vangt die fout: hij geeft dan 3.
 
-**d.** Minstens vijf keer: het geraamte, twee keer bij `gemiddelde` (los en het geheel), twee keer bij `tel_onvoldoendes`. Na elke uitvoering weet je dat alles tot daar werkt. Gaat er iets mis, dan zit de fout in het kleine stuk dat je sinds de vorige keer hebt veranderd.
+**d.** (I) Minstens vijf keer: het geraamte, twee keer bij `gemiddelde` (los en het geheel), twee keer bij `tel_onvoldoendes`. Na elke uitvoering weet je dat alles tot daar werkt. Gaat er iets mis, dan zit de fout in het kleine stuk dat je sinds de vorige keer hebt veranderd.
 
 ## Opdracht 3
 
-**a.** Naam: `is_over`. Erin: het gemiddelde en het aantal onvoldoendes. Eruit: `True` of `False`.
+**a.** (T1) Naam: `is_over`. Erin: het gemiddelde en het aantal onvoldoendes. Eruit: `True` of `False`.
 
-**b.**
+**b.** (T1)
 
 ```python
 def is_over(gem, onvoldoendes):
@@ -120,7 +120,7 @@ Onvoldoendes: 2
 Over
 ```
 
-**c.**
+**c.** (T1)
 
 | test | verwacht |
 | --- | --- |
@@ -129,7 +129,7 @@ Over
 | `is_over(5.9, 0)` | `False` (gemiddelde te laag) |
 | `is_over(7.5, 3)` | `False` (te veel onvoldoendes) |
 
-**d.** Eén mogelijke oplossing:
+**d.** (T2) Eén mogelijke oplossing:
 
 ```python
 def is_over(gem, onvoldoendes):
@@ -147,7 +147,7 @@ Veelgemaakte fouten: `gem > 6` (de tweede test geeft dan `False`), `or` in plaat
 
 ## Opdracht 4
 
-**a.** Eén mogelijke boom:
+**a.** (T2) Eén mogelijke boom:
 
 - wachtwoordtest
   - vraag het wachtwoord
@@ -156,7 +156,7 @@ Veelgemaakte fouten: `gem > 6` (de tweede test geeft dan `False`), `or` in plaat
     - kijk of er een cijfer in zit
   - toon de sterkte
 
-**b.**
+**b.** (T2)
 
 | naam | erin | eruit |
 | --- | --- | --- |
@@ -168,7 +168,7 @@ Het wachtwoord vragen en de sterkte tonen zijn elk één regel. Die blijven in h
 
 Let op: de twee kleine functies geven `True` of `False` terug, geen punten. Punten tellen is de klus van `bepaal_sterkte`. Een opdeling waarin de kleine functies 0 of 1 teruggeven, werkt ook.
 
-**c.**
+**c.** (T2)
 
 ```python
 wachtwoord = input("Kies een wachtwoord: ")
@@ -176,7 +176,7 @@ sterkte = bepaal_sterkte(wachtwoord)
 print("Dit wachtwoord is", sterkte)
 ```
 
-**d.**
+**d.** (T2)
 
 ```python
 def is_lang_genoeg(wachtwoord):
@@ -191,7 +191,7 @@ def bepaal_sterkte(wachtwoord):
 
 Met de invoer `kaas` print het programma `Dit wachtwoord is nog niet af`.
 
-**e.**
+**e.** (T2)
 
 ```python
 def is_lang_genoeg(wachtwoord):
@@ -200,7 +200,7 @@ def is_lang_genoeg(wachtwoord):
 
 `print(is_lang_genoeg("kaas"))` geeft `False`, `print(is_lang_genoeg("regenboog"))` geeft `True`.
 
-**f.** Eén mogelijke uitwerking:
+**f.** (T2) Eén mogelijke uitwerking:
 
 ```python
 def heeft_cijfer(wachtwoord):
@@ -227,19 +227,19 @@ Tests: `bepaal_sterkte("kaas")` geeft `zwak`, `bepaal_sterkte("kaas4")` geeft `m
 
 ## Opdracht 5
 
-**a.** Twee van deze drie:
+**a.** (I) Twee van deze drie:
 
 - De functie doet drie dingen (vragen, rekenen, printen). Je hebt "en" nodig om te zeggen wat hij doet.
 - Je kunt hem niet los testen met getallen waarvan je de uitkomst weet: je moet elke keer cijfers intypen en op het scherm kijken.
 - Het gemiddelde komt niet terug als waarde. `is_over` kan er niets mee, en je kunt de functie niet gebruiken voor cijfers die uit een lijst of een bestand komen.
 
-**b.** Het is geen probleem zolang je aan het bouwen bent en weet dat de uitkomst voorlopig is: het doel is dat het programma draait. Het is wel een probleem als je vergeet de functie af te maken: het programma lijkt te werken, maar geeft een fout antwoord. Wat helpt: een uitkomst kiezen die opvalt (zoals de tekst "nog niet af"), een commentaarregel `# VOORLOPIG` erbij zetten, of de tests van tevoren opschrijven: een test met de verwachte uitkomst `False` mislukt zolang de functie voorlopig is.
+**b.** (I) Het is geen probleem zolang je aan het bouwen bent en weet dat de uitkomst voorlopig is: het doel is dat het programma draait. Het is wel een probleem als je vergeet de functie af te maken: het programma lijkt te werken, maar geeft een fout antwoord. Wat helpt: een uitkomst kiezen die opvalt (zoals de tekst "nog niet af"), een commentaarregel `# VOORLOPIG` erbij zetten, of de tests van tevoren opschrijven: een test met de verwachte uitkomst `False` mislukt zolang de functie voorlopig is.
 
-**c.** `is_over(5.9, 0)` en `is_over(7.5, 3)`: met `or` geven die allebei `True`, terwijl `False` verwacht is. Een test waarbij beide voorwaarden waar zijn, kan het verschil tussen `and` en `or` niet zien. Kies tests die verschillende gevallen raken: alles goed, alleen het ene fout, alleen het andere fout, en de grens (precies 6).
+**c.** (I) `is_over(5.9, 0)` en `is_over(7.5, 3)`: met `or` geven die allebei `True`, terwijl `False` verwacht is. Een test waarbij beide voorwaarden waar zijn, kan het verschil tussen `and` en `or` niet zien. Kies tests die verschillende gevallen raken: alles goed, alleen het ene fout, alleen het andere fout, en de grens (precies 6).
 
 ## Opdracht 6
 
-De voorlopige versies:
+(T2) De voorlopige versies:
 
 ```python
 def stel_vraag(vraag):
@@ -305,7 +305,7 @@ Let op: het antwoord moet precies gelijk zijn. `Def` of `8 ` (met een spatie) te
 
 ## Exit-ticket
 
-1. Voorbeeld: tel de prijzen op, vergelijk het totaal met je geld, toon de uitkomst. Goed als er drie deeltaken staan die elk één ding doen en met een werkwoord beginnen. "Vraag de prijzen" als deeltaak is ook goed.
-2. Voorbeeld: `tel_op`. Erin: de lijst met prijzen. Eruit: het totaal (een getal). Of: `is_genoeg`. Erin: het totaal en je geld. Eruit: `True` of `False`. Let op of er bij "eruit" een waarde staat en geen `print`.
-3. Dan kun je het hoofdprogramma meteen uitvoeren (anders krijg je een `NameError`), en kun je daarna één functie tegelijk afmaken en testen terwijl de rest blijft werken.
+1. (T1) Doel 1. Voorbeeld: tel de prijzen op, vergelijk het totaal met je geld, toon de uitkomst. Goed als er drie deeltaken staan die elk één ding doen en met een werkwoord beginnen. "Vraag de prijzen" als deeltaak is ook goed.
+2. (T1) Doel 2. Voorbeeld: `tel_op`. Erin: de lijst met prijzen. Eruit: het totaal (een getal). Of: `is_genoeg`. Erin: het totaal en je geld. Eruit: `True` of `False`. Let op of er bij "eruit" een waarde staat en geen `print`. Veelgemaakte fouten: bij "eruit" een `print` noemen, of bij "erin" niets noemen.
+3. (R) Doel 3. Dan kun je het hoofdprogramma meteen uitvoeren (anders krijg je een `NameError`), en kun je daarna één functie tegelijk afmaken en testen terwijl de rest blijft werken. Veelgemaakte fouten: "dan hoef je minder te typen" of "dan is de functie sneller" (het gaat om een programma dat vanaf het begin draait).
 4. Eigen antwoord. Sorteer hierop voor de start van de volgende les.

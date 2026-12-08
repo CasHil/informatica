@@ -33,7 +33,24 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.2: een variabele is een vakje in het 
 Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken.
 Wie A kiest, verwart wat je ziet met wat er bewaard wordt: print toont, het geheugen bewaart.
 Wie D kiest, ziet Python als plek. Python is een programma dat de computer draait; de waarde staat in het geheugen.
+Tweede vraag mondeling, uit C4.1: "Een byte heeft acht bits. Wat is het grootste getal dat erin past?" (255). Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
 Zeg erbij: "Het geheugen is een onderdeel van de computer dat je kunt aanraken. Vandaag kijken we wat er allemaal nog meer in zit."
+-->
+
+---
+layout: default
+---
+
+# Dit blok bouwt een computer in lagen op
+
+- E1.1: de drie lagen
+- E1.2 en E1.3: in de fysieke laag kijken
+- E1.4 en E1.5: besturingssysteem en vertalen
+- E1.6 tot en met E1.9: netwerk en web
+
+<!--
+OVERZICHT (binnen de drie minuten van het begin, een halve minuut). Dit is de eerste les van unit E1.
+Zeg: "Vandaag leggen we de woorden vast. Daarna kijken we in de onderste laag, dan naar het besturingssysteem en hoe een programma wordt vertaald, en tot slot hoe computers met elkaar praten. Steeds kijken we in lagen."
 -->
 
 ---
@@ -92,15 +109,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Dingen in de drie lagen indelen
-- Uitleggen hoe een actie door de lagen gaat
-- Zeggen welke laag verandert bij een aanpassing
+- Indelen: elk voorbeeld in zijn laag
+- Aanwijzen: de laag tussen Word en chip
+- Bepalen: welke laag verandert bij een aanpassing
 
 </Stagger>
 
 <!--
 DOELEN (0:14 tot 0:15). De doelen komen bewust na de stapel: de leerlingen hebben de lagen net zelf gevonden.
 Waarom dit ertoe doet: bij elk apparaat weet je daarmee waar je moet zoeken als iets niet werkt, en wat je moet vervangen om iets te verbeteren.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria voor het exit-ticket.
 Elk doel komt terug: doel 1 bij de wisbordvraag hierna, doel 2 bij de reis van Opslaan, doel 3 bij de snellere processor, alle drie in het exit-ticket.
 -->
 
@@ -138,6 +156,8 @@ Klik 4: "De chip schrijft de bits. Alleen hier verandert er echt iets in een ond
 Klik 5: "Het antwoord gaat omhoog: gelukt. Eerst naar de logische laag."
 Klik 6: "Dan naar Word. Word laat zien: opgeslagen. Jij hebt van al die lagen niets gemerkt."
 Zeg steeds: "Elke laag praat alleen met de laag onder zich en de laag boven zich."
+De klas let op: welke laag geeft de vraag door, en in welke richting gaat de pijl. Na klik 6 verklaart een leerling (naamstokje) waarom Word nooit rechtstreeks met de chip praat; een tweede leerling zegt het in eigen woorden na.
+Verbinding: dit zijn de rijen van de stapel van slide 5, nu als stappen van één actie.
 -->
 
 ---
@@ -236,12 +256,21 @@ Minder dan 80% goed bij 3 en 5: havo begint opdracht 3 klassikaal (de reis van d
 
 - Havo: opdracht 3 en 4
 - Vwo: opdracht 4 en 5
-- Klaar? Opdracht 6
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 3 en 4 goed gingen (ongeveer 80%).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 6 is huiswerk) en klaar (opdracht 6).
+Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 2. Ik vraag bij opdracht 3 "Wat is je volgende stap?" en bij opdracht 4 "Hoe controleer je dat?".
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Havo: opdracht 3 kost ongeveer 4 minuten, opdracht 4 ongeveer 5. Vwo: opdracht 4 ongeveer 4, opdracht 5 ongeveer 5.
 Opdracht 6 is huiswerk. Alles is op papier, geen computer nodig.
 -->
@@ -259,7 +288,7 @@ Opdracht 6 is huiswerk. Alles is op papier, geen computer nodig.
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Vraag 2 lees ik voor als: "Word slaat een bestand op. Welke laag zit tussen Word en de opslagchip?"
 Antwoorden: 1 bijvoorbeeld processor, Android, WhatsApp (doel 1). 2 de logische laag, het besturingssysteem (doel 2). 3 de fysieke laag (doel 3).
-Ik sorteer de briefjes na de les op vraag 2: wie "geen" of "toepassing" zegt, ziet de reis nog niet. Bij veel foute antwoorden speel ik aan het begin van E1.2 de reis in één minuut opnieuw af.
+Ik sorteer de briefjes na de les op vraag 2 en noteer per antwoord het percentage: wie "geen" of "toepassing" zegt, ziet de reis nog niet. Is minder dan 80% goed bij vraag 2, dan speel ik aan het begin van E1.2 de reis in één minuut opnieuw af.
 -->
 
 ---

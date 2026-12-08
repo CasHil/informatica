@@ -4,7 +4,7 @@ Alle code is uitgevoerd met Python 3 (versie 3.13) en alle uitkomsten zijn daarm
 
 ## Opdracht 1
 
-**a.**
+**a.** (T1)
 
 | aanroep | wordt vervangen door |
 | --- | --- |
@@ -12,7 +12,7 @@ Alle code is uitgevoerd met Python 3 (versie 3.13) en alle uitkomsten zijn daarm
 | `plus_drie(10)` | `13` |
 | `plus_drie(4) * 2` | `7 * 2`, en dat is `14` |
 
-**b.**
+**b.** (T1)
 
 ```python
 def kwadraat(x):
@@ -21,7 +21,7 @@ def kwadraat(x):
 
 `print(kwadraat(3) + kwadraat(4))` wordt `print(9 + 16)` en print `25`. Ook goed: `return x ** 2`.
 
-**c.**
+**c.** (T1)
 
 ```python
 def gemiddelde(a, b):
@@ -30,7 +30,7 @@ def gemiddelde(a, b):
 
 `print(gemiddelde(6, 9))` print `7.5`.
 
-Met `print` in plaats van `return` in de functie komt er dit op het scherm:
+De tweede vraag (T2): met `print` in plaats van `return` in de functie komt er dit op het scherm:
 
 ```text
 7.5
@@ -48,11 +48,11 @@ Veelgemaakte fouten:
 
 ## Opdracht 2
 
-**a.** Niets. De functie geeft 10 terug, maar het programma doet niets met die waarde. Er staat nergens `print`.
+**a.** (T1) Niets. De functie geeft 10 terug, maar het programma doet niets met die waarde. Er staat nergens `print`.
 
-**b.** `10`. De functie print zelf.
+**b.** (T1) `10`. De functie print zelf.
 
-**c.**
+**c.** (T1)
 
 ```text
 10
@@ -61,15 +61,15 @@ None
 
 De functie print 10. Er staat geen `return`, dus op de plek van de aanroep komt `None`. Dat gaat het vakje `antwoord` in en wordt daarna geprint.
 
-**d.** `11`. In `antwoord` zit 10, en `10 + 1` is 11.
+**d.** (T1) `11`. In `antwoord` zit 10, en `10 + 1` is 11.
 
-**e.** Er komt eerst `10` op het scherm en daarna een foutmelding: `TypeError: unsupported operand type(s) for +: 'NoneType' and 'int'`. In `antwoord` zit `None`, en bij niets kun je geen 1 optellen. Met de uitkomst van een functie die print kun je dus niet verder rekenen.
+**e.** (T2) Er komt eerst `10` op het scherm en daarna een foutmelding: `TypeError: unsupported operand type(s) for +: 'NoneType' and 'int'`. In `antwoord` zit `None`, en bij niets kun je geen 1 optellen. Met de uitkomst van een functie die print kun je dus niet verder rekenen.
 
 Veelgemaakte fouten: bij a `10` (de leerling denkt dat `return` ook iets laat zien), bij c twee keer `10` (de leerling denkt dat wat geprint is, ook teruggegeven wordt).
 
 ## Opdracht 3
 
-**a. en c.**
+**a. en c.** (T1)
 
 ```python
 def oppervlakte(lengte, breedte):
@@ -84,7 +84,7 @@ print(omtrek(4, 5))         # 18
 
 Ook goed bij c: `return lengte + lengte + breedte + breedte` of `return 2 * lengte + 2 * breedte`.
 
-**b.**
+**b.** (T1)
 
 ```python
 totaal = oppervlakte(4, 5) + oppervlakte(3, 3)
@@ -93,7 +93,7 @@ print(totaal)
 
 Dit print `29`: de twee aanroepen worden 20 en 9.
 
-**d.** Een goede oplossing:
+**d.** (I) Een goede oplossing:
 
 ```python
 lengte = float(input("Lengte? "))
@@ -106,7 +106,7 @@ De `input()`-regels staan buiten de functies. Dan kun je de functies ook gebruik
 
 ## Opdracht 4
 
-**a.**
+**a.** (T1)
 
 ```python
 def oordeel(cijfer):
@@ -122,20 +122,20 @@ print(oordeel(5.5))    # voldoende
 
 Let op `>=`: met `>` is 5.5 een onvoldoende.
 
-**b.**
+**b.** (T2)
 
 ```text
 groot
 klein
 ```
 
-**c.** Bij `return` stopt de functie meteen. Bij `test(15)` voert Python `return "groot"` uit en verlaat hij de functie. De regel `return "klein"` komt dan niet meer aan de beurt. `return` doet dus twee dingen: een waarde teruggeven en de functie beëindigen.
+**c.** (I) Bij `return` stopt de functie meteen. Bij `test(15)` voert Python `return "groot"` uit en verlaat hij de functie. De regel `return "klein"` komt dan niet meer aan de beurt. `return` doet dus twee dingen: een waarde teruggeven en de functie beëindigen.
 
-**d.** Het programma print `2`. De regel `print("klaar")` wordt nooit uitgevoerd, want hij staat na de `return`.
+**d.** (T2) Het programma print `2`. De regel `print("klaar")` wordt nooit uitgevoerd, want hij staat na de `return`.
 
 ## Opdracht 5
 
-**a.**
+**a.** (T2)
 
 ```text
 dubbel(plus_een(3))
@@ -156,7 +156,7 @@ dubbel(4)
 8
 ```
 
-**b.**
+**b.** (T2)
 
 ```python
 def machine(x):
@@ -165,11 +165,11 @@ def machine(x):
 
 Controle: `machine(2)` is 5, `machine(4)` is 9, `machine(10)` is 21.
 
-**c.** Ja. Eerst plus één en dan verdubbelen geeft bij 3 de uitkomst 8, eerst verdubbelen en dan plus één geeft 7. Bij wiskunde is dat het verschil tussen 2(x + 1) en 2x + 1.
+**c.** (I) Ja. Eerst plus één en dan verdubbelen geeft bij 3 de uitkomst 8, eerst verdubbelen en dan plus één geeft 7. Bij wiskunde is dat het verschil tussen 2(x + 1) en 2x + 1.
 
 ## Opdracht 6
 
-**a.**
+**a.** (T2)
 
 ```python
 def m1(x):
@@ -184,7 +184,7 @@ def m3(a, b):
 
 Controle `m3`: 2 · 2 + 3 = 7, 2 · 1 + 5 = 7, 2 · 4 + 0 = 8. De namen van de parameters mogen anders zijn.
 
-**b.**
+**b.** (T2)
 
 1. Er komt `21.0` op het scherm, en daarna een foutmelding: `TypeError: unsupported operand type(s) for +: 'int' and 'NoneType'`.
 2. `None`. De functie print de btw, maar geeft niets terug.
@@ -199,7 +199,7 @@ Controle `m3`: 2 · 2 + 3 = 7, 2 · 1 + 5 = 7, 2 · 4 + 0 = 8. De namen van de p
 
 ## Opdracht 7
 
-**a. en b.**
+**a. en b.** (T2)
 
 ```python
 import random
@@ -222,19 +222,21 @@ while antwoord != "goed":
 
 `vergelijk(50, 73)` geeft `hoger`: de gok is te laag, dus het geheime getal is hoger.
 
-**c.** De functie beslist alleen. Wat er op het scherm komt, bepaalt het programma dat hem aanroept. Voor een Engelse versie hoef je alleen de regel met `print` aan te passen, de functie blijft gelijk. Zo kun je de functie ook gebruiken in een programma dat helemaal niets print, bijvoorbeeld een dat zelf raadt.
+**c.** (I) De functie beslist alleen. Wat er op het scherm komt, bepaalt het programma dat hem aanroept. Voor een Engelse versie hoef je alleen de regel met `print` aan te passen, de functie blijft gelijk. Zo kun je de functie ook gebruiken in een programma dat helemaal niets print, bijvoorbeeld een dat zelf raadt.
 
 ## Exit-ticket
 
-1. Een goed antwoord:
+1. (T1, doel 1) Een goed antwoord:
 
    ```python
    def drievoud(x):
        return x * 3
    ```
 
-   Wie `print(x * 3)` schrijft, heeft doel 3 nog niet. Dat is waar ik de briefjes op sorteer.
+   Veelgemaakte antwoorden: `print(x * 3)` in plaats van `return` (de leerling ziet het verschil nog niet, doel 3) en `return` niet ingesprongen.
 
-2. `7`. `drievoud(2)` wordt 6, daarna staat er `print(6 + 1)`.
+2. (T1, doel 2) `7`. `drievoud(2)` wordt 6, daarna staat er `print(6 + 1)`. Veelgemaakte antwoorden: 6 (de `+ 1` vergeten) en een foutmelding of `None` (`print` en `return` door elkaar).
 
-3. Goed is elk antwoord met deze kern: `print` zet iets op het scherm (voor de mens), `return` geeft een waarde terug aan het programma, zodat je er verder mee kunt rekenen of hem kunt bewaren.
+3. (R, doel 3) Goed is elk antwoord met deze kern: `print` zet iets op het scherm (voor de mens), `return` geeft een waarde terug aan het programma, zodat je er verder mee kunt rekenen of hem kunt bewaren. Veelgemaakte antwoorden: "ze doen hetzelfde" en "`return` laat het ook zien".
+
+4. Eigen antwoord, geen label. Gebruik deze antwoorden voor de start van D1.12.

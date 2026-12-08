@@ -32,6 +32,7 @@ Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is D: opknappen verandert hoe de code eruitziet, niet wat het programma doet. Vraag 5 van de vijf vragen.
 Wie A of C kiest, noemt wat je bij het opknappen juist verandert. Wie B kiest, denkt dat opknappen korter maken is; het programma mag langer worden.
 Vervolgvraag: "Hoe weet je dat de uitvoer gelijk is gebleven?" Na elke verandering uitvoeren.
+Ophaalvraag uit een eerdere unit (S.2), mondeling: "In S.2 was je robot voor je buur en voerde je zijn stappenplan letterlijk uit. Wat zag jij wat de maker zelf niet zag?" Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 Brug: "Bij een uitbreiding wil je dat er iets bij komt, en dat de rest hetzelfde blijft. Kijk of dat lukt."
 -->
 
@@ -44,7 +45,7 @@ clicks: 3
 <Testbord />
 
 <!--
-ONTDEKKEN (0:03 tot 0:06). CONTROLE 1, zonder norm. Mijn kern: vier tests, alle vier goed in les 2. Mijn eerste uitbreiding: hoofdletters maken niet uit. Ik heb één regel veranderd in tel_spullen. Test 5 is nieuw en goed.
+ONTDEKKEN (0:03 tot 0:06). CONTROLE 1, zonder norm. De klas voorspelt met nummers op het wisbordje en let bij klik 1 op welke test van kleur verandert; een leerling verklaart waarom noor goed gaat en Noor fout. Mijn kern: vier tests, alle vier goed in les 2. Mijn eerste uitbreiding: hoofdletters maken niet uit. Ik heb één regel veranderd in tel_spullen. Test 5 is nieuw en goed.
 "Ik wil door. Welke tests voer ik nu nog uit? Schrijf de nummers op, of schrijf: geen." Alleen, één minuut. Bordjes omhoog. Dan pas klikken.
 Klik 1: alle vijf opnieuw. Test 2 is fout: Noor geeft nu 0. "Die was goed. Ik heb hem stukgemaakt."
 Voor klik 2: "Waarom gaat noor goed en Noor fout?" Een leerling legt uit. Klik 2: links altijd kleine letters, rechts wat de gebruiker typte.
@@ -74,14 +75,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitbreiden zonder iets te breken
-- Opknappen: de uitvoer blijft gelijk
-- Andermans programma testen, een fout melden
+- Toevoegen: vier stappen, alle tests opnieuw
+- Opknappen: noem een verandering, uitvoer gelijk
+- Melden: deed, verwachtte, gebeurde
 
 </Stagger>
 
 <!--
-DOELEN (0:07 tot 0:07.30).
+DOELEN (0:07 tot 0:07.30). Per doel zie je het werkwoord en hoe je het laat zien: dat zijn de criteria, en ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: bijna al het werk aan echte programma's is iets veranderen aan wat al werkt. En je eigen programma test je altijd zoals je het bedoeld hebt. Een ander typt wat jij nooit zou typen.
 -->
 
@@ -135,15 +136,16 @@ Minder dan 80% goed: vorige slide terug, een leerling zegt bij elke stap waarom.
 
 # Bouw je eerste uitbreiding
 
-1. Kopie: werk in een nieuw bestand
-2. Eis en test op je werkblad
-3. Bouwen
-4. Alle tests opnieuw, dan hand omhoog
+- Stap 1 tot 4: ik teken af
+- Tweetal; eerste twee minuten geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Volgende uitbreiding, vier stappen
 
 <Timer :minuten="14" />
 
 <!--
-PRACTICUM, deel 1 (0:13 tot 0:27). Werkblad stap 1 tot en met 4. Stap 1 doet iedereen nu meteen: ik wacht tot elk tweetal een bestand met les3 in de naam open heeft.
+PRACTICUM, deel 1 (0:13 tot 0:27). Werkblad stap 1 tot en met 4.
+Ik zeg de zes punten: wat (stap 1 tot en met 4), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, ander tweetal, ik), het werk (ik teken mijlpaal 4 af) en klaar (de volgende uitbreiding in vier stappen). Stap 1 doet iedereen nu meteen: ik wacht tot elk tweetal een bestand met les3 in de naam open heeft.
 Ik teken eerst mijlpaal 3 af bij wie dat nog moet, in de volgorde van de exit-tickets van vorige les. Wie de kern nog niet af heeft, maakt eerst de kern af.
 Daarna mijlpaal 4: de eis en de test op het werkblad, de kolom "opnieuw getest", twee tests uitvoeren, en een regelvraag aan elk van de twee.
 Veel gezien: twee uitbreidingen tegelijk. "Welke test je het eerst? Zet de andere terug."
@@ -206,15 +208,16 @@ Minder dan 80% goed: de vijf vragen van het werkblad hardop, en bij elke optie "
 
 # Verwerk de meldingen en knap op
 
-1. Herstel wat de testers vonden
-2. Loop de vijf vragen na
-3. Na elke verandering: alle tests
-4. Uitbreiding af? Hand omhoog
+- Stap 6 en 7: ik teken af
+- Eerste twee minuten geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Volgende uitbreiding, vier stappen
 
 <Timer :minuten="7" />
 
 <!--
-PRACTICUM, deel 2 (0:39 tot 0:46). Werkblad stap 6 en 7. Eerst de meldingen: herstellen, een uitbreiding van maken, of laten. Dan opknappen: de namen en het commentaar boven de functies. De rest is huiswerk.
+PRACTICUM, deel 2 (0:39 tot 0:46). Werkblad stap 6 en 7.
+Ik zeg de zes punten opnieuw: wat (stap 6 en 7), hoe (de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, ander tweetal, ik), het werk (ik teken mijlpaal 4 af, de rest is huiswerk) en klaar (de volgende uitbreiding). Eerst de meldingen: herstellen, een uitbreiding van maken, of laten. Dan opknappen: de namen en het commentaar boven de functies. De rest is huiswerk.
 Ik teken mijlpaal 4 af. Wat ik niet haal, teken ik volgende les af tijdens het afronden.
 Opknappen en uitbreiden door elkaar: "Wat verwacht je van de uitvoer na deze verandering: gelijk, of anders?"
 Om 0:44: "Bewaar. Stuur het programma naar je partner. Schrijf je logboek."
@@ -234,6 +237,7 @@ EXIT-TICKET (0:46 tot 0:50). Eerst bewaren en doorsturen. Dan op een briefje, al
 1) Kopie, eis en test, bouwen, alle tests. Een uitbreiding kan iets breken wat al werkte.
 2) Bijvoorbeeld: een naam, een commentaarregel, een constante. Controle: de tests geven nog dezelfde uitkomst.
 3) Wat ik deed, wat ik verwachtte, wat er gebeurde.
+Na de les noteer ik per antwoord het percentage. Is vraag 3 onder de 80% goed, dan laat ik aan het begin van de volgende les één melding met drie delen zien.
 Huiswerk: de meldingen verwerken, opknappen met de vijf vragen, logboek. Havo ongeveer 20 minuten. Vwo ongeveer 35 minuten, met de tweede uitbreiding. Kijk met de tabel van les 1 of je programma aan alle basiseisen voldoet.
 -->
 

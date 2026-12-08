@@ -37,6 +37,23 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.2 en D1.8: een variabele die steeds v
 Iedereen schrijft een letter op het wisbordje, op mijn teken tegelijk omhoog. Daarna klikken.
 Goed is C: 100, 200, 400, 800. Wie A kiest, telt 100 + 200. Wie B kiest, rekent 100 keer 2 keer 3. Wie D kiest, doet er een ronde te veel bij.
 Brug: "Dit patroon, een getal dat steeds uit zichzelf een nieuw getal maakt, gebruiken we de hele les."
+Tweede vraag mondeling, uit D1.3, aan een leerling die ik met een naamstokje kies: "Welk type heeft 0.2?" (een float). Een tweede leerling herhaalt het antwoord. Ik heb dat straks nodig bij groei = 0.2.
+Daarna klik ik door naar het overzicht.
+-->
+
+---
+
+# In vijf lessen bouw je zelf modellen
+
+- Vandaag: een vijver uitrekenen
+- Daarna: een regel uit metingen halen
+- Dan: de tijd in stappen, en toeval
+- Vwo-extra: hoe gevoelig is een model?
+
+<!--
+OVERZICHT (binnen 0:00 tot 0:03, een halve minuut). Ik zeg wat het thema oplevert en hoe de lessen samenhangen.
+Vandaag reken je een vijver uit; de woorden voor wat je doet krijg je pas na de ontdekking. In R1.2 haal je zelf de regel van een model uit metingen. In R1.3 laat je de tijd in stappen lopen, in R1.4 komt toeval erbij. R1.5 is alleen voor vwo en gaat over hoe gevoelig een model is voor zijn instellingen. Elke les gebruikt de woorden van de vorige.
+Dan de overgang: "Eerst vandaag: kunnen we de toekomst van een vijver uitrekenen?"
 -->
 
 ---
@@ -67,6 +84,7 @@ ONTDEKKEN (0:06 tot 0:11). Eén klik per jaar. Eerst vraag ik per jaar: "Wat wor
 Jaar 1 is 150 + 30 - 40 = 140. Elk jaar dezelfde som, met het getal van het jaar ervoor.
 Na jaar 5 vraag ik: "Gaat het goed of fout?" Het neemt steeds sneller af, want er is minder om te groeien.
 Bij jaar 8 komt er -15 uit. Vraag: "Kan dat? Wat betekent het?" De vijver is leeg. De som gaat gewoon door, een min-teken is geen vis.
+Waarop de klas let: welke som elk jaar hetzelfde is. Voor elke klik voorspelt de klas het aantal. Na jaar 8 verklaart een leerling wat -15 betekent.
 Daarna twee vragen. 1: "Hadden we dit ook kunnen proberen met een echte vijver?" Acht jaar wachten en de vijver leegvissen. 2: "Wat was handig aan deze som?" Je weet het antwoord voordat je iets kapotmaakt.
 -->
 
@@ -123,15 +141,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een model uitleggen en een aanname noemen
-- Een simulatie lezen en narekenen
-- Een instelling veranderen en voorspellen
+- Uitleggen wat een model is; aanname noemen
+- Narekenen: aantal vissen na jaar 3
+- Aanwijzen welke regel je verandert
 
 </Stagger>
 
 <!--
 DOELEN (0:15 tot 0:16). De doelen komen bewust na de ontdekking: de klas heeft het idee van een model al zelf gebruikt.
 Waarom dit ertoe doet: wetenschappers en bedrijven testen eerst op de computer wat ze niet zomaar echt kunnen proberen, zoals een vijver, een dijk of een ziekte.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Elk doel komt straks terug: doel 1 bij controle 3, doel 2 bij controle 1 en 4, doel 3 bij controle 2. Alle drie staan ze in het exit-ticket.
 -->
 
@@ -274,7 +293,7 @@ CONTROLE 2 (0:25 tot 0:26). Doel 3. Wisbordjes, tegelijk omhoog. De klas heeft d
 Goed is A: vangst = 30 staat in regel 3. De stap in regel 6 verandert niet, daar staat alleen de naam vangst.
 Wie C kiest, past het model aan in plaats van de instelling. Zeg: "Een andere vraag stellen aan hetzelfde model: alleen de instelling."
 Wie B kiest, verwart de vangst met de jaarteller.
-Minder dan 80% goed: slide 9 nog eens, klik 3 en klik 6: waar komt het getal 40 vandaan?
+Minder dan 80% goed: slide 10 nog eens, klik 3 en klik 6: waar komt het getal 40 vandaan?
 -->
 
 ---
@@ -289,6 +308,7 @@ Begin: vangst 40, begin 150, de lijn zakt naar nul. Vraag: "Welke vangst houdt d
 Klik op 30: de lijn is vlak. Vraag: "Waarom precies 30?" Antwoord: 20% van 150 is 30, de groei en de vangst zijn precies even groot.
 Klik dan op 29 en 31: kleine verschillen in vangst, grote verschillen na 20 jaar. Dit is een kantelpunt.
 Klik op 20: de lijn schiet de lucht in (2017 vissen). Laat de klas dit zien en ga naar de volgende vraag.
+Waarop de klas let: de lijn bij vangst 30, 29 en 31. Een leerling verklaart waarom het precies 30 is.
 Zet daarna begin op 100 met vangst 30: nu zakt het. Zelfde instelling, andere uitkomst. Dit komt terug in opdracht 3.
 -->
 
@@ -306,7 +326,7 @@ Goed is B: een aanname die niet klopt. De computer rekent precies uit wat wij he
 Wie A kiest, geeft de computer de schuld. Zeg: "Hij doet precies wat de regel zegt. Als de uitkomst gek is, kijk je naar de aannames."
 Wie C of D kiest, zoekt de fout in de instelling. De instelling is niet fout: het model heeft geen grens.
 Vervolgvraag, mondeling, voor wie sneller is: "Hoe zou je die aanname veranderen?" Dat is werkblad opdracht 5 (vwo).
-Minder dan 80% goed: terug naar de vier aannames op slide 5, en vraag welke hier meespeelt.
+Minder dan 80% goed: terug naar de vier aannames op slide 6, en vraag welke hier meespeelt.
 -->
 
 ---
@@ -340,16 +360,23 @@ Minder dan 80% goed: jaar 3 nog eens samen, met de drie stappen apart: groei uit
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2a, 2b en 3a
-- Vwo: opdracht 2, 3a, dan 3b
-- Opdracht 1 eerst afmaken
-- Thuis: opdracht 4
+- Havo: 2a, 2b, 3a
+- Vwo: 2, 3a, 3b
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Eerst opdracht 1 afmaken. Klaar? Opdracht 6. Thuis: opdracht 4.
+
+</div>
 
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:45). Alleen starten als controle 4 voor ongeveer 80% goed ging; anders eerst jaar 4 van opdracht 1 klassikaal.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 2 (de kassa) is op papier; geen computer nodig.
+ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 4 voor ongeveer 80% goed ging; anders doe ik eerst jaar 4 van opdracht 1 klassikaal.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 4 doe je thuis) en klaar (opdracht 6).
+Wie bij controle 4 onder de balk bleef, werkt eerst met mij aan opdracht 1. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?". Opdracht 2 (de kassa) is op papier; geen computer nodig.
 Huiswerk: opdracht 4 (typen, draaien, drie proeven; ongeveer 15 minuten). Vwo: opdracht 5, ongeveer 15 minuten extra.
 Klaar? Opdracht 6.
 -->
@@ -366,7 +393,7 @@ Klaar? Opdracht 6.
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1. een nagebouwd stukje werkelijkheid met alleen wat je vraag nodig heeft, plus een van de vier aannames (precies 20%, precies 40, genoeg eten en ruimte, geen ziekte of weer). 2. 100 + 50 - 40 = 110. 3. Regel 2 (groei = 0.1).
-Doel 1 is vraag 1, doel 2 vraag 2, doel 3 vraag 3. Ik sorteer de briefjes na de les op vraag 2: dat bepaalt of R1.2 begint met een extra rekenronde.
+Doel 1 is vraag 1, doel 2 vraag 2, doel 3 vraag 3. Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan reken ik aan het begin van R1.2 eerst één vijverronde op het bord voor.
 -->
 
 ---

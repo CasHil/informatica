@@ -40,6 +40,7 @@ Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is B: de parameter speler is een tweede naamkaartje aan de dictionary van noor. De functie verandert via dat kaartje de inhoud.
 Wie A kiest, denkt dat de functie een kopie krijgt. Wie C kiest, telt twee keer af. Wie D kiest, denkt dat een functie niet bij een dictionary van het hoofdprogramma kan.
 Vervolgvraag: "Bij welk ding hoort de functie raak?" Bij een speler. "Waar zie je dat aan?" Aan de parameter.
+Tweede vraag mondeling, uit C5.1 (een eerdere unit): "Een tabel met leerlingen is een lijst van dictionaries. Wat is dan een rij, en wat is een kolom?" Een rij is één dictionary, dus één ding. Een kolom is één sleutel, dus één eigenschap. Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 Minder dan 80% goed: de kaart van Noor op het bord met twee naamkaartjes, noor en speler.
 -->
 
@@ -118,14 +119,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Objecten maken van een klasse
-- Een methode schrijven en self aanwijzen
-- Voorspellen wat twee objecten doen
+- Maken: de regel voor een object schrijven
+- Schrijven: een methode, en self aanwijzen
+- Voorspellen: de uitvoer met twee objecten
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). De doelen komen bewust na het ontdekken: de klas heeft de maker en de gedeelde parameter dan zelf gevonden.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij de controlemomenten en het exit-ticket op terug.
 Waarom dit ertoe doet: in het practicum had bijna iedereen dingen met eigenschappen en losse functies. In een groter programma raakt dat uit elkaar. Een klasse zet gegevens en functies op één plek. En alles met een punt (append, lower, write) blijkt zo te werken.
 -->
 
@@ -170,7 +172,7 @@ const paren = [
 
 <!--
 UITLEG stap 1 (0:12 tot 0:15). Eén nieuw idee: een klasse is de maker en de functies onder één naam. Links het programma van de klas, rechts hetzelfde als klasse.
-Voor elke klik: "Welke regels rechts horen hierbij?" Dan klikken en de zin zeggen (lesplan).
+Voor elke klik: "Welke regels rechts horen hierbij?" De klas voorspelt, dan klik ik en zeg ik de zin (lesplan). Waar de klas op let: welke regels links en rechts hetzelfde doen. Na de laatste klik verklaart een leerling in eigen woorden wat er is veranderd en wat niet.
 Woorden: de mal heet een klasse. Een ding dat je ermee maakt, heet een object. Een eigenschap van een object heet een attribuut.
 Hoe Python dit uitvoert, komt op de volgende slide. Hier alleen: het is hetzelfde, anders opgeschreven.
 Loopt de les uit: klik 3 en 4 doorklikken met "dit komt zo".
@@ -209,7 +211,7 @@ const stappenA = [
 UITLEG stap 2 en VOORDOEN, hardop denken (0:15 tot 0:19). Eén nieuw idee: bij het maken van een object maakt Python een lege kaart en vult __init__ hem via self.
 Ik speel de computer, één klik per denkstap, de zinnen staan in het lesplan. Vaste vraag: "Aan welke kaart hangt self?"
 Klik 3: ik geef één waarde mee en er zijn twee parameters. self vult Python zelf in.
-Voor klik 7: "Wat komt er nu bij?" Eerst voorspellen, dan klikken.
+Voor klik 7: "Wat komt er nu bij?" Eerst voorspellen, dan klikken. Waar de klas op let: aan welke kaart hangt self? Na klik 8 verklaart een leerling waarom daan een eigen kaart krijgt.
 Na klik 6: __init__ geeft niets terug. Python maakt de kaart en geeft hem zelf af.
 Woorden: de kaart is een object, een regel op de kaart een attribuut.
 -->
@@ -273,9 +275,10 @@ const stappenB = [
 
 <!--
 UITLEG stap 3 en VOORDOEN, hardop denken (0:21 tot 0:25). Eén nieuw idee: bij een aanroep van een methode wordt het object voor de punt self.
-Vaste vraag bij elke aanroep: "Wie staat er voor de punt?"
+Vaste vraag bij elke aanroep: "Wie staat er voor de punt?" De klas zegt het voor ik klik. Waar de klas op let: aan welke kaart hangt self, en welke kaart verandert?
 Klik 4: de haakjes zijn leeg, en toch heeft raak een parameter. Die krijgt het object voor de punt.
-Na klik 7: "Ik typ nu daan.raak(). Aan welke kaart hangt self dan?" Aan die van daan. "En raak(noor)?" Een NameError: de naam raak bestaat alleen in de klasse.
+Na klik 7 verklaart een leerling waarom de kaart van daan niet is veranderd.
+Daarna: "Ik typ nu daan.raak(). Aan welke kaart hangt self dan?" Aan die van daan. "En raak(noor)?" Een NameError: de naam raak bestaat alleen in de klasse.
 -->
 
 ---
@@ -349,13 +352,21 @@ Minder dan 80% goed: 1c samen op het bord met twee kaarten, zelfstandig werken i
 
 - Basisroute: opdracht 2, dan 3a
 - Verdiepingsroute: 3a, 3b, dan 5a
-- Klaar? Opdracht 7
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 7. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 2 en 4 goed gingen.
-Opdracht 2 is op papier, opdracht 3 en 5 op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 2 en 4 goed gingen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Opdracht 2 is op papier, opdracht 3 en 5 op de computer. Wie bij controle 2 of 4 twijfelde, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Veel gezien: self vergeten als eerste parameter, saldo zonder self. ervoor, __init__ met één streepje, een methode die niet is ingesprongen onder class. Mijn vraag: "Van welke rekening is dit saldo?"
 Huiswerk: basisroute 3b, 3c en 4 (ongeveer 30 minuten), verdiepingsroute 3c, 4, 5b, 5c en 6 (ongeveer 40 minuten). Opdracht 4 heeft iedereen nodig voor D1.27.
 -->
@@ -392,6 +403,7 @@ class Hond:
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1: bo = Hond("Bo"). 2: self.trucs = self.trucs + 1, en self is het object van bo. 3: 0.
 Ik sorteer de briefjes na de les op vraag 2. Wie self nog niet als één object ziet, krijgt bij de ophaalvraag van D1.27 als eerste de beurt.
+Na de les noteer ik per antwoord het percentage: vraag 1 goed of fout, vraag 2 goed, zonder self. of "alle honden", vraag 3 de 0, de 2 of anders. Is minder dan 80% goed bij vraag 2, dan stel ik aan het begin van D1.27 de vervolgvraag over self eerst aan de leerlingen die hier vastliepen.
 -->
 
 ---

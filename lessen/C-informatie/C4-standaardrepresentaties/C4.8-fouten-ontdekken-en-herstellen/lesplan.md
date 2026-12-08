@@ -18,13 +18,13 @@ Aanname over de buren: ik neem aan dat C4.4 de ASCII-code laat zien met A is 65,
 
 Aan het eind van deze les kan de leerling:
 
-1. een pariteitsbit (even pariteit) bij een rij bits berekenen en controleren, en uitleggen dat één omgevallen bit wordt ontdekt en twee niet;
-2. in een rooster van bits met pariteit per rij en per kolom een omgevallen bit vinden en herstellen, en zeggen wanneer dat niet kan;
-3. het controlegetal van een EAN-13 uitrekenen (gewichten 1 en 3) en daarmee beslissen of een nummer kan kloppen.
+1. een pariteitsbit (even pariteit) bij een rij bits **berekenen** (toepassen). Je laat het zien door bij 1000101 het pariteitsbit te geven en te zeggen waarom twee omgevallen bits niet worden ontdekt;
+2. een omgevallen bit in een rooster van bits met pariteit per rij en per kolom **herstellen** (toepassen). Je laat het zien door bij rij 2 en kolom 4 oneven de foute kaart aan te wijzen en te zeggen wanneer herstellen niet kan;
+3. het controlegetal van een EAN-13 **uitrekenen** (gewichten 1 en 3) (toepassen). Je laat het zien door het controlegetal van 200846195372 uit te rekenen en te zeggen of een nummer kan kloppen.
 
 Waarom dit ertoe doet: bits kantelen onderweg echt, door storing, een krasje op een schijf of een typfout. Zonder controle merkt niemand het. Met één extra bit zie je dat er iets mis is, met een slim rooster zie je ook waar, en zo werkt ook de streepjescode in de winkel.
 
-De doelen komen op slide 7, na de kaartentruc. Dat is een bewuste keuze: de leerlingen ontdekken eerst zelf dat elke rij en kolom een even aantal zwarte kaarten heeft, daarna geef ik het een naam en zeg ik wat ze ermee gaan kunnen.
+De doelen komen op slide 7, na de kaartentruc. Dat is een bewuste keuze: de leerlingen ontdekken eerst zelf dat elke rij en kolom een even aantal zwarte kaarten heeft, daarna geef ik het een naam en zeg ik wat ze ermee gaan kunnen. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -46,7 +46,9 @@ De doelen komen op slide 7, na de kaartentruc. Dat is een bewuste keuze: de leer
 | 0:45 | Afsluiting | 20 | Deelt het exit-ticket uit | Vult briefje in |
 | 0:49 | Vooruitblik | 21 | Zegt wat fouten vangen kost | Luistert |
 
-Tijdsom: 3 + 4 + 3 + 1 + 1 + 4 + 2 + 3 + 2 + 4 + 3 + 5 + 10 + 4 + 1 = 50 minuten.
+Totale tijd: 3 + 4 + 3 + 1 + 1 + 4 + 2 + 3 + 2 + 4 + 3 + 5 + 10 + 4 + 1 = 50 minuten.
+
+Het langste stuk uitleg achter elkaar is stap 1 op slide 8: 4 minuten, met een voorspelling van de klas bij elke klik.
 
 Loopt de les uit: laat slide 14 (de voorspelling over de kassa) vervallen en ga direct naar slide 15, en doe op slide 18 alleen nummer 1 en 3. Kort het zelfstandig werken in tot 8 minuten. Controle 2 (de grens van pariteit) sla ik niet over: het is de enige controle op het tweede deel van doel 1. Sla het exit-ticket nooit over.
 
@@ -57,6 +59,7 @@ Loopt de les uit: laat slide 14 (de voorspelling over de kassa) vervallen en ga 
 - Goed antwoord: C. 01000011 is 64 + 2 + 1 is 67, en 67 is C.
 - Wie B kiest, telt gewoon 1 bij 65 op en ziet niet dat 66 (01000010) twee bits is die veranderen.
 - Wie D kiest, telt 3 op. Wie A kiest, ziet geen verandering.
+- Tweede vraag, mondeling, uit D1.4: "Wat geeft `7 % 2`, en wat zegt dat over het getal?" Eén: het getal is oneven. Dat heb ik straks nodig bij even en oneven. Noemt een leerling 3 of 3,5, dan rekent die nog met delen in plaats van met de rest; ik laat het op het bord zien en let bij slide 9 extra op die leerling.
 - Vervolg, mondeling: "Draait het laatste bit om, dan is het 64, een @." Laat dat even bezinken.
 
 Dit is ook het antwoord op de vraag waarmee C4.7 sloot.
@@ -71,6 +74,8 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 1 | 8 | Eén pariteitsbit bij één rij ziet één fout en geen twee | Oneven pariteit |
 | 2 | 11 | Pariteit in twee richtingen wijst de plek aan en herstelt | Hamming-code |
 | 3 | 15 | Het controlegetal van een EAN-13 vangt typfouten | Andere controlegetallen, modulo 11 |
+
+**Verbinding:** op slide 11 zeg ik dat het rooster de pariteitsbit van slide 8 is, nu in twee richtingen (van één rij naar een rooster), en op slide 15 dat het controlegetal hetzelfde idee is voor cijfers in plaats van bits.
 
 **Ontdekken (slide 3 tot en met 5, 8 minuten).**
 
@@ -107,7 +112,7 @@ Vanaf klik 3 laat ik de klas de zin zeggen: "Welke rij is oneven? Welke kolom is
 
 ## Begeleide inoefening en controle van begrip
 
-Zes controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Zes controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje; een goed antwoord laat ik door een tweede leerling in eigen woorden herhalen. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -131,23 +136,32 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 19, 10 minuten.** Alleen starten als moment 3, 5 en 6 goed gingen. Anders eerst opdracht 2a klassikaal en het zelfstandig werken inkorten tot 8 minuten.
+**Slide 19, 10 minuten.** Begin pas als moment 3, 5 en 6 goed gingen. Anders eerst opdracht 2a klassikaal en het zelfstandig werken inkorten tot 8 minuten.
+
+De instructie telt mee in de tien minuten en staat ook op de slide:
+
+- Wat: havo opdracht 2a, 2b, 2c, 3b en 3c; vwo opdracht 3b, 3c, 2c, 4a en 4b. Twijfel je over pariteit, begin dan met opdracht 1.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: tien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 6, als de computer er staat.
 
 Budget per opdracht (alles op papier, de computer opstarten zou al 3 minuten kosten):
 
-| Opdracht | Inhoud | Minuten | Havo | Vwo |
-| --- | --- | --- | --- | --- |
-| 1 | Pariteitsbit berekenen en controleren (a tot en met d) | 3 | wie moment 1 lastig vond | overslaan |
-| 2a, 2b | Een fout zoeken en herstellen in een rooster | 4 | in de les | huiswerk |
-| 2c | Twee fouten in één rij: wat zie je? | 2 | in de les | in de les |
-| 3a | Controlegetal van drie nummers | 0 | al gedaan in de begeleide inoefening | al gedaan in de begeleide inoefening |
-| 3b, 3c | Nummers controleren, een typfout opsporen | 4 (vwo 3) | in de les | in de les |
-| 4a, 4b | Welke fouten vangt het controlegetal wel en niet | 5 | extra | in de les |
-| 4c | ISBN-13 uitrekenen | 2 | extra | huiswerk |
-| 5 | Wat kost het om fouten te vangen | 6 | extra | huiswerk |
-| 6 | Python: pariteit en controlegetal | 15 | extra | extra |
+| Opdracht | Soort | Inhoud | Minuten | Havo | Vwo |
+| --- | --- | --- | --- | --- | --- |
+| 1 | vastzetting | Pariteitsbit berekenen en controleren (a tot en met d) | 3 | wie moment 1 lastig vond | overslaan |
+| 2a, 2b | vastzetting | Een fout zoeken en herstellen in een rooster | 4 | in de les | huiswerk |
+| 2c | verdieping | Twee fouten in één rij: wat zie je? | 2 | in de les | in de les |
+| 3a | demo | Controlegetal van drie nummers | 0 | al gedaan in de begeleide inoefening | al gedaan in de begeleide inoefening |
+| 3b, 3c | vastzetting | Nummers controleren, een typfout opsporen | 4 (vwo 3) | in de les | in de les |
+| 4a, 4b | verdieping | Welke fouten vangt het controlegetal wel en niet | 5 | extra | in de les |
+| 4c | vastzetting | ISBN-13 uitrekenen | 2 | extra | huiswerk |
+| 5 | verdieping | Wat kost het om fouten te vangen | 6 | extra | huiswerk |
+| 6 | synthese | Python: pariteit en controlegetal | 15 | extra | extra |
 
-Totaal in de les: havo 2a en 2b (4), 2c (2), 3b en 3c (4) = 10 minuten, plus 3a gedaan tijdens de begeleide inoefening. Vwo 3b en 3c (3), 2c (2), 4a en 4b (5) = 10 minuten. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Totaal in de les: havo 2a en 2b (4), 2c (2), 3b en 3c (4) = 10 minuten, plus 3a gedaan tijdens de begeleide inoefening. Vwo 3b en 3c (3), 2c (2), 4a en 4b (5) = 10 minuten. Wie bij moment 3, 5 of 6 onder de balk zat, werkt na de extra opgave eerst met mij aan opdracht 1 (vwo: 2a), de makkelijkste, en gaat daarna zelfstandig verder. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 1 en 2 vraag ik "Wat is je volgende stap?", bij 3 en 4 "Hoe controleer je dat?".
 
 Huiswerk, ongeveer 12 minuten havo (wat van opdracht 2 en 3 nog niet af is) en 15 minuten vwo (opdracht 2a, 2b, 4c en 5). Opdracht 6 is extra voor wie een computer heeft.
 
@@ -160,7 +174,7 @@ Huiswerk, ongeveer 12 minuten havo (wat van opdracht 2 en 3 nog niet af is) en 1
 3. Wat is het controlegetal van 200846195372? (doel 3, antwoord: 7, de som is 103)
 4. Wat snap je nog niet?
 
-Na de les sorteer ik de briefjes op vraag 3. Bij veel fouten geef ik de klas extra oefening mee als huiswerk.
+Na de les noteer ik per vraag het percentage: goed … %, fout … %. Bij vraag 3 let ik op 3 (alleen het laatste cijfer van de som genomen) en 0 (de som voor een tiental aangezien). Is minder dan 80% goed bij vraag 3, dan geef ik de klas extra oefening mee als huiswerk en reken ik aan het begin van de volgende les één nummer samen met de klas uit.
 
 Slide 21 is de vooruitblik (1 minuut): fouten vangen kost bits. Eén extra bit ontdekt een fout, een rooster van extra bits herstelt hem. Hoe meer je wilt controleren, hoe meer extra bits. In C5.1 gaan we over naar tabellen en hun verbanden.
 
@@ -173,22 +187,28 @@ Slide 21 is de vooruitblik (1 minuut): fouten vangen kost bits. Eén extra bit o
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Pariteit ziet alle fouten | Antwoord A bij moment 2 | Slide 8, klik 5: twee fouten heffen elkaar op |
-| Een pariteitsbit herstelt de fout | Zegt "dan draai je het bit om" bij één rij | Slide 8, klik 4: hij weet niet welk bit |
-| Even pariteit betekent dat de pariteitsbit 0 is | Schrijft altijd 0 erbij | Slide 8, klik 2: bij vijf enen is het bit 1, het gaat om het totaal |
-| Het controlegetal is een gewone som van de cijfers | Laat de gewichten weg | Slide 17: bij verwisselen blijft de gewone som gelijk, maar de gewogen som niet |
-| Het controlegetal 0 mag niet | Schrijft 10 | Slide 18, nummer 2: bij een som van 70 is het controlegetal 0 |
-| Twee fouten herstel je met pariteit in twee richtingen | Antwoord B bij moment 4 | Slide 13: vier kruispunten, welke twee? |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Pariteitsbit | pariteitsbit | Een extra bit dat het aantal enen even maakt | 1 bij 1101011 | De som van de bits |
+| Herstellen | herstellen | De plek van de fout vinden en die kaart terugdraaien | Rij 3 en kolom 4 oneven | Alleen weten dat er iets mis is |
+| Controlegetal | controlegetal | Het laatste cijfer van een EAN-13, dat de rest controleert met gewichten 1 en 3 | 7 bij 200319758264 | De gewone som van de cijfers |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Pariteit ziet alle fouten | Antwoord A bij moment 2 | De klas eerst laten voorspellen wat er bij twee fouten gebeurt (slide 8, klik 5) | Slide 8, klik 5: twee fouten heffen elkaar op | Hypothese |
+| Een pariteitsbit herstelt de fout | Zegt "dan draai je het bit om" bij één rij | Bij klik 4 de klas laten zeggen of de ontvanger weet welk bit | Slide 8, klik 4: hij weet niet welk bit | Hypothese |
+| Even pariteit betekent dat de pariteitsbit 0 is | Schrijft altijd 0 erbij | Bij elke rij eerst de enen tellen, dan pas het bit kiezen | Slide 8, klik 2: bij vijf enen is het bit 1, het gaat om het totaal | Hypothese |
+| Het controlegetal is een gewone som van de cijfers | Laat de gewichten weg | Bij elk nummer eerst de gewichten 1 en 3 eronder zetten | Slide 17: bij verwisselen blijft de gewone som gelijk, maar de gewogen som niet | Hypothese |
+| Het controlegetal 0 mag niet | Schrijft 10 | Bij een som van 70 hardop zeggen dat 70 al een tiental is | Slide 18, nummer 2: bij een som van 70 is het controlegetal 0 | Hypothese |
+| Twee fouten herstel je met pariteit in twee richtingen | Antwoord B bij moment 4 | De klas eerst laten voorspellen hoeveel kruispunten er zijn | Slide 13: vier kruispunten, welke twee? | Hypothese |
 
 ## Materiaal
 
-- Unplugged-alternatief: [Fouten opsporen](https://www.informaticaunplugged.nl/de-werkvormen/fouten-opsporen/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-SA 4.0, ongeveer 15 minuten). Gebruik: het ontbrekende cijfer van EAN-13-barcodes berekenen (controlecijfer). Haal de PowerPoint en het werkblad van de site; ze staan bewust niet in deze map.
-- Unplugged-alternatief: [Magische bits](https://www.informaticaunplugged.nl/de-werkvormen/magische-bits/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-NC-SA 4.0, ongeveer 20 minuten). Gebruik: pariteitsraster met tweekleurige plakbriefjes; de docent vindt het omgedraaide briefje. Haal de PowerPoint en het werkblad van de site; ze staan bewust niet in deze map.
+- Unplugged-alternatief: [Fouten opsporen](https://www.informaticaunplugged.nl/de-werkvormen/fouten-opsporen/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-SA 4.0, ongeveer 15 minuten). Gebruik: het ontbrekende cijfer van EAN-13-barcodes berekenen (controlecijfer), dient doel 3. Haal de PowerPoint en het werkblad van de site; ze staan bewust niet in deze map.
+- Unplugged-alternatief: [Magische bits](https://www.informaticaunplugged.nl/de-werkvormen/magische-bits/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-NC-SA 4.0, ongeveer 20 minuten). Gebruik: pariteitsraster met tweekleurige plakbriefjes; de docent vindt het omgedraaide briefje, dient doel 2. Haal de PowerPoint en het werkblad van de site; ze staan bewust niet in deze map.
 - Deck: `slides.md` in deze map (`npm run les -- C4.8` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, briefjes voor het exit-ticket. Voor slide 3 en 4 mag je een rooster van 6 bij 6 met muntjes of kaarten op het bord leggen.
+- Wisbordjes en stiften, briefjes voor het exit-ticket. Doel: bij elk controlemoment antwoordt iedereen (doel 1, 2 en 3). Voor slide 3 en 4 mag je een rooster van 6 bij 6 met muntjes of kaarten op het bord leggen.
 - Slide 4 is interactief (klik op een kaart, knoppen) en hangt niet aan het kliknummer. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
 - Bron controlegetal: GS1, de berekening van het controlegetal van een GTIN-13 (EAN-13): de cijfers van links naar rechts afwisselend met 1 en 3 vermenigvuldigen, optellen, en het controlegetal is wat nodig is tot het volgende tiental. Het ISBN-13 van boeken gebruikt dezelfde berekening. Controle: 978030640615 geeft 7, wat overeenkomt met het gepubliceerde voorbeeld ISBN 978-0-306-40615-7 (nakijken op gs1.org).
 - Alle nummers in de les beginnen met 200: dat bereik wordt volgens GS1 gereserveerd voor intern gebruik in winkels, dus een nummer in deze les hoort niet bij een echt product (nakijken: gs1.org, bereik 200 tot en met 299).

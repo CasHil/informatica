@@ -34,6 +34,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit O3.1: computer spelen.
 Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is B. Wie A kiest, legt uit en bederft de test. Wie C kiest, merkt nooit dat de knop niet te vinden is. Wie D verandert het prototype tijdens de test.
 Vervolgvraag: "Wat is het verschil tussen een tik zonder scherm en een tester die vastloopt?" (zonder scherm: het prototype is onaf; vastlopen: het ontwerp is onduidelijk). Beide zijn waarnemingen.
+Tweede vraag mondeling, uit O2.1 (een eerdere unit): "Waarom laat je een tester hardop denken?" (zodat je hoort wat hij verwacht en waar hij twijfelt). Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 Brug: "Vandaag doen jullie het hele rondje: ontwerpen, testen en verbeteren, in vijftig minuten."
 -->
 
@@ -50,6 +51,7 @@ ONTDEKKEN (0:03 tot 0:06). Studieplek is een verzonnen app: je boekt een plek vo
 Voor de eerste klik: wisbordje, schrijf A, B of C en één modelwoord waarom (Fitts, Hick, contrast, kleur, geheugen). Ik tel de verdeling op het bord.
 Klik 1, 2, 3: de uitslag van een verzonnen test met vier testers, per keuze met de ernst. Na elke klik vraag ik: "Wie had dit verwacht?" Handen omhoog.
 Klik 4: "Wie een verwachting had, kon zien of die klopte. Maar niemand had hem opgeschreven. Dan kan iedereen achteraf zeggen dat hij het wist." Dat is het idee van vandaag: de verwachting staat vóór de test op papier.
+De klas let op wie een verwachting had en of daar een getal bij hoorde. Na klik 4 verklaart een leerling waarom niemand kon zien wie gelijk had.
 Let op: de getallen zijn verzonnen; ik zeg dat. Ze laten niet zien dat Fitts klopt, alleen hoe je een verwachting toetst.
 -->
 
@@ -61,14 +63,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Bij een ontwerpkeuze een model en verwachting noemen
-- Een prototype laten testen en waarnemen
-- Uitslag omzetten in verbeterpunten en versie 2
+- Formuleren: model en verwachting bij een keuze
+- Uitproberen: test zonder aanwijzing, zonder oordeel
+- Omzetten: uitslag naar verbeterpunten en versie 2
 
 </Stagger>
 
 <!--
-DOELEN (0:06 tot 0:07). Eén klik per doel.
+DOELEN (0:06 tot 0:07). Eén klik per doel. Per doel staan het werkwoord en het criterium (hoe je het laat zien) op de slide.
 Waarom dit ertoe doet: een ontwerper die niet test, ontwerpt voor zichzelf; een ontwerper die niets verwacht, leert niets van de test. Dit practicum is het hele rondje van eindterm O3 (ontwerpen) met O2 (gebruikersonderzoek) erin, en het levert het materiaal voor de eindopdracht van volgende les.
 Doel 1 wordt gecontroleerd op slide 6 en in het exit-ticket, doel 2 op slide 11 en in het exit-ticket, doel 3 op slide 13 en in het exit-ticket.
 -->
@@ -87,6 +89,7 @@ Klik 0: "Mijn keuze, bij Studieplek: de knop Boek wordt groot en komt onderaan."
 Klik 1: "Het model: Fitts uit O1.3. Groot en dichtbij raak je sneller."
 Klik 2: "Mijn verwachting: minstens twee van twee testers tikken Boek de eerste keer goed. Dat kan een test laten zien of niet. Als een tester ernaast tikt, klopt mijn verwachting niet en weet ik wat ik moet veranderen."
 Klik 3: "Een verwachting als 'Gebruikers vinden het fijn' kan nooit niet kloppen. Zo'n zin helpt niemand."
+Verbinding: ik zeg hardop dat het model uit O1.3 de reden van de keuze is en dat de verwachting hoort bij de test die ze daarna doen: van model naar ontwerp naar test.
 Wat niet: nog geen nieuwe modellen; ze gebruiken de modellenkaart van O3.1.
 -->
 
@@ -150,14 +153,16 @@ Mijn keuze over AI-hulp bepaal ik vóór deze les (twee keuzes in de antwoorden 
 
 # Maak versie 1 van je prototype
 
-- Eén taak in één zin, zonder aanwijzing
-- Minstens vier schermen, ook Mislukt
-- Drie keuzes met model en verwachting
+- Tweetal: taak, schermen, keuzes (blad 1)
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan groep, dan ik
+- Klaar? Test jezelf. Ik teken af
 
 <Timer :minuten="11" />
 
 <!--
 PRACTICUM: ONTWERP V1 (0:12 tot 0:23). Mijlpaal 1. Ik loop rond en luister; ik help niet met tekenen, ik vraag wel: "Wat verwacht je dat je tester doet?" en "Welk model hoort hierbij?".
+Ik zeg de zes punten: wat (blad 1: één taak in één zin zonder aanwijzing, minstens vier schermen ook Mislukt, drie keuzes met model en verwachting), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, het andere tweetal, ik), het werk (ik teken af; wat niet af is, is huiswerk) en klaar (test je eigen taak alvast en schrijf op wat je verandert).
 Papier is de standaard. Wie een klikbaar prototype wil, pakt `klikbaar.html` of `prototype.py` van de map en verandert alleen de teksten; dat kost meer tijd en hoeft niet.
 Havo: 4 schermen, 3 keuzes. Vwo: 5 schermen of meer (met Bezig), 4 keuzes, en de ernst van elke verwachting als hij niet klopt (ramp of niet).
 Controle in de les: ik teken mijlpaal 1 af terwijl de eerste testronde loopt, en kijk per tweetal naar drie dingen: taak, schermen, verwachtingen.
@@ -257,5 +262,5 @@ X: ernst 3, bij 2 van 2 testers. Y: ernst 4, bij 1 van 2.
 AFSLUITING (0:46 tot 0:50). Briefje met naam, inleveren bij de deur. Maximaal vier minuten.
 Vraag 1 toetst doel 1: Hick (minder keuzes, sneller kiezen), verwachting met een aantal ("beide testers vinden Boek zonder te zoeken"). Vraag 2 toetst doel 2: wat hij deed en zei, wat hij verwachtte; geen oordeel. Vraag 3 toetst doel 3: score X is 3 keer 2 is 6, Y is 4 keer 1 is 4; beide gaan mee, X staat bovenaan en Y gaat mee omdat het een ramp is.
 Vooruitblik: "Volgende les maak je het dossier af en schrijf je zelf op waarom jouw ontwerpkeuzes werken. Neem je dossier mee. Terwijl jullie schrijven, teken ik de mijlpalen af die ik nog niet heb gezien."
-Na de les sorteer ik de briefjes op vraag 1. Schrijft meer dan een kwart een mening in plaats van een telbare verwachting, dan begin ik O3.3 met slide 5 en 6 van deze les (3 minuten; in O3.3 vervalt dan slide 8).
+Na de les noteer ik per vraag het percentage goed en fout. Schrijft meer dan een kwart bij vraag 1 een mening in plaats van een telbare verwachting, dan begin ik O3.3 met slide 5 en 6 van deze les (3 minuten; in O3.3 vervalt dan slide 8).
 -->

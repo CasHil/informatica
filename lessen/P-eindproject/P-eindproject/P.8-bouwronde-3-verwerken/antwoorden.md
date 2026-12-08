@@ -4,7 +4,7 @@ Het voorbeeld is verzonnen: Eva, Tim en Mo maakten de voorraadhulp voor Dewi, de
 
 ## Het plan van slide 4 en 10
 
-Zeven taken, in volgorde van belang:
+(T1) Zeven taken, in volgorde van belang:
 
 | Nr | Taak | Schatting | Keer 1,5 | Opgeteld | Past in 60? |
 | --- | --- | --- | --- | --- | --- |
@@ -22,7 +22,7 @@ Voorspelling bij slide 3: vier taken passen volgens de schatting (34 minuten). W
 
 ## Een opmerking wordt een taak (slide 8)
 
-| Opmerking | Taak | Klaar als | Eigenaar | Schatting |
+(T2) | Opmerking | Taak | Klaar als | Eigenaar | Schatting |
 | --- | --- | --- | --- | --- |
 | Bij het resultaat zei Dewi: 15 wat? | Toon pakken achter het aantal | De uitvoer toont melk 15 pakken, alle oude tests geven hetzelfde | Mo | 8 minuten, keer 1,5 is 12 |
 | Dewi typte Melk met hoofdletter, onbekend product | Maak de naam kleine letters voor het zoeken | Melk en melk geven allebei hetzelfde resultaat | Tim | 10 minuten, keer 1,5 is 15 |
@@ -31,13 +31,13 @@ Wat telt als een goede taak: een werkwoord ("toon", "maak", "vang af"), een klaa
 
 ## Controle 2 (slide 11)
 
-Capaciteit 3 keer 20 is 60. Taken 8, 12, 12, 12. Keer 1,5: 12, 18, 18, 18. Opgeteld: 12, 30, 48, 66. De eerste drie passen (48, met 12 reserve), de vierde niet (66). Antwoord C. Zonder de factor: 8, 20, 32, 44: alle vier lijken te passen (antwoord D), maar met de factor niet.
+(T1) Capaciteit 3 keer 20 is 60. Taken 8, 12, 12, 12. Keer 1,5: 12, 18, 18, 18. Opgeteld: 12, 30, 48, 66. De eerste drie passen (48, met 12 reserve), de vierde niet (66). Antwoord C. Zonder de factor: 8, 20, 32, 44: alle vier lijken te passen (antwoord D), maar met de factor niet.
 
 ## Exit-ticket
 
-1. **Een werkwoord, hoogstens 12 minuten geschat, een klaar-als dat je ziet, en één eigenaar.** Fout: "een goed idee", "iets wat Dewi wil" (dat is de opmerking, geen taak).
-2. **Taken 12, 10, 12 en 12 minuten, drie leden van 20 minuten.** De capaciteit is 3 keer 20 is 60. Keer 1,5 wordt 18, 15, 18 en 18; opgeteld 18, 33, 51 en 69. Alle vier (69) passen niet. De eerste drie passen (51), met 9 reserve. De vierde valt af, of wordt in twee gesneden en een deel valt af. Fout: 12 plus 10 plus 12 plus 12 is 46, dus ze passen (de factor vergeten).
-3. **Klaar-als controleren, alle tests opnieuw, vastleggen en delen, afvinken.** Fout: vastleggen vóór de tests, of afvinken zonder tests.
+1. (R) Doel 1. **Een werkwoord, hoogstens 12 minuten geschat, een klaar-als dat je ziet, en één eigenaar.** Veelgemaakte fouten: "een goed idee", "iets wat Dewi wil" (dat is de opmerking, geen taak).
+2. (T2) Doel 2. **Taken 12, 10, 12 en 12 minuten, drie leden van 20 minuten.** De capaciteit is 3 keer 20 is 60. Keer 1,5 wordt 18, 15, 18 en 18; opgeteld 18, 33, 51 en 69. Alle vier (69) passen niet. De eerste drie passen (51), met 9 reserve. De vierde valt af, of wordt in twee gesneden en een deel valt af. Veelgemaakte fout: 12 plus 10 plus 12 plus 12 is 46, dus ze passen (de factor vergeten).
+3. (R) Doel 3. **Klaar-als controleren, alle tests opnieuw, vastleggen en delen, afvinken.** Veelgemaakte fouten: vastleggen vóór de tests, of afvinken zonder tests.
 4. Open vraag: tel de antwoorden op "factor 1,5"; bij veel vragen is er in P.9 meer tijd nodig bij het vergelijken van schatting en werkelijk.
 
 ## Mijlpaal P.8a: het plan

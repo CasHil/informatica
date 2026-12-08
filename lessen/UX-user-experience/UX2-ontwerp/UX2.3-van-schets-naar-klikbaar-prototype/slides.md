@@ -32,6 +32,7 @@ Uit UX2.2. Schrijf de letter op je wisbordje.
 VOORKENNIS (0:00 tot 0:03). Ophalen uit UX2.2. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is C. Wie A of D kiest, denkt dat een ontwerpidee over uiterlijk gaat. Wie B kiest, haalt het door elkaar met uitleg aan de gebruiker.
 Terwijl de klas schrijft, loop ik langs en teken ik mijlpaal 1 af: de reis met dalpunt, oorzaak en ontwerpidee. Wie nog niet af is, laat het aan het eind zien.
+Mondeling, uit D1.18: "Waar blijven gegevens bewaard als een programma stopt?" (in een bestand op de schijf; variabelen verdwijnen). Ik wacht minstens drie seconden en kies met een naamstokje. Het prototype is zo'n bestand: het blijft staan.
 Brug: "Een ontwerpidee op papier is een wens. Vandaag maken we het aantikbaar."
 -->
 
@@ -66,6 +67,7 @@ Voorspel eerst: welk deel van de code klopt niet?
 ONTDEKKEN (0:07 tot 0:10). Eerst voorspellen: "Wat denk je dat er stuk is?" Twee minuten in tweetallen, dan klikken.
 Klik 1: de twee namen lichten op. Klik 2: de zin "De namen zijn niet gelijk". Klik 3: de knop is gerepareerd: href wijst nu naar klaar.
 Vragen die helpen: "Waar moet de knop heen?", "Welke naam heeft dat scherm?", "Wat gebeurt er als de knop een andere naam noemt?"
+De klas let op de twee namen die oplichten; een leerling verklaart waarom de knop niets doet.
 Ik leg nog geen term uit. De leerlingen zeggen het in eigen woorden: de naam op de knop moet gelijk zijn aan de naam van het scherm.
 -->
 
@@ -88,15 +90,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een schets omzetten in een schermenlijst
-- Een scherm toevoegen en verbinden
-- Doodlopende knoppen en onbereikbare schermen vinden
+- Omzetten: een schets in een schermenlijst
+- Toevoegen: een scherm en een knop erbij
+- Vinden: doodlopende knoppen, onbereikbare schermen
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). Eén klik per doel.
 Waarom dit ertoe doet: een prototype laat je ontwerpidee zien aan een tester voordat je iets echt bouwt. Eindterm P2 vraagt de gebruikersinteractie vorm te geven en voor een eenvoudige toepassing te implementeren: dit is jouw eerste implementatie, zonder iets te installeren.
+Per doel een werkwoord en hoe je het laat zien: een ingevulde schermenlijst, een scherm dat na een tik verschijnt, de fouten aangewezen. Dat zijn de criteria.
 Doel 1 controleer ik op de schermenlijst op het werkblad en in het exit-ticket, doel 2 op slide 10 en in de begeleide inoefening, doel 3 op slide 12.
 -->
 
@@ -113,6 +116,7 @@ UITLEG STAP 1 en VOORDOEN (0:12 tot 0:15). Eén nieuw idee: een scherm is een bl
 Hardop denken:
 Klik 1: "Het blok begint met section en eindigt met /section. Achter id staat de naam: tijd. Daar wijst straks een knop naar."
 Klik 2: "De rest zijn teksten, tussen een > en een <. Die mag ik aanpassen: Kies een tijd wordt wat ik wil. Alles buiten die teksten laat ik staan."
+De klas let op de naam achter id; na klik 2 verklaart een leerling waarom de rest van het blok mag veranderen.
 Wat niet: geen kleuren, geen lettertypen, geen HTML leren. Ik zeg alleen: dit bestand is een taal voor schermen, en we passen alleen tekst en namen aan.
 -->
 
@@ -144,6 +148,7 @@ Hardop denken:
 Klik 1: "De knop Woensdag 16:00 moet naar het scherm waar je je gegevens ziet. Dat scherm heet gegevens. Dus achter het hekje zet ik gegevens, precies zo, zonder spatie."
 Klik 2: "Het scherm hierachter heeft id gegevens. De twee namen zijn gelijk, dus de knop werkt."
 Klik 3: "Dit is de pijl tussen twee schermen. Op papier teken je hem, in het bestand is het een naam. Elke pijl wordt één href. Heb ik drie pijlen, dan heb ik drie hrefs."
+De klas let op de twee namen; na klik 2 verklaart een leerling waarom de knop werkt.
 Wat niet: geen terugknop van de browser uitleggen (die werkt vanzelf).
 -->
 
@@ -175,6 +180,7 @@ Klik 0: de lijst. Hardop: "Elke knop is een rij: van welk scherm, welke knop, wa
 Klik 1: "Vraag 1: bestaat het scherm waar de knop heen leidt? Bevestig leidt naar bevestigd, maar zo heet geen scherm. Dat is een doodlopende knop. De tester tikt en er gebeurt niets."
 Klik 2: "Vraag 2: wijst er een knop naar elk scherm, behalve start? Klaar en mislukt hebben geen binnenkomende pijl. Dat zijn onbereikbare schermen. Een scherm waar niemand naartoe kan, kan een tester nooit zien."
 Klik 3: "Repareren: Bevestig leidt naar klaar. Donderdag leidt naar mislukt: die tijd is net weg. Nu zijn beide vragen goed."
+De klas let op de namen in de kolom Leidt naar; na klik 1 en 2 verklaart een leerling welke knop of welk scherm de fout is.
 Wat niet: niet meer dan deze twee vragen. De vwo-leerlingen draaien thuis het script padcheck.py dat dit voor ze doet.
 -->
 
@@ -216,15 +222,22 @@ Zonder computers: leerlingen doen dit op papier met kaartjes; zie het lesplan.
 
 # Maak jullie eigen schermenlijst en prototype
 
-- Schets en schermenlijst, uit je reis
-- Minstens drie schermen in het bestand
-- Controleer met de twee vragen
-- Vwo: ook een scherm voor mislukt
+- Opdracht 3, 4 en 5
+- Tweetal; eerste twee minuten zonder hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Laat het meetteken zien
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Vwo: vier schermen. Ik teken mijlpaal 2 af.
+
+</div>
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Alleen starten als controle 3 en 4 goed gingen. Anders eerst het kapotte pad van slide 11 samen oplossen en de tijd inkorten tot 8 minuten.
+Ik zeg de zes punten: wat (opdracht 3, 4 en 5), hoe (in een tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik teken mijlpaal 2 af, de rest is huiswerk) en klaar (het meetteken laten zien). Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 3. Daarna vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Tweetallen, met het ontwerpidee uit UX2.2. Havo: opdracht 3 (schets en schermenlijst, 4 minuten), 4 (drie schermen bouwen, 5 minuten) en 5 (controle, 2 minuten). Vwo: ook minstens vier schermen met een scherm voor mislukt (4 minuten bouwen, 1 minuut overgang).
 Mijlpaal 2 teken ik af op papier: elke knop leidt naar een scherm dat bestaat, elk scherm behalve start heeft een knop die ernaar wijst, en het bestand heeft minstens drie schermen (vwo vier).
 Huiswerk: opdracht 1, het bestand verder bouwen tot minstens vier (havo) of vijf schermen (vwo); ongeveer 17 tot 27 minuten. Het bestand en de lijst gaan mee naar UX2.4 (op een stick of in een gedeelde map).

@@ -2,9 +2,9 @@
 
 ## Ophaalvraag (slide 2)
 
-B. `int("dertien")` geeft een ValueError en het programma stopt. Antwoord op de vervolgvraag: de gebruiker typte iets wat het programma niet verwachtte, maar het programma zei niet wat het wel wilde. Dat is een keuze van de maker. Op slide 8 wordt dit teruggehaald.
+B. `int("dertien")` geeft een ValueError en het programma stopt. Antwoord op de vervolgvraag: de gebruiker typte iets wat het programma niet verwachtte, maar het programma zei niet wat het wel wilde. Dat is een keuze van de maker. Op slide 9 wordt dit teruggehaald.
 
-## Opdracht 1: voorbeelden van goede antwoorden
+## Opdracht 1 (T1): voorbeelden van goede antwoorden
 
 Er zijn veel goede antwoorden; het gaat om eigen woorden en om wat de leerling echt zag.
 
@@ -29,12 +29,12 @@ Een antwoord als "het is verwarrend" is nog geen klacht. Vraag: "Wat deed je, wa
 
 | Klacht | Vraag | Uitleg |
 | --- | --- | --- |
-| a | 1 | Je ziet niet wat je met de knoppen kunt doen. |
-| b | 2 | Je deed iets (pas insteken) en het ontwerp laat niet zien wat er gebeurt. |
-| c | 3 | Een grote actie zonder vraag vooraf en zonder terug. |
-| d | 1 | Je ziet niet welke knop bij welke pit hoort. Dit gaat over wat je kunt doen. |
-| e | 2 | De melding vertelt niet wat er gebeurd is. Ook 3 is goed als de leerling uitlegt dat je niet weet hoe je het herstelt. |
-| f | 3 | Het ontwerp had de fout kunnen voorkomen door gesloten dagen niet te laten kiezen. |
+| a (T1) | 1 | Je ziet niet wat je met de knoppen kunt doen. |
+| b (T1) | 2 | Je deed iets (pas insteken) en het ontwerp laat niet zien wat er gebeurt. |
+| c (T1) | 3 | Een grote actie zonder vraag vooraf en zonder terug. |
+| d (T1) | 1 | Je ziet niet welke knop bij welke pit hoort. Dit gaat over wat je kunt doen. |
+| e (T2) | 2 | De melding vertelt niet wat er gebeurd is. Ook 3 is goed als de leerling uitlegt dat je niet weet hoe je het herstelt. |
+| f (T2) | 3 | Het ontwerp had de fout kunnen voorkomen door gesloten dagen niet te laten kiezen. |
 
 ## Opdracht 3
 
@@ -42,26 +42,30 @@ Er zijn meer goede antwoorden. Voorbeelden:
 
 | Ontwerp | Klacht in drie delen | Vraag | Verbetering |
 | --- | --- | --- | --- |
-| A | Ik drukte op Start, ik verwachtte een lampje of geluid, er gebeurde niets zichtbaars. Of: ik wilde stoppen en drukte per ongeluk op Start. | 2 of 3 | Een lampje en een piep na Start, en Stop duidelijk anders van vorm en kleur dan Start. |
-| B | Ik typte mijn wachtwoord met een typfout, ik verwachtte het opnieuw te mogen proberen, het hele formulier was leeg en er stond alleen "Ongeldig". | 3 | Laat de naam staan en zeg wat er fout is: "Wachtwoord klopt niet. Probeer het opnieuw." |
-| C | Ik wilde een kaartje kopen, ik verwachtte dat de automaat alles zou vragen, ik moest een nummer van een kaart naast de automaat intikken. | 1 | Toon de zones op het scherm of laat de automaat de zone zelf uitrekenen uit de bestemming. |
+| A (T2) | Ik drukte op Start, ik verwachtte een lampje of geluid, er gebeurde niets zichtbaars. Of: ik wilde stoppen en drukte per ongeluk op Start. | 2 of 3 | Een lampje en een piep na Start, en Stop duidelijk anders van vorm en kleur dan Start. |
+| B (T2) | Ik typte mijn wachtwoord met een typfout, ik verwachtte het opnieuw te mogen proberen, het hele formulier was leeg en er stond alleen "Ongeldig". | 3 | Laat de naam staan en zeg wat er fout is: "Wachtwoord klopt niet. Probeer het opnieuw." |
+| C (T2) | Ik wilde een kaartje kopen, ik verwachtte dat de automaat alles zou vragen, ik moest een nummer van een kaart naast de automaat intikken. | 1 | Toon de zones op het scherm of laat de automaat de zone zelf uitrekenen uit de bestemming. |
 
 ## Opdracht 4 (vwo)
 
-**a.** Eigen antwoord. Controleer dat de leerling alle drie vragen beantwoordt. Voorbeeld deurklink: wat kan ik doen (de vorm zegt: omlaag duwen), wat gebeurt er (de deur klikt open, je voelt het), wat als ik iets fout doe (niets kapot, je laat los).
+**a.** (T2) Eigen antwoord. Controleer dat de leerling alle drie vragen beantwoordt. Voorbeeld deurklink: wat kan ik doen (de vorm zegt: omlaag duwen), wat gebeurt er (de deur klikt open, je voelt het), wat als ik iets fout doe (niets kapot, je laat los).
 
-**b.** Een goed antwoord zegt dat een goed ontwerp je niet laat nadenken over het ontwerp, maar over je taak. Je merkt het pas als het niet werkt. Een leerling die het oneens is en dat uitlegt (bijvoorbeeld "een goed ontwerp kan ook opvallen en mooi zijn") is ook goed, als die de drie vragen niet vergeet.
+**b.** (I) Een goed antwoord zegt dat een goed ontwerp je niet laat nadenken over het ontwerp, maar over je taak. Je merkt het pas als het niet werkt. Een leerling die het oneens is en dat uitlegt (bijvoorbeeld "een goed ontwerp kan ook opvallen en mooi zijn") is ook goed, als die de drie vragen niet vergeet.
 
-**c.** Mogelijke redenen: de maker kent zijn eigen ontwerp te goed en ziet niet wat een nieuwe gebruiker niet ziet; het is niet met echte gebruikers geprobeerd; er was weinig tijd of geld; een ander doel (reclame) kreeg voorrang; niemand merkt het als maar een deel van de gebruikers er last van heeft.
+**c.** (I) Mogelijke redenen: de maker kent zijn eigen ontwerp te goed en ziet niet wat een nieuwe gebruiker niet ziet; het is niet met echte gebruikers geprobeerd; er was weinig tijd of geld; een ander doel (reclame) kreeg voorrang; niemand merkt het als maar een deel van de gebruikers er last van heeft.
 
-## Opdracht 5
+## Opdracht 5 (T2)
 
 Eigen antwoorden. Let op: bij de klacht staan alle drie delen, en het gaat over het ontwerp, niet over de gebruiker.
 
 ## Exit-ticket
 
-1. Voorbeeld: "Ik trok aan het handvat, ik verwachtte dat de deur zou opengaan, er gebeurde niets. Het moest duwen." Alle drie delen moeten erin zitten.
-2. Aan het ontwerp. Het handvat nodigt uit om te trekken, en bijna iedereen trekt. Een enkele gebruiker kan een fout maken, veel gebruikers die dezelfde fout maken zeggen iets over het ontwerp.
-3. Wat gebeurt er nu? Ik deed iets (opslaan) en het ontwerp laat niet zien wat er gebeurde.
+1. (doel 1, T1) Voorbeeld: "Ik trok aan het handvat, ik verwachtte dat de deur zou opengaan, er gebeurde niets. Het moest duwen." Alle drie delen moeten erin zitten.
+2. (doel 2, I) Aan het ontwerp. Het handvat nodigt uit om te trekken, en bijna iedereen trekt. Een enkele gebruiker kan een fout maken, veel gebruikers die dezelfde fout maken zeggen iets over het ontwerp.
+3. (doel 3, T2) Wat gebeurt er nu? Ik deed iets (opslaan) en het ontwerp laat niet zien wat er gebeurde.
 
-Veelgemaakte fouten: bij vraag 1 alleen "het werkt niet" of "het is slecht"; bij vraag 2 "de gebruiker moet beter opletten".
+Veelgemaakte fouten:
+
+- Vraag 1: alleen "het werkt niet" of "het is slecht", of een of twee delen weglaten (meestal wat ik verwachtte).
+- Vraag 2: "de gebruiker moet beter opletten", of "het is toeval" zonder te zien dat veel gebruikers dezelfde fout maken.
+- Vraag 3: "Wat kan ik hier doen?" (de leerling kijkt naar wat er voor de actie stond) of "Wat als ik iets fout doe?" (de leerling ziet het niet tonen als een fout van de gebruiker).

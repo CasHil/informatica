@@ -16,13 +16,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. voorspellen welke getallen `range(n)`, `range(start, stop)` en `range(start, stop, stap)` opleveren, en een range schrijven bij een gegeven rij getallen;
-2. een tellus met `while` herschrijven als `for`-lus, en bij een situatie kiezen tussen `for` en `while` en die keuze uitleggen;
-3. in een lus een totaal opbouwen en met een spoortabel laten zien hoe dat totaal groeit.
+1. **voorspellen** welke getallen `range(n)`, `range(start, stop)` en `range(start, stop, stap)` opleveren (toepassen). Je laat het zien door die getallen op te schrijven;
+2. **kiezen** tussen `for` en `while` (toepassen). Je laat het zien door bij een situatie het goede woord op te schrijven en bij `for` de lus met de juiste `range` te schrijven, ook als je een tellus met `while` herschrijft;
+3. **uitvoeren** van een lus waarin een totaal wordt opgebouwd (toepassen). Je laat het zien door een spoortabel met `i` en `totaal` per ronde in te vullen en de uitvoer op te schrijven.
 
 Waarom dit ertoe doet: de meeste lussen weten vooraf hoe vaak ze moeten lopen. Tien vragen, twaalf maanden, elke leerling van de klas. Daarvoor is `for` korter, en je kunt de stap niet meer vergeten. Met een totaal in een lus tel je scores op en reken je gemiddelden uit. Dat patroon komt terug in bijna elk programma dat met gegevens werkt.
 
-De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de leerlingen zien eerst zelf dat `range` drie regels van hun tellus overneemt. Daarna krijgt dat een naam.
+De doelen komen op slide 6, na de ontdekking. De slide toont per doel het werkwoord en het criterium. Dat is een bewuste keuze: de leerlingen zien eerst zelf dat `range` drie regels van hun tellus overneemt. Daarna krijgt dat een naam.
 
 ## Lesverloop in één oogopslag
 
@@ -42,6 +42,8 @@ De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de leerl
 | 0:33 | Begeleide inoefening | 16 | 1a op het bord, daarna loslaten | Werkblad opdracht 1 |
 | 0:37 | Zelfstandig werken | 17 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route, deels op de computer |
 | 0:46 | Afsluiting | 18, 19 | Exit-ticket, vooruitblik | Vult briefje in |
+
+Het langste stuk uitleg achter elkaar is het voordoen op slide 13: 5 minuten, waarin de klas vanaf klik 7 de twee zinnen meezegt.
 
 Optelling: 3 + 6 + 1 + 3 + 2 + 3 + 3 + 3 + 5 + 2 + 2 + 4 + 9 + 4 = 50 minuten.
 
@@ -65,6 +67,8 @@ Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk o
 - Wie C (0 1 2 3) kiest, leest `<` als "tot en met".
 - Wie D (het stopt nooit) kiest, ziet de stap op regel 4 niet.
 - Vervolgvraag, mondeling: "Wijs aan: de start, de voorwaarde, de stap." Regel 1, 2 en 4.
+- Ophaalvraag uit een eerdere unit (S.2), mondeling: "In S.2 stond bij het vierkant `herhaal 4 keer:` in plaats van een rij losse regels. Hoe vaak werd het blok uitgevoerd?" Vier keer. Ik geef de beurt willekeurig. Dat is straks `range(4)`.
+- De opener is een traceervraag. Wie hem fout heeft, kan de lus van vandaag nog niet nalopen: dan loop ik de vier regels eerst samen na en noem ik de waarde van `i` hardop.
 
 Deze lus is met opzet dezelfde als de lus die ik op slide 4 naast de `for`-lus zet. Wie hier 0 1 2 antwoordt, heeft straks ook de verklaring voor `range(3)`.
 
@@ -88,10 +92,12 @@ Bewust niet in deze les: `for` over de tekens van een tekst of over een lijst. I
 **Ontdekken (slide 3 tot en met 5, 6 minuten).**
 
 1. Slide 3. Een programma van twee regels dat niemand kent: `for i in range(5):` met `print(i)`. "Je kent for niet en je kent range niet. Gok toch. Schrijf op je wisbordje wat er op het scherm komt." Ik turf de antwoorden op het bord. Ik verwacht vooral "1 2 3 4 5".
-2. Klik: 0, 1, 2, 3, 4. Ik laat de klas zelf zeggen wat er vreemd aan is: het begint bij 0, de 5 komt er niet in voor, en toch zijn het vijf getallen. Ik leg nog niets uit.
+2. Klik: 0, 1, 2, 3, 4. De klas let op het eerste en het laatste getal. Ik laat de klas zelf zeggen wat er vreemd aan is: het begint bij 0, de 5 komt er niet in voor, en toch zijn het vijf getallen. Ik leg nog niets uit.
 3. Slide 4. Links de tellus van vorige les (`i = 0`, `while i < 5:`, `print(i)`, `i = i + 1`), rechts het nieuwe programma. Tweetallen, één minuut: "Links staan vier regels, rechts twee. Welke regels van links hoef je rechts niet meer te typen? Waar zijn ze gebleven?"
-4. Een leerling wijst aan: de start, de voorwaarde en de stap. Ik vraag door: "Waar staat de 5 van links in het rechter programma?" (tussen de haakjes) "En de 0 en de + 1?" (nergens, dat doet `range` uit zichzelf). "Waarom wordt de 5 niet geprint?" (links staat `i < 5`).
+4. Een leerling wijst aan: de start, de voorwaarde en de stap. Ik vraag door: "Waar staat de 5 van links in het rechter programma?" (tussen de haakjes) "En de 0 en de + 1?" (nergens, dat doet `range` uit zichzelf). "Waarom wordt de 5 niet geprint?" Een leerling verklaart het: links staat `i < 5`.
 5. Slide 5. De ontdekking in één zin: één regel doet het werk van drie. Nu pas de namen: een `for`-lus, en `range` levert de getallen.
+
+**Verbinding:** op slide 4 koppel ik de tellus van D1.7 aan de `for`-lus van vandaag (de vorige les en deze): de start, de voorwaarde en de stap van links zijn rechts verdwenen in `range`.
 
 Vragen die helpen: "Wat doet regel 1 links?", "Wie zorgt er rechts voor dat i verandert?"
 
@@ -103,7 +109,7 @@ Vragen die helpen: "Wat doet regel 1 links?", "Wie zorgt er rechts voor dat i ve
 2. "Hoe groot is mijn stap?" (het boogje)
 3. "Waar houd ik op, zonder dat getal mee te nemen?" (het open rondje)
 
-Bij slide 7 zegt de klas elk getal hardop voor ik klik. Bij slide 9 en 10 schrijft iedereen eerst de getallen op het wisbordje.
+Bij slide 7 zegt de klas elk getal hardop voor ik klik. Bij slide 9 en 10 schrijft iedereen eerst de getallen op het wisbordje. De klas let op de dichte stip en het open rondje. Op slide 9 verklaart een leerling waarom 7 niet meedoet, op slide 10 waarom 10 ontbreekt.
 
 | Slide | Wat ik zeg bij de laatste klik |
 | --- | --- |
@@ -132,13 +138,13 @@ Voor ik begin, zeg ik het plan: "Ik maak een vakje totaal. Daar zit nog niets in
 | 10 | 2 | "Het volgende getal zou 5 zijn. Dat is de stop. De getallen zijn op, dus de lus is klaar. Ik hoef geen vraag te stellen zoals bij while." |
 | 11 | 4 | "Verder onder het blok. In totaal zit 10. Klopt dat? 1 plus 2 plus 3 plus 4 is 10. Ja." |
 
-Vanaf klik 7 zegt de klas de twee zinnen mee. Na klik 11 vraag ik: "Waarom staat `totaal = 0` boven de lus en niet erin?" Een leerling zegt: dan begint het totaal elke ronde opnieuw. Ik benoem dat de regel `totaal = totaal + i` dezelfde is als `x = x + 1` uit D1.2, met `i` op de plek van de 1.
+Ik loop de code regel voor regel na en noem bij elke regel de waarden van `i` en `totaal` hardop. Haken leerlingen af (ze noemen bij klik 4 het verkeerde getal voor `i`, of kijken niet meer mee), dan ga ik terug naar klik 1 en laat ik een leerling het totaal van de vorige ronde noemen. Vanaf klik 7 zegt de klas de twee zinnen mee. Na klik 11 vraag ik: "Waarom staat `totaal = 0` boven de lus en niet erin?" Een leerling zegt: dan begint het totaal elke ronde opnieuw. Ik benoem dat de regel `totaal = totaal + i` dezelfde is als `x = x + 1` uit D1.2, met `i` op de plek van de 1.
 
 **Slide 16, begeleide inoefening, 1a.** "Ik lees de tellus. Wat is de start? i = 0, dus 0. Wat is de voorwaarde? i kleiner dan 4. De 4 doet niet mee, dus de stop is 4. Wat is de stap? 1. Start 0 en stap 1 hoef ik niet op te schrijven: range(4)."
 
 ## Begeleide inoefening en controle van begrip
 
-Zes controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag op slide 2 en de twee voorspellingen op slide 9 en 10. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij moment 1 hoort geen norm: een fout antwoord is daar het begin van de ontdekking.
+Zes controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag op slide 2 en de twee voorspellingen op slide 9 en 10. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij moment 1 hoort geen norm: een fout antwoord is daar het begin van de ontdekking. Bij een mondelinge vraag wacht ik minstens drie seconden en geef ik de beurt willekeurig met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -171,17 +177,28 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 17, 9 minuten.** Alleen starten als moment 4 en 6 goed gingen. Anders doe ik 1c op het bord en maakt iedereen alleen opdracht 2a (havo) of opdracht 3a (vwo).
+**Slide 17, 9 minuten.** Begin pas als moment 4 en 6 goed gingen. Gingen ze niet goed, doe dan 1c op het bord en laat iedereen alleen opdracht 2a (havo) of opdracht 3a (vwo) maken.
 
-| Opdracht | Inhoud | Havo | Vwo |
-| --- | --- | --- | --- |
-| 2 | Welke getallen levert een range, en andersom (papier) | in de les | overslaan |
-| 3 | De tafel van 7, daarna een tafel naar keuze (computer) | in de les | in de les |
-| 4 | Een totaal: spoortabel, de som van 1 tot en met 100, de even getallen | 4a in de les, 4b tot en met 4d huiswerk | in de les |
-| 5 | Zes situaties: `for` of `while`? (papier) | huiswerk | huiswerk |
-| 6 | Aftellen met een negatieve stap | extra | 6a in de les, 6b en 6c huiswerk |
-| 7 | Een lus in een lus: een tabel van tafels | extra | huiswerk |
-| 8 | Het gemiddelde uitrekenen; Fizz Buzz | extra | extra |
+De instructie telt mee in de negen minuten en staat ook op de slide:
+
+- Wat: havo opdracht 2, 3 en 4a; vwo opdracht 3, 4 en 6a.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: negen minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 7 of 8.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo |
+| --- | --- | --- | --- | --- |
+| 2 | vastzetting | Welke getallen levert een range, en andersom (papier) | in de les | overslaan |
+| 3 | vastzetting (3a), verdieping (3b, 3c) | De tafel van 7, daarna een tafel naar keuze (computer) | in de les | in de les |
+| 4 | vastzetting (4a), verdieping (4b tot en met 4d) | Een totaal: spoortabel, de som van 1 tot en met 100, de even getallen | 4a in de les, 4b tot en met 4d huiswerk | in de les |
+| 5 | verdieping | Zes situaties: `for` of `while`? (papier) | huiswerk | huiswerk |
+| 6 | verdieping | Aftellen met een negatieve stap | extra | 6a in de les, 6b en 6c huiswerk |
+| 7 | verdieping | Een lus in een lus: een tabel van tafels | extra | huiswerk |
+| 8 | synthese | Het gemiddelde uitrekenen; Fizz Buzz | extra | extra |
+
+Wie bij moment 4 of 6 fout had, werkt de eerste minuten met mij aan opdracht 3a, de makkelijkste opdracht, en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 en 3 vraag ik "Wat is je volgende stap?", bij opdracht 4 "Hoe controleer je dat?".
 
 Haalbaarheid: opdracht 2 kost drie minuten, opdracht 3 vier minuten (één range invullen, twee regels typen, daarna één regel met `input` erbij), opdracht 4a twee minuten. Vwo doet opdracht 3 in drie minuten, opdracht 4 in vier minuten (4a op papier, daarna twee keer één regel aanpassen) en heeft dan twee minuten voor 6a.
 
@@ -198,12 +215,12 @@ Opdracht 7 (een lus in een lus) is een voorproefje voor vwo. Ik leg het niet kla
 
 **Slide 18, 4 minuten.** Vier vragen op een briefje, naam erop, inleveren bij de deur:
 
-1. Wat leveren `range(4)` en `range(3, 9, 2)`? (doel 1; antwoord: 0, 1, 2, 3 en 3, 5, 7)
-2. Schrijf als `for`: 1 tot en met 5. (doel 2; antwoord: `for i in range(1, 6):` met `print(i)`)
-3. Wat print het programma op de slide? `totaal = 0`, `for i in range(1, 4):`, in het blok `totaal = totaal + i`, daarna `print(totaal)`. (doel 3; antwoord: 6)
-4. Tien sommen vragen: `for` of `while`? (doel 2; antwoord: `for`, je weet vooraf hoe vaak)
+1. Wat leveren `range(4)` en `range(3, 9, 2)`? (doel 1, voorspellen; antwoord: 0, 1, 2, 3 en 3, 5, 7)
+2. Schrijf als `for`: 1 tot en met 5. (doel 2, kiezen en schrijven; antwoord: `for i in range(1, 6):` met `print(i)`)
+3. Wat print het programma op de slide? `totaal = 0`, `for i in range(1, 4):`, in het blok `totaal = totaal + i`, daarna `print(totaal)`. (doel 3, uitvoeren; antwoord: 6)
+4. Tien sommen vragen: `for` of `while`? (doel 2, kiezen; antwoord: `for`, je weet vooraf hoe vaak)
 
-Na de les sorteer ik de briefjes op vraag 1 en vraag 4. Vraag 4 bepaalt hoe lang ik in D1.9 stilsta bij de ophaalvraag. In D1.9 komt `range` niet voor en is er geen tijd voor herhaling. Bij veel fouten op vraag 1 geef ik daarom opdracht 2 van het werkblad als extra huiswerk aan wie hem nog niet maakte (vwo), en let ik op de ophaalvraag van D1.10: die gaat weer over een `for`-lus met `range(3)`.
+Na de les noteer ik per antwoord het percentage. Vraag 1: beide goed … %, `1, 2, 3` of `1, 2, 3, 4` bij `range(4)` … %, anders … %. Vraag 2: `range(1, 6)` … %, `range(1, 5)` of `range(5)` … %, anders … %. Vraag 3: 6 … %, 10 of 4 … %, anders … %. Vraag 4: `for` … %, `while` … %. Is minder dan 80% goed bij vraag 4, dan neem ik aan het begin van D1.9 bij de ophaalvraag een minuut extra en zeg ik de regel erbij: weet je vooraf hoe vaak, dan `for`; moet het doorgaan tot er iets gebeurt, dan `while`. Is minder dan 80% goed bij vraag 1, dan geef ik opdracht 2 van het werkblad als extra huiswerk aan wie hem nog niet maakte (vwo).
 
 Slide 19 is de vooruitblik: kiezen, herhalen tot er iets gebeurt en een vast aantal keer herhalen komen volgende les samen in één spel.
 
@@ -216,16 +233,22 @@ Slide 19 is de vooruitblik: kiezen, herhalen tot er iets gebeurt en een vast aan
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| `range(5)` levert 1 tot en met 5 | Het meest gegeven antwoord op slide 3 | Slide 4: links staat `i = 0` en `i < 5` |
-| De stop doet mee | Antwoord A bij moment 3; `range(1, 10)` voor 1 tot en met 10 | Getallenlijn: het open rondje. "Tot en met 10 is stop 11" |
-| Het tweede getal is het aantal | Zegt dat `range(2, 7)` zeven getallen levert | Slide 9: tel de stippen, het zijn er 7 - 2 = 5 |
-| `i` moet in het blok gebruikt worden | Antwoord D bij moment 2 | `range(4)` is "doe dit vier keer" |
-| `for` stelt een vraag zoals `while` | Zoekt de voorwaarde in de regel met `for` | Slide 13, klik 10: de getallen zijn op |
-| Het totaal begint elke ronde opnieuw | Antwoord A bij moment 4; zet `totaal = 0` in het blok | Werkblad 4d: wat in het blok staat, gebeurt elke ronde |
-| Wie telt, gebruikt `for` | Antwoord A bij moment 5 | De vraag is: weet je vooraf hoe vaak? |
-| Je kunt `i` in het blok veranderen om rondes over te slaan | Schrijft `i = i + 1` in een `for`-lus | Bij de volgende ronde krijgt `i` gewoon het volgende getal van `range` |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| For-lus | `for`-lus | Een lus die langs de getallen van een `range` loopt | `for i in range(5):` | `while i < 5:` |
+| Range | `range` | Levert de getallen van de start tot vóór de stop, met een stap | `range(1, 10, 3)` levert 1, 4, 7 | `range(5)` met de 5 erbij gerekend |
+| Totaal | totaal | Een vakje dat vóór de lus op 0 staat en elke ronde groeit | `totaal = totaal + i` | `totaal = 0` in het blok |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| `range(5)` levert 1 tot en met 5 | Het meest gegeven antwoord op slide 3 | De klas eerst laten gokken (slide 3) en dan slide 4 ernaast zetten | Slide 4: links staat `i = 0` en `i < 5` | Hypothese |
+| De stop doet mee | Antwoord A bij moment 3; `range(1, 10)` voor 1 tot en met 10 | Elke range met het open rondje voor de stop laten voorspellen (slide 7, 9, 10) | Getallenlijn: het open rondje. "Tot en met 10 is stop 11" | Hypothese |
+| Het tweede getal is het aantal | Zegt dat `range(2, 7)` zeven getallen levert | Bij slide 9 laten voorspellen voor de klik | Slide 9: tel de stippen, het zijn er 7 - 2 = 5 | Hypothese |
+| `i` moet in het blok gebruikt worden | Antwoord D bij moment 2 | Bij slide 8 een lus laten zien zonder `i` in het blok | `range(4)` is "doe dit vier keer" | Hypothese |
+| `for` stelt een vraag zoals `while` | Zoekt de voorwaarde in de regel met `for` | Bij slide 13, klik 10, hardop zeggen dat de getallen op zijn | Slide 13, klik 10: de getallen zijn op | Hypothese |
+| Het totaal begint elke ronde opnieuw | Antwoord A bij moment 4; zet `totaal = 0` in het blok | Bij slide 13 vragen waarom `totaal = 0` boven de lus staat | Werkblad 4d: wat in het blok staat, gebeurt elke ronde | Hypothese |
+| Wie telt, gebruikt `for` | Antwoord A bij moment 5 | De vraag "weet je vooraf hoe vaak?" vooraf stellen | De vraag is: weet je vooraf hoe vaak? | Hypothese |
+| Je kunt `i` in het blok veranderen om rondes over te slaan | Schrijft `i = i + 1` in een `for`-lus | Zeggen dat `for` bij elke ronde zelf het volgende getal pakt | Bij de volgende ronde krijgt `i` gewoon het volgende getal van `range` | Hypothese |
 
 ## Materiaal
 
@@ -234,4 +257,5 @@ Slide 19 is de vooruitblik: kiezen, herhalen tot er iets gebeurt en een vast aan
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 3, 4b, 4c, 6, 7 en 8.
 - Slide 7, 9, 10 en 13 hangen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld. De getallenlijn is het onderdeel `components/Getallenlijn.vue`, het totaal gebruikt het gedeelde `<CodeSpoor>`.
+- De getallenlijn (slide 7, 9, 10 en 12) dient doel 1: de klas ziet welke getallen een range oplevert.
 - Slide 12 is interactief en hangt niet aan het kliknummer. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.

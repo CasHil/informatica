@@ -37,6 +37,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit G2.2, opdracht 3c: een machine met een f
 Goed: B. Na de 1 van 101 komt een leeg vakje. De derde regel zegt: laat leeg, ga naar rechts, blijf in q0. Dat herhaalt zich eindeloos. De machine stopt nooit.
 Wie A kiest, denkt dat het einde van het getal het einde van de machine is. Wie C kiest, ziet niet dat er wel een regel is (de derde). Wie D kiest, verwart dit met plus één.
 Vervolgvraag: "Is dit vastlopen?" Nee: vastlopen is geen regel. Hier is er steeds een regel. Dat is het verschil, en dat hebben we vandaag nodig.
+Tweede vraag mondeling, uit D1.7 (een eerdere unit): "Wat doet `while True: pass`?" Goed: de lus herhaalt eindeloos en doet niets. Dat heb ik straks nodig bij dwars. Naamstokje, minstens drie seconden wachten, een tweede leerling herhaalt het in eigen woorden.
 -->
 
 ---
@@ -60,7 +61,7 @@ Doe het met n = 6. Kies dan zelf een n van 1 tot 20.
 ONTDEKKEN (0:03 tot 0:07). Tweetallen, op papier. Eerst samen n = 6 met de hand: 6, 3, 10, 5, 16, 8, 4, 2, 1. Acht stappen. Ik doe niet voor waarom het zo werkt; het programma is een recept: even, delen door twee; oneven, keer drie plus één.
 Dan kiest elk tweetal een eigen n van 1 tot 20 en telt de stappen. Wie heeft de meeste stappen? Het verschil: sommigen krijgen er 3, anderen 20. De meeste stappen onder 20 zijn 20 (n = 18 en n = 19).
 Ik zeg niet dat het het 3n+1-probleem heet en niet dat niemand het snapt. Ik loop rond en kijk of ze het goed uitrekenen (veel fouten bij oneven: 3n+1, niet 3(n+1)).
-Vraag die helpen: "Stopt het altijd voor jouw getal?" (ja) "En voor het getal van je buurman?" (ja) "Voor alle getallen?"
+Vraag die helpen: "Stopt het altijd voor jouw getal?" (ja) "En voor het getal van je buur?" (ja) "Voor alle getallen?"
 -->
 
 ---
@@ -73,6 +74,7 @@ clicks: 2
 
 <!--
 ONTDEKKEN (0:07 tot 0:10). Eerst n = 6 zien (klik 0: acht stappen, klopt met jullie papier). Klik 1: n = 7, zestien stappen. Voor klik 2 vraag ik: "Voorspel n = 27: meer of minder dan 30 stappen?" Handen op. Dan klik 2: 111 stappen, en het getal gaat omhoog tot 9232 voor het zakt naar 1.
+Zeg waarop de klas let: het aantal stappen en hoe hoog n komt. Een leerling zegt wat hij ziet: je kunt het aantal stappen niet van tevoren raden.
 Zeg: "Een klein getal, honderd en elf stappen, en er zit geen patroon in dat je ziet." Pas daarna: zo'n kleine verandering in n geeft een heel ander aantal stappen.
 Niet uitleggen waarom. Dat is niet nodig.
 -->
@@ -100,15 +102,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Zeggen wat het stopprobleem is
-- Het bewijs stap voor stap volgen
-- Onberekenbaar scheiden van te traag
+- Uitleggen: waarom een uur wachten niet werkt
+- Navertellen: het bewijs met dwars
+- Indelen: makkelijk, te traag of onmogelijk
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). De doelen komen bewust na de ontdekking: jullie hebben de vraag zelf al gevoeld.
 Waarom dit ertoe doet: vandaag leer je iets wat geen enkele computer ooit kan, hoe snel of slim hij ook is. Dat is een van de mooiste uitkomsten van de informatica, en je kunt het zelf nareden. Het verklaart ook waarom er geen perfecte bugzoeker bestaat.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Doel 1 wordt gecontroleerd bij controle 1 en in het exit-ticket (vraag 1). Doel 2 bij controle 2 en 3 en in vraag 2. Doel 3 bij controle 4 en 5 en in vraag 3.
 -->
 
@@ -223,6 +226,7 @@ Klik 4: "Dan misschien 'nee': dwars(dwars) gaat eeuwig door."
 Klik 5: "Maar kijk wat dwars doet als stopt 'nee' zegt: hij slaat de lus over en stopt meteen."
 Klik 6: "Weer een tegenspraak. Stopt zei dat hij eeuwig doorgaat, en hij stopt."
 Klik 7: "Geen van beide antwoorden klopt. Dus stopt kan niet bestaan. Er is geen programma dat dit voor elk programma en elke invoer goed zegt. Geen enkele computer, hoe snel ook."
+Zeg waarop de klas let: wat dwars doet bij ja en wat bij nee. Een leerling verklaart waarom beide antwoorden tot een tegenspraak leiden.
 Zeg ook: "De fout zit niet in dwars. Dwars volgt direct uit stopt. De enige aanname was dat stopt bestaat. Die aanname is dus fout."
 -->
 
@@ -305,18 +309,27 @@ Norm: ongeveer 80% goed op rij 2 en 3. Anders terug naar slide 14.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2, 3 en 4
-- Vwo: opdracht 2, 3 en 5
-- Klaar? Opdracht 6 (Python)
+- Havo: opdracht 2, 3, 4
+- Vwo: opdracht 2, 3, 5
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:32 tot 0:44). Alleen starten als controle 4 en 5 goed gingen.
 Opdracht 1 (sorteren) hebben ze net samen gedaan. Wie nog twijfelt, begint bij opdracht 2.
-Begroting, 12 minuten met opstarten: havo opdracht 2 vier minuten, opdracht 3 vier minuten, opdracht 4 drie minuten. Vwo: opdracht 2 drie minuten, opdracht 3 drie minuten, opdracht 5 vijf minuten. Alles op papier.
+Tijdsindeling, 12 minuten met opstarten: havo opdracht 2 vier minuten, opdracht 3 vier minuten, opdracht 4 drie minuten. Vwo: opdracht 2 drie minuten, opdracht 3 drie minuten, opdracht 5 vijf minuten. Alles op papier.
+Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee, geen cijfer; wat niet af is, is huiswerk) en klaar (opdracht 6).
+Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Welke aanname maak je hier?".
 Wat niet af is, is huiswerk (zie lesplan). Opdracht 6 (Python) is huiswerk en heeft een computer nodig.
-Gingen controle 4 en 5 slecht, dan doe ik opdracht 3 nog een keer klassikaal.
+Gingen controle 4 en 5 slecht, dan doe ik opdracht 3 nog een keer klassikaal. Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2.
 -->
 
 ---
@@ -332,7 +345,7 @@ EXIT-TICKET (0:44 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoord 1 (doel 1): na een uur "nee" zeggen kan fout zijn, want het programma kan later nog stoppen. Je weet pas dat hij eeuwig doorgaat als je het bewijst.
 Antwoord 2 (doel 2): dwars gaat dan eeuwig door, terwijl stopt zei dat dwars(dwars) stopt: een tegenspraak. Zo komt er voor beide antwoorden een tegenspraak. De fout zit in de aanname dat stopt bestaat.
 Antwoord 3 (doel 3): onmogelijk: het stopprobleem. Te traag: de kortste route langs veel steden, alles proberen (G1).
-Ik sorteer de briefjes na de les op vraag 2: wie geen tegenspraak kan noemen, spreek ik de volgende les kort aan (ik neem slide 12 dan nog een keer door).
+Na de les noteer ik per vraag het percentage goed en fout. Ik sorteer de briefjes op vraag 2: wie geen tegenspraak kan noemen, spreek ik de volgende les kort aan (ik neem slide 12 dan nog een keer door).
 -->
 
 ---

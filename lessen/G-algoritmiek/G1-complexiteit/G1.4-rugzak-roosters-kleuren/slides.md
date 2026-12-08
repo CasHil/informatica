@@ -30,6 +30,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit G1.1 en G1.3: alles proberen groeit expo
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna klikken.
 Goed: C. 2ⁿ⁺¹ is twee keer 2ⁿ. Wie A kiest, denkt aan lineaire groei; wie B kiest, aan kwadratisch.
 Mondeling erachteraan: "Welk probleem uit de vorige les had zoveel mogelijkheden?" (alle routes van de handelsreiziger).
+Tweede vraag mondeling, uit B1.3: "Hoeveel vergelijkingen heeft binair zoeken hoogstens nodig in 1000 getallen?" (tien). Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
 Gaat dit mis, dan reken ik 2, 4, 8, 16 op het bord door: het wordt straks de kern van de les.
 -->
 
@@ -97,6 +98,7 @@ ONTDEKKEN (0:10 tot 0:12). Eerst voorspellen, dan klikken. Vraag per rij: "Hoeve
 Klik 1 tot 3: 2, 4, 8. Elk voorwerp verdubbelt het aantal. Vraag: "Waarom verdubbelt het?" (erin of eruit).
 Klik 4: 8 voorwerpen, 256 rugzakken: dat was onze rij. Klik 5: 20 voorwerpen, ruim een miljoen.
 Klik 6 en 7: 40 voorwerpen duurt 18 minuten, 60 voorwerpen 37 jaar, bij een miljard rugzakken per seconde.
+Ik zeg waar de klas op let: wat het getal doet bij elk voorwerp erbij. Een leerling verklaart waarom het verdubbelt.
 Zeg: "Een echte verhuizer heeft honderden spullen." De ontdekking: om zeker de beste te weten moet je alles proberen, en dat groeit met 2ⁿ.
 -->
 
@@ -108,14 +110,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een kandidaat nakijken en de stappen tellen
-- Het aantal kandidaten uitrekenen
-- Rugzak, kleuren en rooster herkennen
+- Nakijken: antwoord en aantal stappen noteren
+- Uitrekenen: het aantal kandidaten, 2ⁿ of 3ⁿ
+- Indelen: R, K of G, met reden
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). De doelen komen bewust na het rugzakspel: de klas heeft het idee zelf gevonden.
+Per doel een werkwoord en hoe je het laat zien: daar kom ik bij de controlemomenten en het exit-ticket op terug.
 Waarom dit ertoe doet: roosters, routes en planningen zijn bijna altijd van dit type. Wie het herkent, weet dat er geen kant-en-klare snelle truc is en kiest een andere aanpak (volgende les).
 Het woord kandidaat: elke rugzak die je zou kunnen kiezen, is een kandidaat.
 -->
@@ -220,6 +223,7 @@ clicks: 7
 <!--
 UITLEG stap 2, vervolg (0:24 tot 0:26). Voorspellen, dan klikken. Zelfde patroon als de rugzak, maar nu keer drie per knoop.
 Klik 4: onze puzzel met 8 knopen heeft 6561 kleuringen, waarvan er maar 12 goed zijn (twee verschillende, elk met de kleuren op 6 manieren verwisseld). Vraag: "Hoe vind je er een goede tussen?"
+De klas let op wat het getal doet bij elke knoop erbij; een leerling verklaart waarom het keer drie gaat.
 Klik 5 tot 7: 20 knopen drie seconden, 30 knopen ruim twee dagen, 40 knopen bijna vier eeuwen. Zelfde les als de rugzak: nakijken is snel, alles proberen niet.
 -->
 
@@ -233,8 +237,9 @@ clicks: 3
 
 <!--
 UITLEG stap 3 (0:26 tot 0:29). Eén nieuw idee: een rooster is een vermomd kleurprobleem.
-Voor de klik: "Zes toetsen. Een leerling kan niet twee toetsen tegelijk maken. Hoeveel tijdsloten heb je minstens nodig?" Laat ze gokken en schrijf de gokken op het bord.
+Voor de klik: "Zes toetsen. Een leerling kan niet twee toetsen tegelijk maken. Hoeveel tijdsloten heb je minstens nodig?" Laat ze gokken en schrijf de gokken op het bord. De klas let op wat een kant is; een leerling verklaart waarom twee toetsen van dezelfde leerling niet in hetzelfde tijdslot mogen.
 Klik 1: de toetsen worden knopen. Klik 2: een leerling die twee toetsen maakt, geeft een kant. Zo ontstaat de graaf. Klik 3: een tijdslot is een kleur. Er zijn drie tijdsloten nodig, en twee kan niet (sk, na en wi zijn elkaars buur).
+Verbinding: het rooster en de kleurgraaf zijn dezelfde situatie in twee weergaven: toets is knoop, tijdslot is kleur.
 Zeg: "Het rooster van onze school is ook zo'n graaf, met honderden knopen en kanten. Dat is geen toeval: dit soort planningen is hetzelfde probleem in andere kleren."
 -->
 
@@ -290,14 +295,22 @@ Minder dan 80% goed: werkblad opdracht 2a samen doen voor het zelfstandig werken
 
 - Havo: opdracht 2, 3 en 4
 - Vwo: opdracht 3, 4 en 5
-- Twijfel je? Begin met opdracht 2
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Twijfel je? Begin met opdracht 2. Klaar? Opdracht 5b of 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Alleen starten als controle 3, 4 en 5 goed gingen.
-Ik loop rond en begin bij de leerlingen die bij de wisbordjes twijfelden.
-Opdracht 6 (Python) is huiswerk, daar is een computer voor nodig. Klaar? Opdracht 5b of 6.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5b of 6).
+Wie bij controle 3, 4 of 5 fout had, werkt eerst met mij aan opdracht 2a. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Opdracht 6 (Python) is huiswerk, daar is een computer voor nodig.
 -->
 
 ---
@@ -311,7 +324,7 @@ Opdracht 6 (Python) is huiswerk, daar is een computer voor nodig. Klaar? Opdrach
 <!--
 EXIT-TICKET (0:45 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Achterkant: wat snap je nog niet?
 Antwoorden: 1 past (3 + 2 + 3 + 2 = 10 kg), 23 punten (doel 1). 2 3¹⁰ = 59 049 (doel 2). 3 kleuren: kinderen zijn knopen, ruzie is een kant, teams zijn kleuren (doel 3).
-Ik sorteer de briefjes na de les op vraag 2: wie 30 of 100 schrijft, heeft keer drie met plus drie verward.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik G1.5 met één extra opgave over 3ⁿ. Wie 30 of 100 schrijft, heeft keer drie met plus drie verward.
 -->
 
 ---

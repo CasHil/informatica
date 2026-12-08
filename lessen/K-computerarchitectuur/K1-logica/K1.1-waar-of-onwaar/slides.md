@@ -32,7 +32,24 @@ clicks: 1
 VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.6 (and en or). Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: B (False). leeftijd >= 12 is True, heeft_kaartje is False, en and wil allebei True.
 Wie A kiest, leest "and" als "of". Wie C of D kiest, ziet de voorwaarde niet als één True of False: terug naar D1.6.
+Mondeling, uit C4.1: "Hoeveel bits heeft een lamp die aan of uit kan zijn?" Goed: één. Ik wacht minstens drie seconden en kies een leerling met een naamstokje; een tweede leerling zegt het na in eigen woorden.
 Zeg erbij: "Python rekent hier met twee waarden, True en False. Vandaag kijken we hoe zo'n rekensom werkt, en waarom een computer dit in zijn schakelingen heeft zitten."
+-->
+
+---
+layout: default
+---
+
+# Twee lessen: rekenen met 1 en 0
+
+- K1.1: rekenen met AND, OR en NOT
+- K1.2: formules korter schrijven
+- Daarna: schakelingen die dit doen (K2)
+
+<!--
+OVERZICHT (0:02 tot 0:03). De voorstructurering van de unit: wat levert hij op en hoe hangen de lessen samen. Ik klik niet; dit duurt één minuut.
+Zeg: "Dit thema gaat over wat onder de processor zit. Vandaag leer je rekenen met AND, OR en NOT. Volgende les schrijf je formules korter. Daarna bekijken we in K2 hoe schakelingen dit doen."
+Loop de drie punten langs: elke les bouwt op de vorige.
 -->
 
 ---
@@ -48,6 +65,7 @@ Je ziet alleen de schakelaars en de lamp.
 ONTDEKKEN (0:03 tot 0:04). Spelregels. Op de volgende slide staan drie dozen. Elke doos heeft één of twee schakelaars (A en B, uit of aan) en een lamp.
 Opdracht (werkblad opdracht 1): zoek per doos uit wanneer de lamp brandt, en schrijf alle standen op in de tabel. Zeg: "Alle standen. Hoeveel zijn dat bij twee schakelaars?" Laat ze 4 zeggen.
 Ik zeg niets over AND, OR of NOT. Die namen komen pas na de ontdekking.
+De klas voorspelt bij elke stand of de lamp brandt en let op de stand waarbij hij brandt. Een leerling verklaart de regel.
 -->
 
 ---
@@ -78,14 +96,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- AND, OR en NOT uitleggen met een tabel
-- Een formule uitrekenen voor gegeven waarden
-- De tabel van een formule opstellen
+- Uitleggen: wanneer AND, OR, NOT 1 geven
+- Uitrekenen: schrijf elke tussenstap op
+- Opstellen: een tabel, een kolom per stap
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). Bewust na het spel: je hebt de drie regels net zelf gevonden.
+Per doel een werkwoord en hoe je het laat zien: uitleggen (begrijpen), uitrekenen (toepassen), opstellen (toepassen).
 Waarom dit ertoe doet: elke chip in een computer is opgebouwd uit schakelingen die precies zo rekenen. Met 1 en 0 en deze drie regels kun je alles uitrekenen wat een computer uitrekent. Vandaag het rekenen zelf, de schakelingen komen in K2.1.
 Bewust niet vandaag: formules vereenvoudigen en drie variabelen (K1.2), schakelingen tekenen (K2.1).
 -->
@@ -309,14 +328,22 @@ Pas als ongeveer 80% goed zit, start het zelfstandig werken. Minder: opdracht 2b
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 3, 4a en 5
-- Vwo: opdracht 3c en 3d, 4b en 5
-- Klaar? Opdracht 7 (vwo) of 6 (Python)
+- Havo: 3, 4a en 5
+- Vwo: 3c, 3d, 4b en 5
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 6 of 7. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 4 goed ging.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 goed ging.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6 of 7). Wie bij controle 4 onder de balk zat, werkt eerst met mij aan opdracht 2b. Onderweg vraag ik: "Welke operator reken je eerst, en waarom?"
 Havo: opdracht 3 (3 minuten), 4a (3 minuten), 5 (3 minuten). Vwo: 3c en 3d (1 minuut), 4b (4 minuten), 5 (3 minuten); 7 (3 minuten) als er tijd over is.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 6 is huiswerk (computer nodig).
 Wat niet af is, wordt huiswerk: havo ongeveer 15 minuten, vwo ongeveer 12 minuten.
@@ -333,8 +360,7 @@ Wat niet af is, wordt huiswerk: havo ongeveer 15 minuten, vwo ongeveer 12 minute
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: vraag 1 (doel 1): AND is 1 als allebei 1 zijn, OR is 1 als minstens één 1 is. Vraag 2 (doel 2): NOT (1 AND 1) = NOT 1 = 0.
-Vraag 3 zegt wat ik in K1.2 nog moet herhalen.
-Ik sorteer de briefjes na de les op vraag 2: dat bepaalt of ik K1.2 begin met extra uitrekenen.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan doe ik bij de ophaalvraag van K1.2 eerst één extra uitrekenopgave.
 -->
 
 ---

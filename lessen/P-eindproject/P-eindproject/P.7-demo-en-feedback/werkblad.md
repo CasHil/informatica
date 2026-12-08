@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............  Groep:
 
 ## Dit heb je nodig
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 **Een demo met de gebruiker.**
 
 1. De gebruiker bedient, jij kijkt.

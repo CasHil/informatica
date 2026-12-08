@@ -42,6 +42,7 @@ clicks: 1
 <!--
 VOORKENNIS (0:02 tot 0:04). Ophalen uit R2.1, doel 1: een model is toestanden plus regels voor een overgang.
 Goed: D. Het model had geen sterfte. Wie C kiest, haalt "hersteld" en "immuun" door elkaar.
+Mondeling, uit D1.17, een traceervraag: leerlingen is een lijst met twee dictionaries, {"naam": "Mo", "cijfer": 6} en {"naam": "Eva", "cijfer": 8}. "Wat komt er op het scherm bij print(leerlingen[1]["cijfer"])?" Acht. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Wie 6 zegt, telt vanaf 1; wie Eva zegt, leest de tweede haak niet. Dat heb ik straks nodig bij rooster[r][k].
 Brug: "Vandaag zijn er maar twee toestanden: levend en dood. En geen toeval."
 -->
 
@@ -101,6 +102,7 @@ clicks: 4
 ONTDEKKEN (0:10 tot 0:12). Eén klik per generatie. De stippelrand laat zien welke cel in de vorige generatie nog leefde.
 Klik 1 tot 3: de vorm verandert elke generatie. Klik 4: na vier generaties is het dezelfde vorm, één rij lager en één kolom naar rechts. Vijf cellen, elke generatie vijf.
 Vraag: "Wat is er veranderd, wat is er hetzelfde?" Het patroon verplaatst zich, de cellen zelf niet.
+De klas let op de vorm en op de plek van het patroon. Een leerling verklaart het verschil in eigen woorden.
 Zeg nog niets over de regels.
 -->
 
@@ -114,7 +116,7 @@ clicks: 4
 
 <!--
 ONTDEKKEN (0:12 tot 0:14). Eén klik per getoonde generatie: 0, 10, 30, 60 en 100. Voorspel eerst: "Hoeveel cellen leven er na 100 generaties?" Schrijf een getal.
-Het patroon begint met vijf cellen en heet de R-pentomino. Na 10 generaties zijn er 11, na 30 27, na 60 79 en na 100 121. Het groeit en wordt rommelig.
+De klas let op hoe het aantal cellen verandert tijdens het groeien; een leerling zegt of het getal dat ze voorspelden te laag of te hoog was. Het patroon begint met vijf cellen en heet de R-pentomino. Na 10 generaties zijn er 11, na 30 27, na 60 79 en na 100 121. Het groeit en wordt rommelig.
 Op een oneindig rooster stopt de groei pas na 1103 generaties, bij 116 cellen (zelf nagerekend; zie lesplan, Materiaal). Hier is het rooster begrensd, maar tot generatie 100 raakt het de rand niet.
 -->
 
@@ -138,14 +140,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een generatie met de hand uitrekenen
-- De rooster-code lezen en aanwijzen
-- Uitleggen wat emergent gedrag is
+- Uitvoeren: de nieuwe generatie invullen
+- Lezen: rij en kolom in rooster[r][k]
+- Uitleggen: waar de beweging vandaan komt
 
 </Stagger>
 
 <!--
 DOELEN (0:15 tot 0:16). De doelen komen na de ontdekking, anders verklappen ze het.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, en ik kom er bij de controlemomenten en het exit-ticket op terug.
 Waarom dit ertoe doet: veel verschijnselen die op overleg lijken, komen uit simpele regels per deel: een file, een vlucht vogels, wijken waar mensen vaker bij gelijken wonen. Onderzoekers bouwen zulke modellen om te zien welke regels genoeg zijn.
 -->
 
@@ -267,14 +270,16 @@ Minder dan 80% goed: de dode cel rechtsboven in de L (rij 1, kolom 2) noemen: di
 # Nu jij: werk alleen verder
 
 - Alle routes: opdracht 1b en 2
-- Klaar? Havo: opdracht 3
-- Klaar? Vwo: opdracht 4
-- Het bestand leven.py staat klaar
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Havo opdracht 3, vwo opdracht 4
 
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:46). Alleen starten als controle 2 tot en met 4 goed gingen; anders eerst opdracht 1b klassikaal.
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 2 tot en met 4 goed gingen; anders doe ik eerst opdracht 1b klassikaal. Het bestand leven.py staat klaar op de leeromgeving.
+Ik zeg de zes punten: wat (opdracht 1b en 2, daarna de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 3, 4 of 5).
+Wie bij controle 2, 3 of 4 fout had, werkt eerst met mij aan opdracht 1b. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 1b (3 minuten) is op papier en kan meteen, ook terwijl de computers opstarten. Opdracht 2 (6 minuten, de 2 minuten opstarten komen daar bovenop): leven.py draaien en een ander patroon kiezen.
 Opdracht 3 (havo) en 4 (vwo) zijn voor wie klaar is, anders huiswerk (ongeveer 12 minuten).
 Ik loop eerst langs wie bij controle 2 of 3 twijfelde.
@@ -292,7 +297,7 @@ Ik loop eerst langs wie bij controle 2 of 3 twijfelde.
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 Dood (te weinig buren) (doel 1). 2 Rij 2, kolom 4: de derde rij en de vijfde kolom, want je telt vanaf 0 (doel 2). 3 Nergens in de regels: het komt uit het samenspel, dat heet emergent gedrag (doel 3).
-Ik sorteer de briefjes na de les op vraag 2: bij veel fouten leg ik in R2.3 (waar `model[i]` en `meting[i]` staan) nog eens uit dat een index bij 0 begint.
+Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 2 goed, dan laat ik aan het begin van R2.3 eerst op het bord zien dat een index bij 0 begint.
 -->
 
 ---

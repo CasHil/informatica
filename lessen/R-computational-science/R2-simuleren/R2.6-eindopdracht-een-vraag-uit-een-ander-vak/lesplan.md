@@ -20,13 +20,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. een vraag stellen die zijn model kan beantwoorden: met iets om te meten, één instelling om te veranderen en wat gelijk blijft;
-2. een eerlijke proef doen met het model en de uitkomst vastleggen in een tabel;
-3. een conclusie schrijven in drie delen: in dit model, met getallen, met voorwaarden.
+1. een vraag **stellen** die zijn model kan beantwoorden: met iets om te meten, één instelling om te veranderen en wat gelijk blijft (toepassen). Je laat het zien door de vraag en de vijf regels van het proefplan op te schrijven;
+2. een eerlijke proef **uitvoeren** met het model en de uitkomst vastleggen in een tabel (toepassen). Je laat het zien door één instelling te veranderen en de uitkomsten in de tabel te zetten;
+3. een conclusie **schrijven** in drie delen: in dit model, met getallen, met voorwaarden (toepassen). Je laat het zien door die drie delen in één of twee zinnen te zetten.
 
 Waarom dit ertoe doet: een model dat draait is nog geen onderzoek. Pas met een precieze vraag, een eerlijke proef en een conclusie die in het model blijft, weet je iets wat je eerst niet wist, en kun je zeggen hoe ver je dat mag vertrouwen.
 
-De doelen komen op slide 6, na de ontdekking dat de tijd tot een vol eiland nauwelijks meegroeit met de grootte van het eiland.
+De doelen komen op slide 6, na de ontdekking dat de tijd tot een vol eiland nauwelijks meegroeit met de grootte van het eiland. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -47,6 +47,8 @@ De doelen komen op slide 6, na de ontdekking dat de tijd tot een vol eiland nauw
 | 0:33 | Zelfstandig werken, deel 2 | 14 | Loopt rond, tekent mijlpaal 4 af | Draait proeven, schrijft conclusie |
 | 0:46 | Afsluiting | 15 | Exit-ticket, thema afsluiten | Vult briefje in |
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 8: 5 minuten, waarin de klas meezegt wat verandert en wat gelijk blijft. Slide 9 duurt daarna 3 minuten, met een beurt voor de klas.
+
 Optelling: 5 + 3 + 3 + 1 + 2 + 5 + 3 + 2 + 1 + 2 + 6 + 13 + 4 = 50 minuten. Het exit-ticket duurt 3 minuten en de afsluiting 1 minuut.
 
 Loopt de les uit: kort de uitleg van de rubric (slide 9) in tot één voorbeeld (scheelt 1 minuut) en laat slide 11 (planning) uitleggen in één zin (scheelt 1 minuut). Sla de drie controles, het aftekenen van mijlpaal 3 en het exit-ticket nooit over; mijlpaal 4 wordt dan huiswerk.
@@ -58,6 +60,7 @@ Loopt de les uit: kort de uitleg van de rubric (slide 9) in tot één voorbeeld 
 - Goed antwoord: C (je controlefeit).
 - A (de uitvoer van je partner): die kan dezelfde fout hebben. B (je vraag): de vraag komt na het controleren. D (een tweede run): bij een model zonder toeval is dat dezelfde uitkomst.
 - Is minder dan 80% goed, noem dan het controlefeit van het konijnenmodel (het aantal stopt bij de plaats) en ga door.
+- Tweede vraag, mondeling, uit R1.4: "Wat doet `random.seed` in een model met toeval?" Goed: het maakt de toevalsgetallen herhaalbaar, dus dezelfde seed geeft dezelfde run. Dat heb ik straks nodig bij de herhaling in het proefplan. Ik wacht minstens drie seconden en kies de leerling met een naamstokje; een tweede leerling zegt het antwoord in eigen woorden.
 
 **Slide 3, 4 minuten.** Mijlpaal 2: tweetallen zoeken een buurtweetal en laten in vier minuten zien: het programma draait, de eerste twee stappen kloppen met de handrekening, de uitvoer ligt naast het controlefeit, het logboek is bijgewerkt. Het buurtweetal tekent af. Dit haalt de vaardigheden van R2.5 op (handrekening, controlefeit, instelling).
 
@@ -65,6 +68,8 @@ Loopt de les uit: kort de uitleg van de rubric (slide 9) in tot één voorbeeld 
 - Ik tik bij steekproef aan: "Leg regel 4 uit."
 
 ## Uitleg in kleine stappen
+
+**Verbinding:** op slide 9 koppel ik de niveaus van de conclusie aan de drie delen van R2.4 (in dit model, getallen, voorwaarden), en op slide 8 de vijf regels van het plan aan de eerlijke proef van R2.4.
 
 | Stap | Slide | Het ene nieuwe idee | Wat er niet bij komt |
 | --- | --- | --- | --- |
@@ -75,7 +80,9 @@ Loopt de les uit: kort de uitleg van de rubric (slide 9) in tot één voorbeeld 
 **Ontdekken (slide 4 en 5, 6 minuten).**
 
 1. Slide 4. "Plaats 500, 1000, 2000: na hoeveel jaar is het eiland voor 90% vol?" Iedereen voorspelt op het wisbordje. Goed is B (een paar jaar langer): het model geeft 12, 13 en 15 jaar. De meeste leerlingen denken aan dubbel zo lang. Vraag: "Waarom niet?" In het begin is de rem nog zwak; de plaats telt pas aan het eind.
-2. Slide 5. Een vage vraag wordt in drie klikken scherp. Voor elke klik zegt een tweetal op het wisbordje wat er ontbreekt.
+2. Slide 5. Een vage vraag wordt in drie klikken scherp. Voor elke klik zegt een tweetal op het wisbordje wat er ontbreekt. Ik zeg waarop ze letten: kun je het getal in de vraag meten? Na de laatste klik verklaart een leerling waarom de eerste versie geen vraag voor een model was.
+
+Bij slide 4 voorspelt de klas eerst op het wisbordje. Ik zeg waarop ze letten: hoeveel jaar erbij per verdubbeling. Een leerling verklaart daarna waarom de tijd weinig meegroeit.
 
 Zeg: "Dit had ik niet geweten zonder het model, en zo'n vraag moet je goed stellen."
 
@@ -95,7 +102,7 @@ De uitkomst: 23, 15 en 11 jaar (inleg 50, 100, 150). Vraag: "Is dubbel zoveel in
 
 ## Begeleide inoefening en controle van begrip
 
-Drie controlemomenten. Iedereen antwoordt tegelijk op een wisbordje; ik ga pas verder bij ongeveer 80% goed.
+Drie controlemomenten. Iedereen antwoordt tegelijk op een wisbordje; ik ga pas verder bij ongeveer 80% goed. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort, voordat het zelfstandig werken begint.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -113,18 +120,29 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 13 en 14, samen 19 minuten.** Deel 1 (6 minuten, papier): vraag, de vijf regels van het plan, een controle of het model de vraag kan beantwoorden. Ik teken mijlpaal 3 af. Deel 2 (13 minuten, computer): proeven draaien, tabel invullen, conclusie in drie delen, mijlpaal 4.
+**Slide 13 en 14, samen 19 minuten.** De instructie telt mee in de minuten en staat ook op de slides:
+
+- Wat: deel 1 de vraag en de vijf regels van het plan; deel 2 de proeven, de tabel en de conclusie.
+- Hoe: alleen, op hetzelfde model als je partner, de eerste twee minuten van elk deel zonder hulp.
+- Hoe lang: zes minuten (deel 1) en dertien minuten (deel 2), met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik teken mijlpaal 3 en 4 af; het verslag lever je thuis in.
+- Klaar: een tweede proef met een andere instelling.
+
+Dit is een practicum: de opdrachten zijn de stappen van het werkblad, zonder losse letters. De volgorde traceren, uitleggen, schrijven is daarom niet van toepassing, en de labels staan niet op het werkblad. Deel 1 (6 minuten, papier): vraag, de vijf regels van het plan, een controle of het model de vraag kan beantwoorden. Ik teken mijlpaal 3 af. Deel 2 (13 minuten, computer): proeven draaien, tabel invullen, conclusie in drie delen, mijlpaal 4.
 
 **Mijlpaal 3 (vraag en proefplan goedgekeurd):** alle vier: een vraag met iets om te meten; één instelling die verandert (met waarden); wat gelijk blijft staat erbij; herhaling genoemd (bij toeval minstens 20 runs). Zo niet: één opmerking en terug.
 
 **Mijlpaal 4 (proeven en conclusie):** een tabel met de uitkomsten van minstens drie waarden; een conclusie in drie delen. Wie hem niet haalt, doet hem thuis.
 
-| Onderdeel | Havo | Vwo |
-| --- | --- | --- |
-| Proef | één instelling, drie waarden | één proef in de les, de tweede proef (andere instelling) thuis |
-| Controle | één controlefeit | twee controlefeiten, of één met een getal |
-| Conclusie | drie delen | drie delen, plus welke aanname van het model de uitkomst kan vertekenen |
-| Herhaling bij toeval | 20 runs | 50 runs, met kleinste en grootste uitkomst |
+| Onderdeel | Soort | Havo | Vwo |
+| --- | --- | --- | --- |
+| Proef | synthese | één instelling, drie waarden | één proef in de les, de tweede proef (andere instelling) thuis |
+| Controle | vastzetting | één controlefeit | twee controlefeiten, of één met een getal |
+| Conclusie | synthese | drie delen | drie delen, plus welke aanname van het model de uitkomst kan vertekenen |
+| Herhaling bij toeval | verdieping | 20 runs | 50 runs, met kleinste en grootste uitkomst |
+
+Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: "Hoe controleer je dat?" bij de proef en "Wat is je volgende stap?" bij de conclusie. Wie bij controle 1 of 2 onder de balk zat, werkt eerst met mij aan de makkelijkste opdracht: de vraag en het plan voor model D, zoals op slide 8.
 
 **Huiswerk (verslag, mijlpaal 5):** havo ongeveer 45 minuten, vwo ongeveer 60 minuten (inclusief de tweede proef), daarna het gesprek.
 
@@ -136,7 +154,7 @@ Wat de foute antwoorden betekenen:
 2. Wat is je conclusie in drie delen? (doel 3; goed: in dit model, getallen, voorwaarden)
 3. Wanneer lever je in en wat gebeurt er dan? (de inleverdatum en het gesprek)
 
-Na de les sorteer ik de briefjes op vraag 2; leerlingen zonder voorwaarden bespreek ik in het gesprek.
+Na de les sorteer ik de briefjes op vraag 2 en noteer ik het percentage per antwoord. Vraag 1: goed … %, fout … %. Vraag 2: goed … %, fout … %. Vraag 3: goed … %, fout … %. Er is geen volgende les: leerlingen zonder voorwaarden in de conclusie bespreek ik in het gesprek, met vraag 4 ("Waarom trek je deze conclusie en niet een sterkere?").
 
 **Afsluiting van het thema (1 minuut):** "Jullie hebben een model gebouwd, getest en er iets mee onderzocht. Een model is niet waar; dat zeg je in je conclusie."
 
@@ -149,19 +167,25 @@ Na de les sorteer ik de briefjes op vraag 2; leerlingen zonder voorwaarden bespr
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Dubbel zo groot is dubbel zo lang | Antwoord A bij de ontdekking | Slide 4: 12, 13, 15 jaar |
-| Een vage vraag is genoeg | "Wat gebeurt er als ...?" | Slide 5: wat meet je? |
-| Twee instellingen tegelijk veranderen | Antwoord A bij controle 1 | R2.4, de tabel met een kolom per instelling |
-| Een model bewijst hoe het in het echt is | Antwoord C bij controle 2 | De conclusie begint met "in dit model" |
-| Hulp van een taalmodel is eigen werk | Antwoord A of B bij controle 3 | De regels van het werkblad: opschrijven en uitleggen |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Eerlijke proef | eerlijke proef | Je verandert één instelling en houdt de rest gelijk | Alleen de plaats veranderen: 500, 1000, 2000 | Plaats én groei tegelijk veranderen |
+| Plan van vijf regels | proefplan | Vraag, ik verander, gelijk, ik meet, herhaling | De sparen-proef op slide 8 | Eerst draaien en dan bedenken wat je mat |
+| Conclusie in drie delen | conclusie | In dit model, met getallen, met voorwaarden | "In dit model duurt het 12, 13 en 15 jaar (groei 0,5, begin 20)" | "Grote eilanden zijn beter voor echte konijnen" |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Dubbel zo groot is dubbel zo lang | Antwoord A bij de ontdekking (slide 4) | Eerst laten voorspellen voor het model draait | Slide 4: 12, 13, 15 jaar | Hypothese |
+| Een vage vraag is genoeg | "Wat gebeurt er als ...?" op het werkblad | Slide 5: bij elke versie vragen wat je meet | Slide 5: wat meet je? | Hypothese |
+| Twee instellingen tegelijk veranderen | Antwoord A bij controle 1 | Slide 8: "ik verander één ding" | R2.4, de tabel met een kolom per instelling | Hypothese |
+| Een model bewijst hoe het in het echt is | Antwoord C bij controle 2 | De rubric op slide 9 noemt "in dit model" | De conclusie begint met "in dit model" | Hypothese |
+| Hulp van een taalmodel is eigen werk | Antwoord A of B bij controle 3 | De regels staan op het werkblad en op slide 12 | Opschrijven waarvoor je hulp had en de code kunnen uitleggen | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- R2.6` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling; [antwoorden](antwoorden.md) met de volledige rubric, het cijfer, voorbeeldvragen per model en het gesprek.
-- Wisbordjes en stiften, briefjes voor het exit-ticket, een pen om af te tekenen. Computers voor de leerlingen van het begin.
+- Wisbordjes en stiften (de controlemomenten bij doel 2 en 3), briefjes voor het exit-ticket, een pen om af te tekenen. Computers voor de leerlingen van het begin. Het werkblad met de hulpkaart dient doel 1 tot en met 3.
 - Invullen vóór de les: de inleverdatum van het verslag en de dagen van het gesprek (slide 11).
 - nakijken: het cijfer volgt de regels van de school (PTA, herkansing, te laat inleveren); de rubric geeft de punten, de school bepaalt de rest.
 - De getallen op de slides (12, 13, 15 jaar; 23, 15, 11 jaar) komen van de programma's in de antwoorden (model B en D).

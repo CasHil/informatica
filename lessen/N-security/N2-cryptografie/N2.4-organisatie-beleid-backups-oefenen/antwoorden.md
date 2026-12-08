@@ -4,7 +4,7 @@ Alle getallen zijn nagerekend met Python 3 (`%` over de klok, de bedragen van op
 
 ## Opdracht 1: samen oefenen
 
-**a.** Volgorde: **A, C, D, E, F**. Nooit: **B** (losgeld betalen).
+**a.** (T1) Volgorde: **A, C, D, E, F**. Nooit: **B** (losgeld betalen).
 
 - A eerst: wat zich verspreidt over het netwerk moet stoppen.
 - C: mensen erbij die verstand hebben van de situatie en de beslissingen nemen.
@@ -15,11 +15,11 @@ Alle getallen zijn nagerekend met Python 3 (`%` over de klok, de bedragen van op
 
 Een andere logische volgorde van C en D is bespreekbaar zolang A eerst komt en B ontbreekt; wie D voor A zet, herstelt op een besmet netwerk.
 
-**b.** Elke zin die iets noemt wat pas bij het doen blijkt, is goed: een telefoonnummer klopt niet meer, de back-up blijkt niet terug te zetten, het herstel duurt veel langer dan gedacht, niemand weet wie beslist, een wachtwoord ligt op de computer die kapot is.
+**b.** (T1) Elke zin die iets noemt wat pas bij het doen blijkt, is goed: een telefoonnummer klopt niet meer, de back-up blijkt niet terug te zetten, het herstel duurt veel langer dan gedacht, niemand weet wie beslist, een wachtwoord ligt op de computer die kapot is.
 
 ## Opdracht 2: back-upopzetten beoordelen
 
-**a.**
+**a.** (T1)
 
 | ramp | X | Y | Z |
 | --- | --- | --- | --- |
@@ -30,15 +30,15 @@ Een andere logische volgorde van C en D is bespreekbaar zolang A eerst komt en B
 
 Uitleg: X staat in dezelfde kast en blijft aangesloten (brand, ransomware); de oude versies redden het wissen. Y synchroniseert, dus het wissen en de versleuteling gaan mee. Z heeft een offline schijf op een andere plek met oude versies.
 
-**b.** Z, vier van vier: een kopie op een andere plek en een kopie die offline is en oude versies heeft.
+**b.** (T1) Z, vier van vier: een kopie op een andere plek en een kopie die offline is en oude versies heeft.
 
-**c.** Eén goedkope verandering: een schijf elke week offline mee naar huis nemen (dan wordt het Z), of een cloud back-up met oude versies erbij die niet synchroniseert. Beide zetten een kopie op een andere plek die niet meeverandert.
+**c.** (T2) Eén goedkope verandering: een schijf elke week offline mee naar huis nemen (dan wordt het Z), of een cloud back-up met oude versies erbij die niet synchroniseert. Beide zetten een kopie op een andere plek die niet meeverandert.
 
-**d. (vwo)** Drie kopieën: server, schijf in de kast, schijf thuis: ja. Twee soorten: nee, het zijn alleen schijven; een fout die schijven treft (een serie die uitvalt, een firmwarefout) treft alle drie. Eén elders: ja. Eén die niet meeverandert: ja. Toevoegen: een cloud back-up als tweede soort opslag.
+**d. (vwo)** (T2) Drie kopieën: server, schijf in de kast, schijf thuis: ja. Twee soorten: nee, het zijn alleen schijven; een fout die schijven treft (een serie die uitvalt, een firmwarefout) treft alle drie. Eén elders: ja. Eén die niet meeverandert: ja. Toevoegen: een cloud back-up als tweede soort opslag.
 
 ## Opdracht 3: dataverlies en hersteltijd uitrekenen
 
-**a.**
+**a.** (T1)
 
 | back-upschema | wanneer de storing is | dataverlies |
 | --- | --- | --- |
@@ -47,9 +47,9 @@ Uitleg: X staat in dezelfde kast en blijft aangesloten (brand, ransomware); de o
 | elke vrijdag om 18:00 | zondag 12:00 | 42 uur (6 + 24 + 12) |
 | elke avond om 22:00 | 03:00 (de nacht erna) | 5 uur |
 
-**b.** 3 × 6 × 25 = **450 euro** omzet loopt mis.
+**b.** (T1) 3 × 6 × 25 = **450 euro** omzet loopt mis.
 
-**c. (vwo)**
+**c. (vwo)** (I)
 
 | schema | slechtste dataverlies in uren | bestellingen kwijt | schade in euro |
 | --- | --- | --- | --- |
@@ -60,7 +60,7 @@ Verwachte schade per jaar: nachtelijk 0,5 × 5040 = 2520 euro; elk uur 0,5 × 36
 
 ## Opdracht 4: rechten en beleid
 
-**a.** Een voorbeeld (elke redelijke tabel met uitleg is goed):
+**a.** (T2) Een voorbeeld (elke redelijke tabel met uitleg is goed):
 
 | | Klantgegevens | Dieren en medisch | Planning | Boekhouding | Website | Back-ups |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -71,15 +71,15 @@ Verwachte schade per jaar: nachtelijk 0,5 × 5040 = 2520 euro; elk uur 0,5 × 36
 
 Let op bij leerlingen: de boekhouder van buiten krijgt alleen de boekhouding. Back-ups zijn voor de eigenaar of een beheerder. De baliemedewerker hoeft geen medische gegevens te zien.
 
-**b.** Bij dit voorbeeld ziet de aanvaller **2 van 6** mappen (Klantgegevens en Planning). Als iedereen alles mocht: 6 van 6. Elk antwoord bij een eigen tabel is goed als het klopt met de tabel.
+**b.** (T1) Bij dit voorbeeld ziet de aanvaller **2 van 6** mappen (Klantgegevens en Planning). Als iedereen alles mocht: 6 van 6. Elk antwoord bij een eigen tabel is goed als het klopt met de tabel.
 
-**c.** Een voorbeeld: "Wie een medewerker laat vertrekken, is de eigenaar. Hij verwijdert het account en alle rechten uiterlijk op de laatste werkdag en schrijft de datum in het logboek." Een goede regel noemt wie, wat en wanneer.
+**c.** (T2) Een voorbeeld: "Wie een medewerker laat vertrekken, is de eigenaar. Hij verwijdert het account en alle rechten uiterlijk op de laatste werkdag en schrijft de datum in het logboek." Een goede regel noemt wie, wat en wanneer.
 
 ## Opdracht 5: dataverlies in Python
 
-**a.** `14` en `5`. De klok begint na 24 uur weer bij 0: 03 − 22 = −19, en −19 % 24 = 5. Zonder `% 24` komt een negatief aantal uren.
+**a.** (T1) `14` en `5`. De klok begint na 24 uur weer bij 0: 03 − 22 = −19, en −19 % 24 = 5. Zonder `% 24` komt een negatief aantal uren.
 
-**b.**
+**b.** (T2)
 
 ```python
 for storing in range(24):
@@ -88,7 +88,7 @@ for storing in range(24):
 
 Het grootste dataverlies is **23** (storing om 01:00, vlak voor de back-up van 02:00). De storing om 02:00 geeft 0.
 
-**c. (vwo)** Grootste en gemiddelde dataverlies, back-up eerste keer om 02:00, storing 0 tot en met 23:
+**c. (vwo)** (I) Grootste en gemiddelde dataverlies, back-up eerste keer om 02:00, storing 0 tot en met 23:
 
 | interval | grootste | gemiddelde |
 | --- | --- | --- |
@@ -100,7 +100,7 @@ Bij interval 1 in hele uren is het dataverlies 0 in deze meting; in het echt is 
 
 ## Opdracht 6: extra
 
-Een goed antwoord, met reden: **A + B + C** (130 euro). Een schijf bij familie (A) en een cloud back-up met versies (B) zorgen dat ransomware en diefstal niet alles kosten: een kopie elders en een kopie die niet meeverandert. De herstelproef (C) laat zien dat het werkt. Samen 10 + 120 + 0 = 130 euro, binnen de 150. Overblijft het gekraakte account (risico 6): een wachtwoordkluis (D, 36 euro) past er niet meer bij, want 130 + 36 = 166 is meer dan 150. Dat is het restrisico, en je zegt het erbij (accepteren, met een reden).
+(I) Een goed antwoord, met reden: **A + B + C** (130 euro). Een schijf bij familie (A) en een cloud back-up met versies (B) zorgen dat ransomware en diefstal niet alles kosten: een kopie elders en een kopie die niet meeverandert. De herstelproef (C) laat zien dat het werkt. Samen 10 + 120 + 0 = 130 euro, binnen de 150. Overblijft het gekraakte account (risico 6): een wachtwoordkluis (D, 36 euro) past er niet meer bij, want 130 + 36 = 166 is meer dan 150. Dat is het restrisico, en je zegt het erbij (accepteren, met een reden).
 
 Een alternatief: A, C, D en E (10 + 0 + 36 + 50 = 96 euro). Het account is dan goed beschermd en de familieschijf (alleen maandelijks bijgewerkt, zonder oude versies van B) redt de foto's na ransomware en diefstal, maar je verliest hooguit een maand werk en versies ontbreken. Welke keuze het beste is hangt af van wat de fotograaf het minst wil kwijtraken. Wat telt: de keuze zegt welke risico's kleiner worden en welke overblijven.
 
@@ -110,7 +110,7 @@ Een alternatief: A, C, D en E (10 + 0 + 36 + 50 = 96 euro). Het account is dan g
 
 **Het exit-ticket.** Goede antwoorden:
 
-1. Een wijziging, wissen of versleuteling wordt ook bijgewerkt; je hebt geen oude versie.
-2. Dataverlies: 5 uur (22:00 tot 03:00, over middernacht). Stilliggen: 3 uur maal 100 euro is 300 euro. Wie 5 uur maal 100 euro rekent (500) of 8 uur gebruikt, mengt dataverlies en hersteltijd: het dataverlies is wat je kwijt bent, de hersteltijd hoe lang het stil ligt.
-3. Bijvoorbeeld minste rechten (verkleint het gevolg van een gehackt account), een draaiboek (iedereen weet wie wat doet) of een herstelproef (je weet dat de back-up werkt). Wat hij doet wat techniek niet doet: afspraken vastleggen, rollen verdelen, vooraf testen.
-4. Eigen vraag. Als veel leerlingen schrijven dat een back-up genoeg is: terug naar opdracht 2 en 1b.
+1. (R, doel 1) Een wijziging, wissen of versleuteling wordt ook bijgewerkt; je hebt geen oude versie. Veelgemaakte antwoorden: "de cloud staat elders, dus het is een back-up" (de leerling ziet alleen de plek) en "de cloud is altijd veilig" (de leerling verwart veilig met terugdraaien kunnen).
+2. (T1, doel 2) Dataverlies: 5 uur (22:00 tot 03:00, over middernacht). Stilliggen: 3 uur maal 100 euro is 300 euro. Wie 5 uur maal 100 euro rekent (500) of 8 uur gebruikt, mengt dataverlies en hersteltijd: het dataverlies is wat je kwijt bent, de hersteltijd hoe lang het stil ligt. Andere veelgemaakte fout: 19 uur (de klok niet over middernacht).
+3. (T2, doel 3) Bijvoorbeeld minste rechten (verkleint het gevolg van een gehackt account), een draaiboek (iedereen weet wie wat doet) of een herstelproef (je weet dat de back-up werkt). Wat hij doet wat techniek niet doet: afspraken vastleggen, rollen verdelen, vooraf testen. Veelgemaakt: een technische maatregel noemen, zoals een langer wachtwoord.
+4. Eigen vraag, geen label. Als veel leerlingen schrijven dat een back-up genoeg is: terug naar opdracht 2 en 1b.

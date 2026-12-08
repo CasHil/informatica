@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 **Lineair zoeken:** begin op plek 0. Kijk steeds of het element op die plek het doel is. Zo ja: stop. De uitvoer is de plek. Zo nee: ga naar de volgende plek. Zijn de plekken op, dan is de uitvoer -1: het doel zit er niet in.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Elke keer dat je een element met het doel vergelijkt, is **één vergelijking**. De plek is hetzelfde als de index.
 
 ```python
@@ -24,7 +26,7 @@ Bij opdracht 1 en 3 gebruik je deze lijst:
 
 Vul per plek die je bekijkt een regel in. Stop waar het algoritme stopt.
 
-**a.** Zoek **15**. Deze doen we samen.
+**a.** (traceren) Zoek **15**. Deze doen we samen.
 
 | plek | element | gelijk aan 15? |
 | --- | --- | --- |
@@ -35,7 +37,7 @@ Vul per plek die je bekijkt een regel in. Stop waar het algoritme stopt.
 
 Uitvoer: ........ Aantal vergelijkingen: ........
 
-**b.** Zoek **37**. Met je buur.
+**b.** (traceren) Zoek **37**. Met je buur.
 
 | plek | element | gelijk aan 37? |
 | --- | --- | --- |
@@ -49,7 +51,7 @@ Uitvoer: ........ Aantal vergelijkingen: ........
 
 Uitvoer: ........ Aantal vergelijkingen: ........
 
-**c.** Zoek **30**. Alleen. Maak de tabel zelf op kladpapier of hieronder.
+**c.** (traceren) Zoek **30**. Alleen. Maak de tabel zelf op kladpapier of hieronder.
 
 Uitvoer: ........ Aantal vergelijkingen: ........
 
@@ -84,7 +86,7 @@ De lijst van 1 000 000 elementen wordt twee keer zo lang. Hoeveel vergelijkingen
 
 ## Opdracht 3: de functie lezen (havo en vwo)
 
-**a.** De lijst van opdracht 1 heet `getallen`. Voorspel wat elke regel print.
+**a.** (traceren) De lijst van opdracht 1 heet `getallen`. Voorspel wat elke regel print.
 
 ```python
 print(lineair_zoeken(getallen, 8))
@@ -92,7 +94,7 @@ print(lineair_zoeken(getallen, 19))
 print(lineair_zoeken(getallen, 100))
 ```
 
-**b.** Lineair zoeken werkt ook met tekst. Voorspel wat elke regel print, en leg de tweede uit.
+**b.** (traceren, uitleggen) Lineair zoeken werkt ook met tekst. Voorspel wat elke regel print, en leg de tweede uit.
 
 ```python
 namen = ["Sam", "Noor", "Daan", "Yara", "Mila", "Finn"]
@@ -100,7 +102,7 @@ print(lineair_zoeken(namen, "Yara"))
 print(lineair_zoeken(namen, "yara"))
 ```
 
-**c.** (huiswerk, computer) Typ de functie en de lijst `getallen` over. Maak eerst deze testtabel af, voer daarna de tests uit en vul de laatste kolom in.
+**c.** (schrijven; huiswerk, computer) Typ de functie en de lijst `getallen` over. Maak eerst deze testtabel af, voer daarna de tests uit en vul de laatste kolom in.
 
 | soort | aanroep | verwacht | gekregen |
 | --- | --- | --- | --- |
@@ -112,7 +114,7 @@ print(lineair_zoeken(namen, "yara"))
 
 ## Opdracht 4: alle plekken (vwo; havo extra)
 
-Schrijf op papier een functie `alle_plekken(lijst, doel)` die een lijst teruggeeft met álle plekken waar het doel staat. Zit het doel er niet in, dan geeft de functie een lege lijst.
+(schrijven) Schrijf op papier een functie `alle_plekken(lijst, doel)` die een lijst teruggeeft met álle plekken waar het doel staat. Zit het doel er niet in, dan geeft de functie een lege lijst.
 
 ```python
 print(alle_plekken(getallen, 8))     # [1, 4]
@@ -139,4 +141,4 @@ leerlingen = [
 ]
 ```
 
-Schrijf een functie `zoek_leerling(leerlingen, naam)` die de plek van de leerling met die naam teruggeeft, of -1. Gebruik hem daarna om het cijfer van Noor te printen.
+(schrijven) Schrijf een functie `zoek_leerling(leerlingen, naam)` die de plek van de leerling met die naam teruggeeft, of -1. Gebruik hem daarna om het cijfer van Noor te printen.

@@ -14,7 +14,7 @@
 
 **Overdracht uit M1.1, M2.1, M2.3 en M2.7** (gelezen in de lesplannen, stand 7 december 2026).
 
-- M1.1 en M2.1: `is_pressed()` kennen alle leerlingen (M1.1), `was_pressed()` leert M2.1 voor iedereen (slide 9 daar). M2.1 laat een toestand in code zien (een variabele die de toestand onthoudt, zoals het voetgangerslicht) en stelt aan het eind de vraag hoe je het trappenhuislicht programmeert zonder lange `sleep`: dat antwoord geeft M2.3 en deze les werkt het uit. Toestand, overgang en pijl uit een toestandsdiagram zijn bekend (B3.1, M2.1).
+- M1.1 en M2.1: `is_pressed()` kennen alle leerlingen (M1.1), `was_pressed()` leert M2.1 voor iedereen (slide 10 daar). M2.1 laat een toestand in code zien (een variabele die de toestand onthoudt, zoals het voetgangerslicht) en stelt aan het eind de vraag hoe je het trappenhuislicht programmeert zonder lange `sleep`: dat antwoord geeft M2.3 en deze les werkt het uit. Toestand, overgang en pijl uit een toestandsdiagram zijn bekend (B3.1, M2.1).
 - M2.3 (havo en vwo): een lus die slaapt ziet niets (het spel met de kaart), de reactietijd, de deadline, en `if running_time() - laatste >= 5000:` met `laatste = running_time()` voor één taak (slide 11 daar, werkblad opdracht 4). Ook het verschil tussen `laatste = running_time()` en `laatste = laatste + periode` (drift) zat in opdracht 5b voor vwo. Wat M2.3 bewust niet deed: meer taken in één lus. Dat is het nieuwe idee van slide 8 hier. `is_pressed` tegenover `was_pressed` bij een korte druk was daar alleen opdracht 5c en 6 (extra), dus slide 2 legt `is_pressed()` kort uit in de vraag zelf.
 - M2.7 geeft `regel(meting)`; die komt hier niet terug. De twee lessen delen alleen het idee dat een besturing steeds meet en bijstuurt. M2.4 tot en met M2.6 heb ik niet nodig.
 - Simulator: de programma's `taken_1` tot en met `taken_4` gebruiken `sim_microbit.py` van M1.1 (een gelijke kopie in `materiaal/`) en daarnaast `taken_wereld.py`, de wereld met de lamp, de trage sensor, de pomp en de knop. Dat is dezelfde opzet als `kamer_wereld.py` in M2.2: `sim.zet_wereld(...)`, `sim.stop_na` en `button_a.script(...)`. Alle namen in de programma's (`sleep`, `running_time`, `button_a`, `pin0`, `pin1`, `display`) zijn dezelfde als van de echte `microbit`-module. M2.3 heeft een eigen, oudere versie van `sim_microbit.py` (daar is `stop_na` een functie); gebruik in M2.8 niet die van M2.3.
@@ -23,13 +23,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. uitleggen wat een lange `sleep()` (of een lange rekentaak) kost aan andere taken, en in een tijdlijn aanwijzen welke knopdruk gemist of te laat gezien wordt;
-2. een programma met twee of meer taken schrijven en lezen waarin elke taak een eigen periode heeft, met `running_time()`, een `laatste`-variabele per taak en geen lange sleep;
-3. een taak die lang duurt opknippen met een toestand (rust en bezig) zodat de andere taken op tijd blijven reageren.
+1. **uitleggen** wat een lange `sleep()` (of een lange rekentaak) kost aan andere taken, en in een tijdlijn aanwijzen welke knopdruk gemist of te laat gezien wordt (begrijpen). Je laat het zien door bij een tijdlijn de gemiste druk aan te wijzen en in één zin te zeggen waarom (controle 3, exit-ticket vraag 1, werkblad opdracht 2a);
+2. een programma met twee of meer taken **schrijven** en lezen waarin elke taak een eigen periode heeft, met `running_time()`, een `laatste`-variabele per taak en geen lange sleep (toepassen). Je laat het zien door in een spoortabel `laatste_knipper` per ronde bij te werken en een derde taak toe te voegen (controle 1 en 2, exit-ticket vraag 2, werkblad opdracht 1 en 3);
+3. een taak die lang duurt **opknippen** met een toestand (rust en bezig) zodat de andere taken op tijd blijven reageren (toepassen). Je laat het zien door in woorden of code de twee stappen te noemen die `sleep(750)` vervangen (controle 4, exit-ticket vraag 3, werkblad opdracht 4a).
 
 Waarom dit ertoe doet: een echte machine moet meer doen dan regelen. Een wasmachine draait, bewaakt de temperatuur en luistert naar de deurknop. Dat gaat op één processor, door snel af te wisselen. Wie begrijpt waarom een lange wachttijd alle andere taken blind maakt, kan realtime besturing bouwen die betrouwbaar blijft.
 
-De doelen staan op slide 7, na het spel. De klas bedenkt eerst zelf "kijk steeds op de klok", daarna geef ik doelen en namen.
+De doelen staan op slide 7, na het spel. De klas bedenkt eerst zelf "kijk steeds op de klok", daarna geef ik doelen en namen. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -51,6 +51,8 @@ De doelen staan op slide 7, na het spel. De klas bedenkt eerst zelf "kijk steeds
 
 Tijden: 4 + 4 + 4 + 1 + 6 + 3 + 3 + 1 + 5 + 1 + 4 + 10 + 4 = 50 minuten.
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 8: 6 minuten, waarin de klas vanaf klik 7 meezegt.
+
 Loopt de les uit: sla slide 4 (de kaart) en de tweede rol in het spel over, en kort het zelfstandig werken in; opdracht 3 en 5 worden dan huiswerk. Sla het exit-ticket nooit over. Zonder computers vervalt opdracht 2 als zelfstandig werk: de leerlingen lezen de rapporten uit de antwoorden en de tijdlijnen in het deck.
 
 ## Voorkennis activeren
@@ -60,6 +62,7 @@ Loopt de les uit: sla slide 4 (de kaart) en de tweede rol in het spel over, en k
 - Goed antwoord: C (misschien helemaal niet). Tijdens sleep kijkt het programma niet; is de knop los voor de sleep klaar is, dan is de druk voorbij.
 - Wie A kiest (meteen), denkt dat het programma altijd meekijkt.
 - Wie B kiest (na hooguit een seconde), denkt aan een druk die lang genoeg duurt.
+- Tweede vraag, mondeling, uit D1.7 (een eerdere unit): ik schrijf `n = 0`, `while n < 3:` en `n = n + 1` op het bord. "Hoe vaak draait de lus, en wat is `n` erna?" Drie keer, en `n` is 3. Wie 2 of 4 zegt, loopt de lus niet na met een spoortabel; dat heb ik straks nodig bij `while True` met `laatste_knipper`. Ik kies de leerling met een naamstokje en wacht minstens drie seconden.
 - Wie D kiest (altijd, de micro:bit onthoudt het), denkt aan `was_pressed()` (M2.1). Dat onthoudt wel, maar de vraag gaat over `is_pressed()`. Zeg dat in één zin. (nakijken: dat `was_pressed()` gedrukt zijn sinds de vorige aanroep meldt, volgens de MicroPython-documentatie van de micro:bit.)
 
 ## Uitleg in kleine stappen
@@ -79,6 +82,10 @@ Loopt de les uit: sla slide 4 (de kaart) en de tweede rol in het spel over, en k
 
 Ik zeg niets over `running_time()` of periodes tot slide 6. Vragen die helpen: "Wat moet de processor ELKE keer doen?", "Hoe weet jij of de pauze bijna voorbij is?".
 
+**Wat de klas voorspelt, waarop ze let en wie verklaart.** Slide 5: de klas voorspelt welke van de drie drukken het programma ziet, let op de blokken waarin het programma slaapt en een leerling verklaart waarom de tweede druk gemist wordt. Slide 11 en 14: de klas voorspelt, let op het getal bij elke druk en een leerling verklaart het verschil met de vorige tijdlijn. Slide 13: de klas voorspelt hoe lang een druk onopgemerkt blijft en een leerling verklaart het antwoord bij slide 14.
+
+**Verbinding:** op slide 8 koppel ik de code van één taak uit M2.3 (`nu - laatste >= periode`) aan een lus met twee taken (van de vorige les van dit thema naar deze), en op slide 15 het toestandsdiagram van M2.1 aan de code van de trage sensor (van weergave naar weergave).
+
 ## Voordoen (hardop denken)
 
 **Slide 8, 6 minuten.** Eén klik per denkstap. De code heeft één taak (de lamp) en de knop, beide in dezelfde lus.
@@ -97,6 +104,8 @@ Ik zeg niets over `running_time()` of periodes tot slide 6. Vragen die helpen: "
 
 Ik benadruk: een korte `sleep(10)` is geen probleem, een lange wel. Vanaf klik 7 zegt de klas "nu min laatste" mee.
 
+Ik loop de code regel voor regel na en noem de waarden hardop ("nu is 490, laatste_knipper is 0, het verschil is 490"). Haken leerlingen af, dan laat ik een leerling bij een nieuwe `nu` het verschil uitrekenen voordat ik klik, en ga ik zo nodig een klik terug.
+
 **Slide 15, 2 minuten.** Eén klik per stap, met het toestandsdiagram uit M2.1.
 
 | Klik | Wat ik zeg |
@@ -109,7 +118,7 @@ Ik benadruk: een korte `sleep(10)` is geen probleem, een lange wel. Vanaf klik 7
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment antwoordt iedereen tegelijk op het wisbordje; ik ga pas verder bij ongeveer 80% goed. Moment 0 is de ophaalvraag (slide 2).
+Vijf controlemomenten. Bij elk moment antwoordt iedereen tegelijk op het wisbordje; ik ga pas verder bij ongeveer 80% goed. Bij een mondelinge vraag wacht ik minstens drie seconden en geef ik de beurt willekeurig met een naamstokje. "Zijn er vragen?" is geen controlemoment. Heeft de klas minder dan 80% goed, dan volgt de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Moment 0 is de ophaalvraag (slide 2).
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -137,15 +146,26 @@ Slide 13 (hoe lang blijft de knop onopgemerkt als het programma op de sensor wac
 
 **Slide 17, 10 minuten.** Alleen starten als rij d bij ongeveer 80% goed is. Anders eerst rij d en e klassikaal en het zelfstandig werken met 2 minuten inkorten.
 
-| Opdracht | Inhoud | Basis | Verdieping | Minuten |
-| --- | --- | --- | --- | --- |
-| 1f | Een ronde die te lang duurt | in de les | in de les | 1 |
-| 2 | Python: drie programma's draaien en het rapport lezen | in de les | in de les (alleen a en c) | 6 (basis), 4 (verdieping) |
-| 3a | Een derde taak toevoegen: de drie stukjes code | in de les | huiswerk | 3 |
-| 3b, 3c | Draaien en uitleggen | huiswerk | huiswerk | 5 (computer) |
-| 4 | De trage sensor met een toestand oplossen | niet | in de les beginnen (5), rest huiswerk | 15 |
-| 5 | Papier: past het wel (rondetijd) en klokdrift | niet | huiswerk | 8 |
-| 6 | micro:bit | extra | extra | 15 |
+De instructie telt mee in de 10 minuten en staat ook op de slide:
+
+- Wat: basis opdracht 1f, 2 en 3a; verdieping opdracht 1f, 2 en beginnen aan 4.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: 10 minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee; wat huiswerk heet in de tabel doe je thuis.
+- Klaar: opdracht 6, of verder met opdracht 4 of 5.
+
+| Opdracht | Soort | Inhoud | Basis | Verdieping | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 1f | vastzetting | Een ronde die te lang duurt | in de les | in de les | 1 |
+| 2 | vastzetting | Python: drie programma's draaien en het rapport lezen | in de les | in de les (alleen a en c) | 6 (basis), 4 (verdieping) |
+| 3a | verdieping | Een derde taak toevoegen: de drie stukjes code | in de les | huiswerk | 3 |
+| 3b, 3c | verdieping | Draaien en uitleggen | huiswerk | huiswerk | 5 (computer) |
+| 4 | synthese | De trage sensor met een toestand oplossen | niet | in de les beginnen (5), rest huiswerk | 15 |
+| 5 | verdieping | Papier: past het wel (rondetijd) en klokdrift | niet | huiswerk | 8 |
+| 6 | synthese | micro:bit | extra | extra | 15 |
+
+Feedback tijdens het werk gaat over de aanpak, niet over de persoon of een cijfer. Bij opdracht 2 vraag ik: "Hoe controleer je dat dit getal bij dit programma hoort?" Bij opdracht 3 en 4: "Wat is je volgende stap?" Een leerling die bij moment 1 of 2 onder de 80% zat, werkt de eerste minuten met mij aan de makkelijkste opdracht: opdracht 1, rij b en c.
 
 Basis in de les: 1 + 6 + 3 = 10 minuten. Verdieping in de les: 1 + 4 + 5 = 10 minuten. Opstarten van de computer zit in de 6 minuten van opdracht 2.
 
@@ -159,7 +179,7 @@ Huiswerk: basis ongeveer 10 minuten (opdracht 3b en 3c), verdieping ongeveer 25 
 2. nu is 2600, laatste_knipper is 2000, KNIPPER is 500. Wat gebeurt er? (doel 2, antwoord: de lamp wisselt, laatste_knipper wordt 2600)
 3. Een sensor heeft 800 ms nodig. Hoe wacht je niet? (doel 3)
 
-Na de les sorteer ik de briefjes op vraag 3. Dit is de laatste les van thema M, dus er is geen volgende les om op terug te komen; bij veel fouten geef ik `taken_4_toestand.py` als voorbeeld mee. Slide 19 is de terugblik op het thema: van sensor naar getal (M1) via een regelkring (M2.2 en M2.7) naar meer taken op één processor.
+Na de les noteer ik per vraag het percentage. Vraag 1: goed … %, fout … % (een druk van 2 seconden of langer genoemd). Vraag 2: goed … %, fout … % (`laatste_knipper` blijft 2000). Vraag 3: goed … %, fout … % (een kortere `sleep`). Dit is de laatste les van thema M, dus er is geen volgende les om op terug te komen. Is minder dan 80% goed bij vraag 3, dan geef ik die leerlingen `taken_4_toestand.py` als voorbeeld mee en vraag ik hen de twee stappen in woorden op te schrijven. Slide 19 is de terugblik op het thema: van sensor naar getal (M1) via een regelkring (M2.2 en M2.7) naar meer taken op één processor.
 
 ## Differentiatie havo/vwo
 
@@ -172,18 +192,24 @@ Deze les is alleen voor vwo; havo slaat hem over. Binnen vwo zijn er twee routes
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| De computer doet echt twee dingen tegelijk | Zegt "die taak loopt ernaast" | Slide 6: één processor wisselt snel, het lijkt tegelijk |
-| Een sleep mag nooit | Haalt alle `sleep` weg | Slide 8: `sleep(10)` per ronde is prima. Het gaat om de lengte |
-| `was_pressed()` lost alles op | Antwoord D bij moment 0 of 4 | Het onthoudt de druk, maar het programma reageert nog steeds te laat |
-| Een taak die niets doet, kost niets | Denkt dat een trage sensor "op de achtergrond" wacht | Slide 14: wachten met sleep blokkeert, wachten met een toestand niet |
-| Als de gemiddelde ronde kort is, is het goed | Rekent met 11 ms in plaats van met de langste ronde | Opdracht 5d: een deadline geldt in het slechtste geval |
-| De lamp blijft precies 500 ms | Vergelijkt `laatste = nu` niet met `laatste += periode` | Opdracht 5e: de klok loopt stilletjes achter (de vraag van M2.3 opdracht 5b, nu met een lamp) |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| De klok van één taak | `laatste` | Het moment waarop een taak voor het laatst aan de beurt was | `laatste_knipper = nu` | `sleep(500)` |
+| Een ronde van de lus | ronde | Eén keer langs alle taken, met daarna een korte sleep | 10 ms bij `taken_2_klok.py` | Eén taak die 750 ms duurt |
+| Een taak opknippen | toestand | De variabele die onthoudt of de sensor rust of bezig is | `meting_bezig = True` | `sleep(750)` |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| De computer doet echt twee dingen tegelijk | Zegt "die taak loopt ernaast" | Op slide 6 zeggen dat één processor snel wisselt | Slide 6: één processor wisselt snel, het lijkt tegelijk | Hypothese |
+| Een sleep mag nooit | Haalt alle `sleep` weg | Op slide 8 zeggen dat een korte sleep prima is | Slide 8: `sleep(10)` per ronde is prima. Het gaat om de lengte | Hypothese |
+| `was_pressed()` lost alles op | Antwoord D bij moment 0 of 4 | Het verschil met `is_pressed()` in één zin noemen bij moment 0 | Het onthoudt de druk, maar het programma reageert nog steeds te laat | Hypothese |
+| Een taak die niets doet, kost niets | Denkt dat een trage sensor "op de achtergrond" wacht | Slide 13 eerst laten voorspellen | Slide 14: wachten met sleep blokkeert, wachten met een toestand niet | Hypothese |
+| Als de gemiddelde ronde kort is, is het goed | Rekent met 11 ms in plaats van met de langste ronde | Bij opdracht 5 vragen naar de langste ronde | Opdracht 5d: een deadline geldt in het slechtste geval | Hypothese |
+| De lamp blijft precies 500 ms | Vergelijkt `laatste = nu` niet met `laatste += periode` | Opdracht 1f laten doen: de gemiste wissel wordt niet ingehaald | Opdracht 5e: de klok loopt stilletjes achter (de vraag van M2.3 opdracht 5b, nu met een lamp) | Hypothese |
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- M2.8` vanuit `tooling/projects/informatica`). Slide 5, 11 en 14 hebben klikken; bedien ze in het venster dat de klas ziet.
+- Deck: `slides.md` in deze map (`npm run les -- M2.8` vanuit `tooling/projects/informatica`). Slide 5, 11 en 14 hebben klikken; bedien ze in het venster dat de klas ziet. Doel per hulpmiddel: het spel "ogen dicht" (slide 3 en 4) dient de ontdekking van doel 1, `TaakTijdlijn` (slide 5, 11 en 14) dient doel 1 en 3, `CodeSpoor` (slide 8) doel 2, `MetingToestand` (slide 15) doel 3, `taken_wereld.py` en de rapporten doel 1 tot en met 3.
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - `materiaal/sim_microbit.py` (gelijk aan de versie van M1.1), `materiaal/taken_wereld.py` (de wereld met lamp, trage sensor, pomp en knop) en de vier programma's `taken_1_slaap.py` tot en met `taken_4_toestand.py`. Dit is de route zonder hardware: Python 3.11 of nieuwer (Thonny is een voorbeeld), alles in dezelfde map zetten. Het rapport komt vanzelf na 7 seconden, met de regel "simulatie klaar" van `sim_microbit` ervoor. Let op: in de simulatie loopt de klok alleen bij `sleep()`; een lus zonder `sleep` blijft dus hangen. Voor opdracht 2 en 3 zit er altijd een `sleep(10)` in. Alle getallen in het deck en de antwoorden komen hieruit. Op de tijdlijn in het deck zijn dezelfde getallen nagerekend (`components/taken.ts`).

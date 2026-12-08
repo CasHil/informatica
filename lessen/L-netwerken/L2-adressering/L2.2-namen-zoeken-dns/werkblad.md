@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Zo werkt het zoeken in alle opdrachten:
 
 - Een naam lees je **van rechts naar links**. De resolver begint bij de wortelserver, dan de server van het topniveau (zoals `.example`), dan de server van het domein.
@@ -127,8 +129,8 @@ print(zoek("shop.bakkerij.example"))
 print(zoek("www.bakkerij.test"))
 ```
 
-**a.** Voorspel wat het programma afdrukt. Voer het dan uit.
+**a.** (traceren) Voorspel wat het programma afdrukt. Voer het dan uit.
 
-**b.** Voeg onder `servers` een regel `geheugen = {}` toe, en laat `zoek` eerst kijken of `naam in geheugen` staat (dan `return geheugen[naam]`) en na het zoeken `geheugen[naam] = server` doen. Roep `zoek("shop.bakkerij.example")` twee keer aan. Wat is nu anders aan de tweede aanroep?
+**b.** (schrijven) Voeg onder `servers` een regel `geheugen = {}` toe, en laat `zoek` eerst kijken of `naam in geheugen` staat (dan `return geheugen[naam]`) en na het zoeken `geheugen[naam] = server` doen. Roep `zoek("shop.bakkerij.example")` twee keer aan. Wat is nu anders aan de tweede aanroep?
 
-**c.** (vwo) Hoe zorg je dat de resolver ook onthoudt welke server bij `fietsclub.example` hoort, zodat `mail.fietsclub.example` na `www.fietsclub.example` maar één vraag kost? Schrijf het in woorden.
+**c.** (vwo, uitleggen) Hoe zorg je dat de resolver ook onthoudt welke server bij `fietsclub.example` hoort, zodat `mail.fietsclub.example` na `www.fietsclub.example` maar één vraag kost? Schrijf het in woorden.

@@ -30,19 +30,19 @@ Twee betekenissen van "laag" komen voor. De kolom Laag in de maatregelentabel ge
 
 Aan het eind van deze les kan de leerling:
 
-1. een netwerk ontwerpen voor een kleine organisatie en de keuze tussen client-server, peer-to-peer en cloud uitleggen met functies en gegevens;
-2. bij elke dreiging in dat ontwerp de eigenschap, de plek en passief of actief bepalen en een maatregel adviseren met zijn grens;
-3. zeggen wat er na de maatregelen overblijft en een rij uit het eigen advies in twee minuten uitleggen.
+1. een netwerk **ontwerpen** voor een kleine organisatie en de keuze tussen client-server, peer-to-peer en cloud uitleggen met functies en gegevens (creëren). Je laat het zien door een schema met een keuze en een reden te maken (werkblad stap 2 en 3, M1);
+2. bij elke dreiging in dat ontwerp de eigenschap, de plek en passief of actief **bepalen** en een maatregel **adviseren** met zijn grens (evalueren). Je laat het zien door minstens vier dreigingen met maatregel en grens in de tabellen te zetten (controle 3 en 4, M2, exit-ticket vraag 2);
+3. **uitleggen** wat er na de maatregelen overblijft en een rij uit het eigen advies in twee minuten toelichten (begrijpen). Je laat het zien door een restrisico te noemen (exit-ticket vraag 3) en een rij uit te leggen met de vier vragen (M4).
 
 Waarom dit ertoe doet: dit is wat een beveiligingsadviseur doet. Met één A4 laat de leerling zien dat hij niet alleen losse maatregelen kent, maar ze aan een situatie kan koppelen en de grens ervan kan noemen.
 
-De doelen komen op slide 6, na de ontdekking. Dat is bewust: de klas ziet eerst zelf dat bij elke zwakke plek een dreiging, een maatregel en een grens hoort.
+De doelen komen op slide 6, na de ontdekking. Dat is bewust: de klas ziet eerst zelf dat bij elke zwakke plek een dreiging, een maatregel en een grens hoort. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over de keten (controle 1) | Schrijft een letter, steekt op |
+| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over de keten (controle 1) en een vraag over L2.2 | Schrijft een letter, steekt op |
 | 0:03 | Ontdekken | 3, 4, 5 | Praktijk Beweegwijs, vijf zwakke plekken, de keten | Voorspelt eerst, noemt eigenschap en passief of actief |
 | 0:09 | Leerdoelen | 6 | Benoemt de doelen en het waarom | Luistert |
 | 0:10 | Route en beoordeling | 7, 8 | Planning, aftekenen en de zeven onderdelen | Kijkt, stelt vragen |
@@ -54,6 +54,8 @@ De doelen komen op slide 6, na de ontdekking. Dat is bewust: de klas ziet eerst 
 
 Tijdsom: 3 (voorkennis) + 6 (ontdekken) + 1 (doelen) + 3 (route en beoordeling) + 5 (voordoen met controle 2 en 3) + 10 (deel 1) + 12 (deel 2) + 5 (afronden) + 4 (exit-ticket) + 1 (inleveren) = 50 minuten.
 
+Het langste stuk uitleg achter elkaar is de route en de beoordeling (slide 7 en 8): ongeveer 3 minuten. Het voordoen op slide 9 duurt 3 minuten, met een klik per stap.
+
 **Loopt de les uit:** eerst vervalt slide 8 (de beoordeling wordt getoond bij het werkblad; ik laat de leerlingen het blok "Hierop word je beoordeeld" zelf lezen). Daarna vervalt controle 3 (slide 11). Het afronden kort ik in tot 3 minuten. Aftekenen bij 0:28 en 0:40, de ontdekking en het exit-ticket sla ik nooit over.
 
 ## Voorkennis activeren
@@ -64,6 +66,7 @@ Tijdsom: 3 (voorkennis) + 6 (ontdekken) + 1 (doelen) + 3 (route en beoordeling) 
 - Wie D kiest, vergeet de vraag "wat dekt het, wat niet". Ik zeg de vier vragen op (dreiging, maatregel, wat dekt het, wat niet): die zijn straks de kolommen van het advies.
 - Wie B of C kiest, kent de begrippen niet meer: ik laat de klas L4.1 en L4.2 in twee zinnen samenvatten.
 - Bij minder dan 80% goed herhaal ik in één minuut de keten met het voorbeeld van café-wifi uit L4.2.
+- Ophaalvraag uit een eerdere unit (L2.2), mondeling: "Een bezoeker typt een naam. Wat levert DNS op?" Het IP-adres bij die naam. Ik wacht minstens drie seconden, kies een leerling met een naamstokje en laat een tweede leerling het antwoord in eigen woorden herhalen. Wie "de website" zegt, verwart de naam met het adres: ik zeg in één zin dat de resolver de naam omzet in een adres. Dit komt terug in stap 7.
 
 ## Uitleg in kleine stappen
 
@@ -79,6 +82,10 @@ Er komt geen nieuwe stof bij. Twee ideeën, elk op het moment dat de leerlingen 
 1. Slide 3, 2 minuten: "Beweegwijs is een verzonnen fysiotherapiepraktijk met vijf medewerkers." Ik laat het netwerk nog niet zien. De tweetallen schrijven op wat ze verwachten dat er mis kan gaan bij een praktijk met patiëntgegevens, wachtkamer en website.
 2. Slide 4, 3 minuten: het netwerk (klik 0) zonder merktekens. De klas leest wat er staat: één server met dossiers, afspraken en website; één wifi; beheer op afstand open; geen kopie. Dan klik 1 tot en met 5: eerst vraag ik de eigenschap en passief of actief, dan onthul ik.
 3. Slide 5, 1 minuut: de keten "dreiging, maatregel, grens", bij plek 3: een vreemd adres op de beheerpoort, de firewall uit L4.2, een gelekt wachtwoord als grens.
+
+Bij de demo op slide 4 zeg ik vooraf waarop de klas let: op welke plekken een aanvaller kan zitten. Na elke klik verklaart een leerling waarom die plek een dreiging is en welke eigenschap het raakt.
+
+**Verbinding:** op slide 9 zeg ik bij elke klik uit welke les het onderdeel komt: de plek en de eigenschap uit L4.1, de maatregel en de grens uit L4.2. Alleen het restrisico is nieuw.
 
 Vragen die helpen: "Wie zit er onderweg?", "Wat zou je als beheerder doen?", "En waar helpt dat niet?"
 
@@ -98,7 +105,7 @@ Vragen die helpen: "Wie zit er onderweg?", "Wat zou je als beheerder doen?", "En
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten waarbij iedereen antwoordt, naast de aftekenmomenten. Bij elk moment ga ik pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten waarbij iedereen antwoordt, naast de aftekenmomenten. Bij elk moment ga ik pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort, voordat het tweetal zelfstandig werkt.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -130,18 +137,31 @@ Tweetallen die bij M1 achterlopen, krijgen van mij de tip: "Eerst een schema en 
 
 ## Zelfstandig werken
 
-**Slides 12, 13 en 14, 27 minuten in tweetallen.** Het tweetal kiest een scenario en werkt het werkblad af. Alleen starten als moment 3 en 4 goed gingen; anders eerst een rij samen doen.
+**Slides 12, 13 en 14, 27 minuten in tweetallen.** Het tweetal kiest een scenario en werkt het werkblad af. Begin pas als moment 3 en 4 goed gingen; anders eerst een rij samen doen.
 
-| Stap op het werkblad | Inhoud | Richttijd in de les | Niveau |
-| --- | --- | --- | --- |
-| 1 | Planningsblad invullen | 1 minuut | beide |
-| 2 | Scenario kiezen en het netwerk tekenen | 3 minuten | beide |
-| 3 | Keuze client-server, peer-to-peer of cloud, met reden | 2 minuten | beide |
-| 4 | Dreigingstabel: minstens vier eigen rijen (vwo vijf), één rij ongeveer een minuut; de voorbeeldrij telt niet mee | 4 minuten | beide |
-| 5 | Maatregelentabel met grens, één rij ongeveer twee minuten | 8 minuten | beide |
-| 6 | Restrisico (havo één, vwo per maatregel de afweging) | 1 minuut beginnen, daarna thuis | beide |
-| 7 | Netwerkkennis: de route van een bezoeker met de netwerklagen (L1.2, L2.2) | thuis, 5 minuten | beide |
-| 8 | Controlelijst, eigen werk en uitleg voorbereiden | 5 minuten in de les, thuis afmaken | beide |
+Dit is een practicumles. De instructie staat op slide 12 en geldt voor deel 1, 2 en het afronden. Ze telt mee in de minuten van deel 1:
+
+- Wat: scenario kiezen, schema, keuze en minstens vier dreigingen (deel 2: maatregelen en restrisico).
+- Hoe: in het tweetal. De eerste twee minuten werkt het tweetal zonder hulp en loop ik alleen rond.
+- Hoe lang: deel 1 tien minuten, deel 2 twaalf minuten en afronden vijf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan het andere tweetal, dan ik.
+- Het werk: ik teken af bij M1 en M2; wat niet af is, is thuiswerk.
+- Klaar: begin aan de maatregelentabel (stap 5) of aan stap 7.
+
+Zitten leerlingen bij controle 3 of 4 onder de 80%, dan doen ze de eerste rij samen met mij. Dat is de makkelijkste rij, omdat de voorbeeldrij al klaar staat.
+
+| Stap op het werkblad | Soort | Inhoud | Richttijd in de les | Niveau |
+| --- | --- | --- | --- | --- |
+| 1 | vastzetting | Planningsblad invullen | 1 minuut | beide |
+| 2 | synthese | Scenario kiezen en het netwerk tekenen | 3 minuten | beide |
+| 3 | synthese | Keuze client-server, peer-to-peer of cloud, met reden | 2 minuten | beide |
+| 4 | verdieping | Dreigingstabel: minstens vier eigen rijen (vwo vijf), één rij ongeveer een minuut; de voorbeeldrij telt niet mee | 4 minuten | beide |
+| 5 | verdieping | Maatregelentabel met grens, één rij ongeveer twee minuten | 8 minuten | beide |
+| 6 | synthese | Restrisico (havo één, vwo per maatregel de afweging) | 1 minuut beginnen, daarna thuis | beide |
+| 7 | vastzetting | Netwerkkennis: de route van een bezoeker met de netwerklagen (L1.2, L2.2) | thuis, 5 minuten | beide |
+| 8 | vastzetting | Controlelijst, eigen werk en uitleg voorbereiden | 5 minuten in de les, thuis afmaken | beide |
+
+Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij stap 4 vraag ik "Wat is je volgende stap?", bij stap 5 "Hoe controleer je dat?".
 
 Samen is dat 24 minuten werk, plus 2 minuten voor controle 4 en 1 minuut speling: de 27 minuten van deel 1, deel 2 en afronden. Wat niet past, is thuiswerk.
 
@@ -158,7 +178,7 @@ Samen is dat 24 minuten werk, plus 2 minuten voor controle 4 en 1 minuut speling
 3. Wat blijft er over na die maatregel? (doel 3)
 4. Hoeveel minuten denk je thuis nog nodig te hebben, en wat moet je nog doen?
 
-Na de les lees ik de briefjes: bij vraag 4 zie ik wie achterloopt, bij vraag 2 of de leerling de keten kent. Ik schrijf bij tweetallen die achterlopen een korte aantekening voor M3.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: goed … %, fout … %. Vraag 3: goed … %, fout … %. Bij vraag 4 zie ik wie achterloopt; ik schrijf bij tweetallen die achterlopen een korte aantekening voor M3. Er is geen volgende les in dit thema. Is bij een vraag minder dan 80% goed, dan stel ik bij het aftekenen van M3 en in het gesprek (M4) juist die regelvraag.
 
 **Slide 16, 1 minuut.** Ik noem de plek en de datum van M3 en zeg dat het gesprek volgt op een moment dat ik zelf kies. Het thema Netwerken is hiermee afgesloten.
 
@@ -167,24 +187,30 @@ Na de les lees ik de briefjes: bij vraag 4 zie ik wie achterloopt, bij vraag 2 o
 - **Havo:** een scenario met minstens vier dreigingen, vier maatregelen met een grens, één restrisico, een kort hoofdstuk netwerkkennis. Het werkblad geeft de tabellen.
 - **Vwo:** minstens vijf dreigingen, waaronder één die bij de gekozen indeling hoort (bijvoorbeeld de zwakke schakel van client-server of de kopie die niet klopt bij peer-to-peer, met de meerderheid van L3.2 als mogelijke maatregel); bij het restrisico per maatregel een afweging tussen veiligheid en gemak of kosten; minstens één maatregel waarvan de keuze tegen een alternatief wordt afgewogen. Dit staat bij de niveaus van het beoordelingsmodel.
 - **Sneller klaar (beide):** het advies voorlezen aan een ander tweetal en vragen: "Welke aanval komt er nog doorheen?"
-- **Meer steun nodig:** de eerste rij van de dreigings- en maatregelentabel staat al ingevuld op het werkblad; de vier vragen op een hulpkaartje; een rij samen met mij.
+- **Meer steun nodig:** de eerste rij van de dreigings- en maatregelentabel staat al ingevuld op het werkblad; de vier vragen op een kaartje naast het werkblad; een rij samen met mij.
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Meer maatregelen is altijd beter | "Alles beveiligen" als advies | Controle 3: een goed advies kiest bij elke dreiging één maatregel met een grens |
-| Een maatregel dekt alle dreigingen | Eén firewall voor alles | Vraag: "Welke aanval komt er nog doorheen?" |
-| Een restrisico is een nadeel | "Het kost veel" | Een restrisico is wat overblijft; kosten staan in de afweging |
-| Cloud betekent veilig | Cloud als maatregel genoemd | Cloud is een indeling uit L3.1, geen maatregel; de gegevens staan bij een ander, dat is een nieuwe dreiging |
-| Peer-to-peer heeft geen zwakke schakel dus is veilig | Gekozen zonder dreiging | L4.1 opdracht 4: een peer kan een veranderde kopie doorgeven |
-| De dreiging is "hackers" | Geen plek, geen eigenschap | Vraag: "Waar zit hij, wat doet hij, welke eigenschap?" |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Dreiging | dreiging | Een plek, wat de aanvaller daar doet en welke eigenschap het raakt | Een vreemd adres op de beheerpoort van de server | "Hackers" |
+| Grens | grens | Wat een maatregel niet tegenhoudt | Een firewall houdt een gelekt wachtwoord niet tegen | Wat de maatregel kost |
+| Restrisico | restrisico | Wat overblijft nadat de maatregel is genomen | Een beheerder kan zich vergissen | Een nadeel zoals de kosten |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Meer maatregelen is altijd beter | "Alles beveiligen" als advies | Slide 11: de klas ziet dat het hoogste antwoord één maatregel met een grens heeft | Controle 3: een goed advies kiest bij elke dreiging één maatregel met een grens | Hypothese |
+| Een maatregel dekt alle dreigingen | Eén firewall voor alles | Slide 9, klik 4: ik noem bij de firewall direct wat hij niet dekt | Vraag: "Welke aanval komt er nog doorheen?" | Hypothese |
+| Een restrisico is een nadeel | "Het kost veel"; of antwoord C bij moment 2 | Slide 9, klik 5: ik zeg dat de kosten in de afweging staan | Een restrisico is wat overblijft; kosten staan in de afweging | Hypothese |
+| Cloud betekent veilig | Cloud als maatregel genoemd | Werkblad stap 3: de vraag naar de zwakke schakel van de gekozen indeling | Cloud is een indeling uit L3.1, geen maatregel; de gegevens staan bij een ander, dat is een nieuwe dreiging | Hypothese |
+| Peer-to-peer heeft geen zwakke schakel dus is veilig | Gekozen zonder dreiging | Werkblad stap 3: de vraag naar de zwakke schakel | L4.1 opdracht 4: een peer kan een veranderde kopie doorgeven | Hypothese |
+| De dreiging is "hackers" | Geen plek, geen eigenschap; of een fout antwoord bij moment 4 | Controle 4: eerst alleen schrijven wat de aanvaller doet | Vraag: "Waar zit hij, wat doet hij, welke eigenschap?" | Hypothese |
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- L4.3` vanuit `tooling/projects/informatica`). Slide 4 gebruikt het eigen onderdeel `BeweegwijsNet`, slide 7 `Verloop` (stilstaand beeld). Het beeld hangt alleen aan het kliknummer.
+- Deck: `slides.md` in deze map (`npm run les -- L4.3` vanuit `tooling/projects/informatica`). Slide 4 gebruikt het eigen onderdeel `BeweegwijsNet` (het voorbeeld voor doel 2), slide 7 `Verloop` (stilstaand beeld; het plant M1 tot en met M4, dus doel 1 tot en met 3). Het beeld hangt alleen aan het kliknummer.
 - [Werkblad](werkblad.md), één per tweetal (planningsblad, scenariokaarten, tabellen, controlelijst, eigen werk, logboek) en één per leerling voor het eigen-werkblok, en de [antwoorden](antwoorden.md) met een uitgewerkt voorbeeld, het volledige beoordelingsmodel met niveaus en weging, het cijfer berekenen en de regelvragen.
-- Wisbordjes en stiften, mijn lijst voor aftekenen en regelvragen, briefjes voor het exit-ticket, een computer of kladpapier voor het schema (papier is genoeg).
+- Wisbordjes en stiften (controle 4, doel 1 en 2), mijn lijst voor aftekenen en regelvragen (M1 tot en met M4, doel 1 tot en met 3), briefjes voor het exit-ticket (alle doelen), een computer of kladpapier voor het schema (papier is genoeg).
 - De plek waar de leerlingen inleveren, vooraf klaargezet (de elektronische leeromgeving of een gedeelde map), met de datum voor M3.
 - Alle namen van organisaties in de scenario's zijn verzonnen en niet gebaseerd op een echte organisatie; dat de leerlingen er netwerken voor ontwerpen, is een denkoefening. Geen echt netwerk wordt gebruikt of getest.
 - Bronnen voor de docent: L3.1, L4.1 en L4.2 (deze map), E2.1 tot en met E2.3. Het cijfer volgt de formule van het practicum D1.25 (1 + 9 × punten : 100). Deze les toont geen foutmelding.

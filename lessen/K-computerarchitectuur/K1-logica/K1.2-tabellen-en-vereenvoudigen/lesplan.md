@@ -18,13 +18,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. de waarheidstabel van een formule met drie variabelen maken (acht rijen, binair geteld) en zeggen dat n variabelen 2 tot de macht n rijen geven;
-2. met waarheidstabellen beslissen of twee formules gelijk zijn;
-3. een formule vereenvoudigen met de wetten van De Morgan en de dubbele ontkenning, en elke stap met een regel onderbouwen.
+1. de waarheidstabel van een formule met drie variabelen **maken** (acht rijen, binair geteld) en zeggen dat n variabelen 2 tot de macht n rijen geven (toepassen). Je laat het zien door de tabel met een tussenkolom per operator in te vullen en het aantal rijen voor vier of vijf variabelen te noemen;
+2. met waarheidstabellen **bepalen** of twee formules gelijk zijn (analyseren). Je laat het zien door de twee laatste kolommen te vergelijken en te zeggen in welke rij ze verschillen, of dat ze nergens verschillen;
+3. een formule **vereenvoudigen** met de wetten van De Morgan en de dubbele ontkenning (toepassen). Je laat het zien door de kortere formule op te schrijven; bij de opdrachten noem je bij elke stap ook de regel.
 
 Waarom dit ertoe doet: een kortere formule is een kleinere schakeling, met minder poorten, minder stroom en minder chip. En met een tabel kun je altijd controleren of omschrijven goed is gegaan.
 
-De doelen komen op slide 6, na het zoekspel: de leerlingen ontdekken eerst zelf dat verschillend uitziende formules hetzelfde kunnen doen.
+De doelen komen op slide 6, na het zoekspel: de leerlingen ontdekken eerst zelf dat verschillend uitziende formules hetzelfde kunnen doen. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -46,6 +46,8 @@ De doelen komen op slide 6, na het zoekspel: de leerlingen ontdekken eerst zelf 
 
 De tijden tellen op tot 50 minuten: 3 + 8 + 1 + 2 + 6 + 7 + 3 + 6 + 10 + 3 + 1 = 50.
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 8: 5 minuten, waarin de klas het aantal rijen en elke kolom voorspelt.
+
 **Loopt de les uit:** slide 13 (regel bewijzen met een tabel) vervalt; opdracht 4a vraagt hetzelfde. Laat in de ontdekking e en f klassikaal doen. Kort het zelfstandig werken in tot opdracht 4 of 5a. Controle 1, 3, 4 en het exit-ticket sla ik nooit over.
 
 ## Voorkennis activeren
@@ -55,6 +57,7 @@ De tijden tellen op tot 50 minuten: 3 + 8 + 1 + 2 + 6 + 7 + 3 + 6 + 10 + 3 + 1 =
 - Goed antwoord: B (`NOT A AND B`).
 - Wie D kiest, heeft A en B verwisseld; wie A kiest, vergeet het NOT; wie C kiest, rekent NOT B niet uit.
 - Mondeling: "Hoeveel rijen heeft een tabel met twee variabelen?" (vier, in de volgorde 00, 01, 10, 11).
+- Tweede vraag, mondeling, uit C4.1 (een eerdere unit): "Je telt binair: 010, 011. Wat komt daarna?" Goed: `100`. Ik wacht minstens drie seconden en kies de leerling met een naamstokje; een tweede leerling zegt het in eigen woorden na. Wie `020` of `012` zegt, rekent met tientallen: dan tel ik samen 000 tot 011 hardop. Dit heb ik straks nodig voor de acht rijen van slide 8.
 
 ## Uitleg in kleine stappen
 
@@ -73,6 +76,10 @@ De tijden tellen op tot 50 minuten: 3 + 8 + 1 + 2 + 6 + 7 + 3 + 6 + 10 + 3 + 1 =
 3. Een leerling zegt de regel: dezelfde laatste kolom, dus hetzelfde gedrag. Daarna slide 5, het woord "gelijk" (ook wel equivalent).
 
 Ik zeg tot slide 5 niets over De Morgan. Vragen die helpen: "Zien ze er hetzelfde uit?", "In welke rij ben je zeker dat ze verschillen?"
+
+De klas let op de laatste kolom van de eigen formule en op welke twee kolommen gelijk zijn. Een leerling verklaart, gekozen met een naamstokje, waarom twee formules die er anders uitzien toch gelijk zijn.
+
+**Verbinding:** op slide 10 wijs ik terug naar de paren a-d en b-f van slide 4 (van ontdekking naar regel), en op slide 8 koppel ik de rijen aan het binair tellen van C4.1.
 
 ## Voordoen (hardop denken)
 
@@ -97,7 +104,7 @@ Ik zeg erbij: elke stap heeft een regelnaam; wie een stap niet kan benoemen, sch
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten, overal wisbordjes en de 80%-regel.
+Vier controlemomenten. Iedereen antwoordt tegelijk op een wisbordje en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en geef ik de beurt willekeurig met een naamstokje. "Zijn er vragen?" is geen controlemoment. Onder de 80% volgt de actie uit de laatste kolom en een extra opgave van hetzelfde soort, voordat het zelfstandig werken begint.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -121,16 +128,27 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 16, 10 minuten, inclusief het pakken van pen en werkblad.** Alleen starten als controle 4 goed ging. Anders eerst opdracht 3 klassikaal met `NOT (NOT A AND B)` en de tijd inkorten.
+**Slide 16, 10 minuten, inclusief het pakken van pen en werkblad.** Begin pas als controle 4 goed ging. Anders eerst opdracht 3 klassikaal met `NOT (NOT A AND B)` en de tijd inkorten.
 
-| Opdracht | Inhoud | Minuten | Havo | Vwo |
-| --- | --- | --- | --- | --- |
-| 2 | Tabel met drie variabelen | 4 | in de les | overslaan |
-| 4a | Zijn `A OR (A AND B)` en `A` gelijk? | 3 | in de les | overslaan |
-| 4b | Zijn `A AND (B OR C)` en `(A AND B) OR (A AND C)` gelijk? | 5 | extra | in de les |
-| 5a | `NOT (NOT A AND NOT B)` korter | 3 | in de les | in de les (2 minuten) |
-| 5b | `NOT (A AND B) AND A`: bewijs met een tabel (havo), herschrijf met de regelkaart (vwo) | 3 | huiswerk | in de les |
-| 6 | Python: gelijkheid laten controleren | 10 | huiswerk | huiswerk |
+De instructie telt mee in de tien minuten en staat ook op de slide:
+
+- Wat: havo opdracht 2, 4a en 5a; vwo opdracht 4b, 5a en 5b.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: tien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart en de regelkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat huiswerk heet, doe je thuis.
+- Klaar: opdracht 6.
+
+| Opdracht | Soort | Inhoud | Minuten | Havo | Vwo |
+| --- | --- | --- | --- | --- | --- |
+| 2 | vastzetting | Tabel met drie variabelen | 4 | in de les | overslaan |
+| 4a | vastzetting | Zijn `A OR (A AND B)` en `A` gelijk? | 3 | in de les | overslaan |
+| 4b | verdieping | Zijn `A AND (B OR C)` en `(A AND B) OR (A AND C)` gelijk? | 5 | extra | in de les |
+| 5a | vastzetting | `NOT (NOT A AND NOT B)` korter | 3 | in de les | in de les (2 minuten) |
+| 5b | verdieping | `NOT (A AND B) AND A`: bewijs met een tabel (havo), herschrijf met de regelkaart (vwo) | 3 | huiswerk | in de les |
+| 6 | synthese | Python: gelijkheid laten controleren | 10 | huiswerk | huiswerk |
+
+Wie bij controle 4 onder de balk zat, werkt de eerste minuten met mij aan opdracht 3 en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 en 4 vraag ik "Hoe controleer je je tabel?", bij opdracht 5 "Hoe weet je dat je korte formule klopt?".
 
 Budget: havo 4 + 3 + 3 = 10 minuten, vwo 5 + 2 + 3 = 10 minuten. Computers zijn alleen nodig voor opdracht 6.
 
@@ -144,29 +162,37 @@ Budget: havo 4 + 3 + 3 = 10 minuten, vwo 5 + 2 + 3 = 10 minuten. Computers zijn 
 2. Zijn `A OR (A AND B)` en `A` gelijk? Hoe weet je dat? (doel 2, antwoord: ja, de tabel geeft voor elke rij dezelfde uitkomst, 0 0 1 1)
 3. Schrijf `NOT (NOT A AND B)` korter. (doel 3, antwoord `A OR NOT B`)
 
-Vragen 1 en 3 vertellen of K2.1 een korte herhaling nodig heeft (acht rijen, De Morgan). Slide 18 is de vooruitblik: een formule wordt een schakeling.
+Na de les noteer ik per antwoord het percentage. Vraag 1: 32 … %, 10 … %, 25 … %, anders … %. Vraag 2: ja met de tabel als reden … %, ja zonder reden … %, nee … %. Vraag 3: `A OR NOT B` … %, anders … %. Is minder dan 80% goed bij vraag 1 of 3, dan laat ik aan het begin van K2.1 eerst één opgave zien: acht rijen invullen, of een formule met De Morgan omschrijven. Is minder dan 80% goed bij vraag 2, dan leg ik twee kolommen naast elkaar op het bord.
+
+Slide 18 is de vooruitblik: een formule wordt een schakeling.
 
 ## Differentiatie havo/vwo
 
-- **Havo:** twee en drie variabelen, De Morgan en dubbele ontkenning; gelijkheid bewijzen met een tabel; de regelkaart mag altijd gebruikt worden.
-- **Vwo:** ook de verdeelwet (4b) en herschrijven met de regelkaart zonder tabel (5b). Vwo ziet dat een tabel een bewijs is: acht rijen zijn alle mogelijkheden.
+- **Havo:** (vastzetting en verdieping) twee en drie variabelen, De Morgan en dubbele ontkenning; gelijkheid bewijzen met een tabel; de regelkaart mag altijd gebruikt worden.
+- **Vwo:** (verdieping) ook de verdeelwet (4b) en herschrijven met de regelkaart zonder tabel (5b). Vwo ziet dat een tabel een bewijs is: acht rijen zijn alle mogelijkheden.
 - **Sneller klaar (beide):** opdracht 6, Python laat zien of twee formules gelijk zijn.
 - **Meer steun nodig:** opdracht 3 met de regelkaart ernaast, en de tabel eerst invullen voor je omschrijft.
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Formules die er anders uitzien doen iets anders | Antwoord A bij controle 1 | Opdracht 1: de paren a-d, b-f, c-e |
-| Eén rij gelijk is genoeg | Antwoord B of D bij controle 1 | "Eén rij anders is genoeg om niet gelijk te zijn" |
-| Bij De Morgan blijft de operator hetzelfde (`NOT (A AND B)` is `NOT A AND NOT B`) | Antwoord A of B bij controle 3 | Slide 4: a en b hebben verschillende kolommen |
-| Drie variabelen is zes rijen (twee keer drie) | Antwoord C bij controle 2 of 6 rijen op het werkblad | Verdubbelen: elke variabele zet de rijen er nog eens onder |
-| Een tabel van een paar rijen is een bewijs | Maakt maar twee van de vier rijen | Een bewijs heeft alle rijen |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Gelijk | gelijk | Twee formules zijn gelijk als hun laatste kolom in elke rij dezelfde is | `NOT (A AND B)` en `NOT A OR NOT B` | `NOT (A AND B)` en `NOT A AND NOT B` (rij 01 verschilt) |
+| De Morgan | De Morgan | De regel dat een NOT voor een haakje naar binnen gaat en dat AND en OR dan wisselen | `NOT (A OR B)` wordt `NOT A AND NOT B` | `NOT (A OR B)` wordt `NOT A OR NOT B` |
+| Vereenvoudigen | vereenvoudigen | Een formule omschrijven tot een kortere, gelijke formule, met een regel per stap | `NOT (NOT A OR B)` wordt `A AND NOT B` | Een stap zonder regel |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Formules die er anders uitzien doen iets anders | Antwoord A bij controle 1 | De ontdekking met de zes formules vóór het woord "gelijk" (slide 3 tot en met 5) | Opdracht 1: de paren a-d, b-f, c-e | Hypothese |
+| Eén rij gelijk is genoeg | Antwoord B of D bij controle 1 | Slide 7 en zeggen: "één rij anders is genoeg" | "Eén rij anders is genoeg om niet gelijk te zijn" | Hypothese |
+| Bij De Morgan blijft de operator hetzelfde (`NOT (A AND B)` is `NOT A AND NOT B`) | Antwoord A of B bij controle 3 | Slide 10 zegt "AND wordt OR, OR wordt AND" hardop | Slide 4: a en b hebben verschillende kolommen | Hypothese |
+| Drie variabelen is zes rijen (twee keer drie) | Antwoord C bij controle 2 of 6 rijen op het werkblad | De klas voorspelt het aantal rijen voordat slide 8 ze toont | Verdubbelen: elke variabele zet de rijen er nog eens onder | Hypothese |
+| Een tabel van een paar rijen is een bewijs | Maakt maar twee van de vier rijen | Slide 13: alle rijen, ook bij de opname | Een bewijs heeft alle rijen | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- K1.2` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md) met regelkaart, één per leerling, en de [antwoorden](antwoorden.md).
+- [Werkblad](werkblad.md) met hulpkaart en regelkaart (de regelkaart dient doel 3), één per leerling, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Een computer met Python voor opdracht 6 (mag thuis).
 - Namen als "De Morgan" zijn de gangbare namen voor deze regels; of het schoolexamen de naam eist: nakijken: bij de eigen sectie.

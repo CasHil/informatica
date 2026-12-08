@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Zo tellen we stappen in deze les:
 
 - Een vakje of een knoop bekijken: **1 stap**.
@@ -87,7 +89,7 @@ def pak(geheugen, kop, index):
     return geheugen[plek]["naam"]
 ```
 
-**a.** Volg `pak(geheugen, kop, 3)` met een spoortabel. Wat geeft de functie terug?
+**a.** (traceren) Volg `pak(geheugen, kop, 3)` met een spoortabel. Wat geeft de functie terug?
 
 | na lus | plek | naam in dat vakje |
 | --- | --- | --- |
@@ -98,7 +100,7 @@ def pak(geheugen, kop, index):
 
 Teken ook de keten met pijlen: in welke volgorde staan de namen?
 
-**b.** (huiswerk)
+**b.** (traceren en uitleggen, huiswerk)
 
 1. Met welke derde parameter geeft `pak(geheugen, kop, ...)` het woord `"Eva"`?
 2. `pak(geheugen, kop, 5)` geeft een foutmelding. Volg de lus met de hand: welke waarde heeft `plek` na de vijfde keer? Leg uit waarom Python dan vastloopt. (Met een computer: draai het en schrijf de laatste regel van de foutmelding over.)
@@ -108,16 +110,16 @@ Teken ook de keten met pijlen: in welke volgorde staan de namen?
 
 Je gebruikt `geheugen`, `kop` en `pak` uit opdracht 4.
 
-**a.** Schrijf een functie `voorin(geheugen, kop, naam)` die een nieuwe knoop voorin zet en de **nieuwe kop** teruggeeft. Test hem:
+**a.** (schrijven) Schrijf een functie `voorin(geheugen, kop, naam)` die een nieuwe knoop voorin zet en de **nieuwe kop** teruggeeft. Test hem:
 
 ```python
 kop = voorin(geheugen, kop, "Mo")
 print(pak(geheugen, kop, 0), pak(geheugen, kop, 1))
 ```
 
-**b.** Schrijf een functie `lengte(geheugen, kop)` die telt hoeveel knopen de keten heeft. Je weet het aantal niet vooraf, dus je gebruikt een `while`. Tip: `plek is not None` betekent "`plek` is niet `None`": er is nog een knoop. Hoeveel stappen (knopen bekijken) kost dat bij n knopen?
+**b.** (schrijven) Schrijf een functie `lengte(geheugen, kop)` die telt hoeveel knopen de keten heeft. Je weet het aantal niet vooraf, dus je gebruikt een `while`. Tip: `plek is not None` betekent "`plek` is niet `None`": er is nog een knoop. Hoeveel stappen (knopen bekijken) kost dat bij n knopen?
 
-**c.** (extra, alleen als je klassen uit D1.26 kent) Bouw `kop → Sam → Noor → Daan` met een klasse `Knoop` die twee attributen heeft: `naam` en `volgende`. Schrijf `pak(kop, index)` zonder lijst `geheugen`. Wat is hier de wijzer?
+**c.** (schrijven, extra, alleen als je klassen uit D1.26 kent) Bouw `kop → Sam → Noor → Daan` met een klasse `Knoop` die twee attributen heeft: `naam` en `volgende`. Schrijf `pak(kop, index)` zonder lijst `geheugen`. Wat is hier de wijzer?
 
 ## Opdracht 6: waarom `append` toch ongeveer één stap is (vwo, huiswerk)
 
@@ -150,8 +152,8 @@ for n in (25_000, 50_000, 100_000):
     print(n, round(tijd(n, False), 4), round(tijd(n, True), 4))
 ```
 
-**a.** Voorspel voor je het draait: wat gebeurt er met de tijd van `append` als n twee keer zo groot wordt? En met die van `insert(0, ...)`? Denk aan opdracht 2 en aan de verdubbelproef uit B1.7.
+**a.** (traceren) Voorspel voor je het draait: wat gebeurt er met de tijd van `append` als n twee keer zo groot wordt? En met die van `insert(0, ...)`? Denk aan opdracht 2 en aan de verdubbelproef uit B1.7.
 
 **b.** Draai het programma. Klopt je voorspelling? Reken de verhouding tussen n = 50 000 en n = 100 000 uit.
 
-**c.** Waarom is `insert(0, ...)` veel langzamer dan `append`, terwijl het dezelfde Python-lijst is?
+**c.** (uitleggen) Waarom is `insert(0, ...)` veel langzamer dan `append`, terwijl het dezelfde Python-lijst is?

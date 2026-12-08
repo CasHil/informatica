@@ -37,7 +37,7 @@ De eindopdracht levert één cijfer per leerling op, op basis van individueel we
 | **4 Het paradigma echt gebruikt** (15) | De code gebruikt geen enkel kenmerk van het gekozen paradigma | Formeel in het paradigma, maar het kenmerk is niet gebruikt: een klasse als doos met losse functies, of een `map` met een functie die print | De kenmerken zijn aanwezig en de leerling kan ze in de code aanwijzen: functies zonder bijwerkingen met `map`, `filter` of `reduce` (functioneel), of klassen met gegevens en methoden die bij elkaar horen (objectgeoriënteerd) | Als 2, en het paradigma is consequent doorgevoerd en de verantwoording noemt het kenmerk bij de naam |
 | **5 Tests** (10) | Geen tests | Alleen gewone gevallen, of niet alle tests zijn uitgevoerd | Havo: minstens zes tests, waarvan één randgeval. Vwo: acht, waarvan twee randgevallen. Alle zijn uitgevoerd en de uitkomsten staan erbij | Als 2, en dezelfde tests lopen ook over de tweede versie, en bij een fout is het zoekgebied beschreven |
 | **6 Vergelijking** (10) | Geen tweede versie | De tweede versie werkt niet of geeft een andere uitkomst | De tweede versie geeft dezelfde uitkomst en de verantwoording noemt een verschil dat in de code te zien is. Vwo: de wijzigingstest is gedaan en de regels zijn geteld | Als 2, en de vergelijking is onderbouwd met gemeten gegevens (regels, tests, tijd) en trekt een conclusie die klopt met die gegevens |
-| **7 Uitleg in gesprek** (10) | Kan aangewezen regels niet uitleggen | Zegt wat er staat, maar niet waarvoor het dient | Legt in eigen woorden uit wat een regel doet en waarom hij er staat, ook in het vergelijkingsstuk | Als 2, en voorspelt wat er gebeurt als de regel verandert of als de invoer op de rand zit |
+| **7 Uitleg in gesprek** (10) | Kan aangewezen regels niet uitleggen | Zegt wat er staat, maar niet waarvoor het dient | Legt in eigen woorden uit wat een regel doet en waarom hij er staat, ook in de tweede versie | Als 2, en voorspelt wat er gebeurt als de regel verandert of als de invoer op de rand zit |
 
 ### Het cijfer berekenen
 
@@ -302,16 +302,17 @@ Ik raad aan AI-hulp niet te verbieden zonder gesprek, en niet vrij te laten zond
 
 ## Antwoorden op de controlevragen en het exit-ticket
 
-- Ophaalvraag (slide 2): A, het probleem.
-- Controle 1 (slide 8): C, twee versies van één onderdeel.
-- Controle 2 (slide 10): B, hoogstens niveau 1.
-- Controle 3 (slide 12): D, uur 1 kern, uur 2 vergelijking, uur 3 tekst.
-- Controle 4 (slide 13): de leerling schrijft de letter van zijn probleem, ja of nee bij de drie vragen en het paradigma. Goed is een paradigma dat uit de drie vragen volgt, met een reden.
+- Ophaalvraag (slide 2): (R) A, het probleem.
+- Mondelinge vraag uit D2.3: (T1) `ZeroDivisionError`, want `len` is 0. Wie "0" zegt, vergeet de deling aan het eind.
+- Controle 1 (slide 8): (R) C, twee versies van één onderdeel.
+- Controle 2 (slide 10): (T1) B, hoogstens niveau 1.
+- Controle 3 (slide 12): (T2) D, uur 1 kern, uur 2 vergelijking, uur 3 tekst.
+- Controle 4 (slide 13): (T2) de leerling schrijft de letter van zijn probleem, ja of nee bij de drie vragen en het paradigma. Goed is een paradigma dat uit de drie vragen volgt, met een reden.
 
 **Exit-ticket.**
 
-1. Een plan in drie zinnen: probleem en drie vragen, keuze met reden, uren. Goed als de keuze volgt uit het probleem en de uren optellen tot de beschikbare tijd (3 of 4 uur).
-2. Mijlpaal 2: de kern en de tests, op de datum die de school vaststelt; mijlpaal 3: alles. Mijlpaal 4 is het gesprek.
+1. (T2, doel 1 en 3) Een plan in drie zinnen: probleem en drie vragen, keuze met reden, uren. Goed als de keuze volgt uit het probleem en de uren optellen tot de beschikbare tijd (3 of 4 uur). Veelgemaakte fouten: een paradigma zonder reden ("ik ken functioneel"), uren die niet optellen, een plan zonder tests.
+2. (R, doel 2) Mijlpaal 2: de kern en de tests, op de datum die de school vaststelt; mijlpaal 3: alles. Mijlpaal 4 is het gesprek. Veelgemaakte fouten: de mijlpalen omdraaien, of mijlpaal 4 vergeten.
 
 ## Veelgemaakte fouten
 

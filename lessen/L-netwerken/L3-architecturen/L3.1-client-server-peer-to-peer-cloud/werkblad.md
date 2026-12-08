@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Bij elk systeem stel je drie vragen. Ze staan ook op het bord.
 
 1. **Waar staan de gegevens?** Op één plek, of verdeeld?
@@ -102,7 +104,7 @@ def verloren(fotos, uitgevallen):
     return weg
 ```
 
-**a.** Voorspel, zonder te draaien, wat deze drie regels afdrukken. Typ de code daarna over en controleer.
+**a.** (traceren) Voorspel, zonder te draaien, wat deze drie regels afdrukken. Typ de code daarna over en controleer.
 
 ```python
 print(verloren(fotos, ["comp1"]))
@@ -110,6 +112,6 @@ print(verloren(fotos, ["comp1", "comp4"]))
 print(verloren(fotos, ["comp2", "comp3"]))
 ```
 
-**b.** Schrijf een lus die alle paren computers langsloopt en afdrukt welke paren samen een foto laten verdwijnen. Hoeveel paren zijn dat van de vijftien mogelijke? Tip: met `if a < b` neem je elk paar maar één keer.
+**b.** (schrijven) Schrijf een lus die alle paren computers langsloopt en afdrukt welke paren samen een foto laten verdwijnen. Hoeveel paren zijn dat van de vijftien mogelijke? Tip: met `if a < b` neem je elk paar maar één keer.
 
-**c.** Maak een tweede dictionary `ster` waarin alle foto's alleen op `"server"` staan. Wat geeft `verloren(ster, ["server"])`?
+**c.** (schrijven) Maak een tweede dictionary `ster` waarin alle foto's alleen op `"server"` staan. Wat geeft `verloren(ster, ["server"])`?

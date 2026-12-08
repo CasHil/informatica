@@ -31,6 +31,7 @@ Het model scoort 98% op de trainingsdata en 60% op de testdata.
 VOORKENNIS (0:00 tot 0:03). Ophalen uit I2.4. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: D, overfitten: te precies op de trainingsdata gepast. Wie A kiest, zoekt de fout in de machine. Wie B kiest, draait het om: een te simpel model scoort ook op de trainingsdata slecht. Wie C kiest, zoekt de fout bij de testdata: er is geen reden voor.
 Vervolgvraag: "Hoe zie je dit?" Door te testen op data die het model nooit zag. Dat komt vandaag terug.
+Tweede vraag mondeling, uit D1.16: "In punten = {"Sam": 7}: wat is de sleutel en wat is de waarde?" (sleutel "Sam", waarde 7). Ik wacht minstens drie seconden, kies met een naamstokje en laat een tweede leerling het in eigen woorden herhalen. Ik heb dit straks nodig bij de teller in Python.
 Brugzin: "Een model leert uit trainingsdata. Vandaag kijken we naar het model waar je elke dag mee praat: wat is zijn trainingsdata, en wat leert het?"
 -->
 
@@ -103,15 +104,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Tellen welke woorden op een woord volgen
-- Een zin bouwen uit zo'n telling
-- Uitleggen waarom een model onwaarheid kan schrijven
+- Maken: tabel en kans uit een tekst
+- Bouwen: een zin, en waarom hij herhaalt
+- Uitleggen: hoe onwaarheid ontstaat, in twee zinnen
 
 </Stagger>
 
 <!--
 DOELEN (0:10 tot 0:12). Bewust na de ontdekking: ze hebben het idee zelf gevonden.
 Waarom dit ertoe doet: je gebruikt elke dag een chatbot of voorspeltekst. Wie weet wat die doet, weet ook wanneer je hem niet moet geloven.
+Per doel staat het werkwoord en hoe je het laat zien: maken (de tabel invullen), bouwen (de keten opschrijven), uitleggen (twee zinnen).
 Doel 1 controleer ik bij controle 1 en 4, doel 2 bij controle 2, doel 3 bij controle 3 en in het exit-ticket.
 -->
 
@@ -140,7 +142,7 @@ clicks: 6
 <Volgwoord :corpus="['de kat zit op de mat','de hond zit op de bank','de kat eet de vis','de hond eet het brood','de kat slaapt op de bank','de hond slaapt op de mat','het kind eet het brood','het kind zit op de bank','de kat zit op de mat']" :pad="['de','kat','slaapt','op','de','mat','.']" />
 
 <!--
-VOORDOEN, hardop denken (0:15 tot 0:20). Eerst voorspellen: "Wat kan er nu komen?" Dan klikken.
+VOORDOEN, hardop denken (0:15 tot 0:20). Eerst voorspellen: "Wat kan er nu komen?" Dan klikken. Zeg waarop de klas let: de tabel kijkt alleen naar het laatste woord. Aan het eind verklaart een leerling waarom het model een zin kan bouwen die nergens stond.
 Klik 0: "Ik begin met de. Kat komt het vaakst, vier van veertien. Moet ik altijd kat kiezen?"
 Klik 1: "Ik kies kat. Ik kijk alleen nog naar het laatste woord. Na kat: zit twee keer, eet een keer, slaapt een keer. Ik kies slaapt. Niet het vaakste, maar het kan."
 Klik 2: "Slaapt. Daarna altijd op, twee van de twee." Klik 3: "Op. Daarna altijd de, zes van de zes."
@@ -193,6 +195,7 @@ def wat_volgt(woorden, woord):
 UITLEG stap 3 (0:23 tot 0:26). Geen nieuwe Python: een lijst met woorden, een dictionary als teller, een for-lus. Per klik vraag ik: "Welke stap van de tabel is dit?"
 Klik 1: de functie krijgt de lijst van alle woorden en het woord waar het om gaat. Klik 2: loop door de lijst, kijk of dit het woord is. Klik 3: pak het woord erna. Klik 4: tel het in de dictionary. Klik 5: geef de tabel terug.
 wat_volgt(woorden, "de") geeft {'kat': 4, 'mat': 3, 'hond': 3, 'bank': 3, 'vis': 1}. Dat is de tabel van slide 5.
+Ik loop de code regel voor regel na met "de" en zeg de waarden hardop: de teller is leeg, het eerste "de" wordt gevolgd door "kat", dus kat wordt 1. Wie afhaakt, ziet eerst de tabel van slide 5 terug, en ik maak de teller op het bord stap voor stap na.
 Het hele programma met de tekst staat op het werkblad (opdracht 4).
 -->
 
@@ -260,15 +263,16 @@ Jij doet: opdracht 1b, "slaapt" en "kind", alleen. Minder dan 80% goed: 1b samen
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2 en 3
-- Vwo: opdracht 2, 3 en daarna 5
-- Opdracht 4 (Python) is huiswerk
-- Klaar? Opdracht 6
+- Havo: 2 en 3. Vwo: 2, 3, 5.
+- Alleen; eerste twee minuten geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Opdracht 6. Ik kijk mee.
 
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:46). Alleen starten als controle 3 en 4 goed gingen.
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 3 en 4 goed gingen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 2 en 3 kunnen op papier.
 Opdracht 4 vraagt een computer: huiswerk. Vwo: opdracht 5 is huiswerk als de tijd op is. Opdracht 6 (stellingen) is op papier.
 -->
@@ -285,7 +289,7 @@ Opdracht 4 vraagt een computer: huiswerk. Vwo: opdracht 5 is huiswerk als de tij
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 van 2. Dezelfde woorden herhalen zich. Het model voorspelt wat bij zo'n antwoord past, een bron met een echte uitstraling past, het controleert niet of hij bestaat.
-Ik sorteer de briefjes op vraag 3: wie schrijft dat het model liegt of het opzoekt, pak ik aan het begin van I2.6 aan.
+Na de les noteer ik per antwoord het percentage. Is bij vraag 3 minder dan 80% goed, dan laat ik aan het begin van I2.6 de ophaalvraag op slide 2 langer duren.
 -->
 
 ---

@@ -18,13 +18,13 @@ Aanname over de buren: ik neem aan dat C4.4 tot en met C4.6 laten zien dat tekst
 
 Aan het eind van deze les kan de leerling:
 
-1. een byte omzetten naar een getal met min-teken (-128 tot en met 127) en een getal tussen -128 en 127 schrijven als byte, met twee-complement;
-2. in eigen woorden uitleggen waarom een computer sommige kommagetallen, zoals 0,1, niet precies kan bewaren en waarom `0.1 + 0.2` daardoor niet precies `0.3` is;
-3. twee kommagetallen in Python veilig vergelijken door eerst af te ronden met `round()`, in plaats van met `==` (vwo ook met een marge).
+1. een byte **omzetten** naar een getal met min-teken (-128 tot en met 127) en een getal tussen -128 en 127 schrijven als byte, met twee-complement (toepassen). Je laat het zien door de plekwaarden op te tellen of de drie stappen (gewoon, omdraaien, 1 erbij) op te schrijven;
+2. in eigen woorden **uitleggen** waarom een computer sommige kommagetallen, zoals 0,1, niet precies kan bewaren en waarom `0.1 + 0.2` daardoor niet precies `0.3` is (begrijpen). Je laat het zien door de reden in één zin op te schrijven;
+3. twee kommagetallen in Python veilig **vergelijken** door eerst af te ronden met `round()`, in plaats van met `==` (vwo ook met een marge) (toepassen). Je laat het zien door uit vier vergelijkingen de veilige te kiezen en te zeggen hoe je dat doet.
 
 Waarom dit ertoe doet: een teller die ineens negatief wordt of een uitkomst die net niet klopt, lijkt een programmeerfout, maar het is een gevolg van hoe bits getallen opslaan. Wie dat weet, herkent de fout en schrijft code die er niet in trapt.
 
-De doelen komen op slide 5, na het terugtellen van de teller. Dat is een bewuste keuze: de leerlingen vinden eerst zelf dat 11111111 als -1 werkt. Doel 2 is bewust vaag geformuleerd, zodat het resultaat van de kommagetallen een verrassing blijft.
+De doelen komen op slide 5, na het terugtellen van de teller. Dat is een bewuste keuze: de leerlingen vinden eerst zelf dat 11111111 als -1 werkt. Doel 2 is bewust vaag geformuleerd, zodat het resultaat van de kommagetallen een verrassing blijft. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -43,6 +43,8 @@ De doelen komen op slide 5, na het terugtellen van de teller. Dat is een bewuste
 | 0:35 | Zelfstandig werken | 19 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:46 | Afsluiting | 20, 21 | Exit-ticket, vooruitblik | Vult briefje in |
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 8: 4 minuten, waarin de klas de stappen meezegt.
+
 De tijden tellen op tot 50 minuten: 3 + 5 + 1 + 4 + 5 + 2 + 3 + 5 + 4 + 3 + 11 + 4 = 50. Dit is een volle les met twee delen: past in 50 minuten alleen omdat de vaste komma, de marge met `abs()` en de uitleg van IEEE 754 er bewust niet in zitten. Het tempo is hoog, vooral rond het omschakelen op 0:23.
 
 Loopt de les uit: sla stap 3 (slide 10, het bereik van een byte) over en laat het bereik terugkomen in opdracht 2c; sla slide 15 (`format`) over; het zelfstandig werken kort ik in tot opdracht 2 en 5a. Controle 3, controle 4 en 5 en het exit-ticket sla ik nooit over.
@@ -56,6 +58,8 @@ Loopt de les uit: sla stap 3 (slide 10, het bereik van een byte) over en laat he
 - Wie B (64) kiest, rekent 8 keer 8.
 - Wie D (255) kiest, noemt het grootste getal.
 - Vervolgvraag, mondeling: "Wat is het grootste getal in één byte?" 255. Zeg: vandaag gaat de helft van die 256 getallen iets anders betekenen.
+- Tweede vraag, mondeling, uit D1.3: "Welk datatype heeft het getal `0.1` in Python?" `float`. Dat heb ik straks nodig op slide 12. Wie het niet weet, hoort het antwoord van een buur.
+- Was bij vraag 2 van het exit-ticket van C4.2 minder dan 80% goed, dan zet ik vóór de ophaalvraag eerst één hexgetal samen met de klas om naar decimaal.
 
 ## Uitleg in kleine stappen
 
@@ -69,6 +73,10 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 3 | 10 | Een byte met min-teken gaat van -128 tot en met 127; erboven klapt hij om | Geen andere manieren om negatieve getallen op te slaan |
 | 4 | 14, 15 | 1/10 is in bits een eindeloze breuk; een computer bewaart een vast aantal bits en kapt af | Geen vaste komma, niet hoe de bits van een `float` zijn ingedeeld (teken, exponent, mantisse) |
 | 5 | 17 | Rond kommagetallen af voor je ze vergelijkt, en reken geld in hele centen | Geen marge met `abs()` (alleen vwo, op het werkblad), geen `math.isclose`, geen `decimal` |
+
+**Verbinding:** op slide 14 zeg ik dat 1/10 in bits eindeloos is, net als 1/3 in decimalen, en dat dit de 5 aan het eind van 3.3333333333333335 uit D1.4 verklaart (van een eerdere les naar nu).
+
+**Demo's.** Op slide 3 voorspelt de klas de stand van de teller. Ze letten op de nullen en enen, en een leerling verklaart waarom 11111111 hier -1 is. Op slide 12 voorspelt de klas de uitvoer, letten ze op de laatste cijfers, en verklaart een leerling na slide 14 wat er gebeurd is. Op slide 13 letten ze op welke getallen precies lukken, en een leerling verklaart waarom 0,75 wel past en 0,3 niet.
 
 Stap 4 is het antwoord op de belofte uit D1.4 en D2.3. De verschuivende komma van Python noem ik op slide 14 één zin lang (de komma staat niet vast, het aantal bits wel) en niet meer.
 
@@ -112,11 +120,13 @@ Vanaf klik 4 zegt de klas de zin mee.
 | 2 | "Dan tel ik er 1 bij: 11111010 plus 1 is 11111011. Dat is -5." |
 | 3 | "Ik controleer altijd: min 128 plus 64 plus 32 plus 16 plus 8 plus 2 plus 1. Dat is min 5. Het klopt." |
 
+Op slide 12, 15 en 17 staat code. Daar loop ik de regel na en zeg ik de uitkomst hardop; haakt een leerling af, dan ga ik terug naar de kaarten op slide 13 en laat ik de klas eerst zeggen welke getallen precies passen.
+
 Ik zeg expliciet: dit is een recept, het waarom komt bij de vwo-opdracht. Wel laat ik 5 + (-5) zien: 00000101 + 11111011 geeft 100000000, de negende bit valt weg, er blijft 00000000 over.
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -142,27 +152,36 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 19, 11 minuten.** Alleen starten als moment 3 goed ging en moment 4 en 5 ook. Anders eerst opdracht 1c klassikaal en iedereen doet alleen opdracht 2.
+**Slide 19, 11 minuten.** Begin pas als moment 3 goed ging en moment 4 en 5 ook. Gingen ze niet goed, doe dan eerst opdracht 1c klassikaal en laat iedereen alleen opdracht 2 doen.
 
-| Opdracht | Inhoud | Havo | Vwo |
-| --- | --- | --- | --- |
-| 2a | Vier bytes lezen (2 minuten) | in de les | overslaan |
-| 2b | Vier getallen schrijven (havo 3 minuten, vwo 2 minuten voor -100 en 100) | in de les | in de les |
-| 2c | Kleinste en grootste getal (1 minuut) | in de les | overslaan |
-| 2d | Teller op 127 plus 1 (1 minuut) | in de les | overslaan |
-| 4 | Welke getallen passen precies, en 0,6875 in kaarten (a en b 1,5 minuut, c 1,5 minuut) | in de les | geen |
-| 5a | Vier vergelijkingen voorspellen (1,5 minuut; de vierde met `abs()` alleen vwo) | in de les | in de les |
-| 5b en 5c | Veilig vergelijken, geld in centen | huiswerk | in de les voor b (1 minuut), c huiswerk |
-| 6a en 6b | Optellen laat 5 + (-5) nul geven, en waarom het omdraaien werkt (4 minuten) | geen | in de les |
-| 6c en 6d | Bereik van 16 en 32 bits, 0,1 in bits met verdubbelen | geen | huiswerk |
-| 7 | Python: `format(..., ".20f")`, `bijna_gelijk` (computer starten kost al twee minuten) | huiswerk | huiswerk |
-| 8 | Een score die omklapt | extra | extra |
+De instructie telt mee in de elf minuten en staat ook op de slide:
+
+- Wat: havo opdracht 2, 4 en 5a; vwo opdracht 2b, 5, 6a en 6b.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: elf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 8, of opdracht 7 thuis.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo |
+| --- | --- | --- | --- | --- |
+| 2a | vastzetting | Vier bytes lezen (2 minuten) | in de les | overslaan |
+| 2b | vastzetting | Vier getallen schrijven (havo 3 minuten, vwo 2 minuten voor -100 en 100) | in de les | in de les |
+| 2c | verdieping | Kleinste en grootste getal (1 minuut) | in de les | overslaan |
+| 2d | verdieping | Teller op 127 plus 1 (1 minuut) | in de les | overslaan |
+| 4 | verdieping | Welke getallen passen precies, en 0,6875 in kaarten (a en b 1,5 minuut, c 1,5 minuut) | in de les | geen |
+| 5a | vastzetting | Vier vergelijkingen voorspellen (1,5 minuut; de vierde met `abs()` alleen vwo) | in de les | in de les |
+| 5b en 5c | verdieping | Veilig vergelijken, geld in centen; 5b is een synthese | huiswerk | in de les voor b (1 minuut), c huiswerk |
+| 6a en 6b | verdieping | Optellen laat 5 + (-5) nul geven, en waarom het omdraaien werkt (4 minuten) | geen | in de les |
+| 6c en 6d | verdieping | Bereik van 16 en 32 bits, 0,1 in bits met verdubbelen | geen | huiswerk |
+| 7 | vastzetting | Python: `format(..., ".20f")`, `bijna_gelijk` (computer starten kost al twee minuten; 7c is een synthese) | huiswerk | huiswerk |
+| 8 | verdieping | Een score die omklapt | extra | extra |
 
 Haalbaarheid: havo doet 2a tot en met 2d (7 minuten), 5a (1,5 minuut) en 4a en 4b (1,5 minuut), samen ongeveer 10 minuten; 4c is huiswerk. Vwo doet 2b (2 minuten), 5a en 5b (2,5 minuten) en 6a en 6b (4 minuten), samen ongeveer 9 minuten, en begint bij tijdsoverschot aan 5c. Opdracht 3 (de kaarten) is al in de les gedaan als ontdekking op slide 13.
 
 Huiswerk: havo ongeveer 15 minuten (opdracht 4c, 5b, 5c en opdracht 7a en 7b), vwo ongeveer 20 minuten (opdracht 5c, 6c, 6d en opdracht 7).
 
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel zie: het min-teken vergeten bij het schrijven, en "alle bits omdraaien" zonder de 1 erbij.
+Wie bij moment 3, 4 of 5 onder de balk bleef, werkt de eerste minuten met mij aan de makkelijkste opdracht (2a) en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 vraag ik "Hoe controleer je dat?" (teruglezen), bij opdracht 4 en 5 "Wat is je volgende stap?". Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel zie: het min-teken vergeten bij het schrijven, en "alle bits omdraaien" zonder de 1 erbij.
 
 ## Afsluiting (exit-ticket)
 
@@ -173,7 +192,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel 
 3. Waarom is 0.1 + 0.2 niet precies 0.3? (doel 2; antwoord: 0,1 is in bits een eindeloze breuk, de computer bewaart een vast aantal bits en kapt af)
 4. Hoe vergelijk je kommagetallen veilig? (doel 3; antwoord: eerst afronden met `round()`, daarna vergelijken)
 
-Na de les sorteer ik de briefjes op vraag 3. Dat bepaalt de start van C4.4: wie hier niets schrijft, krijgt de uitleg van slide 14 nog een keer.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed (-10) … %, fout … %. Vraag 2: goed (11110111) … %, 11110110 … %, anders … %. Vraag 3: goed … %, "Python heeft een bug" … %, anders … %. Vraag 4: `round()` … %, `==` … %, anders … %. Is minder dan 80% goed bij vraag 3, dan ga ik in C4.4 tijdens de tweetallen van de eerste opdracht eerst naar die leerlingen en teken ik een minuut 1/3 in decimalen naast 0,1 in bits.
 
 Slide 21 is de vooruitblik (1 minuut): we hebben getallen in bits gezet, maar een tekst is ook een rij getallen. Hoeveel bits heeft een letter minstens nodig? Dat is de volgende les, C4.4.
 
@@ -186,20 +205,26 @@ Slide 21 is de vooruitblik (1 minuut): we hebben getallen in bits gezet, maar ee
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| De eerste bit is alleen een min-teken, de rest is het getal | Antwoord B bij moment 1 (-112) | Slide 6: de eerste plek telt -128, de rest telt gewoon |
-| Alle bits omdraaien is genoeg | Antwoord B bij moment 2, 11101011 bij moment 3 | Slide 8, klik 2: de 1 erbij; laat 5 + (-5) zien |
-| Een byte kan elk getal opslaan | Antwoord "geen probleem" bij opdracht 2d en 8 | Slide 10: na 127 komt -128 |
-| Een computer rekent met kommagetallen fout | Zegt "Python heeft een bug", antwoord A bij moment 4 | Slide 14 en 15: een vast aantal bits, het getal wordt afgekapt |
-| Kleine getallen passen altijd precies | Zegt "0,3 is toch klein" bij slide 13 of opdracht 4a | Alleen breuken met een macht van 2 onder de streep passen |
-| `==` is genoeg bij kommagetallen | Antwoord A bij moment 5 | Slide 12 en 17: eerst afronden |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Min-teken in een byte | twee-complement | Een byte waarvan de eerste plek -128 telt, zodat je negatieve getallen kunt bewaren | 11111110 is -2 | 11111110 als 254 |
+| Overloop | overloop | Een uitkomst die buiten het bereik valt, waardoor de teller omklapt | 127 plus 1 geeft -128 | 100 plus 5 in een byte |
+| Kommagetal in de computer | kommagetal | Een getal achter de komma dat met een vast aantal bits wordt bewaard, vaak bij benadering | 0.1 | 3 |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| De eerste bit is alleen een min-teken, de rest is het getal | Antwoord B bij moment 1 (-112) | Op slide 6 elke plek hardop met zijn waarde noemen, ook de -128 | Slide 6: de eerste plek telt -128, de rest telt gewoon | Hypothese |
+| Alle bits omdraaien is genoeg | Antwoord B bij moment 2, 11101011 bij moment 3 | Het recept altijd in drie stappen opzeggen en teruglezen | Slide 8, klik 2: de 1 erbij; laat 5 + (-5) zien | Hypothese |
+| Een byte kan elk getal opslaan | Antwoord "geen probleem" bij opdracht 2d en 8 | Op slide 10 eerst laten voorspellen wat na 127 komt | Slide 10: na 127 komt -128 | Hypothese |
+| Een computer rekent met kommagetallen fout | Zegt "Python heeft een bug", antwoord A bij moment 4 | Op slide 12 eerst laten voorspellen en de uitkomst niet verklaren | Slide 14 en 15: een vast aantal bits, het getal wordt afgekapt | Hypothese |
+| Kleine getallen passen altijd precies | Zegt "0,3 is toch klein" bij slide 13 of opdracht 4a | Op slide 13 eerst 0,75 en 0,625 laten maken | Alleen breuken met een macht van 2 onder de streep passen | Hypothese |
+| `==` is genoeg bij kommagetallen | Antwoord A bij moment 5 | Op slide 17 de vergelijking pas na het afronden laten zien | Slide 12 en 17: eerst afronden | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- C4.3` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, briefjes voor het exit-ticket en voor de voorspelling op slide 12.
-- Computers met Python (bijvoorbeeld Thonny) voor opdracht 7, mag thuis. Alle uitvoer in de les is nagelopen met Python 3.13: `0.30000000000000004` voor `0.1 + 0.2` en `0.10000000000000000555` voor `format(0.1, ".20f")`. Dit geldt voor elke Python 3 op een gewone computer (64 bits float). Er staan geen foutmeldingen in deze les.
-- Slide 13 is interactief (de kaarten klik je zelf open en dicht) en hangt niet aan het kliknummer. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. Slide 3, 6, 8, 10 en 14 hangen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.
+- Wisbordjes en stiften, briefjes voor het exit-ticket en voor de voorspelling op slide 12 (dient doel 2).
+- Computers met Python (bijvoorbeeld Thonny) voor opdracht 7, mag thuis (dient doel 2 en 3). Alle uitvoer in de les is nagelopen met Python 3.13: `0.30000000000000004` voor `0.1 + 0.2` en `0.10000000000000000555` voor `format(0.1, ".20f")`. Dit geldt voor elke Python 3 op een gewone computer (64 bits float). Er staan geen foutmeldingen in deze les.
+- Slide 13 is interactief (de kaarten klik je zelf open en dicht, ze dienen doel 2) en hangt niet aan het kliknummer. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. Slide 3, 6, 8, 10 en 14 hangen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.
 - In de uitleg schrijf ik komma's (0,1), in code staat een punt (0.1), zoals Python het wil. Zeg dat expliciet bij slide 12.

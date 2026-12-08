@@ -2,6 +2,10 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
+Tussen haakjes staat wat je doet: traceren (de code naspelen of narekenen), uitleggen (in woorden zeggen wat er aan de hand is) of schrijven (zelf iets opschrijven of herstellen).
+
 Een denkfout zoek je in vijf vaste stappen:
 
 1. **Naspelen.** Laat de fout opnieuw gebeuren met een kleine invoer die je zelf kiest. Schrijf op wat je verwacht en wat je krijgt.
@@ -31,7 +35,7 @@ In elke versie hieronder is één regel veranderd. De rest is gelijk.
 | 2 | 6 | `print("Gemiddelde:", totaal / len(cijfres))` |
 | 3 | 4 | `    totaal = cijfer` |
 
-**a.** Voorspel per versie wat er gebeurt. Voer niets uit.
+**a.** (traceren) Voorspel per versie wat er gebeurt. Voer niets uit.
 
 | versie | komt `Som:` op het scherm? | komt er een foutmelding? | klopt de uitkomst? |
 | --- | --- | --- | --- |
@@ -39,11 +43,11 @@ In elke versie hieronder is één regel veranderd. De rest is gelijk.
 | 2 | | | |
 | 3 | | | |
 
-**b.** Wat print versie 3 precies? Spoor de lus in het klad.
+**b.** (traceren) Wat print versie 3 precies? Spoor de lus in het klad.
 
-**c.** Bij welke versie begint de computer niet eens aan regel 1?
+**c.** (uitleggen) Bij welke versie begint de computer niet eens aan regel 1?
 
-**d.** Welke van de drie fouten vind je het gevaarlijkst? Schrijf op waarom.
+**d.** (uitleggen) Welke van de drie fouten vind je het gevaarlijkst? Schrijf op waarom.
 
 ## Opdracht 1: samen een denkfout zoeken
 
@@ -66,11 +70,11 @@ print(korting_prijs([10, 30, 20]))
 
 Het programma print `30`. Er komt geen foutmelding.
 
-**a.** Naspelen. Reken met de hand uit wat het programma had moeten printen voor de prijzen 10, 30 en 20.
+**a.** (traceren) Naspelen. Reken met de hand uit wat het programma had moeten printen voor de prijzen 10, 30 en 20.
 
 Verwacht: ........  Gekregen: `30`
 
-**b.** Inperken. Noor heeft drie prints gezet. Schrijf bij elke print wat je verwacht, en of de print klopt.
+**b.** (traceren) Inperken. Noor heeft drie prints gezet. Schrijf bij elke print wat je verwacht, en of de print klopt.
 
 | print | laat zien | wat ik verwacht | klopt het? |
 | --- | --- | --- | --- |
@@ -78,15 +82,15 @@ Verwacht: ........  Gekregen: `30`
 | `print(duurste)` na regel 8 | `30` | | |
 | `print(korting)` na regel 9 | `15.0` | | |
 
-**c.** Welke regels zijn nu bewezen goed? Op welke regel moet de fout dus zitten?
+**c.** (uitleggen) Welke regels zijn nu bewezen goed? Op welke regel moet de fout dus zitten?
 
-**d.** Vermoeden. Schrijf één zin met "want".
+**d.** (uitleggen) Vermoeden. Schrijf één zin met "want".
 
-**e.** Herstellen en opnieuw testen. Schrijf de verbeterde regel op. Reken daarna na wat het verbeterde programma print voor `[10, 30, 20]` en voor `[40, 10]`.
+**e.** (schrijven) Herstellen en opnieuw testen. Schrijf de verbeterde regel op. Reken daarna na wat het verbeterde programma print voor `[10, 30, 20]` en voor `[40, 10]`.
 
 ## Opdracht 2: welke soort fout? (havo)
 
-**a.** Schrijf bij elke situatie S (syntaxfout), U (uitvoeringsfout) of D (denkfout).
+**a.** (uitleggen) Schrijf bij elke situatie S (syntaxfout), U (uitvoeringsfout) of D (denkfout).
 
 | | situatie | soort |
 | --- | --- | --- |
@@ -97,9 +101,9 @@ Verwacht: ........  Gekregen: `30`
 | 5 | Het programma moet tellen van 1 tot en met 10. Het blijft eindeloos `1` printen. Er komt geen melding | |
 | 6 | Het programma print drie namen en stopt dan. Melding: `IndexError: list index out of range` | |
 
-**b.** Bij welke situaties heb je de vijf stappen met prints nodig? Leg uit waarom juist bij die.
+**b.** (uitleggen) Bij welke situaties heb je de vijf stappen met prints nodig? Leg uit waarom juist bij die.
 
-**c.** Bij situatie 3: wat had het programma moeten printen?
+**c.** (traceren) Bij situatie 3: wat had het programma moeten printen?
 
 ## Opdracht 3: een foutmelding lezen (havo en vwo; e en f zijn huiswerk)
 
@@ -129,17 +133,17 @@ Traceback (most recent call last):
 KeyError: 'melk'
 ```
 
-**a.** Welke soort fout is dit? Waaraan zie je dat het programma wel gestart is?
+**a.** (uitleggen) Welke soort fout is dit? Waaraan zie je dat het programma wel gestart is?
 
-**b.** Lees de laatste regel. Wat ging er mis, in gewone woorden?
+**b.** (uitleggen) Lees de laatste regel. Wat ging er mis, in gewone woorden?
 
-**c.** Op welke regel ging het programma stuk, en in welke functie?
+**c.** (traceren) Op welke regel ging het programma stuk, en in welke functie?
 
-**d.** Welke regel riep die functie aan? En welke regel riep die functie weer aan?
+**d.** (traceren) Welke regel riep die functie aan? En welke regel riep die functie weer aan?
 
-**e.** Is regel 2 een foute regel? Waar zit volgens jou de oorzaak?
+**e.** (uitleggen) Is regel 2 een foute regel? Waar zit volgens jou de oorzaak?
 
-**f.** Herstel het programma op één manier. Schrijf op wat je verandert.
+**f.** (schrijven) Herstel het programma op één manier. Schrijf op wat je verandert.
 
 ## Opdracht 4: zelf een denkfout opsporen (vwo; havo a tot en met c als huiswerk)
 
@@ -162,14 +166,14 @@ print(voldoendes, "voldoendes")
 print(percentage(voldoendes, len(cijfers)), "procent")
 ```
 
-**a.** Naspelen. Reken eerst met de hand uit wat het programma moet printen. Voer het daarna uit.
+**a.** (traceren) Naspelen. Reken eerst met de hand uit wat het programma moet printen. Voer het daarna uit.
 
 | | verwacht | gekregen |
 | --- | --- | --- |
 | eerste regel van de uitvoer | | |
 | tweede regel van de uitvoer | | |
 
-**b.** Inperken. Houd een logboek bij. Elke regel van het logboek is één print.
+**b.** (traceren) Inperken. Houd een logboek bij. Elke regel van het logboek is één print.
 
 | waar zet ik de print? | wat verwacht ik? | wat krijg ik? | wat weet ik nu? |
 | --- | --- | --- | --- |
@@ -179,11 +183,11 @@ print(percentage(voldoendes, len(cijfers)), "procent")
 
 Tip voor de eerste regel van je logboek: de uitvoer zelf is al een print. Zit de fout in `tel_voldoendes` of in `percentage`?
 
-**c.** Schrijf je vermoeden op met "want". Herstel de fout, haal je prints weg en test opnieuw met dezelfde cijfers.
+**c.** (schrijven) Schrijf je vermoeden op met "want". Herstel de fout, haal je prints weg en test opnieuw met dezelfde cijfers.
 
-**d.** (vwo) Test het herstelde programma met `cijfers = [5.5, 6, 3]`. Reken eerst uit wat je verwacht. Wat krijg je? Zoek en herstel de tweede fout.
+**d.** (schrijven) (vwo) Test het herstelde programma met `cijfers = [5.5, 6, 3]`. Reken eerst uit wat je verwacht. Wat krijg je? Zoek en herstel de tweede fout.
 
-**e.** (vwo) Waarom liet de test met `[7, 4, 8, 6]` de tweede fout niet zien?
+**e.** (uitleggen) (vwo) Waarom liet de test met `[7, 4, 8, 6]` de tweede fout niet zien?
 
 ## Opdracht 5: drie fouten in één programma (vwo huiswerk, havo extra)
 
@@ -208,7 +212,7 @@ print("Gemiddeld:", gemiddelde(temperaturen))
 print("Warmste:", warmste(temperaturen))
 ```
 
-**a.** Typ het programma over en voer het uit. Herstel de fouten één voor één, in de volgorde waarin je ze tegenkomt. Vul de tabel in.
+**a.** (schrijven) Typ het programma over en voer het uit. Herstel de fouten één voor één, in de volgorde waarin je ze tegenkomt. Vul de tabel in.
 
 | nummer | soort fout | hoe merkte je hem? | regel | wat heb je veranderd? |
 | --- | --- | --- | --- | --- |
@@ -216,9 +220,9 @@ print("Warmste:", warmste(temperaturen))
 | 2 | | | | |
 | 3 | | | | |
 
-**b.** Waarom kom je de drie soorten altijd in deze volgorde tegen?
+**b.** (uitleggen) Waarom kom je de drie soorten altijd in deze volgorde tegen?
 
-**c.** De derde fout zie je niet bij de lijst `[18, 21, 16, 25]`. Leg uit waarom niet.
+**c.** (uitleggen) De derde fout zie je niet bij de lijst `[18, 21, 16, 25]`. Leg uit waarom niet.
 
 ## Opdracht 6: extra
 

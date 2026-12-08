@@ -6,13 +6,13 @@ Alle programma's zijn uitgevoerd met Python 3.
 
 | | invoer | `temperatuur < 0` | `temperatuur < 15` | `temperatuur < 25` | op het scherm |
 | --- | --- | --- | --- | --- | --- |
-| **a.** | 20 | False | False | True | `lekker` |
-| **b.** | 5 | False | True | niet gesteld | `koud` |
-| **b.** | 25 | False | False | False | `warm` |
+| **a.** (T1) | 20 | False | False | True | `lekker` |
+| **b.** (T1) | 5 | False | True | niet gesteld | `koud` |
+| **b.** (T1) | 25 | False | False | False | `warm` |
 
 Bij 25 zijn alle vragen False: `25 < 25` is niet waar. Dan draait het blok onder `else`.
 
-**c.**
+**c.** (T2)
 
 | dag | uur | `dag == "zondag"` | `uur >= 18` | de hele voorwaarde | op het scherm |
 | --- | --- | --- | --- | --- | --- |
@@ -27,6 +27,8 @@ Veelgemaakte fouten:
 
 ## Opdracht 2
 
+(T1)
+
 | voorwaarde | links | rechts | uitkomst |
 | --- | --- | --- | --- |
 | `leeftijd >= 12 and leeftijd < 18` | True | True | `True` |
@@ -40,7 +42,7 @@ Veelgemaakte fouten:
 
 ## Opdracht 3
 
-**a.**
+**a.** (T1)
 
 ```python
 leeftijd = int(input("Leeftijd? "))
@@ -54,7 +56,7 @@ else:
 
 Goed is ook `elif leeftijd >= 18:` als laatste vraag in plaats van `else:`. Met `else` weet je zeker dat er altijd een blok draait.
 
-**b.**
+**b.** (T1)
 
 | invoer | op het scherm |
 | --- | --- |
@@ -66,7 +68,7 @@ Goed is ook `elif leeftijd >= 18:` als laatste vraag in plaats van `else:`. Met 
 
 12 en 18 zijn de grenzen. `12 < 12` is False, dus een kind van 12 betaalt 8 euro.
 
-**c.**
+**c.** (T2)
 
 ```python
 leeftijd = int(input("Leeftijd? "))
@@ -82,11 +84,11 @@ else:
 
 Bij 70 en bij 65 komt er `7 euro` op het scherm. Een andere goede oplossing zet de nieuwe vraag bovenaan: `if leeftijd >= 65:` en daarna de rest met `elif`.
 
-**d.** Iemand van 70 betaalt bij Daan 12 euro. De vraag `leeftijd >= 18` staat boven `leeftijd >= 65` en is voor 70 al True. De keten stopt daar. Het blok van 7 euro kan nooit draaien: wie 65 of ouder is, is ook 18 of ouder.
+**d.** (I) Iemand van 70 betaalt bij Daan 12 euro. De vraag `leeftijd >= 18` staat boven `leeftijd >= 65` en is voor 70 al True. De keten stopt daar. Het blok van 7 euro kan nooit draaien: wie 65 of ouder is, is ook 18 of ouder.
 
 ## Opdracht 4
 
-**a.**
+**a.** (T1)
 
 ```python
 if leeftijd >= 16 and kaartje == "ja":
@@ -99,7 +101,7 @@ if leeftijd >= 16 and kaartje == "ja":
 | 14 | ja | `Helaas.` |
 | 14 | nee | `Helaas.` |
 
-**b.** Rechts van `or` staat alleen `"zondag"`. Dat is geen vergelijking. Python vraagt dus niet of `dag` gelijk is aan zondag. Een tekst die niet leeg is, telt voor Python als True, dus de hele voorwaarde is altijd True. Goed is:
+**b.** (T2) Rechts van `or` staat alleen `"zondag"`. Dat is geen vergelijking. Python vraagt dus niet of `dag` gelijk is aan zondag. Een tekst die niet leeg is, telt voor Python als True, dus de hele voorwaarde is altijd True. Goed is:
 
 ```python
 if dag == "zaterdag" or dag == "zondag":
@@ -109,7 +111,7 @@ Een leerling hoeft niet te weten waarom een tekst als True telt. Het antwoord "r
 
 ## Opdracht 5
 
-**a.**
+**a.** (T1)
 
 | voorwaarde | uitkomst | waarom |
 | --- | --- | --- |
@@ -117,17 +119,17 @@ Een leerling hoeft niet te weten waarom een tekst als True telt. Het antwoord "r
 | `not (x == 3)` | `True` | `7 == 3` is False, omgedraaid True |
 | `not (x < 5 or x > 10)` | `True` | False or False is False, omgedraaid True |
 
-**b.** Bij `geheim`: `Welkom!` De vergelijking is True, `not` maakt er False van, dus het blok onder `else` draait. Bij `hallo`: `Geen toegang.`
+**b.** (T1) Bij `geheim`: `Welkom!` De vergelijking is True, `not` maakt er False van, dus het blok onder `else` draait. Bij `hallo`: `Geen toegang.`
 
-**c.** `wachtwoord != "geheim"` en `leeftijd < 16`.
+**c.** (T2) `wachtwoord != "geheim"` en `leeftijd < 16`.
 
 Veelgemaakte fout bij c: `leeftijd <= 16`. Het omgekeerde van "16 of ouder" is "jonger dan 16". Wie precies 16 is, hoort bij de eerste groep.
 
 ## Opdracht 6
 
-**a.** Bij 17 en ja: `Loop maar door.` Bij 17 en nee: niets. Bij 14 en ja: niets. De tweede vraag wordt alleen gesteld als de eerste True is.
+**a.** (T1) Bij 17 en ja: `Loop maar door.` Bij 17 en nee: niets. Bij 14 en ja: niets. De tweede vraag wordt alleen gesteld als de eerste True is.
 
-**b.** Met `and`:
+**b.** (T2) Met `and`:
 
 ```python
 leeftijd = int(input("Leeftijd? "))
@@ -136,13 +138,13 @@ if leeftijd >= 16 and kaartje == "ja":
     print("Loop maar door.")
 ```
 
-**c.** Bij 17 en nee: `Koop eerst een kaartje.` Bij 14 en ja: `Je bent te jong.`
+**c.** (T1) Bij 17 en nee: `Koop eerst een kaartje.` Bij 14 en ja: `Je bent te jong.`
 
-**d.** Met `and` weet je alleen of allebei de voorwaarden kloppen. Je weet niet welke van de twee niet klopt. In het programma van c is er per reden een eigen blok. Daarvoor moet je de twee vragen na elkaar stellen.
+**d.** (I) Met `and` weet je alleen of allebei de voorwaarden kloppen. Je weet niet welke van de twee niet klopt. In het programma van c is er per reden een eigen blok. Daarvoor moet je de twee vragen na elkaar stellen.
 
 ## Opdracht 7
 
-**a.**
+**a.** (T1)
 
 | A | B | `A and B` | `not (A and B)` | `not A` | `not B` | `not A or not B` |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -151,21 +153,21 @@ if leeftijd >= 16 and kaartje == "ja":
 | False | True | False | True | True | False | True |
 | False | False | False | True | True | True | True |
 
-**b.** De twee kolommen zijn gelijk. `not (A and B)` is dus hetzelfde als `not A or not B`. In een gewone zin: je mag niet naar binnen als je te jong bent of geen kaartje hebt. Eén van de twee is genoeg om buiten te blijven.
+**b.** (I) De twee kolommen zijn gelijk. `not (A and B)` is dus hetzelfde als `not A or not B`. In een gewone zin: je mag niet naar binnen als je te jong bent of geen kaartje hebt. Eén van de twee is genoeg om buiten te blijven.
 
 Dit heet een regel van De Morgan. De naam hoeft de leerling niet te kennen.
 
-**c.** `leeftijd < 16 or kaartje != "ja"`
+**c.** (T2) `leeftijd < 16 or kaartje != "ja"`
 
-**d.** `x >= 5 and x <= 10`. Controle: bij 4 zijn beide False, bij 5 en 10 beide True, bij 11 beide False.
+**d.** (T2) `x >= 5 and x <= 10`. Controle: bij 4 zijn beide False, bij 5 en 10 beide True, bij 11 beide False.
 
 Veelgemaakte fouten: bij c `and` laten staan (het woord draait mee om: `and` wordt `or`), en bij d `x > 5 and x < 10` schrijven. Het omgekeerde van `<` is `>=`, niet `>`.
 
 ## Opdracht 8
 
-**a.** `jaar % 4 == 0`
+**a.** (T1) `jaar % 4 == 0`
 
-**b.**
+**b.** (T2)
 
 ```python
 jaar = int(input("Jaar? "))
@@ -175,7 +177,7 @@ else:
     print("geen schrikkeljaar")
 ```
 
-**c.**
+**c.** (T1)
 
 | invoer | op het scherm |
 | --- | --- |
@@ -188,8 +190,12 @@ Zonder de haakjes geeft Python hier hetzelfde antwoord, omdat `and` voorgaat op 
 
 ## Exit-ticket
 
-1. `goud`. De eerste vraag (`25 >= 20`) is True. Het blok eronder draait en de rest van de keten wordt overgeslagen, ook al is `25 >= 10` op zichzelf ook waar.
-2. `3 > 5 or 3 < 4` is `True` (False or True). `3 > 5 and 3 < 4` is `False` (False and True).
-3. `leeftijd < 12 or leeftijd >= 65`. De naam van de variabele mag anders zijn.
+1. (T1) `goud`. De eerste vraag (`25 >= 20`) is True. Het blok eronder draait en de rest van de keten wordt overgeslagen, ook al is `25 >= 10` op zichzelf ook waar.
+2. (T1) `3 > 5 or 3 < 4` is `True` (False or True). `3 > 5 and 3 < 4` is `False` (False and True).
+3. (T2) `leeftijd < 12 or leeftijd >= 65`. De naam van de variabele mag anders zijn.
+
+Veelgemaakte fouten bij vraag 1: `zilver` of `goud` en `zilver` (de `elif` gelezen als een losse `if`, of de eerste True niet gezien) en `brons` (denkt dat `else` altijd draait).
+
+Veelgemaakte fouten bij vraag 2: True en True (`and` gelezen als `or`) en False en False (alleen naar één kant gekeken).
 
 Veelgemaakte fouten bij vraag 3: `leeftijd < 12 or >= 65` (rechts geen hele vergelijking), `and` in plaats van `or` (niemand is tegelijk jonger dan 12 en ouder dan 65), en `> 65` in plaats van `>= 65`.

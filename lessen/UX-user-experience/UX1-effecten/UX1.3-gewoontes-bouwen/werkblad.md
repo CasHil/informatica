@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: Dagster en Verras (in de les)
 
 **a.** Welke app is lastiger los te laten, A (Dagster) of B (Verras)? Mijn keuze: ........
@@ -56,7 +58,7 @@ Verzonnen app: ......................................... (geef hem een naam)
 | Beloning (vast of variabel?) | |
 | Investering | |
 
-Schrijf je verwachting op: *Ik verwacht dat* ................................................ *bij* ............................... *een gedragsmatig effect* (........................) *en een affectief effect* (........................) *geeft.*
+Schrijf je verwacht effect op: *Ik verwacht dat* ................................................ *bij* ............................... *een gedragsmatig effect* (........................) *en een affectief effect* (........................) *geeft.*
 
 ## Opdracht 4: Twee kanten, en een meting (vwo, 5 minuten; havo extra)
 

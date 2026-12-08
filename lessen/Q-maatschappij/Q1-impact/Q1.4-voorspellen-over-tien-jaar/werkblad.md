@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Zo bouw je een keten (de keten met "dus" uit Q1.1, maar nu vooruit: dat heet voorspellen):
 
 - **Eerste gevolg:** wat de techniek direct verandert.

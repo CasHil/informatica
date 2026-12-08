@@ -26,19 +26,19 @@ Telregel (dezelfde als in B2.1): een knoop bekijken is 1 stap, een nieuwe knoop 
 
 Aan het eind van deze les kan de leerling:
 
-1. een zoekboom tekenen door getallen in een gegeven volgorde in te voegen, en de woorden wortel, kind en blad gebruiken;
-2. een getal zoeken in en invoegen in een zoekboom door bij elke knoop links of rechts te gaan, en het aantal stappen tellen;
-3. uitleggen waarom de volgorde van invoegen de vorm van de boom bepaalt (in balans of scheef) en daarmee het aantal stappen, en een zoekboom met een gesorteerde lijst vergelijken.
+1. een zoekboom **tekenen** door getallen in een gegeven volgorde in te voegen, en de woorden wortel, kind en blad gebruiken (toepassen). Je laat het zien door de boom te tekenen en de wortel en de bladeren te benoemen;
+2. een getal **zoeken** in en **invoegen** in een zoekboom door bij elke knoop links of rechts te gaan, en het aantal stappen tellen (toepassen). Je laat het zien door de route en het aantal stappen op te schrijven;
+3. **voorspellen** hoeveel knopen je bekijkt als de getallen in een gegeven volgorde zijn ingevoegd (in balans of scheef), en zo een zoekboom met een gesorteerde lijst vergelijken (toepassen). Je laat het zien door dat aantal op te schrijven voor een gegeven volgorde en de stappen bij de lijst, de boom in balans en de scheve boom te noemen.
 
 Waarom dit ertoe doet: een gesorteerde lijst zoekt snel (binair zoeken, B1.3) maar kost bij invoegen veel opschuiven (B2.1). Een keten voegt snel in maar zoekt traag. Een boom kan allebei, als hij in balans is. Dat is de vergelijking van eindterm B2, in één les.
 
-De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de leerlingen tekenen eerst zelf de routes van binair zoeken en zien dat dat een boom is.
+De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de leerlingen tekenen eerst zelf de routes van binair zoeken en zien dat dat een boom is. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over binair zoeken, wisbordjes | Schrijft een letter, steekt op |
+| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over binair zoeken, wisbordjes; mondeling een vraag over een dictionary | Schrijft een letter, steekt op |
 | 0:03 | Ontdekken | 3 | Geeft zeven getallen en vraagt om alle routes van binair zoeken | Tekent met de buur |
 | 0:06 | Ontdekken | 4 | Laat de kaart per niveau zien en de route naar 19 | Vergelijkt met de eigen tekening, zegt links of rechts |
 | 0:09 | Ontdekken | 5 | De ontdekking in één zin, dan het woord boom | Zegt de ontdekking in eigen woorden |
@@ -57,7 +57,9 @@ De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de leerl
 | 0:37 | Zelfstandig werken | 18 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:46 | Afsluiting | 19, 20 | Exit-ticket, vooruitblik | Vult briefje in |
 
-Optelsom van de tijden (één getal per rij van de tabel): 3 + 3 + 3 + 1 + 1 + 2 + 1 + 3 + 1 + 3 + 4 + 1 + 3 + 1 + 2 + 5 + 9 + 4 = 50 minuten (de laatste rij is exit-ticket 3 plus vooruitblik 1).
+Samen (één getal per rij van de tabel): 3 + 3 + 3 + 1 + 1 + 2 + 1 + 3 + 1 + 3 + 4 + 1 + 3 + 1 + 2 + 5 + 9 + 4 = 50 minuten (de laatste rij is exit-ticket 3 plus vooruitblik 1).
+
+Het langste stuk uitleg achter elkaar zijn slide 11 en 12: 7 minuten, waarin de klas bij elke stap zegt wat er gebeurt.
 
 Loopt de les uit: sla slide 11 (de code) over; de leerlingen lezen `zoek` dan in opdracht 6a. Scheelt dat te weinig, dan wordt het zelfstandig werken 7 minuten en vervalt opdracht 4 voor havo (huiswerk). Controle 4 en het exit-ticket sla ik nooit over: daar zit doel 3.
 
@@ -69,6 +71,7 @@ Loopt de les uit: sla slide 11 (de code) over; de leerlingen lezen `zoek` dan in
 - Wie B (7) kiest, geeft de index van het midden of het aantal getallen in een helft.
 - Wie C (8) kiest, rondt 15 gedeeld door 2 naar boven af.
 - Wie D (15) kiest, denkt aan lineair zoeken.
+- Mondeling, uit D1.16 (een eerdere unit): `knoop = {"waarde": 14, "links": None}`. "Wat geeft `knoop["waarde"]`? En `knoop["links"]`?" Veertien en `None`. Ik kies een leerling met een naamstokje, wacht minstens drie seconden en laat een tweede leerling het in eigen woorden herhalen. Wie dit niet weet, haakt straks af bij slide 11; ik loop die code dan extra langzaam na.
 - Brug: "Vier. Onthoud dat getal; het komt zo terug in een plaatje." De vorige les eindigde met "wat als elke knoop twee volgende heeft?". Dat plaatje maken we vandaag.
 
 ## Uitleg in kleine stappen
@@ -83,6 +86,8 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 3 | 12 | Invoegen is zoeken tot je een lege plek vindt; daar komt de nieuwe knoop | Geen verwijderen |
 | 4 | 14, 16 | De volgorde van invoegen bepaalt de vorm: in balans of scheef, en dat zie je aan het aantal stappen | Geen balanceren, geen formules |
 
+**Verbinding:** op slide 5 koppel ik twee weergaven van hetzelfde: de kaart van binair zoeken (B1.3) is de boom. Op slide 11 koppel ik de code van `zoek` aan de zinnen die ik op slide 9 hardop zei.
+
 **Ontdekken (slide 3 tot en met 5, 9 minuten).**
 
 1. Slide 3 (3 minuten): zeven getallen, `3 7 11 14 19 23 28`. "Binair zoeken kijkt eerst naar 14. Teken elke plek waar het kunt kijken, en trek een lijn van waar je was naar waar je daarna kijkt." Tweetallen, op kladpapier. Ik zeg geen woorden als boom of wortel. Vragen die helpen: "Waar kijk je als 14 te klein is?" "Welke getallen kun je daarna nog tegenkomen?" "Hoeveel plekken zijn er in totaal?"
@@ -91,7 +96,7 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 
 ## Voordoen (hardop denken)
 
-**Slide 9, 3 minuten: zoeken.** De boom van slide 4 staat er al. Eén klik per zoekopdracht. Voor elke stap zegt de klas links of rechts.
+**Slide 9, 3 minuten: zoeken.** De boom van slide 4 staat er al. Eén klik per zoekopdracht. Voor elke stap zegt de klas links of rechts; ik zeg waarop ze let (het getal tegenover de knoop) en een leerling verklaart waarom die kant klopt.
 
 | Klik | Wat ik zeg |
 | --- | --- |
@@ -100,7 +105,7 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 
 Dan: "In een zoekboom staat links van elke knoop alles wat kleiner is, en rechts alles wat groter is. Daarom kun je na elke stap de helft weggooien. Dat is dezelfde reden als bij binair zoeken."
 
-**Slide 11, 3 minuten: de code.** Ik leg per klik één stuk uit.
+**Slide 11, 3 minuten: de code.** Ik loop de code regel voor regel na en noem de waarden hardop: welke knoop, welk getal, welke kant. Haakt een leerling af, dan ga ik terug naar de zinnen van slide 9 en doe ik `zoek(boom, 20)` nog een keer langs de boom. Ik leg per klik één stuk uit.
 
 - Klik 1: "Een knoop is een dictionary: de waarde, en een kind links en een kind rechts. Heeft een knoop geen kind, dan staat er `None`. Dat ken je van het einde van de keten."
 - Klik 2: "Ik begin bij de wortel. Zolang er een knoop is, ga ik door. `is not None` lees je als: is niet niets."
@@ -122,13 +127,13 @@ Een waarde in een dictionary kan dus weer een dictionary zijn. De schrijfwijze i
 
 Slotzin: "Dit is precies de boom van het begin. De volgorde 14, 7, 23, 3, 11, 19, 28 maakt hem."
 
-**Slide 14, 3 minuten: op volgorde invoegen.** Eerst voorspellen: de klas tekent één minuut zelf de boom van 3, 7, 11, 14, 19, 23, 28 (van klein naar groot). Daarna klik ik door. Klik 1 tot en met 3 hardop: "3 is de wortel. 7 is groter: rechts. 11 is groter dan 3 en groter dan 7: weer rechts. Zie je wat er gebeurt? Elke knoop krijgt alleen een rechterkind." Klik 4 tot en met 7 zegt de klas voor. Bij klik 7: "Samen 28 stappen, net waren het er 17." Klik 8, zoek 28: "Zeven knopen bekeken. Dit is een keten (B2.1)."
+**Slide 14, 3 minuten: op volgorde invoegen.** Ik zeg waarop de klas let: hoeveel kinderen elke knoop krijgt. Een leerling verklaart daarna waarom de boom scheef wordt. Eerst voorspellen: de klas tekent één minuut zelf de boom van 3, 7, 11, 14, 19, 23, 28 (van klein naar groot). Daarna klik ik door. Klik 1 tot en met 3 hardop: "3 is de wortel. 7 is groter: rechts. 11 is groter dan 3 en groter dan 7: weer rechts. Zie je wat er gebeurt? Elke knoop krijgt alleen een rechterkind." Klik 4 tot en met 7 zegt de klas voor. Bij klik 7: "Samen 28 stappen, net waren het er 17." Klik 8, zoek 28: "Zeven knopen bekeken. Dit is een keten (B2.1)."
 
-**Slide 16, 2 minuten: de tabel.** Twee rondes, één per rij van de tabel. Per ronde schrijft iedereen drie getallen op het wisbordje (lijst, boom in balans, scheve boom); daarna klik ik de drie cellen open.
+**Slide 16, 2 minuten: de tabel.** Ik zeg waarop de klas let: waar het getal van de boom in balans verschilt van dat van de scheve boom. Een leerling verklaart dat verschil. Twee rondes, één per rij van de tabel. Per ronde schrijft iedereen drie getallen op het wisbordje (lijst, boom in balans, scheve boom); daarna klik ik de drie cellen open.
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -156,23 +161,32 @@ Wat de foute antwoorden betekenen:
 
 **Slide 18, 9 minuten.** Begin pas als moment 3, 4 en 5 goed gingen. Ging moment 5 slecht, dan doe ik opdracht 1c eerst klassikaal en wordt opdracht 4 voor havo huiswerk.
 
+De instructie telt mee in de negen minuten en staat ook op de slide:
+
+- Wat: havo opdracht 2, 3 en 4; vwo opdracht 3, 4 en 6c.
+- Hoe: alleen, op papier. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: negen minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 5c.
+
 Tijdsindeling per route (in de les gaat alles op papier; de computer is alleen thuis nodig, voor het testen van 6c en voor opdracht 7):
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 2 | Zoeken in een boom, hoeveel niveaus | in de les | huiswerk | 3 |
-| 3 | Invoegen: 45, 5 en 65 | in de les | in de les | 3 (havo), 2 (vwo) |
-| 4 | Op volgorde invoegen: de scheve boom (4a, 4b, 4d); 4c en 4e zijn huiswerk | in de les | in de les | 3 |
-| 5 | Lijst, boom in balans of scheef: kiezen | huiswerk | huiswerk | 5 |
-| 6a, 6b | `zoek` volgen met een spoortabel, en een dictionary in een dictionary | huiswerk | huiswerk | 7 |
-| 6c | `invoegen` afmaken, op papier: drie regels invullen (testen op de computer is huiswerk) | overslaan | in de les | 4 |
-| 7 | De diepte met een recursieve functie (D1.28) | overslaan | extra | 10 |
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 2 | vastzetting | Zoeken in een boom, hoeveel niveaus | in de les | huiswerk | 3 |
+| 3 | vastzetting | Invoegen: 45, 5 en 65 | in de les | in de les | 3 (havo), 2 (vwo) |
+| 4 | verdieping | Op volgorde invoegen: de scheve boom (4a, 4b, 4d); 4c en 4e zijn huiswerk | in de les | in de les | 3 |
+| 5 | verdieping | Lijst, boom in balans of scheef: kiezen | huiswerk | huiswerk | 5 |
+| 6a, 6b | vastzetting | `zoek` volgen met een spoortabel, en een dictionary in een dictionary | huiswerk | huiswerk | 7 |
+| 6c | synthese | `invoegen` afmaken, op papier: drie regels invullen (testen op de computer is huiswerk) | overslaan | in de les | 4 |
+| 7 | verdieping | De diepte met een recursieve functie (D1.28) | overslaan | extra | 10 |
 
 Havo: 3 + 3 + 3 = 9 minuten. Vwo: 2 + 3 + 4 = 9 minuten.
 
 Huiswerk: havo ongeveer 16 minuten (4c, 4e, 5, 6a en 6b). Vwo ongeveer 24 minuten (2, 4c, 4e, 5, 6a, 6b en 6c testen).
 
-Ik loop eerst langs de leerlingen die bij moment 2 of 3 twijfelden.
+Ik loop eerst langs de leerlingen die bij moment 2 of 3 twijfelden. Wie bij moment 3, 4 of 5 onder de balk zat, werkt de eerste minuten met mij aan opdracht 3, het getal 45, waarvan de route in opdracht 1c al is voorgedaan, en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 en 3 vraag ik "Hoe controleer je dat?", bij opdracht 4 en 6 "Wat is je volgende stap?".
 
 ## Afsluiting (exit-ticket)
 
@@ -182,7 +196,7 @@ Ik loop eerst langs de leerlingen die bij moment 2 of 3 twijfelden.
 2. Voeg daarna 4 in. Waar komt 4, en hoeveel stappen kost dat? (doel 2; antwoord: rechts van 3; 3 stappen: 5 en 3 bekijken, één knoop maken)
 3. 1 tot 6 op volgorde ingevoegd: hoeveel knopen voor 6? (doel 3; antwoord: 6; de boom is scheef, een keten)
 
-Na de les sorteer ik de briefjes op vraag 3. Wie 3 schrijft, denkt dat een boom altijd snel is. Bij veel van die briefjes begin ik B2.4 met één extra wisbordvraag over slide 14.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: rechts van 3 en 3 stappen … %, anders … %. Vraag 3: 6 … %, 3 … % (de leerling denkt dat een boom altijd snel is), anders … %. Is minder dan 80% goed bij vraag 3, dan toon ik aan het begin van B2.4 slide 14 van deze les (1 tot 5 op volgorde) en laat ik de klas het aantal knopen voor 5 nog een keer zeggen, voordat B2.4 begint.
 
 Slide 20 is de vooruitblik: in een boom is er van de wortel naar elke knoop precies één route. Wat als je knopen op meer dan één manier kunt bereiken, zoals vrienden in een vriendengroep? Dat is een graaf (B2.4).
 
@@ -195,21 +209,27 @@ Slide 20 is de vooruitblik: in een boom is er van de wortel naar elke knoop prec
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een zoekboom is altijd snel | Antwoord A of B bij moment 4, antwoord 3 bij exit-vraag 3 | Slide 14: dezelfde getallen op volgorde, zeven knopen onder elkaar |
-| Links van een knoop staat alleen zijn linkerkind, rechts alleen zijn rechterkind | Antwoord A of B bij moment 3, "15 past niet naast 14" | Slide 9: links staat alles wat kleiner is, ook de kleinkinderen |
-| De wortel is het kleinste (of grootste) getal | Zet 3 bovenaan | Slide 12: de wortel is het eerste getal dat je invoegt |
-| Een knoop heeft altijd twee kinderen | Tekent bij 1c een boom met bladeren op twee niveaus | Slide 14: bij een scheve boom heeft elke knoop één kind |
-| Invoegen kost één stap, je zet het er gewoon neer | Schrijft 1 stap bij opdracht 3 | Slide 12: eerst zoeken, dan maken |
-| Een boom en een keten hebben niets met elkaar te maken | Mist het verband bij opdracht 4d | Slide 14: de scheve boom is een keten (B2.1) |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Zoekboom | zoekboom | Een boom waarin links alles kleiner is en rechts alles groter | De boom van 14, 7, 23, 3, 11, 19, 28 | Een boom waarin de getallen door elkaar staan |
+| Blad | blad | Een knoop zonder kinderen | 3, 11, 19 en 28 in de boom van slide 7 | 7, want 7 heeft twee kinderen |
+| In balans | in balans | Elk niveau zo vol mogelijk | De boom die je invoegt in de volgorde 14, 7, 23, 3, 11, 19, 28 | De boom van 3, 7, 11, 14, 19, 23, 28 (scheef) |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een zoekboom is altijd snel | Antwoord A of B bij moment 4, antwoord 3 bij exit-vraag 3 | Op slide 14 eerst zelf laten tekenen, voor ik klik | Slide 14: dezelfde getallen op volgorde, zeven knopen onder elkaar | Hypothese |
+| Links van een knoop staat alleen zijn linkerkind, rechts alleen zijn rechterkind | Antwoord A of B bij moment 3, "15 past niet naast 14" | Op slide 9 zeggen dat links alles staat wat kleiner is | Slide 9: links staat alles wat kleiner is, ook de kleinkinderen | Hypothese |
+| De wortel is het kleinste (of grootste) getal | Zet 3 bovenaan | Op slide 7 zeggen dat de wortel de bovenste knoop is | Slide 12: de wortel is het eerste getal dat je invoegt | Hypothese |
+| Een knoop heeft altijd twee kinderen | Tekent bij 1c een boom met bladeren op twee niveaus | Op slide 7 zeggen dat een knoop hoogstens twee kinderen heeft | Slide 14: bij een scheve boom heeft elke knoop één kind | Hypothese |
+| Invoegen kost één stap, je zet het er gewoon neer | Schrijft 1 stap bij opdracht 3 | Op slide 12 hardop "één bekeken, één gemaakt" zeggen | Slide 12: eerst zoeken, dan maken | Hypothese |
+| Een boom en een keten hebben niets met elkaar te maken | Mist het verband bij opdracht 4d | Op slide 5 zeggen dat ook een boom uit knopen bestaat | Slide 14: de scheve boom is een keten (B2.1) | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- B2.3` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, kladpapier, briefjes voor het exit-ticket.
-- Computers met Python zijn in de les niet nodig; thuis voor het testen van 6c en voor opdracht 7. Er komt geen foutmelding in de les voor.
+- Wisbordjes en stiften, kladpapier, briefjes voor het exit-ticket. Doel: wisbordjes bij elk controlemoment (doel 1, 2 en 3); kladpapier om op slide 3 zelf de routes te tekenen (doel 1).
+- Computers met Python zijn in de les niet nodig; thuis voor het testen van 6c en voor opdracht 7 (dient doel 2: invoegen in code controleren). Er komt geen foutmelding in de les voor.
 - De code op slide 11 past zonder verkleinen op de slide (11 regels).
 - Het woord kring valt één keer, bij slide 5: een boom heeft geen kringen. B2.4 bouwt daarop.
 - Slide 4, 7, 9, 12 en 14 zijn animaties waarvan de stand alleen van het kliknummer afhangt: vooruit, terug en direct naar de slide springen geven hetzelfde beeld. Het pad dat oplicht (met een kleine vertraging per knoop) is alleen versiering van die ene stand.

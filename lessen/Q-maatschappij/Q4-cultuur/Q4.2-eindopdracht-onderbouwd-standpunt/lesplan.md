@@ -57,13 +57,13 @@ Wat ik niet haal in deze les (ik kan ongeveer twaalf leerlingen aftekenen en een
 
 Aan het eind van deze les kan de leerling:
 
-1. een standpunt opbouwen uit vijf delen: standpunt, argumenten, tegenargument met weerwoord, voorwaarde of maatregel, en conclusie met zekerheid;
-2. bij elk argument een feit zetten dat een lezer kan nakijken (bron en jaar), en een feit van een mening onderscheiden;
-3. met de rubric zien wat een sterke en een zwakke versie van zijn eigen werk onderscheidt, en zijn werk daarna bijsturen (collegiale check).
+1. een standpunt **opbouwen** uit vijf delen: standpunt, argumenten, tegenargument met weerwoord, voorwaarde of maatregel, en conclusie met zekerheid (toepassen). Je laat het zien door alle vijf de delen met minstens een zin in je eigen werk te zetten (mijlpaal 3);
+2. bij elk argument een feit dat een lezer kan nakijken (bron en jaar) **onderscheiden** van een mening (analyseren). Je laat het zien door bij elk argument een feit met bron en jaar te schrijven en in controle 2 het feit aan te wijzen;
+3. met de rubric zijn eigen werk **bijsturen** (evalueren). Je laat het zien door in de collegiale check twee tips te geven en daarna iets in je eigen werk te veranderen.
 
 Waarom dit ertoe doet: een standpunt zonder reden is een mening; een standpunt met een reden die niemand kan nakijken is een bewering. Wat in dit thema is geleerd (wie wint en verliest, wat mag, wat beschermt, wat verandert in cultuur) komt hier samen in één verhaal. Dat is wat de eindtermen Q1 tot en met Q4 vragen.
 
-De doelen komen op slide 5, na de ontdekking. Dat is een bewuste keuze: de klas vindt eerst zelf waarom B overtuigender is dan A, voordat ik zeg wat de vijf delen zijn.
+De doelen komen op slide 5, na de ontdekking. Dat is een bewuste keuze: de klas vindt eerst zelf waarom B overtuigender is dan A, voordat ik zeg wat de vijf delen zijn. De slide toont per doel het werkwoord en het criterium. Controle 1 en vraag 1 van het exit-ticket zeggen wat een standpunt nodig heeft, het schrijven en inleveren (mijlpaal 3) toetst doel 1 zelf; controle 2 en vraag 2 toetsen doel 2; controle 3 en de collegiale check toetsen doel 3.
 
 Vaste woorden in deze les: **standpunt**, **kernvraag**, **invalshoek** (maatschappij, recht, privacy, cultuur; per invalshoek een vaste vraag, zie hierboven), **bewering**, **reden**, **feit**, **bron**, **tegenargument**, **weerwoord**, **voorwaarde** (of maatregel), **gat**, **conclusie met zekerheid**, **mijlpaal**, **niveau** (0 tot en met 3), **logboek**.
 
@@ -84,6 +84,8 @@ Vaste woorden in deze les: **standpunt**, **kernvraag**, **invalshoek** (maatsch
 | 0:45 | Inleveren (mijlpaal 3) | 16 | Controleert de mijlpalen | Legt werkblad en logboek neer |
 | 0:47 | Afsluiting (exit-ticket) | 17, 18 | Deelt briefjes uit | Vult briefje in |
 
+Het langste stuk uitleg achter elkaar is stap 1 met het voordoen op slide 6 en 7: 6 minuten (3 + 3), waarin de klas vanaf klik 2 de volgende zin zelf zegt.
+
 Tijd: 3 + 5 + 1 + 6 + 2 + 3 + 11 + 1 + 4 + 9 + 2 + 3 = 50 minuten (voorkennis 3, ontdekken 5, doelen 1, uitleg met voordoen 6 (3 + 3), controle 1 en 2: 2, beoordeling en eigen werk 3, schrijven 1: 11, controle 3: 1, collegiale check 4, schrijven 2: 9, inleveren 2, afsluiting 3).
 
 Loopt de les uit: de collegiale check (slide 14) vervalt als eerste, dan slide 11 (de drie regels over eigen werk staan op het werkblad), en het tweede stuk schrijven wordt huiswerk (ongeveer 20 minuten, deel 4 en 5 en het logboek). Sla controle 1, 2 en 3 en het exit-ticket niet over: ze toetsen doel 1, 2 en 3. Wie de les met een tekort aan tijd begint, laat de ontdekking op slide 4 klassikaal gaan zonder de stemming.
@@ -94,6 +96,7 @@ Loopt de les uit: de collegiale check (slide 14) vervalt als eerste, dan slide 1
 
 - Goed antwoord: C (wat het niet bewijst).
 - Wie A kiest, haalt een nieuwe vraag erbij; die komt na de conclusie. Wie B of D kiest, denkt aan de vorm, niet aan de inhoud.
+- Tweede vraag, mondeling, uit een eerdere unit (Q1.1): "Wat is het verschil tussen een bedoeld effect en een neveneffect?" Goed: een bedoeld effect was het doel van de techniek, een neveneffect niet. Ik kies de leerling met een naamstokje, wacht minstens drie seconden en laat een tweede leerling het in eigen woorden herhalen. Wie het niet weet, heeft de invalshoek maatschappij (Q1) nog niet paraat; ik haal het terug bij het argument op slide 7.
 - Terwijl ze schrijven loop ik langs en controleer ik mijlpaal 2 (het huiswerk).
 - Brug: "Vandaag schrijf je een conclusie van een heel standpunt: ook daar hoort wat het niet bewijst."
 
@@ -112,6 +115,10 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 1. Slide 3 (1 minuut): "Dit is een verzonnen stelling: in de pauze mag je op school niet gamen. Twee standpunten, A en B. Welke overtuigt jou meer?"
 2. Slide 4 (4 minuten): klik 0, A en B staan er zonder labels. Wisbordje: A of B, tegelijk omhoog. Ik tel. Vraag: "Waarom? Wijs aan wat B heeft wat A niet heeft." Dan klik 1 tot en met 5: bij elke zin van B komt zijn label.
 
+Waar de klas op let: wat B heeft wat A niet heeft, zin voor zin. Een leerling verklaart waarom de zin met het feit overtuigender is dan een mening.
+
+**Verbinding:** op slide 6 en 7 koppel ik elk deel van het standpunt aan de les waar het vandaan komt: het argument met "dus" aan de keten van Q1.1, de voorwaarde aan de maatregel met zijn gat uit Q3.1 en de conclusie met zekerheid aan wat een uitkomst niet bewijst uit Q3.2 (van vorige les naar deze les).
+
 Vragen die helpen zonder te verklappen: "Wat zou A moeten toevoegen?" "Wat vond je al overtuigend zonder het te weten?" "Welke zin van B kan een ander nakijken?"
 
 ## Voordoen (hardop denken)
@@ -128,7 +135,7 @@ Vanaf klik 2 zegt de klas de volgende zin zelf. Ik benoem dat dit het derde deel
 
 ## Begeleide inoefening en controle van begrip
 
-Er is geen aparte begeleide inoefening: het voordoen en drie wisbordvragen vervullen die rol. Bij elk moment antwoordt iedereen tegelijk op een wisbordje en ik ga pas verder als ongeveer 80% het goed heeft. De letters van de goede antwoorden lopen af: C (voorkennis), B, D, B.
+Er is geen aparte begeleide inoefening: het voordoen en drie wisbordvragen vervullen die rol. Bij elk moment antwoordt iedereen tegelijk op een wisbordje en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en geef ik de beurt met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort, en pas daarna gaat de klas zelfstandig werken. De letters van de goede antwoorden lopen af: C (voorkennis), B, D, B.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -144,13 +151,24 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 12, 15 en 16; 20 minuten in twee blokken.** Alleen starten na controle 1 en 2; slaagt minder dan 80%, dan eerst de vijf delen van slide 6 met een eigen voorbeeld op het bord. Geen computer nodig. Wat niet af is, is huiswerk (zie onder).
+**Slide 12, 15 en 16; 20 minuten in twee blokken.** Begin pas na controle 1 en 2. Heeft minder dan 80% het goed, dan eerst de vijf delen van slide 6 met een eigen voorbeeld op het bord.
 
-| Blok | Tijd | Wat | Havo | Vwo |
-| --- | --- | --- | --- | --- |
-| Schrijven 1 | 11 min | Mijlpaal 2, deel 1 tot en met 3 (slide 12) | standpunt (1), drie argumenten (6, twee minuten per argument), tegenargument met weerwoord (3), 1 minuut zoeken in het dossier | standpunt (1), vier argumenten (6, anderhalve minuut per argument), tegenargument met weerwoord en een feit (3), 1 minuut zoeken |
-| Collegiale check | 4 min | Lees een ander standpunt, twee tips (slide 14) | ja | ja |
-| Schrijven 2 | 9 min | Deel 4 en 5 en het logboek (slide 15) | voorwaarde met soort, tegenhouden en gat (3), conclusie met zekerheid (3), logboek (2), 1 minuut overgang | voorwaarde met onderzoeksplan (4), conclusie met zekerheid (2), logboek (2), 1 minuut overgang |
+De instructie telt mee in de minuten van schrijven 1 en staat op slide 12 (vier korte punten); bij schrijven 2 gelden dezelfde regels:
+
+- Wat: opdracht 1 (deel 1 tot en met 3), daarna opdracht 3 (deel 4 en 5, logboek); havo drie argumenten, vwo vier.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: elf minuten bij schrijven 1 en negen bij schrijven 2, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik teken mijlpaal 2 af terwijl jullie schrijven; aan het eind lever je het werkblad en het logboek in.
+- Klaar: loop de rubric door en stuur één niveau omhoog bij. Geen computer nodig. Wat niet af is, is huiswerk (zie onder).
+
+| Blok | Soort | Tijd | Wat | Havo | Vwo |
+| --- | --- | --- | --- | --- | --- |
+| Schrijven 1 | synthese | 11 min | Mijlpaal 2, deel 1 tot en met 3 (slide 12) | standpunt (1), drie argumenten (6, twee minuten per argument), tegenargument met weerwoord (3), 1 minuut zoeken in het dossier | standpunt (1), vier argumenten (6, anderhalve minuut per argument), tegenargument met weerwoord en een feit (3), 1 minuut zoeken |
+| Collegiale check | verdieping | 4 min | Lees een ander standpunt, twee tips (slide 14) | ja | ja |
+| Schrijven 2 | synthese | 9 min | Deel 4 en 5 en het logboek (slide 15) | voorwaarde met soort, tegenhouden en gat (3), conclusie met zekerheid (3), logboek (2), 1 minuut overgang | voorwaarde met onderzoeksplan (4), conclusie met zekerheid (2), logboek (2), 1 minuut overgang |
+
+Wie bij controle 1 of 2 onder de balk zat, werkt de eerste minuten met mij aan de makkelijkste opdracht (deel 1: standpunt en kernvraag) en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: "Hoe controleer je dat je feit een bron en een jaar heeft?" en "Hoe weet je dat je weerwoord antwoord geeft op het tegenargument?"
 
 Havo en vwo halen niet alles in de les; dat is de bedoeling. Wat niet af is, is huiswerk: ongeveer 20 minuten voor havo (de rest van deel 3 tot en met 5) en ongeveer 30 voor vwo (idem plus het vierde argument en het onderzoeksplan). De inleverdag zeg ik vóór de les; dat bepaalt de school.
 
@@ -160,10 +178,12 @@ Havo en vwo halen niet alles in de les; dat is de bedoeling. Wat niet af is, is 
 
 **Slide 17, 3 minuten.** Briefje met naam, inleveren bij de deur:
 
-1. Noem de vijf delen van een standpunt. (doel 1)
-2. Maak een feit van: "Veel jongeren gamen te veel." (doel 2; antwoord: een zin met een getal, een bron en een jaar; de leerling schrijft "nakijken:" als hij het echte getal niet weet)
-3. Wat doe je met een tegenargument? (doel 3, en de rubric; antwoord: ik noem het eerlijk, ik antwoord erop met een reden of ik geef toe wat klopt)
-4. Wat neem je mee uit thema Q? (reflectie)
+1. Noem de vijf delen van een standpunt. (doel 1; fout: vorm in plaats van delen, zoals "inleiding, kern, slot", of een deel vergeten, meestal het tegenargument)
+2. Maak een feit van: "Veel jongeren gamen te veel." (doel 2; antwoord: een zin met een getal, een bron en een jaar; de leerling schrijft "nakijken:" als hij het echte getal niet weet; fout: een zin zonder bron of jaar, of "iedereen weet dat")
+3. Wat doe je met een tegenargument? (doel 3, en de rubric; antwoord: ik noem het eerlijk, ik antwoord erop met een reden of ik geef toe wat klopt; fout: het tegenargument weglaten)
+4. Wat neem je mee uit thema Q? (reflectie, geen doel van de les)
+
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: goed … %, fout … %. Vraag 3: goed … %, fout … %. Er is geen vaste volgende les; heeft minder dan 80% vraag 2 of 3 goed, dan schrijf ik bij die leerlingen in de feedback op de eerste versie de vraag "Waar kan een lezer dit nakijken?" of "Wat antwoord je op het tegenargument?", voordat ze de definitieve versie inleveren.
 
 Na de les lees ik de briefjes. Dit is de laatste les van thema Q; wat leerlingen bij vraag 4 meenemen, noteer ik voor mijn eigen lesplan. Slide 18 is de afsluiting van het thema en belooft geen vervolg.
 
@@ -176,22 +196,28 @@ Na de les lees ik de briefjes. Dit is de laatste les van thema Q; wat leerlingen
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een stellige toon is een onderbouwing | "Gamen is gewoon slecht" | Slide 4: wat heeft B wat A niet heeft? Een reden en een feit |
-| Een bewering heeft een bron nodig "van internet" | "Bron: google" | Controle 2: bron met naam, jaar en waar je het kunt nakijken |
-| Een tegenargument noemen maakt je standpunt zwakker | Leerling laat het weg | Slide 6: het weerwoord is het sterkste deel; zonder tegenargument lijkt je standpunt onaf |
-| Een tegenargument verzinnen dat niemand zou zeggen (stroman) | "Sommigen zeggen: gamen is geweldig, dus ..." | Vraag: "Wie zegt dit echt, en waarom?" |
-| Een conclusie moet stellig zijn | Antwoord C of D bij controle 3 | Slide 13: wat bewijst het niet, wat zou je nog willen weten |
-| Een voorwaarde is "er moet iets aan gedaan worden" | "De school moet er iets aan doen" | Slide 6: wat houdt het tegen en wat is het gat (Q3.1)? |
-| Meer tekst is een beter standpunt | Lange alinea's zonder feit | Controle 1 en 2: een reden, een feit, een tegenargument |
-| De partner of een programma heeft het gedaan | Leerling zegt "dat heeft de AI gezegd" | Ik vraag de redenering uit te leggen; wie het niet kan, krijgt eerst een gesprek |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Argument | argument | Een bewering met een reden ("want") en een feit | "Een verbod treft leerlingen zonder computer, want zij spelen alleen in de pauze (1 op 5 spelers, enquête 2025)" | "Gamen is slecht" |
+| Feit | feit | Iets wat een lezer kan nakijken, met bron en jaar | "De AVG geldt sinds 25 mei 2018 in de hele EU" | "Iedereen weet dat apps te veel verzamelen" |
+| Tegenargument | tegenargument | Wat de ander zegt, met jouw weerwoord erop | "Sommigen zeggen dat het verslavend is, maar een pauze is begrensd" | Een tegenargument dat niemand zou zeggen |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een stellige toon is een onderbouwing | "Gamen is gewoon slecht" | De klas eerst laten kiezen tussen A en B (slide 3) | Slide 4: wat heeft B wat A niet heeft? Een reden en een feit | Hypothese |
+| Een bewering heeft een bron nodig "van internet" | Antwoord B bij controle 2, of "Bron: google" | Het voorbeeld met bron en jaar op slide 7 laten zien | Controle 2: bron met naam, jaar en waar je het kunt nakijken | Hypothese |
+| Een tegenargument noemen maakt je standpunt zwakker | Antwoord A of D bij controle 1, of een leerling die het weglaat | Op slide 6 zeggen dat het weerwoord het sterkste deel is | Slide 6: zonder tegenargument lijkt je standpunt onaf | Hypothese |
+| Een tegenargument verzinnen dat niemand zou zeggen (stroman) | "Sommigen zeggen: gamen is geweldig, dus ..." | In de collegiale check laten letten op een serieus tegenargument | Vraag: "Wie zegt dit echt, en waarom?" | Hypothese |
+| Een conclusie moet stellig zijn | Antwoord C of D bij controle 3 | Slide 13: eerst het niveau laten kiezen | Slide 13: wat bewijst het niet, wat zou je nog willen weten | Hypothese |
+| Een voorwaarde is "er moet iets aan gedaan worden" | "De school moet er iets aan doen" | Bij schrijven 2 de vragen van deel 4 noemen (soort, tegenhouden, gat) | Slide 6: wat houdt het tegen en wat is het gat (Q3.1)? | Hypothese |
+| Meer tekst is een beter standpunt | Antwoord C bij controle 1 of lange alinea's zonder feit | Controle 1 en 2: een reden, een feit, een tegenargument | Per alinea vragen: "Waar staat het feit?" | Hypothese |
+| De partner of een programma heeft het gedaan | Leerling zegt "dat heeft de AI gezegd" | De drie regels over eigen werk op slide 11 | Ik vraag de redenering uit te leggen; wie het niet kan, krijgt eerst een gesprek | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- Q4.2` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, met het bouwplan, de collegiale check, het logboek en de rubric (leerlingversie), en de [antwoorden](antwoorden.md) met het volledige beoordelingsmodel, de berekening van het cijfer, een uitgewerkt standpunt, de checklist voor mijlpaal 2 en 3, de regels over eigen werk en AI-hulp en de handleiding voor het gesprek.
-- Het dossier van elke leerling uit Q4.1 (werkblad met mijlpaal 1 en 2), wisbordjes en stiften, briefjes voor het exit-ticket, mijn lijst om af te tekenen. Geen computers voor het schrijven.
-- Eigen onderdelen: `Standpunt.vue` (twee standpunten naast elkaar, labels per klik op het kliknummer), `Beoordeling.vue` (de zeven onderdelen met weging, de niveaus en het cijfer, per klik) en `Planning.vue` (kopie van die in Q4.1, andere stand van `nu`). Alle drie hangen alleen aan het kliknummer. `Planning.vue` lijkt op `Route.vue` uit de addon; één gedeeld onderdeel met instelbare stappen zou in `addon/components/` kunnen.
+- Het dossier van elke leerling uit Q4.1 (werkblad met mijlpaal 1 en 2), wisbordjes en stiften, briefjes voor het exit-ticket, mijn lijst om af te tekenen. Geen computers voor het schrijven. De wisbordjes dienen doel 1, 2 en 3: ze maken van elk controlemoment een antwoord van iedereen.
+- Eigen onderdelen: `Standpunt.vue` (twee standpunten naast elkaar, labels per klik op het kliknummer; dient doel 1), `Beoordeling.vue` (de zeven onderdelen met weging, de niveaus en het cijfer, per klik; dient doel 3) en `Planning.vue` (dient de route van de eindopdracht en geen leerdoel van deze les; kopie van die in Q4.1, andere stand van `nu`). Alle drie hangen alleen aan het kliknummer. `Planning.vue` lijkt op `Route.vue` uit de addon; één gedeeld onderdeel met instelbare stappen zou in `addon/components/` kunnen.
 - Het beoordelingsmodel (niveaus 0 tot en met 3, cijfer = 1 + 9 x punten : 100) volgt het model van D1.25, O3.3 en UX2.5 en is geen vaste norm; het PTA van de school bepaalt de weging en de verplichte onderdelen. Eindtermen: zie curriculum.md (thema Q, Q1 tot en met Q4).
 - Feiten: de AVG (Verordening (EU) 2016/679) is van toepassing sinds 25 mei 2018. nakijken: ik kon de bron niet openen; het staat ook in F3.2. Alle andere gegevens in het deck (het Berkenlaan College, de enquête van 2025, 1 op 5 spelers) zijn verzonnen en als zodanig genoemd.

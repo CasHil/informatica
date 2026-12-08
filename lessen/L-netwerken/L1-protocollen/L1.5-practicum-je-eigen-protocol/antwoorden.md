@@ -37,9 +37,9 @@ Zonder de twee instellingen is dit precies de zender van slide 13 (het venster e
 
 ## Opdracht 1
 
-**a.** `staat["binnen"][nummer] = tekst` (regel 4): hetzelfde nummer overschrijft zichzelf. En regel 5 bevestigt ook het tweede pakketje.
+**a.** (T1) `staat["binnen"][nummer] = tekst` (regel 4): hetzelfde nummer overschrijft zichzelf. En regel 5 bevestigt ook het tweede pakketje.
 
-**c.** Controle 4 is de rij wisselvallig.
+**c.** (T1) Controle 4 is de rij wisselvallig.
 
 | Kanaal | goed aangekomen | rondes | verstuurd |
 | --- | --- | --- | --- |
@@ -58,18 +58,18 @@ Veelgemaakte fouten:
 
 ## Opdracht 2
 
-**a.** 51,0 berichten.
+**a.** (T1) 51,0 berichten.
 
-**b.** Bij venster 4: 33,6 berichten, 6,6 rondes, 20 van 20.
+**b.** (T2) Bij venster 4: 33,6 berichten, 6,6 rondes, 20 van 20.
 
-**c.**
+**c.** (T2)
 
 | venster | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | rondes | 19,8 | 10,8 | 8,1 | 6,6 | 6,6 | 6,6 | 6,6 | 6,6 |
 | verstuurd | 33,9 | 33,3 | 33,0 | 33,6 | 37,1 | 40,5 | 43,0 | 45,3 |
 
-**d.** Goed antwoord: venster 4. Tot en met 4 wordt het sneller als het venster groter is (19,8 naar 6,6 rondes), en het kost bijna niets extra (rond de 33 berichten). Vanaf 5 is het niet sneller maar duurder: de pakketjes boven de vier vallen toch weg in het kanaal. Ook goed: venster 3 met de beredenering dat het zuinigst is (33,0) maar trager (8,1 rondes); wie rondes zwaar telt, kiest 4. Niet goed: "venster 8, want dat is het snelst" zonder te zien dat 4 even snel is.
+**d.** (I) Goed antwoord: venster 4. Tot en met 4 wordt het sneller als het venster groter is (19,8 naar 6,6 rondes), en het kost bijna niets extra (rond de 33 berichten). Vanaf 5 is het niet sneller maar duurder: de pakketjes boven de vier vallen toch weg in het kanaal. Ook goed: venster 3 met de beredenering dat het zuinigst is (33,0) maar trager (8,1 rondes); wie rondes zwaar telt, kiest 4. Niet goed: "venster 8, want dat is het snelst" zonder te zien dat 4 even snel is.
 
 Waarom precies 4: het kanaal laat er vier door. Een zender die dat weet, hoeft het niet te testen; echte zenders weten het niet en zoeken het zelf, door op te voeren tot er iets wegvalt en dan af te remmen (dat deed L1.4 met Sam en Noor).
 
@@ -77,26 +77,26 @@ Mijlpaal M2: 20 van 20 en minder dan 40 berichten: venster 1 tot en met 5 voldoe
 
 ## Opdracht 3
 
-**a.** De ontvanger bevestigt alleen pakketjes die hij nog niet had. Raakt een bevestiging kwijt, dan stuurt de zender het pakketje opnieuw, maar de ontvanger zwijgt omdat hij het al heeft. De zender krijgt nooit een bevestiging, wordt nooit klaar en haalt 60 rondes. Op "rustig" raakt niets kwijt, dus de eerste bevestiging komt altijd aan. Op "druk" lukt het soms (1 van 20) als er toevallig niets misgaat.
+**a.** (T2) De ontvanger bevestigt alleen pakketjes die hij nog niet had. Raakt een bevestiging kwijt, dan stuurt de zender het pakketje opnieuw, maar de ontvanger zwijgt omdat hij het al heeft. De zender krijgt nooit een bevestiging, wordt nooit klaar en haalt 60 rondes. Op "rustig" raakt niets kwijt, dus de eerste bevestiging komt altijd aan. Op "druk" lukt het soms (1 van 20) als er toevallig niets misgaat.
 
-**b.** De zender zegt te vroeg klaar (hier in ronde 3, ook als er nog iets open staat). Bij rondes 3,0 op alle kanalen zie je dat: elke run eindigt in dezelfde ronde, ook als het bericht nog niet compleet is. Wie "klaar" zet zonder te kijken of er iets open staat, slaagt alleen als er geen verlies is of het toevallig meezit.
+**b.** (T2) De zender zegt te vroeg klaar (hier in ronde 3, ook als er nog iets open staat). Bij rondes 3,0 op alle kanalen zie je dat: elke run eindigt in dezelfde ronde, ook als het bericht nog niet compleet is. Wie "klaar" zet zonder te kijken of er iets open staat, slaagt alleen als er geen verlies is of het toevallig meezit.
 
-**c.** In de zender haalt `remove` een nummer weg dat al weg is: een bevestiging komt twee keer. Dat gebeurt op "ver weg" omdat de bevestiging er twee rondes over doet: de zender stuurt het pakketje in de tussentijd opnieuw, en beide bevestigingen komen later aan. De tweede bevestiging vindt het nummer niet meer in `open`. Oplossing: `if nummer in staat["open"]:` voor `remove` (regel 5 van slide 13).
+**c.** (T2) In de zender haalt `remove` een nummer weg dat al weg is: een bevestiging komt twee keer. Dat gebeurt op "ver weg" omdat de bevestiging er twee rondes over doet: de zender stuurt het pakketje in de tussentijd opnieuw, en beide bevestigingen komen later aan. De tweede bevestiging vindt het nummer niet meer in `open`. Oplossing: `if nummer in staat["open"]:` voor `remove` (regel 5 van slide 13).
 
 ## Opdracht 4
 
 Een pakketje dat in ronde r wordt gestuurd, komt in ronde r + 1 aan. De ontvanger bevestigt in dezelfde ronde, en de bevestiging doet er weer een ronde over en komt aan het begin van ronde r + 3 binnen. Dus: wacht minstens drie rondes.
 
-**a.** 78,4 berichten (zonder time-out, zonder venster).
+**a.** (T1) 78,4 berichten (zonder time-out, zonder venster).
 
-**c.**
+**c.** (T2)
 
 | timeout | 1 | 2 | 3 | 4 | 5 |
 | --- | --- | --- | --- | --- | --- |
 | rondes | 7,2 | 9,2 | 11,2 | 13,6 | 16,0 |
 | verstuurd | 78,4 | 55,5 | 33,5 | 33,5 | 33,5 |
 
-**d.** Time-out 3: dan is de bevestiging van het eerste pakketje net aangekomen voor de zender opnieuw stuurt. Is de time-out korter (1 of 2), dan stuurt de zender opnieuw terwijl de bevestiging nog onderweg is: de berichten verdubbelen of verdrievoudigen (78,4 en 55,5). Is hij langer (4 of 5), dan is er niets te winnen aan berichten (33,5) maar het duurt langer (13,6 en 16,0 rondes). Dus de beste time-out is de reistijd van pakketje plus bevestiging: 3 rondes. Fout antwoord: "hoe langer hoe zuiniger" zonder naar de rondes te kijken.
+**d.** (I) Time-out 3: dan is de bevestiging van het eerste pakketje net aangekomen voor de zender opnieuw stuurt. Is de time-out korter (1 of 2), dan stuurt de zender opnieuw terwijl de bevestiging nog onderweg is: de berichten verdubbelen of verdrievoudigen (78,4 en 55,5). Is hij langer (4 of 5), dan is er niets te winnen aan berichten (33,5) maar het duurt langer (13,6 en 16,0 rondes). Dus de beste time-out is de reistijd van pakketje plus bevestiging: 3 rondes. Fout antwoord: "hoe langer hoe zuiniger" zonder naar de rondes te kijken.
 
 **e.**
 
@@ -111,7 +111,7 @@ Mijlpaal M3: voldoet aan time-out 3, 4 en 5 (alle onder 40).
 
 ## Opdracht 5
 
-**a.** `test_alles(zender, ontvanger, timeout=3, venster=4)`:
+**a.** (T2) `test_alles(zender, ontvanger, timeout=3, venster=4)`:
 
 | Kanaal | goed aangekomen | rondes | verstuurd |
 | --- | --- | --- | --- |
@@ -122,10 +122,10 @@ Mijlpaal M3: voldoet aan time-out 3, 4 en 5 (alle onder 40).
 
 Op "wisselvallig" pakt het slecht uit: 17,4 rondes tegen 6,5 zonder instelling, omdat daar de bevestiging maar één ronde onderweg is en time-out 3 dus twee rondes te lang wacht. Op "druk" is de time-out 3 ook te lang (10,4 rondes tegen 6,6 met venster 4). Een goede leerling ziet dat één vaste instelling niet voor alle kanalen kan; echte protocollen meten en passen aan.
 
-**b.** Open antwoord. Controleer: het kanaal staat in de vorm (verlies, capaciteit, vertraging), de leerling noemt wat er zonder instelling gebeurt en welke instelling hij koos met welke getallen. Voorbeeld: `(0.5, 3, 1)`: zonder instelling 20 van 20 met 30,2 rondes en 216,2 berichten; met `timeout=3, venster=3` 18 van 20 met 74,2 berichten. Dat laatste is een mooi punt: het kost veel minder, maar het gaat niet meer altijd goed (te krap kost betrouwbaarheid).
+**b.** (I) Open antwoord. Controleer: het kanaal staat in de vorm (verlies, capaciteit, vertraging), de leerling noemt wat er zonder instelling gebeurt en welke instelling hij koos met welke getallen. Voorbeeld: `(0.5, 3, 1)`: zonder instelling 20 van 20 met 30,2 rondes en 216,2 berichten; met `timeout=3, venster=3` 18 van 20 met 74,2 berichten. Dat laatste is een mooi punt: het kost veel minder, maar het gaat niet meer altijd goed (te krap kost betrouwbaarheid).
 
 ## Exit-ticket
 
-1. Er kan bevestigen ontbreken (de ontvanger meldt niets terug), opnieuw sturen ontbreken (de zender stuurt alleen één keer), of de ontvanger bevestigt niet alles. Ook goed: de zender zegt te vroeg klaar. Fout: "het kanaal is slecht" (dat is de situatie, niet de oorzaak) of "Python".
-2. Q: even betrouwbaar (beide 20 van 20) en even snel (6,6 rondes) maar veel zuiniger (33,6 tegen 51,0 berichten).
-3. Open vraag. Sorteer op vraag 1.
+1. (T2) Doel 3. Er kan bevestigen ontbreken (de ontvanger meldt niets terug), opnieuw sturen ontbreken (de zender stuurt alleen één keer), of de ontvanger bevestigt niet alles. Ook goed: de zender zegt te vroeg klaar. Fout: "het kanaal is slecht" (dat is de situatie, niet de oorzaak) of "Python". Veelgemaakte antwoorden: "het kanaal is slecht", "Python", "sneller sturen".
+2. (I) Doel 2. Q: even betrouwbaar (beide 20 van 20) en even snel (6,6 rondes) maar veel zuiniger (33,6 tegen 51,0 berichten). Veelgemaakte antwoorden: P "want meer berichten is veiliger", of Q zonder getallen als reden.
+3. Open vraag, geen label. Noteer wat leerlingen zeggen.

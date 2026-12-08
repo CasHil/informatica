@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Een **toestandsdiagram** van een proces bestaat uit:
 
 - **toestanden**: waar het systeem zich bevindt, met de **acties** die het daar doet (een lamp aan, een boom open);
@@ -77,28 +79,28 @@ while True:
     sleep(20)
 ```
 
-**a.** Maak de tabel van dit programma (toestand, actie, gebeurtenis, volgende toestand). Er zijn vier rijen. Wat staat er als actie?
+**a.** (uitleggen) Maak de tabel van dit programma (toestand, actie, gebeurtenis, volgende toestand). Er zijn vier rijen. Wat staat er als actie?
 
-**b.** (vwo, huiswerk) In welke toestand zit het alarm na deze reeks, vanuit "rustig": A, B, B, A, A, B?
+**b.** (traceren, vwo, huiswerk) In welke toestand zit het alarm na deze reeks, vanuit "rustig": A, B, B, A, A, B?
 
 ## Opdracht 4: het voetgangerslicht draaien (huiswerk, computer nodig)
 
 Zet `sim_microbit.py` en `oversteek.py` in één map en open `oversteek.py` (Thonny of een andere editor). Draai het. De nagebootste knop wordt ingedrukt na 3, 7, 11 en 15 seconden.
 
-**a.** Schrijf op wat het programma print. Welke druk op de knop heeft geen gevolg en waarom?
+**a.** (traceren) Schrijf op wat het programma print. Welke druk op de knop heeft geen gevolg en waarom?
 
-**b.** Haal de regel weg met `button_a.was_pressed()` en het commentaar erachter (in de toestand herstel; op slide 10 was dat regel 18). Voorspel eerst wat er verandert. Draai dan opnieuw en schrijf op wanneer het weer oranje wordt.
+**b.** (traceren) Haal de regel weg met `button_a.was_pressed()` en het commentaar erachter (in de toestand herstel; op slide 11 was dat regel 18). Voorspel eerst wat er verandert. Draai dan opnieuw en schrijf op wanneer het weer oranje wordt.
 
-**c.** Zet die regel terug. Verander in "oranje" `sleep(2000)` in `sleep(3000)`. Wat gebeurt er met de knop van 15 seconden? Draai en kijk.
+**c.** (traceren) Zet die regel terug. Verander in "oranje" `sleep(2000)` in `sleep(3000)`. Wat gebeurt er met de knop van 15 seconden? Draai en kijk.
 
-**d.** (extra) Voeg in het diagram van slide 6 een toestand "knipperen" toe tussen oversteken en herstel. Teken hem, of schrijf de rijen op.
+**d.** (schrijven, extra) Voeg in het diagram van slide 7 een toestand "knipperen" toe tussen oversteken en herstel. Teken hem, of schrijf de rijen op.
 
 ## Opdracht 5: een toestand knipperen toevoegen (vwo, huiswerk, computer nodig)
 
-Voeg aan `oversteek.py` een toestand `"knipperen"` toe tussen "oversteken" en "herstel". In die toestand knippert de display 3 keer: `V` laten zien, 500 ms wachten, `.` laten zien, 500 ms wachten, en dat drie keer. Gebruik een `for`-lus. Daarna gaat het naar "herstel".
+(schrijven) Voeg aan `oversteek.py` een toestand `"knipperen"` toe tussen "oversteken" en "herstel". In die toestand knippert de display 3 keer: `V` laten zien, 500 ms wachten, `.` laten zien, 500 ms wachten, en dat drie keer. Gebruik een `for`-lus. Daarna gaat het naar "herstel".
 
-**a.** Schrijf op welke twee dingen je in de code moet veranderen. (Denk aan controle 3.)
+**a.** (uitleggen) Schrijf op welke twee dingen je in de code moet veranderen. (Denk aan controle 3.)
 
-**b.** Draai het programma en schrijf de eerste negen regels van de uitvoer op.
+**b.** (traceren) Draai het programma en schrijf de eerste negen regels van de uitvoer op.
 
-**c.** Het alarm van opdracht 3 heeft twee toestanden waar de knop A hetzelfde doet. Hoe kun je dat korter schrijven in de code? Bedenk een manier.
+**c.** (schrijven) Het alarm van opdracht 3 heeft twee toestanden waar de knop A hetzelfde doet. Hoe kun je dat korter schrijven in de code? Bedenk een manier.

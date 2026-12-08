@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 We tellen **stappen**: één vergelijking is één stap. We nemen steeds het ergste geval. **n** is het aantal getallen.
 
 Een **verdubbelproef**: maak n twee keer zo groot en kijk wat er met het aantal stappen gebeurt.
@@ -75,7 +77,7 @@ Algoritme P doet 500 stappen bij n = 10 en groeit lineair. Algoritme Q doet 5 st
 
 Open het bestand `verdubbelproef.py`. Je docent heeft het voor je klaargezet. Het telt de vergelijkingen van lineair zoeken, binair zoeken en selection sort bij 500, 1000, 2000 en 4000 getallen.
 
-**a.** (havo en vwo) Voorspel eerst de tabel, vul hem dan in met de uitvoer. Reken in de laatste rij de verhouding uit (deel door de waarde erboven).
+**a.** (traceren, havo en vwo) Voorspel eerst de tabel, vul hem dan in met de uitvoer. Reken in de laatste rij de verhouding uit (deel door de waarde erboven).
 
 | n | lineair | binair | selection sort |
 | --- | --- | --- | --- |
@@ -85,7 +87,7 @@ Open het bestand `verdubbelproef.py`. Je docent heeft het voor je klaargezet. He
 | 4000 | | | |
 | verhouding 4000 / 2000 | | | |
 
-**b.** (vwo) Zet de telversie van merge sort hieronder in het bestand, vóór het hoofdprogramma. Het is de recursieve functie uit B1.6, opdracht 4, met het samenvoegen erin en een teller. De functie geeft twee dingen terug: de gesorteerde lijst en het aantal vergelijkingen. De regel `links, v_links = ...` vangt die twee in twee vakjes op.
+**b.** (schrijven, vwo) Zet de telversie van merge sort hieronder in het bestand, vóór het hoofdprogramma. Het is de recursieve functie uit B1.6, opdracht 4, met het samenvoegen erin en een teller. De functie geeft twee dingen terug: de gesorteerde lijst en het aantal vergelijkingen. De regel `links, v_links = ...` vangt die twee in twee vakjes op.
 
 ```python
 def samenvoeg_tel(lijst):

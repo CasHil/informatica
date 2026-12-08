@@ -86,3 +86,7 @@ The Cloudflare Pages project is `informatica` (https://informatica-3jf.pages.dev
 ## Who made a lesson
 
 Every `lesplan.md` header has a row `| **Gemaakt door** | gebouwd: <model>; nagekeken: <model or "nog niet"> |` (checked by `check_lessen.py`). Set it with `python3 scripts/herkomst.py <codes> --gebouwd "Claude Sonnet 5.5"` or `--nagekeken "Claude Sonnet 5.5"`; run it without options to list all lessons. Since 7 December 2026 lessons are built and reviewed with Claude Sonnet 5.5 (Casper's choice); earlier lessons say which model made them.
+
+## Agent briefs
+
+`briefs/` holds the briefs used for agent rounds over many lessons: `taal.md` (strict Dutch copy edit, Onze Taal) and `didactiek.md` (bring a lesson in line with the "Didactiekronde" in `lesmodel.md`). `didactiek-groepen.txt` lists the lesson groups of that round, one agent per line.

@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............  Partner: ............................................
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 **Bewaar dit werkblad.** Je gebruikt het drie lessen (M2.4, M2.5 en M2.6) en levert het in het laatste uur in, samen met je programma.
 
 ## De opdracht
@@ -96,7 +98,7 @@ Kamer en plantenbak: de actuator schakelt direct (0 ms). Slagboom: meet de tijd 
 
 Met een echte micro:bit bouw je dit ook: een potentiometer of sensor op pin0 en een LED (of een relais of motor met een transistor) op pin1. Vraag je docent om het schema en laat het nakijken voor je het aanzet.
 
-**b. De sensor en de actuator proberen.** Open `opstelling_test.py` en kies je proces bij `PROCES`. Voer uit. Neem de tabel over (kamer en plantenbak: neem twee regels, de eerste en de laatste, en bereken het gemiddelde van de drie sensorwaarden per regel).
+**b. (traceren) De sensor en de actuator proberen.** Open `opstelling_test.py` en kies je proces bij `PROCES`. Voer uit. Neem de tabel over (kamer en plantenbak: neem twee regels, de eerste en de laatste, en bereken het gemiddelde van de drie sensorwaarden per regel).
 
 | tijd | meetwaarde van de thermometer of vochtmeter | sensor (gemiddelde van drie) |
 | --- | --- | --- |
@@ -113,7 +115,7 @@ Met een echte micro:bit bouw je dit ook: een potentiometer of sensor op pin0 en 
 
 Is het nulpunt bijna 0 (minder dan 10)? Dan is delen genoeg. Was het 140 zoals bij M1.4, dan moest je dat eerst aftrekken.
 
-Hoe reken je een sensorwaarde om naar graden of procenten? Schrijf de regel in Python: `graden = pin0.read_analog() / ........`
+Hoe reken je een sensorwaarde om naar graden of procenten? (schrijven) Schrijf de regel in Python: `graden = pin0.read_analog() / ........`
 
 **c. De boom (slagboom).** Op welk moment gaf het programma het commando 'open'? ........ ms. Op welk moment staat de boom op 90 graden? ........ ms. Tijd die de boom nodig heeft (je actuatortijd): ........ ms. Vul die in bij stap 2c en reken de grootste ronde opnieuw uit.
 

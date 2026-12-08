@@ -42,6 +42,7 @@ Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is A: alleen de 3 en de 5 zijn kleiner dan 6. De 6 zelf niet.
 Wie B kiest, telt de 6 mee (kleiner dan of gelijk aan). Wie C kiest, telt de elementen op (3 + 5) in plaats van steeds 1. Wie D kiest, telt alle rondes.
 Bij veel fouten, of na een zwak exit-ticket van D1.14: spoortabel op het bord met de kolommen cijfer, telt mee? en aantal.
+Tweede vraag mondeling, uit S.1: "Je schreef daar de toestand van de puzzel als tekst, zoals WK | BG. Hoeveel tekens telt die tekst, de spaties en het streepje meegeteld?" (zeven). Wie vijf zegt, telt alleen de letters: is een spatie ook een teken? Dat komt vandaag terug bij len.
 Brug: "Dit recept, één keer langs en een vakje om te onthouden, gebruik je vandaag opnieuw. Op iets wat geen lijst is."
 -->
 
@@ -55,7 +56,7 @@ Brug: "Dit recept, één keer langs en een vakje om te onthouden, gebruik je van
 ONTDEKKEN (0:03 tot 0:09). Galgje. Bedien deze slide in het venster dat de klas ziet; hij hangt niet aan het kliknummer.
 Ronde 1 (banaan, 3 minuten). Leerlingen noemen om de beurt een letter, ik klik hem aan. Zodra de a valt en op drie plekken verschijnt, stop ik even.
 Wisbordje, een voorspelling: "Het woord heeft zes vakjes. Iemand raadt de a. Hoeveel vakjes moet de computer bekijken om alle a's te vinden?" Ik verwacht 3 en 6. Ik zeg nog niet wat goed is.
-Ronde 2 (Nieuw woord, 2 minuten, twee of drie letters is genoeg). Ik zet "Toon hoe de computer zoekt" aan. Nu loopt er bij elke letter een wijzer langs alle vakjes, en onder de vakjes staan nummers. "Wat doet de computer bij elk vakje?" Vergelijken. "Slaat hij vakjes over?" Nee, ook niet na een treffer: er kan er nog een komen.
+Ronde 2 (Nieuw woord, 2 minuten, twee of drie letters is genoeg). Ik zet "Toon hoe de computer zoekt" aan. Nu loopt er bij elke letter een wijzer langs alle vakjes, en onder de vakjes staan nummers. De klas let op de wijzer en de teller; een leerling verklaart hoeveel vakjes de computer bekijkt. "Wat doet de computer bij elk vakje?" Vergelijken. "Slaat hij vakjes over?" Nee, ook niet na een treffer: er kan er nog een komen.
 Dan de vragen waar het om gaat (1 minuut): "Hoe wijst de computer een vakje aan?" Met het nummer eronder. "Waar begint dat nummer?" Bij 0. "Waar heb je dit eerder gezien?" Bij een lijst. Een leerling zegt het in een zin: een woord is een rij vakjes, met in elk vakje een letter.
 Ik zeg het woord index pas als een leerling het zegt, of op de volgende slide.
 -->
@@ -81,14 +82,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Tekens opvragen met een index
-- Tekens tellen en een nieuwe tekst opbouwen
-- Uitleggen waarom een tekst zelf nooit verandert
+- Opvragen: tekens met een index
+- Opbouwen: een nieuwe tekst met een lus
+- Uitleggen: waarom een tekst nooit verandert
 
 </Stagger>
 
 <!--
 DOELEN (0:10 tot 0:11). De doelen komen bewust na het spel: de klas heeft dan zelf gezien dat een woord een rij vakjes is.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: bijna alles wat een gebruiker intypt, is tekst. Een naam, een wachtwoord, een zoekopdracht, een bericht. Wil je controleren of een wachtwoord een cijfer bevat, of een woord omdraaien, of streepjes tonen bij galgje, dan moet je bij de losse tekens kunnen.
 -->
 
@@ -111,7 +113,7 @@ Voorspel voor `woord = "banaan"`. Schrijf het op je wisbordje.
 />
 
 <!--
-UITLEG stap 1 (0:11 tot 0:14). Eén nieuw idee: de rechte haken en len uit D1.13 werken ook op een tekst. De index telt weer de stappen vanaf het begin.
+UITLEG stap 1 (0:11 tot 0:14). Eén nieuw idee: de rechte haken en len uit D1.13 werken ook op een tekst. Dat is de verbinding met D1.13: dezelfde haken, dezelfde index, dezelfde len. De index telt weer de stappen vanaf het begin.
 De klas weet hoe een lijst werkt. Per rij: eerst schrijven op het wisbordje, omhoog, dan de klik. Dit is een voorspelling met voorkennis; het controlemoment komt op de volgende slide.
 Klik 1: b. Klik 2: a (b is 0, a is 1, n is 2, a is 3). Klik 3: 6. Klik 4: de lengte is 6, min 1 is 5, daar staat n.
 Na klik 4: "En woord[6]?" Een IndexError, net als bij een lijst. De melding zegt nu string index out of range.
@@ -199,7 +201,7 @@ TypeError: 'str' object does not support item assignment
 
 <!--
 UITLEG stap 3 (0:20 tot 0:22). Eerst voorspellen, hardop: "Bij een lijst mocht dit. Wat print dit programma?" De meesten zeggen baas.
-Dan klikken: een TypeError op regel 2. Ik lees de melding van achter naar voren: item assignment, een toekenning aan één vakje. Does not support: dat kan niet. 'str' object: bij een tekst.
+De klas let op de melding; een leerling verklaart wat er niet kan. Dan klikken: een TypeError op regel 2. Ik lees de melding van achter naar voren: item assignment, een toekenning aan één vakje. Does not support: dat kan niet. 'str' object: bij een tekst.
 Eén nieuw idee: een tekst kun je lezen, niet veranderen. Dat is het grote verschil met een lijst.
 "Maar ik heb toch vaak een andere tekst in een variabele gestopt?" Ja: naam = "Sam" en daarna naam = "Noor" mag. Dan krijgt het vakje naam een heel nieuwe tekst. Een stukje van een bestaande tekst vervangen kan niet.
 "Hoe maak je dan baas van kaas?" Je bouwt een nieuwe tekst. Volgende slide.
@@ -238,7 +240,7 @@ const stappenB = [
 <!--
 UITLEG stap 4 en VOORDOEN, hardop denken (0:22 tot 0:26). Eén nieuw idee: je kunt een tekst niet veranderen, dus je bouwt een nieuwe. Begin met een lege tekst en plak er elke ronde iets achter.
 Zo maakt galgje het rijtje met streepjes. Ik speel de computer, per teken één klik, de zinnen staan in het lesplan.
-De lege tekst is voor tekst wat 0 is voor een totaal. beeld = beeld + teken is totaal = totaal + cijfer met tekst: eerst rechts plakken, dan links bewaren. Plakken met + kennen ze uit D1.3.
+De lege tekst is voor tekst wat 0 is voor een totaal. Verbinding met D1.8: beeld = beeld + teken is totaal = totaal + cijfer met tekst: eerst rechts plakken, dan links bewaren. Plakken met + kennen ze uit D1.3.
 Bij elk teken dezelfde twee vragen, de klas zegt mee vanaf het tweede: "Is dat de geraden letter?" "Wat plak ik erachter?"
 Voor klik 3: "Waar begin ik mee?" Voor klik 5: "Wat staat er na deze ronde in beeld?"
 Na klik 8: kijk naar het vakje woord. Daar staat nog steeds kaas. beeld is een andere, nieuwe tekst.
@@ -343,14 +345,17 @@ Minder dan 80% goed: 1c samen op het bord, daarna pas zelfstandig werken.
 
 # Nu jij: werk verder op het werkblad
 
-- Havo: opdracht 2 en 3a
-- Vwo: opdracht 3, daarna 4a
-- Klaar? Opdracht 7
+- Havo: 2, 3a. Vwo: 3, daarna 4a
+- Alleen; eerste twee minuten zonder hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Opdracht 7. Ik kijk mee
 
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:46). Alleen starten als controle 4 goed ging.
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 4 goed ging.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 7).
+Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 2. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 2 is op papier, opdracht 3 en 4 op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Veel gezien: de lege tekst in de lus zetten (dan blijft alleen het laatste teken over), teken == a zonder aanhalingstekens (NameError), proberen een teken te veranderen met naam[3] = "_", en bij 3c zin.lower() op een eigen regel zetten zonder de uitkomst te bewaren.
 Huiswerk havo, ongeveer 30 minuten: opdracht 3b, 3c, 4a en 6. Huiswerk vwo, ongeveer 30 minuten: opdracht 4b, 5 en 6, en 4a als die niet af is.
@@ -385,7 +390,7 @@ print(uit)
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1) w en 6. 2) ppeenn. 3) Een TypeError: een tekst kun je niet veranderen. Je maakt een nieuwe tekst, bijvoorbeeld met een lus die bij de k een b plakt en verder het teken zelf.
-Ik sorteer de briefjes na de les op vraag 2. Wie daar pen of nn schrijft, geef ik opdracht 1 van het werkblad opnieuw mee, met een lege spoortabel.
+Na de les noteer ik per antwoord het percentage. Wie bij vraag 2 pen of nn schrijft, geef ik opdracht 1 van het werkblad opnieuw mee, met een lege spoortabel.
 -->
 
 ---

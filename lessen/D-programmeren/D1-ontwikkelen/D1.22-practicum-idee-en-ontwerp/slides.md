@@ -33,6 +33,7 @@ Goed is B: eerst wat het moet kunnen, zoals bij het raadspel.
 Wie C kiest, noemt de eerste stap van het bouwen (D1.19). Dat is les 2. "Hoe weet je welke functies je aanroept?" Uit het ontwerp.
 Wie A kiest, begint midden in het programma. Wie D kiest, kiest gereedschap voor hij weet wat hij maakt.
 Vervolgvraag: "Hoe heette zo'n zin in D1.9, en wanneer was hij goed?" Een eis; goed als je hem kunt testen.
+Ophaalvraag uit een eerdere unit (S.2), mondeling: "In S.2 splitste je een probleem in stukken voordat je een stappenplan schreef. Waarom eerst in stukken?" Elk stuk is klein genoeg om te schrijven en te controleren. Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 Brug: "Bij het raadspel gaf ik je de eisen. Deze keer schrijf je ze zelf."
 -->
 
@@ -76,14 +77,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Eisen schrijven: een kern en uitbreidingen
-- Een ontwerp maken voor de kern
-- Samen plannen met een mijlpaal per les
+- Opstellen: schrijf een kern-eis met test
+- Maken: noem een functie met erin, eruit
+- Plannen: wat is af na les 2?
 
 </Stagger>
 
 <!--
-DOELEN (0:07 tot 0:08).
+DOELEN (0:07 tot 0:08). Per doel zie je het werkwoord en hoe je het laat zien: dat zijn de criteria, en ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: je hebt vier lessen. Wie begint met alles wat hij wil, heeft straks een half programma dat niets doet. Wie begint met een kleine kern, heeft na les 2 iets wat werkt.
 -->
 
@@ -115,7 +116,7 @@ VOORDOEN, hardop denken (0:10 tot 0:15). Uitleg stap 2. Het blad is hetzelfde al
 Klik 1: "Mijn wensen zijn vaag. Ik maak er eisen van: 'Het programma …', en ik moet het kunnen testen. Hoeveel heeft één persoon? Noor heeft er twee, dan moet er 2 staan."
 Klik 2: "Wat moet het programma onthouden? Spullen. Van één spul weet ik wat het is en wie het heeft: een dictionary. Ik heb er veel: een lijst. Ik schrijf één voorbeeld helemaal uit."
 Klik 3: "De deeltaken, zoals in D1.19. Het menu is een lus met keuzes: dat blijft in het hoofdprogramma."
-Voor klik 4: "tel_spullen: wat gaat erin?" Klik 4: "De lijst en een naam, eruit een getal. Bij toon_lijst komt er niets uit: die laat alleen zien. Dat schrijf ik op, dan vergis ik me straks niet tussen print en return."
+Voor klik 4: "tel_spullen: wat gaat erin?" De klas voorspelt en let op het verschil tussen print en return; een leerling verklaart daarna waarom toon_lijst niets teruggeeft. Klik 4: "De lijst en een naam, eruit een getal. Bij toon_lijst komt er niets uit: die laat alleen zien. Dat schrijf ik op, dan vergis ik me straks niet tussen print en return."
 "Dit blad is mijn bouwtekening. Volgende les typ ik alleen nog wat hier staat."
 -->
 
@@ -154,15 +155,16 @@ Minder dan 80% goed: terug naar slide 3, bij elke wens de vraag "Wat kun je met 
 
 # Kies je idee en schrijf de eisen
 
-1. Kies een idee uit het menu
-2. Schrijf drie kern-eisen
-3. Schrijf minstens twee uitbreidingen
-4. Laat je kern aan mij zien
+- Stap 1 en 2: ik teken af
+- Tweetal; eerste twee minuten geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Schrijf bij elke eis een test
 
 <Timer :minuten="12" />
 
 <!--
 PRACTICUM, deel 1 (0:18 tot 0:30). Werkblad stap 1 en 2. Nog niemand typt.
+Ik zeg de zes punten: wat (stap 1 en 2: idee, drie kern-eisen, minstens twee uitbreidingen), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, ander tweetal, ik), het werk (ik teken af) en klaar (bij elke eis een test).
 Ik loop langs elk tweetal, een halve minuut per tafel. Mijn vraag: "Kunnen jullie deze kern in één les bouwen?" Bij twijfel schuif ik een eis door naar de uitbreidingen. Paraaf bij "idee en kern".
 Om 0:22 heeft elk tweetal een idee. Wie twijfelt, krijgt van mij het idee dat het dichtst bij hun gesprek ligt.
 Eigen idee: alleen tekst (input en print), een kern van drie eisen, gegevens in een lijst of dictionary. Anders kiezen uit het menu.
@@ -188,15 +190,16 @@ Minder dan 80% goed: de kaarten van D1.17 op het bord. Eén kaart, een stapel ka
 
 # Maak je ontwerp af
 
-1. Gegevens: schrijf één voorbeeld uit
-2. Deeltaken: teken de boom
-3. Een functiekaart per functie
-4. Planning en afspraken
+- Stap 3 tot 6: ik teken af
+- Eerste twee minuten geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Schrijf een uitbreiding-eis
 
 <Timer :minuten="14" />
 
 <!--
-PRACTICUM, deel 2 (0:32 tot 0:46). Werkblad stap 3 tot en met 6. Wie klaar is, steekt zijn hand op: mijlpaal 1.
+PRACTICUM, deel 2 (0:32 tot 0:46). Werkblad stap 3 tot en met 6: gegevens met één voorbeeld, deeltaken in een boom, een functiekaart per functie, planning en afspraken. Wie klaar is, houdt zijn hand omhoog: mijlpaal 1.
+Ik zeg de zes punten opnieuw: wat, hoe (typer en meelezer wisselen per stap, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, ander tweetal, ik), het werk (ik teken af; wat niet af is, is huiswerk) en klaar (een eis voor een uitbreiding schrijven).
 Ik kijk naar drie dingen: is elke kern-eis te testen, staat er één voorbeeld van de gegevens, heeft elke functie een kaart met erin en eruit.
 Veel gezien: bij "eruit" staat overal print. "Wat kan het hoofdprogramma met die uitkomst doen?"
 Eén leerling schrijft alles: ik geef de ander de pen voor de volgende stap.
@@ -218,6 +221,7 @@ EXIT-TICKET (0:46 tot 0:50). Op een briefje, alleen, naam erop, inleveren bij de
 1) Goed als de eis begint met "Het programma" en de test een invoer en een verwachte uitkomst heeft.
 2) Bij eruit staat een waarde (een getal, een tekst, een lijst, True of False) of "niets: laat alleen zien".
 3) Na les 2 werkt de kern.
+Na de les noteer ik per antwoord het percentage. Is vraag 2 onder de 80% goed, dan begin ik de volgende les met één functiekaart op het bord.
 Huiswerk: het ontwerp afmaken en bij elke kern-eis een test schrijven. Havo ongeveer 15 minuten, vwo ongeveer 20 minuten (met een randgeval). Typen mag nog niet.
 -->
 

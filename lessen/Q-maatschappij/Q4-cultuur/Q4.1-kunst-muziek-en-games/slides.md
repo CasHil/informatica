@@ -31,7 +31,23 @@ Uit F2.2. Schrijf de letter op je wisbordje.
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit F2.2. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is B. Wie A of C kiest, noemt iets wat een app laat zien, niet iets waar hij op stuurt. Wie D kiest, noemt kwaliteit, geen doel.
+Daarna een mondelinge vraag uit een eerdere unit (Q1.1), met naamstokje en minstens drie seconden wachttijd: "In Q1.1 ging het om de routeapp in De Lindewijk: wie verloor daar, zonder de app te gebruiken?" Goed: de bewoners van de woonstraat. Een leerling herhaalt het antwoord in eigen woorden. Ik heb dit woord straks nodig bij "voor wie?".
+De brug zeg ik bij de overzichtsslide.
+-->
+
+---
+
+# Wat doet techniek met kunst, muziek en games?
+
+- Eerst: wie bepaalt wat je te horen krijgt
+- Dan: drie vragen bij elk effect op cultuur
+- Je kiest een stelling voor je eindopdracht
+- Q4.2: je schrijft je onderbouwde standpunt
+
+<!--
+OVERZICHT (0:02 tot 0:03). Eén minuut. Dit is de eerste les van Q4; hier zie je wat er komt en hoe het samenhangt: vandaag de ontdekking en de drie vragen, en het begin van de eindopdracht (mijlpaal 1), en in Q4.2 schrijf je je standpunt.
 Brug: "Een feed stuurt op kijktijd. Vandaag gaat het over muziek, kunst en games: wat doet zo'n lijst met wat mensen maken en kiezen?" Eén antwoord, niet uitwerken.
+Noem alleen de volgorde. Zeg nog niets over de lus of over populair wordt populairder: dat ontdekt de klas bij de volgende slides.
 -->
 
 ---
@@ -61,6 +77,7 @@ Eerst de knop "Zonder te zien wat anderen kiezen": wereld 1 (het populairste num
 Dan "Met zicht op de tellers": wereld 1 (het populairste nummer krijgt 14, nummer 7), wereld 2 (15, nummer 3), wereld 3 (14, nummer 2). Elke wereld krijgt een andere winnaar, met veel meer luisteraars, en andere nummers krijgen niets.
 Vragen die helpen: "Welk nummer won? Was dat het beste? Waarom dit nummer en niet het andere?" en "Wat gebeurt er met nummer 6 in wereld 2?" (nul luisteraars).
 Mijn controle met python3: gemiddeld over 40.000 werelden krijgt de winnaar zonder zicht 8,4 luisteraars en met zicht 14,4. Het verschil tussen de winnaar en het gemiddelde (5) is dus ook zonder zicht al groot: toeval.
+Waar de klas op let: welk nummer wint, hoeveel luisteraars dat nummer krijgt en of dat per wereld hetzelfde nummer is. Een leerling verklaart waarom een andere wereld een andere winnaar geeft, terwijl alle nummers even goed zijn.
 Ik zeg tot de volgende slide niets over "populair wordt populairder".
 -->
 
@@ -86,14 +103,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Zeggen waar techniek ingrijpt: maken, verspreiden, kiezen
-- Uitleggen waarom populair populairder wordt
-- Een effect afwegen: erbij, weg, voor wie
+- Indelen: voorbeeld bij maken, verspreiden of kiezen
+- Uitleggen: populair wordt populairder, in eigen woorden
+- Onderbouwen: erbij, weg, voor wie, met reden
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). Eén klik per doel. Ze komen na de ontdekking, anders verklap ik de lus.
+Per doel een werkwoord en een criterium: doel 1 indelen (je zet een voorbeeld bij maken, verspreiden of kiezen), doel 2 uitleggen (je vertelt de lus in eigen woorden), doel 3 onderbouwen (je beantwoordt erbij, weg en voor wie en zet een reden bij je bewering).
 Doel 1: controle 1 en exit-ticket vraag 1. Doel 2: controle 2 en exit-ticket vraag 2. Doel 3: controle 3 en 4 en exit-ticket vraag 3.
 Waarom dit ertoe doet: wat we mooi vinden, spelen en luisteren, wordt mede bepaald door lijsten en aanbevelingen. Wie dat kan uitleggen, kan er een standpunt over innemen. En dat doe je in Q4.2: de eindopdracht van dit thema.
 -->
@@ -139,7 +157,7 @@ Schrijf de letter op je wisbordje.
 <!--
 CONTROLE 1 (0:16 tot 0:18), doel 1. Wisbordjes, tegelijk omhoog.
 Goed is A: het gaat over hoe snel en door wie iets wordt gemaakt. Wie B kiest, denkt aan "het nummer komt online": dat is verspreiden, maar de vraag gaat over het maken. Wie C kiest, denkt aan aanbevelingen: die komen later. Wie D kiest, ziet de drie plekken niet.
-Minder dan 80% goed: slide 7 opnieuw en een extra voorbeeld: "De app toont je elke dag nieuwe nummers" (kiezen).
+Heeft minder dan 80% het goed, laat dan slide 8 nog eens zien en geef een extra voorbeeld: "De app toont je elke dag nieuwe nummers" (kiezen).
 -->
 
 ---
@@ -173,7 +191,7 @@ Acht even goede nummers. Schrijf de letter op je wisbordje.
 <!--
 CONTROLE 2 (0:23 tot 0:25), doel 2. Wisbordjes, tegelijk omhoog.
 Goed is C. Wie A kiest, denkt dat kwaliteit het altijd wint; hier zijn de nummers even goed, en in echte lijsten speelt kwaliteit mee, maar niet alleen. Wie B kiest, denkt dat de volgorde beslist; de eerste luisteraar heeft er invloed op, maar niet het eerste nummer. Wie D kiest, ziet de lus niet.
-Minder dan 80% goed: terug naar slide 4, "met zicht", wereld 1 tot 3: wie won, en kwam dat door het nummer?
+Heeft minder dan 80% het goed, ga dan terug naar slide 5, "met zicht", wereld 1 tot 3: wie won, en kwam dat door het nummer?
 Daarna: "Wat betekent dit voor een maker die een nieuw nummer uitbrengt?" (hij heeft vroege luisteraars nodig). Dat is een effect voor een groep: bij stap 3 vragen we: voor wie?
 -->
 
@@ -218,7 +236,7 @@ Schrijf de letter op je wisbordje.
 <!--
 CONTROLE 3 (0:29 tot 0:31), doel 3. Wisbordjes, tegelijk omhoog.
 Goed is D: een bewering met een reden ("want") die je kunt nakijken (en die in de lus zat). Wie A kiest, geeft een mening zonder reden. Wie B kiest, verwijst naar "iedereen" (geen bewijs). Wie C kiest, geeft een vroeger-was-beter: dat is een mening over smaak.
-Minder dan 80% goed: vraag bij elke zin: "Waarom?" Een bewering krijgt pas kracht als er een reden bij staat die een ander kan nakijken. Dat is wat de eindopdracht vraagt.
+Heeft minder dan 80% het goed, vraag dan bij elke zin: "Waarom?" Een bewering krijgt pas kracht als er een reden bij staat die een ander kan nakijken. Dat is wat de eindopdracht vraagt.
 -->
 
 ---
@@ -247,7 +265,7 @@ BEGELEIDE INOEFENING en CONTROLE 4 (0:31 tot 0:36), doel 3. Werkblad opdracht 2.
 Klik 1, ik doe: "Wat komt erbij? Iedereen kan in seconden een beeld maken, ook wie niet kan tekenen." Klik 2, wij doen: "Wat verdwijnt?" Een tweetal zegt het: opdrachten voor wie beelden tekent (dat is een verwachting, geen feit: zeg dat); het idee dat een beeld handwerk is; de tijd die het maken kost. Klik 3, jij doet: "Voor wie?" Wisbordje, tegelijk omhoog.
 Goede antwoorden: wie niet kan tekenen (wint), kleine makers van een spel (winnen), illustratoren (kunnen werk verliezen), mensen die een stijl hebben (wiens werk gebruikt kan zijn). Geen antwoord: "iedereen" (dat is geen groep). Vraag: "Voor wie niet?"
 Achtergrond voor mijzelf: er zijn rechtszaken en discussies over beeldgeneratoren en auteursrecht (Q2.1 gaat over auteursrecht en licenties). nakijken: noem geen uitspraken uit mijn hoofd; zeg dat de rechter hier nog over beslist.
-Minder dan 80% goed: opdracht 2c klassikaal, en het zelfstandig werken korter. Bij "iedereen": "Wie wint? Wie verliest?"
+Heeft minder dan 80% het goed, doe dan opdracht 2c klassikaal en kort het zelfstandig werken in. Bij "iedereen": "Wie wint? Wie verliest?"
 -->
 
 ---
@@ -284,14 +302,16 @@ Loot boxes (stelling d): in Nederland en België is hier discussie en soms wetge
 
 # Nu jij: kies en schrijf op het werkblad
 
-- Kies een stelling en een standpunt
-- Kies de invalshoeken: havo drie, vwo vier
-- Schrijf je kernvraag en één bewering met reden
+- Opdracht 3: stelling, invalshoeken, kernvraag, bewering
+- Alleen; de eerste twee minuten zonder hulp
+- Hulp: eerst hulpkaart, dan buur, dan ik
+- Klaar? Begin aan opdracht 4
 
 <Timer :minuten="8" />
 
 <!--
-ZELFSTANDIG WERKEN, deel 2 (0:38 tot 0:46). Alleen starten als controle 3 en 4 goed gingen. Anders eerst opdracht 2c klassikaal en korter zelfstandig werken.
+ZELFSTANDIG WERKEN, deel 2 (0:38 tot 0:46). Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, doe dan eerst opdracht 2c klassikaal en kort het zelfstandig werken in.
+Instructie, de zes punten (ik zeg het erbij): wat: opdracht 3, havo drie invalshoeken en vwo vier. Hoe: alleen, de eerste twee minuten zonder hulp. Hoe lang: 8 minuten, met de timer. Hulp: eerst de hulpkaart, dan je buur, dan ik. Het werk: ik teken mijlpaal 1 af terwijl jullie werken. Klaar: begin aan opdracht 4.
 Opdracht 3 op het werkblad. 8 minuten: stelling kiezen (1), standpunt voor of tegen (1), invalshoeken (2), kernvraag (2), eerste bewering met reden (2). Mijlpaal 1 teken ik af als alles erop staat. Ik loop langs wie klaar is en laat de bewering en de reden hardop voorlezen.
 Opdracht 4 is het huiswerk (mijlpaal 2): per invalshoek één feit met bron en jaar, ongeveer 20 minuten voor havo (drie invalshoeken) en ongeveer 25 voor vwo (vier). Bronnen: rijksoverheid.nl, autoriteitpersoonsgegevens.nl, een krant met datum. Wat niet af is, is huiswerk.
 -->

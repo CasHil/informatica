@@ -33,6 +33,7 @@ Uitkomst, wat het wel bewijst, en ... Schrijf de letter op je wisbordje.
 VOORKENNIS (0:00 tot 0:03). Ophalen uit Q3.2 (conclusie in drie delen). Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is C. Wie A kiest, haalt een nieuwe vraag erbij: die komt na de conclusie. Wie B of D kiest, denkt aan de vorm; de drie delen gaan over de inhoud.
 Tijdens het schrijven loop ik langs en controleer mijlpaal 2 (het huiswerk: per invalshoek een feit met bron en jaar).
+Daarna een mondelinge vraag uit een eerdere unit (Q1.1), met naamstokje en minstens drie seconden wachttijd: "Wat is het verschil tussen een bedoeld effect en een neveneffect?" Goed: een bedoeld effect was het doel van de techniek, een neveneffect niet. Een tweede leerling herhaalt het in eigen woorden. Dit hoort bij de invalshoek maatschappij.
 Brug: "Vandaag schrijf je een conclusie, maar dan van een heel standpunt: ook daar hoort wat het niet bewijst."
 -->
 
@@ -59,6 +60,7 @@ clicks: 5
 <!--
 ONTDEKKEN (0:04 tot 0:08). Bedien deze slide in het venster dat de klas ziet. Klik 0: A en B staan er zonder labels. Wisbordje: A of B (iedereen tegelijk omhoog). Ik tel. De meeste klassen kiezen B. Vraag: "Waarom? Wijs aan wat B heeft wat A niet heeft." Eén of twee leerlingen, zonder oordeel. Ik zoek: reden, voorbeeld of feit, tegenargument.
 Klik 1: "Standpunt": B zegt wat hij vindt, en wat. Klik 2: "Argument en feit": een reden met een feit dat een ander kan nakijken (het Berkenlaan College en de enquête zijn verzonnen). Klik 3: "Tegenargument": B laat horen wat de ander zegt, en antwoordt. Klik 4: "Voorwaarde": B zegt wat het probleem kleiner maakt (net als de maatregel van Q3.1). Klik 5: "Conclusie met zekerheid": B zegt hoe zeker hij is en wat hij niet weet (Q3.2).
+Waar de klas op let: wat B heeft wat A niet heeft, zin voor zin. Een leerling verklaart waarom de zin met het feit overtuigender is dan een mening.
 Vragen die helpen: "Wat zou A moeten toevoegen?" "Wat vond je al overtuigend zonder het te weten?" Ik zeg tot de volgende slide niet: "een standpunt heeft vijf delen".
 -->
 
@@ -70,14 +72,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een standpunt opbouwen uit vijf delen
-- Bij een argument een feit zetten dat te controleren is
-- Met de rubric je eigen werk bijsturen
+- Opbouwen: standpunt met vijf delen
+- Onderscheiden: feit met bron en jaar
+- Bijsturen: je werk met de rubric
 
 </Stagger>
 
 <!--
 DOELEN (0:08 tot 0:09). Eén klik per doel. Ze komen na de ontdekking, anders verklap ik de vijf delen.
+Per doel een werkwoord en een criterium: doel 1 opbouwen (alle vijf de delen staan met minstens een zin in je werk), doel 2 onderscheiden (bij elk argument een feit met bron en jaar, en een feit herkennen), doel 3 bijsturen (twee tips geven en je eigen werk veranderen).
 Doel 1: controle 1 en exit-ticket vraag 1. Doel 2: controle 2 en exit-ticket vraag 2. Doel 3: controle 3 en de collegiale check; exit-ticket vraag 3.
 Waarom dit ertoe doet: een standpunt zonder reden is een mening; een standpunt met een reden die niemand kan nakijken is een bewering. Wat je in dit thema leerde (wie wint en verliest, wat mag, wat beschermt, wat verandert in de cultuur) komt hier samen. Dat is wat de eindtermen Q1 tot en met Q4 vragen.
 -->
@@ -150,7 +153,7 @@ Schrijf de letter op je wisbordje.
 <!--
 CONTROLE 1 (0:15 tot 0:16), doel 1. Wisbordjes, tegelijk omhoog.
 Goed is B. Wie A of D kiest, denkt aan vorm. Wie C kiest, denkt dat meer overtuigt; maar drie meningen zijn nog steeds meningen.
-Minder dan 80% goed: slide 6 opnieuw: wat is de vraag van elk deel? Neem een tegenargument van een medeleerling en laat het weerwoord opschrijven.
+Heeft minder dan 80% het goed, laat dan slide 6 opnieuw zien: wat is de vraag van elk deel? Neem een tegenargument van een medeleerling en laat het weerwoord opschrijven.
 -->
 
 ---
@@ -166,7 +169,7 @@ Schrijf de letter op je wisbordje.
 <!--
 CONTROLE 2 (0:16 tot 0:17), doel 2. Wisbordjes, tegelijk omhoog.
 Goed is D: er staat een datum en een bron. Wie A kiest, verwijst naar "iedereen". Wie B kiest, noemt "onderzoek" zonder welk, wanneer of waar. Wie C kiest, geeft een mening.
-Minder dan 80% goed: bij elke zin de vraag: "Waar kan ik dit nakijken, en uit welk jaar is het?" Een feit zonder bron of jaar is nog geen feit voor de eindopdracht.
+Heeft minder dan 80% het goed, stel dan bij elke zin de vraag: "Waar kan ik dit nakijken, en uit welk jaar is het?" Een feit zonder bron of jaar is nog geen feit voor de eindopdracht.
 nakijken: de AVG is van toepassing sinds 25 mei 2018 (Verordening (EU) 2016/679). Ik kan het niet openen vanuit mijn sessie, maar het is uit F3.2.
 -->
 
@@ -209,12 +212,16 @@ Klik 1: eigen werk. Klik 2: logboek. Klik 3: gesprek. Dan: "Wat noteer je in het
 
 # Schrijf deel 1 tot en met 3
 
-Standpunt, argumenten met feiten, tegenargument. Werkblad Q4.2.
+- Opdracht 1: deel 1 tot en met 3
+- Alleen; eerste twee minuten zonder hulp
+- Hulp: eerst hulpkaart, dan buur, dan ik
+- Klaar? Loop de rubric door
 
 <Timer :minuten="11" />
 
 <!--
-SCHRIJVEN 1 (0:20 tot 0:31). Alleen. Ik controleer mijlpaal 2 (het huiswerk uit Q4.1: per invalshoek een feit met bron en jaar) en teken af. Wie het huiswerk niet heeft, schrijft het eerst in de tweede kolom van het werkblad en gebruikt dat feit later.
+SCHRIJVEN 1 (0:20 tot 0:31). De instructie, de zes punten (ik zeg het erbij): wat: opdracht 1, deel 1 tot en met 3 (havo drie argumenten, vwo vier). Hoe: alleen, de eerste twee minuten zonder hulp. Hoe lang: elf minuten, met de timer. Hulp: eerst de hulpkaart, dan je buur, dan ik. Het werk: ik teken mijlpaal 2 af terwijl jullie schrijven, en het werkblad lever je aan het eind in. Klaar: loop de rubric door. Dezelfde regels gelden bij schrijven 2.
+De leerlingen werken alleen. Ik controleer mijlpaal 2 (het huiswerk uit Q4.1: per invalshoek een feit met bron en jaar) en teken af. Wie het huiswerk niet heeft, schrijft het eerst in de tweede kolom van het werkblad en gebruikt dat feit later.
 Havo: standpunt, drie argumenten (elk bewering, reden, feit), tegenargument met weerwoord. Vwo: vier argumenten en een uitgewerkt tegenargument met weerwoord.
 Ik loop eerst langs de leerlingen die mijlpaal 1 niet of laat hadden. Ik stel per leerling één vraag: "Welk feit hoort bij dit argument, en uit welk jaar is het?"
 Bij 0:29 zeg ik: nog 2 minuten, schrijf je laatste zin af.
@@ -233,7 +240,7 @@ Onderdeel Conclusie met zekerheid. Schrijf de letter op je wisbordje.
 <!--
 CONTROLE 3 (0:31 tot 0:32), doel 3. Wisbordjes, tegelijk omhoog. De rubric staat op het werkblad.
 Goed is B, niveau 1: er is een conclusie met een mate van zekerheid, maar de reden is "iedereen" en er staat niet wat de leerling niet weet. Niveau 0 is voor een conclusie die ontbreekt. Niveau 2 noemt wat het wel bewijst, met een reden voor de zekerheid. Niveau 3 noemt ook wat het niet bewijst (vwo: en wat hij nog zou willen weten, zoals in Q3.2). Wie C of D kiest, ziet "zeker" als genoeg.
-Minder dan 80% goed: lees samen niveau 1 en niveau 2 van onderdeel Conclusie met zekerheid.
+Heeft minder dan 80% het goed, lees dan samen niveau 1 en niveau 2 van onderdeel Conclusie met zekerheid.
 Daarna de collegiale check.
 -->
 

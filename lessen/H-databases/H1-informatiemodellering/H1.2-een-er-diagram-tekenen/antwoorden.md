@@ -2,21 +2,21 @@
 
 ## Opdracht 1
 
-**a.** Nee. Sam komt drie keer voor (rij 1, 3 en 4).
+**a.** (T1) Nee. Sam komt drie keer voor (rij 1, 3 en 4).
 
-**b.** Naam en geboortejaar: rij 1 en 4 zijn nog steeds hetzelfde (Sam, 2009). Alle drie de gegevens: rij 1 en 4 zijn nog steeds hetzelfde (Sam, 2009, Zeist). Twee leden kunnen dus alles delen.
+**b.** (T1) Naam en geboortejaar: rij 1 en 4 zijn nog steeds hetzelfde (Sam, 2009). Alle drie de gegevens: rij 1 en 4 zijn nog steeds hetzelfde (Sam, 2009, Zeist). Twee leden kunnen dus alles delen.
 
-**c.** Een gegeven verzinnen dat voor elk lid anders is, bijvoorbeeld een lidnummer (lid_id) dat de club uitdeelt en dat nooit verandert. Dat is een sleutel.
+**c.** (T2) Een gegeven verzinnen dat voor elk lid anders is, bijvoorbeeld een lidnummer (lid_id) dat de club uitdeelt en dat nooit verandert. Dat is een sleutel.
 
 ## Opdracht 2
 
 Het getal staat bij het kader waar je naartoe kijkt.
 
-**a.** Lid (lid_id, naam, geboortejaar) en Team (team_id, naam, trainingsdag). De lijn heet "speelt in". Bij Lid staat N, bij Team staat 1. Zinnen: een lid speelt in één team. Een team heeft veel leden.
+**a.** (T1) Lid (lid_id, naam, geboortejaar) en Team (team_id, naam, trainingsdag). De lijn heet "speelt in". Bij Lid staat N, bij Team staat 1. Zinnen: een lid speelt in één team. Een team heeft veel leden.
 
-**b.** Team (team_id, naam, trainingsdag) en Trainer (trainer_id, naam, diploma). De lijn heet "heeft als trainer". Bij Team staat N, bij Trainer staat 1. Zinnen: een team heeft één trainer. Een trainer traint veel teams.
+**b.** (T1) Team (team_id, naam, trainingsdag) en Trainer (trainer_id, naam, diploma). De lijn heet "heeft als trainer". Bij Team staat N, bij Trainer staat 1. Zinnen: een team heeft één trainer. Een trainer traint veel teams.
 
-**c.** Film (film_id, titel) en Vertoning (vertoning_id, tijd). De lijn heet bijvoorbeeld "wordt vertoond als". Bij Film staat 1, bij Vertoning staat N. Zinnen: een film heeft veel vertoningen. Een vertoning is van één film.
+**c.** (T2) Film (film_id, titel) en Vertoning (vertoning_id, tijd). De lijn heet bijvoorbeeld "wordt vertoond als". Bij Film staat 1, bij Vertoning staat N. Zinnen: een film heeft veel vertoningen. Een vertoning is van één film.
 
 Veelgemaakte fouten:
 
@@ -27,7 +27,7 @@ Veelgemaakte fouten:
 
 ## Opdracht 3
 
-Drie kaders:
+(T2) Drie kaders:
 
 | entiteit | attributen | sleutel |
 | --- | --- | --- |
@@ -46,21 +46,21 @@ Een andere sleutelnaam (lidnummer, id) is goed als er een sleutel staat en hij i
 
 ## Opdracht 4
 
-**a.** Diagram a: een mentor begeleidt veel leerlingen. Een leerling heeft één mentor. Diagram b: een leerling volgt veel vakken. Een vak wordt door veel leerlingen gevolgd. Diagram c: een land heeft veel steden. Een stad hoort bij één land.
+**a.** (T1) Diagram a: een mentor begeleidt veel leerlingen. Een leerling heeft één mentor. Diagram b: een leerling volgt veel vakken. Een vak wordt door veel leerlingen gevolgd. Diagram c: een land heeft veel steden. Een stad hoort bij één land.
 
-**b.** De 1 en de N staan omgewisseld. Diagram d zegt: bij één geboorteplaats één persoon, en bij één persoon veel geboorteplaatsen. Goed is: **N** bij Persoon (veel personen bij één plaats) en **1** bij Geboorteplaats (één plaats bij één persoon). Zinnen: een persoon is in één plaats geboren. In een plaats zijn veel personen geboren.
+**b.** (I) De 1 en de N staan omgewisseld. Diagram d zegt: bij één geboorteplaats één persoon, en bij één persoon veel geboorteplaatsen. Goed is: **N** bij Persoon (veel personen bij één plaats) en **1** bij Geboorteplaats (één plaats bij één persoon). Zinnen: een persoon is in één plaats geboren. In een plaats zijn veel personen geboren.
 
 ## Opdracht 5
 
-**a.** Poot bij Leerling en poot bij Vak: een veel-op-veel lijn heeft twee poten.
+**a.** (T2) Poot bij Leerling en poot bij Vak: een veel-op-veel lijn heeft twee poten.
 
-**b.** Streepje bij Mentor, poot bij Leerling.
+**b.** (T2) Streepje bij Mentor, poot bij Leerling.
 
-**c.** Voordeel: het gegeven bestaat al, je hoeft geen nummer te verzinnen, en het is meestal uniek. Nadelen (twee noemen is genoeg): een e-mailadres kan veranderen, een lid kan er geen hebben, twee leden (een gezin) kunnen er een delen, en het is een persoonsgegeven dat je dan overal herhaalt. Een sleutel moet uniek zijn, nooit leeg zijn en nooit veranderen.
+**c.** (I) Voordeel: het gegeven bestaat al, je hoeft geen nummer te verzinnen, en het is meestal uniek. Nadelen (twee noemen is genoeg): een e-mailadres kan veranderen, een lid kan er geen hebben, twee leden (een gezin) kunnen er een delen, en het is een persoonsgegeven dat je dan overal herhaalt. Een sleutel moet uniek zijn, nooit leeg zijn en nooit veranderen.
 
 ## Opdracht 6
 
-Eigen antwoord. Controleer vier dingen: elk kader heeft een sleutel, de namen zijn enkelvoud, elke lijn heeft een werkwoord en twee getallen, en de twee zinnen kloppen met de getallen.
+(I) Eigen antwoord. Controleer vier dingen: elk kader heeft een sleutel, de namen zijn enkelvoud, elke lijn heeft een werkwoord en twee getallen, en de twee zinnen kloppen met de getallen.
 
 ## Controlemomenten in de les
 
@@ -74,6 +74,6 @@ Eigen antwoord. Controleer vier dingen: elk kader heeft een sleutel, de namen zi
 
 ## Exit-ticket
 
-1. Kinderopvang: Kind (kind_id, naam, geboortedatum), Groep (groep_id, naam, ruimte), sleutels onderstreept, lijn met werkwoord (bijvoorbeeld "zit in"), **N** bij Kind en **1** bij Groep. Een andere sleutelnaam is goed. De naam van de groep als sleutel is goed als de leerling zegt dat groepsnamen uniek zijn, maar het nummer is veiliger.
-2. Een kind zit in één groep. Een groep heeft veel kinderen.
-3. Open vraag. Sorteer de briefjes op de plek van de getallen; bij veel fouten start H1.3 met één extra diagram om te lezen.
+1. (T1) Kinderopvang: Kind (kind_id, naam, geboortedatum), Groep (groep_id, naam, ruimte), sleutels onderstreept, lijn met werkwoord (bijvoorbeeld "zit in"), **N** bij Kind en **1** bij Groep. Een andere sleutelnaam is goed. De naam van de groep als sleutel is goed als de leerling zegt dat groepsnamen uniek zijn, maar het nummer is veiliger. Veelgemaakte antwoorden: de N bij het verkeerde kader, een kader zonder sleutel, en een lijn zonder werkwoord.
+2. (T1) Een kind zit in één groep. Een groep heeft veel kinderen. Veelgemaakte antwoorden: de zinnen omgedraaid (een groep zit in één kind) en alleen de zin voor één kant.
+3. Open vraag, geen label. Noteer na de les per antwoord het percentage (zie het lesplan); is minder dan 80% goed bij de plek van de getallen, dan doe ik aan het begin van H1.3 één diagram hardop met de klas.

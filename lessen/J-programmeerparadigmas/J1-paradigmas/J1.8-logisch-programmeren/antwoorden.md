@@ -4,21 +4,21 @@ De acht feiten: `ouder(sam, noor)`, `ouder(sam, yara)`, `ouder(noor, daan)`, `ou
 
 ## Ontdekken
 
-**a.** Noor en Yara.
+**a.** (R) Noor en Yara.
 
-**b.** Yara.
+**b.** (R) Yara.
 
-**c.** Sam. Sam is ouder van Yara en Yara is ouder van Mees. Het feit "Sam is grootouder van Mees" staat nergens, maar volgt uit twee feiten met Yara als schakel.
+**c.** (T1) Sam. Sam is ouder van Yara en Yara is ouder van Mees. Het feit "Sam is grootouder van Mees" staat nergens, maar volgt uit twee feiten met Yara als schakel.
 
-**d.** "X is grootouder van Z als X ouder is van Y en Y ouder is van Z." Een goed antwoord noemt de schakel Y die in beide feiten voorkomt. Leerlingen die namen gebruiken ("Sam is grootouder als hij ouder is van iemand die ouder is van iemand") zijn er bijna: vraag dan om letters voor de personen.
+**d.** (T2) "X is grootouder van Z als X ouder is van Y en Y ouder is van Z." Een goed antwoord noemt de schakel Y die in beide feiten voorkomt. Leerlingen die namen gebruiken ("Sam is grootouder als hij ouder is van iemand die ouder is van iemand") zijn er bijna: vraag dan om letters voor de personen.
 
 ## Opdracht 1
 
-**a.** `ouder(X, mees)`: alleen feit 5 past. Antwoord: X = yara.
+**a.** (T1) `ouder(X, mees)`: alleen feit 5 past. Antwoord: X = yara.
 
-**b.** `ouder(noor, K), vrouw(K)`: eerst `ouder(noor, K)`: K = daan (feit 3) of K = fenna (feit 4). Daarna `vrouw(daan)`: geen feit. `vrouw(fenna)`: feit 8. Antwoord: K = fenna.
+**b.** (T1) `ouder(noor, K), vrouw(K)`: eerst `ouder(noor, K)`: K = daan (feit 3) of K = fenna (feit 4). Daarna `vrouw(daan)`: geen feit. `vrouw(fenna)`: feit 8. Antwoord: K = fenna.
 
-**c.** `ouder(X, Y), vrouw(Y)`: eerst alle vijf de `ouder`-feiten, daarna de vrouw-feiten voor Y.
+**c.** (T1) `ouder(X, Y), vrouw(Y)`: eerst alle vijf de `ouder`-feiten, daarna de vrouw-feiten voor Y.
 
 | X | Y | past? |
 | --- | --- | --- |
@@ -32,24 +32,24 @@ Aantal antwoorden: **3** (X = sam, Y = noor; X = sam, Y = yara; X = noor, Y = fe
 
 ## Opdracht 2
 
-**a.** `ouder(sam, Y), ouder(Y, Z)`. Antwoorden: Z = daan (via Y = noor), Z = fenna (via Y = noor), Z = mees (via Y = yara).
+**a.** (T1) `ouder(sam, Y), ouder(Y, Z)`. Antwoorden: Z = daan (via Y = noor), Z = fenna (via Y = noor), Z = mees (via Y = yara).
 
-**b.** `ouder(M, daan), vrouw(M)`. Antwoord: M = noor. Ook goed: `vrouw(M), ouder(M, daan)`: de volgorde van de doelen maakt voor het antwoord niet uit.
+**b.** (T1) `ouder(M, daan), vrouw(M)`. Antwoord: M = noor. Ook goed: `vrouw(M), ouder(M, daan)`: de volgorde van de doelen maakt voor het antwoord niet uit.
 
-**c.** Er is geen X en Y waarvoor X ouder is van Y en Y ouder is van X: geen feit heeft de omgekeerde tegenhanger. Een leerling die zegt "dan zouden ze elkaars ouder zijn" heeft het idee. Let op: het antwoord is een lege lijst, de computer vindt dus geen fout, hij vindt gewoon niets.
+**c.** (I) Er is geen X en Y waarvoor X ouder is van Y en Y ouder is van X: geen feit heeft de omgekeerde tegenhanger. Een leerling die zegt "dan zouden ze elkaars ouder zijn" heeft het idee. Let op: het antwoord is een lege lijst, de computer vindt dus geen fout, hij vindt gewoon niets.
 
 ## Opdracht 3
 
-**a.** Gedraaid:
+**a.** (T1) Gedraaid:
 
 1. `[{'K': 'daan'}, {'K': 'fenna'}]`
 2. `[{'X': 'noor', 'Y': 'daan'}, {'X': 'noor', 'Y': 'fenna'}, {'X': 'yara', 'Y': 'mees'}]` (de ouders die een vrouw zijn)
 3. `[]` (Sam is geen vrouw in deze feiten: geen antwoord)
 4. `[{}]` (Noor is een vrouw: één antwoord zonder gaten, dus "ja")
 
-**b.** Met `["ouder", "daan", "lars"]` erbij: `vraag([["ouder", "sam", "A"], ["ouder", "A", "B"], ["ouder", "B", "C"]])` geeft `[{'A': 'noor', 'B': 'daan', 'C': 'lars'}]`. Lars is een achterkleinkind van Sam. De motor hoeft niet aangepast te worden voor drie doelen.
+**b.** (T2) Met `["ouder", "daan", "lars"]` erbij: `vraag([["ouder", "sam", "A"], ["ouder", "A", "B"], ["ouder", "B", "C"]])` geeft `[{'A': 'noor', 'B': 'daan', 'C': 'lars'}]`. Lars is een achterkleinkind van Sam. De motor hoeft niet aangepast te worden voor drie doelen.
 
-**c.**
+**c.** (T2)
 
 ```python
 def kleinkinderen_van(naam):
@@ -63,14 +63,14 @@ def kleinkinderen_van(naam):
 
 ## Opdracht 4
 
-**a.**
+**a.** (T1)
 
 1. `{'X': 'noor'}`
 2. `None`: Y heeft al de waarde noor, het feit heeft yara op die plek.
 3. `None`: X wordt sam, daarna moet X ook noor zijn. Dezelfde variabele heeft overal dezelfde waarde.
 4. `{'Y': 'noor', 'Z': 'daan'}`: Y is al noor en het feit heeft noor op die plek, Z wordt daan.
 
-**b.** Zonder de aanpassing geeft de vraag 9 antwoorden, waaronder `P = sam, X = noor, Y = noor`: iemand is zijn eigen zus. De motor kent geen "niet dezelfde". Aanpassing in `zoek`:
+**b.** (T2) Zonder de aanpassing geeft de vraag 9 antwoorden, waaronder `P = sam, X = noor, Y = noor`: iemand is zijn eigen zus. De motor kent geen "niet dezelfde". Aanpassing in `zoek`:
 
 ```python
 def zoek(doelen, n, antwoord):
@@ -93,15 +93,15 @@ Vraag `[["ouder", "P", "X"], ["ouder", "P", "Y"], ["ongelijk", "X", "Y"]]` geeft
 
 ## Opdracht 5
 
-**a.** `grootouders_van_lus("mees")` geeft `['sam']`, hetzelfde als de vraag met X = sam.
+**a.** (T1) `grootouders_van_lus("mees")` geeft `['sam']`, hetzelfde als de vraag met X = sam.
 
-**b.** Nee. De lusversie zoekt omhoog (via `feit[2] == naam`). Voor de kleinkinderen moet je een nieuwe functie schrijven met de plekken omgedraaid. De regel in de motor werkt in beide richtingen: `[["ouder", "sam", "Y"], ["ouder", "Y", "Z"]]` vindt kleinkinderen, `[["ouder", "X", "Y"], ["ouder", "Y", "mees"]]` vindt grootouders. Alleen waar de vaste naam staat, verandert.
+**b.** (I) Nee. De lusversie zoekt omhoog (via `feit[2] == naam`). Voor de kleinkinderen moet je een nieuwe functie schrijven met de plekken omgedraaid. De regel in de motor werkt in beide richtingen: `[["ouder", "sam", "Y"], ["ouder", "Y", "Z"]]` vindt kleinkinderen, `[["ouder", "X", "Y"], ["ouder", "Y", "mees"]]` vindt grootouders. Alleen waar de vaste naam staat, verandert.
 
-**c.** Voorbeeld van een goed antwoord: In de lusversie bepaal ik de volgorde (eerst alle feiten langs, dan binnenin nog een lus) en welke plek ik vergelijk. In de motorversie schrijf ik alleen op wat waar moet zijn, en de computer zoekt zelf welke feiten erbij passen. Dat is het verschil tussen een stappenplan opschrijven (imperatief) en feiten en regels opschrijven (logisch).
+**c.** (I) Voorbeeld van een goed antwoord: In de lusversie bepaal ik de volgorde (eerst alle feiten langs, dan binnenin nog een lus) en welke plek ik vergelijk. In de motorversie schrijf ik alleen op wat waar moet zijn, en de computer zoekt zelf welke feiten erbij passen. Dat is het verschil tussen een stappenplan opschrijven (imperatief) en feiten en regels opschrijven (logisch).
 
 ## Opdracht 6
 
-**a.**
+**a.** (T2)
 
 ```python
 def voorouders(naam):
@@ -114,4 +114,10 @@ def voorouders(naam):
 
 `voorouders("daan")` geeft `['noor', 'sam']`, `voorouders("mees")` geeft `['yara', 'sam']`, `voorouders("sam")` geeft `[]`. Basisgeval: iemand zonder ouders in de feiten. De lus over `vraag(...)` heeft dan nul keer een rondje, dus er wordt niet verder gezocht. Dit is recursie (D1.28) op het niveau van Python, buiten de motor. In echt Prolog schrijf je dit als twee regels waarvan de tweede zichzelf aanroept.
 
-**b.** `[{}]` is één antwoord zonder gaten: het feit klopt, de vraag is "ja". `[]` is geen enkel antwoord: het klopt niet, "nee". Een lege lijst is dus iets anders dan een lijst met een lege dictionary.
+**b.** (I) `[{}]` is één antwoord zonder gaten: het feit klopt, de vraag is "ja". `[]` is geen enkel antwoord: het klopt niet, "nee". Een lege lijst is dus iets anders dan een lijst met een lege dictionary.
+
+## Exit-ticket (slide 18)
+
+1. (T1, doel 1) `ouder(sam, Y), vrouw(Y)` geeft Y = noor en Y = yara. Daan en Mees staan er niet in, want Sam is hun ouder niet. Veelgemaakte fout: alleen Y = noor (het tweede antwoord gemist, de lus stopt na het eerste passende feit).
+2. (T2, doel 2) `ouder(X, Y), ouder(Y, daan)`: X = sam (via Y = noor). Veelgemaakte fout: `ouder(X, Y), ouder(Z, daan)`, waarin de gedeelde variabele ontbreekt; dan is Y niet de schakel.
+3. (R, doel 3) Ik schrijf feiten en regels op, dus wat waar is. De motor zoekt zelf uit welke feiten bij elkaar passen. Veelgemaakte fout: "ik schrijf op hoe de computer zoekt", of "de computer doet alles zelf".

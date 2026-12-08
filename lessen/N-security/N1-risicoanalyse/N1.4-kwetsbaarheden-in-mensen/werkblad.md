@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Alle bedrijven, namen en berichten in dit werkblad zijn verzonnen. Er komt geen echt bedrijf in voor.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 **De regel voor de kans.** Elke persoon heeft kans *p* om misleid te worden of een fout te maken. Bij *n* mensen is de kans dat minstens één misleid wordt:
 
 kans = 1 − (1 − *p*)^*n*
@@ -61,11 +63,11 @@ def kans_minstens_een(kans, aantal):
     return 1 - niemand
 ```
 
-**a.** Voorspel wat `print(kans_minstens_een(0.05, 20))` geeft (reken eerst globaal met de balken). Typ de functie over en controleer.
+**a.** (traceren) Voorspel wat `print(kans_minstens_een(0.05, 20))` geeft (reken eerst globaal met de balken). Typ de functie over en controleer.
 
-**b.** Print met een `for`-lus over de lijst `[1, 2, 5, 10, 20, 50, 100]` het aantal mensen en de kans, afgerond op drie decimalen (`round(..., 3)`). Klopt het met de balken uit de les?
+**b.** (schrijven) Print met een `for`-lus over de lijst `[1, 2, 5, 10, 20, 50, 100]` het aantal mensen en de kans, afgerond op drie decimalen (`round(..., 3)`). Klopt het met de balken uit de les?
 
-**c.** (extra) Schrijf een `while`-lus die het kleinste aantal mensen zoekt waarbij de kans op minstens één misser minstens 0,5 is, als elke persoon 5% kans heeft. Begin bij 1 en tel op. Wat komt eruit? Doe hetzelfde voor 1% kans en 90%.
+**c.** (schrijven, extra) Schrijf een `while`-lus die het kleinste aantal mensen zoekt waarbij de kans op minstens één misser minstens 0,5 is, als elke persoon 5% kans heeft. Begin bij 1 en tel op. Wat komt eruit? Doe hetzelfde voor 1% kans en 90%.
 
 Schrijf nooit een echt wachtwoord of echte gegevens in je programma.
 

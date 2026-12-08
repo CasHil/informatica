@@ -38,6 +38,7 @@ VOORKENNIS (0:00 tot 0:04). Eerst één minuut: werkbladen van het practicum C5.
 Goed: B. Een regel uit een bestand is één tekst; strip haalt alleen het regeleinde weg. De komma's blijven erin staan.
 Wie A kiest, denkt dat Python de komma's zelf als scheiding ziet. Dat doet Python niet: dat leren we vandaag.
 Wie C of D kiest, haalt er een stuk uit zonder te zeggen hoe. Vraag: "Hoe weet Python waar Noor ophoudt?"
+Tweede vraag mondeling, uit D1.16: "Als leerling = {"naam": "Noor", "klas": "4V"}, wat geeft leerling["klas"]?" (4V: je zoekt op een sleutel). Wie een foutmelding of "Noor" zegt, zoekt nog niet op sleutel.
 Dan: "De regel is één tekst. Hoe kom je bij de woonplaats? Eerst een raadsel met dezelfde gegevens in drie bestanden."
 -->
 
@@ -65,7 +66,8 @@ clicks: 3
 <VormenDrie />
 
 <!--
-ONTDEKKEN (0:09 tot 0:11). Eerst een leerling zijn antwoord op vraag d laten zien, dan klikken. Eén klik per vraag.
+ONTDEKKEN (0:09 tot 0:11). Eerst een leerling zijn antwoord op vraag d laten zien, dan klikken. Eén klik per vraag. De klas voorspelt eerst wat er oplicht.
+Zeg waarop de klas let: waar de waarde staat en hoe vaak het woord woonplaats terugkomt. Na klik 3 verklaart een leerling waarom Sam in CSV twee keer staat.
 Klik 1: Noors woonplaats staat in elk bestand op een andere manier: na een komma, tussen aanhalingstekens achter een naam, tussen tags.
 Klik 2: het woord woonplaats staat in CSV 1 keer (de kopregel), in JSON 2 keer (bij elke leerling) en in XML 4 keer (begin en eind, bij elke leerling). Dat is de prijs van een bestand dat zichzelf uitlegt. De bestandsgrootte van acht leerlingen zie je later: 175, 805 en 1235 bytes.
 Klik 3: Sam met twee cijfers. CSV moet Sam herhalen (één rij per cijfer), JSON en XML zetten er gewoon een lijst in. Dit is het idee van de les.
@@ -93,15 +95,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Dezelfde gegevens in CSV, JSON en XML herkennen
-- Een CSV- of JSON-bestand in Python inlezen
-- Een vorm kiezen en zeggen waarom
+- Aanwijzen: je noemt de waarde
+- Voorspellen: je zegt wat het programma print
+- Kiezen: je geeft een reden
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). Ze staan bewust na het raadsel met de drie bestanden.
 Waarom dit ertoe doet: gegevens zitten niet altijd in een database. Ze reizen als bestand: een export uit een spreadsheet, een antwoord van een website, een instellingenbestand. Wie ze kan lezen, kan ze gebruiken.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Doel 2 gaat over lezen met Python, doel 3 over kiezen. Bewust niet: XML lezen met Python (vwo, in het werkblad), schrijven van JSON en CSV (extra).
 -->
 
@@ -141,6 +144,8 @@ Klik 4: "DictReader maakt van de eerste regel de sleutels, en van elke regel daa
 Klik 5: "Ik zet de dictionary achteraan de lijst."
 Klik 6: "Dit gaat acht keer. Kijk naar de aanhalingstekens: ook het nummer 1 is tekst. CSV kent geen getallen: alles in een CSV-bestand is tekst."
 Klik 7: "Index 1 is Noor. Sleutel woonplaats. Utrecht."
+Ik loop de code regel voor regel na en zeg de waarden hardop. Wie afhaakt, ziet eerst de dictionaries van D1.16 terug.
+Verbinding: de dictionary uit D1.16 is wat DictReader van elke regel maakt.
 Bewust niet: delimiter, csv.reader (lijsten zonder sleutels), schrijven.
 -->
 
@@ -336,15 +341,23 @@ Minder dan 80% goed: de stappen van de lus op het bord: wat is rij, wat doet if,
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 3, 4a en 4b
-- Vwo: opdracht 3, 5a en 5b
-- Klaar? Dan opdracht 6
-- Thuis: 4c (havo) of 5c (vwo)
+- Havo: 3, 4a, 4b
+- Vwo: 3, 5a, 5b
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Alleen, op papier. Klaar? Opdracht 6. Thuis: 4c of 5c.
+
+</div>
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:33 tot 0:45). Alleen starten als controle 5 goed ging. Anders eerst 2c klassikaal op het bord en de tijd inkorten.
+ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 5 goed ging. Anders doe ik eerst 2c klassikaal op het bord en kort ik de tijd in.
+Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Wie bij controle 4 of 5 onder de balk zat, werkt eerst met mij aan 4a (vwo: 3). Daarna vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Papier is de norm: opdracht 3, 4a, 4b en 5a, 5b zijn op papier. De computer is voor opdracht 6 en voor thuis.
 Havo: opdracht 3 (4 minuten), 4a (3 minuten) en 4b (3 minuten). Vwo: opdracht 3 (3 minuten), 5a (4 minuten) en 5b (4 minuten).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
@@ -365,7 +378,7 @@ EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 2 is doel 2: tekst (str), ook al zijn het cijfers; int() maakt er een getal van.
 Vraag 3 lees ik voor als: "Een app leest leerlingen, elk met een lijst cijfers: CSV of JSON?"
 3 is doel 3: JSON, want de lijst zit in de leerling. CSV kan het met Sam herhaald, maar dan is het geen lijst meer. Zeg erbij: leg uit waarom.
-Ik sorteer de briefjes op vraag 3.
+Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 3 goed, dan laat ik aan het begin van de volgende les de tabel van slide 13 nog eens zien.
 -->
 
 ---

@@ -18,19 +18,19 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. uitleggen waarom een Python-programma vertaald moet worden voordat de processor het kan uitvoeren, en dat machinecode bij één soort processor hoort;
-2. een interpreter en een compiler vergelijken (wanneer er vertaald wordt, wanneer je een fout ziet) en voor een situatie de passende kiezen;
-3. vertellen dat Python eerst naar bytecode vertaalt en die bytecode daarna door een interpreter laat uitvoeren.
+1. **uitleggen** waarom een Python-programma vertaald moet worden voordat de processor het kan uitvoeren, en dat machinecode bij één soort processor hoort (begrijpen). Je laat het zien door op te schrijven dat de processor alleen machinecode kent;
+2. een interpreter en een compiler **vergelijken** (wanneer er vertaald wordt, wanneer je een fout ziet) en voor een situatie de passende kiezen (analyseren). Je laat het zien door een verschil te noemen en bij een situatie een keuze met een reden op te schrijven;
+3. **benoemen** dat Python eerst naar bytecode vertaalt en die bytecode daarna door een interpreter laat uitvoeren (onthouden). Je laat het zien door te schrijven wat Python van je programma maakt: bytecode.
 
 Waarom dit ertoe doet: elk programma dat je schrijft of installeert, is eerst vertaald. Het verklaart waarom een app voor de ene processor niet op de andere draait, en waarom Python-programma's langzamer kunnen zijn dan programma's in C.
 
-De doelen komen op slide 6, na het spel. Dat is een bewuste keuze: de leerlingen doen beide vertaalwijzen eerst zelf, daarna geef ik ze een naam en zeg ik wat ze ermee gaan kunnen.
+De doelen komen op slide 6, na het spel. Dat is een bewuste keuze: de leerlingen doen beide vertaalwijzen eerst zelf, daarna geef ik ze een naam en zeg ik wat ze ermee gaan kunnen. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Ophaalvraag: wat voert de processor uit? | Schrijft een letter, steekt het bordje op |
+| 0:00 | Voorkennis activeren | 2 | Ophaalvraag: wat voert de processor uit? | Schrijft een letter, houdt het bordje omhoog |
 | 0:04 | Ontdekken, ronde 1 | 3 | Deelt materiaal uit, laat de vertaler naast de processor staan | Speelt in een groepje van drie: programmeur, vertaler, processor |
 | 0:07 | Ontdekken, ronde 2 | 4 | Laat eerst alles vertalen | Vertaalt vooraf, verbetert de fout, draait twee keer |
 | 0:11 | Ontdekken, nabespreking | 5 | Haalt de verschillen op | Zegt wat anders was |
@@ -43,19 +43,23 @@ De doelen komen op slide 6, na het spel. Dat is een bewuste keuze: de leerlingen
 | 0:35 | Zelfstandig werken | 17 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:46 | Afsluiting | 18, 19 | Exit-ticket, vooruitblik | Vult briefje in |
 
+Het langste stuk uitleg achter elkaar is stap 2 op slide 9 tot en met 12: 5 minuten, waarin de klas voorspelt en twee keer op een wisbordje antwoordt.
+
 Tijden bij elkaar: 4 + 9 + 1 + 4 + 5 + 4 + 3 + 5 + 11 + 4 = 50 minuten.
 
 Loopt de les uit: laat slide 10 (twee keer draaien) vallen en zeg de uitkomst (6 tegen 3 keer vertalen); kort het zelfstandig werken in tot 8 minuten, dan wordt opdracht 3 huiswerk. Sla het exit-ticket nooit over. Loopt het rollenspel uit, stop dan na de vondst "in ronde 2 zag je de fout eerder" en rond af met de nabespreking.
 
 ## Voorkennis activeren
 
-**Slide 2, 4 minuten.** Eén ophaalvraag uit E1.3: wat kan een processor rechtstreeks uitvoeren? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
+**Slide 2, 4 minuten.** Eén ophaalvraag uit E1.3: wat kan een processor rechtstreeks uitvoeren? Iedereen schrijft een letter op het wisbordje en houdt het op mijn teken tegelijk omhoog.
 
 - Goed antwoord: B (instructies in machinecode).
 - Wie A kiest (Python-regels zoals `print(b)`), denkt dat de processor Python leest. Dat is precies wat de les onderzoekt; ik zeg dat nu nog niet.
 - Wie C kiest, denkt dat een processor elke taal begrijpt. Zelfde opvolging.
 - Wie D kiest, verwart processor en besturingssysteem (E1.4): het besturingssysteem is ook een programma en heeft ook instructies nodig.
 - Na de klik: "Maar jij schrijft `print(b)`. Hoe komt dat bij de processor?" Het rollenspel is het antwoord.
+- Tweede vraag, mondeling, een traceervraag uit D1.2 (een eerdere unit): "`n = 4`, daarna `n = n + 1`, daarna `print(n)`. Wat komt er op het scherm?" 5. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Wie dit fout heeft, ziet nog niet dat een variabele een vakje is waar de nieuwe waarde de oude vervangt; dat heb ik straks nodig bij BEWAAR en cel 0.
+- Was minder dan 80% goed bij vraag 1 van het exit-ticket van E1.4 (hoe kan één processor veel programma's tegelijk draaien?), dan besteed ik hier één minuut extra aan de beurten van Spel en Muziek (slide 8 van E1.4) voor ik het spel start.
 
 ## Uitleg in kleine stappen
 
@@ -67,6 +71,8 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 1 | 7 | Broncode (wat jij schrijft) en machinecode (wat de processor uitvoert); machinecode hoort bij één soort processor | Nog geen interpreter en compiler |
 | 2 | 9, 10, 11 | Interpreter: vertaalt tijdens het draaien. Compiler: vertaalt eerst alles | Geen snelheidsmetingen, geen JIT (alleen in een vwo-opdracht) |
 | 3 | 13 | Python vertaalt eerst naar bytecode, een interpreter voert die uit | Niet wat elke bytecode-instructie precies doet, geen stapel |
+
+**Verbinding:** op slide 7 koppel ik elke regel Python aan de kaartjes van de kleine machine uit E1.3 (van weergave naar weergave: dezelfde berekening als broncode en als machinecode). Ik zeg er hardop bij wat anders is: het hekje en TOON.
 
 **Ontdekken (slide 3 tot en met 5, 9 minuten).** Het rollenspel, in groepjes van drie.
 
@@ -109,11 +115,13 @@ def stap(a):
 dis.dis(stap)
 ```
 
+De klas voorspelt vóór de demo welke regels verschijnen bij het vergeten haakje, en vóór de tweede demo wat er verandert bij `pritn`. Ik zeg waar ze op moet letten: of "een" en "twee" op het scherm komen. Na afloop verklaart een leerling, gekozen met een naamstokje, het verschil tussen een `SyntaxError` en een `NameError`.
+
 De uitvoer heeft kolommen met regelnummers en positie; ik wijs de vier instructies aan die op de slide staan. Daarna twee bestanden van drie regels: `print("een")`, `print("twee")` en `print("drie"` (haakje vergeten): er verschijnt niets uit regel 1 en 2, alleen de `SyntaxError`. Dan regel 3 vervangen door `pritn("drie")`: nu verschijnen "een" en "twee", pas daarna de `NameError`. Ik leg uit: een vergeten haakje maakt vertalen onmogelijk en Python vertaalt eerst de hele tekst; of een naam bestaat, kan pas bij het uitvoeren.
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -124,6 +132,7 @@ Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 
 **Begeleide inoefening (slide 16, 5 minuten), werkblad opdracht 1a.**
 
+- Ik loop de code regel voor regel na en noem de waarden van A en de cellen hardop. Haakt een leerling af, dan doe ik die regel nog eens met de kaartjes op het bord.
 - Ik doe regel 1: "x = 9 - 4. Eerst LAAD #9, dan AFTREK #4, dan BEWAAR 0, want x is cel 0. Het getal krijgt een hekje, de 0 is een celnummer."
 - Wij doen regel 2: de klas zegt voor, ik schrijf.
 - Jij doet regel 3 en de uitvoering op het wisbordje: wat laat `TOON 1` zien? Daarna klik ik het antwoord.
@@ -138,18 +147,29 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 17, 11 minuten.** Alleen starten als controle 4 goed ging. Anders eerst opdracht 1b klassikaal en het zelfstandig werken inkorten tot 8 minuten. Er is geen computer nodig voor de les; wie klaar is, begint aan de huiswerkopdracht.
+**Slide 17, 11 minuten.** Begin pas als controle 4 goed ging. Anders eerst opdracht 1b klassikaal en het zelfstandig werken inkorten tot 8 minuten. Er is geen computer nodig voor de les; wie klaar is, begint aan de huiswerkopdracht.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 1b | Zelf vertalen en uitvoeren met kaartjes | in de les | overslaan | 4 |
-| 1c | Terugvertalen: van kaartjes naar Python | extra | extra | 3 |
-| 2 | Tellen: hoeveel regels vertalen interpreter en compiler? | in de les | in de les | 3 |
-| 3 | Een vertaalwijze kiezen en beargumenteren | in de les | in de les | havo 4, vwo 3 |
-| 4 | Bytecode lezen en waarom Python dat doet (vwo: a tot en met c in de les, d thuis) | extra | in de les | 5 |
-| 5 | `dis` en de twee foutbestanden zelf uitproberen (computer) | huiswerk | huiswerk | 10 (thuis) |
+De instructie telt mee in de elf minuten en staat ook op de slide:
+
+- Wat: havo opdracht 1b, 2 en 3; vwo opdracht 2, 3 en 4.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: elf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Opdracht 5 doe je thuis.
+- Klaar: opdracht 5 is huiswerk; begin er alvast aan als je een computer hebt.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 1b | vastzetting | Zelf vertalen en uitvoeren met kaartjes | in de les | overslaan | 4 |
+| 1c | verdieping | Terugvertalen: van kaartjes naar Python | extra | extra | 3 |
+| 2 | vastzetting | Tellen: hoeveel regels vertalen interpreter en compiler? | in de les | in de les | 3 |
+| 3 | verdieping | Een vertaalwijze kiezen en beargumenteren | in de les | in de les | havo 4, vwo 3 |
+| 4 | verdieping | Bytecode lezen en waarom Python dat doet (vwo: a tot en met c in de les, d thuis) | extra | in de les | 5 |
+| 5 | vastzetting | `dis` en de twee foutbestanden zelf uitproberen (computer) | huiswerk | huiswerk | 10 (thuis) |
 
 Telt per route: havo 4 + 3 + 4 = 11 minuten; vwo 3 + 3 + 5 = 11 minuten.
+
+Wie bij controle 4 onder de balk zat, werkt de eerste minuten met mij aan opdracht 1b (de makkelijkste) en gaat daarna zelfstandig verder. Ik geef opmerkingen over de aanpak, geen cijfer: bij opdracht 1b en 2 vraag ik "Wat is je volgende stap?", bij opdracht 3 "Hoe controleer je dat?".
 
 **Huiswerk:** havo opdracht 5 (ongeveer 10 minuten, computer nodig, plus wat in de les niet af kwam); vwo opdracht 5, 4d en wat van opdracht 4 niet af is (ongeveer 15 minuten).
 
@@ -162,7 +182,7 @@ Telt per route: havo 4 + 3 + 4 = 11 minuten; vwo 3 + 3 + 5 = 11 minuten.
 3. Wat maakt Python van je programma voordat het draait? (doel 3)
 4. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 1. Bij veel antwoorden als "Python is een andere taal" in plaats van "de processor kent alleen machinecode" begin ik E1.6 met één minuut terug naar de kleine machine.
+Na de les sorteer ik de briefjes op vraag 1 en noteer ik per antwoord het percentage. Vraag 1: goed (de processor kent alleen machinecode) … %, "Python is een andere taal" … %, anders … %. Vraag 2 en 3: goed … %, fout … %. Is minder dan 80% goed bij vraag 1, dan begin ik E1.6 met één minuut terug naar de kleine machine van E1.3: elke instructie is een kaartje dat de processor kent.
 
 Slide 19 is de vooruitblik: de volgende les gaat over wat er gebeurt als een bericht van jouw computer naar een andere computer moet. Dat doen we met papieren pakketjes (E1.6).
 
@@ -175,21 +195,27 @@ Slide 19 is de vooruitblik: de volgende les gaat over wat er gebeurt als een ber
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| De processor snapt Python | Antwoord A bij de ophaalvraag | Slide 7: zelfde regel, kaartjes erbij |
-| Machinecode is overal gelijk | Antwoord A bij moment 1 | Slide 7: elke soort processor eigen kaartjes; broncode opnieuw vertalen |
-| Python is een interpreter, dus regel voor regel | Antwoord C bij moment 3 | Demo slide 13: het vergeten haakje stopt alles vooraf |
-| Gecompileerd is altijd beter | Zegt dit bij situatie 3b of 3d | Opdracht 3: bij één gebruiker en dagelijkse aanpassing wint de interpreter |
-| Een interpreter hoeft niets te vertalen | Zegt "hij voert gewoon uit" | Slide 9: de interpreter vertaalt ook, alleen op een ander moment |
-| Een compiler is een programma dat alleen fouten zoekt | Zegt "de compiler controleert de code" | De compiler vertaalt; het zoeken naar fouten is een bijwerking |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Wat de processor uitvoert | machinecode | De instructies die één soort processor kent | LAAD #3 | `print(b)` |
+| Vertalen tijdens het draaien | interpreter | Vertaalt de regel die aan de beurt is, elke keer dat het programma draait | Thonny voert Python uit | Een bestand dat al machinecode is |
+| Vooraf alles vertalen | compiler | Vertaalt alle regels één keer vóór het draaien | Een spel voor twee miljoen telefoons | De Shell van Python |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| De processor snapt Python | Antwoord A bij de ophaalvraag | Eerst de kaartjes van de processor laten zien (slide 3) | Slide 7: zelfde regel, kaartjes erbij | Hypothese |
+| Machinecode is overal gelijk | Antwoord A bij moment 1 | Bij elke klik van slide 7 vragen "voor welke processor?" | Slide 7: elke soort processor eigen kaartjes; broncode opnieuw vertalen | Hypothese |
+| Python is een interpreter, dus regel voor regel | Antwoord C bij moment 3 | Eerst laten voorspellen welke regels verschijnen (demo slide 13) | Demo slide 13: het vergeten haakje stopt alles vooraf | Hypothese |
+| Gecompileerd is altijd beter | Zegt dit bij situatie 3b of 3d | De drie vragen van slide 15 steeds stellen | Opdracht 3: bij één gebruiker en dagelijkse aanpassing wint de interpreter | Hypothese |
+| Een interpreter hoeft niets te vertalen | Zegt "hij voert gewoon uit" | Beide rondes van het spel naast elkaar zetten (slide 9) | Slide 9: de interpreter vertaalt ook, alleen op een ander moment | Hypothese |
+| Een compiler is een programma dat alleen fouten zoekt | Zegt "de compiler controleert de code" | Eerst vragen wat de compiler als resultaat oplevert | De compiler vertaalt; het zoeken naar fouten is een bijwerking | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- E1.5` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Per groepje van drie: het vertaalblad hieronder, een geheugenblaadje (twee cellen en een vakje A), strookjes papier voor de kaartjes en het programma van drie regels.
+- Wisbordjes en stiften, briefjes voor het exit-ticket. De wisbordjes dienen de controlemomenten bij doel 1, 2 en 3.
+- Per groepje van drie (doel 1 en 2: de leerlingen ontdekken dat vertalen op twee momenten kan): het vertaalblad hieronder, een geheugenblaadje (twee cellen en een vakje A), strookjes papier voor de kaartjes en het programma van drie regels.
 
 | Python | Kaartjes |
 | --- | --- |

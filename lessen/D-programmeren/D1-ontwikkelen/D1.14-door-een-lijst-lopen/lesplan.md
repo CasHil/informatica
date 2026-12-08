@@ -16,13 +16,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. een `for`-lus over een lijst met de hand uitvoeren en in een spoortabel per ronde noteren welk element de lusvariabele heeft en wat er in het onthoudvakje zit;
-2. met één lus over een lijst een totaal uitrekenen, elementen tellen die aan een voorwaarde voldoen, en het grootste of kleinste element vinden;
-3. kiezen tussen `for element in lijst` en `for i in range(len(lijst))`, en met de tweede vorm de elementen van een lijst veranderen.
+1. een `for`-lus over een lijst met de hand **uitvoeren** (toepassen). Je laat het zien door in een spoortabel per ronde te noteren welk element de lusvariabele heeft en wat er in het onthoudvakje zit (opdracht 1);
+2. met één lus over een lijst een totaal, een aantal of het grootste element **bepalen** (toepassen). Je laat het zien door de uitvoer van zo'n lus te voorspellen en te zeggen wat het onthoudvakje bijhoudt (moment 2 en 3, exit-ticket vraag 1 en 2), en door de lussen van opdracht 3 te schrijven;
+3. **kiezen** tussen `for element in lijst` en `for i in range(len(lijst))` en met de tweede vorm de elementen van een lijst veranderen (toepassen). Je laat het zien door bij exit-ticket vraag 3 de goede lus te noemen met een reden, en door opdracht 4a te maken.
 
 Waarom dit ertoe doet: een lijst heb je om er iets mee te doen. Het gemiddelde van een klas, het aantal onvoldoendes, de hoogste score, de laagste prijs. Dat is steeds hetzelfde recept: één keer langs alle elementen, met een vakje waarin je onthoudt wat je nodig hebt. Zoeken en sorteren (domein B) zijn uitbreidingen van dit recept.
 
-De doelen komen op slide 6, na het kaartspel. Dat is een bewuste keuze: de leerlingen vinden de aanpak eerst zelf, met hun wisbordje als geheugen. Daarna krijgt die een naam.
+De doelen komen op slide 6, na het kaartspel. Dat is een bewuste keuze: de leerlingen vinden de aanpak eerst zelf, met hun wisbordje als geheugen. Daarna krijgt die een naam. De slide toont per doel het werkwoord en het criterium.
 
 Woorden in deze les: **door een lijst lopen** (elk element één keer langs), **lusvariabele** (het vakje dat elke ronde het volgende element krijgt), **ronde** (één keer het blok, zoals in D1.7). Het vakje waarin je iets bijhoudt, noem ik steeds bij zijn naam (`aantal`, `totaal`, `grootste`) en in het algemeen "het onthoudvakje": het wisbordje uit het spel.
 
@@ -47,6 +47,8 @@ Woorden in deze les: **door een lijst lopen** (elk element één keer langs), **
 
 Optelling: 3 + 7 + 1 + 4 + 2 + 4 + 2 + 3 + 2 + 3 + 2 + 5 + 8 + 4 = 50 minuten.
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 7 of slide 9: 4 minuten, waarin de klas meezegt.
+
 Dit is een volle les: vier stappen in achttien minuten. Het past doordat stap 2 en 3 de twee rondes van het kaartspel zijn, die de klas dan al zelf heeft gespeeld, en doordat het totaal uit D1.8 bekend is. Loopt de les uit, dan vervalt in deze volgorde: eerst de tweede ronde van het kaartspel (slide 4; ik stel de vraag alleen mondeling, dat scheelt twee minuten), dan controle 4 (slide 15; opdracht 4 en vraag 3 van het exit-ticket controleren hetzelfde). Er schuift niets door naar D1.15. Stap 4 zelf (slide 13 en 14), controle 5 en het exit-ticket sla ik nooit over.
 
 ## Voorkennis activeren
@@ -59,6 +61,8 @@ Dit is een volle les: vier stappen in achttien minuten. Het past doordat stap 2 
 - Wie D (een IndexError) kiest, denkt dat het laatste element buiten de lijst valt, of verwart dit met `cijfers[len(cijfers)]`.
 
 Bij veel fouten, of als het exit-ticket van D1.13 op vraag 1 en 2 tegenviel: één extra voorbeeld op het bord, `namen = ["Sam", "Noor", "Daan"]`. "Wat is `len(namen)`? Welke index heeft Daan?"
+
+Tweede vraag, mondeling, uit S.2: "In S.2 schreef je `herhaal 4 keer:` en daaronder drie ingesprongen regels. Waarom sprong je die regels in?" Het inspringen laat zien wat bij de herhaling hoort. Dat komt in Python precies zo terug bij `for`. Wie "voor de netheid" zegt, vraag ik welke regels de robot dan herhaalt.
 
 Ik haal dit op omdat `len` en de index in stap 4 terugkomen. Mijn brugzin: "Je kunt nu één element pakken. Om alle vier te printen heb je vier regels nodig, en bij dertig cijfers dertig. Dat moet anders."
 
@@ -74,18 +78,22 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 3 | 11 | Het grootste zoeken: onthoud het grootste tot nu toe, en begin met het eerste element | Geen `max()`, `min()` of `sum()`. De index van het grootste alleen voor vwo (opdracht 4c) |
 | 4 | 13, 14 | De lusvariabele is een los vakje; om de lijst te veranderen loop je over de indexen met `range(len(lijst))` | Geen `enumerate`. Geen elementen weghalen tijdens het lopen |
 
+**Verbinding:** op slide 9 en 11 koppel ik het kaartspel aan de code: het wisbordje was het vakje `aantal` of `grootste`, twee weergaven van dezelfde werkwijze. Op slide 7 koppel ik de lusvariabele aan `for i in range(3)` uit D1.8.
+
 Bewust niet in deze les: de ingebouwde functies `sum()`, `max()` en `min()`. Wie ze kent, mag ze na deze les gebruiken; vandaag gaat het om het recept erachter, dat de leerlingen bij zoeken en sorteren weer nodig hebben. Ook niet: zoeken of een element in een lijst zit (lineair zoeken, B1.2), en een functie die een lijst verandert. Dat laatste doet vwo in opdracht 5, als vervolg op opdracht 5 van D1.13. De functies die havo deze les schrijft of gebruikt, lezen een lijst alleen.
 
 **Ontdekken (slide 3 tot en met 5, 7 minuten).**
 
-1. Slide 3 (4 minuten). Acht dichte kaarten. Elke klik draait de volgende kaart om en legt de vorige dicht. De regel: op je wisbordje mag steeds maar één getal staan; uitvegen en iets anders opschrijven mag. Aan het eind wil ik het grootste getal zien. Ik klik rustig, één kaart per vijf seconden. Na kaart 8 gaan de bordjes omhoog, dan de laatste klik: alle kaarten open, de 12 licht op.
-2. De vraag waar het om gaat: "Wat stond er na de eerste kaart op je bordje? Wanneer heb je het uitgeveegd?" Twee leerlingen zeggen hun aanpak. Ik luister naar "het grootste tot nu toe" en "alleen als de nieuwe hoger is". Wie alle getallen probeerde te onthouden, vraag ik: "Hoeveel getallen had je echt nodig?"
+1. Slide 3 (4 minuten). Acht dichte kaarten. Elke klik draait de volgende kaart om en legt de vorige dicht. De regel: op je wisbordje mag steeds maar één getal staan; uitvegen en iets anders opschrijven mag. Aan het eind wil ik het grootste getal zien. De klas let op wat er na elke kaart op haar bordje staat. Ik klik rustig, één kaart per vijf seconden. Na kaart 8 gaan de bordjes omhoog, dan de laatste klik: alle kaarten open, de 12 licht op.
+2. De vraag waar het om gaat: "Wat stond er na de eerste kaart op je bordje? Wanneer heb je het uitgeveegd?" Twee leerlingen verklaren hun aanpak. Ik luister naar "het grootste tot nu toe" en "alleen als de nieuwe hoger is". Wie alle getallen probeerde te onthouden, vraag ik: "Hoeveel getallen had je echt nodig?"
 3. Slide 4 (2 minuten). Tweede ronde, andere vraag: hoeveel kaarten zijn hoger dan 5? Voor ik klik: "Wat schrijf je op je bordje voor de eerste kaart komt?" 0. Na de laatste klik: 4. "Wat stond er nu op je bordje?" Een aantal, geen kaart. "Wat deed je bij elke kaart?" Kijken of hij meetelt, en dan één erbij.
 4. Slide 5 (1 minuut). De aanpak van de klas in één zin: één keer langs, met één vakje om te onthouden. Nu pas de naam: door een lijst lopen, en dat doet een `for`-lus.
 
 Ik zeg tot slide 5 niets over lussen of lijsten. Het spel is het programma; de klas is de computer.
 
 ## Voordoen (hardop denken)
+
+Bij alle code in deze les loop ik de code regel voor regel na en zeg ik de waarden hardop: welk element aan de beurt is en wat er in het vakje zit. Haakt een leerling af (hij kan niet zeggen wat er in `cijfer` zit), dan ga ik terug naar slide 7 en laat ik hem bij de volgende klik het element voorzeggen.
 
 **Slide 7, 4 minuten.** Rechts de lijst als rij vakjes, daaronder het losse vakje `cijfer`. Ik speel de computer, één klik per denkstap. Bij elke ronde stel ik dezelfde twee vragen hardop: "Welk element is aan de beurt?" en "Wat zit er nu in `cijfer`?"
 
@@ -126,7 +134,7 @@ Daarna in twee zinnen het totaal: "Optellen gaat net zo: `totaal = 0` voor de lu
 
 Vanaf klik 4 zegt de klas de vraag mee. Na klik 7: "Waarom begin ik niet met `grootste = 0`?" Bij temperaturen onder nul is 0 groter dan elk element, en dan print het programma 0, een getal dat niet in de lijst staat (werkblad opdracht 2d).
 
-**Slide 13 en 14, 3 minuten.** Eerst voorspellen, hardop: "Deze lus maakt elk getal 1 hoger. Wat print regel 4?" De meesten zeggen `[8, 5]`.
+**Slide 13 en 14, 3 minuten.** Eerst voorspellen, hardop: "Deze lus maakt elk getal 1 hoger. Wat print regel 4?" De meesten zeggen `[8, 5]`. De klas let op het losse vakje en de lijst, en een leerling verklaart daarna waarom de lijst niet verandert.
 
 - Slide 13, klik 2: "In het vakje `getal` komt 7. De waarde, een kopie."
 - Klik 3: "`getal` wordt 8. Kijk nu naar de lijst. Daar staat nog steeds 7. Het losse vakje is veranderd, de lijst niet."
@@ -140,7 +148,7 @@ De regel om te kiezen, die ik hardop zeg en die op het werkblad staat: heb je al
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Het kaartspel telt niet mee: dat komt vóór de uitleg.
+Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje; een tweede leerling herhaalt een goed antwoord in eigen woorden. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken. Het kaartspel telt niet mee: dat komt vóór de uitleg.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -166,25 +174,34 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 17, 8 minuten.** Alleen starten als moment 5 goed ging. Anders doe ik 1c samen op het bord en maakt iedereen daarna opdracht 2; opdracht 3 wordt dan huiswerk.
+**Slide 17, 8 minuten.** Begin pas als moment 5 goed ging. Anders doe ik 1c samen op het bord en maakt iedereen daarna opdracht 2; opdracht 3 wordt dan huiswerk.
 
-| Opdracht | Inhoud | Havo | Vwo |
-| --- | --- | --- | --- |
-| 2 | Vier lussen voorspellen, met in 2d de verkeerde startwaarde. Op papier | in de les | overslaan |
-| 3 a en b | Temperaturen van een week: gemiddelde en aantal warme dagen | in de les | in de les |
-| 3c | De hoogste temperatuur | huiswerk | in de les |
-| 4a | Alle prijzen in de lijst 2 euro hoger | huiswerk | in de les |
-| 4b | Een genummerde namenlijst | huiswerk | huiswerk |
-| 4c | Op welke index staat de hoogste score? | overslaan | huiswerk |
-| 5 | Functies met een lijst als parameter; een functie die de lijst verandert | extra | huiswerk |
-| 6 | Rapport: onvoldoendes printen en tellen, het gemiddelde | huiswerk | huiswerk |
-| 7 | Honderd worpen in een lijst; twee zessen achter elkaar | extra | extra |
+De instructie telt mee in de acht minuten en staat ook op de slide:
+
+- Wat: havo opdracht 2 en 3; vwo opdracht 3 en 4.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: acht minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 7.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo |
+| --- | --- | --- | --- | --- |
+| 2 | vastzetting | Vier lussen voorspellen, met in 2d de verkeerde startwaarde. Op papier | in de les | overslaan |
+| 3 a en b | vastzetting | Temperaturen van een week: gemiddelde en aantal warme dagen | in de les | in de les |
+| 3c | vastzetting | De hoogste temperatuur | huiswerk | in de les |
+| 4a | verdieping | Alle prijzen in de lijst 2 euro hoger | huiswerk | in de les |
+| 4b | verdieping | Een genummerde namenlijst | huiswerk | huiswerk |
+| 4c | verdieping | Op welke index staat de hoogste score? | overslaan | huiswerk |
+| 5 | verdieping | Functies met een lijst als parameter; een functie die de lijst verandert | extra | huiswerk |
+| 6 | synthese | Rapport: onvoldoendes printen en tellen, het gemiddelde | huiswerk | huiswerk |
+| 7 | synthese | Honderd worpen in een lijst; twee zessen achter elkaar | extra | extra |
 
 Wat de leerling in acht minuten doet: havo vier korte voorspellingen op papier (4 minuten) en opdracht 3a en 3b op de computer: de lijst overtypen en twee lussen van vier regels schrijven naar het voorbeeld van opdracht 1 (4 minuten; wie 3b niet afkrijgt, maakt hem thuis). Vwo: opdracht 3a tot en met 3c (5 minuten) en 4a (3 minuten).
 
 Huiswerk havo: opdracht 3c, 4a, 4b en 6, ongeveer 25 minuten (op de computer). Huiswerk vwo: opdracht 4b, 4c, 5 en 6, ongeveer 30 minuten. Wat van de eigen route in de les niet af is, komt erbij.
 
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel zie: de startwaarde (`aantal = 0`) in de lus zetten, de print in het blok laten staan zodat er elke ronde een regel op het scherm komt, en `cijfers[cijfer]` schrijven omdat de lusvariabele voor een index wordt aangezien. Bij de laatste vraag ik: "Wat zit er in `cijfer`: een element of een index?"
+Wie bij moment 4 of 5 fout had, werkt de eerste minuten met mij aan opdracht 2 en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 en 3 vraag ik "Hoe controleer je dat?", bij 4 "Wat is je volgende stap?". Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel zie: de startwaarde (`aantal = 0`) in de lus zetten, de print in het blok laten staan zodat er elke ronde een regel op het scherm komt, en `cijfers[cijfer]` schrijven omdat de lusvariabele voor een index wordt aangezien. Bij de laatste vraag ik: "Wat zit er in `cijfer`: een element of een index?"
 
 ## Afsluiting (exit-ticket)
 
@@ -195,36 +212,45 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel 
 3. Je wilt elk element verdubbelen. Welke lus, en waarom? (doel 3; antwoord: `for i in range(len(lijst))`, want om een vakje van de lijst te veranderen heb je de index nodig)
 4. Wat snap je nog niet?
 
-Na de les sorteer ik de briefjes op vraag 1. De ophaalvraag van D1.15 is weer een lus met een `if` over een lijst. Bij veel fouten speel ik die daar regel voor regel na op het bord, met een spoortabel.
+Na de les noteer ik per antwoord het percentage. Vraag 1: 20 … %, 22 … %, 3 … %, anders … %. Vraag 2: goed (het grootste tot nu toe, alleen veranderen als het nieuwe groter is) … %, fout … %. Vraag 3: `range(len(lijst))` met reden … %, `for getal in lijst` … %, anders … %. Is minder dan 80% goed bij vraag 1, dan speel ik bij de ophaalvraag van D1.15 (een lus met een `if` over een lijst) het programma regel voor regel na op het bord, met een spoortabel.
 
 Slide 19 is de vooruitblik: een woord is ook een rij. Uit hoeveel vakjes bestaat het?
 
 ## Differentiatie havo/vwo
 
-- **Havo:** een lus over een lijst naspelen en de drie patronen (optellen, tellen, grootste) herkennen en naar een voorbeeld schrijven. De lus over de indexen komt in de les aan bod en wordt thuis geoefend (opdracht 4a en 4b). Opdracht 2 (voorspellen) hoort bij de basis.
+- **Havo:** een lus over een lijst naspelen en de drie patronen (optellen, tellen, grootste) herkennen en naar een voorbeeld schrijven (opdracht 2 en 3, vastzetting). De lus over de indexen komt in de les aan bod en wordt thuis geoefend (opdracht 4a en 4b, verdieping). Opdracht 2 (voorspellen) hoort bij de basis.
 - **Vwo:** slaat de voorspelopdracht over, schrijft de drie patronen zelf en gebruikt de lus over de indexen al in de les. In het huiswerk komt erbij: de plek van het grootste element bijhouden (4c), en de patronen in functies stoppen (5), met een functie die de lijst zelf verandert tegenover een functie die een nieuwe lijst teruggeeft. Dat laatste is het vervolg op opdracht 5 van D1.13.
 - **Sneller klaar (beide):** opdracht 7, een lijst vullen met honderd worpen en zoeken naar twee zessen achter elkaar. Dat vraagt een lus over de indexen die één eerder stopt.
 - **Meer steun nodig:** bij opdracht 3 eerst het programma van opdracht 1a, 1b of 1c ernaast leggen en alleen de namen en de voorwaarde aanpassen. Bij opdracht 2 een spoortabel tekenen.
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| De lusvariabele is de index | Antwoord B bij moment 1; schrijft `cijfers[cijfer]` | Slide 7: het vakje `cijfer` krijgt het element. Vraag: "Wat zit erin, een element of een index?" |
-| De lusvariabele veranderen verandert de lijst | Voorspelt `[8, 5]` op slide 13 | Slide 13, klik 3: het losse vakje wordt 8, de lijst blijft 7 |
-| De startwaarde hoort in de lus | Uitkomst is 0 of 1; antwoord D bij moment 2 | Het kaartspel: "Wanneer schreef je de 0 op? Voor de eerste kaart, één keer" |
-| Tellen en optellen zijn hetzelfde | Antwoord C bij moment 2 | Twee vragen naast elkaar op het bord: "hoeveel?" (steeds 1 erbij) en "hoeveel samen?" (het element erbij) |
-| Het grootste zoeken begint altijd bij 0 | Opdracht 2d: vindt 0 in een lijst met negatieve getallen | Slide 11, klik 2: begin met het eerste element, zoals op je wisbordje |
-| De print hoort in de lus | Elke ronde een regel uitvoer bij opdracht 3 | Vraag: "Hoe vaak wil je het antwoord zien?" Eén keer, dus onder het blok |
-| `range(len(lijst))` levert de elementen | Antwoord C bij moment 4 | Slide 14, klik 1 en 2: range levert getallen vanaf 0, dat zijn indexen |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Elk element één keer langs | door een lijst lopen | Een `for`-lus die elk element van de lijst één keer langs laat komen | `for cijfer in cijfers:` | `cijfers[0]` |
+| Het vakje dat het volgende element krijgt | lusvariabele | Het losse vakje dat elke ronde het volgende element krijgt | `cijfer` in `for cijfer in cijfers:` | `cijfers`, de lijst zelf |
+| Eén keer het blok | ronde | Eén keer het blok van de lus uitvoeren | De eerste ronde met `cijfer` gelijk aan 7 | De hele lus |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| De lusvariabele is de index | Antwoord B bij moment 1; schrijft `cijfers[cijfer]` | Bij slide 7 steeds vragen: "Wat zit erin, een element of een index?" | Slide 7: het vakje `cijfer` krijgt het element | Hypothese |
+| De lusvariabele veranderen verandert de lijst | Voorspelt `[8, 5]` op slide 13 | Eerst laten voorspellen op slide 13 | Slide 13, klik 3: het losse vakje wordt 8, de lijst blijft 7 | Hypothese |
+| De startwaarde hoort in de lus | Uitkomst is 0 of 1; antwoord D bij moment 2 | Bij het kaartspel benoemen wanneer je de 0 opschrijft | Het kaartspel: "Wanneer schreef je de 0 op? Voor de eerste kaart, één keer" | Hypothese |
+| Tellen en optellen zijn hetzelfde | Antwoord C bij moment 2 | Bij slide 9 de vraag "Telt hij mee?" steeds stellen | Twee vragen naast elkaar op het bord: "hoeveel?" (steeds 1 erbij) en "hoeveel samen?" (het element erbij) | Hypothese |
+| Het grootste zoeken begint altijd bij 0 | Opdracht 2d: vindt 0 in een lijst met negatieve getallen | Bij slide 11 beginnen met het eerste element | Slide 11, klik 2: begin met het eerste element, zoals op je wisbordje | Hypothese |
+| De print hoort in de lus | Elke ronde een regel uitvoer bij opdracht 3 | Bij slide 9 zeggen dat de print buiten de lus staat | Vraag: "Hoe vaak wil je het antwoord zien?" Eén keer, dus onder het blok | Hypothese |
+| `range(len(lijst))` levert de elementen | Antwoord C bij moment 4 | Slide 14 eerst laten voorspellen wat `range(2)` levert | Slide 14, klik 1 en 2: range levert getallen vanaf 0, dat zijn indexen | Hypothese |
+
+Deze misconcepties worden getoetst bij moment 1, 2 en 4 en in het exit-ticket.
 
 ## Materiaal
 
-- Unplugged-alternatief: [Tellen met kaarten](https://www.informaticaunplugged.nl/de-werkvormen/tellen-met-kaarten/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-SA 4.0, ongeveer 30 minuten). Gebruik: uitvoerder en geheugen zoeken samen het minimum, maximum of gemiddelde: variabelen in een lus. Haal de PowerPoint en het werkblad van de site; ze staan bewust niet in deze map.
+- Unplugged-alternatief: [Tellen met kaarten](https://www.informaticaunplugged.nl/de-werkvormen/tellen-met-kaarten/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-SA 4.0, ongeveer 30 minuten). Gebruik (doel 2): uitvoerder en geheugen zoeken samen het minimum, maximum of gemiddelde: variabelen in een lus. Haal de PowerPoint en het werkblad van de site; ze staan bewust niet in deze map.
 - Deck: `slides.md` in deze map (`npm run les -- D1.14` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften (ook nodig voor het kaartspel), briefjes voor het exit-ticket.
+- Wisbordjes en stiften (ook nodig voor het kaartspel), briefjes voor het exit-ticket. Doel: iedereen antwoordt tegelijk bij elk controlemoment (doel 1 tot en met 3), en het wisbordje is in het kaartspel het onthoudvakje.
+- Naamstokjes voor de willekeurige beurt.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 3 tot en met 7. Opdracht 1 en 2 zijn op papier.
 - Deze les toont geen foutmeldingen op de slides. In de antwoorden staat één `IndexError` (`list index out of range`); die melding is in elke versie van Python 3 gelijk.
-- Slide 3 en 4 gebruiken het onderdeel `Kaarten` uit `components/`: een rij dichte kaarten waarvan er steeds één open ligt. Slide 7, 9, 11, 13 en 14 gebruiken `LijstSpoor` (dezelfde als in D1.13): de code, de lijst als rij vakjes en de losse vakjes. Bij beide hangt het beeld alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.
+- Slide 3 en 4 gebruiken het onderdeel `Kaarten` uit `components/` (doel: de klas vindt zelf het recept voor doel 2): een rij dichte kaarten waarvan er steeds één open ligt. Slide 7, 9, 11, 13 en 14 gebruiken `LijstSpoor` (dezelfde als in D1.13): de code, de lijst als rij vakjes en de losse vakjes. Bij beide hangt het beeld alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.
 - Bij het kaartspel klik ik zelf; de klas kijkt alleen naar het scherm. Klik niet terug tijdens een ronde, dan ligt een oude kaart weer open.

@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: brokken tellen
 
 Een brok is een eenheid die je al kent. Vul in: hoeveel losse tekens, en hoeveel brokken voor iemand die de bekende dingen kent?

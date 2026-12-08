@@ -31,6 +31,7 @@ Het programma doet `sleep(1000)` en kijkt daarna met `button_a.is_pressed()` (wa
 VOORKENNIS (0:00 tot 0:04), CONTROLE 0. Ophalen uit M2.3: een knop bekijken terwijl het programma slaapt. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: C. Tijdens sleep kijkt het programma niet. Is de knop weer los voor de sleep klaar is, dan is de druk voorbij. Dan ziet is_pressed() niets meer.
 Wie A kiest, denkt dat het programma altijd meekijkt. Wie B kiest, denkt aan een druk die lang genoeg duurt. Wie D kiest, denkt aan was_pressed(): dat onthoudt wel, maar de vraag gaat over is_pressed(). Noem het verschil in één zin en ga door.
+Tweede vraag mondeling, uit D1.7: ik schrijf n = 0, while n < 3: en n = n + 1 op het bord. "Hoe vaak draait de lus, en wat is n erna?" Drie keer, en n is 3. Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 -->
 
 ---
@@ -78,6 +79,7 @@ clicks: 2
 ONTDEKKEN (0:08 tot 0:11). Eerst voorspellen: de drie dozen zijn de momenten waarop de knop ingedrukt is. Klik 0: "Welke ziet het programma? En hoe snel?"
 Klik 1 (3,5 seconde): de tijdlijn loopt. Het programma slaapt twee keer per ronde en kijkt maar één keer per seconde. De eerste druk (2,2 tot 3,2 seconde) wordt pas om 3,0 gezien: 797 ms te laat.
 Klik 2 (7 seconde): de tweede druk is helemaal gemist, de derde pas na 793 ms gezien.
+Zeg waarop de klas let: de blokken waarin het programma slaapt. Een leerling verklaart waarom de tweede druk gemist wordt.
 Zeg het hardop: "De lamp knippert perfect, maar de knop is bijna blind."
 -->
 
@@ -108,15 +110,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen wat sleep een andere taak kost
-- Elke taak een eigen klok geven
-- Een trage taak opknippen in toestanden
+- Uitleggen: wat sleep een andere taak kost
+- Schrijven: elke taak een eigen klok
+- Opknippen: een trage taak in toestanden
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). Bewust na het spel: de klas heeft het idee zelf gevonden.
 Waarom dit ertoe doet: elke machine die meerdere dingen moet doen, van een wasmachine tot een auto, doet dat op een processor die steeds snel wisselt. Dit is de eerste stap naar dat idee.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria.
 Doel 1 controle ik in moment 3 en exit-ticket vraag 1. Doel 2 in moment 1 en 2, de spoortabel (werkblad opdracht 1) en vraag 2. Doel 3 in moment 4 en vraag 3.
 -->
 
@@ -167,6 +170,7 @@ Klik 7: "Nu is het 500." Klik 8: "500 min 0 is 500, niet minder dan 500. De lamp
 Klik 11 en 12: "Is de knop ingedrukt? Ja. Noodstop, in dezelfde ronde."
 Benadruk: de pauze van 10 ms is geen probleem, want die is korter dan wat de knop nodig heeft. Een sleep is niet verboden, een LANGE sleep is het probleem.
 Bewust nog niet: wat als een taak zelf lang duurt (stap 3), drift van de klok (alleen verdieping), meer dan twee taken (opdracht 3).
+Ik loop de code regel voor regel na en noem de waarden hardop. Haakt iemand af, dan laat ik een leerling bij een nieuwe nu het verschil uitrekenen voordat ik klik. Verbinding: de code van één taak uit M2.3 is hier een lus met twee taken.
 wissel_lamp() en noodstop() staan hier als functie om de slide kort te houden. In de bestanden staan de paar regels zelf (display.set_pixel, pin1.write_digital); leerlingen kunnen ze als functie schrijven (D1.10).
 -->
 
@@ -212,6 +216,7 @@ clicks: 2
 <!--
 UITLEG stap 2 (0:22 tot 0:25). Dezelfde drie knopdrukken als net. Het programma is taken_2_klok.py. Klik 1 en 2.
 "Het programma slaapt nooit lang. Het kijkt elke 10 ms rond. De knop wordt binnen 10 ms gezien."
+Zeg waarop de klas let: het getal bij elke druk. Een leerling verklaart het verschil met de vorige tijdlijn.
 Laat de leerlingen de drie getallen lezen: 7, 5 en 3 ms. De metingen (donkere blokjes, 20 ms) zijn zo kort dat ze niemand hinderen.
 Vraag: "Waarom is de reactietijd nooit meer dan 30 ms?" De ronde duurt hooguit 10 ms plus een meting van 20 ms.
 -->
@@ -258,6 +263,7 @@ clicks: 2
 
 <!--
 UITLEG stap 3 (0:27 tot 0:29). Klik 1 en 2. Wijs de blokken aan: tijdens de lichtgroene stukken (750 ms wachten) kijkt het programma niet.
+Zeg waarop de klas let: de lichtgroene blokken. Een leerling verklaart het antwoord van de vorige slide.
 Eerste druk: 567 ms te laat. Tweede druk: helemaal gemist. Derde: net niet in een wachtblok, dus op tijd.
 Kijk ook naar de lamp: bij elke meting blijft hij een seconde in dezelfde stand in plaats van een halve. Het rapport zegt: tijd ertussen 500 tot 1000 ms.
 Zeg: "Niet de sensor is het probleem, maar dat wij op de sensor WACHTEN. De sensor doet zijn werk zelf. Wij kunnen intussen iets anders doen."
@@ -300,15 +306,17 @@ Minder dan 80% goed: terug naar slide 14 en het blok van 750 ms. Een rekenende t
 
 # Nu jij: eerst samen, dan alleen
 
-Opdracht 1 is een spoortabel. We doen er twee samen.
-
-- Basis: opdracht 1f, 2, 3a
-- Verdieping: opdracht 1f, 2, 4 beginnen
+- Basis: 1f, 2, 3a. Verdieping: 1f, 2, 4
+- Alleen, eerste twee minuten zonder hulp
+- Vast? Hulpkaart, buur, dan ik
+- Klaar? Opdracht 6
 
 <Timer :minuten="10" />
 
 <!--
 BEGELEIDE INOEFENING (0:32 tot 0:36) en ZELFSTANDIG WERKEN (0:36 tot 0:46).
+Ik zeg de zes punten: wat (de route; opdracht 1 deden we samen), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 6).
+Ik vraag naar de aanpak: "Hoe controleer je dat dit getal bij dit programma hoort?" en "Wat is je volgende stap?".
 Eerst opdracht 1: de spoortabel van de lamp. Ik doe 1a (nu 490, laatste 0: nee), we doen 1b samen (nu 500), 1c tot en met 1e doen ze zelf. Na 1d schrijft iedereen het nieuwe laatste_knipper op het wisbordje en steekt op.
 Alleen starten met zelfstandig werken als 1d bij ongeveer 80% goed is (laatste wordt 1000). Anders eerst 1d en 1e klassikaal.
 Eerst 1f (1 minuut). Basis: opdracht 2 (Python, 6 minuten met opstarten) en 3a (de drie stukjes code, 3 minuten); 3b en 3c zijn huiswerk. Verdieping: opdracht 2 (4 minuten, rapport lezen) en beginnen aan opdracht 4 (de trage sensor met toestanden, 5 minuten); de rest van 4 en opdracht 5 (rekenen aan de rondetijd) zijn huiswerk.
@@ -327,7 +335,7 @@ Micro:bit aanwezig? Opdracht 6 (extra): taken_2_klok.py op het bordje.
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1. Elke druk die korter is dan 2 seconden en tussen twee blikken valt (doel 1). 2. De lamp wisselt (600 is minstens 500) en laatste_knipper wordt 2600 (doel 2). 3. Onthoud het startmoment en de toestand bezig; kijk elke ronde of de 800 ms voorbij zijn, en lees dan pas (doel 3).
-Ik sorteer na de les op vraag 3. Dit is de laatste les van thema M; bij veel fouten geef ik taken_4_toestand.py als voorbeeld mee.
+Na de les noteer ik per vraag het percentage goed en fout. Dit is de laatste les van thema M; is minder dan 80% goed bij vraag 3, dan geef ik die leerlingen taken_4_toestand.py als voorbeeld mee.
 -->
 
 ---

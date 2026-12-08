@@ -16,9 +16,9 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. een dictionary met tekst als sleutels schrijven, en voorspellen wat `d[sleutel]` oplevert;
-2. met een toekenning `d[sleutel] = waarde` een waarde veranderen of een paar toevoegen, en voorspellen hoe de dictionary er daarna uitziet;
-3. uitleggen waardoor een `KeyError` ontstaat, en die voorkomen door eerst met `in` te vragen of de sleutel bestaat.
+1. een dictionary met tekst als sleutels **schrijven** en voorspellen wat `d[sleutel]` oplevert (toepassen). Je laat het zien door de uitvoer van `print(prijzen["thee"])` op te schrijven en door zelf een dictionary te schrijven;
+2. met een toekenning `d[sleutel] = waarde` een waarde of een paar **veranderen of toevoegen** (toepassen). Je laat het zien door op te schrijven hoe de dictionary er daarna uitziet;
+3. **uitleggen** waardoor een `KeyError` ontstaat (begrijpen). Je laat het zien door op te schrijven wat er misgaat bij `punten["Yara"]` en hoe `in` dat voorkomt.
 
 Waarom dit ertoe doet: heel veel gegevens zoek je op naam op en niet op index. De prijs van een product, het nummer van een contact, de punten van een speler. Met twee losse lijsten kan dat ook, maar dan kost opzoeken twee stappen en klopt er niets meer zodra één lijst verschuift. In een dictionary zit de waarde vast aan zijn naam. Bij de eindtermen B2 en C3 hoort ook de keuze: wanneer een lijst, wanneer een dictionary? Die keuze komt terug in het exit-ticket (vraag 3) en in opdracht 4.
 
@@ -45,6 +45,8 @@ Vaste woorden in deze les: dictionary, sleutel, waarde, paar. Op de slides is ee
 
 Optelling: 3 + 8 + 1 + 4 + 2 + 4 + 2 + 4 + 2 + 6 + 10 + 4 = 50 minuten.
 
+Het langste stuk uitleg achter elkaar is 4 minuten (slide 7, 9 en 11 apart). Na elk stuk volgt een controlemoment.
+
 Loopt de les uit: laat op slide 7 de tweede opzoeking (klik 3 en 4) weg en doe bij de begeleide inoefening 1b klassikaal in plaats van in tweetallen. Scheelt dat niet genoeg, dan kort ik het zelfstandig werken in tot zes minuten; havo maakt dan alleen opdracht 2 en neemt 3a en 3b mee als huiswerk, vwo maakt alleen opdracht 3. Stap 3 (slide 11 en 12) en het exit-ticket sla ik nooit over: zonder `in` lopen de programma's van D1.17 vast op de eerste typfout.
 
 ## Voorkennis activeren
@@ -56,13 +58,14 @@ namen = ["Sam", "Noor", "Daan", "Yara"]
 print(namen[2])
 ```
 
-Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
+Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op. Dit is een traceervraag: wie hier fout zit, is nog niet klaar om met sleutels te werken.
 
 - Goed antwoord: B (Daan).
 - Wie A (Noor) kiest, telt vanaf 1.
 - Wie C (Yara) kiest, telt vanaf 0 maar telt één te ver.
 - Wie D (een foutmelding) kiest, denkt dat index 2 niet bestaat of dat er een naam tussen de haken hoort.
 - Vervolgvraag, mondeling: "Welke index heeft Yara? Hoe weet je dat?" Index 3; je moet de lijst aflopen en tellen. Dat tellen is de eerste van de twee stappen op slide 3.
+- Tweede vraag, mondeling, uit S.1 (een eerdere unit): "In de puzzel van de wolf, de geit en de kool schreef je een toestand op, zoals `BWK | G`. Wat staat daar?" De boer, de wolf en de kool staan links van de rivier, de geit rechts. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Een vaste opschrijfwijze waarin je ziet wat bij wat hoort, heb ik straks nodig bij slide 3.
 
 Waar deze les op bouwt, nagelopen in de lessen zelf:
 
@@ -82,6 +85,10 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 2 | 9 | `d[sleutel] = waarde`: bestaat de sleutel, dan verandert de waarde; bestaat hij niet, dan komt er een paar bij | Geen paar weghalen (`del` staat in opdracht 7) |
 | 3 | 11 | Opzoeken met een sleutel die niet bestaat geeft een `KeyError`; met `in` vraag je eerst of de sleutel er is | Geen `.get()`, geen `try` |
 
+**Verbinding:** op slide 7 zet ik `namen[2]` uit D1.13 naast `cijfers["Daan"]`: dezelfde haken, maar een index tegenover een sleutel. Op slide 5 haal ik de vraag uit D1.15 terug: een telefoonnummer zoek je op naam.
+
+**Demo's (slide 3, 9 en 11).** De klas voorspelt eerst op het wisbordje. Op slide 3 let de klas op welk cijfer er na de klik staat en of er een foutmelding komt; op slide 9 op wat er met de laatjes gebeurt; op slide 11 op wat Python doet. Daarna verklaart een leerling het resultaat in eigen woorden: waarom het cijfer van Noor verschijnt, waarom de waarde wordt vervangen, waarom er een `KeyError` komt.
+
 Bewust niet in deze les: met een lus door een dictionary lopen (vwo, opdracht 6; D1.17 heeft het niet nodig, want daar loopt de lus over een lijst), `.keys()`, `.values()` en `.items()`, getallen als sleutel, en hoe een dictionary van binnen zo snel kan zoeken (de hashtabel, B2.6, alleen vwo).
 
 **Ontdekken (slide 3 tot en met 5, 8 minuten).**
@@ -95,6 +102,8 @@ Bewust niet in deze les: met een lus door een dictionary lopen (vwo, opdracht 6;
 Ik zeg tot slide 5 niets over dictionaries. Vragen die helpen: "Wat hoort bij wat?", "Waar staat dat het cijfer 5.5 van Daan is?" (nergens, alleen de index zegt het).
 
 ## Voordoen (hardop denken)
+
+Ik loop de code regel voor regel na en noem de waarden hardop. Haakt een leerling af (de voorspelling klopt niet), dan ga ik een klik terug en doe ik die stap nog eens met de laatjes op het bord.
 
 Op slide 7, 9 en 11 staat dezelfde dictionary `cijfers` als rij laatjes. Op elk laatje staat de sleutel, erin zit de waarde. Eén klik per denkstap.
 
@@ -135,7 +144,7 @@ Na klik 2 zeg ik het verschil met slide 9 hardop: "Toekennen aan een sleutel die
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. De voorspellingen op slide 3, 4 en 11 zijn geen controlemomenten: daar hoeft het antwoord nog niet goed te zijn.
+Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Na een vraag wacht ik minstens drie seconden en bij een mondelinge vraag kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort, voordat het zelfstandig werken begint. De voorspellingen op slide 3, 4 en 11 zijn geen controlemomenten: daar hoeft het antwoord nog niet goed te zijn.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -147,7 +156,7 @@ Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 **Begeleide inoefening (slide 13, 6 minuten), werkblad opdracht 1.** De dictionary `voorraad` van de kantine. Na elke stap schrijven de leerlingen op hoe de dictionary eruitziet.
 
 - 1a: ik teken de laatjes op het bord en vul in, de klas zegt voor (ik doe, jullie helpen). Bij elke regel de vraag: "Bestaat de sleutel al?"
-- 1b: in tweetallen (wij doen). Bij de regel met `appel` staat de dictionary links en rechts van de `=`: eerst rechts uitrekenen (12 - 1), dan bewaren.
+- 1b: in tweetallen (wij doen). Ik stel de tweetallen samen, met twee rollen: de een schrijft en zegt wat hij doet, de ander denkt mee en let op fouten. Ze wisselen bij 1c. Bij de regel met `appel` staat de dictionary links en rechts van de `=`: eerst rechts uitrekenen (12 - 1), dan bewaren.
 - 1c: alleen (jij doet). Daarna op het wisbordje de uitvoer.
 
 Wat de foute antwoorden betekenen:
@@ -169,16 +178,27 @@ Bij moment 2 beschrijft de dictionary voor het eerst één ding (een speler) in 
 
 **Slide 14, 10 minuten.** Alleen starten als moment 3 en 4 goed gingen. Anders doe ik 1c samen op het bord en kort ik het zelfstandig werken in; wat dan niet lukt, wordt huiswerk.
 
-| Opdracht | Inhoud | Havo | Vwo |
-| --- | --- | --- | --- |
-| 2 | Vijf korte voorspellingen op papier, met een `KeyError` door een hoofdletter | in de les | overslaan |
-| 3a, 3b | De kantine: een prijs opzoeken met `input`, met `in` ervoor; een product toevoegen | in de les | in de les |
-| 3c | Het totaal uitrekenen; hoofdletters opvangen | huiswerk | in de les als er tijd is, anders huiswerk |
-| 4 | Lijst of dictionary kiezen bij zes situaties | huiswerk | huiswerk |
-| 5a, 5b | Stemmen tellen met een dictionary: met de hand, dan op de computer | extra | in de les |
-| 5c | Waarom de `if` met `in` nodig is | extra | huiswerk |
-| 6 | Met `for` door een dictionary lopen: gemiddelde en hoogste (de recepten van D1.14) | overslaan | huiswerk |
-| 7 | Een overhoorprogramma | extra | extra |
+De instructie telt mee in de tien minuten en staat ook op de slide:
+
+- Wat: havo opdracht 2, dan 3a en 3b; vwo opdracht 3, dan 5a en 5b.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: tien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 7.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo |
+| --- | --- | --- | --- | --- |
+| 2 | vastzetting | Vijf korte voorspellingen op papier, met een `KeyError` door een hoofdletter | in de les | overslaan |
+| 3a, 3b | synthese | De kantine: een prijs opzoeken met `input`, met `in` ervoor; een product toevoegen | in de les | in de les |
+| 3c | synthese | Het totaal uitrekenen; hoofdletters opvangen | huiswerk | in de les als er tijd is, anders huiswerk |
+| 4 | verdieping | Lijst of dictionary kiezen bij zes situaties | huiswerk | huiswerk |
+| 5a, 5b | verdieping | Stemmen tellen met een dictionary: met de hand, dan op de computer | extra | in de les |
+| 5c | verdieping | Waarom de `if` met `in` nodig is | extra | huiswerk |
+| 6 | verdieping | Met `for` door een dictionary lopen: gemiddelde en hoogste (de recepten van D1.14) | overslaan | huiswerk |
+| 7 | synthese | Een overhoorprogramma | extra | extra |
+
+Wie bij moment 3 of 4 fout had, werkt de eerste minuten met mij aan de makkelijkste opdracht (havo 2a, vwo 3a) en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 en 3a vraag ik "Wat is je volgende stap?", bij 3b en 5 "Hoe controleer je dat?".
 
 Wat de leerling in tien minuten doet. Havo: vijf voorspellingen op papier (4 minuten), daarna 3a en 3b op de computer: twee regels overtypen, vier regels schrijven, twee keer testen, twee regels toevoegen (6 minuten). Vwo: 3a en 3b (5 minuten), daarna 5a met de hand en 5b overtypen en uitvoeren (5 minuten).
 
@@ -192,10 +212,10 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel 
 
 1. Hoe ziet `punten` er nu uit? (doel 1 en 2, antwoord: `{"Sam": 4, "Noor": 5, "Daan": 1}`)
 2. `punten["Yara"]` opzoeken: wat gaat er mis, en hoe voorkom je dat? (doel 3)
-3. De prijs per product: lijst of dictionary? (B2 en C3, antwoord: een dictionary, want je zoekt op de naam van het product)
+3. De prijs per product: lijst of dictionary? (eindtermen B2 en C3, antwoord: een dictionary, want je zoekt op de naam van het product)
 4. Wat snap je nog niet?
 
-Na de les sorteer ik de briefjes op vraag 1. Wie twee keer Sam opschrijft, denkt nog dat een toekenning altijd een paar toevoegt. Zijn dat er veel, dan teken ik bij de ophaalvraag van D1.17 de laatjes op het bord. Dat staat ook in de notities bij de titelslide van D1.17.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, twee keer Sam … %, anders … %. Vraag 2: `KeyError` met `in` … %, alleen `KeyError` … %, anders … %. Vraag 3: dictionary … %, lijst … %. Is minder dan 80% goed bij vraag 1, dan teken ik aan het begin van D1.17 bij de ophaalvraag de laatjes op het bord. Dat staat ook in de notities bij de titelslide van D1.17.
 
 Slide 16 is de vooruitblik: bij een naam hoort nu één waarde. Wat als je van elke leerling ook de klas wilt weten?
 
@@ -208,15 +228,21 @@ Slide 16 is de vooruitblik: bij een naam hoort nu één waarde. Wat als je van e
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een dictionary heeft indexen, net als een lijst | Schrijft `cijfers[0]`; antwoord D bij moment 1 | Slide 7: op het laatje staat een sleutel, geen nummer. Opdracht 2e |
-| Je krijgt de sleutel terug in plaats van de waarde | Antwoord B bij moment 1 | De twee vragen: "Welke sleutel?" "Wat zit erin?" |
-| Een toekenning voegt altijd een paar toe | Antwoord B bij moment 2; twee keer Sam bij het exit-ticket | Slide 9, klik 1 en 2: "Bestaat de sleutel al?" |
-| Een sleutel die er niet is, heeft de waarde 0 of niets | Antwoord B bij moment 3; voorspelling op slide 11 | Slide 11, klik 2: Python stopt met een `KeyError` |
-| Opzoeken maakt een sleutel aan, net als toekennen | Voorspelt een nieuw laatje op slide 11 | Het verschil hardop zeggen: toekennen mag, opzoeken niet |
-| `in` kijkt ook naar de waarden | Antwoord "ja" bij opdracht 2d | `in` vraagt: is dit een sleutel? Laatjes: je leest de labels, je kijkt niet in elk laatje |
-| Hoofdletters maken niet uit | `KeyError: 'belgië'` bij opdracht 2c; "Cola" bij opdracht 3 | Een sleutel moet teken voor teken gelijk zijn. Opdracht 3c |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Dictionary | dictionary | Een verzameling paren die je opzoekt met een sleutel | `{"Sam": 6.5, "Noor": 8.0}` | Een lijst, die zoek je op met een index |
+| Sleutel | sleutel | Het label waarmee je een waarde opzoekt, en dat maar één keer voorkomt | `"Daan"` in `cijfers["Daan"]` | Een index zoals `2` |
+| Waarde | waarde | Wat bij een sleutel hoort en wat je terugkrijgt als je opzoekt | `5.5` bij de sleutel `"Daan"` | De sleutel zelf |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een dictionary heeft indexen, net als een lijst | Schrijft `cijfers[0]`; antwoord D bij moment 1 | Op slide 7 `namen[2]` naast `cijfers["Daan"]` zetten | Slide 7: op het laatje staat een sleutel, geen nummer. Opdracht 2e | Hypothese |
+| Je krijgt de sleutel terug in plaats van de waarde | Antwoord B bij moment 1 | Bij elke opzoeking dezelfde twee vragen stellen | De twee vragen: "Welke sleutel?" "Wat zit erin?" | Hypothese |
+| Een toekenning voegt altijd een paar toe | Antwoord B bij moment 2; twee keer Sam bij het exit-ticket | Op slide 9 elke toekenning beginnen met "Bestaat de sleutel al?" | Slide 9, klik 1 en 2: "Bestaat de sleutel al?" | Hypothese |
+| Een sleutel die er niet is, heeft de waarde 0 of niets | Antwoord B bij moment 3; voorspelling op slide 11 | Eerst laten voorspellen (slide 11, klik 0) | Slide 11, klik 2: Python stopt met een `KeyError` | Hypothese |
+| Opzoeken maakt een sleutel aan, net als toekennen | Voorspelt een nieuw laatje op slide 11 | Het verschil tussen toekennen en opzoeken hardop zeggen | Het verschil nog eens zeggen: toekennen mag, opzoeken niet | Hypothese |
+| `in` kijkt ook naar de waarden | Antwoord "ja" bij opdracht 2d | Bij `in` steeds zeggen dat het om sleutels gaat | `in` vraagt: is dit een sleutel? Laatjes: je leest de labels, je kijkt niet in elk laatje | Hypothese |
+| Hoofdletters maken niet uit | `KeyError: 'belgië'` bij opdracht 2c; "Cola" bij opdracht 3 | Opdracht 2c vooraf laten voorspellen | Een sleutel moet teken voor teken gelijk zijn. Opdracht 3c | Hypothese |
 
 ## Materiaal
 
@@ -226,4 +252,4 @@ Slide 16 is de vooruitblik: bij een naam hoort nu één waarde. Wat als je van e
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 3, 5b, 6 en 7. Opdracht 1, 2, 4 en 5a zijn op papier.
 - De foutmeldingen op slide 11 en in de antwoorden zijn die van Python 3.11 en nieuwer (nagelopen met Python 3.13). De laatste regel, `KeyError: 'Finn'`, is in elke versie van Python 3 gelijk. Vanaf 3.11 staat er in de melding ook een regel met `~` en `^` onder het stuk code waar het misging; in 3.10 en ouder ontbreekt die regel. De `NameError` bij een sleutel zonder aanhalingstekens heeft vanaf 3.10 soms een suggestie erachter ("Did you mean ...?").
 - Python laat tekst in een geprinte dictionary zien met enkele aanhalingstekens: `{'Sam': 6.5}`. Dat betekent hetzelfde als dubbele. Het werkblad zegt dit ook.
-- Slide 3 gebruikt het eigen onderdeel `TweeLijsten` (twee lijsten die verschuiven), slide 7, 9 en 11 het eigen onderdeel `Ladekast` (een dictionary als rij laatjes, met de code van de stap, de uitvoer en de hardop-denkzin). Beide hangen alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.
+- Slide 3 gebruikt het eigen onderdeel `TweeLijsten` (twee lijsten die verschuiven), slide 7, 9 en 11 het eigen onderdeel `Ladekast` (een dictionary als rij laatjes, met de code van de stap, de uitvoer en de hardop-denkzin). Beide hangen alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld. Doel van de hulpmiddelen: `TweeLijsten` laat zien waarom een naam en zijn cijfer bij elkaar moeten horen (de ontdekking vóór doel 1); `Ladekast` dient doel 1 (slide 7), doel 2 (slide 9) en doel 3 (slide 11).

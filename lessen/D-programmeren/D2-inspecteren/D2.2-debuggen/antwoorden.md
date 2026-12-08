@@ -4,7 +4,7 @@ Alle programma's zijn uitgevoerd met Python 3.11, 3.12 en 3.13. De foutmeldingen
 
 ## Ontdekken
 
-**a.**
+**a.** (T1)
 
 | versie | komt `Som:` op het scherm? | komt er een foutmelding? | klopt de uitkomst? |
 | --- | --- | --- | --- |
@@ -41,17 +41,17 @@ Som: 9
 Gemiddelde: 3.0
 ```
 
-**b.** `Som: 9` en `Gemiddelde: 3.0`. `totaal` wordt elke ronde overschreven: 7, dan 5, dan 9. Na de lus zit het laatste cijfer erin. 9 gedeeld door 3 is 3.0.
+**b.** (T1) `Som: 9` en `Gemiddelde: 3.0`. `totaal` wordt elke ronde overschreven: 7, dan 5, dan 9. Na de lus zit het laatste cijfer erin. 9 gedeeld door 3 is 3.0.
 
-**c.** Versie 1. Python leest eerst het hele programma. Klopt één regel niet, dan wordt er niets uitgevoerd.
+**c.** (T1) Versie 1. Python leest eerst het hele programma. Klopt één regel niet, dan wordt er niets uitgevoerd.
 
-**d.** Eigen antwoord met een reden. Het antwoord waar de les naartoe werkt: versie 3. Bij 1 en 2 zegt Python dat er iets mis is en op welke regel. Bij 3 krijg je een antwoord dat er gewoon uitziet. Je merkt het alleen als je zelf weet wat eruit moet komen.
+**d.** (I) Eigen antwoord met een reden. Het antwoord waar de les naartoe werkt: versie 3. Bij 1 en 2 zegt Python dat er iets mis is en op welke regel. Bij 3 krijg je een antwoord dat er gewoon uitziet. Je merkt het alleen als je zelf weet wat eruit moet komen.
 
 ## Opdracht 1
 
-**a.** 10 + 30 + 20 = 60. Het duurste artikel is 30, de helft daarvan is 15. Verwacht: 60 − 15 = `45.0`. Gekregen: `30`.
+**a.** (T1) 10 + 30 + 20 = 60. Het duurste artikel is 30, de helft daarvan is 15. Verwacht: 60 − 15 = `45.0`. Gekregen: `30`.
 
-**b.**
+**b.** (T1)
 
 | print | laat zien | wat ik verwacht | klopt het? |
 | --- | --- | --- | --- |
@@ -59,11 +59,11 @@ Gemiddelde: 3.0
 | `print(duurste)` na regel 8 | `30` | 30 | ja |
 | `print(korting)` na regel 9 | `15.0` | 15.0 | ja |
 
-**c.** Regel 1 tot en met 9 zijn bewezen goed. Alleen regel 10 is over: daar zit de fout.
+**c.** (T1) Regel 1 tot en met 9 zijn bewezen goed. Alleen regel 10 is over: daar zit de fout.
 
-**d.** Bijvoorbeeld: "Regel 10 trekt de hele prijs van het duurste artikel af, want er staat `duurste` waar `korting` moet staan. Daardoor is het duurste artikel gratis."
+**d.** (T1) Bijvoorbeeld: "Regel 10 trekt de hele prijs van het duurste artikel af, want er staat `duurste` waar `korting` moet staan. Daardoor is het duurste artikel gratis."
 
-**e.** `    return totaal - korting`. Voor `[10, 30, 20]` print het programma nu `45.0`. Voor `[40, 10]`: totaal 50, het duurste is 40, de korting 20, dus `30.0`.
+**e.** (T1) `    return totaal - korting`. Voor `[10, 30, 20]` print het programma nu `45.0`. Voor `[40, 10]`: totaal 50, het duurste is 40, de korting 20, dus `30.0`.
 
 Veelgemaakte fouten:
 
@@ -73,7 +73,7 @@ Veelgemaakte fouten:
 
 ## Opdracht 2
 
-**a.**
+**a.** (T1)
 
 | | soort | waarom |
 | --- | --- | --- |
@@ -84,23 +84,23 @@ Veelgemaakte fouten:
 | 5 | D | geen melding; het programma doet wat er staat, en dat is niet wat de schrijver bedoelde |
 | 6 | U | drie namen zijn al geprint, daarna stopt het met een melding |
 
-**b.** Bij 3 en 5. Daar is geen melding die een regelnummer geeft: je moet zelf zoeken waar het misgaat. Bij 1, 2, 4 en 6 begin je bij de melding.
+**b.** (T2) Bij 3 en 5. Daar is geen melding die een regelnummer geeft: je moet zelf zoeken waar het misgaat. Bij 1, 2, 4 en 6 begin je bij de melding.
 
-**c.** `121` (of `121.0`): 100 plus 21% van 100.
+**c.** (T1) `121` (of `121.0`): 100 plus 21% van 100.
 
 ## Opdracht 3
 
-**a.** Een uitvoeringsfout. Er staat `brood 2.5` boven de melding: de eerste ronde van de lus is gewoon uitgevoerd.
+**a.** (T1) Een uitvoeringsfout. Er staat `brood 2.5` boven de melding: de eerste ronde van de lus is gewoon uitgevoerd.
 
-**b.** De sleutel `'melk'` staat niet in de dictionary. Er is geen prijs voor melk.
+**b.** (T1) De sleutel `'melk'` staat niet in de dictionary. Er is geen prijs voor melk.
 
-**c.** Op regel 2, in de functie `zoek_prijs` (het onderste blok).
+**c.** (T1) Op regel 2, in de functie `zoek_prijs` (het onderste blok).
 
-**d.** Regel 6, in `toon_bon`. Die functie is aangeroepen op regel 9, in het hoofdprogramma (`<module>`).
+**d.** (T1) Regel 6, in `toon_bon`. Die functie is aangeroepen op regel 9, in het hoofdprogramma (`<module>`).
 
-**e.** Nee, regel 2 is een goede regel: hij zoekt een prijs op. De oorzaak zit in de gegevens van regel 8 en 9: in het mandje zit een product waar geen prijs voor is. Wie zegt dat `zoek_prijs` eerst had moeten controleren of het product bestaat, heeft ook een punt.
+**e.** (T2) Nee, regel 2 is een goede regel: hij zoekt een prijs op. De oorzaak zit in de gegevens van regel 8 en 9: in het mandje zit een product waar geen prijs voor is. Wie zegt dat `zoek_prijs` eerst had moeten controleren of het product bestaat, heeft ook een punt.
 
-**f.** Twee goede manieren:
+**f.** (T2) Twee goede manieren:
 
 - De prijs toevoegen: `prijzen = {"brood": 2.5, "kaas": 6.0, "melk": 1.2}`.
 - Eerst vragen of de sleutel bestaat (D1.16), bijvoorbeeld in `toon_bon`:
@@ -115,21 +115,21 @@ Veelgemaakte fouten:
 
 ## Opdracht 4
 
-**a.** Van de cijfers 7, 4, 8 en 6 zijn er drie voldoende. Drie van de vier is 75 procent.
+**a.** (T1) Van de cijfers 7, 4, 8 en 6 zijn er drie voldoende. Drie van de vier is 75 procent.
 
 | | verwacht | gekregen |
 | --- | --- | --- |
 | eerste regel | `3 voldoendes` | `1 voldoendes` |
 | tweede regel | `75.0 procent` | `25.0 procent` |
 
-**b.** Voorbeeld van een logboek:
+**b.** (T2) Voorbeeld van een logboek:
 
 | waar zet ik de print? | wat verwacht ik? | wat krijg ik? | wat weet ik nu? |
 | --- | --- | --- | --- |
 | de uitvoer zelf: `print(voldoendes, ...)` | 3 | 1 | `tel_voldoendes` geeft al het verkeerde getal. 1 van de 4 is wel 25 procent: `percentage` is goed |
 | `print(cijfer, aantal)` als eerste regel in de lus | vier regels: `7 0`, `4 1`, `8 1`, `6 2` | één regel: `7 0` | de lus doet maar één ronde |
 
-**c.** Vermoeden: "De functie stopt na het eerste cijfer, want `return` staat ingesprongen in de lus." Herstel: `return aantal` één stap terug, gelijk met `for`:
+**c.** (T2) Vermoeden: "De functie stopt na het eerste cijfer, want `return` staat ingesprongen in de lus." Herstel: `return aantal` één stap terug, gelijk met `for`:
 
 ```python
 def tel_voldoendes(cijfers):
@@ -142,9 +142,9 @@ def tel_voldoendes(cijfers):
 
 Opnieuw testen met `[7, 4, 8, 6]`: `3 voldoendes` en `75.0 procent`.
 
-**d.** Verwacht: een 5,5 is voldoende, dus 2 voldoendes. Gekregen: `1 voldoendes` en `33.33333333333333 procent`. De tweede fout: `cijfer > 5.5` moet `cijfer >= 5.5` zijn. Daarna: `2 voldoendes` en `66.66666666666666 procent`.
+**d.** (I) Verwacht: een 5,5 is voldoende, dus 2 voldoendes. Gekregen: `1 voldoendes` en `33.33333333333333 procent`. De tweede fout: `cijfer > 5.5` moet `cijfer >= 5.5` zijn. Daarna: `2 voldoendes` en `66.66666666666666 procent`.
 
-**e.** In `[7, 4, 8, 6]` zit geen 5,5. Voor alle andere cijfers geven `>` en `>=` hetzelfde antwoord. De fout zit precies op de grens, en die was niet getest. Volgende les (D2.3) gaat over het kiezen van zulke invoer.
+**e.** (I) In `[7, 4, 8, 6]` zit geen 5,5. Voor alle andere cijfers geven `>` en `>=` hetzelfde antwoord. De fout zit precies op de grens, en die was niet getest. Volgende les (D2.3) gaat over het kiezen van zulke invoer.
 
 Veelgemaakte fouten:
 
@@ -153,7 +153,7 @@ Veelgemaakte fouten:
 
 ## Opdracht 5
 
-**a.**
+**a.** (T2)
 
 | nummer | soort fout | hoe merkte je hem? | regel | wat heb je veranderd? |
 | --- | --- | --- | --- | --- |
@@ -163,13 +163,13 @@ Veelgemaakte fouten:
 
 De melding bij fout 2 heeft twee blokken: regel 15 (de aanroep) en regel 5 (waar het stukging).
 
-**b.** Een syntaxfout houdt het hele programma tegen: de andere twee krijg je pas te zien als hij weg is. Een uitvoeringsfout stopt het programma voordat je de uitkomst kunt nalezen. De denkfout zie je pas als het programma tot het eind loopt.
+**b.** (I) Een syntaxfout houdt het hele programma tegen: de andere twee krijg je pas te zien als hij weg is. Een uitvoeringsfout stopt het programma voordat je de uitkomst kunt nalezen. De denkfout zie je pas als het programma tot het eind loopt.
 
-**c.** Bij positieve getallen is elk getal groter dan 0. Het eerste getal vervangt de 0 dus meteen, en de uitkomst klopt (25). Alleen als alle getallen negatief zijn, blijft de 0 staan.
+**c.** (I) Bij positieve getallen is elk getal groter dan 0. Het eerste getal vervangt de 0 dus meteen, en de uitkomst klopt (25). Alleen als alle getallen negatief zijn, blijft de 0 staan.
 
 ## Opdracht 6
 
-Eigen werk. Goede verstopplekken: de startwaarde van `totaal`, het teken in `totaal + cijfer`, of het teken in `totaal / len(cijfers)`. Let bij het nabespreken op het logboek: is er bij elke print vooraf een verwachting opgeschreven?
+(I) Eigen werk. Goede verstopplekken: de startwaarde van `totaal`, het teken in `totaal + cijfer`, of het teken in `totaal / len(cijfers)`. Let bij het nabespreken op het logboek: is er bij elke print vooraf een verwachting opgeschreven?
 
 ## Controlevragen op de slides
 
@@ -202,8 +202,6 @@ spelers = [{"naam": "Sam"}, {"naam": "Noor"}, {"naam": "Daan"}]
 toon_score(spelers)
 ```
 
-1. Een uitvoeringsfout. Het programma was gestart: de melding noemt de aanroepen die al bezig waren.
-2. Regel 9, in `toon_score` (het onderste blok). Regel 12 is de aanroep die erheen leidde.
-3. Naspelen: de fout opnieuw maken met een kleine, vaste invoer waarvan je de uitkomst zelf kunt uitrekenen. Daarna inperken met een print halverwege.
-
-Veelgemaakte fouten: bij 1 "syntaxfout, want er is een melding"; bij 2 "regel 12" (het eerste regelnummer van boven); bij 3 "de code doorlezen" of "iets veranderen en kijken of het werkt".
+1. (T1, doel 1) Een uitvoeringsfout. Het programma was gestart: de melding noemt de aanroepen die al bezig waren. Veelgemaakte fout: "syntaxfout, want er is een melding".
+2. (T1, doel 2) Regel 9, in `toon_score` (het onderste blok). Regel 12 is de aanroep die erheen leidde. Veelgemaakte fout: "regel 12" (het eerste regelnummer van boven).
+3. (T2, doel 3) Naspelen: de fout opnieuw maken met een kleine, vaste invoer waarvan je de uitkomst zelf kunt uitrekenen. Daarna inperken met een print halverwege. Veelgemaakte fouten: "de code doorlezen" of "iets veranderen en kijken of het werkt".

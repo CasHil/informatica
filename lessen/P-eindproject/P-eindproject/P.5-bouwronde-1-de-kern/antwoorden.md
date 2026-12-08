@@ -4,11 +4,11 @@ De code is uitgevoerd met Python 3.13. Het voorbeeld is de aanwezigheidslijst vo
 
 ## Opdracht 1: drie vakjes
 
-Er is geen goed of fout; het antwoord is een gesprek. De dunste lijn is de kolom van één eis (bijvoorbeeld M1: scherm, logica en gegevens). Een groep die een rij koos (bijvoorbeeld alle gegevens) heeft na ronde 1 niets dat een gebruiker kan proberen. Vraag: "Wat kan Noor na ronde 1 proberen?" en laat de groep zelf bedenken of de keuze past.
+(I) Er is geen goed of fout; het antwoord is een gesprek. De dunste lijn is de kolom van één eis (bijvoorbeeld M1: scherm, logica en gegevens). Een groep die een rij koos (bijvoorbeeld alle gegevens) heeft na ronde 1 niets dat een gebruiker kan proberen. Vraag: "Wat kan Noor na ronde 1 proberen?" en laat de groep zelf bedenken of de keuze past.
 
 ## Opdracht 2: stand-up
 
-Voorbeeld van drie goede zinnen:
+(T1) Voorbeeld van drie goede zinnen:
 
 1. "Vorige les heb ik `percentage()` afgemaakt en getest met twee spelers."
 2. "Nu maak ik `toon_percentages()` voor het scherm."
@@ -18,7 +18,7 @@ Niet goed: "Het ging goed", "ik werk aan het scherm" (geen vorige les, geen blok
 
 ## Opdracht 3: de dunste lijn
 
-Voorbeeld voor de aanwezigheidslijst, eis M1, acceptatiecriterium "Mila met 8 van 10 trainingen toont 80%":
+(T2) Voorbeeld voor de aanwezigheidslijst, eis M1, acceptatiecriterium "Mila met 8 van 10 trainingen toont 80%":
 
 | Onderdeel | Functie of onderdeel | Eigenaar | Voorlopige versie | Echt klaar als |
 | --- | --- | --- | --- | --- |
@@ -31,7 +31,7 @@ Waar ik op let: de dunste lijn is één eis, geen onderdeel; elke rij heeft éé
 
 ## Opdracht 4: het delen
 
-In een terminal, na één keer `git clone <adres>`:
+(T1) In een terminal, na één keer `git clone <adres>`:
 
 ```
 git pull
@@ -48,7 +48,7 @@ git push
 
 ## Opdracht 5: het geraamte
 
-Het geraamte van de aanwezigheidslijst, vier bestanden. Uitvoer van `python3 hoofd.py`:
+(T2) Het geraamte van de aanwezigheidslijst, vier bestanden. Uitvoer van `python3 hoofd.py`:
 
 ```
 Mila 0%
@@ -76,7 +76,7 @@ Veelgemaakte fouten:
 
 ## Opdracht 6: de eigen functie echt maken
 
-Voor `percentage` in het voorbeeld, na het echt maken:
+(T2) Voor `percentage` in het voorbeeld, na het echt maken:
 
 ```python
 def percentage(speler):
@@ -108,7 +108,7 @@ Niet in deze les: een speler zonder trainingen (0 van 0) geeft `ZeroDivisionErro
 
 ## Opdracht 7: is de kern klaar?
 
-Voorbeeld: criterium "Mila met 8 van 10 trainingen toont 80%". Daan voert `hoofd.py` uit, ziet `Mila 80%` en `Joep 50%`, en leest het criterium: het slaagt. Het bord: de taken van M1 staan in Klaar. Een groep die zelf controleert wat zij zelf bouwde, doet het niet goed; de controle is voor iemand anders.
+(T1) Voorbeeld: criterium "Mila met 8 van 10 trainingen toont 80%". Daan voert `hoofd.py` uit, ziet `Mila 80%` en `Joep 50%`, en leest het criterium: het slaagt. Het bord: de taken van M1 staan in Klaar. Een groep die zelf controleert wat zij zelf bouwde, doet het niet goed; de controle is voor iemand anders.
 
 **Wat ik zie bij het afteken-punt:**
 
@@ -119,19 +119,18 @@ Voorbeeld: criterium "Mila met 8 van 10 trainingen toont 80%". Daan voert `hoofd
 
 ## Opdracht 8 (vwo)
 
-a. Voor het voorbeeld: `hoofd.py` importeert `gegevens` en `scherm`; `scherm.py` importeert `logica`; `logica.py` en `gegevens.py` importeren niets; `tests.py` importeert `gegevens` en `logica`.
+**a.** (T2) Voor het voorbeeld: `hoofd.py` importeert `gegevens` en `scherm`; `scherm.py` importeert `logica`; `logica.py` en `gegevens.py` importeren niets; `tests.py` importeert `gegevens` en `logica`.
 
-b. Ja: scherm roept logica aan, logica leest wat het krijgt, gegevens staan los. Het is dezelfde gedachte als bij de onderdelen van E1: elk onderdeel kent alleen het onderdeel onder zich.
+**b.** (T2) Ja: scherm roept logica aan, logica leest wat het krijgt, gegevens staan los. Het is dezelfde gedachte als bij de onderdelen van E1: elk onderdeel kent alleen het onderdeel onder zich.
 
-c. Python laat het toe (in het voorbeeld werkt het nog, omdat `logica.py` de functies van `scherm.py` niet gebruikt bij het inladen), maar de logica hangt dan af van het scherm. Je kunt `logica.py` niet testen of hergebruiken zonder het scherm; als je later een ander scherm maakt (bijvoorbeeld een webpagina), moet je ook de logica veranderen. En bij `from scherm import ...` in beide bestanden krijg je een foutmelding over een circulaire import. Elk antwoord dat "testen" of "ander scherm" noemt, is goed.
+**c.** (I) Python laat het toe (in het voorbeeld werkt het nog, omdat `logica.py` de functies van `scherm.py` niet gebruikt bij het inladen), maar de logica hangt dan af van het scherm. Je kunt `logica.py` niet testen of hergebruiken zonder het scherm; als je later een ander scherm maakt (bijvoorbeeld een webpagina), moet je ook de logica veranderen. En bij `from scherm import ...` in beide bestanden krijg je een foutmelding over een circulaire import. Elk antwoord dat "testen" of "ander scherm" noemt, is goed.
 
 ## Exit-ticket
 
-1. Eén eis (bijvoorbeeld M1), de onderdelen die hij raakt (scherm, logica, gegevens) en wat nog voorlopig is. Fout: een onderdeel, of alle eisen.
-2. Nee. De kern is klaar als het criterium slaagt. De groep zoekt het zoekgebied: wat is nieuw sinds het laatst werkte? Zo nodig de vijf stappen van D2.2: naspelen, inperken, vermoeden, herstellen, opnieuw testen.
-3. Drie zinnen: vorige les, nu, blokkade. Zie opdracht 2.
-
-Veel gemaakte fouten bij vraag 1: "de logica" (een onderdeel) of "alle moet-eisen" (te breed). Bij vraag 2: "ja, want het werkt bij mij" (zelf gecontroleerd).
+1. (T2) Doel 1. Eén eis (bijvoorbeeld M1), de onderdelen die hij raakt (scherm, logica, gegevens) en wat nog voorlopig is. Veelgemaakte fouten: "de logica" (een onderdeel) of "alle moet-eisen" (te breed).
+2. (I) Doel 2. Nee. De kern is klaar als het criterium slaagt. De groep zoekt het zoekgebied: wat is nieuw sinds het laatst werkte? Zo nodig de vijf stappen van D2.2: naspelen, inperken, vermoeden, herstellen, opnieuw testen. Veelgemaakte fouten: "ja, want het werkt bij mij" (zelf gecontroleerd) en "nee, nog even mooier maken" (verwart af met mooi).
+3. (T1) Doel 3. Drie zinnen: vorige les, nu, blokkade. Zie opdracht 2. Veelgemaakte fouten: "het gaat goed" (geen inhoud) en "ik werk aan het scherm" (geen vorige les, geen blokkade).
+4. Wat snap je nog niet? Geen doel en geen label; ik lees het en noteer wat vaker voorkomt.
 
 ## Mijn lijst na de les
 

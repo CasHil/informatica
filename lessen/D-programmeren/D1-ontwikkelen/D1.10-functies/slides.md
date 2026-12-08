@@ -36,6 +36,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.8: wat ingesprongen staat, hoort bij 
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is B: drie keer Hoi, één keer Doei.
 Wie C kiest, denkt dat print("Doei") ook bij de lus hoort: wijs het inspringen aan. Wie A kiest, vergeet de laatste regel.
+Ophaalvraag uit S.2, mondeling, beurt willekeurig: "In S.2 schreef je herhaal 4 keer in plaats van een rij losse regels. Wat won je daarmee?" Korter, en je past het op één plek aan.
 Brug: "Inspringen zegt wat bij elkaar hoort. Dat heb ik vandaag weer nodig. En een lus herhaalt iets direct achter elkaar. Wat als de herhaling verspreid door het programma zit?"
 -->
 
@@ -90,9 +91,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een eigen functie maken en aanroepen
-- Voorspellen in welke volgorde de regels draaien
-- Kopieerwerk vervangen door een functie
+- Schrijven: een functie definiëren en aanroepen
+- Voorspellen: volgorde en uitvoer van de regels
+- Uitleggen: functie tegenover kopiëren
 
 </Stagger>
 
@@ -147,6 +148,7 @@ const stappenA = [
 <!--
 UITLEG stap 1 (0:14 tot 0:16). Eén nieuw idee: een functie definiëren is een recept opschrijven, niet koken.
 Klik 1: "Ik lees def. Ik onthoud: de naam refrein hoort bij dit blok. Rechts zie je dat ik de naam nu ken. Op het scherm komt niets."
+De klas let op wanneer er iets op het scherm komt. Een leerling verklaart waarom refrein nog niets print.
 Klik 2: "Het blok sla ik over. Ik ga verder bij de eerste regel die weer tegen de kantlijn staat. Start."
 Vraag: "Het refrein is nooit geprint. Wat moet ik doen om het wel te laten printen?" De naam noemen. Dat is de volgende stap.
 Bewust nog niet: iets tussen de haakjes (D1.11), iets teruggeven (D1.11).
@@ -187,7 +189,7 @@ const stappenB = [
 <!--
 UITLEG stap 2 en VOORDOEN, hardop denken (0:16 tot 0:21). Eén nieuw idee: de naam met haakjes is een aanroep. Python springt naar het blok, voert het uit en komt terug op de plek waar hij was.
 Ik speel de computer. Eén klik per denkstap, de zinnen staan in het lesplan. Voor klik 3 vraag ik: "Welke regel komt hierna?" Voor klik 6: "Het blok is op. Waar ga ik nu heen?"
-De gele regel met de pijl is de bladwijzer: daar ga ik verder als de functie klaar is.
+De gele regel met de pijl is de bladwijzer: daar ga ik verder als de functie klaar is. De klas let op de bladwijzer. Een leerling verklaart waarom ik na het blok weer bij die regel uitkom.
 Vanaf klik 8 zegt de klas de regelnummers voor. Ik zeg steeds dezelfde drie zinnen: "Is dit een aanroep?" "Bladwijzer leggen en springen." "Blok op, terug naar de bladwijzer."
 Benoem: de haakjes horen erbij. Zonder haakjes gebeurt er niets.
 -->
@@ -285,14 +287,17 @@ Minder dan 80% goed: 1c samen op het bord, daarna pas zelfstandig werken.
 
 # Nu jij: werk verder op het werkblad
 
-- Havo: opdracht 2 en 3
-- Vwo: opdracht 3 en 5
+- Havo 2, 3. Vwo 3, 5
+- Alleen; eerste twee minuten geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
 - Klaar? Opdracht 7
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Alleen starten als controle 4 goed ging.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Wie bij controle 4 fout had, werkt eerst met mij aan opdracht 1b. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Opdracht 2 en 3 zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Veel gezien: de haakjes vergeten bij de aanroep (er gebeurt dan niets), de dubbele punt vergeten na def, de aanroep per ongeluk ingesprongen zodat hij in het blok van de functie staat.
 In deze tijd teken ik ook de programma's uit D1.9 af die nog open staan.

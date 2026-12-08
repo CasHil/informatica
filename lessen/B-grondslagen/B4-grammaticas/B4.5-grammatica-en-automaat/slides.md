@@ -36,6 +36,7 @@ Goed: A (aab). S ⇒ aS ⇒ aaS ⇒ aab. Elke keer dat je de eerste regel gebrui
 Wie B, C of D kiest, zet de b niet aan het eind: de enige regel die S laat verdwijnen is S → b, dus b komt altijd laatste.
 Zeg erbij: hoofdletters zijn nonterminals, kleine letters zijn terminals (B4.1). Nieuw vandaag: een nonterminal is één letter (S in plaats van een woord als SOM) en de symbolen staan zonder spaties aan elkaar. Dat blijft zo de hele les.
 Vervolgvraag: "Welke taal is dit?" Nul of meer a's en dan één b. "En als patroon?" a*b (B4.4).
+Tweede ophaalvraag, mondeling, uit B3.5 (een eerdere unit): "Welke taal kan een eindige automaat niet herkennen, en waarom niet?" Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Goed: evenveel a's als b's, want een eindige automaat heeft een eindig geheugen en kan niet onbegrensd tellen. Een tweede leerling zegt het in eigen woorden na. Ik heb dit straks nodig bij slide 8.
 -->
 
 ---
@@ -79,15 +80,17 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een automaat opschrijven als grammatica
-- Uitleggen wat een grammatica extra kan
-- Kiezen welke beschrijving bij een taal past
+- Omzetten: automaat naar grammatica en terug
+- Uitleggen: wat een grammatica extra kan
+- Kiezen: welke beschrijving past, met reden
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). De doelen komen na de ontdekking: ze hebben zelf gezien dat regel en pijl bij elkaar horen.
 Waarom dit ertoe doet: in B3.5 zagen we dat een eindige automaat iets niet kan. Hier kijken we welk gereedschap dat dan wel kan, en wanneer je dat nodig hebt: haakjes in een som, tags in een webpagina, blokken in Python.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
+Doel 1 controleer ik met controle 1 en 4, doel 2 met controle 2, doel 3 met controle 3. Alles komt terug op het exit-ticket.
 -->
 
 ---
@@ -120,6 +123,8 @@ import { pijlRegel, eindRegel, startRegel } from './components/automaten'
 
 <!--
 UITLEG stap 1 (0:12 tot 0:16). Eén nieuw idee: de vertaalregels tussen grammatica en automaat. Elke klik één regel; eerst vraag ik "wat verwacht je?".
+De klas voorspelt per klik wat de regel wordt en let op wat links en rechts van de pijl staat. Een leerling verklaart waarom A → ε een eindtoestand maakt.
+Verbinding: de regels en de tekening zijn twee weergaven van dezelfde automaat.
 Hardop denken: "Klik 1: A → aB. Links van de pijl staat waar ik vandaan kom, rechts wat ik lees en waar ik heen ga. Een a lezen en dan B: een pijl van A naar B met a. Klik 2: A → ε. Er komt niets meer: het woord mag hier stoppen. Dus A is een eindtoestand. Klik 3: S is het startsymbool. Daar begint de afleiding, dus daar begint de automaat."
 Let op wat eruit komt: alles wat de automaat leest, staat in de regels. Een regel die nog iets achter de nonterminal zet (zoals A → aBb) heeft geen pijl; dat komt in stap 2.
 Bewust nog niet erbij: regels met twee hulpsymbolen, en de omzetting van een regel naar meerdere pijlen.
@@ -155,6 +160,7 @@ Klik 1: "S → aSb. S wordt a, dan S, dan b. Let op: S staat nu in het midden, m
 Klik 2: "Nog een keer op de S in het midden. Links nu aa, rechts bb. S blijft in het midden."
 Klik 3: "En nog een keer. Drie a's links, drie b's rechts. Elke keer komen er een a en een b bij, tegelijk, aan weerszijden."
 Klik 4: "Nu S → ε: S verdwijnt. Wat overblijft, is aaabbb."
+De klas let op waar S blijft staan en wat er links en rechts bij komt. Een leerling verklaart waarom elke a samen met een b komt.
 Daarna zeg ik het verband met B3.5 hardop: "De automaat kon dit niet: tellen zonder grens past niet in een eindig aantal toestanden. De grammatica hoeft niet te tellen. Het zit in de regel: elke a komt samen met een b. En je mag de regel zo vaak toepassen als je wilt: er is geen grens."
 Haal B4.1 op: "In opdracht 6 schreven jullie zelf S → a b | a S b. Dit is die regel; met S → ε hoort ook het lege woord erbij."
 Bewust nog niet erbij: de ontleedboom (B4.2), en een bewijs dat geen enkele automaat dit kan (dat hebben we in B3.5 gezien).
@@ -251,15 +257,23 @@ Fouten: de richting omgedraaid (T → Sa), de ε-regel vergeten, of de lus (S �
 
 # Nu jij: werk zelfstandig verder op het werkblad
 
-- Basis: opdracht 2, 3 en 5
-- Verdieping: opdracht 2, 4 en 5
-- Klaar? Opdracht 6
+- Basis: opdracht 2, 3, 5
+- Verdieping: opdracht 2, 4, 5
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 6.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Start alleen als controle 3 en 4 goed gingen; anders doe ik eerst opdracht 1c en 1d klassikaal en kort ik de tijd in tot 7 minuten.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Alles kan op papier; er is geen computer nodig.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 1c en 1d. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Alles kan op papier; er is geen computer nodig.
 Huiswerk basis: opdracht 4 en de rest van 5. Huiswerk verdieping: opdracht 6 en de rest van 5.
 -->
 
@@ -273,9 +287,10 @@ Huiswerk basis: opdracht 4 en de rest van 5. Huiswerk verdieping: opdracht 6 en 
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+Vraag 1: doel 1 (omzetten). Vraag 2: doel 2 en 3 (uitleggen en kiezen).
 Antwoord 1 (doel 1): S → aA, A → bA, A → ε. Fout: de ε-regel vergeten (A is dan geen eindtoestand), of de richting omgedraaid.
 Antwoord 2 (doel 2 en 3): grammatica. Hoe diep je in haakjes zit, kan elk getal zijn; een eindige automaat heeft een eindig geheugen. Een regel zoals S → (S)S doet het wel. Goed als de leerling "onbegrensd" of "geen grens" noemt.
-Ik sorteer de briefjes na de les op vraag 2. Wie "te lang" noemt in plaats van "geen grens", krijgt het briefje terug met de vraag erbij: "Hoe lang is een postcode, en heeft die een automaat?"
+Na de les noteer ik per antwoord het percentage. Wie "te lang" noemt in plaats van "geen grens", krijgt het briefje terug met de vraag erbij: "Hoe lang is een postcode, en heeft die een automaat?"
 -->
 
 ---

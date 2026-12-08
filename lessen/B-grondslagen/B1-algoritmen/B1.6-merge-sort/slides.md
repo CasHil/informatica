@@ -31,6 +31,7 @@ Het maakt niet uit welke rij. Schrijf de letter op je wisbordje.
 VOORKENNIS (0:00 tot 0:04). Ophalen uit B1.5. Iedereen schrijft, tegelijk omhoog, dan klikken.
 Goed is C: 7 + 6 + 5 + 4 + 3 + 2 + 1 = 28.
 Wie A kiest, denkt aan insertion sort op een gesorteerde rij. Wie B kiest, telt één vergelijking per getal. Wie D kiest, vergelijkt alles met alles.
+Mondeling, uit D1.7, een traceervraag: i = 0, j = 5, dan while i < j met i = i + 1 en j = j - 1 erin. "Welke waarden hebben i en j als de lus stopt?" i is 3 en j is 2. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Wie i 2 en j 3 zegt, stopt een ronde te vroeg.
 Vervolgvraag: "En insertion sort op een omgekeerde rij?" Ook 28. "Vandaag: kan het met veel minder?"
 -->
 
@@ -88,14 +89,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Twee gesorteerde rijen samenvoegen
-- Merge sort met de hand uitvoeren
-- De samenvoegstap in Python lezen en aanvullen
+- Samenvoegen: schrijf uitkomst en vergelijkingen
+- Uitvoeren: schrijf alle rijtjes op
+- Voorspellen: wat één lusronde doet
 
 </Stagger>
 
 <!--
-DOELEN (0:10 tot 0:11). Waarom dit ertoe doet: selection sort en insertion sort doen in het ergste geval 28 vergelijkingen voor 8 getallen. Vandaag leren we er een die met hoogstens 17 toekomt. Hoe langer de rij, hoe groter het verschil.
+DOELEN (0:10 tot 0:11). Per doel een werkwoord en hoe je het laat zien: ik kom er bij de controle en het exit-ticket op terug. Waarom dit ertoe doet: selection sort en insertion sort doen in het ergste geval 28 vergelijkingen voor 8 getallen. Vandaag leren we er een die met hoogstens 17 toekomt. Hoe langer de rij, hoe groter het verschil.
 Vwo leest daarnaast de recursieve functie, in het werkblad.
 -->
 
@@ -109,7 +110,7 @@ clicks: 8
 
 <!--
 VOORDOEN, hardop denken (0:11 tot 0:15). Elke stap twee zinnen: "Welke twee getallen wijzen i en j aan?" en "De kleinste gaat erachter, en die wijzer schuift een plek op."
-Vanaf klik 3 zegt de klas het getal voor ik klik.
+Vanaf klik 3 zegt de klas het getal voor ik klik. Waarop de klas let: de twee wijzers. Na klik 8 verklaart een leerling waarom de 20 er zonder vergelijken achter gaat.
 Klik 7: rechts is op, j staat voorbij het eind. Klik 8: de 20 gaat er zonder vergelijken achter.
 Daarna: "Kan het meer dan zeven zijn?" Nee: elke vergelijking zet één getal in de uitkomst, het laatste gaat er altijd zo achter.
 -->
@@ -163,7 +164,7 @@ clicks: 10
 <MergeBoom />
 
 <!--
-UITLEG stap 2 (0:21 tot 0:26). Eerst voorspellen, dan klikken. "Bovenaan door elkaar, in het midden losse kaarten, onderaan gesorteerd."
+UITLEG stap 2 (0:21 tot 0:26). Eerst voorspellen, dan klikken. Waarop de klas let: de rijtjes in het midden en onderaan. Na klik 3 verklaart een leerling waarom het splitsen niet naar de getallen kijkt. "Bovenaan door elkaar, in het midden losse kaarten, onderaan gesorteerd."
 Klik 1: "Ik kijk nog niet naar de getallen, ik knip gewoon in het midden."
 Klik 3: "Losse kaarten. Nu begint het echte werk."
 Klik 5 tot en met 7 en klik 9: de klas zegt het samengevoegde rijtje voor.
@@ -244,7 +245,8 @@ def samenvoegen(links, rechts):
 </style>
 
 <!--
-UITLEG stap 3 (0:34 tot 0:38). Bij elk stuk: "Welke zin van de animatie is dit?"
+UITLEG stap 3 (0:34 tot 0:38). Ik loop de code regel voor regel na met samenvoegen([2, 5], [3, 4]) en noem de waarden hardop: i is 0, j is 0, links[0] is 2, rechts[0] is 3, 2 is kleiner of gelijk, dus 2 gaat erachter en i wordt 1. Wie afhaakt, ziet eerst de animatie van slide 6 terug.
+Bij elk stuk: "Welke zin van de animatie is dit?"
 Regel 2 tot en met 4: de uitkomst is leeg, i en j wijzen naar het begin.
 Regel 5: zolang er in allebei nog iets over is. "Waarom < en niet <=?" De laatste index is len - 1.
 Regel 6 tot en met 8: links is kleiner of gelijk, die gaat erachter, i schuift door.
@@ -276,12 +278,21 @@ Minder dan 80% goed: terug naar slide 13, één ronde samen met de animatie van 
 
 - Havo: opdracht 2a en 2b
 - Vwo: opdracht 2b en 4a
-- Klaar? Opdracht 5
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Alleen. Klaar? Opdracht 5. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="7" />
 
 <!--
 ZELFSTANDIG WERKEN (0:40 tot 0:47). Alleen starten als controle 3 en 4 goed gingen. Alles op papier.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 5).
+Wie bij controle 3 of 4 fout had, werkt eerst met mij aan de makkelijkste opdracht van de route.
 Ik loop eerst langs wie bij controle 2 antwoord C koos.
 Huiswerk havo: opdracht 3 (ongeveer 15 minuten). Vwo: opdracht 3, 4b en 4c (ongeveer 25 minuten).
 -->
@@ -297,7 +308,7 @@ Huiswerk havo: opdracht 3 (ongeveer 15 minuten). Vwo: opdracht 3, 4b en 4c (onge
 <!--
 EXIT-TICKET (0:47 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 2 3 6 8 9 met 5 vergelijkingen. 7 3 en 5 1, dan losse kaarten, dan 3 7 en 1 5, dan 1 3 5 7. [1, 2, 3, 4], de lus draait drie keer.
-Ik sorteer op vraag 2: wie op waarde splitst, krijgt opdracht 1 nog eens mee.
+Na de les noteer ik per antwoord het percentage. Wie op waarde splitst, krijgt opdracht 1 nog eens mee. Is minder dan 80% goed bij vraag 2, dan laat ik aan het begin van B1.7 eerst de ruit van slide 10 zien.
 -->
 
 ---

@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 De kleine machine van E1.3 krijgt twee aanpassingen. Een `#` voor een getal betekent: het getal zelf, niet een celnummer. Nieuw is ook `TOON`.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 | Instructie | Wat de machine doet |
 | --- | --- |
 | `LAAD a` | zet de inhoud van cel a in A (zoals in E1.3) |
@@ -25,7 +27,7 @@ Het vertaalblad:
 
 ## Opdracht 1: vertalen en uitvoeren
 
-**a.** We doen dit samen. Het programma:
+**a.** (schrijven en traceren) We doen dit samen. Het programma:
 
 ```python
 x = 9 - 4
@@ -39,7 +41,7 @@ Kaartjes: ......................................................................
 
 Wat laat `TOON 1` zien? ........
 
-**b.** Doe het zelf. Het programma:
+**b.** (schrijven en traceren) Doe het zelf. Het programma:
 
 ```python
 p = 6 + 2
@@ -53,7 +55,7 @@ Kaartjes: ......................................................................
 
 Wat laat het programma zien? ........
 
-**c.** (extra) Hier zijn kaartjes. Schrijf het Python-programma dat erbij hoort. Cel 0 heet `punten` en cel 1 heet `bonus`.
+**c.** (extra, schrijven) Hier zijn kaartjes. Schrijf het Python-programma dat erbij hoort. Cel 0 heet `punten` en cel 1 heet `bonus`.
 
 ```
 LAAD #25
@@ -106,17 +108,17 @@ BINARY_OP +
 RETURN_VALUE
 ```
 
-**a.** Welke instructie van de kleine machine lijkt het meest op `LOAD_FAST x`? En op `BINARY_OP +`?
+**a.** (uitleggen) Welke instructie van de kleine machine lijkt het meest op `LOAD_FAST x`? En op `BINARY_OP +`?
 
-**b.** Waarom vertaalt Python niet meteen naar de machinecode van jouw processor? Noem een voordeel van bytecode en een nadeel.
+**b.** (uitleggen) Waarom vertaalt Python niet meteen naar de machinecode van jouw processor? Noem een voordeel van bytecode en een nadeel.
 
-**c.** Een bestand met `print("een")`, `print("twee")` en `print("drie"` geeft alleen een `SyntaxError`. Een bestand met `print("een")`, `print("twee")` en `pritn("drie")` laat eerst "een" en "twee" zien en geeft dan een `NameError`. Leg uit waarom het verschil zo is, met wat je nu weet over vertalen.
+**c.** (uitleggen) Een bestand met `print("een")`, `print("twee")` en `print("drie"` geeft alleen een `SyntaxError`. Een bestand met `print("een")`, `print("twee")` en `pritn("drie")` laat eerst "een" en "twee" zien en geeft dan een `NameError`. Leg uit waarom het verschil zo is, met wat je nu weet over vertalen.
 
-**d.** (thuis, als er geen tijd was) Sommige systemen vertalen de vaak gebruikte stukken van een programma pas tijdens het draaien naar machinecode (just-in-time). Welk voordeel van de interpreter en welk voordeel van de compiler probeert dit te combineren?
+**d.** (uitleggen, thuis, als er geen tijd was) Sommige systemen vertalen de vaak gebruikte stukken van een programma pas tijdens het draaien naar machinecode (just-in-time). Welk voordeel van de interpreter en welk voordeel van de compiler probeert dit te combineren?
 
 ## Opdracht 5: probeer het zelf (huiswerk, computer nodig)
 
-**a.** Typ dit in en draai het. Vergelijk wat je ziet met de bytecode op de slide.
+**a.** (traceren) Typ dit in en draai het. Vergelijk wat je ziet met de bytecode op de slide.
 
 ```python
 import dis
@@ -130,4 +132,4 @@ dis.dis(stap)
 
 Verschijnen de vier instructies van de slide? Wat staat er nog meer?
 
-**b.** Maak een bestand met `print("een")`, `print("twee")` en `print("drie"`. Draai het. Maak er daarna `pritn("drie")` van en draai opnieuw. Wat gebeurt er, en past dat bij wat je bij opdracht 4c hebt opgeschreven?
+**b.** (uitleggen) Maak een bestand met `print("een")`, `print("twee")` en `print("drie"`. Draai het. Maak er daarna `pritn("drie")` van en draai opnieuw. Wat gebeurt er, en past dat bij wat je bij opdracht 4c hebt opgeschreven?

@@ -16,13 +16,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. van een programma waarin dezelfde naam binnen en buiten een functie voorkomt, voorspellen wat er geprint wordt, en dat uitleggen met de vakjes van het hoofdprogramma en het tijdelijke kader van de functie;
-2. een `NameError` herkennen die ontstaat doordat een lokale variabele buiten de functie wordt gebruikt, en die herstellen met `return` en een toekenning bij de aanroep;
-3. uitleggen dat een functie zijn gegevens via parameters krijgt en zijn uitkomst met `return` teruggeeft, en waarom je een functie geen globale variabelen laat veranderen.
+1. van een programma waarin dezelfde naam binnen en buiten een functie voorkomt, **voorspellen** wat er geprint wordt (toepassen). Je laat het zien door de uitvoer op te schrijven en de vakjes van het hoofdprogramma en het tijdelijke kader van de functie te tekenen (opdracht 1);
+2. een `NameError` die ontstaat doordat een lokale variabele buiten de functie wordt gebruikt, **herstellen** met `return` en een toekenning bij de aanroep (toepassen). Je laat het zien door het programma van opdracht 3 op twee plekken te verbeteren;
+3. **uitleggen** dat een functie zijn gegevens via parameters krijgt en zijn uitkomst met `return` teruggeeft, en waarom je een functie geen globale variabelen laat veranderen (begrijpen). Je laat het zien door dat in eigen woorden op te schrijven (exit-ticket vraag 3) en bij opdracht 4c aan te wijzen wat een aanroep met parameters verraadt.
 
 Waarom dit ertoe doet: omdat elke functie zijn eigen vakjes heeft, kun je een functie gebruiken zonder te weten welke namen erin staan. Niets van binnen lekt naar buiten. Daardoor kun je een groot programma in stukken bouwen, en kunnen meerdere mensen aan één programma werken zonder elkaars variabelen te slopen.
 
-De doelen komen op slide 7, na de drie voorspelprogramma's. Dat is een bewuste keuze: de leerlingen formuleren de regel eerst zelf, daarna krijgt die een naam.
+De doelen komen op slide 7, na de drie voorspelprogramma's. Dat is een bewuste keuze: de leerlingen formuleren de regel eerst zelf, daarna krijgt die een naam. De slide toont per doel het werkwoord en het criterium.
 
 Het woord "scope" gebruik ik in de les één keer, als vakterm bij de woorden lokaal en globaal. De leerlingen werken met "eigen vakjes" en "kader".
 
@@ -44,6 +44,8 @@ Het woord "scope" gebruik ik in de les één keer, als vakterm bij de woorden lo
 
 Optelling: 3 + 8 + 1 + 5 + 2 + 4 + 2 + 5 + 6 + 10 + 4 = 50 minuten.
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 8: 5 minuten, met de vraag "In welk kader ben ik nu?" bij elke klik.
+
 Loopt de les uit: sla de samenvatting van slide 14 over (dezelfde drie regels staan op het werkblad) en laat de vwo-instructie van slide 17 vervallen. Vwo maakt dan net als havo opdracht 2 en 3; slide 17 en opdracht 5 schuiven naar het zelfstandig werken van D1.13 (het lesplan van D1.13 houdt daar rekening mee). Stap 3 (slide 12 en 13) en het exit-ticket sla ik nooit over.
 
 ## Voorkennis activeren
@@ -53,6 +55,8 @@ Loopt de les uit: sla de samenvatting van slide 14 over (dezelfde drie regels st
 - Goed antwoord: A (11). `dubbel(5)` wordt 10, die gaat in `getal`, en 10 + 1 is 11.
 - Wie C (`None`) kiest, haalt `print` en `return` door elkaar: deze functie heeft een `return`. Ik laat een leerling het verschil in één zin zeggen.
 - Wie D (12) kiest, telt eerst 1 op en verdubbelt dan.
+
+Tweede vraag, mondeling, uit S.1: "Je schreef daar een toestand op, zoals `WK | BG`. Wat zegt zo'n toestand?" Wie er op dat moment staat, bij de puzzel. Een toestand is een momentopname. Vandaag tekenen we ook een momentopname: welke vakjes bestaan er op dit punt in het programma? Wie "de oplossing van de puzzel" zegt, verwart toestand met route: ik vraag "Was dat één moment, of de hele weg?"
 
 Ik haal dit op omdat stap 2 van vandaag erop leunt: de enige weg naar buiten is `return`. Mijn brugzin: "Tijdens de aanroep zat er een 5 in het vakje `x`. Waar is dat vakje nu? Kan regel 5 erbij?" Ik laat de vraag hangen.
 
@@ -66,6 +70,8 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 1 | 8 | Een functie krijgt bij elke aanroep een eigen kader met vakjes; het kader verdwijnt als de functie klaar is | Nog geen parameters |
 | 2 | 10 | Een parameter is ook een vakje in het kader: de waarde gaat erin, en de enige weg terug is `return` | Geen functies die functies aanroepen (vwo, slide 17) |
 | 3 | 12, 13 | Naar buiten kijken kan, maar een toekenning in een functie maakt altijd een eigen vakje | `global` noem ik alleen als iets wat bestaat en wat wij niet gebruiken. Geen `UnboundLocalError` (vwo, opdracht 4d) |
+
+**Verbinding:** op slide 8 en 10 koppel ik elke regel code aan de kaders ernaast (van weergave naar weergave): dezelfde toestand, één keer als tekst en één keer als vakjes. Op slide 10 koppel ik de parameter aan `b = a` uit D1.2: de waarde gaat erin, er loopt geen draadje tussen de vakjes.
 
 Slide 14 vat de drie stappen samen in drie regels en brengt geen nieuw idee.
 
@@ -81,6 +87,8 @@ Bewust niet in deze les: lijsten als argument (een functie kan de inhoud van een
 
 ## Voordoen (hardop denken)
 
+Bij alle code in deze les loop ik de code regel voor regel na en zeg ik de waarden hardop, steeds met het kader erbij waarin ik ben. Haakt een leerling af (hij kan niet zeggen in welk kader we zijn), dan ga ik terug naar slide 8, klik 4, en laat ik hem bij de volgende klik het kader noemen.
+
 **Slide 8, 5 minuten.** Programma a van het werkblad, nu met rechts twee soorten geheugen: de vakjes van het hoofdprogramma, en het tijdelijke kader van de functie. Ik speel de computer, één klik per denkstap. Bij elke regel stel ik mezelf dezelfde vraag hardop: "In welk kader ben ik nu?"
 
 | Klik | Regel | Wat ik zeg |
@@ -93,7 +101,7 @@ Bewust niet in deze les: lijsten als argument (een functie kan de inhoud van een
 | 6 | 6 | "Het blok is op. Terug naar de bladwijzer. En het kader? Dat verdwijnt, met alles wat erin zat. De 16 is weg." |
 | 7 | 7 | "In welk kader ben ik? Weer in het hoofdprogramma. Ik kijk in mijn eigen vakjes: `leeftijd` is 15. Nooit veranderd." |
 
-Voor klik 4 vraag ik: "Waar komt dit vakje?" Voor klik 6: "Wat gebeurt er met het kader?" Na klik 6 leg ik de link met programma b: "Daarom kreeg je daar een `NameError`. Het vakje `totaal` zat in een kader dat al weg was." Daarna de woorden: een vakje in een kader is een lokale variabele, een vakje van het hoofdprogramma een globale variabele. Hoe ver een naam zichtbaar is, heet in het Engels scope.
+De klas let op welk kader actief is en welke vakjes erbij komen of verdwijnen; een leerling verklaart na klik 7 waarom `leeftijd` buiten nog 15 is. Voor klik 4 vraag ik: "Waar komt dit vakje?" Voor klik 6: "Wat gebeurt er met het kader?" Na klik 6 leg ik de link met programma b: "Daarom kreeg je daar een `NameError`. Het vakje `totaal` zat in een kader dat al weg was." Daarna de woorden: een vakje in een kader is een lokale variabele, een vakje van het hoofdprogramma een globale variabele. Hoe ver een naam zichtbaar is, heet in het Engels scope.
 
 **Slide 10, 4 minuten.** Programma c van het werkblad, nu gerepareerd: de functie heeft een `return` gekregen en op regel 6 staat `score =` voor de aanroep.
 
@@ -109,9 +117,9 @@ Voor klik 4 vraag ik: "Waar komt dit vakje?" Voor klik 6: "Wat gebeurt er met he
 | 8 | 6 | "Nu pas links van de `=`: de 11 gaat in het vakje `score`." |
 | 9 | 7 | "`score` is 11." |
 
-Na klik 9 zeg ik: "Zonder regel 3 en zonder `score =` was de 11 samen met het kader verdwenen. Dat zagen jullie bij het voorspellen: de score bleef 10." En de vuistregel: "Een functie krijgt wat hij nodig heeft via zijn parameters, en geeft zijn uitkomst terug met `return`."
+De klas voorspelt vooraf wat `score` wordt, let op de waarde die het kader in gaat en uit komt, en een leerling verklaart waarom `x` en `score` niet gelijk blijven. Na klik 9 zeg ik: "Zonder regel 3 en zonder `score =` was de 11 samen met het kader verdwenen. Dat zagen jullie bij het voorspellen: de score bleef 10." En de vuistregel: "Een functie krijgt wat hij nodig heeft via zijn parameters, en geeft zijn uitkomst terug met `return`."
 
-**Slide 13, 2 minuten.** Na de wisbordvraag van slide 12 (naar buiten kijken kan) het omgekeerde. De klas voorspelt hardop wat `print(punten)` laat zien, dan klik ik: 0. Mijn zinnen: "Er staat een `=` in de functie. Een toekenning in een functie maakt altijd een eigen vakje, ook als er buiten al een vakje met die naam is. Dit is hetzelfde als het programma met `leeftijd`." Dan over `global`: "Python heeft een woord om dit toch te doen: `global`. Je komt het tegen als je op internet zoekt. Wij gebruiken het niet. Een functie die stiekem vakjes van het hoofdprogramma verandert, is niet te vertrouwen: aan de aanroep zie je niet wat hij doet." En over het kijken naar buiten: "Ook dat vermijd ik. Aan `tel_op(10)` zie je niet dat de uitkomst van `bonus` afhangt. Beter is `tel_op(10, bonus)`."
+**Slide 13, 2 minuten.** Na de wisbordvraag van slide 12 (naar buiten kijken kan) het omgekeerde. De klas voorspelt hardop wat `print(punten)` laat zien, dan klik ik: 0. De klas let op het vakje dat bij de toekenning in de functie ontstaat, en een leerling verklaart waarom `punten` 0 blijft. Mijn zinnen: "Er staat een `=` in de functie. Een toekenning in een functie maakt altijd een eigen vakje, ook als er buiten al een vakje met die naam is. Dit is hetzelfde als het programma met `leeftijd`." Dan over `global`: "Python heeft een woord om dit toch te doen: `global`. Je komt het tegen als je op internet zoekt. Wij gebruiken het niet. Een functie die stiekem vakjes van het hoofdprogramma verandert, is niet te vertrouwen: aan de aanroep zie je niet wat hij doet." En over het kijken naar buiten: "Ook dat vermijd ik. Aan `tel_op(10)` zie je niet dat de uitkomst van `bonus` afhangt. Beter is `tel_op(10, bonus)`."
 
 **Slide 17, 3 minuten, alleen vwo, tijdens het zelfstandig werken.** Een functie die een functie aanroept. Ik denk hardop bij vier klikken en klik de rest vlot door:
 
@@ -121,13 +129,13 @@ Na klik 9 zeg ik: "Zonder regel 3 en zonder `score =` was de 11 samen met het ka
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje; een tweede leerling herhaalt een goed antwoord in eigen woorden. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | De functie zet `kleur` op "rood", buiten is hij "blauw": wat wordt er geprint? | A (blauw) | 1 | Het programma op het bord naspelen; een leerling tekent de twee kaders |
 | 2 | 11 | `tel()` drie keer aanroepen: wat komt er op het scherm? | B (1 1 1) | 1 | Drie keer een kader tekenen en uitvegen op het bord |
-| 3 | 12 | De functie gebruikt `bonus` uit het hoofdprogramma: wat wordt er geprint? | A (15) | 3 | Niets extra's: dit is een echte voorspelvraag, de uitleg volgt direct |
+| 3 | 12 | De functie gebruikt `bonus` uit het hoofdprogramma: wat wordt er geprint? | A (15) | 3 | Dit is een echte voorspelvraag en de uitleg volgt direct op slide 13; daarna controleer ik het opnieuw bij moment 4 en doe ik zo nodig 1c samen |
 | 4 | 15 | Werkblad 1c: de uitvoer | 4 8 | 1, 3 | 1c samen op het bord met kaders, zelfstandig werken inkorten |
 
 Doel 2 (de `NameError` herstellen) komt in de ontdekking aan bod (slide 4) en bij het voordoen (slide 8 na klik 6, slide 10). Ik controleer het in opdracht 3, waar ik bij iedereen op het scherm meekijk, en in het exit-ticket (vraag 2).
@@ -150,25 +158,32 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 16 en 17, 10 minuten.** Alleen starten als moment 4 goed ging. Anders doe ik 1c samen op het bord met kaders, vervalt de vwo-instructie en maakt iedereen opdracht 2a tot en met 2c; slide 17 en opdracht 5 schuiven dan naar de start van de volgende les.
+**Slide 16 en 17, 10 minuten.** Begin pas als moment 4 goed ging. Anders doe ik 1c samen op het bord met kaders, vervalt de vwo-instructie en maakt iedereen opdracht 2a tot en met 2c; slide 17 en opdracht 5 schuiven dan naar de start van de volgende les.
 
-Havo begint meteen. De vwo-leerlingen komen eerst drie minuten bij het bord voor slide 17 (een functie roept een functie aan) en gaan daarna aan het werk.
+De instructie telt mee in de tien minuten en staat ook op de slide:
 
-| Opdracht | Inhoud | Havo | Vwo |
-| --- | --- | --- | --- |
-| 2 | Vier programma's: wat verandert er wel en niet? Op papier | in de les | overslaan |
-| 3 | Een `NameError` herstellen met `return` en een toekenning | in de les | in de les |
-| 4 a tot c | Een functie die globale vakjes leest herschrijven met parameters en `return` | huiswerk | huiswerk |
-| 4d | `UnboundLocalError` uitleggen en oplossen zonder `global` | overslaan | huiswerk |
-| 5 | Een stapel kaders tekenen; vooruitblik op recursie | overslaan | in de les |
-| 6 | Twee keer dezelfde naam in twee functies | huiswerk | huiswerk |
-| 7 | "Raad het getal" met functies zonder globale vakjes | extra | extra |
+- Wat: havo opdracht 2 en 3; vwo eerst het bord (slide 17), dan opdracht 3 en 5.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond. Havo begint meteen; de vwo-leerlingen komen eerst drie minuten bij het bord voor slide 17 (een functie roept een functie aan) en gaan daarna aan het werk.
+- Hoe lang: tien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 7.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo |
+| --- | --- | --- | --- | --- |
+| 2 | vastzetting | Vier programma's: wat verandert er wel en niet? Op papier | in de les | overslaan |
+| 3 | vastzetting | Een `NameError` herstellen met `return` en een toekenning | in de les | in de les |
+| 4 a tot c | verdieping | Een functie die globale vakjes leest herschrijven met parameters en `return` | huiswerk | huiswerk |
+| 4d | verdieping | `UnboundLocalError` uitleggen en oplossen zonder `global` | overslaan | huiswerk |
+| 5 | verdieping | Een stapel kaders tekenen; vooruitblik op recursie | overslaan | in de les |
+| 6 | vastzetting | Twee keer dezelfde naam in twee functies | huiswerk | huiswerk |
+| 7 | synthese | "Raad het getal" met functies zonder globale vakjes | extra | extra |
 
 Wat de leerling in tien minuten doet: havo vier korte voorspellingen op papier (4 minuten) en opdracht 3 op de computer: vijf regels overtypen, de fout lezen, twee plekken aanpassen (6 minuten). Vwo: drie minuten instructie, opdracht 3 (4 minuten) en opdracht 5a tot en met 5c op papier (3 minuten); 5d maakt wie tijd over heeft, anders is het huiswerk.
 
 Huiswerk havo: opdracht 4a tot en met 4c en opdracht 6, ongeveer 25 minuten (4b op de computer, de rest mag op papier). Huiswerk vwo: opdracht 4 met 4d erbij en opdracht 6, ongeveer 30 minuten, plus 5d als die in de les niet af is. Wat van de eigen route in de les niet af is, komt erbij.
 
-Na de vwo-instructie loop ik eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel zie bij opdracht 3: wel `return totaal` toevoegen, maar de waarde bij de aanroep niet opvangen. Dan blijft de `NameError`. Opdracht 3d gaat daarover. Wie `print` in de functie zet om het op te lossen, wijs ik op de opdracht: de functie print niet zelf.
+Wie bij moment 3 of 4 fout had, werkt de eerste minuten met mij aan opdracht 2a en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 en 3 vraag ik "Hoe controleer je dat?", bij 5 "Wat is je volgende stap?". Na de vwo-instructie loop ik eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel zie bij opdracht 3: wel `return totaal` toevoegen, maar de waarde bij de aanroep niet opvangen. Dan blijft de `NameError`. Opdracht 3d gaat daarover. Wie `print` in de functie zet om het op te lossen, wijs ik op de opdracht: de functie print niet zelf.
 
 ## Afsluiting (exit-ticket)
 
@@ -179,35 +194,44 @@ Na de vwo-instructie loop ik eerst langs de leerlingen die bij de wisbordjes twi
 3. Hoe krijgt een functie zijn gegevens, en hoe komt de uitkomst terug? (doel 3)
 4. Wat snap je nog niet?
 
-Na de les sorteer ik de briefjes op vraag 1. Wie 100 schrijft, denkt nog dat er één vakje is. Zijn dat er veel, dan begin ik D1.13 met dit programma en de twee kaders op het bord.
+Na de les noteer ik per antwoord het percentage. Vraag 1: 7 … %, 100 … %, anders … %. Vraag 2: goed (`return` en opvangen) … %, alleen `return` … %, anders … %. Vraag 3: goed … %, fout … %. Is minder dan 80% goed bij vraag 1, dan zet ik aan het begin van D1.13 dit programma met de twee kaders op het bord en laat ik een leerling het uitleggen.
 
 Slide 19 is de vooruitblik: tot nu toe past er in elk vakje één waarde. Wat als je dertig cijfers wilt bewaren?
 
 ## Differentiatie havo/vwo
 
-- **Havo:** voorspellen wat een functie wel en niet verandert met één niveau van aanroepen (hoofdprogramma en één functie), en een `NameError` herstellen met `return` (opdracht 2 en 3).
-- **Vwo:** slaat de voorspelopdracht over, krijgt drie minuten eigen instructie over functies die functies aanroepen (slide 17: een stapel kaders, het laatste erop gaat er het eerst af) en maakt opdracht 5, met in 5d een functie die zichzelf aanroept als vooruitblik op recursie (D1.28). In het huiswerk hoort opdracht 4d erbij: de `UnboundLocalError` verklaren en oplossen zonder `global`.
+- **Havo:** voorspellen wat een functie wel en niet verandert met één niveau van aanroepen (hoofdprogramma en één functie), en een `NameError` herstellen met `return` (opdracht 2 en 3, beide vastzetting).
+- **Vwo:** slaat de voorspelopdracht over, krijgt drie minuten eigen instructie over functies die functies aanroepen (slide 17: een stapel kaders, het laatste erop gaat er het eerst af) en maakt opdracht 5, met in 5d een functie die zichzelf aanroept als vooruitblik op recursie (D1.28). Opdracht 5 is verdieping. In het huiswerk hoort opdracht 4d erbij: de `UnboundLocalError` verklaren en oplossen zonder `global`.
 - **Sneller klaar (beide):** opdracht 7, het spel uit D1.9 met functies zonder globale vakjes.
 - **Meer steun nodig:** bij opdracht 2 eerst voor elk programma de tabel van opdracht 1 tekenen (twee kolommen: hoofdprogramma en kader), daarna pas de uitvoer opschrijven.
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een naam is in het hele programma hetzelfde vakje | Voorspelt `Buiten: 16`; antwoord B bij moment 1 | Slide 8, klik 4: twee vakjes met dezelfde naam op twee plekken |
-| Wat de functie uitrekent, is daarna gewoon beschikbaar | Voorspelt 7 bij programma b; `NameError` bij opdracht 3 | Slide 8, klik 6: het kader verdwijnt. De weg naar buiten is `return` |
-| Een parameter is hetzelfde vakje als de variabele die je meegeeft | Voorspelt 11 bij programma c; `2 1` bij opdracht 1b | Slide 10, klik 4: de waarde gaat erin, niet het vakje |
-| `return` is genoeg om de waarde buiten te hebben | Opdracht 3d en 6a: wel `return`, geen toekenning bij de aanroep | Slide 10, klik 7 en 8: de waarde staat op de plek van de aanroep, daarna moet hij nog een vakje in |
-| Lokale vakjes blijven bestaan tot de volgende aanroep | Antwoord A bij moment 2 | Elke aanroep begint met een leeg kader |
-| Een functie kan niets van buiten zien | Antwoord D bij moment 3 | Slide 12: eerst het eigen kader, dan het hoofdprogramma. Maar alleen kijken |
-| Met `global` is het probleem opgelost | Leerling vindt `global` op internet en gebruikt het overal | Slide 13: aan de aanroep zie je dan niet meer wat de functie doet. Opdracht 4c |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Het tijdelijke geheugen van een aanroep | kader | De vakjes die een functie krijgt zolang hij bezig is | Het kader van `feest()` met `leeftijd` 16 | Het hoofdprogramma |
+| Een vakje in een kader | lokale variabele | Een vakje dat alleen bestaat in het kader van de functie | `x` in `def verhoog(x):` | `score` in het hoofdprogramma |
+| Een vakje van het hoofdprogramma | globale variabele | Een vakje dat bij het hoofdprogramma hoort | `score = 10` buiten een functie | `totaal` in `bereken()` |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een naam is in het hele programma hetzelfde vakje | Voorspelt `Buiten: 16`; antwoord B bij moment 1 | Eerst laten voorspellen bij de drie programma's (slide 3 tot en met 5) | Slide 8, klik 4: twee vakjes met dezelfde naam op twee plekken | Hypothese |
+| Wat de functie uitrekent, is daarna gewoon beschikbaar | Voorspelt 7 bij programma b; `NameError` bij opdracht 3 | Slide 4 laten voorspellen en de 7 laten zoeken | Slide 8, klik 6: het kader verdwijnt. De weg naar buiten is `return` | Hypothese |
+| Een parameter is hetzelfde vakje als de variabele die je meegeeft | Voorspelt 11 bij programma c; `2 1` bij opdracht 1b | Slide 10, klik 4: vraag "het vakje of de waarde?" | Slide 10, klik 4: de waarde gaat erin, niet het vakje | Hypothese |
+| `return` is genoeg om de waarde buiten te hebben | Opdracht 3d en 6a: wel `return`, geen toekenning bij de aanroep | Bij slide 10 de volgorde "eerst rechts, dan links van de `=`" noemen | Slide 10, klik 7 en 8: de waarde staat op de plek van de aanroep, daarna moet hij nog een vakje in | Hypothese |
+| Lokale vakjes blijven bestaan tot de volgende aanroep | Antwoord A bij moment 2 | Bij slide 8 zeggen dat het kader verdwijnt | Elke aanroep begint met een leeg kader | Hypothese |
+| Een functie kan niets van buiten zien | Antwoord D bij moment 3 | Eerst laten voorspellen bij slide 12 | Slide 12: eerst het eigen kader, dan het hoofdprogramma. Maar alleen kijken | Hypothese |
+| Met `global` is het probleem opgelost | Leerling vindt `global` op internet en gebruikt het overal | Slide 13: zeggen dat wij het niet gebruiken, met de reden | Slide 13: aan de aanroep zie je dan niet meer wat de functie doet. Opdracht 4c | Hypothese |
+
+Deze misconcepties worden getoetst bij moment 1 tot en met 4 en in het exit-ticket.
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- D1.12` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Wisbordjes en stiften, briefjes voor het exit-ticket. Doel: iedereen antwoordt tegelijk bij elk controlemoment (doel 1 tot en met 3).
+- Naamstokjes voor de willekeurige beurt.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 3 en 7. De opdracht Ontdekken en opdracht 1, 2 en 5 zijn op papier.
 - De foutmeldingen op slide 4 en in de antwoorden zijn die van Python 3.11 en nieuwer (nagelopen met Python 3.11 tot en met 3.13). De `NameError` is in elke versie van Python 3 gelijk. De `UnboundLocalError` van opdracht 4d luidt in Python 3.10 en ouder `local variable 'teller' referenced before assignment`.
-- Slide 8, 10 en 17 gebruiken het gedeelde onderdeel `GeheugenSpoor`: `CodeSpoor`, uitgebreid met een tijdelijk kader per aanroep en een bladwijzer. D1.10 gebruikt hetzelfde onderdeel, daar nog zonder kaders. Deze les heeft geen eigen onderdelen in `components/`. Het beeld hangt alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.
+- Slide 8, 10 en 17 gebruiken het gedeelde onderdeel `GeheugenSpoor` (doel 1 en 2; slide 17 is de verdieping voor vwo): `CodeSpoor`, uitgebreid met een tijdelijk kader per aanroep en een bladwijzer. D1.10 gebruikt hetzelfde onderdeel, daar nog zonder kaders. Deze les heeft geen eigen onderdelen in `components/`. Het beeld hangt alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.
 - Slide 17 is alleen voor de vwo-groep. De klok van slide 16 is dan niet in beeld; ik houd de tijd zelf bij.

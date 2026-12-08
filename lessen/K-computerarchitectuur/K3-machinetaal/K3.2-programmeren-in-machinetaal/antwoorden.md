@@ -4,7 +4,7 @@ Alle programma's zijn uitgevoerd met `machine.py` in deze map.
 
 ## Opdracht 1
 
-Het veelgemaakte programma `LAAD 11`, `BEWAAR 10`, `LAAD 10`, `BEWAAR 11`, `STOP` geeft in cel 10 en 11 beide **2**: `BEWAAR 10` overschrijft de 7 voordat die is bewaard, en `LAAD 10` laadt dan de 2.
+Labels: het programma (T2), **a.** (T1), **b.** (T2). Het veelgemaakte programma `LAAD 11`, `BEWAAR 10`, `LAAD 10`, `BEWAAR 11`, `STOP` geeft in cel 10 en 11 beide **2**: `BEWAAR 10` overschrijft de 7 voordat die is bewaard, en `LAAD 10` laadt dan de 2.
 
 Goed (met een tijdelijke cel, bijvoorbeeld cel 12):
 
@@ -37,31 +37,31 @@ Plan: cel 10 is k (invoer), cel 11 is p (invoer), cel 12 is het totaal (uitkomst
 | 8 | `TOON 12` |
 | 9 | `STOP` |
 
-**a.** 10 instructies. **b.** 4 × 2 + 3 × 3 = 8 + 9 = **17**. Veelgemaakte fouten: `LAAD 11` aan het begin vergeten, waardoor 4k + 3p niet uitkomt; `TEL #10` in plaats van `TEL 10` (het hekje maakt van het celnummer een getal); te weinig TEL's (3k in plaats van 4k).
+**Programma** (T1). **a.** (T1) 10 instructies. **b.** (T1) 4 × 2 + 3 × 3 = 8 + 9 = **17**. Veelgemaakte fouten: `LAAD 11` aan het begin vergeten, waardoor 4k + 3p niet uitkomt; `TEL #10` in plaats van `TEL 10` (het hekje maakt van het celnummer een getal); te weinig TEL's (3k in plaats van 4k).
 
 ## Opdracht 3
 
-Een mogelijk programma met cel 13 als tijdelijke cel (9 instructies):
+**a.** (T2) Een mogelijk programma met cel 13 als tijdelijke cel (9 instructies):
 
 `LAAD 10`, `BEWAAR 13`, `LAAD 11`, `BEWAAR 10`, `LAAD 12`, `BEWAAR 11`, `LAAD 13`, `BEWAAR 12`, `STOP`.
 
-**b.** Met 1, 2, 3: cel 10 is 2, cel 11 is 3, cel 12 is 1, cel 13 is 1. Wie de tijdelijke cel weglaat en `LAAD 10` pas aan het eind doet, verliest de oude a (de fout van opdracht 1).
+**b.** (T1) Met 1, 2, 3: cel 10 is 2, cel 11 is 3, cel 12 is 1, cel 13 is 1. Wie de tijdelijke cel weglaat en `LAAD 10` pas aan het eind doet, verliest de oude a (de fout van opdracht 1).
 
 ## Opdracht 4
 
-**a.** `LAAD 10`, `TEL 10`, `TEL #30`, `BEWAAR 11`, `TOON 11`, `STOP`. Het getal 30 is een getal, dus met een hekje. **b.** Bij C = 20: 2 × 20 + 30 = **70**. (Een controle: bij C = 0 komt er 30, bij C = 10 komt er 50.) Fout: `TEL 30` in plaats van `TEL #30`: cel 30 bestaat niet en de machine geeft een foutmelding in `machine.py`, in Vue een foutmelding op de slide.
+**a.** (T1) `LAAD 10`, `TEL 10`, `TEL #30`, `BEWAAR 11`, `TOON 11`, `STOP`. Het getal 30 is een getal, dus met een hekje. **b.** (T1) Bij C = 20: 2 × 20 + 30 = **70**. (Een controle: bij C = 0 komt er 30, bij C = 10 komt er 50.) Fout: `TEL 30` in plaats van `TEL #30`: cel 30 bestaat niet en de machine geeft een foutmelding in `machine.py`, in Vue een foutmelding op de slide.
 
 ## Opdracht 5
 
-**a.** Op het scherm: **7**. Fout: `TEL 5` (cel 5 bevat 0 omdat het programma maar 5 instructies heeft en cel 5 dus leeg is). Goed: `TEL #5`; dan komt er 12 op het scherm.
+**a.** (T2) Op het scherm: **7**. Fout: `TEL 5` (cel 5 bevat 0 omdat het programma maar 5 instructies heeft en cel 5 dus leeg is). Goed: `TEL #5`; dan komt er 12 op het scherm.
 
-**b.** Op het scherm: **8**. Fout: de derde instructie is `TEL 11` in plaats van `TEL 10`; cel 11 is nog leeg (0). Goed: `LAAD 10`, `TEL 10`, `TEL 10`, `BEWAAR 11`, `TOON 11`, `STOP`: 12.
+**b.** (T2) Op het scherm: **8**. Fout: de derde instructie is `TEL 11` in plaats van `TEL 10`; cel 11 is nog leeg (0). Goed: `LAAD 10`, `TEL 10`, `TEL 10`, `BEWAAR 11`, `TOON 11`, `STOP`: 12.
 
-**c.** Het programma toont 9. Het werkt omdat cel 4 leeg is, dus 0, en 0 is `STOP`: de machine stopt vanzelf. Zet je er een 7 neer, dan haalt de machine cel 4 op en meldt "cel 4 bevat 7: dat is geen instructie" (in `machine.py`; in de Vue-speeltuin staat dezelfde melding op de slide). Als er een getal staat dat toevallig een instructie is (bijvoorbeeld 108), voert de machine dat uit. Conclusie: een programma zonder `STOP` werkt alleen toevallig; schrijf altijd `STOP`.
+**c.** (I) Het programma toont 9. Het werkt omdat cel 4 leeg is, dus 0, en 0 is `STOP`: de machine stopt vanzelf. Zet je er een 7 neer, dan haalt de machine cel 4 op en meldt "cel 4 bevat 7: dat is geen instructie" (in `machine.py`; in de Vue-speeltuin staat dezelfde melding op de slide). Als er een getal staat dat toevallig een instructie is (bijvoorbeeld 108), voert de machine dat uit. Conclusie: een programma zonder `STOP` werkt alleen toevallig; schrijf altijd `STOP`.
 
 ## Opdracht 6
 
-**a.** De 7 komt in stap 2 in cel 12 (`BEWAAR 12`); de spoortabel toont dan `cel 12 = 7`. **b.** Het eerste programma geeft cel 10 en cel 11 allebei 2. **c.** Bijvoorbeeld k is 2, p is 3: 17; k is 0, p is 5: 15; k is 4, p is 0: 16 (alle drie nagerekend). **d.** `machine.MachineFout: cel 6 bevat 7: dat is geen instructie`. Reden: zonder `STOP` loopt de teller door naar cel 6 (de eerste cel na het programma), en daar staat een getal dat geen instructie is.
+**a.** (T1) De 7 komt in stap 2 in cel 12 (`BEWAAR 12`); de spoortabel toont dan `cel 12 = 7`. **b.** (T2) Het eerste programma geeft cel 10 en cel 11 allebei 2. **c.** (T1) Bijvoorbeeld k is 2, p is 3: 17; k is 0, p is 5: 15; k is 4, p is 0: 16 (alle drie nagerekend). **d.** (I) `machine.MachineFout: cel 6 bevat 7: dat is geen instructie`. Reden: zonder `STOP` loopt de teller door naar cel 6 (de eerste cel na het programma), en daar staat een getal dat geen instructie is.
 
 Voorbeeld voor c:
 
@@ -84,11 +84,11 @@ draai(totaal, {10: 2, 11: 3})   # scherm: 17
 
 ## Opdracht 7 (vwo)
 
-**a.** Cel 10 wordt a + b (A is a + b, en `BEWAAR 10` zet dat in cel 10). Daarmee is a verdwenen uit cel 10, maar het is af te leiden: a = (a + b) − b.
+**a.** (T2) Cel 10 wordt a + b (A is a + b, en `BEWAAR 10` zet dat in cel 10). Daarmee is a verdwenen uit cel 10, maar het is af te leiden: a = (a + b) − b.
 
-**b.** `LAAD 10`, `TEL 11`, `BEWAAR 10`, `AFTREK 11`, `BEWAAR 11`, `LAAD 10`, `AFTREK 11`, `BEWAAR 10`, `STOP` (9 instructies). Uitleg: cel 10 wordt a + b; A wordt a + b − b = a en gaat naar cel 11 (de oude a); daarna A wordt a + b − a = b en gaat naar cel 10. Met a = 7 en b = 2 geeft het cel 10 is 2 en cel 11 is 7.
+**b.** (I) `LAAD 10`, `TEL 11`, `BEWAAR 10`, `AFTREK 11`, `BEWAAR 11`, `LAAD 10`, `AFTREK 11`, `BEWAAR 10`, `STOP` (9 instructies). Uitleg: cel 10 wordt a + b; A wordt a + b − b = a en gaat naar cel 11 (de oude a); daarna A wordt a + b − a = b en gaat naar cel 10. Met a = 7 en b = 2 geeft het cel 10 is 2 en cel 11 is 7.
 
-**c.** Met tijdelijke cel: 7 instructies en 3 cellen (10, 11, 12). Zonder: 9 instructies en 2 cellen. Dus een cel minder, twee instructies meer: soms bespaar je geheugen ten koste van de lengte van het programma. Een goed antwoord noemt dat het van de situatie afhangt wat zwaarder weegt.
+**c.** (I) Met tijdelijke cel: 7 instructies en 3 cellen (10, 11, 12). Zonder: 9 instructies en 2 cellen. Dus een cel minder, twee instructies meer: soms bespaar je geheugen ten koste van de lengte van het programma. Een goed antwoord noemt dat het van de situatie afhangt wat zwaarder weegt.
 
 ## Controlevragen en exit-ticket
 
@@ -100,7 +100,12 @@ draai(totaal, {10: 2, 11: 3})   # scherm: 17
 | Controle 3 (slide 12) | D: 910 |
 | Controle 4 (slide 14) | 10 instructies |
 
-Exit-ticket: 1. een tijdelijke cel, bijvoorbeeld cel 12 (`LAAD 10`, `BEWAAR 12`, `LAAD 11`, `BEWAAR 10`, `LAAD 12`, `BEWAAR 11`). 2. `LAAD 10`, `TEL 10`, `TEL 10`, `TEL #5`, `BEWAAR 11`, `STOP`. 3. De hekjes ontbreken: `LAAD #5` en `TEL #4`. Nu laadt hij de inhoud van cel 5 (leeg, 0) en telt cel 4 erbij (`STOP`, ook 0): het scherm toont 0 in plaats van 9.
+**Exit-ticket**
+
+1. (T1) Doel 2. Een tijdelijke cel, bijvoorbeeld cel 12 (`LAAD 10`, `BEWAAR 12`, `LAAD 11`, `BEWAAR 10`, `LAAD 12`, `BEWAAR 11`). Veelgemaakte fouten: geen derde cel (beide cellen worden 2), of de tijdelijke cel pas gebruiken nadat cel 10 al is overschreven.
+2. (T1) Doel 1. `LAAD 10`, `TEL 10`, `TEL 10`, `TEL #5`, `BEWAAR 11`, `STOP`. Veelgemaakte fouten: `TEL 5` zonder hekje, maar één keer `TEL 10` (2x + 5), of `STOP` vergeten.
+3. (T2) Doel 3. De hekjes ontbreken: `LAAD #5` en `TEL #4`. Nu laadt hij de inhoud van cel 5 (leeg, 0) en telt cel 4 erbij (`STOP`, ook 0): het scherm toont 0 in plaats van 9. Veelgemaakte fouten: "het scherm toont 9" (de leerling leest wat de schrijver bedoelde), of alleen zeggen dat er iets mis is zonder de instructie aan te wijzen.
+4. Wat snap je nog niet helemaal? Eigen antwoord, geen label.
 
 ## Veelgemaakte fouten, samengevat
 

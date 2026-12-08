@@ -2,6 +2,8 @@
 
 Naam: ______________________  Klas: __________  Spoor van mijn meetkaart: A rondreis / B rugzak
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Je schrijft een advies aan drie mensen. Dit werkblad is je kladblad en je inleverblad: schrijf je antwoorden eronder. Je meetkaart van G2.4 heb je erbij, een rekenmachine mag. Je schrijft je **eigen** advies, ook als je het practicum samen deed.
 
 | Mijlpaal | Wat | Wie tekent | Handtekening |

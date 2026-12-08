@@ -6,6 +6,8 @@ Je werkt voor het filmhuis. De bedrijfsleider stelt vragen in gewone woorden. Ji
 
 De database is `filmhuis.sql`. Zet `filmhuis.sql` en `vraag.py` in één map en start `python3 vraag.py`, of plak `filmhuis.sql` in het gereedschap dat we eerder gebruikten. Typ een query, sluit af met een puntkomma en kijk naar het resultaat. Cijfers schrijf je in SQL met een punt (7.5).
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## De tabellen
 
 | tabel | kolommen | verwijst naar |
@@ -42,7 +44,7 @@ Daarna altijd: klopt het?
 
 ## Opdracht 1: samen (begeleid)
 
-**1.1** (ik doe) Welke films zijn langer dan twee uur? Toon de titel en de duur.
+**1.1** (ik doe, schrijven) Welke films zijn langer dan twee uur? Toon de titel en de duur.
 
 Vier vragen: wat wil ik zien? ........ Waar staat het? ........ Welke rijen? ........ Tellen of ordenen? ........
 
@@ -52,11 +54,11 @@ FROM ............................
 WHERE ............................;
 ```
 
-**2.1** (wij doen) Hoeveel voorstellingen heeft elke zaal? Toon de naam van de zaal en het aantal.
+**2.1** (wij doen, schrijven) Hoeveel voorstellingen heeft elke zaal? Toon de naam van de zaal en het aantal.
 
 Welk woord staat na "per" of "elke"? ........ Dat komt bij `GROUP BY`.
 
-**2.2** (jij doet) Welke datum, tijd en zaal hebben de voorstellingen van Pixelpret? Zet ze op volgorde van datum en tijd.
+**2.2** (jij doet, schrijven) Welke datum, tijd en zaal hebben de voorstellingen van Pixelpret? Zet ze op volgorde van datum en tijd.
 
 Welke tabellen heb je nodig? ........................ Hoeveel rijen verwacht je? ........
 
@@ -70,31 +72,31 @@ Je mag zelf bedenken wat "de meeste" of "het beste" betekent, als je maar opschr
 
 ### Niveau 1: één tabel
 
-**1.2** Welke films zijn animatiefilms? Toon de titel en de duur, kortste film bovenaan.
+**1.2** (schrijven) Welke films zijn animatiefilms? Toon de titel en de duur, kortste film bovenaan.
 
-**1.3** Hoeveel klanten wonen in Zeist?
+**1.3** (schrijven) Hoeveel klanten wonen in Zeist?
 
 ### Niveau 2: een tabel tellen, of twee of drie tabellen koppelen
 
-**2.3** Hoeveel kaartjes zijn er verkocht voor voorstellingen in Zaal Groen?
+**2.3** (schrijven) Hoeveel kaartjes zijn er verkocht voor voorstellingen in Zaal Groen?
 
 ### Niveau 3: drie of meer tabellen
 
-**3.1** Welk genre trekt de meeste kaartjes? Toon per genre het aantal kaartjes, de meeste bovenaan.
+**3.1** (schrijven) Welk genre trekt de meeste kaartjes? Toon per genre het aantal kaartjes, de meeste bovenaan.
 
-**3.2** De bedrijfsleider denkt: "Utrecht is de woonplaats van de meeste klanten, dus daar komen de meeste kaartjes vandaan." Klopt dat? Zoek uit hoeveel klanten en hoeveel kaartjes elke woonplaats heeft. Zeg wat je ziet.
+**3.2** (schrijven en uitleggen) De bedrijfsleider denkt: "Utrecht is de woonplaats van de meeste klanten, dus daar komen de meeste kaartjes vandaan." Klopt dat? Zoek uit hoeveel klanten en hoeveel kaartjes elke woonplaats heeft. Zeg wat je ziet.
 
 ### Niveau 4 (vwo): rijen die ontbreken
 
-**4.1** Welke film heeft nog geen voorstelling? Een gewone `JOIN` toont die film niet. Schrijf een query die hem wel vindt, en leg uit waarom een `JOIN` hem verliest. Tip: gebruik `LEFT JOIN`. Een rij zonder partner heeft in de kolommen van de andere tabel `NULL`; zoek die rijen met `WHERE kolom IS NULL`.
+**4.1** (schrijven en uitleggen) Welke film heeft nog geen voorstelling? Een gewone `JOIN` toont die film niet. Schrijf een query die hem wel vindt, en leg uit waarom een `JOIN` hem verliest. Tip: gebruik `LEFT JOIN`. Een rij zonder partner heeft in de kolommen van de andere tabel `NULL`; zoek die rijen met `WHERE kolom IS NULL`.
 
-**4.2** Welke klanten hebben nog nooit een kaartje gekocht? Tip: zelfde idee als 4.1.
+**4.2** (schrijven) Welke klanten hebben nog nooit een kaartje gekocht? Tip: zelfde idee als 4.1.
 
-**4.3** Hoeveel kaartjes verkoopt elke film gemiddeld per voorstelling? Rond af op één cijfer achter de komma. Tip: het aantal kaartjes gedeeld door het aantal verschillende voorstellingen. `COUNT(DISTINCT kolom)` telt elke waarde één keer.
+**4.3** (schrijven) Hoeveel kaartjes verkoopt elke film gemiddeld per voorstelling? Rond af op één cijfer achter de komma. Tip: het aantal kaartjes gedeeld door het aantal verschillende voorstellingen. `COUNT(DISTINCT kolom)` telt elke waarde één keer.
 
 ### Extra voor iedereen
 
-**5.1** "Welke film is het populairst?" Kies een opvatting (kaartjes, opbrengst of sterren) en schrijf er de query voor. Schrijf erbij wie dat antwoord wil weten.
+**5.1** (schrijven) "Welke film is het populairst?" Kies een opvatting (kaartjes, opbrengst of sterren) en schrijf er de query voor. Schrijf erbij wie dat antwoord wil weten.
 
 ## Opdracht 3: thuis afmaken
 

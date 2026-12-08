@@ -3,6 +3,8 @@
 Naam: ............................................  Klas: ..............
 Mijn model (A tot F): ........   Partner: ............................
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Gebruik ook je werkblad van R2.5 (modelkaart, handrekening, logboek). Het model heb je samen met je partner gebouwd; de vraag, de proeven, de conclusie en het verslag zijn je eigen werk.
 
 ## Stap 1: mijlpaal 2

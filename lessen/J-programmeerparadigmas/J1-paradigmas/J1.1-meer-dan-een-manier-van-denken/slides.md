@@ -34,9 +34,25 @@ print(totaal)
 <Keuze :opties="['8', '15', '20', '0']" :goed="2" />
 
 <!--
-VOORKENNIS (0:00 tot 0:04). Ophalen uit D1.14. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.14. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Antwoord C, 20. Wie A kiest, overschrijft het totaal in plaats van op te tellen. Wie D kiest, denkt dat het vakje na de lus leeg is.
 Vervolgvraag mondeling: "Hoe vaak krijgt totaal een nieuwe waarde?" Drie keer. Zet "het vakje verandert" op het bord.
+Tweede ophaalvraag mondeling, uit B1.2: "Je zoekt een getal dat er niet in zit, in een lijst van 500 getallen. Hoeveel vergelijkingen doet lineair zoeken?" Vijfhonderd: je moet alles bekijken. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie iets anders zegt, denkt nog aan het beste geval.
+-->
+
+---
+
+# Eén probleem, steeds een andere manier
+
+- Vandaag: jij zegt hoe, of wat
+- Functioneel: functies, map, filter, reduce, recursie
+- Objectgeoriënteerd: objecten en overerving
+- Logisch, en één probleem op drie manieren
+
+<!--
+OVERZICHT (0:03 tot 0:04). Dit is de voorstructurering voor het hele thema: ik noem in één minuut wat de negen lessen opleveren.
+Elke les gaat over een andere manier van denken over hetzelfde soort probleem. Vandaag is de eerste stap: het verschil tussen zelf de stappen bedenken en zeggen wat je wilt.
+Ik leg nu nog niets uit. De namen komen in de les zelf.
 -->
 
 ---
@@ -81,7 +97,7 @@ clicks: 7
 ONTDEKKEN (0:09 tot 0:11). Bedien deze slide in het venster dat de klas ziet.
 Klik 1 tot en met 6: de robot loopt de prijzen af en het vakje links verandert. Laat de klas zeggen wat het vakje wordt voor je klikt.
 Voor klik 7 vraag ik: "Wat antwoordt de slimme assistent?" Klik 7: dezelfde 6.
-Vraag: "Wat is het verschil?" Wie bedenkt de stappen?
+De klas let op het vakje links: wanneer verandert het, en wie bedenkt de stappen? Een leerling verklaart waarom de assistent hetzelfde antwoord geeft zonder dat jij de stappen noemt.
 -->
 
 ---
@@ -93,7 +109,7 @@ build: words
 
 <!--
 ONTDEKKEN (0:11 tot 0:13). Een leerling zegt het verschil in eigen woorden. Dit is de ontdekking in één zin.
-Nog geen vakterm. Die komen op slide 8 en 10.
+Nog geen vakterm. Die komen op slide 9 en 11.
 -->
 
 ---
@@ -104,14 +120,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen wat een paradigma is
-- Zien of een regel hoe of wat zegt
-- Eén opdracht op twee manieren oplossen
+- Uitleggen: een paradigma in één zin
+- Bepalen: hoe of wat, met een reden
+- Oplossen: één opgave met lus en functie
 
 </Stagger>
 
 <!--
 DOELEN (0:13 tot 0:14). De doelen komen bewust na het spel: ze hebben het verschil net zelf gevonden.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: wie meer manieren van denken kent, kiest bewust, en leest ook andermans programma's.
 -->
 
@@ -161,7 +178,7 @@ clicks: 1
 <!--
 CONTROLE 1 (0:19 tot 0:20). Wisbordjes, tegelijk omhoog. Daarna klikken. Antwoord B: 2 keer (14 naar 9, 9 naar 6).
 D (6): telt elke ronde van de lus. C (4): telt de rondes met een vergelijking die iets deed. A (1): mist een verandering.
-Minder dan 80% goed: slide 8 terug, let alleen op het vakje laagste.
+Heeft minder dan 80% het goed, laat dan slide 9 nog eens zien en let alleen op het vakje laagste.
 -->
 
 ---
@@ -182,7 +199,7 @@ Een lus loopt er nog steeds. Jij schrijft hem niet. Dit heet declaratief.
 </div>
 
 <!--
-UITLEG stap 2 (0:20 tot 0:23). Eerst voorspellen: "Wat staat er in laagste?" (6). Dan klikken.
+UITLEG stap 2 (0:20 tot 0:23). Eerst voorspellen: "Wat staat er in laagste?" (6). Dan klikken. De klas let op wat er met de lus gebeurt; een leerling verklaart waarom het antwoord dezelfde 6 is.
 "Er zijn nog steeds stappen, alleen bedenk ik ze niet. Python kiest het hoe. Ik zeg wat ik wil."
 Daarna noem ik declaratief: jij zegt wat, de taal bedenkt hoe.
 -->
@@ -199,7 +216,7 @@ clicks: 1
 CONTROLE 2 (0:23 tot 0:24). Wisbordjes. Antwoord D: sorted(prijzen) zegt wat je wilt, niet hoe er gesorteerd wordt.
 A en C veranderen een vakje: stappen. B is een stap van een lus.
 Zeg vooraf in één zin wat sorted doet: de prijzen van klein naar groot. Python heeft het ingebouwd, net als min, max, sum en len.
-Minder dan 80% goed: terug naar slide 10: "Zie je een stap die jij moet bedenken?"
+Heeft minder dan 80% het goed, ga dan terug naar slide 11 en vraag: "Zie je een stap die jij moet bedenken?"
 -->
 
 ---
@@ -243,7 +260,7 @@ clicks: 5
 CONTROLE 3 en BEGELEIDE INOEFENING (0:27 tot 0:31). Eerst alle vijf op het wisbordje: vijf letters achter elkaar (H W W H W). Daarna per klik één antwoord.
 Ik doe regel 1 voor: "Ik bepaal de stappen zelf, lus en print. Dus hoe." Regel 2 en 3 samen, 4 en 5 alleen.
 Wie bij regel 3 "H" schrijft, ziet de toekenning. Vraag: "Wie bedenkt hoe je het grootste vindt?" Dat zegt het antwoord.
-Minder dan 80% goed: per regel hardop "Bepaal ik de stappen?"
+Heeft minder dan 80% het goed, vraag dan per regel hardop: "Bepaal ik de stappen?"
 -->
 
 ---
@@ -272,7 +289,7 @@ grootste = max(cijfers)
 <!--
 CONTROLE 4 en BEGELEIDE INOEFENING (0:31 tot 0:35). Iedereen schrijft beide manieren op papier en houdt het omhoog. Dan klikken.
 Lus: uitkomst 8. max: 8. Wie grootste = 0 begint, klopt hier, maar de vaste aanpak uit D1.14 is het eerste element.
-Minder dan 80% goed: de lus samen op het bord, zin voor zin uit slide 8.
+Heeft minder dan 80% het goed, doe dan de lus samen op het bord, zin voor zin uit slide 9.
 -->
 
 ---
@@ -281,14 +298,22 @@ Minder dan 80% goed: de lus samen op het bord, zin voor zin uit slide 8.
 
 - Havo: opdracht 1, 2a en 2b
 - Vwo: opdracht 1 en 2
-- Klaar? Opdracht 5
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 5. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 3 en 4 goed gingen.
-Opdracht 1 op papier (3 min). Opdracht 2 heeft een computer nodig, start-up telt mee. Opdracht 3 en 2c (havo) zijn huiswerk.
-Loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 3 en 4 goed gingen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 3 en 2c voor havo zijn huiswerk) en klaar (opdracht 5).
+Opdracht 1 op papier (3 min). Opdracht 2 heeft een computer nodig, start-up telt mee.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe weet je dat je lus klopt?".
 -->
 
 ---
@@ -303,7 +328,7 @@ Loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 een manier van denken over programma's (geen taal). 2 wat, want de taal bedenkt hoe het kleinste gevonden wordt. 3 een teller in een for-lus, en len(getallen).
-Ik sorteer de briefjes na de les op vraag 1.
+Na de les sorteer ik de briefjes op vraag 1 en noteer ik per antwoord het percentage.
 -->
 
 ---

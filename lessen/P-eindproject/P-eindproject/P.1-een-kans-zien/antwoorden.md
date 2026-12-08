@@ -7,10 +7,10 @@ Onderaan staat de **Beoordeling eindproject**: het beoordelingsmodel voor alle t
 | Moment | Slide | Vraag | Goed |
 | --- | --- | --- | --- |
 | Ophaalvraag | 2 | Noor zegt "De app is stom." Wat mis je? | A: wat ze deed, verwachtte en zag gebeuren |
-| 1 | 9 | Welke zin is een probleem, geen oplossing? | B: kinderen staan voor niets op het veld. A, C en D zijn iets wat je maakt of doet |
-| 2 | 12 | Welke vraag levert een verhaal op? | C: vertel over de laatste keer dat de kassa uitviel. A is een mening, B krijgt altijd ja, D is een wens |
-| 3 | 13 | Het ene feit uit het verhaal | Een getal, tijd of naam, bijvoorbeeld "12 minuten in de rij", "drie teams tegelijk", "23 fietsen buiten de rekken". Geen feit: "het is druk" |
-| 4 | 17 | Welke probleemstelling is bruikbaar? | D: Yara vergeet telefonische bestellingen, waardoor klanten soms niets krijgen. A en C zijn alleen een oplossing, B is een mening |
+| 1 | 10 | Welke zin is een probleem, geen oplossing? | B: kinderen staan voor niets op het veld. A, C en D zijn iets wat je maakt of doet |
+| 2 | 13 | Welke vraag levert een verhaal op? | C: vertel over de laatste keer dat de kassa uitviel. A is een mening, B krijgt altijd ja, D is een wens |
+| 3 | 14 | Het ene feit uit het verhaal | Een getal, tijd of naam, bijvoorbeeld "12 minuten in de rij", "drie teams tegelijk", "23 fietsen buiten de rekken". Geen feit: "het is druk" |
+| 4 | 18 | Welke probleemstelling is bruikbaar? | D: Yara vergeet telefonische bestellingen, waardoor klanten soms niets krijgen. A en C zijn alleen een oplossing, B is een mening |
 
 ## Het Noor-script
 
@@ -69,9 +69,9 @@ Feit: 28 leerlingen, 3 onleesbare blaadjes, 600 in plaats van 60, 40 minuten.
 
 ## Het exit-ticket
 
-1. **Probleemstelling in één zin en hoe bereik je de gebruiker?** Goed: wie, situatie, wat en gevolg, zonder oplossing, met een echt iemand buiten de groep en een manier om hem te spreken ("Yara, die op zaterdag in de bakkerij werkt, vergeet telefonische bestellingen, waardoor klanten soms niets krijgen. Ik ga zaterdag langs."). Niet goed: "wij", "de klas", "mensen die ...", een zin met "app" erin, of iemand die niet bereikbaar is.
-2. **Schrijf een vraag die om een verhaal vraagt.** Goed: "Vertel over de laatste keer dat de bestellingen misgingen." Ook goed: "Wat gebeurde er de laatste keer dat je een briefje kwijt was?" Niet goed: "Wat wil je dat de app kan?" of "Zou een app helpen?".
-3. **Uit zijn wereld: één persoon die meedoet, twee woorden met uitleg, één gegeven.** Goed: "de baas; afgelast: de training gaat niet door; minimaal 8: zo veel spelers moeten er zijn; gegeven: naam en komt / komt niet". Niet goed: woorden uit informatica ("database") of algemene woorden ("druk").
+1. (T2) **Probleemstelling in één zin en hoe bereik je de gebruiker?** Doel 3. Goed: wie, situatie, wat en gevolg, zonder oplossing, met een echt iemand buiten de groep en een manier om hem te spreken ("Yara, die op zaterdag in de bakkerij werkt, vergeet telefonische bestellingen, waardoor klanten soms niets krijgen. Ik ga zaterdag langs."). Veelgemaakte foute antwoorden: "wij", "de klas", "mensen die ...", een zin met "app" erin, of iemand die niet bereikbaar is.
+2. (T1) **Schrijf een vraag die om een verhaal vraagt.** Doel 1. Goed: "Vertel over de laatste keer dat de bestellingen misgingen." Ook goed: "Wat gebeurde er de laatste keer dat je een briefje kwijt was?" Veelgemaakte foute antwoorden: "Wat wil je dat de app kan?" of "Zou een app helpen?".
+3. (T2) **Uit zijn wereld: één persoon die meedoet, twee woorden met uitleg, één gegeven.** Doel 2. Goed: "de baas; afgelast: de training gaat niet door; minimaal 8: zo veel spelers moeten er zijn; gegeven: naam en komt / komt niet". Veelgemaakte foute antwoorden: woorden uit informatica ("database") of algemene woorden ("druk").
 
 ## Een ingevuld voorbeeld: het kansblad van Noor
 
@@ -99,7 +99,7 @@ Dit is wat een goede groep na de les en het huiswerk heeft. Gebruik het als maat
 | --- | --- | --- |
 | Gebruiker: "mijn oma" | Bereikbaar en echt, maar is het probleem iets voor een Python-programma? | "Wat doet je oma vaak die ze lastig vindt, met cijfers of lijsten?" |
 | Probleemstelling: "App voor het vergeten van dingen" | Geen wie, geen situatie, een oplossing erin | "Wie? Wanneer was dat de laatste keer?" |
-| Interview: "Wat wil je dat het programma doet?" (vijf keer) | Alleen wensvragen | Terug naar slide 10: de laatste keer, wat deed je, wat gebeurde er daarna |
+| Interview: "Wat wil je dat het programma doet?" (vijf keer) | Alleen wensvragen | Terug naar slide 11: de laatste keer, wat deed je, wat gebeurde er daarna |
 | Het interviewblad bevat geen getallen | Het verhaal is een mening | "Hoeveel? Hoe laat? Hoe vaak?" bij het volgende gesprek |
 
 ## Beoordeling eindproject
@@ -236,7 +236,7 @@ Het risico van een groep van drie of vier is groter dan van een tweetal: één l
 
 ### Eigen werk en AI-hulp
 
-De regels over eigen werk, plagiaat en AI-hulp van het eerste practicum gelden ook hier: zie [de antwoorden van D1.25](../../../D-programmeren/D1-ontwikkelen/D1.25-practicum-afronden/antwoorden.md), onderdeel "Eigen werk, plagiaat en AI-hulp", met het mondelinge gesprek. De twee keuzes over AI-hulp neem ik voor P.1 en zeg ik bij slide 7. Wat bij dit project extra speelt: een gesprek met een echte gebruiker moet echt zijn, dus een verzonnen interview of een door een AI-hulp geschreven interviewblad telt als niet gedaan en wordt zichtbaar bij de regelvragen en de testronde met de gebruiker. De gebruiker mag de docent altijd spreken.
+De regels over eigen werk, plagiaat en AI-hulp van het eerste practicum gelden ook hier: zie [de antwoorden van D1.25](../../../D-programmeren/D1-ontwikkelen/D1.25-practicum-afronden/antwoorden.md), onderdeel "Eigen werk, plagiaat en AI-hulp", met het mondelinge gesprek. De twee keuzes over AI-hulp neem ik voor P.1 en zeg ik bij slide 8. Wat bij dit project extra speelt: een gesprek met een echte gebruiker moet echt zijn, dus een verzonnen interview of een door een AI-hulp geschreven interviewblad telt als niet gedaan en wordt zichtbaar bij de regelvragen en de testronde met de gebruiker. De gebruiker mag de docent altijd spreken.
 
 ### Wat dit mij aan tijd kost
 

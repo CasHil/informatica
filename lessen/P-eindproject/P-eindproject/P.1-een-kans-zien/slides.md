@@ -15,7 +15,7 @@ Voor wie maak je wat?
 <!--
 Les P.1, eerste les van het eindproject (12 lessen). Vorige les: de laatste les van het kernprogramma (F4.2 is de laatste in curriculum.md). Volgende les: P.2 Eisen opstellen.
 Klaarleggen: de groepsindeling (groepen van 3 of 4) bij de deur, wisbordjes en stiften, het werkblad (één per leerling, de bladen 1 tot en met 3 één per groep), de drie gebruikerskaarten (antwoorden.md), exit-tickets.
-Het project en zijn beoordeling staan in antwoorden.md onder "Beoordeling eindproject". Lees dat vooraf; vandaag zeg ik er alleen de korte versie over (slide 7).
+Het project en zijn beoordeling staan in antwoorden.md onder "Beoordeling eindproject". Lees dat vooraf; vandaag zeg ik er alleen de korte versie over (slide 8).
 -->
 
 ---
@@ -32,7 +32,23 @@ Schrijf de letter op je wisbordje.
 VOORKENNIS (0:00 tot 0:03). Ophalen uit F1.1: een klacht heeft drie delen.
 Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken.
 Wie D kiest, springt meteen naar een oplossing. Dat is precies wat we vandaag afleren: "wat bedoel je?" komt eerst.
+Tweede vraag mondeling, uit C2.1: "Een bakkerij houdt bestellingen bij. Noem één ding waar gegevens bij horen, en één gegeven op de kaart van dat ding." Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Goed: bijvoorbeeld de bestelling met het tijdstip, of de klant met zijn telefoonnummer. Noemt iemand een gegeven als ding, dan weet de klas het verschil nog niet goed: ik herhaal "ding is wie of wat, gegeven is één feit erover".
 Brug: "Een klacht in drie delen is eigenlijk een klein verhaal. Vandaag halen we verhalen op bij iemand die zelf iets nodig heeft."
+-->
+
+---
+
+# Twaalf lessen naar een echt product
+
+- P.1 tot P.3: onderzoeken en ontwerpen
+- P.4 tot P.9: plannen, bouwen, bijsturen
+- P.10 tot P.12: testen, presenteren, terugkijken
+- Elke les levert één mijlpaal op
+
+<!--
+OVERZICHT (binnen 0:00 tot 0:03, ongeveer een halve minuut). Dit is de voorstructurering: wat het project oplevert en hoe de lessen samenhangen.
+Ik zeg: "Vandaag zitten we in het eerste stuk: een gebruiker vinden en zijn probleem begrijpen. Daarna ontwerpen we, dan bouwen we in groepen met een demo in P.7, en aan het eind testen we met de gebruiker en kijken we terug."
+Elke les levert een mijlpaal op; de korte versie staat op het werkblad. De beoordeling zeg ik bij de doelen (slide 8).
 -->
 
 ---
@@ -78,6 +94,7 @@ ONTDEKKEN (0:09 tot 0:12). Voorspellen vóór elke klik: "Wat zegt Noor hier den
 Klik 1 en 2: de wens-vraag. Het antwoord is een oplossing, en die bestaat al: het rooster en de chat heeft ze.
 Klik 3 tot en met 6: de verhaalvraag. Laat leerlingen de getallen aanwijzen: 9 van 14, 3 kinderen, 5 ouders.
 Klik 7: het probleem staat niet in haar wens maar in haar verhaal. Een leerling zegt het in eigen woorden voor ik verder klik.
+Waarop de klas let: de getallen in Noors verhaal. Wie verklaart: een willekeurige leerling legt uit waarom het tweede antwoord meer oplevert dan het eerste, en een tweede leerling zegt dat in eigen woorden na.
 -->
 
 ---
@@ -100,14 +117,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een interview afnemen dat om verhalen vraagt
-- De context van je gebruiker beschrijven
-- Een probleemstelling schrijven en toetsen
+- Interviewen: vraag naar verhalen, vind een feit
+- Beschrijven: noem mensen, woorden en gegevens
+- Schrijven: probleemstelling in één zin, drie toetsen
 
 </Stagger>
 
 <!--
 DOELEN (0:13 tot 0:14). Bewust na de ontdekking: de klas heeft het eerste doel al gevoeld.
+Per doel een werkwoord en hoe je het laat zien: een verhaalvraag schrijven en een feit aanwijzen, de context op de kaart zetten, en een probleemstelling schrijven en toetsen. Daar kom ik bij de controles en het exit-ticket op terug.
 Waarom: de beste code lost het verkeerde probleem niet op. Wie eerst het juiste probleem vindt, bouwt later niets voor niets.
 Eén zin over het project: twaalf lessen, groepen van drie of vier, een echt product voor een echte gebruiker. Het cijfer: 70 procent samen, 30 procent voor jezelf. Alles staat op het werkblad.
 Ik zeg ook de keuze over AI-hulp, die ik vooraf heb gemaakt (zie antwoorden.md, Eigen werk en AI-hulp): hulp om iets te begrijpen mag, code of een interview laten schrijven niet, en wat je overneemt staat in je logboek.
@@ -354,15 +372,22 @@ Minder dan 80% goed: samen zin A herschrijven met de vier delen.
 
 # Kies je gebruiker en schrijf je probleemstelling
 
-1. Noem twee mensen die je kunt bereiken
-2. Kies er één met de drie toetsen
-3. Contextkaart en probleemstelling
-4. Interviewplan: wie vraagt, wie schrijft
+- Blad 1 en 2, in de groep
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Breid je interviewplan uit
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Ik keur je gebruiker goed.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN, in de groep (0:36 tot 0:46). Alleen starten als controle 2 en 4 goed gingen. Blad 1 en 2 van het werkblad.
+Ik zeg de zes punten: wat (blad 1 en 2: een gebruiker kiezen, contextkaart, probleemstelling, interviewplan), hoe (in de groep, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik keur de gebruiker goed, wat niet af is, is huiswerk) en klaar (het interviewplan uitbreiden).
 Tijden: stap 1 en 2 samen 4 minuten, stap 3 3 minuten, stap 4 3 minuten. Wat niet af is, is huiswerk.
 Ik loop langs elke groep en keur de keuze van de gebruiker goed (mijlpaal 1, deel a). Drie vragen: kun je hem drie keer spreken? Is het een echt iemand buiten de groep? Past het probleem bij een programma?
 -->
@@ -377,6 +402,7 @@ Ik loop langs elke groep en keur de keuze van de gebruiker goed (mijlpaal 1, dee
 
 <!--
 EXIT-TICKET (0:46 tot 0:49). Alleen, op een briefje, naam en groep erop, inleveren bij de deur.
+Per vraag het doel: vraag 1 doel 3, vraag 2 doel 1, vraag 3 doel 2. Na de les noteer ik per vraag het percentage goed en fout (zie het lesplan).
 Antwoorden staan in antwoorden.md. Vraag 2 is goed als hij begint met "Vertel over de laatste keer ...". Vraag 1 is goed als de zin wie, situatie, wat en gevolg heeft en geen oplossing noemt. Vraag 3 is goed als de woorden echt uit de wereld van de gebruiker komen en niet uit informatica.
 -->
 

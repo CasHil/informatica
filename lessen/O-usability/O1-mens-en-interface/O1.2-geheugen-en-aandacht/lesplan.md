@@ -18,13 +18,13 @@ Aanname: O1.1 is gegeven en de leerlingen kennen de woorden "model", "biologisch
 
 Aan het eind van deze les kan de leerling:
 
-1. uitleggen dat het werkgeheugen ongeveer vier brokken vasthoudt, en een lijst tekens in brokken verdelen;
-2. bij een ontwerp zeggen of het herkennen of herinneren vraagt, en een ontwerp verbeteren zodat de gebruiker minder hoeft te onthouden;
-3. uitleggen waarom een melding of ander opvallend ding een taak verstoort, met behulp van het begrip aandacht.
+1. voor een rij tekens het aantal brokken **bepalen** en zeggen dat het werkgeheugen er ongeveer vier vasthoudt (toepassen). Je laat het zien door het aantal brokken van een rij op te schrijven;
+2. bij een ontwerp **bepalen** of het herkennen of herinneren vraagt, en een ontwerp **verbeteren** zodat de gebruiker minder hoeft te onthouden (toepassen). Je laat het zien door bij een ontwerp H of R te zetten en een verbetering op te schrijven;
+3. **uitleggen** waarom een melding of ander opvallend ding een taak verstoort, met behulp van het begrip aandacht (begrijpen). Je laat het zien door dat in één zin op te schrijven, met het woord aandacht.
 
 Waarom dit ertoe doet: de gebruiker heeft een klein werkgeheugen en één aandacht. Wie een ontwerp maakt dat daar overheen gaat, krijgt fouten die de ontwerper aan de gebruiker toeschrijft ("had beter moeten opletten") maar die in het ontwerp zitten. Eindterm O1 vraagt dit te verklaren met cognitieve modellen. Regel 6 van F1.2 wordt vandaag verklaard.
 
-De doelen komen op slide 5, na het geheugenspel. Dat is een bewuste keuze: de leerlingen merken zelf dat dezelfde lengte niet even moeilijk is, voordat ik zeg wat ze ermee gaan kunnen.
+De doelen komen op slide 5, na het geheugenspel. Dat is een bewuste keuze: de leerlingen merken zelf dat dezelfde lengte niet even moeilijk is, voordat ik zeg wat ze ermee gaan kunnen. De slide toont per doel het werkwoord en het criterium.
 
 Vaste woorden in deze les: **werkgeheugen** (het deel van je geheugen dat je nu gebruikt), **brok** (een eenheid die je al kent; in het vak chunk, één keer genoemd), **herinneren** (uit je hoofd halen) en **herkennen** (zien en weten dat je het kent), **aandacht** (je kunt je aandacht maar op één ding tegelijk richten) en **taak**. Niet in deze les: langetermijngeheugen, hoe vergeten werkt, soorten aandacht.
 
@@ -43,9 +43,11 @@ Vaste woorden in deze les: **werkgeheugen** (het deel van je geheugen dat je nu 
 | 0:37 | Zelfstandig werken | 16 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:46 | Afsluiting | 17, 18 | Exit-ticket, slot | Vult briefje in |
 
-Tijdsom: 4 + 8 + 1 + 4 + 6 + 6 + 5 + 3 + 9 + 4 = 50 minuten.
+Samen: 4 + 8 + 1 + 4 + 6 + 6 + 5 + 3 + 9 + 4 = 50 minuten.
 
 Loopt de les uit: laat het menuspel (slide 8) na het opschrijven vallen en doe alleen het aankruisen, laat de rijen op slide 11 alleen lijst B zien, en kort het zelfstandig werken in tot opdracht 1 en 2a. Het exit-ticket vervalt nooit.
+
+Het langste stuk uitleg achter elkaar is het voordoen op slide 14: 5 minuten, met een vraag aan de klas voor klik 2.
 
 ## Voorkennis activeren
 
@@ -55,6 +57,8 @@ Loopt de les uit: laat het menuspel (slide 8) na het opschrijven vallen en doe a
 - Wie A of D kiest, ziet een combinatie van kleur en vorm niet als zoeken. Terug naar het spel van vorige les, ronde 5.
 - Wie C kiest, denkt dat elk verschil opvalt. Een spiegelbeeld moet je zoeken.
 - Als minder dan 80% B heeft: nog één voorbeeld en opnieuw vragen, daarna door.
+
+Tweede vraag, mondeling, uit F1.2 (eerdere unit): "Regel 6 zegt: laat herkennen, niet onthouden. Wat betekent dat in een formulier?" Goed: laat de gebruiker kiezen uit wat hij ziet, in plaats van iets uit zijn hoofd te typen. Ik kies de leerling met een naamstokje en wacht minstens drie seconden. Een tweede leerling zegt het in eigen woorden. De reden komt op slide 9.
 
 Brug: "Je ogen hebben iets gezien. Wat doet je brein ermee?"
 
@@ -66,6 +70,8 @@ Brug: "Je ogen hebben iets gezien. Wat doet je brein ermee?"
 | 1 | 6, 7 | Werkgeheugen: ongeveer vier brokken, en wat erbij komt duwt iets eruit | Geen langetermijngeheugen |
 | 2 | 8, 9, 10 | Herkennen is makkelijker dan herinneren | Geen vergeetcurve |
 | 3 | 11, 12, 13 | Aandacht is beperkt en lezen gaat vanzelf | Geen soorten aandacht |
+
+**Verbinding:** op slide 9 koppel ik herkennen aan regel 6 van de vuistregelkaart uit F1.2 (van de regel naar de reden), en op slide 12 de aandacht aan opvallen uit O1.1 (de vorige les naar deze).
 
 **Ontdekken (slides 3 en 4, 8 minuten).** Ik bedien het geheugenspel in het venster dat de klas ziet. Papier klaar, pen neer. Twee rijen van elf letters, zeven seconden elk, daarna schrijft de klas op wat ze weet, in de goede volgorde.
 
@@ -92,11 +98,11 @@ Bij "Antwoord" tellen leerlingen hoeveel letters goed op de goede plek staan. Vr
 | 4 | "Er komt een melding binnen. Die neemt een vakje. De eerste groep valt eruit. Ik ben de code kwijt." |
 | 5 | "Zo kan het ook: de app vult de code zelf in. Niets onthouden, niets kwijt. Dit is regel 6: laat herkennen, niet onthouden." |
 
-Ik vraag de klas voor klik 2: "Hoeveel vakjes houd ik over?" Zo maken ze het mee.
+Ik vraag de klas voor klik 2: "Hoeveel vakjes houd ik over?" Zo maken ze het mee. De klas voorspelt, let op welke vakjes vol raken en een leerling (naamstokje) verklaart bij klik 4 waarom de code eruit valt.
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Na een mondelinge vraag wacht ik minstens drie seconden en geef ik de beurt willekeurig (naamstokjes); "zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -119,20 +125,31 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 16, 9 minuten.** Alleen starten als moment 2 tot en met 5 goed gingen. Anders eerst opdracht 1 klassikaal en de tijd voor zelfstandig werken inkorten.
+**Slide 16, 9 minuten.** Begin pas als moment 2 tot en met 5 goed gingen. Gingen ze niet goed, doe dan eerst opdracht 1 klassikaal en kort het zelfstandig werken in.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 1 | Brokken tellen in tekens | in de les | in de les, snel | 3 havo, 2 vwo |
-| 2 | Herkennen of herinneren bij zes ontwerpen | a in de les, b huiswerk | alleen a, in de les; b huiswerk | 4 havo, 3 vwo |
-| 3 | Een code over twee schermen | 3a in de les, 3b en 3c huiswerk | huiswerk | 2 in de les |
-| 4 | Aandacht: acht gedragingen van een app sorteren | huiswerk | huiswerk | 8 |
-| 5 | Miller of Cowan: waarom zeven of vier | extra | in de les | 4 |
-| 6 | Zelf een geheugentest doen | extra | extra | 10 |
+De instructie telt mee in de negen minuten en staat ook op de slide:
+
+- Wat: havo opdracht 1, 2 en 3a; vwo opdracht 1, 2a en 5.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: negen minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 6.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 1 | vastzetting | Brokken tellen in tekens | in de les | in de les, snel | 3 havo, 2 vwo |
+| 2 | vastzetting | Herkennen of herinneren bij zes ontwerpen | a in de les, b huiswerk | alleen a, in de les; b huiswerk | 4 havo, 3 vwo |
+| 3 | verdieping | Een code over twee schermen | 3a in de les, 3b en 3c huiswerk | huiswerk | 2 in de les |
+| 4 | vastzetting | Aandacht: acht gedragingen van een app sorteren | huiswerk | huiswerk | 8 |
+| 5 | verdieping | Miller of Cowan: waarom zeven of vier | extra | in de les | 4 |
+| 6 | synthese | Zelf een geheugentest doen | extra | extra | 10 |
 
 Havo in de les: 3 + 4 + 2 = 9 minuten. Vwo in de les: 2 + 3 + 4 = 9 minuten. Papier en pen; geen computer.
 
 Huiswerk (ongeveer): havo 15 minuten (2b, 3b, 3c en 4); vwo 15 minuten (2b, 3 en 4).
+
+Wie bij moment 2 tot en met 5 fout had, werkt de eerste minuten met mij aan opdracht 1 en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 1 en 2 vraag ik "Wat is je volgende stap?", bij 3 en 5 "Hoe controleer je dat?".
 
 ## Afsluiting (exit-ticket)
 
@@ -143,7 +160,7 @@ Huiswerk (ongeveer): havo 15 minuten (2b, 3b, 3c en 4); vwo 15 minuten (2b, 3 en
 3. Waarom storen meldingen bij een taak? (doel 3, antwoord: aandacht is beperkt en een melding trekt die weg van de taak)
 4. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 1. Dat bepaalt of ik O1.3 begin met één voorbeeld extra.
+Na de les noteer ik per antwoord het percentage. Vraag 1: vier … %, zeven … %, elf … %, anders … %. Vraag 2: goed … %, fout … % (twee keer hetzelfde soort). Vraag 3: goed … %, fout … % (het oog of het scherm in plaats van aandacht). Is minder dan 80% goed bij vraag 1, dan begin ik de volgende les met één extra opgave over brokken tellen op het bord.
 
 Slide 18: het scherm onthoudt, de gebruiker kiest. Vooruitblik op O1.3, Fitts en Hick.
 
@@ -152,7 +169,7 @@ Slide 18: het scherm onthoudt, de gebruiker kiest. Vooruitblik op O1.3, Fitts en
 - **Havo:** brokken tellen, herkennen en herinneren benoemen, een stroom verbeteren, meldingen als voorbeeld van aandacht.
 - **Vwo:** opdracht 5: waarom Miller zeven vond en Cowan vier (herhalen in je hoofd; Baddeley en Hitch noemen dat de fonologische lus, één keer, nakijken), en wat dat voor een menu betekent.
 - **Sneller klaar (beide):** opdracht 6, een eigen geheugentest bij een klasgenoot.
-- **Meer steun nodig:** opdracht 1 samen met de buurman en eerst de voorbeelden op slide 14.
+- **Meer steun nodig:** opdracht 1 samen met je buur en eerst de voorbeelden op slide 14.
 
 ## Misconcepties
 
@@ -168,7 +185,7 @@ Slide 18: het scherm onthoudt, de gebruiker kiest. Vooruitblik op O1.3, Fitts en
 
 - Deck: `slides.md` in deze map (`npm run les -- O1.2` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, papier of schrift per leerling, briefjes voor het exit-ticket, een stopwatch of de klok van de klas.
+- Wisbordjes en stiften (controlemomenten bij alle doelen), papier of schrift per leerling (het geheugenspel, doel 1), briefjes voor het exit-ticket, een stopwatch of de klok van de klas (de rijen met tijdmeting, doel 3). Het menuspel op slide 8 dient doel 2.
 - Slide 3, 8 en 11 zijn interactief of hangen van een klok af; bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Alle codes en pagina's zijn verzonnen.
 - Bronnen (nakijken: ik heb de teksten niet voor me gehad; de cijfers zijn afgerond):

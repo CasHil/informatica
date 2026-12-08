@@ -33,6 +33,8 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit D2.3: een randgeval is een paar, aan elk
 Iedereen schrijft een letter en steekt het bordje op mijn teken tegelijk omhoog. Daarna pas klikken.
 Wie C kiest, blijft aan één kant (beide gratis). Wie A of D kiest, noemt twee gewone waarden of twee uitersten.
 Vervolgvraag mondeling: "Waarom test je niet gewoon alle bedragen?" Dat is straks de vraag van de les.
+Tweede vraag mondeling, een traceervraag uit D1.14. Schrijf op het bord: plek = 0, for ander in [3, 1, 3]: if ander < 3: plek = plek + 1. "Welke waarde heeft plek hierna?" (één). Wie drie zegt, leest de if niet. Wie twee zegt, telt de gelijke 3 mee. Dezelfde regels komen op slide 7 terug.
+Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 -->
 
 ---
@@ -60,10 +62,10 @@ Regel: jullie zeggen eerst wat eruit moet komen, dan voer ik uit.
 <!--
 ONTDEKKEN (0:04 tot 0:09). Bedien deze slide in het venster dat de klas ziet. Typ de lijst die de klas roept.
 Voor elke test: "Wat verwacht je?" Dan pas op Enter. Zet voor elke lijst die klopt een groen streepje op het bord.
-Bijna iedereen kiest lijsten met allemaal verschillende getallen. Die slagen allemaal. Laat de klas vijf of zes lijsten proberen.
+De klas let op welke lijsten wel en niet slagen. Bijna iedereen kiest lijsten met allemaal verschillende getallen. Die slagen allemaal. Laat de klas vijf of zes lijsten proberen.
 Stokt het na zes slagende lijsten: "Welk soort lijst hebben we nog niet geprobeerd?" Niet meer verklappen.
 Zodra iemand een dubbel getal noemt (zoals 3 1 3 of 4 4 7), laat je het programma falen. Vraag: "Waarom zaten jullie er eerst niet op?"
-Nog niet uitleggen wat er mis is: dat doen we na de doelen.
+Een leerling verklaart wat de lijsten die slaagden gemeen hadden. Nog niet uitleggen wat er mis is: dat doen we na de doelen.
 -->
 
 ---
@@ -75,10 +77,11 @@ clicks: 3
 <AlleLijsten />
 
 <!--
-ONTDEKKEN (0:09 tot 0:11). Eerst voorspellen: "Hoeveel verschillende lijsten zijn er van 5 getallen, elk van 1 tot 10?" Laat ze gokken.
+ONTDEKKEN (0:09 tot 0:11). Eerst voorspellen: "Hoeveel verschillende lijsten zijn er van 5 getallen, elk van 1 tot 10?" Laat ze gokken. De klas let op hoeveel nullen er per klik bij komen.
 Klik 1: 100 000. Met één test per seconde ben jij 28 uur bezig. Een computer met een miljoen tests per seconde: een tiende seconde.
 Klik 2: 10 getallen: 10 miljard lijsten. Computer: bijna 3 uur. Klik 3: 20 getallen: een 1 met 20 nullen. Computer: 3 miljoen jaar.
 "Eén getal erbij is tien keer zoveel lijsten." Conclusie: alle lijsten testen kan niet. Maar je moet toch zeker weten dat het klopt?
+Een leerling verklaart waarom één getal erbij tien keer zoveel lijsten geeft.
 Vraag: hoe dan? Laat ze twee seconden stil zijn. Dat is het doel van deze les.
 -->
 
@@ -90,9 +93,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Fouten vinden met slimme testlijsten
-- Uitleggen waarom geslaagde tests niets bewijzen
-- Redeneren dat selection sort altijd klopt
+- Vinden: een tegenvoorbeeld bij een foute functie
+- Uitleggen: wat geslaagde tests niet bewijzen
+- Bepalen: wat na ronde k vooraan staat
 
 </Stagger>
 
@@ -136,13 +139,15 @@ const stappen = [
 <LijstSpoor :code="code" :stappen="stappen" :vak="62" />
 
 <!--
-VOORDOEN, hardop denken (0:12 tot 0:15). Eerst de uitleg van het programma in één zin: elk getal gaat naar de plek "hoeveel getallen zijn kleiner dan ik".
+VOORDOEN, hardop denken (0:12 tot 0:15). Ik loop de code regel voor regel na en noem de waarden van getal, plek en uitkomst hardop. Haakt een leerling af, dan klik ik een stap terug.
+Eerst de uitleg van het programma in één zin: elk getal gaat naar de plek "hoeveel getallen zijn kleiner dan ik".
 Nieuw: [0] * len(lijst) maakt een lijst met evenveel nullen (zeg het één keer). Verder is alles bekend.
 Ik denk hardop, in drie vragen die ik elke keer stel: "Waar gaat dit getal heen?" "Is die plek al bezet?" "Wat gebeurt er dan?"
 Klik 3 en 4: "Eerste getal 3. Hoeveel zijn kleiner? Alleen de 1. Plek 1." Klik 5: de 3 gaat naar plek 1. Klik 6 en 7: de 1 gaat naar plek 0.
 Klik 8 tot 10: "Weer een 3. Weer plek 1. Maar die plek is al bezet. De tweede 3 komt eroverheen." Klik 11: de uitvoer.
 Zeg erbij: bij verschillende getallen heeft elk getal een eigen aantal kleinere getallen, dus een eigen plek. Daarom leek het zo lang te kloppen.
 Dat is ook de les: een tegenvoorbeeld kun je naspelen, zoals in D2.2.
+Verbinding: de uitvoer [1, 3, 0] die de klas net op slide 4 zag, komt nu uit de regels van het programma.
 -->
 
 ---
@@ -232,7 +237,7 @@ clicks: 9
 
 <!--
 UITLEG stap 3 (0:20 tot 0:24). Eén nieuw idee: een zin die na elke ronde waar blijft. Vóór klik 1: "Dit is selection sort uit B1.4."
-Voorspellen voor elke wissel: "Welke getallen staan er na ronde 2 vooraan?" Laat ze het hardop zeggen, dan klikken.
+Voorspellen voor elke wissel: "Welke getallen staan er na ronde 2 vooraan?" Laat ze het hardop zeggen, dan klikken. De klas let op welke getallen vooraan staan; een leerling verklaart wat er na elke ronde waar is.
 Twee klikken per ronde: eerst de kleinste van de rest (geel), dan de wissel. Vooraan wordt donkergroen.
 Na klik 2: "Wat is er nu waar?" Laat een leerling het zeggen. Na klik 4 en 6 weer. Richting klik 8: "Wat verandert er in de zin?" Het getal.
 Klik 4: de 2 staat al op plek 1, dus er is niets te wisselen. De zin blijft toch waar.
@@ -360,15 +365,23 @@ Heeft minder dan 80% versie A goed, schrijf dan het verschil tussen range(len(li
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2, 3a en 4a
-- Vwo: opdracht 2b en 2c, 3b, 5a en 5b
-- Klaar? Opdracht 7a en 7b op papier
+- Havo: opdracht 2, 3a, 4a
+- Vwo: opdracht 2b, 2c, 3b, 5a, 5b
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 7a en 7b. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Pas beginnen als controle 3, 4 en 5 goed gingen. Alles gaat op papier; opdracht 7 voeren de leerlingen thuis op de computer uit.
-Ik loop eerst langs de leerlingen die bij controle 3 of 4 een foute letter kozen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7a en 7b op papier).
+Wie bij controle 3, 4 of 5 onder de balk zat, werkt eerst met mij aan opdracht 2a (havo) of 2b (vwo). Ik loop eerst langs de leerlingen die bij controle 3 of 4 een foute letter kozen en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Huiswerk havo: opdracht 3b, 4b en 7 (ongeveer 25 minuten). Vwo: opdracht 3a, 4a, 4b, 5c, 6 en 7 (ongeveer 40 minuten); 5d is extra.
 -->
 
@@ -384,7 +397,7 @@ Huiswerk havo: opdracht 3b, 4b en 7 (ongeveer 25 minuten). Vwo: opdracht 3a, 4a,
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden. 1: niet zeker (doel 2): je weet alleen iets over die 50 lijsten; één tegenvoorbeeld is genoeg om te zeggen dat het fout is.
 2: bijvoorbeeld leeg, één getal, dubbele getallen, al gesorteerd, omgekeerd, allemaal gelijk (doel 1). 3: 1 en 3, en de zin: na ronde 2 staan de 2 kleinste vooraan (doel 3).
-Ik sorteer de briefjes na de les op vraag 1: wie "ja" schrijft, denkt nog dat tests bewijzen.
+Ik noteer per antwoord het percentage. Ik sorteer de briefjes na de les op vraag 1: wie "ja" schrijft, denkt nog dat tests bewijzen. Is bij een vraag minder dan 80% goed, dan begin ik B1.9 met één wisbordvraag van dat soort.
 -->
 
 ---

@@ -4,7 +4,7 @@ Alle rekenwerk en alle code is met Python 3 gecontroleerd.
 
 ## Opdracht 0
 
-Open vraag: er is geen goed antwoord, de reden telt. Een redelijke verdeling om naast de klas te leggen (geheim, kloppend, bereikbaar):
+(T2) Open vraag: er is geen goed antwoord, de reden telt. Een redelijke verdeling om naast de klas te leggen (geheim, kloppend, bereikbaar):
 
 | Systeem | Geheim | Kloppend | Bereikbaar | Reden |
 | --- | --- | --- | --- | --- |
@@ -17,7 +17,7 @@ Goed werk: de som is 10, de verdelingen verschillen per systeem en elke verdelin
 
 ## Opdracht 1
 
-**a.**
+**a.** (T1)
 
 | Maatregel | Omhoog | Kan omlaag | Waarom |
 | --- | --- | --- | --- |
@@ -25,7 +25,7 @@ Goed werk: de som is 10, de verdelingen verschillen per systeem en elke verdelin
 | Een back-up op een andere plek | bereikbaar en kloppend | geheim | er is een extra kopie, die ook weg kan raken of gelezen kan worden |
 | Een maatregel van jezelf | open | open | de omlaag-kolom moet iets echts zijn, geen "niets" |
 
-**b.**
+**b.** (T1)
 
 | Maatregel | Omhoog | Kan omlaag |
 | --- | --- | --- |
@@ -35,7 +35,7 @@ Goed werk: de som is 10, de verdelingen verschillen per systeem en elke verdelin
 
 ## Opdracht 2
 
-| Maatregel | Omhoog | Kan omlaag of kost |
+(T1) | Maatregel | Omhoog | Kan omlaag of kost |
 | --- | --- | --- |
 | Wachtwoord van 14 tekens | geheim | bereikbaar voor wie het vergeet; gemak |
 | Updates in de nacht | geheim en kloppend (fouten gerepareerd) | bereikbaar als een update misgaat of het systeem opnieuw moet starten |
@@ -47,7 +47,7 @@ Andere goede antwoorden zijn welkom, als de omlaag-kolom iets echts noemt.
 
 ## Opdracht 3
 
-**a.** Uitvaltijd = 8760 × uitval:
+**a.** (T1) Uitvaltijd = 8760 × uitval:
 
 | Beschikbaarheid | Uitval | Uitvaltijd per jaar in uren |
 | --- | --- | --- |
@@ -56,17 +56,17 @@ Andere goede antwoorden zijn welkom, als de omlaag-kolom iets echts noemt.
 | 99,9% | 0,1% | 8,76 |
 | 99,99% | 0,01% | 0,876 (ongeveer 52,6 minuten) |
 
-**b.** Bij 99%: 87,6 uur × 200 euro = 17 520 euro. Bij 99,9%: 8,76 × 200 = 1752 euro. Het verschil is 15 768 euro per jaar.
+**b.** (T1) Bij 99%: 87,6 uur × 200 euro = 17 520 euro. Bij 99,9%: 8,76 × 200 = 1752 euro. Het verschil is 15 768 euro per jaar.
 
-**c.** Open. Een goed antwoord kiest een systeem waar uitval veel kost of gevaarlijk is (het dossier, de brandmelder) en zegt dat de extra negen daar meer oplevert dan hij kost. Voor het weer of het rooster is 99% vaak genoeg.
+**c.** (I) Open. Een goed antwoord kiest een systeem waar uitval veel kost of gevaarlijk is (het dossier, de brandmelder) en zegt dat de extra negen daar meer oplevert dan hij kost. Voor het weer of het rooster is 99% vaak genoeg.
 
 ## Opdracht 4
 
-**a.** Uitvoer: `87.6`.
+**a.** (T1) Uitvoer: `87.6`.
 
-**b.** `print(round(uitval_in_uren(99.9), 2))` geeft `8.76`; `print(round(uitval_in_uren(99.99), 2))` geeft `0.88` (afgerond op twee decimalen). Dat klopt met opdracht 3 (0,876). Zonder `round` staat er een staartje door de manier waarop de computer decimale getallen bewaart (bijvoorbeeld 8.759999999999502).
+**b.** (T1) `print(round(uitval_in_uren(99.9), 2))` geeft `8.76`; `print(round(uitval_in_uren(99.99), 2))` geeft `0.88` (afgerond op twee decimalen). Dat klopt met opdracht 3 (0,876). Zonder `round` staat er een staartje door de manier waarop de computer decimale getallen bewaart (bijvoorbeeld 8.759999999999502).
 
-**c.**
+**c.** (T2)
 
 ```python
 def uitval_in_minuten(percentage):
@@ -75,7 +75,7 @@ def uitval_in_minuten(percentage):
 
 `uitval_in_minuten(99.99)` geeft ongeveer 52.6 (met `round(..., 1)`: `52.6`).
 
-**d.**
+**d.** (T2)
 
 ```python
 def haalbaar(percentage, max_uren):
@@ -86,27 +86,27 @@ def haalbaar(percentage, max_uren):
 
 ## Opdracht 5
 
-**a.** `True` en `False`.
+**a.** (T1) `True` en `False`.
 
-**b.** Je ziet dát de tekst veranderd is: bij één teken verschil is de vingerafdruk een heel andere. Je ziet niet wat het was, en niet door wie. En de hash voorkomt de verandering niet.
+**b.** (I) Je ziet dát de tekst veranderd is: bij één teken verschil is de vingerafdruk een heel andere. Je ziet niet wat het was, en niet door wie. En de hash voorkomt de verandering niet.
 
-**c.** Op een andere plek dan de gegevens zelf, en zo dat niemand ze kan aanpassen. Een aanvaller die de tekst én de vingerafdruk samen kan veranderen, wordt niet betrapt.
+**c.** (I) Op een andere plek dan de gegevens zelf, en zo dat niemand ze kan aanpassen. Een aanvaller die de tekst én de vingerafdruk samen kan veranderen, wordt niet betrapt.
 
 ## Opdracht 6
 
-Open. Let op: elke eigenschap heeft een niveau én een reden; de maatregel noemt wat omlaag kan.
+(I) Open. Let op: elke eigenschap heeft een niveau én een reden; de maatregel noemt wat omlaag kan.
 
 ## Opdracht 7
 
-**a.** 0,999 × 0,999 = 0,998001, dus 99,8001%. De uitval is 0,1999% van 8760 uur, ongeveer 17,5 uur per jaar. Dat is bijna het dubbele van elk onderdeel apart. Twee dingen die allebei moeten werken maken het geheel zwakker dan elk deel.
+**a.** (T2) 0,999 × 0,999 = 0,998001, dus 99,8001%. De uitval is 0,1999% van 8760 uur, ongeveer 17,5 uur per jaar. Dat is bijna het dubbele van elk onderdeel apart. Twee dingen die allebei moeten werken maken het geheel zwakker dan elk deel.
 
-**b.** 0,999 × 0,99 = 0,98901, dus 98,901%. Uitval ongeveer 96,3 uur per jaar. Eerst de server verbeteren: de zwakste schakel bepaalt het meest.
+**b.** (T2) 0,999 × 0,99 = 0,98901, dus 98,901%. Uitval ongeveer 96,3 uur per jaar. Eerst de server verbeteren: de zwakste schakel bepaalt het meest.
 
 ## Exit-ticket
 
-1. Een goed voorbeeld: geheim hoog (medische gegevens zijn privé), kloppend hoog (een verkeerde afspraak of medicijn kan schade geven), bereikbaar midden of hoog (zonder agenda geen afspraken, maar de praktijk kan bellen). De reden telt, niet het niveau.
-2. Geheim omhoog. Bereikbaar omlaag: raakt de sleutel kwijt, dan is alles kwijt.
-3. Ongeveer 53 minuten (52,6). Veelgemaakt: 5,26 (verkeerde macht van tien), 8,76 uur (het verkeerde percentage) of 0,01 minuten.
+1. (T2, doel 1) Een goed voorbeeld: geheim hoog (medische gegevens zijn privé), kloppend hoog (een verkeerde afspraak of medicijn kan schade geven), bereikbaar midden of hoog (zonder agenda geen afspraken, maar de praktijk kan bellen). De reden telt, niet het niveau. Veelgemaakt: alle drie hoog zonder reden, of alleen een niveau.
+2. (T1, doel 2) Geheim omhoog. Bereikbaar omlaag: raakt de sleutel kwijt, dan is alles kwijt. Veelgemaakt: "alles gaat omhoog" (de maatregel heeft geen prijs).
+3. (T1, doel 3) Ongeveer 53 minuten (52,6). Veelgemaakt: 5,26 (verkeerde macht van tien), 8,76 uur (het verkeerde percentage) of 0,01 minuten.
 
 ## Veelgemaakte fouten
 

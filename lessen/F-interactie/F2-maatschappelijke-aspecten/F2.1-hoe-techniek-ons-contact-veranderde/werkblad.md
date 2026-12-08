@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Noor en Sam wonen in verschillende steden. Je kijkt hoe Noor contact heeft met Sam, met zes middelen.
 
 ## Deel A: de kaarten (knip uit, per tweetal één set)

@@ -42,6 +42,18 @@ Die laatste kolom is wat "eerlijk" betekent: ook als alles groen is, kan de leer
 
 **Als het proces een eis echt niet haalt.** Voorbeeld: een leerling kiest voor de kamer een eigen scenario met `buiten=0`. Dan is de verwarming te zwak om 20 graden te houden (bij 20 graden verliest de kamer meer warmte dan de verwarming levert). K1 kan dan niet gehaald worden, wat de ronde ook is. Dat is een goed gebrek om op te schrijven: de eis en het proces passen niet bij elkaar. Een leerling die dat zegt, laat zien dat hij het model begrijpt.
 
+## Niveau per opdracht (RTTI)
+
+| Opdracht | Niveau |
+| --- | --- |
+| Stap 1, de toets op alle scenario's | (T1) |
+| Stap 2, verbeteren | (T2) |
+| Stap 3, de eindbalans | (I) |
+| Stap 4, de proef voor de demo | (T2) |
+| Voor vwo, een eigen scenario | (I) |
+| Reflectieformulier, vraag 1 tot en met 4 | (I) |
+| Reflectieformulier, vraag 5 | (I) |
+
 ## De controlemomenten en het exit-ticket
 
 | Moment | Slide | Goed | Fout betekent |
@@ -53,10 +65,10 @@ Die laatste kolom is wat "eerlijk" betekent: ook als alles groen is, kan de leer
 
 **Het exit-ticket.**
 
-1. Eén verandering met de eis die viel en het getal erna, bijvoorbeeld "RONDE van 2000 naar 1500: S2 ging van 3900 naar 2400". (doel 2)
-2. Omdat een andere dag andere aankomsten, een andere buitentemperatuur of een storing kan hebben, waardoor een eis alsnog valt. (doel 1)
-3. Een voorspelling met een getal en wat de toets zei. (doel 3)
-4. Open vraag.
+1. (T1) Eén verandering met de eis die viel en het getal erna, bijvoorbeeld "RONDE van 2000 naar 1500: S2 ging van 3900 naar 2400". (doel 2) Veelgemaakte foute antwoorden: twee veranderingen genoemd, of geen getal erbij ("het werkt nu").
+2. (I) Omdat een andere dag andere aankomsten, een andere buitentemperatuur of een storing kan hebben, waardoor een eis alsnog valt. (doel 1) Veelgemaakt fout antwoord: "het was toeval" zonder te zeggen wat er op een andere dag anders is.
+3. (T2) Een voorspelling met een getal en wat de toets zei. (doel 3) Veelgemaakt fout antwoord: een voorspelling zonder getal, of achteraf opgeschreven.
+4. Open vraag, geen label.
 
 ## Het beoordelingsmodel
 

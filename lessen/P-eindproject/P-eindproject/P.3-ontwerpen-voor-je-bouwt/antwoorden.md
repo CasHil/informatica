@@ -23,7 +23,7 @@ TypeError: '>=' not supported between instances of 'str' and 'int'
 
 Dat is de tekst vanaf Python 3.11; ook in oudere versies staat deze zin in de melding. De oplossing is geen andere code maar een afspraak: `tel_komers` geeft een getal terug. Yara past één regel aan (`return n`). Gecontroleerd met Python 3: met de afspraak geeft `genoeg_spelers(tel_komers(spelers), 8)` bij twee komers `False`.
 
-## De kaart van `genoeg_spelers`
+## De kaart van `genoeg_spelers` (T1)
 
 | naam | erin | eruit | voorbeeld |
 | --- | --- | --- | --- |
@@ -107,9 +107,9 @@ De kaarten zijn gecontroleerd met een Python-programma dat ze uitvoert: `tel_kom
 
 ## Het exit-ticket
 
-1. **Een functiekaart met een voorbeeld.** Goed: een naam, erin met soort, eruit met soort (getal, tekst, lijst, niets of waar/niet waar) en een aanroep met uitkomst. Niet goed: "eruit: print", "eruit: het resultaat", een voorbeeld zonder uitkomst.
-2. **Wat ziet de gebruiker na een foute invoer?** Goed: een tekst die zegt wat mis was en wat wel kan ("Dat kan niet. Typ 1, 2 of 3."). Niet goed: "Fout", of een lege regel.
-3. **Welke laag verandert bij een nieuwe laptop?** Goed: de fysieke laag (de laptop zelf), en ook de logische laag als het besturingssysteem anders is; de eigen code in de toepassingslaag blijft hetzelfde. Niet goed: "alleen de toepassingslaag" of "alles".
+1. (T2) **Een functiekaart met een voorbeeld.** Doel 1. Goed: een naam, erin met soort, eruit met soort (getal, tekst, lijst, niets of waar/niet waar) en een aanroep met uitkomst. Veelgemaakte foute antwoorden: "eruit: print", "eruit: het resultaat", een voorbeeld zonder uitkomst.
+2. (T2) **Wat ziet de gebruiker na een foute invoer?** Doel 2. Goed: een tekst die zegt wat mis was en wat wel kan ("Dat kan niet. Typ 1, 2 of 3."). Veelgemaakte foute antwoorden: "Fout", of een lege regel.
+3. (T1) **Welke laag verandert bij een nieuwe laptop?** Doel 3. Goed: de fysieke laag (de laptop zelf), en ook de logische laag als het besturingssysteem anders is; de eigen code in de toepassingslaag blijft hetzelfde. Veelgemaakte foute antwoorden: "alleen de toepassingslaag" of "alles".
 
 ## Mijlpaal 3 beoordelen
 

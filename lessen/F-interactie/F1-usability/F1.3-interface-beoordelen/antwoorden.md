@@ -33,11 +33,11 @@ Grensgevallen: probleem 2 past ook onder regel 6 (je moet onthouden wat M-3 is);
 | 4 (slide 13, rooster laadt acht seconden) | 2 (klein): elke dag, hindert, de taak lukt na wachten |
 | 5 (slide 15) | D (vraag om bevestiging of Ongedaan maken) |
 
-## Opdracht 1
+## Opdracht 1 (T1)
 
 Eigen lijst. De klas vindt samen meestal minstens zes van de acht. Een leerling die er twee of drie vindt, zit in het gebruikelijke bereik (voor het eerst kijken); de les gaat erom dat niemand alle acht vindt.
 
-## Opdracht 2 en 3
+## Opdracht 2 (T2) en 3 (T2)
 
 Zie de tabel hierboven. Beoordeel een leerlingwerkblad zo: het probleem moet echt in Pauzehap zitten (geen smaak), de drie delen moeten er staan, de regel moet passen, de ernst moet een reden hebben en de verbetering moet het probleem zelf oplossen.
 
@@ -64,20 +64,24 @@ Havo: minimaal 3 problemen, de reden mag korter zijn (een of twee vragen noemt a
 
 ## Opdracht 5 (vwo, huiswerk)
 
-**a.** Een goed antwoord kiest op ernst en op moeite: 8 en 7 samen (een verandering aan het scherm Betalen, ernst 4 en 2), 5 (ernst 3, weinig moeite: een vraag erbij) en 6 (ernst 3, enige moeite). De volgorde 8, 5, 6 is verdedigbaar. Andere keuzes zijn goed als de ernst en de moeite worden genoemd.
+**a.** (I) Een goed antwoord kiest op ernst en op moeite: 8 en 7 samen (een verandering aan het scherm Betalen, ernst 4 en 2), 5 (ernst 3, weinig moeite: een vraag erbij) en 6 (ernst 3, enige moeite). De volgorde 8, 5, 6 is verdedigbaar. Andere keuzes zijn goed als de ernst en de moeite worden genoemd.
 
-**b.** Bijvoorbeeld 3 (reclamebalk, ernst 1) en 4 (hulp, ernst 1): ze hinderen niemand echt en kosten tijd (nieuwe tekst schrijven).
+**b.** (I) Bijvoorbeeld 3 (reclamebalk, ernst 1) en 4 (hulp, ernst 1): ze hinderen niemand echt en kosten tijd (nieuwe tekst schrijven).
 
-**c.** Regel 4 en regel 7. Terug staat op elk scherm op dezelfde plek; Zelfde als gisteren is de snelle weg voor wie dagelijks hetzelfde bestelt.
+**c.** (T2) Regel 4 en regel 7. Terug staat op elk scherm op dezelfde plek; Zelfde als gisteren is de snelle weg voor wie dagelijks hetzelfde bestelt.
 
-## Extra voor wie klaar is
+## Extra voor wie klaar is (T2)
 
 Regel 4 en regel 7 (zie hierboven). Daarnaast mag een leerling bijvoorbeeld de duidelijke knop Verder noemen (regel 4) of dat het scherm Mand het overzicht toont (regel 6).
 
 ## Exit-ticket
 
-1. Voorbeeld: "Ik tikte twee keer op Betaal, ik verwachtte één keer te betalen, ik betaalde twee keer. Regel 5 (Voorkom fouten)."
-2. 1 (cosmetisch). Het komt vaak voor (op elk scherm), maar het hindert niemand en je kunt alles doen. Een antwoord "4 omdat iedereen het ziet" laat zien dat vaak en erg zijn verward.
-3. Een verbetering die het probleem zelf oplost: korte hulp bij het scherm waar je bent, die je kunt doorzoeken. Een antwoord "de pdf korter maken" is half goed (kort, maar niet bij de taak).
+1. (doel 1, T1) Voorbeeld: "Ik tikte twee keer op Betaal, ik verwachtte één keer te betalen, ik betaalde twee keer. Regel 5 (Voorkom fouten)."
+2. (doel 2, T2) 1 (cosmetisch). Het komt vaak voor (op elk scherm), maar het hindert niemand en je kunt alles doen. Een antwoord "4 omdat iedereen het ziet" laat zien dat vaak en erg zijn verward.
+3. (doel 3, T2) Een verbetering die het probleem zelf oplost: korte hulp bij het scherm waar je bent, die je kunt doorzoeken. Een antwoord "de pdf korter maken" is half goed (kort, maar niet bij de taak).
 
-Veelgemaakte fouten: bij vraag 1 alleen "regel 5" zonder de drie delen; bij vraag 2 een hoge ernst vanwege het aantal mensen; bij vraag 3 een verbetering die alleen een kleiner bestand is.
+Veelgemaakte fouten:
+
+- Vraag 1: alleen "regel 5" zonder de drie delen, of regel 3 of 1 zonder uitleg.
+- Vraag 2: een hoge ernst vanwege het aantal mensen.
+- Vraag 3: een verbetering die alleen een kleiner bestand is, of "een handleiding".

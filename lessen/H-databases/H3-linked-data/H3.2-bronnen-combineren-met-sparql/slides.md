@@ -32,7 +32,7 @@ clicks: 1
 VOORKENNIS (0:00 tot 0:04). Ophalen uit H3.1: een triple lezen, onderwerp, predicaat, object, van links naar rechts.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna klikken. Goed: C.
 Wie A kiest, draait onderwerp en object om: terug naar de pijl van H3.1. Wie B of D kiest, leest het predicaat niet mee.
-Daarna mondeling, om C5.2 op te halen: "Wat deed SELECT in SQL, en wat deed WHERE?" (SELECT: welke kolommen je wilt zien. WHERE: welke rijen.) Dat komt vandaag terug.
+Daarna mondeling, om C5.2 op te halen: "Wat deed SELECT in SQL, en wat deed WHERE?" (SELECT: welke kolommen je wilt zien. WHERE: welke rijen.) Ik wacht minstens drie seconden, kies met een naamstokje en laat een tweede leerling het in eigen woorden herhalen. Dat komt vandaag terug.
 -->
 
 ---
@@ -91,14 +91,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Voorspellen wat een SPARQL-query oplevert
-- Een vraag als patronen schrijven
-- Uitleggen hoe een variabele bronnen koppelt
+- Voorspellen: hoeveel rijen een query geeft
+- Schrijven: patronen voor een vraag
+- Uitleggen: welke variabele koppelt, en waarom
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). De doelen komen bewust na de ontdekking.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij de controlemomenten en het exit-ticket op terug.
 Waarom dit ertoe doet: gemeenten, musea en kennisbanken publiceren gegevens als triples. Met één vraag kun je gegevens uit verschillende bronnen bij elkaar halen, zonder dat iemand ze eerst in één tabel stopt.
 Bewust niet vandaag: gegevens toevoegen of wijzigen, en alle uitbreidingen van SPARQL.
 -->
@@ -113,7 +114,7 @@ clicks: 1
 
 <!--
 UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: een patroon is een triple waarin een deel een variabele is (begint met een vraagteken). De variabele is het gat uit de ontdekking.
-Voor de klik: "Welke feiten passen op dit patroon? Wat komt er in de tabel?" Laat de klas voorspellen.
+Voor de klik: "Welke feiten passen op dit patroon? Wat komt er in de tabel?" Laat de klas voorspellen. Zeg waarop ze let: welke feiten passen en wat er per feit in de tabel komt. Na klik 1 verklaart een leerling waarom zwaluwen niet past.
 Klik 1: "Ik loop alle feiten uit alle bronnen langs. Past het feit? Dan zet ik de waarde van ?club in de tabel. ?club ligtIn utrecht: rijnoord past, domtoren past, zwaluwen niet, want dat ligt in Houten. Twee rijen."
 Zeg erbij: elke rij van de tabel is een manier om de variabelen in te vullen zodat het patroon een bestaand feit wordt. Bewust nog niet: de schrijfwijze (volgende slide) en twee patronen.
 -->
@@ -176,7 +177,8 @@ clicks: 3
 
 <!--
 UITLEG stap 3 en VOORDOEN (0:20 tot 0:25). Eén nieuw idee: komt dezelfde variabele in twee patronen voor, dan moet er op beide plekken hetzelfde staan. Zo koppel je.
-Voor de klik: "Dit zijn de twee stappen van de ontdekking. Hoeveel rijen verwacht je?" Laat de klas voorspellen (twee: domtoren heeft geen spelers).
+Voor de klik: "Dit zijn de twee stappen van de ontdekking. Hoeveel rijen verwacht je?" Laat de klas voorspellen (twee: domtoren heeft geen spelers). Zeg waarop ze let: de kolom ?club en de twee patronen. Na klik 3 verklaart een leerling waarom domtoren wegvalt.
+Ik loop de query regel voor regel na en noem de waarden hardop; haken leerlingen af, dan loop ik de feiten een voor een langs op het bord.
 Klik 1: "Eerste patroon. ?club ligtIn utrecht. Twee clubs. Dat is wat we al wisten."
 Klik 2: "Tweede patroon. Ik pak de rij met rijnoord en zoek: wie speelt bij rijnoord? leerling7 en leerling9. Nu domtoren: wie speelt bij domtoren? Niemand. Die rij valt weg. Twee rijen."
 Klik 3: "Kijk naar de kolom ?club en naar de twee patronen. ?club staat op twee plekken. Dat is de draad. Waar dezelfde variabele staat, moet dezelfde waarde staan. Geen JOIN, geen ON: het is dezelfde variabele."
@@ -236,7 +238,7 @@ clicks: 4
 
 <!--
 UITLEG stap 4 (0:27 tot 0:30). Eén nieuw idee: de query hoeft niet te weten uit welke bron een feit komt. Vraag: "Welke leerlingen spelen bij een club in de provincie Utrecht, en bij welke club?"
-Voor de klik: "Drie bronnen: school, club, gemeente. Wat gaat dit worden?" Laat de klas voorspellen: welke bron hoort bij welk patroon?
+Voor de klik: "Drie bronnen: school, club, gemeente. Wat gaat dit worden?" Laat de klas voorspellen: welke bron hoort bij welk patroon? Zeg waarop ze let: welke kolom bij elke klik erbij komt. Na klik 4 verklaart een leerling waarom Mees afvalt.
 Klik 1: "?leerling speeltBij ?club. Feiten van de club. Vier spelers."
 Klik 2: "?club ligtIn ?plaats. Ook de club. Rijnoord en Zwaluwen en IJsselstreek."
 Klik 3: "?plaats inProvincie provincieUtrecht. Nu de gemeente: Zwolle valt weg, die ligt in Overijssel. Dus Mees valt af."
@@ -285,13 +287,21 @@ Minder dan 80% goed: opdracht 1 klassikaal afmaken en zelfstandig werken met 3 m
 
 - Basis: opdracht 2 en 3
 - Verdieping: opdracht 3 en 4
-- Klaar? Opdracht 5 en 6 (computer)
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 5 en 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 4 en 5 goed gingen.
-Ik loop rond en begin bij wie bij de wisbordjes twijfelde. Opdracht 5 en 6 zijn huiswerk (computer nodig).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is en opdracht 5 en 6 doe je thuis) en klaar (opdracht 5 en 6).
+Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 5 en 6 zijn huiswerk (computer nodig).
 -->
 
 ---
@@ -306,7 +316,7 @@ Ik loop rond en begin bij wie bij de wisbordjes twijfelde. Opdracht 5 en 6 zijn 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoord 1 (doel 2): ?leerling ex:woontIn ex:zeist . Antwoord 2 (doel 1): ijsselstreek, één rij. Antwoord 3 (doel 3): ?c, want dezelfde variabele op twee plekken betekent dezelfde waarde, en het werkt omdat beide bronnen hetzelfde adres gebruiken.
-Dit is het laatste exit-ticket van thema H. Fout bij 3: de les over variabelen nog eens kort herhalen bij het inleveren van het werkblad.
+Na de les noteer ik per vraag het percentage goed en fout. Dit is het laatste exit-ticket van thema H. Is minder dan 80% goed bij 3: de les over variabelen nog eens kort herhalen bij het inleveren van het werkblad.
 -->
 
 ---

@@ -28,6 +28,7 @@ clicks: 1
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit I2.5. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: C. Wie A kiest, denkt nog aan opzoeken. Wie B kiest, geeft het model een bedoeling. Wie D kiest, ziet niet dat dit werkt zoals het gemaakt is.
+Tweede vraag mondeling, uit I1.2: "Welk van de vier processen (waarnemen, leren, redeneren, handelen) is het proces waarin een vooroordeel uit voorbeelden terechtkomt?" (leren). Ik wacht minstens drie seconden, kies met een naamstokje en laat een tweede leerling het herhalen.
 Brugzin: "Zo'n model is goed in sommige taken en slecht in andere. Vandaag leer je dat van tevoren te zien."
 -->
 
@@ -86,15 +87,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Met drie vragen kiezen: regels, model of mens
-- Laten zien dat een model vooroordeel leert
-- Uitleggen waarom een mens moet kunnen nakijken
+- Beoordelen: regels, model of mens, met reden
+- Uitleggen: waarom kolom weghalen niet genoeg is
+- Uitleggen: waarom een mens moet nakijken
 
 </Stagger>
 
 <!--
 DOELEN (0:10 tot 0:12). Waarom dit ertoe doet: je gaat zelf een model trainen en er een toepassing mee bouwen. Wie eerst kan beoordelen of AI past, kiest beter en kan het verantwoorden.
-Doel 1 controleer ik bij controle 1 en 4, doel 2 bij controle 2 en in het exit-ticket, doel 3 bij controle 3 en in het exit-ticket.
+Per doel staat het werkwoord en hoe je het laat zien (een reden, twee zinnen). Doel 1 controleer ik bij controle 1 en 4, doel 2 bij controle 2 en in het exit-ticket, doel 3 bij controle 3 en in het exit-ticket.
 -->
 
 ---
@@ -141,7 +142,7 @@ clicks: 3
 
 <!--
 UITLEG stap 2 (0:18 tot 0:23). Verzonnen gegevens: 24 besluiten van vroeger over wie meedoet aan een talentprogramma. Elk blokje is een leerling, wijk en gemiddeld cijfer, geel is toegelaten.
-Eerst voorspellen, dan klikken. Voor klik 1: "Als een model hiervan leert, waar kijkt het dan naar?" Klik 1: per wijk, A 9 van 12, B 3 van 12. Klik 2: per cijfer, 7 van 12 tegen 5 van 12. Klik 3: beide samen. Een leerling met een 9 in wijk B (2 van 6) wordt minder vaak toegelaten dan een 5 in wijk A (4 van 6).
+Eerst voorspellen, dan klikken. Zeg waarop de klas let: de gele blokjes (toegelaten) per wijk en per cijfer. Een leerling verklaart daarna waarom een 9 in wijk B minder kans heeft dan een 5 in wijk A. Voor klik 1: "Als een model hiervan leert, waar kijkt het dan naar?" Klik 1: per wijk, A 9 van 12, B 3 van 12. Klik 2: per cijfer, 7 van 12 tegen 5 van 12. Klik 3: beide samen. Een leerling met een 9 in wijk B (2 van 6) wordt minder vaak toegelaten dan een 5 in wijk A (4 van 6).
 Zeg: "Het model is niet slecht. Het telt wat in de trainingsdata staat. Die trainingsdata zijn de besluiten van mensen." Dat is het nieuwe idee: een model neemt het verleden over. Terugkoppeling I2.4: Daan uit I2.4 nam het toeval in zijn voorbeelden over; hier neemt het model de oneerlijkheid in zijn voorbeelden over.
 Er is ook een kolom "club" (sportclub). Die komt in de volgende vraag terug.
 -->
@@ -217,15 +218,16 @@ Klik: het antwoord op 1a. Minder dan 80% goed op het wisbordje: casus 1b samen d
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo en vwo: opdracht 1c en 2
-- Vwo: ook 2f
-- Opdracht 3, 4 en 5 zijn huiswerk
-- Klaar? Opdracht 6
+- Allen: 1c en 2. Vwo ook 2f.
+- Alleen; eerste twee minuten geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Opdracht 6. Ik kijk mee.
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 2 en 3 goed gingen.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 2 en 3 goed gingen.
+Ik zeg de zes punten: wat (de route; opdracht 3, 4 en 5 zijn huiswerk), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee) en klaar (opdracht 6).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 1c en 2 kunnen op papier. Opdracht 3 vraagt een computer: huiswerk (vwo verplicht, havo als extra).
 -->
 
@@ -241,7 +243,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 1c 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 regel opschrijven, voorbeelden, wat een verkeerde uitkomst kost. 2 De besluiten van vroeger waren al oneerlijk en een andere kolom verraadt de groep. 3 Bij grote gevolgen moet je een fout kunnen zien en herstellen.
-Ik sorteer de briefjes op vraag 2: wie schrijft dat het model zelf discrimineert, pak ik aan in I3.1.
+Na de les noteer ik per antwoord het percentage. Is bij vraag 2 minder dan 80% goed, dan begin ik I3.1 met een mondelinge vraag over de kolom die je weghaalt.
 -->
 
 ---

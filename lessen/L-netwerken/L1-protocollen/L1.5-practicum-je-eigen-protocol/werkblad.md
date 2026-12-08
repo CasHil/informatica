@@ -19,15 +19,17 @@ De vier kanalen:
 
 Je beoordeelt eerst op **goed aangekomen** (moet 20 van 20 zijn), dan op **rondes** en **verstuurd** (lager is beter).
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: samen bouwen
 
-**a.** Typ de ontvanger van slide 12. Welke regel zorgt ervoor dat een pakketje dat voor de tweede keer komt, geen kwaad kan?
+**a. (uitleggen)** Typ de ontvanger van slide 12. Welke regel zorgt ervoor dat een pakketje dat voor de tweede keer komt, geen kwaad kan?
 
 Regel: ........
 
-**b.** Typ de zender van slide 13.
+**b. (schrijven)** Typ de zender van slide 13.
 
-**c.** Draai `test_alles(zender, ontvanger)` en vul de tabel in.
+**c. (traceren)** Draai `test_alles(zender, ontvanger)` en vul de tabel in.
 
 | Kanaal | goed aangekomen | rondes | verstuurd |
 | --- | --- | --- | --- |
@@ -42,9 +44,9 @@ Mijlpaal M1: wisselvallig is 20 van 20. Laat het aftekenen: ........
 
 Op "druk" laat het kanaal hoogstens vier pakketjes per ronde door. De rest valt weg.
 
-**a.** Hoeveel berichten verstuurt jouw protocol gemiddeld op "druk"? ........
+**a. (traceren)** Hoeveel berichten verstuurt jouw protocol gemiddeld op "druk"? ........
 
-**b.** Laat de zender niet alles tegelijk sturen, maar hoogstens `venster` pakketjes per ronde. Dat aantal, hoeveel pakketjes de zender per ronde stuurt (zoals in L1.4), heet het **venster**. In de lus over `staat["open"]` komt voor het toevoegen:
+**b. (schrijven)** Laat de zender niet alles tegelijk sturen, maar hoogstens `venster` pakketjes per ronde. Dat aantal, hoeveel pakketjes de zender per ronde stuurt (zoals in L1.4), heet het **venster**. In de lus over `staat["open"]` komt voor het toevoegen:
 
 ```python
         if len(uit) == staat.get("venster", 99):
@@ -53,7 +55,7 @@ Op "druk" laat het kanaal hoogstens vier pakketjes per ronde door. De rest valt 
 
 Draai daarna `test(zender, ontvanger, "druk", venster=4)`. Wat staat er nu bij verstuurd? ........
 
-**c.** Draai een lus over verschillende vensters en vul de tabel in:
+**c. (schrijven)** Draai een lus over verschillende vensters en vul de tabel in:
 
 ```python
 for venster in range(1, 9):
@@ -65,7 +67,7 @@ for venster in range(1, 9):
 | rondes | | | | | | | | |
 | verstuurd | | | | | | | | |
 
-**d.** Welk venster kies je? Leg uit met twee zinnen en de getallen uit de tabel.
+**d. (uitleggen)** Welk venster kies je? Leg uit met twee zinnen en de getallen uit de tabel.
 
 ........................................................................................
 
@@ -77,7 +79,7 @@ Mijlpaal M2: druk is 20 van 20 met minder dan 40 berichten. Laat het aftekenen: 
 
 Drie leerlingen hebben een protocol geschreven dat niet goed werkt. Bij elk staat de uitkomst van `test_alles`. Wat is er waarschijnlijk mis? Kies uit: de ontvanger bevestigt niet alles, de zender zegt te vroeg klaar, of een regel in de zender crasht.
 
-**a.**
+**a. (uitleggen)**
 
 ```
 rustig        goed aangekomen: 20 van 20   rondes: 2.0   verstuurd: 24.0
@@ -90,7 +92,7 @@ Fout: ........................................................................
 
 Waarom lukt het wel op "rustig"? ........................................................................
 
-**b.**
+**b. (uitleggen)**
 
 ```
 rustig        goed aangekomen: 20 van 20   rondes: 3.0   verstuurd: 24.0
@@ -103,7 +105,7 @@ Fout: ........................................................................
 
 Let op het getal bij rondes. Wat valt je op? ........................................................................
 
-**c.**
+**c. (uitleggen)**
 
 ```
 rustig        goed aangekomen: 20 van 20   rondes: 2.0   verstuurd: 24.0
@@ -120,9 +122,9 @@ Waarom gebeurt dit alleen op "ver weg"? ........................................
 
 Op "ver weg" is een pakketje een ronde onderweg en de bevestiging nog een ronde. Jouw zender stuurt nu elke ronde opnieuw wat nog open staat, ook als de bevestiging nog onderweg is.
 
-**a.** Hoeveel berichten verstuurt jouw protocol gemiddeld op "ver weg"? ........
+**a. (traceren)** Hoeveel berichten verstuurt jouw protocol gemiddeld op "ver weg"? ........
 
-**b.** Laat de zender per nummer onthouden in welke ronde hij het stuurde. Hij stuurt het pas opnieuw als er minstens `timeout` rondes voorbij zijn. Bouw dit in. Hulp:
+**b. (schrijven)** Laat de zender per nummer onthouden in welke ronde hij het stuurde. Hij stuurt het pas opnieuw als er minstens `timeout` rondes voorbij zijn. Bouw dit in. Hulp:
 
 ```python
 if ronde == 1:
@@ -135,14 +137,14 @@ for nummer in staat["open"]:
     staat["laatst"][nummer] = ronde
 ```
 
-**c.** Draai `test(zender, ontvanger, "ver weg", timeout=t)` voor t van 1 tot en met 5.
+**c. (schrijven)** Draai `test(zender, ontvanger, "ver weg", timeout=t)` voor t van 1 tot en met 5.
 
 | timeout | 1 | 2 | 3 | 4 | 5 |
 | --- | --- | --- | --- | --- | --- |
 | rondes | | | | | |
 | verstuurd | | | | | |
 
-**d.** Welke time-out is het beste en waarom is dat precies deze? Denk aan hoeveel rondes een pakketje en zijn bevestiging onderweg zijn.
+**d. (uitleggen)** Welke time-out is het beste en waarom is dat precies deze? Denk aan hoeveel rondes een pakketje en zijn bevestiging onderweg zijn.
 
 ........................................................................................
 
@@ -154,7 +156,7 @@ Mijlpaal M3: ver weg is 20 van 20 met minder dan 40 berichten. Laat het aftekene
 
 ## Opdracht 5: één instelling, eigen kanaal (extra)
 
-**a.** Draai `test_alles(zender, ontvanger, timeout=3, venster=4)`. Vul de tabel in. Is er een kanaal waar deze instelling slecht uitpakt? Welk, en waarom?
+**a. (traceren)** Draai `test_alles(zender, ontvanger, timeout=3, venster=4)`. Vul de tabel in. Is er een kanaal waar deze instelling slecht uitpakt? Welk, en waarom?
 
 | Kanaal | goed aangekomen | rondes | verstuurd |
 | --- | --- | --- | --- |
@@ -163,7 +165,7 @@ Mijlpaal M3: ver weg is 20 van 20 met minder dan 40 berichten. Laat het aftekene
 | druk | | | |
 | ver weg | | | |
 
-**b.** Bedenk een eigen kanaal. Zet bovenaan `protocol.py` (na de `import`) een regel zoals deze, met je eigen getallen voor verlies (tussen 0 en 1), capaciteit en vertraging:
+**b. (schrijven)** Bedenk een eigen kanaal. Zet bovenaan `protocol.py` (na de `import`) een regel zoals deze, met je eigen getallen voor verlies (tussen 0 en 1), capaciteit en vertraging:
 
 ```python
 import kanaal

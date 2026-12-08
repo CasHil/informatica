@@ -26,10 +26,30 @@ clicks: 1
 <Keuze :opties="['Hoe goed het nieuwe voorbeelden aankan', 'Hoe goed het de trainingsdata kent', 'Hoe snel het is', 'Niets']" :goed="1" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit I2.4. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+VOORKENNIS (0:00 tot 0:02). Ophalen uit I2.4. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: B: dat zegt niets over testdata, en kan overfitten verbergen (I2.4). Wie A kiest, denkt dat testen altijd nieuw materiaal is. Wie C kiest, verwart nauwkeurigheid met snelheid. Wie D kiest, ziet niet wat de score meet.
+Traceervraag, mondeling, uit D1.8 en D1.13: ik zet op het bord gewichten = [2, 3, 1], pixels = [1, 0, 1], som = 0 en een lus for i in range(3): som = som + gewichten[i] * pixels[i]. "Welke waarde heeft som na de lus?" Iedereen schrijft het getal op het wisbordje, ik wacht minstens drie seconden en kies de beurt met een naamstokje. Goed: 3. Wie 6 zegt, laat pixels[i] weg en telt alle gewichten op: ik loop de lus nog één keer langs met de waarden hardop.
 Brugzin: "Vandaag train je een model op je eigen tekeningen (trainingsdata) en test je het op die van de buren (testdata). Voorspel wat er gebeurt."
 Kort terug naar I2.6: "Op de briefjes stond soms dat een model zelf discrimineert. Vandaag zie je aan je eigen tekeningen waar een model zijn getallen vandaan haalt."
+-->
+
+---
+clicks: 3
+---
+
+# Drie lessen: trainen, bouwen, begrijpen
+
+<Stagger :at="1">
+
+- I3.1: jij traint een eigen model
+- I3.2: jij bouwt en beoordeelt een toepassing
+- I3.3 (vwo): hoe een model zichzelf bijstelt
+
+</Stagger>
+
+<!--
+OVERZICHT van de unit (0:02 tot 0:03). Eerst train je zelf een model, dan bouw je er een toepassing van en beoordeel je die, en vwo kijkt ook onder de motorkap.
+Elke les bouwt voort op de vorige. Ik zeg dat vandaag de eerste stap is en dat wat je nu traint, in I3.2 terugkomt.
 -->
 
 ---
@@ -63,7 +83,8 @@ clicks: 4
 ONTDEKKEN (0:05 tot 0:09). Een echt model, getraind op zes tekeningen (drie T, drie L). Elk vakje heeft een getal, het gewicht. Groen trekt naar T, geel naar L.
 Voor elke klik vraag ik: "Wat verwacht je nu?" Klik 1: na één ronde zijn de getallen klein, de bovenste rij en het midden worden groen. Klik 2: sterker. Klik 3: na tien rondes bijna klaar. Klik 4: na 200 rondes zijn alle zes goed, gemiddelde fout 0,00.
 Vraag: "Komt dit overeen met jouw blaadje? Waar zat je ernaast?" Het model heeft het niet geleerd door een regel te krijgen maar door voorbeelden.
-Let op: de linkerkolom en de onderste rij zijn geel: die pleiten voor L. De rechterbenedenhoek is bijna nul: daar doet niets ertoe.
+Let op: de linkerkolom en de onderste rij zijn geel: die pleiten voor L. De vakjes rechts in het midden zijn bijna nul: daar doet niets ertoe.
+Waarop de klas let: de kleur van de bovenste rij en van de linkerkolom, en de gemiddelde fout naast het raster. Na klik 4 verklaart een leerling (naamstokje) waarom de vakjes rechts in het midden bijna nul zijn.
 -->
 
 ---
@@ -75,7 +96,7 @@ build: words
 
 <!--
 TERUGBLIK EN NAAM (0:09 tot 0:10). Je kent dit uit I2.3: de knoppen zijn alle gewichten en de bias samen. Een gewicht is hier het getal bij een vakje: hoe sterk dit vakje voor T pleit. De getallen heeft niemand getypt: ze komen uit de trainingsdata. Dit is een neuraal netwerk met één neuron (I2.3), zonder verborgen laag.
-Nieuw ten opzichte van I2.2 en I2.4: daar zocht je de knoppen door te proberen en een proef te houden als de fout kleiner werd. Hier laat de fout zelf zien welke kant elke knop op moet. Dat zien we op slide 8.
+Nieuw ten opzichte van I2.2 en I2.4: daar zocht je de knoppen door te proberen en een proef te houden als de fout kleiner werd. Hier laat de fout zelf zien welke kant elke knop op moet. Dat zien we op slide 9.
 -->
 
 ---
@@ -86,15 +107,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Zelf voorbeelden maken en een model trainen
-- Het model testen op andermans tekeningen
-- Uit de gewichten een fout verklaren
+- Trainen: eigen data, werkende `voorspel`
+- Uitleggen: wat twee scores samen zeggen
+- Verklaren: een fout, met rij en kolom
 
 </Stagger>
 
 <!--
 DOELEN (0:10 tot 0:11). Waarom dit ertoe doet: wie een model zelf traint, ziet dat het geen magie is maar getallen uit voorbeelden. Dat heb je nodig voor de eindopdracht.
-Doel 1 controleer ik bij mijlpaal 1 en 2, doel 2 bij controle 2 en mijlpaal 3, doel 3 bij controle 1, mijlpaal 3 en het reflectieformulier.
+Per doel een werkwoord en hoe je het laat zien. Doel 1 controleer ik bij mijlpaal 1 en 2, doel 2 bij controle 2 en het reflectieformulier (vraag 2), doel 3 bij mijlpaal 3 en het reflectieformulier (vraag 3).
 -->
 
 ---
@@ -138,7 +159,7 @@ Twee verschillen met eerder: het neuron geeft nu geen 0 of 1 (I2.3) maar een zac
 Klik 1: "Het model geeft een getal tussen 0 en 1: hoe zeker het is dat het een T is. Nu zegt het 0,1. Maar het is een T."
 Klik 2: "De fout is 0,1 min 1, dus min 0,9. Een grote fout, en negatief: het model zat te laag."
 Klik 3: "Elke knop (elk gewicht) schuif ik op: min 0,1 keer min 0,9 keer het vakje. Is het vakje wit, dan is het 0 en doe ik niets. Is het zwart, dan is het 1: min 0,1 keer min 0,9 is plus 0,09. Het gewicht gaat omhoog."
-Klik 4: "De bias doet hetzelfde voor een vakje dat altijd 1 is." Slotzin: "Kijk, vergelijk, schuif een stukje op. Duizend keer."
+Klik 4: "De bias doet hetzelfde voor een vakje dat altijd 1 is." Ik loop de code regel voor regel na en noem de waarden hardop. Haakt de klas af, dan zet ik één vakje op het bord en rekenen we dat ene gewicht samen uit. Verbinding: bij klik 3 wijs ik terug op de gewichtenkaart van slide 5: het vakje dat omhoog gaat, wordt groener. Slotzin: "Kijk, vergelijk, schuif een stukje op. Duizend keer."
 -->
 
 ---
@@ -161,15 +182,15 @@ Minder dan 80% goed: terug naar de vorige slide, klik 3 en 4.
 
 # Deel 1: data klaar, model dat leert
 
-1. Open `leer.py` en `voorbeelden.txt`
-2. Typ vier eigen tekeningen per letter erbij
-3. Schrijf `voorspel`: een lus van drie regels
-4. Draai het programma, laat je score zien
+1. Werkblad stap 1 tot en met 4
+2. Tweetal: de eerste twee minuten geen hulp
+3. Vast? Hulpkaart, dan buur, dan ik
+4. Klaar? Vraag mijn paraaf
 
 <Timer :minuten="12" />
 
 <!--
-PRACTICUM DEEL 1 (0:17 tot 0:29). Zie het werkblad, stap 1 tot en met 4. Mijlpaal 1 rond 0:25, mijlpaal 2 rond 0:29.
+PRACTICUM DEEL 1 (0:17 tot 0:29). Ik zeg de zes punten: wat (werkblad stap 1 tot en met 4: open de bestanden, typ vier eigen tekeningen per letter erbij, schrijf voorspel, draai en laat je score zien), hoe (in het tweetal, bestuurder en navigator; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, dan het andere tweetal, dan ik), het werk (ik teken mijlpalen af; wat niet af komt, is huiswerk) en klaar (paraaf vragen, stap 5 alvast). Mijlpaal 1 rond 0:25, mijlpaal 2 rond 0:29.
 Hulp bij voorspel: "Wat moet bij som komen voor vakje 0? En voor vakje 1? Hoeveel vakjes zijn er?" Dan: for i in range(AANTAL) en som = som + gewichten[i] * pixels[i].
 Een score van 50% op de trainingsdata betekent bijna altijd: voorspel is nog niet geschreven.
 Wie sneller klaar is: stap 5 alvast, bestand naar een ander tweetal sturen.
@@ -196,15 +217,15 @@ Daarna deel 2: bestand van de buren opslaan als test.txt.
 
 # Deel 2: testen op andermans tekeningen
 
-1. Stuur je bestand naar een ander tweetal
-2. Sla hun bestand op als `test.txt`
-3. Draai opnieuw: wat is de score?
-4. Verklaar één fout met de gewichten
+1. Werkblad stap 5 tot en met 8
+2. Wissel van bestuurder en navigator
+3. Vast? Hulpkaart, dan buur, dan ik
+4. Klaar? Vraag mijn paraaf
 
 <Timer :minuten="12" />
 
 <!--
-PRACTICUM DEEL 2 (0:32 tot 0:44). Zie het werkblad, stap 5 tot en met 8. Mijlpaal 3 rond 0:42. Reserve: test_voorbeeld.txt uit de map materiaal.
+PRACTICUM DEEL 2 (0:32 tot 0:44). Ik zeg de zes punten opnieuw, kort: wat (werkblad stap 5 tot en met 8: bestand sturen, hun bestand opslaan als test.txt, draaien, één fout verklaren met de gewichten), hoe (het tweetal wisselt van bestuurder en navigator; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp, het werk en klaar zoals bij deel 1. Mijlpaal 3 rond 0:42. Reserve: test_voorbeeld.txt uit de map materiaal.
 Vraag bij een fout: "Welk vakje heeft het model verleid? Past dat bij het gewichtenraster?" Stap 8: één verbetering proberen (meer tekeningen, leersnelheid, rondes) en het effect meten.
 Havo: stap 8 is extra. Vwo: stap 8 en daarna de verwarringstabel.
 -->
@@ -221,7 +242,7 @@ Havo: stap 8 is extra. Vwo: stap 8 en daarna de verwarringstabel.
 <!--
 EXIT-TICKET (0:44 tot 0:48). Het reflectieformulier op het werkblad, alleen, naam erop, inleveren bij de deur. Mijlpaal 4.
 Antwoorden: 1 tekeningen met een letter erbij, van beide letters, omdat het model anders niets heeft om te vergelijken. 2 Het model is overfit op wat het zag (de trainingsdata); de testdata laten zien waar de voorbeelden iets misten. 3 Een vakje met een hoog gewicht dat bij de fout hoorde.
-Ik sorteer de formulieren op vraag 2. Wie schrijft "het model is slecht" spreek ik aan in I3.2.
+Ik sorteer de formulieren op vraag 2. Wie schrijft "het model is slecht" spreek ik aan in I3.2. Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 2, dan begin ik I3.2 met de ophaalvraag over de score op trainingsdata en testdata en laat ik een leerling uitleggen waarom beide scores in een verslag horen.
 -->
 
 ---

@@ -8,9 +8,9 @@ Alle tabellen zijn met python3 nagerekend (tellen van groepen met een dictionary
 
 | | Soort | Houdt tegen | Het gat |
 | --- | --- | --- | --- |
-| a | technisch (het systeem wist zelf) | dat oude ritten jarenlang blijven liggen | in die 30 dagen kan er nog steeds iets lekken; wat al gelekt is, wist niemand |
-| b | juridisch (een regel verplicht Trapper) | dat een lek lang geheim blijft en leden niet worden gewaarschuwd | melden voorkomt het lek niet; het werkt alleen als Trapper het lek merkt en zich aan de regel houdt |
-| c | sociaal (leden spreken het af) | dat een route naar iemands huis rondgaat in de club | werkt alleen als iedereen zich eraan houdt; wat een buitenstaander deelt, valt erbuiten |
+| a (T1) | technisch (het systeem wist zelf) | dat oude ritten jarenlang blijven liggen | in die 30 dagen kan er nog steeds iets lekken; wat al gelekt is, wist niemand |
+| b (T1) | juridisch (een regel verplicht Trapper) | dat een lek lang geheim blijft en leden niet worden gewaarschuwd | melden voorkomt het lek niet; het werkt alleen als Trapper het lek merkt en zich aan de regel houdt |
+| c (T1) | sociaal (leden spreken het af) | dat een route naar iemands huis rondgaat in de club | werkt alleen als iedereen zich eraan houdt; wat een buitenstaander deelt, valt erbuiten |
 
 Een mengvorm bij b of c is goed als de leerling zegt wie het uitvoert. Bijvoorbeeld bij c: "Trapper kan de afspraak afdwingen met een instelling": dan is de afspraak sociaal en de instelling technisch.
 
@@ -18,9 +18,9 @@ Veelgemaakte fout: bij a "juridisch" omdat de AVG bewaren beperkt. De maatregel 
 
 ## Opdracht 2
 
-**a.** k = 1. Alle acht staan er alleen in (alle acht rijen zijn verschillend).
+**a.** (T1) k = 1. Alle acht staan er alleen in (alle acht rijen zijn verschillend).
 
-**b.**
+**b.** (T1)
 
 | Versimpeling | Groepen (grootte) | k |
 | --- | --- | --- |
@@ -30,15 +30,15 @@ Veelgemaakte fout: bij a "juridisch" omdat de AVG bewaren beperkt. De maatregel 
 
 Bij A (leeftijd en school): de groepen zijn (14 vwo), (14 havo), (15 havo), (15 vwo), (16 havo) × 2 en (17 havo) × 2. De kleinste groep is dus 1: k = 1. (Controle met python3: groepen [1, 1, 1, 1, 2, 2], k = 1.)
 
-**c.** Versimpeling C: k = 2 en twee kolommen blijven over (leeftijdsgroep en school). Versimpeling B geeft ook k = 2, maar houdt maar één kolom. De club wil zoveel mogelijk houden, dus C.
+**c.** (T2) Versimpeling C: k = 2 en twee kolommen blijven over (leeftijdsgroep en school). Versimpeling B geeft ook k = 2, maar houdt maar één kolom. De club wil zoveel mogelijk houden, dus C.
 
-**d.** Voorbeelden: "Hoeveel leden komen uit Noord?" (de wijk is weg), "Hoeveel leden zijn 15?" (de leeftijd is in groepen). Elke vraag die de weggelaten of grovere gegevens nodig heeft, is goed.
+**d.** (T2) Voorbeelden: "Hoeveel leden komen uit Noord?" (de wijk is weg), "Hoeveel leden zijn 15?" (de leeftijd is in groepen). Elke vraag die de weggelaten of grovere gegevens nodig heeft, is goed.
 
 Alle combinaties voor mijzelf (python3, k en het aantal leden dat alleen staat): leeftijd, wijk en school: k = 1 (8 alleen); leeftijd en wijk: k = 1 (6 alleen); leeftijd en school: k = 1 (4 alleen); alleen leeftijd: k = 2; leeftijdsgroep, wijk en school: k = 1 (4 alleen); leeftijdsgroep en wijk: k = 1 (3 alleen); leeftijdsgroep en school: k = 2; alleen leeftijdsgroep: k = 4; wijk en school: k = 1 (4 alleen); alleen wijk: k = 1; alleen school: k = 2.
 
 ## Opdracht 3
 
-Voorbeelden (elke maatregel met een kloppend gat is goed):
+(T2) Voorbeelden (elke maatregel met een kloppend gat is goed):
 
 | Soort | Maatregel | Houdt tegen | Het gat |
 | --- | --- | --- | --- |
@@ -50,17 +50,17 @@ Let bij het gat op de zin "werkt alleen als": dat is de test voor een goed gat. 
 
 ## Opdracht 4 (vwo)
 
-**a.** Yara heeft diabetes, ook al is haar rij niet te vinden: in die groep (742*, 2010 of 2011) hebben alle drie diabetes.
+**a.** (T2) Yara heeft diabetes, ook al is haar rij niet te vinden: in die groep (742*, 2010 of 2011) hebben alle drie diabetes.
 
-**b.** Sam woont in 741*, geboren in 2013: een van de rijen 4 tot en met 6. Zeker is: geen diabetes (niemand in die groep heeft het). Niet zeker: welke rij het is, en of Sam astma heeft (één op drie).
+**b.** (T2) Sam woont in 741*, geboren in 2013: een van de rijen 4 tot en met 6. Zeker is: geen diabetes (niemand in die groep heeft het). Niet zeker: welke rij het is, en of Sam astma heeft (één op drie).
 
-**c.** k telt hoeveel rijen er passen, niet hoeveel verschillende bijzonderheden er in de groep zitten. In groep 1 passen drie rijen en toch weet je alles.
+**c.** (I) k telt hoeveel rijen er passen, niet hoeveel verschillende bijzonderheden er in de groep zitten. In groep 1 passen drie rijen en toch weet je alles.
 
-**d.** Voorbeelden: de twee groepen samenvoegen tot één groep van zes (k = 6; in de groep zitten drie keer diabetes, twee keer geen en één keer astma, dus niemand is zeker); kosten: de club weet niet meer in welk deel van de stad of welk geboortejaar diabetes voorkomt. Of: de bijzonderheid weghalen (kosten: de club kan er geen vragen meer over stellen). Niet goed: de bijzonderheid grover maken tot "ziek of niet", want dan zijn de drie rijen in groep 1 nog steeds hetzelfde.
+**d.** (I) Voorbeelden: de twee groepen samenvoegen tot één groep van zes (k = 6; in de groep zitten drie keer diabetes, twee keer geen en één keer astma, dus niemand is zeker); kosten: de club weet niet meer in welk deel van de stad of welk geboortejaar diabetes voorkomt. Of: de bijzonderheid weghalen (kosten: de club kan er geen vragen meer over stellen). Niet goed: de bijzonderheid grover maken tot "ziek of niet", want dan zijn de drie rijen in groep 1 nog steeds hetzelfde.
 
 ## Opdracht 5 (huiswerk)
 
-Eigen antwoord. Goed is een maatregel die bij de soort past en die de leerling kan aanwijzen in de app of de privacyverklaring. Controleer de soort met "wie of wat voert het uit?". Voorbeelden:
+(T2) Eigen antwoord. Goed is een maatregel die bij de soort past en die de leerling kan aanwijzen in de app of de privacyverklaring. Controleer de soort met "wie of wat voert het uit?". Voorbeelden:
 
 - Technisch: berichten zijn versleuteld; automatisch uitloggen; een tweede stap bij het inloggen (zie E2.3).
 - Juridisch: de privacyverklaring noemt de bewaartermijn, de reden en hoe je inzage vraagt (zie F3.2); de app moet een lek melden.
@@ -68,10 +68,10 @@ Eigen antwoord. Goed is een maatregel die bij de soort past en die de leerling k
 
 ## Het exit-ticket
 
-1. Sociaal. De leden doen het, door een afspraak.
-2. Er passen minstens drie leden bij mijn gegevens en ik weet niet welke van de drie ik ben. Het kost: de club kan minder vragen beantwoorden (het detail is weg).
-3. Elke maatregel met een gat dat klopt. Voorbeelden: een regel werkt alleen als iemand zich eraan houdt en controleert; grover maken laat een groep met dezelfde bijzonderheid open; minder delen beschermt alleen jezelf.
-4. Wat de leerling nog niet snapt: noteer en neem mee naar Q3.2.
+1. (T1) Doel 1. Sociaal. De leden doen het, door een afspraak. Veelgemaakte fouten: "juridisch" omdat het een afspraak is, of "technisch" omdat het om een app gaat.
+2. (R) Doel 2. Er passen minstens drie leden bij mijn gegevens en ik weet niet welke van de drie ik ben. Het kost: de club kan minder vragen beantwoorden (het detail is weg). Veelgemaakte fouten: "er zijn drie leden in de lijst" en "het kost niets".
+3. (T1) Doel 3. Elke maatregel met een gat dat klopt. Voorbeelden: een regel werkt alleen als iemand zich eraan houdt en controleert; grover maken laat een groep met dezelfde bijzonderheid open; minder delen beschermt alleen jezelf. Veelgemaakte fouten: een maatregel zonder gat, of een gat als "het is niet perfect".
+4. Geen label: wat de leerling nog niet snapt; noteer en neem mee naar Q3.2.
 
 ## Controle van de tellingen (python3)
 

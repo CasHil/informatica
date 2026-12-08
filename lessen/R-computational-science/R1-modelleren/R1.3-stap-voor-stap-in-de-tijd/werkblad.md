@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 De regels van een vallende bal (zonder luchtweerstand). De bal begint met snelheid 0 en afstand 0. In elke stap van `dt` seconden doe je **eerst** de plaats en **dan** de snelheid:
 
 1. plaats wordt plaats plus snelheid maal `dt` (met de snelheid van het begin van de stap)
@@ -47,7 +49,7 @@ while plaats < 20:
 print(stappen * dt)
 ```
 
-**a.** Reken met de hand voor `dt = 1`. Vul de tabel in en stop als plaats 20 of meer is.
+**a.** (traceren) Reken met de hand voor `dt = 1`. Vul de tabel in en stop als plaats 20 of meer is.
 
 | stap | plaats | snelheid |
 | --- | --- | --- |
@@ -57,9 +59,9 @@ print(stappen * dt)
 
 Het programma print: ..........
 
-**b.** Reken met de hand voor `dt = 0.5`. Hoeveel stappen? Wat print het programma? (Een tabel van 5 regels is genoeg.)
+**b.** (traceren) Reken met de hand voor `dt = 0.5`. Hoeveel stappen? Wat print het programma? (Een tabel van 5 regels is genoeg.)
 
-**c.** De echte valtijd is 2,02 seconde. Welke van de twee tijdstappen geeft het beste antwoord? Verwacht je dat `dt = 0.1` nog beter is?
+**c.** (uitleggen) De echte valtijd is 2,02 seconde. Welke van de twee tijdstappen geeft het beste antwoord? Verwacht je dat `dt = 0.1` nog beter is?
 
 ## Opdracht 3: de fout voorspellen
 
@@ -95,9 +97,9 @@ for stap in range(stappen):
 print(round(plaats, 4))
 ```
 
-**a.** Voorspel de uitvoer voor `stappen = 10`. Typ de code over en controleer.
+**a.** (traceren) Voorspel de uitvoer voor `stappen = 10`. Typ de code over en controleer.
 
-**b.** Draai het programma voor 1, 2, 10, 100 en 1000 stappen. Vul de tabel in.
+**b.** (traceren) Draai het programma voor 1, 2, 10, 100 en 1000 stappen. Vul de tabel in.
 
 | stappen | gevallen na 1 s | fout (4,9 min dat getal) |
 | --- | --- | --- |
@@ -107,8 +109,8 @@ print(round(plaats, 4))
 | 100 | | |
 | 1000 | | |
 
-**c.** Probeer `stappen = 10000000` (tien miljoen). Wat merk je? Waarom hoef je niet verder te gaan?
+**c.** (uitleggen) Probeer `stappen = 10000000` (tien miljoen). Wat merk je? Waarom hoef je niet verder te gaan?
 
 ## Opdracht 6: extra
 
-Hoe lang duurt het om 20 meter te vallen op de maan (`g = 1.6`)? Pas het programma van opdracht 2 aan en draai het voor `dt = 1`, `dt = 0.1` en `dt = 0.01`. Welke waarde verwacht je voor de echte valtijd?
+Hoe lang duurt het om 20 meter te vallen op de maan (`g = 1.6`)? (schrijven) Pas het programma van opdracht 2 aan en draai het voor `dt = 1`, `dt = 0.1` en `dt = 0.01`. Welke waarde verwacht je voor de echte valtijd?

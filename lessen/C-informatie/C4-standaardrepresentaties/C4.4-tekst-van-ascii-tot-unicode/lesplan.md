@@ -18,13 +18,13 @@ Aansluiting op de buren: C4.3 eindigt met de vraag "hoeveel bits heeft een lette
 
 Aan het eind van deze les kan de leerling:
 
-1. een tekst van ASCII-tekens omzetten naar nummers en bytes met de ASCII-tabel (en `ord()` en `chr()` gebruiken om dat te controleren);
-2. uitleggen waarom 128 tekens niet genoeg zijn en wat Unicode en een code point zijn;
-3. uitrekenen hoeveel bytes een tekst in UTF-8 inneemt (één tot vier bytes per teken) en uitleggen waarom schrijver en lezer van een bestand dezelfde `encoding` moeten gebruiken.
+1. een tekst van ASCII-tekens **omzetten** naar nummers en bytes met de ASCII-tabel (en `ord()` en `chr()` gebruiken om dat te controleren) (toepassen). Je laat het zien door per teken het nummer, de acht bits en de hex op te schrijven;
+2. **uitleggen** wat een code point is en wat Unicode is (begrijpen). Je laat het zien door in één zin op te schrijven wat een code point is;
+3. **uitrekenen** hoeveel bytes een tekst in UTF-8 inneemt (één tot vier bytes per teken) en zeggen waarom schrijver en lezer van een bestand dezelfde `encoding` moeten gebruiken (toepassen). Je laat het zien door de bytes per teken op te tellen en de reden in één zin op te schrijven.
 
 Waarom dit ertoe doet: elke tekst op een computer is een rij nummers in bytes. Wie dat weet, snapt waarom een é soms als Ã© op je scherm staat, waarom een bestand met emoji groter is dan het lijkt, en waarom `encoding="utf-8"` in D1.18 geen toeval was.
 
-De doelen komen op slide 6, na het ontdekken. Dat is een bewuste keuze: de leerlingen vinden zelf dat je voor een toetsenbord zeven bits nodig hebt, daarna krijgt het een naam (ASCII) en zeg ik wat ze ermee gaan kunnen.
+De doelen komen op slide 6, na het ontdekken. Dat is een bewuste keuze: de leerlingen vinden zelf dat je voor een toetsenbord zeven bits nodig hebt, daarna krijgt het een naam (ASCII) en zeg ik wat ze ermee gaan kunnen. De slide toont per doel het werkwoord en het criterium. Waarom 128 tekens niet genoeg zijn, hoort bij de uitleg van doel 2 maar is geen apart doel: het exit-ticket toetst alleen het code point.
 
 ## Lesverloop in één oogopslag
 
@@ -44,6 +44,8 @@ De doelen komen op slide 6, na het ontdekken. Dat is een bewuste keuze: de leerl
 | 0:38 | Zelfstandig werken | 19 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:46 | Afsluiting | 20, 21 | Exit-ticket, vooruitblik | Vult briefje in |
 
+Het langste stuk uitleg achter elkaar is stap 2 op slide 10 tot en met 12: 5 minuten, waarin de klas voorspelt en zegt wat er bij E9 staat.
+
 De tijden tellen op tot 50 minuten: 3 + 9 + 1 + 5 + 2 + 5 + 1 + 4 + 1 + 3 + 4 + 8 + 4 = 50. Het is een volle les met drie ideeën na de ontdekking (het nummer, Unicode, UTF-8); het tempo is hoog bij slide 10 tot en met 17.
 
 Loopt de les uit: sla slide 15 (tekens tellen is niet bytes tellen) over en laat dat verschil terugkomen in opdracht 4a; kort het zelfstandig werken in tot opdracht 3a, 3b en 4a. Controle 3, controle 4 en het exit-ticket sla ik nooit over.
@@ -58,6 +60,7 @@ Loopt de les uit: sla slide 15 (tekens tellen is niet bytes tellen) over en laat
 - Wie D (5) kiest, telt de bits in plaats van de codes.
 - Vooraf: C4.3 beloofde dat wie bij het exit-ticket van C4.3 vraag 3 (waarom is 0,1 + 0,2 niet 0,3?) niets of iets fouts schreef, de uitleg nog een keer krijgt. Dat doe ik niet hier maar tijdens de tweetallen van slide 3: ik loop eerst naar die leerlingen en teken 1 minuut een eindeloze breuk (1/3 in decimalen) naast 0,1 in bits.
 - Vervolgvraag, mondeling: "Aan het eind van vorige les vroeg ik: hoeveel bits heeft een letter minstens nodig?" Ik zeg dat ze het nu gaan uitzoeken. Dat getal 32 heb ik zo nodig bij de ontdekking.
+- Tweede vraag, mondeling, uit D1.15: "Wat geeft `len("Zoë")`?" 3. Dat heb ik straks nodig op slide 15. Wie het niet weet, hoort het antwoord van een buur.
 
 ## Uitleg in kleine stappen
 
@@ -71,6 +74,10 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 3 | 14, 15 | Een code point is nog geen byte: UTF-8 maakt er 1, 2, 3 of 4 bytes van, en aantal tekens is niet aantal bytes | Niet de bits van het patroon invullen (vwo, opdracht 5), geen UTF-16 |
 
 Slide 17 (`encoding="utf-8"` in D1.18) brengt geen nieuw idee maar een verklaring.
+
+**Verbinding:** op slide 17 koppel ik wat de leerlingen in D1.18 typten (`encoding="utf-8"`) aan de bytes van slide 14 (van een eerdere les naar nu).
+
+**Demo's.** Op slide 4 voorspelt de klas of het nog in 6 bits past. Ze letten op het aantal tekens naast 32, 64 en 128, en een leerling verklaart waarom het er zeven zijn. Op slide 10 voorspelt de klas wat er bij E9 staat, letten ze op dezelfde byte in drie tabellen, en verklaart een leerling waarom je zonder afspraak rommel krijgt. Op slide 14 voorspelt de klas hoeveel bytes de é heeft, letten ze op de beginbits, en verklaart een leerling waarom een vervolgbyte met 10 begint. Op slide 17 voorspelt de klas wat de lezer ziet, letten ze op de bytes die gelijk blijven, en verklaart een leerling waarom ZoÃ« verschijnt.
 
 Bewust niet in deze les: het verschil tussen een tekenset en een encoding in vaktaal, UTF-16 en UTF-32, een byte order mark, normalisatie van tekens (é als één of als twee code points), en lettertypen.
 
@@ -97,11 +104,13 @@ Vanaf klik 3 zegt de klas de drie vragen mee. Ik benoem dat de kleine o en de ho
 
 **Slide 7, 2 minuten.** Geen voordoen maar voorspellen: `ord` en `chr`. Per rij zegt de klas wat er uitkomt voor ik klik. De verrassing is rij 5: `ord("5")` is 53, het teken 5 is geen getal. Daarna is het teken in de tabel iets anders dan het getal in de rekenregel; dat zegt D1.3 ook al (tekst tussen aanhalingstekens).
 
+Op slide 7 en 15 staat code. Daar loop ik de regels na en zeg ik de waarden hardop (bij slide 15 de `len` van de tekst en van de bytes). Haakt een leerling af, dan teken ik Zoë als drie blokjes en de bytes als vier.
+
 **Slide 14, 3 minuten.** UTF-8 per teken. Elke klik voegt een teken toe (A, é, €, 😀). Ik zeg bij elk teken: "Hoeveel bytes? Welke beginbits? Wat is de rest?" Bij klik 1: "A heeft nummer 65. In UTF-8 is dat één byte met een 0 vooraan: 01000001, precies dezelfde bits als in ASCII." Bij klik 2: "é is U+00E9. Dat past niet in 7 bits, dus twee bytes. De eerste begint met 110: dat zegt dat er twee bytes zijn. De tweede begint met 10: dat zegt dat het een vervolgbyte is." Bij klik 3 en 4: "Drie bytes: 1110 en dan twee keer 10. Vier bytes: 11110 en dan drie keer 10. Hoe zeldzamer het teken, hoe meer bytes."
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -125,26 +134,35 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 19, 8 minuten.** Alleen starten als moment 4 goed ging. Anders eerst 2c klassikaal en iedereen doet alleen opdracht 3a, 3b en 4a.
+**Slide 19, 8 minuten.** Begin pas als moment 4 goed ging. Ging het niet goed, doe dan eerst 2c klassikaal en laat iedereen alleen opdracht 3a, 3b en 4a doen.
 
-| Opdracht | Inhoud | Havo | Vwo |
-| --- | --- | --- | --- |
-| 3a | Ok! omzetten naar nummers (1,5 minuut) | in de les | in de les (1 minuut) |
-| 3b | Welk woord hoort bij 87 105 101 (1 minuut) | in de les | in de les (1 minuut) |
-| 3c | Sam denkt dat ord("7") + 1 gelijk is aan 8 (1,5 minuut) | in de les | overslaan |
-| 3d | Hoofdletter en kleine letter verschillen één bit (2 minuten) | geen | in de les |
-| 4a | Bytes tellen: havo de eerste drie regels (3 minuten), vwo alle vijf (2 minuten) | in de les | in de les |
-| 4b | Waarom ASCII-tekst in UTF-8 even groot is (1 minuut) | in de les | in de les |
-| 4c en 4d | Emoji tellen en de ZoÃ«-fout (4 minuten samen) | huiswerk | huiswerk |
-| 5 | UTF-8 met de hand: a (2,5 minuten); b tot en met d | geen | beginnen met a in de les, rest huiswerk |
-| 6 | Python: ord, geheimschrift, bytes, schrijven en lezen (computer starten kost zelf al twee minuten) | huiswerk | huiswerk |
-| 7 | Hoe Python sorteert (verklaring met nummers) | extra | extra |
+De instructie telt mee in de acht minuten en staat ook op de slide:
+
+- Wat: havo opdracht 3, 4a en 4b; vwo opdracht 3a, 3b, 3d, 4a en 4b.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: acht minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: vwo begint aan 5a, havo aan opdracht 7.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo |
+| --- | --- | --- | --- | --- |
+| 3a | vastzetting | Ok! omzetten naar nummers (1,5 minuut) | in de les | in de les (1 minuut) |
+| 3b | vastzetting | Welk woord hoort bij 87 105 101 (1 minuut) | in de les | in de les (1 minuut) |
+| 3c | verdieping | Sam denkt dat ord("7") + 1 gelijk is aan 8 (1,5 minuut) | in de les | overslaan |
+| 3d | verdieping | Hoofdletter en kleine letter verschillen één bit (2 minuten) | geen | in de les |
+| 4a | vastzetting | Bytes tellen: havo de eerste drie regels (3 minuten), vwo alle vijf (2 minuten) | in de les | in de les |
+| 4b | verdieping | Waarom ASCII-tekst in UTF-8 even groot is (1 minuut) | in de les | in de les |
+| 4c en 4d | verdieping | Emoji tellen en de ZoÃ«-fout (4 minuten samen) | huiswerk | huiswerk |
+| 5 | verdieping | UTF-8 met de hand: a (2,5 minuten); b tot en met d | geen | beginnen met a in de les, rest huiswerk |
+| 6 | vastzetting | Python: ord, geheimschrift, bytes, schrijven en lezen (computer starten kost zelf al twee minuten); 6b3 is een synthese | huiswerk | huiswerk |
+| 7 | verdieping | Hoe Python sorteert (verklaring met nummers) | extra | extra |
 
 Haalbaarheid: havo doet 3a, 3b, 3c (4 minuten), 4a (3 minuten) en 4b (1 minuut): samen 8 minuten. Vwo doet 3a en 3b (2 minuten), 3d (2 minuten), 4a en 4b (3 minuten): samen 7 minuten. De laatste minuut is om 5a te beginnen (de 11 plekken invullen); afmaken is huiswerk.
 
 Huiswerk: havo ongeveer 20 minuten (4a afmaken, 4c, 4d en opdracht 6a, 6b1 en 6b2), vwo ongeveer 30 minuten (4c, 4d, 5a afmaken, 5b tot en met 5d en opdracht 6; 6c en 6d mogen vervallen als het te veel is).
 
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel zie: hoofdletters en kleine letters door elkaar halen (G is 71, g is 103), en tekens tellen in plaats van bytes.
+Wie bij moment 4 onder de balk bleef, werkt de eerste minuten met mij aan de makkelijkste opdracht (3a) en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 3 vraag ik "Hoe controleer je dat?" (terug met de tabel of `ord`), bij opdracht 4 "Wat is je volgende stap?". Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel zie: hoofdletters en kleine letters door elkaar halen (G is 71, g is 103), en tekens tellen in plaats van bytes.
 
 ## Afsluiting (exit-ticket)
 
@@ -156,7 +174,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel 
 4. Waarom staat bij `open` de `encoding="utf-8"`? (doel 3; antwoord: zodat schrijver en lezer dezelfde afspraak gebruiken en letters als é en ë goed blijven)
 5. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 3. Dat bepaalt de start van C4.5: bij veel foute antwoorden begin ik daar met één voorbeeld op het bord waarin tekens en bytes naast elkaar staan.
+Na de les noteer ik per antwoord het percentage. Vraag 1: 69 … %, anders … %. Vraag 2: goed … %, fout … %. Vraag 3: 5 … %, 4 … %, anders … %. Vraag 4: goed … %, fout … %. Is minder dan 80% goed bij vraag 3, dan zet ik aan het begin van C4.5 eerst één voorbeeld op het bord waarin tekens en bytes naast elkaar staan, voordat ik de ophaalvraag stel.
 
 Slide 21 is de vooruitblik (1 minuut): tekst werd nummers. Hoe zet je een plaatje in nummers? "Hoeveel bits kost één stipje op je scherm?" Dat is de volgende les, C4.5.
 
@@ -169,22 +187,29 @@ Slide 21 is de vooruitblik (1 minuut): tekst werd nummers. Hoe zet je een plaatj
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Het teken 5 is hetzelfde als het getal 5 | Antwoord 8 bij opdracht 3c | Slide 7, rij 5: `ord("5")` is 53; het teken heeft een nummer, het getal rekent |
-| Hoofdletter en kleine letter zijn hetzelfde teken | Nummers van A en a gelijk gezet; 65 voor a | Slide 4: ze tellen apart mee, samen 52 |
-| Een teken is altijd één byte | Antwoord A bij moment 3, antwoord 3 bij moment 4 | Slide 15: `len` van de tekst en van de bytes naast elkaar |
-| Unicode is een soort bestand of lettertype | Antwoord A of C bij moment 2 | Slide 11 en 12: Unicode is een lijst met nummers, de nummers zijn code points |
-| UTF-8 en Unicode zijn hetzelfde | Zegt "Unicode is 4 bytes" | Slide 12 en 14: het code point is het nummer, UTF-8 zet het om in bytes. Eén lijst, meer manieren om het op te slaan |
-| Een bestand "heeft" letters | "Het bestand is kapot" bij ZoÃ« | Slide 17: het bestand bevat alleen bytes, de lezer kiest hoe hij ze uitlegt |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| ASCII | ASCII | Een tabel met 128 tekens en hun nummers, in zeven bits | A is 65 | é (dat staat er niet in) |
+| Unicode | Unicode | Eén lijst waarin elk teken van elke taal één nummer heeft | é is 233 | Een manier om bytes op te slaan |
+| Code point | code point | Het nummer van één teken in Unicode | U+20AC voor € | Het aantal bytes van een teken |
+| UTF-8 | UTF-8 (een encoding) | Een afspraak die een code point omzet in één tot vier bytes | é wordt C3 A9 | Het nummer van é |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Het teken 5 is hetzelfde als het getal 5 | Antwoord 8 bij opdracht 3c | Op slide 7 eerst laten voorspellen wat `ord("5")` geeft | Slide 7, rij 5: `ord("5")` is 53; het teken heeft een nummer, het getal rekent | Hypothese |
+| Hoofdletter en kleine letter zijn hetzelfde teken | Nummers van A en a gelijk gezet; 65 voor a | Op slide 4 vragen of een A en een a één of twee tekens zijn | Slide 4: ze tellen apart mee, samen 52 | Hypothese |
+| Een teken is altijd één byte | Antwoord A bij moment 3, antwoord 3 bij moment 4 | Op slide 15 eerst laten voorspellen: tekens of bytes | Slide 15: `len` van de tekst en van de bytes naast elkaar | Hypothese |
+| Unicode is een soort bestand of lettertype | Antwoord A of C bij moment 2 | Unicode steeds "een lijst met nummers" noemen | Slide 11 en 12: Unicode is een lijst met nummers, de nummers zijn code points | Hypothese |
+| UTF-8 en Unicode zijn hetzelfde | Zegt "Unicode is 4 bytes" | Het nummer steeds "code point" noemen en de bytes "UTF-8" | Slide 12 en 14: het code point is het nummer, UTF-8 zet het om in bytes. Eén lijst, meer manieren om het op te slaan | Hypothese |
+| Een bestand "heeft" letters | "Het bestand is kapot" bij ZoÃ« | Zeggen: een bestand bevat bytes | Slide 17: het bestand bevat alleen bytes, de lezer kiest hoe hij ze uitlegt | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- C4.4` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md). De ASCII-tabel staat achterop het werkblad en geldt als hulpmiddel, ook als ik het werkblad uitdeel zonder opdrachten.
+- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md). De ASCII-tabel staat achterop het werkblad en geldt als hulpmiddel bij doel 1, ook als ik het werkblad uitdeel zonder opdrachten.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Computers met Python (bijvoorbeeld Thonny) voor opdracht 6, mag thuis.
-- Slide 4, 8, 10, 14 en 17 hangen aan het kliknummer en geven hetzelfde beeld bij vooruit, terug en direct naar de slide springen. Slide 15 gebruikt het gedeelde `CodeSpoor`.
+- Computers met Python (bijvoorbeeld Thonny) voor opdracht 6, mag thuis. Doel: doel 1 en 3 controleren met `ord`, `encode` en `len`.
+- Slide 4, 8, 10, 14 en 17 hangen aan het kliknummer en geven hetzelfde beeld bij vooruit, terug en direct naar de slide springen. Slide 15 gebruikt het gedeelde `CodeSpoor` (het dient doel 3).
 - Er staat geen volledige foutmelding in deze les, alleen de naam `UnicodeDecodeError` op slide 17. `ord`, `chr`, `encode` en `len` werken in elke Python 3; er is dus niets wat op oudere versies anders is.
 - Feiten die kunnen veranderen, met bron en jaar:
   - ASCII is gepubliceerd in de jaren zestig (eerste versie 1963, herzien in 1967) door ASA/ANSI; nakijken: jaartallen in de les worden alleen als "de jaren zestig" genoemd.

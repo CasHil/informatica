@@ -2,11 +2,15 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
+Bij elke opdracht staat tussen haakjes wat je doet: traceren (nalopen wat de code doet), uitleggen (in woorden zeggen wat er gebeurt) of schrijven (zelf code maken of herstellen).
+
 ## Opdracht 1: voorspellen (alleen, zonder computer)
 
 Je hebt dit nog nooit gezien. Dat is de bedoeling. Schrijf bij elk programma op wat er volgens jou op het scherm komt. Gokken mag, niets opschrijven niet.
 
-**a.**
+**a.** (traceren)
 
 ```python
 leeftijd = 15
@@ -15,7 +19,7 @@ print(leeftijd)
 
 Mijn voorspelling: ..................  Het was: ..................
 
-**b.**
+**b.** (traceren)
 
 ```python
 score = 10
@@ -25,7 +29,7 @@ print(score)
 
 Mijn voorspelling: ..................  Het was: ..................
 
-**c.**
+**c.** (traceren)
 
 ```python
 a = 5
@@ -36,11 +40,11 @@ print(b)
 
 Mijn voorspelling: ..................  Het was: ..................
 
-**d.** (na de klik) Schrijf in één zin op waarom het antwoord bij c geen 7 is.
+**d.** (uitleggen) (na de klik) Schrijf in één zin op waarom het antwoord bij c geen 7 is.
 
 ## Opdracht 2: samen de vakjes bijhouden
 
-Schrijf na elke regel op welke waarde elke variabele heeft. Bestaat een variabele nog niet, zet dan een streepje. Regel 1 en 2 doen we samen.
+(traceren) Schrijf na elke regel op welke waarde elke variabele heeft. Bestaat een variabele nog niet, zet dan een streepje. Regel 1 en 2 doen we samen.
 
 ```python
 munten = 4
@@ -63,7 +67,7 @@ Op het scherm komt: ..................
 
 ## Opdracht 3: zelf de vakjes bijhouden (havo: a, b en c, vwo: b en c)
 
-**a.**
+**a.** (traceren)
 
 ```python
 naam = "Daan"
@@ -81,7 +85,7 @@ print(groet, naam)
 
 Op het scherm komt (twee regels):
 
-**b.**
+**b.** (traceren)
 
 ```python
 prijs = 10
@@ -103,7 +107,7 @@ print(oud, prijs)
 
 Op het scherm komt (twee regels):
 
-**c.** Let op de aanhalingstekens.
+**c.** (traceren) Let op de aanhalingstekens.
 
 ```python
 stad = "Utrecht"
@@ -118,7 +122,7 @@ Leg uit wat het verschil is tussen regel 2 en regel 3.
 
 ## Opdracht 4: namen (havo: a, vwo: c, de rest is huiswerk)
 
-**a.** Welke namen mogen in Python? Zet een kruisje, en schrijf bij de namen die niet mogen waarom niet.
+**a.** (uitleggen) Welke namen mogen in Python? Zet een kruisje, en schrijf bij de namen die niet mogen waarom niet.
 
 | naam | mag | mag niet | waarom niet? |
 | --- | --- | --- | --- |
@@ -130,7 +134,7 @@ Leg uit wat het verschil is tussen regel 2 en regel 3.
 | `Punten` | | | |
 | `x2` | | | |
 
-**b.** Dit programma werkt, maar de namen zeggen niets. Geef elke variabele een betere naam en schrijf het programma opnieuw op.
+**b.** (schrijven) Dit programma werkt, maar de namen zeggen niets. Geef elke variabele een betere naam en schrijf het programma opnieuw op.
 
 ```python
 a = "Noor"
@@ -139,7 +143,7 @@ c = "4B"
 print(a, "is", b, "jaar en zit in klas", c)
 ```
 
-**c.** Sam voert dit programma uit:
+**c.** (uitleggen) Sam voert dit programma uit:
 
 ```python
 leeftijd = 15
@@ -162,7 +166,7 @@ NameError: name 'leeftjd' is not defined. Did you mean: 'leeftijd'?
 
 ## Opdracht 5: redeneren (vwo; 5b is extra voor havo)
 
-**a.** De eerste regel hieronder werkt. De tweede geeft een foutmelding.
+**a.** (uitleggen) De eerste regel hieronder werkt. De tweede geeft een foutmelding.
 
 ```python
 aantal = 5
@@ -171,7 +175,7 @@ aantal = 5
 
 Leg uit waarom de tweede regel niet kan. Gebruik wat je weet over de volgorde: eerst rechts, dan links.
 
-**b.** De wisselpuzzel. Na dit programma moet `a` de waarde 8 hebben en `b` de waarde 3. Op de stippellijnen mag je alleen regels schrijven van de vorm `naam = naam`. Getallen typen mag dus niet.
+**b.** (schrijven) De wisselpuzzel. Na dit programma moet `a` de waarde 8 hebben en `b` de waarde 3. Op de stippellijnen mag je alleen regels schrijven van de vorm `naam = naam`. Getallen typen mag dus niet.
 
 ```python
 a = 3
@@ -184,11 +188,11 @@ print(a, b)   # moet 8 3 laten zien
 2. Los de puzzel op in zo weinig mogelijk regels. Je mag een extra variabele maken.
 3. Waarom lukt het niet zonder extra variabele? Leg uit in één zin.
 
-**c.** (extra) Nu drie variabelen: `a = 1`, `b = 2`, `c = 3`. Schuif de waarden door: `a` krijgt de waarde van `b`, `b` die van `c` en `c` die van `a`. Na afloop laat `print(a, b, c)` dus `2 3 1` zien. Hoeveel regels heb je nodig, en hoeveel extra variabelen?
+**c.** (schrijven) (extra) Nu drie variabelen: `a = 1`, `b = 2`, `c = 3`. Schuif de waarden door: `a` krijgt de waarde van `b`, `b` die van `c` en `c` die van `a`. Na afloop laat `print(a, b, c)` dus `2 3 1` zien. Hoeveel regels heb je nodig, en hoeveel extra variabelen?
 
 ## Opdracht 6: een eigen programma (huiswerk, computer)
 
-**a.** Typ dit programma over, bewaar het als `profiel.py` en voer het uit.
+**a.** (schrijven) Typ dit programma over, bewaar het als `profiel.py` en voer het uit.
 
 ```python
 # Profiel van één persoon
@@ -200,10 +204,10 @@ print(naam, "is", leeftijd, "jaar")
 print(naam, "doet aan", sport)
 ```
 
-**b.** Laat het programma nu over jou gaan (of over een verzonnen persoon). Welke regels moest je veranderen? En welke niet?
+**b.** (schrijven) Laat het programma nu over jou gaan (of over een verzonnen persoon). Welke regels moest je veranderen? En welke niet?
 
-**c.** Voeg zelf een vierde variabele toe met een goede naam, en een `print` die hem gebruikt.
+**c.** (schrijven) Voeg zelf een vierde variabele toe met een goede naam, en een `print` die hem gebruikt.
 
-**d.** Zet achter regel 4 de regel `leeftijd = leeftijd + 1`. Voorspel eerst wat er verandert in de uitvoer. Voer dan uit.
+**d.** (traceren) Zet achter regel 4 de regel `leeftijd = leeftijd + 1`. Voorspel eerst wat er verandert in de uitvoer. Voer dan uit.
 
-**e.** Schrijf in één zin op waarom dit programma handiger is met variabelen dan met de naam drie keer los in de tekst.
+**e.** (uitleggen) Schrijf in één zin op waarom dit programma handiger is met variabelen dan met de naam drie keer los in de tekst.

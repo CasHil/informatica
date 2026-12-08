@@ -18,13 +18,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. op het scherm van een verzonnen app minstens zes ontwerpkeuzes aanwijzen, ook dingen die er juist niet staan;
-2. bij een ontwerpkeuze het verwachte effect noemen (denken, doen of voelen) in de vorm "omdat ..., daardoor ..." en zeggen wie er voordeel van heeft (jij, de app of allebei);
-3. bij een verwacht effect zeggen wat je zou kunnen tellen of zien om het te controleren, en daarom "ik verwacht" zeggen en niet "bewezen".
+1. op het scherm van een verzonnen app minstens zes ontwerpkeuzes **aanwijzen**, ook dingen die er juist niet staan (analyseren). Je laat het zien door bij Stapjes de keuzes in eigen woorden op te schrijven en in het exit-ticket een keuze te noemen die ontbreekt;
+2. een ontwerpkeuze **ontleden** (analyseren): het verwachte effect (denken, doen of voelen) in de vorm "omdat ..., daardoor ..." en wie er voordeel van heeft (jij, de app of allebei). Je laat het zien door keuze, effect en voor wie op te schrijven;
+3. bij een verwacht effect **beschrijven** wat je zou kunnen tellen of zien om het te controleren (toepassen), en daarom "ik verwacht" zeggen en niet "bewezen". Je laat het zien door een meetteken en de zin "ik verwacht" op te schrijven.
 
 Waarom dit ertoe doet: eindterm P1 vraagt de relatie tussen ontwerpkeuzes en effecten uit te leggen. Wie een app kan ontleden, ziet waarom hij werkt zoals hij werkt, en kan in UX2 bewuster ontwerpen.
 
-De doelen komen op slide 8, na de ontdekking: de leerlingen hebben dan zelf gezien dat alles op een scherm een keuze is.
+De doelen komen op slide 8, na de ontdekking: de leerlingen hebben dan zelf gezien dat alles op een scherm een keuze is. De slide toont per doel het werkwoord en het criterium.
 
 Bekende woorden uit UX1.1 en UX1.2: **ontwerpkeuze**, **effect** (denken, doen of voelen) en **verwacht effect**. Nieuw: **ontleden** (keuze, effect en voor wie opschrijven), dat een ontwerpkeuze ook **weglaten** kan zijn, en **meetteken** (wat je zou kunnen zien of tellen). Bewust niet: hoe je een goede test of A/B-test opzet, en een oordeel over wat een bedrijf mag.
 
@@ -51,12 +51,15 @@ Tijden: 3 + 2 + 4 + 1 + 2 + 2 + 1 + 3 + 2 + 2 + 3 + 2 + 4 + 14 + 4 + 1 = **50 mi
 
 Loopt de les uit: laat controle 3 (slide 11) vervallen en kort slide 14 in tot 2 minuten (de klas ontleedt het bolletje klassikaal in plaats van in tweetallen). Kort het zelfstandig werken in tot 11 minuten: opdracht 2 wordt dan huiswerk. Sla controle 4 en het exit-ticket niet over: ze toetsen doel 3.
 
+Het langste stuk uitleg achter elkaar is slide 7 tot en met 9: 6 minuten (0:12 tot 0:18), waarin de klas vanaf klik 2 de drie delen meezegt. Daarna volgen controle 2 en 3.
+
 ## Voorkennis activeren
 
 **Slide 2, 3 minuten.** Ophaalvraag uit UX1.4: een scherm zegt "Nog 1 kamer!" en dat klopt niet. Welke soort misleidend ontwerp? Iedereen schrijft een letter en steekt op mijn teken tegelijk op.
 
 - Goed antwoord: A (druk, effect voelen).
 - Wie B kiest (moeite), kijkt naar het aantal stappen: hier gaat het om een getal. Wie C kiest (verstopt), ziet over het hoofd dat de tekst juist groot in beeld staat. Wie D kiest, mist dat het niet klopt.
+- Tweede vraag, mondeling, uit F2.2 (andere unit): "Waaraan verdient een gratis app, en wat wil die app dan van jouw kijktijd?" Aan je aandacht, via advertenties; hij wil dat je langer blijft. Ik heb dat straks nodig bij "voor wie" op slide 9. Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 - Brug: "Vorige les zochten we ontwerp dat tegen je werkt. Vandaag zoeken we alle ontwerpkeuzes, ook de gewone. Hoeveel zijn het er?"
 
 ## Uitleg in kleine stappen
@@ -70,10 +73,12 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds een wisbordvraag
 | 2 | 9, 10, 11 | Het effect vaststellen als denken, doen of voelen met "omdat, daardoor" | Meerdere effecten tegelijk uitwerken |
 | 3 | 12 | Een verwacht effect (UX1.1) controleer je met een meetteken: wat je zou kunnen tellen | Testen opzetten |
 
+**Verbinding:** op slide 5 verbind ik deze les met UX1.4 (bij misleidend ontwerp zat er een reden achter, dat geldt voor alle keuzes), en op slide 7 met UX1.2 (denken, doen en voelen als soorten effect).
+
 **Ontdekken (slide 3 tot en met 5, 7 minuten).**
 
 1. Slide 3 (2 minuten): het scherm van Flitsfilm zonder nummers. "Hoeveel ontwerpkeuzes tel je? Een keuze is iets wat een ontwerper heeft besloten." Eén minuut in stilte, getal op het wisbordje, tegelijk omhoog. Ik turf en zeg niets over wat goed is.
-2. Slide 4 (4 minuten): acht klikken. Bij klik 1 tot en met 6 vragen ze "had ik die?"; bij klik 7 (geen klok) en 8 (geen einde) vraag ik: "Hoe weet je hoe lang je al kijkt? Wanneer houdt de app op?" De ontdekking: de twee keuzes die de meeste leerlingen missen, zijn de dingen die er niet staan.
+2. Slide 4 (4 minuten): acht klikken. Bij klik 1 tot en met 6 vragen ze "had ik die?"; bij klik 7 (geen klok) en 8 (geen einde) vraag ik: "Hoe weet je hoe lang je al kijkt? Wanneer houdt de app op?" De klas voorspelt eerst het aantal (slide 3). Ik zeg waarop ze let: welke keuzes had je gemist, en wat staat er juist niet. Een leerling verklaart waarom de twee ontbrekende keuzes het moeilijkst te vinden zijn. De ontdekking: de twee keuzes die de meeste leerlingen missen, zijn de dingen die er niet staan.
 3. Slide 5 (1 minuut): de zin "Alles op een scherm is een keuze". Een leerling zegt hem in eigen woorden.
 
 ## Voordoen (hardop denken)
@@ -90,7 +95,7 @@ Ik zeg erbij dat ik "verwacht" zeg, want ik heb niets gemeten. De klas zegt de d
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk antwoordt iedereen tegelijk op een wisbordje en ik ga pas verder bij ongeveer 80% goed. Ik doe voor (slide 9), wij doen samen (controle 2, 3, 5 met overleg in tweetallen) en jij doet (controle 1 en 4 alleen, en het werkblad).
+Vijf controlemomenten. Bij elk antwoordt iedereen tegelijk op een wisbordje en ik ga pas verder bij ongeveer 80% goed. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken. Ik doe voor (slide 9), wij doen samen (controle 2, 3, 5 met overleg in tweetallen) en jij doet (controle 1 en 4 alleen, en het werkblad).
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -112,18 +117,27 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 15, 14 minuten.** Alleen starten als moment 2, 3, 4 en 5 goed gingen. Anders eerst opdracht 1, deel 1 klassikaal en de tijd inkorten. Geen computer nodig. Pakken en beginnen kost 1 minuut.
+**Slide 15, 14 minuten.** Begin pas als moment 2, 3, 4 en 5 goed gingen. Gingen ze niet goed, doe dan eerst opdracht 1, deel 1 klassikaal en kort het zelfstandig werken in. Geen computer nodig. Pakken en beginnen kost 1 minuut.
+
+De instructie telt mee in de 14 minuten en staat ook op de slide:
+
+- Wat: havo opdracht 1 en 2; vwo opdracht 1 tot en met 3. Gebruik steeds keuze, effect en voor wie.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: veertien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat huiswerk heet, doe je thuis.
+- Klaar: opdracht 4.
 
 Op het werkblad staat het scherm van Stapjes (een verzonnen wandelapp) in acht genummerde delen.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 1 | Een tabel: keuze, effect met "omdat, daardoor", voor wie (regels 1 tot en met 8) | deel 1, 2, 3 en 5 in de les, 6 tot en met 8 huiswerk | deel 1, 2, 3, 5 en 6 in de les, 7 en 8 huiswerk | havo 8, vwo 9 |
-| 2 | Kies één keuze en zeg wat jij zou veranderen | in de les | in de les | 4 |
-| 3 | Een verwacht effect met meetteken | overslaan | in de les | 3 |
-| 4 | Een scherm op je eigen telefoon ontleden | extra | huiswerk | zelf |
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 1 | vastzetting | Een tabel: keuze, effect met "omdat, daardoor", voor wie (regels 1 tot en met 8) | deel 1, 2, 3 en 5 in de les, 6 tot en met 8 huiswerk | deel 1, 2, 3, 5 en 6 in de les, 7 en 8 huiswerk | havo 8, vwo 9 |
+| 2 | synthese | Kies één keuze en zeg wat jij zou veranderen | in de les | in de les | 4 |
+| 3 | verdieping | Een verwacht effect met meetteken | overslaan | in de les | 3 |
+| 4 | verdieping | Een scherm op je eigen telefoon ontleden | extra | huiswerk | zelf |
 
-Havo: 1 + 8 + 4 = 13, plus 1 minuut marge. Vwo: 1 + 9 + 4 = 14 (opdracht 3 in de les als er tijd is; anders huiswerk). Ik loop eerst langs wie bij moment 2 en 3 twijfelde en vraag: "Zeg het in de vorm omdat, daardoor."
+Havo: 1 + 8 + 4 = 13, plus 1 minuut marge. Vwo: 1 + 9 + 4 = 14 (opdracht 3 in de les als er tijd is; anders huiswerk). Wie bij moment 2, 3, 4 of 5 onder de balk zat, werkt de eerste minuten met mij aan opdracht 1, deel 1 en gaat daarna zelfstandig verder. Ik loop eerst langs wie bij moment 2 en 3 twijfelde. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer. Ik vraag: "Zeg het in de vorm omdat, daardoor." en "Hoe controleer je dat het effect bij de keuze past?"
 
 **Huiswerk:** havo de rest van opdracht 1, ongeveer 6 minuten. Vwo de rest van opdracht 1 en opdracht 3 (ongeveer 8 minuten). Opdracht 4 is vrijwillig (5 minuten).
 
@@ -137,7 +151,7 @@ Havo: 1 + 8 + 4 = 13, plus 1 minuut marge. Vwo: 1 + 9 + 4 = 14 (opdracht 3 in de
 
 Goed bij 1 (de reeks is de investering uit UX1.3): keuze: de reeks met een vlam; effect: voelen (je wilt de reeks niet kwijt) en doen (je gaat nog even lopen); voor wie: de app (je komt terug), jij als je daardoor echt vaker loopt. Goed bij 2: bijvoorbeeld een rustdag, een einde van de dag, of een knop om de reeks te pauzeren. Goed bij 3: tel hoeveel dagen mensen lopen met en zonder reeks.
 
-Na de les sorteer ik de briefjes op vraag 3. Veel fouten betekent dat ik in UX2 bij elk ontwerpbesluit nog even laat zeggen wat verwacht is en wat gemeten is.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: goed … %, fout … %. Vraag 3: goed (tellen met en zonder reeks) … %, "vragen wat ze vinden" … %, anders … %. Is minder dan 80% goed bij vraag 3, dan begin ik UX2.1 met één minuut waarin de klas een verwachting omzet in "ik verwacht dat … en ik tel …".
 
 Slide 17 is de vooruitblik: tot nu toe keken we naar bestaande apps; vanaf nu ontwerpen we zelf. UX2.1 begint met de vraag voor wie je ontwerpt.
 
@@ -150,17 +164,23 @@ Slide 17 is de vooruitblik: tot nu toe keken we naar bestaande apps; vanaf nu on
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Wat er niet op het scherm staat, is geen keuze | Moment 1, antwoord A | Slide 4, klik 7 en 8; "wie besloot dat er geen klok staat?" |
-| Eén keuze, één effect | Zegt "het heeft alleen dit effect" | Moment 5: doen én voelen; een effect noemen is niet de enige |
-| Een verwacht effect is een feit | Moment 4, antwoord A of C | "Ik verwacht" zeggen en een meetteken noemen |
-| Een effect voelen of denken zit alleen in je hoofd | Zegt "dat is gewoon wat je vindt" | Het effect staat in het ontwerp: dezelfde keuze doet bij veel mensen hetzelfde |
-| Ontleden betekent kritiek geven | Schrijft alleen wat slecht is | Voor wie: ook "jij wint" is een goed antwoord |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Ontwerpkeuze | ontwerpkeuze | Iets op het scherm, of juist niet, wat een ontwerper heeft besloten | Geen klok op het scherm van Flitsfilm | Het toestel waarop je kijkt |
+| Verwacht effect | verwacht effect | Wat je denkt dat een keuze doet, zonder dat je het gemeten hebt | "Ik verwacht dat je door de teller eerder blijft kijken" | "De teller maakt dat mensen langer kijken" |
+| Meetteken | meetteken | Iets wat je kunt zien of tellen om een verwachting te controleren | Kijktijd met en zonder zichtbare teller | Wat mensen ervan vinden |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Wat er niet op het scherm staat, is geen keuze | Moment 1, antwoord A | De klas telt eerst zelf (slide 3), zodat ze de ontbrekende keuzes missen | Slide 4, klik 7 en 8; "wie besloot dat er geen klok staat?" | Hypothese |
+| Eén keuze, één effect | Zegt "het heeft alleen dit effect" | Bij het voordoen (slide 9) noem ik bij "voor wie" twee kanten | Moment 5: doen én voelen; een effect noemen is niet de enige | Hypothese |
+| Een verwacht effect is een feit | Moment 4, antwoord A of C | Ik zeg zelf steeds "ik verwacht" (slide 9 en 12) | "Ik verwacht" zeggen en een meetteken noemen | Hypothese |
+| Een effect voelen of denken zit alleen in je hoofd | Zegt "dat is gewoon wat je vindt" | Controle 2 en 3 laten het effect aan de keuze koppelen | Het effect staat in het ontwerp: dezelfde keuze doet bij veel mensen hetzelfde | Hypothese |
+| Ontleden betekent kritiek geven | Schrijft alleen wat slecht is | Op slide 7 staat "voor wie: jij, de app of allebei" | Voor wie: ook "jij wint" is een goed antwoord | Hypothese |
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- UX1.5` vanuit `tooling/projects/informatica`). Slide 4, 9, 12 en 14 zijn click-gestuurd: vooruit, terug en springen geven hetzelfde beeld.
+- Deck: `slides.md` in deze map (`npm run les -- UX1.5` vanuit `tooling/projects/informatica`). Slide 4, 9, 12 en 14 zijn click-gestuurd: vooruit, terug en springen geven hetzelfde beeld. Het Ontleedscherm (slide 3 en 4) dient doel 1; de Keten (slide 9, 12 en 14) dient doel 2 en 3.
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket. Geen computer nodig.
 - Geen bronnen met feiten die kunnen veranderen. De effecten zijn expliciet "verwacht". Het verdienmodel van aandacht komt uit F2.2. De apps, getallen (12.480, reeks van 12 dagen) en namen zijn verzonnen.

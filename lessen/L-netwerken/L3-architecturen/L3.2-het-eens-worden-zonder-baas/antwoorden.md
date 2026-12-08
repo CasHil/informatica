@@ -16,11 +16,11 @@ def kan_besluiten(n, uitgevallen):
 
 ## Opdracht 1
 
-**a.** `meerderheid(4)` is 3 (4 // 2 + 1 = 3).
+**a.** (T1) `meerderheid(4)` is 3 (4 // 2 + 1 = 3).
 
-**b.** `kan_besluiten(5, 3)` geeft `False`: er werken 2 knopen en een meerderheid van 5 is 3.
+**b.** (T1) `kan_besluiten(5, 3)` geeft `False`: er werken 2 knopen en een meerderheid van 5 is 3.
 
-**c.**
+**c.** (T1)
 
 | drempel | dubbel verkocht | een koper | niemand |
 | --- | --- | --- | --- |
@@ -37,7 +37,7 @@ Veelgemaakte fouten:
 
 ## Opdracht 2
 
-**a.**
+**a.** (T1)
 
 ```python
 for n in range(3, 10):
@@ -49,11 +49,11 @@ for n in range(3, 10):
 | meerderheid | 2 | 3 | 3 | 4 | 4 | 5 | 5 |
 | hoogstens uit | 1 | 1 | 2 | 2 | 3 | 3 | 4 |
 
-**b.** Bij een even aantal knopen mogen er net zoveel uitvallen als bij het oneven getal eronder: 3 en 4 knopen verdragen allebei één uitvaller, 5 en 6 allebei twee, 7 en 8 allebei drie. Een vierde knoop bij drie kost een computer, onderhoud en meer ja's (3 in plaats van 2), en levert geen extra uitvalbescherming op. Daarom gebruiken systemen meestal een oneven aantal.
+**b.** (I) Bij een even aantal knopen mogen er net zoveel uitvallen als bij het oneven getal eronder: 3 en 4 knopen verdragen allebei één uitvaller, 5 en 6 allebei twee, 7 en 8 allebei drie. Een vierde knoop bij drie kost een computer, onderhoud en meer ja's (3 in plaats van 2), en levert geen extra uitvalbescherming op. Daarom gebruiken systemen meestal een oneven aantal.
 
 ## Opdracht 3
 
-**a.**
+**a.** (T1)
 
 | drempel | 1 | 2 | 3 | 4 | 5 |
 | --- | --- | --- | --- | --- | --- |
@@ -61,7 +61,7 @@ for n in range(3, 10):
 | een koper | 6,2% | 37,4% | 100,0% | 37,4% | 6,2% |
 | niemand | 0,0% | 0,0% | 0,0% | 62,6% | 93,8% |
 
-**b.**
+**b.** (T1)
 
 | uitval | 0 | 1 | 2 | 3 |
 | --- | --- | --- | --- | --- |
@@ -69,34 +69,34 @@ for n in range(3, 10):
 | een koper | 100,0% | 62,9% | 24,3% | 0,0% |
 | niemand | 0,0% | 37,1% | 75,7% | 100,0% |
 
-**c.** Drempel 3 is het laagste getal waarbij nooit dubbel wordt verkocht (0,0%) en tegelijk geen kaart blijft liggen (niemand 0,0%). Drempel 4 en 5 zijn ook veilig, maar dan kopen Sam en Noor samen vaak niets: bij 4 is dat 62,6% van de runs, bij 5 zelfs 93,8%. Een hogere drempel verkoopt dus geen kaarten dubbel, maar hij kost beschikbaarheid. Goed antwoord noemt beide getallen.
+**c.** (I) Drempel 3 is het laagste getal waarbij nooit dubbel wordt verkocht (0,0%) en tegelijk geen kaart blijft liggen (niemand 0,0%). Drempel 4 en 5 zijn ook veilig, maar dan kopen Sam en Noor samen vaak niets: bij 4 is dat 62,6% van de runs, bij 5 zelfs 93,8%. Een hogere drempel verkoopt dus geen kaarten dubbel, maar hij kost beschikbaarheid. Goed antwoord noemt beide getallen.
 
-**d.** `kan_besluiten` zegt alleen dat er genoeg knopen werken om een meerderheid te halen als ze het eens zijn. Als er 4 knopen werken en die zijn 2 om 2 verdeeld tussen Sam en Noor, heeft niemand 3. Dat is een patstelling. Sam en Noor moeten opnieuw proberen, met een nieuwe poging waarbij ze elkaar niet meer precies tegelijk vragen (zie opdracht 5).
+**d.** (I) `kan_besluiten` zegt alleen dat er genoeg knopen werken om een meerderheid te halen als ze het eens zijn. Als er 4 knopen werken en die zijn 2 om 2 verdeeld tussen Sam en Noor, heeft niemand 3. Dat is een patstelling. Sam en Noor moeten opnieuw proberen, met een nieuwe poging waarbij ze elkaar niet meer precies tegelijk vragen (zie opdracht 5).
 
 ## Opdracht 4
 
-**a.** Niets: 3 en 4 servers verdragen allebei één uitvaller. De vierde kost geld en onderhoud, en vraagt 3 ja's in plaats van 2. Met vijf servers kunnen er twee uitvallen.
+**a.** (T2) Niets: 3 en 4 servers verdragen allebei één uitvaller. De vierde kost geld en onderhoud, en vraagt 3 ja's in plaats van 2. Met vijf servers kunnen er twee uitvallen.
 
-**b.** Links 3 knopen: een meerderheid van 5 is 3, dus links kan besluiten. Rechts 2 knopen: kan niet besluiten. Sam (links) kan de kaart krijgen; Noor (rechts) hoort "wacht". Telt elke kant alleen zijn eigen knopen, dan denken beide kanten dat ze een meerderheid hebben en verkopen ze de kaart allebei: dubbel verkocht. Daarom telt de meerderheid van álle knopen.
+**b.** (T2) Links 3 knopen: een meerderheid van 5 is 3, dus links kan besluiten. Rechts 2 knopen: kan niet besluiten. Sam (links) kan de kaart krijgen; Noor (rechts) hoort "wacht". Telt elke kant alleen zijn eigen knopen, dan denken beide kanten dat ze een meerderheid hebben en verkopen ze de kaart allebei: dubbel verkocht. Daarom telt de meerderheid van álle knopen.
 
-**c.** Bij 2 en 2 heeft geen van beide kanten de 3 die nodig is: niemand kan besluiten, het systeem staat stil tot de verbinding terug is. Bij een even aantal kan een breuk in het midden alles stilleggen; bij oneven is er altijd één kant met een meerderheid (bij een tweedeling).
+**c.** (T2) Bij 2 en 2 heeft geen van beide kanten de 3 die nodig is: niemand kan besluiten, het systeem staat stil tot de verbinding terug is. Bij een even aantal kan een breuk in het midden alles stilleggen; bij oneven is er altijd één kant met een meerderheid (bij een tweedeling).
 
 ## Opdracht 5 (verdieping)
 
-**a.**
+**a.** (T1)
 
 | n | 3 | 4 | 5 | 6 | 7 | 8 |
 | --- | --- | --- | --- | --- | --- | --- |
 | patstelling (%) | 0,0 | 49,8 | 0,0 | 36,8 | 0,0 | 30,5 |
 | gemiddeld aantal rondes | 1,00 | 1,99 | 1,00 | 1,59 | 1,00 | 1,44 |
 
-**b.** Bij oneven n is er nooit een patstelling met twee kandidaten; bij even n wel, en die kans wordt kleiner naarmate n groter wordt. Reden: twee kandidaten stemmen op zichzelf; de overige n - 2 knopen verdelen zich over de twee. Bij oneven n is n - 2 oneven, dus de stemmen kunnen nooit gelijk zijn: een kandidaat heeft er altijd minstens 1 + (n - 1) / 2 = (n + 1) / 2, en dat is precies een meerderheid. Bij even n kunnen de overige stemmen gelijk verdeeld zijn, en dan heeft elke kandidaat n / 2: geen meerderheid.
+**b.** (I) Bij oneven n is er nooit een patstelling met twee kandidaten; bij even n wel, en die kans wordt kleiner naarmate n groter wordt. Reden: twee kandidaten stemmen op zichzelf; de overige n - 2 knopen verdelen zich over de twee. Bij oneven n is n - 2 oneven, dus de stemmen kunnen nooit gelijk zijn: een kandidaat heeft er altijd minstens 1 + (n - 1) / 2 = (n + 1) / 2, en dat is precies een meerderheid. Bij even n kunnen de overige stemmen gelijk verdeeld zijn, en dan heeft elke kandidaat n / 2: geen meerderheid.
 
-**c.** `pat_kans(5, 3)` geeft ongeveer 67,0% patstelling en gemiddeld 3,01 rondes. Met meer kandidaten wordt de stemming vaker verdeeld. Als knopen een willekeurige tijd wachten voor ze zich kandidaat stellen, is er meestal maar één kandidaat tegelijk: dan is er geen concurrentie en dus geen patstelling. Dat is wat Raft doet.
+**c.** (I) `pat_kans(5, 3)` geeft ongeveer 67,0% patstelling en gemiddeld 3,01 rondes. Met meer kandidaten wordt de stemming vaker verdeeld. Als knopen een willekeurige tijd wachten voor ze zich kandidaat stellen, is er meestal maar één kandidaat tegelijk: dan is er geen concurrentie en dus geen patstelling. Dat is wat Raft doet.
 
 ## Opdracht 6 (extra)
 
-**a.**
+**a.** (T2)
 
 | W | R | R + W | veilig? |
 | --- | --- | --- | --- |
@@ -107,13 +107,13 @@ for n in range(3, 10):
 | 1 | 5 | 6 | ja |
 | 2 | 4 | 6 | ja |
 
-**b.** R + W > n. Dan passen de groep die schrijft en de groep die leest nooit naast elkaar in n knopen (samen zijn ze groter dan het geheel), net als bij slide 9: ze delen minstens één knoop. Die knoop kent de laatste schrijfactie, dus de lezer ziet hem. Bij R + W = n passen ze net naast elkaar: de lezer kan de nieuwste schrijfactie missen. Denk aan de resolver van L2.2: een onthouden adres is een kopie die kan verouderen.
+**b.** (I) R + W > n. Dan passen de groep die schrijft en de groep die leest nooit naast elkaar in n knopen (samen zijn ze groter dan het geheel), net als bij slide 9: ze delen minstens één knoop. Die knoop kent de laatste schrijfactie, dus de lezer ziet hem. Bij R + W = n passen ze net naast elkaar: de lezer kan de nieuwste schrijfactie missen. Denk aan de resolver van L2.2: een onthouden adres is een kopie die kan verouderen.
 
-**c.** Hij leest vaak en schrijft zelden, dus kiest hij een kleine leesgroep en een grote schrijfgroep: W = 4 of 5 en R = 2 of 1. Kosten: bij W = 5 moet elke schrijfactie alle vijf knopen halen, dus één uitgevallen knoop legt het schrijven stil (hij vraagt beschikbaarheid in ruil voor snel lezen). W = 4 en R = 2 verdraagt één uitvaller bij het schrijven.
+**c.** (T2) Hij leest vaak en schrijft zelden, dus kiest hij een kleine leesgroep en een grote schrijfgroep: W = 4 of 5 en R = 2 of 1. Kosten: bij W = 5 moet elke schrijfactie alle vijf knopen halen, dus één uitgevallen knoop legt het schrijven stil (hij vraagt beschikbaarheid in ruil voor snel lezen). W = 4 en R = 2 verdraagt één uitvaller bij het schrijven.
 
 ## Exit-ticket
 
-1. Twee meerderheden delen altijd een knoop, en die knoop zegt maar één keer ja: dus kunnen er niet twee verschillende besluiten slagen. Bij de helft passen twee groepen naast elkaar. Niet goed: "een meerderheid is eerlijker".
-2. Meerderheid van 7 is 4; er mogen er 7 min 4, dus 3 uitvallen.
-3. Nee: 3 werkende knopen is minder dan de meerderheid van 6, namelijk 4. Er wordt niets besloten; de kaart blijft vrij tot er weer genoeg knopen werken. Liever geen besluit dan een fout besluit.
-4. Open vraag. Sorteer op vraag 1.
+1. (I, doel 1) Twee meerderheden delen altijd een knoop, en die knoop zegt maar één keer ja: dus kunnen er niet twee verschillende besluiten slagen. Bij de helft passen twee groepen naast elkaar. Veelgemaakte fouten: "een meerderheid is eerlijker", "dan zijn de meeste knopen blij" of "dan is het sneller". Die leerling mist de gedeelde knoop.
+2. (T1, doel 2) Meerderheid van 7 is 4; er mogen er 7 min 4, dus 3 uitvallen. Veelgemaakte fouten: 3 en 4 omgedraaid, of 3 als meerderheid (de helft afgerond) met 4 uitvallers.
+3. (T2, doel 3) Nee: 3 werkende knopen is minder dan de meerderheid van 6, namelijk 4. Er wordt niets besloten; de kaart blijft vrij tot er weer genoeg knopen werken. Liever geen besluit dan een fout besluit. Veelgemaakte fouten: "ja, want 3 is de helft van 6" of "nee, het systeem is kapot".
+4. Open vraag, geen label. Sorteer op vraag 1.

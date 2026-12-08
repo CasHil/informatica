@@ -31,6 +31,7 @@ Schrijf de letter op je wisbordje.
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit E1.3. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: C. 504 is opcode 5 (SPRING) met operand 04: de teller wordt 4. A (cel 3) vergeet de sprong. B blijft staan. D leest de opcode 5 als celnummer.
+Mondeling, uit D1.7, een traceervraag: n = 2, dan while n > 0 met n = n - 1 erin. "Hoe vaak wordt n = n - 1 uitgevoerd?" Twee keer. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Wie 1 of 3 zegt, loopt een while-lus nog niet goed na.
 Mondeling daarna: "In Python herhaal je iets met while. Welke instructie herhaalt iets in de machine?" Verwacht: SPRING naar een eerdere cel.
 -->
 
@@ -83,15 +84,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Voorspellen wat SPRING0 doet
-- Een lus in machinetaal aanvullen
-- Zeggen welke cellen een programma mag gebruiken
+- Voorspellen: welke cel SPRING0 kiest
+- Aanvullen: een lus in machinetaal
+- Uitleggen: welke cellen je mag gebruiken
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). Ze hebben zelf bedacht dat de machine een "soms springen" nodig heeft; nu krijgt het een naam.
-Doel 1 controleer ik bij CONTROLE 1 en 4, doel 2 bij CONTROLE 2 en 4, doel 3 bij CONTROLE 3. Alle drie komen terug in het exit-ticket.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria. Doel 1 controleer ik bij CONTROLE 1 en 4, doel 2 bij CONTROLE 2 en 4, doel 3 bij CONTROLE 3. Alle drie komen terug in het exit-ticket.
 Waarom dit ertoe doet: while en for bestaan niet in de processor. Er is alleen een sprong die soms springt. En een programma en zijn gegevens wonen in hetzelfde geheugen.
 -->
 
@@ -133,13 +134,14 @@ clicks: 19
 <Machine programma="product" />
 
 <!--
-VOORDOEN (0:15 tot 0:21). Eén klik per instructie, 19 klikken. Bij elke klik zeg ik het getal, de opcode en de operand. Voor elke sprong vraag ik: "Waar staat de teller straks?"
+VOORDOEN (0:15 tot 0:21). Eén klik per instructie, 19 klikken. Bij elke klik zeg ik het getal, de opcode en de operand, en de waarden van A en de teller hardop. Voor elke sprong vraag ik: "Waar staat de teller straks?" Haakt een leerling af, dan ga ik terug naar de kaart van slide 7.
 Klik 1: 113, opcode 1 (LAAD), operand 13. A wordt 2, het aantal keer dat ik nog moet.
 Klik 2: 1008, opcode 10 (SPRING0), operand 8. A is 2, niet nul, dus gewoon naar cel 2. Dit is de test: kan ik eruit?
 Klik 3 en 4: 314 en 413. Een keer minder, en terugzetten in cel 13.
 Klik 5 tot 7: uitkomst laden, 4 erbij, terugzetten. Klik 8: 500, SPRING 0, altijd springen.
 Klik 9 tot 16: zelfde cellen, nieuwe getallen. Klas voorspelt de teller bij klik 10 en 16. Na ronde twee: aantal 0, uitkomst 8.
 Klik 17 en 18: A is 0, nu springt SPRING0 wel. Klik 19: STOP (0), cel 12 is 8. Negentien instructies uit een programma van negen.
+De klas let op A en de teller; bij klik 18 verklaart een leerling waarom SPRING0 nu wel springt.
 Zeg twee keer: SPRING0 kijkt alleen naar A, het verandert A niet.
 -->
 
@@ -155,6 +157,7 @@ clicks: 4
 UITLEG stap 2 (0:21 tot 0:23). Per klik één deel: test, aftellen, werk, terug. Links machinetaal met de getallen, rechts Python.
 Vraag bij elke klik: "Welke regel in Python is dit?" Bij klik 4: terug staat niet in Python, dat doet while zelf aan het einde van het blok.
 Welke instructie herhaalt? SPRING 0 (500). Welke stopt? SPRING0 8 (1008). Dit komt terug in het exit-ticket.
+Verbinding: de vier delen staan naast de Python-regels van while uit D1.7.
 -->
 
 ---
@@ -192,9 +195,9 @@ clicks: 8
 <Machine programma="bug" />
 
 <!--
-UITLEG stap 3 vervolg (0:26 tot 0:27). Eerst voorspellen: in cel 6 staat nu BEWAAR 7 in plaats van BEWAAR 12. Wat gebeurt er? Hand omhoog: loopt door, stopt, vastloper.
+UITLEG stap 3 vervolg (0:26 tot 0:27). Eerst voorspellen: in cel 6 staat nu BEWAAR 7 in plaats van BEWAAR 12. Wat gebeurt er? Hand omhoog: loopt door, stopt, vastloper. De klas let op cel 7 en op wat de machine daar ophaalt.
 Dan klikken. Klik 7: BEWAAR 7 (407) schrijft de uitkomst 4 in cel 7. Cel 7 was 500, SPRING 0.
-Klik 8: de machine haalt het getal 4 op als instructie, snapt er niets van en stopt met een foutmelding: 4 is geen instructie.
+Klik 8: de machine haalt het getal 4 op als instructie, snapt er niets van en stopt met een foutmelding: 4 is geen instructie. Een leerling verklaart waarom de machine stopt.
 Opdracht 4b gaat hierover.
 -->
 
@@ -245,9 +248,16 @@ Minder dan 80% goed: opdracht 2 samen nalopen, ronde voor ronde, met aantal en s
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Basis: opdracht 3 en 4
-- Verdieping: opdracht 4 en 5
-- Huiswerk: opdracht 6, Python
+- Basis: opdracht 3, 4
+- Verdieping: opdracht 4, 5
+- Alleen. Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 6a. Huiswerk: 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="10" />
 
@@ -255,6 +265,7 @@ Minder dan 80% goed: opdracht 2 samen nalopen, ronde voor ronde, met aantal en s
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 3 en 4 goed gingen.
 Basis: opdracht 3 (5 min) en 4 (4 min). Verdieping: opdracht 4 (3 min) en 5 (6 min). Wat niet af is, is huiswerk.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Op papier; opdracht 6 heeft een computer nodig.
+De instructie telt mee in de tien minuten. De eerste twee minuten werkt iedereen zonder hulp. Ik kijk tijdens het rondlopen mee. Wie bij een controle onder de balk zat, werkt eerst met mij aan opdracht 3. Feedbackvragen op aanpakniveau: "Wat is je volgende stap?" en "Hoe controleer je dat?"
 -->
 
 ---
@@ -269,7 +280,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Op papier; o
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 cel 9 (bij A is 3: cel 5). 2 terug herhaalt, SPRING0 stopt als A nul is. 3 cel 3 is een instructie en wordt overschreven door een getal.
-Ik sorteer de briefjes op vraag 2.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik K4.3 met één minuut op slide 10 van deze les.
 -->
 
 ---

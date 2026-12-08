@@ -4,11 +4,11 @@ Voor de docent: uitwerkingen en veelgemaakte fouten. De app Fietsklaar en de kli
 
 ## Opdracht 1 (huiswerk)
 
-**a.** `tijd`. **b.** Naar `start`. **c.** Een scherm met `id="gegevens"` (de naam achter het hekje, zonder het hekje).
+**a.** (T1) `tijd`. **b.** (T1) Naar `start`. **c.** (T2) Een scherm met `id="gegevens"` (de naam achter het hekje, zonder het hekje).
 
 Veelgemaakte fouten bij c: "een scherm met de tekst Woensdag 16:00" (de knop is geen scherm), "een scherm met class gegevens" (class is niet de naam).
 
-## Opdracht 2
+## Opdracht 2 (T1)
 
 Controle 4: na een tik op Donderdag 10:00 staat de titel "Die tijd is net weg". De nieuwe sectie moet er zo uitzien:
 
@@ -22,7 +22,7 @@ Controle 4: na een tik op Donderdag 10:00 staat de titel "Die tijd is net weg". 
 
 Typische fouten: de naam `mislukt` in het scherm maar `Mislukt` in de knop (hoofdletter), een spatie, het hekje vergeten (`href="mislukt"` zoekt een bestand), het blok niet helemaal gekopieerd (zonder `</section>`; dan verdwijnt of vervormt het scherm erna). De docent laat eerst naar de twee namen kijken.
 
-## Opdracht 3 tot en met 5
+## Opdracht 3 tot en met 5 (opdracht 3 en 4: T2, opdracht 5: T1)
 
 De uitwerking hangt af van het idee van het tweetal. Controleer bij mijlpaal 2:
 
@@ -53,17 +53,19 @@ Controle 1: alle namen in de kolom "Leidt naar" (tijd, gegevens, mislukt, start,
 
 ## Opdracht 6: foutenjacht
 
-**Fout 1 (vraag 1):** de knop Annuleer leidt naar `begin`, maar er is geen scherm met die naam: een doodlopende knop. Repareren: de knop naar `start` laten wijzen (of een scherm `begin` maken).
+**a.** (T2) **Fout 1 (vraag 1):** de knop Annuleer leidt naar `begin`, maar er is geen scherm met die naam: een doodlopende knop. Repareren: de knop naar `start` laten wijzen (of een scherm `begin` maken).
 
 **Fout 2 (vraag 2):** het scherm `mislukt` heeft geen enkele knop die ernaar wijst: onbereikbaar. Repareren: een knop die ernaar wijst, bijvoorbeeld Dinsdag 18:00 in `kiesles` naar `mislukt` (die les is vol), of het scherm weglaten als het niet nodig is.
 
+**b.** (T2) Zie de reparaties bij fout 1 en fout 2.
+
 ## Opdracht 7 (vwo)
 
-**a.** Het script haalt de namen van de schermen (achter `id=` in de `section`-regels) en de namen van de knoppen (achter `href="#`) uit het bestand. Het haalt eerst de commentaarblokken weg, zodat de voorbeelden in het commentaar niet meetellen.
+**a.** (T1) Het script haalt de namen van de schermen (achter `id=` in de `section`-regels) en de namen van de knoppen (achter `href="#`) uit het bestand. Het haalt eerst de commentaarblokken weg, zodat de voorbeelden in het commentaar niet meetellen.
 
-**b.** Voorbeeld: verander in `klikbaar.html` de naam `klaar` achter `href="#klaar"` in `klar`. Het script meldt: `Doodlopende knop: een knop wijst naar 'klar', maar er is geen scherm met die naam.` en `Onbereikbaar scherm: geen enkele knop wijst naar 'klaar'.` Eén tikfout geeft dus twee meldingen: de leerling leert dat een enkele verkeerde naam beide fouten tegelijk veroorzaakt.
+**b.** (T2) Voorbeeld: verander in `klikbaar.html` de naam `klaar` achter `href="#klaar"` in `klar`. Het script meldt: `Doodlopende knop: een knop wijst naar 'klar', maar er is geen scherm met die naam.` en `Onbereikbaar scherm: geen enkele knop wijst naar 'klaar'.` Eén tikfout geeft dus twee meldingen: de leerling leert dat een enkele verkeerde naam beide fouten tegelijk veroorzaakt.
 
-**c.** Het script meldt `Het pad klopt: elke knop leidt ergens heen en elk scherm is bereikbaar.` (getest). Dat is niet terecht: de schermen c en d wijzen alleen naar elkaar en geen enkele knop vanuit `start` of `b` leidt erheen, dus een tester kan ze nooit zien. Het script kijkt alleen of er ergens een knop naar een scherm wijst, niet of je er vanuit `start` kunt komen. Wie dat wil, moet het pad volgen vanaf `start` (dat is zoeken in een graaf, zoals in B1.9; hier niet nodig).
+**c.** (I) Het script meldt `Het pad klopt: elke knop leidt ergens heen en elk scherm is bereikbaar.` (getest). Dat is niet terecht: de schermen c en d wijzen alleen naar elkaar en geen enkele knop vanuit `start` of `b` leidt erheen, dus een tester kan ze nooit zien. Het script kijkt alleen of er ergens een knop naar een scherm wijst, niet of je er vanuit `start` kunt komen. Wie dat wil, moet het pad volgen vanaf `start` (dat is zoeken in een graaf, zoals in B1.9; hier niet nodig).
 
 ## Controlevragen
 
@@ -79,7 +81,7 @@ De goede letters zijn C, B, D en A: ze volgen elkaar niet op dezelfde letter.
 
 ## Exit-ticket
 
-1. **Rij: `tijd`, Woensdag 16:00, `gegevens`; `href="#gegevens"`.** Elke pijl wordt één rij en één `href`. Fout: `href="gegevens"` (hekje vergeten), `href="#tijd"` (de naam van het eigen scherm in plaats van het doel), of de rij omgekeerd (van `gegevens` naar `tijd`).
-2. **Niets.** De tester tikt en er gebeurt niets: de knop is doodlopend. De namen moeten precies gelijk zijn. Antwoorden als "de browser meldt een fout" kloppen niet: de browser zwijgt.
-3. **Een scherm waar geen enkele knop naar wijst** (behalve het eerste scherm `start`). De tester kan het nooit zien.
-4. Vrije reflectie; ik sorteer de briefjes op vraag 2.
+1. (T1) (doel 1) **Rij: `tijd`, Woensdag 16:00, `gegevens`; `href="#gegevens"`.** Elke pijl wordt één rij en één `href`. Fout: `href="gegevens"` (hekje vergeten), `href="#tijd"` (de naam van het eigen scherm in plaats van het doel), of de rij omgekeerd (van `gegevens` naar `tijd`).
+2. (T1) (doel 2) **Niets.** De tester tikt en er gebeurt niets: de knop is doodlopend. De namen moeten precies gelijk zijn. Antwoorden als "de browser meldt een fout" kloppen niet: de browser zwijgt. Veelgemaakt: "er verschijnt een foutmelding" of "het gaat naar het begin".
+3. (R) (doel 3) **Een scherm waar geen enkele knop naar wijst** (behalve het eerste scherm `start`). De tester kan het nooit zien.
+4. (geen label) Vrije reflectie; ik sorteer de briefjes op vraag 2.

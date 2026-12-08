@@ -32,7 +32,22 @@ Je browser stuurt `GET /over.html HTTP/1.1`. Schrijf de letter op je wisbordje.
 VOORKENNIS (0:00 tot 0:04). Ophalen uit E1.8: HTTP als afspraak tussen browser en server, en uit E1.6/E1.7: wat een router doet.
 Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is C. Wie A kiest, denkt dat een computer wel kan raden: vandaag blijkt dat dat niet kan. Wie B kiest, denkt dat het merk ertoe doet: dat ontkrachten we straks met de standaard. Wie D kiest, geeft de router een taak die hij niet heeft (hij geeft pakketjes door, E1.7).
+Tweede ophaalvraag, mondeling, uit C4.4: "Een telefoon stuurt de letter A als het getal 65. Waarom leest een andere computer dat weer als A?" Wacht minstens drie seconden en kies de leerling met een naamstokje. Goed: allebei gebruiken ze dezelfde tabel (ASCII of Unicode). Zegt de leerling "dat raadt hij", dan zeg ik dat dit vandaag nog terugkomt.
 Zeg na de klik: "Een afspraak. Maar wat spreek je dan precies af? Dat gaan jullie zelf uitzoeken, met een briefje."
+-->
+
+---
+
+# Deze unit gaat over afspraken in een netwerk
+
+- Nu: wat een protocol is
+- Daarna: lagen van kabel tot app
+- Dan: verlies en drukte opvangen
+- Tot slot: je eigen protocol bouwen
+
+<!--
+OVERZICHT (0:04, een halve minuut). Dit is de eerste les van de unit. Ik zeg in één adem wat de vijf lessen opleveren: L1.1 wat een protocol is, L1.2 hoe afspraken in lagen op elkaar passen, L1.3 en L1.4 wat er gebeurt bij verlies en bij drukte, L1.5 een eigen protocol bouwen en testen.
+Het eerste punt is vandaag. Ik ga er niet op in: de rest komt in de volgende lessen.
 -->
 
 ---
@@ -117,15 +132,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen wat een protocol is
-- Een bericht en een gesprek controleren
-- Uitleggen waarom standaarden nodig zijn
+- Uitleggen: formaat en volgorde noemen
+- Controleren: de geschonden regel aanwijzen
+- Uitleggen: waarom standaarden apparaten laten samenwerken
 
 </Stagger>
 
 <!--
 DOELEN (0:14 tot 0:15). De doelen komen bewust na het spel: de leerlingen hebben net zelf gemerkt dat zonder afspraak niets werkt.
 Waarom dit ertoe doet: elke app die iets over internet doet, praat via zo'n afspraak. Wie de afspraak kan lezen, kan zien waarom iets misgaat, en weet wat een slim apparaat nodig heeft om met een ander apparaat te praten.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Doel 1 wordt gecontroleerd bij controle 1 en in het exit-ticket (vraag 1), doel 2 bij controle 2 en 3 en in het exit-ticket (vraag 2), doel 3 bij controle 4 en in het exit-ticket (vraag 3).
 -->
 
@@ -146,7 +162,7 @@ clicks: 6
 
 <!--
 UITLEG stap 2 (0:15 tot 0:18). Eén nieuw idee: ook de volgorde van de berichten is afgesproken. Een pannenkoekenhuis dat je via je telefoon bestelt, "BESTEL".
-Voor elke klik vraag ik de klas: "Wie is aan de beurt? Wat zegt hij?" De gele naam boven de lijn laat zien wie aan de beurt is. De klas voorspelt, dan klik ik.
+Voor elke klik vraag ik de klas: "Wie is aan de beurt? Wat zegt hij?" De gele naam boven de lijn laat zien wie aan de beurt is. De klas voorspelt, dan klik ik. De klas let op de gele naam en op wat afwijkt van haar voorspelling. Na klik 2 verklaart een leerling waarom de klant niet meteen BESTEL kan sturen.
 Klik 1 tot en met 4: de klant begint met HOI en zijn naam, de server zegt OK, de klant bestelt twee jam, de server noemt de prijs. Klik 5 en 6: DAG en DAG.
 Vraag na klik 2: "Wat zou er gebeuren als de klant meteen BESTEL stuurt, zonder HOI?" Laat een paar leerlingen antwoorden; dit is de opmaat naar controle 1.
 Wat er bewust nog niet bij komt: wat als een bericht niet aankomt of dubbel aankomt (L1.3), en hoe het bericht zelf door het net gaat (L1.2).
@@ -177,7 +193,7 @@ Welk deel van de afspraak is geschonden?
 <!--
 CONTROLE 1 (0:18 tot 0:20). Wisbordjes, tegelijk omhoog. Doel 1.
 Goed is B. Het bericht zelf is volledig in orde (BESTEL, een cijfer, een soort): het formaat klopt. Maar het komt voor HOI: de volgorde klopt niet.
-Wie A kiest, kijkt alleen naar de vorm van het bericht en niet naar het moment. Wie C kiest, haalt de twee door elkaar. Wie D kiest, ziet de fout niet. Terug naar slide 8 (klik 3): hoe laat het bericht eigenlijk binnen?
+Wie A kiest, kijkt alleen naar de vorm van het bericht en niet naar het moment. Wie C kiest, haalt de twee door elkaar. Wie D kiest, ziet de fout niet. Terug naar slide 9 (klik 3): hoe laat het bericht eigenlijk binnen?
 Minder dan 80% goed: nog één voorbeeld op het bord: "HOI" met het cijfer 5 erachter in plaats van een naam. Dat is een formaatfout of een volgordefout? Dan verder.
 -->
 
@@ -261,7 +277,7 @@ clicks: 4
 CONTROLE 2 (0:25 tot 0:27). Wij doen, doel 2. Aanname: het gesprek is net begonnen en HOI is gelukt.
 Voor elke klik: iedereen schrijft "geldig" of "fout" op het wisbordje en steekt tegelijk op. Daarna klik ik en benoem ik de reden.
 Rij 1: geldig. Rij 2: soort mist, twee delen in plaats van drie. Rij 3: hoofdletters. Rij 4: geldig, 9 is nog toegestaan, prijs 27.
-Wie bij rij 4 "fout" schrijft, denkt dat 9 te veel is: lees de regel "van 1 tot en met 9" nog eens. Wie bij rij 3 "geldig" schrijft, mist hoofdletters: terug naar de regel op slide 11.
+Wie bij rij 4 "fout" schrijft, denkt dat 9 te veel is: lees de regel "van 1 tot en met 9" nog eens. Wie bij rij 3 "geldig" schrijft, mist hoofdletters: terug naar de regel op slide 12.
 Minder dan 80% goed op deze rijen: voordoen nog eens met rij 3 (hardop), dan verder.
 -->
 
@@ -286,7 +302,7 @@ CONTROLE 3 (0:27 tot 0:30). Jij doet, doel 2: nu het hele gesprek in plaats van 
 Goed is D. Bericht 5 komt na DAG, en na DAG mag er niets meer. Elk bericht afzonderlijk heeft een goed formaat: de fout zit in de volgorde.
 Wie B kiest, denkt dat DAG te vroeg is: de klant mag weggaan wanneer hij wil, ook zonder bestelling. Wie A of C kiest, kijkt naar de server: die doet niets fout, hij antwoordt alleen.
 Vraag door: "Wat antwoordt de server op bericht 5?" FOUT volgorde.
-Minder dan 80% goed: terug naar slide 11, rechterkolom, en doe het gesprek stap voor stap met hun vinger op de regels.
+Minder dan 80% goed: terug naar slide 12, rechterkolom, en doe het gesprek stap voor stap met hun vinger op de regels.
 -->
 
 ---
@@ -343,17 +359,24 @@ Minder dan 80% goed: vraag: "Wat gebeurde er in ronde 2 toen iedereen dezelfde v
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Begin met opdracht 1 (vwo: alleen 1c)
-- Havo: opdracht 2 en 3
-- Vwo: opdracht 3 en 4
-- Klaar? Ga naar opdracht 5 (computer)
+- Havo: 1, 2, 3
+- Vwo: 1c, 3, 4
+- Alleen. Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 5 (computer). Ik kijk mee.
+
+</div>
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:46). Alleen starten als controle 2 tot en met 4 goed gingen. Het BESTEL-protocol staat bovenaan het werkblad.
+ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 2 tot en met 4 goed gingen. Het BESTEL-protocol staat bovenaan het werkblad.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5).
 Opdracht 1: havo a en b (3 minuten), vwo alleen c (2 minuten). Havo daarna opdracht 2 (4 minuten) en 3 (4 minuten). Vwo slaat 2 over, doet 3 (3 minuten) en 4 (5 minuten).
-Ik loop eerst langs leerlingen die bij controle 2 of 3 twijfelden.
+Ik loop eerst langs leerlingen die bij controle 2 of 3 twijfelden. Wie onder de balk bleef, werkt eerst met mij aan opdracht 1a. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?", en geef geen cijfer.
 Huiswerk: opdracht 4 voor havo (8 minuten), opdracht 5 voor allebei (15 minuten, computer; 5c alleen vwo) en opdracht 6 voor vwo (5 minuten, extra voor havo).
 -->
 
@@ -369,7 +392,7 @@ Huiswerk: opdracht 4 voor havo (8 minuten), opdracht 5 voor allebei (15 minuten,
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 formaat (hoe een bericht eruitziet) en volgorde (wie wanneer wat zegt). 2 Fout: het aantal moet een cijfer van 1 tot en met 9 zijn. 3 Allebei volgen ze dezelfde openbare standaard.
-Vraag 1 hoort bij doel 1, vraag 2 bij doel 2, vraag 3 bij doel 3. Ik sorteer de briefjes na de les op vraag 1: wie alleen "een afspraak" schrijft zonder formaat en volgorde, krijgt volgende les een korte opfrisser.
+Vraag 1 hoort bij doel 1, vraag 2 bij doel 2, vraag 3 bij doel 3. Na de les noteer ik per vraag het percentage goed. Heeft minder dan 80% vraag 1 goed, dan begin ik L1.2 met een korte opfrisser over formaat en volgorde.
 -->
 
 ---

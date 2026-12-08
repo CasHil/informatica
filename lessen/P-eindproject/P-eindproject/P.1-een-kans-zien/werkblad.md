@@ -6,6 +6,8 @@ Groepsleden: ...................................................................
 
 **Bewaar dit werkblad.** Je gebruikt het in de eerste drie lessen van het eindproject en levert het met het kansblad in.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Het eindproject in het kort
 
 In twaalf lessen maak je met je groep (drie of vier leerlingen) een echt product voor een echte gebruiker. Het product is een Python-programma dat op een laptop draait. Je gebruikt wat je in programmeren hebt geleerd: functies, lijsten en dictionaries, bestanden, tests.

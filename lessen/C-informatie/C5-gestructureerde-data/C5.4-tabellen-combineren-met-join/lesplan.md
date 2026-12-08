@@ -16,13 +16,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. twee of drie tabellen van de schooldatabase koppelen met `JOIN ... ON` en daarmee een vraag beantwoorden die één tabel niet beantwoordt;
-2. in eigen woorden uitleggen wat de regel na `ON` doet: welke rij van de ene tabel bij welke rij van de andere hoort, via de verwijzing en de primaire sleutel;
-3. voorspellen welke rijen een `JOIN` oplevert, en uitleggen waarom een leerling zonder cijfers ontbreekt (vwo: dat voorkomen met `LEFT JOIN`).
+1. twee of drie tabellen van de schooldatabase **koppelen** met `JOIN ... ON` en daarmee een vraag beantwoorden die één tabel niet beantwoordt (toepassen). Je laat het zien door een query te schrijven die de vraag beantwoordt;
+2. in eigen woorden **uitleggen** wat de regel na `ON` doet: welke rij van de ene tabel bij welke rij van de andere hoort, via de verwijzing en de primaire sleutel (begrijpen). Je laat het zien door in één zin te zeggen welke kolommen gelijk zijn en waarom;
+3. **voorspellen** welke rijen een `JOIN` oplevert, en uitleggen waarom een leerling zonder cijfers ontbreekt (toepassen; vwo: dat voorkomen met `LEFT JOIN`). Je laat het zien door het aantal rijen op te schrijven en te zeggen waar Fenna blijft.
 
 Waarom dit ertoe doet: gegevens staan in een database verspreid over tabellen, om herhaling te voorkomen (C5.1). Bijna elke echte vraag, aan een school, een webwinkel of een app, heeft gegevens uit meer dan één tabel nodig. JOIN is het gereedschap dat ze weer bij elkaar zet. Het is ook de plek waar de meeste fouten met databases ontstaan: een vergeten ON-regel of een rij die ongemerkt verdwijnt.
 
-De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de klas zoekt eerst met de hand bij vier onvoldoendes de leerling en het vak op, en ziet daarna dat dat zoeken zelf de JOIN is.
+De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de klas zoekt eerst met de hand bij vier onvoldoendes de leerling en het vak op, en ziet daarna dat dat zoeken zelf de JOIN is. De slide toont per doel het werkwoord en het criterium.
 
 **Voorkennis uit de vorige lessen (nagekeken in C5.1 tot en met C5.3).** De klas kent de schooldatabase `schooldb.sql` met `leerlingen`, `vakken` en `cijfers`, en de termen tabel, rij, kolom, primaire sleutel en verwijzing (C5.1; de officiële naam "refererende sleutel" is daar alleen genoemd). C5.2 leerde `SELECT`, `FROM`, `WHERE` met vergelijken en `AND`, en gaf `vraag.py`. C5.3 leerde `ORDER BY ... DESC`, `COUNT(*)`, `AS` en `GROUP BY`, en kondigt JOIN aan: "je telde cijfers per vak_id, maar je wilt de naam zien; die staat in een andere tabel". In C5.1 tot en met C5.3 werd de naam erbij zoeken met de hand gedaan (C5.2) of bewust uitgesteld (C5.3). `AVG`, `LIKE`, `HAVING` en `COUNT(kolom)` zijn niet geleerd en komen alleen in de vwo-route voor, met uitleg. Het woord "partner" komt in C5.1 tot en met C5.3 niet voor; het is hier nieuw en informeel. Het gereedschap is `vraag.py` (kopie van C5.2) of een browsertool.
 
@@ -44,6 +44,8 @@ Woorden in deze les: **JOIN** (twee tabellen koppelen), **ON** (de regel die zeg
 
 Tijden: 3 + 8 + 1 + 7 + 4 + 6 + 6 + 11 + 3 + 1 = 50 minuten.
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 7: 5 minuten, waarin de klas de zinnen meezegt. Daarna volgt controle 1.
+
 Loopt de les uit: sla de vwo-slide (13) over; vwo leest het voorbeeld bovenaan opdracht 5 op het werkblad (dezelfde query als slide 13) in plaats van de slide. Kort het zelfstandig werken in tot 6 minuten: havo doet 3b en 4a, vwo 3b en 5a; de rest wordt huiswerk. Controle 3 (slide 11) en het exit-ticket sla ik nooit over: wie niet ziet dat een JOIN rijen kan laten verdwijnen, trekt later verkeerde conclusies uit een telling.
 
 ## Voorkennis activeren
@@ -54,6 +56,8 @@ Loopt de les uit: sla de vwo-slide (13) over; vwo leest het voorbeeld bovenaan o
 - Wie B (5) kiest, leest `<` als "kleiner dan of gelijk aan". Er staat een 5,5 in de tabel; die telt niet mee.
 - Wie C (24) kiest, vergeet dat `WHERE` rijen weghaalt.
 - Wie A (3) heeft een rij gemist. Tel samen op het werkblad: 4,5, 5,0, 4,0 en 5,0.
+
+- Tweede vraag, mondeling, uit D1.16: "In een dictionary `cijfers = {"Daan": 4.5, "Sam": 6.5}`, wat geeft `cijfers["Daan"]`?" Dat is 4.5: je zoekt op een sleutel, niet op een plek. Dat zoeken op een waarde heb ik straks nodig bij de partners. Wie "Daan" of een foutmelding zegt, zoekt nog niet op sleutel: ik laat de laatjes uit D1.16 nog eens zien.
 
 Dan: "Deze vier rijen gebruiken we nu." Dat leidt rechtstreeks naar het ontdekken.
 
@@ -76,6 +80,10 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 3. Slide 4, klikken, 3 minuten. Eerst een leerling zeggen hoe hij zocht. Dan klik ik: de rij van `cijfers`, zijn partner in `leerlingen` en zijn partner in `vakken` worden geel, en de gecombineerde rij komt in het resultaat. Vier klikken, vier rijen.
 4. Slide 5: de zin "Rijen met dezelfde sleutel horen bij elkaar". Een leerling zegt hem na in eigen woorden.
 
+Bij slide 4 voorspelt de klas eerst per klik welke rij de partner is. Ik zeg waarop ze let: de gele rijen delen dezelfde sleutelwaarde. Daarna verklaart een leerling waarom die rij geel wordt, en niet de rij ernaast.
+
+**Verbinding:** op slide 7 laat ik bij elke regel van de query zien welke stap van het zoeken met de hand uit slide 4 het is (van weergave naar weergave: de gele rijen en de query), en op slide 5 en 7 wijst de verwijzing terug naar C5.1.
+
 Verwachte uitkomst opdracht 1: Daan Wiskunde, Milan Wiskunde, Ravi Engels, Ravi Informatica. Ik zeg tot slide 5 niets over JOIN. Vragen die helpen: "Hoe weet je dat het Daan is?" "Waarom staat Ravi twee keer?"
 
 ## Voordoen (hardop denken)
@@ -92,11 +100,13 @@ Verwachte uitkomst opdracht 1: Daan Wiskunde, Milan Wiskunde, Ravi Engels, Ravi 
 
 **Slide 9, 3 minuten.** Dezelfde query met een tweede JOIN. Bij aankomst: de hele query, het resultaat van slide 4. Klik 1: "Ik wil ook de naam van het vak. Zelfde patroon: JOIN, dan ON. Dit keer is de verwijzing vak_id, want cijfers kent het vak alleen met een nummer." Klik 2 en 3: de tabel waar ik start (de tabel in het midden, met beide nummers) en dan pas SELECT.
 
+Ik loop de query regel voor regel na en zeg bij elke regel de waarden hardop, bijvoorbeeld "leerling_id 3 in cijfers, leerling_id 3 in leerlingen: dat is Daan". Haakt een leerling af (hij kan de ON-regel niet zelf aanwijzen), dan ga ik terug naar de gele rijen van slide 4.
+
 Zeg bij slide 7, klik 2, hardop dat de volgorde van de twee kanten van het is-gelijk-teken niet uitmaakt. Dat voorkomt discussie bij het nakijken.
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk geldt: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten. Bij elk geldt: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -124,20 +134,31 @@ Wat de foute antwoorden betekenen:
 
 **Slide 15, 11 minuten.** Alleen starten als controle 3 en 4 goed gingen. Anders eerst 2c klassikaal en het zelfstandig werken inkorten.
 
-| Opdracht | Inhoud | Minuten | Havo | Vwo |
-| --- | --- | --- | --- | --- |
-| 3a | Het resultaat van een JOIN opschrijven | 2 | in de les | overslaan |
-| 3b | Een vergeten ON-regel: 32 rijen | 2 | in de les | in de les |
-| 3c | De melding `ambiguous column name` | 2 | huiswerk | in de les |
-| 4a | Per vak het aantal cijfers | 3 | in de les | overslaan |
-| 4b | Een JOIN met twee voorwaarden | 4 | in de les | overslaan |
-| 4c | Onvoldoendes per docent | 5 | extra | overslaan |
-| 5a | LEFT JOIN: aantal cijfers per vak, ook Biologie | 4 | extra | in de les |
-| 5b | COUNT(*) tegenover COUNT(kolom) | 3 | extra | in de les |
-| 5c | Leerlingen zonder cijfer voor Wiskunde | 6 | overslaan | extra |
-| 6 | Alles op de computer controleren | 15 | huiswerk | huiswerk |
+De instructie telt mee in de elf minuten en staat ook op de slide:
+
+- Wat: havo opdracht 3a, 3b, 4a en 4b; vwo opdracht 3b, 3c, 5a en 5b.
+- Hoe: alleen, op papier. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: elf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis (opdracht 6 is voor iedereen huiswerk).
+- Klaar: opdracht 4c of 5c.
+
+| Opdracht | Soort | Inhoud | Minuten | Havo | Vwo |
+| --- | --- | --- | --- | --- | --- |
+| 3a | vastzetting | Het resultaat van een JOIN opschrijven | 2 | in de les | overslaan |
+| 3b | verdieping | Een vergeten ON-regel: 32 rijen | 2 | in de les | in de les |
+| 3c | verdieping | De melding `ambiguous column name` | 2 | huiswerk | in de les |
+| 4a | vastzetting | Per vak het aantal cijfers | 3 | in de les | overslaan |
+| 4b | verdieping | Een JOIN met twee voorwaarden | 4 | in de les | overslaan |
+| 4c | synthese | Onvoldoendes per docent | 5 | extra | overslaan |
+| 5a | verdieping | LEFT JOIN: aantal cijfers per vak, ook Biologie | 4 | extra | in de les |
+| 5b | verdieping | COUNT(*) tegenover COUNT(kolom) | 3 | extra | in de les |
+| 5c | synthese | Leerlingen zonder cijfer voor Wiskunde | 6 | overslaan | extra |
+| 6 | vastzetting | Alles op de computer controleren | 15 | huiswerk | huiswerk |
 
 Havo: 3a, 3b en 4a, 4b zijn 11 minuten. Vwo: 3b, 3c, 5a en 5b zijn 11 minuten. De norm is papier. Een computer opstarten en `vraag.py` klaarzetten kost ongeveer drie minuten; dat past er niet bij en is dus huiswerk.
+
+Wie bij controle 3 of 4 onder de balk zat, werkt de eerste minuten met mij aan opdracht 2c of 3a, de makkelijkste opdracht, en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 3 en 4 vraag ik "Wat is je volgende stap?", bij 3b en 4b "Hoe controleer je dat het aantal rijen klopt?".
 
 **Huiswerk:** havo ongeveer 15 minuten (opdracht 3c en 6, met 4c als extra), vwo ongeveer 15 minuten (opdracht 6, met 5c als extra).
 
@@ -150,7 +171,7 @@ Havo: 3a, 3b en 4a, 4b zijn 11 minuten. Vwo: 3b, 3c, 5a en 5b zijn 11 minuten. D
 3. Zit Fenna, die geen cijfers heeft, in het resultaat van een JOIN tussen `leerlingen` en `cijfers`? Leg uit waarom wel of niet. (doel 3, antwoord: nee, zonder cijfers is er geen partner; vwo: met LEFT JOIN wel)
 4. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 3. Bij veel fouten begin ik C5.5 met één voorbeeld waarin een JOIN rijen laat verdwijnen; het practicum vraagt in een van de vragen om een telling per vak of leerling.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: goed … %, "het koppelt de tabellen" … %, anders … %. Vraag 3: nee … %, ja … %. Heeft minder dan 80% vraag 3 goed, dan begin ik C5.5 met één voorbeeld waarin een JOIN een leerling laat verdwijnen (Fenna van slide 11), nog voor de ophaalvraag.
 
 Slide 17 is de vooruitblik: tot nu toe kreeg je steeds de vraag, en wist je al welke tabellen. In C5.5 krijg je een vraag in gewone woorden op een grotere database.
 
@@ -163,20 +184,26 @@ Slide 17 is de vooruitblik: tot nu toe kreeg je steeds de vraag, en wist je al w
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een JOIN koppelt twee tabellen "gewoon aan elkaar" | Antwoord A of C bij moment 1 | Slide 4: de gele rijen delen een sleutelwaarde |
-| Elke twee kolommen met getallen mogen na ON | Antwoord B bij moment 2 | "Wat betekent dit getal?" |
-| Een JOIN verandert de tabellen | Leerling vraagt of `cijfers` nu anders is | Het resultaat is een nieuw, tijdelijk antwoord; de tabellen blijven zoals ze waren |
-| Alle rijen van `leerlingen` staan in een JOIN | Antwoord B (8) bij moment 3 | Fenna opzoeken in `cijfers`; slide 12 |
-| Zonder ON werkt het niet, of het geeft een fout | Leerling denkt dat een vergeten ON-regel meldt | Opdracht 3b: in SQLite geeft het stilletjes 32 rijen; andere databases geven soms een foutmelding |
-| Eén resultaatrij per leerling | Leerling is verbaasd dat Ravi twee keer staat | Eén resultaatrij per cijfer (slide 4, klik 3 en 4) |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Tabellen koppelen | JOIN | Twee tabellen samen één antwoord laten geven | `FROM cijfers JOIN leerlingen ON ...` | Een tabel kopiëren of veranderen |
+| De koppelregel | ON | De regel die zegt welke rijen bij elkaar horen | `ON cijfers.leerling_id = leerlingen.leerling_id` | `WHERE cijfers.cijfer < 5.5` |
+| De rij die erbij hoort | partner | De rij in de andere tabel met dezelfde sleutelwaarde | Daan in `leerlingen` bij leerling_id 3 | Een rij met een andere sleutelwaarde |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een JOIN koppelt twee tabellen "gewoon aan elkaar" | Antwoord A of C bij moment 1 | Eerst met de hand zoeken (slide 3 en 4) | Slide 4: de gele rijen delen een sleutelwaarde | Hypothese |
+| Elke twee kolommen met getallen mogen na ON | Antwoord B bij moment 2 | Bij elke ON-regel zeggen wat het getal betekent | "Wat betekent dit getal?" | Hypothese |
+| Een JOIN verandert de tabellen | Leerling vraagt of `cijfers` nu anders is | Zeggen dat het resultaat een antwoord is, geen tabel | Het resultaat is een nieuw, tijdelijk antwoord; de tabellen blijven zoals ze waren | Hypothese |
+| Alle rijen van `leerlingen` staan in een JOIN | Antwoord B (8) bij moment 3 | Slide 11 eerst laten voorspellen | Fenna opzoeken in `cijfers`; slide 12 | Hypothese |
+| Zonder ON werkt het niet, of het geeft een fout | Leerling denkt dat een vergeten ON-regel meldt | Bij elke JOIN de ON-regel hardop noemen (slide 7 en 9) | Opdracht 3b: in SQLite geeft het stilletjes 32 rijen; andere databases geven soms een foutmelding | Hypothese |
+| Eén resultaatrij per leerling | Leerling is verbaasd dat Ravi twee keer staat | Opdracht 1b: "Waarom staat Ravi twee keer?" | Eén resultaatrij per cijfer (slide 4, klik 3 en 4) | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- C5.4` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- `schooldb.sql` in deze map is een kopie van het script bij C5.1 (de ene database voor C5.1 tot en met C5.5); `vraag.py` is een kopie van het hulpprogramma bij C5.2. Het werkblad zet de tabellen onderaan, zodat de les ook zonder computer kan.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- `schooldb.sql` in deze map is een kopie van het script bij C5.1 (de ene database voor C5.1 tot en met C5.5); `vraag.py` is een kopie van het hulpprogramma bij C5.2 (opdracht 6, doel 1). Het werkblad zet de tabellen onderaan, zodat de les ook zonder computer kan.
+- Wisbordjes en stiften (de controlemomenten, doel 1 tot en met 3), briefjes voor het exit-ticket (doel 1 tot en met 3).
 - De foutmelding `ambiguous column name: leerling_id` is de tekst van SQLite, vanaf de eerste versie 3; andere databases (MySQL, PostgreSQL) formuleren dit anders ("is ambiguous"), maar de oorzaak is gelijk. `vraag.py` vraagt Python 3.8 of nieuwer (`:=`). Er staan geen Python-foutmeldingen in de les, dus de cursus-baseline Python 3.11 geeft geen verschil. De SQLite-melding is gecontroleerd met SQLite 3.53; oudere versies kunnen andere woorden gebruiken voor sommige meldingen, maar bij deze melding niet.
-- Slide 4 is een klik-animatie; het beeld hangt alleen van het kliknummer af, dus terug klikken en springen werken.
+- Slide 4 is een klik-animatie die doel 2 dient (de partners zichtbaar maken); het beeld hangt alleen van het kliknummer af, dus terug klikken en springen werken.

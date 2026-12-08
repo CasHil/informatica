@@ -6,51 +6,51 @@ Alle getallen zijn met Python 3 nagerekend. De tijden uit de meetkaart verschill
 
 - **Slide 2 (ophaalvraag):** B. **Slide 7 (controle 1):** A. **Slide 8 (controle 2):** C. **Slide 9 (controle 3):** B. De betekenis van de foute antwoorden staat in het lesplan.
 - **Slide 3, de vijf situaties:** 1 hoogste getal van 1 miljoen: A (een miljoen stappen is 0,001 seconde). 2 beste rondreis langs 25 steden: B (24! routes, ongeveer 6 × 10²³, bij 10⁹ per seconde ongeveer 20 miljoen jaar). 3 stopt elk programma: C. 4 twee gelijke scores in 100 000, alle paren: A (4 999 950 000 paren, ongeveer 5 seconden). 5 beste rugzak met 60 voorwerpen: B (2⁶⁰ ongeveer 1,15 × 10¹⁸ rugzakken, ongeveer 36 jaar).
-- **Exit-ticket:** 1: onmogelijk. 2: 24 uur (drie stappen erbij, elk twee keer zoveel: 8 keer 3 uur). 3: een slotzin die zegt wat niet gemeten is, bijvoorbeeld "Ik heb het op drie sets van 16 voorwerpen gemeten; voor 50 pakketten weet ik niet of de regel even goed is."
+- **Exit-ticket:** 1 (T1): onmogelijk, doel 1. Veelgemaakte antwoorden: te traag (onmogelijk en te traag verward) en haalbaar. 2 (T2): 24 uur (drie stappen erbij, elk twee keer zoveel: 8 keer 3 uur), doel 2. Veelgemaakte antwoorden: 9 uur (3 × 3, drie stappen erbij opgeteld) en 6 uur (maar één keer verdubbeld). 3 (T2): een slotzin die zegt wat niet gemeten is, doel 3. Veelgemaakt: een slotzin zonder voorbehoud ("dit werkt altijd"). Een goede slotzin is bijvoorbeeld "Ik heb het op drie sets van 16 voorwerpen gemeten; voor 50 pakketten weet ik niet of de regel even goed is."
 
 ## Casus 1: Yara (haalbaar)
 
-**1a.** Ongeveer 100 000 × 100 000 : 2 = 5 × 10⁹ paren (precies 4 999 950 000). **1b.** 5 × 10⁹ : 10⁹ = 5 seconden.
+**1a.** (T1) Ongeveer 100 000 × 100 000 : 2 = 5 × 10⁹ paren (precies 4 999 950 000). **1b.** (T1) 5 × 10⁹ : 10⁹ = 5 seconden.
 
-**Advies, model.** (1) Dit is een zoekprobleem dat haalbaar is. (2) Er zijn ongeveer 5 × 10⁹ paren; bij 10⁹ vergelijkingen per seconde duurt dat ongeveer 5 seconden. (3) Ik adviseer elk paar te vergelijken; slimmer is niet nodig. (4) Ik weet niet hoe snel jouw computer is; op een trage computer duurt het misschien tien keer langer, en dan is het nog steeds haalbaar.
+**Advies, model (1c).** (T2) (1) Dit is een zoekprobleem dat haalbaar is. (2) Er zijn ongeveer 5 × 10⁹ paren; bij 10⁹ vergelijkingen per seconde duurt dat ongeveer 5 seconden. (3) Ik adviseer elk paar te vergelijken; slimmer is niet nodig. (4) Ik weet niet hoe snel jouw computer is; op een trage computer duurt het misschien tien keer langer, en dan is het nog steeds haalbaar.
 
-**Vwo.** 1 miljoen scores: 499 999 500 000 paren, ongeveer 5 × 10¹¹, dat is honderd keer zoveel als bij 100 000 (tien keer zoveel scores, 10 × 10 keer zoveel paren): ongeveer 500 seconden, dus ruim 8 minuten. Nog haalbaar. Bij de rugzak is tien voorwerpen erbij 1024 keer zoveel werk. Het verschil: bij Yara groeit het werk met n × n (kwadratisch, polynomiaal) en wordt tien keer zoveel scores honderd keer zoveel werk; bij de rugzak groeit het met 2ⁿ (exponentieel) en wordt tien erbij 1024 keer zoveel werk. Een goede leerling zegt: bij polynomiaal kun je met een tien keer zo grote n nog werken, bij exponentieel niet.
+**Vwo.** (I) 1 miljoen scores: 499 999 500 000 paren, ongeveer 5 × 10¹¹, dat is honderd keer zoveel als bij 100 000 (tien keer zoveel scores, 10 × 10 keer zoveel paren): ongeveer 500 seconden, dus ruim 8 minuten. Nog haalbaar. Bij de rugzak is tien voorwerpen erbij 1024 keer zoveel werk. Het verschil: bij Yara groeit het werk met n × n (kwadratisch, polynomiaal) en wordt tien keer zoveel scores honderd keer zoveel werk; bij de rugzak groeit het met 2ⁿ (exponentieel) en wordt tien erbij 1024 keer zoveel werk. Een goede leerling zegt: bij polynomiaal kun je met een tien keer zo grote n nog werken, bij exponentieel niet.
 
 **Niveau.** Haalbaar met rekensom en eenheid is niveau 2. Niveau 3: noemt 1 miljoen scores (500 s) en dat het kwadratisch groeit (havo), of het contrast met 2ⁿ (vwo).
 
 ## Casus 2: Sam (te traag)
 
-**Spoor A, 20 adressen.** Met mijn meetkaart (n = 10, 1,7 s): 20 adressen hebben 19! ≈ 1,2 × 10¹⁷ routes, 10 steden hebben 9! = 362 880 routes. Verhouding 19! : 9! = 335 221 286 400 (3,35 × 10¹¹). Tijd: 1,7 × 3,35 × 10¹¹ ≈ 5,7 × 10¹¹ seconden = ongeveer 18 000 jaar (18 071). De leerling met een andere meetkaart komt op een ander getal; goed is: dezelfde methode, en een uitkomst in jaren die binnen een factor 10 van mijn getal ligt (1 800 tot 180 000 jaar). Wie met de gemeten factor (meer dan 10, oplopend) rekent, komt hoger uit: ook goed.
+**Spoor A, 20 adressen (2a).** (T2) Met mijn meetkaart (n = 10, 1,7 s): 20 adressen hebben 19! ≈ 1,2 × 10¹⁷ routes, 10 steden hebben 9! = 362 880 routes. Verhouding 19! : 9! = 335 221 286 400 (3,35 × 10¹¹). Tijd: 1,7 × 3,35 × 10¹¹ ≈ 5,7 × 10¹¹ seconden = ongeveer 18 000 jaar (18 071). De leerling met een andere meetkaart komt op een ander getal; goed is: dezelfde methode, en een uitkomst in jaren die binnen een factor 10 van mijn getal ligt (1 800 tot 180 000 jaar). Wie met de gemeten factor (meer dan 10, oplopend) rekent, komt hoger uit: ook goed.
 
-**Spoor B, 50 pakketten.** Met mijn meetkaart (n = 20, 2,9 s): van 20 naar 50 voorwerpen is 2³⁰ = 1 073 741 824 keer zoveel (factor 2 per voorwerp). Tijd: 2,9 × 1,07 × 10⁹ ≈ 3,1 × 10⁹ seconden = ongeveer 99 jaar. Met de gemeten factor 4,4 per twee voorwerpen komt er ongeveer 400 jaar uit (4,4¹⁵ ≈ 4,5 × 10⁹, × 2,9 s ≈ 1,3 × 10¹⁰ s). Goed is: een uitkomst van 80 tot 500 jaar, met de methode erbij.
+**Spoor B, 50 pakketten (2a).** (T2) Met mijn meetkaart (n = 20, 2,9 s): van 20 naar 50 voorwerpen is 2³⁰ = 1 073 741 824 keer zoveel (factor 2 per voorwerp). Tijd: 2,9 × 1,07 × 10⁹ ≈ 3,1 × 10⁹ seconden = ongeveer 99 jaar. Met de gemeten factor 4,4 per twee voorwerpen komt er ongeveer 400 jaar uit (4,4¹⁵ ≈ 4,5 × 10⁹, × 2,9 s ≈ 1,3 × 10¹⁰ s). Goed is: een uitkomst van 80 tot 500 jaar, met de methode erbij.
 
-**Advies, model, spoor A.**
+**Advies, model, spoor A (2b en 2c).** (T2)
 1. Soort: het handelsreizigersprobleem; alles proberen is te traag.
 2. Cijfers: met mijn meetkaart duurt alles proberen bij 20 adressen ongeveer 18 000 jaar (10 steden: 1,7 s, × 3,35 × 10¹¹).
 3. Advies: de gulzige regel (steeds naar het dichtstbijzijnde adres). Hij doet ongeveer 20 × 20 = 400 stappen, dus direct klaar. Op mijn drie kaarten met 9 steden was de route gemiddeld 14% langer dan de beste (3% tot 23%). Eventueel verbeteren door kruisingen weg te halen (G1.5).
 4. Niet zeker: ik mat alleen op 9 steden en drie kaarten; bij 20 adressen kan het slechter of beter zijn, en ik heb de tijd van de gulzige regel niet gemeten.
 
-**Advies, model, spoor B.**
+**Advies, model, spoor B (2b en 2c).** (T2)
 1. Soort: het rugzakprobleem; alles proberen is te traag.
 2. Cijfers: met mijn meetkaart (20 voorwerpen in 2,9 s) duurt alles proberen bij 50 pakketten 2,9 × 2³⁰ ≈ 3,1 × 10⁹ s, ongeveer 99 jaar.
 3. Advies: de gulzige regel (meeste punten per kilo dat nog past). Op mijn drie sets van 16 voorwerpen haalde hij gemiddeld 97% van het beste (95% tot 100%). Dat is voor een dagelijkse lading goed genoeg.
 4. Niet zeker: ik mat alleen op 16 voorwerpen en drie sets; met 50 pakketten (en andere gewichten) kan de regel slechter zijn.
 
-**Vwo, 2d.** Een computer 1000 keer zo snel is ongeveer 2¹⁰ keer zo snel: spoor B krijgt 10 pakketten extra (in dezelfde tijd 60 pakketten in plaats van 50), spoor A twee adressen extra. Voor Sam: 99 jaar wordt 36 dagen (98,7 jaar × 365 : 1000), nog te lang voor een ochtendronde; 18 000 jaar wordt ongeveer 18 jaar. Het punt: bij exponentiële of faculteitsgroei lost hardware het niet op. **2e.** Spoor A, n = 20: gulzig 20 × 20 = 400 stappen, alles proberen 19! ≈ 1,2 × 10¹⁷; dat is ongeveer 3 × 10¹⁴ keer zoveel. Spoor B, n = 50: gulzig 2 500 stappen, alles proberen 2⁵⁰ ≈ 1,1 × 10¹⁵; ongeveer 4,5 × 10¹¹ keer zoveel.
+**Vwo, 2d.** (I) Een computer 1000 keer zo snel is ongeveer 2¹⁰ keer zo snel: spoor B krijgt 10 pakketten extra (in dezelfde tijd 60 pakketten in plaats van 50), spoor A twee adressen extra. Voor Sam: 99 jaar wordt 36 dagen (98,7 jaar × 365 : 1000), nog te lang voor een ochtendronde; 18 000 jaar wordt ongeveer 18 jaar. Het punt: bij exponentiële of faculteitsgroei lost hardware het niet op. **2e.** (I) Spoor A, n = 20: gulzig 20 × 20 = 400 stappen, alles proberen 19! ≈ 1,2 × 10¹⁷; dat is ongeveer 3 × 10¹⁴ keer zoveel. Spoor B, n = 50: gulzig 2 500 stappen, alles proberen 2⁵⁰ ≈ 1,1 × 10¹⁵; ongeveer 4,5 × 10¹¹ keer zoveel.
 
 **Niveau.** Zie het beoordelingsmodel (onderdeel 4).
 
 ## Casus 3: Noor (onmogelijk)
 
-**3a.** Onmogelijk (onberekenbaar).
+**3a.** (T1) Onmogelijk (onberekenbaar).
 
-**3b, model, havo.** Het stopprobleem is bewezen onmogelijk: er bestaat geen programma dat van elk programma en elke invoer vooraf zegt of het stopt. Dat komt niet doordat computers te traag zijn of te weinig geheugen hebben; ook de snelste computer van de toekomst kan het niet.
+**3b, model, havo.** (T2) Het stopprobleem is bewezen onmogelijk: er bestaat geen programma dat van elk programma en elke invoer vooraf zegt of het stopt. Dat komt niet doordat computers te traag zijn of te weinig geheugen hebben; ook de snelste computer van de toekomst kan het niet.
 
-**3b, model, vwo (de gedachte van het bewijs).** Stel dat Noors app `stopt(programma, invoer)` bestaat en altijd het goede antwoord geeft. Maak dan een programma `dwars` (G2.3) dat de app vraagt of `dwars(dwars)` stopt, en dan het omgekeerde doet: zegt de app "stopt", dan gaat `dwars(dwars)` eeuwig door; zegt de app "stopt niet", dan stopt `dwars(dwars)` direct. Dat is een tegenspraak. Wat de app ook zegt, het is fout. Dus de app kan niet bestaan.
+**3b, model, vwo (de gedachte van het bewijs).** (I) Stel dat Noors app `stopt(programma, invoer)` bestaat en altijd het goede antwoord geeft. Maak dan een programma `dwars` (G2.3) dat de app vraagt of `dwars(dwars)` stopt, en dan het omgekeerde doet: zegt de app "stopt", dan gaat `dwars(dwars)` eeuwig door; zegt de app "stopt niet", dan stopt `dwars(dwars)` direct. Dat is een tegenspraak. Wat de app ook zegt, het is fout. Dus de app kan niet bestaan.
 
-**3c.** Wat wél kan: een tijdslimiet instellen (na 10 seconden afbreken met de melding "duurt te lang"), of controleren op bekende patronen (een `while True` zonder `break`), of alleen programma's van een bepaald soort toelaten (alleen `for`-lussen met een vaste bovengrens). Wat dat niet kan: voor elk willekeurig programma het goede antwoord geven; een tijdslimiet kan een programma dat daarna wel gestopt zou zijn toch afbreken.
+**3c.** (T2) Wat wél kan: een tijdslimiet instellen (na 10 seconden afbreken met de melding "duurt te lang"), of controleren op bekende patronen (een `while True` zonder `break`), of alleen programma's van een bepaald soort toelaten (alleen `for`-lussen met een vaste bovengrens). Wat dat niet kan: voor elk willekeurig programma het goede antwoord geven; een tijdslimiet kan een programma dat daarna wel gestopt zou zijn toch afbreken.
 
-**3e.** Nee, het hangt niet van de taal af. Wat in Python niet kan, kan ook niet in machinetaal of op een Turingmachine: G2.1 liet dezelfde som op die drie niveaus zien, en ze kunnen dezelfde berekeningen doen, dus ook hetzelfde niet. Dit is geen leerstof van G2.3: het is een extra vraag voor niveau 3, en een goed redenerende leerling mag het zeggen zonder het te weten. Een leerling die het verband met de Turingmachine kent, haalt hier niveau 3 bij onderdeel 5.
+**3e.** (I) Nee, het hangt niet van de taal af. Wat in Python niet kan, kan ook niet in machinetaal of op een Turingmachine: G2.1 liet dezelfde som op die drie niveaus zien, en ze kunnen dezelfde berekeningen doen, dus ook hetzelfde niet. Dit is geen leerstof van G2.3: het is een extra vraag voor niveau 3, en een goed redenerende leerling mag het zeggen zonder het te weten. Een leerling die het verband met de Turingmachine kent, haalt hier niveau 3 bij onderdeel 5.
 
 **Niveau.** Zie het beoordelingsmodel (onderdeel 5).
 

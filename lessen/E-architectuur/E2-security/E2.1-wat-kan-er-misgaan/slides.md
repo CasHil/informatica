@@ -31,7 +31,22 @@ Een telefoon valt op de grond.
 VOORKENNIS (0:00 tot 0:03). CONTROLE 1. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: A. De hardware is stuk. Wie B of C kiest, denkt aan wat de telefoon draait en niet aan waar hij van gemaakt is.
 Mondelinge vervolgvragen: "En een app die vastloopt?" (toepassingslaag). "En het besturingssysteem dat een pakketje doorgeeft?" (logische laag).
-Minder dan 80% goed: teken de drie lagen op het bord en laat de klas er telefoononderdelen in zetten, voor je verder gaat.
+Ophaalvraag uit een eerdere unit (E1.6): "Wat staat er op de buitenkant van een pakketje?" (Aan, Van en een nummer). Ik wacht minstens drie seconden, kies de leerling met een naamstokje en laat een tweede leerling het antwoord herhalen.
+Heeft minder dan 80% het goed, teken dan de drie lagen op het bord en laat de klas er telefoononderdelen in zetten, voordat ik verder ga.
+-->
+
+---
+
+# Drie lessen: eerst het gevaar, dan de verdediging
+
+- Vandaag: wat kan er misgaan, en waar
+- Daarna: versleuteling tegen meekijken
+- Dan: wachtwoorden, hashes en meer
+- Elke maatregel past op een gevaar
+
+<!--
+OVERZICHT (binnen 0:00 tot 0:03, een halve minuut). Ik zeg wat de unit oplevert: vandaag bedenken we waar het mis kan gaan. In de twee lessen daarna horen daar maatregelen bij.
+De drie lessen hangen samen: elke maatregel is het antwoord op een van de gevaren die we nu gaan sorteren.
 -->
 
 ---
@@ -61,7 +76,7 @@ clicks: 2
 <!--
 ONTDEKKEN (0:07 tot 0:11). Bedien deze slide in het venster dat de klas ziet.
 Stadium 0: de zes gevallen door elkaar. Eerst twee of drie tweetallen hun groepen laten noemen, met hun eigen woorden. Schrijf die woorden op het bord.
-Klik 1: de kaartjes schuiven in drie groepen. Vraag: "Klopt dit met jullie groepen? Wat hebben de twee kaartjes in een kolom gemeen?"
+Klik 1: de kaartjes schuiven in drie groepen. Ik zeg waarop de klas let: welke kaartjes samen in een kolom komen. Vraag: "Klopt dit met jullie groepen? Wat hebben de twee kaartjes in een kolom gemeen?" Een leerling verklaart waarom de kaartjes zo schuiven.
 Klik 2: de namen. Vraag eerst wat de klas zelf zou noemen, daarna de vakterm.
 Vertrouwelijkheid: iemand ziet iets wat hij niet mag zien. Integriteit: iets is veranderd. Beschikbaarheid: je komt er niet meer bij.
 -->
@@ -74,14 +89,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Zien welke eigenschap in gevaar is
-- Zeggen in welke laag het gevaar zit
-- Beide in één zin noemen bij een nieuw geval
+- Benoemen: de eigenschap, op je wisbordje
+- Aanwijzen: de laag, met reden erbij
+- Indelen: een nieuw geval in één zin
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). De doelen komen bewust na het sorteren: de klas heeft de drie eigenschappen dan zelf gevonden.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: je kunt niets beveiligen als je niet weet wat er mis kan gaan. Elke maatregel in de volgende lessen is een antwoord op een van deze gevallen.
 -->
 
@@ -120,7 +136,7 @@ CONTROLE 2 (0:13 tot 0:15). Wisbordjes, tegelijk omhoog.
 Goed: B. Het bestand is niet veranderd (niet C) en de docent komt er nog bij (niet A), maar iemand ziet wat hij niet mag zien.
 Wie A kiest: "gestolen" voelt als "kwijt", maar een kopie laat het origineel staan. Vraag: "Kan de docent het bestand nog openen?"
 Wie D kiest: vraag per eigenschap "wat is hier veranderd?" en "kan hij er nog bij?"
-Minder dan 80% goed: nog twee kaartjes van slide 4 hardop als vraag: "welke eigenschap?", pas daarna door.
+Minder dan 80% goed: nog twee kaartjes van slide 5 hardop als vraag: "welke eigenschap?", pas daarna door.
 -->
 
 ---
@@ -133,7 +149,7 @@ clicks: 3
 
 <!--
 UITLEG stap 2 en VOORDOEN (0:15 tot 0:21). Eén nieuw idee: bij elk geval hoort een laag, waar de zwakke plek zit. Bedien in het venster dat de klas ziet.
-Voor de eerste klik: "Zet de zes kaartjes op de drie lagen." Een minuut denken, daarna klikken.
+Voor de eerste klik: "Zet de zes kaartjes op de drie lagen." Een minuut denken, daarna klikken. De klas let erop of haar kaartje op dezelfde laag komt als bij mij, vooral bij open wifi. Een leerling verklaart waarom open wifi in de logische laag staat.
 Hardop denken bij kaartje "usb-stick": "Waar zit de zwakke plek? In het ding zelf: je kunt hem pakken. Dus de fysieke laag. Welke eigenschap? Vertrouwelijkheid."
 Bij "open wifi": "Het signaal gaat door de lucht, maar dat is niet de zwakke plek. De zwakke plek is dat de pakketjes leesbaar zijn voor wie meeluistert. Pakketjes horen bij de logische laag (E1.9)."
 Bij "4 wordt 8": "De zwakke plek zit in het programma zelf dat het cijfer opslaat: de toepassingslaag."
@@ -175,7 +191,7 @@ clicks: 4
 </Stagger>
 
 <!--
-UITLEG stap 3 (0:23 tot 0:24). Eén nieuw idee: de bedreigingen hebben namen. Bij elke klik wijs ik het kaartje van slide 8 aan.
+UITLEG stap 3 (0:23 tot 0:24). Eén nieuw idee: de bedreigingen hebben namen. Bij elke klik wijs ik het kaartje van slide 9 aan.
 Overbelasting kan met nepverkeer, maar ook door een drukte die niemand bedoeld heeft. Alleen de naam, geen techniek.
 Bewust nog niet: malware. Dat is de volgende slide, omdat die in meer dan één vakje past.
 -->
@@ -236,15 +252,17 @@ Minder dan 80% goed: opdracht 1 nog een keer met een ander geval uit het werkbla
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2 en 3
-- Vwo: opdracht 2 en 4
+- Havo: 2 en 3. Vwo: 2 en 4
+- Alleen. Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, buur, dan ik
 - Klaar? Begin aan het huiswerk
 
 <Timer :minuten="13" />
 
 <!--
-ZELFSTANDIG WERKEN (0:31 tot 0:44). Alleen starten als controle 5 goed ging.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Een computer is niet nodig.
+ZELFSTANDIG WERKEN (0:31 tot 0:44). Begin pas als controle 5 goed ging.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (begin aan het huiswerk).
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 4 of 5 onder de balk bleef, werkt eerst met mij aan geval G tot en met I. Daarna vraag ik bij opdracht 2 "Wat is je volgende stap?" en bij 3 en 4 "Hoe controleer je dat?". Een computer is niet nodig.
 Huiswerk: opdracht 5 (alle leerlingen, ongeveer 10 minuten); vwo ook opdracht 4c (ongeveer 4 minuten).
 -->
 
@@ -259,7 +277,7 @@ Huiswerk: opdracht 5 (alle leerlingen, ongeveer 10 minuten); vwo ook opdracht 4c
 <!--
 EXIT-TICKET (0:44 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 vertrouwelijkheid (doel 1; toepassingslaag als je de laag wilt vragen). 2 fysieke laag (de server is hardware), beschikbaarheid (niemand komt erbij) (doel 2 en 3).
-Ik sorteer de briefjes na de les op vraag 2. Veel fout bij de laag: begin E2.2 met één minuut lagen ophalen.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik E2.2 met één minuut lagen ophalen.
 -->
 
 ---

@@ -25,13 +25,13 @@ Is een van deze lessen niet gegeven, dan kost dat één zin extra op de genoemde
 
 Aan het eind van deze les kan de leerling:
 
-1. met het model van drie soorten kegeltjes in het netvlies uitleggen waarom iemand rood en groen kan verwarren, en zeggen wat een ontwerper naast kleur toevoegt;
-2. de contrastverhouding van tekst en achtergrond beoordelen tegen de grens van 4,5 : 1 (vwo: de verhouding uitrekenen met de formule van WCAG);
-3. bij een beperking op het gebied van zien, horen, bewegen of denken een aanpassing noemen en uitleggen waarom die ook anderen helpt.
+1. met het model van drie soorten kegeltjes in het netvlies **uitleggen** waarom iemand rood en groen kan verwarren, en zeggen wat een ontwerper naast kleur toevoegt (begrijpen). Je laat het zien door dat in twee zinnen op te schrijven, met het woord kegeltjes;
+2. de contrastverhouding van tekst en achtergrond **beoordelen** tegen de grens van 4,5 : 1 (vwo: de verhouding uitrekenen met de formule van WCAG) (evalueren). Je laat het zien door bij een verhouding op te schrijven of die gewone tekst en grote tekst haalt;
+3. bij een beperking op het gebied van zien, horen, bewegen of denken een aanpassing **noemen** en uitleggen waarom die ook anderen helpt (begrijpen). Je laat het zien door bij een geval de groep, de aanpassing en een tweede groep gebruikers op te schrijven.
 
 Waarom dit ertoe doet: wat voor jou vanzelf werkt, werkt niet voor iedereen. Rond 1 op de 12 mannen heeft een vorm van kleurenblindheid, en iedereen heeft weleens fel zonlicht op het scherm, een arm in het gips of haast. Wie dit weet, ontwerpt van het begin af beter. Dit is het biologische model (de kegeltjes) en het cognitieve model (werkgeheugen en haast) uit eindterm O1, toegepast op een ontwerp.
 
-De doelen komen op slide 5, na de ontdekking. Dat is een bewuste keuze: de leerlingen merken eerst zelf dat informatie verdwijnt en geven er eigen woorden aan, voordat ik zeg wat ze ermee gaan kunnen.
+De doelen komen op slide 5, na de ontdekking. Dat is een bewuste keuze: de leerlingen merken eerst zelf dat informatie verdwijnt en geven er eigen woorden aan, voordat ik zeg wat ze ermee gaan kunnen. De slide toont per doel het werkwoord en het criterium.
 
 Vaste woorden in deze les: **kegeltjes** (cellen in het netvlies die kleur meten: L, M en S), **kleurenblind** (een of meer soorten kegeltjes werken anders of niet), **contrast** (het verschil in helderheid tussen tekst en achtergrond), **contrastverhouding** (dat verschil als getal, zoals 4,5 : 1), **aanpassing** (iets in het ontwerp dat een beperking opvangt) en **de vier groepen**: zien, horen, bewegen, denken. De woorden "toegankelijkheid" en "WCAG" noem ik één keer, bij slide 8.
 
@@ -55,9 +55,11 @@ Vaste woorden in deze les: **kegeltjes** (cellen in het netvlies die kleur meten
 | 0:33 | Zelfstandig werken | 16 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:45 | Afsluiting | 17, 18 | Exit-ticket, vooruitblik | Vult briefje in |
 
-Tijdsom: 3 + 5 + 1 + 1 + 3 + 1 + 4 + 1 + 4 (slide 10 en 11) + 1 + 4 + 2 + 3 + 12 + 4 + 1 = 50 minuten.
+Samen: 3 + 5 + 1 + 1 + 3 + 1 + 4 + 1 + 4 (slide 10 en 11) + 1 + 4 + 2 + 3 + 12 + 4 + 1 = 50 minuten.
 
 Loopt de les uit: sla de kolom "Nu even" van slide 10 over (de klas noemt zelf voorbeelden, dat scheelt 1 minuut), doe slide 15 als één geval klassikaal in plaats van drie (scheelt 2 minuten) en kort het zelfstandig werken in tot 9 minuten; opdracht 3 wordt dan voor de helft huiswerk. Sla controle 1, 3 en het exit-ticket niet over: ze toetsen doel 1 en 3.
+
+Het langste stuk uitleg achter elkaar is stap 3 (slide 10 en 11): 4 minuten, met voorspellen per rij. Het voordoen op slide 13 duurt ook 4 minuten, met een vraag per klik.
 
 ## Voorkennis activeren
 
@@ -67,6 +69,8 @@ Loopt de les uit: sla de kolom "Nu even" van slide 10 over (de klas noemt zelf v
 - Wie A kiest (regel 1, laat zien wat er gebeurt), ziet dat het scherm iets laat zien, maar vergeet dat er geen uitleg bij staat.
 - Wie B of D kiest, kent de kaart nog niet goed. Pak hem erbij.
 - Vervolgvraag, mondeling, nog zonder antwoord: "Wie ziet dat rode randje niet?" Ik laat de vraag hangen. Op slide 3 komt hij terug.
+
+Tweede vraag, mondeling, uit C4.5 (eerdere unit): "Een kleur op een scherm is een mengsel van drie getallen. Welke drie?" Goed: rood, groen en blauw (elk van 0 tot 255). Ik kies de leerling met een naamstokje, wacht minstens drie seconden en laat een tweede leerling het herhalen. Dat heb ik straks nodig bij de kegeltjes en bij het contrast.
 
 Brug naar de ontdekking: "Een rood randje werkt alleen als je rood ziet. Dat testen we."
 
@@ -81,6 +85,8 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 2 | 8 | Contrast is een getal, de grens voor gewone tekst is 4,5 : 1 | De formule (vwo, werkblad), contrast van knoppen en pictogrammen |
 | 3 | 10, 11 | Een beperking hoort bij een moment, niet alleen bij een persoon; voor elke groep is er een aanpassing | Een volledige lijst van aanpassingen, aandoeningen met namen |
 
+**Verbinding:** op slide 6 koppel ik de drie soorten kegeltjes aan de drie kanalen rood, groen en blauw van een scherm uit C4.5 (van weergave naar weergave), en op slide 4 het rode randje van slide 2 aan wat de klas net zag (van de vorige vraag naar de ontdekking).
+
 **Ontdekken (slide 3 en 4, 6 minuten).**
 
 1. Slide 3, klik 0: het vertrekbord. De statuskolom heeft alleen gekleurde stippen. "Hoeveel treinen zijn vertraagd?" Iedereen schrijft het getal op het wisbordje en steekt op. Antwoord: 3 (Zwolle, Den Haag, Leiden).
@@ -89,7 +95,7 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 4. Klik 3: een verbeterd bord met tekst en vorm bij de kleur, nog steeds in grijstinten. Nu kan iedereen tellen.
 5. Slide 4: een leerling zegt de regel in eigen woorden. Daarna de zin: "Zeg nooit alleen met kleur wat iets betekent."
 
-Ik zeg tot slide 4 niets over kleurenblindheid. Vragen die helpen: "Wat verandert er tussen klik 0 en klik 1?" "Wat staat er op het bord behalve kleur?"
+De klas let op wat er tussen klik 0 en klik 1 verandert; een leerling (naamstokje) verklaart waarom het bord ineens een gok is. Ik zeg tot slide 4 niets over kleurenblindheid. Vragen die helpen: "Wat verandert er tussen klik 0 en klik 1?" "Wat staat er op het bord behalve kleur?"
 
 ## Voordoen (hardop denken)
 
@@ -107,7 +113,7 @@ Bij elke klik stel ik daarna de vraag: "Wie heeft hier last van, en wanneer nog 
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Na een mondelinge vraag wacht ik minstens drie seconden en geef ik de beurt willekeurig (naamstokjes); "zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -129,20 +135,31 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 16, 12 minuten.** Alleen starten als moment 4 en 5 goed gingen. Gaat moment 5 slecht, doe dan geval 3 eerst klassikaal en haal 2 minuten van het zelfstandig werken.
+**Slide 16, 12 minuten.** Begin pas als moment 4 en 5 goed gingen. Gaat moment 5 slecht, doe dan geval 3 eerst klassikaal en haal 2 minuten van het zelfstandig werken.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 1 | Groep en aanpassing bij drie gevallen (is moment 5) | in de les | in de les | 0 (al gedaan) |
-| 2a | Zes kleurparen: haalt het 4,5 : 1 of 3 : 1? De verhouding staat erbij | in de les | overslaan | 4 |
-| 2b | De verhouding van twee grijzen zelf uitrekenen | extra | in de les | 6 |
-| 3 | Een aanmeldscherm verbeteren: minstens drie verbeteringen met groep, aanpassing en wie het ook helpt (vwo: minstens vier) | in de les, 3 verbeteringen | in de les, 4 verbeteringen | havo 7, vwo 5 |
-| 4 | Python: een contrastfunctie schrijven | extra | huiswerk | 20 |
-| 5 | De wet: lees een fragment en beantwoord vier vragen | huiswerk | extra | 8 |
+De instructie telt mee in de twaalf minuten en staat ook op de slide:
+
+- Wat: havo opdracht 2a en 3; vwo opdracht 2b en 3.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: twaalf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 4.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 1 | vastzetting | Groep en aanpassing bij drie gevallen (is moment 5) | in de les | in de les | 0 (al gedaan) |
+| 2a | vastzetting | Zes kleurparen: haalt het 4,5 : 1 of 3 : 1? De verhouding staat erbij | in de les | overslaan | 4 |
+| 2b | verdieping | De verhouding van twee grijzen zelf uitrekenen | extra | in de les | 6 |
+| 3 | verdieping | Een aanmeldscherm verbeteren: minstens drie verbeteringen met groep, aanpassing en wie het ook helpt (vwo: minstens vier) | in de les, 3 verbeteringen | in de les, 4 verbeteringen | havo 7, vwo 5 |
+| 4 | synthese | Python: een contrastfunctie schrijven | extra | huiswerk | 20 |
+| 5 | verdieping | De wet: lees een fragment en beantwoord vier vragen | huiswerk | extra | 8 |
 
 Opstarten en het werkblad lezen: 1 minuut. Havo: 2a (4) + 3 (7) = 11 + 1 = 12. Vwo: 2b (6) + 3 (5) = 11 + 1 = 12. Opdracht 4 heeft een computer met Python nodig en is huiswerk; opdracht 5 is huiswerk voor havo en extra voor vwo.
 
-Huiswerk: havo ongeveer 8 minuten (opdracht 5); vwo ongeveer 20 minuten (opdracht 4), opdracht 5 extra. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Huiswerk: havo ongeveer 8 minuten (opdracht 5); vwo ongeveer 20 minuten (opdracht 4), opdracht 5 extra. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij moment 4 of 5 fout had, werkt de eerste minuten met mij aan opdracht 2a en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 vraag ik "Wat is je volgende stap?", bij opdracht 3 "Hoe controleer je dat?".
+
+Code lees of schrijf ik in deze les niet voor de klas: alleen opdracht 4 is Python, als huiswerk of extra. Daarom geldt het voordoen van code regel voor regel hier niet.
 
 ## Afsluiting (exit-ticket)
 
@@ -152,7 +169,7 @@ Huiswerk: havo ongeveer 8 minuten (opdracht 5); vwo ongeveer 20 minuten (opdrach
 2. Is wit op #888888 goed genoeg? Het contrast is 3,54 : 1. (doel 2; antwoord: voor gewone tekst niet, die moet 4,5 : 1 halen; voor grote tekst wel, die mag 3 : 1)
 3. Noem een aanpassing voor horen en wie die ook helpt. (doel 3; antwoord: ondertitels, ze helpen ook wie in een stille of lawaaiige ruimte kijkt)
 
-Na de les sorteer ik de briefjes op vraag 2. Veel leerlingen die "ja" schrijven, kijken alleen naar het getal en niet naar de grens: dan begin ik O2.1 met één contrastvraag.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … % ("die ziet geen kleur"). Vraag 2: goed … %, fout … % ("ja, 3,54 is groter dan 3"). Vraag 3: goed … %, fout … % (een aanpassing zonder tweede groep). Veel leerlingen die "ja" schrijven, kijken alleen naar het getal en niet naar de grens. Is minder dan 80% goed bij vraag 2, dan begin ik de volgende les met één extra contrastvraag op het bord.
 
 Slide 18 is de vooruitblik: regels en getallen zeggen wat een ontwerp zou moeten kunnen, maar of echte mensen het kunnen, zie je pas als je het ze laat doen. Dat is de gebruikerstest van O2.1.
 
@@ -165,20 +182,26 @@ Slide 18 is de vooruitblik: regels en getallen zeggen wat een ontwerp zou moeten
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Kleurenblind is zwart-wit zien | Leerling zegt: "die ziet alleen grijs" | Slide 3, klik 1: de meeste mensen zien wel kleur, maar sommige kleuren worden hetzelfde |
-| Feller of donkerder maken lost kleurverwarring op | Antwoord A, C of D bij moment 1 | Het verschil moet ergens anders staan: tekst, vorm, plaats |
-| Contrast is een kwestie van smaak | "Ik kan het best lezen" | Slide 8: C haalt het net, maar op een crèmeachtergrond niet meer; een getal is eerlijk |
-| Meer contrast is altijd beter | Pure zwarte tekst op wit voor alles | Er is een grens aan de onderkant; hoger dan nodig mag, maar dat is geen doel op zich |
-| Toegankelijkheid is voor een kleine groep | "Dat zijn er toch maar een paar" | Slide 10: de kolom "Nu even" |
-| Grote tekst mag alles | Antwoord A bij moment 4 | Groot is vanaf ongeveer 24 px (18,7 px vet), en de grens is dan nog 3 : 1 |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Kegeltjes | kegeltjes | Cellen in het netvlies die kleur meten (L, M en S) | Zonder werkende M-kegeltjes geven rood en groen hetzelfde signaal | De pixels van een scherm |
+| Contrastverhouding | contrastverhouding | Het verschil in helderheid tussen tekst en achtergrond als getal | 4,5 : 1 voor gewone tekst | Een gevoel van "goed leesbaar" |
+| Aanpassing | aanpassing | Iets in het ontwerp dat een beperking opvangt | Ondertitels bij een video | Een feller rood |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Kleurenblind is zwart-wit zien | Leerling zegt: "die ziet alleen grijs" | Op slide 3 bij klik 1 laten zien dat er wel kleur blijft | Slide 3, klik 1: de meeste mensen zien wel kleur, maar sommige kleuren worden hetzelfde | Hypothese |
+| Feller of donkerder maken lost kleurverwarring op | Antwoord A, C of D bij moment 1 | Op slide 6, klik 2 laten zien dat beide lampjes hetzelfde signaal geven | Het verschil moet ergens anders staan: tekst, vorm, plaats | Hypothese |
+| Contrast is een kwestie van smaak | "Ik kan het best lezen" | Op slide 8 eerst laten opschrijven wat goed leesbaar is, dan pas de getallen | Slide 8: C haalt het net, maar op een crèmeachtergrond niet meer; een getal is eerlijk | Hypothese; de norm is WCAG 2.2, W3C, 2023 |
+| Meer contrast is altijd beter | Pure zwarte tekst op wit voor alles | De grens als ondergrens noemen (slide 8) | Er is een grens aan de onderkant; hoger dan nodig mag, maar dat is geen doel op zich | Hypothese |
+| Toegankelijkheid is voor een kleine groep | "Dat zijn er toch maar een paar" | Op slide 10 eerst handen laten opsteken bij "nu even" | Slide 10: de kolom "Nu even" | Hypothese |
+| Grote tekst mag alles | Antwoord A bij moment 4 | Op slide 8, klik 5 beide grenzen naast elkaar laten zien | Groot is vanaf ongeveer 24 px (18,7 px vet), en de grens is dan nog 3 : 1 | Hypothese; de norm is WCAG 2.2, criterium 1.4.3 |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- O1.4` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, briefjes voor het exit-ticket, een goede projector (slide 3 en 8 hangen aan kleur).
+- Wisbordjes en stiften, briefjes voor het exit-ticket, een goede projector (slide 3 en 8 hangen aan kleur; ze dienen doel 1 en 2).
 - Computers met Python voor opdracht 4 (mag huiswerk zijn). De code werkt met elke Python 3; er worden geen foutmeldingen getoond, dus er is geen verschil tussen versies.
 - Slide 3 gebruikt een inline kleurfilter. Open het deck in het venster dat de klas ziet; in de presentatorweergave kan het filter ontbreken.
 

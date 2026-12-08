@@ -2,6 +2,8 @@
 
 Naam: ............................................  Groep: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Dit werkblad heeft vijf delen. Deel A doe je alleen op je eigen computer, in twee stukken: stap 1 tot en met 4 en daarna stap 5 en 6. Deel B, C en D doe je met je groep. Wat van D niet af is en deel E (vwo) is huiswerk, samen met een logboekregel.
 
 ## Deel A: versiebeheer oefenen (alleen, 8 minuten voor stap 1 tot en met 4, 5 minuten voor stap 5 en 6)

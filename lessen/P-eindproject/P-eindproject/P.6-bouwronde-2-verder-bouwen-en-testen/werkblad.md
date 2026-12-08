@@ -4,6 +4,8 @@ Naam: ............................................  Groep: ..............
 
 Opdracht 1, 2 en 5 doe je met je groep op het groepsblad. Opdracht 3, 4 en 6 doe je alleen op je eigen blad. Voor elke opdracht staat hoeveel minuten je hebt.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: de testtabel (groep, 5 minuten)
 
 Neem de eisenlijst uit P.2. Schrijf per criterium van de moet-eisen die al gebouwd zijn (de kern uit P.5) een test op. Het verwachte antwoord komt uit het criterium, niet uit je programma. Verdeel de eisen: iedereen schrijft de tests van zijn eigen eis. Een eis die nog niet gebouwd is, zet je in de tabel met zijn criterium; de test schrijf je in opdracht 4, vóór de code.

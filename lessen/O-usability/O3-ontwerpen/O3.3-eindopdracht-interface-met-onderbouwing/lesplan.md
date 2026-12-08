@@ -49,13 +49,13 @@ Wat ik niet haal in deze les (ik kan ongeveer twaalf leerlingen aftekenen en een
 
 Aan het eind van deze les kan de leerling:
 
-1. een ontwerpkeuze onderbouwen in vier delen: de keuze, het model in eigen woorden, de verwachting met de uitslag van de test, en wat dat betekent (wat verandert er);
-2. bij een verwachting die niet klopte uitleggen wat dat zegt over het model of het ontwerp, en wat er daarom verandert;
-3. in een terugblik zeggen wat twee testers niet bewijzen en welke volgende test dat wel zou doen.
+1. een ontwerpkeuze **onderbouwen** in vier delen (toepassen): de keuze, het model in eigen woorden, de verwachting met de uitslag van de test, en wat dat betekent (wat verandert er). Je laat het zien door per keuze vier zinnen te schrijven (werkblad, controle 1 en 3, exit-ticket 1);
+2. bij een verwachting die niet klopte **uitleggen** (begrijpen) wat dat zegt over het model of het ontwerp, en wat er daarom verandert. Je laat het zien door dat op te schrijven bij je eigen keuze (controle 2, exit-ticket 2);
+3. in een terugblik **formuleren** (toepassen) wat twee testers niet bewijzen en welke volgende test dat wel zou doen. Je laat het zien door dat in de terugblik te schrijven (exit-ticket 3).
 
 Waarom dit ertoe doet: een ontwerp dat werkt zonder dat de maker weet waarom, is toeval; een ontwerp waarvan de maker kan zeggen waarom het werkt en waar hij het niet zeker weet, kan een volgende maker leren. Dit sluit thema O af: de modellen van O1, het onderzoek van O2 en het ontwerp van O3 in één verhaal. Dat is wat de eindtermen O1 tot en met O3 samen vragen.
 
-De doelen komen op slide 5, na de ontdekking. Dat is een bewuste keuze: de leerlingen ordenen eerst zelf vier uitspraken over dezelfde knop van mening tot onderbouwing, voordat ik zeg wat ze ermee gaan kunnen.
+De slide toont per doel het werkwoord en het criterium. De doelen komen op slide 5, na de ontdekking. Dat is een bewuste keuze: de leerlingen ordenen eerst zelf vier uitspraken over dezelfde knop van mening tot onderbouwing, voordat ik zeg wat ze ermee gaan kunnen.
 
 Vaste woorden in deze les: **onderbouwing** (de keuze, het model in eigen woorden, verwachting en uitslag, en wat het betekent), **laag** (model, test, aanpassing), **terugblik**, **mijlpaal**, **dossier**, **niveau** (0 tot en met 3). De woorden uit O2.3 en O3.2 (matrix, ernst, score, ramp, verbeterpunt, verwachting, toestand) blijven gelijk.
 
@@ -78,7 +78,9 @@ Vaste woorden in deze les: **onderbouwing** (de keuze, het model in eigen woorde
 | 0:44 | Inleveren | 15 | Controleert de mijlpalen bij de stapel, noteert wat nog af moet en wanneer | Legt dossier en werkblad neer |
 | 0:46 | Afsluiting (exit-ticket) | 16 | Deelt briefjes uit | Vult briefje in |
 
-Tijdsom: 3 + 3 + 1 + 1 + 3 + 1 + 3 + 13 + 1 + 1 + 4 + 10 + 2 + 4 = 50 minuten (voorkennis 3, ontdekken 4, doelen 1, uitleg met controle 4, opdracht en beoordeling 3, schrijven 13, controles 2 en 3 samen 2, collegiale check 4, schrijven 10, inleveren 2, afsluiting 4).
+Samen: 3 + 3 + 1 + 1 + 3 + 1 + 3 + 13 + 1 + 1 + 4 + 10 + 2 + 4 = 50 minuten (voorkennis 3, ontdekken 4, doelen 1, uitleg met controle 4, opdracht en beoordeling 3, schrijven 13, controles 2 en 3 samen 2, collegiale check 4, schrijven 10, inleveren 2, afsluiting 4).
+
+Het langste stuk uitleg achter elkaar is drie minuten (slide 6, en de opdracht met de beoordeling op slide 8 en 9). Daarna werken de leerlingen of antwoorden ze op een wisbordje.
 
 Loopt de les uit: de collegiale check (slide 13) vervalt als eerste, dan slide 8 (de opdracht staat op het werkblad), en het tweede stuk schrijven wordt de terugblik als huiswerk (ongeveer 15 minuten). Sla controle 2 en 3 en het exit-ticket niet over: ze toetsen doel 2 en 1. Wie de les met een tekort aan tijd begint (bijvoorbeeld na een afgelaste les), laat de ontdekking op slide 3 klassikaal gaan in plaats van op een wisbordje.
 
@@ -91,6 +93,7 @@ Loopt de les uit: de collegiale check (slide 13) vervalt als eerste, dan slide 8
 - Wie C kiest, ziet de verwachting als een regel van de docent in plaats van een manier om te leren.
 - Wie D kiest, denkt dat opschrijven het ontwerp verbetert; het maakt alleen de test bruikbaar.
 - Vervolgvraag, mondeling: "Wat gebeurt er met een verwachting die niet klopte?" (je leert iets: het model of het ontwerp moet anders; dat staat in je onderbouwing).
+- Tweede vraag, mondeling, uit O1.3 (een eerdere unit): "Wat zegt de wet van Hick over een menu met meer links?" (meer keuzes, dus langer kiezen). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie dit niet weet, heeft het model nog niet paraat; dat komt terug bij exit-ticket 1.
 - Brug: "Tijdens deze les teken ik de mijlpalen af die ik nog niet heb gezien."
 - Had in O3.2 meer dan een kwart bij het exit-ticket een mening in plaats van een telbare verwachting (vraag 1), dan geef ik hier eerst de slides 5 en 6 van O3.2 (3 minuten) en laat ik slide 8 vervallen: de opdracht staat op het werkblad.
 
@@ -105,6 +108,10 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 2 | 8, 9 | De opdracht en het beoordelingsmodel: 50 punten samen, 50 alleen | De rubric zinnen uit het hoofd |
 
 **Ontdekken (slide 3 en 4, 4 minuten: 3 + 1).** Vier uitspraken over dezelfde knop, door elkaar, met de letters A tot en met D. Ze zijn van mening naar sterke onderbouwing: C "Ik vind de knop mooi." (mening), A "De knop is groot. Groot en dichtbij raak je sneller (Fitts)." (model), D "... 2 van 2 testers tikten hem de eerste keer goed." (model en test), B "... 1 van 2 testers tikte toch ernaast. Ik maakte hem breder en controleer dat bij de volgende test." (model, test en aanpassing). Eerst wisbordje: schrijf de vier letters van sterkst naar zwakst; ik tel op het bord. Dan klik 1: de rijen schuiven op volgorde (B, D, A, C). Vraag: "Waarom staat C onderaan?" (niemand kan het nakijken). Klik 2: "Elke laag kan de lezer nakijken. Een mening kan dat niet." Dan slide 4: de naam, "een onderbouwing heeft drie lagen: model, test en aanpassing".
+
+De klas let op welke laag je kunt nakijken. Een leerling verklaart, door mij gekozen met een naamstokje, waarom B bovenaan staat en C onderaan.
+
+**Verbinding:** op slide 6 zeg ik dat de vier delen drie eerdere onderdelen samenbrengen: het model komt uit O1, de uitslag uit het onderzoek van O2 en de keuze en versie 2 uit het ontwerp van O3.
 
 Vragen die helpen zonder te verklappen: "Wat kun je van deze uitspraak nakijken?", "Welke uitspraak zou een ontwerper van de volgende versie het meest helpen?", "Wat voegt de test toe aan het model?"
 
@@ -129,7 +136,7 @@ Ik zeg erbij: bij niveau 3 staat precies zo'n zin: wat de uitslag zegt over het 
 
 ## Begeleide inoefening en controle van begrip
 
-Er is geen aparte begeleide inoefening: het voordoen en drie wisbordvragen vervullen die rol. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje en ik ga pas verder als ongeveer 80% het goed heeft.
+Er is geen aparte begeleide inoefening: het voordoen en drie wisbordvragen vervullen die rol. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaan de leerlingen zelfstandig schrijven.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -145,13 +152,24 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 10 en 14, 23 minuten, in twee blokken.** Alleen starten na controle 1; slaagt minder dan 80%, dan eerst de vier zinnen van slide 6 met een eigen keuze op het bord. Geen computer nodig. Wat niet af is, is huiswerk (zie onder).
+**Slide 10 en 14, 23 minuten, in twee blokken.** Begin pas na controle 1; slaagt minder dan 80%, dan eerst de vier zinnen van slide 6 met een eigen keuze op het bord. Leerlingen die dan nog onder de balk zitten, schrijven eerst met mij de eerste onderbouwing van hun eigen ontwerp. Geen computer nodig. Wat niet af is, is huiswerk (zie onder).
 
-| Blok | Tijd | Wat | Havo | Vwo |
-| --- | --- | --- | --- | --- |
-| Schrijven 1 | 13 min | Onderbouwing 1 en 2, mijlpaal 3 en 4, mijn vragen (slide 10) | twee onderbouwingen van vier zinnen | twee onderbouwingen, ook wat twee testers niet kunnen zeggen |
-| Collegiale check | 4 min | Lees een andere onderbouwing, twee tips (slide 13) | ja | ja |
-| Schrijven 2 | 10 min (1 min voordoen, 9 min schrijven) | Onderbouwing 3 (4), terugblik, logboek (slide 14) | onderbouwing 3, terugblik van twee dingen, logboek | onderbouwing 3 en 4, terugblik met een volgende test, logboek |
+De instructie telt mee in de 13 minuten van schrijven 1 en staat ook op slide 10:
+
+- Wat: onderbouwing 1 en 2 op het werkblad. Havo schrijft in totaal drie onderbouwingen, vwo vier.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: dertien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik. De zinnen schrijf je zelf.
+- Het werk: ik teken mijlpaal 3 en 4 af en stel een vraag; aan het eind van de les lever je dossier en werkblad in.
+- Klaar: ga door met de volgende keuze en controleer je werk met de rubric.
+
+| Blok | Soort | Tijd | Wat | Havo | Vwo |
+| --- | --- | --- | --- | --- | --- |
+| Schrijven 1 | synthese | 13 min | Onderbouwing 1 en 2, mijlpaal 3 en 4, mijn vragen (slide 10) | twee onderbouwingen van vier zinnen | twee onderbouwingen, ook wat twee testers niet kunnen zeggen |
+| Collegiale check | verdieping | 4 min | Lees een andere onderbouwing, twee tips (slide 13) | ja | ja |
+| Schrijven 2 | synthese | 10 min (1 min voordoen, 9 min schrijven) | Onderbouwing 3 (4), terugblik, logboek (slide 14) | onderbouwing 3, terugblik van twee dingen, logboek | onderbouwing 3 en 4, terugblik met een volgende test, logboek |
+
+Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij het schrijven vraag ik "Wat is je volgende stap?" en bij de uitslag "Hoe controleer je dat?". Het cijfer volgt pas na het inleveren.
 
 Elk blok is realistisch gebudgetteerd: de leerlingen halen niet alles, dat is de bedoeling. Wat niet af is, is huiswerk, ongeveer 15 minuten voor havo (de terugblik en onderbouwing 3), ongeveer 20 minuten voor vwo (de terugblik met een volgende test en onderbouwing 4). Inleverdag zeg ik vóór de les; dat bepaalt de school. Slide 11 en 12 (de controles 2 en 3) vallen tussen de blokken: ze zijn de controle op doel 2 en doel 1.
 
@@ -166,7 +184,7 @@ Elk blok is realistisch gebudgetteerd: de leerlingen halen niet alles, dat is de
 3. Noem iets wat twee testers niet bewijzen, en een volgende test die het wel zou doen. (doel 3)
 4. Wat neem je mee uit thema O? (reflectie)
 
-Na de les lees ik de briefjes. Dit is de laatste les van thema O; wat leerlingen bij vraag 4 meenemen, noteer ik voor mijn eigen lesplan. De vwo-lessen O2.4 (twee versies vergelijken) en O1.5 (mentale modellen) staan apart en zijn niet nodig voor deze opdracht.
+Na de les noteer ik per vraag het percentage. Vraag 1: goed … %, fout … %. Vraag 2: goed … %, fout … %. Vraag 3: goed … %, fout … %. Er is geen vaste volgende les. Is minder dan 80% goed bij vraag 1, dan neem ik in de gesprekken voor het cijfer eerst de uitgewerkte onderbouwing uit de antwoorden door. Dit is de laatste les van thema O; wat leerlingen bij vraag 4 meenemen, noteer ik voor mijn eigen lesplan. De vwo-lessen O2.4 (twee versies vergelijken) en O1.5 (mentale modellen) staan apart en zijn niet nodig voor deze opdracht.
 
 ## Differentiatie havo/vwo
 
@@ -177,21 +195,27 @@ Na de les lees ik de briefjes. Dit is de laatste les van thema O; wat leerlingen
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een model noemen is onderbouwen | "Fitts" zonder uitleg | Moment 3: niveau 1; vraag "wat voorspelt Fitts hier?" |
-| Een verwachting die niet klopte is een mislukking | Leerling verzwijgt of verandert hem achteraf | Moment 2: een niet-kloppende verwachting is het sterkste deel van de onderbouwing |
-| De test bewijst dat het ontwerp goed is | "Beide testers vonden het fijn, dus het is goed" | Terugblik: twee testers bewijzen niets over alle gebruikers |
-| Twee testers geven een percentage | "100 procent vond Boek zonder te zoeken" | O2.3: schrijf "2 van 2" en wat je niet weet |
-| Het gesprek is een toets op de stof | Leerling leert zijn zinnen uit het hoofd | Ik stel een vraag over een keuze die de partner bedacht en vraag wat er verandert bij een andere beperking |
-| De partner heeft het gedaan | Leerling zegt "dat deed hij" | Ik vraag de keuze uit te leggen; wie het niet kan, krijgt eerst een gesprek |
-| Meer tekst is een betere onderbouwing | Lange alinea's zonder getal | Moment 1: model, getal, uitslag, betekenis |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Onderbouwing | onderbouwing | Vier zinnen bij één ontwerpkeuze: keuze, model, verwachting en uitslag, wat het betekent | De uitgewerkte keuze 1 over Kies en Boek | "Ik vind de knop mooi" |
+| Laag | laag | Een deel van de onderbouwing dat de lezer kan nakijken: model, test of aanpassing | De uitslag "2 van 2 tikten goed" | Een mening |
+| Terugblik | terugblik | Een alinea over wat twee testers niet bewijzen en welke test daarna komt | "Beide testers kennen de mediatheek al" | Een samenvatting van het dossier |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een model noemen is onderbouwen | "Fitts" zonder uitleg | Slide 6, klik 1: ik zeg het model in eigen woorden voor | Moment 3: niveau 1; vraag "wat voorspelt Fitts hier?" | Hypothese |
+| Een verwachting die niet klopte is een mislukking | Leerling verzwijgt of verandert hem achteraf | Slide 6, klik 2: ik schrijf "klopt niet" gewoon op | Moment 2: een niet-kloppende verwachting is het sterkste deel van de onderbouwing | Hypothese |
+| De test bewijst dat het ontwerp goed is | "Beide testers vonden het fijn, dus het is goed" | Slide 14: ik doe de terugblik hardop voor | Terugblik: twee testers bewijzen niets over alle gebruikers | Hypothese |
+| Twee testers geven een percentage | "100 procent vond Boek zonder te zoeken" | Slide 14 zegt: schrijf "2 van 2" | O2.3: schrijf "2 van 2" en wat je niet weet | Hypothese |
+| Het gesprek is een toets op de stof | Leerling leert zijn zinnen uit het hoofd | Slide 9: ik zeg dat de vragen over een eigen keuze gaan | Ik stel een vraag over een keuze die de partner bedacht en vraag wat er verandert bij een andere beperking | Hypothese |
+| De partner heeft het gedaan | Leerling zegt "dat deed hij" | Slide 8: ik zeg dat de onderbouwing van jou alleen is | Ik vraag de keuze uit te leggen; wie het niet kan, krijgt eerst een gesprek | Hypothese |
+| Meer tekst is een betere onderbouwing | Lange alinea's zonder getal | Slide 6: het voorbeeld heeft vier zinnen | Moment 1: model, getal, uitslag, betekenis | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- O3.3` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, met de onderbouwing, de terugblik, de collegiale check, het logboek en de rubric (leerlingversie), en de [antwoorden](antwoorden.md) met het volledige beoordelingsmodel, de berekening van het cijfer, een uitgewerkte onderbouwing, de regels over eigen werk en AI-hulp en de handleiding voor het gesprek.
 - De dossiers van de leerlingen uit O3.2, wisbordjes en stiften, briefjes voor het exit-ticket. Geen computers.
-- Eigen onderdelen: `Bewijs.vue` (vier uitspraken die op volgorde van sterkte schuiven), `Onderbouwing.vue` (een onderbouwing in vier zinnen, een klik per zin) en `Beoordeling.vue` (de acht onderdelen met weging, eerst samen, dan alleen). Alle drie hangen alleen aan het kliknummer. `Onderbouwing.vue` lijkt op `Verbeterpunt.vue` (O2.3) en `Keuzeregel.vue` (O3.2); één gedeeld onderdeel met rijen die per klik verschijnen zou in `addon/components/` kunnen.
+- Eigen onderdelen: `Bewijs.vue` (vier uitspraken die op volgorde van sterkte schuiven; dient doel 1, de ontdekking van de lagen), `Onderbouwing.vue` (een onderbouwing in vier zinnen, een klik per zin) en `Beoordeling.vue` (de acht onderdelen met weging, eerst samen, dan alleen). Alle drie hangen alleen aan het kliknummer. `Onderbouwing.vue` lijkt op `Verbeterpunt.vue` (O2.3) en `Keuzeregel.vue` (O3.2); één gedeeld onderdeel met rijen die per klik verschijnen zou in `addon/components/` kunnen.
 - De apps zijn verzonnen; er staan geen echte merken of schermafbeeldingen in. De uitslagen zijn verzonnen om het schrijven van een onderbouwing te oefenen, niet om Fitts, Hick of contrast te bewijzen.
 - Bronnen voor de modellen: de lessen O1.1 tot en met O1.4 (Fitts, Hick en contrast zoals daar behandeld). Eindtermen: zie curriculum.md (thema O: O1, O2, O3). Het beoordelingsmodel (niveaus 0 tot en met 3, cijfer = 1 + 9 x punten : 100) volgt het model van D1.25 en is geen vaste norm; het PTA van de school bepaalt de weging en de verplichte onderdelen.

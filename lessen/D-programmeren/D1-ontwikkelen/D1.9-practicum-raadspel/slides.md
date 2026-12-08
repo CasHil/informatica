@@ -34,6 +34,8 @@ Wie A kiest, kiest een vast aantal rondes: je weet niet vooraf hoe vaak de spele
 Wie C kiest, herhaalt niet: if doet het blok één keer.
 Wie D kiest, schrijft op wanneer de lus stopt in plaats van wanneer hij doorgaat.
 Vervolgvraag: "Hoe lees je != hardop?" Is niet gelijk aan.
+Traceervraag, mondeling: "Het geheim is 5 en gok is 0. Is gok != geheim waar? Gaat de lus draaien?" Waar, dus ja. Dat heb ik straks nodig bij planvraag c van fase 2.
+Ophaalvraag uit S.2, mondeling, beurt willekeurig: "In S.2 vond je de fout in het stappenplan van Sam door het zelf regel voor regel uit te voeren. Hoe heet dat bij een programma?" Testen, of nalopen met een spoortabel.
 -->
 
 ---
@@ -73,9 +75,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Eerst eisen en een plan, dan typen
-- Een lus en keuzes in één programma
-- Per fase testen of je programma klopt
+- Opstellen: eisen en een plan, dan typen
+- Bouwen: lus en keuzes in één programma
+- Testen: elke fase met een testtabel
 
 </Stagger>
 
@@ -96,6 +98,7 @@ clicks: 10
 <!--
 VOORDOEN, hardop denken (0:09 tot 0:11). Het plan in een plaatje, nog geen code. Ik speel de computer. Eén klik per stap.
 Voor klik 1: "Wat doe ik als eerste?" Voor klik 5: "De speler zat ernaast. Naar welk blokje ga ik nu?" Laat aanwijzen. Niet naar "Kies een geheim getal": dan zou het getal veranderen.
+De klas let op waar de pijl terugkomt; een leerling verklaart waarom hij niet naar het begin gaat.
 Klik 5 en 8: de gele pijl is de lus. Alles tussen "Vraag een gok" en "Zeg Lager of Hoger" wordt herhaald.
 Klik 10: drie gokken. Het geheime getal is één keer gekozen.
 Dit plaatje staat ook op het werkblad. Het is het plan voor fase 2. Fase 1 is hetzelfde plaatje zonder de pijl terug.
@@ -217,17 +220,18 @@ De regel met while geef ik niet: die stond op slide 2.
 
 # Bouw het spel in fasen
 
-1. Fase 1: één gok
-2. Fase 2: raden tot het goed is
-3. Fase 3: de pogingen tellen
-4. Daarna: fase 4 en 5
+1. Fase 1, 2 en 3 van het werkblad
+2. Alleen; eerste twee minuten geen hulp
+3. Vast? Hulpkaart, dan buur, dan ik
+4. Klaar? Laat aftekenen, ga door
 
 <Timer :minuten="12" />
 
 <!--
 PRACTICUM, deel 1 (0:20 tot 0:32). Werkblad. Per fase: eerst het plan in woorden, dan typen, dan testen, dan aftekenen.
+Ik zeg de zes punten: wat (fase 1 tot en met 3), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik teken af; wat niet af is, is huiswerk) en klaar (laat aftekenen, ga door).
 Ik teken af aan de tafel. De leerling laat de tests zien en beantwoordt één vraag van mij (de aftekenvragen staan in de antwoorden).
-Ik loop eerst langs de leerlingen die bij controle 3 fout zaten.
+Ik loop eerst langs de leerlingen die bij controle 3 fout zaten. Wie nog onder de balk zit, bouwt fase 1 met mij. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Wie vastloopt in fase 1, mag slide 8 zien: fase 1 is voorgedaan. Ik zet hem niet standaard terug.
 Veel gezien in fase 2: gok bestaat nog niet als de while de vraag stelt (NameError), en de input staat niet in het blok (oneindige lus: stopknop).
 Om 0:26 moet iedereen fase 1 af hebben. Wie daar nog niet is, help ik eerst.

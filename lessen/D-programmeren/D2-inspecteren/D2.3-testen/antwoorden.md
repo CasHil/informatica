@@ -4,17 +4,17 @@ Alle programma's zijn uitgevoerd met Python 3.11 en 3.13.
 
 ## Ontdekken
 
-**a.** Eigen antwoord. De meeste leerlingen omcirkelen ja. Het eerlijke antwoord is: dat weet je nog niet.
+**a.** (T1) Eigen antwoord. De meeste leerlingen omcirkelen ja. Het eerlijke antwoord is: dat weet je nog niet.
 
-**b.** De tests van de klas. Versie A geeft bij elk cijfer het goede oordeel, behalve bij 5,5:
+**b.** (T1) De tests van de klas. Versie A geeft bij elk cijfer het goede oordeel, behalve bij 5,5:
 
 | invoer | verwacht | gekregen | klopt het? |
 | --- | --- | --- | --- |
 | 5.5 | voldoende | onvoldoende | nee |
 
-**c.** Bij 5,5.
+**c.** (T1) Bij 5,5.
 
-**d.** 7, 3 en 9 liggen midden in een stuk. De fout zit precies op de grens tussen onvoldoende en voldoende. In de code staat `cijfer > 5.5` waar `cijfer >= 5.5` moest staan; voor alle andere cijfers geven die twee hetzelfde antwoord.
+**d.** (I) 7, 3 en 9 liggen midden in een stuk. De fout zit precies op de grens tussen onvoldoende en voldoende. In de code staat `cijfer > 5.5` waar `cijfer >= 5.5` moest staan; voor alle andere cijfers geven die twee hetzelfde antwoord.
 
 ## Opdracht 1
 
@@ -31,11 +31,11 @@ Voorbeeld van een goede tabel. Andere gewone waarden zijn ook goed; bij de rande
 | 7 | rand bij 1 | 1 | onvoldoende | onvoldoende | onvoldoende |
 | 8 | rand bij 1 | 0.5 | ongeldig | ongeldig | **onvoldoende** |
 
-**a.** Rij 5: versie B noemt een 10 ongeldig (in de code staat `cijfer >= 10` waar `cijfer > 10` moest staan).
+**a.** (T1) Rij 5: versie B noemt een 10 ongeldig (in de code staat `cijfer >= 10` waar `cijfer > 10` moest staan).
 
-**b.** Rij 8: versie C noemt 0,5 onvoldoende (de controle op "onder de 1" ontbreekt). Elke invoer onder de 1 vangt deze fout, dus ook 0.
+**b.** (T1) Rij 8: versie C noemt 0,5 onvoldoende (de controle op "onder de 1" ontbreekt). Elke invoer onder de 1 vangt deze fout, dus ook 0.
 
-**c.** 10,5 en 0,5 (of 11 en 0, als je die koos): ze liggen net buiten de geldige cijfers.
+**c.** (T2) 10,5 en 0,5 (of 11 en 0, als je die koos): ze liggen net buiten de geldige cijfers.
 
 Veelgemaakte fouten:
 
@@ -45,9 +45,9 @@ Veelgemaakte fouten:
 
 ## Opdracht 2
 
-**a.** Bij 20 euro (van 4 naar 0) en bij 0 euro (van ongeldig naar 4).
+**a.** (T1) Bij 20 euro (van 4 naar 0) en bij 0 euro (van ongeldig naar 4).
 
-**b en c.** Voorbeeld van een goede tabel:
+**b en c.** (T1) Voorbeeld van een goede tabel:
 
 | | soort | invoer | verwacht | gekregen | klopt het? |
 | --- | --- | --- | --- | --- | --- |
@@ -61,13 +61,13 @@ Veelgemaakte fouten:
 
 Wie 19 en 1 kiest in plaats van 19.99 en 0.01, heeft het ook goed: het gaat om een waarde aan elke kant van de grens.
 
-**d.** Rij 3. Regel 4 is fout: `if bedrag > 20:` moet `if bedrag >= 20:` zijn. De eis zegt "20 euro of meer".
+**d.** (T2) Rij 3. Regel 4 is fout: `if bedrag > 20:` moet `if bedrag >= 20:` zijn. De eis zegt "20 euro of meer".
 
-**e.** "Hij werkt." Haar drie tests kloppen alle drie. Ze heeft twee gewone gevallen en één ongeldige invoer getest, en geen enkele rand.
+**e.** (I) "Hij werkt." Haar drie tests kloppen alle drie. Ze heeft twee gewone gevallen en één ongeldige invoer getest, en geen enkele rand.
 
 ## Opdracht 3
 
-**a.** De eerste twee beweringen zijn waar: er gebeurt niets. De derde is niet waar (`verzendkosten(20)` geeft 4): het programma stopt op regel 10 met een `AssertionError`. `Alle tests geslaagd` komt niet op het scherm, en de test met −5 wordt niet meer uitgevoerd.
+**a.** (T1) De eerste twee beweringen zijn waar: er gebeurt niets. De derde is niet waar (`verzendkosten(20)` geeft 4): het programma stopt op regel 10 met een `AssertionError`. `Alle tests geslaagd` komt niet op het scherm, en de test met −5 wordt niet meer uitgevoerd.
 
 ```text
 Traceback (most recent call last):
@@ -77,9 +77,9 @@ Traceback (most recent call last):
 AssertionError
 ```
 
-**b.** Na het herstel (`>=` op regel 4) print het programma `Alle tests geslaagd`.
+**b.** (T1) Na het herstel (`>=` op regel 4) print het programma `Alle tests geslaagd`.
 
-**c.** Bijvoorbeeld:
+**c.** (T2) Bijvoorbeeld:
 
 ```python
 assert verzendkosten(19.99) == 4
@@ -89,13 +89,13 @@ assert verzendkosten(0.01) == 4
 
 Als alles klopt, zie je alleen `Alle tests geslaagd`.
 
-**d.** Een `assert` die klopt, laat niets zien. Niets betekent hier: alle beweringen waren waar. Zet onderaan een `print`, dan zie je dat het programma het eind heeft gehaald.
+**d.** (I) Een `assert` die klopt, laat niets zien. Niets betekent hier: alle beweringen waren waar. Zet onderaan een `print`, dan zie je dat het programma het eind heeft gehaald.
 
 Veelgemaakte fouten: bij a denken dat alle vier de asserts worden uitgevoerd en je een lijstje krijgt; `assert verzendkosten(20) = 0` met één `=` (dat is een syntaxfout).
 
 ## Opdracht 4
 
-**a en b.**
+**a en b.** (T2)
 
 | | soort | invoer | verwacht | gekregen |
 | --- | --- | --- | --- | --- |
@@ -110,9 +110,9 @@ Bij rij 3 valt één 4 af: (4 + 9) / 2 = 6,5. Wie 9.0 verwacht, laat beide viere
 
 Het gaat mis bij rij 6: een uitvoeringsfout. `len(cijfers) - 1` is 0.
 
-**c.** De eis zegt er niets over. Als het enige cijfer niet meetelt, blijft er niets over om een gemiddelde van te nemen. De test heeft een gat in de eis gevonden. Goede voorstellen: "bij één cijfer is dat cijfer het eindcijfer", of "de functie werkt alleen voor twee of meer cijfers en geeft anders -1". Daarna pas de functie aan de eis aan, met een `if` bovenaan.
+**c.** (I) De eis zegt er niets over. Als het enige cijfer niet meetelt, blijft er niets over om een gemiddelde van te nemen. De test heeft een gat in de eis gevonden. Goede voorstellen: "bij één cijfer is dat cijfer het eindcijfer", of "de functie werkt alleen voor twee of meer cijfers en geeft anders -1". Daarna pas de functie aan de eis aan, met een `if` bovenaan.
 
-**d.**
+**d.** (T2)
 
 ```python
 assert eindcijfer([6, 4, 8]) == 7.0
@@ -120,11 +120,11 @@ assert eindcijfer([4, 4, 9]) == 6.5
 assert eindcijfer([6, 8]) == 8.0
 ```
 
-**e.** De lege lijst `[]`. Dan stopt de functie al op regel 2 met `IndexError: list index out of range`: er is geen eerste cijfer.
+**e.** (I) De lege lijst `[]`. Dan stopt de functie al op regel 2 met `IndexError: list index out of range`: er is geen eerste cijfer.
 
 ## Opdracht 5
 
-**a en b.**
+**a en b.** (T2)
 
 | | soort | invoer | verwacht | gekregen |
 | --- | --- | --- | --- | --- |
@@ -147,9 +147,9 @@ assert lees_leeftijd("12.5") == -1
 
 Alle zes kloppen. Een minteken en een punt zijn geen cijfers, dus `isdigit()` geeft bij rij 5 en 6 `False`.
 
-**c.** Volgens de eis is `" 15"` geen heel getal: er staat een spatie in. De functie geeft `-1`, dus hij doet wat de eis zegt. Een gebruiker die per ongeluk een spatie typt, vindt dat vervelend. Een goed voorstel: de eis aanpassen ("spaties voor en achter tellen niet mee") en in de functie eerst `tekst = tekst.strip()` doen (D1.18). Het punt van de opdracht: een test laat zien wat de functie doet; of dat gewenst is, staat in de eis.
+**c.** (I) Volgens de eis is `" 15"` geen heel getal: er staat een spatie in. De functie geeft `-1`, dus hij doet wat de eis zegt. Een gebruiker die per ongeluk een spatie typt, vindt dat vervelend. Een goed voorstel: de eis aanpassen ("spaties voor en achter tellen niet mee") en in de functie eerst `tekst = tekst.strip()` doen (D1.18). Het punt van de opdracht: een test laat zien wat de functie doet; of dat gewenst is, staat in de eis.
 
-**d.**
+**d.** (T2)
 
 ```python
 leeftijd = lees_leeftijd(input("Hoe oud ben je? "))
@@ -163,9 +163,9 @@ Dit is wat D1.3 beloofde: een programma dat de invoer controleert en het opnieuw
 
 ## Opdracht 6
 
-**a.** De eerste bewering is waar. De tweede niet: het programma stopt met een `AssertionError` op regel 5. `print(gemiddelde(0.1, 0.2))` laat `0.15000000000000002` zien. De functie is goed; de test vergelijkt een kommagetal te precies. Met `assert round(gemiddelde(0.1, 0.2), 2) == 0.15` slaagt de test.
+**a.** (I) De eerste bewering is waar. De tweede niet: het programma stopt met een `AssertionError` op regel 5. `print(gemiddelde(0.1, 0.2))` laat `0.15000000000000002` zien. De functie is goed; de test vergelijkt een kommagetal te precies. Met `assert round(gemiddelde(0.1, 0.2), 2) == 0.15` slaagt de test.
 
-**b.** Eigen werk. Let bij het nabespreken op: komt verwacht uit de eis, en zit er bij elke grens een paar?
+**b.** (T2) Eigen werk. Let bij het nabespreken op: komt verwacht uit de eis, en zit er bij elke grens een paar?
 
 ## Controlevragen op de slides
 
@@ -207,8 +207,6 @@ De drie versies van `oordeel` in de demo:
 
 ## Exit-ticket
 
-1. Bijvoorbeeld: gewoon 150 (of 90); randgevallen 120 en 119.
-2. 150 geeft `True`, 120 geeft `True` ("120 cm of langer"), 119 geeft `False`. Dat volgt uit de eis.
-3. `assert mag_erin(120) == True` of `assert mag_erin(119) == False`.
-
-Veelgemaakte fouten: twee randgevallen aan dezelfde kant (120 en 121); 120 een gewoon geval noemen; bij 120 `False` verwachten ("langer dan 120"); een assert met één `=`; `assert mag_erin(120) == "True"` met aanhalingstekens (dat is tekst, geen `True`).
+1. (T1, doel 1) Bijvoorbeeld: gewoon 150 (of 90); randgevallen 120 en 119. Veelgemaakte fouten: twee randgevallen aan dezelfde kant (120 en 121); 120 een gewoon geval noemen.
+2. (T1, doel 2) 150 geeft `True`, 120 geeft `True` ("120 cm of langer"), 119 geeft `False`. Dat volgt uit de eis. Veelgemaakte fout: bij 120 `False` verwachten ("langer dan 120").
+3. (T1, doel 3) `assert mag_erin(120) == True` of `assert mag_erin(119) == False`. Veelgemaakte fouten: een assert met één `=`; `assert mag_erin(120) == "True"` met aanhalingstekens (dat is tekst, geen `True`).

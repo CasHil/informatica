@@ -4,6 +4,8 @@ Namen van het tweetal: ............................................  Klas: .....
 
 Je maakt samen een persona en een scenario voor een app. Bewaar dit werkblad: je kunt het later gebruiken.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: kies een app
 
 Kies er één, of bedenk er zelf een en schrijf hem in één zin.
@@ -58,9 +60,9 @@ Controleer:
 - Er gaat iets mis of kost moeite.
 - Er staan geen schermnamen of lijsten met functies in.
 
-## Opdracht 5: drie besluiten met "want" (huiswerk)
+## Opdracht 5: drie ontwerpbesluiten met "want" (huiswerk)
 
-Schrijf drie dingen op die je app moet doen of laten. Elk besluit heeft een "want" dat naar je persona wijst. Voorbeeld voor Lars: "Direct melden, want Lars heeft haast."
+Schrijf drie dingen op die je app moet doen of laten. Elk ontwerpbesluit heeft een "want" dat naar je persona wijst. Voorbeeld voor Lars: "Direct melden, want Lars heeft haast."
 
 1. ......................................................................
 2. ......................................................................

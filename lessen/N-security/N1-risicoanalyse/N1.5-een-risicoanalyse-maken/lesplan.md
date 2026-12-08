@@ -22,13 +22,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. een risico scoren met een cijfer voor kans en een voor gevolg (1 tot 3) en het risico uitrekenen als kans maal gevolg;
-2. zorgen in een risicomatrix zetten, op volgorde van risico zetten en zijn scores met een reden verdedigen;
-3. bij een risico kiezen tussen verkleinen, vermijden, overdragen en accepteren, met een reden.
+1. een risico **scoren** met een cijfer voor kans en een voor gevolg (1 tot 3) en het risico uitrekenen als kans maal gevolg (toepassen). Je laat het zien door bij een nieuwe zorg kans, gevolg en risico op te schrijven;
+2. zorgen **rangschikken** in een risicomatrix en op volgorde van risico, en je scores met een reden verdedigen (analyseren). Je laat het zien door drie zorgen in de volgorde van aanpakken te zetten en bij een cijfer een reden te geven;
+3. bij een risico een keuze **kiezen** uit verkleinen, vermijden, overdragen en accepteren (evalueren). Je laat het zien door bij een laag risico te zeggen welke keuze past en waarom.
 
 Waarom dit ertoe doet: een club of bedrijf heeft nooit geld voor alles. Een risicoanalyse laat zien wat je eerst aanpakt, en waarom, zodat het geen gokken is. Het is ook de basis voor de maatregelen in N2.
 
-De doelen staan op slide 7, na de ontdekking. Dat is bewust: de klas ziet eerst zelf dat de stemmen van de klas verschillen en dat twee vragen nodig zijn; de naam risico en de doelen zouden dat verklappen.
+De doelen staan op slide 7, na de ontdekking. Dat is bewust: de klas ziet eerst zelf dat de stemmen van de klas verschillen en dat twee vragen nodig zijn; de naam risico en de doelen zouden dat verklappen. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -52,7 +52,9 @@ De doelen staan op slide 7, na de ontdekking. Dat is bewust: de klas ziet eerst 
 | 0:45 | 4 | Afsluiting | 17 | Exit-ticket | Vult briefje in |
 | 0:49 | 1 | Vooruitblik | 18 | Slotvraag: hoe maak je een risico kleiner? | Luistert |
 
-Tijdsom: 3 + 3 + 4 + 3 + 1 + 1 + 2 + 2 + 1 + 5 + 1 + 3 + 1 + 4 + 11 + 4 + 1 = 50 minuten (de minuten staan in de sprekersnotities per slide).
+Totale tijd: 3 + 3 + 4 + 3 + 1 + 1 + 2 + 2 + 1 + 5 + 1 + 3 + 1 + 4 + 11 + 4 + 1 = 50 minuten (de minuten staan in de sprekersnotities per slide).
+
+Het langste stuk uitleg achter elkaar is 5 minuten: het voordoen op slide 11, waarin de klas bij elke klik meezegt.
 
 **Loopt de les uit:** slide 9 (de som) vervalt: de rijen staan in het kader van slide 5 klik 3 en op het werkblad. Het zelfstandig werken wordt 8 minuten: havo doet opdracht 3a en 4a (zorg A tot en met C, zoals anders ook), vwo opdracht 3a en 5a. Het exit-ticket gaat nooit weg.
 
@@ -62,6 +64,7 @@ Tijdsom: 3 + 3 + 4 + 3 + 1 + 1 + 2 + 2 + 1 + 5 + 1 + 3 + 1 + 4 + 11 + 4 + 1 = 50
 
 - Goed antwoord: C, ongeveer 64% (1 min 0,95^20 = 0,64, N1.4).
 - Wie A kiest, denkt dat de kans niet groeit met de groep. Wie B kiest, schat zonder te rekenen. Wie D kiest, telt 5% twintig keer op (100%): de kans groeit, maar je mag kansen niet zomaar optellen.
+- Ophaalvraag uit een eerdere unit (E2.3), mondeling, direct na controle 1: "Noem een maatregel tegen het kwijtraken van gegevens." Een back-up. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Die maatregelen heb ik straks nodig bij de keuzes op slide 13. Noemt iemand iets anders (bijvoorbeeld een wachtwoord), dan vraag ik waartegen dat helpt.
 - Overgang: "Dat was de kans. Vandaag zetten we hem naast iets anders, en kiezen we wat we eerst aanpakken."
 
 ## Uitleg in kleine stappen
@@ -81,6 +84,10 @@ Elke stap brengt één nieuw idee. Tussen de stappen doet de leerling iets.
 2. Slide 4, 4 minuten: in tweetallen geven ze elke zorg twee cijfers: hoe vaak (1 zelden, 2 soms, 3 vaak) en hoe erg (1 klein, 2 middel, 3 groot), met een reden (werkblad opdracht 1a). Ik loop rond. Goede vragen: "Waarom 3 en geen 2?", "Hoeveel mensen raakt het?" Verschillen met de buur zijn goed: ze schrijven beide op.
 3. Slide 5, 3 minuten: `RisicoMatrix`. Eerst voorspellen, dan klikken. Klik 1: de bolletjes naar de kolom van hun kans. Klik 2: ook het gevolg: het raster. Klik 3: de vakjes krijgen kleur en getal. Klik 4: de lijst op volgorde van risico. Ik zeg: "Dit zijn mijn cijfers. Jullie cijfers mogen anders zijn, als er een reden bij staat." Een leerling zegt de ontdekking: "Een zorg met een grote kans en een klein gevolg is iets anders dan een kleine kans met een groot gevolg."
 
+**Wat de klas let op bij de matrix (slide 5).** De klas voorspelt bij elke klik waar een zorg komt en let op wat er met de volgorde van hun stemmen gebeurt. Na klik 4 verklaart een leerling waarom een zorg met een grote kans en een klein gevolg lager staat dan een zorg met een kleine kans en een groot gevolg. Bij de rijen van slide 9 voorspelt de klas de uitkomst en verklaart een leerling waarom rij 3 en 4 hetzelfde getal geven en toch verschillen.
+
+**Verbinding:** op slide 5 klik 4 zet ik de lijst op volgorde naast de stemmen van slide 3 (twee weergaven van dezelfde zes zorgen), en bij klik 2 van slide 11 haal ik de som van N1.4 terug voor de kans van zorg E.
+
 Ik zeg tot slide 6 niet "risico" of "kans maal gevolg". Vragen die helpen: "Wat is het verschil tussen C en F?" (C is zeldzaam maar erg, F is bijna zeker maar klein.)
 
 ## Voordoen (hardop denken)
@@ -99,7 +106,7 @@ Vanaf klik 3 laat ik de klas de vraag voor de volgende klik zeggen. Ik zeg erbij
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vijf controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Na elke vraag wacht ik minstens drie seconden. Bij een mondelinge vraag kies ik de leerling met een naamstokje en laat ik een goed antwoord door een tweede leerling in eigen woorden herhalen. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom, een andere uitleg en een extra opgave; pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -124,18 +131,29 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 16, 11 minuten.** Alleen starten als controle 4 en 5 goed gingen. Anders opdracht 2b eerst klassikaal en het zelfstandig werken inkorten tot 8 minuten (zie boven). Geen computer in de les; een rekenmachine mag.
+**Slide 16, 11 minuten.** Begin pas als controle 4 en 5 goed gingen. Gingen ze niet goed, doe dan eerst opdracht 2b klassikaal en kort het zelfstandig werken in tot 8 minuten (zie boven). Geen computer in de les; een rekenmachine mag.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 3a en 3b | Drie nieuwe zorgen (H, I, J) scoren met reden en de eerste kiezen | in de les | in de les | 5 (vwo 4) |
-| 4a (A tot en met C) en 4b | Bij drie zorgen een keuze (verkleinen, vermijden, overdragen of accepteren) en een reden; zeggen waar accepteren verdedigbaar is | in de les | huiswerk | 5 |
-| 4a (D tot en met F) | Dezelfde keuze bij de overige drie zorgen | huiswerk | huiswerk | 3 |
-| 5a en 5b | In euro's: verwachte schade en wat een maatregel oplevert | niet | in de les | 6 |
-| 3c | Alle tien zorgen in één lijst, bij gelijk risico kiezen | huiswerk | huiswerk | 5 |
-| 4c | Verzekering of versleutelen | huiswerk | niet | 3 |
-| 5c en 5d | Waarom de premie hoger mag zijn dan de verwachte schade; wat de som niet laat zien | niet | huiswerk | 4 |
-| 6 | Python: risico en klasse met een lijst van dictionaries | huiswerk | huiswerk | 15 |
+De instructie telt mee in de elf minuten en staat ook op de slide:
+
+- Wat: havo opdracht 3, 4a (A tot en met C) en 4b; vwo opdracht 3a, 3b en 5. Vond je opdracht 3 lastig, begin dan met 3a.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: elf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 6 of 3c.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 3a en 3b | vastzetting | Drie nieuwe zorgen (H, I, J) scoren met reden en de eerste kiezen | in de les | in de les | 5 (vwo 4) |
+| 4a (A tot en met C) en 4b | verdieping | Bij drie zorgen een keuze (verkleinen, vermijden, overdragen of accepteren) en een reden; zeggen waar accepteren verdedigbaar is | in de les | huiswerk | 5 |
+| 4a (D tot en met F) | verdieping | Dezelfde keuze bij de overige drie zorgen | huiswerk | huiswerk | 3 |
+| 5a en 5b | verdieping | In euro's: verwachte schade en wat een maatregel oplevert | niet | in de les | 6 |
+| 3c | synthese | Alle tien zorgen in één lijst, bij gelijk risico kiezen | huiswerk | huiswerk | 5 |
+| 4c | verdieping | Verzekering of versleutelen | huiswerk | niet | 3 |
+| 5c en 5d | synthese | Waarom de premie hoger mag zijn dan de verwachte schade; wat de som niet laat zien | niet | huiswerk | 4 |
+| 6 | synthese | Python: risico en klasse met een lijst van dictionaries | huiswerk | huiswerk | 15 |
+
+Wie bij controle 4 of 5 onder de balk zat, werkt de eerste minuten met mij aan opdracht 2b, de makkelijkste, en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 3 vraag ik "Welke vraag stel je jezelf eerst: hoe vaak of hoe erg?", bij 4 en 5 "Hoe controleer je dat?".
 
 Opstarten (werkblad pakken, rekenmachine): 1 minuut. Havo: 1 + 5 + 5 = 11 (4a alleen A tot en met C). Vwo: 1 + 4 (3a en 3b) + 6 (5a en 5b) = 11.
 
@@ -150,7 +168,7 @@ Opstarten (werkblad pakken, rekenmachine): 1 minuut. Havo: 1 + 5 + 5 = 11 (4a al
 3. Waarom accepteer je soms een risico? (doel 3; het risico is laag of de maatregel kost meer dan de schade; je kiest het bewust, met een reden)
 4. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 2 en 3. Bij veel fouten bij vraag 2 begin ik N2.1 met één voorbeeld van een matrix.
+Na de les noteer ik per vraag het percentage: vraag 1 goed … %, fout … % (5, 8 of 9); vraag 2 goed … %, fout … % (A, B, C of B, C, A); vraag 3 goed … %, fout … %. Is minder dan 80% goed bij vraag 1 of 2, dan reken ik aan het begin van de volgende les, voordat N2.1 begint, één voorbeeld op het bord uit (kans maal gevolg, daarna de volgorde). Is minder dan 80% goed bij vraag 3, dan laat ik een wisbordvraag over de vier keuzes vooraf gaan.
 
 **Slide 18** is de vooruitblik: een van de risico's op de lijst van een club is dat iemand meeleest. Versleuteling is een maatregel daarvoor. De volgende les (N2.1) kijkt hoe goed je met één sleutel kunt versleutelen, en wanneer dat misgaat.
 
@@ -163,20 +181,29 @@ Na de les sorteer ik de briefjes op vraag 2 en 3. Bij veel fouten bij vraag 2 be
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een zorg is erger naarmate het gevolg groter is | Stemmen op C of A; "C is het ergst" | De matrix van slide 5: C heeft maar kans 1; risico is kans maal gevolg |
-| Bij kans en gevolg tel je op | Moment 2, antwoord A (5) | De matrix: een zorg is pas hoog als beide hoog zijn; opgeteld zou 1 en 3 hetzelfde zijn als 2 en 2 |
-| Een score is een meting | "Welk cijfer is goed?" | Een score is een onderbouwde schatting; de reden telt, en twee stappen verschil betekent een andere aanname |
-| Elk risico moet worden verkleind | Slide 14, antwoord A of D | Slide 13: accepteren is een keuze met een reden |
-| Een risico met kleine kans mag je negeren | Zorg C: "dat gebeurt toch nooit" | C: kans 1 maar gevolg 3: midden, en een back-up is goedkoop |
-| Verwachte schade is wat je betaalt | Opdracht 5c: "dan is de premie te duur" | De som is een gemiddelde over veel jaren; de club heeft maar één brand om te overleven |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Kans | kans | Hoe vaak iets in de club gebeurt, van 1 (zelden) tot 3 (vaak) | Een nepbericht komt meerdere keren per jaar: kans 3 | Het percentage van één persoon uit N1.4 |
+| Gevolg | gevolg | Hoe erg het is als het gebeurt, van 1 (klein) tot 3 (groot) | Namen van kinderen bloot: gevolg 3 | Hoe duur de maatregel is |
+| Risico | risico | Kans maal gevolg, met de klasse laag, midden of hoog | Kans 2 en gevolg 3 is 6: hoog | Kans en gevolg opgeteld |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een zorg is erger naarmate het gevolg groter is | Stemmen op C of A; "C is het ergst" | Eerst de stemmen laten zien (slide 3) en pas daarna de twee vragen | De matrix van slide 5: C heeft maar kans 1; risico is kans maal gevolg | Hypothese |
+| Bij kans en gevolg tel je op | Moment 2, antwoord A (5) | Slide 9 eerst laten voorspellen | De matrix: een zorg is pas hoog als beide hoog zijn; opgeteld zou 1 en 3 hetzelfde zijn als 2 en 2 | Hypothese |
+| Een score is een meting | "Welk cijfer is goed?" | Bij elk cijfer om een reden vragen (opdracht 1) | Een score is een onderbouwde schatting; de reden telt, en twee stappen verschil betekent een andere aanname | Hypothese |
+| Elk risico moet worden verkleind | Slide 14, antwoord A of D | Op slide 13 accepteren als vierde keuze noemen | Slide 13: accepteren is een keuze met een reden | Hypothese |
+| Een risico met kleine kans mag je negeren | Zorg C: "dat gebeurt toch nooit" | Rij 3 van slide 9 laten voorspellen | C: kans 1 maar gevolg 3: midden, en een back-up is goedkoop | Hypothese |
+| Verwachte schade is wat je betaalt | Opdracht 5c: "dan is de premie te duur" | Zeggen dat de som een gemiddelde over veel jaren is | De som is een gemiddelde over veel jaren; de club heeft maar één brand om te overleven | Hypothese |
+
+Het exit-ticket toetst de eerste, tweede en vierde rij (vraag 1, 2 en 3).
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- N1.5` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachines.
+- Wisbordjes en stiften (doel: controle van begrip, iedereen antwoordt), briefjes voor het exit-ticket, rekenmachines (doel 1).
+- `RisicoMatrix` (slide 5) dient doel 2, `Schaal` (slide 8) en `Voorspel` (slide 9) doel 1, `Vier` (slide 13) doel 3.
 - Computer met Python 3 voor opdracht 6 (thuis); in de les is geen computer nodig.
 - Slide 5, 8, 11 en 13 zijn kliksgestuurd en dus terug te klikken: elk beeld hangt alleen van het kliknummer af. Slide 3 toont de matrix niet (vaste fase).
 - Alle zorgen, bedragen en kansen zijn verzonnen rekenvoorbeelden (de zwemclub, het jaarbudget van 10.000 euro, de bedragen in opdracht 5). Geen echte organisatie. De ankers van de schaal (minder dan eens per jaar, ongeveer eens per jaar, vaker dan eens per jaar) zijn een afspraak voor een kleine club; een andere organisatie kiest andere ankers. Normen voor risicoanalyse in de praktijk (bijvoorbeeld voor informatiebeveiliging bij overheden en bedrijven) bestaan, maar komen hier niet in voor; nakijken als je ze in de les wilt noemen.

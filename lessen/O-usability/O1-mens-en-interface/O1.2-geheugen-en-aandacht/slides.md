@@ -31,6 +31,7 @@ VOORKENNIS (0:00 tot 0:04). CONTROLE 1. Ophalen uit O1.1: één kenmerk valt op,
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: B (grootte is één kenmerk). A en D zijn combinaties van kleur en vorm. C: een spiegelbeeld moet je zoeken.
 Wie A of D kiest: terug naar het spel van vorige les. Vraag door: "Wat doet je oog bij een combinatie?" (zoeken, sprong na sprong).
+Tweede vraag, mondeling, uit F1.2: "Regel 6 zegt: laat herkennen, niet onthouden. Wat betekent dat in een formulier?" (kiezen uit wat je ziet, niet typen uit je hoofd). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. De reden komt op slide 9.
 Brug: "Je ogen hebben iets gezien. Wat doet je brein ermee? Dat testen we nu."
 -->
 
@@ -69,16 +70,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen hoeveel brokken je kunt onthouden
-- Herinneren en herkennen uit elkaar houden
-- Uitleggen waarom meldingen je taak storen
+- Brokken tellen in een rij tekens
+- Bij een ontwerp herkennen of herinneren kiezen
+- Uitleggen waarom een melding je taak stoort
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). De doelen komen bewust na het geheugenspel: de klas heeft zelf gemerkt dat brokken ertoe doen.
 Waarom dit ertoe doet: een gebruiker heeft maar weinig ruimte in het hoofd. Een ontwerper die dat weet, laat het scherm het onthouden, niet de gebruiker.
-Het zijn de modellen van vandaag: het werkgeheugen en de aandacht, twee cognitieve modellen.
+Per doel staan het werkwoord en het criterium op de slide. Het zijn de modellen van vandaag: het werkgeheugen en de aandacht, twee cognitieve modellen.
 -->
 
 ---
@@ -134,7 +135,7 @@ build: words
 
 <!--
 UITLEG stap 2 (0:21 tot 0:22). Naam voor het verschil: herinneren (je haalt het uit je hoofd) en herkennen (je ziet het en weet dat je het kent).
-Dit is regel 6 van Nielsen op de vuistregelkaart van F1.2: "Laat herkennen, niet onthouden". Nu weet je waarom de regel klopt: herkennen kost geen vakje werkgeheugen.
+Verbinding: dit is regel 6 van Nielsen op de vuistregelkaart van F1.2, de regel krijgt nu zijn reden: "Laat herkennen, niet onthouden". Nu weet je waarom de regel klopt: herkennen kost geen vakje werkgeheugen.
 Voorbeelden: een menu met woorden (herkennen), een opdrachtregel waar je commando's moet typen (herinneren), zoeksuggesties.
 -->
 
@@ -181,7 +182,7 @@ Je aandacht kan maar één ding tegelijk sturen.
 
 <!--
 UITLEG stap 3 (0:26 tot 0:27). Naam: aandacht. Je aandacht is beperkt en gaat naar wat opvalt of wat je automatisch doet (lezen).
-Koppel aan vorige les: beweging en kleur trekken je blik. Vandaag: ze trekken ook je aandacht weg van je taak.
+Verbinding: koppel aan vorige les (O1.1): beweging en kleur trekken je blik. Vandaag: ze trekken ook je aandacht weg van je taak.
 Voorbeeld uit een interface: een melding die verschijnt terwijl je een formulier invult.
 Bewust niet: soorten aandacht (verdeeld, selectief).
 -->
@@ -216,7 +217,7 @@ Klik 2: "Ik maak er twee groepen van: 483 en 917. Dat zijn twee brokken. Er pass
 Klik 3: "Ik moet ook weten bij welke winkel en voor welk bedrag. Dat zijn nog twee. Nu is het vol."
 Klik 4: "Er komt een melding binnen. Die neemt een vakje, dus de eerste groep valt eruit. Ik ben de code kwijt."
 Klik 5: "Zo kan het ook: de app vult de code zelf in. Niets onthouden, niets kwijt. Dit is regel 6 in de praktijk: laat herkennen, niet onthouden."
-Zeg erbij: 483 917 is een verzonnen code.
+Zeg erbij: 483 917 is een verzonnen code. Voor klik 2 vraag ik: "Hoeveel vakjes houd ik over?" De klas let op welke vakjes vol raken; bij klik 4 verklaart een leerling (naamstokje) waarom de code eruit valt.
 -->
 
 ---
@@ -244,17 +245,24 @@ Minder dan 80% goed: nog één stroom op het bord, bijvoorbeeld een bezorgtijd.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Begin met opdracht 1
-- Havo: opdracht 2 en 3a
-- Vwo: opdracht 2a en 5
-- Klaar? Opdracht 6
+- Havo: opdracht 1, 2, 3a
+- Vwo: opdracht 1, 2a, 5
+- Alleen. Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:46). Alleen starten als controle 2 tot en met 5 goed gingen.
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 2 tot en met 5 goed gingen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Havo: opdracht 1 (3 minuten), 2 (4) en 3a (2). Vwo: opdracht 1 (2 minuten), 2a (3) en 5 (4).
-Ik loop eerst langs wie bij de wisbordjes twijfelde. Huiswerk: 2b, de rest van 3 en 4. Opdracht 6 is extra.
+Ik loop eerst langs wie bij de wisbordjes twijfelde. Wie bij controle 2 tot en met 5 fout had, werkt eerst met mij aan opdracht 1. Daarna vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Huiswerk: 2b, de rest van 3 en 4. Opdracht 6 is extra.
 -->
 
 ---
@@ -269,7 +277,7 @@ Ik loop eerst langs wie bij de wisbordjes twijfelde. Huiswerk: 2b, de rest van 3
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 (doel 1): ongeveer vier. 2 (doel 2): bijvoorbeeld een menu met woorden (herkennen) en een opdrachtregel of een code onthouden (herinneren). 3 (doel 3): aandacht is beperkt en een melding trekt die weg van de taak.
-Ik sorteer de briefjes na de les op vraag 1: dat bepaalt of ik O1.3 begin met één voorbeeld extra.
+Na de les noteer ik per antwoord het percentage goed en fout. Is minder dan 80% goed bij vraag 1, dan begin ik de volgende les met één extra opgave over brokken tellen op het bord.
 -->
 
 ---

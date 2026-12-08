@@ -32,6 +32,7 @@ VOORKENNIS (0:00 tot 0:04). Ophalen uit B1.2.
 Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Wie B kiest, denkt aan het gemiddelde geval: benoem het verschil.
 Vervolgvraag mondeling: "En als de lijst tien keer zo lang wordt?" (tien keer zoveel).
+Tweede vraag mondeling, uit D1.13: "Welke index heeft het eerste element van een lijst?" (nul). Ik heb dat straks nodig bij laag = 0.
 -->
 
 ---
@@ -61,7 +62,7 @@ ONTDEKKEN (0:07 tot 0:12). Bedien deze slide in het venster dat de klas ziet.
 De rij is gesorteerd, van klein naar groot. De klas zegt welk vakje open moet.
 Ronde 1: laat ze vrij kiezen. Ronde 2 (Nieuwe ronde): zet "Toon wat wegvalt" aan en vraag "Kan het met minder?"
 Vraag door: "Waarom dat vakje?" "Wat weet je nu over alles links ervan?"
-Daarna "Speel lineair af" en "Speel binair af" op dezelfde rij: laat het verschil in de teller zien.
+Voor het afspelen voorspelt de klas hoeveel vakjes lineair en binair openen. Daarna "Speel lineair af" en "Speel binair af" op dezelfde rij: laat het verschil in de teller zien.
 Voor ik naar de volgende slide ga: een leerling zegt de strategie in eigen woorden.
 -->
 
@@ -84,14 +85,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Binair zoeken stap voor stap uitvoeren
-- Uitleggen waarom de lijst gesorteerd moet zijn
-- Het grootste aantal vergelijkingen voorspellen
+- Uitvoeren: laag, hoog en midden noteren
+- Uitleggen waarom sorteren moet, in twee zinnen
+- Vergelijkingen voorspellen voor elke lijstlengte
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). De doelen komen bewust na het spel: de leerlingen hebben het idee dan al zelf gevonden.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: elke zoekfunctie in een app, database of zoekmachine leunt op dit idee.
 -->
 
@@ -144,7 +146,7 @@ clicks: 8
 VOORDOEN, hardop denken (0:16 tot 0:22). Eén klik per denkstap, ik lees mijn gedachte voor en vul aan.
 Zeg steeds dezelfde drie zinnen: "Waar is het midden?" "Wat staat daar?" "Welke helft valt af?"
 Benoem dat midden zelf ook afvalt (laag = midden + 1). Delen en naar beneden afronden komt terug op de volgende slide.
-Bij klik 8: vier vergelijkingen voor vijftien elementen. Lineair waren het er negen geweest (37 staat op plek 8).
+Bij klik 8: vier vergelijkingen voor vijftien elementen. Lineair waren het er negen geweest (37 staat op plek 8): dat is het contrast met B1.2.
 -->
 
 ---
@@ -198,7 +200,7 @@ def binair_zoeken(lijst, doel):
 ```
 
 <!--
-UITLEG stap 2 (0:25 tot 0:29). Elke regel hoort bij een zin die ik net hardop zei. Per klik wijs ik terug naar de wijzers.
+UITLEG stap 2 (0:25 tot 0:29). Elke regel hoort bij een zin die ik net hardop zei. Per klik laat ik een leerling de zin van slide 8 aanwijzen en zeg ik de waarden van laag, hoog en midden hardop. Wie afhaakt, ziet eerst de wijzers van slide 8 terug.
 Eén ding is nieuw, bij de laatste klik: wat als het getal er niet in zit? Dat doe ik voor op het bord.
 Rij 3 7 11 14 19 23 28, ik zoek 20. Midden 3: 14, te klein, laag = 4. Midden 5: 23, te groot, hoog = 4. Midden 4: 19, te klein, laag = 5.
 "Nu is laag 5 en hoog 4. Laag is hoog voorbijgelopen: er is geen vakje meer over. Dus 20 zit er niet in, en de functie geeft -1 terug."
@@ -234,10 +236,10 @@ Minder dan 80% goed: opdracht 1b samen doen.
 <Halveren />
 
 <!--
-UITLEG stap 3 (0:34 tot 0:36). Bedien deze slide in het venster dat de klas ziet. Eerst voorspellen, dan klikken.
+UITLEG stap 3 (0:34 tot 0:36). Bedien deze slide in het venster dat de klas ziet. Eerst voorspellen op het wisbordje, dan klikken. Zeg waarop de klas let: het aantal balken.
 Elke balk is wat er nog over is als ik in het midden kijk. Het aantal balken is het aantal vergelijkingen.
 "De lijst is 1000 lang. Hoeveel vergelijkingen?" Laat ze gokken, klik dan 1000. Daarna 1 miljoen. 8 miljard (alle mensen op aarde) alleen als er tijd is.
-Havo: tel hoe vaak je kunt halveren tot er één over is, plus die laatste. Vwo: dat is ⌊log₂ n⌋ + 1.
+Een leerling verklaart waarom het er zo weinig zijn. Havo: tel hoe vaak je kunt halveren tot er één over is, plus die laatste. Vwo: dat is ⌊log₂ n⌋ + 1.
 -->
 
 ---
@@ -258,16 +260,24 @@ Wie B kiest, ziet dat het weinig is, maar koppelt verdubbelen nog niet aan één
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2 en 3, dan 4a en 4b
-- Vwo: opdracht 3, 4b en 5
-- Vond je 1a lastig? Begin met 1b
+- Havo: 2, 3, 4a, 4b
+- Vwo: 3, 4b, 5
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Lastig? Begin met 1b. Klaar? Opdracht 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:46). Alleen starten als controle 4 en 5 goed gingen.
-Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
-Opdracht 4c is huiswerk (computer nodig). Klaar? Opdracht 6.
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 4 en 5 goed gingen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 1b. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Opdracht 4c is huiswerk (computer nodig).
 -->
 
 ---
@@ -280,7 +290,7 @@ Opdracht 4c is huiswerk (computer nodig). Klaar? Opdracht 6.
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
-Antwoord op vraag 2: 7 (100, 50, 25, 12, 6, 3, 1). Ik sorteer de briefjes na de les op vraag 2: dat bepaalt de start van B1.4.
+Antwoord op vraag 2: 7 (100, 50, 25, 12, 6, 3, 1). Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begint B1.4 met een extra halveeropgave.
 -->
 
 ---

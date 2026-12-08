@@ -2,11 +2,13 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Alle gemeenten, personen en bedragen op dit werkblad zijn verzonnen, behalve opdracht 3.
 
 De regel van Gemeente Dorpsveld (kamerhuursubsidie): 10 punten per verhuizing in twee jaar, 20 punten bij wisselend inkomen, 25 punten in wijk Zuid, 15 punten bij een eerder verbeterde fout. Vanaf 50 punten volgt extra controle.
 
-De vier vragen die een brief moet beantwoorden: **Wie besliste? Welke feiten telden? Hoe zwaar? Wat kan ik doen?**
+De vier vragen die een brief moet beantwoorden (de vier briefvragen): **Wie besliste? Welke feiten telden? Hoe zwaar? Wat kan ik doen?**
 
 ## Opdracht 1: wie beslist echt?
 
@@ -59,13 +61,13 @@ for ronde in range(1, 6):
     print(ronde, round(aandeel * 100, 1))
 ```
 
-**a.** Voorspel: wordt het aandeel van Zuid in de vondsten na vijf rondes groter, kleiner of gelijk aan de start? Wat is het aandeel aan de start (rond af op één decimaal)?
+**a.** (traceren) Voorspel: wordt het aandeel van Zuid in de vondsten na vijf rondes groter, kleiner of gelijk aan de start? Wat is het aandeel aan de start (rond af op één decimaal)?
 
-**b.** Voer uit en schrijf de uitvoer op.
+**b.** (traceren) Voer uit en schrijf de uitvoer op.
 
-**c.** Verander `70` en `30` in `50` en `50`. Wat gebeurt er met het aandeel? Wat zegt dit over hoe controles verdeeld moeten worden?
+**c.** (uitleggen) Verander `70` en `30` in `50` en `50`. Wat gebeurt er met het aandeel? Wat zegt dit over hoe controles verdeeld moeten worden?
 
-**d.** Waarom ziet het systeem zelf niet dat het zichzelf bevestigt?
+**d.** (uitleggen) Waarom ziet het systeem zelf niet dat het zichzelf bevestigt?
 
 ## Opdracht 5: eisen stellen (verdieping)
 

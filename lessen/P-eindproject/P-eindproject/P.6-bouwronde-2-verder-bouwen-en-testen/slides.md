@@ -31,6 +31,7 @@ VOORKENNIS (0:00 tot 0:02). Ophalen uit D1.23 en D2.3.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is C: het gekste geval, een speler die nog niets heeft meegemaakt. Wie A, B of D kiest, ziet een randgeval als "een andere invoer". Dat zijn gewone gevallen; D is een rand van de schaal (alles), maar daar gaat niets mis.
 Vervolgvraag: "Wat doet percentage hier?" Delen door nul. Dat vinden we zo.
+Tweede vraag mondeling, uit D2.2: "Je programma geeft een fout. Wat is de eerste stap van het debuggen?" (naspelen). Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 -->
 
 ---
@@ -58,7 +59,7 @@ clicks: 3
 <Eistest />
 
 <!--
-ONTDEKKEN (0:05 tot 0:08). Dit zijn vier criteria van M1, de eis die de kern uit P.5 al bouwt. CONTROLE 1, zonder norm: voorspelling. Voor klik 1: "Hoeveel van deze vier criteria hebben nu een test? Schrijf het aantal op je bordje." Bordjes omhoog.
+ONTDEKKEN (0:05 tot 0:08). Dit zijn vier criteria van M1, de eis die de kern uit P.5 al bouwt. CONTROLE 1, zonder norm: voorspelling. De klas let op welke criteria al een test hebben en welke test rood gaat. Een leerling verklaart na klik 3 het verschil in eigen woorden. Voor klik 1: "Hoeveel van deze vier criteria hebben nu een test? Schrijf het aantal op je bordje." Bordjes omhoog.
 Klik 1: twee. In P.5 schreef de groep alleen de tests voor Mila en Joep. Van de andere twee weet je het niet.
 Klik 2: voor elk criterium een test, nog niet uitgevoerd. Voorspel: welke gaat rood? Bordjes omhoog (Finn is een gokje: de kern deed het nog niet).
 (M2 en M3 staan hier niet: die zijn nog niet gebouwd. Hun test schrijf je straks in deel 2, vóór de code.)
@@ -86,14 +87,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Bij elk criterium een test opschrijven
-- Een rode test herstellen (D2.2)
-- Een bug als kaart noteren
+- Opschrijven: een test bij elk criterium
+- Herstellen: een rode test, dan alle tests
+- Noteren: een bug als kaart met eigenaar
 
 </Stagger>
 
 <!--
 DOELEN (0:09 tot 0:10).
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: in P.7 laat je een demo zien aan een andere groep. Wat niet getest is, gaat daar stuk. Een bug op het bord is een bug die iemand oplost; een bug in je hoofd verdwijnt pas als de gebruiker hem vindt.
 -->
 
@@ -157,7 +159,7 @@ def toon_percentages(spelers):
 <Vangnet :standen="standen" :maat="15" kolommen="minmax(0, 2.1fr) minmax(0, 1fr)" />
 
 <!--
-UITLEG stap 1 en VOORDOEN (0:10 tot 0:14). Eén nieuw idee: een rode test is een melding die je met de vijf stappen van D2.2 oplost, en daarna draai je ALLE tests opnieuw. Eerst de test, dan de repareer-ronde.
+UITLEG stap 1 en VOORDOEN (0:10 tot 0:14). Voor elke klik voorspelt de klas wat er verandert. Ze letten op welke test groen wordt en wat het scherm toont. Bij klik 2 verklaart een leerling waarom ik alle tests uitvoer. Ik loop de code regel voor regel na en zeg de waarden hardop. Eén nieuw idee: een rode test is een melding die je met de vijf stappen van D2.2 oplost, en daarna draai je ALLE tests opnieuw. Eerst de test, dan de repareer-ronde.
 Klik 0: "De test van Finn is rood: ZeroDivisionError. Dat is het naspelen: de fout laat zich zien. Inperken: de melding noemt regel 2 van percentage. Daar delen we door trainingen. Bij Finn is dat 0."
 Klik 1: "Vermoeden: ik deel door nul. Herstellen: eerst kijken of er trainingen zijn; zo niet, geef None terug. Mijn rode test is groen."
 Klik 2: "Opnieuw testen: niet alleen de rode test. Ik voer alle tests uit. Het scherm doet nu Finn None%: dat is de volgende bug. Ik pas het scherm aan en loop alles opnieuw. Eén fix kan een ander onderdeel raken."
@@ -233,10 +235,17 @@ Minder dan 80% goed: slide 10 terug en samen de drie delen invullen voor een bug
 3. Alles uitvoeren: wat is rood?
 4. Rode test? Bugkaart of repareren
 
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Vast? Hulpkaart, dan buur, dan ik.
+
+</div>
+
 <Timer :minuten="12" />
 
 <!--
 PRACTICUM, deel 1 (0:18 tot 0:30). Werkblad opdracht 1 tot en met 3.
+Ik zeg de zes punten: wat (opdracht 1 tot en met 3), hoe (groep en alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik loop langs de borden) en klaar (de test van de volgende eis schrijven, of bugkaarten van een andere groep lezen).
 Eerst de testtabel op het groepsblad: per criterium van de eisen die al gebouwd zijn (de kern) een test, en een test hoeft maar één criterium te dekken. Eisen die nog niet gebouwd zijn, krijgen hun test in deel 2, vóór de code. Iedereen schrijft de test voor zijn eigen eis; de testleider voert alles uit op de gedeelde versie.
 Tijden: testtabel 5 minuten, alles uitvoeren 4, één rode test herstellen 3.
 Groepen waarvan de kern uit P.5 niet af is: het afteken-punt eerst. Ik loop daar als eerste.
@@ -263,15 +272,24 @@ Wie door wil bouwen: begin met de volgende moet-eis door alle onderdelen, met zi
 
 # Deel 2: verder bouwen en repareren
 
-1. Pak de volgende moet-eis
-2. Schrijf eerst de test, dan de code
-3. Rood? Naspelen tot opnieuw testen
-4. Tests groen of bugkaart? Hand op
+1. Opdracht 4 en 5, vwo 6 thuis
+2. Eerste twee minuten: geen hulp
+3. Vast? Hulpkaart, dan buur, dan ik
+4. Klaar? Test voor de volgende eis
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Afteken-punt klaar? Hand op.
+
+</div>
 
 <Timer :minuten="14" />
 
 <!--
 PRACTICUM, deel 2 (0:32 tot 0:46). Werkblad opdracht 4 en 5.
+Ik zeg de zes punten: wat (opdracht 4 en 5, vwo 6 thuis), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik loop langs de borden en teken het afteken-punt af) en klaar (de test van de volgende eis schrijven).
+Pak de volgende moet-eis. Schrijf eerst de test, dan de code. Rood? Naspelen tot opnieuw testen. Ik vraag "Waar komt het verwachte antwoord vandaan?" en "Hoe controleer je dat?".
+Wie bij controle 2 of 3 fout had, werkt eerst met mij aan opdracht 1.
 Afteken-punt: elke gebouwde moet-eis heeft een test per criterium, de tests staan in de gedeelde versie, minstens twee moet-eisen werken en slagen voor al hun tests, en voor elke rode test staat een bugkaart. Ik voer `tests.py` uit op de gedeelde versie en stel één leerling een vraag: "Welke stap van D2.2 doe je nu?"
 Om 0:44: "Alles vastleggen, delen, bord bijwerken."
 Niet af? Een rode test met een bugkaart en een eigenaar is goed. Een kern zonder tests niet.
@@ -291,7 +309,7 @@ EXIT-TICKET (0:46 tot 0:50). Op een briefje, alleen, naam erop, inleveren bij de
 1) Het criterium erbij, en een test met invoer en verwacht. Fout: "ik test of het werkt".
 2) Alle tests opnieuw uitvoeren. Fout: alleen de rode.
 3) Wat ik deed, wat ik verwachtte, wat er gebeurde, eigenaar en ronde.
-4) Het sorteer ik na de les.
+4) Geen doel; na de les noteer ik per antwoord het percentage.
 Huiswerk: de test en functie afmaken, het bord bijwerken, de openstaande bugkaarten bekijken en de opdrachtkaart voor de demo maken (zie werkblad P.7). Ongeveer 15 tot 20 minuten (vwo met opdracht 6 erbij ongeveer 20 tot 25).
 -->
 

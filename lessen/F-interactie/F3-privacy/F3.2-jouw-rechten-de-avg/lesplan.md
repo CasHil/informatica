@@ -18,13 +18,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. bij een situatie het juiste recht uit de AVG noemen (inzage, rectificatie, vergetelheid, dataportabiliteit, bezwaar);
-2. uitleggen wat een persoonsgegeven is en wanneer een organisatie het mag gebruiken (een reden, ook wel grondslag, zoals een overeenkomst, een wet of toestemming);
-3. een inzageverzoek schrijven met de onderdelen die erin moeten.
+1. bij een situatie het juiste recht uit de AVG **noemen** (inzage, rectificatie, vergetelheid, dataportabiliteit, bezwaar) (toepassen). Je laat het zien door bij een situatie de naam van het recht op te schrijven;
+2. **uitleggen** wat een persoonsgegeven is en wanneer een organisatie het mag gebruiken (een reden, ook wel grondslag, zoals een overeenkomst, een wet of toestemming) (begrijpen). Je laat het zien door bij een voorbeeld te zeggen of het een persoonsgegeven is en welke grondslag het bedrijf heeft;
+3. een inzageverzoek **schrijven** met de onderdelen die erin moeten (creëren). Je laat het zien door een brief te schrijven met de kopie en minstens twee van de vier vragen.
 
 Waarom dit ertoe doet: iedereen laat gegevens achter. De wet geeft jou iets in handen om te vragen wat er is, het te laten verbeteren of te stoppen. Wie zijn rechten niet kent, gebruikt ze niet.
 
-De doelen komen op slide 6, na de ontdekking: de leerlingen verzinnen eerst zelf wat ze zouden willen eisen en zien dan dat het al in de wet staat.
+De doelen komen op slide 6, na de ontdekking: de leerlingen verzinnen eerst zelf wat ze zouden willen eisen en zien dan dat het al in de wet staat. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -46,6 +46,8 @@ De doelen komen op slide 6, na de ontdekking: de leerlingen verzinnen eerst zelf
 
 Tijd: 3 + 8 + 1 + 2 + 3 + 3 + 3 + 3 + 4 + 1 + 5 + 8 + 5 + 1 = 50 minuten.
 
+Het langste stuk uitleg achter elkaar is slide 14 tot en met 16 (de vier stappen, de Autoriteit Persoonsgegevens en het voordoen): 7 minuten, tussen controle 4 en controle 5, waarin de klas bij de stappen en vanaf klik 3 van de brief meezegt.
+
 Loopt de les uit: sla stap 3 over (slide 12 en 13, toestemming en de leeftijd) en laat de leerlingen de samenvatting onderaan het werkblad lezen; sla opdracht 3 over. Sla het exit-ticket nooit over. De les is vol; liever dan hollen, verschuif ik stap 3 naar huiswerk. Controle 4 vervalt dan ook.
 
 ## Voorkennis activeren
@@ -57,6 +59,8 @@ Loopt de les uit: sla stap 3 over (slide 12 en 13, toestemming en de leeftijd) e
 - Wie C kiest (een kaart), bedoelt de verzameling gegevens, niet wat je eruit afleidt.
 
 Daarna naar buiten school: "Wie heeft weleens gedacht: wat weet dat bedrijf eigenlijk van mij?" Eén of twee antwoorden.
+
+Tweede vraag, mondeling, uit F2.1 (een eerdere unit): "Bij chatten bewaart een bedrijf een kopie van je bericht. Welke van de drie vragen uit F2.1 is dat: snelheid, bereik of blijvendheid?" Goed: blijvendheid. Ik kies een leerling met een naamstokje, wacht minstens drie seconden en laat een tweede leerling het in eigen woorden herhalen. Ik zeg erbij: "Die kopie is vandaag het onderwerp: wat mag jij ermee?"
 
 ## Uitleg in kleine stappen
 
@@ -73,6 +77,10 @@ Daarna naar buiten school: "Wie heeft weleens gedacht: wat weet dat bedrijf eige
 1. Slide 3: ik leg de werkvorm uit. Per situatie schrijven jullie één zin: wat zou je willen eisen? Eerst schrijven, dan kijken.
 2. Slide 4: ik laat per klik één situatie zien. De leerlingen schrijven in de kolom "wat wil jij eisen?" (werkblad opdracht 1). Dan klik ik en de naam van het recht verschijnt, met het artikel.
 3. Slide 5: "Dit zijn rechten, vastgelegd in de AVG." Nu pas krijgt de verzameling een naam, en zeg ik: sinds 25 mei 2018 in de hele EU.
+
+Waarop de klas let: past het recht dat verschijnt bij wat ik zelf had opgeschreven? Wie een wens al goed had, zegt de naam voor ik klik. Na elke klik verklaart een leerling in eigen woorden wat dat recht doet.
+
+**Verbinding:** op slide 8 koppel ik het persoonsgegeven aan het nummer 4827 uit F3.1 (de vorige les): ook zonder naam kan het een persoonsgegeven zijn. Op slide 16 laat ik zien dat elke regel van de brief bij een stap van slide 14 hoort (van weergave naar weergave).
 
 Ik zeg tot slide 5 niets over de AVG. Vragen die helpen: "Wat wil je dat het bedrijf doet?" "Weet je welk woord daarbij hoort?"
 
@@ -92,7 +100,7 @@ Ik benoem dat de brief de vier stappen van slide 14 volgt.
 
 ## Begeleide inoefening en controle van begrip
 
-Zes controlemomenten. Elk moment: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Zes controlemomenten. Elk moment: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -124,15 +132,24 @@ Wat de foute antwoorden betekenen:
 
 **Slide 19, 8 minuten.** Alleen starten als moment 5 en 6 goed gingen. Anders eerst opdracht 4b klassikaal en het zelfstandig werken inkorten. Alleen werkblad en pen.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 4c, 4d | Bewijs, termijn en wat als er geen antwoord komt | afmaken | afmaken | 2 |
-| 2 | Persoonsgegeven of niet | in de les, alle acht | alleen de sterretjes | 4 havo, 2 vwo |
-| 3 | De reden (grondslag) | in de les | overslaan | 2 |
-| 5a, 5b | Wissen en bewaren: recht tegenover grondslag | extra | in de les | 4 |
-| 6 | Kijk bij een echte dienst | huiswerk | huiswerk | 10 |
+De instructie telt mee in de acht minuten en staat ook op de slide:
 
-Per route: havo 2 + 4 + 2 = 8 minuten, vwo 2 + 2 + 4 = 8 minuten. Huiswerk: opdracht 6 voor iedereen, ongeveer 10 minuten, niet inleveren. Havo maakt opdracht 3 af als dat niet lukte (ongeveer 2 minuten extra). Vwo maakt opdracht 5c af (ongeveer 3 minuten extra).
+- Wat: eerst opdracht 4c en 4d afmaken; daarna havo opdracht 2 en 3, vwo opdracht 2 (alleen de sterretjes) en 5a en 5b.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: acht minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee en lever niets in; opdracht 6 doe je thuis.
+- Klaar: begin alvast aan opdracht 6.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 4c, 4d | verdieping | Bewijs, termijn en wat als er geen antwoord komt | afmaken | afmaken | 2 |
+| 2 | vastzetting | Persoonsgegeven of niet | in de les, alle acht | alleen de sterretjes | 4 havo, 2 vwo |
+| 3 | vastzetting | De reden (grondslag) | in de les | overslaan | 2 |
+| 5a, 5b | verdieping | Wissen en bewaren: recht tegenover grondslag | extra | in de les | 4 |
+| 6 | verdieping | Kijk bij een echte dienst | huiswerk | huiswerk | 10 |
+
+Per route: havo 2 + 4 + 2 = 8 minuten, vwo 2 + 2 + 4 = 8 minuten. Wie bij moment 5 of 6 onder de 80% bleef, werkt de eerste minuten met mij aan opdracht 4b, de makkelijkste opdracht, en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 4 vraag ik "Wat is je volgende stap?", bij 2, 3 en 5 "Hoe controleer je dat?". Huiswerk: opdracht 6 voor iedereen, ongeveer 10 minuten, niet inleveren. Havo maakt opdracht 3 af als dat niet lukte (ongeveer 2 minuten extra). Vwo maakt opdracht 5c af (ongeveer 3 minuten extra).
 
 ## Afsluiting (exit-ticket)
 
@@ -143,32 +160,38 @@ Per route: havo 2 + 4 + 2 = 8 minuten, vwo 2 + 2 + 4 = 8 minuten. Huiswerk: opdr
 3. Noem twee onderdelen van een inzageverzoek. (doel 3)
 4. Wat snap je nog niet helemaal?
 
-Ik sorteer de briefjes na de les op vraag 2. Bij veel foute antwoorden begin ik F3.3 met één voorbeeld extra.
+Na de les noteer ik per vraag het percentage: goed … %, fout … %. Bij vraag 2 let ik op "toestemming" als enige antwoord. Is minder dan 80% goed bij vraag 2, dan begin ik F3.3 met één voorbeeld van een grondslag die geen toestemming is (de webshop die je adres gebruikt om te bezorgen).
 
 Slide 21 is de vooruitblik: mag de school je gezicht scannen? Dat is F3.3.
 
 ## Differentiatie havo/vwo
 
-- **Havo:** de rechten en de redenen toepassen op herkenbare voorbeelden (opdracht 2 en 3). De brief is de kern.
-- **Vwo:** opdracht 5 laat zien dat een recht grenzen heeft: het recht op vergetelheid botst met een wettelijke bewaarplicht. De leerling redeneert met "recht" en "grondslag", en legt uit welke delen van Noors verzoek wel en niet kunnen. Dat is een voorproef op het afwegen in F3.3.
+- **Havo:** de rechten en de redenen toepassen op herkenbare voorbeelden (opdracht 2 en 3, vastzetting). De brief is de kern (opdracht 4, synthese).
+- **Vwo:** opdracht 5 (verdieping) laat zien dat een recht grenzen heeft: het recht op vergetelheid botst met een wettelijke bewaarplicht. De leerling redeneert met "recht" en "grondslag", en legt uit welke delen van Noors verzoek wel en niet kunnen. Dat is een voorproef op het afwegen in F3.3.
 - **Sneller klaar (beide):** opdracht 6 alvast beginnen.
 - **Meer steun nodig:** opdracht 4b klassikaal; de vier vragen staan op slide 16.
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Alles mag alleen met toestemming | Antwoord A bij moment 3 | Slide 10: drie redenen; toestemming alleen zonder andere reden |
-| Een recht is absoluut | Zegt: "dan wissen ze alles" | Opdracht 5: de factuur blijft, de nieuwsbrief gaat |
-| Gegevens zonder naam zijn geen persoonsgegeven | Kiest een nummer als N in opdracht 2 | F3.1: nachtplek en tijd wijzen naar een huisadres |
-| De AVG geldt alleen voor grote bedrijven | Zegt dit bij de afsluiting | Ook sportclub of school valt eronder |
-| Niets doen is toestemming | Antwoord B of C bij moment 4 | "Accepteren" of "Meer opties": is nee even makkelijk? |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Persoonsgegeven | persoonsgegeven | Een gegeven dat iets zegt over een herkenbare persoon | Het telefoonnummer van Noor in de klassenapp | Het aantal lege flesjes in de kantine |
+| Grondslag | grondslag | De reden waarom een organisatie je gegevens mag gebruiken | Een overeenkomst uitvoeren: het pakket bezorgen | "Het is handig voor het bedrijf" |
+| Toestemming | toestemming | Een vrije, duidelijke keuze die je kunt intrekken | Zelf een vakje aanvinken, met uitleg waarvoor | Een vakje dat al is aangevinkt |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Alles mag alleen met toestemming | Antwoord A bij moment 3, of alleen "toestemming" bij vraag 2 van het exit-ticket | Bij slide 10 de drie redenen naast elkaar zetten | Slide 10: drie redenen; toestemming alleen zonder andere reden | Hypothese |
+| Een recht is absoluut | Zegt: "dan wissen ze alles" | Bij rij 3 van slide 4 zeggen dat dit recht grenzen heeft | Opdracht 5: de factuur blijft, de nieuwsbrief gaat | Hypothese |
+| Gegevens zonder naam zijn geen persoonsgegeven | Kiest een nummer als N in opdracht 2 | Slide 8: het nummer 4827 uit F3.1 noemen | F3.1: nachtplek en tijd wijzen naar een huisadres | Hypothese |
+| De AVG geldt alleen voor grote bedrijven | Zegt dit bij de afsluiting | Bij de ontdekking ook de sportclub noemen (controle 1) | Ook sportclub of school valt eronder | Hypothese |
+| Niets doen is toestemming | Antwoord B of C bij moment 4 | Bij slide 13 vragen wat een duidelijke handeling is | "Accepteren" of "Meer opties": is nee even makkelijk? | Hypothese |
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- F3.2` vanuit `tooling/projects/informatica`). Slide 4 is een klik-aangedreven onderdeel (`components/RechtenSpoor.vue`).
+- Deck: `slides.md` in deze map (`npm run les -- F3.2` vanuit `tooling/projects/informatica`). Slide 4 is een klik-aangedreven onderdeel (`components/RechtenSpoor.vue`, dient doel 1).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes, briefjes voor het exit-ticket.
+- Wisbordjes (doel: iedereen antwoordt bij de controlemomenten) en briefjes voor het exit-ticket.
 - **Bronnen** (ik kon ze vanuit mijn sessie niet openen; alles hieronder staat uit eigen kennis): de AVG, Verordening (EU) 2016/679, van toepassing sinds 25 mei 2018, te lezen op eur-lex.europa.eu; autoriteitpersoonsgegevens.nl; de Uitvoeringswet AVG (UAVG).
 - Gebruikte artikelen: art. 4 (begrippen: persoonsgegeven), art. 6 (grondslagen), art. 7 en 8 (toestemming, kinderen), art. 9 (bijzondere categorieën), art. 12 (termijn), art. 15 (inzage), art. 16 (rectificatie), art. 17 (vergetelheid), art. 20 (dataportabiliteit), art. 21 (bezwaar), art. 77 (klacht bij de toezichthouder).
 - **nakijken** voor je het zegt:

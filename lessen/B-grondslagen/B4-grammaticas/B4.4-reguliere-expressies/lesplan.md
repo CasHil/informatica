@@ -22,13 +22,13 @@ B4.3 belooft dat wie op het exit-ticket de BNF van een lus niet kon schrijven, b
 
 Aan het eind van deze les kan de leerling:
 
-1. een reguliere expressie met letterlijke tekens, `|`, `*`, `+`, `?`, haakjes en tekenklassen zoals `[0-9]` lezen en van een woord zeggen of het bij het patroon past;
-2. een reguliere expressie schrijven voor een eenvoudig patroon (bijvoorbeeld een postcode van vier cijfers en twee hoofdletters) en die met `re.fullmatch` in Python testen;
-3. een eenvoudige reguliere expressie omzetten in een automaat, en bij een eenvoudige automaat de bijbehorende expressie kiezen.
+1. een reguliere expressie met letterlijke tekens, `|`, `*`, `+`, `?`, haakjes en tekenklassen zoals `[0-9]` **lezen** en van een woord **zeggen** of het bij het patroon past (toepassen). Je laat het zien door per woord ja of nee te kiezen en de uitkomst van `past` te voorspellen;
+2. een reguliere expressie **schrijven** voor een eenvoudig patroon (bijvoorbeeld een postcode van vier cijfers en twee hoofdletters) en die met `re.fullmatch` in Python **testen** (toepassen). Je laat het zien door het patroon op te schrijven en met `past` te testen;
+3. een eenvoudige reguliere expressie in een automaat **omzetten**, en bij een eenvoudige automaat de bijbehorende expressie **kiezen** (toepassen). Je laat het zien door de automaat te tekenen en het patroon bij een automaat aan te wijzen.
 
 Waarom dit ertoe doet: een formulier dat een postcode afkeurt, een zoekopdracht met een jokerteken, een spamfilter: allemaal controleren ze een tekst met zo'n patroon. En een patroon is niets anders dan een automaat in een korte schrijfwijze, zodat je weet wat een patroon wel en niet kan.
 
-De doelen komen op slide 6, na het raadspel. Dat is een bewuste keuze: de leerlingen bedenken eerst zelf hoe je een heel rijtje woorden kort beschrijft. Daarna krijgt het een naam.
+De doelen komen op slide 6, na het raadspel. Dat is een bewuste keuze: de leerlingen bedenken eerst zelf hoe je een heel rijtje woorden kort beschrijft. Daarna krijgt het een naam. De slide toont per doel het werkwoord en het criterium.
 
 Vaste woorden in deze les: **reguliere expressie** (zeg ook "patroon"; "regex" noem ik één keer), **past bij** (het hele woord voldoet), **herhalen** voor `*` en `+`, **groep** voor wat tussen haakjes staat, **tekenklasse** voor `[...]`. Ik zeg "past bij" en niet "matcht".
 
@@ -47,6 +47,8 @@ Vaste woorden in deze les: **reguliere expressie** (zeg ook "patroon"; "regex" n
 | 0:36 | Zelfstandig werken | 17 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:46 | Afsluiting | 18, 19 | Exit-ticket, vooruitblik | Vult briefje in |
 
+Het langste stuk uitleg achter elkaar is slide 7: 4 minuten, waarin de klas per rij voorspelt. Daarna volgt telkens een controlemoment.
+
 Tijden: 3 + 8 + 1 + 5 + 4 + 5 + 5 + 5 + 10 + 4 = 50 minuten.
 
 Loopt de les uit: sla de tweede ronde van het raadspel over (slide 4, "Volgend patroon"; de rij met `(ha)+` op slide 7 leg ik dan uit met ha, haha tegenover haa), sla slide 14 over (controle 4 kan met slide 13 alleen) en kort het zelfstandig werken in tot opdracht 3; opdracht 2 wordt dan ook voor havo huiswerk. Sla het exit-ticket nooit over.
@@ -58,7 +60,8 @@ Loopt de les uit: sla de tweede ronde van het raadspel over (slide 4, "Volgend p
 - Goed antwoord: B (aab). q0 naar q1 met a, q1 blijft met a, dan b naar q2.
 - Wie A (ba) of D (b) kiest, begint met een b: q0 heeft geen pijl voor b, de automaat zit vast, het woord is afgewezen.
 - Wie C (abab) kiest, ziet niet dat q2 geen pijl voor a heeft.
-- Vervolg: "Onthoud deze automaat. We komen er aan het eind van de les op terug." Die is straks de vraag bij moment 4.
+- Vervolg: "Onthoud deze automaat. We komen er aan het eind van de les op terug." Die is straks de vraag bij moment 4. Dit is een traceervraag: de klas loopt het woord door de automaat.
+- Tweede ophaalvraag, mondeling, uit D1.11 (een eerdere unit): "Wat geeft een functie zonder return terug?" Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Goed: `None`, het niets. Ik heb dit nodig op slide 12, waar `fullmatch` `None` geeft als het woord niet past.
 - Belofte uit B4.3: lieten de briefjes van die les zien dat een deel van de klas de BNF van een lus niet kon schrijven, dan schrijf ik vóór de ophaalvraag het goede antwoord op het bord (`<lijst> ::= <cijfer> | <cijfer> "," <lijst>`, of korter `<cijfer> ("," <cijfer>)*`) en loop het in één minuut na. Die minuut haal ik uit ronde 2 van het raadspel.
 
 ## Uitleg in kleine stappen
@@ -77,6 +80,10 @@ Loopt de les uit: sla de tweede ronde van het raadspel over (slide 4, "Volgend p
 2. Slide 4 (6 minuten): ronde 1 met het verborgen patroon `ba+!?`. Ik typ wat de klas noemt. Na ongeveer drie minuten schrijft iedereen op een wisbordje de regel in eigen woorden ("een b, dan een of meer a's, dan eventueel een uitroepteken"). Ik toon het patroon pas daarna. Ronde 2 met `(ha)+` gaat sneller: ha, haha, hahaha passen; haa en hah niet.
 3. Slide 5 (1 minuut): "Eén korte regel voor een heel rijtje woorden." Ik noem de naam: reguliere expressie. Ik zeg dat dit net als een grammatica een taal beschrijft, met andere middelen.
 
+**Demo's.** Slide 7: de klas voorspelt per rij bij welke woorden het past, let op wat het teken doet met het stuk ervoor, en na klik 3 verklaart een leerling het verschil tussen ster en plus. Slide 14: de klas voorspelt de pijlen en let op wat de b, de a, de lus en het uitroepteken worden; een leerling verklaart waarom q3 ook een eindtoestand is.
+
+**Verbinding:** op slide 13 en 14 zeg ik hardop dat een patroon en een automaat twee weergaven van dezelfde taal zijn (van patroon naar automaat), en op slide 7 en 9 haal ik `*`, `+` en `|` uit B4.3 op.
+
 Vragen die helpen: "Wat zeggen de woorden die niet passen?", "Wat verandert er als ik er een a bij zet?", "Waarom past haa niet bij het tweede patroon?"
 
 ## Voordoen (hardop denken)
@@ -90,7 +97,7 @@ Vragen die helpen: "Wat zeggen de woorden die niet passen?", "Wat verandert er a
 | 3 | "a met een plus: één of meer keer, ook uit B4.3. Past niet bij niets, want er moet minstens één a zijn. Plus en ster verschillen alleen in het minimum." |
 | 4 | "Haakjes maken van een stuk één eenheid. (ha) met een plus: de eenheid ha, één of meer keer. Dus ha, haha, hahaha. Zonder haakjes is ha+ een h met daarna een of meer a's: ha, haa, haaa. Daarom paste haa net niet bij het tweede patroon." |
 
-**Slide 11, 3 minuten.** Eerst voorspellen, dan klikken.
+**Slide 11, 3 minuten.** Eerst voorspellen, dan klikken. Ik loop de functie regel voor regel na en noem de waarden hardop: `patroon` is `ba+!?`, `tekst` is `baa!`, `fullmatch` geeft iets terug, dus `is not None` is True. Haken leerlingen af, dan doe ik één voorbeeld nog eens met de waarden onder elkaar en vraag ik: "Wat komt er terug?"
 
 - "`import re` haalt de bibliotheek erbij, zoals `import random` in D1.21. `re.fullmatch` kijkt of de héle tekst bij het patroon past. Past de tekst, dan komt er iets terug; zo niet, dan komt er None terug, het niets dat jullie kennen van een functie zonder return (D1.11). `is not None` lees je als: er kwam wel iets terug. Mijn functie `past` maakt er zo True of False van."
 - Klik 1: "baa! past: een b, een a erbij, een uitroepteken. True."
@@ -99,7 +106,7 @@ Vragen die helpen: "Wat zeggen de woorden die niet passen?", "Wat verandert er a
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, ik wacht minstens drie seconden en geef de beurt willekeurig met een naamstokje, en ik ga pas verder als ongeveer 80% het goed heeft. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort, en pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -127,19 +134,28 @@ Wat de foute antwoorden betekenen:
 
 **Slide 17, 10 minuten.** Start alleen als moment 4 en 5 goed gingen. Anders loop ik eerst het postcodepatroon deel voor deel na op het bord en kort ik de tijd in tot 7 minuten.
 
-| Opdracht | Inhoud | Minuten havo | Minuten vwo |
-| --- | --- | --- | --- |
-| 2 | Patronen lezen: past dit woord, ja of nee (papier) | 3 | huiswerk (3) |
-| 3 | De functie `past` typen (vier regels), 3a voorspellen en draaien, 3b de postcode testen (computer; de computers staan al aan) | 7 | 5 |
-| 4 | Patronen schrijven en testen (computer) | huiswerk: 4a tot en met 4c (6) | 4 (4a tot en met 4c); 4d huiswerk (2) |
-| 5 | Van patroon naar automaat en terug (papier) | huiswerk: 5a (4) | huiswerk: 5a en 5b (7) |
-| 6 | Vwo, na B3.5: waarom bestaat er geen patroon voor a<sup>n</sup>b<sup>n</sup>? | niet | extra |
+De instructie telt mee in de tien minuten en staat ook op de slide:
+
+- Wat: havo opdracht 2 en 3; vwo opdracht 3 en 4a tot en met 4c.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: tien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat huiswerk is, doe je thuis.
+- Klaar: opdracht 4d en 4e.
+
+| Opdracht | Soort | Inhoud | Minuten havo | Minuten vwo |
+| --- | --- | --- | --- | --- |
+| 2 | vastzetting | Patronen lezen: past dit woord, ja of nee (papier) | 3 | huiswerk (3) |
+| 3 | vastzetting | De functie `past` typen (vier regels), 3a voorspellen en draaien, 3b de postcode testen (computer; de computers staan al aan) | 7 | 5 |
+| 4 | synthese | Patronen schrijven en testen (computer) | huiswerk: 4a tot en met 4c (6) | 4 (4a tot en met 4c); 4d huiswerk (2) |
+| 5 | verdieping | Van patroon naar automaat en terug (papier) | huiswerk: 5a (4) | huiswerk: 5a en 5b (7) |
+| 6 | synthese | Vwo, na B3.5: waarom bestaat er geen patroon voor a<sup>n</sup>b<sup>n</sup>? | niet | extra |
 
 Havo in de les: opdracht 2 en 3 (3 + 7 = 10 minuten). Vwo in de les: opdracht 3 en 4a tot en met 4c (5 + 4 = 9 minuten, plus een minuut om te beginnen). Sneller klaar: 4d en 4e.
 
 **Huiswerk:** havo opdracht 4a tot en met 4c en 5a, ongeveer 10 minuten; vwo opdracht 2, 4d en 5, ongeveer 12 minuten. Wie thuis geen Python heeft, schrijft de patronen van opdracht 4 op papier en test ze aan het begin van de volgende les.
 
-Opdracht 2 en 5 kunnen op papier; opdracht 3 en 4 hebben een computer met Python nodig (Thonny is een voorbeeld). Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Opdracht 2 en 5 kunnen op papier; opdracht 3 en 4 hebben een computer met Python nodig (Thonny is een voorbeeld). Wie bij moment 4 of 5 onder de balk zat, werkt de eerste minuten met mij aan opdracht 2, de makkelijkste, en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 en 3 vraag ik "Wat is je volgende stap?", bij opdracht 4 en 5 "Hoe controleer je dat?".
 
 ## Afsluiting (exit-ticket)
 
@@ -149,7 +165,7 @@ Opdracht 2 en 5 kunnen op papier; opdracht 3 en 4 hebben een computer met Python
 2. Teken de automaat bij dat patroon. (doel 3; antwoord bij `ab*`: q0 heeft een pijl a naar q1; q1 is een eindtoestand met een lus voor b; q0 is geen eindtoestand en heeft geen pijl voor b)
 3. Wat snap je nog niet helemaal?
 
-Doel 1 is gecontroleerd bij moment 1 en 2. Na de les sorteer ik de briefjes op vraag 1. Wie `+` en `*` door elkaar haalt (`ab+`, `a*b*`), krijgt het briefje terug met de twee woorden erbij die het verschil laten zien (a en b). Vwo: B4.5 begint met een patroon en zijn automaat, daar haal ik het op.
+Doel 1 is gecontroleerd bij moment 1 en 2. Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … % (`ab+` of `a*b*`: plus en ster door elkaar). Vraag 2: goed … %, fout … % (q0 als eindtoestand, of een pijl voor b vanuit q0). Wie `+` en `*` door elkaar haalt, krijgt het briefje terug met de twee woorden erbij die het verschil laten zien (a en b). Vwo: in B4.5 (slide 3, de ontdekking) vraag ik wie plus en ster door elkaar haalde: "Waarom is dit a+b+ en niet a*b*?" Havo heeft geen volgende les in B, dus daar geven de teruggegeven briefjes de terugkoppeling.
 
 Slide 19: elk patroon is een automaat. Vwo: in B4.5 komt de grammatica erbij, de derde manier om dezelfde taal te beschrijven. Havo: dit is de laatste les van B3 en B4; in de volgorde van `curriculum.md` volgt C1.1.
 
@@ -162,20 +178,27 @@ Slide 19: elk patroon is een automaat. Vwo: in B4.5 komt de grammatica erbij, de
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| `ha+` en `(ha)+` zijn hetzelfde | Leerling zegt dat haa past bij het tweede patroon van het spel | Slide 7, klik 4: het teken slaat op wat er direct voor staat; haakjes maken een groep |
-| `[0-9]` is tien tekens of een getal | Leerling schrijft `[0-9]` voor een getal van twee cijfers | Slide 9: één teken uit de rij; gebruik `+` voor meer |
-| `a\|b+` betekent a of b herhaald | Antwoord op een leesvraag met `\|` en `+` | Haakjes: `(a\|b)+`; zonder haakjes is het `a` of `b+` |
-| Het patroon zoekt een stukje in de tekst | Antwoord A bij moment 3 | `fullmatch`: het hele woord moet passen (slide 11, janee) |
-| `*` en `+` zijn hetzelfde | `ab+` bij het exit-ticket in plaats van `ab*` | Slide 13: bij `+` is de begintoestand geen eindtoestand, er moet minstens één a zijn |
-| Een leeg woord is "niets" en dus altijd fout | Leerling slaat het lege woord over | `a*` past bij het lege woord; de begintoestand is dan een eindtoestand |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Reguliere expressie | reguliere expressie (patroon) | Een korte regel die een heel rijtje woorden beschrijft | `ba+!?` | Een enkel woord zoals `baa!` |
+| Past bij | past bij | Het hele woord voldoet aan het patroon | `ab*` past bij abb | `ab*` bij ba |
+| Groep | groep | Wat tussen haakjes staat en als één eenheid telt | `(ha)+` | `ha+` |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| `ha+` en `(ha)+` zijn hetzelfde | Leerling zegt dat haa past bij het tweede patroon van het spel | Slide 4: ik vraag in ronde 2 "waarom past haa niet?" | Slide 7, klik 4: het teken slaat op wat er direct voor staat; haakjes maken een groep | Hypothese |
+| `[0-9]` is tien tekens of een getal | Leerling schrijft `[0-9]` voor een getal van twee cijfers | Slide 9: ik zeg "één teken uit de rij" | Slide 9: één teken uit de rij; gebruik `+` voor meer | Hypothese |
+| `a\|b+` betekent a of b herhaald | Antwoord op een leesvraag met `\|` en `+` | Slide 9: ik laat `(ja\|nee)!?` zien met haakjes | Haakjes: `(a\|b)+`; zonder haakjes is het `a` of `b+` | Hypothese |
+| Het patroon zoekt een stukje in de tekst | Antwoord A bij moment 3 | Slide 11: ik benadruk "het hele woord" | `fullmatch`: het hele woord moet passen (slide 11, janee) | Hypothese |
+| `*` en `+` zijn hetzelfde | `ab+` bij het exit-ticket in plaats van `ab*` | Slide 7: ik vraag naar het minimum bij ster en plus | Slide 13: bij `+` is de begintoestand geen eindtoestand, er moet minstens één a zijn | Hypothese |
+| Een leeg woord is "niets" en dus altijd fout | Leerling slaat het lege woord over | Opdracht 2: `(ab)+` met het lege woord | `a*` past bij het lege woord; de begintoestand is dan een eindtoestand | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- B4.4` vanuit `tooling/projects/informatica`). Slide 4 is een spel dat ik bedien (het hangt niet aan het kliknummer); slide 13 en 14 hangen aan het kliknummer en werken bij terugklikken en springen. Bedien slide 4 in het venster dat de klas ziet, niet in de presentatorweergave.
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md). De tekening bij opdracht 5b staat in de map `afb/`.
+- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md). De tekening bij opdracht 5b staat in de map `afb/`. Het werkblad zet bij de codeopdrachten tussen haakjes traceren of schrijven; opdracht 1 is een schrijfopdracht die ik eerst klassikaal voordoe.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Het spel op slide 4 (`PatroonSpel`) dient doel 1: de klas ontdekt zelf wat een patroon beschrijft.
 - Computers met Python 3.11 of nieuwer voor opdracht 3 en 4. Er staan geen foutmeldingen in deze les. Het gedrag van `re.fullmatch` is hetzelfde in alle Python 3-versies.
 - Postcode: vier cijfers waarvan het eerste geen 0 is, een spatie die mag ontbreken, en twee hoofdletters; de combinaties SA, SD en SS worden niet gebruikt. Controleer de uitgesloten lettercombinaties zelf nog bij PostNL (postnl.nl, Hoe is een postcode in Nederland opgebouwd?): ik kon de bron hier niet openen, Wikipedia noemt SA, SD en SS (en ook de letters F, I, O, Q, U en Y als nooit gebruikt). Onze opdracht laat elke combinatie van twee hoofdletters toe en zegt dat ook; het patroon dat SA, SD en SS uitsluit staat in de antwoorden bij opdracht 1.
 - Het spel op slide 4 toetst de woorden in de browser (JavaScript), de leerlingen testen in Python. Voor de tekens van deze les (letters, `?`, `*`, `+`, `|`, haakjes, rechte haken) geven beide dezelfde uitkomst.

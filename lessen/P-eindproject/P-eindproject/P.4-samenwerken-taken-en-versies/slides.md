@@ -33,6 +33,7 @@ VOORKENNIS (0:00 tot 0:02). Ophalen uit D1.24 en D2.4.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is C: een kopie is een vangnet. Wie A, B of D kiest, ziet de kopie als een regel in plaats van een hulpmiddel.
 Vervolgvraag, mondeling: "Hoe heette de kopie? En wat gebeurt er als je vijf kopieën hebt?" Laat het even hangen: dat is de ontdekking van zo.
+Tweede vraag mondeling, uit D1.23: "Je programma werkte vorige les en nu niet meer. Waar zoek je de fout?" In wat nieuw is sinds het laatst werkte. Ik wacht minstens drie seconden, kies de leerling met een naamstokje en laat een tweede leerling het in eigen woorden herhalen.
 -->
 
 ---
@@ -64,6 +65,7 @@ clicks: 3
 ONTDEKKEN (0:03 tot 0:05). Eén klik per opslagmoment.
 Stand 0: alle drie dezelfde start. Zeg: "Wie slaat eerst op? Sam. Voorspel: wat staat er nu in het bestand?"
 Klik 1: Sam. Klik 2: Lotte begon bij de oude versie en slaat het hele bestand op. Sams functie is weg. Klik 3: Daan. Alleen zijn functie is nieuw.
+Waarop de klas let: welke functies er na elke klik nog in het bestand staan. Wie verklaart: na klik 2 een willekeurige leerling waarom Sams functie weg is, en een tweede leerling zegt het na in eigen woorden.
 Vraag: "Wie merkt dit?" Niemand: er komt geen melding. Dat is het gemene.
 Vraag aan de klas: "Wat zou je afspreken zodat dit niet gebeurt?" Drie voorstellen op het bord, in een halve minuut: ieder zijn eigen bestand, om de beurt, een nieuwe naam bij elke versie. Niet uitpraten, het gaat om de volgende slide.
 -->
@@ -108,14 +110,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een versie vastleggen met een goede boodschap
-- Terugkijken en een versie terugdraaien
-- Taken verdelen op een takenbord
+- Vastleggen: boodschap die zegt wat werkt
+- Terugdraaien: een versie ongedaan maken
+- Verdelen: taakkaart met eigenaar en klaar-als
 
 </Stagger>
 
 <!--
 DOELEN (0:06 tot 0:07).
+Per doel een werkwoord en hoe je het laat zien: drie commits met een goede boodschap, een commit terugdraaien en zeggen dat hij in de geschiedenis blijft, en een taakkaart schrijven.
 Waarom dit ertoe doet: je werkt straks met zijn drieën of vieren aan één product, in negen lessen. Zonder afspraken wist iemand zonder het te merken het werk van een ander. Met versies kun je altijd terug, met een bord weet iedereen wat er van hem verwacht wordt.
 Zeg erbij hoe de les loopt: eerst vastleggen en zelf oefenen, dan terugdraaien en weer oefenen, dan het bord met de groep.
 -->
@@ -169,7 +172,7 @@ Minder dan 80% goed: slide 8 terug, klik 1 en 3, en laat twee leerlingen een bet
 <!--
 OEFENEN, deel A, stap 1 tot en met 4 (0:10 tot 0:18, alleen op de eigen computer). Werkblad deel A.
 Laat in de eerste minuut één keer zien hoe het gekozen gereedschap eruitziet: waar je de boodschap typt en waar de geschiedenis staat. De woorden zijn gelijk, de knoppen verschillen per programma. Voor het eerst vastleggen: bij de knoppen gebeurt "toevoegen" vanzelf, in de terminal eerst git add . typen.
-Tijd: opstarten telt mee. Wie het gereedschap kent, helpt de buurman. Wie na stap 4 klaar is, wacht en leest stap 5.
+Tijd: opstarten telt mee. Wie het gereedschap kent, helpt zijn buur. Wie na stap 4 klaar is, wacht en leest stap 5.
 Om 0:15: wie nog geen eerste commit heeft, help ik eerst. Afteken-punt 1 komt pas na stap 6.
 De drie commits van stap 2 tot en met 4 zijn de voorbereiding op slide 11: het programma geeft dan 13.
 Nakijken: de exacte knopnamen veranderen per versie en taal; kijk ze vooraf na op de computers van de klas.
@@ -262,9 +265,16 @@ Wat nu volgt: de groep, drie onderdelen achter elkaar.
 
 # Nu met je groep: afspraken, bord, planning
 
-1. Rollen en vier werkafspraken
-2. Takenbord voor ronde 1 en 2
-3. Planning van P.5 tot en met P.11
+- Deel B tot D, in de groep
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Bord voor ronde 3 en 4
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Niet af? Huiswerk.
+
+</div>
 
 <Timer :minuten="17" />
 
@@ -273,7 +283,8 @@ OEFENEN, de groep (0:29 tot 0:46). Werkblad deel B, C en D, in deze volgorde.
 Deel B (0:29 tot 0:34, 5 minuten): rolkaart en vier werkafspraken. Ik kap de discussie niet af, maar bewaak de tijd.
 Deel C (0:34 tot 0:41, 7 minuten): het bord voor ronde 1 en 2 uit de eigen eisenlijst (P.2) en de functiekaarten (P.3). Afteken-punt 2 om 0:41: ik kijk naar het bord en vraag één leerling: "Waar zie ik dat Lotte klaar is?"
 Deel D (0:41 tot 0:46, 5 minuten): de planning van P.5 tot en met P.11 beginnen. Het bord voor ronde 3 en 4 is huiswerk.
-Ik loop eerst langs groepen die bij controle 4 twijfelden. Bij vastlopen op het gereedschap: eerst het werkblad, dan de buurman, dan ik.
+Ik zeg de zes punten: wat (deel B, C en D), hoe (in de groep, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik teken af en lees het bord aan het begin van P.5; wat niet af is, is huiswerk) en klaar (het bord voor ronde 3 en 4 beginnen).
+Ik loop eerst langs groepen die bij controle 4 twijfelden en vraag "Hoe weet iemand anders dat deze taak klaar is?". Bij vastlopen op het gereedschap: eerst de hulpkaart, dan je buur, dan ik.
 -->
 
 ---
@@ -291,6 +302,7 @@ EXIT-TICKET (0:46 tot 0:50). Op een briefje, alleen, naam erop, inleveren bij de
 2) Terugdraaien, de geschiedenis blijft staan, er komt een commit bij. Fout: weggooien, overtypen.
 3) Eén taak, één eigenaar met naam, en een klaar-als dat een ander kan controleren.
 4) Het sorteer ik na de les.
+Per vraag het doel: vraag 1 doel 1, vraag 2 doel 2, vraag 3 doel 3. Na de les noteer ik per vraag het percentage goed en fout (zie het lesplan).
 Huiswerk: het bord voor ronde 3 en 4 en de planning afmaken (ongeveer 10 minuten), wat niet af is van deel A, en een logboekregel (2 minuten). Vwo: ook A7 en deel E.
 -->
 
@@ -300,8 +312,8 @@ layout: end
 
 # Volgende les bouw je de kern
 
-Eerst je groep delen, dan de dunste lijn door je product
+De dunste lijn door je product, en je versies delen
 
 <!--
-AFSLUITING (0:50). Vooruitblik op P.5. Het delen van de versies binnen de groep zetten we in de eerste minuten van P.5 op. Neem je werkblad en je takenbord mee.
+AFSLUITING (0:50). Vooruitblik op P.5. In P.5 bouwen we de dunste lijn en zetten we het delen van de versies binnen de groep op. Neem je werkblad en je takenbord mee.
 -->

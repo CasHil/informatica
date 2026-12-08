@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Je werkt met de klasse `Rekening` uit de vorige les.
 
 ```python
@@ -22,13 +24,13 @@ class Rekening:
 
 ## Ontdekken: een nieuwe soort rekening
 
-**a.** Een Betaalrekening mag tot 100 euro negatief staan. Je maakt een kopie van `Rekening` en noemt hem `Betaalrekening`. Welke methode moet je veranderen? Welke regel in die methode? Schrijf de nieuwe regel op.
+**a.** (schrijven) Een Betaalrekening mag tot 100 euro negatief staan. Je maakt een kopie van `Rekening` en noemt hem `Betaalrekening`. Welke methode moet je veranderen? Welke regel in die methode? Schrijf de nieuwe regel op.
 
-**b.** Een Spaarrekening mag per keer hoogstens 50 euro opnemen. Welke methode verander je, en wat wordt de regel met `if`?
+**b.** (schrijven) Een Spaarrekening mag per keer hoogstens 50 euro opnemen. Welke methode verander je, en wat wordt de regel met `if`?
 
-**c.** Hoeveel methoden blijven in beide gevallen precies hetzelfde?
+**c.** (uitleggen) Hoeveel methoden blijven in beide gevallen precies hetzelfde?
 
-**d.** De bank besluit dat `storten` voortaan een bedrag onder 0 moet weigeren. Op hoeveel plekken moet je dan code aanpassen als je drie kopieën hebt (Rekening, Betaalrekening, Spaarrekening)? Wat gaat er mis als je er één vergeet?
+**d.** (uitleggen) De bank besluit dat `storten` voortaan een bedrag onder 0 moet weigeren. Op hoeveel plekken moet je dan code aanpassen als je drie kopieën hebt (Rekening, Betaalrekening, Spaarrekening)? Wat gaat er mis als je er één vergeet?
 
 ## Opdracht 1: samen schrijven (Bonusrekening)
 
@@ -40,11 +42,11 @@ class ........(........):
         self.saldo = ........
 ```
 
-**a.** Vul de kop in: hoe heet de klasse en van welke klasse erft hij?
+**a.** (schrijven) Vul de kop in: hoe heet de klasse en van welke klasse erft hij?
 
-**b.** Vul de regel in `storten` in.
+**b.** (schrijven) Vul de regel in `storten` in.
 
-**c.** Wat staat er op het scherm na dit programma? Schrijf eerst op, voordat je gaat kijken.
+**c.** (traceren) Wat staat er op het scherm na dit programma? Schrijf eerst op, voordat je gaat kijken.
 
 ```python
 yara = Bonusrekening("Yara", 100)
@@ -78,7 +80,7 @@ class Bonusrekening(Rekening):
         self.saldo = self.saldo + bedrag + bedrag // 10
 ```
 
-Vul in. Per aanroep: in welke klasse vindt Python de methode, en wat is de uitkomst? De objecten staan na elkaar in dit programma, dus het saldo gaat door.
+(traceren) Vul in. Per aanroep: in welke klasse vindt Python de methode, en wat is de uitkomst? De objecten staan na elkaar in dit programma, dus het saldo gaat door.
 
 ```python
 y = Bonusrekening("Yara", 0)
@@ -99,7 +101,7 @@ daan.opnemen(60)
 
 ## Opdracht 3: zoek de fout
 
-**a.** Dit programma geeft een foutmelding.
+**a.** (uitleggen) Dit programma geeft een foutmelding.
 
 ```python
 class Betaalrekening:
@@ -114,7 +116,7 @@ noor = Betaalrekening("Noor", 20)
 
 Welke foutmelding krijg je? Wat is er vergeten achter de klassenaam?
 
-**b.** Hier staat een typfout in de naam van een methode. Er komt geen foutmelding.
+**b.** (traceren en uitleggen) Hier staat een typfout in de naam van een methode. Er komt geen foutmelding.
 
 ```python
 class Betaalrekening(Rekening):
@@ -130,7 +132,7 @@ print(noor.opnemen(100))
 
 Wat staat er op het scherm? Wat had er moeten staan, als de methode goed heette? Waarom geeft Python geen foutmelding?
 
-**c.** (verdieping) Een klasgenoot wil een Spaarrekening met een eigen rente.
+**c.** (uitleggen, verdieping) Een klasgenoot wil een Spaarrekening met een eigen rente.
 
 ```python
 class SpaarKapot(Rekening):
@@ -145,7 +147,7 @@ Welke foutmelding krijg je, en waarom? Welke regel heeft de klasse nodig?
 
 ## Opdracht 4: zelf typen (computer)
 
-Typ `Rekening`, `Betaalrekening` en `Spaarrekening`. Voeg een `Jeugdrekening` toe waarbij je per keer hoogstens 20 euro mag opnemen. Voer dan dit uit:
+(schrijven) Typ `Rekening`, `Betaalrekening` en `Spaarrekening`. Voeg een `Jeugdrekening` toe waarbij je per keer hoogstens 20 euro mag opnemen. Voer dan dit uit:
 
 ```python
 for bedrag in [60, 150]:
@@ -160,9 +162,9 @@ Schrijf eerst op wat je verwacht. Moest je de lus aanpassen toen je de `Jeugdrek
 
 De `Spaarrekening` uit opdracht 2 krijgt een `rente` in procenten. De methode `rente_bijschrijven` zet `saldo * rente // 100` bij het saldo. Je hebt een `__init__` met drie parameters nodig, en je roept de `__init__` van `Rekening` aan met `super().__init__(eigenaar, saldo)`.
 
-**a.** Schrijf de klasse (alleen `__init__` en `rente_bijschrijven`).
+**a.** (schrijven) Schrijf de klasse (alleen `__init__` en `rente_bijschrijven`).
 
-**b.** Wat staat er na dit programma op het scherm?
+**b.** (traceren) Wat staat er na dit programma op het scherm?
 
 ```python
 s = Spaarrekening("Daan", 200, 5)
@@ -195,13 +197,13 @@ class Rekening:
         return True
 ```
 
-**a.** Wat moet je aanpassen als er een vierde soort bijkomt? Vergelijk met de versie met subklassen.
+**a.** (uitleggen) Wat moet je aanpassen als er een vierde soort bijkomt? Vergelijk met de versie met subklassen.
 
-**b.** Wanneer vind je dit `if`-programma toch beter? Noem een situatie.
+**b.** (uitleggen) Wanneer vind je dit `if`-programma toch beter? Noem een situatie.
 
 ## Opdracht 7: sneller klaar
 
-Maak de klassen `Dier`, `Hond` en `Kat`. `Dier` heeft een methode `geluid` die `"..."` teruggeeft. `Hond` overschrijft hem met `"Woef"` en `Kat` met `"Miauw"`. Wat print `[d.geluid() for d in [Dier(), Hond(), Kat()]]`?
+(schrijven) Maak de klassen `Dier`, `Hond` en `Kat`. `Dier` heeft een methode `geluid` die `"..."` teruggeeft. `Hond` overschrijft hem met `"Woef"` en `Kat` met `"Miauw"`. Wat print `[d.geluid() for d in [Dier(), Hond(), Kat()]]`?
 
 ## Vragen aan jezelf
 

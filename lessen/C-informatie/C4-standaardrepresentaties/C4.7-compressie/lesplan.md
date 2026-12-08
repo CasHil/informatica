@@ -18,13 +18,13 @@ Aanname over de buren (nagekeken tegen de lessen zelf): C4.5 laat zien dat een p
 
 Aan het eind van deze les kan de leerling:
 
-1. een rij pixels van 24 bij 1 schrijven als stukken (run-length) en een rij stukken terugrekenen naar pixels, en zeggen bij welk plaatje dit geen winst oplevert;
-2. een bitreeks lezen met een codeboom (links 0, rechts 1) en uitrekenen hoeveel bits een bericht kost met korte codes voor wat vaak voorkomt (vwo: zo'n boom zelf bouwen);
-3. uitleggen wat het verschil is tussen compressie zonder verlies en met verlies, en bij een voorbeeld kiezen welke mag.
+1. een rij pixels van 24 bij 1 en een rij stukken (run-length) in elkaar **omzetten** (toepassen). Je laat het zien door rij c als stukken te schrijven, 0 6 12 6 terug te zetten naar pixels en te zeggen bij welk plaatje het geen winst oplevert;
+2. een bitreeks met een codeboom (links 0, rechts 1) **lezen** (toepassen), en uitrekenen hoeveel bits een bericht kost met korte codes voor wat vaak voorkomt (vwo: zo'n boom zelf bouwen). Je laat het zien door 110010 met de boom te lezen en de bits van een weerbericht te tellen;
+3. het verschil tussen compressie zonder verlies en met verlies **uitleggen** (begrijpen). Je laat het zien door te zeggen wanneer verlies mag en bij een voorbeeld te kiezen welk bestand dat niet mag.
 
 Waarom dit ertoe doet: elke foto, elk liedje en elke film die je verstuurt of streamt is gecomprimeerd. Wie weet hoe, snapt waarom een plaatje korrelig wordt en waarom een zip van een werkstuk nooit één letter mag verliezen.
 
-De doelen komen op slide 6, na het dicteerspel en de naam. Dat is een bewuste keuze: de leerlingen ontdekken eerst zelf dat je stukken kunt tellen in plaats van pixels, daarna zeg ik wat ze ermee gaan kunnen.
+De doelen komen op slide 6, na het dicteerspel en de naam. Dat is een bewuste keuze: de leerlingen ontdekken eerst zelf dat je stukken kunt tellen in plaats van pixels, daarna zeg ik wat ze ermee gaan kunnen. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -50,7 +50,9 @@ De doelen komen op slide 6, na het dicteerspel en de naam. Dat is een bewuste ke
 | 0:45 | Afsluiting | 19 | Deelt het exit-ticket uit | Vult briefje in |
 | 0:49 | Vooruitblik | 20 | Vraag: wat als een bit omvalt? | Luistert |
 
-Tijdsom: 3 + 3 + 3 + 1 + 1 + 2 + 2 + 4 + 2 + 2 + 3 + 1 + 2 + 3 + 2 + 1 + 10 + 4 + 1 = 50 minuten.
+Totale tijd: 3 + 3 + 3 + 1 + 1 + 2 + 2 + 4 + 2 + 2 + 3 + 1 + 2 + 3 + 2 + 1 + 10 + 4 + 1 = 50 minuten.
+
+Het langste stuk uitleg achter elkaar is stap 3 op slide 15 en 16: 5 minuten, met voorspellingen van de klas erin.
 
 Loopt de les uit: sla slide 16 (mp3) over en vertel het getal in één zin, en doe slide 15 alleen met de knoppen "niet" en "32". Daarna kort ik het zelfstandig werken in tot 7 minuten. Sla het exit-ticket nooit over.
 
@@ -62,6 +64,7 @@ Loopt de les uit: sla slide 16 (mp3) over en vertel het getal in één zin, en d
 - Wie A (36) kiest, telt 24 en 12 op in plaats van ze te vermenigvuldigen. Laat het rooster zien: 12 rijen van 24.
 - Wie C (144) kiest, rekent 12 maal 12 of deelt door twee. Vraag: "Hoe lang is een rij?"
 - Wie D (24) kiest, telt één rij.
+- Tweede vraag, mondeling, uit B2.3: "Hoe heet een knoop van een boom zonder kinderen?" Een blad. Dat heb ik straks nodig bij de codeboom. Zegt een leerling "een eindpunt" of "een tak", dan geef ik de naam en laat ik het bij slide 12 nog eens zien.
 - Vervolgvraag, mondeling: "En als elke pixel 8 bits kreeg, zoals bij grijs?" Dat is 2304. Dat getal heb ik op slide 15 nodig.
 
 Ik zeg erbij: onthoud 288. Zo meteen proberen we eronder te komen.
@@ -76,6 +79,8 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 1 | 7, 8, 9 | Een rij begint met wit, de kleur wisselt per getal, en het helpt alleen bij lange stukken | Geen kleuren, geen waarden |
 | 2 | 10, 11, 12 | Korte codes voor wat vaak voorkomt, en geen code mag het begin van een andere zijn | Hoe je de boom bouwt (vwo, werkblad) |
 | 3 | 15, 16 | Afronden gooit informatie weg en maakt het kleiner: compressie met verlies | Hoe JPEG of mp3 echt werkt |
+
+**Verbinding:** op slide 12 zeg ik dat de codeboom dezelfde boom is als in B2.3, nu met 0 en 1 op de kanten (van de vorige unit naar deze les), en op slide 16 haal ik het cd-getal van C4.6 terug.
 
 **Ontdekken (slide 3 en 4, 6 minuten).**
 
@@ -114,7 +119,7 @@ Vanaf klik 4 laat ik de klas de drie vragen meezeggen. Ik benoem de keuze in de 
 
 ## Begeleide inoefening en controle van begrip
 
-Zes controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk, op een wisbordje of met een opgestoken letter, en ik ga pas verder als ongeveer 80% het goed heeft.
+Zes controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk, op een wisbordje of met een opgestoken letter, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje; een goed antwoord laat ik door een tweede leerling in eigen woorden herhalen. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -138,25 +143,34 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 18, 10 minuten.** Alleen starten als moment 3, 5 en 6 goed gingen. Anders eerst opdracht 1d klassikaal en het zelfstandig werken inkorten tot 7 minuten.
+**Slide 18, 10 minuten.** Begin pas als moment 3, 5 en 6 goed gingen. Anders eerst opdracht 1d klassikaal en het zelfstandig werken inkorten tot 7 minuten.
+
+De instructie telt mee in de tien minuten en staat ook op de slide:
+
+- Wat: havo opdracht 2a, 2b, 3 en 4a; vwo opdracht 3a, 3b en 5a tot en met 5d. Vond je opdracht 1 lastig, begin dan met 1d.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: tien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 6, als de computer er staat.
 
 Vwo: de boom bouwen is niet voorgedaan. Ik doe daarom bij de start één minuut aan het bord voor de vwo-leerlingen voor: aantallen 5, 2, 1 en 1, steeds de twee kleinste samenvoegen (1 en 1 geeft 2, 2 en 2 geeft 4, 4 en 5 geeft 9), links 0 en rechts 1: 0, 10, 110, 111.
 
 Budget per opdracht (alles op papier, de computer opstarten zou al 3 minuten kosten):
 
-| Opdracht | Inhoud | Minuten | Havo | Vwo |
-| --- | --- | --- | --- | --- |
-| 1d | Een rij terugtekenen uit stukken | 2 | wie 1 lastig vond | wie 1 lastig vond |
-| 2a, 2b | Een plaatje van 12 bij 6 als stukken en bits tellen | 3 | in de les | overslaan |
-| 2c | Het dambord van 12 bij 6 (75 getallen tellen) | 4 | huiswerk | overslaan |
-| 3 | Berichten lezen en bits tellen met de boom (vwo: 3a en 3b, 3c is huiswerk) | 4 (vwo 3) | in de les | in de les |
-| 4a | Zonder of met verlies? Zes voorbeelden met reden | 3 | in de les | huiswerk |
-| 4b | Opslag van een liedje met rekenen | 5 | huiswerk | huiswerk |
-| 5a tot en met 5d | Een boom bouwen met het Huffman-idee (5e is huiswerk) | 6 | extra | in de les |
-| 6 | Python: stukken van een rij maken | 15 | extra | extra |
-| 7 | Waarom kan niets alles kleiner maken? | 5 | extra | huiswerk |
+| Opdracht | Soort | Inhoud | Minuten | Havo | Vwo |
+| --- | --- | --- | --- | --- | --- |
+| 1d | vastzetting | Een rij terugtekenen uit stukken | 2 | wie 1 lastig vond | wie 1 lastig vond |
+| 2a, 2b | vastzetting | Een plaatje van 12 bij 6 als stukken en bits tellen | 3 | in de les | overslaan |
+| 2c | verdieping | Het dambord van 12 bij 6 (75 getallen tellen) | 4 | huiswerk | overslaan |
+| 3 | vastzetting | Berichten lezen en bits tellen met de boom (vwo: 3a en 3b, 3c is huiswerk) | 4 (vwo 3) | in de les | in de les |
+| 4a | verdieping | Zonder of met verlies? Zes voorbeelden met reden | 3 | in de les | huiswerk |
+| 4b | verdieping | Opslag van een liedje met rekenen | 5 | huiswerk | huiswerk |
+| 5a tot en met 5d | synthese | Een boom bouwen met het Huffman-idee (5e is huiswerk) | 6 | extra | in de les |
+| 6 | synthese | Python: stukken van een rij maken | 15 | extra | extra |
+| 7 | verdieping | Waarom kan niets alles kleiner maken? | 5 | extra | huiswerk |
 
-Totaal in de les: havo 3 + 4 + 3 = 10 minuten (wie langzamer is laat 4a vallen; opdracht 1d alleen voor wie opdracht 1 lastig vond). Vwo 1 (mini-instructie) + 3 + 6 = 10 minuten. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Totaal in de les: havo 3 + 4 + 3 = 10 minuten (wie langzamer is laat 4a vallen; opdracht 1d alleen voor wie opdracht 1 lastig vond). Vwo 1 (mini-instructie) + 3 + 6 = 10 minuten. Wie bij moment 3, 5 of 6 onder de balk zat, werkt na de extra opgave eerst met mij aan opdracht 1d, de makkelijkste, en gaat daarna zelfstandig verder. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 1 en 2 vraag ik "Wat is je volgende stap?", bij 3 en 4a "Hoe controleer je dat?".
 
 Huiswerk, ongeveer 15 minuten havo (opdracht 2c en 4b en wat van opdracht 2 en 3 nog niet af is) en 20 minuten vwo (opdracht 3c, 4a, 4b, 5e en 7). Opdracht 6 is extra voor wie een computer heeft.
 
@@ -169,7 +183,7 @@ Huiswerk, ongeveer 15 minuten havo (opdracht 2c en 4b en wat van opdracht 2 en 3
 3. Wanneer mag compressie wel verlies hebben? (doel 3, antwoord: bij foto, geluid en film als je het verschil niet merkt, nooit bij tekst, programma's of getallen)
 4. Wat snap je nog niet?
 
-Na de les sorteer ik de briefjes op vraag 2. Bij veel fouten geef ik de klas extra boomoefening mee als huiswerk.
+Na de les noteer ik per vraag het percentage: goed … %, fout … %. Bij vraag 1 let ik op 6 12 6 (het begin met wit vergeten), bij vraag 2 op losse bits lezen of storm missen. Is minder dan 80% goed bij vraag 2, dan geef ik de klas extra boomoefening mee als huiswerk en lees ik aan het begin van de volgende les één bericht met de boom samen met de klas voor op het bord.
 
 Slide 20 is de vooruitblik (1 minuut): we hebben bits weggehaald. Wat als er onderweg een bit omvalt? In een gecomprimeerd bestand verandert dan misschien alles wat erna komt (lees 110010 met één omgevallen bit: de codes schuiven op). C4.8 begint met een letter waarvan één bit omvalt, en laat zien hoe je zo'n fout ontdekt en herstelt.
 
@@ -182,20 +196,27 @@ Slide 20 is de vooruitblik (1 minuut): we hebben bits weggehaald. Wat als er ond
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Compressie maakt altijd kleiner | Antwoord A of C bij moment 2 | Slide 8: het dambord wordt 1470 bits tegen 288, run-length helpt alleen bij lange stukken |
-| Het eerste getal van een rij is altijd de kleur zwart | Antwoord A bij moment 1 | Afspraak "begin met wit", en rij b waar het eerste getal 0 is |
-| Een kortere code is altijd beter | Geeft zon 0, wolk 1, regen 01 | Slide 11: 0 1 kan twee dingen zijn, geen code mag het begin van een andere zijn |
-| Een zip of mp3 kun je terugzetten zoals het was | Zegt "dan zet ik het weer groter" bij een jpeg | Slide 15: de afgeronde waarden zijn weg, het origineel is niet terug te krijgen |
-| Compressie met verlies is slecht | Zegt "dat is toch kwijt" | Slide 16: je merkt het niet, en je krijgt elf keer kleiner |
-| Elk bestand wordt kleiner als je het zipt | Vraagt waarom een jpg niet kleiner wordt | Opdracht 7: een bestand zonder herhaling of verlies kun je niet kleiner maken |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Run-length | run-length | Een rij opschrijven als de lengtes van stukken gelijke pixels | 8 4 12 voor `........####............` | Elke pixel apart opschrijven |
+| Compressie zonder verlies | zonder verlies | Kleiner maken, en het origineel precies terugkrijgen | Run-length, de codeboom, zip | Een jpeg |
+| Compressie met verlies | met verlies | Kleiner maken door informatie weg te gooien die je nauwelijks mist | Een mp3 | Een zip van een werkstuk |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Compressie maakt altijd kleiner | Antwoord A of C bij moment 2 | Het dambord laten voorspellen voor de klik (slide 8) | Slide 8: het dambord wordt 1470 bits tegen 288, run-length helpt alleen bij lange stukken | Hypothese |
+| Het eerste getal van een rij is altijd de kleur zwart | Antwoord A bij moment 1 | Elke keer de afspraak "begin met wit" hardop noemen | Afspraak "begin met wit", en rij b waar het eerste getal 0 is | Hypothese |
+| Een kortere code is altijd beter | Geeft zon 0, wolk 1, regen 01 | De klas zelf laten bedenken en voorlezen (slide 10) | Slide 11: 0 1 kan twee dingen zijn, geen code mag het begin van een andere zijn | Hypothese |
+| Een zip of mp3 kun je terugzetten zoals het was | Zegt "dan zet ik het weer groter" bij een jpeg | Bij elke compressie zeggen of het met of zonder verlies is | Slide 15: de afgeronde waarden zijn weg, het origineel is niet terug te krijgen | Hypothese |
+| Compressie met verlies is slecht | Zegt "dat is toch kwijt" | Eerst vragen of je het verschil merkt (slide 16) | Slide 16: je merkt het niet, en je krijgt elf keer kleiner | Hypothese |
+| Elk bestand wordt kleiner als je het zipt | Vraagt waarom een jpg niet kleiner wordt | Het dambord op slide 8 als tegenvoorbeeld noemen | Opdracht 7: een bestand zonder herhaling of verlies kun je niet kleiner maken | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- C4.7` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, kladpapier met een rooster van 24 bij 12 hokjes (voor slide 3, 12 rijen alvast getekend), briefjes voor het exit-ticket.
+- Wisbordjes en stiften (bij elk controlemoment antwoordt iedereen; doel 1, 2 en 3), kladpapier met een rooster van 24 bij 12 hokjes (voor slide 3, 12 rijen alvast getekend), briefjes voor het exit-ticket.
+- Slide 4, 8, 12 en 15 zijn de beelden van de les: slide 4 en 8 dienen doel 1, slide 12 doel 2 en slide 15 doel 3.
 - Slide 15 is interactief (knoppen) en hangt niet aan het kliknummer. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
 - Bron cd-getal: 44 100 samples per seconde, 16 bits, 2 kanalen geeft 1 411 200 bits per seconde (het cd-formaat Red Book, uit C4.6). De 128 kbit per seconde van een mp3 is een veel gebruikte kwaliteit, geen vaste regel (nakijken: standaard bij sommige diensten is nu 192 of 256 kbit per seconde).
 - Computers met Python voor opdracht 6 mogen als huiswerk.

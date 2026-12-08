@@ -16,7 +16,7 @@ Tabel, document of graaf
 Les H2.2. Vorige les: H2.1 Niet alles is een tabel (documenten en grafen). Volgende les: H2.3 Practicum: een database voor een echte situatie.
 Klaarleggen: wisbordjes en stiften, kladpapier, werkblad H2.2 (één per leerling), exit-tickets.
 Voor opdracht 5 (huiswerk) staat afweging.py in deze map; zet het klaar in de leeromgeving.
-Kijk eerst de briefjes van het exit-ticket van H2.1 door: bij veel fouten op vraag 3 (welke vorm bij via via) doe ik na slide 2 nog één voorbeeld van een lijnenvraag.
+Kijk eerst de briefjes van het exit-ticket van H2.1 door: heeft minder dan 80% vraag 3 goed (welke vorm bij via via), dan doe ik na slide 2 nog één voorbeeld van een lijnenvraag.
 -->
 
 ---
@@ -31,6 +31,7 @@ clicks: 1
 VOORKENNIS (0:00 tot 0:03). Ophalen uit H2.1, vraag 3 van het exit-ticket. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is B: bij de graaf zijn de verbindingen het gegeven en volg je lijnen.
 Wie A kiest, denkt dat het niet uitmaakt welke vorm je kiest: dat is precies wat we vandaag onderzoeken. Wie C kiest, redeneert "je kunt ook koppelen met JOIN": klopt, maar dat kost per stap een koppeling. Wie D kiest, ziet de lijnen niet.
+Tweede vraag mondeling, uit H1.4: "Wat is redundantie, en welk probleem geeft het?" (hetzelfde feit op meer dan één plek; tegenspraak als je een plek vergeet). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Ik heb dit straks nodig bij de kopie.
 Brug: "Vorige les leerden jullie twee nieuwe vormen. Vandaag: wanneer kies je welke? Eerst een verhaal over Eva Lind."
 -->
 
@@ -70,6 +71,8 @@ ONTDEKKEN (0:06 tot 0:08). Voorspel eerst: "Op hoeveel plekken pas je de naam aa
 Klik 1: de plekken lichten op. Links één cel in de tabel auteurs. Rechts twee regels, in twee documenten.
 Klik 2: de aantallen. 1 plek tegen 2 plekken. Bij 12 boeken: 1 tegen 12.
 Laat een leerling zeggen waarom: in de tabel staat Eva één keer, de boeken verwijzen naar haar nummer (H1.3). In de documenten staat haar naam in elk boek, een kopie.
+De klas let op welke plekken oplichten en hoeveel het er zijn. Een leerling verklaart waarom de tabel hier één plek nodig heeft en de documenten twee.
+Verbinding: de tabel naast de documenten van H2.1 (vorige les en deze).
 Nog niet zeggen dat de tabel dus beter is. "Wacht. We doen nu de andere kant op."
 -->
 
@@ -85,6 +88,7 @@ clicks: 2
 ONTDEKKEN (0:08 tot 0:11). Vraag aan de klas, eerst alleen: "Je wilt de pagina van Code en koffie tonen: titel, auteurs, reviews. Hoeveel losse stukjes moet je bij elkaar zoeken, in tabellen en in documenten?" Wisbordje, twee getallen: links en rechts.
 Klik 1: wat je nodig hebt licht op. Links: een rij in boeken, twee in boek_auteur, twee in auteurs, twee in reviews. Rechts: één document.
 Klik 2: vier tabellen tegen één document. In SQL: drie keer JOIN (C5.4). In het document: één opzoeking, alles ligt bij elkaar.
+De klas let op hoeveel stukjes oplichten links en rechts. Een leerling verklaart waarom de pagina in het document één opzoeking is.
 Vraag: "Wat viel je op?" Verwacht: "De ene is makkelijk om te wijzigen, de andere om te lezen." Laat het een leerling zeggen. Als het niet komt: "Wie won bij wijzigen? Wie won bij lezen?"
 -->
 
@@ -109,15 +113,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Van elk paradigma een sterk en een zwak punt noemen
-- Bij een wijziging tellen hoeveel plekken je aanpast
-- Bij een toepassing kiezen en twee redenen geven
+- Noemen: sterk en zwak punt per paradigma
+- Tellen: plekken bij een wijziging
+- Kiezen: een vorm met twee redenen
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). De doelen komen bewust na het Eva-Lind-spel: de klas heeft het idee al zelf gevonden.
 Waarom dit ertoe doet: wie een database kiest, kiest ook wat makkelijk wordt en wat moeilijk. Wie de afweging kan maken, kiest niet op gewoonte maar op wat de toepassing vaak doet. Dat is de eindterm: naast het relationele paradigma minstens één ander paradigma beschrijven en afwegen.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Wat er vandaag niet bij komt: kosten, snelheid in milliseconden, namen van echte producten. We blijven bij de vraag "wat gebeurt het vaakst en wat gaat er mis".
 -->
 
@@ -140,6 +145,7 @@ Een lus langs alle documenten. Mis je er één: dan heeft één persoon twee nam
 
 <!--
 UITLEG stap 2 (0:13 tot 0:15). Eén idee: een kopie in een document kost bij elke wijziging een lus langs alle documenten, en een vergeten kopie geeft een tegenspraak.
+Ik loop de code regel voor regel na en zeg de waarden hardop: "boek is nu Het stille meer, i is 0, daar staat Eva Lind." Haakt een leerling af, dan schrijf ik de drie documenten op het bord en loop ik met mijn vinger langs de lus.
 Hardop: "Ik loop langs alle documenten. In elk document loop ik langs de auteurs. Staat daar Eva Lind? Dan vervang ik die. Vergeet ik een document, dan staat er in de ene Eva Lind en in de andere Eva Dekker. Is dat dezelfde persoon? De database weet het niet."
 Dit is de redundantie uit H1.4: hetzelfde feit op meer dan één plek. In de tabel staat het feit één keer: één cel, geen tegenspraak. Zeg het woord redundantie hardop; de klas kent het.
 Eerlijk erbij: je kunt in een document ook een verwijzing naar de auteur zetten (een nummer). Dan heb je geen kopie meer, maar wel weer een koppeling, en lees je langzamer. Dat is een afweging, geen fout. Vwo bekijkt dit in opdracht 3d.
@@ -213,6 +219,7 @@ Klik 0: één stap. Links een korte zoekopdracht (vriendschap is de tabel met pa
 Klik 1, 2, 3: elke stap erbij is links een regel JOIN erbij: dezelfde tabel opnieuw koppelen. Je moet het aantal stappen vooraf weten. Rechts verandert alleen het getal in de aanroep.
 Zeg: "In de tabel is elke stap een extra koppeling in de tekst van de zoekopdracht. In de graaf is een stap gewoon een ronde van dezelfde lus."
 Eerlijk erbij: SQL kan het ook met een recursieve zoekopdracht (WITH RECURSIVE). Dat is veel ingewikkelder om te schrijven, en het hoort niet bij de kern. Zeg dat het kan.
+De klas let op wat er links verandert bij elke stap erbij (een JOIN meer) en wat er rechts verandert (alleen het getal). Een leerling verklaart het verschil. Verbinding: de zoekopdracht links naast de lus rechts (van weergave naar weergave).
 Nuance voor wie het nakijkt: de zoekopdracht links telt wandelingen van precies dat aantal stappen; de functie rechts geeft iedereen binnen dat aantal stappen, zonder dubbelen. Het gaat hier om de vorm van het werk, niet om hetzelfde antwoord.
 -->
 
@@ -318,14 +325,22 @@ Minder dan 80% goed: opdracht 2 samen doen voor het zelfstandig werken, en de ti
 
 - Havo: opdracht 3, dan 4
 - Vwo: opdracht 3a tot c, dan 5
-- Klaar? Opdracht 6
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 7. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 3, 4 en 5 goed gingen.
-Ik loop rond en begin bij de leerlingen die bij de wisbordjes twijfelden. Alles op papier, geen computer nodig.
-Opdracht 6 (computer, afweging.py) is huiswerk voor de snelle leerlingen, ongeveer 15 minuten.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 3, 4 en 5 goed gingen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Wie bij controle 3, 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je je reden?". Alles op papier, geen computer nodig.
+Opdracht 6 (computer, afweging.py) is huiswerk, ongeveer 15 minuten.
 Het lesplan zegt per opdracht hoeveel minuten ik reken.
 -->
 
@@ -345,7 +360,7 @@ EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Vraag 1 (doel 1): sterk: alles over één ding bij elkaar, of elk ding eigen vakjes. Zwak: kopieën bij wijzigen, of tellen over alle documenten. Streng nakijken op één sterk en één zwak punt, in eigen woorden. De andere twee vormen komen in het werkblad (opdracht 3 en 4).
 Vraag 2 (doel 3): elke app met één ding lezen en eigen vakjes, zoals een productpagina of een bericht. Een reden is verplicht.
 Vraag 3 (doel 2): documenten: 12. Tabel: 1 (alleen de rij van Eva in de tabel auteurs).
-Ik sorteer de briefjes na de les op vraag 2. Dat bepaalt wat ik aan het begin van H2.4 herhaal (die les opent met een ophaalvraag over de vorm): bij veel foute antwoorden doe ik daar eerst één casus samen.
+Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 2 goed, dan doe ik aan het begin van H2.4, na de ophaalvraag over de vorm, eerst één casus samen.
 -->
 
 ---

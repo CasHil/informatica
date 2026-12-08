@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: de wasserette (samen met je buurman of buurvrouw)
 
 Vier ladingen was (lading 1 tot en met 4). Elke lading moet eerst **wassen** (W), dan **drogen** (D), dan **opvouwen** (O). Elke stap duurt een uur. Er is één wasmachine, één droger en één persoon die opvouwt. Elk apparaat doet één lading tegelijk.
@@ -29,7 +31,7 @@ De processor haalt een instructie op, decodeert hem en voert hem uit (elke stap 
 
 **klokslagen = instructies + 2 + 2 × genomen sprongen**
 
-**a.** Het programma voor 4 keer 2 uit K3.3 voert 19 instructies uit. Welke sprongen worden genomen? Schrijf ze op.
+**a.** (traceren) Het programma voor 4 keer 2 uit K3.3 voert 19 instructies uit. Welke sprongen worden genomen? Schrijf ze op.
 
 .................................................................................................
 
@@ -80,7 +82,7 @@ Vijf rekentaken: P = 8 min 3, Q = 2 × 6, R = 7 + 1, S = P + Q, T = S + R. Elke 
 
 Een processor kan gokken wat een sprong gaat doen. Stel: de machine gokt bij elke SPRING dat hij wordt genomen, en bij elke SPRING0 dat hij niet wordt genomen. Klopt de gok, dan kost de sprong niets. Klopt de gok niet, dan kost hij 2 klokslagen.
 
-**a.** In het programma voor 4 keer 2 (19 instructies): welke sprong gokt de machine fout? Hoeveel keer?
+**a.** (traceren) In het programma voor 4 keer 2 (19 instructies): welke sprong gokt de machine fout? Hoeveel keer?
 
 .................................................................................................
 
@@ -105,8 +107,8 @@ def klokslagen(spoor):
     return len(spoor) + 2 + 2 * ....
 ```
 
-**a.** Maak de functie af. Voorspel eerst wat `klokslagen([0, 1, 4, 5, 6])` geeft en controleer het dan met Python.
+**a.** (traceren en schrijven) Maak de functie af. Voorspel eerst wat `klokslagen([0, 1, 4, 5, 6])` geeft en controleer het dan met Python.
 
-**b.** Het spoor voor 7 keer 3 is `list(range(8)) * 3 + [0, 1, 8]`. Wat geeft `klokslagen` ervoor? Controleer met je antwoord op opdracht 2b.
+**b.** (traceren) Het spoor voor 7 keer 3 is `list(range(8)) * 3 + [0, 1, 8]`. Wat geeft `klokslagen` ervoor? Controleer met je antwoord op opdracht 2b.
 
-**c.** Hoeveel klokslagen kost een lus die 10 keer rondgaat (`list(range(8)) * 10 + [0, 1, 8]`)? En zonder pijplijn (3 stappen per instructie)? Hoeveel keer sneller is de pijplijn?
+**c.** (traceren) Hoeveel klokslagen kost een lus die 10 keer rondgaat (`list(range(8)) * 10 + [0, 1, 8]`)? En zonder pijplijn (3 stappen per instructie)? Hoeveel keer sneller is de pijplijn?

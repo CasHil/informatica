@@ -36,6 +36,21 @@ VOORKENNIS (0:00 tot 0:04). Ophalen uit D1.16 en C2.1: de kaart van een ding, al
 Dit is de kaart van fiets 14 uit C2.1. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Wie B kiest, print de sleutel in plaats van de waarde. Wie A kiest, pakt de verkeerde waarde. Wie D kiest, denkt dat "band" geen sleutel is: wijs de aanhalingstekens aan.
 Dan: "Elke kaart van vorige les is zo'n dictionary. Vandaag: zijn er andere manieren om dezelfde gegevens op te schrijven?"
+Tweede vraag mondeling, uit C1.1 (een eerdere unit): "In C1.1 stond de zin: de app slaat elke rit op. Welk van de vier doelen is dat?" Bewaren. Naamstokje, minstens drie seconden wachten, een tweede leerling herhaalt het in eigen woorden. Zeg erbij: vandaag gaat het om hoe je dat bewaart, in welke vorm.
+-->
+
+---
+
+# Dit is de weg door C3
+
+- Les 1: wat een vorm bewaart
+- Les 2: welke vorm past, en waarom
+- Steeds: dezelfde gegevens, andere vorm
+
+<!--
+OVERZICHT (binnen de vier minuten van het begin, een halve minuut). Unit C3 heeft twee lessen.
+Les 1 (vandaag): wat een vorm wel en niet bewaart. Les 2 (C3.2): welke vorm je kiest, en waarom.
+Zeg: "Vandaag zie je wat een vorm kost. Volgende les kies je er een."
 -->
 
 ---
@@ -50,7 +65,9 @@ clicks: 3
 ONTDEKKEN (0:04 tot 0:11). De vier vormen staan ook op het werkblad (opdracht 1). Het zijn bekende vormen uit D1.13 tot en met D1.18.
 Stap A (4 minuten, tweetallen): bij elke vraag en elke vorm schrijf je ja of nee: staat het antwoord erin? Vragen: 1. Welke klas heeft Daan? 2. Welk cijfer heeft Noor? 3. Wie zit in 4A?
 Stap B (3 minuten): klikken. Klik 1: de klassen. Sommige vormen hebben ze niet, die krijgen een label. Klik 2: alles van Noor. Klik 3: de cijfers.
-Ik vraag eerst wat de tweetallen hebben. Verwachte uitkomst: vraag 2 kan in alle vier, vraag 1 en 3 alleen in vorm 3 en 4.
+Ik vraag eerst wat de tweetallen hebben: dat is hun voorspelling.
+De klas let op: bij welke vormen krijgt de klas een label, en klopt dat met wat zij opschreven? Een leerling verklaart: in die vorm is er geen plek voor de klas.
+Verwachte uitkomst: vraag 2 kan in alle vier, vraag 1 en 3 alleen in vorm 3 en 4.
 Zeg niets over "representatie" of welke vorm beter is. Vragen die helpen: "Wat gebeurt er met de klas in vorm 1?"
 -->
 
@@ -74,15 +91,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Dezelfde gegevens in twee vormen schrijven
-- Zeggen wat een vorm wel en niet bewaart
-- Een vorm met een lus omzetten
+- Opschrijven: dezelfde gegevens in twee vormen
+- Benoemen: wat een vorm niet bewaart
+- Voorspellen: wat er na de lus staat
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). Na de ontdekking: de klas heeft net zelf gezien dat vormen verschillen.
 Waarom dit ertoe doet: elke keer dat je gegevens opslaat, kies je een vorm. Je kiest daarmee ook wat je kwijtraakt en wat je makkelijk kunt vragen. Vorige les zochten we de gegevens, nu schrijven we ze op. De volgende les vergelijken we de vormen.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria.
 Elk doel komt terug in een controle en in het exit-ticket.
 -->
 
@@ -217,7 +235,8 @@ Klik 1: "Eerst de bron: de lijst met de eerste twee kaarten van onze vier staat 
 Klik 2 tot en met 4: "De lus pakt een kaart. Wat wil ik bewaren? De naam als sleutel, het cijfer als waarde. Dat is mijn keuze. De klas laat ik liggen: ik gebruik hem niet."
 Klik 5 tot en met 7: "Weer een kaart, weer een laatje."
 Klik 8: print.
-Vraag voor de laatste klik: "Wat staat er nu in cijfers?" Daarna pas klikken.
+Ik loop de code regel voor regel na en noem de waarden hardop. Haakt een leerling af, dan ga ik terug naar klik 1 en vraag welke kaart de lus nu pakt.
+Vraag voor de laatste klik: "Wat staat er nu in cijfers?" Dat is de voorspelling; daarna pas klikken. Een leerling verklaart waarom de klas er niet in staat.
 -->
 
 ---
@@ -272,15 +291,17 @@ Controle: de dictionary is {"Zomerwind": 2011, "Nachtvuur": 2019, "Maanbrug": 20
 
 # Nu jij: werk alleen verder
 
-- Havo: opdracht 3 en 4
-- Vwo: opdracht 3 en 5
-- Klaar? Opdracht 6
+- Havo: 3 en 4. Vwo: 3 en 5.
+- Alleen; eerste twee minuten zonder hulp
+- Hulp: kaart, buur, docent
+- Klaar? Opdracht 6. De rest is huiswerk
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 4 goed ging.
-Begroting: opdracht 3 ongeveer 4 minuten, opdracht 4 ongeveer 6 minuten, opdracht 5 ongeveer 8 minuten. Opdracht 4 en 5 op papier of in Python (computer opstarten kost 3 minuten, dus papier is de norm; typen kan thuis).
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 goed ging.
+Ik zeg alle zes punten van de instructie: wat, hoe, hoe lang (de timer), hulp, wat er met het werk gebeurt (ik kijk mee) en wat je doet als je klaar bent. De eerste twee minuten werkt iedereen zonder hulp.
+Tijdsindeling: opdracht 3 ongeveer 4 minuten, opdracht 4 ongeveer 6 minuten, opdracht 5 ongeveer 8 minuten. Opdracht 4 en 5 op papier of in Python (computer opstarten kost 3 minuten, dus papier is de norm; typen kan thuis).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat niet af is: huiswerk.
 -->
 
@@ -295,7 +316,8 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat niet af 
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Doelen 1, 2 en 3.
 Antwoorden: 1 de klas (of: alles wat niet in de vorm past). 2 {"naam": "Sam", "klas": "4B", "cijfer": 7.5} en {"Sam": 7.5}. 3 omdat de klas bij het omzetten is weggelaten.
-Ik sorteer de briefjes na de les op vraag 3. Dat bepaalt de start van C3.2.
+Doel per vraag: vraag 1 is doel 2, vraag 2 is doel 1, vraag 3 is doel 2 en 3.
+Na de les noteer ik per antwoord het percentage. Zit een vraag onder de 80%, dan begin ik de volgende les met een voorbeeld bij dat doel.
 -->
 
 ---

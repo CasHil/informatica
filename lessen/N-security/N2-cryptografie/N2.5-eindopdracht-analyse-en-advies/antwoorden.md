@@ -11,6 +11,8 @@ Het planningsblad en de korte versie van het beoordelingsmodel staan op het [wer
 
 ## Uitgewerkt voorbeeld: Fietsdeel
 
+RTTI van de stappen op het werkblad: stap 2 (T2), stap 3 (T2), stap 4 (I), stap 5 (I). Stap 1 en 6 zijn planning en controle en krijgen geen label.
+
 Dit is één goed antwoord; er zijn veel andere goede.
 
 **Toepassing.** Gebruikers openen een fiets met de app op hun telefoon en betalen via een betaaldienst van een ander bedrijf. De app praat met een server bij een hostingbedrijf. Vier medewerkers gebruiken een beheerportaal. Er is een back-up. Gegevens: ritten (wie, waar, wanneer: geheim), betaalgegevens (liggen bij de betaaldienst), de opdracht aan het slot (moet kloppen en moet vers zijn), de beschikbaarheid van de app (moet altijd werken).
@@ -120,9 +122,11 @@ Een goed gesprek: de leerling noemt de vier vragen, legt de grens uit met een vo
 
 **Het exit-ticket (slide 15).** Goede antwoorden:
 
-1. Een risico met plek, soort en score, bijvoorbeeld "bij de server, geen back-up die terug te zetten is, organisatie, 2 × 3 = 6".
-2. Een technische en een organisatorische maatregel met grens, bijvoorbeeld "een back-up op een andere plek die niet meeverandert (grens: een kopie die niemand kan terugzetten) en een herstelproef elk half jaar (grens: een ramp die het draaiboek niet noemt)".
-3. Een restrisico met nieuwe score en de keuze, bijvoorbeeld "nieuwe kans 1, gevolg 3: score 3, midden; ik accepteer het, want de maatregel (nog een kopie) kost meer dan het oplevert".
-4. Een getal en een lijstje van wat er nog moet. Wie meer dan 45 minuten schrijft, krijgt van mij een tip om te schrappen.
+1. (T2, doel 1) Een risico met plek, soort en score, bijvoorbeeld "bij de server, geen back-up die terug te zetten is, organisatie, 2 × 3 = 6".
+2. (I, doel 2) Een technische en een organisatorische maatregel met grens, bijvoorbeeld "een back-up op een andere plek die niet meeverandert (grens: een kopie die niemand kan terugzetten) en een herstelproef elk half jaar (grens: een ramp die het draaiboek niet noemt)".
+3. (I, doel 3) Een restrisico met nieuwe score en de keuze, bijvoorbeeld "nieuwe kans 1, gevolg 3: score 3, midden; ik accepteer het, want de maatregel (nog een kopie) kost meer dan het oplevert".
+4. Een getal en een lijstje van wat er nog moet (geen label). Wie meer dan 45 minuten schrijft, krijgt van mij een tip om te schrappen.
+
+Veelgemaakte fouten: bij vraag 1 een score die niet klopt met kans maal gevolg, of een nepmail als techniek; bij vraag 2 twee maatregelen van dezelfde soort of een maatregel zonder grens; bij vraag 3 een nieuwe score 0 of "het kost veel" als restrisico.
 
 **Hoe ik het planningsblad lees.** Een leerling die M1 niet haalt, krijgt een tip en een eerste rij samen. Een leerling die M2 niet haalt, schrijft thuis alleen de maatregelentabel af en laat de rest. Ik zet op mijn lijst wie M3 niet haalt en wie een extra les nodig heeft.

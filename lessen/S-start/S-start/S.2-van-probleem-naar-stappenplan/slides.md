@@ -87,14 +87,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een stappenplan stap voor stap uitvoeren
-- Een stappenplan schrijven en een fout verbeteren
-- Een herhaling korter opschrijven
+- Uitvoeren: eindvakje en kijkrichting noemen
+- Schrijven: een stappenplan, een fout verbeteren
+- Opschrijven: een herhaling met herhaal
 
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). De doelen komen na het huisje: de leerlingen hebben net gevoeld waarom het precies moet.
+DOELEN (0:12 tot 0:13). De doelen komen na het huisje: de leerlingen hebben net gevoeld waarom het precies moet. Per doel een werkwoord en hoe je het laat zien.
 Waarom dit ertoe doet: volgende les schrijf je je eerste programma in Python. Dat is een stappenplan voor een computer, met dezelfde regels als vandaag.
 -->
 
@@ -124,6 +124,7 @@ clicks: 5
 <!--
 VOORDOEN, hardop denken (0:15 tot 0:19). Eén klik per regel die ik schrijf. De zinnen staan in het lesplan.
 Voor de eerste klik splits ik: "De vlag staat twee rijen hoger en twee kolommen naar rechts. Eerst omhoog, dan draaien, dan naar rechts. Drie stukken."
+Ik loop het stappenplan regel voor regel na en noem het vakje en de kijkrichting hardop. Haakt een leerling af, dan voer ik één regel opnieuw uit met een gum op het raster.
 Bij elke regel zeg ik: "Waar staat hij? Waar kijkt hij heen? Wat moet er nu gebeuren?"
 Bij klik 3: "Hij moet naar rechts. Maar 'ga naar rechts' kent hij niet. Draaien en lopen zijn twee opdrachten."
 Vanaf klik 4 zegt de klas de regel voor ik klik.
@@ -158,6 +159,7 @@ clicks: 5
 UITLEG stap 2 en CONTROLE 2 (0:21 tot 0:24). Eén nieuw idee: de robot merkt een fout niet. Hij voert alles uit en eindigt gewoon ergens anders.
 Eerst voorspellen op het wisbordje: "Komt de robot op de vlag? Schrijf ja of nee, en het vakje waar hij eindigt." Dan pas klikken, één klik per regel.
 Hij eindigt op A3. "Zei de robot dat er iets mis was? Nee. Hij deed precies wat er stond."
+Ik zeg waarop de klas let: waar de robot kijkt na elke regel. Na de laatste klik verklaart een leerling waar het misging.
 Laat nog niet zeggen welke regel fout is: dat is de volgende slide.
 -->
 
@@ -204,7 +206,7 @@ clicks: 12
 
 <!--
 UITLEG stap 3 en CONTROLE 6 (0:32 tot 0:34). Eerst voorspellen: iedereen tekent de figuur op het wisbordje. Dan klik ik de twaalf regels door.
-Een vierkant. "Kijk nu naar de lijst, niet naar het raster. Wat valt je op?" Drie regels komen vier keer terug.
+Een vierkant. "Kijk nu naar de lijst, niet naar het raster. Wat valt je op?" Drie regels komen vier keer terug. Ik zeg waarop de klas let: welke regels terugkomen. Een leerling verklaart waarom het een vierkant is.
 "Ik heb geen zin om twaalf regels te schrijven. Hoe zou jij dit korter opschrijven?" Laat twee leerlingen een voorstel doen.
 -->
 
@@ -250,12 +252,19 @@ Minder dan 80% goed: ik schrijf de zes opdrachten uit op het bord en zet er hake
 
 - Havo: opdracht 2, 3 en 4a
 - Vwo: opdracht 2a, 4 en 5a
-- Klaar? Opdracht 6
+- Hoe: alleen, eerste twee minuten zonder hulp
+- Hulp: hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:46). Alleen starten als controle 5 en 7 goed gingen.
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 5 en 7 goed gingen. Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is, is huiswerk) en klaar (opdracht 6).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Tip voor wie vastloopt: schuif met een gum als robot over het raster en zet een pijltje voor de kijkrichting.
 Wat niet af is, is huiswerk: havo 4b en 4c, vwo de rest van 5.
 -->
@@ -279,7 +288,7 @@ EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 1: C2, hij kijkt naar rechts (doel 1).
 2: vooruit, vooruit, draai rechts, vooruit. Regel 2 en 3 wisselen van plek (doel 2).
 3: herhaal 2 keer: vooruit, draai links (doel 3).
-Ik sorteer de briefjes na de les op vraag 2: wie daar vastloopt, zet ik in D1.1 naast iemand die het had.
+Ik sorteer de briefjes na de les op vraag 2 en noteer het percentage per antwoord: wie daar vastloopt, zet ik bij het samenstellen van de tweetallen in D1.1 naast iemand die het had.
 -->
 
 ---

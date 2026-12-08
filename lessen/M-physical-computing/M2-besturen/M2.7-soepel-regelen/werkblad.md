@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 De kamer: het doel is 20 graden. De regelaar krijgt de meting en geeft een vermogen tussen 0 en 100 procent.
 
 De formule van de proportionele regelaar: **afwijking = doel min meting, vermogen = KP maal afwijking**, daarna begrenzen: boven 100 wordt het 100, onder 0 wordt het 0.
@@ -26,7 +28,7 @@ KP is 40. Vul de tabel in. Rij a doe ik voor, rij b doen we samen, de rest doe j
 
 Open `materiaal/regelaar.py` in Thonny (of een andere editor). Bovenaan staat `KP = 40`. Het programma tekent de kamer met een aan/uit-regeling en daarna met jouw regelaar, en geeft vier getallen.
 
-**a.** Verander `KP` in 10 en draai het programma. Doe hetzelfde voor 100 en 400. Vul de tabel in met de getallen onder het tweede plaatje (na `--- proportioneel`).
+**a. (traceren)** Verander `KP` in 10 en draai het programma. Doe hetzelfde voor 100 en 400. Vul de tabel in met de getallen onder het tweede plaatje (na `--- proportioneel`).
 
 | KP | hoogste temperatuur | laagste na minuut 20 | afwijking na 60 minuten |
 | --- | --- | --- | --- |
@@ -35,13 +37,13 @@ Open `materiaal/regelaar.py` in Thonny (of een andere editor). Bovenaan staat `K
 | 100 | | | |
 | 400 | | | |
 
-**b.** Welke KP geeft de kleinste afwijking na 60 minuten? ........
+**b. (uitleggen)** Welke KP geeft de kleinste afwijking na 60 minuten? ........
 
-**c.** Welke KP schiet het verst door het doel heen? ........
+**c. (uitleggen)** Welke KP schiet het verst door het doel heen? ........
 
-**d.** Het aan/uit-plaatje bovenaan geeft hoogste temperatuur 21,9. Met welke KP lijkt de proportionele regeling hier het meest op? Wat zegt dat over aan/uit? ........
+**d. (uitleggen)** Het aan/uit-plaatje bovenaan geeft hoogste temperatuur 21,9. Met welke KP lijkt de proportionele regeling hier het meest op? Wat zegt dat over aan/uit? ........
 
-**e.** Je moet een KP kiezen voor een kamer waar het nooit meer dan een graad te warm mag worden (hoogstens 21,0). Welke KP uit de tabel mag, en welke is dan het nauwkeurigst? Wat kost dat? ........
+**e. (uitleggen)** Je moet een KP kiezen voor een kamer waar het nooit meer dan een graad te warm mag worden (hoogstens 21,0). Welke KP uit de tabel mag, en welke is dan het nauwkeurigst? Wat kost dat? ........
 
 ## Opdracht 3: waarom hij niet op 20 komt (papier)
 
@@ -91,11 +93,11 @@ def regel(meting):
 
 Zet `KP` weer op 40 en draai het programma.
 
-**a.** Wat is de afwijking na 60 minuten? En de hoogste temperatuur? ........
+**a. (traceren)** Wat is de afwijking na 60 minuten? En de hoogste temperatuur? ........
 
-**b.** Leg uit waarom de afwijking nu wel verdwijnt. Tip: wat gebeurt er met `geheugen["som"]` zolang de kamer onder 20 zit? ........
+**b. (uitleggen)** Leg uit waarom de afwijking nu wel verdwijnt. Tip: wat gebeurt er met `geheugen["som"]` zolang de kamer onder 20 zit? ........
 
-**c.** Wat is het nadeel in de grafiek? ........
+**c. (uitleggen)** Wat is het nadeel in de grafiek? ........
 
 ## Opdracht 5 (extra, micro:bit)
 

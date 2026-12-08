@@ -18,32 +18,34 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. zeggen wat de processor, het werkgeheugen en de opslag doen;
-2. opdrachten uitvoeren die een adres en een inhoud gebruiken (LEES, SCHRIJF, rekenen in de processor) en zeggen wat er daarna in het geheugen staat;
-3. uitleggen waarom wat je niet hebt opgeslagen verdwijnt als de stroom uitvalt.
+1. **beschrijven** wat de processor, het werkgeheugen en de opslag doen (begrijpen). Je laat het zien door per onderdeel één taak op te schrijven;
+2. opdrachten die een adres en een inhoud gebruiken (LEES, SCHRIJF, rekenen in de processor) **uitvoeren** en zeggen wat er daarna in het geheugen staat (toepassen). Je laat het zien door na elke opdracht A, B en het geheugen op te schrijven;
+3. **voorspellen** wat er verdwijnt en wat blijft als de stroom uitvalt (toepassen). Je laat het zien door te noemen wat je kwijt bent en wat de opslag nog heeft.
 
 Waarom dit ertoe doet: wie weet wat waar staat, snapt waarom een computer traag wordt als het werkgeheugen vol is, waarom je werk kwijt kunt raken en wat je moet kopen als je een apparaat sneller wilt maken. Het is ook de basis voor E1.3: daar spelen we de processor zelf.
 
-De doelen komen op slide 6, na het kluisjesspel: de leerlingen vinden eerst zelf hoe je met een geheugen praat.
+De doelen komen op slide 6, na het kluisjesspel: de leerlingen vinden eerst zelf hoe je met een geheugen praat. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over de lagen | Schrijft een letter, steekt op |
+| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over de lagen | Schrijft een letter, houdt het bordje omhoog |
 | 0:03 | Ontdekken: spel | 3 | Legt de spelregels uit | Luistert |
 | 0:04 | Ontdekken: kluisjes | 4 | Speelt het geheugen, voert de vragen uit | Schrijft in tweetallen vragen op voor een som (opdracht 1) |
 | 0:12 | Uitleg stap 1 | 5 | Geeft adres en inhoud hun naam | Zegt het in eigen woorden |
 | 0:14 | Leerdoelen | 6 | Benoemt de doelen en het waarom | Luistert |
-| 0:15 | Controle 1 | 7 | Wisbordvraag adres of inhoud | Schrijft, steekt op |
+| 0:15 | Controle 1 | 7 | Wisbordvraag adres of inhoud | Schrijft, houdt het bordje omhoog |
 | 0:17 | Voordoen | 8 | Speelt 7 + 5 door processor en geheugen | Voorspelt, noemt per klik wat gebeurt |
-| 0:22 | Controle 2 | 9 | Wisbordvraag over lezen | Schrijft, steekt op |
+| 0:22 | Controle 2 | 9 | Wisbordvraag over lezen | Schrijft, houdt het bordje omhoog |
 | 0:24 | Uitleg stap 2 | 10 | Laat werkgeheugen en opslag zien | Voorspelt wat na stroomuitval blijft |
-| 0:27 | Controle 3 | 11 | Wisbordvraag stroomuitval | Schrijft, steekt op |
+| 0:27 | Controle 3 | 11 | Wisbordvraag stroomuitval | Schrijft, houdt het bordje omhoog |
 | 0:29 | Begeleide inoefening | 12 | Ik doe 1 en 2, wij doen 3 en 4 | Werkblad opdracht 2, laatste drie alleen |
-| 0:34 | Controle 4 | 13 | Wisbordvraag uitkomst | Schrijft, steekt op |
+| 0:34 | Controle 4 | 13 | Wisbordvraag uitkomst | Schrijft, houdt het bordje omhoog |
 | 0:35 | Zelfstandig werken | 14 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:45 | Afsluiting | 15, 16 | Exit-ticket, vooruitblik | Vult briefje in |
+
+Het langste stuk uitleg achter elkaar is het voordoen op slide 8: 5 minuten, waarin de klas voorspelt en per klik zegt wat er gebeurt.
 
 De tijden tellen op tot 50 minuten: 3 + 1 + 8 + 2 + 1 + 2 + 5 + 2 + 3 + 2 + 5 + 1 + 10 + 4 + 1 = 50.
 
@@ -59,7 +61,8 @@ De tijden tellen op tot 50 minuten: 3 + 1 + 8 + 2 + 1 + 2 + 5 + 2 + 3 + 2 + 5 + 
 - Wie D kiest, heeft de lagen niet als niveaus begrepen. Terug naar E1.1: "Kun je het aanraken?"
 - Bij minder dan 80% goed herhaal ik in één minuut de stapel van E1.1 voor ik het spel start.
 - Mondeling: "In D1.2 zat `x = 5` in het geheugen. Vandaag openen we dat geheugen."
-- E1.1 beloofde: bij veel foute antwoorden op vraag 2 van het exit-ticket (de reis door de lagen) speel ik nu in één minuut de reis van Opslaan opnieuw af (slide 8 van E1.1: de vraag gaat omlaag, het antwoord omhoog) voor ik het spel start.
+- Tweede vraag, mondeling, uit D1.13 (een eerdere unit): "Welke index heeft het eerste element van een lijst?" Nul. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Dat heb ik straks nodig: het eerste vakje van het geheugen heeft adres 0.
+- Was minder dan 80% goed bij vraag 2 van het exit-ticket van E1.1 (de reis door de lagen), dan speel ik nu in één minuut de reis van Opslaan opnieuw af (slide 9 van E1.1: de vraag gaat omlaag, het antwoord omhoog) voor ik het spel start.
 
 ## Uitleg in kleine stappen
 
@@ -69,6 +72,8 @@ De tijden tellen op tot 50 minuten: 3 + 1 + 8 + 2 + 1 + 2 + 5 + 2 + 3 + 2 + 5 + 
 | 1 | 5 | Het nummer heet adres, het getal in het vakje inhoud | Hoe Python namen aan adressen koppelt |
 | 2 | 8 | De processor rekent in een paar eigen vakjes en praat met het geheugen via LEES en SCHRIJF | Hoe de processor zijn opdrachten krijgt (E1.3) |
 | 3 | 10 | Werkgeheugen is snel en vergeet, opslag is trager en onthoudt | Hoe een SSD of RAM-chip werkt, cache |
+
+**Verbinding:** op slide 5 zeg ik dat de index van een lijst (D1.13) hetzelfde idee is als het adres van een vakje, en dat Python de naam `x` (D1.2) aan een adres koppelt (eerdere lessen naar deze les). In opdracht 6 staat dezelfde reeks opdrachten als in opdracht 2, nu in Python (van weergave naar weergave).
 
 **Ontdekken: jij bent de processor (slide 3 en 4, 9 minuten).** Dit is de kern van de les. Ik ben het geheugen en speel dat met de component op slide 4.
 
@@ -97,11 +102,13 @@ Het aantal vragen telt de component zelf mee ("Vragen aan het geheugen"). Minder
 | 6 | "SCHRIJF A naar 6. Nu stuur ik twee dingen: het adres en de inhoud." |
 | 7 | "Vakje 6 is overschreven: de oude 9 is weg. Schrijven wist wat er stond. Lezen niet." |
 
+**Demo: voorspellen, waarnemen, verklaren.** De klas voorspelt vóór klik 2 wat er uit vakje 3 terugkomt. Ik zeg waar ze op moet letten: wat er in vakje 3 staat vóór en na het lezen. Na klik 7 verklaart een leerling, gekozen met een naamstokje, waarom lezen niets verandert en schrijven wel. Bij de code (regel voor regel) zeg ik bij elke regel de waarden van A en B hardop; haakt een leerling af, dan doe ik die regel nog eens met de kluisjes van slide 4.
+
 Ik zeg elke keer dezelfde zin: bij lezen "Ik zeg een adres, ik krijg een inhoud", bij schrijven "Ik zeg een adres en een inhoud." Nu blijkt ook wie rekent: de processor, nooit het geheugen.
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -147,20 +154,29 @@ Na afloop: 4, 9, 2, 11, 8, 1, 7, 3.
 
 ## Zelfstandig werken
 
-**Slide 14, 10 minuten.** Alleen starten als controle 3 en 4 goed gingen. Anders eerst opdracht 2 klassikaal afmaken en de zelfstandige tijd inkorten. De opdrachten zijn op papier; er is geen computer nodig in de les.
+**Slide 14, 10 minuten.** Begin pas als controle 3 en 4 goed gingen. Anders eerst opdracht 2 klassikaal afmaken en de zelfstandige tijd inkorten. De opdrachten zijn op papier; er is geen computer nodig in de les.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 3 | Welk onderdeel doet dit? (processor, werkgeheugen of opslag; zes situaties) | in de les | overslaan | 4 |
-| 4 | Een tweede programma uitvoeren (zeven regels) | in de les | in de les | 4 havo, 3 vwo |
-| 5 | Een programma schrijven en redeneren (twee registers, waarom geen snel geheugen voor alles) | extra | in de les | 6 |
-| 6 | Het geheugen in Python nabouwen met een lijst | huiswerk | huiswerk | 12 |
+De instructie telt mee in de tien minuten en staat ook op de slide:
+
+- Wat: havo opdracht 3 en 4; vwo opdracht 4 en 5.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: tien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Opdracht 6 is huiswerk.
+- Klaar: opdracht 6, onderdeel a en b op papier.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 3 | vastzetting | Welk onderdeel doet dit? (processor, werkgeheugen of opslag; zes situaties) | in de les | overslaan | 4 |
+| 4 | vastzetting | Een tweede programma uitvoeren (zeven regels) | in de les | in de les | 4 havo, 3 vwo |
+| 5 | synthese | Een programma schrijven en redeneren (twee registers, waarom geen snel geheugen voor alles) | extra | in de les | 6 |
+| 6 | verdieping | Het geheugen in Python nabouwen met een lijst | huiswerk | huiswerk | 12 |
 
 Havo: opdracht 3 (4) en 4 (4), twee minuten ruimte. Vwo: opdracht 4 (3) en 5 (6), één minuut ruimte. Wie klaar is, begint aan opdracht 6 op papier (a en b).
 
 **Huiswerk:** opdracht 6, ongeveer 12 minuten inclusief het opstarten van de computer en Thonny, voor beide routes. Havo: wat van opdracht 4 niet af is erbij (hoogstens 3 minuten). Vwo: wat van opdracht 5 niet af is erbij (hoogstens 4 minuten).
 
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 3 of 4 onder de balk zat, werkt de eerste minuten met mij aan opdracht 4 (de makkelijkste) en gaat daarna zelfstandig verder. Ik geef opmerkingen over de aanpak, geen cijfer: bij opdracht 3 vraag ik "Wat is je volgende stap?", bij opdracht 4 "Hoe controleer je dat?".
 
 ## Afsluiting (exit-ticket)
 
@@ -171,7 +187,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 3. Je typt een verslag en de stroom valt uit. Wat is weg? (doel 3; alles wat je niet had opgeslagen)
 4. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 2: wie 8 schrijft, heeft de A = A + A gemist; wie 4 schrijft, verdubbelt het adres 2 in plaats van de inhoud 8. Slide 16 is de vooruitblik: vandaag gaf ik de opdrachten. Een echte processor krijgt ze niet van mij maar uit het geheugen. In E1.3 spelen we zelf die processor, met een eigen kleine machine.
+Na de les sorteer ik de briefjes op vraag 2 en noteer ik per antwoord het percentage. Vraag 2: 16 … %, 8 … %, 4 … %, anders … %. Vraag 1 en 3: goed … %, fout … %. Wie 8 schrijft, heeft de A = A + A gemist; wie 4 schrijft, verdubbelt het adres 2 in plaats van de inhoud 8. Is minder dan 80% goed bij vraag 2, dan doe ik aan het begin van E1.3 één extra opdrachtenreeks van drie regels op het bord voor ik verder ga (zie E1.3, Voorkennis activeren). Slide 16 is de vooruitblik: vandaag gaf ik de opdrachten. Een echte processor krijgt ze niet van mij maar uit het geheugen. In E1.3 spelen we zelf die processor, met een eigen kleine machine.
 
 ## Differentiatie havo/vwo
 
@@ -182,19 +198,25 @@ Na de les sorteer ik de briefjes op vraag 2: wie 8 schrijft, heeft de A = A + A 
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Het geheugen rekent mee | Antwoord C bij controle 1 | Slide 8: het geheugen bewaart en antwoordt, de processor rekent |
-| Lezen haalt het getal weg | Antwoord A of B bij controle 2 | Slide 8, klik 2: het vakje heeft na het lezen dezelfde inhoud |
-| Adres en inhoud door elkaar | Antwoord A bij controle 1, 4 bij het exit-ticket | De kluisjes: het nummer erop is het adres, wat erin zit de inhoud |
-| "Geheugen" is één ding | Antwoord A of B bij controle 3 | Slide 10: werkgeheugen vergeet, opslag onthoudt; in de winkel heet de opslag vaak "geheugen" |
-| Een programma draait vanuit de opslag | Leerling zegt dat Word direct in de opslag werkt | Slide 10, klik 1: er gaat een kopie naar het werkgeheugen |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Het nummer van een vakje | adres | Het nummer dat je tegen het geheugen zegt | 3 in "LEES 3" | De 7 die je terugkrijgt |
+| Het getal in een vakje | inhoud | Het getal dat het geheugen teruggeeft | 7 in vakje 3 | Het nummer van het vakje |
+| Geheugen dat vergeet | werkgeheugen | Snel geheugen voor wat nu gebruikt wordt, leeg bij stroomuitval | Waar de kopie van Word staat | De SSD of harde schijf (dat is de opslag) |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Het geheugen rekent mee | Antwoord C bij controle 1 | Bij elke klik zeggen wie rekent (slide 8) | Slide 8: het geheugen bewaart en antwoordt, de processor rekent | Hypothese |
+| Lezen haalt het getal weg | Antwoord A of B bij controle 2 | De klas voorspelt wat er in vakje 3 staat na het lezen | Slide 8, klik 2: het vakje heeft na het lezen dezelfde inhoud | Hypothese |
+| Adres en inhoud door elkaar | Antwoord A bij controle 1, 4 bij het exit-ticket | Elke keer dezelfde zin: "Ik zeg een adres, ik krijg een inhoud" | De kluisjes: het nummer erop is het adres, wat erin zit de inhoud | Hypothese |
+| "Geheugen" is één ding | Antwoord A of B bij controle 3 | Altijd "werkgeheugen" of "opslag" zeggen, nooit alleen "geheugen" | Slide 10: werkgeheugen vergeet, opslag onthoudt; in de winkel heet de opslag vaak "geheugen" | Hypothese |
+| Een programma draait vanuit de opslag | Een leerling zegt dat Word direct in de opslag werkt | Slide 10, klik 1 laten voorspellen | Slide 10, klik 1: er gaat een kopie naar het werkgeheugen | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- E1.2` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Slide 4 is een interactieve component die ik zelf bedien (hangt niet aan het kliknummer; "Opnieuw" zet alle kluisjes terug). Slide 8 en 10 hangen aan het kliknummer, dus terugklikken en direct springen werken.
+- Wisbordjes en stiften, briefjes voor het exit-ticket. De wisbordjes dienen de controlemomenten bij doel 1, 2 en 3.
+- De kluisjes op slide 4 zijn een interactieve component (doel 2: de leerling ontdekt adres en inhoud) die ik zelf bedien (hangt niet aan het kliknummer; "Opnieuw" zet alle kluisjes terug). Slide 8 en 10 hangen aan het kliknummer, dus terugklikken en direct springen werken.
 - Geen computer nodig voor de leerlingen in de les; opdracht 6 (huiswerk) heeft Python nodig (3.11 of nieuwer, bijvoorbeeld Thonny).
 - Feiten: ik noem alleen dat de opslag trager is dan het werkgeheugen, geen getal. Er is niets wat ik niet kon nakijken. De omschrijving van een byte als 0 tot en met 255 komt uit C4.1.

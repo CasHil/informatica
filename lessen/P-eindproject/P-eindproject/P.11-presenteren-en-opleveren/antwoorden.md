@@ -2,7 +2,7 @@
 
 Het oordeel over het eindproject volgt het raamwerk "Beoordeling eindproject" in [P.1](../P.1-een-kans-zien/antwoorden.md). Vandaag levert bewijs voor het onderdeel "Oplevering en presentatie" en voor het samenwerken. Hieronder staan de presentatiecriteria in detail; het is geen tweede rubric, het is de uitwerking van dat ene onderdeel.
 
-## Opdracht 1: de twee pitches
+## Opdracht 1 (T1): de twee pitches
 
 **Pitch 1** (over de techniek): "Wij maakten Kluslijst in Python. Het heeft een while-lus en een lijst met dictionaries. Het is 84 regels en heeft vijf functies."
 
@@ -12,7 +12,7 @@ Wat Ria nog niet weet na pitch 1: voor wie het is, wat ze ermee kan, of het werk
 
 Welke pitch Ria wil horen: pitch 2, omdat hij het probleem noemt, het laat zien, bewijst dat het werkt en eerlijk zegt wat nog niet kan.
 
-## Opdracht 2: een voorbeeld voor Kluslijst
+## Opdracht 2 (T2): een voorbeeld voor Kluslijst
 
 | Deel | Voorbeeld |
 | --- | --- |
@@ -30,7 +30,7 @@ Veelgemaakte fouten:
 - Deel 3 zonder getal: "testers vonden het fijn". Een bewijs heeft een aantal en wat ze deden.
 - Deel 4 ontbreekt of is "alles werkt". Vraag: "Wat gebeurt er als ik hier een letter typ?" Bijna elk product heeft een gebrek.
 
-## Opdracht 3: het opleverdossier
+## Opdracht 3 (T1): het opleverdossier
 
 De lijst op het werkblad is de norm; een groep met alle punten gedaan heeft de oplevering compleet. Wat vaak ontbreekt: de startregel in één regel, wat het niet kan, het testrapport, en de verklaring over eigen werk en hulp. Controleer vooral dat de tests nog slagen na de laatste verandering uit P.10: een product waarvan de tests falen, is niet opgeleverd.
 
@@ -59,7 +59,7 @@ De code staat in kluslijst.py. De tests staan in test_kluslijst.py en draai je m
 
 (Dit is de README van P.9, bijgewerkt na de test van P.10: de dag is een afkorting, de lijst wordt bewaard, een letter bij Nummer geeft een melding. De twee bekende gebreken zijn de twee problemen die in P.10 niet in de tijd pasten.)
 
-## Opdracht 4: de presentatiecriteria in detail
+## Opdracht 4 (T2): de presentatiecriteria in detail
 
 Per criterium een cijfer van 0 tot 3, voor één groep, per bezoeker. Ik gebruik dezelfde vier voor mijn eigen notitie bij de markt.
 
@@ -81,7 +81,7 @@ Goede top en tip (voorbeelden voor de les):
 - Tip: "Zeg de bekende gebreken eerder, dan weet Ria meteen waar ze aan toe is."
 - Geen top: "Leuk gedaan." Geen tip: "Het kan beter."
 
-## Opdracht 5 (vwo)
+## Opdracht 5 (I, vwo)
 
 Voorbeeld voor Kluslijst:
 
@@ -92,9 +92,9 @@ Voorbeeld voor Kluslijst:
 
 ## Exit-ticket
 
-1. Een eerste zin die de gebruiker noemt en het probleem: "Ria vergat steeds wie de was ophing." Niet: "Wij hebben een programma gemaakt."
-2. Bijvoorbeeld: hoe je het start (de ene regel), wat het kan in drie taken, wat het niet kan, hoe je de tests draait. Elke twee van deze.
-3. Een top en een tip over één criterium, met wat de leerling zag. "Goed gedaan" is geen top.
+1. (T2, doel 1) Een eerste zin die de gebruiker noemt en het probleem: "Ria vergat steeds wie de was ophing." Niet: "Wij hebben een programma gemaakt." Veelgemaakt: beginnen bij de techniek ("Wij maakten ... in Python").
+2. (R, doel 2) Bijvoorbeeld: hoe je het start (de ene regel), wat het kan in drie taken, wat het niet kan, hoe je de tests draait. Elke twee van deze. Veelgemaakt: de code of de tests noemen voor de gebruiker, of een telefoonnummer.
+3. (T2, doel 3) Een top en een tip over één criterium, met wat de leerling zag. "Goed gedaan" is geen top. Veelgemaakt: een compliment zonder criterium, of een tip over de mensen.
 
 ## De markt bijhouden (voor mijzelf)
 

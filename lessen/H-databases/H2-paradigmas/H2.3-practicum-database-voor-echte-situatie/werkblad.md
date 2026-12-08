@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............  Partne
 
 Je bouwt met een partner de database van een repaircafé, in drie mijlpalen. Alle namen en gegevens zijn verzonnen. Je werkt met `bouw.py` (de versie van deze les, in de map met `rijen.sql`). Typer en meelezer: wissel bij elke mijlpaal.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 | Mijlpaal | Wat | Af om | Afgetekend door |
 | --- | --- | --- | --- |
 | 1 | Het model op papier, met de vragentest | | docent |
@@ -20,13 +22,13 @@ De kantine heeft drie tabellen: `leerlingen(leerling_id, naam, klas)`, `bestelli
 | 2 | Hoe vaak is broodje kaas besteld? | | |
 | 3 | Welke leerlingen bestelden hummus? | | |
 
-**b.** Wat ontbreekt in het model, en in welke tabel? ......................................................................
+**b.** (uitleggen) Wat ontbreekt in het model, en in welke tabel? ......................................................................
 
-**c.** Hoeveel vragen zijn er stuk door die ene ontbrekende kolom? ..........
+**c.** (uitleggen) Hoeveel vragen zijn er stuk door die ene ontbrekende kolom? ..........
 
 ## Opdracht 2: van pad naar SELECT
 
-De vraag is: welke leerling bestelde welk broodje. Het pad is `leerlingen`, `bestellingen`, `broodjes`. Vul de `SELECT` in terwijl de docent hem bouwt. Begin bij de tabel in het midden.
+De vraag is: welke leerling bestelde welk broodje. Het pad is `leerlingen`, `bestellingen`, `broodjes`. Vul de `SELECT` in terwijl de docent hem bouwt (schrijven). Begin bij de tabel in het midden.
 
 ```sql
 SELECT .......................................
@@ -35,7 +37,7 @@ JOIN ................ ON .............................. = ......................
 JOIN ................ ON .............................. = ..............................
 ```
 
-**b.** Hoeveel `JOIN`s heeft een pad met 5 tabellen? ..........
+**b.** (uitleggen) Hoeveel `JOIN`s heeft een pad met 5 tabellen? ..........
 
 ## Het verhaal: Repaircafé De Schroef
 
@@ -75,9 +77,9 @@ Pak het namenblad (laatste bladzijde) bij het aftekenen van mijlpaal 1.
 
 .........................................................................................................
 
-**b.** Schrijf `tabellen.sql`. Havo: open `tabellen_sjabloon.sql` en vul de gaten (`........`) in. Vwo: schrijf het zelf, met het model naast je. Elke tabel krijgt: een sleutel, `NOT NULL` waar het verhaal zegt dat iets er altijd is, en `REFERENCES` bij elke verwijzing. De wijk van een bezoeker mag leeg blijven.
+**b.** (schrijven) Schrijf `tabellen.sql`. Havo: open `tabellen_sjabloon.sql` en vul de gaten (`........`) in. Vwo: schrijf het zelf, met het model naast je. Elke tabel krijgt: een sleutel, `NOT NULL` waar het verhaal zegt dat iets er altijd is, en `REFERENCES` bij elke verwijzing. De wijk van een bezoeker mag leeg blijven.
 
-**c.** In `bouw.py` typ je achter elkaar:
+**c.** (traceren) In `bouw.py` typ je achter elkaar:
 
 ```
 nieuw
@@ -94,7 +96,7 @@ Tweetal ernaast leest de verwijzingen voor en tekent af: ............ (naam)
 
 ## Opdracht 5: bewijs dat het werkt (mijlpaal 3)
 
-**a.** Voorspel bij elke foute rij welke melding komt (`UNIQUE`, `NOT NULL` of `FOREIGN KEY`). Typ hem daarna in `bouw.py` en schrijf de melding op.
+**a.** (traceren) Voorspel bij elke foute rij welke melding komt (`UNIQUE`, `NOT NULL` of `FOREIGN KEY`). Typ hem daarna in `bouw.py` en schrijf de melding op.
 
 | rij | voorspelling | echte melding | welke regel hield hem tegen? |
 | --- | --- | --- | --- |
@@ -102,7 +104,7 @@ Tweetal ernaast leest de verwijzingen voor en tekent af: ............ (naam)
 | 2 een vrijwilliger zonder tafel: `INSERT INTO vrijwilligers (vrijwilliger_id, naam) VALUES (6, 'Eva');` | | | |
 | 3 een tweede tafel Kleding: `INSERT INTO tafels (tafel, ruimte) VALUES ('Kleding', 'Hal');` | | | |
 
-**b.** Vraag 1 (hoeveel spullen bracht elke bezoeker). Havo: vul de gaten in. Vwo: schrijf het zelf.
+**b.** (schrijven) Vraag 1 (hoeveel spullen bracht elke bezoeker). Havo: vul de gaten in. Vwo: schrijf het zelf.
 
 ```sql
 SELECT bezoekers.naam, COUNT(*)
@@ -115,13 +117,13 @@ Uitkomst: ......................................................................
 
 Docent tekent af: ............
 
-**c.** (huiswerk) Vraag 2: hoeveel spullen repareerde elke vrijwilliger? Alleen `gerepareerd` telt. Schrijf de `SELECT`, voer hem uit, schrijf de uitkomst op.
+**c.** (huiswerk, schrijven) Vraag 2: hoeveel spullen repareerde elke vrijwilliger? Alleen `gerepareerd` telt. Schrijf de `SELECT`, voer hem uit, schrijf de uitkomst op.
 
 .........................................................................................................
 
 .........................................................................................................
 
-**d.** (huiswerk) Vraag 3: hoeveel spullen zijn per ruimte gerepareerd? Hoeveel `JOIN`s heeft het pad? ......
+**d.** (huiswerk, schrijven) Vraag 3: hoeveel spullen zijn per ruimte gerepareerd? Hoeveel `JOIN`s heeft het pad? ......
 
 .........................................................................................................
 
@@ -129,11 +131,11 @@ Docent tekent af: ............
 
 ## Opdracht 6 (alleen vwo, huiswerk)
 
-**a.** Het café wil dat `uitkomst` alleen `gerepareerd`, `niet gelukt` of `onderdeel besteld` kan zijn. Welke regel voeg je toe in `CREATE TABLE`? Typ een rij met uitkomst `kapot` en schrijf de melding op.
+**a.** (schrijven) Het café wil dat `uitkomst` alleen `gerepareerd`, `niet gelukt` of `onderdeel besteld` kan zijn. Welke regel voeg je toe in `CREATE TABLE`? Typ een rij met uitkomst `kapot` en schrijf de melding op.
 
 .........................................................................................................
 
-**b.** Soms werken twee vrijwilligers aan één voorwerp. Dan is er een veel-op-veel verband tussen reparaties en vrijwilligers. Teken het nieuwe stuk van het model en schrijf de `CREATE TABLE` van de nieuwe tabel `helpers(helper_id, reparatie_id, vrijwilliger_id)`. Wat verdwijnt er uit `reparaties`, en hoe verandert het pad van vraag 2?
+**b.** (schrijven) Soms werken twee vrijwilligers aan één voorwerp. Dan is er een veel-op-veel verband tussen reparaties en vrijwilligers. Teken het nieuwe stuk van het model en schrijf de `CREATE TABLE` van de nieuwe tabel `helpers(helper_id, reparatie_id, vrijwilliger_id)`. Wat verdwijnt er uit `reparaties`, en hoe verandert het pad van vraag 2?
 
 .........................................................................................................
 

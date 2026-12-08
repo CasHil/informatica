@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: welk plaatje zit in de bits?
 
 Dit zijn 64 bits van een zwart-witplaatje. Een 1 is een zwart vakje, een 0 is een wit vakje.
@@ -102,7 +104,7 @@ Reken zonder compressie. 1 kB is 1000 bytes en 1 MB is 1 000 000 bytes. Hulp: by
 
 ## Opdracht 7: Python (huiswerk, computer nodig)
 
-**a.** Voorspel wat dit programma op het scherm zet. Draai het daarna. Verander `breedte` in 7 en kijk wat er gebeurt.
+**a.** (traceren) Voorspel wat dit programma op het scherm zet. Draai het daarna. Verander `breedte` in 7 en kijk wat er gebeurt.
 
 ```python
 bits = "0011110001000010101001011000000110100101100110010100001000111100"
@@ -118,8 +120,8 @@ for nummer in range(len(bits)):
         regel = ""
 ```
 
-**b.** Schrijf een functie `grootte(breedte, hoogte, bytes_per_pixel)` die het aantal bytes teruggeeft. Controleer: `grootte(1920, 1080, 3)` is 6220800.
+**b.** (schrijven) Schrijf een functie `grootte(breedte, hoogte, bytes_per_pixel)` die het aantal bytes teruggeeft. Controleer: `grootte(1920, 1080, 3)` is 6220800.
 
-**c.** Schrijf een functie `kleuren(bits)` die het aantal kleuren teruggeeft. Wat geeft `kleuren(24)`?
+**c.** (schrijven) Schrijf een functie `kleuren(bits)` die het aantal kleuren teruggeeft. Wat geeft `kleuren(24)`?
 
-**d.** (vwo) Schrijf `grootte_bits(breedte, hoogte, bits_per_pixel)`: dezelfde som, maar met bits per pixel en `//` voor het delen door 8. Wat geeft `grootte_bits(640, 480, 1)`? En `grootte_bits(1920, 1080, 24)`?
+**d.** (vwo) (schrijven) Schrijf `grootte_bits(breedte, hoogte, bits_per_pixel)`: dezelfde som, maar met bits per pixel en `//` voor het delen door 8. Wat geeft `grootte_bits(640, 480, 1)`? En `grootte_bits(1920, 1080, 24)`?

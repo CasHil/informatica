@@ -14,15 +14,15 @@ De exponentiële lijn komt in 2028 boven de 1000 (595 in 2028, 1147 in 2029): er
 
 ## Opdracht 1
 
-**a.** Lineair: 160 + 70 · 5 = 510. Exponentieel: 160 · 1,93^5. De factor is (160 / 6)^(1/5) = 1,9284, de vijfde macht is 160 / 6 = 26,67, dus 160 · 26,67 = 4267 (met afgeronde 1,93 komt er iets anders uit, bijvoorbeeld 4300; goed als het ongeveer 4300 is).
+**a.** (T1) Lineair: 160 + 70 · 5 = 510. Exponentieel: 160 · 1,93^5. De factor is (160 / 6)^(1/5) = 1,9284, de vijfde macht is 160 / 6 = 26,67, dus 160 · 26,67 = 4267 (met afgeronde 1,93 komt er iets anders uit, bijvoorbeeld 4300; goed als het ongeveer 4300 is).
 
-**b.** De exponentiële: 4267 is meer dan 1000, het aantal scholen in de regio.
+**b.** (T2) De exponentiële: 4267 is meer dan 1000, het aantal scholen in de regio.
 
-**c.** Bijvoorbeeld: lineair, scholen sluiten steeds evenveel aan (bijvoorbeeld door een vast budget per jaar); exponentieel, elke school die meedoet haalt er weer meer scholen bij; verzadiging, er zijn maar een beperkt aantal scholen met geld of lessen voor de app. Goed als de aanname iets in de wereld beschrijft, niet alleen de vorm van de lijn.
+**c.** (T1) Bijvoorbeeld: lineair, scholen sluiten steeds evenveel aan (bijvoorbeeld door een vast budget per jaar); exponentieel, elke school die meedoet haalt er weer meer scholen bij; verzadiging, er zijn maar een beperkt aantal scholen met geld of lessen voor de app. Goed als de aanname iets in de wereld beschrijft, niet alleen de vorm van de lijn.
 
 ## Opdracht 2
 
-**Basis.** Voorbeeld, andere namen en winnaars zijn goed als ze bij de combinatie passen:
+**Basis.** (T1) Voorbeeld, andere namen en winnaars zijn goed als ze bij de combinatie passen:
 
 | | Robots veilig | Veel ongelukken |
 | --- | --- | --- |
@@ -31,25 +31,25 @@ De exponentiële lijn komt in 2028 boven de 1000 (595 in 2028, 1147 in 2029): er
 
 Let op dat de verliezer bij elke wereld een andere groep is dan de winnaar.
 
-**Verdieping.** Goede keuze: (b) en (c): beide onzeker en met grote invloed (b bepaalt waar robots mogen, c bepaalt of ze blijven). (a) is onzeker maar werkt via de andere twee. (d) is een lopende trend en dus niet echt onzeker. (e) heeft geen invloed. Ook goed: (a) in plaats van (b) of (c), met een goede reden.
+**Verdieping.** (I) Goede keuze: (b) en (c): beide onzeker en met grote invloed (b bepaalt waar robots mogen, c bepaalt of ze blijven). (a) is onzeker maar werkt via de andere twee. (d) is een lopende trend en dus niet echt onzeker. (e) heeft geen invloed. Ook goed: (a) in plaats van (b) of (c), met een goede reden.
 
 ## Opdracht 3
 
-**a.** 0,7 · 0,6 = 0,42; 0,42 · 0,8 = 0,336; 0,336 · 0,9 = 0,3024. De kans is ongeveer 30%.
+**a.** (T1) 0,7 · 0,6 = 0,42; 0,42 · 0,8 = 0,336; 0,336 · 0,9 = 0,3024. De kans is ongeveer 30%.
 
-**b.** De zwakste schakel is schakel 2 (60%). Zonder schakel 4: 0,7 · 0,6 · 0,8 = 0,336, ongeveer 34%. Het verhaal is nog steeds zwak: nog geen vier op de tien. Een schakel schrappen helpt een beetje, maar een zwakke schakel blijft de kans bepalen.
+**b.** (T2) De zwakste schakel is schakel 2 (60%). Zonder schakel 4: 0,7 · 0,6 · 0,8 = 0,336, ongeveer 34%. Het verhaal is nog steeds zwak: nog geen vier op de tien. Een schakel schrappen helpt een beetje, maar een zwakke schakel blijft de kans bepalen.
 
-**c.** Bijvoorbeeld: het aantal gemeenten dat de stoep voor robots openstelt, in 2030, in jullie provincie. Een goed signaal heeft een getal of gebeurtenis, een plek en een moment, en komt in één scenario voor en in het andere niet (aantal robots op de weg is niet scheidend, dat verschilt wel maar komt in beide voor).
+**c.** (T2) Bijvoorbeeld: het aantal gemeenten dat de stoep voor robots openstelt, in 2030, in jullie provincie. Een goed signaal heeft een getal of gebeurtenis, een plek en een moment, en komt in één scenario voor en in het andere niet (aantal robots op de weg is niet scheidend, dat verschilt wel maar komt in beide voor).
 
 ## Opdracht 4
 
-Beoordeel op: de naam en de twee aannames komen voor, de kansen zijn vermenigvuldigd (niet opgeteld of gemiddeld), de zwakste schakel is genoemd en het signaal heeft getal of gebeurtenis, plek en moment.
+(I) Beoordeel op: de naam en de twee aannames komen voor, de kansen zijn vermenigvuldigd (niet opgeteld of gemiddeld), de zwakste schakel is genoemd en het signaal heeft getal of gebeurtenis, plek en moment.
 
 ## Opdracht 5
 
-**a.** 0,9 · 0,8 = 0,72; 0,72 · 0,7 = 0,504; 0,504 · 0,9 = 0,4536. Dus 45.
+**a.** (T1) 0,9 · 0,8 = 0,72; 0,72 · 0,7 = 0,504; 0,504 · 0,9 = 0,4536. Dus 45.
 
-**b.** Uitvoer:
+**b.** (T1) Uitvoer:
 
 ```
 2031 510 4267 389
@@ -59,15 +59,13 @@ Beoordeel op: de naam en de twee aannames komen voor, de kansen zijn vermenigvul
 
 De exponentiële waarde 113778 is onmogelijk: er zijn maar 1000 scholen.
 
-**c.** Met `[0.7, 0.6, 0.8, 0.9]`: 0,7 · 0,6 · 0,8 · 0,9 = 0,3024, de uitvoer is `30`.
+**c.** (T2) Met `[0.7, 0.6, 0.8, 0.9]`: 0,7 · 0,6 · 0,8 · 0,9 = 0,3024, de uitvoer is `30`.
 
 ## Exit-ticket
 
-1. Elke lijn is een aanname (evenveel erbij, evenveel keer zoveel, een grens); dezelfde gegevens passen bij meer dan één lijn.
-2. Onzeker én van grote invloed.
-3. Je vermenigvuldigt de kansen van de schakels; elke schakel erbij maakt de kans kleiner.
-
-Veelgemaakte fouten: het gemiddelde of de som van de kansen nemen; een stabiele trend als onzekerheid kiezen.
+1. (T1) Doel 1. Elke lijn is een aanname (evenveel erbij, evenveel keer zoveel, een grens); dezelfde gegevens passen bij meer dan één lijn. Veelgemaakte fout: "de gegevens zijn te weinig" in plaats van de aanname noemen.
+2. (R) Doel 2. Onzeker én van grote invloed. Veelgemaakte fout: alleen "onzeker" noemen, of een stabiele trend als onzekerheid kiezen.
+3. (T1) Doel 3. Je vermenigvuldigt de kansen van de schakels; elke schakel erbij maakt de kans kleiner. Veelgemaakte fout: het gemiddelde of de som van de kansen nemen.
 
 ## Controlemomenten in de les
 

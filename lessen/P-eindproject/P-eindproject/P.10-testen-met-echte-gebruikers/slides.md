@@ -32,6 +32,7 @@ Schrijf de letter op je wisbordje.
 VOORKENNIS (0:00 tot 0:03). Ophalen uit F1.3: de ernstschaal 1 tot 4 (cosmetisch, klein, groot, ramp).
 Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: C. Wie B kiest, telt het aantal mensen mee in plaats van hoe erg het is (vaak is niet hetzelfde als erg).
+Tweede vraag mondeling, uit D1.25: "Je vindt vijf minuten voor het inleveren een fout en je kunt hem niet meer herstellen. Wat doe je?" (opschrijven als bekend gebrek). Ik kies de leerling met een naamstokje en wacht minstens drie seconden.
 Brug: "Vandaag zoeken jullie problemen niet zelf, maar bij een ander. Dan weten we pas wat er echt gebeurt."
 -->
 
@@ -63,6 +64,7 @@ clicks: 10
 ONTDEKKEN (0:05 tot 0:10). Eén klik per stap. Ik lees Ria's zinnen voor, de klas noteert op het werkblad (opdracht 1).
 Klik 1 tot en met 9: Ria's taak, de aarzeling, de foutmelding, Daan die niets zegt. Laat bij elke klik even stilte: wie schrijft er?
 Klik 8 en 9: "Vond je het duidelijk?" "Ja hoor, ging prima." Laat dit even hangen. Vraag: "Klopt dat?"
+De klas let op wat Ria zegt tegenover wat ze doet. Na klik 10 verklaart een leerling waarom die twee niet kloppen.
 Klik 10: de vijf momenten staan onder elkaar. Wie had er vijf? Handen. Het getal van het begin: Daan verwachtte nul.
 Vragen die helpen: "Wat zei Ria, en wat deed ze?" "Wat zou Daan hebben gehoord als hij haar had gevraagd of het duidelijk was?"
 -->
@@ -87,15 +89,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een test met een gebruiker uitvoeren
-- Een waarneming uitwerken tot een probleem
-- Kiezen wat je oplost en wat niet
+- Uitvoeren: zwijgen, alleen waarnemingen noteren
+- Uitwerken: een probleem met regel en ernst
+- Kiezen: op ernst, binnen de tijd
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). De doelen komen bewust na de ontdekking.
 Doel 1: taken geven, hardop laten denken, zwijgen en noteren wat je ziet. Doel 2: drie delen, vuistregel en ernst. Doel 3: ordenen op ernst, kiezen binnen de tijd, de rest opschrijven als bekend gebrek.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: jullie product is bijna af. Wie nu pas ontdekt wat een echte gebruiker doet, kan nog iets verbeteren. Na P.11 is het te laat.
 -->
 
@@ -134,7 +137,7 @@ CONTROLE 1 (0:14 tot 0:16). Wisbordjes, tegelijk omhoog.
 Goed: B. Je helpt niet en je legt niets uit. Je vraagt alleen wat ze denkt en je schrijft op wat ze doet.
 Wie A of C kiest, helpt: dan weet je niet meer of de tester het zelf had gevonden. Vraag: "Wat leer je dan nog?"
 Wie D kiest, geeft een oordeel in plaats van een vraag: de tester weet dan nog niet wat hij zelf zou doen.
-Minder dan 80% goed: nog een situatie ("Ria klikt drie keer op de verkeerde knop"). Ik doe het voor: "Ik zeg: wat verwachtte je dat er gebeurde?"
+Heeft minder dan 80% het goed, geef dan nog een situatie ("Ria klikt drie keer op de verkeerde knop"). Ik doe het voor: "Ik zeg: wat verwachtte je dat er gebeurde?"
 -->
 
 ---
@@ -170,7 +173,7 @@ CONTROLE 2 (0:19 tot 0:20). Wisbordjes, tegelijk omhoog.
 Goed: D. Een waarneming is te zien of te horen. A is een oordeel (jij bedenkt wat zij vindt), B is een mening over het product, C is een oordeel over de tester.
 Wie A kiest, schrijft op wat hij denkt dat de tester denkt. Zeg: "Wat zag je? Wat zei ze?"
 Wie C kiest: nooit over de tester. Als iemand het niet snapt, is dat een uitkomst van de test.
-Minder dan 80% goed: nog drie notities op het bord: waarneming of oordeel?
+Heeft minder dan 80% het goed, zet dan nog drie notities op het bord: waarneming of oordeel?
 -->
 
 ---
@@ -201,7 +204,7 @@ Werkblad opdracht 2. Notitie A en B, elk in drie delen met vuistregel en ernst.
 BEGELEIDE INOEFENING (0:21 tot 0:24). Wij doen: notitie A samen op het bord (de drie delen, regel 5 of 9, ernst). Jij doet: notitie B alleen.
 Notitie A: Ria typt 7 bij "Nummer" terwijl er maar twee klussen zijn en het programma stopt met een IndexError. Notitie B: Ria vinkt klus 1 af, het scherm blijft leeg, ze zegt "Is het gelukt? Ik zie niets." Bij B is de ernst een bonus als de tijd om is.
 Ik loop rond en kijk of er een oordeel in de notitie staat in plaats van een waarneming.
-Alleen verder als controle 2 en 3 goed gingen.
+Ik ga pas verder als controle 2 en 3 goed gingen. Wie onder de balk zit, doet notitie A met mij.
 -->
 
 ---
@@ -223,10 +226,15 @@ Het product staat klaar, de tester zit achter het scherm of de maker houdt het b
 
 # Twee tests, vijf minuten per tester
 
+- Wat: opdracht 3, twee tests
+- Hoe: in je groep, vaste rollen
+- Hulp: hulpkaart, groep, dan ik
+- Klaar: waarnemingen nalopen
+
 <Timer :minuten="12" />
 
 <!--
-PRACTICUM, DE TEST (0:26 tot 0:38). Start de timer. Tester 1: 5 minuten. Wisselen: 1 minuut. Tester 2: 5 minuten. Daarna 1 minuut de waarnemingen nalopen.
+PRACTICUM, DE TEST (0:26 tot 0:38). Ik zeg de zes punten: wat (opdracht 3, en daarna opdracht 4), hoe (in de groep met de rollen, de eerste twee minuten help ik niet), hoe lang (de timer), hulp (hulpkaart, groepslid, ik), het werk (notulistbladen en rapport naar mij, de rest is huiswerk) en klaar (opdracht 5 voor vwo, of de derde test inplannen). Start de timer. Tester 1: 5 minuten. Wisselen: 1 minuut. Tester 2: 5 minuten. Daarna 1 minuut de waarnemingen nalopen.
 Per tester twee taken: taak 1 uit de opdrachtkaart van P.7, taak 2 uit de eisenlijst (P.2). Na de taken twee vragen: "Wat was het lastigste?" "Wat zou je missen?"
 Ik loop langs de groepen: zwijgt de gespreksleider? Staan er waarnemingen of oordelen op het blad? Is de tester een echte gebruiker?
 Een groep zonder tester: plan B uit het lesplan (een klasgenoot uit een andere groep die de doelgroep zo goed mogelijk benadert; dat zeg je in het rapport).
@@ -243,6 +251,7 @@ clicks: 2
 
 <!--
 UITLEG stap 3 (0:38 tot 0:40). Eén nieuw idee: kiezen. Je kunt niet alles oplossen.
+De klas voorspelt de volgorde en let op ernst en aantal testers. Een leerling verklaart waarom D boven B staat.
 Klik 0: vijf problemen uit de test van Ria en twee anderen, in de volgorde van vinden. Per probleem: hoeveel testers, ernst, minuten om het te herstellen.
 Klik 1: sorteer eerst op ernst, daarna op het aantal testers. Probleem D (één tester, ernst 3) staat boven B (drie testers, ernst 2): één tester kan veel verliezen.
 Klik 2: de groep heeft 25 minuten. Van boven af: 15 plus 5 plus 5. Wat niet past, gaat op de lijst met bekende gebreken, zoals in D1.25.
@@ -263,6 +272,7 @@ X: drie testers, ernst 1. Y: één tester, ernst 3.
 CONTROLE 4 (0:40 tot 0:41). Wisbordjes, tegelijk omhoog.
 Goed: A. Ernst gaat voor, het aantal testers is de tweede sleutel. Y is bijvoorbeeld: de lijst is weg na afsluiten.
 Wie B kiest, telt het aantal mensen mee als ernst: "vaak is niet hetzelfde als erg". Terug naar slide Sorteer, klik 1.
+Heeft minder dan 80% het goed, ga dan terug naar slide Sorteer, klik 1.
 Wie D kiest, vindt één tester te weinig. Zeg: "Met drie testers vind je ongeveer twee van de drie problemen; wat één tester ziet, mag je dus niet wegwuiven." Vwo rekent dit uit in werkblad opdracht 5.
 -->
 
@@ -273,11 +283,12 @@ Wie D kiest, vindt één tester te weinig. Zeg: "Met drie testers vind je ongeve
 - Zet alle problemen op één lijst
 - Geef elk een ernst en een tijd
 - Kies wat past, de rest wacht
+- Klaar? Opdracht 5 of derde test
 
 <Timer :minuten="5" />
 
 <!--
-PRACTICUM, ORDENEN (0:41 tot 0:46). Alleen starten als controle 4 goed ging.
+PRACTICUM, ORDENEN (0:41 tot 0:46). Begin pas als controle 4 goed ging. Hulp: eerst de hulpkaart, dan een groepslid, dan ik; het rapport gaat aan het eind naar mij. Ik vraag "Hoe controleer je dat de ernst klopt?".
 De groep maakt één lijst van beide testers, werkblad opdracht 4. Elk probleem: drie delen, regel, ernst, aantal testers, minuten. Het oplossen zelf is huiswerk.
 Stap voor stap: 2 minuten de problemen uitwerken, 2 minuten sorteren en de tijd schatten, 1 minuut kiezen binnen 25 minuten werk; de rest wordt bekend gebrek.
 Vwo gaat verder met opdracht 5 als ze klaar zijn.
@@ -292,10 +303,10 @@ Vwo gaat verder met opdracht 5 als ze klaar zijn.
 3. Welk probleem los je eerst op, en waarom?
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:46 tot 0:50). Na de les noteer ik per antwoord het percentage. Op een briefje, naam erop, inleveren bij de deur.
 Vraag 1 (doel 1): niets uitleggen, vragen wat hij denkt, opschrijven wat hij doet. Vraag 2 (doel 2): drie delen, regel 5 of 9, ernst 3 (programma stopt, lijst weg). Vraag 3 (doel 3): de groep kiest op ernst, dan op aantal testers, binnen de tijd; wie antwoordt "het eerste dat ik zag" is er nog niet.
 De groepen leveren ook het testrapport in (werkblad opdracht 4, één per groep, met de notulistbladen van opdracht 3).
-Ik lees de briefjes na de les en bepaal of P.11 begint met een extra voorbeeld van een waarneming omzetten.
+Is minder dan 80% goed bij vraag 2, dan begin ik P.11 met één voorbeeld van een waarneming die een probleem wordt.
 -->
 
 ---

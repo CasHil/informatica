@@ -42,6 +42,7 @@ Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is B: sleep(500) is een halve seconde wachten, dus twee rondes per seconde.
 Wie A kiest, leest 500 als een aantal. Wie C kiest, deelt 500 door 1000 en draait het om.
 Vraag door: "Wat doet het programma in die halve seconde?" Niets. Dat is straks de kern.
+Tweede vraag mondeling, uit M1.3: "Wat doet pin1.write_digital(1)?" (de pin gaat aan: de lamp of de boom krijgt stroom). Ik wacht minstens drie seconden, kies de leerling met een naamstokje en laat een tweede leerling het antwoord herhalen. Wie "leest de pin" zegt, haalt lezen en schrijven door elkaar.
 Brug: "Dit programma kijkt twee keer per seconde. Hoe erg is dat? Dat hangt af van de wereld. We spelen de wereld na."
 -->
 
@@ -75,7 +76,8 @@ VOORSPEL op het wisbordje: ronde van 3000 ms, wachten beide auto's korter dan 3,
 Klik 1: ronde 3000. Auto 1: 3,7 s, auto 2: 4,5 s. Beide te laat (geel). De auto stond er gewoon, maar de lus keek niet.
 Klik 2: ronde 1000. 2,7 s en 2,5 s. Beide halen het. Vraag vooraf: "Wat verwachten jullie bij 1000?"
 Klik 3: ronde 250. 2,2 s en 2,0 s. Sneller, maar niet veel sneller: de boom heeft altijd 2 s nodig. Vraag: "Waarom gaat het niet naar 0?" Hier komt de boom, de actuator, in beeld.
-Voor ik doorga zegt een leerling in eigen woorden wat de ronde met de wachttijd doet.
+De klas let op de gele streepjes en op de lengte van elke wachttijd.
+Voor ik doorga verklaart een leerling in eigen woorden wat de ronde met de wachttijd doet.
 -->
 
 ---
@@ -97,15 +99,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- De slechtste reactietijd van een lus uitrekenen
-- Een sleep kiezen die de deadline haalt
-- Iets op vaste tijden doen zonder te blokkeren
+- Uitrekenen: de slechtste reactietijd
+- Berekenen: de grootste sleep bij een deadline
+- Schrijven: iets op vaste tijden zonder blokkeren
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). De doelen komen na het spel, zodat ze het idee zelf al gevonden hebben.
 Waarom dit ertoe doet: een slagboom, een airbag, een liftdeur en een robotarm hebben allemaal een tijd waarbinnen het moet gebeuren. Een besturing die te laat is, is net zo fout als een besturing die niets doet.
+Per doel een werkwoord en hoe je het laat zien: uitrekenen (opdracht 1b en 2, exit-ticket 1), berekenen (controle 2 en 4, exit-ticket 2) en schrijven (exit-ticket 3). Bij het exit-ticket kom ik erop terug.
 -->
 
 ---
@@ -181,6 +184,7 @@ Eerst voorspellen: "Ik zet sleep(5000) in de lus, zodat de melding elke 5 s komt
 Klik 1: de lus kijkt op 0 s en op 5 s en slaapt ertussen. Alles daartussen is blind.
 Klik 2: de auto op 1,3 s wordt pas op 5 s gezien: 3,7 s wachten, te laat.
 Klik 3: de oplossing. Korte rondes, en de klok bekijken in plaats van erop te wachten. Dat zien ze op de volgende slide.
+De klas let op wat de lus tussen twee blikken doet. Een leerling verklaart waarom de auto op 1,3 s te laat wordt gezien.
 -->
 
 ---
@@ -203,6 +207,7 @@ while True:
 
 <!--
 UITLEG stap 4 en CONTROLE 3 (0:26 tot 0:28). running_time() geeft het aantal milliseconden sinds het starten. De lus draait steeds, en elke ronde kijkt hij of er 5000 ms voorbij zijn.
+Ik loop de code regel voor regel na en noem de waarden hardop: "laatste is 0, nu is het 100, het verschil is 100, dat is kleiner dan 5000." Haakt een leerling af, dan tel ik op het bord de rondes van 100 ms tot 5000 met hem door.
 Hardop: "laatste onthoudt wanneer ik voor het laatst meldde. Elke ronde reken ik uit: hoe lang geleden was dat? Is het 5000 of meer, dan meld ik en onthoud ik het nieuwe tijdstip."
 Vraag voor de klik: "Hoe vaak kijkt de lus naar de auto tussen twee meldingen?" Goed is D: 5000 gedeeld door 100 is 50.
 Wie C kiest, deelt niet: 500 is 5000 gedeeld door 10. Wie A kiest, telt de seconden.
@@ -235,15 +240,22 @@ Minder dan 80% goed bij 1b: nog één voorbeeld op het bord voor het zelfstandig
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2, 3a en 4a, 4b
-- Vwo: opdracht 2, 3a en 5a
-- De rest van het werkblad is huiswerk
-- Klaar? Opdracht 6
+- Havo: 2, 3a, 4a, 4b
+- Vwo: 2, 3a, 5a
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Ik kijk mee. De rest is huiswerk. Klaar? Opdracht 6.
+
+</div>
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:46). Alleen starten als controle 3 en 4 goed gingen. Anders eerst opdracht 1b klassikaal.
+ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, doe dan eerst opdracht 1b klassikaal.
+Ik zeg de zes punten: wat (de route: havo 2, 3a, 4a en 4b; vwo 2, 3a en 5a; vond je opdracht 1b lastig, begin daar), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; de rest is huiswerk) en klaar (opdracht 6). Tijdens het rondlopen vraag ik "Hoe controleer je dat?" en "Wat is je volgende stap?".
 Opdracht 3 heeft een computer nodig met sim_microbit.py, scenarios.py en slagboom_les.py in één map. Eerst papier (opdracht 2), computer starten in de tweede helft.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Zonder computer: ik draai de simulatie op het scherm voor opdracht 3a en de leerling noteert.
 Havo: 2a tot en met 2d (3 min), 3a (6 min), 4a en 4b (3 min). Vwo: 2a tot en met 2d, 3a, 5a. De rest is huiswerk (havo ongeveer 15 minuten, vwo ongeveer 25).
@@ -261,7 +273,7 @@ Havo: 2a tot en met 2d (3 min), 3a (6 min), 4a en 4b (3 min). Vwo: 2a tot en met
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Volledige vragen: 1. Een lus met sleep(800) bestuurt een klep die 1200 ms nodig heeft. Wat is de slechtste reactietijd, en haalt dat een deadline van 2500 ms? (doel 1: 2000 ms, ja) 2. De deadline is 2500 ms en de klep heeft 1000 ms nodig. Grootste sleep? (doel 2: 1500 ms) 3. Schrijf de regel die iets elke 2000 ms laat gebeuren zonder sleep(2000). (doel 3: if running_time() - laatste >= 2000:)
-Ik sorteer de briefjes op vraag 1 en 3. Wie vraag 1 mist, rekent in M2.4 nog eens een slechtste geval uit bij het kiezen van de eisen. Wie vraag 3 mist, krijgt in M2.5 een extra voorbeeld bij het uitwerken van de lus.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 1 of 2, dan loop ik in M2.4 bij stap 2c eerst langs de tweetallen met die fout. Is minder dan 80% goed bij vraag 3, dan laat ik aan het begin van de volgende les de regel van slide 11 nog eens zien.
 -->
 
 ---

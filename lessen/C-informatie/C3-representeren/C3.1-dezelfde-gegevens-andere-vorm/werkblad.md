@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Dit heb je nodig
 
 Een **representatie** is de vorm waarin je gegevens vastlegt. Dezelfde gegevens kunnen in meer dan één vorm. Elke vorm bewaart iets anders.
@@ -52,7 +54,7 @@ for kaart in leerlingen:
 
 ## Opdracht 1: staat het erin?
 
-Schrijf ja of nee: staat het antwoord in deze vorm?
+(uitleggen) Schrijf ja of nee: staat het antwoord in deze vorm?
 
 | vraag | 1 twee lijsten | 2 dictionary | 3 lijst van dictionaries | 4 tekstbestand |
 | --- | --- | --- | --- | --- |
@@ -70,15 +72,15 @@ Welke twee vormen laten de klas weg?
 | Nachtvuur | Daan Bos | 2019 |
 | Maanbrug | Noor Smit | 2015 |
 
-**a.** Schrijf de boeken als lijst van dictionaries. Gebruik de sleutels `"titel"`, `"schrijver"` en `"jaar"`.
+**a.** (schrijven) Schrijf de boeken als lijst van dictionaries. Gebruik de sleutels `"titel"`, `"schrijver"` en `"jaar"`.
 
-**b.** Schrijf de boeken als dictionary met de titel als sleutel en het jaar als waarde.
+**b.** (schrijven) Schrijf de boeken als dictionary met de titel als sleutel en het jaar als waarde.
 
-**c.** Welke vraag kun je met de dictionary van b niet meer beantwoorden?
+**c.** (uitleggen) Welke vraag kun je met de dictionary van b niet meer beantwoorden?
 
 ## Opdracht 3: wat staat er na de lus? (havo en vwo)
 
-Gebruik de lijst `leerlingen` van vorm 3 hierboven. Schrijf op wat er na elke lus in de variabele staat.
+Gebruik de lijst `leerlingen` van vorm 3 hierboven. Schrijf op wat er na elke lus in de variabele staat (traceren).
 
 **a.**
 
@@ -104,17 +106,17 @@ for kaart in leerlingen:
     cijfers.append(kaart["cijfer"])
 ```
 
-**d.** Kun je met de lijst uit c zeggen wie een 6,0 heeft? Leg uit.
+**d.** (uitleggen) Kun je met de lijst uit c zeggen wie een 6,0 heeft? Leg uit.
 
 ## Opdracht 4: de uitlening van de bieb (havo; vwo huiswerk)
 
 In C2.1 kwam een uitlening voor: Daan leent boek 207 op maandag en moet het vrijdag inleveren. Sam leent boek 15 op dinsdag en moet het donderdag inleveren.
 
-**a.** Schrijf de uitlening van Daan als kaart (dictionary) met de sleutels `"wie"`, `"boek"`, `"uitgeleend"` en `"inleveren"`.
+**a.** (schrijven) Schrijf de uitlening van Daan als kaart (dictionary) met de sleutels `"wie"`, `"boek"`, `"uitgeleend"` en `"inleveren"`.
 
-**b.** Schrijf beide uitleningen als lijst van dictionaries.
+**b.** (schrijven) Schrijf beide uitleningen als lijst van dictionaries.
 
-**c.** Iemand bewaart alleen `{"Daan": "vrijdag", "Sam": "donderdag"}`. Welke twee gegevens zijn verloren? Welke vraag kun je daardoor niet meer beantwoorden?
+**c.** (uitleggen) Iemand bewaart alleen `{"Daan": "vrijdag", "Sam": "donderdag"}`. Welke twee gegevens zijn verloren? Welke vraag kun je daardoor niet meer beantwoorden?
 
 ## Opdracht 5: een tekstbestand inlezen (vwo)
 
@@ -130,14 +132,14 @@ with open("leerlingen.txt", encoding="utf-8") as bestand:
 
 `split(";")` knipt een tekst bij elke puntkomma in stukken en geeft een lijst met de stukken terug. `float()` maakt van een tekst een kommagetal.
 
-**a.** Wat is `deel` bij de regel `Noor;4A;6.0`? Wat staat er in `leerlingen[1]` na de lus?
+**a.** (traceren) Wat is `deel` bij de regel `Noor;4A;6.0`? Wat staat er in `leerlingen[1]` na de lus?
 
-**b.** In het bestand staat "6.0" als tekst. Wat gebeurt er als je `float()` weglaat? Noem een berekening die dan misgaat.
+**b.** (uitleggen) In het bestand staat "6.0" als tekst. Wat gebeurt er als je `float()` weglaat? Noem een berekening die dan misgaat.
 
-**c.** Gaat er bij het omzetten van vorm 4 naar vorm 3 iets verloren? En andersom?
+**c.** (uitleggen) Gaat er bij het omzetten van vorm 4 naar vorm 3 iets verloren? En andersom?
 
-**d.** Waarom noemen we een tekstbestand een representatie waarin alles tekst is?
+**d.** (uitleggen) Waarom noemen we een tekstbestand een representatie waarin alles tekst is?
 
 ## Opdracht 6: je eigen gegevens (extra)
 
-Kies vijf series, liedjes of spelletjes met drie gegevens (bijvoorbeeld titel, jaar, cijfer). Schrijf ze in alle vier de vormen. Maak een tabel: welke vorm bewaart welk gegeven niet?
+(schrijven) Kies vijf series, liedjes of spelletjes met drie gegevens (bijvoorbeeld titel, jaar, cijfer). Schrijf ze in alle vier de vormen. Maak een tabel: welke vorm bewaart welk gegeven niet?

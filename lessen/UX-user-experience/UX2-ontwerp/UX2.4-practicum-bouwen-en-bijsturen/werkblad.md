@@ -3,6 +3,8 @@
 Naam: ............................................  Klas: ..............
 Naam van je partner: ............................................
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Dit is het dossier van je tweetal, vandaag drie mijlpalen: versie 1 loopt (3), de test is gedaan (4), versie 2 is klaar (5). Het logboek vul je alleen in. Bewaar dit werkblad: je gebruikt het in UX2.5.
 
 ## Opdracht 1: bouw versie 1 af (mijlpaal 3)

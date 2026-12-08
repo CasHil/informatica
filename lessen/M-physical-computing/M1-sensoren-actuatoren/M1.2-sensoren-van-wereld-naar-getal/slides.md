@@ -21,16 +21,25 @@ Klaarleggen: micro:bits en USB-kabels (of de simulatie met sim_microbit.py en st
 clicks: 1
 ---
 
-# De nachtlamp gaat aan bij donker. Wat is de sensor?
+# A is niet ingedrukt. Wat zie je op het display?
 
-<Keuze :opties="['De lamp', 'De lichtsensor', 'Het donker', 'Het besluit']" :goed="1" />
+```python
+if button_a.is_pressed():
+    display.show(Image.HAPPY)
+else:
+    display.clear()
+```
+
+<Keuze :opties="['Een blij gezicht', 'Niets, het display is leeg', 'Een foutmelding', 'Een verdrietig gezicht']" :goed="1" />
 
 <!--
-VOORKENNIS (0:00 tot 0:04). Ophalen uit M1.1: sensor, actuator en besluit.
+VOORKENNIS (0:00 tot 0:04). Ophalen uit M1.1: het knopprogramma. Dit is een traceervraag.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna klikken.
-Goed: B. De sensor is het onderdeel dat iets in de wereld merkt. Het donker is wat hij merkt (A is de actuator, D is het besluit).
-Wie C kiest, wijst de oorzaak aan, niet het onderdeel.
-Vervolgvraag mondeling: "Wat geeft de sensor aan de computer door?" Laat de klas zoeken naar het antwoord: een getal. Dat is de les van vandaag.
+Goed: B. is_pressed() is onwaar, dus de else draait en het display wordt leeg.
+Wie A kiest, leest de if als "altijd". Wie C kiest, ziet een fout waar er geen is. Wie D kiest, haalt een gezicht erbij dat er niet staat. Wie dit niet kan nalopen, kan straks de drempel niet lezen: bij het voordoen neem ik extra tijd per regel.
+Vraag mondeling, uit M1.1: "Een nachtlamp gaat aan als het donker wordt. Wat is de sensor en wat de actuator?" (de lichtsensor en de lamp). Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
+Vraag mondeling, uit D1.4: "Wat geeft 7 / 2 in Python?" (3,5). Dat heb ik straks nodig bij het omrekenen. Wie 3 zegt, haalt / en // door elkaar.
+Vervolgvraag mondeling: "Een knop geeft ja of nee. Wat geeft een lichtsensor aan de computer door?" Laat de klas zoeken naar het antwoord: een getal. Dat is de les van vandaag.
 -->
 
 ---
@@ -57,6 +66,7 @@ ONTDEKKEN (0:07 tot 0:11). Bedien deze slide in het venster dat de klas ziet. De
 Zet de schuif op de getallen van de klas, een voor een. Vraag steeds: "Is dit wat jullie wilden?"
 Bij 20: de lamp gaat laat aan en vroeg uit. Bij 100: de lamp gaat ook aan om 13 uur, midden op de dag, want er trok een wolk voorbij (95). Bij 150: de lamp brandt al om 8 uur en nog om 17 uur.
 Laat de klas zeggen: "Er is niet één goed getal. Het hangt ervan af wat je wilt."
+De klas let op welke staafjes geel worden. Een leerling verklaart waarom de lamp bij 100 om 13 uur aan gaat.
 Bij 13 uur: "Is dit een fout van de sensor? Nee, het getal klopt. De grens maakt het besluit." Over meetfouten gaat M1.4.
 -->
 
@@ -79,15 +89,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Zeggen wat voor getal een sensor geeft
-- Met een drempel een besluit nemen
-- Een getal omrekenen naar procent
+- Bepalen: digitaal of analoog, met bereik
+- Voorspellen: lamp aan of uit
+- Omrekenen: sensorwaarde naar procent
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). Ik noem ze na de ontdekking.
 Waarom dit ertoe doet: een computer begrijpt alleen getallen. Elke sensor, van een thermostaat tot een telefoon, geeft er één. Wat je ermee doet, bepaal jij met een drempel en een omrekening.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Doel 1 wordt gecontroleerd bij controle 2, doel 2 bij controle 1 en 4, doel 3 bij controle 3 en 4. Alle drie zijn ook in het exit-ticket.
 -->
 
@@ -114,6 +125,7 @@ while True:
 
 <!--
 UITLEG stap 1 (0:13 tot 0:17). Eén nieuw idee: de drempel als getal dat je kiest en een naam geeft.
+Ik loop de code regel voor regel na en noem de waarden hardop. Haakt iemand af, dan ga ik een klik terug.
 Klik 0: "Dit is het knopprogramma van vorige les, maar nu met een getal in plaats van een knop."
 Klik 1: "DREMPEL staat bovenaan met hoofdletters (D1.20): een getal dat ik kan veranderen zonder de rest aan te raken."
 Klik 2: "licht is wat de sensor nu zegt: een getal van 0 tot 255. read_light_level() meet met de lampjes van het display."
@@ -199,7 +211,7 @@ const programma = (inv) => ({ tekst: `pin0 = ${inv.pin0}, procent = ${Math.round
 
 <!--
 UITLEG stap 3, deel 1 (0:23 tot 0:25). Bedien deze slide in het venster dat de klas ziet. Eén nieuw idee: je rekent het getal om naar iets wat jij begrijpt.
-Eerst voorspellen: "De draaiknop staat op 512. Hoeveel procent?" Dan de schuif naar 512. Daarna 0, 1023 en een getal van de klas.
+Eerst voorspellen: "De draaiknop staat op 512. Hoeveel procent?" De klas let op de uitvoer bij elke schuifstand. Dan de schuif naar 512; een leerling verklaart hoe 512 bij 50 komt. Daarna 0, 1023 en een getal van de klas.
 Leg uit: 0 hoort bij 0 procent, 1023 bij 100 procent, en alles ertussen verdeel je gelijk.
 Wat er niet bij komt: een andere eenheid dan procent (graden: werkblad opdracht 5), en ijken met twee punten (M1.4).
 -->
@@ -288,17 +300,25 @@ Alleen verder als ongeveer 80% een bruikbaar getal heeft.
 
 # Nu jij: werkblad verder
 
-- Opdracht 1: jouw drempel
-- Opdracht 2 en 3: soorten en omrekenen
-- Opdracht 4: een drempel in code
-- Thuis: havo opdracht 5, vwo opdracht 6
+- Iedereen: opdracht 1 tot en met 4
+- Thuis: havo 5, vwo 6
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 5 of 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 4 goed ging.
 Budget: opdracht 1a en 1b (de dag met een drempel, papier) 3 minuten (1c is al de begeleide inoefening); opdracht 2 (soorten sensoren, papier) 1 minuut; opdracht 3a en 3c (omrekentabel) 3 minuten; opdracht 3b en 4 (functies schrijven en testen) 3 minuten, wie niet klaar is maakt ze thuis af; opdracht 5 (graden, havo) en opdracht 6 (vwo, stapgrootte) zijn huiswerk of extra.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Ik zeg de zes punten: wat (opdracht 1 tot en met 4, thuis 5 of 6), hoe (alleen, 1c in je tweetal; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is doe je thuis) en klaar (opdracht 5 of 6).
+Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 1b.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 -->
 
 ---
@@ -312,7 +332,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 (doel 1) 0 tot en met 1023, analoog. 2 (doel 2) aan: 59 < 60 is waar. 3 (doel 3) 100 procent: 1023 * 100 / 1023.
-Ik sorteer de briefjes na de les op vraag 2: dat bepaalt of M1.3 begint met één herhaling van < en <=.
+Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 2, dan begint M1.3 met één herhaling van < en <=. Is het bij vraag 3 minder dan 80%, dan begint M1.3 met één omrekenvoorbeeld.
 -->
 
 ---

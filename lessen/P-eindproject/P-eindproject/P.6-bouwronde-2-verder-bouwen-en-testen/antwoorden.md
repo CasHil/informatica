@@ -4,7 +4,7 @@ De code is uitgevoerd met Python 3.13. Het voorbeeld is de aanwezigheidslijst vo
 
 ## Opdracht 1: de testtabel
 
-De ingevulde tabel voor het voorbeeld, na het uitvoeren van `tests.py` op de kern uit P.5 (waar `percentage` nog door nul deelt). M2 en M3 zijn dan nog niet gebouwd: hun criterium staat in de tabel, hun test schrijft de groep in opdracht 4, vóór de code.
+(T2) De ingevulde tabel voor het voorbeeld, na het uitvoeren van `tests.py` op de kern uit P.5 (waar `percentage` nog door nul deelt). M2 en M3 zijn dan nog niet gebouwd: hun criterium staat in de tabel, hun test schrijft de groep in opdracht 4, vóór de code.
 
 | Eis | Acceptatiecriterium | Test | Eigenaar | Uitslag |
 | --- | --- | --- | --- | --- |
@@ -54,6 +54,8 @@ Waar ik op let bij het nakijken:
 **Welke eisen hadden geen test (opdracht 2)?** In het voorbeeld had alleen M1 voor Mila en Joep een test (uit P.5, zie slide 4); het randgeval van Finn had niets, en M2 en M3 waren nog niet gebouwd.
 
 ## Opdracht 2 en 3: bugkaart en reparatie
+
+**Opdracht 2** (T1) en **opdracht 3** (T1).
 
 Een goede bugkaart voor het voorbeeld:
 
@@ -107,7 +109,7 @@ Finn nog geen training
 
 ## Opdracht 4: verder bouwen
 
-Voorbeeld voor M3, een speler toevoegen, met de test eerst:
+(T2) Voorbeeld voor M3, een speler toevoegen, met de test eerst:
 
 ```python
 spelers = []
@@ -133,7 +135,7 @@ Test: Mila 8 van 10, `registreer(mila, True)` geeft 9 van 11. Een veelgemaakte f
 
 ## Opdracht 5: afteken-punt
 
-Wat ik zie:
+(T1) Wat ik zie:
 
 1. Elk criterium van elke moet-eis heeft een test in de gedeelde versie.
 2. `python3 tests.py` op de gedeelde versie na ophalen; elke rode test heeft een bugkaart met drie zinnen en een eigenaar.
@@ -144,11 +146,11 @@ Een groep zonder tests voor een gebouwde moet-eis tekent niet af. Een groep met 
 
 ## Opdracht 6 (vwo)
 
-a. Het exacte percentage is 12,5. Een leerling verwacht meestal 13. `round(100 * 1 / 8)` geeft 12.
+**a.** (T1) Het exacte percentage is 12,5. Een leerling verwacht meestal 13. `round(100 * 1 / 8)` geeft 12.
 
-b. 3 van 8 geeft 38 (37,5 wordt 38), 5 van 8 geeft 62 (62,5 wordt 62). Python rondt een half af naar het dichtstbijzijnde even getal, dus 12,5 wordt 12 en 37,5 wordt 38. Dat is geen toeval maar de afspraak van Python; ook `round(0.5)` is 0 en `round(1.5)` is 2.
+**b.** (T2) 3 van 8 geeft 38 (37,5 wordt 38), 5 van 8 geeft 62 (62,5 wordt 62). Python rondt een half af naar het dichtstbijzijnde even getal, dus 12,5 wordt 12 en 37,5 wordt 38. Dat is geen toeval maar de afspraak van Python; ook `round(0.5)` is 0 en `round(1.5)` is 2.
 
-c. Het is een keuze die de gebruiker raakt, dus de trainer beslist, niet de programmeur. Is 13 gewenst, dan vervangt de groep `round` door een eigen afronding, bijvoorbeeld `int(100 * deel + 0.5)`, en schrijft de test `percentage` van 1 van 8 gelijk aan 13. Een test legt de keuze vast, zodat hij niet stilletjes verandert. Elk antwoord dat de gebruiker noemt en een test voorstelt, is goed.
+**c.** (I) Het is een keuze die de gebruiker raakt, dus de trainer beslist, niet de programmeur. Is 13 gewenst, dan vervangt de groep `round` door een eigen afronding, bijvoorbeeld `int(100 * deel + 0.5)`, en schrijft de test `percentage` van 1 van 8 gelijk aan 13. Een test legt de keuze vast, zodat hij niet stilletjes verandert. Elk antwoord dat de gebruiker noemt en een test voorstelt, is goed.
 
 ```python
 >>> int(100 * 1 / 8 + 0.5)
@@ -157,9 +159,10 @@ c. Het is een keuze die de gebruiker raakt, dus de trainer beslist, niet de prog
 
 ## Exit-ticket
 
-1. Een test met invoer en verwacht uit een criterium, bijvoorbeeld `percentage(finn) is None` bij "Finn toont nog geen training". Fout: "ik test of het werkt", of een test zonder verwachte uitkomst.
-2. Alle tests opnieuw uitvoeren (en kijken naar elk onderdeel). Fout: alleen de rode test herhalen.
-3. Een kaart met drie zinnen en een eigenaar. Zie opdracht 2 en 3.
+1. (T2) Doel 1. Een test met invoer en verwacht uit een criterium, bijvoorbeeld `percentage(finn) is None` bij "Finn toont nog geen training". Veelgemaakte fouten: "ik test of het werkt", of een test zonder verwachte uitkomst.
+2. (R) Doel 2. Alle tests opnieuw uitvoeren (en kijken naar elk onderdeel). Veelgemaakte fouten: alleen de rode test herhalen, of vastleggen zonder uitvoeren.
+3. (T1) Doel 3. Een kaart met drie zinnen en een eigenaar. Zie opdracht 2 en 3. Veelgemaakte fouten: "het werkt niet" (geen drie delen) en een naam als oorzaak ("Lotte maakte een fout") in plaats van gedrag.
+4. Wat snap je nog niet? Geen doel en geen label.
 
 ## Mijn lijst na de les
 

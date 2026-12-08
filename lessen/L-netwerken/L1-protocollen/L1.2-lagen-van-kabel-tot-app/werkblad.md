@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Alle namen, adressen en berichten op dit blad zijn verzonnen. De IP-adressen komen uit de reeksen die voor voorbeelden bestaan (192.0.2.x en 198.51.100.x).
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Ontdekken: wie leest welke regel? (doe pas mee als de docent het zegt)
 
 Sam stuurt dit pakketje. Het gaat via router-thuis naar een server.
@@ -112,7 +114,7 @@ def uitpakken(pakketje):
     return pakketje["inhoud"]["inhoud"]["inhoud"]
 ```
 
-**a.** Wat staat er op het scherm? Voorspel eerst, controleer daarna op de computer.
+**a. (traceren)** Wat staat er op het scherm? Voorspel eerst, controleer daarna op de computer.
 
 ```python
 p = inpakken("GET /over.html")
@@ -121,9 +123,9 @@ print(p["inhoud"]["aan"])
 print(p["inhoud"]["inhoud"]["poort_naar"])
 ```
 
-**b.** Schrijf `volgende_sprong(pakketje, van, naar)`. Ze geeft een pakketje terug met een nieuwe kop verbinding (`van` en `naar`) en dezelfde inhoud erbinnen. Test: `q = volgende_sprong(p, "router-thuis", "router-aanbieder")` en print `q["van"]`, `q["naar"]` en `uitpakken(q)`.
+**b. (schrijven)** Schrijf `volgende_sprong(pakketje, van, naar)`. Ze geeft een pakketje terug met een nieuwe kop verbinding (`van` en `naar`) en dezelfde inhoud erbinnen. Test: `q = volgende_sprong(p, "router-thuis", "router-aanbieder")` en print `q["van"]`, `q["naar"]` en `uitpakken(q)`.
 
-**c. (vwo)** Een lijst `route = ["laptop-Sam", "router-thuis", "router-aanbieder", "server"]` beschrijft de reis. Gebruik een `for`-lus die het pakketje van `inpakken` langs de routers laat gaan met `volgende_sprong`, en print bij elke sprong de kop verbinding en het adres `aan`. Wat valt je op aan het adres?
+**c. (vwo, schrijven)** Een lijst `route = ["laptop-Sam", "router-thuis", "router-aanbieder", "server"]` beschrijft de reis. Gebruik een `for`-lus die het pakketje van `inpakken` langs de routers laat gaan met `volgende_sprong`, en print bij elke sprong de kop verbinding en het adres `aan`. Wat valt je op aan het adres?
 
 ## Opdracht 6: zeven lagen (vwo, extra voor havo)
 

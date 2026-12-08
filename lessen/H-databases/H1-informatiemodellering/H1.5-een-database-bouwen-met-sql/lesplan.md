@@ -16,13 +16,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. met `CREATE TABLE` een tabel maken, met voor elke kolom een naam en een type (`INTEGER`, `TEXT`, `REAL`) en een primaire sleutel;
-2. met `INSERT INTO` rijen toevoegen (tekst tussen enkele aanhalingstekens) en een foutmelding van SQLite lezen en herstellen;
-3. met een `SELECT` met `JOIN` controleren dat de gebouwde database dezelfde gegevens geeft als de lijst waaruit je kwam.
+1. met `CREATE TABLE` een tabel **schrijven**, met voor elke kolom een naam en een type (`INTEGER`, `TEXT`, `REAL`) en een primaire sleutel (toepassen). Je laat het zien door de opdracht te typen die `concerten(concert, datum)` maakt;
+2. met `INSERT INTO` rijen **toevoegen** (tekst tussen enkele aanhalingstekens), en bij een foutmelding van SQLite zeggen wat er misgaat en het herstellen (toepassen). Je laat het zien door de opdracht te typen die de rij Zomerfestival toevoegt, en bij een foutmelding de oorzaak op te schrijven;
+3. met een `SELECT` met `JOIN` **controleren** dat de gebouwde database dezelfde gegevens geeft als de lijst waaruit je kwam (analyseren). Je laat het zien door het aantal rijen van de query te vergelijken met de lijst en te zeggen waar een ontbrekende rij blijft.
 
 Waarom dit ertoe doet: een model op papier is nog geen database. Pas als de tabellen er echt staan, kun je er vragen aan stellen. En de controle met `JOIN` laat zien of het splitsen uit H1.4 niets heeft gekost.
 
-De doelen komen op slide 6, na de ontdekking: de klas bedenkt eerst zelf wat een lege computer moet horen (de tabel, de kolommen met hun soort waarde, dan de rijen) en ziet dat in SQL.
+De doelen komen op slide 6, na de ontdekking: de klas bedenkt eerst zelf wat een lege computer moet horen (de tabel, de kolommen met hun soort waarde, dan de rijen) en ziet dat in SQL. De slide toont per doel het werkwoord en het criterium.
 
 **Aanname:** H1.1 tot en met H1.3 zijn gegeven; ik gebruik alleen "tabel" en "verwijzing". Van H1.4 neem ik de bieb over: de vier tabellen `uitleningen(uitleen_id, lid_id, boek_id, datum)`, `leden(lid_id, naam, klas)`, `klassen(klas, mentor)` en `boeken(boek_id, titel, schrijver)` met de tien uitleningen uit de lijst (zie `bieb.ts` en het werkblad van H1.4). In H1.4 hebben `leden` en `boeken` nog namen als sleutel (op slide 5 klik 2); op klik 3 en in deze les krijgen ze een nummer (`lid_id`, `boek_id`), en `klassen` houdt `klas` als sleutel. Over C5: `vraag.py` kent `SELECT`, `JOIN` en `WHERE`; `CREATE TABLE` en `INSERT` kennen ze niet. `UPDATE` laat de vwo-route zien. Dit is nieuw: `CREATE TABLE`, `INSERT INTO`, de types, `UPDATE`.
 
@@ -46,6 +46,8 @@ Woorden in deze les: **SQL-opdracht** (een regel SQL, zoals `CREATE TABLE` of `I
 
 Tijden: 3 + 7 + 1 + 4 + 4 + 3 + 4 + 3 + 8 + 9 + 3 + 1 = 50 minuten.
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 13: 4 minuten, waarin de klas de kolommen meetelt.
+
 Loopt de les uit: laat slide 11 en 12 (foutmeldingen) vallen en vertel de foutmeldingen bij de inoefening als er een komt; doe controle 2 mondeling; neem het zelfstandig werken terug tot 6 minuten (alleen opdracht 4). Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
@@ -54,6 +56,8 @@ Loopt de les uit: laat slide 11 en 12 (foutmeldingen) vallen en vertel de foutme
 
 - Goed antwoord: B (zegt welke rij bij welke rij hoort).
 - Wie A kiest, verwart `ON` met `SELECT`. Wie C kiest, verwart het met `ORDER BY`. Wie D kiest, verwart het met `COUNT(*)`.
+
+- Tweede vraag, mondeling, uit C5.1: "Wat is een primaire sleutel?" Een kolom die voor elke rij anders is. Dat heb ik straks nodig bij `PRIMARY KEY`. Wie "een wachtwoord" of "de eerste kolom" zegt, kent het begrip nog niet: ik laat de tabel `leden` uit slide 3 zien en vraag welke kolom nooit twee keer hetzelfde heeft.
 
 Daarna zeg ik: "In C5 stonden de tabellen er al. Vandaag bouwen jullie ze zelf, met de tabellen uit H1.4."
 
@@ -75,6 +79,10 @@ Elke stap brengt één nieuw idee. Tussen de stappen doet de leerling iets.
 2. Slide 4, 3 minuten: eerst voorspellen ("Wat staat rechts na de eerste regel?"), dan klik 1 (de tabel bestaat, de kolommen en types staan erin, geen rijen), klik 2 en 3 (twee rijen). Ik vraag: "Wat weet de computer nu?" De vorm, en de soort waarde per kolom.
 3. Slide 5: "Eerst de structuur, dan de gegevens." Daarmee hebben ze het idee zelf gevonden.
 
+Bij slide 4 en slide 11 voorspelt de klas eerst. Op slide 4 let de klas op wat er rechts verandert bij elke regel (is er een tabel, staan er rijen in?), en een leerling verklaart waarom de tabel na klik 1 er wel is maar leeg. Op slide 11 let de klas op welk woord in de melding de oorzaak noemt (`table`, `values`), en een leerling verklaart waarom de melding bij klik 3 over waarden gaat.
+
+**Verbinding:** op slide 14 koppel ik de controle uit H1.4 ("kan ik bestelling 3 nog helemaal teruglezen?") aan de `JOIN`-query van C5.4: dezelfde controle, nu met SQL (van papier naar code).
+
 ## Voordoen (hardop denken)
 
 **Slide 13, 4 minuten.** De tabel `boeken`, één klik per denkstap:
@@ -86,9 +94,10 @@ Elke stap brengt één nieuw idee. Tussen de stappen doet de leerling iets.
 | 3 | "Nog een rij. Ik tel weer: drie kolommen, drie waarden." |
 | 4 | "Nu controleer ik: `SELECT * FROM boeken`. Twee rijen, zoals ik wilde. Ik controleer na elke tabel, zodat ik zeker weet dat de structuur klopt voordat ik doorga." |
 
+Ik loop de code regel voor regel na en noem de waarden hardop: bij elke kolom zeg ik de naam en het type, en bij elke rij tel ik kolommen en waarden. Haken leerlingen af, dan ga ik terug naar de tabel op papier uit H1.4 en lees ik de kolommen er één voor één bij voor.
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten, plus de ophaalvraag. Elke keer schrijft iedereen op een wisbordje en steekt tegelijk op. Ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten, plus de ophaalvraag. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -108,20 +117,29 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 17, 9 minuten.** Alleen starten als de meeste leerlingen na opdracht 3 vijf leden hebben. Anders eerst samen verder. Computers staan al aan; er hoeft niets op te starten.
+**Slide 17, 9 minuten.** Begin pas als de meeste leerlingen na opdracht 3 vijf leden hebben. Lukt dat niet, ga dan eerst samen verder. Computers staan al aan; er hoeft niets op te starten.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 4 | De tabel `boeken` bouwen | in de les | in de les | havo 4, vwo 3 |
-| 5 | `uitleningen` bouwen en de controle met JOIN | in de les (a tot en met d) | in de les (a tot en met d) | havo 5, vwo 3; 5e is huiswerk |
-| 6 | `UPDATE`: de mentor wijzigen, en het type | niet | in de les (6a en 6b) | 3 |
-| 7 | De concertkaartjes bouwen | huiswerk | huiswerk (met 7b) | n.v.t. |
+De instructie telt mee in de negen minuten en staat ook op de slide:
+
+- Wat: havo opdracht 4 en 5; vwo opdracht 4, 5 en 6a. Liep je bij opdracht 3 vast, begin dan met opdracht 4.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: negen minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat niet af is, en opdracht 5e en 7, doe je thuis.
+- Klaar: opdracht 7.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 4 | vastzetting | De tabel `boeken` bouwen | in de les | in de les | havo 4, vwo 3 |
+| 5 | verdieping | `uitleningen` bouwen en de controle met JOIN | in de les (a tot en met d) | in de les (a tot en met d) | havo 5, vwo 3; 5e is huiswerk |
+| 6 | verdieping | `UPDATE`: de mentor wijzigen, en het type | niet | in de les (6a en 6b) | 3 |
+| 7 | synthese | De concertkaartjes bouwen | huiswerk | huiswerk (met 7b) | n.v.t. |
 
 Havo: opdracht 4 en 5 (9 minuten). Vwo: opdracht 4, 5 en 6a (9 minuten). Wie klaar is, doet opdracht 7.
 
 **Huiswerk:** havo opdracht 5e en 7a (ongeveer 20 minuten, met een computer). Vwo opdracht 5e, 6b, 6c en 7 (ongeveer 30 minuten, met een computer). Wie thuis geen computer heeft, doet de opdrachten op papier: de opdracht schrijven telt ook.
 
-Ik loop eerst langs de leerlingen die bij moment 1 tot 4 een foute letter hadden.
+Wie bij moment 1 tot 4 een foute letter had, werkt de eerste minuten met mij aan opdracht 4 en gaat daarna zelfstandig verder. Ik loop eerst langs die leerlingen. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 4 en 5 vraag ik "Hoe controleer je dat de tabel klopt?", bij 6 en 7 "Wat is je volgende stap?".
 
 ## Afsluiting (exit-ticket)
 
@@ -131,34 +149,40 @@ Ik loop eerst langs de leerlingen die bij moment 1 tot 4 een foute letter hadden
 2. Voeg de rij Zomerfestival, 2026-07-04 toe. (doel 2; antwoord: `INSERT INTO concerten (concert, datum) VALUES ('Zomerfestival', '2026-07-04');`)
 3. Wat snap je nog niet helemaal?
 
-Doel 3 is gecontroleerd bij moment 4 en in opdracht 5 van het werkblad. Na de les sorteer ik de briefjes op vraag 1 en 2. Veel fouten in de volgorde "naam, type": ik begin H1.6 met één voorbeeld.
+Doel 3 is gecontroleerd bij moment 4 en in opdracht 5 van het werkblad. Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, komma vergeten … %, type voor de naam … %, anders … %. Vraag 2: goed … %, aanhalingstekens vergeten … %, anders … %. Is minder dan 80% goed bij vraag 1 of 2, dan schrijf ik aan het begin van de volgende les vóór de ophaalvraag één `CREATE TABLE` op het bord en zegt de klas "naam, type" mee.
 
 **Slide 19, 1 minuut:** vooruitblik. Vandaag accepteerde de database elke rij die goed geschreven was, ook een uitlening van lid 9 die niet bestaat. In H1.6 geven we de database regels mee, zodat hij zo'n rij weigert.
 
 ## Differentiatie havo/vwo
 
-- **Havo:** de tabellen bouwen en controleren (opdracht 4 en 5). De opdrachten die het bouwen oefenen, zijn dezelfde als bij vwo; havo doet geen `UPDATE` in de les.
-- **Vwo:** opdracht 6: `UPDATE` laat zien dat de mentor nu in één rij staat (H1.4 opdracht 1a: zes plekken), en dat `WHERE` ertoe doet. En het type: SQLite dwingt een type niet altijd af (opdracht 6c).
-- **Sneller klaar (beide):** opdracht 7: drie tabellen voor de concertkaartjes en (vwo) de query erbij.
+- **Havo:** de tabellen bouwen en controleren (opdracht 4 vastzetting en 5 verdieping). De opdrachten die het bouwen oefenen, zijn dezelfde als bij vwo; havo doet geen `UPDATE` in de les.
+- **Vwo:** opdracht 6 (verdieping): `UPDATE` laat zien dat de mentor nu in één rij staat (H1.4 opdracht 1a: zes plekken), en dat `WHERE` ertoe doet. En het type: SQLite dwingt een type niet altijd af (opdracht 6c).
+- **Sneller klaar (beide):** opdracht 7 (synthese): drie tabellen voor de concertkaartjes en (vwo) de query erbij.
 - **Meer steun nodig:** alleen opdracht 4, met het voorbeeld van slide 13 erbij; de rest wordt huiswerk. Of: `CREATE TABLE`-opdrachten op papier met invulgaten (zoals opdracht 2a).
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Het type dwingt altijd af wat erin mag | Zegt "dan kan ik geen tekst in een getal-kolom zetten" | Opdracht 6c: SQLite zet het gewoon in. Het type is een voorkeur. Echte regels komen in H1.6 |
-| `CREATE TABLE` vult de tabel | Verwacht rijen na de eerste opdracht (voorspelling slide 4) | De tabel is leeg: alleen de vorm staat er. De rijen komen met `INSERT INTO` |
-| Een komma na de laatste kolom mag | Foutmelding `near ")": syntax error` | Komma's staan tússen de kolommen |
-| Tekst zonder aanhalingstekens | `no such column` bij een `INSERT` | Tekst staat tussen enkele aanhalingstekens, een getal niet |
-| Een melding van de computer is "het programma is stuk" | Wacht of vraagt "het doet niets" | De melding noemt de tabel of de kolom. Lees hem en kijk bij die naam |
-| Als het goed gaat, is alles goed | Opdracht 5e: de computer meldt `Gedaan.` bij een uitlening van een lid dat niet bestaat | Alleen de controle met JOIN laat het zien. H1.6 laat de database het zelf weigeren |
-| `UPDATE` zonder `WHERE` verandert één rij | Opdracht 6b | Zonder WHERE verandert elke rij. Controleer met `SELECT` |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Een regel SQL | SQL-opdracht | Een regel SQL die de database iets laat doen | `CREATE TABLE klassen (klas TEXT PRIMARY KEY, mentor TEXT);` | Een `SELECT`: die heet een zoekopdracht |
+| De soort waarde in een kolom | type | `INTEGER` voor hele getallen, `TEXT` voor tekst, `REAL` voor kommagetallen | `naam TEXT` | `PRIMARY KEY`: dat is een regel, geen type |
+| Wat de computer meldt bij een fout | foutmelding | De tekst die zegt welke tabel of kolom niet klopt | `no such table: boeken` | `Gedaan.` |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Het type dwingt altijd af wat erin mag | Zegt "dan kan ik geen tekst in een getal-kolom zetten" | Op slide 7 zeggen dat het type zegt wat je bedoelt, niet wat er altijd mag | Opdracht 6c: SQLite zet het gewoon in. Het type is een voorkeur. Echte regels komen in H1.6 | Hypothese |
+| `CREATE TABLE` vult de tabel | Verwacht rijen na de eerste opdracht (voorspelling slide 4) | Eerst laten voorspellen wat er na klik 1 staat (slide 4) | De tabel is leeg: alleen de vorm staat er. De rijen komen met `INSERT INTO` | Hypothese |
+| Een komma na de laatste kolom mag | Foutmelding `near ")": syntax error` | Op slide 7 zeggen: "tussen de kolommen een komma, na de laatste niet" | Komma's staan tússen de kolommen | Hypothese |
+| Tekst zonder aanhalingstekens | `no such column` bij een `INSERT` | Slide 9: "tekst tussen enkele aanhalingstekens, een getal niet" | Tekst staat tussen enkele aanhalingstekens, een getal niet | Hypothese |
+| Een melding van de computer is "het programma is stuk" | Wacht of vraagt "het doet niets" | De meldingen van slide 11 laten voorspellen en lezen | De melding noemt de tabel of de kolom. Lees hem en kijk bij die naam | Hypothese |
+| Als het goed gaat, is alles goed | Opdracht 5e: de computer meldt `Gedaan.` bij een uitlening van een lid dat niet bestaat | Controle 4 (slide 15): een JOIN telt alleen rijen met een partner | Alleen de controle met JOIN laat het zien. H1.6 laat de database het zelf weigeren | Hypothese |
+| `UPDATE` zonder `WHERE` verandert één rij | Opdracht 6b | Bij opdracht 6a de `WHERE` samen voorlezen vóór het typen | Zonder WHERE verandert elke rij. Controleer met `SELECT` | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- H1.5` vanuit `tooling/projects/informatica`). Slide 4, 11, 13 en 14 gebruiken `<SqlSpoor>` (klikgestuurd: het beeld hangt alleen van het kliknummer af); de tabellen in die stappen komen uit een Python-programma dat de SQL echt heeft uitgevoerd (`sql.ts`, niet met de hand aanpassen).
 - [Werkblad](werkblad.md) en [antwoorden](antwoorden.md).
-- `bouw.py`: een klein Python-programma met alleen de ingebouwde `sqlite3` (Python 3.8 of nieuwer, met `:=`). Zet het met `leden_rest.sql`, `boeken_rest.sql` en `uitleningen_rijen.sql` in één map per leerling en start het (bijvoorbeeld in Thonny). De database blijft bewaard in `bieb.db` in dezelfde map; `nieuw` begint opnieuw. Alternatief: de gratis app DB Browser for SQLite of een online tool zoals sqliteonline.com (nakijken: beschikbaarheid en bediening op de schoolcomputers); niets in de les hangt van één hulpmiddel af. Vooraf op één computer testen.
+- `bouw.py` (dient doel 1, 2 en 3: de leerling typt zelf SQL en ziet meteen het resultaat): een klein Python-programma met alleen de ingebouwde `sqlite3` (Python 3.8 of nieuwer, met `:=`). Zet het met `leden_rest.sql`, `boeken_rest.sql` en `uitleningen_rijen.sql` in één map per leerling en start het (bijvoorbeeld in Thonny). De database blijft bewaard in `bieb.db` in dezelfde map; `nieuw` begint opnieuw. Alternatief: de gratis app DB Browser for SQLite of een online tool zoals sqliteonline.com (nakijken: beschikbaarheid en bediening op de schoolcomputers); niets in de les hangt van één hulpmiddel af. Vooraf op één computer testen.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Foutmeldingen: `no such table: leden` en `2 values for 3 columns` (bij een `INSERT` met kolomlijst) staan op de slides, `near ")": syntax error` in de antwoorden. De tekst is die van SQLite 3.53.1; oudere SQLite-versies kunnen andere woorden gebruiken (bijvoorbeeld "table leden has 3 columns but 2 values were supplied" bij een `INSERT` zonder kolomlijst). Er staan geen Python-foutmeldingen in de les, dus de cursus-baseline Python 3.11 geeft geen verschil.
 - Alle namen, titels en gegevens zijn verzonnen.

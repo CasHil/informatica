@@ -29,7 +29,8 @@ Schrijf de letter op je wisbordje.
 <Keuze :opties="['Eindeloos wachten', 'Alles opnieuw sturen', 'Alleen pakketje 3 opnieuw sturen', 'Stoppen']" :goed="2" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). CONTROLE 1: iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+VOORKENNIS (0:00 tot 0:03). Opener, traceervraag uit D1.16, mondeling: Schrijf op het bord `d = {}`, `d[2] = "a"`, `d[2] = "b"`, `print(len(d))`. "Wat drukt dit af?" Wacht minstens drie seconden en kies de leerling met een naamstokje. Goed: 1, want het tweede `d[2]` overschrijft het eerste. Wie 2 zegt, denkt dat een dictionary alles bewaart; ik laat het stap voor stap op het bord zien. Ik gebruik dit bij de ontvanger op slide 12.
+CONTROLE 1: iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is C, zoals in L1.3 (slide 8). Wie B kiest, stuurt te veel: vraag "Wat kost dat?" Dat getal komt straks terug.
 Minder dan 80% goed: één minuut L1.3 slide 8 herhalen.
 Zeg na de klik: "Jullie weten wat je doet als iets kwijtraakt. Vandaag bedenken jullie zelf alle regels en testen we of ze het slechte weer overleven."
@@ -83,15 +84,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een zender en ontvanger in Python schrijven
-- Twee protocollen vergelijken met getallen
-- Uit een mislukte test de fout afleiden
+- Schrijven: een zender en een ontvanger
+- Vergelijken: twee protocollen, met getallen
+- Afleiden: wat mist, uit een mislukte test
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). De doelen komen bewust na het spel: jullie hebben het idee dan al zelf gevonden.
 Waarom dit ertoe doet: een protocol bedenken is makkelijk. Een protocol dat het slechte weer overleeft is het echte werk. Zo snap je waarom echte protocollen, zoals TCP uit L1.2, bevestigingen, time-outs en vensters hebben.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Check na afloop: doel 1 is controle 4, doel 2 is controle 5, doel 3 is het exit-ticket.
 -->
 
@@ -163,7 +165,7 @@ clicks: 9
 <Ronden protocol="bevestiging" />
 
 <!--
-VOORDOEN, hardop denken (0:18 tot 0:22). Eén klik per denkstap. Voor klik 1: "Wat ziet de zender als er in ronde 2 niets terugkomt?"
+VOORDOEN, hardop denken (0:18 tot 0:22). Eén klik per denkstap. Voor klik 1: "Wat ziet de zender als er in ronde 2 niets terugkomt?" De klas voorspelt per klik en let op wat open blijft staan. Na klik 8 verklaart een leerling waarom de ontvanger het dubbele pakketje toch bevestigt.
 Klik 1: ronde 1, alles open, alles gaat heen. Klik 2: 0, 2, 3 en 5 komen aan; de bevestiging van 3 raakt kwijt. Klik 3: de zender heeft ok voor 0, 2 en 5; alleen 1, 3 en 4 gaan opnieuw.
 Klik 4: 4 is weer kwijt; de ontvanger bevestigt 3 toch nog een keer, nu komt het aan. Klik 5: alleen 4 staat open. Klik 6: 4 is binnen, het bericht is compleet, maar de bevestiging raakt kwijt.
 Klik 7: de zender weet niet of pakketje of bevestiging kwijt is en stuurt 4 nog eens. Klik 8: de ontvanger krijgt 4 voor de tweede keer en bevestigt opnieuw. Klik 9: niets open, nu zegt de zender klaar: negentien berichten voor zes woorden.
@@ -200,6 +202,7 @@ def ontvanger(staat, aangekomen):
 
 <!--
 BEGELEIDE INOEFENING, ik doe (0:22 tot 0:24). Leerlingen typen mee in protocol.py.
+Ik loop de code regel voor regel na en noem de waarden hardop. Haakt een leerling af, dan ga ik terug naar de klik van slide 10 die bij de regel hoort en laat hem de waarden van `binnen` en `bevestigingen` zeggen. Ik zeg erbij: dit is dezelfde animatie als slide 10, nu als code.
 Hardop: "De ontvanger krijgt een lijst pakketjes. Voor elk pakketje bewaar ik het woord onder zijn nummer. Een tweede keer overschrijft hetzelfde nummer, dat kan geen kwaad. En ik zet het nummer in de lijst bevestigingen. Die geef ik terug op regel 6."
 Let op: ook een pakketje dat al binnen was, wordt bevestigd. Dat is precies wat controle 3 vroeg.
 -->
@@ -226,7 +229,7 @@ def zender(staat, ronde, bevestigd):
 ```
 
 <!--
-BEGELEIDE INOEFENING, wij doen (0:24 tot 0:27). Per klik vraag ik de klas welke zin van de animatie dit is.
+BEGELEIDE INOEFENING, wij doen (0:24 tot 0:27). Per klik vraag ik de klas welke zin van de animatie dit is. Ik loop de code regel voor regel na en noem de waarden van `open` en `bevestigd` hardop; haakt een leerling af, dan ga ik terug naar de klik van slide 10.
 Regel 2 en 3: in ronde 1 staat alles open. Regel 4 tot en met 6: haal weg wat bevestigd is. Regel 5 is nodig: een bevestiging kan twee keer komen en remove geeft anders een ValueError.
 Regel 7 en 8: staat er niets meer open, dan ben ik klaar. Regel 9 tot en met 12: stuur wat nog open staat.
 Nieuw voor de klas: `remove` haalt één waarde uit een lijst weg; zeg dat in één zin.
@@ -278,17 +281,24 @@ Zeg dan: "Jullie protocol is P. Op de volgende slide ga je het Q maken."
 
 # Nu jij: drie mijlpalen
 
-1. Wisselvallig: 20 van 20
-2. Druk: 20 van 20, onder 40 berichten
-3. Ver weg: hetzelfde, met time-out
+- Mijlpalen: wisselvallig, druk, ver weg
+- Basis: 2, 3. Verdieping: 2, 4
+- Tweetal. Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
 
-Basis: opdracht 2 en 3. Verdieping: opdracht 2 en 4.
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 5. Ik teken af.
+
+</div>
 
 <Timer :minuten="15" />
 
 <!--
-ZELFSTANDIG WERKEN (0:30 tot 0:45). Alleen starten als controle 4 en 5 goed gingen. Anders opdracht 1c klassikaal en inkorten tot 10 minuten (opdracht 2d en 3 vervallen).
-Ik loop langs, begin bij leerlingen die bij controle 4 twijfelden, en teken af: M1 (al klaar), M2 (druk 20 van 20 en minder dan 40 berichten), M3 (ver weg, verdieping).
+ZELFSTANDIG WERKEN (0:30 tot 0:45). Begin pas als controle 4 en 5 goed gingen. Gingen ze niet goed, doe dan opdracht 1c klassikaal en kort in tot 10 minuten (opdracht 2d en 3 vervallen).
+Mijlpaal 1 is 20 van 20 op wisselvallig, mijlpaal 2 is 20 van 20 op druk met minder dan 40 berichten, mijlpaal 3 is hetzelfde op ver weg, met time-out.
+Ik zeg de zes punten: wat (de route en de mijlpalen), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik teken mijlpalen af; huiswerk doe je thuis) en klaar (opdracht 5).
+Ik loop langs, begin bij leerlingen die bij controle 4 twijfelden, en teken af. Wie onder de balk bleef, werkt eerst met mij aan opdracht 1c. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?", en geef geen cijfer: M1 (al klaar), M2 (druk 20 van 20 en minder dan 40 berichten), M3 (ver weg, verdieping).
 Venster: zeg dat dit het aantal pakketjes per ronde is waar L1.4 over ging ("hoeveel de afzender per ronde stuurt"). Hint bij vastlopen op druk: je kunt de zender minder per ronde laten sturen: staat.get("venster", 99). De lus uit opdracht 2c laat zien welk venster het zuinigst is.
 Hint bij ver weg: hoe lang is een pakketje met zijn bevestiging onderweg? Dat is de time-out.
 Wie klaar is: opdracht 5. De rest is huiswerk (basis 12 minuten, verdieping 20 minuten).
@@ -307,7 +317,7 @@ P: 20 van 20, 51,0 berichten. Q: 20 van 20, 33,6 berichten.
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoord vraag 1: bevestigingen of opnieuw sturen (doel 3). Antwoord vraag 2: Q, want even betrouwbaar en even snel maar zuiniger (doel 2). Doel 1 is gecontroleerd bij controle 4.
-Ik sorteer de briefjes na de les op vraag 1. Antwoorden als "het kanaal is slecht" of "Python" tonen dat de leerling de testregel niet kan lezen; die leerling begint met opdracht 3.
+Na de les noteer ik per vraag het percentage goed. Antwoorden als "het kanaal is slecht" of "Python" tonen dat de leerling de testregel niet kan lezen; die leerling begint met opdracht 3.
 -->
 
 ---

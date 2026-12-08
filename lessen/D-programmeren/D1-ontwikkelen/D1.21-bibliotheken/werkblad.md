@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## De kaart
 
 Bewaar deze kaart. Je mag hem bij het practicum gebruiken.
@@ -35,15 +37,15 @@ geheim = random.randint(1, 100)
 
 Gebruik de kaart. Schrijf bij elke wens de regel code die hem vervult. Niet uitproberen.
 
-**a.** In het vakje `namen` zit een lijst met namen. Kies één willekeurige naam en bewaar hem in het vakje `winnaar`.
+**a.** (schrijven) In het vakje `namen` zit een lijst met namen. Kies één willekeurige naam en bewaar hem in het vakje `winnaar`.
 
-**b.** Reken de wortel van 50 uit en print hem.
+**b.** (schrijven) Reken de wortel van 50 uit en print hem.
 
-**c.** Zet de lijst `namen` in een willekeurige volgorde.
+**c.** (schrijven) Zet de lijst `namen` in een willekeurige volgorde.
 
-**d.** Welke regel moet er bovenaan het programma staan voordat b werkt?
+**d.** (uitleggen) Welke regel moet er bovenaan het programma staan voordat b werkt?
 
-**e.** Na de bespreking: wat hebben de regels van a, b en c gemeen?
+**e.** (uitleggen) Na de bespreking: wat hebben de regels van a, b en c gemeen?
 
 ## Dit heb je nodig
 
@@ -71,11 +73,11 @@ print(namen)
 
 Gebruik de kaart.
 
-**a.** Deze doen we samen. Gooi een dobbelsteen en bewaar de worp in het vakje `worp`.
+**a.** (schrijven) Deze doen we samen. Gooi een dobbelsteen en bewaar de worp in het vakje `worp`.
 
 ............................................................
 
-**b.** Wat kan eruit komen? Schrijf alle mogelijkheden op, of de uitkomst als er maar één is.
+**b.** (traceren) Wat kan eruit komen? Schrijf alle mogelijkheden op, of de uitkomst als er maar één is.
 
 | aanroep | wat kan eruit komen? |
 | --- | --- |
@@ -85,19 +87,19 @@ Gebruik de kaart.
 | `math.floor(4.9)` | |
 | `math.ceil(4.1)` | |
 
-**c.** In het vakje `namen` zit een lijst met namen. Schrijf de twee regels die nodig zijn om een willekeurige naam in het vakje `winnaar` te zetten: de regel bovenaan het programma, en de regel zelf.
+**c.** (schrijven) In het vakje `namen` zit een lijst met namen. Schrijf de twee regels die nodig zijn om een willekeurige naam in het vakje `winnaar` te zetten: de regel bovenaan het programma, en de regel zelf.
 
 ............................................................
 
 ............................................................
 
-**d.** Welke functie op de kaart geeft niets terug? Wat doet hij dan wel?
+**d.** (uitleggen) Welke functie op de kaart geeft niets terug? Wat doet hij dan wel?
 
 ## Opdracht 2: de loting (havo en vwo)
 
 Op de computer. Geef je bestand de naam `loting.py`. Noem een bestand nooit `random.py` of `math.py`.
 
-**a.** Typ dit programma over en voer het drie keer uit. Wat valt je op?
+**a.** (traceren) Typ dit programma over en voer het drie keer uit. Wat valt je op?
 
 ```python
 import random
@@ -107,23 +109,23 @@ winnaar = random.choice(namen)
 print("Aan de beurt:", winnaar)
 ```
 
-**b.** De winnaar krijgt een vraag. Er zijn tien vragen, genummerd van 1 tot en met 10. Laat het programma een willekeurig nummer kiezen en printen: `Vraag nummer: ...`
+**b.** (schrijven) De winnaar krijgt een vraag. Er zijn tien vragen, genummerd van 1 tot en met 10. Laat het programma een willekeurig nummer kiezen en printen: `Vraag nummer: ...`
 
-**c.** Laat het programma daarna de lijst schudden en de hele volgorde printen: `Volgorde: ...`
+**c.** (schrijven) Laat het programma daarna de lijst schudden en de hele volgorde printen: `Volgorde: ...`
 
-**d.** Bij dit programma kun je niet één verwachte uitvoer opschrijven. Wat kun je wel controleren? Noem bij elke regel van de uitvoer één ding dat altijd moet kloppen.
+**d.** (uitleggen) Bij dit programma kun je niet één verwachte uitvoer opschrijven. Wat kun je wel controleren? Noem bij elke regel van de uitvoer één ding dat altijd moet kloppen.
 
 ## Opdracht 3: vier kapotte programma's (havo)
 
 Bij elk programma: (1) typ het over en voer het uit, (2) schrijf op wat er gebeurt, bij een foutmelding de laatste regel, (3) repareer het en schrijf op wat je hebt veranderd.
 
-**a.**
+**a.** (uitleggen en schrijven)
 
 ```python
 print(math.sqrt(25))
 ```
 
-**b.**
+**b.** (uitleggen en schrijven)
 
 ```python
 import random
@@ -131,7 +133,7 @@ worp = randint(1, 6)
 print(worp)
 ```
 
-**c.**
+**c.** (uitleggen en schrijven)
 
 ```python
 import random
@@ -139,7 +141,7 @@ worp = random.randit(1, 6)
 print(worp)
 ```
 
-**d.** Dit programma geeft geen foutmelding. Wat is er dan mis?
+**d.** (uitleggen) Dit programma geeft geen foutmelding. Wat is er dan mis?
 
 ```python
 import random
@@ -152,9 +154,9 @@ print(kaarten)
 
 Je bouwt een dobbelspel. Het programma gooit steeds twee dobbelstenen, tot ze gelijk zijn. Dan zegt het hoe vaak er gegooid is. Je bouwt van boven naar beneden, zoals in D1.19.
 
-**a.** Maak de functiekaart van `gooi`: de functie gooit één dobbelsteen. Wat gaat erin, wat komt eruit?
+**a.** (schrijven) Maak de functiekaart van `gooi`: de functie gooit één dobbelsteen. Wat gaat erin, wat komt eruit?
 
-**b.** Typ dit geraamte over en voer het uit. De functie `gooi` is nog voorlopig. Wat komt er op het scherm? Waarom is 3 hier een handige voorlopige uitkomst?
+**b.** (traceren) Typ dit geraamte over en voer het uit. De functie `gooi` is nog voorlopig. Wat komt er op het scherm? Waarom is 3 hier een handige voorlopige uitkomst?
 
 ```python
 import random
@@ -176,17 +178,17 @@ while eerste != tweede:
 print("Dubbel na", worpen, "keer gooien")
 ```
 
-**c.** Maak `gooi` af met een functie van de kaart. Gebruik de constante `ZIJDEN`. Voer het programma drie keer uit en schrijf op na hoeveel keer er dubbel werd gegooid.
+**c.** (schrijven) Maak `gooi` af met een functie van de kaart. Gebruik de constante `ZIJDEN`. Voer het programma drie keer uit en schrijf op na hoeveel keer er dubbel werd gegooid.
 
-**d.** Uit welke vier delen bestaat dit programma, van boven naar beneden?
+**d.** (uitleggen) Uit welke vier delen bestaat dit programma, van boven naar beneden?
 
-**e.** Je kunt de uitvoer niet voorspellen. Noem drie dingen die bij elke uitvoering moeten kloppen.
+**e.** (uitleggen) Je kunt de uitvoer niet voorspellen. Noem drie dingen die bij elke uitvoering moeten kloppen.
 
-**f.** Je wilt spelen met dobbelstenen met twintig vlakken. Hoeveel regels moet je veranderen? Duurt het spel dan langer of korter? Probeer het.
+**f.** (uitleggen) Je wilt spelen met dobbelstenen met twintig vlakken. Hoeveel regels moet je veranderen? Duurt het spel dan langer of korter? Probeer het.
 
 ## Opdracht 5: buiten de kaart (vwo)
 
-**a.** De bibliotheek `datetime` rekent met datums. De kaart:
+**a.** (schrijven) De bibliotheek `datetime` rekent met datums. De kaart:
 
 | functie | erin | eruit |
 | --- | --- | --- |
@@ -207,7 +209,7 @@ print(verschil.days)
 
 Pas het programma aan: hoeveel dagen is het vanaf vandaag tot je volgende verjaardag?
 
-**b.** Je kunt ook één functie uit een bibliotheek halen:
+**b.** (uitleggen) Je kunt ook één functie uit een bibliotheek halen:
 
 ```python
 from random import randint
@@ -217,10 +219,10 @@ worp = randint(1, 6)
 
 Wat is het verschil met `import random`? Noem een voordeel en een nadeel van deze manier.
 
-**c.** Een klasgenoot slaat het programma van opdracht 2 op als `random.py`. Bij het uitvoeren zegt Python dat `random` geen `choice` heeft. Leg uit hoe dat kan. Tip: waar zoekt Python eerst als er `import random` staat?
+**c.** (uitleggen) Een klasgenoot slaat het programma van opdracht 2 op als `random.py`. Bij het uitvoeren zegt Python dat `random` geen `choice` heeft. Leg uit hoe dat kan. Tip: waar zoekt Python eerst als er `import random` staat?
 
-**d.** Maak een programma van twee regels: `import random` en `help(random.choice)`. Voer het uit. Schrijf de zin over die Python laat zien en vertaal hem. Wat gebeurt er volgens die zin niet goed bij `random.choice([])`? Probeer het en schrijf de laatste regel van de foutmelding op.
+**d.** (uitleggen) Maak een programma van twee regels: `import random` en `help(random.choice)`. Voer het uit. Schrijf de zin over die Python laat zien en vertaal hem. Wat gebeurt er volgens die zin niet goed bij `random.choice([])`? Probeer het en schrijf de laatste regel van de foutmelding op.
 
 ## Opdracht 6: extra, de quiz met geschudde vragen
 
-Pak de quiz van D1.19 (opdracht 6 van dat werkblad, of de versie in de antwoorden). Zorg dat de vragen bij elke keer spelen in een andere volgorde komen. Je hebt twee regels nodig. Waar zet je ze, en waarom daar?
+(schrijven) Pak de quiz van D1.19 (opdracht 6 van dat werkblad, of de versie in de antwoorden). Zorg dat de vragen bij elke keer spelen in een andere volgorde komen. Je hebt twee regels nodig. Waar zet je ze, en waarom daar?

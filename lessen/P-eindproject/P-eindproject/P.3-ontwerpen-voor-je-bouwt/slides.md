@@ -32,6 +32,7 @@ Schrijf de letter op je wisbordje.
 VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.16, D1.17 en C2.1: één kaart per ding, een stapel kaarten.
 Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken. Goed: B.
 Wie A kiest: de twee lijsten raken uit de pas zodra er één verschuift (D1.16). Wie C kiest, kan niet met een lus langs alle spelers. Wie D kiest, kan niet rekenen met een tekst.
+Tweede vraag mondeling, uit E1.1: "Welke drie lagen heb je geleerd, van onder naar boven?" Fysiek, logisch, toepassing. Ik wacht minstens drie seconden, kies de leerling met een naamstokje en laat een tweede leerling het in eigen woorden herhalen. Wie het niet weet, heeft slide 11 extra nodig.
 Brug: "Dit is de gegevens-stap van het ontwerp. Er komen er vandaag drie bij."
 -->
 
@@ -63,6 +64,7 @@ Klik 1: de functies worden gekoppeld. Yara geeft een tekst terug ("2 spelers kom
 Klik 2: de foutmelding. Lees hem samen: een tekst en een getal vergelijken kan niet.
 Klik 3: de kaart die ze vooraf hadden moeten maken: erin een lijst spelers, eruit een getal, met een voorbeeld. Yara past één regel aan.
 Nu heet het een ontwerp: afspreken hoe de delen passen voor je bouwt.
+Waarop de klas let: het woord bij "erin" en "eruit", tekst of getal. Wie verklaart: bij klik 2 een willekeurige leerling waarom de foutmelding komt; een tweede leerling zegt het na in eigen woorden.
 Foutmelding: de tekst is hetzelfde in Python 3.11 en nieuwer. Oudere versies tonen dezelfde tekst, maar zonder de pijltjes onder de regel.
 -->
 
@@ -85,14 +87,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een functiekaart schrijven waar een ander mee kan werken
-- Een schets maken die drie vragen beantwoordt
-- Je product indelen in de drie lagen
+- Schrijven: functiekaart met erin, eruit, voorbeeld
+- Schetsen: drie vragen, ook bij fouten
+- Indelen: onderdelen in drie lagen
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). Bewust na de ontdekking: de klas heeft net zelf gezien waarom een afspraak nodig is.
+Per doel een werkwoord en hoe je het laat zien: een kaart waar de buurgroep een aanroep van kan maken, een schets met de drie vragen beantwoord, en de laag noemen die verandert.
 Waarom dit ertoe doet: drie of vier mensen bouwen straks tegelijk aan één programma. Zonder ontwerp fout je op de plek waar hun werk samenkomt, en die plek zie je pas als alles klaar is.
 Eén zin over het project: dit is mijlpaal 3, het ontwerp. Het telt voor 10 procent van het cijfer, voor de hele groep.
 -->
@@ -217,6 +220,7 @@ Klik 1: "Ons programma zit in de toepassingslaag: het menu, de functies, de lijs
 Klik 2: "Eronder het besturingssysteem. Dat weet hoe bestanden werken. Ons programma weet dat niet."
 Klik 3: "De laptop zelf: geheugen, schijf, scherm."
 Klik 4: "Als de functie bewaar_lijst het bestand schrijft, praat ons programma niet met de schijf. Het vraagt het besturingssysteem, met open(). Dat stuurt de schijf aan. Het bestand staat uiteindelijk op de schijf, in de fysieke laag. Elke laag praat alleen met zijn buren."
+Waarop de klas let: gaat elke pijl naar een buurlaag? Wie verklaart: een leerling zegt waar het bestand staat en waarom.
 Wat dit ons helpt: als de gebruiker een andere laptop krijgt, veranderen de onderste lagen en blijft onze code hetzelfde. Als wij een functie toevoegen, verandert alleen de bovenste laag.
 -->
 
@@ -259,15 +263,23 @@ Minder dan 80% goed: de kaart van genoeg_spelers samen herschrijven met een voor
 
 # Maak het ontwerp: elk een eigen deel
 
-1. Gegevens: een kaart per ding, met voorbeeld
-2. Schets: twee belangrijke momenten
-3. Functiekaarten: minstens één per moet-eis
-4. Lagen: tekening van jullie product
+- Blad 5 tot 9: ieder een deel
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Kaarten voor zou-moeten-eisen
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Niet af? Huiswerk.
+
+</div>
 
 <Timer :minuten="13" />
 
 <!--
 ZELFSTANDIG WERKEN, in de groep (0:32 tot 0:45). Alleen starten als controle 2 tot en met 4 goed gingen. Werkblad blad 5 tot en met 9 (blad 9 is de controle in de laatste 4 minuten). Elk groepslid kiest een eigen onderdeel; de laatste 4 minuten wissel je en lees je elkaars werk: past mijn kaart bij jouw functie, past jouw schets bij mijn gegevens?
+Ik zeg de zes punten: wat (blad 5 tot en met 9, elk een eigen deel), hoe (in de groep, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik lees het ontwerp na de les; wat niet af is, is huiswerk) en klaar (de kaarten van de zou-moeten-eisen).
+Wie bij controle 2, 3 of 4 fout had, werkt eerst met mij aan blad 5. Ik vraag "Hoe controleer je dat de buurgroep deze kaart kan gebruiken?" of "Waar staat het antwoord op de derde vraag?".
 Ik loop langs en kijk: heeft elke moet-eis een functie? Staat er bij elke kaart een voorbeeld? Klopt de eruit-kolom met wat de aanroeper nodig heeft?
 Wat niet af is, is huiswerk. De gegevens en de functiekaarten zijn het belangrijkst: zonder die twee gaat mijlpaal 3 niet door.
 -->
@@ -281,7 +293,7 @@ Wat niet af is, is huiswerk. De gegevens en de functiekaarten zijn het belangrij
 3. Welke laag verandert bij een nieuwe laptop?
 
 <!--
-EXIT-TICKET (0:45 tot 0:49). Alleen, op een briefje, naam en groep erop, inleveren bij de deur. Antwoorden staan in de antwoorden.
+EXIT-TICKET (0:45 tot 0:49). Alleen, op een briefje, naam en groep erop, inleveren bij de deur. Per vraag het doel: vraag 1 doel 1, vraag 2 doel 2, vraag 3 doel 3. Na de les noteer ik per vraag het percentage goed en fout (zie het lesplan). Antwoorden staan in de antwoorden.
 Ik leg de briefjes per groep naast elkaar: schrijven twee leerlingen van één groep een kaart die niet bij elkaar past, dan weet ik welke afspraak nog niet is gemaakt.
 -->
 

@@ -16,13 +16,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. een functie zonder parameters definiëren met `def` en een ingesprongen blok, en die functie aanroepen;
-2. van een programma met functies voorspellen in welke volgorde de regels worden uitgevoerd en wat de uitvoer is, ook als de definitie nooit of te laat wordt gebruikt;
-3. herhaalde regels in een programma vervangen door een functie, en twee redenen noemen waarom dat beter is dan kopiëren (één plek om iets te veranderen, beter leesbaar).
+1. een functie zonder parameters met `def` en een ingesprongen blok **schrijven** en die functie aanroepen (toepassen). Je laat het zien door in het exit-ticket een functie te definiëren en twee keer aan te roepen;
+2. van een programma met functies de volgorde van de regels en de uitvoer **voorspellen**, ook als de definitie nooit of te laat wordt gebruikt (toepassen). Je laat het zien door de regelnummers in volgorde en de uitvoer op te schrijven;
+3. **uitleggen** waarom een functie beter is dan kopiëren (begrijpen): er is één plek om iets te veranderen en het programma leest beter. Je laat het zien door op te schrijven waarom een functie beter is dan kopiëren.
 
 Waarom dit ertoe doet: elk programma van meer dan een scherm bestaat uit functies. Je schrijft iets één keer, verbetert het op één plek, en de naam vertelt wat het blok doet. Het is de eerste vorm van abstractie in dit vak: een naam gebruiken zonder steeds te kijken wat erachter zit.
 
-De doelen komen op slide 6, na het lied. Dat is een bewuste keuze: de leerlingen voelen eerst zelf hoe vervelend kopieerwerk is en bedenken de oplossing (het refrein één keer opschrijven), daarna krijgt die een naam.
+De doelen komen op slide 6, na het lied. De slide toont per doel het werkwoord en het criterium. Dat is een bewuste keuze: de leerlingen voelen eerst zelf hoe vervelend kopieerwerk is en bedenken de oplossing (het refrein één keer opschrijven), daarna krijgt die een naam.
 
 ## Lesverloop in één oogopslag
 
@@ -39,6 +39,8 @@ De doelen komen op slide 6, na het lied. Dat is een bewuste keuze: de leerlingen
 | 0:34 | Zelfstandig werken | 14 | Loopt rond, begint bij de twijfelaars | Werkblad op de computer, eigen route |
 | 0:46 | Afsluiting | 15, 16 | Exit-ticket, vooruitblik | Vult briefje in |
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 9: 5 minuten, met een voorspelling van de klas bij klik 3 en klik 6 en vanaf klik 8 de regelnummers mee.
+
 Optelling: 3 + 8 + 1 + 4 + 5 + 4 + 3 + 6 + 12 + 4 = 50 minuten.
 
 Loopt de les uit: sla moment 3 (slide 11) over, want opdracht 4b van het huiswerk behandelt dezelfde fout, en kort het zelfstandig werken in tot opdracht 2 (havo) of opdracht 3 (vwo). Opdracht 3 (havo) en opdracht 5 (vwo) worden dan huiswerk. Stap 3 (slide 12) en het exit-ticket sla ik nooit over.
@@ -52,6 +54,8 @@ Uit D1.9 liggen er nog twee dingen: programma's die ik niet heb kunnen aftekenen
 - Goed antwoord: B (4): drie keer `Hoi`, één keer `Doei`.
 - Wie C (6) kiest, denkt dat `print("Doei")` ook bij de lus hoort. Ik wijs het inspringen aan: wat ingesprongen staat, hoort bij het blok.
 - Wie A (3) kiest, vergeet de laatste regel.
+- Ophaalvraag uit een eerdere unit (S.2), mondeling: "In S.2 schreef je `herhaal 4 keer:` in plaats van een rij losse regels. Wat won je daarmee?" Korter, en je past het op één plek aan. Ik geef de beurt willekeurig. Vandaag gaat het om herhaling die verspreid zit, en dan helpt `herhaal` niet.
+- De opener is een traceervraag. Wie hem fout heeft, kan de volgorde van uitvoering van vandaag nog niet volgen: dan loop ik de drie regels eerst samen na en wijs ik aan wat ingesprongen staat.
 
 Ik haal precies dit op omdat de les er twee keer op leunt. Een functie heeft net als een lus een ingesprongen blok. En een lus herhaalt iets direct achter elkaar; vandaag gaat het om herhaling die verspreid door het programma zit. Mijn brugzin: "Inspringen zegt wat bij elkaar hoort. Dat heb ik zo weer nodig. Een lus herhaalt iets direct achter elkaar. Wat als de herhaling verspreid zit?"
 
@@ -70,6 +74,8 @@ De volgorde "eerst definiëren, dan pas aanroepen" (slide 11) is geen eigen stap
 
 Bewust niet in deze les: parameters en `return` (D1.11), variabelen in een functie en wat de functie wel en niet kan zien (D1.12). In de voorbeelden op de slides staan daarom geen variabelen in een functie. Alleen in de extra opdracht 7 en in opdracht 3d staat een variabele die binnen de functie blijft; dat gaat vanzelf goed.
 
+**Verbinding:** op slide 12 leg ik het lied van slide 4 naast de versie met een functie (van probleem naar oplossing), en op slide 5 zeg ik dat `print`, `input`, `int` en `range` functies zijn die de klas al weken gebruikt (de vorige lessen en deze).
+
 **Ontdekken (slide 3 tot en met 5, 8 minuten).**
 
 1. Slide 3 (4 minuten). De tweetallen doen de opdracht Ontdekken op het werkblad. Het programma print een lied van twaalf regels: drie coupletten, na elk couplet hetzelfde refrein van drie regels. De band wil één regel van het refrein veranderen. Ze omcirkelen elke regel die anders moet (a), denken na over twintig coupletten (b), en beschrijven hoe een liedboekje dit oplost (c).
@@ -86,7 +92,7 @@ Bewust niet in deze les: parameters en `return` (D1.11), variabelen in een funct
 | 1 | "Ik lees `def`. Dat betekent: definieer. Ik onthoud dat de naam `refrein` bij dit blok hoort. Rechts zie je dat ik de naam nu ken. Ik voer het blok niet uit. Op het scherm komt niets." |
 | 2 | "Regel 2 en 3 sla ik over, die horen bij de functie. Ik ga verder bij de eerste regel die weer tegen de kantlijn staat: regel 5. Start." |
 
-Daarna de vergelijking: "Een functie definiëren is een recept opschrijven. Daar wordt niemand van gevoed. Koken doe je pas als je het recept gebruikt." En de vraag die naar stap 2 leidt: "Het refrein is nooit geprint. Wat moet ik doen om het wel te krijgen?"
+De klas let op wanneer er iets op het scherm komt. Een leerling verklaart waarom `refrein` nog niets print. Daarna de vergelijking: "Een functie definiëren is een recept opschrijven. Daar wordt niemand van gevoed. Koken doe je pas als je het recept gebruikt." En de vraag die naar stap 2 leidt: "Het refrein is nooit geprint. Wat moet ik doen om het wel te krijgen?"
 
 **Slide 9, 5 minuten.** Het lied in het klein: een definitie, twee coupletten, twee aanroepen. Ik speel de computer, één klik per denkstap. Ik zeg bij elke aanroep dezelfde drie zinnen, zodat de leerlingen het patroon horen:
 
@@ -108,7 +114,9 @@ Daarna de vergelijking: "Een functie definiëren is een recept opschrijven. Daar
 | 10 | 3 | "Het blok is weer op." |
 | 11 | 8 | "Terug naar de bladwijzer. Die ligt nu bij regel 8, niet bij regel 6. Er komt niets meer: het programma is klaar." |
 
-Voor klik 3 vraag ik: "Welke regel komt hierna?" Voor klik 6: "Het blok is op. Waar ga ik nu heen?" Vanaf klik 8 zegt de klas de regelnummers voor en zeg ik alleen de drie zinnen. Bij klik 11 benoem ik dat de functie niet weet waar hij vandaan kwam: de bladwijzer onthoudt dat.
+Voor klik 3 vraag ik: "Welke regel komt hierna?" Voor klik 6: "Het blok is op. Waar ga ik nu heen?" De klas let op de gele bladwijzer. Een leerling verklaart waarom ik na regel 3 weer bij regel 6 uitkom. Vanaf klik 8 zegt de klas de regelnummers voor en zeg ik alleen de drie zinnen. Bij klik 11 benoem ik dat de functie niet weet waar hij vandaan kwam: de bladwijzer onthoudt dat.
+
+Ik loop de code regel voor regel na en zeg bij elke regel het regelnummer en wat er op het scherm komt hardop. Haken leerlingen af (ze noemen na het blok het verkeerde regelnummer, of kijken niet meer mee), dan ga ik terug naar klik 1 en laat ik een leerling aanwijzen waar de bladwijzer ligt.
 
 Ik benoem ook de haakjes: `refrein()` is een aanroep, `refrein` zonder haakjes is alleen de naam en doet niets.
 
@@ -116,7 +124,7 @@ Ik benoem ook de haakjes: `refrein()` is een aanroep, `refrein` zonder haakjes i
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en geef ik de beurt willekeurig met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -145,17 +153,28 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 14, 12 minuten.** Alleen starten als moment 4 goed ging. Anders doe ik 1c samen op het bord, laat ik de klas daarna 1b nog eens zonder hulp doen en kort ik het zelfstandig werken in tot opdracht 2 (havo) of 3 (vwo).
+**Slide 14, 12 minuten.** Begin pas als moment 4 goed ging. Ging het niet goed, doe dan 1c samen op het bord, laat de klas daarna 1b nog eens zonder hulp doen en kort het zelfstandig werken in tot opdracht 2 (havo) of 3 (vwo). Wie dan nog onder de balk zit, werkt de eerste minuten met mij aan opdracht 1b, de makkelijkste opdracht.
 
-| Opdracht | Inhoud | Havo | Vwo |
-| --- | --- | --- | --- |
-| 2 | Een functie `lijn()` schrijven en drie keer gebruiken, daarna op één plek aanpassen | in de les | overslaan |
-| 3 a tot c | Kopieerwerk vervangen door een functie `aftellen()` | in de les | in de les |
-| 3d | Het blok van de functie vervangen door een lus | extra | in de les |
-| 4 | Vier programma's met een fout: wat gebeurt er, en verbeter het | huiswerk | huiswerk |
-| 5 | Een functie die een functie aanroept: uitvoer, volgorde en twee bladwijzers | extra | in de les |
-| 6 | Een eigen lied met een refrein als functie | huiswerk | huiswerk |
-| 7 | De dobbelsteen uit D1.9 als functie | extra | extra |
+De instructie telt mee in de twaalf minuten en staat ook op de slide:
+
+- Wat: havo opdracht 2 en 3; vwo opdracht 3 en 5.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond. Daarna teken ik de programma's uit D1.9 af (zie hierboven).
+- Hoe lang: twaalf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 7.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo |
+| --- | --- | --- | --- | --- |
+| 2 | synthese | Een functie `lijn()` schrijven en drie keer gebruiken, daarna op één plek aanpassen | in de les | overslaan |
+| 3 a tot c | vastzetting (3a), synthese (3b, 3c) | Kopieerwerk vervangen door een functie `aftellen()` | in de les | in de les |
+| 3d | verdieping | Het blok van de functie vervangen door een lus | extra | in de les |
+| 4 | verdieping | Vier programma's met een fout: wat gebeurt er, en verbeter het | huiswerk | huiswerk |
+| 5 | verdieping | Een functie die een functie aanroept: uitvoer, volgorde en twee bladwijzers | extra | in de les |
+| 6 | synthese | Een eigen lied met een refrein als functie | huiswerk | huiswerk |
+| 7 | synthese | De dobbelsteen uit D1.9 als functie | extra | extra |
+
+Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 vraag ik "Wat is je volgende stap?", bij opdracht 3 en 5 "Hoe controleer je dat?" (is de uitvoer gelijk gebleven?).
 
 Opdracht 2 en 3 zijn op de computer. Wat de leerling in twaalf minuten typt: havo ongeveer zeven regels voor opdracht 2 en negen voor opdracht 3; vwo negen regels voor opdracht 3, een lus erbij, en opdracht 5a tot en met 5c op papier. Dat past. Opdracht 5d (voorspellen en testen) maakt wie tijd over heeft; anders hoort hij bij het huiswerk.
 
@@ -167,12 +186,12 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel 
 
 **Slide 15, 4 minuten.** Vier vragen op een briefje, naam erop, inleveren bij de deur:
 
-1. Schrijf een functie `hoera()` die `Hoera!` print. Roep hem twee keer aan. (doel 1)
-2. Wat print het programma op de slide? (doel 2, antwoord: 2, 1, 3 onder elkaar)
-3. Waarom is een functie beter dan kopiëren? (doel 3)
+1. Schrijf een functie `hoera()` die `Hoera!` print. Roep hem twee keer aan. (doel 1, schrijven)
+2. Wat print het programma op de slide? (doel 2, voorspellen; antwoord: 2, 1, 3 onder elkaar)
+3. Waarom is een functie beter dan kopiëren? (doel 3, uitleggen; antwoord: één plek om iets te veranderen, of beter leesbaar)
 4. Wat snap je nog niet?
 
-Na de les sorteer ik de briefjes op vraag 2. Wie `1 2 1 3` of `1 2 3` schrijft, heeft de definitie en de aanroep nog niet uit elkaar. Zijn dat er veel, dan begin ik D1.11 met het naspelen van één programma met de bladwijzer.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, haakjes bij de aanroep vergeten … %, geen dubbele punt of niet ingesprongen … %. Vraag 2: 2, 1, 3 … %, `1 2 1 3` of `1 2 3` … %, anders … %. Vraag 3: één plek of leesbaar … %, "sneller" … %, anders … %. Is minder dan 80% goed bij vraag 2, dan begin ik D1.11 met het naspelen van één programma met de bladwijzer, voordat ik iets nieuws laat zien. Wie `1 2 1 3` of `1 2 3` schrijft, heeft de definitie en de aanroep nog niet uit elkaar.
 
 Slide 16 is de vooruitblik: de functie van vandaag doet elke keer precies hetzelfde. Wat als het refrein elke keer iets anders moet zijn?
 
@@ -185,22 +204,30 @@ Slide 16 is de vooruitblik: de functie van vandaag doet elke keer precies hetzel
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Python voert het blok uit bij de definitie | Antwoord A bij moment 1, volgorde begint met 1, 2 bij opdracht 1 | Slide 8: het recept opschrijven is niet koken. Vraag: "Staat hier een aanroep?" |
-| De naam zonder haakjes roept de functie aan | Leerling typt `lijn` en ziet niets gebeuren | Opdracht 4a. De haakjes zijn het teken voor "doe het nu" |
-| Na het blok gaat Python verder met de regel onder het blok | Bij opdracht 1a na regel 2 door naar regel 4 | De bladwijzer op slide 9. Laat een pijl terug tekenen |
-| Een functie mag je maar één keer aanroepen | Leerling kopieert de definitie voor een tweede aanroep | Slide 9, klik 8: dezelfde naam, hetzelfde blok, nog een keer |
-| De volgorde van de definities bepaalt de uitvoer | Antwoord D bij moment 2 | Alleen de aanroepen tegen de kantlijn bepalen de volgorde |
-| Python leest eerst het hele programma en kent dan alle namen | Antwoord A bij moment 3 | Slide 11: van boven naar beneden, net als bij een variabele |
-| Een functie is hetzelfde als een lus | "Dat kan toch ook met for?" | Slide 4: een lus herhaalt direct achter elkaar, een functie waar jij wilt |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Functie | functie | Een blok code met een naam | `def refrein():` met het blok eronder | Een losse regel `print("Hoi")` |
+| Definitie | definiëren | Met `def` de naam bij het blok zetten, zonder het uit te voeren | `def refrein():` | `refrein()` |
+| Aanroep | aanroepen | Met de naam en haakjes het blok uitvoeren | `refrein()` | `refrein` zonder haakjes |
+| Bladwijzer | bladwijzer | De plek waar Python verdergaat als het blok klaar is | Regel 6 in de aanroep `refrein()` | De eerste regel van het blok |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Python voert het blok uit bij de definitie | Antwoord A bij moment 1, volgorde begint met 1, 2 bij opdracht 1 | Op slide 7 eerst laten voorspellen | Slide 8: het recept opschrijven is niet koken. Vraag: "Staat hier een aanroep?" | Hypothese |
+| De naam zonder haakjes roept de functie aan | Leerling typt `lijn` en ziet niets gebeuren | Bij slide 9 benoemen dat de haakjes bij de aanroep horen | Opdracht 4a. De haakjes zijn het teken voor "doe het nu" | Hypothese |
+| Na het blok gaat Python verder met de regel onder het blok | Bij opdracht 1a na regel 2 door naar regel 4 | Bij slide 9, klik 6, vragen waar ik nu heen ga | De bladwijzer op slide 9. Laat een pijl terug tekenen | Hypothese |
+| Een functie mag je maar één keer aanroepen | Leerling kopieert de definitie voor een tweede aanroep | Slide 9 met twee aanroepen laten zien | Slide 9, klik 8: dezelfde naam, hetzelfde blok, nog een keer | Hypothese |
+| De volgorde van de definities bepaalt de uitvoer | Antwoord D bij moment 2 | Bij slide 10 zeggen dat alleen de aanroepen tegen de kantlijn tellen | Alleen de aanroepen tegen de kantlijn bepalen de volgorde | Hypothese |
+| Python leest eerst het hele programma en kent dan alle namen | Antwoord A bij moment 3 | Slide 8: Python onthoudt de naam pas bij de definitie | Slide 11: van boven naar beneden, net als bij een variabele | Hypothese |
+| Een functie is hetzelfde als een lus | "Dat kan toch ook met for?" | Slide 4: de vraag "kan een for-lus dit oplossen?" | Slide 4: een lus herhaalt direct achter elkaar, een functie waar jij wilt | Hypothese |
 
 ## Materiaal
 
-- Unplugged-alternatief: [Liedjes schrijven](https://www.informaticaunplugged.nl/de-werkvormen/liedjes-schrijven/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-NC-SA 4.0, ongeveer 15 minuten). Gebruik: herhaling in een liedtekst vervangen door functies met parameters. Haal de PowerPoint en het werkblad van de site; ze staan bewust niet in deze map.
+- Unplugged-alternatief: [Liedjes schrijven](https://www.informaticaunplugged.nl/de-werkvormen/liedjes-schrijven/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-NC-SA 4.0, ongeveer 15 minuten). Gebruik: herhaling in een liedtekst vervangen door functies met parameters, dient doel 3. Haal de PowerPoint en het werkblad van de site; ze staan bewust niet in deze map.
 - Deck: `slides.md` in deze map (`npm run les -- D1.10` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 2, 3 en 7. De opdracht Ontdekken, opdracht 1, 4 en 5 zijn op papier.
 - De foutmeldingen op slide 11 en in de antwoorden zijn die van Python 3.11 en nieuwer (nagelopen met Python 3.11 tot en met 3.13). De `NameError` van slide 11 en opdracht 4b is in elke versie van Python 3 gelijk. De `IndentationError` van opdracht 4c luidt in Python 3.9 en ouder alleen `expected an indented block`, zonder `after function definition on line 1`.
+- Het lied (slide 4 en 12) dient doel 3: de klas ziet waarom één plek beter is. De bladwijzer (slide 8 en 9) dient doel 2.
 - Slide 4 en 12 gebruiken het onderdeel `Lied` en slide 8 en 9 het gedeelde onderdeel `GeheugenSpoor` (`Lied` staat in `components/`). Ze hangen alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.

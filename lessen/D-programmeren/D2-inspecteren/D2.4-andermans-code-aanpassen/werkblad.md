@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Je verandert een programma dat iemand anders heeft geschreven. Dat doe je in zes stappen. De laatste vier ken je uit het practicum (D1.24).
 
 1. **Verkennen.** Voer het programma uit. Maak van elke functie de functiekaart: erin, eruit, welke functies hij aanroept. Je hoeft niet elke regel te sporen.
@@ -35,9 +37,9 @@ De wens van het zwembad: kinderen onder de 4 zijn gratis. De nieuwe regels zijn:
         bedrag = 0
 ```
 
-**a.** Op welke plek zet jij de twee regels? Omcirkel: A / B / C
+**a.** (traceren) Op welke plek zet jij de twee regels? Omcirkel: A / B / C
 
-**b.** Vul tijdens de demo in: klopt de test op deze plek? Zet een ✓ of een ✗.
+**b.** (traceren) Vul tijdens de demo in: klopt de test op deze plek? Zet een ✓ of een ✗.
 
 | test | verwacht | plek A | plek B | plek C |
 | --- | --- | --- | --- | --- |
@@ -47,7 +49,7 @@ De wens van het zwembad: kinderen onder de 4 zijn gratis. De nieuwe regels zijn:
 | `prijs(3, False)` | 0 | | | |
 | `prijs(3, True)` | 0 | | | |
 
-**c.** Waarom werkt plek C wel? Schrijf op wat de regels vóór plek C met `bedrag` doen.
+**c.** (uitleggen) Waarom werkt plek C wel? Schrijf op wat de regels vóór plek C met `bedrag` doen.
 
 ............................................................................................
 
@@ -106,7 +108,7 @@ Sam heeft de wens gebouwd (op plek C) en er een bon omheen gemaakt. Dit is het h
 
 ## Verkennen: de functiekaarten
 
-Voer het programma uit, of kijk op het bord. Vul de kaarten in. De kaart van `bon` doen we samen.
+Voer het programma uit, of kijk op het bord. Vul de kaarten in (uitleggen). De kaart van `bon` doen we samen.
 
 | functie | erin | eruit | roept aan |
 | --- | --- | --- | --- |
@@ -114,15 +116,15 @@ Voer het programma uit, of kijk op het bord. Vul de kaarten in. De kaart van `bo
 | `totaal(groep)` | | | |
 | `prijs(leeftijd, heeft_pas)` | | | |
 
-Op welke regel begint het programma? ........
+Op welke regel begint het programma? (traceren) ........
 
 ## Opdracht 1: samen, senioren betalen 5 euro
 
 De wens: wie 65 jaar of ouder is, betaalt 5 euro. Een pas geeft ook dan 1 euro korting.
 
-**a.** In welke functie komt de verandering? ........................
+**a.** (uitleggen) In welke functie komt de verandering? ........................
 
-**b.** Schrijf de tests. Verwacht haal je uit de wens. De eerste doen we samen.
+**b.** (schrijven) Schrijf de tests. Verwacht haal je uit de wens. De eerste doen we samen.
 
 | | soort | aanroep | verwacht |
 | --- | --- | --- | --- |
@@ -131,7 +133,7 @@ De wens: wie 65 jaar of ouder is, betaalt 5 euro. Een pas geeft ook dan 1 euro k
 | 3 | rand | | |
 | 4 | met pas | | |
 
-**c.** De nieuwe regels zijn `if leeftijd >= 65:` en daaronder `bedrag = 5`. Na welke regel van het programma zet je ze? ........
+**c.** (uitleggen) De nieuwe regels zijn `if leeftijd >= 65:` en daaronder `bedrag = 5`. Na welke regel van het programma zet je ze? ........
 
 Waarom daar? Kijk naar wat de regels erna met `bedrag` doen.
 
@@ -141,17 +143,17 @@ Waarom daar? Kijk naar wat de regels erna met `bedrag` doen.
 
 Op de computer. Open `zwembad.py`.
 
-**a.** Kopie: sla het bestand op als `zwembad_senior.py` en werk verder in de kopie.
+**a.** (schrijven) Kopie: sla het bestand op als `zwembad_senior.py` en werk verder in de kopie.
 
-**b.** Voer het programma uit voordat je iets verandert. Wat staat er bovenaan de uitvoer? ........................
+**b.** (traceren) Voer het programma uit voordat je iets verandert. Wat staat er bovenaan de uitvoer? ........................
 
-**c.** Typ je vier tests van opdracht 1b als `assert` onder de tests van Sam (na regel 42). Voer uit. Welke tests kloppen nog niet, en is dat erg?
+**c.** (schrijven) Typ je vier tests van opdracht 1b als `assert` onder de tests van Sam (na regel 42). Voer uit. Welke tests kloppen nog niet, en is dat erg?
 
 ............................................................................................
 
-**d.** Zet de twee nieuwe regels op de plek van opdracht 1c. Voer alle tests uit. Staat er weer `Alle tests geslaagd`? ........
+**d.** (schrijven) Zet de twee nieuwe regels op de plek van opdracht 1c. Voer alle tests uit. Staat er weer `Alle tests geslaagd`? ........
 
-**e.** Stel dat je de twee regels onderaan had gezet, na regel 10. Welke van je vier tests had dat gevangen? En welke test van Sam?
+**e.** (uitleggen) Stel dat je de twee regels onderaan had gezet, na regel 10. Welke van je vier tests had dat gevangen? En welke test van Sam?
 
 ............................................................................................
 
@@ -161,7 +163,7 @@ Op de computer. Open `zwembad.py`.
 
 Op de bon staat bij iedereen `kind` of `volwassene`. Het zwembad wil `senior` zien bij 65 jaar en ouder. De prijs is al goed (opdracht 2).
 
-**a.** Een bon kun je niet testen met `assert`: `bon` geeft niets terug. Je test hem door vooraf op te schrijven wat er op het scherm moet komen. Schrijf de bon op voor deze groep:
+**a.** (traceren) Een bon kun je niet testen met `assert`: `bon` geeft niets terug. Je test hem door vooraf op te schrijven wat er op het scherm moet komen. Schrijf de bon op voor deze groep:
 
 ```python
 uitje = [
@@ -177,15 +179,15 @@ Zwembad De Plons
 .........................................
 ```
 
-**b.** In welke functie komt de verandering, en tussen welke twee regels? Gebruik de regelnummers van het werkblad.
+**b.** (uitleggen) In welke functie komt de verandering, en tussen welke twee regels? Gebruik de regelnummers van het werkblad.
 
 ............................................................................................
 
-**c.** Bouw het in je kopie. Zet `bon(uitje)` onderaan het hoofdprogramma.
+**c.** (schrijven) Bouw het in je kopie. Zet `bon(uitje)` onderaan het hoofdprogramma.
 
-**d.** Voer uit. Vergelijk de bon regel voor regel met wat je bij 3a opschreef.
+**d.** (traceren) Voer uit. Vergelijk de bon regel voor regel met wat je bij 3a opschreef.
 
-**e.** Staat er nog steeds `Alle tests geslaagd`? Welk getal staat er na deze opdracht op twee plekken in het programma?
+**e.** (uitleggen) Staat er nog steeds `Alle tests geslaagd`? Welk getal staat er na deze opdracht op twee plekken in het programma?
 
 ............................................................................................
 
@@ -193,39 +195,39 @@ Zwembad De Plons
 
 Het zwembad wil onder de bon het aantal kinderen zien, zoals `Aantal kinderen: 2`. Daarvoor maak je een nieuwe functie `tel_kinderen(groep)`.
 
-**a.** Maak de functiekaart.
+**a.** (uitleggen) Maak de functiekaart.
 
 | functie | erin | eruit | roept aan |
 | --- | --- | --- | --- |
 | `tel_kinderen(groep)` | | | |
 
-**b.** Schrijf vier tests als `assert`: een gewoon geval (`familie`), een paar randgevallen en een lege groep. Tip: een groep van één persoon schrijf je als `[{"naam": "Sem", "leeftijd": 11, "pas": False}]`.
+**b.** (schrijven) Schrijf vier tests als `assert`: een gewoon geval (`familie`), een paar randgevallen en een lege groep. Tip: een groep van één persoon schrijf je als `[{"naam": "Sem", "leeftijd": 11, "pas": False}]`.
 
 ............................................................................................
 
 ............................................................................................
 
-**c.** Schrijf de functie in je kopie, tussen `totaal` en `bon`. Voer de tests uit.
+**c.** (schrijven) Schrijf de functie in je kopie, tussen `totaal` en `bon`. Voer de tests uit.
 
-**d.** Roep de functie aan in `bon`. Na welke regel? Welke regel typ je daar?
+**d.** (schrijven) Roep de functie aan in `bon`. Na welke regel? Welke regel typ je daar?
 
 ............................................................................................
 
-**e.** Voer alles uit. Welke tests heb je uitgevoerd?
+**e.** (uitleggen) Voer alles uit. Welke tests heb je uitgevoerd?
 
 ## Opdracht 5: de kindergrens gaat omhoog (vwo huiswerk; havo extra)
 
 Het zwembad verandert de regel: kinderen tot 13 jaar betalen 4 euro. Je werkt in `zwembad.py`, zoals het op het werkblad staat.
 
-**a.** Op welke regels staat de grens van 12? Noem ze allemaal.
+**a.** (traceren) Op welke regels staat de grens van 12? Noem ze allemaal.
 
 ............................................................................................
 
-**b.** Een van de tests van Sam klopt na deze wens niet meer. Welke? Mag je die test nu wel veranderen? Waarom wel, terwijl je in de les leerde dat je een oude test niet aanpast?
+**b.** (uitleggen) Een van de tests van Sam klopt na deze wens niet meer. Welke? Mag je die test nu wel veranderen? Waarom wel, terwijl je in de les leerde dat je een oude test niet aanpast?
 
 ............................................................................................
 
-**c.** Daan bouwt de wens, maar vergeet één van de regels van 5a. Alle tests slagen. Welke regel vergat hij, en wat staat er dan op de bon bij een kind van 12?
+**c.** (uitleggen) Daan bouwt de wens, maar vergeet één van de regels van 5a. Alle tests slagen. Welke regel vergat hij, en wat staat er dan op de bon bij een kind van 12?
 
 ............................................................................................
 
@@ -233,11 +235,11 @@ Het zwembad verandert de regel: kinderen tot 13 jaar betalen 4 euro. Je werkt in
 
 Op maandag betaalt iedereen 1 euro minder. Wie gratis is, blijft gratis. De functie `prijs` krijgt daarvoor een derde parameter: `prijs(leeftijd, heeft_pas, maandag)`.
 
-**a.** Na welke regel van `prijs` komen de nieuwe regels? Schrijf ze op.
+**a.** (schrijven) Na welke regel van `prijs` komen de nieuwe regels? Schrijf ze op.
 
-**b.** Door de nieuwe parameter moet er op meer plekken iets veranderen. Noem alle regels van het programma waar `prijs` wordt aangeroepen. Wat moet daar veranderen?
+**b.** (traceren) Door de nieuwe parameter moet er op meer plekken iets veranderen. Noem alle regels van het programma waar `prijs` wordt aangeroepen. Wat moet daar veranderen?
 
-**c.** Bouw het in een kopie, met twee nieuwe tests. Hoeveel regels heb je in totaal veranderd?
+**c.** (schrijven) Bouw het in een kopie, met twee nieuwe tests. Hoeveel regels heb je in totaal veranderd?
 
 ## Exit-ticket
 

@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Een **mentaal model** is het plaatje in je hoofd van hoe iets werkt. Het **ontwerpmodel** is hoe het echt werkt. **De interface** is wat je ziet en kunt doen. Een fout ontstaat vaak waar het mentale model en het ontwerpmodel van elkaar verschillen.
 
 ## Opdracht 1: de drie dozen invullen
@@ -50,7 +52,7 @@ Noem iets uit je eigen leven (een app, een apparaat, een knop) waarvan jij ooit 
 
 Je gebruikt het bestand `thermostaat.py`. Het rekent per kwartier hoe lang het duurt voor de kamer 19 graden is (start 12 graden). Er zijn twee functies: `kwartieren_aan_uit` en `kwartieren_kraan`. De laatste regels laten de drie instellingen 20, 25 en 30 zien.
 
-**a.** Draai het programma. Schrijf de drie regels uitvoer op. Eerste getal: de instelling. Tweede getal: aantal kwartieren in het aan-uit-model. Derde getal: aantal kwartieren in het kraanmodel.
+**a.** (traceren) Draai het programma. Schrijf de drie regels uitvoer op. Eerste getal: de instelling. Tweede getal: aantal kwartieren in het aan-uit-model. Derde getal: aantal kwartieren in het kraanmodel.
 
 | instelling | aan-uit-model | kraanmodel |
 | --- | --- | --- |
@@ -58,11 +60,11 @@ Je gebruikt het bestand `thermostaat.py`. Het rekent per kwartier hoe lang het d
 | 25 | | |
 | 30 | | |
 
-**b.** In `kwartieren_aan_uit` wordt de parameter `instelling` nergens gebruikt. Wat zegt dat over het aan-uit-model?
+**b.** (uitleggen) In `kwartieren_aan_uit` wordt de parameter `instelling` nergens gebruikt. Wat zegt dat over het aan-uit-model?
 
-**c.** Welk model hoort bij de grafiek van slide 6 van de les (de lijnen bij 20 en 30 zijn gelijk)? Leg uit met je tabel.
+**c.** (uitleggen) Welk model hoort bij de grafiek van slide 6 van de les (de lijnen bij 20 en 30 zijn gelijk)? Leg uit met je tabel.
 
-**d.** In `kwartieren_kraan` staat `/ 10`. Verander dat in `/ 5`. Voorspel eerst wat er met de rij van het kraanmodel gebeurt, en draai dan. Wat klopt er van je voorspelling?
+**d.** (traceren) In `kwartieren_kraan` staat `/ 10`. Verander dat in `/ 5`. Voorspel eerst wat er met de rij van het kraanmodel gebeurt, en draai dan. Wat klopt er van je voorspelling?
 
 ## Opdracht 5: vraag het aan iemand (sneller klaar, huiswerk basis)
 

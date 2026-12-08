@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 1 betekent aan (waar), 0 betekent uit (onwaar). De standen schrijf je steeds in deze volgorde: 00, 01, 10, 11.
 
 ## Opdracht 1: de drie dozen
@@ -105,7 +107,7 @@ Zet A voor "het is warm" en B voor "het raam is open".
 
 ## Opdracht 6: Python (huiswerk, computer)
 
-Voorspel de vier regels uitvoer. Voer het daarna uit.
+Voorspel de vier regels uitvoer (traceren). Voer het daarna uit.
 
 ```python
 for a in [False, True]:
@@ -113,9 +115,9 @@ for a in [False, True]:
         print(a, b, a and not b)
 ```
 
-**a.** Welke kolom uit opdracht 4 of 5 is dit?
+**a.** (uitleggen) Welke kolom uit opdracht 4 of 5 is dit?
 
-**b.** Pas de laatste regel aan zodat hij de tabel van `not (a or b)` print. Controleer met opdracht 2b.
+**b.** (schrijven) Pas de laatste regel aan zodat hij de tabel van `not (a or b)` print. Controleer met opdracht 2b.
 
 ## Opdracht 7: hoeveel tabellen? (vwo)
 

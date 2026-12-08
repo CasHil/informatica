@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 1 betekent aan (stroom), 0 betekent uit. Rijen in de volgorde van tellen: 00, 01, 10, 11.
 
 ## Opdracht 1: schakelaars en een lamp
@@ -126,6 +128,6 @@ for a in [False, True]:
             print(int(a), int(b), int(c), int(lamp(a, b, c)))
 ```
 
-**a.** Klopt de uitvoer met je tabel van opdracht 3?
+**a.** (traceren) Klopt de uitvoer met je tabel van opdracht 3?
 
-**b.** Schrijf een functie voor de schakeling van opdracht 4b en print de vier regels.
+**b.** (schrijven) Schrijf een functie voor de schakeling van opdracht 4b en print de vier regels.

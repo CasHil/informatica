@@ -9,7 +9,7 @@ Alle programma's zijn uitgevoerd met Python 3.13.
 
 ## Opdracht 1
 
-**a.**
+**a.** (T1)
 
 | ronde | `cijfer` | `totaal` |
 | --- | --- | --- |
@@ -20,7 +20,7 @@ Alle programma's zijn uitgevoerd met Python 3.13.
 
 Uitvoer: `6.0`. Het is 18 / 3, en `/` geeft altijd een kommagetal (D1.4).
 
-**b.**
+**b.** (T1)
 
 | ronde | `temperatuur` | telt mee? | `warm` |
 | --- | --- | --- | --- |
@@ -32,7 +32,7 @@ Uitvoer: `6.0`. Het is 18 / 3, en `/` geeft altijd een kommagetal (D1.4).
 
 Uitvoer: `2`.
 
-**c.**
+**c.** (T1)
 
 | ronde | `tijd` | `snelste` |
 | --- | --- | --- |
@@ -49,14 +49,14 @@ Veelgemaakte fouten: in de kolom `snelste` elke ronde de tijd overnemen (14, 12,
 
 ## Opdracht 2
 
-**a.**
+**a.** (T1)
 
 ```text
 Hoi Sam
 Hoi Noor
 ```
 
-**b.** De `print` staat in het blok, dus elke ronde komt er een regel:
+**b.** (T1) De `print` staat in het blok, dus elke ronde komt er een regel:
 
 ```text
 5
@@ -64,11 +64,13 @@ Hoi Noor
 30
 ```
 
-**c.** `2` (de 4 en de 10 zijn even).
+**c.** (T1) `2` (de 4 en de 10 zijn even).
 
-**d.** Het programma print `0`. Dat klopt niet: 0 staat niet eens in de lijst. De hoogste temperatuur is -2. Geen enkel element is groter dan de startwaarde 0, dus `warmste` verandert nooit. Regel 2 moet `warmste = graden[0]` zijn: begin met het eerste element. Dan print het programma `-2`.
+**d.** (T2) Het programma print `0`. Dat klopt niet: 0 staat niet eens in de lijst. De hoogste temperatuur is -2. Geen enkel element is groter dan de startwaarde 0, dus `warmste` verandert nooit. Regel 2 moet `warmste = graden[0]` zijn: begin met het eerste element. Dan print het programma `-2`.
 
 ## Opdracht 3
+
+Labels: a (T1), b (T1), c (T1).
 
 Eén mogelijke oplossing, met drie lussen:
 
@@ -109,7 +111,7 @@ Veelgemaakte fouten: delen door 7 in plaats van door `len(temperaturen)` (werkt 
 
 ## Opdracht 4
 
-**a.**
+**a.** (T1)
 
 ```python
 prijzen = [10, 25, 8]
@@ -122,7 +124,7 @@ Uitvoer: `[12, 27, 10]`.
 
 Met `for prijs in prijzen:` en `prijs = prijs + 2` print het programma `[10, 25, 8]`. De lusvariabele `prijs` is een los vakje met een kopie van het element. Dat vakje wordt 12, 27 en 10; de lijst verandert niet.
 
-**b.**
+**b.** (T1)
 
 ```python
 namen = ["Sam", "Noor", "Daan", "Yara"]
@@ -132,7 +134,7 @@ for i in range(len(namen)):
 
 Wie `print(i, namen[i])` schrijft, begint bij 0. Wie `namen[i + 1]` schrijft, krijgt bij de laatste ronde een `IndexError: list index out of range`: het nummer moet één hoger, de index niet.
 
-**c.**
+**c.** (T2)
 
 ```python
 scores = [12, 30, 25, 41, 8]
@@ -147,7 +149,7 @@ Hier is `beste = 0` wel goed: het is een index, en index 0 is het eerste element
 
 ## Opdracht 5
 
-**a en b.**
+**a en b.** (T1)
 
 ```python
 def gemiddelde(lijst):
@@ -168,9 +170,9 @@ def grootste(lijst):
 
 Veelgemaakte fout: `return` in het blok van de lus zetten. Dan stopt de functie al in de eerste ronde.
 
-**c.** Uitvoer: `[7, 8, 9]`. De parameter `lijst` is een tweede naamkaartje aan de rij vakjes van `punten`; er wordt geen kopie gemaakt. De regel `lijst[i] = ...` verandert de vakjes in die rij. Als de functie klaar is, verdwijnt het naamkaartje, de rij blijft.
+**c.** (I) Uitvoer: `[7, 8, 9]`. De parameter `lijst` is een tweede naamkaartje aan de rij vakjes van `punten`; er wordt geen kopie gemaakt. De regel `lijst[i] = ...` verandert de vakjes in die rij. Als de functie klaar is, verdwijnt het naamkaartje, de rij blijft.
 
-**d.**
+**d.** (T2)
 
 ```python
 def verhoogd(lijst, erbij):
@@ -182,9 +184,11 @@ def verhoogd(lijst, erbij):
 
 Uitvoer van de test: `[5, 6, 7] [7, 8, 9]`.
 
-**e.** De functie van d: alles wat hij nodig heeft komt via de parameters, en de uitkomst komt terug met `return`. Nadeel van de functie van c: aan de aanroep `verhoog_alles(punten, 2)` zie je niet dat `punten` daarna anders is. Wie de oude waarden nog nodig heeft, is ze kwijt. (Een nadeel van d is dat er een tweede lijst in het geheugen komt. Bij grote lijsten kan dat een reden zijn om toch voor c te kiezen.)
+**e.** (I) De functie van d: alles wat hij nodig heeft komt via de parameters, en de uitkomst komt terug met `return`. Nadeel van de functie van c: aan de aanroep `verhoog_alles(punten, 2)` zie je niet dat `punten` daarna anders is. Wie de oude waarden nog nodig heeft, is ze kwijt. (Een nadeel van d is dat er een tweede lijst in het geheugen komt. Bij grote lijsten kan dat een reden zijn om toch voor c te kiezen.)
 
 ## Opdracht 6
+
+Labels: a (T2), b (T2), c (T2).
 
 Met één lus:
 
@@ -215,6 +219,8 @@ Let op waar de regel `totaal = totaal + cijfer` staat: buiten de `if`. In de `if
 
 ## Opdracht 7
 
+Labels: a (T2), b (T2), c (I; hierboven bij het antwoord).
+
 ```python
 import random
 
@@ -237,11 +243,11 @@ print("Twee zessen achter elkaar:", dubbel)
 
 De uitvoer is elke keer anders. Het aantal zessen ligt meestal tussen de 10 en de 25; twee zessen achter elkaar komt gemiddeld bijna drie keer voor.
 
-**c.** `i` mag lopen tot en met de een na laatste index: `range(len(worpen) - 1)`. Bij de laatste index bestaat `worpen[i + 1]` niet, en dat geeft een `IndexError`. Drie zessen achter elkaar tellen in dit programma als twee paren.
+**c.** (I) `i` mag lopen tot en met de een na laatste index: `range(len(worpen) - 1)`. Bij de laatste index bestaat `worpen[i + 1]` niet, en dat geeft een `IndexError`. Drie zessen achter elkaar tellen in dit programma als twee paren.
 
 ## Exit-ticket
 
-1. `20`. De 2 is niet groter dan 3 en doet niet mee: 7 + 4 + 9 = 20. Wie 22 schrijft, heeft de `if` niet gelezen. Wie 3 schrijft, telt in plaats van op te tellen.
-2. Je onthoudt het grootste element tot nu toe (je begint met het eerste). Je verandert het alleen als het element dat aan de beurt is groter is.
-3. `for i in range(len(lijst)):` met in het blok `lijst[i] = lijst[i] * 2`. Om een vakje van de lijst te veranderen heb je de index nodig. Bij `for getal in lijst` is `getal` een los vakje; dat verdubbelen verandert de lijst niet.
-4. Eigen antwoord. Sorteer op vraag 1: dat bepaalt hoe lang de ophaalvraag van D1.15 duurt.
+1. (T1, doel 1 en 2) `20`. De 2 is niet groter dan 3 en doet niet mee: 7 + 4 + 9 = 20. Veelgemaakte antwoorden: 22 (de `if` niet gelezen) en 3 (tellen in plaats van optellen).
+2. (R, doel 2) Je onthoudt het grootste element tot nu toe (je begint met het eerste). Je verandert het alleen als het element dat aan de beurt is groter is. Veelgemaakte antwoorden: "het grootste getal" zonder "tot nu toe", en beginnen met 0.
+3. (T2, doel 3) `for i in range(len(lijst)):` met in het blok `lijst[i] = lijst[i] * 2`. Om een vakje van de lijst te veranderen heb je de index nodig. Bij `for getal in lijst` is `getal` een los vakje; dat verdubbelen verandert de lijst niet. Veelgemaakt antwoord: `for getal in lijst` met `getal = getal * 2`.
+4. Eigen antwoord, geen label. Gebruik vraag 1 voor de ophaalvraag van D1.15.

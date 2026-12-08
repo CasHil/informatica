@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Dit werkblad gaat over wat een aanvaller kan, zodat je kunt kiezen wat ertegen helpt. Je probeert niets uit op een echt systeem: dat is strafbaar.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Bij elke aanval stel je vier vragen. Ze staan ook op het bord.
 
 1. **Waar zit de aanvaller?** Op welke plek van de route?
@@ -73,8 +75,8 @@ print(round(aandeel(200, 50, 5000), 2))
 print(round(aandeel(200, 50, 10000), 2))
 ```
 
-**a.** Voorspel wat deze drie regels afdrukken. Typ de code daarna over en controleer.
+**a.** (traceren) Voorspel wat deze drie regels afdrukken. Typ de code daarna over en controleer.
 
-**b.** Tot hoeveel nepverzoeken per seconde merken de echte klanten niets? Zoek het met een lus die nep laat oplopen in stappen van 10, of redeneer het uit.
+**b.** (schrijven) Tot hoeveel nepverzoeken per seconde merken de echte klanten niets? Zoek het met een lus die nep laat oplopen in stappen van 10, of redeneer het uit.
 
-**c.** Wat laat deze functie niet zien over een echte aanval? Noem één ding.
+**c.** (uitleggen) Wat laat deze functie niet zien over een echte aanval? Noem één ding.

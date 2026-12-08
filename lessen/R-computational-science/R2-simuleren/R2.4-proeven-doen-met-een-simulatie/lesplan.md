@@ -22,19 +22,19 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. een proef met toeval genoeg keer herhalen en samenvatten met het gemiddelde, de kleinste en de grootste uitkomst en het aantal runs waarin de epidemie op gang kwam;
-2. een eerlijke proef opzetten: één instelling veranderen en de rest gelijk houden;
-3. een conclusie uit een proef schrijven die in het model blijft: met getallen en met de voorwaarden van de proef.
+1. een proef met toeval **samenvatten** (toepassen) met het gemiddelde, de kleinste en de grootste uitkomst en het aantal runs waarin de epidemie op gang kwam. Je laat het zien door te zeggen of vijf runs genoeg zijn en op te schrijven wat je van honderd runs meldt (controle 1, exit-ticket vraag 1);
+2. een eerlijke proef **opzetten** (toepassen): één instelling veranderen en de rest gelijk houden. Je laat het zien door uit een tabel de twee proeven te kiezen die één instelling verschillen en op te noemen wat gelijk blijft (controle 2, exit-ticket vraag 2);
+3. een conclusie **schrijven** (toepassen) die in het model blijft. Je laat het zien door één zin te schrijven met "in dit model", getallen en de voorwaarden van de proef (controle 3 en 4, exit-ticket vraag 3).
 
 Waarom dit ertoe doet: bij een model met toeval kun je met te weinig runs bijna alles beweren. Een onderzoeker die een simulatie eerlijk gebruikt, draait vaak, verandert één ding tegelijk en zegt alleen wat het model liet zien. Dat is wat de leerlingen in R2.6 moeten kunnen.
 
-De doelen komen op slide 5, na de ontdekking dat twee proeven van vijf runs met dezelfde instellingen 27,6 en 1,2 geven.
+De doelen komen op slide 5, na de ontdekking dat twee proeven van vijf runs met dezelfde instellingen 27,6 en 1,2 geven. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over één run van 3 zieken, wisbordjes | Schrijft een letter, steekt het bordje op |
+| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over één run van 3 zieken, wisbordjes, en een traceervraag uit D1.13 | Schrijft een letter, steekt het bordje op |
 | 0:03 | Ontdekken | 3, 4 | Twee proeven van 5 runs, daarna 5, 100 en 500 runs | Kiest wie een fout maakte, voorspelt de spreiding |
 | 0:10 | Leerdoelen | 5 | Benoemt de doelen en het waarom | Luistert |
 | 0:11 | Uitleg stap 1 | 6, 7 | De verdeling van 100 runs, daarna de functie `proef` | Voorspelt waar het gemiddelde ligt |
@@ -48,6 +48,8 @@ De doelen komen op slide 5, na de ontdekking dat twee proeven van vijf runs met 
 | 0:30 | Begeleide inoefening, controle 4 | 15 | Ik doe, wij doen, jij doet: een conclusie bij een tabel | Werkblad opdracht 1, schrijft een zin op het wisbordje |
 | 0:36 | Zelfstandig werken | 16 | Loopt rond, begint bij de twijfelaars | Werkblad opdracht 2 op de computer |
 | 0:46 | Afsluiting | 17 | Exit-ticket, vooruitblik | Vult briefje in |
+
+Het langste stuk uitleg achter elkaar is het voordoen met de resultaten op slide 11 tot en met 13: 10 minuten, waarin de klas steeds zegt of voorspelt wat er komt. Controle 3 op slide 14 sluit het af.
 
 Optelling: 3 + 7 + 1 + 3 + 1 + 2 + 2 + 5 + 3 + 2 + 1 + 6 + 10 + 3 + 1 = 50 minuten. Het exit-ticket duurt 3 minuten, de vooruitblik 1 minuut.
 
@@ -63,6 +65,8 @@ Loopt de les uit: sla slide 7 (de functie `proef`) over en laat de uitkomst in h
 - Wie D (dat kan niet gebeuren) kiest, denkt dat het model altijd hetzelfde geeft. Verwijs naar de tien seeds van R2.1.
 - Vervolgvraag, mondeling: "Dus wat doe je?" Vaker draaien.
 
+- Tweede vraag, mondeling, een traceervraag uit D1.13 (een eerdere unit): `resultaten = [10, 20, 60]`, dan `print(sum(resultaten) / len(resultaten))`. "Wat komt er op het scherm?" 30.0. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Wie 90 zegt, vergeet te delen; wie 20 zegt, pakt het middelste getal. Dit gemiddelde heb ik straks nodig bij `proef` (slide 7). Wie hier fout zit, leest het getal `gemiddelde` op slide 7 niet goed: ik loop dan eerst deze som op het bord.
+
 Mijn brugzin: "Dus je draait vaker. Maar hoe vaak? En wat doe je met al die runs? Dat gaat deze les over."
 
 ## Uitleg in kleine stappen
@@ -75,6 +79,10 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 1 | 6, 7 | Meld meer dan het gemiddelde: de verdeling, de kleinste en de grootste uitkomst en hoe vaak het op gang kwam | Geen standaarddeviatie |
 | 2 | 9, 10 | Verander één instelling tegelijk | Geen woorden als "onafhankelijke variabele" |
 | 3 | 13 | Een conclusie heeft drie delen: in dit model, met getallen, met voorwaarden | Geen significantie, geen betrouwbaarheidsinterval |
+
+**Verbinding:** op slide 13 zeg ik dat "in dit model" dezelfde eerlijkheid is als in R2.3: een model klopt pas met de wereld als je het met metingen vergelijkt (de vorige les). Op slide 11 koppelt de klas elke regel van het plan aan de fout van Sam en Noor op slide 3.
+
+**Demo's (slide 4, 6 en 12).** Bij elke demo voorspelt de klas eerst. Op slide 4 let de klas op hoe breed de rij stippen is en een leerling verklaart waarom die smaller wordt. Op slide 6 let de klas op de lege kolommen tussen de twee groepen en een leerling verklaart waarom het gemiddelde in een leeg stuk ligt. Op slide 12 let de klas op hoe snel het getal daalt en een leerling verklaart waarom het sneller daalt dan de helft.
 
 Bewust niet in deze les: hoe `proef` en `een_run` precies werken (`een_run` kennen ze uit R2.1, `proef` staat op het werkblad), en het basisgetal (alleen vwo, opdracht 5).
 
@@ -98,11 +106,13 @@ Vragen die helpen: "Hoe kan het dat dezelfde proef zo ver uiteen ligt?", "Hoevee
 | 4 | "Wat meet ik? Twee dingen: het gemiddelde aantal ziek geweest en in hoeveel runs de epidemie op gang kwam. Alleen het gemiddelde verbergt de twee groepen." |
 | 5 | "Hoe vaak? Honderd runs per instelling. Met vijf was het gemiddelde te onrustig." |
 
+Het voordoen is een plan, geen code. De ene regel code, `proef(0, 100)` op slide 7, lees ik wel regel voor regel: eerst wat er links van het gelijkteken staat (vier namen voor vier getallen), dan wat er rechts staat, met de waarden hardop (69,65; 1; 100; 74). Haakt een leerling af, dan ga ik terug naar slide 6 en wijs ik aan welk getal het gemiddelde is.
+
 Slotzin: "Dit blad is mijn plan. Pas als het klopt, draai ik het programma." Daarna slide 12: elke rij onthult één uitkomst, na een voorspelling van de klas (gemiddelde 69,7, 45,2, 19,3, 5,6, 2,2). Ik vraag bij rij 3 of 19,3 de helft van 69,7 is (nee, het daalt sneller) en bij rij 4 wat "21 van 100" zegt.
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje en ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje en ik ga pas verder als ongeveer 80% het goed heeft. Na een mondelinge vraag wacht ik minstens drie seconden en geef ik de beurt willekeurig met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort, voordat het zelfstandig werken begint.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -122,15 +132,26 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 16, 10 minuten.** Alleen starten als moment 3 en 4 goed gingen. Zo niet, eerst opdracht 1c samen en daarna pas de computer.
+**Slide 16, 10 minuten.** Begin pas als moment 3 en 4 goed gingen. Gingen ze niet goed, doe dan eerst opdracht 1c samen en pas daarna de computer.
 
-| Opdracht | Inhoud | Richttijd | Havo | Vwo |
-| --- | --- | --- | --- | --- |
-| 2a tot 2c | Een proef met het aantal contacten, computer | 3 minuten opstarten, 2 minuten draaien, 2 minuten tabel, 3 minuten conclusie | in de les | in de les |
-| 2d | De kleinste uitkomst 1: waarom? | 3 minuten | extra | in de les |
-| 3 | Hoeveel runs: zes seeds, drie keer | 12 minuten met opstarten | huiswerk | huiswerk |
-| 4 | Een onderzoeksvraag met 400 runs | 15 minuten | huiswerk | huiswerk |
-| 5 | Een regel zoeken (het basisgetal) | 15 minuten | vervalt | huiswerk |
+De instructie telt mee in de tien minuten en staat ook op de slide:
+
+- Wat: opdracht 2 voor iedereen (open `epidemie.py` en typ de proef van het werkblad), vwo ook 2d.
+- Hoe: alleen, op de eigen computer. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: tien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat huiswerk is, doe je thuis.
+- Klaar: opdracht 3 of 4.
+
+| Opdracht | Soort | Inhoud | Richttijd | Havo | Vwo |
+| --- | --- | --- | --- | --- | --- |
+| 2a tot 2c | vastzetting | Een proef met het aantal contacten, computer | 3 minuten opstarten, 2 minuten draaien, 2 minuten tabel, 3 minuten conclusie | in de les | in de les |
+| 2d | verdieping | De kleinste uitkomst 1: waarom? | 3 minuten | extra | in de les |
+| 3 | vastzetting | Hoeveel runs: zes seeds, drie keer | 12 minuten met opstarten | huiswerk | huiswerk |
+| 4 | synthese | Een onderzoeksvraag met 400 runs | 15 minuten | huiswerk | huiswerk |
+| 5 | verdieping | Een regel zoeken (het basisgetal) | 15 minuten | vervalt | huiswerk |
+
+Wie bij moment 3 of 4 onder de balk zat, werkt de eerste minuten met mij aan opdracht 2a, de makkelijkste opdracht, en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 vraag ik "Hoe controleer je dat dit een eerlijke proef is?", bij opdracht 3 en 4 "Wat is je volgende stap?".
 
 Opdracht 2 past in 10 minuten als de leerlingen binnen 3 minuten draaien. Wie niet kan draaien (geen computer, bestand kwijt), werkt opdracht 2a tot 2c met de uitkomsten uit de antwoorden en draait thuis.
 
@@ -144,7 +165,7 @@ Opdracht 2 past in 10 minuten als de leerlingen binnen 3 minuten draaien. Wie ni
 2. Je test contacten. Wat laat je gelijk? (doel 2; goed is: alle andere instellingen en het aantal runs)
 3. Conclusie bij: 20 gevaccineerd geeft gemiddeld 45,2 ziek geweest, 60 geeft 5,6 (100 runs). (doel 3; goed is een zin met "in dit model", de twee getallen en de voorwaarden)
 
-Na de les sorteer ik de briefjes op vraag 3. Staat "in dit model" er niet in, dan begin ik R2.5 met dat voorbeeld.
+Na de les noteer ik per antwoord het percentage. Vraag 1: draai vaker … %, het werkt … %, anders … %. Vraag 2: alle andere instellingen … %, anders … %. Vraag 3: zin met "in dit model", getallen en voorwaarden … %, anders … %. Heeft minder dan 80% vraag 3 goed, dan laat ik aan het begin van R2.5 eerst een goede en een foute conclusie naast elkaar zien (die van Noor en Sam uit opdracht 1c). Heeft minder dan 80% vraag 1 of 2 goed, dan begin ik R2.5 met de tabel van slide 10 en de vraag welke twee proeven je vergelijkt.
 
 **Vooruitblik (1 minuut):** "Volgende les bouw je een eigen model van een verschijnsel uit een ander vak. In de les daarna beantwoord je er een vraag mee, met proeven zoals vandaag." Dat zijn R2.5 (practicum) en R2.6 (eindopdracht), allebei in deze map.
 
@@ -157,20 +178,26 @@ Na de les sorteer ik de briefjes op vraag 3. Staat "in dit model" er niet in, da
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Vijf runs is genoeg | Sam bij de ontdekking, exit-ticket 1 | Slide 4: van 1,2 tot 28,0 |
-| Het gemiddelde vat de proef samen | Antwoord A bij moment 1 | Slide 6: het gemiddelde (76,3) valt op een plek waar geen enkele run zit en zegt niets over de 19 runs die niet op gang kwamen |
-| Twee instellingen tegelijk veranderen is efficiënt | Antwoord B, C of D bij moment 2 | Slide 9: P tegen Q, "komt dat door het vaccin of de contacten?" |
-| Een simulatie bewijst dat het in het echt zo is | Antwoord B bij moment 3, "dus vaccineren werkt" | Slide 13: de zin begint met "in dit model" |
-| Een seed kiezen is eerlijk | `seed=1` in alle proeven | Werkblad: een seed is om te controleren, niet om te meten |
-| Meer runs maakt de uitkomst "juister" | "500 is altijd beter" | Slide 4: het gemiddelde wordt rustiger, niet realistischer; het model blijft het model |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Run | run | Eén keer het model draaien | `een_run(0)` | `proef(0, 100)` |
+| Proef | proef | Een reeks runs met dezelfde instellingen, samengevat in een paar getallen | `proef(40, 100)` | Eén run |
+| Eerlijke proef | eerlijke proef | Een proef waarin één instelling verandert en de rest gelijk blijft | P en Q op slide 10 | P en R op slide 10 |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Vijf runs is genoeg | Sam bij de ontdekking, exit-ticket 1 | De klas eerst laten voorspellen hoe ver de stippen uit elkaar liggen (slide 4) | Slide 4: van 1,2 tot 28,0 | Hypothese |
+| Het gemiddelde vat de proef samen | Antwoord A bij moment 1 | Bij elke proef vragen wat de kleinste en de grootste uitkomst zijn | Slide 6: het gemiddelde (76,3) valt op een plek waar geen enkele run zit en zegt niets over de 19 runs die niet op gang kwamen | Hypothese |
+| Twee instellingen tegelijk veranderen is efficiënt | Antwoord B, C of D bij moment 2 | Bij elke tabel eerst vragen welke instellingen verschillen | Slide 9: P tegen Q, "komt dat door het vaccin of de contacten?" | Hypothese |
+| Een simulatie bewijst dat het in het echt zo is | Antwoord B bij moment 3, "dus vaccineren werkt" | Elke conclusie laten beginnen met "in dit model" | Slide 13: de zin begint met "in dit model" | Hypothese |
+| Een seed kiezen is eerlijk | `seed=1` in alle proeven | Zeggen dat een seed bedoeld is om te controleren | Werkblad: een seed is om te controleren, niet om te meten | Hypothese |
+| Meer runs maakt de uitkomst "juister" | "500 is altijd beter" | Bij slide 4 zeggen dat het gemiddelde rustiger wordt | Slide 4: het gemiddelde wordt rustiger, niet realistischer; het model blijft het model | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- R2.4` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Het bestand `epidemie.py` in deze map: `dag` en `een_run` zoals in R2.1 (met `gevaccineerd` en de instellingen als argumenten) en de functie `proef`. Zet het in de leeromgeving van de school; Thonny is een voorbeeld van een editor. Een proef van 100 runs duurt een fractie van een seconde, een proef van 500 runs minder dan een seconde. Gebruikt alleen de standaardbibliotheek (`random`).
+- Het bestand `epidemie.py` in deze map (het dient doel 1 tot en met 3: de proeven draaien waarvan de klas de uitkomsten samenvat en beoordeelt): `dag` en `een_run` zoals in R2.1 (met `gevaccineerd` en de instellingen als argumenten) en de functie `proef`. Zet het in de leeromgeving van de school; Thonny is een voorbeeld van een editor. Een proef van 100 runs duurt een fractie van een seconde, een proef van 500 runs minder dan een seconde. Gebruikt alleen de standaardbibliotheek (`random`).
 - Wisbordjes en stiften, briefjes voor het exit-ticket. Computers voor de leerlingen vanaf 0:36 (opdracht 2); wie geen computer heeft, werkt op papier met de uitkomsten uit de antwoorden.
 - **De getallen op de slides komen van dit programma, met `random.seed`:** slide 3 en 4 uit `proef(40, n, seed=z)`; slide 6 uit `random.seed(3)` en honderd keer `een_run(0)`; slide 7, 9, 12 en 15 uit `proef(...)` met `seed=1`. Wie `epidemie.py` verandert (bijvoorbeeld de volgorde van de `random`-aanroepen), krijgt andere getallen en moet de slides en antwoorden opnieuw nakijken.
 - Een epidemie in een groep van 100 mensen is een sterke vereenvoudiging. Het model heeft geen leeftijden, geen groepen of afstanden, en iedereen ontmoet iedereen even vaak. Dat komt in de les terug als "in dit model". De getallen zeggen niets over echte ziektes; het is geen medisch advies.

@@ -15,7 +15,7 @@ De Turingmachine
 <!--
 Les G2.1. Vorige les: goed genoeg, heuristieken (G1.5; vwo daarna G1.6). Volgende les: een Turingmachine programmeren (G2.2).
 Klaarleggen: werkblad G2.1 (één per leerling, met de regelkaart en de strook van opdracht 0), wisbordjes en stiften, briefjes voor het exit-ticket.
-Slide 3 en 4 horen bij elkaar: slide 3 is de opdracht, slide 4 laat de uitkomst zien.
+Slide 4 en 5 horen bij elkaar: slide 4 is de opdracht, slide 5 laat de uitkomst zien.
 -->
 
 ---
@@ -36,6 +36,21 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit B3.1 tot en met B3.4: een overgangstabel
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna klikken.
 Goed: B. q0 leest a naar q1, q1 leest b naar q1, q1 leest a naar q0. Wie A kiest, stopt na twee symbolen. Wie C kiest, verzint een toestand die er niet is. Wie D kiest, ziet een pijl over het hoofd.
 Mondeling erachteraan: "Wat kan zo'n automaat niet?" Verwacht: opschrijven, terug lopen, tellen tot een grens (B3.5 voor vwo). Dat is de brug: vandaag een machine die wel mag schrijven en twee kanten op mag.
+Tweede vraag mondeling, uit E1.3 (een eerdere unit): "In de oefenmachine: wat doet de opdracht TEL 8?" Goed: de inhoud van cel 8 erbij tellen. Ik heb dat straks nodig bij de niveaus. Naamstokje, minstens drie seconden wachten, een tweede leerling herhaalt het in eigen woorden.
+-->
+
+---
+
+# Na deze unit weet je wat haalbaar is
+
+- G2.1 en G2.2: wat rekenen is
+- G2.3: wat geen computer kan
+- G2.4: een moeilijk probleem meten
+- G2.5: een advies over haalbaarheid
+
+<!--
+OVERZICHT (binnen de eerste drie minuten, een halve minuut). Ik klik niet. De voorstructurering van de unit: wat levert hij op en hoe hangen de lessen samen.
+Zeg: "Aan het eind van deze unit kun je zeggen of een probleem haalbaar, te traag of onmogelijk is. Eerst zien we wat rekenen is, dan wat een computer nooit kan, dan wat te traag is."
 -->
 
 ---
@@ -67,6 +82,7 @@ clicks: 8
 
 <!--
 ONTDEKKEN (0:07 tot 0:10). Eerst vraag ik: "Wat staat er op jullie strook? Wat heeft de machine gedaan?" Iedereen schrijft het op het wisbordje: 11111. Pas daarna klik ik door en laat de klas controleren of hun strook hetzelfde doet: acht stappen.
+Zeg waarop de klas let: wordt de band stap voor stap hetzelfde als op hun eigen strook? Een leerling verklaart waarom de laatste stap een 1 wist.
 Dan de vraag: "Wat heeft de machine uitgerekend?" Verwacht: 3 + 2 = 5. Vraag door: "Wist de machine dat het om optellen ging?" Nee. Er staan geen getallen en geen plus-som in de regels, alleen symbolen.
 Let op: de laatste stap wist een 1: de plus werd een 1 en daardoor was er één te veel. Vraag: "Waarom die laatste stap?" (3 + 2 is 5, niet 6).
 -->
@@ -83,8 +99,8 @@ Voorspel eerst, zonder de machine uit te voeren.
 
 <!--
 ONTDEKKEN (0:10 tot 0:11). Voorspelling, geen controle van begrip. Wisbordjes. De klas weet nu hoe de machine werkt; hoe zeker zijn ze?
-Goed: C. 2 + 1 = 3. Wie D kiest, laat de plus een 1 worden en vergeet de laatste 1 te wissen: laat dat later zien op slide 11. Wie A kiest, denkt dat de machine niets doet. Wie B ziet het getal 1, "het eerste getal".
-Ik voer het niet uit: dat doen we straks stap voor stap (slide 11).
+Goed: C. 2 + 1 = 3. Wie D kiest, laat de plus een 1 worden en vergeet de laatste 1 te wissen: laat dat later zien op slide 12. Wie A kiest, denkt dat de machine niets doet. Wie B ziet het getal 1, "het eerste getal".
+Ik voer het niet uit: dat doen we straks stap voor stap (slide 12).
 -->
 
 ---
@@ -95,7 +111,7 @@ layout: statement
 
 <!--
 ONTDEKKEN (0:11). De kern in twee zinnen. De machine heeft geen getallen, geen optellen, geen idee. Alleen: kijk, schrijf, schuif, nieuwe toestand. En toch kwam er een som uit.
-Laat even stil. Vraag niets. De naam komt op slide 8.
+Laat even stil. Vraag niets. De naam komt op slide 9.
 Als een leerling vraagt "maar wie heeft die regels bedacht?": "Een mens. Dat is het programmeren; dat doen we in de volgende les."
 -->
 
@@ -107,15 +123,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een machine uitvoeren en elke stap noteren
-- De onderdelen noemen en een regel lezen
-- Dezelfde som op drie niveaus beschrijven
+- Uitvoeren: een spoortabel invullen
+- Uitleggen: een regel in woorden lezen
+- Beschrijven: dezelfde som op drie niveaus
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). De doelen komen bewust na het spel: jullie hebben de machine zelf al gebruikt.
 Waarom dit ertoe doet: dit is de kleinste computer die er bestaat. Alles wat je programma's doen, kan zo'n machine ook, alleen veel trager. Wie dit begrijpt, weet wat "rekenen" in de kern is, en kan straks vragen wat een computer niet kan.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Doel 1 wordt gecontroleerd bij controle 2 en 5 en in het exit-ticket (vraag 1). Doel 2 bij controle 1 en 3 en in vraag 2. Doel 3 bij controle 4 en in vraag 3.
 -->
 
@@ -167,7 +184,7 @@ const regels = ['q0 1 1 → q0', 'q0 + 1 → q1', 'q1 1 1 → q1', 'q1 _ _ ← q
 CONTROLE 1 (0:18 tot 0:19), doel 2. Wisbordjes, tegelijk omhoog, dan klikken.
 Goed: D. Rij 3 van de kaart: q1 1 1 → q1.
 Wie A kiest, leest de regel voor q1 en een leeg vakje. Wie B kiest, leest de regel voor q2. Wie C kiest, ziet de regel niet: vraag "welke rij heeft q1 in de eerste kolom en 1 in de tweede?"
-Minder dan 80% goed: slide 9 terug en één regel hardop lezen, kolom voor kolom.
+Minder dan 80% goed: slide 10 terug en één regel hardop lezen, kolom voor kolom.
 -->
 
 ---
@@ -202,7 +219,7 @@ clicks: 1
 CONTROLE 2 (0:23 tot 0:24), doel 1. Wisbordjes, dan klikken.
 Goed: B. Stap 1: q0 leest 1, blijft q0. Stap 2: q0 leest +, schrijft 1, gaat naar q1. De band is 111.
 Wie A kiest, ziet het schrijven over het hoofd (de plus is nu een 1). Wie C kiest, vergeet de nieuwe toestand te veranderen. Wie D kiest, springt te ver (q2 komt pas na het lege vakje).
-Minder dan 80% goed: slide 11 terug en deze strook op het bord, stap voor stap, met de spoortabel.
+Minder dan 80% goed: slide 12 terug en deze strook op het bord, stap voor stap, met de spoortabel.
 -->
 
 ---
@@ -215,7 +232,7 @@ clicks: 3
 
 <!--
 UITLEG stap 3 (0:24 tot 0:26). Eén nieuw idee: de machine kan op twee manieren eindigen: stoppen (stop, klaar, het antwoord staat op de band) of vastlopen (geen regel voor deze toestand en dit symbool).
-Eerst voorspellen: "Dit is 111, zonder plus. Wat doet de machine?" Dan klikken. Drie keer q0 en een 1, dan een leeg vakje: er is geen regel voor q0 en een leeg vakje. De machine zit vast. Er is geen antwoord.
+Eerst voorspellen: "Dit is 111, zonder plus. Wat doet de machine?" Zeg waarop de klas let: wat leest de kop als de enen op zijn, en welke rij hoort daarbij? Dan klikken, en een leerling verklaart waarom de machine vastzit. Drie keer q0 en een 1, dan een leeg vakje: er is geen regel voor q0 en een leeg vakje. De machine zit vast. Er is geen antwoord.
 Zeg: "Een programma met een fout in de invoer doet hetzelfde: het weet niet wat te doen. Maar een machine kan ook nooit stoppen." Laat dat laatste hangen; geen uitleg.
 -->
 
@@ -231,7 +248,7 @@ clicks: 1
 CONTROLE 3 (0:26 tot 0:27), doel 2. Wisbordjes, dan klikken.
 Goed: A. Vier keer q0 en een 1, dan een leeg vakje in q0: geen regel. Vast na vier stappen.
 Wie B kiest, denkt dat stoppen en aflopen hetzelfde zijn. Wie C telt de mislukte poging als stap. Wie D denkt dat de machine zelf een plus verzint.
-Minder dan 80% goed: slide 13 terug; het verschil tussen stop en vast staat in het bijschrift.
+Minder dan 80% goed: slide 14 terug; het verschil tussen stop en vast staat in het bijschrift.
 -->
 
 ---
@@ -245,7 +262,7 @@ clicks: 4
 <!--
 UITLEG stap 4 (0:27 tot 0:30). Eén nieuw idee: dezelfde berekening kun je op verschillende niveaus beschrijven. Klik per niveau; vraag eerst: "Wat moet de uitvoerder hier al kunnen?"
 Klik 1: Python. "print(3 + 2). Eén opdracht. De uitvoerder kent getallen en optellen." Klik 2: machinetaal uit E1.3 (cel 7 bevat 3, cel 8 bevat 2): "LAAD 7, TEL 8, BEWAAR 9, STOP: vier opdrachten, de processor kent het geheugen en optellen." Klik 3: Turingmachine: "acht stappen en kent alleen lezen, schrijven en één vakje opschuiven." Klik 4: "Alle drie geven 5. Hoe lager het niveau, hoe meer stappen, en hoe minder de uitvoerder hoeft te begrijpen."
-Voor de vwo-leerlingen één zin extra, de stelling van Church en Turing: iedere berekening die je met een algoritme kunt beschrijven, kan ook zo'n machine uitvoeren. Dat is een stelling die niemand heeft bewezen, maar waar in bijna negentig jaar geen tegenvoorbeeld voor is gevonden. De les erna: wat zo'n machine niet kan.
+Voor de vwo-leerlingen één zin extra, de stelling van Church en Turing: iedere berekening die je met een algoritme kunt beschrijven, kan ook zo'n machine uitvoeren. Dat is een stelling die niemand heeft bewezen, maar waar in bijna negentig jaar geen tegenvoorbeeld voor is gevonden. Over twee lessen (G2.3): wat zo'n machine niet kan.
 Verbind met E1.5: een Python-programma wordt uiteindelijk machinecode, en machinecode bestaat uit kleine stappen.
 -->
 
@@ -261,7 +278,7 @@ clicks: 1
 CONTROLE 4 (0:30 tot 0:31), doel 3. Wisbordjes, dan klikken.
 Goed: B. De uitkomst is hetzelfde, de stappen zijn kleiner en er zijn er meer.
 Wie A kiest, denkt dat een ander niveau een andere som is. Wie C kiest, verwart "kan meer" met "mag meer stappen zetten". Wie D draait het om.
-Minder dan 80% goed: slide 15 terug en per rij vragen: "Hoeveel stappen? Wat moet de uitvoerder kennen?"
+Minder dan 80% goed: slide 16 terug en per rij vragen: "Hoeveel stappen? Wat moet de uitvoerder kennen?"
 -->
 
 ---
@@ -282,15 +299,23 @@ Goed: 111 en stop, na 6 stappen. Wie 11 of 1111 schrijft, vergeet de laatste 1 t
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2, 3 en 4
-- Vwo: opdracht 3, 4 en 5
-- Twijfel je? Begin met opdracht 2
+- Havo: opdracht 2, 3, 4
+- Vwo: opdracht 3, 4, 5
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Twijfel? Begin met 2. Klaar? Huiswerk.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 2 en 5 goed gingen.
-Ik loop rond en begin bij de leerlingen die bij de wisbordjes twijfelden. Opdracht 6 (Python met turing.py) is huiswerk: daar is een computer voor nodig.
+Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee, geen cijfer; huiswerk doe je thuis) en klaar (begin alvast aan het huiswerk).
+Wie bij controle 2 of 5 fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Hoe houd je de toestand bij?" of "Hoe controleer je dat?". Opdracht 6 (Python met turing.py) is huiswerk: daar is een computer voor nodig.
 -->
 
 ---
@@ -304,7 +329,7 @@ Ik loop rond en begin bij de leerlingen die bij de wisbordjes twijfelden. Opdrac
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Achterkant: wat snap je nog niet?
 Antwoorden: 1 band 11, na 5 stappen (doel 1). 2 "In q1, bij een 1: schrijf 1, ga naar rechts, blijf in q1; geen regel: de machine loopt vast" (doel 2). 3 bijvoorbeeld: print(3 + 2) is één opdracht en de uitvoerder kent optellen; de machine heeft er acht kleine stappen voor en hoeft niets van getallen te kennen (doel 3).
-Ik sorteer de briefjes na de les op vraag 3: wie "de machine is trager" schrijft, heeft het over snelheid; wie het over "wat de uitvoerder moet kennen" heeft, heeft het niveau begrepen.
+Na de les noteer ik per vraag het percentage goed en fout. Ik sorteer de briefjes op vraag 3: wie "de machine is trager" schrijft, heeft het over snelheid; wie het over "wat de uitvoerder moet kennen" heeft, heeft het niveau begrepen.
 -->
 
 ---

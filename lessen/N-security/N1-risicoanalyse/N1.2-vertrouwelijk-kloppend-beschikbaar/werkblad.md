@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Alles op dit werkblad is verzonnen. Een jaar rekenen we op 365 dagen van 24 uur: 8760 uur.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 0: tien punten per systeem (ontdekken, in de les)
 
 Verdeel per systeem precies 10 punten over geheim, kloppend en bereikbaar. Hoe meer punten, hoe zwaarder het weegt. Schrijf erbij waarom.
@@ -83,13 +85,13 @@ def uitval_in_uren(percentage):
 print(round(uitval_in_uren(99), 2))
 ```
 
-**a.** Voorspel wat het programma laat zien. Controleer het in Python.
+**a.** (traceren) Voorspel wat het programma laat zien. Controleer het in Python.
 
-**b.** Laat het programma ook de uitval voor 99,9 en 99,99 zien. Klopt dat met opdracht 3?
+**b.** (schrijven) Laat het programma ook de uitval voor 99,9 en 99,99 zien. Klopt dat met opdracht 3?
 
-**c.** Schrijf een tweede functie `uitval_in_minuten(percentage)` die de uitval in minuten teruggeeft. Wat geeft hij voor 99,99?
+**c.** (schrijven) Schrijf een tweede functie `uitval_in_minuten(percentage)` die de uitval in minuten teruggeeft. Wat geeft hij voor 99,99?
 
-**d.** (vwo) Schrijf een functie `haalbaar(percentage, max_uren)` die `True` teruggeeft als de uitval per jaar niet groter is dan `max_uren`, en anders `False`. Test hem met `haalbaar(99.9, 10)` en `haalbaar(99, 10)`.
+**d.** (schrijven, vwo) Schrijf een functie `haalbaar(percentage, max_uren)` die `True` teruggeeft als de uitval per jaar niet groter is dan `max_uren`, en anders `False`. Test hem met `haalbaar(99.9, 10)` en `haalbaar(99, 10)`.
 
 ## Opdracht 5: kloppend controleren met een hash (vwo, huiswerk)
 
@@ -104,11 +106,11 @@ print(vingerafdruk("Cijfer: 7") == origineel)
 print(vingerafdruk("Cijfer: 4") == origineel)
 ```
 
-**a.** Voorspel de twee regels uitvoer. Controleer het.
+**a.** (traceren) Voorspel de twee regels uitvoer. Controleer het.
 
-**b.** Wat kun je met deze vingerafdruk wel zien, en wat niet? Denk aan: dát iets veranderd is, wat het was en door wie.
+**b.** (uitleggen) Wat kun je met deze vingerafdruk wel zien, en wat niet? Denk aan: dát iets veranderd is, wat het was en door wie.
 
-**c.** Waar moet je de vingerafdruk van het origineel bewaren om iets aan de controle te hebben?
+**c.** (uitleggen) Waar moet je de vingerafdruk van het origineel bewaren om iets aan de controle te hebben?
 
 ## Opdracht 6: een eigen systeem afwegen (extra)
 

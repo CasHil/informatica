@@ -4,19 +4,19 @@ Alle code is uitgevoerd met Python 3.13 op 2026-12-06. Het programma van Sem pri
 
 ## Ontdekken
 
-**a.** A: een streep. Sem weet niet wat goed is, en dus ook niet wat hij moet houden. B: een streep, of "alle namen". Welke namen? En B gaat over Sem ("je bent slordig"), niet over de code; wie zo'n opmerking krijgt, gaat zich verdedigen. C: regel 4 en 5, en overal waar `s` staat (regel 6 en 7).
+**a.** (T1) A: een streep. Sem weet niet wat goed is, en dus ook niet wat hij moet houden. B: een streep, of "alle namen". Welke namen? En B gaat over Sem ("je bent slordig"), niet over de code; wie zo'n opmerking krijgt, gaat zich verdedigen. C: regel 4 en 5, en overal waar `s` staat (regel 6 en 7).
 
-**b.** C noemt de plek (regel 4 en 5), zegt wat de lezer merkte (ik moest de hele lus lezen), en doet een voorstel (`gespaard`). En C gaat over de code, niet over Sem.
+**b.** (I) C noemt de plek (regel 4 en 5), zegt wat de lezer merkte (ik moest de hele lus lezen), en doet een voorstel (`gespaard`). En C gaat over de code, niet over Sem.
 
 ## Opdracht 1
 
 Voorbeelden van goede antwoorden. Andere zijn ook goed, als ze de drie delen hebben en over de code gaan.
 
-**a.** "Regel 3: de naam `weken` zegt wat eruit komt. Ik hoefde de functie niet te lezen om te weten wat `weken(50, 10)` geeft."
+**a.** (T1) "Regel 3: de naam `weken` zegt wat eruit komt. Ik hoefde de functie niet te lezen om te weten wat `weken(50, 10)` geeft."
 
-**b.** "Regel 11: bij `kan` moest ik de functie lezen om te weten wat er kan. Ik zag pas bij regel 12 dat het om tien weken gaat. Misschien `lukt_binnen_tien_weken`?" Vwo mag ook een tip over de opbouw geven: "Regel 12 tot en met 14: de vergelijking geeft zelf al `True` of `False` (D2.5). Misschien `return weken(doel, per_week) <= 10`?" Nagerekend: die ene regel geeft voor 45, 100 en 101 euro hetzelfde als de drie regels.
+**b.** (T2) "Regel 11: bij `kan` moest ik de functie lezen om te weten wat er kan. Ik zag pas bij regel 12 dat het om tien weken gaat. Misschien `lukt_binnen_tien_weken`?" Vwo mag ook een tip over de opbouw geven: "Regel 12 tot en met 14: de vergelijking geeft zelf al `True` of `False` (D2.5). Misschien `return weken(doel, per_week) <= 10`?" Nagerekend: die ene regel geeft voor 45, 100 en 101 euro hetzelfde als de drie regels.
 
-**c.** "Regel 16: er is alleen een test voor `weken`. Ik weet niet of `kan` bij precies 10 weken `True` geeft. Voeg `assert kan(100, 10) == True` en `assert kan(101, 10) == False` toe?"
+**c.** (T2) "Regel 16: er is alleen een test voor `weken`. Ik weet niet of `kan` bij precies 10 weken `True` geeft. Voeg `assert kan(100, 10) == True` en `assert kan(101, 10) == False` toe?"
 
 Veelgemaakte fouten:
 
@@ -46,7 +46,7 @@ Als Sem ook de tip bij werkt overneemt (een melding bij 0 euro), is dat een wens
 
 ## Opdracht 2
 
-Eigen werk. Zo ziet een goed formulier eruit, en zo kijk ik het na (geen cijfer; ik geef het mee aan de makers):
+(I) Eigen werk. Zo ziet een goed formulier eruit, en zo kijk ik het na (geen cijfer; ik geef het mee aan de makers):
 
 | | onvoldoende | voldoende | goed |
 | --- | --- | --- | --- |
@@ -59,15 +59,15 @@ Wat leerlingen vaak vinden bij werkt: tekst waar een getal hoort (een `ValueErro
 
 ## Opdracht 3
 
-Eigen werk. Goed is: bij elke tip een besluit, en bij "niet overnemen" een reden die over het programma gaat ("de eisen vragen dit niet", "for kan niet, want …"), niet over de beoordelaar ("zij snappen het niet").
+(I) Eigen werk. Goed is: bij elke tip een besluit, en bij "niet overnemen" een reden die over het programma gaat ("de eisen vragen dit niet", "for kan niet, want …"), niet over de beoordelaar ("zij snappen het niet").
 
 ## Opdracht 4
 
-Eigen werk. Controle: in het logboek staat bij elke stap "groen", en bij een wens staat er een nieuwe test.
+(T2) Eigen werk. Controle: in het logboek staat bij elke stap "groen", en bij een wens staat er een nieuwe test.
 
 ## Opdracht 5
 
-Een voorbeeld: "Jullie tip bij regel 8 hielp het meest: we wisten niet dat een lege naam het programma liet stoppen. Met jullie invoer konden we de fout meteen naspelen."
+(T2) Een voorbeeld: "Jullie tip bij regel 8 hielp het meest: we wisten niet dat een lege naam het programma liet stoppen. Met jullie invoer konden we de fout meteen naspelen."
 
 ## Exit-ticket
 
@@ -79,7 +79,7 @@ def gem(l):
     return t / len(l)
 ```
 
-1. Bijvoorbeeld: "Regel 1: bij `l` moest ik de lus lezen om te weten dat het een lijst cijfers is. Misschien `cijfers`, en `cijfer` voor `x`?" Ook goed: een opmerking over `gem` of `t`, met de drie delen. (doel 2)
-2. Werkt: het gaat over wat er gebeurt als je het gebruikt. `gem([])` stopt met `ZeroDivisionError: division by zero` (de laatste regel is in elke versie van Python 3 gelijk). Wie "getest" schrijft omdat er geen test voor de lege lijst is, heeft een tweede goede opmerking gevonden, maar dat is niet wat deze zin zegt. (doel 1)
-3. Afspreken (of navragen) wat er bij een lege lijst uit moet komen, bijvoorbeeld 0. Daar een test voor schrijven, zoals `assert gem([]) == 0`. Eén verandering, zoals vóór de lus `if len(l) == 0:` met `return 0`. Alle tests opnieuw, ook de oude, bijvoorbeeld `assert gem([6, 8, 7]) == 7.0`. (doel 3)
+1. (T2) Bijvoorbeeld: "Regel 1: bij `l` moest ik de lus lezen om te weten dat het een lijst cijfers is. Misschien `cijfers`, en `cijfer` voor `x`?" Ook goed: een opmerking over `gem` of `t`, met de drie delen. (doel 2) Veelgemaakte fouten: geen regel, geen voorstel, of een zin over de maker ("je bent slordig").
+2. (T1) Werkt: het gaat over wat er gebeurt als je het gebruikt. `gem([])` stopt met `ZeroDivisionError: division by zero` (de laatste regel is in elke versie van Python 3 gelijk). Wie "getest" schrijft omdat er geen test voor de lege lijst is, heeft een tweede goede opmerking gevonden, maar dat is niet wat deze zin zegt. (doel 1) Veelgemaakte fout: "getest" of "leesbaar" schrijven.
+3. (T2) Afspreken (of navragen) wat er bij een lege lijst uit moet komen, bijvoorbeeld 0. Daar een test voor schrijven, zoals `assert gem([]) == 0`. Eén verandering, zoals vóór de lus `if len(l) == 0:` met `return 0`. Alle tests opnieuw, ook de oude, bijvoorbeeld `assert gem([6, 8, 7]) == 7.0`. (doel 3) Veelgemaakte fouten: de test pas aan het eind uitvoeren, of niet eerst afspreken wat er bij een lege lijst uit moet komen.
 4. Geen goed of fout. Ik gebruik de antwoorden om te kiezen wat ik bij het eindproject eerst herhaal.

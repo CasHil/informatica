@@ -4,7 +4,7 @@ Alle woorden en afleidingen zijn nagelopen met een programma dat de taal opsomt 
 
 ## Opdracht 1
 
-**a.** Het woord A07.
+**a.** (T1) Het woord A07.
 
 | stap | regel die ik gebruik | wat er nu staat |
 | --- | --- | --- |
@@ -16,11 +16,13 @@ Alle woorden en afleidingen zijn nagelopen met een programma dat de taal opsomt 
 
 Na stap 4 staan er alleen terminals: A07 is een woord.
 
-**b.** C99: PLEK → LETTER CIJFER CIJFER, LETTER → C, CIJFER → 9, CIJFER → 9. Dat zijn vier regeltoepassingen in totaal. Let op de volgorde: steeds het meest linkse hoofdletterwoord.
+**b.** (T1) C99: PLEK → LETTER CIJFER CIJFER, LETTER → C, CIJFER → 9, CIJFER → 9. Dat zijn vier regeltoepassingen in totaal. Let op de volgorde: steeds het meest linkse hoofdletterwoord.
 
-**c.** Elk woord met een letter A, B of C gevolgd door twee cijfers, bijvoorbeeld B42. Bijna-woorden: A7 (te weinig cijfers), D12 (D is geen LETTER), 12A (verkeerde volgorde), AB1 (twee letters). Laat de leerling zeggen welke regel niet past.
+**c.** (T2) Elk woord met een letter A, B of C gevolgd door twee cijfers, bijvoorbeeld B42. Bijna-woorden: A7 (te weinig cijfers), D12 (D is geen LETTER), 12A (verkeerde volgorde), AB1 (twee letters). Laat de leerling zeggen welke regel niet past.
 
 ## Opdracht 2
+
+(T1)
 
 | woord | hoort erbij | hoort er niet bij |
 | --- | --- | --- |
@@ -35,17 +37,17 @@ Veelgemaakte fout: C00 afkeuren omdat er "niets" staat. 0 is een CIJFER.
 
 ## Opdracht 3
 
-**a.** Alleen de regel voor LETTER: `LETTER → A | B | C | D | E`.
+**a.** (T1) Alleen de regel voor LETTER: `LETTER → A | B | C | D | E`.
 
-**b.** `PLEK → LETTER CIJFER CIJFER CIJFER`. De regels voor LETTER en CIJFER blijven.
+**b.** (T2) `PLEK → LETTER CIJFER CIJFER CIJFER`. De regels voor LETTER en CIJFER blijven.
 
-**c.** `PLEK → LETTER CIJFER CIJFER | LETTER CIJFER CIJFER CIJFER`.
+**c.** (T2) `PLEK → LETTER CIJFER CIJFER | LETTER CIJFER CIJFER CIJFER`.
 
 ## Opdracht 4
 
-**a.** `SOM → CIJFER | CIJFER + SOM | CIJFER * SOM`. Alleen de regel voor SOM verandert. Het is ook goed om het te schrijven als vier regels met steeds `SOM →`.
+**a.** (T2) `SOM → CIJFER | CIJFER + SOM | CIJFER * SOM`. Alleen de regel voor SOM verandert. Het is ook goed om het te schrijven als vier regels met steeds `SOM →`.
 
-**b.** Zes stappen:
+**b.** (T1) Zes stappen:
 
 | stap | regel | wat er nu staat |
 | --- | --- | --- |
@@ -57,11 +59,11 @@ Veelgemaakte fout: C00 afkeuren omdat er "niets" staat. 0 is een CIJFER.
 | 5 | SOM → CIJFER | 3 + 4 * CIJFER |
 | 6 | CIJFER → 5 | 3 + 4 * 5 |
 
-**c.** Nee. Een woord begint met een CIJFER, want elke regel van SOM begint met CIJFER. Er is geen regel die met een sterretje begint.
+**c.** (I) Nee. Een woord begint met een CIJFER, want elke regel van SOM begint met CIJFER. Er is geen regel die met een sterretje begint.
 
 ## Opdracht 5 (havo)
 
-**a.**
+**a.** (T1)
 
 | stap | regel | wat er nu staat |
 | --- | --- | --- |
@@ -73,41 +75,41 @@ Veelgemaakte fout: C00 afkeuren omdat er "niets" staat. 0 is een CIJFER.
 | 5 | ZES → 4 | 0 9 : 4 CIJFER |
 | 6 | CIJFER → 5 | 0 9 : 4 5 |
 
-**b.** Nee. UUR begint met 0 of 1, dus 20 kan niet. Dat is jammer: 20:15 bestaat wel.
+**b.** (T1) Nee. UUR begint met 0 of 1, dus 20 kan niet. Dat is jammer: 20:15 bestaat wel.
 
-**c.** Voeg toe: `UUR → 0 CIJFER | 1 CIJFER | 2 DRIE` en `DRIE → 0 | 1 | 2 | 3`. Dan kunnen de uren 20 tot en met 23, maar 24:00 niet (DRIE bevat geen 4). Een leerling die `UUR → 2 CIJFER` schrijft, laat ook 24 tot 29 toe: laat dat zien met 29:00.
+**c.** (T2) Voeg toe: `UUR → 0 CIJFER | 1 CIJFER | 2 DRIE` en `DRIE → 0 | 1 | 2 | 3`. Dan kunnen de uren 20 tot en met 23, maar 24:00 niet (DRIE bevat geen 4). Een leerling die `UUR → 2 CIJFER` schrijft, laat ook 24 tot 29 toe: laat dat zien met 29:00.
 
 ## Opdracht 6 (vwo)
 
-**a.** `LACH → ha | ha LACH`. Het startsymbool is LACH. Een leerling die `LACH → ha LACH` zonder `ha` schrijft, krijgt nooit een woord: er blijft altijd een nonterminal staan.
+**a.** (T2) `LACH → ha | ha LACH`. Het startsymbool is LACH. Een leerling die `LACH → ha LACH` zonder `ha` schrijft, krijgt nooit een woord: er blijft altijd een nonterminal staan.
 
-**b.** `S → a b | a S b`. Afleiding van aabb: S ⇒ a S b ⇒ a a b b.
+**b.** (I) `S → a b | a S b`. Afleiding van aabb: S ⇒ a S b ⇒ a a b b.
 
-**c.** Elke toepassing van `S → a S b` voegt één a en één b toe. De laatste stap, `S → a b`, voegt er ook één van elk toe. Dus een woord heeft altijd evenveel a's als b's. `aabbb` heeft twee a's en drie b's, dus het kan niet.
+**c.** (I) Elke toepassing van `S → a S b` voegt één a en één b toe. De laatste stap, `S → a b`, voegt er ook één van elk toe. Dus een woord heeft altijd evenveel a's als b's. `aabbb` heeft twee a's en drie b's, dus het kan niet.
 
 ## Opdracht 7
 
-**a.** `0` geeft 0. `00` geeft 0. `07` geeft een SyntaxError. `70` geeft 70. `700` geeft 700. `4 2` geeft een SyntaxError.
+**a.** (T1) `0` geeft 0. `00` geeft 0. `07` geeft een SyntaxError. `70` geeft 70. `700` geeft 700. `4 2` geeft een SyntaxError.
 
 Foutmeldingen vanaf Python 3.11: bij `07` "leading zeros in decimal integer literals are not permitted; use an 0o prefix for octal integers", bij `4 2` "invalid syntax". Beide zijn getest in Python 3.13.
 
-**b.** Goed is bijvoorbeeld: een getal begint niet met een nul als er nog cijfers volgen, behalve als het alleen nullen zijn. De precieze regel komt in B4.3.
+**b.** (I) Goed is bijvoorbeeld: een getal begint niet met een nul als er nog cijfers volgen, behalve als het alleen nullen zijn. De precieze regel komt in B4.3.
 
-**c.** Open. Voorbeelden: `5 = x` (links van = moet een naam staan), `print("a"` (haakje niet gesloten), `x = = 5`.
+**c.** (T2) Open. Voorbeelden: `5 = x` (links van = moet een naam staan), `print("a"` (haakje niet gesloten), `x = = 5`.
 
 ## Exit-ticket
 
-1. Elke afleiding met alleen goede regels, bijvoorbeeld `SOM ⇒ CIJFER + SOM ⇒ 2 + SOM ⇒ 2 + CIJFER ⇒ 2 + 5`. Fout: de leerling stopt terwijl er nog een hoofdletterwoord staat, of past twee regels in één stap toe.
-2. Een nonterminal moet nog vervangen worden (hoofdletters). Een terminal blijft staan; een woord bestaat alleen uit terminals.
-3. Voeg `SOM → CIJFER - SOM` toe aan de regel voor SOM: `SOM → CIJFER | CIJFER + SOM | CIJFER - SOM`.
+1. (T1) Doel 1. Elke afleiding met alleen goede regels, bijvoorbeeld `SOM ⇒ CIJFER + SOM ⇒ 2 + SOM ⇒ 2 + CIJFER ⇒ 2 + 5`. Fout: de leerling stopt terwijl er nog een hoofdletterwoord staat, of past twee regels in één stap toe.
+2. (R) Doel 2. Een nonterminal moet nog vervangen worden (hoofdletters). Een terminal blijft staan; een woord bestaat alleen uit terminals. Veelgemaakte fout: de twee omdraaien, of alleen "hoofdletters" zeggen zonder dat het nog vervangen moet worden.
+3. (T2) Doel 3. Voeg `SOM → CIJFER - SOM` toe aan de regel voor SOM: `SOM → CIJFER | CIJFER + SOM | CIJFER - SOM`. Veelgemaakte fout: alleen `CIJFER → -` schrijven, waardoor het minteken op een cijferplek komt en niet tussen twee getallen.
 
 ## Controlemomenten in de les
 
 | Moment | Goed | Fout betekent |
 | --- | --- | --- |
 | Voorkennis (slide 2) | B (`5 = x`) | D: SyntaxError en NameError door elkaar |
-| Controle 1 (slide 9) | A (SOM en CIJFER) | C: vergeet dat een nonterminal rechts van de pijl ook kan staan |
-| Controle 2 (slide 11) | D (`SOM → CIJFER`) | A: wil nog een plus; B: probeert een terminal te vervangen |
-| Controle 3 (slide 13) | C (oneindig veel) | A, B, D: stoppen bij een vast aantal cijfers |
-| Controle 4 (slide 14) | woord van de vorm letter, cijfer, cijfer | A7, D12, 12A |
-| Controle 5 (slide 15) | B (`LETTER → ...`) | C: letters bij de cijfers gezet |
+| Controle 1 (slide 10) | A (SOM en CIJFER) | C: vergeet dat een nonterminal rechts van de pijl ook kan staan |
+| Controle 2 (slide 12) | D (`SOM → CIJFER`) | A: wil nog een plus; B: probeert een terminal te vervangen |
+| Controle 3 (slide 14) | C (oneindig veel) | A, B, D: stoppen bij een vast aantal cijfers |
+| Controle 4 (slide 15) | woord van de vorm letter, cijfer, cijfer | A7, D12, 12A |
+| Controle 5 (slide 16) | B (`LETTER → ...`) | C: letters bij de cijfers gezet |

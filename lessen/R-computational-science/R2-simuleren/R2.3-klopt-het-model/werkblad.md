@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Een kop thee van 90 graden staat in een kamer van 20 graden. Elke vijf minuten is de temperatuur gemeten (verzonnen metingen). Het model is `temp = temp - factor * (temp - 20)`, elke minuut één keer. De factor is een instelling van het model. De afwijking van een meetpunt is **model min meting**. De gemiddelde afwijking is het gemiddelde van de afwijkingen **zonder plus of min** (`abs`).
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 | minuut | 0 | 5 | 10 | 15 | 20 | 25 | 30 | 35 | 40 | 45 | 50 | 55 | 60 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **meting** | 90,0 | 80,0 | 72,0 | 65,5 | 60,0 | 55,0 | 51,0 | 46,5 | 43,5 | 41,5 | 38,5 | 36,5 | 33,5 |
@@ -89,15 +91,15 @@ for factor in [0.02, 0.025, 0.03, 0.035]:
     print(factor, round(gemiddelde_afwijking(factor), 2))
 ```
 
-**a.** Voorspel de uitvoer van de laatste twee regels. Schrijf op wat je denkt, voor je het programma draait.
+**a.** (traceren) Voorspel de uitvoer van de laatste twee regels. Schrijf op wat je denkt, voor je het programma draait.
 
-**b.** Draai het programma. Klopt je voorspelling met de tabel van opdracht 2?
+**b.** (traceren) Draai het programma. Klopt je voorspelling met de tabel van opdracht 2?
 
-**c.** Voeg factor = 0,027 toe aan de lijst. Wat is de gemiddelde afwijking?
+**c.** (schrijven) Voeg factor = 0,027 toe aan de lijst. Wat is de gemiddelde afwijking?
 
-**d.** (sneller klaar) Zet de metingen van het glas in de lijst `metingen`. Zoek de factor met de kleinste gemiddelde afwijking. Probeer waarden tussen 0,030 en 0,050.
+**d.** (schrijven, sneller klaar) Zet de metingen van het glas in de lijst `metingen`. Zoek de factor met de kleinste gemiddelde afwijking. Probeer waarden tussen 0,030 en 0,050.
 
-**e.** (uitdaging) Meet thuis zelf een kop thee een uur lang, elke vijf minuten. Voorzichtig met heet water. Zet je metingen in het programma. Welke factor past het best?
+**e.** (schrijven, uitdaging) Meet thuis zelf een kop thee een uur lang, elke vijf minuten. Voorzichtig met heet water. Zet je metingen in het programma. Welke factor past het best?
 
 Glas-metingen voor opdracht 5d: 90,0 · 77,0 · 67,0 · 58,5 · 51,5 · 45,5 · 41,5 · 37,5 · 34,0 · 31,5 · 29,0 · 27,0 · 26,0
 

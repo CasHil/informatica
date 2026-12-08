@@ -32,6 +32,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit K2.2. Iedereen schrijft, op mijn teken t
 1 + 1 + 1 = 11: som 1 en Ouit 1. Wie A kiest, rekent 1 + 1 + 1 als 10: de derde bit is vergeten.
 Wie B kiest, wisselt som en overdracht om. Minder dan 80% goed: rij 1 + 1 + 1 op het bord, draad voor draad, voor ik verder ga.
 Zeg erbij: elke opteller die we bouwden gaf bij dezelfde invoer dezelfde uitvoer.
+Tweede vraag mondeling, uit K1.1 (andere unit): "Wat geeft A OR B als A = 0 en B = 0? En met een NOT erachter?" (nul, dan één). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Ik heb dit straks nodig bij de NOR.
 -->
 
 ---
@@ -75,7 +76,7 @@ clicks: 5
 
 <!--
 ONTDEKKEN (0:04 tot 0:10). NOR is een OR met het rondje van de NOT-poort erachter (K2.1: rondje is omdraaien): 1 alleen als beide ingangen 0 zijn. Zeg dat één keer, de klas hoeft het nu niet uit te rekenen. S zet Q aan, R zet Q uit.
-Eerst voorspellen, dan klikken. Voor klik 1, 3 en 5 schrijft iedereen op het wisbordje wat Q wordt, en steekt op.
+Eerst voorspellen, dan klikken. Voor klik 1, 3 en 5 schrijft iedereen op het wisbordje wat Q wordt, en steekt op. Zeg waarop de klas let: wat er daarvoor gebeurde. Een leerling verklaart waarom dezelfde invoer een andere Q geeft.
 Klik 1: S en R zijn 0, Q blijft 0. Klik 3: dezelfde invoer als bij klik 1. Verwacht: veel leerlingen schrijven 0. Het wordt 1. Laat het even stilstaan.
 Klik 5: nog een keer dezelfde invoer, nu is Q weer 0.
 Vraag: "Drie keer S = 0 en R = 0. Drie keer een andere Q. Wat zegt dat over onze vraag van net?"
@@ -103,14 +104,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Q bepalen na elke stap van S en R
-- Uitleggen waarom een flipflop onthoudt
-- Een getal opslaan in acht flipflops
+- Bepalen: Q na elke stap
+- Uitleggen: waarom een flipflop onthoudt
+- Opslaan: een getal in acht flipflops
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). De doelen komen bewust na de ontdekking: je vond zelf dat de schakeling onthoudt.
+Per doel staan het werkwoord en het criterium op de slide: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: elk geheugen begint met een bit dat blijft. Registers in de processor, zoals de accumulator A uit E1.3, zijn acht van zulke flipflops naast elkaar.
 -->
 
@@ -135,7 +137,7 @@ layout: default
 />
 
 <!--
-UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: terugkoppeling. Bedien deze slide in het venster dat de klas ziet: klik op S en R om ze om te zetten.
+UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: de lus. Bedien deze slide in het venster dat de klas ziet: klik op S en R om ze om te zetten.
 De uitvoer van de bovenste poort loopt in de onderste, en andersom. De draden kruisen: elke poort leest de uitvoer van de ander.
 Zet S aan en weer uit: Q blijft 1. Zet R aan en weer uit: Q blijft 0. "Waar zit het geheugen?" In de lus: de twee poorten houden elkaar vast.
 Zeg dat een opteller geen lus heeft: daar loopt elke draad van links naar rechts.
@@ -224,6 +226,7 @@ clicks: 5
 
 <!--
 VOORDOEN (0:19 tot 0:25). Eén klik per denkstap. Een tik is één ronde waarin alle poorten tegelijk naar hun ingangen kijken en hun uitvoer bijwerken. In een echte chip gaat dat in een miljardste seconde.
+De klas let op welke poort verandert; een leerling verklaart waarom Q blijft 1 nadat S weer 0 is.
 Klik 0: "Q is 0, niet Q is 1. Controle: bovenste NOR heeft R = 0 en niet Q = 1, dus 0. Onderste NOR heeft S = 0 en Q = 0, dus 1. Het klopt, er verandert niets."
 Klik 1: "Ik zet S op 1. Er verandert nog niets: de poorten rekenen pas in de volgende tik."
 Klik 2: "Tik 1. Onderste NOR: S is 1, dus uitvoer 0. De bovenste kijkt nog naar de oude waarde van niet Q, en die was 1, dus Q blijft 0."
@@ -300,14 +303,23 @@ Eerst voorspellen, dan klikken. Minder dan 80% goed: opdracht 3a samen doen en h
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2, 3 en 4
-- Vwo: opdracht 3, 5 en 6
-- Klaar? Opdracht 7
+- Havo: 2, 3 en 4
+- Vwo: 3, 5 en 6
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 7. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:46). Alleen starten als controle 5 goed ging.
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 5 goed ging.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Wie bij controle 5 onder de balk zat, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
 Opdracht 6 en 7 hebben papier nodig, geen computer. Wat niet af is, is huiswerk.
 -->
@@ -323,7 +335,7 @@ Opdracht 6 en 7 hebben papier nodig, geen computer. Wat niet af is, is huiswerk.
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1) Q is 1 (doel 1). 2) Elke poort leest de uitvoer van de ander, dus de twee houden elkaar vast (doel 2). 3) 7: 70 past in 7 bits (tot 127) (doel 3).
-Ik sorteer de briefjes na de les op vraag 2. Als "er zit een geheugen in" vaak voorkomt, herhaal ik slide 11 van deze les in de eerste vijf minuten van K2.4.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, of komt "er zit een geheugen in" vaak voor, dan herhaal ik slide 11 van deze les in de eerste vijf minuten van K2.4.
 -->
 
 ---

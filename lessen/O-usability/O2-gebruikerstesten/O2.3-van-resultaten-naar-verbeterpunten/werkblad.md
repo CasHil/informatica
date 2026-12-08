@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Leenbox en Kluis zijn verzonnen apps. De testers en hun uitslagen zijn verzonnen.
 
 ## Opdracht 1: Leenbox, de eerste keuze

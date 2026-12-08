@@ -24,13 +24,13 @@ Wat deze les niet doet: andere onberekenbare problemen (alleen genoemd), het bew
 
 Aan het eind van deze les kan de leerling:
 
-1. uitleggen wat het stopprobleem is en waarom "het programma een uur laten draaien" er geen antwoord op geeft;
-2. de redenering volgen en navertellen die laat zien dat een programma `stopt` niet kan bestaan: wat `dwars` doet en waar de tegenspraak zit;
-3. onberekenbaar scheiden van te traag (G1) en voor een eenvoudige vraag zeggen of die makkelijk, te traag of onmogelijk is.
+1. **uitleggen** (begrijpen) wat het stopprobleem is en waarom "het programma een uur laten draaien" er geen antwoord op geeft. Je laat het zien door in twee zinnen te zeggen waarom "nee" zeggen na een uur fout kan zijn;
+2. de redenering die laat zien dat een programma `stopt` niet kan bestaan **navertellen** (begrijpen): wat `dwars` doet en waar de tegenspraak zit. Je laat het zien door op te schrijven wat `dwars(dwars)` doet als `stopt` True zegt en waar dan de tegenspraak zit;
+3. een vraag **indelen** (begrijpen) als makkelijk, te traag of onmogelijk, en zo onberekenbaar scheiden van te traag (G1). Je laat het zien door bij drie voorbeelden M, T of O te kiezen en het verschil met te traag te noemen.
 
 Waarom dit ertoe doet: er zijn dingen die geen computer ooit zal kunnen, hoe snel of slim hij ook is. Dat is geen kwestie van wachten op betere techniek. Het verklaart ook waarom er geen perfecte bugzoeker bestaat.
 
-De doelen komen op slide 6, na de ontdekking: de leerlingen hebben de vraag dan zelf al gevoeld.
+De doelen komen op slide 6, na de ontdekking: de leerlingen hebben de vraag dan zelf al gevoeld. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -55,6 +55,8 @@ De doelen komen op slide 6, na de ontdekking: de leerlingen hebben de vraag dan 
 | 0:44 | Afsluiting | 18 | Exit-ticket | Vult briefje in |
 | 0:49 | Vooruitblik | 19 | Stelt de vraag voor G2.4 | Luistert |
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 12: 4 minuten, waarin de klas per klik zegt wat volgt.
+
 Tijdsom: voorkennis 3 + opdracht 3n+1 4 + Hagelsteen 3 + vraag 1 + doelen 1 + stopt 2 + controle 1 1 + tekst als invoer 2 + dwars 2 + controle 2 1 + bewijs 4 + controle 3 1 + onberekenbaar 2 + controle 4 1 + begeleide inoefening met controle 5 4 + zelfstandig 12 + exit-ticket 5 + vooruitblik 1 = 50 minuten.
 
 Loopt de les uit: slide 9 (een programma is tekst) kort ik in tot één zin en één minuut, en slide 14 laat ik zonder het tabelletje: ik zeg alleen de laatste rij. Het zelfstandig werken kort ik in tot 8 minuten (havo opdracht 2 en 3, vwo opdracht 2 en 3). Controle 1, 2, 3 en 4 en het exit-ticket sla ik nooit over: daar zitten de drie doelen.
@@ -66,8 +68,11 @@ Loopt de les uit: slide 9 (een programma is tekst) kort ik in tot één zin en �
 - Goed: B (hij stopt nooit). Na de 1 komt een leeg vakje; de derde regel zegt "laat leeg, ga naar rechts, blijf in q0", en dat herhaalt zich eindeloos.
 - Wie A kiest, denkt dat het einde van het getal het einde van de machine is. Wie C kiest, ziet de derde regel niet. Wie D kiest, verwart dit met plus één.
 - Vervolgvraag, mondeling: "Is dit vastlopen?" Nee: vastlopen is dat er geen regel is. Hier is er steeds een regel. Dat is het verschil tussen vastlopen en eeuwig doorgaan.
+- Tweede vraag, mondeling, uit D1.7 (een eerdere unit): "Wat doet `while True: pass`?" Goed: de lus herhaalt eindeloos en doet niets. Dat heb ik straks nodig bij `dwars` op slide 10. Ik kies de leerling met een naamstokje, wacht minstens drie seconden en laat een tweede leerling het in eigen woorden herhalen.
 
 ## Uitleg in kleine stappen
+
+Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leerling doet.
 
 | Stap | Slide | Het ene nieuwe idee | Wat er niet bij komt |
 | --- | --- | --- | --- |
@@ -83,11 +88,15 @@ Loopt de les uit: slide 9 (een programma is tekst) kort ik in tot één zin en �
 2. Slide 4, 3 minuten. Klik 0: n = 6 (acht stappen, klopt met het papier). Klik 1: n = 7 (16 stappen). Voor klik 2 voorspellen ze n = 27: meer of minder dan 30 stappen? Klik 2: 111 stappen, met een piek bij 9232.
 3. Slide 5, 1 minuut: "Stopt dit voor elk getal?" Goed is D: niemand weet het. Een voorspelling, geen controle van begrip.
 
+Bij de demo op slide 4 let de klas op het aantal stappen en hoe hoog n komt; een leerling zegt wat hij ziet: je kunt het aantal stappen niet van tevoren raden. Bij het bewijs op slide 12 let de klas op wat `dwars` doet bij ja en bij nee; een leerling verklaart waarom beide antwoorden tot een tegenspraak leiden.
+
+**Verbinding:** op slide 14 zet ik het stopprobleem naast het handelsreizigersprobleem uit G1.3 in één tabel (de vorige unit, van te traag naar onmogelijk), en op slide 9 koppel ik een programma als tekstbestand aan de regels van de Turingmachine uit G2.1 en G2.2 (twee weergaven van hetzelfde: een programma is tekst).
+
 Vragen die helpen: "Stopt het altijd voor jouw getal?", "Kon je van tevoren zien hoeveel stappen n = 27 zou kosten?" (nee), "Stel dat je programma na een uur nog bezig is: wat weet je dan?" (dat wordt controle 1).
 
 ## Voordoen (hardop denken)
 
-**Slide 12, 4 minuten.** Eén klik per denkstap. Voor elke klik vraag ik: "Wat volgt hieruit?" en laat een leerling antwoorden. Dit is de kern van de les.
+**Slide 12, 4 minuten.** Ik loop `dwars` regel voor regel na en noem hardop wat `stopt(programma, programma)` teruggeeft en welke tak daarbij hoort. Haakt een leerling af, dan ga ik terug naar de twee bijschriften op slide 10. Eén klik per denkstap. Voor elke klik vraag ik: "Wat volgt hieruit?" en laat een leerling antwoorden. Dit is de kern van de les.
 
 | Klik | Wat ik zeg |
 | --- | --- |
@@ -104,7 +113,7 @@ Daarna zeg ik: "Dit is geen kwestie van een slimmere programmeur. Het bewijs slu
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vijf controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort; pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -128,19 +137,28 @@ Wat de foute antwoorden betekenen:
 
 **Slide 17, 12 minuten.** Alleen starten als controle 4 en 5 goed gingen. Gingen ze slecht, dan doe ik opdracht 3 nog een keer klassikaal en doen de leerlingen alleen opdracht 2.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 2 | Zes programma's: stopt het, stopt het niet, of weet niemand het? | in de les | in de les | 4 (vwo 3) |
-| 3 | Het bewijs invullen | in de les | in de les | 4 (vwo 3) |
-| 4 | Een bugzoeker die alles vindt: waarom niet, wat wel? | 4a en 4b in de les, 4c huiswerk | huiswerk | 3 |
-| 5 | `dwars` omdraaien; een `stopt` die "weet ik niet" mag zeggen | niet | 5a en 5b in de les, 5c huiswerk | 5 |
-| 6 | Python: 3n+1 tellen en een stopt met tijdslimiet | huiswerk | huiswerk | 15 |
+De instructie telt mee in de twaalf minuten en staat ook op de slide (vier punten):
+
+- Wat: havo opdracht 2, 3 en 4; vwo opdracht 2, 3 en 5.
+- Hoe: alleen, op papier. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: twaalf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee en geef opmerkingen, geen cijfer. Wat niet af is, is huiswerk.
+- Klaar: opdracht 6.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 2 | vastzetting | Zes programma's: stopt het, stopt het niet, of weet niemand het? | in de les | in de les | 4 (vwo 3) |
+| 3 | vastzetting | Het bewijs invullen | in de les | in de les | 4 (vwo 3) |
+| 4 | verdieping | Een bugzoeker die alles vindt: waarom niet, wat wel? | 4a en 4b in de les, 4c huiswerk | huiswerk | 3 |
+| 5 | verdieping | `dwars` omdraaien; een `stopt` die "weet ik niet" mag zeggen | niet | 5a en 5b in de les, 5c huiswerk | 5 |
+| 6 | synthese | Python: 3n+1 tellen en een stopt met tijdslimiet | huiswerk | huiswerk | 15 |
 
 Wat in twaalf minuten past, opstarten meegeteld (werkblad pakken: 1 minuut): havo opdracht 2 (4 minuten), opdracht 3 (4 minuten), opdracht 4a en 4b (3 minuten). Vwo: opdracht 2 (3 minuten), opdracht 3 (3 minuten), opdracht 5a en 5b (5 minuten). Alles op papier.
 
 Huiswerk havo: opdracht 4c (2 minuten) en opdracht 6a en 6b (12 minuten, computer opstarten meegeteld): ongeveer 14 minuten; 6c is extra. Huiswerk vwo: opdracht 4 (3 minuten), 5c (3 minuten) en opdracht 6a en 6b (12 minuten): ongeveer 18 minuten; 6c is extra.
 
-Ik loop eerst langs de leerlingen die bij controle 3, 4 en 5 twijfelden.
+Wie bij controle 4 of 5 fout had, werkt de eerste minuten met mij aan opdracht 2 (de makkelijkste) en gaat daarna zelfstandig verder. Ik loop eerst langs de leerlingen die bij controle 3, 4 en 5 twijfelden. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 vraag ik "Hoe controleer je dat?", bij 3 en 5 "Welke aanname maak je hier?".
 
 ## Afsluiting (exit-ticket)
 
@@ -150,7 +168,7 @@ Ik loop eerst langs de leerlingen die bij controle 3, 4 en 5 twijfelden.
 2. Wat doet `dwars(dwars)` als `stopt` True zegt, en wat is dan de fout? (doel 2: hij gaat eeuwig door, terwijl `stopt` zei dat hij stopt: een tegenspraak; de fout zit in de aanname dat `stopt` bestaat)
 3. Noem iets wat onmogelijk is en iets wat alleen te traag is. (doel 3: onmogelijk is het stopprobleem; te traag is bijvoorbeeld de kortste route langs veel steden)
 
-Na de les sorteer ik op vraag 2: wie geen tegenspraak noemt, spreek ik de volgende les kort aan en neem ik slide 12 nog een keer met hem door.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed (het programma kan later nog stoppen) … %, fout ("kost te veel tijd" of "computer te traag") … %. Vraag 2: goed (eeuwig door, tegenspraak, fout in de aanname) … %, fout (geen tegenspraak genoemd) … %. Vraag 3: goed (onmogelijk en te traag gescheiden) … %, fout (beide hetzelfde genoemd) … %. Is minder dan 80% goed bij vraag 2, dan begin ik de volgende les met slide 12 van deze les nog een keer, die de klas stap voor stap navertelt. Na de les sorteer ik op vraag 2: wie geen tegenspraak noemt, spreek ik de volgende les kort aan en neem ik slide 12 nog een keer met hem door.
 
 **Slide 19, 1 minuut.** Vooruitblik: het stopprobleem is onmogelijk voor alle programma's. In de praktijk komen er ook problemen voor die te moeilijk zijn om gewoon uit te rekenen. Wat je daarmee doet, komt in G2.4 aan bod; ik beloof verder niets.
 
@@ -163,21 +181,28 @@ Na de les sorteer ik op vraag 2: wie geen tegenspraak noemt, spreek ik de volgen
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Onberekenbaar is hetzelfde als te traag | Antwoord B bij controle 4 | Slide 14: bij te traag bestaat er wel een programma; bij onberekenbaar niet |
-| "Het kan nu niet, later wel" | Antwoord A bij controle 4 | Het bewijs sluit uit dat zo'n programma ooit bestaat |
-| Als je lang genoeg wacht weet je het | Antwoord A of D bij controle 1 | Slide 4: 27 kost 111 stappen; je weet nooit of de volgende stap de laatste is |
-| Vastlopen en eeuwig doorgaan zijn hetzelfde | Antwoord C bij controle 2 of 3 | Vastlopen is geen regel; eeuwig doorgaan is steeds een regel (ophaalvraag) |
-| Het bewijs zegt dat je van geen enkel programma kunt zeggen of het stopt | Zegt "dan kan ik nooit iets weten" | Slide 14 (bijschrift) en opdracht 2: voor veel kleine programma's kun je het wel; het gaat om één programma dat het voor alle programma's moet kunnen |
-| De fout zit in `dwars` | Zegt "dwars is een slecht programma" | Dwars volgt direct uit `stopt`; de enige aanname was dat `stopt` bestaat |
-| Het 3n+1-programma bewijst iets | Zegt "dus het stopprobleem is onoplosbaar omdat 3n+1 niet te voorspellen is" | 3n+1 is de aanleiding, niet het bewijs; het bewijs is `dwars` |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Stopprobleem | stopprobleem | De vraag of een programma met een invoer ooit stopt | `stopt(dwars, dwars)` | Het aantal stappen van 3n+1 tellen |
+| Onberekenbaar | onberekenbaar (op de slide ook "onmogelijk") | Er bestaat geen programma dat het voor alle invoer goed oplost | Het stopprobleem | De kortste route langs 40 steden |
+| Eeuwig doorgaan | eeuwig doorgaan | Een programma dat nooit stopt, omdat er steeds een regel of stap is | `while True: pass` | Vastlopen (geen regel) |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Onberekenbaar is hetzelfde als te traag | Antwoord B bij controle 4 | Op slide 14 het te-traag-voorbeeld en het stopprobleem naast elkaar zetten | Slide 14: bij te traag bestaat er wel een programma; bij onberekenbaar niet | Hypothese |
+| "Het kan nu niet, later wel" | Antwoord A bij controle 4 | Op slide 6 zeggen dat het geen kwestie van wachten op een slimme programmeur is | Het bewijs sluit uit dat zo'n programma ooit bestaat | Hypothese |
+| Als je lang genoeg wacht weet je het | Antwoord A of D bij controle 1 | Eerst laten voorspellen wat n = 27 kost (slide 4) | Slide 4: 27 kost 111 stappen; je weet nooit of de volgende stap de laatste is | Hypothese |
+| Vastlopen en eeuwig doorgaan zijn hetzelfde | Antwoord C bij controle 2 of 3 | De ophaalvraag op slide 2 met het verschil afsluiten | Vastlopen is geen regel; eeuwig doorgaan is steeds een regel (ophaalvraag) | Hypothese |
+| Het bewijs zegt dat je van geen enkel programma kunt zeggen of het stopt | Zegt "dan kan ik nooit iets weten" | Op slide 14 zeggen dat het om één programma voor alle programma's gaat | Slide 14 (bijschrift) en opdracht 2: voor veel kleine programma's kun je het wel | Hypothese |
+| De fout zit in `dwars` | Zegt "dwars is een slecht programma" | Bij klik 7 van slide 12 zeggen dat de enige aanname is dat `stopt` bestaat | Dwars volgt direct uit `stopt`; de enige aanname was dat `stopt` bestaat | Hypothese |
+| Het 3n+1-programma bewijst iets | Zegt "dus het stopprobleem is onoplosbaar omdat 3n+1 niet te voorspellen is" | Op slide 5 zeggen dat dit een open vraag is, geen bewijs | 3n+1 is de aanleiding, niet het bewijs; het bewijs is `dwars` | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- G2.3` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md) en [antwoorden](antwoorden.md).
-- Componenten in `components/`: `Hagelsteen.vue` (de getallenreeks van het 3n+1-programma per klik; slide 4 hangt alleen aan het kliknummer) en `Tegenspreker.vue` (het bewijs per klik; slide 12 hangt alleen aan het kliknummer). Vooruit, terug en direct naar de slide springen geven hetzelfde beeld.
-- Wisbordjes en stiften, briefjes voor het exit-ticket, papier om n = 6 uit te rekenen.
+- Componenten in `components/` (`Hagelsteen.vue` dient doel 1, `Tegenspreker.vue` doel 2): `Hagelsteen.vue` (de getallenreeks van het 3n+1-programma per klik; slide 4 hangt alleen aan het kliknummer) en `Tegenspreker.vue` (het bewijs per klik; slide 12 hangt alleen aan het kliknummer). Vooruit, terug en direct naar de slide springen geven hetzelfde beeld.
+- Wisbordjes en stiften, briefjes voor het exit-ticket, papier om n = 6 uit te rekenen. Het papieren 3n+1 op slide 3 dient doel 1: de leerling voelt dat je niet van tevoren ziet of het stopt.
+
 - Feiten: het stopprobleem en het bewijs komen van Alan Turing (1936, verschenen 1936 en 1937 in een artikel over berekenbare getallen). Het 3n+1-probleem heet ook het Collatz-vermoeden (1937). Het is niet bewezen of het programma voor elk startgetal stopt; computers hebben het voor een enorme hoeveelheid startgetallen gecontroleerd (ruim 10 tot de macht 20). Nakijken: jaartallen, de naam Collatz en de orde van grootte van de controle (bron: bijvoorbeeld het artikel van David Barina uit 2020 in The Journal of Supercomputing) zijn niet opnieuw geraadpleegd. De getallen 111 stappen en 9232 voor n = 27 en 118 stappen voor n = 97 zijn met Python nagerekend.
 - Python: alle code in de les draait in Python 3.11 of nieuwer, het deck toont geen foutmeldingen.

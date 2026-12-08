@@ -33,6 +33,7 @@ Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is B (internet). Wie A kiest, denkt aan de kabel: verbinding brengt het naar de volgende buur, het adres zit hoger. Wie C kiest, verwart Aan en Van met het stuknummer: transport telt de stukken. Wie D kiest, ziet het adres als onderdeel van het bericht.
 Bij minder dan 80% goed: neem één minuut om de vier lagen van E1.6 te herhalen: toepassing maakt het bericht, transport knipt en telt, internet zet Aan en Van erop, verbinding brengt het naar de volgende buur.
 L1.1 beloofde een korte opfrisser voor leerlingen die bij het exit-ticket van L1.1 alleen "een afspraak" schreven: zeg in één zin "een protocol is formaat plus volgorde" voor je begint.
+Tweede ophaalvraag, mondeling, uit D1.17: bij `p = {"naam": "Sam", "adres": {"straat": "Kerkweg"}}`: "Wat geeft `p["adres"]["straat"]`?" Wacht minstens drie seconden en kies de leerling met een naamstokje. Goed: `Kerkweg`. Wie `{"straat": "Kerkweg"}` zegt, stopt na de eerste sleutel. Ik gebruik dit straks: een pakketje is ook een doos in een doos.
 Zeg na de klik: "Elke laag doet één klus. Vandaag kijken we wat elke laag op het pakketje zet, en wie dat leest."
 -->
 
@@ -115,15 +116,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- De vier lagen met protocol en kop noemen
-- Zeggen welke kop een router leest en vervangt
-- Uitleggen waarom lagen te wisselen zijn
+- Noemen: de vier lagen in volgorde
+- Aanwijzen: welke kop een router vervangt
+- Uitleggen: waarom lagen te wisselen zijn
 
 </Stagger>
 
 <!--
 DOELEN (0:13 tot 0:14). De doelen komen bewust na het spel: de leerlingen hebben net zelf bedacht wie wat leest.
 Waarom dit ertoe doet: wie dit snapt, ziet waarom één kapotte kabel de browser niet hoeft te veranderen, en waarom een router nooit je pagina leest.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Doel 1 wordt gecontroleerd bij controle 1 en in het exit-ticket (vraag 1), doel 1 ook bij controle 3, doel 2 bij controle 2 en in het exit-ticket (vraag 2), doel 3 bij controle 4 en in het exit-ticket (vraag 3).
 -->
 
@@ -167,7 +169,7 @@ clicks: 7
 <Reis />
 
 <!--
-VOORDOEN, hardop denken (0:18 tot 0:24). Eén klik per denkstap. Voor elke klik vraag ik: "Wat gaat er nu veranderen?" De klas voorspelt, ik klik. Opdracht van de reis: laptop van Sam, router thuis, router van de aanbieder, server.
+VOORDOEN, hardop denken (0:18 tot 0:24). Eén klik per denkstap. Voor elke klik vraag ik: "Wat gaat er nu veranderen?" De klas voorspelt, ik klik. De klas let op de gele rijen (wat de router leest) en op welke kop nieuw is. Na klik 2 verklaart een leerling waarom het adres niet verandert. Opdracht van de reis: laptop van Sam, router thuis, router van de aanbieder, server.
 Klik 1: "Het pakketje is bij router-thuis. De router leest alleen verbinding en internet, de gele rijen. Hij ziet Aan 198.51.100.7 en kiest een buur. Hij pakt een nieuwe kop verbinding: van router-thuis naar router-aanbieder. De rest blijft zoals Sam het maakte."
 Klik 2: "Weer een router, weer een nieuwe kop verbinding. Het adres is niet veranderd. Router-aanbieder weet nog steeds niet wat er in het bericht staat."
 Klik 3: "Aan de overkant is het pakketje nog heel. Nu pakt de server uit, van buiten naar binnen."
@@ -204,7 +206,7 @@ clicks: 3
 
 <!--
 UITLEG stap 3 (0:26 tot 0:29). Eén nieuw idee: één computer heeft één adres, maar veel programma's. De poort in de kop transport zegt welk programma het stuk krijgt.
-Voor klik 1 vraag ik: "Dit pakketje komt aan met poort 80. Welk programma krijgt het?" De klas voorspelt, dan klik ik.
+Voor klik 1 vraag ik: "Dit pakketje komt aan met poort 80. Welk programma krijgt het?" De klas voorspelt, dan klik ik. De klas let op welk programma oplicht. Na klik 3 verklaart een leerling waarom de browser ook een poort nodig heeft.
 Klik 1: poort 80 is het webprogramma. Klik 2: poort 25 is het mailprogramma. Klik 3: het antwoord gaat terug naar poort 50312, de browser van Sam: de browser heeft zelf ook een poort, anders weet de server niet waar het antwoord heen moet.
 Pas op: poort in de zin van een USB-poort of een stopcontact is hier niet bedoeld; hier is het een nummer in de kop.
 Poort 80 (web), 25 (mail) en 53 (DNS) zijn vaste afspraken; poort 50312 kiest het besturingssysteem van Sam voor deze verbinding.
@@ -237,7 +239,7 @@ clicks: 2
 
 <!--
 UITLEG stap 4 (0:31 tot 0:33). Eén nieuw idee: de lagen zijn los van elkaar te vervangen, omdat elke laag alleen zijn eigen kop gebruikt.
-Voor klik 1 vraag ik: "Sam pakt een kabel in plaats van wifi. Wat moet er in de andere lagen veranderen?" De klas zegt het, dan klik ik.
+Voor klik 1 vraag ik: "Sam pakt een kabel in plaats van wifi. Wat moet er in de andere lagen veranderen?" De klas zegt het, dan klik ik. De klas let op welke rij geel wordt. Een leerling verklaart waarom de browser niets merkt.
 Klik 1: alleen de laag verbinding. De browser merkt niets. Nuance voor wie het weet: je telefoon of laptop krijgt via de nieuwe verbinding soms een ander adres van de router; dat regelt de laag internet zelf, de app merkt het niet.
 Klik 2: ook een andere browser: alleen toepassing verandert. Onder de browser merkt niets het.
 Dit is waarom internet kon groeien: er kwamen nieuwe soorten verbinding bij (kabel, glas, mobiel) zonder dat apps moesten veranderen.
@@ -261,17 +263,24 @@ Minder dan 80% goed: terug naar slide 14: laat zien welke rij geel is.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Begin met opdracht 1: wie leest wat
-- Havo: opdracht 2 en 3
-- Vwo: opdracht 3 en 4
-- Klaar? Ga naar opdracht 5 (computer)
+- Havo: 1, 2, 3
+- Vwo: 1, 3, 4
+- Alleen. Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 5 (computer). Ik kijk mee.
+
+</div>
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:46). Alleen starten als controle 2 tot en met 4 goed gingen.
+ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 2 tot en met 4 goed gingen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5).
 Opdracht 1 voor iedereen (3 minuten). Havo daarna opdracht 2 (4 minuten) en 3 (3 minuten). Vwo slaat 2 over, doet 3 (3 minuten) en 4 (5 minuten).
-Ik loop eerst langs de leerlingen die bij controle 2 of 3 twijfelden.
+Ik loop eerst langs de leerlingen die bij controle 2 of 3 twijfelden. Wie onder de balk bleef, werkt eerst met mij aan opdracht 1. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?", en geef geen cijfer.
 Huiswerk: opdracht 5 (computer) voor allebei, opdracht 6 voor vwo.
 -->
 
@@ -287,7 +296,7 @@ Huiswerk: opdracht 5 (computer) voor allebei, opdracht 6 voor vwo.
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 Verbinding, internet, transport, toepassing; met protocollen wifi of kabel, IP, TCP en HTTP. 2 De kop verbinding; de kop internet en alles daarbinnen blijft gelijk. 3 Omdat de lagen eronder zijn eigen werk doen: de app gebruikt alleen zijn eigen kop.
-Vraag 1 hoort bij doel 1, vraag 2 bij doel 2, vraag 3 bij doel 3. Ik sorteer de briefjes na de les op vraag 2: wie zegt dat internet nieuw is, krijgt volgende les een korte herhaling van Reis.
+Vraag 1 hoort bij doel 1, vraag 2 bij doel 2, vraag 3 bij doel 3. Na de les noteer ik per vraag het percentage goed. Heeft minder dan 80% vraag 2 goed, dan begin ik L1.3 met een korte herhaling van de reis (slide 10 van deze les).
 -->
 
 ---

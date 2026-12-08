@@ -2,6 +2,8 @@
 
 ## Opdracht 1
 
+(T1) a tot en met f.
+
 | | Situatie | Taak |
 | --- | --- | --- |
 | a | Muziek en browser lijken tegelijk te werken | Processor (beurten) |
@@ -15,7 +17,7 @@ Veelgemaakte fouten: bij a "Geheugen" (omdat er veel programma's open staan); bi
 
 ## Opdracht 2
 
-**a.**
+**a.** (T1)
 
 | beurt | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23,17 +25,17 @@ Veelgemaakte fouten: bij a "Geheugen" (omdat er veel programma's open staan); bi
 
 Ronde 1: Browser, Muziek, Tekst. Ronde 2: Browser, Muziek, Tekst. Dan is Muziek klaar (2 beurten). Ronde 3: Browser, Tekst. Dan is Tekst klaar (3 beurten). Ronde 4: Browser alleen.
 
-**b.** Browser na beurt 9, Muziek na beurt 5, Tekst na beurt 8.
+**b.** (T1) Browser na beurt 9, Muziek na beurt 5, Tekst na beurt 8.
 
-**c.** Twee beurten (beurt 5 en 6: Muziek en Tekst). Browser heeft beurt 4 en beurt 7.
+**c.** (T2) Twee beurten (beurt 5 en 6: Muziek en Tekst). Browser heeft beurt 4 en beurt 7.
 
-**d.** Tekst is klaar na beurt 8, dus na 8 × 10 = 80 milliseconden.
+**d.** (T2) Tekst is klaar na beurt 8, dus na 8 × 10 = 80 milliseconden.
 
 Veelgemaakte fout: Muziek blijft in de rij meetellen na beurt 5, daardoor schuift alles op. Wie klaar is, doet niet meer mee.
 
 ## Opdracht 3
 
-**a.**
+**a.** (T2)
 
 | Laag | Wie | Wat gebeurt er |
 | --- | --- | --- |
@@ -43,7 +45,7 @@ Veelgemaakte fout: Muziek blijft in de rij meetellen na beurt 5, daardoor schuif
 
 Het geluid gaat in de praktijk via het besturingssysteem naar de speaker; wie dat in een eigen regel zet, heeft het goed.
 
-**b.** Twee van deze redenen:
+**b.** (I) Twee van deze redenen:
 
 - Elke app zou elke soort opslag en speaker moeten kennen. Het besturingssysteem kent ze en regelt het voor iedereen.
 - Twee apps kunnen tegelijk naar dezelfde plek schrijven en elkaars bestanden overschrijven (zoals Spel in ronde 1).
@@ -51,21 +53,21 @@ Het geluid gaat in de praktijk via het besturingssysteem naar de speaker; wie da
 
 ## Opdracht 4
 
-De antwoorden verschillen per computer. Let op bij het nakijken: het aantal processen is vaak groter dan het aantal programma's dat de leerling zelf geopend heeft, omdat het besturingssysteem er zelf ook veel draait. Bij c verdwijnt het programma uit de lijst en het geheugen dat het gebruikte, komt vrij.
+(T2) De antwoorden verschillen per computer. Let op bij het nakijken: het aantal processen is vaak groter dan het aantal programma's dat de leerling zelf geopend heeft, omdat het besturingssysteem er zelf ook veel draait. Bij c verdwijnt het programma uit de lijst en het geheugen dat het gebruikte, komt vrij.
 
 ## Opdracht 5
 
-**a.** De totale tijd per beurt is 10 + 0,1 = 10,1 ms. Verloren: 0,1 / 10,1 = 0,0099, dus **1,0%**.
+**a.** (T2) De totale tijd per beurt is 10 + 0,1 = 10,1 ms. Verloren: 0,1 / 10,1 = 0,0099, dus **1,0%**.
 
-**b.** 0,1 / (1 + 0,1) = 0,0909, dus **9,1%**.
+**b.** (T2) 0,1 / (1 + 0,1) = 0,0909, dus **9,1%**.
 
-**c.** Met 10 programma's zitten er negen andere programma's tussen twee beurten van het jouwe. Elk kost beurt plus wisselen.
+**c.** (T2) Met 10 programma's zitten er negen andere programma's tussen twee beurten van het jouwe. Elk kost beurt plus wisselen.
 - Beurt van 10 ms: 9 × 10,1 = **90,9 ms**.
 - Beurt van 100 ms: 9 × 100,1 = **900,9 ms**, bijna een seconde. Het systeem voelt dan traag, zeker bij typen of muisbewegingen.
 
-**d.** Te korte beurten verspillen tijd aan wisselen (b: 9% weg). Te lange beurten laten de gebruiker wachten, het programma voelt dan traag (c: bijna een seconde). Daarom kiest een besturingssysteem iets daartussen.
+**d.** (I) Te korte beurten verspillen tijd aan wisselen (b: 9% weg). Te lange beurten laten de gebruiker wachten, het programma voelt dan traag (c: bijna een seconde). Daarom kiest een besturingssysteem iets daartussen.
 
-**e.** 40 / 4 = 10 programma's per kern. Een extra kern maakt het wisselen niet overbodig: zolang er meer programma's zijn dan kernen, wisselt elke kern nog tussen programma's, alleen minder vaak.
+**e.** (I) 40 / 4 = 10 programma's per kern. Een extra kern maakt het wisselen niet overbodig: zolang er meer programma's zijn dan kernen, wisselt elke kern nog tussen programma's, alleen minder vaak.
 
 ## Opdracht 6
 
@@ -76,13 +78,13 @@ Mijn procesnummer: 29138
 Aantal kernen: 4
 ```
 
-**a.** Nee, de tweede keer is het procesnummer anders. Elke keer dat je het programma start, maakt het besturingssysteem een nieuw proces met een eigen nummer en eigen geheugen.
+**a.** (I) Nee, de tweede keer is het procesnummer anders. Elke keer dat je het programma start, maakt het besturingssysteem een nieuw proces met een eigen nummer en eigen geheugen.
 
-**b.** Er zijn bijna altijd veel meer processen dan kernen (tientallen tot honderden tegenover een paar kernen). Daarom moet het besturingssysteem beurten blijven verdelen.
+**b.** (T2) Er zijn bijna altijd veel meer processen dan kernen (tientallen tot honderden tegenover een paar kernen). Daarom moet het besturingssysteem beurten blijven verdelen.
 
 ## Exit-ticket
 
-1. De processor wisselt razendsnel van beurt tussen de programma's. Daardoor lijkt het of alles tegelijk gebeurt. Wie "twee processors" schrijft zonder het wisselen, krijgt dit doel nog niet goed.
-2. Drie van: de processor verdelen over programma's (beurten), het geheugen verdelen, bestanden beheren, apparaten aansturen.
-3. Het besturingssysteem werkt in de logische laag. Erboven zit de toepassingslaag (de programma's), eronder de fysieke laag (de hardware).
+1. (T1) Doel 1. De processor wisselt razendsnel van beurt tussen de programma's. Daardoor lijkt het of alles tegelijk gebeurt. Veelgemaakte fouten: "twee processors" of "ze draaien echt tegelijk", zonder het wisselen.
+2. (R) Doel 2. Drie van: de processor verdelen over programma's (beurten), het geheugen verdelen, bestanden beheren, apparaten aansturen. Veelgemaakte fouten: "een programma starten" of "virussen tegenhouden" als taak.
+3. (R) Doel 3. Het besturingssysteem werkt in de logische laag. Erboven zit de toepassingslaag (de programma's), eronder de fysieke laag (de hardware). Veelgemaakte fout: het besturingssysteem in de fysieke laag zetten.
 4. Open vraag: sorteer de briefjes na de les.

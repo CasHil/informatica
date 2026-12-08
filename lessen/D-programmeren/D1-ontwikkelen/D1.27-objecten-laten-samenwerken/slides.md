@@ -38,6 +38,7 @@ Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is D: een nieuwe speler heeft 3 levens, twee keer raak maakt 1, en 1 > 0 is True.
 Wie A kiest, telt drie keer af of leest > als >=. Wie B kiest, geeft het attribuut levens in plaats van wat leeft teruggeeft. Wie C kiest, denkt dat leeft niets teruggeeft.
 Vervolgvraag, eerst aan wie bij het exit-ticket van D1.26 op vraag 2 vastliep: "Wat is self op het moment dat Python in raak is?" Het object van noor, het object voor de punt.
+Tweede vraag mondeling, uit B1.2 (een eerdere unit): "Een lijst heeft 500 namen. Hoeveel vergelijkingen kost lineair zoeken hoogstens, in het ergste geval?" 500. Het team loopt straks zijn spelers op dezelfde manier langs. Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 -->
 
 ---
@@ -78,14 +79,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een object andere objecten laten vasthouden
-- Een methode van een ander object aanroepen
-- Voorspellen wat een gedeeld object doet
+- Lezen: een uitdrukking met meer punten
+- Schrijven: een methode die objecten langsloopt
+- Voorspellen: wat een gedeeld object doet
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). De doelen komen bewust na het rollenspel: de klas heeft het vragen en het vasthouden dan zelf gevonden.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij de controlemomenten en het exit-ticket op terug.
 Waarom dit ertoe doet: geen enkel programma van enige omvang bestaat uit één klasse. Een spel heeft teams met spelers, een winkel een wagen met producten. Wie objecten kan laten samenwerken, kan een groot programma opbouwen uit kleine stukken die elk hun eigen werk doen.
 -->
 
@@ -128,6 +130,7 @@ UITLEG stap 1 en VOORDOEN, hardop denken (0:12 tot 0:18). Eén nieuw idee: een a
 Ik speel de computer, één klik per denkstap, de zinnen staan in het lesplan. Vaste vraag: "Welke kaart houdt wie vast?"
 Klik 4: twee naamkaartjes aan kaart 1, noor en speler. Dat is het naamkaartje uit D1.13.
 Klik 5: in de lijst staat het nummer van de kaart. Zo teken ik "houdt vast".
+Waar de klas op let: welke kaart houdt wie vast? Na klik 7 verklaart een leerling in eigen woorden hoe ik de uitdrukking las.
 Voor klik 7: "Wat komt er op het scherm?" Eerst voorspellen. Dan lees ik de regel in vier stappen van links naar rechts, zoals bij leerlingen[1]["cijfer"] in D1.17: eerst de kaart, dan wat erop staat.
 -->
 
@@ -195,9 +198,9 @@ const stappenB = [
 
 <!--
 UITLEG stap 2 en VOORDOEN, hardop denken (0:20 tot 0:26). Eén nieuw idee: een methode van het ene object roept een methode van een ander object aan. Dit is het rollenspel in Python.
-Vaste vraag bij elke aanroep: "Wie staat er voor de punt?"
+Vaste vraag bij elke aanroep: "Wie staat er voor de punt?" Waar de klas op let: aan welke kaart hangt self, in welke methode?
 Klik 5 is de klik waar het om gaat: er hangen twee kaartjes self. Elke methode heeft zijn eigen self, in zijn eigen kader (D1.12). In aantal_levend is self het team, in leeft de speler.
-Voor klik 9: "Aan welke kaart hangt self in leeft nu?" Kaart 2.
+Voor klik 9: "Aan welke kaart hangt self in leeft nu?" Kaart 2. Na klik 11 verklaart een leerling waarom het team de speler vraagt en niet zelf de kaart leest.
 Na klik 11: "Hoe vaak is leeft aangeroepen?" Twee keer. "En met dertig spelers?" Dertig keer, en de regel print verandert niet.
 -->
 
@@ -259,6 +262,7 @@ const stappenC = [
 <!--
 UITLEG stap 3 (0:28 tot 0:30). Eén nieuw idee: twee objecten kunnen hetzelfde object vasthouden. Het is dan gedeeld, niet gekopieerd.
 Eerst voorspellen, bij klik 0: "Wat printen regel 7 en 8?" Een paar leerlingen zeggen het hardop. Veel gehoord: 2 en 3.
+Waar de klas op let: hoeveel kaarten zijn er, en wie houdt ze vast? Na klik 7 verklaart een leerling waarom Rood en Blauw hetzelfde zien.
 Klik 4 is de klik waar het om gaat: twee lijsten met hetzelfde nummer erin. Eén kaart, drie plekken die hem vasthouden: het naamkaartje noor en twee lijsten.
 Dit is het naamkaartje uit D1.13 (q = p), nu met objecten.
 -->
@@ -321,12 +325,21 @@ Minder dan 80% goed: 1c samen op het bord met vier kaarten, zelfstandig werken i
 
 - Basisroute: opdracht 2, dan 3a
 - Verdiepingsroute: 3a, dan 5a
-- Klaar? Opdracht 7
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 7. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:46). Alleen starten als controle 3 en 4 goed gingen.
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 3 en 4 goed gingen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Wie bij controle 3 of 4 twijfelde, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Opdracht 2 en 5a zijn op papier, opdracht 3 is op de computer. De basisroute komt in de les tot een begin van 3a en maakt hem thuis af. De klasse Nummer hebben de leerlingen als huiswerk van D1.26 gemaakt (opdracht 4 daar); hij staat ook op het werkblad.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Veel gezien: nummers zonder self. ervoor, self.nummers.seconden in plaats van nummer.seconden (de lijst heeft geen seconden, één nummer wel), en de lijst buiten __init__ maken.
@@ -376,6 +389,7 @@ In `kast` zitten boek `a` (Duinpad, 200 pagina's) en boek `b` (Zeewind, 150).
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Een Boek heeft de attributen titel en paginas; a is als eerste in de kast gezet.
 Antwoorden: 1: Zeewind. 2: boek.paginas. 3: 450 (200 + 250): de kast houdt boek b zelf vast.
 Ik sorteer de briefjes na de les op vraag 3. Wie 350 antwoordt, denkt dat de kast een kopie heeft. Die leerlingen spreek ik aan het begin van de volgende les kort aan, met de tekening van slide 10.
+Na de les noteer ik per antwoord het percentage: vraag 1 Zeewind, Duinpad of anders, vraag 2 boek.paginas of anders, vraag 3 de 450, de 350 of anders.
 -->
 
 ---

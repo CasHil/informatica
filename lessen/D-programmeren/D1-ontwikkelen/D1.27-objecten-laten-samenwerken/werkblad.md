@@ -2,15 +2,17 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Ontdekken: het rollenspel
 
 Vier klasgenoten spelen een object: drie spelers en team Rood. Het team mag de kaarten van de spelers niet lezen.
 
-**a.** De docent roept `rood.aantal_levend()` aan. Schrijf in stappen op wat het team moet doen om het antwoord te geven.
+**a.** (uitleggen) De docent roept `rood.aantal_levend()` aan. Schrijf in stappen op wat het team moet doen om het antwoord te geven.
 
-**b.** Noor wordt daarna drie keer geraakt. De docent roept opnieuw `rood.aantal_levend()` aan. Mag het team het antwoord van net geven? Waarom wel of niet?
+**b.** (uitleggen) Noor wordt daarna drie keer geraakt. De docent roept opnieuw `rood.aantal_levend()` aan. Mag het team het antwoord van net geven? Waarom wel of niet?
 
-**c.** Wat houdt het team vast: de spelers zelf, of een lijstje met hun levens? Hoe weet je dat?
+**c.** (uitleggen) Wat houdt het team vast: de spelers zelf, of een lijstje met hun levens? Hoe weet je dat?
 
 ## Dit heb je nodig
 
@@ -64,11 +66,11 @@ Teken een object als een kaart met een nummer. Een lijst die objecten vasthoudt,
 
 ## Opdracht 1: twee methoden voor het team (samen)
 
-**a.** Samen op het bord. Schrijf de methode `totaal_levens` van `Team`. Hij geeft terug hoeveel levens alle spelers van het team samen hebben.
+**a.** (schrijven) Samen op het bord. Schrijf de methode `totaal_levens` van `Team`. Hij geeft terug hoeveel levens alle spelers van het team samen hebben.
 
-**b.** In tweetallen. Schrijf de methode `raak_iedereen` van `Team`. Hij zorgt dat elke speler van het team één keer geraakt wordt.
+**b.** (schrijven) In tweetallen. Schrijf de methode `raak_iedereen` van `Team`. Hij zorgt dat elke speler van het team één keer geraakt wordt.
 
-**c.** Alleen. Voorspel de uitvoer. Teken eerst de vier kaarten.
+**c.** (traceren) Alleen. Voorspel de uitvoer. Teken eerst de vier kaarten.
 
 ```python
 sam = Speler("Sam")
@@ -119,26 +121,26 @@ Op papier. De klasse `Nummer` ken je van het huiswerk van D1.26.
 24  feest.voeg_toe(raam)
 ```
 
-**a.** Hoeveel objecten zijn er na regel 24? Teken de kaarten met hun nummers en naamkaartjes.
+**a.** (traceren) Hoeveel objecten zijn er na regel 24? Teken de kaarten met hun nummers en naamkaartjes.
 
-**b.** Wat geven deze uitdrukkingen? Schrijf bij de eerste ook de vier leesstappen op.
+**b.** (traceren) Wat geven deze uitdrukkingen? Schrijf bij de eerste ook de vier leesstappen op.
 
 1. `feest.nummers[0].titel`
 2. `feest.nummers[2].minuten()`
 3. `len(feest.nummers)`
 4. `feest.naam`
 
-**c.** Python voert `feest.voeg_toe(bus)` uit en is op regel 16. Aan welke kaart hangt `self`? Aan welke kaart hangt `nummer`?
+**c.** (uitleggen) Python voert `feest.voeg_toe(bus)` uit en is op regel 16. Aan welke kaart hangt `self`? Aan welke kaart hangt `nummer`?
 
-**d.** `print(feest.titel)` geeft een `AttributeError`. Leg uit waarom. Wat bedoelde de schrijver waarschijnlijk?
+**d.** (uitleggen) `print(feest.titel)` geeft een `AttributeError`. Leg uit waarom. Wat bedoelde de schrijver waarschijnlijk?
 
 ## Opdracht 3: de afspeellijst uitbreiden (basisroute en verdiepingsroute)
 
 Op de computer. Typ de klassen van opdracht 2 over, of open het bestand dat je docent heeft klaargezet.
 
-**a.** Schrijf de methode `totale_duur` van `Afspeellijst`. Hij geeft het aantal seconden van alle nummers samen terug. Test met `print(feest.totale_duur())`. Er moet `664` komen.
+**a.** (schrijven) Schrijf de methode `totale_duur` van `Afspeellijst`. Hij geeft het aantal seconden van alle nummers samen terug. Test met `print(feest.totale_duur())`. Er moet `664` komen.
 
-**b.** (huiswerk) Schrijf de methode `langste`. Hij geeft het nummer terug dat het langst duurt: het hele object, niet alleen de titel. Gebruik het recept van D1.14 voor het grootste zoeken. Test met:
+**b.** (schrijven, huiswerk) Schrijf de methode `langste`. Hij geeft het nummer terug dat het langst duurt: het hele object, niet alleen de titel. Gebruik het recept van D1.14 voor het grootste zoeken. Test met:
 
 ```python
 print(feest.langste().titel)
@@ -146,7 +148,7 @@ print(feest.langste().titel)
 
 Lees deze regel van links naar rechts. Wat is `feest.langste()`?
 
-**c.** (huiswerk) Schrijf de methode `toon`. Hij print de naam van de lijst en daaronder van elk nummer de titel en het aantal minuten. De minuten vraagt de afspeellijst aan het nummer met `nummer.minuten()`:
+**c.** (schrijven, huiswerk) Schrijf de methode `toon`. Hij print de naam van de lijst en daaronder van elk nummer de titel en het aantal minuten. De minuten vraagt de afspeellijst aan het nummer met `nummer.minuten()`:
 
 ```text
 Feest:
@@ -159,7 +161,7 @@ Feest:
 
 Op de computer. Ga verder met het programma van opdracht 3.
 
-**a.** Voeg dit toe. Voorspel eerst wat de laatste twee regels printen. Voer het daarna uit.
+**a.** (traceren) Voeg dit toe. Voorspel eerst wat de laatste twee regels printen. Voer het daarna uit.
 
 ```python
 rustig = Afspeellijst("Rustig")
@@ -170,11 +172,11 @@ print(feest.nummers[2].titel)
 print(rustig.nummers[0].titel)
 ```
 
-**b.** Teken de kaarten na `rustig.voeg_toe(zomer)`. Hoeveel kaarten van de klasse `Nummer` zijn er? Leg met je tekening uit wat je bij a zag. Gebruik het woord gedeeld.
+**b.** (uitleggen) Teken de kaarten na `rustig.voeg_toe(zomer)`. Hoeveel kaarten van de klasse `Nummer` zijn er? Leg met je tekening uit wat je bij a zag. Gebruik het woord gedeeld.
 
-**c.** Voeg toe: `raam.seconden = 300`. Wat geven `feest.totale_duur()` en `rustig.totale_duur()` nu? Reken het eerst uit.
+**c.** (traceren) Voeg toe: `raam.seconden = 300`. Wat geven `feest.totale_duur()` en `rustig.totale_duur()` nu? Reken het eerst uit.
 
-**d.** (verdiepingsroute) Soms wil je juist geen gedeeld object. Zo maak je een los exemplaar:
+**d.** (traceren en uitleggen, verdiepingsroute) Soms wil je juist geen gedeeld object. Zo maak je een los exemplaar:
 
 ```python
 remix = Nummer(zomer.titel, zomer.artiest, zomer.seconden)
@@ -219,15 +221,15 @@ Een attribuut kan ook precies één ander object vasthouden. En een methode kan 
 28  print(noor.levens, daan.levens)
 ```
 
-**a.** Op papier. Teken de vier kaarten na regel 24. Voorspel daarna de uitvoer van het hele programma.
+**a.** (traceren) Op papier. Teken de vier kaarten na regel 24. Voorspel daarna de uitvoer van het hele programma.
 
-**b.** (huiswerk) Op papier, daarna controleren op de computer. Python voert regel 25 uit en is op regel 13.
+**b.** (traceren en uitleggen, huiswerk) Op papier, daarna controleren op de computer. Python voert regel 25 uit en is op regel 13.
 
 1. Welke methoden zijn er op dat moment bezig?
 2. Wat is `self` in `val_aan`? Wat is `self` in `krijg_schade`?
 3. Waarom roept `val_aan` de methode `ander.krijg_schade(...)` aan, en schrijft hij niet zelf `ander.levens = ander.levens - 4`?
 
-**c.** (huiswerk) Voeg onderaan toe. Voorspel eerst.
+**c.** (traceren en uitleggen, huiswerk) Voeg onderaan toe. Voorspel eerst.
 
 ```python
 yara = Strijder("Yara", zwaard)
@@ -245,11 +247,11 @@ Op de computer. Je ontwerpt zelf twee klassen die samenwerken.
 
 Een webwinkel heeft producten (een naam en een prijs in hele euro's) en een winkelwagen. In de wagen kun je producten leggen. De wagen kan het totaalbedrag geven en een bon printen.
 
-**a.** Schrijf eerst op papier voor elke klasse op: welke attributen heeft een object, en welke methoden? Welke klasse houdt objecten van de andere klasse vast?
+**a.** (schrijven) Schrijf eerst op papier voor elke klasse op: welke attributen heeft een object, en welke methoden? Welke klasse houdt objecten van de andere klasse vast?
 
-**b.** Schrijf de twee klassen. Test met een wagen met drie producten.
+**b.** (schrijven) Schrijf de twee klassen. Test met een wagen met drie producten.
 
-**c.** Een product wordt 5 euro duurder nadat het in de wagen is gelegd. Verandert het totaal van de wagen? Is dat wat een webwinkel wil? Wat zou je anders kunnen doen?
+**c.** (uitleggen) Een product wordt 5 euro duurder nadat het in de wagen is gelegd. Verandert het totaal van de wagen? Is dat wat een webwinkel wil? Wat zou je anders kunnen doen?
 
 ## Opdracht 7: extra, buiten de lesstof
 
@@ -265,8 +267,8 @@ class Genezer(Speler):
 
 De naam tussen de haakjes zegt: een `Genezer` is een `Speler`, met alles wat daarbij hoort. Dat heet overerving.
 
-**a.** Maak een genezer `yara` en een speler `sam`. Onderzoek: heeft `yara` een attribuut `levens`? Kan `yara` geraakt worden? Kan `sam` iemand genezen?
+**a.** (traceren) Maak een genezer `yara` en een speler `sam`. Onderzoek: heeft `yara` een attribuut `levens`? Kan `yara` geraakt worden? Kan `sam` iemand genezen?
 
-**b.** Voeg `yara` toe aan een team. Werkt `aantal_levend` nog? Waarom hoefde je de klasse `Team` niet aan te passen?
+**b.** (uitleggen) Voeg `yara` toe aan een team. Werkt `aantal_levend` nog? Waarom hoefde je de klasse `Team` niet aan te passen?
 
-**c.** Vandaag hield een team spelers vast: een team hééft spelers. Bij overerving ís een genezer een speler. Bedenk voor elk van de twee nog een eigen voorbeeld.
+**c.** (uitleggen) Vandaag hield een team spelers vast: een team hééft spelers. Bij overerving ís een genezer een speler. Bedenk voor elk van de twee nog een eigen voorbeeld.

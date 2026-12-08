@@ -4,7 +4,7 @@
 
 De lijst: `[23, 8, 41, 15, 8, 62, 37, 4, 50, 19]`.
 
-**a.** Zoek 15.
+**a.** (T1) Zoek 15.
 
 | plek | element | gelijk aan 15? |
 | --- | --- | --- |
@@ -15,7 +15,7 @@ De lijst: `[23, 8, 41, 15, 8, 62, 37, 4, 50, 19]`.
 
 Uitvoer: **3**. Aantal vergelijkingen: **4**.
 
-**b.** Zoek 37.
+**b.** (T1) Zoek 37.
 
 | plek | element | gelijk aan 37? |
 | --- | --- | --- |
@@ -29,13 +29,13 @@ Uitvoer: **3**. Aantal vergelijkingen: **4**.
 
 Uitvoer: **6**. Aantal vergelijkingen: **7**.
 
-**c.** Zoek 30: alle tien plekken geven "nee". Uitvoer: **-1**. Aantal vergelijkingen: **10**.
+**c.** (T1) Zoek 30: alle tien plekken geven "nee". Uitvoer: **-1**. Aantal vergelijkingen: **10**.
 
 Veelgemaakte fouten: het aantal vergelijkingen gelijkstellen aan de plek (3 en 6): de plekken beginnen bij 0. Bij c: 9 vergelijkingen (plek 9 vergeten), of geen -1 maar "niets".
 
 ## Opdracht 2
 
-**a.**
+**a.** (T1)
 
 | doel | uitvoer | aantal vergelijkingen |
 | --- | --- | --- |
@@ -44,11 +44,11 @@ Veelgemaakte fouten: het aantal vergelijkingen gelijkstellen aan de plek (3 en 6
 | 50 | -1 | 12 |
 | 31 | 0 | 1 |
 
-**b.** 31, het element op plek 0: één vergelijking.
+**b.** (T1) 31, het element op plek 0: één vergelijking.
 
-**c.** Een doel op de laatste plek (60) en een doel dat er niet in zit (zoals 50). Allebei 12 vergelijkingen: zoveel als er elementen zijn.
+**c.** (T1) Een doel op de laatste plek (60) en een doel dat er niet in zit (zoals 50). Allebei 12 vergelijkingen: zoveel als er elementen zijn.
 
-**d.**
+**d.** (T2)
 
 | aantal elementen | vergelijkingen in het ergste geval |
 | --- | --- |
@@ -60,7 +60,7 @@ Bij twee keer zo lang komen er 1 000 000 vergelijkingen bij (2 000 000 in totaal
 
 ## Opdracht 3
 
-**a.**
+**a.** (T1)
 
 ```text
 1
@@ -70,7 +70,7 @@ Bij twee keer zo lang komen er 1 000 000 vergelijkingen bij (2 000 000 in totaal
 
 Bij 8: de eerste 8 staat op plek 1. De functie stopt daar; de 8 op plek 4 bekijkt hij niet.
 
-**b.**
+**b.** (T2)
 
 ```text
 3
@@ -79,7 +79,7 @@ Bij 8: de eerste 8 staat op plek 1. De functie stopt daar; de 8 op plek 4 bekijk
 
 Python vergelijkt tekst teken voor teken, en `"yara"` met een kleine y is niet gelijk aan `"Yara"`. Voor de computer zijn dat twee verschillende teksten.
 
-**c.** Een ingevulde testtabel (de eerste en laatste plek mogen ook met andere waarden, zolang de verwachting klopt):
+**c.** (T2) Een ingevulde testtabel (de eerste en laatste plek mogen ook met andere waarden, zolang de verwachting klopt):
 
 | soort | aanroep | verwacht | gekregen |
 | --- | --- | --- | --- |
@@ -95,7 +95,7 @@ Veelgemaakte fout bij het overtypen: `return -1` een niveau te ver ingesprongen,
 
 ## Opdracht 4
 
-Eén mogelijke oplossing:
+(T2) Eén mogelijke oplossing:
 
 ```python
 def alle_plekken(lijst, doel):
@@ -112,13 +112,15 @@ Veelgemaakte fout: `return plekken` in de lus laten staan. Dan geeft de functie 
 
 ## Opdracht 5
 
-**a.** Staat het doel op plek 0, 1, ..., 9, dan kost het 1, 2, ..., 10 vergelijkingen. Gemiddeld (1 + 2 + ... + 10) / 10 = 55 / 10 = **5,5**. Bij n elementen: (n + 1) / 2, ongeveer de helft. Het ergste geval blijft n.
+**a.** (T2) Staat het doel op plek 0, 1, ..., 9, dan kost het 1, 2, ..., 10 vergelijkingen. Gemiddeld (1 + 2 + ... + 10) / 10 = 55 / 10 = **5,5**. Bij n elementen: (n + 1) / 2, ongeveer de helft. Het ergste geval blijft n.
 
-**b.** Stel dat het algoritme van Noor bij een bepaalde lijst een plek nooit bekijkt. Leg het doel juist daar neer: dan vindt haar algoritme het niet, en zegt het ten onrechte "zit er niet in". Of het bekijkt die plek wel, en dan heeft het alle n plekken bekeken. Omdat de rij door elkaar staat, zegt geen enkel ander element iets over die ene plek. Elk algoritme dat altijd klopt, heeft dus in het ergste geval n vergelijkingen nodig.
+**b.** (I) Stel dat het algoritme van Noor bij een bepaalde lijst een plek nooit bekijkt. Leg het doel juist daar neer: dan vindt haar algoritme het niet, en zegt het ten onrechte "zit er niet in". Of het bekijkt die plek wel, en dan heeft het alle n plekken bekeken. Omdat de rij door elkaar staat, zegt geen enkel ander element iets over die ene plek. Elk algoritme dat altijd klopt, heeft dus in het ergste geval n vergelijkingen nodig.
 
-**c.** Goede antwoorden zijn bijvoorbeeld: stoppen zodra je een getal tegenkomt dat groter is dan het doel, of in het midden beginnen en de helft overslaan. Alles wat de volgorde gebruikt, is goed. B1.3 werkt het tweede idee uit.
+**c.** (I) Goede antwoorden zijn bijvoorbeeld: stoppen zodra je een getal tegenkomt dat groter is dan het doel, of in het midden beginnen en de helft overslaan. Alles wat de volgorde gebruikt, is goed. B1.3 werkt het tweede idee uit.
 
 ## Opdracht 6
+
+(T2)
 
 ```python
 def zoek_leerling(leerlingen, naam):
@@ -135,6 +137,6 @@ Uitvoer: `5.0`. `zoek_leerling(leerlingen, "Daan")` geeft 2 en `zoek_leerling(le
 
 ## Exit-ticket
 
-1. 5, na zes vergelijkingen (plek 0 tot en met 5).
-2. 1000. Dat gebeurt als het doel op de laatste plek staat of er niet in zit.
-3. Eigen antwoord.
+1. (T1) Doel 1 en 2. 5, na zes vergelijkingen (plek 0 tot en met 5). Veelgemaakte antwoorden: 5 na vijf vergelijkingen (de plek geteld in plaats van de vergelijkingen) en 6 als uitvoer (het aantal vergelijkingen met de plek verward).
+2. (T1) Doel 2 en 3. 1000. Dat gebeurt als het doel op de laatste plek staat of er niet in zit. Veelgemaakte antwoorden: 500 (het gemiddelde geval) en 1 (het beste geval).
+3. Eigen antwoord, geen label.

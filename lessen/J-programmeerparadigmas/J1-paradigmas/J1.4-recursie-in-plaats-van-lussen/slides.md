@@ -36,6 +36,7 @@ VOORKENNIS (0:00 tot 0:04). Ophalen uit D1.8 en D1.14: een lus met een totaal.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is C: het vakje begint met 0 en krijgt daarna drie keer een nieuwe waarde. Wie A kiest, kijkt naar de lijst en niet naar het vakje. Wie B kiest, ziet alleen begin en eind. Wie D kiest, vergeet de beginwaarde 0.
 Vervolgvraag mondeling: "Hoe vaak is de inhoud van dat ene vakje veranderd?" Vier keer. Dat veranderen is straks het hele idee.
+Tweede ophaalvraag mondeling, uit B2.2: "Je legt borden op een stapel. Welk bord pak je als eerste weer weg?" Het laatste dat erop kwam. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Dat heb ik straks nodig bij de kaders die op elkaar liggen.
 -->
 
 ---
@@ -68,6 +69,7 @@ ONTDEKKEN (0:08 tot 0:11). Eerst voorspellen: "Wat staat er straks onder Yara?" 
 Klik 1 tot en met 4: de vraag gaat naar rechts. Elke leerling zegt: "Ik weet mijn getal. Wat is de som van de rest?" Geel is een leerling die wacht.
 Klik 5: de lege stoel. "Wat is de som van niemand?" De klas zegt 0. Vraag: "Waarom niet 1?" Dan zou de uitkomst één te groot zijn (werkblad Ontdekken d).
 Klik 6 tot en met 9: de antwoorden komen terug, van rechts naar links: 2, 6, 7, 10. Voor elke klik zegt de klas het getal.
+De klas let op welke leerling als eerste zijn antwoord weet. Een leerling verklaart waarom dat de lege stoel is.
 Wijs op wat er NIET gebeurt: niemand kraste iets door. Elk antwoord is één keer opgeschreven. Elke leerling deed één klein ding: zijn getal plus het antwoord van de buur.
 -->
 
@@ -91,14 +93,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een recursieve functie op een lijst naspelen
-- Basisgeval en stap invullen en controleren
-- Een lus omzetten naar recursie
+- Naspelen: kaders tekenen, uitkomst voorspellen
+- Invullen: basisgeval en stap, fouten benoemen
+- Vergelijken: lus en recursie, wat verandert
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). De doelen komen bewust na het spel: de klas heeft het idee dan zelf gevonden.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: in een functioneel programma verandert niets, dus er is geen lus met een vakje dat verandert. Herhalen gaat dan met een functie die zichzelf aanroept. Talen als Haskell hebben geen for of while. In Python mag je allebei, en straks kies je zelf.
 -->
 
@@ -164,11 +167,11 @@ const stappen = [
 
 <!--
 UITLEG stap 2 en VOORDOEN, hardop denken (0:16 tot 0:22). Eén nieuw idee: een functie mag zichzelf aanroepen, en elke aanroep krijgt een eigen kader met een eigen lijst.
-Ik speel de computer, één klik per denkstap, de zinnen staan in het lesplan. Vaste vragen: "In welk kader ben ik?" en "Weet dit kader het antwoord al?"
+Ik speel de computer, één klik per denkstap, de zinnen staan in het lesplan. Ik loop de code regel voor regel na en noem de waarden van lijst hardop. Vaste vragen: "In welk kader ben ik?" en "Weet dit kader het antwoord al?"
 Klik 4 is de klik waar het om gaat: de functie is nog niet klaar en begint opnieuw, in een nieuw kader. De lijst [3, 1] is niet weg: hij ligt eronder.
 Na klik 6: drie kaders, drie vakjes lijst. Dat zijn Sam, Noor en de lege stoel.
 Voor klik 9 en 10: "Naar welk kader ga ik terug? Wat is lijst daar?" De klas rekent mee.
-Kijk wat er niet gebeurt: in geen enkel kader verandert een vakje. Elk kader krijgt zijn lijst één keer en geeft één keer iets terug.
+De klas let op de stapel kaders, en een leerling verklaart waarom het kader met [3, 1] blijft liggen. Kijk wat er niet gebeurt: in geen enkel kader verandert een vakje. Elk kader krijgt zijn lijst één keer en geeft één keer iets terug.
 -->
 
 ---
@@ -184,7 +187,7 @@ CONTROLE 1 (0:22 tot 0:24). Wisbordjes, tegelijk omhoog. Doel 1.
 Goed is B: de kaders met [5, 2], [2] en []. Het kader met de lege lijst telt mee: het geeft het eerste antwoord.
 Wie A kiest, vergeet de lege lijst: de lege stoel is ook een leerling. Wie C kiest, telt het hoofdprogramma mee. Wie D kiest, geeft de uitkomst (5 + 2) in plaats van het aantal kaders.
 Vervolgvraag, mondeling: "Wat geeft som([5, 2])?" 7.
-Minder dan 80% goed: terug naar de vorige slide, klik 4 tot en met 6, en de kaders voor som([5, 2]) samen op het bord tekenen.
+Heeft minder dan 80% het goed, ga dan terug naar de vorige slide, klik 4 tot en met 6, en teken de kaders voor som([5, 2]) samen op het bord.
 -->
 
 ---
@@ -230,7 +233,7 @@ IndexError: list index out of range
 
 <!--
 UITLEG stap 3, vervolg (0:25 tot 0:26). Eerst voorspellen, hardop: "Ik haal regel 2 en 3 weg. Wat gebeurt er bij som([3, 1])?" Veel gehoord: het blijft eeuwig doorgaan, of het geeft 4.
-Dan klikken. Mijn zinnen: "som([3, 1]) vraagt som([1]). Die vraagt som([]). Nu staat er lijst[0] bij een lege lijst. Er is geen eerste element: IndexError."
+De klas let op wat er bij de lege lijst gebeurt; een leerling verklaart de foutmelding. Dan klikken. Mijn zinnen: "som([3, 1]) vraagt som([1]). Die vraagt som([]). Nu staat er lijst[0] bij een lege lijst. Er is geen eerste element: IndexError."
 Het basisgeval is dus ook de veiligheid: het vangt de lege lijst op voor je er bij kunt.
 -->
 
@@ -259,7 +262,7 @@ RecursionError: maximum recursion depth exceeded
 
 <!--
 UITLEG stap 3, vervolg (0:26 tot 0:27). Eerst voorspellen. In regel 4 mist [1:]: de functie geeft de hele lijst door, niet de rest. De lijst wordt nooit leeg, dus het basisgeval komt nooit.
-Elke aanroep wacht op een nieuwe aanroep. De kaders stapelen zich op. Na ongeveer duizend kaders grijpt Python in: RecursionError. Het is geen eeuwige lus: elk wachtend kader kost geheugen, dat raakt op, en Python stopt zelf.
+De klas let op de lijst die niet kleiner wordt; een leerling verklaart waarom het basisgeval nooit komt. Elke aanroep wacht op een nieuwe aanroep. De kaders stapelen zich op. Na ongeveer duizend kaders grijpt Python in: RecursionError. Het is geen eeuwige lus: elk wachtend kader kost geheugen, dat raakt op, en Python stopt zelf.
 Vergelijk met de rij: als niemand de rest doorgeeft maar de hele rij, vraagt iedereen aan zichzelf en weet niemand iets.
 -->
 
@@ -283,7 +286,7 @@ CONTROLE 2 (0:27 tot 0:29). Wisbordjes, tegelijk omhoog. Doel 2.
 Goed is A: er is een basisgeval, maar [0:] geeft de hele lijst door. De lijst wordt niet kleiner, dus het basisgeval komt nooit.
 Wie B kiest, verwart dit met een ontbrekend basisgeval: dat gaf IndexError, hier is er wel een. Wie C kiest, leest wat de functie had moeten doen en ziet [0:] niet. Wie D kiest, denkt dat het basisgeval altijd wordt bereikt.
 Vervolgvraag: "Welk stukje moet anders?" [0:] wordt [1:]. Dan geeft product([2, 3]) 6.
-Minder dan 80% goed: som([3, 1]) van slide 12 nog eens op het bord, met de vraag "Wordt de lijst kleiner?"
+Heeft minder dan 80% het goed, doe dan som([3, 1]) van slide 12 nog eens op het bord en vraag: "Wordt de lijst kleiner?"
 -->
 
 ---
@@ -330,7 +333,7 @@ CONTROLE 3 (0:32 tot 0:34). Wisbordjes, tegelijk omhoog. Doel 3.
 Goed is D: de beginwaarde van de lus is het antwoord bij de lege lijst. Het product van niemand is 1, anders zou elk product 0 worden of kloppen de getallen niet.
 Wie A kiest, kopieert de 0 van de som. Dan geeft elk product 0 (werkblad opdracht 3c). Wie B kiest, gebruikt lijst[0] bij een lege lijst: dat geeft een IndexError. Wie C kiest, laat de functie niets teruggeven, en dan kan er niet mee gerekend worden.
 Vervolgvraag: "En de stap?" lijst[0] * product(lijst[1:]).
-Minder dan 80% goed: klik 1 van de vorige slide nog eens, nu met product naast som.
+Heeft minder dan 80% het goed, laat dan klik 1 van de vorige slide nog eens zien, nu met product naast som.
 -->
 
 ---
@@ -356,24 +359,32 @@ Wat geeft `aantal([7, 7, 7])`? Schrijf het getal op je wisbordje.
 BEGELEIDE INOEFENING en CONTROLE 4 (0:34 tot 0:39). Werkblad opdracht 1. Ik doe 1a op het bord: "Hoeveel elementen heeft een lege lijst? 0. Dat is het basisgeval." Wij doen 1b in tweetallen: wat telt dit kader zelf mee? Eén, het eerste element. Jij doet 1c: de tabel invullen voor aantal([7, 7, 7]), van boven naar beneden de vragen, van onder naar boven de antwoorden.
 Na de tabel op het wisbordje: het antwoord. Dan klikken: 3.
 Wie 1 schrijft, telt alleen het eerste kader. Wie 4 schrijft, telt de lege lijst mee als element. Wie 7 schrijft, telt de waarden op in plaats van de elementen.
-Minder dan 80% goed: de tabel van opdracht 1c samen afmaken op het bord en het zelfstandig werken inkorten.
+Heeft minder dan 80% het goed, maak dan de tabel van opdracht 1c samen af op het bord en kort het zelfstandig werken in.
 -->
 
 ---
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Basisroute: opdracht 2a, dan 3a en 3b
-- Verdiepingsroute: opdracht 2b, 3c en 3d
-- Opdracht 4 en verder is huiswerk
+- Basisroute: opdracht 2a, 3a, 3b
+- Verdiepingsroute: opdracht 2b, 3c, 3d
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Opdracht 4 en verder is huiswerk. Klaar? Opdracht 7. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="7" />
 
 <!--
-ZELFSTANDIG WERKEN (0:39 tot 0:46). Alleen starten als controle 3 en 4 goed gingen.
+ZELFSTANDIG WERKEN (0:39 tot 0:46). Begin pas als controle 3 en 4 goed gingen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 4 en verder is huiswerk) en klaar (opdracht 7).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Bijna alles is op papier: de computer opstarten kost al twee minuten.
 Basisroute: 2a (3 minuten) en 3a en 3b (4 minuten). Verdiepingsroute: 2b (3 minuten), 3c en 3d (4 minuten). Wat niet af is, wordt huiswerk.
-Vaste vraag aan wie vastloopt: "Teken de kaders. Welk kader is als eerste klaar?"
+Vaste vraag aan wie vastloopt: "Teken de kaders. Welk kader is als eerste klaar?" Vraag over de aanpak: "Hoe controleer je dat je tabel klopt?"
 -->
 
 ---
@@ -395,7 +406,7 @@ def dubbel_som(lijst):
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1. 0 (doel 2). 2. 10: 2 * 4 + (2 * 1 + 0) (doel 1). 3. In de lus verandert totaal; in de recursie verandert niets: elk kader krijgt zijn lijst één keer en het antwoord komt terug via return (doel 3).
-Ik sorteer de briefjes na de les op vraag 1. Wie iets anders dan 0 schrijft, ziet het basisgeval nog niet als antwoord bij de lege lijst. Die leerlingen krijgen hun briefje terug met de vraag om dubbel_som([]) hardop te beantwoorden.
+Na de les sorteer ik de briefjes op vraag 1 en noteer ik per antwoord het percentage. Wie iets anders dan 0 schrijft, ziet het basisgeval nog niet als antwoord bij de lege lijst. Die leerlingen krijgen hun briefje terug met de vraag om dubbel_som([]) hardop te beantwoorden.
 Ik beloof geen tijd in J1.5: die les gaat over een ander idee.
 -->
 

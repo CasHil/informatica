@@ -30,6 +30,7 @@ Uit F3.3. Welke vraag zakt? Schrijf de letter op je wisbordje.
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit F3.3: de drie vragen die een dilemma kleiner maken. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken.
+Tweede vraag mondeling, uit F2.2: "Waarom wil een gratis app dat jij langer blijft?" Hij verdient aan je aandacht: hoe langer je blijft, hoe meer advertenties. Ik kies de leerling met een naamstokje en wacht minstens drie seconden.
 Goed: B. Wie A kiest, verwart de vragen: of het nodig is, staat hier niet ter discussie. Wie C kiest, denkt aan minder gegevens; hier gaat het om de knop. Wie D kiest, ziet het probleem niet: haal de Nee-knop van de klas erbij.
 Brug: "Vandaag gaat het niet over gegevens maar over gedrag: een ontwerp dat je iets laat doen, denken of voelen (UX1.2). In UX1.4 leerde je misleidend ontwerp herkennen met drie vragen. Vandaag ga je oordelen en eerlijk herontwerpen: wanneer is het overtuigen en wanneer manipuleren?"
 -->
@@ -56,7 +57,7 @@ clicks: 9
 <Hardop />
 
 <!--
-ONTDEKKEN (0:04 tot 0:11). Bedien deze slide in het venster dat de klas ziet. Eén ontwerp per twee klikken: klik 1, 3, 5, 7 en 9 laten zien wat de maker hardop zegt.
+ONTDEKKEN (0:04 tot 0:11). Bedien deze slide in het venster dat de klas ziet. Zeg waarop de klas let: werkt het ontwerp nog als de maker het hardop zegt? Een leerling verklaart waarom het wel of niet meer werkt. Eén ontwerp per twee klikken: klik 1, 3, 5, 7 en 9 laten zien wat de maker hardop zegt.
 Vóór elke oneven klik: iedereen J of N op het bordje, handen tellen. Na de klik kort: "Wie had het goed?"
 1 Leerlijn, reeks van 12 dagen (de reeks is de investering uit UX1.3, hier eerlijk gebruikt). Hardop: "Ik laat zien hoeveel dagen je volhoudt." Het werkt nog. Effect: je voelt trots, je wilt doorgaan.
 2 Dommel, kleine Nee. Hardop: "Ik maak Nee klein, zodat je hem mist." Het werkt niet meer: je zoekt hem nu juist. Effect: je doet wat de maker wil zonder te kiezen.
@@ -89,14 +90,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een ontwerp toetsen met drie vragen
-- Een truc eerlijk herontwerpen
-- Zeggen wie bepaalt wat goed is
+- Beoordelen: drie toetsen en een oordeel
+- Herontwerpen: doel houden, toetsen laten slagen
+- Uitleggen: wie bepaalt wat goed is
 
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). Ze komen na de ontdekking. Doel 1: de drie toetsen en het oordeel (controle 1, 2 en 3). Doel 2: herontwerpen en verantwoorden (controle 4). Doel 3: wie bepaalt wat goed is voor de gebruiker, met een ethische lens uit F3.3 (controle 5).
+DOELEN (0:12 tot 0:13). Ze komen na de ontdekking. De slide toont per doel het werkwoord en het criterium. Doel 1: de drie toetsen en het oordeel (controle 1, 2 en 3). Doel 2: herontwerpen en verantwoorden (controle 4). Doel 3: wie bepaalt wat goed is voor de gebruiker, met een ethische lens uit F3.3 (controle 5).
 Waarom dit ertoe doet: wie later apps bouwt, kiest elke dag knoppen en volgordes. Je moet kunnen uitleggen waarom jouw keuze de gebruiker helpt en niet gebruikt. Dat vraagt eindterm P2 van ontwerpers.
 -->
 
@@ -291,16 +292,24 @@ Minder dan 80% goed: slide 15 opnieuw, met de vraag "wie heeft besloten dat jij 
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Opdracht 2c nog niet klaar? Maak die af
 - Basis: opdracht 3a, 3b, 3c en 4
 - Verdieping: opdracht 3b, 3c en 5
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+2c niet af? Eerst afmaken. Klaar? Opdracht 6.
+
+</div>
 
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:38 tot 0:47). Alleen starten als controle 3 en 4 goed gingen. Anders eerst opdracht 2c klassikaal en het zelfstandig werken inkorten. Geen computer nodig; pen en werkblad.
+ZELFSTANDIG WERKEN (0:38 tot 0:47). Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, doe dan eerst opdracht 2c klassikaal en kort het zelfstandig werken in. Geen computer nodig; pen en werkblad.
+Ik zeg de zes punten: wat (de route; eerst 2c afmaken), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6 alvast beginnen). Wie bij een controle onder de balk zat, werkt eerst met mij aan opdracht 2c.
 Basis: lezen 1 minuut, 3a 1, 3b 2, 3c 2, opdracht 4 3 minuten = 9. Verdieping: lezen 1, 3b 2, 3c 2, opdracht 5a en 5b 4 minuten = 9. Rest en opdracht 6 zijn huiswerk (basis ongeveer 8 minuten, verdieping ongeveer 12).
-Ik loop rond en begin bij wie bij controle 3 of 4 twijfelde. Bij verdieping vraag ik: "Welke lens geeft het andere antwoord?"
+Ik loop rond en begin bij wie bij controle 3 of 4 twijfelde. Bij basis vraag ik: "Hoe controleer je dat je herontwerp geen nieuwe truc is?" Bij verdieping vraag ik: "Welke lens geeft het andere antwoord?"
 -->
 
 ---
@@ -317,7 +326,7 @@ Spaarpot verstopt "Account verwijderen" achter vijf menu's. Bij elke stap staat:
 <!--
 EXIT-TICKET (0:47 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Het ontwerp bij vraag 1 (verzonnen app Spaarpot): "Account verwijderen" staat verstopt achter vijf menu's, en bij elke stap vraagt de app "Weet je het zeker? Je verliest je spaardoelen." Volledige vragen: 1 Toets dit met de drie toetsen en geef het oordeel (doel 1). 2 Herontwerp het in één zin, zo dat de maker het doel (gebruikers houden) bijna houdt en de toetsen slagen (doel 2). 3 Dommel Slot staat standaard aan, voor eigen bestwil. Wie bepaalt wat goed is voor jou? Gebruik een lens uit F3.3 (doel 3). 4 Wat snap je nog niet helemaal?
 Antwoorden: 1 hardop zakt (rekent erop dat je opgeeft), mijn doel zakt (jij wilde weg), uitweg zakt (vijf menu's), dus manipuleren. 2 bijvoorbeeld "Account verwijderen staat bij Instellingen, één bevestiging met wat je verliest." 3 de maker bepaalt het doel in jouw plaats; een lens met een reden, bijvoorbeeld rechten: jij beslist over je telefoon.
-Ik sorteer de briefjes na de les op vraag 2: zit er een eerlijke zin bij zonder nieuwe truc?
+Na de les noteer ik per antwoord het percentage. Bij vraag 2 kijk ik of de zin een eerlijke zin is zonder nieuwe truc.
 -->
 
 ---

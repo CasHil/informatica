@@ -18,13 +18,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. de gevoeligheid van een model voor één instelling uitrekenen: instelling 10% veranderen, het model opnieuw draaien en het verschil in uitkomst uitdrukken in procenten;
-2. instellingen op volgorde van invloed zetten en uitleggen dat die volgorde afhangt van het moment waarop je kijkt;
-3. een uitkomst opschrijven als bereik ("tussen 525 en 775") als een instelling onzeker is.
+1. de gevoeligheid van een model voor één instelling **uitrekenen** (toepassen): instelling 10% veranderen, het model opnieuw draaien en het verschil in uitkomst uitdrukken in procenten. Je laat het zien door het percentage uit te rekenen (controle 1 en exit-ticket vraag 1);
+2. **aanwijzen** welke instelling op een gegeven moment het gevoeligst is (toepassen), want die volgorde hangt af van het moment waarop je kijkt. Je laat het zien door de instelling te kiezen die op dat moment het meest telt (controle 2 en 3 en exit-ticket vraag 2);
+3. een uitkomst als bereik **opschrijven** (toepassen), zoals "tussen 525 en 775", als een instelling onzeker is. Je laat het zien door het model met de laagste en de hoogste waarde te draaien en beide uitkomsten te noemen (controle 4 en exit-ticket vraag 3).
 
 Waarom dit ertoe doet: een model rekent met getallen die iemand heeft gemeten of geschat. Wie weet welk getal er echt toe doet, weet waar nauwkeurig meten loont en hoe zeker een voorspelling is. Zo gebruiken wetenschappers modellen.
 
-De doelen komen op slide 6, na de ontdekking. De leerlingen zien eerst zelf dat niet elke 10% even zwaar telt.
+De doelen komen op slide 6, na de ontdekking. De leerlingen zien eerst zelf dat niet elke 10% even zwaar telt. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -41,7 +41,9 @@ De doelen komen op slide 6, na de ontdekking. De leerlingen zien eerst zelf dat 
 | 0:34 | Zelfstandig werken | 17 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:46 | Afsluiting | 18, 19 | Exit-ticket | Vult briefje in |
 
-De tijden tellen op tot 50 minuten: 3 + 8 + 1 + 5 + 3 + 4 + 4 + 6 + 12 + 4 = 50.
+Totale tijd: 3 + 8 + 1 + 5 + 3 + 4 + 4 + 6 + 12 + 4 = 50.
+
+Het langste stuk uitleg achter elkaar is het voordoen op slide 7: 5 minuten, waarin de klas de drie stappen zelf zegt.
 
 Loopt de les uit: sla slide 11 (de gok voor dag 30) over en laat leerlingen dag 30 zelf ontdekken in werkblad opdracht 2; kort het zelfstandig werken in tot opdracht 2 alleen. Controle 4 en het exit-ticket sla ik nooit over.
 
@@ -54,6 +56,7 @@ Loopt de les uit: sla slide 11 (de gok voor dag 30) over en laat leerlingen dag 
 - Wie B (22,5) kiest, telt twee dagen: de leerling is een ronde kwijt.
 - Wie D (25) kiest, telt drie keer 5 erbij: `n` zelf in de som is niet gezien.
 - Vervolgvraag, mondeling: "Wat is de groei per dag?" 50% van wat er al is.
+- Tweede ophaalvraag, mondeling, uit C4.3: "Is `0.1 + 0.2 == 0.3` in Python waar?" Nee, kommagetallen zijn benaderingen. Ik kies de leerling met een naamstokje en laat een tweede leerling het antwoord herhalen. Ik heb dat straks nodig bij `round(pct, 1)`: we ronden de percentages af.
 
 ## Uitleg in kleine stappen
 
@@ -65,11 +68,15 @@ Loopt de les uit: sla slide 11 (de gok voor dag 30) over en laat leerlingen dag 
 | 3 | 11, 12 | De volgorde hangt af van het moment: dag 12 anders dan dag 30 | Geen reden waarom (het meer zit vol) |
 | 4 | 14 | Een onzekere instelling geeft een bereik, door het model twee keer te draaien | Geen statistiek, geen standaardafwijking |
 
+**Verbinding:** na klik 4 van slide 7 laat ik zien dat dit dezelfde 18,2 is als de balk van de groei op slide 4: van weergave naar weergave, de grafiek en de code.
+
 **Ontdekken (slide 3, 4 en 5, 8 minuten).**
 
 1. Slide 3 (3 minuten). Ik laat het model lezen. "Het meer groeit per dag een deel van wat er is, en dat deel wordt kleiner als het meer voller raakt." Dan de vraag. Iedereen kiest A, B of C. Ik tel de stemmen op het bord.
 2. Slide 4 (5 minuten). Klik 1: start +10% geeft 4,3%. Klik 2: groei +10% geeft 18,2%. Klik 3: maximum +10% geeft 5,1%. Klik 4: de volgorde. Voor elke klik laat ik twee leerlingen een percentage noemen.
 3. Slide 5 (0,5 minuut). De naam: gevoeligheid.
+
+Bij slide 4 voorspelt de klas eerst het percentage. Ik zeg waarop ze let: welke balk het hoogst is. Een leerling verklaart waarom start maar 4,3% geeft.
 
 Ik zeg tot slide 5 niets over gevoeligheid. Vragen die helpen: "Waarom is het antwoord bij start niet ook 10% hoger?" en "Wat valt je op bij de groei?" (de uitkomst verandert méér dan de fout van 10%).
 
@@ -84,13 +91,15 @@ Ik zeg tot slide 5 niets over gevoeligheid. Vragen die helpen: "Waarom is het an
 | 3 | "Hoeveel meer is het? Het verschil delen door de basis, keer 100. Door de basis, want ik wil weten hoeveel het verandert ten opzichte van waar ik begon." |
 | 4 | "Af op één decimaal: 18,2. Groei 10% hoger geeft 18,2% meer algen." |
 
+Ik loop de code regel voor regel na en zeg de waarden hardop (656, 775, 18,2). Wie afhaakt, ziet eerst de balk van slide 4 terug: ik laat zien welk getal waar vandaan komt, en ga dan een klik terug.
+
 Na klik 4 laat ik de klas de drie stappen zelf zeggen: verander één ding, draai opnieuw, deel het verschil door de basis. Daarna slide 8 (controle 1).
 
 **Slide 9, 1 minuut.** Ik lees de drie percentages hardop op volgorde en zeg: "groei staat bovenaan. Daar telt een fout het zwaarst, dus daar meet ik het nauwkeurigst. Start staat onderaan: daar mag ik slordiger zijn."
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Iedereen antwoordt tegelijk op een wisbordje en ik ga pas verder als ongeveer 80% het goed heeft.
+Vijf controlemomenten. Iedereen antwoordt tegelijk op een wisbordje en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -113,17 +122,28 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 17, 12 minuten.** Alleen starten als controle 4 en 5 goed gingen. Anders eerst opdracht 1c klassikaal en de tijd inkorten.
+**Slide 17, 12 minuten.** Begin pas als controle 4 en 5 goed gingen. Anders doe ik eerst opdracht 1c klassikaal en kort ik de tijd in.
 
-| Opdracht | Inhoud | Basis | Verdieping | Minuten |
+De instructie telt mee in de twaalf minuten en staat ook op de slide:
+
+- Wat: basis opdracht 2 en 3; verdieping opdracht 2, 4 en het begin van 5.
+- Hoe: opdracht 2 in een tweetal dat ik heb samengesteld, met een bestuurder die typt en hardop zegt wat hij doet en een navigator die meedenkt en op fouten let (ze wisselen na drie minuten); de rest alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: twaalf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Opdracht 6 en wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 6.
+
+| Opdracht | Soort | Inhoud | Basis | Verdieping | Minuten |
 | --- | --- | --- | --- | --- |
-| 2 | Python: dag 5, 12 en 30 vergelijken | in de les | in de les | 2 opstarten plus 5 |
-| 3 | Een uitkomst als bereik opschrijven | in de les | overslaan | 4 |
-| 4 | Is 10% overal even gevoelig? (1%, 10%, 50%) | extra | in de les | 5 |
-| 5 | Twee instellingen tegelijk veranderen | niet | in de les (begin) | 4 |
-| 6 | Een model dat elke fout uitvergroot | huiswerk | huiswerk | 15 |
+| 2 | vastzetting | Python: dag 5, 12 en 30 vergelijken | in de les | in de les | 2 opstarten plus 5 |
+| 3 | verdieping | Een uitkomst als bereik opschrijven | in de les | overslaan | 4 |
+| 4 | verdieping | Is 10% overal even gevoelig? (1%, 10%, 50%) | extra | in de les | 5 |
+| 5 | verdieping | Twee instellingen tegelijk veranderen | niet | in de les (begin) | 4 |
+| 6 | synthese | Een model dat elke fout uitvergroot | huiswerk | huiswerk | 15 |
 
 Basisroute in de les: opdracht 2 en 3, samen 2 + 5 + 4 = 11 minuten, met een minuut speling. Verdiepingsroute: opdracht 2, 4 en het begin van 5, samen 2 + 5 + 5 + 4 = 16 minuten, dus opdracht 5 maakt de leerling thuis af.
+
+Wie bij controle 4 of 5 onder de balk bleef, werkt de eerste minuten met mij aan opdracht 1c en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 vraag ik "Hoe controleer je dat?" en bij 3 "Wat is je volgende stap?".
 
 Huiswerk: basis circa 15 minuten (opdracht 6), verdieping circa 25 minuten (opdracht 5 afmaken en opdracht 6). Alleen opdracht 6 vraagt een computer.
 
@@ -135,7 +155,7 @@ Huiswerk: basis circa 15 minuten (opdracht 6), verdieping circa 25 minuten (opdr
 2. Welke instelling is op dag 30 het gevoeligst? (doel 2, antwoord: maximum)
 3. Groei ligt tussen 0,4 en 0,6. Wat schrijf je op? (doel 3, antwoord: draai het model met 0,4 en 0,6 en schrijf "tussen 399 en 870 algen na 12 dagen")
 
-Na de les sorteer ik de briefjes op vraag 3. De meeste fouten zijn hier een enkel getal in plaats van een bereik.
+Na de les noteer ik per antwoord het percentage. Vraag 1: 12% … %, 11% … % (gedeeld door de nieuwe uitkomst), 6 … %, anders … %. Vraag 2: maximum … %, groei … %, anders … %. Vraag 3: bereik … %, een enkel getal … %, anders … %. De meeste fouten zijn hier een enkel getal in plaats van een bereik. Is minder dan 80% goed bij vraag 3, dan laat ik aan het begin van de volgende les met deze klas een model twee keer draaien en schrijft de klas de uitkomst als bereik op.
 
 ## Differentiatie havo/vwo
 
@@ -147,19 +167,25 @@ Deze les is alleen voor vwo; havo slaat hem over. Binnen vwo twee routes:
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| 10% fout in een instelling geeft 10% fout in uitkomst | Gokt 10% bij elke klik op slide 4 | Slide 4: 4,3%, 18,2% en 5,1% naast elkaar |
-| De gevoeligste instelling is dat altijd | Antwoord B bij controle 3 | Slide 12: op dag 30 telt alleen het maximum |
-| Het verschil delen door de nieuwe uitkomst | Antwoord D bij controle 1 | Eerst de basis noemen: "ten opzichte van waar ik begon" |
-| Eén getal is het antwoord | Antwoord B bij controle 4, en een enkel getal bij exit-vraag 3 | Slide 14: de band |
-| Een min-teken betekent minder gevoelig | Rangorde op teken in plaats van grootte | "Groei 10% lager geeft 19,9% minder: even gevoelig" (opdracht 1c) |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Gevoeligheid | gevoeligheid | Hoeveel procent de uitkomst verandert als je één instelling 10% verandert | Groei 10% hoger geeft 18,2% meer algen | Het verschil in algen zelf (+119) |
+| Basis | basis | De uitkomst met de gemeten waarden, waarmee je vergelijkt | 656 algen na 12 dagen | De uitkomst na een verandering |
+| Bereik | bereik | De laagste en hoogste uitkomst als een instelling onzeker is | Tussen 525 en 775 algen | De beste schatting (656) |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| 10% fout in een instelling geeft 10% fout in de uitkomst | Gokt 10% bij elke klik op slide 4 | Voor elke klik twee leerlingen een percentage laten noemen (slide 4) | Slide 4: 4,3%, 18,2% en 5,1% naast elkaar | Hypothese |
+| De gevoeligste instelling is dat altijd | Antwoord B bij controle 3 | Slide 11 eerst laten voorspellen: welke instelling telt na 30 dagen? | Slide 12: op dag 30 telt alleen het maximum | Hypothese |
+| Het verschil delen door de nieuwe uitkomst | Antwoord D bij controle 1 | Bij slide 7, klik 3 zeggen: "ten opzichte van waar ik begon" | Eerst de basis noemen: "ten opzichte van waar ik begon" | Hypothese |
+| Eén getal is het antwoord | Antwoord B bij controle 4, en een enkel getal bij exit-vraag 3 | Bij slide 14 zeggen: "Een uitkomst zonder bereik doet alsof je meer weet dan je weet" | Slide 14: het bereik | Hypothese |
+| Een min-teken betekent minder gevoelig | Rangorde op teken in plaats van grootte (opdracht 1c) | Bij slide 9 zeggen dat de grootte telt en het teken de richting is | "Groei 10% lager geeft 19,9% minder: even gevoelig" (opdracht 1c) | Hypothese |
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- R1.5` vanuit `tooling/projects/informatica`). Onderdelen: `Gevoeligheid.vue` (grafiek en balken met percentages) en `Band.vue` (de band van uitkomsten), beide in `components/`, en de gedeelde `<Keuze>`, `<CodeSpoor>` en `<Timer>`.
+- Deck: `slides.md` in deze map (`npm run les -- R1.5` vanuit `tooling/projects/informatica`). Onderdelen: `Gevoeligheid.vue` (grafiek en balken met percentages) en `Band.vue` (het bereik van uitkomsten), beide in `components/`, en de gedeelde `<Keuze>`, `<CodeSpoor>` en `<Timer>`.
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Wisbordjes en stiften, briefjes voor het exit-ticket. De wisbordjes dienen de controlemomenten 1 tot en met 5 (alle drie de doelen).
 - Computers met Python 3.11 of nieuwer voor opdracht 2, 4, 5 en 6 (Thonny als voorbeeld). De code in de les werkt op elke Python 3 en toont geen foutmeldingen.
 - Alle getallen op slides en in de antwoorden zijn met `python3` nagerekend. Slide 4 en 12 rekenen in JavaScript hetzelfde model door, met dezelfde komma-getallen (dubbele precisie), en geven dezelfde uitkomsten.
 - Het algenmodel is verzonnen en geen meting van een echt meer.

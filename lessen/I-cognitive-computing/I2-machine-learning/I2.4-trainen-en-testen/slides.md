@@ -32,6 +32,7 @@ VOORKENNIS (0:00 tot 0:04). Ophalen uit I2.3: 9 knoppen met elk 7 waarden zijn 7
 Iedereen schrijft een letter op het wisbordje, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: A. Wie B of C kiest, zoekt het probleem in het netwerk of de fout, niet in het aantal. Wie D kiest, denkt dat een knop maar één waarde heeft.
 Vraag mondeling: "Een echt netwerk heeft miljoenen knoppen. Hoeveel standen?" Meer dan er atomen in het heelal zijn: alles proberen is onmogelijk. Dat is het probleem van het eerste deel van vandaag. Het tweede deel: hoe weet je dat een getraind model ook echt goed is?
+Mondelinge vraag uit een eerdere unit (D1.8): "Welke getallen geeft `range(3)`?" Goed: 0, 1 en 2. Naamstokje, minstens drie seconden wachten, een tweede leerling herhaalt het antwoord in eigen woorden. Zeg erbij: "Zo'n range zie je straks terug in de trainingslus."
 -->
 
 ---
@@ -60,6 +61,7 @@ ONTDEKKEN (0:05 tot 0:11). Eén klik per stap, de klas voorspelt steeds eerst.
 Klik 1: Noors lijn. Gemiddelde fout per leerling 0,3. "Dat kennen jullie van I2.2."
 Klik 2: Daans onthouder, de trapjes. Hij zit er op alle acht precies op: fout 0,0. Vraag aan de klas: "Wie wint, Noor of Daan?" Laat ze kiezen. De meesten zeggen Daan.
 Stop voor klik 3. Wisbordje: "Wie voorspelt de vier NIEUWE leerlingen straks het best: N of D?" Iedereen schrijft, steekt op. Ik turf op het bord.
+De klas let op de lengte van de streepjes per model. Een leerling verklaart straks waarom Daan verliest.
 Klik 3: vier nieuwe leerlingen (open cirkels), nooit eerder gezien.
 Klik 4: wat zeggen de modellen? De groene streepjes zijn de fout van Noor, de grijze gestippelde die van Daan.
 Klik 5: Noor 0,6, Daan 1,6. Daan wint op de leerlingen die hij kende, verliest op nieuwe leerlingen. Even laten bezinken. Vraag: "Waarom?" Laat twee leerlingen antwoorden: Daan heeft alles onthouden, ook het toeval in elk cijfer.
@@ -86,14 +88,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen waarom je op nieuwe voorbeelden test
-- Overfitten herkennen en iets eraan doen
-- Een trainingslus lezen en uitleggen
+- Uitleggen: waarom je op nieuwe voorbeelden test
+- Herkennen: overfitten in training- en testfout
+- Beschrijven: wat een trainingsronde doet
 
 </Stagger>
 
 <!--
 DOELEN (0:13 tot 0:14). De doelen komen bewust na de ontdekking: de klas heeft net zelf gezien dat Daan misgaat.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: elk systeem dat leert kan zo misgaan, van een foto-herkenner tot een taalmodel. Wie dit snapt, kan beoordelen of je een uitkomst kunt vertrouwen. En: de trainingslus is hoe de knoppen van echte netwerken worden gezet.
 -->
 
@@ -178,7 +181,7 @@ clicks: 6
 <LeerCurve />
 
 <!--
-UITLEG stap 3 (0:21 tot 0:25). Eén nieuw idee: te weinig voorbeelden kan ook overfitten. Eerst voorspellen: "De lijn leert van steeds meer voorbeelden. Wat doet de fout op bekende voorbeelden? En op nieuwe?" Laat ze gokken.
+UITLEG stap 3 (0:21 tot 0:25). Eén nieuw idee: te weinig voorbeelden kan ook overfitten. Eerst voorspellen: "De lijn leert van steeds meer voorbeelden. Wat doet de fout op bekende voorbeelden? En op nieuwe?" Laat ze gokken. De klas let op de afstand tussen de twee lijnen; een leerling verklaart waarom die kleiner wordt.
 Elke klik een groter aantal. Klik 1: 2 voorbeelden. "Twee punten: één lijn gaat er precies doorheen: fout 0,03 op de bekende, maar 1,41 op nieuwe." Klik 2 en 3: 4 en 8 voorbeelden: de kloof krimpt. Klik 4 tot 6: 16, 32 en 64: de twee lijnen komen samen bij 0,33.
 Dat laatste getal is de ruis in de cijfers: elk cijfer heeft toevallige afwijking van ongeveer plus of min 1. Niemand kan beter voorspellen dan die ruis: dat is de bodem.
 De getallen zijn gemiddelden over 30 keer trainen met andere voorbeelden (werkblad opdracht 6, met Python, laat het zelf zien).
@@ -232,7 +235,7 @@ clicks: 10
 <TrainSpoor />
 
 <!--
-UITLEG stap 4 (0:31 tot 0:35). Eén nieuw idee: een trainingsronde. Los van I2.3: "Alle knopstanden proberen kan niet. Wat dan?" Laat ze eerst zelf bedenken: een beetje draaien en kijken of het beter wordt.
+UITLEG stap 4 (0:31 tot 0:35). Eén nieuw idee: een trainingsronde. Los van I2.3: "Alle knopstanden proberen kan niet. Wat dan?" Laat ze eerst zelf bedenken: een beetje draaien en kijken of het beter wordt. De klas let op het getal van de fout; een leerling verklaart waarom ronde 1 wordt weggegooid.
 Klik 1 (ronde 1): de proeflijn (gestippeld) is slechter: fout 314,99 tegen 299,0. Weggooien, de oude stand blijft.
 Klik 2 (ronde 2): 287,57 is kleiner dan 299,0. Houden: dit is de nieuwe stand.
 Klik 3 en 4: weer weggooien, dan houden.
@@ -278,6 +281,7 @@ for ronde in range(200):
 
 <!--
 UITLEG (0:36 tot 0:37). Geen nieuw idee, dezelfde stappen in code. De functie fout(a, b) is die van I2.2.
+Ik loop de code regel voor regel na en zeg de waarden hardop: in ronde 1 is nieuw_a gelijk aan 0 plus −0,073, dus −0,073, en nieuw_b is 0 plus 0,208. De fout daarvan is 314,99, en dat is niet kleiner dan 299,0: de if klopt niet, a en b blijven 0. Haakt iemand af, dan ga ik terug naar de rondes van slide 14.
 Klik 1: de beginstand en de beste fout tot nu toe. Klik 2: random.uniform(-0.1, 0.1) geeft een toevallig kommagetal tussen min 0,1 en 0,1: een klein duwtje aan a. Hetzelfde voor b met een iets grotere stap. Klik 3: is de proef beter? Dan wordt de proef de nieuwe stand.
 Zonder random.seed(1) geeft elke run andere getallen; de uitkomst na 200 rondes is wel steeds ongeveer a = 0,7 en b = 2,7.
 -->
@@ -303,13 +307,21 @@ Minder dan 80% goed: de regel nog eens uitspreken: "a plus een klein toevallig g
 
 - Havo: opdracht 1, dan 3
 - Vwo: opdracht 4, dan 5
-- Klaar? Opdracht 6 met Python
+- Alleen. Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Alleen starten als controle 4 en 5 goed gingen. Anders eerst opdracht 2 klassikaal nakijken.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Wie bij een controle fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 6 (Python) heeft een computer nodig en is huiswerk, tenzij iemand snel klaar is.
 -->
 
@@ -324,7 +336,7 @@ Opdracht 6 (Python) heeft een computer nodig en is huiswerk, tenzij iemand snel 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1. Anders weet je alleen hoe goed het model is op wat het al kent (open boek-toets): je meet niet of het ook werkt op nieuw materiaal (doel 1). 2. Overfitten: het model heeft de trainingsdata uit het hoofd geleerd. Je verzamelt meer (en gevarieerdere) voorbeelden of kiest een eenvoudiger model (doel 2). 3. De proef wordt weggegooid, de oude stand blijft (doel 3).
-Ik sorteer de briefjes na de les op vraag 2. Wie alleen "meer data" of alleen "simpeler" noemt, heeft één goed antwoord; wie "nog beter trainen" zegt, begrijpt het probleem nog niet.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik I2.5 met één rekenvoorbeeld van overfitten (training 0,0, test 2,0). Ik sorteer de briefjes op vraag 2. Wie alleen "meer data" of alleen "simpeler" noemt, heeft één goed antwoord; wie "nog beter trainen" zegt, begrijpt het probleem nog niet.
 -->
 
 ---
@@ -336,5 +348,5 @@ layout: end
 Volgende les: taalmodellen
 
 <!--
-AFSLUITING (0:49). Vooruitblik op I2.5: hoe voorspelt een taalmodel het volgende woord? Ook dat is een model met knoppen dat getraind en getest wordt, op heel veel tekst.
+AFSLUITING (0:49). Vooruitblik op I2.5: hoe voorspelt een taalmodel het volgende woord? Ook dat is een model met knoppen dat getraind wordt, op heel veel tekst.
 -->

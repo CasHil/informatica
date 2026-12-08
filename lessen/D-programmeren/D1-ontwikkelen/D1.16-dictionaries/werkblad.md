@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Dit heb je nodig
 
 - Een **dictionary** bewaart **paren**. Elk paar is een **sleutel** met de **waarde** die erbij hoort.
@@ -33,7 +35,7 @@ De kantine houdt bij hoeveel er van elk product is.
 voorraad = {"appel": 12, "banaan": 7, "koek": 20}
 ```
 
-**a.** Deze twee regels worden uitgevoerd. Dit doen we samen.
+**a.** (traceren) Deze twee regels worden uitgevoerd. Dit doen we samen.
 
 ```python
 print(voorraad["banaan"])
@@ -44,7 +46,7 @@ Uitvoer: ..............
 
 De dictionary is nu: ............................................................
 
-**b.** Daarna komen deze twee regels. In tweetallen.
+**b.** (traceren) Daarna komen deze twee regels. In tweetallen.
 
 ```python
 voorraad["wrap"] = 5
@@ -53,7 +55,7 @@ voorraad["appel"] = voorraad["appel"] - 1
 
 De dictionary is nu: ............................................................
 
-**c.** Daarna komen deze regels. Alleen.
+**c.** (traceren) Daarna komen deze regels. Alleen.
 
 ```python
 if "peer" in voorraad:
@@ -75,13 +77,13 @@ hoofdsteden = {"Nederland": "Amsterdam", "België": "Brussel", "Frankrijk": "Par
 
 Schrijf bij elk stukje code op wat er op het scherm komt. Elk stukje begint met de dictionary hierboven.
 
-**a.**
+**a.** (traceren)
 
 ```python
 print(hoofdsteden["België"])
 ```
 
-**b.**
+**b.** (traceren)
 
 ```python
 hoofdsteden["Spanje"] = "Sevilla"
@@ -91,13 +93,13 @@ print(hoofdsteden["Spanje"])
 
 Hoeveel paren heeft de dictionary daarna?
 
-**c.**
+**c.** (traceren)
 
 ```python
 print(hoofdsteden["belgië"])
 ```
 
-**d.**
+**d.** (traceren)
 
 ```python
 if "Parijs" in hoofdsteden:
@@ -106,13 +108,13 @@ else:
     print("nee")
 ```
 
-**e.**
+**e.** (traceren)
 
 ```python
 print(hoofdsteden[0])
 ```
 
-**f.** Bij c en e gaat het mis. Leg bij allebei in één zin uit waarom.
+**f.** (uitleggen) Bij c en e gaat het mis. Leg bij allebei in één zin uit waarom.
 
 ## Opdracht 3: de kantine (havo en vwo)
 
@@ -123,11 +125,11 @@ prijzen = {"cola": 2.5, "thee": 2.0, "tosti": 3.5}
 keuze = input("Wat wil je bestellen? ")
 ```
 
-**a.** Maak het programma af. Staat de keuze op de kaart, dan print het programma de prijs, bijvoorbeeld `Dat kost 3.5 euro`. Staat de keuze er niet op, dan print het `Dat hebben we niet`. Test met `tosti` en met `pizza`.
+**a.** (schrijven) Maak het programma af. Staat de keuze op de kaart, dan print het programma de prijs, bijvoorbeeld `Dat kost 3.5 euro`. Staat de keuze er niet op, dan print het `Dat hebben we niet`. Test met `tosti` en met `pizza`.
 
-**b.** De kantine verkoopt voortaan ook soep voor 3.0 euro, en de tosti wordt 4.0 euro. Regel dat met twee nieuwe regels direct onder regel 1. Verander regel 1 zelf niet. Test met `soep` en met `tosti`.
+**b.** (schrijven) De kantine verkoopt voortaan ook soep voor 3.0 euro, en de tosti wordt 4.0 euro. Regel dat met twee nieuwe regels direct onder regel 1. Verander regel 1 zelf niet. Test met `soep` en met `tosti`.
 
-**c.** (havo: huiswerk) Breid het programma uit.
+**c.** (schrijven, havo: huiswerk) Breid het programma uit.
 
 1. Vraag ook hoeveel de klant er wil, en print het totaal. Drie tosti's kosten 12.0 euro.
 2. Typ als bestelling `Cola`, met een hoofdletter. Wat gebeurt er, en waarom?
@@ -149,9 +151,9 @@ Kies bij elke situatie: een lijst of een dictionary?
 
 **f.** De voorraad van elk product in een winkel.
 
-**g.** Leg in één of twee zinnen uit hoe je kiest tussen een lijst en een dictionary.
+**g.** (uitleggen) Leg in één of twee zinnen uit hoe je kiest tussen een lijst en een dictionary.
 
-**h.** Schrijf situatie d op als dictionary in Python, voor drie spelers. Schrijf daaronder de regel die één speler een doelpunt erbij geeft.
+**h.** (schrijven) Schrijf situatie d op als dictionary in Python, voor drie spelers. Schrijf daaronder de regel die één speler een doelpunt erbij geeft.
 
 ## Opdracht 5: tellen met een dictionary (vwo)
 
@@ -170,7 +172,7 @@ print(telling)
 
 Regel 2 maakt een lege dictionary: accolades met niets ertussen.
 
-**a.** Speel de computer. Vul in hoe `telling` eruitziet na elke ronde van de lus.
+**a.** (traceren) Speel de computer. Vul in hoe `telling` eruitziet na elke ronde van de lus.
 
 | ronde | `stem` | sleutel bestaat al? | `telling` na deze ronde |
 | --- | --- | --- | --- |
@@ -181,9 +183,9 @@ Regel 2 maakt een lege dictionary: accolades met niets ertussen.
 | 5 | | | |
 | 6 | | | |
 
-**b.** Typ het programma over en controleer je tabel. Voeg daarna twee stemmen toe aan de lijst, waarvan één voor iets nieuws. Hoef je de rest van het programma aan te passen?
+**b.** (schrijven) Typ het programma over en controleer je tabel. Voeg daarna twee stemmen toe aan de lijst, waarvan één voor iets nieuws. Hoef je de rest van het programma aan te passen?
 
-**c.** (huiswerk) Een klasgenoot vindt de `if` en `else` overbodig en schrijft in de lus alleen:
+**c.** (uitleggen, huiswerk) Een klasgenoot vindt de `if` en `else` overbodig en schrijft in de lus alleen:
 
 ```python
     telling[stem] = telling[stem] + 1
@@ -201,17 +203,17 @@ for naam in cijfers:
     print(naam, cijfers[naam])
 ```
 
-**a.** Voorspel de uitvoer. Typ het programma daarna over en controleer.
+**a.** (traceren) Voorspel de uitvoer. Typ het programma daarna over en controleer.
 
-**b.** Laat het programma het gemiddelde cijfer uitrekenen en printen. Gebruik een totaal, zoals in D1.8. `len(cijfers)` geeft het aantal paren.
+**b.** (schrijven) Laat het programma het gemiddelde cijfer uitrekenen en printen. Gebruik een totaal, zoals in D1.8. `len(cijfers)` geeft het aantal paren.
 
-**c.** Laat het programma de naam printen van de leerling met het hoogste cijfer. Tip: houd twee vakjes bij, `hoogste` en `beste`, en pas ze in de lus aan als je een hoger cijfer tegenkomt. In D1.14 begon je met het eerste element. Een dictionary heeft geen index 0. Begin hier met `hoogste = 0` en `beste = ""`: dat kan, want een cijfer is nooit lager dan 0.
+**c.** (schrijven) Laat het programma de naam printen van de leerling met het hoogste cijfer. Tip: houd twee vakjes bij, `hoogste` en `beste`, en pas ze in de lus aan als je een hoger cijfer tegenkomt. In D1.14 begon je met het eerste element. Een dictionary heeft geen index 0. Begin hier met `hoogste = 0` en `beste = ""`: dat kan, want een cijfer is nooit lager dan 0.
 
-**d.** Je zoekt het cijfer van Daan. Waarom heb je daar geen lus voor nodig?
+**d.** (uitleggen) Je zoekt het cijfer van Daan. Waarom heb je daar geen lus voor nodig?
 
 ## Opdracht 7: extra
 
-Maak een overhoorprogramma.
+Maak een overhoorprogramma. (schrijven)
 
 ```python
 woorden = {"hond": "dog", "kat": "cat", "vis": "fish"}

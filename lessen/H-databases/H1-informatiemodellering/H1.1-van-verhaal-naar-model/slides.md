@@ -29,7 +29,22 @@ clicks: 1
 <!--
 VOORKENNIS (0:00 tot 0:04). Ophalen uit C5.1. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: B. Wie A kiest, verwart de sleutel van de tabel zelf (cijfer_id) met de kolom die naar een andere tabel wijst. Wie C kiest, leest de kolomnaam niet. Wie D ziet geen verband met een andere tabel.
-Zeg erna: "In C5 stonden de tabellen er al. Iemand heeft ze eerst moeten bedenken. Vandaag doen we dat werk, en we beginnen bij een verhaal."
+Zeg erna: "In C5 stonden de tabellen er al. Iemand heeft ze eerst moeten bedenken. Vandaag doen we dat werk, en we beginnen bij een verhaal." Verbinding: de verwijzing leerling_id uit C5 begint hier als een verband in een verhaal.
+Tweede vraag, mondeling, uit C2.1: "Een school bewaart gegevens van leerlingen. Noem één gegeven, en zeg bij welk ding het hoort." Een gegeven zoals het geboortejaar hoort bij het ding leerling. Ik wacht minstens drie seconden, kies een leerling met een naamstokje en laat een tweede leerling het antwoord in eigen woorden herhalen. Wie het gegeven zelf als ding noemt, haalt ding en gegeven nog door elkaar.
+-->
+
+---
+
+# Zes lessen: van verhaal tot database
+
+- Les 1, 2: model bedenken en tekenen
+- Les 3: model in tabellen zetten
+- Les 4: dubbele gegevens voorkomen
+- Les 5, 6: SQL bouwen, regels bewaken
+
+<!--
+OVERZICHT (0:03 tot 0:04). Eerste les van de unit, dus eerst de lijn van het geheel.
+Ik zeg: "Aan het eind van deze zes lessen kun je een situatie omzetten in een model en een echte database bouwen. Het model komt eerst, want de tabellen volgen eruit." Vandaag is dat de eerste stap: entiteiten, attributen en verbanden. Ik kondig niets aan dat niet in de lessen van deze unit staat.
 -->
 
 ---
@@ -78,8 +93,8 @@ const stappen = [
 
 <!--
 ONTDEKKEN (0:10 tot 0:12). Eerst voorspellen: "Wat gaat het scherm laten zien?" Dan klikken.
-Klik 1: alle lijnen, klopt dit met jullie werkblad? Klik 2: Sam heeft 1 lijn. Klik 3: Dames 1 heeft 3 lijnen.
-Vraag: "Wat valt je op aan de getallen links, en wat aan de getallen rechts?" Links is steeds één, rechts is soms drie.
+Ik zeg waarop de klas let: het aantal lijnen aan elke kant. Klik 1: alle lijnen, klopt dit met jullie werkblad? Het scherm toont dezelfde lijnen als het werkblad. Klik 2: Sam heeft 1 lijn. Klik 3: Dames 1 heeft 3 lijnen.
+Vraag: "Wat valt je op aan de getallen links, en wat aan de getallen rechts?" Links is steeds één, rechts is soms drie. Een leerling verklaart waarom dat zo is.
 -->
 
 ---
@@ -106,8 +121,8 @@ const stappen = [
 <!--
 ONTDEKKEN (0:12 tot 0:13). Eerst voorspellen: "Wat verandert er ten opzichte van lid en team?"
 Klik 1: alle lijnen. Klik 2: Yara, 3 lijnen. Klik 3: de Voorjaarscup, 4 lijnen. Klik 4: Fenna, 0 lijnen.
-Klik 5: "Tel aan allebei de kanten: één of veel?" Een leerling zegt in eigen woorden: bij lid en team was één kant één, hier zijn beide kanten veel.
-Bij tijdnood: slide 6 mag korter, Yara en de Voorjaarscup zijn genoeg.
+Ik zeg waarop de klas let: beide kanten. Klik 5: "Tel aan allebei de kanten: één of veel?" Een leerling verklaart in eigen woorden: bij lid en team was één kant één, hier zijn beide kanten veel.
+Bij tijdnood: slide 7 mag korter, Yara en de Voorjaarscup zijn genoeg.
 -->
 
 ---
@@ -118,16 +133,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Entiteiten en attributen uit een verhaal halen
-- Het verband bepalen met twee vragen
-- Dat verband in twee zinnen zeggen
+- Aanwijzen: entiteiten en attributen in een verhaal
+- Bepalen: het verband met twee vragen
+- Opschrijven: het verband in twee zinnen
 
 </Stagger>
 
 <!--
 DOELEN (0:13 tot 0:14). De doelen komen bewust na de ontdekking: de klas heeft zelf gevonden dat "horen bij elkaar" niet genoeg is.
 Waarom dit ertoe doet: wie een database bouwt zonder plan, bouwt tabellen die later niet kloppen. Een verkeerd bepaald verband zit straks verkeerd in elke tabel.
-Controle van de doelen: doel 1 bij controle 1, doel 2 bij controle 2, 3 en 4, doel 3 in opdracht 2c en het exit-ticket.
+Per doel staan het werkwoord en hoe je het laat zien op de slide. Controle van de doelen: doel 1 bij controle 1, doel 2 bij controle 2, 3 en 4, doel 3 in opdracht 2c en het exit-ticket.
 -->
 
 ---
@@ -221,7 +236,7 @@ Een team heeft één trainer. Een trainer mag meerdere teams hebben.
 CONTROLE 2 (0:22 tot 0:24), doel 2. Wisbordjes. Ik zeg de twee vragen hardop mee: "Bij één team, hoeveel trainers? Bij één trainer, hoeveel teams?"
 Goed: B. Joris traint twee teams (Dames 1 en Heren 1).
 Wie C kiest, draait de kanten om: laat opdracht 1b op het werkblad zien: Joris heeft twee lijnen (Dames 1 en Heren 1). Wie A kiest, ziet dat Joris twee teams heeft, maar vergeet dat een team maar één trainer heeft.
-Minder dan 80% goed: slide 11 nog eens, nu met trainer en team.
+Minder dan 80% goed: slide 12 nog eens, nu met trainer en team.
 -->
 
 ---
@@ -240,7 +255,7 @@ clicks: 2
 ]" />
 
 <!--
-UITLEG stap 3 (0:24 tot 0:26). Eén nieuw idee: veel-op-veel. Terug naar slide 6 als het nodig is.
+UITLEG stap 3 (0:24 tot 0:26). Eén nieuw idee: veel-op-veel. Terug naar slide 7 als het nodig is.
 "Bij één lid, hoeveel toernooien? Yara doet er drie, dus veel. Bij één toernooi, hoeveel leden? De Voorjaarscup heeft er vier, dus veel. Beide kanten veel: veel-op-veel."
 Fenna doet nergens aan mee. Nul valt onder "veel" (nul, één of meer): het gaat erom dat het er meer dan één kunnen zijn. Fenna kan zich nog inschrijven.
 Nog niet: hoe je dit in tabellen zet (H1.3).
@@ -260,7 +275,7 @@ Een docent geeft les aan meerdere klassen. Een klas heeft meerdere docenten.
 CONTROLE 3 (0:26 tot 0:28), doel 2. Wisbordjes.
 Goed: D. Beide kanten veel.
 Wie A of B kiest, kijkt maar één kant op: "En vanaf de andere kant?" Wie C kiest, denkt dat het nooit meer dan één is.
-Minder dan 80% goed: slide 6 erbij, Yara en de Voorjaarscup hebben allebei meer dan één lijn.
+Minder dan 80% goed: slide 7 erbij, Yara en de Voorjaarscup hebben allebei meer dan één lijn.
 -->
 
 ---
@@ -286,16 +301,18 @@ Minder dan 80% goed: rij c samen op het bord, met de twee vragen.
 
 # Nu jij: werk alleen verder
 
-- Havo: opdracht 3 en 4
-- Vwo: opdracht 3 en 5
+- Havo: opdracht 3, 4. Vwo: 3, 5
+- Alleen; eerste twee minuten geen hulp
+- Vast? Hulpkaart, buur, dan ik
 - Klaar? Opdracht 6
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:33 tot 0:45). Alleen starten als controle 3 en 4 goed gingen.
+ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 3 en 4 goed gingen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Opdracht 3 telt 8 minuten (1 lezen, 3 entiteiten en attributen, 4 verbanden), opdracht 4 of 5 daarna 4 minuten. Geen computer nodig.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 6 is huiswerk.
+Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan rij c van opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 6 is huiswerk.
 -->
 
 ---
@@ -311,7 +328,7 @@ De vragen staan op je werkblad.
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Vraag 1 toetst doel 1, vraag 2 doel 2 en 3. Antwoord: veel-op-veel. Eén klant koopt veel producten. Eén product wordt door veel klanten gekocht.
-Ik sorteer de briefjes na de les op vraag 2. Bij veel fouten in de twee zinnen begin ik H1.2 met één extra verband om te lezen.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan doe ik aan het begin van de volgende les (H1.2) één verband hardop met de klas.
 -->
 
 ---

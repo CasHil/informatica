@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Een tekening van een automaat heeft een **cirkel** per toestand, een **pijl** per overgang met een **label** (de invoer), en een **pijl van nergens** naar de begintoestand.
 
 ## Opdracht 1: de lamp tekenen

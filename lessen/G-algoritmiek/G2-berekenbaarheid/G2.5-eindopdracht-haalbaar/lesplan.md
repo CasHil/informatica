@@ -26,13 +26,13 @@ Wat deze les niet doet: nieuwe stof. Geen nieuwe onberekenbare problemen, geen b
 
 Aan het eind van deze les kan de leerling:
 
-1. een probleem indelen als haalbaar, te traag of onmogelijk, en die keuze met één reden onderbouwen;
-2. met de eigen meetkaart (of een rekensom met 10⁹ stappen per seconde) uitrekenen of een probleem van een gegeven grootte haalbaar is, en daarop een aanpak kiezen: alles proberen of een gulzige regel;
-3. een advies schrijven dat zegt wat de leerling gemeten heeft, wat hij adviseert en wat hij niet zeker weet.
+1. een probleem **indelen** (begrijpen) als haalbaar, te traag of onmogelijk, en die keuze met één reden onderbouwen. Je laat het zien door bij drie problemen de soort en een reden op te schrijven;
+2. met de eigen meetkaart (of een rekensom met 10⁹ stappen per seconde) **uitrekenen** (toepassen) of een probleem van een gegeven grootte haalbaar is, en daarop een aanpak kiezen: alles proberen of een gulzige regel. Je laat het zien door bij casus 2 een tijd met eenheid op te schrijven;
+3. een advies **schrijven** (creëren) dat zegt wat de leerling gemeten heeft, wat hij adviseert en wat hij niet zeker weet. Je laat het zien door bij elke casus een advies van vier zinnen te schrijven, met een zin over wat je niet zeker weet.
 
 Waarom dit ertoe doet: wie een probleem krijgt, moet voor hij begint kunnen zeggen of een computer het kan, of het te lang duurt, of het nooit kan. Dat bespaart weken werk en voorkomt dat iemand een belofte doet die niet waar te maken is.
 
-De doelen komen op slide 5, na de ontdekking: de leerlingen hebben de drie soorten dan zelf gevonden.
+De doelen komen op slide 5, na de ontdekking: de leerlingen hebben de drie soorten dan zelf gevonden. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -51,6 +51,8 @@ Dit is een eindopdracht en wijkt af van het lesmodel: de instructie duurt 17 min
 | 0:20 | Eindopdracht | 12 | Zet de klok, tekent mijlpaal 4 af met regelvragen, loopt rond | Schrijft het advies voor Yara, Sam en Noor |
 | 0:45 | Afsluiting | 13, 14 | Exit-ticket, inleveren, afronding van thema G | Vult het briefje in, levert in |
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 6: 4 minuten, waarin de klas bij elke zin de vraag zegt.
+
 Tijdsom: 3 (voorkennis) + 6 (ontdekken) + 1 (doelen) + 4 (voordoen) + 3 (controle 1, 2, 3) + 3 (opzet) + 25 (eindopdracht) + 5 (exit-ticket 4 en afronding 1) = 50 minuten.
 
 Loopt de les uit: de vijfde situatie op slide 3 (de rugzak met 60 voorwerpen) valt weg; de klas heeft de drie soorten dan al gezien. Daarna kort ik de opzet in (slide 10 en 11 samen in twee minuten). Controle 1 tot en met 3 en het exit-ticket sla ik nooit over. Wie om 0:44 niet klaar is, levert in wat er staat, met de zin bij casus 3 als eerste die mag wegvallen; wat mist, is huiswerk (maximaal 15 minuten, de volgende schooldag inleveren).
@@ -64,10 +66,13 @@ Loopt de les uit: de vijfde situatie op slide 3 (de rugzak met 60 voorwerpen) va
 - Wie C (ja, maar het duurt jaren) kiest, verwart onmogelijk met te traag. Dat verschil is het onderwerp van vandaag.
 - Wie D (dat weet nog niemand) kiest, weet niet dat het bewezen is.
 - Vervolgvraag, mondeling: "Wat is dan het verschil met een probleem dat veertig jaar duurt?" Laat de vraag hangen: het wordt de ontdekking.
+- Tweede vraag, mondeling, uit G1.4 (een eerdere unit): "Een rugzak met 20 voorwerpen: hoeveel rugzakken zijn er om te proberen?" Goed: 2 tot de 20, ongeveer een miljoen. Dat heb ik straks nodig bij casus 2. Ik kies de leerling met een naamstokje, wacht minstens drie seconden en laat een tweede leerling het in eigen woorden herhalen.
 
 Terwijl de klas schrijft, geef ik de leerlingen die bij het exit-ticket van G2.4 vraag 1 fout hadden een briefje: "Een rondreis met 12 steden duurt 3 minuten. 13 steden?" (36 minuten). Zij schrijven het antwoord op de achterkant van hun bordje, in stilte, zonder dat de rest het hoort. Ik loop er in de eerste twee minuten langs.
 
 ## Uitleg in kleine stappen
+
+Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leerling doet.
 
 | Stap | Slide | Het ene nieuwe idee | Wat er niet bij komt |
 | --- | --- | --- | --- |
@@ -83,6 +88,10 @@ Er is bewust maar één nieuw idee naast de ontdekking: de vorm van het advies. 
 3. Zo vijf keer. Het volgende is de verrassing: situatie 4 (twee gelijke scores in 100 000, alle paren vergelijken) klinkt als B maar is A (5 seconden). En situatie 3 (stopt elk programma?) is C, hoeveel jaar je ook wacht.
 4. Slide 3, klik 5: "Wat is het verschil tussen B en C?" De klas zegt: bij B kan het in principe wel, bij C kan het nooit.
 5. Slide 4: de namen. A is haalbaar, B te traag, C onmogelijk (onberekenbaar).
+
+Bij de situaties op slide 3 let de klas op hoeveel stappen het zijn en hoe snel de computer is; de leerling die het verschil tussen B en C zegt, verklaart het.
+
+**Verbinding:** op slide 4 verbind ik de drie vakken met het practicum van G2.4 (de grens van een minuut is het verschil tussen haalbaar en te traag) en met G2.3 (onmogelijk, hoe snel de computer ook is): de vorige lessen naar vandaag.
 
 Ik zeg tot slide 4 niets over de namen. Vragen die helpen: "Hoe kom je daaraan?", "Hoeveel stappen is dat?", "Wat zou er veranderen met een computer die duizend keer zo snel is?"
 
@@ -101,7 +110,7 @@ Ik zeg erbij: "In jullie advies staat hetzelfde: soort, cijfers, advies, wat je 
 
 ## Begeleide inoefening en controle van begrip
 
-Drie controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Daarvoor kwam al de ophaalvraag (slide 2) en de drie keuzes met A, B, C van de ontdekking, waar ik ook iedereen liet antwoorden.
+Drie controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort; pas daarna begint het schrijven. Daarvoor kwam al de ophaalvraag (slide 2) en de drie keuzes met A, B, C van de ontdekking, waar ik ook iedereen liet antwoorden.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -121,18 +130,29 @@ Wat de foute antwoorden betekenen:
 
 **Slide 12, 25 minuten.** Alleen starten als moment 1 en 2 goed gingen. Gingen ze slecht, dan doe ik casus 1 klassikaal en de leerlingen beginnen bij casus 2.
 
+De instructie telt mee in de 25 minuten. Slide 10 (drie vragen) toont het wat en de hulp; de rest zeg ik:
+
+- Wat: de drie casussen op het werkblad (Yara, Sam, Noor), in het eigen spoor en niveau.
+- Hoe: alleen; je schrijft je eigen advies. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: 25 minuten, met de timer op slide 12.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: je levert het advies in en het telt mee voor het cijfer (dit is een eindopdracht, zie hierboven). Tijdens het rondlopen geef ik opmerkingen, geen cijfer.
+- Klaar: de inleverlijst nalopen.
+
 Elke leerling schrijft zijn eigen advies op het werkblad; zie ook de planning daar. Mijlpaal 4: het advies heeft cijfers (docent, bij casus 2, met een regelvraag aan elke leerling). Mijlpaal 5: ingeleverd om 0:44.
 
-| Casus | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 1 Yara | 100 000 scores, alle paren: haalbaar met de rekensom | in de les | in de les, plus 1 miljoen scores | 4 (vwo 5) |
-| 2 Sam | Rondreis langs 20 adressen of lading van 50 pakketten, met de eigen meetkaart | in de les | in de les, plus 2d (1000 keer sneller); 2e (n × n) is huiswerk | 10 (vwo 11) |
-| 3 Noor | Een app die van elk programma zegt of het stopt: onmogelijk | in de les | in de les, met het bewijs in eigen woorden | 7 (vwo 8) |
-| Nalopen | Inleverlijst: bij elke casus de vier zinnen, eenheden erbij | in de les | in de les, tijdens het schrijven al afvinken | 4 (vwo 1) |
+| Casus | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 1 Yara | vastzetting | 100 000 scores, alle paren: haalbaar met de rekensom | in de les | in de les, plus 1 miljoen scores | 4 (vwo 5) |
+| 2 Sam | synthese | Rondreis langs 20 adressen of lading van 50 pakketten, met de eigen meetkaart | in de les | in de les, plus 2d (1000 keer sneller); 2e (n × n) is huiswerk | 10 (vwo 11) |
+| 3 Noor | verdieping | Een app die van elk programma zegt of het stopt: onmogelijk | in de les | in de les, met het bewijs in eigen woorden | 7 (vwo 8) |
+| Nalopen | – | Inleverlijst: bij elke casus de vier zinnen, eenheden erbij | in de les | in de les, tijdens het schrijven al afvinken | 4 (vwo 1) |
 
 Het lijkt veel, en het is krap. Daarom heeft elke casus een schrijfframe met de beginzinnen, en staan de hulpgetallen (faculteiten, machten van twee) op het werkblad, zodat niemand 19! met de hand hoeft uit te rekenen. Wie casus 2 in tien minuten klaar heeft, is op schema; wie langer doet, schrijft casus 3 korter (alleen de eerste twee zinnen).
 
 Tijdbewaking: 0:24 "Wie is aan casus 2 begonnen?" 0:30 "Staat er in casus 2 een getal met een eenheid?" 0:36 "Noor: wat kan er wél?" 0:41 "Inleverlijst. Staat bij elke casus een zin over wat je niet zeker weet?" 0:44 "Handen van het toetsenbord, inleveren."
+
+Wie bij een controlemoment onder de balk zat, werkt de eerste minuten met mij aan casus 1 (de makkelijkste) en gaat daarna zelfstandig verder. Naast de regelvragen geef ik opmerkingen over de aanpak, geen cijfer: "Hoe controleer je dat?" bij casus 1 en 2, "Waarom is dit onmogelijk en niet te traag?" bij casus 3.
 
 **Mijlpaal 4: regelvragen.** Elke leerling krijgt één vraag over casus 2 tijdens het schrijven: "Hoe kom je aan dit getal?", "Wat gebeurt er met de tijd als je computer twee keer zo snel is?", "Waarom de gulzige regel en niet alles proberen?", "Waar komt dit percentage vandaan?" (de meetkaart). Het antwoord noteer ik met een niveau van 0 tot 3 op mijn lijst (zie de antwoorden).
 
@@ -146,7 +166,7 @@ Tijdbewaking: 0:24 "Wie is aan casus 2 begonnen?" 0:30 "Staat er in casus 2 een 
 2. Bij n = 30 duurt het 3 uur en elke stap erbij is twee keer zoveel. Hoe lang bij n = 33? (doel 2: 24 uur, want drie stappen = 8 keer zoveel)
 3. Schrijf de slotzin van een advies over een probleem dat je niet volledig hebt gemeten. (doel 3: een zin die zegt wat niet gemeten is)
 
-Na de les sorteer ik op vraag 1: wie "te traag" schrijft, verwart onmogelijk met te traag en krijgt bij onderdeel 5 een vraag extra tijdens de regelvragen. Dit briefje telt niet voor het cijfer; het is mijn controle op de doelen, en een leidraad voor wie ik nog een gesprek geef.
+Na de les noteer ik per antwoord het percentage. Vraag 1: onmogelijk … %, te traag … %, haalbaar … %. Vraag 2: 24 uur … %, anders (bijvoorbeeld 9 uur of 6 uur) … %. Vraag 3: slotzin met wat niet gemeten is … %, slotzin zonder voorbehoud … %. Er is geen volgende les in dit thema: ik gebruik de percentages voor de regelvragen en voor een eventueel gesprek met een leerling, niet voor het begin van een volgende les. Na de les sorteer ik op vraag 1: wie "te traag" schrijft, verwart onmogelijk met te traag en krijgt bij onderdeel 5 een vraag extra tijdens de regelvragen. Dit briefje telt niet voor het cijfer; het is mijn controle op de doelen, en een leidraad voor wie ik nog een gesprek geef.
 
 **Slide 14, 1 minuut.** Afronding: thema G is hiermee af. "Wat kan, wat kan niet, wat kost het?" Geen belofte over een volgende les in dit thema. Wie vwo doet, volgt G1.6 (P en NP) en G3.1 (logica) apart; ik noem ze alleen bij naam als een leerling erom vraagt.
 
@@ -159,19 +179,26 @@ Na de les sorteer ik op vraag 1: wie "te traag" schrijft, verwart onmogelijk met
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Onmogelijk is hetzelfde als te traag; met snellere computers komt het wel | Antwoord C bij de ophaalvraag, "te traag" bij exit-vraag 1 | De ontdekking: situatie 2 en situatie 3 naast elkaar; een snellere computer schuift B een paar stappen op, C verandert niet |
-| Moeilijk betekent altijd exponentieel of onmogelijk | Noemt bij Yara "te traag" | Situatie 4: alle paren zijn veel stappen, maar kwadratisch groeit nog haalbaar |
-| Controleren is net zo moeilijk als het beste vinden | Antwoord B bij controle 1 | G1.4: nakijken van één kandidaat is makkelijk, de beste kiezen niet |
-| Een meting op drie kaarten bewijst dat de regel goed is | Antwoord A of C bij controle 3 | G2.4, controle 4: een meting is geen garantie |
-| Een heuristiek is geen oplossing | "Dan is het probleem dus niet opgelost" | Een heuristiek lost het probleem op voor gebruik, niet voor het bewijs dat het de beste is |
-| Het stopprobleem komt door een slecht programma | Zegt "dat moet je beter schrijven" | Het is bewezen dat geen enkel programma het kan, niet dat nog niemand het goed genoeg schreef |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Haalbaar | haalbaar | Het lukt binnen de tijd die je wilt wachten | 5 × 10⁹ paren vergelijken: 5 seconden | De beste route langs 25 steden |
+| Te traag | te traag | Het kan in principe, maar alles proberen duurt jaren | De beste rugzak met 60 voorwerpen | Een lijst van een miljoen getallen doorlopen |
+| Onmogelijk | onmogelijk (ook: onberekenbaar) | Er is geen programma voor, hoe snel de computer ook is | Het stopprobleem | Een berekening die een week duurt |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Onmogelijk is hetzelfde als te traag; met snellere computers komt het wel | Antwoord C bij de ophaalvraag, "te traag" bij exit-vraag 1 | Op slide 4 het verschil tussen B en C laten zeggen | De ontdekking: situatie 2 en situatie 3 naast elkaar; een snellere computer schuift B een paar stappen op, C verandert niet | Hypothese |
+| Moeilijk betekent altijd exponentieel of onmogelijk | Noemt bij Yara "te traag" | Op slide 3 situatie 4 laten voorspellen vóór het klikt | Situatie 4: alle paren zijn veel stappen, maar kwadratisch groeit nog haalbaar | Hypothese |
+| Controleren is net zo moeilijk als het beste vinden | Antwoord B bij controle 1 | Bij controle 1 eerst vragen: moet je kiezen of alleen nakijken? | G1.4: nakijken van één kandidaat is makkelijk, de beste kiezen niet | Hypothese |
+| Een meting op drie kaarten bewijst dat de regel goed is | Antwoord A of C bij controle 3 | In zin 4 van het voorbeeldadvies laten horen wat niet gemeten is | G2.4, controle 4: een meting is geen garantie | Hypothese |
+| Een heuristiek is geen oplossing | "Dan is het probleem dus niet opgelost" | Een heuristiek een duidelijke regel noemen (slide 4) | Een heuristiek lost het probleem op voor gebruik, niet voor het bewijs dat het de beste is | Hypothese |
+| Het stopprobleem komt door een slecht programma | Zegt "dat moet je beter schrijven" (casus 3) | Bij de ophaalvraag zeggen dat het bewezen is | Het is bewezen dat geen enkel programma het kan, niet dat nog niemand het goed genoeg schreef | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- G2.5` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md): één per leerling, met de drie casussen, de hulpgetallen, schrijfframes, de planning, de inleverlijst, het logboek en de korte versie van de beoordeling. [Antwoorden](antwoorden.md): modelantwoorden per casus voor beide sporen en beide niveaus, het volledige beoordelingsmodel met niveaus en weging, het cijfer berekenen, de lijst voor de regelvragen, de reserve-meetkaarten, de regels voor eigen werk en AI-hulp.
+- Het schrijfframe en de componenten `Drievakken.vue` (doel 1) en `Advies.vue` (doel 3) dienen de doelen waar ze bij horen.
 - De meetkaart van G2.4 bij elke leerling. Wie hem is vergeten of niet af heeft, krijgt de reserve-meetkaart uit de antwoorden (spoor A of spoor B).
 - Wisbordjes en stiften, rekenmachines, briefjes voor het exit-ticket, mijn lijst voor de regelvragen. Computers zijn niet nodig; ze mogen, om een som te controleren.
 - Alle getallen op de slides en in de antwoorden zijn met Python nagerekend: 24! gedeeld door 10⁹ is ongeveer 6,2 × 10¹⁴ seconden (ongeveer 20 miljoen jaar), 2⁶⁰ ongeveer 36 jaar, 100 000 scores geven 4 999 950 000 paren (ongeveer 5 seconden), 1 miljoen scores 499 999 500 000 paren (ongeveer 500 seconden), 5⁴⁰ ongeveer 9,1 × 10²⁷ roosters (ongeveer 2,9 × 10¹¹ jaar). Het jaartal 1936 bij het stopprobleem (Turing) staat alleen in de slidenotities. Nakijken: de exacte publicatiedatum van dat artikel heb ik niet opgezocht; noem alleen 1936 als bijvoorbeeld.

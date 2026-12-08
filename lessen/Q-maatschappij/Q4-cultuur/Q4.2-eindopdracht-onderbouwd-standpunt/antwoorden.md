@@ -11,6 +11,10 @@ Bronnen: de AVG is Verordening (EU) 2016/679, van toepassing sinds 25 mei 2018 (
 | Controle 2 (slide 9) | D | De AVG geldt sinds 25 mei 2018 in de hele EU, met bron: dat kan een lezer nakijken |
 | Controle 3 (slide 13) | B | Stellig zonder reden: niveau 1 |
 
+## Labels per opdracht
+
+Opdracht 1, deel 1 (standpunt en kernvraag): (T1). Deel 2 (argumenten): (T2). Deel 3 (tegenargument en weerwoord): (T2). Opdracht 2 (collegiale check): (T1). Opdracht 3, deel 4 (voorwaarde of maatregel): (T2). Deel 5 (conclusie met zekerheid): (I). Opdracht 4 (logboek): geen label.
+
 ## Bij de slide met A en B (slide 4)
 
 B heeft vijf dingen die A niet heeft, in deze volgorde: een standpunt, een argument met een feit (1 op 5 spelers, enquête 2025), een tegenargument ("sommigen zeggen: het is verslavend"), een weerwoord (een pauze is begrensd) en een maatregel of voorwaarde. Een goed antwoord van een leerling noemt minstens de reden en het feit; het tegenargument komt vaak pas bij de labels.
@@ -105,9 +109,9 @@ Beslissing: kan de leerling 1 en 2 goed uitleggen, dan is het zijn werk. Lukt da
 
 ## Antwoorden bij het exit-ticket
 
-1. De vijf delen: standpunt (met kernvraag), argumenten (per invalshoek), tegenargument met weerwoord, voorwaarde of maatregel, conclusie met zekerheid.
-2. Een feit heeft een getal, een bron en een jaar, bijvoorbeeld: "In 2023 gamede 80 procent van de jongeren wekelijks (bron: nakijken: een onderzoek uit 2023)." De leerling mag "nakijken:" gebruiken als hij het echte getal niet weet; het getal in het voorbeeld is verzonnen.
-3. Een tegenargument noem je eerlijk, je antwoordt met een reden of een feit, of je geeft toe wat klopt en zegt wat je daarom aanpast.
+1. (R) Doel 1. De vijf delen: standpunt (met kernvraag), argumenten (per invalshoek), tegenargument met weerwoord, voorwaarde of maatregel, conclusie met zekerheid. Veelgemaakte fouten: vorm in plaats van delen ("inleiding, kern, slot"), of een deel vergeten, meestal het tegenargument.
+2. (T2) Doel 2. Een feit heeft een getal, een bron en een jaar, bijvoorbeeld: "In 2023 gamede 80 procent van de jongeren wekelijks (bron: nakijken: een onderzoek uit 2023)." De leerling mag "nakijken:" gebruiken als hij het echte getal niet weet; het getal in het voorbeeld is verzonnen. Veelgemaakte fouten: een zin zonder bron of jaar, "iedereen weet dat", of "uit onderzoek blijkt" zonder welk onderzoek.
+3. (T1) Doel 3. Een tegenargument noem je eerlijk, je antwoordt met een reden of een feit, of je geeft toe wat klopt en zegt wat je daarom aanpast. Veelgemaakte fout: het tegenargument weglaten of niet beantwoorden.
 4. Open: geen goed of fout. Noteer voor mijn eigen lesplan wat vaak terugkomt.
 
 ## Tijd, route en huiswerk

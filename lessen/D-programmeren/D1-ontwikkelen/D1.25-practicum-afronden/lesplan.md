@@ -18,13 +18,13 @@ De opzet van het hele practicum (mijlpalen, tweetallen, beoordeling) staat in he
 
 Aan het eind van deze les kan de leerling:
 
-1. een eindbalans opmaken: bij elke eis laten zien met welke test hij bewezen is, en eerlijk opschrijven wat niet (helemaal) werkt;
-2. het eigen programma in twee minuten demonstreren: voor wie het is en wat het kan, een voorbereide proef laten zien, en één functie uitleggen;
-3. terugkijken op de vier lessen: wat ging goed en wat doe ik bij een volgend programma anders, met een concreet moment erbij.
+1. een eindbalans **opmaken** (toepassen): bij elke eis laten zien met welke test hij bewezen is, en eerlijk opschrijven wat niet (helemaal) werkt. Je laat het zien door de tabel van stap 1 in te vullen en wat niet werkt te melden (reflectievraag 1);
+2. het eigen programma in twee minuten **demonstreren** (toepassen): voor wie het is en wat het kan, een voorbereide proef laten zien, en één functie uitleggen. Je laat het zien door die drie onderdelen te doen in de demoronde en één functie van je partner uit te leggen (reflectievraag 2);
+3. terugkijken op de vier lessen (evalueren): wat ging goed en wat doe ik bij een volgend programma anders. Je laat het zien door een concreet moment te noemen en wat je daarna anders doet (reflectievraag 3 en 4).
 
 Waarom dit ertoe doet: een programma is pas af als iemand anders kan zien wat het doet en erop kan vertrouwen. Daarvoor is de eindbalans. En de werkwijze van deze vier lessen (kern, tests, één ding tegelijk) gebruiken de leerlingen opnieuw in het project aan het eind van het vak (de P-lessen); wie nu opschrijft wat hij anders zou doen, begint daar beter.
 
-De doelen komen op slide 5, nadat de klas heeft gezien dat een programma waarvan alle tests goed zijn, bij gewoon gebruik toch een eis niet haalt.
+De doelen komen op slide 5, nadat de klas heeft gezien dat een programma waarvan alle tests goed zijn, bij gewoon gebruik toch een eis niet haalt. De slide toont per doel het werkwoord en het criterium.
 
 **Dit is een practicumles, en de tijdsverdeling wijkt af van het lesmodel.** Er komt geen nieuwe Python bij. De instructie is in twee korte delen geknipt: 10 minuten aan het begin (de eindbalans) en 5 minuten vlak voor de demo's. De rest is werk van de leerlingen: 12 minuten afronden en inleveren, 15 minuten demo's in groepen, en 6 minuten terugkijken op papier. Het terugkijken is het exit-ticket.
 
@@ -42,6 +42,8 @@ De doelen komen op slide 5, nadat de klas heeft gezien dat een programma waarvan
 | 0:27 | Demoronde | 11 | Bewaakt de tijd, kijkt bij elke groep | Geeft een demo, schrijft bij elke andere demo een top en een tip |
 | 0:42 | Terugkijken (exit-ticket) | 12 | Deelt niets meer uit, loopt rond | Vult alleen het reflectieformulier in en tekent de verklaring |
 | 0:48 | Afsluiting | 13 | Neemt de werkbladen in, sluit het practicum af | Levert alle werkbladen in |
+
+Het langste stuk uitleg achter elkaar is het voordoen op slide 9: 3 minuten, waarvan anderhalve minuut mijn demo en daarna de vraag aan de klas wat ik achter elkaar deed.
 
 Optelling: 3 + 4 + 1 + 2 + 12 + 3 + 2 + 15 + 6 + 2 = 50 minuten.
 
@@ -63,6 +65,8 @@ Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk o
 - Wie B kiest, maakt de fout van slide 3 uit D1.24: de nieuwe test was goed, een oude niet meer.
 - Wie D kiest: goed idee, maar een partner die kijkt is geen test.
 - Vervolgvraag, mondeling: "Waar staan je tests?" Op het werkblad van D1.24, stap 4.
+
+- Ophaalvraag uit een eerdere unit (S.2), mondeling: "In S.2 hoorde je: een computer doet wat er staat, niet wat je bedoelt. Wat betekent dat voor een programma waarvan alle tests goed zijn?" Het doet wat de tests vragen; wat je niet getest hebt, kan nog fout zijn. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Dat heb ik zo nodig bij de eindbalans.
 
 Mijn brugzin: "Vandaag lever je in. Dan wil je zeker weten dat het programma doet wat je beloofd hebt. Hoe weet je dat? Kijk mee met het mijne."
 
@@ -90,6 +94,10 @@ Bewust niet in deze les:
 5. Klik 3: "Wat nu? Ik heb twee eerlijke keuzes. Heb ik tijd, dan herstel ik het, schrijf ik de test erbij die ik miste, en doe ik alle tests opnieuw. Heb ik geen tijd, dan schrijf ik het op als bekend gebrek. Wat ik niet doe: het laten staan en hopen dat niemand afvinkt."
 6. Slide 4, de naam: dit lijstje heet de eindbalans. Af is: elke eis bewezen, of eerlijk gemeld.
 
+De klas voorspelt met wisbordjes wat er moet staan en wat er volgens hen staat, en let op de volgorde afvinken, dan tellen. Een leerling verklaart waarom alle tests goed waren.
+
+**Verbinding:** op slide 3 koppel ik de eisen van D1.22 aan de tests van D1.24 in de eindbalans, en op slide 9 koppel ik de functiekaart van D1.19 aan de uitleg van één functie in de demo.
+
 Vragen die helpen: "Welke twee eisen raken elkaar hier?" (K3 en U2), "Welke test had dit gevonden?" (afvinken, dan tellen: `a`, `1`, `p`, `Noor`, verwacht 1).
 
 ## Voordoen (hardop denken)
@@ -107,11 +115,13 @@ Vragen die helpen: "Welke twee eisen raken elkaar hier?" (K3 en U2), "Welke test
 | 3 Eén functie uitleggen | Ik laat `tel_spullen` zien. "Erin gaan de lijst en een naam, eruit komt een getal. Hij loopt langs alle spullen en telt er één bij als de naam klopt en het spul niet terug is. Beide namen zet ik eerst in kleine letters." |
 | 4 Wat ik nog zou willen | "Wat niet werkt: typ je een letter waar een nummer moet, dan stopt het programma. En de lijst wordt nog niet bewaard." |
 
+Bij onderdeel 3 loop ik `tel_spullen` regel voor regel na met een voorbeeld en noem ik de waarden hardop ("de naam is `noor`, het spul is van Noor en nog niet terug, dus de teller wordt 1"). Haakt een leerling af, dan vraag ik hem bij een ander tweetal te kijken hoe zij één functie uitleggen.
+
 Daarna vraag ik: "Wat deed ik achter elkaar?" De klas noemt de vier onderdelen; ze staan op de slide. "Wat deed ik niet?" De code van boven naar beneden voorlezen, en ter plekke bedenken wat ik zou typen.
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag op slide 2. Bij moment 2 en 3 ga ik pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag op slide 2. Bij moment 2 en 3 ga ik pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaan de tweetallen aan het werk.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -144,15 +154,26 @@ Ik loop langs de vijf groepen en zie van elk tweetal ongeveer een minuut. Voor h
 
 ## Zelfstandig werken
 
-**Slide 8, 12 minuten: afronden en inleveren.** Alleen starten als moment 2 goed ging.
+**Slide 8, 12 minuten: afronden en inleveren.** Begin pas als moment 2 goed ging. Ging het niet goed, dan neem ik eerst slide 3, klik 3 nog eens door.
 
-| Stap op het werkblad | Inhoud | Richttijd |
-| --- | --- | --- |
-| 1 | De eindbalans: bij elke eis de test en de stand | 3 minuten |
-| 2 | Het programma één keer echt gebruiken, zoals een gebruiker | 2 minuten |
-| 3 | Herstellen (met alle tests opnieuw) of opschrijven als bekend gebrek | 3 minuten |
-| 4 | De inleverlijst nalopen en inleveren | 2 minuten |
-| 5 | De demo voorbereiden: de proef opschrijven, de functie kiezen, verdelen wie wat doet | 2 minuten |
+De instructie telt mee in de 12 minuten en staat ook op slide 8:
+
+- Wat: stap 1 tot en met 5 van het werkblad, voor het eigen programma. Havo en vwo hebben eigen eisen (zie Differentiatie).
+- Hoe: in het tweetal, typer en meelezer. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: twaalf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan een ander tweetal, dan ik.
+- Het werk: om 0:22 is het programma ingeleverd; ik stel regelvragen en teken mijlpaal 4 af.
+- Klaar: de demo oefenen met de partner en een klok. Niets meer veranderen aan het programma.
+
+| Stap op het werkblad | Soort | Inhoud | Richttijd |
+| --- | --- | --- | --- |
+| 1 | synthese | De eindbalans: bij elke eis de test en de stand | 3 minuten |
+| 2 | verdieping | Het programma één keer echt gebruiken, zoals een gebruiker | 2 minuten |
+| 3 | synthese | Herstellen (met alle tests opnieuw) of opschrijven als bekend gebrek | 3 minuten |
+| 4 | vastzetting | De inleverlijst nalopen en inleveren | 2 minuten |
+| 5 | synthese | De demo voorbereiden: de proef opschrijven, de functie kiezen, verdelen wie wat doet | 2 minuten |
+
+Wie bij moment 2 fout had, werkt de eerste minuten met mij aan stap 1, de makkelijkste stap, en gaat daarna zelfstandig verder. Ik geef opmerkingen over de aanpak, geen cijfer: bij stap 1 en 2 vraag ik "Welke test bewijst deze eis?", bij stap 3 "Hoe controleer je dat de rest nog werkt?".
 
 Haalbaarheid: de eisen en de tests staan al op de werkbladen van D1.22 en D1.24; de eindbalans is overnemen en aankruisen. Twaalf minuten is genoeg voor een tweetal dat het huiswerk van D1.24 heeft gedaan. Wie nog moet opknappen, doet stap 1, 2 en 4 en schrijft de rest op als bekend gebrek. Er is na deze les geen huiswerk meer om dat goed te maken.
 
@@ -177,12 +198,14 @@ Wat ik veel zie, en wat ik dan vraag:
 
 **Slide 12, 6 minuten.** Het reflectieformulier op het werkblad, alleen en in stilte. Ook wie in een tweetal werkte, schrijft zijn eigen formulier. Vier vragen en een verklaring:
 
-1. Wat werkt in jullie programma, en wat werkt niet of niet helemaal? Hoe weet je dat? (doel 1)
-2. Leg in twee zinnen één functie uit die je partner heeft getypt: wat gaat erin, wat komt eruit, wat doet hij? (doel 2; wie alleen werkte, kiest de functie waar hij het meest tevreden over is)
-3. Samenwerken: wat deed jij, wat deed je partner, en wat spreek je een volgende keer anders af? (doel 3)
-4. Wat doe je bij je volgende programma anders? Noem het moment in deze vier lessen waar je dat hebt geleerd. (doel 3)
+1. Wat werkt in jullie programma, en wat werkt niet of niet helemaal? Hoe weet je dat? (doel 1, opmaken)
+2. Leg in twee zinnen één functie uit die je partner heeft getypt: wat gaat erin, wat komt eruit, wat doet hij? (doel 2, demonstreren; wie alleen werkte, kiest de functie waar hij het meest tevreden over is)
+3. Samenwerken: wat deed jij, wat deed je partner, en wat spreek je een volgende keer anders af? (doel 3, terugkijken)
+4. Wat doe je bij je volgende programma anders? Noem het moment in deze vier lessen waar je dat hebt geleerd. (doel 3, terugkijken)
 
 De verklaring: "Dit programma hebben wij zelf gemaakt. Wat we van anderen of van een AI-hulp hebben gebruikt, staat in mijn logboek. Ik kan elke regel uitleggen."
+
+Na de les noteer ik per vraag hoeveel formulieren op niveau zijn: vraag 1 met bewijs … %, vraag 2 met een uitleg die klopt met de code … %, vraag 3 met beide partners hetzelfde … %, vraag 4 met een echt moment … %. Dit is de laatste les van het practicum. Ik gebruik de percentages bij het nakijken en om te kiezen welke tweetallen ik nog een regelvraag of een gesprek geef; aan het begin van de volgende les doe ik er niets mee.
 
 Waar ik op let bij het lezen: bij vraag 1 of het antwoord klopt met de eindbalans en met wat ik zelf zie als ik het programma uitvoer; bij vraag 2 of de uitleg klopt met de code; bij vraag 3 of beide partners hetzelfde beeld geven; bij vraag 4 of er een echt moment staat ("toen de test van Noor ineens 0 gaf") en geen algemene zin ("beter plannen"). De niveaus staan in het beoordelingsmodel.
 
@@ -197,15 +220,21 @@ Waar ik op let bij het lezen: bij vraag 1 of het antwoord klopt met de eindbalan
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Alle tests goed betekent dat het programma af is | Schrijft bij moment 1 dat er 1 staat; eindbalans zonder "echt gebruiken" | Slide 3: geen test deed afvinken en tellen. Tests bewijzen alleen wat je getest hebt |
-| Een gebrek opschrijven kost punten | Lege lijst met bekende gebreken; antwoord D bij moment 2 | Het beoordelingsmodel: een gemeld gebrek telt bij "testen" voor je, een verzwegen fout tegen je |
-| In de laatste minuten kan er nog wel iets bij | Typt door na 0:20 | "Welke test heb je daarvoor?" Inleveren is wat werkt, niet wat bijna werkt |
-| Een demo is de code voorlezen | Antwoord A bij moment 3; scrolt door het bestand | Slide 9: eerst wat het doet, dan pas één functie |
-| In een demo laat je alleen zien wat goed ging | Slaat onderdeel 4 over | Mijn eigen demo: ik noem wat niet werkt. Dat laat zien dat je je programma kent |
-| Terugkijken is zeggen dat het leuk was | "Het ging goed, volgende keer beter plannen" | Vraag 4: noem het moment. Wat gebeurde er, wat deed je toen, wat doe je nu anders? |
-| Mijn partner snapt dat stuk, dus ik hoef het niet te kunnen | Kan de functie van de partner niet uitleggen (vraag 2, regelvraag) | De afspraak van les 1: je kunt elke regel uitleggen. Zo nodig het gesprek uit de antwoorden |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Eindbalans | eindbalans | Per eis de test die hem bewijst en de stand, met eerlijk wat niet werkt | De tabel van stap 1 | Een lijst "alles goed" zonder tests |
+| Bekend gebrek | bekend gebrek | Iets wat niet (helemaal) werkt en dat je zelf meldt | "Een letter waar een nummer moet, stopt het programma" | Een fout die je verzwijgt |
+| Demo | demo | Twee minuten laten zien voor wie het is, wat het kan, met een proef en één functie | Slide 9 | De code van boven naar beneden voorlezen |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Alle tests goed betekent dat het programma af is | Schrijft bij moment 1 dat er 1 staat; eindbalans zonder "echt gebruiken" | Slide 3: eerst laten voorspellen wat er staat | Slide 3: geen test deed afvinken en tellen. Tests bewijzen alleen wat je getest hebt | Hypothese |
+| Een gebrek opschrijven kost punten | Lege lijst met bekende gebreken; antwoord D bij moment 2 | Slide 3, klik 3: de twee eerlijke keuzes | Het beoordelingsmodel: een gemeld gebrek telt bij "testen" voor je, een verzwegen fout tegen je | Hypothese |
+| In de laatste minuten kan er nog wel iets bij | Typt door na 0:20 | Bij 0:20 zeggen: niets meer veranderen | "Welke test heb je daarvoor?" Inleveren is wat werkt, niet wat bijna werkt | Hypothese |
+| Een demo is de code voorlezen | Antwoord A bij moment 3; scrolt door het bestand | Slide 9: de vier onderdelen laten benoemen | Eerst wat het doet, dan pas één functie | Hypothese |
+| In een demo laat je alleen zien wat goed ging | Slaat onderdeel 4 over | Mijn eigen demo: ik noem wat niet werkt | Dat laat zien dat je je programma kent | Hypothese |
+| Terugkijken is zeggen dat het leuk was | "Het ging goed, volgende keer beter plannen" | Reflectievraag 4 vraagt om een moment | Wat gebeurde er, wat deed je toen, wat doe je nu anders? | Hypothese |
+| Mijn partner snapt dat stuk, dus ik hoef het niet te kunnen | Kan de functie van de partner niet uitleggen (vraag 2, regelvraag) | De afspraak van les 1: je kunt elke regel uitleggen | Zo nodig het gesprek uit de antwoorden | Hypothese |
 
 ## Materiaal
 
@@ -217,5 +246,6 @@ Waar ik op let bij het lezen: bij vraag 1 of het antwoord klopt met de eindbalan
 - De indeling van de groepen voor de demoronde, vooraf gemaakt: drie tweetallen per groep.
 - Het eindprogramma van de uitleenlijst (antwoorden) klaar in de editor op het grote scherm, voor slide 9. Voor slide 3 is geen editor nodig.
 - Wisbordjes en stiften, mijn lijst voor de regelvragen.
+- Het onderdeel `Eindbalans` (slide 3) dient doel 1, de demo op slide 9 dient doel 2 en het reflectieformulier dient doel 3.
 - Slide 3 gebruikt het eigen onderdeel `Eindbalans`, slide 6 het gedeelde onderdeel `Route` (in `addon/components/`). Het beeld hangt alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.
 - Deze les toont geen foutmelding op een slide. In mijn demo noem ik de `ValueError` bij een letter waar een nummer moet; de laatste regel daarvan (`ValueError: invalid literal for int() with base 10: 'x'`) is in elke versie van Python 3 gelijk.

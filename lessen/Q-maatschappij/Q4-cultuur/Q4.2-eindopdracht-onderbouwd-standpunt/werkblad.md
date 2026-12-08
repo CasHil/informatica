@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Alle scholen, enquêtes en personen in de voorbeelden zijn verzonnen. Jouw feiten niet: die zoek je op en zet je bron erbij.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Wat je nodig hebt
 
 - **Een standpunt heeft vijf delen**, elk met één vraag: 1 standpunt (wat vind ik en wat is de kernvraag?), 2 argumenten (waarom, per invalshoek?), 3 tegenargument met weerwoord (wat zeggen anderen en wat antwoord ik?), 4 voorwaarde of maatregel (wat moet er gebeuren?), 5 conclusie met zekerheid (hoe zeker ben ik?).

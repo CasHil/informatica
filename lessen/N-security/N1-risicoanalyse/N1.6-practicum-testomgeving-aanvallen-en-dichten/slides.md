@@ -35,6 +35,7 @@ Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: B. Een kwetsbaarheid is de zwakke plek zelf.
 Wie A kiest, noemt de bedreiging. Wie C kiest, noemt de aanvaller. Wie D kiest, noemt het activum.
 Minder dan 80% goed: vier woorden op het bord met één voorbeeld uit N1.1 (de fietsenstalling) en nog een keer vragen.
+Traceervraag uit D1.16, op het bord: gebruikers = {"sam": "4821"}. "Wat is gebruikers["sam"], en wat geeft "eva" in gebruikers?" ("4821" en False). Wisbordjes, ik wacht minstens drie seconden. Wie dit fout heeft, kan een opzoeking in een dictionary nog niet volgen.
 Overgang: "Vandaag zoek je zelf een kwetsbaarheid, in je eigen programma. Vorige lessen (N1.3) kenden jullie de regels al: alleen eigen code, melden. Vandaag zijn ze strenger. Eerst de spelregels."
 -->
 
@@ -120,20 +121,22 @@ Klik 1: drie pogingen, drie keer fout. Klik 2: duizend pogingen, nog steeds binn
 Vraag: "Welke test in mijn rij zei dat dit kon?" Geen enkele. "Is er een fout in de code?" Niet echt: elke regel doet wat hij moet. Wat ontbreekt is een eis: dat het aantal pogingen beperkt is.
 Dit is de ontdekking: een kwetsbaarheid is vaak een eis die er niet was. Tests bewijzen wat je bedacht hebt, niet wat je vergat.
 Zeg nog niet wat de oplossing is. De rechterkant (met grens) komt later in de les.
+De klas let op hoe snel de teller loopt. Na klik 3 verklaart een leerling waarom geen enkele test dit zag.
 -->
 
 ---
 
 # Na deze les kun je …
 
-- de spelregels voor veilig oefenen toepassen
-- in je eigen kluis twee gaten aantonen
-- beide gaten dichten en opnieuw bewijzen
+- Toepassen: de spelregels bij een voorbeeld
+- Aantonen: twee gaten, met een meting
+- Dichten: beide gaten, met hertest en nadeel
 
 Zo oefen je als aanvaller zonder iemand schade te doen.
 
 <!--
 LEERDOELEN (0:12 tot 0:13). Waarom: wie als aanvaller leert denken, bouwt beter. En je mag het alleen zo leren.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria.
 Doel 1 is gecontroleerd bij controle 2 en komt terug in het exit-ticket (vraag 1). Doel 2 controleer ik bij controle 3, bij M2 en in het exit-ticket (vraag 2). Doel 3 bij controle 4, bij M3 en in het exit-ticket (vraag 3).
 Wat er bewust niet in zit: andere aanvalstechnieken, werken met een netwerk of een echte site, en de vraag hoe groot het risico is (dat deed N1.5).
 De vier aftekenmomenten: M1 de kluis draait met tests, M2 twee gaten gemeten, M3 gedicht en opnieuw bewezen, M4 de melding.
@@ -154,7 +157,8 @@ BOUWEN, M1 (0:13 tot 0:20). Ik doe, wij doen, jij doet.
 Ik doe (1,5 minuut), in mijn editor op het grote scherm, hardop: "Eerst de gebruikers: een dictionary. Naam links, pin rechts, pin als tekst in aanhalingstekens. Dan de functie: eerst kijk ik of de naam er is. Zo niet, dan geef ik een melding terug."
 Wij doen (1,5 minuut): de klas zegt wat de tweede `if` doet: de pin vergelijken met wat er staat. "Wat moet er staan als alles goed is?" Welkom plus de naam.
 Jij doet (4 minuten): de leerlingen schrijven de drie tests (`assert`) en laten ze slagen. Wie vastzit, opent het voorbeeld op het werkblad (opdracht 1), maar typt het over en leest het.
-M1 aftekenen (loop rond): de kluis draait en alle drie de tests slagen. Dat is het bewijs dat het programma "werkt", precies zoals op slide 5.
+Instructie voor het zelfstandig werken, in het kort: wat (opdracht 1), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (7 minuten), hulp (hulpkaart, buur, ik), het werk (ik teken af bij M1; de kluis lever je morgen in), klaar (begin aan opdracht 2).
+M1 aftekenen (ik loop rond): de kluis draait en alle drie de tests slagen. Dat is het bewijs dat het programma "werkt", precies zoals op slide 5.
 Computers: de eerste minuut gaat op aan opstarten. Wie niet op tijd is, doet de eerste regels op papier.
 Pins zijn verzonnen; zeg dat nog eens.
 -->
@@ -248,6 +252,7 @@ Voorspellen: bij elke rij schrijven ze op het wisbordje True of False. Klik per 
 Zeg: "Jullie hebben geen pin gebruikt. Toch weet je nu wie er een account heeft. Welke eigenschap raakt dit?" (Vertrouwelijkheid: wie klant is, is geheim.)
 M2 aftekenen (loop rond): twee dingen gemeten en opgeschreven: het aantal pogingen bij Noor (1591) en de lijst met namen die bestaan (sam, daan: ja; eva, joep: nee).
 Wie klaar is: de derde vraag (wat staat leesbaar) opschrijven; die is voor de verdiepingsroute.
+De klas let op wat de melding verraadt. Een leerling verklaart waarom True of False genoeg is om te weten wie een account heeft.
 -->
 
 ---
@@ -359,6 +364,7 @@ clicks: 3
 HERTEST, M3 (0:39 tot 0:42). Bedien met klikken. Links de kluis van de les, rechts de kluis na de teller. De leerlingen draaien hun eigen tests en probes opnieuw; deze slide laat zien wat er moet gebeuren. Eerst voorspellen, dan klikken.
 Klik 1: drie pogingen, allebei fout. Klik 2: links gaat het door, rechts "Geblokkeerd". Klik 3: links vindt de probe de pin na 4822 pogingen, rechts stopt hij na drie.
 In hun eigen programma: `raad_pin("noor")` geeft nu ("geblokkeerd na", 3) en `bestaat` geeft voor alle vier de namen True. Als ze dat zien, is het dicht.
+Verbinding: links het beeld van slide 6, rechts na de fix: dezelfde probe, voor en na. De klas let op het verschil in de teller; een leerling verklaart waarom de probe nu stopt.
 Regel voor elke fix: de tests opnieuw én de probes opnieuw. Wie dat vergeet, merkt niet dat een fix iets anders stuk maakt (zoals de tests van slide 12).
 M3 aftekenen: alle tests groen, `raad_pin("noor")` geeft geblokkeerd na 3, en `bestaat` laat geen verschil meer zien.
 Als de probe iets anders geeft: eerst kijken of de teller bij Noor al hoger is dan 0 (de tests hebben Noor niet aangeraakt, de probe wel eerder; start het programma opnieuw).

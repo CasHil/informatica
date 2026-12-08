@@ -17,13 +17,13 @@ Referentietabel van de fout en de helling (stapje 0,01, helling afgerond op een 
 
 De tabel is een hulpmiddel voor de docent: de leerlingen meten zelf in de les, en de waarden hangen van hun keuzes af. Voor elke a geldt: de computer van de slide rekent dezelfde fouten uit.
 
-**1a.** Open antwoord. Een goed antwoord noemt de grootte van de helling en niet alleen het teken. "Helling −286, dat is heel steil, dus ver naar rechts" is beter dan "naar rechts".
+**1a.** (T2) Open antwoord. Een goed antwoord noemt de grootte van de helling en niet alleen het teken. "Helling −286, dat is heel steil, dus ver naar rechts" is beter dan "naar rechts".
 
-**1b.** Eigen aantal. De klas haalt een fout onder 2,5 vaak in 4 tot 6 metingen. Referentie: a = 0, 0,57, 0,68, 0,70 geeft 4 metingen met fout 2,16 (het recept van het voordoen). Een leerling die alleen op het teken let (a = 0, 1, 0,5, 0,75, 0,625, 0,6875) heeft 6 metingen nodig: dat is halveren zoals binair zoeken in B1.3. De helling zegt méér dan alleen de kant op: zij zegt ook hoe ver.
+**1b.** (T1) Eigen aantal. De klas haalt een fout onder 2,5 vaak in 4 tot 6 metingen. Referentie: a = 0, 0,57, 0,68, 0,70 geeft 4 metingen met fout 2,16 (het recept van het voordoen). Een leerling die alleen op het teken let (a = 0, 1, 0,5, 0,75, 0,625, 0,6875) heeft 6 metingen nodig: dat is halveren zoals binair zoeken in B1.3. De helling zegt méér dan alleen de kant op: zij zegt ook hoe ver.
 
-**1c.** Voorbeeld: "Hoe steiler de helling, hoe groter de stap, en ik ga naar de kant waar de fout daalt." Goed is elk antwoord dat de grootte van de stap aan de grootte van de helling koppelt.
+**1c.** (I) Voorbeeld: "Hoe steiler de helling, hoe groter de stap, en ik ga naar de kant waar de fout daalt." Goed is elk antwoord dat de grootte van de stap aan de grootte van de helling koppelt.
 
-## Opdracht 2: drie stappen na elkaar
+## Opdracht 2: drie stappen na elkaar (T1)
 
 | a | fout bij a | fout bij a + 0,01 | helling | stap | nieuwe a |
 | --- | --- | --- | --- | --- | --- |
@@ -37,60 +37,60 @@ Rij 2: 7,06 min 6,45 is 0,61, gedeeld door 0,01 is 61. Stap is −0,002 · 61 = 
 
 ## Opdracht 3: de stapgrootte
 
-**a.** Helling: (52,12 − 54,16) / 0,01 = −2,04 / 0,01 = −204.
+**a.** (T1) Helling: (52,12 − 54,16) / 0,01 = −2,04 / 0,01 = −204.
 
-**b.** Stap = −0,002 · (−204) = +0,408. Nieuwe a = 0,2 + 0,408 = 0,608, afgerond 0,61. De fout is 3,99: veel beter dan 54,16.
+**b.** (T1) Stap = −0,002 · (−204) = +0,408. Nieuwe a = 0,2 + 0,408 = 0,608, afgerond 0,61. De fout is 3,99: veel beter dan 54,16.
 
-**c.** Stap = −0,01 · (−204) = +2,04. Nieuwe a = 2,24. De fout is 482,89: slechter dan 54,16.
+**c.** (T2) Stap = −0,01 · (−204) = +2,04. Nieuwe a = 2,24. De fout is 482,89: slechter dan 54,16.
 
-**d.** De stap is groter dan de afstand tot de bodem (bodem ligt bij 0,70, we springen naar 2,24). Aan de overkant is de wand steiler, dus de volgende stap is nog groter. Antwoord noemt "voorbij de bodem".
+**d.** (I) De stap is groter dan de afstand tot de bodem (bodem ligt bij 0,70, we springen naar 2,24). Aan de overkant is de wand steiler, dus de volgende stap is nog groter. Antwoord noemt "voorbij de bodem".
 
 ## Opdracht 4: twee knoppen
 
-**a.** Helling van *a*: (294,20 − 299,00) / 0,01 = −4,80 / 0,01 = −480. Helling van *b*: (298,06 − 299,00) / 0,01 = −0,94 / 0,01 = −94.
+**a.** (T2) Helling van *a*: (294,20 − 299,00) / 0,01 = −4,80 / 0,01 = −480. Helling van *b*: (298,06 − 299,00) / 0,01 = −0,94 / 0,01 = −94.
 
-**b.** Nieuwe a = 0 − 0,002 · (−480) = 0,96. Nieuwe b = 0 − 0,002 · (−94) = 0,188, afgerond 0,19.
+**b.** (T2) Nieuwe a = 0 − 0,002 · (−480) = 0,96. Nieuwe b = 0 − 0,002 · (−94) = 0,188, afgerond 0,19.
 
-**c.** 299,00 min 19,85 is 279,15. De fout is ruim 15 keer zo klein.
+**c.** (T1) 299,00 min 19,85 is 279,15. De fout is ruim 15 keer zo klein.
 
-**d.** *a*. De fout hangt sterker van *a* af, omdat *a* met de uren wordt vermenigvuldigd (1 tot en met 8) en *b* met 1. Een stapje in *a* verandert de lijn bij hoge uren veel meer dan een stapje in *b*.
+**d.** (I) *a*. De fout hangt sterker van *a* af, omdat *a* met de uren wordt vermenigvuldigd (1 tot en met 8) en *b* met 1. Een stapje in *a* verandert de lijn bij hoge uren veel meer dan een stapje in *b*.
 
 ## Opdracht 5 (verdieping): de helling uit een formule
 
-**a.** Fout bij a = 1 (b = 2): (1 · 3 + 2 − 4)² = 1² = 1. Fout bij a = 1,01: (1,01 · 3 + 2 − 4)² = 1,03² = 1,0609. Helling: (1,0609 − 1) / 0,01 = 6,09.
+**a.** (T2) Fout bij a = 1 (b = 2): (1 · 3 + 2 − 4)² = 1² = 1. Fout bij a = 1,01: (1,01 · 3 + 2 − 4)² = 1,03² = 1,0609. Helling: (1,0609 − 1) / 0,01 = 6,09.
 
-**b.** 2 · (5 − 4) · 3 = 6. De gemeten 6,09 ligt er dichtbij: het kleine verschil komt van het stapje 0,01 (met een kleiner stapje, 0,001, komt er 6,009 uit). Voor dit model is de helling dus precies 2 maal (voorspeld min echt) maal uren.
+**b.** (I) 2 · (5 − 4) · 3 = 6. De gemeten 6,09 ligt er dichtbij: het kleine verschil komt van het stapje 0,01 (met een kleiner stapje, 0,001, komt er 6,009 uit). Voor dit model is de helling dus precies 2 maal (voorspeld min echt) maal uren.
 
-**c.** Fout bij b = 2,01: (3 + 2,01 − 4)² = 1,01² = 1,0201. Helling: 0,0201 / 0,01 = 2,01. Formule: 2 · 1 · 1 = 2.
+**c.** (T2) Fout bij b = 2,01: (3 + 2,01 − 4)² = 1,01² = 1,0201. Helling: 0,0201 / 0,01 = 2,01. Formule: 2 · 1 · 1 = 2.
 
-**d.** "Fout maal invoer" is de helling, op de factor 2 na. Die 2 zit in de leersnelheid. In I3.1 stond de helling in een formule en hoefde je niets te meten. Voor het neuron in I3.1 (met een uitvoer tussen 0 en 1) staat een iets andere foutmaat, en daar is "fout maal invoer" precies de helling, zonder factor 2. Het recept is dus hetzelfde: min leersnelheid maal helling.
+**d.** (I) "Fout maal invoer" is de helling, op de factor 2 na. Die 2 zit in de leersnelheid. In I3.1 stond de helling in een formule en hoefde je niets te meten. Voor het neuron in I3.1 (met een uitvoer tussen 0 en 1) staat een iets andere foutmaat, en daar is "fout maal invoer" precies de helling, zonder factor 2. Het recept is dus hetzelfde: min leersnelheid maal helling.
 
 ## Opdracht 6: Python
 
-**a.** Uitvoer: `0.701 2.719 2.155`. De beste lijn uit I2.2 is a = 0,70 en b = 2,71 met fout 2,15 (met de formule voor de kleinste kwadraten: a = 0,7024, b = 2,7143, fout 2,1548). De uitkomst van `daal` ligt er heel dicht bij.
+**a.** (T1) Uitvoer: `0.701 2.719 2.155`. De beste lijn uit I2.2 is a = 0,70 en b = 2,71 met fout 2,15 (met de formule voor de kleinste kwadraten: a = 0,7024, b = 2,7143, fout 2,1548). De uitkomst van `daal` ligt er heel dicht bij.
 
-**b.** Stapgrootte 0,0005: uitvoer ongeveer `0.791 2.213 2.568`. Na 1000 rondes is de fout nog te groot: te langzaam. Stapgrootte 0,005: de fout loopt uit de hand (een enorm getal, orde 10 tot de macht 25): de stap is te groot en de bol springt over het dal. Slide 12 liet hetzelfde zien met één knop.
+**b.** (I) Stapgrootte 0,0005: uitvoer ongeveer `0.791 2.213 2.568`. Na 1000 rondes is de fout nog te groot: te langzaam. Stapgrootte 0,005: de fout loopt uit de hand (een enorm getal, orde 10 tot de macht 25): de stap is te groot en de bol springt over het dal. Slide 12 liet hetzelfde zien met één knop.
 
-**c.** 330 rondes tot de fout onder 2,3 komt; 417 rondes tot onder 2,2. Een mogelijke aanpassing: in `daal` na de laatste regel van de lus `if fout(a, b) < 2.3:` met daarin `print(ronde + 1)` en `break`.
+**c.** (T2) 330 rondes tot de fout onder 2,3 komt; 417 rondes tot onder 2,2. Een mogelijke aanpassing: in `daal` na de laatste regel van de lus `if fout(a, b) < 2.3:` met daarin `print(ronde + 1)` en `break`.
 
-**d.** 330 rondes maal 3 aanroepen is 990 aanroepen. De toevalslus uit I2.4 deed er 200 voor fout 2,16. Bij twee knoppen is toeval dus goedkoper dan meten, in het aantal aanroepen. Het verschil komt bij meer knoppen: een willekeurige richting wijst bij heel veel knoppen nauwelijks de goede kant op (ruwweg 1 gedeeld door de wortel uit het aantal knoppen), terwijl de helling per knop de goede kant geeft.
+**d.** (I) 330 rondes maal 3 aanroepen is 990 aanroepen. De toevalslus uit I2.4 deed er 200 voor fout 2,16. Bij twee knoppen is toeval dus goedkoper dan meten, in het aantal aanroepen. Het verschil komt bij meer knoppen: een willekeurige richting wijst bij heel veel knoppen nauwelijks de goede kant op (ruwweg 1 gedeeld door de wortel uit het aantal knoppen), terwijl de helling per knop de goede kant geeft.
 
-**e.** Alles proberen: 7 tot de macht 9 is 40 353 607 lijnen. Deze methode: 10 aanroepen per ronde (1 plus 9 knoppen), dus 10 000 bij 1000 rondes. Bij een miljoen knoppen is 1 000 001 aanroepen per ronde en duizenden rondes nog altijd te veel. Echte netwerken rekenen alle hellingen tegelijk uit, achteruit door het netwerk: terugrekenen (backpropagation). Dat gebruikt de kettingregel uit wiskunde.
+**e.** (I) Alles proberen: 7 tot de macht 9 is 40 353 607 lijnen. Deze methode: 10 aanroepen per ronde (1 plus 9 knoppen), dus 10 000 bij 1000 rondes. Bij een miljoen knoppen is 1 000 001 aanroepen per ronde en duizenden rondes nog altijd te veel. Echte netwerken rekenen alle hellingen tegelijk uit, achteruit door het netwerk: terugrekenen (backpropagation). Dat gebruikt de kettingregel uit wiskunde.
 
 ## Exit-ticket
 
-1. Verschil 349,62 min 344,32 is 5,30. Gedeeld door 0,01 is 530. De helling is positief, dus *a* omlaag. (doel 1)
-2. Stap is −0,002 · 530 = −1,06. Nieuwe a = 2,00 − 1,06 = 0,94. (doel 2)
-3. De stap is groter dan de afstand tot de bodem en springt over het dal. Aan de overkant is het steiler, dus de volgende stap is nog groter: de fout groeit in plaats van te dalen. (doel 2)
+1. (T1) Verschil 349,62 min 344,32 is 5,30. Gedeeld door 0,01 is 530. De helling is positief, dus *a* omlaag. (doel 1) Veelgemaakt: 5,30 (niet gedeeld door 0,01) of "omhoog" (de helling gevolgd in plaats van er tegenin).
+2. (T1) Stap is −0,002 · 530 = −1,06. Nieuwe a = 2,00 − 1,06 = 0,94. (doel 2) Veelgemaakt: 3,06 (de stap erbij opgeteld in plaats van afgetrokken) of 1,06 (alleen de stap).
+3. (R) De stap is groter dan de afstand tot de bodem en springt over het dal. Aan de overkant is het steiler, dus de volgende stap is nog groter: de fout groeit in plaats van te dalen. (doel 2) Veelgemaakt: "de stap is te groot" zonder te zeggen wat er dan gebeurt, of "dan stopt het".
 
 ## Controlemomenten (samengevat)
 
 | Controle | Goed antwoord |
 | --- | --- |
-| Ophaalvraag | C (0,68) |
-| 1 | B (helling +122, a omlaag) |
-| 2 | D (0,68) |
-| 3 | A (0,70) |
-| 4 | B (de bol springt heen en weer en de fout groeit) |
-| 5 | C (hoe de fout verandert als b een beetje groter wordt) |
-| 6 | D (1 000 001) |
+| Ophaalvraag (T1) | C (0,68) |
+| 1 (T1) | B (helling +122, a omlaag) |
+| 2 (T1) | D (0,68) |
+| 3 (T1) | A (0,70) |
+| 4 (R) | B (de bol springt heen en weer en de fout groeit) |
+| 5 (T2) | C (hoe de fout verandert als b een beetje groter wordt) |
+| 6 (T2) | D (1 000 001) |

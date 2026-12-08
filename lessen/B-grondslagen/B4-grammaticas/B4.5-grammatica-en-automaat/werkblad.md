@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Afspraken: een **hoofdletter** is een nonterminal, een **kleine letter** is een terminal (komt in het woord), **S** is het startsymbool, en **ε** is het lege woord: een regel `A → ε` betekent dat A mag verdwijnen, dus dat het woord hier mag stoppen. In een automaat is een nonterminal een toestand, een regel `A → aB` een pijl van A naar B met a, en een regel `A → ε` maakt A tot een eindtoestand. S is de begintoestand.
 
 ## Opdracht 1: samen (even aantal a's)

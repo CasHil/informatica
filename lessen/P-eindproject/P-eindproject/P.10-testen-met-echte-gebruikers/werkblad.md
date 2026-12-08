@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............  Groep:
 
 Product van de groep: ......................................................
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 De vuistregelkaart (F1.2) en de ernstschaal (F1.3) staan op de achterkant. Je mag ze bij elke opdracht gebruiken.
 
 ## Bij de rollen (2 minuten, met je groep)

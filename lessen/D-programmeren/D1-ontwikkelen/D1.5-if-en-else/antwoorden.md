@@ -6,12 +6,12 @@ Alle programma's zijn uitgevoerd met Python 3. De foutmeldingen zijn die van Pyt
 
 | | invoer | `getal % 2` | voorwaarde | regels die draaien | op het scherm |
 | --- | --- | --- | --- | --- | --- |
-| **a.** | 8 | 0 | `0 == 0` is True | 1, 2, 3, 6 | `even` en `klaar` |
-| **b.** | 7 | 1 | `1 == 0` is False | 1, 2, 4, 5, 6 | `oneven` en `klaar` |
+| **a.** (T1) | 8 | 0 | `0 == 0` is True | 1, 2, 3, 6 | `even` en `klaar` |
+| **b.** (T1) | 7 | 1 | `1 == 0` is False | 1, 2, 4, 5, 6 | `oneven` en `klaar` |
 
 Regel 4 (`else:`) telt mee als Python er langskomt. Een leerling die bij b alleen 1, 2, 5, 6 schrijft, heeft het ook begrepen.
 
-**c.**
+**c.** (T2)
 
 | invoer | voorwaarde | regels die draaien | op het scherm |
 | --- | --- | --- | --- |
@@ -24,6 +24,8 @@ Veelgemaakte fouten:
 - Bij invoer 10 alleen `Level omhoog!`: de leerling denkt dat regel 5 bij de `if` hoort. Regel 5 springt niet in en draait altijd.
 
 ## Opdracht 2
+
+(T1)
 
 | vergelijking | uitkomst | waarom |
 | --- | --- | --- |
@@ -40,7 +42,7 @@ Veelgemaakte fout: bij `a + 3 == b` eerst `3 == b` uitrekenen. Rekenen gaat voor
 
 ## Opdracht 3
 
-**a.**
+**a.** (T1)
 
 ```python
 lengte = int(input("Hoe lang ben je in cm? "))
@@ -50,7 +52,7 @@ else:
     print("Helaas, te klein.")
 ```
 
-**b.**
+**b.** (T1)
 
 | invoer | op het scherm |
 | --- | --- |
@@ -58,15 +60,15 @@ else:
 | 120 | `Helaas, te klein.` |
 | 140 | `Stap maar in!` |
 
-**c.** Eén teken: `>=` wordt `>`. De voorwaarde is dan `lengte > 140`. Bij invoer 140 komt er nu `Helaas, te klein.`
+**c.** (T2) Eén teken: `>=` wordt `>`. De voorwaarde is dan `lengte > 140`. Bij invoer 140 komt er nu `Helaas, te klein.`
 
-**d.** 140 is de grens. Alleen op de grens zie je het verschil tussen `>` en `>=`. Met 150 en 120 geven beide programma's hetzelfde antwoord.
+**d.** (I) 140 is de grens. Alleen op de grens zie je het verschil tussen `>` en `>=`. Met 150 en 120 geven beide programma's hetzelfde antwoord.
 
 Veelgemaakte fouten: de dubbele punt vergeten, de aanhalingstekens om de tekst vergeten, `else` laten inspringen, `=>` typen in plaats van `>=`.
 
 ## Opdracht 4
 
-**a.** De drie fouten:
+**a.** (T2) De drie fouten:
 
 1. Regel 2: `=` moet `==` zijn. Het is een vraag, geen opdracht om iets te bewaren.
 2. Regel 2: de dubbele punt aan het eind ontbreekt.
@@ -80,21 +82,21 @@ else:
     print("Fout wachtwoord.")
 ```
 
-**b.** De fout met `=` op regel 2: `SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?` Python vraagt dus zelf of je `==` bedoelde. Als die verbeterd is, meldt Python op regel 2 de dubbele punt (`SyntaxError: expected ':'`), en daarna op regel 5 de inspringing (`IndentationError: expected an indented block after 'else' statement on line 4`). Python stopt steeds bij de eerste fout die het tegenkomt en voert dan nog niets uit: ook de vraag om het wachtwoord verschijnt niet.
+**b.** (T2) De fout met `=` op regel 2: `SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?` Python vraagt dus zelf of je `==` bedoelde. Als die verbeterd is, meldt Python op regel 2 de dubbele punt (`SyntaxError: expected ':'`), en daarna op regel 5 de inspringing (`IndentationError: expected an indented block after 'else' statement on line 4`). Python stopt steeds bij de eerste fout die het tegenkomt en voert dan nog niets uit: ook de vraag om het wachtwoord verschijnt niet.
 
-**c.** `Fout wachtwoord.` Voor Python zijn `"Geheim"` en `"geheim"` verschillende teksten: een hoofdletter is een ander teken dan een kleine letter. De vergelijking is False, dus het blok onder `else` draait.
+**c.** (T2) `Fout wachtwoord.` Voor Python zijn `"Geheim"` en `"geheim"` verschillende teksten: een hoofdletter is een ander teken dan een kleine letter. De vergelijking is False, dus het blok onder `else` draait.
 
 ## Opdracht 5
 
-**a.** 17, 18 en 19: net onder de grens, op de grens en net erboven. Op die plekken gaat een voorwaarde het vaakst fout, bijvoorbeeld als er `>` staat waar `>=` moet. Met 5 en 50 zie je die fout niet. Een leerling die 17 en 18 kiest met een derde waarde ver van de grens, heeft de kern ook te pakken.
+**a.** (I) 17, 18 en 19: net onder de grens, op de grens en net erboven. Op die plekken gaat een voorwaarde het vaakst fout, bijvoorbeeld als er `>` staat waar `>=` moet. Met 5 en 50 zie je die fout niet. Een leerling die 17 en 18 kiest met een derde waarde ver van de grens, heeft de kern ook te pakken.
 
-**b.** Het programma stopt op regel 2 met een TypeError: `'>=' not supported between instances of 'str' and 'int'`. `input()` geeft tekst. In het vakje zit `"18"` en geen 18, en Python kan tekst niet met `>=` vergelijken met een getal.
+**b.** (I) Het programma stopt op regel 2 met een TypeError: `'>=' not supported between instances of 'str' and 'int'`. `input()` geeft tekst. In het vakje zit `"18"` en geen 18, en Python kan tekst niet met `>=` vergelijken met een getal.
 
-**c.** Er komt `False` op het scherm, zonder foutmelding. Tekst en een getal zijn voor Python nooit gelijk. Dat is gevaarlijker: het programma stopt niet, maar kiest stilletjes altijd de weg van False. Je merkt de fout alleen als je test.
+**c.** (I) Er komt `False` op het scherm, zonder foutmelding. Tekst en een getal zijn voor Python nooit gelijk. Dat is gevaarlijker: het programma stopt niet, maar kiest stilletjes altijd de weg van False. Je merkt de fout alleen als je test.
 
 ## Opdracht 6
 
-**a.**
+**a.** (T2)
 
 ```python
 bedrag = float(input("Bedrag? "))
@@ -103,7 +105,7 @@ if bedrag >= 50:
 print("Te betalen:", bedrag)
 ```
 
-**b.**
+**b.** (T1)
 
 | invoer | te betalen |
 | --- | --- |
@@ -111,13 +113,13 @@ print("Te betalen:", bedrag)
 | 50 | `45.0` |
 | 49.99 | `49.99` |
 
-**c.** Bij een bedrag onder de 50 euro hoeft er niets te gebeuren. Het blok wordt overgeslagen en het programma gaat verder bij de regel die niet inspringt. Een `else` is alleen nodig als er in het andere geval ook iets moet gebeuren.
+**c.** (I) Bij een bedrag onder de 50 euro hoeft er niets te gebeuren. Het blok wordt overgeslagen en het programma gaat verder bij de regel die niet inspringt. Een `else` is alleen nodig als er in het andere geval ook iets moet gebeuren.
 
 Veelgemaakte fouten: `int()` gebruiken, waardoor 49.99 een foutmelding geeft; de `print` in het blok zetten, waardoor er onder de 50 euro niets op het scherm komt.
 
 ## Opdracht 7
 
-**a.**
+**a.** (T2)
 
 ```python
 a = int(input("Eerste getal? "))
@@ -128,13 +130,13 @@ else:
     print("Het grootste getal is", b)
 ```
 
-**b.** Bij 4 en 4 laat het programma `Het grootste getal is 4` zien. `4 > 4` is False, dus het blok onder `else` draait en het programma laat `b` zien. Dat klopt toch, want de getallen zijn gelijk. Wie liever "ze zijn gelijk" meldt, heeft een derde weg nodig: dat is de les van volgende keer.
+**b.** (I) Bij 4 en 4 laat het programma `Het grootste getal is 4` zien. `4 > 4` is False, dus het blok onder `else` draait en het programma laat `b` zien. Dat klopt toch, want de getallen zijn gelijk. Wie liever "ze zijn gelijk" meldt, heeft een derde weg nodig: dat is de les van volgende keer.
 
 ## Exit-ticket
 
-1. `7 != 7` is `False`. `5 <= 5` is `True`.
-2. `klein` en daaronder `klaar`. `12 > 12` is False, dus het blok onder `else` draait. De laatste regel springt niet in en draait altijd.
-3. Bijvoorbeeld:
+1. (T1, doel 1) `7 != 7` is `False`. `5 <= 5` is `True`. Veelgemaakte fout: `7 != 7` True (`!=` gelezen als "is gelijk aan").
+2. (T1, doel 2) `klein` en daaronder `klaar`. `12 > 12` is False, dus het blok onder `else` draait. De laatste regel springt niet in en draait altijd.
+3. (T2, doel 3) Bijvoorbeeld:
 
 ```python
 if temperatuur < 0:
@@ -144,5 +146,7 @@ else:
 ```
 
 De naam van de variabele mag anders zijn. Een regel ervoor die de temperatuur vraagt, zoals `temperatuur = float(input("Temperatuur? "))`, is goed maar hoeft niet. Goed is ook de omgekeerde vorm met `temperatuur >= 0` en de twee blokken omgewisseld. Let op de dubbele punten, de inspringing en `<` (niet `<=`: bij precies 0 graden is het geen vorst volgens de opgave).
+
+Veelgemaakte fouten bij vraag 3: de dubbele punt vergeten, `else` laten inspringen, of `=` typen waar `<` moet.
 
 Veelgemaakte fouten bij vraag 2: `groot` (de leerling leest `>` als `>=`), of alleen `klein` (de leerling denkt dat de laatste regel bij de `else` hoort).

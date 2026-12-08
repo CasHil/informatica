@@ -33,6 +33,8 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit E1.1. Iedereen schrijft, op mijn teken t
 Goed: A. Het werkgeheugen is een chip die je kunt aanraken.
 Wie B kiest, rekent het geheugen tot de software, misschien door D1.2 (variabelen in het geheugen). Het geheugen zelf is hardware; het besturingssysteem regelt hoe het gebruikt wordt.
 Mondeling vervolg: "In D1.2 zat x = 5 in het geheugen. Vandaag openen we dat geheugen en kijken we hoe de processor erbij komt."
+Tweede vraag mondeling, uit D1.13: "Welke index heeft het eerste element van een lijst?" (nul). Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Het eerste vakje van het geheugen heeft ook adres 0.
+Was minder dan 80% goed bij vraag 2 van het exit-ticket van E1.1, dan speel ik de reis van Opslaan (slide 9 van E1.1) eerst in één minuut opnieuw af.
 -->
 
 ---
@@ -86,15 +88,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Zeggen wat processor, werkgeheugen en opslag doen
-- Opdrachten met adres en inhoud uitvoeren
-- Uitleggen waarom niet-opgeslagen werk verdwijnt
+- Beschrijven: wat elk onderdeel doet
+- Uitvoeren: opdrachten met adres en inhoud
+- Voorspellen: wat verdwijnt bij stroomuitval
 
 </Stagger>
 
 <!--
 DOELEN (0:14 tot 0:15). De doelen komen bewust na het kluisjesspel.
 Waarom dit ertoe doet: wie weet wat waar staat, snapt waarom een computer langzaam wordt als het werkgeheugen vol is, en waarom je werk kwijt kunt raken.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria voor het exit-ticket.
 Doel 1 komt terug bij controle 3 en in het exit-ticket, doel 2 bij controle 1, 2 en 4, doel 3 bij controle 3 en in het exit-ticket.
 -->
 
@@ -134,6 +137,7 @@ Klik 5: "A = A + B. Dit doet de processor zelf, in zijn eigen vakjes. Er gaat ni
 Klik 6: "SCHRIJF A naar 6. Nu stuur ik twee dingen: het adres en de inhoud."
 Klik 7: "Vakje 6 is overschreven: de oude 9 is weg. Schrijven wist wat er stond. Lezen niet."
 Zeg elke keer dezelfde zin: "Ik zeg een adres. Ik krijg een inhoud." (lezen) en "Ik zeg een adres en een inhoud." (schrijven).
+De klas let op wat er in vakje 3 staat vóór en na het lezen. Na klik 7 verklaart een leerling (naamstokje) waarom lezen niets verandert en schrijven wel. Haakt iemand af, dan doe ik die opdracht nog eens met de kluisjes van slide 4 en noem ik de waarden van A en B hardop.
 -->
 
 ---
@@ -168,6 +172,7 @@ Klik 2: "Je opent je verslag: ook een kopie."
 Klik 3: "Je typt een nieuwe alinea. Die staat alleen in het werkgeheugen, de opslag heeft de oude versie nog. Daarom moet je op Opslaan klikken."
 Klik 4: "De stroom valt uit. Het werkgeheugen is leeg. Wat je niet had opgeslagen, is weg. In de opslag staat nog de oude versie."
 Woordgebruik: in de winkel heet de opslag vaak "geheugen" ("128 GB geheugen"). In dit vak zeggen we: werkgeheugen en opslag.
+De klas let op: welke kopie in het werkgeheugen staat en welke versie in de opslag. Na klik 4 verklaart een leerling waarom de nieuwe alinea weg is en de oude versie niet.
 Bewust niet: hoe een SSD of RAM-chip werkt, en de tussenvormen (cache). De opslag is trager dan het werkgeheugen; een getal noem ik niet.
 -->
 
@@ -235,12 +240,21 @@ Minder dan 80% goed: de tabel samen afmaken, regel voor regel, voor zelfstandig 
 
 - Havo: opdracht 3 en 4
 - Vwo: opdracht 4 en 5
-- Klaar? Opdracht 6
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 3 en 4 goed gingen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 6 is huiswerk) en klaar (opdracht 6, a en b op papier).
+Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 4. Ik vraag bij opdracht 3 "Wat is je volgende stap?" en bij opdracht 4 "Hoe controleer je dat?".
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Havo: opdracht 3 ongeveer 4 minuten, opdracht 4 ongeveer 4 minuten. Vwo: opdracht 4 ongeveer 3, opdracht 5 ongeveer 6 minuten.
 Opdracht 6 is huiswerk en heeft een computer met Python nodig.
 -->
@@ -257,7 +271,7 @@ Opdracht 6 is huiswerk en heeft een computer met Python nodig.
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 de processor rekent en voert opdrachten uit, het werkgeheugen bewaart tijdelijk wat nu gebruikt wordt, de opslag bewaart blijvend (doel 1). 2 A is 8, daarna 16, dus 16 op adres 5 (doel 2). 3 alles wat je niet had opgeslagen (doel 3).
-Ik sorteer de briefjes na de les op vraag 2: wie 8 schrijft, mist de optelling; wie 4 schrijft, verdubbelt het adres in plaats van de inhoud.
+Ik sorteer de briefjes na de les op vraag 2 en noteer per antwoord het percentage: wie 8 schrijft, mist de optelling; wie 4 schrijft, verdubbelt het adres in plaats van de inhoud. Is minder dan 80% goed bij vraag 2, dan doe ik aan het begin van E1.3 eerst één extra reeks van drie regels op het bord.
 -->
 
 ---

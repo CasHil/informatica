@@ -30,6 +30,7 @@ clicks: 1
 VOORKENNIS (0:00 tot 0:01). Ophalen uit R2.5. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna klikken.
 Goed is C: het controlefeit, iets wat je zonder het model weet, zoals de metingen van R2.3 maar dan vooraf. De uitvoer van je partner (A) kan dezelfde fout hebben. Je vraag (B) komt pas na het controleren. Een tweede run (D) geeft bij een model zonder toeval hetzelfde, en bij toeval nog geen controle.
 Minder dan 80% goed: nog één keer het controlefeit van het konijnenmodel noemen: het aantal stopt bij de plaats. Brug: "Dat laat je nu aan je buurtweetal zien."
+Tweede vraag mondeling, uit R1.4: "Wat doet random.seed in een model met toeval?" (de toevalsgetallen worden herhaalbaar: dezelfde seed, dezelfde run). Ik heb dat straks nodig bij de herhaling in het proefplan. Ik wacht minstens drie seconden, kies met een naamstokje en laat een tweede leerling het antwoord in eigen woorden herhalen.
 -->
 
 ---
@@ -60,10 +61,10 @@ Konijnen, groei 0,5, begin 20. Wat gebeurt er met de tijd als het eiland groter 
 <Keuze :opties="['Dubbel zo lang', 'Een paar jaar langer', 'Even lang', 'Korter']" :goed="1" />
 
 <!--
-ONTDEKKEN (0:05 tot 0:08). Voordat we het model draaien: voorspel. Iedereen schrijft een letter op het wisbordje, tegelijk omhoog. Daarna pas klikken.
+ONTDEKKEN (0:05 tot 0:08). Voordat we het model draaien: voorspel. Iedereen schrijft een letter op het wisbordje, tegelijk omhoog. Daarna pas klikken. Ik zeg waarop de klas let: hoeveel jaar erbij per verdubbeling van de plaats.
 Goed is B: het model geeft 12, 13 en 15 jaar. Elke verdubbeling van de plaats kost een tot twee jaar. Een eiland van 2000 is dus 4 keer zo groot als een van 500, en het kost maar 3 jaar meer.
 De meeste leerlingen denken A: dubbel zo groot is dubbel zo lang. Dat is de verrassing. Vraag: "Waarom niet? Wat doet het model in het begin?" In het begin groeit het aantal bijna zonder remming (20 konijnen op 2000 plaatsen zijn nog niets); de rem werkt pas laat. Dus de plaats telt pas aan het eind.
-Zeg: "Dit had ik niet geweten zonder het model. Dat is waar een model goed voor is. En zo'n vraag moet je goed stellen. Hoe? Dat is vandaag."
+Een leerling verklaart waarom de tijd weinig meegroeit. Zeg: "Dit had ik niet geweten zonder het model. Dat is waar een model goed voor is. En zo'n vraag moet je goed stellen. Hoe? Dat is vandaag."
 -->
 
 ---
@@ -75,7 +76,7 @@ clicks: 3
 <Vragenzeef />
 
 <!--
-ONTDEKKEN (0:08 tot 0:11). Eén klik per versie. Voor elke klik zeggen tweetallen op het wisbordje wat er aan de vraag ontbreekt; ik kies er één.
+ONTDEKKEN (0:08 tot 0:11). Eén klik per versie. Voor elke klik zeggen tweetallen op het wisbordje wat er aan de vraag ontbreekt; ik kies er één. Ik zeg waarop ze letten: kun je het getal in de vraag meten? Na klik 3 verklaart een leerling waarom de eerste versie geen vraag voor een model was.
 Klik 0: "Wat gebeurt er met de konijnen als het eiland kleiner wordt?" Wat meet je? Waarmee vergelijk je? Dit is geen vraag voor een model.
 Klik 1: "Hoe snel groeit het aantal?" Beter, maar het woord snel kun je niet meten.
 Klik 2: de vraag met een getal om te meten (het jaar waarin 90% van de plaats vol is) en de waarden die je verandert (500, 1000, 2000). Dit kan het model beantwoorden.
@@ -91,16 +92,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een vraag stellen die je model beantwoordt
-- Een eerlijke proef doen en de uitkomst vastleggen
-- Een conclusie met getallen en voorwaarden schrijven
+- Stellen: een vraag die je model beantwoordt
+- Uitvoeren: één instelling veranderen, uitkomsten tabelleren
+- Schrijven: een conclusie in drie delen
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). De doelen komen na de ontdekking: de leerlingen hebben net zelf gezien hoe een vage vraag scherp wordt.
 Waarom dit ertoe doet: een model dat draait is nog geen onderzoek. Pas met een eerlijke proef en een conclusie die in het model blijft, weet je iets wat je eerst niet wist. Dat deden we met de epidemie in R2.4.
-Doel 1 controleer ik bij mijlpaal 3, doel 2 bij CONTROLE 1 en mijlpaal 4, doel 3 bij CONTROLE 2 en in het verslag.
+Per doel een werkwoord en hoe je het laat zien. Doel 1 controleer ik bij mijlpaal 3, doel 2 bij CONTROLE 1 en mijlpaal 4, doel 3 bij CONTROLE 2 en in het verslag.
 -->
 
 ---
@@ -217,15 +218,15 @@ Dit staat ook op het werkblad onder "Beoordeling en eigen werk".
 
 # Deel 1: vraag en proefplan
 
-- Schrijf je vraag op
-- Vul de vijf regels van het plan in
-- Check: kan je model de vraag beantwoorden?
-- Laat mijlpaal 3 aftekenen
+- Wat: vraag, plan, check met je model
+- Hoe: alleen, eerste twee minuten zonder hulp
+- Hulp: hulpkaart, dan buur, dan ik
+- Klaar? Laat mijlpaal 3 aftekenen
 
 <Timer :minuten="6" />
 
 <!--
-PRACTICUM, deel 1 (0:27 tot 0:33). Ieder voor zich op papier, op hetzelfde model als de partner. Elke leerling stelt een eigen vraag; de partners moeten dus niet dezelfde vraag stellen.
+PRACTICUM, deel 1 (0:27 tot 0:33). Ik zeg de zes punten: wat (de vraag, de vijf regels van het plan en de check of je model de vraag kan beantwoorden), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik teken mijlpaal 3 af) en klaar (mijlpaal 3 laten aftekenen). Ieder voor zich op papier, op hetzelfde model als de partner. Elke leerling stelt een eigen vraag; de partners moeten dus niet dezelfde vraag stellen.
 Ik loop langs en teken mijlpaal 3 af: staat er een vraag met een getal om te meten, verandert één instelling, staat vast wat gelijk blijft, wordt het aantal herhalingen genoemd (bij toeval: minstens 20)?
 Wie dat niet haalt: één opmerking en terug. De voorbeeldvragen per model staan in de antwoorden; pak er een uit als een leerling vastzit.
 -->
@@ -234,15 +235,15 @@ Wie dat niet haalt: één opmerking en terug. De voorbeeldvragen per model staan
 
 # Deel 2: proeven en conclusie
 
-- Draai je proef, zet de uitkomst in de tabel
-- Schrijf de conclusie in drie delen
-- Laat mijlpaal 4 aftekenen
-- Werk je logboek bij
+- Wat: proef, tabel, conclusie in drie delen
+- Hoe: alleen, eerste twee minuten zonder hulp
+- Hulp: hulpkaart, dan buur, dan ik
+- Klaar? Laat mijlpaal 4 aftekenen
 
 <Timer :minuten="13" />
 
 <!--
-PRACTICUM, deel 2 (0:33 tot 0:46). Computers. Typer en meelezer zijn weg: elke leerling draait zijn eigen proef met het gezamenlijke model. Als iemand kan, werken partners aan naast elkaar en vergelijken ze de uitkomsten.
+PRACTICUM, deel 2 (0:33 tot 0:46). Ik zeg de zes punten: wat (de proef, de tabel en de conclusie in drie delen), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik teken mijlpaal 4 af; het logboek werk je bij) en klaar (een tweede proef). Computers. Typer en meelezer zijn weg: elke leerling draait zijn eigen proef met het gezamenlijke model. Als iemand kan, werken partners aan naast elkaar en vergelijken ze de uitkomsten.
 Wat ik zie: een proef met twee veranderde instellingen, een conclusie zonder voorwaarden, een model met toeval dat één keer gedraaid is. Dan zeg ik: "Wat veranderde je? Wat blijft gelijk? Hoe vaak draaide je?"
 0:44: "Leg je pen neer. Schrijf in je logboek wat af is en wat je thuis doet." Mijlpaal 4 is ook huiswerk als je er niet uitkomt.
 -->
@@ -258,6 +259,6 @@ Wat ik zie: een proef met twee veranderde instellingen, een conclusie zonder voo
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, ieder voor zich. Inleveren bij de deur.
 Vraag 1 (doel 1 en 2): de vraag met één getal om te meten en één veranderde instelling. Vraag 2 (doel 3): in dit model, getallen, voorwaarden. Vraag 3: inleverdatum en gesprek.
-Wie vraag 2 niet heeft: eerst terug naar slide 9 en 10. Na de les sorteer ik de briefjes op vraag 2 en spreek ik die leerlingen in het gesprek.
+Wie vraag 2 niet heeft: eerst terug naar slide 9 en 10. Na de les sorteer ik de briefjes op vraag 2, noteer ik het percentage per antwoord en bespreek ik die leerlingen in het gesprek.
 Afsluiting van het thema (0:49 tot 0:50): "Jullie hebben een model gebouwd, het getest en er iets mee onderzocht. Dat is wat een computationeel wetenschapper doet. Wat jullie niet hebben: een model dat waar is. Het model is een model; dat zeg je in je conclusie."
 -->

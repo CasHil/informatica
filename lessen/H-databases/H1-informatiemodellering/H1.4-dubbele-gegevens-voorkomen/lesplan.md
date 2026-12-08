@@ -16,13 +16,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. in een lijst met dubbele gegevens aanwijzen wat dubbel staat en voorspellen welke fout dat geeft bij wijzigen, toevoegen en verwijderen;
-2. per kolom van een lijst bepalen bij welk ding ze hoort, met de test "de ... van de ...";
-3. een lijst normaliseren: één waarde per cel, elk ding in een eigen tabel, en controleren dat er niets verloren is gegaan.
+1. **voorspellen** welke fout dubbele gegevens geven bij wijzigen, toevoegen en verwijderen (begrijpen). Je laat het zien door in een lijst aan te wijzen wat dubbel staat en op te schrijven wat er misgaat;
+2. per kolom van een lijst **bepalen** bij welk ding ze hoort, met de test "de ... van de ..." (toepassen). Je laat het zien door bij elke kolom de test hardop te zeggen en de kolom aan te wijzen die niet past;
+3. een lijst **normaliseren** (toepassen): één waarde per cel, elk ding in een eigen tabel. Je laat het zien door de tabellen op te schrijven en een rij uit de lijst er weer uit terug te lezen.
 
 Waarom dit ertoe doet: een database die hetzelfde feit op meer plekken bewaart, spreekt zichzelf vroeg of laat tegen. Wie goed normaliseert, hoeft nooit op meer dan één plek te wijzigen. Het is ook de controle op je eigen tabellen uit H1.3.
 
-De doelen komen op slide 7, na de ontdekking. Dat is een bewuste keuze: de klas ontdekt eerst zelf drie fouten die dubbele gegevens geven, en knipt de lijst zelf in stukken. Daarna krijgt het idee een naam.
+De doelen komen op slide 7, na de ontdekking. Dat is een bewuste keuze: de klas ontdekt eerst zelf drie fouten die dubbele gegevens geven, en knipt de lijst zelf in stukken. Daarna krijgt het idee een naam. De slide toont per doel het werkwoord en het criterium.
 
 **Aanname:** H1.1 (entiteiten, attributen, verbanden), H1.2 (ER-diagram, sleutel) en H1.3 (van model naar tabellen, tussentabel) zijn gegeven. De klas weet daar dat een entiteit een tabel wordt, dat de verwijzing aan de N-kant komt en dat een veel-op-veel-verband een tussentabel krijgt; ik gebruik "tabel" en "verwijzing" en noem in opdracht 4c de tussentabel. Een "ding" in deze les is een entiteit uit H1.1; ik zeg dat één keer hardop bij slide 12. De les bouwt niet op de Smash-casus: ze heeft eigen gegevens (de schoolbieb, een pizzeria, een sportclub, concertkaartjes), maar opdracht 5e laat de leerling de tabellen uit H1.3 zelf controleren. H1.3 eindigt met de vraag "hoe voorkom je dat een feit op meer plekken staat?"; ik pak die op in de afsluiting van de ophaalvraag (slide 2). C5.1 (tabel, primaire sleutel, verwijzing) en C5.4 (JOIN, om de gegevens weer samen te zetten) komen uit de kern. De termen "normaliseren" en "redundantie" zijn nieuw. De officiële namen "eerste, tweede en derde normaalvorm" komen alleen in de vwo-opdracht (opdracht 6) voor. In deze les staan namen (Sam, Noor) als sleutel van een tabel, om de lijsten kort en leesbaar te houden. Dat botst met H1.2, waar de klas leerde dat een naam geen goede sleutel is (drie Sams). Daarom zeg ik bij slide 14 vooraf dat hier elke naam maar één keer voorkomt en dat je in het echt een nummer kiest, en op het werkblad staat dat ook. De bieb krijgt de nummers op slide 5 (klik 3): `uitleningen(uitleen_id, lid_id, boek_id, datum)`, `leden(lid_id, naam, klas)`, `klassen(klas, mentor)` en `boeken(boek_id, titel, schrijver)`. Die vorm bouwt H1.5. H1.5 bouwt de bieb van deze les met SQL; ik geef H1.5 de vier tabellen uit opdracht 1.
 
@@ -46,6 +46,8 @@ Woorden in deze les: **redundantie** (hetzelfde feit staat op meer dan één ple
 
 Tijden: 3 + 9 + 1 + 3 + 3 + 4 + 5 + 3 + 3 + 11 + 4 + 1 = 50 minuten.
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 14: 5 minuten, waarin de klas de test meezegt.
+
 Loopt de les uit: laat klik 3 op slide 5 (de tabellen met nummers) vallen (H1.5 geeft de nummers zelf en begint met de vier tabellen), doe controle 2 mondeling en neem het zelfstandig werken terug tot 8 minuten (alleen opdracht 3a tot en met 3c voor havo en vwo; de rest wordt huiswerk). Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
@@ -56,6 +58,8 @@ Loopt de les uit: laat klik 3 op slide 5 (de tabellen met nummers) vallen (H1.5 
 - Wie A (4) kiest, denkt dat de woonplaats bij elk cijfer staat: de leerling heeft de tabellen van C5.1 niet voor ogen.
 - Wie B (14) kiest, denkt aan de grote lijst uit C5.1 (14 aanpassingen).
 - Wie D (24) telt alle cijfers.
+
+- Tweede vraag, mondeling, uit C5.4: "Hoe zet je de gegevens van twee tabellen weer samen in een zoekopdracht?" Met `JOIN ... ON`: de regel na `ON` zegt welke rij bij welke rij hoort. Dat heb ik straks nodig bij het teruglezen van een rij uit gesplitste tabellen. Wie dat niet weet, kent de verwijzing van C5.1 nog niet goed genoeg: ik laat de uitleenlijst van slide 5 (klik 3) later extra rustig zien.
 
 Daarna zeg ik: "In C5.1 kozen jullie zelf voor losse tabellen. Vorige les eindigde met de vraag hoe je voorkomt dat een feit op twee plekken staat en elkaar tegenspreekt. Vandaag zien jullie zelf wat er misgaat en leer je voor elke tabel te beslissen."
 
@@ -70,11 +74,13 @@ Elke stap brengt één nieuw idee. Tussen de stappen doet de leerling iets.
 | 2 | 10 | Eén waarde per cel | Geen naam "eerste normaalvorm" (opdracht 6) |
 | 3 | 12 | Elke kolom hoort bij het ding dat ze beschrijft: de test "de ... van de ..." | Geen pijlen of afhankelijkheden (opdracht 6) |
 
+**Verbinding:** op slide 8 wijs ik bij elke fout terug naar opdracht 1a, 1b en 1c van slide 4 (van ontdekking naar vakterm), en op slide 5 (klik 3) zeg ik dat het nummer in de tabel dezelfde verwijzing is als in C5.1 (van de vorige unit naar deze les).
+
 **Ontdekken (slide 3 tot en met 6, 9 minuten).**
 
 1. Slide 3, 5 minuten, werkblad opdracht 1: ik laat de uitleenlijst zien, zeg in één zin dat de bieb alle uitleningen in één lijst bijhoudt, en lees de drie situaties voor: a (nieuwe mentor van 4H: hoeveel plekken?), b (een nieuw boek, nog niet geleend: welke regel schrijf je?), c (rij 4 wissen: wat weet je dan niet meer?). Tweetallen schrijven de antwoorden op. Ik zeg niets over normaliseren. Vragen die helpen: "Wat staat hier steeds opnieuw?" "Wat moet je verzinnen om de regel te kunnen schrijven?"
 2. Slide 4, 2 minuten: eerst twee tweetallen hun antwoord laten zeggen, dan klik 1 (zes plekken voor de mentor), klik 2 (het nieuwe boek: je moet een lid en een datum verzinnen), klik 3 (rij 4 wissen: het boek en Tim Ouwens zijn weg). Ik vraag: "Alle drie komen door hetzelfde. Waardoor?" Een leerling zegt: dingen die bij elkaar horen staan door elkaar, en dingen staan dubbel.
-3. Slide 5, 2 minuten, werkblad opdracht 1d: klik 0, de tweetallen tekenen streepjes onder de kolommen die bij elkaar horen (1 minuut). Dan klik 1 (vier groepen in kleur), klik 2 (de vier tabellen), klik 3 (de nummers). Ik vraag: "Hoe weet je nu welk lid bij uitlening 4 hoort?" Ze zeggen: met een nummer, zoals in C5.1.
+3. Slide 5, 2 minuten, werkblad opdracht 1d: klik 0, de tweetallen tekenen streepjes onder de kolommen die bij elkaar horen (1 minuut). Dan klik 1 (vier groepen in kleur), klik 2 (de vier tabellen), klik 3 (de nummers). Ik vraag: "Hoe weet je nu welk lid bij uitlening 4 hoort?" Ze zeggen: met een nummer, zoals in C5.1. Voor klik 1 voorspelt de klas welke kolommen bij elkaar blijven; ik laat hen letten op welke kolommen bij hetzelfde ding horen en op wat in elke tabel maar één keer staat. Na klik 2 verklaart een leerling waarom `klas` en `mentor` samen een eigen tabel krijgen.
 4. Slide 6: "Elke tabel gaat over één soort ding." Een leerling zegt het in eigen woorden. Ik zeg: "Dit knippen heet normaliseren."
 
 ## Voordoen (hardop denken)
@@ -96,7 +102,7 @@ Wat ik bewust niet doe: nummers als sleutel voor klant en pizza (dat komt in H1.
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten, plus de ophaalvraag. Elke keer schrijft iedereen op een wisbordje en steekt tegelijk op. Ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten, plus de ophaalvraag. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -119,21 +125,30 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 17, 11 minuten.** Alleen starten als moment 3 en 4 goed gingen. Anders opdracht 3a en 3b klassikaal doen en de zelfstandige tijd inkorten. De les is op papier: er is geen computer nodig en niets om op te starten.
+**Slide 17, 11 minuten.** Begin pas als moment 3 en 4 goed gingen. Gingen ze niet goed, doe dan opdracht 3a en 3b eerst klassikaal en kort het zelfstandig werken in. De les is op papier: er is geen computer nodig en niets om op te starten.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 3 | Dierenartsenpraktijk: drie tabellen uit één lijst | in de les | in de les | havo 7, vwo 5 |
-| 4 | Zomerkamp: één waarde per cel, dan splitsen | in de les | huiswerk | 4 |
-| 5 | Is dit al goed? Wat is niet fout | huiswerk | huiswerk | n.v.t. |
-| 6 | Wat bepaalt wat? De normaalvormen | niet | in de les (6a en 6b) | 6 |
-| 7 | Soms staat het wel dubbel | huiswerk | huiswerk | n.v.t. |
+De instructie telt mee in de elf minuten en staat ook op de slide:
+
+- Wat: havo opdracht 3 en 4; vwo opdracht 3, 6a en 6b. Vond je de uitleg lastig, begin dan met 3a en 3b.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: elf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat niet af is, en opdracht 5 en 7, doe je thuis.
+- Klaar: opdracht 5.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 3 | vastzetting | Dierenartsenpraktijk: drie tabellen uit één lijst | in de les | in de les | havo 7, vwo 5 |
+| 4 | verdieping | Zomerkamp: één waarde per cel, dan splitsen | in de les | huiswerk | 4 |
+| 5 | verdieping | Is dit al goed? Wat is niet fout | huiswerk | huiswerk | n.v.t. |
+| 6 | verdieping | Wat bepaalt wat? De normaalvormen | niet | in de les (6a en 6b) | 6 |
+| 7 | verdieping | Soms staat het wel dubbel | huiswerk | huiswerk | n.v.t. |
 
 Havo: opdracht 3 en 4 in de les, samen 11 minuten. Vwo: opdracht 3 en 6a en 6b in de les, samen 11 minuten. Wie klaar is, doet opdracht 5. Wie opdracht 3 niet afkrijgt, laat 3d en 3e voor huiswerk.
 
 **Huiswerk:** havo opdracht 5 en 7 (ongeveer 15 minuten). Vwo opdracht 4, 6c, 6d en 7 (ongeveer 25 minuten).
 
-Ik loop eerst langs de leerlingen die bij moment 3 of 4 een foute letter hadden, en ik vraag alleen: "Zeg de test hardop bij deze kolom."
+Wie bij moment 3 of 4 een foute letter had, werkt de eerste minuten met mij aan opdracht 3a en 3b en gaat daarna zelfstandig verder. Ik loop eerst langs die leerlingen en vraag alleen: "Zeg de test hardop bij deze kolom." Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 3 en 4 vraag ik "Hoe controleer je dat je niets kwijt bent?", bij 5 en 7 "Wat is je volgende stap?"
 
 ## Afsluiting (exit-ticket)
 
@@ -143,27 +158,33 @@ Ik loop eerst langs de leerlingen die bij moment 3 of 4 een foute letter hadden,
 2. `afspraken(afspraak, patiënt, tandarts, kamer)`: welke kolom hoort niet thuis, en waar zet je hem? (doel 2 en 3: `kamer` hoort bij de tandarts, dus `tandartsen(tandarts, kamer)` en in `afspraken` blijft `tandarts` als verwijzing)
 3. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 2. Bij veel fouten begin ik H1.5 met één extra splitsopgave.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %. Vraag 2: `kamer` goed … %, `patiënt` weggehaald … %, `kamer` bij `afspraken` gelaten … %, anders … %. Is minder dan 80% goed bij vraag 2, dan begin ik de volgende les met één extra splitsopgave op het bord, nog vóór de ophaalvraag.
 
 **Slide 19, 1 minuut:** vooruitblik. We hebben nu vier tabellen op papier: `uitleningen`, `leden`, `klassen` en `boeken`. Volgende les (H1.5) typen we ze in met SQL.
 
 ## Differentiatie havo/vwo
 
-- **Havo:** de test "de ... van de ..." en het splitsen (opdracht 3 en 4), en opdracht 5 en 7 als huiswerk.
-- **Vwo:** opdracht 6: schrijf op welke kolom welke bepaalt (een pijl), en gebruik de officiële namen eerste, tweede en derde normaalvorm. Een kolom die van een deel van een samengestelde sleutel afhangt (6c) is het nieuwe gevaar. Alles wat ze in de les doen blijft op papier.
-- **Sneller klaar (beide):** opdracht 5 (met 5e: de tabellen van H1.3 controleren) en 7.
+- **Havo:** de test "de ... van de ..." en het splitsen (opdracht 3 vastzetting en 4 verdieping), en opdracht 5 en 7 (verdieping) als huiswerk.
+- **Vwo:** opdracht 6 (verdieping): schrijf op welke kolom welke bepaalt (een pijl), en gebruik de officiële namen eerste, tweede en derde normaalvorm. Een kolom die van een deel van een samengestelde sleutel afhangt (6c) is het nieuwe gevaar. Alles wat ze in de les doen blijft op papier.
+- **Sneller klaar (beide):** opdracht 5 (verdieping, met 5e: de tabellen van H1.3 controleren) en 7.
 - **Meer steun nodig:** alleen opdracht 3a en 3b, en de test "de ... van de ..." met mij erbij, kolom voor kolom. Opdracht 3 mag bij elke kolom ook met een kleur gedaan worden.
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| "Dubbel" betekent elke waarde die vaker voorkomt | Leerling wil `leerling_id` in `cijfers` weghalen (opdracht 5a) | Een verwijzing herhaalt een nummer, maar het feit zelf staat één keer. Vraag: "Staat hier een gegeven over de leerling, of alleen zijn nummer?" |
-| Een lijstje in een cel is hetzelfde als meer rijen | Antwoord A, B of C bij moment 2 | "Hoe zoek je iedereen die judo doet?" In een cel met een lijstje moet je in tekst zoeken |
-| Alles splitsen is beter | Leerling maakt van elke kolom een tabel | Een kolom die bij de rij hoort ("de datum van de reis") blijft. Alleen wat bij een ander ding hoort, gaat weg |
-| Na het splitsen is informatie weg | Zegt "nu weet je niet meer welke klant bij welke bestelling hoort" | De controle: lees bestelling 3 terug. Een verwijzing houdt het verband vast |
-| De sleutel is "gewoon een nummer" en hoort er niet bij | Antwoord D bij moment 3 | De sleutel hoort bij de rij: de test "de ... van de ..." begint daarom met "waar gaat één rij over?" |
-| Namen als sleutel is goed genoeg | Vraag "wat als er twee Sams zijn?" | Goed gezien, dat leerde H1.2 al. De les gebruikt namen om het kort te houden; de bieb krijgt op slide 5 (klik 3) een nummer en H1.5 bouwt die tabellen |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Redundantie | redundantie | Hetzelfde feit staat op meer dan één plek | De mentor van 4H in zes rijen van de uitleenlijst | `leerling_id` in `cijfers`: dat is een verwijzing |
+| Normaliseren | normaliseren | Een tabel zo opdelen dat elk feit op één plek staat | De uitleenlijst in vier tabellen knippen | Een kolom weghalen waardoor gegevens verdwijnen |
+| De test | de test "de ... van de ..." | Zeg "de kolom van het ding": klinkt het gek, dan hoort de kolom bij een ander ding | "Het adres van de bestelling" klinkt gek: het adres hoort bij de klant | "De datum van de reis" klinkt goed: de datum blijft |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| "Dubbel" betekent elke waarde die vaker voorkomt | Leerling wil `leerling_id` in `cijfers` weghalen (opdracht 5a) | Op slide 8 zeggen dat het om een feit gaat, niet om een waarde | Een verwijzing herhaalt een nummer, maar het feit zelf staat één keer. Vraag: "Staat hier een gegeven over de leerling, of alleen zijn nummer?" | Hypothese |
+| Een lijstje in een cel is hetzelfde als meer rijen | Antwoord A, B of C bij moment 2 | Op slide 10 de vraag "hoe zoek je iedereen die judo doet?" vooraf stellen | "Hoe zoek je iedereen die judo doet?" In een cel met een lijstje moet je in tekst zoeken | Hypothese |
+| Alles splitsen is beter | Leerling maakt van elke kolom een tabel | De test op slide 12 bij elke kolom doen, ook bij de kolommen die blijven | Een kolom die bij de rij hoort ("de datum van de reis") blijft. Alleen wat bij een ander ding hoort, gaat weg | Hypothese |
+| Na het splitsen is informatie weg | Zegt "nu weet je niet meer welke klant bij welke bestelling hoort" | Op slide 14 (klik 7) altijd een rij teruglezen | De controle: lees bestelling 3 terug. Een verwijzing houdt het verband vast | Hypothese |
+| De sleutel is "gewoon een nummer" en hoort er niet bij | Antwoord D bij moment 3 | Elke test beginnen met "waar gaat één rij over?" (slide 12) | De sleutel hoort bij de rij: de test "de ... van de ..." begint daarom met "waar gaat één rij over?" | Hypothese |
+| Namen als sleutel is goed genoeg | Vraag "wat als er twee Sams zijn?" | Vooraf zeggen dat hier elke naam maar één keer voorkomt (slide 14) | Goed gezien, dat leerde H1.2 al. De les gebruikt namen om het kort te houden; de bieb krijgt op slide 5 (klik 3) een nummer en H1.5 bouwt die tabellen | Hypothese |
 
 ## Materiaal
 

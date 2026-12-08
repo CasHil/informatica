@@ -29,6 +29,7 @@ clicks: 1
 VOORKENNIS (0:00 tot 0:03). Ophalen uit R1.1. Iedereen schrijft een letter op het wisbordje, op mijn teken tegelijk omhoog. Daarna klikken.
 Goed is B. Wie A kiest, denkt aan een maquette. Wie C kiest, denkt dat een simulatie de toekomst kent: het model is zo goed als zijn aannames. Wie D kiest, verwart model met metingen: die gebruiken we vandaag juist om het model te maken.
 Vervolgvraag, mondeling: "Wat stond in de vijver bovenaan het programma?" Instellingen. Vandaag vragen we: waar komt de som zelf vandaan?
+Tweede vraag mondeling, uit D1.8, aan een leerling die ik met een naamstokje kies: "Hoe vaak draait een for-lus met range(6)?" (zes keer). Een tweede leerling herhaalt het antwoord. Ik heb dat straks nodig bij de lus met zes stappen.
 -->
 
 ---
@@ -62,6 +63,7 @@ Klik 1: de daling per stap. 6, 5, 5, 5, 4. Vraag: "Wordt de daling groter of kle
 Klik 2: het verschil met de kamer, begin van de stap min 20. 60, 54, 49, 44, 39. Vraag: "Welke twee kolommen lijken op elkaar?" Daling en verschil gaan allebei omlaag.
 Klik 3: daling gedeeld door verschil. 0,10, 0,09, 0,10, 0,11, 0,10. Vraag: "Wat valt je op?" Steeds ongeveer 0,1. Metingen zijn afgerond op hele graden, dus 0,09 en 0,11 horen erbij.
 Klik 4: de gele cirkels zijn wat je krijgt als je steeds 10% van het verschil laat afgaan. De punten vallen er bijna op.
+Waarop de klas let: welke twee kolommen op elkaar lijken. Na klik 3 verklaart een leerling waarom het steeds ongeveer 0,1 is.
 Hint voor wie vastloopt: eerst de daling, dan "waar zou die van afhangen?", dan delen.
 -->
 
@@ -85,15 +87,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uit een tabel met metingen een regel halen
-- De toestand en de modelregel benoemen
-- Een modelregel in Python zetten
+- Factor berekenen uit daling en verschil
+- Toestand en modelregel noemen
+- Narekenen: temp na één stap
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). De doelen komen na de ontdekking: de klas heeft net zelf een regel uit metingen gehaald.
 Waarom dit ertoe doet: elk model in dit thema, van een epidemie tot een weermodel, begint met een regel die iemand uit metingen of uit natuurwetten heeft gehaald.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Controle: doel 1 bij controle 5, doel 2 bij controle 1, 2 en 4, doel 3 bij controle 3. Alle drie staan ze in het exit-ticket.
 -->
 
@@ -168,6 +171,7 @@ Daarna op slide 11 zien we het effect.
 <!--
 UITLEG stap 3 (0:20 tot 0:22). Bedien deze slide in het venster dat de klas ziet. Eerst voorspellen, dan klikken.
 De punten zijn dertien metingen tot 60 minuten, de gele lijn is het model. Begin op 0,1: de lijn gaat vrijwel door alle punten. Na 60 minuten 37 graden, gemeten ook 37.
+Waarop de klas let: of de gele lijn door de punten gaat. Een leerling verklaart waarom de lijn bij 0,2 te snel zakt.
 Klik 0,2: de dunne mok. De lijn zakt veel te snel (24 graden na een uur). Klik 0,05: te langzaam (52 graden).
 Vraag: "Welke factor past?" 0,1. Bij 35 minuten is de meting 48 en het model 49: of dat goed genoeg is, onderzoeken we later in dit thema, niet vandaag.
 Zeg: "De factor kun je dus aflezen uit metingen. Dat deden we net met de kolom daling gedeeld door verschil."
@@ -211,7 +215,7 @@ const stappen = [
 </script>
 
 <!--
-UITLEG stap 4 (0:22 tot 0:26). Doel 3. Eén klik per denkstap; ik zeg de zin op de slide hardop.
+UITLEG stap 4 (0:22 tot 0:26). Doel 3. Eén klik per denkstap; ik zeg de zin op de slide hardop. Ik loop de code regel voor regel na en zeg de waarden hardop. Haakt iemand af, dan laat ik de tabel van slide 4 terugkomen en ga ik een klik terug.
 Klik 1 tot 3: de toestand en de twee instellingen, drie vakjes. Klik 4: de lus, stap 1. Klik 5: de modelregel, dezelfde zin als net. Klik 6: de uitvoer, 5 minuten en 74 graden.
 Klik 7: tweede stap, 68,6 in het geheugen. Klik 8: de rest in één keer. Het geheugen toont 51.89: Python bewaart meer cijfers.
 Terug naar slide 3: "Wie had 52 voorspeld?" De meting zegt 52. Het model komt bij elke meting tot en met 30 minuten op dezelfde hele graden uit.
@@ -280,16 +284,23 @@ Minder dan 80% goed: stap 3 klassikaal met de tabelkolommen van slide 4.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2a tot 2c, dan 3a tot 3c
-- Vwo: opdracht 2a tot 2d
-- Opdracht 1 eerst afmaken
-- Thuis: opdracht 5
+- Havo: 2a tot 2c, 3a tot 3c
+- Vwo: 2a tot 2d
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Eerst opdracht 1 afmaken. Klaar? Opdracht 6. Thuis: opdracht 5.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:44). Alleen starten als controle 5 voor ongeveer 80% goed ging; anders eerst opdracht 1 afmaken en 2a klassikaal.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Alles in de les kan op papier met een rekenmachine; opdracht 5 (Python) is huiswerk, net als opdracht 3d, en voor vwo 3 en 4.
+ZELFSTANDIG WERKEN (0:34 tot 0:44). Begin pas als controle 5 voor ongeveer 80% goed ging; anders maak ik eerst opdracht 1 af en doe ik 2a klassikaal.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 5 doe je thuis) en klaar (opdracht 6).
+Wie bij controle 5 onder de balk bleef, werkt eerst met mij aan opdracht 1. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?". Alles in de les kan op papier met een rekenmachine; opdracht 5 (Python) is huiswerk, net als opdracht 3d, en voor vwo 3 en 4.
 Klaar? Opdracht 6.
 -->
 
@@ -305,7 +316,7 @@ Klaar? Opdracht 6.
 <!--
 EXIT-TICKET (0:44 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1. 3 : 30 = 0,1. 2. Toestand: de temperatuur van de thee. Modelregel: nieuwe temperatuur is oude temperatuur min factor keer verschil met de kamer. 3. 50 min 0,2 keer 30 is 44.
-Doel 1 is vraag 1, doel 2 vraag 2, doel 3 vraag 3. Ik sorteer de briefjes na de les op vraag 1: dat bepaalt of R1.3 begint met een extra rekenronde.
+Doel 1 is vraag 1, doel 2 vraag 2, doel 3 vraag 3. Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 1, dan reken ik aan het begin van R1.3 eerst een factor op het bord voor.
 -->
 
 ---

@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Alles op dit blad is verzonnen: de webshop, de gebruikers en de wachtwoorden. Gebruik nooit een echt wachtwoord op dit blad of in je programma.
 
 De codes in de tabellen zijn 64 tekens lang. Op dit blad zie je steeds de eerste 12.
@@ -104,15 +106,15 @@ else:
 
 `.encode()` en `.hexdigest()` zijn gegeven regels: zo maakt Python van een tekst de hash. De uitkomst is 64 tekens lang.
 
-**a.** Typ het programma over. Voorspel eerst wat je krijgt bij `pizza`, bij `Pizza` en bij een lege invoer. Controleer.
+**a.** (traceren) Typ het programma over. Voorspel eerst wat je krijgt bij `pizza`, bij `Pizza` en bij een lege invoer. Controleer.
 
-**b.** Print `vingerafdruk("pizza")[:12]`. Klopt het met de tabel van opdracht 0?
+**b.** (uitleggen) Print `vingerafdruk("pizza")[:12]`. Klopt het met de tabel van opdracht 0?
 
-**c.** Voeg zout toe: `zout = "q8Lw"`, `opgeslagen = vingerafdruk(zout + "pizza")`, en bij de controle `vingerafdruk(zout + poging)`. Welke 12 tekens komen er nu uit voor `pizza`? Vergelijk met opdracht 0 (`9ed1515819de`).
+**c.** (schrijven) Voeg zout toe: `zout = "q8Lw"`, `opgeslagen = vingerafdruk(zout + "pizza")`, en bij de controle `vingerafdruk(zout + poging)`. Welke 12 tekens komen er nu uit voor `pizza`? Vergelijk met opdracht 0 (`9ed1515819de`).
 
-**d.** Kies zelf een verzonnen wachtwoord en een zout. Laat een klasgenoot raden welke van drie pogingen er in komt, zonder dat hij je wachtwoord ziet.
+**d.** (schrijven) Kies zelf een verzonnen wachtwoord en een zout. Laat een klasgenoot raden welke van drie pogingen er in komt, zonder dat hij je wachtwoord ziet.
 
-**e.** (vwo) Meet hoeveel hashes jouw computer per seconde maakt:
+**e.** (vwo, schrijven) Meet hoeveel hashes jouw computer per seconde maakt:
 
 ```python
 import time
@@ -133,11 +135,11 @@ In een verzonnen lek staan twee hashes zonder zout: `c7052310ddf1` en `9871e0edd
 woorden = ["zomer", "welkom", "voetbal", "pizza", "wachtwoord"]
 ```
 
-**a.** Schrijf een programma dat van elk woord de eerste 12 tekens van de hash vergelijkt met de twee hashes. Dit is dezelfde controle als bij het inloggen, voor vijf woorden.
+**a.** (schrijven) Schrijf een programma dat van elk woord de eerste 12 tekens van de hash vergelijkt met de twee hashes. Dit is dezelfde controle als bij het inloggen, voor vijf woorden.
 
-**b.** Welke hash is gevonden? Welke niet? Waarom niet?
+**b.** (uitleggen) Welke hash is gevonden? Welke niet? Waarom niet?
 
-**c.** Wat leer je hieruit over een wachtwoord dat een gewoon woord is?
+**c.** (uitleggen) Wat leer je hieruit over een wachtwoord dat een gewoon woord is?
 
 ## Wat snap je nog niet?
 

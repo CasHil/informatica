@@ -12,47 +12,47 @@ Alle getallen zijn met Python 3.13 uitgerekend (model in stapjes van één minuu
 | 40 | 43,5 | 45,4 | +1,9 | 1,9 | 40,7 | −2,8 | 2,8 |
 | 50 | 38,5 | 39,7 | +1,2 | 1,2 | 35,3 | −3,2 | 3,2 |
 
-- **a.** 2,3 + 2,2 + 1,8 + 1,9 + 1,2 = 9,4; gedeeld door 5 is **1,9** graden (9,4 : 5 = 1,88).
-- **b.** 0,4 + 1,9 + 2,9 + 2,8 + 3,2 = 11,2; gedeeld door 5 is **2,2** graden (2,24).
-- **c.** factor = 0,025 past op deze vijf punten beter (1,9 tegen 2,2). Let op: factor = 0,030 zit steeds *onder* de meting (alle afwijkingen negatief), 0,025 steeds *erboven*. Op het hele uur is het ook zo: 1,7 tegen 2,0.
+- **a.** (T1) 2,3 + 2,2 + 1,8 + 1,9 + 1,2 = 9,4; gedeeld door 5 is **1,9** graden (9,4 : 5 = 1,88).
+- **b.** (T1) 0,4 + 1,9 + 2,9 + 2,8 + 3,2 = 11,2; gedeeld door 5 is **2,2** graden (2,24).
+- **c.** (T2) factor = 0,025 past op deze vijf punten beter (1,9 tegen 2,2). Let op: factor = 0,030 zit steeds *onder* de meting (alle afwijkingen negatief), 0,025 steeds *erboven*. Op het hele uur is het ook zo: 1,7 tegen 2,0.
 
 Veelgemaakte fouten: de afwijkingen met hun teken optellen (bij factor = 0,030 geeft dat −11,2 en gedeeld door 5 is −2,2, een negatieve "afwijking" waar de leerling niets mee kan); vergeten te delen (9,4 of 11,2); delen door 4 in plaats van 5.
 
 ## Opdracht 2
 
-- **a.** factor = 0,025 (1,7 graden).
-- **b.** Tussen 0,020 en 0,030: dat zijn de buren van de laagste waarde (0,025). Links ervan is het slechter (6,1), rechts ook (2,0). Dus het beste ligt ertussen. Een leerling die "tussen 0,025 en 0,030" zegt, kijkt naar het kleine verschil tussen 1,7 en 2,1; dat is een goede gok (de computer vindt 0,027), maar uit de tabel alleen blijft 0,020 tot 0,030 het zekere antwoord.
-- **c.** Een waarde tussen 0,025 en 0,030, bijvoorbeeld 0,027 of 0,028; goed als de leerling uitlegt dat daar de afwijking laag is en 0,030 maar iets slechter is dan 0,025. Met factor = 0,027 is de gemiddelde afwijking 0,57. Niet goed: 0,040 (waarden aan de verkeerde kant), of "0,025, want die is het laagst" zonder verder te zoeken.
+- **a.** (T1) factor = 0,025 (1,7 graden).
+- **b.** (T2) Tussen 0,020 en 0,030: dat zijn de buren van de laagste waarde (0,025). Links ervan is het slechter (6,1), rechts ook (2,0). Dus het beste ligt ertussen. Een leerling die "tussen 0,025 en 0,030" zegt, kijkt naar het kleine verschil tussen 1,7 en 2,1; dat is een goede gok (de computer vindt 0,027), maar uit de tabel alleen blijft 0,020 tot 0,030 het zekere antwoord.
+- **c.** (T2) Een waarde tussen 0,025 en 0,030, bijvoorbeeld 0,027 of 0,028; goed als de leerling uitlegt dat daar de afwijking laag is en 0,030 maar iets slechter is dan 0,025. Met factor = 0,027 is de gemiddelde afwijking 0,57. Niet goed: 0,040 (waarden aan de verkeerde kant), of "0,025, want die is het laagst" zonder verder te zoeken.
 
 ## Opdracht 3
 
-- **a.** Ja. De gemiddelde afwijking op nieuwe metingen is 1,3 graden, bij temperaturen tussen ongeveer 47 en 34 graden. Dat is iets slechter dan 0,5 maar nog steeds klein. Het model vertoont geen grote sprong.
-- **b.** Noor heeft de factor zo gekozen dat het model bij de eerste zeven metingen past. Die metingen kent het model als het ware al. De nieuwe metingen heeft het nooit gezien. Een kleine toename is normaal. Een heel grote toename zou betekenen dat het model iets mist.
-- **c.** Een afwijking van 0,5 zegt alleen dat het model past bij de metingen waarmee je afstelde. Je hebt nog niet gezien of het ook klopt bij metingen die je er niet in stopte. Dat controleer je met nieuwe metingen. (Een goed antwoord noemt dit verschil; "omdat de docent het zegt" is niet goed.)
+- **a.** (T2) Ja. De gemiddelde afwijking op nieuwe metingen is 1,3 graden, bij temperaturen tussen ongeveer 47 en 34 graden. Dat is iets slechter dan 0,5 maar nog steeds klein. Het model vertoont geen grote sprong.
+- **b.** (I) Noor heeft de factor zo gekozen dat het model bij de eerste zeven metingen past. Die metingen kent het model als het ware al. De nieuwe metingen heeft het nooit gezien. Een kleine toename is normaal. Een heel grote toename zou betekenen dat het model iets mist.
+- **c.** (I) Een afwijking van 0,5 zegt alleen dat het model past bij de metingen waarmee je afstelde. Je hebt nog niet gezien of het ook klopt bij metingen die je er niet in stopte. Dat controleer je met nieuwe metingen. (Een goed antwoord noemt dit verschil; "omdat de docent het zegt" is niet goed.)
 
 ## Opdracht 4
 
 De afwijkingen voor het glas met factor = 0,028 zijn 0,0 · +3,7 · +5,7 · +7,2 · +8,2 · +8,9 · +8,4 · +8,4 · +8,5 · +8,0 · +7,9 · +7,7 · +6,7 (gemiddelde afwijking 6,9 graden).
 
-- **a.** Alle afwijkingen zijn plus (op minuut 0 na, daar is het 0): het model zit steeds te hoog.
-- **b.** Het glas koelt sneller af dan het model (met deze factor) denkt.
-- **c.** Groter dan 0,028. Een grotere factor laat de temperatuur sneller dalen. De computer vindt factor = 0,039 met een gemiddelde afwijking van 0,3 graden.
+- **a.** (T2) Alle afwijkingen zijn plus (op minuut 0 na, daar is het 0): het model zit steeds te hoog.
+- **b.** (I) Het glas koelt sneller af dan het model (met deze factor) denkt.
+- **c.** (I) Groter dan 0,028. Een grotere factor laat de temperatuur sneller dalen. De computer vindt factor = 0,039 met een gemiddelde afwijking van 0,3 graden.
 
 Als de formule goed is, hoort de factor bij de beker en de omstandigheden. Dat is dezelfde les als opdracht 3: de afwijking op metingen uit een andere situatie vertelt of het model daar nog geldt.
 
 ## Opdracht 5
 
-- **a.** De uitvoer van de lus is: 
+- **a.** (T1) De uitvoer van de lus is: 
 ```
 0.02 6.09
 0.025 1.67
 0.03 2.05
 0.035 5.14
 ```
-- **b.** Dit klopt met de tabel van opdracht 2 (6,1; 1,7; 2,0; 5,1; bij twee decimalen 6,09; 1,67; 2,05; 5,14).
-- **c.** `0.027 0.57`.
-- **d.** Met de glas-metingen is de beste factor 0,039 (gemiddelde afwijking 0,28), gevonden met de lus op slide 12 met `range(11, 60)`. Het bereik 0,030 tot 0,050 geeft hetzelfde.
-- **e.** Hangt af van de leerling. Een factor tussen 0,02 en 0,04 is realistisch voor thee in een mok. Een afwijking van meer dan 3 graden na afstellen betekent meestal een invoerfout (een meting in de verkeerde volgorde, of een andere kamertemperatuur dan 20).
+- **b.** (T1) Dit klopt met de tabel van opdracht 2 (6,1; 1,7; 2,0; 5,1; bij twee decimalen 6,09; 1,67; 2,05; 5,14).
+- **c.** (T1) `0.027 0.57`.
+- **d.** (T2) Met de glas-metingen is de beste factor 0,039 (gemiddelde afwijking 0,28), gevonden met de lus op slide 12 met `range(11, 60)`. Het bereik 0,030 tot 0,050 geeft hetzelfde.
+- **e.** (T2) Hangt af van de leerling. Een factor tussen 0,02 en 0,04 is realistisch voor thee in een mok. Een afwijking van meer dan 3 graden na afstellen betekent meestal een invoerfout (een meting in de verkeerde volgorde, of een andere kamertemperatuur dan 20).
 
 De slide met de lus (slide 12) geeft precies dit programma met de zoeklus:
 
@@ -72,10 +72,10 @@ Uitvoer: `0.027 0.57`.
 
 ## Opdracht 6 (vwo)
 
-- **a.** P: (1 + 1 + 1 + 1) : 4 = 1. Q: (0 + 0 + 0 + 4) : 4 = 1. Dezelfde gemiddelde afwijking.
-- **b.** P: (1 + 1 + 1 + 1) : 4 = 1. Q: (0 + 0 + 0 + 16) : 4 = 4.
-- **c.** Q heeft een uitschieter (4). De kwadraten maken die zichtbaar: 4 tegen 1. Een gemiddelde van afstanden laat het verschil niet zien.
-- **d.** Bijvoorbeeld een brug, een medicijn of een vliegtuigvleugel: één grote afwijking kan dan gevaarlijk zijn, ook als alle andere punten kloppen.
+- **a.** (T1) P: (1 + 1 + 1 + 1) : 4 = 1. Q: (0 + 0 + 0 + 4) : 4 = 1. Dezelfde gemiddelde afwijking.
+- **b.** (T1) P: (1 + 1 + 1 + 1) : 4 = 1. Q: (0 + 0 + 0 + 16) : 4 = 4.
+- **c.** (I) Q heeft een uitschieter (4). De kwadraten maken die zichtbaar: 4 tegen 1. Een gemiddelde van afstanden laat het verschil niet zien.
+- **d.** (I) Bijvoorbeeld een brug, een medicijn of een vliegtuigvleugel: één grote afwijking kan dan gevaarlijk zijn, ook als alle andere punten kloppen.
 
 ## De controlemomenten
 
@@ -84,9 +84,9 @@ Uitvoer: `0.027 0.57`.
 
 ## Exit-ticket
 
-1. 1, −3, 2, 0: (1 + 3 + 2 + 0) : 4 = 1,5. Antwoord 0 of 0,0: plus en min opgeheven (1 − 3 + 2 + 0 = 0).
-2. Een waarde tussen 0,025 en 0,030 (bijvoorbeeld 0,027 of 0,028), want de laagste afwijking zit bij 0,025 en 0,030 is maar weinig slechter. Ook goed: "kleiner dan 0,030 en groter dan 0,020".
-3. Een model dat je hebt afgesteld, past bij de metingen die je ervoor gebruikte. Om te weten of het ook klopt, vergelijk je het met nieuwe metingen die het model niet kende.
+1. (T1) 1, −3, 2, 0: (1 + 3 + 2 + 0) : 4 = 1,5 (doel 1). Veelgemaakte antwoorden: 0 of 0,0 (plus en min opgeheven: 1 − 3 + 2 + 0 = 0) en 6 (vergeten te delen).
+2. (T2) Een waarde tussen 0,025 en 0,030 (bijvoorbeeld 0,027 of 0,028), want de laagste afwijking zit bij 0,025 en 0,030 is maar weinig slechter (doel 2). Ook goed: "kleiner dan 0,030 en groter dan 0,020". Veelgemaakte antwoorden: 0,035 of hoger (de verkeerde kant op) en 0,025 (de beste uit de tabel, zonder te zoeken).
+3. (I) Een model dat je hebt afgesteld, past bij de metingen die je ervoor gebruikte. Om te weten of het ook klopt, vergelijk je het met nieuwe metingen die het model niet kende (doel 3). Veelgemaakte antwoorden: "om zeker te zijn" of "voor de volledigheid" (zonder het verschil tussen oude en nieuwe metingen).
 
 ## Wat er achter de getallen zit (voor de docent)
 

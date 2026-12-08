@@ -25,13 +25,13 @@ Nieuw in deze les is dat de notulist ook een getal maakt, volgens afgesproken re
 
 Aan het eind van deze les kan de leerling:
 
-1. voor een taak meetregels opstellen (wanneer de klok start, wanneer hij stopt, wat een fout is) die twee waarnemers allebei op dezelfde manier toepassen, en een sessie volgens die regels op een telblad invullen;
-2. bij een testvraag kiezen welke meting past (taak gelukt, tijd, fouten of tevredenheid) en zeggen of die meting gedrag (wat de tester doet) of een mening (wat de tester zegt) vastlegt;
-3. uit tien antwoorden op de stellingen van de System Usability Scale (SUS) een tevredenheidsscore van 0 tot 100 uitrekenen (vwo: ook met een lus in Python, en het gemiddelde tegenover de mediaan beoordelen).
+1. voor een taak meetregels **opstellen** (wanneer de klok start, wanneer hij stopt, wat een fout is) die twee waarnemers allebei op dezelfde manier toepassen, en een sessie volgens die regels op een telblad invullen (toepassen). Je laat het zien door drie meetregels voor "pas aanvragen" te schrijven en het aantal fouten van Noor te tellen;
+2. bij een testvraag **kiezen** welke meting past (taak gelukt, tijd, fouten of tevredenheid) en zeggen of die meting gedrag (wat de tester doet) of een mening (wat de tester zegt) vastlegt (toepassen). Je laat het zien door bij "gelukt binnen 2 minuten" de twee metingen te kiezen en bij een vraag te zeggen of de tester het doet of zegt;
+3. uit tien antwoorden op de stellingen van de System Usability Scale (SUS) een tevredenheidsscore van 0 tot 100 **uitrekenen** (toepassen). Je laat het zien door de punten van een negatieve stelling te geven en de score van Noor en Daan te berekenen. Vwo: ook met een lus in Python, en het gemiddelde tegenover de mediaan beoordelen.
 
 Waarom dit ertoe doet: een test levert alleen iets op als je uitslag niet afhangt van wie er toevallig keek. Wie vooraf afspreekt wat hij telt, kan zijn uitslag verdedigen, vergelijken met een volgende test (O2.3) en laten zien dat een verbetering werkt. Dit is eindterm O2: evalueren met gebruikersonderzoek, met gegevens waar een ander op kan bouwen.
 
-De doelen komen op slide 5, na de ontdekking. Dat is een bewuste keuze: de leerlingen merken eerst zelf dat twee waarnemers bij één sessie verschillende uitslagen kunnen noteren, voordat ik zeg wat ze ermee gaan kunnen.
+De doelen komen op slide 5, na de ontdekking. Dat is een bewuste keuze: de leerlingen merken eerst zelf dat twee waarnemers bij één sessie verschillende uitslagen kunnen noteren, voordat ik zeg wat ze ermee gaan kunnen. De slide toont per doel het werkwoord en het criterium.
 
 Vaste woorden in deze les: **waarneming** (wat je ziet en hoort, zonder oordeel; uit P.10), **meetregel** (een afspraak vooraf over begin, einde en fout), **meting** (een getal dat iedere waarnemer vindt), **mening** (wat de tester zegt of vindt), **telblad** (het blad waarop de waarnemer de meetregels invult), **taak gelukt**, **tijd**, **fouten** en **tevredenheid**. Wat je met de uitkomsten doet (ordenen, ernst, verbeterpunten), komt in O2.3.
 
@@ -55,7 +55,9 @@ Vaste woorden in deze les: **waarneming** (wat je ziet en hoort, zonder oordeel;
 | 0:33 | Zelfstandig werken | 15 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:45 | Afsluiting | 16, 17 | Exit-ticket, vooruitblik | Vult briefje in |
 
-Tijdsom: 3 + 6 + 1 + 1 + 3 + 1 + 3 + 1 + 4 + 1 + 4 + 2 + 3 + 12 + 4 + 1 = 50 minuten.
+Totale tijd: 3 + 6 + 1 + 1 + 3 + 1 + 3 + 1 + 4 + 1 + 4 + 2 + 3 + 12 + 4 + 1 = 50 minuten.
+
+Het langste stuk uitleg achter elkaar is de SUS-score op slide 10 en het voordoen op slide 12: elk 4 minuten, met een controlemoment ervoor of erna.
 
 Loopt de les uit: laat in de ontdekking de klas niet alle 12 gebeurtenissen meeschrijven maar alleen het begin en het einde (scheelt 1 minuut), doe slide 14 als één regel klassikaal in plaats van drie (scheelt 2 minuten) en kort het zelfstandig werken in tot 9 minuten: opdracht 3 wordt dan voor de helft huiswerk. Sla controle 1, 2, 3 en het exit-ticket niet over: ze toetsen doel 1 tot en met 3.
 
@@ -67,6 +69,8 @@ Loopt de les uit: laat in de ontdekking de klas niet alle 12 gebeurtenissen mees
 - Wie B kiest, leest 4 van de 5 niet als het criterium.
 - Wie C kiest (nee, het gemiddelde is boven 2 minuten, 2:05), rekent met het gemiddelde; dat was het criterium niet, en één trage tester tilt het op.
 - Wie D kiest, vergeet dat het criterium vooraf is gezet.
+- Tweede vraag, mondeling, uit F1.3 (een eerdere unit): "Welke drie vragen gebruik je om de ernst van een probleem te bepalen?" Goed: hoe vaak, hoe erg, te omzeilen. Ik geef de beurt met een naamstokje, wacht minstens drie seconden en laat een tweede leerling het in eigen woorden herhalen. Weet iemand ze niet, dan zeg ik ze erbij en ga ik door; ze komen vandaag niet terug.
+- Had minder dan 80% bij het exit-ticket van O2.1 vraag 1 een aanwijzing in plaats van een doel, dan verbeter ik vóór slide 2 één taak op het bord (hoogstens 1 minuut, uit de 3 minuten van de opener; de mondelinge vragen vervallen dan).
 - Vervolgvraag, mondeling, nog zonder antwoord: "Hoe weet je dat die 1:50 echt 1:50 was? Wanneer begon de klok?" Ik laat de vraag hangen. Op slide 3 komt hij terug.
 
 ## Uitleg in kleine stappen
@@ -80,6 +84,8 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 2 | 8 | Vier metingen (gelukt, tijd, fouten, tevredenheid); drie zijn gedrag (de tester doet het), tevredenheid is een mening (de tester zegt het) in een getal | Gemiddelde en spreiding (vwo, werkblad), andere vragenlijsten dan SUS |
 | 3 | 10 | De SUS-score: tien stellingen, punten per stelling, totaal maal 2,5 | Waarom 2,5; de betrouwbaarheid van de schaal |
 
+**Verbinding:** op slide 12 koppel ik elke regel van het telblad aan de meetregel van slide 6 (van weergave naar weergave), en bij Terug herinner ik aan de twee waarnemers van slide 3.
+
 **Ontdekken (slide 3 en 4, 7 minuten).**
 
 1. Ik zeg: "Het criterium uit O2.1: gelukt binnen 2 minuten, in de app Leesplein. Yara doet taak B van toen. Jullie zijn waarnemer. Schrijf op je wisbordje: wanneer start jij je klok, wanneer stop je hem en hoeveel fouten telt Yara."
@@ -87,6 +93,8 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 3. Voor klik 13: "Slaagde Yara binnen 2 minuten? Ja of nee, en hoeveel fouten." Wisbordjes omhoog; de klas zal verschillen.
 4. Klik 13: twee waarnemers. A start bij het uitreiken van de kaart (125 seconden, nee, 4 fouten omdat Terug ook telt). B start bij het neerleggen van de kaart (115 seconden, ja, 2 fouten). "Wie heeft gelijk?" Allebei, volgens hun eigen regel.
 5. Slide 4: een leerling zegt de regel in eigen woorden, daarna de zin "Een meting is een getal dat iedere waarnemer vindt."
+
+Bij slide 3 let de klas op de klok en op de Terug-tikken; na klik 13 verklaart een leerling waarom A en B een andere uitslag vinden. Bij slide 8 voorspelt de klas de volgende rij en verklaart een leerling bij elke rij of de tester het doet of zegt. Bij slide 10 voorspelt de klas de score, let ze op de cursieve stellingen (die draaien om) en verklaart een leerling waarom.
 
 Ik zeg tot slide 4 niets over meetregels. Vragen die helpen: "Wanneer begon voor jou de taak: bij het uitreiken van de kaart of bij het neerleggen?" "Is Terug een fout of een herstel?"
 
@@ -109,7 +117,7 @@ Ik laat de klas bij elke klik de regel zeggen die ik gebruik: start, stop, fout.
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en geef ik de beurt willekeurig met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -131,19 +139,28 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 15, 12 minuten.** Alleen starten als moment 4 en 5 goed gingen. Gaat moment 5 slecht, doe dan twee regels eerst klassikaal en haal 2 minuten van het zelfstandig werken.
+**Slide 15, 12 minuten.** Begin pas als moment 4 en 5 goed gingen. Gaat moment 5 slecht, doe dan twee regels eerst klassikaal en haal 2 minuten van het zelfstandig werken.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 1 | Drie meetregels voor "pas aanvragen" (is moment 5) | in de les | in de les | 0 (al gedaan) |
-| 2 | Het telblad invullen bij de sessie van Mees | in de les | in de les | havo 5, vwo 4 |
-| 3 | SUS-score van twee testers uitrekenen en het gemiddelde rapporteren | in de les | in de les | havo 6, vwo 4 |
-| 4 | Tijden van vijf testers: gemiddelde en mediaan, en wat je rapporteert | huiswerk | in de les | 3 (havo huiswerk 5) |
-| 5 | Python: een functie `sus(antwoorden)` | extra | huiswerk | 15 |
+De instructie telt mee in de twaalf minuten en staat ook op de slide:
+
+- Wat: havo opdracht 2 en 3; vwo opdracht 2, 3 en 4.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: twaalf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik loop rond en kijk de telbladen mee na. Opdracht 4 (havo) en 5 (vwo) zijn huiswerk.
+- Klaar: opdracht 5 (Python), of de SUS-score van een derde tester.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 1 | vastzetting | Drie meetregels voor "pas aanvragen" (is moment 5) | in de les | in de les | 0 (al gedaan) |
+| 2 | vastzetting | Het telblad invullen bij de sessie van Mees | in de les | in de les | havo 5, vwo 4 |
+| 3 | vastzetting | SUS-score van twee testers uitrekenen en het gemiddelde rapporteren | in de les | in de les | havo 6, vwo 4 |
+| 4 | verdieping | Tijden van vijf testers: gemiddelde en mediaan, en wat je rapporteert | huiswerk | in de les | 3 (havo huiswerk 5) |
+| 5 | synthese | Python: een functie `sus(antwoorden)` | extra | huiswerk | 15 |
 
 Opstarten en het werkblad lezen: 1 minuut. Havo: 2 (5) + 3 (6) + 1 = 12. Vwo: 2 (4) + 3 (4) + 4 (3) + 1 = 12. Opdracht 5 heeft een computer met Python nodig en is huiswerk.
 
-Huiswerk: havo ongeveer 5 minuten (opdracht 4); vwo ongeveer 15 minuten (opdracht 5). Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik controleer in opdracht 2: staat de start op het neerleggen, de stop op het scherm, en is Terug geen fout?
+Huiswerk: havo ongeveer 5 minuten (opdracht 4); vwo ongeveer 15 minuten (opdracht 5). Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij moment 4 of 5 onder de balk zat, werkt de eerste minuten met mij aan opdracht 2 (de meetregels staan erbij) en gaat daarna zelfstandig verder. Ik geef opmerkingen over de aanpak, geen cijfer: bij opdracht 2 vraag ik "Hoe controleer je dat je start en stop uit de regel haalt?" en bij opdracht 3 "Wat is je volgende stap?". Wat ik controleer in opdracht 2: staat de start op het neerleggen, de stop op het scherm, en is Terug geen fout?
 
 ## Afsluiting (exit-ticket)
 
@@ -153,7 +170,7 @@ Huiswerk: havo ongeveer 5 minuten (opdracht 4); vwo ongeveer 15 minuten (opdrach
 2. Je wilt weten of de nieuwe versie sneller is. Wat meet je, en doet de tester het of zegt hij het? (doel 2; antwoord: de tijd, met een meetregel voor start en stop; dat is gedrag, de tester doet het; wie ook "taak gelukt" erbij zet, heeft ook gelijk)
 3. Stelling 1 (positief) beantwoordt een tester met 1, stelling 2 (negatief) ook met 1. Hoeveel punten samen? (doel 3; antwoord: 0 + 4 = 4; wie erbij zegt dat je alle tien optelt en maal 2,5 doet, heeft het hele recept)
 
-Na de les sorteer ik de briefjes op vraag 1. Antwoorden als "dan is het eerlijker" zonder het idee van twee waarnemers: dan begin ik O2.3 met de twee waarnemers van slide 3.
+Na de les noteer ik per vraag het percentage. Vraag 1: goed … %, "dan is het eerlijker" zonder het idee van twee waarnemers … %. Vraag 2: tijd of gelukt met gedrag … %, tevredenheid of geen meting … %. Vraag 3: 4 … %, 0 … %, 8 … %, anders … %. Heeft minder dan 80% vraag 1 goed, dan begin ik O2.3 met de twee waarnemers van slide 3 van O2.2: één sessie, twee uitslagen, en de vraag welke regel dat had voorkomen.
 
 Slide 17 is de vooruitblik: je hebt nu een stapel telbladen en scores. Welke problemen zitten erachter en welke verbeter je eerst? Dat is O2.3.
 
@@ -166,24 +183,30 @@ Slide 17 is de vooruitblik: je hebt nu een stapel telbladen en scores. Welke pro
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een meetregel is een formaliteit | "We zien het wel" | Slide 3, klik 13: A en B vinden 125 en 115 seconden voor dezelfde sessie |
-| De klok start als de tester "begint" | Antwoord bij moment 5 | Een start moet een gebeurtenis zijn die je ziet: kaart neergelegd |
-| Terug is altijd een fout | Antwoord A bij moment 4 | Terug is herstel; de fout was de tik ervoor. Zet het als opmerking op het blad |
-| Tevredenheid is geen meting | "Dat is gewoon een mening" | Een vaste vraag met een vaste rekenregel geeft een getal dat je kunt vergelijken |
-| Een percentage bij vijf testers is netter | "80% slaagt" | Bij vijf testers is één tester 20%: schrijf "4 van de 5" |
-| Het gemiddelde van de tijden is altijd het eerlijkste | Vwo-opdracht 4 | Eén uitschieter tilt het gemiddelde; kijk ook naar de waarneming bij die tester |
-| Een SUS-score van 72,5 is "72,5%" | Zet een procentteken | Het is een score van 0 tot 100, geen percentage |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Een afspraak vooraf over begin, einde en fout | meetregel | Wat je telt en wanneer de klok loopt, vooraf vastgelegd | "Start: kaart neergelegd" | "Start als de tester begint" |
+| Een getal dat iedere waarnemer vindt | meting | Het getal dat uit de meetregels volgt, voor wie er ook kijkt | 77 seconden bij Mees | "Het ging wel snel" |
+| Tevredenheid als getal | SUS-score | Een score van 0 tot 100 uit tien vaste stellingen | 72,5 | "72,5%" |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een meetregel is een formaliteit | De klas schrijft bij slide 3 verschillende uitslagen op en zegt "we zien het wel" | Eerst laten schrijven wanneer jij de klok start (slide 3) | Slide 3, klik 13: A en B vinden 125 en 115 seconden voor dezelfde sessie | Hypothese |
+| De klok start als de tester "begint" | Antwoord bij moment 5 | Slide 6, rij Start: "een gebeurtenis die je ziet" | Kaart neergelegd als start; vraag "Zou een tweede waarnemer dit zien?" | Hypothese |
+| Terug is altijd een fout | Moment 4, antwoord A | Slide 6, rij Fout: "Terug telt niet" | Terug is herstel; de fout was de tik ervoor. Zet het als opmerking op het blad | Hypothese |
+| Tevredenheid is geen meting | Moment 2, de vervolgvraag "Vinden mensen de nieuwe versie prettiger?", of "dat is gewoon een mening" | Slide 8: tevredenheid als vierde rij, met "als getal" | Een vaste vraag met een vaste rekenregel geeft een getal dat je kunt vergelijken | Hypothese |
+| Een percentage bij vijf testers is netter | Opdracht 4c of een antwoord met "80% slaagt" | Slide 8: "x van 5 testers" | Bij vijf testers is één tester 20%: schrijf "4 van de 5" | Hypothese |
+| Het gemiddelde van de tijden is altijd het eerlijkste | Vwo-opdracht 4c | Eerst de tijden op volgorde zetten | Eén uitschieter tilt het gemiddelde; kijk ook naar de waarneming bij die tester | Hypothese |
+| Een SUS-score van 72,5 is "72,5%" | Opdracht 3a met een procentteken | Slide 10: "score van 0 tot 100" | Het is een score van 0 tot 100, geen percentage | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- O2.2` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Computers met Python voor opdracht 5 (huiswerk).
-- Slide 3, 10 en 12 zijn klikgestuurd en hangen alleen aan het kliknummer: vooruit, terug en springen werkt.
-- De sessies van Yara, Daan en Mees zijn verzonnen; zeg dat tegen de klas.
+- Wisbordjes en stiften voor de controlemomenten (alle drie de doelen), briefjes voor het exit-ticket (doel 1 tot en met 3).
+- Computers met Python voor opdracht 5 (huiswerk): de uitbreiding van doel 3 voor vwo.
+- Slide 3 (doel 1), 10 (doel 3) en 12 (doel 1) zijn klikgestuurd en hangen alleen aan het kliknummer: vooruit, terug en springen werkt.
+- De sessies van Yara, Daan en Mees zijn verzonnen; zeg dat tegen de klas. Ze dienen doel 1: de klas ziet zelf dat zonder regels twee waarnemers verschillend meten.
 
 **Bronnen en feiten (wat ik niet kon controleren staat bij "nakijken").**
 

@@ -33,6 +33,7 @@ Goed is B: een voorlopige versie geeft iets terug van de soort die de kaart belo
 Wie A kiest, haalt print en return door elkaar: de functie geeft None terug. Wie C kiest: een kale return geeft ook None.
 Wie D kiest, kent de regel van D1.19 maar las de kaart niet: er moet een getal uit komen.
 Vervolgvraag: "En toon_lijst, waar niets uit komt?" Die print dat hij nog niet af is.
+Ophaalvraag uit een eerdere unit (S.2), mondeling: "In S.2 voerde je het foute stappenplan van Sam uit. Hoe vond je de foute regel?" Door het plan regel voor regel uit te voeren tot het misging. Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 Brug: "Vandaag doe je dit voor je eigen functiekaarten. Over tien minuten draait je programma."
 -->
 
@@ -50,7 +51,7 @@ Finn typte alles en voerde één keer uit. Yara voerde uit na elke functie; alle
 "Hoeveel regels moet Finn nalezen? En Yara? Schrijf twee getallen op." Alleen, één minuut. Bordjes omhoog. Dan pas klikken.
 Klik 1: bij Finn alles, 31 regels. Hij weet van geen enkel stuk of het werkt.
 Klik 2: bij Yara alleen tel_spullen, 6 regels.
-Voor klik 3 zegt een leerling in eigen woorden waarom. Klik 3: de naam. Het zoekgebied is wat nieuw is sinds de laatste keer dat het werkte.
+De klas let op welke blokken geel zijn: dat is nog niet getest. Voor klik 3 zegt een leerling in eigen woorden waarom. Klik 3: de naam. Het zoekgebied is wat nieuw is sinds de laatste keer dat het werkte.
 "Wat moet Finn doen om zijn zoekgebied kleiner te maken?"
 -->
 
@@ -62,14 +63,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Je geraamte laten draaien, met proefgegevens
-- Een functie afmaken en los testen
-- Bij een fout het zoekgebied aanwijzen
+- Laten draaien: geraamte met proefgegevens
+- Testen: gewoon geval en randgeval
+- Aanwijzen: waar zoek je de fout?
 
 </Stagger>
 
 <!--
-DOELEN (0:07 tot 0:07.30).
+DOELEN (0:07 tot 0:07.30). Per doel zie je het werkwoord en hoe je het laat zien: dat zijn de criteria, en ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: je eigen programma is groter dan alles wat je tot nu toe bouwde, en er is geen antwoordblad. Wie na elke functie test, zoekt een fout in zes regels en niet in dertig. Dat bepaalt of je kern vandaag af komt.
 -->
 
@@ -117,7 +118,7 @@ VOORDOEN, hardop denken (0:09.30 tot 0:14). Uitleg stap 2. Ik heb tel_spullen ge
 Stand 0: "Voer ik nu het hele programma uit en kijk ik of het goed voelt? Nee. Eerst opschrijven wat ik verwacht."
 Klik 1: "Een gewoon geval: Noor heeft er twee. Dan de randen. Iemand die niets heeft: Sam. Wat verwacht ik?" Klas: 0. "En een lege lijst: ook 0. Zo'n test op de rand heet een randgeval."
 Klik 2: "Nu pas uitvoeren, met drie regels print onder mijn proefgegevens. Noor: 1, fout. Sam: 0. Lege lijst: None, ook fout."
-Voor klik 3: "Waar zoek ik?" Klik 3: "De rest werkte al, dus in deze zes regels. None: de functie eindigt zonder return. Bij een lege lijst doet de lus niets, dus mijn return staat in de lus. En bij Noor gaat hij na het eerste spul al terug. Eén oorzaak: regel 6 staat te ver naar rechts."
+Ik loop de code regel voor regel na en noem de waarden hardop. Voor klik 3 voorspelt de klas waar ik zoek ("Waar zoek ik?"); een leerling verklaart daarna waarom de return te ver naar rechts staat. Klik 3: "De rest werkte al, dus in deze zes regels. None: de functie eindigt zonder return. Bij een lege lijst doet de lus niets, dus mijn return staat in de lus. En bij Noor gaat hij na het eerste spul al terug. Eén oorzaak: regel 6 staat te ver naar rechts."
 Klik 4: "Return onder de lus. Alle drie de tests opnieuw: 2, 0, 0. Aankruisen, het hele programma uitvoeren, bewaren."
 -->
 
@@ -157,15 +158,16 @@ Minder dan 80% goed: slide 3 terug, klik 2.
 
 # Laat je geraamte draaien
 
-1. Typ het hoofdprogramma
-2. Geef elke functie een voorlopige versie
-3. Zet er proefgegevens in
-4. Laat een buurtweetal aftekenen
+- Stap 1 tot 3; buurtweetal tekent af
+- Tweetal; eerste twee minuten geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Schrijf alvast de tests
 
 <Timer :minuten="13" />
 
 <!--
-PRACTICUM, deel 1 (0:17 tot 0:30). Werkblad stap 1 tot en met 3. De functiekaarten van D1.22 liggen naast het toetsenbord. De meelezer leest ze voor.
+PRACTICUM, deel 1 (0:17 tot 0:30). Werkblad stap 1 tot en met 3.
+Ik zeg de zes punten: wat (stap 1 tot en met 3), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, ander tweetal, ik), het werk (een buurtweetal tekent mijlpaal 2 af) en klaar (alvast tests schrijven). De functiekaarten van D1.22 liggen naast het toetsenbord. De meelezer leest ze voor.
 Mijlpaal 2 tekent een buurtweetal af dat zelf een draaiend geraamte heeft. De drie punten staan op het werkblad.
 Ik teken nu de ontwerpen af die vorige les nog niet goedgekeurd waren (mijlpaal 1), en begin bij de tweetallen van wie de exit-tickets van D1.22 niet overeenkwamen.
 Om 0:24: wie nog geen draaiend hoofdprogramma heeft, help ik eerst. Meestal een NameError: er ontbreekt een voorlopige versie.
@@ -192,15 +194,16 @@ Minder dan 80% goed: D1.19 ophalen. geef_oordeel kon je testen met getallen waar
 
 # Maak de kern af, één functie tegelijk
 
-1. Schrijf eerst de tests op
-2. Maak één functie af
-3. Test los, dan het hele programma
-4. Kern af? Steek je hand op
+- Stap 4 en 5: ik teken af
+- Wissel per functie; twee minuten geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Schrijf de eerste uitbreiding-eis
 
 <Timer :minuten="14" />
 
 <!--
-PRACTICUM, deel 2 (0:32 tot 0:46). Werkblad stap 4 en 5. Na elke functie wisselen typer en meelezer.
+PRACTICUM, deel 2 (0:32 tot 0:46). Werkblad stap 4 en 5: eerst de tests opschrijven, één functie afmaken, los testen, dan het hele programma. Na elke functie wisselen typer en meelezer.
+Ik zeg de zes punten opnieuw: wat, hoe (de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, ander tweetal, ik), het werk (ik teken mijlpaal 3 af) en klaar (de eis en test van de eerste uitbreiding schrijven).
 Mijlpaal 3: ik kijk naar de tests op het werkblad, laat er twee uitvoeren, en stel elk van de twee een regelvraag over een functie die de ander typte. De vragen staan in de antwoorden.
 Veel gezien: testen door het menu door te klikken. "Welke uitkomst had je vooraf opgeschreven?"
 Een fout na veel nieuwe regels: "Wanneer werkte het voor het laatst? Wat kwam er sindsdien bij?"
@@ -223,6 +226,7 @@ EXIT-TICKET (0:46 tot 0:50). Eerst bewaren en doorsturen. Dan op een briefje, al
 1) De goede naam, de goede parameters, en een return van de soort die de kaart belooft.
 2) Bij elke test staat wat je verwacht. Een randgeval zit op de rand: leeg, niets, precies op de grens.
 3) In de nieuwe functie: de rest werkte al en is niet veranderd.
+Na de les noteer ik per antwoord het percentage. Is vraag 3 onder de 80% goed, dan begin ik de volgende les met de vraag "Wanneer werkte het voor het laatst?".
 Huiswerk: de kern afmaken en alle tests invullen, ongeveer 25 minuten. Wie mijlpaal 3 heeft, is klaar. Wie thuis iets verandert, stuurt het programma naar zijn partner. Nog geen uitbreidingen.
 -->
 

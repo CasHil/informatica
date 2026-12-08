@@ -18,13 +18,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. voor een baan met taken en uren berekenen welk deel van de uren een programma overneemt, in hele procenten;
-2. bij vrijgekomen uren de drie uitkomsten (minder uren, andere taken, groei) onderscheiden en bij elke uitkomst een winnaar en een verliezer noemen;
-3. uitleggen waarom twee percentages over "banen in gevaar" kunnen verschillen, en dat narekenen met een drempel.
+1. voor een baan met taken en uren het deel van de uren dat een programma overneemt **berekenen**, in hele procenten (toepassen). Je laat het zien door de drie stappen op te schrijven en het percentage uit te rekenen;
+2. bij vrijgekomen uren de drie uitkomsten (minder uren, andere taken, groei) **onderscheiden** en bij elke uitkomst een winnaar en een verliezer noemen (begrijpen). Je laat het zien door bij een situatie de uitkomst te kiezen en een winnaar en een verliezer op te schrijven;
+3. **uitleggen** waarom twee percentages over "banen in gevaar" kunnen verschillen, en dat narekenen met een drempel (begrijpen). Je laat het zien door bij zo'n bericht de eerste vraag op te schrijven (hoe is het geteld?) en met een drempel te laten zien dat het percentage verandert.
 
 Waarom dit ertoe doet: bijna elke week staat er een bericht over banen die verdwijnen. Wie weet hoe zo'n getal wordt gemaakt en wie er over de uitkomst beslist, schrikt minder snel en vraagt beter door.
 
-De doelen komen op slide 8, na de ontdekking: de klas heeft dan zelf gezien dat een machine taken overneemt en niet meteen een hele baan.
+De doelen komen op slide 8, na de ontdekking: de klas heeft dan zelf gezien dat een machine taken overneemt en niet meteen een hele baan. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -45,6 +45,8 @@ Tijden: 3 + 10 + 1 + 3 + 4 + 2 + 4 + 1 + 5 + 12 + 4 + 1 = **50 minuten**.
 | 0:45 | Afsluiting | 18 | Exit-ticket | Vult briefje in |
 | 0:49 | Vooruitblik | 19 | Eén zin | Luistert |
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 14: 4 minuten, waarin de klas het getal vóór elke klik zegt.
+
 Loopt de les uit: sla stap 3 (slide 13, twee onderzoeken) over en laat de klas na het voordoen zelf zeggen dat dezelfde gegevens meerdere percentages geven; kort het zelfstandig werken in tot 8 minuten (havo alleen opdracht 4; vwo alleen opdracht 5a en 5b) en maak de rest huiswerk. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
@@ -54,6 +56,7 @@ Loopt de les uit: sla stap 3 (slide 13, twee onderzoeken) over en laat de klas n
 - Goed antwoord: B (een gevolg dat niet de bedoeling was).
 - Wie A kiest, noemt het bedoelde effect. Wie C kiest, denkt dat een effect bij de gebruikers hoort: herinner aan de bewoners van de woonstraat. Wie D kiest, denkt dat een neveneffect altijd slecht is: ook wie geen app had, werd sneller.
 - Brug: "Vandaag werk. Wie wint er en wie verliest er als een machine werk overneemt?"
+- Tweede vraag, mondeling, uit F2.1: "Een programma kan een taak overnemen. Of de winkel dat ook doet, is dat een kan of een vinden?" Goed: een vinden, mensen kiezen het. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie het niet weet, kent het verschil tussen kan en vinden niet meer: ik leg het kort opnieuw uit met één voorbeeld uit F2.1.
 
 ## Uitleg in kleine stappen
 
@@ -74,6 +77,10 @@ Elke stap heeft één nieuw idee. Tussen de stappen zit een wisbordvraag.
 4. Slide 6 (5 minuten): ik bedien het onderdeel `Takenweek`. Klik 0: de week. Klik 1: de kassa neemt 10 van de 12 uur over, 2 uur toezicht blijft. Klik 2: 10 van 36 uur is ongeveer 28%, de andere 26 uur blijven. Vraag bij klik 1: "Wat gebeurt er met die 10 uur?" Laat de klas gokken, niet beantwoorden (dat komt in stap 2). Werkblad opdracht 1c.
 5. Slide 7 (1 minuut): "Een baan is een bundel taken." Het woord automatisering geef ik nu: werk dat een machine of programma doet in plaats van een mens.
 
+**Demo (slide 6).** De klas voorspelt vooraf op slide 5 (opdracht 1b). Ik zeg waarop ze let: welke balk krimpt en wat er onderaan overblijft. Na klik 2 verklaart een leerling waarom de baan niet verdwijnt.
+
+**Verbinding:** op slide 11 en 12 koppel ik elke uitkomst aan de winnaars en verliezers uit Q1.1 (de vorige les), en op slide 14 laat ik zien dat de twee onderzoeken van slide 13 dezelfde soort gegevens anders tellen (van weergave naar weergave).
+
 Het model is een speelgoedmodel. Ik zeg dat letterlijk: "Een echte winkel kiest zelf hoeveel uur toezicht nodig is. Dit laat zien wat er kan gebeuren, niet wat in elke winkel gebeurt."
 
 ## Voordoen (hardop denken)
@@ -88,13 +95,15 @@ Het model is een speelgoedmodel. Ik zeg dat letterlijk: "Een echte winkel kiest 
 | 3 | "Drempel 70%. Alleen de kassamedewerker: één van acht, 12,5%." |
 | 4 | "Of ik tel niet de beroepen maar alle uren. De balken opgeteld zijn 270, gedeeld door 8 is 33,75, dus ongeveer 34%." |
 
+Ik zeg vooraf waarop de klas let: welke balken geel zijn en hoeveel het er worden. Na klik 4 verklaart een leerling waarom dezelfde gegevens vier percentages geven.
+
 Ik zeg erbij: dezelfde acht beroepen, dezelfde gegevens, vier antwoorden: 50%, 37,5%, 12,5% en 34%. Geen van de vier is fout. Ze beantwoorden vier verschillende vragen. De percentages zijn verzonnen.
 
 Controle van de som: 80, 60, 50, 30 zijn de balken van minstens 30% (vier); 80, 60, 50 van minstens 50% (drie); alleen 80 van minstens 70% (één). 80 + 60 + 50 + 30 + 20 + 15 + 10 + 5 = 270; 270 : 8 = 33,75.
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje en ga ik pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje en ga ik pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en geef ik de beurt willekeurig, met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort, voordat de klas zelfstandig gaat werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -114,15 +123,26 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 17, 12 minuten.** Alleen starten als moment 3 en 4 goed gingen. Zo niet, doe eerst opdracht 2c klassikaal en kort het zelfstandig werken in. Werkblad en pen volstaan; geen computer. Een rekenmachine mag.
+**Slide 17, 12 minuten.** Begin pas als moment 3 en 4 goed gingen. Gingen ze niet goed, doe dan eerst opdracht 2c klassikaal en kort het zelfstandig werken in. Werkblad en pen volstaan; geen computer. Een rekenmachine mag.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 3 | Bibliotheek: wie wint, wie verliest bij de drie uitkomsten | in de les | overslaan | 4 |
-| 4 | Vier manieren om te tellen (zes beroepen, drie drempels, gemiddelde) | in de les | in de les | 6 (vwo 5) |
-| 5a, 5b | Productiviteit en de uitkomst voor twee medewerkers | extra | in de les | 5 |
-| 5c | Is "netto geen banen verloren" toetsbaar? | huiswerk | huiswerk | 5 |
-| 6 | Een baan thuis | huiswerk | huiswerk | 10 |
+De instructie telt mee in de twaalf minuten en staat ook op de slide:
+
+- Wat: havo opdracht 3 en 4; vwo opdracht 4, 5a en 5b.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: twaalf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 6.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 3 | vastzetting | Bibliotheek: wie wint, wie verliest bij de drie uitkomsten | in de les | overslaan | 4 |
+| 4 | verdieping | Vier manieren om te tellen (zes beroepen, drie drempels, gemiddelde) | in de les | in de les | 6 (vwo 5) |
+| 5a, 5b | verdieping | Productiviteit en de uitkomst voor twee medewerkers | extra | in de les | 5 |
+| 5c | verdieping | Is "netto geen banen verloren" toetsbaar? | huiswerk | huiswerk | 5 |
+| 6 | synthese | Een baan thuis | huiswerk | huiswerk | 10 |
+
+Wie bij moment 3 of 4 onder de balk zat, werkt de eerste minuten met mij aan opdracht 4a (de drempels tellen, het makkelijkst) en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 3 vraag ik "Wat is je volgende stap?", bij 4 en 5 "Hoe controleer je dat?".
 
 Per route: havo 4 + 6 = 10 minuten, plus 2 minuten pakken en beginnen; vwo 5 + 5 = 10 minuten, plus 2. Huiswerk: opdracht 6 voor iedereen, ongeveer 10 minuten, niet inleveren; vwo ook 5c (ongeveer 5 minuten) en de extra vraag van opdracht 6 (ongeveer 5 minuten); havo maakt af wat in de les niet lukte (ongeveer 5 minuten).
 
@@ -134,7 +154,7 @@ Per route: havo 4 + 6 = 10 minuten, plus 2 minuten pakken en beginnen; vwo 5 + 5
 2. Noem de drie uitkomsten voor de vrije 6 uur, en bij één een winnaar en een verliezer. (doel 2)
 3. Een bericht zegt: "Een kwart van alle banen verdwijnt." Welke vraag stel je eerst? (doel 3; antwoord: hoe is het geteld)
 
-Ik sorteer de briefjes na de les op vraag 3: staat er "wie zegt het?" in plaats van "hoe is het geteld?" Dan neem je bij het eerste bericht in Q1.3 één extra minuut voor de vraag "hoe is dit getal gemaakt?" (Q1.3 zelf gaat over de herkomst van informatie, niet over telwijzen).
+Na de les noteer ik per vraag het percentage per antwoord: goed … %, fout … %. Bij vraag 3 let ik op briefjes met "wie zegt het?" in plaats van "hoe is het geteld?". Is minder dan 80% goed bij vraag 3, dan begin ik Q1.3 met één minuut voor de vraag "hoe is dit getal gemaakt?". Is minder dan 80% goed bij vraag 1, dan reken ik aan het begin van Q1.3 nog één voorbeeld voor met de drie stappen van slide 9.
 
 Slide 19 is de vooruitblik: wat doet techniek met de informatie waarop we onze keuzes baseren? Dat is Q1.3.
 
@@ -147,18 +167,24 @@ Slide 19 is de vooruitblik: wat doet techniek met de informatie waarop we onze k
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een machine neemt een hele baan over | Antwoord D bij de voorspelling (slide 5); "de baan is weg" | Slide 6: 10 van de 12 uur, 2 uur blijven; een baan is een bundel taken |
-| Het deel van de taak is het deel van de baan | 75% in plaats van 15% bij het exit-ticket; 33% bij moment 1 | Slide 9: bovenaan de overgenomen uren, onderaan alle uren van de baan |
-| De machine bepaalt wat er met de vrije uren gebeurt | "Dan wordt ze ontslagen" zonder keuze | Slide 11: drie uitkomsten; wie beslist, en wat wil die persoon |
-| Een percentage "banen in gevaar" is een feit | "Maar 47% staat toch in het onderzoek?" | Slide 14: dezelfde gegevens, vier antwoorden; het hangt af van de drempel |
-| Kan automatiseren is hetzelfde als wordt geautomatiseerd | "Het kan, dus het gebeurt" | Kan en vinden uit F2.1: kosten, wet, vertrouwen en wat klanten willen bepalen of het gebeurt |
-| Nieuwe techniek maakt altijd netto meer of altijd netto minder banen | Stellige uitspraken bij opdracht 5c | Opdracht 5c: een uitspraak met "altijd" vraagt een meting; welke getallen heb je nodig? |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Automatisering | automatisering | Werk dat een machine of programma doet in plaats van een mens | De zelfscankassa die 10 uur scannen overneemt | Een collega die Noor helpt |
+| Deel van de uren | deel van de uren | De overgenomen uren gedeeld door alle uren van de baan | 10 van 36 uur is ongeveer 28% | 10 van 12 uur, het deel van één taak |
+| Drempel | drempel | Het minimale deel van de uren waarbij een beroep "in gevaar" heet | 30%: in gevaar als minstens 30% van de uren kan | Het gemiddelde van alle beroepen |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een machine neemt een hele baan over | Antwoord D bij de voorspelling (slide 5); "de baan is weg" | Eerst voorspellen (slide 5) en dan de week laten zien (slide 6) | Slide 6: 10 van de 12 uur, 2 uur blijven; een baan is een bundel taken | Hypothese |
+| Het deel van de taak is het deel van de baan | 75% in plaats van 15% bij het exit-ticket; 33% bij moment 1 | De drie stappen van slide 9 elke keer in dezelfde volgorde zeggen | Slide 9: bovenaan de overgenomen uren, onderaan alle uren van de baan | Hypothese |
+| De machine bepaalt wat er met de vrije uren gebeurt | "Dan wordt ze ontslagen" zonder keuze | Bij slide 11 eerst laten gokken wat de winkel kan doen | Slide 11: drie uitkomsten; wie beslist, en wat wil die persoon | Hypothese |
+| Een percentage "banen in gevaar" is een feit | "Maar 47% staat toch in het onderzoek?" | Slide 13 eerst laten voorspellen of één onderzoek fout is | Slide 14: dezelfde gegevens, vier antwoorden; het hangt af van de drempel | Hypothese |
+| Kan automatiseren is hetzelfde als wordt geautomatiseerd | "Het kan, dus het gebeurt" | De kan-of-vindenvraag bij de opener (F2.1) | Kan en vinden uit F2.1: kosten, wet, vertrouwen en wat klanten willen bepalen of het gebeurt | Hypothese |
+| Nieuwe techniek maakt altijd netto meer of altijd netto minder banen | Stellige uitspraken bij opdracht 5c | Bij slide 11 zeggen dat het een keuze van mensen is | Opdracht 5c: een uitspraak met "altijd" vraagt een meting; welke getallen heb je nodig? | Hypothese |
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- Q1.2` vanuit `tooling/projects/informatica`). Slide 6 (`components/Takenweek.vue`) en slide 14 (`components/Telwijze.vue`) zijn klik-aangedreven onderdelen: bedien ze in het venster dat de klas ziet.
+- Deck: `slides.md` in deze map (`npm run les -- Q1.2` vanuit `tooling/projects/informatica`). Slide 6 (`components/Takenweek.vue`) en slide 14 (`components/Telwijze.vue`) zijn klik-aangedreven onderdelen: bedien ze in het venster dat de klas ziet. Slide 6 dient doel 1 en slide 14 doel 3.
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - Wisbordjes, briefjes voor het exit-ticket, bord voor het turven, een rekenmachine per leerling.
 - Alle getallen op de slides en het werkblad zijn verzonnen en nagerekend (zie antwoorden), behalve de twee percentages op slide 13.

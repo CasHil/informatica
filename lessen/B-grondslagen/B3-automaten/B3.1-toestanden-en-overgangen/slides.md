@@ -15,7 +15,7 @@ Toestanden en overgangen
 <!--
 Les B3.1. Vorige les in dit domein: B2 (datastructuren). Volgende les: B3.2 Eindige automaten tekenen en lezen.
 Klaarleggen: wisbordjes en stiften, werkblad B3.1 (één per leerling), exit-tickets.
-De rijtjes om voor te lezen staan in de notities van slide 3 en 4.
+De rijtjes om voor te lezen staan in de notities van slide 4 en 5.
 -->
 
 ---
@@ -37,6 +37,23 @@ VOORKENNIS (0:00 tot 0:03). Ophaalvraag uit D1.2: variabelen en `x = x + 1`.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Wie 5 kiest, laat de laatste regel weg. Wie 7 kiest, telt er 2 bij op in plaats van keer 2 te doen.
 Ik zeg erbij: "Na elke regel is x iets anders. Het programma onthoudt iets, en elke regel verandert dat." Ik zeg het woord toestand nog niet.
+Wie niet kan nalopen wat x na elke regel is, is nog niet klaar voor een tabel met toestanden: dan loop ik de drie regels samen na.
+Tweede vraag, mondeling, uit B2.2: "Je zet 4, 7 en 2 op een stapel en haalt er één af. Welk getal komt eraf?" Twee, de laatste die erop ging. Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
+-->
+
+---
+
+# Vijf lessen, één idee: de toestand
+
+- Les 1: toestanden en overgangen
+- Les 2: plaatjes tekenen en lezen
+- Les 3 en 4: invoer herkennen, programmeren
+- Les 5: wat een automaat niet kan
+
+<!--
+OVERZICHT (0:02 tot 0:03). Eerste les van de unit, dus eerst de lijn van het geheel.
+Ik zeg: "Aan het eind van deze vijf lessen kun je een machine beschrijven met toestanden en er een programma van maken. Eén idee loopt erdoorheen: de machine onthoudt alleen zijn toestand."
+Vandaag is dat idee: wat is een toestand? Ik kondig niets aan dat niet in de lessen van deze unit staat.
 -->
 
 ---
@@ -109,6 +126,7 @@ clicks: 12
 ONTDEKKEN (0:10 tot 0:12). Het woord krijgt een naam: de toestand. Het hek onthoudt alleen zijn toestand.
 Eén klik per invoer van ronde 2. De gele cirkel is de toestand van nu; de strook onderaan is de invoer (bekend uit D1.3: wat er binnenkomt).
 Ik doe de eerste vier klikken langzaam, de rest de klas laten zeggen: "open, open, dicht ..."
+Voor elke klik zegt de klas de toestand (voorspellen). Ik zeg waar ze op moet letten: de gele cirkel en de strook met invoer (waarnemen). Na de laatste klik verklaart een leerling waarom de cirkel soms op dezelfde plek blijft (verklaren).
 Zeg bij de laatste klik: "Dicht. Dat stond ook op jullie bordje." Het plaatje leren tekenen doen we volgende les; nu is het alleen een lampje voor de toestand.
 -->
 
@@ -120,14 +138,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Toestanden en invoer van een apparaat noemen
-- De toestand na een rij invoer bepalen
-- Uitleggen wat een toestand onthoudt
+- Noemen: de toestanden en de invoer opschrijven
+- Bepalen: stap voor stap in de tabel
+- Uitleggen: in eigen woorden, twee zinnen
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). De doelen komen bewust na het spel: de leerlingen hebben het idee dan al zelf gevonden.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij de controles en het exit-ticket op terug.
 Waarom dit ertoe doet: wasmachines, pinautomaten, verkeerslichten en spelletjes gedragen zich allemaal zo. Een machine die zijn toestand kent, hoeft niets anders te onthouden.
 -->
 
@@ -150,7 +169,7 @@ Eén vakje is één <Marker>overgang</Marker>: bij dicht en munt volgt open.
 
 <!--
 UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: de overgang. Ik lees het vakje voor: "Rij dicht, kolom munt: open."
-Dezelfde vier regels als op slide 3, nu in een tabel. Wijs de kolommen aan: dat is de invoer. Wijs de rijen aan: dat is de toestand.
+Dezelfde vier regels als op slide 4, nu in een tabel. Wijs de kolommen aan: dat is de invoer. Wijs de rijen aan: dat is de toestand.
 Klik 1: de zin met het woord overgang. Laat daarna een leerling een tweede vakje voorlezen (rij open, kolom duw).
 Wat nog niet komt: een plaatje met pijlen (volgende les).
 -->
@@ -165,7 +184,7 @@ clicks: 1
 
 <!--
 CONTROLE 1 (0:16 tot 0:17). Doel 1: toestand en invoer uit elkaar houden.
-Wie A of B kiest, noemt iets wat het hek onthoudt, en dat is een toestand. Terug naar slide 7: kolommen zijn invoer, rijen zijn toestand.
+Wie A of B kiest, noemt iets wat het hek onthoudt, en dat is een toestand. Terug naar slide 8: kolommen zijn invoer, rijen zijn toestand.
 Wie D kiest, heeft de woorden niet gekoppeld aan de tabel: wijs de kolomkop aan.
 Minder dan 80% goed: nog een voorbeeld, de lift (toestanden: verdieping 0, 1, 2; invoer: knop omhoog, knop omlaag).
 -->
@@ -215,8 +234,8 @@ VOORDOEN, hardop denken (0:18 tot 0:22). Eén klik per invoer. Drie zinnen, stee
 Klik 1: "Ik ben uit. Er komt kort. Tabel: rij uit, kolom kort: zacht."
 Klik 2: "Ik ben zacht. Er komt weer kort. Rij zacht, kolom kort: fel. Dezelfde invoer als net, maar nu fel, want ik was ergens anders."
 Klik 3: "Ik ben fel. Er komt lang. Rij fel, kolom lang: uit. Ik ben alles kwijt, en dat is prima: de lamp weet niet meer hoe ver hij was."
-Klik 4 en 5: de klas zegt de toestand voor ik klik.
-Het plaatje is dezelfde tabel in een andere vorm. Tekenen en lezen doen we volgende les; hier kijken we alleen welke cirkel brandt.
+Klik 4 en 5: de klas zegt de toestand voor ik klik (voorspellen). Ik zeg waar ze op let: dezelfde invoer, een andere uitkomst (waarnemen). Daarna verklaart een leerling waarom kort bij zacht iets anders geeft dan kort bij uit.
+Het plaatje is dezelfde tabel in een andere vorm (verbinding met slide 10). Tekenen en lezen doen we volgende les; hier kijken we alleen welke cirkel brandt.
 -->
 
 ---
@@ -270,7 +289,7 @@ BEGELEIDE INOEFENING (0:24 tot 0:28). Werkblad opdracht 1. Een kluis die opengaa
 Als de klas binnenkomt, is alleen de tabel zichtbaar. Ik doe: A A B op het bord, met de vinger op de tabel, drie zinnen zoals bij de lamp.
 Wij doen: B A A. De klas zegt per invoer de toestand, ik schrijf. Met elke klik verschijnt mijn antwoord.
 Vraag erbij: "Wat gebeurt er met B als je in leeg staat?" De toestand blijft leeg: de kluis wacht op een A.
-Daarna naar slide 13: jij doet.
+Daarna naar slide 14: jij doet.
 -->
 
 ---
@@ -318,7 +337,7 @@ Ga alleen verder als dit goed gaat.
 <!--
 UITLEG stap 3 (0:30 tot 0:34). Eén nieuw idee: de toestand is het hele geheugen. Bedien dit in het venster dat de klas ziet (de knoppen werken niet met klikken).
 Opdracht aan de klas: "Maak twee heel verschillende rijen die allebei in half eindigen." Voorbeelden: B B A A en A, of B A en A A A (alle vier eindigen ze in half).
-Voer ze achter elkaar in, met Opnieuw ertussen. Vraag: "Wat gebeurt er als daarna een B komt?" Beide keren: open.
+Voer ze achter elkaar in, met Opnieuw ertussen. De klas voorspelt: "Wat gebeurt er als daarna een B komt?" Ik zeg waar ze op let: beide rijen eindigen in half. Beide keren: open. Een leerling verklaart waarom dat zo is.
 Zeg: "De kluis weet niet meer hoe je in half kwam. Dat hoeft ook niet: alles wat telt voor wat er nu komt, zit in de toestand."
 Wat nog niet komt: een vraag waarvoor je meer moet onthouden dan in een kleine toestand past (vwo, B3.5).
 -->
@@ -343,16 +362,24 @@ Minder dan 80% goed: kort herhalen en bij het exit-ticket extra letten op vraag 
 
 # Nu jij: werk zelfstandig verder op het werkblad
 
-- Havo: opdracht 2, 3 en 5
-- Vwo: opdracht 3 en 4
-- Vond je opdracht 1 lastig? Begin met 1b
+- Havo 2, 3, 5. Vwo 3, 4
+- Alleen. Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Lastig? Begin met 1b. Klaar? Opdracht 6.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Pas beginnen als controle 3 en 4 goed gingen. Zo niet, eerst opdracht 1b klassikaal.
 Ik loop rond en begin bij de leerlingen die bij de wisbordjes twijfelden.
-Geen computer nodig. Opdracht 2 en 5 zijn voor vwo huiswerk. Klaar? Opdracht 6.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 1b. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Geen computer nodig. Opdracht 2 en 5 zijn voor vwo huiswerk.
 -->
 
 ---
@@ -367,7 +394,7 @@ Geen computer nodig. Opdracht 2 en 5 zijn voor vwo huiswerk. Klaar? Opdracht 6.
 EXIT-TICKET (0:46 tot 0:50). Op een briefje met je naam; inleveren bij de deur.
 Antwoorden: 1 toestanden open en dicht, invoer: drukken op de knop (doel 1). 2 onder: midden, boven, boven, midden, onder, onder (doel 2).
 3 Nee, alleen de stand (boven, midden of onder) telt: de toestand is het hele geheugen (doel 3).
-Ik sorteer de briefjes na de les op vraag 3 en begin B3.2 met een voorbeeld van een goed antwoord.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 3, dan begin ik de volgende les met een goed antwoord van een leerling en met de kluis-demo.
 -->
 
 ---
@@ -379,5 +406,5 @@ layout: end
 Volgende les: automaten tekenen en lezen
 
 <!--
-AFSLUITING (0:49). Vooruitblik op B3.2. Het plaatje met de gele cirkel op slide 5 en 10 leren jullie dan zelf tekenen en lezen.
+AFSLUITING (0:49). Vooruitblik op B3.2. Het plaatje met de gele cirkel op slide 6 en 11 leren jullie dan zelf tekenen en lezen.
 -->

@@ -28,13 +28,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. de besturing testen op een andere dag en een storing, en uitleggen waarom één goede dag niet genoeg is (robuust);
-2. een fout verbeteren door één ding te veranderen, en in de eindbalans eerlijk opschrijven welke eis viel, welk scenario en welk getal;
-3. het systeem laten zien met een proef: voorspellen, draaien, vergelijken met de toets.
+1. de besturing **testen** op een andere dag en een storing, en **uitleggen** waarom één goede dag niet genoeg is (robuust) (toepassen en begrijpen). Je laat het zien door de uitkomst van scenario 0, 1 en 2 per eis te noteren (stap 1) en in één zin te zeggen waarom één goede dag niets bewijst (controle 1, exit-ticket vraag 2);
+2. een fout **verbeteren** door één ding te veranderen, en in de eindbalans eerlijk **opschrijven** welke eis viel, welk scenario en welk getal (toepassen). Je laat het zien door stap 2 en 3 in te vullen en in het exit-ticket de verandering met het getal erna te noemen (controle 3, exit-ticket vraag 1);
+3. het systeem **laten zien** met een proef: voorspellen, draaien, vergelijken met de toets (toepassen). Je laat het zien door in de demoronde je voorspelling met een getal te zeggen en de uitkomst ermee te vergelijken (controle 2, exit-ticket vraag 3).
 
 Waarom dit ertoe doet: een besturing die op de oefendag werkt, zegt weinig. Een bedrijf levert pas op als ook de moeilijke dag lukt en het gebrek eerlijk in de balans staat.
 
-De doelen komen op slide 5, na de ontdekking: de klas ziet zelf dat dezelfde besturing op de ene dag slaagt en op de andere niet.
+De doelen komen op slide 5, na de ontdekking: de klas ziet zelf dat dezelfde besturing op de ene dag slaagt en op de andere niet. De slide toont per doel het werkwoord en het criterium.
 
 **Dit is een practicumles, en de tijdsverdeling wijkt af van het lesmodel.** De uitleg duurt 19 minuten en bevat drie controlemomenten naast de ophaalvraag; de leerlingen werken 17 minuten aan toets, verbetering en eindbalans, daarna volgt een demoronde van 10 minuten. Het exit-ticket sluit de les en het thema af.
 
@@ -57,6 +57,8 @@ De doelen komen op slide 5, na de ontdekking: de klas ziet zelf dat dezelfde bes
 
 Optelling: 3 + 6 + 1 + 1 + 2 + 1 + 3 + 1 + 1 + 17 + 10 + 4 = 50 minuten.
 
+Het langste stuk uitleg achter elkaar zijn de doelen, de route en de beoordeling (slide 5 tot en met 8): 4 minuten, daarna volgt controle 1.
+
 Loopt de les uit: de beoordeling (slide 7 en 8) doe ik in één minuut door te verwijzen naar het werkblad; controle 2 en 3 doe ik samen in één minuut; de demoronde gaat van vier naar drie minuten per tweetal. Nooit overslaan: controle 1 (slide 9), het aftekenen van mijlpaal 5, de proef met voorspelling in de demo en het exit-ticket.
 
 ## Voorkennis activeren
@@ -68,6 +70,7 @@ Loopt de les uit: de beoordeling (slide 7 en 8) doe ik in één minuut door te v
 - Wie B kiest, noemt een andere invoer die toegestaan is.
 - Wie D kiest, noemt een instelling.
 - Vervolgvraag, mondeling: "Wat doet jullie besturing in dat geval?" Het antwoord is de toestand fout.
+- Tweede vraag, mondeling, uit D1.23: "Een programma werkte net nog en nu niet meer. Waar zoek je de fout?" In wat nieuw is sinds het programma voor het laatst werkte (het zoekgebied). Dat heb ik straks nodig bij het verbeteren. Ik kies de leerling met een naamstokje en wacht minstens drie seconden.
 
 Brugzin: "Vandaag draait jullie besturing een andere dag en een storing."
 
@@ -95,9 +98,13 @@ Bewust niet in deze les:
 3. Klik 3: met `sleep(1500)` slagen beide dagen. "Welke som uit M2.3 vertelt dat dit niet toeval is?" 3500 min 2000.
 4. Een leerling zegt in eigen woorden wat er anders is aan een besturing die op elke dag werkt. Dan slide 4: de naam. Robuust.
 
+**Wat de klas voorspelt, waarop ze let en wie verklaart (slide 3).** De klas voorspelt per dag ja of nee. Ze let op de wachttijd van de laatste auto op dag 2. Een leerling verklaart waarom dag 1 wel goed ging en waarom `sleep(1500)` beide dagen haalt.
+
+**Verbinding:** op slide 3 (klik 3) en slide 10 koppel ik de som deadline min actuator uit M2.3 aan de verbetering van `RONDE` van vandaag (van de vorige les naar deze), en op slide 11 de proef van de demo aan het voorspellen op slide 3.
+
 ## Voordoen (hardop denken)
 
-**Slide 10, 3 minuten.** Ik verbeter de slagboom van slide 3 met `Vangnet` en zeg elke stap hardop:
+**Slide 10, 3 minuten.** Ik verbeter de slagboom van slide 3 met `Vangnet` en zeg elke stap hardop. Ik lees de code regel voor regel en noem de waarden (`RONDE` is 2000, S2 is 3900). Haken leerlingen af, dan vraag ik bij de som welke eis viel en laat ik een leerling het getal uit de tabel aanwijzen, voordat ik klik. Voor klik 1 voorspelt de klas of S2 beter wordt. Ze let op het getal bij S2, en een leerling verklaart waarom één verandering genoeg was.
 
 | Klik | Wat ik zeg |
 | --- | --- |
@@ -107,7 +114,7 @@ Bewust niet in deze les:
 
 ## Begeleide inoefening en controle van begrip
 
-Drie controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag. Ik ga verder als ongeveer 80% het goed heeft.
+Drie controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag. Ik ga verder als ongeveer 80% het goed heeft. Iedereen schrijft een antwoord op het wisbordje. Bij een mondelinge vraag wacht ik minstens drie seconden en geef ik de beurt willekeurig met een naamstokje. "Zijn er vragen?" is geen controlemoment. Heeft de klas minder dan 80% goed, dan volgt de actie uit de laatste kolom en een extra opgave van hetzelfde soort; pas daarna gaan de tweetallen aan het werk.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -131,13 +138,26 @@ Wat de foute antwoorden betekenen:
 
 **Slide 13, 17 minuten.** Alleen starten als controle 1 tot en met 3 goed gingen. Zo niet, doe eerst één voorbeeld klassikaal en kort de demoronde in.
 
-| Stap op het werkblad | Inhoud | Richttijd | Opmerking |
-| --- | --- | --- | --- |
-| 1 | Toets op scenario 0, 1 en 2 met `draai_scenarios.py` | 2 minuten | Uitkomsten noteren in de tabel |
-| 2 | Eén fout verbeteren, één verandering tegelijk | 6 minuten | Toets opnieuw draaien |
-| 3 | Eindbalans invullen | 4 minuten | Eerlijk, met getallen |
-| 4 | De proef voor de demo | 2 minuten | Voorspelling hardop aan de partner |
-| Mijlpaal 4 en 5 | Regelvragen en afteken | tussendoor | Ik loop langs |
+De instructie telt mee in de 17 minuten en staat ook op de slide (vier punten):
+
+- Wat: stap 1 tot en met 4 van het werkblad, met je eigen besturing.
+- Hoe: in het tweetal, met de rollen van M2.4. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond. De tweetallen zijn die van M2.4.
+- Hoe lang: 17 minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan het buurtweetal, dan ik.
+- Het werk: ik teken mijlpaal 5 af en het werkblad gaat in het dossier. Wat niet af is, is huiswerk.
+- Klaar: het logboek, daarna een tweede proef of het vwo-scenario.
+
+| Stap op het werkblad | Soort | Inhoud | Richttijd | Opmerking |
+| --- | --- | --- | --- | --- |
+| 1 | vastzetting | Toets op scenario 0, 1 en 2 met `draai_scenarios.py` | 2 minuten | Uitkomsten noteren in de tabel |
+| 2 | verdieping | Eén fout verbeteren, één verandering tegelijk | 6 minuten | Toets opnieuw draaien |
+| 3 | synthese | Eindbalans invullen | 4 minuten | Eerlijk, met getallen |
+| 4 | synthese | De proef voor de demo | 2 minuten | Voorspelling hardop aan de partner |
+| Mijlpaal 4 en 5 | n.v.t. | Regelvragen en afteken | tussendoor | Ik loop langs |
+
+Feedback tijdens het werk gaat over de aanpak, niet over de persoon, en er komt geen cijfer bij. Bij stap 2 vraag ik: "Hoe weet je dat deze verandering de fout verhielp?" Bij stap 3: "Hoe controleer je dat dit getal klopt?" Een tweetal dat bij controle 1 tot en met 3 onder de 80% zat, werkt de eerste minuten met mij aan de makkelijkste opdracht: stap 1 en dan de eis die viel.
+
+Dit is een practicumles: de werkbladopdrachten zijn geen losse programmeeropdrachten met letters, dus het traceren, uitleggen of schrijven per opdracht vervalt hier.
 
 Haalbaarheid: 14 minuten werk voor 17 minuten, met 3 minuten ruimte voor computers die niet opstarten of een tweetal dat hulp nodig heeft. Het is ruim genoeg, tenzij de verbetering niet lukt: dan zet het tweetal het gebrek in de eindbalans en gaat het door.
 
@@ -166,6 +186,8 @@ Wat ik veel zie, en wat ik dan vraag:
 3. Welke voorspelling deed je en klopte die? (doel 3)
 4. Wat is nog onduidelijk?
 
+Na de les noteer ik per vraag het percentage: vraag 1 goed … %, fout … % (twee dingen veranderd, of geen getal erbij); vraag 2 goed … %, fout … % ("het ging toevallig goed" zonder andere omstandigheden); vraag 3 goed … %, fout … % (voorspelling zonder getal). Er is geen volgende les in dit thema. Is minder dan 80% goed bij een vraag, dan weeg ik dat mee bij het beoordelen van het dossier: bij vraag 2 let ik extra op of scenario 1 en 2 echt zijn gedraaid, en schrijf ik bij de uitleg een opmerking over wat robuust betekent.
+
 Slide 16 sluit het thema: wat de leerlingen maakten (een besturing, een toets en een eerlijke balans) en wat ze inleveren. Er is geen volgende les. Leerlingen die op vraag 2 "het kan op een andere dag anders zijn" zeggen, hebben de kern. De briefjes lees ik vóór het beoordelen van het dossier.
 
 ## Differentiatie havo/vwo
@@ -177,21 +199,27 @@ Slide 16 sluit het thema: wat de leerlingen maakten (een besturing, een toets en
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Als het op de oefendag goed gaat, is het klaar | Alleen `SCENARIO = 0` gedraaid | Slide 3: dezelfde besturing, twee dagen; scenario 1 en 2 draaien |
-| Een fout is een mislukking en hoort niet in de balans | Een balans waarin alles groen is | Een eerlijke balans met een bekend gebrek telt meer dan groen zonder bewijs |
-| Bij een fout alles tegelijk aanpassen | Twee of drie wijzigingen na één toets | Eén ding tegelijk; de toets vergelijkt voor en na |
-| De toets of de eis aanpassen tot het past | De grens is opgeschoven zonder reden | Alleen met een reden op papier, niet om de toets te halen |
-| Een demo is de code voorlezen | Een tweetal leest regels op | Voorspel, draai, vergelijk |
-| Samen gemaakt betekent dat iedereen alles weet | Een leerling kan zijn eigen regel niet uitleggen | Regelvraag aan elke leerling; eerst een gesprek en nog geen cijfer |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Een besturing die elke dag werkt | robuust | De eisen blijven gehaald op een andere dag en bij een storing | `RONDE = 1500` haalt scenario 0 en 1 | `RONDE = 2000`: goed op scenario 0, fout op scenario 1 |
+| Het verslag van wat gehaald is | eindbalans | Per eis het scenario, het getal en het bekende gebrek | "S2, scenario 1, 3900 ms, ronde 2000" | "Het werkt bijna" |
+| Een demo met voorspelling | proef | Je zegt vooraf wat je verwacht, draait en vergelijkt met de toets | "Ik verwacht K3 goed; de toets zegt 0,0 s" | De code voorlezen |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Als het op de oefendag goed gaat, is het klaar | Alleen `SCENARIO = 0` gedraaid | Slide 3 eerst laten voorspellen: dezelfde besturing, twee dagen | Scenario 1 en 2 draaien | Hypothese |
+| Een fout is een mislukking en hoort niet in de balans | Een balans waarin alles groen is | Bij de beoordeling zeggen dat een eerlijk gebrek meetelt | Een eerlijke balans met een bekend gebrek telt meer dan groen zonder bewijs | Hypothese |
+| Bij een fout alles tegelijk aanpassen | Twee of drie wijzigingen na één toets; antwoord A bij controle 1 | Slide 10 laten zien met één verandering | Eén ding tegelijk; de toets vergelijkt voor en na | Hypothese |
+| De toets of de eis aanpassen tot het past | De grens is opgeschoven zonder reden; antwoord C of D bij controle 1 | De regel noemen: eis aanpassen mag alleen met een reden | Alleen met een reden op papier, niet om de toets te halen | Hypothese |
+| Een demo is de code voorlezen | Een tweetal leest regels op; antwoord A bij controle 2 | De vier stappen van de proef op slide 14 | Voorspel, draai, vergelijk | Hypothese |
+| Samen gemaakt betekent dat iedereen alles weet | Een leerling kan zijn eigen regel niet uitleggen | Elke leerling weet vooraf dat er een regelvraag komt | Regelvraag aan elke leerling; eerst een gesprek en nog geen cijfer | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- M2.6` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, naast de werkbladen van M2.4 en M2.5. [Antwoorden](antwoorden.md): de uitkomsten van de toets, het beoordelingsmodel met niveaus en cijfer, de lijst voor de regelvragen, criteria voor de demo en het beleid over eigen werk en AI-hulp.
-- Map `materiaal/`: `sim_microbit.py` (de versie van M1.1), `scenarios.py` (gelijk aan M2.3 en M2.4) en `draai_scenarios.py`: draait het programma van het tweetal op scenario 0, 1 en 2 door de regel `SCENARIO = ...` aan te passen. Alles in dezelfde map als het programma.
+- Map `materiaal/`: `sim_microbit.py` (de versie van M1.1), `scenarios.py` (gelijk aan M2.3 en M2.4) en `draai_scenarios.py`: draait het programma van het tweetal op scenario 0, 1 en 2 door de regel `SCENARIO = ...` aan te passen (doel 1). Alles in dezelfde map als het programma.
 - Computers met Python 3.11 of nieuwer en een editor (bijvoorbeeld Thonny), één per tweetal. Wisbordjes en stiften, briefjes voor het exit-ticket, mijn lijst voor de regelvragen.
 - De deadline voor het dossier en de manier van inleveren beslis ik vooraf; de demoronde is tweetal tegenover tweetal (alternatief: voor de klas, dan duurt de ronde langer en vervalt de les-eindtijd van 0:46).
 - Het programma werkt zonder aanpassing op een echte micro:bit: de `try`-regel pakt dan de echte `microbit`-module en slaat de simulatie over. Wie een echte opstelling heeft, doet de proef daarmee; de toets van de simulatie ontbreekt dan. nakijken: dat `sleep`, `running_time` en `pinN.read_analog()` op de micro:bit hetzelfde doen als in de simulatie (microbit-micropython.readthedocs.io).
-- Slide 3 is click-driven (`TweeDagen`), slide 10 gebruikt `Vangnet`, slide 6 `Practicumroute`; slide 2, 9, 11 en 12 gebruiken `Keuze`. Het beeld hangt alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.
+- Slide 3 is click-driven (`TweeDagen`), slide 10 gebruikt `Vangnet`, slide 6 `Practicumroute`; slide 2, 9, 11 en 12 gebruiken `Keuze`. Het beeld hangt alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld. Doel per hulpmiddel: `TweeDagen` (slide 3) dient doel 1, `Vangnet` (slide 10) dient doel 2, `Practicumroute` (slide 6) de route naar mijlpaal 5 en 6 (alle doelen).

@@ -2,7 +2,7 @@
 
 ## Opdracht 0
 
-**a.** De bedoelde groepen:
+**a.** (I) De bedoelde groepen:
 
 | Groep | Gevallen | Vakterm |
 | --- | --- | --- |
@@ -12,9 +12,11 @@
 
 Eigen groepsnamen als "meelezen", "vervalst" en "stuk" zijn goed. Groepen op een andere grond (bijvoorbeeld "met een persoon erbij" tegenover "zonder") zijn ook verdedigbaar; laat de leerling uitleggen en vraag dan: "Wat is er beschadigd?" Zo kom je bij de drie eigenschappen.
 
-**b.** In de eerste groep leest of ziet iemand iets wat hij niet mag. In de tweede is iets veranderd zonder dat het de bedoeling was. In de derde kun je er niet meer bij.
+**b.** (I) In de eerste groep leest of ziet iemand iets wat hij niet mag. In de tweede is iets veranderd zonder dat het de bedoeling was. In de derde kun je er niet meer bij.
 
 ## Opdracht 1
+
+(T1) Per geval:
 
 | Geval | Eigenschap | Laag |
 | --- | --- | --- |
@@ -25,6 +27,8 @@ Eigen groepsnamen als "meelezen", "vervalst" en "stuk" zijn goed. Groepen op een
 Bij het derde geval is toepassingslaag ook te verdedigen: het is zelf een programma. De les kiest voor logische laag omdat het schadelijke programma het besturingssysteem en de bestanden aanpakt, niet de app waar de gebruiker mee werkt. Accepteer toepassingslaag als de leerling het goed beargumenteert.
 
 ## Opdracht 2
+
+(T1) Per geval:
 
 | | Eigenschap | Laag | Toelichting |
 | --- | --- | --- | --- |
@@ -44,11 +48,15 @@ Veelgemaakte fouten:
 
 ## Opdracht 3
 
-Open antwoord. Controleer of het geval een duidelijke eigenschap heeft, of de laag klopt en of er geen echte namen of gegevens in staan. Bij c: een verschil komt meestal doordat het geval meer dan één eigenschap raakt. Dat is geen fout; laat beide opschrijven.
+**a.** (T2) Open antwoord. Controleer of het geval een duidelijke eigenschap heeft, of de laag klopt en of er geen echte namen of gegevens in staan.
+
+**b.** (T1) De ander schrijft eigenschap, laag en één zin waarom; vergelijk met de bedoeling van de maker.
+
+**c.** (I) Een verschil komt meestal doordat het geval meer dan één eigenschap raakt. Dat is geen fout; laat beide opschrijven.
 
 ## Opdracht 4
 
-**a.** Voorbeelden (elk ander goed antwoord is ook goed als eigenschap, laag en naam kloppen):
+**a.** (T2) Voorbeelden (elk ander goed antwoord is ook goed als eigenschap, laag en naam kloppen):
 
 | Laag | Bedreiging | Eigenschap | Naam uit de les |
 | --- | --- | --- | --- |
@@ -56,19 +64,19 @@ Open antwoord. Controleer of het geval een duidelijke eigenschap heeft, of de la
 | logische laag | bij de start van de verkoop komen zoveel bezoekers dat de site vastloopt | beschikbaarheid | overbelasting |
 | fysieke laag | de laptop van de penningmeester met de gegevens wordt gestolen | vertrouwelijkheid | diefstal of verlies |
 
-**b.** Open antwoord. Een goede onderbouwing noemt wat het schoolfeest nodig heeft (bijvoorbeeld "bij de start van de verkoop moet de site het doen, dus beschikbaarheid") of wat de schade is als het misgaat. Let op: "de ergste" hangt af van de context.
+**b.** (I) Open antwoord. Een goede onderbouwing noemt wat het schoolfeest nodig heeft (bijvoorbeeld "bij de start van de verkoop moet de site het doen, dus beschikbaarheid") of wat de schade is als het misgaat. Let op: "de ergste" hangt af van de context.
 
-**c.** Voorbeeld: elke bezoeker elke keer laten inloggen met een code per sms maakt de site veiliger, maar bezoekers zonder bereik komen er niet meer in en bij veel verkeer duurt het langer: minder beschikbaar. Afweging: kies de zwaarte van het slot naar wat er te verliezen valt.
+**c.** (I) Voorbeeld: elke bezoeker elke keer laten inloggen met een code per sms maakt de site veiliger, maar bezoekers zonder bereik komen er niet meer in en bij veel verkeer duurt het langer: minder beschikbaar. Afweging: kies de zwaarte van het slot naar wat er te verliezen valt.
 
 ## Opdracht 5
 
-Open antwoord. Mogelijke ideeën, die in E2.2 en E2.3 terugkomen met een vakwoord: usb-stick met een wachtwoord of versleuteling (E2.2); meekijken: geen open wifi gebruiken of versleutelen (E2.2); cijfer veranderen: alleen de docent mag cijfers aanpassen, en een extra bewijs van wie je bent (E2.3); webshop valt om: meer servers, nepverkeer filteren (E2.3, firewall); virus: updates en een reservekopie (E2.3); water of brand: een reservekopie op een andere plek (E2.3).
+(I) Open antwoord. Mogelijke ideeën, die in E2.2 en E2.3 terugkomen met een vakwoord: usb-stick met een wachtwoord of versleuteling (E2.2); meekijken: geen open wifi gebruiken of versleutelen (E2.2); cijfer veranderen: alleen de docent mag cijfers aanpassen, en een extra bewijs van wie je bent (E2.3); webshop valt om: meer servers, nepverkeer filteren (E2.3, firewall); virus: updates en een reservekopie (E2.3); water of brand: een reservekopie op een andere plek (E2.3).
 
 ## Exit-ticket
 
-1. Vertrouwelijkheid. (Wie het niet mag, ziet de adressen. Er is niets veranderd en de beheerder kan er nog bij.)
-2. Fysieke laag, beschikbaarheid. In één zin: "De server is hardware en is weg, dus fysieke laag; niemand komt er meer bij, dus beschikbaarheid."
-3. Open; sorteer voor de volgende les.
+1. (T1, doel 1) Vertrouwelijkheid. (Wie het niet mag, ziet de adressen. Er is niets veranderd en de beheerder kan er nog bij.)
+2. (T2, doel 2 en 3) Fysieke laag, beschikbaarheid. In één zin: "De server is hardware en is weg, dus fysieke laag; niemand komt er meer bij, dus beschikbaarheid."
+3. Open, geen label; gebruik de antwoorden voor het begin van E2.2.
 
 Veelgemaakte fouten: bij 1 "integriteit" omdat de lezer "bij iets komt waar hij niet bij hoort": er is niets veranderd. Bij 2 "logische laag" omdat het om een server gaat: een server is hardware met software erop, en het water raakt de hardware.
 
@@ -77,7 +85,7 @@ Veelgemaakte fouten: bij 1 "integriteit" omdat de lezer "bij iets komt waar hij 
 | Moment | Slide | Goed |
 | --- | --- | --- |
 | 1 | 2 | A, de fysieke laag |
-| 2 | 7 | B, vertrouwelijkheid |
-| 3 | 9 | C, fysieke laag en beschikbaarheid |
-| 4 | 11 | D, alle drie |
-| 5 | 12 | beschikbaarheid, logische laag |
+| 2 | 8 | B, vertrouwelijkheid |
+| 3 | 10 | C, fysieke laag en beschikbaarheid |
+| 4 | 12 | D, alle drie |
+| 5 | 13 | beschikbaarheid, logische laag |

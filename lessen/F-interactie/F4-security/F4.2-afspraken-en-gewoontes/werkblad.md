@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 De Fotoclub is verzonnen. De club heeft acht leden (onder anderen Noor, Sam, Yara en Daan) en deelt één account bij een fotoservice. Op dat account staan de clubfoto's en de ledenlijst. Noor is voorzitter en Daan is penningmeester.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## De vier vragen voor een goede afspraak
 
 1. Is hij **concreet**: wie doet wat, en wanneer?

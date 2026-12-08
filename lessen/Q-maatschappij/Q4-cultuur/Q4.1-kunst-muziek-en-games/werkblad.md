@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Alle nummers, apps en personen op dit werkblad zijn verzonnen.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Dit werkblad heeft twee delen. Opdracht 1 en 2 horen bij de les. Opdracht 3 is de start van de eindopdracht (Q4.2), opdracht 4 is het huiswerk daarbij.
 
 ## Wat je nodig hebt

@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............  Groep:
 
 Leg je plan en je bouwlogboek van P.8 ernaast.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Dit heb je nodig
 
 **Bevriezen.** Vanaf nu komen er geen nieuwe functies bij. Wel: fouten herstellen (zeker als de hoofdtaak blokkeert), opruimen en de README. Een nieuw idee gaat op de lijst voor later.

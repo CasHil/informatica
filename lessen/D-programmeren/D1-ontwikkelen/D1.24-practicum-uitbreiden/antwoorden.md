@@ -201,12 +201,12 @@ Resten van het testen die weg moeten: losse `print`-regels onder de proefgegeven
 
 ## De controlemomenten
 
-- **Slide 2:** D. **Slide 8:** A. **Slide 10:** C. **Slide 12:** B. De betekenis van de foute antwoorden staat in het lesplan.
-- **Slide 3:** alle vijf. Zie hierboven voor de andere antwoorden.
+- **Slide 2:** D (R). **Slide 8:** A (T1). **Slide 10:** C (T2). **Slide 12:** B (T1). De betekenis van de foute antwoorden staat in het lesplan.
+- **Slide 3 (T2):** alle vijf. Zie hierboven voor de andere antwoorden.
 
 ## Exit-ticket
 
-1. Een kopie bewaren, de eis en de test opschrijven, bouwen, alle tests opnieuw. De oude tests moeten opnieuw omdat een uitbreiding iets kan breken wat al werkte. Sterk antwoord: met een voorbeeld uit het eigen programma.
-2. Bijvoorbeeld: "De naam `x` wordt `nummer`. Daarna doe ik alle tests opnieuw: de uitkomsten moeten gelijk zijn." Fout: een uitbreiding of een herstelde fout noemen als opknappen.
-3. Een melding met de drie delen, bijvoorbeeld: "Ik typte bij de stembus het nummer 7. Ik verwachtte een melding dat dat niet kan. Het programma stopte met een IndexError."
+1. (T1, doel 1) Een kopie bewaren, de eis en de test opschrijven, bouwen, alle tests opnieuw. De oude tests moeten opnieuw omdat een uitbreiding iets kan breken wat al werkte. Sterk antwoord: met een voorbeeld uit het eigen programma. Veelgemaakte fouten: bouwen als eerste stap, en "de oude tests zijn al goed" als reden.
+2. (T1, doel 2) Bijvoorbeeld: "De naam `x` wordt `nummer`. Daarna doe ik alle tests opnieuw: de uitkomsten moeten gelijk zijn." Veelgemaakte fouten: een uitbreiding of een herstelde fout noemen als opknappen, en geen controle noemen.
+3. (T2, doel 3) Een melding met de drie delen, bijvoorbeeld: "Ik typte bij de stembus het nummer 7. Ik verwachtte een melding dat dat niet kan. Het programma stopte met een IndexError." Veelgemaakte fouten: "het werkt niet" en een melding die zegt waar in de code de fout zit.
 4. Eigen antwoord. Wie schrijft dat de kern nog niet werkt, spreek ik vóór D1.25 aan.

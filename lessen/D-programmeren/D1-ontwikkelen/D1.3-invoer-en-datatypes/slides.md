@@ -37,6 +37,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.2: een variabele is een vakje met een
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Wie A kiest, denkt dat b aan a vastzit: teken de twee vakjes op het bord en loop de regels na.
 Brug: "Tot nu toe stonden alle waarden al in het programma. Vandaag mag de gebruiker iets intypen."
+Tweede vraag mondeling, uit S.2: "Wat deed de robot als er een fout in je stappenplan stond?" (hij deed precies wat er stond). Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
 -->
 
 ---
@@ -56,6 +57,7 @@ ONTDEKKEN (0:03 tot 0:06). Eén ding vertel ik vooraf: "input() zet de vraag op 
 Regel 2 leg ik niet uit: leeftijd + leeftijd lezen ze zelf als "twee keer de leeftijd".
 Iedereen schrijft de voorspelling op, tegelijk omhoog. De meesten schrijven "Dubbel: 30". Ik zeg nog niet wie gelijk heeft.
 Ik turf op het bord hoeveel leerlingen 30 zeggen en hoeveel iets anders.
+Ik zeg waar de klas straks op let: de aanhalingstekens om 15 in het vakje.
 -->
 
 ---
@@ -106,14 +108,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Met `input()` iets aan de gebruiker vragen
-- Het type van een waarde noemen
-- Tekst omzetten in een getal
+- Schrijven: een vraag met input()
+- Voorspellen: type en uitkomst van +
+- Omzetten: tekst naar getal met int()
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). De doelen komen bewust na de proef: de leerlingen hebben het verschil tussen tekst en getal dan zelf gezien.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: bijna elk programma krijgt gegevens van buiten, van een gebruiker, een bestand of een website. Die komen binnen als tekst. Wie het type niet kent, krijgt 1515 in plaats van 30.
 -->
 
@@ -157,7 +160,7 @@ const stappen = [
 <CodeSpoor :code="code" :stappen="stappen" zonder-geheugen />
 
 <!--
-UITLEG stap 2 (0:14 tot 0:16). Eerst voorspellen, dan klikken: bij elke regel zegt de klas hardop het type.
+UITLEG stap 2 (0:14 tot 0:16). Eerst voorspellen, dan klikken: bij elke regel zegt de klas hardop het type. Ik zeg waar ze op let: aanhalingstekens en de punt. Een leerling verklaart waarom 15 een int is en "15" een str.
 "class" in de uitvoer betekent hier gewoon: soort. Lees het als "het type is str".
 type() is je gereedschap als je twijfelt: zet print(type(leeftijd)) in je programma en je ziet wat er in het vakje zit.
 -->
@@ -174,7 +177,7 @@ clicks: 1
 CONTROLE 1 (0:16 tot 0:17). Wisbordjes, tegelijk omhoog.
 Goed is C: er staan aanhalingstekens omheen, dus het is tekst.
 Wie B kiest, kijkt naar wat erin staat en niet naar de aanhalingstekens. Vraag: "Waar zie je aan dat iets tekst is?"
-Minder dan 80% goed: drie waarden op het bord (4, "4", 4.0), samen het type erbij.
+Heeft minder dan 80% het goed, laat dan drie waarden op het bord zien (4, "4", 4.0) en zeg samen het type erbij.
 -->
 
 ---
@@ -186,7 +189,7 @@ clicks: 5
 <PlusProef />
 
 <!--
-UITLEG stap 3 (0:17 tot 0:20). Eerst voorspellen, dan klikken. Elke proef verschijnt met een vraagteken, de klik erna toont de uitkomst.
+UITLEG stap 3 (0:17 tot 0:20). Eerst voorspellen, dan klikken. Ik zeg waar de klas op let: of het vakje gevuld (tekst) of open (getal) is. Na proef 3 verklaart een leerling waarom Python stopt. Elke proef verschijnt met een vraagteken, de klik erna toont de uitkomst.
 Proef 1 (klik 1): 5 + 3, twee getallen. Dat kenden we: 8.
 Proef 2 (klik 2 en 3): "5" + "3", twee teksten. Python plakt ze aan elkaar: "53". Dit is wat er net met 1515 gebeurde.
 Proef 3 (klik 4 en 5): "5" + 3, een tekst en een getal. Laat de klas kiezen: 8, "53" of iets anders? Python kiest niet en stopt met een TypeError.
@@ -233,7 +236,7 @@ Python zegt: ik kan alleen tekst aan tekst plakken, niet een int.
 </div>
 
 <!--
-VOORDOEN (0:21 tot 0:23). Het programma dat ik eigenlijk wilde: je leeftijd volgend jaar.
+VOORDOEN (0:21 tot 0:23). Het programma dat ik eigenlijk wilde: je leeftijd volgend jaar. Ik loop de code regel voor regel na en noem de waarden en het type hardop.
 Voor de klik: "Ik typ 15. Wat gebeurt er op regel 2?" Laat een leerling het zeggen: in het vakje zit "15", en "15" + 1 is tekst plus getal.
 Klik: de foutmelding. Lezen zoals in D1.1: onderaan staat wat er mis is. TypeError: het type klopt niet. Concatenate is aan elkaar plakken.
 "Wat heb ik nodig?" Een manier om van de tekst "15" het getal 15 te maken.
@@ -324,7 +327,7 @@ Goed is B: 2.50 is een kommagetal, dus float.
 Wie A kiest, weet dat er een getal moet komen maar let niet op de punt. int("2.50") geeft een foutmelding (ValueError).
 Wie C kiest, draait de richting om: prijs is al tekst.
 Wie D kiest, verwart opvragen met omzetten.
-Minder dan 80% goed: terug naar de tabel, bij elke rij vragen "wat gaat erin, wat komt eruit?"
+Heeft minder dan 80% het goed, ga dan terug naar de tabel en vraag bij elke rij: "wat gaat erin, wat komt eruit?"
 -->
 
 ---
@@ -355,22 +358,30 @@ BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:36). Op papier, nog geen computer
 Dan klikken en op het wisbordje: wat print 1c? Goed: 88 9.
 Wie 16 9 schrijft, denkt dat int(x) het vakje x zelf verandert. int(x) maakt een nieuwe waarde, die gaat in y. In x zit nog steeds "8".
 Wie 88 81 schrijft, telt bij y tekst op.
-Minder dan 80% goed: 1c samen met vakjes op het bord, daarna pas zelfstandig werken.
+Heeft minder dan 80% het goed, doe dan 1c samen met vakjes op het bord en laat daarna pas zelfstandig werken beginnen.
 -->
 
 ---
 
 # Nu jij: werk verder op het werkblad
 
-- Havo: opdracht 2, 3 en 4
-- Vwo: opdracht 3, 4 en 5
-- Klaar? Opdracht 7
-- Huiswerk: je route afmaken en opdracht 6
+- Havo: 2, 3 en 4
+- Vwo: 3, 4 en 5
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 7. Thuis: opdracht 6.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 3 en 4 goed gingen.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 3 en 4 goed gingen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; de laatste opdracht van je route en opdracht 6 doe je thuis) en klaar (opdracht 7).
+Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 3. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?"
 Opdracht 3 en 4 zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Veel gezien: de tweede haak vergeten bij int(input("...")), en een komma typen in plaats van een punt.
 De laatste opdracht van je route hoeft niet af: havo maakt opdracht 4 thuis af, vwo opdracht 5. Opdracht 6 is huiswerk voor iedereen.
@@ -387,7 +398,7 @@ De laatste opdracht van je route hoeft niet af: havo maakt opdracht 4 thuis af, 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoord 1: str, en er komt 1212 op het scherm. Antwoord 2: leeftijd = int(input("Leeftijd? ")), of in twee regels.
-Ik sorteer de briefjes na de les op vraag 1: dat bepaalt de start van D1.4.
+Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 1 goed, dan loop ik bij de ophaalvraag van D1.4 de antwoorden langs en vraag ik welk type in het vakje zit.
 -->
 
 ---

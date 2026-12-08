@@ -37,6 +37,7 @@ def kwadrateer(lijst):
 VOORKENNIS (0:00 tot 0:03). Ophalen uit J1.2: een zuivere functie met een nieuwe lijst. Wisbordjes, tegelijk omhoog, dan klikken.
 Antwoord B: [1, 4, 9]. A: denkt dat de lijst terugkomt zoals hij was. C: telt de kwadraten op. D: mist de return.
 Vervolgvraag mondeling: "Verandert deze functie de lijst van de aanroeper?" Nee, zuiver.
+Tweede ophaalvraag mondeling, uit D1.14: "In een lus die getallen optelt: met welke waarde begin je het totaal, en wat gebeurt er als je met 1 begint?" Met 0; anders is het totaal steeds 1 te groot. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Dit heb ik straks nodig bij de beginwaarde van reduce.
 -->
 
 ---
@@ -126,14 +127,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een functie doorgeven als argument
-- Voorspellen wat map, filter en reduce doen
-- Zo'n opdracht in één regel oplossen
+- Uitleggen: functie tegenover uitkomst
+- Voorspellen: uitkomst van map, filter, reduce
+- Schrijven: één regel met filter of map
 
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). Waarom dit ertoe doet: veel lussen hebben hetzelfde skelet. Als je de rekenstap kunt doorgeven, schrijf je het skelet maar één keer.
+DOELEN (0:12 tot 0:13). Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
+Waarom dit ertoe doet: veel lussen hebben hetzelfde skelet. Als je de rekenstap kunt doorgeven, schrijf je het skelet maar één keer.
 -->
 
 ---
@@ -150,7 +152,7 @@ clicks: 3
 
 <!--
 UITLEG stap 1 (0:13 tot 0:16). Eén idee: zonder haakjes is het de functie zelf, met haakjes is het de uitkomst.
-Eerst voorspellen per rij, dan klikken. Klik 3: dubbel(3) is 6, en 6 kan niemand aanroepen: 'int' object is not callable.
+Eerst voorspellen per rij, dan klikken. De klas let op de haakjes; een leerling verklaart waarom rij 3 een fout geeft. Klik 3: dubbel(3) is 6, en 6 kan niemand aanroepen: 'int' object is not callable.
 -->
 
 ---
@@ -164,7 +166,7 @@ clicks: 1
 <!--
 CONTROLE 1 (0:16 tot 0:17). Wisbordjes, tegelijk omhoog, dan klikken. Antwoord C: zonder haakjes.
 A en B: haakjes voeren de functie al uit voor hij wordt doorgegeven. D: tekst is geen functie.
-Minder dan 80% goed: slide 8 nog een keer, benadruk dat haakjes uitvoeren betekent.
+Heeft minder dan 80% het goed, laat dan slide 8 nog eens zien en benadruk dat haakjes uitvoeren betekent.
 -->
 
 ---
@@ -179,7 +181,7 @@ Python heeft dit al: `list(map(dubbel, punten))`
 
 <!--
 UITLEG stap 2 en VOORDOEN (0:17 tot 0:21). Eén klik per element, de zinnen staan in het lesplan. Bedien deze slide in het venster dat de klas ziet.
-Na klik 4: "Dit is precies jullie pas_toe. Python heeft het al, onder de naam map." list zet het resultaat om in een gewone lijst: een vast patroon.
+Ik loop de functie regel voor regel na en zeg de waarden hardop. Na klik 4: "Dit is precies jullie pas_toe. Python heeft het al, onder de naam map." list zet het resultaat om in een gewone lijst: een vast patroon.
 -->
 
 ---
@@ -193,7 +195,7 @@ clicks: 5
 `list(filter(even, getallen))`
 
 <!--
-UITLEG stap 2 en VOORDOEN (0:21 tot 0:24). Voorspel bij elk element: komt het erdoor? Dan klikken.
+UITLEG stap 2 en VOORDOEN (0:21 tot 0:24). Voorspel bij elk element: komt het erdoor? Dan klikken. De klas let op wat onderaan terechtkomt; een leerling verklaart waarom 7 en 3 afvallen.
 De functie even zegt ja of nee (True of False). Na klik 5: "Er komen minder uit dan er in gingen, in dezelfde volgorde."
 -->
 
@@ -212,7 +214,7 @@ clicks: 3
 <!--
 CONTROLE 2 (0:24 tot 0:27). Eerst alle drie op het wisbordje, dan per klik één antwoord.
 Regel 3 is de valkuil: even geeft False terug, en map zet elk element om; er valt niets af. Alleen filter laat elementen vallen.
-Minder dan 80% goed: terug naar slide 10 en 11: wat gaat erin, wat komt eruit?
+Heeft minder dan 80% het goed, ga dan terug naar slide 10 en 11 en vraag: wat gaat erin, wat komt eruit?
 -->
 
 ---
@@ -249,7 +251,7 @@ reduce(maal, [1, 2, 3, 4], 1)
 
 <!--
 CONTROLE 3 (0:31 tot 0:32). Wisbordjes, tegelijk omhoog. Antwoord D: 1, 2, 6, 24.
-A: telt op. B: alleen de laatste. C: alleen de beginwaarde. Minder dan 80%: de stand voor stand uitschrijven op het bord.
+A: telt op. B: alleen de laatste. C: alleen de beginwaarde. Heeft minder dan 80% het goed, schrijf dan de stand voor stand uit op het bord.
 -->
 
 ---
@@ -276,7 +278,7 @@ list(filter(voldoende, cijfers))   # [8, 9, 6]
 <!--
 CONTROLE 4 en BEGELEIDE INOEFENING (0:32 tot 0:36). Ik doe eerst list(map(len, namen)) met ["Sam", "Noor", "Yara"] voor: [3, 4, 4]. len is ook een functie die je doorgeeft.
 Wij doen: de regel samen opbouwen. Daarna schrijft iedereen hem op papier en houdt hem omhoog. Dan klikken.
-Minder dan 80% goed: drie bouwstenen op het bord: functie, lijst, list eromheen.
+Heeft minder dan 80% het goed, zet dan de drie bouwstenen op het bord: functie, lijst, list eromheen.
 -->
 
 ---
@@ -285,13 +287,21 @@ Minder dan 80% goed: drie bouwstenen op het bord: functie, lijst, list eromheen.
 
 - Havo: opdracht 1, 2a en 2b
 - Vwo: opdracht 1, 2a, 2b en 2c
-- Klaar? Opdracht 6
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:45). Alleen starten als controle 3 en 4 goed gingen.
-Opdracht 2 heeft een computer nodig, opstarten telt mee. Loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 3 en 4 goed gingen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 6).
+Opdracht 2 heeft een computer nodig, opstarten telt mee. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe weet je dat je regel de goede lijst geeft?".
 Huiswerk: havo 2c, 2d en 3; vwo 2d, 4 en 5.
 -->
 
@@ -307,7 +317,7 @@ Huiswerk: havo 2c, 2d en 3; vwo 2d, 4 en 5.
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 dubbel is de functie zelf, dubbel(5) is de uitkomst (10). 2 [2, 4, 6]. 3 list(filter(voldoende, cijfers)).
-Ik sorteer de briefjes na de les op vraag 1.
+Na de les sorteer ik de briefjes op vraag 1 en noteer ik per antwoord het percentage.
 -->
 
 ---

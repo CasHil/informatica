@@ -37,7 +37,26 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.8 en D1.14: een totaal dat in een lus
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is A: 0 + 3 + 5 + 2 = 10.
 Wie B kiest, denkt dat totaal elke ronde wordt overschreven. Wie C kiest, plakt de getallen als tekst. Wie D kiest, vergeet dat de lus het vakje verandert.
+Wie hier fout zit, kan nog niet traceren en haakt straks af bij de spoortabel.
 Vervolgvraag mondeling: "Hoe wist je dat zo snel?" Antwoord dat ik zoek: "dit patroon ken ik". Dat herkennen heb ik zo nodig, als valkuil.
+Tweede vraag mondeling, uit D1.11 (een eerdere unit): "Een functie print 5 en heeft geen return. Wat zit er in x na x = f()?" Antwoord: None; de 5 komt wel op het scherm. Ik heb dit straks nodig bij "wat komt eruit". Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
+-->
+
+---
+layout: default
+---
+
+# Na deze unit werk je met andermans code
+
+- D2.1: lezen en uitleggen wat code doet
+- D2.2 en D2.3: fouten zoeken en testen
+- D2.4 en D2.5: aanpassen en herschrijven
+- D2.6: elkaars code beoordelen
+
+<!--
+OVERZICHT (0:02 tot 0:03). De voorstructurering van de unit: wat levert hij op en hoe hangen de lessen samen. Ik klik niet; dit duurt één minuut.
+Zeg: "In deze unit werk je met code van een ander. Vandaag is de eerste stap: eerst lezen wat er echt staat."
+Loop de vier punten langs: eerst lezen (vandaag), dan fouten zoeken en testen, dan aanpassen en herschrijven, tot slot elkaars code beoordelen. Elke les begint met lezen, dus vandaag is de basis.
 -->
 
 ---
@@ -101,8 +120,9 @@ const stappenVal = [
 <!--
 ONTDEKKEN (0:07 tot 0:10). De klas heeft de tabel al op papier. Ik klik hem na, de klas zegt elke regel voor: eerst voorspellen, dan klikken.
 Voor klik 4 stop ik: "Welke regel draait er nu?" Dit is de plek waar de 9 vandaan kwam: wie het patroon "grootste zoeken" herkende, heeft de else niet gelezen.
+De klas let op de kolom t en op welke tak draait, if of else.
 Na klik 7: "Wie had eerst 9? Je herkende iets wat je kent. Dat is handig, en het is een valkuil."
-Een leerling zegt in eigen woorden wat hij de tweede keer anders deed. Daarna pas de volgende slide.
+Een leerling verklaart in eigen woorden wat hij de tweede keer anders deed. Daarna pas de volgende slide.
 -->
 
 ---
@@ -124,14 +144,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Aanwijzen waar een onbekend programma begint
-- De uitvoer voorspellen met een spoortabel
-- In één zin zeggen wat een functie doet
+- Aanwijzen: startregel noemen, functiekaart invullen
+- Voorspellen: uitvoer opschrijven met een spoortabel
+- Uitleggen: één zin over wat de functie doet
 
 </Stagger>
 
 <!--
 DOELEN (0:10 tot 0:11). De doelen komen bewust na het raadsel: de leerlingen hebben dan zelf gemerkt dat gokken op een patroon misgaat.
+Per doel staan het werkwoord en het criterium op de slide: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: je leest veel meer code dan je schrijft. Code van een klasgenoot, een voorbeeld van internet, je eigen programma van drie weken geleden. De rest van D2 (fouten zoeken, testen, aanpassen) begint steeds met lezen.
 -->
 
@@ -242,6 +263,8 @@ Vóór klik 2: "Welke kolommen heb ik nodig?" x, de vraag x > v, n en v.
 Elke ronde zeg ik dezelfde drie zinnen: "Wat is x?" "Wat is het antwoord op de vraag?" "Wat verandert er?"
 Vanaf klik 4 zegt de klas de regel voor, daarna klik ik. Eerst voorspellen, dan kijken.
 Bij klik 5: de vergelijking gaat met de v van nu. Wie met 4 blijft vergelijken, komt op 3 uit.
+De klas let op de kolommen v en n. Na klik 8 verklaart een leerling waarom er 2 wordt geprint.
+Ik loop de code regel voor regel na en zeg de waarden hardop. Haakt de klas af, dan ga ik één ronde terug en laat ik een leerling die ronde voorzeggen.
 De namen f, v en n zijn expres nietszeggend. Wat de functie doet, komt op de volgende slide.
 -->
 
@@ -394,17 +417,25 @@ Twee leerlingen lezen hun eigen naam voor g voor (1e), bijvoorbeeld tel_dalingen
 
 # Nu jij: lees zelf onbekende code
 
-- Havo: opdracht 2, dan opdracht 3
-- Vwo: opdracht 3, dan opdracht 4
-- Alles op papier, zonder computer
+- Havo: opdracht 2, dan 3
+- Vwo: opdracht 3, dan 4
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Alles op papier. Klaar? Opdracht 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 3 en 4 goed gingen. Anders eerst opdracht 2 klassikaal beginnen.
-Ik loop eerst langs de leerlingen die bij controle 3 een 0 hadden. Mijn vaste vraag: "Laat je tabel zien. Welke regel draait er na deze?"
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Anders begin ik opdracht 2 klassikaal.
+Ik zeg de zes punten: wat (de route; wie bij controle 3 of 4 onder de balk bleef, begint met mij aan opdracht 2), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee en geef geen cijfer; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik loop eerst langs de leerlingen die bij controle 3 een 0 hadden. Mijn vaste vraag over de taak: "Laat je tabel zien. Welke regel draait er na deze?" Over de aanpak vraag ik: "Hoe controleer je dat je tabel klopt?"
 Wie zegt "ik zie het zo wel": "Schrijf je voorspelling op, en maak dan de tabel. Klopt hij?"
-Huiswerk: havo opdracht 4a tot en met 4c, vwo opdracht 5. Klaar? Opdracht 6.
+Huiswerk: havo opdracht 4a tot en met 4c, vwo opdracht 5.
 -->
 
 ---
@@ -438,7 +469,7 @@ print(p([12, 7, 30, 10]))
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Wie wil, zet er een vierde regel onder: wat snap je nog niet?
 Antwoorden: 1. regel 8 (doel 1). 2. 42, want 12 + 30; de 10 is niet groter dan 10 (doel 2). 3. Hij telt alle getallen groter dan 10 bij elkaar op (doel 3).
-Ik sorteer de briefjes na de les op vraag 2: wie 52 heeft, telde de 10 mee; wie 2 heeft, telde hoe vaak in plaats van hoeveel.
+Na de les noteer ik per antwoord het percentage, bij vraag 2: 42 … %, 52 … %, 2 … %. Wie 52 heeft, telde de 10 mee; wie 2 heeft, telde hoe vaak in plaats van hoeveel. Is minder dan 80% goed bij vraag 2, dan begin ik D2.2 met een kleine spoortabel op het bord.
 -->
 
 ---

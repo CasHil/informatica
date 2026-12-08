@@ -4,6 +4,8 @@ Namen: ............................................  Klas: ..............
 
 Inleverdata (de docent vult in): mijlpaal 2 op ............ , mijlpaal 3 op ............ , alles ingeleverd op ............ , gesprek op ............ .
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## De opdracht
 
 Je bouwt een toepassing met een model dat je zelf traint, en je beoordeelt hem. Je levert in:
@@ -18,9 +20,9 @@ Je werkt in een tweetal. Het beoordelingsgesprek en het logboek zijn voor ieder 
 
 ## Kies een route
 
-**Route A: tekeningen.** Je gebruikt je eigen `leer.py` en `voorbeelden.txt` uit I3.1. Kies twee letters of tekens, maak eigen tekeningen, en schrijf een programma dat een tekening vraagt en zegt welke het is, met zekerheid en "weet ik niet zeker". Voorbeeld: `herken_tekening.py` in de map `materiaal`.
+**Route A: tekeningen (schrijven).** Je gebruikt je eigen `leer.py` en `voorbeelden.txt` uit I3.1. Kies twee letters of tekens, maak eigen tekeningen, en schrijf een programma dat een tekening vraagt en zegt welke het is, met zekerheid en "weet ik niet zeker". Voorbeeld: `herken_tekening.py` in de map `materiaal`.
 
-**Route B: berichten.** Je gebruikt `model.py` en `tekst.py` uit de map `materiaal`. Kies twee onderwerpen (bijvoorbeeld sport en school, of eten en muziek). Maak berichten in het formaat `label|bericht`, train het model, en schrijf een programma dat een bericht vraagt en zegt bij welk onderwerp het hoort. Voorbeeld: `herken_bericht.py`.
+**Route B: berichten (schrijven).** Je gebruikt `model.py` en `tekst.py` uit de map `materiaal`. Kies twee onderwerpen (bijvoorbeeld sport en school, of eten en muziek). Maak berichten in het formaat `label|bericht`, train het model, en schrijf een programma dat een bericht vraagt en zegt bij welk onderwerp het hoort. Voorbeeld: `herken_bericht.py`.
 
 **Eigen idee.** Mag, als de data uit getallen of tekst bestaan, het model hetzelfde blijft en de drie vragen kloppen. Laat het eerst aan de docent zien.
 

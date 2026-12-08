@@ -34,6 +34,7 @@ Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: C. Het slot dichtdoen kan iedereen, openmaken kan alleen wie de sleutel heeft.
 Wie A of B kiest, denkt dat wie het slot heeft ook de sleutel heeft: twee verschillende dingen. Wie D kiest, ziet niet dat de meeluisteraar het slot wel heeft maar de sleutel niet.
 Minder dan 80% goed: het hangslot-beeld van E2.2 (open slot en sleutel van Sam) nog één keer laten zien voor ik verder ga.
+Ik stel ook een traceervraag uit D1.15, mondeling: "for letter in "AB": print(letter). Wat staat er op het scherm?" (A en daarna B, onder elkaar). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie dit fout naloopt, kan het programma van opdracht 2 nog niet lezen.
 Overgang: "Dat is het beeld. In N2.2 was de valdeur een lijst met namen. Vandaag zie je waar een echt slot van gemaakt is: van getallen."
 -->
 
@@ -82,6 +83,7 @@ clicks: 4
 <!--
 ONTDEKKEN (0:07 tot 0:12). Bedien met klikken. Het beeld hangt alleen aan het kliknummer; vooruit, terug en springen geven hetzelfde beeld.
 Rij 1 staat er al: dit is jullie opdracht. Vermenigvuldigen: 4 cijferstappen (2 cijfers maal 2 cijfers). Ontbinden: 46 pogingen, want je deelt door 2, 3, 4 ... tot 47.
+De klas let op twee dingen: hoe de balk van het ontbinden groeit en hoe de balk van het vermenigvuldigen. Na elke klik verklaart een leerling, gekozen met een naamstokje, waarom het getal zo groeit.
 Voor elke klik eerst voorspellen: "Priemgetallen van 4 cijfers. Hoeveel pogingen?" Wisbordje, getal in de goede orde van grootte. Klik 1: 1008. Klik 2 (6 cijfers): 100 002. Klik 3 (8 cijfers): ruim 10 miljoen. De vermenigvuldiging blijft klein: 16, 36, 64.
 Let op de schaal: elke lijn is 10 keer zoveel. De balk voor ontbinden lijkt langzaam te groeien, maar elke lijn is een factor 10.
 Klik 4: bij priemgetallen van 300 cijfers heb je 10 tot de macht 300 pogingen nodig. Een computer die een miljard pogingen per seconde doet, is dan nog 10 tot de macht 291 seconden bezig; het heelal is ongeveer 4 keer 10 tot de macht 17 seconden oud.
@@ -93,14 +95,14 @@ Vraag aan de klas: "Wat zou je met zo'n eenrichtingsstraat kunnen bouwen?" Laat 
 
 # Na deze les kun je …
 
-- uitleggen waarom een open slot veilig is
-- een getal versleutelen en ontsleutelen met pow
-- de private sleutel d uitrekenen
+- Uitleggen: waarom een open slot veilig is
+- Versleutelen en ontsleutelen met pow
+- Uitrekenen: de private sleutel d
 
 Zo zie je dat het slot van HTTPS rekenwerk is, geen magie.
 
 <!--
-LEERDOELEN (0:12 tot 0:13). Waarom: in E2.2 was het slot een plaatje. Nu ga je zien dat een computer het echt met getallen doet, en waarom het veilig is.
+LEERDOELEN (0:12 tot 0:13). Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug. Waarom: in E2.2 was het slot een plaatje. Nu ga je zien dat een computer het echt met getallen doet, en waarom het veilig is.
 Doel 1 controleer ik bij controle 5 en in het exit-ticket (vraag 1). Doel 2 bij controle 3 en 4 en in het exit-ticket (vraag 2). Doel 3 bij controle 6 en in het exit-ticket (vraag 3).
 Wat er bewust niet in zit: waarom de formule altijd klopt (het bewijs staat bij wiskunde, de stelling van Euler), hoe je grote priemgetallen vindt, en hoe je met RSA een lange tekst versleutelt.
 -->
@@ -173,6 +175,7 @@ const stappenO = [
 
 <!--
 UITLEG stap 2 en VOORDOEN, hardop denken (0:19 tot 0:24). Eén nieuw idee: dezelfde soort som, met een ander getal d, draait het slot terug. Eén klik per stap, de zinnen staan in het lesplan.
+Ik loop de code regel voor regel na en zeg de waarden hardop. De klas let bij klik 6 op de waarde van terug ten opzichte van m; een leerling verklaart waarom ze gelijk zijn. Haken leerlingen af, dan ga ik terug naar de klok van slide 3 en reken één voorbeeld met de hand.
 Voor klik 6: "Wat denken jullie dat er uitkomt?" 8, maar vraag waarom het niet gewoon een ander getal kan zijn. Antwoord: dat is het wonder van RSA, d is zo gekozen. Hoe, zien we over een minuut.
 Na klik 6: "Waarom 17 tot de 27 niet gewoon met ** doen?" 17 tot de 27 heeft 34 cijfers. Bij echte getallen zijn dat er duizenden. pow neemt de rest onderweg, dus de getallen blijven klein.
 Zeg erbij: dit werkt voor elke m van 0 tot 54. Dat controleren we op het werkblad (opdracht 2, programma testen).
@@ -275,14 +278,23 @@ Minder dan 80% goed: opdracht 1b nog eens klassikaal, daarna zelfstandig werken 
 
 # Aan het werk: kies je route
 
-- Basis: opdracht 1c, 2a en 2b
-- Verdieping: opdracht 2a, 4a en 4b
-- Klaar? Opdracht 3, 5 of 6
+- Basis: opdracht 1c, 2a, 2b
+- Verdieping: opdracht 2a, 4a, 4b
+- De eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 3, 5 of 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="8" />
 
 <!--
-ZELFSTANDIG WERKEN (0:38 tot 0:46). Alleen starten als controle 5 en 6 goed gingen. Zo niet: eerst opdracht 1b klassikaal en de tijd inkorten.
+ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 5 en 6 goed gingen. Ging het niet goed, doe dan eerst opdracht 1b klassikaal en kort de tijd in.
+Ik zeg de zes punten: wat (de route), hoe (opdracht 1c alleen, opdracht 2 en 4 in een tweetal met bestuurder en navigator die ik heb samengesteld; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 3, 5 of 6).
+Wie bij controle 5 of 6 onder de balk bleef, werkt eerst met mij aan opdracht 1c. Ik vraag onderweg "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Basis in de les: 1c (2 minuten), 2a en 2b (5 minuten met opstarten). Verdieping: 2a (3 minuten, het programma draaien) en 4a en 4b (ontbinden en d uitrekenen, 5 minuten). De rest is huiswerk.
 Ik loop eerst langs wie bij controle 5 of 6 twijfelde. Waar nodig sluit ik af met: "Wat is p, wat is q, wat is phi?"
 Computers: iedereen start Python in de eerste minuut. Wie Python niet snel start, doet 1c op papier.
@@ -297,9 +309,9 @@ Computers: iedereen start Python in de eerste minuut. Wie Python niet snel start
 3. p = 5, q = 13, e = 5. Is d = 29 goed?
 
 <!--
-EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Elk doel komt terug: vraag 1 doel 1, vraag 2 doel 2, vraag 3 doel 3.
+EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Elk doel komt terug: vraag 1 doel 1 (uitleggen), vraag 2 doel 2 (toepassen), vraag 3 doel 3 (toepassen).
 Antwoorden: 1) Er is geen d uit te rekenen zonder p en q, en n ontbinden kost voor grote n te veel werk. 2) 4 tot de 3 is 64, rest bij 33 is 31. 3) phi is 4 maal 12 is 48; 5 maal 29 is 145; 145 % 48 is 1. Ja.
-Ik sorteer de briefjes na de les op vraag 3: wie phi niet kan uitrekenen, doet opdracht 1c nog een keer met mij erbij.
+Na de les noteer ik per antwoord het percentage. Is bij vraag 3 minder dan 80% goed, dan doe ik in de eerstvolgende vwo-les opdracht 1c nog een keer met de leerlingen die phi niet konden uitrekenen.
 -->
 
 ---

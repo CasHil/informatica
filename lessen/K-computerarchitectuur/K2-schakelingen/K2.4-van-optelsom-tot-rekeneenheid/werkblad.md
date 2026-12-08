@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 De rekeneenheid werkt met vier bits (getallen van 0 tot en met 15). Voor aftrekken geldt: draai alle bits van B om, zet de overdracht-in van de eerste kolom op 1, en tel op. De overdracht die links uitkomt, valt weg.
 
 | opdrachtcode | bewerking | uitkomst |
@@ -115,6 +117,6 @@ def rekeneenheid(a, b, code):
     return uit, vlag
 ```
 
-**a.** Voorspel wat `rekeneenheid(9, 9, 0)`, `rekeneenheid(4, 6, 1)` en `rekeneenheid(6, 6, 1)` geven. Controleer in Python. Schrijf de uitkomst ook als vier bits met `format(uit, '04b')`.
+**a.** (traceren) Voorspel wat `rekeneenheid(9, 9, 0)`, `rekeneenheid(4, 6, 1)` en `rekeneenheid(6, 6, 1)` geven. Controleer in Python. Schrijf de uitkomst ook als vier bits met `format(uit, '04b')`.
 
-**b.** Waarom geeft `rekeneenheid(4, 6, 1)` het getal 14? En wat is dat getal met min-teken?
+**b.** (uitleggen) Waarom geeft `rekeneenheid(4, 6, 1)` het getal 14? En wat is dat getal met min-teken?

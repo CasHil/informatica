@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Dit moet je weten:
 
 - Een **stapel**: laatste erin, eerste eruit. Erop leggen is `append`, eraf pakken is `pop()`.
@@ -12,7 +14,7 @@ Stappen tellen zoals in B2.1: een knoop bekijken is 1 stap, een element naar een
 
 ## Opdracht 1: samen
 
-**a.** Wat print dit programma? Schrijf de stapel na elke regel op.
+**a.** (traceren) Wat print dit programma? Schrijf de stapel na elke regel op.
 
 ```python
 stapel = []
@@ -34,7 +36,7 @@ print(stapel.pop())
 | 6 | | |
 | 7 | | |
 
-**b.** Dezelfde getallen, nu een wachtrij. Wat print dit?
+**b.** (traceren) Dezelfde getallen, nu een wachtrij. Wat print dit?
 
 ```python
 wachtrij = []
@@ -48,7 +50,7 @@ print(wachtrij.pop(0))
 
 Uitvoer: ........ ........ ........
 
-**c.** Stapel en wachtrij starten met dezelfde getallen. Wat staat erin na het programma?
+**c.** (traceren) Stapel en wachtrij starten met dezelfde getallen. Wat staat erin na het programma?
 
 ```python
 stapel = [2, 4, 6]
@@ -120,9 +122,9 @@ def haakjes_kloppen(tekst):
     return ...
 ```
 
-**a.** Schrijf de functie. Hij geeft `True` als de haakjes kloppen en `False` als niet.
+**a.** (schrijven) Schrijf de functie. Hij geeft `True` als de haakjes kloppen en `False` als niet.
 
-**b.** Test hem met deze teksten en schrijf op wat je verwacht en wat de functie geeft:
+**b.** (traceren) Test hem met deze teksten en schrijf op wat je verwacht en wat de functie geeft:
 
 | tekst | verwacht | gekregen |
 | --- | --- | --- |
@@ -131,7 +133,7 @@ def haakjes_kloppen(tekst):
 | `((` | | |
 | `)(` | | |
 
-**c.** Waarom moet je bij een sluithaak eerst controleren of de stapel leeg is?
+**c.** (uitleggen) Waarom moet je bij een sluithaak eerst controleren of de stapel leeg is?
 
 ## Opdracht 6: een woord omkeren (huiswerk)
 
@@ -146,7 +148,7 @@ def omkeren(woord):
     return uit
 ```
 
-**a.** Volg `omkeren("sam")` met een spoortabel.
+**a.** (traceren) Volg `omkeren("sam")` met een spoortabel.
 
 | stap | stapel | uit |
 | --- | --- | --- |
@@ -155,9 +157,9 @@ def omkeren(woord):
 | na 2 keer `pop()` | | |
 | na 3 keer `pop()` | | |
 
-**b.** Wat geeft `omkeren("noor")`?
+**b.** (traceren) Wat geeft `omkeren("noor")`?
 
-**c.** Waarom draait een stapel de volgorde om? Wat zou er gebeuren als je een wachtrij met `pop(0)` gebruikte?
+**c.** (uitleggen) Waarom draait een stapel de volgorde om? Wat zou er gebeuren als je een wachtrij met `pop(0)` gebruikte?
 
 ## Opdracht 7: tijd meten (extra, met computer)
 
@@ -185,8 +187,8 @@ for n in (25_000, 50_000, 100_000):
     print(n, round(tijd_lijst(n), 4), round(tijd_deque(n), 4))
 ```
 
-**a.** Voorspel wat er met elke tijd gebeurt als n twee keer zo groot wordt. Denk aan opdracht 4b.
+**a.** (traceren) Voorspel wat er met elke tijd gebeurt als n twee keer zo groot wordt. Denk aan opdracht 4b.
 
 **b.** Draai het programma. Klopt je voorspelling? Reken de verhouding tussen n = 50 000 en n = 100 000 uit.
 
-**c.** Wat denk je dat de `deque` van binnen doet, dat de lijst niet doet?
+**c.** (uitleggen) Wat denk je dat de `deque` van binnen doet, dat de lijst niet doet?

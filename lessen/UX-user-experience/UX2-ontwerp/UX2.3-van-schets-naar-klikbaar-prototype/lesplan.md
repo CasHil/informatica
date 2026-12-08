@@ -24,13 +24,13 @@ Het prototype is een HTML-bestand dat in elke browser opent en met elke tekstver
 
 Aan het eind van deze les kan de leerling:
 
-1. de pijlen van een schets omzetten in een schermenlijst (scherm, knop, leidt naar) met een naam per scherm;
-2. in een klikbaar bestand een scherm toevoegen en een knop laten verwijzen naar de naam van dat scherm;
-3. een doodlopende knop en een onbereikbaar scherm vinden met twee controlevragen.
+1. de pijlen van een schets **omzetten** in een schermenlijst (scherm, knop, leidt naar) met een naam per scherm (toepassen). Je laat het zien door de schermenlijst in te vullen;
+2. in een klikbaar bestand een scherm **toevoegen** en een knop laten verwijzen naar de naam van dat scherm (toepassen). Je laat het zien door na een tik het goede scherm te zien;
+3. een doodlopende knop en een onbereikbaar scherm **vinden** met twee controlevragen (toepassen). Je laat het zien door in een schermenlijst de fouten aan te wijzen.
 
 Waarom dit ertoe doet: een ontwerpidee op papier is een wens. Pas als iemand erop kan tikken, kun je zien of het werkt. Eindterm P2 vraagt de interactie vorm te geven en voor een eenvoudige toepassing te implementeren; dit is de eerste implementatie, en een tester merkt een kapotte knop meteen.
 
-De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de leerlingen zien eerst zelf dat een prototype kan stukgaan op een naam, voordat ik zeg wat ze ermee gaan kunnen.
+De doelen komen op slide 6, na de ontdekking. De slide toont per doel het werkwoord en het criterium. Dat is een bewuste keuze: de leerlingen zien eerst zelf dat een prototype kan stukgaan op een naam, voordat ik zeg wat ze ermee gaan kunnen.
 
 Vaste woorden in deze les: **scherm** (een blok in het bestand met een naam), **naam** (wat achter `id=` staat), **knop** (een link met `href="#naam"`), **schermenlijst** (de tabel scherm, knop, leidt naar), **doodlopende knop** (een knop die naar een naam wijst die geen scherm heeft), **onbereikbaar scherm** (een scherm waar geen enkele knop naar wijst, behalve het eerste scherm `start`) en **klikbaar prototype**. De woorden HTML, `href` en `id` komen voor als lees- en schrijfwoorden; ze worden niet uitgelegd als taal. Niet in deze les: kleuren en opmaak, formulieren die echt iets opslaan, JavaScript.
 
@@ -53,6 +53,8 @@ Vaste woorden in deze les: **scherm** (een blok in het bestand met een naam), **
 | 0:34 | Zelfstandig werken | 14 | Loopt rond, tekent mijlpaal 2 af | Schets, schermenlijst en eigen bestand |
 | 0:45 | Afsluiting | 15, 16 | Exit-ticket, route | Vult briefje in |
 
+Het langste stuk uitleg achter elkaar loopt van slide 5 tot en met 7 (0:10 tot 0:15): 5 minuten, met een voorspelling en de klas die meekijkt bij elke klik.
+
 Tijdsom: 3 + 4 + 3 + 1 + 1 + 3 + 1 + 4 + 1 + 3 + 1 + 9 + 11 + 5 = 50 minuten (voorkennis 3, ontdekken 8, doelen 1, uitleg met controle 4 + 5 + 4, begeleide inoefening 9, zelfstandig werken 11, afsluiting 5 met de vooruitblik).
 
 Loopt de les uit: slide 5 vervalt (de naam kan bij slide 4 klik 3), en het zelfstandig werken wordt 8 minuten met alleen de schermenlijst en twee schermen in het bestand; de rest is huiswerk. Sla controle 2 en 3 en het exit-ticket niet over: ze toetsen doel 2 en 3. Gaat het opstarten van de computers mis, schakel dan over op de papieren route en maak het bestand thuis of in UX2.4 af.
@@ -65,6 +67,7 @@ Loopt de les uit: slide 5 vervalt (de naam kan bij slide 4 klik 3), en het zelfs
 - Wie A of D kiest, denkt dat een ontwerpidee over uiterlijk gaat: vraag welke oorzaak het oplost.
 - Wie B kiest, haalt het door elkaar met uitleg aan de gebruiker; dat was de oplossing die we in UX2.2 niet wilden meten.
 - Vervolgvraag, mondeling: "Wat was jullie meetteken?" Dat gebruiken ze bij de test in UX2.4.
+- Tweede vraag, mondeling, uit D1.18 (een eerdere unit): "Waar blijven gegevens bewaard als een programma stopt?" In een bestand op de schijf; wat in variabelen staat, verdwijnt. Ik wacht minstens drie seconden en kies met een naamstokje. Ik heb dit straks nodig: het prototype is een tekstbestand dat blijft staan. Wie dit niet weet, kent het verschil tussen geheugen en bestand niet; ik zeg dan op slide 7 erbij dat dit bestand gewoon op de schijf staat.
 - Noemden bij UX2.2 meer dan een kwart van de briefjes alleen "mooier maken" (exit-ticket vraag 3)? Neem dan extra tijd voor antwoord A en D en vraag: "Welke oorzaak lost dit op?"
 - Brug: "Een ontwerpidee op papier is een wens. Vandaag maken we het aantikbaar."
 
@@ -85,9 +88,15 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 2. Wat is stuk (slide 4, 3 minuten). Voorspelling in tweetallen: welk deel van de code klopt niet? Klik 1: de namen `bevestigd` en `klaar` lichten op. Klik 2: "De namen zijn niet gelijk." Klik 3: de knop is gerepareerd.
 3. De naam (slide 5, 1 minuut). "Elke knop wijst naar de naam van een scherm."
 
+De klas let op de twee namen die oplichten; een leerling verklaart waarom de knop niets doet. Bij slide 7, 9 en 11 let de klas op de namen (het scherm, de knop, de lijst) en verklaart een leerling na de klik waarom het wel of niet werkt.
+
+**Verbinding:** op slide 9 (klik 3) zeg ik hardop dat een pijl op de schets in het bestand één `href` wordt, en op slide 11 zet de schermenlijst dezelfde pijlen in rijen (van weergave naar weergave: schets, bestand, lijst).
+
 Vragen die helpen zonder te verklappen: "Waar moest de knop heen?", "Welke naam heeft dat scherm?", "Waar staat de naam op de knop?"
 
 ## Voordoen (hardop denken)
+
+Ik loop de code regel voor regel na en noem de namen hardop. Haakt een leerling af, dan ga ik terug naar slide 7 klik 1 en doe ik het met het scherm gegevens opnieuw.
 
 **Slide 7, 3 minuten, het scherm.** Eerst voorspellen: "Welk stukje code is de naam van dit scherm?" Twee klikken.
 
@@ -115,7 +124,7 @@ Vragen die helpen zonder te verklappen: "Waar moest de knop heen?", "Welke naam 
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje en ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort, vóór het zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -140,17 +149,28 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 14, 11 minuten.** Alleen starten als controle 3 en 4 goed gingen; anders eerst het kapotte pad van slide 11 samen oplossen en de tijd inkorten tot 8 minuten. In tweetallen, met het ontwerpidee uit UX2.2.
+**Slide 14, 11 minuten.** Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, doe dan eerst het kapotte pad van slide 11 samen en kort het zelfstandig werken in tot 8 minuten.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 1 | Code lezen op papier (herhaalt controle 1 en 2) | huiswerk | huiswerk | 2 |
-| 2 | Het bestand aanpassen (begeleid) | al gedaan | al gedaan | 0 |
-| 3 | Schets met kaders en pijlen, daarna de schermenlijst: minstens drie schermen (havo), vier met mislukt (vwo) | in de les | in de les | 4 |
-| 4 | Bouw die schermen in een eigen kopie van het bestand | in de les, minstens drie | in de les, minstens vier | 5 (havo), 4 (vwo) |
-| 5 | Controleer met de twee vragen, noteer in de tabel | in de les | in de les | 2 (havo), 2 (vwo) |
-| 6 | Foutenjacht op papier | huiswerk | huiswerk | 8 |
-| 7 | Het script `padcheck.py` | extra | huiswerk | 12 |
+De instructie telt mee in de elf minuten en staat ook op de slide:
+
+- Wat: opdracht 3, 4 en 5; havo met minstens drie schermen, vwo met vier (met mislukt).
+- Hoe: in een tweetal, met het ontwerpidee uit UX2.2. De eerste twee minuten werkt het tweetal zonder hulp en loop ik alleen rond.
+- Hoe lang: elf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik teken mijlpaal 2 af op papier. Wat niet af is, is huiswerk.
+- Klaar: in het scherm met je ontwerpidee het meetteken laten zien.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 1 | vastzetting | Code lezen op papier (herhaalt controle 1 en 2) | huiswerk | huiswerk | 2 |
+| 2 | demo | Het bestand aanpassen (begeleid) | al gedaan | al gedaan | 0 |
+| 3 | synthese | Schets met kaders en pijlen, daarna de schermenlijst: minstens drie schermen (havo), vier met mislukt (vwo) | in de les | in de les | 4 |
+| 4 | synthese | Bouw die schermen in een eigen kopie van het bestand | in de les, minstens drie | in de les, minstens vier | 5 (havo), 4 (vwo) |
+| 5 | vastzetting | Controleer met de twee vragen, noteer in de tabel | in de les | in de les | 2 (havo), 2 (vwo) |
+| 6 | verdieping | Foutenjacht op papier | huiswerk | huiswerk | 8 |
+| 7 | verdieping | Het script `padcheck.py` | extra | huiswerk | 12 |
+
+Wie bij controle 3 of 4 fout had, werkt de eerste minuten met mij aan opdracht 3, de makkelijkste, en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 3 vraag ik "Wat is je volgende stap?", bij 4 en 5 "Hoe controleer je dat de namen gelijk zijn?".
 
 Havo: 4 + 5 + 2 = 11. Vwo: 4 + 4 + 2 + 1 minuut overgang = 11. Huiswerk havo: opdracht 1, het bestand verder bouwen tot minstens vier schermen en opdracht 6, ongeveer 17 minuten. Huiswerk vwo: opdracht 1, het bestand tot minstens vijf schermen, opdracht 6 en 7, ongeveer 27 minuten. De leerlingen halen het niet allemaal in de les; dat is de bedoeling, UX2.4 begint met het bestand.
 
@@ -165,25 +185,31 @@ Havo: 4 + 5 + 2 = 11. Vwo: 4 + 4 + 2 + 1 minuut overgang = 11. Huiswerk havo: op
 3. Wat is een onbereikbaar scherm? (doel 3; antwoord: een scherm waar geen enkele knop naar wijst)
 4. Wat snap je nog niet?
 
-Na de les sorteer ik de briefjes op vraag 2. Noemen meer dan een kwart iets anders dan "niets, de namen zijn niet gelijk", dan zet ik in UX2.4 bij de ophaalvraag (de doodlopende knop) slide 4 van deze les er nog eens bij. Slide 16 laat de route zien; UX2.4 en UX2.5 bestaan: zie hun lesplannen.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: goed … %, fout … %. Vraag 3: goed … %, fout … %. Noemen meer dan een kwart bij vraag 2 iets anders dan "niets, de namen zijn niet gelijk", dan zet ik in UX2.4 bij de ophaalvraag (de doodlopende knop) slide 4 van deze les er nog eens bij. Slide 16 laat de route zien; UX2.4 en UX2.5 bestaan: zie hun lesplannen.
 
 ## Differentiatie havo/vwo
 
-- **Havo:** een schermenlijst met minstens drie schermen, in het bestand minstens drie, en de twee controlevragen. Het bestand tot vier schermen thuis.
-- **Vwo:** minstens vier schermen met een scherm voor mislukt in de les, en thuis opdracht 7: het script lezen, voorspellen wat het meldt, en uitleggen wat het niet ziet (twee schermen die alleen naar elkaar wijzen).
+- **Havo:** een schermenlijst met minstens drie schermen (synthese, opdracht 3), in het bestand minstens drie (synthese, opdracht 4), en de twee controlevragen (vastzetting, opdracht 5). Het bestand tot vier schermen thuis.
+- **Vwo:** minstens vier schermen met een scherm voor mislukt in de les, en thuis opdracht 7 (verdieping): het script lezen, voorspellen wat het meldt, en uitleggen wat het niet ziet (twee schermen die alleen naar elkaar wijzen).
 - **Sneller klaar (beide):** de tekst van het ontwerpidee in het prototype laten zien: het scherm dat het dalpunt oplost kopiëren en voorzien van het meetteken (bijvoorbeeld het aantal tikken tot de bevestiging).
 - **Meer steun nodig:** het bestand `klikbaar.html` met één stap tegelijk, en de kaartjesroute: één kaartje per scherm, de naam rechtsboven, pijlen met de naam erbij.
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| De titel van het scherm is zijn naam | Antwoord D bij controle 1; de knop werkt niet na een nieuwe titel | De naam is wat achter `id=` staat; de titel mag alles zijn |
-| Hoofdletters en spaties maken niet uit | Knop wijst naar `Klaar`, scherm heet `klaar` | Slide 9: precies hetzelfde, zonder spatie; het script vindt het ook |
-| Een scherm bestaat als het in het bestand staat | Antwoord B bij controle 3 | Een scherm waar niets naartoe wijst, kan niemand bereiken |
-| Een prototype moet alles kunnen | Leerling bouwt een echt formulier | Alleen wat de tester moet doen; wat het idee uit UX2.2 laat zien |
-| Als het in de browser werkt, klopt het ontwerp | "Het werkt dus het is af" | Werken is de eerste stap; UX2.4 test of de tester het snapt |
-| Het script ziet alle fouten | Vwo-leerling vertrouwt padcheck blind | Opdracht 7: twee schermen die alleen naar elkaar wijzen zijn niet bereikbaar vanaf start, maar het script meldt niets |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Schermenlijst | schermenlijst | De tabel met per knop het scherm, de knop en waar hij heen leidt | De lijst van Fietsklaar op slide 11 | De schets met kaders en pijlen |
+| Doodlopende knop | doodlopende knop | Een knop die naar een naam wijst die geen scherm heeft | Bevestig leidt naar `bevestigd`, het scherm heet `klaar` | Een knop die naar een bestaand scherm leidt |
+| Onbereikbaar scherm | onbereikbaar scherm | Een scherm waar geen enkele knop naar wijst (behalve `start`) | Het scherm `klaar` zonder pijl ernaartoe | Een scherm met een slechte uitkomst, zoals `mislukt`, waar wel een knop naar wijst |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| De titel van het scherm is zijn naam | Antwoord D bij controle 1; de knop werkt niet na een nieuwe titel | Slide 7: de naam staat achter `id=` en de titel is een tekst | De naam is wat achter `id=` staat; de titel mag alles zijn | Hypothese |
+| Hoofdletters en spaties maken niet uit | Controle 4: de oude titel of een leeg scherm; knop wijst naar `Klaar`, scherm heet `klaar` | Slide 9 klik 1: precies hetzelfde, zonder spatie | Eerst zelf naar de twee namen kijken; het script vindt het ook | Hypothese |
+| Een scherm bestaat als het in het bestand staat | Antwoord B bij controle 3 | Slide 11 klik 2: de tweede vraag naast de eerste | Een scherm waar niets naartoe wijst, kan niemand bereiken | Hypothese |
+| Een prototype moet alles kunnen | Een leerling bouwt een echt formulier | Opdracht 3: de schermenlijst bepaalt wat je bouwt | Alleen wat de tester moet doen; wat het idee uit UX2.2 laat zien | Hypothese |
+| Als het in de browser werkt, klopt het ontwerp | "Het werkt dus het is af" bij de afsluiting | Het meetteken in opdracht 3: wat tel je in een test? | Werken is de eerste stap; UX2.4 test of de tester het snapt | Hypothese |
+| Het script ziet alle fouten | Vwo-leerling vertrouwt padcheck blind (opdracht 7c) | Opdracht 7c vooraf voorspellen | Twee schermen die alleen naar elkaar wijzen zijn niet bereikbaar vanaf start, maar het script meldt niets | Hypothese |
 
 ## Materiaal
 
@@ -192,4 +218,5 @@ Na de les sorteer ik de briefjes op vraag 2. Noemen meer dan een kwart iets ande
 - Het bestand [klikbaar.html](klikbaar.html) (Fietsklaar, vier schermen; laat de leerlingen er een eigen kopie van maken) en het script [padcheck.py](padcheck.py) (Python 3, geen extra pakketten; leest zoals D1.18). Test vooraf op een school-computer of het bestand met Kladblok of TextEdit te openen en op te slaan is. `:has()` in de stijl vraagt een browser van na 2023; in een oudere browser verschijnt het eerste scherm niet vanzelf (open dan `klikbaar.html#start`). nakijken: ik heb dit in een recente Chromium getest, niet in de browsers van school.
 - Eigen onderdelen: `Prototype.vue` (de schermen van Fietsklaar en de code erachter, vier fasen: pad, code, scherm, knop) en `Padcontrole.vue` (de schermenlijst met twee controles); beide hangen alleen aan het kliknummer. `Planning.vue` is dezelfde kopie als in de andere UX2-lessen. De schermenlijst en de twee controlevragen zijn een eigen vereenvoudiging van deze les; een klikbaar prototype met alleen links is een gangbare manier om een idee snel aantikbaar te maken. Een tweede les (UX2.4) gebruikt het bestand verder, dus `klikbaar.html` en `padcheck.py` hoeven niet naar `addon/`.
 - Zonder computers: kaartjes (A6) en stiften.
+- Wisbordjes en stiften voor de controlemomenten (doel 1 tot en met 3).
 - Fietsklaar is verzonnen; er staan geen echte merken in.

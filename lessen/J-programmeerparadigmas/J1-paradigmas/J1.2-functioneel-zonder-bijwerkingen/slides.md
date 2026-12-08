@@ -39,6 +39,7 @@ print(a)
 VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.12. Wisbordjes, tegelijk omhoog, dan klikken.
 Antwoord A: 5. De functie krijgt de waarde, rekent in een eigen vakje en de uitkomst wordt weggegooid.
 Wie B kiest, denkt dat de functie het vakje a verandert. Brug: "Een getal kan buiten niets veranderen. Geldt dat voor alles wat je meegeeft?"
+Tweede ophaalvraag mondeling, uit B3.1: "Een garagedeur heeft één knop. Wat zijn de twee toestanden en wat is de invoer?" Open en dicht, en drukken op de knop. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Dat dezelfde druk iets anders doet afhankelijk van de toestand, is straks het contrast met een zuivere functie.
 -->
 
 ---
@@ -102,6 +103,7 @@ const stappenV = [
 <!--
 ONTDEKKEN (0:06 tot 0:09). Bedien deze slide in het venster dat de klas ziet. Eén klik per stap. Voor elke klik vraag ik: "Wat verandert nu?"
 Zeg bij klik 2: "Bij een getal krijgt de functie de waarde. Bij een lijst krijgt hij de lijst zelf." Geel is een naam die alleen in de functie bestaat.
+De klas let op de kaartjes: aan welke rij hangen punten en lijst? Na klik 7 verklaart een leerling waarom ook punten is veranderd.
 -->
 
 ---
@@ -130,6 +132,7 @@ nieuw = verdubbel(punten)
 <!--
 ONTDEKKEN (0:09 tot 0:11). Voorspellen: wat print nieuw en wat print punten? Wisbordjes, dan klikken.
 Dit is dezelfde uitkomst voor nieuw, maar punten blijft zoals hij was. De functie maakt zelf een nieuwe rij.
+De klas let op het aantal rijen in het geheugen. Een leerling verklaart waarom punten nu niet verandert.
 -->
 
 ---
@@ -152,14 +155,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen wat een bijwerking is
-- Zien of een functie zuiver is
-- Een functie zuiver maken
+- Uitleggen: bijwerking en drie soorten
+- Bepalen: zuiver of niet, met reden
+- Herschrijven: een functie zuiver maken
 
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). Waarom dit ertoe doet: een zuivere functie is een kleine rekenmachine; je kunt hem testen zonder de rest.
+DOELEN (0:12 tot 0:13). Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
+Waarom dit ertoe doet: een zuivere functie is een kleine rekenmachine; je kunt hem testen zonder de rest.
 Het functionele paradigma bouwt programma's alleen uit zulke functies.
 -->
 
@@ -194,7 +198,7 @@ clicks: 1
 <!--
 CONTROLE 1 (0:16 tot 0:17). Wisbordjes, tegelijk omhoog. Antwoord C: append verandert de lijst van de aanroeper.
 B: + maakt een nieuwe rij. D: sorted ook. A: rekent alleen.
-Minder dan 80% goed: slide 4 terug: wat gebeurt er met de rij van de aanroeper?
+Heeft minder dan 80% het goed, laat dan slide 4 nog eens zien en vraag: wat gebeurt er met de rij van de aanroeper?
 -->
 
 ---
@@ -233,7 +237,7 @@ clicks: 5
 <!--
 CONTROLE 2 (0:20 tot 0:23). Eerst alle vijf op het wisbordje: vijf letters achter elkaar (Z N N Z N). Dan per klik één antwoord.
 Regel 3: het scherm staat buiten de functie. Regel 5 (random() geeft een willekeurig getal): niets verandert, maar dezelfde aanroep geeft iets anders.
-Minder dan 80% goed: per regel hardop: "Zelfde invoer, zelfde uitkomst? Verandert er iets buiten?"
+Heeft minder dan 80% het goed, vraag dan per regel hardop: "Zelfde invoer, zelfde uitkomst? Verandert er iets buiten?"
 -->
 
 ---
@@ -264,7 +268,7 @@ const stappenM = [
 <DeelLijst :code="codeM" :stappen="stappenM" :binnen="['lijst', 'nieuwe']" />
 
 <!--
-UITLEG stap 3 en VOORDOEN (0:23 tot 0:28). Eén klik per denkstap, de zinnen staan in het lesplan.
+UITLEG stap 3 en VOORDOEN (0:23 tot 0:28). Eén klik per denkstap, de zinnen staan in het lesplan. Ik loop de code regel voor regel na en noem de kaartjes en rijen hardop.
 Klik 2: "Pas op: nu zijn er twee namen aan één rij." Klik 3: "Plus maakt een nieuwe rij, de oude blijft zoals hij was."
 Na klik 6: "Een zuivere functie maakt nieuwe waarden en verandert er geen."
 -->
@@ -324,7 +328,7 @@ def voeg_toe(lijst, naam):
 <!--
 CONTROLE 4 en BEGELEIDE INOEFENING (0:32 tot 0:36). Ik doe het voor met met_extra (slide 12); wij doen voeg_toe: de leerlingen zeggen de regel, ik schrijf hem op.
 Daarna schrijft iedereen het op papier en houdt het omhoog. Dan klikken. Een leerling die lijst.append(naam) met return lijst schrijft, heeft nog steeds een bijwerking.
-Minder dan 80% goed: slide 12 met voeg_toe samen doen.
+Heeft minder dan 80% het goed, doe dan slide 12 nog eens samen met voeg_toe.
 -->
 
 ---
@@ -333,13 +337,21 @@ Minder dan 80% goed: slide 12 met voeg_toe samen doen.
 
 - Havo: opdracht 1 en 2
 - Vwo: opdracht 2 en 3a
-- Klaar? Opdracht 5
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 5. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:45). Alleen starten als controle 3 en 4 goed gingen.
-Opdracht 3 en 4 hebben een computer nodig, opstarten telt mee. Loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 3 en 4 goed gingen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 5).
+Opdracht 3 en 4 hebben een computer nodig, opstarten telt mee. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat de oude lijst ongemoeid blijft?".
 Huiswerk: havo opdracht 3, vwo 3b en 4.
 -->
 
@@ -354,7 +366,7 @@ Huiswerk: havo opdracht 3, vwo 3b en 4.
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 iets doen buiten de return: een meegegeven lijst veranderen, een globale variabele veranderen, iets tonen of opslaan. 2 nee; def f(l): return l + [1]. 
-Ik sorteer de briefjes na de les op vraag 2.
+Na de les sorteer ik de briefjes op vraag 2 en noteer ik per antwoord het percentage.
 -->
 
 ---

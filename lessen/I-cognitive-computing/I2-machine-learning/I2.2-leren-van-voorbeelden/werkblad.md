@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: teken de beste lijn
 
 Acht leerlingen vertelden hoeveel uur ze per week oefenden en welk cijfer ze haalden. Elke stip is één leerling.
@@ -117,10 +119,10 @@ print("beste b:", beste_b)
 print("fout:", round(beste_fout, 2))
 ```
 
-**a.** Wat staat er na afloop op het scherm? Klopt het met de les?
+**a.** (traceren) Wat staat er na afloop op het scherm? Klopt het met de les?
 
-**b.** Verander `uren` en `cijfers` in de gegevens van opdracht 3 (vier leerlingen). Wat zijn nu de beste *a* en *b*?
+**b.** (schrijven) Verander `uren` en `cijfers` in de gegevens van opdracht 3 (vier leerlingen). Wat zijn nu de beste *a* en *b*?
 
-**c.** Zet na de lus een regel `print("geprobeerd:", 21 * 61)`. Waarom is dat het goede aantal? Controleer het met een teller die je zelf in de binnenste lus optelt.
+**c.** (uitleggen) Zet na de lus een regel `print("geprobeerd:", 21 * 61)`. Waarom is dat het goede aantal? Controleer het met een teller die je zelf in de binnenste lus optelt.
 
-**d.** (Vwo) Maak de stapjes tien keer zo klein: `range(0, 201)`, `range(0, 601)` en deel door 100. Wat verandert er aan *a*, *b* en de fout? Hoeveel lijnen probeert de computer nu? Vergelijk met `statistics.linear_regression(uren, cijfers)` (eerst `import statistics`).
+**d.** (Vwo, schrijven) Maak de stapjes tien keer zo klein: `range(0, 201)`, `range(0, 601)` en deel door 100. Wat verandert er aan *a*, *b* en de fout? Hoeveel lijnen probeert de computer nu? Vergelijk met `statistics.linear_regression(uren, cijfers)` (eerst `import statistics`).

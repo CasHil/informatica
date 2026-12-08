@@ -33,6 +33,7 @@ Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk o
 Goed is C: het verschil is 6, en 6 gedeeld door de beste (20) is 30%.
 Wie A kiest, geeft het verschil als percentage. Wie B kiest, deelt door de lange route (6 : 26). Wie D kiest, rekent 20 : 26.
 Brugzin: "Vorige les was het onmogelijk: geen programma, nooit. Vandaag het andere geval: er is wel een programma, maar het is te traag." Dan: "Vandaag meet je zelf hoe goed zo'n regel is. En eerst: hoe lang duurt het als je alles probeert?"
+Tweede vraag mondeling, uit D1.8 (een eerdere unit): "Welke getallen krijgt i in `for i in range(5, 9)`?" Goed: 5, 6, 7 en 8. Dat heb ik straks nodig bij het aanpassen van de lus in stap 1. Naamstokje, minstens drie seconden wachten, een tweede leerling herhaalt het in eigen woorden.
 -->
 
 ---
@@ -46,6 +47,7 @@ clicks: 4
 <!--
 ONTDEKKEN (0:03 tot 0:09). Eerst voorspellen, dan kijken. Ik heb het programma met 8, 9 en 10 steden laten draaien (rondreis.py, alle routes proberen).
 Klik 0: de tijden. Zeg: "Mijn laptop deed 10 steden in 1,7 seconden. Schrijf op je bordje hoe lang 11 steden duurt." Alleen, tien seconden. Bordjes omhoog, ik noteer twee of drie schattingen op het bord.
+Zeg waarop de klas let: hoeveel keer zoveel routes elke rij heeft en hoeveel keer zoveel tijd. Een leerling verklaart waarom 11 steden ongeveer tien keer zoveel kost als 10.
 Klik 1: de kolom met het aantal keer zoveel routes. Vraag: "Wat valt je op?" (8 keer, 9 keer: steeds een stad meer dan hierboven). Vraag: "Wat wordt de volgende?" (10 keer).
 Klik 2: de voorspelling: ongeveer 17 seconden. Vergelijk met de schattingen op het bord.
 Klik 3: gemeten 21 seconden. Dat is iets langer: het nakijken van een route kost bij meer steden ook meer werk. Maar de orde van grootte klopt, en daar gaat het om.
@@ -73,15 +75,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Meten en doorrekenen hoe lang alles proberen duurt
-- De gulzige regel meten op meer kaarten
-- Je uitkomsten samenvatten in een meetkaart
+- Doorrekenen: de grens van een minuut
+- Uitrekenen: de kwaliteit op drie kaarten
+- Samenvatten: je uitkomsten op een meetkaart
 
 </Stagger>
 
 <!--
 DOELEN (0:09 tot 0:10). De doelen komen na de ontdekking: de leerlingen hebben meten en doorrekenen dan al gezien.
 Waarom dit ertoe doet: wie een probleem krijgt, moet kunnen zeggen of een computer het gaat redden, zonder een week te wachten. Daar rolt de eindopdracht (G2.5) uit.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Doel 1 controleer ik bij controle 1 en 2, doel 2 bij controle 3 en 4, doel 3 bij het aftekenen van mijlpaal 3 en in het exit-ticket.
 -->
 
@@ -98,6 +101,7 @@ VOORDOEN, hardop denken (0:10 tot 0:14). Eén klik per denkstap. Ik zeg steeds: 
 Klik 0: "Ik heb rugzak.py laten draaien met 14, 16 en 18 voorwerpen. Dat is alle 2 tot de n rugzakken proberen. 18 voorwerpen duurt 0,61 seconden."
 Klik 1: "Wat is de factor? 0,14 gedeeld door 0,036 is 3,9. 0,61 gedeeld door 0,14 is 4,4. Twee voorwerpen erbij: elke keer verdubbelen, dus 2 maal 2, vier keer zoveel. Mijn meting zegt iets meer dan vier. Ik neem mijn laatste factor, 4,4: dan ga ik niet te optimistisch rekenen."
 Klik 2: "20 voorwerpen: 0,61 maal 4,4 is 2,7 seconden. 22: nog een keer 4,4: 12 seconden. 24: 52 seconden. 26: bijna vier minuten."
+Zeg waarop de klas let: de factor per rij en wat daarna met de tijd gebeurt. Een leerling verklaart waarom ik de laatste factor neem.
 De controle (20 voorwerpen duurt echt 2,9 seconden) laat ik op de slide met de grens zien, na controle 1.
 -->
 
@@ -207,10 +211,17 @@ Minder dan 80% goed: kaart A en B van slide 10 naast elkaar leggen: dezelfde reg
 3. Meet de gulzige regel op drie kaarten
 4. Vul je meetkaart in
 
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Eerste twee minuten: geen hulp. Vast? Hulpkaart, buur, ik.
+
+</div>
+
 <!--
 OPZET (0:23 tot 0:25). Zeg ook: dit practicum telt mee voor het cijfer van thema G, samen met de eindopdracht (G2.5). Alleen starten als controle 1 tot en met 4 goed gingen. Zo niet: stap 1 klassikaal op slide 3 of 6 herhalen en het practicum met twee minuten inkorten.
 Tweetallen. Elk tweetal kiest een spoor: A is de rondreis (rondreis.py), B is de rugzak (rugzak.py). Ik zeg: "Spoor A als je graag met afstanden werkt, B als je graag met punten rekent. Het maakt niet uit."
 Het werkblad heeft per stap een tabel. Eén meetkaart per leerling: jullie meten samen, ieder vult zijn eigen kaart in.
+Ik zeg de zes punten van de instructie: wat (de vier stappen en je spoor), hoe (in een tweetal, de eerste twee minuten zonder hulp van mij), hoe lang (de timer, 20 minuten), hulp (hulpkaart, buur, ik), het werk (ik teken mijlpaal 2 af en geef opmerkingen, geen cijfer; de meetkaart neem je mee naar G2.5) en klaar (een vierde kaart of set meten).
 Stap 1 kost zes minuten, stap 2 vier, stap 3 zes, stap 4 vier. Wie op 0:35 nog bij stap 1 zit, slaat stap 2 en 3 niet over maar doet alleen de eerste regel.
 -->
 
@@ -228,7 +239,7 @@ Mijlpaal 1: de voorspelling klopt (stap 1 en 2). Een tweetal in de buurt tekent 
 Mijlpaal 2: de kwaliteit is gemeten (stap 3). Ik teken af, met één regelvraag aan elke leerling: "Wat betekent 0 procent op deze kaart?" of "Waarom meet je op drie kaarten?"
 Mijlpaal 3: de meetkaart is af (stap 4). Het buurtweetal tekent af. De meetkaart neem je mee naar de volgende les: het is je bewijs in de eindopdracht.
 Tijdbewaking: 0:30 "Je hebt je eerste tabel. Heb je voorspeld voor je gemeten hebt?" 0:36 "Wie is bij stap 3?" 0:41 "Nog vier minuten. Vul je meetkaart in, ook als niet alles af is: schrijf op wat je niet weet."
-Ik loop eerst langs de leerlingen die bij controle 1 of 2 twijfelden. Haalbaar in 20 minuten: havo stap 1 tot en met 4 op het niveau van de werkbladlijnen "basis"; vwo doet stap 2b ook in de les; de grens van een dag (2c) en het aantal stappen van de gulzige regel (3c) zijn huiswerk.
+Ik loop eerst langs de leerlingen die bij controle 1 of 2 twijfelden. Wie bij een controle fout had, werkt de eerste minuten met mij aan stap 1. Bij het rondlopen vraag ik "Hoe controleer je dat?" of "Hoe kom je aan deze factor?". Haalbaar in 20 minuten: havo stap 1 tot en met 4 op het niveau van de werkbladlijnen "basis"; vwo doet stap 2b ook in de les; de grens van een dag (2c) en het aantal stappen van de gulzige regel (3c) zijn huiswerk.
 -->
 
 ---
@@ -241,7 +252,7 @@ Ik loop eerst langs de leerlingen die bij controle 1 of 2 twijfelden. Haalbaar i
 
 <!--
 AFSLUITING (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Vraag 1 gaat over doel 1 (antwoord: 36 minuten, want 12 keer zoveel). Vraag 2 over doel 2 (antwoord: 15%). Vraag 3 over doel 3: de grens van de eigen meetkaart, met de n en de tijd erbij.
-Na de les sorteer ik op vraag 1: wie "4 minuten" schrijft, telt er één stad bij op in plaats van te vermenigvuldigen; die leerlingen krijgen aan het begin van G2.5 één extra voorspelling.
+Na de les noteer ik per vraag het percentage goed en fout. Ik sorteer de briefjes op vraag 1: wie "4 minuten" schrijft, telt er één stad bij op in plaats van te vermenigvuldigen; die leerlingen krijgen aan het begin van G2.5 één extra voorspelling.
 Neem de meetkaarten niet in: ze gaan mee naar de volgende les. Neem de werkbladen wel in, bij mijlpaal 2 afgetekend.
 -->
 

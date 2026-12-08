@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............  Partner: ............................................
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Vandaag lever je in. Leg je werkbladen van D1.22, D1.23 en D1.24 ernaast. Bouw niets nieuws meer: je levert in wat werkt.
 
 ## Stap 1: de eindbalans

@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Alle namen en gegevens zijn verzonnen. Opdracht 1 tot en met 5 doe je op papier. Opdracht 6 en 7 hebben een computer nodig.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Drie vragen om te kiezen:
 
 1. Lijken alle dingen op elkaar (dezelfde vakjes)? Ja: tabel. Nee: document.
@@ -49,7 +51,7 @@ In klas 4H zitten 30 leerlingen. Mevrouw Bakker wordt de nieuwe mentor van 4H.
 
 **c.** Een medewerker past 28 van de 30 documenten aan en vergeet er twee. Wat zie je daarna in de gegevens?
 
-**d.** (vwo, huiswerk) Je kunt de kopie in de documenten ook vermijden. Hoe? Schrijf op hoe de documenten er dan uitzien, en wat het kost als je een leerling met zijn mentor wilt tonen.
+**d.** (vwo, huiswerk, uitleggen) Je kunt de kopie in de documenten ook vermijden. Hoe? Schrijf op hoe de documenten er dan uitzien, en wat het kost als je een leerling met zijn mentor wilt tonen.
 
 ## Opdracht 4: kiezen (havo, ongeveer 5 minuten)
 
@@ -75,15 +77,15 @@ Een bioscoop-app heeft drie onderdelen: **films** (een speelfilm heeft acteurs e
 
 Zet `afweging.py` in een map en start het. Het programma bewaart vijf boeken als documenten en als tabellen en laat zien wat een wijziging en een pagina kosten. Je typt zelf geen SQL.
 
-**a.** Wat staat er na het starten op het scherm? Schrijf de eerste twee regels onder "Wijzigen" op.
+**a.** (traceren) Wat staat er na het starten op het scherm? Schrijf de eerste twee regels onder "Wijzigen" op.
 
-**b.** In de documenten zijn het nu 3 plekken en niet 2. Waarom? Zoek in het programma welk boek er bij is gekomen.
+**b.** (uitleggen) In de documenten zijn het nu 3 plekken en niet 2. Waarom? Zoek in het programma welk boek er bij is gekomen.
 
-**c.** Bovenin staan `OUD` en `NIEUW`. Zet `OUD` op `"Joris Kok"` en `NIEUW` op `"Joris Smit"`. Wat geven de twee regels nu?
+**c.** (traceren) Bovenin staan `OUD` en `NIEUW`. Zet `OUD` op `"Joris Kok"` en `NIEUW` op `"Joris Smit"`. Wat geven de twee regels nu?
 
-**d.** Onder "Lezen" komen vier rijen uit de tabellen, voor één boek met twee auteurs en twee reviews. Waarom vier en niet twee of drie?
+**d.** (uitleggen) Onder "Lezen" komen vier rijen uit de tabellen, voor één boek met twee auteurs en twee reviews. Waarom vier en niet twee of drie?
 
-**e.** (vwo) Pas de documenten aan zodat er geen kopie van de naam is: geef elke auteur een nummer in een dictionary `auteurs = {1: "Eva Lind", ...}` en zet in elk boek een lijst met nummers. Hoeveel plekken pas je nu aan als Eva trouwt? Hoeveel opzoekingen kost nu de pagina van *Code en koffie*?
+**e.** (vwo, schrijven) Pas de documenten aan zodat er geen kopie van de naam is: geef elke auteur een nummer in een dictionary `auteurs = {1: "Eva Lind", ...}` en zet in elk boek een lijst met nummers. Hoeveel plekken pas je nu aan als Eva trouwt? Hoeveel opzoekingen kost nu de pagina van *Code en koffie*?
 
 ## Opdracht 7: voor wie klaar is
 

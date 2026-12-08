@@ -2,7 +2,7 @@
 
 ## Opdracht 1
 
-| bericht | E of N | waarom | hefbomen |
+(T2) | bericht | E of N | waarom | hefbomen |
 | --- | --- | --- | --- |
 | 1 | N | haast, dreigement, raar adres, link naar een andere site | haast, angst |
 | 2 | E | Yara vroeg er zelf om, afzender en link horen bij elkaar, geen dreigement | geen (de 30 minuten zijn een gewone tijdslimiet) |
@@ -17,7 +17,7 @@ Veelgemaakte fouten: bericht 2 als N omdat er een link in staat (een link is gee
 
 ## Opdracht 2
 
-| Vraag | Antwoord |
+(T1) | Vraag | Antwoord |
 | --- | --- |
 | Hefbomen | vertrouwdheid (een vriend), angst (jij staat erin), haast (hij wordt zo verwijderd) |
 | Gevoel | nieuwsgierig en een beetje bang; "wat staat er over mij?" |
@@ -29,13 +29,13 @@ Let op: wie "autoriteit" schrijft, verwart het met vertrouwdheid. Een vriend hee
 
 ## Opdracht 3
 
-**a.** (nep)
+**a.** (T1) (nep)
 
 1. Autoriteit (ICT-afdeling), angst (ingebroken, geblokkeerd) en haast (binnen 10 minuten).
 2. Stop: niets bevestigen en niet op de link klikken.
 3. Controleer: zelf ICT-beheer bellen of langsgaan, via het nummer dat je al had of dat op de schoolsite staat. Meld daarna aan ICT-beheer dat dit telefoontje is geweest. Een echte ICT-afdeling vraagt niet om je wachtwoord.
 
-**b.** (echt)
+**b.** (T2) (echt)
 
 1. Waarschijnlijk echt. Je kunt het niet zeker weten zonder te controleren (vraag 3). De afzender past bij de school, het adres past bij de afzender, er is geen link en er wordt niets gevraagd. Het gaat over iets wat je kunt nagaan.
 2. Geen. Er staat wel een tijd ("tussen 7.00 en 8.00"), maar dat is informatie, geen druk.
@@ -43,7 +43,7 @@ Let op: wie "autoriteit" schrijft, verwart het met vertrouwdheid. Een vriend hee
 
 ## Opdracht 4
 
-Voorbeeld (de precieze woorden mogen verschillen):
+(T2) Voorbeeld (de precieze woorden mogen verschillen):
 
 "Vandaag om 15.40 uur kreeg ik een mail van PakketPunt Klantenservice met de vraag € 1,95 te betalen binnen 2 uur, anders wordt mijn pakket vernietigd. Het adres was klantenservice@pakket-bezorging.example.nl. Ik heb niet op de link geklikt en niets ingevuld. Ik stuur de mail door en verwijder hem daarna."
 
@@ -51,15 +51,15 @@ Goed is: wat, wanneer, kanaal, wat je deed. Fout is: "iemand heeft mij proberen 
 
 ## Opdracht 5 (vwo)
 
-**a.** Aanvallers kunnen (ook met taalprogramma's) vloeiende tekst maken, dus taalfouten zeggen minder. Ook echte berichten kunnen fouten hebben (een snelle chat, een vertaling). De vuistregel moet dus vervangen worden door: let op wat het bericht van je vraagt en hoeveel druk het zet.
+**a.** (I) Aanvallers kunnen (ook met taalprogramma's) vloeiende tekst maken, dus taalfouten zeggen minder. Ook echte berichten kunnen fouten hebben (een snelle chat, een vertaling). De vuistregel moet dus vervangen worden door: let op wat het bericht van je vraagt en hoeveel druk het zet.
 
-**b.** Twee gegevens zijn genoeg. Bijvoorbeeld geboortedatum, school of klas, namen van vrienden en familie, vakantieplaatsen en vakantiedata, sport of club. Wat je kunt veranderen: het profiel privé zetten, geen geboortedatum tonen, vrienden ordenen in een kleine groep, zorgen dat iemand je niet zomaar kan taggen.
+**b.** (T2) Twee gegevens zijn genoeg. Bijvoorbeeld geboortedatum, school of klas, namen van vrienden en familie, vakantieplaatsen en vakantiedata, sport of club. Wat je kunt veranderen: het profiel privé zetten, geen geboortedatum tonen, vrienden ordenen in een kleine groep, zorgen dat iemand je niet zomaar kan taggen.
 
-**c.** (huiswerk) Voordeel: je let extra op bij een link. Nadeel: te veel waarschuwingen slijten, ook bij echte berichten. Na een jaar zien mensen de waarschuwing niet meer, omdat hij bij bijna alles staat (waarschuwingsmoeheid). Een goede waarschuwing is zeldzaam en zegt wat je moet doen.
+**c.** (I) (huiswerk) Voordeel: je let extra op bij een link. Nadeel: te veel waarschuwingen slijten, ook bij echte berichten. Na een jaar zien mensen de waarschuwing niet meer, omdat hij bij bijna alles staat (waarschuwingsmoeheid). Een goede waarschuwing is zeldzaam en zegt wat je moet doen.
 
 ## Opdracht 6
 
-Geen vast antwoord. Goed is: een echt voorbeeld met minstens één hefboom benoemd, en een afspraak die concreet is (bijvoorbeeld een codewoord, en eerst terugbellen op het nummer dat je al had).
+(T2) Geen vast antwoord. Goed is: een echt voorbeeld met minstens één hefboom benoemd, en een afspraak die concreet is (bijvoorbeeld een codewoord, en eerst terugbellen op het nummer dat je al had).
 
 ## Controlemomenten en exit-ticket
 
@@ -72,6 +72,6 @@ Geen vast antwoord. Goed is: een echt voorbeeld met minstens één hefboom benoe
 
 Exit-ticket (bericht: "Hoi, met de helpdesk. Je account is gehackt. Geef me nu je wachtwoord, dan herstel ik het."):
 
-1. Autoriteit (helpdesk), angst (gehackt) en haast (nu).
-2. Stop: niet antwoorden en geen wachtwoord geven. Controleer: de helpdesk zelf bellen of op school langsgaan. Meld: aan ICT-beheer.
-3. Schaamte en angst voor straf. Hoe langer niemand het weet, hoe meer tijd de aanvaller heeft.
+1. (T1) Doel 1. Autoriteit (helpdesk), angst (gehackt) en haast (nu). Fout: alleen "nep" zeggen zonder hefbomen, of "beloning" noemen.
+2. (T1) Doel 2. Stop: niet antwoorden en geen wachtwoord geven. Controleer: de helpdesk zelf bellen of op school langsgaan. Meld: aan ICT-beheer. Fout: alleen "negeren" (geen controle, geen melding), of terugbellen op het nummer in het bericht.
+3. (R) Doel 3. Schaamte en angst voor straf. Hoe langer niemand het weet, hoe meer tijd de aanvaller heeft. Fout: "ze zijn dom" of "ze vergeten het".

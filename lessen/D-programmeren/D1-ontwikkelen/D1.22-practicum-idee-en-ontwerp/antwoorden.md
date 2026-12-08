@@ -104,12 +104,12 @@ Voor havo is alleen schrijven naar een bestand genoeg; dat is D1.18. Een lijst v
 
 ## De controlemomenten
 
-- **Slide 2:** B. **Slide 8:** C. **Slide 9:** A. **Slide 11:** B. De betekenis van de foute antwoorden staat in het lesplan.
+- **Slide 2:** B (R). **Slide 8:** C (T1). **Slide 9:** A (T2). **Slide 11:** B (T2). De betekenis van de foute antwoorden staat in het lesplan.
 - **Slide 3:** A, B en D. Een ander derde element is goed als het klein is en al iets doet (bijvoorbeeld E). C als eerste keuze is niet goed: zonder toevoegen valt er niets te bewaren.
 
 ## Exit-ticket
 
-1. Bijvoorbeeld (cijferoverzicht): "Het programma geeft het gemiddelde van alle cijfers." Test: de cijfers 6 en 8 staan in de lijst, ik kies `g` en zie 7.0. Fout is een eis zonder getal of invoer ("het programma rekent goed").
-2. Bijvoorbeeld: `gemiddelde`, erin de lijst met cijfers, eruit een getal. Fout: "eruit: print het gemiddelde". Dan kan het hoofdprogramma er niets meer mee.
-3. Aan het eind van les 2 werkt de kern (mijlpaal 3). Goed is ook: "het geraamte en twee van de drie functies", als het tweetal dat zo gepland heeft.
+1. (T2, doel 1) Bijvoorbeeld (cijferoverzicht): "Het programma geeft het gemiddelde van alle cijfers." Test: de cijfers 6 en 8 staan in de lijst, ik kies `g` en zie 7.0. Veelgemaakte fouten: een eis zonder getal of invoer ("het programma rekent goed"), een wens ("het moet leuk zijn") en een test zonder verwachte uitkomst.
+2. (T1, doel 2) Bijvoorbeeld: `gemiddelde`, erin de lijst met cijfers, eruit een getal. Fout: "eruit: print het gemiddelde". Dan kan het hoofdprogramma er niets meer mee. Andere veelgemaakte fout: geen erin of eruit noemen, of de gegevens als "erin" schrijven.
+3. (T1, doel 3) Aan het eind van les 2 werkt de kern (mijlpaal 3). Goed is ook: "het geraamte en twee van de drie functies", als het tweetal dat zo gepland heeft. Veelgemaakte fouten: "alles" (te groot voor één les) en een antwoord zonder naam van de typer.
 4. Eigen antwoord. Wat ik vaak lees: "Mag ik thuis verder?" Ja, en dan krijgt je partner het programma vóór de volgende les, en staat in je logboek wat je deed.

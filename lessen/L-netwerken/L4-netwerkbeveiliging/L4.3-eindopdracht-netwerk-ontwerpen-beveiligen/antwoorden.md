@@ -13,11 +13,11 @@ Het planningsblad en de korte versie van het beoordelingsmodel staan op het [wer
 
 Dit is één goed antwoord; er zijn veel andere goede.
 
-**Schema.** Klant (telefoon of laptop) naar internet; de resolver zoekt de naam (DNS); daarna naar de webserver in de cloud, die de klantgegevens in een database naast zich heeft. De betaaldienst is een aparte server van een ander bedrijf. De twee medewerkers zitten thuis en loggen in op de beheerkant van de webserver.
+**Schema.** (T2) Klant (telefoon of laptop) naar internet; de resolver zoekt de naam (DNS); daarna naar de webserver in de cloud, die de klantgegevens in een database naast zich heeft. De betaaldienst is een aparte server van een ander bedrijf. De twee medewerkers zitten thuis en loggen in op de beheerkant van de webserver.
 
-**Keuze: cloud.** De webshop en de klantgegevens staan op servers die Dolfijn bij een aanbieder huurt. Reden: de klantgegevens moeten op één plek kloppen (dus geen peer-to-peer), en bij een actie komen er plots veel bezoekers: in de cloud zet je er per uur servers bij (L3.1) in plaats van dure servers te kopen die de rest van het jaar stilstaan. De zwakke schakel van deze indeling: één webserver vol is de hele winkel stil, en de gegevens staan bij een ander.
+**Keuze: cloud.** (I) De webshop en de klantgegevens staan op servers die Dolfijn bij een aanbieder huurt. Reden: de klantgegevens moeten op één plek kloppen (dus geen peer-to-peer), en bij een actie komen er plots veel bezoekers: in de cloud zet je er per uur servers bij (L3.1) in plaats van dure servers te kopen die de rest van het jaar stilstaan. De zwakke schakel van deze indeling: één webserver vol is de hele winkel stil, en de gegevens staan bij een ander.
 
-**Dreigingen.**
+**Dreigingen.** (T2)
 
 | # | Plek | Wat doet de aanvaller | Eigenschap | Passief of actief |
 | --- | --- | --- | --- | --- |
@@ -27,7 +27,7 @@ Dit is één goed antwoord; er zijn veel andere goede.
 | 4 | de beheerpoort van de server | probeert in te loggen als beheerder | vertrouwelijkheid en integriteit | actief |
 | 5 | de webshopsoftware | misbruikt een bekende fout in de software | alle drie | actief |
 
-**Maatregelen.**
+**Maatregelen.** (T2)
 
 | # | Maatregel | Laag | Wat dekt het | Wat niet (de grens) |
 | --- | --- | --- | --- | --- |
@@ -37,9 +37,9 @@ Dit is één goed antwoord; er zijn veel andere goede.
 | 4 | Firewall: poort 22 alleen voor de adressen van de medewerkers, plus een tweede stap bij inloggen (E2.3) | logische laag | vreemde adressen komen er niet in | een gelekt wachtwoord én een gestolen tweede stap; een medewerker die zich laat misleiden (F4) |
 | 5 | Updates installeren zodra ze er zijn | toepassingslaag | bekende fouten | fouten die nog niet bekend zijn |
 
-**Restrisico.** Een klant die op een nepsite betaalt, en een aanval die groter is dan wat de winkel kan betalen om op te vangen. Afweging: Dolfijn zet een maximum aan het aantal servers dat de cloud per uur mag bijzetten, zodat een aanval de rekening niet onbeperkt laat oplopen. Een deel van de klanten blijft dan buiten bereik tijdens een zware aanval. Dit is de afweging tussen beschikbaarheid en kosten.
+**Restrisico.** (I) Een klant die op een nepsite betaalt, en een aanval die groter is dan wat de winkel kan betalen om op te vangen. Afweging: Dolfijn zet een maximum aan het aantal servers dat de cloud per uur mag bijzetten, zodat een aanval de rekening niet onbeperkt laat oplopen. Een deel van de klanten blijft dan buiten bereik tijdens een zware aanval. Dit is de afweging tussen beschikbaarheid en kosten.
 
-**Netwerkkennis.** De klant typt de naam van de site. De resolver van zijn provider zoekt het adres: via de wortelserver, de server van het topniveau en de server van het domein, en hij onthoudt het antwoord tot de TTL verloopt (L2.2). De browser praat HTTPS met poort 443: HTTP met TLS erbij, boven TCP. Elk pakketje heeft een kop transport (poort 443, stuknummer), een kop internet (Van de klant, Aan het adres van de server) en een kop verbinding naar de volgende buur. Elke router leest alleen de kop internet, zoekt in zijn tabel de langste passende regel (L2.1) en vervangt de kop verbinding (L1.2). TCP laat de server elk stuk bevestigen (L1.3). Maatregel 1 (TLS) grijpt aan bij de toepassing, maatregel 4 (firewall op poort 22) bij de kop transport op de server, maatregel 2 (de naam met certificaat) bij de naam die de resolver omzet.
+**Netwerkkennis.** (T1) De klant typt de naam van de site. De resolver van zijn provider zoekt het adres: via de wortelserver, de server van het topniveau en de server van het domein, en hij onthoudt het antwoord tot de TTL verloopt (L2.2). De browser praat HTTPS met poort 443: HTTP met TLS erbij, boven TCP. Elk pakketje heeft een kop transport (poort 443, stuknummer), een kop internet (Van de klant, Aan het adres van de server) en een kop verbinding naar de volgende buur. Elke router leest alleen de kop internet, zoekt in zijn tabel de langste passende regel (L2.1) en vervangt de kop verbinding (L1.2). TCP laat de server elk stuk bevestigen (L1.3). Maatregel 1 (TLS) grijpt aan bij de toepassing, maatregel 4 (firewall op poort 22) bij de kop transport op de server, maatregel 2 (de naam met certificaat) bij de naam die de resolver omzet.
 
 ## Het beoordelingsmodel
 
@@ -112,9 +112,9 @@ Een goed gesprek: de leerling noemt de vier vragen uit de les, legt de grens uit
 
 **Het exit-ticket (slide 15).** Goede antwoorden:
 
-1. Een indeling met een reden over gegevens of functies, bijvoorbeeld "cloud: de klantgegevens moeten op één plek kloppen en bij acties zijn er veel bezoekers".
-2. Eén zin met dreiging, maatregel en grens, bijvoorbeeld: "Een vreemde probeert in te loggen op de server; een firewall laat alleen het adres van de beheerder toe; een gelekt wachtwoord houdt hij niet tegen."
-3. Een restrisico dat bij die maatregel hoort ("een beheerder kan zich vergissen of zijn wachtwoord kwijtraken"), geen kostenpost.
-4. Een getal en een lijstje van wat er nog moet. Wie meer dan 40 minuten schrijft, krijgt van mij een tip om te schrappen.
+1. (T2) Doel 1. Een indeling met een reden over gegevens of functies, bijvoorbeeld "cloud: de klantgegevens moeten op één plek kloppen en bij acties zijn er veel bezoekers". Veelgemaakte fout: een indeling noemen zonder reden, of "cloud, want dat is veilig".
+2. (T2) Doel 2. Eén zin met dreiging, maatregel en grens, bijvoorbeeld: "Een vreemde probeert in te loggen op de server; een firewall laat alleen het adres van de beheerder toe; een gelekt wachtwoord houdt hij niet tegen." Veelgemaakte fout: alleen "firewall" schrijven, zonder grens.
+3. (I) Doel 3. Een restrisico dat bij die maatregel hoort ("een beheerder kan zich vergissen of zijn wachtwoord kwijtraken"), geen kostenpost. Veelgemaakte fout: een nadeel noemen ("het kost veel") in plaats van wat blijft.
+4. Geen label. Een getal en een lijstje van wat er nog moet. Wie meer dan 40 minuten schrijft, krijgt van mij een tip om te schrappen.
 
 **Hoe ik het planningsblad lees.** Een tweetal dat M1 niet haalt, krijgt een tip en een eerste rij samen. Een tweetal dat M2 niet haalt, schrijft thuis alleen de maatregelentabel af en laat de rest. Ik zet op mijn lijst wie M3 niet haalt en wie een extra les nodig heeft.

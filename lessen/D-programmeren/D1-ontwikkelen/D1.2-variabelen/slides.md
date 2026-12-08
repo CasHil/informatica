@@ -36,6 +36,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.1. Iedereen schrijft een letter, op m
 Goed: A. De komma geeft een spatie, de regel met het hekje wordt overgeslagen.
 B: de spatie van de komma vergeten. C: het hekje vergeten. D: aanhalingstekens meegeprint.
 Vervolgvraag mondeling: "Wat moet ik veranderen als het programma Noor moet groeten?" (de tekst in de code). Dat heb ik straks nodig: een waarde die vast in de code staat.
+Tweede vraag mondeling, uit S.1: "Wat was een toestand in de puzzel met de wolf, de geit en de kool?" (de situatie op één moment, precies opgeschreven, bijvoorbeeld WK | BG). Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
 -->
 
 ---
@@ -96,9 +97,10 @@ print(b)
 <!--
 ONTDEKKEN, voorspelronde 3 (0:07 tot 0:10). Werkblad opdracht 1c. Dit is de kern van de les.
 Eerst opschrijven, dan het wisbordje. Ik tel de bordjes en schrijf de stand op het bord (bijvoorbeeld 9 keer A, 17 keer B). Ik zeg niet wat goed is.
+Ik zeg waar de klas op let: wat b is nadat a is veranderd.
 Eén minuut in tweetallen: "Overtuig je buur." Daarna nog een keer stemmen. Dan pas klikken.
 Goed: A. De meeste klassen kiezen eerst B: ze denken dat b aan a vastzit. Dat is precies de fout die ik wil zien voordat ik iets uitleg.
-Vraag na de klik: "b is 5 gebleven, terwijl a 7 werd. Wat heeft b dus gekregen op regel 2?"
+Vraag na de klik: "b is 5 gebleven, terwijl a 7 werd. Wat heeft b dus gekregen op regel 2?" Een leerling verklaart het verschil met de stemming.
 -->
 
 ---
@@ -121,14 +123,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Bijhouden welke waarde een variabele heeft
-- Uitleggen wat het teken = doet
-- Variabelen een goede naam geven
+- Bijhouden: waarde per regel in een tabel
+- Uitleggen: wat = doet, in één zin
+- Kiezen: een naam die mag en past
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). De doelen komen na de voorspelrondes: anders verklap ik de ontdekking.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: zonder variabelen kan een programma niets onthouden. Geen score, geen naam, geen saldo. Elk programma dat we hierna maken, gebruikt ze.
 -->
 
@@ -155,7 +158,8 @@ const stappenA = [
 
 <!--
 UITLEG stap 1 en VOORDOEN (0:12 tot 0:15). Eén nieuw idee: een variabele is een vakje in het geheugen met een naam erop. Er past één waarde in.
-Ik speel de computer. Voor elke klik: "Wat verandert er: het geheugen of het scherm?"
+Ik speel de computer en loop de code regel voor regel na; ik noem de waarden hardop. Voor elke klik: "Wat verandert er: het geheugen of het scherm?"
+Verbinding: de vakjes zijn de toestand uit S.1 (WK | BG): toen wat waar stond, nu wat in welk vakje zit.
 Klik 1: "Er staat score = 10. Ik maak een vakje in mijn geheugen, plak de naam score erop en stop er 10 in. Op het scherm gebeurt niets."
 Klik 2: "print(score). Geen aanhalingstekens, dus score is geen tekst maar een naam. Ik zoek het vakje met die naam, kijk wat erin zit en zet dat op het scherm. De 10 blijft ook gewoon in het vakje."
 Klik 3: "Weer score =. Het vakje bestaat al, ik maak geen tweede. Ik stop er 25 in. De 10 is weg, voorgoed."
@@ -186,7 +190,7 @@ const stappenB = [
 
 <!--
 UITLEG stap 2 en VOORDOEN (0:15 tot 0:18). Eén nieuw idee: de computer leest een toekenning van rechts naar links. Eerst de waarde rechts bepalen, dan links bewaren.
-Dit is het programma uit voorspelronde 3. Voor klik 2: "Wat komt er in het vakje b: de letter a of een getal?"
+Dit is het programma uit voorspelronde 3. Ik loop de code regel voor regel na en noem de waarden hardop. Voor klik 2: "Wat komt er in het vakje b: de letter a of een getal?"
 Klik 1: "a = 5. Vakje a, daar gaat 5 in."
 Klik 2: "b = a. Ik begin altijd rechts van de =. Daar staat a. Ik kijk in vakje a: daar zit 5. Dan pas ga ik naar links: ik maak vakje b en stop die 5 erin. Er loopt geen draadje tussen de vakjes. b heeft zijn eigen 5."
 Klik 3: "a = 7. Rechts staat 7. Links staat a. In vakje a gaat 7, de 5 is daar weg. Vakje b? Daar staat niets over in deze regel. Dat blijft dus zoals het was."
@@ -209,12 +213,12 @@ print(eerste, tweede)
 <Keuze :opties="['Noor Sam', 'Noor Noor', 'Sam Sam', 'Sam Noor']" :goed="0" />
 
 <!--
-CONTROLE 1 (0:18 tot 0:20). Wisbordjes, tegelijk omhoog. Zelfde idee als net, nu met tekst als waarde.
+CONTROLE 1 (0:18 tot 0:20). Wisbordjes, tegelijk omhoog. Hetzelfde idee als net, nu met tekst als waarde.
 Goed: A.
 B: de leerling denkt nog dat tweede meeverandert met eerste. Terug naar slide 9, klik 2 en 3.
 C: de leerling denkt dat de eerste waarde blijft. Terug naar slide 8, klik 3.
 D: de volgorde in print omgedraaid, of gegokt.
-Minder dan 80% goed: ik teken twee vakjes op het bord en een leerling vult ze regel voor regel in.
+Heeft minder dan 80% het goed, dan teken ik twee vakjes op het bord en een leerling vult ze regel voor regel in.
 -->
 
 ---
@@ -239,7 +243,7 @@ const stappenC = [
 <!--
 UITLEG stap 3 en VOORDOEN (0:20 tot 0:23). Eén nieuw idee: = is geen "is gelijk aan" zoals bij wiskunde, maar een opdracht: "wordt".
 Voor klik 2: "Bij wiskunde is dit onzin: een getal is nooit gelijk aan zichzelf plus 1. Is dit dan een fout?" Laat stemmen met de hand.
-Klik 2: "Ik lees het teken = als wordt: punten wordt punten plus 1. Zelfde volgorde als altijd. Eerst rechts: ik kijk in het vakje punten, daar zit 10. 10 plus 1 is 11. Dan pas links: 11 gaat in het vakje punten. De 10 is weg."
+Klik 2: "Ik lees het teken = als wordt: punten wordt punten plus 1. Dezelfde volgorde als altijd. Eerst rechts: ik kijk in het vakje punten, daar zit 10. 10 plus 1 is 11. Dan pas links: 11 gaat in het vakje punten. De 10 is weg."
 Klik 3: "print laat 11 zien."
 Vanaf nu zeggen we in de klas hardop "wordt" als we een = zien.
 Wat er niet bij komt: ander rekenwerk dan plus 1 (D1.4).
@@ -347,23 +351,31 @@ Ik doe: regel 1 en 2 vul ik op het bord in, hardop. "munten wordt 4. levens best
 Wij doen: regel 3 en 4 in tweetallen. Ik vraag een tweetal naar regel 4: "Wat staat er rechts? Wat zit daar op dit moment in?"
 Jij doet: regel 5 en 6 alleen. Dan op het wisbordje: wat komt er op het scherm? Tegelijk omhoog, dan klikken.
 Goed: 0 3 5. Wie 0 3 0 schrijft, laat bonus meeveranderen met munten. Wie 5 3 5 schrijft, heeft regel 5 overgeslagen. Wie 0 3 4 schrijft, heeft bij regel 4 de oude waarde van munten gepakt.
-Minder dan 80% goed: opdracht 3a klassikaal op het bord voor we zelfstandig gaan werken.
+Heeft minder dan 80% het goed, dan doe ik opdracht 3a klassikaal op het bord voordat we zelfstandig gaan werken.
 -->
 
 ---
 
 # Nu jij: werk verder op het werkblad
 
-- Havo: opdracht 3 en 4a
-- Vwo: opdracht 3b, 3c, 4c, 5a, 5b
-- Klaar? Opdracht 6 op de computer
+- Havo: 3 en 4a
+- Vwo: 3b, 3c, 4c, 5a, 5b
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Lastig? Begin met 3a. Klaar? Opdracht 6.
+
+</div>
 
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:43). Alleen starten als controle 4 goed ging.
+ZELFSTANDIG WERKEN (0:34 tot 0:43). Begin pas als controle 4 goed ging.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 6).
 Opdracht 3 en 4 zijn op papier. Wie wil controleren, typt het programma daarna over en voert het uit (startroutine uit D1.1).
-Ik loop eerst langs de leerlingen die bij controle 1 of 4 fout zaten. Ik laat ze vakjes tekenen en hardop "wordt" zeggen.
+Ik loop eerst langs de leerlingen die bij controle 1 of 4 fout zaten. Ik laat ze vakjes tekenen en hardop "wordt" zeggen. Wie onder de balk zat, werkt eerst met mij aan opdracht 3a. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?"
 Opdracht 6 (eigen programma op de computer) is huiswerk voor wie er in de les niet aan toekomt.
 -->
 
@@ -378,6 +390,7 @@ NABESPREKEN, wisselpuzzel (0:43 tot 0:46). Bedien deze slide in het venster dat 
 "a moet 8 worden en b moet 3 worden. Ik mag alleen regels gebruiken van de vorm naam = naam. Wat is de eerste regel?"
 De klas zegt bijna altijd a = b. Voor ik klik: "Wat zit er daarna in a? En waar is de 3 dan?" Klikken: de 3 staat in geen enkel vakje meer.
 "Stap terug. Hoe redden we de 3 voordat we hem overschrijven?" Een vwo-leerling mag het zeggen: eerst in een derde vakje bewaren (hulp = a, a = b, b = hulp).
+Voor het afspelen voorspelt de klas wat er na a = b in a en b zit. Ik zeg waar ze op let: waar de 3 blijft. Een leerling verklaart waarom de 3 verdwijnt.
 Slotzin: "In een vakje past één waarde. Wie iets nieuws in een vakje stopt, is het oude kwijt."
 -->
 
@@ -410,7 +423,7 @@ print(x, y)
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 1: 9 2 (doel 1). 2: eerst rechts uitrekenen (de waarde van teller plus 1), dan dat in teller bewaren; teller wordt dus 1 hoger (doel 2). 3: bijvoorbeeld doelpunten of aantal_doelpunten (doel 3).
-Ik sorteer de briefjes na de les op vraag 1. Wie 9 9 schrijft, krijgt bij de start van D1.3 nog een keer de vakjes.
+Na de les noteer ik per antwoord het percentage. Wie 9 9 schrijft, denkt dat y aan x vastzit. Heeft minder dan 80% vraag 1 goed, dan teken ik bij de ophaalvraag van D1.3 de twee vakjes op het bord.
 -->
 
 ---

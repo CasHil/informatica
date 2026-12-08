@@ -424,12 +424,12 @@ Randgevallen: een keuze die niet bestaat (de vraag komt terug), een lege rugzak.
 
 ## De controlemomenten
 
-- **Slide 2:** B. **Slide 8:** C. **Slide 9:** A. **Slide 11:** B. De betekenis van de foute antwoorden staat in het lesplan.
-- **Slide 3:** Finn 31 regels, Yara 6. Goed is ook: "alles" en "alleen `tel_spullen`".
+- **Slide 2:** B (T1). **Slide 8:** C (T1). **Slide 9:** A (T2). **Slide 11:** B (T1). De betekenis van de foute antwoorden staat in het lesplan.
+- **Slide 3 (T1):** Finn 31 regels, Yara 6. Goed is ook: "alles" en "alleen `tel_spullen`".
 
 ## Exit-ticket
 
-1. Bijvoorbeeld: `def gemiddelde(cijfers):` met daaronder `return 0`. Goed als de naam en de parameters van de functiekaart komen en de `return` past bij de soort die de kaart belooft. Fout: een `print`, of een tekst waar een getal moet komen.
-2. Bijvoorbeeld voor `gemiddelde`: gewoon geval `gemiddelde([6, 8])`, verwacht 7.0; randgeval `gemiddelde([])`, verwacht 0 (of: "een melding dat er geen cijfers zijn"). Fout: twee gewone gevallen, of een test zonder verwachting.
-3. In de nieuwe functie: het programma werkte voordat die erbij kwam, en de rest is niet veranderd. Daarna in de regel die de nieuwe functie aanroept.
+1. (T1, doel 1) Bijvoorbeeld: `def gemiddelde(cijfers):` met daaronder `return 0`. Goed als de naam en de parameters van de functiekaart komen en de `return` past bij de soort die de kaart belooft. Veelgemaakte fouten: een `print` in plaats van een `return`, een kale `return` (dat geeft `None`) en een tekst waar een getal moet komen.
+2. (T2, doel 2) Bijvoorbeeld voor `gemiddelde`: gewoon geval `gemiddelde([6, 8])`, verwacht 7.0; randgeval `gemiddelde([])`, verwacht 0 (of: "een melding dat er geen cijfers zijn"). Veelgemaakte fouten: twee gewone gevallen en een test zonder verwachting.
+3. (T2, doel 3) In de nieuwe functie: het programma werkte voordat die erbij kwam, en de rest is niet veranderd. Daarna in de regel die de nieuwe functie aanroept. Veelgemaakte fouten: "in het hoofdprogramma, want daar zie ik de uitvoer" en "overal".
 4. Eigen antwoord. Ik sorteer hierop: wie nog geen functie af heeft, bezoek ik in D1.24 het eerst.

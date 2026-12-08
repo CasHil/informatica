@@ -4,17 +4,17 @@ Alle code is uitgevoerd met Python 3 (versie 3.13) en alle uitkomsten zijn daarm
 
 ## Opdracht Ontdekken
 
-**a.** Drie regels: regel 4, 8 en 12.
+**a.** (T1) Drie regels: regel 4, 8 en 12.
 
-**b.** Op twintig plekken. Je vergeet er makkelijk één, of je maakt op één plek een typfout. Dan zijn de refreinen niet meer gelijk en dat zie je pas als je het hele lied naleest.
+**b.** (T2) Op twintig plekken. Je vergeet er makkelijk één, of je maakt op één plek een typfout. Dan zijn de refreinen niet meer gelijk en dat zie je pas als je het hele lied naleest.
 
-**c.** In een liedboekje staat het refrein één keer uitgeschreven. Daarna staat er alleen nog het woord "Refrein". Dat wil je in een programma ook: het blok één keer schrijven, het een naam geven en daarna alleen de naam noemen.
+**c.** (I) In een liedboekje staat het refrein één keer uitgeschreven. Daarna staat er alleen nog het woord "Refrein". Dat wil je in een programma ook: het blok één keer schrijven, het een naam geven en daarna alleen de naam noemen.
 
 Het gaat er bij c om dat de leerling het idee zelf zegt. De woorden "functie", "def" en "aanroepen" komen pas daarna.
 
 ## Opdracht 1
 
-**a.** Volgorde: 1, 4, 5, 2, 6, 7, 2, 8, 2.
+**a.** (T1) Volgorde: 1, 4, 5, 2, 6, 7, 2, 8, 2.
 
 ```text
 Een
@@ -24,7 +24,7 @@ Klap!
 Klap!
 ```
 
-**b.** Volgorde: 1, 5, 8, 2, 3, 9, 10, 6.
+**b.** (T1) Volgorde: 1, 5, 8, 2, 3, 9, 10, 6.
 
 ```text
 Klaar?
@@ -33,7 +33,7 @@ Rennen
 Gehaald
 ```
 
-**c.**
+**c.** (T2)
 
 ```text
 tak
@@ -53,7 +53,7 @@ Veelgemaakte fouten:
 
 ## Opdracht 2
 
-**a.**
+**a.** (T1)
 
 ```python
 def lijn():
@@ -66,22 +66,22 @@ print("Menu")
 lijn()
 ```
 
-**b.** Op één plek: de regel in de functie.
+**b.** (T1) Op één plek: de regel in de functie.
 
 ```python
 def lijn():
     print("**********")
 ```
 
-**c.** Drie plekken.
+**c.** (T1) Drie plekken.
 
 Veelgemaakte fouten: `lijn` zonder haakjes (er gebeurt niets, en er komt geen foutmelding), de dubbele punt na `def lijn()` vergeten (`SyntaxError`), het blok niet ingesprongen (`IndentationError`).
 
 ## Opdracht 3
 
-**a.** De regels `print("3")`, `print("2")`, `print("1")` en `print("Start!")` staan er twee keer: regel 2 tot en met 5 en regel 7 tot en met 10.
+**a.** (T1) De regels `print("3")`, `print("2")`, `print("1")` en `print("Start!")` staan er twee keer: regel 2 tot en met 5 en regel 7 tot en met 10.
 
-**b.**
+**b.** (T1)
 
 ```python
 def aftellen():
@@ -98,9 +98,9 @@ aftellen()
 
 Negen regels code (de lege regel niet meegeteld), tegen tien eerst. De winst zit nu nog niet in de lengte, maar in vraag c.
 
-**c.** Twee regels: `print("Ronde 3")` en `aftellen()`. Zonder functie waren het er vijf.
+**c.** (T2) Twee regels: `print("Ronde 3")` en `aftellen()`. Zonder functie waren het er vijf.
 
-**d.** Met een `while`:
+**d.** (I) Met een `while`:
 
 ```python
 def aftellen():
@@ -115,17 +115,17 @@ Of met `for i in range(3, 0, -1): print(i)`, als de leerling `range` met drie ge
 
 ## Opdracht 4
 
-**a.** Er gebeurt niets, ook geen foutmelding. `groet` zonder haakjes is alleen de naam, geen aanroep. Verbetering: `groet()`.
+**a.** (T2) Er gebeurt niets, ook geen foutmelding. `groet` zonder haakjes is alleen de naam, geen aanroep. Verbetering: `groet()`.
 
-**b.** `NameError: name 'groet' is not defined`. Python leest van boven naar beneden en kent de naam op regel 1 nog niet. Verbetering: de definitie boven de aanroep zetten.
+**b.** (T2) `NameError: name 'groet' is not defined`. Python leest van boven naar beneden en kent de naam op regel 1 nog niet. Verbetering: de definitie boven de aanroep zetten.
 
-**c.** `IndentationError: expected an indented block after function definition on line 1`. Het programma start niet. Het blok van de functie moet ingesprongen staan. Verbetering: vier spaties voor `print("Hoi")`.
+**c.** (T2) `IndentationError: expected an indented block after function definition on line 1`. Het programma start niet. Het blok van de functie moet ingesprongen staan. Verbetering: vier spaties voor `print("Hoi")`.
 
-**d.** Er gebeurt niets. De functie is gedefinieerd, maar wordt nergens aangeroepen. Verbetering: onderaan, tegen de kantlijn, `groet()` toevoegen.
+**d.** (T2) Er gebeurt niets. De functie is gedefinieerd, maar wordt nergens aangeroepen. Verbetering: onderaan, tegen de kantlijn, `groet()` toevoegen.
 
 ## Opdracht 5
 
-**a.**
+**a.** (T1)
 
 ```text
 Start
@@ -135,15 +135,15 @@ MENU
 Einde
 ```
 
-**b.** 1, 4, 9, 10, 5, 2, 6, 7, 2, 11.
+**b.** (T1) 1, 4, 9, 10, 5, 2, 6, 7, 2, 11.
 
-**c.** De eerste keer bij regel 10 (de aanroep van `kop`) en bij regel 5 (de eerste aanroep van `lijn`). De tweede keer bij regel 10 en regel 7. Python gaat steeds terug naar de bladwijzer die hij het laatst heeft gelegd.
+**c.** (I) De eerste keer bij regel 10 (de aanroep van `kop`) en bij regel 5 (de eerste aanroep van `lijn`). De tweede keer bij regel 10 en regel 7. Python gaat steeds terug naar de bladwijzer die hij het laatst heeft gelegd.
 
-**d.** Ja, het werkt en de uitvoer is gelijk. Bij een definitie onthoudt Python alleen de naam en het blok. Hij voert het blok niet uit, dus hij merkt dan nog niet dat er `lijn()` in staat. Pas bij de aanroep op regel 10 voert hij het blok van `kop` uit, en dan kent hij `lijn` al. Het gaat alleen mis als de aanroep `kop()` boven een van de twee definities staat.
+**d.** (I) Ja, het werkt en de uitvoer is gelijk. Bij een definitie onthoudt Python alleen de naam en het blok. Hij voert het blok niet uit, dus hij merkt dan nog niet dat er `lijn()` in staat. Pas bij de aanroep op regel 10 voert hij het blok van `kop` uit, en dan kent hij `lijn` al. Het gaat alleen mis als de aanroep `kop()` boven een van de twee definities staat.
 
 ## Opdracht 6
 
-Eigen werk. Let op bij het nakijken:
+(T2) Eigen werk. Let op bij het nakijken:
 
 - het refrein staat één keer in het programma, in een functie met een naam die zegt wat het is;
 - de definitie staat bovenaan, de coupletten en de aanroepen staan eronder;
@@ -151,7 +151,7 @@ Eigen werk. Let op bij het nakijken:
 
 ## Opdracht 7
 
-**a.**
+**a.** (T1)
 
 ```python
 import random
@@ -165,14 +165,14 @@ gooi()
 gooi()
 ```
 
-**b.**
+**b.** (T2)
 
 ```python
 for i in range(10):
     gooi()
 ```
 
-**c.**
+**c.** (T2)
 
 ```python
 def gooi():
@@ -186,7 +186,7 @@ Op één plek: in de functie, met twee regels erbij. Alle tien de worpen doen me
 
 ## Exit-ticket
 
-1. Een goed antwoord:
+1. (T1) Een goed antwoord:
 
    ```python
    def hoera():
@@ -196,9 +196,9 @@ Op één plek: in de functie, met twee regels erbij. Alle tien de worpen doen me
    hoera()
    ```
 
-   Let op de dubbele punt, het inspringen en de haakjes bij de twee aanroepen.
+   Let op de dubbele punt, het inspringen en de haakjes bij de twee aanroepen. Veelgemaakte fouten: `hoera` zonder haakjes bij de aanroep (er gebeurt niets), de dubbele punt vergeten (`SyntaxError`), het blok niet laten inspringen (`IndentationError`) en de aanroep vergeten (er komt niets op het scherm).
 
-2. De uitvoer is:
+2. (T1) De uitvoer is:
 
    ```text
    2
@@ -208,4 +208,4 @@ Op één plek: in de functie, met twee regels erbij. Alle tien de worpen doen me
 
    Wie `1 2 1 3` schrijft, voert het blok uit bij de definitie. Wie `1 2 3` schrijft, leest van boven naar beneden zonder op de aanroep te letten.
 
-3. Goed is elk antwoord met een van deze twee: je hoeft iets maar op één plek te veranderen (minder kans op fouten), of het programma wordt korter en leesbaarder doordat het blok een naam heeft.
+3. (R) Goed is elk antwoord met een van deze twee: je hoeft iets maar op één plek te veranderen (minder kans op fouten), of het programma wordt korter en leesbaarder doordat het blok een naam heeft. Veelgemaakte fout: "dan is het programma sneller" (de computer is niet sneller, de maker is dat) en "dan hoef je minder te typen" zonder te noemen waarom dat helpt.

@@ -43,6 +43,7 @@ clicks: 1
 <!--
 VOORKENNIS (0:02 tot 0:04). Ophalen uit F1.2. Iedereen schrijft, tegelijk omhoog.
 A is goed (regel 1). B past bij terug kunnen. C past bij pictogrammen die je moet onthouden. D komt nadat iets fout ging.
+Tweede vraag, mondeling, uit F1.1: "Regel 1 zegt: laat zien wat er gebeurt. Welke van de drie vragen van een gebruiker beantwoordt dat?" ("Wat gebeurt er nu?"). Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 Brug: "Regel 1 hebben we in F1.3 gebruikt om te beoordelen. Vandaag zie je waarom regel 1 werkt: het scherm vertelt de gebruiker hoe iets werkt."
 -->
 
@@ -64,7 +65,7 @@ Verwacht: de meesten kiezen B of C. Zeg: "Houd je letter vast."
 
 ---
 
-# Zeg aan je buurman: waarom dacht je dat?
+# Zeg aan je buur: waarom dacht je dat?
 
 <Timer :minuten="1" />
 
@@ -88,6 +89,7 @@ Klik 0: lege grafiek. "Kamer 12 graden, je wilt 20."
 Klik 1: de stippellijn: wat jullie verwachtten bij 30: sneller. Wie koos B of C, zijn lijn staat hier.
 Klik 2: de echte lijn bij instelling 20: 4 graden per uur, na 2 uur 20 graden.
 Klik 3: de echte lijn bij instelling 30. Dezelfde lijn tot 20 graden. "Wie dacht dat dit sneller ging?" De goede letter van slide 4 is D.
+De klas let op waar de lijnen bij 20 en 30 samenvallen; een leerling (naamstokje) verklaart waarom de ketel bij 30 niet sneller gaat.
 Klik 4: de cirkel: na 2 uur zijn ze gelijk. Daarna blijft de ketel bij 30 doorgaan en wordt de kamer te heet.
 Ik zeg hardop: "Moderne ketels en slimme thermostaten kunnen het anders doen. Deze gewone aan-uit-thermostaat niet." nakijken: dit voor het type thermostaat van de school of van thuis.
 -->
@@ -112,15 +114,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen wat een mentaal model is
-- Aanwijzen waar model en werkelijkheid botsen
-- Een interface verbeteren zodat het model klopt
+- Mentaal model uitleggen, met een voorbeeld
+- In drie dozen aanwijzen waar het botst
+- Een verbetering van het scherm voorstellen
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). De doelen komen na de ontdekking, want de ontdekking was doel 1 in het klein.
-Waarom dit ertoe doet: gebruikers maken fouten die op het eerste gezicht dom lijken, maar logisch zijn voor hun model. Wie dat ziet, ontwerpt een scherm dat het model bijstuurt in plaats van de gebruiker de schuld te geven.
+Per doel staan het werkwoord en het criterium op de slide. Waarom dit ertoe doet: gebruikers maken fouten die op het eerste gezicht dom lijken, maar logisch zijn voor hun model. Wie dat ziet, ontwerpt een scherm dat het model bijstuurt in plaats van de gebruiker de schuld te geven.
 Wat er bewust niet bij komt: de geschiedenis van het begrip, onderzoek met echte testers, en het verschil tussen een metafoor en een model.
 -->
 
@@ -136,7 +138,7 @@ clicks: 2
 UITLEG stap 1 (0:13 tot 0:17). Eén nieuw idee: twee modellen kunnen alles verklaren wat je al zag, en toch iets anders voorspellen.
 Klik 0 (de eerste rij is al zichtbaar): "Je zet hoger en de ketel gaat aan. Past dat bij het kraanmodel? Ja. Bij het aan-uit-model? Ook ja."
 Klik 1: "De kamer wordt warmer. Beide modellen kloppen weer."
-Dan stop ik: "Welke waarneming laat zien welk model fout is? Schrijf op." Dit is CONTROLE 1 op de volgende slide, maar ik laat ze eerst denken.
+De klas voorspelt en let op welke rij de twee modellen uit elkaar haalt; een leerling verklaart het na controle 1. Dan stop ik: "Welke waarneming laat zien welk model fout is? Schrijf op." Dit is CONTROLE 1 op de volgende slide, maar ik laat ze eerst denken.
 Klik 2: de derde rij: pas bij het meten van de snelheid verschillen de modellen. Dat doet bijna niemand. Zo kan een fout model jaren blijven leven.
 Hardop: "Het fout model werd elke keer bevestigd. Daarom voelde het goed."
 -->
@@ -147,7 +149,7 @@ clicks: 1
 
 # Welke waarneming ontmaskert het foute model?
 
-<Keuze :opties="['Je zet hoger en de ketel gaat aan', 'De kamer wordt warmer', 'Je meet hoe snel het gaat bij 30 en bij 20', 'Je vraagt wat je buurman denkt']" :goed="2" />
+<Keuze :opties="['Je zet hoger en de ketel gaat aan', 'De kamer wordt warmer', 'Je meet hoe snel het gaat bij 30 en bij 20', 'Je vraagt wat je buur denkt']" :goed="2" />
 
 <!--
 CONTROLE 1 (0:17 tot 0:18). Wisbordjes, tegelijk omhoog. Controleert doel 1.
@@ -176,7 +178,7 @@ Klik 0: "Links het ontwerpmodel: hoe het echt werkt. Dat weet de ontwerper."
 Klik 1: "In het midden de interface: wat de gebruiker ziet en kan doen. Dat is alles wat de gebruiker van het ontwerpmodel te zien krijgt."
 Klik 2: "Rechts het mentale model: wat de gebruiker denkt. De gebruiker bouwt het uit wat hij ziet, en uit wat hij van andere dingen kent: een kraan, een gaspedaal."
 Klik 3: "De fout zit hier: links en rechts verschillen. Dat is niet dom van de gebruiker. De knop lijkt een kraan."
-Klik 4 bewaren voor de volgende slide, maar de klas mag ook voorspellen: "Wat zou jij op de knop zetten?" Dan klik ik en laat hij het antwoord zien.
+Klik 4 bewaren voor de volgende slide, maar de klas mag ook voorspellen: "Wat zou jij op de knop zetten?" Dan klik ik en laat hij het antwoord zien. De klas let op wat er op het scherm verandert, en een leerling verklaart waarom dat het model bijstuurt.
 Bewust niet: wie de schuld heeft, de woorden "systeembeeld" en "gebruikersmodel" van Norman (die staan in Materiaal).
 -->
 
@@ -204,7 +206,7 @@ build: words
 
 <!--
 UITLEG stap 3 (0:23 tot 0:25). Eén nieuw idee: de interface is het enige wat de ontwerper aan de gebruiker kan laten zien, dus daarmee stuur je het model.
-"De ontwerper staat niet naast de gebruiker. Alleen de interface praat." Vraag: "Wat deed de nieuwe knop op slide 11 klik 4?" Een lampje met aan of uit, en de temperaturen. De toestand wordt zichtbaar. Dat is regel 1 van F1.2.
+"De ontwerper staat niet naast de gebruiker. Alleen de interface praat." Vraag: "Wat deed de nieuwe knop op slide 11 klik 4?" Een lampje met aan of uit, en de temperaturen. De toestand wordt zichtbaar. Verbinding: dat is regel 1 van F1.2.
 Welke twee dingen kun je altijd tonen? De toestand (wat is het nu) en het antwoord op een handeling (wat deed mijn tik).
 Bewust niet: een heel ontwerp maken (O3.1); we verbeteren één ding op een scherm.
 -->
@@ -231,6 +233,7 @@ Klik 1: "Nu de interface: wat ziet Sam? Het icoon beweegt mee. Hoe klein is het 
 Klik 2: "Het mentale model van Sam: slepen is verplaatsen. Waar komt dat vandaan? Van een map naar een andere map verplaatst slepen wel. Dus zijn model klopt bijna altijd."
 Klik 3: "De botsing: Sam slepen naar de stick, het bestand staat nog op de laptop. Sam denkt: het is mislukt, of: ik heb twee exemplaren, dus wat nu?"
 Klik 4: "Mijn verbetering: de interface vertelt het ontwerpmodel. Tijdens slepen: Kopiëren naar stick. Daarna: origineel staat nog op je laptop. Ik laat de gebruiker niet iets onthouden."
+Verbinding: de drie dozen van slide 11, nu met een nieuw voorbeeld. De klas voorspelt bij elke klik "wat denkt Sam?" en let op wat het scherm laat zien; een leerling (naamstokje) verklaart de botsing na klik 3.
 Controle: "Wie ziet de drie delen: mijn model, hoe het echt werkt, wat het scherm laat zien?"
 -->
 
@@ -274,15 +277,23 @@ Minder dan 80% goed: nog een voorbeeld op het bord (de knop van het voetgangersl
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Basis: opdracht 1a, 1b en 2
-- Verdieping: opdracht 1c, 3 en 2
-- Klaar? Opdracht 5
+- Basis: opdracht 1a, 1b, 2
+- Verdieping: opdracht 1c, 3, 2
+- Alleen. Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 5. Ik haal het werkblad op.
+
+</div>
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:33 tot 0:45). Alleen starten als controle 2 en 3 goed gingen en minstens de helft van de zinnen bij controle 4 goed was.
-Geen computer nodig. Ik loop eerst langs de leerlingen die bij een wisbordje twijfelden.
+ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 2 en 3 goed gingen en minstens de helft van de zinnen bij controle 4 goed was.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik haal het werkblad op; wat niet af is, is huiswerk) en klaar (opdracht 5).
+Geen computer nodig. Ik loop eerst langs de leerlingen die bij een wisbordje twijfelden. Wie bij controle 2, 3 of 4 fout had, werkt eerst met mij aan opdracht 1a. Daarna vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Wat niet af is, is huiswerk: ongeveer 10 minuten voor de basisroute, 15 voor de verdieping (opdracht 4 met thermostaat.py, computer nodig).
 -->
 
@@ -299,7 +310,7 @@ EXIT-TICKET (0:45 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. E
 Antwoord 1: het plaatje in je hoofd van hoe iets werkt, waarmee je voorspelt; voorbeeld de thermostaat als kraan. Doel 1.
 Antwoord 2: Noor denkt dat alleen wie de link van haar krijgt het kan lezen. Het ontwerpmodel: iedereen met de link kan lezen, ook als iemand de link doorstuurt. Doel 2.
 Antwoord 3: een zichtbare tekst of pictogram bij het delen: "iedereen met de link kan dit lezen, ook als de link wordt doorgestuurd". Niet: "een andere kleur". Doel 3.
-Ik sorteer de briefjes na de les op vraag 2: dat bepaalt of ik de drie dozen nog eens op het bord zet.
+Na de les noteer ik per antwoord het percentage goed en fout. Beschrijft een kwart of meer bij vraag 2 alleen het gedrag, dan zet ik de drie dozen nog eens op het bord bij het teruggeven van de briefjes.
 -->
 
 ---

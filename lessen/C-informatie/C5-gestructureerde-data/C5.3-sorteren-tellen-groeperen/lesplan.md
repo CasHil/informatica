@@ -16,13 +16,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. rijen sorteren met `ORDER BY` (oplopend en aflopend) en voorspellen in welke volgorde ze komen;
-2. rijen tellen met `COUNT(*)`, ook na een `WHERE`, en zeggen dat het resultaat één rij met één getal is;
-3. per groep tellen met `GROUP BY` en uitleggen waarom er één resultaatrij per groep is.
+1. rijen **sorteren** met `ORDER BY` (oplopend en aflopend) en voorspellen in welke volgorde ze komen (toepassen). Je laat het zien door de zoekopdracht te schrijven en de bovenste rij te noemen;
+2. rijen **tellen** met `COUNT(*)`, ook na een `WHERE`, en zeggen dat het resultaat één rij met één getal is (toepassen). Je laat het zien door het getal en het aantal rijen van het resultaat op te schrijven;
+3. per groep **tellen** met `GROUP BY` en voorspellen hoeveel resultaatrijen dat geeft (toepassen). Je laat het zien door te zeggen hoeveel resultaatrijen er komen en wat erin staat.
 
 Waarom dit ertoe doet: bijna elke vraag in een bedrijf of op een website is een "hoeveel"-vraag: hoeveel bestellingen, hoeveel bezoekers, welk product het meest. Zonder sorteren en tellen moet je zelf een lijst van duizenden rijen doorlezen. Met `GROUP BY` krijg je het antwoord per groep in één keer. Dat is de eindterm C5: een informatiebehoefte vertalen in een zoekopdracht.
 
-De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de leerlingen tellen eerst zelf hoeveel cijfers elk vak heeft, ontdekken dat je het best eerst bij elkaar zet wat gelijk is en dan per hoop telt, en zien daarna dat de database dat kan. Daarna krijgt het een naam.
+De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de leerlingen tellen eerst zelf hoeveel cijfers elk vak heeft, ontdekken dat je het best eerst bij elkaar zet wat gelijk is en dan per hoop telt, en zien daarna dat de database dat kan. Daarna krijgt het een naam. De slide toont per doel het werkwoord en het criterium.
 
 **Aanname:** C5.2 is de vorige les: de klas kan een vraag over één tabel vertalen in `SELECT`, `FROM`, `WHERE` met vergelijken en `AND`, en kent `vraag.py` of een browsertool. De tabellen staan op het werkblad, zodat de les ook zonder computer kan. In deze les staat alles per `vak_id` of `leerling_id`: de namen erbij zoeken kan alleen met `JOIN` en dat is C5.4. `HAVING`, `DISTINCT`, `LIMIT` en `COUNT(kolom)` komen niet voor; `AVG`, `MAX` en `MIN` alleen in de vwo-route. D1.16 (dictionary) is nodig voor opdracht 7: tellen met een dictionary wordt daar geoefend, een lus met `if` in D1.14. Over C4 neem ik niets aan.
 
@@ -46,6 +46,8 @@ Woorden in deze les: **ORDER BY** (sorteren), **ASC** en **DESC** (oplopend en a
 
 Tijden: 3 + 7 + 1 + 5 + 3 + 5 + 5 + 3 + 3 + 11 + 4 = 50 minuten.
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 13: 5 minuten. De uitleg van stap 1 tot en met 3 (slide 7 tot en met 12) duurt 13 minuten, maar wordt drie keer onderbroken door een controlemoment.
+
 Loopt de les uit: laat slide 10 (controle 2) vallen en vraag COUNT mondeling; laat klik 5 op slide 13 (de variant met `WHERE`) vallen; kort het zelfstandig werken in tot 7 minuten (alleen opdracht 3 en 4a); de rest wordt huiswerk. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
@@ -55,6 +57,8 @@ Loopt de les uit: laat slide 10 (controle 2) vallen en vraag COUNT mondeling; la
 - Goed antwoord: A (17 en 24).
 - Wie B kiest, leest alleen de eerste voorwaarde (alle cijfers van leerling 7).
 - Wie C of D kiest, mist één rij: de leerling kijkt de tabel niet helemaal door.
+
+Tweede vraag, mondeling, een traceervraag uit D1.16 (een eerdere unit): "`d = {"Sam": 2}`. Wat is `"Noor" in d`, en wat doe je om Noor toe te voegen met de waarde 1?" Eerst `False`, dan `d["Noor"] = 1`. Dat heb ik straks nodig bij opdracht 7 (tellen met een dictionary). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Zegt iemand `True`, dan loop ik de dictionary sleutel voor sleutel na en noem ik de waarden hardop.
 
 Daarna zeg ik: "Je kreeg rijen terug. Vandaag laten we de database sorteren en tellen."
 
@@ -68,6 +72,10 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 1 | 7 | `ORDER BY` sorteert op een kolom, `DESC` draait om | Sorteren op twee kolommen (vwo), `LIMIT` |
 | 2 | 9 | `COUNT(*)` vervangt de rijen door één getal; `AS` geeft een naam | `AVG`, `MAX`, `MIN` (vwo), `COUNT(kolom)`, `DISTINCT` |
 | 3 | 11 | `GROUP BY` maakt één groep per waarde en telt per groep | `HAVING`, groeperen op twee kolommen |
+
+**Verbinding:** op slide 11 en 13 koppel ik `GROUP BY` en `COUNT(*)` aan de gekleurde hopen van de ontdekking (slide 4): `GROUP BY` is het bij elkaar zetten, `COUNT(*)` het tellen per hoop (van weergave naar weergave). Op slide 13 zeg ik dat hardop: "Zie je de kleuren van de hopen van daarnet?"
+
+**Demo's (slide 4, 7, 9 en 11).** De klas voorspelt eerst en let dan op wat verschuift of verandert: welke rijen bij elkaar komen (slide 4), wie bovenaan staat (slide 7), hoeveel rijen het resultaat heeft (slide 9) en de kleuren per groep (slide 11). Een leerling verklaart telkens wat er gebeurt.
 
 **Ontdekken (slide 3, 4 en 5, 7 minuten).**
 
@@ -89,11 +97,13 @@ Ik zeg tot slide 6 niets over "ORDER BY", "COUNT" of "GROUP BY". Vragen die help
 | 4 | "De meeste bovenaan: ORDER BY aantal DESC. Ik mag sorteren op de naam die ik net met AS gaf." |
 | 5 | "Stel dat ik alleen de cijfers na 31 oktober wil tellen. Die eis kiest rijen, dus WHERE datum > '2026-10-31'. WHERE staat vóór GROUP BY: eerst de rijen kiezen, dan groeperen." |
 
+Ik loop de zoekopdracht regel voor regel na en noem de waarden hardop: bij `GROUP BY vak_id` zeg ik "drie groepen: vak 1, 2 en 3", bij `COUNT(*)` "10, 6 en 8". Haken leerlingen af, dan ga ik terug naar de gekleurde hopen van slide 4.
+
 Daarna zeg ik de volgorde van de delen: `SELECT`, `FROM`, `WHERE`, `GROUP BY`, `ORDER BY`. En: "Ik schrijf SELECT eerst op, maar de computer doet het laatst: eerst FROM, dan WHERE, dan GROUP BY, dan SELECT, dan ORDER BY." Controlevraag aan de klas: "Waarom verdwijnt vak 2 bij klik 5?" Antwoord: vak 2 heeft geen cijfers na 31 oktober, dus geen rijen die de `WHERE` doorlaat en dus geen groep.
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna werkt de klas zelfstandig.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -117,19 +127,30 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 16, 11 minuten.** Alleen starten als moment 3 en 4 goed gingen. Anders eerst "de cijfers van vak 3, het hoogste bovenaan" klassikaal en het zelfstandig werken inkorten. Ik zeg: "Zet je computer nu aan en open vraag.py. Begin ondertussen met opdracht 3 op papier." Opstarten kost zo'n drie minuten; dat gebeurt dus naast opdracht 3.
+**Slide 16, 11 minuten.** Begin pas als moment 3 en 4 goed gingen. Gingen ze niet goed, doe dan eerst "de cijfers van vak 3, het hoogste bovenaan" klassikaal en kort het zelfstandig werken in. Ik zeg: "Zet je computer nu aan en open vraag.py. Begin ondertussen met opdracht 3 op papier." Opstarten kost zo'n drie minuten; dat gebeurt dus naast opdracht 3.
 
-| Opdracht | Inhoud | Minuten | Havo | Vwo |
-| --- | --- | --- | --- | --- |
-| 3 | Vier zoekopdrachten schrijven en voorspellen (papier, computer start ondertussen) | 5 | in de les | in de les |
-| 4 | Ze uitvoeren en vergelijken, twee fouten maken | 4 | in de les | in de les |
-| 5a, 5b | Onvoldoendes per vak, aantal cijfers van 8 of hoger | 2 | in de les | extra |
-| 5c, 5d | Onvoldoendes per leerling, cijfers van leerling 3 gesorteerd | 5 | huiswerk | extra |
-| 6a, 6b | Sorteren op twee kolommen, gemiddelde per vak | 2 | niet | in de les |
-| 6c, 6d | `GROUP BY` met een willekeurige kolom, `WHERE` tegenover `GROUP BY` | 6 | niet | huiswerk |
-| 7 | Dezelfde telling als dictionary in Python (D1.16) | 10 | huiswerk | huiswerk |
+De instructie telt mee in de elf minuten en staat ook op de slide:
+
+- Wat: opdracht 3 en 4 voor iedereen, daarna havo 5a en 5b of vwo 6a en 6b.
+- Hoe: alleen; opdracht 3 op papier, opdracht 4 op de computer. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: elf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 7.
+
+| Opdracht | Soort | Inhoud | Minuten | Havo | Vwo |
+| --- | --- | --- | --- | --- | --- |
+| 3 | vastzetting | Vier zoekopdrachten schrijven en voorspellen (papier, computer start ondertussen) | 5 | in de les | in de les |
+| 4 | vastzetting | Ze uitvoeren en vergelijken, twee fouten maken | 4 | in de les | in de les |
+| 5a, 5b | vastzetting | Onvoldoendes per vak, aantal cijfers van 8 of hoger | 2 | in de les | extra |
+| 5c, 5d | verdieping | Onvoldoendes per leerling, cijfers van leerling 3 gesorteerd | 5 | huiswerk | extra |
+| 6a, 6b | verdieping | Sorteren op twee kolommen, gemiddelde per vak | 2 | niet | in de les |
+| 6c, 6d | verdieping | `GROUP BY` met een willekeurige kolom, `WHERE` tegenover `GROUP BY` | 6 | niet | huiswerk |
+| 7 | synthese | Dezelfde telling als dictionary in Python (D1.16) | 10 | huiswerk | huiswerk |
 
 Havo: opdracht 3, 4, 5a en 5b zijn samen 11 minuten. Vwo: opdracht 3, 4, 6a en 6b zijn samen 11 minuten. Heb je geen computer in de les, doe dan opdracht 4 klassikaal op het scherm en laat de leerlingen de uitvoer overnemen.
+
+Wie bij moment 3 of 4 onder de balk bleef, werkt de eerste minuten met mij aan opdracht 3a, de makkelijkste, en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer. Feedbackvraag op aanpakniveau: "Hoe controleer je dat je telling klopt?" Bij opdracht 3 vraag ik daarnaast "Wat is je volgende stap?".
 
 **Huiswerk:** havo ongeveer 15 minuten (opdracht 5c, 5d en 7a), vwo ongeveer 20 minuten (opdracht 6c, 6d en 7a, 7b).
 
@@ -143,7 +164,7 @@ Havo: opdracht 3, 4, 5a en 5b zijn samen 11 minuten. Vwo: opdracht 3, 4, 6a en 6
 
 Plus: "Wat snap je nog niet helemaal?"
 
-Na de les sorteer ik de briefjes op vraag 3. Bij veel foute antwoorden begin ik C5.4 met één groepeer-vraag samen. Slide 18 is de vooruitblik: je telde cijfers per `vak_id`, maar je wilt de naam van het vak. Die staat in een andere tabel; tabellen koppelen is C5.4.
+Na de les noteer ik per vraag het percentage. Vraag 1: goed … %, fout … %. Vraag 2: goed … %, fout … %. Vraag 3: 3 rijen … %, 8 … %, anders … %. Is minder dan 80% goed bij vraag 3, dan laat ik aan het begin van C5.4 eerst één groepeer-vraag samen oplossen, voordat ik verder ga. Is minder dan 80% goed bij vraag 1, dan laat ik slide 9 nog eens zien. Slide 18 is de vooruitblik: je telde cijfers per `vak_id`, maar je wilt de naam van het vak. Die staat in een andere tabel; tabellen koppelen is C5.4.
 
 ## Differentiatie havo/vwo
 
@@ -154,23 +175,29 @@ Na de les sorteer ik de briefjes op vraag 3. Bij veel foute antwoorden begin ik 
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| `COUNT(*)` geeft alle rijen, met een getal erbij | Moment 2, antwoord A | Slide 9: het resultaat is één rij met één getal |
-| `GROUP BY` laat alle rijen staan | Moment 3, antwoord A | Slide 11 klik 3: 24 rijen worden 3 |
-| Sorteren is aflopend als je niets zegt | Moment 1, antwoord A | Slide 7: de standaard is oplopend; `DESC` draait om |
-| Elke leerling of elk vak komt in het resultaat van `GROUP BY` voor | Zegt "8" bij opdracht 3d | Een groep bestaat alleen als er rijen zijn: Fenna heeft geen cijfers, vak 4 ook niet |
-| `WHERE` kan ook na `GROUP BY` | `near "WHERE": syntax error` bij opdracht 4b | De volgorde ligt vast: eerst rijen kiezen, dan groeperen. Filteren op de telling (`HAVING`) staat niet in deze les |
-| Een extra kolom in `SELECT` is gratis | Opdracht 4b, zonder `GROUP BY` | De database toont een willekeurige waarde uit de groep; dat getal betekent niets. Andere databases geven een foutmelding |
-| Gelijke waarden staan altijd in dezelfde volgorde | Slide 7 klik 3 | Alleen een tweede kolom in `ORDER BY` legt de volgorde vast |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Sorteren | `ORDER BY` | De rijen van het resultaat in een volgorde zetten | `ORDER BY voornaam DESC` | `WHERE`, dat rijen weglaat |
+| Tellen | `COUNT(*)` | Het aantal rijen als één getal teruggeven | `SELECT COUNT(*) FROM cijfers`: één rij met 24 | De rijen zelf teruggeven |
+| Groep | groep | Alle rijen met dezelfde waarde in de kolom van `GROUP BY` (in de ontdekking zeg ik "hoop") | De 10 cijfers van vak 1 | Eén losse rij |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| `COUNT(*)` geeft alle rijen, met een getal erbij | Moment 2, antwoord A | Bij slide 9 eerst laten voorspellen hoeveel rijen het resultaat heeft | Slide 9: het resultaat is één rij met één getal | Hypothese |
+| `GROUP BY` laat alle rijen staan | Moment 3, antwoord A | Bij slide 11 eerst voorspellen hoeveel rijen er komen | Slide 11 klik 3: 24 rijen worden 3 | Hypothese |
+| Sorteren is aflopend als je niets zegt | Moment 1, antwoord A | Bij slide 7 eerst voorspellen wie bovenaan staat | Slide 7: de standaard is oplopend; `DESC` draait om | Hypothese |
+| Elke leerling of elk vak komt in het resultaat van `GROUP BY` voor | Zegt "8" bij opdracht 3d | Bij de ontdekking vragen "Waar is vak 4?" (slide 4) | Een groep bestaat alleen als er rijen zijn: Fenna heeft geen cijfers, vak 4 ook niet | Hypothese |
+| `WHERE` kan ook na `GROUP BY` | `near "WHERE": syntax error` bij opdracht 4b | De volgorde van de delen hardop zeggen (slide 13) | De volgorde ligt vast: eerst rijen kiezen, dan groeperen. Filteren op de telling (`HAVING`) staat niet in deze les | Hypothese |
+| Een extra kolom in `SELECT` is gratis | Opdracht 4b, zonder `GROUP BY` | Bij slide 11 zeggen: alles in `SELECT` is de groep of een telling | De database toont een willekeurige waarde uit de groep; dat getal betekent niets. Andere databases geven een foutmelding | Hypothese |
+| Gelijke waarden staan altijd in dezelfde volgorde | Slide 7 klik 3 | Bij slide 7 klik 3 eerst voorspellen wie van de vier bovenaan staat | Alleen een tweede kolom in `ORDER BY` legt de volgorde vast | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- C5.3` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, met de drie tabellen erop, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, briefjes voor het exit-ticket. De les zelf heeft geen computer nodig; het zelfstandig werken wel (of het scherm van de docent, als terugvaloptie).
+- Wisbordjes en stiften (controle van begrip bij doel 1, 2 en 3), briefjes voor het exit-ticket. De les zelf heeft geen computer nodig; het zelfstandig werken wel (of het scherm van de docent, als terugvaloptie).
 - `schooldb.sql`: dezelfde schooldatabase als in C5.1 en C5.2 (SQLite): `leerlingen` (8 rijen), `vakken` (4 rijen) en `cijfers` (24 rijen). Alle namen en cijfers zijn verzonnen.
-- `vraag.py`: het programma uit C5.2 met alleen Python (ingebouwde `sqlite3`). Zet het in dezelfde map als `schooldb.sql`, start het (bijvoorbeeld in Thonny) en typ een zoekopdracht achter `sql>`. `python3 vraag.py "SELECT COUNT(*) FROM cijfers"` geeft één vraag. Het vraagt Python 3.8 of nieuwer.
+- `vraag.py` (dient doel 1 tot en met 3: voorspellen en controleren): het programma uit C5.2 met alleen Python (ingebouwde `sqlite3`). Zet het in dezelfde map als `schooldb.sql`, start het (bijvoorbeeld in Thonny) en typ een zoekopdracht achter `sql>`. `python3 vraag.py "SELECT COUNT(*) FROM cijfers"` geeft één vraag. Het vraagt Python 3.8 of nieuwer.
 - Als alternatief kan een gratis hulpmiddel in de browser dienen, zoals sqliteonline.com of de SQLite-modus van DB Fiddle, of de gratis app DB Browser for SQLite: importeer of plak `schooldb.sql` en typ de zoekopdrachten. Nakijken: beschikbaarheid en bediening op de schoolcomputers; niets in deze les hangt van één hulpmiddel af.
 - `schooldata.py` (voor opdracht 7: leest een tabel als lijst van dictionaries) staat naast `schooldb.sql`; `schooldata.ts` is alleen voor de slides.
 - De slides gebruiken het onderdeel `TabelSpoor` (in `components/`): één klik per stap, rijen schuiven bij sorteren, kleuren bij groeperen; het beeld hangt alleen af van het kliknummer. De cijfertabel op de slides toont drie van de vijf kolommen.

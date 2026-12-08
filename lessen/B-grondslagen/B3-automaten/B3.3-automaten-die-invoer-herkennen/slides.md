@@ -30,6 +30,7 @@ clicks: 1
 VOORKENNIS (0:00 tot 0:03). Ophalen uit B3.2: elke toestand heeft per symbool precies één overgang.
 3 keer 2 is 6. Wie 5 kiest, telt de pijlen in een tekening in plaats van de overgangen. Wie 9 kiest, vermenigvuldigt toestanden met toestanden.
 Vraag erbij: "Wat gebeurt er als een overgang ontbreekt?" De automaat zit vast.
+Tweede vraag, mondeling, uit D1.4: "Wat is 7 % 2?" Eén, de rest. Ik wacht minstens drie seconden en kies een leerling met een naamstokje; een tweede leerling herhaalt het antwoord.
 -->
 
 ---
@@ -63,6 +64,7 @@ De klas noemt woorden, ik tik ze met de knoppen a en b in. Ik leg niets uit.
 Handige reeks: ab (nee), aa (ja), b (ja), a (nee), aba (ja), baab (ja), bbb (ja).
 Na vier of vijf woorden: "Wie weet de regel?" Laat ze eerst voorspellen met slide 4. Regel: het aantal a's is even.
 Het plaatje komt pas op slide 5. De knoppen werken niet met klikken.
+De klas voorspelt bij elk woord ja of nee. Ik zeg dat ze letten op wat de ja-woorden gemeen hebben, en een leerling verklaart de regel.
 -->
 
 ---
@@ -102,6 +104,7 @@ clicks: 1
 NAAM GEVEN (0:11 tot 0:13). Eerst het plaatje zonder dubbele cirkel: twee toestanden, even en oneven (het geheugen uit B3.1: "even of oneven", niet "hoeveel").
 Vraag: "Welke toestand hoort bij ja?" De klas zegt even.
 Klik: die toestand krijgt een tweede ring. Dat is een eindtoestand. Een woord dat in een eindtoestand eindigt, krijgt ja.
+Verbinding: even en oneven is het geheugen uit B3.1 (niet hoeveel, alleen of het even is), getekend zoals in B3.2. Een leerling zegt waarom even bij ja hoort.
 Zeg het woord eindtoestand en laat de klas het herhalen. Zeg erbij: "De dubbele cirkel noem ik ook de ring." Dat woord gebruik ik de rest van de les. De namen accepteren en afwijzen komen op slide 7.
 -->
 
@@ -113,14 +116,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Beslissen of een automaat een woord accepteert
-- In woorden zeggen wat hij accepteert
-- Eindtoestanden kiezen voor een gegeven regel
+- Bepalen: de eindtoestand noemen, ja of nee
+- Beschrijven: de regel in één zin
+- Kiezen: de ringen bij een regel
 
 </Stagger>
 
 <!--
 DOELEN (0:13 tot 0:14). De doelen komen na het spel: de leerlingen hebben de geheime regel zelf gevonden.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria voor controle 1, 2 en 3.
 Waarom dit ertoe doet: een wachtwoordcontrole, een e-mailcheck en een zoekopdracht zeggen allemaal ja of nee over je invoer. Zo'n controle is vaak een automaat.
 -->
 
@@ -176,6 +180,7 @@ clicks: 5
 
 <!--
 VOORDOEN, hardop denken (0:17 tot 0:19). Nu een woord dat niet past. Eén klik per symbool; de klas zegt de toestand voordat ik klik (vanaf klik 2).
+De klas voorspelt de toestand, ik zeg dat ze letten op het moment dat het woord eindigt, en een leerling verklaart waarom het woord toch wordt afgewezen.
 b: even. a: oneven. a: even. b: even. a: oneven. "Het woord is op. Ik sta in oneven. Dat is geen eindtoestand. De automaat wijst het woord af."
 Benadruk: tussendoor was ik een paar keer in even; dat telt niet, alleen waar je eindigt.
 -->
@@ -232,6 +237,7 @@ clicks: 1
 
 <!--
 UITLEG stap 2 (0:21 tot 0:24). Eén nieuw idee: de eindtoestanden bepalen welke woorden je accepteert. Alle woorden die een automaat accepteert, vormen samen wat hij herkent.
+Eerst voorspelt de klas of baab nu wordt geaccepteerd; ik zeg dat ze letten op de ring die verhuist. Een leerling verklaart het verschil. Verbinding: dezelfde tekening, andere ring, andere woorden.
 Klik 0: baab is geaccepteerd (even is eindtoestand). Klik 1: de ring verhuist naar oneven; hetzelfde woord, nu afgewezen.
 Vraag: "Welke woorden accepteert hij nu?" Alle woorden met een oneven aantal a's.
 Het lege woord: geen enkel symbool, dus je blijft in de begintoestand. In de eerste versie wordt het geaccepteerd (even is eindtoestand), in de tweede niet. Dat is een geval dat leerlingen vaak vergeten.
@@ -314,16 +320,23 @@ Ga alleen verder met zelfstandig werken als dit goed gaat. Anders eerst opdracht
 
 # Nu jij: werk zelfstandig verder op het werkblad
 
-- Havo: opdracht 2, 3 en 4
-- Vwo: opdracht 3 en 5
-- Vond je opdracht 1 lastig? Maak die eerst af
+- Havo 2, 3, 4. Vwo 3, 5
+- Alleen. Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Lastig? Maak opdracht 1 af. Klaar? Opdracht 6.
+
+</div>
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Pas beginnen als controle 2 en 3 goed gingen.
-Ik loop rond en begin bij de leerlingen die bij de wisbordjes twijfelden. Geen computer nodig.
-Opdracht 2 en 4 zijn voor vwo huiswerk. Klaar? Opdracht 6.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Wie bij controle 2 of 3 onder de balk zat, werkt eerst met mij aan opdracht 1. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Geen computer nodig.
+Opdracht 2 en 4 zijn voor vwo huiswerk.
 -->
 
 ---
@@ -352,7 +365,7 @@ Opdracht 2 en 4 zijn voor vwo huiswerk. Klaar? Opdracht 6.
 <!--
 EXIT-TICKET (0:45 tot 0:50). Op een briefje met je naam; inleveren bij de deur.
 Antwoorden: 1 ja: start, start, b, bb, bb, bb, bb (a b b a a b): geaccepteerd (doel 1). 2 woorden waarin twee b's direct na elkaar staan (doel 2).
-3 zacht en fel (doel 3; uit niet). Ik sorteer de briefjes op vraag 3 en begin B3.4 met een voorbeeld.
+3 zacht en fel (doel 3; uit niet). Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 3, dan begin ik de volgende les met een nieuw voorbeeld op het bord: een regel, en de klas zet de ringen.
 -->
 
 ---

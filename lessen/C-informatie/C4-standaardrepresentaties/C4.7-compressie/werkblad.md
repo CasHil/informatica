@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Afspraak bij alle plaatjes: `#` is zwart, `.` is wit. Een rij wordt geschreven als stukken. Het eerste getal is altijd wit. Begint de rij met zwart, dan is het eerste getal 0.
 
 ## Opdracht 1: samen
@@ -104,9 +106,9 @@ def stukken(rij):
     return uit
 ```
 
-**a.** Voorspel en controleer: `stukken("........####............")` en `stukken("####....####....####....")`.
+**a.** (traceren) Voorspel en controleer: `stukken("........####............")` en `stukken("####....####....####....")`.
 
-**b.** Schrijf de functie `terug(lijst)` die van de stukken weer de rij maakt. Test met `terug(stukken(rij)) == rij`.
+**b.** (schrijven) Schrijf de functie `terug(lijst)` die van de stukken weer de rij maakt. Test met `terug(stukken(rij)) == rij`.
 
 ## Opdracht 7: kan alles kleiner? (vwo, huiswerk)
 

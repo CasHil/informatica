@@ -18,19 +18,19 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. een functie als argument doorgeven (`dubbel`, zonder haakjes) en uitleggen waarom dat kan: een functie is ook een waarde;
-2. van `map`, `filter` en `reduce` zeggen wat ze doen en de uitkomst voorspellen voor een korte lijst;
-3. een opdracht over een lijst oplossen met één regel `map`, `filter` of `reduce`.
+1. het verschil **uitleggen** tussen een functie doorgeven (`dubbel`, zonder haakjes) en zijn uitkomst (`dubbel(5)`) en waarom dat kan: een functie is ook een waarde (begrijpen). Je laat het zien door dat in één zin op te schrijven;
+2. de uitkomst van `map`, `filter` en `reduce` **voorspellen** voor een korte lijst (toepassen). Je laat het zien door de uitkomst op te schrijven;
+3. een opdracht over een lijst **oplossen** met één regel `map` of `filter` (toepassen). Je laat het zien door die regel te schrijven.
 
 Waarom dit ertoe doet: veel lussen die je schrijft, hebben hetzelfde skelet, en alleen de rekenstap verschilt. Als je die rekenstap kunt doorgeven, schrijf je het skelet maar één keer. Dat is het hart van functioneel programmeren, en je ziet het terug in spreadsheets, databases en bijna elke moderne taal.
 
-De doelen komen op slide 7, na de ontdekking. De leerlingen vinden eerst zelf dat je de rekenstap kunt meegeven.
+De doelen komen op slide 7, na de ontdekking. De leerlingen vinden eerst zelf dat je de rekenstap kunt meegeven. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Wisbordvraag over `kwadrateer` | Schrijft een letter, steekt op |
+| 0:00 | Voorkennis activeren | 2 | Wisbordvraag over `kwadrateer`, mondelinge vraag uit D1.14 | Schrijft een letter, houdt het bordje omhoog, antwoordt |
 | 0:03 | Ontdekken | 3, 4, 5, 6 | Twee bijna gelijke functies, de opdracht, het antwoord | Telt verschillende regels, schrijft een eigen versie |
 | 0:12 | Leerdoelen | 7 | Benoemt de drie doelen en het waarom | Luistert |
 | 0:13 | Uitleg stap 1 en controle 1 | 8, 9 | Functie in een vakje, met en zonder haakjes | Voorspelt, schrijft, steekt op |
@@ -41,6 +41,8 @@ De doelen komen op slide 7, na de ontdekking. De leerlingen vinden eerst zelf da
 | 0:32 | Begeleide inoefening, controle 4 | 15 | Eén regel samen, dan alleen | Schrijft één regel |
 | 0:36 | Zelfstandig werken | 16 | Loopt rond | Werkblad, eigen route |
 | 0:45 | Afsluiting | 17, 18 | Exit-ticket, vooruitblik | Vult briefje in |
+
+Het langste stuk uitleg achter elkaar is het voordoen van map en filter op slide 10 en 11: 7 minuten, met een voorspelling en een mondelinge verklaring bij elk element.
 
 Optelling: 3 + 9 + 1 + 4 + 7 + 3 + 4 + 1 + 4 + 9 + 4 + 1 = 50 minuten.
 
@@ -57,6 +59,8 @@ Loopt de les uit: sla de filter-slide (slide 11) over en geef filter als klassik
 
 Vervolgvraag mondeling: "Verandert deze functie de lijst van de aanroeper?" Nee, zuiver. Dat heb ik vandaag nodig.
 
+Tweede ophaalvraag, mondeling, uit D1.14: "In een lus die getallen optelt: met welke waarde begin je het totaal, en wat gebeurt er als je met 1 begint?" Met 0; anders is het totaal steeds 1 te groot. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Dat heb ik straks nodig bij de beginwaarde van `reduce`. Wie iets anders zegt, haalt de beginwaarde door elkaar met het eerste element.
+
 ## Uitleg in kleine stappen
 
 | Stap | Slide | Het ene nieuwe idee | Wat er niet bij komt |
@@ -65,6 +69,8 @@ Vervolgvraag mondeling: "Verandert deze functie de lijst van de aanroeper?" Nee,
 | 1 | 8 | Een functie is een waarde: zonder haakjes geef je hem zelf door | Geen `lambda` |
 | 2 | 10, 11 | `map` (elk element omzetten) en `filter` (alleen wat True geeft) | Geen luie evaluatie: `list()` is een vast patroon |
 | 3 | 13 | `reduce`: een stand die bij elk element verandert | Geen `reduce` zonder beginwaarde, geen `lambda` |
+
+**Verbinding:** op slide 10 zeg ik dat `map` precies de eigen `pas_toe` van slide 5 is (van eigen code naar de ingebouwde functie), en dat de functies die je doorgeeft de zuivere functies van J1.2 zijn.
 
 **Ontdekken (slide 3 tot en met 6, 9 minuten).**
 
@@ -98,7 +104,7 @@ Na klik 4: "Dit is precies jullie `pas_toe`. Python heeft het al, onder de naam 
 | 4 | "3: False, af." |
 | 5 | "6: True. Er komen drie getallen uit, 4, 10 en 6. Minder dan er in gingen, in dezelfde volgorde." |
 
-Na klik 5: "De functie zegt ja of nee. Dat is filter."
+Na klik 5: "De functie zegt ja of nee. Dat is filter." Bij elk element voorspelt de klas of het erdoor komt. De klas let op wat onderaan terechtkomt, en een leerling verklaart waarom 7 en 3 afvallen.
 
 **Slide 13, 4 minuten (reduce).** De band met `[3, 5, 2, 4]`, de functie `plus` en de beginwaarde 0.
 
@@ -111,9 +117,11 @@ Na klik 5: "De functie zegt ja of nee. Dat is filter."
 
 Na klik 4: "Reduce maakt van een rij één waarde. Het eerste getal van de functie is steeds de stand tot nu toe." Ik laat de leerlingen zeggen wat er gebeurt met `maal` en beginwaarde 1.
 
+Bij alle drie de banden loop ik de functie regel voor regel na en zeg ik de waarden hardop. Haken leerlingen af (ze kunnen niet zeggen wat er nu onderaan komt), dan zet ik de klik terug en laat ik een leerling het element zelf door de functie halen.
+
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment antwoordt iedereen tegelijk en ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten. Bij elk moment antwoordt iedereen tegelijk en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje; een tweede leerling herhaalt een goed antwoord in eigen woorden. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -125,7 +133,7 @@ Vier controlemomenten. Bij elk moment antwoordt iedereen tegelijk en ik ga pas v
 Wat de foute antwoorden betekenen:
 
 - Moment 1, A of B: de leerling zet haakjes achter de functienaam en voert hem uit voor hij wordt doorgegeven. Voor A (`dubbel()`) komt er een `TypeError` omdat er een argument ontbreekt; voor B (`dubbel(2)`) wordt 4 doorgegeven, en 4 is geen functie. Laat dit uitvoeren, het foutbericht is de beste les. Antwoord D: tekst is geen functie.
-- Moment 2: bij de derde regel `[2, 4]` of `[2, 4]`: de leerling denkt dat `map` met een ja-nee-functie ook filtert. Alleen `filter` laat elementen vallen.
+- Moment 2: bij de derde regel `[]` in plaats van `[False]`: de leerling denkt dat `map` met een ja-nee-functie ook filtert. Alleen `filter` laat elementen vallen.
 - Moment 3, A (10): de leerling telt op in plaats van te vermenigvuldigen. B (4): alleen de laatste. C (1): alleen de beginwaarde.
 - Moment 4: `filter(voldoende(cijfers))` of `filter(voldoende, cijfers)` zonder `list`: eerste is fout (haakjes), tweede werkt maar print `<filter object at ...>`; zeg alleen dat `list()` er nodig is om de elementen te zien. Leg niet uit waarom: dat is luie evaluatie en komt in J1.9 (vwo).
 
@@ -133,20 +141,29 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 16, 9 minuten.** Alleen starten als moment 3 en 4 goed gingen. Anders eerst moment 4 klassikaal met een tweede voorbeeld (`verhoog` met `map`) en de zelfstandige tijd inkorten.
+**Slide 16, 9 minuten.** Begin pas als moment 3 en 4 goed gingen. Gingen ze niet goed, doe dan eerst moment 4 klassikaal met een tweede voorbeeld (`verhoog` met `map`) en kort het zelfstandig werken in.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 1 | Uitvoer voorspellen, zes regels, op papier | in de les | in de les (snel) | 3 havo, 2 vwo |
-| 2a, 2b | Voldoendes en cijfers ophogen in Python (computer opstarten telt 2 min) | in de les | in de les | 6 havo, 5 vwo |
-| 2c | Totaal met `reduce` | huiswerk | in de les | 2 |
-| 2d | Alles samen: filter, map en reduce | huiswerk | huiswerk | 3 |
-| 3 | Keuken, zeef en weegschaal: een voorbeeld uit het dagelijks leven | huiswerk | skip | 5 |
-| 4 | `lambda`: dezelfde regels zonder `def` | skip | huiswerk | 10 |
-| 5 | Lus tegenover `map` en `filter`: wat past waarbij? | skip | huiswerk | 8 |
-| 6 | Eigen `mijn_filter` schrijven (extra) | extra | extra | 10 |
+De instructie telt mee in de negen minuten en staat ook op de slide:
 
-Huiswerk: havo ongeveer 15 minuten (2c, 2d en 3), vwo ongeveer 20 minuten (2d, 4 en 5; laat 5 weg als het te veel is).
+- Wat: havo opdracht 1, 2a en 2b; vwo opdracht 1, 2a, 2b en 2c.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: negen minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat huiswerk heet, doe je thuis.
+- Klaar: opdracht 6.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 1 | vastzetting | Uitvoer voorspellen, zes regels, op papier | in de les | in de les (snel) | 3 havo, 2 vwo |
+| 2a, 2b | vastzetting | Voldoendes en cijfers ophogen in Python (computer opstarten telt 2 min) | in de les | in de les | 6 havo, 5 vwo |
+| 2c | verdieping | Totaal met `reduce` | huiswerk | in de les | 2 |
+| 2d | synthese | Alles samen: filter, map en reduce | huiswerk | huiswerk | 3 |
+| 3 | verdieping | Keuken, zeef en weegschaal: een voorbeeld uit het dagelijks leven | huiswerk | skip | 5 |
+| 4 | verdieping | `lambda`: dezelfde regels zonder `def` | skip | huiswerk | 10 |
+| 5 | verdieping | Lus tegenover `map` en `filter`: wat past waarbij? | skip | huiswerk | 8 |
+| 6 | synthese | Eigen `mijn_filter` schrijven (extra) | extra | extra | 10 |
+
+Huiswerk: havo ongeveer 15 minuten (2c, 2d en 3), vwo ongeveer 20 minuten (2d, 4 en 5; laat 5 weg als het te veel is). Wie bij moment 3 of 4 fout had, werkt de eerste minuten met mij aan opdracht 1 en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 1 vraag ik "Hoe kom je daaraan?", bij opdracht 2 "Hoe weet je dat je regel de goede lijst geeft?".
 
 ## Afsluiting (exit-ticket)
 
@@ -157,24 +174,30 @@ Huiswerk: havo ongeveer 15 minuten (2c, 2d en 3), vwo ongeveer 20 minuten (2d, 4
 3. Schrijf één regel die van `cijfers` alleen de voldoendes geeft. (doel 3; antwoord: `list(filter(voldoende, cijfers))`)
 4. Wat snap je nog niet helemaal?
 
-Ik sorteer de briefjes op vraag 1. Slide 18 is de vooruitblik: soms roept een functie zichzelf aan in plaats van dat je een lus schrijft. Dat is J1.4.
+Na de les noteer ik per antwoord het percentage. Vraag 1: functie tegenover uitkomst goed … %, alleen "met haakjes" … %, anders … %. Vraag 2: `[2, 4, 6]` en `[2, 4]` beide goed … %, één goed … %, geen … %. Vraag 3: goed … %, `list` vergeten … %, anders … %. Is minder dan 80% goed bij vraag 1, dan begin ik de volgende les met `dubbel` tegenover `dubbel(5)` op het bord. Is minder dan 80% goed bij vraag 2 of 3, dan begin ik met één extra regel `map` of `filter` op het bord. Slide 18 is de vooruitblik: soms roept een functie zichzelf aan in plaats van dat je een lus schrijft. Dat is J1.4.
 
 ## Differentiatie havo/vwo
 
-- **Havo:** `map`, `filter` en `reduce` met functies die je zelf met `def` schrijft (opdracht 1 en 2). Geen `lambda`.
-- **Vwo:** daarnaast `lambda` als korte schrijfwijze (opdracht 4), en de vergelijking van een lus met `map` en `filter` (opdracht 5): wanneer is het één en wanneer het ander?
-- **Sneller klaar (beide):** opdracht 6, `mijn_filter` zelf schrijven.
+- **Havo:** `map`, `filter` en `reduce` met functies die je zelf met `def` schrijft (opdracht 1 en 2, vastzetting). Geen `lambda`.
+- **Vwo:** daarnaast `lambda` als korte schrijfwijze (opdracht 4, verdieping), en de vergelijking van een lus met `map` en `filter` (opdracht 5, verdieping): wanneer is het één en wanneer het ander?
+- **Sneller klaar (beide):** opdracht 6 (synthese), `mijn_filter` zelf schrijven.
 - **Meer steun nodig:** bij opdracht 2 het voorbeeld van slide 5 overnemen.
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Je zet haakjes achter de functie die je doorgeeft | `map(dubbel(), lijst)` of `map(dubbel(2), lijst)` | Slide 8: zonder haakjes is het de functie, met haakjes de uitkomst. Laat de `TypeError` zien |
-| `map` laat elementen vallen als de functie False geeft | Moment 2, derde regel | Slide 10 en 11 naast elkaar: map zet om, filter houdt over |
-| `reduce` geeft een lijst | Antwoord "een lijst" bij moment 3 | Slide 13: één stand, aan het eind een enkele waarde |
-| De volgorde van de argumenten doet er niet toe | `map(lijst, dubbel)` | Eerst de functie, dan de lijst; de foutmelding helpt |
-| Je moet altijd `map` gebruiken in plaats van een lus | Zegt "de lus is slechter" | Opdracht 5: ze zeggen hetzelfde met andere woorden; kies wat het beste leest. J2.1 gaat hier dieper op in |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Map | `map` | Zet elk element om; er komen evenveel uit als erin gingen | `list(map(dubbel, [1, 2]))` | `list(filter(even, [1, 2]))` |
+| Filter | `filter` | Houdt over wat `True` geeft; er komen er minder uit | `list(filter(even, [1, 2, 4]))` | `list(map(even, [3]))` |
+| Reduce | `reduce` | Maakt van een lijst één waarde met een stand | `reduce(plus, [3, 5], 0)` | `list(map(plus, [3, 5]))` |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Je zet haakjes achter de functie die je doorgeeft | `map(dubbel(), lijst)` of `map(dubbel(2), lijst)`; moment 1, antwoord A of B | Slide 8: eerst voorspellen per rij | Slide 8: zonder haakjes is het de functie, met haakjes de uitkomst. Laat de `TypeError` zien | Hypothese |
+| `map` laat elementen vallen als de functie `False` geeft | Moment 2, derde regel | Slide 10 en 11 naast elkaar zetten | Slide 10 en 11 nog eens: map zet om, filter houdt over | Hypothese |
+| `reduce` geeft een lijst | Antwoord "een lijst" bij moment 3 | Slide 13: de stand per klik | Slide 13: één stand, aan het eind een enkele waarde | Hypothese |
+| De volgorde van de argumenten doet er niet toe | `map(lijst, dubbel)` | Slide 5: `pas_toe(lijst, bewerking)` altijd in dezelfde volgorde zeggen | Eerst de functie, dan de lijst; de foutmelding helpt | Hypothese |
+| Je moet altijd `map` gebruiken in plaats van een lus | Een leerling zegt "de lus is slechter" | Opdracht 5 vooraf noemen als vergelijking | Opdracht 5: ze zeggen hetzelfde met andere woorden; kies wat het beste leest. J2.1 gaat hier dieper op in | Hypothese |
 
 ## Materiaal
 
@@ -183,4 +206,4 @@ Ik sorteer de briefjes op vraag 1. Slide 18 is de vooruitblik: soms roept een fu
 - Wisbordjes en stiften, briefjes voor het exit-ticket, computers met Python 3.11 of nieuwer (bijvoorbeeld Thonny) voor opdracht 2.
 - `reduce` staat in `functools`: `from functools import reduce`. In een deck of op een werkblad staat die regel erbij.
 - Foutmeldingen die bij misconcepties passen (alleen in het gesprek, niet op de slides): `TypeError: 'int' object is not callable` bij `dubbel(2)` als argument, en `TypeError: dubbel() missing 1 required positional argument: 'x'` bij `dubbel()`. Beide berichten zijn in Python 3.11 en nieuwer zo; in oudere versies is de tekst hetzelfde.
-- Slide 10, 11 en 13 zijn click-driven (`BandSpoor`, in de map `components/`): bedien ze in het venster dat de klas ziet.
+- Slide 10, 11 en 13 zijn click-driven (`BandSpoor`, in de map `components/`; de band dient doel 2, het voorspellen van de uitkomst): bedien ze in het venster dat de klas ziet.

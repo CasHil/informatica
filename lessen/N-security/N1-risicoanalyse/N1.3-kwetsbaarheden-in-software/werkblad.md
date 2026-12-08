@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Alle programma's op dit werkblad zijn klein en verzonnen, voor op je eigen computer. Je probeert niets uit op een echt systeem of op de computer van een ander.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 0: de kantine-bestelling (ontdekken, in de les)
 
 ```python
@@ -17,9 +19,9 @@ saldo = saldo - bestel(2)
 print(saldo)
 ```
 
-**a.** Voorspel wat dit programma laat zien. ......
+**a.** (traceren) Voorspel wat dit programma laat zien. ......
 
-**b.** Wat geeft `bestel(...)` voor deze invoer, en wat gebeurt er met het saldo?
+**b.** (traceren) Wat geeft `bestel(...)` voor deze invoer, en wat gebeurt er met het saldo?
 
 | Invoer | Wat komt eruit? | Wat gebeurt er met het saldo van 10,0? |
 | --- | --- | --- |
@@ -54,7 +56,7 @@ def korting(prijs, percentage):
     return prijs * (100 - percentage) / 100
 ```
 
-**a.** Wat geeft `korting(...)` voor deze invoer? Een kolom is een foutmelding.
+**a.** (traceren) Wat geeft `korting(...)` voor deze invoer? Een kolom is een foutmelding.
 
 | Invoer | Uitkomst | Klopt dat met wat de maker bedoelde? |
 | --- | --- | --- |
@@ -64,7 +66,7 @@ def korting(prijs, percentage):
 | `korting(-40, 25)` | | |
 | `korting("40", 25)` | | |
 
-**b.** Extra steun. Vul de ontbrekende regels in.
+**b.** (schrijven) Extra steun. Vul de ontbrekende regels in.
 
 ```python
 def korting_veilig(prijs, percentage):
@@ -101,7 +103,7 @@ def naam_is_geldig(naam):
     return True
 ```
 
-**a.** Wat geeft `naam_is_geldig(...)` voor deze invoer? Doe het met de hand.
+**a.** (traceren) Wat geeft `naam_is_geldig(...)` voor deze invoer? Doe het met de hand.
 
 | Invoer | `True` of `False`? | Welke regel beslist? |
 | --- | --- | --- |
@@ -111,13 +113,13 @@ def naam_is_geldig(naam):
 | `"Jan Jaap"` | | |
 | `"Sam;rol=beheerder"` | | |
 
-**b.** Leg uit waarom `"Sam;rol=beheerder"` met deze controle niet meer kan doen wat het op slide 11 deed.
+**b.** (uitleggen) Leg uit waarom `"Sam;rol=beheerder"` met deze controle niet meer kan doen wat het op slide 11 deed.
 
-**c.** `"Jan Jaap"` wordt afgewezen. Is dat een fout in de controle of een keuze? Noem een voordeel en een nadeel.
+**c.** (uitleggen) `"Jan Jaap"` wordt afgewezen. Is dat een fout in de controle of een keuze? Noem een voordeel en een nadeel.
 
 ## Opdracht 4: Python, uitvoeren, testen, uitbreiden (huiswerk)
 
-**a.** Typ `bestel` en `bestel_veilig` over. Klopt de uitvoer met opdracht 0 en met slide 8?
+**a.** (traceren) Typ `bestel` en `bestel_veilig` over. Klopt de uitvoer met opdracht 0 en met slide 8?
 
 ```python
 PRIJS = 2.50
@@ -130,11 +132,11 @@ def bestel_veilig(aantal):
     return aantal * PRIJS
 ```
 
-**b.** Schrijf vier `assert`-tests (zoals in D2.3): een gewoon geval, een randgeval aan beide kanten (10 en 11) en een ongeldig geval. Alle vier moeten slagen.
+**b.** (schrijven) Schrijf vier `assert`-tests (zoals in D2.3): een gewoon geval, een randgeval aan beide kanten (10 en 11) en een ongeldig geval. Alle vier moeten slagen.
 
-**c.** De kantine staat maximaal 4 broodjes per bestelling toe. Pas de functie aan en pas je tests aan. Welke test moest je veranderen en waarom?
+**c.** (schrijven) De kantine staat maximaal 4 broodjes per bestelling toe. Pas de functie aan en pas je tests aan. Welke test moest je veranderen en waarom?
 
-**d.** (vwo) Schrijf `wachtwoord_is_geldig(wachtwoord)`: minstens 12 en hoogstens 64 tekens. Test met `"kort"`, een zin van 20 tekens en een tekst van 65 tekens. Waarom is er een maximum?
+**d.** (schrijven, vwo) Schrijf `wachtwoord_is_geldig(wachtwoord)`: minstens 12 en hoogstens 64 tekens. Test met `"kort"`, een zin van 20 tekens en een tekst van 65 tekens. Waarom is er een maximum?
 
 ## Opdracht 5: één controle is niet genoeg (vwo)
 

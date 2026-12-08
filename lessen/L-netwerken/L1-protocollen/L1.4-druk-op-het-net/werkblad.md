@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Zo werkt de router in alle opdrachten. Per tik doe je drie dingen, in deze volgorde:
 
 1. **Erbij:** de pakketjes die binnenkomen.
@@ -87,7 +89,7 @@ Sam en Noor beginnen ongelijk. Ze volgen de regel van opdracht 4.
 
 Je hebt Python op een computer nodig. `min(a, b)` geeft het kleinste van twee getallen, `max(a, b)` het grootste.
 
-**a.** Dit programma is de router van opdracht 1. Voorspel eerst wat het laatste regeltje afdrukt, voer het dan uit.
+**a. (traceren)** Dit programma is de router van opdracht 1. Voorspel eerst wat het laatste regeltje afdrukt, voer het dan uit.
 
 ```python
 def router(binnen_per_tik, snelheid, plekken):
@@ -105,9 +107,9 @@ def router(binnen_per_tik, snelheid, plekken):
 router([5, 5, 5, 2, 2, 2], 3, 5)
 ```
 
-**b.** Verander `plekken` in 8. Wat verandert er aan het verlies? Wat vermoed je over de wachttijd?
+**b. (uitleggen)** Verander `plekken` in 8. Wat verandert er aan het verlies? Wat vermoed je over de wachttijd?
 
-**c.** Dit programma laat Sam en Noor volgens de regel van de les sturen. Wat drukt de regel van ronde 3 af?
+**c. (traceren)** Dit programma laat Sam en Noor volgens de regel van de les sturen. Wat drukt de regel van ronde 3 af?
 
 ```python
 sam = 2
@@ -124,4 +126,4 @@ for ronde in range(1, 9):
         noor = noor + 1
 ```
 
-**d.** (vwo) Maak het programma zo dat er een derde afzender Yara bijkomt, die met 5 begint. Wat gebeurt er met de rondes waarin het mis gaat?
+**d. (vwo, schrijven)** Maak het programma zo dat er een derde afzender Yara bijkomt, die met 5 begint. Wat gebeurt er met de rondes waarin het mis gaat?

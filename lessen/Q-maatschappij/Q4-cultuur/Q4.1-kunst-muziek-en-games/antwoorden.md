@@ -4,7 +4,7 @@ Bronnen: Salganik, Dodds en Watts, Science (2006); AVG art. 25 lid 2; rijksoverh
 
 ## Opdracht 1
 
-Verwachting van de leerlingen: bij de eerste voorspelling vaak 5 of 8 (wie weet dat het gemiddelde 5 is), bij de tweede vaak 10 tot 20. Het model (python3, vaste reeks, 40 luisteraars, 8 nummers):
+(T1) Verwachting van de leerlingen: bij de eerste voorspelling vaak 5 of 8 (wie weet dat het gemiddelde 5 is), bij de tweede vaak 10 tot 20. Het model (python3, vaste reeks, 40 luisteraars, 8 nummers):
 
 | | Wereld 1 | Wereld 2 | Wereld 3 |
 | --- | --- | --- | --- |
@@ -32,11 +32,11 @@ for zicht in (False, True):
 
 ## Opdracht 2
 
-**a. Wat komt erbij?** Iedereen kan in seconden een beeld maken, ook wie niet kan tekenen. Ook goed: elk idee kan meteen een plaatje worden; kleine makers (bijvoorbeeld van een spel) kunnen beelden maken zonder illustrator.
+**a.** (T2) **Wat komt erbij?** Iedereen kan in seconden een beeld maken, ook wie niet kan tekenen. Ook goed: elk idee kan meteen een plaatje worden; kleine makers (bijvoorbeeld van een spel) kunnen beelden maken zonder illustrator.
 
-**b. Wat verdwijnt?** Voorbeelden: opdrachten voor wie beelden tekent (een verwachting, geen feit), het idee dat een beeld handwerk is, de tijd en moeite die een beeld kost. Een antwoord dat zegt "niets" is niet goed: elke verandering laat iets achter. Vraag: "Wat deden mensen vroeger zelf?"
+**b.** (T2) **Wat verdwijnt?** Voorbeelden: opdrachten voor wie beelden tekent (een verwachting, geen feit), het idee dat een beeld handwerk is, de tijd en moeite die een beeld kost. Een antwoord dat zegt "niets" is niet goed: elke verandering laat iets achter. Vraag: "Wat deden mensen vroeger zelf?"
 
-**c. Voor wie?**
+**c.** (T2) **Voor wie?**
 
 | Wint | Verliest |
 | --- | --- |
@@ -45,6 +45,8 @@ for zicht in (False, True):
 Een goed antwoord noemt een groep, geen "iedereen" of "mensen". Het is een afweging: wie wint of verliest hangt af van hoe de generator wordt gebruikt en wat de rechter beslist (Q2.1 gaat over auteursrecht). nakijken: de stand van zaken in rechtszaken.
 
 ## Opdracht 3: mijlpaal 1, checklist voor het aftekenen
+
+Labels: **a.** (T1) de stelling kiezen, **b.** (T1) de invalshoeken kiezen, **c.** (T2) de kernvraag, **d.** (T2) de bewering met een reden.
 
 Teken af als alle vijf kloppen:
 
@@ -70,7 +72,7 @@ Voorbeeld van een afgetekende mijlpaal 1 (stelling f):
 
 ## Opdracht 4: feiten zoeken (mijlpaal 2)
 
-Geen vast antwoord. Controle aan het begin van Q4.2: bij elk feit staat een bron met een naam (niet "internet") en een jaar, en het is iets wat je kunt nakijken. Een feit met een cijfer zonder jaar of zonder bron is nog geen feit voor de eindopdracht. Voorbeelden van goede feiten (nakijken: ik kon ze niet nazoeken):
+(T2) Geen vast antwoord. Controle aan het begin van Q4.2: bij elk feit staat een bron met een naam (niet "internet") en een jaar, en het is iets wat je kunt nakijken. Een feit met een cijfer zonder jaar of zonder bron is nog geen feit voor de eindopdracht. Voorbeelden van goede feiten (nakijken: ik kon ze niet nazoeken):
 
 - AVG artikel 25 lid 2: standaardinstellingen moeten zo zijn dat alleen de nodige gegevens worden verwerkt (stelling b; bron: Verordening (EU) 2016/679, in werking sinds 2018).
 - Salganik, Dodds en Watts (Science, 2006): in een experiment met onbekende nummers werd de ongelijkheid groter en de uitkomst onvoorspelbaarder als deelnemers zagen wat anderen kozen (stelling a, f).
@@ -80,13 +82,13 @@ Wat telt als feit of mening: "Een nummer krijgt per stream weinig" is een beweri
 
 ## Opdracht 5
 
-**a.** Voorbeelden: kwaliteit en smaak spelen in het echt mee; mensen kiezen niet alleen op tellers (vrienden, een aanbeveling, een naam); er zijn meer dan acht nummers; mensen zijn niet na elkaar maar tegelijk; een lijst verandert in de tijd.
+**a.** (I) Voorbeelden: kwaliteit en smaak spelen in het echt mee; mensen kiezen niet alleen op tellers (vrienden, een aanbeveling, een naam); er zijn meer dan acht nummers; mensen zijn niet na elkaar maar tegelijk; een lijst verandert in de tijd.
 
-**b. (vwo)** Voorbeeld: doel: onderzoeken of tellers de keuze van luisteraars veranderen. Meting: hoeveel luisteraars het populairste nummer krijgt, en welk nummer dat is. Vergelijking: twee groepen luisteraars die willekeurig worden ingedeeld, de ene met zichtbare tellers en de andere zonder, met dezelfde nummers. Controle: vraag of de groepen willekeurig zijn ingedeeld (Q3.2) en wat de uitkomst niet bewijst (het was een groep van een bepaalde leeftijd).
+**b. (vwo)** (I) Voorbeeld: doel: onderzoeken of tellers de keuze van luisteraars veranderen. Meting: hoeveel luisteraars het populairste nummer krijgt, en welk nummer dat is. Vergelijking: twee groepen luisteraars die willekeurig worden ingedeeld, de ene met zichtbare tellers en de andere zonder, met dezelfde nummers. Controle: vraag of de groepen willekeurig zijn ingedeeld (Q3.2) en wat de uitkomst niet bewijst (het was een groep van een bepaalde leeftijd).
 
 ## Het exit-ticket
 
-1. Maken: een nummer in een uur, een beeld uit een tekstregel, een eigen level. Verspreiden: streaming, een app store, een portfolio. Kiezen: een hitlijst, een aanbeveling, "nieuw voor jou". Elke goede indeling is goed.
-2. Een nummer dat gezien wordt, wordt gekozen, en wordt dan nog zichtbaarder. Het is een lus: de uitkomst (meer luisteraars) is weer de eerste stap. Het werkt ook andersom: een nummer dat niet gezien wordt, wordt niet gekozen.
-3. Erbij: bijna alle muziek altijd binnen handbereik. Weg: de plaat of cd die je koopt en bezit. Voor wie: luisteraars winnen keus; nieuwe makers moeten opvallen in een lijst.
+1. (T1) Doel 1. Maken: een nummer in een uur, een beeld uit een tekstregel, een eigen level. Verspreiden: streaming, een app store, een portfolio. Kiezen: een hitlijst, een aanbeveling, "nieuw voor jou". Elke goede indeling is goed. Veelgemaakte fout: een voorbeeld bij de verkeerde plek, vooral "het nummer staat online" (verspreiden) bij maken, of een aanbeveling bij verspreiden.
+2. (R) Doel 2. Een nummer dat gezien wordt, wordt gekozen, en wordt dan nog zichtbaarder. Het is een lus: de uitkomst (meer luisteraars) is weer de eerste stap. Het werkt ook andersom: een nummer dat niet gezien wordt, wordt niet gekozen. Veelgemaakte fouten: "omdat het nummer beter is" (kwaliteit wint altijd) en een antwoord zonder lus, zoals "mensen houden van populaire muziek".
+3. (T1) Doel 3. Erbij: bijna alle muziek altijd binnen handbereik. Weg: de plaat of cd die je koopt en bezit. Voor wie: luisteraars winnen keus; nieuwe makers moeten opvallen in een lijst. Veelgemaakte fouten: "voor iedereen" (geen groep), en "streaming is slecht" (een oordeel zonder erbij, weg en voor wie).
 4. Een stelling uit de lijst, met voor of tegen. Wie nog geen stelling heeft: in de pauze of aan het begin van Q4.2 begeleiden.

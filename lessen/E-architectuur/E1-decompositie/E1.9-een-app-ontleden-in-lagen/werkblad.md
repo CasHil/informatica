@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Alle apps, namen en adressen op dit blad zijn verzonnen. De drie lagen: de **fysieke laag** (wat je kunt aanraken), de **logische laag** (software die de onderdelen beheert, zoals het besturingssysteem) en de **toepassingslaag** (de apps zelf).
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: ontleed een berichten-app
 
 Noor stuurt Sam het bericht Hoi in een berichten-app. Het bericht gaat van Noors telefoon naar een server, en de server stuurt het door naar Sam. Ontleed de app: zet elk onderdeel in de goede laag en de goede kolom.

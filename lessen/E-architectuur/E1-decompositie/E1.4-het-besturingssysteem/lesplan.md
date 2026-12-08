@@ -18,19 +18,19 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. in eigen woorden uitleggen hoe één processor toch veel programma's tegelijk lijkt te draaien (de processor wisselt razendsnel van beurt);
-2. de vier taken van het besturingssysteem noemen (processor verdelen, geheugen verdelen, bestanden beheren, apparaten aansturen) en bij een situatie de juiste taak aanwijzen;
-3. een actie van een programma (zoals een foto opslaan) volgen door de toepassingslaag, de logische laag en de fysieke laag.
+1. in eigen woorden **uitleggen** hoe één processor toch veel programma's tegelijk lijkt te draaien (begrijpen). Je laat het zien door op te schrijven dat de processor razendsnel van beurt wisselt;
+2. de vier taken van het besturingssysteem **noemen** (processor verdelen, geheugen verdelen, bestanden beheren, apparaten aansturen) (onthouden). Je laat het zien door er drie op te schrijven. Bij een situatie de juiste taak aanwijzen oefenen we in de les (controle 3 en opdracht 1);
+3. **aanwijzen** in welke laag het besturingssysteem werkt en welke laag erboven en eronder zit, bij het opslaan van een foto (begrijpen). Je laat het zien door de drie lagen te noemen.
 
 Waarom dit ertoe doet: elk programma dat je draait, vraagt het besturingssysteem om hulp. Wie dat snapt, snapt ook waarom één app kan vastlopen zonder dat de hele computer stopt, en waarom een programma niet zomaar bij je schijf of printer mag.
 
-De doelen komen op slide 7, na het rollenspel. Dat is een bewuste keuze: de leerlingen ontdekken beurten en eigen vakjes eerst zelf, daarna geef ik het een naam en zeg ik wat ze ermee gaan kunnen.
+De doelen komen op slide 7, na het rollenspel. Dat is een bewuste keuze: de leerlingen ontdekken beurten en eigen vakjes eerst zelf, daarna geef ik het een naam en zeg ik wat ze ermee gaan kunnen. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over één instructie tegelijk | Schrijft een letter, steekt het bordje op |
+| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over één instructie tegelijk | Schrijft een letter, houdt het bordje omhoog |
 | 0:04 | Ontdekken, ronde 1 | 3 | Regelt het rollenspel zonder beheerder | Zes tot zeven leerlingen spelen, de rest kijkt en noteert wat misgaat |
 | 0:07 | Ontdekken, ronde 2 | 4 | Geeft de beheerderskaart | Speelt met een beheerder |
 | 0:11 | Ontdekken, nabespreking en naam | 5, 6 | Laat de klas benoemen wat de beheerder deed, noemt het besturingssysteem | Zegt wat de beheerder deed |
@@ -43,18 +43,22 @@ De doelen komen op slide 7, na het rollenspel. Dat is een bewuste keuze: de leer
 | 0:35 | Zelfstandig werken | 17 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:46 | Afsluiting | 18, 19 | Exit-ticket, vooruitblik | Vult briefje in |
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 12: 5 minuten, waarin de klas voorspelt en per klik de laag noemt.
+
 Tijden bij elkaar: 4 + 9 + 1 + 4 + 3 + 8 + 6 + 11 + 4 = 50 minuten.
 
 Loopt de les uit: kort het zelfstandig werken in tot 8 minuten en maak opdracht 3 huiswerk (extra huiswerk: ongeveer 4 minuten). Laat slide 13 staan: controle 3 en doel 2 steunen erop. Sla het exit-ticket nooit over. Is de klas groot en duurt het rollenspel te lang, laat ronde 1 dan na twee minuten stoppen: het gaat om de chaos, niet om het einde.
 
 ## Voorkennis activeren
 
-**Slide 2, 4 minuten.** Eén ophaalvraag uit E1.3: hoeveel instructies voert één processor op hetzelfde moment uit? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
+**Slide 2, 4 minuten.** Eén ophaalvraag uit E1.3: hoeveel instructies voert één processor op hetzelfde moment uit? Iedereen schrijft een letter op het wisbordje en houdt het op mijn teken tegelijk omhoog.
 
 - Goed antwoord: A (één).
 - Wie B kiest (zoveel als er programma's open staan), denkt dat de processor per programma werkt. Dat is de misvatting die deze les rechtzet; ik zeg dat nu nog niet.
 - Wie C of D kiest, weet het uit E1.3 niet meer: één ophaal-decodeer-uitvoercyclus laten navertellen.
 - Na de klik: "Ik heb nu muziek, chat en een spel open. Hoe kan dat dan allemaal tegelijk?" Ik laat de vraag hangen; het rollenspel is het antwoord.
+- Tweede vraag, mondeling, uit D1.7 (een eerdere unit): "Wat doe je als je programma in een oneindige lus blijft hangen?" Je stopt het met de stopknop. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Daarna: "Waarom stopt dan niet de hele computer?" Dat laat ik hangen tot slide 11.
+- Was minder dan 80% goed bij vraag 2 van het exit-ticket van E1.3 (LAAD, TEL, BEWAAR), dan leg ik de drie stappen in één minuut opnieuw uit en laat ik de klas één opdracht uitvoeren: cel 0 LAAD 5, cel 1 BEWAAR 6, cel 2 STOP, cel 5 bevat 4. Wat komt er in cel 6? 4.
 
 ## Uitleg in kleine stappen
 
@@ -76,13 +80,15 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 5. **Ronde 2 (4 minuten).** Bord schoon. Een zevende leerling is de **beheerder** en krijgt de beheerderskaart: (1) geef om de beurt één stap vrij, in de volgorde Muziek, Chat, Spel, Tekst; (2) wijs elk programma eigen vakjes aan; (3) schrijft iemand buiten zijn eigen vakjes, stop dat programma. De kaartjes van ronde 2 zeggen "mijn eerste, tweede, derde vakje". Het kaartje van Spel heeft in stap 2 stiekem "vakje 5", dat van Chat is.
 6. **Nabespreking (slide 5, 2 minuten).** "Wat deed de beheerder?" Op het bord: beurten verdelen, eigen vakjes geven, een programma dat fout schrijft stoppen. Dan slide 6: zo'n beheerder heet het besturingssysteem.
 
+**Verbinding:** op slide 12 koppel ik het pad van de foto-app aan Opslaan in Word uit E1.1 (vorige les naar deze les) en aan Spel in ronde 2: "Waarom mag de app dat niet zelf?"
+
 Ik zeg tot slide 6 niets over processen, beurten of geheugenbeheer. Vragen die helpen: "Waarom mocht Muziek niet meteen drie stappen achter elkaar?", "Wat gebeurde er met Spel, en merkte Chat daar iets van?"
 
 ## Voordoen (hardop denken)
 
 **Slide 12, 5 minuten.** De vraag: wat gebeurt er als je in een foto-app op Opslaan drukt? Eén klik per denkstap. Ik zeg bij elke klik dezelfde vraag: "Welke laag is aan de beurt, en wat vraagt hij aan de laag eronder?"
 
-Voor klik 1 laat ik de klas voorspellen: mag de app zelf bij de schijf? (duim omhoog of omlaag).
+Voor klik 1 laat ik de klas voorspellen: mag de app zelf bij de schijf? (duim omhoog of omlaag). Ik zeg waar ze op moet letten: welke laag aan de beurt is. Na klik 5 verklaart een leerling, gekozen met een naamstokje, waarom de app niet zelf bij de schijf mag; een tweede leerling zegt het in eigen woorden na. Ook bij slide 8 (beurten) voorspelt de klas eerst wie na Muziek aan de beurt is, en bij slide 10 wat het besturingssysteem doet als Spel in vakjes van Chat schrijft; een leerling verklaart telkens het verschil.
 
 | Klik | Wat ik zeg |
 | --- | --- |
@@ -96,7 +102,7 @@ Na klik 5: "Waarom mag de app dat niet zelf? Twee redenen: elke app zou elke sch
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -126,18 +132,29 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 17, 11 minuten.** Alleen starten als moment 4 en 5 goed gingen. Anders eerst opdracht 1e en 1f klassikaal doen en het zelfstandig werken inkorten tot 8 minuten. Er is geen computer nodig; wie klaar is, begint aan de huiswerkopdrachten.
+**Slide 17, 11 minuten.** Begin pas als moment 4 en 5 goed gingen. Anders eerst opdracht 1e en 1f klassikaal doen en het zelfstandig werken inkorten tot 8 minuten. Er is geen computer nodig; wie klaar is, begint aan de huiswerkopdrachten.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 1e, 1f | Nog twee situaties koppelen aan een taak | in de les | overslaan | 2 |
-| 2 | De beurten uitschrijven voor drie programma's | in de les | in de les | havo 4, vwo 3 |
-| 3 | Een liedje afspelen door de drie lagen | in de les | in de les | havo 4, vwo 3 |
-| 4 | Taakbeheer of Activiteitenweergave bekijken | huiswerk | huiswerk | 8 (thuis) |
-| 5 | Beurtlengte: wat kost wisselen? (rekenwerk) | extra | in de les | 5 |
-| 6 | Python: `os.getpid()` en `os.cpu_count()` | extra | huiswerk | 10 (thuis) |
+De instructie telt mee in de elf minuten en staat ook op de slide:
+
+- Wat: havo opdracht 1e, 1f, 2 en 3; vwo opdracht 2, 3 en 5.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: elf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Opdracht 4 en 6 doe je thuis.
+- Klaar: begin aan opdracht 4.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 1e, 1f | vastzetting | Nog twee situaties koppelen aan een taak | in de les | overslaan | 2 |
+| 2 | vastzetting | De beurten uitschrijven voor drie programma's | in de les | in de les | havo 4, vwo 3 |
+| 3 | verdieping | Een liedje afspelen door de drie lagen | in de les | in de les | havo 4, vwo 3 |
+| 4 | verdieping | Taakbeheer of Activiteitenweergave bekijken | huiswerk | huiswerk | 8 (thuis) |
+| 5 | verdieping | Beurtlengte: wat kost wisselen? (rekenwerk) | extra | in de les | 5 |
+| 6 | synthese | Python: `os.getpid()` en `os.cpu_count()` | extra | huiswerk | 10 (thuis) |
 
 Telt per route: havo 2 + 4 + 4 = 10 minuten (1 minuut ruimte voor uitdelen en pennen pakken); vwo 3 + 3 + 5 = 11 minuten.
+
+Wie bij moment 4 of 5 onder de balk zat, werkt de eerste minuten met mij aan opdracht 1e en 1f (de makkelijkste) en gaat daarna zelfstandig verder. Ik geef opmerkingen over de aanpak, geen cijfer: bij opdracht 2 vraag ik "Wat is je volgende stap?", bij opdracht 3 "Hoe controleer je dat?".
 
 **Huiswerk:** havo opdracht 4 (ongeveer 8 minuten), vwo opdracht 4 en 6 (ongeveer 18 minuten). Opdracht 5 is voor de havo-leerling die klaar is extra.
 
@@ -150,7 +167,7 @@ Telt per route: havo 2 + 4 + 4 = 10 minuten (1 minuut ruimte voor uitdelen en pe
 3. In welke laag werkt het besturingssysteem, en welke laag zit erboven en eronder? (doel 3)
 4. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 1. Bij veel antwoorden als "twee dingen tegelijk" begin ik E1.5 met één minuut extra over de beurten.
+Na de les sorteer ik de briefjes op vraag 1 en noteer ik per antwoord het percentage. Vraag 1: goed (de processor wisselt van beurt) … %, "twee dingen tegelijk" … %, anders … %. Vraag 2 en 3: goed … %, fout … %. Is minder dan 80% goed bij vraag 1, dan begin ik E1.5 met één minuut extra over de beurten (zie E1.5, Voorkennis activeren).
 
 Slide 19 is de vooruitblik: de processor begrijpt alleen machinecode, jouw Python-programma is dat niet. Wie vertaalt? E1.5 gaat daar over.
 
@@ -163,22 +180,28 @@ Slide 19 is de vooruitblik: de processor begrijpt alleen machinecode, jouw Pytho
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Meer programma's open betekent meer processors aan het werk | Antwoord B bij de ophaalvraag, A bij moment 1 | Slide 8: één blok per beurt |
-| Het besturingssysteem is hardware | Antwoord A bij moment 4 | Slide 12: de opslag is de fysieke laag, het besturingssysteem beslist wat er naartoe gaat |
-| Elk programma werkt rechtstreeks met schijf en printer | Voorspelling bij slide 12 is "ja" | Wat zou er gebeuren als twee apps tegelijk naar dezelfde plek schrijven? (ronde 1) |
-| Een crash van één app stopt de hele computer | Antwoord D bij moment 2 | Slide 10, klik 4: Chat is ongedeerd |
-| Windows is het besturingssysteem | Leerling noemt alleen Windows als voorbeeld | Noem ook Linux, macOS, Android en iOS: een telefoon heeft er ook een |
-| Meerdere kernen betekent dat alles tegelijk kan | Vraag in de les of bij vwo-opdracht 5 | Per kern één ding tegelijk; er zijn altijd meer programma's dan kernen |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| De beheerder van de computer | besturingssysteem | Software die beurten, geheugen, bestanden en apparaten beheert | Windows, Android, Linux | Word of Chat |
+| Een stukje rekentijd | beurt | De tijd dat één programma de processor heeft | Muziek heeft beurt 1 | Het hele programma |
+| Wat het besturingssysteem doet | taak | Eén van de vier dingen die het besturingssysteem regelt | Geheugen verdelen | Een app starten |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Meer programma's open betekent meer processors aan het werk | Antwoord B bij de ophaalvraag, A bij moment 1 | Eerst laten voorspellen wie na Muziek aan de beurt is (slide 8) | Slide 8: één blok per beurt | Hypothese |
+| Het besturingssysteem is hardware | Antwoord A bij moment 4 | Bij elke klik van slide 12 de laag laten noemen | Slide 12: de opslag is de fysieke laag, het besturingssysteem beslist wat er naartoe gaat | Hypothese |
+| Elk programma werkt rechtstreeks met schijf en printer | Voorspelling bij slide 12 is "ja" | Ronde 1 zonder beheerder laten spelen | Wat zou er gebeuren als twee apps tegelijk naar dezelfde plek schrijven? (ronde 1) | Hypothese |
+| Een crash van één app stopt de hele computer | Antwoord D bij moment 2 | Eerst laten voorspellen wat er met Spel gebeurt (slide 10) | Slide 10, klik 4: Chat is ongedeerd | Hypothese |
+| Windows is het besturingssysteem | Een leerling noemt alleen Windows als voorbeeld | Bij elk voorbeeld meer dan één systeem noemen | Noem ook Linux, macOS, Android en iOS: een telefoon heeft er ook een | Hypothese |
+| Meerdere kernen betekent dat alles tegelijk kan | Vraag in de les of bij vwo-opdracht 5 | Zeggen dat elke kern één ding tegelijk doet | Per kern één ding tegelijk; er zijn altijd meer programma's dan kernen | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- E1.4` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Wisbordjes en stiften, briefjes voor het exit-ticket. De wisbordjes dienen de controlemomenten bij doel 1, 2 en 3.
 - Een bord met een raster van 12 genummerde vakjes (3 rijen van 4), een stift voor de processor.
-- Spelkaartjes. Afdrukken of op papier schrijven:
+- Spelkaartjes (doel 1: de leerlingen ontdekken beurten en eigen vakjes). Afdrukken of op papier schrijven:
 
 | Kaartje | Ronde 1 | Ronde 2 |
 | --- | --- | --- |

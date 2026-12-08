@@ -37,21 +37,21 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. voor een proces meetbare eisen opstellen: elke eis heeft een getal, een grens en een moment, en één eis is een reactie-eis met een deadline;
-2. het proces modelleren met een toestandsdiagram (met voorwaarden op de pijlen) en een regelkring, en de grootste ronde uitrekenen;
-3. een sensor ijken met twee metingen (of de actuatortijd opmeten) en daarmee de opstelling controleren.
+1. voor een proces meetbare eisen **opstellen**: elke eis heeft een getal, een grens en een moment, en één eis is een reactie-eis met een deadline (toepassen). Je laat het zien door in stap 1 drie eisen te schrijven en in het exit-ticket vraag 1 één eis op te schrijven (mijlpaal 1);
+2. het proces **modelleren** met een toestandsdiagram (met voorwaarden op de pijlen) en een regelkring, en de grootste ronde uitrekenen (toepassen). Je laat het zien door in stap 2 het diagram, de regelkring en de ronde in te vullen (controle 2, mijlpaal 1) en in het exit-ticket de toestanden op te noemen;
+3. een sensor **ijken** met twee metingen (of de actuatortijd opmeten) en daarmee de opstelling controleren (toepassen). Je laat het zien door in stap 3 het getal per graad of procent uit te rekenen (controle 3, mijlpaal 2) en in het exit-ticket te zeggen wat het getal betekent.
 
 Waarom dit ertoe doet: wie meteen gaat programmeren, weet pas na een uur of het werkt, en waarom niet. Met eisen, een model en een gecontroleerde opstelling begint M2.5 met een plan en niet met proberen.
 
-De doelen komen op slide 5, na de ontdekking: de klas vindt zelf dat een wens niet te testen is en een eis wel.
+De doelen komen op slide 5, na de ontdekking: de klas vindt zelf dat een wens niet te testen is en een eis wel. De slide toont per doel het werkwoord en het criterium.
 
-**Dit is een practicumles, en de tijdsverdeling wijkt af van het lesmodel.** Er komt geen nieuwe programmeerstof bij. Nieuw is één idee (een eis is meetbaar), de rest is toepassen van M2.1 tot en met M2.3 op een eigen proces. De uitleg duurt 12 minuten, er is geen aparte begeleide inoefening op papier (de controlemomenten zijn drie wisbordvragen en het aftekenen), en de tweetallen werken 24 minuten aan hun eigen model en opstelling.
+**Dit is een practicumles, en de tijdsverdeling wijkt af van het lesmodel.** Waar een punt van de didactiekronde hier niet past, zeg ik dat bij het punt: het voordoen van code (er wordt vandaag niet geprogrammeerd), de opdrachtensoort per route (er is één werkblad voor elk proces) en de overzichtsslide (M2.4 is niet de eerste les van de unit). Er komt geen nieuwe programmeerstof bij. Nieuw is één idee (een eis is meetbaar), de rest is toepassen van M2.1 tot en met M2.3 op een eigen proces. De uitleg duurt 12 minuten, er is geen aparte begeleide inoefening op papier (de controlemomenten zijn drie wisbordvragen en het aftekenen), en de tweetallen werken 24 minuten aan hun eigen model en opstelling.
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over de regelkring, wisbordjes | Schrijft een letter, steekt het bordje op |
+| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over de regelkring, wisbordjes, en een mondelinge vraag over ijken | Schrijft een letter, steekt het bordje op |
 | 0:03 | Ontdekken | 3, 4 | Laat twee thermostaten zien, onthult twee eisen, geeft de naam | Kiest, vergelijkt, zegt in eigen woorden wat een eis meetbaar maakt |
 | 0:09 | Leerdoelen en route | 5, 6 | Benoemt de doelen, toont de zes mijlpalen, legt rollen, beoordeling en eigen werk uit | Luistert, leest het werkblad mee |
 | 0:11 | Uitleg stap 1 | 7 | Wisbordvraag over meetbare eisen | Schrijft, steekt op (controle 1) |
@@ -63,6 +63,8 @@ De doelen komen op slide 5, na de ontdekking: de klas vindt zelf dat een wens ni
 
 Optelling: 3 + 6 + 2 + 2 + 5 + 2 + 2 + 24 + 4 = 50 minuten.
 
+Het langste stuk uitleg achter elkaar is het voordoen van de koelkastdeur op slide 8: 5 minuten. Daarna doet de klas controle 2.
+
 Loopt de les uit: op slide 8 doe ik klik 3 en 4 (regelkring en verstoring) in één adem; slide 10 en 11 (ijken) lees ik samen met slide 12 en laat de leerlingen er zelf mee beginnen, en stap 3c van het werkblad (ijken) wordt huiswerk. Nooit overslaan: de controle bij slide 7, het aftekenen van mijlpaal 1 en het exit-ticket.
 
 ## Voorkennis activeren
@@ -73,6 +75,7 @@ Loopt de les uit: op slide 8 doe ik klik 3 en 4 (regelkring en verstoring) in é
 - Wie A of C kiest (sensor, actuator), noemt wat het programma aanraakt in plaats van wat het is. Vraag: "Wie beslist wat de actuator doet?"
 - Wie D kiest (het proces), verwart de regelaar met wat bestuurd wordt: de kamer, de plant, de deur.
 - Vervolgvraag, mondeling: "Waar komt de verstoring binnen?" Bij het proces, van buiten.
+- Tweede vraag, mondeling, uit M1.4: "De sensor geeft ruw 220. Waarom is dat nog geen temperatuur?" Er is een ijking met twee metingen nodig om er graden van te maken. Ik wacht minstens drie seconden, kies de leerling met een naamstokje en laat een tweede leerling het antwoord in eigen woorden herhalen. Wie "de sensor is stuk" zegt, ziet nog niet dat een sensor een getal geeft en geen graden: dat heb ik nodig bij het ijken.
 
 Brugzin: "Vandaag kies je een proces en maak je het model. Eerst: wanneer is een besturing eigenlijk goed?"
 
@@ -100,13 +103,17 @@ Bewust niet in deze les:
 3. Klik 2. De eis: de verwarming schakelt hoogstens 40 keer in 300 s. A: 21 keer, B: 115 keer. "Waarom hoort dit bij een goede besturing?" Een relais slijt; de verwarming en de pomp ook.
 4. Een leerling zegt in eigen woorden wat een eis meetbaar maakt. Dan slide 4: de naam. Een eis heeft een getal, een grens en een moment.
 
+Dit is voorspellen, waarnemen, verklaren. De klas let op twee getallen: hoe lang de kamer buiten de grens zit en hoe vaak de verwarming schakelt. Een leerling verklaart waarom de wens het verschil niet zag.
+
+**Verbinding:** op slide 8 zet ik het toestandsdiagram van M2.1 en de regelkring van M2.2 naast elkaar als twee weergaven van dezelfde koelkastdeur, en op slide 10 en 11 koppel ik het ijken aan M1.4.
+
 Vragen die helpen: "Hoe zou je dit testen?" "Wat zou je tellen?"
 
 ## Voordoen (hardop denken)
 
 **Slide 6, 1 minuut: de route en de afspraken.** Ik zeg vier dingen: (1) drie lessen, zes mijlpalen, vandaag 1 en 2; (2) tweetallen, typer en meelezer; (3) het cijfer, de korte versie op het werkblad; (4) de drie regels over eigen werk, met mijn keuze over AI-hulp, die ik vooraf maak.
 
-**Slide 8, 5 minuten: het model van een koelkastdeur.** Ik gebruik een proces dat niet op het werkblad staat, zodat niemand het kan kopiëren. Eén klik per denkstap. Ik zeg letterlijk:
+**Slide 8, 5 minuten: het model van een koelkastdeur.** Er is vandaag geen code om na te lopen (het lesmodel vraagt dat alleen bij code); wel noem ik bij elke klik de waarden hardop, zoals "60 seconden open, dus naar alarm". Haakt een leerling af, dan wijs ik de pijl aan en vraag ik wat de sensor op dat moment ziet. Ik gebruik een proces dat niet op het werkblad staat, zodat niemand het kan kopiëren. Eén klik per denkstap. Ik zeg letterlijk:
 
 | Klik | Wat ik zeg |
 | --- | --- |
@@ -122,7 +129,7 @@ Slotzin: "Dit blad is mijn bouwtekening. Ik programmeer pas in de volgende les."
 
 ## Begeleide inoefening en controle van begrip
 
-Drie controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag. Bij elk moment ga ik verder als ongeveer 80% het goed heeft.
+Drie controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag. Bij elk moment ga ik verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas aan het practicum.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -144,16 +151,27 @@ Bij de oefenronde en het scenario "een andere dag" van de kamer geldt K1 vanaf 6
 
 ## Zelfstandig werken
 
-**Slide 12, 24 minuten.** Alleen starten als moment 2 en 3 goed gingen. Zo niet, doe eerst een voorbeeld klassikaal en kort het practicum in tot 20 minuten.
+**Slide 12, 24 minuten.** Begin pas als moment 2 en 3 goed gingen. Zo niet, doe eerst een voorbeeld klassikaal en kort het practicum in tot 20 minuten.
 
-| Stap op het werkblad | Inhoud | Richttijd | Opmerking |
-| --- | --- | --- | --- |
-| Proces kiezen | Het proces aanvinken, de wens lezen | 1 minuut | Ik geef een proces aan wie na een minuut niet kiest |
-| 1 | Drie eisen met getal, grens en moment | 5 minuten | Daarna de tabel "Zo wordt je systeem getoetst" vergelijken |
-| 2a, 2b | Toestandsdiagram, regelkring | 7 minuten | Mijlpaal 1: ik loop langs |
-| 2c | De ronde uitrekenen | 1 minuut | Slagboom na stap 3c. Eerst langs de tweetallen met een fout bij vraag 1 van het exit-ticket van M2.3 |
-| 3a | Aansluiting opschrijven | 2 minuten | Met micro:bit: bouwen, vraag het schema |
-| 3b, 3c | Computer starten, `opstelling_test.py`, ijken, het nulpunt nagaan | 8 minuten, waarvan 2 om te starten | Mijlpaal 2 |
+De instructie telt mee in de vierentwintig minuten en staat ook op de slide:
+
+- Wat: stap 1, 2 en 3 van het werkblad, voor je eigen proces. Wie het moeilijk vindt, begint met het ingevulde blad van de koelkastdeur (slide 8) naast zich.
+- Hoe: in je tweetal, met typer en meelezer. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: vierentwintig minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan een ander tweetal, dan ik.
+- Het werk: ik loop langs en teken mijlpaal 1 en 2 af. Wat niet af is, is huiswerk.
+- Klaar: het logboek invullen en de testverwachting voor M2.5 schrijven.
+
+| Stap op het werkblad | Soort | Inhoud | Richttijd | Opmerking |
+| --- | --- | --- | --- | --- |
+| Proces kiezen | niet van toepassing | Het proces aanvinken, de wens lezen | 1 minuut | Ik geef een proces aan wie na een minuut niet kiest |
+| 1 | synthese | Drie eisen met getal, grens en moment | 5 minuten | Daarna de tabel "Zo wordt je systeem getoetst" vergelijken |
+| 2a, 2b | synthese | Toestandsdiagram, regelkring | 7 minuten | Mijlpaal 1: ik loop langs |
+| 2c | vastzetting | De ronde uitrekenen | 1 minuut | Slagboom na stap 3c. Eerst langs de tweetallen met een fout bij vraag 1 van het exit-ticket van M2.3 |
+| 3a | vastzetting | Aansluiting opschrijven | 2 minuten | Met micro:bit: bouwen, vraag het schema |
+| 3b, 3c | vastzetting | Computer starten, `opstelling_test.py`, ijken, het nulpunt nagaan | 8 minuten, waarvan 2 om te starten | Mijlpaal 2 |
+
+Wie bij controle 2 of 3 fout had, werkt de eerste minuten met mij aan stap 1, met het ingevulde blad van de koelkastdeur als voorbeeld, en gaat daarna met het eigen proces verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij stap 2 vraag ik "Hoe controleer je dat?" (kun je bij elke pijl zeggen wat de sensor ziet?) en bij stap 3c "Wat is je volgende stap?".
 
 Haalbaarheid: 24 minuten voor 24 minuten werk. Het is krap, en dat weet ik: wat niet af is, is huiswerk, en mijlpaal 2 kan tot in M2.5 worden afgetekend. Met een echte micro:bit kost het bouwen 10 minuten extra; die tweetallen doen stap 3b in M2.5.
 
@@ -181,35 +199,41 @@ Wat ik veel zie, en wat ik dan vraag:
 3. Wat is het getal van het ijken (of de actuatortijd) en wat zegt het? (doel 3)
 4. Wat is nog onduidelijk?
 
-Na de les leg ik de briefjes per tweetal naast elkaar. Schrijven twee partners een andere eis of andere toestanden op, dan begin ik in M2.5 bij dat tweetal. Slide 14 is de vooruitblik: volgende les (M2.5) wordt het model een programma; het model en de eisen van vandaag zijn daar het uitgangspunt.
+Na de les noteer ik per antwoord het percentage. Vraag 1: eis met getal, grens en moment … %, een wens … %, anders … %. Vraag 2: minstens drie toestanden … %, minder of zonder `fout` … %, anders … %. Vraag 3: het getal met de eenheid goed … %, getal zonder uitleg … %, anders … %. Dan leg ik de briefjes per tweetal naast elkaar. Schrijven twee partners een andere eis of andere toestanden op, dan begin ik in M2.5 bij dat tweetal. Is minder dan 80% goed bij vraag 3, dan laat ik aan het begin van M2.5 bij de ijkgetallen eerst één tweetal de berekening op het bord voordoen. Slide 14 is de vooruitblik: volgende les (M2.5) wordt het model een programma; het model en de eisen van vandaag zijn daar het uitgangspunt.
 
 ## Differentiatie havo/vwo
 
-- **Havo:** drie eisen, waarvan één reactie-eis; een diagram met drie toestanden; de regelkring met voorbeeldtekst; ijken met twee regels van de tabel. Havo mag het ingevulde blad van de koelkastdeur (slide 8) naast zich leggen.
-- **Vwo:** vier eisen, waarvan één bij een verstoring; bij elke eis de test die in M2.5 moet komen en de verwachte uitkomst; bij de ronde een tweede ondergrens uit een andere eis (zoals bij de plantenbak: de eis over de pompbeurt); en de vraag waarom de ijking maar één waarde per graad heeft (de lijn is recht, nakijken in M1.4: bij een echte sensor is dat niet altijd zo).
+- **Havo:** (synthese) drie eisen, waarvan één reactie-eis; een diagram met drie toestanden; de regelkring met voorbeeldtekst; ijken met twee regels van de tabel. Havo mag het ingevulde blad van de koelkastdeur (slide 8) naast zich leggen.
+- **Vwo:** (synthese en verdieping) vier eisen, waarvan één bij een verstoring; bij elke eis de test die in M2.5 moet komen en de verwachte uitkomst; bij de ronde een tweede ondergrens uit een andere eis (zoals bij de plantenbak: de eis over de pompbeurt); en de vraag waarom de ijking maar één waarde per graad heeft (de lijn is recht, nakijken in M1.4: bij een echte sensor is dat niet altijd zo).
 - **Sneller klaar (beide):** begin alvast met het logboek en met de testverwachting voor M2.5; of onderzoek wat de ruis doet met je ijkfactor (zet `ruis=0` in `opstelling_test.py`).
 - **Meer steun nodig:** kies de slagboom (twee toestanden, geen ijking) en gebruik het ingevulde blad van de koelkastdeur als voorbeeld.
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een eis is een wens | Antwoord A, B of D bij moment 1 | De toets: welke test doe je, en wat is dan het getal? |
-| Een eis is een stukje code | "Het programma gebruikt een lus" | Een eis zegt wat het systeem doet in de wereld |
-| Een pijl in het diagram is een actie | Antwoord B of C bij moment 2 | Een pijl zegt wanneer, een toestand zegt wat |
-| Eén meting is genoeg om te ijken | Eén punt in de tabel | Twee punten leggen de lijn vast; het gemiddelde dempt de ruis |
-| De sensor geeft graden | Leerling vergelijkt 400 met 20 graden | De sensor geeft een getal; ijken maakt er graden van |
-| Modelleren is tijdverlies | "Mogen we al beginnen?" | Mijlpaal 1 is het model; M2.5 begint ermee |
-| Eén leerling doet het werk | Eén partner typt alles | Rollen wisselen per stap; de regelvraag in M2.5 gaat over wat de ander typte |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Eis | eis | Een eis met een getal, een grens en een moment, die je kunt testen | "Na 60 s hoogstens 2 s buiten 19 tot 21 graden" | "De kamer is lekker warm" |
+| Ijken | ijken | Met twee metingen uitrekenen hoeveel sensorwaarde bij één graad hoort | (700 min 300) gedeeld door (25 min 15) is 40 per graad | Eén meting als factor nemen |
+| Ronde | ronde | Eén keer door de lus: de sleep plus de rekentijd | De grootste ronde is deadline min actuator | De tijd van de actuator |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een eis is een wens | Antwoord A, B of D bij moment 1 | Eerst laten kiezen tussen de twee thermostaten (slide 3) | De toets: welke test doe je, en wat is dan het getal? | Hypothese |
+| Een eis is een stukje code | "Het programma gebruikt een lus" | Eisen formuleren vóór er code is | Een eis zegt wat het systeem doet in de wereld | Hypothese |
+| Een pijl in het diagram is een actie | Antwoord B of C bij moment 2 | Bij slide 8 zeggen: de pijl is wanneer, de toestand is wat | Een pijl zegt wanneer, een toestand zegt wat | Hypothese |
+| Eén meting is genoeg om te ijken | Eén punt in de tabel | Op slide 10 eerst twee metingen op het bord zetten | Twee punten leggen de lijn vast; het gemiddelde dempt de ruis | Hypothese |
+| De sensor geeft graden | Leerling vergelijkt 400 met 20 graden | De ophaalvraag over ruw 220 uit M1.4 | De sensor geeft een getal; ijken maakt er graden van | Hypothese |
+| Modelleren is tijdverlies | "Mogen we al beginnen?" | Mijlpaal 1 vooraf noemen op slide 6 | Mijlpaal 1 is het model; M2.5 begint ermee | Hypothese |
+| Eén leerling doet het werk | Eén partner typt alles | Typer en meelezer vooraf toewijzen | Rollen wisselen per stap; de regelvraag in M2.5 gaat over wat de ander typte | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- M2.4` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling: de opdracht, de beoordeling in het kort, de regels over eigen werk, de drie processen, stap 1 tot en met 3, het logboek en de eisen van de toets. De leerlingen bewaren het drie lessen.
 - [Antwoorden](antwoorden.md): het ingevulde blad per proces met de uitvoer van de test, de criteria voor mijlpaal 1 en 2 en de controlemomenten.
-- Map `materiaal/`: `sim_microbit.py` (de nagebootste micro:bit van M1.1), `scenarios.py` (de werelden, de proefopstellingen en de toets) en `opstelling_test.py` (de ijktest). Zet ze op een gedeelde plek en laat elk tweetal ze naast hun eigen map zetten. Python 3.11 of nieuwer, een editor zoals Thonny.
-- De lijst met tweetallen, vooraf gemaakt, bij de deur. Wisbordjes en stiften, briefjes voor het exit-ticket, een pen om af te tekenen.
-- **Echte hardware (niet verplicht).** Eén micro:bit per tweetal, een potentiometer (of een temperatuursensor, bijvoorbeeld een NTC met een weerstand) op pin0 met 3V en GND, en een LED met voorschakelweerstand op pin1. Een verwarming, pomp of motor schakel je nooit rechtstreeks met een pin: gebruik een transistor of een relaismodule met aparte voeding. nakijken: het schema, de maximale stroom per pin en de beschikbaarheid van de onderdelen bij de MicroPython-documentatie en de leverancier.
+- Map `materiaal/`: `sim_microbit.py` (de nagebootste micro:bit van M1.1), `scenarios.py` (de werelden, de proefopstellingen en de toets) en `opstelling_test.py` (de ijktest; dient doel 3). Zet ze op een gedeelde plek en laat elk tweetal ze naast hun eigen map zetten. Python 3.11 of nieuwer, een editor zoals Thonny.
+- De lijst met tweetallen, vooraf gemaakt, bij de deur (dient de samenwerking, eindterm A3). Wisbordjes en stiften voor de controlemomenten (alle doelen), briefjes voor het exit-ticket, een pen om af te tekenen.
+- **Echte hardware (niet verplicht, dient doel 3).** Eén micro:bit per tweetal, een potentiometer (of een temperatuursensor, bijvoorbeeld een NTC met een weerstand) op pin0 met 3V en GND, en een LED met voorschakelweerstand op pin1. Een verwarming, pomp of motor schakel je nooit rechtstreeks met een pin: gebruik een transistor of een relaismodule met aparte voeding. nakijken: het schema, de maximale stroom per pin en de beschikbaarheid van de onderdelen bij de MicroPython-documentatie en de leverancier.
 - micro:bit-regels in dit practicum (nakijken: elke regel in de documentatie van de micro:bit-MicroPython, microbit-micropython.readthedocs.io): `pin0.read_analog()` geeft 0 tot 1023, `pin1.write_digital(0 of 1)`, `sleep(ms)`, `running_time()`, `temperature()` (de temperatuur van de chip, niet van de kamer).
 - Slide 3 en 8 zijn click-driven (`Eisen`, `Modelblad`), slide 6 gebruikt `Practicumroute`. Het beeld hangt alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld. `Practicumroute` staat ook in de mappen van M2.5 en M2.6. De gegevens van `Eisen` zijn berekend met `Kamer` uit `scenarios.py` en de simulatie van M1.1 (een regelaar die elke seconde meet en `pin0.read_analog() / 20` gebruikt; opnieuw gedraaid, gelijk aan de gegevens in `components/eisenData.ts`: 21 en 115 omschakelingen).
 - Deze les toont geen foutmeldingen. Er is dus geen verschil tussen Python-versies in de voorbeelden.

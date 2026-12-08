@@ -11,6 +11,8 @@ Een bericht gaat in **pakketjes** door het netwerk. Elk pakketje heeft een buite
 | **Internet** | Zet Aan en Van op het pakketje en kiest de weg |
 | **Verbinding** | Brengt het pakketje over wifi of kabel naar de volgende buur |
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: welke laag is dit?
 
 Zet bij elke situatie de laag. Situatie a, b en c doen we samen, d doe je op je wisbordje.

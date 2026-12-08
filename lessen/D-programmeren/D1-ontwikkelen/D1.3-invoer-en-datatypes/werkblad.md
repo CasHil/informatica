@@ -2,6 +2,10 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
+Bij elke opdracht staat tussen haakjes wat je doet: traceren (nalopen wat de code doet), uitleggen (in woorden zeggen wat er gebeurt) of schrijven (zelf code maken of herstellen).
+
 Dit heb je nodig:
 
 | type | wat het is | voorbeelden | omzetten |
@@ -16,7 +20,7 @@ Dit heb je nodig:
 
 Bij alle drie de programma's typt de gebruiker **8**. Schrijf op wat er na elke regel in het vakje zit. Tekst schrijf je met aanhalingstekens (`"8"`), een getal zonder (`8`). Een vakje dat nog niet bestaat, laat je leeg.
 
-**a.** Dit programma doen we samen.
+**a.** (traceren) Dit programma doen we samen.
 
 ```python
 x = input("Getal? ")
@@ -31,7 +35,7 @@ print(y)
 
 Op het scherm komt: ........................
 
-**b.** In tweetallen.
+**b.** (traceren) In tweetallen.
 
 ```python
 x = input("Getal? ")
@@ -48,7 +52,7 @@ print(y)
 
 Op het scherm komt: ........................
 
-**c.** Alleen.
+**c.** (traceren) Alleen.
 
 ```python
 x = input("Getal? ")
@@ -69,7 +73,7 @@ Op het scherm komt: ........................
 
 ## Opdracht 2: welk type? (havo)
 
-Schrijf bij elke waarde het type: `str`, `int` of `float`.
+(traceren) Schrijf bij elke waarde het type: `str`, `int` of `float`.
 
 | waarde | type |
 | --- | --- |
@@ -93,9 +97,9 @@ Hoi Sam
 Volgend jaar ben je 16
 ```
 
-**a.** Welke van de twee antwoorden moet je omzetten in een getal? Waarom de andere niet?
+**a.** (uitleggen) Welke van de twee antwoorden moet je omzetten in een getal? Waarom de andere niet?
 
-**b.** Schrijf het programma en test het met je eigen naam en leeftijd.
+**b.** (schrijven) Schrijf het programma en test het met je eigen naam en leeftijd.
 
 Hulp: de leeftijd vragen en omzetten kan in twee regels, of in één:
 
@@ -103,7 +107,7 @@ Hulp: de leeftijd vragen en omzetten kan in twee regels, of in één:
 leeftijd = int(input("Hoe oud ben je? "))
 ```
 
-**c.** Test nog een keer, maar typ nu bij de leeftijd `vijftien`. Wat gebeurt er? Schrijf de laatste regel van de foutmelding over.
+**c.** (traceren) Test nog een keer, maar typ nu bij de leeftijd `vijftien`. Wat gebeurt er? Schrijf de laatste regel van de foutmelding over.
 
 ## Opdracht 4: spoor de fout op (havo en vwo)
 
@@ -116,17 +120,17 @@ totaal = punten + bonus
 print("Totaal:", totaal)
 ```
 
-**a.** Typ het programma over en test het met 25 punten. Op welke regel stopt het programma? Schrijf de laatste regel van de foutmelding over.
+**a.** (traceren) Typ het programma over en test het met 25 punten. Op welke regel stopt het programma? Schrijf de laatste regel van de foutmelding over.
 
-**b.** Leg in één zin uit wat er mis is. Gebruik de woorden *tekst* en *getal*.
+**b.** (uitleggen) Leg in één zin uit wat er mis is. Gebruik de woorden *tekst* en *getal*.
 
-**c.** Verbeter het programma. Wat komt er nu op het scherm bij 25 punten?
+**c.** (schrijven) Verbeter het programma. Wat komt er nu op het scherm bij 25 punten?
 
-**d.** Daan lost het anders op: hij verandert regel 2 in `bonus = "10"`. De foutmelding is weg. Wat komt er nu op het scherm bij 25 punten? Is het programma daarmee goed?
+**d.** (traceren) Daan lost het anders op: hij verandert regel 2 in `bonus = "10"`. De foutmelding is weg. Wat komt er nu op het scherm bij 25 punten? Is het programma daarmee goed?
 
 ## Opdracht 5: de randen opzoeken (vwo)
 
-**a.** Voorspel eerst, zonder de computer. Wat is de uitkomst, of krijg je een foutmelding?
+**a.** (traceren) Voorspel eerst, zonder de computer. Wat is de uitkomst, of krijg je een foutmelding?
 
 | code | jouw voorspelling | wat Python doet |
 | --- | --- | --- |
@@ -141,11 +145,11 @@ print("Totaal:", totaal)
 
 Test daarna elke regel met `print(...)` eromheen en vul de laatste kolom in.
 
-**b.** Bij `"5" + 3` krijg je een TypeError. Bij `int("vijf")` krijg je een ValueError. Leg het verschil uit: wat is er bij de eerste mis, en wat bij de tweede?
+**b.** (uitleggen) Bij `"5" + 3` krijg je een TypeError. Bij `int("vijf")` krijg je een ValueError. Leg het verschil uit: wat is er bij de eerste mis, en wat bij de tweede?
 
-**c.** `int(2.9)` geeft geen 3. Wat doet `int()` dus met een kommagetal?
+**c.** (uitleggen) `int(2.9)` geeft geen 3. Wat doet `int()` dus met een kommagetal?
 
-**d.** Een webwinkel vraagt je om een aantal en jij typt `2 stuks`. Wat gebeurt er als de programmeur `int()` gebruikt? Wat zou een goed programma moeten doen? Je hoeft het niet te programmeren.
+**d.** (uitleggen) Een webwinkel vraagt je om een aantal en jij typt `2 stuks`. Wat gebeurt er als de programmeur `int()` gebruikt? Wat zou een goed programma moeten doen? Je hoeft het niet te programmeren.
 
 ## Opdracht 6: de kassa (huiswerk)
 
@@ -157,11 +161,11 @@ Tweede prijs? 1.25
 Samen: 3.75
 ```
 
-**a.** Schrijf het programma en test het met 2.50 en 1.25.
+**a.** (schrijven) Schrijf het programma en test het met 2.50 en 1.25.
 
-**b.** Test het met 3 en 4. Wat komt er op het scherm? Leg uit waarom er `.0` achter staat.
+**b.** (uitleggen) Test het met 3 en 4. Wat komt er op het scherm? Leg uit waarom er `.0` achter staat.
 
-**c.** Wat komt er op het scherm als je `float()` vergeet en 2.50 en 1.25 typt?
+**c.** (traceren) Wat komt er op het scherm als je `float()` vergeet en 2.50 en 1.25 typt?
 
 ## Opdracht 7: extra, plakken met str()
 
@@ -173,8 +177,8 @@ leeftijd = 15
 print("Gebruikersnaam:", naam + leeftijd)
 ```
 
-**a.** Dit programma stopt met een foutmelding. Waarom?
+**a.** (uitleggen) Dit programma stopt met een foutmelding. Waarom?
 
-**b.** Verbeter het met `str()`, zodat er `Gebruikersnaam: Noor15` op het scherm komt.
+**b.** (schrijven) Verbeter het met `str()`, zodat er `Gebruikersnaam: Noor15` op het scherm komt.
 
-**c.** Pas het programma aan zodat het de naam en het geboortejaar vraagt en een gebruikersnaam maakt zoals `Noor2010`. Moet je het geboortejaar nu omzetten? Leg uit.
+**c.** (schrijven) Pas het programma aan zodat het de naam en het geboortejaar vraagt en een gebruikersnaam maakt zoals `Noor2010`. Moet je het geboortejaar nu omzetten? Leg uit.

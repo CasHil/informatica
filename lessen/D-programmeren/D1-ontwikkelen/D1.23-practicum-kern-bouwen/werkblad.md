@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............  Partner: ............................................
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Leg je werkblad van D1.22 ernaast: je bouwt wat in je ontwerp staat. De **typer** typt, de **meelezer** leest het ontwerp voor en bedenkt de test. Na elke functie wissel je.
 
 ## Dit heb je nodig

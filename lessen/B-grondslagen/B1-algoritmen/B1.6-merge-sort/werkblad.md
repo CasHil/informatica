@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 **Samenvoegen:** je hebt twee gesorteerde rijen. Vergelijk steeds de eerste twee getallen die nog niet gebruikt zijn. De kleinste gaat achter in de uitkomst. Is één rij op, dan gaat de rest van de andere rij er zonder vergelijken achter.
 
 **Merge sort (sorteren door samenvoegen):** splits de rij steeds in twee helften tot je losse getallen hebt. Een rijtje van één is altijd gesorteerd. Voeg daarna steeds twee rijtjes samen tot je weer één rij hebt. Bij het splitsen kijk je niet naar de getallen: je knipt in het midden.
@@ -30,7 +32,7 @@ Uitkomst: ...................................   Aantal vergelijkingen: ........
 
 Welke getallen gingen er zonder vergelijken achter? Waarom?
 
-**b.** (havo en vwo) Hieronder staat de hele functie `samenvoegen`. Op vijf plekken staat `________`. Vul ze in.
+**b.** (havo en vwo; uitleggen, schrijven) Hieronder staat de hele functie `samenvoegen`. Op vijf plekken staat `________`. Vul ze in.
 
 ```python
 def samenvoegen(links, rechts):
@@ -57,7 +59,7 @@ Waarom zijn de twee lussen onderaan nodig? Wat gaat er mis zonder?
 
 ## Opdracht 3: samenvoegen testen (huiswerk, havo en vwo)
 
-Typ je functie uit opdracht 2b over. Zet er deze tests onder, zoals in D2.3:
+(schrijven) Typ je functie uit opdracht 2b over. Zet er deze tests onder, zoals in D2.3:
 
 ```python
 assert samenvoegen([1, 4, 6], [2, 3, 9]) == [1, 2, 3, 4, 6, 9]
@@ -66,13 +68,13 @@ assert samenvoegen([], [2, 5]) == [2, 5]
 print("Alle tests geslaagd")
 ```
 
-**a.** Welke van de drie tests is een gewoon geval en welke een randgeval?
+**a.** (uitleggen) Welke van de drie tests is een gewoon geval en welke een randgeval?
 
-**b.** Voer het programma uit. Krijg je een `AssertionError`? Zoek dan de fout in je functie.
+**b.** (traceren) Voer het programma uit. Krijg je een `AssertionError`? Zoek dan de fout in je functie.
 
-**c.** Schrijf zelf nog twee tests: één waarin `rechts` leeg is, en één met getallen die in allebei de rijen voorkomen (bijvoorbeeld `[2, 2]` en `[2]`).
+**c.** (schrijven) Schrijf zelf nog twee tests: één waarin `rechts` leeg is, en één met getallen die in allebei de rijen voorkomen (bijvoorbeeld `[2, 2]` en `[2]`).
 
-**d.** Haal de twee lussen onderaan even weg en voer de tests opnieuw uit. Bij welke test stopt het programma? Klopt dat met je antwoord bij 2b?
+**d.** (uitleggen) Haal de twee lussen onderaan even weg en voer de tests opnieuw uit. Bij welke test stopt het programma? Klopt dat met je antwoord bij 2b?
 
 ## Opdracht 4: merge sort met recursie (vwo)
 
@@ -88,13 +90,13 @@ def samenvoeg_sorteer(lijst):
     return samenvoegen(links, rechts)
 ```
 
-**a.** Vul de drie gaten in. Welke regel is het basisgeval, en welke regels zijn de recursieve stap?
+**a.** (schrijven) Vul de drie gaten in. Welke regel is het basisgeval, en welke regels zijn de recursieve stap?
 
-**b.** (huiswerk) Speel `samenvoeg_sorteer([5, 1, 7, 3])` na. Schrijf alle aanroepen op in de volgorde waarin ze beginnen, en wat elke aanroep teruggeeft. Teken de stapel kaders op het moment dat `samenvoeg_sorteer([5])` bezig is.
+**b.** (traceren; huiswerk) Speel `samenvoeg_sorteer([5, 1, 7, 3])` na. Schrijf alle aanroepen op in de volgorde waarin ze beginnen, en wat elke aanroep teruggeeft. Teken de stapel kaders op het moment dat `samenvoeg_sorteer([5])` bezig is.
 
-**c.** (huiswerk) Hoeveel keer wordt `samenvoeg_sorteer` aangeroepen bij een lijst van 8 getallen? En bij 3 getallen, zoals `[4, 1, 3]`? Wat geeft die laatste aanroep terug?
+**c.** (traceren; huiswerk) Hoeveel keer wordt `samenvoeg_sorteer` aangeroepen bij een lijst van 8 getallen? En bij 3 getallen, zoals `[4, 1, 3]`? Wat geeft die laatste aanroep terug?
 
-**d.** (huiswerk) Test je functie met 1000 willekeurige getallen. Maak de lijst met een lus en `random.randint(1, 10000)`. Controleer daarna met een tweede lus dat elk getal kleiner dan of gelijk aan het volgende is.
+**d.** (schrijven; huiswerk) Test je functie met 1000 willekeurige getallen. Maak de lijst met een lus en `random.randint(1, 10000)`. Controleer daarna met een tweede lus dat elk getal kleiner dan of gelijk aan het volgende is.
 
 ## Opdracht 5: extra
 

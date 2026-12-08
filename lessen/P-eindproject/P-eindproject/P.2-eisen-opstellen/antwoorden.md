@@ -49,7 +49,7 @@ Hier staan vier moet-eisen en geen zes; Noor heeft een klein probleem. De groepe
 
 Gecontroleerd: een programma dat M3 uitvoert geeft bij 8 komers "Genoeg: de training gaat door." en bij 7 komers "Te weinig: nog 1 speler nodig."
 
-## Yara's korting
+## Yara's korting (T1)
 
 Eis: het programma geeft 10% korting als de bestelling 20 euro of meer is.
 
@@ -62,9 +62,9 @@ De grens ligt bij 20,00: net eronder geen korting, op de grens wel. Een groep di
 
 ## Het exit-ticket
 
-1. **Eén moet-eis en waarom.** Goed: een eis uit hun lijst, en "zonder dit is het probleem niet opgelost" met de naam van het probleem ("zonder dit weet Noor niet wie er komt"). Niet goed: "omdat het belangrijk is", "omdat de gebruiker het wil".
-2. **Het criterium met een grenstest.** Goed: een invoer, een uitkomst, een getal net op en net onder de grens. Niet goed: "het werkt goed", "het is snel".
-3. **Lost je moet-lijst de probleemstelling op?** Goed: de probleemstelling wordt genoemd en er staat welke eis welk deel oplost, of wat ontbreekt. Niet goed: "ja" zonder reden.
+1. (T1) **Eén moet-eis en waarom.** Doel 1. Goed: een eis uit hun lijst, en "zonder dit is het probleem niet opgelost" met de naam van het probleem ("zonder dit weet Noor niet wie er komt"). Veelgemaakte foute antwoorden: "omdat het belangrijk is", "omdat de gebruiker het wil".
+2. (T2) **Het criterium met een grenstest.** Doel 2. Goed: een invoer, een uitkomst, een getal net op en net onder de grens. Veelgemaakte foute antwoorden: "het werkt goed", "het is snel".
+3. (I) **Lost je moet-lijst de probleemstelling op?** Doel 3. Goed: de probleemstelling wordt genoemd en er staat welke eis welk deel oplost, of wat ontbreekt. Veelgemaakt fout antwoord: "ja" zonder reden.
 
 ## Mijlpaal 2 beoordelen
 

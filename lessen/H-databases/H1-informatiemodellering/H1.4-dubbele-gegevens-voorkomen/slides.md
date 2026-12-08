@@ -33,6 +33,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit C5.1: de schooldatabase heeft de gegeven
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: C (1). Alleen de rij van Sam in leerlingen. De cijfers wijzen met een nummer naar die rij.
 Wie A kiest, telt de cijfers van Sam: hij denkt dat de woonplaats bij elk cijfer staat. Wie B kiest, denkt aan de grote lijst uit C5.1 (14 regels). Wie D telt alle cijfers.
+Tweede vraag mondeling, uit C5.4: "Hoe zet je de gegevens van twee tabellen weer samen in een zoekopdracht?" (met JOIN ... ON: de regel na ON zegt welke rij bij welke rij hoort). Ik heb dat straks nodig bij het teruglezen van een rij.
 Zeg erna: "In C5.1 kozen jullie zelf voor losse tabellen. Vorige les eindigde met de vraag hoe je voorkomt dat een feit op twee plekken staat en elkaar tegenspreekt. Vandaag zien jullie zelf wat er misgaat en leer je voor elke tabel te beslissen."
 -->
 
@@ -101,8 +102,9 @@ const stappen = [
 
 <!--
 ONTDEKKEN (0:10 tot 0:12). Eerst voorspellen, dan kijken. Klik 0: "Knip de lijst in tabellen waarin niets dubbel staat. Welke kolommen blijven bij elkaar?" De klas tekent streepjes op het werkblad (opdracht 1d), tweetallen, één minuut.
+De klas let op welke kolommen bij hetzelfde ding horen en op wat in elke tabel maar één keer staat.
 Klik 1: vier groepen: nr en datum (de uitlening zelf), lid, klas en mentor, boek en schrijver. "Klopt dit met jullie streepjes? Waar verschilt het?"
-Klik 2: de lijst is geknipt in vier tabellen. Elk lid, elke klas en elk boek staat één keer. Vraag: "Hoe weet je nu welk lid bij uitlening 4 hoort?" Een leerling: dat staat er niet meer. Dus...
+Klik 2: de lijst is geknipt in vier tabellen. Elk lid, elke klas en elk boek staat één keer. Een leerling verklaart waarom klas en mentor samen een eigen tabel krijgen. Vraag: "Hoe weet je nu welk lid bij uitlening 4 hoort?" Een leerling: dat staat er niet meer. Dus...
 Klik 3: een nummer wijst naar de rij. Dat kennen ze uit C5.1 (verwijzing en primaire sleutel) en H1.2 (een naam kan dubbel zijn, dus de sleutel is een nummer). Dit zijn de tabellen die H1.5 bouwt.
 De volgende slide geeft het kernidee een naam.
 -->
@@ -127,14 +129,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Dubbele gegevens aanwijzen en hun fouten voorspellen
-- Per kolom bepalen bij welk ding ze hoort
-- Een tabel normaliseren zonder iets te verliezen
+- Voorspellen: de fout bij wijzigen, toevoegen, verwijderen
+- Bepalen: bij elke kolom het ding noemen
+- Normaliseren: tabellen opschrijven en een rij teruglezen
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). Bewust na de ontdekking: jullie hebben het idee net zelf gevonden.
+Per doel staat een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij de controlemomenten en het exit-ticket op terug.
 Waarom dit ertoe doet: een database met dubbele gegevens spreekt zichzelf vroeg of laat tegen. Wie goed normaliseert, hoeft nooit op meer dan één plek te wijzigen. Het is ook de controle op je eigen model uit H1.1 tot en met H1.3.
 -->
 
@@ -340,17 +343,25 @@ Minder dan 80% goed: opdracht 3 op het werkblad eerst klassikaal doen en het zel
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 3, daarna 4
-- Vwo: opdracht 3, daarna 6a en 6b
-- Klaar? Opdracht 5
-- Lastig? Begin met 3a en 3b
+- Havo: 3 en 4
+- Vwo: 3, 6a en 6b
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Lastig? Begin met 3a en 3b. Klaar? Opdracht 5. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:45). Alleen starten als controle 3 en 4 goed gingen. Anders eerst opdracht 3 klassikaal.
+ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, doe dan eerst opdracht 3 klassikaal.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is en opdracht 5 en 7 doe je thuis) en klaar (opdracht 5).
+Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 3a en 3b.
 Budget: havo opdracht 3 in 7 minuten, opdracht 4 in 4. Vwo opdracht 3 in 5, opdracht 6 in 6. Papier: geen computer.
-Ik loop eerst langs de leerlingen die bij controle 3 of 4 een foute letter hadden.
+Ik loop eerst langs de leerlingen die bij controle 3 of 4 een foute letter hadden en vraag "Hoe controleer je dat je niets kwijt bent?" of "Wat is je volgende stap?".
 Wat niet af is, en opdracht 5 en 7, is huiswerk.
 -->
 
@@ -368,7 +379,7 @@ Wat niet af is, en opdracht 5 en 7, is huiswerk.
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Vraag 1 (doel 1): twee van wijzigen (je vergeet een plek), toevoegen (je moet iets verzinnen) of verwijderen (je raakt iets kwijt).
 Vraag 2 (doel 2 en 3): kamer. De kamer hoort bij de tandarts: tandartsen(tandarts, kamer), en afspraken(afspraak, patiënt, tandarts) wijst ernaar.
-Na de les sorteer ik de briefjes op vraag 2. Dat bepaalt of ik H1.5 begin met één extra splitsopgave.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik de volgende les met één extra splitsopgave op het bord, nog vóór de ophaalvraag.
 -->
 
 ---

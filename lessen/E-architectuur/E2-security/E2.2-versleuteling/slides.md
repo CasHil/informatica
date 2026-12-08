@@ -30,6 +30,7 @@ VOORKENNIS (0:00 tot 0:03). CONTROLE 1. Ophalen uit E2.1: afluisteren raakt de v
 Iedereen schrijft een letter, tegelijk omhoog, dan pas klikken.
 Wie A kiest, denkt dat meelezen het bericht blokkeert. Wie B kiest: er is niets veranderd.
 Mondelinge vervolgvraag: "In welke laag zit het meekijken?" (logische laag, de pakketjes onderweg). "Wat kun je eraan doen, zonder de wifi te veranderen?" Laat twee antwoorden komen en zeg: vandaag.
+Ophaalvraag uit een eerdere unit (D1.4): "Wat geeft 29 % 26 in Python?" (3, de rest bij delen). Ik wacht minstens drie seconden, kies de leerling met een naamstokje en laat een tweede leerling het in eigen woorden herhalen. Ik heb dit straks nodig voor het doorlopen na de Z.
 -->
 
 ---
@@ -99,14 +100,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een bericht versleutelen en ontsleutelen
-- Een sleutel afspreken met een vreemde uitleggen
-- Zeggen wat een meeluisteraar bij HTTPS ziet
+- Versleutelen, en uitleggen waarom 25 weinig is
+- Uitleggen: het sleutelprobleem en het open slot
+- Aanwijzen: wat de meeluisteraar bij HTTPS ziet
 
 </Stagger>
 
 <!--
 DOELEN (0:13 tot 0:14). Na het raadspel: de klas heeft zelf gevonden dat de sleutel het geheim is.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: elke keer dat je inlogt of iets koopt, gebeurt dit. Zonder versleuteling is open wifi een briefje dat iedereen kan lezen.
 Vwo: er komt ook een rekenvoorbeeld bij van hoe twee onbekenden een sleutel afspreken, met kleine getallen.
 -->
@@ -151,6 +153,7 @@ Reken voor bij 2^56: 7,2 · 10^16 sleutels gedeeld door 10^12 per seconde is ong
 2^128 is ongeveer 3,4 · 10^38 sleutels: 3,4 · 10^26 seconden, ongeveer 10^19 jaar. Het heelal is ongeveer 1,4 · 10^10 jaar oud: de duur is ongeveer 800 miljoen keer zo lang.
 Een computer van nu: DES was in 1998 met speciale hardware in minder dan drie dagen te kraken, daarom gebruiken we nu AES. Eén bit erbij verdubbelt het aantal sleutels.
 Bewust nog niet: hoe AES werkt.
+De klas let op hoe de tijd groeit van rij tot rij. Een leerling verklaart waarom 2^128 zo veel langer duurt dan 2^56 (elke bit erbij verdubbelt het aantal sleutels).
 Is er weinig tijd: dit is de slide die ik laat vervallen; het werkblad bevat de rekenopdracht (opdracht 6), die dan voor iedereen huiswerk is.
 -->
 
@@ -198,6 +201,7 @@ Klik 1: "Sam stuurt het open slot naar Noor. De meeluisteraar ziet het slot ook.
 Klik 2: "Noor stopt haar bericht in een kistje en klikt het slot dicht. Nu kan zelfs Noor het niet meer open krijgen."
 Klik 3: "Het kistje reist. De meeluisteraar ziet het kistje, maar hij heeft Sams sleutel niet."
 Klik 4: "Sam gebruikt zijn sleutel. Alleen Sam kan het open maken."
+De klas let bij elke klik op wat de meeluisteraar ziet. Een leerling verklaart waarom het open slot de meeluisteraar niets oplevert.
 Bewust nog niet: hoe zo'n slot in een computer werkt (twee getallen die bij elkaar horen). Slide 19 laat vwo iets anders zien: een andere manier om zonder geheim kanaal een sleutel af te spreken.
 -->
 
@@ -248,6 +252,7 @@ Klik 1: de server geeft zijn open slot. Klik 2: de browser maakt een sessiesleut
 Waarom dan niet het slot voor alles? Een sessiesleutel is veel sneller en dezelfde sleutel voor beide kanten werkt dan prima.
 Vereenvoudiging: bij het stuurtje van de sleutel in een kistje laat ik weg hoe de browser weet dat het slot echt van de winkel is (een certificaat). Moderne HTTPS (TLS 1.3) spreekt de sleutel af zoals op slide 19, met wiskunde in plaats van een kistje. Dat noem ik alleen bij vwo.
 Het slotje in de adresbalk betekent: HTTPS.
+De klas let per klik op wat er op de lijn staat. Een leerling verklaart waarom na klik 4 niets leesbaar is.
 -->
 
 ---
@@ -302,14 +307,17 @@ Wie het eerste woord fout heeft, schuift de verkeerde kant op of telt een letter
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2 en 3
-- Vwo: opdracht 4a en 4b
-- Rekenmachine mag
+- Havo: 2 en 3. Vwo: 4a en 4b
+- Alleen. Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, buur, dan ik
+- Klaar? Begin aan het huiswerk
 
 <Timer :minuten="8" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:45). Alleen starten als controle 6 goed ging.
+ZELFSTANDIG WERKEN (0:37 tot 0:45). Begin pas als controle 6 goed ging.
+Ik zeg de zes punten: wat (de route; een rekenmachine mag), hoe (alleen, de eerste twee minuten zonder hulp van mij), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 2d of een begin met opdracht 5).
+Wie bij controle 5 of 6 onder de balk bleef, werkt eerst met mij aan opdracht 2a. Daarna vraag ik bij opdracht 2 en 4 "Wat is je volgende stap?" en bij 3 "Hoe controleer je dat?".
 Eerste minuut: opstarten, opdracht opzoeken. Havo: opdracht 2a tot en met 2c (4 minuten) en opdracht 3a tot en met 3c (3 minuten). Vwo: de eerste twee minuten sta ik bij slide 19 voor de uitleg, daarna 4a en 4b (4 minuten); 3a tot en met 3c is voor vwo huiswerk.
 Huiswerk: opdracht 5 (computer, ongeveer 15 minuten) en 3d (ongeveer 3 minuten); vwo ook 3a tot en met 3c (3 minuten) en 4c en 4d (ongeveer 10 minuten). Opdracht 6 (rekenen met sleutelruimte, 10 minuten) is extra; alleen als slide 9 is vervallen is opdracht 6 voor iedereen huiswerk.
 -->
@@ -343,7 +351,7 @@ Waarom veilig: bij echte getallen heeft p ruim 600 cijfers; de meeluisteraar kan
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 een computer probeert alle 25 in een fractie van een seconde (doel 1). 2 het open slot, de publieke sleutel, wel; de private sleutel nooit (doel 2). 3 onleesbare tekens en dat je met een server praat; versleuteling beschermt de vertrouwelijkheid in de logische laag, waar de pakketjes reizen (doel 3).
-Ik sorteer op vraag 3. Veel fouten: begin E2.3 met één minuut HTTPS en de laag.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 3, dan begin ik E2.3 met één minuut HTTPS en de laag.
 -->
 
 ---

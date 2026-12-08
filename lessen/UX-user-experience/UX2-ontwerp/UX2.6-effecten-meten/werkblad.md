@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Alle apps (Fitrun, Dommel), getallen en gebruikers op dit blad zijn verzonnen. Je gebruikt de schudtest uit O2.4: `schudtest.py` voor uitkomsten als geslaagd of niet (nullen en enen) en `schudscores.py` voor cijfers. Bovenin die bestanden verander je alleen de getallen. Een uitvoer wijkt bij elke run een beetje af; dat hoort.
 
 ## Opdracht 1: Fitrun, welke versie is beter? (in de les)
@@ -31,7 +33,7 @@ Gebruikers gaven na een week een cijfer van 1 tot 5 voor "ik voel me uitgerust".
 
 **c.** Draai `schudscores.py` met deze getallen. Toevalskans: ........
 
-**d.** Schrijf de conclusie in één zin. Gebruik "aangetoond" of "niet aangetoond".
+**d.** (uitleggen) Schrijf de conclusie in één zin. Gebruik "aangetoond" of "niet aangetoond".
 
 .....................................................................................................................
 
@@ -43,7 +45,7 @@ Gebruikers gaven na een week een cijfer van 1 tot 5 voor "ik voel me uitgerust".
 
 **c.** Abonnee na dag 8. A had 124 abonnees en B 82. De test kijkt of B minstens zo veel hoger is dan A. Je wilt weten of **A** hoger is, dus draai je de versies om: GELUKT_A = 82 en GELUKT_B = 124. Toevalskans: ........ Conclusie: ........................
 
-Wat gebeurt er als je de versies niet omdraait? ..............................................................
+(uitleggen) Wat gebeurt er als je de versies niet omdraait? ..............................................................
 
 ## Opdracht 4: het besluit voor Fitrun (basis, in de les)
 

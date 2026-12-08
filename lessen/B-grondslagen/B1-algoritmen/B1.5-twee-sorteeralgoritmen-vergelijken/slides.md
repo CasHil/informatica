@@ -33,6 +33,7 @@ VOORKENNIS (0:00 tot 0:04). Ophalen uit B1.4. Iedereen schrijft, op mijn teken t
 Goed is B: het kleinste getal is 1, dat wisselt met de 5 vooraan.
 Wie A kiest, schuift alles op in plaats van te wisselen: "Dat is een andere manier. Daar komen we zo op."
 Wie C kiest, ruilt buren. Wie D kiest, doet alles in één keer.
+Mondeling, uit D1.2, een traceervraag: a = 3, b = 5, hulp = a, a = b, b = hulp. "Welke waarden hebben a en b nu?" 5 en 3. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Wie "5 en 5" zegt, vergeet het hulpvakje.
 Vervolgvraag: "Hoeveel vergelijkingen had je nodig om zeker te weten dat 1 de kleinste is?" Vier. Ik schrijf op het bord: ronde 1, 4 vergelijkingen.
 -->
 
@@ -73,14 +74,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Insertion sort stap voor stap uitvoeren
-- Vergelijkingen en wissels tellen
-- Kiezen welk algoritme past bij een rij
+- Uitvoeren: schrijf de rij na elke ronde
+- Tellen: vergelijkingen en wissels noteren
+- Kiezen: noem het algoritme en waarom
 
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). De doelen komen bewust na het kaartspel: de leerlingen hebben insertion sort al zelf bedacht.
+DOELEN (0:11 tot 0:12). De doelen komen bewust na het kaartspel: de leerlingen hebben insertion sort al zelf bedacht. Per doel een werkwoord en hoe je het laat zien: ik kom er bij de controle en het exit-ticket op terug.
 Waarom dit ertoe doet: "welk sorteeralgoritme is het snelst?" heeft geen vast antwoord. Het hangt af van wat je sorteert. Wie telt in plaats van gokt, kan dat zelf uitzoeken.
 -->
 
@@ -96,7 +97,7 @@ clicks: 12
 VOORDOEN, hardop denken (0:12 tot 0:18). Eerst afspreken wat ik tel: "Een vergelijking is twee getallen bekijken en zeggen welke groter is. Een wissel is twee kaarten ruilen van plek."
 Elke ronde dezelfde twee zinnen: "Ik pak de volgende kaart." en "Is de buur links groter?" Ja: wissel. Nee: ligt goed, ronde klaar.
 Klik 5: "Ik hoef de 3 niet meer te bekijken: links van de 5 is alles nog kleiner."
-Vanaf klik 6 zegt de klas "wissel" of "ligt goed" voor ik klik.
+Vanaf klik 6 zegt de klas "wissel" of "ligt goed" voor ik klik. Waarop de klas let: de buur links van de kaart die zakt. Na klik 12 verklaart een leerling waarom de 3 bij klik 5 niet meer bekeken hoeft te worden.
 Klik 12: zeven vergelijkingen, vijf wissels. Selection sort deed op deze rij 10 vergelijkingen en 3 wissels (op het bord). "Is dat altijd zo? Dat zoeken we uit."
 -->
 
@@ -129,6 +130,7 @@ clicks: 7
 
 <!--
 UITLEG stap 2 (0:20 tot 0:24). Eerst voorspellen, handen omhoog: wie is eerder klaar, of doen ze evenveel? Eén klik is één ronde voor allebei.
+Waarop de klas let: de twee tellers. Na klik 7 verklaart een leerling in eigen woorden waarom selection sort 28 doet.
 Klik 1: "Selection sort weet niet dat de 1 al vooraan staat. Hij moet alle zeven anderen bekijken. Insertion sort pakt de 2, vraagt één keer: is 1 groter? Nee. Klaar."
 Klik 2 tot en met 7: de klas voorspelt de tellers. Eindstand 28 en 0 tegen 7 en 0.
 Slotzin: "Selection sort merkt niet dat de rij al klaar is. Hij doet altijd hetzelfde zoekwerk." Dat is het antwoord op opdracht 2b van B1.4.
@@ -145,6 +147,7 @@ clicks: 7
 
 <!--
 UITLEG stap 2 (0:24 tot 0:27). Weer eerst voorspellen. Dit gaat sneller dan de vorige slide.
+Waarop de klas let: de twee tellers, vooral het aantal wissels van insertion sort.
 Klik 1: insertion sort laat de 7 helemaal naar voren zakken.
 Klik 4: "Bij selection sort staat na vier rondes alles al goed, maar hij blijft zoeken."
 Eindstand: selection sort 28 en 4, insertion sort 28 en 28.
@@ -238,12 +241,21 @@ Minder dan 80% goed: ronde 4 en 5 samen op het bord.
 
 - Havo: opdracht 2, dan opdracht 3
 - Vwo: opdracht 3, dan 4a tot en met 4c
-- Kaartjes mogen op tafel blijven
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Alleen. Kaartjes mogen op tafel. Klaar? Opdracht 6.
+
+</div>
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:39 tot 0:47). Alleen starten als controle 3 en 4 goed gingen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 6).
+Wie bij controle 3 of 4 fout had, werkt eerst met mij aan de makkelijkste opdracht van de route.
 Ik loop eerst langs wie bij controle 1 of 4 twijfelde.
 Huiswerk havo: opdracht 5 (ongeveer 15 minuten). Vwo: 4d en opdracht 5 (ongeveer 20 minuten). Opdracht 6 is extra.
 -->
@@ -259,7 +271,7 @@ Huiswerk havo: opdracht 5 (ongeveer 15 minuten). Vwo: 4d en opdracht 5 (ongeveer
 <!--
 EXIT-TICKET (0:47 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 4 3 2, dan 1 3 4 2, dan 1 2 3 4. Zes vergelijkingen, vier wissels. Insertion sort: elke kaart ligt meteen goed (999 tegen 499 500).
-Na de les sorteer ik op vraag 3: wie "even snel" schrijft, heeft doel 3 nog niet.
+Na de les noteer ik per antwoord het percentage. Wie "even snel" schrijft, heeft doel 3 nog niet. Is minder dan 80% goed bij vraag 3, dan stel ik aan het begin van B1.6 een extra mondelinge vraag: "En als de rij al gesorteerd is?"
 -->
 
 ---

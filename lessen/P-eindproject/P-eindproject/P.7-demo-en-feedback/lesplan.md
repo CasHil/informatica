@@ -28,13 +28,13 @@ Wat P.7 nodig heeft: een gedeelde versie waarin minstens de eerste moet-eis werk
 
 Aan het eind van deze les kan de leerling:
 
-1. een demo van het eigen product geven waarin de gebruiker zelf bedient, terwijl de makers zwijgen en haakmomenten noteren;
-2. feedback op het product van een andere groep noteren: per taak "gelukt" (zonder hulp, met hulp, niet gelukt) en per haakmoment een opmerking in drie delen (waar, wat ik merkte, voorstel);
-3. de feedback op het eigen product ordenen op last voor de gebruiker en werk voor de groep, en drie tot vijf opmerkingen kiezen voor P.8, met een reden en met minstens één opmerking die je bewust laat liggen.
+1. een demo van het eigen product **geven** (toepassen) waarin de gebruiker zelf bedient, terwijl de makers zwijgen en haakmomenten noteren. Je laat het zien door de demo te geven zonder uitleg en elk haakmoment op te schrijven (de demoronde, controle 2, exit-ticket vraag 1);
+2. feedback op het product van een andere groep **noteren** (toepassen): per taak "gelukt" (zonder hulp, met hulp, niet gelukt) en per haakmoment een opmerking in drie delen (waar, wat ik merkte, voorstel). Je laat het zien door een haakmoment in die drie delen op te schrijven (controle 1, werkblad deel A, exit-ticket vraag 2);
+3. de feedback op het eigen product **kiezen** (evalueren): ordenen op last voor de gebruiker en werk voor de groep, en drie tot vijf opmerkingen kiezen voor P.8, met een reden en met minstens één opmerking die je bewust laat liggen. Je laat het zien door bij elke opmerking last en werk in te vullen en de keuze met een reden over de gebruiker op te schrijven (controle 3, werkblad deel B en C, exit-ticket vraag 3).
 
 Waarom dit ertoe doet: een groep ziet de eigen fouten niet meer, omdat ze de weg kent. Wie een product voor een echte gebruiker maakt, moet zien hoe die gebruiker het gebruikt. En er zijn nog maar een paar lessen: je kunt niet alles doen, dus kiezen hoort bij het ontwerpen.
 
-De doelen komen op slide 6, na de ontdekking op slide 3 tot en met 5. Dat is een bewuste keuze: de leerlingen merken eerst zelf dat een demo waarin de maker bedient niets laat zien, daarna krijgt het een naam en een werkwijze.
+De doelen komen op slide 6, na de ontdekking op slide 3 tot en met 5. Dat is een bewuste keuze: de leerlingen merken eerst zelf dat een demo waarin de maker bedient niets laat zien, daarna krijgt het een naam en een werkwijze. De slide toont per doel het werkwoord en het criterium.
 
 **Dit is een projectles, en de tijdsverdeling wijkt af van het lesmodel.** Er komt geen nieuwe Python bij. Er zijn drie kleine ideeën: wie bedient (de gebruiker), hoe je een haakmoment opschrijft (de drie delen van D2.6, nu over een gebruiker), en hoe je kiest (last tegen werk). De instructie duurt ongeveer 15 minuten, in twee stukken: 12 minuten aan het begin en 3 minuten tussen de demo's en het werken. De rest is werk van de leerlingen: 17 minuten opstellen en demoronde, 13 minuten feedbacklijst met aftekenen, en 5 minuten afsluiting met het exit-ticket.
 
@@ -57,6 +57,8 @@ Vaste woorden: een **opdrachtkaart** zegt in één zin, in de woorden van de geb
 | 0:32 | Zelfstandig werken | 16 | Loopt rond, tekent af | Maakt de feedbacklijst en kiest |
 | 0:45 | Afsluiting | 17, 18 | Exit-ticket, vooruitblik | Bewaart, vult briefje in |
 
+Het langste stuk uitleg achter elkaar is de uitleg en het voordoen op slide 7 en 8: 3 minuten, met daarna twee wisbordvragen.
+
 Optelling: 2 + 4 + 1 + 3 + 2 + 1 + 8 + 8 + 2 + 1 + 13 + 5 = 50 minuten.
 
 Loopt de les uit: controle 2 (slide 10) vervalt als eerste; ik zeg de regel zelf in één zin. Scheelt dat te weinig, dan wordt het zelfstandig werken korter: stap 3 (kiezen) doe ik dan aan het begin van P.8 en de leerlingen maken stap 1 en 2 af. De twee demorondes kort ik niet in en sla ik niet over: het is het enige moment waarop iemand anders het product bedient, en het is de A3-opdracht van deze les. Het exit-ticket sla ik nooit over.
@@ -68,6 +70,7 @@ Loopt de les uit: controle 2 (slide 10) vervalt als eerste; ik zeg de regel zelf
 - Goed antwoord: C (wie het fout deed).
 - Wie A, B of D kiest, noemt een van de drie delen zelf (waar, wat ik merkte, voorstel). Dan is de vraag verkeerd gelezen, of D2.6 is niet blijven hangen: ik laat het zinnetje "waar, wat ik merkte, voorstel" hardop zeggen.
 - Vervolgvraag, mondeling: "Over wat gaat de opmerking dan wel?" Over het programma of de code, niet over de maker.
+- Tweede vraag, mondeling, uit D1.24 (een eerdere unit): "Welke drie delen had een melding van een fout?" Wat ik deed, wat ik verwachtte, wat er gebeurde. Wie dat niet weet, krijgt het straks bij slide 8 nog een keer. Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 - Brug: "Vandaag komen die opmerkingen van iemand die jullie product bedient."
 
 ## Uitleg in kleine stappen
@@ -84,8 +87,10 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 **Ontdekken (slide 3 tot en met 5, 4 minuten).**
 
 1. Slide 3. Ik vertel: een groep (Eva, Tim en Mo) heeft een voorraadhulp gemaakt voor Dewi, de beheerder van de schoolkantine. De taak: "Je hebt drie pakken melk gekocht. Zet ze in de lijst." Voor ik iets laat zien, schrijft iedereen op het wisbordje hoe vaak Dewi gaat haken: een moment waarop ze twijfelt, iets verkeerds doet of hulp nodig heeft. Bordjes omhoog; ik turf 0, 1 tot 2, en 3 of meer.
-2. Slide 4. Klik 1: de maker bedient: vier stappen, alles goed. Daarna bedient Dewi, één stap per klik: ze zoekt "gekocht" in een menu dat "levering" zegt; ze typt "Melk" met een hoofdletter (de maker zegt: kleine letters, dat telt als hulp); ze typt "3 pakken" en het programma stopt; ze ziet "melk 15" en vraagt "15 wat?". Vier haakmomenten, één keer hulp.
-3. Slide 5. Een leerling zegt in eigen woorden wat de maker niet zag. Dan: "Jij kent de weg. De gebruiker niet."
+2. Slide 4. De klas let op wat Dewi doet dat de maker niet deed. Klik 1: de maker bedient: vier stappen, alles goed. Daarna bedient Dewi, één stap per klik: ze zoekt "gekocht" in een menu dat "levering" zegt; ze typt "Melk" met een hoofdletter (de maker zegt: kleine letters, dat telt als hulp); ze typt "3 pakken" en het programma stopt; ze ziet "melk 15" en vraagt "15 wat?". Vier haakmomenten, één keer hulp.
+3. Slide 5. Een leerling verklaart in eigen woorden wat de maker niet zag. Dan: "Jij kent de weg. De gebruiker niet."
+
+**Verbinding:** op slide 8 koppel ik de drie delen van het haakmoment aan de opmerking van D2.6 en aan de melding van D1.24 (wat ik deed, verwachtte, zag): dezelfde gedachte, nu over een gebruiker in plaats van over een programma.
 
 Ik zeg tot slide 5 niets over regels. Vragen die helpen: "Wat dacht de maker bij deze stap?" en "Wat zou je zien als de maker bedient?"
 
@@ -118,7 +123,7 @@ Slotzin: "Gaat iets goed, dan schrijf ik dat ook op. Dewi begreep de lijst met p
 
 ## Begeleide inoefening en controle van begrip
 
-Drie controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag op slide 2. Ik ga pas verder als ongeveer 80% het goed heeft.
+Drie controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag op slide 2. Ik ga pas verder als ongeveer 80% het goed heeft. Bij elk moment antwoordt iedereen tegelijk op een wisbordje. Bij een mondelinge vraag wacht ik minstens drie seconden en geef ik de beurt willekeurig (naamstokjes). "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort, vóór het zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -154,15 +159,26 @@ Wie bedient: de echte gebruiker als die er is. Is die er niet, dan bedient een l
 
 ## Zelfstandig werken
 
-**Slide 16, 13 minuten.** Alleen starten als controle 3 goed ging. Anders eerst twee opmerkingen van de klas zelf op het bord, last en werk samen bepalen.
+**Slide 16, 13 minuten.** Begin pas als controle 3 goed ging. Anders eerst twee opmerkingen van de klas zelf op het bord, last en werk samen bepalen.
 
-| Stap op het werkblad | Inhoud | Richttijd | Havo | Vwo |
-| --- | --- | --- | --- | --- |
-| 1 | Alle opmerkingen op één lijst (deel B), computer of boek erbij | 3 minuten | in de les | in de les |
-| 2 | Last en werk invullen, eerst alleen, dan vergelijken | 4 minuten | in de les | in de les, plus de kolom "van wie" |
-| 3 | Drie tot vijf kiezen, met reden, en één bewust laten (deel C) | 3 minuten | drie kiezen | drie tot vijf kiezen |
-| 4 | Aftekenen: hand omhoog | 3 minuten | in de les | in de les |
-| 5 | Bronnen vergelijken: wat zag de echte gebruiker dat de klas niet zag? (deel D) | 3 minuten | niet nodig | huiswerk |
+De instructie telt mee in de dertien minuten en staat ook op de slide. Ik zeg de zes punten:
+
+- Wat: deel B en C van het werkblad, in vier stappen (zie de tabel). Vwo doet deel D als huiswerk.
+- Hoe: in de groep aan één lijst. Last en werk vult iedereen eerst alleen in. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: dertien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik loop langs de groepen en teken mijlpaal 7 af. Wat niet af komt, is huiswerk.
+- Klaar: de gekozen opmerkingen alvast omzetten in taken van minder dan twintig minuten (de extra opdracht), zonder te bouwen.
+
+| Stap op het werkblad | Soort | Inhoud | Richttijd | Havo | Vwo |
+| --- | --- | --- | --- | --- | --- |
+| 1 | vastzetting | Alle opmerkingen op één lijst (deel B), computer of boek erbij | 3 minuten | in de les | in de les |
+| 2 | verdieping | Last en werk invullen, eerst alleen, dan vergelijken | 4 minuten | in de les | in de les, plus de kolom "van wie" |
+| 3 | synthese | Drie tot vijf kiezen, met reden, en één bewust laten (deel C) | 3 minuten | drie kiezen | drie tot vijf kiezen |
+| 4 | | Aftekenen: hand omhoog | 3 minuten | in de les | in de les |
+| 5 | verdieping | Bronnen vergelijken: wat zag de echte gebruiker dat de klas niet zag? (deel D) | 3 minuten | niet nodig | huiswerk |
+
+Wie bij controle 3 fout had, werkt de eerste minuten met mij aan stap 1, de makkelijkste, en gaat daarna verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij stap 2 vraag ik "Hoe bepaal je dat dit last 3 is?", bij stap 3 "Hoe controleer je dat dit in één les past?".
 
 Haalbaarheid: de groep schrijft opmerkingen over, ze verzint ze niet nog eens. De bugkaarten uit P.6 die nog open op het takenbord staan, horen ook op de lijst (en zijn dan van wie: Z, zelf). Opstarten van de computer telt niet mee: de lijst staat op papier of in een gedeeld document dat al open is. Een groep die bij stap 2 klaar is, begint al aan stap 3 en roept mij voor het aftekenen.
 
@@ -193,7 +209,7 @@ Wat ik veel zie, en wat ik dan vraag:
 3. Welke opmerking pak je eerst aan? Waarom? (doel 3)
 4. Wat snap je nog niet?
 
-Na de les sorteer ik de briefjes op vraag 2. Wie een oordeel schrijft in plaats van wat hij zag ("het was verwarrend"), krijgt bij P.8 de vraag: "Wat zag je Dewi doen?" Vraag 3 bepaalt bij welke groepen ik in P.8 het eerst langs loop bij het plan: wie een keuze zonder reden schreef.
+Na de les noteer ik per antwoord het percentage. Vraag 1: de maker zwijgt en noteert … %, de maker legt uit … %. Vraag 2: drie delen … %, een oordeel of alleen een voorstel … %. Vraag 3: last en werk genoemd … %, keuze zonder reden … %. Is minder dan 80% goed bij vraag 2, dan laat ik aan het begin van P.8, bij het omzetten van opmerkingen naar taken (stap A), eerst bij die groepen elke opmerking terugbrengen tot wat ze zagen: "Wat zag je Dewi doen?" Is minder dan 80% goed bij vraag 3, dan loop ik tijdens het plan van P.8 als eerste langs de groepen die een keuze zonder reden schreven.
 
 Slide 18 is de vooruitblik: volgende les maak je van de gekozen opmerkingen taken, reken je uit wat erin past, en bouw je.
 
@@ -206,14 +222,20 @@ Slide 18 is de vooruitblik: volgende les maak je van de gekozen opmerkingen take
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een demo laat zien wat het product kan | De maker bedient en praat mee | Slide 4: als de maker bedient, ziet niemand een haakmoment |
-| De gebruiker doet iets fout | "Ze las niet goed", "ze typte verkeerd" | "Als drie gebruikers dit doen, zit de fout in het programma." Een haakmoment is informatie, geen fout van de gebruiker |
-| Feedback is kritiek op mij | Makers gaan in discussie, leggen uit | Elke fout die een klasgenoot nu vindt, vindt Dewi later niet meer. Ze verdedigen niets, ze vragen door |
-| Een goede tester zegt hoe het moet | Voorstel zonder waar en wat ik merkte | De drie delen; het voorstel is het laatste deel, de maker mag nee zeggen |
-| Alle feedback is even belangrijk | Antwoord D bij controle 3, alles last 3 | Eén vraag: "Kan de gebruiker haar hoofdtaak nog doen?" |
-| Wat ik niet doe, is mislukt | Een groep wil niets laten liggen | Controle 3 en de regel op slide 14: laten is een keuze. In P.8 gaat dat in het plan, in P.9 in de README |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Haakmoment | haakmoment | Een moment waarop de gebruiker twijfelt, iets verkeerds doet of hulp nodig heeft | Dewi vraagt: "15 wat?" | Een fout in de code die de gebruiker niet merkt |
+| Opdrachtkaart | opdrachtkaart | Eén taak in één zin, in de woorden van de gebruiker | "Je hebt drie pakken melk gekocht. Zet ze in de lijst." | Een kaart van het takenbord |
+| Last en werk | last, werk | Last is wat de gebruiker ervan merkt, werk is wat het de groep kost | Melk met hoofdletter: last 3, werk klein | Wat de groep leuk vindt |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een demo laat zien wat het product kan | De maker bedient en praat mee in de demoronde; het wisbordje op slide 3 zegt 0 | Eerst laten voorspellen hoe vaak Dewi blijft haken (slide 3) | Slide 4: als de maker bedient, ziet niemand een haakmoment | Hypothese |
+| De gebruiker doet iets fout | "Ze las niet goed", "ze typte verkeerd" op het formulier; controle 1, antwoord A | De vraag op slide 4: "Wat zou de maker hier gedacht hebben?" | "Als drie gebruikers dit doen, zit de fout in het programma." Een haakmoment is informatie, geen fout van de gebruiker | Hypothese |
+| Feedback is kritiek op mij | Makers gaan in discussie en leggen uit (demoronde) | Vooraf zeggen: de makers verdedigen niets, ze vragen door | Elke fout die een klasgenoot nu vindt, vindt Dewi later niet meer | Hypothese |
+| Een goede tester zegt hoe het moet | Controle 1, antwoord D: voorstel zonder waar en wat ik merkte | Slide 8: het voorstel is het laatste deel | De drie delen; de maker mag nee zeggen | Hypothese |
+| Alle feedback is even belangrijk | Controle 3, antwoord A, B of D; op de lijst is alles last 3 | Slide 14: eerst last, dan werk | Eén vraag: "Kan de gebruiker haar hoofdtaak nog doen?" | Hypothese |
+| Wat ik niet doe, is mislukt | Een groep wil niets laten liggen (deel C) | De regel op slide 14: laten is een keuze | Controle 3 en de regel op slide 14. In P.8 gaat dat in het plan, in P.9 in de README | Hypothese |
 
 ## Materiaal
 
@@ -222,5 +244,5 @@ Slide 18 is de vooruitblik: volgende les maak je van de gekozen opmerkingen take
 - [Antwoorden](antwoorden.md): de ingevulde voorbeelden van Dewi, de criteria voor mijlpaal P.7, voorbeeldantwoorden op het exit-ticket.
 - Voorbereiding: P.6 geeft de opdrachtkaart als huiswerk; controleer aan het begin van de les of elke groep er een heeft. Elke groep schrijft een opdrachtkaart (werkblad, eerste blad): opdracht 1 uit de eerste moet-eis van de eisenlijst, in de woorden van de gebruiker (contextkaart), opdracht 2 uit een andere moet-eis. Ze gebruiken het acceptatiecriterium van de eis: "Als ik 8 van 10 invoer, dan toont het 80" wordt "Je wilt weten hoeveel procent Mila er was". Heeft een groep geen opdrachtkaart, dan schrijft ze die tijdens slide 11 met mij op grond van het criterium; dat kost een minuut en gaat af van het uitleggen van de rondes. Controleer of elke echte gebruiker kan komen, op school of via een beeldverbinding. Kan dat niet, dan bedient een leerling van de andere groep; zeg dat vooraf tegen de groepen. Maak de paren groepen en de rondes. Bij een groep zonder werkend product gebruik ik de gedeelde versie van mijlpaal 5 (de kern); werkt ook die niet, dan kijkt de groep mee bij een andere groep en maakt de feedbacklijst van wat zij zag.
 - Een computer per groep met het product, zodat de gebruiker kan bedienen. Wisbordjes en stiften, briefjes voor het exit-ticket, mijn lijst voor de vraag bij het aftekenen.
-- Slide 4 en 14 gebruiken de eigen onderdelen `DemoLogboek` en `Prioriteer`. Het beeld hangt alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld. De voorraadhulp, Dewi en de groep zijn verzonnen.
+- Slide 4 en 14 gebruiken de eigen onderdelen `DemoLogboek` (dient doel 1 en 2: de klas ziet wat de maker niet ziet) en `Prioriteer` (dient doel 3). De demoronde met het formulier uit deel A dient doel 1 en 2. Het beeld hangt alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld. De voorraadhulp, Dewi en de groep zijn verzonnen.
 - Deze les toont geen foutmelding van Python op een slide.

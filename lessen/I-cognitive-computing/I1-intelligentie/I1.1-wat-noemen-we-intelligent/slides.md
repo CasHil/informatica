@@ -35,11 +35,26 @@ print(groet("Noor"))
 <Keuze :opties="['Hoi Noor!', 'Goedendag.', 'Hoi Sam!', 'Een foutmelding']" :goed="1" />
 
 <!--
-VOORKENNIS (0:00 tot 0:04). Ophalen uit D1.5 en D1.10: een functie met if en een vaste uitkomst.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.5 en D1.10: een functie met if en een vaste uitkomst.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna klikken. Antwoord: B.
 Wie A kiest, denkt dat het programma de naam zelf overneemt: dat staat nergens in de code.
 Wie C kiest, leest de if verkeerd: Noor is niet Sam.
 Zeg erbij: "Dit programma doet alleen wat de schrijver heeft bedacht. Onthoud dat voor straks." Dat is ook B1.1: een algoritme is een vaste lijst stappen.
+Tweede vraag mondeling, uit B1.1: "Wat is een algoritme?" (een stappenplan met precieze stappen dat voor elke invoer werkt en stopt). Ik wacht minstens drie seconden, kies met een naamstokje en laat een tweede leerling het in eigen woorden herhalen.
+-->
+
+---
+
+# Eerst wat intelligent is, dan hoe het werkt
+
+- I1.1: de test voor intelligent gedrag
+- I1.2: de vier processen erachter
+- Daarna: leren van voorbeelden (I2)
+
+<!--
+OVERZICHT (0:03 tot 0:04). De voorstructurering van de unit: wat levert hij op en hoe hangen de lessen samen. Ik klik niet; dit duurt één minuut.
+Zeg: "Aan het eind van deze unit weet je wat we bedoelen als we een systeem intelligent noemen en waaruit dat gedrag bestaat. Vandaag begin je met één test."
+Loop de drie punten langs: vandaag de test (I1.1), dan de vier processen (I1.2), daarna hoe een systeem leert van voorbeelden (I2). Ik verklap de ontdekking niet.
 -->
 
 ---
@@ -54,7 +69,7 @@ clicks: 2
 ONTDEKKEN (0:04 tot 0:08). Jij typt dezelfde zinnen naar twee onbekenden, P en Q. Eén klik per zin.
 Na klik 2: iedereen schrijft P, Q of "weet ik niet" op het wisbordje en steekt tegelijk op. Telt als de eerste stemming.
 Verwacht een verdeelde klas. Vraag een leerling die P koos: "Waarom?" en een die Q koos: "Waarom?"
-Zeg nog niet wie het programma is. Vraag: "Hoe kunnen we het zeker weten?" Ik wil horen: stel een vraag die het niet verwacht.
+Voor de stemming voorspelt de klas wie het programma is; ze let op wat P zegt bij iets onverwachts. Zeg nog niet wie het programma is. Vraag: "Hoe kunnen we het zeker weten?" Ik wil horen: stel een vraag die het niet verwacht.
 -->
 
 ---
@@ -67,7 +82,7 @@ clicks: 3
 
 <!--
 ONTDEKKEN (0:08 tot 0:11). Klik 1: olifant. Klik 2: rekensom. Vraag de klas vóór klik 3: "Wie is het programma?" Klik 3: P is het programma.
-Vraag: "Wat deed jullie oordeel omslaan?" Antwoord dat ik wil: P had geen antwoord op iets wat niemand had voorzien.
+Vraag: "Wat deed jullie oordeel omslaan?" Een leerling verklaart het. Antwoord dat ik wil: P had geen antwoord op iets wat niemand had voorzien.
 Wie bij de eerste stemming P koos, had gelijk, maar op de verkeerde grond. Benoem dat: in het eerste gesprek was het programma te overtuigend.
 -->
 
@@ -88,7 +103,7 @@ def antwoord(zin):
 ```
 
 <!--
-ONTDEKKEN (0:11 tot 0:14). Vier regels met een vaste vorm, geen enkele begrijpt iets. Per klik één stuk: welk antwoord uit het gesprek komt hieruit?
+ONTDEKKEN (0:11 tot 0:14). Vier regels met een vaste vorm, geen enkele begrijpt iets. Per klik één stuk: welk antwoord uit het gesprek komt hieruit? Ik loop de code na met "Ik ben moe" en noem de waarden hardop: zin is "ik ben moe", zin[7:] is "moe". Haken leerlingen af, dan laat ik hen zelf een zin door de regels volgen.
 "Ik ben moe" komt in regel 3 en 4 terecht, "Ik heb slecht geslapen" in regel 5 en 6. "Wat is groter?" valt door naar regel 9.
 Voor wie vraagt: `startswith` is waar als de zin zo begint, `strip` haalt tekens van begin en eind weg, `zin[7:]` is de zin vanaf teken 7, dus zonder "ik ben ". Dit is een eenvoudige versie van ELIZA, een gespreksprogramma uit 1966 dat veel mensen voor de gek hield.
 Vraag: "Hoeveel regels moet ik erbij schrijven om elke vraag te beantwoorden?" De klas voelt: te veel.
@@ -114,16 +129,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Met één test beoordelen of gedrag intelligent is
-- Een programma met vaste regels onderscheiden van AI
-- Kunstmatige intelligentie en cognitive computing omschrijven
+- Beoordelen: intelligent of niet, met reden
+- Aanwijzen: vaste regels of AI
+- Omschrijven: cognitive computing in één zin
 
 </Stagger>
 
 <!--
 DOELEN (0:14 tot 0:15). Na de ontdekking, zodat het spel niets verklapt.
 Waarom dit ertoe doet: in dit keuzethema bouw je zelf iets met AI. Dan moet je weten wat het wel en niet kan, en wat je er eigenlijk mee bedoelt.
-Elk doel komt terug: doel 1 bij controle 1, doel 2 bij controle 2, doel 3 bij controle 3 en in het exit-ticket.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria. Elk doel komt terug: doel 1 bij controle 1, doel 2 bij controle 2, doel 3 bij controle 3 en in het exit-ticket.
 -->
 
 ---
@@ -136,7 +151,7 @@ clicks: 4
 
 <!--
 UITLEG stap 1 (0:15 tot 0:18). Eén nieuw idee: de test voor intelligent gedrag. Wat doet het systeem in een situatie die niemand specifiek heeft uitgeschreven?
-Voor elke klik: de klas zegt wat ze verwachten. Dan klikken.
+Voor elke klik: de klas zegt wat ze verwachten. Dan klikken. Ik zeg waarop de klas let: is de situatie echt nieuw? Een leerling verklaart waarom het schaakprogramma wel en de rekenmachine niet met iets nieuws omgaat.
 Bij de rekenmachine, deur en thermostaat is er niets nieuws: één regel dekt alle gevallen. Bij het schaakprogramma is de stand echt nieuw, en toch kiest het een goede zet.
 Zeg erbij: het schaakprogramma zoekt vooruit met een slimme regel die een mens schreef. Intelligent gedrag betekent dus niet automatisch dat het systeem leert. Hoe het werkt is een andere vraag. Daar komt stap 2 op.
 -->
@@ -152,7 +167,7 @@ clicks: 1
 <!--
 CONTROLE 1 (0:18 tot 0:20). Doel 1. Wisbordjes, tegelijk omhoog. Antwoord: C.
 Wie A, B of D kiest, kijkt naar "slim lijken" in plaats van naar de test. Vraag: "Wat gebeurt er bij iets nieuws?" Eén regel dekt alles: niets nieuws.
-Minder dan 80% goed: slide 8 nog één keer, nu met "voorzien of niet" erbij als vraag per rij.
+Minder dan 80% goed: slide 9 nog één keer, nu met "voorzien of niet" erbij als vraag per rij.
 -->
 
 ---
@@ -182,7 +197,7 @@ Een systeem dat ook bij iets nieuws gedrag laat zien dat wij bij mensen intellig
 <!--
 UITLEG stap 2 (0:20 tot 0:23). Eén nieuw idee: twee soorten systemen. Links het programma van het begin (groet en P), rechts de naam voor het andere: kunstmatige intelligentie, afgekort AI.
 Eerst links, vraag: "Wat is een voorbeeld uit het begin van de les?" Dan klikken voor rechts.
-Let op de omschrijving: AI wordt gedefinieerd door het gedrag, niet door de techniek. Zo hoort P er niet bij: P laat dat gedrag niet zien. Het schaakprogramma van slide 8 wel: geen regel per stand, wel een algemene manier van vooruitzoeken.
+Let op de omschrijving: AI wordt gedefinieerd door het gedrag, niet door de techniek. Zo hoort P er niet bij: P laat dat gedrag niet zien. Het schaakprogramma van slide 9 wel: geen regel per stand, wel een algemene manier van vooruitzoeken.
 Bewust nog niet: hoe AI het doet (leren van voorbeelden, volgende les en I2.1).
 -->
 
@@ -214,7 +229,7 @@ clicks: 1
 <!--
 CONTROLE 2 (0:26 tot 0:28). Doel 2. Wisbordjes. Antwoord: A.
 Pas de drie vragen toe: doel is duidelijk, wat is nieuw? Niets, elke knop heeft één regel.
-Wie B kiest, vindt "slim" en "AI" hetzelfde: terug naar slide 8 en de test.
+Wie B kiest, vindt "slim" en "AI" hetzelfde: terug naar slide 9 en de test.
 Wie C kiest, twijfelt omdat de lift automatisch gaat: de regel is wel automatisch, maar niet nieuw.
 Minder dan 80% goed: een tweede voorbeeld op het bord (een sluisdeur op een timer) voor ik verder ga.
 -->
@@ -262,7 +277,7 @@ clicks: 1
 <!--
 CONTROLE 3 (0:30 tot 0:32). Doel 3. Wisbordjes. Antwoord: D.
 Wie A kiest, verwart snelheid met intelligentie. Wie B of C kiest, kijkt naar een traditioneel programma.
-Minder dan 80% goed: slide 13 nog één keer, met de drie werkwoorden hardop.
+Minder dan 80% goed: slide 14 nog één keer, met de drie werkwoorden hardop.
 -->
 
 ---
@@ -293,13 +308,21 @@ Minder dan 80% goed: opdracht 1 systeem 4 klassikaal voor ik de klas loslaat.
 
 - Havo: opdracht 2 en 3
 - Vwo: opdracht 2 en 4
-- Klaar? Opdracht 5
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 5. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:45). Alleen starten als controle 1 tot 4 goed gingen.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is en opdracht 5 doe je thuis) en klaar (opdracht 5).
+Wie bij controle 1 tot 4 onder de balk zat, werkt eerst met mij aan opdracht 2a en b. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Alles is op papier te doen. Opdracht 5 (computer) is huiswerk of extra. Havo: opdracht 2 (5 min) en 3 (3 min). Vwo: opdracht 2 (4 min) en 4a en 4b (4 min), 4c is huiswerk.
 -->
 
@@ -314,7 +337,7 @@ Alles is op papier te doen. Opdracht 5 (computer) is huiswerk of extra. Havo: op
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 Wat doet het bij een situatie die niemand voorzag? 2 Bijvoorbeeld een lift en een foto-app die honden vindt. 3 AI die waarneemt, leert en redeneert en met een mens samenwerkt.
-Ik sorteer de briefjes op vraag 1 en 2: die bepalen hoe ik I1.2 begin.
+Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 1, dan stel ik aan het begin van I1.2 de ophaalvraag over de test nog een keer.
 -->
 
 ---

@@ -18,21 +18,21 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. een recursieve functie op een lijst met de hand naspelen: de kaders tekenen en de uitkomst voorspellen;
-2. in een recursieve functie het basisgeval en de recursieve stap aanwijzen en invullen, en uitleggen wat er misgaat als het basisgeval ontbreekt of als de lijst niet kleiner wordt;
-3. een eenvoudige lus met een totaal omzetten naar een recursieve functie en zeggen welk vakje in de lus verandert en in de recursie niet.
+1. een recursieve functie op een lijst met de hand **naspelen** (toepassen). Je laat het zien door de kaders te tekenen en de uitkomst op te schrijven;
+2. in een recursieve functie het basisgeval en de stap **invullen** en de fout **benoemen** als het basisgeval ontbreekt of de lijst niet kleiner wordt (toepassen). Je laat het zien door de ontbrekende stukken in te vullen en bij een kapotte functie de foutmelding te noemen;
+3. een lus met een totaal en de recursieve versie **vergelijken** (analyseren). Je laat het zien door te zeggen welk vakje in de lus verandert, wat in de recursie daarvoor in de plaats komt, en welk deel van de lus het basisgeval wordt. Zelf omzetten oefent het werkblad (opdracht 4).
 
 Waarom dit ertoe doet: in het functionele paradigma verandert niets nadat het is gemaakt (J1.2). Een lus kan dan niet, want een lus leeft van een vakje dat steeds een nieuwe waarde krijgt. Herhalen gaat daar met een functie die zichzelf aanroept. Wie dit snapt, begrijpt waarom talen als Haskell geen `for` of `while` hebben, en kan in J1.7 een probleem op drie manieren oplossen en de manieren vergelijken.
 
-De doelen komen op slide 6, na het spel. Dat is een bewuste keuze: de leerlingen vinden eerst zelf dat je een rij kunt optellen zonder iets door te krassen, en dat iemand het antwoord zonder te vragen moet weten.
+De slide toont per doel het werkwoord en het criterium. De doelen komen op slide 6, na het spel. Dat is een bewuste keuze: de leerlingen vinden eerst zelf dat je een rij kunt optellen zonder iets door te krassen, en dat iemand het antwoord zonder te vragen moet weten.
 
-Vaste woorden in deze les: **recursie** en een **recursieve functie** (een functie die zichzelf aanroept). Het **basisgeval** is de invoer waarbij de functie het antwoord meteen geeft: hier de lege lijst. De **recursieve stap** is de aanroep van zichzelf met een kleinere invoer: hier de **rest** van de lijst (`lijst[1:]`). **Kader** en **bladwijzer** gebruik ik zoals in D1.12. De voorbeelden heten overal `som`, `aantal` en `product`.
+Vaste woorden in deze les: **recursie** en een **recursieve functie** (een functie die zichzelf aanroept). Het **basisgeval** is de invoer waarbij de functie het antwoord meteen geeft: hier de lege lijst. De **stap** is de aanroep van zichzelf met een kleinere invoer: hier de **rest** van de lijst (`lijst[1:]`). **Kader** en **bladwijzer** gebruik ik zoals in D1.12. De voorbeelden heten overal `som`, `aantal` en `product`.
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Vraag over de lus met een totaal, wisbordjes | Schrijft een letter, steekt het bordje op |
+| 0:00 | Voorkennis activeren | 2 | Vraag over de lus met een totaal, wisbordjes, en een mondelinge vraag uit B2.2 | Schrijft een letter, houdt het bordje omhoog, antwoordt |
 | 0:04 | Ontdekken | 3, 4, 5 | Laat vier leerlingen de rij spelen met de regel dat niets doorgekrast mag worden, daarna de animatie | Bedenkt in tweetallen wat iedereen zegt, voorspelt de antwoorden |
 | 0:12 | Leerdoelen | 6 | Benoemt de drie doelen en het waarom | Luistert |
 | 0:13 | Uitleg stap 1 | 7 | De rest van een lijst, voorspellen met `lijst[0]` en `lijst[1:]` | Schrijft de uitkomst op en kijkt dan |
@@ -45,6 +45,8 @@ Vaste woorden in deze les: **recursie** en een **recursieve functie** (een funct
 | 0:34 | Begeleide inoefening en controle 4 | 16 | 1a op het bord, 1b in tweetallen, 1c alleen | Werkblad opdracht 1 |
 | 0:39 | Zelfstandig werken | 17 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route, bijna alles op papier |
 | 0:46 | Afsluiting | 18, 19 | Exit-ticket, vooruitblik | Vult briefje in |
+
+Het langste stuk uitleg achter elkaar is het voordoen op slide 8: 6 minuten, waarin de klas bij elk kader hardop antwoordt op "In welk kader ben ik?".
 
 Optelling: 4 + 8 + 1 + 3 + 6 + 2 + 3 + 2 + 3 + 2 + 5 + 7 + 4 = 50 minuten.
 
@@ -69,6 +71,7 @@ Welke waarden staan na elkaar in het vakje `totaal`? Iedereen schrijft een lette
 - Wie B (0, 8) kiest, ziet alleen begin en eind en niet wat er onderweg gebeurt.
 - Wie D (3, 4, 8) kiest, vergeet de beginwaarde 0.
 - Vervolgvraag, mondeling: "Hoe vaak is de inhoud van dat ene vakje veranderd?" Vier keer. Dat veranderen is de toestand uit J1.1, en het is straks het hele punt.
+- Tweede ophaalvraag, mondeling, uit B2.2: "Je legt borden op een stapel. Welk bord pak je als eerste weer weg?" Het laatste dat erop kwam. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Dat heb ik straks nodig bij de kaders die op elkaar liggen. Wie "het onderste" zegt, denkt aan een rij en niet aan een stapel.
 
 Valt de ophaalvraag tegen (minder dan 80% goed), dan speel ik de lus op het bord na met een vakje `totaal` dat ik doorkras. Het doorkrassen is ook de aanloop naar het spel.
 
@@ -92,11 +95,13 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 
 Bewust niet in deze les: recursie als snelheidswinst (dat is het niet), de grens van de stapel verhogen, en bomen of geneste lijsten. Wat J1.7 later nodig heeft, vult J1.7 zelf in.
 
+**Verbinding:** op slide 8 zeg ik bij klik 6 dat de drie kaders Sam, Noor en de lege stoel van het spel zijn (van spel naar geheugenbeeld), en op slide 14 zet ik de lus van de ophaalvraag naast de recursie (van lus naar recursie).
+
 **Ontdekken (slide 3, 4 en 5, 8 minuten).**
 
 1. Slide 3, eerst de gewone manier (1 minuut). Vier leerlingen staan voor de klas op een rij, elk met een kaartje: 3, 1, 4 en 2. Naast de laatste staat een lege stoel. Ik loop langs de rij met een totaal op het bord en kras het steeds door: 0, 3, 4, 8, 10. De klas telt hoe vaak het vakje veranderde: vijf waarden, vier keer veranderd.
 2. Dan de nieuwe regel (slide 3, 3 minuten): op het bord mag niets worden doorgekrast, en niemand mag een tussentotaal bijhouden. Iedereen ziet alleen zijn eigen kaartje en mag zijn buur rechts iets vragen. Ik vraag alleen de eerste leerling: "Wat is de som van de hele rij?" In tweetallen bedenkt de klas wat elke leerling zegt (werkblad Ontdekken a en b). Ik laat daarna de vier leerlingen het uitspreken. Wat vaak gebeurt: eerst klinkt het als "ik weet het niet", dan zegt iemand "ik vraag Noor". Als niemand het bedenkt: "Wat kan Sam zelf weten? Wat moet hij aan Noor vragen?"
-3. Slide 4 (3 minuten). Hetzelfde in beeld: de vraag gaat naar rechts (vier klikken), de lege stoel zegt 0 (klik 5), de antwoorden komen terug (klik 6 tot en met 9). Eerst voorspellen, per klik zegt de klas het getal. Vraag bij klik 5: "Waarom niet 1?" Een andere som van niemand dan 0 maakt elke uitkomst fout (werkblad Ontdekken d).
+3. Slide 4 (3 minuten). Hetzelfde in beeld: de vraag gaat naar rechts (vier klikken), de lege stoel zegt 0 (klik 5), de antwoorden komen terug (klik 6 tot en met 9). Eerst voorspellen, per klik zegt de klas het getal. De klas let op welke leerling als eerste zijn antwoord weet; een leerling verklaart waarom dat de lege stoel is. Vraag bij klik 5: "Waarom niet 1?" Een andere som van niemand dan 0 maakt elke uitkomst fout (werkblad Ontdekken d).
 4. Slide 5 (1 minuut). De ontdekking in één zin. Nu krijgt het een naam: recursie.
 
 Ik zeg tot slide 5 de woorden recursie, basisgeval en functie niet. Vragen die helpen: "Wie in de rij kon antwoorden zonder te vragen?", "Wat zou er gebeuren zonder lege stoel?". Vwo-leerlingen kennen dit uit D1.28: ik vraag hen niets te verklappen en de rol van de laatste leerling te spelen.
@@ -105,7 +110,7 @@ Ik zeg tot slide 5 de woorden recursie, basisgeval en functie niet. Vragen die h
 
 **Slide 7, 3 minuten.** Voorspellen: bij elke rij eerst iedereen laten schrijven, dan klikken. Mijn zinnen: "`lijst[0]` is de plek met index 0: het eerste getal, 3. `lijst[1:]` betekent: vanaf index 1. Dat is alles behalve het eerste, een nieuwe lijst, `[1, 4]`. En `[4][1:]`: er is niets na het eerste. Dat is de lege lijst. Dat is de lege stoel."
 
-**Slide 8, 6 minuten.** De functie `som(lijst)` en de aanroep `som([3, 1])`. Ik speel de computer, één klik per denkstap. Bij elk kader stel ik dezelfde twee vragen: "In welk kader ben ik?" en "Weet dit kader het antwoord al?"
+**Slide 8, 6 minuten.** De functie `som(lijst)` en de aanroep `som([3, 1])`. Ik speel de computer, één klik per denkstap. Ik loop de code regel voor regel na en noem de waarden van `lijst` hardop. Haken leerlingen af (ze kunnen niet zeggen in welk kader ik ben), dan zet ik de klik terug en laat ik een leerling het kader aanwijzen waar ik net was. Bij elk kader stel ik dezelfde twee vragen: "In welk kader ben ik?" en "Weet dit kader het antwoord al?"
 
 | Klik | Regel | Wat ik zeg |
 | --- | --- | --- |
@@ -121,17 +126,17 @@ Ik zeg tot slide 5 de woorden recursie, basisgeval en functie niet. Vragen die h
 | 10 | 4 | "Ook dat kader verdwijnt. Terug in het kader waar lijst [3, 1] is. Op de plek van som([1]) staat 1. 3 plus 1 is 4." |
 | 11 | 6 | "Het laatste kader verdwijnt. Op de plek van de aanroep staat 4. Dat print ik." |
 
-Na klik 6 wijs ik op de stapel: "Dit zijn de leerlingen die stonden te wachten. Elk kader onthoudt zijn eigen lijst en zijn eigen plek." Na klik 11: "De vragen gingen omhoog op de stapel, de antwoorden kwamen van boven naar beneden terug. En zie je een vakje dat veranderde? Nee. Elk kader kreeg zijn lijst één keer."
+De klas let op de stapel kaders, en een leerling verklaart waarom het kader met `[3, 1]` blijft liggen. Na klik 6 wijs ik op de stapel: "Dit zijn de leerlingen die stonden te wachten. Elk kader onthoudt zijn eigen lijst en zijn eigen plek." Na klik 11: "De vragen gingen omhoog op de stapel, de antwoorden kwamen van boven naar beneden terug. En zie je een vakje dat veranderde? Nee. Elk kader kreeg zijn lijst één keer."
 
 **Slide 10, 1 minuut.** Dezelfde functie met regelnummers en namen. Klik 1: regel 2 en 3. "Hier roept de functie zichzelf niet aan. Dit is het antwoord dat je zo weet: het basisgeval." Klik 2: regel 4. "Hier roept de functie zichzelf aan met de rest. De rest is korter dan de lijst, dus elke stap komt dichter bij de lege lijst. Dat is de recursieve stap."
 
-**Slide 11 en 12, 2 minuten.** Eerst voorspellen. Slide 11: "Ik haal regel 2 en 3 weg. Wat gebeurt er bij `som([3, 1])`?" Dan klikken: "som([3, 1]) vraagt som([1]), die vraagt som([]). Nu staat daar `lijst[0]` bij een lege lijst. Er is geen eerste getal: IndexError." Slide 12: "Hier is het basisgeval er wel, maar in regel 4 mist de `[1:]`. De lijst wordt nooit kleiner, dus de lege lijst komt nooit. Elke aanroep wacht op een nieuwe aanroep. Na ongeveer duizend kaders grijpt Python in: RecursionError." Ik benoem het verschil met een eeuwige `while`-lus: die blijft draaien, deze stopt met een melding, omdat elk wachtend kader geheugen kost.
+**Slide 11 en 12, 2 minuten.** Eerst voorspellen; de klas let op wat er bij de lege lijst gebeurt en op de `[1:]` in regel 4, en een leerling verklaart de foutmelding. Slide 11: "Ik haal regel 2 en 3 weg. Wat gebeurt er bij `som([3, 1])`?" Dan klikken: "som([3, 1]) vraagt som([1]), die vraagt som([]). Nu staat daar `lijst[0]` bij een lege lijst. Er is geen eerste getal: IndexError." Slide 12: "Hier is het basisgeval er wel, maar in regel 4 mist de `[1:]`. De lijst wordt nooit kleiner, dus de lege lijst komt nooit. Elke aanroep wacht op een nieuwe aanroep. Na ongeveer duizend kaders grijpt Python in: RecursionError." Ik benoem het verschil met een eeuwige `while`-lus: die blijft draaien, deze stopt met een melding, omdat elk wachtend kader geheugen kost.
 
 **Slide 14, 3 minuten.** Links de lus, rechts de recursie, met regelnummers. Voor de klikken: "Wat in de linkerfunctie hoort bij de lege stoel?" Klik 1: "`totaal = 0` is de som van niemand. In de recursie is dat het basisgeval, 0." Klik 2: "De lus loopt de lijst af en telt elk getal erbij. De recursie telt het eerste erbij en geeft de rest door." Klik 3: "Kijk naar het vakje `totaal` links. Het verandert vier keer. Rechts is er niets om te kleuren: elk kader krijgt zijn lijst één keer en geeft één keer iets terug." Dan eerlijk: "In Python is de lus korter en sneller. De winst van recursie is hier niet snelheid, maar dat niets verandert."
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. De ophaalvraag (slide 2) en de voorspellingen op slide 4, 7, 11 en 12 zijn geen controlemomenten.
+Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje; een tweede leerling herhaalt een goed antwoord in eigen woorden. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken. De ophaalvraag (slide 2) en de voorspellingen op slide 4, 7, 11 en 12 zijn geen controlemomenten.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -157,27 +162,36 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 17, 7 minuten.** Alleen starten als moment 3 en 4 goed gingen. Anders maak ik de tabel van 1c samen af op het bord en kort ik het zelfstandig werken in; wat dan niet lukt, wordt huiswerk.
+**Slide 17, 7 minuten.** Begin pas als moment 3 en 4 goed gingen. Gingen ze niet goed, maak dan eerst de tabel van 1c samen af op het bord en kort het zelfstandig werken in; wat dan niet lukt, wordt huiswerk.
 
-| Opdracht | Inhoud | Basisroute | Verdiepingsroute |
-| --- | --- | --- | --- |
-| 2a | `som([2, 5, 1])` naspelen met de kaders | in de les (3 min) | overslaan |
-| 2b | `product([2, 3, 4])` naspelen | huiswerk (3 min) | in de les (3 min) |
-| 3a | Kapotte functie: geen basisgeval, welke fout | in de les (2 min) | overslaan |
-| 3b | Kapotte functie: de lijst wordt niet kleiner | in de les (2 min) | overslaan |
-| 3c | Basisgeval met de verkeerde waarde, `product` geeft altijd 0 | huiswerk (3 min) | in de les (2 min) |
-| 3d | Een basisgeval op `len(lijst) == 1`: wat gaat mis bij een lege lijst | overslaan | in de les (2 min) |
-| 4a | `product` zelf schrijven en testen (computer) | huiswerk (10 min) | huiswerk (8 min) |
-| 4b | `kwadrateer`: een lijst teruggeven zonder `append` (computer) | extra | huiswerk (10 min) |
-| 5 | `omkeren` van een tekst (computer) | extra | huiswerk (10 min) |
-| 6 | De uitkomst als parameter meegeven (`som_acc`) (computer) | overslaan | huiswerk (12 min) |
-| 7 | `maximum` zonder `max` over de hele lijst (computer) | extra | extra |
+De instructie telt mee in de zeven minuten en staat ook op de slide:
 
-Wat de leerling in zeven minuten doet. Basisroute: opdracht 2a (3 minuten, op papier), dan 3a en 3b (4 minuten). Verdiepingsroute: 2b (3 minuten), dan 3c en 3d (4 minuten), alles op papier. Wie sneller is, begint aan 4a, maar de computer opstarten kost al twee minuten, dus de rest wordt huiswerk. Wie welke route neemt: ik wijs de basisroute aan voor wie bij moment 1 of 4 twijfelde, de rest kiest zelf.
+- Wat: basisroute opdracht 2a, 3a en 3b; verdiepingsroute opdracht 2b, 3c en 3d.
+- Hoe: alleen, op papier. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: zeven minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Opdracht 4 en verder is huiswerk.
+- Klaar: opdracht 7.
+
+| Opdracht | Soort | Inhoud | Basisroute | Verdiepingsroute |
+| --- | --- | --- | --- | --- |
+| 2a | vastzetting | `som([2, 5, 1])` naspelen met de kaders | in de les (3 min) | overslaan |
+| 2b | vastzetting | `product([2, 3, 4])` naspelen | huiswerk (3 min) | in de les (3 min) |
+| 3a | vastzetting | Kapotte functie: geen basisgeval, welke fout | in de les (2 min) | overslaan |
+| 3b | vastzetting | Kapotte functie: de lijst wordt niet kleiner | in de les (2 min) | overslaan |
+| 3c | verdieping | Basisgeval met de verkeerde waarde, `product` geeft altijd 0 | huiswerk (3 min) | in de les (2 min) |
+| 3d | verdieping | Een basisgeval op `len(lijst) == 1`: wat gaat mis bij een lege lijst | overslaan | in de les (2 min) |
+| 4a | synthese | `product` zelf schrijven en testen (computer) | huiswerk (10 min) | huiswerk (8 min) |
+| 4b | synthese | `kwadrateer`: een lijst teruggeven zonder `append` (computer) | extra | huiswerk (10 min) |
+| 5 | synthese | `omkeren` van een tekst (computer) | extra | huiswerk (10 min) |
+| 6 | verdieping | De uitkomst als parameter meegeven (`som_acc`) (computer) | overslaan | huiswerk (12 min) |
+| 7 | synthese | `maximum` zonder `max` over de hele lijst (computer) | extra | extra |
+
+Wat de leerling in zeven minuten doet. Basisroute: opdracht 2a (3 minuten, op papier), dan 3a en 3b (4 minuten). Verdiepingsroute: 2b (3 minuten), dan 3c en 3d (4 minuten), alles op papier. Wie sneller is, begint aan 4a, maar de computer opstarten kost al twee minuten, dus de rest wordt huiswerk. Wie welke route neemt: ik wijs de basisroute aan voor wie bij moment 1 of 4 twijfelde, de rest kiest zelf. Wie bij moment 3 of 4 onder de balk zat, werkt de eerste minuten met mij aan de makkelijkste opdracht, 2a, en gaat daarna zelfstandig verder.
 
 Huiswerk basisroute: 2b, 3c en 4a, ongeveer 25 minuten. Huiswerk verdiepingsroute: 4a, 4b, 5 en 6, ongeveer 40 minuten, op de computer.
 
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel zie: bij 2a de tabel van onder naar boven invullen in plaats van eerst alle vragen, bij 3b de `[1:]` zien maar niet nagaan dat hij ontbreekt, en bij 3c het basisgeval zien maar niet het resultaat narekenen. Mijn vaste vraag: "Teken de kaders. Welk kader is als eerste klaar?"
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel zie: bij 2a de tabel van onder naar boven invullen in plaats van eerst alle vragen, bij 3b de `[1:]` zien maar niet nagaan dat hij ontbreekt, en bij 3c het basisgeval zien maar niet het resultaat narekenen. Mijn vaste vraag: "Teken de kaders. Welk kader is als eerste klaar?" Ik geef opmerkingen over de aanpak, geen cijfer. Mijn vraag op aanpakniveau: "Hoe controleer je dat je tabel klopt?"
 
 ## Afsluiting (exit-ticket)
 
@@ -188,7 +202,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel 
 3. Een lus voor `dubbel_som` heeft een vakje dat steeds verandert. Welk? En wat verandert er in de recursieve versie? (doel 3; antwoord: `totaal`; in de recursie niets: elk kader krijgt zijn lijst één keer en het antwoord komt terug via `return`)
 4. Wat snap je nog niet?
 
-Na de les sorteer ik de briefjes op vraag 1. Wie iets anders dan 0 schrijft, ziet het basisgeval nog niet als het antwoord bij de lege lijst. Die leerlingen geef ik hun briefje terug met de vraag om `dubbel_som([])` hardop te beantwoorden en dan `dubbel_som([5])` na te spelen, twee kaders ver. Ik beloof geen tijd in J1.5: die les gaat over een ander idee.
+Na de les noteer ik per antwoord het percentage. Vraag 1: 0 … %, `lijst[0]` of 1 … %, anders … %. Vraag 2: 10 … %, 5 … %, 8 … %, anders … %. Vraag 3: vakje `totaal` en "niets verandert" beide goed … %, alleen `totaal` … %, anders … %. Is minder dan 80% goed bij vraag 1 of 2, dan begin ik de volgende les met één extra recursieve functie om na te spelen op het bord, twee kaders ver. Wie iets anders dan 0 schrijft, ziet het basisgeval nog niet als het antwoord bij de lege lijst. Die leerlingen geef ik hun briefje terug met de vraag om `dubbel_som([])` hardop te beantwoorden en dan `dubbel_som([5])` na te spelen, twee kaders ver. Ik beloof geen tijd in J1.5: die les gaat over een ander idee.
 
 Slide 19 is de vooruitblik: vandaag zat de herhaling in een functie die zichzelf aanroept, zonder dat een vakje veranderde. Volgende les kijken we naar een ander paradigma.
 
@@ -202,23 +216,29 @@ Slide 19 is de vooruitblik: vandaag zat de herhaling in een functie die zichzelf
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| De functie begint opnieuw en de oude lijst is weg | Antwoord A bij moment 1; kan bij de terugkeer niet zeggen wat `lijst` daar is | Slide 8, klik 4 tot en met 6: drie kaders, drie vakjes `lijst`. Het spel: elke leerling houdt zijn eigen kaartje vast |
-| De lege lijst heeft geen kader of telt niet mee | Antwoord A bij moment 1; vergeet het basisgeval in opdracht 1 | De lege stoel: zonder die stoel weet niemand het antwoord |
-| Recursie is een lus: na de aanroep ga je terug naar boven | Verwacht dat het antwoord al bij de eerste aanroep klaar is | Slide 8, klik 9 en 10: na de terugkeer gaat het kader verder bij zijn bladwijzer |
-| Het basisgeval is altijd 0 | Antwoord A bij moment 3; `product` geeft altijd 0 | Slide 14, klik 1: het basisgeval is de beginwaarde van de lus. Opdracht 3c |
-| Een RecursionError is hetzelfde als een eeuwige lus | Zegt "het loopt vast" | Slide 12: de stapel groeit en raakt vol, Python stopt zelf met een melding |
-| Zonder basisgeval krijg je ook een RecursionError | Antwoord B bij moment 2 | Slide 11: de lijst wordt wel kleiner, tot hij leeg is, en dan ontbreekt de eerste. Een IndexError |
-| Recursie is sneller of slimmer dan een lus | Zegt "recursie is beter" bij de afsluiting | Slide 14, laatste zin: in Python is de lus korter en sneller. Recursie verandert niets, daar draait het hier om. Opdracht 6c: ook de versie met een parameter loopt bij 2000 getallen tegen de grens aan |
-| Een parameter wordt in de aanroep aangepast, zoals `append` | Verwacht dat `lijst[1:]` de oude lijst korter maakt | Slide 7: `lijst[1:]` geeft een nieuwe lijst, de oude blijft zoals hij was |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Basisgeval | basisgeval | Het antwoord dat de functie meteen weet, zonder zichzelf aan te roepen | `return 0` bij de lege lijst | `return lijst[0]` bij de lege lijst |
+| Stap | stap | De aanroep van zichzelf met een kleinere invoer, de rest van de lijst | `lijst[0] + som(lijst[1:])` | `som(lijst)` |
+| Kader | kader | De tijdelijke vakjes van één aanroep, met een eigen `lijst` | Het kader waar `lijst` `[1]` is | Het hoofdprogramma |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| De functie begint opnieuw en de oude lijst is weg | Moment 1, antwoord A; de leerling kan bij de terugkeer niet zeggen wat `lijst` daar is | Het spel: elke leerling houdt zijn eigen kaartje vast | Slide 8, klik 4 tot en met 6: drie kaders, drie vakjes `lijst` | Hypothese |
+| De lege lijst heeft geen kader of telt niet mee | Moment 1, antwoord A; het basisgeval ontbreekt in opdracht 1 | De lege stoel op slide 4, klik 5 | Zonder die stoel weet niemand het antwoord: spel nog eens | Hypothese |
+| Recursie is een lus: na de aanroep ga je terug naar boven | De leerling verwacht dat het antwoord al bij de eerste aanroep klaar is | Slide 8: "In welk kader ben ik?" bij elke klik | Slide 8, klik 9 en 10: na de terugkeer gaat het kader verder bij zijn bladwijzer | Götschi, Sanders en Galpin (2003), "Mental models of recursion", SIGCSE |
+| Het basisgeval is altijd 0 | Moment 3, antwoord A; `product` geeft altijd 0 | Slide 14, klik 1 vooraf noemen: het basisgeval is de beginwaarde van de lus | Opdracht 3c en slide 14, klik 1 | Hypothese |
+| Een RecursionError is hetzelfde als een eeuwige lus | De leerling zegt "het loopt vast" | Slide 12 eerst laten voorspellen | Slide 12: de stapel groeit en raakt vol, Python stopt zelf met een melding | Hypothese |
+| Zonder basisgeval krijg je ook een RecursionError | Moment 2, antwoord B | Slide 11 en 12 na elkaar laten voorspellen | Slide 11: de lijst wordt wel kleiner, tot hij leeg is, en dan ontbreekt de eerste. Een IndexError | Hypothese |
+| Recursie is sneller of slimmer dan een lus | De leerling zegt "recursie is beter" bij de afsluiting | Slide 14: eerlijk zeggen dat de lus korter en sneller is | Slide 14, laatste zin: recursie verandert niets, daar draait het hier om. Opdracht 6c: ook de versie met een parameter loopt bij 2000 getallen tegen de grens aan | Hypothese |
+| Een parameter wordt in de aanroep aangepast, zoals `append` | De leerling verwacht dat `lijst[1:]` de oude lijst korter maakt | Slide 7: de oude lijst eerst laten voorspellen | Slide 7: `lijst[1:]` geeft een nieuwe lijst, de oude blijft zoals hij was | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- J1.4` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Vier kaartjes met 3, 1, 4 en 2 en een stoel of krukje voor het spel op slide 3, plus bordruimte voor het doorkrassen.
+- Vier kaartjes met 3, 1, 4 en 2 en een stoel of krukje voor het spel op slide 3, plus bordruimte voor het doorkrassen. Het spel dient doel 1: de klas ontdekt dat elk deel alleen zijn eigen getal en het antwoord van de rest nodig heeft.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 4 tot en met 7. De opdracht Ontdekken en opdracht 1, 2 en 3 zijn op papier.
 - De foutmeldingen op slide 11 en 12 (`IndexError: list index out of range` en `RecursionError: maximum recursion depth exceeded`) zijn die van Python 3.11 en nieuwer (nagelopen met 3.13). Wat op oudere versies anders is: tot en met Python 3.10 staat er achter de melding bij `RecursionError` vaak nog een stuk, zoals ` in comparison` (bij een vergelijking als `len(lijst) == 0`); de eerste vijf woorden zijn in elke versie van Python 3 gelijk. De `IndexError` is in elke versie gelijk. Boven de melding staat in elke versie een regel als `[Previous line repeated 996 more times]`; het getal verschilt. De grens zelf is standaard 1000 kaders; in een omgeving als Thonny kan hij iets lager uitvallen.
-- Slide 4 gebruikt het eigen onderdeel `RijSom` (vier leerlingen met een getal, een lege stoel, de vraag naar rechts en de antwoorden naar links). Slide 8 gebruikt de gedeelde `GeheugenSpoor`, met drie kaders op de stapel. Slide 14 gebruikt het eigen onderdeel `Vertaal` (twee stukken code naast elkaar met paren die per klik oplichten). Alle drie hangen alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.
+- Slide 4 gebruikt het eigen onderdeel `RijSom` (vier leerlingen met een getal, een lege stoel, de vraag naar rechts en de antwoorden naar links; dient doel 1). Slide 8 gebruikt de gedeelde `GeheugenSpoor`, met drie kaders op de stapel (doel 1). Slide 14 gebruikt het eigen onderdeel `Vertaal` (twee stukken code naast elkaar met paren die per klik oplichten; doel 3). Alle drie hangen alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.

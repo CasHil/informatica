@@ -32,6 +32,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit D2.2: de drie soorten fouten.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is C: het programma loopt tot het eind en doet iets anders dan je bedoelde.
 Wie A of B kiest, haalt de soorten door elkaar: die twee geven altijd een melding. Wie D kiest, gelooft een programma dat niet klaagt.
+Dit blijft een uitlegvraag over soorten fouten. Daarachter een traceervraag, mondeling, uit D1.5 (een eerdere unit): ik schrijf leeftijd = 12 en if leeftijd < 12: print("kind") met else: print("volwassene") op het bord. "Wat print dit?" Antwoord: volwassene, want 12 is niet kleiner dan 12. Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 Vervolgvraag mondeling: "Hoe kom je er dan achter?" Antwoord dat ik zoek: je moet zelf weten wat eruit hoort te komen. Verwacht tegenover gekregen, de woorden van vorige les.
 Viel vraag 3 van het exit-ticket van D2.2 tegen, dan vraag ik door: "En wat doe je als verwacht en gekregen verschillen?" Naspelen met een kleine invoer, dan inperken met een print.
 Brug: "Vorige les wist je al dat er een fout was. Vandaag ga je hem zoeken voordat iemand anders hem vindt."
@@ -68,7 +69,8 @@ De klas roept een cijfer, ik vraag eerst "Wat verwacht je?" en klik dan. De eers
 Als het stokt: "Jullie testen steeds cijfers waar je zeker van bent. Waar zou de schrijver zich vergist kunnen hebben?"
 Iemand noemt 5,5. Klik: verwacht voldoende, gekregen onvoldoende. De fout zit precies op de grens (de schrijver typte > waar >= moest).
 Dan "Toon de grenzen": de lijn bestaat uit vier stukken. "Waar zou jij nog meer testen?" Laat 1, 10 en 0 noemen, maar test ze nog niet: dat komt op slide 13.
-Voor ik doorga zegt een leerling in eigen woorden waar je fouten vindt.
+De klas let op welke cijfers de fout vinden: midden in een stuk of op de grens.
+Voor ik doorga verklaart een leerling in eigen woorden waar je fouten vindt.
 -->
 
 ---
@@ -90,14 +92,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Testgevallen kiezen: gewoon, rand en ongeldig
-- Een testtabel maken met verwacht en gekregen
-- Een test opschrijven met assert
+- Kiezen: gewoon, rand en ongeldig testgeval
+- Maken: testtabel met verwacht en gekregen
+- Opschrijven: een test met assert
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). De doelen komen bewust na de getallenlijn: de leerlingen hebben dan zelf gevonden dat de fout op de grens zat.
+Per doel staan het werkwoord en het criterium op de slide: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: een programma dat bij jouw ene voorbeeld werkt, is nog niet goed. Wie zijn tests slim kiest, vindt met acht tests meer fouten dan met tachtig willekeurige. En tests die je bewaart, kun je na elke verandering opnieuw uitvoeren.
 -->
 
@@ -170,7 +173,8 @@ UITLEG stap 2 en VOORDOEN, hardop denken (0:16 tot 0:23). Eén nieuw idee: de ko
 De functie heet tarief(leeftijd). De code staat er expres niet bij: ik test tegen de eis.
 Eén klik per denkstap, de zinnen staan onder de tabel en in het lesplan. Ik stel mezelf steeds dezelfde drie vragen: "Welke stukken zijn er?" "Waar liggen de grenzen?" "Wat mag niet?"
 Vóór klik 2: "Welke twee leeftijden test ik bij de eerste grens?" De klas zegt het, dan klik ik.
-Vóór klik 5: "Wie durft te zeggen dat alle acht kloppen?" Dan klikken.
+Vóór klik 5: "Wie durft te zeggen dat alle acht kloppen?" Dan klikken. De klas let op de rij bij 65; een leerling verklaart waarom die test de fout vangt.
+Ik loop de tabel regel voor regel na en zeg de waarden hardop. Haakt de klas af, dan ga ik terug naar de vorige klik en laat ik een leerling die rij uit de eis halen.
 Na klik 5: "Had ik verwacht pas ingevuld na het uitvoeren, dan had ik bij 65 volwassene opgeschreven en gedacht: zal wel kloppen."
 En: "Ik weet nu ook waar ik moet zoeken: bij de vergelijking met 65. De test is stap 1 van vorige les, het naspelen, en de helft van stap 2."
 -->
@@ -275,7 +279,7 @@ De eis is dezelfde als bij het ontdekken. Versie B en C hebben elk een andere fo
 Rij 1 (gewoon) vul ik op het bord in, de klas zegt voor (ik doe). Rij 2 en de twee randgevallen bij 5,5 in tweetallen (wij doen). De rest alleen (jij doet): de randen bij 10 en bij 1. De buitenste waarde van die paren is meteen een ongeldige invoer.
 CONTROLE 4 op het wisbordje: "Schrijf je randgevallen bij de bovenste grens op, elk met wat je verwacht." Goed: 10 met voldoende, en 10,5 (of 11) met ongeldig.
 Wie 9 en 10 schrijft, blijft aan één kant van de grens. Wie bij 10 ongeldig verwacht, leest "boven de 10" als "vanaf 10".
-Dan pas de demo: ik test de waarden die de klas noemt. Versie B: 10 geeft ongeldig. "Wiens tabel had deze gevangen?" Handen. Dan versie C: 0 en 0,5 geven onvoldoende. "En deze?"
+Dan pas de demo: ik test de waarden die de klas noemt. De klas let op welke rij van de eigen tabel de fout vangt. Versie B: 10 geeft ongeldig. "Wiens tabel had deze gevangen?" Handen. Dan versie C: 0 en 0,5 geven onvoldoende. "En deze?"
 Minder dan 80% goed bij het wisbordje: "Toon de grenzen" en samen bij elke grens het paar aanwijzen voor ik de versies test.
 -->
 
@@ -283,16 +287,24 @@ Minder dan 80% goed bij het wisbordje: "Toon de grenzen" en samen bij elke grens
 
 # Nu jij: kies zelf je testgevallen
 
-- Havo: opdracht 2, dan opdracht 3a
-- Vwo: opdracht 2, dan opdracht 4
-- Eerst verwacht invullen, dan pas uitvoeren
+- Havo: opdracht 2, dan 3a
+- Vwo: opdracht 2, dan 4
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Eerst verwacht invullen. Klaar? Opdracht 6.
+
+</div>
 
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:45). Alleen starten als controle 4 goed ging. Anders eerst opdracht 2a en de eerste twee rijen van 2b samen.
+ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 4 goed ging. Anders doe ik eerst opdracht 2a en de eerste twee rijen van 2b samen.
+Ik zeg de zes punten: wat (de route; wie bij controle 4 onder de balk bleef, werkt eerst met mij aan opdracht 2a en 2b), hoe (alleen, de eerste twee minuten zonder hulp, eerst verwacht invullen en dan uitvoeren), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee en geef geen cijfer; huiswerk doe je thuis) en klaar (opdracht 6).
 Ik loop eerst langs de leerlingen die bij controle 4 aan één kant van de grens bleven.
-Mijn vaste vragen: "Waar slaat de uitkomst om?" "Welke waarde ligt er net naast?" "Heb je verwacht ingevuld voor je de code las?"
+Mijn vaste vragen over de taak: "Waar slaat de uitkomst om?" "Welke waarde ligt er net naast?" "Heb je verwacht ingevuld voor je de code las?" Over de aanpak: "Hoe weet je dat je de grens goed hebt gekozen?"
 Huiswerk: havo opdracht 3b en 3c, vwo opdracht 3, opdracht 5 en wat van opdracht 4 over is. Klaar? Opdracht 6.
 -->
 
@@ -309,7 +321,7 @@ De functie `mag_erin(lengte)` geeft `True` als je de achtbaan in mag. De eis: je
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden, bijvoorbeeld: 1. gewoon 150 (of 90), rand 120 en 119 (doel 1). 2. 150 geeft True, 120 geeft True, 119 geeft False; dat haal ik uit de eis (doel 2). 3. assert mag_erin(120) == True, of assert mag_erin(119) == False (doel 3).
-Ik sorteer de briefjes na de les op vraag 1: wie twee randgevallen aan dezelfde kant heeft (120 en 121), of 120 een gewoon geval noemt, heeft het paar nog niet.
+Na de les noteer ik per antwoord het percentage, bij vraag 1: paar aan weerszijden … %, twee randgevallen aan dezelfde kant (120 en 121) … %, 120 een gewoon geval … %. Is minder dan 80% goed bij vraag 1, dan begin ik D2.4 met één eis op het bord waarvoor de klas op een wisbordje het paar bij de grens schrijft.
 Wie bij 3 een enkele = schrijft, haalt toekennen en vergelijken door elkaar (D1.5).
 -->
 

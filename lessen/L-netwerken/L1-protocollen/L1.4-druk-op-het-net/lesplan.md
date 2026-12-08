@@ -20,13 +20,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. voor een router met een vaste snelheid en een rij met een vast aantal plekken, in een spoortabel per tik uitrekenen hoeveel pakketjes binnenkomen, wegvallen, worden verstuurd en in de rij blijven, en hoe lang het laatste pakketje wacht;
-2. uitleggen dat een volle rij vertraging en verlies geeft, en waarom het opnieuw sturen van verloren pakketjes een volle rij niet oplost;
-3. met de regel "past alles: één erbij, valt er iets weg: de helft" voorspellen wat twee afzenders de volgende ronde sturen.
+1. voor een router met een vaste snelheid en een rij met een vast aantal plekken, in een spoortabel per tik **uitrekenen** hoeveel pakketjes binnenkomen, wegvallen, worden verstuurd en in de rij blijven, en hoe lang het laatste pakketje wacht (toepassen). Je laat het zien door een tabel in te vullen en de wachttijd te noemen;
+2. **uitleggen** dat een volle rij vertraging en verlies geeft, en waarom het opnieuw sturen van verloren pakketjes een volle rij niet oplost (begrijpen). Je laat het zien door dat in twee zinnen op te schrijven;
+3. met de regel "past alles: één erbij, valt er iets weg: de helft" **voorspellen** wat twee afzenders de volgende ronde sturen (toepassen). Je laat het zien door de getallen van de volgende ronde op te schrijven.
 
 Waarom dit ertoe doet: een videogesprek dat hapert, een spel dat "lagt" of een download die stilvalt, komt bijna altijd door een volle rij ergens onderweg. Wie dit snapt, ziet dat meer afzenders niet vanzelf "meer snelheid" betekent, en dat een netwerk zo is gebouwd dat afzenders zelf afremmen. Dat is het schalingseffect van de eindterm: wat gebeurt er als er meer gebruikers bijkomen?
 
-De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de leerlingen voorspellen en zien eerst zelf dat een rij groeit en vol raakt. Daarna krijgen wachtrij, vertraging en verlies hun naam.
+De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de leerlingen voorspellen en zien eerst zelf dat een rij groeit en vol raakt. Daarna krijgen wachtrij, vertraging en verlies hun naam. De slide toont per doel het werkwoord en het criterium. Elk doel is op hetzelfde niveau gecontroleerd: doel 1 bij controle 1, 2 en 5 en in vraag 1 van het exit-ticket, doel 2 bij controle 3 en in vraag 2, doel 3 bij controle 4 en in vraag 3.
 
 ## Lesverloop in één oogopslag
 
@@ -43,7 +43,9 @@ De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de leerl
 | 0:37 | Zelfstandig werken | 16 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:47 | Afsluiting | 17, 18 | Exit-ticket, vooruitblik | Vult briefje in |
 
-Tijden bij elkaar: 3 (voorkennis) + 7 (ontdekken) + 1 (doelen) + 3 (stap 1) + 7 (voordoen en controle 2) + 5 (stap 3) + 6 (stap 4) + 5 (begeleid) + 10 (zelfstandig) + 3 (afsluiting) = 50 minuten.
+Totale tijd: 3 (voorkennis) + 7 (ontdekken) + 1 (doelen) + 3 (stap 1) + 7 (voordoen en controle 2) + 5 (stap 3) + 6 (stap 4) + 5 (begeleid) + 10 (zelfstandig) + 3 (afsluiting) = 50 minuten.
+
+Het langste stuk uitleg achter elkaar is het voordoen op slide 8: 5 minuten, waarin de klas vanaf klik 3 de drie vragen meezegt.
 
 **Loopt de les uit?** Eerst vervalt de zaagtand op slide 13 voor een deel: ik klik tot en met ronde 7 en sla de rest over. Daarna kort ik het zelfstandig werken in tot 8 minuten: opdracht 4 (havo) en opdracht 5 (vwo) worden dan huiswerk. De ontdekking en het exit-ticket sla ik nooit over.
 
@@ -55,6 +57,7 @@ Tijden bij elkaar: 3 (voorkennis) + 7 (ontdekken) + 1 (doelen) + 3 (stap 1) + 7 
 - Wie A kiest (alles opnieuw sturen), denkt dat verlies het hele bericht ongeldig maakt. De zender weet niet eens welk stuk kwijt is, dus hij stuurt alleen wat onbevestigd is.
 - Wie C kiest (stoppen), vindt een gat niet erg. Een foto met een gat is kapot, dus het stuk is wel nodig.
 - Wie D kiest (blijven wachten), ziet de time-out niet als het moment om iets te doen.
+- Tweede vraag, mondeling, uit B2.2: "Er staan drie pakketjes in een wachtrij: A, B en C, in die volgorde. Welk pakketje gaat er als eerste uit?" Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Goed: A, de wachtrij werkt eerste erin, eerste eruit. Wie C zegt, denkt aan een stapel. Dat gebruik ik straks bij de rij in de router.
 - Bij minder dan 80% goed: één minuut terug naar L1.3 slide 8, het herstel van één kwijt stuk.
 - Vervolgzin, mondeling: "Zo'n herstel kost een stuk extra. Aan het eind van de vorige les vroegen we: wat als er heel veel kwijtraken, omdat het druk is? Dat gaan jullie zelf uitzoeken."
 
@@ -77,6 +80,10 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 3. Slide 4: ik klik tik voor tik. Voor elke klik vraag ik "wat is de rij na deze tik?". Na klik 4 vraag ik "past tik 5 nog?". Na klik 8 vraag ik wat een gebruiker op dit netwerk merkt (trager, soms kwijt).
 4. Slide 5: de namen. Wachtrij, vertraging, verlies, capaciteit.
 
+**Verbinding:** op slide 10 zeg ik dat het opnieuw sturen van L1.3 nu meetelt als extra aanbod (van de vorige les naar deze), en op slide 12 dat het afremmen van afzenders ook een protocol is in de zin van L1.1: een afspraak, zonder dat ze met elkaar praten.
+
+**Demo's.** Bij de rij (slide 4), het opnieuw sturen (slide 10) en de zaagtand (slide 13) voorspelt de klas eerst. Ik zeg waarop ze let: wanneer de rij vol is, het aanbod en het verlies, het totaal en het verschil tussen Sam en Noor. Daarna verklaart een leerling wat er gebeurde.
+
 Ik zeg tot slide 5 niets over buffer, congestie of netwerkbelasting. Vragen die helpen: "Hoeveel komt erbij, hoeveel gaat eruit?", "Waar blijft het verschil?"
 
 ## Voordoen (hardop denken)
@@ -98,7 +105,7 @@ Vanaf klik 3 zegt de klas de drie vragen mee. Ik benadruk dat de volgorde vastst
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -124,20 +131,27 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 16, 10 minuten.** Alleen starten als moment 4 en 5 goed gingen. Anders eerst opdracht 1b klassikaal en de tijd inkorten tot 8 minuten.
+**Slide 16, 10 minuten.** Begin pas als moment 4 en 5 goed gingen. Gingen ze niet goed, doe dan eerst opdracht 1b klassikaal en kort de tijd in tot 8 minuten. De instructie telt mee in de minuten en staat ook op de slide:
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 1b | Nog een spoortabel, tik 1 is ingevuld | wie 1a lastig vond | wie 1a lastig vond | 3 |
-| 2 | Hoeveel afzenders kan de router aan? Rij van 10 plekken (2d) | a tot en met c in de les, d extra | a tot en met c in de les, d huiswerk | 3 |
-| 3 | Uitleggen: opnieuw sturen en het avondverkeer | in de les | overslaan | 3 |
-| 4 | De zaagtand voortzetten en lezen | in de les | in de les (a en b) | havo 4, vwo 3 |
-| 5 | Waarom komen Sam en Noor bij elkaar? | extra | a en b in de les, c huiswerk | 4 |
-| 6 | Python: de router en de afzenders als programma | huiswerk | huiswerk | 20 met computer |
+- Wat: havo opdracht 2, 3 en 4; vwo opdracht 2, 4 en 5. Vond je opdracht 1 lastig, begin dan met 1b.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: tien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat huiswerk heet, doe je thuis.
+- Klaar: opdracht 5 of 6.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 1b | vastzetting | Nog een spoortabel, tik 1 is ingevuld | wie 1a lastig vond | wie 1a lastig vond | 3 |
+| 2 | verdieping | Hoeveel afzenders kan de router aan? Rij van 10 plekken (2d) | a tot en met c in de les, d extra | a tot en met c in de les, d huiswerk | 3 |
+| 3 | verdieping | Uitleggen: opnieuw sturen en het avondverkeer | in de les | overslaan | 3 |
+| 4 | vastzetting | De zaagtand voortzetten en lezen | in de les | in de les (a en b) | havo 4, vwo 3 |
+| 5 | verdieping | Waarom komen Sam en Noor bij elkaar? | extra | a en b in de les, c huiswerk | 4 |
+| 6 | synthese | Python: de router en de afzenders als programma | huiswerk | huiswerk | 20 met computer |
 
 Per route in de les: havo opdracht 2 (3) + 3 (3) + 4 (4) = 10 minuten. Vwo opdracht 2a tot en met c (3) + 4a en b (3) + 5a en b (4) = 10 minuten. Starten van een computer kost 3 tot 5 minuten, dus opdracht 6 is huiswerk. Huiswerk: havo opdracht 6 (ongeveer 20 minuten) en wat niet af kwam (ongeveer 5 minuten), samen ongeveer 25 minuten; vwo opdracht 6 (ongeveer 20 minuten), 2d (3) en 5c (3), samen ongeveer 25 tot 30 minuten.
 
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 2 tot en met 5 kunnen op papier.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie onder de balk bleef, werkt de eerste minuten met mij aan opdracht 1b en gaat daarna zelfstandig verder. Ik geef opmerkingen over de aanpak, geen cijfer: bij opdracht 2 en 3 vraag ik "Wat is je volgende stap?", bij 4 en 5 "Hoe controleer je dat?". Opdracht 2 tot en met 5 kunnen op papier.
 
 ## Afsluiting (exit-ticket)
 
@@ -147,7 +161,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 2 t
 2. Waarom lost opnieuw sturen van verloren pakketjes een volle rij niet op? (doel 2, antwoord: het telt mee als extra aanbod, er komt meer binnen dan eruit kan, dus de rij blijft vol)
 3. Noor stuurt 8 en het gaat goed. Wat stuurt Noor de volgende ronde? En als er iets wegvalt? (doel 3, antwoord: 9; 4)
 
-Na de les sorteer ik de briefjes op vraag 2. Bij veel antwoorden als "opnieuw sturen helpt wel" begin ik L2.1 met één minuut op die vraag.
+Na de les noteer ik per vraag het percentage. Vraag 1: rij 2 en wachttijd 1 … %, anders … %. Vraag 2: goed … %, "opnieuw sturen helpt wel" … %. Vraag 3: 9 en 4 … %, anders … %. Heeft minder dan 80% vraag 2 goed, dan begin ik L2.1 met één minuut over de volle rij en het opnieuw sturen.
 
 Slide 18 is de vooruitblik: vandaag ging het om één router. Echte pakketjes passeren er tientallen. Hoe weet elke router waar een pakketje heen moet? Dat is L2.1.
 
@@ -160,20 +174,27 @@ Slide 18 is de vooruitblik: vandaag ging het om één router. Echte pakketjes pa
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een snellere afzender is altijd beter | Antwoord B bij moment 3 | Slide 10: meer erin, nog steeds twee eruit |
-| Opnieuw sturen lost verlies op | Antwoord A bij moment 3, exit-ticket vraag 2 | Slide 10, klik 6 tot 8: het aanbod groeit mee |
-| Wachten en verlies zijn hetzelfde | Zegt "te druk" zonder onderscheid | De tabel: rij groeit eerst (vertraging), pas bij een volle rij valt er iets weg (verlies) |
-| Een grotere rij lost het op | Opdracht 2d | Het verlies komt later, de wachttijd wordt groter |
-| Afzenders weten van elkaar hoeveel ze mogen sturen | Zegt "Sam vraagt het aan Noor" | Slide 12: elke afzender volgt dezelfde regel op wat hij zelf merkt |
-| Eén erbij en de helft is te langzaam om te werken | Zegt "dan duurt het eeuwig" | Slide 13: na vier rondes zijn ze weer op volle snelheid |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Wachtrij | wachtrij | De rij pakketjes die in de router wacht op hun beurt | Rij 4 van 6 bezet | De route van het pakketje |
+| Vertraging | vertraging | De tijd die een pakketje in de rij wacht | 2 tikken wachten | Een kapotte verbinding |
+| Verlies | verlies | Een pakketje dat wegvalt omdat de rij vol is | 3 pakketjes vallen weg | Een pakketje dat nog wacht |
+| Capaciteit | capaciteit | Het aantal pakketjes dat de router per tik doorgeeft | 2 per tik | Het aantal plekken in de rij |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een snellere afzender is altijd beter | Antwoord B bij moment 3 | Eerst laten voorspellen wat meer aanbod doet (slide 4) | Slide 10: meer erin, nog steeds twee eruit | Hypothese |
+| Opnieuw sturen lost verlies op | Antwoord A bij moment 3, exit-ticket vraag 2 | Voor klik 1 van slide 10 de voorspelling vragen | Slide 10, klik 6 tot 8: het aanbod groeit mee | Hypothese |
+| Wachten en verlies zijn hetzelfde | Zegt "te druk" zonder onderscheid | De namen vertraging en verlies apart geven (slide 5) | De tabel: rij groeit eerst (vertraging), pas bij een volle rij valt er iets weg (verlies) | Hypothese |
+| Een grotere rij lost het op | Opdracht 2d | Opdracht 2d laten voorspellen voor het rekenen | Het verlies komt later, de wachttijd wordt groter | Hypothese |
+| Afzenders weten van elkaar hoeveel ze mogen sturen | Zegt "Sam vraagt het aan Noor" | Zeggen dat elke afzender alleen zijn eigen verlies ziet (slide 12) | Slide 12: elke afzender volgt dezelfde regel op wat hij zelf merkt | Hypothese |
+| Eén erbij en de helft is te langzaam om te werken | Zegt "dan duurt het eeuwig" | De zaagtand laten voorspellen (slide 13) | Slide 13: na vier rondes zijn ze weer op volle snelheid | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- L1.4` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Wisbordjes en stiften, briefjes voor het exit-ticket. De animaties van slide 4, 10 en 13 dienen doel 1, 2 en 3.
 - Computers met Python voor opdracht 6 (mag huiswerk zijn). De code gebruikt een functie (D1.10), `for` met `range` en `len` (D1.8), `if` en `else`, `//` (D1.4), `min`, `max` en `print`. `min` en `max` zijn niet in een eerdere les uitgelegd (het werkblad zegt het wel): zeg erbij dat ze het kleinste en het grootste van twee getallen geven.
 - Slide 4, 7, 8, 10 en 13 zijn klikgestuurde animaties: vooruit, terug en direct springen geven hetzelfde beeld.
 - Over het woord "venster": echt TCP noemt het aantal onbevestigde pakketjes dat tegelijk onderweg mag zijn het venster, en het verandert tijdens de overdracht. In de les heet dat "hoeveel pakketjes de afzender per ronde stuurt"; wie het woord kent of later tegenkomt, krijgt het van jou. Het L1.3-model (alles in één keer, dan wachten) is het begin van dit beeld.

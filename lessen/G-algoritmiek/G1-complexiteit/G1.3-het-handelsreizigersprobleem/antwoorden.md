@@ -25,11 +25,11 @@ De kortste is **A, C, B, E, D, A met 32 kilometer**. Het aantal rondreizen is **
 
 ## Opdracht 1
 
-**a.** 5 · 4 · 3 · 2 · 1 = 120, gedeeld door 2 is **60**.
+**a.** (T1) 5 · 4 · 3 · 2 · 1 = 120, gedeeld door 2 is **60**.
 
-**b.** 7! = 5040, gedeeld door 2 is **2520**.
+**b.** (T1) 7! = 5040, gedeeld door 2 is **2520**.
 
-**c.** 8! = 40 320, gedeeld door 2 is **20 160**.
+**c.** (T1) 8! = 40 320, gedeeld door 2 is **20 160**.
 
 Veelgemaakte fouten:
 
@@ -41,33 +41,33 @@ Veelgemaakte fouten:
 
 | | steden | rondreizen | tijd | binnen een dag? |
 | --- | --- | --- | --- | --- |
-| **a** | 12 | 11! / 2 = 19 958 400 | ongeveer 0,02 seconde | ja |
-| **b** | 14 | 13! / 2 = 3 113 510 400 | ongeveer 3,1 seconden | ja |
-| **c** | 18 | 17! / 2 = 177 843 714 048 000 (ongeveer 1,8 · 10¹⁴) | 177 844 seconden, ongeveer 2,06 dagen | nee |
+| **a** (T1) | 12 | 11! / 2 = 19 958 400 | ongeveer 0,02 seconde | ja |
+| **b** (T1) | 14 | 13! / 2 = 3 113 510 400 | ongeveer 3,1 seconden | ja |
+| **c** (T1) | 18 | 17! / 2 = 177 843 714 048 000 (ongeveer 1,8 · 10¹⁴) | 177 844 seconden, ongeveer 2,06 dagen | nee |
 
-**d.** Bij 17 steden: 16! / 2 = 10 461 394 944 000 rondreizen, 10 461 seconden, ongeveer 2,9 uur: haalbaar. Bij 18 steden ruim twee dagen: niet haalbaar. Antwoord: **tot 17 steden**.
+**d.** (T2) Bij 17 steden: 16! / 2 = 10 461 394 944 000 rondreizen, 10 461 seconden, ongeveer 2,9 uur: haalbaar. Bij 18 steden ruim twee dagen: niet haalbaar. Antwoord: **tot 17 steden**.
 
 ## Opdracht 3
 
-**a.** 3 + 3 + 12 + 4 + 11 = **33**.
+**a.** (T1) 3 + 3 + 12 + 4 + 11 = **33**.
 
-**b.** 9 + 12 + 13 + 6 + 3 = **43**.
+**b.** (T1) 9 + 12 + 13 + 6 + 3 = **43**.
 
-**c.** 9 + 4 + 13 + 3 + 3 = **32**. Dat is de kortste van de drie. Zeker weten dat het de kortste van alle is kan alleen door alle andere rondreizen ook na te kijken: 12 rondreizen met elk 5 optellingen, dus 60 optellingen. Een goed antwoord noemt dat het niet te zien is aan de ene rondreis zelf.
+**c.** (I) 9 + 4 + 13 + 3 + 3 = **32**. Dat is de kortste van de drie. Zeker weten dat het de kortste van alle is kan alleen door alle andere rondreizen ook na te kijken: 12 rondreizen met elk 5 optellingen, dus 60 optellingen. Een goed antwoord noemt dat het niet te zien is aan de ene rondreis zelf.
 
-**d.** Nakijken kost **20** optellingen. Het aantal rondreizen is 19! / 2 = **60 822 550 204 416 000** (6,1 · 10¹⁶). Nakijken is snel, vinden bij alles proberen niet.
+**d.** (T1) Nakijken kost **20** optellingen. Het aantal rondreizen is 19! / 2 = **60 822 550 204 416 000** (6,1 · 10¹⁶). Nakijken is snel, vinden bij alles proberen niet.
 
 ## Opdracht 4 (havo)
 
-**a.** Een dag is 8,64 · 10¹⁶ rondreizen. 19! / 2 = 6,08 · 10¹⁶ past (20 steden). 20! / 2 = 1,2 · 10¹⁸ past niet (21 steden). Dus tot **20 steden**: **3 erbij** (van 17).
+**a.** (T2) Een dag is 8,64 · 10¹⁶ rondreizen. 19! / 2 = 6,08 · 10¹⁶ past (20 steden). 20! / 2 = 1,2 · 10¹⁸ past niet (21 steden). Dus tot **20 steden**: **3 erbij** (van 17).
 
-**b.** Bij 2ⁿ geeft één n erbij steeds twee keer zoveel werk, dus een computer die 1000 keer sneller is (ongeveer 2¹⁰) geeft 10 erbij. Bij rondreizen geeft één stad erbij **n keer zoveel** werk (20 keer zoveel bij 20 steden): dat is meer dan 2. Je krijgt dus minder steden erbij voor dezelfde winst: van 17 naar 20 steden is het werk 17 · 18 · 19 = 5814 keer zoveel. Bij 17 steden duurde het 2,9 uur, een achtste van een dag (ruimte voor ongeveer 8 keer zoveel). Een computer die 1000 keer sneller is, geeft dus ruimte voor 1000 · 8 = ongeveer 8000 keer zoveel werk: genoeg voor 5814 keer, niet voor 5814 · 20 keer (21 steden).
+**b.** (I) Bij 2ⁿ geeft één n erbij steeds twee keer zoveel werk, dus een computer die 1000 keer sneller is (ongeveer 2¹⁰) geeft 10 erbij. Bij rondreizen geeft één stad erbij **n keer zoveel** werk (20 keer zoveel bij 20 steden): dat is meer dan 2. Je krijgt dus minder steden erbij voor dezelfde winst: van 17 naar 20 steden is het werk 17 · 18 · 19 = 5814 keer zoveel. Bij 17 steden duurde het 2,9 uur, een achtste van een dag (ruimte voor ongeveer 8 keer zoveel). Een computer die 1000 keer sneller is, geeft dus ruimte voor 1000 · 8 = ongeveer 8000 keer zoveel werk: genoeg voor 5814 keer, niet voor 5814 · 20 keer (21 steden).
 
-**c.** 8,64 · 10¹⁹ rondreizen. 21! / 2 = 2,55 · 10¹⁹ past (22 steden). 22! / 2 = 5,62 · 10²⁰ past niet. Dus tot **22 steden**. Een miljoen keer sneller levert maar 5 steden erbij (van 17 naar 22): de computer wordt een miljoen keer sneller, het probleem maar vijf steden groter.
+**c.** (T2) 8,64 · 10¹⁹ rondreizen. 21! / 2 = 2,55 · 10¹⁹ past (22 steden). 22! / 2 = 5,62 · 10²⁰ past niet. Dus tot **22 steden**. Een miljoen keer sneller levert maar 5 steden erbij (van 17 naar 22): de computer wordt een miljoen keer sneller, het probleem maar vijf steden groter.
 
 ## Opdracht 5 (vwo)
 
-**a.**
+**a.** (T1)
 
 | steden | alles proberen | slimmere methode |
 | --- | --- | --- |
@@ -77,9 +77,9 @@ Veelgemaakte fouten:
 
 Bij n = 30 kost de slimmere methode ongeveer 966 seconden, ruim 16 minuten. Alles proberen kost ruim 10 000 keer de leeftijd van het heelal. Bij n = 10 scheelt het weinig: de slimmere methode wint pas bij grotere n (het kruispunt uit G1.2).
 
-**b.** 3600 · 2⁶⁰ ≈ 4,15 · 10²¹ stappen, dat is 4,15 · 10¹² seconden, ongeveer 131 500 jaar. Niet haalbaar. De slimmere methode is veel beter dan alles proberen, maar 2ⁿ is nog steeds exponentieel: "snel" betekent hier polynomiaal (zoals n² of n³), en niemand kent zo'n methode voor dit probleem.
+**b.** (I) 3600 · 2⁶⁰ ≈ 4,15 · 10²¹ stappen, dat is 4,15 · 10¹² seconden, ongeveer 131 500 jaar. Niet haalbaar. De slimmere methode is veel beter dan alles proberen, maar 2ⁿ is nog steeds exponentieel: "snel" betekent hier polynomiaal (zoals n² of n³), en niemand kent zo'n methode voor dit probleem.
 
-**c.** 24! ≈ 6,2 · 10²³ is kleiner dan 10²⁴, 25! ≈ 1,55 · 10²⁵ is groter dan 10²⁵. Dus vanaf n = 25 geldt n! > 10ⁿ. Reden: van n naar n + 1 wordt n! een factor n + 1 groter, en 10ⁿ een vaste factor 10. Zodra n + 1 groter is dan 10 (elke volgende stap), wint n! steeds meer. Dat geldt voor elk vast getal c: zodra n > c, groeit n! per stap sneller dan cⁿ.
+**c.** (I) 24! ≈ 6,2 · 10²³ is kleiner dan 10²⁴, 25! ≈ 1,55 · 10²⁵ is groter dan 10²⁵. Dus vanaf n = 25 geldt n! > 10ⁿ. Reden: van n naar n + 1 wordt n! een factor n + 1 groter, en 10ⁿ een vaste factor 10. Zodra n + 1 groter is dan 10 (elke volgende stap), wint n! steeds meer. Dat geldt voor elk vast getal c: zodra n > c, groeit n! per stap sneller dan cⁿ.
 
 ## Opdracht 6
 
@@ -90,13 +90,15 @@ Eén uitvoer (jouw tijden verschillen):
 | geprobeerd | 5040 | 40 320 | 362 880 |
 | seconden | 0,008 | 0,083 | 0,98 |
 
-**a.** 9! = 362 880 volgordes. Ongeveer 9 keer zoveel tijd als bij n = 9 (er komt één stad bij, en de werklast wordt n − 1 = 9 keer zo groot).
+**a.** (traceren, T1) 9! = 362 880 volgordes. Ongeveer 9 keer zoveel tijd als bij n = 9 (er komt één stad bij, en de werklast wordt n − 1 = 9 keer zo groot).
 
-**c.** 0,98 / 0,083 ≈ 12: iets meer dan 9, doordat de meting klein is en de computer ook het geheugen moet beheren. De orde van grootte klopt (bij n = 9 was de factor ten opzichte van n = 8 ook al ongeveer 10).
+**b.** (traceren, R) Zie de tabel hierboven.
 
-**d.** Het programma probeert elke rondreis twee keer: heen en achterstevoren. Je kunt het dubbele werk vermijden, bijvoorbeeld door alleen volgordes te nemen waarin de tweede stad een kleiner nummer heeft dan de laatste. Dat halveert het werk, maar verandert de groeiklasse niet.
+**c.** (uitleggen, T1) 0,98 / 0,083 ≈ 12: iets meer dan 9, doordat de meting klein is en de computer ook het geheugen moet beheren. De orde van grootte klopt (bij n = 9 was de factor ten opzichte van n = 8 ook al ongeveer 10).
 
-**e.** Van n = 10 naar n = 13: 10 · 11 · 12 = 1320 keer zoveel (elke stad erbij geeft n − 1 keer zoveel werk). 0,98 · 1320 ≈ 1290 seconden, ongeveer 21 minuten.
+**d.** (uitleggen, I) Het programma probeert elke rondreis twee keer: heen en achterstevoren. Je kunt het dubbele werk vermijden, bijvoorbeeld door alleen volgordes te nemen waarin de tweede stad een kleiner nummer heeft dan de laatste. Dat halveert het werk, maar verandert de groeiklasse niet.
+
+**e.** (uitleggen, T2) Van n = 10 naar n = 13: 10 · 11 · 12 = 1320 keer zoveel (elke stad erbij geeft n − 1 keer zoveel werk). 0,98 · 1320 ≈ 1290 seconden, ongeveer 21 minuten.
 
 ## Controlemomenten (slides)
 
@@ -110,6 +112,6 @@ Eén uitvoer (jouw tijden verschillen):
 
 ## Exit-ticket
 
-1. **60** (5! / 2).
-2. 15 steden: 14! / 2 = 43 589 145 600 rondreizen, ongeveer 44 seconden: **ja**. 25 steden: 24! / 2 = 3,1 · 10²³ rondreizen, ongeveer 9,8 miljoen jaar: **nee**.
-3. Een goed antwoord: een rondreis nakijken kost n optellingen (bij 20 steden maar 20), alle rondreizen langslopen kost (n − 1)! / 2 en niemand kent een snelle methode voor alle gevallen. "Moeilijk" is niet "onmogelijk" en ook niet "een snellere computer lost het op".
+1. (T1) Doel 1. **60** (5! / 2). Veelgemaakte fouten: 120 (vergeet de deling door 2); 720 (6! in plaats van 5!); 36 (6²).
+2. (T1) Doel 2. 15 steden: 14! / 2 = 43 589 145 600 rondreizen, ongeveer 44 seconden: **ja**. 25 steden: 24! / 2 = 3,1 · 10²³ rondreizen, ongeveer 9,8 miljoen jaar: **nee**. Veelgemaakte fouten: "ja" bij 25 steden (de leerling rekent met 2ⁿ of onthoudt alleen 20 steden = twee jaar); "nee" bij 15 steden (de leerling gokt dat meer steden altijd te veel is); 15! in plaats van 14! gebruiken.
+3. (R) Doel 3. Een goed antwoord: een rondreis nakijken kost n optellingen (bij 20 steden maar 20), alle rondreizen langslopen kost (n − 1)! / 2 en niemand kent een snelle methode voor alle gevallen. "Moeilijk" is niet "onmogelijk" en ook niet "een snellere computer lost het op". Veelgemaakte fouten: alleen "het zijn er heel veel" (geen contrast met nakijken); "het kan niet" (moeilijk is niet bewezen onmogelijk); "een snellere computer lost het op".

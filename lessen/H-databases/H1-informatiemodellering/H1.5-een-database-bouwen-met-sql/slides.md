@@ -39,6 +39,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit C5.4: JOIN en ON. Vandaag bouwen we de t
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna klikken.
 Goed: B. ON zegt welke rij bij welke rij hoort, via de verwijzing en de primaire sleutel.
 Wie A kiest, verwart ON met SELECT. Wie C kiest, verwart het met ORDER BY. Wie D kiest, verwart het met COUNT(*).
+Tweede vraag mondeling, uit C5.1: "Wat is een primaire sleutel?" (een kolom die voor elke rij anders is). Ik heb dat straks nodig bij PRIMARY KEY. Wie het niet weet, kent het begrip nog niet: laat de tabel van slide 3 zien en vraag welke kolom nooit twee keer hetzelfde heeft.
 Zeg erna: "In C5 stonden de tabellen er al. Vandaag bouwen jullie ze zelf, met de tabellen die jullie in H1.4 hebben bedacht."
 -->
 
@@ -75,6 +76,7 @@ import { ontdek } from './sql'
 
 <!--
 ONTDEKKEN (0:07 tot 0:10). Eerst voorspellen: "Straks klik ik op de eerste regel. Wat staat er dan rechts? Een tabel met rijen? Een lege tabel? Niets?" Hand op voor elke mogelijkheid.
+De klas let op wat er rechts verandert bij elke regel (is er een tabel, staan er rijen in?). Een leerling verklaart waarom de tabel na klik 1 er wel is maar leeg.
 Klik 1: CREATE TABLE. De tabel bestaat, de kolommen en hun types staan er (grijs onder de naam), maar er staat geen rij in. Vraag: "Wat is de computer nu aan het weten gekomen?" De vorm van de tabel.
 Klik 2: de eerste rij erbij. Klik 3: de tweede.
 Vraag: "Hoe vergelijkt dit met jullie stappen?" Waarschijnlijk: eerst de tabel, dan de rijen. Dat klopt.
@@ -101,15 +103,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een tabel maken met CREATE TABLE
-- Rijen toevoegen met INSERT INTO
-- Controleren dat niets verloren ging
+- Schrijven: een CREATE TABLE die werkt
+- Toevoegen: rijen, en de foutmelding lezen
+- Controleren: komen alle tien rijen terug?
 
 </Stagger>
 
 <!--
 DOELEN (0:10 tot 0:11). Bewust na de ontdekking.
 Waarom dit ertoe doet: een model op papier is nog geen database. Met SQL maak je er een die vragen kan beantwoorden. Het is ook de controle op wat je in H1.4 hebt bedacht: komt dezelfde informatie uit je tabellen terug?
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij de controlemomenten en het exit-ticket op terug.
 Doel 1 controleren we bij controle 1, doel 2 bij controle 2 en 3, doel 3 bij controle 4 en in het exit-ticket.
 -->
 
@@ -209,7 +212,7 @@ import { fouten } from './sql'
 <SqlSpoor :stappen="fouten" />
 
 <!--
-UITLEG stap 3 (0:19 tot 0:21). Eén nieuw idee: een foutmelding vertelt wat ontbreekt of niet klopt. Eerst voorspellen bij elke klik: "Gaat dit goed? Wat meldt de computer?"
+UITLEG stap 3 (0:19 tot 0:21). Eén nieuw idee: een foutmelding vertelt wat ontbreekt of niet klopt. Eerst voorspellen bij elke klik: "Gaat dit goed? Wat meldt de computer?" De klas let op welk woord in de melding de oorzaak noemt (table, values). Een leerling verklaart waarom de melding bij klik 3 over waarden gaat.
 Klik 1: INSERT in leden, maar leden bestaat niet. Melding: no such table: leden. "Die tabel is er niet, of ik typ een andere naam." Klik 2: CREATE TABLE leden: nu bestaat hij.
 Klik 3: INSERT met twee waarden voor drie kolommen. Melding: 2 values for 3 columns. "Tel de kolommen en de waarden." Klik 4: nu klopt het: de rij staat erin.
 Een INSERT zonder lijst kolommen geeft een andere tekst bij dezelfde fout (table leden has 3 columns but 2 values were supplied). De oorzaak is gelijk.
@@ -244,7 +247,7 @@ import { voordoen } from './sql'
 <SqlSpoor :stappen="voordoen" />
 
 <!--
-VOORDOEN (0:22 tot 0:26). Hardop denken, één klik per stap. Boeken(boek_id, titel, schrijver) uit H1.4.
+VOORDOEN (0:22 tot 0:26). Hardop denken, één klik per stap. Ik loop de code regel voor regel na en noem de waarden hardop. Haken leerlingen af, ga dan terug naar de tabel op papier uit H1.4. Boeken(boek_id, titel, schrijver) uit H1.4.
 Klik 1: "Eerst de structuur. De tabel heet boeken. Kolom 1: boek_id, een heel getal, en de sleutel. Kolom 2: titel, tekst. Kolom 3: schrijver, tekst. Komma's tussen de kolommen, geen komma na de laatste. Puntkomma aan het eind."
 Klik 2: "Nu een rij. Drie kolommen, dus drie waarden. 1 zonder aanhalingstekens. De titel is tekst, dus met enkele aanhalingstekens. De schrijver ook."
 Klik 3: "Nog een rij. Ik tel weer: drie kolommen, drie waarden."
@@ -266,6 +269,7 @@ import { check } from './sql'
 
 <!--
 UITLEG stap 4 (0:26 tot 0:28). Eén nieuw idee: de controle uit H1.4, nu met SQL. Vier tabellen JOINen en kijken of de oorspronkelijke lijst terugkomt.
+Verbinding: dezelfde controle als in H1.4, nu met SQL, en dezelfde JOIN als in C5.4.
 Klik 0: leeg (de database met vier tabellen staat er, niet getoond). "In H1.4 vroegen jullie: kan ik bestelling 3 nog helemaal teruglezen? Nu doen we dat voor alle 10 uitleningen tegelijk."
 Klik 1: de query. Niet laten schrijven: dit is een keten van JOINs zoals in C5.4, één erbij. Lees hem voor: "van uitleningen, via lid_id naar leden, via klas naar klassen, via boek_id naar boeken."
 Klik 2: de uitkomst. "Tien rijen. Vergelijk met de lijst van H1.4: elke rij klopt." Wijs op Tim Ouwens bij nr 4 en op de mentor: Jansen, De Wit.
@@ -312,17 +316,25 @@ Zijn minder dan 80% van de leerlingen na 3 minuten bij regel 4? Laat regel 3 kla
 
 # Nu jij: bouw de rest van de bieb
 
-- Havo: opdracht 4, dan 5
-- Vwo: opdracht 4, 5, dan 6
-- Klaar? Opdracht 7
-- Vastgelopen? Lees de foutmelding
+- Havo: 4 en 5
+- Vwo: 4, 5 en 6
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Lees de foutmelding. Klaar? Opdracht 7. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:46). Alleen starten als bij de begeleide inoefening de meeste leerlingen 5 leden hebben. Anders eerst samen verder.
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als bij de begeleide inoefening de meeste leerlingen 5 leden hebben. Lukt dat niet, ga dan eerst samen verder.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is en opdracht 5e en 7 doe je thuis) en klaar (opdracht 7).
+Wie bij controle 1 tot 4 fout had, werkt eerst met mij aan opdracht 4.
 Budget: havo opdracht 4 (boeken: CREATE, twee rijen, het bestand) in 4 minuten, opdracht 5 (uitleningen en de controle met JOIN) in 5 minuten. Vwo opdracht 4 in 3, 5 in 3, 6 (UPDATE) in 3.
-Ik loop eerst langs de leerlingen die bij controle 1 tot 4 een fout antwoord hadden.
+Ik loop eerst langs de leerlingen die bij controle 1 tot 4 een fout antwoord hadden en vraag "Hoe controleer je dat de tabel klopt?" of "Wat is je volgende stap?".
 Wat niet af is, en opdracht 7, is huiswerk.
 -->
 
@@ -339,7 +351,7 @@ EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Vraag 1 (doel 1): CREATE TABLE concerten (concert TEXT PRIMARY KEY, datum TEXT); Goed ook zonder PRIMARY KEY, mits de komma en het type kloppen.
 Vraag 2 (doel 2): INSERT INTO concerten (concert, datum) VALUES ('Zomerfestival', '2026-07-04'); De datum met aanhalingstekens.
 Doel 3 (controleren) is in de les gecontroleerd bij controle 4 en in opdracht 5 van het werkblad.
-Na de les sorteer ik de briefjes op vraag 1 en 2. Veel fouten in de volgorde "naam, type": begin H1.6 met één voorbeeld.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 1 of 2, dan schrijf ik aan het begin van de volgende les vóór de ophaalvraag één CREATE TABLE op het bord en zegt de klas "naam, type" mee.
 -->
 
 ---

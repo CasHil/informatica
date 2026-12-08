@@ -4,9 +4,11 @@ Naam: ............................................  Klas: ..............
 
 Alle namen, titels en gegevens zijn verzonnen. Opdracht 1 tot en met 4 doe je op papier. Opdracht 5 en 6 hebben een computer nodig.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: een boek als document (samen en alleen)
 
-**a.** Schrijf mee met de docent de eerste twee vakjes van dit boek op:
+**a.** (schrijven) Schrijf mee met de docent de eerste twee vakjes van dit boek op:
 
 *Tijd voor thee*: roman van Mira Vos, 288 pagina's, uitgekomen in 2020. Yara gaf het een 5.
 
@@ -16,7 +18,7 @@ boek = {
     "soort": ............................,
 ```
 
-**b.** Schrijf zelf de rest. Gebruik een lijst voor de auteurs en een lijst met een dictionary voor de reviews.
+**b.** (schrijven) Schrijf zelf de rest. Gebruik een lijst voor de auteurs en een lijst met een dictionary voor de reviews.
 
 ```python
     "auteurs": ............................,
@@ -46,15 +48,15 @@ Wat geven deze uitdrukkingen? Schrijf de uitkomst op. Als Python een foutmelding
 
 | | uitdrukking | uitkomst |
 | --- | --- | --- |
-| **a** | `film["duur"]` | |
-| **b** | `film["acteurs"][2]` | |
-| **c** | `film["beoordelingen"][1]["kijker"]` | |
-| **d** | `len(film["acteurs"])` | |
-| **e** | `film["beoordelingen"][0]["punten"] + film["beoordelingen"][2]["punten"]` | |
-| **f** | `"jaar" in film` | |
-| **g** | `film["jaar"]` | |
+| **a** (traceren) | `film["duur"]` | |
+| **b** (traceren) | `film["acteurs"][2]` | |
+| **c** (traceren) | `film["beoordelingen"][1]["kijker"]` | |
+| **d** (traceren) | `len(film["acteurs"])` | |
+| **e** (traceren) | `film["beoordelingen"][0]["punten"] + film["beoordelingen"][2]["punten"]` | |
+| **f** (traceren) | `"jaar" in film` | |
+| **g** (traceren) | `film["jaar"]` | |
 
-**h.** Dit document heeft geen vakje `jaar`. Schrijf twee regels Python die `jaar` printen als het vakje er is, en niets doen als het er niet is.
+**h.** (schrijven) Dit document heeft geen vakje `jaar`. Schrijf twee regels Python die `jaar` printen als het vakje er is, en niets doen als het er niet is.
 
 ## Opdracht 3: een graaf (havo en vwo, a tot en met c ongeveer 5 minuten, d huiswerk)
 
@@ -70,43 +72,43 @@ Dit las iedereen:
 | Sam | Het stille meer |
 | Lotte | Het stille meer, Tijd voor thee |
 
-**a.** Schrijf de vriendschappen op als dictionary van lijsten. Elke lezer krijgt een sleutel, en elke vriendschap staat bij allebei de lezers.
+**a.** (schrijven) Schrijf de vriendschappen op als dictionary van lijsten. Elke lezer krijgt een sleutel, en elke vriendschap staat bij allebei de lezers.
 
 ```python
 vrienden = {
 ```
 
-**b.** Hoeveel stappen langs vriendenlijnen is het van Yara naar Lotte? En van Yara naar Sam? Schrijf het pad erbij.
+**b.** (traceren) Hoeveel stappen langs vriendenlijnen is het van Yara naar Lotte? En van Yara naar Sam? Schrijf het pad erbij.
 
-**c.** Welke boeken kun je Yara tippen? Een tip is een boek dat een vriend van Yara las en Yara zelf niet. Schrijf de tips op en zet erachter via wie.
+**c.** (traceren) Welke boeken kun je Yara tippen? Een tip is een boek dat een vriend van Yara las en Yara zelf niet. Schrijf de tips op en zet erachter via wie.
 
-**d.** Noem één vriend van een vriend van Sam die Sam zelf niet kent.
+**d.** (uitleggen) Noem één vriend van een vriend van Sam die Sam zelf niet kent.
 
 ## Opdracht 4: welke vorm past? (vwo, a en b ongeveer 3 minuten, c en d huiswerk)
 
 Kies bij elke situatie de vorm die het eerst past: **tabel**, **document** of **graaf**. Schrijf in één zin waarom.
 
-**a.** Een museum bewaart schilderijen (met schilder en jaar), fossielen (met vindplaats en tijdperk) en beelden (met materiaal en hoogte). Elke pagina op de website toont alles van één voorwerp.
+**a.** (uitleggen) Een museum bewaart schilderijen (met schilder en jaar), fossielen (met vindplaats en tijdperk) en beelden (met materiaal en hoogte). Elke pagina op de website toont alles van één voorwerp.
 
-**b.** De bieb wil weten hoeveel boeken er per maand zijn uitgeleend.
+**b.** (uitleggen) De bieb wil weten hoeveel boeken er per maand zijn uitgeleend.
 
-**c.** Een leesclub wil weten wie via vrienden van vrienden bij elkaar in de buurt zit.
+**c.** (uitleggen) Een leesclub wil weten wie via vrienden van vrienden bij elkaar in de buurt zit.
 
-**d.** Een klasgenoot zegt: "Een document is gewoon een tabel met één rij." Leg met de boeken uit de les uit waarom dat niet klopt.
+**d.** (uitleggen) Een klasgenoot zegt: "Een document is gewoon een tabel met één rij." Leg met de boeken uit de les uit waarom dat niet klopt.
 
 ## Opdracht 5: de leesclub in Python (huiswerk, ongeveer 15 minuten)
 
 Zet `leesclub.py` en `boeken.json` in dezelfde map en start `leesclub.py`.
 
-**a.** Wat staat er na het starten op het scherm? Schrijf het op.
+**a.** (traceren) Wat staat er na het starten op het scherm? Schrijf het op.
 
-**b.** Voeg *Tijd voor thee* (opdracht 1) toe aan `boeken.json`, achter *Sterrenkijken* (let op de komma). Start opnieuw. Wat is het totaal aantal pagina's nu?
+**b.** (schrijven) Voeg *Tijd voor thee* (opdracht 1) toe aan `boeken.json`, achter *Sterrenkijken* (let op de komma). Start opnieuw. Wat is het totaal aantal pagina's nu?
 
-**c.** Voeg onder de bestaande `print`-regels een regel toe die de tips voor Lotte print. Wat komt er?
+**c.** (schrijven) Voeg onder de bestaande `print`-regels een regel toe die de tips voor Lotte print. Wat komt er?
 
-**d.** Schrijf een functie `boeken_van(auteur, boeken)` die een lijst met de titels van die auteur teruggeeft. Test hem met `"Eva Lind"`.
+**d.** (schrijven) Schrijf een functie `boeken_van(auteur, boeken)` die een lijst met de titels van die auteur teruggeeft. Test hem met `"Eva Lind"`.
 
-**e.** (vwo) Schrijf een functie `gemiddelde(boek)` die het gemiddelde van de punten van de reviews teruggeeft. Welk boek heeft het hoogste gemiddelde?
+**e.** (vwo, schrijven) Schrijf een functie `gemiddelde(boek)` die het gemiddelde van de punten van de reviews teruggeeft. Welk boek heeft het hoogste gemiddelde?
 
 ## Opdracht 6: voor wie klaar is
 

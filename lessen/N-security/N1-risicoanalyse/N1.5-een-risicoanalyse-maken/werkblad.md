@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Zwemclub De Dolfijn is verzonnen: 120 leden (veel kinderen), een penningmeester, zes trainers en een jaarbudget van 10.000 euro. De namen en bedragen zijn verzonnen. Er komt geen echte club in voor.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 **De schalen.** Geef elke zorg twee cijfers.
 
 | Cijfer | Kans (hoe vaak?) | Gevolg (hoe erg?) |
@@ -135,13 +137,13 @@ for zorg in zorgen:
     print(zorg["letter"], score, klasse(score))
 ```
 
-**a.** Voorspel de uitvoer. Typ de code over en controleer.
+**a.** (traceren) Voorspel de uitvoer. Typ de code over en controleer.
 
-**b.** Voeg code toe die de zorg met het hoogste risico zoekt en de letter print. (Hint: begin met `hoogste = zorgen[0]` en loop door de lijst.)
+**b.** (schrijven) Voeg code toe die de zorg met het hoogste risico zoekt en de letter print. (Hint: begin met `hoogste = zorgen[0]` en loop door de lijst.)
 
-**c.** Maak een nieuwe lijst `hoog` met alleen de letters van de zorgen met klasse hoog (gebruik `append`). Print de lijst.
+**c.** (schrijven) Maak een nieuwe lijst `hoog` met alleen de letters van de zorgen met klasse hoog (gebruik `append`). Print de lijst.
 
-**d.** (extra) Voeg zorgen H, I en J uit opdracht 3 toe met jouw eigen cijfers. Klopt de volgorde met je eigen rangschikking?
+**d.** (schrijven, extra) Voeg zorgen H, I en J uit opdracht 3 toe met jouw eigen cijfers. Klopt de volgorde met je eigen rangschikking?
 
 Schrijf nooit echte gegevens van mensen in je programma.
 

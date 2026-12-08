@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: een korter schrift verzinnen
 
 Dit zijn 24 bits:
@@ -81,7 +83,7 @@ Havo maakt van elk onderdeel twee tot drie nummers (a: 1 tot en met 3, b: 1 en 2
 
 Reken eerst zelf, controleer dan met Python.
 
-**a.** Voorspel de uitvoer. Draai het daarna.
+**a.** (traceren) Voorspel de uitvoer. Draai het daarna.
 
 ```python
 print(hex(200))
@@ -90,9 +92,9 @@ print(0xC8)
 print(hex(255))
 ```
 
-**b.** Controleer je antwoorden van opdracht 3c en 3d met `int("1A", 16)` en `hex(45)`. Let op: Python schrijft de letters klein en zet `0x` ervoor.
+**b.** (schrijven) Controleer je antwoorden van opdracht 3c en 3d met `int("1A", 16)` en `hex(45)`. Let op: Python schrijft de letters klein en zet `0x` ervoor.
 
-**c.** (vwo) Vul de functie aan zodat `kleurcode(30, 58, 43)` de tekst `"#1E3A2B"` teruggeeft. De functie `hexbyte` gebruik je voor elk van de drie delen.
+**c.** (vwo, schrijven) Vul de functie aan zodat `kleurcode(30, 58, 43)` de tekst `"#1E3A2B"` teruggeeft. De functie `hexbyte` gebruik je voor elk van de drie delen.
 
 ```python
 CIJFERS = "0123456789ABCDEF"

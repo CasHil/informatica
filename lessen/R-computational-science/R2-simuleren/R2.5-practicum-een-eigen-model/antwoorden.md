@@ -4,12 +4,21 @@ Alle getallen zijn uitgevoerd met Python 3.13 (`random.seed(1)` bij model A). De
 
 ## Slides: antwoorden op de wisbordvragen
 
-- Slide 2: C (`temp`).
-- Slide 3: B (55 m/s).
-- Slide 7 (controle 1): D (29,8). 1 min 20/1000 is 0,98; 0,5 keer 20 keer 0,98 is 9,8; 20 plus 9,8 is 29,8.
-- Slide 12 (controle 2): A (het aantal stopt bij de plaats).
-- Slide 14 (controle 3): C (beide nalopen, stap voor stap).
-- Exit-ticket: zie lesplan.
+- Slide 2: (T1) C (`temp`).
+- Slide 3: (T2) B (55 m/s).
+- Slide 7 (controle 1): (T1) D (29,8). 1 min 20/1000 is 0,98; 0,5 keer 20 keer 0,98 is 9,8; 20 plus 9,8 is 29,8.
+- Slide 12 (controle 2): (T2) A (het aantal stopt bij de plaats).
+- Slide 14 (controle 3): (T2) C (beide nalopen, stap voor stap).
+
+## Exit-ticket
+
+1. (T1) Wat is de toestand en wat is het controlefeit van jouw model? Doel 1. Goed: één getal dat per stap verandert, en een feit dat je zonder het model weet. Veelgemaakte fouten: een instelling als toestand noemen (`factor`, `rente`), of als controlefeit "het programma geeft ..." (een uitkomst van het eigen programma).
+2. (R) Wat is af bij mijlpaal 2? Doel 3. Goed: het programma draait, de uitvoer is naast het controlefeit gelegd, het logboek is bijgewerkt. Veelgemaakte fouten: alleen "het draait" (de vergelijking met het controlefeit ontbreekt), of "het verslag is af" (dat is mijlpaal 5).
+3. (T2) Handrekening en programma verschillen. Wat is de eerste stap? Doel 2. Goed: beide nalopen, stap voor stap. Veelgemaakte fouten: het verschil "dichtbij genoeg" noemen, de handrekening weggooien, of het programma aanpassen tot het klopt.
+
+## RTTI van het werkblad
+
+Het werkblad heeft stappen in plaats van opdrachtletters. Stap 1 (model kiezen): (T1). Stap 2 (modelkaart): (T2), een nieuw verschijnsel. Stap 3 (twee stappen met de hand): (T1). Stap 4 (programma in vier stappen): (T2). Aanname op de kaart (vwo): (I).
 
 ## Per model: ingevulde kaart, code en controle
 

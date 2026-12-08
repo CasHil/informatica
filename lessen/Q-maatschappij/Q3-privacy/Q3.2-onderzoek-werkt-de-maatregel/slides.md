@@ -31,6 +31,7 @@ Uit Q3.1. Schrijf de letter op je wisbordje.
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit Q3.1. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is A. Wie B kiest, verwart k = 2 met "twee staan alleen": k = 1 is de groep die er alleen staat. Wie C of D kiest, haalt iets erbij dat niet in de lijst zit.
+Mondelinge traceervraag uit D1.14 (andere unit), met de code op het bord: totaal = 0; for getal in [4, 1, 5]: totaal = totaal + getal. "Welke waarde heeft totaal na de lus?" Goed: 10 (0, 4, 5, 10). Ik wacht minstens drie seconden, kies een leerling met een naamstokje en laat een tweede leerling het spoor in eigen woorden herhalen. Wie hier fout zit, kan de code van slide 11 straks nog niet volgen: ik doe dan één ronde samen op het bord.
 Brug: "Vorige les zeiden we dat k groter maakt dat iemand moeilijker te vinden is. Hoe weten we dat zo'n maatregel echt werkt? Dat onderzoeken we vandaag."
 -->
 
@@ -61,6 +62,7 @@ ONTDEKKEN (0:07 tot 0:12). Bedien deze slide in het venster dat de klas ziet. Ik
 Eerst terug naar de voorspellingen. Daarna: "Bewijst dit dat de standaard iets doet? Hoeveel van jullie vinden van wel? Wie zegt: misschien toeval?"
 Vragen die helpen: "Stel dat we dit morgen met een andere klas doen: krijgen we dan hetzelfde?" "Wat als het één leerling anders was geweest?"
 Achtergrond voor mijzelf: standaardinstellingen sturen gedrag sterk (bijvoorbeeld bij orgaandonatie: Johnson en Goldstein, Science, 2003). nakijken: tijdschrift, jaar en cijfers. De AVG vraagt "gegevensbescherming door standaardinstellingen" (artikel 25 lid 2). nakijken: artikelnummer. Zeg dit pas nadat de klas het verschil gezien heeft.
+Waar let de klas op: of A en B veel van elkaar verschillen. Een leerling verklaart straks waarom een verschil in een kleine klas toeval kan zijn.
 Ik zeg nog niet "schudden". Stel alleen de vraag: kan dit toeval zijn? Antwoord komt op slide 8.
 -->
 
@@ -72,15 +74,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een onderzoek naar een maatregel opzetten
-- Zeggen of een verschil toeval kan zijn
-- Een conclusie schrijven die niet te sterk is
+- Opzetten: doel, meting en vergelijking
+- Beoordelen: kan dit verschil toeval zijn?
+- Schrijven: uitkomst, bewijst wel, bewijst niet
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). Eén klik per doel. Ze komen na de ontdekking, anders verklap ik de schudtest.
-Doel 1: doel, meting en vergelijking (controle 1, begeleide inoefening en exit-ticket vraag 1). Doel 2: toeval (controle 2 en 3, exit-ticket vraag 2). Doel 3: wat een uitkomst wel en niet bewijst (controle 4, exit-ticket vraag 3).
+Doel 1: opzetten, je laat het zien door doel, meting en vergelijking op te schrijven (controle 1, begeleide inoefening en exit-ticket vraag 1). Doel 2: beoordelen, je laat het zien door te zeggen hoe vaak de schudtest een even groot verschil gaf en wat dat betekent (controle 2 en 3, exit-ticket vraag 2). Doel 3: schrijven, je laat het zien door uitkomst, wat het wel bewijst en wat het niet bewijst op te schrijven (controle 4, exit-ticket vraag 3).
 Waarom dit ertoe doet: bedrijven en scholen zeggen vaak dat een maatregel "werkt". Wie weet hoe je dat onderzoekt, ziet wanneer een bewijs sterk is en wanneer het alleen zo klinkt. Dat heb je ook nodig voor de eindopdracht (Q4.2): een standpunt met bewijs.
 -->
 
@@ -139,6 +141,7 @@ Vervolgvraag: "Waarmee zou je vergelijken?" (mensen zonder de app, of dezelfde m
 <!--
 UITLEG stap 2 en VOORDOEN (0:18 tot 0:23). Bedien deze slide in het venster dat de klas ziet. Nieuw idee: toeval testen door te schudden.
 Ik denk hardop: "Stel dat de letter helemaal niets uitmaakt. Dan zijn die [aantal D samen] D's gewoon mensen die D schreven, ongeacht hun kaartje. Ik schud alle kaartjes opnieuw en verdeel ze willekeurig over A en B. Hoe groot is het verschil dan?"
+Dit heet de schudtest. Waar let de klas op: de gele balken, de beurten met een even groot verschil. Een leerling verklaart wat veel of weinig gele balken betekent.
 Knop "Schud 1 keer": de vakjes veranderen (gevuld is D). "Dit verschil was ... Ik schud nog een keer."
 Knop "10 keer", dan "100 keer". Het staafdiagram laat zien hoe vaak welk verschil voorkomt. De gele balken zijn "even groot of groter dan ons verschil".
 "Kijk: in [aantal] van de [totaal] keer was een willekeurig verdeeld verschil net zo groot als dat van ons. Is dat vaak of zelden?" Dan de conclusie, eerst door de klas: alleen "zelden" betekent: dit verschil komt waarschijnlijk niet door toeval.
@@ -200,6 +203,7 @@ def kleinste_groep(leden, velden):
 
 <!--
 UITLEG stap 3, deel 1 (0:26 tot 0:29). Eén nieuw idee: een meting kun je ook door een programma laten doen, en het programma is dan zelf de meting. De klas kent alle onderdelen (D1.14, D1.16, D1.17).
+Ik loop de code regel voor regel na met het eerste lid {"wijk": "741", "geslacht": "v"} en velden ["wijk", "geslacht"], en zeg de waarden hardop: sleutel is eerst "", dan "741 ", dan "741 v "; groepen wordt {"741 v ": 1}. Haakt een leerling af, dan doe ik één lid met de hand op het bord.
 Klik 1 (regel 2): een lege dictionary: voor elke groep een teller. Klik 2 (regel 3 tot 6): per lid maak ik een sleutel van de waarden in de gekozen velden, bijvoorbeeld "741 meisje ". Klik 3 (regel 7 en 8): ik tel die groep een op, en geef de kleinste groep terug.
 Vraag bij klik 2: "Welke zin van Q3.1 is dit?" (een groep is een stel rijen die precies hetzelfde zijn). En: "Wat gebeurt er als ik meer velden meegeef?" (meer kolommen, kleinere groepen, kleinere k).
 Voorspellen kan: zie de volgende slide.
@@ -233,7 +237,7 @@ clicks: 3
 </style>
 
 <!--
-UITLEG stap 3, deel 2 (0:29 tot 0:31). De lijst `leden` bestaat uit zes dictionaries met de sleutels wijk en geslacht (de zes vakjes bovenaan). Voorspel eerst, op het wisbordje, bij elke rij: wat komt eruit? Dan klikken.
+UITLEG stap 3, deel 2 (0:29 tot 0:31). De lijst `leden` bestaat uit zes dictionaries met de sleutels wijk en geslacht (de zes vakjes bovenaan). Voorspel eerst, op het wisbordje, bij elke rij: wat komt eruit? Dan klikken. Waar let de klas op: of meer kolommen de groepen kleiner maken. Een leerling verklaart waarom k bij twee kolommen samen kleiner is.
 Klik 1: wijk alleen: 741 heeft drie leden, 742 heeft er drie. k = 3. Klik 2: geslacht alleen: v drie, m drie. k = 3. Klik 3: wijk en geslacht samen: (741, v) twee, (741, m) een, (742, v) een, (742, m) twee. k = 1.
 De les: twee kolommen, die ieder veilig lijken, kunnen samen iemand aanwijzen. Dat is het idee van Noor uit Q3.1, nu door een programma getoond.
 Controleer met python3: kleinste_groep op deze zes leden geeft 3, 3 en 1. De vraag "wat meet het programma?" komt terug bij controle 4.
@@ -318,15 +322,22 @@ Minder dan 80% goed: opdracht 3c klassikaal en het zelfstandig werken korter. Sc
 
 - Havo: opdracht 2 en 4
 - Vwo: opdracht 4 en 5a
-- Vwo: opdracht 5b is huiswerk
-- Opdracht 6 is huiswerk (Python)
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 6a op papier. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="7" />
 
 <!--
 ZELFSTANDIG WERKEN (0:39 tot 0:46). Alleen starten als controle 2 en 5 goed gingen. Anders eerst opdracht 3c klassikaal en korter zelfstandig werken.
 Havo: opdracht 2 (een onderzoek opzetten voor een eigen maatregel, 4 minuten) en opdracht 4 (een conclusie schrijven bij gegeven getallen, 3 minuten). Vwo: opdracht 4 (3 minuten) en opdracht 5a (de schudtest lezen, 4 minuten; 5b over de datalekmeldingen is huiswerk). Opdracht 6 (het programma op een nieuwe lijst) is huiswerk voor iedereen, ongeveer 15 minuten, met een computer.
-Ik loop eerst langs wie bij controle 2 of 4 twijfelde. Alleen werkblad en pen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; 5b en 6 zijn huiswerk) en klaar (opdracht 6a op papier).
+Ik loop eerst langs wie bij controle 2 of 4 twijfelde en vraag "Wat is je volgende stap?" of "Hoe controleer je dat?". Alleen werkblad en pen.
 -->
 
 ---
@@ -341,7 +352,7 @@ Ik loop eerst langs wie bij controle 2 of 4 twijfelde. Alleen werkblad en pen.
 <!--
 EXIT-TICKET (0:46 tot 0:50). Briefje met naam, inleveren bij de deur. Volledige vragen: 1 "De school wil dat leerlingen minder wachtwoorden delen en geeft een les over wachtwoorden. Noem het doel, de meting en de vergelijking." 2 "Bij kaartje A deelden 9 van 12, bij kaartje B 6 van 12. Wat kun je zeggen?" 3 "Schrijf één zin die zegt wat een uitkomst niet bewijst." 4 "Wat snap je nog niet?"
 Antwoorden: 1 doel: minder wachtwoorden gedeeld; meting: hoeveel leerlingen zeggen dat ze het deden (of aantal gemelde gevallen); vergelijking: klassen zonder de les, of dezelfde klas ervoor. 2 het verschil is 25 procentpunten; bij 12 tegen 12 komt dat bij toeval vaak voor (ongeveer 40%); dus: dit bewijst niets, je hebt meer kaartjes nodig. 3 elke zin met een reële grens: toeval, te weinig leerlingen, een andere oorzaak, meet iets naast het doel. Vraag 4: wat ze nog niet snappen.
-Ik sorteer de briefjes na de les op vraag 2: dat is het lastigste idee.
+Ik sorteer de briefjes na de les op vraag 2 en noteer per antwoord het percentage. Dat is het lastigste idee.
 -->
 
 ---

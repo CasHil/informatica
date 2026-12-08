@@ -48,6 +48,7 @@ clicks: 1
 VOORKENNIS (0:02 tot 0:04). Ophalen uit D1.21: shuffle verandert de lijst zelf.
 Iedereen schrijft, tegelijk omhoog. Wie A kiest, schrijft straks pot = random.shuffle(pot): dat maakt van pot het woord None. Dat hebben we in D1.21 gezien.
 Brug: "Die functie hebben we vandaag nodig, om gebruikers door elkaar te gooien."
+Mondelinge vraag uit D1.2 en D1.14 (een eerdere unit): "vaker is 0. Een lus telt drie keer vaker = vaker + 1. Wat is vaker daarna?" (3). Naamstokje, minstens drie seconden wachten, een tweede leerling herhaalt het in eigen woorden. Wie het niet weet, loop ik dit ene voorbeeld met de klas na op het bord.
 -->
 
 ---
@@ -100,6 +101,7 @@ Eerst terug naar de voorspelling van slide 4: de goede letter is C. Pas na de kl
 Klik 0: ronde 1, A 6 en B 8. "Dat was mijn eerste test. Wat zeggen jullie: B is beter?" Laat ze reageren; alles klopt, de knoppen zijn gelijk.
 Klik 1 en 2: ronde 2 (6 tegen 6, geen verschil) en ronde 3 (A 7, B 5: nu is A beter). Het verschil springt heen en weer.
 Klik 3: tien rondes. Klik 4: honderd. Klik 5: duizend. Geel: B minstens 2 hoger. Donker: A minstens 2 hoger.
+De klas voorspelde met de letter van slide 4 en let op hoe vaak geel en donker voorkomen. Een leerling verklaart waarom gelijke knoppen toch een verschil geven.
 Onderaan staat hoe vaak dat was. Vergelijk met het bord: "Zat jullie klas er in de buurt?" Ongeveer 48% van de rondes (24% geel, 24% donker).
 Hardop: "B is hier in ongeveer een kwart van de rondes minstens 2 hoger, terwijl B niet beter is. Een tester die dan roept dat B beter is, heeft het mis."
 -->
@@ -124,9 +126,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen waarom een verschil toeval kan zijn
-- Met een schudtest de toevalskans aflezen
-- Een conclusie kiezen die klopt
+- Uitleggen: waarom een verschil toeval kan zijn
+- Aflezen: wat de toevalskans betekent
+- Kiezen: aangetoond of niet, met het getal
 
 </Stagger>
 
@@ -149,6 +151,7 @@ UITLEG stap 1 (0:15 tot 0:19). Eén nieuw idee: de schudtest. Bedien deze slide 
 Klik 0 (voorspellen): "Dit is ons echte resultaat: A 12 van 20, B 16 van 20. B min A is +4. Is B beter?" Vraag: "Wat zouden jullie willen weten voor je het gelooft?"
 Klik 1: "Alle 40 gebruikers in één pot: 28 geslaagd, 12 mislukt. Dit is de wereld waarin A en B niet verschillen."
 Klik 2 tot 4: "Ik schud en deel de pot in twee groepen van 20. Dit is wat toeval doet." De eerste schudronde geeft al +4: precies wat we vonden, met pure toevalsverdeling.
+De klas let op de eerste schudronde; een leerling verklaart waarom die al +4 kan geven.
 Zeg bij klik 4: "Drie rondes is te weinig om iets te zeggen. Dat moet de computer duizend keer doen."
 -->
 
@@ -189,7 +192,7 @@ print(vaker / 1000)
 ```
 
 <!--
-VOORDOEN, hardop denken (0:20 tot 0:24). De eerste regel is import random uit D1.21. Eén klik per denkstap.
+VOORDOEN, hardop denken (0:20 tot 0:24). De eerste regel is import random uit D1.21. Eén klik per denkstap. Ik loop de code regel voor regel na en noem de waarden hardop. Haakt een leerling af, dan ga ik terug naar de pot van slide 9, klik 1 en 2, en doe ik één schudronde met de klas.
 Klik 1: "28 enen en 12 nullen. Een één is een gebruiker bij wie het lukte. Dat is onze pot." Eerst noem ik de drie hulpmiddelen als cadeau: [1] * 28 is een lijst met 28 enen, sum telt de getallen in een rij op, en pot[:20] is de eerste 20 elementen, pot[20:] de rest.
 Klik 2: "Ik tel nog niets. Vaker is mijn teller: hoe vaak was toeval minstens zo groot als wat we vonden?"
 Klik 3: "Duizend keer. Elke keer: schud de pot. De lijst zelf verandert, dus geen pot = ervoor."
@@ -261,6 +264,7 @@ clicks: 3
 <!--
 UITLEG stap 3 (0:28 tot 0:31). Eén nieuw idee: groepsgrootte. Bedien in het venster dat de klas ziet.
 Overal 60% tegenover 80%: hetzelfde verschil van 20 procentpunt. Voor elke rij is het getal de toevalskans (exact uitgerekend; de schudtest komt er dichtbij).
+De klas let op het getal in de rij; een leerling verklaart waarom de kans daalt terwijl het verschil gelijk blijft.
 Voorspel eerst: klik 0 laat 10 per versie zien (31%). "Wat gebeurt er bij 50 per versie?" Laat schrijven, dan klik 2. En bij 100? Dan klik 3.
 Conclusie hardop: "Het verschil is niet groter geworden. Maar toeval haalt zo'n verschil in een grote groep zelden. Meer gebruikers is geen grotere winst: het is meer zekerheid."
 Bewust niet: hoeveel gebruikers je nodig hebt (dat hangt af van de kleinste winst die je wilt zien).
@@ -296,7 +300,7 @@ Aangetoond: toeval geeft zo'n verschil in 4,3% van de rondes. B scoort hoger.
 </div>
 
 <!--
-CONTROLE 4 (0:32 tot 0:35). Schrijf en laat zien, op het wisbordje. Dit is jij doet: iedereen schrijft zelf een zin, dan kijkt de buurman mee.
+CONTROLE 4 (0:32 tot 0:35). Schrijf en laat zien, op het wisbordje. Dit is jij doet: iedereen schrijft zelf een zin, dan kijkt de buur mee.
 Ik loop langs en kijk of er drie dingen in staan: aangetoond of niet, het getal, en wie hoger scoort. Eerst schrijven, dan pas klikken.
 Veelgemaakt: "B is bewezen beter" (te sterk), "er is 4,3% kans dat B beter is" (verkeerd gelezen). Lees twee zinnen voor zonder naam.
 Minder dan 80% goed: nog één voorbeeld op het bord (20 per versie, uitvoer 0.12) voor het zelfstandig werken.
@@ -306,14 +310,23 @@ Minder dan 80% goed: nog één voorbeeld op het bord (20 per versie, uitvoer 0.1
 
 # Nu jij: draai de schudtest zelf
 
-- Basis: opdracht 2a, 2b en 2c
-- Verdieping: 2a en 2c, dan opdracht 3
-- Start met het bestand schudtest.py
+- Basis: 2a, 2b, 2c
+- Verdieping: 2a, 2c, dan 3
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 2 en 3 goed gingen en minstens de helft van de zinnen bij controle 4 goed was.
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 2 en 3 goed gingen en minstens de helft van de zinnen bij controle 4 goed was.
+Ik zeg de zes punten: wat (de route), hoe (alleen achter een eigen computer, de eerste twee minuten zonder hulp), hoe lang (de timer, tien minuten), hulp (hulpkaart, buur, ik), het werk (ik lees de conclusies mee; het werkblad lever je in, wat niet af is is huiswerk) en klaar (opdracht 6). Start met het bestand schudtest.py.
+Wie bij controle 2 tot en met 4 fout had, werkt eerst met mij aan opdracht 2a. Ik vraag "Hoe controleer je dat je conclusie bij de toevalskans past?".
 Computers starten kost ongeveer 2 minuten; reken dat mee. Ik loop eerst langs de leerlingen die bij een wisbordje twijfelden.
 Basis: drie meetuitkomsten door het bestand halen en een conclusie schrijven. Verdieping: twee uitkomsten, dan zelf laten onderzoeken hoe vaak een test een vals alarm geeft.
 Wat niet af is, is huiswerk: ongeveer 10 minuten voor de basisroute, 15 voor de verdieping.
@@ -332,7 +345,7 @@ EXIT-TICKET (0:45 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. E
 Antwoord 1: ja, bij gelijke knoppen komt dat vaak voor (een verschil van 3 of meer, in welke richting dan ook, komt bij gelijke knoppen in ongeveer 1 op 4 rondes voor); dat is toeval. Doel 1.
 Antwoord 2: in 3,2% van de schudrondes was toeval minstens zo groot als het gevonden verschil; aangetoond. Doel 2.
 Antwoord 3: niet aangetoond (meer dan 5%); meer gebruikers testen. Niet: "gelijk" of "bewezen". Doel 3.
-Ik sorteer de briefjes na de les op vraag 3: dat bepaalt of ik de zin "niet aangetoond is niet gelijk" nog eens bespreek.
+Na de les noteer ik per vraag het percentage goed en fout. Zegt een kwart of meer bij vraag 3 "gelijk", dan herhaal ik aan het begin van de volgende les (O1.5) in één minuut de rechter-vergelijking van slide 13.
 -->
 
 ---

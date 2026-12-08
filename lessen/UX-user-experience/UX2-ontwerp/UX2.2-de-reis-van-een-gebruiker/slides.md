@@ -31,7 +31,7 @@ Uit UX2.1. Schrijf de letter op je wisbordje.
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit UX2.1. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is A. Wie B kiest, haalt het door elkaar met een lijst eisen: een scenario is een verhaal met een doel en een plek. Wie C of D kiest, springt vooruit naar het ontwerp of de test.
-Vervolgvraag, mondeling, ook alleen met wisbordje: "Welke drie soorten effect hadden we in UX1.2?" (denken, doen, voelen). Dat heb ik straks nodig.
+Vervolgvraag, mondeling, uit UX1.2, ook alleen met wisbordje: "Welke drie soorten effect hadden we in UX1.2?" (denken, doen, voelen). Ik wacht minstens drie seconden en kies met een naamstokje. Dat heb ik straks nodig.
 Brug: "Een scenario is een verhaal. Vandaag knippen we dat verhaal in stappen en kijken we waar het misgaat."
 -->
 
@@ -61,6 +61,7 @@ clicks: 2
 <!--
 ONTDEKKEN (0:07 tot 0:10). Eerst voorspellen: "Waar liggen de lijnen van de klas het dichtst bij elkaar?" Vingerstem op het bord: stap 1 tot en met 5.
 Klik 1: vier verzonnen lijnen van leerlingen. Ze verschillen, ook in hoe diep ze zakken. Klik 2: de gele band om stap 3 en de zin: drie van de vier zakken het diepst bij stap 3.
+De klas let op de stap waar de lijnen zakken; een leerling verklaart waarom ze op dezelfde plek zakken.
 Vragen die helpen zonder te verklappen: "Waarom zakken bijna alle lijnen op dezelfde plek?", "Wat staat in dat stukje van het scenario?", "Wat zou Noor liever hebben?"
 De lijnen zijn verzonnen. Mijn eigen klas heeft er andere; ik teken er één of twee op het bord als het kan.
 -->
@@ -111,6 +112,7 @@ Hardop denken:
 Klik 1: "Ik schrijf op wat je kunt zien, zoals een camera: ze vult het formulier in. Niet wat ze vindt."
 Klik 2: "Nu wat ze zegt in haar hoofd, in haar eigen woorden: Waarom een account? Wat is een framenummer? Dat staat hier niet voor niets, daar kijk ik straks naar."
 Klik 3: "En wat voelt ze? Dat kies ik uit wat ik zojuist las: gefrustreerd. Eén woord."
+De klas let op wat een camera ziet; een leerling verklaart waarom "gefrustreerd" niet bij Doet staat.
 Wat niet: nog geen cijfers en geen lijn. Dat komt op slide 9.
 -->
 
@@ -142,6 +144,7 @@ Hardop denken:
 Klik 1: "Per stap een cijfer van 1 tot 5 voor het gevoel. Gefrustreerd is 1, opgelucht is 5. Dan trek ik de lijn."
 Klik 2: "Het laagste punt is stap 3. Het is geen verrassing: bijna alle lijnen van de klas zakten hier."
 Klik 3: "Waarom? Ik kijk in de rij Denkt van deze stap: waarom een account, wat is een framenummer. Ze snapt niet waarom het formulier dit vraagt. Dat is de oorzaak, niet het formulier zelf."
+De klas let op het laagste cijfer; een leerling verklaart waarom de oorzaak in de rij Denkt staat.
 Wat niet: nog geen oplossing. Eerst de oorzaak.
 -->
 
@@ -177,6 +180,7 @@ Hardop denken:
 Klik 1: "De oorzaak was: ze snapt niet waarom het formulier dit vraagt. Mijn idee: afspraak maken zonder account, en het framenummer niet verplicht. Eén ding, concreet genoeg om te tekenen."
 Klik 2: "Welk effect verwacht ik? Op doen: minder stappen. Op voelen: minder ergernis. Dat zijn twee van de drie soorten uit UX1.2."
 Klik 3: "Hoe zie ik in een test dat het werkt? Tel de tikken tot de bevestiging, en kijk of de tester afhaakt. Zonder meetteken is het alleen een wens."
+De klas let op welke oorzaak het idee aanpakt; een leerling verklaart welk effect het heeft.
 Wat niet: nog niet bouwen. Dat doen we vanaf UX2.3.
 -->
 
@@ -218,10 +222,16 @@ Daarna 1 minuut: de klas vult stap 4 en 5 zelf in; het dalpunt bespreek ik klass
 
 # Maak de reis van jullie eigen persona
 
-- Vijf stappen van jullie scenario
-- Doet, denkt en voelt per stap
-- Gevoelslijn en dalpunt
-- Ontwerpidee met effect
+- Havo: 2, 3, 4a. Vwo: ook 4b
+- Tweetal; eerste twee minuten zonder hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Opdracht 5
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Ik teken mijlpaal 1 af. Wat niet af is, is huiswerk.
+
+</div>
 
 <Timer :minuten="13" />
 
@@ -229,7 +239,7 @@ Daarna 1 minuut: de klas vult stap 4 en 5 zelf in; het dalpunt bespreek ik klass
 ZELFSTANDIG WERKEN (0:32 tot 0:45). Alleen starten als controle 3 en 4 goed gingen; anders eerst opdracht 1 stap 4 samen en de tijd inkorten tot 10 minuten.
 In tweetallen, met de persona en het scenario uit UX2.1 (drie tot vijf zinnen; bij minder dan vijf splitst het tweetal een zin of voegt de afloop toe). Wie ze niet heeft, gebruikt de reservekaart achterop het werkblad (Yara, een proefles bij een klimhal).
 Havo: opdracht 2, 3 en 4a in de les (stappen en tabel 6 minuten, lijn en dalpunt 3, idee 3, met 1 minuut overgang). Vwo: ook 4b, het effect en het meetteken.
-Ik loop eerst langs de leerlingen die bij controle 3 of 4 twijfelden. Mijlpaal 1 (reis met dalpunt en ontwerpidee) teken ik af bij wie klaar is; de rest tekent af aan het begin van UX2.3.
+Ik zeg de zes punten: wat (de opdrachten per route), hoe (in een tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik teken mijlpaal 1 af, de rest is huiswerk) en klaar (opdracht 5). Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik langs de leerlingen die twijfelden en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Mijlpaal 1 (reis met dalpunt en ontwerpidee) teken ik af bij wie klaar is; de rest tekent af aan het begin van UX2.3.
 Huiswerk: wat niet af is, plus opdracht 5. Ongeveer 15 minuten.
 -->
 

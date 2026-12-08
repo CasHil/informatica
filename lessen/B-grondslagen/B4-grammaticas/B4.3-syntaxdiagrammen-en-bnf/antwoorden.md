@@ -4,6 +4,8 @@ De woorden en de aantallen zijn nagelopen met een programma (reguliere expressie
 
 ## Opdracht 1
 
+(T1)
+
 | woord | ja of nee | waarom |
 | --- | --- | --- |
 | ab=42 | ja | naam ab, =, getal 42 (niet_nul 4, cijfer 2) |
@@ -15,6 +17,8 @@ De woorden en de aantallen zijn nagelopen met een programma (reguliere expressie
 
 ## Opdracht 2
 
+(T1)
+
 | woord | kan | kan niet |
 | --- | --- | --- |
 | 7 | x | |
@@ -25,9 +29,9 @@ De woorden en de aantallen zijn nagelopen met een programma (reguliere expressie
 
 ## Opdracht 3
 
-**a.** Eén baan met drie rechthoeken achter elkaar: `[ letter ] ──▶ [ cijfer ] ──▶ [ cijfer ]`.
+**a.** (T1) Eén baan met drie rechthoeken achter elkaar: `[ letter ] ──▶ [ cijfer ] ──▶ [ cijfer ]`.
 
-**b.** Drie banen onder elkaar met elk één ovaal: hoi, hallo, hey. Ze komen links samen en rechts weer uit.
+**b.** (T1) Drie banen onder elkaar met elk één ovaal: hoi, hallo, hey. Ze komen links samen en rechts weer uit.
 
 ```text
           ┌─▶ ( hoi ) ────┐
@@ -35,13 +39,13 @@ De woorden en de aantallen zijn nagelopen met een programma (reguliere expressie
           └─▶ ( hey ) ────┘
 ```
 
-**c.** Twee banen. Boven: een rechthoek `niet_nul`, daarna een rechthoek `cijfer` met een lus eronder en een omweg erboven (de ster). Onder: een ovaal `0`. Zie slide 13 van de les: daar staat dit diagram met de namen `nonzerodigit` en `digit`, en met een lus onder de nul (de plus). In onze minitaal is `"0"` precies één nul; in Python mogen het meer nullen zijn.
+**c.** (T2) Twee banen. Boven: een rechthoek `niet_nul`, daarna een rechthoek `cijfer` met een lus eronder en een omweg erboven (de ster). Onder: een ovaal `0`. Zie slide 13 van de les: daar staat dit diagram met de namen `nonzerodigit` en `digit`, en met een lus onder de nul (de plus). In onze minitaal is `"0"` precies één nul; in Python mogen het meer nullen zijn.
 
 Veelgemaakte fouten: de omweg bij de ster vergeten (dan kan het getal 7 niet), pijlen in de verkeerde richting, een lus zonder pijl.
 
 ## Opdracht 4
 
-**a.** Twee goede antwoorden:
+**a.** (T2) Twee goede antwoorden:
 
 ```text
 <lijst> ::= <cijfer> | <cijfer> "," <lijst>
@@ -50,35 +54,35 @@ Veelgemaakte fouten: de omweg bij de ster vergeten (dan kan het getal 7 niet), p
 
 Het tweede mag alleen als de leerling de haakjes uitlegt: de groep tussen haakjes herhaalt als geheel.
 
-**b.** `<antwoord> ::= "ja" | "nee"`.
+**b.** (T1) `<antwoord> ::= "ja" | "nee"`.
 
 ## Opdracht 5 (havo)
 
-**a.** `<naam> ::= <letter> (<letter> | <cijfer>)*`.
+**a.** (T2) `<naam> ::= <letter> (<letter> | <cijfer>)*`.
 
-**b.** `a1=5` ja, `1a=5` nee (begint met een cijfer), `ab12=0` ja.
+**b.** (T1) `a1=5` ja, `1a=5` nee (begint met een cijfer), `ab12=0` ja.
 
 ## Opdracht 6 (vwo)
 
-**a.** `(1+2)` ja. `(1+2+3)` nee (tussen de haakjes staat twee keer expr met precies één plus ertussen). `((1+2)+3)` ja. `1+2` nee (zonder haakjes is er alleen een cijfer). `(1+(2+3))` ja. Dit is nagelopen met een eigen parser.
+**a.** (T2) `(1+2)` ja. `(1+2+3)` nee (tussen de haakjes staat twee keer expr met precies één plus ertussen). `((1+2)+3)` ja. `1+2` nee (zonder haakjes is er alleen een cijfer). `(1+(2+3))` ja. Dit is nagelopen met een eigen parser.
 
-**b.** Twee banen: boven een rechthoek `cijfer`, onder achter elkaar de ovalen en rechthoeken `( ( )`, `[ expr ]`, `( + )`, `[ expr ]`, `( ) )`. Er staat een rechthoek `expr` in het diagram van `expr` zelf. Er is geen lus: de herhaling zit in het diagram dat zichzelf aanroept.
+**b.** (T2) Twee banen: boven een rechthoek `cijfer`, onder achter elkaar de ovalen en rechthoeken `( ( )`, `[ expr ]`, `( + )`, `[ expr ]`, `( ) )`. Er staat een rechthoek `expr` in het diagram van `expr` zelf. Er is geen lus: de herhaling zit in het diagram dat zichzelf aanroept.
 
-**c.** Nee. Haakjes moeten bij elkaar passen (evenveel openen als sluiten, en netjes in elkaar geschoven). Een lus kan een stuk herhalen, maar onthoudt niet hoe vaak, dus bij `((((1+2)+3)+4)+5)` kun je niet afdwingen dat er precies evenveel haakjes sluiten. Een regel die zichzelf noemt kan dat wel. (Dit is een voorproefje: of een eindige automaat dit kan, hoort bij B4.5.)
+**c.** (I) Nee. Haakjes moeten bij elkaar passen (evenveel openen als sluiten, en netjes in elkaar geschoven). Een lus kan een stuk herhalen, maar onthoudt niet hoe vaak, dus bij `((((1+2)+3)+4)+5)` kun je niet afdwingen dat er precies evenveel haakjes sluiten. Een regel die zichzelf noemt kan dat wel. (Dit is een voorproefje: of een eindige automaat dit kan, hoort bij B4.5.)
 
 ## Opdracht 7
 
-**a.** `x=007` geeft een SyntaxError (`leading zeros in decimal integer literals are not permitted; use an 0o prefix for octal integers`). `a1=5`, `x=0` en `ab=42` geven geen fout. De minitaal keurt `a1=5` af, Python niet: de minitaal is kleiner dan Python.
+**a.** (T1) `x=007` geeft een SyntaxError (`leading zeros in decimal integer literals are not permitted; use an 0o prefix for octal integers`). `a1=5`, `x=0` en `ab=42` geven geen fout. De minitaal keurt `a1=5` af, Python niet: de minitaal is kleiner dan Python.
 
-**b.** Verschillen: Python staat cijfers in een naam toe (`a1`), spaties (`x = 5`), meer dan één nul (`00`), en underscores in getallen (`1_000`).
+**b.** (I) Verschillen: Python staat cijfers in een naam toe (`a1`), spaties (`x = 5`), meer dan één nul (`00`), en underscores in getallen (`1_000`).
 
-**c.** In de echte regel staat ook `["_"]` bij `digit` en bij de nullen: een underscore tussen cijfers is toegestaan (zoals in 1_000). Nakijken: de exacte schrijfwijze op docs.python.org (Lexical analysis, Integer literals); ik kon de pagina bij het bouwen niet ophalen.
+**c.** (T2) In de echte regel staat ook `["_"]` bij `digit` en bij de nullen: een underscore tussen cijfers is toegestaan (zoals in 1_000). Nakijken: de exacte schrijfwijze op docs.python.org (Lexical analysis, Integer literals); ik kon de pagina bij het bouwen niet ophalen.
 
 ## Exit-ticket
 
-1. Je komt binnen bij `cijfer` (4), neemt de lus via de komma, `cijfer` (2), weer de lus via de komma, `cijfer` (9) en gaat naar buiten: 4,2,9.
-2. `<lijst> ::= <cijfer> | <cijfer> "," <lijst>` (of met `*`).
-3. Nee. De regel: een decinteger is een niet-nul cijfer gevolgd door nul of meer cijfers, of alleen nullen. 0042 begint met een nul, maar daarna staat een cijfer dat geen nul is. Python geeft hier een SyntaxError.
+1. (T1) Doel 1. Je komt binnen bij `cijfer` (4), neemt de lus via de komma, `cijfer` (2), weer de lus via de komma, `cijfer` (9) en gaat naar buiten: 4,2,9.
+2. (T2) Doel 2. `<lijst> ::= <cijfer> | <cijfer> "," <lijst>` (of met `*`). Veelgemaakte fouten: een regel zonder uitweg (`<lijst> ::= <cijfer> "," <lijst>`, zonder `| <cijfer>`), of de komma vergeten.
+3. (T2) Doel 3. Nee. De regel: een decinteger is een niet-nul cijfer gevolgd door nul of meer cijfers, of alleen nullen. 0042 begint met een nul, maar daarna staat een cijfer dat geen nul is. Python geeft hier een SyntaxError. Veelgemaakte fouten: "ja" (omdat het cijfers zijn) of "nee" zonder reden.
 
 ## Controlemomenten in de les
 

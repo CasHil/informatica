@@ -13,7 +13,9 @@ Alle namen, berichten, sites en bedragen in dit werkblad zijn verzonnen. Je prob
 | keten | certificaat onder certificaat, tot een partij die al in je apparaat staat |
 | uitdaging en antwoord | de server stuurt een willekeurig getal, het apparaat ondertekent het met de private sleutel; er gaat geen geheim over de lijn (zo werkt een passkey) |
 
-**Drie vragen bij elke situatie** (hulpkaart):
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
+**Drie vragen bij elke situatie:**
 
 1. Gaat het om van wie het komt en of het veranderd is? Dan een handtekening.
 2. Gaat het om van wie een open slot is? Dan een certificaat.
@@ -48,13 +50,13 @@ print(stempel(geheim, "Betaal Noor 5 euro"))
 print(stempel(geheim, "Betaal Noor 50 euro"))
 ```
 
-**a.** Voorspel: zijn de twee uitvoerregels gelijk of anders? Typ de code en controleer. Schrijf de uitvoer op.
+**a.** (traceren) Voorspel: zijn de twee uitvoerregels gelijk of anders? Typ de code en controleer. Schrijf de uitvoer op.
 
-**b.** Schrijf een functie `controleer(geheim, bericht, gegeven)` die `True` geeft als het gegeven stempel klopt, en anders `False`. Test hem met `"Betaal Noor 5 euro"` en het stempel dat je bij a vond, en daarna met `"Betaal Noor 500 euro"` en hetzelfde stempel.
+**b.** (schrijven) Schrijf een functie `controleer(geheim, bericht, gegeven)` die `True` geeft als het gegeven stempel klopt, en anders `False`. Test hem met `"Betaal Noor 5 euro"` en het stempel dat je bij a vond, en daarna met `"Betaal Noor 500 euro"` en hetzelfde stempel.
 
-**c.** Eve kent het geheim niet. Noor kent het wel. Maak met `stempel` een geldig stempel voor `"Betaal Noor 500 euro"`. Wat zegt dit over wie een stempel kan maken?
+**c.** (schrijven) Eve kent het geheim niet. Noor kent het wel. Maak met `stempel` een geldig stempel voor `"Betaal Noor 500 euro"`. Wat zegt dit over wie een stempel kan maken?
 
-**d. (vwo)** In de praktijk gebruikt men `hmac` in plaats van `hash(geheim + bericht)`. Voeg toe: `import hmac` en `hmac.new(geheim.encode(), bericht.encode(), "sha256").hexdigest()[:8]`. Geeft dat hetzelfde stempel als `stempel`? Zoek op waarom `hmac` beter is (nakijken: lengteuitbreiding).
+**d. (vwo)** (uitleggen) In de praktijk gebruikt men `hmac` in plaats van `hash(geheim + bericht)`. Voeg toe: `import hmac` en `hmac.new(geheim.encode(), bericht.encode(), "sha256").hexdigest()[:8]`. Geeft dat hetzelfde stempel als `stempel`? Zoek op waarom `hmac` beter is (nakijken: lengteuitbreiding).
 
 ## Opdracht 3: een handtekening nakijken
 
@@ -128,11 +130,11 @@ print(controleer("c41f9a", oud))
 print(controleer("8d3f21", oud))
 ```
 
-**a.** Voorspel de drie regels uitvoer. Typ de code en controleer.
+**a.** (traceren) Voorspel de drie regels uitvoer. Typ de code en controleer.
 
-**b.** Een meeluisteraar bewaart `oud` en probeert dat antwoord de volgende keer. Waarom werkt dat niet?
+**b.** (uitleggen) Een meeluisteraar bewaart `oud` en probeert dat antwoord de volgende keer. Waarom werkt dat niet?
 
-**c. (vwo)** Het geheim moet bij de server staan, om `controleer` te kunnen doen. Wat gaat er mis bij een datalek? Wat doet een sleutelpaar daar beter?
+**c. (vwo)** (uitleggen) Het geheim moet bij de server staan, om `controleer` te kunnen doen. Wat gaat er mis bij een datalek? Wat doet een sleutelpaar daar beter?
 
 ## Opdracht 6: extra, drie manieren van inloggen vergelijken
 

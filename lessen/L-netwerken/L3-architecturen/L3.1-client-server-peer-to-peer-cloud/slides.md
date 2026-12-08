@@ -14,7 +14,7 @@ Client-server, peer-to-peer en de cloud
 
 <!--
 Les L3.1. Vorige les in het thema: L2.2 (DNS). Volgende les: L4.1 (afluisteren, vervalsen en platleggen).
-Klaarleggen: wisbordjes en stiften, werkblad L3.1 (één per leerling), exit-tickets. Scherm met het venster dat de klas ziet: slide 4 en 9 zijn interactief.
+Klaarleggen: wisbordjes en stiften, werkblad L3.1 (één per leerling), exit-tickets. Scherm met het venster dat de klas ziet: slide 5 en 10 zijn interactief.
 -->
 
 ---
@@ -26,14 +26,29 @@ clicks: 1
 <Keuze :opties="['De server', 'De router', 'De client', 'De DNS-server']" :goed="2" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). CONTROLE 1. Ophalen uit E1.8: client en server.
+VOORKENNIS (0:00 tot 0:02). CONTROLE 1. Ophalen uit E1.8: client en server.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Wie A kiest, denkt dat alles wat een antwoord geeft een server is, en draait de rollen om: de telefoon vraagt.
 Wie B of D kiest, haalt de tussenstations (E1.6, E1.7) door de rollen heen. Router en DNS helpen onderweg, ze zijn geen kant van het gesprek.
 Mondelinge vervolgvraag 1: "En welke computer heeft de site zelf?" De server.
 Mondelinge vervolgvraag 2, uit L2.2: "Je telefoon vroeg de resolver naar het adres. De resolver vroeg daarna de wortelserver. Wat is de resolver voor de wortelserver?" Een client: voor de telefoon is hij server, voor de wortelserver client. Een rol hoort bij één gesprek, niet bij een apparaat.
 Overgang: "Vandaag gaat het over wie wat bewaart en wie wat doet, en of het altijd een server moet zijn."
+Ik wacht na elke mondelinge vraag minstens drie seconden en kies de leerling met een naamstokje.
 Minder dan 80% goed: één minuut verzoek en antwoord (E1.8) met de telefoon als voorbeeld. Gaven de briefjes van L2.2 veel fouten bij de TTL: één minuut over het geheugen van de resolver (hij onthoudt een antwoord een tijd lang, ook als het adres intussen veranderd is).
+-->
+
+---
+
+# Wie bewaart wat, en wie doet wat?
+
+- Vandaag: client-server en peer-to-peer
+- Vandaag: de cloud en de zwakke schakel
+- Vwo daarna: het eens worden zonder baas
+- Dan: wat kan een aanvaller hiermee?
+
+<!--
+OVERZICHT (0:02 tot 0:03). Dit is de eerste les van de unit Architecturen. Ik laat in twintig seconden zien hoe de unit samenhangt: hoe werk en gegevens over computers verdeeld zijn, en wat er uitvalt als één computer uitvalt. Vandaag de vormen; vwo-leerlingen volgen daarna L3.2; in L4.1 kijken we wat een aanvaller met zo'n indeling kan.
+Er is geen vraag bij. Leerlingen lezen mee, ik klik niet.
 -->
 
 ---
@@ -58,7 +73,7 @@ Loop rond. Ik zeg nog niets over client, server of peer. Ik zoek twee tekeningen
 <FotoNet />
 
 <!--
-ONTDEKKEN (0:06 tot 0:11). Bedien deze slide in het venster dat de klas ziet. Eerst voorspellen, dan klikken.
+ONTDEKKEN (0:06 tot 0:11). Bedien deze slide in het venster dat de klas ziet. Eerst voorspellen, dan klikken. Zeg waarop de klas let: hoeveel computers foto's missen, en het getal onder het plaatje (de verzoeken bij de drukste computer). Na ronde 2 verklaart een leerling waarom er niets mis is als één computer uitvalt.
 Ronde 1, "Alles op één computer": vraag eerst "Als ik de server uitzet, hoeveel computers missen dan foto's? Schrijf het getal." Dan klik ik op de server: 5 van 5. Laat het getal onder het plaatje zien: de server krijgt 20 verzoeken, de rest geen enkele. Zeg erbij: "Dit is de volle rij van L1.4, nu bij een server in plaats van een router."
 Ronde 2, "Elk een stuk": "Ik zet één computer uit. Kan iedereen nog alles krijgen?" Schrijf ja of nee. Klik op computer 1: nee, niemand mist iets (0 van 5). Probeer er nog één: ook goed. Het drukste getal is dan 4 of 5 in plaats van 20 (3 als niemand uit staat).
 Dan de uitdaging: "Welke twee computers mag ik uitzetten zodat er een foto verdwijnt?" Antwoord: 1 en 4 (foto A), 1 en 6 (foto D), 2 en 5 (B), 3 en 6 (C). Laat zien: twee is genoeg, omdat elke foto maar twee keer bestaat.
@@ -85,14 +100,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Client-server en peer-to-peer uit elkaar houden
-- Voorspellen wat uitvalt als één computer uitvalt
-- De cloud uitleggen, met voordeel en nadeel
+- Bepalen: client-server of peer-to-peer
+- Voorspellen: wat uitvalt, welke schakel zwak is
+- Uitleggen: de cloud, voordeel en nadeel
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). De doelen komen bewust na het spel: de klas heeft het verschil dan zelf gezien.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: bijna alles wat je op internet doet, is op een van deze manieren ingericht. Wie dat ziet, ziet ook waar het kan misgaan. Daar begint L4.1 mee.
 -->
 
@@ -144,9 +160,9 @@ clicks: 1
 <!--
 CONTROLE 2 (0:15 tot 0:16). Doel 2. Wisbordjes, tegelijk omhoog.
 Goed: D. De clients hebben de gegevens niet: de server is de zwakke schakel.
-Wie A of B kiest, ziet de uitval als iets wat bij één persoon of groep hoort. Terug naar slide 4, ronde 1: wie missen er foto's als de server uitvalt?
+Wie A of B kiest, ziet de uitval als iets wat bij één persoon of groep hoort. Terug naar slide 5, ronde 1: wie missen er foto's als de server uitvalt?
 Wie C kiest, denkt aan kopieën. Die bestaan, maar alleen als iemand ze maakt; dat komt bij de cloud terug.
-Minder dan 80% goed: slide 4 nog een keer, ronde 1, en laat een leerling de uitval voorspellen.
+Minder dan 80% goed: slide 5 nog een keer, ronde 1, en laat een leerling de uitval voorspellen.
 -->
 
 ---
@@ -174,7 +190,7 @@ clicks: 1
 CONTROLE 3 (0:19 tot 0:20). Doel 1. Wisbordjes, tegelijk omhoog.
 Goed: A (een programma zoals BitTorrent: elke computer geeft stukken van het bestand aan anderen).
 Wie B, C of D kiest, ziet alleen "mensen met computers". Vraag: "Waar staan de gegevens van een bank? Wie bewaart ze?" (bij de bank: server).
-Minder dan 80% goed: nog één keer de rollen op slide 7 en 9 naast elkaar.
+Minder dan 80% goed: nog één keer de rollen op slide 8 en 10 naast elkaar.
 -->
 
 ---
@@ -230,7 +246,7 @@ clicks: 3
 <CloudSchaal />
 
 <!--
-UITLEG stap 3 (0:25 tot 0:28). Eén nieuw idee: servers huren in plaats van kopen. Klik pas na een voorspelling.
+UITLEG stap 3 (0:25 tot 0:28). Eén nieuw idee: servers huren in plaats van kopen. Klik pas na een voorspelling. Zeg waarop de klas let: de gele balk (te druk) en het aantal servers. Een leerling verklaart wat de huurder kan wat de koper niet kan.
 Klik 1: "De kaartverkoop opent: 2400 bezoekers. Wat gebeurt er met beide?" Allebei te druk, zie de gele balk.
 Voor klik 2: "Wat kan de huurder wat de koper niet kan?" Laat twee leerlingen antwoorden. Klik 2: de cloud zet er vier servers bij, de eigen server blijft er één: kopen en neerzetten duurt weken. Vraag: "Zou de klas opnieuw sturen helpen?" Nee: dat is L1.4, een volle rij los je niet op met meer verzoeken. Extra servers zijn extra capaciteit.
 Klik 3: de drukte is voorbij; de cloud geeft de servers terug en je betaalt alleen voor de uren dat ze draaiden. De eigen servers had je gekocht en staan er nog.
@@ -292,14 +308,16 @@ Minder dan 80% goed: opdracht 1e en 1f samen doen; de zelfstandige tijd wordt ko
 # Nu jij: werk alleen verder op het werkblad
 
 - Iedereen: opdracht 2 en 3a
-- Klaar? Begin aan opdracht 4
-- Computer? Opdracht 6 (Python)
+- Alleen. Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Opdracht 4, of 6 met computer
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 4 en 5 goed gingen. Anders eerst opdracht 1e samen.
-Ik loop rond en begin bij de leerlingen die bij de wisbordjes twijfelden.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 en 5 goed gingen. Anders eerst opdracht 1e samen.
+Ik zeg de zes punten: wat (opdracht 2 en 3a, beide routes), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4, of 6 met computer).
+Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 1e. Daarna loop ik rond en vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Huiswerk: havo opdracht 4a tot en met 4c (ongeveer 8 minuten); vwo opdracht 3b en 4a tot en met 4d (ongeveer 17 minuten). Opdracht 5 en 6 zijn extra; 6 heeft een computer nodig.
 -->
 
@@ -317,7 +335,7 @@ EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 1. Doel 3: voordeel bijvoorbeeld "extra servers bij drukte" of "geen eigen servers beheren"; nadeel "gegevens staan bij een ander" of "afhankelijk van de aanbieder".
 2. Doel 2: kan iedereen nog bij alle foto's? Ja, de andere kopie is er nog; pas als de twee computers met dezelfde foto beide uitvallen, is de foto weg.
 3. Doel 1: client-server; de gegevens staan op de server, de leerling is client.
-Ik sorteer de briefjes na de les op vraag 2: bij veel foute antwoorden begint de volgende les met één minuut FotoNet.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik de volgende les met één minuut FotoNet: ik laat één computer uitvallen en de klas voorspelt wat er gebeurt.
 -->
 
 ---

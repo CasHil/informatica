@@ -15,7 +15,7 @@ Geheimschrift dat patronen verbergt
 <!--
 Les N2.1. Vorige les: N1.5 (een risicoanalyse maken). Volgende les: N2.2 (geheimschrift met twee sleutels).
 Klaarleggen: wisbordjes en stiften, werkblad N2.1 (één per leerling, met alfabetstrook en de briefjes van opdracht 1), exit-tickets.
-Slide 4 heeft een briefje nodig: laat het werkblad opdracht 1 zien of projecteer slide 4.
+Slide 5 heeft een briefje nodig: laat het werkblad opdracht 1 zien of projecteer slide 5.
 -->
 
 ---
@@ -33,7 +33,29 @@ VOORKENNIS (0:00 tot 0:03). CONTROLE 1. Ophalen uit E2.2: een Caesar-code heeft 
 Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Wie A kiest, noemt iets wat waar is maar niet de reden: de methode is nooit geheim (E2.2, slide 6).
 Wie C kiest, verwart veilig met makkelijk te onthouden.
+Tweede ophaalvraag, mondeling, uit D1.4 (een eerdere unit): "Wat is 27 % 26?" (1). Ik kies de leerling met een naamstokje en wacht minstens drie seconden. Dat heb ik straks nodig als een letter na Z weer bij A begint.
 Overgang: "Dan moeten we meer sleutels hebben. Hoeveel kunnen we er krijgen?"
+-->
+
+---
+clicks: 4
+---
+
+# Dit leer je in de hele unit
+
+<Stagger :at="1">
+
+- Vandaag: waarom veel sleutels niet genoeg zijn
+- Dan: twee sleutels en bewijzen wie je bent
+- Daarna: beleid en back-ups
+- Aan het eind: je eigen advies
+
+</Stagger>
+
+<!--
+OVERZICHT (binnen de drie minuten van de opener, een halve minuut). Voorstructurering: wat de unit oplevert en hoe de lessen samenhangen.
+"Dit hele thema gaat over één vraag: hoe houd je gegevens veilig? Vandaag: waarom een geheimschrift met heel veel sleutels toch te kraken is. Dan: hoe twee mensen een geheim delen zonder elkaar te kennen, en hoe je bewijst wie je bent. Daarna: wat een organisatie erbij regelt. Aan het eind schrijf je zelf een advies."
+Eén klik per punt. Daarna meteen door naar het gehusselde alfabet.
 -->
 
 ---
@@ -61,6 +83,7 @@ X Y L K W B F Z T N J R Q A H V G M U O P D I C S E
 ONTDEKKEN (0:03 tot 0:06). Elke letter krijgt een andere letter, en de sleutel is deze hele regel. Voorbeeld: GEEN wordt FWWA.
 Eerst voorspellen, dan klikken: "Hoeveel sleutels zijn dat? Schrijf een gok op." Daarna rij 1: 26 keer 25 keer 24 enzovoort (26 faculteit), ongeveer 4 · 10^26.
 Rij 2: 4 · 10^26 gedeeld door 10^12 per seconde is 4 · 10^14 seconden, dat is ongeveer 13 miljoen jaar. Dit is het getal uit E2.2 (1 biljoen per seconde).
+De klas let op het getal; een leerling verklaart waarom het zo groot is (26 keer 25 keer 24 enzovoort).
 Vraag aan de klas: "Is dit veilig?" Laat ze ja zeggen. Ik zeg nog niet dat het niet zo is.
 -->
 
@@ -97,6 +120,7 @@ clicks: 7
 ONTDEKKEN (0:10 tot 0:13). Elke klik is één denkstap; de klas zegt eerst wat de volgende letter is. Eerst voorspellen, dan klikken.
 Klik 1: telling. Klik 2: W is de vaakste letter, dus E. Klik 3: A wordt N. Klik 4: XX is AA (NAAR, GAAN). Klik 5: ZWO staat twee keer, E in het midden: HET. Klik 6: KW en KXA: DE en DAN. Klik 7: de rest.
 Het hele briefje: WE ZIJN MORGEN OM HALF NEGEN BIJ DE FIETSENSTALLING DAN GAAN WE SAMEN NAAR HET MUSEUM NEEM JE PASJE MEE EN VERTEL HET NIET AAN DE ANDEREN. Verzonnen berichtje, geen echte afspraak.
+De klas let op welke letter de telling verraadt; een leerling verklaart waarom W een E is.
 Zeg niet "het is gekraakt door slim te zijn": 4 · 10^26 sleutels, en we hebben er geen één geprobeerd.
 Vraag: "Wat heb ik gebruikt als sleutel?" Niets. Alleen een telling.
 -->
@@ -121,16 +145,17 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen waarom veel sleutels niet genoeg zijn
-- Versleutelen en ontsleutelen met een sleutelwoord
-- Beoordelen of een versleuteling patronen laat zien
+- Uitleggen met patroon: waarom veel sleutels falen
+- Versleutelen en ontsleutelen: een woord met BED
+- Beoordelen of patronen zichtbaar zijn, met reden
 
 </Stagger>
 
 <!--
 DOELEN (0:14 tot 0:15). Bewust na de ontdekking: de klas heeft het patroon zelf gevonden.
 Waarom dit ertoe doet: wie versleuteling kiest of beoordeelt, moet weten dat het aantal sleutels maar de helft van het verhaal is. De andere helft is het patroon. Dit is ook de reden dat je nooit je eigen geheimschrift verzint.
-Doel 1 controleer ik op slide 9, doel 2 op slide 12 en 15, doel 3 op slide 14 en in het exit-ticket.
+Per doel staat het werkwoord en het criterium op de slide.
+Doel 1 controleer ik op slide 10, doel 2 op slide 13 en 16, doel 3 op slide 15 en in het exit-ticket.
 -->
 
 ---
@@ -143,8 +168,9 @@ clicks: 1
 
 <!--
 UITLEG stap 1 (0:15 tot 0:17). Eén nieuw idee: het patroon blijft. Eerst voorspellen bij klik 0: "Ik hussel het alfabet. Wat gebeurt er met deze balken? Stap voor stap: blijven de hoogtes gelijk, of niet?"
+De klas let op de hoogtes van de balken; een leerling verklaart wat er met de hoogtes gebeurt.
 Klik 1: dezelfde hoogtes, andere letters. De hoogste balk (E, 90 van 417 letters) staat nu bij W. Wie de balken ziet, weet de volgorde van de letters.
-Dit is een kopie van de telling op slide 5, maar nu met 417 letters.
+Dit is een kopie van de telling op slide 6, maar nu met 417 letters.
 -->
 
 ---
@@ -160,7 +186,7 @@ CONTROLE 2 (0:17 tot 0:18). Doel 1. Wisbordjes, tegelijk omhoog.
 Goed: C. Wie A kiest, denkt nog steeds aan alles proberen; 4 · 10^26 sleutels is daar te veel voor, we hebben er geen één geprobeerd.
 Wie B kiest, denkt dat het aan het alfabet ligt: het alfabet is lang genoeg.
 Wie D kiest, verwart "kennen" met "verklappen": de balken verraden het zonder dat iemand iets weet.
-Minder dan 80% goed: terug naar slide 8, klik 0 en 1. Vraag: "Welke balk staat bij E, en welke bij W?"
+Heeft minder dan 80% het goed, ga dan terug naar slide 9, klik 0 en 1. Vraag: "Welke balk staat bij E, en welke bij W?"
 -->
 
 ---
@@ -180,7 +206,8 @@ Klik 3: "E, schuif 4: E, F, G, H, I. Dat is I."
 Klik 4: "De volgende E, schuif 3: F, G, H. Dat is H. Zelfde letter, andere uitkomst."
 Klik 5: "N, schuif 1 want het sleutelwoord begint opnieuw: O."
 Klik 6: "GEEN wordt HIHO. De twee E's werden I en H. Als ik nu tel, vind ik geen E meer."
-Ontsleutelen is dezelfde schuif terug: min in plaats van plus (komt op slide 15).
+De klas let op de twee E's; een leerling verklaart waarom ze een andere uitkomst krijgen.
+Ontsleutelen is dezelfde schuif terug: min in plaats van plus (komt op slide 16).
 -->
 
 ---
@@ -192,7 +219,7 @@ clicks: 1
 <Balken :fases="['hussel', 'sleutelwoord']" />
 
 <!--
-UITLEG stap 2 (0:23 tot 0:25). Eerst voorspellen bij klik 0: "Wat gebeurt er met de hoogste balk als elke E een andere letter wordt?" Dan klikken.
+UITLEG stap 2 (0:23 tot 0:25). Eerst voorspellen bij klik 0: "Wat gebeurt er met de hoogste balk als elke E een andere letter wordt?" Dan klikken. De klas let op de hoogste balk; een leerling verklaart waarom die weg is.
 Dezelfde 417 letters, nu met het sleutelwoord HERFST (6 letters). De hoogste balk is verdwenen; de balken zijn bijna gelijk (hoogstens 32 van 417).
 Eerlijk zeggen: een sleutelwoord van 6 letters is niet veilig tegen een kraker die weet dat het zo werkt. Elke 6e letter gebruikt dezelfde schuif; dat is dus zes Caesar-codes door elkaar. Dat kraken kost meer werk, maar het kan. Dit hoort bij vwo (opdracht 5c). Hier gaat het om het idee: laat de uitkomst van de plek afhangen.
 -->
@@ -210,7 +237,7 @@ CONTROLE 3 (0:25 tot 0:26). Doel 2, versleutelen. K+1 is L, O+4 is S, M+3 is P: 
 Wie A kiest, schuift alles met 1: de leerling gebruikt maar één letter van het sleutelwoord.
 Wie B kiest, schuift terug (ontsleutelen).
 Wie C kiest, zet het sleutelwoord in de verkeerde volgorde (DEB).
-Minder dan 80% goed: nog een woord op het bord en de drie rijen opnieuw naast elkaar zetten (tekst, sleutel, uitkomst).
+Heeft minder dan 80% het goed, zet dan nog een woord op het bord en de drie rijen opnieuw naast elkaar zetten (tekst, sleutel, uitkomst).
 -->
 
 ---
@@ -225,7 +252,8 @@ clicks: 2
 UITLEG stap 3 (0:26 tot 0:29). Eén nieuw idee: hetzelfde patroon in een plaatje. Eerst voorspellen bij klik 0: "Ik vervang elke kleur door steeds dezelfde andere kleur. Wat zie je?"
 Klik 1: het huis is nog te zien, alleen de kleuren zijn anders. Vraag: "Welk idee van net is dit?" (vaste vervanging, patroon blijft).
 Klik 2: elke kleur schuift met een getal dat per plek anders is. Het huis is weg. Vraag: "Welk idee is dit?" (sleutelwoord, de uitkomst hangt van de plek af).
-Leg het verband met de balken: dezelfde ruimte, andere letters.
+Verbinding: leg het verband met de balken van slide 9 en 12. Bij letters en bij kleuren laat een vaste vervanging hetzelfde patroon zien, alleen in een andere weergave.
+De klas let op de vorm; een leerling verklaart welk idee van net het plaatje laat zien.
 Moderne versleuteling doet dit ook. AES (E2.2) werkt op blokken bits, en in een goede modus hangt de uitkomst ook af van de plek en van een eenmalige startwaarde. Eén modus (ECB) doet het niet; daarmee zie je in een versleutelde foto nog de vorm. Daarom gebruik je geteste versleuteling in software en verzin je nooit zelf een geheimschrift.
 -->
 
@@ -241,7 +269,7 @@ clicks: 1
 CONTROLE 4 (0:29 tot 0:30). Doel 3. Wisbordjes, tegelijk omhoog.
 Goed: A. Wie B of C kiest, kijkt naar het aantal kleuren of naar de kleuren zelf, niet naar het patroon.
 Wie D kiest, haalt het aantal sleutels erbij: het kan ook zonder sleutel te kennen.
-Minder dan 80% goed: terug naar slide 13, klik 1. Vraag: "Wat zie je nog?"
+Heeft minder dan 80% het goed, ga dan terug naar slide 14, klik 1. Vraag: "Wat zie je nog?"
 -->
 
 ---
@@ -270,23 +298,31 @@ Ik doe (1 min), voor de klik: "OIHN, sleutelwoord BED. Ontsleutelen is terug sch
 Wij doen (1 min): TEP. De klas zegt de letters voor: T min 1 is S, E min 4 is A, P min 3 is M: SAM.
 Klik 1, jij doet (2 min, CONTROLE 5): iedereen versleutelt WAT op het wisbordje met sleutelwoord BED. Op mijn teken omhoog. Klik 2: XEW (W+1 is X, A+4 is E, T+3 is W).
 Wie XBU schrijft, schuift alles met 1: maar één letter van het sleutelwoord gebruikt. Wie VWQ schrijft, schuift terug in plaats van vooruit. Wie ZEU schrijft, zet het sleutelwoord in de verkeerde volgorde.
-Minder dan 80% goed: nog één woord op het bord (KOM), met de drie rijen tekst, sleutel en uitkomst.
-Alleen verder als controle 5 goed ging.
+Heeft minder dan 80% het goed, doe dan nog één woord op het bord (KOM), met de drie rijen tekst, sleutel en uitkomst.
+Begin pas met zelfstandig werken als controle 5 goed ging.
 -->
 
 ---
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2, 3 en 4
-- Vwo: opdracht 2, 3, 5b en 5c
-- Vond je opdracht 2 lastig? Doe eerst 2a en 2b
+- Havo: opdracht 2, 3, 4
+- Vwo: opdracht 2, 3, 5b, 5c
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Lastig? Eerst 2a, 2b. Klaar? Opdracht 2e. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:45). Alleen starten als controle 5 goed ging.
-Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
+ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 5 goed ging.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 2e).
+Wie bij controle 5 fout had, werkt eerst met mij aan opdracht 2a en 2b. Daarna loop ik rond, begin ik bij de leerlingen die bij de wisbordjes twijfelden en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Opdracht 6 (Python) is huiswerk voor iedereen: computer nodig.
 Havo: 1 min opstarten, 3 min opdracht 2, 4 min opdracht 3, 3 min opdracht 4. Vwo: 1 min opstarten, 2 min opdracht 2d, 4 min opdracht 3, 4 min opdracht 5b en 5c (5a en opdracht 4 zijn huiswerk).
 -->
@@ -303,7 +339,7 @@ Havo: 1 min opstarten, 3 min opdracht 2, 4 min opdracht 3, 3 min opdracht 4. Vwo
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1. De letters houden hun frequentie: tellen verraadt ze (doel 1 en 3). 2. DAN (E min 1 is D, E min 4 is A, Q min 3 is N) (doel 2). 3. Aantal sleutels is niet genoeg, kijk of patronen lekken; en gebruik geteste versleuteling in plaats van een eigen verzinsel (doel 3).
-Ik sorteer de briefjes na de les op vraag 2 en 3. Bij veel fouten bij vraag 2 geef ik vóór N2.2 een extra oefenmoment met ontsleutelen; N2.2 zelf gebruikt het niet.
+Na de les noteer ik per antwoord het percentage: vraag 1 goed … %, fout … %; vraag 2 DAN … %, anders … %; vraag 3 goed … %. Heeft minder dan 80% vraag 2 goed, dan begin ik de volgende les met vijf minuten ontsleutelen op het bord. Heeft minder dan 80% vraag 1 of 3 goed, dan begin ik met de vraag "Waarom helpt een vaste vervanging niet, ook niet met 10^30 sleutels?".
 -->
 
 ---

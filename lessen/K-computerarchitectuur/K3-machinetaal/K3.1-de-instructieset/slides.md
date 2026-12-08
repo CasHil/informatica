@@ -33,7 +33,29 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit E1.3. Iedereen schrijft, op mijn teken t
 Goed: A. TEL 9 telt de inhoud van cel 9 (5) bij A (4) op: A wordt 9.
 Wie B kiest, zet het antwoord in cel 9: dat doet BEWAAR, niet TEL. Wie C kiest, doet LAAD 9. Wie D kiest, verwart TEL met SPRING.
 Minder dan 80% goed: één voorbeeld op het bord met A is 2 en cel 6 bevat 3.
+Mondeling, uit K2.4: "Hoe trek je met een opteller toch af?" Alle bits van het tweede getal omdraaien en de overdracht-in op 1 zetten. Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
 Brugzin: "Deze machine kan dus zes dingen. Vandaag vragen we: wat kan een processor eigenlijk, en hoe ziet hij dat programma?"
+-->
+
+---
+clicks: 4
+---
+
+# Dit leer je in K3
+
+<Stagger :at="1">
+
+- Vandaag: wat een processor leest
+- Dan: zelf programma's schrijven
+- Vwo: herhalen met sprongen
+- Aan het eind: een eigen programma
+
+</Stagger>
+
+<!--
+OVERZICHT (0:02 tot 0:03). Voorstructurering: wat K3 oplevert en hoe de lessen samenhangen. Ik zeg de woorden opcode en instructieset nog niet.
+"Vandaag zie je wat een processor leest. Daarna schrijf je er zelf programma's mee. Vwo gaat verder met herhalen. Aan het eind kun je een programma in machinetaal schrijven."
+Eén klik per punt. Daarna meteen door naar het programma uit E1.3.
 -->
 
 ---
@@ -95,16 +117,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een instructie omzetten naar een getal en terug
-- Een instructie bouwen die ontbreekt
-- Een programma van getallen uitvoeren
+- Omzetten: instructie naar getal en terug
+- Bouwen: 5 × x zonder MAAL
+- Uitvoeren: A en geheugen opschrijven
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). De doelen komen bewust na de ontdekking: de leerlingen hebben het idee dan zelf gevonden.
 Waarom dit ertoe doet: elk Python-programma wordt uiteindelijk zo'n rij getallen (E1.5). Wie ziet dat een instructie een getal is, snapt wat een processor echt leest en waarom elke processor zijn eigen instructieset heeft.
-Doel 1 controleer ik bij CONTROLE 1, 2 en 5, doel 2 bij CONTROLE 4 en doel 3 bij CONTROLE 3. Alle drie komen terug in het exit-ticket.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria. Doel 1 controleer ik bij CONTROLE 1, 2 en 5, doel 2 bij CONTROLE 4 en doel 3 bij CONTROLE 3. Alle drie komen terug in het exit-ticket.
 -->
 
 ---
@@ -202,7 +224,7 @@ Klik 3: "Teller 2: 701. Opcode 7: TEL #. Operand 1. A is 6."
 Klik 4: "Teller 3: 410. Opcode 4: BEWAAR. Operand 10: cel 10. Alleen hier verandert het geheugen: cel 10 wordt 6."
 Klik 5: "Teller 4: 910. Opcode 9: TOON. Cel 10 staat op het scherm: 6."
 Klik 6: "Teller 5: 0. Dat is STOP. Klaar."
-Elke keer dezelfde drie vragen: "Wat is de opcode? Wat is de operand? Wat verandert er?"
+Elke keer dezelfde drie vragen: "Wat is de opcode? Wat is de operand? Wat verandert er?" De klas let op wat er in A en in het geheugen verandert; vanaf klik 3 zegt een leerling de opcode en de operand zelf. Ik loop de getallen regel voor regel na en noem de waarden hardop. Haakt een leerling af, dan ga ik terug naar de kaart van slide 11.
 Zeg: dit is x = 9 minus 4 plus 1 uit E1.5, maar dan als getallen. Dit is wat de processor echt ziet.
 -->
 
@@ -233,7 +255,7 @@ clicks: 6
 
 <!--
 UITLEG stap 3 (0:26 tot 0:30). Eén nieuw idee: wat niet op de kaart staat, bouw je uit wat er wel op staat.
-Voor de eerste klik: "Cel 10 bevat x, nu 4. Er is geen instructie voor vermenigvuldigen. Hoe maak je 3 keer x?" Twee leerlingen zeggen het hardop; laat de klas het voorspellen.
+Voor de eerste klik: "Cel 10 bevat x, nu 4. Er is geen instructie voor vermenigvuldigen. Hoe maak je 3 keer x?" Twee leerlingen zeggen het hardop; laat de klas het voorspellen. De klas let op het aantal keer TEL; na klik 3 verklaart een leerling waarom het er twee zijn en geen drie.
 Klik 1: "Laad x in A: 4." Klik 2: "Tel x erbij: 8." Klik 3: "Nog een keer: 12. Drie keer x is een keer laden en twee keer optellen." Klik 4: "Bewaar in cel 11." Klik 5: "Toon." Klik 6: "Stop."
 Zeg erbij: "Zo gaat het vaker. De instructieset is klein; wat een programmeur wil, bouwt hij daaruit. En wat niet kan met deze tien, kan niet." Een voorbeeld dat nog niet lukt: vermenigvuldigen met een getal dat je pas tijdens het programma weet. Daarvoor mist deze kaart iets (bewust niet uitgelegd).
 Bewust niet: lussen en voorwaarden.
@@ -250,7 +272,7 @@ clicks: 1
 <!--
 CONTROLE 4 (0:29 tot 0:30). Doel 2. Wisbordjes, tegelijk omhoog.
 Goed: A (4). Eén keer LAAD zet x in A, en vier keer TEL maakt 5 keer x.
-Wie B kiest, telt de keer van LAAD mee: LAAD is al een keer x. Wie C kiest, rekent vijf min twee, naar analogie met slide 14 (drie keer x kostte twee keer TEL). Wie D kiest, telt LAAD en BEWAAR mee.
+Wie B kiest, telt de keer van LAAD mee: LAAD is al een keer x. Wie C kiest, rekent vijf min twee, naar analogie met slide 15 (drie keer x kostte twee keer TEL). Wie D kiest, telt LAAD en BEWAAR mee.
 Minder dan 80% goed: 3 keer x en 4 keer x uitschrijven: LAAD, daarna één TEL minder dan het aantal.
 -->
 
@@ -279,14 +301,22 @@ Minder dan 80% goed: nog twee omzettingen op het bord, daarna pas zelfstandig.
 
 # Nu jij: werk alleen verder
 
-- Havo: opdracht 2e en 2f, 3, dan 4a
-- Vwo: opdracht 3, 4a en 5
-- Klaar? Opdracht 6
+- Havo: 2e, 2f, 3, 4a
+- Vwo: 3, 4a, 5
+- Alleen. Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Alleen starten als controle 3, 4 en 5 goed gingen. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+De instructie telt mee in de elf minuten. De eerste twee minuten werkt iedereen zonder hulp. Ik kijk tijdens het rondlopen mee; wat huiswerk is, doe je thuis. Wie bij een controle onder de balk zat, werkt eerst met mij aan opdracht 2e. Feedbackvragen op aanpakniveau: "Wat is je volgende stap?" en "Hoe controleer je dat?"
 Richttijd: havo opdracht 2e en 2f (2 minuten), 3 (5 minuten) en 4a (4 minuten); vwo opdracht 3 (3 minuten), 4a (3 minuten) en 5 (5 minuten). Alles op papier, geen computer nodig.
 Huiswerk: wat niet af is, plus 4b (beide routes). Ongeveer 10 minuten.
 -->
@@ -303,7 +333,7 @@ Huiswerk: wat niet af is, plus 4b (beide routes). Ongeveer 10 minuten.
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1. 803 en TEL 7 (doel 1). 2. LAAD 12, TEL 12, TEL 12, TEL 12, BEWAAR 13, STOP (doel 2). 3. 609 is LAAD #9, 703 is TEL #3, 410 is BEWAAR 10: cel 10 wordt 12 (doel 3).
-Ik sorteer de briefjes na de les op vraag 3: wie 9 of 3 schrijft, stopt na één instructie; wie 10 schrijft, neemt het celnummer. Veel fouten bij vraag 3 betekent dat ik de ophaalvraag van K3.2 (wat betekent 412?) met de kaart erbij en extra omzettingen doe.
+Na de les noteer ik per antwoord het percentage. Bij vraag 3: 12 goed; 9 of 3 stopt na één instructie; 10 neemt het celnummer. Is minder dan 80% goed bij vraag 1 of 3, dan doe ik aan het begin van K3.2 bij de ophaalvraag (wat betekent 412?) de kaart erbij en nog twee omzettingen op het bord.
 -->
 
 ---

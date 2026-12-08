@@ -32,6 +32,8 @@ Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: C. Zoeken op naam kost in een lijst hoogstens 10 000 stappen en in een dictionary 1.
 Wie A kiest, kijkt naar de lijst, niet naar het verschil: opvragen op index is bij een lijst al 1 stap, en een dictionary kan het niet. Wie B kiest, verwart de dictionary met de keten: voorin invoegen kost bij de keten 2 en bij de lijst 10 001, en een dictionary kan het niet. Wie D kiest, ziet niet dat toevoegen overal maar 1 of 2 stappen kost.
 Vervolgvraag: "Hoe kan een dictionary een naam vinden zonder alle namen langs te lopen?" Dat is vandaag het raadsel. In B2.5 hebben we dat aangenomen.
+Ophaalvraag uit een eerdere unit, mondeling (B1.2): "Lineair zoeken in een lijst van tien namen: hoeveel vergelijkingen in het ergste geval, en gemiddeld?" (tien, en ongeveer vijf). Ik kies de leerling met een naamstokje, wacht minstens drie seconden en laat een tweede leerling het herhalen.
+Traceervraag op het wisbordje: totaal = 0, for getal in [3, 4]: totaal = totaal + getal, print(totaal % 5). Antwoord 2. Wie 7 schrijft, vergeet de rest bij delen; wie dit niet kan, is nog niet klaar voor de code van slide 7.
 -->
 
 ---
@@ -60,6 +62,7 @@ clicks: 3
 
 <!--
 ONTDEKKEN (0:08 tot 0:11). Drie regels, één per klik. Vóór elke klik: "Wat denk je dat het drukste vakje wordt?"
+Zeg waarop de klas let: hoeveel namen in het drukste vakje zitten.
 Klik 1, aantal letters: vakje 4 krijgt vijf namen (Iris, Finn, Roos, Luuk, Daan). Gemiddeld 2,4 vergelijkingen per naam.
 Klik 2, eerste letter: drukste vakje 9 met drie namen (Iris, Sam, Sem). Gemiddeld 1,4.
 Klik 3, som van de lettercodes, laatste cijfer: nergens meer dan twee. Gemiddeld 1,2.
@@ -88,14 +91,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Met een hashfunctie de emmer uitrekenen
-- Uitleggen wat een botsing is en wat je doet
-- Verklaren waarom zoeken meestal 1 stap kost
+- Uitrekenen: de emmer van een naam
+- Uitleggen: wat een botsing is
+- Verklaren: waarom zoeken meestal 1 stap kost
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). Bewust na de ontdekking.
+Per doel noem ik het werkwoord en hoe je het laat zien (het criterium): ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: elke dictionary in Python, elke database-index en veel zoekfuncties werken zo. Wie dit begrijpt, begrijpt ook waarom een dictionary soms toch traag is, en waarom een lijst geen sleutel mag zijn.
 Wat er niet bij komt: de hashfuncties die Python echt gebruikt, hoe Python een botsing oplost (dat doet hij net anders), en bewijzen over gemiddelde kosten.
 -->
@@ -130,6 +134,8 @@ const stappen = [
 <!--
 UITLEG stap 1 en VOORDOEN (0:13 tot 0:17). Eén nieuw idee: de hashfunctie is een som van lettercodes en een rest bij delen.
 Nieuw: ord(letter) geeft het nummer van een teken. S is 83, e is 101, m is 109. Dat is een vaste code (C4.4); we gebruiken hem alleen als getal. De rest bij delen (%) kennen ze uit D1.4.
+Ik loop de code regel voor regel na en zeg de waarden van letter en totaal hardop. Haakt een leerling af, dan klik ik terug en vraag ik: "Wat is het totaal nu?"
+Verbinding: elke regel van de code is een stap van de regel uit het spel: letters optellen, dan de rest bij delen.
 Ik zeg bij elke ronde: "Welke letter? Wat is de code? Wat is het totaal?"
 Klik 9: "Totaal 293. Rest bij delen door 10: 3. Sem gaat naar emmer 3." Het getal 10 is het aantal emmers; met % komt er altijd een getal van 0 tot en met 9 uit, dus altijd een emmer die bestaat.
 Zeg: dezelfde naam geeft altijd hetzelfde getal. Dat is wat we nodig hebben om hem straks terug te vinden. Sam is 289, dus emmer 9; Sem is 293, dus emmer 3: bijna dezelfde naam, andere emmer.
@@ -220,7 +226,8 @@ clicks: 3
 <!--
 UITLEG stap 3 (0:26 tot 0:28). Eén nieuw idee: de snelheid hangt af van hoe goed de namen over de emmers verdeeld zijn.
 In een emmer met k namen zoek je gemiddeld halverwege, dus (k + 1) gedeeld door 2 vergelijkingen: 500,5 bij 1000 namen en 50,5 bij 100.
-Vóór elke klik: "Wat denk je dat er in de laatste kolom komt?"
+Vóór elke klik: "Wat denk je dat er in de laatste kolom komt?" Zeg waarop de klas let: het aantal namen per emmer. Een leerling verklaart waarom rij 3 het snelst is.
+Verbinding: de 1 uit de kostentabel van B2.5 is het gemiddelde aantal namen per emmer.
 Rij 1: de hashfunctie "altijd 0" stuurt alles naar emmer 0. Dan is de tabel een lijst en zoeken kost hoogstens n.
 Rij 2: goede spreiding, maar te weinig emmers.
 Rij 3: gemiddeld één naam per emmer. Zeg eerlijk: ook een goede functie geeft niet precies één naam per emmer. Sommige emmers blijven leeg, in andere zitten er twee of drie. Onze tien namen in tien emmers kwamen op 1,2. Het blijft een klein, vast getal, hoe groot de tabel ook is. Dat noemde B2.5 "1 stap".
@@ -276,16 +283,25 @@ Minder dan 80% goed: Lars samen op het bord.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Basis: opdracht 2 en 3
-- Verdieping: opdracht 2, 3c, 3d en 5
-- De rest is huiswerk
+- Basis: opdracht 2, 3
+- Verdieping: opdracht 2, 3c, 3d, 5
+- Alleen; de eerste twee minuten geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 7. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 2, 3 en 4 goed gingen.
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 2, 3 en 4 goed gingen.
+Ik zeg de zes punten: wat (de opdrachten per route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Wie bij controle 2, 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 2.
 Alles op papier, een rekenmachine mag. Basis: opdracht 2 (zes namen in 7 emmers, drie sommen staan er al) 5 minuten, 3a en 3b 3 minuten, 3c en 3d 2 minuten. Verdieping: opdracht 2 (4 minuten), 3c en 3d (2 minuten), 5 (4 minuten).
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Klaar? Opdracht 7.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Huiswerk, met een computer voor opdracht 4 en 6d. Basis: 4a, 4b en 6a tot en met 6c. Verdieping: 3a, 3b, 4 en 6.
 -->
 
@@ -303,7 +319,7 @@ EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Vraag 1 (doel 1): 76 + 111 + 116 = 303. 303 gedeeld door 7 is 43, rest 2 (7 × 43 = 301). Emmer 2.
 Vraag 2 (doel 2): twee sleutels die dezelfde emmer krijgen. De tabel zet ze allebei in die emmer en vergelijkt bij zoeken één voor één.
 Vraag 3 (doel 3): de hashfunctie vertelt direct welke emmer; daar staan maar een paar sleutels. Het is traag als bijna alle sleutels in één emmer zitten (slechte functie of te volle tabel).
-Ik sorteer de briefjes na de les op vraag 3. Wie alleen "de hashfunctie" schrijft zonder "wanneer niet", krijgt opdracht 3d terug als huiswerk.
+Ik sorteer de briefjes na de les op vraag 3 en noteer per antwoord het percentage. Wie alleen "de hashfunctie" schrijft zonder "wanneer niet", krijgt opdracht 3d terug als huiswerk. Is minder dan 80% goed, dan begin ik B3.1 met één wisbordvraag over wanneer zoeken in een dictionary meer dan 1 stap kost.
 -->
 
 ---

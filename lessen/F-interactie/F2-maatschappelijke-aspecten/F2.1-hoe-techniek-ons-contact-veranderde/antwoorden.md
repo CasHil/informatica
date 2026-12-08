@@ -2,9 +2,9 @@
 
 ## Deel A
 
-**A1.** Goed: brief, telegram, telefoon, sms, chat, videobellen. Alle volgordes zijn een prima gok. Verbazing hoort erbij: veel leerlingen zetten sms vóór de telefoon of videobellen vóór chat.
+**A1.** (T1) Goed: brief, telegram, telefoon, sms, chat, videobellen. Alle volgordes zijn een prima gok. Verbazing hoort erbij: veel leerlingen zetten sms vóór de telefoon of videobellen vóór chat.
 
-**A2.** Cijfers per kaart (de kaart zelf geeft het antwoord):
+**A2.** (T1) Cijfers per kaart (de kaart zelf geeft het antwoord):
 
 | Kaart | Snelheid | Bereik | Blijvendheid |
 | --- | --- | --- | --- |
@@ -32,9 +32,9 @@ Veelgemaakte fouten:
 
 ## Deel B
 
-**B1.** Snelheid 3, bereik 3, blijvendheid 3. Een eigen verschil is goed als het een gewoonte noemt, bijvoorbeeld: e-mail is formeler, je verwacht niet meteen antwoord, je schrijft een onderwerp erboven. Dat is wat mensen ervan maken (V). Dat een e-mail een onderwerpregel heeft, kan de techniek (K).
+**B1.** (T1) Snelheid 3, bereik 3, blijvendheid 3. Een eigen verschil is goed als het een gewoonte noemt, bijvoorbeeld: e-mail is formeler, je verwacht niet meteen antwoord, je schrijft een onderwerp erboven. Dat is wat mensen ervan maken (V). Dat een e-mail een onderwerpregel heeft, kan de techniek (K).
 
-**B2.**
+**B2.** (T1)
 
 | Zin | K of V |
 | --- | --- |
@@ -46,28 +46,34 @@ Veelgemaakte fouten:
 
 Fout die je vaak ziet: "In een groepschat zeg je minder wat je echt denkt" als K. Vraag: "Kan de techniek dat laten zien, of moet je mensen vragen?"
 
-**B3.** Voorbeeldantwoorden, de cijfers kunnen met reden anders zijn.
+**B3.** (T2) Voorbeeldantwoorden, de cijfers kunnen met reden anders zijn.
 
 - a. Verdwijnend bericht: snelheid 3 (binnen seconden bij de ander). Bereik 2 of 3 (één persoon of een groep, afhankelijk van waar je het stuurt). Blijvendheid: 1 als niemand een schermafbeelding maakt, 3 als iemand dat wel doet. Een goed antwoord noemt dat de ontvanger het kan bewaren. Gewoonte: mensen sturen sneller iets losjes omdat ze denken dat het weg is (V). Het is geen garantie.
 - b. Live-uitzending: snelheid 3. Bereik 3 (een groep, mogelijk heel groot). Blijvendheid 1 tijdens de uitzending, 3 als de opname wordt bewaard of doorgestuurd. Gewoonte: kijkers reageren tijdens het kijken (V). Dat reacties zichtbaar zijn voor de maker, is K.
 
 Beoordeling: drie cijfers met reden, en een gewoonte met K of V erbij.
 
-**B4 (vwo).**
+**B4 (vwo).** (I)
 
 1. Bijvoorbeeld: hoeveel tijd jongeren met elkaar praten, bij een groep met en zonder smartphone, en op meerdere momenten (voor en na het krijgen van de telefoon). Ook: wat ze zelf zeggen en wat een logboek of meting laat zien.
 2. Bijvoorbeeld: leeftijd (oudere jongeren praten minder met ouders), andere vrije tijd, andere drukte, een verandering op school.
 3. Een klein verband zegt dat de twee samen voorkomen, maar weinig. Het zegt niet dat het een de oorzaak van het ander is, en het zegt niet dat het voor iedereen geldt. Zie ook lesplan, Materiaal: wat onderzoek hierover vindt, is omstreden.
 
-## Deel C
+## Deel C (I)
 
 Eigen antwoord. Een goed antwoord noemt een vraag die ontbreekt, bijvoorbeeld "Wie ziet het nog meer?", "Wat gebeurt er met wat ik stuur?" of "Kan ik het terughalen?". Een middel dat bij alle drie niveau 3 heeft, is bijvoorbeeld een openbaar bericht dat iedereen kan doorsturen.
 
 ## Exit-ticket
 
-1. Bij de telefoon en bij videobellen, omdat het live gebeurt en er niets overblijft (tenzij iemand opneemt).
-2. Verdwijnend bericht: snelheid 3, bereik 2 of 3 (met reden), blijvendheid 1 mits niemand een schermafbeelding maakt, anders 3. Goed is een cijfer met een reden.
-3. Een voorbeeld met erbij of het "kan" of "vinden" is. Bijvoorbeeld: "Gelezen-vinkjes: je ziet dat iemand je bericht las (kan). Mensen vinden het onbeleefd als je dan niet antwoordt (vinden)."
+1. (doel 1, R) Bij de telefoon en bij videobellen, omdat het live gebeurt en er niets overblijft (tenzij iemand opneemt).
+2. (doel 2, T2) Verdwijnend bericht: snelheid 3, bereik 2 of 3 (met reden), blijvendheid 1 mits niemand een schermafbeelding maakt, anders 3. Goed is een cijfer met een reden.
+3. (doel 3, T2) Een voorbeeld met erbij of het "kan" of "vinden" is. Bijvoorbeeld: "Gelezen-vinkjes: je ziet dat iemand je bericht las (kan). Mensen vinden het onbeleefd als je dan niet antwoordt (vinden)."
+
+Veelgemaakte fouten:
+
+- Vraag 1: "bij de brief" (de leerling denkt dat verdwijnen bij oud hoort) of "bij sms".
+- Vraag 2: drie cijfers zonder reden, of blijvendheid 1 zonder te noemen dat iemand een schermafbeelding kan maken.
+- Vraag 3: een gewoonte zonder kan of vinden, of "kan" bij iets wat mensen vinden (bijvoorbeeld "onbeleefd").
 
 ## Quiz op de slides
 

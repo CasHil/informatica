@@ -2,6 +2,8 @@
 
 Naam: ______________________  Klas: __________  Partner: ______________________
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Wij kiezen spoor: **A de rondreis** (`rondreis.py`)  of  **B de rugzak** (`rugzak.py`). Omcirkel.
 
 Je meet samen met je partner, maar je vult je eigen meetkaart in (laatste bladzijde). Vandaag zijn er drie mijlpalen. Een handtekening zet je pas als het echt klopt.
@@ -44,7 +46,7 @@ Factor: ............
 
 **1b.** Voorspel de tijd voor de volgende rij (A: 10 steden, B: 20 voorwerpen) met je factor. Schrijf de voorspelling op in de tabel **voor** je meet.
 
-**1c.** Meet nu: pas het getal in de lus aan zodat het bestand ook die n draait (A: `range(5, 11)`, B: de lijst `[10, 12, 14, 16, 18, 20]`). Schrijf de gemeten tijd in de laatste rij. Hoeveel verschilt hij van je voorspelling? Is het meer dan een factor twee? ............
+**1c.** (schrijven) Meet nu: pas het getal in de lus aan zodat het bestand ook die n draait (A: `range(5, 11)`, B: de lijst `[10, 12, 14, 16, 18, 20]`). Schrijf de gemeten tijd in de laatste rij. Hoeveel verschilt hij van je voorspelling? Is het meer dan een factor twee? ............
 
 Mijlpaal 1: laat je buurtweetal je voorspelling en je meting zien en laat tekenen.
 
@@ -67,7 +69,7 @@ Reken nu per extra stad of voorwerp, niet per twee. Spoor A: van n naar n + 1 st
 
 ............ (vwo: in de les, havo: huiswerk)
 
-**2c (vwo, huiswerk).** Maak de grens van een dag (86 400 seconden) met een `while`-lus. Vul in en draai:
+**2c (vwo, huiswerk).** (schrijven) Maak de grens van een dag (86 400 seconden) met een `while`-lus. Vul in en draai:
 
 ```python
 tijd = 1.7        # jouw tijd bij je laatste meting (seconden)

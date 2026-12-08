@@ -29,6 +29,7 @@ clicks: 1
 VOORKENNIS (0:00 tot 0:04). Ophalen uit I1.1. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna klikken. Antwoord: A.
 Wie B kiest, verwart snel met slim. Wie C kiest, denkt aan een programma met vaste regels.
 Vervolgvraag mondeling: "Noem een programma met vaste regels en een AI-systeem uit vorige week." Twee leerlingen antwoorden.
+Tweede vraag mondeling, uit D1.13: "Wat geeft sum([30, 45]) / len([30, 45]) terug?" (37.5). Ik wacht minstens drie seconden, kies met een naamstokje en laat een tweede leerling het in eigen woorden herhalen.
 Zeg: "Vandaag kijken we wat zo'n systeem doet, stap voor stap."
 -->
 
@@ -68,16 +69,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- De vier processen noemen en omschrijven
-- Bij een voorbeeld aanwijzen welk proces het is
-- Uitleggen waarom een fout vroeg alles beïnvloedt
+- Noemen: de vier processen, met één zin
+- Aanwijzen: welk proces een voorbeeld is
+- Uitleggen: gevolg van een fout bij waarnemen
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). Na de ontdekking, zodat de vier namen niet vooraf verklapt werden.
 Waarom dit ertoe doet: als je later zelf een systeem bouwt, bouw je deze vier delen. Weet je waar het misgaat, dan weet je waar je moet zoeken.
-Doel 1 komt terug in het exit-ticket, doel 2 bij controle 1 en 2, doel 3 bij controle 3.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria. Doel 1 komt terug in het exit-ticket, doel 2 bij controle 1 en 2, doel 3 bij controle 3.
 -->
 
 ---
@@ -218,6 +219,7 @@ VOORDOEN deel 1 (0:23 tot 0:26). De thermostaat in Python. Handelen is het print
 Per klik één functie. Vraag: "Welk proces is dit?" De klas zegt het vóór ik het zeg.
 Regel 2: sensor 1850 wordt 18.5. Regel 5: het gemiddelde van de aankomsttijden, in minuten na 17:00. Regel 8: koud én het is bijna tijd? Dan "aan".
 Alleen lezen, niet zelf schrijven: functies kennen ze uit D1.10 en D1.11.
+Ik loop de functies regel voor regel na en noem de waarden hardop. Haken leerlingen af, dan reken ik de eerste functie op het bord uit met dezelfde getallen.
 -->
 
 ---
@@ -235,7 +237,7 @@ Klik 2: "Wat weet ik over jou? Vijf dagen: 30, 45, 60, 30 en 45 minuten na vijf 
 Klik 3: "Nu combineer ik. Het is 18,5, kouder dan 20. Het is 15 minuten na vijf. Opwarmen duurt 30 minuten. 42 min 30 is 12. 15 is later dan 12, dus ik moet nu aan."
 Klik 4: "En dan doe ik het: ketel aan."
 Klik 5: "Morgen komt er een dag bij. Dan is mijn gemiddelde anders. Bij 90 erbij wordt het 50, dan zet hij de ketel om 15 nog niet aan. Het gedrag veranderde, zonder dat iemand de code aanpaste."
-Vanaf klik 2 laat ik de klas de som zelf zeggen vóór ik klik.
+Vanaf klik 2 laat ik de klas de som zelf zeggen vóór ik klik. Ik zeg waarop de klas let: welk proces werkt bij elke klik. Bij klik 5 verklaart een leerling waarom het gedrag morgen anders is, zonder dat de code veranderde.
 -->
 
 ---
@@ -280,13 +282,21 @@ Minder dan 80% goed: opdracht 1 handelen klassikaal en de laatste vakken samen i
 
 - Havo: opdracht 2 en 3
 - Vwo: opdracht 2 en 4
-- Klaar? Opdracht 5
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 5. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="7" />
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:45). Alleen starten als controle 1 tot 4 goed gingen.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is en opdracht 5 doe je thuis) en klaar (opdracht 5).
+Wie bij controle 1 tot 4 onder de balk zat, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Havo: opdracht 2 (4 min) en 3 (3 min). Vwo: opdracht 2 (4 min) en 4a en 4b (3 min); 4c is huiswerk. Alles op papier. Opdracht 5 is huiswerk met computer.
 -->
 
@@ -301,7 +311,7 @@ Havo: opdracht 2 (4 min) en 3 (3 min). Vwo: opdracht 2 (4 min) en 4a en 4b (3 mi
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 waarnemen (signalen bruikbaar maken), leren (beter worden met ervaring), redeneren (besluit afleiden), handelen (iets doen in de wereld). 2 Waarnemen. 3 Alles erna bouwt erop voort, dus het gedrag wordt fout.
-Ik sorteer de briefjes op vraag 1: die bepaalt de eerste vraag van I2.1.
+Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 1, dan neem ik in I2.1 bij de eerste wisbordvraag extra tijd voor het verschil tussen leren en redeneren.
 -->
 
 ---

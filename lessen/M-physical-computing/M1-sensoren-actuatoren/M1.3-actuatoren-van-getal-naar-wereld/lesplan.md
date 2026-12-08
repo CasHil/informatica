@@ -18,13 +18,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. een actuator aan en uit zetten met `write_digital`, en de volgorde aan, wachten, uit goed in een programma zetten;
-2. zeggen wat `write_analog(waarde)` met de pin doet (hij staat een deel van de tijd aan, en je oog ziet het gemiddelde), en een gewenst percentage omzetten in een getal voor `write_analog` (0 tot en met 1023);
-3. een sensorwaarde omrekenen naar een actuatorwaarde, zodat een sensor een actuator stuurt (een dimmer).
+1. een actuator aan en uit zetten met `write_digital`, en de volgorde aan, wachten, uit **bepalen** (toepassen). Je laat het zien door bij een opdracht de goede volgorde te kiezen en op te schrijven wat `write_digital(0)` doet;
+2. een gewenst percentage **omzetten** in een getal voor `write_analog` (0 tot en met 1023), en zeggen hoe lang de pin dan aan staat (toepassen). Je laat het zien door 25% om te zetten in een getal en de inschakelduur erbij te schrijven;
+3. een sensorwaarde **omrekenen** naar een actuatorwaarde, zodat een sensor een actuator stuurt (een dimmer) (toepassen). Je laat het zien door bij een lichtwaarde de waarde voor de pin uit te rekenen.
 
 Waarom dit ertoe doet: een computer kent alleen getallen. Om iets in de wereld te laten gebeuren, moet een getal licht, geluid of beweging worden. Dit is de andere helft van de keten uit M1.1, en samen met M1.2 heb je alles om een systeem te bouwen dat voelt en doet.
 
-De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de leerlingen vinden zelf dat "heel snel knipperen" een tussenstand geeft, daarna krijgt het een naam en zeg ik wat ze ermee gaan kunnen.
+De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de leerlingen vinden zelf dat "heel snel knipperen" een tussenstand geeft, daarna krijgt het een naam en zeg ik wat ze ermee gaan kunnen. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -32,7 +32,7 @@ Tijden: 4 + 7 + 1 + 4 + 6 + 8 + 6 + 10 + 4 = 50 minuten.
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Vraag over omrekenen naar procent, wisbordjes | Schrijft een letter, steekt op |
+| 0:00 | Voorkennis activeren | 2 | Traceervraag over omrekenen naar procent, wisbordjes, twee mondelinge vragen | Schrijft een letter, steekt op |
 | 0:04 | Ontdekken | 3, 4, 5 | "Een lamp kent alleen aan en uit: hoe half zo fel?", daarna de PWM-demo | Bedenkt in tweetallen een idee, voorspelt, kijkt |
 | 0:11 | Leerdoelen | 6 | Benoemt de drie doelen en het waarom | Luistert |
 | 0:12 | Uitleg stap 1 en controle 1 | 7, 8 | `write_digital`, de volgorde aan, wachten, uit, wisbordvraag | Schrijft, steekt op |
@@ -42,16 +42,20 @@ Tijden: 4 + 7 + 1 + 4 + 6 + 8 + 6 + 10 + 4 = 50 minuten.
 | 0:36 | Zelfstandig werken | 15 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:46 | Afsluiting | 16, 17 | Exit-ticket, vooruitblik | Vult briefje in |
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 12: 4 minuten, met een klik per denkstap. Daarna beantwoordt de klas slide 13.
+
 Loopt de les uit: sla de PWM-demo op slide 4 in tweeën (alleen 50% en 25%) en maak opdracht 3 huiswerk. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
-**Slide 2, 4 minuten.** Eén ophaalvraag uit M1.2: de sensor geeft 767 van 1023; hoeveel procent is dat ongeveer? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
+**Slide 2, 4 minuten.** Eén ophaalvraag uit M1.2, als traceervraag: `sensor = 767`, `procent = round(sensor * 100 / 1023)`, wat print dit? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
 
-- Goed antwoord: C (75%).
-- Wie B (50%) kiest, neemt het midden van de schaal.
-- Wie A (25%) kiest, neemt een kwart van de schaal; vraag naar 256.
-- Wie D (100%) kiest, neemt het maximum.
+- Goed antwoord: C (75).
+- Wie B (50) kiest, neemt het midden van de schaal.
+- Wie A (25) kiest, neemt een kwart van de schaal; vraag naar 256.
+- Wie D (100) kiest, neemt het maximum.
+- Wat een fout antwoord zegt: wie dit niet kan nalopen, rekent straks de dimmer ook niet goed om. Dan doe ik bij slide 12 eerst één rekenstap extra op het bord.
+- Ophaalvraag uit D1.8, mondeling: "Welke getallen geeft `range(3)`?" (0, 1 en 2). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Dat heb ik bij opdracht 2b nodig. Wie 1, 2 en 3 zegt, telt nog vanaf 1.
 - Vervolgvraag mondeling: "En andersom: ik wil 75 procent, welk getal is dat?" De klas gokt. Dat is de les van vandaag, de andere kant op.
 
 ## Uitleg in kleine stappen
@@ -71,11 +75,15 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 2. Slide 4: de PWM-demo. Eerst voorspellen: "Wat zie je als het lampje de helft van de tijd aan is, heel snel?" Dan de knop op Vertraagd (je ziet het knipperen en het signaal erboven), dan op Echt snel (de lamp lijkt half zo fel). Daarna 25% en 75%.
 3. Vraag: "Wat doet je oog hier?" Het neemt het gemiddelde. Pas dan slide 5: "Een deel van de tijd aan: de inschakelduur."
 
+**Demo's.** Op slide 4 voorspelt de klas wat ze ziet bij de helft van de tijd aan, let ze op het signaal erboven en op de lamp, en verklaart een leerling wat het oog doet (het neemt het gemiddelde). Op slide 11 voorspelt de klas welke kant de balk op gaat als het donker wordt, let ze op de balk bij licht 0 en licht 255, en verklaart een leerling waarom het omgekeerd gaat.
+
+**Verbinding:** op slide 12 koppel ik de vier regels aan de schuif en de balk van slide 11 (van weergave naar weergave), en op slide 9 de schaal van `write_analog` aan `read_analog` uit M1.2: dezelfde schaal, de andere kant op (van de vorige les naar deze).
+
 Ik noem de afkorting pwm pas bij slide 5, als bijzin. Vragen die helpen: "Wat verandert er als de lamp langer aan is?", "Waarom ziet je oog dit niet als knipperen?"
 
 ## Voordoen (hardop denken)
 
-**Slide 12, 4 minuten.** De dimmer, één klik per stap, met de gedachte uitgesproken:
+**Slide 12, 4 minuten.** De dimmer, één klik per stap, met de gedachte uitgesproken. Ik loop de code regel voor regel na en noem de waarden hardop: `licht` is 51, `donker` is 204, `waarde` is 818. Haakt een leerling af, dan ga ik een klik terug en laat ik een leerling de regel in eigen woorden zeggen voordat ik doorga.
 
 | Klik | Wat ik zeg |
 | --- | --- |
@@ -88,7 +96,7 @@ Ik zeg erbij: "Het patroon: eerst omdraaien als het omgekeerd moet, dan keer het
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -102,6 +110,7 @@ Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 - Ik doe: ik zet de vier regels van slide 12 in een `while True`-lus met `sleep(200)` en start het programma. Op de micro:bit: een ledje op pin1 als dat is aangesloten (nakijken, zie Materiaal); anders voeg ik `print(waarde)` toe. In de simulatie staat de waarde in de uitvoer.
 - Wij doen: één tweetal bedenkt een lichtwaarde en voorspelt de uitkomst, de klas rekent mee.
 - Jij doet: iedereen berekent de waarde bij licht 128 en schrijft die op het wisbordje. Controle 4: op mijn teken omhoog.
+- Tweetallen: ik stel ze samen en leg uit waarom. De bestuurder typt en zegt wat hij doet, de navigator denkt mee en let op fouten. Ze wisselen na ongeveer vijf minuten.
 
 Wat de foute antwoorden betekenen:
 
@@ -121,20 +130,29 @@ Wat de foute antwoorden betekenen:
 
 **Slide 15, 10 minuten.** Alleen starten als moment 3 en 4 goed gingen. Anders eerst opdracht 1 klassikaal en de tijd voor zelfstandig werken inkorten.
 
+De instructie telt mee in de tien minuten en staat ook op de slide:
+
+- Wat: opdracht 1 tot en met 4 voor iedereen; thuis havo opdracht 5, vwo opdracht 6.
+- Hoe: alleen. Opdracht 2 en 4c test je met je buur op de micro:bit of in de simulatie. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: tien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Opdracht 5 of 6 en wat niet af is, doe je thuis.
+- Klaar: opdracht 5 of 6.
+
 Budget (de computer en de editor staan al aan vanaf de begeleide inoefening):
 
-| Opdracht | Inhoud | Minuten | Havo | Vwo |
-| --- | --- | --- | --- | --- |
-| 1 | De dimmer bij vier lichtwaarden uitrekenen | 2 | in de les | in de les |
-| 2 | Aan, wachten, uit programmeren, daarna drie keer knipperen | 3 | in de les | in de les |
-| 3 | Percentages omzetten in waarden voor de pin, met een functie | 2 | in de les | in de les |
-| 4 | De dimmer als functie `dimmer(licht)` | 3 | in de les | in de les |
-| 5 | Een nachtlamp met drempel en helderheid | 10 | huiswerk | extra |
-| 6 | Een lamp die langzaam aangaat, met `for` en `range` | 10 | extra | huiswerk |
+| Opdracht | Soort | Inhoud | Minuten | Havo | Vwo |
+| --- | --- | --- | --- | --- | --- |
+| 1 | vastzetting | De dimmer bij vier lichtwaarden uitrekenen | 2 | in de les | in de les |
+| 2 | vastzetting | Aan, wachten, uit programmeren, daarna drie keer knipperen | 3 | in de les | in de les |
+| 3 | vastzetting | Percentages omzetten in waarden voor de pin, met een functie | 2 | in de les | in de les |
+| 4 | synthese | De dimmer als functie `dimmer(licht)` | 3 | in de les | in de les |
+| 5 | verdieping | Een nachtlamp met drempel en helderheid | 10 | huiswerk | extra |
+| 6 | verdieping | Een lamp die langzaam aangaat, met `for` en `range` | 10 | extra | huiswerk |
 
 Huiswerk: havo ongeveer 10 minuten (opdracht 5), vwo ongeveer 10 minuten (opdracht 6). Wie opdracht 3 of 4 niet af heeft, maakt die eerst af (ongeveer 5 minuten erbij). Opdracht 6e erbij kost het vwo ongeveer 3 minuten.
 
-Ik loop eerst langs de tweetallen die bij de wisbordjes twijfelden. Opdracht 1 en 3 kunnen op papier; opdracht 2 en 4 gebruiken de micro:bit of de simulatie, of elke computer met Python en `sim_microbit.py`.
+Ik loop eerst langs de tweetallen die bij de wisbordjes twijfelden. Wie bij moment 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 1, de makkelijkste. Opdracht 1 en 3 kunnen op papier; opdracht 2 en 4 gebruiken de micro:bit of de simulatie, of elke computer met Python en `sim_microbit.py`. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 1 en 3 vraag ik "Wat is je volgende stap?", bij 2 en 4 "Hoe controleer je dat?".
 
 ## Afsluiting (exit-ticket)
 
@@ -144,7 +162,7 @@ Ik loop eerst langs de tweetallen die bij de wisbordjes twijfelden. Opdracht 1 e
 2. Welke waarde geeft 25% met `write_analog`, en hoe lang staat de pin dan aan? (doel 2; antwoord: 256, want 25 * 1023 / 100 = 255,75; een kwart van de tijd)
 3. Het licht is 100. Wat schrijft de dimmer naar de pin? (doel 3; antwoord: 622, want 155 * 1023 / 255 = 621,8)
 
-Na de les sorteer ik de briefjes op vraag 3. Bij veel fouten begin ik M1.4 met één omrekenvoorbeeld.
+Na de les noteer ik per vraag het percentage: goed … %, fout … %. Is minder dan 80% goed bij vraag 3, dan begin ik M1.4 met één omrekenvoorbeeld. Is het bij vraag 2 minder dan 80%, dan begin ik M1.4 met één opgave: 50% van 1023 is welk getal?
 
 Slide 17 is de vooruitblik: tot nu toe deden we alsof elke meting precies klopt. Maar een sensor schommelt. Dat is M1.4.
 
@@ -157,14 +175,20 @@ Slide 17 is de vooruitblik: tot nu toe deden we alsof elke meting precies klopt.
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| `write_analog` geeft een lagere spanning op de pin | Leerling zegt "hij staat op de helft" | Slide 4, Vertraagd: de pin staat steeds helemaal aan of uit; alleen het gemiddelde ligt tussenin |
-| De waarde is het percentage | Antwoord A bij moment 2 | Het maximum is 1023, niet 100; de formule is procent keer 1023, gedeeld door 100 |
-| Een pin vergeet zijn stand tussen twee opdrachten | Het programma zet aan en vergeet uit te zetten | `write_digital(0)` is nodig; een pin houdt zijn stand tot je hem verandert |
-| De sensorwaarde mag je direct naar de pin schrijven | Antwoord B bij moment 3 | Verschillende schalen: 0 tot 255 en 0 tot 1023; de formule maakt de schaal gelijk |
-| Je mag een motor direct op een pin aansluiten | Vraag in de les of bij het bouwen | Een pin geeft weinig stroom; een driverbordje is nodig (nakijken, zie Materiaal) |
-| Meer licht moet een feller lamp geven | Antwoord D bij moment 3 | Bij de dimmer is het omgekeerd: donker geeft meer lamp, dus 255 min het licht |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Inschakelduur | inschakelduur | Het deel van de tijd dat de pin aan staat | `write_analog(512)`: de helft van de tijd aan | Een lagere spanning op de pin |
+| Dimmer | dimmer | Een programma dat een sensorwaarde omrekent naar een lampwaarde | Hoe donkerder, hoe feller de lamp | Een lamp die alleen aan of uit gaat |
+| Pinwaarde | pinwaarde | Het getal van 0 tot en met 1023 dat naar `write_analog` gaat | 818 bij 80 procent | Het percentage zelf (80) |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| `write_analog` geeft een lagere spanning op de pin | Leerling zegt "hij staat op de helft" | Slide 4: eerst voorspellen, dan Vertraagd | Slide 4, Vertraagd: de pin staat steeds helemaal aan of uit; alleen het gemiddelde ligt tussenin | Hypothese |
+| De waarde is het percentage | Antwoord A bij moment 2 | Slide 9 zet 0, 256, 512 en 1023 naast de percentages | Het maximum is 1023, niet 100; de formule is procent keer 1023, gedeeld door 100 | Hypothese |
+| Een pin vergeet zijn stand tussen twee opdrachten | Het programma zet aan en vergeet uit te zetten | Op slide 7 zeg ik dat een pin zijn stand onthoudt | `write_digital(0)` is nodig; een pin houdt zijn stand tot je hem verandert | Hypothese |
+| De sensorwaarde mag je direct naar de pin schrijven | Antwoord B bij moment 3 | Slide 11: eerst voorspellen welke kant de balk op gaat | Verschillende schalen: 0 tot 255 en 0 tot 1023; de formule maakt de schaal gelijk | Hypothese |
+| Je mag een motor direct op een pin aansluiten | Vraag in de les of bij het bouwen | Op slide 7 zeg ik dat een motor via een driverbordje gaat | Een pin geeft weinig stroom; een driverbordje is nodig (nakijken, zie Materiaal) | Hypothese |
+| Meer licht moet een feller lamp geven | Antwoord D bij moment 3 | Slide 11: "Het wordt donker. Wat moet de lamp doen?" | Bij de dimmer is het omgekeerd: donker geeft meer lamp, dus 255 min het licht | Hypothese |
 
 ## Materiaal
 
@@ -174,6 +198,7 @@ Slide 17 is de vooruitblik: tot nu toe deden we alsof elke meting precies klopt.
 - Micro:bits met USB-kabels, of computers met `start.py` en `sim_microbit.py` uit M1.1. Een ledje met voorschakelweerstand en krokodillenklemmen op pin1 en GND is een mooi extra maar niet nodig: in de simulatie en zonder ledje lees je de waarde in de uitvoer.
 - De simulatie voor de docent (`MicrobitSim`, slide 11) en de afspraken over de Python-simulatie staan in het lesplan van M1.1. Dit deck laadt `MicrobitSim.vue` uit de map van M1.1.
 - Slide 4 en 11 zijn interactief en hangen niet aan het kliknummer: bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
-- Eigen onderdeel: `components/Pwm.vue` (de PWM-demo met signaal, schuif voor de inschakelduur en een vertraagde stand).
+- Eigen onderdeel: `components/Pwm.vue` (de PWM-demo met signaal, schuif voor de inschakelduur en een vertraagde stand). Het dient doel 2: de klas ziet wat de inschakelduur met de felheid doet.
+- De micro:bit of de simulatie dient doel 1 en 3; `MicrobitSim` op slide 11 dient doel 3.
 - nakijken: voor een echte micro:bit gelden deze punten. `pin.write_digital(0 of 1)` en `pin.write_analog(0 tot 1023)` staan in de MicroPython-documentatie van de micro:bit (microbit-micropython.readthedocs.io). De periode van het schakelen is standaard 20 milliseconden (`pin1.set_analog_period(...)` verandert die; voor een ledje is een kortere periode, bijvoorbeeld 1 milliseconde, rustiger voor het oog); controleer de standaardwaarde en de methodenaam. Een ledje heeft een voorschakelweerstand nodig; welke waarde past bij het ledje van de school, staat niet in dit lesplan. Hoeveel stroom een pin mag leveren, staat in de handleiding van de micro:bit; een motor of een grote lamp sluit je daarom via een driverbordje of transistor aan. Servo's en geluid komen niet aan bod.
 - Python 3.11 of nieuwer. De les toont geen foutmeldingen, dus er is geen verschil met oudere versies.

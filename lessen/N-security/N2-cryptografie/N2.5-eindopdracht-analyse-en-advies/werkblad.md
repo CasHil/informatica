@@ -4,7 +4,9 @@ Naam: ............................................  Klas: ..............
 
 Jij adviseert een kleine organisatie: je tekent haar toepassing, zoekt de zwakke plekken, kiest maatregelen met hun grens en zegt wat er overblijft. Je probeert niets uit op een echt systeem: dat is strafbaar. De organisaties zijn verzonnen. Overleggen mag, maar je schrijft je eigen advies en je kunt elke keuze zelf uitleggen.
 
-**De vier vragen bij elke rij** (hulpkaart):
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
+**De vier vragen bij elke rij:**
 
 1. Welk risico, en welke score?
 2. Welke maatregel, en is het techniek of organisatie?

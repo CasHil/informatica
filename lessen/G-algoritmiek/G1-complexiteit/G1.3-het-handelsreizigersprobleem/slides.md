@@ -29,7 +29,8 @@ clicks: 1
 VOORKENNIS (0:00 tot 0:03). Ophalen uit G1.2: het kruispunt van twee algoritmen. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: A. 100 · n = n² geeft n = 100. Controle: 100 · 100 = 10 000 = 100².
 B: de leerling deelt 100 door 10 of kijkt naar n = 10 (daar doet Y 100 stappen, X doet er 1000). C: een nul te veel. D: twee nullen te veel.
-Wie hier twijfelt, deed dat ook op het exit-ticket van G1.2 (P tegen Q). Minder dan 80% goed: samen n = 10, 100, 1000 invullen voor beide, en kijken waar de getallen gelijk zijn.
+Wie hier twijfelt, deed dat ook op het exit-ticket van G1.2 (P tegen Q).
+Tweede vraag, mondeling, uit B1.9: "Je neemt bij elke kruising de kortste kant. Krijg je zo altijd de kortste route?" Nee: het tegenvoorbeeld van B1.9 laat zien dat het fout kan gaan. Ik wacht minstens drie seconden, kies een leerling met een naamstokje en laat een tweede leerling het in eigen woorden herhalen. Wie ja zegt, denkt dat een goede stap steeds ook het beste eindresultaat geeft; dat heb ik zo nodig bij de regel "steeds naar de dichtstbijzijnde stad". Minder dan 80% goed: samen n = 10, 100, 1000 invullen voor beide, en kijken waar de getallen gelijk zijn.
 -->
 
 ---
@@ -73,6 +74,7 @@ clicks: 5
 ONTDEKKEN (0:07 tot 0:10). Eén klik per plek. Voor elke klik zeg ik: "Je staat in A. Hoeveel keuzes heb je voor de eerste stad erna?" De klas schrijft een getal op het wisbordje. Dan klik ik.
 Klik 1: vier keuzes (B, C, D of E). Klik 2: drie (één stad is al geweest). Klik 3: twee. Klik 4: één. Het product 4 · 3 · 2 · 1 is 24. Klik 5: maar een rondreis en dezelfde rondreis achterstevoren zijn dezelfde ronde, dus ÷ 2: twaalf rondreizen.
 Vergelijk met wat de leerlingen noteerden: "Had je er twaalf? Waar zaten de ontbrekende?" Wie 24 had, telde heen en terug dubbel (A C B E D en A D E B C).
+Ik zeg waarop de klas let: hoe het aantal keuzes per plek kleiner wordt. Een leerling verklaart waarom ik door 2 deel.
 Nog geen naam voor het product; die komt na de doelen.
 -->
 
@@ -87,7 +89,8 @@ clicks: 6
 <!--
 ONTDEKKEN (0:10 tot 0:13). Dezelfde telling voor meer steden. Een computer bekijkt 10⁹ rondreizen per seconde (de rekenafspraak uit G1.1). Voor elke klik voorspelt de klas: "Hoe lang duurt dit? Seconden, uren, jaren?" Wisbordje, niet nakijken.
 10 steden: 181 440 rondreizen, minder dan een milliseconde. 15 steden: 43,6 miljard rondreizen, ongeveer 44 seconden. 20 steden: 6,1 · 10¹⁶ rondreizen, ongeveer 704 dagen, bijna twee jaar. 25 steden: bijna 10 miljoen jaar. 30 steden: ruim 10 000 keer de leeftijd van het heelal.
-Het aantal steden stijgt met 5, de tijd stijgt van seconden naar miljoenen jaren. Vraag: "Wat is hier anders dan bij 2ⁿ?" Laat ze merken dat 2ⁿ per extra stad twee keer zoveel doet, hier steeds meer keer zoveel.
+Het aantal steden stijgt met 5, de tijd stijgt van seconden naar miljoenen jaren. Ik zeg waarop de klas let: de eenheid van de tijd (seconden, dagen, jaren). Een leerling verklaart wat hier anders is dan bij 2ⁿ.
+Vraag: "Wat is hier anders dan bij 2ⁿ?" Laat ze merken dat 2ⁿ per extra stad twee keer zoveel doet, hier steeds meer keer zoveel.
 Meer zeg ik nu niet; de slide ná de doelen geeft de naam.
 -->
 
@@ -99,14 +102,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Rondreizen tellen bij n steden
-- Uitrekenen of alles proberen haalbaar is
-- Uitleggen waarom dit probleem moeilijk is
+- Uitrekenen: rondreizen bij n steden
+- Bepalen: past alles proberen in een dag?
+- Uitleggen: waarom dit probleem moeilijk is
 
 </Stagger>
 
 <!--
-DOELEN (0:13). Waarom dit ertoe doet: veel echte problemen lijken op dit probleem: bezorgroutes, het boren van gaten in een printplaat, het plannen van een tour. Weten dat een probleem moeilijk is, scheelt maanden zoeken naar een snelle methode die er niet is.
+DOELEN (0:13). Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug. Waarom dit ertoe doet: veel echte problemen lijken op dit probleem: bezorgroutes, het boren van gaten in een printplaat, het plannen van een tour. Weten dat een probleem moeilijk is, scheelt maanden zoeken naar een snelle methode die er niet is.
 Controle: doel 1 bij controle 1 en 4, doel 2 bij controle 2 en het exit-ticket, doel 3 bij controle 3 en het exit-ticket.
 -->
 
@@ -132,6 +135,7 @@ Zo'n product heet faculteit: 5! = 5 · 4 · 3 · 2 · 1. Bij n steden zijn er (n
 UITLEG stap 1 (0:14 tot 0:17). Eén nieuw idee: de faculteit n!. Het is het product n · (n − 1) · … · 1. Dat kennen ze van de keuzes op slide 4: 4 · 3 · 2 · 1 is 4!. Voor elke klik voorspelt de klas de uitkomst op het wisbordje.
 Bij n steden: (n − 1)! / 2 rondreizen. De min één komt doordat A vastligt, de deling door 2 doordat een rondreis achterstevoren dezelfde is.
 Daar bovenop: 2ⁿ verdubbelt per stap, n! vermenigvuldigt met n. Dat wordt dus elke keer meer. Op de ladder van G1.2 staat n! boven 2ⁿ: de steilste sport die we kennen. Bij n = 20 is 2ⁿ ongeveer een miljoen en 20! ongeveer 2,4 · 10¹⁸.
+Ik zeg waarop de klas let: hoeveel groter n! is dan 2ⁿ. Een leerling verklaart waarom n! harder groeit.
 Wat er niet bij komt: wat de faculteit voor grotere n betekent in formules, en het bewijs dat n! sneller dan elke 2ⁿ groeit (vwo: werkblad opdracht 5b).
 -->
 
@@ -198,6 +202,8 @@ clicks: 6
 UITLEG stap 2 (0:24 tot 0:27). Eén nieuw idee: een gegeven rondreis nakijken kost n optellingen; de beste rondreis vinden kost bij alles proberen (n − 1)! / 2. Eerst voorspellen: "Hoeveel optellingen kost het om de lengte van deze rondreis te bepalen?"
 Dit is een graaf zoals in B1.9: de steden zijn knopen, de afstanden zijn gewichten. Eén klik per kant: 11, 15, 28, 31, 43. De rondreis A B C D E A is 43 km. Vijf optellingen, vijf kanten.
 Klik 6: bij 20 steden zijn het 20 optellingen, ook voor een mens met een rekenmachine. Alle rondreizen proberen: 60 822 550 204 416 000.
+Ik zeg waarop de klas let: het aantal optellingen. Een leerling verklaart waarom nakijken snel is en vinden niet.
+Verbinding: dezelfde afstandentabel als graaf, zoals in B1.9.
 Dit verschil is de kern van de volgende slide.
 -->
 
@@ -255,14 +261,21 @@ layout: default
 
 # Opdrachten voor alleen werken
 
-- Havo: opdracht 2, 3, dan 4a
-- Vwo: opdracht 2, 3, dan 5a
-- Snel klaar? Havo 4b, vwo 5b, of 6
+- Havo: 2, 3, 4a
+- Vwo: 2, 3, 5a
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Havo 4b, vwo 5b, of 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:46, 11 minuten). Alleen starten als controle 3 en 4 goed gingen. Alles op papier met rekenmachine. De waarden van de faculteiten staan op het werkblad. Ik loop eerst langs de leerlingen die bij controle 3 of 4 twijfelden.
+ZELFSTANDIG WERKEN (0:35 tot 0:46, 11 minuten). Begin pas als controle 3 en 4 goed gingen. Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (havo 4b, vwo 5b of 6). Alles op papier met rekenmachine. De waarden van de faculteiten staan op het werkblad. Ik loop eerst langs de leerlingen die bij controle 3 of 4 twijfelden; wie onder de balk zat, werkt eerst met mij aan opdracht 2a. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Huiswerk havo: opdracht 2d, 3d, 4b en 4c, en 6 (Python). Huiswerk vwo: opdracht 2d, 3d, 5b en 5c, en 6.
 -->
 

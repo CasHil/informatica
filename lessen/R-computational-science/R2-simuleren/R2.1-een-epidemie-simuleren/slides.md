@@ -44,7 +44,29 @@ clicks: 1
 <!--
 VOORKENNIS (0:02 tot 0:04). Ophalen uit R1.4, doel 2: één run zegt weinig.
 Goed: C. Wie D kiest, haalt de seed erbij: de seed maakt een run herhaalbaar, maar niet representatief.
+Mondeling, uit D1.8, een traceervraag: totaal = 0, dan for i in range(4) met totaal = totaal + i erin. "Welke waarde heeft totaal aan het eind?" Zes. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Wie 4 of 10 zegt, vergeet dat range(4) bij 0 begint en bij 3 stopt: dat heb ik straks nodig bij range(AANTAL).
 Brug: "Vandaag doen we dat met een model waar het ertoe doet: een ziekte."
+-->
+
+---
+clicks: 4
+---
+
+# In R2 draai je modellen en onderzoek je ze
+
+<Stagger :at="1">
+
+- Vandaag: een epidemie met toeval
+- Dan: regels die samen patronen maken
+- Dan: klopt het model, en proeven doen
+- Daarna: je eigen model en een eindopdracht
+
+</Stagger>
+
+<!--
+OVERZICHT (0:04 tot 0:05). Voorstructurering: wat R2 oplevert en hoe de lessen samenhangen.
+"Vandaag een epidemie met toeval. Daarna regels die samen een patroon maken, dan de vraag of een model klopt en hoe je er proeven mee doet. Aan het eind bouw je zelf een model."
+Eén klik per punt. Daarna meteen door naar de regels van de epidemie.
 -->
 
 ---
@@ -57,7 +79,7 @@ Brug: "Vandaag doen we dat met een model waar het ertoe doet: een ziekte."
 - Hersteld betekent: niet meer besmetbaar
 
 <!--
-ONTDEKKEN (0:04 tot 0:06). Lees de vier regels voor. Het zijn verzonnen getallen, geen echte ziekte: een aanname van het model (R1.1), net als dat iedereen iedereen kan tegenkomen. Een run is één keer de simulatie draaien (in R1.4 heette dat een rit). De ontmoetingen zijn willekeurig: iedereen kan iedereen tegenkomen.
+ONTDEKKEN (0:05 tot 0:06). Lees de vier regels voor. Het zijn verzonnen getallen, geen echte ziekte: een aanname van het model (R1.1), net als dat iedereen iedereen kan tegenkomen. Een run is één keer de simulatie draaien (in R1.4 heette dat een rit). De ontmoetingen zijn willekeurig: iedereen kan iedereen tegenkomen.
 Vraag: "Welke regels hebben toeval in zich?" De kans op besmetting en de kans op herstel (de ontmoetingen zelf ook).
 -->
 
@@ -90,6 +112,7 @@ Klik 1: één run, drie toestanden. Het aantal besmette stijgt, piekt rond dag 1
 Klik 2: besmette per dag van drie runs. Vraag: "Zelfde regels: zijn de lijnen gelijk?" Bijna, maar niet precies.
 Klik 3: acht runs. Kijk bij de vijfde: bijna geen lijn. Stil laten. "Wat is daar gebeurd?"
 Klik 4: twintig runs. Vier lopen niet op gang (geel). De eerste besmette herstelde voor hij iemand besmette. Dat staat nergens in de regels: het is toeval.
+De klas let bij klik 1 op de vorm van de lijn (stijgen, pieken, dalen) en bij klik 3 en 4 op de lijnen die bijna vlak blijven. Een leerling verklaart waarom de lijn bij de vijfde run vlak blijft, in eigen woorden.
 -->
 
 ---
@@ -112,14 +135,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een model met drie toestanden en regels lezen
-- Een dag van het model met de hand uitvoeren
-- Uit veel runs een conclusie trekken
+- Beschrijven: de toestanden en overgangen noemen
+- Uitvoeren: de rij "nieuw" invullen
+- Concluderen: waarom één run niet genoeg is
 
 </Stagger>
 
 <!--
 DOELEN (0:13 tot 0:14). De doelen komen na de ontdekking, anders verklappen ze het.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, en ik kom er bij de controlemomenten en het exit-ticket op terug.
 Waarom dit ertoe doet: met zo'n model onderzoeken wetenschappers ziektes, maar ook geruchten en brandende bossen. Je kunt er proeven mee doen die in het echt niet kunnen of niet mogen.
 -->
 
@@ -288,14 +312,17 @@ Zeg erbij: "Eén run zegt weinig. Twintig is beter. Met 1000 weet je het veel be
 # Nu jij: draai het model zelf
 
 - Alle routes: opdracht 1 en 2
-- Klaar? Havo: opdracht 3
-- Klaar? Vwo: opdracht 4
-- Het bestand epidemie.py staat klaar
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Havo opdracht 3, vwo opdracht 4
 
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:46). Alleen starten als controle 3 en 4 goed gingen; anders eerst opdracht 1 klassikaal.
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 3 en 4 goed gingen; anders doe ik eerst opdracht 1 klassikaal.
+Het bestand epidemie.py staat klaar op de leeromgeving.
+Ik zeg de zes punten: wat (opdracht 1 en 2, daarna de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 3, 4 of 5).
+Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 1. Daarna loop ik rond en vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 1 is op papier: een dag nalopen met gegeven getallen, ook terwijl de computers opstarten (4 minuten). Opdracht 2: epidemie.py openen en draaien, mislukte runs tellen (5 minuten, met opstarten).
 Opdracht 3 en 4 zijn voor wie klaar is, anders huiswerk (ongeveer 10 minuten).
 Ik loop eerst langs wie bij controle 1 of 2 twijfelde.

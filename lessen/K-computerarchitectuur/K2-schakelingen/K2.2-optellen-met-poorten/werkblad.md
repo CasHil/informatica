@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Een volledige opteller heeft deze drie ingangen en twee uitgangen:
 
 - ingangen: `A`, `B` en `Oin` (de overdracht van de kolom rechts ernaast)
@@ -74,7 +76,7 @@ Een bouwer zet per ongeluk een **OR** in plaats van de XOR `x` (dus `x = A OR B`
 
 **a.** Schrijf som en Ouit op als formule van `A`, `B` en `Oin`, met `XOR`, `AND` en `OR`.
 
-**b.** (huiswerk) Vul de Python-regels aan en laat het programma alle acht combinaties controleren. In Python is `^` XOR, `&` AND en `|` OR.
+**b.** (huiswerk, schrijven) Vul de Python-regels aan en laat het programma alle acht combinaties controleren. In Python is `^` XOR, `&` AND en `|` OR.
 
 ```python
 def volledige_opteller(a, b, oin):

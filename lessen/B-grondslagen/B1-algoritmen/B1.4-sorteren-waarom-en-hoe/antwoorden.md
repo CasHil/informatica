@@ -18,6 +18,8 @@ Voor de docent: in deze beginvolgorde zet elke wissel precies één kaartje goed
 
 ## Opdracht 1
 
+(T1)
+
 | ronde | ongesorteerd deel begint op plek | kleinste (op plek) | wissel plek ... met plek ... | rij na de ronde |
 | --- | --- | --- | --- | --- |
 | 1 | 0 | 8 (plek 3) | 0 met 3 | 8 16 33 41 27 12 |
@@ -30,7 +32,7 @@ Veelgemaakte fouten: in ronde 2 de kleinste naar plek 0 wisselen (dan raak je 8 
 
 ## Opdracht 2
 
-**a.**
+**a.** (T1)
 
 | ronde | kleinste (op plek) | wissel | rij na de ronde |
 | --- | --- | --- | --- |
@@ -42,11 +44,11 @@ Veelgemaakte fouten: in ronde 2 de kleinste naar plek 0 wisselen (dan raak je 8 
 
 Vier wissels.
 
-**b.** Vier rondes en nul wissels. Het algoritme merkt niet dat de rij al klaar was: het zoekt in elke ronde toch de kleinste, en bekijkt daarvoor alle kaarten van het ongesorteerde deel.
+**b.** (T2) Vier rondes en nul wissels. Het algoritme merkt niet dat de rij al klaar was: het zoekt in elke ronde toch de kleinste, en bekijkt daarvoor alle kaarten van het ongesorteerde deel.
 
 ## Opdracht 3
 
-**a.**
+**a.** (T1)
 
 | i | `lijst[i]` | `lijst[plek_kleinste]` | kleiner? | `plek_kleinste` |
 | --- | --- | --- | --- | --- |
@@ -57,11 +59,13 @@ Vier wissels.
 
 De functie geeft **3** terug: de 9. De 30 op plek 0 doet niet mee, want het deel begint bij `start` = 1.
 
-**b.** Met `>` vindt `plek_van_kleinste` de plek van de grootste. `sorteer` zet dan elke ronde de grootste vooraan: de lijst wordt `[7, 6, 4, 3, 1]`, van groot naar klein. (De naam van de functie klopt dan niet meer.)
+**b.** (T2) Met `>` vindt `plek_van_kleinste` de plek van de grootste. `sorteer` zet dan elke ronde de grootste vooraan: de lijst wordt `[7, 6, 4, 3, 1]`, van groot naar klein. (De naam van de functie klopt dan niet meer.)
 
-**c.** Na n − 1 rondes liggen de eerste n − 1 plekken goed. De laatste kaart is dan vanzelf de grootste. Met `len(lijst)` gaat het niet mis: in de laatste ronde is `range(start + 1, len(lijst))` leeg, `plek_van_kleinste` geeft `start` terug en de kaart wordt met zichzelf gewisseld. Dat is één ronde werk voor niets.
+**c.** (I) Na n − 1 rondes liggen de eerste n − 1 plekken goed. De laatste kaart is dan vanzelf de grootste. Met `len(lijst)` gaat het niet mis: in de laatste ronde is `range(start + 1, len(lijst))` leeg, `plek_van_kleinste` geeft `start` terug en de kaart wordt met zichzelf gewisseld. Dat is één ronde werk voor niets.
 
 ## Opdracht 4
+
+(T2)
 
 | soort | lijst vooraf | verwacht na `sorteer` | gekregen |
 | --- | --- | --- | --- |
@@ -78,32 +82,32 @@ Veelgemaakte fout: `print(sorteer(getallen))`. Dat print `None`, want `sorteer` 
 
 ## Opdracht 5
 
-**a.** Nee. Eén keer lineair zoeken kost hoogstens 28 vergelijkingen; sorteren kost meer, want de eerste ronde bekijkt alle 28 namen al (27 vergelijkingen).
+**a.** (T1) Nee. Eén keer lineair zoeken kost hoogstens 28 vergelijkingen; sorteren kost meer, want de eerste ronde bekijkt alle 28 namen al (27 vergelijkingen).
 
-**b.** Ja. De app zoekt heel vaak in dezelfde lijst. Eén keer sorteren, daarna elke zoekvraag binair: ongeveer 18 vergelijkingen in plaats van tot 200 000.
+**b.** (T1) Ja. De app zoekt heel vaak in dezelfde lijst. Eén keer sorteren, daarna elke zoekvraag binair: ongeveer 18 vergelijkingen in plaats van tot 200 000.
 
-**c.** Ja, maar om een andere reden: de volgorde is hier zelf het doel. Je wilt de scores gesorteerd laten zien.
+**c.** (T2) Ja, maar om een andere reden: de volgorde is hier zelf het doel. Je wilt de scores gesorteerd laten zien.
 
-**d.** Nee. Voor optellen maakt de volgorde niets uit.
+**d.** (T2) Nee. Voor optellen maakt de volgorde niets uit.
 
 Bij b: 200 000 halveren tot 1 gaat 18 keer (2¹⁷ = 131 072 is kleiner dan 200 000, 2¹⁸ = 262 144 groter). Een antwoord als "een stuk of twintig" is goed.
 
 ## Opdracht 6
 
-**a.** Het linkerdeel is gesorteerd, en elke kaart links is kleiner dan of gelijk aan elke kaart rechts. Daarom hoeft een kaart in het linkerdeel nooit meer te verhuizen.
+**a.** (T2) Het linkerdeel is gesorteerd, en elke kaart links is kleiner dan of gelijk aan elke kaart rechts. Daarom hoeft een kaart in het linkerdeel nooit meer te verhuizen.
 
-**b.** Elke ronde doet hoogstens één wissel, en er zijn n − 1 rondes.
+**b.** (I) Elke ronde doet hoogstens één wissel, en er zijn n − 1 rondes.
 
-**c.** Bijvoorbeeld 4, 12, 18, 29, 37, 50, 85, 61: alleen 85 en 61 staan verkeerd. Ja: in ronde 1 tot en met 6 ligt de kleinste al vooraan, er wordt niet gewisseld. In ronde 7 wisselen 85 en 61. Het algoritme bekijkt wel in elke ronde alle kaarten rechts.
+**c.** (I) Bijvoorbeeld 4, 12, 18, 29, 37, 50, 85, 61: alleen 85 en 61 staan verkeerd. Ja: in ronde 1 tot en met 6 ligt de kleinste al vooraan, er wordt niet gewisseld. In ronde 7 wisselen 85 en 61. Het algoritme bekijkt wel in elke ronde alle kaarten rechts.
 
 ## Opdracht 7
 
-**a.** `["Daan", "Noor", "Sam", "Yara"]`. Python kan teksten vergelijken met `<`: op alfabet, teken voor teken. Let op: hoofdletters komen voor kleine letters, dus `"yara"` zou achter `"Yara"` en ook achter `"Sam"` komen.
+**a.** (T2) `["Daan", "Noor", "Sam", "Yara"]`. Python kan teksten vergelijken met `<`: in alfabetische volgorde, teken voor teken. Let op: hoofdletters komen voor kleine letters, dus `"yara"` zou achter `"Yara"` en ook achter `"Sam"` komen.
 
-**b.** In `plek_van_kleinste`, regel 4: `<` wordt `>` (zie opdracht 3b). Netter is het ook om de naam aan te passen (`plek_van_grootste`).
+**b.** (T2) In `plek_van_kleinste`, regel 4: `<` wordt `>` (zie opdracht 3b). Netter is het ook om de naam aan te passen (`plek_van_grootste`).
 
 ## Exit-ticket
 
-1. Na ronde 1: `1 4 6 7 3` (de kleinste is 1 op plek 2, wissel met plek 0). Na ronde 2: `1 3 6 7 4` (de kleinste van de rest is 3 op plek 4, wissel met plek 1). Veelgemaakte fouten: `1 6 4 7 3` na ronde 1 (opschuiven in plaats van wisselen) en `1 3 4 6 7` na ronde 2 (in het hoofd doorgesorteerd).
-2. Daarna kan de app binair zoeken: zo'n 20 vergelijkingen per zoekvraag in plaats van tot een miljoen. Het sorteren gebeurt maar één keer, het zoeken heel vaak.
-3. Eigen antwoord.
+1. (T1) Doel 2. Na ronde 1: `1 4 6 7 3` (de kleinste is 1 op plek 2, wissel met plek 0). Na ronde 2: `1 3 6 7 4` (de kleinste van de rest is 3 op plek 4, wissel met plek 1). Veelgemaakte fouten: `1 6 4 7 3` na ronde 1 (opschuiven in plaats van wisselen) en `1 3 4 6 7` na ronde 2 (in het hoofd doorgesorteerd).
+2. (T2) Doel 1. Daarna kan de app binair zoeken: zo'n 20 vergelijkingen per zoekvraag in plaats van tot een miljoen. Het sorteren gebeurt maar één keer, het zoeken heel vaak. Veelgemaakte antwoorden: "sorteren is sneller dan zoeken" (ronde 1 kost al evenveel als één keer lineair zoeken) en "dan staat de lijst netjes", zonder binair zoeken te noemen.
+3. Eigen antwoord, geen label.

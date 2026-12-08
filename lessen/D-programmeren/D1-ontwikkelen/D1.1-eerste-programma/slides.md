@@ -15,7 +15,7 @@ Opdrachten in volgorde
 <!--
 Les D1.1. Vorige les: van probleem naar stappenplan (S.2). Volgende les: variabelen (D1.2).
 Klaarleggen: wisbordjes en stiften, werkblad D1.1 (één per leerling), briefjes voor het exit-ticket.
-Computers blijven dicht tot slide 15. Controleer vooraf of de editor met Python op de leerlingcomputers start.
+Computers blijven dicht tot slide 16. Controleer vooraf of de editor met Python op de leerlingcomputers start.
 -->
 
 ---
@@ -27,10 +27,32 @@ clicks: 1
 <Keuze :opties="['Hij snapt wat je bedoelt', 'Hij doet precies wat er staat', 'Hij slaat de foute stap over', 'Hij vraagt het aan jou']" :goed="1" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit S.2, de robot op het rooster.
+VOORKENNIS (0:00 tot 0:02). Ophalen uit S.2, de robot op het rooster.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Wie A kiest, denkt dat een robot meedenkt zoals een mens. Vraag: "Wat deed de robot vorige les met het foute stappenplan van Sam? Zei hij er iets van?"
 Brug: "Vandaag is de robot een echte computer. Jullie schrijven het stappenplan."
+Tweede vraag mondeling, uit S.1: "Hoe loste de computer de puzzel met de wolf, de geit en de kool op?" (hij probeerde volgens vaste stappen alles, zonder de puzzel te begrijpen). Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
+-->
+
+---
+
+# Zo bouwen we aan programmeren
+
+- Eerst: opdrachten in volgorde (vandaag)
+- Dan: onthouden, invoer en rekenen
+- Dan: kiezen en herhalen
+- Daarna: functies, lijsten en een eigen programma
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Elke les bouwt voort op de vorige.
+
+</div>
+
+<!--
+OVERZICHT (0:02 tot 0:03). De voorstructurering: wat deze reeks lessen oplevert en hoe ze samenhangen.
+Ik lees de vier regels voor en zeg: "Vandaag is stap één. Elke les bouwt op de vorige, dus wat je nu leert, gebruik je elke les daarna."
+Ik laat het kort: niemand hoeft dit te onthouden.
 -->
 
 ---
@@ -57,8 +79,8 @@ Wisbordjes omhoog met de volgorde. Goed is B D E A C.
 
 <!--
 ONTDEKKEN (0:06 tot 0:10). Bedien deze slide in het venster dat de klas ziet.
-Ronde 1: ik klik de volgorde aan die de meeste bordjes laten zien (B D E A C). Voor ik op "Voer uit" klik: "Wat staat er straks op de eerste regel van het scherm? Schrijf het precies op." Dan uitvoeren.
-Vraag: "Wat staat er wel in de code en niet op het scherm?" (print, haakjes, aanhalingstekens)
+Ronde 1: ik klik de volgorde aan die de meeste bordjes laten zien (B D E A C). Voor ik op "Voer uit" klik, voorspelt de klas: "Wat staat er straks op de eerste regel van het scherm? Schrijf het precies op." Ik zeg waar ze op moet letten: wat er in de code staat en niet op het scherm komt. Dan uitvoeren.
+Vraag: "Wat staat er wel in de code en niet op het scherm?" (print, haakjes, aanhalingstekens) Een leerling verklaart het verschil.
 Ronde 2 (Opnieuw): ik klik een foute volgorde aan, bijvoorbeeld C A E D B. "Geeft de computer een foutmelding?" Uitvoeren: nee, hij zet de mop gewoon door elkaar neer.
 Vraag: "Waarom verbetert de computer de volgorde niet?" Een leerling zegt het in eigen woorden.
 -->
@@ -83,14 +105,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Voorspellen wat een programma laat zien
-- Zelf een programma schrijven en uitvoeren
-- Een foutmelding lezen en de fout herstellen
+- Voorspellen: de uitvoer letterlijk opschrijven
+- Schrijven: typen, bewaren en uitvoeren
+- Aanwijzen: regel en fout, dan herstellen
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). De doelen komen na de stroken: de leerlingen hebben het idee dan al zelf gevonden.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: elke app, elk spel en elke website is een programma. Alles wat we dit jaar bouwen, begint met opdrachten in de goede volgorde.
 -->
 
@@ -118,7 +141,7 @@ UITLEG stap 1 en VOORDOEN (0:12 tot 0:16). Eén nieuw idee: de computer voert re
 Ik speel de computer en denk hardop. Voor elke klik: "Wat komt er nu bij op het scherm?"
 Klik 1: "Ik ben de computer. Ik begin altijd bovenaan, bij regel 1. Er staat print. Dat betekent: zet iets op het scherm. Wat? Alles tussen de aanhalingstekens. De aanhalingstekens zelf laat ik weg: die vertellen mij alleen waar de tekst begint en waar hij ophoudt."
 Klik 2: "Regel 1 is klaar. Ik kijk niet vooruit en niet terug, ik ga één regel omlaag. Weer print. Ik begin op een nieuwe regel op het scherm."
-Klik 3: "Eén omlaag. Zelfde werk. Daarna is er geen regel meer, dus ik stop."
+Klik 3: "Eén omlaag. Hetzelfde werk. Daarna is er geen regel meer, dus ik stop."
 Nieuwe woorden, pas nu: programma, opdracht, uitvoeren, uitvoer. Tekst tussen aanhalingstekens heet in Python een string; ik zeg vandaag gewoon tekst.
 -->
 
@@ -138,9 +161,9 @@ print("Hoi")
 <!--
 CONTROLE 1 (0:16 tot 0:18). Wisbordjes, tegelijk omhoog. Goed: B.
 A: de leerling denkt dat de computer er iets logisch van maakt. Terug naar de stroken: de foute volgorde gaf ook geen foutmelding.
-C: de leerling denkt dat de aanhalingstekens bij de tekst horen. Terug naar slide 7, klik 1.
+C: de leerling denkt dat de aanhalingstekens bij de tekst horen. Terug naar slide 8, klik 1.
 D: de leerling weet nog niet dat elke print op een nieuwe regel begint.
-Minder dan 80% goed: nog één voorbeeld op het bord (print("A") en print("B")), dan verder.
+Heeft minder dan 80% het goed, laat dan nog één voorbeeld op het bord zien (print("A") en print("B")) voordat ik verder ga.
 -->
 
 ---
@@ -164,9 +187,9 @@ const stappen2 = [
 
 <!--
 UITLEG stap 2 (0:18 tot 0:20). Eén nieuw idee: print kan meer stukken tekst tegelijk krijgen, met een komma ertussen.
-Eerst voorspellen: "Regel 1 heeft een komma. Wat denk je dat er op het scherm komt?" Dan klikken.
+Eerst voorspellen: "Regel 1 heeft een komma. Wat denk je dat er op het scherm komt?" Ik zeg waar de klas op let: de spatie tussen de stukken en de nieuwe regel bij elke print. Dan klikken, en een leerling verklaart waarom "Ik ben" en "Sam" nu onder elkaar staan.
 Klik 1: "Ik zie twee stukken tekst, met een komma ertussen. Ik zet ze achter elkaar op dezelfde regel. Tussen de stukken zet ik zelf een spatie. De komma zelf laat ik niet zien: die staat buiten de aanhalingstekens."
-Klik 2 en 3: het verschil met twee losse prints. "Zelfde woorden, maar nu op twee regels."
+Klik 2 en 3: het verschil met twee losse prints. "Dezelfde woorden, maar nu op twee regels."
 Wat er niet bij komt: getallen en rekenen in print (D1.2 en D1.4).
 -->
 
@@ -271,7 +294,7 @@ CONTROLE 3 (0:26 tot 0:28). Schrijf op je wisbordje: het regelnummer en het teke
 Goed: regel 3, een haakje sluiten.
 Wie regel 4 schrijft, kijkt naar de code en niet naar de melding: wijs "line 3" aan.
 Wie "aanhalingsteken" schrijft, leest de laatste regel niet: "( was never closed" gaat over een haakje.
-Minder dan 80% goed: terug naar de vorige slide en de drie stappen nog eens hardop.
+Heeft minder dan 80% het goed, ga dan terug naar de vorige slide en lees de drie stappen nog eens hardop.
 Let op bij Python 3.9 en ouder: daar meldt Python deze fout pas een regel later (line 4, "invalid syntax"). Vandaar: "in die regel of vlak daarvoor."
 -->
 
@@ -320,24 +343,32 @@ Ik doe (1 min): ik laat op het grote scherm de vier stappen zien in de editor va
 Wij doen (2 min): iedereen typt opdracht 2a over en voert uit. Wie uitvoer ziet, steekt een duim op. Ik wacht tot ik bijna alle duimen zie; wie klaar is, helpt de buur.
 Jij doet (2 min): opdracht 2b. Haal zelf een aanhalingsteken weg, voer uit, lees de melding, herstel.
 CONTROLE 5, wisbordje: "Welk regelnummer stond in jouw foutmelding?" (2)
-Minder dan 80% heeft een werkend programma: ik doe 2a nog één keer voor en zet tweetallen achter één computer.
+Heeft minder dan 80% een werkend programma, dan doe ik 2a nog één keer voor en zet ik tweetallen achter één computer (bestuurder typt, navigator let op fouten).
 -->
 
 ---
 
 # Nu jij: werk verder op het werkblad
 
-- Havo: opdracht 3a, 3b, 4a, 4b
-- Vwo: opdracht 3c, 4 en 5
-- Klaar? Opdracht 6
+- Havo: 3a, 3b, 4a, 4b
+- Vwo: 3c, 4 en 5
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Lastig? Begin met 2c. Klaar? Opdracht 6.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 3 en 5 goed gingen.
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 3 en 5 goed gingen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 6).
 Eerst voorspellen op papier, dan pas typen en uitvoeren.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden of nog geen werkend programma hadden.
-Bij een foutmelding help ik niet meteen. Ik vraag: "Welk regelnummer staat er? Wat zegt de laatste regel?"
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden of nog geen werkend programma hadden. Wie bij controle 3 of 5 onder de balk zat, werkt eerst met mij aan opdracht 2c.
+Bij een foutmelding help ik niet meteen. Ik vraag: "Welk regelnummer staat er? Wat zegt de laatste regel?" Over de aanpak vraag ik: "Hoe weet je dat je voorspelling klopt, voordat je typt?"
 Opdracht 5 (eigen programma) is voor havo huiswerk, vwo begint eraan in de les.
 -->
 
@@ -369,7 +400,7 @@ print("Sam")
 <!--
 EXIT-TICKET (0:45 tot 0:49). Computers dicht. Op een briefje, naam erop, inleveren bij de deur.
 1: Tot morgen en daaronder Sam (doel 1). 2: in regel 4 het ontbrekende aanhalingsteken zoeken en erbij zetten (doel 3). 3: bijvoorbeeld print("Ik ben Noor") of print("Ik ben", "Noor") (doel 2).
-Ik sorteer de briefjes na de les op vraag 1: dat bepaalt de ophaalvraag van D1.2.
+Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 1 goed, dan loop ik bij de ophaalvraag van D1.2 de vier antwoorden één voor één langs.
 -->
 
 ---

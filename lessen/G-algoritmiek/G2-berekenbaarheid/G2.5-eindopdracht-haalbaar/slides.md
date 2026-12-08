@@ -33,6 +33,7 @@ Goed is B: het is bewezen, voor elke computer, hoe snel of groot ook.
 Wie A kiest, denkt dat het een kwestie van geheugen is. Wie C kiest, verwart onmogelijk met te traag: dat verschil is het onderwerp van vandaag. Wie D kiest, weet niet dat het bewezen is (Turing, 1936).
 Is de klas het bewijs kwijt, hier één zin uit G2.3: "Stel dat `stopt` bestaat. Dan bouw je `dwars`, dat `stopt` op zichzelf laat kijken en het tegenovergestelde doet. Dat geeft een tegenspraak."
 Brug: "Je hebt drie dingen geleerd waar 'kan dat?' over gaat. Vandaag zet je ze op een rij."
+Tweede vraag mondeling, uit G1.4 (een eerdere unit): "Een rugzak met 20 voorwerpen: hoeveel rugzakken zijn er om te proberen?" Goed: 2 tot de 20, ongeveer een miljoen. Dat heb ik straks nodig bij casus 2. Naamstokje, minstens drie seconden wachten, een tweede leerling herhaalt het in eigen woorden.
 -->
 
 ---
@@ -52,6 +53,7 @@ Klik 3: stopt elk programma: C. Geen kwestie van tijd.
 Klik 4: twee gelijke scores in 100 000, alle paren: A, verrassend. Ongeveer 5 × 10⁹ paren: vijf seconden. Alle paren vergelijken klinkt veel, maar het groeit maar kwadratisch.
 Klik 5: de beste rugzak met 60 voorwerpen: B. 2⁶⁰ rugzakken: ongeveer 36 jaar.
 Vraag bij klik 5: "Wat is het verschil tussen B en C?" De klas moet zeggen: bij B kan het in principe wel, bij C kan het nooit.
+Zeg waarop de klas let: hoeveel stappen het is en hoe snel de computer is. De leerling die het verschil tussen B en C zegt, verklaart het.
 Dit is de ontdekking: dezelfde vraag, drie verschillende antwoorden. Eén woord ("moeilijk") dekt twee heel verschillende dingen.
 -->
 
@@ -75,15 +77,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een probleem indelen en één reden geven
-- Met je meetkaart uitrekenen of het haalbaar is
-- Een eerlijk advies schrijven
+- Indelen: een probleem met één reden
+- Uitrekenen: of het haalbaar is
+- Schrijven: een eerlijk advies
 
 </Stagger>
 
 <!--
 DOELEN (0:09 tot 0:10). De doelen komen na de ontdekking: de leerlingen hebben de drie soorten dan zelf gezien.
 Waarom dit ertoe doet: wie een probleem krijgt, moet kunnen zeggen of een computer het kan, of het te lang duurt, en wat te doen. Dat is wat een ontwikkelaar of onderzoeker doet voor hij begint.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Doel 1 controleer ik bij controle 1, doel 2 bij controle 2, doel 3 bij controle 3 en in het exit-ticket.
 -->
 
@@ -159,8 +162,15 @@ Minder dan 80% goed: slide 6 klik 4 nog een keer, en vraag: "Wat moet Daan nog w
 2. Sam: wat kost het?
 3. Noor: kan het?
 
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Eerste twee minuten: geen hulp. Vast? Hulpkaart, buur, ik. Klaar? Inleverlijst.
+
+</div>
+
 <!--
 OPZET (0:17 tot 0:19). Alleen starten als controle 1, 2 en 3 goed gingen.
+Ik zeg de zes punten: wat (de drie casussen, per route), hoe (alleen, je eigen advies, de eerste twee minuten zonder hulp), hoe lang (de timer, 25 minuten), hulp (hulpkaart, buur, ik), het werk (je levert het in en het telt mee voor het cijfer) en klaar (de inleverlijst nalopen).
 Elke leerling schrijft zijn eigen advies; de meetkaart van het practicum is je gereedschap.
 Yara wil in 100 000 scores twee gelijke vinden (haalbaar). Sam wil elke ochtend de beste route langs 20 adressen (spoor A) of de beste lading van 50 pakketten (spoor B): dat reken je met je meetkaart. Noor wil een app die van elk programma zegt of het ooit stopt.
 Spoor A is de rondreis, spoor B het rugzakprobleem: hetzelfde spoor als in het practicum.
@@ -195,7 +205,7 @@ EINDOPDRACHT (0:20 tot 0:45). Zet de klok op 25 minuten, klik op start.
 Planning op het werkblad: 0:20 casus 1 (4 minuten), 0:24 casus 2 (10 minuten), 0:30 tot 0:34 mijlpaal 4 (bij casus 2), 0:34 casus 3 (7 minuten), 0:41 nalopen met de inleverlijst, 0:44 inleveren.
 Mijlpaal 4: het advies heeft cijfers. Ik teken af bij casus 2, met één regelvraag aan elke leerling. Mijlpaal 5: ingeleverd, om 0:44.
 Tijdbewaking: 0:24 "Wie is aan casus 2 begonnen?" 0:30 "Staat er in casus 2 een getal met een eenheid?" 0:36 "Noor: wat kan er wél?" 0:41 "Inleverlijst. Staat bij elke casus een zin over wat je niet zeker weet?"
-Ik loop eerst langs leerlingen zonder meetkaart (reservekaart uit de antwoorden) en langs de leerlingen die bij controle 2 twijfelden.
+Ik loop eerst langs leerlingen zonder meetkaart (reservekaart uit de antwoorden) en langs de leerlingen die bij controle 2 twijfelden. Wie bij controle 1 of 2 fout had, werkt de eerste minuten met mij aan casus 1. Bij het rondlopen vraag ik "Hoe controleer je dat?" of "Hoe kom je aan dit getal?".
 -->
 
 ---
@@ -208,7 +218,7 @@ Ik loop eerst langs leerlingen zonder meetkaart (reservekaart uit de antwoorden)
 
 <!--
 AFSLUITING (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur, na het advies. Vraag 1 (dicteer de volle vraag: "Een app moet van elk programma zeggen of het stopt. Haalbaar, te traag of onmogelijk?") gaat over doel 1 (onmogelijk). De volle vraag voor 2: "Bij n = 30 duurt het 3 uur en elke stap erbij is twee keer zoveel. Hoe lang bij n = 33?". Vraag 2 over doel 2 (3 × 2 × 2 × 2 = 24 uur: drie stappen, factor 8). Vraag 3 over doel 3: een slotzin die zegt wat je niet zeker weet.
-Neem de adviezen in. Neem de meetkaarten ook in: ze horen bij het cijfer.
+Na de les noteer ik per vraag het percentage goed en fout. Neem de adviezen in. Neem de meetkaarten ook in: ze horen bij het cijfer.
 -->
 
 ---

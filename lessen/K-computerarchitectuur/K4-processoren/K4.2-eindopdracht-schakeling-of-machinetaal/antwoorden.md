@@ -163,7 +163,7 @@ De regels staan op het werkblad en gelden voor de hele opdracht.
 
 ## Antwoorden op opdracht 1, de controlevragen en het exit-ticket
 
-**Opdracht 1.** a. In verantwoording 1 kun je alleen controleren dat de leerling zegt dat het werkt; je kunt niets nagaan (geen getallen, geen keuze). b. In verantwoording 2 kun je poorten tellen (5 en 4), de diepte nagaan, en zien wat de keuze is en waarom (minder poorten, minder energie). c. Verantwoording 2 krijgt het hogere cijfer: ze heeft getallen, een keuze en een reden.
+**Opdracht 1.** a. (T1) In verantwoording 1 kun je alleen controleren dat de leerling zegt dat het werkt; je kunt niets nagaan (geen getallen, geen keuze). b. (T1) In verantwoording 2 kun je poorten tellen (5 en 4), de diepte nagaan, en zien wat de keuze is en waarom (minder poorten, minder energie). c. (I) Verantwoording 2 krijgt het hogere cijfer: ze heeft getallen, een keuze en een reden.
 
 | Moment | Goed antwoord |
 | --- | --- |
@@ -173,7 +173,12 @@ De regels staan op het werkblad en gelden voor de hele opdracht.
 | Controle 3 (slide 12) | D: 0, 1, 5, 20 (uitkomsten 0, 5, 25, 100) |
 | Controle 4 (slide 13) | een opdracht met een eerste test en een vooraf uitgerekende uitkomst, bijvoorbeeld A1: ingangen 1, 0, 1 geeft 1; B1: 2, 3, 4 geeft 25 |
 
-Exit-ticket: 1. een gekozen opdracht met reden (bijvoorbeeld "A1, omdat ik van poorten hou" is zwak; "B1, omdat ik tijdelijke cellen wil oefenen" is goed). 2. een test met uitkomst die niet uit het ontwerp komt. 3. een datum en een aantal uren (havo ongeveer 2 uur, vwo ongeveer 3 uur).
+Exit-ticket:
+
+1. (T2) Doel 2. Een gekozen opdracht met reden (bijvoorbeeld "A1, omdat ik van poorten hou" is zwak; "B1, omdat ik tijdelijke cellen wil oefenen" is goed). Veelgemaakt: alleen een opdracht noemen zonder reden, of een opdracht kiezen die niet bij de route past.
+2. (T2) Doel 3. Een test met uitkomst die niet uit het ontwerp komt. Veelgemaakt: een invoer zonder verwachte uitkomst, of een uitkomst die uit het programma is overgenomen.
+3. (R) Doel 2. Een datum en een aantal uren (havo ongeveer 2 uur, vwo ongeveer 3 uur). Veelgemaakt: alleen de datum, of een aantal uren dat niet bij de route past.
+4. Eigen antwoord, geen label.
 
 ## Veelgemaakte fouten
 

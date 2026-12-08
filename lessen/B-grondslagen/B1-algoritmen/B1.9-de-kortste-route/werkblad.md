@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Een **graaf** bestaat uit **knopen** (de plaatsen), **kanten** (de wegen ertussen) en **gewichten** (het getal bij een kant: minuten, meters, euro's). Twee knopen met een kant ertussen zijn **buren**.
 
 Zo werkt het algoritme van Dijkstra. Je houdt per knoop de **afstand** bij (de lengte van de kortste route vanaf het begin die je tot nu toe kent) en via welke knoop je daar komt (**via**).
@@ -78,8 +80,8 @@ Een kaart bestaat uit n ruiten achter elkaar. In elke ruit kun je bovenlangs of 
 
 Open het bestand `kortste_route.py`. Het is het algoritme van de les, met de eerste kaart van de les (van A naar F) als dictionary: bij elke knoop staan zijn buren met het gewicht. Hoe je een graaf in een programma opslaat, leer je later (B2.4). Nu hoef je het alleen te lezen en uit te voeren.
 
-**a.** Voorspel de uitvoer. Draai het programma en controleer.
+**a.** (traceren) Voorspel de uitvoer. Draai het programma en controleer.
 
-**b.** Voeg een kant toe tussen A en F met gewicht 10, in beide richtingen. Verandert de kortste route?
+**b.** (schrijven) Voeg een kant toe tussen A en F met gewicht 10, in beide richtingen. Verandert de kortste route?
 
-**c.** Maak de graaf van opdracht 2 en bepaal de route van A naar F.
+**c.** (schrijven) Maak de graaf van opdracht 2 en bepaal de route van A naar F.

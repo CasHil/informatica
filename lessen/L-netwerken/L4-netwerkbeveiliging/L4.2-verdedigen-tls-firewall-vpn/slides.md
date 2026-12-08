@@ -30,8 +30,9 @@ clicks: 1
 VOORKENNIS (0:00 tot 0:03). CONTROLE 1. Ophalen uit L4.1: een tussenstation kan lezen, veranderen en tegenhouden.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Wie A kiest, denkt aan lezen. Wie C kiest, denkt aan tegenhouden: het bericht komt wel aan, maar anders.
-Als veel briefjes van L4.1 vraag 1 fout hadden: één minuut BriefReis (slide 4 van L4.1) laten zien voor ik verder ga.
+Als veel briefjes van L4.1 vraag 1 fout hadden: één minuut BriefReis (slide 5 van L4.1) laten zien voor ik verder ga.
 Vervolgvraag: "Welke aanval raakt de beschikbaarheid? En welke maatregel zou je daar bedenken?" Overgang: "Vandaag drie maatregelen."
+Ophaalvraag uit een eerdere unit, mondeling (L2.1): "Hoeveel adressen heeft een netwerk met /24?" 256. Ik wacht minstens drie seconden, kies een leerling met een naamstokje en laat een tweede leerling het antwoord in eigen woorden herhalen. Wie 24 zegt, leest /24 als een aantal: ik zeg in één zin dat n het aantal vaste bits is. Opdracht 2e heeft dit nodig.
 -->
 
 ---
@@ -93,14 +94,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een firewall laten beslissen met regels
-- Zeggen wat het slotje van TLS belooft
-- Bij een aanval een maatregel kiezen
+- Beslissen: firewallregels toepassen op pakketjes
+- Uitleggen: drie beloften van het slotje
+- Kiezen: maatregel bij aanval, met grens
 
 </Stagger>
 
 <!--
 DOELEN (0:10 tot 0:11). Na het spel, omdat de klas de portier zelf was.
+Per doel een werkwoord en hoe je het laat zien: beslissen (controle 2, opdracht 2a, exit-ticket vraag 1), uitleggen (controle 3, exit-ticket vraag 2), kiezen en een VPN uitleggen (controle 4 en 5, exit-ticket vraag 3).
 Waarom dit ertoe doet: elke aanval uit L4.1 heeft maatregelen, en elke maatregel heeft een grens. In L4.3 adviseer je zelf.
 -->
 
@@ -113,7 +115,7 @@ clicks: 8
 <FirewallSpoor />
 
 <!--
-UITLEG stap 1 (0:11 tot 0:15). Eén nieuw idee: de volgorde. Voorspel bij elk pakketje eerst "toelaten of blokkeren, welke regel?" en klik dan.
+UITLEG stap 1 (0:11 tot 0:15). Eén nieuw idee: de volgorde. Voorspel bij elk pakketje eerst "toelaten of blokkeren, welke regel?" en klik dan. Ik zeg waarop de klas let: de eerste regel van boven die past. Een leerling verklaart waarom pakketje 4 bij regel 3 uitkomt.
 Pakketje 3: regel 1 past niet (poort 22), regel 2 past: toelaten. Pakketje 4: poort 80 past bij geen van de eerste twee, regel 3 (alles blokkeren) wint. Zonder regel 3 weet de firewall niet wat hij moet doen: daarom staat onderaan "al het andere blokkeren".
 Noem dat dit de veiligste keuze is: alleen toelaten wat je nodig hebt.
 Wat hier nog niet bij komt: de inhoud van het pakketje. Een firewall leest hier alleen de koppen internet en transport.
@@ -149,7 +151,7 @@ clicks: 4
 <SlotBeeld />
 
 <!--
-UITLEG stap 2 (0:17 tot 0:21). Eén nieuw idee: het slotje (TLS) is drie beloften, met een grens. Eerst voorspellen: "Wat betekent het slotje?"
+UITLEG stap 2 (0:17 tot 0:21). Eén nieuw idee: het slotje (TLS) is drie beloften, met een grens. Eerst voorspellen: "Wat betekent het slotje?" Ik zeg waarop de klas let: welke belofte hoort bij welke aanval uit L4.1. Na klik 4 verklaart een leerling wat het slotje van een nepsite wel en niet zegt.
 Klik 1: versleuteld. Dat kennen jullie uit E2.2 (HTTPS). Tegen lezen (L4.1).
 Klik 2: onveranderd. TLS voegt een controlegetal toe, net als de hash uit E2.3. Pakketje veranderd? Dan klopt het getal niet. Tegen veranderen.
 Klik 3: de naam klopt. Denk aan L2.2: een naam wordt via DNS een adres. Het certificaat hoort bij de naam, niet bij het adres. Wordt je naar een ander adres gestuurd, dan moet dat adres toch een certificaat op de naam laten zien. De server laat een certificaat zien: een bewijs dat een sleutel bij deze naam hoort, ondertekend door een instantie die jouw browser vertrouwt. Een tussenman kan zichzelf bank noemen, maar krijgt geen certificaat op de naam van de bank. Tegen vervalsen.
@@ -181,7 +183,7 @@ clicks: 2
 <Tunnel />
 
 <!--
-UITLEG stap 3 (0:23 tot 0:27). Eén nieuw idee: de tunnel. Eerst voorspellen: "Wie ziet nu welke sites ik bezoek?" Klik 1: met VPN.
+UITLEG stap 3 (0:23 tot 0:27). Eén nieuw idee: de tunnel. Eerst voorspellen: "Wie ziet nu welke sites ik bezoek?" Ik zeg waarop de klas let: wie kan het verkeer nog lezen? Klik 1: met VPN. Na klik 2 verklaart een leerling waarom een VPN je niet anoniem maakt.
 Een VPN (virtual private network) maakt een versleutelde verbinding van jouw apparaat naar een server van de VPN-aanbieder. Alles wat je daarna verstuurt, gaat door die tunnel. Café-wifi en provider zien alleen onleesbaar verkeer naar die ene server.
 Klik 2: het vertrouwen is verschoven. De VPN-aanbieder ziet nu wat de wifi eerst zag. Een VPN maakt je dus niet anoniem; je kiest wie je vertrouwt.
 Andere kant: bedrijven en scholen gebruiken een VPN om thuis op het interne netwerk te komen. Dezelfde tunnel, andere reden.
@@ -266,15 +268,17 @@ Minder dan 80% goed: 1d samen doen; het zelfstandig werken wordt korter.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Iedereen: opdracht 2a tot en met d, en 3
-- Klaar? Opdracht 2e
-- Computer? Opdracht 5 (extra)
+- Wat: opdracht 2a-d en 3
+- Hoe: alleen; eerste twee minuten geen hulp
+- Hulp: hulpkaart, dan buur, dan ik
+- Klaar? 2e, of 5 met computer
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 4 en 5 goed gingen. Anders eerst 1d samen.
-Ik loop rond en begin bij de leerlingen die bij de wisbordjes twijfelden.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 en 5 goed gingen. Anders doe ik eerst 1d samen met de klas.
+Ik zeg de zes punten: wat (opdracht 2a tot en met 2d en 3), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer van tien minuten), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (2e, of 5 met een computer).
+Ik loop rond en begin bij de leerlingen die bij de wisbordjes twijfelden. Wie onder de balk zat, werkt eerst met mij aan 1d. Ik vraag bij opdracht 2 "Hoe controleer je dat?" en bij opdracht 3 "Wat is je volgende stap?".
 Huiswerk: havo opdracht 2e en 4 (ongeveer 6 minuten); vwo opdracht 2e, 4 en 6 (ongeveer 12 minuten). Opdracht 5 is extra en heeft een computer nodig.
 -->
 
@@ -292,7 +296,7 @@ EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 1. Doel 1: bijvoorbeeld "toelaten, Van elk, poort 443", met een laatste regel "blokkeren, elk".
 2. Doel 2: versleuteld, onveranderd, naam klopt. Bonus: en wat het niet zegt.
 3. Doel 3: wie meekijkt verschuift van wifi naar VPN-aanbieder; een VPN maakt een site niet veiliger.
-Ik sorteer de briefjes op vraag 3: in L4.3 komt elke maatregel terug in het advies.
+Na de les noteer ik per antwoord het percentage. Is bij een vraag minder dan 80% goed, dan neem ik aan het begin van L4.3 een minuut voor de vier vragen van slide 13 en dat antwoord.
 -->
 
 ---

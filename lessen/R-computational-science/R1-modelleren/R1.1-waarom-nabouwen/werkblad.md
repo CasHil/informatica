@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Het vijvermodel uit de les:
 
 ```python
@@ -48,13 +50,13 @@ Een supermarkt wil weten hoe lang de rij bij de kassa wordt. Het model: elke min
 
 ## Opdracht 4: draai het zelf (huiswerk, computer, ongeveer 15 minuten)
 
-**a.** Typ het programma bovenaan over en draai het. Klopt de uitvoer met de les?
+**a.** (schrijven) Typ het programma bovenaan over en draai het. Klopt de uitvoer met de les?
 
-**b.** Verander alleen `vangst` in 30. Wat print het programma? Voorspel eerst.
+**b.** (traceren) Verander alleen `vangst` in 30. Wat print het programma? Voorspel eerst.
 
-**c.** Zet vangst weer op 40 en verander alleen `groei` in 0.3. Is de vijver nog leeg na 8 jaar? Voorspel eerst en kijk dan naar het laatste getal.
+**c.** (traceren) Zet vangst weer op 40 en verander alleen `groei` in 0.3. Is de vijver nog leeg na 8 jaar? Voorspel eerst en kijk dan naar het laatste getal.
 
-**d.** Zet `vissen` op 100 en `vangst` op 30. Klopt dat met je antwoord bij opdracht 3a?
+**d.** (traceren) Zet `vissen` op 100 en `vangst` op 30. Klopt dat met je antwoord bij opdracht 3a?
 
 ## Opdracht 5: een grens (vwo, huiswerk, ongeveer 15 minuten)
 
@@ -65,9 +67,9 @@ Met vangst 20 groeit de vijver in het model oneindig. Dat is een aanname die nie
         vissen = 300
 ```
 
-**a.** Welke aanname maak je hiermee?
+**a.** (uitleggen) Welke aanname maak je hiermee?
 
-**b.** Draai het programma met vangst 20. Wat gebeurt er nu met het aantal vissen? Hoe zie je dat het model bijgewerkt is?
+**b.** (traceren) Draai het programma met vangst 20. Wat gebeurt er nu met het aantal vissen? Hoe zie je dat het model bijgewerkt is?
 
 **c.** Is 300 een goede grens voor een echte vijver? Wat zou je moeten weten om dat te kiezen?
 

@@ -16,13 +16,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. bij een functie met een eis testgevallen kiezen in drie soorten: gewoon, rand en ongeldig, met bij elke grens een waarde aan elke kant;
-2. een testtabel maken met de kolommen invoer, verwacht, gekregen en klopt, waarbij verwacht vooraf uit de eis komt, en zeggen welke test een fout aanwijst;
-3. een test opschrijven als `assert functie(invoer) == verwacht`, en voorspellen wat er gebeurt als de bewering waar is (niets) en als hij niet waar is (`AssertionError`).
+1. bij een functie met een eis testgevallen **kiezen** in drie soorten: gewoon, rand en ongeldig, met bij elke grens een waarde aan elke kant (toepassen). Je laat het zien door acht rijen invoer en verwacht in te vullen (controle 1 en 4, exit-ticket vraag 1, werkblad opdracht 1 en 2);
+2. een testtabel **maken** met de kolommen invoer, verwacht, gekregen en klopt, waarbij verwacht vooraf uit de eis komt, en zeggen welke test een fout aanwijst (toepassen). Je laat het zien door verwacht in te vullen voordat je uitvoert en de rij aan te wijzen die de fout vangt (controle 2, exit-ticket vraag 2, werkblad opdracht 1a en 1b);
+3. een test **opschrijven** als `assert functie(invoer) == verwacht`, en voorspellen wat er gebeurt als de bewering waar is (niets) en als hij niet waar is (`AssertionError`) (toepassen). Je laat het zien door een assert te schrijven en te zeggen wat hij doet (controle 3, exit-ticket vraag 3, werkblad opdracht 3a).
 
 Waarom dit ertoe doet: een programma dat bij jouw ene voorbeeld werkt, is nog niet goed. De denkfout uit D2.2 geeft geen melding; je vindt hem alleen als je zelf weet wat eruit moet komen. Wie zijn tests slim kiest, vindt met acht tests meer dan met tachtig willekeurige. Tests die je bewaart, voer je na elke verandering opnieuw uit (in D1.24 deden de leerlingen dat met de hand): dat is het vangnet voor de rest van D2, waar bestaande code wordt aangepast en herschreven.
 
-De doelen komen op slide 6, na de getallenlijn. Dat is een bewuste keuze: de leerlingen vinden eerst zelf dat de fout precies op de grens zit, daarna krijgt dat een naam.
+De doelen komen op slide 6, na de getallenlijn. De slide toont per doel het werkwoord en het criterium. Dat is een bewuste keuze: de leerlingen vinden eerst zelf dat de fout precies op de grens zit, daarna krijgt dat een naam.
 
 Wat al bekend is en wat nieuw is. De woorden "gewoon geval" en "randgeval" kennen de leerlingen uit het practicum (D1.23): daar was een randgeval een lege lijst of een naam die niet voorkomt, "de gekste invoer die je kunt bedenken". Nieuw in deze les: bij een eis met getallen is de rand de plek waar de uitkomst omslaat, en je test hem met een paar (aan elke kant één); ongeldige invoer is een eigen soort; de testtabel krijgt de kolommen gekregen en klopt; en een test kun je als `assert` opschrijven.
 
@@ -47,6 +47,8 @@ Vaste woorden in deze les: een **testgeval** is één invoer met de uitkomst die
 
 Tijd: 3 + 8 + 1 + 2 + 2 + 7 + 2 + 4 + 2 + 5 + 9 + 5 = 50 minuten.
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 9: 7 minuten, waarin de klas de leeftijden voor klik 2 en klik 3 zegt.
+
 Loopt de les uit: op slide 13 test ik alleen versie B en laat ik versie C weg. Scheelt dat te weinig, dan kort ik het zelfstandig werken in tot 6 minuten; opdracht 3a (havo) en opdracht 4 (vwo) worden dan huiswerk. Stap 3 (`assert`) sla ik niet over: doel 3 hangt eraan. Controle 4 en het exit-ticket sla ik nooit over.
 
 ## Voorkennis activeren
@@ -57,6 +59,7 @@ Loopt de les uit: op slide 13 test ik alleen versie B en laat ik versie C weg. S
 - Wie A of B kiest, haalt de soorten door elkaar: een syntaxfout en een uitvoeringsfout geven altijd een melding.
 - Wie D kiest, gelooft een programma dat niet klaagt.
 - Vervolgvraag, mondeling: "Hoe kom je er dan achter?" Je moet zelf weten wat eruit hoort te komen: verwacht tegenover gekregen.
+- Deze vraag blijft een uitlegvraag over soorten fouten. Daarachter stel ik een traceervraag, mondeling, uit D1.5 (een eerdere unit): ik schrijf `leeftijd = 12` en `if leeftijd < 12: print("kind")` met `else: print("volwassene")` op het bord. "Wat print dit?" Antwoord: `volwassene`, want 12 is niet kleiner dan 12. Dat heb ik straks nodig bij de rand tussen kind en volwassene. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie `kind` zegt, leest `<` als `<=` en traceert nog niet precies genoeg voor randen.
 - Brug: "Vorige les wist je al dat er een fout was. Vandaag zoek je hem voordat iemand anders hem vindt."
 
 Vooraf lees ik de exit-tickets van D2.2, vraag 3 ("Je krijgt 12, je verwachtte 15. Wat doe je eerst?"). Schreven veel leerlingen "de code doorlezen" of "het vragen", dan vraag ik na de ophaalvraag door: "En wat doe je als verwacht en gekregen verschillen?" Het antwoord: naspelen met een kleine invoer, dan inperken met een print. Dat kost hoogstens een minuut en gaat van het ontdekken af.
@@ -80,11 +83,17 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 4. Iemand noemt 5,5: verwacht voldoende, gekregen onvoldoende. Ik zet "Toon de grenzen" aan: de lijn bestaat uit vier stukken.
 5. Een leerling zegt in eigen woorden waar je fouten vindt. Daarna pas slide 5 met de zin "Fouten zitten op de rand".
 
+De klas let op welke cijfers de test vinden: de waarden midden in een stuk, of die op de grens. Daarna verklaart een leerling waar je fouten vindt.
+
 Ik zeg tot slide 5 niets over randen of grenzen. De versies B en C bewaar ik voor slide 13.
+
+**Verbinding:** op slide 9 koppel ik de testtabel aan het naspelen uit D2.2 (een test is naspelen met een verwachte uitkomst), en op slide 11 de `assert` aan het opnieuw testen met de hand uit D1.24 (van de vorige les en een eerdere unit naar deze).
 
 Tekst waar een getal hoort (iemand typt "vijf") is ook ongeldige invoer. D1.3 heeft beloofd dat de leerlingen later leren wat je daaraan doet. Dat past niet in de uitleg van deze les: de functies krijgen hier steeds een getal. Het staat in opdracht 5 van het werkblad, met `isdigit()` als gegeven methode. Vwo maakt die thuis, havo als extra. Ik noem de opdracht bij stap 1.
 
 ## Voordoen (hardop denken)
+
+Bij code loop ik de regels één voor één na en noem ik de waarden hardop. Haakt een deel van de klas af (de klas kan een rij niet meer voorzeggen), dan ga ik terug naar de vorige klik en laat ik een leerling die rij uit de eis halen voordat ik verder klik.
 
 **Slide 9, 7 minuten.** Een nieuwe functie, `tarief(leeftijd)`, met een eis in vier regels. De code staat er expres niet bij. Ik stel mezelf steeds dezelfde drie vragen:
 
@@ -103,7 +112,7 @@ Tekst waar een getal hoort (iemand typt "vijf") is ook ongeldige invoer. D1.3 he
 | 5 | "Nu pas voer ik uit. Zeven kloppen. Bij 65 verwacht ik senior en krijg ik volwassene: een fout op de rand." |
 | na 5 | "Had ik verwacht pas ingevuld na het uitvoeren, dan had ik bij 65 volwassene opgeschreven en gedacht: zal wel kloppen. En ik weet nu waar ik moet zoeken: bij de vergelijking met 65. De test is het naspelen van vorige les." |
 
-Vóór klik 2 en klik 3 zegt de klas de twee leeftijden, daarna klik ik.
+Vóór klik 2 en klik 3 zegt de klas de twee leeftijden, daarna klik ik. Vóór klik 5 voorspelt de klas welke rijen kloppen; de klas let op de rij bij 65, en een leerling verklaart waarom die fout de test vangt.
 
 **Slide 11, 4 minuten.** Drie rijen van de tabel als code, onder de functie in hetzelfde bestand. De functie is regel 1 tot en met 9; de regelnummers op de slide beginnen daarom bij 11, zodat ze kloppen met de melding.
 
@@ -116,7 +125,7 @@ Vóór klik 2 en klik 3 zegt de klas de twee leeftijden, daarna klik ik.
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten na de uitleg. Bij elk moment antwoordt iedereen tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. (De stemming op slide 3 is ook een wisbordronde, maar telt niet als controle: hij komt vóór de uitleg.)
+Vier controlemomenten na de uitleg. Bij elk moment antwoordt iedereen tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort; pas daarna gaat de klas zelfstandig werken. (De stemming op slide 3 is ook een wisbordronde, maar telt niet als controle: hij komt vóór de uitleg.)
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -130,7 +139,7 @@ Vier controlemomenten na de uitleg. Bij elk moment antwoordt iedereen tegelijk o
 - Rij 1 (gewoon): ik vul hem op het bord in, de klas zegt voor (ik doe, jullie helpen).
 - Rij 2 en de twee randgevallen bij 5,5: in tweetallen (wij doen).
 - De randen bij 10 en bij 1: alleen (jij doet).
-- Daarna controle 4 op het wisbordje, en dan pas de demo: ik test op versie B en versie C de waarden die de klas noemt. "Wiens tabel had deze fout gevangen?"
+- Daarna controle 4 op het wisbordje, en dan pas de demo: ik test op versie B en versie C de waarden die de klas noemt. "Wiens tabel had deze fout gevangen?" De klas let op welke rij van de eigen tabel de fout vangt.
 
 Wat de foute antwoorden betekenen:
 
@@ -146,16 +155,25 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 14, 9 minuten.** Alleen starten als moment 4 goed ging. Anders doe ik opdracht 2a en de eerste twee rijen van 2b klassikaal en kort ik de tijd in.
+**Slide 14, 9 minuten.** Begin pas als moment 4 goed ging. Anders doe ik opdracht 2a en de eerste twee rijen van 2b klassikaal en kort ik de tijd in.
 
-| Opdracht | Inhoud | Havo | Vwo |
-| --- | --- | --- | --- |
-| 2 | Verzendkosten: grenzen zoeken, testtabel maken, de fout vinden en herstellen | in de les | in de les |
-| 3a | Voorspellen wat vier asserts doen | in de les | huiswerk |
-| 3b, 3c | De tabel van opdracht 2 als asserts schrijven en uitvoeren | huiswerk | huiswerk |
-| 4 | Testgevallen voor `eindcijfer` uit D2.2: randen bij een lijst, en een gat in de eis | extra | in de les |
-| 5 | Ongeldige invoer van een gebruiker: tekst die geen getal is | extra | huiswerk |
-| 6 | Een test die liegt (kommagetallen), en tests voor je eigen functie | extra | extra |
+De instructie telt mee in de negen minuten en staat ook op de slide:
+
+- Wat: havo opdracht 2 en daarna 3a; vwo opdracht 2 en daarna 4a en 4b. Wie bij moment 4 onder de balk bleef, werkt eerst met mij aan opdracht 2a en de eerste twee rijen van 2b.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond. Eerst verwacht invullen, dan pas uitvoeren.
+- Hoe lang: negen minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee en geef geen cijfer. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 6.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo |
+| --- | --- | --- | --- | --- |
+| 2 | vastzetting | Verzendkosten: grenzen zoeken, testtabel maken, de fout vinden en herstellen | in de les | in de les |
+| 3a | vastzetting | Voorspellen wat vier asserts doen | in de les | huiswerk |
+| 3b, 3c | vastzetting | De tabel van opdracht 2 als asserts schrijven en uitvoeren | huiswerk | huiswerk |
+| 4 | verdieping | Testgevallen voor `eindcijfer` uit D2.2: randen bij een lijst, en een gat in de eis | extra | in de les |
+| 5 | verdieping | Ongeldige invoer van een gebruiker: tekst die geen getal is | extra | huiswerk |
+| 6 | synthese | Een test die liegt (kommagetallen), en tests voor je eigen functie | extra | extra |
 
 Wat de leerling in negen minuten doet. Havo: opdracht 2 (zeven rijen kiezen, de code sporen voor de randgevallen en één regel herstellen, 7 minuten) en opdracht 3a (2 minuten). Vwo: opdracht 2 (5 minuten) en opdracht 4a en 4b (4 minuten); 4c en 4d gaan mee naar huis als ze niet af zijn.
 
@@ -163,7 +181,7 @@ Huiswerk: havo opdracht 3b en 3c, ongeveer 10 minuten met een computer. Vwo opdr
 
 Opdracht 2 en 4 kunnen op papier: de leerling bepaalt "gekregen" door de code te sporen (D2.1). Wie een computer heeft, mag de functie uitvoeren, maar pas als de kolom verwacht vol is.
 
-Ik loop eerst langs de leerlingen die bij moment 4 aan één kant van de grens bleven. Mijn vaste vragen: "Waar slaat de uitkomst om?", "Welke waarde ligt er net naast?", "Heb je verwacht ingevuld voor je de code las?"
+Ik loop eerst langs de leerlingen die bij moment 4 aan één kant van de grens bleven. Mijn vaste vragen: "Waar slaat de uitkomst om?", "Welke waarde ligt er net naast?", "Heb je verwacht ingevuld voor je de code las?" Naast die vragen over de taak stel ik een vraag over de aanpak: "Hoe weet je dat je de grens goed hebt gekozen?" Ik geef opmerkingen, geen cijfer.
 
 ## Afsluiting (exit-ticket)
 
@@ -173,28 +191,36 @@ Ik loop eerst langs de leerlingen die bij moment 4 aan één kant van de grens b
 2. Wat verwacht je bij elk van de drie? (doel 2; `True`, `True` en `False`, uit de eis)
 3. Schrijf één randgeval op als assert. (doel 3; `assert mag_erin(120) == True` of `assert mag_erin(119) == False`)
 
-Na de les sorteer ik de briefjes op vraag 1. Wie twee randgevallen aan dezelfde kant heeft (120 en 121), of 120 een gewoon geval noemt, heeft het paar nog niet.
+Na de les noteer ik per antwoord het percentage. Vraag 1: paar aan weerszijden (120 en 119) … %, twee randgevallen aan dezelfde kant (120 en 121) … %, 120 een gewoon geval genoemd … %, anders … %. Vraag 2: `True`, `True`, `False` … %, anders … %. Vraag 3: goede assert … %, een enkele `=` … %, anders … %. Wie twee randgevallen aan dezelfde kant heeft, of 120 een gewoon geval noemt, heeft het paar nog niet.
+
+Is minder dan 80% goed bij vraag 1, dan begin ik D2.4 met één eis op het bord waarvoor de klas op een wisbordje het paar bij de grens schrijft. Is minder dan 80% goed bij vraag 3, dan laat ik de klas aan het begin van D2.4 eerst bij één rij van een tabel voorspellen wat de `assert` doet.
 
 **Slide 16, 1 minuut.** Vooruitblik: lezen, fouten zoeken en testen heb je nu alle drie. In D2.4 heb je ze samen nodig, bij code die iemand anders schreef.
 
 ## Differentiatie havo/vwo
 
-- **Havo:** testgevallen kiezen bij een eis met getallen en één of twee grenzen, de testtabel invullen en een bestaande rij asserts lezen (opdracht 2 en 3a). Zelf asserts schrijven en uitvoeren is huiswerk (3b en 3c).
-- **Vwo:** doet opdracht 2 sneller en kiest daarna randgevallen bij een functie die een lijst krijgt (opdracht 4): de kortste lijst, gelijke waarden, het laagste cijfer dat twee keer voorkomt. Vwo ontdekt daar dat een test ook een gat in de eis kan aanwijzen (een lijst met één cijfer). In het huiswerk (opdracht 5) test vwo een functie die tekst van een gebruiker controleert.
-- **Sneller klaar (beide):** opdracht 6, over kommagetallen in een test en over tests voor een functie uit het eigen practicum.
+- **Havo:** testgevallen kiezen bij een eis met getallen en één of twee grenzen, de testtabel invullen en een bestaande rij asserts lezen (opdracht 2 en 3a, vastzetting). Zelf asserts schrijven en uitvoeren is huiswerk (3b en 3c).
+- **Vwo:** doet opdracht 2 sneller en kiest daarna randgevallen bij een functie die een lijst krijgt (opdracht 4, verdieping): de kortste lijst, gelijke waarden, het laagste cijfer dat twee keer voorkomt. Vwo ontdekt daar dat een test ook een gat in de eis kan aanwijzen (een lijst met één cijfer). In het huiswerk (opdracht 5, verdieping) test vwo een functie die tekst van een gebruiker controleert.
+- **Sneller klaar (beide):** opdracht 6 (synthese), over kommagetallen in een test en over tests voor een functie uit het eigen practicum.
 - **Meer steun nodig:** opdracht 1 nog een keer met de getallenlijn van het werkblad erbij, en bij opdracht 2 eerst alleen 2a en 2b.
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Als het één keer werkt, werkt het | Schrijft ja bij slide 3; test één waarde | De getallenlijn: drie groene vinkjes en toch een fout |
-| Meer tests is beter, welke maakt niet uit | Kiest tien waarden in het midden | Versie A: 8, 2, 6, 7, 3 vinden niets, 5,5 wel |
-| Een randgeval is een rare of grote waarde (zo kwam het in D1.23 binnen: "de gekste invoer") | Noemt 1000 of −3 bij moment 1 | Een rand is waar de uitkomst omslaat. Vraag: "Bij welke waarde verandert het antwoord?" |
-| Eén waarde op de grens is genoeg | Antwoord 9 en 10 bij moment 4 | Het paar: aan elke kant één. Versie B is goed bij 9,5 en fout bij 10 |
-| Verwacht lees je af van het programma | Antwoord A of B bij moment 2; vult verwacht in na het uitvoeren | Slide 9, na klik 5: dan had je de fout goedgekeurd |
-| Als de asserts niets laten zien, werken ze niet | Leerling roept dat er niets gebeurt | Slide 11, klik 2: geen nieuws is goed nieuws; zet een print onderaan |
-| Als alle tests slagen, is het programma goed | Zegt dit bij de afsluiting | Tests laten zien dat er fouten zijn, niet dat ze er niet zijn. Opdracht 4: de lijst met één cijfer |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Een invoer met de uitkomst die je verwacht | testgeval | Eén invoer met wat er volgens de eis uit moet komen | `oordeel(5.5)` met verwacht voldoende | Een invoer zonder verwachte uitkomst |
+| De plek waar de uitkomst omslaat | rand | Een paar: de waarde aan elke kant van de grens | 10 en 10,5 bij de bovenste grens | Een rare of grote waarde zoals 1000 |
+| Een test als regel code | assert | Een bewering die niets doet als hij waar is en stopt als hij niet waar is | `assert tarief(65) == "senior"` | Een `print` van de uitkomst |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Als het één keer werkt, werkt het | Schrijft ja bij slide 3; test één waarde | Op slide 3 de klas laten stemmen voor ik iets zeg | De getallenlijn: drie groene vinkjes en toch een fout | Hypothese |
+| Meer tests is beter, welke maakt niet uit | Kiest tien waarden in het midden | Op slide 4 eerst vragen "Wat verwacht je?" en laten kiezen | Versie A: 8, 2, 6, 7, 3 vinden niets, 5,5 wel | Hypothese |
+| Een randgeval is een rare of grote waarde (zo kwam het in D1.23 binnen: "de gekste invoer") | Noemt 1000 of −3 bij moment 1 | Op slide 7 de rand beschrijven als de plek waar de uitkomst omslaat | Een rand is waar de uitkomst omslaat. Vraag: "Bij welke waarde verandert het antwoord?" | Hypothese |
+| Eén waarde op de grens is genoeg | Antwoord 9 en 10 bij moment 4 | Op slide 7 bij elke grens het paar laten aanwijzen | Het paar: aan elke kant één. Versie B is goed bij 9,5 en fout bij 10 | Hypothese |
+| Verwacht lees je af van het programma | Antwoord A of B bij moment 2; vult verwacht in na het uitvoeren | Op slide 9 de code bewust weglaten | Slide 9, na klik 5: dan had je de fout goedgekeurd | Hypothese |
+| Als de asserts niets laten zien, werken ze niet | Leerling roept dat er niets gebeurt; antwoord B bij moment 3 | Op slide 11 vooraf zeggen dat niets betekent dat het goed is | Slide 11, klik 2: geen nieuws is goed nieuws; zet een print onderaan | Hypothese |
+| Als alle tests slagen, is het programma goed | Zegt dit bij de afsluiting | Op slide 3 de drie geslaagde tests laten beoordelen | Tests laten zien dat er fouten zijn, niet dat ze er niet zijn. Opdracht 4: de lijst met één cijfer | Hypothese |
 
 ## Materiaal
 
@@ -203,5 +229,5 @@ Na de les sorteer ik de briefjes op vraag 1. Wie twee randgevallen aan dezelfde 
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python 3 zijn handig bij opdracht 3 en 5, maar niet nodig in de les. Welke editor maakt niet uit; Thonny is een voorbeeld.
 - De foutmelding op slide 11 en in opdracht 3 is die van Python 3.11 en nieuwer (nagelopen met Python 3.11 en 3.13 op 2026-12-06). Op Python 3.10 en ouder ontbreekt de regel met dakjes (`^^^^`) onder de assert; de rest is gelijk. Een `AssertionError` heeft achter de naam geen tekst, anders dan de meldingen uit D2.2: dat hoort zo. Op het scherm staat bij `File` het volledige pad van het bestand.
-- Slide 4 en 13 gebruiken `Grenslijn` uit de map `components/` van deze les. Die is interactief en hangt niet aan het kliknummer: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. De drie versies: A rekent 5,5 als onvoldoende, B rekent 10 als ongeldig, C rekent alles onder de 1 als onvoldoende. Ga je van de slide af en weer terug, dan zijn de tests gewist.
-- Slide 9 gebruikt `TestTabel` uit dezelfde map. Die hangt alleen aan het kliknummer.
+- Slide 4 en 13 gebruiken `Grenslijn` uit de map `components/` van deze les (dient doel 1 en 2). Die is interactief en hangt niet aan het kliknummer: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. De drie versies: A rekent 5,5 als onvoldoende, B rekent 10 als ongeldig, C rekent alles onder de 1 als onvoldoende. Ga je van de slide af en weer terug, dan zijn de tests gewist.
+- Slide 9 gebruikt `TestTabel` uit dezelfde map (dient doel 2). Die hangt alleen aan het kliknummer.

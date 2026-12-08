@@ -34,7 +34,24 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit F3.2: een organisatie heeft een reden (g
 Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: C. Je hebt iets besteld, dus is er een overeenkomst. Wie A kiest: toestemming kan ook een grondslag zijn, maar hier is het de bestelling.
 Wie D kiest: de AVG eist altijd een reden. Dat is de regel van F3.2.
+Mondelinge ophaalvraag uit Q1.1 (andere unit): "Wat is het verschil tussen een bedoeld effect en een neveneffect?" Een bedoeld effect is waarvoor de techniek is gemaakt; een neveneffect was niet de bedoeling. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Een tweede leerling zegt het antwoord in eigen woorden na. Wie het niet weet, krijgt het antwoord en ik vraag het aan het eind van de les nog eens.
 Verbinding: Q1.4 eindigde met "En wie mag dat maken?". Vandaag: van wie is wat je maakt. Ook vandaag draait het om toestemming, nu van de maker van iets in plaats van de eigenaar van een gegeven.
+-->
+
+---
+layout: default
+---
+
+# Drie lessen over techniek en het recht
+
+- Vandaag: van wie is wat je maakt
+- Dan: wat mag bij computers, en wie betaalt schade
+- Dan: als een algoritme over jou beslist
+- Steeds: wie gaf toestemming?
+
+<!--
+OVERZICHT van de unit (0:03). Dit is de voorstructurering, ongeveer een halve minuut. Ik lees de vier punten voor en zeg: "Alle drie de lessen gaan over dezelfde vraag: wie gaf toestemming, en wie is verantwoordelijk?"
+Vandaag is de eerste les. Dit is geen juridisch advies, het zijn de hoofdregels.
 -->
 
 ---
@@ -66,7 +83,7 @@ clicks: 4
 <!--
 ONTDEKKEN (0:07 tot 0:11). Eén klik per kolom. Voor elke klik zegt de klas wat er in de kolom komt.
 Klik 1: Van wie is het? Bij alle vier is er een maker. Klik 2: heeft die maker toestemming gegeven? Klik 3: valt het onder een uitzondering? Klik 4: de uitkomst.
-Vergelijk met de tellingen op het bord. Zeg: "Wie dacht dat C mocht? Wat dacht je toen? Dat het online staat?" Online staan is geen toestemming.
+Waar let de klas op: welke kolom het verschil maakt tussen de situaties. Een leerling verklaart waarom C niet zomaar mag. Vergelijk met de tellingen op het bord. Zeg: "Wie dacht dat C mocht? Wat dacht je toen? Dat het online staat?" Online staan is geen toestemming.
 Laat een leerling in eigen woorden zeggen welke twee kolommen het meest beslissen. Antwoord: toestemming en uitzondering.
 -->
 
@@ -91,17 +108,18 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Beslissen of iets mag, met drie vragen
-- Een Creative Commons-licentie lezen
-- De bron van andermans werk goed vermelden
+- Bepalen: mag het? Drie vragen beantwoorden
+- Uitleggen wat BY, SA, NC en ND toestaan
+- Opschrijven: titel, maker, bron, licentie
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). Bewust na de ontdekking: jullie vonden de drie vragen zelf.
-1) Bij een situatie bepalen of het mag met de vragen: van wie, toestemming, uitzondering.
-2) Bij een CC-licentie zeggen wat je wel en niet mag.
-3) Bij hergebruik de vermelding goed opschrijven: titel, maker, bron en licentie.
+1) Bepalen of iets mag: je laat het zien door bij een situatie de drie vragen te beantwoorden.
+2) Uitleggen wat een CC-licentie toestaat: je laat het zien door per bouwsteen te zeggen wat die toestaat of eist.
+3) De vermelding opschrijven: je laat het zien door titel, maker, bron en licentie op te schrijven.
+Dat zijn de criteria: ik kom er bij de controlemomenten en het exit-ticket op terug.
 Waarom: bijna alles wat je online gebruikt is van iemand. Je maakt zelf ook dingen: foto's, filmpjes, programma's. Dit beschermt jou en de ander.
 -->
 
@@ -157,7 +175,7 @@ clicks: 5
 
 <!--
 VOORDOEN, hardop denken (0:16 tot 0:21). Eén klik per rij. Voor elke klik voorspelt de klas de rij.
-Zeg bij klik 0: "Geen licentie. Ik mag niets zonder te vragen. Alles nee."
+Waar let de klas op: welke letter de rij verandert. Een leerling verklaart na klik 3 waarom reclame bij NC niet mag. Zeg bij klik 0: "Geen licentie. Ik mag niets zonder te vragen. Alles nee."
 Klik 1, CC BY: "BY staat voor by, door: noem de maker. Dat is de enige voorwaarde. Delen mag, aanpassen mag, verkopen mag."
 Klik 2, CC BY-SA: "Hetzelfde, maar SA is share alike. Als ik de foto aanpas, moet mijn versie weer onder dezelfde licentie."
 Klik 3, CC BY-NC: "NC is non commercial: niet voor geld. Verkopen mag niet. Aanpassen en delen mag wel."
@@ -209,7 +227,7 @@ Om te oefenen of te studeren. Niet doorgeven.
 
 <!--
 UITLEG stap 3 (0:23 tot 0:25). Eén nieuw idee: er zijn uitzonderingen. Beide zijn beperkt.
-Citeren: Auteurswet artikel 15a. Voorwaarden: het werk is al openbaar, je citeert in redelijke mate, in verband met je eigen betoog, met naam van de maker en de bron. Een link is geen bronvermelding. Niet om je werk mooier te maken (vuistregel van de UU-uitleg, nakijken of dit in de wet staat). Nakijken: precieze tekst.
+Citeren: Auteurswet artikel 15a. Voorwaarden: het werk is al openbaar, je citeert in redelijke mate, in verband met je eigen betoog, met naam van de maker en de bron. Een link is geen vermelding. Niet om je werk mooier te maken (vuistregel van de UU-uitleg, nakijken of dit in de wet staat). Nakijken: precieze tekst.
 Kopie voor eigen gebruik: artikel 16b. Een kopie voor jezelf, zonder winstoogmerk, om te oefenen of te studeren. Doorgeven of online zetten mag niet. Bij software en digitale databanken geldt dit niet. Nakijken: de bron moet legaal zijn (Hof van Justitie 2014, ACI Adam); controleer de actuele regels.
 Zeg: "Meer uitzonderingen bestaan, bijvoorbeeld voor onderwijs en parodie. Die bespreken we niet." Dat zijn bewust weggelaten dingen.
 -->
@@ -227,7 +245,7 @@ CONTROLE 3 (0:25 tot 0:27). Doel 1. Wisbordjes, tegelijk omhoog.
 Goed: D. Bij een citaat noem je de maker en de bron.
 Wie A kiest: denkt dat online betekent vrij. Verwijs naar de situatie C van het begin.
 Wie B kiest: dat hoeft bij een kort citaat niet, juist dankzij de uitzondering.
-Wie C kiest: een link is geen bronvermelding. Je moet de schrijver en de bron noemen, ook als de pagina verdwijnt.
+Wie C kiest: een link is geen vermelding. Je moet de schrijver en de bron noemen, ook als de pagina verdwijnt.
 Minder dan 80% goed: nog één voorbeeld op het bord en daarna door.
 -->
 
@@ -277,15 +295,23 @@ Zeg: "Wie kan nu zonder mij een vermelding schrijven en een licentie lezen? Hand
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2a tot en met 2d, dan 3
-- Vwo: opdracht 2e en 2f, 3 en 4
-- Klaar? Opdracht 5
+- Havo: 2a tot en met 2d, 3
+- Vwo: 2e, 2f, 3 en 4
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 5. Ik kijk tijdens het rondlopen mee.
+
+</div>
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Alleen starten als bij CONTROLE 4 ongeveer 80% het goed deed.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 5 is huiswerk (computer nodig).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 5 is huiswerk) en klaar (opdracht 5).
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Wat is je volgende stap?" of "Hoe weet je dat het mag?". Opdracht 5 is huiswerk (computer nodig).
 Havo: 2a tot 2d in 6 minuten, opdracht 3 in 5 minuten. Vwo: 2e en 2f in 2 minuten, opdracht 3c in 4 minuten, opdracht 4 in 5 minuten.
 Valt het tegen, dan alleen 2a tot 2d in de les.
 -->
@@ -303,7 +329,7 @@ Foto: titel "Fiets", maker Daan Smit, bron voorbeeld.example/fiets, licentie CC 
 <!--
 EXIT-TICKET (0:45 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 1) Van wie is het, toestemming, uitzondering (doel 1). 2) Niet voor geld (doel 2). 3) "Fiets", Daan Smit, voorbeeld.example/fiets, CC BY 4.0 (doel 3).
-Ik sorteer de briefjes op vraag 3. Wie de maker of de licentie vergeet, krijgt bij de start van Q2.2 een extra voorbeeld.
+Ik sorteer de briefjes op vraag 3 en noteer per antwoord het percentage. Wie de maker of de licentie vergeet, krijgt bij de start van Q2.2 een extra voorbeeld.
 -->
 
 ---

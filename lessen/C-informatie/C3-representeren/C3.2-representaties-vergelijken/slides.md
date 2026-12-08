@@ -33,6 +33,7 @@ VOORKENNIS (0:00 tot 0:04). Ophalen uit C3.1: wat een vorm bewaart.
 Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken.
 Goed: C. De klas staat er niet in. Wie D kiest, ziet het aantal als gegeven; dat volgt uit de rest en hoeft niet bewaard te worden.
 Dan: "Vorige les keken we naar wat er in een vorm past. Vandaag naar wat gebeurt als je ermee gaat werken."
+Tweede vraag, een traceervraag uit D1.14 (een eerdere unit), met de code op het bord: totaal = 0, dan for g in [3, 4, 5]: totaal = totaal + g, dan print(totaal). Wisbordjes, goed is 12. Ik loop de code regel voor regel na en noem de waarden hardop. Naamstokje, minstens drie seconden wachten, een tweede leerling herhaalt het in eigen woorden. Zeg erbij: een lus doet elke ronde werk; vandaag tellen we hoeveel.
 -->
 
 ---
@@ -84,6 +85,7 @@ const stappen = [
 ONTDEKKEN (0:06 tot 0:08). Eén klik per regel. Bij klik 4 laat ik de klas het hardop zeggen: "Het laatje Sam bestaat al."
 De 7.5 is weg. Een sleutel kan maar één keer voorkomen. Dat kende de klas uit D1.16 als "een naam, een laatje", maar niet de gevolgen.
 Vraag: "Wat zou je kunnen doen zodat beide Sams blijven?" Laat twee of drie ideeën horen, niet beoordelen. Het antwoord komt bij stap 1.
+De klas let op wat er met de eerste Sam gebeurt. Een leerling verklaart: het laatje Sam bestond al.
 -->
 
 ---
@@ -99,6 +101,7 @@ ONTDEKKEN (0:08 tot 0:12). Eerst voorspellen. Voor ik klik, zeg ik de situatie: 
 Tweetallen schrijven twee getallen voor een groepje van 4. Klik 0 laat het zien: 4 en 1.
 Dan voorspellen ze voor de school (1000). Klik 1. Daarna de stad (100 000) en het land (1 000 000), klik 2 en 3.
 Vraag: "Wat valt je op?" De lus groeit mee met het aantal kaarten. De dictionary blijft op 1.
+De klas let op welke balk meegroeit. Een leerling verklaart: de lus groeit mee, de dictionary niet.
 Zeg niets over hoe de dictionary dat doet: dat valt buiten de les. Alleen: wat je merkt.
 -->
 
@@ -122,15 +125,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een goede sleutel kiezen
-- Voorspellen hoeveel kaarten een lus bekijkt
-- Een vorm kiezen en onderbouwen
+- Kiezen: een sleutel, voor elk ding anders
+- Voorspellen: hoeveel kaarten een lus bekijkt
+- Onderbouwen: een vorm kiezen, met één vraag
 
 </Stagger>
 
 <!--
 DOELEN (0:13 tot 0:14). Na de ontdekking: de klas heeft net gezien dat vormen verschillen.
 Waarom dit ertoe doet: wie gegevens opslaat, kiest een vorm. Een verkeerde keuze merk je pas als er veel gegevens zijn of als er dubbele namen zijn. Een goede keuze kun je uitleggen met drie vragen.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria.
 Elk doel komt terug in een controle en in het exit-ticket.
 -->
 
@@ -281,15 +285,17 @@ Wie dictionary schrijft, ziet de drie gegevens niet: er is maar één waarde per
 
 # Nu jij: werk alleen verder
 
-- Havo: opdracht 3 en 4
-- Vwo: opdracht 3 en 5
-- Klaar? Opdracht 6
+- Havo: 3 en 4. Vwo: 3 en 5.
+- Alleen; eerste twee minuten zonder hulp
+- Hulp: kaart, buur, docent
+- Klaar? Opdracht 6. De rest is huiswerk
 
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:46). Alleen starten als controle 4 goed ging.
-Begroting: opdracht 3 ongeveer 4 minuten, opdracht 4 ongeveer 5 minuten, opdracht 5a tot en met c ongeveer 7 minuten. Alles op papier. Wat niet af is: huiswerk.
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 4 goed ging.
+Ik zeg alle zes punten van de instructie: wat, hoe, hoe lang (de timer), hulp, wat er met het werk gebeurt (ik kijk mee) en wat je doet als je klaar bent. De eerste twee minuten werkt iedereen zonder hulp.
+Tijdsindeling: opdracht 3 ongeveer 4 minuten, opdracht 4 ongeveer 5 minuten, opdracht 5a tot en met c ongeveer 7 minuten. Alles op papier. Wat niet af is: huiswerk.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 -->
 
@@ -304,7 +310,8 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Doelen 1, 2 en 3.
 Antwoorden: 1 het nummer is voor elke leerling anders, een voornaam kan dubbel zijn en overschrijft dan. 2 5000. 3 een lijst van dictionaries: drie gegevens per afspraak, meerdere afspraken op dezelfde dag. Een dictionary met datum als sleutel mag ook als de leerling uitlegt dat er maar één afspraak per dag is.
-Ik sorteer de briefjes na de les op vraag 3.
+Doel per vraag: vraag 1 is doel 1, vraag 2 is doel 2, vraag 3 is doel 3.
+Na de les noteer ik per antwoord het percentage. Zit een vraag onder de 80%, dan begin ik de volgende les met één extra opgave bij dat doel.
 -->
 
 ---

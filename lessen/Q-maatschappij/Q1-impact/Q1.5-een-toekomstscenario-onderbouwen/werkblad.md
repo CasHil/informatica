@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Alle gegevens op dit werkblad zijn verzonnen.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Aantal scholen (van de 1000 in de regio) dat de leerhulp-app gebruikt:
 
 | jaar | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
@@ -79,8 +81,8 @@ for p in [0.9, 0.8, 0.7, 0.9]:
 print(round(kans * 100))
 ```
 
-**a.** Voorspel de uitvoer van de laatste regel (de kans) zonder de code uit te voeren.
+**a.** (traceren) Voorspel de uitvoer van de laatste regel (de kans) zonder de code uit te voeren.
 
-**b.** Voer uit en schrijf de uitvoer op. Welke regel in de uitvoer is onmogelijk, en waarom?
+**b.** (uitleggen) Voer uit en schrijf de uitvoer op. Welke regel in de uitvoer is onmogelijk, en waarom?
 
-**c.** Verander de lijst met kansen naar de schakels van opdracht 3 en voer uit. Wat is het resultaat?
+**c.** (schrijven) Verander de lijst met kansen naar de schakels van opdracht 3 en voer uit. Wat is het resultaat?

@@ -31,7 +31,9 @@ In het pakketjesspel van vorige les. Schrijf de letter op je wisbordje.
 <!--
 VOORKENNIS (0:00 tot 0:04). Ophaalvraag uit E1.6. Iedereen schrijft, op mijn teken tegelijk omhoog, daarna klik ik.
 Goed: C (Aan, Van en het stuknummer, zoals in E1.6). Wie B kiest, denkt dat de afzender de hele route bepaalt: dat is precies wat we straks onderzoeken.
-Wie A kiest, vergeet de buitenkant van het pakketje. Wie D kiest, verwart de buitenkant met een snelheid. Koppel door: "Straks gaat het om de ontvanger: wat schrijf je daar eigenlijk op?"
+Wie A kiest, vergeet de buitenkant van het pakketje. Wie D kiest, verwart de buitenkant met een snelheid. Tweede vraag mondeling, uit C4.1: "Een byte heeft acht bits. Wat is het grootste getal dat erin past?" (255). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie 256 of 8 zegt: ik laat de rij 2, 4, 8 tot 256 zien.
+Was minder dan 80% goed bij vraag 2 van het exit-ticket van E1.6: stel eerst mondeling "Een stuk mist. Wat vraagt de ontvanger opnieuw?" (alleen dat stuk).
+Koppel door: "Straks gaat het om de ontvanger: wat schrijf je daar eigenlijk op?"
 -->
 
 ---
@@ -75,14 +77,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een IPv4-adres beoordelen en IPv6 uitleggen
-- Met DNS een naam omzetten in een adres
-- Een pakketje volgen langs routers
+- Uitleggen: wat IPv4 is en waarom IPv6
+- Omzetten: een naam in een adres, met DNS
+- Volgen: een pakketje langs de routers
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). Waarom: bijna alles wat je op je telefoon doet begint met een adres opzoeken en een route die je zelf nooit ziet.
+Per doel staat het werkwoord op de slide, de rest zeg ik: je laat het zien door bij 198.51.100.256 te zeggen of het kan, het adres van school.example.nl op te zoeken en bij een pakketje de volgende router aan te wijzen.
 Doel 1 controleren we met controle 1 en 2, doel 2 met controle 3, doel 3 met controle 4 en 5.
 -->
 
@@ -98,7 +101,7 @@ clicks: 2
 UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: de vorm van het adres. Eerst alleen kijken.
 Klik 1: "Vier getallen met punten ertussen." Klik 2: "Elk getal past in één byte, dat zijn 8 bits. Wie weet nog hoeveel waarden dat zijn?" (256, van 0 tot en met 255).
 Deze adressen (192.0.2.x, 198.51.100.x en 203.0.113.x) zijn bij afspraak gereserveerd voor voorbeelden. Ze horen bij geen enkele echte computer, dus ik gebruik ze de hele les.
-Koppel aan E1.6: dit is wat de laag internet als Aan en Van op het pakketje zet. IP is de naam van de afspraak over deze adressen; de 4 is de versie.
+Verbinding: koppel aan E1.6: dit is wat de laag internet als Aan en Van op het pakketje zet. IP is de naam van de afspraak over deze adressen; de 4 is de versie.
 Nog niet: netwerkdeel en apparaatdeel, privéadressen.
 -->
 
@@ -239,7 +242,7 @@ clicks: 4
 <PakketReis modus="storing" />
 
 <!--
-UITLEG stap 5 (0:32 tot 0:34). Eerst voorspellen: "Wat doet R1?" Iedereen zegt het tegen de buurman. Dan klikken.
+UITLEG stap 5 (0:32 tot 0:34). Eerst voorspellen: "Wat doet R1?" Iedereen zegt het tegen de buurman. Dan klikken. Let op: welke regel van de tabel R1 nu neemt. Na klik 4 verklaart een leerling waarom de route niet vastligt.
 Klik 1: "De tabel van R1 heeft een tweede regel voor 203.0.113: via R4." Klik 2 tot 4: R4, R3 en de server.
 "De route ligt niet vast. Elke router kiest steeds opnieuw de volgende stap. Daarom kan een pakketje een andere weg nemen als er iets stuk is."
 Ik zeg niet hoe routers elkaar op de hoogte houden van uitval. Dat laat ik bewust weg.
@@ -268,15 +271,24 @@ Minder dan 80% goed: 1c klassikaal op het bord, daarna pas zelfstandig werken.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2, 3 en 4
-- Vwo: opdracht 2, 3 en 5
-- Klaar? Opdracht 6 (Python)
+- Havo: 2, 3, 4
+- Vwo: 2, 3, 5
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 1d of 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Alleen starten als controle 4 en 5 goed gingen. Anders eerst 1c klassikaal.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 6 is huiswerk voor wie de computer niet nodig had in de les.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 1d of 6).
+Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 1c. Daarna loop ik rond en vraag ik bij opdracht 2 en 3 "Hoe controleer je dat?" en bij 4 en 5 "Wat is je volgende stap?".
+Opdracht 6 is huiswerk voor wie de computer niet nodig had in de les.
 -->
 
 ---
@@ -291,7 +303,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 6 i
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1. Er zijn maar ruim 4 miljard IPv4-adressen en er zijn meer apparaten (doel 1). 2. Een naam omzetten in een adres, bijvoorbeeld school.example.nl wordt 192.0.2.40 (doel 2). 3. Nee, hij kent alleen de volgende stap voor het begin van het adres (doel 3).
-Ik sorteer de briefjes op vraag 3: dat laat zien wie het begin-van-het-adres snapt.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 3, dan stel ik aan het begin van E1.8 één extra mondelinge vraag: "Welk deel van het adres leest een router?"
 -->
 
 ---

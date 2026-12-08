@@ -2,6 +2,8 @@
 
 Naam: ______________________  Klas: __________
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Afspraak voor dit blad: een computer kijkt **1 miljard (10⁹) kandidaten per seconde** na. Een rekenmachine mag.
 
 ## Opdracht 1: kleuren (in de les, met je buurman of buurvrouw)

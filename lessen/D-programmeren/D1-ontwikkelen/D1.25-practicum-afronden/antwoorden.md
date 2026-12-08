@@ -115,8 +115,8 @@ noor heeft 1 spullen van mij
 
 ## De controlemomenten
 
-- **Slide 2:** C. **Slide 7:** B. **Slide 10:** D. De betekenis van de foute antwoorden staat in het lesplan.
-- **Slide 3:** er moet 1 staan; er staat 2.
+- **Slide 2:** C (R). **Slide 7:** B (T2). **Slide 10:** D (T1). De betekenis van de foute antwoorden staat in het lesplan.
+- **Slide 3 (T2):** er moet 1 staan; er staat 2.
 - **Slide 11, tops en tips.** Een goede top: "Jullie proef liet meteen zien dat de kassa een onbekend product weigert." Een goede tip: "Bij het gemiddelde zag ik 6.333333333333333; ik had één cijfer achter de komma verwacht." Niet bruikbaar: "leuk gedaan", "kan beter", "meer functies".
 
 ## Het beoordelingsmodel
@@ -224,10 +224,10 @@ Het formulier is het exit-ticket van D1.25 en telt mee bij onderdeel 8 (vraag 1 
 
 | Vraag | Een antwoord op niveau | Een antwoord dat te mager is |
 | --- | --- | --- |
-| 1 Wat werkt, wat niet? Hoe weet je dat? | "De kern werkt: alle vier de tests zijn na de laatste verandering goed. Het bewaren werkt niet als het bestand nog niet bestaat: dan stopt het programma. Dat staat bij de bekende gebreken." | "Alles werkt." (zonder te zeggen hoe je dat weet) |
-| 2 Een functie van je partner | "`zoek_winnaar` krijgt de lijst met mogelijkheden en geeft de naam terug van die met de meeste stemmen. Hij onthoudt de beste tot nu toe en vergelijkt elke volgende ermee." | "Die functie zoekt de winnaar." (de naam herhaald) |
-| 3 Samenwerken | "Ik typte de functies met de lijst, Yara het menu. De eerste les schreef ik alles; daarna wisselden we per functie. Volgende keer spreken we af wie het bestand na de les doorstuurt: dat ging één keer mis." | "Het ging goed." |
-| 4 Wat doe je anders? | "Na de uitbreiding met de hoofdletters werkte tellen niet meer en dat zagen we pas bij de testronde. Ik doe nu na elke verandering alle tests, niet alleen de nieuwe." | "Beter plannen." |
+| 1 (T2, doel 1) Wat werkt, wat niet? Hoe weet je dat? | "De kern werkt: alle vier de tests zijn na de laatste verandering goed. Het bewaren werkt niet als het bestand nog niet bestaat: dan stopt het programma. Dat staat bij de bekende gebreken." | "Alles werkt." (zonder te zeggen hoe je dat weet) |
+| 2 (T2, doel 2) Een functie van je partner | "`zoek_winnaar` krijgt de lijst met mogelijkheden en geeft de naam terug van die met de meeste stemmen. Hij onthoudt de beste tot nu toe en vergelijkt elke volgende ermee." | "Die functie zoekt de winnaar." (de naam herhaald) |
+| 3 (I, doel 3) Samenwerken | "Ik typte de functies met de lijst, Yara het menu. De eerste les schreef ik alles; daarna wisselden we per functie. Volgende keer spreken we af wie het bestand na de les doorstuurt: dat ging één keer mis." | "Het ging goed." |
+| 4 (I, doel 3) Wat doe je anders? | "Na de uitbreiding met de hoofdletters werkte tellen niet meer en dat zagen we pas bij de testronde. Ik doe nu na elke verandering alle tests, niet alleen de nieuwe." | "Beter plannen." |
 
 Bij vraag 4 verwacht ik bij vwo dat het moment en de werkwijze met elkaar verbonden zijn (omdat ..., daarom ...). Bij havo is een concreet moment met een voornemen genoeg voor niveau 3.
 

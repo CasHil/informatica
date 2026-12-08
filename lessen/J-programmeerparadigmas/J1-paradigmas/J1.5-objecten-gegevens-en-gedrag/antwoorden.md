@@ -8,9 +8,9 @@ Antwoord B: `scores` is de lijst waar `append` voor werkt. De methode is `append
 
 ## Ontdekken
 
-**a.** Bijvoorbeeld: het saldo kan onder nul komen; iemand kan een verkeerd bedrag schrijven; iemand kan de verkeerde kaart pakken; niemand houdt bij waarom het saldo veranderde.
+**a.** (T1) Bijvoorbeeld: het saldo kan onder nul komen; iemand kan een verkeerd bedrag schrijven; iemand kan de verkeerde kaart pakken; niemand houdt bij waarom het saldo veranderde.
 
-**b.**
+**b.** (T1)
 
 | bericht | mag het? | saldo daarna |
 | --- | --- | --- |
@@ -18,18 +18,18 @@ Antwoord B: `scores` is de lijst waar `append` voor werkt. De methode is `append
 | Noor, neem 80 op | nee, 80 is meer dan 50 | 50 |
 | Noor, neem 15 op | ja | 35 |
 
-**c.** Noor weet het saldo, op haar eigen kaart. Zij beslist ook of een opname mag. De docent (het programma) weet niets over hoe zij beslist.
+**c.** (R) Noor weet het saldo, op haar eigen kaart. Zij beslist ook of een opname mag. De docent (het programma) weet niets over hoe zij beslist.
 
 ## Opdracht 1
 
-**a.**
+**a.** (T1)
 
 ```python
 self.titel = titel
 self.uitgeleend = False
 ```
 
-**b.**
+**b.** (T1)
 
 ```python
 def uitlenen(self):
@@ -39,9 +39,9 @@ def uitlenen(self):
     return True
 ```
 
-**c.** `True False`. De eerste aanroep lukt en zet `uitgeleend` op `True`. De tweede aanroep ziet dat het boek al is uitgeleend. Veelgemaakte fouten: `True True` (de `if` niet gelezen), `False False` (niet gezien dat de eerste aanroep lukt), alleen `True` (maar één aanroep gelezen).
+**c.** (T1) `True False`. De eerste aanroep lukt en zet `uitgeleend` op `True`. De tweede aanroep ziet dat het boek al is uitgeleend. Veelgemaakte fouten: `True True` (de `if` niet gelezen), `False False` (niet gezien dat de eerste aanroep lukt), alleen `True` (maar één aanroep gelezen).
 
-## Opdracht 2
+## Opdracht 2 (T1)
 
 | aanroep | geeft terug | saldo van sam | saldo van noor |
 | --- | --- | --- | --- |
@@ -56,13 +56,13 @@ Let op de randgevallen: Sam neemt precies zijn saldo op (150 is niet groter dan 
 
 ## Opdracht 3
 
-**a.** `UnboundLocalError: cannot access local variable 'saldo' where it is not associated with a value`. In een methode is `saldo` zonder `self.` een gewone naam in het kader van de methode. Die naam heeft nog geen waarde. Het saldo van het object is het attribuut `self.saldo`. Goed: `self.saldo = self.saldo + bedrag`.
+**a.** (T1) `UnboundLocalError: cannot access local variable 'saldo' where it is not associated with a value`. In een methode is `saldo` zonder `self.` een gewone naam in het kader van de methode. Die naam heeft nog geen waarde. Het saldo van het object is het attribuut `self.saldo`. Goed: `self.saldo = self.saldo + bedrag`.
 
-**b.** `TypeError: Rekening.storten() takes 1 positional argument but 2 were given`. Python geeft twee waarden mee: het object voor de punt (`sam`) en 30. De methode heeft maar één parameter, `bedrag`. Goed: `def storten(self, bedrag):`.
+**b.** (T1) `TypeError: Rekening.storten() takes 1 positional argument but 2 were given`. Python geeft twee waarden mee: het object voor de punt (`sam`) en 30. De methode heeft maar één parameter, `bedrag`. Goed: `def storten(self, bedrag):`.
 
-**c.** Neem een rekening met saldo 20 en `opnemen(20)`. Het hoort te lukken: je neemt precies je saldo op, `True`, saldo 0. Met `>=` wordt het geweigerd: `False`, en het saldo blijft 20. Het is een randgeval: de grens zelf.
+**c.** (T2) Neem een rekening met saldo 20 en `opnemen(20)`. Het hoort te lukken: je neemt precies je saldo op, `True`, saldo 0. Met `>=` wordt het geweigerd: `False`, en het saldo blijft 20. Het is een randgeval: de grens zelf.
 
-## Opdracht 4
+## Opdracht 4 (T2)
 
 Verwachte uitvoer:
 
@@ -75,7 +75,7 @@ True
 
 `sam.opnemen(200)` is `False` (200 is groter dan 130); `sam.opnemen(130)` is `True` en het saldo is daarna 0.
 
-## Opdracht 5
+## Opdracht 5 (T2)
 
 ```python
 def overboeken(self, ander, bedrag):
@@ -112,11 +112,11 @@ class Thermostaat:
             self.instelling = self.instelling - 1
 ```
 
-**a.** Na tien keer `warmer()` staat hij op 25 (18 plus 7, dan blijft hij op 25). Na twintig keer `koeler()` staat hij op 10.
+**a.** (T2) Na tien keer `warmer()` staat hij op 25 (18 plus 7, dan blijft hij op 25). Na twintig keer `koeler()` staat hij op 10.
 
-**b.** 18. Elke thermostaat heeft zijn eigen `instelling`. Bij het tweede object is hij 19 na één keer `warmer()`, en het eerste object blijft zoals het was.
+**b.** (T2) 18. Elke thermostaat heeft zijn eigen `instelling`. Bij het tweede object is hij 19 na één keer `warmer()`, en het eerste object blijft zoals het was.
 
-## Opdracht 7
+## Opdracht 7 (T2)
 
 ```python
 class Rekening:
@@ -141,11 +141,15 @@ Bij het programma van opdracht 2 is de geschiedenis van `noor`: `[('storten', 15
 
 ## Exit-ticket (slide 16)
 
-1. `a.helderheid` is 6 en `b.helderheid` is 5.
-2. ```python
+1. (T1) `a.helderheid` is 6 en `b.helderheid` is 5. Veelgemaakte fouten: 6 en 6 (denkt dat `self` alle lampen is) of 5 en 5 (ziet de aanroep niet).
+2. (T2) Bijvoorbeeld:
+
+   ```python
    def dimmen(self):
        if self.helderheid > 0:
            self.helderheid = self.helderheid - 1
    ```
-3. Bijvoorbeeld: gegevens en gedrag zitten samen in één object; je gebruikt het object via zijn methoden; het object bewaakt zijn eigen gegevens.
-4. Vrije vraag.
+
+   Veelgemaakte fouten: `self` weglaten in de parameters of bij `helderheid` (dan een `UnboundLocalError` of `NameError`), en de controle `if` vergeten (dan wordt de helderheid negatief).
+3. (R) Bijvoorbeeld: gegevens en gedrag zitten samen in één object; je gebruikt het object via zijn methoden; het object bewaakt zijn eigen gegevens. Veelgemaakte antwoorden: "het gebruikt klassen" of "het is sneller", zonder de twee kenmerken.
+4. Vrije vraag, geen label.

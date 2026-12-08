@@ -16,9 +16,9 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. uitleggen waarom gegevens in variabelen verdwijnen als het programma stopt, en gegevens in een bestand niet;
-2. een tekstbestand regel voor regel lezen met `with open(naam, encoding="utf-8") as bestand:` en een `for`-lus, en de regels zonder regeleinde in een lijst zetten met `strip()`;
-3. tekst naar een bestand schrijven met de modus `"w"` of `"a"` en `write`, met `\n` aan het eind van elke regel, en voorspellen wat er daarna in het bestand staat.
+1. **uitleggen** waarom gegevens in variabelen verdwijnen als het programma stopt, en gegevens in een bestand niet (begrijpen). Je laat het zien door dat in twee zinnen op te schrijven;
+2. een tekstbestand regel voor regel **lezen** met `with open(naam, encoding="utf-8") as bestand:` en een `for`-lus, en de regels zonder regeleinde in een lijst zetten met `strip()` (toepassen). Je laat het zien door op te schrijven wat er in de lijst zit;
+3. tekst naar een bestand **schrijven** met de modus `"w"` of `"a"` en `write`, met `\n` aan het eind van elke regel (toepassen). Je laat het zien door op te schrijven wat er daarna in het bestand staat.
 
 Waarom dit ertoe doet: elk programma dat iets moet onthouden, gebruikt bestanden. Een highscore, je instellingen, een boodschappenlijst, de cijferlijst van vorige les. Zonder bestand begint elk programma elke keer bij nul. Voor het practicum met een eigen programma (D1.22 tot D1.25) is dit vaak het verschil tussen een oefening en een programma dat je echt kunt gebruiken.
 
@@ -45,6 +45,8 @@ Vaste woorden in deze les: het **geheugen** (de vakjes, tijdelijk) tegenover de 
 
 Optelling: 3 + 7 + 1 + 4 + 4 + 2 + 4 + 3 + 2 + 6 + 10 + 4 = 50 minuten.
 
+Het langste stuk uitleg achter elkaar is 8 minuten (slide 7 en 8, met een wisbordvoorspelling erin). Daarna volgt controlemoment 1.
+
 Dit is een volle les: vier stappen na de ontdekking. Het kan omdat stap 1 en 2 hetzelfde programma zijn met één regel erbij, en stap 3 en 4 hetzelfde beeld met één letter verschil. Loopt de les toch uit, dan vervalt in deze volgorde: eerst klik ik op slide 8 de derde regel van het bestand (klik 8 tot en met 10) zonder zinnen door; dan doe ik bij de begeleide inoefening 1b klassikaal; dan kort ik het zelfstandig werken in tot zes minuten (havo maakt alleen 2a en 2b, vwo alleen 3a; de rest wordt huiswerk). Stap 4 (slide 11) en het exit-ticket sla ik nooit over: wie het verschil tussen `"w"` en `"a"` niet kent, wist thuis zijn eigen bestand.
 
 ## Voorkennis activeren
@@ -58,13 +60,14 @@ for naam in namen:
     print(naam)
 ```
 
-Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
+Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op. Dit is een traceervraag: wie hier fout zit, is nog niet klaar om een bestand in een lijst te lezen.
 
 - Goed antwoord: A (Sam, Noor, Daan: drie regels).
 - Wie B (Sam, Noor) kiest, denkt dat `append` de lijst niet verandert.
 - Wie C (alleen Daan) kiest, denkt dat `append` de lijst vervangt.
 - Wie D (een foutmelding) kiest, twijfelt aan de `for` over een lijst.
 - Vervolgvraag, mondeling: "Waar staan Sam, Noor en Daan terwijl het programma loopt?" In het geheugen, in het vakje `namen`. Die vraag heb ik op slide 3 nodig.
+- Tweede vraag, mondeling, uit S.2 (een eerdere unit): "Waarom moest het stappenplan voor de robot zo precies zijn?" Een computer doet wat er staat, niet wat je bedoelt. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Dat heb ik straks nodig bij `\n`: `write` zet alleen wat ik opschrijf.
 
 Ik haal precies deze twee dingen op omdat de les erop leunt: een bestand lees je met dezelfde `for`-lus, en met `append` zet je de regels in een lijst.
 
@@ -92,6 +95,10 @@ Over `encoding="utf-8"` zeg ik één zin bij stap 1: "Dit zet je er altijd bij, 
 
 Bewust niet in deze les: wat er gebeurt als het bestand niet bestaat (`FileNotFoundError`: vwo in opdracht 5, havo komt het tegen in opdracht 3c met een tip erbij), een regel in stukken knippen met `split()` (vwo, opdracht 6), de `csv`-module en JSON, en `try` en `except`.
 
+**Verbinding:** op slide 4 verbind ik het bestand met de agenda van de leerling: wat je opschrijft, staat er morgen nog. Op slide 8 verbind ik `strip()` met `lower()` uit D1.15: een methode van tekst die een nieuwe tekst teruggeeft.
+
+**Demo's (slide 3, 7 en 11).** De klas voorspelt eerst op het wisbordje. Op slide 3 let ze op wat er na de herstart in de lijst zit, op slide 7 op wat er tussen de regels op het scherm staat, op slide 11 op welke namen er na afloop in het bestand staan. Daarna verklaart een leerling het resultaat in eigen woorden: waarom Sam weg is, waar de lege regels vandaan komen (op slide 8), waarom Sam en Noor weg zijn.
+
 **Ontdekken (slide 3 tot en met 5, 7 minuten).**
 
 1. Slide 3, klik 1 tot en met 4 (2 minuten). Een gastenboek van vier regels: een lege lijst, `input`, `append`, `print`. Niets nieuws. Ik speel het af en typ Sam. Uitvoer: `Gasten: ['Sam']`.
@@ -102,6 +109,8 @@ Bewust niet in deze les: wat er gebeurt als het bestand niet bestaat (`FileNotFo
 6. Slide 5. De ontdekking in één zin: het geheugen is tijdelijk, een bestand blijft. Nu pas de naam.
 
 ## Voordoen (hardop denken)
+
+Ik loop de code regel voor regel na en noem de waarden hardop. Haakt een leerling af (kan niet zeggen wat er in `regel` zit), dan ga ik een klik terug en doe ik die ronde nog eens met het geheugen erbij.
 
 Op slide 7, 8, 10 en 11 staat boven het programma en daaronder het bestand `gasten.txt` op de schijf. Eén klik per denkstap.
 
@@ -160,7 +169,7 @@ Mijn vuistregel: "`"w"` als je programma de hele lijst in het geheugen heeft en 
 
 ## Begeleide inoefening en controle van begrip
 
-Drie controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. De voorspellingen op slide 3, 4, 7 en 11 zijn geen controlemomenten: ze komen vóór de uitleg en het antwoord hoeft nog niet goed te zijn.
+Drie controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Na een vraag wacht ik minstens drie seconden en bij een mondelinge vraag kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort, voordat het zelfstandig werken begint. De voorspellingen op slide 3, 4, 7 en 11 zijn geen controlemomenten: ze komen vóór de uitleg en het antwoord hoeft nog niet goed te zijn.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -173,7 +182,7 @@ Doel 1 (uitleggen waarom een bestand blijft en een variabele niet) controleer ik
 **Begeleide inoefening (slide 13, 6 minuten), werkblad opdracht 1.** Een bestand `boodschappen.txt` met drie regels: brood, kaas, appels. Op papier.
 
 - 1a: lezen en printen met een streepje ervoor. Ik speel de computer op het bord, de klas zegt voor (ik doe, jullie helpen).
-- 1b: twee keer `write` met `"a"`, in tweetallen (wij doen). Achter thee staat geen regeleinde.
+- 1b: twee keer `write` met `"a"`, in tweetallen (wij doen). Ik stel de tweetallen samen, met twee rollen: de een schrijft en zegt wat hij doet, de ander denkt mee en let op fouten. Ze wisselen bij 1c. Achter thee staat geen regeleinde.
 - 1c: alleen (jij doet). Het programma leest het bestand van 1b in een lijst en schrijft met `"w"` twee elementen terug. Daarna op het wisbordje de inhoud van het bestand.
 
 Wat de foute antwoorden betekenen:
@@ -190,18 +199,29 @@ Wat de foute antwoorden betekenen:
 
 **Slide 14, 10 minuten.** Alleen starten als moment 2 en 3 goed gingen. Anders doe ik 1c samen op het bord en kort ik het zelfstandig werken in; wat dan niet lukt, wordt huiswerk.
 
-Voor de leerlingen beginnen, zeg ik: "Bewaar je programma eerst in je eigen map. Het tekstbestand komt in dezelfde map."
+Voordat de leerlingen beginnen, zeg ik: "Bewaar je programma eerst in je eigen map. Het tekstbestand komt in dezelfde map."
 
-| Opdracht | Inhoud | Havo | Vwo |
-| --- | --- | --- | --- |
-| 2 | Een bestand schrijven, het openen in een teksteditor, `"w"` en `"a"` uitproberen, het bestand teruglezen | in de les | overslaan |
-| 3a | Het gastenboek dat onthoudt | in de les | in de les |
-| 3b, 3c | Het gastenboek met nummers, en zonder dubbele namen | huiswerk | overslaan |
-| 4 | Vier voorspellingen op papier | huiswerk | huiswerk |
-| 5a, 5b | Een highscore: `FileNotFoundError` lezen en oplossen, een getal lezen en schrijven | overslaan | in de les |
-| 5c | Waarom `str()` nodig is, en waarom hier `"w"` | overslaan | huiswerk |
-| 6 | Een tabel in een tekstbestand inlezen als lijst van dictionaries, met `split(";")` als gegeven regel | overslaan | huiswerk |
-| 7 | Een boodschappenlijst met een menu | extra | extra |
+De instructie telt mee in de tien minuten en staat ook op de slide:
+
+- Wat: havo opdracht 2, dan 3a; vwo opdracht 3a, dan 5a en 5b.
+- Hoe: alleen, op de computer. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: tien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 7.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo |
+| --- | --- | --- | --- | --- |
+| 2 | vastzetting | Een bestand schrijven, het openen in een teksteditor, `"w"` en `"a"` uitproberen, het bestand teruglezen | in de les | overslaan |
+| 3a | synthese | Het gastenboek dat onthoudt | in de les | in de les |
+| 3b, 3c | synthese | Het gastenboek met nummers, en zonder dubbele namen | huiswerk | overslaan |
+| 4 | vastzetting | Vier voorspellingen op papier | huiswerk | huiswerk |
+| 5a, 5b | verdieping | Een highscore: `FileNotFoundError` lezen en oplossen, een getal lezen en schrijven | overslaan | in de les |
+| 5c | verdieping | Waarom `str()` nodig is, en waarom hier `"w"` | overslaan | huiswerk |
+| 6 | verdieping | Een tabel in een tekstbestand inlezen als lijst van dictionaries, met `split(";")` als gegeven regel | overslaan | huiswerk |
+| 7 | synthese | Een boodschappenlijst met een menu | extra | extra |
+
+Wie bij moment 2 of 3 fout had, werkt de eerste minuten met mij aan de makkelijkste opdracht (havo 2a, vwo 3a) en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 en 3a vraag ik "Wat is je volgende stap?", bij 4 en 5 "Hoe controleer je dat?".
 
 Wat de leerling in tien minuten doet. Havo: opdracht 2a tot en met 2d: vier regels overtypen, het bestand bekijken, drie keer iets veranderen en opnieuw uitvoeren, drie regels schrijven om terug te lezen (7 minuten), daarna 3a beginnen: zeven regels (3 minuten; wat niet af is, is huiswerk). Vwo: 3a (4 minuten), daarna 5a en 5b (6 minuten).
 
@@ -213,12 +233,12 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden, en langs de 
 
 **Slide 15, 4 minuten.** Vier vragen op een briefje, naam erop, inleveren bij de deur. Op de slide staat een programma dat `dieren.txt` in de lijst `dieren` leest met `append(regel.strip())`.
 
-1. Waarom is een lijst na het stoppen weg en een bestand niet? (doel 1)
+1. Waarom is een lijst na het stoppen weg en een bestand niet? (doel 1, antwoord: het geheugen wordt leeg, de schijf niet)
 2. In `dieren.txt` staan kat en hond. Wat zit er in `dieren`? (doel 2, antwoord: `["kat", "hond"]`)
 3. Daarna schrijf je `"vis\n"` met modus `"w"`. Wat staat er in het bestand? (doel 3, antwoord: alleen vis)
 4. Wat snap je nog niet?
 
-Na de les sorteer ik de briefjes op vraag 3. Wie drie dieren opschrijft, haalt `"w"` en `"a"` door elkaar. Die leerlingen spreek ik aan voor ze thuis aan opdracht 3 beginnen, of ik schrijf het op hun briefje.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, anders … %. Vraag 2: `["kat", "hond"]` … %, met regeleinde … %, anders … %. Vraag 3: alleen vis … %, drie dieren … %, anders … %. Wie drie dieren opschrijft, haalt `"w"` en `"a"` door elkaar. Is minder dan 80% goed bij vraag 3, dan zet ik aan het begin van de volgende les, voordat die begint, de twee modi nog eens op het bord (`"w"` maakt leeg, `"a"` voegt toe). Die leerlingen spreek ik ook aan voor ze thuis aan opdracht 3 beginnen, of ik schrijf het op hun briefje.
 
 Slide 16 is de vooruitblik: je programma's worden groter. Hoe houd je overzicht?
 
@@ -231,16 +251,22 @@ Slide 16 is de vooruitblik: je programma's worden groter. Hoe houd je overzicht?
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een programma onthoudt zijn variabelen tot de volgende keer | Voorspelt Sam en Noor op slide 3 | Slide 3, klik 5: het geheugen wordt leeg |
-| `write` zet net als `print` zelf een regeleinde | Antwoord B bij moment 2; alles op één regel bij opdracht 2c | Slide 10, klik 4: write schrijft precies wat je geeft |
-| `"w"` schrijft erbij | Voorspelling op slide 11; drie dieren bij het exit-ticket | Slide 11, klik 1: leeg bij het openen |
-| Een regel uit een bestand is alleen de tekst die je ziet | Lege regels in de uitvoer; `if regel == "Sam"` is nooit waar | Slide 8, klik 2: `"Sam\n"` in het vakje. Opdracht 4c |
-| `strip()` verandert de variabele zelf | Schrijft `regel.strip()` op een eigen regel en print daarna `regel`. Dezelfde fout als bij `naam.upper()` in D1.15 (moment 3 daar) | Slide 8, klik 3: een methode geeft een nieuwe tekst terug, en die gaat in `naam` |
-| Na het blok van `with` zijn de gelezen gegevens weg | Antwoord D bij moment 1 | Het bestand is dicht; de lijst staat in het geheugen |
-| In een bestand kun je getallen bewaren | `TypeError` bij `write(score)` in opdracht 5 | Alles in een tekstbestand is tekst: `str()` bij schrijven, `int()` bij lezen |
-| Het tekstbestand staat "in het programma" | Leerling kan het bestand niet vinden | Opdracht 2a: het bestand openen in de map, met een teksteditor |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Bestand | bestand | Een plek op de schijf waar gegevens blijven staan als het programma stopt | `gasten.txt` | Een lijst in het geheugen |
+| Regeleinde | regeleinde | Het onzichtbare teken `\n` aan het eind van elke regel | `"Sam\n"` | Een spatie |
+| Modus | modus | De letter in `open` die zegt wat je met het bestand doet | `"w"` en `"a"` | De bestandsnaam |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een programma onthoudt zijn variabelen tot de volgende keer | Voorspelt Sam en Noor op slide 3 | Eerst laten voorspellen (slide 3, na klik 4) | Slide 3, klik 5: het geheugen wordt leeg | Hypothese |
+| `write` zet net als `print` zelf een regeleinde | Antwoord B bij moment 2; alles op één regel bij opdracht 2c | Op slide 10 vragen wat er gebeurt zonder `+ "\n"` | Slide 10, klik 4: write schrijft precies wat je geeft | Hypothese |
+| `"w"` schrijft erbij | Voorspelling op slide 11; drie dieren bij het exit-ticket | Op slide 11 eerst laten voorspellen | Slide 11, klik 1: leeg bij het openen | Hypothese |
+| Een regel uit een bestand is alleen de tekst die je ziet | Lege regels in de uitvoer; `if regel == "Sam"` is nooit waar | Op slide 7 de lege regels onthouden en op slide 8 verklaren | Slide 8, klik 2: `"Sam\n"` in het vakje. Opdracht 4c | Hypothese |
+| `strip()` verandert de variabele zelf | Schrijft `regel.strip()` op een eigen regel en print daarna `regel`. Dezelfde fout als bij `naam.upper()` in D1.15 (moment 3 daar) | Bij `lower` uit D1.15 aansluiten (slide 8) | Slide 8, klik 3: een methode geeft een nieuwe tekst terug, en die gaat in `naam` | Hypothese |
+| Na het blok van `with` zijn de gelezen gegevens weg | Antwoord D bij moment 1 | Zeggen dat alleen het bestand dicht gaat (slide 7, klik 8) | Het bestand is dicht; de lijst staat in het geheugen | Hypothese |
+| In een bestand kun je getallen bewaren | `TypeError` bij `write(score)` in opdracht 5 | Bij stap 3 zeggen dat `write` tekst wil | Alles in een tekstbestand is tekst: `str()` bij schrijven, `int()` bij lezen | Hypothese |
+| Het tekstbestand staat "in het programma" | Leerling kan het bestand niet vinden | Vooraf zeggen: bewaar het programma in je eigen map | Opdracht 2a: het bestand openen in de map, met een teksteditor | Hypothese |
 
 ## Materiaal
 
@@ -252,4 +278,4 @@ Slide 16 is de vooruitblik: je programma's worden groter. Hoe houd je overzicht?
 - Leerlingen moeten een `.txt`-bestand kunnen openen en maken met een teksteditor (Kladblok, Teksteditor, of het tabblad voor bestanden in Thonny). Geen Word: dat bewaart geen kale tekst.
 - Deze les toont geen foutmelding op een slide. De foutmeldingen op het werkblad en in de antwoorden (`FileNotFoundError: [Errno 2] No such file or directory: 'highscore.txt'`, `io.UnsupportedOperation: not writable`, `TypeError: write() argument must be str, not int`) zijn die van Python 3.11 en nieuwer (nagelopen met Python 3.13); de laatste regel is in oudere versies van Python 3 gelijk. Vanaf 3.11 staat er in de melding ook een regel met `~` en `^` onder het stuk code waar het misging.
 - Over `encoding="utf-8"`: zonder dit argument kiest Python op Windows tot en met versie 3.14 een andere codering, en dan gaan é en ë mis zodra een bestand van de ene computer naar de andere gaat. Daarom staat het in elk voorbeeld.
-- Slide 3, 7, 8, 10 en 11 gebruiken het eigen onderdeel `BestandSpoor`: de code, de uitvoer, het bestand op de schijf en het geheugen. Boven staat de code over de hele breedte (20 pixels, net als in `CodeSpoor`, zodat de lange regel met `with open` achter in het lokaal leesbaar is), daaronder de uitvoer, het bestand en het geheugen naast elkaar. Het lijkt op het gedeelde `CodeSpoor`, met het bestand erbij en met een geheugen dat leeg wordt als het programma stopt. Het beeld hangt alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.
+- Slide 3, 7, 8, 10 en 11 gebruiken het eigen onderdeel `BestandSpoor`: de code, de uitvoer, het bestand op de schijf en het geheugen. Boven staat de code over de hele breedte (20 pixels, net als in `CodeSpoor`, zodat de lange regel met `with open` achter in het lokaal leesbaar is), daaronder de uitvoer, het bestand en het geheugen naast elkaar. Het lijkt op het gedeelde `CodeSpoor`, met het bestand erbij en met een geheugen dat leeg wordt als het programma stopt. Het beeld hangt alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld. Doel van `BestandSpoor`: het dient doel 1 (slide 3), doel 2 (slide 7 en 8) en doel 3 (slide 10 en 11).

@@ -4,7 +4,7 @@ Alle code is uitgevoerd met Python 3.13. De foutmeldingen zijn die van Python 3.
 
 ## Ontdekken
 
-**a.**
+**a.** (T1)
 
 ```text
 Noor 2
@@ -13,9 +13,9 @@ Daan 2
 
 Daarna stopt het programma met een foutmelding. De laatste regel daarvan is `KeyError: 'levens'`.
 
-**b.** Python stopt op regel 2, in de functie `raak` (aangeroepen vanaf regel 13). De fout is gemaakt op regel 9: daar staat `"leven"` in plaats van `"levens"`. De melding wijst dus naar een regel waar niets mis mee is.
+**b.** (T2) Python stopt op regel 2, in de functie `raak` (aangeroepen vanaf regel 13). De fout is gemaakt op regel 9: daar staat `"leven"` in plaats van `"levens"`. De melding wijst dus naar een regel waar niets mis mee is.
 
-**c.**
+**c.** (T1)
 
 ```python
 def maak_speler(naam):
@@ -29,11 +29,11 @@ yara = maak_speler("Yara")
 
 Ook goed: `return {"naam": naam, "levens": 3}` op één regel. De sleutels staan nu op één plek. Elke speler die met deze functie wordt gemaakt, heeft dezelfde sleutels.
 
-**d.** Ze krijgen allebei een speler als eerste (en enige) parameter, en doen iets met de gegevens van die ene speler. Het zijn functies van een speler. `maak_speler` hoort er ook bij: die maakt een speler.
+**d.** (I) Ze krijgen allebei een speler als eerste (en enige) parameter, en doen iets met de gegevens van die ene speler. Het zijn functies van een speler. `maak_speler` hoort er ook bij: die maakt een speler.
 
 ## Opdracht 1
 
-**a.**
+**a.** (T1)
 
 ```python
     def leeft(self):
@@ -42,7 +42,7 @@ Ook goed: `return {"naam": naam, "levens": 3}` op één regel. De sleutels staan
 
 Ook goed is een versie met `if` en `else` die `True` of `False` teruggeeft. De vergelijking `self.levens > 0` is zelf al `True` of `False`.
 
-**b.**
+**b.** (T1)
 
 ```python
     def genees(self, aantal):
@@ -51,7 +51,7 @@ Ook goed is een versie met `if` en `else` die `True` of `False` teruggeeft. De v
 
 Veelgemaakte fouten: `self` vergeten als eerste parameter (`def genees(aantal):`), `levens` zonder `self.` ervoor, of `self.levens = aantal` (dan worden de levens vervangen en niet opgeteld).
 
-**c.**
+**c.** (T1)
 
 ```text
 6 2
@@ -64,14 +64,14 @@ Veelgemaakte fouten: `6 3` (vergeten dat `daan.raak()` de kaart van daan verande
 
 ## Opdracht 2
 
-**a.** Twee objecten. Na regel 14:
+**a.** (T1) Twee objecten. Na regel 14:
 
 | naamkaartje | klasse | naam | soort | honger |
 | --- | --- | --- | --- | --- |
 | `bo` | Huisdier | "Bo" | "hond" | 5 |
 | `mik` | Huisdier | "Mik" | "kat" | 5 |
 
-**b.**
+**b.** (T1)
 
 ```text
 Bo is een hond met honger 1
@@ -80,15 +80,15 @@ Mik is een kat met honger 3
 
 Bo eet twee keer: 5, 3, 1. Mik eet één keer: 5, 3.
 
-**c.** Het object van `mik`: op regel 17 staat `mik` voor de punt.
+**c.** (T1) Het object van `mik`: op regel 17 staat `mik` voor de punt.
 
-**d.** `__init__` van `Huisdier` heeft naast `self` twee parameters, `naam` en `soort`. Er is maar één waarde meegegeven, dus `soort` krijgt geen waarde. Python maakt het object dan niet.
+**d.** (I) `__init__` van `Huisdier` heeft naast `self` twee parameters, `naam` en `soort`. Er is maar één waarde meegegeven, dus `soort` krijgt geen waarde. Python maakt het object dan niet.
 
 Dit is handiger dan bij Yara, omdat de fout nu meteen komt op de regel waar hij is gemaakt. Bij de dictionary ging het maken goed en kwam de melding pas later, op een andere regel. Een huisdier zonder soort kan niet eens ontstaan.
 
 ## Opdracht 3
 
-**a. en b.**
+**a.** (T2) en **b.** (T2)
 
 ```python
 class Rekening:
@@ -121,7 +121,7 @@ Veelgemaakte fouten:
 - `self.saldo = 0` vergeten in `__init__`. Dan geeft de eerste `stort` een `AttributeError: 'Rekening' object has no attribute 'saldo'`.
 - De vergelijking `bedrag < self.saldo`: dan kun je niet precies je hele saldo opnemen.
 
-**c.**
+**c.** (T1)
 
 ```python
     def overzicht(self):
@@ -143,6 +143,8 @@ Rekening van Sam: 30 euro
 Elk object heeft zijn eigen `saldo`. De dubbele punt plak je met `+` aan de naam vast; met een komma zou er een spatie voor komen.
 
 ## Opdracht 4
+
+**a.** (T2), **b.** (T2), **c.** (T1) en **d.** (T1).
 
 ```python
 class Nummer:
@@ -185,7 +187,7 @@ De lus is dezelfde als in D1.17. Het verschil: `nummer["titel"]` is `nummer.tite
 
 ## Opdracht 5
 
-**a.**
+**a.** (I)
 
 1. Nee. Er komt `-10` op het scherm. Python verbiedt niemand om een attribuut van buiten de klasse te veranderen.
 2. `-2`: 3 min 5.
@@ -198,17 +200,17 @@ De lus is dezelfde als in D1.17. Het verschil: `nummer["titel"]` is `nummer.tite
             self.levens = self.levens - 1
 ```
 
-**b.** Er komt `3` op het scherm. `noor.leven = 2` maakt stil een nieuw attribuut `leven` op de kaart van noor. Het attribuut `levens` blijft 3. Dat is dezelfde soort fout als bij Yara: een toekenning aan een naam die nog niet bestaat, maakt die naam aan.
+**b.** (I) Er komt `3` op het scherm. `noor.leven = 2` maakt stil een nieuw attribuut `leven` op de kaart van noor. Het attribuut `levens` blijft 3. Dat is dezelfde soort fout als bij Yara: een toekenning aan een naam die nog niet bestaat, maakt die naam aan.
 
 Een klasse beschermt tegen een object dat scheef wordt gemaakt: `__init__` geeft elk object dezelfde attributen, en wie een waarde vergeet, krijgt meteen een melding. Een klasse beschermt niet tegen een tikfout in een toekenning aan een attribuut. Lezen van een attribuut dat niet bestaat geeft wel een melding (`AttributeError`), net als een `KeyError` bij een dictionary.
 
-**c.** Zonder `__str__` print Python iets als `<__main__.Speler object at 0x7f41...>`: de klasse en de plek in het geheugen. Met `__str__` komt er `Noor (3 levens)`.
+**c.** (T2) Zonder `__str__` print Python iets als `<__main__.Speler object at 0x7f41...>`: de klasse en de plek in het geheugen. Met `__str__` komt er `Noor (3 levens)`.
 
 `print` vraagt het object om een tekst, en Python roept daarvoor `__str__` aan. De andere methode die Python zelf aanroept is `__init__`. Aan de twee streepjes voor en na de naam zie je dat een methode zo'n vaste rol heeft.
 
 ## Opdracht 6
 
-**a. en b.**
+**a.** (T2) en **b.** (T1)
 
 ```python
 import random
@@ -232,9 +234,11 @@ print(zes.worpen, twintig.worpen)
 
 De eerste drie regels van de uitvoer zijn elke keer anders. De laatste regel is altijd `2 1`.
 
-**c.** Elke dobbelsteen telt zijn eigen worpen. Met gewone variabelen heb je er voor elke dobbelsteen een nodig (`worpen_zes`, `worpen_twintig`, ...), en moet je bij elke worp zelf de goede ophogen. Met tien dobbelstenen zijn dat tien variabelen en tien plekken waar het mis kan gaan. Als attribuut hoort de teller bij het object en houdt `gooi` hem zelf bij.
+**c.** (I) Elke dobbelsteen telt zijn eigen worpen. Met gewone variabelen heb je er voor elke dobbelsteen een nodig (`worpen_zes`, `worpen_twintig`, ...), en moet je bij elke worp zelf de goede ophogen. Met tien dobbelstenen zijn dat tien variabelen en tien plekken waar het mis kan gaan. Als attribuut hoort de teller bij het object en houdt `gooi` hem zelf bij.
 
 ## Opdracht 7
+
+(T2)
 
 ```python
 class Speler:
@@ -269,9 +273,7 @@ Elke speler krijgt in `__init__` een eigen lege lijst. Daarom blijft de rugzak v
 
 ## Exit-ticket
 
-1. `bo = Hond("Bo")`
-2. `self.trucs = self.trucs + 1`. Bij `bo.leer()` is `self` het object van `bo`: het object voor de punt.
-3. `0`. `mik` is een ander object met een eigen attribuut `trucs`. De twee aanroepen veranderen alleen de kaart van `bo`.
-4. Eigen antwoord.
-
-Veelgemaakte fouten: bij 1 `bo = Hond(self, "Bo")` of `bo = Hond.__init__("Bo")`; bij 2 `trucs = trucs + 1` zonder `self.`, of "self is de klasse Hond"; bij 3 het antwoord 2 (de leerling denkt dat alle honden één teller delen).
+1. (T1, doel 1) `bo = Hond("Bo")`. Veelgemaakte fouten: `bo = Hond(self, "Bo")` (de leerling geeft `self` zelf mee) en `bo = Hond.__init__("Bo")` (de leerling roept de maker zelf aan).
+2. (T1, doel 2) `self.trucs = self.trucs + 1`. Bij `bo.leer()` is `self` het object van `bo`: het object voor de punt. Veelgemaakte fouten: `trucs = trucs + 1` zonder `self.`, en "self is de klasse Hond".
+3. (T1, doel 3) `0`. `mik` is een ander object met een eigen attribuut `trucs`. De twee aanroepen veranderen alleen de kaart van `bo`. Veelgemaakte fout: 2 (de leerling denkt dat alle honden één teller delen).
+4. Eigen antwoord, geen label.

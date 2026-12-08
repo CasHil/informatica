@@ -2,7 +2,7 @@
 
 De terugblik wordt beoordeeld met het raamwerk "Beoordeling eindproject" in [P.1](../P.1-een-kans-zien/antwoorden.md#beoordeling-eindproject), onderdeel 10 Terugblik (10%, alleen), en voor de samenwerking onderdeel 8 (10%, alleen). Hieronder staan de uitwerkingen en voorbeelden op de drie niveaus; er komt geen tweede rubric.
 
-## Opdracht 1: Pauzehap
+## Opdracht 1 (T1): Pauzehap
 
 De zes betrokkenen (zie slide 4):
 
@@ -17,7 +17,7 @@ De zes betrokkenen (zie slide 4):
 
 Wie bij "één verliezer" de leerling zonder telefoon of "iedereen die zijn gegevens afgeeft" schrijft, heeft het punt. Wie "de kantinemedewerker" schrijft, heeft ook gelijk: hij heeft last van een piek. Het is goed als de leerling zegt: "Ik had alleen de gebruikers bedacht."
 
-## Opdracht 2: Kluslijst als voorbeeld
+## Opdracht 2 (T2): Kluslijst als voorbeeld
 
 | Wie | Gebruikt het product? | Wat wint die persoon? | Wat verliest die persoon? |
 | --- | --- | --- | --- |
@@ -32,11 +32,11 @@ Maatregel: de kinderen laten meekiezen bij het toevoegen, en een afdruk van de l
 
 Een goede maatregel is klein, iets wat de groep echt kan doen en past in een paar minuten werk, en hij hoort bij een persoon in de tabel. Een maatregel als "het product aanpassen voor iedereen" is te groot. Wie schrijft "we doen niets, het is maar een schoolproject", krijgt de vraag: "Wat als dit het echte product van Ria was?"
 
-## Opdracht 3
+## Opdracht 3 (T1)
 
 Een eigen antwoord. Een goed antwoord geeft de woorden van de gebruiker en zegt wat dat betekent voor wat het product doet. Komt er geen reactie, dan gelden de testers uit P.10, met de zin: "Er is geen reactie van de gebruiker; dit zeiden de testers."
 
-## Opdracht 4: voorbeelden op drie niveaus (niveaus van onderdeel 10 in P.1)
+## Opdracht 4 (I): voorbeelden op drie niveaus (niveaus van onderdeel 10 in P.1)
 
 Het niveau van een terugblik: 1 Begin (algemene zinnen), 2 Op niveau (voorbeeld uit het eigen project, wat het product voor de gebruiker doet, een ethische vraag en wat de groep deed), 3 Sterk (ook een concreet moment en wat je daardoor anders doet, en de ethische vraag van twee kanten).
 
@@ -60,7 +60,7 @@ Veelgemaakte fouten:
 - De ethische vraag als "geen probleem". Vraag naar wie het product niet gebruikt, en naar wat het bewaart.
 - Een moment zonder handeling voortaan ("het was lastig"). Vraag: "En wat doe je nu anders?"
 
-## Opdracht 5 (vwo): het dilemma met drie lenzen
+## Opdracht 5 (I, vwo): het dilemma met drie lenzen
 
 Dilemma voor Kluslijst: de lijst toont een ranglijst van wie de meeste klussen deed. Dat motiveert, maar wie weinig doet is voor het hele gezin zichtbaar.
 
@@ -76,7 +76,7 @@ Keuze en reden (voorbeeld): "Ik laat de ranglijst weg en toon alleen wat jij zel
 
 Eigen handelen (A4): "Als ik Kluslijst verder bouw, zet ik de ranglijst alleen aan als de gebruiker erom vraagt, en ik vertel erbij wat het met kinderen kan doen. Sterkste tegenargument: Ria wil juist een ranglijst, en zij mag beslissen over haar gezin." Wie alleen "ik vind het niet goed" schrijft, krijgt de vraag: "Welke lens gebruik je, en wat is het sterkste argument van de andere kant?"
 
-## Opdracht 6 (vwo): het product in een vakgebied
+## Opdracht 6 (I, vwo): het product in een vakgebied
 
 | Onderdeel | Voorbeeld voor Kluslijst |
 | --- | --- |
@@ -92,9 +92,9 @@ Een leerling die zegt "mijn test bewijst dat het werkt", krijgt de vraag: "Voor 
 
 ## Exit-ticket
 
-1. Een persoon uit de tabel die het product niet gebruikt, met wat hij verliest, en één kleine maatregel. Bijvoorbeeld: opa kan de lijst niet zien; de groep hangt een afdruk op de koelkast.
-2. Een moment: wanneer, wat er gebeurde, wat je voortaan doet. "In les 6 maakten we dezelfde functie; voortaan schrijf ik op wie wat doet."
-3. Vwo: "Niet dat gezinnen eerlijker verdelen, en niet dat ik alle problemen vond." Havo: een kant van de ethische vraag die ze eerst niet zagen, bijvoorbeeld wat de afdruk voor opa kost.
+1. (T2, doel 1) Een persoon uit de tabel die het product niet gebruikt, met wat hij verliest, en één kleine maatregel. Bijvoorbeeld: opa kan de lijst niet zien; de groep hangt een afdruk op de koelkast. Veelgemaakt: alleen een gebruiker noemen, of een maatregel die alles oplost.
+2. (T2, doel 2) Een moment: wanneer, wat er gebeurde, wat je voortaan doet. "In les 6 maakten we dezelfde functie; voortaan schrijf ik op wie wat doet." Veelgemaakt: "ik ga beter plannen" of "meer communiceren".
+3. (I, doel 3) Vwo: "Niet dat gezinnen eerlijker verdelen, en niet dat ik alle problemen vond." Havo: een kant van de ethische vraag die ze eerst niet zagen, bijvoorbeeld wat de afdruk voor opa kost. Veelgemaakt: "mijn test bewijst dat het werkt".
 
 ## Wat ik zoek bij het nakijken
 

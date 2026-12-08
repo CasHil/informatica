@@ -18,13 +18,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. een IPv4-adres beoordelen (vier getallen van 0 tot en met 255) en uitleggen waarom er IPv6 is;
-2. met een DNS-tabel een naam omzetten in een adres en zeggen wat er gebeurt als de naam er niet in staat;
-3. de route van een pakketje volgen met de tabellen van de routers en uitleggen dat elke router alleen de volgende stap kent.
+1. **uitleggen** wat een IPv4-adres is (vier getallen van 0 tot en met 255) en waarom er IPv6 is (begrijpen). Je laat het zien door bij 198.51.100.256 te zeggen of het kan en waarom, en in één zin op te schrijven waarom IPv6 nodig is;
+2. met een DNS-tabel een naam **omzetten** in een adres (toepassen). Je laat het zien door het adres van school.example.nl op te zoeken en te zeggen wat er gebeurt als de naam er niet in staat;
+3. de route van een pakketje **volgen** met de tabellen van de routers (toepassen). Je laat het zien door bij een pakketje voor 203.0.113.9 de volgende router aan te wijzen en in één zin te zeggen dat een router niet de hele route kent.
 
 Waarom dit ertoe doet: elke keer dat je een app opent of een site bezoekt, zoekt je telefoon eerst een adres op en kiezen tientallen routers de weg zonder dat jij er iets van merkt. Wie dit snapt, kan een foutmelding als "server niet gevonden" in één zin plaatsen.
 
-De doelen staan op slide 5, na het rollenspel. Dat is een bewuste keuze: de leerlingen ontdekken eerst zelf dat een naam geen adres is en dat niemand de hele route kent. De doelen noemen die ontdekking anders te vroeg.
+De doelen staan op slide 5, na het rollenspel. Dat is een bewuste keuze: de leerlingen ontdekken eerst zelf dat een naam geen adres is en dat niemand de hele route kent. De doelen noemen die ontdekking anders te vroeg. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -42,6 +42,8 @@ De doelen staan op slide 5, na het rollenspel. Dat is een bewuste keuze: de leer
 | 0:38 | Zelfstandig werken | 17 | Loopt rond | Werkblad, eigen route |
 | 0:46 | Afsluiting | 18, 19 | Exit-ticket, vooruitblik | Vult briefje in |
 
+Het langste stuk uitleg achter elkaar is stap 3 (slide 11) of het voordoen op slide 13: ongeveer 4 minuten, telkens gevolgd door een wisbordvraag.
+
 Tijdsom: 4 (voorkennis) + 8 (ontdekken) + 1 (doelen) + 9 (stap 1 en 2) + 5 (stap 3) + 5 (stap 4 en controle 4) + 2 (stap 5) + 4 (begeleid) + 8 (zelfstandig) + 4 (afsluiting) = 50 minuten.
 
 **Loopt de les uit?** Eerst vervalt stap 5 (slide 15, de uitval van R2): ik noem het in één zin en zet opdracht 1d als huiswerk. Daarna kort ik het zelfstandig werken in: opdracht 4 (havo) en opdracht 5 (vwo) worden huiswerk. Het rollenspel en het exit-ticket sla ik nooit over.
@@ -54,7 +56,9 @@ Tijdsom: 4 (voorkennis) + 8 (ontdekken) + 1 (doelen) + 9 (stap 1 en 2) + 5 (stap
 - Wie B kiest (de hele route), denkt dat de afzender de route kent. Dat onderzoeken we straks; ik zeg: "Goed dat je dat denkt, we gaan het zo controleren."
 - Wie A kiest (alleen de boodschap), denkt aan een brief zonder envelop.
 - Wie D kiest, verwart de buitenkant van het pakketje met een snelheid. Laat de klas de drie dingen van E1.6 opnoemen.
+- Tweede vraag, mondeling, uit C4.1: "Een byte heeft acht bits. Wat is het grootste getal dat erin past?" Goed: 255. Dat heb ik straks nodig bij de vorm van een IPv4-adres. Zegt een leerling 256 of 8, dan zeg ik het antwoord en laat ik de rij 2, 4, 8 tot 256 op het bord zien.
 - Vervolgvraag, mondeling: "Waar komt het adres van de ontvanger vandaan?" Dat is de opmaat naar het rollenspel.
+- Uitkomst van het exit-ticket van E1.6: was minder dan 80% goed bij vraag 2, dan stel ik eerst mondeling: "Een stuk mist. Wat vraagt de ontvanger opnieuw?" (alleen dat stuk). Was vraag 3 onder de 80%, dan laat ik één leerling de vier netwerklagen noemen. Dat kost samen hoogstens een minuut.
 
 ## Uitleg in kleine stappen
 
@@ -77,6 +81,10 @@ Opstelling vóór de bel (zodat het geen tijd kost): Sam links vooraan, DNS naas
 2. **Ronde 2 (3 minuten).** Sam vraagt het adres aan DNS (dat leest in zijn boek), krijgt 203.0.113.80 terug en schrijft een nieuw pakketje met dat adres. R1 leest het begin (203.0.113), zoekt in zijn tabel en geeft het door aan R2. R2 en R3 doen hetzelfde. De server bezorgt de boodschap.
 3. **Ronde 3 (1 minuut).** R2 gaat zitten ("uitgevallen"). R1 heeft een reserveregel (R4). De klas ziet dat het alsnog aankomt.
 4. **Nabespreking (1 minuut).** De kijkers zeggen wie de hele route kende. Antwoord: niemand. Ik zeg tot slide 4 niets over routeren of DNS.
+
+**Verbinding:** op slide 6 zeg ik dat het IPv4-adres het Aan en Van uit E1.6 is (de laag internet), en op slide 13 laat ik de reis van het pakketje zien als hetzelfde als wat de zeven leerlingen op slide 3 deden (van spel naar schema).
+
+**Demo (slide 15).** De klas voorspelt wat R1 doet als R2 uitvalt. Ik zeg waarop ze letten: welke regel van de tabel R1 neemt. Daarna verklaart een leerling waarom de route niet vastligt.
 
 Vragen die helpen: "Wat kan R1 niet?", "Wat weet R2 over Sam?", "Waarom kijkt R1 naar het begin?"
 
@@ -101,7 +109,7 @@ Vanaf klik 5 laat ik de klas de drie zinnen meezeggen. Ik benadruk dat de laatst
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -130,15 +138,26 @@ Wat de foute antwoorden betekenen:
 
 **Slide 17, 8 minuten.** Alleen starten als moment 4 en 5 goed gingen. Anders eerst opdracht 1c klassikaal en de tijd voor zelfstandig werken inkorten.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 2 | Adressen beoordelen (a en c; b is extra) | in de les | in de les | 2 |
-| 3 | DNS opzoeken | in de les | in de les (a en c) | 2 (vwo 1,5) |
-| 4 | Een traceroute lezen | in de les | extra | 4 |
-| 5 | IPv6 narekenen, DNS in stappen | extra | in de les (a en b) | 4,5 |
-| 6 | Python: `geldig_ipv4` schrijven | huiswerk | huiswerk | 15 tot 20 met computer |
+De instructie telt mee in de acht minuten en staat ook op de slide:
 
-Havo: 2 + 2 + 4 = 8 minuten. Vwo: 2 + 1,5 + 4,5 = 8 minuten. Opdracht 6 en 1d zijn extra. Computers heb ik in de les niet nodig.
+- Wat: havo opdracht 2, 3 en 4; vwo opdracht 2, 3 en 5.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: acht minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat huiswerk heet, doe je thuis.
+- Klaar: opdracht 1d of opdracht 6.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 2 | vastzetting | Adressen beoordelen (a en c; b is extra) | in de les | in de les | 2 |
+| 3 | vastzetting | DNS opzoeken | in de les | in de les (a en c) | 2 (vwo 1,5) |
+| 4 | verdieping | Een traceroute lezen | in de les | extra | 4 |
+| 5 | verdieping | IPv6 narekenen, DNS in stappen | extra | in de les (a en b) | 4,5 |
+| 6 | synthese | Python: `geldig_ipv4` schrijven | huiswerk | huiswerk | 15 tot 20 met computer |
+
+Havo: 2 + 2 + 4 = 8 minuten. Vwo: 2 + 1,5 + 4,5 = 8 minuten. Opdracht 6 en 1d (verdieping) zijn extra. Computers heb ik in de les niet nodig.
+
+Wie bij moment 4 of 5 fout had, werkt de eerste minuten met mij aan opdracht 1c en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 en 3 vraag ik "Hoe controleer je dat?", bij opdracht 4 en 5 "Wat is je volgende stap?".
 
 **Huiswerk (geschat).** Havo: wat van opdracht 4 niet af is (5 minuten) en opdracht 6a (15 minuten, met computer). Vwo: opdracht 5c (5 minuten) en opdracht 6 (20 minuten, met computer).
 
@@ -151,32 +170,38 @@ Havo: 2 + 2 + 4 = 8 minuten. Vwo: 2 + 1,5 + 4,5 = 8 minuten. Opdracht 6 en 1d zi
 3. Kent een router de hele route? Leg uit. (doel 3; nee, alleen de volgende stap voor het begin van het adres)
 4. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 3. Wie "ja" schrijft, krijgt als huiswerk opdracht 1d en een korte uitleg aan het begin van E1.8. Slide 19 is de vooruitblik op E1.8: het pakketje is er, maar wat zegt de browser tegen de server?
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: goed … %, fout … %. Vraag 3: "nee, alleen de volgende stap" … %, "ja" … %, anders … %. Wie "ja" schrijft, krijgt als huiswerk opdracht 1d. Is minder dan 80% goed bij vraag 3, dan stel ik aan het begin van E1.8 bij de ophaalvraag één extra mondelinge vraag: "Welk deel van het adres leest een router?" Slide 19 is de vooruitblik op E1.8: het pakketje is er, maar wat zegt de browser tegen de server?
 
 ## Differentiatie havo/vwo
 
-- **Havo:** het idee en de handeling: adressen beoordelen, een naam opzoeken, een route volgen met tabellen, een traceroute lezen.
-- **Vwo:** opdracht 5. Eerst narekenen hoeveel keer zoveel IPv6-adressen er zijn als IPv4-adressen (2⁹⁶), daarna DNS in stappen: een naam wordt niet in één boek opgezocht maar via een reeks servers (wortel, .nl, de server van example.nl). Dat laat zien dat een groot systeem uit afspraken en kleine onderdelen bestaat, niet uit één centraal boek.
+- **Havo:** het idee en de handeling: adressen beoordelen en een naam opzoeken (vastzetting), een route volgen met tabellen en een traceroute lezen (verdieping).
+- **Vwo:** opdracht 5 (verdieping). Eerst narekenen hoeveel keer zoveel IPv6-adressen er zijn als IPv4-adressen (2⁹⁶), daarna DNS in stappen: een naam wordt niet in één boek opgezocht maar via een reeks servers (wortel, .nl, de server van example.nl). Dat laat zien dat een groot systeem uit afspraken en kleine onderdelen bestaat, niet uit één centraal boek.
 - **Sneller klaar (beide):** opdracht 6, in Python controleren of een tekst een geldig IPv4-adres is.
 - **Meer steun nodig:** opdracht 1b met de route al half ingevuld, en de rolkaart van R2 als hulpmiddel (de tabel op een briefje).
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een naam kan direct op het pakketje | Leerling schrijft in het rollenspel Aan: example.com | Ronde 1 van het rollenspel: R1 kan niets met een naam |
-| Een router kent de hele route | Antwoord B bij de voorkennisvraag, antwoord C bij controle 4 | Rollenspel: R2 weet niet wie Sam is |
-| De laatste getallen van het adres bepalen de route | Leerling kijkt bij R2 naar .9 of .80 in plaats van het begin | Slide 13, klik 3: het begin is geel |
-| DNS en route zijn hetzelfde | Zegt "DNS stuurt het pakketje door" | DNS is een telefoonboek: het geeft alleen een adres, het bezorgt niets |
-| Het internet is één vaste lijn | Vindt het vreemd dat een pakketje een andere weg kan nemen | Slide 15 en opdracht 1d |
-| Een groter getal in het adres is "sneller" | Antwoord A bij controle 2 | Een adres is een naam, geen snelheid |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| IPv4-adres | adres | Vier getallen van 0 tot en met 255 met punten ertussen, het Aan en Van van een pakketje | 192.0.2.40 | school.example.nl |
+| DNS | DNS | Het telefoonboek dat een naam omzet in een adres | school.example.nl wordt 192.0.2.40 | Het bezorgen van het pakketje |
+| Router | router | Een tussenstation dat naar het begin van het adres kijkt en in zijn tabel de volgende stap opzoekt | R2 in het rollenspel | Sam of de server |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een naam kan direct op het pakketje | Leerling schrijft in het rollenspel Aan: example.com | Ronde 1 van het rollenspel eerst laten vastlopen | Ronde 1: R1 kan niets met een naam | Hypothese |
+| Een router kent de hele route | Antwoord B bij de voorkennisvraag, antwoord C bij controle 4 | De kijkers in het rollenspel laten opschrijven wie de route kende | Rollenspel: R2 weet niet wie Sam is | Hypothese |
+| De laatste getallen van het adres bepalen de route | Leerling kijkt bij R2 naar .9 of .80 in plaats van het begin | Bij elke router dezelfde drie zinnen zeggen (slide 13) | Slide 13, klik 3: het begin is geel | Hypothese |
+| DNS en route zijn hetzelfde | Zegt "DNS stuurt het pakketje door" | DNS en routers in het rollenspel door verschillende leerlingen laten spelen | DNS is een telefoonboek: het geeft alleen een adres, het bezorgt niets | Hypothese |
+| Het internet is één vaste lijn | Vindt het vreemd dat een pakketje een andere weg kan nemen | Eerst laten voorspellen wat R1 doet (slide 15) | Slide 15 en opdracht 1d | Hypothese |
+| Een groter getal in het adres is "sneller" | Antwoord A bij controle 2 | Zeggen dat een adres een naam is | Een adres is een naam, geen snelheid | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- E1.7` vanuit `tooling/projects/informatica`).
-- [Rolkaarten voor het rollenspel](kaarten.md): zeven kaarten afdrukken, drie lege pakketjes per ronde (briefjes met Aan, Van en Boodschap). Het boek van DNS is de tabel op zijn kaart.
+- [Rolkaarten voor het rollenspel](kaarten.md) (dienen doel 2 en 3: de klas ontdekt DNS en dat geen router de hele route kent): zeven kaarten afdrukken, drie lege pakketjes per ronde (briefjes met Aan, Van en Boodschap). Het boek van DNS is de tabel op zijn kaart.
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Wisbordjes en stiften (controlemomenten voor alle drie de doelen), briefjes voor het exit-ticket.
 - Computers alleen voor opdracht 6 (huiswerk). Er staan geen foutmeldingen in de les; de functie uit opdracht 6 geeft dezelfde uitvoer op Python 3.11 en nieuwer.
 - Slide 6, 11, 13 en 15 zijn klikgestuurd: terug klikken en springen werkt. Bedien ze in het venster dat de klas ziet.
 - Voorbeeldadressen: 192.0.2.0/24, 198.51.100.0/24 en 203.0.113.0/24 zijn voor voorbeelden gereserveerd (RFC 5737, 2010), 2001:db8::/32 voor IPv6 (RFC 3849, 2004). De adressen in de les horen dus bij geen echte computer, ook niet bij het echte example.com. Het echte DNS-antwoord voor example.com is een ander adres en kan veranderen. De lesbeschrijving "example.com heeft 203.0.113.80" is verzonnen; zeg dat één keer hardop (slide 3).

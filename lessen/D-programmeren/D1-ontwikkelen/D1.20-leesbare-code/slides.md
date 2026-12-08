@@ -33,6 +33,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.19: de functiekaart (naam, erin, erui
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is A: het aantal onvoldoendes, een getal.
 Wie B kiest, denkt dat de onvoldoendes zelf terugkomen. Wie C kiest, verwart hem met is_over. Wie D kiest, haalt print en return door elkaar: ik vraag hier de leerlingen door die dat op het exit-ticket van D1.19 ook deden.
+Tweede vraag, mondeling, uit S.2: "Je schreef twaalf regels korter op met herhaal 4 keer. Hoeveel regels schrijf je dan, en hoeveel opdrachten voert de robot uit?" Vier regels, en de robot doet nog steeds twaalf opdrachten. Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 Brug: "Je hebt de code van deze functie niet gezien. Toch wist bijna iedereen het. Waardoor?" Door de naam. "En als hij f2 had geheten?"
 -->
 
@@ -75,7 +76,7 @@ Invoer 12 geeft bij allebei 135.0. Het verschil is er alleen voor mensen.
 </div>
 
 <!--
-ONTDEKKEN (0:08 tot 0:10). Eerst voorspellen: "Ik typ bij allebei 12 in. Wat komt eruit?" 12 keer 12,50 is 150, min 15 is 135. Dan klikken.
+ONTDEKKEN (0:08 tot 0:10). Eerst voorspellen: "Ik typ bij allebei 12 in. Wat komt eruit?" De klas let op de uitvoer van beide programma's. 12 keer 12,50 is 150, min 15 is 135. Dan klikken.
 Het is hetzelfde programma. De computer kijkt niet naar namen, commentaar of witregels.
 Een leerling zegt in eigen woorden waarom het tweede toch beter is. Dan de naam: leesbare code. Code schrijf je één keer en lees je tien keer: je klasgenoot, je docent, en jijzelf over drie weken.
 -->
@@ -88,9 +89,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Namen kiezen die zeggen wat iets is
-- Nuttig commentaar van overbodig commentaar onderscheiden
-- Een programma in een vaste volgorde zetten
+- Geven: betere namen opschrijven
+- Beoordelen: nuttig, overbodig of fout
+- Zetten: de drie delen in volgorde
 
 </Stagger>
 
@@ -108,7 +109,7 @@ clicks: 2
 <Opknappen />
 
 <!--
-UITLEG stap 1 en VOORDOEN, hardop denken (0:11 tot 0:15). Eén nieuw idee: een naam zegt wat er in het vakje zit, of wat de functie doet. Ik knap het eerste programma op, de zinnen staan in het lesplan.
+UITLEG stap 1 en VOORDOEN, hardop denken (0:11 tot 0:15). Eén nieuw idee: een naam zegt wat er in het vakje zit, of wat de functie doet. Ik knap het eerste programma op, de zinnen staan in het lesplan. Ik loop de code regel voor regel na en noem de waarden hardop.
 Stand 0: "Ik begin bij a. Wat zit erin? Ik kijk waar hij vandaan komt: regel 6, de gebruiker typt een aantal. Dus a wordt aantal."
 Klik 1: "Ik verander de naam op elke plek waar hij staat. Vergeet ik er één, dan krijg ik een NameError." Wijs op het vakje rechts: zelfde invoer, zelfde uitvoer. Na elke verandering voer ik uit.
 Klik 2: "Een functie doet iets. Dus de naam begint met een werkwoord: bereken_totaal." Kleine letters, woorden aan elkaar met een onderstreepje.
@@ -141,7 +142,7 @@ clicks: 1
 
 <!--
 UITLEG stap 2 en VOORDOEN (0:17 tot 0:19). Eén nieuw idee: een getal dat iets betekent, zet ik bovenaan in een vakje met een naam in hoofdletters. Dat heet een constante.
-Voor de klik: "Welke getallen betekenen hier iets?" 10, 15 en 12.5.
+Voor de klik: "Welke getallen betekenen hier iets?" 10, 15 en 12.5. Een leerling verklaart waarom juist deze getallen een naam krijgen.
 Klik: "Drie vakjes bovenaan. De hoofdletters zijn een afspraak tussen programmeurs: dit vakje verander ik nergens in het programma. Gaat de korting naar 20, dan pas ik één regel aan, bovenaan."
 In D1.12 zei ik: een functie kijkt liever niet naar vakjes van het hoofdprogramma. Een constante is de uitzondering: hij verandert nooit, dus er kan niets stiekem misgaan.
 -->
@@ -251,11 +252,18 @@ Minder dan 80% goed bij de naam: drie namen van bordjes op het bord, de klas kie
 
 ---
 
-# Nu jij: maak code leesbaar
+# Nu jij: maak alleen code leesbaar
 
 - Havo: opdracht 2 en 3
 - Vwo: opdracht 3 en 4
-- Klaar? Opdracht 6
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="12" />
 
@@ -263,6 +271,8 @@ Minder dan 80% goed bij de naam: drie namen van bordjes op het bord, de klas kie
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Alleen starten als controle 5 goed ging.
 Opdracht 2 is op papier, opdracht 3 op de computer: de leerlingen typen een onleesbaar programma over en geven het tijdens het typen betere namen. De uitvoer moet 21 en 53 blijven.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Ik let op wie een naam op één plek verandert en de NameError niet snapt.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Wie bij controle 5 fout had, werkt eerst met mij aan opdracht 2a of 3a. Ik vraag bij het rondlopen "Hoe controleer je dat je uitvoer nog gelijk is?".
 Opdracht 5 is huiswerk voor iedereen.
 -->
 
@@ -286,7 +296,7 @@ def f(p, n):
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Vraag 1 hoort bij doel 1, vraag 2 bij doel 2, vraag 3 bij doel 3. Voorbeelden van goede antwoorden staan in het antwoordblad.
 Wie bij vraag 1 ook een constante voor 1.21 noemt, krijgt een compliment.
-Na de les sorteer ik op vraag 2. Wie het commentaar nuttig vindt, krijgt het briefje terug met één vraag erop: "Wat weet je door dit commentaar dat je niet aan de code zag?"
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan zet ik aan het begin van de volgende les, voordat die begint, één voorbeeld van overbodig en één van nuttig commentaar op het bord. Wie het commentaar nuttig vindt, krijgt het briefje terug met één vraag erop: "Wat weet je door dit commentaar dat je niet aan de code zag?"
 -->
 
 ---

@@ -8,9 +8,9 @@ Antwoord C: 0, 3, 4, 8. Het vakje krijgt de beginwaarde 0 en daarna drie keer ee
 
 ## Ontdekken
 
-**a.** Sam kent zijn eigen kaartje (3). Hij kan niet weten wat de anderen hebben. Hij vraagt aan Noor: wat is de som van jou en wat daarna komt?
+**a.** (T1) Sam kent zijn eigen kaartje (3). Hij kan niet weten wat de anderen hebben. Hij vraagt aan Noor: wat is de som van jou en wat daarna komt?
 
-**b.**
+**b.** (T1)
 
 | wie | kaartje | vraagt aan de buur | antwoord van de buur | zegt zelf |
 | --- | --- | --- | --- | --- |
@@ -22,17 +22,17 @@ Antwoord C: 0, 3, 4, 8. Het vakje krijgt de beginwaarde 0 en daarna drie keer ee
 
 De som van de rij is 10 (3 + 1 + 4 + 2 = 10).
 
-**c.** Op het bord is niets doorgekrast. Elk antwoord is één keer opgeschreven. Bij een lus verandert het vakje `totaal` steeds (0, 3, 4, 8, 10).
+**c.** (I) Op het bord is niets doorgekrast. Elk antwoord is één keer opgeschreven. Bij een lus verandert het vakje `totaal` steeds (0, 3, 4, 8, 10).
 
-**d.** Dan zegt Yara 2 + 5 = 7, Daan 11, Noor 12 en Sam 15. De uitkomst is 5 te groot. De som van niemand moet 0 zijn, omdat 0 niets verandert aan een som.
+**d.** (I) Dan zegt Yara 2 + 5 = 7, Daan 11, Noor 12 en Sam 15. De uitkomst is 5 te groot. De som van niemand moet 0 zijn, omdat 0 niets verandert aan een som.
 
 ## Opdracht 1
 
-**a.** 0: een lege lijst heeft geen elementen. `return 0`.
+**a.** (T1) 0: een lege lijst heeft geen elementen. `return 0`.
 
-**b.** `1 + aantal(lijst[1:])`: het eerste element telt 1 mee, de rest vraag je door.
+**b.** (T1) `1 + aantal(lijst[1:])`: het eerste element telt 1 mee, de rest vraag je door.
 
-**c.**
+**c.** (T1)
 
 | aanroep | is de lijst leeg? | wat is de rest? | antwoord van de buur | geeft terug |
 | --- | --- | --- | --- | --- |
@@ -45,7 +45,7 @@ De som van de rij is 10 (3 + 1 + 4 + 2 = 10).
 
 ## Opdracht 2
 
-**a.**
+**a.** (T1)
 
 | aanroep | rest | antwoord van de buur | geeft terug |
 | --- | --- | --- | --- |
@@ -56,7 +56,7 @@ De som van de rij is 10 (3 + 1 + 4 + 2 = 10).
 
 `som([2, 5, 1])` is **8**. Er liggen op het hoogste punt **4** kaders: de lijsten `[2, 5, 1]`, `[5, 1]`, `[1]` en `[]`.
 
-**b.**
+**b.** (T2)
 
 | aanroep | rest | antwoord van de buur | geeft terug |
 | --- | --- | --- | --- |
@@ -69,17 +69,17 @@ De som van de rij is 10 (3 + 1 + 4 + 2 = 10).
 
 ## Opdracht 3
 
-**a.** `IndexError: list index out of range`. Het gaat mis bij `som_kapot([])`: de lijst is leeg, dus `lijst[0]` bestaat niet. Er is geen basisgeval dat de lege lijst opvangt. De lijst wordt wel steeds kleiner (`[3, 1]`, `[1]`, `[]`).
+**a.** (T1) `IndexError: list index out of range`. Het gaat mis bij `som_kapot([])`: de lijst is leeg, dus `lijst[0]` bestaat niet. Er is geen basisgeval dat de lege lijst opvangt. De lijst wordt wel steeds kleiner (`[3, 1]`, `[1]`, `[]`).
 
-**b.** `RecursionError: maximum recursion depth exceeded`. In de stap staat `aantal_kapot(lijst)` in plaats van `aantal_kapot(lijst[1:])`. De lijst wordt nooit kleiner, dus de lege lijst komt nooit en het basisgeval wordt nooit gebruikt. Er komen steeds meer wachtende kaders totdat Python na ongeveer duizend kaders ingrijpt.
+**b.** (T1) `RecursionError: maximum recursion depth exceeded`. In de stap staat `aantal_kapot(lijst)` in plaats van `aantal_kapot(lijst[1:])`. De lijst wordt nooit kleiner, dus de lege lijst komt nooit en het basisgeval wordt nooit gebruikt. Er komen steeds meer wachtende kaders totdat Python na ongeveer duizend kaders ingrijpt.
 
-**c.** `product_kapot([2, 3, 4])` geeft **0**: het basisgeval 0 wordt aan het einde met alles vermenigvuldigd, dus elk product is 0. Het goede basisgeval is 1, want vermenigvuldigen met 1 verandert niets, net zoals optellen van 0 niets verandert. Het sluit aan op de lus: die begint met `totaal = 1`.
+**c.** (T2) `product_kapot([2, 3, 4])` geeft **0**: het basisgeval 0 wordt aan het einde met alles vermenigvuldigd, dus elk product is 0. Het goede basisgeval is 1, want vermenigvuldigen met 1 verandert niets, net zoals optellen van 0 niets verandert. Het sluit aan op de lus: die begint met `totaal = 1`.
 
-**d.** `aantal_een([7, 7, 7])` geeft 3: 1 + 1 + 1, de laatste aanroep ziet een lijst met één element en geeft 1. `aantal_een([])` geeft een `RecursionError`: `len([]) == 1` is niet waar en `[][1:]` is weer `[]`, dus de lijst wordt niet kleiner. Je hoeft het basisgeval alleen te veranderen in `len(lijst) == 0` met `return 0`. Vwo-bonus: de eerste versie werkt wel voor lijsten die niet leeg zijn. Een basisgeval op de lege lijst is de veiligste keuze, omdat de rest van elke lijst ooit leeg wordt.
+**d.** (I) `aantal_een([7, 7, 7])` geeft 3: 1 + 1 + 1, de laatste aanroep ziet een lijst met één element en geeft 1. `aantal_een([])` geeft een `RecursionError`: `len([]) == 1` is niet waar en `[][1:]` is weer `[]`, dus de lijst wordt niet kleiner. Je hoeft het basisgeval alleen te veranderen in `len(lijst) == 0` met `return 0`. Vwo-bonus: de eerste versie werkt wel voor lijsten die niet leeg zijn. Een basisgeval op de lege lijst is de veiligste keuze, omdat de rest van elke lijst ooit leeg wordt.
 
 ## Opdracht 4
 
-**a.**
+**a.** (T2)
 
 ```python
 def product(lijst):
@@ -90,7 +90,7 @@ def product(lijst):
 
 `product([2, 3, 4])` is 24, `product([5])` is 5 en `product([])` is 1.
 
-**b.**
+**b.** (T2)
 
 ```python
 def kwadrateer(lijst):
@@ -110,9 +110,9 @@ def omkeren(tekst):
     return omkeren(tekst[1:]) + tekst[0]
 ```
 
-**a.** `omkeren("Noor")` is `"rooN"`.
+**a.** (T2) `omkeren("Noor")` is `"rooN"`.
 
-**b.**
+**b.** (T1)
 
 | aanroep | rest | antwoord van de buur | geeft terug |
 | --- | --- | --- | --- |
@@ -123,13 +123,13 @@ def omkeren(tekst):
 
 ## Opdracht 6
 
-**a.** De kaders: `som_acc([3, 1, 4], 0)`, `som_acc([1, 4], 3)`, `som_acc([4], 4)` en `som_acc([], 8)`. In het laatste kader geeft `return totaal` de 8 terug. Die 8 gaat zonder bewerking door alle kaders terug.
+**a.** (T2) De kaders: `som_acc([3, 1, 4], 0)`, `som_acc([1, 4], 3)`, `som_acc([4], 4)` en `som_acc([], 8)`. In het laatste kader geeft `return totaal` de 8 terug. Die 8 gaat zonder bewerking door alle kaders terug.
 
-**b.** Het vakje `totaal` van de lus: het zit hier als parameter in de aanroep en wordt in elk kader als nieuwe waarde doorgegeven. Niets verandert, er komt steeds een nieuw kader met een nieuwe waarde.
+**b.** (I) Het vakje `totaal` van de lus: het zit hier als parameter in de aanroep en wordt in elk kader als nieuwe waarde doorgegeven. Niets verandert, er komt steeds een nieuw kader met een nieuwe waarde.
 
-**c.** `RecursionError: maximum recursion depth exceeded`. Ook deze versie maakt 2001 kaders: de parameter verhelpt het aantal wachtende kaders niet. Sommige talen (zoals Haskell) zien dat de aanroep het laatste is en gebruiken het kader opnieuw (staartrecursie); Python doet dat niet.
+**c.** (I) `RecursionError: maximum recursion depth exceeded`. Ook deze versie maakt 2001 kaders: de parameter verhelpt het aantal wachtende kaders niet. Sommige talen (zoals Haskell) zien dat de aanroep het laatste is en gebruiken het kader opnieuw (staartrecursie); Python doet dat niet.
 
-## Opdracht 7
+## Opdracht 7 (T2)
 
 ```python
 def maximum(lijst):
@@ -142,7 +142,7 @@ def maximum(lijst):
 
 ## Exit-ticket (slide 18)
 
-1. `0`: de som van niemand.
-2. `dubbel_som([4, 1])` is **10**: 2 * 4 + (2 * 1 + 0).
-3. In de lus verandert het vakje `totaal`. In de recursieve versie verandert niets: elk kader krijgt zijn lijst één keer en het antwoord komt terug via `return`.
-4. Vrije vraag.
+1. (T1) `0`: de som van niemand. Veelgemaakte fouten: `1` (de leerling denkt aan het product), `lijst[0]` (kijkt in een lege lijst) of `None`.
+2. (T1) `dubbel_som([4, 1])` is **10**: 2 * 4 + (2 * 1 + 0). Veelgemaakte fouten: 5 (de waarden niet verdubbeld), 8 (de lege lijst niet meegeteld en alleen het eerste getal verdubbeld) of 18.
+3. (I) In de lus verandert het vakje `totaal`. In de recursieve versie verandert niets: elk kader krijgt zijn lijst één keer en het antwoord komt terug via `return`. Veelgemaakte fout: "de lijst verandert", terwijl `lijst[1:]` een nieuwe lijst maakt.
+4. Vrije vraag, geen label.

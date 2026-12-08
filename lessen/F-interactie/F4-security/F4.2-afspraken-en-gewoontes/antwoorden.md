@@ -12,13 +12,13 @@
 
 ## Opdracht 1
 
-Een goed voorbeeld: "Wie iets raars ziet (een mail, een bericht, een telefoontje), meldt het dezelfde dag bij Noor. Noor zegt dank en straft niet." Alle vier de vragen: concreet (wie Noor, wanneer dezelfde dag), makkelijk (één bericht), techniek (logbestand of het melden zelf laat zien wat er gebeurde), zonder straf.
+(T2) Een goed voorbeeld: "Wie iets raars ziet (een mail, een bericht, een telefoontje), meldt het dezelfde dag bij Noor. Noor zegt dank en straft niet." Alle vier de vragen: concreet (wie Noor, wanneer dezelfde dag), makkelijk (één bericht), techniek (logbestand of het melden zelf laat zien wat er gebeurde), zonder straf.
 
 Veelgemaakte fouten: "meld alles" (niet concreet), geen tijd, geen persoon, of "wie het vergeet krijgt straf" (tegenovergestelde van meldcultuur).
 
 ## Opdracht 2
 
-Er is niet één goed antwoord. Een afspraak telt als hij wie, wat en wanneer bevat en een passende techniek noemt. Voorbeelden, bij de zes afspraken:
+(T2) Er is niet één goed antwoord. Een afspraak telt als hij wie, wat en wanneer bevat en een passende techniek noemt. Voorbeelden, bij de zes afspraken:
 
 | Afspraak | Techniek | Voorbeeldantwoord |
 | --- | --- | --- |
@@ -33,7 +33,7 @@ Controle: de afspraak "iedereen is voorzichtig" is geen afspraak (niet concreet)
 
 ## Opdracht 2b (vwo)
 
-Voorbeelden:
+(I) Voorbeelden:
 
 - Wachtwoordmanager: omweg is het wachtwoord in de groepsapp zetten of op een geeltje schrijven. Verbetering: de club betaalt de manager, en de nieuwe leden krijgen op hun eerste avond hulp bij het instellen.
 - Updatebeleid: omweg is updates op "later" laten staan. Verbetering: automatische updates aanzetten, dus er is niets te onthouden. Daan controleert alleen elke eerste maandag.
@@ -44,7 +44,7 @@ De verbetering werkt als de veilige weg minder stappen heeft dan de omweg.
 
 ## Opdracht 3
 
-| Afspraak | Techniek | Wat gaat mis zonder de afspraak? |
+(T1) | Afspraak | Techniek | Wat gaat mis zonder de afspraak? |
 | --- | --- | --- |
 | Updatebeleid | Updates dichten bekende kwetsbaarheden | Updates blijven op "later" staan en de bekende gaten blijven open |
 | Vierogenprincipe | Goedkeuringsstap: twee personen nodig | Eén vergissing of één nepbericht van "de voorzitter" is genoeg |
@@ -52,15 +52,15 @@ De verbetering werkt als de veilige weg minder stappen heeft dan de omweg.
 
 ## Opdracht 4
 
-- a. Niet concreet (vraag 1). Beter: "Het clubwachtwoord staat in de manager. Noor controleert elke maand wie er toegang heeft." (wie, wat, wanneer)
-- b. Straft de melding (vraag 4). Beter: "Wie een fout maakt, meldt het bij Noor. Noor bedankt hem en de club past samen de afspraak aan als dat nodig is."
-- c. Te zwaar (vraag 2): de omweg wordt Wachtwoord1, Wachtwoord2, enzovoort, of een geeltje. Beter: een lang wachtwoord in de manager, zonder wekelijks wisselen, plus tweestapsverificatie.
+- a. (T2) Niet concreet (vraag 1). Beter: "Het clubwachtwoord staat in de manager. Noor controleert elke maand wie er toegang heeft." (wie, wat, wanneer)
+- b. (T2) Straft de melding (vraag 4). Beter: "Wie een fout maakt, meldt het bij Noor. Noor bedankt hem en de club past samen de afspraak aan als dat nodig is."
+- c. (I) Te zwaar (vraag 2): de omweg wordt Wachtwoord1, Wachtwoord2, enzovoort, of een geeltje. Beter: een lang wachtwoord in de manager, zonder wekelijks wisselen, plus tweestapsverificatie.
 
 Vwo: als de tweede persoon er niet is, bedenken mensen een noodoplossing, zoals de code doorgeven. Dan verdwijnt de tweede controle. Voorkom het met een aangewezen vervanger, bijvoorbeeld "als Daan er niet is, keurt Sam goed". De vervanger staat vooraf in de afspraak.
 
 ## Opdracht 5
 
-Een goed plan heeft vijf regels met een naam erbij. Bijvoorbeeld:
+(T2) Een goed plan heeft vijf regels met een naam erbij. Bijvoorbeeld:
 
 1. Wie ziet dat het account gekaapt is, belt Noor (wie wordt gebeld).
 2. Noor wijzigt als eerste het wachtwoord van het account en zet tweestapsverificatie aan.
@@ -70,6 +70,6 @@ Een goed plan heeft vijf regels met een naam erbij. Bijvoorbeeld:
 
 ## Exit-ticket
 
-1. Een afspraak met techniek en gevolg. Voorbeeld: updatebeleid; updates dichten kwetsbaarheden; zonder de afspraak blijven de gaten open. Of: vierogenprincipe; goedkeuringsstap; zonder de afspraak is één vergissing genoeg.
-2. Het is zwaar en mensen kiezen de weg met de minste moeite. Ze maken Wachtwoord1, Wachtwoord2 of schrijven het op een geeltje. Beter: een wachtwoordmanager met één sterk wachtwoord en tweestapsverificatie.
-3. Een afspraak met wie, wat, wanneer, een techniek en zonder straf. Voorbeeld: "Daan werkt elke eerste maandag alle apparaten van de club bij, met automatische updates aan. Wie iets vergeet, meldt dat bij Daan, zonder straf." Dit voldoet aan alle vier de vragen.
+1. (T1) Doel 1. Een afspraak met techniek en gevolg. Voorbeeld: updatebeleid; updates dichten kwetsbaarheden; zonder de afspraak blijven de gaten open. Of: vierogenprincipe; goedkeuringsstap; zonder de afspraak is één vergissing genoeg. Fout: alleen een afspraak of alleen een techniek noemen, of "dan wordt het gehackt" zonder uitleg.
+2. (I) Doel 2. Het is zwaar en mensen kiezen de weg met de minste moeite. Ze maken Wachtwoord1, Wachtwoord2 of schrijven het op een geeltje. Beter: een wachtwoordmanager met één sterk wachtwoord en tweestapsverificatie. Fout: "de leden zijn lui" of "dan moet de regel strenger".
+3. (T2) Doel 3. Een afspraak met wie, wat, wanneer, een techniek en zonder straf. Voorbeeld: "Daan werkt elke eerste maandag alle apparaten van de club bij, met automatische updates aan. Wie iets vergeet, meldt dat bij Daan, zonder straf." Dit voldoet aan alle vier de vragen. Fout: een wens zonder wie en wanneer ("iedereen let op"), of een afspraak die melden straft.

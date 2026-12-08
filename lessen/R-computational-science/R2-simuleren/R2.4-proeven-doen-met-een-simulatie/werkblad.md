@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Het model
 
 Het epidemiemodel van R2.1: een groep van 100 mensen, elke persoon is **V** (vatbaar), **B** (besmet) of **H** (hersteld of gevaccineerd, dus immuun). Eén persoon begint besmet. Een besmette persoon ontmoet elke dag `contacten` willekeurige mensen. Is zo iemand vatbaar, dan wordt hij besmet met kans `kans`. Elke besmette persoon herstelt per dag met kans `herstel`. Een **gevaccineerde** begint als H.
@@ -44,7 +46,7 @@ Een proef met 100 runs per kans. Niemand gevaccineerd, 4 contacten per dag, hers
 
 ## Opdracht 2: een proef met de contacten (computer)
 
-Open `epidemie.py`. Typ onder de regel `# ---- Hier begint jouw proef ----` dit:
+(schrijven) Open `epidemie.py`. Typ onder de regel `# ---- Hier begint jouw proef ----` dit:
 
 ```python
 for contacten in [1, 2, 3, 4, 5]:
@@ -61,13 +63,13 @@ Draai het programma en vul de tabel in.
 | grootste uitkomst | | | | | |
 | op gang (van 100 runs) | | | | | |
 
-**a.** Wat is veranderd en wat is gelijk gebleven? Is het een eerlijke proef?
+**a.** (uitleggen) Wat is veranderd en wat is gelijk gebleven? Is het een eerlijke proef?
 
-**b.** Schrijf een conclusie met de drie delen.
+**b.** (uitleggen) Schrijf een conclusie met de drie delen.
 
-**c.** Bij 4 contacten staat jouw `op_gang` bij 74. Je haalt `seed=1` weg en draait opnieuw. Verwacht je weer 74? Probeer het twee keer.
+**c.** (traceren) Bij 4 contacten staat jouw `op_gang` bij 74. Je haalt `seed=1` weg en draait opnieuw. Verwacht je weer 74? Probeer het twee keer.
 
-**d.** (vwo) In elke proef is de kleinste uitkomst 1, ook bij 5 contacten. Wat betekent dat, en hoe vaak verwacht je het? Tip: reken uit hoe groot de kans is dat de eerste zieke op een dag niemand besmet, met 4 contacten en kans 0,15.
+**d.** (uitleggen, vwo) In elke proef is de kleinste uitkomst 1, ook bij 5 contacten. Wat betekent dat, en hoe vaak verwacht je het? Tip: reken uit hoe groot de kans is dat de eerste zieke op een dag niemand besmet, met 4 contacten en kans 0,15.
 
 ## Opdracht 3: hoeveel runs? (huiswerk, computer)
 
@@ -78,7 +80,7 @@ for seed in [1, 2, 3, 4, 5, 6]:
 
 Draai dit en verander daarna de `5` in `100` en in `500`. (Bij 500 runs duurt het even, maar minder dan een seconde.)
 
-**a.** Schrijf bij elke keer op: de laagste en de hoogste waarde van de zes gemiddelden.
+**a.** (traceren) Schrijf bij elke keer op: de laagste en de hoogste waarde van de zes gemiddelden.
 
 | runs per proef | laagste | hoogste |
 | --- | --- | --- |
@@ -86,7 +88,7 @@ Draai dit en verander daarna de `5` in `100` en in `500`. (Bij 500 runs duurt he
 | 100 | | |
 | 500 | | |
 
-**b.** Welk aantal runs kies je voor een proef in de les? Leg uit waarom niet 5 en niet 500.
+**b.** (uitleggen) Welk aantal runs kies je voor een proef in de les? Leg uit waarom niet 5 en niet 500.
 
 ## Opdracht 4: een onderzoeksvraag (huiswerk, computer)
 
@@ -94,9 +96,9 @@ Vraag: vanaf hoeveel gevaccineerden is het zeldzaam dat de epidemie op gang komt
 
 **a.** Schrijf je plan op: wat verander je, wat blijft gelijk, wat meet je, hoeveel runs? Gebruik 400 runs per instelling.
 
-**b.** Probeer 70, 75 en 80 gevaccineerden. Wat vind je?
+**b.** (schrijven) Probeer 70, 75 en 80 gevaccineerden. Wat vind je?
 
-**c.** Probeer ook een waarde tussen de twee waarden waar het kantelt. Schrijf een conclusie met de drie delen.
+**c.** (schrijven) Probeer ook een waarde tussen de twee waarden waar het kantelt. Schrijf een conclusie met de drie delen.
 
 ## Opdracht 5: een regel zoeken (vwo, huiswerk, computer)
 

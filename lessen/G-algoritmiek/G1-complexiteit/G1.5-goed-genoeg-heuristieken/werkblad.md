@@ -2,6 +2,8 @@
 
 Naam: ______________________  Klas: __________
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Reken met de afstandstabel hieronder. Kleine afrondverschillen (0,1 of 0,2) in je lengte zijn niet erg.
 
 ![De kaart met negen steden](kaart.svg)

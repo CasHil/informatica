@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Je beoordeelt **Pauzehap**, een verzonnen bestel-app van een schoolkantine. Taak: bestel een tosti en haal hem om 10:25 op. Onder elk scherm staat wat er gebeurt als je tikt. De vuistregelkaart staat achterop.
 
 ![Pauzehap: vier schermen van een verzonnen bestel-app](pauzehap.svg)

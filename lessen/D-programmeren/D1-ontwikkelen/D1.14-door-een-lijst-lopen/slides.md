@@ -37,6 +37,7 @@ Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is A: de lengte is 4, min 1 is 3, en op index 3 staat 6.
 Wie B kiest, telt vanaf 1: het derde element. Wie C kiest, stopt bij len. Wie D kiest, denkt dat het laatste element buiten de lijst valt.
 Bij veel fouten, of na een zwak exit-ticket van D1.13: één extra voorbeeld op het bord, namen = ["Sam", "Noor", "Daan"]. "Wat is len? Welke index heeft Daan?"
+Tweede vraag mondeling, uit S.2: "Je schreef daar herhaal 4 keer en daaronder drie ingesprongen regels. Waarom sprong je die in?" (het inspringen laat zien wat bij de herhaling hoort; in Python precies zo). Wie "voor de netheid" zegt, vraag ik welke regels de robot dan herhaalt.
 Brug: "Je kunt nu één element pakken. Om alle vier te printen, heb je vier regels nodig. En bij dertig cijfers dertig. Dat moet anders."
 -->
 
@@ -53,8 +54,8 @@ Je ziet één kaart tegelijk. Op je wisbordje staat steeds één getal.
 <!--
 ONTDEKKEN (0:03 tot 0:07). Een spel. Acht dichte kaarten. Elke klik draait de volgende om en legt de vorige dicht.
 De regel: op je wisbordje mag steeds maar één getal staan. Je mag het uitvegen en een ander getal opschrijven. Aan het eind wil ik het grootste getal van de rij zien.
-Ik klik rustig, één kaart per vijf seconden. Na kaart 8: bordjes omhoog. Dan de laatste klik: alles open, 12.
-Daarna de vraag waar het om gaat: "Wat stond er na kaart 1 op je bordje? Wanneer heb je het uitgeveegd?" Ik laat twee leerlingen hun aanpak zeggen. Ik luister naar: "het grootste tot nu toe", "alleen als de nieuwe hoger is".
+De klas let op wat er na elke kaart op haar bordje staat. Ik klik rustig, één kaart per vijf seconden. Na kaart 8: bordjes omhoog. Dan de laatste klik: alles open, 12.
+Daarna de vraag waar het om gaat: "Wat stond er na kaart 1 op je bordje? Wanneer heb je het uitgeveegd?" Twee leerlingen verklaren hun aanpak. Ik luister naar: "het grootste tot nu toe", "alleen als de nieuwe hoger is".
 Ik zeg nog niets over lussen.
 -->
 
@@ -96,14 +97,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een for-lus over een lijst naspelen
-- Tellen, optellen en het grootste vinden
-- Een lijst veranderen met een lus
+- Uitvoeren: een for-lus met de hand
+- Bepalen: totaal, aantal of grootste
+- Kiezen: de lus die de lijst verandert
 
 </Stagger>
 
 <!--
 DOELEN (0:10 tot 0:11). De doelen komen bewust na het spel: de klas heeft de aanpak dan zelf gevonden.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: een lijst heb je om er iets mee te doen. Het gemiddelde van een klas, het aantal onvoldoendes, de hoogste score. Dat is altijd hetzelfde recept: één keer langs alle elementen, met een vakje om te onthouden.
 -->
 
@@ -137,7 +139,7 @@ const stappenF = [
 UITLEG stap 1 en VOORDOEN, hardop denken (0:11 tot 0:15). Eén nieuw idee: for kan over een lijst lopen. De lusvariabele krijgt elke ronde het volgende element, van voor naar achter.
 Ik speel de computer, één klik per denkstap, de zinnen staan in het lesplan. Bij elke ronde dezelfde twee vragen: "Welk element is aan de beurt?" "Wat zit er nu in cijfer?"
 Voor klik 2: "Wat komt er in het vakje cijfer?" Voor klik 4 zegt de klas het voor. Voor klik 8: "En nu?"
-De link met D1.8: bij for i in range(3) kreeg i de getallen van range. Nu krijgt cijfer de elementen van de lijst. In cijfer zit het element zelf, niet de index.
+De klas let op wat er in cijfer zit; een leerling verklaart waarom het vakje elke ronde verandert. De link met D1.8 (verbinding): bij for i in range(3) kreeg i de getallen van range. Nu krijgt cijfer de elementen van de lijst. In cijfer zit het element zelf, niet de index.
 De namen: de lijst heet cijfers (meervoud), de lusvariabele cijfer (enkelvoud). Dat is een gewoonte die de code leesbaar maakt; Python vindt elke naam goed.
 -->
 
@@ -193,7 +195,7 @@ const stappenT = [
 
 <!--
 UITLEG stap 2 (0:17 tot 0:21). Eén nieuw idee: in het blok van de lus staat een if. Elke ronde beslist de computer opnieuw of dit element meetelt.
-Dit is de tweede ronde van het kaartspel. Het vakje aantal is het wisbordje.
+Dit is de tweede ronde van het kaartspel. Het vakje aantal is het wisbordje: het wisbordje en het vakje zijn twee weergaven van dezelfde aanpak (verbinding).
 Bij elk element dezelfde vraag, de klas zegt mee vanaf het tweede: "Telt hij mee?"
 Voor klik 2: "Wat staat er op mijn bordje voor ik begin?" Voor klik 6: "Wat gebeurt er nu met aantal?" Niets.
 Na klik 10: optellen gaat net zo. Zet totaal = 0 voor de lus en totaal = totaal + cijfer in het blok. Dat is het totaal uit D1.8, nu met de elementen van een lijst. Het gemiddelde is dan totaal / len(cijfers). Dat doen we zo samen op het werkblad.
@@ -303,7 +305,7 @@ const stappenN = [
 <LijstSpoor :code="codeN" :stappen="stappenN" />
 
 <!--
-UITLEG stap 4 (0:28 tot 0:30). Eerst voorspellen, hardop: "Wat print regel 4?" De meesten zeggen [8, 5].
+UITLEG stap 4 (0:28 tot 0:30). Eerst voorspellen, hardop: "Wat print regel 4?" De meesten zeggen [8, 5]. De klas let op het losse vakje en de lijst; een leerling verklaart daarna waarom de lijst niet verandert.
 Dan klikken. Bij klik 3 gaat het om het beeld: het losse vakje getal wordt 8, het vakje in de lijst blijft 7.
 De lusvariabele is een eigen vakje. Er gaat een waarde in, er loopt geen draadje terug naar de lijst. Dat is hetzelfde als de parameter x in D1.12: daar bleef score ook 10.
 "Hoe verander je een vakje van de lijst wel?" Met de naam van de lijst en de index: rij[0] = ... Dan moet de lus dus indexen leveren. Volgende slide.
@@ -386,14 +388,17 @@ Minder dan 80% goed: 1c samen op het bord, daarna pas zelfstandig werken.
 
 # Nu jij: werk verder op het werkblad
 
-- Havo: opdracht 2 en 3
-- Vwo: opdracht 3 en 4
-- Klaar? Opdracht 7
+- Havo: 2, 3. Vwo: 3, 4
+- Alleen; eerste twee minuten zonder hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Opdracht 7. Ik kijk mee
 
 <Timer :minuten="8" />
 
 <!--
-ZELFSTANDIG WERKEN (0:38 tot 0:46). Alleen starten als controle 5 goed ging.
+ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 5 goed ging.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 7).
+Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 2 is op papier, opdracht 3 en 4 op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Veel gezien: de startwaarde (aantal = 0) in de lus zetten, de print in het blok laten staan zodat er elke ronde iets op het scherm komt, en print(cijfers[cijfer]) omdat de lusvariabele voor een index wordt aangezien.
 Huiswerk havo, ongeveer 25 minuten: opdracht 3c, 4a, 4b en 6. Huiswerk vwo, ongeveer 30 minuten: opdracht 4b, 4c, 5 en 6.
@@ -429,7 +434,7 @@ print(totaal)
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1) 20 (7 + 4 + 9; de 2 doet niet mee). 2) Het grootste tot nu toe. Je verandert het alleen als het nieuwe element groter is. 3) for i in range(len(lijst)), want om een vakje van de lijst te veranderen heb je de index nodig. De lusvariabele van for getal in lijst is een los vakje.
-Ik sorteer de briefjes na de les op vraag 1. De ophaalvraag van D1.15 is weer een lus met een if over een lijst: bij veel fouten speel ik die daar regel voor regel na.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 1, dan speel ik bij de ophaalvraag van D1.15 (een lus met een if over een lijst) het programma regel voor regel na op het bord.
 -->
 
 ---

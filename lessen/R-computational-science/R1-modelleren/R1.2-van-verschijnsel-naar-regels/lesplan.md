@@ -20,13 +20,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. uit een tabel met metingen een regel halen door per stap de verandering uit te rekenen en die te delen door het verschil met de omgeving;
-2. in een gegeven situatie de toestand, de instellingen en de modelregel benoemen;
-3. een modelregel omzetten in een Python-lus en de uitvoer lezen (en vergelijken met de metingen).
+1. uit een tabel met metingen de factor **berekenen** (toepassen): per stap de verandering uitrekenen en die delen door het verschil met de omgeving. Je laat het zien door de factor uit daling en verschil uit te rekenen (controle 5 en exit-ticket vraag 1);
+2. in een gegeven situatie de toestand en de modelregel **noemen** (begrijpen). Je laat het zien door ze op te schrijven voor de thee (exit-ticket vraag 2) en de modelregel van een nieuw verschijnsel te kiezen (controle 4);
+3. een modelregel in een Python-lus **narekenen** (toepassen). Je laat het zien door op te schrijven wat `temp` na één stap is (controle 3 en exit-ticket vraag 3).
 
 Waarom dit ertoe doet: elk model in dit thema begint met een regel die iemand uit metingen of uit een natuurwet heeft gehaald. Wie de regel kan opstellen en als code kan zetten, kan er daarna van alles mee proberen.
 
-De doelen komen op slide 6, na de ontdekking: de leerlingen hebben dan al zelf een regel uit de tabel gehaald.
+De doelen komen op slide 6, na de ontdekking: de leerlingen hebben dan al zelf een regel uit de tabel gehaald. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -46,7 +46,9 @@ De doelen komen op slide 6, na de ontdekking: de leerlingen hebben dan al zelf e
 | 0:34 | Zelfstandig werken | 16 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:44 | Afsluiting | 17, 18 | Exit-ticket, vooruitblik | Vult briefje in |
 
-Tijdsom: 3 + 8 + 1 + 1 + 2 + 2 + 2 + 3 + 4 + 1 + 2 + 5 + 10 + 5 + 1 = 50 minuten.
+Totale tijd: 3 + 8 + 1 + 1 + 2 + 2 + 2 + 3 + 4 + 1 + 2 + 5 + 10 + 5 + 1 = 50 minuten.
+
+Het langste stuk uitleg achter elkaar is het voordoen op slide 12: 4 minuten, waarin de klas vanaf klik 5 meezegt.
 
 Loopt de les uit: sla de demo op slide 11 over (alleen factor 0,1 laten zien), maak opdracht 3 volledig huiswerk en kort het zelfstandig werken in tot 6 minuten. Slide 12 (de code) en het exit-ticket vervallen nooit.
 
@@ -59,8 +61,9 @@ Loopt de les uit: sla de demo op slide 11 over (alleen factor 0,1 laten zien), m
 - C (een programma dat de waarheid voorspelt): de leerling denkt dat een simulatie de toekomst kent. Zeg: het model is zo goed als zijn aannames.
 - D (een tabel met metingen): de leerling verwart model en meting. Vandaag gebruiken we metingen om een model te maken.
 - Vervolgvraag, mondeling: "Wat stond er in de vijver bovenaan het programma?" Instellingen. "Vandaag vragen we waar de som zelf vandaan komt."
+- Tweede ophaalvraag, mondeling, uit D1.8: "Hoe vaak draait een `for`-lus met `range(6)`?" Zes keer. Ik kies de leerling met een naamstokje en laat een tweede leerling het antwoord herhalen. Ik heb dat straks nodig bij slide 12, waar de lus zes stappen van 5 minuten draait.
 
-Is minder dan 80% goed, dan haal ik de vijver kort terug met slide 9 van R1.1 (dezelfde lus) voor ik begin.
+Is minder dan 80% goed, dan haal ik de vijver kort terug met slide 10 van R1.1 (dezelfde lus) voor ik begin.
 
 ## Uitleg in kleine stappen
 
@@ -74,6 +77,8 @@ Elke stap brengt één nieuw idee. Tussen de stappen doet de leerling iets.
 | 3 | 11 | De factor kun je aflezen uit metingen, en een andere factor geeft een andere lijn | Geen formele toets of het model klopt |
 | 4 | 12 | De modelregel wordt één regel in een lus | Geen verandering van de stapgrootte (R1.3) |
 
+**Verbinding:** op slide 12 laat ik de factor 0,1 uit de tabel (slide 4, klik 3) terugkomen als regel 3 van het programma, van weergave naar weergave: tabel, regel in woorden en code zijn dezelfde thee.
+
 **Ontdekken (slide 3 en 4, 8 minuten).**
 
 1. Slide 3: de tabel met zes metingen (een kopje thee van 80 graden in een kamer van 20 graden, elke 5 minuten). Iedereen schrijft een voorspelling voor 30 minuten op het wisbordje. In tweetallen: hoe kom je eraan?
@@ -82,6 +87,8 @@ Elke stap brengt één nieuw idee. Tussen de stappen doet de leerling iets.
 4. Slide 5: "Per stap daalt de thee 10% van het verschil." Ik zeg het woord regel nog niet.
 
 Vragen die helpen: "Waarom zou een warmer kopje sneller afkoelen?" "Welke twee kolommen lijken op elkaar?" Wie vastloopt, krijgt de hint: eerst de daling, dan waar die van afhangt, dan delen.
+
+Bij slide 3 voorspelt de klas de temperatuur na 30 minuten, en bij slide 4 vraag ik voor elke klik wat er komt. Ik zeg waarop de klas let: welke twee kolommen op elkaar lijken. Na klik 3 verklaart een leerling waarom de uitkomst steeds ongeveer 0,1 is. Bij de demo op slide 11 voorspelt de klas welke lijn bij factor 0,2 hoort, let ze op de punten, en verklaart een leerling waarom de lijn te snel zakt.
 
 ## Voordoen (hardop denken)
 
@@ -98,11 +105,13 @@ Vragen die helpen: "Waarom zou een warmer kopje sneller afkoelen?" "Welke twee k
 | 7 | 5 | "Stap 2. Dezelfde regel, maar nu begint hij bij 74. Dat geeft 68,6." |
 | 8 | 6 | "Zo door tot stap 6: na 30 minuten 52 graden. Wie had 52 voorspeld? In de meting stond ook 52." |
 
+Ik loop de code regel voor regel na en zeg de waarden van `temp`, `kamer` en `factor` hardop. Wie afhaakt, ziet eerst de tabel van slide 4 terug: ik laat zien welke kolom bij welke regel hoort, en ga dan een klik terug.
+
 Python bewaart in het geheugen meer cijfers dan `round` toont (51.88646 en zo door); dat komt uit C4.3: een kommagetal is een benadering, en `round()` ruimt de uitvoer op.
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment geldt: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vijf controlemomenten. Bij elk moment geldt: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -128,24 +137,33 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 16, 10 minuten.** Alleen starten als controle 5 voor ongeveer 80% goed ging. Anders eerst stap 4 van opdracht 1 klassikaal en de tijd inkorten. Alles in de les kan op papier met een rekenmachine, zodat de computer niet hoeft op te starten.
+**Slide 16, 10 minuten.** Begin pas als controle 5 voor ongeveer 80% goed ging. Anders doe ik eerst stap 4 van opdracht 1 klassikaal en kort ik de tijd in. Alles in de les kan op papier met een rekenmachine, zodat de computer niet hoeft op te starten.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
+De instructie telt mee in de tien minuten en staat ook op de slide:
+
+- Wat: havo opdracht 2a tot 2c en 3a tot 3c; vwo opdracht 2a tot 2d. Opdracht 1 maak je eerst af.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: tien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Opdracht 5 en wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 6.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
-| 1 | Chocolademelk: de tabel invullen (begeleid) | in de les | in de les | in de begeleide inoefening |
-| 2a | Cola uit de koelkast: de tabel invullen | in de les | in de les | 4 |
-| 2b | De factor aflezen | in de les | in de les | 1 |
-| 2c | Toestand, instellingen en modelregel noemen | in de les | in de les | 2 |
-| 2d | De modelregel als code schrijven (de kamer is nu warmer) | extra | in de les | 3 |
-| 3a, 3b, 3c | Emmer met een gat: toestand, code en drie minuten uitrekenen | in de les | huiswerk | 3 |
-| 3d | Een emmer waar elke minuut een vaste hoeveelheid weglekt: wat is anders? | huiswerk | huiswerk | |
-| 4a, 4b | Een stap van 10 minuten: is de factor dan 0,2? Kun je de factor zomaar verdubbelen? | extra | huiswerk | |
-| 5 | Python: de lus typen, de metingen ernaast zetten | huiswerk, 20 min | huiswerk, 20 min | |
-| 6 | Zelf een afkoeling meten | extra | extra | |
+| 1 | vastzetting | Chocolademelk: de tabel invullen (begeleid) | in de les | in de les | in de begeleide inoefening |
+| 2a | vastzetting | Cola uit de koelkast: de tabel invullen | in de les | in de les | 4 |
+| 2b | vastzetting | De factor aflezen | in de les | in de les | 1 |
+| 2c | vastzetting | Toestand, instellingen en modelregel noemen | in de les | in de les | 2 |
+| 2d | synthese | De modelregel als code schrijven (de kamer is nu warmer) | extra | in de les | 3 |
+| 3a, 3b, 3c | verdieping | Emmer met een gat: toestand, code en drie minuten uitrekenen | in de les | huiswerk | 3 |
+| 3d | verdieping | Een emmer waar elke minuut een vaste hoeveelheid weglekt: wat is anders? | huiswerk | huiswerk | |
+| 4a, 4b | verdieping | Een stap van 10 minuten: is de factor dan 0,2? Kun je de factor zomaar verdubbelen? | extra | huiswerk | |
+| 5 | vastzetting | Python: de lus typen, de metingen ernaast zetten | huiswerk, 20 min | huiswerk, 20 min | |
+| 6 | synthese | Zelf een afkoeling meten | extra | extra | |
 
 Budget in de les: havo 2a, 2b, 2c en 3a tot en met 3c is 10 minuten, zonder speling (loopt het uit, dan wordt 3c huiswerk). Vwo 2a tot en met 2d is 10 minuten. Huiswerk: havo ongeveer 25 minuten (3d en 5), vwo ongeveer 40 minuten (3, 4 en 5).
 
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel zie bij 2a: het verschil na de stap gebruiken in plaats van vóór de stap. Ik vraag: "Met welke temperatuur begon de stap?"
+Wie bij controle 5 onder de balk bleef, werkt de eerste minuten met mij aan opdracht 1 (stap 4) en gaat daarna zelfstandig verder. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Ik geef opmerkingen over de aanpak, geen cijfer: bij opdracht 2 vraag ik "Hoe controleer je dat?" en bij 3 "Wat is je volgende stap?". Wat ik veel zie bij 2a: het verschil na de stap gebruiken in plaats van vóór de stap. Ik vraag: "Met welke temperatuur begon de stap?"
 
 ## Afsluiting (exit-ticket)
 
@@ -156,7 +174,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel 
 3. Wat doet `temp = temp - 0.2 * (temp - 20)` bij temp = 50? (doel 3; antwoord 44)
 4. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 1. Bij veel foute antwoorden begin ik R1.3 met één extra rekenronde. Slide 18 is de vooruitblik: hoe groot mag een stap zijn? Dat is R1.3.
+Na de les noteer ik per antwoord het percentage. Vraag 1: 0,1 … %, 10 … % (omgekeerd gedeeld), anders … %. Vraag 2: goed … %, fout … %. Vraag 3: 44 … %, 40 … % (de factor keer de temperatuur), 6 … % (alleen de daling), anders … %. Is minder dan 80% goed bij vraag 1, dan reken ik aan het begin van R1.3 eerst een factor op het bord voor, met daling en verschil. Slide 18 is de vooruitblik: hoe groot mag een stap zijn? Dat is R1.3.
 
 ## Differentiatie havo/vwo
 
@@ -167,20 +185,26 @@ Na de les sorteer ik de briefjes op vraag 1. Bij veel foute antwoorden begin ik 
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| De daling is steeds even groot | Leerling voorspelt 50 voor 30 minuten | Slide 4, klik 1: de dalingen worden kleiner |
-| De factor is een percentage van de temperatuur | Antwoord B bij controle 1 | De factor hoort bij het verschil met de kamer, niet bij de temperatuur |
-| Het verschil na de stap gebruiken | 0,23 bij controle 5 | "Met welke temperatuur begon de stap?" |
-| Het model aanpassen in plaats van een instelling | Antwoord C bij controle 2 | De modelregel blijft; alleen de factor wijzigt |
-| Een regel uit metingen is een natuurwet | Leerling zegt "het is precies 0,1" | De metingen zijn afgerond; 0,09 en 0,11 horen erbij. De factor is een schatting |
-| `round` verandert de temperatuur in het geheugen | Leerling denkt dat `temp` 52 is | Alleen de uitvoer wordt afgerond |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Toestand | toestand | Het getal dat je bijhoudt en dat elke stap verandert | De temperatuur van de thee | De kamertemperatuur (die blijft gelijk) |
+| Modelregel | modelregel | De regel die zegt hoe de toestand in één stap van oud naar nieuw gaat | `temp = temp - factor * (temp - kamer)` | De regel `print(...)` in je programma |
+| Factor | factor | Het deel van het verschil dat er per stap afgaat | 0,1 bij de thee | De daling zelf (6 graden) |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| De daling is steeds even groot | Leerling voorspelt 50 voor 30 minuten (slide 3) | De klas eerst laten voorspellen, voordat de kolommen komen (slide 3) | Slide 4, klik 1: de dalingen worden kleiner | Hypothese |
+| De factor is een percentage van de temperatuur | Antwoord B bij controle 1 | Bij de regel steeds zeggen "keer het verschil met de kamer" (slide 8) | De factor hoort bij het verschil met de kamer, niet bij de temperatuur | Hypothese |
+| Het verschil na de stap gebruiken | 0,23 bij controle 5 | Bij "ik doe" vragen en zeggen: "Met welke temperatuur begon de stap?" (slide 15) | "Met welke temperatuur begon de stap?" | Hypothese |
+| Het model aanpassen in plaats van een instelling | Antwoord C bij controle 2 | Bij slide 8 zeggen dat de factor en de kamer instellingen zijn die je kiest | De modelregel blijft; alleen de factor wijzigt (slide 11) | Hypothese |
+| Een regel uit metingen is een natuurwet | Leerling zegt "het is precies 0,1" (slide 4, klik 3) | Bij slide 4, klik 3 zeggen dat de metingen zijn afgerond | 0,09 en 0,11 horen erbij. De factor is een schatting | Hypothese |
+| `round` verandert de temperatuur in het geheugen | Leerling denkt dat `temp` 52 is (slide 12) | Bij slide 12, klik 8 laten zien dat het geheugen 51.89 toont | Alleen de uitvoer wordt afgerond | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- R1.2` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, briefjes voor het exit-ticket, een rekenmachine per leerling.
+- Wisbordjes en stiften, briefjes voor het exit-ticket, een rekenmachine per leerling. De wisbordjes dienen de controlemomenten 1 tot en met 5 (alle drie de doelen), de demo op slide 11 dient doel 1 (de factor aflezen).
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 5, mag thuis. De uitvoer is nagelopen met Python 3.13. Er staan geen foutmeldingen in deze les.
 - Alle metingen (thee, chocolademelk, cola) zijn verzonnen om mee te rekenen; ze komen niet uit een echt experiment. Voor opdracht 6 meten de leerlingen zelf.
 - Slide 4 (per klik een kolom) volgt het kliknummer. Slide 11 (de factor kiezen) is interactief en hangt niet aan het kliknummer: bedien hem in het venster dat de klas ziet.

@@ -29,9 +29,30 @@ Schrijf de letter op je wisbordje.
 <Keuze :opties="['Wat deed ik, wat verwachtte ik, wat gebeurde er', 'Wie, waar, hoe laat', 'Hoe erg, hoe vaak, te omzeilen', 'Probleem, oorzaak, kosten']" :goed="0" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit F1.3: de klacht in drie delen. Goed: A.
+VOORKENNIS (0:00 tot 0:02). Ophalen uit F1.3: de klacht in drie delen. Goed: A.
 Wie C kiest, haalt de ernst door elkaar met de klacht: de ernst bepaal je daarna. Wie B of D kiest, kent de drie delen niet meer: schrijf ze op het bord en laat een voorbeeld zien.
-Brug: "Elke klacht komt van iemand. Van wie? Dat is vandaag de vraag. Eerst kiezen."
+Mondeling, uit UX1.5: "Welke drie delen heeft een ontleding van een ontwerpkeuze?" (keuze, effect, voor wie). Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Wie dit niet weet, kent de ontleding nog niet goed: ik heb "voor wie" straks nodig bij de ontdekking.
+-->
+
+---
+clicks: 4
+---
+
+# Dit leer je in de hele unit
+
+<Stagger :at="1">
+
+- Vandaag: voor wie je ontwerpt
+- Dan: de reis van die gebruiker
+- Daarna: een prototype om aan te tikken
+- Aan het eind: bouwen, testen, verantwoorden
+
+</Stagger>
+
+<!--
+OVERZICHT (0:02 tot 0:03). Voorstructurering: wat UX2 oplevert en hoe de lessen samenhangen.
+"In UX2 ontwerp je zelf een toepassing. Vandaag: voor wie. Dan de reis van die gebruiker, dan een prototype dat je kunt aantikken. Aan het eind bouw je bij, test je en verantwoord je je keuzes."
+Eén klik per punt. Brug naar de ontdekking: "Elke klacht komt van iemand. Van wie? Dat is vandaag de vraag. Eerst kiezen."
 -->
 
 ---
@@ -60,6 +81,7 @@ Klik 1: Bep, 74 (verlengen, tablet, bril in andere kamer): B, drie grote knoppen
 Klik 2: Sam, 16 (boekverslag, in de bus): A, zoekbalk met direct resultaat.
 Klik 3: Yusuf, 35 (drie kinderboeken, vergeet de datum): C, mijn boeken met datum.
 Klik 4: D past bij niemand. Vraag: "Wie koos D? Voor wie koos je?" Meestal voor zichzelf.
+Waar de klas op let: wat de persoon wil en wat hem lastig valt. Na klik 4 verklaart een leerling waarom D bij niemand past.
 Ik leg de ontdekking niet in de mond: een leerling zegt dat het beste scherm afhangt van voor wie.
 -->
 
@@ -104,14 +126,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een persona maken met doel en frustratie
-- Een scenario over één taak schrijven
-- Met een persona een ontwerpkeuze maken
+- Schrijven: een persona met doel en frustratie
+- Schrijven: een scenario over één taak
+- Onderbouwen: een besluit met "want"
 
 </Stagger>
 
 <!--
 DOELEN (0:13 tot 0:14). De doelen komen na de ontdekking: de klas heeft zelf gezien dat het beste ontwerp afhangt van voor wie.
+Per doel een werkwoord en hoe je het laat zien: een persona en een scenario op papier, en een besluit met een "want" dat naar de persona verwijst. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: wie niet weet voor wie hij ontwerpt, ontwerpt voor zichzelf. En de persona en het scenario die je vandaag maakt, kun je in de eindopdracht van dit thema gebruiken.
 -->
 
@@ -143,7 +166,7 @@ Schrijf de letter op je wisbordje.
 
 <!--
 CONTROLE 1 (0:17 tot 0:19). Tweetallen mogen 10 seconden overleggen, dan schrijven en tegelijk omhoog. Goed: B.
-Wie A kiest, kiest een groep in plaats van een persoon: je weet niet wat die groep wil. Wie C kiest, schrijft een wens zonder persoon, doel of frustratie. Wie D kiest, ontwerpt voor zichzelf: dat is de valkuil van slide 5.
+Wie A kiest, kiest een groep in plaats van een persoon: je weet niet wat die groep wil. Wie C kiest, schrijft een wens zonder persoon, doel of frustratie. Wie D kiest, ontwerpt voor zichzelf: dat is de valkuil van slide 6.
 Minder dan 80% goed: nog één voorbeeld op het bord: "Mila, 17: zoekt een rooster en heeft haast" tegenover "tieners".
 -->
 
@@ -198,7 +221,7 @@ Schrijf de letter op je wisbordje.
 <!--
 CONTROLE 2 (0:24 tot 0:26). Wisbordjes, tegelijk omhoog. Goed: C.
 Wie A kiest, schrijft een lijst met functies. Wie B kiest, schrijft een eis. Wie D kiest, schrijft een persona-regel, geen verhaal.
-Minder dan 80% goed: slide 11 nog eens, en de vraag "wat gebeurt er, in welke volgorde?" op het bord.
+Minder dan 80% goed: slide 12 nog eens, en de vraag "wat gebeurt er, in welke volgorde?" op het bord.
 -->
 
 ---
@@ -233,7 +256,7 @@ Schrijf de letter op je wisbordje.
 <Keuze :opties="['Grote letters, want Bep legt haar bril vaak weg', 'Blauw, want ik vind blauw mooi', 'Een chat, want jongeren houden daarvan', 'Alles in één scherm, want gebruikers willen alles']" :goed="0" />
 
 <!--
-CONTROLE 3 (0:28 tot 0:30). Wisbordjes, tegelijk omhoog. Goed: A (Bep uit slide 4).
+CONTROLE 3 (0:28 tot 0:30). Wisbordjes, tegelijk omhoog. Goed: A (Bep uit slide 5).
 Wie B kiest, geeft smaak als reden. Wie C kiest, gebruikt een groep, geen persoon. Wie D kiest, gebruikt "gebruikers" in het algemeen.
 Minder dan 80% goed: twee besluiten op het bord, de klas zegt bij elk "persona of smaak?".
 -->
@@ -263,23 +286,31 @@ Schrijf de letter op je wisbordje.
 <!--
 CONTROLE 4 (0:31 tot 0:33). Wisbordjes, tegelijk omhoog. Goed: D.
 Wie A kiest, begint bij de versiering. Wie B kiest, ontwerpt voor zichzelf. Wie C kiest, maakt een gemiddelde persoon die niemand is.
-Minder dan 80% goed: slide 15 nog eens en het verschil met slide 4 (D past bij niemand).
+Minder dan 80% goed: slide 16 nog eens en het verschil met slide 5 (D past bij niemand).
 -->
 
 ---
 
 # Nu jij: maak in tweetallen een persona en scenario
 
-- Kies een app op het werkblad
-- Vraag twee dingen aan echte gebruikers
-- Schrijf de persona, dan het scenario
+- Opdracht 1 tot en met 4
+- Tweetal; eerste twee minuten zonder hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Begin aan opdracht 5
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Bewaar het werkblad voor UX2.2. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:33 tot 0:45). Alleen starten als controle 3 en 4 goed gingen. Zo niet: eerst opdracht 1 en 2 klassikaal en de tijd inkorten.
 Per tweetal één werkblad (opdracht 1 tot en met 4; opdracht 5 tot en met 7 zijn huiswerk); iedereen maakt het exit-ticket zelf.
-Ik loop eerst langs de tweetallen die bij een controle twijfelden. Ik vraag: "Wie is dit? Wat wil hij of zij? Wat gaat er mis?"
+Ik zeg de zes punten: wat (opdracht 1 tot en met 4), hoe (in een tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; het werkblad bewaren voor UX2.2; opdracht 5 is huiswerk) en klaar (opdracht 5).
+Wie bij controle 3 of 4 fout had, werkt de eerste minuten met mij aan opdracht 3. Daarna loop ik langs de tweetallen die twijfelden en vraag ik: "Wie is dit? Wat wil hij of zij? Wat gaat er mis?" en "Hoe controleer je dat je persona uit het gesprek komt?"
 Bewaar het werkblad: je persona en scenario kun je later gebruiken.
 -->
 
@@ -289,12 +320,12 @@ Bewaar het werkblad: je persona en scenario kun je later gebruiken.
 
 1. Maak een persona voor een bushalte-app
 2. Schrijf in drie zinnen een scenario
-3. Een besluit met "want" uit je persona
+3. Een ontwerpbesluit met "want" uit je persona
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, individueel, inleveren bij de deur.
 Goed bij 1 (doel 1): een naam en leeftijd, een doel en een frustratie. Bij 2 (doel 2): drie zinnen over één taak met een obstakel. Bij 3 (doel 3): een besluit met "want" dat naar de persona verwijst.
-Ik sorteer de briefjes op vraag 3. Veel foute antwoorden betekent dat ik aan het begin van UX2.2 de besluiten van slide 13 en 14 nog eens op het bord zet: "persona of smaak?".
+Ik sorteer de briefjes op vraag 3. Veel foute antwoorden betekent dat ik aan het begin van UX2.2 de besluiten van slide 14 en 15 nog eens op het bord zet: "persona of smaak?".
 -->
 
 ---

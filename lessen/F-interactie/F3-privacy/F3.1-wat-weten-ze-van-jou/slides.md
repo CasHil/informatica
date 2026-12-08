@@ -33,6 +33,20 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit C2.1: ding, gebeurtenis, gegeven. Iedere
 Goed: C. Het inloggen is een gebeurtenis (een ding). 7:52 is een gegeven over die gebeurtenis.
 Wie D kiest, verwart het ding met het feit erover: "bij welk ding hoort 7:52?" Bij het inloggen.
 Zeg erbij: "Elke app maakt zulke gebeurtenissen. Vandaag kijken we wat er gebeurt als je de kaarten bij elkaar legt."
+Tweede vraag mondeling, uit F2.2 (een eerdere unit): "Een app is gratis. Waar verdient hij dan aan?" Goed: aan jouw aandacht en aan wat de app over jou weet. Naamstokje, minstens drie seconden wachten, een tweede leerling herhaalt het in eigen woorden.
+-->
+
+---
+
+# Na deze unit weeg je je gegevens af
+
+- F3.1: wat losse gegevens samen verraden
+- F3.2: jouw rechten onder de AVG
+- F3.3: gemak tegen vrijheid afwegen
+
+<!--
+OVERZICHT (binnen de eerste drie minuten, een halve minuut). Ik klik niet. De voorstructurering van de unit: wat levert hij op en hoe hangen de lessen samen.
+Zeg: "Aan het eind van deze unit kun je een afweging maken over je eigen gegevens. Eerst zien we wat gegevens samen verraden, dan wat je rechten zijn, dan wat jij zelf kiest."
 -->
 
 ---
@@ -46,7 +60,7 @@ Dit is Daan, 16. Hij bestaat niet. Zijn gegevens ook niet.
 <!--
 ONTDEKKEN (0:03 tot 0:05). Zet de toon: niets hiervan is erg op zichzelf. Daans rooster staat gewoon in de schoolapp.
 Vraag: "Wie ziet jouw rooster? Wie kan het opzoeken?" Twee of drie antwoorden, niet verder.
-Daarna slide 4. Zeg: ik laat steeds één laag gegevens bij komen. Jullie schrijven op: wat weet ik nu over Daan, en hoe privé voelt dit (1 = niet, 5 = heel).
+Daarna slide 5. Zeg: ik laat steeds één laag gegevens bij komen. Jullie schrijven op: wat weet ik nu over Daan, en hoe privé voelt dit (1 = niet, 5 = heel).
 -->
 
 ---
@@ -85,14 +99,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uit losse gegevens een profiel afleiden
-- Zeggen wie het ziet, en met welk gevolg
-- Uitleggen dat een naam niet nodig is
+- Afleiden: ik zie, dus, hoe zeker
+- Benoemen: wie het ziet, welk gevolg
+- Uitleggen: waarom een nummer herleidbaar is
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). Ze komen na de ontdekking, zodat het kernidee van de leerlingen zelf is.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: veel bedrijven en apps verzamelen losse gegevens van jou. Wie het bij elkaar zet, weet vaak meer dan jij ooit hebt verteld. Dat is de basis voor de AVG-les van straks.
 -->
 
@@ -124,7 +139,7 @@ Goed: B. Het staat in geen enkel gegeven, het volgt uit "vrijdagavond ver weg" b
 Wie A, C of D kiest, wijst een los gegeven aan: het staat letterlijk in een laag. Vraag: "Staat dit ergens letterlijk?"
 Wie D kiest, wijst een los gegeven aan: het staat letterlijk in het rooster.
 Woont-in-Oostwijk is wel afgeleid (uit de nachtkolom), maar dat staat hier bewust niet bij de keuzes. Het verschil tussen zeker afleiden en gokken komt bij het voordoen.
-Minder dan 80% goed: terug naar de gele regels op slide 4 (klik 3).
+Minder dan 80% goed: terug naar de gele regels op slide 5 (klik 3).
 -->
 
 ---
@@ -194,14 +209,14 @@ CONTROLE 2 (0:24 tot 0:26), doel 2. Wisbordjes, tegelijk omhoog.
 Goed: D. Het profiel zegt iets over wanneer Daan niet thuis is. Zeg erbij: "mogelijk": we weten niet of er andere mensen thuis zijn.
 Wie A kiest, bedenkt iets onschuldigs: het kan, maar de vraag was wat gevaarlijk kan zijn.
 Wie B of C kiest, haalt andere gegevens erbij die nergens in de lagen staan. Vraag: "Staat dat in de kaart van Daan?"
-Minder dan 80% goed: slide 10 (stappen) nog eens, bij elke klik de vraag "wat kan deze persoon met precies deze regel?"
+Minder dan 80% goed: slide 11 (stappen) nog eens, bij elke klik de vraag "wat kan deze persoon met precies deze regel?"
 -->
 
 ---
 layout: statement
 ---
 
-# Ook zonder naam kun je herkend worden
+# Ook zonder naam ben je herleidbaar
 
 <!--
 UITLEG stap 3 (0:26 tot 0:28). Eén nieuw idee: herleidbaar. Een profiel zonder naam, met alleen een nummer, kan toch bij één persoon horen.
@@ -258,16 +273,17 @@ Minder dan 80% goed: opdracht 2 nog een keer klassikaal, met de drie zinnen.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 3 en 5
-- Vwo: opdracht 4 en 5
-- Kom je er niet uit? Vraag het mij
+- Havo: 3 en 5. Vwo: 4 en 5.
+- Alleen; twee minuten zonder hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Havo 4, vwo 5 beginnen
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:45). Alleen starten als controle 4 goed ging. Anders eerst opdracht 2 klassikaal en korter zelfstandig werken.
-Ik loop rond en begin bij wie bij controle 3 of 4 twijfelde.
-Opdracht 5 is huiswerk voor iedereen (niet inleveren, het gaat over jezelf).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee en lever niets in; opdracht 5 is huiswerk) en klaar (havo opdracht 4, vwo alvast opdracht 5).
+Wie bij controle 3 of 4 onder de 80% bleef, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 -->
 
 ---
@@ -282,7 +298,7 @@ Opdracht 5 is huiswerk voor iedereen (niet inleveren, het gaat over jezelf).
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Volledige vragen (staan ook in het lesplan): 1 Wat is een profiel? Geef een voorbeeld van Daan. 2 Noem iemand die het kan zien en wat die kan doen. 3 Waarom is een nummer zonder naam niet altijd anoniem? 4 Wat snap je nog niet helemaal? Vraag 1 hoort bij doel 1, vraag 2 bij doel 2, vraag 3 bij doel 3.
 Antwoorden: 1 een conclusie die uit meerdere gegevens samen volgt, bijvoorbeeld "Daan is vrijdagavond niet thuis". 2 adverteerder (reclame), onbekende (inbreken), verzekeraar of werkgever (oordeel). 3 de plekken met tijden wijzen naar één huisadres of persoon.
-Ik sorteer de briefjes na de les op vraag 3. Bij veel fouten begin ik F3.2 met één voorbeeld extra.
+Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 3, dan begin ik F3.2 met één voorbeeld extra van een nummer zonder naam.
 -->
 
 ---

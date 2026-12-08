@@ -26,19 +26,19 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. bij een maatregel een onderzoek opzetten met een doel (wat moet hij tegenhouden), een meting (welk getal laat dat zien) en een vergelijking (waarmee vergelijk je);
-2. bij een verschil tussen twee groepen zeggen of het toeval kan zijn, door te lezen hoe vaak een willekeurige verdeling een even groot verschil geeft;
-3. een conclusie schrijven in drie delen (uitkomst, wat dat wel bewijst, wat dat niet bewijst) en zien wanneer een conclusie te sterk is.
+1. bij een maatregel een onderzoek **opzetten** met een doel (wat moet hij tegenhouden), een meting (welk getal laat dat zien) en een vergelijking (waarmee vergelijk je) (toepassen). Je laat het zien door doel, meting en vergelijking op te schrijven;
+2. bij een verschil tussen twee groepen **beoordelen** of het toeval kan zijn, door te lezen hoe vaak een willekeurige verdeling een even groot verschil geeft (evalueren). Je laat het zien door te zeggen hoe vaak de schudtest een even groot verschil gaf en wat dat betekent;
+3. een conclusie **schrijven** in drie delen (uitkomst, wat dat wel bewijst, wat dat niet bewijst) en zien wanneer een conclusie te sterk is (toepassen). Je laat het zien door de drie delen op te schrijven.
 
 Waarom dit ertoe doet: bedrijven, scholen en politici zeggen vaak dat een maatregel "werkt". Wie weet hoe je dat onderzoekt, ziet wanneer een bewijs sterk is en wanneer het alleen zo klinkt. Dat heb je ook nodig voor de eindopdracht (Q4.2): een standpunt met bewijs dat een lezer kan nakijken.
 
-De doelen komen op slide 5, na het kaartjesspel. Dat is bewust: de klas ervaart eerst dat een verschil niets bewijst zolang je niet weet of het toeval kan zijn.
+De doelen komen op slide 5, na het kaartjesspel. Dat is bewust: de klas ervaart eerst dat een verschil niets bewijst zolang je niet weet of het toeval kan zijn. De slide toont per doel het werkwoord en het criterium. Doel 1 wordt gecontroleerd bij moment 1 en 5 en in vraag 1, doel 2 bij moment 2 en 3 en in vraag 2, doel 3 bij moment 4 en in vraag 3. Vraag 3 vraagt één zin over wat een uitkomst niet bewijst; de volledige conclusie in drie delen zit in opdracht 4.
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over k uit Q3.1, wisbordjes | Schrijft een letter, steekt op |
+| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over k uit Q3.1 met wisbordjes, een mondelinge traceervraag uit D1.14 | Schrijft een letter, steekt op, traceert |
 | 0:03 | Ontdekken | 3, 4 | Deelt kaartjes uit, telt, typt de getallen in, vraagt "toeval?" | Trekt een kaartje, schrijft D of N, voorspelt, geeft een mening |
 | 0:12 | Leerdoelen | 5 | Benoemt de drie doelen en het waarom | Luistert |
 | 0:13 | Uitleg stap 1, voordoen, controle 1 | 6, 7 | Doel, meting, vergelijking, hardop denken | Zegt de volgende vraag mee, kiest de meting |
@@ -47,6 +47,8 @@ De doelen komen op slide 5, na het kaartjesspel. Dat is bewust: de klas ervaart 
 | 0:34 | Begeleide inoefening | 15 | Ik doe, wij doen, jij doet met de tweede stap | Werkblad opdracht 3 |
 | 0:39 | Zelfstandig werken | 16 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:46 | Afsluiting | 17, 18 | Exit-ticket, vooruitblik | Vult briefje in |
+
+Het langste stuk uitleg achter elkaar is slide 11 tot en met 13: 7 minuten, met op slide 12 een voorspelling op het wisbordje.
 
 Tijd: 3 + 9 + 1 + 5 + 8 + 8 + 5 + 7 + 4 = 50 minuten.
 
@@ -59,6 +61,7 @@ Loopt de les uit: sla de slides 11 en 12 (het programma) over en geef k als een 
 - Goed antwoord: A (er passen minstens twee leden bij je gegevens).
 - Wie B kiest (twee leden staan er alleen), verwart k = 2 met k = 1: een groep van één staat alleen. Teken op het bord drie groepen: 1, 2, 3.
 - Wie C of D kiest, haalt iets erbij wat niet in de lijst zit.
+- Mondelinge traceervraag uit D1.14, een eerdere unit, met de code op het bord: `totaal = 0`, dan `for getal in [4, 1, 5]:` met `totaal = totaal + getal`. "Welke waarde heeft totaal na de lus?" Goed: 10 (0, 4, 5, 10). Ik wacht minstens drie seconden, kies een leerling met een naamstokje en laat een tweede leerling het spoor in eigen woorden herhalen. Wie hier fout zit, kan de code van slide 11 niet volgen: ik doe dan één ronde samen op het bord. De opener van slide 2 is een uitlegvraag over k; het grootste deel van de les gaat niet over code, daarom blijft hij staan.
 - Brug: "Vorige les zeiden we dat een grotere k iemand moeilijker te vinden maakt. Hoe weten we dat zo'n maatregel echt werkt? Dat onderzoeken we vandaag."
 
 ## Uitleg in kleine stappen
@@ -72,10 +75,12 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 2 | 8 | Toeval testen door de kaartjes opnieuw te schudden en te tellen hoe vaak het verschil even groot is | p-waarde, kansen uitrekenen |
 | 3 | 11, 12, 13 | Een meting kan een programma zijn; een conclusie heeft drie delen, de derde is wat het niet bewijst | Statistische toetsen, meer dan twee groepen |
 
+**Verbinding:** op slide 11 en 12 zeg ik dat de functie `kleinste_groep` dezelfde k telt die de klas in Q3.1 met de hand telde (van de code naar de tabel, en van de vorige les naar deze).
+
 **Ontdekken (slide 3 en 4, 9 minuten).**
 
 1. Slide 3 (4 minuten): elke leerling trekt een kaartje A of B. De klas weet niet dat de kaartjes verschillen. Voorspelling op het wisbordje: welke letter deelt vaker (A, B of gelijk)? Dan schrijft iedereen D of N op zijn kaartje. Ik haal ze op en tel.
-2. Slide 4 (5 minuten): ik typ de getallen in. De balken en het verschil verschijnen. Dan terug naar de voorspellingen en de vraag: "Bewijst dit dat de standaard iets doet?" Ik laat drie meningen horen, zonder oordeel. Vragen die helpen: "Wat als het één leerling anders was geweest?" "Zouden we hetzelfde krijgen met een andere klas?"
+2. Slide 4 (5 minuten): ik typ de getallen in. De balken en het verschil verschijnen. Dan terug naar de voorspellingen en de vraag: "Bewijst dit dat de standaard iets doet?" Ik laat drie meningen horen, zonder oordeel. De klas let op of A en B veel van elkaar verschillen; een leerling verklaart waarom dat in een kleine klas toeval kan zijn. Vragen die helpen: "Wat als het één leerling anders was geweest?" "Zouden we hetzelfde krijgen met een andere klas?"
 
 De kaartjes staan in de bijlage van het werkblad. Het verschil tussen A en B zit alleen in de woorden AAN en UIT; ik zeg dat niet voor de uitslag.
 
@@ -89,13 +94,15 @@ De kaartjes staan in de bijlage van het werkblad. Het verschil tussen A en B zit
 | 2 | "Welk getal laat zien of dat lukt? Hoeveel leerlingen er delen. Niet: hoe leuk ze de app vinden. Het getal moet over het doel gaan." |
 | 3 | "Waarmee vergelijk ik? Een getal alleen zegt niks. Twaalf van veertien delen: is dat veel? Ik vergelijk met een groep die de standaard anders kreeg. Daarom had iedereen een willekeurig kaartje." |
 
-**Slide 8, 5 minuten (stap 2).** De schudtest. Ik denk hardop: "Stel dat de letter helemaal niets uitmaakt. Dan zijn die D's gewoon mensen die D schreven, ongeacht hun kaartje. Ik schud alle kaartjes opnieuw en verdeel ze willekeurig over A en B. Hoe groot is het verschil dan?" Eerst één keer schudden, dan tien, dan honderd. "Kijk: in [aantal] van de [totaal] keer was een willekeurig verdeeld verschil net zo groot als dat van ons. Is dat vaak of zelden?" De gele balken zijn "even groot of groter dan ons verschil". Alleen als het zelden gebeurt, zeg ik: "dit verschil komt waarschijnlijk niet door toeval."
+**Slide 8, 5 minuten (stap 2).** De schudtest. Ik denk hardop: "Stel dat de letter helemaal niets uitmaakt. Dan zijn die D's gewoon mensen die D schreven, ongeacht hun kaartje. Ik schud alle kaartjes opnieuw en verdeel ze willekeurig over A en B. Hoe groot is het verschil dan?" Eerst één keer schudden, dan tien, dan honderd. "Kijk: in [aantal] van de [totaal] keer was een willekeurig verdeeld verschil net zo groot als dat van ons. Is dat vaak of zelden?" De gele balken zijn "even groot of groter dan ons verschil". Ik zeg dat dit de schudtest heet. De klas let op de gele balken; een leerling verklaart wat veel of weinig gele balken betekent. Alleen als het zelden gebeurt, zeg ik: "dit verschil komt waarschijnlijk niet door toeval."
 
 Voor mijzelf: met de voorbeeldgetallen (12 van 14 tegen 5 van 14, 50 procentpunten) was het verschil bij 20.000 keer schudden in ongeveer 2% van de beurten zo groot (python3). Met de eigen getallen van de klas is dat anders: dat is het punt. Bij een klein verschil (bijvoorbeeld 8 van 14 tegen 6 van 14) is het verschil vaak toeval.
 
+**Slide 11, code regel voor regel (onderdeel van stap 3).** Ik loop `kleinste_groep` na met het eerste lid `{"wijk": "741", "geslacht": "v"}` en velden `["wijk", "geslacht"]` en zeg de waarden hardop: `sleutel` is eerst `""`, dan `"741 "`, dan `"741 v "`; `groepen` wordt `{"741 v ": 1}`. Haakt een leerling af, dan doe ik één lid met de hand op het bord. Op slide 12 voorspelt de klas eerst, en een leerling verklaart waarom twee kolommen samen een kleinere k geven. Tweetallen met bestuurder en navigator horen bij code die de klas zelf typt; hier typt niemand code in de les (opdracht 6 is huiswerk, alleen), dus dat vervalt.
+
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. De letters van de goede antwoorden lopen af: A (voorkennis), B, C, A, D; moment 5 is een open antwoord.
+Vijf controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort, en pas daarna gaat de klas zelfstandig werken. De letters van de goede antwoorden lopen af: A (voorkennis), B, C, A, D; moment 5 is een open antwoord.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -121,19 +128,28 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 16, 7 minuten.** Alleen starten als moment 2 en 5 goed gingen. Anders eerst opdracht 3c klassikaal en het zelfstandig werken inkorten. Werkblad en pen volstaan; geen computer in de les.
+**Slide 16, 7 minuten.** Begin pas als moment 2 en 5 goed gingen. Anders eerst opdracht 3c klassikaal en het zelfstandig werken inkorten. Werkblad en pen volstaan; geen computer in de les.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 2 | Een onderzoek opzetten voor één van drie maatregelen | in de les | overslaan | 4 |
-| 4 | Een conclusie in drie delen bij gegeven getallen | in de les | in de les | 3 |
-| 5a | De schudtest voor twee groepsgroottes | extra | in de les | 4 |
-| 5b | De datalekmeldingen: wat meet het aantal meldingen? | extra | huiswerk | 0 |
-| 6 | Python: het programma op de ledenlijst, een eigen functie | huiswerk | huiswerk | 15 |
+De instructie telt mee in de zeven minuten en staat ook op de slide:
+
+- Wat: havo opdracht 2 en 4; vwo opdracht 4 en 5a.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: zeven minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Opdracht 5b en 6 doe je thuis.
+- Klaar: opdracht 6a op papier.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 2 | synthese | Een onderzoek opzetten voor één van drie maatregelen | in de les | overslaan | 4 |
+| 4 | verdieping | Een conclusie in drie delen bij gegeven getallen | in de les | in de les | 3 |
+| 5a | verdieping | De schudtest voor twee groepsgroottes | extra | in de les | 4 |
+| 5b | verdieping | De datalekmeldingen: wat meet het aantal meldingen? | extra | huiswerk | 0 |
+| 6 | vastzetting (6c synthese) | Python: het programma op de ledenlijst, een eigen functie | huiswerk | huiswerk | 15 |
 
 Per route: havo 4 + 3 = 7 minuten, vwo 3 + 4 = 7 minuten. De 4 minuten van opdracht 2 zijn: maatregel kiezen (1) en drie regels invullen (3). Wat niet af is, is huiswerk: havo maakt opdracht 4 af (ongeveer 5 minuten extra), vwo doet 5b thuis (ongeveer 5 minuten extra). Huiswerk: opdracht 6 voor iedereen, ongeveer 15 minuten, met een computer en Python (Thonny is een voorbeeld), niet inleveren. Wie geen computer thuis heeft, doet 6a en 6b op papier (ongeveer 8 minuten).
 
-Ik loop eerst langs de leerlingen die bij moment 2 of 4 twijfelden. Zijn er drie of meer met een fout bij opdracht 4, dan lezen we één conclusie klassikaal.
+Ik loop eerst langs de leerlingen die bij moment 2 of 4 twijfelden. Wie bij moment 2 of 5 fout had, werkt de eerste minuten met mij aan opdracht 3c en gaat daarna zelfstandig verder. Zijn er drie of meer met een fout bij opdracht 4, dan lezen we één conclusie klassikaal. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 en 4 vraag ik "Hoe controleer je dat?" en bij 5a "Wat is je volgende stap?".
 
 ## Afsluiting (exit-ticket)
 
@@ -144,7 +160,7 @@ Ik loop eerst langs de leerlingen die bij moment 2 of 4 twijfelden. Zijn er drie
 3. Schrijf één zin die zegt wat een uitkomst niet bewijst. (doel 3; antwoord: elke zin met een echte grens: toeval, te weinig leerlingen, een andere oorzaak, het meet iets naast het doel)
 4. Wat snap je nog niet helemaal?
 
-Ik sorteer de briefjes na de les op vraag 2: het lastigste idee. Bij veel fouten begin ik Q4.1 niet met extra uitleg maar laat ik bij het eerste voorbeeld de vraag "bewijst dit iets?" terugkomen; toeval en bewijs komen later terug in de eindopdracht (Q4.2).
+Ik sorteer de briefjes na de les op vraag 2: het lastigste idee. Ik noteer per antwoord het percentage. Vraag 1: doel, meting en vergelijking alle drie goed … %, twee goed … %, minder … %. Vraag 2: "bewijst niets, meer kaartjes nodig" … %, "A deelt meer, dus het werkt" … %. Vraag 3: zin met een echte grens … %. Is minder dan 80% goed bij vraag 2, dan begin ik Q4.1 niet met extra uitleg, maar stel ik bij het eerste voorbeeld de vraag "bewijst dit iets?" en laat ik een leerling antwoorden; toeval en bewijs komen later terug in de eindopdracht (Q4.2).
 
 Slide 18 is de vooruitblik: Q4.1 gaat over cultuur: hoe techniek verandert wat mensen maken en kiezen.
 
@@ -157,22 +173,28 @@ Slide 18 is de vooruitblik: Q4.1 gaat over cultuur: hoe techniek verandert wat m
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een verschil bewijst dat de maatregel werkt | "A deelt meer, dus de standaard doet iets" | Slide 8: schud de kaartjes en tel de gele balken |
-| Meer kaartjes geven hetzelfde percentage, dus hetzelfde bewijs | Opdracht 5a, het antwoord "gelijk" | Schud-slide: 90 van 120 tegen 60 van 120 intypen |
-| De meting is het doel | Antwoord A of D bij controle 1 | Slide 6: "Gaat dit getal over het doel?" |
-| Een willekeurig kaartje is toeval en dus slordig | "Waarom niet gewoon kiezen?" | Controle 3: wie kiest, bepaalt de groep al |
-| Een conclusie moet stellig zijn | "Dus de lijst is veilig" | Slide 13: de derde regel, wat het niet bewijst |
-| Een regel (wet) werkt zodra hij bestaat | "Meer meldingen, dus de wet werkt niet" (opdracht 5b) | Eerst vragen wat de meting meet: meldingen, niet lekken |
-| Een voorbeeld of model bewijst hoe het echt gaat | "Dus het gaat altijd zo" | Slide 13: een voorbeeld laat zien wat kan gebeuren, het is geen meting; Q4.1 leunt hierop |
-| Een onderzoek is alleen met cijfers | "Ik kan dat niet meten" | Ook een kwaliteitsmeting telt: hoeveel mensen zeggen dat ze het deden; zeg wat de meting niet meet |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Onderzoek naar een maatregel | onderzoek | Doel, meting en vergelijking | Aantal gehackte accounts per 100 leerlingen, voor en na de tweede stap | "Kijken of het lukt" |
+| Toeval testen | schudtest | De kaartjes opnieuw verdelen en tellen hoe vaak het verschil even groot of groter is | 100 keer schudden en de gele balken tellen | Een rekenformule voor kansen |
+| Wat een uitkomst niet laat zien | bewijst niet | De grens van de conclusie: toeval, te weinig gegevens, een andere oorzaak, een meting naast het doel | "Dat de lijst veilig is" | Een tweede uitkomst |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een verschil bewijst dat de maatregel werkt | "A deelt meer, dus de standaard doet iets"; slide 4 | De klas eerst laten voorspellen (slide 3) en dan pas de vraag "kan dit toeval zijn?" stellen | Slide 8: schud de kaartjes en tel de gele balken | Hypothese |
+| Meer kaartjes geven hetzelfde percentage, dus hetzelfde bewijs | Opdracht 5a, het antwoord "gelijk" | Bij controle 2 de groepsgrootte noemen (12 kaartjes per groep) | Schud-slide: 90 van 120 tegen 60 van 120 intypen | Hypothese |
+| De meting is het doel | Antwoord A of D bij moment 1 | Bij elke meting vragen "gaat dit getal over het doel?" (slide 6) | Slide 6: "Gaat dit getal over het doel?" | Hypothese |
+| Een willekeurig kaartje is toeval en dus slordig | "Waarom niet gewoon kiezen?"; moment 3 | De kaartjes zelf laten trekken (slide 3) | Controle 3: wie kiest, bepaalt de groep al | Hypothese |
+| Een conclusie moet stellig zijn | "Dus de lijst is veilig"; antwoord D bij moment 4 | De drie delen elke keer in dezelfde volgorde laten schrijven (slide 13) | Slide 13: de derde regel, wat het niet bewijst | Hypothese |
+| Een regel (wet) werkt zodra hij bestaat | "Meer meldingen, dus de wet werkt niet" (opdracht 5b) | Vragen wat de meting meet (slide 6) | Eerst vragen wat de meting meet: meldingen, niet lekken | Hypothese |
+| Een voorbeeld of model bewijst hoe het echt gaat | "Dus het gaat altijd zo" | Slide 13 noemt het onderscheid vóór Q4.1 | Slide 13: een voorbeeld laat zien wat kan gebeuren, het is geen meting; Q4.1 leunt hierop | Hypothese |
+| Een onderzoek is alleen met cijfers | "Ik kan dat niet meten" | Opdracht 2 laat een kwaliteitsmeting toe | Ook een kwaliteitsmeting telt: hoeveel mensen zeggen dat ze het deden; zeg wat de meting niet meet | Hypothese |
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- Q3.2` vanuit `tooling/projects/informatica`). Slide 4 en 8 zijn interactief (`components/Schudden.vue`, twee fasen: tel en schud) en hangen niet aan het kliknummer; de schudbeurten komen uit een vaste reeks, dus dezelfde getallen geven hetzelfde beeld. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave. De getallen blijven staan als je tussen slide 4 en 8 wisselt. De voorbeeldgetallen (12 van 14 tegen 5 van 14) vervang je door de getallen van de klas.
+- Deck: `slides.md` in deze map (`npm run les -- Q3.2` vanuit `tooling/projects/informatica`). Slide 4 en 8 zijn interactief (`components/Schudden.vue`, twee fasen: tel en schud; dient doel 2) en hangen niet aan het kliknummer; de schudbeurten komen uit een vaste reeks, dus dezelfde getallen geven hetzelfde beeld. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave. De getallen blijven staan als je tussen slide 4 en 8 wisselt. De voorbeeldgetallen (12 van 14 tegen 5 van 14) vervang je door de getallen van de klas.
 - [Werkblad](werkblad.md), één per leerling (met de kaartjes A en B in de bijlage, knip ze vóór de les uit, half A en half B, in een bakje), en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, briefjes voor het exit-ticket, een bakje voor de kaartjes.
+- Wisbordjes en stiften, briefjes voor het exit-ticket, een bakje voor de kaartjes (de kaartjes dienen doel 2: ervaren dat een verschil toeval kan zijn).
 - Computers met Python 3.11 of nieuwer voor opdracht 6 (huiswerk); in de les niet nodig.
 - **Bronnen en feiten** (ik kon de bronnen vanuit mijn sessie niet openen; alles hieronder staat uit eigen kennis en is gemerkt met "nakijken:"):
   - standaardinstellingen sturen gedrag: Eric Johnson en Daniel Goldstein, "Do Defaults Save Lives?", Science 302 (2003), over toestemming voor orgaandonatie in landen met opt-in en opt-out. nakijken: tijdschrift, jaar, de cijfers;

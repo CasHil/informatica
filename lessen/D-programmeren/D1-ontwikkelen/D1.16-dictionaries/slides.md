@@ -35,6 +35,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.13: een element opvragen met zijn ind
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is B. Wie A kiest, telt vanaf 1. Wie C kiest, telt vanaf 0 maar telt één te ver. Wie D kiest, denkt dat index 2 niet bestaat of dat er een naam tussen de haken moet.
 Vervolgvraag, mondeling: "Welke index heeft Yara?" Index 3. "Hoe weet je dat?" Je moet de lijst aflopen en tellen. Dat tellen heb ik zo nodig.
+Tweede vraag, mondeling, uit S.1: "In de puzzel van de wolf, de geit en de kool schreef je een toestand op, zoals BWK | G. Wat staat daar?" De boer, de wolf en de kool links van de rivier, de geit rechts. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Een vaste opschrijfwijze waarin je ziet wat bij wat hoort, heb ik straks nodig bij slide 3.
 -->
 
 ---
@@ -50,7 +51,7 @@ ONTDEKKEN (0:03 tot 0:07). Twee lijsten: op dezelfde index staan de naam en het 
 Voor de eerste klik, op het wisbordje: "Welk cijfer heeft Daan? En hoeveel stappen kostte het je om dat te vinden?" Antwoord: 5.5, in twee stappen.
 Klik 1 en 2: de twee stappen. Eerst de index zoeken in namen, dan met die index naar cijfers.
 Klik 3: Noor gaat van school. Iemand haalt haar naam weg en vergeet de andere lijst. De namen schuiven op.
-Voor klik 4, op het wisbordje: "Welk cijfer geeft het programma nu voor Daan?" Dan klikken: 8.0. Dat is het cijfer van Noor.
+Voor klik 4, op het wisbordje: "Welk cijfer geeft het programma nu voor Daan?" Zeg waarop de klas let: welk cijfer er staat en of er een foutmelding komt. Dan klikken: 8.0. Dat is het cijfer van Noor. Een leerling verklaart waarom dat gebeurt.
 Ik vraag: "Het programma geeft geen foutmelding. Waarom is dat juist erg?" Niemand merkt dat het fout gaat.
 -->
 
@@ -104,9 +105,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een dictionary maken en erin opzoeken
-- Een paar veranderen en toevoegen
-- Een KeyError uitleggen en voorkomen
+- Schrijven: dictionary maken, uitvoer voorspellen
+- Veranderen: opschrijven hoe hij er daarna uitziet
+- Uitleggen: waarom een KeyError ontstaat
 
 </Stagger>
 
@@ -190,7 +191,7 @@ const stappenB = [
 <!--
 UITLEG stap 2 en VOORDOEN, hardop denken (0:18 tot 0:22). Eén nieuw idee: met = geef je een sleutel een waarde. Bestaat de sleutel al, dan verandert de waarde. Bestaat hij niet, dan komt er een paar bij.
 Bij elke toekenning stel ik hardop dezelfde vraag: "Bestaat de sleutel al?"
-Klik 0: de klas voorspelt. Klik 1 en 2: Daan bestaat, de waarde wordt vervangen.
+Klik 0: de klas voorspelt en let op wat er met de laatjes gebeurt. Klik 1 en 2: Daan bestaat, de waarde wordt vervangen. Een leerling verklaart waarom de 5.5 weg is.
 Voor klik 3: "En als de sleutel er niet is?" Laat ze gokken: een fout, of een nieuw laatje. Klik 3 en 4: een nieuw paar.
 Klik 5: opzoeken werkt meteen.
 Dezelfde regel als bij een vakje (D1.2): eerst rechts uitrekenen, dan bewaren. Alleen is het vakje nu een laatje met een sleutel.
@@ -246,7 +247,7 @@ const stappenC = [
 
 <!--
 UITLEG stap 3 en VOORDOEN, hardop denken (0:24 tot 0:28). Eén nieuw idee: opzoeken met een sleutel die niet bestaat geeft een KeyError, en met in vraag je eerst of de sleutel er is.
-Klik 0: iedereen schrijft een voorspelling op het wisbordje. Veel leerlingen verwachten 0, niets, of een nieuw laatje (dat gebeurde net bij Tess). Dit is een voorspelling, geen controle.
+Klik 0: iedereen schrijft een voorspelling op het wisbordje. De klas let op wat Python doet: een fout, 0, niets of een nieuw laatje. Veel leerlingen verwachten 0, niets, of een nieuw laatje (dat gebeurde net bij Tess). Dit is een voorspelling, geen controle. Na klik 2 verklaart een leerling in eigen woorden waarom Python stopt.
 Klik 1 en 2: de KeyError. Ik lees de fout zoals in D1.1: de laatste regel zegt wat er mis is, en noemt de sleutel.
 De link met D1.13: een index die niet bestaat gaf een IndexError. Een sleutel die niet bestaat geeft een KeyError. Hetzelfde soort fout.
 Het verschil met de vorige slide zeg ik hardop: "Toekennen aan een sleutel die er niet is, mag: dan komt hij erbij. Opzoeken met een sleutel die er niet is, mag niet."
@@ -309,11 +310,18 @@ Minder dan 80% goed: 1c samen op het bord, daarna pas zelfstandig werken.
 
 ---
 
-# Nu jij: werk verder op het werkblad
+# Nu jij: werk alleen verder op het werkblad
 
 - Havo: opdracht 2, dan 3a en 3b
 - Vwo: opdracht 3, dan 5a en 5b
-- Klaar? Opdracht 7
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 7. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="10" />
 
@@ -321,6 +329,8 @@ Minder dan 80% goed: 1c samen op het bord, daarna pas zelfstandig werken.
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 3 en 4 goed gingen.
 Opdracht 2 en 5a zijn op papier. Opdracht 3 en 5b zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Veel gezien: ronde haken in plaats van rechte, de aanhalingstekens om de sleutel vergeten (dan zoekt Python een variabele: NameError), en een hoofdletter die niet klopt.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 2a of 3a. Ik vraag bij het rondlopen "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Huiswerk havo, ongeveer 20 minuten: 3c en 4. Huiswerk vwo, ongeveer 25 minuten: 4, 5c en 6.
 -->
 
@@ -351,7 +361,7 @@ punten["Daan"] = 1
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1) {"Sam": 4, "Noor": 5, "Daan": 1}: Sam is veranderd, Daan is erbij gekomen. 2) Een KeyError, want de sleutel Yara bestaat niet. Voorkomen: eerst vragen met if "Yara" in punten. 3) Een dictionary: je zoekt op de naam van het product, niet met een index.
-Ik sorteer de briefjes na de les op vraag 1. Wie twee keer Sam opschrijft, krijgt bij de start van D1.17 de ophaalvraag met extra uitleg.
+Na de les noteer ik per antwoord het percentage. Wie twee keer Sam opschrijft, denkt dat een toekenning altijd een paar toevoegt. Is minder dan 80% goed bij vraag 1, dan teken ik bij de start van D1.17 bij de ophaalvraag de laatjes op het bord.
 -->
 
 ---

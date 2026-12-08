@@ -36,6 +36,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit C5.2: SELECT met WHERE. Iedereen schrijf
 Goed: D (4). Wie B (5) kiest, leest < als "kleiner dan of gelijk aan": 5,5 staat er ook in, maar die telt niet mee.
 Wie C (24) kiest, vergeet dat WHERE rijen weghaalt: alle 24 cijfers staan in de tabel.
 Wie A (3) heeft een rij gemist: laat de tabel op het werkblad zien en tel samen (4,5 en 5,0 en 4,0 en 5,0).
+Tweede vraag mondeling, uit D1.16: "In een dictionary cijfers = {"Daan": 4.5, "Sam": 6.5}, wat geeft cijfers["Daan"]?" (4.5: je zoekt op een sleutel). Wie "Daan" of een foutmelding zegt, zoekt nog niet op sleutel.
 Dan: "Deze vier rijen gebruiken we nu."
 -->
 
@@ -70,7 +71,8 @@ clicks: 4
 
 <!--
 ONTDEKKEN (0:08 tot 0:11). Eerst een leerling laten zeggen hoe hij zocht, dan klikken. Eén klik per rij van cijfers.
-Voor elke klik: "Wie is de partner van deze rij in leerlingen? En in vakken?" De klas wijst, ik klik, de gele rijen laten het zien.
+Voor elke klik: "Wie is de partner van deze rij in leerlingen? En in vakken?" De klas voorspelt en wijst, ik klik, de gele rijen laten het zien.
+Zeg waarop de klas let: de gele rijen delen dezelfde sleutelwaarde. Na elke klik verklaart een leerling waarom juist die rij geel is.
 Klik 1: leerling_id 3 is Daan, vak_id 1 is Wiskunde. Klik 2: Milan, Wiskunde. Klik 3: Ravi, Engels. Klik 4: Ravi, Informatica.
 Benoem dat Ravi twee keer in het resultaat staat, omdat hij twee onvoldoendes heeft. Dat is geen fout: er is één resultaatrij per cijfer.
 -->
@@ -95,14 +97,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Twee of drie tabellen koppelen met JOIN
-- Uitleggen wat de regel na ON doet
-- Voorspellen welke rijen een JOIN geeft
+- Koppelen: je schrijft een query met JOIN
+- Uitleggen: je zegt wat ON doet
+- Voorspellen: je noemt het aantal rijen
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). Ze staan bewust na het zoeken met de hand: de klas heeft het idee zelf gevonden.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: gegevens staan in een database verspreid over tabellen. Bijna elke vraag aan een database (een webwinkel, een school, een app) heeft er twee of meer nodig.
 Doel 3 laat zich het best zien met één verrassing straks: een leerling die in het resultaat ontbreekt.
 -->
@@ -124,6 +127,8 @@ UITLEG stap 1 en VOORDOEN (0:12 tot 0:17). Eén nieuw idee: JOIN ... ON. Eén kl
 Bij aankomst (alles): "Dit is de vraag van net: de voornaam erbij, bij de cijfers onder een 5,5."
 Klik 1 (regel 2): "Ik begin bij de tabel waar ik mee start: cijfers. Daar staan de cijfers."
 Klik 2 (regel 3 en 4): "Ik haal er leerlingen bij met JOIN. Maar welke rij hoort bij welke? Dat zeg ik na ON: de leerling_id in cijfers moet gelijk zijn aan de leerling_id in leerlingen. Dat is wat jullie net met je vinger deden."
+Ik loop de query regel voor regel na en zeg de waarden hardop: leerling_id 3 in cijfers, leerling_id 3 in leerlingen: dat is Daan. Wie afhaakt, ziet eerst de gele rijen van slide 4 terug.
+Verbinding: de gele rijen van slide 4 en de ON-regel zijn twee weergaven van hetzelfde zoeken.
 Klik 3 (regel 1): "Nu mag ik kolommen uit allebei de tabellen kiezen. Ik schrijf er de tabelnaam voor, want leerling_id bestaat in twee tabellen."
 Klik 4 (regel 5): "WHERE doet wat het al deed: alleen de onvoldoendes."
 Bewust nog niet: de tweede JOIN (volgende stap) en wat er gebeurt met rijen zonder partner.
@@ -277,15 +282,23 @@ Minder dan 80% goed: 2c samen op het bord opbouwen voor ik de klas loslaat.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 3a, 3b, 4a en 4b
-- Vwo: opdracht 3b, 3c, 5a en 5b
-- Klaar? Dan 4c of 5c
-- Thuis: probeer alles op de computer
+- Havo: 3a, 3b, 4a, 4b
+- Vwo: 3b, 3c, 5a, 5b
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Alleen, op papier. Klaar? Dan 4c of 5c. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:46). Alleen starten als controle 4 goed ging. Anders eerst 2c klassikaal op het bord.
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 4 goed ging. Anders doe ik eerst 2c klassikaal op het bord.
+Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (4c of 5c).
+Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan 2c of 3a. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat het aantal rijen klopt?".
 Op papier. Een computer opstarten kost zo drie minuten: dat is huiswerk, met de database van C5.1 tot en met C5.3.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 -->
@@ -302,7 +315,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 1 is doel 1: cijfers.vak_id = vakken.vak_id. 2 is doel 2: de regel zegt welke rijen bij elkaar horen: de sleutel in de ene tabel is gelijk aan de sleutel in de andere. 3 is doel 3: nee, ze heeft geen partner. Vwo: en met LEFT JOIN wel. Ik zeg erbij dat ze bij vraag 3 ook uitleggen waarom.
-Ik sorteer de briefjes op vraag 3. Veel foute antwoorden: begin het practicum met één voorbeeld waarbij een JOIN rijen laat verdwijnen.
+Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 3 goed, dan begin ik C5.5 met één voorbeeld waarbij een JOIN een leerling laat verdwijnen.
 -->
 
 ---

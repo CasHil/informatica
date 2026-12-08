@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Een **tegenvoorbeeld** is één invoer waarbij een programma een verkeerde uitvoer geeft. Eén tegenvoorbeeld bewijst dat het fout is. Geslaagde tests bewijzen niet dat het goed is.
 
 De zes soorten **randlijsten**: leeg, één getal, al gesorteerd, omgekeerd, dubbele getallen, allemaal gelijk.
@@ -23,11 +25,11 @@ De eis voor `is_gesorteerd(lijst)`: de functie geeft `True` als geen getal klein
 
 Op het bord zie je drie foute versies, A, C en D. Schrijf in de laatste kolom bij elke rij welke versie die rij vangt (of laat de kolom leeg).
 
-**a.** Welke rij vangt versie A? Wat doet A fout?
+**a.** (uitleggen) Welke rij vangt versie A? Wat doet A fout?
 
-**b.** Welke rij vangt versie C? Wat doet C fout?
+**b.** (uitleggen) Welke rij vangt versie C? Wat doet C fout?
 
-**c.** Welke rij vangt versie D? Wat doet D fout?
+**c.** (uitleggen) Welke rij vangt versie D? Wat doet D fout?
 
 **d.** Versie B slaagt voor alle zes rijen. Weet je nu zeker dat B altijd klopt? Leg uit.
 
@@ -35,7 +37,7 @@ Op het bord zie je drie foute versies, A, C en D. Schrijf in de laatste kolom bi
 
 Bij elke functie hoort een eis. Zoek een lijst waarbij de functie een verkeerde uitkomst geeft. Schrijf op wat je verwacht en wat de functie geeft. Lukt het niet? Schrijf "geen gevonden".
 
-**a.** (havo) Eis: geef het kleinste getal van een lijst met minstens één getal.
+**a.** (traceren, havo) Eis: geef het kleinste getal van een lijst met minstens één getal.
 
 ```python
 def kleinste_getal(lijst):
@@ -46,7 +48,7 @@ def kleinste_getal(lijst):
     return kleinste
 ```
 
-**b.** Eis: geef de plek (index) van het kleinste getal van een lijst met minstens één getal. Bij gelijke kleinste getallen de eerste plek.
+**b.** (traceren) Eis: geef de plek (index) van het kleinste getal van een lijst met minstens één getal. Bij gelijke kleinste getallen de eerste plek.
 
 ```python
 def plek_kleinste(lijst):
@@ -57,7 +59,7 @@ def plek_kleinste(lijst):
     return plek
 ```
 
-**c.** Eis: tel hoeveel getallen in de lijst groter zijn dan `grens`.
+**c.** (traceren) Eis: tel hoeveel getallen in de lijst groter zijn dan `grens`.
 
 ```python
 def aantal_groter(lijst, grens):
@@ -72,7 +74,7 @@ Probeer minstens vier van de zes randlijsten. Heb je geen tegenvoorbeeld gevonde
 
 ## Opdracht 3: de zin bij selection sort
 
-**a.** Voer selection sort uit op `8 5 2 6 9 3`. Schrijf na elke ronde de hele rij op en ook de getallen die vooraan vaststaan. Controleer of dat de k kleinste getallen zijn, op volgorde.
+**a.** (traceren) Voer selection sort uit op `8 5 2 6 9 3`. Schrijf na elke ronde de hele rij op en ook de getallen die vooraan vaststaan. Controleer of dat de k kleinste getallen zijn, op volgorde.
 
 | na ronde | de hele rij | vooraan (k getallen) | de k kleinste, op volgorde? |
 | --- | --- | --- | --- |
@@ -83,7 +85,7 @@ Probeer minstens vier van de zes randlijsten. Heb je geen tegenvoorbeeld gevonde
 | 4 | | | |
 | 5 | | | |
 
-**b.** Waarom blijft de zin waar? Vul in (havo) of schrijf in je eigen woorden (vwo, drie zinnen).
+**b.** (uitleggen) Waarom blijft de zin waar? Vul in (havo) of schrijf in je eigen woorden (vwo, drie zinnen).
 
 1. Vóór ronde 1 staan er ........ getallen vooraan. Dat klopt, want ........
 2. Stel dat de zin klopt na ronde k. In ronde k + 1 zoek je de ........ van de rest. Alles vooraan is ........ dan alles in de rest. Dus dit getal komt direct ........ de getallen die al vooraan staan.
@@ -104,19 +106,19 @@ def sorteer_fout(lijst):
 
 Hier is `plek_van_kleinste(lijst, start)` de functie uit B1.4: de plek van de kleinste vanaf `start`.
 
-**a.** Voer `sorteer_fout` uit op `5 3 4 1 2`. Schrijf de rij na elke ronde op. In welke ronde klopt de zin voor het eerst niet meer? Welke twee getallen staan er dan vooraan, en welke hadden er moeten staan?
+**a.** (traceren) Voer `sorteer_fout` uit op `5 3 4 1 2`. Schrijf de rij na elke ronde op. In welke ronde klopt de zin voor het eerst niet meer? Welke twee getallen staan er dan vooraan, en welke hadden er moeten staan?
 
-**b.** (huiswerk) Voer `sorteer_fout` uit op `1 2 3` (al op volgorde) en op `2 1`. Welke slaagt, welke faalt? Welke van de zes randlijsten vangt de fout dus, en waarom is `2 1` te kort?
+**b.** (traceren, huiswerk) Voer `sorteer_fout` uit op `1 2 3` (al op volgorde) en op `2 1`. Welke slaagt, welke faalt? Welke van de zes randlijsten vangt de fout dus, en waarom is `2 1` te kort?
 
 ## Opdracht 5: een ander algoritme, een andere zin (vwo)
 
 Insertion sort (B1.5): in ronde k haal je het getal op plek k en schuif je het naar links tot het op de goede plek ligt in het deel vóór dat getal.
 
-**a.** Voer insertion sort uit op `7 2 9 4 1` en schrijf de rij na elke ronde op (ronde 1 gebruikt het getal op plek 1, ronde 4 het getal op plek 4).
+**a.** (traceren) Voer insertion sort uit op `7 2 9 4 1` en schrijf de rij na elke ronde op (ronde 1 gebruikt het getal op plek 1, ronde 4 het getal op plek 4).
 
-**b.** Klopt de zin "na ronde k staan de k kleinste vooraan" bij insertion sort? Geef een tegenvoorbeeld uit je tabel. Formuleer daarna een zin die wel na elke ronde waar blijft.
+**b.** (uitleggen) Klopt de zin "na ronde k staan de k kleinste vooraan" bij insertion sort? Geef een tegenvoorbeeld uit je tabel. Formuleer daarna een zin die wel na elke ronde waar blijft.
 
-**c.** (huiswerk) Leg uit waarom jouw zin waar blijft na elke ronde en wat hij zegt na de laatste ronde.
+**c.** (uitleggen, huiswerk) Leg uit waarom jouw zin waar blijft na elke ronde en wat hij zegt na de laatste ronde.
 
 **d.** (extra) Het wisselgeld-algoritme uit B1.1 kiest steeds de grootste munt die past. Met munten van 4, 3 en 1 cent: geef het kleinste bedrag onder de 10 cent waarvoor het niet het kleinste aantal munten geeft. In het bestand `munten.py` staat een functie `minimaal` die het echte kleinste aantal berekent (je hoeft niet te snappen hoe). Test met die functie of het algoritme voor alle bedragen tot en met 1000 cent klopt, met de euromunten 200, 100, 50, 20, 10, 5, 2 en 1. Is dat een bewijs?
 
@@ -124,9 +126,9 @@ Insertion sort (B1.5): in ronde k haal je het getal op plek k en schuif je het n
 
 Uit B1.3 weet je dat bij binair zoeken altijd waar blijft: *als het doel in de lijst zit, staat het van `laag` tot en met `hoog`*.
 
-**a.** Een klasgenoot schreef `laag = midden` in plaats van `laag = midden + 1`. Blijft de zin dan waar? Stopt het programma altijd? Gebruik je spoortabel van B1.3 opdracht 4b.
+**a.** (traceren) Een klasgenoot schreef `laag = midden` in plaats van `laag = midden + 1`. Blijft de zin dan waar? Stopt het programma altijd? Gebruik je spoortabel van B1.3 opdracht 4b.
 
-**b.** Bij de goede versie wordt het aantal plekken tussen `laag` en `hoog` (hoog − laag + 1) bij elke ronde kleiner. Leg uit waarom. Waarom geldt dat niet voor de foute versie?
+**b.** (uitleggen) Bij de goede versie wordt het aantal plekken tussen `laag` en `hoog` (hoog − laag + 1) bij elke ronde kleiner. Leg uit waarom. Waarom geldt dat niet voor de foute versie?
 
 **c.** Een algoritme klopt als twee dingen waar zijn. Welke twee? Welke van de twee gold niet voor de foute versie?
 
@@ -146,11 +148,11 @@ def plaats_sorteer(lijst):
     return uitkomst
 ```
 
-**a.** Schrijf drie `assert`-regels (D2.3) die bij dit programma falen: één met de lijst `[3, 1, 3]` uit de les, één met een eigen lijst met dubbele getallen, en één met een lijst waarin alle getallen gelijk zijn.
+**a.** (schrijven) Schrijf drie `assert`-regels (D2.3) die bij dit programma falen: één met de lijst `[3, 1, 3]` uit de les, één met een eigen lijst met dubbele getallen, en één met een lijst waarin alle getallen gelijk zijn.
 
-**b.** Repareer de functie. Hint: tel bij elk getal ook de gelijke getallen die eerder in de lijst staan. Daarvoor heb je de plekken nodig: gebruik `for i in range(len(lijst))` en `for j in range(len(lijst))`, en tel ook mee als `lijst[j] == lijst[i]` en `j < i`.
+**b.** (schrijven) Repareer de functie. Hint: tel bij elk getal ook de gelijke getallen die eerder in de lijst staan. Daarvoor heb je de plekken nodig: gebruik `for i in range(len(lijst))` en `for j in range(len(lijst))`, en tel ook mee als `lijst[j] == lijst[i]` en `j < i`.
 
-**c.** Test je reparatie met veel lijsten. `sorted(lijst)` geeft een gesorteerde kopie; hier gebruik je het alleen als controle.
+**c.** (uitleggen) Test je reparatie met veel lijsten. `sorted(lijst)` geeft een gesorteerde kopie; hier gebruik je het alleen als controle.
 
 ```python
 import random

@@ -10,27 +10,27 @@ Alle rijen zijn nagerekend met een kort Python-script waarin de tabellen een dic
 
 ## Opdracht 1
 
-**a.** Zie het werkblad: half, half, open.
+**a.** (T1) Zie het werkblad: half, half, open.
 
-**b.** B A A: leeg, half, half. Na de B blijft de kluis leeg, na de eerste A staat hij op half en de tweede A houdt hem op half.
+**b.** (T1) B A A: leeg, half, half. Na de B blijft de kluis leeg, na de eerste A staat hij op half en de tweede A houdt hem op half.
 
-**c.** B A A B A: leeg, half, half, open, open. Antwoord: **open**. Veelgemaakte fout: half, omdat de leerling denkt dat de laatste A de kluis terugzet. In `open` doet elke invoer niets meer.
+**c.** (T1) B A A B A: leeg, half, half, open, open. Antwoord: **open**. Veelgemaakte fout: half, omdat de leerling denkt dat de laatste A de kluis terugzet. In `open` doet elke invoer niets meer.
 
-**d.** A B (twee invoeren). Een korter woord bestaat niet: één invoer brengt hem hoogstens naar half.
+**d.** (T2) A B (twee invoeren). Een korter woord bestaat niet: één invoer brengt hem hoogstens naar half.
 
 ## Opdracht 2
 
-**a.** Kort, kort, kort, kort: zacht, fel, uit, zacht. Antwoord: **zacht**.
+**a.** (T1) Kort, kort, kort, kort: zacht, fel, uit, zacht. Antwoord: **zacht**.
 
-**b.** Lang, kort, kort, lang: uit, zacht, fel, uit. Antwoord: **uit**.
+**b.** (T1) Lang, kort, kort, lang: uit, zacht, fel, uit. Antwoord: **uit**.
 
-**c.** De uitkomst hangt af van de toestand waarin je zit, niet alleen van de invoer. Kort in uit geeft zacht, kort in zacht geeft fel, kort in fel geeft uit.
+**c.** (I) De uitkomst hangt af van de toestand waarin je zit, niet alleen van de invoer. Kort in uit geeft zacht, kort in zacht geeft fel, kort in fel geeft uit.
 
-**d.** Nee. Fel kun je bereiken met twee keer kort, maar ook met vijf keer kort of na een lange druk en twee keer kort. De lamp onthoudt alleen zijn stand.
+**d.** (I) Nee. Fel kun je bereiken met twee keer kort, maar ook met vijf keer kort of na een lange druk en twee keer kort. De lamp onthoudt alleen zijn stand.
 
 ## Opdracht 3
 
-**a.**
+**a.** (T2)
 
 | Toestand | op | neer |
 | --- | --- | --- |
@@ -38,13 +38,13 @@ Alle rijen zijn nagerekend met een kort Python-script waarin de tabellen een dic
 | midden | boven | onder |
 | onder | midden | onder |
 
-**b.** Midden, boven, boven, midden, onder, onder. Antwoord: **onder**.
+**b.** (T2) Midden, boven, boven, midden, onder, onder. Antwoord: **onder**.
 
-**c.** Drie: boven, midden en onder.
+**c.** (T1) Drie: boven, midden en onder.
 
 ## Opdracht 4 (vwo)
 
-**a.**
+**a.** (T2)
 
 | Toestand | A | B |
 | --- | --- | --- |
@@ -53,24 +53,24 @@ Alle rijen zijn nagerekend met een kort Python-script waarin de tabellen een dic
 | AA | AA | open |
 | open | open | open |
 
-**b.** A B A A B: A, leeg, A, AA, open. Antwoord: **open**.
+**b.** (T2) A B A A B: A, leeg, A, AA, open. Antwoord: **open**.
 
-**c.** A A A B: A, AA, AA, open. Ja, hij gaat open: de laatste twee A's en de B vormen samen de code.
+**c.** (T2) A A A B: A, AA, AA, open. Ja, hij gaat open: de laatste twee A's en de B vormen samen de code.
 
-**d.** In AA zijn de laatste twee invoeren al A. Een derde A verandert niets aan wat er nog nodig is (één B), dus AAA hoort bij dezelfde toestand: volgens de tabel gaat AA bij een A weer naar AA. Dat is het geheugen: de toestand onthoudt alleen "de laatste twee zijn A, A".
+**d.** (I) In AA zijn de laatste twee invoeren al A. Een derde A verandert niets aan wat er nog nodig is (één B), dus AAA hoort bij dezelfde toestand: volgens de tabel gaat AA bij een A weer naar AA. Dat is het geheugen: de toestand onthoudt alleen "de laatste twee zijn A, A".
 
 Veelgemaakte fout: bij een B in `A` terugkeren naar `A` in plaats van naar `leeg`. Na A B is de laatste invoer een B en die helpt niet bij de code.
 
 ## Opdracht 5
 
-Voorbeeld: "Nee, het hek hoeft alleen te weten of het open of dicht is. Wat er eerder gebeurd is, maakt niet uit voor wat er nu gebeurt." Goed is ook: de toestand is al het geheugen dat het hek nodig heeft. Fout: "het hek onthoudt alle munten" (dat zou veel meer toestanden vragen en dat is niet nodig).
+(I) Voorbeeld: "Nee, het hek hoeft alleen te weten of het open of dicht is. Wat er eerder gebeurd is, maakt niet uit voor wat er nu gebeurt." Goed is ook: de toestand is al het geheugen dat het hek nodig heeft. Fout: "het hek onthoudt alle munten" (dat zou veel meer toestanden vragen en dat is niet nodig).
 
 ## Opdracht 6
 
-Eigen antwoord. Controleer: elke toestand heeft voor elke invoer precies één uitkomst in de tabel, en de rij van vier invoeren is goed uitgerekend.
+(I) Eigen antwoord. Controleer: elke toestand heeft voor elke invoer precies één uitkomst in de tabel, en de rij van vier invoeren is goed uitgerekend.
 
 ## Exit-ticket
 
-1. Toestanden: open en dicht. Invoer: drukken op de knop (één soort).
-2. Midden, boven, boven, midden, onder, onder: **onder**.
-3. Nee. De toestand (boven, midden of onder) is genoeg; hoe vaak je op "op" hebt gedrukt, maakt niet uit.
+1. (T1) Doel 1. Toestanden: open en dicht. Invoer: drukken op de knop (één soort). Veelgemaakte fout: de knop als toestand noemen, of alleen "de deur" zeggen.
+2. (T1) Doel 2. Midden, boven, boven, midden, onder, onder: **onder**. Veelgemaakte fouten: midden (stopt na de vierde invoer) en boven (let alleen op de twee keer op).
+3. (I) Doel 3. Nee. De toestand (boven, midden of onder) is genoeg; hoe vaak je op "op" hebt gedrukt, maakt niet uit. Veelgemaakte fout: "ja, anders weet het rolluik niet waar het staat". Dat is juist de stand zelf, niet het aantal drukken.

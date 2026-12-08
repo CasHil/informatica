@@ -32,6 +32,7 @@ VOORKENNIS (0:00 tot 0:02). Ophalen uit D2.6: waar, wat ik merkte, voorstel.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is C: een opmerking gaat over de code of het programma, niet over de maker.
 Wie A, B of D kiest, noemt de delen zelf: nakijken met D2.6 als dat nodig is.
+Tweede vraag mondeling, uit D1.24: "Welke drie delen had een melding van een fout?" (wat ik deed, verwachtte, zag gebeuren). Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 Brug: "Vandaag krijg je die opmerkingen van een gebruiker die jullie programma bedient."
 -->
 
@@ -59,7 +60,7 @@ clicks: 6
 <DemoLogboek />
 
 <!--
-ONTDEKKEN (0:03 tot 0:06). Klik 1: de maker bedient. Vier stappen, alles goed: "Dat is wat je op de demo zou zien als ik het programma bedien."
+ONTDEKKEN (0:03 tot 0:06). De klas let op wat Dewi doet dat de maker niet deed. Een leerling verklaart na klik 6 waarom de maker dit niet zag. Klik 1: de maker bedient. Vier stappen, alles goed: "Dat is wat je op de demo zou zien als ik het programma bedien."
 Voor klik 2 vraag ik: "Dewi gaat dezelfde taak doen. Wie denkt dat het ook zo soepel gaat?"
 Klik 2 tot en met 5: één stap per klik. Vraag bij elke klik: "Wat zou de maker hier gedacht hebben?" De maker zag deze haakmomenten niet, omdat hij de weg kent.
 Klik 2: het menu zegt levering, Dewi zoekt gekocht. Klik 3: Melk met hoofdletter, de maker zei "kleine letters". Dat is hulp (zie D1.24: dit kennen we). Klik 4: 3 pakken, het programma stopt. Klik 5: 15 wat?
@@ -86,14 +87,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een demo laten bedienen door de gebruiker
-- Feedback opschrijven in drie delen
-- Kiezen welke feedback je eerst doet
+- Geven: een demo, de gebruiker bedient
+- Noteren: een haakmoment in drie delen
+- Kiezen: last tegen werk, met reden
 
 </Stagger>
 
 <!--
-DOELEN (0:06 tot 0:07). Eerst bij elk doel de hand omhoog: "Wie heeft dit al gedaan in een eerdere les?" (Drie delen: D2.6. Kiezen: nieuw.)
+DOELEN (0:06 tot 0:07). Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
+Eerst bij elk doel de hand omhoog: "Wie heeft dit al gedaan in een eerdere les?" (Drie delen: D2.6. Kiezen: nieuw.)
 Waarom dit ertoe doet: een groep ziet de eigen fouten niet meer. De gebruiker zegt wat je zelf niet ziet. En je hebt maar een paar lessen over: je kunt niet alles doen, dus kiezen is een deel van het werk.
 Koppeling aan de beoordeling: wat vandaag gebeurt, is mijlpaal 7 (de demo en de feedbacklijst met tops en tips), bewijs voor onderdeel 6 (feedback verwerken) en onderdeel 8 (samenwerken). Zie het beoordelingskader bij les P.1.
 -->
@@ -131,6 +133,7 @@ clicks: 4
 
 <!--
 VOORDOEN, hardop denken (0:08.30 tot 0:10). Ik schrijf het vierde haakmoment van Dewi op het formulier.
+Verbinding: dezelfde drie delen als de opmerking van D2.6 en de melding van D1.24, nu over een gebruiker.
 Klik 1: "Eerst de taak als geheel. Dewi kreeg de melk erin, maar de maker moest één keer helpen. Dus: gelukt met hulp. De drie mogelijkheden zijn zonder hulp, met hulp, niet gelukt."
 Klik 2: "Waar? Niet in de code: ik ben de tester. Waar in het programma. Bij het resultaat, na het invoeren."
 Klik 3: "Wat ik merkte? Wat ik zag en hoorde. Dewi zei: 15 wat? Niet: de uitvoer is onduidelijk. Dat is mijn oordeel, niet wat ik merkte."
@@ -252,15 +255,17 @@ Minder dan 80% goed: nog twee opmerkingen uit de formulieren van de leerlingen z
 
 # Maak je feedbacklijst
 
-1. Zet alle opmerkingen op één lijst
-2. Geef elke opmerking last en werk
-3. Kies drie tot vijf voor volgende les
-4. Hand omhoog: aftekenen
+1. Deel B en C, in de groep
+2. Eerste twee minuten: geen hulp
+3. Vast? Hulpkaart, dan buur, dan ik
+4. Klaar? Hand omhoog: ik teken af
 
 <Timer :minuten="13" />
 
 <!--
 ZELFSTANDIG WERKEN (0:32 tot 0:45). Werkblad deel B en C. De groep werkt samen aan één lijst; elke leerling heeft een eigen formulier van de ander in handen.
+Ik zeg de zes punten: wat (deel B en C), hoe (in de groep, last en werk eerst alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik teken mijlpaal 7 af; wat niet af komt, is huiswerk) en klaar (de gekozen opmerkingen omzetten in taken, zonder te bouwen).
+Wie bij controle 3 fout had, werkt eerst met mij aan stap 1. Ik vraag "Hoe bepaal je dat dit last 3 is?" en "Hoe controleer je dat dit in één les past?".
 Stap 1 (3 min): schrijf alle opmerkingen op de lijst, ook die van de echte gebruiker en die uit de eerdere lessen die nog open staan. Geen dubbele.
 Stap 2 (4 min): last 1, 2 of 3; werk klein, middel of groot. Eerst alleen, dan vergelijken.
 Stap 3 (3 min): kies drie tot vijf. Schrijf bij elke keuze waarom. Kies minstens één opmerking om te laten, met reden.
@@ -279,7 +284,7 @@ Vraag bij elke groep: "Welke opmerking is van de gebruiker, en welke van de klas
 4. Wat snap je nog niet?
 
 <!--
-EXIT-TICKET (0:45 tot 0:49). Eerst feedbacklijst bewaren en delen met je groep (vastleggen en delen, zoals bij P.4 en P.5). Dan op een briefje, alleen, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:45 tot 0:49). Na de les noteer ik per antwoord het percentage. Eerst feedbacklijst bewaren en delen met je groep (vastleggen en delen, zoals bij P.4 en P.5). Dan op een briefje, alleen, naam erop, inleveren bij de deur.
 1) De maker zwijgt, laat de gebruiker bedienen, noteert haakmomenten en helpt pas na een minuut. Doel 1.
 2) Waar, wat ik merkte, voorstel. Doel 2.
 3) Een opmerking met veel last en weinig werk; of een die de hoofdtaak blokkeert. Doel 3.

@@ -16,13 +16,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. een `while`-lus met de hand uitvoeren en in een spoortabel per ronde de voorwaarde, de waarden van de variabelen en de uitvoer noteren;
-2. een tellus met `while` schrijven die optelt of aftelt, met een startwaarde, een voorwaarde en een stap;
-3. uitleggen waarom een lus oneindig doorloopt, die lus herstellen en een programma dat blijft hangen stoppen.
+1. een `while`-lus met de hand **uitvoeren** (toepassen). Je laat het zien door in een spoortabel per ronde de voorwaarde, de waarden van de variabelen en de uitvoer te noteren;
+2. een tellus met `while` **schrijven** die optelt of aftelt (toepassen). Je laat het zien door een lus op te schrijven met een startwaarde, een voorwaarde en een stap;
+3. **verklaren** waarom een lus oneindig doorloopt (begrijpen). Je laat het zien door op te schrijven welke regel het antwoord op de vraag niet verandert en hoe je de lus herstelt en een lopend programma stopt.
 
 Waarom dit ertoe doet: een computer is goed in precies dat waar mensen slecht in zijn, namelijk duizend keer hetzelfde doen zonder fouten. Zonder herhaling moet jij elke stap zelf typen. Met herhaling typ je de stap één keer en zeg je erbij tot wanneer. Bijna elk programma dat je hierna schrijft, heeft een lus: een spel dat doorgaat tot je af bent, een app die blijft wachten op een bericht.
 
-De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de leerlingen zeggen eerst zelf, in gewone woorden, "herhaal dit zolang …". Daarna krijgt dat het woord `while`.
+De doelen komen op slide 6, na de ontdekking. De slide toont per doel het werkwoord en het criterium. Dat is een bewuste keuze: de leerlingen zeggen eerst zelf, in gewone woorden, "herhaal dit zolang …". Daarna krijgt dat het woord `while`.
 
 ## Lesverloop in één oogopslag
 
@@ -40,6 +40,8 @@ De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de leerl
 | 0:30 | Begeleide inoefening | 13 | Spoortabel: ronde 1 op het bord, daarna loslaten | Werkblad opdracht 1 |
 | 0:36 | Zelfstandig werken | 14 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route, deels op de computer |
 | 0:46 | Afsluiting | 15, 16 | Exit-ticket, vooruitblik | Vult briefje in |
+
+Het langste stuk uitleg achter elkaar is het voordoen op slide 7: 6 minuten, met een voorspelling van de klas bij klik 5 en vanaf klik 8 de drie zinnen mee.
 
 Optelling: 3 + 7 + 1 + 6 + 2 + 3 + 2 + 4 + 2 + 6 + 10 + 4 = 50 minuten.
 
@@ -64,6 +66,8 @@ Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk o
 - Wie C (3, 2, 1 en 0) kiest, denkt dat `if` het blok herhaalt. Dat doet `if` niet. Ik zeg: "Onthoud dit antwoord. Vandaag leer je het woord dat dit wel doet."
 - Wie D (alleen 2) kiest, slaat de `print` in het blok over.
 - Vervolgvraag, mondeling: "Welke regels horen bij de `if`?" Regel 3 en 4, want die springen in.
+- Ophaalvraag uit een eerdere unit (S.2), mondeling: "In S.2 schreef je `herhaal 4 keer:` voor het vierkant. Wat wist je daar vooraf over de herhaling?" Hoe vaak het blok moest draaien. Ik geef de beurt willekeurig. Dat is het verschil met vandaag: straks weet je het aantal niet vooraf, maar alleen wanneer het ophoudt.
+- De opener is een traceervraag. Wie hem fout heeft, kan de lus van vandaag nog niet nalopen: dan loop ik de vijf regels eerst samen na en noem ik de waarde van `teller` hardop.
 
 Deze vraag haalt precies de drie dingen op die een lus nodig heeft: een voorwaarde, een ingesprongen blok en een vakje dat verandert.
 
@@ -89,6 +93,8 @@ De lus die stopt als er iets gebeurt (sparen tot 100 euro) is geen aparte uitleg
 3. Ik lees drie bordjes voor. Ik verwacht "Herhaal dit 5 keer", "Herhaal tot teller 0 is" en "Herhaal zolang teller groter is dan 0". Ik vraag: "Wanneer moet hij ophouden?" en "Hoe weet de computer dat?"
 4. Slide 5. De zin van de klas: herhaal dit blok zolang het waar is. Nu pas de naam: het Engelse woord voor zolang is `while`.
 
+**Verbinding:** op slide 7 wordt de zin van de klas van slide 5 ("herhaal zolang het waar is") de regel `while teller > 0:` (van woorden naar code).
+
 Ik zeg tot slide 5 het woord `while` niet. Vragen die helpen: "Welke twee regels zijn het?", "Wat is er anders bij elke herhaling?" (alleen wat er in het vakje zit).
 
 Het antwoord "Herhaal dit 5 keer" is ook goed gedacht, en het ligt voor de hand: zo schreven de leerlingen het in het stappenplan van S.2 (`herhaal 4 keer:`). Dat is de lus van volgende les (`for`). Ik zeg dat erbij, zodat die leerling zich niet afgewezen voelt. Daarna vraag ik door naar een zin die ook werkt als je het aantal niet weet.
@@ -101,7 +107,7 @@ Het antwoord "Herhaal dit 5 keer" is ook goed gedacht, en het ligt voor de hand:
 2. "Wat zit er nu in het vakje?"
 3. "Is het nog waar?"
 
-Voor klik 5 vraag ik de klas: "Het blok is uit. Naar welke regel ga ik nu?" Iedereen steekt het regelnummer op met de vingers. Veel leerlingen zeggen 5. Dan klik ik: de gemarkeerde regel springt omhoog naar 2. Dat is het hele idee van een lus.
+Voor klik 5 vraag ik de klas: "Het blok is uit. Naar welke regel ga ik nu?" Iedereen steekt het regelnummer op met de vingers. Veel leerlingen zeggen 5. Dan klik ik: de gemarkeerde regel springt omhoog naar 2. Dat is het hele idee van een lus. De klas let op naar welke regel de gemarkeerde regel springt en wat er dan in het vakje zit. Een leerling verklaart waarom de computer terugspringt.
 
 | Klik | Regel | Wat ik zeg |
 | --- | --- | --- |
@@ -118,7 +124,7 @@ Voor klik 5 vraag ik de klas: "Het blok is uit. Naar welke regel ga ik nu?" Iede
 | 11 | 2 | "Ik ben terug bij de vraag. Wat zit er nu in het vakje? 0. Is het nog waar? 0 is niet groter dan 0. Niet waar. Ik sla het blok over." |
 | 12 | 5 | "Ik ga verder onder het blok: Start! De vraag is vier keer gesteld, het blok is drie keer uitgevoerd." |
 
-Vanaf klik 8 zegt de klas de drie zinnen mee. Ik benoem expliciet twee dingen: de vraag wordt alleen bovenaan gesteld, niet halverwege het blok (klik 10), en de vraag wordt één keer vaker gesteld dan het blok wordt uitgevoerd (klik 12).
+Ik loop de code regel voor regel na en noem bij elke regel de waarde van `teller` hardop. Haken leerlingen af (ze noemen bij klik 5 regel 5 of kijken niet meer mee), dan ga ik terug naar klik 1 en laat ik een leerling aanwijzen welke regel nu aan de beurt is. Vanaf klik 8 zegt de klas de drie zinnen mee. Ik benoem expliciet twee dingen: de vraag wordt alleen bovenaan gesteld, niet halverwege het blok (klik 10), en de vraag wordt één keer vaker gesteld dan het blok wordt uitgevoerd (klik 12).
 
 **Slide 9, 3 minuten.** Dezelfde code, nu met drie klikken. Bij elke klik licht één regel op en vraag ik: "Wat gebeurt er als ik deze regel weghaal?"
 
@@ -138,11 +144,11 @@ Vanaf klik 8 zegt de klas de drie zinnen mee. Ik benoem expliciet twee dingen: d
 | 6 | 2 | "Terug bij de vraag. Nog steeds 3. Nog steeds waar." |
 | 7 | 3 | "Weer 3. Hoe vaak moet ik nog klikken? Dit houdt nooit op. De computer vindt dat niet erg. Die gaat door tot jij hem stopt." |
 
-Daarna laat ik het echt zien in de editor: het scherm loopt vol met drieën. Ik stop het programma met de stopknop van de editor (in Thonny de rode knop Stop) of met Ctrl + C in het venster met de uitvoer. Ik zeg: "Een oneindige lus is geen ramp. Je computer gaat er niet kapot van. Je stopt hem, en je zoekt welke regel de voorwaarde had moeten veranderen."
+De klas let op wat er in het vakje `teller` staat bij elke terugkeer naar de vraag. Een leerling verklaart waarom de lus nooit stopt. Daarna laat ik het echt zien in de editor: het scherm loopt vol met drieën. Ik stop het programma met de stopknop van de editor (in Thonny de rode knop Stop) of met Ctrl + C in het venster met de uitvoer. Ik zeg: "Een oneindige lus is geen ramp. Je computer gaat er niet kapot van. Je stopt hem, en je zoekt welke regel de voorwaarde had moeten veranderen."
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag op slide 2. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij moment 1 hoort geen norm: dat is de ontdekking.
+Vijf controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag op slide 2. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij moment 1 hoort geen norm: dat is de ontdekking. Bij een mondelinge vraag wacht ik minstens drie seconden en geef ik de beurt willekeurig met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -175,16 +181,27 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 14, 10 minuten.** Alleen starten als moment 4 en 5 goed gingen. Anders maak ik opdracht 1 klassikaal af en doet iedereen daarna alleen opdracht 3a tot en met 3c.
+**Slide 14, 10 minuten.** Begin pas als moment 4 en 5 goed gingen. Gingen ze niet goed, maak dan opdracht 1 klassikaal af en laat iedereen daarna alleen opdracht 3a tot en met 3c doen.
 
-| Opdracht | Inhoud | Havo | Vwo |
-| --- | --- | --- | --- |
-| 2 | Spoortabel alleen invullen (papier) | in de les | overslaan |
-| 3 | Tellussen schrijven: aftellen vanaf 100, optellen, de tafel van 7 | 3a, 3b en 3c in de les, 3d huiswerk | in de les |
-| 4 | Vijf lussen die niet doen wat de schrijver wil: wat gebeurt er, en herstel (papier) | huiswerk (4a tot en met 4d) | huiswerk (alle vijf) |
-| 5 | Blijf om het wachtwoord vragen tot het klopt | huiswerk | in de les |
-| 6 | Na hoeveel jaar is je spaargeld verdubbeld? | extra | huiswerk |
-| 7 | De rij van 3n + 1 | extra | extra |
+De instructie telt mee in de tien minuten en staat ook op de slide:
+
+- Wat: havo opdracht 2 en 3a tot en met 3c; vwo opdracht 3 en 5.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: tien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 7.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo |
+| --- | --- | --- | --- | --- |
+| 2 | vastzetting | Spoortabel alleen invullen (papier) | in de les | overslaan |
+| 3 | vastzetting (3a, 3b), verdieping (3c), synthese (3d) | Tellussen schrijven: aftellen vanaf 100, optellen, de tafel van 7 | 3a, 3b en 3c in de les, 3d huiswerk | in de les |
+| 4 | verdieping | Vijf lussen die niet doen wat de schrijver wil: wat gebeurt er, en herstel (papier) | huiswerk (4a tot en met 4d) | huiswerk (alle vijf) |
+| 5 | synthese | Blijf om het wachtwoord vragen tot het klopt | huiswerk | in de les |
+| 6 | synthese | Na hoeveel jaar is je spaargeld verdubbeld? | extra | huiswerk |
+| 7 | synthese | De rij van 3n + 1 | extra | extra |
+
+Wie bij moment 4 of 5 fout had, werkt de eerste minuten met mij aan opdracht 2, waarvan ronde 1 al is ingevuld, en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 vraag ik "Wat is je volgende stap?", bij opdracht 3 en 4 "Hoe controleer je dat?" en bij een oneindige lus "Welke regel moet het antwoord op de vraag veranderen?".
 
 Haalbaarheid: opdracht 2 kost drie minuten. Opdracht 3a is vijf regels overtypen en uitvoeren (twee minuten), 3b is één getal veranderen (één minuut), 3c is drie dingen aanpassen (drie minuten). Havo is dan rond. Vwo doet opdracht 3 in zes minuten (3d erbij) en heeft vier minuten voor opdracht 5a en 5b; 5c mag thuis af.
 
@@ -201,12 +218,12 @@ Huiswerk, ongeveer 20 minuten voor beide routes:
 
 **Slide 15, 4 minuten.** Vier vragen op een briefje, naam erop, inleveren bij de deur:
 
-1. Wat komt er op het scherm? Het programma staat op de slide: `n = 1`, `while n < 10:`, in het blok `n = n * 2`, daarna `print(n)` buiten het blok. (doel 1; antwoord: 16)
-2. Schrijf een lus die 10, 20, 30, 40 en 50 onder elkaar print. (doel 2)
-3. Daan vergeet de regel `teller = teller - 1` in zijn aftelprogramma. Wat gebeurt er? En wat doet hij dan? (doel 3; antwoord: de lus stopt nooit en blijft hetzelfde getal printen; hij stopt het programma met de stopknop of Ctrl + C en zet de regel in het blok)
+1. Wat komt er op het scherm? Het programma staat op de slide: `n = 1`, `while n < 10:`, in het blok `n = n * 2`, daarna `print(n)` buiten het blok. (doel 1, uitvoeren; antwoord: 16)
+2. Schrijf een lus die 10, 20, 30, 40 en 50 onder elkaar print. (doel 2, schrijven)
+3. Daan vergeet de regel `teller = teller - 1` in zijn aftelprogramma. Wat gebeurt er? En wat doet hij dan? (doel 3, verklaren; antwoord: de lus stopt nooit en blijft hetzelfde getal printen; hij stopt het programma met de stopknop of Ctrl + C en zet de regel in het blok)
 4. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 2. Dat bepaalt de start van D1.8: daar herschrijven de leerlingen precies zo'n tellus met `for`. Bij veel fouten begin ik daar met de drie onderdelen van slide 9 op het bord.
+Na de les noteer ik per antwoord het percentage. Vraag 1: 16 … %, 8 … %, anders … %. Vraag 2: goed … %, `getal < 50` of `< 51` zonder startwaarde … %, stap vergeten … %. Vraag 3: de lus stopt nooit en de stap in het blok … %, alleen "stopt nooit" … %, anders … %. Is minder dan 80% goed bij vraag 2, dan schrijf ik aan het begin van D1.8 de drie onderdelen van de tellus (start, voorwaarde, stap) op het bord en laat ik de klas ze aanwijzen, voordat ik de ophaalvraag stel.
 
 Slide 16 is de vooruitblik: start, voorwaarde en stap staan nu op drie regels. Volgende les past dat op één regel.
 
@@ -219,16 +236,23 @@ Slide 16 is de vooruitblik: start, voorwaarde en stap staan nu op drie regels. V
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| De lus stopt op het moment dat de voorwaarde niet meer waar is, midden in het blok | Zegt bij slide 7, klik 10: "nu stopt hij"; antwoord 8 bij exit-ticket vraag 1 | Slide 7, klik 10 en 11: de vraag wordt alleen bovenaan gesteld |
-| `while` is een `if` die toevallig een ander woord heeft | Antwoord B bij moment 4; voert het blok één keer uit | Slide 7, klik 5: de gemarkeerde regel springt terug |
-| De voorwaarde zegt wanneer de lus stopt | Antwoord C bij moment 3 (`getal == 10`) | Lees hardop: "zolang … ga ik door" |
-| De computer snapt wat ik bedoel en stopt vanzelf | Antwoord A bij moment 4; verbaasd bij een oneindige lus | Slide 11: niemand verandert het vakje, dus het antwoord blijft ja |
-| `<` en `<=` maken niets uit | Antwoord A bij moment 3; een getal te weinig of te veel | Altijd de laatste ronde met de hand narekenen |
-| De teller verandert vanzelf | Vergeet de stap; zegt "hij telt toch af?" | Slide 9, klik 3: deze regel doet het werk |
-| Een oneindige lus maakt de computer kapot | Schrikt, sluit het hele programma of zet de computer uit | Zelf laten stoppen met de stopknop of Ctrl + C |
-| Wat inspringt, bepaal je zelf voor de netheid | De stap staat tegen de kantlijn (werkblad 4d) | Alleen wat inspringt, hoort bij het blok en wordt herhaald |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Lus | lus | Een blok dat de computer herhaalt zolang de voorwaarde waar is | `while teller > 0:` met het blok eronder | Een `if`, die het blok één keer uitvoert |
+| Ronde | ronde | Één keer het blok doorlopen | Het blok dat `3` laat zien | De vraag die "niet waar" oplevert |
+| Tellus | tellus | Een lus met een start, een voorwaarde en een stap | Aftellen van 3 naar 1 | De lus die om een wachtwoord blijft vragen |
+| Spoortabel | spoortabel | Een tabel met per ronde één regel voor de vraag en de vakjes | Werkblad opdracht 1 | De uitvoer van het programma |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| De lus stopt op het moment dat de voorwaarde niet meer waar is, midden in het blok | Zegt bij slide 7, klik 10: "nu stopt hij"; antwoord 8 bij exit-ticket vraag 1 | Bij klik 10 vragen: "Wordt de vraag nu gesteld?" | Slide 7, klik 10 en 11: de vraag wordt alleen bovenaan gesteld | Hypothese |
+| `while` is een `if` die toevallig een ander woord heeft | Antwoord B bij moment 4; voert het blok één keer uit | Voor klik 5 de klas laten voorspellen naar welke regel de computer gaat | Slide 7, klik 5: de gemarkeerde regel springt terug | Hypothese |
+| De voorwaarde zegt wanneer de lus stopt | Antwoord C bij moment 3 (`getal == 10`) | Hardop lezen: "zolang … ga ik door" | Lees hardop: "zolang … ga ik door" en reken de eerste ronde na | Hypothese |
+| De computer snapt wat ik bedoel en stopt vanzelf | Antwoord A bij moment 4; verbaasd bij een oneindige lus | Eerst laten voorspellen wat er zonder stap gebeurt (slide 11) | Slide 11: niemand verandert het vakje, dus het antwoord blijft ja | Pea (1986), Language-independent conceptual "bugs" in novice programming, Journal of Educational Computing Research 2(1) (de "superbug") |
+| `<` en `<=` maken niets uit | Antwoord A bij moment 3; een getal te weinig of te veel | Altijd de laatste ronde met de hand narekenen | Altijd de laatste ronde met de hand narekenen | Hypothese |
+| De teller verandert vanzelf | Vergeet de stap; zegt "hij telt toch af?" | Klik 3 van slide 9 laten voorspellen: wat als deze regel ontbreekt? | Slide 9, klik 3: deze regel doet het werk | Hypothese |
+| Een oneindige lus maakt de computer kapot | Schrikt, sluit het hele programma of zet de computer uit | Vooraf zeggen hoe je stopt (stopknop, Ctrl + C) | Zelf laten stoppen met de stopknop of Ctrl + C | Hypothese |
+| Wat inspringt, bepaal je zelf voor de netheid | De stap staat tegen de kantlijn (werkblad 4d) | Bij slide 7 benoemen dat alleen het ingesprongen deel herhaald wordt | Alleen wat inspringt, hoort bij het blok en wordt herhaald | Hypothese |
 
 ## Materiaal
 
@@ -236,5 +260,5 @@ Slide 16 is de vooruitblik: start, voorwaarde en stap staan nu op drie regels. V
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 3, 5, 6 en 7. Zoek vooraf op hoe je in de editor van school een lopend programma stopt.
-- Een editor op het grote scherm voor de oneindige lus bij slide 11.
+- Een editor op het grote scherm voor de oneindige lus bij slide 11, om doel 3 zichtbaar te maken.
 - Slide 7, 9 en 11 hangen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld. De code-animatie gebruikt het gedeelde onderdeel `<CodeSpoor>`.

@@ -28,6 +28,7 @@ clicks: 1
 
 <!--
 VOORKENNIS (0:00 tot 0:02). Ophalen uit P.4.
+Eerst de vraag over de taakkaart. Daarna een mondelinge vraag uit D2.3: "Wat gebeurt er als de test assert percentage(speler) == 80 niet waar is?" (een AssertionError). Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is A. Wie B kiest, maakt een lijstje in plaats van een bord. Wie C kiest, denkt aan schatten: dat doen we hier niet. Wie D kiest, heeft de les niet onthouden: een kaart krijgt geen cijfer, het product wel.
 Brug: "Jullie bord ligt klaar. Vandaag begint het bouwen. De vraag is: waar begin je?"
@@ -57,6 +58,7 @@ clicks: 4
 
 <!--
 ONTDEKKEN (0:03 tot 0:05). CONTROLE 1, zonder norm: dit is een voorspelling. Voor klik 1: "Kan Noor na ronde 1 iets proberen bij plan A? En bij plan B? Ja of nee op je bordje."
+De klas let op wanneer er iets werkt dat Noor kan proberen. Een leerling verklaart na klik 4 het verschil in eigen woorden.
 Klik 1: A heeft gegevens maar geen scherm. B heeft één eis door alle onderdelen: Noor ziet het percentage van Mila.
 Klik 2 en 3: dezelfde hoeveelheid werk. Bij A werkt er pas in ronde 3 iets.
 Klik 4: het verschil is niet hoeveel je bouwt maar wanneer iets werkt, en dus wanneer Noor kan zeggen dat je het verkeerd begrepen hebt.
@@ -83,14 +85,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- De dunste lijn van je product aanwijzen
-- Zeggen wanneer je kern klaar is
-- Een stand-up van twee minuten doen
+- Aanwijzen: de dunste lijn van je product
+- Beoordelen: is de kern klaar, en waarom?
+- Opstellen: een stand-up in drie zinnen
 
 </Stagger>
 
 <!--
 DOELEN (0:06 tot 0:07).
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: je hebt na vandaag een product dat werkt, hoe klein ook. Iedereen in de groep weet wat het is, en je kunt het laten zien in de demo van P.7. Wie begint met alle onderdelen tegelijk, heeft in P.7 niets om te laten zien.
 -->
 
@@ -192,7 +195,8 @@ toon_percentages(spelers)`,
 <Vangnet :standen="standen" :maat="15" kolommen="minmax(0, 2.3fr) minmax(0, 1fr)" />
 
 <!--
-UITLEG stap 1 en VOORDOEN (0:07 tot 0:11). Eén nieuw idee: de dunste lijn bouw je met voorlopige versies voor de rest. Zoals D1.19, nu in een groep. De eis is M1 van de aanwezigheidslijst; jullie doen dit met jullie eigen eis uit P.2.
+UITLEG stap 1 en VOORDOEN (0:07 tot 0:11). Voor elke klik voorspelt de klas wat er verandert. Ze letten op welke test groen wordt en wat het scherm laat zien. Bij klik 3 verklaart een leerling waarom de kern pas nu klaar is. Ik loop de code regel voor regel na en zeg de waarden hardop.
+Verbinding: dit is "eerst het geraamte" uit D1.19, nu met een groep, en de test is het acceptatiecriterium uit P.2. Eén nieuw idee: de dunste lijn bouw je met voorlopige versies voor de rest. Zoals D1.19, nu in een groep. De eis is M1 van de aanwezigheidslijst; jullie doen dit met jullie eigen eis uit P.2.
 Klik 0: "Ik maak niet alles echt. Elk onderdeel heeft een voorlopige versie: de proefgegevens zijn de gegevens, percentage geeft altijd 0, het scherm print. Ik voer uit: Mila 0, Joep 0. Het draait van begin tot eind. De twee tests zijn nog rood."
 Klik 1: "Nu maak ik één functie echt: percentage. Het deel dat aanwezig was, keer honderd. Los getest: 80 en 50. Als het nu misgaat, zit het in deze regel."
 Klik 2: "Dan het scherm: naam, spatie, procentteken. De hele lijn draait: Mila 80% en Joep 50%."
@@ -266,13 +270,20 @@ Minder dan 80% goed: slide 10 terug en samen een stand-up opschrijven voor één
 3. Bouw samen het geraamte
 4. Leg vast, deel en haal op
 
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Vast? Hulpkaart, dan buur, dan ik.
+
+</div>
+
 <Timer :minuten="14" />
 
 <!--
 PRACTICUM, deel 1 (0:15 tot 0:29). Werkblad opdracht 2 tot en met 5.
+Ik zeg de zes punten: wat (opdracht 2 tot en met 5), hoe (in de groep, de eerste twee minuten zonder hulp: dat is de stand-up), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik loop langs het bord) en klaar (de volgende taak van het bord).
 Eén ding nieuw in het geraamte: een eigen bestand importeer je net als `random` (`import logica`, dan `logica.percentage(s)`, zonder `.py`, zelfde map). Dat staat met een voorbeeld op het werkblad bij opdracht 5; zeg het één zin hardop bij de groepen die erom vragen.
 Stand-up: twee minuten, staand, de planner houdt de tijd. Drie vragen per persoon, een zin per vraag. Noteer blokkades op het bord.
-Het delen zet de docent vooraf klaar, de leerlingen volgen de stappen van het werkblad. Wie vastloopt: eerst het werkblad, dan de buurman, dan ik.
+Het delen zet de docent vooraf klaar, de leerlingen volgen de stappen van het werkblad. Wie vastloopt: eerst het werkblad, dan je buur, dan ik.
 Het geraamte bouwen ze samen op één scherm: één typer, drie meelezers, zoals in D1.23. De functiekaarten uit P.3 liggen op tafel. Per onderdeel een bestand, met een voorlopige versie. Daarna vastleggen en delen. Iedereen haalt het geraamte op en voert uit.
 Om 0:21: wie het delen nog niet werkend heeft, help ik eerst. Om 0:26: wie nog geen draaiend geraamte heeft, help ik eerst. Meestal ontbreekt een `import`.
 Tijden: stand-up 2 minuten, dunste lijn kiezen 1, delen opzetten 3, geraamte 8.
@@ -298,15 +309,24 @@ Wie zijn taak al af heeft, begint aan de volgende taak op het bord. Eigen bestan
 
 # Deel 2: bouw de dunste lijn echt
 
-1. Maak je eigen taak echt, één tegelijk
-2. Test los, leg vast, deel
-3. Haal op voor je begint
-4. Kern af? Steek je hand op
+1. Opdracht 6 en 7, vwo ook 8
+2. Eerste twee minuten: geen hulp
+3. Vast? Hulpkaart, dan buur, dan ik
+4. Klaar? Volgende taak van het bord
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Kern af? Steek je hand op. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="14" />
 
 <!--
 PRACTICUM, deel 2 (0:32 tot 0:46). Werkblad opdracht 6 (10 minuten) en 7 (4 minuten), vwo ook opdracht 8.
+Ik zeg de zes punten: wat (opdracht 6 en 7, vwo ook 8), hoe (in de groep, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik loop langs het bord en teken de kern af) en klaar (de volgende taak van het bord).
+Eigen taak echt maken, één tegelijk. Test los, leg vast, deel. Haal op voor je begint.
+Wie bij controle 2 of 3 fout had, werkt eerst met mij aan opdracht 3. Daarna loop ik rond en vraag ik "Hoe controleer je dat?".
 Ik loop eerst langs de groepen waarvan de kaarten in P.4 geen klaar-als hadden. Ik geef geen code. Ik wijs naar de functiekaart of naar het klaar-als.
 Mijlpaal: het criterium van M1 slaagt, gezien door iemand die de taak niet bouwde. Dan steekt de groep de hand op en ik kom kijken.
 Om 0:44: "Leg vast met een goede boodschap en deel. Planner, werk het bord bij."
@@ -327,7 +347,7 @@ EXIT-TICKET (0:46 tot 0:50). Op een briefje, alleen, naam erop, inleveren bij de
 1) Eén eis, door welke onderdelen, wat voorlopig is. Fout: een onderdeel, of alle eisen.
 2) Nee: de kern is klaar als het criterium slaagt. De groep zoekt eerst het zoekgebied: wat is er nieuw sinds het laatst werkte.
 3) Drie zinnen: vorige les, nu, blokkade.
-4) Het sorteer ik na de les.
+4) Geen doel; na de les noteer ik per antwoord het percentage en sorteer ik de briefjes op vraag 1.
 Huiswerk: de eigen taak afmaken, het bord bijwerken, de eigen stand-up opschrijven en een logboekregel (drie zinnen). Ongeveer 10 tot 15 minuten.
 -->
 

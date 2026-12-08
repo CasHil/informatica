@@ -35,6 +35,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit J1.3: een functie als waarde meegeven aa
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is B: dubbel wordt op elk element toegepast, de uitkomst is een lijst met de verdubbelde getallen.
 Wie A kiest, denkt dat map niets verandert. Wie C kiest, verwart map met reduce of sum. Wie D kiest, verwart dubbel met kwadraat.
+Tweede vraag, mondeling, uit D1.8: "Wat print for i in range(3): print(i * 2)?" (0, 2 en 4). Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 Vervolgvraag: "Waarom staat er list() omheen?" Laat een paar antwoorden komen, ik ga er niet op in: dat is precies waar de les over gaat.
 -->
 
@@ -97,6 +98,7 @@ ONTDEKKEN (0:05 tot 0:09). Eén klik per stap. Laat bij elke klik eerst voorspel
 Klik 1: "map maakt een recept. Er gebeurt nog niets." Klik 2: de print van regel 6 verschijnt vóór alle reken-regels.
 Klik 3: pas bij next(m) draait kwadraat, voor één element. Klik 4: de uitkomst 1 komt uit het recept.
 Klik 5 en 6: hetzelfde voor 2. Klik 7 en 8: list haalt wat er nog over is, en dat is alleen 9: de eerste twee zijn al weg.
+De klas let op het moment waarop reken op het scherm komt. Een leerling verklaart waarom list(m) alleen [9] geeft.
 Zeg: "Het recept is opgebruikt: een tweede list(m) geeft een lege lijst." Dit komt terug op het werkblad (opdracht 2c). Niet nu uitleggen.
 Vraag: "Waarom is dit handig?" Luister, bewaar de antwoorden voor slide 7.
 -->
@@ -122,14 +124,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Voorspellen hoe vaak een luie keten rekent
-- Een eigen luie reeks schrijven met yield
-- Een functie schrijven die een functie teruggeeft
+- Voorspellen: hoe vaak een keten rekent
+- Schrijven: een luie reeks met yield
+- Schrijven: een functie die functies teruggeeft
 
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). Waarom: lui rekenen laat je werken met reeksen die te groot of oneindig zijn, en functies die functies maken zijn de bouwstenen van het functionele paradigma uit J1.2 en J1.3. Samen kun je er bijna alles mee dat een lus ook kan, zonder iets te veranderen.
+DOELEN (0:11 tot 0:12). Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij de controlemomenten en het exit-ticket op terug. Waarom: lui rekenen laat je werken met reeksen die te groot of oneindig zijn, en functies die functies maken zijn de bouwstenen van het functionele paradigma uit J1.2 en J1.3. Samen kun je er bijna alles mee dat een lus ook kan, zonder iets te veranderen.
 De doelen komen na de ontdekking: de klas heeft net zelf gezien dat map niet meteen rekent.
 Het bestand lui.py bevat de hulpfunctie neem(reeks, n): die vraagt n keer om het volgende element en geeft ze in een lijst terug.
 -->
@@ -154,6 +156,7 @@ Klik 2 tot en met 7: "Hetzelfde met 2, 3, 4, ... tot 7: 49, nog steeds niet grot
 Klik 8: "8: kwadraat is 64. Groter dan 50: ja. Nu pas komt er iets uit: next 1 is klaar." Zeg: "Acht keer kwadraat voor één uitkomst."
 Klik 9 en 10: "9: 81, klaar. 10: 100, klaar. Drie uitkomsten, tien keer kwadraat, tien keer groter_dan_50."
 Wijs naar de onderste regel: "Als we eerst alles uitrekenen hadden, bijna een miljoen keer." Dit is waarom lui rekenen zin heeft.
+De klas let op hoe vaak er "nee" komt voor er iets uitkomt. Een leerling verklaart waarom het geen miljoen aanroepen zijn. Ik loop de code regel voor regel na en zeg de waarden hardop.
 Blijft bewust weg: de woorden iterator en generator; die komen op de volgende slide.
 -->
 
@@ -213,6 +216,7 @@ Klik 4: "yield geeft 1 terug en pauzeert. Kijk naar het geheugen: n blijft staan
 Klik 5 tot en met 7: "Het volgende next gaat verder ná de yield. n was 1, wordt 2. Terug naar while True, weer yield: 2." Wijs: het begint niet bij regel 2.
 Klik 8 tot en met 10: hetzelfde voor 3. Zeg: "while True zou eindeloos duren, maar dat geeft niets: de functie loopt alleen zolang iemand om het volgende vraagt. Dit is een oneindige reeks."
 In echt Python heet dit een generator. Zeg het woord één keer.
+De klas let op waar de functie staat na yield. Een leerling verklaart waarom n blijft staan.
 Blijft bewust weg: send en yield from.
 -->
 
@@ -279,6 +283,7 @@ Klik 3: "boven_50(64): 64 is groter dan 50, True."
 Klik 4: "boven_50(30): 30 is niet groter dan 50, False."
 Klik 5: "boven_10(30): 30 is wel groter dan 10, True. Hetzelfde getal, andere machine, ander antwoord."
 Antwoord op de vraag van net: de functie neemt de waarde van grens mee. Zo'n functie met een meegenomen waarde heet in het Engels een closure; ik noem het woord één keer.
+De klas let op de grens in elke machine. Een leerling verklaart waarom dezelfde 30 twee antwoorden geeft.
 Blijft bewust weg: nonlocal en het veranderen van de meegenomen waarde.
 -->
 
@@ -343,14 +348,22 @@ Minder dan 80% goed: 1c nog één keer samen, stap voor stap van binnen naar bui
 # Nu jij: werk alleen verder op het werkblad
 
 - Basis: opdracht 2, dan 3a
-- Verdieping: opdracht 2c, 2d, 3b en 3c
-- Computer? Eerst `lui.py` openen
+- Verdieping: 2c, 2d, 3b, 3c
+- Alleen; eerste twee minuten geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Computer? Open eerst lui.py. Klaar? Opdracht 6.
+
+</div>
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Alleen starten als controle 4 goed ging (ongeveer 80% heeft [9, 36, 81]).
-Ik loop rond en begin bij de leerlingen die bij de wisbordjes twijfelden. Mijn vaste vragen: "Wie vraagt hier om het volgende element?" en "Waar staat de functie nu?"
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee, geen cijfer; huiswerk doe je thuis) en klaar (opdracht 6).
+Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 1b. Ik loop rond en begin bij de leerlingen die bij de wisbordjes twijfelden. Over de aanpak vraag ik: "Hoe controleer je dat?" Mijn vaste vragen: "Wie vraagt hier om het volgende element?" en "Waar staat de functie nu?"
 Computer: lui.py openen kost twee minuten opstarten. Opdracht 3b (basis), 3c, 4, 5 en 6 zijn huiswerk of voor wie klaar is.
 -->
 
@@ -366,7 +379,7 @@ Computer: lui.py openen kost twee minuten opstarten. Opdracht 3b (basis), 3c, 4,
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1. Twee keer (één per uitkomst: 1 en 4); wie 1 000 000 of oneindig schrijft, snapt het lui rekenen nog niet. 2. def oneven(): n = 1, while True: yield n, n = n + 2. Veelgemaakte fout: return in plaats van yield, of n = 1 binnen de lus. 3. def kleiner_dan(grens): def test(x): return x < grens; return test. Veelgemaakte fout: test(x) teruggeven met haakjes.
-Ik sorteer de briefjes na de les op vraag 2: dat zegt of yield (doel 2) is aangekomen.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan krijgen die leerlingen hun briefje terug met de vraag "Waar staat de functie na een yield?" Dat zegt of yield (doel 2) is aangekomen.
 -->
 
 ---

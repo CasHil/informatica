@@ -16,13 +16,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. lineair zoeken met de hand uitvoeren op een lijst die door elkaar staat, de plek van het doel geven of -1 als het er niet in zit, en de regels van de functie `lineair_zoeken` uitleggen;
-2. tellen hoeveel vergelijkingen lineair zoeken doet voor een gegeven doel, en het beste en het ergste geval noemen voor een lijst van n elementen;
-3. voorspellen hoe het ergste geval groeit als de lijst langer wordt: twee keer zo lang is twee keer zoveel vergelijkingen.
+1. lineair zoeken **uitvoeren** op een lijst die door elkaar staat (toepassen). Je laat het zien door de plek van het doel te geven of -1 als het er niet in zit, en te zeggen welke regel van `lineair_zoeken` de functie stopt;
+2. het aantal vergelijkingen **tellen** dat lineair zoeken doet voor een gegeven doel (toepassen). Je laat het zien door het getal op te schrijven en het beste en het ergste geval te noemen voor een lijst van n elementen;
+3. **voorspellen** hoe het ergste geval groeit als de lijst langer wordt (toepassen): twee keer zo lang is twee keer zoveel vergelijkingen. Je laat het zien door het ergste geval op te schrijven voor een lijst van 300 en van 900 namen.
 
 Waarom dit ertoe doet: zoeken is wat een computer het vaakst doet. Lineair zoeken is het eenvoudigste zoekalgoritme en het werkt altijd, ook als de lijst door elkaar staat. Door vergelijkingen te tellen meet je voor het eerst hoeveel werk een algoritme doet. Dat getal heb je volgende les nodig, als binair zoeken het veel beter blijkt te doen.
 
-De doelen komen op slide 5, na het kaartspel. De leerlingen merken eerst zelf dat bij een rij door elkaar geen slimme truc helpt, en dat je voor "zit er niet in" alle kaarten om moet draaien.
+De doelen komen op slide 5, na het kaartspel. De slide toont per doel het werkwoord en het criterium. De leerlingen merken eerst zelf dat bij een rij door elkaar geen slimme truc helpt, en dat je voor "zit er niet in" alle kaarten om moet draaien.
 
 Woorden in deze les: **doel** (het getal dat je zoekt, zoals in B1.3), **plek** (de index van een element: "plek 3" is hetzelfde als "index 3". In domein D zeiden we index; in B1 zeggen we meestal plek, omdat het over vakjes in een rij gaat. Dat zeg ik op slide 6 één keer hardop), **vergelijking** (één keer een element naast het doel leggen: is het gelijk?), **beste geval** en **ergste geval**. Elementen zijn hier steeds getallen.
 
@@ -30,7 +30,7 @@ Woorden in deze les: **doel** (het getal dat je zoekt, zoals in B1.3), **plek** 
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Vraag over de eisen van een algoritme, wisbordjes | Schrijft een letter, steekt op |
+| 0:00 | Voorkennis activeren | 2 | Vraag over de eisen van een algoritme, wisbordjes, en een traceervraag over `range` | Schrijft een letter, steekt op, zegt de uitvoer |
 | 0:03 | Ontdekken | 3, 4 | Kaartspel: drie rondes zoeken in een rij door elkaar | Zegt welke kaart om moet, telt, zegt de aanpak |
 | 0:12 | Leerdoelen | 5 | Benoemt de drie doelen en het waarom | Luistert |
 | 0:13 | Uitleg stap 1 en voordoen | 6 | Lineair zoeken stap voor stap, hardop, met de teller | Kijkt, zegt mee vanaf klik 3 |
@@ -44,6 +44,8 @@ Woorden in deze les: **doel** (het getal dat je zoekt, zoals in B1.3), **plek** 
 | 0:38 | Zelfstandig werken | 15 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:46 | Afsluiting | 16, 17 | Exit-ticket, vooruitblik | Vult briefje in |
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 6: 5 minuten, waarin de klas vanaf klik 3 meezegt. Stap 2 op slide 8 en 9 duurt ook 5 minuten, met een voorspelling en een spoor.
+
 De tijden per fase: 3 + 9 + 1 + 5 + 2 + 5 + 2 + 5 + 2 + 2 + 2 + 8 + 4 = 50 minuten.
 
 Loopt de les uit: eerst vervalt ronde 3 van het kaartspel (scheelt 1 minuut). Dan klik ik slide 9 (sporen als het doel er niet in zit) snel door en vertel ik alleen klik 9 tot en met 11 (scheelt 2 minuten). Is dat niet genoeg, dan kort ik het zelfstandig werken in tot 6 minuten: havo maakt opdracht 2d thuis, vwo opdracht 4. Controle 4 en het exit-ticket sla ik nooit over: B1.3 begint met een vraag over het ergste geval.
@@ -56,6 +58,7 @@ Loopt de les uit: eerst vervalt ronde 3 van het kaartspel (scheelt 1 minuut). Da
 - Wie A kiest, test alleen het gewone geval: er ligt een 7. Vraag: "En als er geen 7 ligt?" Dat is het randgeval uit D2.3.
 - Wie B kiest, vindt omdraaien vaag. Het is precies genoeg: één kaart, de volgende.
 - Wie D kiest, ziet dat het plan alleen de 7 zoekt. Dat klopt, maar het is geen fout: de invoer is hier de rij kaarten. Een plan voor elk doel maken we straks.
+- Ophaalvraag uit een eerdere unit (D1.14), mondeling en als traceervraag: `for i in range(3): print(i)`. "Wat staat er op het scherm?" 0, 1, 2. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie 1, 2, 3 zegt, weet nog niet dat `range(3)` bij 0 begint; dat gaat straks mis bij de plekken (slide 8).
 - Vervolgvraag, mondeling: "Hoe maak je het af?" Een leerling zegt: "Zijn de kaarten op, dan zeg je: hij zit er niet in." Dat zinnetje gebruik ik straks bij de -1.
 
 Ging vraag 1 van het exit-ticket van B1.1 slecht, dan neem ik voor deze vervolgvraag een minuut extra en laat ik de drie eisen nog één keer opnoemen. Die minuut gaat van het kaartspel af (ronde 3 vervalt).
@@ -81,6 +84,8 @@ Bewust niet in deze les: profiteren van een lijst die op volgorde staat. Lineair
 3. Ronde 3 (1 minuut). "Zoek 8, nu van voor naar achter." Ik klik op "Van voor naar achter": de kaarten gaan om tot 8, op plek 3. Vier kaarten.
 4. De vraag waar het om gaat (2 minuten): "Is er een slimmere manier dan van voor naar achter?" Iemand probeert vaak "in het midden beginnen". "Wat weet je als in het midden 50 ligt?" Niets: de rij staat door elkaar, 58 kan overal liggen. "Hoeveel kaarten heb je nodig als je pech hebt?" Alle zestien.
 5. Slide 4 (1 minuut). De zin van de klas: zonder volgorde, één voor één. Nu de naam: lineair zoeken, omdat je langs een lijn loopt.
+
+**Verbinding:** op slide 8 zegt de klas bij elke regel van de functie welke vraag van de wijzer op slide 6 dat is ("Welke plek is aan de beurt?", "Is het mijn doel?"): van weergave naar weergave. Op slide 6 koppel ik de plek aan de index uit D1 (de vorige unit).
 
 Ik zeg tot slide 4 niets over een aanpak. Help-vragen: "Welke kaart hadden we al?", "Wat weet je over de kaarten die nog dicht liggen?"
 
@@ -117,7 +122,7 @@ Slide 9: eerst voorspellen, hardop: "Wat print dit?" Dan spoor ik met `LijstSpoo
 
 Vanaf klik 3 zegt de klas de drie vragen mee en roept het antwoord voor ik klik. Na klik 7 vraag ik: "En als ik 45 had gezocht?" Alle tien om, tien vergelijkingen, en dan pas weet ik dat het er niet in zit. Dat komt terug op slide 9.
 
-**Slide 9, 3 minuten.** Zie stap 2 hierboven. Wat ik hardop zeg bij de klikken die ertoe doen:
+**Slide 8 en 9, 5 minuten.** Ik loop de code regel voor regel na en noem de waarden van `i`, `lijst[i]` en `doel` hardop. Haken leerlingen af, dan ga ik terug naar de wijzer op slide 6 en loop ik één vergelijking opnieuw na met de waarden. Op slide 9 voorspelt de klas eerst wat de aanroep print. Waarop de klas let: wanneer regel 5 aan de beurt komt. Na klik 10 verklaart een leerling waarom regel 5 pas na de lus komt. Zie stap 2 hierboven. Wat ik hardop zeg bij de klikken die ertoe doen:
 
 - Klik 2: "De aanroep. `lijst` krijgt de rij `[12, 7, 30]`, `doel` krijgt 9."
 - Klik 4: "Regel 3: is `lijst[0]` gelijk aan 9? 12 is niet 9. De `if` gaat niet door, de `return` gebeurt niet."
@@ -127,7 +132,7 @@ Vanaf klik 3 zegt de klas de drie vragen mee en roept het antwoord voor ik klik.
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -153,21 +158,30 @@ Wat de foute antwoorden betekenen:
 
 **Slide 15, 8 minuten.** Alleen starten als moment 3 en 4 goed gingen. Anders doe ik 1c samen op het bord en kort ik het zelfstandig werken in; wat dan niet lukt, is huiswerk.
 
-| Opdracht | Inhoud | Havo | Vwo |
-| --- | --- | --- | --- |
-| 2 a tot en met c | Vergelijkingen tellen: beste en ergste geval in een lijst van 12 | in de les (3 min) | overslaan |
-| 2d | Het ergste geval bij 500, 1000 en een miljoen elementen | in de les (2 min) | in de les (1 min) |
-| 3 a en b | Uitvoer van `lineair_zoeken` voorspellen, ook met tekst | in de les (3 min) | in de les (2 min) |
-| 3c | De functie typen en testen met een gewoon geval en randgevallen | huiswerk (15 min) | huiswerk (15 min) |
-| 4 | Alle plekken van het doel teruggeven | extra | in de les (5 min, op papier) |
-| 5 | Redeneren: het gemiddelde geval, en waarom elk zoekalgoritme hier n nodig heeft | niet | huiswerk (10 min) |
-| 6 | Extra: zoeken in een lijst van dictionaries | extra | extra |
+De instructie telt mee in de acht minuten en staat ook op de slide:
+
+- Wat: havo opdracht 2, dan 3a en 3b; vwo opdracht 2d, 3a, 3b en 4.
+- Hoe: alleen, op papier. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: acht minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat niet af is en opdracht 3c en 5 doe je thuis.
+- Klaar: opdracht 6.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo |
+| --- | --- | --- | --- | --- |
+| 2 a tot en met c | vastzetting | Vergelijkingen tellen: beste en ergste geval in een lijst van 12 | in de les (3 min) | overslaan |
+| 2d | vastzetting | Het ergste geval bij 500, 1000 en een miljoen elementen | in de les (2 min) | in de les (1 min) |
+| 3 a en b | vastzetting | Uitvoer van `lineair_zoeken` voorspellen, ook met tekst | in de les (3 min) | in de les (2 min) |
+| 3c | synthese | De functie typen en testen met een gewoon geval en randgevallen | huiswerk (15 min) | huiswerk (15 min) |
+| 4 | synthese | Alle plekken van het doel teruggeven | extra | in de les (5 min, op papier) |
+| 5 | verdieping | Redeneren: het gemiddelde geval, en waarom elk zoekalgoritme hier n nodig heeft | niet | huiswerk (10 min) |
+| 6 | verdieping | Extra: zoeken in een lijst van dictionaries | extra | extra |
 
 Wat de leerling in acht minuten doet. Havo: opdracht 2 (5 minuten) en 3a en 3b (3 minuten), op papier. Vwo: 2d (1 minuut), 3a en 3b (2 minuten) en 4 op papier (5 minuten). Er is geen computer nodig in de les; 3c is huiswerk, de computer opstarten zit in de 15 minuten.
 
 Huiswerk havo: opdracht 3c en wat niet af is, ongeveer 20 minuten. Huiswerk vwo: opdracht 3c en 5, ongeveer 25 minuten.
 
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik vaak verwacht: leerlingen tellen de plek in plaats van de vergelijkingen (één te weinig) en laten bij opdracht 4 de `return` in de lus staan. Mijn vraag: "Wanneer stopt de functie?"
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik vaak verwacht: leerlingen tellen de plek in plaats van de vergelijkingen (één te weinig) en laten bij opdracht 4 de `return` in de lus staan. Mijn vraag: "Wanneer stopt de functie?" Wie bij moment 3 of 4 fout had, werkt de eerste minuten met mij aan opdracht 1b en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 vraag ik "Hoe controleer je dat?", bij 3 en 4 "Wat is je volgende stap?"
 
 ## Afsluiting (exit-ticket)
 
@@ -177,34 +191,41 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik vaak 
 2. Een lijst heeft 1000 elementen. Hoeveel vergelijkingen kost lineair zoeken in het ergste geval, en wanneer gebeurt dat? (doel 2 en 3, antwoord: 1000, als het doel achteraan staat of er niet in zit)
 3. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 2. B1.3 opent met bijna dezelfde vraag (1000 elementen, ergste geval). Wie hier 500 schreef, denkt aan het gemiddelde; dat verschil benoemt B1.3 bij die ophaalvraag.
+Na de les noteer ik per antwoord het percentage. Vraag 1: 5 en zes … %, anders … %. Vraag 2: 1000 … %, 500 … %, anders … %. B1.3 opent met bijna dezelfde vraag (1000 elementen, ergste geval). Wie hier 500 schreef, denkt aan het gemiddelde; dat verschil benoemt B1.3 bij die ophaalvraag. Is minder dan 80% goed bij vraag 2, dan neem ik aan het begin van B1.3 een minuut extra voor die vraag.
 
 **Slide 17, 1 minuut.** Vooruitblik: "Lineair zoeken kijkt nooit naar de volgorde. Maar wat als de rij wél op volgorde staat, zoals de namen in je contacten? Kan het dan sneller?" Ik laat de vraag open.
 
 ## Differentiatie havo/vwo
 
-- **Havo:** lineair zoeken met de hand en in een spoortabel, vergelijkingen tellen, beste en ergste geval noemen, en het ergste geval voor grote lijsten voorspellen. De functie lezen en de uitvoer voorspellen hoort bij de basis; zelf typen en testen is huiswerk.
-- **Vwo:** slaat het tellen in een kleine lijst over en schrijft in de les op papier een variant die alle plekken teruggeeft (opdracht 4). Die variant loopt altijd de hele lijst af: altijd n vergelijkingen. Thuis redeneert vwo over het gemiddelde geval ((n + 1) / 2 als het doel er zeker in zit en elke plek even vaak voorkomt) en over waarom geen enkel algoritme bij een rij door elkaar minder dan n vergelijkingen kan garanderen (opdracht 5). Dat is de aanloop naar efficiëntie in B1.7.
+- **Havo:** (vastzetting) lineair zoeken met de hand en in een spoortabel, vergelijkingen tellen, beste en ergste geval noemen, en het ergste geval voor grote lijsten voorspellen. De functie lezen en de uitvoer voorspellen hoort bij de basis; zelf typen en testen is huiswerk.
+- **Vwo:** (synthese en verdieping) slaat het tellen in een kleine lijst over en schrijft in de les op papier een variant die alle plekken teruggeeft (opdracht 4). Die variant loopt altijd de hele lijst af: altijd n vergelijkingen. Thuis redeneert vwo over het gemiddelde geval ((n + 1) / 2 als het doel er zeker in zit en elke plek even vaak voorkomt) en over waarom geen enkel algoritme bij een rij door elkaar minder dan n vergelijkingen kan garanderen (opdracht 5). Dat is de aanloop naar efficiëntie in B1.7.
 - **Sneller klaar (beide):** opdracht 6, zoeken op naam in een lijst van dictionaries (D1.17).
 - **Meer steun nodig:** bij opdracht 2 de rij uit opdracht 1 met de plekken eronder ernaast leggen; tel met een vinger mee.
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Het aantal vergelijkingen is de plek | Antwoord A bij moment 1 | Tel op slide 6 hardop mee: "plek 0 is al één vergelijking" |
-| Lineair zoeken bekijkt altijd alles | Antwoord C bij moment 1 | Slide 6, klik 7: na de vondst stop ik |
-| `return -1` hoort in de lus, bij een `else` | Code in opdracht 3c die na één element -1 geeft | Slide 9: "Wanneer weet je zeker dat het er niet in zit?" Pas na de laatste plek |
-| De functie vindt het laatste of alle exemplaren | Antwoord B of C bij moment 2 | Slide 9: de `return` stopt de functie meteen |
-| Met slim springen kan het sneller, ook door elkaar | "Begin in het midden" bij het kaartspel | Kaartspel ronde 2: wat weet je na de middelste kaart? Niets |
-| Het ergste geval is het gemiddelde | Antwoord 500 bij exit-vraag 2 | "Ergste geval betekent: met pech. Dan staat hij achteraan" |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Lineair zoeken | lineair zoeken | Een lijst van voor naar achter langslopen tot je het doel vindt of de plekken op zijn | De functie `lineair_zoeken` | Beginnen in het midden |
+| Plek | plek | De index van een element in de lijst | Plek 3 is het vierde element | Het aantal vergelijkingen |
+| Vergelijking | vergelijking | Eén keer een element naast het doel leggen | Plek 0 bekijken is één vergelijking | Het element ophalen zonder te vergelijken |
+| Ergste geval | ergste geval | Het grootste aantal vergelijkingen dat je nodig kunt hebben | n bij een doel achteraan of afwezig | Het gemiddelde |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Het aantal vergelijkingen is de plek | Antwoord A bij moment 1 | Bij de eerste klik van slide 6 zeggen dat de teller bij plek 0 al op één staat | Tel op slide 6 hardop mee: "plek 0 is al één vergelijking" | Hypothese |
+| Lineair zoeken bekijkt altijd alles | Antwoord C bij moment 1 | Op slide 6 na klik 7 stoppen en zeggen dat ik de rest niet bekijk | Slide 6, klik 7: na de vondst stop ik | Hypothese |
+| `return -1` hoort in de lus, bij een `else` | Code in opdracht 3c die na één element -1 geeft | Op slide 9 de regel tegen de rand van de `for` laten zien | Slide 9: "Wanneer weet je zeker dat het er niet in zit?" Pas na de laatste plek | Hypothese |
+| De functie vindt het laatste of alle exemplaren | Antwoord B of C bij moment 2 | Bij regel 4 hardop zeggen dat `return` meteen stopt | Slide 9: de `return` stopt de functie meteen | Hypothese |
+| Met slim springen kan het sneller, ook door elkaar | "Begin in het midden" bij het kaartspel | Het kaartspel zonder uitleg laten spelen en daarna vragen wat de klas weet | Kaartspel ronde 2: wat weet je na de middelste kaart? Niets | Hypothese |
+| Het ergste geval is het gemiddelde | Antwoord 500 bij exit-vraag 2 | Bij slide 12 "met pech" zeggen | "Ergste geval betekent: met pech. Dan staat hij achteraan" | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- B1.2` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Wisbordjes en stiften (controle van begrip bij doel 1, 2 en 3), briefjes voor het exit-ticket.
 - Geen computers in de les. Opdracht 3c is huiswerk op de computer, met Python (bijvoorbeeld Thonny).
-- Slide 3 gebruikt `ZoekKaarten` uit `components/`: interactief, het hangt niet aan het kliknummer. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. De rondes liggen vast: ronde 1 zoekt 58 (plek 11), ronde 2 zoekt 44 (zit er niet in), ronde 3 zoekt 8 (plek 3).
+- Slide 3 gebruikt `ZoekKaarten` uit `components/` (dient doel 2: het ergste geval zelf ontdekken): interactief, het hangt niet aan het kliknummer. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. De rondes liggen vast: ronde 1 zoekt 58 (plek 11), ronde 2 zoekt 44 (zit er niet in), ronde 3 zoekt 8 (plek 3).
 - Slide 6 gebruikt `LineairSpoor` uit `components/`, slide 9 de gedeelde `LijstSpoor`. Bij beide hangt het beeld alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld. `LineairSpoor` ziet eruit als `BinairSpoor` in B1.3, zodat de klas de twee volgende les herkent.
 - Deze les toont geen foutmeldingen.

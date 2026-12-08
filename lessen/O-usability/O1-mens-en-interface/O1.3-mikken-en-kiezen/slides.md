@@ -31,6 +31,7 @@ VOORKENNIS (0:00 tot 0:03). CONTROLE 1. Ophalen uit O1.2: brokken.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: C (twee brokken, bijvoorbeeld 741 en 528). Wie A kiest, telt cijfers. Wie B kiest, telt de groepen verkeerd of telt per cijfer twee.
 Wie D kiest, ziet de zes cijfers als één getal. Dat kan, maar dan ken je de code al; voor een onbekende code zijn het er twee.
+Tweede vraag, mondeling, uit B1.3: "Bij binair zoeken wordt de lijst twee keer zo lang. Hoeveel vergelijkingen komen erbij?" (één). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Dat idee komt terug bij Hick (slide 11).
 Brug: "Vorige week: wat je moet onthouden. Vandaag: wat je moet raken en moet kiezen."
 -->
 
@@ -45,7 +46,7 @@ ONTDEKKEN (0:03 tot 0:07). Vier borden met twee vlakken. Je tikt tien seconden o
 EERST VOORSPELLEN, op papier: schrijf de volgorde van snelst naar traagst op (bijvoorbeeld 1, 3, 2, 4). Niemand zegt het hardop.
 Bord 1: breed en dichtbij. Bord 2: smal en dichtbij. Bord 3: breed en ver. Bord 4: smal en ver. De afmetingen staan op het blad (tikbladen.svg): breed is 30 mm, smal is 5 mm, dichtbij is 60 mm tussen de midden, ver is 180 mm.
 Daarna meten: ik zeg "start", na tien seconden "stop". In tweetallen: A tikt bord 1 en bord 4, B tikt bord 2 en bord 3; de ander telt steeds de stippen in de vlakken. Tien seconden per bord, dan tellen en noteren. De scores deelt het tweetal met elkaar. Reken 4 minuten.
-Wie naast het vlak tikt, telt niet mee. Noteer elke score op het werkblad (opdracht 1).
+De klas let op welke borden de meeste stippen geven. Wie naast het vlak tikt, telt niet mee. Noteer elke score op het werkblad (opdracht 1).
 -->
 
 ---
@@ -58,7 +59,7 @@ Wie naast het vlak tikt, telt niet mee. Noteer elke score op het werkblad (opdra
 ONTDEKKEN (0:07 tot 0:12). Vraag per bord: "Wie had meer dan 30? Tussen 20 en 30? Minder dan 20?" en vul het gemiddelde ruwweg in. Of laat vijf leerlingen hun score voorlezen en neem het gemiddelde.
 Heeft de klas geen gegevens: klik op Voorbeeld (verzonnen waarden).
 Vragen die helpen: "Klopt de volgorde van je voorspelling?" "Wat is moeilijker: smaller maken of verder weg zetten?" (Bord 2 en 3: smal-dichtbij is meestal trager dan breed-ver, maar de verschillen zijn niet altijd groot.)
-Ik zeg nog niets over een wet of een formule.
+Een leerling verklaart waarom het ene bord trager is. Ik zeg nog niets over een wet of een formule.
 -->
 
 ---
@@ -81,16 +82,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Voorspellen welk doel sneller te raken is
-- Een ontwerp verbeteren met afstand en grootte
-- Voorspellen hoe keuzetijd groeit met het aantal opties
+- Het snelste doel voorspellen met D : W
+- Een ontwerp verbeteren en de rand uitleggen
+- Voorspellen hoe keuzetijd bij verdubbelen groeit
 
 </Stagger>
 
 <!--
 DOELEN (0:13). De doelen komen bewust na de tikproef: de klas heeft zelf gemerkt wat afstand en grootte doen.
 Waarom dit ertoe doet: een knop die te klein of te ver is, kost elke gebruiker elke keer tijd, en een menu met te veel opties kost elke keer bedenktijd. Dat telt op.
-Het derde model is een cognitief model: kiezen. Het eerste en tweede zijn bewegen.
+Per doel staan het werkwoord en het criterium op de slide. Het derde model is een cognitief model: kiezen. Het eerste en tweede zijn bewegen.
 -->
 
 ---
@@ -101,7 +102,7 @@ Het derde model is een cognitief model: kiezen. Het eerste en tweede zijn bewege
 
 <!--
 UITLEG stap 1 (0:14 tot 0:17). Bedien deze slide in het venster dat de klas ziet. Eén nieuw idee: de moeilijkheid hangt af van afstand gedeeld door breedte.
-Voorspel eerst: "Als ik de breedte verdubbel, wat gebeurt er met de tijd?" Dan het schuifje.
+Voorspel eerst: "Als ik de breedte verdubbel, wat gebeurt er met de tijd?" Dan het schuifje. De klas let op het getal D : W; een leerling verklaart waarom de moeilijkheid verandert.
 Havo: kijk naar D : W. Een groter getal is een moeilijker doel. Dat is genoeg om te vergelijken.
 Vwo: de moeilijkheid ID = log2(D/W + 1) heeft de eenheid bit (nakijken: bron hieronder). De voorbeeldtijd gebruikt a = 0,1 s en b = 0,12 s per bit; echte waarden hangen van het apparaat af.
 De tikproef: bord 1 heeft D : W = 2, bord 2 = 12, bord 3 = 6 en bord 4 = 36. Vergelijk met de klas: de volgorde klopt ongeveer.
@@ -165,9 +166,10 @@ clicks: 6
 
 <!--
 UITLEG stap 3 (0:21 tot 0:24). Bedien met kliks. Eerst voorspellen: "Bij twee opties is de balk zo hoog. Hoe hoog wordt hij bij vier?" Handen: dubbel, evenveel erbij, gelijk.
+De klas let op de hoogte van elke nieuwe balk ten opzichte van de vorige; een leerling (naamstokje) verklaart waarom 2 naar 4 en 32 naar 64 evenveel verschillen.
 Klik 1: twee opties, 0,35 s. Klik 2: vier opties, 0,50 s: dat is 0,15 erbij, niet het dubbele. Klik 3: acht, 0,65. Klik 4: zestien, 0,80. Klik 5: tweeëndertig, 0,95. Klik 6: vierenzestig, 1,10.
 Elke verdubbeling kost 0,15 s erbij. Dat past bij de som a + b maal log2 van n, met a = 0,2 s en b = 0,15 s: voorbeeldwaarden, geen meting (nakijken, bron hieronder).
-Koppeling met B1.3: bij binair zoeken kostte elke verdubbeling van de lijst één vergelijking erbij. Log2(n) is het aantal ja-nee-vragen om uit n opties te kiezen.
+Verbinding met B1.3: bij binair zoeken kostte elke verdubbeling van de lijst één vergelijking erbij. Log2(n) is het aantal ja-nee-vragen om uit n opties te kiezen.
 Let op: de wet geldt voor opties die je kent en die even waarschijnlijk zijn. Een lange onbekende lijst moet je afzoeken; dat kost meer.
 -->
 
@@ -209,7 +211,7 @@ clicks: 5
 
 <!--
 VOORDOEN, hardop denken (0:26 tot 0:31). Eén klik per denkstap. Ontwerp A: de knop is 60 mm van de cursor en 40 mm breed. Ontwerp B: 150 mm en 15 mm.
-Vóór klik 1: "Welke raakt de muis het snelst? Handen op." Dan klik 1.
+Vóór klik 1: "Welke raakt de muis het snelst? Handen op." De klas let op D en W van beide knoppen. Na klik 5 verklaart een leerling (naamstokje) waarom B zoveel trager is. Dan klik 1.
 Klik 1: "Ik zie twee doelen. Ik schrijf de afstand D en de breedte W op: A is 60 en 40, B is 150 en 15."
 Klik 2: "D gedeeld door W. A is 1,5. B is 10. B is dus veel moeilijker."
 Klik 3: "Voor de moeilijkheid tel ik er 1 bij op en neem de log2: A is log2(2,5), dat is 1,32. B is log2(11), dat is 3,46."
@@ -245,17 +247,24 @@ Minder dan 80% goed: nog één paar op het bord, daarna door.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Begin met opdracht 2
-- Havo: opdracht 3, daarna 4a en 4b
-- Vwo: opdracht 4, daarna 5
-- Klaar? Opdracht 6
+- Havo: opdracht 2, 3, 4a, 4b
+- Vwo: opdracht 2, 4, 5
+- Alleen. Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:46). Alleen starten als controle 2 tot en met 5 goed gingen.
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 2 tot en met 5 goed gingen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Havo: opdracht 2 (3 minuten), 3 (5), 4a en 4b (3). Vwo: opdracht 2 met ID (4), 4 (3), 5 (4).
-Ik loop eerst langs wie bij de wisbordjes twijfelde. Rekenmachine bij de hand. Huiswerk: opdracht 3 (havo 3c en 3d), 4c, 4d, 5c en 5d; opdracht 6 is extra.
+Ik loop eerst langs wie bij de wisbordjes twijfelde. Wie bij controle 2 tot en met 5 fout had, werkt eerst met mij aan opdracht 2a. Daarna vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Rekenmachine bij de hand. Huiswerk: opdracht 3 (havo 3c en 3d), 4c, 4d, 5c en 5d; opdracht 6 is extra.
 -->
 
 ---
@@ -270,7 +279,7 @@ Ik loop eerst langs wie bij de wisbordjes twijfelde. Rekenmachine bij de hand. H
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 (doel 1): hoe verder en kleiner een doel is, hoe langer het duurt het te raken (het gaat om D gedeeld door W). 2 (doel 2): de cursor stopt aan de rand, je kunt niet te ver schieten. 3 (doel 3): er komt een vast stukje bij (niet het dubbele).
-Ik sorteer de briefjes na de les op vraag 3: dat bepaalt of ik O1.4 begin met één voorbeeld van Hick.
+Na de les noteer ik per antwoord het percentage goed en fout. Is minder dan 80% goed bij vraag 3, dan begin ik de volgende les met één extra voorbeeld van Hick op het bord.
 -->
 
 ---

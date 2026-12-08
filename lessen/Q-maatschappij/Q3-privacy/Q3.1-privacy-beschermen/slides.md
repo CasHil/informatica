@@ -30,7 +30,22 @@ Uit F3.1. Schrijf de letter op je wisbordje.
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit F3.1 (herleidbaar zonder naam). Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is A. Wie B of C kiest, denkt dat er toch ergens een naam zit: het gaat juist om gegevens die samen bij één persoon passen. Wie D kiest, denkt dat zonder naam hetzelfde is als anoniem: dat is de meest gemaakte fout uit F3.1.
+Mondelinge ophaalvraag uit E2.1 (andere unit): "Een lek van een ledenlijst raakt welke van de drie eigenschappen: vertrouwelijkheid, integriteit of beschikbaarheid?" Goed: vertrouwelijkheid. Ik wacht minstens drie seconden, kies een leerling met een naamstokje en laat een tweede leerling het in eigen woorden herhalen. Wie het niet weet, hoort het antwoord.
 Brug: "Vorige les ging het om wat niet mag en wie betaalt. Vandaag: als dat zo is, wat kun je er dan aan doen? En werkt dat?"
+-->
+
+---
+layout: default
+---
+
+# Twee lessen over gegevens beschermen
+
+- Vandaag: drie soorten maatregelen
+- Vandaag: wat een maatregel openlaat
+- Dan: onderzoeken of hij werkt
+
+<!--
+OVERZICHT van de unit (0:03). Dit is de voorstructurering, ongeveer een halve minuut. Ik lees de drie punten voor en zeg: "Vandaag kijken we wat je kunt doen tegen een lek en wat elke maatregel niet doet. Volgende les onderzoeken we of zo'n maatregel echt werkt."
 -->
 
 ---
@@ -55,7 +70,7 @@ clicks: 3
 <Ledenlijst modus="zoek" />
 
 <!--
-ONTDEKKEN (0:04 tot 0:08). Bedien deze slide in het venster dat de klas ziet. Eerst praten, dan klikken.
+ONTDEKKEN (0:04 tot 0:08). Bedien deze slide in het venster dat de klas ziet. Eerst praten, dan klikken. Waar let de klas op: hoeveel rijen er na elk gegeven overblijven. Een leerling verklaart welk gegeven de meeste rijen wegnam.
 Klik 1: "Noor is geboren in 2011." Vier rijen blijven over. Vraag: "Is dit genoeg om haar te vinden?"
 Klik 2: "Noor woont in postcode 7412." Twee rijen. "Nog niet."
 Klik 3: "Noor is een meisje." Eén rij. Gele rij: astma. "Wie had dit over Noor verteld? Staat haar naam erin?" Het zijn drie gegevens, geen van drie is geheim.
@@ -100,15 +115,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een maatregel indelen: techniek, wet of gedrag
-- De kleinste groep (k) tellen en vergroten
-- Zeggen wat een maatregel niet tegenhoudt
+- Indelen: techniek, wet of gedrag, met reden
+- Tellen: k en wat grover maken kost
+- Benoemen: wat een maatregel openlaat
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). Eén klik per doel. Ze komen na de ontdekking, anders verklap ik de drie soorten.
-Doel 1: indelen (controle 1 en exit-ticket vraag 1). Doel 2: de kleinste groep tellen en vergroten (controle 2 en 3, opdracht 2, exit-ticket vraag 2). Doel 3: het gat (controle 4 en 5, exit-ticket vraag 3).
+Doel 1: indelen (controle 1 en exit-ticket vraag 1); je laat het zien door de soort te kiezen en te zeggen wie of wat hem uitvoert. Doel 2: de kleinste groep tellen (controle 2 en 3, opdracht 2, exit-ticket vraag 2); je laat het zien door k te tellen en te zeggen wat grover maken kost. Doel 3: het gat benoemen (controle 4 en 5, exit-ticket vraag 3); je laat het zien door op te schrijven wat de maatregel tegenhoudt en wat hij openlaat.
 Waarom dit ertoe doet: bijna elke organisatie zegt dat jouw gegevens "beschermd" zijn. Wie weet welke soort bescherming het is en wat hij niet doet, kan beter oordelen. Bouw je later zelf iets, dan kies je zo je maatregelen.
 -->
 
@@ -135,7 +150,7 @@ clicks: 3
 
 <!--
 UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: je herkent de soort aan wie of wat het uitvoert. Voorspel eerst: "Bij klik 1 staat bij 'wie voert het uit' ..." laat een leerling aanvullen.
-Klik 1: technisch. De maatregel zit in het systeem; niemand hoeft er iets voor te onthouden. Klik 2: juridisch. Een regel verplicht een organisatie, met toezicht en een boete. Uit de AVG: de club moet een datalek in de regel binnen 72 uur na ontdekking melden bij de Autoriteit Persoonsgegevens (artikel 33). Dit is nieuw voor wie alleen F3 had; wie Q2.2 had, kent het uit opdracht 2c. nakijken: artikel 33 en de uitzondering als een lek geen risico geeft. De boete laat ik hier een woord blijven; bedragen alleen als een leerling ernaar vraagt (zie klik 2 van slide 13). Klik 3: sociaal. Het hangt af van wat mensen kiezen of afspreken.
+Klik 1: technisch. De maatregel zit in het systeem; niemand hoeft er iets voor te onthouden. Klik 2: juridisch. Een regel verplicht een organisatie, met toezicht en een boete. Uit de AVG: de club moet een datalek in de regel binnen 72 uur na ontdekking melden bij de Autoriteit Persoonsgegevens (artikel 33). Dit is nieuw voor wie alleen F3 had; wie Q2.2 had, kent het uit opdracht 2c. nakijken: artikel 33 en de uitzondering als een lek geen risico geeft. De boete laat ik hier een woord blijven; bedragen alleen als een leerling ernaar vraagt (zie klik 2 van slide 14). Klik 3: sociaal. Het hangt af van wat mensen kiezen of afspreken.
 Wat er niet bij komt: de volledige lijst van wetten, en maatregelen die twee soorten mengen (een afspraak die door techniek wordt afgedwongen: zeg "dat is een mengvorm" en ga door).
 Let op de term: in de eindterm staat "technische, juridische en sociale maatregelen"; ik gebruik die woorden naast "techniek, wet en gedrag".
 -->
@@ -153,7 +168,7 @@ Schrijf de letter op je wisbordje.
 <!--
 CONTROLE 1 (0:14 tot 0:16), doel 1. Wisbordjes, tegelijk omhoog.
 Goed is B: een regel verplicht de organisatie, met een boete. Wie A kiest, denkt dat alles met computers techniek is: hier is het een regel. Wie C kiest, denkt aan "mensen doen het": de club móét, dat is geen keuze. Wie D kiest, mist de vraag "wie voert het uit".
-Minder dan 80% goed: slide 7 opnieuw: bij elke rij de vraag "wie voert het uit?" en een nieuw voorbeeld: "De app versleutelt je bericht" (technisch).
+Minder dan 80% goed: slide 8 opnieuw: bij elke rij de vraag "wie voert het uit?" en een nieuw voorbeeld: "De app versleutelt je bericht" (technisch).
 -->
 
 ---
@@ -167,6 +182,7 @@ clicks: 3
 <!--
 VOORDOEN (0:16 tot 0:23). Bedien deze slide in het venster dat de klas ziet. Ik denk hardop en zeg bij elke klik dezelfde drie zinnen: "Ik maak ... grover." "Hoeveel leden staan er nog alleen?" "Wat kan de club niet meer vragen?"
 Nieuw idee: de kleinste groep, k. Kijk naar de kolom Groep: hoeveel rijen zijn precies hetzelfde? De kleinste groep heet k. k = 1 betekent: iemand staat er helemaal alleen in.
+Waar let de klas op: de kolom Groep. Na klik 3 verklaart een leerling waarom k steeds groter wordt.
 Voor klik 1: wisbordje "hoeveel leden hebben straks nog een eigen rij?" (goed: 4). Voor klik 2 en 3: wisbordje met k (goed: 2, daarna 3).
 Klik 1: "Ik maak de postcode grover: 7411 en 7412 worden 741 met een ster. Hoeveel leden staan er nog alleen? Vier gele rijen. k is nog 1. Wat kan de club niet meer vragen? Hoeveel leden in 7411 wonen."
 Klik 2: "Nu het geboortejaar: 2010 en 2011 worden één groep, 2012 en 2013 ook. Geen gele rijen meer, de kleinste groep is 2. Wie mijn rij zoekt, vindt twee rijen die passen en weet niet welke van de twee ik ben. Wat kan de club niet meer? Hoeveel leden in 2013 zijn geboren."
@@ -220,7 +236,7 @@ Schrijf de letter op je wisbordje.
 <!--
 CONTROLE 3 (0:25 tot 0:27), doel 2. Wisbordjes, tegelijk omhoog.
 Goed is C. Wie A kiest, ziet de ruil niet: grover maken kost altijd detail. Wie B of D kiest, haalt iets erbij dat niet gebeurt.
-Als het tegenvalt: slide 9, het paneel rechts: de doorgestreepte vragen bij klik 1, 2 en 3.
+Als het tegenvalt: slide 10, het paneel rechts: de doorgestreepte vragen bij klik 1, 2 en 3.
 Verbind: "Maak ik de lijst zo grof dat iedereen in één groep zit, dan is k heel groot. En wat kan de club dan nog?" (niets). Eerst een goede k, dan zo weinig mogelijk weggooien.
 -->
 
@@ -280,7 +296,7 @@ Schrijf de letter op je wisbordje.
 <!--
 CONTROLE 4 (0:31 tot 0:33), doel 3. Wisbordjes, tegelijk omhoog.
 Goed is D. Wie A kiest, verwart een gat met moeilijk te lezen. Wie B kiest, haalt techniek erbij: een regel versleutelt niets. Wie C kiest, denkt dat een regel altijd werkt zodra hij bestaat.
-Minder dan 80% goed: slide 13 klik 2 opnieuw, en vraag: "Wat gebeurt er als de club zich er niet aan houdt?"
+Minder dan 80% goed: slide 14 klik 2 opnieuw, en vraag: "Wat gebeurt er als de club zich er niet aan houdt?"
 Daarna begint de begeleide inoefening: controle 4 is de brug.
 -->
 
@@ -314,14 +330,22 @@ Minder dan 80% goed: opdracht 1c eerst klassikaal, en het zelfstandig werken kor
 
 - Havo: opdracht 2 en 3
 - Vwo: opdracht 2a, 3 en 4
-- Klaar? Opdracht 5 is huiswerk
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Begin alvast aan opdracht 5. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="7" />
 
 <!--
 ZELFSTANDIG WERKEN (0:39 tot 0:46). Alleen starten als controle 2 en 5 goed gingen. Anders eerst opdracht 1c klassikaal en korter zelfstandig werken.
 Havo: opdracht 2 (de kleinste groep in een tabel van acht, 5 minuten) en een begin met opdracht 3 (2 minuten; de rest thuis). Vwo: opdracht 2a (1 minuut), 3 (3 minuten) en 4 (3 minuten; de rest thuis). Opdracht 5 is huiswerk voor iedereen, ongeveer 10 minuten.
-Ik loop eerst langs wie bij controle 2 of 4 twijfelde. Alleen werkblad en pen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 5 is huiswerk) en klaar (begin alvast aan opdracht 5).
+Ik loop eerst langs wie bij controle 2 of 4 twijfelde en vraag "Wat is je volgende stap?" of "Hoe controleer je dat?". Alleen werkblad en pen.
 -->
 
 ---
@@ -336,7 +360,7 @@ Ik loop eerst langs wie bij controle 2 of 4 twijfelde. Alleen werkblad en pen.
 <!--
 EXIT-TICKET (0:46 tot 0:50). Briefje met naam, inleveren bij de deur.
 Vraag 1 (doel 1): sociaal; de leden doen het, door een afspraak. Vraag 2 (doel 2): "Er passen minstens drie leden bij jouw gegevens, ik weet niet welke." Kosten: de club kan minder vragen beantwoorden. Vraag 3 (doel 3): elke maatregel met een gat dat klopt, bijvoorbeeld: een regel werkt alleen met toezicht; grover maken laat een groep met dezelfde bijzonderheid open; minder delen beschermt alleen jezelf. Vraag 4: wat ze nog niet snappen.
-Ik sorteer de briefjes na de les op vraag 2 en 3: dat bepaalt de start van Q3.2.
+Ik sorteer de briefjes na de les op vraag 2 en 3 en noteer per antwoord het percentage. Is minder dan 80% goed bij vraag 2 of 3, dan geef ik aan het begin van Q3.2 bij de ophaalvraag één extra tabel of maatregel.
 -->
 
 ---

@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Regels voor dit werkblad: A is 1, B is 2, tot en met Z is 26. Het slot is `pow(m, e, n)`. De sleutel is `pow(c, d, n)`. Je mag een rekenmachine gebruiken.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: een sleutel maken
 
 Een sleutel maak je van twee priemgetallen p en q. Je rekent: `n = p * q` en `phi = (p - 1) * (q - 1)`. Dan kies je e (zonder gemeenschappelijke deler met phi) en zoek je d met `e * d % phi == 1`.
@@ -51,13 +53,13 @@ def ontsleutel(lijst):
 print(versleutel("HI"))
 ```
 
-**a.** Voorspel wat het programma laat zien. Voer het dan uit. Klopt het met slide 9?
+**a. (traceren)** Voorspel wat het programma laat zien. Voer het dan uit. Klopt het met slide 9?
 
 Mijn voorspelling: ........................  Uitvoer: ........................
 
-**b.** Sam stuurt je dit bericht: `[31, 20, 15, 11]`. Ontsleutel het met het programma. Wat staat er?
+**b. (traceren)** Sam stuurt je dit bericht: `[31, 20, 15, 11]`. Ontsleutel het met het programma. Wat staat er?
 
-**c.** (huiswerk) Test of het slot voor elk getal van 0 tot en met 54 terugkomt. Voeg dit toe en voer het uit:
+**c. (huiswerk, uitleggen)** Test of het slot voor elk getal van 0 tot en met 54 terugkomt. Voeg dit toe en voer het uit:
 
 ```python
 fouten = 0
@@ -70,7 +72,7 @@ print(fouten)
 
 Wat laat het zien? Verander daarna d in 26. Wat laat het nu zien, en wat zegt dat over d?
 
-**d.** (huiswerk) Voer `print(versleutel("HALLO"))` uit. Wat valt je op bij de twee L's? Waarom is dat voor een aanvaller handig?
+**d. (huiswerk, uitleggen)** Voer `print(versleutel("HALLO"))` uit. Wat valt je op bij de twee L's? Waarom is dat voor een aanvaller handig?
 
 ## Opdracht 3: je eigen sleutel (huiswerk)
 
@@ -78,9 +80,9 @@ Kies p = 7 en q = 11.
 
 **a.** Bereken n en phi.
 
-**b.** Kies e = 7. Controleer dat 7 geen deler gemeen heeft met phi. Zoek d met een lus in Python (zoals op slide 11).
+**b. (schrijven)** Kies e = 7. Controleer dat 7 geen deler gemeen heeft met phi. Zoek d met een lus in Python (zoals op slide 11).
 
-**c.** Waarom mag e = 5 hier niet? Denk aan `e * d % phi`: welke resten kun je krijgen als e een deler van phi is?
+**c. (uitleggen)** Waarom mag e = 5 hier niet? Denk aan `e * d % phi`: welke resten kun je krijgen als e een deler van phi is?
 
 **d.** Versleutel de T (20) met je eigen sleutel en ontsleutel het weer.
 
@@ -88,7 +90,7 @@ Kies p = 7 en q = 11.
 
 Daan heeft het open slot n = 143, e = 7 gepubliceerd. Je onderschept dit bericht: `[104, 115, 47, 132]`. Je kent d niet.
 
-**a.** Vul de functie aan en voer hem uit voor 143.
+**a. (schrijven)** Vul de functie aan en voer hem uit voor 143.
 
 ```python
 def ontbind(n):
@@ -99,13 +101,13 @@ def ontbind(n):
 
 p = ........  q = ........
 
-**b.** Bereken phi, en zoek d met een lus voor e = 7 (zoals op slide 11).
+**b. (schrijven)** Bereken phi, en zoek d met een lus voor e = 7 (zoals op slide 11).
 
 phi = ........  d = ........
 
 **c.** Ontsleutel het bericht met n = 143 en jouw d. Gebruik de functie `ontsleutel` uit opdracht 2, met aangepaste n en d. Wat staat er?
 
-**d.** (huiswerk) Meet hoe lang `ontbind` doet voor n = 10000019 * 10000079. Zet dit bovenaan: `import time`, en rond de aanroep: `start = time.perf_counter()` en `print(time.perf_counter() - start)`. Schat daarna hoe lang het zou duren bij priemgetallen van 20 cijfers. Elke twee cijfers erbij maakt het ongeveer honderd keer zoveel werk.
+**d. (huiswerk, schrijven)** Meet hoe lang `ontbind` doet voor n = 10000019 * 10000079. Zet dit bovenaan: `import time`, en rond de aanroep: `start = time.perf_counter()` en `print(time.perf_counter() - start)`. Schat daarna hoe lang het zou duren bij priemgetallen van 20 cijfers. Elke twee cijfers erbij maakt het ongeveer honderd keer zoveel werk.
 
 ## Opdracht 5: zonder d lezen (verdieping, huiswerk)
 
@@ -119,9 +121,9 @@ for m in range(1, 27):
     tabel[pow(m, e, n)] = chr(m + 64)
 ```
 
-**b.** Zet het bericht om met de tabel. Wat staat er?
+**b. (traceren)** Zet het bericht om met de tabel. Wat staat er?
 
-**c.** Waarom werkt dit, en wat zou je anders doen om het onmogelijk te maken?
+**c. (uitleggen)** Waarom werkt dit, en wat zou je anders doen om het onmogelijk te maken?
 
 ## Opdracht 6: een handtekening (extra)
 

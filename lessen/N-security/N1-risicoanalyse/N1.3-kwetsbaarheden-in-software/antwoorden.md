@@ -4,9 +4,9 @@ Alle code is met Python 3.13 uitgevoerd; de foutmeldingen hebben de wording van 
 
 ## Opdracht 0
 
-**a.** `7.5` (10,0 min 5,0).
+**a.** (T1) `7.5` (10,0 min 5,0).
 
-**b.**
+**b.** (T1)
 
 | Invoer | Wat komt eruit? | Saldo van 10,0 |
 | --- | --- | --- |
@@ -16,11 +16,11 @@ Alle code is met Python 3.13 uitgevoerd; de foutmeldingen hebben de wording van 
 | `bestel(1000)` | 2500.0 | wordt -2490.0: veel meer dan de maker bedoelde |
 | `bestel("2")` | `TypeError: can't multiply sequence by non-int of type 'float'` | het programma stopt |
 
-**c.** Open. Voorbeelden: 2.5 broodjes, een heel groot getal, een leeg antwoord, `None`.
+**c.** (T2) Open. Voorbeelden: 2.5 broodjes, een heel groot getal, een leeg antwoord, `None`.
 
 ## Opdracht 1
 
-**a.**
+**a.** (T1)
 
 | Invoer | Uitkomst | Klopt? |
 | --- | --- | --- |
@@ -30,11 +30,11 @@ Alle code is met Python 3.13 uitgevoerd; de foutmeldingen hebben de wording van 
 | `korting(-40, 25)` | -30.0 | nee: een negatieve prijs |
 | `korting("40", 25)` | `TypeError: unsupported operand type(s) for /: 'str' and 'int'` | nee: het programma stopt |
 
-**b.** `if percentage < 0 or percentage > 100:`
+**b.** (T1) `if percentage < 0 or percentage > 100:`
 
 ## Opdracht 2
 
-Voorbeeldantwoorden, er zijn meer goede:
+(T2) Voorbeeldantwoorden, er zijn meer goede:
 
 | Veld | Wat kan er binnenkomen? | Controle |
 | --- | --- | --- |
@@ -46,7 +46,7 @@ Voorbeeldantwoorden, er zijn meer goede:
 
 ## Opdracht 3
 
-**a.**
+**a.** (T1)
 
 | Invoer | Uitkomst | Beslissende regel |
 | --- | --- | --- |
@@ -56,15 +56,15 @@ Voorbeeldantwoorden, er zijn meer goede:
 | `"Jan Jaap"` | False | de spatie staat niet in TOEGESTAAN |
 | `"Sam;rol=beheerder"` | False | de puntkomma (eerste teken dat niet mag) |
 
-**b.** De controle weigert elk teken dat geen letter is. De naam bevat een `;` en een `=`, dus hij komt het programma niet in. Zonder `;` kan er geen tweede veld in de regel komen.
+**b.** (I) De controle weigert elk teken dat geen letter is. De naam bevat een `;` en een `=`, dus hij komt het programma niet in. Zonder `;` kan er geen tweede veld in de regel komen.
 
-**c.** Open; een keuze, geen fout. Voordeel: de controle is eenvoudig en laat geen vreemde tekens door. Nadeel: echte namen met een spatie, een streepje of een apostrof worden afgewezen. Een betere controle laat deze tekens ook toe (spatie, streepje) maar weigert `;` en `=`.
+**c.** (I) Open; een keuze, geen fout. Voordeel: de controle is eenvoudig en laat geen vreemde tekens door. Nadeel: echte namen met een spatie, een streepje of een apostrof worden afgewezen. Een betere controle laat deze tekens ook toe (spatie, streepje) maar weigert `;` en `=`.
 
 ## Opdracht 4
 
-**a.** `bestel_veilig(2)` geeft 5.0, `bestel_veilig(0)` en `bestel_veilig(-3)` geven "ongeldig: kies 1 tot en met 10", `bestel_veilig("2")` geeft "ongeldig: geen heel getal". Dat klopt met slide 8.
+**a.** (T1) `bestel_veilig(2)` geeft 5.0, `bestel_veilig(0)` en `bestel_veilig(-3)` geven "ongeldig: kies 1 tot en met 10", `bestel_veilig("2")` geeft "ongeldig: geen heel getal". Dat klopt met slide 8.
 
-**b.** Bijvoorbeeld:
+**b.** (T2) Bijvoorbeeld:
 
 ```python
 assert bestel_veilig(2) == 5.0
@@ -75,9 +75,9 @@ assert bestel_veilig(-3) == "ongeldig: kies 1 tot en met 10"
 
 Alle vier slagen. De melding in de laatste twee moet precies kloppen, anders slaagt de test niet.
 
-**c.** `aantal > 4` in plaats van `aantal > 10` (en de melding "kies 1 tot en met 4"). De test voor 10 (`== 25.0`) moet veranderen: 10 is nu ongeldig. De rand verschuift van 10 naar 4: nieuwe tests voor 4 (geldig, 10.0) en 5 (ongeldig).
+**c.** (T2) `aantal > 4` in plaats van `aantal > 10` (en de melding "kies 1 tot en met 4"). De test voor 10 (`== 25.0`) moet veranderen: 10 is nu ongeldig. De rand verschuift van 10 naar 4: nieuwe tests voor 4 (geldig, 10.0) en 5 (ongeldig).
 
-**d.** 
+**d.** (T2)
 
 ```python
 def wachtwoord_is_geldig(wachtwoord):
@@ -88,19 +88,19 @@ def wachtwoord_is_geldig(wachtwoord):
 
 ## Opdracht 5
 
-**a.** De app staat bij de gebruiker. Hij kan de app veranderen of een bestelling rechtstreeks naar de server sturen zonder de app. De server is de enige plek waar alle bestellingen binnenkomen en die jij beheert. De controle in de app is voor het gemak van de gebruiker, die op de server voor de veiligheid.
+**a.** (I) De app staat bij de gebruiker. Hij kan de app veranderen of een bestelling rechtstreeks naar de server sturen zonder de app. De server is de enige plek waar alle bestellingen binnenkomen en die jij beheert. De controle in de app is voor het gemak van de gebruiker, die op de server voor de veiligheid.
 
-**b.** "Laat alleen letters toe" noemt wat mag. "Weiger ; en =" noemt wat verboden is, en je vergeet dan makkelijk een teken (een nieuwe regel, een aanhalingsteken, een ander teken dat in een opdracht iets betekent). Wat je niet kent, laat je niet door: een lijst van wat mag is veiliger dan een lijst van wat niet mag.
+**b.** (I) "Laat alleen letters toe" noemt wat mag. "Weiger ; en =" noemt wat verboden is, en je vergeet dan makkelijk een teken (een nieuwe regel, een aanhalingsteken, een ander teken dat in een opdracht iets betekent). Wat je niet kent, laat je niet door: een lijst van wat mag is veiliger dan een lijst van wat niet mag.
 
 ## Opdracht 6
 
-Open. Let op: alleen eigen code; drie ongeldige testgevallen met uitvoer; een reparatie die de test laat slagen. Tweede deel: bijvoorbeeld (1) uitzoeken welke versie ik gebruik, (2) uitzoeken in welke versie het is opgelost, (3) bijwerken en mijn tests opnieuw uitvoeren.
+(I) Open. Let op: alleen eigen code; drie ongeldige testgevallen met uitvoer; een reparatie die de test laat slagen. Tweede deel: bijvoorbeeld (1) uitzoeken welke versie ik gebruik, (2) uitzoeken in welke versie het is opgelost, (3) bijwerken en mijn tests opnieuw uitvoeren.
 
 ## Exit-ticket
 
-1. `x = 0`: `ZeroDivisionError: division by zero`, het programma stopt. Dat raakt de beschikbaarheid. Ook goed: een tekst geeft een `TypeError`.
-2. Injectie: gegevens die het programma als opdracht leest, omdat het gegeven en opdracht niet uit elkaar houdt.
-3. Open. Sorteer de briefjes op vraag 2.
+1. (T2, doel 1) `x = 0`: `ZeroDivisionError: division by zero`, het programma stopt. Dat raakt de beschikbaarheid. Ook goed: een tekst geeft een `TypeError`. Veelgemaakt: een negatief getal of 1 noemen (dat geeft gewoon een uitkomst), of alleen "een fout in de code" zonder invoer.
+2. (R, doel 3) Injectie: gegevens die het programma als opdracht leest, omdat het gegeven en opdracht niet uit elkaar houdt. Veelgemaakt: "dat iemand de code aanpast" of "een virus" (dat is iets anders: hier gaat het om gegevens die als opdracht worden gelezen).
+3. Open, geen label. Noteer per vraag het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik N1.4 met een korte herhaling van injectie op het bord.
 
 ## Veelgemaakte fouten
 

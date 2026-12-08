@@ -24,10 +24,31 @@ Klaarleggen: wisbordjes en stiften, werkblad S.1 (één per leerling), kladpapie
 Schrijf één woord op je wisbordje.
 
 <!--
-VOORKENNIS (0:00 tot 0:04). Iedereen schrijft één woord, op mijn teken tegelijk omhoog.
+VOORKENNIS (0:00 tot 0:03). Iedereen schrijft één woord, op mijn teken tegelijk omhoog.
 Ik lees een stuk of acht bordjes voor en turf op het bord in groepen: apparaten, programmeren, games en apps, iets anders.
 Ik geef nog geen oordeel. "Aan het eind van de les vraag ik het nog een keer."
 Daarna: "Wie kent het raadsel van de wolf, de geit en de kool?" Kenners verklappen niets: zij krijgen straks een moeilijkere vraag.
+-->
+
+---
+clicks: 4
+---
+
+# Zo hangen de eerste lessen samen
+
+<Stagger :at="1">
+
+- Vandaag: een probleem oplossen zonder computer
+- Ook vandaag: toestanden opschrijven, een kaart tekenen
+- Volgende les: een stappenplan voor een robot
+- Daarna: zulke stappen in Python
+
+</Stagger>
+
+<!--
+OVERZICHT (0:03 tot 0:04). Voorstructurering: wat de eerste twee lessen opleveren en hoe ze samenhangen. Eén klik per punt.
+"Vandaag los je een puzzel op zonder computer, en je schrijft precies op waar alles staat. Volgende les schrijf je zelf een stappenplan voor een robot. Daarna volgt Python: zulke stappen voor een echte computer."
+Daarna meteen door naar het raadsel.
 -->
 
 ---
@@ -81,14 +102,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een toestand van een puzzel precies opschrijven
-- De kaart van alle toestanden tekenen
-- Uitleggen waarom een computer dit kan
+- Opschrijven: een toestand van de puzzel
+- Tekenen: de kaart van alle toestanden
+- Uitleggen: waarom een computer dit kan
 
 </Stagger>
 
 <!--
-DOELEN (0:13 tot 0:14). De doelen komen bewust na de puzzel: het woord "toestand" zegt nu iets.
+DOELEN (0:13 tot 0:14). De doelen komen bewust na de puzzel: het woord "toestand" zegt nu iets. Per doel een werkwoord en hoe je het laat zien.
 Waarom dit ertoe doet: informatica gaat niet over apparaten. Het gaat over een probleem zo precies beschrijven dat een machine die alleen stappen volgt het kan oplossen.
 -->
 
@@ -150,7 +171,7 @@ clicks: 5
 <!--
 VOORDOEN, hardop denken (0:18 tot 0:23). Eén klik per denkstap. De zinnen staan in het lesplan.
 Ik zeg bij elke toestand dezelfde drie zinnen: "Waar is de boer?" "Wat kan hij meenemen?" "Is wat er dan ontstaat veilig?"
-Voor klik 2 eerst voorspellen: "Welke van deze vier zijn veilig?" Dan klikken.
+Voor klik 2 eerst voorspellen: "Welke van deze vier zijn veilig?" Ik zeg waarop de klas let: de boer en wat er links en rechts achterblijft. Na klik 2 verklaart een leerling waarom drie van de vier niet veilig zijn. Dan klikken.
 Bij klik 3: een lijn is een overtocht en je kunt hem heen en terug varen. Terug naar het begin teken ik niet opnieuw.
 Bij klik 5 stop ik. De vraag op de volgende slide is de volgende stap van de kaart.
 -->
@@ -207,6 +228,7 @@ Voor de eerste klik, CONTROLE 5 op het wisbordje: "Kan het in minder dan 7 overt
 Klik 1 en 2: de twee routes van 7. Klik 3: korter kan niet, want elke route gaat over minstens 7 lijnen.
 "Dit is het antwoord op de vraag van net. We hebben niet harder gezocht, we hebben het probleem anders getekend."
 Wie ja zegt: laat hem een kortere route aanwijzen op de kaart. Die is er niet.
+Ik zeg waarop de klas let: het aantal lijnen van elke route. Een leerling verklaart waarom korter dan 7 niet kan.
 -->
 
 ---
@@ -234,12 +256,19 @@ Volgende les schrijven de leerlingen zelf zulke stappen.
 
 - Havo: opdracht 2a, 2b, 2c en 3
 - Vwo: opdracht 2 en 3
-- Klaar? Opdracht 5
+- Hoe: alleen, eerste twee minuten zonder hulp
+- Hulp: hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 5. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:45). Alleen starten als controle 4 en 5 goed gingen.
+ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 4 en 5 goed gingen. Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is, is huiswerk) en klaar (opdracht 5).
 Opdracht 3 is een nieuwe puzzel (kikkers): daar moet blijken of de leerling zelf een toestand kan opschrijven en een kaart kan tekenen.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat niet af is, is huiswerk. Vwo maakt thuis ook opdracht 4.
 -->
@@ -257,7 +286,7 @@ EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 1: WG | BK (doel 1). Bonus voor wie erbij zet dat deze toestand niet veilig is.
 2: de route van begin naar eind met de minste lijnen (doel 2).
 3: hij probeert volgens vaste stappen elke overtocht, daar is geen inzicht voor nodig (doel 3).
-Ik sorteer de briefjes na de les op vraag 3: dat bepaalt de start van S.2.
+Ik sorteer de briefjes na de les op vraag 3 en noteer het percentage per antwoord: dat bepaalt de start van S.2.
 -->
 
 ---

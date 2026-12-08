@@ -16,13 +16,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. een vraag met een of twee variabelen aan een lijst feiten stellen en alle antwoorden met de hand vinden;
-2. een regel opstellen als twee of meer vragen die een variabele delen (grootouder, moeder, dochter), en daarmee een antwoord vinden dat in de feiten niet staat;
-3. voorspellen wat `past` en `vraag` teruggeven in een kleine Prolog-achtige motor in Python, en in één zin zeggen wat de programmeur opschrijft en wat de motor doet.
+1. een vraag met een of twee variabelen aan een lijst feiten **beantwoorden** en alle antwoorden met de hand vinden (toepassen). Je laat het zien door alle antwoorden op te schrijven (controle 1 en 5, exit-ticket vraag 1);
+2. een regel **opstellen** als twee of meer vragen die een variabele delen (grootouder, moeder, dochter), en daarmee een antwoord vinden dat in de feiten niet staat (toepassen). Je laat het zien door de vragen met de gedeelde variabele op te schrijven (controle 2, exit-ticket vraag 2);
+3. **voorspellen** wat `past` en `vraag` teruggeven in een kleine Prolog-achtige motor in Python (toepassen). Je laat het zien door de uitkomst op te schrijven (controle 3 en 4) en in één zin te zeggen wat de programmeur opschrijft en wat de motor doet (exit-ticket vraag 3).
 
 Waarom dit ertoe doet: dit is een heel andere manier van programmeren dan de lussen en functies uit D1. Je schrijft niet op hoe de computer iets doet, maar wat waar is. Dezelfde gedachte zit in databasevragen en in veel kennissystemen. Het is ook de eerste keer dat leerlingen een eigen programma lezen dat zelf zoekt, in plaats van een programma dat doet wat de leerling opschrijft.
 
-De doelen komen op slide 5, na de ontdekking. Dat is een bewuste keuze: de leerlingen bedenken eerst zelf een regel voor "grootouder", en pas daarna krijgt dat de naam regel.
+De doelen komen op slide 5, na de ontdekking. Dat is een bewuste keuze: de leerlingen bedenken eerst zelf een regel voor "grootouder", en pas daarna krijgt dat de naam regel. De slide toont per doel het werkwoord en het criterium.
 
 Vaste woorden in deze les: **feit** (een lijst woorden, bijvoorbeeld `ouder(sam, noor)`), **vraag** (een of meer patronen), **patroon** (een feit waarin een gat mag staan), **variabele** (een woord met een hoofdletter: een gat dat de computer invult, met overal dezelfde waarde), **antwoord** (een dictionary met de waarden van de variabelen), **regel** (twee of meer patronen die een variabele delen) en **motor** (de Python-functies `past`, `zoek` en `vraag`). Een doel is één patroon van een vraag. Het woord paradigma gebruik ik zoals in J1.1.
 
@@ -42,6 +42,8 @@ Vaste woorden in deze les: **feit** (een lijst woorden, bijvoorbeeld `ouder(sam,
 | 0:36 | Zelfstandig werken | 17 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:46 | Afsluiting | 18, 19 | Exit-ticket, vooruitblik | Vult briefje in |
 
+Het langste stuk uitleg achter elkaar is stap 1 op slide 6: 4 minuten, met een voorspelling van de klas, en daarna controle 1.
+
 Optelling: 3 + 8 + 1 + 5 + 5 + 6 + 3 + 1 + 4 + 10 + 4 = 50 minuten.
 
 Loopt de les uit: eerst vervalt slide 15 (de zin zeg ik dan in het exit-ticket; scheelt een minuut). Daarna kort ik het zelfstandig werken in tot zes minuten: de basisroute doet dan alleen opdracht 2a en 2b, de verdieping 2c en 3a. Controle 1 tot en met 4 en het exit-ticket sla ik nooit over. Loopt slide 11 uit, dan laat ik `zoek` (slide 13) alleen zien en draai ik het live in `logica.py`, zonder de klikken.
@@ -54,7 +56,8 @@ Loopt de les uit: eerst vervalt slide 15 (de zin zeg ik dan in het exit-ticket; 
 - Wie A (sam) kiest, leest `[0]` en dan weer `[0]`, of telt vanaf 1.
 - Wie B (daan) kiest, neemt de twee indexen in omgekeerde volgorde.
 - Wie D (yara) kiest, telt het tweede paar als het derde.
-- Vervolgvraag, mondeling: "Wat is `ouders[2]`?" Het hele paar `["yara", "mees"]`. Deze lijst met lijstjes is straks de manier waarop de motor feiten bewaart.
+- Vervolgvraag, mondeling, uit D1.13 (een eerdere unit): "Wat is `ouders[2]`?" Het hele paar `["yara", "mees"]`. Deze lijst met lijstjes is straks de manier waarop de motor feiten bewaart. Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
+- Een fout antwoord op de traceervraag zegt dat de leerling de twee indexen nog niet van links naar rechts leest. Zo iemand kan `past` op slide 11 straks niet volgen; dan teken ik eerst de lijst met lijstjes en loop ik `ouders[1][0]` stap voor stap na.
 
 ## Uitleg in kleine stappen
 
@@ -69,6 +72,10 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 3b | 13, 14 | `zoek` probeert alle feiten bij alle doelen (recursie) | Geen uitleg over de volgorde van het zoeken en terugkeren |
 | 4 | 15 | Jij schrijft wat waar is, de motor zoekt hoe | Geen vergelijking met alle paradigma's |
 
+**Verbinding:** op slide 11 sluit ik de feiten als lijst met lijstjes aan op de opener (D1.17), en op slide 13 zeg ik dat `zoek` dezelfde recursie met een basisgeval en een stap is als in D1.28 (van een eerdere unit naar deze les).
+
+**Demo's (slide 6 en 8).** De klas voorspelt eerst. Bij slide 6 let ze op welk woord op de plek van het gat komt bij elk feit dat past, en een leerling verklaart waarom `ouder(sam, yara)` past en `vrouw(noor)` niet. Bij slide 8 let ze op `Y`, dat in elk antwoord overal dezelfde waarde heeft, en een leerling verklaart waarom er bij Daan geen antwoord is.
+
 **Ontdekken (slide 3 en 4, 8 minuten).**
 
 1. Slide 3: acht feitenkaarten. In tweetallen werkblad ontdekken a en b (twee minuten). Dit is bijna niets: kinderen van Sam, ouder van Mees. Het zijn de eerste twee vragen aan een feitenlijst.
@@ -79,6 +86,8 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 Ik zeg tot klik 2 niets over variabelen. Vragen die helpen: "Waar zit de schakel?" "Werkt jouw regel ook voor Noor en Daan?"
 
 ## Voordoen (hardop denken)
+
+Ik loop de code en de vragen regel voor regel na en zeg de waarden hardop (bij `past` het patroon, het feit en het antwoord tot nu toe). Haakt een leerling af (kan niet zeggen welk woord op de plek van het gat staat), dan ga ik terug naar slide 6 en laat ik de leerling bij één feit het gat aanwijzen.
 
 **Slide 8, 4 minuten.** De vraag `ouder(X, Y), ouder(Y, Z)` op de standaardfeiten. Eerst voorspellen: hoeveel antwoorden? Drie. Eén klik per ronde (een ronde is: één doel aan alle feiten voorleggen).
 
@@ -108,7 +117,7 @@ Ik benoem: een variabele is hier geen vakje dat verandert (zoals in Python), maa
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -136,23 +145,32 @@ Wat de foute antwoorden betekenen:
 
 **Slide 17, 10 minuten.** Alleen starten als moment 5 goed ging (ongeveer 80% heeft 3). Anders eerst 1c nog één keer samen en de tijd inkorten tot zes minuten.
 
-| Opdracht | Inhoud | Basis | Verdieping | Minuten |
-| --- | --- | --- | --- | --- |
-| 2a | Vraag voor kleinkinderen van Sam | in de les | overslaan | 2 |
-| 2b | Vraag voor de moeder van Daan | in de les | overslaan | 2 |
-| 2c | Waarom `ouder(X, Y), ouder(Y, X)` niets geeft | in de les | in de les | 1 |
-| 3a | Vier vragen voorspellen en op de computer controleren | in de les | in de les | 5 (met opstarten) |
-| 4a | `past` voorspellen met de hand | extra | in de les | 3 |
-| 3b, 3c | Drie doelen; functie `kleinkinderen_van` | huiswerk | huiswerk | 12 |
-| 4b | `ongelijk` toevoegen aan `zoek` | extra | huiswerk | 20 |
-| 5 | Lusversie tegenover de motor | huiswerk | huiswerk | 12 |
-| 6 | Voorouders met recursie, en `[{}]` tegenover `[]` | extra | extra | 15 |
+De instructie telt mee in de tien minuten en staat ook op de slide:
+
+- Wat: basis opdracht 2, dan 3a; verdieping opdracht 2c, 3a en 4a.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp.
+- Hoe lang: tien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee en geef geen cijfer. Alles met een computer mag huiswerk zijn.
+- Klaar: opdracht 6.
+
+| Opdracht | Soort | Inhoud | Basis | Verdieping | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 2a | vastzetting | Vraag voor kleinkinderen van Sam | in de les | overslaan | 2 |
+| 2b | vastzetting | Vraag voor de moeder van Daan | in de les | overslaan | 2 |
+| 2c | verdieping | Waarom `ouder(X, Y), ouder(Y, X)` niets geeft | in de les | in de les | 1 |
+| 3a | vastzetting | Vier vragen voorspellen en op de computer controleren | in de les | in de les | 5 (met opstarten) |
+| 4a | verdieping | `past` voorspellen met de hand | extra | in de les | 3 |
+| 3b, 3c | synthese | Drie doelen; functie `kleinkinderen_van` | huiswerk | huiswerk | 12 |
+| 4b | synthese | `ongelijk` toevoegen aan `zoek` | extra | huiswerk | 20 |
+| 5 | verdieping | Lusversie tegenover de motor | huiswerk | huiswerk | 12 |
+| 6 | synthese | Voorouders met recursie, en `[{}]` tegenover `[]` | extra | extra | 15 |
 
 Basisroute in de les: 2a, 2b, 2c (5 minuten), dan 3a (5 minuten). Verdieping in de les: 2c (1 minuut), 3a (5 minuten), 4a (3 minuten); wie 3a niet af krijgt, doet de rest thuis. Computer starten en `logica.py` openen telt twee minuten mee binnen de vijf van 3a.
 
 **Huiswerk:** basis ongeveer 25 minuten (3b, 3c, 5), verdieping ongeveer 45 minuten (3b, 3c, 4b, 5), opdracht 6 voor wie meer wil.
 
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Mijn vaste vragen: "Welk gat staat in beide doelen?" en "Welk woord staat nu op de plek van het gat?"
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Mijn vaste vragen: "Welk gat staat in beide doelen?" en "Welk woord staat nu op de plek van het gat?" Over de aanpak vraag ik: "Hoe controleer je dat?" (bij 3a: voorspel eerst, draai dan en vergelijk). Wie bij moment 4 of 5 onder de balk zat, werkt de eerste minuten met mij aan de makkelijkste opdracht, 2a, en gaat daarna zelfstandig verder.
 
 ## Afsluiting (exit-ticket)
 
@@ -162,7 +180,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Mijn vaste v
 2. Schrijf een vraag die de grootouders van Daan vindt. (doel 2; antwoord: `ouder(X, Y), ouder(Y, daan)`, X = sam)
 3. Wat doe jij, en wat doet de motor? (doel 3; antwoord: ik schrijf feiten en regels op, dus wat waar is; de motor zoekt uit welke feiten bij elkaar passen)
 
-Na de les sorteer ik de briefjes op vraag 2. Dat zegt of de gedeelde variabele is aangekomen: schrijft een leerling `ouder(X, Y), ouder(Z, daan)`, dan is de schakel niet gelegd en begin ik J1.9 met één minuut hierop.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: goed … %, `ouder(X, Y), ouder(Z, daan)` … %, anders … %. Vraag 3: goed … %, fout … %. Dat zegt of de gedeelde variabele is aangekomen: schrijft een leerling `ouder(X, Y), ouder(Z, daan)`, dan is de schakel niet gelegd. Is minder dan 80% goed bij vraag 2, dan besteed ik aan het begin van J1.9 één minuut aan de gedeelde variabele, met de vraag voor de grootouders van Daan op het bord.
 
 Slide 19 is de vooruitblik: tot nu toe waren er feiten en regels. In J1.9 rekent de computer pas als het nodig is, en maken we functies die functies teruggeven. Die twee ideeën heb ik daar echt in de les staan.
 
@@ -176,23 +194,30 @@ Slide 19 is de vooruitblik: tot nu toe waren er feiten en regels. In J1.9 rekent
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een variabele is een vakje dat van waarde verandert (zoals in Python) | Leerling zegt "X wordt eerst noor, dan yara" in één antwoord | Slide 8: Y is in één antwoord overal dezelfde waarde; elk antwoord is een eigen ronde |
-| Hoofdletter en kleine letter maken niet uit | Leerling schrijft `Sam` in een vraag en wil een vaste naam | Slide 6, onderschrift: de hoofdletter is het gat. Laat live `vraag([["ouder", "Sam", "X"]])` draaien: het geeft ongewenste antwoorden |
-| De motor stopt bij het eerste antwoord | Moment 4, antwoord A | Slide 13: de lus loopt door tot alle feiten bekeken zijn |
-| Volgorde van de doelen bepaalt het antwoord | Leerling zegt dat `vrouw(Y), ouder(X, Y)` iets anders geeft | Beide volgordes draaien: dezelfde antwoorden, mogelijk in een andere volgorde |
-| Een regel is een functie met een uitvoer en invoer | Leerling wil `grootouder(sam, Z)` "aanroepen" | Slide 15: dezelfde regel vraagt in beide richtingen, er is geen vaste in- en uitvoer |
-| Onze motor is Prolog | Leerling zegt "dit is Prolog in Python" | Zeg het eerlijk: dit is de kern van het idee. Echt Prolog kan veel meer (regels die regels aanroepen, lijsten, terugkeren bij een fout) |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Feit | feit | Iets wat waar is, als een lijst woorden | `ouder(sam, noor)` | `ouder(sam, X)` |
+| Vraag | vraag | Een of meer patronen met gaten waarvan de computer alle antwoorden zoekt | `ouder(sam, X)` | Een functie met invoer en uitvoer |
+| Variabele | variabele | Een woord met een hoofdletter: een gat met overal dezelfde waarde in één antwoord | `X` in `ouder(X, mees)` | Een vakje dat van waarde verandert |
+| Regel | regel | Twee of meer patronen die een variabele delen | `ouder(X, Y), ouder(Y, Z)` | Een los feit |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een variabele is een vakje dat van waarde verandert (zoals in Python) | Leerling zegt "X wordt eerst noor, dan yara" in één antwoord | Elk antwoord als eigen ronde tekenen (slide 8) | Slide 8: Y is in één antwoord overal dezelfde waarde; elk antwoord is een eigen ronde | Hypothese |
+| Hoofdletter en kleine letter maken niet uit | Leerling schrijft `Sam` in een vraag en wil een vaste naam | Het onderschrift van slide 6 hardop zeggen | Slide 6, onderschrift: de hoofdletter is het gat. Laat live `vraag([["ouder", "Sam", "X"]])` draaien: het geeft ongewenste antwoorden | Hypothese |
+| De motor stopt bij het eerste antwoord | Moment 4, antwoord A | Eerst laten voorspellen hoeveel antwoorden (slide 8) | Slide 13: de lus loopt door tot alle feiten bekeken zijn | Hypothese |
+| Volgorde van de doelen bepaalt het antwoord | Leerling zegt dat `vrouw(Y), ouder(X, Y)` iets anders geeft | De regel in gewone woorden zeggen (slide 4) | Beide volgordes draaien: dezelfde antwoorden, mogelijk in een andere volgorde | Hypothese |
+| Een regel is een functie met een uitvoer en invoer | Leerling wil `grootouder(sam, Z)` "aanroepen" | Dezelfde regel in twee richtingen vragen (slide 15) | Slide 15: dezelfde regel vraagt in beide richtingen, er is geen vaste in- en uitvoer | Hypothese |
+| Onze motor is Prolog | Leerling zegt "dit is Prolog in Python" | Bij de start zeggen dat de motor de kern is | Zeg het eerlijk: dit is de kern van het idee. Echt Prolog kan veel meer (regels die regels aanroepen, lijsten, terugkeren bij een fout) | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- J1.8` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- [logica.py](logica.py): de motor van deze les, ongeveer 50 regels, draait met alleen Python (geen installatie, geen internet). Zet het bestand bij de leerlingen klaar; ze hoeven het niet over te typen. Opdracht 4b past het bestand aan.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- [logica.py](logica.py): de motor van deze les (dient doel 3), ongeveer 50 regels, draait met alleen Python (geen installatie, geen internet). Zet het bestand bij de leerlingen klaar; ze hoeven het niet over te typen. Opdracht 4b past het bestand aan.
+- Wisbordjes en stiften (de controlemomenten), briefjes voor het exit-ticket (de doelen 1 tot en met 3).
 - Computers met Python 3.11 of nieuwer (bijvoorbeeld Thonny) voor opdracht 3, 4, 5 en 6 (mag ook als huiswerk).
-- Slide 6 en 8 zijn klikgestuurd (`VraagSpoor`, in `components/`): ze rekenen het spoor zelf uit met hetzelfde zoekalgoritme als `logica.py`. Slide 3 en 4 gebruiken `FeitenKaarten`.
+- Slide 6 en 8 zijn klikgestuurd (`VraagSpoor`, in `components/`): ze rekenen het spoor zelf uit met hetzelfde zoekalgoritme als `logica.py` (dient doel 1 en 2). Slide 3 en 4 gebruiken `FeitenKaarten` (dient de ontdekking vóór doel 2).
 - De motor is klein en klopt voor wat hij doet, maar er is veel weggelaten. Echt Prolog (ontstaan rond 1972) heeft ook regels die andere regels aanroepen, lijsten in feiten en terugkeren bij een mislukte poging. Wie meer wil, kan SWI-Prolog proberen (niet nodig voor deze les).
 - Foutmeldingen: de les toont er geen. Opdracht 4b noemt een `KeyError`; die tekst is hetzelfde op alle versies vanaf Python 3.
 

@@ -2,7 +2,9 @@
 
 Naam: ............................................  Klas: ..............
 
-**W** betekent waar, **O** onwaar. Tekens: ¬ (niet), ∧ (en), ∨ (of), → (als, dan). Voorrang: ¬ eerst, dan ∧, dan ∨, dan →. Bij twijfel zet je haakjes.
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
+**W** betekent waar, **O** onwaar. Tekens: ¬ (niet), ∧ (en), ∨ (of), → (implicatie: als, dan). Voorrang: ¬ eerst, dan ∧, dan ∨, dan →. Bij twijfel zet je haakjes.
 
 De waarheidstabel van p → q: alleen onwaar als p waar is en q onwaar. In Python: `not p or q`.
 
@@ -38,7 +40,7 @@ Stellingen over een lift: **d**: de deur is dicht. **o**: de lift is overbelast.
 | O | W | |
 | O | O | |
 
-**d.** Schrijf o → ¬r in Python zonder het teken →, met `not` en `or`.
+**d.** (schrijven) Schrijf o → ¬r in Python zonder het teken →, met `not` en `or`.
 
 ## Opdracht 3: een lift met een eis (iedereen, 6 minuten, daarna huiswerk)
 
@@ -51,11 +53,11 @@ Eis: r → d. Met r bedoelen we: `lift_rijdt` geeft `True`. Met d: `deur_dicht` 
 
 **a.** Wanneer is de eis onwaar? Schrijf het op als r en d, W of O.
 
-**b.** Zoek een invoer `(deur_dicht, overbelast, knop)` waarbij de eis onwaar wordt. Wat geeft de functie? Is dat een tegenvoorbeeld?
+**b.** (traceren) Zoek een invoer `(deur_dicht, overbelast, knop)` waarbij de eis onwaar wordt. Wat geeft de functie? Is dat een tegenvoorbeeld?
 
-**c.** Verander regel 2 zodat de eis klopt. Controleer je antwoord met de invoer van b.
+**c.** (schrijven) Verander regel 2 zodat de eis klopt. Controleer je antwoord met de invoer van b.
 
-**d. (huiswerk, 10 minuten)** Open `lift.py`. Het bestand loopt alle acht combinaties af en print elk tegenvoorbeeld van de eis. Draai het. Verander dan `lift_rijdt` zoals in c en draai het opnieuw. Wat zie je? Waarom is het goed dat je hier alle gevallen kunt nalopen?
+**d. (traceren en uitleggen; huiswerk, 10 minuten)** Open `lift.py`. Het bestand loopt alle acht combinaties af en print elk tegenvoorbeeld van de eis. Draai het. Verander dan `lift_rijdt` zoals in c en draai het opnieuw. Wat zie je? Waarom is het goed dat je hier alle gevallen kunt nalopen?
 
 ## Opdracht 4: twee wetten met tabellen (verdieping, 5 minuten)
 
@@ -68,7 +70,7 @@ Eis: r → d. Met r bedoelen we: `lift_rijdt` geeft `True`. Met d: `deur_dicht` 
 | O | W | | |
 | O | O | | |
 
-**b.** Wat zie je? Schrijf `not (a and b)` in Python op zonder haakjes om `a and b`.
+**b.** (schrijven) Wat zie je? Schrijf `not (a and b)` in Python op zonder haakjes om `a and b`.
 
 **c.** Vul de tabel in.
 

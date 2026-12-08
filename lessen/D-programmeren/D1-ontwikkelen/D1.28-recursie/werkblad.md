@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Ontdekken: een trap van blokjes
 
 In tweetallen, op papier. Een trap van hoogte 4 ziet er zo uit. De eerste kolom is 1 blokje hoog, de tweede 2, enzovoort.
@@ -17,13 +19,13 @@ In tweetallen, op papier. Een trap van hoogte 4 ziet er zo uit. De eerste kolom 
 
 **b.** Een trap van hoogte 9 heeft 45 blokjes. Hoeveel blokjes heeft een trap van hoogte 10? En een trap van hoogte 11? Niet tekenen.
 
-**c.** Hoe vond je b zo snel? Maak de zin af:
+**c.** (uitleggen) Hoe vond je b zo snel? Maak de zin af:
 
 Het aantal blokjes in een trap van hoogte n is ........ plus het aantal blokjes in een trap van hoogte ........
 
-**d.** Stel dat niemand je een antwoord cadeau geeft. Bij welke hoogte weet je het aantal blokjes toch meteen, zonder te rekenen?
+**d.** (uitleggen) Stel dat niemand je een antwoord cadeau geeft. Bij welke hoogte weet je het aantal blokjes toch meteen, zonder te rekenen?
 
-**e.** Na het spel voor de klas. Wie gaf als eerste een antwoord? Wie als laatste? Wat deden de anderen in de tussentijd?
+**e.** (uitleggen) Na het spel voor de klas. Wie gaf als eerste een antwoord? Wie als laatste? Wat deden de anderen in de tussentijd?
 
 ## Dit heb je nodig
 
@@ -61,9 +63,9 @@ De faculteit van 4 is 4 × 3 × 2 × 1.
 4      return n * faculteit(n - 1)
 ```
 
-**a.** Samen. Welke regels zijn het basisgeval? Welke regel is de recursieve stap? Komt elke stap dichter bij het basisgeval?
+**a.** (uitleggen) Samen. Welke regels zijn het basisgeval? Welke regel is de recursieve stap? Komt elke stap dichter bij het basisgeval?
 
-**b.** In tweetallen. Speel `faculteit(4)` na. De eerste rij is half ingevuld.
+**b.** (traceren) In tweetallen. Speel `faculteit(4)` na. De eerste rij is half ingevuld.
 
 | aanroep | n | wacht op | geeft terug |
 | --- | --- | --- | --- |
@@ -72,13 +74,13 @@ De faculteit van 4 is 4 × 3 × 2 × 1.
 | | | | |
 | | | | |
 
-**c.** Alleen. Wat geeft `faculteit(5)`? Gebruik je tabel van b.
+**c.** (traceren) Alleen. Wat geeft `faculteit(5)`? Gebruik je tabel van b.
 
 ## Opdracht 2: voor of na de aanroep (basisroute)
 
 Op papier. Teken bij elke vraag de stapel kaders.
 
-**a.** Deze functie ken je uit D1.12. Wat komt er op het scherm?
+**a.** (traceren) Deze functie ken je uit D1.12. Wat komt er op het scherm?
 
 ```python
 def aftellen(n):
@@ -89,7 +91,7 @@ def aftellen(n):
 aftellen(3)
 ```
 
-**b.** Twee regels zijn omgewisseld. Voorspel eerst. Wat komt er nu op het scherm?
+**b.** (traceren) Twee regels zijn omgewisseld. Voorspel eerst. Wat komt er nu op het scherm?
 
 ```python
 def tellen(n):
@@ -102,7 +104,7 @@ tellen(3)
 
 Leg het verschil met a uit. Welk kader print als eerste, en waarom?
 
-**c.** (huiswerk) Wat komt er op het scherm?
+**c.** (traceren, huiswerk) Wat komt er op het scherm?
 
 ```python
 def heen_en_terug(n):
@@ -114,13 +116,13 @@ def heen_en_terug(n):
 heen_en_terug(2)
 ```
 
-**d.** (huiswerk) Deze drie functies hebben geen `return` en geen regel die begint met `if n == ...: return`. Waar zit hun basisgeval?
+**d.** (uitleggen, huiswerk) Deze drie functies hebben geen `return` en geen regel die begint met `if n == ...: return`. Waar zit hun basisgeval?
 
 ## Opdracht 3: kapotte functies (basisroute en verdiepingsroute)
 
 Op papier. Elke functie hieronder kan een `RecursionError` geven. Schrijf bij elke functie op: wat gaat er mis, bij welke invoer, en hoe los je het op?
 
-**a.** (verdiepingsroute: sla a over)
+**a.** (traceren en uitleggen; verdiepingsroute: sla a over)
 
 ```python
 def som_tot(n):
@@ -129,7 +131,7 @@ def som_tot(n):
 print(som_tot(3))
 ```
 
-**b.** Deze functie telt de even getallen op tot en met n. `som_even(6)` geeft 12. Wat gebeurt er bij `som_even(5)`?
+**b.** (traceren en uitleggen) Deze functie telt de even getallen op tot en met n. `som_even(6)` geeft 12. Wat gebeurt er bij `som_even(5)`?
 
 ```python
 def som_even(n):
@@ -138,7 +140,7 @@ def som_even(n):
     return n + som_even(n - 2)
 ```
 
-**c.** (basisroute: huiswerk)
+**c.** (traceren en uitleggen; basisroute: huiswerk)
 
 ```python
 def omhoog(n):
@@ -149,22 +151,22 @@ def omhoog(n):
 print(omhoog(3))
 ```
 
-**d.** Maak de zin af: "Een recursieve functie stopt alleen als ..."
+**d.** (uitleggen) Maak de zin af: "Een recursieve functie stopt alleen als ..."
 
 ## Opdracht 4: zelf schrijven, en vergelijken met een lus (huiswerk)
 
 Op de computer.
 
-**a.** Schrijf een recursieve functie `macht(grondtal, n)` die grondtal tot de macht n uitrekent, zonder `**` te gebruiken. Bedenk eerst:
+**a.** (schrijven) Schrijf een recursieve functie `macht(grondtal, n)` die grondtal tot de macht n uitrekent, zonder `**` te gebruiken. Bedenk eerst:
 
 - Het basisgeval: elk getal tot de macht 0 is 1.
 - De recursieve stap: 2⁵ is 2 keer 2⁴.
 
 Test: `macht(2, 10)` moet 1024 geven, `macht(3, 4)` moet 81 geven en `macht(5, 0)` moet 1 geven.
 
-**b.** (basisroute) Schrijf dezelfde functie met een `for`-lus en noem hem `macht_lus`. Welke van de twee vind je eenvoudiger te lezen? Welke heeft de meeste kaders nodig voor `macht(2, 10)`, en hoeveel?
+**b.** (schrijven; basisroute) Schrijf dezelfde functie met een `for`-lus en noem hem `macht_lus`. Welke van de twee vind je eenvoudiger te lezen? Welke heeft de meeste kaders nodig voor `macht(2, 10)`, en hoeveel?
 
-**c.** (verdiepingsroute) Typ de functie `blokjes` over en ook de versie met een lus:
+**c.** (traceren en uitleggen; verdiepingsroute) Typ de functie `blokjes` over en ook de versie met een lus:
 
 ```python
 def blokjes_lus(n):
@@ -184,15 +186,15 @@ Een lijst kan lijsten bevatten, en die weer lijsten:
 doos = [5, [2, 3], [1, [4, 6]]]
 ```
 
-**a.** Op papier. Tel alle getallen in `doos` bij elkaar op. Hoeveel lijsten zijn er in totaal, de buitenste meegeteld?
+**a.** (traceren) Op papier. Tel alle getallen in `doos` bij elkaar op. Hoeveel lijsten zijn er in totaal, de buitenste meegeteld?
 
-**b.** Op de computer; wat in de les niet af is, maak je thuis af. Schrijf een functie `som_alles(doos)` die alle getallen optelt, hoe diep ze ook zitten. Loop met een `for`-lus door de doos. Bij elk ding zijn er twee mogelijkheden: het is een getal, of het is zelf weer een doos. Met `type(ding) == list` vraag je of iets een lijst is.
+**b.** (schrijven) Op de computer; wat in de les niet af is, maak je thuis af. Schrijf een functie `som_alles(doos)` die alle getallen optelt, hoe diep ze ook zitten. Loop met een `for`-lus door de doos. Bij elk ding zijn er twee mogelijkheden: het is een getal, of het is zelf weer een doos. Met `type(ding) == list` vraag je of iets een lijst is.
 
 Test: `som_alles(doos)` moet 21 geven, `som_alles([1, 2, 3])` moet 6 geven en `som_alles([])` moet 0 geven.
 
-**c.** (huiswerk) Waar zit in jouw functie het basisgeval? Waarom lukt dit niet met alleen lussen in lussen, als je vooraf niet weet hoe diep de dozen gaan?
+**c.** (uitleggen, huiswerk) Waar zit in jouw functie het basisgeval? Waarom lukt dit niet met alleen lussen in lussen, als je vooraf niet weet hoe diep de dozen gaan?
 
-**d.** (huiswerk) Schrijf een functie `diepte(doos)` die teruggeeft hoeveel lagen diep de dozen gaan. `diepte([1, 2])` is 1, `diepte(doos)` is 3.
+**d.** (schrijven, huiswerk) Schrijf een functie `diepte(doos)` die teruggeeft hoeveel lagen diep de dozen gaan. `diepte([1, 2])` is 1, `diepte(doos)` is 3.
 
 ## Opdracht 6: twee aanroepen per stap (verdiepingsroute, huiswerk)
 
@@ -205,13 +207,13 @@ def fib(n):
     return fib(n - 1) + fib(n - 2)
 ```
 
-**a.** Op papier. Teken alle aanroepen die nodig zijn voor `fib(5)` als een boom: bovenaan `fib(5)`, daaronder de twee aanroepen die hij doet, enzovoort. Hoeveel aanroepen zijn het samen? Hoe vaak wordt `fib(2)` uitgerekend?
+**a.** (traceren) Op papier. Teken alle aanroepen die nodig zijn voor `fib(5)` als een boom: bovenaan `fib(5)`, daaronder de twee aanroepen die hij doet, enzovoort. Hoeveel aanroepen zijn het samen? Hoe vaak wordt `fib(2)` uitgerekend?
 
-**b.** Op de computer. Roep `fib(10)`, `fib(25)`, `fib(32)` en `fib(36)` aan. Wat merk je? Ga niet hoger dan 38.
+**b.** (traceren) Op de computer. Roep `fib(10)`, `fib(25)`, `fib(32)` en `fib(36)` aan. Wat merk je? Ga niet hoger dan 38.
 
-**c.** `fib(30)` doet 1 664 079 aanroepen. Leg met je boom van a uit waarom dat er zoveel zijn. Schrijf daarna een versie met een lus die elk getal van de rij maar één keer uitrekent.
+**c.** (uitleggen en schrijven) `fib(30)` doet 1 664 079 aanroepen. Leg met je boom van a uit waarom dat er zoveel zijn. Schrijf daarna een versie met een lus die elk getal van de rij maar één keer uitrekent.
 
-**d.** Bij `blokjes` was de recursie hooguit onhandig. Wat is hier het probleem? Wat zegt dit over de keuze tussen een lus en recursie?
+**d.** (uitleggen) Bij `blokjes` was de recursie hooguit onhandig. Wat is hier het probleem? Wat zegt dit over de keuze tussen een lus en recursie?
 
 ## Opdracht 7: extra, de torens van Hanoi
 
@@ -229,8 +231,8 @@ def hanoi(n, van, naar, via):
 hanoi(3, "A", "C", "B")
 ```
 
-**a.** Voer het programma uit en speel de zetten na met drie muntjes of papiertjes van verschillende grootte.
+**a.** (traceren) Voer het programma uit en speel de zetten na met drie muntjes of papiertjes van verschillende grootte.
 
-**b.** Hoeveel zetten zijn er nodig voor 3, 4 en 5 schijven? Zie je de regel? Hoeveel voor 10?
+**b.** (uitleggen) Hoeveel zetten zijn er nodig voor 3, 4 en 5 schijven? Zie je de regel? Hoeveel voor 10?
 
-**c.** Waar zit het basisgeval? Waarom is dit met een lus veel lastiger te schrijven?
+**c.** (uitleggen) Waar zit het basisgeval? Waarom is dit met een lus veel lastiger te schrijven?

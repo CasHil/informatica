@@ -22,13 +22,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. een back-upopzet beoordelen op welke rampen hij overleeft, hem verbeteren met de 3-2-1-regel en een kopie die niet meeverandert, en uitleggen waarom synchroniseren geen back-up is;
-2. het dataverlies bij een back-upschema uitrekenen en met de hersteltijd de schade van een storing berekenen (vwo: daarmee een schema kiezen met een reden: wat mag je kwijt, hoe lang mag het stil, wat kost het);
-3. bij een risico een organisatorische maatregel kiezen (beleid met wie, wat en wanneer, minste rechten, een geoefend draaiboek) en zeggen wat hij doet wat techniek niet doet.
+1. een back-upopzet **beoordelen** op welke rampen hij overleeft, hem verbeteren met de 3-2-1-regel en een kopie die niet meeverandert, en uitleggen waarom synchroniseren geen back-up is (evalueren). Je laat het zien door per ramp te zeggen of de opzet hem overleeft en op een briefje uit te leggen waarom synchroniseren geen back-up is;
+2. het dataverlies bij een back-upschema **uitrekenen** en met de hersteltijd de schade van een storing berekenen (toepassen; vwo: daarmee een schema kiezen met een reden: wat mag je kwijt, hoe lang mag het stil, wat kost het). Je laat het zien door het dataverlies in uren en de schade in euro op te schrijven;
+3. bij een risico een organisatorische maatregel **kiezen** (beleid met wie, wat en wanneer, minste rechten, een geoefend draaiboek) en zeggen wat hij doet wat techniek niet doet (toepassen). Je laat het zien door de maatregel te kiezen en op te schrijven wat hij toevoegt aan techniek.
 
 Waarom dit ertoe doet: de meeste schade ontstaat niet doordat een versleuteling is gekraakt, maar doordat een back-up niet werkt, een account te veel mocht of niemand wist wat te doen. In de eindopdracht (N2.5) adviseer je beide soorten maatregelen.
 
-De doelen komen op slide 6, na de ontdekking. Dat is bewust: de klas vindt eerst zelf wat een goede opzet heeft.
+De doelen komen op slide 6, na de ontdekking. Dat is bewust: de klas vindt eerst zelf wat een goede opzet heeft. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -47,6 +47,8 @@ De doelen komen op slide 6, na de ontdekking. Dat is bewust: de klas vindt eerst
 
 Tijdsom: 3 (voorkennis) + 8 (ontdekken) + 1 (doelen) + 3 (stap 1) + 6 (stap 2) + 6 (stap 3) + 3 (voordoen) + 5 (begeleid) + 10 (zelfstandig) + 4 (afsluiting) + 1 (vooruitblik en inleveren) = 50 minuten (de minuten staan in de sprekersnotities per slide).
 
+Het langste stuk uitleg achter elkaar is stap 2 en stap 3 (slide 9 en slide 11): elk 4 minuten, en daarna volgt direct een controlemoment.
+
 **Loopt de les uit:** eerst vervalt slide 12 (controle 4 over minste rechten): de vraag staat in het exit-ticket en op het werkblad. Daarna vervalt "wij doen" van slide 14 (ik zeg het draaiboek voor) en kort ik het zelfstandig werken in tot opdracht 2 en 3a. Het ontdekken, controle 3 en het exit-ticket gaan nooit weg.
 
 ## Voorkennis activeren
@@ -56,6 +58,7 @@ Tijdsom: 3 (voorkennis) + 8 (ontdekken) + 1 (doelen) + 3 (stap 1) + 6 (stap 2) +
 - Goed antwoord: B (hij herstelt na de schade).
 - Wie A kiest, denkt dat een back-up de fout wegneemt. Wie C kiest, verwart hem met een firewall. Wie D kiest, verwart hem met versleuteling (N2.2).
 - Bij minder dan 80% goed zet ik de drie woorden voorkomen, buiten houden en herstellen op het bord, elk met een voorbeeld uit E2.3.
+- Tweede vraag, mondeling, uit N1.5: "Een risico is kans maal gevolg. Welke twee dingen vermenigvuldig je?" Kans en gevolg. Dat heb ik straks nodig bij minste rechten (slide 11), waar het gevolg kleiner wordt. Wie het niet weet, zit nog niet op het niveau van de rest van de les: ik schrijf kans maal gevolg op het bord.
 - Overgang: "Een back-up herstelt. Maar herstelt hij ook echt?"
 
 ## Uitleg in kleine stappen
@@ -69,11 +72,15 @@ Elke stap brengt één nieuw idee. Tussen de stappen doet de leerling iets.
 | 2 | 9 | Dataverlies (sinds de laatste back-up) en hersteltijd (hoe lang stil); een herstelproef | RPO en RTO als vakwoorden (alleen genoemd) |
 | 3 | 11 | Minste rechten verkleint het gevolg; beleid legt het vast met wie, wat en wanneer | Normen en certificering |
 
+**Verbinding:** op slide 11 (klik 3) zeg ik dat minste rechten het gevolg kleiner maakt en de kans niet. Dat is de keuze "verkleinen" uit N1.5 (van vorige les naar deze les), en op slide 13 gebruik ik de dataverlies-som van slide 9 voor de schade in euro (van weergave naar weergave: tijdlijn en bedrag).
+
 **Ontdekken (slide 3 tot en met 5, 8 minuten).**
 
 1. Slide 3, 2 minuten: Studio Lente is een verzonnen fotostudio van één fotograaf. Ik leg uit dat er straks vier opzetten en vijf rampen komen en dat de klas bij elke ramp de nummers van de opzetten opschrijft die de foto's behouden. Geen aanval wordt uitgevoerd: het zijn verzonnen rampen op papier. Ik zeg erbij: "De foto's zijn het activum. Elke ramp is een bedreiging (N1.1)."
 2. Slide 4, 5 minuten: `BackupRamp`. Klik 0: de vier opzetten lezen (alleen laptop; vrijdagkopie in de tas, schijf aangesloten; cloudmap die alles bijwerkt; schijf thuis plus schijf bij familie). Klik 1 tot en met 5: per ramp eerst bordjes, dan het antwoord. Eindstand: 0, 2, 3 en 5 van 5.
 3. Slide 5, 1 minuut: "Kopieën, andere plek, en één die niet meeverandert." Een leerling zegt het in eigen woorden.
+
+Bij de voorspelling per ramp let de klas op twee dingen: ligt de kopie op een andere plek, en verandert de kopie mee? Na elke ramp verklaart een leerling, gekozen met een naamstokje, waarom een opzet het wel of niet overleeft.
 
 Vragen die helpen: "Wat heeft opzet 4 wat opzet 3 niet heeft?" "Wat gebeurt er met de cloudmap als je een bestand wist?"
 
@@ -90,11 +97,11 @@ Vragen die helpen: "Wat heeft opzet 4 wat opzet 3 niet heeft?" "Wat gebeurt er m
 
 Afsluitende zin: "Wat mag ik kwijt, hoe lang mag het stil, wat kost het, wat is de grens. Die vier vragen gebruiken jullie zo zelf." (De 50 euro per maand is een verzonnen bedrag.)
 
-**Slide 9, 4 minuten (dataverlies).** Per klik: back-up om 02:00; storing om 16:00; het dataverlies is 14 uur; het herstel duurt 4 uur; een back-up elk uur geeft hoogstens 1 uur verlies. Ik zeg daarna: "Een back-up die je nooit hebt teruggezet, is een hoop. Dat noemen we een herstelproef."
+**Slide 9, 4 minuten (dataverlies).** Per klik: back-up om 02:00; storing om 16:00; het dataverlies is 14 uur; het herstel duurt 4 uur; een back-up elk uur geeft hoogstens 1 uur verlies. Eerst voorspelt de klas hoeveel uur werk er weg is (slide 9, klik 1); ze let op het begin en het eind van de tijdlijn en een leerling verklaart de uitkomst. Ik zeg daarna: "Een back-up die je nooit hebt teruggezet, is een hoop. Dat noemen we een herstelproef."
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Na een vraag wacht ik minstens drie seconden en bij een mondelinge vraag kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna werkt de klas zelfstandig.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -122,19 +129,28 @@ Wat de foute antwoorden betekenen:
 
 **Slide 16, 10 minuten.** Alleen starten als controle 4 en 5 goed gingen. Anders eerst een voorbeeld samen en het zelfstandig werken inkorten tot opdracht 2 en 3a. Geen computer in de les.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten (havo / vwo) |
-| --- | --- | --- | --- | --- |
-| 2a en 2b | Drie opzetten beoordelen op vier rampen | in de les | in de les | 3 / 3 |
-| 2c | Opzet X verbeteren | huiswerk | huiswerk | 1 |
-| 2d | De vier regels op opzet Z, welke mist | niet | in de les | 2 |
-| 3a en 3b | Dataverlies en omzet uitrekenen | in de les | in de les | 3 / 2 |
-| 3c | Twee schema's vergelijken met verwachte schade (N1.5) | niet | begin in de les, rest thuis | 2 in de les, 3 thuis |
-| 4a en 4b | Een rechtentabel maken, wat ziet de aanvaller | in de les | huiswerk | 3 |
-| 4c | Een beleidsregel schrijven | huiswerk | huiswerk | 2 |
-| 5 | Python: dataverlies met `%` | huiswerk | huiswerk | 15 |
-| 6 | Kiezen binnen een budget (extra) | extra | extra | 8 |
+De instructie telt mee in de tien minuten en staat ook op de slide:
 
-De eerste minuut gaat op aan opstarten (werkblad pakken, rekenmachine erbij). Havo: 1 + 3 (2a en 2b) + 3 (3a en 3b) + 3 (4a en 4b) = 10. Vwo: 1 + 3 (2a en 2b) + 2 (2d) + 2 (3a en 3b) + 2 (begin van 3c) = 10. Ik schrijf op het bord welke opdrachten bij welke route horen.
+- Wat: havo opdracht 2, 3, 4a en 4b; vwo opdracht 2, 2d, 3 en 3c. Opdracht 2c, 4c en 5 zijn huiswerk.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: tien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat huiswerk is, doe je thuis.
+- Klaar: opdracht 6.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten (havo / vwo) |
+| --- | --- | --- | --- | --- | --- |
+| 2a en 2b | vastzetting | Drie opzetten beoordelen op vier rampen | in de les | in de les | 3 / 3 |
+| 2c | verdieping | Opzet X verbeteren | huiswerk | huiswerk | 1 |
+| 2d | verdieping | De vier regels op opzet Z, welke mist | niet | in de les | 2 |
+| 3a en 3b | vastzetting | Dataverlies en omzet uitrekenen | in de les | in de les | 3 / 2 |
+| 3c | verdieping | Twee schema's vergelijken met verwachte schade (N1.5) | niet | begin in de les, rest thuis | 2 in de les, 3 thuis |
+| 4a en 4b | synthese | Een rechtentabel maken, wat ziet de aanvaller | in de les | huiswerk | 3 |
+| 4c | synthese | Een beleidsregel schrijven | huiswerk | huiswerk | 2 |
+| 5 | vastzetting | Python: dataverlies met `%` | huiswerk | huiswerk | 15 |
+| 6 | synthese | Kiezen binnen een budget (extra) | extra | extra | 8 |
+
+De eerste minuut gaat op aan opstarten (werkblad pakken, rekenmachine erbij). Havo: 1 + 3 (2a en 2b) + 3 (3a en 3b) + 3 (4a en 4b) = 10. Vwo: 1 + 3 (2a en 2b) + 2 (2d) + 2 (3a en 3b) + 2 (begin van 3c) = 10. Ik schrijf op het bord welke opdrachten bij welke route horen. Wie bij controle 4 of 5 onder de balk bleef, werkt de eerste minuten met mij aan opdracht 2a en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 en 3 vraag ik "Hoe controleer je dat?", bij opdracht 4 "Wat is je volgende stap?".
 
 **Huiswerk:** havo: opdracht 5 (computer, ongeveer 15 minuten, inclusief opstarten), 2c (1 minuut) en 4c (2 minuten): ongeveer 18 minuten. Vwo: opdracht 5 met 5c (ongeveer 20 minuten), 2c, 4a en 4b, 4c en de rest van 3c (samen ongeveer 9 minuten): ongeveer 29 minuten. Opdracht 6 is extra. Wie weinig tijd heeft, laat 5c en 4c vallen.
 
@@ -143,32 +159,39 @@ De eerste minuut gaat op aan opstarten (werkblad pakken, rekenmachine erbij). Ha
 **Slide 17, 4 minuten, plus 1 minuut voor de vooruitblik en het inleveren (slide 18).** Vier vragen op een briefje, naam erop, inleveren bij de deur:
 
 1. Waarom is synchroniseren geen back-up? (doel 1)
-2. Back-up om 22:00, storing om 03:00: wat is het dataverlies? Het herstel duurt 3 uur en elk uur stil kost 100 euro: wat kost het stilliggen? (doel 2; 5 uur en 300 euro)
+2. Back-up om 22:00, storing om 03:00: wat is het dataverlies? Het herstel duurt 3 uur en elk uur stil kost 100 euro: wat kost het stilliggen? (doel 2; 5 uur en 300 euro; veelgemaakt: 500 euro, want dataverlies en hersteltijd zijn gemengd)
 3. Noem een organisatorische maatregel en wat hij doet wat techniek niet doet. (doel 3)
 4. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 2. Bij veel foute antwoorden begin ik N2.5 met één voorbeeld op het bord.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … % ("de cloud staat elders" of "de cloud is veilig"). Vraag 2: 5 uur en 300 euro … %, 500 euro … %, anders … %. Vraag 3: goed … %, techniek genoemd in plaats van organisatie … %. Is bij een vraag minder dan 80% goed, dan begin ik N2.5 met één voorbeeld op het bord van wat bij die vraag misging.
 
 Slide 18 is de vooruitblik: N2.5 is de eindopdracht, die ik zelf heb gebouwd. Daarin kiest de leerling technische en organisatorische maatregelen voor een toepassing. De vier vragen van slide 13 komen daar terug in de kolom "afweging".
 
 ## Differentiatie havo/vwo
 
-- **Havo:** opzetten beoordelen (opdracht 2a en 2b, 2c thuis), dataverlies en omzet uitrekenen (3a, 3b), een rechtentabel maken (4a, 4b), met de hulpkaart van vier vragen.
+- **Havo:** opzetten beoordelen (opdracht 2a en 2b, 2c thuis), dataverlies en omzet uitrekenen (3a, 3b), een rechtentabel maken (4a, 4b), met de vier vragen bij een back-upschema.
 - **Vwo:** daarnaast de vier regels op een opzet toepassen en zien wat mist (2d), twee schema's vergelijken met de verwachte schade per jaar uit N1.5 (3c), een beleidsregel schrijven (4c, thuis), en het model met `%` en een interval in Python (5c, thuis). Rechten (4a, 4b) doet het vwo thuis; doel 3 is voor beide routes al gecontroleerd bij controle 4 en 5.
 - **Sneller klaar (beide):** opdracht 6, kiezen binnen een budget, met restrisico.
-- **Meer steun nodig:** opdracht 1 samen met mij; de hulpkaart; opdracht 3a met de klok op een tekening.
+- **Meer steun nodig:** opdracht 1 samen met mij; de hulpkaart; de vier vragen bij een back-upschema (slide 13); opdracht 3a met de klok op een tekening.
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een cloudmap is een back-up | Moment 2, antwoord A of B | Slide 4, opzet 3: wissen en ransomware gaan mee |
-| Een back-up op dezelfde plek is genoeg | Opzet 2 wordt gekozen | Slide 4, klik 1 en 5: dezelfde tas, hetzelfde kantoor |
-| Een back-up werkt, want hij is gemaakt | "We hebben een back-up" | De herstelproef: pas terugzetten laat zien of het werkt |
-| Een back-up voorkomt de bedreiging | Moment 1, antwoord A | Hij herstelt; voorkomen doen updates en minste rechten |
-| Beleid is een document in een la | "We hebben een beleid" | Een regel zegt wie, wat en wanneer; en je controleert en oefent hem |
-| Minste rechten is wantrouwen | "Dan vertrouw je ze niet" | Het verkleint het gevolg als een account wordt gehackt; het gaat om het account, niet om de persoon |
-| Losgeld betalen lost het op | Opdracht 1a, keuze B | Geen garantie, het geld gaat naar de aanvaller, de aanvaller komt vaak terug |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Back-up | back-up | Een kopie waarmee je na de schade herstelt, en die niet meeverandert | Een schijf die offline bij familie ligt | Een cloudmap die alles bijwerkt (synchroniseren) |
+| Dataverlies | dataverlies | Het werk sinds de laatste back-up dat je kwijt bent | Back-up 02:00, storing 16:00: 14 uur | De tijd dat het systeem stil ligt |
+| Hersteltijd | hersteltijd | Hoe lang het stil ligt tot alles terug is | Terugzetten kost 4 uur | De uren werk die je kwijt bent |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een cloudmap is een back-up | Moment 2, antwoord A of B | Eerst laten voorspellen wat er met opzet 3 gebeurt (slide 4) | Slide 4, opzet 3: wissen en ransomware gaan mee | Hypothese |
+| Een back-up op dezelfde plek is genoeg | Opzet 2 wordt gekozen | Per ramp vragen waar de kopie ligt (slide 4) | Slide 4, klik 1 en 5: dezelfde tas, hetzelfde kantoor | Hypothese |
+| Een back-up werkt, want hij is gemaakt | "We hebben een back-up" | Bij slide 14 vragen waarom stap D terugzetten is en niet alleen kopiëren | De herstelproef: pas terugzetten laat zien of het werkt | Hypothese |
+| Een back-up voorkomt de bedreiging | Moment 1, antwoord A | De drie woorden voorkomen, buiten houden en herstellen naast elkaar zetten | Hij herstelt; voorkomen doen updates en minste rechten | Hypothese |
+| Beleid is een document in een la | "We hebben een beleid" | Bij elke regel vragen: wie, wat en wanneer | Een regel zegt wie, wat en wanneer; en je controleert en oefent hem | Hypothese |
+| Minste rechten is wantrouwen | "Dan vertrouw je ze niet" | Op slide 11 over het account praten, niet over de persoon | Het verkleint het gevolg als een account wordt gehackt; het gaat om het account, niet om de persoon | Hypothese |
+| Losgeld betalen lost het op | Opdracht 1a, keuze B | Bij de volgorde (slide 14) eerst vragen wat B garandeert | Geen garantie, het geld gaat naar de aanvaller, de aanvaller komt vaak terug | Hypothese |
+| Dataverlies en hersteltijd zijn hetzelfde | Exit-ticket vraag 2: 500 euro | Op slide 9 klik 2 en klik 3 apart noemen: eerst het dataverlies, dan de hersteltijd | Dataverlies is wat je kwijt bent, hersteltijd hoe lang het stil ligt | Hypothese |
 
 ## Materiaal
 
@@ -176,6 +199,7 @@ Slide 18 is de vooruitblik: N2.5 is de eindopdracht, die ik zelf heb gebouwd. Da
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachine.
 - Opdracht 5 vraagt een computer met Python (mag thuis); in de les is geen computer nodig. Thonny is een voorbeeld; elke Python-omgeving werkt.
+- Doel van de onderdelen: slide 4 (`BackupRamp`) dient doel 1, slide 9 (`Tijdlijn`) doel 2 en slide 11 (`Rechten`) doel 3. Het verzonnen bedrijf Webwinkel Bloem (slide 13) dient doel 2.
 - Slide 4, 9 en 11 zijn kliksgestuurd (`BackupRamp`, `Tijdlijn`, `Rechten`) en dus terug te klikken; het beeld hangt alleen aan het kliknummer.
 - Alle organisaties, namen en bedragen zijn verzonnen; de uitkomsten zijn nagerekend met Python 3. Er zijn geen echte gegevens gebruikt. De rampen op slide 4 en 14 zijn denkoefeningen op papier; niets wordt aangevallen of uitgeprobeerd.
 - De 3-2-1-regel is een bekende vuistregel (nakijken: herkomst en actuele varianten, zoals een extra kopie die offline of onveranderbaar is). Dat sommige clouddiensten een prullenbak of versies bewaren, verschilt per dienst (nakijken per dienst).

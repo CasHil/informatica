@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Dit heb je nodig
 
 Lees dit na het kaartspel.
@@ -39,7 +41,7 @@ Welke lus kies je?
 
 Per ronde één regel. Schrijf op wat er aan het eind van de ronde in de vakjes zit.
 
-**a.** Deze doen we samen.
+**a.** (traceren) Deze doen we samen.
 
 ```python
 cijfers = [6, 9, 3]
@@ -58,7 +60,7 @@ print(totaal / len(cijfers))
 
 Uitvoer: ..............
 
-**b.** In tweetallen.
+**b.** (traceren) In tweetallen.
 
 ```python
 temperaturen = [18, 22, 25, 19]
@@ -79,7 +81,7 @@ print(warm)
 
 Uitvoer: ..............
 
-**c.** Alleen. Vijf leerlingen liepen een rondje. Dit zijn hun tijden in seconden.
+**c.** (traceren) Alleen. Vijf leerlingen liepen een rondje. Dit zijn hun tijden in seconden.
 
 ```python
 tijden = [14, 12, 15, 9, 11]
@@ -105,7 +107,7 @@ Uitvoer: ..............
 
 Op papier, zonder computer. Schrijf op wat er op het scherm komt.
 
-**a.**
+**a.** (traceren)
 
 ```python
 namen = ["Sam", "Noor"]
@@ -113,7 +115,7 @@ for naam in namen:
     print("Hoi", naam)
 ```
 
-**b.** Let op waar de `print` staat.
+**b.** (traceren) Let op waar de `print` staat.
 
 ```python
 bedragen = [5, 10, 15]
@@ -123,7 +125,7 @@ for bedrag in bedragen:
     print(totaal)
 ```
 
-**c.**
+**c.** (traceren)
 
 ```python
 getallen = [4, 7, 10, 3]
@@ -134,7 +136,7 @@ for getal in getallen:
 print(even)
 ```
 
-**d.** Dit programma moet de hoogste temperatuur van drie winterdagen printen.
+**d.** (traceren en uitleggen) Dit programma moet de hoogste temperatuur van drie winterdagen printen.
 
 ```python
 graden = [-5, -2, -8]
@@ -155,11 +157,11 @@ Op de computer. Begin met deze lijst:
 temperaturen = [17, 21, 19, 24, 26, 22, 18]
 ```
 
-**a.** Laat het programma de gemiddelde temperatuur printen. Reken het antwoord eerst zelf uit, zodat je kunt controleren.
+**a.** (schrijven) Laat het programma de gemiddelde temperatuur printen. Reken het antwoord eerst zelf uit, zodat je kunt controleren.
 
-**b.** Laat het programma ook printen op hoeveel dagen het warmer was dan 20 graden.
+**b.** (schrijven) Laat het programma ook printen op hoeveel dagen het warmer was dan 20 graden.
 
-**c.** Laat het programma ook de hoogste temperatuur printen.
+**c.** (schrijven) Laat het programma ook de hoogste temperatuur printen.
 
 De uitvoer ziet er dan zo uit, met op de puntjes jouw antwoorden:
 
@@ -171,7 +173,7 @@ Hoogste: ...
 
 ## Opdracht 4: de index erbij (havo en vwo)
 
-**a.** De winkel maakt alles 2 euro duurder. Schrijf een lus die de lijst zelf verandert, zodat `print(prijzen)` daarna `[12, 27, 10]` laat zien.
+**a.** (schrijven) De winkel maakt alles 2 euro duurder. Schrijf een lus die de lijst zelf verandert, zodat `print(prijzen)` daarna `[12, 27, 10]` laat zien.
 
 ```python
 prijzen = [10, 25, 8]
@@ -179,7 +181,7 @@ prijzen = [10, 25, 8]
 
 Probeer het eerst met `for prijs in prijzen:`. Wat print het programma dan, en waarom?
 
-**b.** Print de namen onder elkaar, met een nummer ervoor dat bij 1 begint.
+**b.** (schrijven) Print de namen onder elkaar, met een nummer ervoor dat bij 1 begint.
 
 ```python
 namen = ["Sam", "Noor", "Daan", "Yara"]
@@ -192,7 +194,7 @@ namen = ["Sam", "Noor", "Daan", "Yara"]
 4 Yara
 ```
 
-**c.** (vwo) Print de hoogste score en de index waar die staat. Je houdt nu niet het grootste element bij, maar de index ervan.
+**c.** (schrijven; vwo) Print de hoogste score en de index waar die staat. Je houdt nu niet het grootste element bij, maar de index ervan.
 
 ```python
 scores = [12, 30, 25, 41, 8]
@@ -204,11 +206,11 @@ Hoogste score: 41 op index 3
 
 ## Opdracht 5: lussen in functies (vwo, huiswerk)
 
-**a.** Schrijf een functie `gemiddelde(lijst)` die het gemiddelde van een lijst getallen teruggeeft. Test met `print(gemiddelde([6, 9, 3]))` en `print(gemiddelde([10, 20]))`.
+**a.** (schrijven) Schrijf een functie `gemiddelde(lijst)` die het gemiddelde van een lijst getallen teruggeeft. Test met `print(gemiddelde([6, 9, 3]))` en `print(gemiddelde([10, 20]))`.
 
-**b.** Schrijf een functie `grootste(lijst)` die het grootste element teruggeeft. Test met `[4, 9, 2, 12]`.
+**b.** (schrijven) Schrijf een functie `grootste(lijst)` die het grootste element teruggeeft. Test met `[4, 9, 2, 12]`.
 
-**c.** Deze functie heeft geen `return`.
+**c.** (traceren en uitleggen) Deze functie heeft geen `return`.
 
 ```python
 def verhoog_alles(lijst, erbij):
@@ -222,7 +224,7 @@ print(punten)
 
 Voorspel wat het programma print en voer het uit. Leg uit waarom `punten` verandert, terwijl de functie niets teruggeeft. Kijk terug naar opdracht 5 van D1.13.
 
-**d.** Schrijf een functie `verhoogd(lijst, erbij)` die de lijst die hij krijgt niet verandert. Hij bouwt met `append` een nieuwe lijst op en geeft die terug. Test:
+**d.** (schrijven) Schrijf een functie `verhoogd(lijst, erbij)` die de lijst die hij krijgt niet verandert. Hij bouwt met `append` een nieuwe lijst op en geeft die terug. Test:
 
 ```python
 oud = [5, 6, 7]
@@ -230,7 +232,7 @@ nieuw = verhoogd(oud, 2)
 print(oud, nieuw)
 ```
 
-**e.** Welke van de twee functies, die van c of die van d, past bij de vuistregel van D1.12 ("erin via de parameters, eruit via return")? Noem één nadeel van de andere.
+**e.** (uitleggen) Welke van de twee functies, die van c of die van d, past bij de vuistregel van D1.12 ("erin via de parameters, eruit via return")? Noem één nadeel van de andere.
 
 ## Opdracht 6: het rapport (havo en vwo, huiswerk)
 
@@ -240,18 +242,18 @@ cijfers = [6.5, 4.5, 7.0, 5.0, 8.5, 4.5]
 
 Een cijfer lager dan 5.5 is een onvoldoende. Schrijf een programma dat:
 
-**a.** elke onvoldoende print, op een eigen regel;
+**a.** (schrijven) elke onvoldoende print, op een eigen regel;
 
-**b.** daarna print hoeveel onvoldoendes er zijn;
+**b.** (schrijven) daarna print hoeveel onvoldoendes er zijn;
 
-**c.** daarna het gemiddelde van alle cijfers print.
+**c.** (schrijven) daarna het gemiddelde van alle cijfers print.
 
 Kan dat met één lus? Probeer het.
 
 ## Opdracht 7: extra
 
-**a.** Maak een lege lijst `worpen` en vul hem met honderd worpen van een dobbelsteen. Gebruik `append` en `random.randint(1, 6)`, met bovenaan `import random`.
+**a.** (schrijven) Maak een lege lijst `worpen` en vul hem met honderd worpen van een dobbelsteen. Gebruik `append` en `random.randint(1, 6)`, met bovenaan `import random`.
 
-**b.** Tel hoeveel zessen er in de lijst zitten.
+**b.** (schrijven) Tel hoeveel zessen er in de lijst zitten.
 
-**c.** Tel hoe vaak er twee zessen direct achter elkaar staan. Je hebt nu steeds twee elementen tegelijk nodig: `worpen[i]` en `worpen[i + 1]`. Tot welke index mag `i` lopen? Wat gebeurt er als je één te ver gaat?
+**c.** (schrijven en uitleggen) Tel hoe vaak er twee zessen direct achter elkaar staan. Je hebt nu steeds twee elementen tegelijk nodig: `worpen[i]` en `worpen[i + 1]`. Tot welke index mag `i` lopen? Wat gebeurt er als je één te ver gaat?

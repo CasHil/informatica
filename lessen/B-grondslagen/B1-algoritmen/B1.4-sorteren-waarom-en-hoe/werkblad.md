@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Het kaartjesspel
 
 Leg je acht kaartjes in deze volgorde op de plekken: 61, 18, 4, 37, 12, 29, 85, 50. Je mag alleen twee kaartjes van plek laten wisselen. Je buur turft elke wissel.
@@ -50,7 +52,7 @@ def sorteer(lijst):
         lijst[k] = hulp
 ```
 
-**a.** Spoor `plek_van_kleinste([30, 12, 25, 9, 14], 1)`. Wat geeft de functie terug?
+**a.** (traceren) Spoor `plek_van_kleinste([30, 12, 25, 9, 14], 1)`. Wat geeft de functie terug?
 
 | i | `lijst[i]` | `lijst[plek_kleinste]` | kleiner? | `plek_kleinste` |
 | --- | --- | --- | --- | --- |
@@ -59,13 +61,13 @@ def sorteer(lijst):
 | 3 | | | | |
 | 4 | | | | |
 
-**b.** Iemand verandert in regel 4 het teken `<` in `>`. Wat doet `sorteer` dan met de lijst `[4, 7, 1, 6, 3]`? Wat is de lijst na afloop?
+**b.** (traceren) Iemand verandert in regel 4 het teken `<` in `>`. Wat doet `sorteer` dan met de lijst `[4, 7, 1, 6, 3]`? Wat is de lijst na afloop?
 
-**c.** De lus in `sorteer` loopt tot `len(lijst) - 1`, niet tot `len(lijst)`. Waarom is dat genoeg? Gaat het mis als je `len(lijst)` schrijft?
+**c.** (uitleggen) De lus in `sorteer` loopt tot `len(lijst) - 1`, niet tot `len(lijst)`. Waarom is dat genoeg? Gaat het mis als je `len(lijst)` schrijft?
 
 ## Opdracht 4: typen en testen (vwo huiswerk, computer; havo extra)
 
-Typ beide functies over. Maak eerst de testtabel af, voer daarna de tests uit. Omdat `sorteer` niets teruggeeft, print je de lijst na de aanroep:
+(schrijven) Typ beide functies over. Maak eerst de testtabel af, voer daarna de tests uit. Omdat `sorteer` niets teruggeeft, print je de lijst na de aanroep:
 
 ```python
 getallen = [41, 16, 33, 8, 27, 12]
@@ -104,9 +106,9 @@ Zeg bij elke situatie of het loont om de lijst eerst te sorteren. Geef in één 
 
 ## Opdracht 7: extra
 
-**a.** Wat doet `sorteer` met `["Noor", "Daan", "Sam", "Yara"]`? Waarom werkt dat?
+**a.** (uitleggen) Wat doet `sorteer` met `["Noor", "Daan", "Sam", "Yara"]`? Waarom werkt dat?
 
-**b.** Pas de code aan zodat de lijst van groot naar klein komt te staan. Welke regel verander je?
+**b.** (schrijven) Pas de code aan zodat de lijst van groot naar klein komt te staan. Welke regel verander je?
 
 ---
 

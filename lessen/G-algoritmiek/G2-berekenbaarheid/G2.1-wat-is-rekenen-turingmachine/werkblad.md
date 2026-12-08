@@ -2,6 +2,8 @@
 
 Naam: ______________________  Klas: __________
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## De regelkaart
 
 `_` is een leeg vakje. `→` is een vakje naar rechts, `←` een vakje naar links. In `stop` is de machine klaar.
@@ -98,13 +100,13 @@ Gebruik de regelkaart. Schrijf stop of vast, na hoeveel stappen, en wat er op de
 
 Open `turing.py` (staat in de digitale leeromgeving). Het programma voert de machine van de les uit.
 
-**6a.** Draai het. Klopt de uitvoer met opdracht 0?
+**6a.** (traceren) Draai het. Klopt de uitvoer met opdracht 0?
 
-**6b.** Verander de band onderaan in `["1", "1", "+", "1", "1", "1"]`. Voorspel eerst wat er uit komt, draai dan.
+**6b.** (traceren) Verander de band onderaan in `["1", "1", "+", "1", "1", "1"]`. Voorspel eerst wat er uit komt, draai dan.
 
-**6c.** Verander de band in `["1", "1", "1"]`. Voorspel eerst. Welke melding krijg je?
+**6c.** (traceren) Verander de band in `["1", "1", "1"]`. Voorspel eerst. Welke melding krijg je?
 
-**6d.** Schrijf een tweede dictionary `omkeren` met regels voor een machine die elke 0 in een 1 verandert en elke 1 in een 0 en stopt bij het eerste lege vakje. Test hem op `["1", "0", "1", "1"]`.
+**6d.** (schrijven) Schrijf een tweede dictionary `omkeren` met regels voor een machine die elke 0 in een 1 verandert en elke 1 in een 0 en stopt bij het eerste lege vakje. Test hem op `["1", "0", "1", "1"]`.
 
 ## Exit-ticket (inleveren bij de deur)
 

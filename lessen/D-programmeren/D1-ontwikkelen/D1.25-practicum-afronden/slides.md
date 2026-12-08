@@ -33,6 +33,7 @@ Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is C: iets nieuws kan iets ouds breken, ook als het één regel is.
 Wie A kiest, levert iets in waarvan hij niet weet of het nog werkt. Wie B kiest, maakt de fout van vorige les: de nieuwe test goed, een oude niet meer. Wie D kiest: goed idee, maar kijken is geen test.
 Vervolgvraag: "Waar staan je tests?" Op het werkblad van D1.24, stap 4.
+Ophaalvraag uit een eerdere unit (S.2), mondeling: "In S.2 hoorde je: een computer doet wat er staat, niet wat je bedoelt. Wat betekent dat voor een programma waarvan alle tests goed zijn?" Het doet wat de tests vragen; wat je niet getest hebt, kan nog fout zijn. Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 Brug: "Vandaag lever je in. Hoe weet je dat je programma doet wat je beloofd hebt? Kijk mee met het mijne."
 -->
 
@@ -45,7 +46,7 @@ clicks: 3
 <Eindbalans />
 
 <!--
-ONTDEKKEN en VOORDOEN, hardop denken (0:03 tot 0:06). CONTROLE 1, zonder norm. Mijn uitleenlijst na les 3: vijf eisen, bij elke eis de test, alles goed.
+ONTDEKKEN en VOORDOEN, hardop denken (0:03 tot 0:06). CONTROLE 1, zonder norm. De klas voorspelt wat er moet staan en wat er volgens haar staat, en let op de volgorde afvinken, dan tellen; een leerling verklaart waarom alle tests goed waren. Mijn uitleenlijst na les 3: vijf eisen, bij elke eis de test, alles goed.
 "Voor ik inlever, gebruik ik hem één keer echt. Noor brengt de rekenmachine terug: a, 1. Dan vraag ik hoeveel Noor nog heeft: p, Noor. Schrijf op: wat moet er staan, en wat denk jij dat er staat?" Alleen, één minuut. Bordjes omhoog. Dan pas klikken.
 Klik 1: er staat 2. Het moet 1 zijn.
 Voor klik 2: "Alle tests waren goed. Hoe kan dit?" Klik 2: geen test deed afvinken en daarna tellen. Eis K3 is niet gehaald.
@@ -74,14 +75,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een eindbalans maken van je programma
-- Een demo geven van twee minuten
-- Terugkijken met een concreet moment
+- Opmaken: bij elke eis de test
+- Demonstreren: voor wie, proef, één functie
+- Terugkijken: noem een moment en wat verandert
 
 </Stagger>
 
 <!--
-DOELEN (0:07 tot 0:07.30).
+DOELEN (0:07 tot 0:07.30). Per doel zie je het werkwoord en hoe je het laat zien: dat zijn de criteria, en ik kom er bij het reflectieformulier op terug.
 Waarom dit ertoe doet: een programma is pas af als een ander kan zien wat het doet en erop kan vertrouwen. En de werkwijze van deze vier lessen gebruik je weer bij elk volgend programma.
 -->
 
@@ -117,15 +118,16 @@ Minder dan 80% goed: slide 3 terug, klik 3.
 
 # Rond af en lever in
 
-1. Maak je eindbalans
-2. Gebruik je programma één keer echt
-3. Herstel met alle tests, of meld
-4. Lever in en bereid je demo voor
+- Stap 1 tot 5; inleveren om 0:22
+- Tweetal; eerste twee minuten geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Oefen je demo met de klok
 
 <Timer :minuten="12" />
 
 <!--
 PRACTICUM, afronden (0:10 tot 0:22). Werkblad stap 1 tot en met 5. Geen nieuwe uitbreidingen.
+Ik zeg de zes punten: wat (stap 1 tot en met 5), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, ander tweetal, ik), het werk (om 0:22 ingeleverd; ik teken af en stel regelvragen) en klaar (de demo oefenen, niets meer veranderen).
 Ik teken mijlpaal 4 af bij wie dat nog moet, met een regelvraag aan elk van de twee. Ook wie op mijn lijst nog een regelvraag mist, bevraag ik nu.
 Een eindbalans met overal "goed" zonder test: "Laat me de test van deze eis zien."
 Een lege lijst met bekende gebreken: "Wat gebeurt er als ik hier een letter typ?"
@@ -164,6 +166,7 @@ clicks: 1
 CONTROLE 3 (0:25 tot 0:27). De vorige slide is uit beeld. Wisbordjes, tegelijk omhoog.
 Goed is D: de kijker moet eerst weten wat het programma doet.
 Wie A kiest, leest code voor aan iemand die nog niet weet waar het over gaat. Wie B of C kiest: dat komt later, bij onderdeel 3 en 4.
+Bij onderdeel 3 loop ik tel_spullen regel voor regel na en noem ik de waarden hardop. De klas noemt daarna de vier onderdelen.
 Vervolgvraag: "Wat typ je bij onderdeel 2?" Wat je hebt voorbereid: de proef van je werkblad.
 Minder dan 80% goed: de vier onderdelen nog een keer, een leerling zegt bij elk waarom.
 -->
@@ -197,7 +200,7 @@ Na ronde 1 lees ik één goede tip voor als voorbeeld: een tip zegt wat je zag e
 4. Wat doe je volgende keer anders?
 
 <!--
-TERUGKIJKEN, het EXIT-TICKET (0:42 tot 0:48). Het reflectieformulier op het werkblad. Alleen, in stilte. Ook in een tweetal schrijf je je eigen formulier.
+TERUGKIJKEN, het EXIT-TICKET (0:42 tot 0:48). Vraag 1 en 4 horen bij doel 1 en 3, vraag 2 bij doel 2, vraag 3 bij doel 3. Na de les noteer ik per vraag hoeveel formulieren op niveau zijn. Het reflectieformulier op het werkblad. Alleen, in stilte. Ook in een tweetal schrijf je je eigen formulier.
 1) Moet kloppen met je eindbalans.
 2) Wat gaat erin, wat komt eruit, wat doet hij. Werkte je alleen, kies dan de functie waar je het meest tevreden over bent.
 3) Wat deed jij, wat deed je partner.

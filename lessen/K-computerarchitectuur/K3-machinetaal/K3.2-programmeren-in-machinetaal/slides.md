@@ -34,6 +34,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit K3.1. Iedereen schrijft, op mijn teken t
 Goed: A. Opcode 4 is BEWAAR, operand 12 is een celnummer.
 Wie B kiest, kent de opcodes niet uit het hoofd: de kaart mag erbij. Wie C kiest, voegt een hekje toe dat er niet staat (BEWAAR kent geen hekje). Wie D kiest, leest 4 als TEL.
 Minder dan 80% goed: kaart erbij, twee omzettingen op het bord (303, 905).
+Mondeling, uit E1.3: "De teller staat op 3 en de instructie in cel 3 is TEL 10. Waar staat de teller daarna?" Op 4. Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
 Brugzin: "Vorige les las je instructies. Vandaag schrijf je er een programma mee. Eerst een raadsel."
 -->
 
@@ -57,7 +58,7 @@ Ik zeg niets over een derde cel. Ik loop rond en kijk welke programma's ik zie. 
 <Speeltuin programma="LAAD 11&#10;BEWAAR 10&#10;LAAD 10&#10;BEWAAR 11&#10;STOP" data="10=7, 11=2" />
 
 <!--
-ONTDEKKEN (0:07 tot 0:11). Bedien deze slide in het venster dat de klas ziet. Ik typ het programma van een tweetal (meestal het hierboven). Eerst voorspelt de klas: wat staat er in cel 10 en 11 na afloop? Dan Draai.
+ONTDEKKEN (0:07 tot 0:11). Bedien deze slide in het venster dat de klas ziet. Ik typ het programma van een tweetal (meestal het hierboven). Eerst voorspelt de klas: wat staat er in cel 10 en 11 na afloop? De klas let op cel 10 en 11 en op de instructie die de 7 kwijtmaakt. Dan Draai.
 Uitkomst: 2 en 2. De 7 is weg. Vraag: "Waar ging de 7 heen? Welke instructie maakte hem kwijt?" (BEWAAR 10 in stap 2: A bevatte de 2, de 7 stond alleen in cel 10 en werd overschreven).
 Laat een leerling de fout in eigen woorden zeggen. Daarna pas de volgende slide. Wie het al goed had (met een derde cel), laat ik zeggen waarom hij die erbij nam.
 -->
@@ -70,7 +71,7 @@ build: words
 # A houdt maar <Marker>één</Marker> getal vast
 
 <!--
-ONTDEKKEN (0:11). De ontdekking in één zin: de machine heeft één rekenvakje. Wat je nog nodig hebt, moet je eerst veiligstellen in een cel. Die cel heet in dit vak een tijdelijke cel (tussenopslag).
+ONTDEKKEN (0:11). De ontdekking in één zin: de machine heeft één rekenvakje. Wat je nog nodig hebt, moet je eerst veiligstellen in een cel. Die cel heet in dit vak een tijdelijke cel.
 -->
 
 ---
@@ -81,15 +82,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Eerst een geheugenplan, dan de instructies
-- Een tijdelijke cel gebruiken
-- Een fout in een programma vinden
+- Schrijven: eerst plan, dan instructies
+- Gebruiken: tijdelijke cel om te wisselen
+- Opsporen: de fout in een programma
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). Waarom dit ertoe doet: een programma in machinetaal kan geen variabelen met namen. Je moet zelf bijhouden wat waar staat. Wie dat plan niet maakt, overschrijft zijn eigen gegevens, zoals net.
-Doel 1 controleer ik bij CONTROLE 2 en 4, doel 2 bij CONTROLE 1, doel 3 bij CONTROLE 3. Alle drie komen terug in het exit-ticket.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria. Doel 1 controleer ik bij CONTROLE 2 en 4, doel 2 bij CONTROLE 1, doel 3 bij CONTROLE 3. Alle drie komen terug in het exit-ticket.
 -->
 
 ---
@@ -101,7 +102,7 @@ clicks: 7
 <Machine :programma="['LAAD 10', 'BEWAAR 12', 'LAAD 11', 'BEWAAR 10', 'LAAD 12', 'BEWAAR 11', 'STOP']" :data="{ 10: 7, 11: 2 }" />
 
 <!--
-UITLEG stap 1 (0:12 tot 0:17). Eén nieuw idee: de tijdelijke cel. Voor de eerste klik vraag ik: "Wat moet je eerst veiligstellen?" (de 7).
+UITLEG stap 1 (0:12 tot 0:17). Eén nieuw idee: de tijdelijke cel. Voor de eerste klik vraag ik: "Wat moet je eerst veiligstellen?" (de 7). Ik loop het programma regel voor regel na en noem de waarden van A en de cellen hardop.
 Klik 1: "Laad cel 10: A is 7." Klik 2: "Bewaar de 7 in cel 12. Cel 12 is mijn tijdelijke cel. Nu staat de 7 op twee plekken, dus ik mag cel 10 straks overschrijven."
 Klik 3: "Laad cel 11: A is 2." Klik 4: "Bewaar in cel 10: cel 10 is nu 2. De oude 7 is niet verloren, die staat in cel 12."
 Klik 5: "Laad cel 12: A is weer 7." Klik 6: "Bewaar in cel 11: cel 11 is 7." Klik 7: "STOP."
@@ -215,7 +216,8 @@ clicks: 5
 <!--
 UITLEG stap 3 (0:25 tot 0:27). Eén nieuw idee: een fout vind je door uit te voeren wat er staat, niet wat je bedoelde. Eerst een leerling die de fout wil zeggen, daarna klikken.
 Klik 1: "LAAD 5: cel 5 is leeg, dat is 0. A is 0." Klik 2: "TEL 3: cel 3 bevat 910, want daar staat TOON 10. A wordt 910." Klik 3: "Bewaar in cel 10." Klik 4: "Toon: 910." Klik 5: "Stop."
-Zeg: "Een getal dat er raar uitziet, 910, is een aanwijzing: kijk of het een instructie is. Het celnummer is niet het getal: LAAD 5 is niet LAAD #5. Hetzelfde als 206 en 706 vorige les."
+De klas let op de waarde van A bij elke klik; een leerling verklaart waarom A na TEL 3 910 is.
+Zeg: "Een getal dat er raar uitziet, 910, is een aanwijzing: kijk of het een instructie is. Het celnummer is niet het getal: LAAD 5 is niet LAAD #5. Hetzelfde als 206 en 706 vorige les." Dat is de verbinding met K3.1.
 Aanpak bij een fout: voer het programma uit met de hand, schrijf per instructie A op, en kijk waar A voor het eerst iets anders is dan je verwachtte.
 -->
 
@@ -257,15 +259,23 @@ Een fout van een tweetal uitvoeren is leerzamer dan altijd het goede voorbeeld: 
 
 # Nu jij: werk alleen verder
 
-- Havo: opdracht 3, 4 en 5a, 5b
-- Vwo: opdracht 3, 5 en 7
-- Huiswerk: opdracht 6
+- Havo: 3, 4, 5a, 5b
+- Vwo: 3, 5, 7
+- Alleen. Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Havo opdracht 7. Huiswerk: 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:33 tot 0:45). Alleen starten als controle 3 en 4 goed gingen. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Richttijd: havo opdracht 3 (5 minuten), 4 (3 minuten), 5a en 5b (4 minuten). Vwo: opdracht 3 (3 minuten), 5 (4 minuten), 7 (5 minuten). Alles op papier, geen computer in de les.
+De instructie telt mee in de twaalf minuten. De eerste twee minuten werkt iedereen zonder hulp. Ik kijk tijdens het rondlopen mee. Wie klaar is: havo opdracht 7, vwo begint alvast aan opdracht 4. Wie bij een controle onder de balk zat, werkt eerst met mij aan opdracht 3 met het plan ingevuld. Feedbackvragen op aanpakniveau: "Wat is je volgende stap?" en "Hoe controleer je dat?"
 Opdracht 6 is huiswerk: machine.py draaien (15 minuten met opstarten). Havo: wat niet af is erbij.
 -->
 
@@ -281,7 +291,7 @@ Opdracht 6 is huiswerk: machine.py draaien (15 minuten met opstarten). Havo: wat
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1. een tijdelijke cel (bijvoorbeeld 12): LAAD 10, BEWAAR 12, LAAD 11, BEWAAR 10, LAAD 12, BEWAAR 11 (doel 2). 2. LAAD 10, TEL 10, TEL 10, TEL #5, BEWAAR 11, STOP (doel 1). 3. De hekjes ontbreken: LAAD #5 en TEL #4. Nu laadt hij cel 5 (leeg, 0) en telt cel 4 erbij (STOP, 0): het scherm toont 0 in plaats van 9 (doel 3).
-Ik sorteer de briefjes op vraag 3 en vraag 1. Wie bij 1 geen derde cel gebruikt, krijgt het briefje terug met de vraag "waar staat je 7 na regel 2?" en voert het wisselprogramma opnieuw met de hand uit.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 1, dan zet ik aan het begin van K4.1 het wisselprogramma op het bord en zegt de klas bij elke instructie waar de 7 staat. Wie bij 1 geen derde cel gebruikt, krijgt het briefje terug met de vraag "waar staat je 7 na regel 2?".
 -->
 
 ---

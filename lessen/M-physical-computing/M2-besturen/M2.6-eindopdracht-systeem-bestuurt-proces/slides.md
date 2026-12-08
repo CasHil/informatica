@@ -33,6 +33,7 @@ Iedereen schrijft een letter op het wisbordje, op mijn teken tegelijk omhoog. Da
 Goed is C: een waarde die niet kan bestaan (0 graden, de kabel zit los).
 Wie A kiest, noemt een verstoring van buiten: dat is gewoon een andere dag, geen storing. Wie B kiest, noemt een andere invoer die toegestaan is. Wie D kiest, noemt een instelling.
 Vraag door: "Wat doet jullie besturing in dat geval?" Jullie weten het: de toestand fout.
+Tweede vraag mondeling, uit D1.23: "Een programma werkte net nog en nu niet meer. Waar zoek je de fout?" In wat nieuw is sinds het voor het laatst werkte. Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 Brug: "Vandaag draait jullie besturing een andere dag en een storing. Eerst: wat gebeurt er met een besturing die op de oefendag goed was?"
 -->
 
@@ -50,7 +51,8 @@ Klik 0: een slagboom-besturing met sleep(2000). Dag 1 is de oefenronde met drie 
 Klik 1: dag 1: 3,0 s, 2,0 s en 2,5 s: alles binnen de deadline.
 Klik 2: dag 2: de laatste auto wacht 3,9 s. Dezelfde besturing, een andere dag, en de eis valt. Vraag: "Waarom ging het op dag 1 goed?" De auto's kwamen toevallig niet vlak na een blik.
 Klik 3: met sleep(1500) halen beide dagen de deadline. Vraag: "Welke som uit M2.3 vertelt dat dit niet toevallig is?" 3500 min 2000.
-Een leerling zegt in eigen woorden wat er anders is aan een besturing die op elke dag werkt. Ik zeg nog niet "robuust".
+Zeg waarop de klas let: de wachttijd van de laatste auto. Een leerling verklaart waarom dag 1 wel goed ging. Een leerling zegt in eigen woorden wat er anders is aan een besturing die op elke dag werkt. Ik zeg nog niet "robuust".
+Verbinding: de som uit M2.3 is dezelfde som die ik op slide 10 gebruik om RONDE te verbeteren.
 De getallen komen uit dezelfde stappen als de Python-simulatie (scenario 0 en 1 van de slagboom).
 -->
 
@@ -72,14 +74,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Testen op een andere dag en een storing
-- Een fout verbeteren en eerlijk melden
-- Je systeem laten zien met een proef
+- Testen: scenario 0, 1 en 2 draaien
+- Verbeteren: één verandering, eerlijk opschrijven
+- Laten zien: voorspellen, draaien, vergelijken
 
 </Stagger>
 
 <!--
 DOELEN (0:09 tot 0:10). De doelen komen na de ontdekking.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria voor de controlemomenten en het exit-ticket.
 Waarom dit ertoe doet: een besturing die op één dag werkt, zegt weinig. Een bedrijf levert een systeem pas op als het ook op de moeilijke dag werkt en als het gebrek in de balans eerlijk staat. En wie uitlegt wat zijn systeem doet met een voorspelling, laat zien dat hij het begrijpt.
 -->
 
@@ -153,7 +156,7 @@ clicks: 2
 ]" />
 
 <!--
-VOORDOEN, hardop denken (0:14 tot 0:17). Hetzelfde gebeurt bij elk proces; ik doe het voor met de slagboom van slide 3.
+VOORDOEN, hardop denken (0:14 tot 0:17). Hetzelfde gebeurt bij elk proces; ik doe het voor met de slagboom van slide 3. Ik lees de code regel voor regel en noem de waarden hardop. Haakt iemand af, dan laat ik een leerling het getal uit de toets aanwijzen. Voor klik 1 voorspelt de klas of S2 beter wordt; ze let op het getal bij S2 en een leerling verklaart waarom één verandering genoeg was.
 Stand 0: "De toets zegt dat S2 faalt: 3900 ms, hoogstens 3500. Welke eis valt? S2. Wat bepaalt de wachttijd? De ronde en de boom. De boom kan ik niet veranderen. Het zoekgebied is dus RONDE."
 Voor klik 1: "Wat zegt de som van M2.3? Deadline min actuator: 3500 min 2000 is 1500. Ik verander één ding: RONDE wordt 1500." Klik: alles goed, S2 is 2400.
 Klik 2: "Ik schrijf dit op in de eindbalans: wat viel, wat ik veranderde, wat de toets daarna zei. Dat is geen schande: het hoort bij de balans."
@@ -191,15 +194,17 @@ Wie B kiest, laat het weg: dan is de balans niet eerlijk. Wie C kiest, is vaag: 
 
 # Nu jij: toets, verbeter en bereid je demo voor
 
-- Stap 1: toets draaien (alle scenario's)
-- Stap 2: één fout verbeteren
-- Stap 3: eindbalans invullen
-- Stap 4: de proef voor de demo
+- Wat: stap 1 tot en met 4
+- Hoe: tweetal, eerste twee minuten zonder hulp
+- Vast? Hulpkaart, buurtweetal, dan ik
+- Klaar? Logboek, daarna tweede proef
 
 <Timer :minuten="17" />
 
 <!--
 PRACTICUM (0:19 tot 0:36). Alleen starten als controle 1 tot en met 3 goed gingen.
+Ik zeg de zes punten: wat (stap 1 tot en met 4), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buurtweetal, ik), het werk (ik teken mijlpaal 5 af, de rest is huiswerk) en klaar (het logboek, daarna een tweede proef).
+Ik vraag naar de aanpak: "Hoe weet je dat deze verandering de fout verhielp?" en "Hoe controleer je dat dit getal klopt?".
 Ik loop langs. Eerst de tweetallen die mijlpaal 4 nog moeten afronden: regelvraag aan elke leerling. Dan mijlpaal 5 per tweetal: de toets is gedaan, één fout is verbeterd, de eindbalans is ingevuld.
 Tijdbewaking: 0:25 elk tweetal heeft de toets gedraaid; 0:31 de eindbalans is bezig; 0:34 "Bedenk je proef en zeg de voorspelling hardop aan je partner."
 -->
@@ -233,6 +238,7 @@ Een goede top: "Jullie proef liet meteen zien dat de boom bij dicht op elkaar vo
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, alleen, naam erop, ook als je in een tweetal werkt. Inleveren bij de deur.
 Antwoorden. 1: één verandering met de eis die viel en het getal erna (doel 2). 2: omdat de omstandigheden op een andere dag anders kunnen zijn: de eis kan dan toch vallen (doel 1). 3: een voorspelling met wat de toets zei (doel 3).
+Na de les noteer ik per vraag het percentage goed en fout. Er is geen volgende les; ik gebruik het bij het beoordelen van het dossier.
 Wat nog moet: het dossier (de werkbladen M2.4 tot en met M2.6 en het programma) en het reflectieformulier. Het formulier is ongeveer 15 minuten huiswerk. De deadline zeg ik hardop en schrijf ik op het bord.
 -->
 

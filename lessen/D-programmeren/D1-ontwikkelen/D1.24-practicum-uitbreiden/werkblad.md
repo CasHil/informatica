@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............  Partner: ............................................
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Leg je werkbladen van D1.22 en D1.23 ernaast. Nog geen mijlpaal 3? Maak eerst de kern af en laat hem aftekenen.
 
 ## Dit heb je nodig

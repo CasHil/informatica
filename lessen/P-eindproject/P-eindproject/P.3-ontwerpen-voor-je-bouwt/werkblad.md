@@ -6,6 +6,8 @@ Groepsleden: ...................................................................
 
 Neem je eisenlijst van P.2 mee. Dit werkblad is mijlpaal 3: het ontwerp. De bladen 5 tot en met 9 maak je met je groep; elk groepslid kiest een eigen blad.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Eerst oefenen (5 minuten)
 
 **De kaart van `genoeg_spelers`.** Het programma van Noor vergelijkt het aantal spelers dat komt met het minimum van 8. Vul de kaart in met het soort en een voorbeeld.

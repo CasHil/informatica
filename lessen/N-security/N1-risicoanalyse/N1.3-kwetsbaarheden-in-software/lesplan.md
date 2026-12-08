@@ -22,13 +22,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. bij een klein Python-programma een invoer noemen die het breekt of laat doen wat de maker niet bedoelde, en zeggen welke eigenschap (geheim, kloppend, bereikbaar) daardoor geraakt wordt;
-2. een invoercontrole schrijven (type, bereik, toegestane tekens) en testen met gewone, rand- en ongeldige invoer;
-3. uitleggen dat invoer nooit als opdracht mag worden gelezen (injectie) en dat een bibliotheek met een bekende zwakke plek bijgewerkt moet worden.
+1. bij een klein Python-programma een invoer **noemen** die het breekt of laat doen wat de maker niet bedoelde, en zeggen welke eigenschap (geheim, kloppend, bereikbaar) daardoor geraakt wordt (toepassen). Je laat het zien door bij de korting op het wisbordje zo'n invoer te noemen en bij `half` in het exit-ticket;
+2. een invoercontrole **schrijven** (type, bereik, toegestane tekens) en testen met gewone, rand- en ongeldige invoer (toepassen). Je laat het zien door bij de korting op het wisbordje de controle te schrijven en door in opdracht 4b de tests te schrijven;
+3. **uitleggen** dat invoer nooit als opdracht mag worden gelezen (injectie) en dat een bibliotheek met een bekende zwakke plek bijgewerkt moet worden (begrijpen). Je laat het zien door injectie in één zin uit te leggen en bij moment 4 voor updaten te kiezen.
 
 Waarom dit ertoe doet: de meeste kwetsbaarheden in software zijn geen slimme trucs, maar plekken waar een maker niet bedacht wat er kon binnenkomen. Wie dat leert zien, schrijft veiligere code en kan code van anderen beoordelen.
 
-De doelen komen op slide 6, na de ontdekking. Dat is bewust: de klas heeft dan zelf gezien dat -3 het programma breekt, en doel 1 zou dat verklappen.
+De doelen komen op slide 6, na de ontdekking. Dat is bewust: de klas heeft dan zelf gezien dat -3 het programma breekt, en doel 1 zou dat verklappen. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -47,6 +47,8 @@ De doelen komen op slide 6, na de ontdekking. Dat is bewust: de klas heeft dan z
 
 Tijdsom: 3 + 8 + 1 + 5 + 6 + 4 + 4 + 5 + 10 + 4 = 50 minuten.
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 16: 4 minuten, waarin de klas vanaf klik 2 de uitkomst eerst zegt.
+
 **Loopt de les uit:** laat stap 3 (slide 14 en 15) vervallen en maak er een opdracht bij het zelfstandig werken van (werkblad opdracht 6, tweede deel); doel 3 wordt dan alleen voor injectie gecontroleerd. Kort daarna het zelfstandig werken in tot opdracht 2. Het exit-ticket gaat nooit weg.
 
 ## Voorkennis activeren
@@ -56,6 +58,7 @@ Tijdsom: 3 + 8 + 1 + 5 + 6 + 4 + 4 + 5 + 10 + 4 = 50 minuten.
 - Goed antwoord: C, een ongeldig geval (D2.3).
 - Wie B kiest (randgeval), verwart "raar" met "grens". Vraag: "Is -3 een grens of ver daarbuiten?"
 - Wie A kiest (gewoon): een gewoon geval valt binnen de eis.
+- Mondelinge ophaalvraag uit D1.16, een traceervraag: bij `cijfers = {"Sam": 7.5, "Noor": 8.1}` vraag ik "Wat geeft `cijfers["Noor"]`?" (8.1). Ik stel hem als eerste, wacht drie seconden en kies een leerling met een naamstokje; een tweede leerling zegt in eigen woorden wat er tussen de haken staat. Wie het niet weet, is nog niet klaar voor de code van vandaag: ik loop `cijfers["Sam"]` dan op het bord na. De wisbordvraag over testgevallen (D2.3) blijft daarna staan.
 - Overgang: "Bij testen zoek jij zelf de ongeldige invoer. Vandaag: wat als iemand anders hem zoekt?"
 
 ## Uitleg in kleine stappen
@@ -75,6 +78,12 @@ Elke stap brengt één nieuw idee. Tussen de stappen doet de leerling iets.
 2. Slide 4, 3 minuten: de uitkomsten, per rij eerst voorspellen, dan klikken. Bij -3 is het moment: saldo - (-7,5) is 17,5. Het saldo gaat omhoog.
 3. Slide 5, 1 minuut: een leerling zegt de ontdekking in eigen woorden: "het programma doet precies wat er staat, maar de maker bedacht niet dat iemand -3 zou typen". Pas daarna de naam: het programma vertrouwt zijn invoer.
 
+De klas let bij slide 4 op wat het saldo doet bij elke invoer; na de klik bij -3 verklaart een leerling waarom het saldo omhoog gaat.
+
+**Controle (slide 7 en 8, 5 minuten).** Bij slide 8 voorspelt de klas eerst per invoer wat de controle doet. Ze let op de gele cellen die verdwijnen; een leerling verklaart waarom 2.5 broodjes wordt afgewezen. Bij slide 11 let de klas op de puntkomma in de naam; een leerling verklaart hoe de naam een opdracht werd.
+
+**Verbinding:** op slide 8 zeg ik dat dezelfde invoer als op slide 4 nu met controle terugkomt (twee weergaven van hetzelfde: zonder en met controle), en dat de controle de eis van D2.3 is, nu in code.
+
 Vragen die helpen: "Wie heeft de fout gemaakt, de gebruiker of de maker?" "Wat zou een aanvaller hier willen?" (saldo omhoog, het programma stilleggen).
 
 ## Voordoen (hardop denken)
@@ -88,11 +97,13 @@ Vragen die helpen: "Wie heeft de fout gemaakt, de gebruiker of de maker?" "Wat z
 | 2 | "Daan staat er niet in. KeyError, het programma stopt. Wat raakt dat? Beschikbaarheid: het hele programma valt om voor iedereen." |
 | 3 | "En de lege naam? Ook een KeyError. Wie leeg intypt, kan het programma stilleggen." |
 
+Ik loop de code regel voor regel na en zeg de waarden hardop: "naam is Sam. `cijfers` heeft de sleutel Sam, dus 7.5." Bij Daan: "naam is Daan. Die sleutel staat er niet in, dus KeyError." Op slide 7 doe ik hetzelfde met `bestel_veilig(-3)`: "aantal is -3, het type klopt, maar -3 is kleiner dan 1, dus de functie geeft de melding terug." Haken leerlingen af, dan ga ik terug naar slide 3 (`bestel(2)`) en loop ik die code eerst nog een keer na.
+
 Daarna de reparatie, hardop: "Ik controleer eerst: `if naam in cijfers`. Zo niet, dan geef ik een nette melding terug en het programma draait door." Vanaf klik 2 laat ik de klas de uitkomst eerst zeggen.
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -117,18 +128,27 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 18, 10 minuten.** Alleen starten als controle 2, 3 en 5 goed gingen. Anders eerst opdracht 1b klassikaal en het zelfstandig werken inkorten.
+**Slide 18, 10 minuten.** Begin pas als controle 2, 3 en 5 goed gingen. Anders eerst opdracht 1b klassikaal en het zelfstandig werken inkorten.
 
-| Opdracht | Inhoud | Min | Havo | Vwo |
-| --- | --- | --- | --- | --- |
-| 1b | De kortingscontrole aanvullen | 3 | wie 1 lastig vond | wie 1 lastig vond |
-| 2 | Een registratieformulier doorlichten | 5 | in de les | in de les (3 minuten) |
-| 3 | De naamcontrole lezen en testen op papier | 5 | in de les | in de les (3 minuten) |
-| 4 | Python: uitvoeren, testen met assert, uitbreiden | 15 | huiswerk (4a tot en met 4c) | huiswerk (4a tot en met 4d) |
-| 5 | Waarom één controle niet genoeg is | 4 | extra | in de les |
-| 6 | Eigen code doorlichten | 15 | extra | extra |
+De instructie telt mee in de tien minuten en staat ook op de slide:
 
-Het zelfstandig werken is 10 minuten en telt de opstarttijd van een computer niet: opdracht 4 en 6 zijn huiswerk of extra. Huiswerk: havo ongeveer 12 minuten (4a tot en met 4c), vwo ongeveer 20 minuten (4a tot en met 4d). Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+- Wat: havo opdracht 2 en 3; vwo opdracht 2, 3 en 5. Vond je 1 lastig, begin dan met 1b.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: tien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Opdracht 4 doe je thuis.
+- Klaar: opdracht 6.
+
+| Opdracht | Soort | Inhoud | Min | Havo | Vwo |
+| --- | --- | --- | --- | --- | --- |
+| 1b | vastzetting | De kortingscontrole aanvullen | 3 | wie 1 lastig vond | wie 1 lastig vond |
+| 2 | verdieping | Een registratieformulier doorlichten | 5 | in de les | in de les (3 minuten) |
+| 3 | vastzetting | De naamcontrole lezen en testen op papier | 5 | in de les | in de les (3 minuten) |
+| 4 | synthese | Python: uitvoeren, testen met assert, uitbreiden | 15 | huiswerk (4a tot en met 4c) | huiswerk (4a tot en met 4d) |
+| 5 | verdieping | Waarom één controle niet genoeg is | 4 | extra | in de les |
+| 6 | synthese | Eigen code doorlichten | 15 | extra | extra |
+
+Het zelfstandig werken is 10 minuten en telt de opstarttijd van een computer niet: opdracht 4 en 6 zijn huiswerk of extra. Huiswerk: havo ongeveer 12 minuten (4a tot en met 4c), vwo ongeveer 20 minuten (4a tot en met 4d). Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 2, 3 of 5 onder de balk zat, werkt de eerste minuten met mij aan opdracht 1b en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 1 en 2 vraag ik "Wat is je volgende stap?", bij opdracht 3 "Hoe controleer je dat?".
 
 ## Afsluiting (exit-ticket)
 
@@ -138,7 +158,7 @@ Het zelfstandig werken is 10 minuten en telt de opstarttijd van een computer nie
 2. Wat is injectie, in één zin? (doel 3: gegevens die het programma als opdracht leest, omdat het gegeven en opdracht niet scheidt)
 3. Wat snap je nog niet helemaal?
 
-Doel 2 is gecontroleerd bij moment 2 en 5 en zit in opdracht 3 van het werkblad. Na de les sorteer ik de briefjes op vraag 2: wie dit niet kan, krijgt in N1.4 een korte herhaling als aanloop.
+Doel 2 is gecontroleerd bij moment 2 en 5 en zit in opdracht 3 en 4b van het werkblad. Na de les noteer ik per antwoord het percentage. Vraag 1: x = 0 of een tekst met de goede eigenschap … %, een andere invoer … %. Vraag 2: injectie goed uitgelegd … %, anders … %. Is minder dan 80% goed bij vraag 2, dan begin ik N1.4 met een korte herhaling van injectie op het bord (dat staat niet in het lesplan van N1.4 en kost 1 minuut).
 
 Slide 20 is de vooruitblik: een programma vertrouwt zijn invoer, mensen vertrouwen ook. Dat is N1.4 (titel in `curriculum.md`: kwetsbaarheden in mensen).
 
@@ -151,21 +171,27 @@ Slide 20 is de vooruitblik: een programma vertrouwt zijn invoer, mensen vertrouw
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Als de code werkt, is hij veilig | "bij mij werkt het" | Slide 4: de code werkte ook, met -3 |
-| Alleen domme fouten maken zwakke plekken | "dat zou ik nooit doen" | Slide 5: een programma doet precies wat er staat, ook wat je niet bedacht |
-| Een gebruiker typt alleen wat hij moet typen | "niemand typt dat" | Voordoen: ook de lege naam breekt hem |
-| Een controle in de app is genoeg | opdracht 5 | De app staat bij de gebruiker: controleer ook aan de kant van de server |
-| Aanvallers moeten slim zijn | "dat is moeilijk" | Slide 4: -3 intypen is niet moeilijk. Slide 11: een puntkomma in een naam ook niet |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Alles wat van buiten komt | invoer | Alles wat van buiten het programma komt: getypt, een bestand, een bericht | Het aantal broodjes dat iemand typt | De constante `PRIJS` in de code |
+| Kijken of de invoer past | invoercontrole | Type, bereik en toegestane tekens controleren voor je rekent | `if aantal < 1 or aantal > 10` | Een melding tonen nadat het misging |
+| Gegevens die opdracht worden | injectie | Gegevens die het programma als opdracht leest | De naam `Sam;rol=beheerder` | Een naam met een typfout |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Als de code werkt, is hij veilig | "bij mij werkt het" | Eerst laten voorspellen wat `bestel(-3)` geeft (slide 4) | Slide 4: de code werkte ook, met -3 | Hypothese |
+| Alleen domme fouten maken zwakke plekken | "dat zou ik nooit doen" | De vraag "wie heeft de fout gemaakt?" bij slide 4 en 5 | Slide 5: een programma doet precies wat er staat, ook wat je niet bedacht | Hypothese |
+| Een gebruiker typt alleen wat hij moet typen | "niemand typt dat" (moment 2) | Bij elke invoer de ongeldige gevallen van D2.3 noemen | Voordoen: ook de lege naam breekt hem | Hypothese |
+| Een controle in de app is genoeg | Opdracht 5a | Vragen waar de app staat: bij de gebruiker | De app staat bij de gebruiker: controleer ook aan de kant van de server | Hypothese |
+| Aanvallers moeten slim zijn | "dat is moeilijk" | De puntkomma-naam op slide 11 laten voorspellen | Slide 4: -3 intypen is niet moeilijk. Slide 11: een puntkomma in een naam ook niet | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- N1.3` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Wisbordjes en stiften voor de controle van begrip (alle doelen), briefjes voor het exit-ticket (doel 1 en 3).
 - Een computer met Python 3.11 of nieuwer voor het huiswerk (opdracht 4 en 6). Foutmeldingen in de antwoorden zijn de wording van Python 3.11 en nieuwer. Op oudere versies (3.8 tot en met 3.10) zijn `TypeError` en `ZeroDivisionError` in deze les gelijk; dat is op 3.11 en 3.13 getest, voor 3.14 nakijken.
-- Slide 4, 8, 11 en 16 zijn click-driven: één klik per stap, ook terug klikken kan.
+- Slide 4, 8, 11 en 16 zijn click-driven: één klik per stap, ook terug klikken kan. De voorspelrijen op slide 4 en 16 dienen doel 1 en de controleband op slide 8 doel 2.
 - Wettelijke achtergrond voor de docent (leerlingen oefenen dit nooit): binnendringen in een computer of netwerk zonder toestemming heet computervredebreuk (artikel 138ab Wetboek van Strafrecht). nakijken: de actuele tekst staat op wetten.overheid.nl. Een zwakke plek melden kan bij het NCSC (ncsc.nl) of volgens het meldbeleid van een organisatie. nakijken: de lijst met bekende kwetsbaarheden die slide 14 benoemt heet CVE (cve.org); er komt in de les geen echt nummer of echte bibliotheek in voor.
 
 Aanname: de woorden kwetsbaarheid, bedreiging en aanvaller komen uit N1.1 en de drie eigenschappen uit N1.2 (die lessen heb ik zelf gebouwd). N1.4 (kwetsbaarheden in mensen) en N1.5 (risicoanalyse) ken ik alleen van de titel in `curriculum.md`; ik beloof er niets van. De kantine-app uit N1.1 komt hier terug als voorbeeld; wie N1.1 niet volgde, kan de les volgen want slide 3 beschrijft hem opnieuw.

@@ -19,6 +19,8 @@ Het wisselgeld-algoritme uit de les. De invoer is een bedrag in centen (een veel
 
 Een munt past als hij niet groter is dan wat er nog terug moet.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: samen sporen
 
 Voer het wisselgeld-algoritme uit voor **190 cent**. Schrijf een regel op elke keer dat je een munt bekijkt. Regel 1 en 2 doen we samen.
@@ -98,7 +100,7 @@ def wisselgeld(bedrag):
 
 De regels zijn genummerd van 1 (`def`) tot en met 11 (`return`).
 
-**a.** Welke regels horen bij welke stap?
+**a.** (uitleggen) Welke regels horen bij welke stap?
 
 | stap in woorden | regel(s) |
 | --- | --- |
@@ -108,26 +110,26 @@ De regels zijn genummerd van 1 (`def`) tot en met 11 (`return`).
 | 4. Past hij niet? Neem de volgende munt. | |
 | de uitvoer | |
 
-**b.** Voorspel wat deze regels printen:
+**b.** (traceren) Voorspel wat deze regels printen:
 
 ```python
 print(wisselgeld(65))
 print(wisselgeld(245))
 ```
 
-**c.** (vwo; havo extra) Wat gebeurt er bij `wisselgeld(3)`? Spoor tot het misgaat. Is 3 een gewoon geval, een randgeval of ongeldig?
+**c.** (traceren; vwo, havo extra) Wat gebeurt er bij `wisselgeld(3)`? Spoor tot het misgaat. Is 3 een gewoon geval, een randgeval of ongeldig?
 
-**d.** (huiswerk, computer) Typ de functie over en controleer je antwoorden bij b. Test ook met 0 en met 5. Wat verwacht je, en wat krijg je?
+**d.** (schrijven; huiswerk, computer) Typ de functie over en controleer je antwoorden bij b. Test ook met 0 en met 5. Wat verwacht je, en wat krijg je?
 
 ## Opdracht 5: redeneren (vwo, huiswerk)
 
-**a.** Een ander land heeft munten van 4, 3 en 1 cent. Verander de lijst in de functie in `[4, 3, 1]`. Welke munten geeft het algoritme bij 6 cent?
+**a.** (traceren) Een ander land heeft munten van 4, 3 en 1 cent. Verander de lijst in de functie in `[4, 3, 1]`. Welke munten geeft het algoritme bij 6 cent?
 
 **b.** Kan het met minder munten? Hoe?
 
-**c.** Voldoet het algoritme met deze munten nog aan de drie eisen? Leg uit wat er dan misgaat.
+**c.** (uitleggen) Voldoet het algoritme met deze munten nog aan de drie eisen? Leg uit wat er dan misgaat.
 
-**d.** Schrijf het algoritme van opdracht 3 als Python-functie `aftrekken(a, b)` die de uitvoer teruggeeft. Test met een gewoon geval en met een randgeval: twee getallen die al gelijk zijn.
+**d.** (schrijven) Schrijf het algoritme van opdracht 3 als Python-functie `aftrekken(a, b)` die de uitvoer teruggeeft. Test met een gewoon geval en met een randgeval: twee getallen die al gelijk zijn.
 
 ## Opdracht 6: extra
 

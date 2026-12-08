@@ -16,13 +16,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. een onbekend programma van 30 tot 50 regels verkennen: het uitvoeren, en per functie een functiekaart invullen (erin, eruit, welke functies hij aanroept), zonder elke regel te sporen;
-2. bij een wens aanwijzen in welke functie en na welke regel de verandering moet komen, en dat uitleggen met wat de regels ervoor en erna doen;
-3. een kleine verandering doorvoeren met de tests als vangnet: eerst de bestaande tests uitvoeren, de nieuwe test uit de wens opschrijven, één ding veranderen en alle tests opnieuw uitvoeren.
+1. een onbekend programma van 30 tot 50 regels **verkennen** (analyseren): het uitvoeren, en per functie een functiekaart invullen (erin, eruit, welke functies hij aanroept), zonder elke regel te sporen. Je laat het zien door de functiekaart van elke functie in te vullen;
+2. bij een wens in welke functie en na welke regel de verandering moet komen **aanwijzen** (toepassen), en dat uitleggen met wat de regels ervoor en erna doen. Je laat het zien door functie en regel te noemen en te zeggen wat de regels ervoor en erna met `bedrag` doen;
+3. een kleine verandering **doorvoeren** (toepassen) met de tests als vangnet: eerst de bestaande tests uitvoeren, de nieuwe test uit de wens opschrijven, één ding veranderen en alle tests opnieuw uitvoeren. Je laat het zien door de tests vóór en na de verandering uit te voeren en de nieuwe test uit de wens op te schrijven.
 
 Waarom dit ertoe doet: bijna niemand begint met een leeg bestand. Je krijgt het programma van een klasgenoot, een voorbeeld van internet, of je eigen code van een half jaar geleden. Eindterm D2 vraagt dat je gegeven code kunt aanpassen. Wie verandert zonder te begrijpen, maakt iets stuk wat hij niet ziet. Wie eerst verkent en de tests als vangnet gebruikt, kan een programma aanpassen dat hij niet zelf heeft geschreven.
 
-De doelen komen op slide 6, na de puzzel met de drie plekken. Dat is een bewuste keuze: de leerlingen merken eerst zelf dat dezelfde twee regels op drie plekken drie uitkomsten geven.
+De doelen komen op slide 6, na de puzzel met de drie plekken. Dat is een bewuste keuze: de leerlingen merken eerst zelf dat dezelfde twee regels op drie plekken drie uitkomsten geven. De slide toont per doel het werkwoord en het criterium.
 
 Wat al bekend is en wat nieuw is. In D1.24 hebben de leerlingen hun eigen programma uitgebreid in vier stappen: **kopie, eis en test, bouwen, alle tests**. Die vier stappen blijven. Nieuw is dat de code niet van henzelf is. Daarom komen er twee stappen vóór: **verkennen** en **de plek zoeken**. Nieuw is ook dat de computer de tests uitvoert: de asserts uit D2.3 staan al onder het programma.
 
@@ -45,6 +45,8 @@ Vaste woorden in deze les: de **wens** is wat het programma erbij moet kunnen (i
 | 0:35 | Zelfstandig werken | 14 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:45 | Afsluiting | 15, 16 | Exit-ticket, vooruitblik | Vult briefje in |
 
+Het langste stuk uitleg achter elkaar is 4 minuten (slide 7, 9 en 11), en elk stuk eindigt met een wisbordvraag of een opdracht.
+
 Tijd: 3 + 7 + 1 + 4 + 2 + 4 + 2 + 4 + 2 + 6 + 10 + 5 = 50 minuten.
 
 Loopt de les uit: op slide 4 klik ik plek A en B dan zonder voorspelronde door en vraag ik alleen bij plek C door. Scheelt dat te weinig, dan kort ik het zelfstandig werken in tot 7 minuten: opdracht 3 (havo) en opdracht 4 (vwo) worden dan helemaal huiswerk. Controle 4 en het exit-ticket sla ik nooit over.
@@ -59,6 +61,8 @@ Loopt de les uit: op slide 4 klik ik plek A en B dan zonder voorspelronde door e
 - Wie D kiest, haalt soorten testgevallen en momenten door elkaar: randgevallen zijn belangrijk, maar na een verandering doe je alles.
 - Vervolgvraag, mondeling: "Wie voerde die tests in het practicum uit?" Jijzelf, met de hand. "En sinds vorige les?" De computer, met `assert`.
 - Brug: "In het practicum was het jouw programma. Je wist waar alles stond. Vandaag krijg je het programma van iemand anders."
+- Tweede vraag, mondeling, uit D1.17 (een lijst van dictionaries doorlopen), als traceervraag omdat dit een programmeerles is. Op het bord: `groep` is een lijst met twee personen, Sam van 30 en Lot van 8, elk een dictionary met een `leeftijd`; daaronder `som = 0`, `for persoon in groep:` en `som = som + persoon["leeftijd"]`. "Wat is `som` na de lus?" Goed: 38. Ik wacht minstens drie seconden en kies een leerling met een naamstokje; een tweede leerling zegt het antwoord in eigen woorden na.
+- Wie 30 of 8 zegt, ziet maar één persoon: de lus loopt de hele lijst af. Wie deze lus niet kan nalopen, kan nog geen functie als `totaal` lezen. Dan loop ik de lus eerst met de klas na voordat ik slide 3 laat zien.
 
 ## Uitleg in kleine stappen
 
@@ -74,17 +78,19 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 **Ontdekken (slide 3 tot en met 5, 7 minuten).**
 
 1. Slide 3: de functie `prijs` van zwembad De Plons, geschreven door Sam. De wens: kinderen onder de 4 zijn gratis. De twee nieuwe regels staan er al; alleen de plek ontbreekt. Dertig seconden, één letter op het wisbordje: A, B of C. Ik turf en zeg niet wat goed is. Veel leerlingen kiezen A ("eerst kijken of het gratis is").
-2. Slide 4, de tests. Vijf tests: drie die Sam al had en twee nieuwe voor de wens. Vóór elke klik: "Welke tests gaan mis op deze plek?" De leerlingen schrijven het mee op het werkblad (opdracht Ontdekken b).
+2. Slide 4, de tests. Vijf tests: drie die Sam al had en twee nieuwe voor de wens. Vóór elke klik: "Welke tests gaan mis op deze plek?" De leerlingen schrijven het mee op het werkblad (opdracht Ontdekken b). De klas let op de lijst met tests: welke worden rood, en welk getal komt er dan uit?
 3. Klik 1, plek A: de drie oude tests kloppen, de twee nieuwe niet. Een kind van 3 betaalt 4 euro. "Hoe kan dat? De regel staat er toch?" Een leerling spoort hardop: `bedrag` wordt 0, en de regel erna maakt er weer 4 van.
 4. Klik 2, plek B: vier tests kloppen. Een kind van 3 met een pas betaalt −1 euro: het zwembad betaalt de peuter. Ik laat dat even hangen.
 5. Klik 3, plek C: alle vijf goed.
 6. Een leerling zegt in eigen woorden waarom C werkt en wat je moest weten om dat te zien. Daarna pas slide 5 met de zin "Eerst begrijpen, dan pas veranderen".
 
+**Verbinding:** op slide 11 zeg ik hardop dat de vier stappen uit het practicum (D1.24) hier terugkomen, met verkennen en de plek zoeken ervoor (van de vorige les naar deze les). Op slide 9 koppel ik de functiekaart van slide 7 aan de plek in de code (van weergave naar weergave).
+
 Ik zeg tot slide 5 niets over een aanpak. Wie C koos omdat "het onderaan hoort", vraag ik: "Is onderaan altijd goed?" Dat antwoord komt bij opdracht 1 terug: daar is onderaan fout.
 
 ## Voordoen (hardop denken)
 
-Het programma staat op het werkblad, met regelnummers: 46 regels, drie functies, de tests van Sam en het hoofdprogramma. Op de slides staat steeds alleen het stuk waar ik over praat.
+Het programma staat op het werkblad, met regelnummers: 46 regels, drie functies, de tests van Sam en het hoofdprogramma. Op de slides staat steeds alleen het stuk waar ik over praat. Ik loop de code regel voor regel na en zeg de waarden hardop (bij `totaal` wordt `som` 5, dan 9, dan 9). Haakt een leerling af, dan ga ik terug naar de functiekaart, laat ik een leerling de eerste ronde van de lus met de waarden van de eerste persoon nalopen, en ga ik daarna pas verder.
 
 **Slide 7, 4 minuten. Verkennen.**
 
@@ -109,7 +115,7 @@ Het programma staat op het werkblad, met regelnummers: 46 regels, drie functies,
 | 3 | "Nu pas spoor ik, en alleen deze vijf regels. De familie: 5, 4 en 0. som wordt 5, dan 9, dan 9. Regel 17 geeft 9 terug. Dat klopt met de bon." |
 | 4 | "De korting gaat over de hele groep, niet over één persoon. Dus niet in de lus. Na de lus, als de som klaar is, en vóór de return." |
 
-Vóór klik 1 en klik 2 zegt de klas welke functie het is; daarna klik ik. De zoekfunctie van de editor (Ctrl+F) noem ik bij klik 1: handig om de tekst `Totaal` te vinden, maar hij zegt niet of je op de goede plek bent.
+Vóór klik 1 en klik 2 zegt de klas welke functie het is; daarna klik ik. Een leerling verklaart waarom het die functie is. De zoekfunctie van de editor (Ctrl+F) noem ik bij klik 1: handig om de tekst `Totaal` te vinden, maar hij zegt niet of je op de goede plek bent.
 
 **Slide 11, 4 minuten. Veranderen met een vangnet.**
 
@@ -121,11 +127,13 @@ Vóór klik 1 en klik 2 zegt de klas welke functie het is; daarna klik ik. De zo
 | 2 | "Nu de verandering. Twee regels, na de lus. Verder raak ik niets aan. De naam som zou ik zelf anders kiezen, maar dat is een andere klus." |
 | 3 | "Alle tests opnieuw, ook de oude. Vier keer goed. De wens werkt en ik heb niets stukgemaakt." |
 
+Bij deze demo voorspelt de klas welke test niet klopt, let ze op de lijst met tests en verklaart een leerling na klik 1 waarom die ene test rood is.
+
 Slotzin: "Zes stappen: verkennen, de plek zoeken, en dan de vier uit het practicum. Kopie, eis en test, bouwen, alle tests."
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten na de uitleg. Bij elk moment antwoordt iedereen tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. (De stemming op slide 3 is ook een wisbordronde, maar telt niet als controle: hij komt vóór de uitleg.)
+Vier controlemomenten na de uitleg. Bij elk moment antwoordt iedereen tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Na elke vraag wacht ik minstens drie seconden, en bij een mondelinge vervolgvraag geef ik de beurt willekeurig met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort voordat het zelfstandig werken begint. (De stemming op slide 3 is ook een wisbordronde, maar telt niet als controle: hij komt vóór de uitleg.)
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -158,15 +166,24 @@ Wat de foute antwoorden betekenen:
 
 **Slide 14, 10 minuten.** Alleen starten als moment 4 goed ging. Anders bouw ik opdracht 2 klassikaal op mijn scherm, en beginnen de leerlingen daarna aan opdracht 3 of 4.
 
+De instructie telt mee in de tien minuten en staat ook op de slide:
+
+- Wat: opdracht 2; daarna havo 3a en 3b, vwo 4a en 4b.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: tien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat huiswerk is, staat hieronder.
+- Klaar: opdracht 6.
+
 De computers staan sinds het begin van de les aan, met `zwembad.py` open (zie Materiaal). Zonder computers kan de les op papier: bij opdracht 2 staat een papieren route.
 
-| Opdracht | Inhoud | Havo | Vwo |
-| --- | --- | --- | --- |
-| 2 | De wens van opdracht 1 bouwen: kopie, tests erbij, twee regels, alle tests | in de les | in de les |
-| 3 | Op de bon staat bij 65 jaar en ouder `senior`: verwachte bon opschrijven, plek zoeken, bouwen | 3a en 3b in de les, de rest huiswerk | huiswerk |
-| 4 | Een nieuwe functie `tel_kinderen` met tests, en hem aanroepen in `bon` | extra | 4a en 4b in de les, de rest huiswerk |
-| 5 | De kindergrens gaat van 12 naar 13: alle plekken vinden, en een test die terecht verandert | extra | huiswerk |
-| 6 | Maandagkorting: een parameter erbij, en alles wat daardoor mee verandert | extra | extra |
+| Opdracht | Soort | Inhoud | Havo | Vwo |
+| --- | --- | --- | --- | --- |
+| 2 | vastzetting | De wens van opdracht 1 bouwen: kopie, tests erbij, twee regels, alle tests | in de les | in de les |
+| 3 | verdieping | Op de bon staat bij 65 jaar en ouder `senior`: verwachte bon opschrijven, plek zoeken, bouwen | 3a en 3b in de les, de rest huiswerk | huiswerk |
+| 4 | synthese | Een nieuwe functie `tel_kinderen` met tests, en hem aanroepen in `bon` | extra | 4a en 4b in de les, de rest huiswerk |
+| 5 | verdieping | De kindergrens gaat van 12 naar 13: alle plekken vinden, en een test die terecht verandert | extra | huiswerk |
+| 6 | synthese | Maandagkorting: een parameter erbij, en alles wat daardoor mee verandert | extra | extra |
 
 Wat de leerling in tien minuten doet.
 
@@ -175,7 +192,7 @@ Wat de leerling in tien minuten doet.
 
 Huiswerk: havo opdracht 3c tot en met 3e, ongeveer 10 minuten met een computer. Vwo opdracht 3, de rest van opdracht 4 en opdracht 5, ongeveer 30 minuten. Wie thuis geen Python heeft, schrijft de veranderde regels op papier en spoort de tests.
 
-Ik loop eerst langs de leerlingen die bij moment 4 "na regel 10" schreven. Mijn vaste vragen: "Heb je de tests uitgevoerd vóór je iets veranderde?", "Welke functie maakt dit getal?", "Wat doen de regels vóór en na jouw plek met `bedrag`?", "Welke tests voer je nu uit?"
+Wie bij moment 4 onder de balk bleef, werkt de eerste minuten met mij aan opdracht 2, de makkelijkste, met de papieren route, en gaat daarna zelfstandig verder. Ik loop eerst langs de leerlingen die bij moment 4 "na regel 10" schreven. Mijn vaste vragen, op het niveau van de aanpak en zonder cijfer: "Heb je de tests uitgevoerd vóór je iets veranderde?", "Welke functie maakt dit getal?", "Wat doen de regels vóór en na jouw plek met `bedrag`?", "Welke tests voer je nu uit?"
 
 ## Afsluiting (exit-ticket)
 
@@ -186,6 +203,8 @@ Ik loop eerst langs de leerlingen die bij moment 4 "na regel 10" schreven. Mijn 
 3. Schrijf één nieuwe test als assert. Welke tests voer je na de verandering uit? (doel 3; bijvoorbeeld `assert bezorgkosten(0.5, True) == 2`; alle tests, ook de oude)
 
 Na de les sorteer ik de briefjes op vraag 2. Wie "na regel 6" schrijft, doet de zwembadles na (daar was onderaan goed) en kijkt nog niet naar wat de regels eromheen doen.
+
+Na de les noteer ik per vraag het percentage: vraag 1 goed … %, fout … %; vraag 2 goed … %, fout … % (waarvan "na regel 6" … %); vraag 3 goed … %, fout … %. Heeft minder dan 80% vraag 2 goed, dan begin ik de volgende les met één extra opgave: een korte functie, waarbij iedereen op een wisbordje zet na welke regel de nieuwe regels komen en waarom daar.
 
 **Slide 16, 1 minuut.** Vooruitblik: het programma van Sam werkt, en je hebt er dingen bij gebouwd. Mooier is het er niet op geworden: de 12 staat er twee keer in, en na vandaag de 65 ook. In D2.5 knap je het op zonder dat het iets anders gaat doen.
 
@@ -198,22 +217,28 @@ Na de les sorteer ik de briefjes op vraag 2. Wie "na regel 6" schrijft, doet de 
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Ik moet eerst elke regel begrijpen | Begint bij regel 1 te sporen en komt niet aan de wens toe | Slide 7: de functiekaarten zijn genoeg; sporen doe je alleen in de functie die je verandert |
-| De plek is waar ik het resultaat zie | Antwoord C bij moment 2; wil de korting in `bon` bouwen | Slide 9, klik 1 en 2: volg de aanroep naar de functie die het getal maakt |
-| Nieuwe regels horen bovenaan (of onderaan) | Kiest A op slide 3, "na regel 10" bij moment 4 | De puzzel en opdracht 1 naast elkaar: de ene keer is onderaan goed, de andere keer fout. Vraag: "Wat doen de regels erna met `bedrag`?" |
-| Mijn nieuwe test klopt, dus het is af | Antwoord C bij moment 3; voert alleen de nieuwe assert uit | Slide 4, plek B: de test voor het kind van 3 klopte, en de peuter met pas kreeg geld toe |
-| Een oude test die niet meer klopt, is verouderd | Antwoord A of D bij moment 3; haalt een assert weg | Een test verander je alleen als de wens de eis verandert (opdracht 5). Anders heeft de test gelijk |
-| Nu ik er toch ben, verbeter ik de rest ook | Hernoemt variabelen van Sam tijdens opdracht 2 | Eén ding tegelijk. Gaat er iets mis, dan weet je niet waardoor. Opknappen is D2.5 |
-| Code van een ander is fout als hij anders is dan ik het zou doen | "Dit is raar geschreven, ik begin opnieuw" | De tests zeggen of het werkt. Smaak is geen fout |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Overzicht van wat een functie doet | functiekaart | Per functie wat erin gaat, wat eruit komt en wat hij aanroept | De kaart van `totaal`: een lijst erin, een getal eruit, roept `prijs` aan | Een regel voor regel nagelopen functie |
+| Waar de verandering komt | plek | De functie en de regel waar de nieuwe regels komen | `totaal`, na de lus en vóór de `return` | De plek waar je het resultaat op het scherm ziet |
+| Wat het programma erbij moet kunnen | wens | Een nieuwe eigenschap die pas een eis is als je hem kunt testen | Kinderen onder de 4 zijn gratis | "Maak het mooier" |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Ik moet eerst elke regel begrijpen | Begint bij regel 1 te sporen en komt niet aan de wens toe | Op slide 7 zeggen dat ik nog geen regel heb gespoord | Slide 7: de functiekaarten zijn genoeg; sporen doe je alleen in de functie die je verandert | Hypothese |
+| De plek is waar ik het resultaat zie | Antwoord C bij moment 2; wil de korting in `bon` bouwen | Slide 9: eerst de klas laten zeggen welke functie het is | Slide 9, klik 1 en 2: volg de aanroep naar de functie die het getal maakt | Hypothese |
+| Nieuwe regels horen bovenaan (of onderaan) | Kiest A op slide 3, "na regel 10" bij moment 4 | De puzzel op slide 3 en 4 laten stemmen vóór het antwoord | De puzzel en opdracht 1 naast elkaar: de ene keer is onderaan goed, de andere keer fout. Vraag: "Wat doen de regels erna met `bedrag`?" | Hypothese |
+| Mijn nieuwe test klopt, dus het is af | Antwoord C bij moment 3; voert alleen de nieuwe assert uit | Bij slide 11 zeggen dat de bestaande tests eerst komen | Slide 4, plek B: de test voor het kind van 3 klopte, en de peuter met pas kreeg geld toe | Hypothese |
+| Een oude test die niet meer klopt, is verouderd | Antwoord A of D bij moment 3; haalt een assert weg | Zeggen dat een test alleen verandert als de wens de eis verandert | Opdracht 5: een test verander je alleen als de wens de eis verandert. Anders heeft de test gelijk | Hypothese |
+| Nu ik er toch ben, verbeter ik de rest ook | Hernoemt variabelen van Sam tijdens opdracht 2 | Op slide 11 hardop kiezen om de naam `som` te laten staan | Eén ding tegelijk. Gaat er iets mis, dan weet je niet waardoor. Opknappen is D2.5 | Hypothese |
+| Code van een ander is fout als hij anders is dan ik het zou doen | "Dit is raar geschreven, ik begin opnieuw" | Op slide 7 benadrukken dat de tests zeggen of het werkt | De tests zeggen of het werkt. Smaak is geen fout | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- D2.4` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Het programma [`zwembad.py`](zwembad.py) uit deze map. Zet het vóór de les klaar op de plek waar de leerlingen bestanden ophalen. Het staat ook met regelnummers op het werkblad.
+- Het programma [`zwembad.py`](zwembad.py) uit deze map (dient doel 1 tot en met 3). Zet het vóór de les klaar op de plek waar de leerlingen bestanden ophalen. Het staat ook met regelnummers op het werkblad.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Computers met Python 3. Welke editor maakt niet uit; Thonny is een voorbeeld. Bij binnenkomst starten de leerlingen de computer en openen ze `zwembad.py`; daarna gaat het scherm omlaag tot het zelfstandig werken. Zonder computers: opdracht 2 heeft een papieren route, en opdracht 3 tot en met 5 kunnen op papier.
+- Computers met Python 3 (doel 3, opdracht 2). Welke editor maakt niet uit; Thonny is een voorbeeld. Bij binnenkomst starten de leerlingen de computer en openen ze `zwembad.py`; daarna gaat het scherm omlaag tot het zelfstandig werken. Zonder computers: opdracht 2 heeft een papieren route, en opdracht 3 tot en met 5 kunnen op papier.
 - De enige foutmelding in deze les is de `AssertionError` uit D2.3 (antwoorden, opdracht 2). De melding is die van Python 3.11 en nieuwer (nagelopen met Python 3.13 op 2026-12-06). Op Python 3.10 en ouder ontbreekt de regel met dakjes (`^^^^`); de rest is gelijk.
 - Slide 4, 11 en 13 gebruiken het gedeelde onderdeel `Vangnet` (uit `addon/components/`, ook gebruikt in D2.5); slide 7 en 9 gebruiken `Plattegrond` uit de map `components/` van deze les. Beide hangen alleen aan het kliknummer: vooruit klikken, terug klikken en direct naar de slide springen geven hetzelfde beeld.

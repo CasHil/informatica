@@ -22,13 +22,13 @@ Woorden in deze les: **correct** (voor elke geldige invoer de uitvoer die de eis
 
 Aan het eind van deze les kan de leerling:
 
-1. voor een functie met een eis lijsten kiezen uit de zes soorten randlijsten en daarmee een tegenvoorbeeld vinden voor een foute versie;
-2. uitleggen waarom een programma dat veel tests doorstaat nog niet bewezen goed is, en waarom één tegenvoorbeeld wel bewijst dat het fout is;
-3. met de zin "na ronde k staan de k kleinste vooraan" uitleggen waarom selection sort voor elke lijst klopt, en bij een foute versie aanwijzen in welke ronde de zin niet meer waar is.
+1. bij een foute functie met een eis een tegenvoorbeeld **vinden**, met lijsten gekozen uit de zes soorten randlijsten (toepassen). Je laat het zien door een lijst op te schrijven waarbij de functie een verkeerde uitkomst geeft;
+2. **uitleggen** waarom een programma dat veel tests doorstaat nog niet bewezen goed is, en waarom één tegenvoorbeeld wel bewijst dat het fout is (begrijpen). Je laat het zien door in twee zinnen op te schrijven wat 50 geslaagde tests wel en niet zeggen;
+3. met de zin "na ronde k staan de k kleinste vooraan" **bepalen** wat er na ronde k vooraan staat, en in een foute versie in welke ronde de zin niet meer waar is (toepassen). Je laat het zien door de getallen vooraan op te schrijven en de ronde aan te wijzen.
 
 Waarom dit ertoe doet: algoritmen draaien in pinautomaten, vliegtuigen en medische apps, en je kunt niet alle invoer testen. Informatici combineren daarom slim testen (de randen) met redeneren (waarom blijft het waar).
 
-De doelen komen op slide 6, na het spel met de zwarte doos. Dat is een bewuste keuze: de leerlingen merken eerst zelf dat zes geslaagde tests niets zeggen.
+De doelen komen op slide 6, na het spel met de zwarte doos. Dat is een bewuste keuze: de leerlingen merken eerst zelf dat zes geslaagde tests niets zeggen. De slide toont per doel het werkwoord en het criterium. Waarom selection sort voor elke lijst klopt, doe ik voor op slide 12; de leerlingen schrijven die redenering zelf in opdracht 3b.
 
 ## Lesverloop in één oogopslag
 
@@ -49,6 +49,8 @@ De doelen komen op slide 6, na het spel met de zwarte doos. Dat is een bewuste k
 
 Samen: 3 + 8 + 1 + 3 + 1 + 2 + 2 + 6 + 3 + 5 + 11 + 5 = 50 minuten (exit-ticket 4 minuten, vooruitblik 1 minuut).
 
+Het langste stuk uitleg achter elkaar is slide 11 en 12 samen: 6 minuten, met een voorspelling bij elke wissel en bij elke stap de vraag "Klopt de zin nog?".
+
 Loopt de les uit, dan sla ik slide 5 over (ik zeg de zin "alle lijsten testen kan niet" bij slide 4) en doe ik bij opdracht 1 alleen versie A en D. Levert dat te weinig tijd op, dan kort ik het zelfstandig werken in tot 7 minuten. Controle 3, controle 4 en het exit-ticket sla ik nooit over: daar zit doel 3.
 
 ## Voorkennis activeren
@@ -59,6 +61,7 @@ Loopt de les uit, dan sla ik slide 5 over (ik zeg de zin "alle lijsten testen ka
 - Wie C (25 en 26) kiest, blijft aan één kant: beide zijn gratis.
 - Wie A of D kiest, noemt twee gewone waarden of twee uitersten (zo kwam het woord "randgeval" in D1.23 aan bod).
 - Vervolgvraag, mondeling: "Waarom test je niet gewoon alle bedragen?" Dat is de vraag van de les.
+- Tweede vraag, mondeling, een traceervraag uit D1.14. Ik schrijf op het bord: `plek = 0`, dan `for ander in [3, 1, 3]:` met daarin `if ander < 3:` en `plek = plek + 1`. "Welke waarde heeft `plek` hierna?" Eén. Wie drie zegt, leest de `if` niet. Wie twee zegt, telt de gelijke 3 ook mee. Wie dat nog niet kan naspelen, is niet klaar voor slide 7: dan doe ik de lus eerst regel voor regel voor. Dezelfde regels komen op slide 7 terug.
 
 ## Uitleg in kleine stappen
 
@@ -71,17 +74,19 @@ Elke stap brengt één nieuw idee. Tussen de stappen doet de leerling steeds iet
 | 2 | 9, 10 | Voor lijsten zijn er zes vaste soorten randlijsten | Geen tekst of negatieve getallen in de lijst |
 | 3 | 11, 12 | Een zin die na elke ronde waar blijft, laat zien dat selection sort klopt | Geen formeel bewijs, geen inductie, geen andere algoritmen (vwo: opdracht 5) |
 
+**Verbinding:** op slide 7 koppel ik de uitvoer [1, 3, 0] die de klas op slide 4 zag aan de regels van het programma die dat veroorzaken (van uitvoer naar code). Op slide 11 leg ik de zin naast selection sort uit B1.4 (vorige les).
+
 Bewust niet in deze les: bewijzen voor elk algoritme, en het verschil tussen "het antwoord is goed als het stopt" en "het stopt altijd" (alleen vwo, opdracht 6).
 
 **Ontdekken (slide 3 tot en met 5, 8 minuten).**
 
 1. Slide 3: "Ik heb een sorteerprogramma gebouwd. Maak het kapot." Ik zeg niets over hoe het werkt.
-2. Slide 4, de zwarte doos. De klas roept lijsten, ik vraag eerst "Wat verwacht je?" en typ dan in. Vijf of zes lijsten met verschillende getallen slagen allemaal. Stokt het: "Welk soort lijst hebben we nog niet geprobeerd?" Noemt iemand een dubbel getal, dan faalt het programma: `[3, 1, 3]` geeft `[1, 3, 0]`. Ik vraag: "Waarom hadden jullie hier eerst niet aan gedacht?" (Het verborgen programma: elk getal gaat naar de plek "aantal kleinere getallen"; bij dubbele getallen krijgen twee getallen dezelfde plek.)
-3. Slide 5: eerst voorspellen hoeveel lijsten van 5 getallen (1 tot 10) er zijn. Klik voor klik: 100 000, 10 miljard, een 1 met 20 nullen. Tijden: jij met 1 test per seconde: 28 uur, 317 jaar, 3 biljoen jaar. Een computer met een miljoen tests per seconde: 0,1 seconde, bijna 3 uur, 3 miljoen jaar. "Eén getal erbij is tien keer zoveel lijsten." Conclusie: alles testen kan niet.
+2. Slide 4, de zwarte doos. De klas roept lijsten, ik vraag eerst "Wat verwacht je?" en typ dan in. De klas let op welke lijsten wel en niet slagen. Vijf of zes lijsten met verschillende getallen slagen allemaal. Stokt het: "Welk soort lijst hebben we nog niet geprobeerd?" Noemt iemand een dubbel getal, dan faalt het programma: `[3, 1, 3]` geeft `[1, 3, 0]`. Ik vraag: "Waarom hadden jullie hier eerst niet aan gedacht?" Een leerling verklaart wat de lijsten die slaagden gemeen hadden: alle getallen verschillend. (Het verborgen programma: elk getal gaat naar de plek "aantal kleinere getallen"; bij dubbele getallen krijgen twee getallen dezelfde plek.)
+3. Slide 5: eerst voorspellen hoeveel lijsten van 5 getallen (1 tot 10) er zijn. Ik zeg waarop de klas let: hoeveel nullen er per klik bij komen. Klik voor klik: 100 000, 10 miljard, een 1 met 20 nullen. Tijden: jij met 1 test per seconde: 28 uur, 317 jaar, 3 biljoen jaar. Een computer met een miljoen tests per seconde: 0,1 seconde, bijna 3 uur, 3 miljoen jaar. "Eén getal erbij is tien keer zoveel lijsten." Een leerling verklaart waarom één getal erbij tien keer zoveel lijsten geeft. Conclusie: alles testen kan niet.
 
 ## Voordoen (hardop denken)
 
-**Slide 7, 3 minuten: het tegenvoorbeeld naspelen.** Eerst één zin over het programma: elk getal gaat naar de plek "hoeveel getallen zijn kleiner dan ik". Nieuw: `[0] * len(lijst)` maakt een lijst met evenveel nullen. Ik stel mezelf steeds dezelfde drie vragen: "Waar gaat dit getal heen?" "Is die plek al bezet?" "Wat gebeurt er dan?"
+**Slide 7, 3 minuten: het tegenvoorbeeld naspelen.** Ik loop de code regel voor regel na en noem de waarden hardop (`getal`, `plek` en `uitkomst`). Haakt een leerling af, dan zet ik een klik terug en vraag ik een tweede leerling de laatste stap in eigen woorden te herhalen. Eerst één zin over het programma: elk getal gaat naar de plek "hoeveel getallen zijn kleiner dan ik". Nieuw: `[0] * len(lijst)` maakt een lijst met evenveel nullen. Ik stel mezelf steeds dezelfde drie vragen: "Waar gaat dit getal heen?" "Is die plek al bezet?" "Wat gebeurt er dan?"
 
 | Klik | Wat ik zeg |
 | --- | --- |
@@ -94,7 +99,7 @@ Bewust niet in deze les: bewijzen voor elk algoritme, en het verschil tussen "he
 | 10 | "Maar plek 1 is al bezet. De tweede 3 gaat er overheen, en plek 2 blijft leeg." |
 | 11 | "Een 3 is weg en er staat een 0 bij. Dit naspelen is wat jullie in D2.2 deden." |
 
-**Slide 11 en 12, 6 minuten: de zin.** Slide 11, voor elke wissel voorspellen: "Welke getallen staan er na ronde 2 vooraan?" Twee klikken per ronde: eerst de kleinste van de rest (geel), dan de wissel. Na klik 2, 4 en 6 vraag ik: "Wat is er nu waar?" Klik 4: de 2 staat al op de goede plek, dus er is niets te wisselen. De zin blijft toch waar. Klik 9: het laatste getal is vanzelf het grootste. Nu krijgt de zin zijn naam: **invariant**.
+**Slide 11 en 12, 6 minuten: de zin.** Slide 11, de klas let op welke getallen vooraan staan; voor elke wissel voorspellen: "Welke getallen staan er na ronde 2 vooraan?" Twee klikken per ronde: eerst de kleinste van de rest (geel), dan de wissel. Na klik 2, 4 en 6 vraag ik: "Wat is er nu waar?" Klik 4: de 2 staat al op de goede plek, dus er is niets te wisselen. De zin blijft toch waar. Klik 9: het laatste getal is vanzelf het grootste. Nu krijgt de zin zijn naam: **invariant**.
 
 Slide 12, drie klikken, steeds met dezelfde vraag "Klopt de zin nog?":
 
@@ -108,7 +113,7 @@ Daarna: "Dit geldt voor elke lijst, ook die met dubbele getallen en de lege lijs
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje en ga ik pas verder als ongeveer 80% het goed heeft.
+Vijf controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje en ga ik pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -132,24 +137,33 @@ Wat de foute antwoorden betekenen:
 
 **Slide 16, 11 minuten.** Pas beginnen als moment 3, 4 en 5 goed gingen. Anders doe ik opdracht 3a klassikaal en kort ik het zelfstandig werken in.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 2a | `kleinste_getal` met startwaarde 100: tegenvoorbeeld | in de les | overslaan | 2 |
-| 2b, 2c | `plek_kleinste` (laatste getal overgeslagen) en een goede functie | in de les | in de les | 2 (havo), 3 (vwo) |
-| 3a | De zin invullen voor selection sort op 8 5 2 6 9 3 | in de les | huiswerk | 4 |
-| 3b | De redenering opschrijven (havo: invullen) | huiswerk | in de les | 3 |
-| 4a | Foute versie: in welke ronde klopt de zin niet meer | in de les | huiswerk | 3 |
-| 4b | Welke randlijst vangt de foute versie | huiswerk | huiswerk | 3 |
-| 5a, 5b | Insertion sort: welke zin klopt daar | extra | in de les | 5 |
-| 5c, 5d | Redeneren bij insertion sort; wisselgeld 4, 3, 1 | extra | huiswerk | 8 |
-| 6 | Binair zoeken: klopt het én stopt het | extra | huiswerk | 10 |
-| 7 | Python: repareer `plaats_sorteer` en test met veel lijsten | huiswerk | huiswerk | 15 |
+De instructie telt mee in de elf minuten en staat ook op de slide:
+
+- Wat: havo opdracht 2, 3a en 4a; vwo opdracht 2b, 2c, 3b, 5a en 5b.
+- Hoe: alleen, op papier. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: elf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee en geef opmerkingen, geen cijfer. Wat huiswerk is, doe je thuis.
+- Klaar: opdracht 7a en 7b op papier.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 2a | vastzetting | `kleinste_getal` met startwaarde 100: tegenvoorbeeld | in de les | overslaan | 2 |
+| 2b, 2c | verdieping | `plek_kleinste` (laatste getal overgeslagen) en een goede functie | in de les | in de les | 2 (havo), 3 (vwo) |
+| 3a | vastzetting | De zin invullen voor selection sort op 8 5 2 6 9 3 | in de les | huiswerk | 4 |
+| 3b | synthese | De redenering opschrijven (havo: invullen) | huiswerk | in de les | 3 |
+| 4a | vastzetting | Foute versie: in welke ronde klopt de zin niet meer | in de les | huiswerk | 3 |
+| 4b | verdieping | Welke randlijst vangt de foute versie | huiswerk | huiswerk | 3 |
+| 5a, 5b | verdieping | Insertion sort: welke zin klopt daar | extra | in de les | 5 |
+| 5c, 5d | verdieping | Redeneren bij insertion sort; wisselgeld 4, 3, 1 | extra | huiswerk | 8 |
+| 6 | verdieping | Binair zoeken: klopt het én stopt het | extra | huiswerk | 10 |
+| 7 | synthese | Python: repareer `plaats_sorteer` en test met veel lijsten | huiswerk | huiswerk | 15 |
 
 Wat past er in elf minuten? Alles gaat op papier, dus er hoeft geen computer op te starten; het uitdelen en beginnen zit in de tijden. Havo: 2a, 2b en 2c (4), 3a (4) en 4a (3) is 11. Vwo: 2b en 2c (3), 3b (3), 5a en 5b (5) is 11.
 
 Huiswerk: havo 3b, 4b en 7, ongeveer 25 minuten (de computer opstarten meegeteld). Vwo 3a, 4a, 4b, 5c, 6 en 7, ongeveer 40 minuten (4 + 3 + 3 + 4 + 10 + 15, de computer opstarten meegeteld); 5d is extra. De slotvraag van opdracht 2 ("weet je dan zeker dat het klopt?") stel ik klassikaal in de laatste halve minuut van het zelfstandig werken. Leerlingen die er niet aan toekomen, maken hem als huiswerk.
 
-Ik loop eerst langs de leerlingen die bij moment 3 of 4 een foute letter kozen.
+Wie bij moment 3, 4 of 5 onder de balk zat, werkt de eerste minuten met mij aan de makkelijkste opdracht van de route: 2a voor havo, 2b voor vwo. Daarna gaat die leerling zelfstandig verder. Ik loop eerst langs de leerlingen die bij moment 3 of 4 een foute letter kozen. Tijdens het rondlopen vraag ik naar de aanpak, niet naar het antwoord: bij opdracht 2 "Hoe controleer je dat?", bij opdracht 3 en 4 "Wat is je volgende stap?".
 
 ## Afsluiting (exit-ticket)
 
@@ -159,7 +173,7 @@ Ik loop eerst langs de leerlingen die bij moment 3 of 4 een foute letter kozen.
 2. Noem drie soorten lijsten die je altijd test. (doel 1; bijvoorbeeld leeg, één getal, dubbele getallen, al gesorteerd, omgekeerd, allemaal gelijk)
 3. Selection sort op 8 3 6 1: wat staat na ronde 2 vooraan? (doel 3; 1 en 3, want na ronde 2 staan de 2 kleinste vooraan)
 
-Na de les sorteer ik de briefjes op vraag 1. Wie "ja" schrijft, denkt nog dat tests bewijzen; die leerlingen komen in B1.9 opnieuw met tegenvoorbeelden in aanraking.
+Na de les noteer ik per antwoord het percentage. Vraag 1: niet zeker … %, ja … %. Vraag 2: drie goede soorten … %, minder … %. Vraag 3: 1 en 3 … %, anders … %. Ik sorteer de briefjes op vraag 1. Wie "ja" schrijft, denkt nog dat tests bewijzen. Is bij een vraag minder dan 80% goed, dan begin ik B1.9 met één wisbordvraag van dat soort, hoogstens twee minuten, en laat ik de leerlingen daarna pas aan de nieuwe stof beginnen.
 
 **Slide 18, vooruitblik.** Een routeplanner die bij elke kruising de kortste weg neemt: klopt dat altijd? In B1.9 zoeken ze een tegenvoorbeeld op een kaart. Die belofte staat in het lesplan van B1.9.
 
@@ -172,18 +186,24 @@ Na de les sorteer ik de briefjes op vraag 1. Wie "ja" schrijft, denkt nog dat te
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Veel geslaagde tests betekent dat het klopt | Antwoord A of D bij moment 1; "ja" op het exit-ticket | Slide 4: zes tests slaagden en toch zat er een fout in; slide 5: alles testen kan niet |
-| Het programma is goed als het bij mijn voorbeeld werkt | De leerling test één lijst en stopt | De zes soorten randlijsten |
-| Een randgeval is een rare of grote lijst | De leerling noemt een lijst van 1000 getallen | Een randlijst is een soort lijst waarbij een aanname van het algoritme niet meer opgaat |
-| De zin "na ronde k" gaat over het hele programma | De leerling controleert of de hele rij gesorteerd is (antwoord B bij moment 4) | De zin gaat over de voorste k plekken, niet over de rest |
-| Een invariant is een test | De leerling zegt: "ik voer de zin uit" | Het is een redenering voor elke lijst, geen controle op één lijst |
-| Een lege lijst is ongeldig | De leerling weigert rij 3 in te vullen | De eis zegt: geen getal kleiner dan het getal ervoor; dan is leeg gesorteerd |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Tegenvoorbeeld | tegenvoorbeeld | Eén invoer waarbij een programma een verkeerde uitvoer geeft | [3, 1, 3] bij `plaats_sorteer` | Een lijst waarbij het programma slaagt |
+| Randlijst | randlijst | Een van de zes vaste soorten lijst waarbij een aanname van het algoritme kan falen | De lege lijst | Een lijst van 1000 verschillende getallen |
+| De zin (vakterm: invariant) | de zin | Een uitspraak die vóór de eerste ronde waar is en na elke ronde waar blijft | Na ronde k staan de k kleinste vooraan | Een test die je op één lijst uitvoert |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Veel geslaagde tests betekent dat het klopt | Antwoord A of D bij moment 1; "ja" op het exit-ticket | Slide 4: de klas ziet zelf dat zes geslaagde tests een fout niet uitsluiten | Slide 4: zes tests slaagden en toch zat er een fout in; slide 5: alles testen kan niet | Hypothese |
+| Het programma is goed als het bij mijn voorbeeld werkt | De leerling test één lijst en stopt | Bij elke functie eerst vragen: welke soort lijst heb ik nog niet geprobeerd? | De zes soorten randlijsten | Hypothese |
+| Een randgeval is een rare of grote lijst | De leerling noemt een lijst van 1000 getallen | Randlijsten benoemen als vaste soorten (slide 9) | Een randlijst is een soort lijst waarbij een aanname van het algoritme niet meer opgaat | Hypothese |
+| De zin "na ronde k" gaat over het hele programma | De leerling controleert of de hele rij gesorteerd is (antwoord B bij moment 4) | Op slide 11 bij elke stap vragen: wat staat er vooraan? | De zin gaat over de voorste k plekken, niet over de rest | Hypothese |
+| Een invariant is een test | De leerling zegt: "ik voer de zin uit" | Slide 12 steeds beginnen met "Stel dat de zin klopt na ronde k" | Het is een redenering voor elke lijst, geen controle op één lijst | Hypothese |
+| Een lege lijst is ongeldig | De leerling weigert rij 3 in te vullen | Op slide 9 zeggen dat de eis bepaalt wat de lege lijst geeft | De eis zegt: geen getal kleiner dan het getal ervoor; dan is leeg gesorteerd | Hypothese |
 
 ## Materiaal
 
-- Unplugged-alternatief: [Doolhof](https://www.informaticaunplugged.nl/de-werkvormen/doolhof/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-NC-SA 4.0, ongeveer 15 minuten). Gebruik: de rechterhandregel werkt bij drie doolhoven en faalt bij het vierde: een tegenvoorbeeld vinden. Haal de PowerPoint en het werkblad van de site; ze staan bewust niet in deze map.
+- Unplugged-alternatief: [Doolhof](https://www.informaticaunplugged.nl/de-werkvormen/doolhof/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-NC-SA 4.0, ongeveer 15 minuten). Gebruik: de rechterhandregel werkt bij drie doolhoven en faalt bij het vierde: een tegenvoorbeeld vinden, dient doel 1. Haal de PowerPoint en het werkblad van de site; ze staan bewust niet in deze map.
 - Deck: `slides.md` in deze map (`npm run les -- B1.8` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.

@@ -8,7 +8,7 @@ De voorspelvraag: om alle a's in banaan te vinden bekijkt de computer **alle zes
 
 ## Opdracht 1
 
-**a.**
+**a.** (T1)
 
 | ronde | `teken` | `nieuw` |
 | --- | --- | --- |
@@ -19,7 +19,7 @@ De voorspelvraag: om alle a's in banaan te vinden bekijkt de computer **alle zes
 
 Uitvoer: `l-e-s-`
 
-**b.**
+**b.** (T1)
 
 | ronde | `teken` | `nieuw` |
 | --- | --- | --- |
@@ -31,7 +31,7 @@ Uitvoer: `l-e-s-`
 
 Uitvoer: `door`. Het teken komt steeds vóór wat er al was, dus het woord staat er achterstevoren.
 
-**c.**
+**c.** (T2)
 
 | ronde | `teken` | `beeld` |
 | --- | --- | --- |
@@ -48,6 +48,8 @@ Veelgemaakte fouten: `_p___` (gestopt na de eerste p), `pp` (de `else` vergeten)
 
 ## Opdracht 2
 
+Labels: a tot en met d (R), e tot en met g (T1).
+
 | | expressie | waarde |
 | --- | --- | --- |
 | a | `vak[0]` | `"i"` |
@@ -58,13 +60,13 @@ Veelgemaakte fouten: `_p___` (gestopt na de eerste p), `pp` (de `else` vergeten)
 | f | `len(zin)` | `8` |
 | g | `zin[3]` | `" "` (een spatie) |
 
-**h.** Acht rondes: één per teken. De spatie en het uitroepteken zijn ook tekens.
+**h.** (I) Acht rondes: één per teken. De spatie en het uitroepteken zijn ook tekens.
 
 Veelgemaakte fouten: bij b `"n"` (tellen vanaf 1), bij f `6` of `7` (de spatie of het uitroepteken niet meegeteld), bij g `"S"` (de spatie overgeslagen).
 
 ## Opdracht 3
 
-**a.**
+**a.** (T1)
 
 ```python
 zin = input("Typ een zin: ")
@@ -78,7 +80,7 @@ print("De letter", letter, "komt", aantal, "keer voor.")
 
 Bij `een kleine kikker` en `e` is het aantal 5. Bij `Een kleine kikker` is het 4: de hoofdletter `E` is een ander teken dan de kleine `e`. Opdracht 3c lost dat op.
 
-**b.**
+**b.** (T2)
 
 ```python
 naam = input("Wat is je naam? ")
@@ -97,7 +99,7 @@ Wie de naam zelf probeert te veranderen, bijvoorbeeld met `naam[3] = "_"`, krijg
 
 Veelgemaakte fouten: `nieuw = ""` in de lus (dan print het programma alleen `s`, het laatste teken), en de `else` vergeten (dan print het alleen de streepjes: `__`).
 
-**c.**
+**c.** (T2)
 
 ```python
 zin = input("Typ een zin: ")
@@ -117,7 +119,7 @@ Veelgemaakte fout: `zin.lower()` op een eigen regel, zonder `zin =` ervoor. Dan 
 
 ## Opdracht 4
 
-**a.**
+**a.** (T2)
 
 ```python
 getal = "2025"
@@ -131,7 +133,7 @@ Uitvoer: `9`.
 
 Met `totaal = totaal + teken` krijg je `TypeError: unsupported operand type(s) for +: 'int' and 'str'`: een getal en een tekst kun je niet optellen (D1.3). `int(teken)` maakt van het teken `"2"` het getal 2. Wie begint met `totaal = ""`, krijgt geen foutmelding en als uitvoer `2025`: dan is er geplakt en niet opgeteld.
 
-**b.**
+**b.** (I)
 
 ```python
 woord = input("Typ een woord: ")
@@ -148,13 +150,13 @@ else:
 
 ## Opdracht 5
 
-**a.** `pro`, `gram` en `amma`.
+**a.** (T1) `pro`, `gram` en `amma`.
 
-**b.** Het eerste getal is de index waar het stuk begint. Het tweede getal is de index waar het stopt, en dat teken zelf doet niet meer mee. `woord[3:7]` zijn de tekens met index 3, 4, 5 en 6. Dat is dezelfde regel als bij `range(3, 7)` uit D1.8: de stop doet niet mee. Het aantal tekens is stop min start.
+**b.** (I) Het eerste getal is de index waar het stuk begint. Het tweede getal is de index waar het stopt, en dat teken zelf doet niet meer mee. `woord[3:7]` zijn de tekens met index 3, 4, 5 en 6. Dat is dezelfde regel als bij `range(3, 7)` uit D1.8: de stop doet niet mee. Het aantal tekens is stop min start.
 
-**c.** `woord[2:3]` is `"o"`: alleen index 2. `woord[4:4]` is de lege tekst `""`: het stuk stopt waar het begint, dus er zit niets in.
+**c.** (T2) `woord[2:3]` is `"o"`: alleen index 2. `woord[4:4]` is de lege tekst `""`: het stuk stopt waar het begint, dus er zit niets in.
 
-**d.**
+**d.** (T2)
 
 ```python
 voornaam = input("Voornaam: ")
@@ -162,7 +164,7 @@ achternaam = input("Achternaam: ")
 print(voornaam[0] + achternaam[0])
 ```
 
-**e.**
+**e.** (T2)
 
 ```python
 naam = input("Naam: ")
@@ -172,6 +174,8 @@ print(naam[0:3] + "...")
 Bij een naam van twee tekens, zoals `Jo`, geeft `naam[0:3]` geen foutmelding: je krijgt gewoon `Jo`. Een stuk mag voorbij het einde wijzen, een losse index niet. Een leerling die dat ontdekt, heeft goed getest.
 
 ## Opdracht 6
+
+(T2) De geheimtaal is een nieuwe situatie van het opbouwrecept; de vraag over de lengte is (I).
 
 ```python
 zin = input("Typ een zin: ")
@@ -196,7 +200,7 @@ Veelgemaakte fout: drie losse `if`'s in plaats van `if`, `elif`, `elif`, `else`.
 
 ## Opdracht 7
 
-Eén mogelijke oplossing:
+(I) Eén mogelijke oplossing:
 
 ```python
 woord = "banaan"
@@ -231,7 +235,8 @@ Punten om op te letten: de regel `beeld = ""` staat in de `while`-lus en vóór 
 
 ## Exit-ticket
 
-1. `stad[1]` is `"w"` (de Z heeft index 0). `len(stad)` is 6.
-2. `ppeenn`. Elke ronde komt het teken er twee keer achter. Wie `pen` schrijft, plakt het teken één keer. Wie `nn` schrijft, denkt dat `uit` elke ronde opnieuw begint.
-3. Python stopt met een `TypeError`: een tekst kun je niet veranderen. Je bouwt een nieuwe tekst op. Bijvoorbeeld: begin met een lege tekst, loop door het woord, plak bij de `k` een `b` erachter en bij elk ander teken het teken zelf. Ook goed: `nieuw = "b" + woord[1] + woord[2] + woord[3]`, of gewoon `woord = "baas"` (het vakje krijgt dan een heel nieuwe tekst).
-4. Eigen antwoord. Sorteer op vraag 2: wie het opbouwen nog niet heeft, krijgt opdracht 1 opnieuw mee.
+1. (R, doel 1) `stad[1]` is `"w"` (de Z heeft index 0). `len(stad)` is 6. Veelgemaakte antwoorden: `"Z"` en 5 of 7 (vanaf 1 geteld).
+2. (T1, doel 2) `ppeenn`. Elke ronde komt het teken er twee keer achter. Wie `pen` schrijft, plakt het teken één keer. Wie `nn` schrijft, denkt dat `uit` elke ronde opnieuw begint.
+3. (T2, doel 3) Python stopt met een `TypeError`: een tekst kun je niet veranderen. Je bouwt een nieuwe tekst op. Bijvoorbeeld: begin met een lege tekst, loop door het woord, plak bij de `k` een `b` erachter en bij elk ander teken het teken zelf. Ook goed: `nieuw = "b" + woord[1] + woord[2] + woord[3]`, of gewoon `woord = "baas"` (het vakje krijgt dan een heel nieuwe tekst).
+   Veelgemaakte antwoorden: "dat kan wel, `woord[0]` wordt dan b" (de leerling denkt dat een tekst verandert zoals een lijst) en een `TypeError` zonder te zeggen hoe het wel moet.
+4. Eigen antwoord, geen label. Wie bij vraag 2 het opbouwen nog niet heeft, krijgt opdracht 1 opnieuw mee.

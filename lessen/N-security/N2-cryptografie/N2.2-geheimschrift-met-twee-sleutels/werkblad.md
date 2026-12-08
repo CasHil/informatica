@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Alle namen, berichten en organisaties in dit werkblad zijn verzonnen.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 **Woorden van vandaag**
 
 | Woord | Wat het betekent |
@@ -13,7 +15,7 @@ Alle namen, berichten en organisaties in dit werkblad zijn verzonnen.
 | valdeur | een bewerking die heen makkelijk is en terug heel moeilijk, behalve voor wie het geheim kent |
 | hybride | eerst een sleutelpaar om een sleutel af te spreken, daarna die gedeelde sleutel voor alle gegevens |
 
-**De vier vragen bij elke keuze** (hulpkaart):
+**De vier vragen bij elke keuze:**
 
 1. Hoeveel mensen zijn het?
 2. Kennen ze elkaar? Kunnen ze een sleutel afspreken?
@@ -124,13 +126,13 @@ def aantal_sleutels(n):
 print(aantal_sleutels(5))
 ```
 
-**a.** Voorspel de uitvoer. Typ de code en controleer.
+**a.** (traceren) Voorspel de uitvoer. Typ de code en controleer.
 
-**b.** Schrijf een `for`-lus die voor 2 tot en met 10 mensen een regel print, zoals `5 mensen: 10 sleutels`.
+**b.** (schrijven) Schrijf een `for`-lus die voor 2 tot en met 10 mensen een regel print, zoals `5 mensen: 10 sleutels`.
 
-**c.** Schrijf een `while`-lus die zoekt bij hoeveel mensen het aantal gedeelde sleutels voor het eerst groter is dan 1000.
+**c.** (schrijven) Schrijf een `while`-lus die zoekt bij hoeveel mensen het aantal gedeelde sleutels voor het eerst groter is dan 1000.
 
-**d. (vwo)** Pas de lus aan voor het eerste aantal mensen met meer dan een miljoen gedeelde sleutels.
+**d. (vwo)** (schrijven) Pas de lus aan voor het eerste aantal mensen met meer dan een miljoen gedeelde sleutels.
 
 ## Opdracht 6: extra, de valdeur in Python (computer)
 
@@ -149,11 +151,11 @@ print(kluizen["Sam"])
 print(naam_bij_nummer(393))
 ```
 
-**a.** Voorspel de uitvoer van beide `print`-regels. Typ de code en controleer. Welke kant is makkelijk en welke kant kost stappen?
+**a.** (traceren) Voorspel de uitvoer van beide `print`-regels. Typ de code en controleer. Welke kant is makkelijk en welke kant kost stappen?
 
-**b.** Maak de tweede lijst, de valdeur. Maak een lege dictionary `omgekeerd = {}` en vul die met een `for`-lus zodat `omgekeerd[393]` de naam geeft. Hoeveel stappen kost nummer naar naam nu?
+**b.** (schrijven) Maak de tweede lijst, de valdeur. Maak een lege dictionary `omgekeerd = {}` en vul die met een `for`-lus zodat `omgekeerd[393]` de naam geeft. Hoeveel stappen kost nummer naar naam nu?
 
-**c.** Het maken van `omgekeerd` kost één keer alle namen doorlopen. Waarom lukt dat bij een echt slot niet, terwijl het hier wel lukt?
+**c.** (uitleggen) Het maken van `omgekeerd` kost één keer alle namen doorlopen. Waarom lukt dat bij een echt slot niet, terwijl het hier wel lukt?
 
 ## Exit-ticket (op een briefje)
 

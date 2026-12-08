@@ -36,6 +36,8 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit R1.3 (een toestand verandert per tijdsta
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is B: 90 min 0,03 keer 70 is 87,9. De kamer is 20 graden, het verschil is 70.
 Wie A kiest, ziet niet dat de regel de waarde verandert. Wie C kiest, geeft alleen de daling. Wie D kiest, geeft het verschil met de kamer.
+Mondeling, uit D1.14, een traceervraag: getallen = [4, 7, 1], totaal = 0, dan for i in range(len(getallen)) met totaal = totaal + getallen[i] erin. "Wat is totaal aan het eind?" Twaalf. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Wie 3 zegt, geeft len(getallen); wie 1 zegt, pakt alleen het laatste element.
+Staat in het exit-ticket van R2.2 dat veel leerlingen rij, kolom of index verwarden, dan laat ik hier eerst op het bord zien dat een index bij 0 begint.
 Brug: "Dit is een model van afkoelende thee. Maar klopt het ook? Daar gaat deze les over."
 -->
 
@@ -55,6 +57,7 @@ clicks: 2
 ONTDEKKEN (0:03 tot 0:07). De punten zijn metingen van een kop thee, elke vijf minuten. Zeg erbij dat ze verzonnen zijn, maar gemaakt zoals echte metingen.
 Klik 1: model A (donker). Klik 2: model B (geel). Voor de tweede klik vraag ik: "Wat verwacht je van een tweede model met een andere factor?"
 Na klik 2 schrijft iedereen op het wisbordje A of B, op mijn teken tegelijk omhoog. Ik tel de bordjes hardop. Waarschijnlijk is de klas verdeeld.
+De klas let op of de lijn boven of onder de punten loopt en hoe dicht hij bij het begin zit. Een leerling per kamp verklaart zijn keuze.
 Zeg nog niet wat goed is. Vraag één leerling per kamp: "Waarom?" Verwachte argumenten: "A zit boven, B zit eronder", "B zit aan het begin dichterbij".
 -->
 
@@ -85,15 +88,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Afwijkingen berekenen en twee modellen vergelijken
-- Een instelling afstellen op metingen
-- Uitleggen waarom je op nieuwe metingen toetst
+- Berekenen: de gemiddelde afwijking van een model
+- Afstellen: de factor met kleinste afwijking kiezen
+- Uitleggen: waarom je op nieuwe metingen toetst
 
 </Stagger>
 
 <!--
 DOELEN (0:10 tot 0:11). De doelen komen na de ontdekking: de leerlingen hebben net zelf gemerkt dat het oog niet genoeg is.
 Waarom dit ertoe doet: een model is pas bruikbaar als je weet hoe ver je het mag geloven. Dat is het verschil tussen een mooi plaatje en een antwoord.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria.
 Doel 1 controleer ik bij CONTROLE 1 en 2 en bij opdracht 1, doel 2 bij opdracht 2 en in het exit-ticket, doel 3 bij CONTROLE 3 en in het exit-ticket.
 -->
 
@@ -216,6 +220,7 @@ clicks: 5
 <!--
 UITLEG stap 3 (0:22 tot 0:24). Eén nieuw idee: afstellen. Elke klik is één proef met een andere factor; onder de grafiek staat de gemiddelde afwijking.
 Voorspel vóór klik 2 (factor = 0,025): "Hoger of lager dan 6,1?" Klik 3 (0,030): zelfde vraag t.o.v. 1,7. De afwijking daalt en stijgt weer: het beste zit ertussen.
+De klas let op het getal onder de grafiek; een leerling verklaart waarom de afwijking eerst daalt en dan weer stijgt.
 Klik 5 laat factor = 0,027 zien, met 0,6 graden: bijna door alle punten. Zeg: "De factor is een instelling. Je kiest hem zo dat het model bij de metingen past. Dat heet afstellen."
 -->
 
@@ -293,6 +298,7 @@ clicks: 2
 
 <!--
 UITLEG stap 4, vervolg (0:29 tot 0:31). Dezelfde thee, nu in een glas (nieuwe, verzonnen metingen). Voor klik 1: "Past factor = 0,028 ook hier?" Wisbordje ja of nee, of laat handen opsteken.
+De klas let op de richting van de afwijkingen; een leerling verklaart waarom het glas anders is dan de mok.
 Klik 1: nee, gemiddelde afwijking 6,9 graden. Het model zit steeds te hoog: het glas koelt sneller af.
 Klik 2: met factor = 0,039 past het weer (0,3). De formule blijft gelden, maar factor hoort bij de beker en de omstandigheden waar je hem voor bepaalde. Dat is dezelfde les als de vorige slide: nieuwe metingen kunnen een nieuwe situatie zijn.
 -->
@@ -327,14 +333,17 @@ Wie 0,0 of een klein getal schrijft, rekent met plus en min. Wie 11,2 schrijft, 
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Opdracht 2: een factor kiezen
-- Opdracht 3: toetsen op nieuwe metingen
-- Vwo: ook opdracht 4, het glas
+- Opdracht 2 en 3, vwo ook 4a
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Opdracht 4 of 5d
 
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:46). Alleen starten als controle 3 en 4 goed gingen. Anders eerst opdracht 1 samen afmaken en de tijd inkorten.
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 3 en 4 goed gingen. Anders maak ik eerst opdracht 1 samen af en kort ik de tijd in.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4 of 5d).
+Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 2a. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Havo: opdracht 2 en 3 (samen ongeveer 8 minuten). Vwo: opdracht 2, 3 en 4a (ongeveer 9 minuten). Opdracht 5 (computer) en 6 zijn huiswerk.
 Ik loop eerst langs wie bij controle 2 of 4 twijfelde.
 -->
@@ -353,5 +362,5 @@ Bij vraag 2: de factoren 0,025, 0,030 en 0,035 geven die gemiddelde afwijkingen.
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Alleen schrijven.
 Vraag 1 (doel 1): 6 gedeeld door 4 is 1,5. Vraag 2 (doel 2): factor = 0,025 geeft 1,7, 0,030 geeft 2,0, 0,035 geeft 5,1. Probeer een waarde tussen 0,025 en 0,030. Goed is ook: "kleiner dan 0,030 maar groter dan 0,020".
 Vraag 3 (doel 3): omdat het model al klopt voor de metingen waarmee je afstelde; of omdat de situatie anders kan zijn.
-Ik sorteer de briefjes na de les op vraag 1 en 3. Vooruitblik (0:49 tot 0:50): vandaag klopte de uitkomst steeds. Volgende les is er toeval in het model, en geeft een run elke keer iets anders.
+Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 1 goed, dan begin ik R2.4 met één extra rekenvoorbeeld met plus, min en abs. Heeft minder dan 80% vraag 3 goed, dan laat ik aan het begin van R2.4 de laatste klik van slide 13 nog eens zien. Vooruitblik (0:49 tot 0:50): vandaag klopte de uitkomst steeds. Volgende les is er toeval in het model, en geeft een run elke keer iets anders.
 -->

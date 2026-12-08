@@ -32,6 +32,7 @@ A is 01000001. Het tweede bit van rechts draait om.
 VOORKENNIS (0:00 tot 0:03). Ophalen uit C4.1 en C4.4: A is 65, een byte is acht bits.
 Iedereen rekent, schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op. Daarna klikken.
 Goed: C. 01000011 is 64 plus 2 plus 1 is 67, en 67 is C. Wie B kiest, telt gewoon 1 bij 65 op (66 is 01000010: dat zijn twee bits die veranderen). Wie D kiest, telt 3 op. Wie A kiest, ziet geen verandering. Draait het laatste bit om, dan wordt het 64, een @.
+Tweede vraag mondeling, uit D1.4: "Wat geeft 7 % 2, en wat zegt dat over het getal?" (1: het getal is oneven). Dat heb ik straks nodig bij even en oneven.
 Vorige les eindigde met de vraag "wat als er een bit omvalt?". Dit is het antwoord op die vraag, stap voor stap.
 Zeg: één bit onderweg en je krijgt een andere letter, en niemand ziet het. Hoe merk je dat dan? Dat is de les.
 -->
@@ -72,6 +73,7 @@ clicks: 1
 
 <!--
 ONTDEKKEN (0:07 tot 0:10). Tweetallen, twee minuten, op de slide. De opdracht: "Welke kaart is omgedraaid? Hoe weet je dat?" Voor de klik: schrijf je antwoord en je reden.
+Waarop de klas let: het aantal zwarte kaarten per rij en per kolom. Na klik 1 verklaart een leerling waarom de fout op het kruispunt zit.
 Wat ik verwacht: leerlingen tellen de zwarte kaarten per rij en per kolom. Sommigen zien het meteen: elke rij en kolom had een even aantal, en nu zijn precies één rij en één kolom oneven. Loop rond en luister naar "even" en "oneven".
 Klik 1: de totalen en het kruispunt. De omgedraaide kaart zit in rij 2, kolom 3.
 Vraag: "Wat is de truc?" Een leerling zegt het in eigen woorden. Pas daarna slide 6.
@@ -98,15 +100,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een pariteitsbit berekenen en controleren
-- Een omgevallen bit zoeken en herstellen
-- Het controlegetal van een streepjescode uitrekenen
+- Berekenen: het pariteitsbit van een rij
+- Herstellen: een omgevallen bit in een rooster
+- Uitrekenen: het controlegetal van een nummer
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). Ze volgen bewust na het ontdekken, anders verklap ik de truc.
 Waarom dit ertoe doet: elk bestand dat je downloadt en elke streepjescode in de winkel gebruikt dit idee. Zonder dit gaat er onderweg stilletjes iets mis.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Doel 1 controleren we op slide 9 en 10. Doel 2 op slide 12 en 13. Doel 3 op slide 16, 17 en 18, en in het exit-ticket.
 -->
 
@@ -123,6 +126,7 @@ UITLEG stap 1 (0:12 tot 0:16). Eén idee: een pariteitsbit bij één rij bits, e
 Voor elke klik zeg ik wat er gaat gebeuren en laat de klas voorspellen.
 Klik 1: "Hoeveel enen?" Vijf. Oneven. Klik 2: de pariteitsbit erbij: 1, zodat het aantal enen even is, zes. Even pariteit. Zo spreken we dit af. Klik 3: onderweg kantelt één bit (gele rand). Klik 4: de ontvanger telt: zeven, oneven. Alarm. Maar welk bit? Dat weet hij niet. Hij kan het alleen opnieuw laten sturen.
 Klik 5: twee bits kantelen en het aantal is weer even. Geen alarm. Eén pariteitsbit ontdekt één fout, geen twee.
+Waarop de klas let: het aantal enen bij elke klik. Na klik 5 verklaart een leerling waarom twee fouten niet opvallen.
 Niet erbij: oneven pariteit en pariteit in de praktijk (zoals ECC-geheugen).
 -->
 
@@ -168,6 +172,7 @@ clicks: 4
 <!--
 UITLEG stap 2 en VOORDOEN, hardop denken (0:18 tot 0:21). Eén idee: een pariteitsbit in twee richtingen wijst de plek van de fout aan. De fout zit in rij 3, kolom 4 (het kruispunt van de gele rij en kolom).
 Klik 1: "Eén kaart is omgedraaid. Ik zie niet welke." Klik 2: "Ik tel de zwarte kaarten per rij. Een rij moest even zijn. Rij 3 is oneven, de fout zit dus ergens in rij 3." Klik 3: "Nu de kolommen. Kolom 4 is oneven. De fout zit dus in kolom 4." Klik 4: "Rij 3 én kolom 4: de fout zit op het kruispunt. Ik draai die kaart terug. De fout is hersteld."
+Waarop de klas let: welke rij en welke kolom oneven zijn. Een leerling verklaart waarom het kruispunt de foute kaart is.
 Zeg erbij: bij één bit weet je alleen dat het fout is. Met twee richtingen weet je ook waar, en dan hoef je het niet opnieuw te laten sturen. Dat heet fouten herstellen.
 Niet erbij: de Hamming-code (vwo-opdracht 5 gaat over de kosten).
 -->
@@ -227,6 +232,7 @@ clicks: 5
 <!--
 UITLEG stap 3 en VOORDOEN, hardop denken (0:24 tot 0:27). Eén idee: het controlegetal van een EAN-13. Een EAN-13 is de streepjescode op producten, ook een ISBN-13 van een boek werkt zo (nakijken: GS1, bron onderaan het lesplan). Dit nummer is verzonnen.
 Klik 0: "Dit zijn de eerste twaalf cijfers." Klik 1: "Ik zet er wisselend 1 en 3 onder: het eerste cijfer maal 1, het tweede maal 3, enzovoort." Klik 2: "Ik vermenigvuldig elk cijfer met zijn gewicht." Klik 3: "Ik tel alles op: 89." Klik 4: "Het volgende tiental is 90. Het verschil is 1: dat is het controlegetal." Klik 5: "Dat cijfer zet ik erachter. Dit is een nummer van dertien cijfers."
+Waarop de klas let: het getal dat bij de som tot het volgende tiental hoort. Een leerling verklaart waarom de scanner met dertien cijfers een veelvoud van 10 verwacht.
 De scanner doet dezelfde som met de dertien cijfers: de uitkomst moet een veelvoud van 10 zijn. Zo niet, dan is er iets misgegaan.
 Niet erbij: andere controlegetallen zoals bij ISBN-10 (modulo 11).
 -->
@@ -298,12 +304,21 @@ Minder dan 80% goed: nog één nummer op het bord, 200472015836, uitkomst 0.
 
 - Havo: opdracht 2 en 3b, 3c
 - Vwo: opdracht 3b, 3c, 2c en 4
-- Twijfel je over pariteit? Begin met 1
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Twijfel je over pariteit? Begin met 1. Klaar? Opdracht 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 3, 5 en 6 goed gingen.
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 3, 5 en 6 goed gingen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6, als de computer er staat).
+Wie bij controle 3, 5 of 6 fout had, werkt eerst met mij aan opdracht 1 (vwo: 2a). Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
 Budget: havo opdracht 2a en 2b (4 min), 2c (2 min), 3b en 3c (4 min). Vwo: 3b en 3c (3 min), 2c (2 min), 4a en 4b (5 min). De rest is huiswerk. Opdracht 6 (Python) heeft een computer nodig en is extra.
 -->
@@ -320,7 +335,7 @@ Budget: havo opdracht 2a en 2b (4 min), 2c (2 min), 3b en 3c (4 min). Vwo: 3b en
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 (doel 1): drie enen, dus pariteitsbit 1: 10001011. 2 (doel 2): de kaart in rij 1, kolom 3, draai die om. 3 (doel 3): producten 2, 0, 0, 24, 4, 18, 1, 27, 5, 9, 7, 6: som 103, naar 110 is 7.
-Ik sorteer de briefjes na de les op vraag 3.
+Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 3, dan reken ik aan het begin van de volgende les één nummer samen met de klas uit en geef ik extra oefening mee als huiswerk.
 -->
 
 ---

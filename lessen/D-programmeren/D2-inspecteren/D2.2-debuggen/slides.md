@@ -40,6 +40,8 @@ Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is A: line 3, en de laatste regel zegt dat Python de naam naan niet kent. Python doet zelfs een voorstel.
 Wie B kiest, leest de melding niet en begint bovenaan in zijn programma. Wie C kiest, leest het regelnummer wel en de laatste regel niet. Wie D kiest, denkt dat het programma gewoon doorloopt: een foutmelding betekent dat het gestopt is.
 Brug: "Deze fout wijst Python zelf aan. Vandaag: fouten waarbij Python minder helpt."
+Dit is een uitlegvraag. Wie fout zit, kan nog geen melding lezen.
+Tweede vraag mondeling, uit D1.13 (een eerdere unit): "Een lijst heeft vier elementen. Welke melding krijg je bij lijst[4]?" Antwoord: een IndexError, want het laatste element heeft index 3. Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 -->
 
 ---
@@ -84,7 +86,8 @@ ONTDEKKEN (0:07 tot 0:10). Per versie eerst handen: "Wie had dat Som: op het sch
 Klik 1: de dubbele punt ontbreekt. Python leest eerst het hele programma en begint niet eens. Ook regel 1 en 2 draaien niet. Melding: SyntaxError: expected ':'.
 Klik 2: een typfout in een naam op de laatste regel. Het programma start, print Som: 21 en struikelt dan pas. Melding: NameError.
 Klik 3: geen melding. Het programma loopt tot het eind en zegt met een stalen gezicht 3.0.
-Vraag d van het werkblad: "Welke van de drie is het gevaarlijkst?" Laat twee leerlingen antwoorden met een reden. Ik zoek: de derde, want niemand waarschuwt je.
+De klas let per versie op twee dingen: komt Som: op het scherm, en komt er een melding.
+Vraag d van het werkblad: "Welke van de drie is het gevaarlijkst?" Laat twee leerlingen antwoorden met een reden; een van hen verklaart waarom. Ik zoek: de derde, want niemand waarschuwt je.
 -->
 
 ---
@@ -106,14 +109,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Zeggen welke soort fout je voor je hebt
-- Een foutmelding met meerdere lagen lezen
-- Een denkfout opsporen in vijf vaste stappen
+- Benoemen: syntaxfout, uitvoeringsfout of denkfout
+- Aanwijzen: de foutregel in een melding
+- Opsporen: denkfout met prints in vijf stappen
 
 </Stagger>
 
 <!--
 DOELEN (0:10 tot 0:11). De doelen komen bewust na de drie kapotte programma's: de leerlingen hebben het verschil dan zelf gezien.
+Per doel staan het werkwoord en het criterium op de slide: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: elk programma dat je schrijft heeft eerst fouten. In het practicum heb je gemerkt hoeveel tijd zoeken kost. Wie een vaste aanpak heeft, zoekt minuten in plaats van uren, en hoeft niet te wachten tot iemand komt helpen.
 -->
 
@@ -276,8 +280,9 @@ UITLEG stap 3 en VOORDOEN, hardop denken (0:22 tot 0:29). Eén nieuw idee: een d
 De eis: het eindcijfer is het gemiddelde van je cijfers, waarbij het laagste cijfer niet meetelt.
 Eén klik per denkstap; de zinnen staan onder het beeld en in het lesplan.
 Klik 1, naspelen: de fout opnieuw laten gebeuren met een kleine invoer die ik uit mijn hoofd kan narekenen. (In D1 was naspelen een programma op het bord uitvoeren; hier is het de naam van stap 1.) Zonder verwachte uitkomst weet ik niet eens dat het fout is.
-Vóór klik 3: "Wat komt er uit de print?" De klas zegt het, dan klik ik. Eerst voorspellen, dan kijken.
-Na klik 3: "Hoeveel regels heb ik in één keer weggestreept?" Zeven. Dit is hoger of lager uit het raadspel (D1.9): elke print gooit een stuk weg. Het zoekgebied uit het practicum (D1.23) was negen regels en is nu nog twee.
+Ik loop de code regel voor regel na en zeg de waarden hardop. Haakt de klas af, dan ga ik terug naar de vorige klik en laat ik een leerling de verwachte waarde narekenen.
+Vóór klik 3: "Wat komt er uit de print?" De klas zegt het, dan klik ik. Eerst voorspellen, dan kijken. De klas let op welke regels in één keer wegvallen.
+Na klik 3: een leerling verklaart waarom de fout nu in regel 8 of 9 zit. "Hoeveel regels heb ik in één keer weggestreept?" Zeven. Dit is hoger of lager uit het raadspel (D1.9): elke print gooit een stuk weg. Het zoekgebied uit het practicum (D1.23) was negen regels en is nu nog twee.
 Klik 5: een vermoeden is een zin met "want". Ik verander nog niets.
 Klik 6: één ding veranderen, niet drie tegelijk. Anders weet ik niet wat hielp.
 Klik 7: na de klik reken ik met de klas een tweede invoer na: [8, 2, 6, 10]. De 2 valt af, 8 + 6 + 10 = 24, gedeeld door 3 is 8.0. Het programma geeft ook 8.0.
@@ -330,16 +335,23 @@ Minder dan 80% goed: de drie prints samen nalopen op het bord, met wegstrepen.
 
 # Nu jij: zoek zelf de fout
 
-- Iedereen: eerst opdracht 1d en 1e
-- Havo: opdracht 2, dan 3a t/m 3d
-- Vwo: opdracht 3a t/m 3d, dan 4
-- Eerst voorspellen, dan pas uitvoeren
+- Eerst 1d en 1e
+- Havo: 2, dan 3a t/m 3d
+- Vwo: 3a t/m 3d, dan 4
+- Eerste twee minuten: geen hulp
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Vast? Hulpkaart, dan buur, dan ik. Klaar? Opdracht 6.
+
+</div>
 
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:45). Alleen starten als controle 4 goed ging. Anders eerst opdracht 1d en 1e samen.
-Iedereen maakt eerst opdracht 1d en 1e af (vermoeden en herstel). Ik loop eerst langs de leerlingen die bij controle 4 geen 10 hadden.
+ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 4 goed ging. Anders doe ik eerst opdracht 1d en 1e samen.
+Ik zeg de zes punten: wat (eerst 1d en 1e, dan de route; wie bij controle 4 onder de balk bleef, werkt eerst met mij aan 1d en 1e), hoe (alleen, de eerste twee minuten zonder hulp, eerst voorspellen en dan uitvoeren), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee en geef geen cijfer; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik loop eerst langs de leerlingen die bij controle 4 geen 10 hadden. Over de aanpak vraag ik: "Waarom zet je de print juist daar?"
 Wie mij roept met "hij doet het niet", krijgt drie vragen terug: "Welke soort fout? Wat verwachtte je? Waar heb je een print gezet?"
 Wie een fout herstelt door drie dingen tegelijk te veranderen: "Welke van de drie hielp?"
 Huiswerk: havo opdracht 3e en 3f en opdracht 4a tot en met 4c (computer). Vwo opdracht 3e en 3f, de rest van opdracht 4 en opdracht 5. Klaar? Opdracht 6.
@@ -370,7 +382,7 @@ IndexError: list index out of range
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1. een uitvoeringsfout: er is een melding met regelnummers van aanroepen, het programma was dus gestart (doel 1). 2. regel 9, het onderste blok (doel 2). 3. naspelen met een vaste invoer waarvan je de uitkomst kent, en dan inperken met een print halverwege (doel 3).
-Ik sorteer de briefjes na de les op vraag 3: wie "de code nog eens doorlezen" of "het aan iemand vragen" schrijft, heeft de aanpak nog niet. Dat bepaalt hoeveel ik in D2.3 herhaal bij de ophaalvraag.
+Na de les noteer ik per antwoord het percentage, bij vraag 3: naspelen … %, een print halverwege erbij … %, de code doorlezen of het vragen … %. Is minder dan 80% goed bij vraag 1, dan neem ik de drie soorten aan het begin van D2.3 uitgebreider door bij de ophaalvraag. Is minder dan 80% goed bij vraag 3, dan laat ik de klas daar eerst de vijf stappen noemen.
 -->
 
 ---

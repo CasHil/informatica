@@ -2,11 +2,13 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 **De case: Fietsklik.** Fietsklik is een app waarmee je een deelfiets huurt bij een station. Het scherm "Fiets huren" is nieuw gemaakt. De app is bedoeld voor mensen die voor het eerst in een stad zijn (bezoekers, toeristen), die de app nog nooit gebruikten.
 
 Een testplan heeft vijf vakken: **1 Vraag, 2 Testers, 3 Taak, 4 Draaiboek, 5 Proefronde**.
 
-## Opdracht 1: schrijf het scenario (samen met slide 15)
+## Opdracht 1: schrijf het scenario (samen met slide 16)
 
 Je wilt morgenochtend om acht uur een fiets bij het station. Schrijf een taak: een doel in een situatie, zonder woorden van het scherm.
 
@@ -20,7 +22,7 @@ Check jezelf: staat er een **doel**? Een **situatie**? Staat er géén woord als
 
 Vul de vijf vakken in. De scenario-zin van opdracht 1 mag je gebruiken bij vak 3.
 
-**1 Vraag.** *Havo, vul in:* Kunnen ............................................ binnen ............ zonder hulp ............................................? Gelukt bij ............ van de ............ testers.
+**1 Vraag.** Dit is je testvraag, met het succescriterium erin (wanneer is het gelukt, bij hoeveel testers). *Havo, vul in:* Kunnen ............................................ binnen ............ zonder hulp ............................................? Gelukt bij ............ van de ............ testers.
 
 *Vwo:* schrijf de vraag zelf. Zet erin: wie, welke taak, wanneer gelukt, hoeveel testers.
 
@@ -65,7 +67,7 @@ Wat betekent dit voor de zin "vijf testers is genoeg"? Schrijf één zin.
 
 ...............................................................................................
 
-**b. (Python, huiswerk)** Schrijf een programma met een `while`-lus dat voor p = 0,5, 0,31, 0,1 en 0,05 print hoeveel testers je minstens nodig hebt om het probleem met een kans van minstens 0,8 te vinden. Begin bij n = 1 en tel op tot het lukt.
+**b. (schrijven, Python, huiswerk)** Schrijf een programma met een `while`-lus dat voor p = 0,5, 0,31, 0,1 en 0,05 print hoeveel testers je minstens nodig hebt om het probleem met een kans van minstens 0,8 te vinden. Begin bij n = 1 en tel op tot het lukt.
 
 ## Opdracht 4: proefronde thuis (huiswerk)
 

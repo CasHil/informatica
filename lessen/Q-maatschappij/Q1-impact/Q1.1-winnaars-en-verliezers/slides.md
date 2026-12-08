@@ -32,6 +32,22 @@ Uit F3.3. Schrijf de letter op je wisbordje.
 VOORKENNIS (0:00 tot 0:03). Ophalen uit F3.3 (de slimme deur). Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken.
 Goed: D. Wie A kiest, noemt één belanghebbende (de leverancier uit F3.3), niet het woord voor alle. Wie B of C kiest, kent het woord niet meer: slide 7 van F3.3 erbij pakken.
 Brug: "In F3.3 ging het om één school. Vandaag gaat het om een hele wijk, en om mensen die de techniek niet eens gebruiken."
+Tweede vraag, mondeling, uit F2.1: "Een chat bewaart berichten voor altijd. Is dat een kan of een vinden?" Een kan: de techniek maakt het mogelijk. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie het niet weet, krijgt het verschil kan en vinden uit F2.1 nog één keer te horen.
+-->
+
+---
+
+# Dit gaat de komende lessen over
+
+- Vandaag: wie wint en wie verliest
+- Werk: wat machines met banen doen
+- Nieuws: bubbels, nepnieuws en democratie
+- Tien jaar vooruit: effecten voorspellen
+
+<!--
+OVERZICHT (0:02 tot 0:03). Eerste les van het thema, dus eerst de lijn van het geheel.
+Ik zeg: "In dit thema leer je de gevolgen van techniek voor mensen verklaren en voorspellen. Eén vraag loopt erdoorheen: wie wint er, en wie levert iets in?"
+Vandaag het idee van winnaars en verliezers. Daarna werk, dan nieuws, en als laatste vooruitkijken. Ik kondig niets aan dat niet in de lessen van dit thema staat.
 -->
 
 ---
@@ -58,7 +74,7 @@ Nog niets over winnaars of verliezers zeggen.
 
 <!--
 ONTDEKKEN (0:04 tot 0:06). Voorspellen vóór kijken. Iedereen schrijft een letter op het wisbordje en steekt op. Ik tel op het bord, ik zeg niets.
-De meeste leerlingen kiezen A of C. In het model (slide 5) is het goede antwoord bij de eerste bestuurder B: hij wordt sneller (13 minuten) en de rest ook (28 minuten in plaats van 30). Ik zeg het nu niet.
+De meeste leerlingen kiezen A of C. In het model (slide 6) is het goede antwoord bij de eerste bestuurder B: hij wordt sneller (13 minuten) en de rest ook (28 minuten in plaats van 30). Ik zeg het nu niet.
 -->
 
 ---
@@ -77,6 +93,7 @@ Klik 1: één app, die bestuurder doet er 13 minuten over, de overige negen 28. 
 Klik 2: drie apps, 15 en 24 minuten.
 Klik 3: zes apps, 18 minuten voor iedereen. Het voordeel van de app is weg. Vraag: "Waarom stopt het bij zes?" (bij de zevende zou de woonstraat 19 minuten kosten en de hoofdweg 18).
 Klik 4: de balans. Bestuurders: van 30 naar 18 minuten. Bewoners van de woonstraat: van 0 naar 6 auto's langs de deur, en zij hebben de app nooit gebruikt.
+Ik zeg waarop de klas let: de reistijd van wie geen app heeft en het aantal auto's in de woonstraat. Na klik 3 verklaart een leerling waarom het bij zes apps stopt, en na klik 4 zegt een tweede leerling in eigen woorden wie er verliest.
 Zeg erbij: dit is een speelgoedmodel. Het laat zien wat er kan gebeuren, niet wat in een echte wijk gebeurt (kan en vinden uit F2.1).
 -->
 
@@ -99,15 +116,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Winnaars en verliezers noemen, ook zonder app
-- Bedoeld effect en neveneffect scheiden
-- Een effect verklaren met een keten
+- Noemen: twee groepen, ook zonder app
+- Onderscheiden: bedoeld effect of neveneffect
+- Verklaren: drie schakels met "dus"
 
 </Stagger>
 
 <!--
 DOELEN (0:13 tot 0:14). Ze komen na de ontdekking, zodat de klas niet vooraf weet wat ze gaan zien.
-Waarom dit ertoe doet: wie een techniek bouwt, kiest of beoordeelt, moet zien wie ervan profiteert en wie de rekening krijgt, ook als die persoon er nooit voor koos. Dit thema laat zien hoe je dat netjes uitzoekt. Doel 1 wordt gecontroleerd bij controle 1 en 4, doel 2 bij controle 2, doel 3 bij controle 3 en in het exit-ticket.
+Per doel een werkwoord en hoe je het laat zien (noemen, onderscheiden en verklaren): dat zijn de criteria voor het exit-ticket. Waarom dit ertoe doet: wie een techniek bouwt, kiest of beoordeelt, moet zien wie ervan profiteert en wie de rekening krijgt, ook als die persoon er nooit voor koos. Dit thema laat zien hoe je dat netjes uitzoekt. Doel 1 wordt gecontroleerd bij controle 1 en 4, doel 2 bij controle 2, doel 3 bij controle 3 en in het exit-ticket.
 -->
 
 ---
@@ -155,8 +172,8 @@ Schrijf de letter op je wisbordje.
 <!--
 CONTROLE 1 (0:16 tot 0:17), doel 1. Wisbordjes, tegelijk omhoog.
 Goed: C. De bewoners betalen met rust en veiligheid, en gebruiken de app niet.
-Wie A kiest, denkt dat winnaar en gebruiker hetzelfde zijn en andersom: kijk naar slide 5 klik 4. Wie B kiest, ziet alleen de reistijd: "en de bewoners?" Wie D kiest, ziet geen kosten buiten de tijd: vraag "wie hoort de auto's?"
-Minder dan 80% goed: slide 8 opnieuw, bij elke groep vragen "gebruikt hij het, en wat merkt hij ervan?"
+Wie A kiest, denkt dat winnaar en gebruiker hetzelfde zijn en andersom: kijk naar slide 6 klik 4. Wie B kiest, ziet alleen de reistijd: "en de bewoners?" Wie D kiest, ziet geen kosten buiten de tijd: vraag "wie hoort de auto's?"
+Minder dan 80% goed: slide 9 opnieuw, bij elke groep vragen "gebruikt hij het, en wat merkt hij ervan?"
 -->
 
 ---
@@ -210,7 +227,7 @@ Schrijf de letter op je wisbordje.
 CONTROLE 2 (0:19 tot 0:20), doel 2. Wisbordjes, tegelijk omhoog.
 Goed: A. De drie andere zijn waarvoor de app gemaakt is.
 Wie B, C of D kiest, noemt een bedoeld effect. Vraag: "Waarvoor is de app gemaakt?" en zet de zin "ik wil sneller aankomen" op het bord.
-Minder dan 80% goed: slide 10 opnieuw met één nieuwe techniek (bijvoorbeeld een zonnebril: bedoeld is minder licht, neveneffect is dat je minder gezichten ziet).
+Minder dan 80% goed: slide 11 opnieuw met één nieuwe techniek (bijvoorbeeld een zonnebril: bedoeld is minder licht, neveneffect is dat je minder gezichten ziet).
 -->
 
 ---
@@ -255,10 +272,10 @@ Schrijf de letter op je wisbordje.
 
 <!--
 CONTROLE 3 (0:23 tot 0:24), doel 3. Wisbordjes, tegelijk omhoog.
-Goed: B. Het volgt uit meer auto's langs de huizen; dat is de schakel op slide 12.
+Goed: B. Het volgt uit meer auto's langs de huizen; dat is de schakel op slide 13.
 Wie A kiest, haalt een gevolg uit een andere keten (geld). Wie C kiest, verzint een oplossing in plaats van een gevolg. Wie D kiest, draait de richting om (meer auto's maakt het niet stiller).
 Vraag bij elk fout antwoord: "Volgt het uit de vorige schakel? Zeg: dus ..."
-Minder dan 80% goed: slide 12 opnieuw, nu de klas de volgende schakel zegt vóór de klik.
+Minder dan 80% goed: slide 13 opnieuw, nu de klas de volgende schakel zegt vóór de klik.
 -->
 
 ---
@@ -308,7 +325,7 @@ Bijvoorbeeld: voetgangers en mensen met een rolstoel (stoep versperd), of de gem
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:28 tot 0:33), doel 1. Ik doe: werkblad opdracht 2a voor met de vier vragen van slide 14 (gebruikers, niet-gebruikers, niet de bedoeling, keten). Wij doen: in tweetallen opdracht 2b, de bedoelde en neveneffecten (1,5 minuut). Jij doet: schrijf één verliezer die er niet op rijdt op je wisbordje, steek op. Dan klikken.
+BEGELEIDE INOEFENING en CONTROLE 4 (0:28 tot 0:33), doel 1. Ik doe: werkblad opdracht 2a voor met de vier vragen van slide 15 (gebruikers, niet-gebruikers, niet de bedoeling, keten). Wij doen: in tweetallen opdracht 2b, de bedoelde en neveneffecten (1,5 minuut). Jij doet: schrijf één verliezer die er niet op rijdt op je wisbordje, steek op. Dan klikken.
 Goede antwoorden: voetgangers, mensen met een rolstoel of kinderwagen, bewoners bij het station, de gemeente, de winkel die geen steps verhuurt, ouderen. Geen goed antwoord: "de gebruiker" of "het bedrijf" (dat is een winnaar of een gebruiker). Vraag dan: "Rijdt die persoon op de step?"
 Minder dan 80% goed: opdracht 2a samen afmaken met de vier vragen, en het zelfstandig werken inkorten.
 -->
@@ -318,15 +335,23 @@ Minder dan 80% goed: opdracht 2a samen afmaken met de vier vragen, en het zelfst
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: opdracht 3 en 4
-- Vwo: opdracht 4 en 5a tot en met 5c
-- Klaar? Begin aan opdracht 6
+- Vwo: opdracht 4, 5a, 5b, 5c
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:33 tot 0:45). Alleen starten als controle 3 en 4 goed gingen. Zo niet: eerst opdracht 2a klassikaal.
+ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, doe dan eerst opdracht 2a klassikaal.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6). Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 4.
 Havo: opdracht 3 (5 minuten), opdracht 4 (5 minuten). Vwo: opdracht 4 (4 minuten), opdracht 5a tot en met 5c (6 minuten); 5d is huiswerk. Opstarten en pakken: 1 tot 2 minuten, reken niet méér in.
-Opdracht 6 is huiswerk, ongeveer 10 minuten, niet inleveren. Ik loop rond en begin bij wie bij controle 1 of 3 twijfelde.
+Opdracht 6 is huiswerk, ongeveer 10 minuten, niet inleveren. Ik loop rond en begin bij wie bij controle 1 of 3 twijfelde. Ik vraag naar de aanpak: "Hoe weet je dat schakel 3 uit schakel 2 volgt?"
 -->
 
 ---
@@ -342,7 +367,7 @@ Over een slimme videodeurbel (verzonnen).
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Volledige vragen, over de slimme videodeurbel (verzonnen: je ziet wie er aanbelt, de bel filmt ook een stuk van de straat): 1 Noem een winnaar en een verliezer die de deurbel niet gebruiken. (doel 1) 2 Noem een bedoeld effect en een neveneffect. (doel 2) 3 Schrijf een keten van drie schakels die een effect verklaart. (doel 3)
 Goed: 1 winnaar: een buurman die minder last heeft van inbrekers in de straat (kan; of het zo is, is te onderzoeken); verliezer: een voorbijganger of buurman die gefilmd wordt zonder het te kiezen. De bewoner zelf en het bedrijf dat de deurbel verkoopt tellen niet. 2 bedoeld: zien wie er aanbelt en inbrekers afschrikken; neven: buren en voorbijgangers worden gefilmd. 3 bijvoorbeeld: de deurbel filmt de straat, dus buren voelen zich bekeken, dus ruzie of wantrouwen in de straat.
-Ik sorteer de briefjes na de les op vraag 1: noemt de leerling nog steeds alleen gebruikers?
+Ik sorteer de briefjes na de les op vraag 1: noemt de leerling nog steeds alleen gebruikers? Ik noteer per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 1, dan geef ik aan het begin van Q1.2 één extra voorbeeld van een groep die niet gebruikt maar wel merkt.
 -->
 
 ---

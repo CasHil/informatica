@@ -38,13 +38,13 @@ Woorden in deze les: **bewerking** (iets wat je met de gegevens doet: zoeken, op
 
 Aan het eind van deze les kan de leerling:
 
-1. met een kostentabel het aantal stappen van een mix van bewerkingen uitrekenen voor een lijst, een keten en een dictionary, en zeggen welke structuur de minste stappen nodig heeft;
-2. bij een beschreven situatie de vorm van de gegevens benoemen (volgorde, naam met waarde, stapel, wachtrij, hiërarchie, netwerk) en daarbij een structuur kiezen;
-3. een keuze onderbouwen met de bewerking die het vaakst voorkomt, en uitleggen waarom bij een kleine n de elegantste structuur genoeg is.
+1. met een kostentabel het aantal stappen van een mix van bewerkingen **uitrekenen** voor een lijst, een keten en een dictionary, (toepassen). Je laat het zien door twee totalen uit te rekenen en de structuur met de minste stappen aan te wijzen;
+2. bij een beschreven situatie een structuur **kiezen** (toepassen). Je laat het zien door de vorm van de gegevens te benoemen (volgorde, naam met waarde, stapel, wachtrij, hiërarchie, netwerk) en de structuur die erbij past op te schrijven;
+3. een keuze **onderbouwen** met de bewerking die het vaakst voorkomt, en met de reden waarom bij een kleine n de elegantste structuur genoeg is (beoordelen). Je laat het zien door in een of twee zinnen te zeggen waarom je tellen of elegantie liet beslissen.
 
 Waarom dit ertoe doet: elk programma kiest een datastructuur, en een verkeerde keuze kost tijd (traag) of geduld (ingewikkelde code). Wie kan kiezen en dat kan uitleggen, is een betere programmeur. Het is ook wat het schoolexamen onder B2 vraagt: structuren vergelijken op elegantie en efficiëntie.
 
-De doelen komen op slide 8, na de duels. Dat is een bewuste keuze: de klas ziet eerst zelf dat er geen beste structuur bestaat. Daarna geef ik dat een naam en zeg ik wat ze ermee gaan kunnen.
+De doelen komen op slide 8, na de duels. Dat is een bewuste keuze: de klas ziet eerst zelf dat er geen beste structuur bestaat. Daarna geef ik dat een naam en zeg ik wat ze ermee gaan kunnen. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -64,6 +64,8 @@ De doelen komen op slide 8, na de duels. Dat is een bewuste keuze: de klas ziet 
 
 Optelling: 3 + 4 + 7 + 1 + 1 + 4 + 5 + 4 + 6 + 10 + 5 = 50 minuten.
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 11: 4 minuten, waarin de klas de som meezegt.
+
 Loopt de les uit: laat duel 2 vallen (slide 5); kort het zelfstandig werken in tot zeven minuten, met alleen opdracht 2a en 3 (havo: 3a tot en met 3d) en voor vwo 2a, 3 en 5a. De rest wordt huiswerk. Controle 2, controle 4 en het exit-ticket sla ik nooit over.
 
 ## Voorkennis activeren
@@ -75,6 +77,7 @@ Loopt de les uit: laat duel 2 vallen (slide 5); kort het zelfstandig werken in t
 - Wie C kiest, denkt dat je naar plek 500 moet lopen. Een index is een sprong, geen wandeling.
 - Wie D kiest, rekent met het gemiddelde geval, niet met het ergste geval.
 - Vervolgvraag, mondeling: "En als het geen lijst met vakjes naast elkaar was, maar een keten?" Dan kost index 500 echt 501 stappen: je bekijkt alle knopen van de eerste tot en met die met index 500 (B2.1).
+- Ophaalvraag uit een eerdere unit (B1.3), mondeling: "Een gesorteerde lijst van 1000 getallen: hoeveel vergelijkingen heeft binair zoeken hoogstens nodig?" Tien. Ik kies de leerling met een naamstokje, wacht minstens drie seconden en laat een tweede leerling het antwoord in eigen woorden herhalen. Wie een groot getal noemt, denkt nog aan lineair zoeken; dat is het contrast met de tabel van slide 3.
 
 **Slide 3, 4 minuten.** De kostentabel. Dit is geen nieuwe stof maar een overzicht van wat ze al weten uit B1.2, D1.16 en B2.1, nu bij n = 10 000 in plaats van 1000. Eerst voorspellen: bij elke rij schrijft iedereen de drie getallen op het wisbordje, dan klik ik. Het gaat om vier bewerkingen:
 
@@ -100,10 +103,12 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 2 | 11 | Totaal = aantal keer × stappen, per bewerking, dan optellen en vergelijken | Geen formules met n |
 | 3 | 13 | Bij een kleine n beslist de elegantie: kort, past bij de vorm, weinig fouten | Geen geheugengebruik |
 
+**Verbinding:** op slide 3 zeg ik dat dit de tabel van B2.1 is, nu bij 10 000 en met de dictionary erbij (van de vorige les naar deze), en op slide 9 laat ik bij elke vorm de structuur zien die de klas al kent uit B2.2 tot en met B2.4.
+
 **Ontdekken: drie duels (slide 4 tot en met 6, 7 minuten).**
 
 1. Ik lees de klus voor. De klas steekt de hand op bij de structuur waarvan ze denkt dat die de minste stappen nodig heeft. Ik tel de handen en schrijf ze op het bord.
-2. Ik klik: de totalen en de winnaar verschijnen. Per duel stel ik de vraag: "Welke bewerking beslist hier?"
+2. Ik klik: de totalen en de winnaar verschijnen. Per duel zeg ik waarop de klas let (welke bewerking de meeste stappen kost) en stel ik de vraag: "Welke bewerking beslist hier?" Een leerling verklaart waarom de winnaar wint.
 3. Duel 1 is het telefoonboek (1000 keer zoeken, 10 keer toevoegen): dictionary, 1010 stappen, tegen 10 000 010 voor de lijst en 10 000 020 voor de keten. Duel 2 is een afspeellijst (5000 keer een nummer opvragen op index, 10 keer toevoegen): lijst, 5010, tegen 50 000 020 voor de keten; de dictionary kan het niet. Duel 3 is "laatst geopend", een overzicht met het nieuwste bestand voorin (10 000 keer voorin invoegen): keten, 20 000, tegen 100 010 000 voor de lijst.
 4. Na duel 3 vraag ik: "Welke structuur is nu de beste?" De klas zegt zelf dat het afhangt van wat je doet. Dat is de ontdekking. Slide 7 zegt het in één zin.
 
@@ -130,7 +135,7 @@ Ik benoem expliciet: tellen wint van gokken, want de uitkomst kantelt als de mix
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en geef ik de beurt willekeurig, met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort, en pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -154,60 +159,76 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 16, 10 minuten.** Alleen starten als controle 2, 3 en 4 goed gingen. Anders eerst opdracht 1 nog één keer klassikaal doen en de tijd voor zelfstandig werken inkorten tot zeven minuten.
+**Slide 16, 10 minuten.** Begin pas als controle 2, 3 en 4 goed gingen. Gingen ze niet goed, doe dan eerst opdracht 1 nog één keer klassikaal en kort het zelfstandig werken in tot zeven minuten.
+
+De instructie telt mee in de tien minuten en staat ook op de slide:
+
+- Wat: havo opdracht 2a, 2b en 3; vwo opdracht 2a, 2b, 3 en 5a.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: tien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat huiswerk heet, doe je thuis.
+- Klaar: opdracht 6.
 
 Alles in de les gebeurt op papier (een rekenmachine mag); een computer is nodig voor opdracht 4c, als huiswerk.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 2a, 2b | Totalen uitrekenen voor twee mixen | in de les | in de les | 4 havo, 3 vwo |
-| 2c | Derde mix, met "kan niet" | huiswerk | huiswerk | 2 |
-| 3 | Zes situaties: vorm en structuur kiezen | in de les | in de les | 6 havo, 4 vwo |
-| 4a, 4b | Dezelfde gegevens in twee structuren, elegantie vergelijken | huiswerk | huiswerk | 8 |
-| 4c | Python: de gegevens van drie situaties opschrijven | huiswerk | huiswerk | 6 |
-| 5a | Gesorteerde lijst en zoekboom erbij: totalen uitrekenen | niet | in de les | 3 |
-| 5b | Wanneer wint de gesorteerde lijst? | niet | huiswerk | 4 |
-| 5c | Waarom een gesorteerde lijst of boom als er een dictionary is? | niet | huiswerk | 3 |
-| 6 | Extra: zelf een eerlijke mix verzinnen | extra | extra | 8 |
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 2a, 2b | vastzetting | Totalen uitrekenen voor twee mixen | in de les | in de les | 4 havo, 3 vwo |
+| 2c | vastzetting | Derde mix, met "kan niet" | huiswerk | huiswerk | 2 |
+| 3 | vastzetting | Zes situaties: vorm en structuur kiezen | in de les | in de les | 6 havo, 4 vwo |
+| 4a, 4b | verdieping | Dezelfde gegevens in twee structuren, elegantie vergelijken | huiswerk | huiswerk | 8 |
+| 4c | synthese | Python: de gegevens van drie situaties opschrijven | huiswerk | huiswerk | 6 |
+| 5a | verdieping | Gesorteerde lijst en zoekboom erbij: totalen uitrekenen | niet | in de les | 3 |
+| 5b | synthese | Wanneer wint de gesorteerde lijst? | niet | huiswerk | 4 |
+| 5c | verdieping | Waarom een gesorteerde lijst of boom als er een dictionary is? | niet | huiswerk | 3 |
+| 6 | synthese | Extra: zelf een eerlijke mix verzinnen | extra | extra | 8 |
 
-Minuten in de les: havo 4 + 6 = 10; vwo 3 + 4 + 3 = 10. Huiswerk: havo ongeveer 16 minuten (2c, 4), vwo ongeveer 23 minuten (2c, 4, 5b, 5c). Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Minuten in de les: havo 4 + 6 = 10; vwo 3 + 4 + 3 = 10. Huiswerk: havo ongeveer 16 minuten (2c, 4), vwo ongeveer 23 minuten (2c, 4, 5b, 5c). Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 2, 3 of 4 onder de balk zat, werkt de eerste minuten met mij aan de makkelijkste opdracht (2a) en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 vraag ik "Hoe controleer je dat?" en bij opdracht 3 "Wat is je volgende stap?".
 
 ## Afsluiting (exit-ticket)
 
 **Slide 17, 4 minuten.** Vier korte vragen op een briefje, naam erop, inleveren bij de deur.
 
-1. 5000 keer voorin invoegen, 5 keer opvragen op index, bij 10 000 elementen. Lijst of keten? Reken (doel 1). Antwoord: lijst 5000 × 10 001 + 5 × 1 = 50 005 005; keten 5000 × 2 + 5 × 10 000 = 60 000. De keten.
-2. De haltes en lijnen van een busnet: welke structuur? (doel 2). Antwoord: een graaf (haltes zijn knopen, verbindingen zijn kanten).
-3. Een lijst van 10 namen waar je één keer doorheen loopt: waarom hoef je niet te tellen welke structuur het snelst is? (doel 3). Antwoord: bij 10 elementen merk je het verschil niet; dan kies je de elegantste, een lijst.
+1. 5000 keer voorin invoegen, 5 keer opvragen op index, bij 10 000 elementen. Lijst of keten? Reken (doel 1, toepassen). Antwoord: lijst 5000 × 10 001 + 5 × 1 = 50 005 005; keten 5000 × 2 + 5 × 10 000 = 60 000. De keten.
+2. De haltes en lijnen van een busnet: welke structuur? (doel 2, toepassen). Antwoord: een graaf (haltes zijn knopen, verbindingen zijn kanten).
+3. Een lijst van 10 namen waar je één keer doorheen loopt: waarom hoef je niet te tellen welke structuur het snelst is? (doel 3, beoordelen). Antwoord: bij 10 elementen merk je het verschil niet; dan kies je de elegantste, een lijst.
 4. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 1. Wie het fout heeft, maakt opdracht 2 van het werkblad nog een keer als huiswerk.
+Na de les sorteer ik de briefjes op vraag 1 en noteer ik per antwoord het percentage. Vraag 1: keten … %, lijst … %, anders … %. Vraag 2: graaf … %, boom … %, anders … %. Vraag 3: elegantie of kleine n genoemd … %, anders … %. Wie vraag 1 fout heeft, maakt opdracht 2 van het werkblad nog een keer als huiswerk. Is minder dan 80% goed bij vraag 1, dan begin ik de volgende les (B2.6 voor vwo, B3.1 voor havo) met één wisbordvraag waarin de klas een mix uitrekent met de kostentabel.
 
 **Slide 18** is de vooruitblik. Een dictionary zoekt in één stap, hoe kan dat? Voor vwo is dat de volgende les (B2.6, de hashtabel). Havo neemt de 1 uit de tabel aan en gaat verder met B3.1.
 
 ## Differentiatie havo/vwo
 
-- **Havo:** de kostentabel gebruiken (drie structuren), de vorm van de gegevens benoemen, een keuze kort onderbouwen. In opdracht 4 vergelijken ze twee manieren om dezelfde gegevens op te slaan.
-- **Vwo:** dezelfde stof, plus twee structuren erbij in opdracht 5: de gesorteerde lijst met binair zoeken (B1.3) en de zoekboom in balans (B2.3). Ze rekenen het telefoonboek voor allebei uit, bepalen bij welke verhouding tussen zoeken en toevoegen de gesorteerde lijst loont, en leggen uit waarom iemand die kiest als er een dictionary is (volgorde, bereik) en wat de zwakke plek van de boom is (scheef). B2.6 verklaart daarna waarom een dictionary zo snel zoekt.
+- **Havo:** de kostentabel gebruiken (drie structuren, vastzetting), de vorm van de gegevens benoemen, een keuze kort onderbouwen. In opdracht 4 vergelijken ze twee manieren om dezelfde gegevens op te slaan (verdieping).
+- **Vwo:** dezelfde stof, plus twee structuren erbij in opdracht 5 (verdieping en synthese): de gesorteerde lijst met binair zoeken (B1.3) en de zoekboom in balans (B2.3). Ze rekenen het telefoonboek voor allebei uit, bepalen bij welke verhouding tussen zoeken en toevoegen de gesorteerde lijst loont, en leggen uit waarom iemand die kiest als er een dictionary is (volgorde, bereik) en wat de zwakke plek van de boom is (scheef). B2.6 verklaart daarna waarom een dictionary zo snel zoekt.
 - **Sneller klaar (beide):** opdracht 6, zelf een eerlijke mix verzinnen waarin elke structuur een keer wint.
 - **Meer steun nodig:** opdracht 1 nog een keer met de uitgewerkte "ik doe"; bij opdracht 2 eerst alleen de lijst en de keten.
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Er is één beste structuur | Zegt "de dictionary, want die is het snelst" | Duel 2: de dictionary kan het niet, de lijst wint |
-| Een dictionary is altijd beter | Kiest hem bij het toernooi | Slide 13: bij een kleine n beslist de elegantie; en "kan niet" in de tabel |
-| "Kan niet" betekent traag | Zet een groot getal bij een dictionary in plaats van "kan niet" | Een dictionary heeft geen index en geen voorkant |
-| De vorm van de gegevens is hetzelfde als de volgorde van gebruik | Antwoord D bij moment 1 | Slide 9: de vorm is een eigenschap van de gegevens |
-| Een lijst is overal traag, een keten overal snel | Kiest de keten ook als je op index opvraagt, of zegt "een stapel op een lijst is traag" | De tabel, rij 2: index opvragen kost in een keten 10 000. En B2.2: `append` en `pop()` aan het eind van een lijst zijn 1 stap; alleen voorin is duur |
-| Een kleine n betekent slordig kiezen | Kiest een structuur zonder redenen | Elegant is een eis: past bij de vorm, korte code, weinig fouten |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Iets doen met de gegevens | bewerking | Zoeken, opvragen op index, toevoegen of voorin invoegen | 1000 keer zoeken op naam | De vorm van de gegevens |
+| Hoe vaak je elke bewerking doet | mix | Het aantal keer per bewerking in één klus | 1000 keer voorin invoegen en 200 keer opvragen | Eén bewerking los |
+| Past bij de vorm, kort en weinig fouten | elegant | Een keuze die bij de vorm van de gegevens past, met korte code en weinig kans op fouten | Een dictionary voor naam en cijfer | De structuur met het minste aantal stappen |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Er is één beste structuur | Zegt "de dictionary, want die is het snelst" | De drie duels laten voorspellen voordat de winnaar verschijnt | Duel 2: de dictionary kan het niet, de lijst wint | Hypothese |
+| Een dictionary is altijd beter | Kiest hem bij het toernooi (moment 4) | Bij elk geval eerst de vorm vragen, dan de bewerking | Slide 13: bij een kleine n beslist de elegantie; en "kan niet" in de tabel | Hypothese |
+| "Kan niet" betekent traag | Zet een groot getal bij een dictionary in plaats van "kan niet" | Bij slide 3 zeggen dat "kan niet" een structuur laat afvallen | Een dictionary heeft geen index en geen voorkant | Hypothese |
+| De vorm van de gegevens is hetzelfde als de volgorde van gebruik | Antwoord D bij moment 1 | Bij slide 9 de zes vormen laten benoemen voor de namen komen | Slide 9: de vorm is een eigenschap van de gegevens | Hypothese |
+| Een lijst is overal traag, een keten overal snel | Kiest de keten ook als je op index opvraagt, of zegt "een stapel op een lijst is traag" | De tabel van slide 3 eerst laten voorspellen | De tabel, rij 2: index opvragen kost in een keten 10 000. En B2.2: `append` en `pop()` aan het eind van een lijst zijn 1 stap; alleen voorin is duur | Hypothese |
+| Een kleine n betekent slordig kiezen | Kiest een structuur zonder redenen | Bij elk geval één woord waarom laten zeggen (moment 4) | Elegant is een eis: past bij de vorm, korte code, weinig fouten | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- B2.5` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Wisbordjes en stiften, briefjes voor het exit-ticket, naamstokjes voor de beurten.
+- De kostentabel (slide 3) en de duels (slide 4 tot en met 6 en 11) dienen doel 1: de klas ziet dat de uitkomst van het tellen de keuze bepaalt.
 - Computers met Python voor opdracht 4c, als huiswerk.
 - Slide 3, 4, 5, 6, 9 en 11 hangen aan het kliknummer: ze tonen bij teruggaan of overslaan van klikken hetzelfde beeld. Bedien ze in het venster dat de klas ziet.
 - Python 3.11 of nieuwer; er staan geen foutmeldingen in deze les.

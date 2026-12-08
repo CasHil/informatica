@@ -20,13 +20,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. uitleggen hoe bevestiging, time-out en opnieuw sturen samen een verloren stuk of een verloren bevestiging herstellen, en wat de ontvanger met een dubbel stuk doet;
-2. bij een verhaal over verlies tellen hoeveel stukken de zender in totaal verstuurt;
-3. kiezen of een toepassing TCP (betrouwbaar) of UDP (snel) nodig heeft en dat met een reden onderbouwen.
+1. **uitleggen** hoe bevestiging, time-out en opnieuw sturen samen een verloren stuk of een verloren bevestiging herstellen, en wat de ontvanger met een dubbel stuk doet (begrijpen). Je laat het zien door in twee zinnen op te schrijven wat de zender doet zonder bevestiging en wat de ontvanger met een dubbel stuk doet;
+2. bij een verhaal over verlies **tellen** hoeveel stukken de zender in totaal verstuurt (toepassen). Je laat het zien door het totaal te noteren;
+3. **kiezen** of een toepassing TCP (betrouwbaar) of UDP (snel) nodig heeft en dat met een reden onderbouwen (beoordelen). Je laat het zien door bij een toepassing TCP of UDP te kiezen en in één zin waarom.
 
 Waarom dit ertoe doet: elke foto, pagina en elk bericht komt over een net dat soms iets kwijtraakt. Wie weet hoe dat herstel werkt, snapt waarom het soms even stilvalt, en waarom een videogesprek liever een gaatje heeft dan een wachttijd.
 
-De doelen komen op slide 7, na het spel. Dat is een bewuste keuze: de leerlingen bedenken eerst zelf een manier om verlies te ontdekken, daarna geef ik die een naam en zeg ik wat ze ermee gaan kunnen.
+De doelen komen op slide 7, na het spel. Dat is een bewuste keuze: de leerlingen bedenken eerst zelf een manier om verlies te ontdekken, daarna geef ik die een naam en zeg ik wat ze ermee gaan kunnen. De slide toont per doel het werkwoord en het criterium. Elk doel is op hetzelfde niveau gecontroleerd: doel 1 bij controle 1 en 2 en in vraag 1 van het exit-ticket, doel 2 bij controle 3 en in vraag 2, doel 3 bij controle 4 en in vraag 3.
 
 ## Lesverloop in één oogopslag
 
@@ -44,7 +44,9 @@ De doelen komen op slide 7, na het spel. Dat is een bewuste keuze: de leerlingen
 | 0:33 | Zelfstandig werken | 15 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:46 | Afsluiting | 16, 17 | Exit-ticket, vooruitblik | Vult briefje in |
 
-Tijdsom: 4 (voorkennis) + 10 (ontdekken en nabespreking) + 1 (naam) + 1 (doelen) + 5 (stap 1 en controle 1) + 6 (stap 2, voordoen en controle 2) + 2 (begeleid en controle 3) + 4 (stap 3 en controle 4) + 13 (zelfstandig) + 4 (afsluiting) = 50 minuten.
+Totale tijd: 4 (voorkennis) + 10 (ontdekken en nabespreking) + 1 (naam) + 1 (doelen) + 5 (stap 1 en controle 1) + 6 (stap 2, voordoen en controle 2) + 2 (begeleid en controle 3) + 4 (stap 3 en controle 4) + 13 (zelfstandig) + 4 (afsluiting) = 50 minuten.
+
+Het langste stuk uitleg achter elkaar is het voordoen op slide 10: 5 minuten, met een voorspelling van de klas bij elke klik.
 
 **Loopt de les uit?** Eerst vervalt slide 13, de vergelijking van TCP en UDP in twee kolommen: ik zeg in twee zinnen wat het verschil is en ga naar controle 4 (slide 14). Daarna kort ik het zelfstandig werken in tot 10 minuten: havo doet dan opdracht 1 en 3, vwo opdracht 1, 3 en een deel van 4; opdracht 2 wordt huiswerk. Ronde 2 van het spel verkort ik tot drie minuten. Sla het exit-ticket nooit over.
 
@@ -56,6 +58,7 @@ Tijdsom: 4 (voorkennis) + 10 (ontdekken en nabespreking) + 1 (naam) + 1 (doelen)
 - Wie B kiest (internet), denkt dat het adres onderweg verandert. De kop internet blijft gelijk tot de server.
 - Wie C of D kiest, ziet niet welke kop over de volgende buur gaat.
 - L1.2 beloofde: wie op het exit-ticket "internet" schreef, krijgt nu één minuut herhaling. Dat doe ik zo: L1.2 slide 10 (klik 1 en 2) en de zin "De router vervangt alleen de kop verbinding."
+- Tweede vraag, mondeling, uit C4.8: "Bij 1000101 hoort even pariteit. Welk bit komt erbij?" Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Goed: 1 (er zijn drie enen, met dit bit vier). Wie 0 zegt, telde de enen niet; ik laat het op het bord zien. Dat gebruik ik straks: ook een ontvanger moet kunnen merken dat er iets mis is.
 - Bij minder dan 80% goed neem ik één minuut: de reis van het pakketje, kort.
 - Na de klik: "Die reis ging goed. Vandaag gaat het mis: wat als een pakketje onderweg zoekraakt? Dat gaan jullie zelf uitzoeken."
 
@@ -77,6 +80,10 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 3. **Ronde 2 (5 minuten).** Nieuw woord, kanaalkaart gaat verder. Nu mag O strookjes terugsturen, ook via K, en K gebruikt ook daar voor elk strookje het volgende getal. Eerst 30 seconden afspraken tussen Z en O (zonder dat K het hoort). Ik noteer wat ik zie: een letter terug, een lijstje met wat er is, "ontvangen" per stuk. Stop na 4 minuten spelen.
 4. **Nabespreking en naam (slide 6, 2 minuten).** "Wie had het hele woord in ronde 1? In ronde 2?" "Wat stuurde de ontvanger terug?" "Wat deed de zender als er niets terugkwam?" Dan de woorden op het bord: **bevestiging**, **time-out** (een tijd wachten), **opnieuw sturen**.
 
+**Verbinding:** op slide 8 zeg ik dat wat de klas in ronde 2 terugstuurde nu bevestiging heet (van spel naar vakterm), en op slide 13 koppel ik TCP aan wat ze net zagen en UDP aan telefoneren (leefwereld).
+
+**Demo's.** Bij het herstel (slide 8) en de bevestiging die zoekraakt (slide 10) voorspelt de klas bij elke klik. Ik zeg waarop ze let: wat de zender wel en niet ziet. Daarna verklaart een leerling waarom alleen stuk 2 opnieuw gaat (slide 8) en waarom de zender beide stukken opnieuw stuurt (slide 10).
+
 Ik zeg tot slide 6 niets over bevestigen of opnieuw sturen. Vragen die helpen: "Hoe weet Z dat er iets kwijt is?", "Wat doet hij dan?", "Hoe lang wacht je?" Bedenken leerlingen de terugmelding van E1.6 ("stuur stuk 3 opnieuw"), laat dat toe en vraag: "Hoe weet O dat het laatste stuk mist? En als die vraag zelf zoekraakt?" Een zender die bevestigingen wil zien, lost dat op.
 
 ## Voordoen (hardop denken)
@@ -97,7 +104,7 @@ Slide 8 (één verlies) loop ik met dezelfde vraag door: "Wat gebeurt er nu?" Da
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -120,19 +127,28 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 15, 13 minuten.** Alleen starten als controle 2 tot en met 4 goed gingen. Anders eerst opdracht 1a samen doen en het zelfstandig werken inkorten tot 10 minuten. Het werkblad kan op papier; alleen opdracht 5 vraagt een computer met Python.
+**Slide 15, 13 minuten.** Begin pas als controle 2 tot en met 4 goed gingen. Gingen ze niet goed, doe dan eerst opdracht 1a samen en kort het zelfstandig werken in tot 10 minuten. De instructie telt mee in de minuten en staat ook op de slide:
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 1 | Een verhaal met verlies lezen en tellen (4 stukken) | in de les | in de les | 3 |
-| 2 | Zelf een overdracht doen met een dobbelreeks | in de les | overslaan | 4 |
-| 3 | TCP of UDP kiezen | in de les | in de les | 3 |
-| 4 | Redeneren: de time-out, het stuknummer, de bevestiging van een dubbel stuk | huiswerk | in de les | 5 in de les |
-| 5 | Python: het verhaal simuleren | huiswerk (a en b) | huiswerk (a, b en c) | 15 |
+- Wat: havo opdracht 1, 2 en 3; vwo opdracht 1, 3 en 4. Vond je controle 1, 2 of 3 lastig, begin dan met 1a.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: dertien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat huiswerk heet, doe je thuis.
+- Klaar: opdracht 5 (computer).
+
+Het werkblad kan op papier; alleen opdracht 5 vraagt een computer met Python.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 1 | vastzetting | Een verhaal met verlies lezen en tellen (4 stukken) | in de les | in de les | 3 |
+| 2 | vastzetting | Zelf een overdracht doen met een dobbelreeks | in de les | overslaan | 4 |
+| 3 | verdieping | TCP of UDP kiezen | in de les | in de les | 3 |
+| 4 | verdieping | Redeneren: de time-out, het stuknummer, de bevestiging van een dubbel stuk | huiswerk | in de les | 5 in de les |
+| 5 | synthese | Python: het verhaal simuleren | huiswerk (a en b) | huiswerk (a, b en c) | 15 |
 
 Bij elkaar in de les: havo 3 + 4 + 3 = 10 minuten, vwo 3 + 3 + 5 = 11 minuten. Er blijven twee tot drie minuten over om te beginnen en voor vragen. Het opstarten van een computer is in dit schema niet nodig. Huiswerk: havo ongeveer 15 minuten (opdracht 4 en 5a, b), vwo ongeveer 20 minuten (opdracht 5).
 
-Ik loop eerst langs de leerlingen die bij controle 1, 2 of 3 twijfelden.
+Ik loop eerst langs de leerlingen die bij controle 1, 2 of 3 twijfelden. Wie onder de balk bleef, werkt de eerste minuten met mij aan opdracht 1 en gaat daarna zelfstandig verder. Ik geef opmerkingen over de aanpak, geen cijfer: bij opdracht 1 en 2 vraag ik "Wat is je volgende stap?", bij 3 en 4 "Hoe controleer je dat?".
 
 ## Afsluiting (exit-ticket)
 
@@ -143,7 +159,7 @@ Ik loop eerst langs de leerlingen die bij controle 1, 2 of 3 twijfelden.
 3. Noem een toepassing die UDP kiest. Waarom? (doel 3; antwoord: bijvoorbeeld videobellen of een online spel, wachten is erger dan een gat)
 4. Wat snap je nog niet?
 
-Na de les sorteer ik de briefjes op vraag 2. Wie 7 schrijft, telt het stuk bij de verloren bevestiging niet mee: de zender weet niet dat het stuk wel aankwam.
+Na de les noteer ik per vraag het percentage. Vraag 1: goed … %. Vraag 2: 8 … %, 7 … %, 6 … %, anders … %. Vraag 3: UDP met reden … %, TCP … %. Wie 7 schrijft, telt het stuk bij de verloren bevestiging niet mee: de zender weet niet dat het stuk wel aankwam. Heeft minder dan 80% vraag 2 goed, dan begin ik L1.4 met één extra telopgave.
 
 Slide 17 is de vooruitblik: elk kwijt stuk kost tijd. Wat als er heel veel kwijtraken omdat het druk is?
 
@@ -156,18 +172,25 @@ Slide 17 is de vooruitblik: elk kwijt stuk kost tijd. Wat als er heel veel kwijt
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| De zender weet dat er iets kwijt is | "Hij ziet toch dat het mist" bij controle 1 | Controle 1: stilte is stilte, de zender ziet niets |
-| Stilte betekent dat het stuk kwijt is | Antwoord A bij controle 1 | Slide 10, klik 4: stuk 5 was wel aangekomen |
-| De ontvanger moet een dubbel stuk negeren | Antwoord B bij controle 2 | Slide 10, klik 6: anders stuurt de zender eeuwig opnieuw |
-| Betrouwbaar is altijd beter | "TCP" bij videobellen | Een stukje beeld dat te laat is, is niets meer waard |
-| Opnieuw sturen kost niets | Zegt dat het "maar één stuk extra" is | Tel samen: bij 8 stukken met twee verliezen zijn het er 10 |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Bevestiging | bevestiging | Een bericht van de ontvanger dat een stuk is aangekomen | "Stuk 3 ontvangen" | Het stuk zelf |
+| Time-out | time-out | De tijd die de zender wacht op een bevestiging | Na de time-out volgt opnieuw sturen | Een vast aantal seconden voor altijd |
+| Opnieuw sturen | opnieuw sturen | De zender stuurt een stuk nog eens als de bevestiging uitblijft | Stuk 2 gaat na de time-out nog een keer | Het hele woord opnieuw beginnen |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| De zender weet dat er iets kwijt is | "Hij ziet toch dat het mist" bij controle 1 | Ronde 2 laten spelen zonder in te grijpen | Controle 1: stilte is stilte, de zender ziet niets | Hypothese |
+| Stilte betekent dat het stuk kwijt is | Antwoord A bij controle 1 | Bij klik 3 van slide 10 laten voorspellen wat de zender ziet | Slide 10, klik 4: stuk 5 was wel aangekomen | Hypothese |
+| De ontvanger moet een dubbel stuk negeren | Antwoord B bij controle 2 | Slide 10 laten voorspellen wat de ontvanger doet | Slide 10, klik 6: anders stuurt de zender eeuwig opnieuw | Hypothese |
+| Betrouwbaar is altijd beter | "TCP" bij videobellen | Eerst vragen "zou je altijd TCP willen?" (slide 13) | Een stukje beeld dat te laat is, is niets meer waard | Hypothese |
+| Opnieuw sturen kost niets | Zegt dat het "maar één stuk extra" is | Het totaal laten tellen (controle 3) | Tel samen: bij 8 stukken met twee verliezen zijn het er 10 | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- L1.3` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling (het bovenste deel is "Ontdekken"), en de [antwoorden](antwoorden.md).
+- Het kanaalspel (slide 3 tot en met 5) dient doel 1: de leerlingen ontdekken zelf dat een terugmelding nodig is.
 - Wisbordjes en stiften, ongeveer 15 strookjes papier per groepje van drie, briefjes voor het exit-ticket.
 - Per groepje één kanaalkaart. Kopieer en knip; de getallen staan in volgorde van links naar rechts, rij voor rij. Bij 1 of 2 raakt het strookje kwijt. De woorden van ronde 1 en 2 staan erbij; de eerste zes getallen zijn voor ronde 1, de rest voor ronde 2.
   - Kaart A (KANAAL, daarna ROUTER): 3 1 1 5 3 4 | 4 5 3 2 6 2 3 4 1 2 5 4 1 1 1 6 4 4 1 5 6 6 4 3. In ronde 1 zijn strookje 2 en 3 kwijt (ontvanger heeft K _ _ A A L).

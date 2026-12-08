@@ -6,6 +6,8 @@ Groepsleden: ...................................................................
 
 Neem je kansblad van P.1 (blad 1 tot en met 3) mee. Dit werkblad is mijlpaal 2: de eisenlijst.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Eerst een voorbeeld: Yara's korting (4 minuten, in de groep)
 
 Eis van de bakkerij: het programma geeft 10% korting als de bestelling 20 euro of meer is.

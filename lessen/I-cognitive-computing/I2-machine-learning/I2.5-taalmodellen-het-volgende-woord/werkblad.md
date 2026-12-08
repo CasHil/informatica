@@ -16,6 +16,8 @@ het kind zit op de bank .
 de kat zit op de mat .
 ```
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Zo lees je een kans: "3 van 14" betekent dat dit woord 3 keer volgde, van de 14 keer dat er na het woord iets stond.
 
 ## Opdracht 1: de tabel maken (samen)
@@ -102,11 +104,11 @@ def wat_volgt(woorden, woord):
 print(wat_volgt(woorden, "de"))
 ```
 
-**a.** Voorspel eerst wat `wat_volgt(woorden, "kind")` teruggeeft. Draai daarna de code en kijk of je gelijk had.
+**a.** (traceren) Voorspel eerst wat `wat_volgt(woorden, "kind")` teruggeeft. Draai daarna de code en kijk of je gelijk had.
 
-**b.** Wat geeft `wat_volgt(woorden, "mat")`? Wat betekent dat in de zin?
+**b.** (uitleggen) Wat geeft `wat_volgt(woorden, "mat")`? Wat betekent dat in de zin?
 
-**c.** Nu laat je het programma zinnen bouwen. Zet dit onder de functie. Draai het een paar keer en zet drie zinnen op papier.
+**c.** (uitleggen) Nu laat je het programma zinnen bouwen. Zet dit onder de functie. Draai het een paar keer en zet drie zinnen op papier.
 
 ```python
 import random
@@ -127,7 +129,7 @@ print(maak_zin(woorden, "de"))
 
 Welke van je drie zinnen stond in de tekst? Welke niet? Klopt de zin altijd, als je hem als Nederlands leest?
 
-**d.** (sneller klaar) Vervang de tekst door een eigen tekst van minstens acht zinnen. Hoe vaak komt er een zin uit die klopt?
+**d.** (uitleggen, sneller klaar) Vervang de tekst door een eigen tekst van minstens acht zinnen. Hoe vaak komt er een zin uit die klopt?
 
 ## Opdracht 5: twee woorden als context (vwo)
 

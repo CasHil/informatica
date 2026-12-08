@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Drie dingen om bij elke situatie te vragen:
 
 1. **Binnengedrongen zonder toestemming?** Dan is het computervredebreuk, als het opzettelijk is.

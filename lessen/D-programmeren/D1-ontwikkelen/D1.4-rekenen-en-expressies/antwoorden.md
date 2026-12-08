@@ -4,7 +4,7 @@ Alle code is uitgevoerd met Python 3 en alle uitkomsten zijn daarmee nagerekend.
 
 ## Opdracht 1
 
-**a.**
+**a.** (T1)
 
 ```text
 20 - 4 * 3        eerst 4 * 3
@@ -12,7 +12,7 @@ Alle code is uitgevoerd met Python 3 en alle uitkomsten zijn daarmee nagerekend.
 8
 ```
 
-**b.**
+**b.** (T1)
 
 ```text
 (20 - 4) * 3      eerst de haakjes
@@ -20,7 +20,7 @@ Alle code is uitgevoerd met Python 3 en alle uitkomsten zijn daarmee nagerekend.
 48
 ```
 
-**c.**
+**c.** (T1)
 
 ```text
 17 // 5 + 17 % 5      // en % zijn even sterk: van links naar rechts
@@ -29,7 +29,7 @@ Alle code is uitgevoerd met Python 3 en alle uitkomsten zijn daarmee nagerekend.
 5
 ```
 
-**d.**
+**d.** (T2)
 
 ```text
 1 + 2 ** 3 / 4        eerst de macht
@@ -45,6 +45,8 @@ Veelgemaakte fouten:
 - Meer dan één stuk tegelijk uitrekenen. Dat mag bij c (`3 + 2` in één keer), zolang de volgorde klopt. Laat leerlingen die fouten maken één stap per regel schrijven.
 
 ## Opdracht 2
+
+(T1)
 
 | expressie | uitkomst | type |
 | --- | --- | --- |
@@ -62,7 +64,7 @@ Veelgemaakte fouten: `8 / 4` is `2` (het is `2.0`), `2 ** 4` is `8` (macht gelez
 
 ## Opdracht 3
 
-**a.**
+**a.** (T1)
 
 ```python
 minuten = int(input("Hoeveel minuten? "))
@@ -71,7 +73,7 @@ rest = minuten % 60
 print(minuten, "minuten is", uren, "uur en", rest, "minuten")
 ```
 
-**b.**
+**b.** (T1)
 
 | invoer | uitvoer |
 | --- | --- |
@@ -79,13 +81,13 @@ print(minuten, "minuten is", uren, "uur en", rest, "minuten")
 | 120 | `120 minuten is 2 uur en 0 minuten` |
 | 135 | `135 minuten is 2 uur en 15 minuten` |
 
-**c.** Er komt `200 minuten is 3.3333333333333335 uur en 20 minuten` op het scherm. `/` deelt precies en geeft een kommagetal. Je wilt weten hoeveel hele uren erin passen, en dat is `//`.
+**c.** (I) Er komt `200 minuten is 3.3333333333333335 uur en 20 minuten` op het scherm. `/` deelt precies en geeft een kommagetal. Je wilt weten hoeveel hele uren erin passen, en dat is `//`.
 
 Veelgemaakte fouten: `int()` vergeten (TypeError op de regel met `//`), en `rest = minuten % uren` schrijven in plaats van `minuten % 60`.
 
 ## Opdracht 4
 
-**a.**
+**a.** (T2)
 
 | uitkomst | met haakjes |
 | --- | --- |
@@ -93,7 +95,7 @@ Veelgemaakte fouten: `int()` vergeten (TypeError op de regel met `//`), en `rest
 | 11 | `2 + 3 * (4 - 1)` |
 | 15 | `(2 + 3) * (4 - 1)` |
 
-**b.**
+**b.** (T2)
 
 1. `50.0`
 2. Alleen de 20 is door 2 gedeeld: delen gaat voor plus. Sam krijgt zo alleen korting op het shirt.
@@ -103,7 +105,7 @@ Ook goed: `print(40 / 2 + 20 / 2)`.
 
 ## Opdracht 5
 
-**a.**
+**a.** (T2)
 
 | expressie | uitkomst | wat het betekent |
 | --- | --- | --- |
@@ -114,7 +116,7 @@ Ook goed: `print(40 / 2 + 20 / 2)`.
 
 3725 seconden is 1 uur, 2 minuten en 5 seconden.
 
-**b.** Eén mogelijke oplossing:
+**b.** (T2) Eén mogelijke oplossing:
 
 ```python
 seconden = int(input("Hoeveel seconden? "))
@@ -129,14 +131,14 @@ Uitvoer: `1 uur, 2 minuten en 5 seconden` bij 3725, en `23 uur, 59 minuten en 59
 
 Ook goed: eerst de minuten uitrekenen (`seconden // 60`) en die daarna verdelen in uren en minuten.
 
-**c.**
+**c.** (I)
 
 1. Bij een even getal is `getal % 2` gelijk aan 0, bij een oneven getal 1. Zo kan een programma zien of een getal even is. Dat komt terug in D1.5.
 2. `137 % 10` is 7 en `137 // 10` is 13. `% 10` geeft het laatste cijfer van een getal, `// 10` haalt het laatste cijfer eraf.
 
 ## Opdracht 6
 
-**a.** Eén mogelijke oplossing:
+**a.** (T2) Eén mogelijke oplossing:
 
 ```python
 punten = int(input("Hoeveel punten? "))
@@ -145,7 +147,7 @@ los = punten % 8
 print(pizzas, "hele pizza's en", los, "losse punten")
 ```
 
-**b.**
+**b.** (T2)
 
 1. Het programma zegt `Gemiddelde: 15.666666666666666`.
 
@@ -163,7 +165,7 @@ print(pizzas, "hele pizza's en", los, "losse punten")
 
 ## Opdracht 7
 
-**a.** Er komt `8` op het scherm.
+**a.** (T1) Er komt `8` op het scherm.
 
 | na regel | score |
 | --- | --- |
@@ -173,7 +175,7 @@ print(pizzas, "hele pizza's en", los, "losse punten")
 | `score -= 4` | 26 |
 | `score //= 3` | 8 |
 
-**b.**
+**b.** (T1)
 
 ```python
 teller += 1
@@ -181,11 +183,11 @@ prijs *= 2
 saldo -= 10
 ```
 
-**c.** 20. `x *= 2 + 3` betekent `x = x * (2 + 3)`. De expressie rechts wordt eerst één waarde, namelijk 5. Daarna pas wordt `x` ermee vermenigvuldigd: 4 keer 5 is 20. Wie 11 kiest, leest het als `x = x * 2 + 3`.
+**c.** (I) 20. `x *= 2 + 3` betekent `x = x * (2 + 3)`. De expressie rechts wordt eerst één waarde, namelijk 5. Daarna pas wordt `x` ermee vermenigvuldigd: 4 keer 5 is 20. Wie 11 kiest, leest het als `x = x * 2 + 3`.
 
 ## Opdracht 8
 
-Eén mogelijke oplossing:
+(T2) Eén mogelijke oplossing:
 
 ```python
 centen = int(input("Bedrag in centen? "))
@@ -205,7 +207,7 @@ Bij 380: één munt van 2 euro (180 over), één van 1 euro (80 over), één van
 
 ## Exit-ticket
 
-1. `3 + 4 * 2` is 11 (eerst 4 * 2). `(3 + 4) * 2` is 14 (eerst de haakjes).
-2. `print(9 / 3)` print `3.0`. `print(9 // 2, 9 % 2)` print `4 1`.
-3. `135 // 60` voor de hele uren (dat is 2) en `135 % 60` voor de minuten die overblijven (dat is 15).
+1. (T1, doel 2) `3 + 4 * 2` is 11 (eerst 4 * 2). `(3 + 4) * 2` is 14 (eerst de haakjes). Veelgemaakte fout: 14 en 14 (van links naar rechts gerekend).
+2. (T1, doel 1) `print(9 / 3)` print `3.0`. `print(9 // 2, 9 % 2)` print `4 1`. Veelgemaakte fouten: `3` in plaats van `3.0` (vergeten dat `/` een kommagetal geeft) en `4.5 1` (`//` gelezen als `/`).
+3. (T2, doel 3) `135 // 60` voor de hele uren (dat is 2) en `135 % 60` voor de minuten die overblijven (dat is 15). Veelgemaakte fouten: `//` en `%` omgewisseld, of `135 / 60` (dat geeft 2.25).
 4. Eigen antwoord. Gebruik deze antwoorden voor de start van D1.5.

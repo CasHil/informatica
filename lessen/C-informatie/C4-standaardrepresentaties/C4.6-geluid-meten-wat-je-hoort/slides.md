@@ -31,6 +31,7 @@ Elke pixel heeft 3 bytes. Schrijf de letter op je wisbordje.
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit C4.5: bytes = pixels keer bytes per pixel. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken: 20 keer 10 is 200 pixels, keer 3 is 600 bytes.
 Wie 60 kiest, deelt door 10 of vergeet een stap. Wie 200 kiest, vergeet de bytes per pixel. Wie 30 kiest, telt 20 plus 10.
+Tweede vraag mondeling, uit D1.8: "Welke getallen geeft range(0, 10, 4)?" (0, 4 en 8). Dat is straks lijst A: elke vier stappen een meting.
 Vervolgvraag mondeling: "Vorige les zetten we een plaatje in getallen. Wat kun je nog meer meten? Wat zou je meten bij geluid?" Ze noemen het volume of de toonhoogte. Ik laat het open: dat gaan we uitzoeken.
 -->
 
@@ -62,6 +63,7 @@ clicks: 3
 <!--
 ONTDEKKEN (0:09 tot 0:12). Ik bedien de slide met klikken. Voor elke klik voorspelt de klas hoe de lijn eruit komt te zien.
 Klik 0: de echte golf (de lichte lijn blijft staan). Klik 1: lijst A, elke 4 stappen, 5 metingen: een zigzag, de golf is weg. Klik 2: lijst B, elke 2 stappen, 9 metingen: je ziet een golf, maar met hoeken. Klik 3: lijst C, elke stap, 17 metingen: bijna de echte golf.
+Waarop de klas let: waar de lijn de golf mist. Na klik 3 verklaart een leerling waarom A de golf niet teruggeeft.
 Conclusie die de klas zelf zegt: hoe vaker je meet, hoe beter de lijn de golf volgt. En: tussen twee metingen weet je niets. Om de vorm van de golf goed te zien heb je al snel vier of meer metingen per golf nodig. Het minimum waarbij de toonhoogte nog klopt, komt op slide 13.
 Let op: de hoogtes zijn afgerond op hele getallen. Dat is een tweede keuze, en die komt straks (bitdiepte).
 -->
@@ -101,15 +103,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen wat sample, samplefrequentie en bitdiepte zijn
-- De grootte van een geluidsbestand uitrekenen
-- Uitleggen wat te weinig samples doen
+- Uitleggen: samplefrequentie en bitdiepte
+- Uitrekenen: de bytes van geluid
+- Bepalen: is de samplefrequentie genoeg?
 
 </Stagger>
 
 <!--
 DOELEN (0:13 tot 0:14). Ze volgen bewust na het ontdekken: de leerlingen hebben de samples dan zelf gevonden.
 Waarom dit ertoe doet: elk liedje, elk spraakbericht en elke film heeft geluid als rij getallen. Wie dat weet, snapt waarom opnames van een telefoon dof klinken, waarom een cd zoveel ruimte kost en waarom je niet altijd nauwkeuriger kunt meten.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Doel 1 controleren we op slide 8 en 10 en in het exit-ticket, doel 2 op slide 12, 15 en in het exit-ticket, doel 3 op slide 14 en in het exit-ticket.
 -->
 
@@ -141,6 +144,7 @@ clicks: 4
 UITLEG stap 2 (0:15 tot 0:18). Eén nieuw idee: elke meting is een getal, en dat getal past in een aantal bits: de bitdiepte. Met n bits zijn er 2 tot de macht n niveaus om een hoogte op af te ronden. Dit is dezelfde regel als bij de kleurdiepte vorige les. Voor elke klik voorspelt de klas hoe de trap eruit ziet.
 Klik 1: 1 bit, 2 niveaus: alleen hoog of laag. Klik 2: 2 bits, 4 niveaus: een grove trap. Klik 3: 3 bits, 8 niveaus. Klik 4: 4 bits, 16 niveaus: de trap volgt de golf bijna. Een cd gebruikt 16 bits: 65 536 niveaus.
 Hardop denken bij klik 2: "Twee bits geven vier codes. De hoogte van elke meting moet op een van vier plekken. Een meting ertussen wordt afgerond naar de dichtstbijzijnde. Dat afronden hoor je als ruis."
+Waarop de klas let: hoe grof de trap is. Na klik 4 verklaart een leerling waarom meer bits een fijnere trap geven.
 Bewust niet: hoe hard het geluid is (de amplitude), signaal-ruisverhouding en dithering.
 -->
 
@@ -174,6 +178,7 @@ Klik 1: "Eerst hoeveel samples in één seconde: 44 100."
 Klik 2: "Elke sample is 16 bits. Dat is 2 bytes. Dus 44 100 keer 2 is 88 200 bytes per seconde, voor één kanaal."
 Klik 3: "Stereo heeft twee kanalen, links en rechts. Dus keer 2: 176 400 bytes per seconde."
 Klik 4: "Een minuut is 60 seconden. 176 400 keer 60 is 10 584 000 bytes. Ongeveer 10,6 megabyte."
+Waarop de klas let: welke factor erbij komt per klik. Een leerling verklaart waarom het tweede kanaal de grootte verdubbelt.
 Drie vragen die de klas meezegt: "Hoeveel samples per seconde? Hoeveel bytes per sample? Hoeveel kanalen, hoeveel seconden?" Alles keer elkaar. Ik reken zonder compressie. 1 MB is 1 000 000 bytes, net als vorige les.
 -->
 
@@ -204,6 +209,7 @@ clicks: 4
 <!--
 UITLEG stap 4 (0:24 tot 0:27). Eén nieuw idee: meet je te weinig, dan klopt het geluid niet meer. Hier is een toon van 8 hertz (8 golven per seconde). Voor elke klik voorspelt de klas hoeveel golven je in de lijn ziet.
 Klik 1: 32 samples per seconde: 4 per golf, de toon klopt. Klik 2: 20 samples per seconde: de golven zijn onregelmatig maar je ziet er nog 8. Klik 3: 12 samples per seconde: er lijken maar 4 golven. Klik 4: 10 samples per seconde: er lijken 2 golven. Een trager geluid dat er niet was.
+Waarop de klas let: hoeveel golven ze zien. Na klik 4 verklaart een leerling waarom er een trager geluid lijkt te zijn.
 Klik 2 laat zien dat meer dan twee samples per golf de toonhoogte nog goed houdt (2,5 per golf), ook al is de vorm ruw. Regel om te onthouden: meet meer dan twee keer per golf, dus meer dan twee keer de hoogste frequentie. Mensen horen tot ongeveer 20 000 Hz. Twee keer 20 000 is 40 000. Daarom is 44 100 Hz voor een cd genoeg: iets meer dan 40 000. Een telefoon meet 8 000 keer per seconde, dus alleen tonen tot 4 000 Hz komen goed mee. Daarom klinkt een telefoon dof.
 Bewust niet: de naam aliasing, het bewijs van de regel, filters voor het meten.
 -->
@@ -253,13 +259,22 @@ Minder dan 80% goed: nog één voorbeeld op het bord (11 025 Hz, 1 byte, stereo,
 
 - Havo: 3a, 4a, 5a, 5b, 6a
 - Vwo: 3b, 4a, 4b, 5b, 5d
-- Klaar? Opdracht 7, als de computer er staat
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 7. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:32 tot 0:44). Alleen starten als controle 5 goed ging.
-Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden. Wat ik veel zie: een factor vergeten (vooral het tweede kanaal), bytes en bits door elkaar, en 44 100 verkeerd opschrijven.
+ZELFSTANDIG WERKEN (0:32 tot 0:44). Begin pas als controle 5 goed ging.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7, als de computer er staat).
+Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 4a.
+Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?". Wat ik veel zie: een factor vergeten (vooral het tweede kanaal), bytes en bits door elkaar, en 44 100 verkeerd opschrijven.
 Opdracht 7 (Python) is huiswerk. Computer opstarten kost te veel van deze twaalf minuten.
 -->
 
@@ -276,7 +291,7 @@ Opdracht 7 (Python) is huiswerk. Computer opstarten kost te veel van deze twaalf
 <!--
 EXIT-TICKET (0:44 tot 0:48). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: het aantal samples (metingen) per seconde, in hertz; elke meting wordt fijner afgerond (meer niveaus, 2 tot de macht n); het geluid klopt niet meer, je hoort tonen die er niet waren (of: dof, of te langzaam); 8 000 keer 3 is 24 000 bytes.
-Vraag 1 en 2 zijn doel 1, vraag 3 is doel 3, vraag 4 is doel 2. Ik sorteer de briefjes na de les op vraag 4. Dat bepaalt de start van de volgende les: bij veel foute antwoorden begin ik daar met één rekenvoorbeeld op het bord.
+Vraag 1 en 2 zijn doel 1, vraag 3 is doel 3, vraag 4 is doel 2. Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 4, dan reken ik aan het begin van de volgende les een som met vier factoren op het bord uit, terwijl de leerlingen de ophaalvraag maken.
 -->
 
 ---

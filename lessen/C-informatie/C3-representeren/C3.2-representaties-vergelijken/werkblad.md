@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Dit heb je nodig
 
 - In een dictionary komt elke **sleutel** maar één keer voor. Zet je dezelfde sleutel nog eens neer, dan wordt de oude waarde overschreven.
@@ -24,15 +26,15 @@ punten["Daan"] = 6.5
 print(len(punten))
 ```
 
-**a.** Wat print dit programma?
+**a.** (traceren) Wat print dit programma?
 
-**b.** Schrijf op wat er in `punten` staat na de laatste regel van de toekenningen.
+**b.** (traceren) Schrijf op wat er in `punten` staat na de laatste regel van de toekenningen.
 
-**c.** Wat is er met de 5.0 van Daan gebeurd?
+**c.** (uitleggen) Wat is er met de 5.0 van Daan gebeurd?
 
 ## Opdracht 2: samen, welke vorm?
 
-Kies bij elke situatie een vorm: lijst, dictionary of lijst van dictionaries. Schrijf een reden op met een van de drie vragen.
+Kies bij elke situatie een vorm: lijst, dictionary of lijst van dictionaries. Schrijf een reden op met een van de drie vragen (uitleggen).
 
 | situatie | vorm | reden |
 | --- | --- | --- |
@@ -42,7 +44,7 @@ Kies bij elke situatie een vorm: lijst, dictionary of lijst van dictionaries. Sc
 
 ## Opdracht 3: kaarten tellen (havo en vwo)
 
-Je zoekt de laatste leerling en de lus loopt langs alle kaarten.
+Je zoekt de laatste leerling en de lus loopt langs alle kaarten (traceren: a en b; uitleggen: c en d).
 
 **a.**
 
@@ -60,7 +62,7 @@ Je zoekt de laatste leerling en de lus loopt langs alle kaarten.
 
 ## Opdracht 4: kies en onderbouw (havo)
 
-Kies een vorm en schrijf een reden. Gebruik de drie vragen.
+Kies een vorm en schrijf een reden. Gebruik de drie vragen (uitleggen).
 
 | situatie | vorm | reden |
 | --- | --- | --- |
@@ -75,14 +77,14 @@ Bij b: het woord "bank" kan een zitbank of een geldbank zijn. Wat betekent dat v
 
 Een school bewaart de leerlingen als lijst van dictionaries. Elke kaart heeft `"naam"`, `"klas"` en `"mentor"`. In klas 4B zitten 15 leerlingen, en ze hebben allemaal dezelfde mentor.
 
-**a.** De mentor van 4B wisselt. In hoeveel kaarten moet je dat aanpassen?
+**a.** (uitleggen) De mentor van 4B wisselt. In hoeveel kaarten moet je dat aanpassen?
 
-**b.** Bedenk een opzet met twee structuren waarbij je de mentor op één plek aanpast. Schrijf op hoe de kaart van een leerling en de tweede structuur eruitzien.
+**b.** (schrijven) Bedenk een opzet met twee structuren waarbij je de mentor op één plek aanpast. Schrijf op hoe de kaart van een leerling en de tweede structuur eruitzien.
 
-**c.** Wat kost je opzet bij het opzoeken: hoeveel opzoekingen heb je nodig om de mentor van Sam te vinden, bij je opzet en bij de oorspronkelijke vorm?
+**c.** (uitleggen) Wat kost je opzet bij het opzoeken: hoeveel opzoekingen heb je nodig om de mentor van Sam te vinden, bij je opzet en bij de oorspronkelijke vorm?
 
-**d.** (huiswerk) Een lus langs een miljoen kaarten kost ongeveer 50 milliseconden. Een docent zoekt 2 000 leerlingen op. Hoe lang is hij dan bezig als hij elke keer de lus gebruikt? En met een dictionary?
+**d.** (huiswerk, uitleggen) Een lus langs een miljoen kaarten kost ongeveer 50 milliseconden. Een docent zoekt 2 000 leerlingen op. Hoe lang is hij dan bezig als hij elke keer de lus gebruikt? En met een dictionary?
 
 ## Opdracht 6: een eigen app (extra)
 
-Bedenk een app met drie dingen om bij te houden (bijvoorbeeld spelers, wedstrijden en teams). Kies per ding een vorm, geef een reden met de drie vragen, en zeg welke sleutel je gebruikt.
+(schrijven) Bedenk een app met drie dingen om bij te houden (bijvoorbeeld spelers, wedstrijden en teams). Kies per ding een vorm, geef een reden met de drie vragen, en zeg welke sleutel je gebruikt.

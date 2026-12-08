@@ -30,6 +30,7 @@ clicks: 1
 VOORKENNIS (0:00 tot 0:03). Ophalen uit D2.5 en J1.7. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: B. Herschrijven is: de code verandert, het gedrag niet (D2.5). In J1.7 zette ik een lus om in filter en len: dezelfde uitkomst.
 Wie A kiest, draait het om: de code verandert juist. Wie C kiest: alle drie de programma's van J1.7 waren Python. Wie D kiest, ziet regels als maat; die mogen meer of minder worden.
+Tweede vraag, mondeling, uit D1.8: gemiddelde([4.0, 6.0]). Wat staat er in totaal na de lus, en wat geeft de functie terug? Goed: 10.0 en 5.0. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Wie 10.0 teruggeeft, vergeet de deling door len: ik loop de regels na met de waarden. Dit is de traceervraag voor het programma van vandaag.
 Brugzin: "Vandaag zet je zelf een programma om. Eerst kijken we hoe je weet dat het klopt."
 -->
 
@@ -80,6 +81,7 @@ ONTDEKKEN (0:03 tot 0:07). Twee uitvoeren van hetzelfde programma, voor en na he
 Voor klik 1: tweetallen, 1 minuut: "Welke regel in de code kan dit hebben veroorzaakt?" Ze schrijven één regel op. Verwacht: >= werd >.
 Klik 1: "Wat is er veranderd?" Antwoord: Yara is nu onvoldoende en staat niet meer in de lijst. Klik 2: Yara heeft een gemiddelde van precies 5,5. Alleen de grens liet het verschil zien.
 Vraag: "Wie had dit gemerkt?" Alleen wie Yara had meegenomen in zijn vangnet. De andere drie leerlingen laten niets zien.
+Zeg waarop de klas let: welke regel van de uitvoer verschilt. Een leerling verklaart, gekozen met een naamstokje, welke regel van de code dat kan veroorzaken.
 Zeg nog niets over "vangnet" als woord; dat staat op de volgende slide.
 -->
 
@@ -103,14 +105,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een programma omzetten, met de uitvoer als vangnet
-- Wijzen waar het paradigma zit
-- Oud en nieuw vergelijken met twee criteria
+- Omzetten: de uitvoer blijft gelijk
+- Aanwijzen: noem één regel en wat die laat zien
+- Vergelijken: een criterium en een nadeel
 
 </Stagger>
 
 <!--
-DOELEN (0:08 tot 0:09). Doel 1 hoort bij controle 1 en 2 en bij de mijlpalen 2 en 3. Doel 2 bij de regelvraag bij mijlpaal 2 en bij het exit-ticket (vraag 2). Doel 3 bij het exit-ticket (vraag 3) en mijlpaal 4 (thuis).
+DOELEN (0:08 tot 0:09). Per doel een werkwoord en hoe je het laat zien: omzetten (toepassen), aanwijzen (analyseren), vergelijken (evalueren). Doel 1 hoort bij controle 1 en 2 en bij de mijlpalen 2 en 3. Doel 2 bij de regelvraag bij mijlpaal 2 en bij het exit-ticket (vraag 2). Doel 3 bij het exit-ticket (vraag 3) en mijlpaal 4 (thuis).
 Waarom dit ertoe doet: in de eindopdracht (J2.3) kies je zelf een paradigma voor een eigen probleem en leg je uit waarom. Vandaag oefen je het omzetten en vergelijken, op een programma dat ik je geef.
 -->
 
@@ -168,7 +170,7 @@ const standen = [
 <Vangnet :standen="standen" :nummers="false" :maat="16" kolommen="minmax(0, 1.5fr) minmax(0, 1fr)" kop="Het vangnet" />
 
 <!--
-VOORDOEN (0:13 tot 0:18). Eén klik per stand. Het vangnet blijft gelijk; de code verandert. Ik doe de objectgeoriënteerde route voor; de functionele route hebben jullie in J1.7 gezien (lus naar filter).
+VOORDOEN (0:13 tot 0:18). Eén klik per stand. Ik loop de code regel voor regel na en noem de waarden hardop. Haakt een leerling af, dan ga ik terug naar de laatste groene stand. Het vangnet blijft gelijk; de code verandert. De klas let op de kleur van het vangnet; een leerling verklaart de rode stand. Ik doe de objectgeoriënteerde route voor; de functionele route hebben jullie in J1.7 gezien (lus naar filter).
 Stand 0: "Dit is de oude functie. Ze krijgt een dictionary en kijkt naar leerling['cijfers']. Het vangnet is groen. Dat is mijn startpunt."
 Klik 1: "Stap 1: de gegevens krijgen een klasse. Alleen __init__: een Leerling heeft een naam en cijfers. De oude functie staat er nog naast. Het vangnet blijft groen: het gedrag is niet veranderd. Dit is de kleinste stap die ik kan zetten."
 Voor klik 2: "Stap 2: de functie wordt een methode. Wat zet ik tussen de haakjes? self. En in plaats van leerling['cijfers']?" De klas zegt iets. Ik typ (bewust) gemiddelde(cijfers). Dan klikken.
@@ -197,14 +199,21 @@ Functionele route: dezelfde vraag, maar dan over filter(is_voldoende, ...): zond
 
 # Deel 1: kies je route en begin
 
-1. Start `startcode.py` en vergelijk met het vangnet
-2. Kies je route: functioneel of objectgeoriënteerd
-3. Zet het eerste stuk om
+- Stap 1 tot en met 3, alleen
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, buur, dan ik
+- Klaar? Ga door met deel 2
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Ik teken mijlpaal 1 en 2 af.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
-PRACTICUM DEEL 1 (0:20 tot 0:30). 10 minuten. Werkblad stap 1 tot en met 3. De computers starten op: tel 3 minuten voor opstarten, openen en vergelijken met het vangnet.
+PRACTICUM DEEL 1 (0:20 tot 0:30). 10 minuten. Werkblad stap 1 tot en met 3. Ik zeg de zes punten: wat (stap 1 tot en met 3), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik teken mijlpaal 1 en 2 af; huiswerk doe je thuis) en klaar (door met deel 2). Wie bij controle 1, 2 of 3 onder de balk zat, werkt eerst met mij aan stap 3. Ik vraag onderweg: "Hoe weet je dat deze stap het gedrag niet veranderde?" De computers starten op: tel 3 minuten voor opstarten, openen en vergelijken met het vangnet.
 Mijlpaal 1: ik loop langs en teken af: je route staat en de uitvoer van startcode.py klopt met het vangnet. Wie een afwijking heeft (ik zie vaak 5.5 of 5,5), kijkt eerst of hij de data goed heeft overgetypt.
 Mijlpaal 2 begint in dit deel: het eerste stuk omzetten. Functioneel: namen_voldoende met filter en map. Objectgeoriënteerd: de klasse Leerling met is_voldoende.
 Ik begin bij wie bij controle 1 of 2 twijfelde.
@@ -257,6 +266,6 @@ Wat ik veel zie: een omzetting waarvan de uitvoer klopt, maar het oude programma
 <!--
 AFSLUITING (0:46 tot 0:50). Briefje, naam erop, bij de deur inleveren. 4 minuten.
 Vraag 1 (doel 1): het gedrag bleef gelijk (de uitvoer), de code veranderde. Vraag 2 (doel 2): functioneel: een functie als map of filter zonder bijwerking; objectgeoriënteerd: een klasse met attribuut en methode. Vraag 3 (doel 3): een criterium (begrijpelijk, wijzigbaar of testbaar) met een reden.
-Na de les sorteer ik op vraag 3: wie geen reden geeft, krijgt in J2.3 een extra vraag aan tafel.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 3, dan laat ik aan het begin van J2.3 een vergelijking met reden zien.
 Vooruitblik: volgende les start de eindopdracht: je kiest een eigen probleem en bouwt het met het paradigma dat past.
 -->

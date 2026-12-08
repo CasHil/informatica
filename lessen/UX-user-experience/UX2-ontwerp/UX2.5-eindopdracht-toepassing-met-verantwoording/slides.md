@@ -32,6 +32,7 @@ Uit UX2.4. Schrijf de letter op je wisbordje.
 VOORKENNIS (0:00 tot 0:03). Ophalen uit UX2.4. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is A. Wie B kiest, denkt aan snelheid; dat klopt zelfs niet, want je moet vaker testen. Wie C kiest, ziet het als regel van de docent in plaats van een manier om te leren. Wie D haalt het aantal schermen erbij.
 Vervolgvraag, mondeling: "Wat gebeurt er met een verwachting die niet klopte?" (je leert iets: het ontwerp of je idee moet anders; dat komt in je verantwoording.)
+Ophaalvraag uit een eerdere unit, mondeling (UX1.2): "Welk soort effect kan een camera filmen: denken, doen of voelen?" Doen (camera-toets). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie iets anders zegt, krijgt de camera-toets nog eens bij slide 6, klik 2.
 Tijdens deze les teken ik de mijlpalen af die ik nog niet heb gezien (3, 4 en 5 uit UX2.4).
 -->
 
@@ -46,6 +47,7 @@ clicks: 4
 <!--
 ONTDEKKEN (0:03 tot 0:06). Eerst in tweetallen, 1 minuut: één van jullie noemt één ontwerpkeuze uit je prototype, de ander vraagt tot drie keer "waarom?" en schrijft de antwoorden op. Waar stopt de keten? Ik loop rond en luister naar "omdat het mooi is" en "dat weet ik niet".
 Dan klikken, twee minuten. Klik 0: de keuze (Andere tijd kiezen is een klein tekstlinkje). Klik 1: eerste waarom: links "netter", rechts "dan tikt niemand het per ongeluk". Klik 2: tweede waarom: links "mooier", rechts "Noor haast zich". Klik 3: derde waarom: links stilte, rechts het bewijs uit de test (6 tikken tegen 4).
+Waarop de klas let: waar de keten van "waarom?" stopt. Een leerling verklaart waarom antwoord B standhoudt en antwoord A niet.
 Vraag: "Welk antwoord kan een lezer nakijken?" en "Waar stopte jouw keten?" Klik 4: de drie schakels krijgen een naam. Ik zeg niets over een verantwoording; dat komt op de volgende slide.
 -->
 
@@ -70,16 +72,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een keuze verantwoorden met drie schakels
-- Uitleggen wat een niet-kloppende verwachting zegt
-- Zeggen wat één tester niet bewijst
+- Verantwoorden: effect, gebruiker en bewijs opschrijven
+- Uitleggen: wat 4 tikken tegenover 3 zegt
+- Benoemen: wat één tester niet bewijst
 
 </Stagger>
 
 <!--
 DOELEN (0:07 tot 0:08). Eén klik per doel.
 Waarom dit ertoe doet: een ontwerp dat werkt zonder dat de maker weet waarom, is toeval; een ontwerp waarvan de maker kan zeggen waarom het werkt en waar hij het niet zeker weet, kan een volgende maker leren. Dit sluit thema UX af: de effecten van UX1, de reis en de persona van UX2.1 en UX2.2, het prototype van UX2.3 en de test van UX2.4 in één verhaal.
-Doel 1 wordt gecontroleerd op slide 7 en 12, doel 2 op slide 11 en doel 3 in je terugblik en in het exit-ticket.
+Elk doel heeft een werkwoord en een criterium (Je laat het zien door …). Doel 1 wordt gecontroleerd op slide 7 en 12, doel 2 op slide 11 en doel 3 in je terugblik en in het exit-ticket.
 -->
 
 ---
@@ -102,6 +104,7 @@ Klik 1: "Voor wie en waar. Ik noem de persona, de stap in de reis en het gevoels
 Klik 2: "Het effect. Ik kies denken, doen of voelen en zeg hoe de keuze dat veroorzaakt. En ik zet er een getal bij dat de test kan weerleggen."
 Klik 3: "Bewijs en betekenis. Dit is het belangrijkste deel. Mijn verwachting klopte niet: 4 in plaats van 3. Ik leg uit wat dat zegt: het eerste probleem is weg, de titel bleef over. En wat ik daarom verander."
 Wat niet: geen nieuwe begrippen, geen statistiek.
+Verbinding: elk deel komt uit een eerdere les: de reis (UX2.2), het effect (UX1.2) en de test (UX2.4).
 -->
 
 ---
@@ -151,7 +154,10 @@ Eigen werk: ontwerp, notities en zinnen zijn van jullie. Mag je hulp gebruiken, 
 
 # Schrijf de verantwoording van twee keuzes
 
-Werkblad UX2.5, keuze 1 en 2. Havo: drie keuzes, vwo: vier.
+- Verantwoording 1 en 2; havo drie, vwo vier
+- Alleen; eerste twee minuten zonder hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Volgende keuze of rubric
 
 <Timer :minuten="13" />
 
@@ -160,6 +166,7 @@ SCHRIJVEN 1 (0:15 tot 0:28). Alleen. Ik teken af (mijlpaal 3, 4 en 5 uit UX2.4) 
 Controleer zelf (op het werkblad): staat de keuze concreet, staat de persona met de stap uit de reis erbij, staat het effect (denken, doen of voelen) met een verwachting in een getal, en staat het bewijs uit mijn test (ook als de verwachting niet klopte) met wat het betekent?
 Havo: elke keuze vier delen. Vwo: bij elke keuze ook wat één tester niet kan zeggen.
 Ik loop eerst langs de leerlingen die mijlpaal 3, 4 of 5 nog niet hebben.
+Ik zeg de zes punten: wat (verantwoording 1 en 2), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, 13 minuten), hulp (hulpkaart, buur, ik), het werk (ik teken af en stel een vraag; aan het eind lever je alles in) en klaar (volgende keuze of de rubric). Wie bij controle 1 onder de balk zat, werkt eerst met mij aan verantwoording 1. Ik vraag tijdens het rondlopen: "Hoe controleer je dat je bewijs bij je keuze past?"
 -->
 
 ---
@@ -245,5 +252,5 @@ INLEVEREN (0:44 tot 0:46). De leerlingen leggen dossier en werkblad op een stape
 
 <!--
 AFSLUITING (0:46 tot 0:50). Briefje met naam, inleveren bij de deur. Vraag 1 toetst doel 1 (vier delen in drie of vier zinnen: de keuze, voor wie en waar, effect met getal, bewijs). Vraag 2 toetst doel 2 (een deel van het probleem is opgelost, een ander bleef: dat zegt iets over het ontwerp, niet over de tester). Vraag 3 toetst doel 3 (geen percentage, geen andere gebruikers, alleen deze ene persoon; een volgende test met meer testers of een meting). Vraag 4 is een reflectie op het hele thema UX.
-Na de les lees ik de briefjes. Dit is de laatste les van thema UX; wat leerlingen bij vraag 4 meenemen, noteer ik voor mijn eigen lesplan. Het cijfer volgt uit de rubric na het inleveren.
+Na de les noteer ik per antwoord het percentage (goed … %, fout … %). Is minder dan 80% goed bij vraag 2, dan loop ik bij het teruggeven van de beoordeling slide 6 klik 3 nog eens klassikaal door. Dit is de laatste les van thema UX; wat leerlingen bij vraag 4 meenemen, noteer ik voor mijn eigen lesplan. Het cijfer volgt uit de rubric na het inleveren.
 -->

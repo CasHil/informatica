@@ -36,7 +36,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.17 (een index en dan nog een, van lin
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is C: ouders[1] is ["noor", "daan"], daarvan [0] is "noor".
 Wie A kiest, leest [0] en dan [0] of telt vanaf 1. Wie B kiest, neemt eerst [0] van het binnenste en dan [1] van het buitenste: de volgorde omgedraaid. Wie D kiest, telt het tweede paar als het derde.
-Vervolgvraag: "Wat is ouders[2]?" Het hele paar ["yara", "mees"]. Dit lijstje-in-een-lijst komt straks terug als de manier waarop de computer feiten bewaart.
+Vervolgvraag, mondeling, uit D1.13: "Wat is ouders[2]?" Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Het hele paar ["yara", "mees"]. Dit lijstje-in-een-lijst komt straks terug als de manier waarop de computer feiten bewaart.
 -->
 
 ---
@@ -85,14 +85,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een vraag stellen en alle antwoorden vinden
-- Een regel schrijven uit twee vragen
-- Voorspellen wat de Python-motor teruggeeft
+- Beantwoorden: alle antwoorden op een vraag
+- Opstellen: een regel uit twee vragen
+- Voorspellen: wat de Python-motor teruggeeft
 
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). Waarom: bij logisch programmeren schrijf je niet op hoe de computer iets doet, maar wat waar is. Dat is een heel andere manier van denken dan de lussen en functies die jullie kennen. Op het eind kun je ook in één zin zeggen wat jij opschrijft en wat de computer doet: dat staat in het exit-ticket.
+DOELEN (0:11 tot 0:12). Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij de controlemomenten en het exit-ticket op terug. Waarom: bij logisch programmeren schrijf je niet op hoe de computer iets doet, maar wat waar is. Dat is een heel andere manier van denken dan de lussen en functies die jullie kennen. Op het eind kun je ook in één zin zeggen wat jij opschrijft en wat de computer doet: dat staat in het exit-ticket.
 De doelen komen na de ontdekking: de leerlingen hebben net zelf een regel bedacht.
 -->
 
@@ -108,6 +108,7 @@ clicks: 8
 
 <!--
 UITLEG stap 1 (0:12 tot 0:16). Eén nieuw idee: een vraag met een variabele. Eerst voorspellen: "Welke antwoorden verwacht je?" Noor en Yara. Dan klikken.
+De klas let op welk woord op de plek van het gat komt. Een leerling verklaart waarom ouder(sam, yara) past en vrouw(noor) niet.
 Klik 0, zeg: "Dit is een vraag. Sam is een vaste naam, X is een gat. Ik zoek alle feiten waar dit in past."
 Klik 1: "Eerste feit: ouder, sam, noor. Het woord ouder klopt, sam klopt, en X is een gat dus daar past noor in. X is noor."
 Klik 2: "Tweede feit: ouder, sam, yara. Past ook. X is yara."
@@ -145,6 +146,7 @@ clicks: 6
 
 <!--
 UITLEG stap 2 en VOORDOEN (0:17 tot 0:21). Eén nieuw idee: de gedeelde variabele Y. Eerst voorspellen: "Hoeveel antwoorden verwacht je?" Drie (Sam, Noor, Daan; Sam, Noor, Fenna; Sam, Yara, Mees).
+De klas let op Y, dat in elk antwoord overal dezelfde waarde heeft. Een leerling verklaart waarom er bij Daan geen antwoord is. Ik loop de vragen regel voor regel na en zeg de waarden hardop.
 Klik 0: "Twee doelen achter elkaar. Y staat in allebei. Dat is de schakel van net: Yara."
 Klik 1: "Eerste doel: ouder(X, Y). Alle vijf de ouder-feiten passen. Bij elk feit vul ik X en Y in. De vrouw-feiten doen niet mee."
 Klik 2: "Neem het eerste antwoord: X is sam, Y is noor. Nu weet ik wat Y is, dus het tweede doel wordt ouder(noor, Z). Wie heeft noor als ouder? Daan en fenna. Twee antwoorden."
@@ -337,14 +339,22 @@ Minder dan 80% goed: 1c nog één keer samen, doel voor doel op het bord, en het
 # Nu jij: werk alleen verder op het werkblad
 
 - Basis: opdracht 2, dan 3a
-- Verdieping: opdracht 2c, 3a en 4a
-- Alles met een computer mag huiswerk zijn
+- Verdieping: 2c, 3a, 4a
+- Alleen; eerste twee minuten geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Ik kijk mee. Klaar? Opdracht 6.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 5 goed ging (ongeveer 80% heeft 3).
-Ik loop rond en begin bij de leerlingen die bij de wisbordjes twijfelden. Mijn vaste vragen: "Welk gat staat in beide doelen?" en "Welk woord staat nu op de plek van het gat?"
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee, geen cijfer; alles met een computer mag huiswerk zijn) en klaar (opdracht 6).
+Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2a. Ik loop rond en begin bij de leerlingen die bij de wisbordjes twijfelden. Over de aanpak vraag ik: "Hoe controleer je dat?" Mijn vaste vragen: "Welk gat staat in beide doelen?" en "Welk woord staat nu op de plek van het gat?"
 Computer: eerst logica.py openen (twee minuten rekenen voor opstarten). Opdracht 3b, 3c, 4, 5 en 6 zijn huiswerk of voor wie klaar is.
 -->
 
@@ -358,7 +368,7 @@ Computer: eerst logica.py openen (twee minuten rekenen voor opstarten). Opdracht
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
-Antwoorden: 1. Y = noor en Y = yara (twee antwoorden; Daan en Mees staan er niet in want Sam is hun ouder niet). 2. ouder(X, Y), ouder(Y, daan), antwoord X = sam. 3. Ik schrijf feiten en regels op, dus wat waar is. De motor zoekt zelf uit hoe: welke feiten hij in welke volgorde probeert. Ik sorteer de briefjes na de les op vraag 2: dat zegt of de gedeelde variabele is aangekomen.
+Antwoorden: 1. Y = noor en Y = yara (twee antwoorden; Daan en Mees staan er niet in want Sam is hun ouder niet). 2. ouder(X, Y), ouder(Y, daan), antwoord X = sam. 3. Ik schrijf feiten en regels op, dus wat waar is. De motor zoekt zelf uit hoe: welke feiten hij in welke volgorde probeert. Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan besteed ik aan het begin van de volgende les één minuut aan de gedeelde variabele: dat zegt of die is aangekomen.
 -->
 
 ---

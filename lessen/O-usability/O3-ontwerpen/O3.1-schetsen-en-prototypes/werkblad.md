@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Leenbox is een verzonnen app van de mediatheek (O2.3). Je tekent met potlood of stift op de kaders hieronder, of op losse velletjes papier.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: teken, ruil, tik (ontdekken)
 
 In O2.3 hoorde je dat de klok bij Verlengen niet werd herkend. Het team vervangt hem door een knop. Teken het ene scherm waarop iemand zijn lening verlengt.

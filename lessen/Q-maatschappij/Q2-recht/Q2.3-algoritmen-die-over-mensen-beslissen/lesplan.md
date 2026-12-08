@@ -18,19 +18,19 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. bij een beschrijving van een besluitproces bepalen of het besluit uitsluitend geautomatiseerd is (doet een mens echt mee of stempelt hij alleen);
-2. bij een afwijzing aangeven welke van de vier vragen (wie besliste, welke feiten, hoe zwaar, wat kan ik doen) de brief wel en niet beantwoordt;
-3. de stappen noemen die een burger kan zetten (uitleg, bezwaar, rechter, toezichthouder) en zeggen wie verantwoordelijk is voor een besluit van een algoritme.
+1. bij een beschrijving van een besluitproces **bepalen** of het besluit uitsluitend geautomatiseerd is: doet een mens echt mee of stempelt hij alleen (toepassen). Je laat het zien door ja of nee te schrijven en in één zin waarom;
+2. een afwijzing **beoordelen** op de vier briefvragen (wie besliste, welke feiten, hoe zwaar, wat kan ik doen) (evalueren). Je laat het zien door per brief te zeggen welke vragen de brief wel en niet beantwoordt;
+3. de stappen **noemen** die een burger kan zetten (uitleg, bezwaar, rechter, toezichthouder) en zeggen wie verantwoordelijk is voor een besluit van een algoritme (onthouden). Je laat het zien door de vier stappen en de verantwoordelijke op te schrijven.
 
 Waarom dit ertoe doet: overheden en bedrijven laten steeds meer besluiten door systemen voorbereiden of nemen. Als burger heb je dan twee dingen nodig: weten waarom, en een weg terug. Wie de regels kent, kan ze afdwingen. Het hoort ook bij het examen: juridische aspecten van informatica analyseren.
 
-De doelen komen op slide 6, na de ontdekking: de klas heeft dan zelf gemerkt dat een burger de regel niet kan vinden.
+De doelen komen op slide 6, na de ontdekking: de klas heeft dan zelf gemerkt dat een burger de regel niet kan vinden. De slide toont per doel het werkwoord en het criterium. Doel 1 wordt gecontroleerd bij moment 1 en in vraag 1, doel 2 bij moment 2 en 4, doel 3 bij moment 3 en 4 en in vraag 3. Vraag 1 en 2 van het exit-ticket vragen te noemen, en zijn dus lager dan doel 1 en 2; de toepassing zit in moment 1 en 2 en in opdracht 1 en 2.
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Ophaalvraag uit I2.6, wisbordjes | Schrijft een letter, steekt op |
+| 0:00 | Voorkennis activeren | 2 | Ophaalvraag uit I2.6 met wisbordjes, een mondelinge vraag uit F3.2 | Schrijft een letter, steekt op, antwoordt |
 | 0:03 | Ontdekken | 3, 4, 5 | Bedient de proefrit: eerst als burger, dan als onderzoeker | Raadt, dicteert aanvragen, formuleert de regel |
 | 0:12 | Leerdoelen | 6 | Benoemt de doelen en het waarom | Luistert |
 | 0:13 | Uitleg stap 1 en controle 1 | 7, 8 | Drie besluitlijnen, dan een wisbordvraag | Voorspelt ja of nee, schrijft, steekt op |
@@ -40,6 +40,8 @@ De doelen komen op slide 6, na de ontdekking: de klas heeft dan zelf gemerkt dat
 | 0:32 | Begeleide inoefening: jij doet, controle 4 | 15 | Wisbordvraag over een nieuwe situatie | Schrijft alleen, steekt op |
 | 0:35 | Zelfstandig werken | 16 | Loopt rond | Werkblad, eigen route |
 | 0:45 | Afsluiting | 17, 18 | Exit-ticket, vooruitblik | Vult briefje in |
+
+Het langste stuk uitleg achter elkaar is slide 9 en 10 samen: 6 minuten, met bij elke klik de vraag aan de klas, daarna volgt controle 2.
 
 Tijd: 3 + 9 + 1 + 4 + 7 + 4 + 4 + 3 + 10 + 4 + 1 = 50 minuten.
 
@@ -53,6 +55,7 @@ Loopt de les uit: slide 14 (het echte geval) wordt eerst een korte klassikale be
 - Wie B kiest (het model is kapot), ziet bias als een storing.
 - Wie C kiest (de data is te klein), verwart bias met te weinig gegevens.
 - Wie D kiest (computers hebben voorkeuren), geeft de computer een eigen wil.
+- Mondelinge ophaalvraag uit F3.2, een eerdere unit: "Welk recht uit de AVG geeft je de kans om te zien welke gegevens een organisatie van je heeft?" Goed: inzage. Ik wacht minstens drie seconden, kies een leerling met een naamstokje en laat een tweede leerling het antwoord in eigen woorden herhalen. Inzage komt terug op slide 12.
 - Brugzin: "In I2.6 ging het erom dat het misgaat. Vandaag gaat het om wat de burger daarna kan eisen."
 
 ## Uitleg in kleine stappen
@@ -64,10 +67,12 @@ Loopt de les uit: slide 14 (het echte geval) wordt eerst een korte klassikale be
 | 2 | 9, 10, 11 | De vier vragen die een brief moet beantwoorden (uitleg en motivering) | Bedrijfsgeheim tegenover uitleg; alle formules |
 | 3 | 12, 13 | Er is een weg terug en de organisatie is verantwoordelijk, niet het algoritme | Procedures per rechtbank, termijnen buiten de zes weken |
 
+**Verbinding:** op slide 9 zeg ik dat de vier briefvragen de vragen zijn die de klas bij slide 5 zelf wilde stellen (van de ontdekking naar de regel), en op slide 14 pak ik het geval van I2.6 weer op met de waarborgen als nieuwe blik.
+
 **Ontdekken (slide 3 tot en met 5, 9 minuten).**
 
 1. Slide 3: ik leg de situatie uit. Gemeente Dorpsveld heeft een systeem dat bepaalt wie extra gecontroleerd wordt bij kamerhuursubsidie. Alles is verzonnen.
-2. Slide 4, eerst "Burger" (2 minuten): ik vul in 2 verhuizingen, wisselend inkomen, wijk Zuid, geen fout, en klik "Beoordeel". Uitkomst: extra controle, zonder score. In tweetallen schrijven ze op waarom Noor gecontroleerd wordt.
+2. Slide 4, eerst "Burger" (2 minuten): ik vul in 2 verhuizingen, wisselend inkomen, wijk Zuid, geen fout, en klik "Beoordeel". Uitkomst: extra controle, zonder score. In tweetallen schrijven ze op waarom Noor gecontroleerd wordt. De klas let op welk kenmerk de uitkomst verandert; een leerling verklaart waarom dezelfde aanvraag in Zuid anders uitvalt dan in Noord.
 3. Dan "Onderzoeker" (5 minuten): de klas dicteert aanvragen. Goede reeks: dezelfde aanvraag in Noord (score 40, geen controle) en in Zuid (65, controle); daarna 0 verhuizingen, vast, Zuid (25, geen controle). Ze ontdekken dat Zuid 25 punten waard is en dat de grens 50 is.
 4. "Toon de regel" pas als de klas hem zelf heeft gezegd.
 5. Slide 5: een burger krijgt één uitkomst. Ik vraag één leerling: "Wat zou je als burger willen weten?" en laat het antwoord op het bord staan.
@@ -89,7 +94,7 @@ Ik sluit af met: "Ik heb de brief niet vriendelijker gemaakt maar controleerbaar
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje en ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort, en pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -113,20 +118,29 @@ Bij het echte geval (feit 1: nationaliteit als kenmerk) is er geen goed antwoord
 
 ## Zelfstandig werken
 
-**Slide 16, 10 minuten.** Alleen starten als moment 3 en 4 goed gingen. Anders eerst opdracht 1a klassikaal en het zelfstandig werken inkorten tot 7 minuten.
+**Slide 16, 10 minuten.** Begin pas als moment 3 en 4 goed gingen. Anders eerst opdracht 1a klassikaal en het zelfstandig werken inkorten tot 7 minuten.
 
-| Opdracht | Inhoud | Basis | Verdieping | Minuten |
-| --- | --- | --- | --- | --- |
-| 1a | Uitsluitend geautomatiseerd? Casus samen | in de les | overslaan | 1 |
-| 1b en 1c | Twee casussen alleen | in de les | in de les | 3 |
-| 1d | Kredietscore: telt de mens wel of niet? | extra | in de les | 2 |
-| 2 | Een brief herschrijven met de vier vragen | in de les | huiswerk | 6 |
-| 3 | Het echte geval: waarborgen en wie verantwoordelijk is | huiswerk | huiswerk | 8 |
-| 4 | Python: een controle die zichzelf bevestigt | extra | huiswerk | 15 |
-| 5 | Eisen stellen aan het systeem van Dorpsveld | extra | in de les | 5 |
-| 6 | Een echt algoritme zoeken in het Algoritmeregister | extra | extra | 10 |
+De instructie telt mee in de tien minuten en staat ook op de slide:
 
-Basis in de les: 1a, 1b, 1c (4 minuten) en 2 (6 minuten) is samen 10 minuten. Verdieping in de les: 1b, 1c, 1d (5 minuten) en 5 (5 minuten) is samen 10 minuten. Alles is op papier. Opdracht 4 en 6 hebben een computer nodig; het opstarten kost ongeveer 3 minuten, daarom zijn ze nooit les.
+- Wat: basis opdracht 1 en 2; verdieping opdracht 1 en 5.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: tien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat huiswerk heet, doe je thuis.
+- Klaar: opdracht 3.
+
+| Opdracht | Soort | Inhoud | Basis | Verdieping | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 1a | demo | Uitsluitend geautomatiseerd? Casus samen | in de les | overslaan | 1 |
+| 1b en 1c | vastzetting | Twee casussen alleen | in de les | in de les | 3 |
+| 1d | verdieping | Kredietscore: telt de mens wel of niet? | extra | in de les | 2 |
+| 2 | synthese | Een brief herschrijven met de vier briefvragen | in de les | huiswerk | 6 |
+| 3 | verdieping | Het echte geval: waarborgen en wie verantwoordelijk is | huiswerk | huiswerk | 8 |
+| 4 | verdieping | Python: een controle die zichzelf bevestigt | extra | huiswerk | 15 |
+| 5 | synthese | Eisen stellen aan het systeem van Dorpsveld | extra | in de les | 5 |
+| 6 | verdieping | Een echt algoritme zoeken in het Algoritmeregister | extra | extra | 10 |
+
+Basis in de les: 1a, 1b, 1c (4 minuten) en 2 (6 minuten) is samen 10 minuten. Verdieping in de les: 1b, 1c, 1d (5 minuten) en 5 (5 minuten) is samen 10 minuten. Alles is op papier. Opdracht 4 en 6 hebben een computer nodig; het opstarten kost ongeveer 3 minuten, daarom zijn ze nooit les. Wie bij moment 3 of 4 fout had, werkt de eerste minuten met mij aan opdracht 1a en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 1 en 2 vraag ik "Hoe controleer je dat?" en bij 5 "Wat is je volgende stap?".
 
 **Huiswerk:** basis ongeveer 10 minuten (opdracht 3), verdieping ongeveer 30 minuten (opdracht 2, 3 en 4).
 
@@ -139,7 +153,7 @@ Basis in de les: 1a, 1b, 1c (4 minuten) en 2 (6 minuten) is samen 10 minuten. Ve
 3. Wie is verantwoordelijk, en wat kan de burger doen? (doel 3; antwoord: de organisatie die het systeem inzet; uitleg of inzage vragen, bezwaar maken, naar de rechter, klacht bij de Autoriteit Persoonsgegevens)
 4. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 3. Wie "de leverancier" of "het algoritme" schrijft, krijgt een kort voorbeeld bij het begin van de volgende vwo-les waarin dit terugkomt; de volgende les (Q3.1) begint met F3.1, dus geef het voorbeeld schriftelijk terug.
+Na de les sorteer ik de briefjes op vraag 3 en noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: twee goed … %, één goed … %. Vraag 3: organisatie … %, "de leverancier" … %, "het algoritme" … %. Wie "de leverancier" of "het algoritme" schrijft, krijgt een kort voorbeeld schriftelijk terug op het briefje, aan het begin van Q3.1. Die les begint met een ophaalvraag uit F3.1, dus ik gebruik er geen les-tijd voor. Is minder dan 80% goed bij vraag 3, dan zeg ik aan het begin van Q3.1 in één zin wie de burger aanspreekt.
 
 Slide 18 is de vooruitblik op Q3.1: wat een algoritme over je beslist, hangt af van de gegevens die het heeft. Hoe houd je die in eigen hand? Q3.1 is een zelfstandige les met een eigen ophaalvraag; in Q3.1 komt de vraag "wat laat een maatregel open?" terug.
 
@@ -153,20 +167,26 @@ Slide 18 is de vooruitblik op Q3.1: wat een algoritme over je beslist, hangt af 
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een mens erbij betekent dat het menselijk is | Antwoord A of C bij moment 1; "er kijkt toch iemand mee" | Slide 7, lijn 2: de stempel van 3 seconden |
-| Het algoritme is verantwoordelijk | Antwoord B bij moment 3 | "Kun je een algoritme aanspreken?" De organisatie stuurt de brief |
-| De leverancier is verantwoordelijk | Antwoord A bij moment 3 | In het contract wel, tegenover de burger niet |
-| Uitleg is een score of een formule | Antwoord A bij moment 2 | De burger heeft feiten, zwaarte en een weg terug nodig, geen broncode |
-| Een systeem mag nooit beslissen | "Dat mag helemaal niet" | Artikel 22 stelt voorwaarden en waarborgen; sommige besluiten mogen wel, met een mens in de buurt of een weg terug |
-| Dit gaat alleen over de overheid | "Een bedrijf mag alles" | Artikel 22 geldt ook voor bedrijven; het Awb-deel (motivering, bezwaar) geldt voor bestuursorganen |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Uitsluitend geautomatiseerd | uitsluitend geautomatiseerd | Het systeem beslist, en een mens kan niet echt afwijken | Een medewerker die in drie seconden "akkoord" klikt | Een medewerker die het dossier leest en afwijkt |
+| De vier vragen van een brief | de vier briefvragen | Wie besliste, welke feiten telden, hoe zwaar, wat kan ik doen | Brief: "Afgewezen door een medewerker: 2 verhuizingen, wisselend inkomen en wijk Zuid, 65 punten, grens 50. Bezwaar binnen zes weken." | "Afgewezen: risicoscore te hoog." |
+| Verantwoordelijke | de verantwoordelijke | De organisatie die het systeem inzet en die de burger kan aanspreken | De gemeente | Het algoritme of de leverancier |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een mens erbij betekent dat het menselijk is | Antwoord A of C bij moment 1; "er kijkt toch iemand mee" | Bij slide 7 elke lijn vragen "kan die mens afwijken?" | Slide 7, lijn 2: de stempel van 3 seconden | Hypothese |
+| Het algoritme is verantwoordelijk | Antwoord B bij moment 3 | Steeds zeggen "de gemeente zet het in" (slide 12) | "Kun je een algoritme aanspreken?" De organisatie stuurt de brief | Hypothese |
+| De leverancier is verantwoordelijk | Antwoord A bij moment 3 en vraag 3 van het exit-ticket | De vraag "wie stuurt de brief?" bij slide 12 | In het contract wel, tegenover de burger niet | Hypothese |
+| Uitleg is een score of een formule | Antwoord A bij moment 2 | De brief van slide 10 klik voor klik laten opbouwen | De burger heeft feiten, zwaarte en een weg terug nodig, geen broncode | Hypothese |
+| Een systeem mag nooit beslissen | "Dat mag helemaal niet" | Artikel 22 noemen als recht met voorwaarden (slide 7, klik 4) | Artikel 22 stelt voorwaarden en waarborgen; sommige besluiten mogen wel, met een mens in de buurt of een weg terug | Hypothese |
+| Dit gaat alleen over de overheid | "Een bedrijf mag alles" | Opdracht 1a en 1d (een webwinkel en een bank) vóór de overheid | Artikel 22 geldt ook voor bedrijven; het Awb-deel (motivering, bezwaar) geldt voor bestuursorganen | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- Q2.3` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md) en [antwoorden](antwoorden.md). Wisbordjes en stiften, briefjes voor het exit-ticket. Een computer met Python voor opdracht 4 en 6 (huiswerk). Opdracht 4 is met Python 3.11 uitgevoerd; de uitvoer staat in de antwoorden.
-- Slide 4 (`Proefrit`) is interactief en hangt niet aan het kliknummer: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. Slide 7 (`Besluitlijn`) en slide 10 (`Brief`) hangen alleen aan het kliknummer: vooruit, terug en springen geven hetzelfde beeld.
+- Slide 4 (`Proefrit`, dient doel 1: de burger ontdekt dat hij blind is) is interactief en hangt niet aan het kliknummer: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. Slide 7 (`Besluitlijn`) en slide 10 (`Brief`) hangen alleen aan het kliknummer: vooruit, terug en springen geven hetzelfde beeld.
 - Python 3.11 of nieuwer. Geen foutmelding in de les.
 - Alle gemeenten, personen en bedragen in de oefeningen zijn verzonnen. De regel in `Proefrit` (10 punten per verhuizing, 20 bij wisselend inkomen, 25 in wijk Zuid, 15 bij een eerdere fout, grens 50) staat ook in de antwoorden.
 - **Bronnen en jaartallen (feiten over regelgeving en voorbeelden veranderen).** Ik heb geen bron kunnen openen; alles hieronder komt uit mijn eigen kennis. Nakijken vóór je het gebruikt.

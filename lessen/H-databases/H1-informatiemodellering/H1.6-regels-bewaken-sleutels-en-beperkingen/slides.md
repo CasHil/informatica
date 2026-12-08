@@ -32,6 +32,7 @@ clicks: 1
 VOORKENNIS (0:00 tot 0:03). Ophalen uit C5.1 en H1.5: een verwijzing. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna klikken.
 Goed: B. lid_id in uitleningen wijst naar de rij met lid_id 4 in leden (Yara).
 Wie A kiest, verwart de sleutel van de tabel zelf (uitleen_id) met de kolom die naar een andere tabel wijst. Wie C kiest, leest het getal als een aantal. Wie D kiest, ziet geen verband met een andere tabel.
+Tweede vraag mondeling, een traceervraag uit C5.4: "Een uitlening heeft lid_id 9, maar lid 9 bestaat niet. Hoeveel rijen geeft een JOIN met leden voor die uitlening?" (nul: JOIN houdt alleen rijen met een partner). Ik heb dat straks nodig in de ontdekking. Wie "één" zegt, denkt dat de rij blijft staan: laat de JOIN van C5.4 nog eens zien.
 Zeg erna: "Vorige les kwam er nooit een fout. Vandaag kijken we of dat wel goed is."
 -->
 
@@ -50,6 +51,7 @@ import { ontdek } from './sql'
 <!--
 ONTDEKKEN (0:03 tot 0:08). Werkblad opdracht 1. De klas heeft de H1.5-database (zonder regels). Vijf opdrachten: per opdracht schrijft iedereen op het werkblad "gaat goed" of "fout", voor ik klik.
 Zeg: "Ik probeer vijf rijen toe te voegen. Wat zegt de database? Schrijf eerst op, dan klik ik." Eén minuut voor alle vijf, dan klik ik per opdracht (30 seconden elk, vragen naar de handen).
+De klas let op welke rijen lukken en welke niet. Een leerling verklaart waarom alleen lid 3 werd geweigerd.
 Klik 1: lid 3 bestaat al: fout, UNIQUE constraint failed: leden.lid_id. De meeste leerlingen voorspellen dit goed (de primaire sleutel).
 Klik 2: een lid zonder naam: gaat goed. Klik 3: een uitlening van lid 9, dat niet bestaat: gaat goed. Klik 4: een lid in klas 5X, die niet bestaat: gaat goed. Klik 5: een nieuw boek: gaat goed (dit is terecht).
 Noem nog niets over NOT NULL of REFERENCES. Vragen die helpen: "Was dit wat we wilden?" "Wie ziet het probleem pas als hij gaat tellen?"
@@ -93,15 +95,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Regels in CREATE TABLE schrijven
-- Voorspellen of een rij wordt geweigerd
-- De bieb opnieuw bouwen, met regels
+- Schrijven: kaartjes met NOT NULL en REFERENCES
+- Voorspellen: wordt deze INSERT geweigerd, en waarom?
+- Bouwen: de bieb in de goede volgorde
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). Bewust na de ontdekking.
 Waarom dit ertoe doet: een database leeft langer dan elk programma dat er iets in zet. Wie de regels in de database zet, krijgt geen foute rijen, ook niet van een vergeten controle in een app.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij de controlemomenten en het exit-ticket op terug.
 Doel 1 controleren we bij controle 1 en 2, doel 2 bij controle 3 en 4, doel 3 in opdracht 5 en het exit-ticket.
 -->
 
@@ -118,7 +121,7 @@ import { nietleeg } from './sql'
 <SqlSpoor :stappen="nietleeg" />
 
 <!--
-UITLEG stap 1 (0:12 tot 0:15). Eén nieuw idee: NOT NULL achter het type. Eerst voorspellen bij klik 2: "Gaat dit goed? Er is geen naam."
+UITLEG stap 1 (0:12 tot 0:15). Eén nieuw idee: NOT NULL achter het type. Eerst voorspellen bij klik 2: "Gaat dit goed? Er is geen naam." De klas let op het woord in de melding. Een leerling verklaart waarom de database weigert.
 Klik 1: CREATE TABLE met `naam TEXT NOT NULL`. De tabel is gemaakt. Klik 2: INSERT met NULL (leeg) als naam: de database weigert: NOT NULL constraint failed: leden.naam. Klik 3: met een naam gaat het goed.
 Zeg: "NULL is het woord voor leeg: er staat niets, geen tekst en geen getal. Dat is iets anders dan een lege tekst."
 Ook als je de kolom in de INSERT weglaat, is dat leeg: de database weigert dan ook.
@@ -158,6 +161,7 @@ import { verwijzing } from './sql'
 
 <!--
 UITLEG stap 2 (0:16 tot 0:20). Eén nieuw idee: REFERENCES tabel(kolom) achter een kolom. De klassen 4H en 4V staan er al. Eerst voorspellen bij klik 2: "Gaat het goed? Er is geen klas 5X."
+Verbinding: de weigering van het lid in klas 5X is dezelfde rij die vorige les lukte (opdracht 1, slide 3). De klas let op het woord in de melding.
 Klik 1: leden met `klas TEXT REFERENCES klassen(klas)`. Lees voor: "de klas in leden moet een klas zijn die in klassen staat." Klik 2: lid in klas 5X: weigering: FOREIGN KEY constraint failed. Klik 3: lid in 4H: goed.
 De officiële naam is vreemde sleutel (foreign key): een kolom die naar de primaire sleutel van een andere tabel wijst. In C5.1 heette dat een verwijzing.
 PRAGMA foreign_keys = ON: SQLite is er zelf niet strikt in. Zonder dit commando slikt de database elke verwijzing. bouw.py doet het voor jullie. Gebruik je een ander programma (bijvoorbeeld DB Browser), dan staat het daar soms uit of aan: nakijken.
@@ -194,7 +198,7 @@ import { volgorde } from './sql'
 <SqlSpoor :stappen="volgorde" />
 
 <!--
-UITLEG stap 3 (0:21 tot 0:24). Eén nieuw idee: de volgorde. Wat waarnaar gewezen wordt, moet er eerst zijn. Eerst voorspellen bij elke klik: "Gaat dit goed?"
+UITLEG stap 3 (0:21 tot 0:24). Eén nieuw idee: de volgorde. Wat waarnaar gewezen wordt, moet er eerst zijn. Eerst voorspellen bij elke klik: "Gaat dit goed?" De klas let op welke regel de database weigert. Een leerling verklaart waarom je de klas niet kunt weggooien zolang Sam erin zit.
 Klik 1: een lid in 4H toevoegen terwijl er nog geen klas 4H is: weigering. Klik 2: de klas toevoegen. Klik 3: nu kan het lid erin.
 Klik 4: de klas 4H weggooien terwijl Sam er nog in zit: weigering, FOREIGN KEY constraint failed. Zeg: "De regel werkt twee kanten op. Een verwijzing mag niet naar niets wijzen, en je mag niets weggooien waar nog naar gewezen wordt. Eerst het lid weg, dan de klas."
 Bewust niet erbij: DELETE als nieuwe opdracht (alleen de weigering telt vandaag).
@@ -231,7 +235,7 @@ import { voordoen } from './sql'
 <SqlSpoor :stappen="voordoen" />
 
 <!--
-VOORDOEN (0:25 tot 0:28). Hardop denken, één klik per stap. De klassen 4H en 4V staan er al.
+VOORDOEN (0:25 tot 0:28). Hardop denken, één klik per stap. Ik loop de code regel voor regel na en noem de waarden hardop. Haken leerlingen af, ga dan terug naar de pijlen op het bord. De klassen 4H en 4V staan er al.
 Klik 1: "Ik schrijf de tabel leden, kolom voor kolom. lid_id is het getal en de sleutel. De naam mag niet leeg: NOT NULL. De klas mag niet leeg, en moet in klassen staan: NOT NULL REFERENCES klassen(klas)."
 Klik 2: "Sam in klas 4H. Naam is er, klas bestaat. Dat gaat goed."
 Klik 3: "Een lid zonder naam. Ik voorspel: fout, want naam is NOT NULL. Ja: NOT NULL constraint failed: leden.naam."
@@ -276,17 +280,25 @@ Zijn minder dan 80% van de leerlingen na 3 minuten bij `leden`? Laat regel 3 kla
 
 # Nu jij: bouw de rest van de bieb
 
-- Havo: opdracht 4 en 5
-- Vwo: opdracht 4, 5 en 6
-- Klaar? Opdracht 7
-- Een fout? Lees de melding
+- Havo: 4 en 5
+- Vwo: 4, 5 en 6
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Een fout? Lees de melding. Klaar? Opdracht 7. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:46). Alleen starten als bij de begeleide inoefening de meeste leerlingen `leden` hebben. Anders eerst samen verder.
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als bij de begeleide inoefening de meeste leerlingen `leden` hebben. Lukt dat niet, ga dan eerst samen verder.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is en opdracht 5c en 7 doe je thuis) en klaar (opdracht 7).
+Wie bij controle 1 tot 4 fout had, werkt eerst met mij aan opdracht 4a.
 Budget: havo opdracht 4 (boeken en uitleningen, 2 CREATE TABLEs) in 5 minuten, opdracht 5 (@rijen.sql en testen) in 4. Vwo opdracht 4 in 4, 5 in 3, 6 (UNIQUE, TEXT PRIMARY KEY) in 2 en daarna als huiswerk.
-Ik loop eerst langs de leerlingen die bij controle 1 tot 4 een fout antwoord hadden.
+Ik loop eerst langs de leerlingen die bij controle 1 tot 4 een fout antwoord hadden en vraag "Hoe controleer je dat de regel werkt?" of "Wat is je volgende stap?".
 Wat niet af is, en opdracht 7, is huiswerk.
 -->
 
@@ -305,7 +317,7 @@ EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Vraag 1 (doel 1): CREATE TABLE kaartjes (kaart INTEGER PRIMARY KEY, bezoeker TEXT NOT NULL REFERENCES bezoekers(bezoeker), concert TEXT NOT NULL REFERENCES concerten(concert)); Goed ook zonder NOT NULL als de REFERENCES goed staan.
 Vraag 2 (doel 3, en doel 2): eerst concerten en bezoekers (in elke volgorde), dan kaartjes. Een kaartje wijst naar beide.
 Doel 2 is bij controle 3 en 4 gecontroleerd; doel 3 ook in opdracht 5 van het werkblad.
-Na de les sorteer ik de briefjes op vraag 2.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan schrijf ik aan het begin van de volgende les vóór de ophaalvraag de drie tabellen met pijlen op het bord en vraag ik de klas in welke volgorde je ze vult.
 -->
 
 ---

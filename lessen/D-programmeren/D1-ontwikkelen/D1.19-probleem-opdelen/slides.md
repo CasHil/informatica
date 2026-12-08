@@ -35,6 +35,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.11 en D1.12: wat een functie teruggee
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is B: de aanroep wordt 15, en die waarde gaat in het vakje nieuw.
 Wie A kiest, roept de functie aan en gooit de uitkomst weg. Wie C kiest, draait de toekenning om: eerst rechts uitrekenen, dan links bewaren. Wie D kiest, vergeet de haakjes en het argument.
+Tweede vraag, mondeling, uit S.2: "Wat deed je in S.2 voordat je het stappenplan voor de robot schreef?" Je splitste het probleem in stukken. Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 Brug: "Vandaag bouwen we een programma uit meerdere functies. De ene functie geeft iets terug, de volgende gaat ermee verder. Deze regel heb je dan steeds nodig."
 -->
 
@@ -63,7 +64,7 @@ clicks: 3
 <Opdeelboom />
 
 <!--
-ONTDEKKEN (0:07 tot 0:11). Mijn versie naast die van de klas op het bord. Eerst voorspellen, dan klikken.
+ONTDEKKEN (0:07 tot 0:11). Mijn versie naast die van de klas op het bord. Eerst voorspellen, dan klikken. De klas let op de verschillen met haar eigen bordje.
 Klik 1: drie klussen. "Lijkt dit op die van jullie?" Verschillen zijn prima: er is niet één goede opdeling.
 Klik 2: "Kun je 'stel alle vragen' in een paar regels bouwen?" Laat de klas antwoorden. Nee: er zit een kleinere klus in die steeds terugkomt.
 Klik 3: "Alle vragen stellen is steeds opnieuw één vraag stellen. Die kleine klus kan ik wel in een paar regels bouwen."
@@ -89,9 +90,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een probleem opdelen in deeltaken
-- Van elke functie een functiekaart maken
-- Van boven naar beneden bouwen en testen
+- Opdelen: deeltaken met een werkwoord opschrijven
+- Maken: naam, erin en eruit opschrijven
+- Uitleggen: waarom een voorlopige versie
 
 </Stagger>
 
@@ -143,7 +144,7 @@ clicks: 2
 <!--
 UITLEG stap 2 en VOORDOEN, hardop denken (0:16 tot 0:21). Eén nieuw idee: ik begin bovenaan. Ik schrijf het hoofdprogramma met aanroepen van functies die er nog niet zijn, en geef elke functie een voorlopige versie.
 Stand 0: "Ik lees mijn boom van links naar rechts. Stel alle vragen: daar komt een score uit, die vang ik op. Bepaal het oordeel: daar gaan score en aantal in. En dan twee keer print." Op regel 1 staat de lijst met drie vragen; die past niet op de slide.
-Voor klik 1: "Wat gebeurt er als ik dit nu uitvoer?" Klik: NameError. Python kent speel_quiz niet.
+Voor klik 1: "Wat gebeurt er als ik dit nu uitvoer?" De klas let op de melding die Python geeft. Klik: NameError. Een leerling verklaart waarom: Python kent speel_quiz niet.
 Klik 2: "Ik geef elke functie een voorlopige versie: de goede naam, de goede parameters, en één regel die iets teruggeeft van de goede soort. Een getal voor de score, een tekst voor het oordeel."
 "Het programma draait. Het doet nog niets nuttigs, maar het geraamte staat. Vanaf nu werkt mijn programma altijd."
 -->
@@ -178,7 +179,7 @@ UITLEG stap 3 en VOORDOEN (0:23 tot 0:27). Eén nieuw idee: ik maak één functi
 Klik 1: "Ik begin met geef_oordeel. Die kan ik testen zonder de rest: ik roep hem zelf aan met getallen waarvan ik de uitkomst al weet. Drie van de drie moet Alles goed zijn." Een test heeft een invoer en een verwachte uitkomst, net als in D1.9.
 Klik 2: "Nu het hele programma weer. De score is nog de voorlopige 0, maar het oordeel is echt."
 Klik 3: "Dan stel_vraag. Ik test hem met de eerste vraag en typ het goede antwoord. Er komt True uit."
-Voor klik 4: "Wat is er nog voorlopig?" Klik: "speel_quiz is de lus die stel_vraag gebruikt en de punten telt. Nu werkt alles."
+Ik loop de regels van het hoofdprogramma één voor één na en noem de waarden hardop. Voor klik 4: "Wat is er nog voorlopig?" De klas let op wat nog niet af is; een leerling verklaart het. Klik: "speel_quiz is de lus die stel_vraag gebruikt en de punten telt. Nu werkt alles."
 "Gaat er iets mis, dan weet ik waar: in de functie die ik het laatst heb veranderd."
 -->
 
@@ -223,11 +224,18 @@ Minder dan 80% goed: 1c samen op het bord, en het zelfstandig werken begint bij 
 
 ---
 
-# Nu jij: bouw het rapport stap voor stap
+# Nu jij: bouw alleen het rapport stap voor stap
 
 - Havo: opdracht 2
 - Vwo: opdracht 2, dan opdracht 4
-- Klaar? Opdracht 6
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="12" />
 
@@ -235,6 +243,8 @@ Minder dan 80% goed: 1c samen op het bord, en het zelfstandig werken begint bij 
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Alleen starten als controle 4 goed ging.
 Opdracht 2 is op de computer: het geraamte overtypen, uitvoeren, dan één functie tegelijk afmaken en testen.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Ik let op wie alles tegelijk typt en pas aan het eind uitvoert: "Wanneer heb je voor het laatst uitgevoerd?"
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Wie bij controle 4 fout had, werkt eerst met mij aan opdracht 2a. Ik vraag bij het rondlopen "Hoe controleer je dat?".
 Opdracht 3 is huiswerk voor iedereen. Vwo maakt ook opdracht 5 thuis.
 -->
 
@@ -252,7 +262,7 @@ Een programma telt een boodschappenlijst op en zegt of je genoeg geld hebt.
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Vraag 1 hoort bij doel 1, vraag 2 bij doel 2, vraag 3 bij doel 3. Voorbeelden van goede antwoorden staan in het antwoordblad.
-Na de les sorteer ik op vraag 2. Wie bij "eruit" een print noemt in plaats van een waarde, haal ik aan het begin van D1.20 erbij: die les opent met de functiekaart.
+Na de les noteer ik per antwoord het percentage. Wie bij "eruit" een print noemt in plaats van een waarde, haal ik aan het begin van D1.20 erbij: die les opent met de functiekaart. Is minder dan 80% goed bij vraag 2, dan let ik bij die ophaalvraag extra op deze leerlingen.
 -->
 
 ---

@@ -30,6 +30,7 @@ clicks: 1
 VOORKENNIS (0:00 tot 0:03). Ophalen uit F2.1: blijvendheid, niveau 3 was "ook bij een bedrijf". Iedereen schrijft een letter, op mijn teken tegelijk omhoog, dan klikken.
 Goed: C (chat). Wie B kiest, denkt aan de sms die op de telefoon blijft: bij jullie, niet bij een bedrijf.
 Brug naar nu: "Bij chat ziet een bedrijf wat er gebeurt. Vandaag: wat doet een bedrijf met wat het ziet?"
+Tweede vraag mondeling, uit C1.1: "Wat is het verschil tussen gegevens en informatie?" (gegevens zijn losse feiten, informatie beantwoordt een vraag). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Een tweede leerling herhaalt het antwoord in eigen woorden. Brug: kijktijd is een gegeven; vandaag zien we wat een app ermee doet.
 -->
 
 ---
@@ -62,7 +63,7 @@ clicks: 8
 ONTDEKKEN (0:05 tot 0:08). Bedien deze slide in het venster dat de klas ziet. Eén klik is één ronde van tien berichten.
 Klik langzaam: bij elke klik vraag ik "Welke balk groeit? Welke krimpt?" en "Wat doet het getal rechtsonder?"
 Wat zij zien: Ophef groeit van 17% naar 63%. De twee gekozen onderwerpen krimpen van 17% naar 13%. Kijktijd per bericht stijgt van 18 naar 25 seconden. Het deel dat bij hun keuze past zakt van 33% naar 26%.
-Zeg: dit is een speelgoedmodel, geen echte app. De aanname erin: berichten met veel ophef houden iedereen langer vast. Of dat in het echt zo is, is onderzocht en niet overal gevonden (zie Materiaal).
+Waarop de klas let: de balk Ophef en het deel dat past bij de keuze. Zeg: dit is een speelgoedmodel, geen echte app. De aanname erin: berichten met veel ophef houden iedereen langer vast. Of dat in het echt zo is, is onderzocht en niet overal gevonden (zie Materiaal).
 Vraag: "Wie had dit verwacht?"
 -->
 
@@ -77,7 +78,7 @@ clicks: 8
 <!--
 ONTDEKKEN (0:08 tot 0:11). Zelfde onderwerpen, zelfde jij. Alleen het doel verandert.
 Vraag vóór klikken: "Wat gaat er nu groeien?" Dan klik voor klik. Na acht rondes: 98% past bij je keuze, kijktijd 20 seconden.
-Laat de klas de twee slides naast elkaar zeggen: bij doel kijktijd 25 seconden en 26% passend; bij doel keuze 20 seconden en 98% passend.
+Waarop de klas let: de balk Ophef en het deel dat past bij de keuze, nu bij een ander doel. Een leerling verklaart waarom de twee slides zo verschillen. Laat de klas de twee slides naast elkaar zeggen: bij doel kijktijd 25 seconden en 26% passend; bij doel keuze 20 seconden en 98% passend.
 Optioneel: tik op een onderwerp (bijvoorbeeld Ophef) om het als interesse te kiezen. Dan past na acht rondes bij beide doelen 98 tot 99% bij de keuze; de kijktijd blijft verschillen (44 tegen 28 seconden).
 -->
 
@@ -101,15 +102,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen waarom een app op kijktijd stuurt
-- Een uitspraak over filterbubbels toetsbaar maken
-- Een eigen standpunt met argumenten verdedigen
+- Uitleggen: waarom een app op kijktijd stuurt
+- Aangeven: of een uitspraak te toetsen is
+- Verdedigen: een standpunt met argumenten
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). Ze hebben het effect van het doel gezien; nu komen de namen en de vragen.
 Waarom dit ertoe doet: bijna iedereen in de klas gebruikt dagelijks een feed. Wie weet wat hij optimaliseert, weet wat hij ziet.
+Per doel een werkwoord en hoe je het laat zien: opschrijven wat er in de feed verandert en waaraan de app verdient, bij een uitspraak zeggen of je hem kunt meten en wat dan, en een standpunt opschrijven met een argument ervoor en ertegen. Dat zijn de criteria voor het exit-ticket.
 Doel 1: controle 1 en 2. Doel 2: controle 3. Doel 3: controle 4 en 5 en het exit-ticket. Alle drie komen terug in het exit-ticket.
 -->
 
@@ -131,7 +133,7 @@ clicks: 4
 <!--
 UITLEG stap 1 (0:13 tot 0:15). Eén nieuw idee: een aanbevelingssysteem is een lus met één doel. Per klik één stap, ik wijs steeds naar de balken in de simulatie die ze net zagen.
 Zeg hardop: "Wat 'scoort' betekent, kiest de maker. Bij de eerste simulatie was het kijktijd. Bij de tweede: past bij de keuze van de gebruiker."
-Wat er niet bij komt: hoe zo'n systeem technisch leert. Echte systemen gebruiken veel meer gegevens en een ander model. Ons model is een speelgoedversie.
+Verbinding: de lus beschrijft wat de klas op slide 4 en 5 al zag, van het beeld naar de uitleg. Wat er niet bij komt: hoe zo'n systeem technisch leert. Echte systemen gebruiken veel meer gegevens en een ander model. Ons model is een speelgoedversie.
 -->
 
 ---
@@ -327,16 +329,18 @@ Minder dan 80% goed: de werkblad-kaarten V1 en T1 samen sorteren (voor of tegen?
 
 # Nu jij: je standpunt met argumenten
 
-- Havo: opdracht 1, 2 en 3
-- Vwo: opdracht 1, 2 en 4
-- Klaar? Opdracht 5
+- Havo 1, 2, 3; vwo 1, 2, 4
+- Alleen; eerste twee minuten geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Opdracht 5. Ik kijk mee.
 
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:45). Alleen starten als controle 5 goed ging.
+ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 5 goed ging.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 5). Wie bij controle 5 onder de balk zat, sorteert eerst met mij de kaarten V1 en T1.
 Havo: 1 minuut pakken en beginnen, opdracht 1 (2 minuten), 2 (2 minuten), 3 (4 minuten). Vwo: opdracht 1 en 2 samen 4 minuten inclusief beginnen, opdracht 4 (5 minuten); opdracht 3 is huiswerk (4 minuten).
-Ik loop rond en vraag bij elk standpunt: "Wat is het sterkste argument van de andere kant?" Ik beoordeel niet de keuze, wel de reden.
+Ik loop rond en vraag bij elk standpunt: "Wat is het sterkste argument van de andere kant?" Ik beoordeel niet de keuze, wel de reden. Bij opdracht 3 vraag ik: "Hoe weet je dat je meting de uitspraak echt toetst?".
 -->
 
 ---
@@ -352,7 +356,7 @@ EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Vraag 1 (doel 1): de feed laat meer zien van wat het langst vasthoudt (in ons model); de app verdient aan elke advertentie die je ziet.
 Vraag 2 (doel 2): een claim, geen feit; toets met een meting (bijvoorbeeld het aantal verschillende onderwerpen, voor en na) en kijk of onderzoekers dat vinden; het is omstreden.
 Vraag 3 (doel 3): geen goed standpunt, wel een met reden en een argument van de andere kant. Beoordeel alleen de redenering.
-Vraag 3 is ook mijn tweede meting van het standpunt (A4): zelfde of veranderd, het gaat om de reden. Ik sorteer de briefjes op vraag 1 en 2 en kijk of de doelen gehaald zijn.
+Vraag 3 is ook mijn tweede meting van het standpunt (A4): zelfde of veranderd, het gaat om de reden. Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 2, dan begin ik F3.1 met twee zinnen op het bord, één te meten en één een mening, die de klas sorteert.
 -->
 
 ---

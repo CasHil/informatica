@@ -29,6 +29,7 @@ clicks: 1
 <!--
 VOORKENNIS (0:00 tot 0:04). Ophalen uit H1.2: de sleutel. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: B. Drie Sams in de tabel van vorige les. Wie A of C kiest, kijkt naar de tekening in plaats van naar de eigenschap uniek. Wie D kiest, draait het om: een goede sleutel verandert nooit, een naam wel (trouwen, verhuizen).
+Tweede vraag, mondeling, uit C5.4: "Je wilt cijfers en leerlingen combineren met JOIN. Welke kolom staat in allebei?" leerling_id. Ik wacht minstens drie seconden, kies een leerling met een naamstokje en laat een tweede leerling het in eigen woorden herhalen. Wie een andere kolom noemt, ziet nog niet dat de verwijzing de schakel is.
 Zeg erna: "Vorige les tekenden we het model. Een database kent geen kaders en lijnen, alleen tabellen. Vandaag zetten we het diagram om. Dat is het bouwplan."
 -->
 
@@ -67,12 +68,12 @@ const stappen = [
 <TabellenSpoor :tabellen="tabellen" :stappen="stappen" />
 
 <!--
-ONTDEKKEN (0:08 tot 0:12). Eerst voorspellen: "Past dit?" Dan klikken.
+ONTDEKKEN (0:08 tot 0:12). Eerst voorspellen: "Past dit?" Ik zeg waarop de klas let: wat er in één cel moet en hoeveel cellen leeg blijven. Dan klikken.
 Klik 1: één kolom toernooi_id bij lid. Yara moet drie waarden in één cel. Een cel hoort maar één waarde te hebben.
 Klik 2: een kolom per toernooi. Sam en Fenna hebben bijna alleen lege cellen. Een vierde toernooi betekent een nieuwe kolom voor iedereen.
 Klik 3: het gegeven betaald. Hoort het bij Yara? Bij de Herfstcup? Het hoort bij allebei samen: het is een gegeven van de inschrijving.
 Klik 4: een derde tabel met een rij per inschrijving. Vraag: "Wat is hier anders?" Een leerling zegt: elke inschrijving heeft een eigen rij, met een nummer voor het lid en een nummer voor het toernooi.
-Laat de leerlingen bij opdracht 1 eerst hun eigen antwoord nakijken.
+Een leerling verklaart waarom de derde tabel wel past. Laat de leerlingen bij opdracht 1 eerst hun eigen antwoord nakijken.
 -->
 
 ---
@@ -83,7 +84,7 @@ build: words
 # Een veel-op-veel verband wordt een <Marker>tussentabel</Marker>
 
 <!--
-ONTDEKKEN (0:12 tot 0:13). De ontdekking krijgt een naam: tussentabel. Een tabel waarin elke rij één combinatie van twee dingen is. "In H1.1 belde ik dit de inschrijving: toen zei ik dat we daar later op terugkomen. Dit is dat moment."
+ONTDEKKEN (0:12 tot 0:13). De ontdekking krijgt een naam: tussentabel. Een tabel waarin elke rij één combinatie van twee dingen is. "In H1.1 noemde ik dit de inschrijving: toen zei ik dat we daar later op terugkomen. Dit is dat moment."
 Nog niet: de regels voor het hele traject. We gaan stap voor stap: eerst één kader, dan één-op-veel, dan veel-op-veel.
 -->
 
@@ -95,16 +96,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een kader omzetten in een tabel
-- De verwijzing bij één-op-veel goed zetten
-- Bij veel-op-veel een tussentabel maken
+- Maken: van een kader een tabel
+- Plaatsen: de verwijzing aan de N-kant
+- Maken: een tussentabel bij veel-op-veel
 
 </Stagger>
 
 <!--
 DOELEN (0:13 tot 0:14). De doelen komen bewust na de ontdekking.
 Waarom dit ertoe doet: een database kent alleen tabellen. Wie ze verkeerd opbouwt, krijgt cellen met meerdere waarden, lege kolommen of gegevens die niet kloppen. Dit is het bouwplan voor H1.5.
-Controle van de doelen: doel 1 bij controle 1, doel 2 bij controle 2, doel 3 bij controle 3 en 4, alle drie in het exit-ticket.
+Per doel staan het werkwoord en hoe je het laat zien op de slide. Controle van de doelen: doel 1 bij controle 1, doel 2 bij controle 2, doel 3 bij controle 3 en 4, alle drie in het exit-ticket.
 -->
 
 ---
@@ -128,7 +129,7 @@ const stappen = [
 </div>
 
 <!--
-UITLEG stap 1 (0:14 tot 0:17). Eén nieuw idee: kader naar tabel. Het kader staat er al (H1.2). Klik 1: "Elk attribuut wordt een kolom. De sleutel die ik onderstreepte, wordt de primaire sleutel van C5.1."
+UITLEG stap 1 (0:14 tot 0:17). Eén nieuw idee: kader naar tabel. Het kader staat er al (H1.2). Verbinding: het kader en de tabel zijn dezelfde entiteit in twee weergaven. Klik 1: "Elk attribuut wordt een kolom. De sleutel die ik onderstreepte, wordt de primaire sleutel van C5.1."
 Klik 2: "Elk exemplaar, elk toernooi, wordt een rij. Het kader is het soort, de rijen zijn de exemplaren."
 Naam van de tabel: kleine letter en meervoud (toernooien), zoals in C5.1 (leerlingen, cijfers) en in H1.4 tot en met H1.6. Het kader blijft enkelvoud (Toernooi): het kader is het soort, de tabel bevat de rijen.
 Nog niet: verwijzingen. Een kader met alleen attributen heeft nog geen lijn.
@@ -323,16 +324,18 @@ Minder dan 80% goed: zelfstandig werken niet starten; opdracht 2 klassikaal afma
 
 # Nu jij: werk alleen verder
 
-- Havo: opdracht 3 en 4
-- Vwo: opdracht 3 en 5
+- Havo: opdracht 3, 4. Vwo: 3, 5
+- Alleen; eerste twee minuten geen hulp
+- Vast? Hulpkaart, buur, dan ik
 - Klaar? Opdracht 6
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 3 en 4 goed gingen.
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 3 en 4 goed gingen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, tien minuten), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Opdracht 3 (sportschool naar tabellen) telt 7 minuten, opdracht 4 of 5 daarna 3 minuten. Geen computer nodig. Opdracht 6 is huiswerk.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Bij opdracht 3 controleer ik drie dingen: elke tabel een primaire sleutel, de verwijzing aan de N-kant, en een tussentabel bij het veel-op-veel verband met de attributen van de combinatie erin.
+Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Bij opdracht 3 controleer ik drie dingen: elke tabel een primaire sleutel, de verwijzing aan de N-kant, en een tussentabel bij het veel-op-veel verband met de attributen van de combinatie erin.
 -->
 
 ---
@@ -348,7 +351,7 @@ De vragen staan op je werkblad.
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Vraag 1 toetst doel 1 en 2: klant (klant_id, naam) en bestelling (bestelling_id, datum, klant_id); verwijzing in bestelling, de N-kant. Vraag 2 toetst doel 3: leerling, vak en een tussentabel met leerling_id en vak_id.
-Ik sorteer de briefjes na de les op vraag 1: de plek van de verwijzing bepaalt of H1.4 met een extra voorbeeld begint.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 1, dan doe ik aan het begin van de volgende les (H1.4) één extra voorbeeld van de N-kant op het bord.
 -->
 
 ---

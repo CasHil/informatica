@@ -18,13 +18,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. in een programma van hoogstens vijftien regels aanwijzen aan welk kenmerk je het paradigma ziet (een variabele die verandert in een lus, functies zonder bijwerkingen met `map` of `filter`, een klasse met gegevens en gedrag) en zeggen welk paradigma overheerst;
-2. een imperatief programma met een lus omzetten naar een functionele versie met `filter`, `map` en `len`, en met tests laten zien dat het gedrag gelijk is gebleven;
-3. voor een nieuwe eis aanwijzen op welke plek je in elk van de drie programma's ingrijpt.
+1. in een programma van hoogstens vijftien regels **aanwijzen** aan welk kenmerk je het paradigma ziet (een variabele die verandert in een lus, functies zonder bijwerkingen met `map` of `filter`, een klasse met gegevens en gedrag) en zeggen welk paradigma overheerst (begrijpen). Je laat het zien door het kenmerk in de code aan te wijzen en het paradigma te noemen (controle 1, exit-ticket vraag 1);
+2. een imperatief programma met een lus **omzetten** naar een functionele versie met `filter`, `map` en `len`, en met tests laten zien dat het gedrag gelijk is gebleven (toepassen). Je laat het zien door de functionele `return`-regel op te schrijven (controle 2 en 4, exit-ticket vraag 2);
+3. voor een nieuwe eis **benoemen** op welke plek je in elk van de drie programma's ingrijpt (analyseren). Je laat het zien door per programma de plek te noemen (controle 3, exit-ticket vraag 3).
 
 Waarom dit ertoe doet: wie maar één manier van denken kent, lost elk probleem op dezelfde manier op. Wie drie manieren naast elkaar heeft gezien op hetzelfde probleem, ziet wat elke manier makkelijk en moeilijk maakt. Dat is de basis voor J2.1, waar de leerlingen gaan kiezen.
 
-De doelen komen op slide 9, na de ontdekking: de klas heeft dan zelf gezien waar de drie programma's verschillen, en ik geef de verschillen daarna een naam.
+De doelen komen op slide 9, na de ontdekking: de klas heeft dan zelf gezien waar de drie programma's verschillen, en ik geef de verschillen daarna een naam. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -46,6 +46,8 @@ De doelen komen op slide 9, na de ontdekking: de klas heeft dan zelf gezien waar
 | 0:35 | Zelfstandig werken | 17 | Loopt rond, begint bij de twijfelaars | Eigen route (11 minuten) |
 | 0:46 | Afsluiting | 18 | Exit-ticket | Schrijft het briefje |
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 12: 7 minuten, met een voorspelling van de klas bij klik 2.
+
 Optelling: 3 + 2 + 3 + 2 + 2 + 1 + 2 + 2 + 7 + 2 + 2 + 2 + 5 + 11 + 4 = 50 minuten.
 
 Loopt de les uit: klik 2 van slide 12 (de verkeerde `>`) laat ik vervallen en ik verwijs naar D2.5; dat scheelt twee minuten. Daarna kort ik het zelfstandig werken in: opdracht 3b en 5 worden huiswerk. Controle 3 en het exit-ticket sla ik nooit over.
@@ -57,6 +59,7 @@ Loopt de les uit: klik 2 van slide 12 (de verkeerde `>`) laat ik vervallen en ik
 - Goed antwoord: C (`noteer` doet `lijst.append(x)`: er verandert iets buiten de functie).
 - Wie A, B of D kiest, ziet "geeft iets terug" als een bijwerking. Een `return` verandert niets buiten de functie.
 - Vervolgvraag, mondeling: "Welk paradigma uit J1.1 vermijdt bijwerkingen?" Functioneel.
+- Tweede vraag, mondeling, uit D1.14 (een eerdere unit): "Wat print `som = 0`, `for x in [4, 6]: som = som + x`, `print(som)`?" Tien. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie dit niet kan nalopen, kan Sams programma op slide 4 straks ook niet volgen; dan loop ik Sams lus op slide 8 langzamer na.
 - Brugzin: "Vandaag lossen we één probleem op in drie paradigma's. Dan zie je het verschil."
 
 ## Uitleg in kleine stappen
@@ -70,6 +73,10 @@ Elke stap brengt één nieuw idee. Tussen de stappen doet de leerling iets.
 | 2 | 12 | Omzetten van lus naar `filter` en `len`, in kleine stappen met tests | Geen `reduce`, geen `lambda`, geen recursie |
 | 3 | 14 | Een nieuwe eis grijpt in elk paradigma ergens anders in | Geen keuze welke het best past: dat is J2.1 |
 
+**Verbinding:** op slide 10 wijs ik bij elk kenmerk terug naar Sam, Noor en Daan op slide 8 (van de animatie naar de naam), en op slide 12 zet ik de lus om zoals in D2.5, nu naar een ander paradigma (van een eerdere les naar deze).
+
+**Demo's (slide 8 en 12).** De klas voorspelt eerst. Bij slide 8 let ze op welk vakje een nieuwe waarde krijgt, en een leerling verklaart waarom bij Noor niets verandert. Bij slide 12 let ze op de testkolom, en een leerling verklaart waarom de grenstest de verkeerde `>` ving.
+
 **Ontdekken (slide 3 tot en met 8, 9 minuten).**
 
 1. Slide 3. De mand en de regel (vanaf 5 euro 1 euro korting). "Wat betaal je?" Iedereen schrijft het getal op. Antwoord: 18. Wie 20 zegt, vergat de korting; wie 19 zegt, gaf maar één product korting.
@@ -81,6 +88,8 @@ Elke stap brengt één nieuw idee. Tussen de stappen doet de leerling iets.
 Vragen die helpen: "Waar is de regel voor de korting?", "Wat is er aan het eind van Noors programma veranderd?" (niets).
 
 ## Voordoen (hardop denken)
+
+Ik loop de code regel voor regel na en zeg de waarden hardop (bij Sam `som`, `prijs`, bij `aantal_voldoende` `aantal`). Haakt een leerling af (kan niet zeggen welke variabele verandert), dan ga ik terug naar de animatie op slide 8 en laat ik de leerling het vakje aanwijzen.
 
 **Slide 12, 7 minuten.** Ik zet `aantal_voldoende` om van lus naar `filter`. De drie tests staan rechts en blijven gelijk. Eén klik per stand.
 
@@ -95,7 +104,7 @@ Wat ik hardop benoem: de volgorde. Eerst een stap waar het gedrag niet verandert
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag op slide 2. Ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag op slide 2. Ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -118,17 +127,28 @@ Wat de foute antwoorden betekenen:
 
 **Slide 17, 11 minuten.** Alleen starten als controle 3 en 4 goed gingen. Anders eerst opdracht 2b klassikaal, en de tijd voor zelfstandig werken inkorten.
 
-| Opdracht | Inhoud | Richttijd | Havo | Vwo |
-| --- | --- | --- | --- | --- |
-| 3a | Lus omzetten: kwadraten van even getallen | 5 minuten | in de les | overslaan |
-| 3b | Lus omzetten: aantal lange namen | 3 minuten | huiswerk | overslaan |
-| 4 | Waar grijpt de fles in (Sam, Noor, Daan) | 5 minuten | in de les | in de les |
-| 5 | De klasse `Fles` schrijven, op papier | 5 minuten | extra | in de les |
-| 6 | Dezelfde functie objectgericht | 10 minuten, computer | extra | extra |
+De instructie telt mee in de elf minuten en staat ook op de slide:
+
+- Wat: havo opdracht 3a en 4; vwo opdracht 4 en 5.
+- Hoe: alleen, op papier. De eerste twee minuten werkt iedereen zonder hulp.
+- Hoe lang: elf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee en geef geen cijfer. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 6.
+
+| Opdracht | Soort | Inhoud | Richttijd | Havo | Vwo |
+| --- | --- | --- | --- | --- | --- |
+| 3a | vastzetting | Lus omzetten: kwadraten van even getallen | 5 minuten | in de les | overslaan |
+| 3b | vastzetting | Lus omzetten: aantal lange namen | 3 minuten | huiswerk | overslaan |
+| 4 | verdieping | Waar grijpt de fles in (Sam, Noor, Daan) | 5 minuten | in de les | in de les |
+| 5 | synthese | De klasse `Fles` schrijven, op papier | 5 minuten | extra | in de les |
+| 6 | synthese | Dezelfde functie objectgericht | 10 minuten, computer | extra | extra |
 
 Havo: 3a en 4 in de les, samen 10 minuten plus 1 minuut om te starten. Vwo: 4 en 5 in de les, samen 10 minuten plus 1 minuut om te starten. De computer is voor het uitvoeren van opdracht 3b, 5 en 6 en hoort bij het huiswerk (opstarten van de computer en Python kost zo'n 3 minuten en past niet in de les).
 
 **Huiswerk:** havo ongeveer 15 minuten (3b uitvoeren en testen, 4 afmaken). Vwo ongeveer 20 minuten (5 uitvoeren en testen, plus de vraag bij opdracht 4c). Wie opdracht 6 doet, besteedt daar 10 minuten extra aan.
+
+Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer. Mijn vraag op het niveau van de aanpak: "Hoe controleer je dat?" (bij 3a: met welke test laat je zien dat de uitkomst gelijk is?). Wie bij controle 3 of 4 onder de balk zat, werkt de eerste minuten met mij aan de makkelijkste opdracht, 2b, en gaat daarna zelfstandig verder met opdracht 4.
 
 Wat ik veel zie, en wat ik dan vraag:
 
@@ -146,7 +166,7 @@ Wat ik veel zie, en wat ik dan vraag:
 
 Goed: (1) objectgeoriënteerd, want de gegevens (`prijs`) en het gedrag (`te_betalen`) zitten samen in een klasse; (2) `is_even` en `len(list(filter(is_even, lijst)))`; (3) bij Daan, met een nieuwe subklasse.
 
-Na de les sorteer ik de briefjes op vraag 1 en 2. Veel fouten bij vraag 1: ik begin J2.1 met één extra herkenningsronde. Slide 18 sluit af met de vooruitblik: in de volgende les kies je zelf welk paradigma bij welk probleem past.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: goed … %, `sum` of `map` in plaats van `len` … %, anders … %. Vraag 3: Daan … %, Sam of Noor … %. Is minder dan 80% goed bij vraag 1, dan laat ik aan het begin van J2.1, bij de ophaalvraag over de drie programma's, eerst één extra programma op het wisbordje herkennen. Slide 18 sluit af met de vooruitblik: in de volgende les kies je zelf welk paradigma bij welk probleem past.
 
 ## Differentiatie havo/vwo
 
@@ -157,19 +177,25 @@ Na de les sorteer ik de briefjes op vraag 1 en 2. Veel fouten bij vraag 1: ik be
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een paradigma is een taal | "Daan programmeert in een andere taal" | Alle drie zijn Python; het verschil zit in wat er verandert en waar de regel woont |
-| Functioneel betekent geen variabelen | Leerling wil alle namen weghalen | Functioneel mag namen hebben; wat niet mag, is iets buiten de functie veranderen |
-| Objectgeoriënteerd betekent geen lussen | "Daan heeft toch een lus?" | De lus blijft; de kortingsregel verhuist naar het product |
-| Eén paradigma is altijd beter | Zegt "functioneel is het mooist" na de les | Slide 14: elke aanpak verandert ergens anders; J2.1 gaat over kiezen |
-| Een programma is in één paradigma geschreven | Wil één label per programma | Zeg "overheerst": Daans lus is imperatief, binnen een klasse |
-| `filter` en `map` geven een lijst | `print(filter(...))` laat een vreemd object zien | Pak `list(...)` erom; in J1.3 kwam dit ook voor |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Paradigma | paradigma | Een manier van denken over een programma, herkenbaar aan wat er verandert en waar de regel woont | Functioneel: niets verandert buiten de functie | Een programmeertaal |
+| Bijwerking | bijwerking | Een functie die iets buiten zichzelf verandert | `noteer` met `lijst.append(x)` | `return 2 * x` |
+| Overheersen | overheersen | Het paradigma waar het meeste van het denken in zit | Daan: de klasse `Product` | Een programma met precies één kenmerk |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een paradigma is een taal | "Daan programmeert in een andere taal" | Zeggen dat alle drie Python zijn (slide 3) | Alle drie zijn Python; het verschil zit in wat er verandert en waar de regel woont | Hypothese |
+| Functioneel betekent geen variabelen | Leerling wil alle namen weghalen | Bij Noor laten zien dat `met_korting` gewoon een naam is | Functioneel mag namen hebben; wat niet mag, is iets buiten de functie veranderen | Hypothese |
+| Objectgeoriënteerd betekent geen lussen | "Daan heeft toch een lus?" | Daans lus laten zien (werkblad) | De lus blijft; de kortingsregel verhuist naar het product | Hypothese |
+| Eén paradigma is altijd beter | Zegt "functioneel is het mooist" na de les | Geen oordeel vellen tot slide 15 | Slide 14: elke aanpak verandert ergens anders; J2.1 gaat over kiezen | Hypothese |
+| Een programma is in één paradigma geschreven | Wil één label per programma | Het woord "overheerst" gebruiken (slide 10) | Zeg "overheerst": Daans lus is imperatief, binnen een klasse | Hypothese |
+| `filter` en `map` geven een lijst | `print(filter(...))` laat een vreemd object zien | `list(...)` altijd meeschrijven | Pak `list(...)` erom; in J1.3 kwam dit ook voor | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- J1.7` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, met de drie programma's compleet erop, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, briefjes voor het exit-ticket. Computers met Python voor het huiswerk (alles in deze les kan op papier).
-- Slide 8 gebruikt het eigen onderdeel `DrieWegen` (in `components/`), slide 12 het gedeelde onderdeel `Vangnet`. Het beeld hangt alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.
+- Wisbordjes en stiften (de controlemomenten), briefjes voor het exit-ticket (de doelen 1 tot en met 3). Computers met Python voor het huiswerk (alles in deze les kan op papier).
+- Slide 8 gebruikt het eigen onderdeel `DrieWegen` (in `components/`, dient de ontdekking vóór doel 1), slide 12 het gedeelde onderdeel `Vangnet` (dient doel 2). Het beeld hangt alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.
 - Deze les toont geen foutmeldingen. Alle code is uitgevoerd met Python 3.13; `map`, `filter`, `sum` en `len` werken hetzelfde op 3.11 en nieuwer.

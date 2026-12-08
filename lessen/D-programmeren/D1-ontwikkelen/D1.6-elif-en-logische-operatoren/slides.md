@@ -40,6 +40,7 @@ Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is B: 12 < 12 is False, dus het blok onder else draait.
 Wie A kiest, leest < als <=. Wie C kiest, denkt dat beide blokken draaien. Wie D kiest, denkt dat het programma stopt bij False.
 Vervolgvraag, mondeling: "Hoeveel wegen heeft dit programma?" Twee. "Vandaag hebben we er meer nodig."
+Ophaalvraag uit S.2, mondeling, beurt willekeurig: "Bij de robot merkte de robot een fout in je stappenplan niet op. Wat gebeurt er als je twee opdrachten in de verkeerde volgorde zet?" Hij voert ze in die volgorde uit. Ik heb dat straks nodig bij slide 9.
 -->
 
 ---
@@ -93,6 +94,7 @@ const poorten = [
 ONTDEKKEN (0:06 tot 0:08). Wat de tweetallen net met de hand deden, nu als beeld: de leeftijd is een munt die langs de vragen naar beneden valt.
 Klik 1 tot en met 5: de munt 30. Hij komt langs alle drie de vragen. Alleen de laatste is True: één regel uitvoer.
 Klik 6 tot en met 10: de munt 8. Eerst voorspellen: "Langs hoeveel vragen komt de 8?" Alle drie. Bij de eerste twee is het antwoord True: twee regels uitvoer.
+De klas let op bij welke vragen de munt True krijgt en hoeveel regels er op het scherm komen. Een leerling verklaart waarom de 8 twee regels geeft.
 Vraag: "Welke vraag had Python voor de 8 niet meer hoeven stellen?" De tweede en de derde: na de eerste True was het antwoord er al.
 -->
 
@@ -117,9 +119,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Voorspellen welk blok van een keten draait
-- Twee voorwaarden combineren met and en or
-- Kiezen uit meer dan twee mogelijkheden
+- Voorspellen: welk blok draait, met één reden
+- Bepalen: de uitkomst van and en or
+- Schrijven: een voorwaarde met and of or
 
 </Stagger>
 
@@ -155,7 +157,7 @@ const poorten = [
 UITLEG stap 1 en VOORDOEN (0:10 tot 0:14). Eén nieuw idee: if, elif en else vormen samen één keten. Python stelt de vragen van boven naar beneden en stopt bij de eerste die True is. Er draait altijd precies één blok.
 Ik wijs eerst aan wat er veranderd is: de tweede if is elif geworden, de derde is else geworden. elif heeft een eigen voorwaarde, else niet.
 Klik 1 tot en met 3: de munt 8. Klik 4 tot en met 7: de munt 15. Klik 8 tot en met 11: de munt 30. De hardop-denkzinnen staan in het lesplan.
-Voor de laatste klik van elke munt voorspelt de klas: in welk bakje?
+Voor de laatste klik van elke munt voorspelt de klas: in welk bakje? De klas let op welke vragen nog gesteld worden na de eerste True. Een leerling verklaart waarom de munt 15 niet in het eerste bakje komt.
 Bij 15: de vraag "is 15 < 18" wordt alleen gesteld omdat de eerste vraag False was. In het tweede bakje komt dus alleen wie 12 of ouder is. Dat hoef je niet op te schrijven: de keten regelt het.
 -->
 
@@ -352,15 +354,18 @@ Minder dan 80% goed: 1c samen op het bord, daarna pas zelfstandig werken.
 
 # Nu jij: werk verder op het werkblad
 
-- Havo: opdracht 2 en 3
-- Vwo: opdracht 3 en 5
+- Havo: opdracht 2 en 3. Vwo: 3 en 5
+- Alleen; eerste twee minuten geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
 - Klaar? Opdracht 4, daarna 8
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 5 en 6 goed gingen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4, daarna 8).
 Opdracht 3 is op de computer: het kaartjesprogramma repareren met elif. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Wie bij controle 5 of 6 fout had, werkt eerst met mij aan opdracht 3a. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Veel gezien: elif laten inspringen, een voorwaarde achter else zetten, en bij and of or maar aan één kant een vergelijking schrijven.
 Iedereen vult eerst de laatste twee rijen van opdracht 1c in.
 Huiswerk havo: 3c en 3d afmaken, opdracht 4 en 5, ongeveer 25 minuten. Huiswerk vwo: opdracht 4, 6 en 7, ongeveer 30 minuten.

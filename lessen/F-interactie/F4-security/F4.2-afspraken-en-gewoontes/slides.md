@@ -29,6 +29,7 @@ VOORKENNIS (0:00 tot 0:04). Iedereen schrijft, op mijn teken tegelijk omhoog.
 Goed uit F4.1: haast, autoriteit, angst, beloning, vertrouwdheid. Goed uit E2 (E2.2 en E2.3): versleuteling, hash met zout, de tweede stap (tweestapsverificatie), updates, firewall, back-up. Toegangsbeheer en logbestanden komen niet uit E2: neem ze aan als bonus, ze komen in de les.
 Vraag aan twee leerlingen: "En hoe hangen die twee samen?" Antwoord: een aanvaller omzeilt de techniek via de mens. Dat is het punt van vandaag, aan de andere kant: wat doet een club eraan?
 Wie niets kan noemen uit E2: dat is een signaal voor slide 7, daar komen tweede stap en updates kort terug.
+Naamstokje, minstens drie seconden wachten, een tweede leerling herhaalt het antwoord in eigen woorden.
 -->
 
 ---
@@ -58,7 +59,7 @@ clicks: 5
 <!--
 ONTDEKKEN (0:07 tot 0:11). Eén klik per weg. Voorspellen voor klik 3: "Welke weg nemen de meeste leden na een week?"
 Klik 1: de weg volgens de regel: zes stappen, en elke maand opnieuw. Klik 2: de omweg met het geeltje: drie stappen.
-Stem op het wisbordje: regel of geeltje, voor ik klik. Klik 3: de omweg wint, de regel bestaat nog wel, maar niemand volgt hem.
+Waarop de klas let: het aantal stappen per weg. Stem op het wisbordje: regel of geeltje, voor ik klik. Klik 3: de omweg wint, de regel bestaat nog wel, maar niemand volgt hem. Een leerling verklaart waarom de omweg wint.
 Klik 4: een wachtwoordmanager (een programma dat wachtwoorden bewaart en invult; jij onthoudt er één): twee stappen. Klik 5: nu is veilig ook het makkelijkst. Dat is de ontdekking: leden zijn niet lui of slecht, mensen nemen de weg met de minste moeite.
 -->
 
@@ -82,15 +83,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Bij een afspraak de techniek noemen
-- Uitleggen waarom een zware regel mislukt
-- Afspraken voor een club schrijven
+- Noemen: de techniek bij een afspraak
+- Uitleggen: waarom een zware regel mislukt
+- Schrijven: afspraak die drie vragen haalt
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). Waarom: techniek alleen beschermt niet, en afspraken zonder techniek ook niet. Wie beide kent, kan een club of bedrijf echt beveiligen.
 De doelen staan na de ontdekking, zodat de klas de kernzin zelf vond.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 We behandelen zes afspraken, in drie stappen van twee. Bij elk paar: wat doet de techniek, wat doet de afspraak.
 -->
 
@@ -103,7 +105,7 @@ clicks: 2
 <Koppel :stap="1" />
 
 <!--
-UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: een afspraak en een techniek steunen elkaar. Eerst voorspellen: lees links de afspraak en vraag "Welke techniek uit E2.3 hoort hierbij?" Wisbordjes of mondeling. De wachtwoordmanager zag de klas al op slide 4: een programma dat wachtwoorden bewaart en invult, zelf beschermd met één sterk wachtwoord.
+UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: een afspraak en een techniek steunen elkaar. Eerst voorspellen: lees links de afspraak en vraag "Welke techniek uit E2.3 hoort hierbij?" Wisbordjes of mondeling. Zeg waarop de klas let: wat de techniek doet en wat de afspraak doet. Na de klik verklaart een leerling wat er misgaat zonder de afspraak (dit geldt ook voor slide 9 en 11). De wachtwoordmanager zag de klas al op slide 4: een programma dat wachtwoorden bewaart en invult, zelf beschermd met één sterk wachtwoord.
 Klik 1: wachtwoordmanager en tweestapsverificatie. De techniek doet de stap; de afspraak zorgt dat iedereen hem aanzet. Zonder afspraak staat hij uit.
 Klik 2: updatebeleid. Een update dicht een bekend gat; de afspraak zorgt dat hij gedaan wordt.
 Koppel aan E2.3: de tweede stap en updates horen bij de toepassingslaag (voor een besturingssysteem: de logische laag), een back-up bij de fysieke laag.
@@ -263,8 +265,9 @@ Veelgemaakte fouten: "meld alles" (niet concreet), geen tijd, geen persoon. Mind
 
 # Nu jij: vijf afspraken voor de club
 
-- Havo: opdracht 2 met zinsbouw
-- Vwo: opdracht 2 en 2b
+- Havo: 2, met zinsbouw. Vwo: 2, 2b
+- Alleen; twee minuten zonder hulp
+- Vast? Hulpkaart, dan buur, dan ik
 - Klaar? Opdracht 5
 
 <Timer :minuten="11" />
@@ -273,7 +276,8 @@ Veelgemaakte fouten: "meld alles" (niet concreet), geen tijd, geen persoon. Mind
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Alleen starten als controle 4 en 5 goed gingen.
 Havo: kies vijf van de zes afspraken uit de les, schrijf per afspraak wie, wat en wanneer en noteer de techniek. Ongeveer twee minuten per afspraak, plus een minuut opstarten.
 Vwo: dezelfde vijf, zonder zinsbouw, en daarna 2b: voor twee afspraken de omweg die mensen zullen kiezen en hoe je de veilige weg makkelijker maakt.
-Opdracht 3 en 4 zijn huiswerk. Ik loop eerst langs de leerlingen die bij controle 5 twijfelden.
+Ik zeg de zes punten: wat (havo opdracht 2 met zinsbouw, vwo opdracht 2 en 2b), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee en lever niets in; opdracht 3 en 4 zijn huiswerk) en klaar (opdracht 5).
+Wie bij controle 4 of 5 onder de 80% bleef, werkt eerst met mij aan één afspraak van opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat met de vier vragen?".
 -->
 
 ---
@@ -287,7 +291,7 @@ Opdracht 3 en 4 zijn huiswerk. Ik loop eerst langs de leerlingen die bij control
 <!--
 EXIT-TICKET (0:45 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 bijvoorbeeld updatebeleid, updates dichten kwetsbaarheden, zonder afspraak blijven de gaten open (doel 1). 2 Het is zwaar en mensen kiezen de omweg, bijvoorbeeld Wachtwoord1, Wachtwoord2 of een geeltje; beter is een wachtwoordmanager met één sterk wachtwoord (doel 2). 3 Een concrete afspraak met wie, wat, wanneer en een techniek (doel 3).
-Na de les sorteer ik de briefjes op vraag 3.
+Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 3, dan laat ik die leerlingen opdracht 4 thuis eerst maken.
 -->
 
 ---

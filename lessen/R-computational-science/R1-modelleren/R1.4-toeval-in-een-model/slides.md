@@ -45,6 +45,7 @@ clicks: 1
 VOORKENNIS (0:02 tot 0:04). Ophalen uit R1.3 en R1.2: toestand, modelregel, instelling.
 Goed: C. Wie A kiest, verwart toestand en instelling: de zwaartekracht is een instelling en blijft gelijk. Wie B kiest, haalt de tijdstap erbij: die blijft in een run vast. Wie D kiest, denkt dat de lus opnieuw begint: de toestand wordt doorgegeven.
 Brug: "De bal viel elke keer hetzelfde. Maar Sam bij het stoplicht? Vandaag zit er een dobbelsteen in de modelregel."
+Mondeling, uit D1.8, aan een leerling die ik met een naamstokje kies: "Wat is totaal na totaal = 0 en dan for i in range(3): totaal = totaal + i?" (3). Een tweede leerling herhaalt het antwoord. Ik heb dat straks nodig bij het herhalen van de ritten.
 -->
 
 ---
@@ -82,6 +83,7 @@ Kun je zeggen hoe lang de volgende rit duurt?
 ONTDEKKEN (0:08 tot 0:11). Iedereen steekt zijn uitkomst op, ik turf op het bord (0 tot en met 5 minuten).
 Vraag eerst: "Wat valt je op aan de rij?" Verwacht: 1 en 2 komen vaak voor, 5 bijna nooit, iedereen kreeg iets anders.
 Klik: "Kun je zeggen hoe lang de volgende rit duurt?" Nee. "En hoeveel van de klas komt op 2?" Ongeveer een derde.
+Waarop de klas let: welke uitkomsten vaak voorkomen. Een leerling verklaart waarom iedereen iets anders kreeg.
 Een rit is niet te voorspellen, de klas als geheel wel een beetje. Hoe zit dat bij nog veel meer ritten? De computer rijdt ze voor ons.
 -->
 
@@ -120,14 +122,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een kans in Python schrijven
-- Een model vaak herhalen en het gemiddelde nemen
-- Uitleggen wat random.seed doet
+- Schrijven: de regel voor een kans
+- Uitleggen: waarom herhalen en gemiddelde
+- Uitleggen: wat random.seed doet
 
 </Stagger>
 
 <!--
 DOELEN (0:14 tot 0:15). De doelen komen na de ontdekking, anders verklappen ze het.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: weer, verkeer, ziektes en beurzen hebben toeval in zich. Een model zonder toeval zegt dan iets onwaars, en een model met toeval zonder herhalen zegt bijna niets.
 -->
 
@@ -161,7 +164,7 @@ clicks: 6
 <RitSpoor />
 
 <!--
-VOORDOEN, hardop denken (0:17 tot 0:24). Eén klik per denkstap. Ik zeg elke keer dezelfde drie zinnen: "Welk getal komt er?" "Is het kleiner dan een derde?" "Dus rood of groen?"
+VOORDOEN, hardop denken (0:17 tot 0:24). Eén klik per denkstap. Ik loop de code regel voor regel na en zeg de waarden hardop. Haakt iemand af, dan laat ik de balk van slide 9 terugkomen en ga ik een klik terug. Ik zeg elke keer dezelfde drie zinnen: "Welk getal komt er?" "Is het kleiner dan een derde?" "Dus rood of groen?"
 De getallen zijn met random.seed(1) gemaakt: 0,134  0,847  0,764  0,255  0,495.
 Klik 0: "Sam fietst weg. De toestand is wachten, en die is nu nul."
 Klik 1: "Licht 1. De computer trekt 0,134. Is dat kleiner dan een derde, 0,333? Ja. Dus rood: de modelregel telt 1 bij de toestand, wachten wordt 1."
@@ -286,18 +289,26 @@ Maak de brug naar het zelfstandig werken: "Straks draait u het programma met ver
 
 # Nu jij: draai het model zelf
 
-- Alle routes: opdracht 1 en 2
-- Klaar? Havo: opdracht 3
-- Klaar? Vwo: opdracht 4
-- Vastgelopen? Vraag het eerst een klasgenoot
+- Opdracht 1 en 2, alle routes
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Havo 3, vwo 4, dan 5
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Opdracht 2 in een tweetal: bestuurder typt, navigator denkt mee.
+
+</div>
 
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:46). Alleen starten als controle 3 en 4 goed gingen; anders eerst opdracht 1 klassikaal.
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 3 en 4 goed gingen; anders doe ik eerst opdracht 1 klassikaal.
+Ik zeg de zes punten: wat (opdracht 1 en 2, daarna de route), hoe (opdracht 1 alleen, opdracht 2 in het tweetal dat ik heb samengesteld, bestuurder en navigator wisselen na drie minuten; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (havo opdracht 3, vwo opdracht 4, daarna opdracht 5).
+Wie bij controle 3 of 4 onder de balk bleef, werkt eerst met mij aan opdracht 1.
 De computer starten kost een minuut of twee. Opdracht 1 is op papier en kan meteen. Opdracht 2 heeft Python nodig.
 Opdracht 1 en 2 passen in de tijd (4 plus 6 minuten, met 2 minuten opstarten erbij; de timer staat op 11). Opdracht 3 (havo, 6 minuten) en 4 (vwo, 8 minuten) zijn voor wie klaar is of huiswerk.
-Ik loop eerst langs wie bij controle 1 of 2 twijfelde.
+Ik loop eerst langs wie bij controle 1 of 2 twijfelde en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 -->
 
 ---
@@ -312,7 +323,7 @@ Ik loop eerst langs wie bij controle 1 of 2 twijfelde.
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 random.random() < 0.2 (doel 1). 2 Nee: één rit is toeval, je moet vaak herhalen en het gemiddelde nemen (doel 2). 3 Om dezelfde getallen te krijgen, zodat je een fout of een resultaat kunt herhalen (doel 3).
-Ik sorteer de briefjes na de les op vraag 2: dat bepaalt hoe ik de ophaalvraag van R2.1 begin.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan neem ik aan het begin van R2.1 de ophaalvraag over één keer draaien klassikaal en uitgebreider.
 -->
 
 ---

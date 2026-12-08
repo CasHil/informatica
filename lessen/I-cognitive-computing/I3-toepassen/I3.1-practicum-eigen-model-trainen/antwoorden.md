@@ -2,7 +2,7 @@
 
 Alle uitvoer is gemeten met Python 3.13 en de bestanden in de map `materiaal`. De bestanden `voorbeelden.txt` (zes tekeningen) en `test_voorbeeld.txt` (twaalf tekeningen) zijn mijn eigen; de tekeningen van leerlingen verschillen, dus hun scores ook.
 
-## De oplossing van `voorspel`
+## De oplossing van `voorspel` (stap 3, T1)
 
 ```python
 def voorspel(gewichten, bias, pixels):
@@ -20,7 +20,7 @@ Veelgemaakte fouten:
 - `pixels[i]` weggelaten: `som = som + gewichten[i]` telt alle gewichten op, ook van witte vakjes. De score is laag en verandert nauwelijks.
 - `range(25)` in plaats van `range(AANTAL)`: werkt, maar doet het alleen voor een raster van 5 bij 5.
 
-## Deel 1: stap 4
+## Deel 1: stap 4 (T1)
 
 Met `voorbeelden.txt` (zes tekeningen) en `RONDES = 200`, `LEERSNELHEID = 0.1`:
 
@@ -54,7 +54,7 @@ Mijlpaal 1: minstens zes voorbeelden per letter, vier van de leerling zelf, geen
 
 ## Deel 2
 
-**Stap 6**, met `test_voorbeeld.txt` als `test.txt` en het model van de zes startvoorbeelden:
+**Stap 6** (T1), met `test_voorbeeld.txt` als `test.txt` en het model van de zes startvoorbeelden:
 
 ```text
 trainingsdata: 6 van 6 goed (100%)
@@ -73,13 +73,13 @@ testdata: 11 van 12 goed (92%)
 | Score op de testdata (tekeningen van het andere tweetal) | 92% (11 van 12) met mijn reservebestand; bij echte buren varieert het, vaak tussen 70% en 100% |
 | Welke gaat fout? | Een L die in de middelste kolom staat, niet in de linkerkolom |
 
-**Stap 7.** Voor de fout hierboven: de vakjes in de middelste kolom (kolom 3) hebben een positief gewicht (0,84), want elke T uit de trainingsdata had daar een stam. Het model tekent geen vorm: het telt zwarte vakjes. Een L in de middelste kolom lijkt voor het model op een T. Het had dit niet kunnen weten omdat alle L's in de trainingsdata links stonden: er was geen voorbeeld waarin een L ergens anders stond. Een goed leerlingantwoord noemt de plek van het vakje en het woord "voorbeelden" of "nooit gezien".
+**Stap 7** (I). Voor de fout hierboven: de vakjes in de middelste kolom (kolom 3) hebben een positief gewicht (0,84), want elke T uit de trainingsdata had daar een stam. Het model tekent geen vorm: het telt zwarte vakjes. Een L in de middelste kolom lijkt voor het model op een T. Het had dit niet kunnen weten omdat alle L's in de trainingsdata links stonden: er was geen voorbeeld waarin een L ergens anders stond. Een goed leerlingantwoord noemt de plek van het vakje en het woord "voorbeelden" of "nooit gezien".
 
-**Stap 8.** Op mijn reservebestand veranderde de score niet door `LEERSNELHEID` (0,01, 0,1, 0,5) of `RONDES` (2, 20, 200, 2000): steeds 6 van 6 op de trainingsdata en 11 van 12 op de testdata. Dat is het belangrijkste resultaat: het gaat niet om de instelling maar om de voorbeelden. Voegde ik vier tekeningen toe (twee L's in de middelste kolom en twee verschoven T's), dan werd het 12 van 12. Let op: een van die L's is dezelfde tekening als de fout in de test. Dat is een goed gesprek: dan is de test niet meer onafhankelijk, want het model heeft het antwoord gezien. Een eerlijke test gebruikt tekeningen die het model niet zag.
+**Stap 8** (T2). Op mijn reservebestand veranderde de score niet door `LEERSNELHEID` (0,01, 0,1, 0,5) of `RONDES` (2, 20, 200, 2000): steeds 6 van 6 op de trainingsdata en 11 van 12 op de testdata. Dat is het belangrijkste resultaat: het gaat niet om de instelling maar om de voorbeelden. Voegde ik vier tekeningen toe (twee L's in de middelste kolom en twee verschoven T's), dan werd het 12 van 12. Let op: een van die L's is dezelfde tekening als de fout in de test. Dat is een goed gesprek: dan is de test niet meer onafhankelijk, want het model heeft het antwoord gezien. Een eerlijke test gebruikt tekeningen die het model niet zag.
 
 Een leerling die `LEERSNELHEID` op 0.5 zet of `RONDES` op 20 ziet soms wel een andere score; de uitkomst hangt van de eigen tekeningen af. Reken het goed als het tweetal meet en een eerlijke zin schrijft.
 
-## Vwo: de verwarringstabel
+## Vwo: de verwarringstabel (T2)
 
 ```python
 def verwarring(gewichten, bias, voorbeelden, letters):
@@ -106,17 +106,17 @@ het was T         0              6
 
 De enige fout is een L die voor een T werd aangezien. Het model is beter in T's herkennen dan in L's: dat past bij trainingsdata waarin alle L's links stonden. Een leerling die dit niet kan afmaken, krijgt de dictionary-aanpak van `beoordeel` als hint.
 
-## Sneller klaar
+## Sneller klaar (T2)
 
 O en X: de verschillen zijn groter (een O heeft een ring van zwarte vakjes, een X twee diagonalen), dus de score is meestal hoger. Het model heeft nog steeds geen idee van vorm: een O die verschoven staat, is voor het model een andere tekening. Eigen antwoord; kijk of het tweetal meet en een reden noemt.
 
 ## Reflectieformulier
 
-1. Tekeningen van T en L, elk met de letter erboven. Beide letters moeten erin: het model leert door te vergelijken; heeft het alleen T's, dan is "altijd T" al 100% goed en leert het niets.
-2. Het model is overfit op de eigen tekeningen (de trainingsdata); op andermans tekeningen (testdata) zie je hoe goed het ook nieuwe voorbeelden aankan. Een goed antwoord noemt "nieuwe voorbeelden" of "testdata" en een reden voor het verschil, zoals te weinig of te gelijke tekeningen.
-3. Een vakje met een hoog positief gewicht dat bij de fout hoort, of een vakje dat alleen in de trainingsdata zwart was. Een antwoord met rij en kolom is sterk.
-4. Eigen antwoord.
+1. (R, doel 1) Tekeningen van T en L, elk met de letter erboven. Beide letters moeten erin: het model leert door te vergelijken; heeft het alleen T's, dan is "altijd T" al 100% goed en leert het niets. Veelgemaakt: "zodat er genoeg tekeningen zijn" (telt alleen aantal, niet de letters), of alleen de eigen tekeningen noemen en de letters vergeten.
+2. (I, doel 2) Het model is overfit op de eigen tekeningen (de trainingsdata); op andermans tekeningen (testdata) zie je hoe goed het ook nieuwe voorbeelden aankan. Een goed antwoord noemt "nieuwe voorbeelden" of "testdata" en een reden voor het verschil, zoals te weinig of te gelijke tekeningen. Veelgemaakt: "het model is slecht" of "het model rekent fout" (de leerling zoekt de fout in de code in plaats van in de voorbeelden), of "de buren tekenen slecht".
+3. (I, doel 3) Een vakje met een hoog positief gewicht dat bij de fout hoort, of een vakje dat alleen in de trainingsdata zwart was. Een antwoord met rij en kolom is sterk. Veelgemaakt: "het model is dom" zonder vakje, of het gewicht noemen zonder te zeggen waarom het bij de fout hoort.
+4. Eigen antwoord (geen label).
 
 ## Wisbordvragen
 
-Voorkennis: B. Controle 1: A (het gewicht gaat omhoog: min 0,1 keer min 0,9 keer 1 is plus 0,09). Controle 2: C.
+Voorkennis (R): B. Traceervraag (T1): `som` is 3 (2 keer 1 plus 3 keer 0 plus 1 keer 1); veelgemaakt: 6 (alle gewichten opgeteld, `pixels[i]` vergeten). Controle 1 (T1): A (het gewicht gaat omhoog: min 0,1 keer min 0,9 keer 1 is plus 0,09); veelgemaakt: B (omlaag), C (blijft gelijk) of D (wordt nul). Controle 2 (T2): C; veelgemaakt: A (perfect), B (rekent fout) of D (buren tekenen slecht).

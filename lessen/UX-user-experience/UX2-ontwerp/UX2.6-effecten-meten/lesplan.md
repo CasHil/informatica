@@ -23,13 +23,13 @@ Van de andere UX2-lessen gebruik ik niets: UX2.5 is een hv-les die vwo in dezelf
 
 Aan het eind van deze les kan de leerling:
 
-1. bij een effect (denken, doen of voelen) een passende maat kiezen en zeggen wat die maat niet laat zien;
-2. de schudtest op cijfers draaien en de toevalskans aflezen en onder woorden brengen ("aangetoond" of "niet aangetoond");
-3. met een hoofdmaat en een tegenmaat een besluit nemen over een ontwerp en dat in drie zinnen verantwoorden.
+1. bij een effect (denken, doen of voelen) een passende maat **kiezen** (toepassen). Je laat het zien door de maat te noemen en op te schrijven wat die maat niet laat zien;
+2. uit de schudtest op cijfers **concluderen** wat de toevalskans zegt (toepassen). Je laat het zien door de toevalskans af te lezen en in één zin "aangetoond" of "niet aangetoond" te schrijven;
+3. met een hoofdmaat en een tegenmaat over een ontwerp **besluiten** (evalueren). Je laat het zien door dat besluit in drie zinnen te verantwoorden.
 
 Waarom dit ertoe doet: wie een ontwerpkeuze verantwoordt (eindterm P2), moet kunnen zeggen waaraan hij ziet dat het werkt. Een snelle maat die toevallig goed uitpakt, laat je het verkeerde ontwerp kiezen.
 
-De doelen komen op slide 6, na het Fitrun-voorbeeld. Dat is een bewuste keuze: de leerlingen zien eerst dat de winnaar afhangt van wat je meet, en pas daarna zeg ik wat ze ermee gaan doen.
+De doelen komen op slide 6, na het Fitrun-voorbeeld. Op de slide staan werkwoord en criterium. Dat is een bewuste keuze: de leerlingen zien eerst dat de winnaar afhangt van wat je meet, en pas daarna zeg ik wat ze ermee gaan doen.
 
 Vaste woorden in deze les: **maat** (een getal dat je meet om iets te weten over een effect), **snelle maat** (makkelijk te meten, ver van het doel), **hoofdmaat** (meet het echte doel), **tegenmaat** (mag niet slechter worden), **toevalskans**, **aangetoond** en **niet aangetoond** (zoals in O2.4). "P-waarde" en "significant" gebruik ik niet.
 
@@ -37,7 +37,7 @@ Vaste woorden in deze les: **maat** (een getal dat je meet om iets te weten over
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Ophaalvraag uit O2.4, wisbordjes | Schrijft een letter, steekt op |
+| 0:00 | Voorkennis activeren | 2 | Ophaalvraag uit O2.4, wisbordjes | Schrijft een letter, houdt het bordje omhoog |
 | 0:03 | Ontdekken: de vraag | 3 | Zet Fitrun neer, vraagt wat je telt | Schrijft één maat op het bordje |
 | 0:05 | Ontdekken: drie maten | 4 | Klikt drie maten, laat na elke klik stemmen | Stemt A of B, noteert in opdracht 1 |
 | 0:11 | Ontdekken: de naam | 5 | Zegt de ontdekking in één zin | Zegt hem mee |
@@ -50,17 +50,20 @@ Vaste woorden in deze les: **maat** (een getal dat je meet om iets te weten over
 | 0:34 | Zelfstandig werken | 16 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route, computer |
 | 0:46 | Afsluiting | 17, 18 | Exit-ticket | Vult briefje in |
 
-Tijdsom: 3 + 2 + 6 + 1 + 1 + 1 + 2 + 1 + 1 + 5 + 3 + 1 + 7 + 12 + 4 = 50 minuten (tot 0:03, 0:05, 0:11, 0:12, 0:13, 0:14, 0:16, 0:17, 0:18, 0:23, 0:26, 0:27, 0:34, 0:46, 0:50).
+Samen: 3 + 2 + 6 + 1 + 1 + 1 + 2 + 1 + 1 + 5 + 3 + 1 + 7 + 12 + 4 = 50 minuten (tot 0:03, 0:05, 0:11, 0:12, 0:13, 0:14, 0:16, 0:17, 0:18, 0:23, 0:26, 0:27, 0:34, 0:46, 0:50).
+
+Het langste stuk uitleg achter elkaar is het voordoen op slide 11 en 12: 5 minuten, waarin de klas de drie zinnen meezegt.
 
 Loopt de les uit: laat de ophaalvraag (slide 2) mondeling lopen (bespaart 1 minuut) en laat het stemmen na klik 3 op slide 4 weg (bespaart 1 minuut); het zelfstandig werken wordt dan 10 minuten en opdracht 3c is huiswerk. Sla controle 1, 2, 3 en het exit-ticket nooit over: ze toetsen de doelen. Controle 4 mag korter als de uitvoer van opdracht 2 klaar is.
 
 ## Voorkennis activeren
 
-**Slide 2, 3 minuten.** Eén ophaalvraag uit O2.4: toevalskans 0,18 bij 15 gebruikers per versie, welke conclusie klopt? Iedereen schrijft een letter en steekt op mijn teken tegelijk op.
+**Slide 2, 3 minuten.** Eén ophaalvraag uit O2.4: toevalskans 0,18 bij 15 gebruikers per versie, welke conclusie klopt? Iedereen schrijft een letter en houdt het bordje op mijn teken tegelijk omhoog.
 
 - Goed antwoord: B (niet aangetoond dat B beter is).
 - Wie A of D kiest, leest 0,18 als "zeker genoeg"; boven 5% is het niet aangetoond.
 - Wie C kiest, noemt "niet aangetoond" gelijk: de bekende fout uit O2.4.
+- Ophaalvraag uit een eerdere unit, mondeling (D1.21): "Wat doet `random.shuffle(pot)` met de lijst `pot`?" De lijst zelf verandert; er komt geen nieuwe lijst terug. Dat heb ik straks nodig bij het voordoen. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie zegt dat `pot` ongewijzigd blijft, of dat er een nieuwe lijst terugkomt, leest de code nog niet goed genoeg; dan trace ik een korte lijst van drie getallen op het bord voordat ik verder ga.
 - Brug: "In UX1.6 maakten we Fitrun eerlijk. Het eerlijke ontwerp heeft misschien minder abonnees. Hoe weet je wat het ontwerp echt oplevert?"
 
 ## Uitleg in kleine stappen
@@ -78,6 +81,10 @@ Loopt de les uit: laat de ophaalvraag (slide 2) mondeling lopen (bespaart 1 minu
 2. Slide 4 (6 minuten). Klik 1: abonnee na dag 8: A 124, B 82. Stemmen: A of B? Klik 2: het cijfer na 30 dagen (10 gebruikers per versie): A 2,9, B 3,8. Stemmen. Klik 3: abonnee na dag 60: A 54, B 62. Stemmen. Ik schrijf de stemmen per klik op het bord. De klas ziet de winnaar wisselen.
 3. Vraag: "Waarom is de winnaar steeds anders?" De klas zegt: elke maat laat iets anders zien. Bij klik 3 vragen ze zelf of het verschil groot genoeg is; ik zeg: "dat weten we sinds O2.4, straks".
 4. Slide 5 (1 minuut): "Wat je meet, bepaalt wie wint."
+
+Waarop de klas let bij slide 4: welke versie bij elke maat wint. Een leerling verklaart waarom de winnaar wisselt.
+
+**Verbinding:** op slide 3 en 13 koppel ik Fitrun uit UX1.6 aan de schudtest uit O2.4: het eerlijke herontwerp heeft misschien minder abonnees, en de test zegt of dat verschil toeval kan zijn (vorige lessen naar deze les).
 
 Ik zeg tot slide 5 niets over hoofdmaat of tegenmaat. Vragen die helpen: "Welke maat past bij 'blijven gebruikers?'", "Wat betekent dit getal eigenlijk?"
 
@@ -97,9 +104,11 @@ Cijfers die ik heb nagerekend (UX2.6, 7 december 2026): dag 8: A 124, B 82 van 2
 
 Slide 12: de uitvoer ligt meestal tussen 0.004 en 0.018. "In ongeveer 1 van de 100 rondes geeft toeval zo'n verschil. Onder 5%: aangetoond dat B hoger scoort." Klik: "De test zegt dat het geen toeval is, niet dat het veel scheelt." Wat nieuw is ten opzichte van O2.4: de pot bevat cijfers, en ik vergelijk sommen omdat de groepen even groot zijn.
 
+Ik loop de code regel voor regel na en zeg de waarden hardop (`echt` is 9, `vaker` begint op 0, `pot` heeft twintig cijfers). Haakt een leerling af, vaak bij `sum(pot[10:]) - sum(pot[:10])`, dan ga ik terug naar O2.4 slide 9 en doe ik één ronde met een kleine pot van zes cijfers op het bord.
+
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje en ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgt de actie uit de laatste kolom, met een extra voorbeeld van hetzelfde soort.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -113,7 +122,7 @@ Na de ophaalvraag (B) zijn de goede letters C, A en B: opeenvolgende vragen hebb
 **Begeleide inoefening (slide 15, 7 minuten), werkblad opdracht 2.** Dommel (verzonnen) test twee herinneringen met een cijfer 1 tot 5 voor "ik voel me uitgerust".
 
 - Ik doe (klik 1): de sommen (31 en 35) en het verschil (4).
-- Wij doen (klik 2): voorspellen of de toevalskans groter of kleiner dan 5% is, met een hand op het bordje; daarna draai ik `schudscores.py` op het scherm. Uitvoer ongeveer 0.15 (0.13 tot 0.18).
+- Wij doen (klik 2): voorspellen of de toevalskans groter of kleiner dan 5% is, met een hand op het bordje; daarna draai ik `schudscores.py` op het scherm. De klas let op de uitvoer tegenover 0.05; een leerling verklaart waarom de uitvoer niet precies 0.15 hoeft te zijn. Uitvoer ongeveer 0.15 (0.13 tot 0.18).
 - Jij doet (klik 3): de conclusie in één zin op het wisbordje. Controle 4. Reservevoorbeeld als het tegenvalt: A 3 3 3 4 3 2 3 4 3 3 (som 31), B 3 3 4 4 3 3 3 3 4 3 (som 33); toevalskans 0,337 (exact, alle 184.756 indelingen), dus niet aangetoond; het verschil is zelfs kleiner dan bij Dommel.
 
 Wat de foute antwoorden betekenen:
@@ -125,20 +134,29 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 16, 12 minuten.** Alleen starten als moment 2 en 4 goed gingen. Anders eerst een nieuw voorbeeld klassikaal en het zelfstandig werken inkorten tot 9 minuten. De computer is nodig. De bestanden `schudscores.py` en `schudtest.py` (O2.4) staan klaar in de digitale leeromgeving; overtypen kost ongeveer 4 minuten die er dan af gaan.
+**Slide 16, 12 minuten.** Begin pas als moment 2 en 4 goed gingen. Gingen ze niet goed, dan eerst een nieuw voorbeeld klassikaal en het zelfstandig werken inkorten tot 9 minuten. De computer is nodig. De bestanden `schudscores.py` en `schudtest.py` (O2.4) staan klaar in de digitale leeromgeving; overtypen kost ongeveer 4 minuten die er dan af gaan.
 
-| Opdracht | Inhoud | Basis | Verdieping | Minuten |
-| --- | --- | --- | --- | --- |
-| 1 | Fitrun, welke versie is beter? | al gedaan | al gedaan | 0 |
-| 2 | Dommel, de schudtest op cijfers | al gedaan | al gedaan | 0 |
-| 3a | Fitrun, cijfers na 30 dagen draaien | in de les | in de les | 2 |
-| 3b | Fitrun, dag 60 draaien | in de les | in de les | 2 |
-| 3c | Fitrun, dag 8, versies omdraaien | in de les | in de les | 1 |
-| 4 | Het besluit in drie zinnen | in de les | huiswerk | 4 |
-| 5 | Twintig maten: vals alarm | huiswerk | in de les | 4 |
-| 6 | Maten voor een app die jij kent | huiswerk | huiswerk | 4 |
+De instructie telt mee in de twaalf minuten en staat op slide 16. Ze zegt de zes punten:
 
-Basis: lezen 1 minuut, opstarten 2, 3a 2, 3b 2, 3c 1, opdracht 4 4 = 12. Verdieping: lezen 1, opstarten 2, 3a 2, 3b 2, 3c 1, opdracht 5 4 = 12. Huiswerk basis: opdracht 5 en 6, ongeveer 9 minuten. Huiswerk verdieping: opdracht 4 en 6, ongeveer 8 minuten. De uitvoer van een leerling wijkt iets af (1000 rondes geven bij een kans van 0,011 uitvoeren van ongeveer 0.004 tot 0.018); een uitvoer binnen 0,03 van het antwoord is goed, en de conclusie moet hetzelfde zijn. De antwoorden staan in antwoorden.md. Let op opdracht 3c: wie de versies niet omdraait, krijgt ongeveer 1.0; dat is het punt van de vraag.
+- Wat: basis opdracht 3 en 4, verdieping opdracht 3 en 5.
+- Hoe: alleen, met een computer. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: twaalf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 6.
+
+| Opdracht | Soort | Inhoud | Basis | Verdieping | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 1 | demo | Fitrun, welke versie is beter? | al gedaan | al gedaan | 0 |
+| 2 | demo | Dommel, de schudtest op cijfers | al gedaan | al gedaan | 0 |
+| 3a | vastzetting | Fitrun, cijfers na 30 dagen draaien | in de les | in de les | 2 |
+| 3b | vastzetting | Fitrun, dag 60 draaien | in de les | in de les | 2 |
+| 3c | verdieping | Fitrun, dag 8, versies omdraaien | in de les | in de les | 1 |
+| 4 | synthese | Het besluit in drie zinnen | in de les | huiswerk | 4 |
+| 5 | verdieping | Twintig maten: vals alarm | huiswerk | in de les | 4 |
+| 6 | synthese | Maten voor een app die jij kent | huiswerk | huiswerk | 4 |
+
+Basis: lezen 1 minuut, opstarten 2, 3a 2, 3b 2, 3c 1, opdracht 4 4 = 12. Verdieping: lezen 1, opstarten 2, 3a 2, 3b 2, 3c 1, opdracht 5 4 = 12. Huiswerk basis: opdracht 5 en 6, ongeveer 9 minuten. Huiswerk verdieping: opdracht 4 en 6, ongeveer 8 minuten. De uitvoer van een leerling wijkt iets af (1000 rondes geven bij een kans van 0,011 uitvoeren van ongeveer 0.004 tot 0.018); een uitvoer binnen 0,03 van het antwoord is goed, en de conclusie moet hetzelfde zijn. De antwoorden staan in antwoorden.md. Let op opdracht 3c: wie de versies niet omdraait, krijgt ongeveer 1.0; dat is het punt van de vraag. Wie bij controle 2 of 4 onder de balk zat, werkt de eerste minuten met mij aan de makkelijkste opdracht, 3a. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij 3 vraag ik "Hoe controleer je dat je de versies de goede kant op hebt gezet?", bij 4 "Wat zegt deze maat niet?".
 
 ## Afsluiting (exit-ticket)
 
@@ -149,7 +167,7 @@ Basis: lezen 1 minuut, opstarten 2, 3a 2, 3b 2, 3c 1, opdracht 4 4 = 12. Verdiep
 3. De hoofdmaat is aangetoond beter, de tegenmaat aangetoond slechter. Wat besluit je en waarom? (doel 3; antwoord: niet zomaar invoeren, eerst wegen wat de tegenmaat kost)
 4. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 2: zit "gelijk" erbij? Zegt een kwart of meer dat, dan bespreek ik de rechter-vergelijking van O2.4 (slide 13) de eerstvolgende keer dat ik deze klas zie. Slide 18 sluit af: een goede maat kies je vóór je test, niet erna (opdracht 5). Ik beloof geen slot in een volgende les.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed (denken, een goed-of-foutvraag) … %, fout (een gevoelscijfer of een klik) … %. Vraag 2: goed (niet aangetoond) … %, "gelijk" … %, "bewezen" … %. Vraag 3: goed (eerst wegen) … %, fout (invoeren of de tegenmaat weglaten) … %. Zegt een kwart of meer "gelijk" bij vraag 2, dan bespreek ik de rechter-vergelijking van O2.4 (slide 13) de eerstvolgende keer dat ik deze klas zie. Slide 18 sluit af: een goede maat kies je vóór je test, niet erna (opdracht 5). Ik beloof geen slot in een volgende les.
 
 ## Differentiatie havo/vwo
 
@@ -164,21 +182,27 @@ Binnen vwo zijn er twee routes:
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| De maat die het eerst klaar is, is de goede maat | "Dag 8, dus A wint" | Slide 4: dezelfde versies, drie winnaars |
-| Een maat zegt hoe gebruikers zich voelen | Antwoord A, B of D bij moment 1 | "Kun je uit een klik zien hoe iemand zich voelt?" |
-| Niet aangetoond is gelijk | "Dag 60: A en B zijn gelijk" | O2.4, de rechter-vergelijking |
-| De toevalskans is de kans dat B beter is | "15% kans dat B beter is" | O2.4, moment 3: "als er niets verschilt, hoe vaak ...?" |
-| Meer rondes veranderen de uitslag | Antwoord C bij moment 3 | Draai 100 en 10.000 rondes naast elkaar; de uitvoer wordt stabieler, niet anders |
-| Achteraf de mooiste maat kiezen is slim | "We nemen de maat waar B wint" | Opdracht 5: twintig maten geven bijna altijd een vals alarm |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Maat | maat | Een getal dat je meet om iets te weten over een effect | Het cijfer voor "ik voelde me eerlijk behandeld" | Het effect zelf (eerlijk behandeld voelen) |
+| Hoofdmaat | hoofdmaat | De maat die het echte doel meet | Abonnee na dag 60 | Abonnee na dag 8 |
+| Tegenmaat | tegenmaat | De maat die niet slechter mag worden | Het cijfer na 30 dagen | De snelle maat |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| De maat die het eerst klaar is, is de goede maat | "Dag 8, dus A wint" | Slide 4: eerst laten stemmen bij elke maat | Slide 4: dezelfde versies, drie winnaars | Hypothese |
+| Een maat zegt hoe gebruikers zich voelen | Antwoord A, B of D bij moment 1 | Slide 7: bij elk effect hoort een eigen soort maat | "Kun je uit een klik zien hoe iemand zich voelt?" | Hypothese |
+| Niet aangetoond is gelijk | "Dag 60: A en B zijn gelijk" | Bij slide 2 zeg ik de zinnen van O2.4 hardop | O2.4, de rechter-vergelijking | Hypothese |
+| De toevalskans is de kans dat B beter is | "15% kans dat B beter is" | Ik lees de toevalskans voor als "toeval geeft zo'n verschil in … van de rondes" | O2.4, moment 3: "als er niets verschilt, hoe vaak ...?" | Hypothese |
+| Meer rondes veranderen de uitslag | Antwoord C bij moment 3 | Ik zeg bij slide 12 dat een uitvoer iets afwijkt | Draai 100 en 10.000 rondes naast elkaar; de uitvoer wordt stabieler, niet anders | Hypothese |
+| Achteraf de mooiste maat kiezen is slim | "We nemen de maat waar B wint" | Hoofdmaat en tegenmaat kies je vooraf (slide 13) | Opdracht 5: twintig maten geven bijna altijd een vals alarm | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- UX2.6` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), [antwoorden](antwoorden.md), het bestand `schudscores.py` (cijfers) in deze map; `schudtest.py` voor ja/nee-uitkomsten staat in de map van O2.4. Zet beide op de digitale leeromgeving of print de code.
-- Wisbordjes en stiften, briefjes voor het exit-ticket, computers voor het zelfstandig werken. Python 3.11 of nieuwer; er worden geen foutmeldingen getoond.
-- Eigen onderdelen in `components/`: `Maten.vue` (twee versies van Fitrun, één maat per klik) en `Besluit.vue` (de drie maten met toevalskans en uitslag, daarna het besluit). Beide hangen alleen van het kliknummer af. Slide 4 en 13 bedien je in het venster dat de klas ziet.
+- [Werkblad](werkblad.md), [antwoorden](antwoorden.md), het bestand `schudscores.py` (cijfers, dient doel 2) in deze map; `schudtest.py` voor ja/nee-uitkomsten staat in de map van O2.4. Zet beide op de digitale leeromgeving of print de code.
+- Wisbordjes en stiften, briefjes voor het exit-ticket, computers voor het zelfstandig werken. Van de didactiekronde vervalt het overzicht van de unit: dit is niet de eerste les van het thema. Python 3.11 of nieuwer; er worden geen foutmeldingen getoond.
+- Eigen onderdelen in `components/`: `Maten.vue` (twee versies van Fitrun, één maat per klik; dient de ontdekking en doel 1) en `Besluit.vue` (de drie maten met toevalskans en uitslag, daarna het besluit; dient doel 3). Beide hangen alleen van het kliknummer af. Slide 4 en 13 bedien je in het venster dat de klas ziet.
 - Alle apps (Fitrun, Dommel, Kletsnet), gebruikers en getallen zijn verzonnen. De toevalskansen zijn exact uitgerekend (opdracht 2 en 3a met alle indelingen, dag 8 en dag 60 met de hypergeometrische verdeling) en gecontroleerd met een run van 100.000 rondes. De uitvoer van 1000 rondes ligt daar ongeveer 0,01 omheen.
 - De kans op minstens één vals alarm bij 20 maten is 1 min 0,95 tot de macht 20, ongeveer 0,64 (zelf uitgerekend). nakijken: het gebruik van "hoofdmaat" en "tegenmaat" is mijn eigen leerlingtaal; in het vak heten ze vaak "primaire maat" en "guardrail metric". Gebruik de term van je eigen methode als die afwijkt.
 - Over A/B-testen in het bedrijfsleven en het "tussentijds kijken" van een lopende test: ik laat dat buiten de les. nakijken: ik heb hier geen bron bij kunnen opzoeken.

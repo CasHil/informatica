@@ -2,13 +2,15 @@
 
 Naam: ............................................  Klas: ..............  Partner: ............................................
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Leg het werkblad van M2.4 naast dit blad. Daar staan jullie proces, eisen, toestandsdiagram en ronde.
 
 **Voor je begint.** Zet in één map: `sim_microbit.py` en `scenarios.py` (uit de map van M2.4) en het sjabloon van jullie proces (`sjabloon_kamer.py`, `sjabloon_plantenbak.py` of `sjabloon_slagboom.py`, uit de map van deze les). Open het sjabloon in je editor.
 
 ## Stap 1: het sjabloon invullen (ongeveer 8 minuten)
 
-**a. De instellingen.** Vul bovenaan de plekken met `...` in met wat je in M2.4 vond.
+**a. (schrijven) De instellingen.** Vul bovenaan de plekken met `...` in met wat je in M2.4 vond.
 
 | naam in het programma | waarde | waar komt het vandaan? |
 | --- | --- | --- |
@@ -16,7 +18,7 @@ Leg het werkblad van M2.4 naast dit blad. Daar staan jullie proces, eisen, toest
 | ONDER en BOVEN (kamer en plantenbak) | | de grenzen van jullie diagram |
 | RONDE | | de som van M2.4, stap 2c |
 
-**b. Van pijl naar regel.** Vul de lus in. Elke pijl van jullie diagram is een `if` of `elif`. Schrijf op welke regel bij welke pijl hoort.
+**b. (schrijven) Van pijl naar regel.** Vul de lus in. Elke pijl van jullie diagram is een `if` of `elif`. Schrijf op welke regel bij welke pijl hoort.
 
 | pijl in het diagram (van, naar) | voorwaarde | mijn regel in het programma |
 | --- | --- | --- |
@@ -25,7 +27,7 @@ Leg het werkblad van M2.4 naast dit blad. Daar staan jullie proces, eisen, toest
 | | | |
 | | | |
 
-**c. De acties.** Zet onderaan de lus de actie van elke toestand: `pin1.write_digital(...)`. Welke toestand zet pin1 op 1? ............
+**c. (schrijven) De acties.** Zet onderaan de lus de actie van elke toestand: `pin1.write_digital(...)`. Welke toestand zet pin1 op 1? ............
 
 Bij kamer en plantenbak: de toestand `fout` zet pin1 op 0.
 

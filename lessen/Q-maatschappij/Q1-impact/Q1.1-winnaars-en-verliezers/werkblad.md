@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 De Lindewijk, FlitsMarkt, de parkeerapp en alle personen op dit blad zijn verzonnen. De getallen zijn verzonnen, in een speelgoedmodel.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: de routeapp in de Lindewijk
 
 Tien bestuurders rijden elke ochtend dezelfde kant op. Een routeapp wijst bestuurders met de app de snelste route: over de hoofdweg of door de woonstraat.

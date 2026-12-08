@@ -33,6 +33,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.20. Iedereen schrijft, op mijn teken 
 Goed is A. Wie B kiest, denkt dat opknappen inkorten is: de namen werden juist langer. Wie C kiest, noemt één van de vijf vragen. Wie D kiest, denkt aan de computer; opknappen is voor de lezer.
 Vervolgvraag: "Hoe controleerde je dat in D1.20?" Met het oog: 12 erin, 135.0 eruit. "En sinds D2.3?" Met asserts.
 Brug: "Vorige les heb je het programma van Sam uitgebreid. Daan ook. Dit is zijn versie."
+Tweede vraag mondeling, uit D1.19, als traceervraag: op het bord een functie is_groot met return x > 10. "Wat geeft is_groot(12), en wat is_groot(10)?" Goed: True en False. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Wie 12 of 10 zegt, ziet het return als de invoer.
 -->
 
 ---
@@ -79,7 +80,7 @@ const standenK = [
 <Vangnet :standen="standenK" :maat="16" />
 
 <!--
-ONTDEKKEN (0:05 tot 0:09). Eerst voorspellen, dan klikken.
+ONTDEKKEN (0:05 tot 0:09). Eerst voorspellen, dan klikken. De klas let op de lijst met tests en op de bon: blijven alle tests groen, en klopt de bon?
 Klik 1: Noor veranderde regel 5 en 35. Alles groen. "Klaar?"
 Klik 2: Ben van 12 komt zwemmen (twaalf is een groep met alleen Ben). Op de bon: Ben kind 4, en Aantal kinderen: 0. "Welke regel vergat Noor?" Regel 26, in tk. "Waarom zag geen test het?" De enige test van tk gebruikt de familie, en daar zit niemand van 12 in.
 Klik 3: Daan veranderde alle vier de twaalven. Groen. "Klopt het nu?" De 12 op regel 32 gaat over groepen, niet over kinderen. Een groep van 13 krijgt geen melding meer.
@@ -106,9 +107,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Herschrijven onderscheiden van een wens
-- Dubbele code in één functie zetten
-- In kleine stappen herschrijven, met tests
+- Onderscheiden: herschrijven of wens, met reden
+- Zetten: één functie, overal aangeroepen
+- Herschrijven: na elke stap alle tests
 
 </Stagger>
 
@@ -231,7 +232,7 @@ Twee vragen bij elke klik: "Wat is de kleinste stap die ik nu kan zetten?" en "Z
 Klik 0: drie keer < 12. Alle tests slagen.
 Klik 1: het vangnet nakijken. prijs is getest bij 12 (regel 55), tk alleen met de familie. Een randtest erbij: twaalf is een groep met alleen Ben van 12, verwacht 0. Die test verandert niets aan het programma. Code zonder tests herschrijf je niet.
 Klik 2: is_kind bovenaan. Erin een leeftijd, eruit True of False. De vergelijking geeft zelf al True of False, dus die geef ik meteen terug. Een paar tests: 11 en 12.
-Vóór klik 3, 4 en 5 vraag ik: "Groen of rood?" Daarna klik ik.
+Vóór klik 3, 4 en 5 vraag ik: "Groen of rood?" Daarna klik ik. De klas let op de lijst met tests en op welke regel verandert; na klik 3 verklaart een leerling waarom de tests nog groen zijn.
 Klik 4: in tk zit de leeftijd in de dictionary, dus is_kind(p["leeftijd"]).
 Klik 5: de bon. De vraag staat nu op één plek.
 Klik 6: de wens van slide 3. Eén regel. Het gedrag verandert, dus de tests over 12 veranderen mee (D2.4). De 12 van de grote groep heb ik niet aangeraakt.
@@ -355,15 +356,18 @@ Minder dan 80% goed: samen klik 4 van slide 9 nog eens: welk deel van de regel w
 
 # Nu jij: herschrijf, één stap tegelijk
 
-- Opdracht 2: eerst de kopie en de tests
-- Na elke stap: uitvoeren en logboek invullen
-- Vwo: daarna opdracht 4a
+- Opdracht 2; vwo daarna opdracht 4a
+- Alleen; eerste twee minuten geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Ik kijk mee. Klaar? Opdracht 6
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:45). Alleen starten als controle 4 goed ging. Anders schrijf ik regel 7 en 37 samen met de klas op het bord.
+Ik zeg de zes punten: wat (opdracht 2, vwo daarna 4a), hoe (alleen, de eerste twee minuten zonder hulp, na elke stap uitvoeren en het logboek invullen), hoe lang (de timer van negen minuten), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; ik zeg erbij wat huiswerk is) en klaar (opdracht 6).
 Schermen omhoog: zwembad2.py staat open. Eerst een kopie, dan alle tests.
+Wie bij controle 4 onder de balk bleef, werkt eerst met mij aan opdracht 2, alleen is_kind.
 Ik loop eerst langs wie bij controle 4 is_senior(persoon) schreef.
 Vaste vragen: "Was het groen voor je begon?" "Wat was je laatste stap?" "Welke test is rood, en wat deed je vlak daarvoor?" "Moest je een test veranderen? Dan was het geen herschrijven."
 Havo doet de hele tijd opdracht 2; wie stap 6 tot en met 8 (is_senior) niet af heeft, maakt die thuis.

@@ -4,9 +4,9 @@ Alle programma's zijn uitgevoerd met Python 3.13 op 2026-12-06. De herschreven v
 
 ## Ontdekken
 
-**a.** Drie regels: 5 (in `prijs`), 26 (in `tk`) en 35 (in `bon`). Regel 32 niet. De test op regel 55 verandert mee: `assert prijs(12, False) == 4`. Dat mag, want de wens verandert de eis (D2.4).
+**a.** (T2) Drie regels: 5 (in `prijs`), 26 (in `tk`) en 35 (in `bon`). Regel 32 niet. De test op regel 55 verandert mee: `assert prijs(12, False) == 4`. Dat mag, want de wens verandert de eis (D2.4).
 
-**b.** Regel 26, in `tk`. De enige test van `tk` is `tk(familie) == 2`, en in de familie zit niemand van 12. Bij Ben van 12 staat op de bon `Ben kind 4`, en daaronder `Aantal kinderen: 0`:
+**b.** (I) Regel 26, in `tk`. De enige test van `tk` is `tk(familie) == 2`, en in de familie zit niemand van 12. Bij Ben van 12 staat op de bon `Ben kind 4`, en daaronder `Aantal kinderen: 0`:
 
 ```text
 Zwembad De Plons
@@ -15,11 +15,11 @@ Aantal kinderen: 0
 Totaal: 4
 ```
 
-**c.** Regel 32. Die 12 gaat over het aantal personen in een groep, niet over leeftijd. Hetzelfde getal, een andere betekenis. Na de verandering van Daan krijgt een groep van 13 personen geen melding meer, en geen test merkt het.
+**c.** (I) Regel 32. Die 12 gaat over het aantal personen in een groep, niet over leeftijd. Hetzelfde getal, een andere betekenis. Na de verandering van Daan krijgt een groep van 13 personen geen melding meer, en geen test merkt het.
 
 ## Opdracht 1
 
-**a.**
+**a.** (T1)
 
 ```python
 def is_senior(leeftijd):
@@ -28,16 +28,16 @@ def is_senior(leeftijd):
 
 Ook goed, maar langer: `if leeftijd >= 65:` met `return True`, en daaronder `return False`.
 
-**b.**
+**b.** (T1)
 
 ```python
 assert is_senior(64) == False
 assert is_senior(65) == True
 ```
 
-**c.** Regel 7: `    if is_senior(leeftijd):`. Regel 37: `        elif is_senior(persoon["leeftijd"]):`.
+**c.** (T2) Regel 7: `    if is_senior(leeftijd):`. Regel 37: `        elif is_senior(persoon["leeftijd"]):`.
 
-**d.**
+**d.** (T1)
 
 | | stap |
 | --- | --- |
@@ -65,7 +65,7 @@ Het logboek na stap 8: elke rij groen. De regels die veranderen (nummers van het
 | 7 | regel 7: `if is_senior(leeftijd):` |
 | 8 | regel 37: `elif is_senior(persoon["leeftijd"]):` |
 
-**d.** Nee. De bon is precies dezelfde:
+**d.** (T1) Nee. De bon is precies dezelfde:
 
 ```text
 Alle tests geslaagd
@@ -78,17 +78,17 @@ Aantal kinderen: 2
 Totaal: 14
 ```
 
-**e.** Eigen antwoord. De meest gemaakte fout is `is_kind(p)` in `tk`; dan geeft `tk(familie)` een `TypeError` (`'<' not supported between instances of 'dict' and 'int'`). Goed is: terugdraaien met Ctrl+Z, en de stap opnieuw doen.
+**e.** (T2) Eigen antwoord. De meest gemaakte fout is `is_kind(p)` in `tk`; dan geeft `tk(familie)` een `TypeError` (`'<' not supported between instances of 'dict' and 'int'`). Goed is: terugdraaien met Ctrl+Z, en de stap opnieuw doen.
 
 ## Opdracht 3
 
-**a.** Bijvoorbeeld `tel_kinderen`. De naam staat op regel 23 (de `def`), regel 42 (in `bon`), regel 63 (de test) en in de test `tk(twaalf)` van opdracht 2. Vergeet je er één, dan geeft Python een `NameError`, en dan zie je het meteen bij de tests. Een vergeten naam is dus een fout die het vangnet altijd vangt; een vergeten 12 was dat niet.
+**a.** (T1) Bijvoorbeeld `tel_kinderen`. De naam staat op regel 23 (de `def`), regel 42 (in `bon`), regel 63 (de test) en in de test `tk(twaalf)` van opdracht 2. Vergeet je er één, dan geeft Python een `NameError`, en dan zie je het meteen bij de tests. Een vergeten naam is dus een fout die het vangnet altijd vangt; een vergeten 12 was dat niet.
 
-**b.** `n` wordt `aantal`, `p` wordt `persoon` (de lijst heet `groep`, één element is een persoon, zoals in de andere functies).
+**b.** (T1) `n` wordt `aantal`, `p` wordt `persoon` (de lijst heet `groep`, één element is een persoon, zoals in de andere functies).
 
-**c.** De 12 op regel 32 betekent iets anders: het aantal personen vanaf wanneer een groep zich bij de balie meldt. Als de kindergrens naar 13 gaat, moet de grote groep niet mee veranderen. Twee betekenissen, twee namen: bijvoorbeeld `GROTE_GROEP = 12`. Of de constante voor de grote groep toevallig hetzelfde getal heeft, maakt niet uit.
+**c.** (I) De 12 op regel 32 betekent iets anders: het aantal personen vanaf wanneer een groep zich bij de balie meldt. Als de kindergrens naar 13 gaat, moet de grote groep niet mee veranderen. Twee betekenissen, twee namen: bijvoorbeeld `GROTE_GROEP = 12`. Of de constante voor de grote groep toevallig hetzelfde getal heeft, maakt niet uit.
 
-**d.** Bovenaan:
+**d.** (T1) Bovenaan:
 
 ```python
 KINDERGRENS = 12
@@ -98,11 +98,11 @@ GROTE_GROEP = 12
 
 En `is_kind`, `is_senior` en regel 32 gebruiken ze. Dankzij opdracht 2 staat elke grens nog maar op één plek; daardoor is dit maar drie kleine stappen.
 
-**e.** Meestal vraag 3: boven elke functie één zin die zegt wat hij doet. Ook de 6, 4, 5, 3 en 4 (prijzen, korting en de grens voor gratis) zijn getallen met een betekenis. Wie wil, maakt daar ook constanten van; dat is niet nodig voor deze opdracht.
+**e.** (T2) Meestal vraag 3: boven elke functie één zin die zegt wat hij doet. Ook de 6, 4, 5, 3 en 4 (prijzen, korting en de grens voor gratis) zijn getallen met een betekenis. Wie wil, maakt daar ook constanten van; dat is niet nodig voor deze opdracht.
 
 ## Opdracht 4
 
-**a.**
+**a.** (T2)
 
 ```python
 def prijs_van(persoon):
@@ -113,15 +113,15 @@ assert prijs_van(familie[0]) == 5
 
 `familie[0]` is Noor: 41 jaar, met pas, dus 6 min 1 is 5. Ook goed: een test met een eigen dictionary, zoals `prijs_van({"naam": "Sem", "leeftijd": 8, "pas": False}) == 4`.
 
-**b.** Drie stappen: de functie met de test, regel 18, regel 41. Na elke stap alle tests.
+**b.** (T2) Drie stappen: de functie met de test, regel 18, regel 41. Na elke stap alle tests.
 
-**c.** Geen goed idee. Een nieuwe functie maakt het programma beter als hij dubbele code weghaalt (de vraag staat dan op één plek), of als zijn naam iets zegt wat je niet direct aan de code ziet (`is_kind` leest beter dan `leeftijd < 12`). `bedrag = bedrag - 1` staat maar op één plek en is al duidelijk; een functie maakt het programma alleen langer, en de lezer moet springen. Herschrijven is klaar als de volgende wens klein is en een lezer de code snapt, niet als er niets meer te veranderen valt.
+**c.** (I) Geen goed idee. Een nieuwe functie maakt het programma beter als hij dubbele code weghaalt (de vraag staat dan op één plek), of als zijn naam iets zegt wat je niet direct aan de code ziet (`is_kind` leest beter dan `leeftijd < 12`). `bedrag = bedrag - 1` staat maar op één plek en is al duidelijk; een functie maakt het programma alleen langer, en de lezer moet springen. Herschrijven is klaar als de volgende wens klein is en een lezer de code snapt, niet als er niets meer te veranderen valt.
 
 ## Opdracht 5
 
-**a.** Eén regel: `KINDERGRENS = 12` wordt `KINDERGRENS = 13` (of, zonder opdracht 3: `return leeftijd < 13` in `is_kind`).
+**a.** (T1) Eén regel: `KINDERGRENS = 12` wordt `KINDERGRENS = 13` (of, zonder opdracht 3: `return leeftijd < 13` in `is_kind`).
 
-**b.** Drie tests falen en moeten mee veranderen:
+**b.** (T2) Drie tests falen en moeten mee veranderen:
 
 ```python
 assert prijs(12, False) == 4
@@ -131,11 +131,11 @@ assert is_kind(12) == True
 
 Een goed nieuw paar bij de grens: `assert is_kind(13) == False` erbij.
 
-**c.** Nee. Het gedrag verandert: iemand van 12 betaalt nu 4 euro. Dat is een wens, en daarom veranderen er tests. Eerst herschrijven (gedrag gelijk), dan de wens (gedrag anders): twee aparte klussen.
+**c.** (I) Nee. Het gedrag verandert: iemand van 12 betaalt nu 4 euro. Dat is een wens, en daarom veranderen er tests. Eerst herschrijven (gedrag gelijk), dan de wens (gedrag anders): twee aparte klussen.
 
 ## Opdracht 6
 
-Eigen antwoord. Wat leerlingen vaak vinden: een `if` die in twee functies hetzelfde controleert, dezelfde regel met `print` in elke tak van een `if`, of een getal (een maximum, een prijs) dat op meer plekken staat.
+(T2) Eigen antwoord. Wat leerlingen vaak vinden: een `if` die in twee functies hetzelfde controleert, dezelfde regel met `print` in elke tak van een `if`, of een getal (een maximum, een prijs) dat op meer plekken staat.
 
 ## De herschreven versie
 
@@ -245,8 +245,8 @@ def huur_step(dagen):
     return dagen * 5
 ```
 
-1. (b) is herschrijven: de uitkomsten blijven gelijk, en de tests ook. (a) verandert de uitkomst bij 7 dagen of meer: dat is een wens, en een test verandert mee. (doel 1)
-2. (doel 2)
+1. (T2) (b) is herschrijven: de uitkomsten blijven gelijk, en de tests ook. (a) verandert de uitkomst bij 7 dagen of meer: dat is een wens, en een test verandert mee. (doel 1) Veelgemaakte fouten: (a) kiezen omdat het kleiner lijkt, of (b) kiezen zonder te zeggen dat de tests gelijk blijven.
+2. (T2) (doel 2)
 
 ```python
 def huur(dagen, dagprijs):
@@ -258,7 +258,7 @@ def huur_fiets(dagen):
     return huur(dagen, 8)
 ```
 
-3. Vóór de eerste stap, en na elke stap: tests, `huur` maken (met een eigen test), tests, `huur_fiets` aanpassen, tests, `huur_step` aanpassen, tests. (doel 3)
+3. (T1) Vóór de eerste stap, en na elke stap: tests, `huur` maken (met een eigen test), tests, `huur_fiets` aanpassen, tests, `huur_step` aanpassen, tests. (doel 3) Veelgemaakte fout: alleen "aan het eind" de tests uitvoeren.
 
 Nagerekend: voor 1, 6, 7 en 10 dagen geven `huur(dagen, 8)` en `huur(dagen, 5)` hetzelfde als de oude functies. Bijvoorbeeld `huur_fiets(3)` is 24, `huur_fiets(7)` is 51, `huur_step(7)` is 30.
 

@@ -37,7 +37,24 @@ print(bonnen[2]["prijs"])
 VOORKENNIS (0:00 tot 0:04). Ophalen uit D1.17: eerst de kaart (index), dan de sleutel.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Wie 0.8 kiest, begint bij 1 te tellen: de eerste kaart heeft index 0. Wie 2.5 kiest, pakt de eerste kaart.
-Zeg erbij: dit zijn drie kassabonnen. Waar zijn gegevens zoals deze voor? Dat is de vraag van vandaag.
+Wie fout zit, loop ik regel voor regel na en ik noem de waarden hardop: bonnen[2] is de derde kaart (thee), daarvan de sleutel "prijs".
+Tweede vraag mondeling, uit S.1 (een eerdere unit): "Je schreef een toestand van de puzzel op, zoals WK | BG. Wat staat links van de streep en wat rechts?" Links staat wie aan de ene oever staat, rechts wie aan de andere. Naamstokje, minstens drie seconden wachten, een tweede leerling herhaalt het in eigen woorden.
+Zeg erbij: zo'n toestand is een rij gegevens. Dit zijn drie kassabonnen. Waar zijn gegevens zoals deze voor? Dat is de vraag van vandaag.
+-->
+
+---
+
+# Dit is de weg door domein C
+
+- Eerst: waarvoor verwerk je gegevens?
+- Dan: welke gegevens zitten in een situatie?
+- Dan: dezelfde gegevens in een andere vorm
+- Daarna: getallen, media, tabellen en queries
+
+<!--
+OVERZICHT (binnen de vier minuten van het begin, een halve minuut). Unit C1 heeft maar één les, dus dit is het overzicht van domein C.
+Vandaag het doel (C1). Dan welke gegevens in een situatie zitten (C2) en dezelfde gegevens in een andere vorm (C3). Daarna getallen, media en tabellen (C4 en C5).
+Zeg: "Wat je met gegevens wilt, bepaalt de rest. Daarom beginnen we hier."
 -->
 
 ---
@@ -51,7 +68,9 @@ clicks: 4
 <!--
 ONTDEKKEN (0:04 tot 0:11). De acht rijen staan ook op het werkblad, opdracht 1.
 Eerst laat ik de klas lezen. Elk tweetal schrijft bij elke persoon één werkwoord: wat doet die persoon met de rijen? Drie minuten.
+Dit is de voorspelling: de klas schrijft eerst, ik laat daarna pas zien.
 Daarna klik ik per persoon: eerst vraag ik wat ze opschreven, dan onthul ik het antwoord. De gele rijen zijn de rijen die iemand nodig heeft.
+De klas let op: welke gele rijen heeft elke persoon nodig, en wat doet die persoon ermee? Een leerling verklaart: de rijen blijven gelijk, maar wat de persoon wil is anders.
 Ik zeg nog niets over "doelen". Vragen die helpen: "Heeft de beheerder alle rijen nodig? En Noor?" "Wat is anders aan de kassa?"
 Let op de kassa: die doet iets zonder dat een mens kijkt.
 -->
@@ -76,14 +95,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Gegevens en informatie uit elkaar houden
-- Het doel van een verwerking noemen
-- In één situatie meer doelen herkennen
+- Uitleggen wat informatie is, met voorbeeld
+- Noemen welk doel bij een zin hoort
+- Herkennen: twee doelen, elk met een gegeven
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). De doelen staan na de ontdekking, omdat de klas het idee dan zelf gevonden heeft.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria voor het exit-ticket.
 Waarom dit ertoe doet: wie een programma of database ontwerpt, begint met de vraag waarvoor de gegevens zijn.
 Elk doel komt terug in een controlemoment en in het exit-ticket.
 -->
@@ -258,14 +278,16 @@ Goed: c samenvatten, d besturen. Verder als ongeveer 80% het goed heeft. Anders 
 
 # Nu jij: werk alleen verder
 
-- Havo: opdracht 3 en 4
-- Vwo: opdracht 3 en 5
-- Klaar? Opdracht 6
+- Havo: 3 en 4. Vwo: 3 en 5.
+- Alleen; eerste twee minuten zonder hulp
+- Hulp: kaart, buur, docent
+- Klaar? Opdracht 6. De rest is huiswerk
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:32 tot 0:44). Alleen starten als controle 4 goed ging.
+ZELFSTANDIG WERKEN (0:32 tot 0:44). Begin pas als controle 4 goed ging.
+Ik zeg alle zes punten van de instructie: wat, hoe, hoe lang (de timer), hulp, wat er met het werk gebeurt (ik kijk mee) en wat je doet als je klaar bent. De eerste twee minuten werkt iedereen zonder hulp.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Opdracht 3 kost ongeveer 4 minuten, opdracht 4 ongeveer 5 minuten, opdracht 5 ongeveer 7 minuten. Wat niet af is: huiswerk.
 -->
@@ -280,8 +302,9 @@ Opdracht 3 kost ongeveer 4 minuten, opdracht 4 ongeveer 5 minuten, opdracht 5 on
 
 <!--
 EXIT-TICKET (0:44 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Doelen 1, 2 en 3.
+Doel per vraag: vraag 1 is doel 1, vraag 2 is doel 2, vraag 3 is doel 3.
 Antwoord 2: samenvatten. Antwoord 3: bijvoorbeeld bewaren (wie fiets 14 leende) en terugvinden (waar staat fiets 14?).
-Ik sorteer de briefjes na de les op vraag 3. Dat bepaalt hoe ik C2.1 begin.
+Na de les noteer ik per antwoord het percentage. Zit een vraag onder de 80%, dan begin ik de volgende les met één extra voorbeeld bij dat doel.
 -->
 
 ---

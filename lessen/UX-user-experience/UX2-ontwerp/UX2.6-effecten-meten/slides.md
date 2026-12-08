@@ -31,6 +31,7 @@ Uit O2.4. Welke conclusie klopt? Schrijf de letter op.
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit O2.4. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken.
 Goed: B. Boven 5% is het niet aangetoond. Wie A of D kiest, leest 0,18 als "zeker genoeg". Wie C kiest, noemt niet aangetoond "gelijk": dat is de bekende fout uit O2.4.
+Ophaalvraag uit een eerdere unit, mondeling (D1.21): "Wat doet random.shuffle(pot) met de lijst pot?" De lijst zelf verandert; er komt geen nieuwe lijst terug. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie dit niet weet, trace ik een korte lijst van drie getallen op het bord.
 Brug: "In UX1.6 maakten we Fitrun eerlijk. Het eerlijke ontwerp heeft misschien minder abonnees. Hoe weet je wat het ontwerp echt oplevert? Vandaag meten we het."
 -->
 
@@ -44,7 +45,7 @@ Schrijf op je wisbordje één ding dat je zou meten.
 
 <!--
 ONTDEKKEN (0:03 tot 0:05). Fitrun (uit UX1.6, verzonnen). Versie A: stil abonnement na de proefweek. Versie B: de eerlijke melding op dag 6 met opzeggen in één tik. Elke versie krijgt 200 gebruikers.
-Iedereen schrijft één ding dat hij zou tellen en steekt op mijn teken tegelijk omhoog. Ik schrijf drie of vier voorbeelden op het bord: abonnees, tevredenheid, opzeggers, klachten.
+Iedereen schrijft één ding dat hij zou tellen en houdt het bordje op mijn teken tegelijk omhoog. Ik schrijf drie of vier voorbeelden op het bord: abonnees, tevredenheid, opzeggers, klachten.
 Ik zeg nog niet welke maat "de goede" is.
 -->
 
@@ -61,7 +62,7 @@ ONTDEKKEN (0:05 tot 0:11). Bedien deze slide in het venster dat de klas ziet. We
 Klik 1: abonnees na dag 8. Ik vraag: "Welke versie kies je? J voor A, N voor B", iedereen op het bordje, handen tellen. A heeft 124 abonnees, B 82: A wint ruim.
 Klik 2: het cijfer dat gebruikers na 30 dagen gaven (10 per versie): A 2,9, B 3,8. Opnieuw stemmen. Nu wint B.
 Klik 3: abonnees na dag 60: A 54, B 62. Opnieuw stemmen. De klas twijfelt: "Is dat verschil groot genoeg?" Zeg: "Dat weten we sinds O2.4: dat is een kwestie van toevalskans. Straks."
-Ik noteer de stemmen per klik op het bord. Vraag: "Waarom is de winnaar steeds anders?" Antwoord: elke maat laat iets anders zien.
+Waarop de klas let: welke versie bij elke maat wint. Ik noteer de stemmen per klik op het bord. Vraag: "Waarom is de winnaar steeds anders?" Antwoord: elke maat laat iets anders zien.
 -->
 
 ---
@@ -85,14 +86,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Bij een effect een passende maat kiezen
-- De schudtest op cijfers draaien
-- Een besluit nemen met twee maten
+- Kiezen: maat bij een effect
+- Concluderen: toevalskans lezen, aangetoond of niet
+- Besluiten: hoofdmaat en tegenmaat, in drie zinnen
 
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). Ze komen na de ontdekking. Doel 1: een maat kiezen bij denken, doen of voelen en zeggen wat die niet laat zien (controle 1 en exit-ticket). Doel 2: de schudtest uit O2.4 op cijfers draaien en de toevalskans aflezen (controle 2 en 4). Doel 3: met hoofdmaat en tegenmaat een besluit nemen (controle 3).
+DOELEN (0:12 tot 0:13). Ze komen na de ontdekking. Doel 1: een maat kiezen bij denken, doen of voelen en opschrijven wat die niet laat zien (controle 1 en exit-ticket). Doel 2: uit de schudtest op cijfers concluderen, met de toevalskans en de zin aangetoond of niet aangetoond (controle 2 en 4). Doel 3: met hoofdmaat en tegenmaat besluiten, in drie zinnen (controle 3). Elk doel heeft een werkwoord en een criterium (Je laat het zien door …).
 Waarom dit ertoe doet: wie een ontwerp verantwoordt (eindterm P2), moet kunnen zeggen waaraan hij ziet dat het werkt. Een verkeerde maat laat je het verkeerde ontwerp kiezen.
 -->
 
@@ -193,6 +194,7 @@ Klik 2: "Wat doet toeval? Duizend keer: eerst schudden. De lijst verandert zelf,
 Klik 3: "De eerste 10 in de pot zijn nep-A, de rest nep-B. Is nep-B minstens 9 hoger? Dan telt de ronde mee. Het getal 10 is de groepsgrootte. In het bestand schudscores.py staat len(a); dat doet hetzelfde."
 Klik 4: "Hoe vaak is toeval zo groot? Delen door 1000. Ik krijg ongeveer 0,011: in 1,1% van de rondes geeft toeval zo'n verschil."
 Wat nieuw is ten opzichte van O2.4: de pot bevat cijfers, en ik vergelijk sommen.
+Ik loop de code regel voor regel na en zeg de waarden hardop. Haakt een leerling af, dan ga ik terug naar O2.4 slide 9 en doe ik één ronde met een kleine pot op het bord.
 -->
 
 ---
@@ -271,8 +273,8 @@ Cijfer 1 tot 5 voor "ik voel me uitgerust", na een week. Werkblad opdracht 2.
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:27 tot 0:34), doel 2. Werkblad opdracht 2. Dommel is verzonnen.
 Klik 1, ik doe: A is 31, B is 35; verschil 4 punten (gemiddeld 3,1 tegen 3,5). "Is dat veel? Dat weet ik pas na de schudtest."
-Klik 2, wij doen: eerst voorspellen op het bordje: "groter of kleiner dan 5%?" Tweetallen, handen tellen. Dan draai ik schudscores.py met deze getallen op het scherm. Uitvoer ongeveer 0.15 (exact 0,154; 0.13 tot 0.18 is normaal).
-Klik 3, jij doet: schrijf de conclusie in één zin op je wisbordje en steek op. Goed: "Niet aangetoond dat B uitgeruster maakt: toeval geeft zo'n verschil in ongeveer 15% van de rondes." Fout: "B is niet beter" of "A en B zijn gelijk" (O2.4), of "15% kans dat B beter is". Fout: "bewezen".
+Klik 2, wij doen: eerst voorspellen op het bordje: "groter of kleiner dan 5%?" Tweetallen, handen tellen. Dan draai ik schudscores.py met deze getallen op het scherm. De klas let op de uitvoer tegenover 0.05; een leerling verklaart waarom de uitvoer niet precies 0.15 hoeft te zijn. Uitvoer ongeveer 0.15 (exact 0,154; 0.13 tot 0.18 is normaal).
+Klik 3, jij doet: schrijf de conclusie in één zin op je wisbordje en houd het omhoog. Goed: "Niet aangetoond dat B uitgeruster maakt: toeval geeft zo'n verschil in ongeveer 15% van de rondes." Fout: "B is niet beter" of "A en B zijn gelijk" (O2.4), of "15% kans dat B beter is". Fout: "bewezen".
 Controle 4: ongeveer 80% goed? Zo niet, het reservevoorbeeld samen doen: A 3 3 3 4 3 2 3 4 3 3 (31), B 3 3 4 4 3 3 3 3 4 3 (33), toevalskans 0,337, niet aangetoond.
 -->
 
@@ -280,14 +282,16 @@ Controle 4: ongeveer 80% goed? Zo niet, het reservevoorbeeld samen doen: A 3 3 3
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Opdracht 3: Fitrun, a tot en met c
-- Basis: daarna opdracht 4
-- Verdieping: daarna opdracht 5
+- Opdracht 3; basis 4, verdieping 5
+- Alleen; eerste twee minuten zonder hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Opdracht 6. Ik kijk mee
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:46). Computers nodig. Alleen starten als controle 2 en 4 goed gingen. Anders eerst een nieuw voorbeeld klassikaal en inkorten tot 9 minuten.
+ZELFSTANDIG WERKEN (0:34 tot 0:46). Computers nodig. Begin pas als controle 2 en 4 goed gingen. Anders eerst een nieuw voorbeeld klassikaal en inkorten tot 9 minuten.
+Ik zeg de zes punten: wat (opdracht 3 en 4 of 5), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6). Wie onder de balk zat bij controle 2 of 4, werkt eerst met mij aan 3a. Ik vraag tijdens het rondlopen: "Hoe controleer je dat je de versies de goede kant op hebt gezet?"
 Basis: lezen 1 minuut, opstarten 2, 3a 2, 3b 2, 3c 1, opdracht 4 in drie zinnen 4 = 12. Verdieping: lezen 1, opstarten 2, 3a 2, 3b 2, 3c 1, opdracht 5 (redeneren) 4 = 12.
 Het bestand schudscores.py voor cijfers en schudtest.py (O2.4) voor ja/nee-uitkomsten staan klaar. Overtypen kost ongeveer 4 minuten.
 Huiswerk basis: opdracht 5 en 6 (ongeveer 9 minuten). Huiswerk verdieping: opdracht 4 en 6 (ongeveer 8 minuten).
@@ -304,7 +308,7 @@ Huiswerk basis: opdracht 5 en 6 (ongeveer 9 minuten). Huiswerk verdieping: opdra
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Volledige vragen: 1 Welk effect, en welke maat past bij: snappen mensen de prijs op het bestelscherm? (doel 1; antwoord: effect denken; maat: een vraag "wat kost het abonnement per maand?", geteld als goed of fout, en wat zegt de maat niet: of iemand het ook fijn vindt.) 2 De schudtest op de cijfers van twee versies geeft 0.31. Wat concludeer je? (doel 2; antwoord: niet aangetoond dat er een verschil is; toeval geeft zo'n verschil in 31% van de rondes; niet "gelijk".) 3 De hoofdmaat is aangetoond beter bij B, de tegenmaat is aangetoond slechter. Wat besluit je en waarom? (doel 3; antwoord: niet zomaar invoeren; weeg wat de tegenmaat kost; je kiest bewust.) 4 Wat snap je nog niet helemaal?
-Ik sorteer de briefjes na de les op vraag 2 (zit "gelijk" erbij?) en op vraag 3.
+Na de les noteer ik per antwoord het percentage (goed … %, fout … %), vooral op vraag 2 (zit "gelijk" erbij?) en op vraag 3.
 -->
 
 ---

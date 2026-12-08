@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Bij elke maatregel stel je vier vragen. Ze staan ook op het bord.
 
 1. **Dreiging?** Welke aanval uit L4.1, en welke eigenschap raakt het?
@@ -105,11 +107,11 @@ print(beslis({"van": "203.0.113.9", "poort": 443}, regels))
 print(beslis({"van": "10.0.0.6", "poort": 22}, regels))
 ```
 
-**a.** Wat moeten deze twee regels afdrukken? Schrijf `beslis` en controleer.
+**a.** (traceren en schrijven) Wat moeten deze twee regels afdrukken? Schrijf `beslis` en controleer.
 
-**b.** Zet de laatste regel bovenaan in `regels` en draai opnieuw. Wat zie je, en welk les-idee is dat?
+**b.** (uitleggen) Zet de laatste regel bovenaan in `regels` en draai opnieuw. Wat zie je, en welk les-idee is dat?
 
-**c.** Voeg een regel toe die poort 25 voor iedereen toelaat. Waar zet je hem, en waarom?
+**c.** (schrijven) Voeg een regel toe die poort 25 voor iedereen toelaat. Waar zet je hem, en waarom?
 
 ## Opdracht 6: waarom helpt een certificaat? (vwo)
 

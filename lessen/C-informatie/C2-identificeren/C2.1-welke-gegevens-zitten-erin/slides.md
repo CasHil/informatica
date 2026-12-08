@@ -34,6 +34,21 @@ Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken.
 Goed: B. Wie A kiest, denkt aan het opslaan van het bericht; de zin gaat over het zoeken van één bericht. Wie D kiest, verwart zoeken met tellen.
 Zeg erbij: vorige les kregen jullie de gegevens kant en klaar in een tabel. Vandaag niet.
 Dan: "Een app heeft gegevens nodig om dit te doen. Waar komen die vandaan? Uit de situatie. Vandaag zoeken we ze."
+Tweede vraag mondeling, uit D1.17 (een eerdere unit): "Je hebt een lijst bonnen met dictionaries. Hoe pak je de prijs van de tweede bon?" Goed: bonnen[1]["prijs"], want de tweede kaart heeft index 1. Naamstokje, minstens drie seconden wachten, een tweede leerling herhaalt het in eigen woorden. Zeg erbij: elke kaart van vandaag lijkt op zo'n dictionary.
+-->
+
+---
+
+# Vandaag: van een verhaal naar kaarten
+
+- Stap 1: zoek de dingen in het verhaal
+- Stap 2: zet elk gegeven op een kaart
+- Stap 3: kies wat het doel nodig heeft
+- Straks (C3): dezelfde kaarten, andere vorm
+
+<!--
+OVERZICHT (binnen de vier minuten van het begin, een halve minuut). Unit C2 heeft één les, dus dit zijn de drie stappen van vandaag en hoe ze aansluiten.
+Zeg: "Eerst zoeken we de dingen, dan zetten we elk gegeven op de kaart van zijn ding, en dan kiezen we wat het doel nodig heeft. Dezelfde kaarten komen in C3 in een andere vorm terug."
 -->
 
 ---
@@ -49,6 +64,7 @@ ONTDEKKEN (0:04 tot 0:09). Werkblad opdracht 1 heeft dezelfde tekst.
 Stap A (2 minuten, alleen): onderstreep elk gegeven in de tekst. Hoeveel vind je?
 Stap B (3 minuten, tweetallen): vergelijk. Zet bij elk gegeven: bij wie of wat hoort het? Schrijf het op.
 Ik loop rond en kijk naar 8:15 en 16:40. Bij wie hoort dat? Noor? De fiets? Laat leerlingen hardop twijfelen en zeg niet wat goed is.
+Dit is de voorspelling voor de volgende slide: de tweetallen schrijven hun antwoord op voordat ik klik.
 -->
 
 ---
@@ -68,6 +84,7 @@ clicks: 3
 
 <!--
 ONTDEKKEN (0:09 tot 0:11). Eerst vraag ik wat de tweetallen hebben. Daarna klik ik.
+De klas let op: bij welke kaart komen 8:15 en 16:40 terecht, en klopt dat met mijn antwoord? Een leerling verklaart: 8:15 hoort bij het lenen, niet bij Noor of de fiets.
 Klik 1: Noor en de fiets krijgen een kaart. Drie gegevens passen. Twee blijven stippellijn: 8:15 en 16:40.
 Vraag voor klik 2: "Bij wie hoort 8:15? Bij Noor? Bij de fiets?" Het hoort bij geen van beide. Het hoort bij het lenen zelf.
 Klik 2: er komt een derde kaart: de uitlening. Die heeft zelf gegevens, en wijst naar Noor en naar fiets 14.
@@ -95,14 +112,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Dingen in een situatie aanwijzen
-- Bij elk ding de gegevens zetten
-- Kiezen welke gegevens je nodig hebt
+- Aanwijzen: de dingen in een situatie
+- Toewijzen: elk gegeven aan zijn ding
+- Kiezen: welke gegevens het doel nodig heeft
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). De doelen komen na de ontdekking: de leerlingen hebben net zelf drie dingen gevonden.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria voor het exit-ticket.
 Waarom dit ertoe doet: voordat je een programma of database bouwt, moet je weten wat er bijgehouden moet worden. Wie dingen mist, mist later gegevens.
 In de context van een echte situatie (school, bibliotheek, sportclub) werk je met wat daar echt gebeurt, niet met wat handig is voor jouw programma.
 Elk doel komt terug in een controle en in het exit-ticket.
@@ -258,15 +276,17 @@ Minder dan 80% goed: eerst opdracht 2c samen, daarna pas zelfstandig.
 
 # Nu jij: werk alleen verder
 
-- Havo: opdracht 3 en 4
-- Vwo: opdracht 3 en 5
-- Klaar? Opdracht 6
+- Havo: 3 en 4. Vwo: 3 en 5.
+- Alleen; eerste twee minuten zonder hulp
+- Hulp: kaart, buur, docent
+- Klaar? Opdracht 6. De rest is huiswerk
 
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:46). Alleen starten als controle 4 goed ging.
-Begroting: opdracht 3 ongeveer 5 minuten, opdracht 4 ongeveer 6 minuten, opdracht 5 ongeveer 8 minuten.
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 4 goed ging.
+Ik zeg alle zes punten van de instructie: wat, hoe, hoe lang (de timer), hulp, wat er met het werk gebeurt (ik kijk mee) en wat je doet als je klaar bent. De eerste twee minuten werkt iedereen zonder hulp.
+Tijdsindeling: opdracht 3 ongeveer 5 minuten, opdracht 4 ongeveer 6 minuten, opdracht 5 ongeveer 8 minuten.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat niet af is: huiswerk.
 -->
 
@@ -281,7 +301,8 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat niet af 
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Doelen 1, 2 en 3.
 Antwoorden: 1 de uitlening, met bijvoorbeeld de uitleendatum. 2 boek. 3 de datum waarop het boek terugkwam (de inleverdatum staat al in de tekst).
-Ik sorteer de briefjes na de les op vraag 1. Bij veel foute antwoorden begin ik C3.1 met één extra situatie.
+Doel per vraag: vraag 1 is doel 1, vraag 2 is doel 2, vraag 3 is doel 3.
+Na de les noteer ik per antwoord het percentage. Zit een vraag onder de 80%, dan begin ik de volgende les met één extra situatie bij dat doel.
 -->
 
 ---

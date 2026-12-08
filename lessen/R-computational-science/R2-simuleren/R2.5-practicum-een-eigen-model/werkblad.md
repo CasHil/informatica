@@ -3,6 +3,8 @@
 Naam: ............................................  Klas: ..............
 Partner: .........................................  Mijn model (A tot F): ........
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Bewaar dit werkblad tot en met R2.6. Je werkt in een tweetal: een typer en een meelezer, wissel regelmatig. Het model en de controle maken jullie samen; de vraag, de proeven, de conclusie en het verslag maak je alleen (R2.6).
 
 ## Opdracht in het kort

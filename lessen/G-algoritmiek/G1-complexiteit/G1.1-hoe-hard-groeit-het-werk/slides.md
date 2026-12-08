@@ -32,6 +32,22 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit B1.7: kwadratisch betekent n keer zo gro
 Goed: C. Drie keer zo breed en drie keer zo hoog is negen keer zoveel (de driehoek van B1.7).
 A: de leerling denkt lineair. B: de leerling telt 3 + 3 of rekent zes keer. D: een nul te veel.
 Vwo-leerlingen kennen ook O(n²) uit B1.10: "Wat zegt O(n²) hier?" Hoogstens ongeveer c keer n² stappen. Meer niet; vandaag komt de notatie niet terug.
+Tweede vraag, mondeling, uit B1.3: "Binair zoeken heeft bij 1000 elementen hoogstens 10 vergelijkingen. Hoeveel bij 2000?" Elf: één halvering erbij. Ik wacht minstens drie seconden, kies een leerling met een naamstokje en laat een tweede leerling het in eigen woorden herhalen. Wie 20 zegt, denkt dat een dubbele lijst dubbel werk geeft: dat lineaire denken zet ik straks tegenover exponentieel.
+-->
+
+---
+
+# Zes lessen, één vraag: wanneer is werk te veel?
+
+- Les 1: hoe hard het werk groeit
+- Les 2: algoritmen vergelijken op groei
+- Les 3 en 4: problemen zonder snel algoritme
+- Les 5 en 6: goed genoeg, en P en NP (vwo)
+
+<!--
+OVERZICHT (0:02 tot 0:03). Eerste les van het thema, dus eerst de lijn van het geheel.
+Ik zeg: "In dit thema leer je zien welk werk een computer niet meer aankan, ook niet de snelste. Eén vraag loopt erdoorheen: groeit het werk rustig of ontploft het?"
+Vandaag is dat de groei zelf. Ik kondig niets aan dat niet in de lessen van dit thema staat.
 -->
 
 ---
@@ -61,6 +77,7 @@ ONTDEKKEN (0:06 tot 0:10). Eén klik is één speler erbij, van n = 2 tot n = 7.
 Handdrukken: 1, 3, 6, 10, 15, 21. Er komt steeds één meer bij dan de vorige keer. Teams: 4, 8, 16, 32, 64, 128. Steeds twee keer zoveel.
 Vraag aan de klas: "Waarom verdubbelt het aantal teams?" Antwoord: elk bestaand team kan de nieuwe speler wel of niet bevatten.
 Zeg het patroon in hun woorden na, maar nog zonder de woorden kwadratisch of exponentieel.
+Ik zeg waarop de klas let: wat er met het getal gebeurt bij één speler erbij. Een leerling verklaart waarom het aantal teams verdubbelt.
 -->
 
 ---
@@ -83,7 +100,8 @@ clicks: 4
 <!--
 ONTDEKKEN (0:10 tot 0:12). Voor elke klik schrijft iedereen een getal op het wisbordje. Ik kijk niet na, ik laat ze gokken en klik dan.
 Verwacht: bij n = 10 zitten bijna alle gokken dicht bij 45 en 1024 of er ver onder. Bij n = 30 gokken de meesten teams te laag. Een klas heeft ongeveer 30 leerlingen: 435 handdrukken doe je in een pauze, een miljard teams niet.
-Vraag: "Stel dat een computer één team per seconde bekijkt. Hoe lang duurt het voor n = 30?" Meer dan 34 jaar. Houd de vraag open; slide 13 beantwoordt hem.
+Ik zeg waarop de klas let: hoe ver de eigen gok van het getal zit. Een leerling zegt waarom teams zoveel sneller groeien dan handdrukken.
+Vraag: "Stel dat een computer één team per seconde bekijkt. Hoe lang duurt het voor n = 30?" Meer dan 34 jaar. Houd de vraag open; slide 14 beantwoordt hem.
 -->
 
 ---
@@ -105,14 +123,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uit een tabel zien hoe het werk groeit
-- Uitleggen wat complexiteit en exponentieel zijn
-- Bepalen of een algoritme haalbaar is
+- Afleiden: de soort groei uit een tabel
+- Uitleggen: wat exponentieel is, in eigen woorden
+- Bepalen: met rekenwerk of het haalbaar is
 
 </Stagger>
 
 <!--
-DOELEN (0:13). Waarom dit ertoe doet: voor elk programma dat met veel gegevens werkt, bepaalt de groei of het over een seconde klaar is of nooit. De komende lessen gaan over problemen waar dat echt misgaat.
+DOELEN (0:13). Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug. Waarom dit ertoe doet: voor elk programma dat met veel gegevens werkt, bepaalt de groei of het over een seconde klaar is of nooit. De komende lessen gaan over problemen waar dat echt misgaat.
 Controle: doel 1 bij controle 2 en 4, doel 2 bij controle 1 en het exit-ticket, doel 3 bij controle 3 en het exit-ticket.
 -->
 
@@ -174,7 +192,7 @@ clicks: 1
 CONTROLE 1 (0:17 tot 0:18). Doel 2. Wisbordjes, tegelijk omhoog.
 Goed: B. Alleen bij 2ⁿ staat n in de macht.
 A: n³ heeft een macht, maar n staat onderaan: polynomiaal. C: kwadratisch, ook polynomiaal. D: een grote factor maakt het niet exponentieel, het blijft lineair.
-Minder dan 80% goed: slide 9 terug, en bij elke optie vragen: "Waar staat n?"
+Minder dan 80% goed: slide 10 terug, en bij elke optie vragen: "Waar staat n?"
 -->
 
 ---
@@ -191,6 +209,7 @@ Klik 0: "Vier geheime algoritmen. Ik weet alleen hoeveel stappen ze doen bij n =
 Klik 1: "20 en dan 40. Ik deel elk nieuw getal door het oude. A: 100 gedeeld door 50 is 2, en 200 gedeeld door 100 ook 2. B: 4 en 4. C: 8 en 8. D: 1024, en dan 1 048 576. Dat is niet steeds dezelfde factor, hij wordt zelf steeds groter. Mijn regel: kijk of de factor gelijk blijft."
 Klik 2: "Proefje 2: n maar één erbij, 11. A: 55 gedeeld door 50 is 1,1. B: 1,21. C: 1,331. Een beetje meer. D: 2048 gedeeld door 1024 is precies 2. Eén erbij en het werk verdubbelt, bij elke n."
 Klik 3: "A, B en C: bij verdubbelen blijft de factor gelijk en één erbij valt mee. Polynomiaal. D: bij elke n erbij verdubbelt het werk. Exponentieel."
+Ik zeg waarop de klas let: blijft de factor gelijk? Een leerling verklaart waarom rij D niet polynomiaal is.
 Eerlijk zeggen: vier getallen bewijzen niets, ze laten een patroon zien dat bij de formule hoort. De formule bewijst het (vwo-opdracht 4).
 -->
 
@@ -209,7 +228,7 @@ CONTROLE 2 (0:24 tot 0:25). Doel 1. Wisbordjes.
 Goed: C. Elke n erbij is twee keer zoveel: proefje 2 met constante factor 2.
 A: de leerling ziet "twee keer zoveel" en denkt aan verdubbelen van n, niet aan één erbij. Vraag: "Wat is hier verdubbeld, n of de stappen?"
 B en D: de leerling raadt een polynomiale naam. Laat 800 × 2 × 2 × 2 doorrekenen tot n = 20.
-Minder dan 80% goed: slide 11 klik 2 terug en de twee proefjes naast elkaar zetten.
+Minder dan 80% goed: slide 12 klik 2 terug en de twee proefjes naast elkaar zetten.
 -->
 
 ---
@@ -224,8 +243,8 @@ Haalbaar: klaar binnen een dag.
 
 <!--
 UITLEG stap 3 (0:25 tot 0:30). Eén nieuw idee: haalbaar is klaar binnen een dag. Zeg het woord haalbaar hardop bij de gele lijn. De computer doet 1 miljard stappen per seconde. De as is logaritmisch: elk streepje is tien keer zoveel tijd. De gele lijn is één dag.
-Voor elke klik: "Haalt een balk de gele lijn? Welke?" Wijs aan. n = 10 tot 30: alles ver links. n = 40: 2ⁿ is 18 minuten. n = 50: 13 dagen, voorbij de dag. n = 60: 36 jaar. n = 80: 38 miljoen jaar. n = 100: ongeveer 2900 keer de leeftijd van het heelal.
-Terug naar slide 5: n = 30 spelers, een team per seconde: 34 jaar. Met een miljard teams per seconde duurt n = 30 maar ruim een seconde; n = 60 zou al 36 jaar duren.
+Voor elke klik: "Haalt een balk de gele lijn? Welke?" Wijs aan. Een leerling verklaart waarom de balk bij elke n erbij twee keer zo lang wordt. n = 10 tot 30: alles ver links. n = 40: 2ⁿ is 18 minuten. n = 50: 13 dagen, voorbij de dag. n = 60: 36 jaar. n = 80: 38 miljoen jaar. n = 100: ongeveer 2900 keer de leeftijd van het heelal.
+Terug naar slide 6: n = 30 spelers, een team per seconde: 34 jaar. Met een miljard teams per seconde duurt n = 30 maar ruim een seconde; n = 60 zou al 36 jaar duren.
 Zeg: n² en n³ blijven bij n = 100 hooguit een milliseconde. Een snellere computer verandert hier weinig aan: elk ding dat 1000 keer sneller is, geeft bij 2ⁿ maar 10 erbij (vwo kent dit uit B1.10; havo: zie opdracht 3 van het werkblad).
 -->
 
@@ -265,7 +284,7 @@ Exponentieel: één n erbij is twee keer zoveel, en verdubbelen is × 1024.
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:31 tot 0:36). Werkblad opdracht 1. 1a doe ik voor (ik doe): "Ik deel 140 door 70 en 280 door 140: beide 2. Eén erbij: 77 gedeeld door 70 is 1,1. Dus polynomiaal, zelfs lineair." 1b in tweetallen (wij doen). 1c alleen (jij doet).
 Na 1c, op het wisbordje, voor ik klik: "Polynomiaal of exponentieel? En met welke factor groeit het van n = 10 naar n = 11?" Goed: exponentieel, × 2 (5 · 2ⁿ).
-Fout: polynomiaal, na delen van 5 242 880 door 10 240 en dan niet doorzien dat de factor zelf groeit: terug naar slide 11, rij D. Fout: × 1,1: de leerling kijkt naar het verschil, niet naar de factor.
+Fout: polynomiaal, na delen van 5 242 880 door 10 240 en dan niet doorzien dat de factor zelf groeit: terug naar slide 12, rij D. Fout: × 1,1: de leerling kijkt naar het verschil, niet naar de factor.
 Minder dan 80% goed: opdracht 1c nog een keer samen, en het zelfstandig werken wordt korter (alleen opdracht 2).
 -->
 
@@ -273,15 +292,22 @@ Minder dan 80% goed: opdracht 1c nog een keer samen, en het zelfstandig werken w
 
 # Nu jij: werk alleen verder
 
-- Havo: opdracht 2, dan 3a en 3b
-- Vwo: opdracht 2, dan 4a en 4b
-- Snel klaar? Havo 3c, vwo 4c
+- Havo: opdracht 2, 3a, 3b
+- Vwo: opdracht 2, 4a, 4b
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Havo 3c, vwo 4c. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 3 en 4 goed gingen. Alles gaat op papier, rekenmachine mag. Een dag is 86 400 seconden, een jaar ongeveer 31 miljoen.
-Ik loop eerst langs de leerlingen die bij controle 3 of 4 twijfelden. Huiswerk: opdracht 6 (Python, 15 minuten), voor vwo ook 4c en 5.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 3 en 4 goed gingen. Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (havo 3c, vwo 4c). Alles gaat op papier, rekenmachine mag. Een dag is 86 400 seconden, een jaar ongeveer 31 miljoen.
+Ik loop eerst langs de leerlingen die bij controle 3 of 4 twijfelden; wie onder de balk zat, werkt eerst met mij aan opdracht 2a. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?". Huiswerk: opdracht 6 (Python, 15 minuten), voor vwo ook 4c en 5.
 -->
 
 ---

@@ -21,14 +21,22 @@ Klaarleggen: micro:bits met USB-kabels (of de simulatie met sim_microbit.py en s
 clicks: 1
 ---
 
-# Sensor: 767 van 1023. Hoeveel procent is dat?
+# Wat print dit programma?
 
-<Keuze :opties="['25%', '50%', '75%', '100%']" :goed="2" />
+```python
+sensor = 767
+procent = round(sensor * 100 / 1023)
+print(procent)
+```
+
+<Keuze :opties="['25', '50', '75', '100']" :goed="2" />
 
 <!--
-VOORKENNIS (0:00 tot 0:04). Ophalen uit M1.2: omrekenen van de ruwe waarde naar procent.
+VOORKENNIS (0:00 tot 0:04). Ophalen uit M1.2: omrekenen van de ruwe waarde naar procent. Dit is een traceervraag.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna klikken.
 Goed: C. 767 * 100 / 1023 = 74,98, afgerond 75. Wie B kiest, neemt het midden van de schaal.
+Wie dit niet kan nalopen, rekent straks de dimmer ook niet goed om: bij het voordoen doe ik dan eerst één rekenstap extra op het bord.
+Vraag mondeling, uit D1.8: "Welke getallen geeft range(3)?" (0, 1 en 2). Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Dat heb ik bij opdracht 2b nodig.
 Vervolgvraag mondeling: "En andersom: de sensor is een lamp, ik wil 75 procent. Welk getal zou dat zijn?" Laat de klas gokken. Dat is de les van vandaag, de andere kant op.
 -->
 
@@ -55,6 +63,7 @@ Verzamel twee of drie ideeën op het bord: een tweede lamp, een gloeilamp met we
 <!--
 ONTDEKKEN (0:06 tot 0:11). Bedien deze slide in het venster dat de klas ziet. Eerst voorspellen: "Wat zie je als het lampje de helft van de tijd aan is, heel snel?"
 Zet de knop op Vertraagd en de schuif op 50: de klas ziet knipperen en het signaal erboven (hoog is aan). Zet op Echt snel: de lamp lijkt half zo fel. Verander de schuif naar 25 en 75: het blijft kloppen.
+De klas let op het signaal erboven en op de lamp. Een leerling verklaart wat het oog doet.
 Vraag: "Wat doet je oog hier?" (het neemt het gemiddelde.) "Wat verandert er als de lamp een deel van de tijd langer aan is?"
 Noem het signaal nog niet bij zijn naam.
 -->
@@ -78,15 +87,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een actuator aan en uit zetten
-- Een percentage omzetten in een getal voor de pin
-- Een sensor een actuator laten sturen
+- Bepalen: volgorde aan, wacht, uit
+- Omzetten: percentage naar waarde voor de pin
+- Omrekenen: licht naar pinwaarde
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). Ik noem ze na de ontdekking.
 Waarom dit ertoe doet: een computer kent alleen getallen. Om iets in de wereld te laten gebeuren, zet je een getal om in licht, geluid of beweging. Dat is de andere helft van de keten van M1.1.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Doel 1 wordt gecontroleerd bij controle 1, doel 2 bij controle 2 en in het exit-ticket, doel 3 bij controle 3 en 4. Alle drie zitten ook in het exit-ticket.
 -->
 
@@ -188,7 +198,7 @@ const programma = (inv) => ({ pin1: Math.round((255 - inv.licht) * 1023 / 255) }
 
 <!--
 UITLEG stap 3, deel 1 (0:22 tot 0:25). Bedien deze slide in het venster dat de klas ziet. Eén nieuw idee: van sensor naar actuator met een omrekening ertussen.
-Eerst voorspellen: "Het wordt donker. Wat moet de lamp doen?" (feller). Schuif het licht omlaag en omhoog; laat de klas zeggen wat de balk doet.
+Eerst voorspellen: "Het wordt donker. Wat moet de lamp doen?" (feller). De klas let op de balk bij licht 0 en bij licht 255. Schuif het licht omlaag en omhoog; laat de klas zeggen wat de balk doet en een leerling verklaren waarom het omgekeerd gaat.
 Vraag: "Bij licht 255 is de balk leeg, bij licht 0 vol. Welke formule hoort daarbij?" Laat ze zoeken voor de volgende slide.
 Dit is een dimmer die de lamp feller maakt in het donker: de keten van M1.1 met een omrekening ertussen.
 -->
@@ -216,6 +226,7 @@ const stappen = [
 
 <!--
 VOORDOEN, hardop denken (0:25 tot 0:29). Eén klik per stap.
+Ik loop de code regel voor regel na en noem de waarden hardop. Haakt iemand af, dan ga ik een klik terug.
 Klik 1: "De sensor geeft 51 van maximaal 255. Dat is vrij donker."
 Klik 2: "De lamp moet feller worden als het donkerder wordt. Dus ik draai het om: 255 min 51 is 204. Dat is hoe donker het is."
 Klik 3: "Nu van de schaal van de sensor naar de schaal van de pin: keer 1023, gedeeld door 255. 204 keer 1023 gedeeld door 255 is 818,4. Afronden: 818."
@@ -278,17 +289,25 @@ Alleen verder als ongeveer 80% het goed heeft.
 
 # Nu jij: werkblad verder
 
-- Opdracht 1: wat schrijft jouw programma?
-- Opdracht 2: aan, wacht, uit
-- Opdracht 3 en 4: percentage en dimmer
-- Thuis: havo opdracht 5, vwo opdracht 6
+- Iedereen: opdracht 1 tot en met 4
+- Thuis: havo 5, vwo 6
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 5 of 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 4 goed ging.
 Budget: opdracht 1 (waarde berekenen, op papier) 2 minuten; opdracht 2 (aan, wacht, uit; programmeren) 3 minuten; opdracht 3 (percentages naar waarden, rekenen) 2 minuten; opdracht 4 (de dimmer als functie, Python) 3 minuten; opdracht 5 en 6 zijn huiswerk of extra.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Ik zeg de zes punten: wat (opdracht 1 tot en met 4, thuis 5 of 6), hoe (alleen; 2 en 4c met je buur; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is doe je thuis) en klaar (opdracht 5 of 6).
+Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 1.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 -->
 
 ---
@@ -302,7 +321,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 (doel 1) pin1 gaat uit (of: zet de spanning uit). 2 (doel 2) 256 (25 * 1023 / 100 = 255,75, dus 256), en een kwart van de tijd aan. 3 (doel 3) donker = 155, 155 * 1023 / 255 = 621,8, dus 622.
-Ik sorteer de briefjes na de les op vraag 3: dat bepaalt of M1.4 begint met één omrekenvoorbeeld.
+Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 3, dan begint M1.4 met één omrekenvoorbeeld. Is het bij vraag 2 minder dan 80%, dan begint M1.4 met één opgave: 50% van 1023 is welk getal?
 -->
 
 ---

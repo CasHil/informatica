@@ -4,11 +4,11 @@ Het voorbeeld is verzonnen: Noor, Daan en Yara maakten de voorraadhulp voor Dewi
 
 ## De map (slide 4)
 
-Welk bestand start het programma? C (`voorraad_nieuw2_def.py`). De tests zijn E (`test.py`). Dat kun je niet raden: alleen de maker weet het. Wie een andere letter schreef, deed een gokje; dat is de les. Opgeruimd: `README.md`, `voorraadhulp.py`, `test_voorraadhulp.py`, met in de README de regel `python voorraadhulp.py`.
+(T1) Welk bestand start het programma? C (`voorraad_nieuw2_def.py`). De tests zijn E (`test.py`). Dat kun je niet raden: alleen de maker weet het. Wie een andere letter schreef, deed een gokje; dat is de les. Opgeruimd: `README.md`, `voorraadhulp.py`, `test_voorraadhulp.py`, met in de README de regel `python voorraadhulp.py`.
 
 ## Het opruimen (slide 9)
 
-De code en de tests zijn uitgevoerd in Python 3.11. De tests: `bestel() == ["melk"]`, daarna `verkoop("cola", 26)` met als uitvoer `Bijna op: cola`, daarna `bestel() == ["melk", "cola"]`. De tests moeten in deze volgorde, omdat de verkoop de voorraad verandert (cola gaat van 30 naar 4).
+(T2) De code en de tests zijn uitgevoerd in Python 3.11. De tests: `bestel() == ["melk"]`, daarna `verkoop("cola", 26)` met als uitvoer `Bijna op: cola`, daarna `bestel() == ["melk", "cola"]`. De tests moeten in deze volgorde, omdat de verkoop de voorraad verandert (cola gaat van 30 naar 4).
 
 | Stand | Wat veranderde | Test 1 | Test 2 | Test 3 |
 | --- | --- | --- | --- | --- |
@@ -24,11 +24,13 @@ Waarom de tests niet mee veranderen in stand 4: ze roepen alleen `verkoop` en `b
 
 ## Controle-antwoorden
 
-- Controle 1: D (opschrijven als idee voor later). A is "even": elke functie kost testen en uitleg. B belooft in de README iets wat niet bestaat. C belooft iets aan Dewi dat je misschien niet haalt.
-- Controle 2: A (laatste stap terugdraaien). Voor de stap was alles groen, dus de fout zit in die stap.
-- Controle 3: C (typ in de map: python voorraadhulp.py). De lezer kan het doen.
+- Controle 1 (T1): D (opschrijven als idee voor later). A is "even": elke functie kost testen en uitleg. B belooft in de README iets wat niet bestaat. C belooft iets aan Dewi dat je misschien niet haalt.
+- Controle 2 (T1): A (laatste stap terugdraaien). Voor de stap was alles groen, dus de fout zit in die stap.
+- Controle 3 (T1): C (typ in de map: python voorraadhulp.py). De lezer kan het doen.
 
 ## De README van de voorraadhulp (slide 12)
+
+Voorbeeld bij deel C (T2: een README schrijven voor een nieuw product).
 
 ```markdown
 # Voorraadhulp
@@ -55,7 +57,7 @@ Draai de tests met: python test_voorraadhulp.py
 Wijzig je iets? Eerst alle tests, daarna pas vastleggen.
 ```
 
-## Schatting tegen werkelijk (deel A, voorbeeld met verzonnen getallen)
+## Schatting tegen werkelijk (deel A, T1, voorbeeld met verzonnen getallen)
 
 | Taak | Schatting | Keer 1,5 | Werkelijk | Klopte keer 1,5? |
 | --- | --- | --- | --- | --- |
@@ -68,7 +70,7 @@ Samen: schatting 34, keer 1,5 is 51, werkelijk 45. Zonder de factor was de plann
 
 Controle bij het nakijken: werkelijk is aangekruist in het logboek van P.8 (deel C), niet uit het hoofd.
 
-## Mijlpaal P.9a: de bevroren lijst
+## Mijlpaal P.9a: de bevroren lijst (deel A, T2)
 
 Af als alle drie kloppen:
 
@@ -78,7 +80,7 @@ Af als alle drie kloppen:
 
 Steekproef op mijlpaal 8: de eisenlijst en de functiekaarten kloppen met wat is gebouwd; een gelaten opmerking staat bij "nu niet" met een reden.
 
-## Mijlpaal P.9b: het product af
+## Mijlpaal P.9b: het product af (deel B en C, T2)
 
 1. Alle tests staan op groen; ik laat er één draaien die ik aanwijs.
 2. De map bevat één programma, één bestand met tests, de README en eventueel `oud`.
@@ -87,10 +89,10 @@ Steekproef op mijlpaal 8: de eisenlijst en de functiekaarten kloppen met wat is 
 
 ## Exit-ticket
 
-1. **Wel: fouten herstellen (zeker de blokkerende), opruimen, de README. Niet: nieuwe functies.** Een idee gaat op de lijst voor later. Fout: "nog even een kleine functie".
-2. **De laatste stap terugdraaien.** Voor de stap was alles groen, dus de fout zit in de stap, en bij opruimen mag het gedrag niet veranderen: de test heeft gelijk. Fout: de test aanpassen of weghalen.
-3. **Wat is het en voor wie; hoe start je het; hoe doe je de hoofdtaak; wat kan het niet.** Fout: "wat de code doet".
-4. Namen en een moment: de echte gebruiker, of een klasgenoot uit een andere groep die de doelgroep het best benadert. Een groep zonder testers: aanspreken (zie het lesplan van P.10).
+1. (R, doel 1) **Wel: fouten herstellen (zeker de blokkerende), opruimen, de README. Niet: nieuwe functies.** Een idee gaat op de lijst voor later. Fout: "nog even een kleine functie".
+2. (T1, doel 2) **De laatste stap terugdraaien.** Voor de stap was alles groen, dus de fout zit in de stap, en bij opruimen mag het gedrag niet veranderen: de test heeft gelijk. Fout: de test aanpassen of weghalen.
+3. (R, doel 3) **Wat is het en voor wie; hoe start je het; hoe doe je de hoofdtaak; wat kan het niet.** Fout: "wat de code doet".
+4. (geen label: regelt de testers) Namen en een moment: de echte gebruiker, of een klasgenoot uit een andere groep die de doelgroep het best benadert. Fout: "iemand uit mijn klas" zonder naam of moment. Een groep zonder testers: aanspreken (zie het lesplan van P.10).
 
 ## Veelgemaakte fouten
 

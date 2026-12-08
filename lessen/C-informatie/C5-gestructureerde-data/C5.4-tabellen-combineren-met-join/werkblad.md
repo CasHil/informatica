@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 We gebruiken de schooldatabase (`schooldb.sql`) uit C5.1 tot en met C5.3. De drie tabellen staan onderaan dit werkblad, bij "Tabellen".
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Schrijf een cijfer met een komma op papier (6,5). In SQL typ je een punt (6.5).
 
 ## Opdracht 1: zoek de partners (samen, 5 minuten)
@@ -17,17 +19,17 @@ Dit zijn de onvoldoendes (cijfers onder 5,5), uit de tabel `cijfers`:
 | 17 | 7 | 2 | 4,0 | | |
 | 24 | 7 | 3 | 5,0 | | |
 
-**a.** Vul de laatste twee kolommen in. Gebruik de tabellen `leerlingen` en `vakken` onderaan.
+**a.** (traceren) Vul de laatste twee kolommen in. Gebruik de tabellen `leerlingen` en `vakken` onderaan.
 
-**b.** Ravi staat twee keer in je antwoord. Waarom is dat goed?
+**b.** (uitleggen) Ravi staat twee keer in je antwoord. Waarom is dat goed?
 
-**c.** Schrijf in één zin op hoe je de voornaam van het eerste cijfer vond.
+**c.** (uitleggen) Schrijf in één zin op hoe je de voornaam van het eerste cijfer vond.
 
 ## Opdracht 2: samen een query schrijven (begeleid)
 
 Eén vraag per onderdeel. Het patroon is steeds hetzelfde: `FROM` met de tabel waar je start, dan per extra tabel een `JOIN ... ON`.
 
-**a.** (ik doe) Welke cijfers heeft Noor? Toon de naam van het vak en het cijfer.
+**a.** (ik doe, schrijven) Welke cijfers heeft Noor? Toon de naam van het vak en het cijfer.
 
 ```sql
 SELECT vakken.naam, cijfers.cijfer
@@ -37,7 +39,7 @@ JOIN vakken ON ........................................
 WHERE ........................................;
 ```
 
-**b.** (wij doen) Welke leerlingen hebben een cijfer voor Informatica? Toon de voornaam en het cijfer, met het hoogste cijfer bovenaan.
+**b.** (wij doen, schrijven) Welke leerlingen hebben een cijfer voor Informatica? Toon de voornaam en het cijfer, met het hoogste cijfer bovenaan.
 
 ```sql
 SELECT ........................................
@@ -48,13 +50,13 @@ WHERE ........................................
 ORDER BY ........................................;
 ```
 
-**c.** (jij doet) Welke docent, welk vak en welk cijfer hoort bij Ravi? Schrijf de hele query zelf op.
+**c.** (jij doet, schrijven) Welke docent, welk vak en welk cijfer hoort bij Ravi? Schrijf de hele query zelf op.
 
 Hoeveel rijen verwacht je? ........
 
 ## Opdracht 3: lezen, voorspellen, fouten opsporen (ongeveer 2 minuten per onderdeel)
 
-**a.** Schrijf op wat deze query geeft. De volgorde van de rijen mag anders zijn. Gebruik de tabel `cijfers` onderaan.
+**a.** (traceren) Schrijf op wat deze query geeft. De volgorde van de rijen mag anders zijn. Gebruik de tabel `cijfers` onderaan.
 
 ```sql
 SELECT leerlingen.voornaam, vakken.naam
@@ -64,7 +66,7 @@ JOIN vakken ON cijfers.vak_id = vakken.vak_id
 WHERE cijfers.cijfer >= 9;
 ```
 
-**b.** Iemand vergeet de ON-regel:
+**b.** (traceren en uitleggen) Iemand vergeet de ON-regel:
 
 ```sql
 SELECT leerlingen.voornaam, cijfers.cijfer
@@ -77,15 +79,15 @@ Zonder ON weet de database niet welke rijen bij elkaar horen. Hij combineert dan
 
 Hoeveel rijen: ........ Welke regel moet erbij?
 
-**c.** Je typt `SELECT leerling_id, cijfers.cijfer FROM cijfers JOIN leerlingen ON cijfers.leerling_id = leerlingen.leerling_id` en krijgt de melding `ambiguous column name: leerling_id`. Wat betekent dat, en hoe los je het op?
+**c.** (uitleggen) Je typt `SELECT leerling_id, cijfers.cijfer FROM cijfers JOIN leerlingen ON cijfers.leerling_id = leerlingen.leerling_id` en krijgt de melding `ambiguous column name: leerling_id`. Wat betekent dat, en hoe los je het op?
 
 ## Opdracht 4: zelf schrijven (havo, ongeveer 7 minuten)
 
-**a.** Per vak: de naam van het vak en het aantal cijfers. Welk vak komt niet voor in je resultaat?
+**a.** (schrijven) Per vak: de naam van het vak en het aantal cijfers. Welk vak komt niet voor in je resultaat?
 
-**b.** Welke leerlingen uit Utrecht hebben een cijfer van 8 of hoger? Toon voornaam, vaknaam en cijfer.
+**b.** (schrijven) Welke leerlingen uit Utrecht hebben een cijfer van 8 of hoger? Toon voornaam, vaknaam en cijfer.
 
-**c.** (extra) Hoeveel onvoldoendes (onder 5,5) heeft elke docent gegeven? De docent met de meeste bovenaan.
+**c.** (schrijven, extra) Hoeveel onvoldoendes (onder 5,5) heeft elke docent gegeven? De docent met de meeste bovenaan.
 
 ## Opdracht 5: LEFT JOIN (vwo, ongeveer 7 minuten)
 
@@ -99,11 +101,11 @@ LEFT JOIN cijfers
 GROUP BY leerlingen.voornaam;
 ```
 
-**a.** Per vak: de naam van het vak en het aantal cijfers, ook voor een vak zonder cijfers. Schrijf de query met `LEFT JOIN` en `COUNT(cijfers.cijfer_id)`.
+**a.** (schrijven) Per vak: de naam van het vak en het aantal cijfers, ook voor een vak zonder cijfers. Schrijf de query met `LEFT JOIN` en `COUNT(cijfers.cijfer_id)`.
 
-**b.** Wat geeft `COUNT(*)` bij Biologie als je het in 5a gebruikt in plaats van `COUNT(cijfers.cijfer_id)`? Leg uit waarom.
+**b.** (uitleggen) Wat geeft `COUNT(*)` bij Biologie als je het in 5a gebruikt in plaats van `COUNT(cijfers.cijfer_id)`? Leg uit waarom.
 
-**c.** (extra) Welke leerlingen hebben nog geen cijfer voor Wiskunde? Tip: zet de voorwaarde voor het vak in de ON-regel met `AND`, en zoek de rijen waar `cijfers.cijfer_id IS NULL`.
+**c.** (schrijven, extra) Welke leerlingen hebben nog geen cijfer voor Wiskunde? Tip: zet de voorwaarde voor het vak in de ON-regel met `AND`, en zoek de rijen waar `cijfers.cijfer_id IS NULL`.
 
 ## Opdracht 6: controleer op de computer (huiswerk, ongeveer 15 minuten)
 

@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 In dit blok gebruiken we drie woorden: **fysieke laag**, **logische laag** en **toepassingslaag**.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: een stapel maken (samen met je buurman of buurvrouw)
 
 Je krijgt van je docent twaalf kaartjes (ze staan ook in de bijlage). Leg ze in een stapel. Onderaan ligt wat niets anders nodig heeft. Bovenaan ligt wat alles eronder nodig heeft. Je mag rijen maken.

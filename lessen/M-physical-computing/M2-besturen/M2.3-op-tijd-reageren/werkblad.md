@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Een paar woorden die je nodig hebt:
 
 - **reactietijd**: de tijd van de gebeurtenis tot het effect in de wereld;
@@ -42,7 +44,7 @@ Bij d telt de rekentijd mee: de ronde is de sleep plus 300 ms.
 
 Je hebt `sim_microbit.py`, `scenarios.py` en `slagboom_les.py` in dezelfde map nodig. Open `slagboom_les.py` (bijvoorbeeld in Thonny) en voer het uit. De nagebootste micro:bit draait 40 seconden. Je ziet regels als `pin1: digitaal 1` (de boom gaat open of dicht) en daarna een samenvatting. De deadline is **3500 ms**: een auto mag niet langer wachten.
 
-**a.** Verander het getal bij `RONDE` en voer elke keer uit. Vul de tabel in. De langste wachttijd staat in de samenvatting.
+**a.** (traceren) Verander het getal bij `RONDE` en voer elke keer uit. Vul de tabel in. De langste wachttijd staat in de samenvatting.
 
 | RONDE (sleep) | langste wachttijd | binnen 3500 ms? | je voorspelling vooraf klopt? |
 | --- | --- | --- | --- |
@@ -53,9 +55,9 @@ Je hebt `sim_microbit.py`, `scenarios.py` en `slagboom_les.py` in dezelfde map n
 
 Voorspel eerst, met het slechtste geval, voor je uitvoert.
 
-**b.** De sleep is 1500. Je rekende op hoogstens 3500 ms. De simulatie geeft iets lager. Waarom is de uitkomst lager dan je som?
+**b.** (uitleggen) De sleep is 1500. Je rekende op hoogstens 3500 ms. De simulatie geeft iets lager. Waarom is de uitkomst lager dan je som?
 
-**c.** Een klasgenoot zegt: "Ik zet RONDE op 10, dan is het altijd goed." Heeft ze gelijk voor de slagboom? Wat kan er op een echte micro:bit misgaan? (Denk aan wat de processor verder moet doen.)
+**c.** (uitleggen) Een klasgenoot zegt: "Ik zet RONDE op 10, dan is het altijd goed." Heeft ze gelijk voor de slagboom? Wat kan er op een echte micro:bit misgaan? (Denk aan wat de processor verder moet doen.)
 
 Geen computer? Dan draait je docent de simulatie op het scherm en schrijf je de uitkomsten op.
 
@@ -76,21 +78,21 @@ while True:
         ........ = running_time()
 ```
 
-**a.** Hoe vaak kijkt de lus in 10 seconden naar de sensor? ........
+**a.** (traceren) Hoe vaak kijkt de lus in 10 seconden naar de sensor? ........
 
-**b.** Vul de twee lege plekken in, zodat er elke 2000 ms "tik" verschijnt.
+**b.** (schrijven) Vul de twee lege plekken in, zodat er elke 2000 ms "tik" verschijnt.
 
-**c.** Wat is de slechtste reactietijd van deze lus voor de slagboom van de les (de boom opent in 2000 ms)? Haalt hij 3500 ms?
+**c.** (uitleggen) Wat is de slechtste reactietijd van deze lus voor de slagboom van de les (de boom opent in 2000 ms)? Haalt hij 3500 ms?
 
-**d.** (huiswerk, computer) Vervang in `slagboom_les.py` alles na de `try`-regels door dit programma (zonder de regel `RONDE`). Draai het en tel hoe vaak "tik" in de uitvoer staat.
+**d.** (traceren, huiswerk, computer) Vervang in `slagboom_les.py` alles na de `try`-regels door dit programma (zonder de regel `RONDE`). Draai het en tel hoe vaak "tik" in de uitvoer staat.
 
 ## Opdracht 5: redeneren (vwo)
 
 **a.** Schrijf een formule voor de grootste sleep met deadline D, actuatortijd A en rekentijd R per ronde. Vul in voor D = 3500, A = 2000 en R = 300.
 
-**b.** In opdracht 4 staat `laatste = running_time()`. Een leerling schrijft liever `laatste = laatste + 2000`. Wat gebeurt er met de meldingen als een ronde een keer 700 ms duurt (een lange berekening)? Wanneer is welke aanpak beter?
+**b.** (uitleggen) In opdracht 4 staat `laatste = running_time()`. Een leerling schrijft liever `laatste = laatste + 2000`. Wat gebeurt er met de meldingen als een ronde een keer 700 ms duurt (een lange berekening)? Wanneer is welke aanpak beter?
 
-**c.** Een knop wordt maar 300 ms ingedrukt. Je lus kijkt elke 1000 ms met `button_a.is_pressed()`. Hoe groot is de kans dat je de druk ziet? En met `button_a.was_pressed()`? (Dat laatste onthoudt of de knop sinds de vorige keer is ingedrukt. Opdracht 6 laat het zien.)
+**c.** (uitleggen) Een knop wordt maar 300 ms ingedrukt. Je lus kijkt elke 1000 ms met `button_a.is_pressed()`. Hoe groot is de kans dat je de druk ziet? En met `button_a.was_pressed()`? (Dat laatste onthoudt of de knop sinds de vorige keer is ingedrukt. Opdracht 6 laat het zien.)
 
 **d.** Een besturing mag nooit te laat zijn. Waarom is "de lus zo snel mogelijk laten draaien" toch niet altijd de beste oplossing? Noem één reden.
 
@@ -109,6 +111,6 @@ for ronde in range(3):
 print("het programma zag de knop", gezien, "keer")
 ```
 
-1. Voorspel de uitkomst. Draai het.
-2. Vervang `is_pressed` door `was_pressed`. Wat verandert er, en waarom?
-3. Wanneer gebruik je welke van de twee in een besturing?
+1. (traceren) Voorspel de uitkomst. Draai het.
+2. (uitleggen) Vervang `is_pressed` door `was_pressed`. Wat verandert er, en waarom?
+3. (uitleggen) Wanneer gebruik je welke van de twee in een besturing?

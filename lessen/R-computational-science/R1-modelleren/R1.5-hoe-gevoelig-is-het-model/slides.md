@@ -36,6 +36,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.8 (for met range) en R1.2 en R1.3: n 
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna klikken.
 Goed: C. 10, dan 15, dan 22,5, dan 33,75. Wie A kiest, telt maar één dag. Wie B kiest, telt twee dagen. Wie D kiest, telt 0,5 keer 10 drie keer erbij op (er staat n erin).
 Vervolgvraag: "Wat is de groei per dag hier?" 0,5, dus 50% van wat er al is.
+Tweede vraag mondeling, uit C4.3, aan een leerling die ik met een naamstokje kies: "Is 0.1 + 0.2 == 0.3 in Python waar?" (nee, kommagetallen zijn benaderingen). Een tweede leerling herhaalt het antwoord. Ik heb dat straks nodig bij het afronden van de percentages.
 -->
 
 ---
@@ -72,6 +73,7 @@ clicks: 4
 ONTDEKKEN (0:06 tot 0:11). Eén klik per instelling. Voor elke klik: "Hoeveel procent denken jullie dat het antwoord verandert?" Laat een paar leerlingen een getal noemen.
 Klik 1: start +10% geeft maar +4,3%. Klik 2: groei +10% geeft +18,2%. Klik 3: maximum +10% geeft +5,1%. Klik 4: de volgorde.
 Vragen die helpen: "Waarom is het antwoord bij start niet 10% hoger?" (de vijver remt af bij het maximum) "Wat valt je op bij de groei?" (de uitkomst verandert méér dan 10%).
+Waarop de klas let: welke balk het hoogst is. Een leerling verklaart waarom start maar 4,3% geeft.
 Ik zeg de naam nog niet. Vergelijk met de stemming van net: wie had B?
 -->
 
@@ -95,14 +97,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- De gevoeligheid van een instelling uitrekenen
-- Instellingen op volgorde van invloed zetten
-- Een uitkomst als bereik opschrijven
+- Uitrekenen: gevoeligheid in procenten
+- Aanwijzen: gevoeligste instelling op een moment
+- Opschrijven: de uitkomst als bereik
 
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). Waarom: een model rekent met getallen die je meet of schat. Wie weet welk getal er toe doet, weet waar nauwkeurig meten zich loont, en hoe zeker de uitkomst echt is.
+DOELEN (0:11 tot 0:12). Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug. Waarom: een model rekent met getallen die je meet of schat. Wie weet welk getal er toe doet, weet waar nauwkeurig meten zich loont, en hoe zeker de uitkomst echt is.
 Elk doel komt terug: doel 1 bij controle 1, doel 2 bij controle 2 en 3, doel 3 bij controle 4 en in het exit-ticket.
 -->
 
@@ -128,7 +130,7 @@ const stappen = [
 <CodeSpoor :code="code" :stappen="stappen" />
 
 <!--
-UITLEG stap 1 en VOORDOEN, hardop denken (0:12 tot 0:17). Eén nieuw idee: de recept van één meting. Eén klik per stap, de zinnen staan in het lesplan.
+UITLEG stap 1 en VOORDOEN, hardop denken (0:12 tot 0:17). Eén nieuw idee: de recept van één meting. Eén klik per stap, de zinnen staan in het lesplan. Ik loop de code regel voor regel na en zeg de waarden hardop. Haakt iemand af, dan laat ik de balk van slide 4 terugkomen en ga ik een klik terug.
 Zeg bij klik 2: "Ik verander maar één getal. Als ik er twee verander, weet ik niet meer wat welk effect deed."
 Zeg bij klik 3: "Ik deel door de basis, niet door de nieuwe uitkomst. Het gaat om hoeveel het verandert ten opzichte van waar ik begon."
 Na klik 4: laat zien dat dit dezelfde 18,2 is als net in de grafiek.
@@ -235,8 +237,8 @@ clicks: 3
 
 <!--
 UITLEG stap 4 (0:24 tot 0:27). Eén nieuw idee: onzekerheid wordt een bereik. De groei is tussen 0,45 en 0,55 gemeten, beste schatting 0,5.
-Voor klik 1: "Wat verwacht je als groei 0,45 is?" Lager. Klik 1: 525. Klik 2: 775 bij 0,55. Klik 3: de band: tussen 525 en 775 algen.
-Zeg: "Zeg dus niet: 656. Zeg: tussen 525 en 775. Eén getal doet alsof je meer weet dan je weet." Kleine fouten in een instelling geven een brede band als het model gevoelig is.
+Voor klik 1: "Wat verwacht je als groei 0,45 is?" Lager. Klik 1: 525. Klik 2: 775 bij 0,55. Klik 3: het bereik: tussen 525 en 775 algen. Waarop de klas let: hoe breed het bereik is. Een leerling verklaart waarom een enkel getal te veel belooft.
+Zeg: "Zeg dus niet: 656. Zeg: tussen 525 en 775. Eén getal doet alsof je meer weet dan je weet." Kleine fouten in een instelling geven een breed bereik als het model gevoelig is.
 Wat ik weglaat: statistiek (kansverdelingen, standaardafwijking). Hier alleen de twee uiterste waarden.
 -->
 
@@ -280,13 +282,22 @@ Minder dan 80% goed: opdracht 1c samen doen en het zelfstandig werken inkorten.
 
 - Basis: opdracht 2 en 3
 - Verdieping: opdracht 2, 4 en 5
-- Opstarten van de computer duurt 2 minuten
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Opdracht 2 in een tweetal. Klaar? Opdracht 6.
+
+</div>
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:46). Alleen starten als controle 4 en 5 goed gingen. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
-Opdracht 6 (chaos) is huiswerk. Klaar? Opdracht 6 mag ook in de les beginnen.
+ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 4 en 5 goed gingen.
+Ik zeg de zes punten: wat (de route), hoe (opdracht 2 in het tweetal dat ik heb samengesteld, bestuurder en navigator wisselen na drie minuten; de rest alleen; de eerste twee minuten zonder hulp), hoe lang (de timer, het opstarten van de computer telt mee), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Wie bij controle 4 of 5 onder de balk bleef, werkt eerst met mij aan opdracht 1c. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Opdracht 6 (chaos) is huiswerk, maar mag ook in de les beginnen.
 -->
 
 ---
@@ -300,7 +311,7 @@ Opdracht 6 (chaos) is huiswerk. Klaar? Opdracht 6 mag ook in de les beginnen.
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1) 12% (6 gedeeld door 50). Doel 1. 2) maximum. Doel 2. 3) Draai het model met 0,4 en met 0,6 en schrijf de uitkomst als "tussen ... en ...". Doel 3.
-Ik sorteer de briefjes na de les op vraag 3.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 3, dan laat ik aan het begin van de volgende les een model twee keer draaien en schrijft de klas de uitkomst als bereik op.
 -->
 
 ---

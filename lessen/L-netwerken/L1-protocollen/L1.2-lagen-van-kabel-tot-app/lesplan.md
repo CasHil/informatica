@@ -20,13 +20,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. de vier lagen van buiten naar binnen noemen (verbinding, internet, transport, toepassing), en bij elke laag het protocol (wifi of kabel, IP, TCP, HTTP) en wat de kop van die laag bevat;
-2. bij de reis van een pakketje door routers zeggen welke koppen een router leest en welke kop bij elke sprong vervangen wordt;
-3. uitleggen waarom de lagen los van elkaar te vervangen zijn, met het voorbeeld van wifi tegenover een kabel.
+1. de vier lagen van buiten naar binnen **noemen** (verbinding, internet, transport, toepassing), en bij elke laag het protocol (wifi of kabel, IP, TCP, HTTP) en wat de kop van die laag bevat (onthouden). Je laat het zien door de vier lagen in volgorde op te schrijven, met bij elke laag een protocol;
+2. bij de reis van een pakketje door routers **aanwijzen** welke koppen een router leest en welke kop bij elke sprong vervangen wordt (toepassen). Je laat het zien door bij een nieuwe reis per sprong de nieuwe kop te noemen;
+3. **uitleggen** waarom de lagen los van elkaar te vervangen zijn, met het voorbeeld van wifi tegenover een kabel (begrijpen). Je laat het zien door in één zin te zeggen waarom een app niets van wifi hoeft te weten.
 
 Waarom dit ertoe doet: wie de lagen kent, ziet waarom een router je pagina nooit leest, waarom je app niet verandert als je van wifi naar een kabel gaat, en waar je moet zoeken als er iets misgaat.
 
-De doelen komen op slide 7, na het ontdekken. Dat is een bewuste keuze: de leerlingen bedenken eerst zelf welke regel van een pakketje een router nodig heeft, daarna geef ik de regels een naam en zeg ik wat ze ermee gaan kunnen.
+De doelen komen op slide 7, na het ontdekken. Dat is een bewuste keuze: de leerlingen bedenken eerst zelf welke regel van een pakketje een router nodig heeft, daarna geef ik de regels een naam en zeg ik wat ze ermee gaan kunnen. De slide toont per doel het werkwoord en het criterium. Elk doel is op hetzelfde niveau gecontroleerd: doel 1 bij controle 1 en 3 en in vraag 1 van het exit-ticket, doel 2 bij controle 2 en in vraag 2, doel 3 bij controle 4 en in vraag 3.
 
 ## Lesverloop in één oogopslag
 
@@ -43,7 +43,9 @@ De doelen komen op slide 7, na het ontdekken. Dat is een bewuste keuze: de leerl
 | 0:34 | Zelfstandig werken | 16 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:46 | Afsluiting | 17, 18 | Exit-ticket, vooruitblik | Vult briefje in |
 
-Tijdsom: 4 (voorkennis) + 8 (ontdekken) + 1 (naam) + 1 (doelen) + 4 (stap 1 en controle 1) + 8 (stap 2, voordoen en controle 2) + 5 (stap 3 en controle 3) + 3 (stap 4 en controle 4) + 12 (zelfstandig) + 4 (afsluiting) = 50 minuten.
+Totale tijd: 4 (voorkennis) + 8 (ontdekken) + 1 (naam) + 1 (doelen) + 4 (stap 1 en controle 1) + 8 (stap 2, voordoen en controle 2) + 5 (stap 3 en controle 3) + 3 (stap 4 en controle 4) + 12 (zelfstandig) + 4 (afsluiting) = 50 minuten.
+
+Het langste stuk uitleg achter elkaar is de reis op slide 10: 6 minuten, met een voorspelling van de klas bij elke klik.
 
 **Loopt de les uit?** Eerst vervalt stap 3, de poort (slide 12 en 13): ik zeg in één zin dat de kop transport poorten heeft die het programma kiezen en zet opdracht 3 als huiswerk. Daarna kort ik het zelfstandig werken in tot 9 minuten: havo doet dan opdracht 1 en 2, vwo opdracht 1 en een deel van 4; de rest is huiswerk. Sla het ontdekken (slide 3 tot en met 5) en het exit-ticket nooit over.
 
@@ -56,6 +58,7 @@ Tijdsom: 4 (voorkennis) + 8 (ontdekken) + 1 (naam) + 1 (doelen) + 4 (stap 1 en c
 - Wie C kiest (transport), verwart Aan en Van met het stuknummer. Transport knipt in stukken en telt ze.
 - Wie D kiest (toepassing), ziet het adres als deel van het bericht.
 - Bij minder dan 80% goed neem ik één minuut: toepassing maakt het bericht, transport knipt en telt, internet zet Aan en Van erop, verbinding brengt het naar de volgende buur (E1.6).
+- Tweede vraag, mondeling, uit D1.17: bij `p = {"naam": "Sam", "adres": {"straat": "Kerkweg"}}`: "Wat geeft `p["adres"]["straat"]`?" Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Goed: `Kerkweg`. Wie `{"straat": "Kerkweg"}` zegt, stopt na de eerste sleutel. Dat gebruik ik straks: een pakketje is ook een doos in een doos.
 - L1.1 beloofde een opfrisser voor leerlingen die op het exit-ticket van L1.1 alleen "een afspraak" schreven (zonder formaat en volgorde): één zin, "een protocol is formaat plus volgorde", en de kop van een laag is het formaat van het pakketje voor die laag.
 - Na de klik: "Elke laag doet één klus. Vandaag kijken we wat elke laag op het pakketje zet, en wie dat leest."
 
@@ -78,6 +81,10 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 3. **Slide 5 (3 minuten).** Drie rijen, elk met één klik: router leest regel 1 en 2, na de router is regel 1 anders, regel 3 en 4 lezen alleen de computers aan het eind. Ik vraag: "Waarom is regel 1 telkens anders en regel 2 niet?" (een router kent alleen de buren).
 4. **Slide 6 (1 minuut).** "Elke regel hoort bij één laag en heet de kop van die laag. In E1.6 noemden we dit de buitenkant." Dan op het bord: verbinding, internet, transport, toepassing.
 
+**Verbinding:** op slide 10 koppel ik elke sprong terug aan de regels van het ontdekken (slide 5): de gele rijen zijn de regels die een router leest, en de kop verbinding is regel 1 die steeds anders is (van weergave naar weergave).
+
+**Demo's.** Bij de reis (slide 10), de poorten (slide 12) en het wisselen (slide 14) voorspelt de klas eerst. Ik zeg waarop ze let: op de gele rijen, op welk programma oplicht, op welke rij geel wordt. Daarna verklaart een leerling het verschil: waarom het adres niet verandert, waarom de browser ook een poort heeft, waarom de browser niets merkt van een kabel.
+
 Wat ik zeg als iemand vraagt wat "poort" is: "Dat komt zo."
 
 ## Voordoen (hardop denken)
@@ -98,7 +105,7 @@ Ik zeg erbij: "Wat bij Sam is ingepakt, wordt aan de overkant van buiten naar bi
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -118,20 +125,29 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 16, 12 minuten.** Alleen starten als controle 2 tot en met 4 goed gingen. Anders eerst opdracht 1a samen doen en het zelfstandig werken inkorten tot 9 minuten. De tabel met de vier lagen staat op het werkblad, zodat niemand terug hoeft te bladeren. Het werkblad kan op papier; alleen opdracht 5 vraagt een computer met Python.
+**Slide 16, 12 minuten.** Begin pas als controle 2 tot en met 4 goed gingen. Gingen ze niet goed, doe dan eerst opdracht 1a samen en kort het zelfstandig werken in tot 9 minuten. De instructie telt mee in de minuten en staat ook op de slide:
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 1 | Wie leest wat? Een nieuw pakketje van Yara | in de les | in de les | 3 |
-| 2 | Een reis met drie routers: de koppen per sprong | in de les | overslaan | 4 |
-| 3 | Poorten: welk programma krijgt welk stuk | in de les | in de les | 3 |
-| 4 | Redeneren: waarom wisselt de kop verbinding, een nieuwe verbinding, een app die wifi herkent | huiswerk | in de les | 5 in de les |
-| 5 | Python: inpakken en uitpakken | huiswerk (a en b) | huiswerk (a, b en c) | 15 |
-| 6 | Het model met zeven lagen | extra | huiswerk | 5 |
+- Wat: havo opdracht 1, 2 en 3; vwo opdracht 1, 3 en 4. Vond je controle 2 of 3 lastig, begin dan met 1a.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: twaalf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat huiswerk heet, doe je thuis.
+- Klaar: opdracht 5 (computer).
+
+De tabel met de vier lagen staat op het werkblad, zodat niemand terug hoeft te bladeren. Het werkblad kan op papier; alleen opdracht 5 vraagt een computer met Python.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 1 | vastzetting | Wie leest wat? Een nieuw pakketje van Yara | in de les | in de les | 3 |
+| 2 | vastzetting | Een reis met drie routers: de koppen per sprong | in de les | overslaan | 4 |
+| 3 | vastzetting | Poorten: welk programma krijgt welk stuk | in de les | in de les | 3 |
+| 4 | verdieping | Redeneren: waarom wisselt de kop verbinding, een nieuwe verbinding, een app die wifi herkent | huiswerk | in de les | 5 in de les |
+| 5 | synthese | Python: inpakken en uitpakken | huiswerk (a en b) | huiswerk (a, b en c) | 15 |
+| 6 | verdieping | Het model met zeven lagen | extra | huiswerk | 5 |
 
 Bij elkaar in de les: havo 3 + 4 + 3 = 10 minuten, vwo 3 + 3 + 5 = 11 minuten; er blijft één of twee minuten om te beginnen. Het opstarten van een computer is in dit schema niet nodig. Huiswerk: havo ongeveer 15 minuten (opdracht 5a, b en een deel van 4), vwo ongeveer 20 minuten (opdracht 5 en 6).
 
-Ik loop eerst langs de leerlingen die bij controle 2 of 3 twijfelden.
+Ik loop eerst langs de leerlingen die bij controle 2 of 3 twijfelden. Wie onder de balk bleef, werkt de eerste minuten met mij aan opdracht 1 en gaat daarna zelfstandig verder. Ik geef opmerkingen over de aanpak, geen cijfer: bij opdracht 1 en 2 vraag ik "Wat is je volgende stap?", bij 3 en 4 "Hoe controleer je dat?".
 
 ## Afsluiting (exit-ticket)
 
@@ -142,7 +158,7 @@ Ik loop eerst langs de leerlingen die bij controle 2 of 3 twijfelden.
 3. Waarom hoeft een app niets te weten van wifi of kabel? (doel 3; antwoord: elke laag gebruikt alleen zijn eigen kop, de lagen eronder regelen het)
 4. Wat snap je nog niet?
 
-Na de les sorteer ik de briefjes op vraag 2. Wie zegt dat de kop internet nieuw is, krijgt aan het begin van L1.3 een korte herhaling van de reis (slide 10).
+Na de les noteer ik per vraag het percentage. Vraag 1: goed … %, volgorde fout … %. Vraag 2: kop verbinding … %, kop internet … %, anders … %. Vraag 3: goed … %, "de app kent de verbinding" … %. Heeft minder dan 80% vraag 2 goed, dan begin ik L1.3 met een korte herhaling van de reis (slide 10 van deze les).
 
 Slide 18 is de vooruitblik: de reis liep goed, maar wat als een pakketje zoekraakt?
 
@@ -155,20 +171,26 @@ Slide 18 is de vooruitblik: de reis liep goed, maar wat als een pakketje zoekraa
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een router leest het hele pakketje, ook de pagina | Alle vier aangekruist bij de ontdekvraag | Slide 10: de router leest twee gele rijen |
-| Het adres van de ontvanger verandert onderweg | Opdracht 2b: de kop internet wordt "vervangen" | Slide 10: de kop internet is dezelfde bij elke router |
-| Poort is een stopcontact of USB-poort | Zegt "poort van de kabel" bij controle 3 | Slide 12: poort is een nummer in de kop transport, dat een programma kiest |
-| Het adres kiest het programma | Antwoord B bij controle 3 | Slide 12: één adres, veel poorten |
-| Een app moet weten of je wifi of een kabel gebruikt | Antwoord B bij controle 4 | Slide 14: alleen de laag verbinding verandert |
-| Alle lagen zijn aparte apparaten | Zegt "de router is de laag internet" | Een laag is een taak met een kop; de laptop doet alle vier, de router twee |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Kop | kop | De regels die één laag voor het pakketje maakt en leest | De kop verbinding: van router-thuis naar router-aanbieder | Het bericht zelf |
+| Laag | laag | Een taak met een eigen protocol en kop | Transport knipt en telt de stukken | Een apart apparaat |
+| Poort | poort | Een nummer in de kop transport dat een programma kiest | Poort 80 is het webprogramma | Een USB-poort of een stopcontact |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een router leest het hele pakketje, ook de pagina | Alle vier aangekruist bij de ontdekvraag | Eerst zelf laten bedenken welke regels een router nodig heeft (slide 3) | Slide 10: de router leest twee gele rijen | Hypothese |
+| Het adres van de ontvanger verandert onderweg | Opdracht 2b: de kop internet wordt "vervangen" | Bij elke klik van slide 10 vragen wat er verandert | Slide 10: de kop internet is dezelfde bij elke router | Hypothese |
+| Poort is een stopcontact of USB-poort | Zegt "poort van de kabel" bij controle 3 | Direct zeggen dat het een nummer in de kop is | Slide 12: poort is een nummer in de kop transport, dat een programma kiest | Hypothese |
+| Het adres kiest het programma | Antwoord B bij controle 3 | Slide 12 laten voorspellen welk programma poort 80 krijgt | Slide 12: één adres, veel poorten | Hypothese |
+| Een app moet weten of je wifi of een kabel gebruikt | Antwoord B bij controle 4 | Eerst laten voorspellen wat er verandert (slide 14) | Slide 14: alleen de laag verbinding verandert | Hypothese |
+| Alle lagen zijn aparte apparaten | Zegt "de router is de laag internet" | Zeggen dat de laptop alle vier de lagen doet | Een laag is een taak met een kop; de laptop doet alle vier, de router twee | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- L1.2` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling (het bovenste deel is "Ontdekken"), en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Wisbordjes en stiften, briefjes voor het exit-ticket. De animaties van slide 10, 12 en 14 dienen doel 2, doel 1 en doel 3.
 - Computers met Python voor opdracht 5 (mag ook als huiswerk). De code gebruikt alleen dictionaries, functies, `for` en `range`; geen foutmeldingen op de slides, dus geen verschil tussen Python-versies.
 - De IP-adressen komen uit de reeksen 192.0.2.0/24 en 198.51.100.0/24 die voor voorbeelden gereserveerd zijn (RFC 5737, IETF, 2010). nakijken: nummer en jaar van de RFC.
 - Poort 80 (web), 25 (mail) en 53 (naamdienst) zijn de vaste poorten van HTTP, SMTP en DNS (register van IANA). nakijken: bij twijfel in het register zoeken op iana.org. De poort 50312 is een voorbeeld van de nummers die een besturingssysteem zelf kiest.

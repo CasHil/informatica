@@ -34,6 +34,7 @@ Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is C: het moet voor elke invoer werken, ook voor een rij zonder 7. Dan zijn de kaarten op en staat er niet wat je doet: er komt geen uitvoer.
 Wie A kiest, test alleen het gewone geval. "En als er geen 7 ligt?" Het randgeval uit D2.3.
 Wie B kiest, vindt omdraaien vaag, maar het is precies genoeg. Wie D kiest, ziet dat het plan alleen de 7 zoekt. Dat is geen fout: een plan voor elk doel maken we straks.
+Mondeling, uit D1.14, een traceervraag: for i in range(3): print(i). "Wat staat er op het scherm?" 0, 1, 2. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Wie 1, 2, 3 zegt, weet nog niet dat range(3) bij 0 begint.
 Mondeling: "Hoe maak je het af?" Zijn de kaarten op, dan zeg je: hij zit er niet in. Dat zinnetje komt straks terug.
 -->
 
@@ -70,14 +71,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Lineair zoeken uitvoeren, ook als het mislukt
-- Vergelijkingen tellen: beste en ergste geval
-- Voorspellen hoe het werk groeit
+- Uitvoeren: geef plek of -1
+- Tellen: noem het aantal vergelijkingen
+- Voorspellen: ergste geval bij langere lijst
 
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). De doelen komen bewust na het kaartspel.
+DOELEN (0:12 tot 0:13). De doelen komen bewust na het kaartspel. Per doel een werkwoord en hoe je het laat zien: ik kom er bij de controle en het exit-ticket op terug.
 Waarom: zoeken is wat een computer het vaakst doet. Lineair zoeken werkt altijd, ook als de lijst door elkaar staat. Door vergelijkingen te tellen meet je voor het eerst hoeveel werk een algoritme doet. Dat getal heb je volgende les nodig.
 -->
 
@@ -94,7 +95,7 @@ UITLEG stap 1 en VOORDOEN, hardop denken (0:13 tot 0:18).
 Eerst één keer: "De nummers onder de vakjes zijn de plekken. Plek en index betekenen hetzelfde: in D1 zeiden we index, hier zeggen we meestal plek."
 Bij elke klik dezelfde drie vragen: "Welke plek is aan de beurt?" "Wat staat daar?" "Is het mijn doel?" Elke keer dat je kijkt, is dat één vergelijking.
 Klik 2: "Ik ga niet springen. De rij staat door elkaar en 8 zegt niets over de rest."
-Vanaf klik 3 zegt de klas mee. Klik 7: gevonden op plek 6, zeven vergelijkingen: de plek plus één.
+Vanaf klik 3 zegt de klas mee en roept het antwoord voor ik klik. Waarop de klas let: de wijzer en de teller. Klik 7: gevonden op plek 6, zeven vergelijkingen: de plek plus één.
 Na klik 7: "En als ik 45 had gezocht?" Alle tien, en dan pas weet ik dat hij er niet in zit.
 -->
 
@@ -173,6 +174,7 @@ const stappenN = [
 <!--
 UITLEG stap 2, vervolg (0:22 tot 0:25). Eerst voorspellen, hardop: "Wat print dit?"
 Bij klik 2: lijst is de parameter. Het beeld toont hem als eigen rij; het is dezelfde rij, met de naam die de functie eraan geeft.
+Waarop de klas let: wanneer regel 5 aan de beurt komt. Na klik 10 verklaart een leerling waarom regel 5 pas na de lus komt. Ik loop de code regel voor regel na en noem de waarden hardop.
 Dan klikken. Klik 9 en 10 zijn waar het om gaat: pas als de lus helemaal klaar is, komt regel 5.
 "Regel 5 staat tegen de rand van de for, niet in de if. Stond hij in de lus, wat dan?" Dan zou de functie al na plek 0 -1 teruggeven.
 Loopt de les uit: snel doorklikken, alleen klik 9 tot en met 11 vertellen.
@@ -258,7 +260,8 @@ clicks: 4
 
 <!--
 UITLEG stap 4 (0:34 tot 0:36). Per regel eerst voorspellen, dan klikken.
-Na de laatste: "Wat valt je op?" Het ergste geval groeit even hard als de lijst. Twee keer zo lang, twee keer zoveel.
+Waarop de klas let: het aantal vergelijkingen ten opzichte van de lengte van de lijst.
+Na de laatste: "Wat valt je op?" Een leerling zegt het in eigen woorden. Het ergste geval groeit even hard als de lijst. Twee keer zo lang, twee keer zoveel.
 "Dat heet lineair. Daar komt de naam ook vandaan."
 -->
 
@@ -284,12 +287,21 @@ Minder dan 80% goed: terug naar de vorige slide. "Hoeveel keer zo lang? Dus hoev
 
 - Havo: opdracht 2, dan 3a en 3b
 - Vwo: opdracht 2d, 3a, 3b en 4
-- Klaar? Opdracht 6
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Alleen. Klaar? Opdracht 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Alleen starten als controle 3 en 4 goed gingen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 6).
+Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 1b.
 Alles op papier. Opdracht 3c is huiswerk op de computer, voor vwo ook opdracht 5.
 Ik loop eerst langs wie twijfelde. Veelgemaakte fouten: de plek tellen in plaats van de vergelijkingen, en bij opdracht 4 de return in de lus laten staan. "Wanneer stopt de functie?"
 -->
@@ -308,7 +320,7 @@ Ik loop eerst langs wie twijfelde. Veelgemaakte fouten: de plek tellen in plaats
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 1: 5, na zes vergelijkingen. (doel 1 en 2)
 2: 1000, als het doel achteraan staat of er niet in zit. (doel 2 en 3)
-Ik sorteer op vraag 2: B1.3 opent met bijna dezelfde vraag. Wie 500 schreef, denkt aan het gemiddelde.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan neem ik aan het begin van B1.3 een minuut extra voor de ophaalvraag, die bijna hetzelfde is. Wie 500 schreef, denkt aan het gemiddelde.
 -->
 
 ---

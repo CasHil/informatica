@@ -22,13 +22,13 @@ Aanname: O1.1 tot en met O1.4, O2.1 tot en met O2.3 en O3.1 zijn gegeven. Uit O2
 
 Aan het eind van deze les kan de leerling:
 
-1. bij een eigen ontwerpkeuze het model uit thema O noemen en een verwachting opschrijven die een test kan weerleggen (een getal bij een taak);
-2. een prototype door twee testers laten uitproberen, de taak zonder aanwijzing geven en opschrijven wat je ziet en hoort, zonder oordeel;
-3. de uitslag omzetten in een verbeterlijst (matrix, ernst, score, ramp) met verbeterpunten in drie delen, en één verbetering doorvoeren in versie 2.
+1. bij een eigen ontwerpkeuze het model uit thema O noemen en een verwachting **formuleren** die een test kan weerleggen (toepassen), met een getal bij een taak. Je laat het zien door bij elke keuze in blad 1 het model en een verwachting met een getal te zetten (controle 1, exit-ticket 1);
+2. een prototype door twee testers **uitproberen** (toepassen): de taak zonder aanwijzing geven en opschrijven wat je ziet en hoort, zonder oordeel. Je laat het zien door twee notulistbladen met waarnemingen zonder oordeel in te leveren (controle 2, exit-ticket 2);
+3. de uitslag **omzetten** in een verbeterlijst (toepassen): matrix, ernst, score en ramp, met verbeterpunten in drie delen, en één verbetering doorvoeren in versie 2. Je laat het zien door blad 3 in te vullen (controle 3, exit-ticket 3).
 
 Waarom dit ertoe doet: een ontwerper die niet test, ontwerpt voor zichzelf; een ontwerper die niets verwacht, leert niets van de test. Dit practicum is het hele rondje van eindterm O3 (ontwerpen) met O2 (gebruikersonderzoek) erin, en O1 (de modellen) als reden voor de keuzes.
 
-De doelen komen op slide 4, na de ontdekking. Dat is een bewuste keuze: de leerlingen zien eerst een verzonnen test, voorspellen wat misgaat, en merken dat niemand zijn verwachting vooraf had opgeschreven.
+De doelen komen op slide 4, na de ontdekking. Dat is een bewuste keuze: de leerlingen zien eerst een verzonnen test, voorspellen wat misgaat, en merken dat niemand zijn verwachting vooraf had opgeschreven. De slide toont per doel het werkwoord en het criterium.
 
 Vaste woorden in deze les: **verwachting** (een uitspraak met een getal bij een taak, die een test kan weerleggen), **ontwerpkeuze**, **model** (uit thema O), **dossier** (het werkblad), **mijlpaal**, **notulistblad**, **versie 1 en versie 2**. De woorden uit O2.3 en O3.1 (matrix, ernst, score, ramp, verbeterpunt, toestand) blijven gelijk.
 
@@ -49,7 +49,9 @@ Vaste woorden in deze les: **verwachting** (een uitspraak met een getal bij een 
 | 0:39 | Practicum: verbeteren (mijlpaal 3 en 4) | 15 | Tekent af met een vraag per leerling | Verbeterpunten en versie 2 |
 | 0:46 | Afsluiting | 16 | Exit-ticket, vooruitblik | Vult briefje in |
 
-Tijdsom: 3 + 3 + 1 + 3 + 2 + 11 + 1 + 10 + 1 + 4 + 7 + 4 = 50 minuten (voorkennis 3, ontdekken 3, doelen 1, uitleg met controle 1 3, planning en opdracht 2, ontwerp v1 11, controle 2 1, testen 10, controle 3 1, ordenen 4, verbeteren 7, afsluiting 4).
+Samen: 3 + 3 + 1 + 3 + 2 + 11 + 1 + 10 + 1 + 4 + 7 + 4 = 50 minuten (voorkennis 3, ontdekken 3, doelen 1, uitleg met controle 1 3, planning en opdracht 2, ontwerp v1 11, controle 2 1, testen 10, controle 3 1, ordenen 4, verbeteren 7, afsluiting 4).
+
+Het langste stuk uitleg achter elkaar is twee minuten (slide 5, daarna controle 1; de planning op slide 7 tot en met 9 duurt samen twee minuten met een korte keuze ertussen). De rest van de les werken de tweetallen.
 
 Loopt de les uit: de testrondes kort ik niet in (liever één tester minder dan een test in de haast). Wat wel vervalt: slide 8 (de opdrachten staan op het werkblad), de uitleg op slide 14 (de tweetallen kennen het ordenen uit O2.3), het tekenen van versie 2 (dat wordt huiswerk) en de verbeterpunten die niet in de tijd passen (die gaan mee naar huis). Sla controle 2 en 3 en het exit-ticket nooit over.
 
@@ -62,6 +64,7 @@ Loopt de les uit: de testrondes kort ik niet in (liever één tester minder dan 
 - Wie C kiest, helpt, en merkt nooit dat de knop niet te vinden is.
 - Wie D kiest, verandert het prototype tijdens de test.
 - Vervolgvraag, mondeling: "Wat is het verschil tussen een tik zonder scherm en een tester die vastloopt?" (zonder scherm: het prototype is onaf; vastlopen: het ontwerp is onduidelijk. Beide zijn waarnemingen.)
+- Tweede vraag, mondeling, uit O2.1 (een eerdere unit): "Waarom laat je een tester hardop denken?" (zodat je hoort wat hij verwacht en waar hij twijfelt, voordat hij iets doet). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie dit niet weet, kent het doel van de test nog niet; ik herhaal dat bij de testronde.
 - Brug: "Vandaag doen jullie het hele rondje: ontwerpen, testen en verbeteren."
 
 ## Uitleg in kleine stappen
@@ -75,6 +78,10 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 2 | 7 | De planning: vier mijlpalen en wie ze aftekent | Het beoordelingsmodel (O3.3) |
 
 **Ontdekken (slide 3, 3 minuten).** Studieplek is een verzonnen app: je boekt een plek in de mediatheek. Het scherm heeft drie ontwerpkeuzes: A een kleine knop in de hoek, B een menu met negen gelijke links, C een lichtgrijze datum. Voor de eerste klik: wisbordje, schrijf A, B of C en één modelwoord waarom (Fitts, Hick, contrast, kleur, geheugen). Ik tel de verdeling op het bord. Dan drie klikken: de uitslag van een verzonnen test met vier testers (A: 3 van 4 tikten er eerst naast, ernst 2. B: alle 4 slaagden, maar zochten lang, ernst 1. C: 3 van 4 boekten de verkeerde dag, ernst 3). Na elke klik: "Wie had dit verwacht?" Handen omhoog. De vierde klik zegt: de verwachting stond vooraf niet op papier, dus niemand kon zien wie gelijk had. Ik zeg dat de getallen verzonnen zijn.
+
+De klas let tijdens de uitslag op wie een verwachting had en of daar een getal bij hoorde. Na klik 4 verklaart een leerling, door mij gekozen met een naamstokje, waarom niemand kon zien wie gelijk had.
+
+**Verbinding:** op slide 5 zeg ik dat het model uit O1.3 (Fitts) de reden van de ontwerpkeuze is en dat de verwachting hoort bij de test die ze deden in O2 en O3.1: van model naar ontwerp naar test. Zo zien ze dat de eerdere units hier samenkomen.
 
 Vragen die helpen zonder te verklappen: "Waar was je zeker van, en waarom?", "Wat zou je zien als je gelijk had?", "Hoe weet je achteraf dat je het voorspeld had?"
 
@@ -93,7 +100,7 @@ Vragen die helpen zonder te verklappen: "Waar was je zeker van, en waarom?", "Wa
 
 ## Begeleide inoefening en controle van begrip
 
-Drie controlemomenten, plus de ophaalvraag. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje en ik ga pas verder als ongeveer 80% het goed heeft.
+Drie controlemomenten, plus de ophaalvraag. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaan de tweetallen aan het werk.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -109,14 +116,25 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Het practicum, 34 minuten, in vier blokken.** Dit is het zelfstandig werken van een practicumles: de tweetallen werken aan hun eigen dossier. Het is pas verantwoord na controle 1; slaagt minder dan 80%, dan eerst de verwachtingen samen op het bord. Geen computer nodig.
+**Het practicum, 34 minuten, in vier blokken.** Dit is het zelfstandig werken van een practicumles: de tweetallen werken aan hun eigen dossier. Het is pas verantwoord na controle 1; slaagt minder dan 80%, dan eerst de verwachtingen samen op het bord. Tweetallen die dan nog onder de balk zitten, maken met mij de eerste ontwerpkeuze van hun dossier voordat ze zelf verder gaan. Geen computer nodig.
 
-| Blok | Tijd | Wat | Havo | Vwo |
-| --- | --- | --- | --- | --- |
-| Ontwerp v1 | 11 min | Opdracht kiezen, taak, schermen, keuzetabel (blad 1) | 4 schermen, 3 keuzes | 5 schermen, 4 keuzes |
-| Testen | 10 min | Twee rondes van 5 minuten (blad 2) | twee testers | twee testers, noteert ook de ernst per verwachting |
-| Ordenen | 4 min | Matrix, ernst, score, ramp (blad 3) | ja | ja, met reden bij elke ernst |
-| Verbeteren | 7 min | Verbeterpunten in drie delen en versie 2 (blad 3) | 2 verbeterpunten, 1 scherm opnieuw | 3 verbeterpunten, 1 scherm opnieuw |
+**De instructie** telt mee in de elf minuten van het eerste blok en staat op slide 10:
+
+- Wat: blad 1. Havo vier schermen en drie keuzes, vwo vijf schermen en vier keuzes.
+- Hoe: in het tweetal. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: elf minuten voor het ontwerp, met de timer op de slide. Elk volgend blok heeft zijn eigen timer.
+- Hulp: eerst de hulpkaart op het werkblad, dan het andere tweetal in je groep, dan ik.
+- Het werk: ik teken de mijlpalen af. Wat niet af is, is huiswerk.
+- Klaar: test je eigen taak alvast op jezelf en schrijf op wat je verandert.
+
+| Blok | Soort | Tijd | Wat | Havo | Vwo |
+| --- | --- | --- | --- | --- | --- |
+| Ontwerp v1 | synthese | 11 min | Opdracht kiezen, taak, schermen, keuzetabel (blad 1) | 4 schermen, 3 keuzes | 5 schermen, 4 keuzes |
+| Testen | vastzetting | 10 min | Twee rondes van 5 minuten (blad 2) | twee testers | twee testers, noteert ook de ernst per verwachting |
+| Ordenen | vastzetting | 4 min | Matrix, ernst, score, ramp (blad 3) | ja | ja, met reden bij elke ernst |
+| Verbeteren | synthese | 7 min | Verbeterpunten in drie delen en versie 2 (blad 3) | 2 verbeterpunten, 1 scherm opnieuw | 3 verbeterpunten, 1 scherm opnieuw |
+
+Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij het ontwerp vraag ik "Wat is je volgende stap?" en "Welk model hoort hierbij?", bij het verbeteren "Hoe controleer je dat?" en "Hoe weet je dat je verbetering werkt?".
 
 Elk blok is realistisch gebudgetteerd, dus de tweetallen zullen niet alles halen: dat is de bedoeling. Wat niet af is, is huiswerk: ongeveer 15 minuten voor havo (blad 1 tot en met 3 compleet, met de laatste kolom van de keuzetabel), ongeveer 20 minuten voor vwo (hetzelfde, plus bij elke keuze waarom de uitslag haar wel of niet bevestigt, en wat twee testers niet kunnen zeggen). Wie sneller is, gaat door met het volgende blok.
 
@@ -133,7 +151,7 @@ Elk blok is realistisch gebudgetteerd, dus de tweetallen zullen niet alles halen
 3. Wat doe je met X en Y? (doel 3; antwoord: beide aanpakken, X eerst met score 6, Y mee omdat het een ramp is)
 4. Wat snap je nog niet?
 
-Na de les sorteer ik de briefjes op vraag 1. Schrijft meer dan een kwart een mening in plaats van een telbare verwachting, dan begin ik O3.3 met slide 5 en 6 van deze les (3 minuten; in O3.3 vervalt dan slide 8, zie het lesplan van O3.3). Vooruitblik, laatste minuut: "Volgende les maak je het dossier af en schrijf je zelf op waarom jouw ontwerpkeuzes werken. Neem je dossier mee. Terwijl jullie schrijven, teken ik de mijlpalen af die ik nog niet heb gezien." (Staat in O3.3, slide 8 en 10.)
+Na de les noteer ik per vraag het percentage. Vraag 1: goed … %, fout … %. Vraag 2: goed … %, fout … %. Vraag 3: goed … %, fout … %. Schrijft meer dan een kwart bij vraag 1 een mening in plaats van een telbare verwachting, dan begin ik O3.3 met slide 5 en 6 van deze les (3 minuten; in O3.3 vervalt dan slide 8, zie het lesplan van O3.3). Vooruitblik, laatste minuut: "Volgende les maak je het dossier af en schrijf je zelf op waarom jouw ontwerpkeuzes werken. Neem je dossier mee. Terwijl jullie schrijven, teken ik de mijlpalen af die ik nog niet heb gezien." (Staat in O3.3, slide 8 en 10.)
 
 ## Differentiatie havo/vwo
 
@@ -144,22 +162,28 @@ Na de les sorteer ik de briefjes op vraag 1. Schrijft meer dan een kwart een men
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een verwachting is een gevoel | "Gebruikers vinden het fijn" | Moment 1: een getal bij een taak |
-| Een test bevestigt je ontwerp | Tweetal schrijft "klopt" bij elke verwachting | Voorbeeld Studieplek: een verwachting die niet klopt is een goed resultaat |
-| De tester helpt je als hij vastloopt | De notulist of computer zegt iets | Slide 2: zwijgen en opschrijven |
-| De taak mag een aanwijzing zijn | Antwoord A of D bij moment 2 | De taak zegt wat de tester wil, niet hoe |
-| Twee testers geven een percentage | "100 procent vond het" | O2.3: schrijf "2 van 2", en wat je niet weet |
-| Een groter aantal testers is altijd ernstiger | Score als wet | Moment 3 en de ramp-regel |
-| Versie 2 is mooier | Hetzelfde scherm met andere kleuren | Mijlpaal 4: een verandering bij een verbeterpunt |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Verwachting | verwachting | Een uitspraak met een getal bij een taak, die een test kan weerleggen | "2 van 2 testers vinden Boek zonder hulp" | "Gebruikers vinden het fijn" |
+| Ontwerpkeuze | ontwerpkeuze | Wat je koos, met het model en de verwachting erbij | Boek is groot en staat onderaan, volgens Fitts | Een kleur die je mooi vindt |
+| Mijlpaal | mijlpaal | Een punt waarop ik laat zien wat er al ligt | Mijlpaal 2: twee notulistbladen met handtekening | Het cijfer aan het eind |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een verwachting is een gevoel | "Gebruikers vinden het fijn" | Op blad 1 staat "een aantal bij een taak" bij de kolom Verwachting | Moment 1: een getal bij een taak | Hypothese |
+| Een test bevestigt je ontwerp | Tweetal schrijft "klopt" bij elke verwachting | Blad 1 heeft een kolom "Klopt?" en de uitleg bij de ontdekking dat de verwachting vooraf op papier staat | Voorbeeld Studieplek: een verwachting die niet klopt is een goed resultaat | Hypothese |
+| De tester helpt je als hij vastloopt | De notulist of computer zegt iets | De testers zitten met de rug naar het prototype en ik zwijg zelf ook | Slide 2: zwijgen en opschrijven | Hypothese |
+| De taak mag een aanwijzing zijn | Antwoord A of D bij moment 2 | Blad 1 vraagt een taak "zonder te zeggen hoe" | De taak zegt wat de tester wil, niet hoe | Hypothese |
+| Twee testers geven een percentage | "100 procent vond het" | Blad 3 zegt: schrijf "2 van 2", geen percentage | O2.3: schrijf "2 van 2", en wat je niet weet | Hypothese |
+| Een groter aantal testers is altijd ernstiger | Score als wet | Op blad 3 gaat een probleem met ernst 4 altijd mee | Moment 3 en de ramp-regel | Hypothese |
+| Versie 2 is mooier | Hetzelfde scherm met andere kleuren | Blad 3 vraagt bij elk scherm "Bij welk verbeterpunt" | Mijlpaal 4: een verandering bij een verbeterpunt | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- O3.2` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md) (het dossier), één per leerling, met de opdrachtenlijst, de planning, de modellenkaart en een uitleg van de twee klikbare sjablonen, en de [antwoorden](antwoorden.md) met het uitgewerkte voorbeeld Studieplek en de controlepunten per mijlpaal.
-- Papier en stiften, kaartjes voor schermen, wisbordjes, briefjes voor het exit-ticket, een klok of een Timer op de slide.
-- Voor een klikbaar prototype (niet verplicht, met de app Leenbox uit O2.3 als voorbeeld): `klikbaar.html` (dubbelklik, opent in een browser; de leerling verandert alleen teksten en de namen achter `href="#..."`) en `prototype.py` (Python 3, geen bibliotheken; getest met Python 3; het telt tikken, tikken zonder scherm en seconden). Geen installatie nodig. Het HTML-bestand gebruikt `:has()` in CSS, dat alle gangbare browsers sinds eind 2023 ondersteunen; nakijken: een oudere schoolbrowser toont het begin-scherm dan niet en de leerling moet `klikbaar.html#lijst` openen.
+- Papier en stiften, kaartjes voor schermen (dient doel 1: het ontwerp van versie 1), wisbordjes, briefjes voor het exit-ticket, een klok of een Timer op de slide. Het notulistblad (blad 2) dient doel 2.
+- Voor een klikbaar prototype (dient doel 2: tikken en seconden tellen; niet verplicht, met de app Leenbox uit O2.3 als voorbeeld): `klikbaar.html` (dubbelklik, opent in een browser; de leerling verandert alleen teksten en de namen achter `href="#..."`) en `prototype.py` (Python 3, geen bibliotheken; getest met Python 3; het telt tikken, tikken zonder scherm en seconden). Geen installatie nodig. Het HTML-bestand gebruikt `:has()` in CSS, dat alle gangbare browsers sinds eind 2023 ondersteunen; nakijken: een oudere schoolbrowser toont het begin-scherm dan niet en de leerling moet `klikbaar.html#lijst` openen.
 - Eigen onderdelen: `Proef.vue` (de verzonnen test van Studieplek met uitslag per klik), `Keuzeregel.vue` (een ontwerpkeuze in drie delen) en `Planning.vue` (de tijdlijn met de vier mijlpalen). Slide 3 en 5 hangen alleen aan het kliknummer; slide 7 staat stil.
 - De apps zijn verzonnen; er staan geen echte merken of schermafbeeldingen in. De uitslag op slide 3 is verzonnen om het idee van een verwachting te laten zien, niet om Fitts, Hick of contrast te bewijzen.
 - Bron voor testen met twee testers tegelijk (co-discovery) en het papieren prototype: O3.1 noemt Snyder (2003) en Kelley (1984), nakijken. In deze les testen de testers een voor een, dus er is geen co-discovery nodig.

@@ -22,15 +22,15 @@ De beoordeling staat in [P.1, onder "Beoordeling eindproject"](../P.1-een-kans-z
 
 Aan het eind van deze les kan de leerling:
 
-1. een pitch van twee minuten geven in vier delen (voor wie en welk probleem, laten zien met een voorbereide proef, bewijs uit de test, wat het nog niet kan), en kiezen wat je weglaat omdat het de gebruiker niet helpt;
-2. een product zo opleveren dat een ander het zonder de makers kan gebruiken: een startinstructie, wat het kan en niet kan, en voor de volgende maker de code met README, tests en testrapport;
-3. een presentatie van een andere groep beoordelen op vier criteria en feedback geven als top en tip.
+1. een pitch van twee minuten **geven** in vier delen (voor wie en welk probleem, laten zien met een voorbereide proef, bewijs uit de test, wat het nog niet kan), en kiezen wat je weglaat omdat het de gebruiker niet helpt (toepassen). Je laat het zien door op de markt alle vier de delen te doen, met een eerste zin die de gebruiker noemt;
+2. een product zo **opleveren** dat een ander het zonder de makers kan gebruiken: een startinstructie, wat het kan en niet kan, en voor de volgende maker de code met README, tests en testrapport (toepassen). Je laat het zien door het opleverdossier af te vinken en op het exit-ticket twee dingen uit de README te noemen;
+3. een presentatie van een andere groep **beoordelen** op vier criteria en feedback geven als top en tip (evalueren). Je laat het zien door een feedbackkaart in te vullen met een top en een tip bij één criterium.
 
 Waarom dit ertoe doet: een product is pas af als iemand anders het kan gebruiken zonder jou erbij. Een gebruiker beslist in twee minuten of hij het wil, en dan wil hij weten wat het voor hem doet, niet hoe je het gebouwd hebt.
 
-De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de klas heeft dan zelf gemerkt dat de pitch over de techniek alle vragen van Ria onbeantwoord laat, en dat de pitch over Ria ze alle vier beantwoordt.
+De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de klas heeft dan zelf gemerkt dat de pitch over de techniek alle vragen van Ria onbeantwoord laat, en dat de pitch over Ria ze alle vier beantwoordt. De slide toont per doel het werkwoord en het criterium.
 
-Vaste woorden in deze les: **pitch** (twee minuten vertellen aan een gebruiker), **de vier delen** (voor wie en welk probleem; laten zien; bewijs; wat het nog niet kan), **proef** (de voorbereide taak met vooraf opgeschreven invoer, zoals in D1.25), **opleverdossier** (de repository met het product, de README uit P.9 als handleiding, de bekende gebreken en het testrapport; zo heet het in het raamwerk van P.1), en de **README** (het tekstbestand uit P.9: wat het product is, hoe je het start, de hoofdtaak en wat het niet kan). **Bekend gebrek** is zoals in D1.25 en P.10. De **feedbackkaart** heeft de vier criteria en een top en een tip.
+De vaste woorden staan in de tabel `Begrippen` onder "Misconcepties". **De vier delen** zijn: voor wie en welk probleem; laten zien; bewijs; wat het nog niet kan. De **feedbackkaart** heeft de vier criteria en een top en een tip.
 
 ## Lesverloop in één oogopslag
 
@@ -53,7 +53,9 @@ Vaste woorden in deze les: **pitch** (twee minuten vertellen aan een gebruiker),
 | 0:37 | Demomarkt, ronde 2 | 17 | Idem, let op wie niet sprak | Omgekeerd |
 | 0:46 | Afsluiting (exit-ticket) | 18, 19 | Deelt briefjes uit, haalt opleverdossiers op | Vult het briefje in |
 
-Tijdsom: 3 + 5 + 1 + 1 + 1 + 1 + 3 + 1 + 2 + 1 + 2 + 1 + 7 + 17 + 4 = 50 minuten (de 17 minuten markt zijn 8 + 1 wisselen + 8).
+Het langste stuk uitleg achter elkaar is het voordoen op slide 9: 3 minuten, met een klik per feit en een vraag aan de klas bij elk feit.
+
+Samen: 3 + 5 + 1 + 1 + 1 + 1 + 3 + 1 + 2 + 1 + 2 + 1 + 7 + 17 + 4 = 50 minuten (de 17 minuten markt zijn 8 + 1 wisselen + 8).
 
 Loopt de les uit: de voorbereiding wordt 5 minuten (de proef oefenen vervalt) en de markt blijft; slide 13 en 14 doe ik dan in één minuut, de criteria staan ook op de feedbackkaart. Wat ik nooit weglaat: de markt, het exit-ticket en het ophalen van de opleverdossiers. Is er meer tijd, dan geef ik de groepen na ronde 2 twee minuten om de feedbackkaarten te lezen.
 
@@ -66,6 +68,7 @@ Loopt de les uit: de voorbereiding wordt 5 minuten (de proef oefenen vervalt) en
 - Wie C kiest (een fout die de tester vond), noemt waar hij vandaan komt; een gevonden fout die je oplost, is geen gebrek meer.
 - Wie D kiest (al opgelost), heeft het woord "bekend" gezien maar niet "gebrek".
 - Vervolgvraag, mondeling: "Zeg je een bekend gebrek tegen een gebruiker?" Ja, kort: dat komt in deel 4 van de pitch.
+- Tweede vraag, mondeling, uit D1.25: "Je gaf een demo met een voorbereide proef. Waarom schrijf je de invoer vooraf op?" Zodat er op het moment zelf niets misgaat. Ik kies de leerling met een naamstokje en wacht minstens drie seconden. Dat heb ik straks nodig bij deel 2 van de pitch.
 
 Mijn brugzin: "Jullie product is af, en jullie testen hebben jullie iets geleerd. Hoe vertel je dat aan iemand die niets van jullie code weet?"
 
@@ -86,6 +89,10 @@ Heb ik in de exit-tickets van P.10 veel oordelen gelezen ("de tester snapt het n
 2. Twee pitches (4 minuten, slide 4). Eén klik per zin. Na klik 3, pitch 1 (over de techniek): pauze, de klas schrijft op. Klik 4 tot 7, pitch 2 (over Ria): bij elke klik gaat in de tabel een vraag op "ja". Daarna de vraag: "Welke pitch wil Ria horen? Waarom?"
 3. De naam (1 minuut, slide 5). Een leerling zegt: de ene pitch beantwoordt de vragen van de maker, de andere die van de gebruiker. Dan pas: "Dit zijn de vier delen van een pitch."
 
+**Verbinding:** op slide 11 zeg ik dat het opleverdossier de README van P.9 en het testrapport van P.10 bij elkaar zijn (de vorige lessen naar deze), en op slide 4 leg ik pitch 2 naast de vier vragen van de gebruiker in de tabel (twee weergaven van hetzelfde).
+
+**Demo's.** Op slide 4 let de klas erop welke vragen na elke pitch op "ja" gaan, en een leerling verklaart waarom pitch 1 er geen beantwoordt. Op slide 9 voorspelt de klas bij elk feit zeggen of weglaten. Ze let op of het feit Ria helpt beslissen, en een leerling verklaart de keuze.
+
 Ik zeg tot slide 5 niets over een vaste opbouw. Vragen die helpen: "Wat wil Ria als eerste weten?" "Waar zag je dat het werkt?" "Wat gebeurt er als de lijst weg is?"
 
 ## Voordoen (hardop denken)
@@ -105,7 +112,7 @@ Daarna: "Wat blijft er over? Het probleem, een proef, het bewijs en een gebrek. 
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment geldt: iedereen antwoordt tegelijk op een wisbordje en ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten. Bij elk moment geldt: iedereen antwoordt tegelijk op een wisbordje en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en geef ik de beurt willekeurig met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgt de actie uit de laatste kolom en een extra voorbeeld van hetzelfde soort, en pas daarna gaat de klas aan het werk.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -127,20 +134,33 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-Dit is een practicumles; het zelfstandig werken is het voorbereiden (slide 15) en de demomarkt (slide 16 en 17). Alleen starten als moment 2 en 3 goed gingen. Gaat moment 3 slecht, dan doe ik eerst de README van Kluslijst klassikaal en haal ik twee minuten van de voorbereiding af.
+Dit is een practicumles; het zelfstandig werken is het voorbereiden (slide 15) en de demomarkt (slide 16 en 17). Begin pas als moment 2 en 3 goed gingen. Gaat moment 3 slecht, dan doe ik eerst de README van Kluslijst klassikaal en haal ik twee minuten van de voorbereiding af. Een groep die bij moment 2 of 3 onder de balk zat, begint met mij aan de makkelijkste opdracht: de vier delen van Kluslijst op het bord naar het eigen product omzetten (opdracht 2a).
+
+De instructie telt mee in de 7 minuten van het voorbereiden en geldt ook voor de markt:
+
+- Wat: opdracht 2 en 3 van het werkblad; vwo ook opdracht 5 als huiswerk.
+- Hoe: in de eigen groep. De eerste twee minuten schrijft iedereen zonder hulp zijn eigen zinnen voor de vier delen.
+- Hoe lang: 7 minuten voorbereiden, daarna 8 plus 8 minuten markt, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan een groepslid, dan ik.
+- Het werk: ik teken de oplevering af en kijk naar de pitch; het opleverdossier gaat naar de afgesproken plek.
+- Klaar: de pitch oefenen met de klok.
+
+Slide 15 toont de vier stappen van de taak (hoogstens zeven woorden per punt). De zes punten passen niet erbij zonder die stappen te verdringen, dus de rest zeg ik.
 
 **Slide 15, 7 minuten: voorbereiden.**
 
-| Stap op het werkblad | Inhoud | Richttijd |
-| --- | --- | --- |
-| 2a | De vier delen, twee zinnen elk, in de woorden van de gebruiker | 3 minuten |
-| 2b | De proef kiezen en opschrijven; één keer oefenen | 1 minuut |
-| 2c | Verdelen: wie zegt welke delen, in elke ronde | 1 minuut |
-| 3 | Het opleverdossier controleren: de lijst afvinken | 2 minuten |
+| Stap op het werkblad | Soort | Inhoud | Richttijd |
+| --- | --- | --- | --- |
+| 2a | synthese | De vier delen, twee zinnen elk, in de woorden van de gebruiker | 3 minuten |
+| 2b | vastzetting | De proef kiezen en opschrijven; één keer oefenen | 1 minuut |
+| 2c | vastzetting | Verdelen: wie zegt welke delen, in elke ronde | 1 minuut |
+| 3 | vastzetting | Het opleverdossier controleren: de lijst afvinken | 2 minuten |
 
 Haalbaarheid: de groep heeft de bekende gebreken uit P.10 en het bewijs (aantal testers, wat veranderd is) al op papier; de pitch is overnemen en kort maken. De README bestaat al (P.9): bijwerken met de gebreken uit P.10 en een kop voor de volgende maker kost de meeste groepen 5 tot 10 minuten en is dus huiswerk; de lijst afvinken kost twee minuten. Wat niet af is, staat op de lijst en is huiswerk (zie onder).
 
 **Slide 16 en 17, 17 minuten: de demomarkt.** Twee rondes van acht minuten met een minuut wisselen. In elke ronde blijven twee leerlingen aan de tafel (een groep van drie: de leerling die het minst sprak en een tweede); zij verdelen de vier delen. De andere leerlingen bezoeken in tweetallen twee tafels van een groep die ze niet kennen, vier minuten per bezoek: pitch 2 minuten, een vraag 1 minuut, feedbackkaart schrijven 1 minuut. De echte gebruiker, als hij er is, schuift aan bij de tafel van de eigen groep en krijgt een eigen kaart (werkblad opdracht 4, onder "voor de gebruiker").
+
+Tijdens het voorbereiden en op de markt geef ik opmerkingen over de aanpak en geen cijfer: bij de vier delen vraag ik "Hoe weet je dat dit Ria helpt beslissen?", bij het dossier "Hoe controleer je dat een ander dit kan starten?". De markt is de synthese: de pitch voor een echte bezoeker, met de feedbackkaart als terugkoppeling in de les.
 
 Ik loop langs de tafels en kijk bij elke groep drie minuten naar een pitch; ik schrijf op wat ik zie bij de vier criteria. Ik zeg zelf niets, en ik help niet bij een vraag. Wie niet sprak, krijgt van mij een vraag bij de tafel.
 
@@ -153,39 +173,46 @@ Ik loop langs de tafels en kijk bij elke groep drie minuten naar een pitch; ik s
 
 **Slide 18, 4 minuten.** Drie vragen op een briefje, naam erop, inleveren bij de deur:
 
-1. Schrijf de eerste zin van je pitch. (doel 1; goed: voor wie en welk probleem, in de woorden van de gebruiker)
+1. Schrijf de eerste zin van je pitch. (doel 1, de rest van de pitch zie ik op de markt; goed: voor wie en welk probleem, in de woorden van de gebruiker)
 2. Noem twee dingen die in je README moeten staan voor iemand die jou niet kent. (doel 2; bijvoorbeeld hoe je het start, wat het kan en niet kan)
 3. Schrijf een top en een tip voor een groep die je zag, over één criterium. (doel 3)
 
-De groepen leveren ook het opleverdossier in op de afgesproken plek. Ik lees de briefjes na de les: bij vraag 1 let ik op "wij hebben ... gemaakt" in plaats van de gebruiker; dan begint P.12 met een voorbeeld. Slide 19 is de vooruitblik: in P.12 kijken ze terug op wat ze gemaakt hebben en wat het met mensen doet.
+De groepen leveren ook het opleverdossier in op de afgesproken plek. Na de les noteer ik per antwoord het percentage. Vraag 1: de gebruiker genoemd … %, "wij hebben ... gemaakt" … %. Vraag 2: twee dingen goed … %, één … %, geen … %. Vraag 3: top en tip met een criterium … %, "leuk gedaan" … %. Is minder dan 80% goed bij vraag 1, dan begin ik P.12 met één voorbeeld van een eerste zin die bij de gebruiker begint. Slide 19 is de vooruitblik: in P.12 kijken ze terug op wat ze gemaakt hebben en wat het met mensen doet.
 
 ## Differentiatie havo/vwo
 
-- **Havo:** de vier delen met één bewijs uit de test, een proef met een gewoon geval, en een README met start, kunnen en niet kunnen.
-- **Vwo:** de pitch noemt ook wat de test niet liet zien (hoe weinig testers, wie het waren), de proef bevat een randgeval, en de README geeft bij elk bekend gebrek een voorstel voor een oplossing. 
+- **Havo:** (soort: vastzetting) de vier delen met één bewijs uit de test, een proef met een gewoon geval, en een README met start, kunnen en niet kunnen.
+- **Vwo:** (soort: verdieping) de pitch noemt ook wat de test niet liet zien (hoe weinig testers, wie het waren), de proef bevat een randgeval, en de README geeft bij elk bekend gebrek een voorstel voor een oplossing. 
 - **Klassikale slotronde (alleen bij een dubbele les):** elke groep twee minuten voor de klas, een vraag van de klas en een top en tip van één bezoeker. Tien groepen kosten ongeveer 25 minuten; ik laat de bezoekers dan op de feedbackkaart in de les kijken in plaats van op de markt.
-- **Sneller klaar (beide):** de pitch oefenen met een klok; of de README aanvullen met een foto of voorbeeld van de uitvoer.
+- **Sneller klaar (beide):** (soort: vastzetting) de pitch oefenen met een klok; of de README aanvullen met een foto of voorbeeld van de uitvoer.
 - **Meer steun nodig:** het werkblad geeft per deel een beginzin; de proef mag uit de test van P.10 komen.
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een pitch gaat over wat we gebouwd hebben | "Wij hebben een programma gemaakt met een lus" | Slide 4: Ria weet nog niets na pitch 1; begin bij haar probleem |
-| Hoe meer techniek, hoe beter | Moment 2, antwoord A, C of D | "Wat zou Ria daarmee doen?" Techniek komt bij vragen |
-| Gebreken verzwijg je | Deel 4 ontbreekt, antwoord A bij de ophaalvraag | Slide 9, klik 5: eerlijk is beter, en het kost tien seconden |
-| Een demo moet live en vrij | De groep typt wat ze op dat moment bedenkt | Een proef met vooraf opgeschreven invoer; zoals in D1.25 |
-| Opleveren is het bestand mailen | De map bevat alleen het programma | Slide 11: twee lezers, de gebruiker en de volgende maker |
-| Feedback is een compliment | Moment 4, "leuk gedaan" op de kaart | Een top zegt wat je zag en bij welk criterium |
-| Eén groepslid presenteert, de rest kijkt | Een groep waarin één leerling alle delen zegt | Ik stel de leerling die zweeg een vraag; het raamwerk van P.1 beoordeelt de eigen bijdrage per leerling |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Pitch | pitch | Twee minuten vertellen aan een gebruiker, in vier delen | "Ria vergat steeds wie de was ophing. Kijk: ..." | Uitleggen hoe de code is gebouwd |
+| Proef | proef | De voorbereide taak met vooraf opgeschreven invoer (D1.25) | `t`, `was ophangen`, `do`, `l` in die volgorde | Ter plekke bedenken wat je typt |
+| Opleverdossier | opleverdossier | De repository met het product, de README, de bekende gebreken en het testrapport | De map van de groep met README, tests en testrapport | Alleen het programmabestand mailen |
+| Bekend gebrek | bekend gebrek | Een fout of ontbrekende functie die je kent en opschrijft (D1.25, P.10) | "Het hele woord typen geeft Onbekende keuze" | Een fout die je verzwijgt |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een pitch gaat over wat we gebouwd hebben | "Wij hebben een programma gemaakt met een lus" | Slide 3 en 4: eerst luisteren als Ria | Slide 4: Ria weet nog niets na pitch 1; begin bij haar probleem | Hypothese |
+| Hoe meer techniek, hoe beter | Moment 2, antwoord A, C of D | Slide 9: bij elk feit "helpt dit Ria beslissen?" | "Wat zou Ria daarmee doen?" Techniek komt bij vragen | Hypothese |
+| Gebreken verzwijg je | Deel 4 ontbreekt, antwoord A bij de ophaalvraag | Slide 2 en slide 7, deel 4 | Slide 9, klik 5: eerlijk is beter, en het kost tien seconden | Hypothese |
+| Een demo moet live en vrij | De groep typt wat ze op dat moment bedenkt | Slide 7: deel 2 is een voorbereide proef | Een proef met vooraf opgeschreven invoer; zoals in D1.25 | Hypothese |
+| Opleveren is het bestand mailen | De map bevat alleen het programma | Slide 11: twee lezers | Slide 11: de gebruiker en de volgende maker | Hypothese |
+| Feedback is een compliment | Moment 4, "leuk gedaan" op de kaart | Slide 14 vóór de markt | Een top zegt wat je zag en bij welk criterium | Hypothese |
+| Eén groepslid presenteert, de rest kijkt | Een groep waarin één leerling alle delen zegt | De verdeling van de delen per ronde (opdracht 2c) | Ik stel de leerling die zweeg een vraag; het raamwerk van P.1 beoordeelt de eigen bijdrage per leerling | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- P.11` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, met per leerling drie feedbackkaarten (opdracht 4), en de [antwoorden](antwoorden.md): de pitches van Kluslijst, de README van Kluslijst, de presentatiecriteria in detail met niveaus, de lijst voor de oplevering en hoe ik de markt bijhoud.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Tafels voor de markt: één per groep, met een computer waarop het product klaar staat. Een plattegrond vooraf, en een lijst met per groep wie in ronde 1 en wie in ronde 2 blijft.
+- Wisbordjes en stiften (voor elk controlemoment), naamstokjes, briefjes voor het exit-ticket.
+- Tafels voor de markt (dient doel 1 en 3: de pitch geven en de feedbackkaart invullen): één per groep, met een computer waarop het product klaar staat. Een plattegrond vooraf, en een lijst met per groep wie in ronde 1 en wie in ronde 2 blijft.
 - De plek waar de groepen opleveren: de repository van de groep (P.4, P.5), met de laatste versie gedeeld. Wat erin hoort, staat op het werkblad (opdracht 3). Is een groep zonder repository gaan werken (zie de terugvaloptie in P.5), dan levert ze één map in met het programma, de README, de tests, het testrapport en de verklaring over eigen werk en hulp.
-- Slide 4 en 9 gebruiken de eigen onderdelen `Pitch.vue` en `ZegWeg.vue`. Slide 11 gebruikt `v-click` en de gedeelde onderdelen `Keuze`, `Stagger` en `Timer`. Het beeld hangt alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld. Kluslijst, Ria, Daan en Yara zijn verzonnen. Het Kluslijst van deze les is de versie na de verbeteringen van P.10 (dag als afkorting, de lijst wordt bewaard, een melding bij een letter bij Nummer); de code in P.10 is de versie die Ria testte.
+- Slide 4 en 9 gebruiken de eigen onderdelen `Pitch.vue` en `ZegWeg.vue` (beide dienen doel 1: de pitch begint bij de gebruiker en laat weg wat haar niet helpt). Slide 11 gebruikt `v-click` en de gedeelde onderdelen `Keuze`, `Stagger` en `Timer`. Het beeld hangt alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld. Kluslijst, Ria, Daan en Yara zijn verzonnen. Het Kluslijst van deze les is de versie na de verbeteringen van P.10 (dag als afkorting, de lijst wordt bewaard, een melding bij een letter bij Nummer); de code in P.10 is de versie die Ria testte.
 - Deze les toont geen foutmelding.
 - De echte gebruiker bij de markt: een gebruiker van buiten school kan niet altijd komen. Is hij er niet, dan overhandigen de groepen de oplevering als huiswerk. Een gebruiker die komt, moet bij school bekend zijn (een ouder of docent); een onbekende die rondloopt is geen gebruiker.

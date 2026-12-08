@@ -20,13 +20,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. een imperatief programma stap voor stap omzetten naar functioneel of objectgeoriënteerd en na elke stap met de uitvoer als vangnet laten zien dat het gedrag gelijk is;
-2. in het eigen omgezette programma aanwijzen waar de kenmerken van het paradigma zitten;
-3. het oude en het nieuwe programma vergelijken met twee van de criteria begrijpelijk, wijzigbaar en testbaar en één nadeel noemen.
+1. een imperatief programma stap voor stap **omzetten** naar functioneel of objectgeoriënteerd (toepassen). Je laat het zien door na elke stap de uitvoer met het vangnet te vergelijken en die gelijk te houden;
+2. in het eigen omgezette programma **aanwijzen** waar de kenmerken van het paradigma zitten (analyseren). Je laat het zien door één regel te noemen en te zeggen wat die laat zien;
+3. het oude en het nieuwe programma **vergelijken** met één van de criteria begrijpelijk, wijzigbaar en testbaar en één nadeel noemen (evalueren). Je laat het zien door een criterium met een reden en een nadeel op te schrijven.
 
 Waarom dit ertoe doet: wie in J2.3 een eigen probleem oplost, moet weten hoe je veilig een stuk code in een ander paradigma schrijft en hoe je dat vergelijkt. Vandaag oefenen ze dat op een programma dat klaarligt, zodat de aandacht naar het omzetten gaat en niet naar het bedenken.
 
-De doelen komen op slide 5, na de ontdekking: de klas heeft dan zelf gezien dat een omzetting stil een grens kan veranderen.
+De doelen komen op slide 5, na de ontdekking: de klas heeft dan zelf gezien dat een omzetting stil een grens kan veranderen. De slide toont per doel het werkwoord en het criterium. Doel 3 vraagt één criterium, want het exit-ticket en de vergelijking van stap 6 vragen er ook één.
 
 ## Lesverloop in één oogopslag
 
@@ -45,6 +45,8 @@ De doelen komen op slide 5, na de ontdekking: de klas heeft dan zelf gezien dat 
 
 Optelling: 3 + 5 + 3 + 2 + 5 + 2 + 10 + 2 + 14 + 4 = 50 minuten.
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 8: 5 minuten, waarin de klas het voorspelt en meezegt. Leerlingen praten daarna meteen aan hun eigen programma.
+
 Loopt de les uit: de klik van slide 8 waarin ik `self` vergeet (de rode stand) laat ik dan vervallen; dat scheelt twee minuten en controle 2 wordt een mondelinge vraag. Het werken kort ik niet in. Controle 3 en het exit-ticket sla ik nooit over.
 
 ## Voorkennis activeren
@@ -55,6 +57,7 @@ Loopt de les uit: de klik van slide 8 waarin ik `self` vergeet (de rode stand) l
 - Wie A kiest, draait het om: de code verandert juist.
 - Wie C kiest, denkt dat een paradigma een taal is. Alle drie de programma's van J1.7 waren Python.
 - Wie D kiest, neemt het aantal regels als maat. Dat mag meer of minder worden.
+- Tweede vraag, mondeling, uit D1.8 (een eerdere unit): `gemiddelde([4.0, 6.0])` uit het programma van vandaag: wat staat er in `totaal` na de lus, en wat geeft de functie terug? Goed: 10.0 en 5.0. Ik wacht minstens drie seconden en kies een leerling met een naamstokje; een tweede leerling zegt het in eigen woorden na. Wie 10.0 teruggeeft, vergeet de deling door `len`: ik loop de regels nog eens na met de waarden. Dit is ook de traceervraag voor het programma van vandaag: wie dit niet kan naspelen, is niet klaar om het om te zetten.
 - Brugzin: "Vandaag zet je zelf een programma om. Eerst kijken we hoe je weet dat het klopt."
 
 ## Uitleg in kleine stappen
@@ -75,9 +78,13 @@ Er komt geen nieuwe stof bij. Er is één nieuw idee, de rest is toepassen.
 
 Vragen die helpen: "Welke leerling zou je weglaten, zonder dat je het merkt?" (Sam, Daan, Noor), "Waarom is Yara belangrijk?" (precies op de grens).
 
+De klas let op welke regel in de uitvoer verschilt (Yara, de grens). Een leerling verklaart, gekozen met een naamstokje, welke regel van de code dat kan veroorzaken.
+
+**Verbinding:** op slide 4 koppel ik het vangnet aan D2.5 (herschrijven: de code verandert, het gedrag niet), en op slide 8 zeg ik dat de methode `is_voldoende` dezelfde functie is als in `startcode.py`, in een andere weergave.
+
 ## Voordoen (hardop denken)
 
-**Slide 8, 5 minuten.** Ik zet `is_voldoende` om naar een methode van een klasse `Leerling`, met het vangnet (drie regels uitvoer) rechts. Eén klik per stand. De functionele route hebben ze in J1.7 gezien (lus naar `filter`); ik doe vandaag de objectgeoriënteerde.
+**Slide 8, 5 minuten.** Ik loop de code regel voor regel na en noem de waarden hardop (bij `is_voldoende`: `g` is 5,5, dus `g >= 5.5` is waar). Haakt een leerling af, dan ga ik terug naar de laatste groene stand en vraag ik wat daar verandert. Ik zet `is_voldoende` om naar een methode van een klasse `Leerling`, met het vangnet (drie regels uitvoer) rechts. Eén klik per stand. De functionele route hebben ze in J1.7 gezien (lus naar `filter`); ik doe vandaag de objectgeoriënteerde.
 
 | Klik | Wat ik zeg |
 | --- | --- |
@@ -88,7 +95,7 @@ Vragen die helpen: "Welke leerling zou je weglaten, zonder dat je het merkt?" (S
 
 ## Begeleide inoefening en controle van begrip
 
-Dit is een practicumles: er is geen aparte begeleide inoefening op papier. Wel zijn er drie controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag, en bij elk moment ga ik pas verder als ongeveer 80% het goed heeft.
+Dit is een practicumles: er is geen aparte begeleide inoefening op papier. Wel zijn er drie controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag, en bij elk moment ga ik pas verder als ongeveer 80% het goed heeft. Iedereen antwoordt tegelijk op een wisbordje; bij een mondelinge vraag wacht ik minstens drie seconden en geef ik de beurt willekeurig met een naamstokje. "Zijn er vragen?" is geen controlemoment. Onder de 80% volgt de actie uit de laatste kolom en een extra voorbeeld voordat het werken begint.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -117,19 +124,30 @@ Wie mijlpaal 3 niet haalt, begint wel aan J2.3, maar komt eerst bij mij om het p
 
 ## Zelfstandig werken
 
-**Slide 10 en 12, 24 minuten** (10 en 14), met controle 3 ertussen. Alleen starten als controle 1 en 2 goed gingen; anders het voordoen herhalen met de functionele route.
+**Slide 10 en 12, 24 minuten** (10 en 14), met controle 3 ertussen. Begin pas als controle 1 en 2 goed gingen; anders eerst het voordoen herhalen met de functionele route.
 
-| Stap op het werkblad | Inhoud | Richttijd | Havo | Vwo |
-| --- | --- | --- | --- | --- |
-| 1 | Opstarten, `startcode.py` draaien, vergelijken met het vangnet | 3 minuten | in de les | in de les |
-| 2 | Route kiezen en opschrijven (mijlpaal 1) | 1 minuut | in de les | in de les |
-| 3 | Eerste stuk omzetten (mijlpaal 2) | 6 minuten | in de les | in de les |
-| 4 | `namen_voldoende` en `beste` omzetten | 8 minuten | in de les | in de les |
-| 5 | `rapport` omzetten | 6 minuten | huiswerk | in de les |
-| 6 | De vergelijking in vier zinnen (mijlpaal 4) | 10 minuten | huiswerk | huiswerk |
-| 7 | De wijzigingstest: een nieuwe eis in beide versies | 15 minuten | extra | huiswerk |
+De instructie telt mee in de tien minuten van deel 1 en staat ook op slide 10:
+
+- Wat: stap 1 tot en met 3 van het werkblad; daarna deel 2 (havo stap 4 en 6, vwo ook stap 5).
+- Hoe: alleen, hardop meedenken naast je mag. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: tien minuten, met de timer op de slide; deel 2 is veertien minuten.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik teken mijlpaal 1 en 2 af en kijk mee. Wat huiswerk heet, doe je thuis.
+- Klaar: ga door met de volgende stap, of begin aan de vergelijking.
+
+| Stap op het werkblad | Soort | Inhoud | Richttijd | Havo | Vwo |
+| --- | --- | --- | --- | --- | --- |
+| 1 | vastzetting | Opstarten, `startcode.py` draaien, vergelijken met het vangnet | 3 minuten | in de les | in de les |
+| 2 | vastzetting | Route kiezen en opschrijven (mijlpaal 1) | 1 minuut | in de les | in de les |
+| 3 | vastzetting | Eerste stuk omzetten (mijlpaal 2) | 6 minuten | in de les | in de les |
+| 4 | vastzetting | `namen_voldoende` en `beste` omzetten | 8 minuten | in de les | in de les |
+| 5 | verdieping | `rapport` omzetten | 6 minuten | huiswerk | in de les |
+| 6 | synthese | De vergelijking in vier zinnen (mijlpaal 4) | 10 minuten | huiswerk | huiswerk |
+| 7 | synthese | De wijzigingstest: een nieuwe eis in beide versies | 15 minuten | extra | huiswerk |
 
 Haalbaarheid: deel 1 is 10 minuten voor stap 1 tot en met 3 (10 minuten werk, met opstarten). Deel 2 is 14 minuten: stap 4 (8) en stap 5 (6) voor vwo; havo stopt na stap 4 en begint met stap 6. Dat is krap, en ik weet het: wat niet af is, is huiswerk, en mijlpaal 3 kan voor havo ook aan het begin van J2.3 worden afgetekend.
+
+Wie bij controle 1, 2 of 3 onder de balk zat, werkt de eerste minuten met mij aan stap 3 (`namen_voldoende`) en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij stap 3 en 4 vraag ik "Hoe weet je dat deze stap het gedrag niet veranderde?", bij stap 6 "Waarom is dit je beste argument?".
 
 Tijdbewaking:
 
@@ -157,24 +175,32 @@ Wat ik veel zie, en wat ik dan vraag:
 
 Goed: (1) het gedrag, dus de uitvoer, bleef gelijk; de code veranderde; (2) functioneel: een regel met `map` of `filter` of een functie zonder bijwerking; objectgeoriënteerd: een klasse met attribuut en methode, of `self.cijfers`; (3) een criterium met een reden, bijvoorbeeld "wijzigbaar: gelijk, want de uitslagregel staat op één plek".
 
-Na de les sorteer ik de briefjes op vraag 3. Wie geen reden geeft, krijgt in J2.3 een extra vraag aan tafel. Slide 13 sluit af met de vooruitblik: volgende les start de eindopdracht, een eigen probleem met het paradigma dat past.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: een regel met uitleg … %, een regel zonder uitleg … %, anders … %. Vraag 3: criterium met reden … %, "beter" zonder reden … %. Is minder dan 80% goed bij vraag 3, dan laat ik aan het begin van J2.3 een vergelijking met reden uit de antwoorden van J2.2 zien en vraag ik wat de reden is. Is minder dan 80% goed bij vraag 2, dan wijs ik bij twee voorbeelden uit de antwoorden aan waar het paradigma zit.
+
+Slide 13 sluit af met de vooruitblik: volgende les start de eindopdracht, een eigen probleem met het paradigma dat past.
 
 ## Differentiatie havo/vwo
 
-- **Havo:** één route (functioneel of objectgeoriënteerd), `namen_voldoende` en `beste` omzetten, de vergelijking met twee criteria. Het vangnet voor mijlpaal 3 zijn de eerste twee uitvoerregels. De hints op het werkblad (bij elke route de stappen en de bouwstenen) mogen naast het scherm.
-- **Vwo:** dezelfde route plus `rapport`, het vangnet van alle zes regels, en de wijzigingstest (stap 7): een nieuwe eis in zowel het oude als het nieuwe programma doorvoeren en tellen hoeveel regels er veranderen.
+- **Havo:** (stap 1 tot en met 4 en 6, vastzetting en synthese) één route (functioneel of objectgeoriënteerd), `namen_voldoende` en `beste` omzetten, de vergelijking met twee criteria. Het vangnet voor mijlpaal 3 zijn de eerste twee uitvoerregels. De hints op het werkblad (bij elke route de stappen en de bouwstenen) mogen naast het scherm.
+- **Vwo:** (ook stap 5 en 7, verdieping en synthese) dezelfde route plus `rapport`, het vangnet van alle zes regels, en de wijzigingstest (stap 7): een nieuwe eis in zowel het oude als het nieuwe programma doorvoeren en tellen hoeveel regels er veranderen.
 - **Sneller klaar (beide):** de andere route voor één functie (functioneel én objectgeoriënteerd), en zeggen welke je beter vindt voor dit programma.
 - **Meer steun nodig:** het werkblad met de bouwstenen (de vier `Leerling(...)`-regels en de namen van de functies) en de voordoen-stappen van slide 8 naast zich; alleen mijlpaal 3 voor `namen_voldoende`.
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Omzetten is opnieuw schrijven | De leerling begint met een lege pagina | Slide 8: stap voor stap, vangnet na elke stap |
-| Klopt de uitvoer, dan klopt het programma | "Het geeft hetzelfde" na één proef | Slide 3: Yara op de grens; het vangnet moet de grensgevallen bevatten |
-| Rood betekent dat de test fout is | De leerling past de test aan | Controle 3: de laatste stap is het zoekgebied |
-| Functioneel betekent zonder lussen overal | De leerling zoekt een `map` voor elke regel | Het kenmerk is functies zonder bijwerkingen; een lus mag in een hulpfunctie |
-| Een klasse is een dictionary met een andere schrijfwijze | De leerling zet alle functies zonder methoden in een klasse | Vraag: "Welke gegevens horen bij welk gedrag?" |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Vangnet | vangnet | De uitvoer van het oude programma, met de grensgevallen erin, waar je omzetting precies mee moet kloppen | De zes regels uitvoer van `startcode.py` | Een test die je aanpast tot hij slaagt |
+| Omzetten | omzetten | De code veranderen en het gedrag gelijk houden | `is_voldoende` van een functie naar een methode | Opnieuw beginnen met een lege pagina |
+| Zoekgebied | zoekgebied | Het stuk code dat sinds het laatste groene vangnet veranderde | De laatste stap | Het hele programma |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Omzetten is opnieuw schrijven | De leerling begint met een lege pagina | Voordoen op slide 8: één stuk tegelijk | Slide 8: stap voor stap, vangnet na elke stap | Hypothese |
+| Klopt de uitvoer, dan klopt het programma | "Het geeft hetzelfde" na één proef | De ontdekking op slide 3 (Yara op de grens) vóór de naam "vangnet" | Slide 3: het vangnet moet de grensgevallen bevatten | Hypothese |
+| Rood betekent dat de test fout is | De leerling past de test aan (controle 3, antwoord B) | Controle 3 vóór het werken | Controle 3: de laatste stap is het zoekgebied | Hypothese |
+| Functioneel betekent zonder lussen overal | De leerling zoekt een `map` voor elke regel | Zeggen dat het kenmerk "functies zonder bijwerkingen" is | Het kenmerk is functies zonder bijwerkingen; een lus mag in een hulpfunctie | Hypothese |
+| Een klasse is een dictionary met een andere schrijfwijze | De leerling zet alle functies zonder methoden in een klasse | De vraag "welke gegevens horen bij welk gedrag?" bij het voordoen | Vraag: "Welke gegevens horen bij welk gedrag?" | Hypothese |
 
 ## Materiaal
 
@@ -183,5 +209,5 @@ Na de les sorteer ik de briefjes op vraag 3. Wie geen reden geeft, krijgt in J2.
 - `startcode.py` in deze map: het gegeven imperatieve programma (46 regels). Zet het vooraf op het netwerk of op de computers; typen kost te veel tijd. Op het werkblad staat de code ook, voor wie het niet kan openen.
 - Computers met Python (eventueel Thonny) voor iedere leerling. Reken drie minuten voor opstarten, bestand openen en eerste run (stap 1).
 - Wisbordjes en stiften, briefjes voor het exit-ticket, de klassenlijst met een paraafkolom per mijlpaal.
-- Slide 6 gebruikt het eigen onderdeel `Mijlpalen`, slide 8 het gedeelde onderdeel `Vangnet`. Het beeld hangt alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.
+- Slide 6 gebruikt het eigen onderdeel `Mijlpalen`, slide 8 het gedeelde onderdeel `Vangnet`. Het vangnet dient doel 1: de klas ziet na elke stap of het gedrag gelijk bleef. Het beeld hangt alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.
 - Foutmeldingen: `NameError: name 'cijfers' is not defined` heeft in Python 3.11 en nieuwer dezelfde tekst. Een vergeten `self` tussen de haakjes geeft `TypeError: Leerling.is_voldoende() takes 0 positional arguments but 1 was given`; in Python 3.9 en oudere versies staat in de melding alleen `is_voldoende()` zonder de klassenaam. Alle code is uitgevoerd met Python 3.13.

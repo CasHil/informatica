@@ -32,6 +32,7 @@ VOORKENNIS (0:00 tot 0:02). Ophalen uit D2.5: herschrijven verandert de code, ni
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is B. De tests bewijzen dat het gedrag gelijk blijft: ze slagen voor en na elke stap.
 Wie A, C of D kiest, noemt wat je juist verandert. Vervolgvraag: "En hoe weet je dat het gedrag gelijk is?" Alle tests, na elke stap.
+Tweede vraag mondeling, uit D1.20: "Noem één van de vijf vragen voor leesbare code." Ik kies de leerling met een naamstokje en wacht minstens drie seconden. Die vragen heb ik straks nodig bij het opruimen.
 Brug: "Vandaag ruim je je eigen product zo op."
 -->
 
@@ -47,6 +48,7 @@ Schrijf een letter op.
 ONTDEKKEN (0:02 tot 0:03). Ik zeg: het is het einde van bouwronde 4. Jullie leveren je map aan Dewi. Wat ziet ze?
 Slide 4 laat de map van de groep van Noor, Daan en Yara zien. Eerst voorspellen: iedereen schrijft een letter, A tot en met H: welk bestand start de voorraadhulp?
 Bordjes omhoog; ik turf. Dan pas naar de volgende slide.
+De klas let op: wat weet de maker dat Dewi niet weet? Een leerling verklaart straks waarom niemand het kon raden.
 -->
 
 ---
@@ -81,14 +83,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Je werk bevriezen
-- Code opruimen met de tests als vangnet
-- Een README schrijven die iemand anders helpt
+- Benoemen: wat na bevriezen nog mag
+- Opruimen: per stap alle tests noteren
+- Schrijven: een README die een ander test
 
 </Stagger>
 
 <!--
-DOELEN (0:05 tot 0:06). Waarom dit ertoe doet: wat je inlevert is wat Dewi kan gebruiken, niet wat in je hoofd zit. En na vandaag verandert er niets meer aan wat het product kan: dan test P.10 het zoals het is.
+DOELEN (0:05 tot 0:06). Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket en de README-test op terug.
+Waarom dit ertoe doet: wat je inlevert is wat Dewi kan gebruiken, niet wat in je hoofd zit. En na vandaag verandert er niets meer aan wat het product kan: dan test P.10 het zoals het is.
 Koppeling aan de beoordeling: de opgeruimde code, de README en de bevroren lijst zijn bewijs voor het onderdeel over het product. Zie het beoordelingskader bij les P.1.
 -->
 
@@ -120,7 +123,7 @@ CONTROLE 1 (0:07 tot 0:08). Wisbordjes, tegelijk omhoog.
 Goed is D: de functies zijn bevroren, het idee gaat op de lijst voor later.
 Wie A kiest: "even" bestaat niet, elke functie kost testen en uitleg. Wie B kiest: een README die dingen belooft die er niet zijn, is erger dan geen README. Wie C kiest: je belooft iets wat je niet kunt waarmaken.
 Vervolgvraag: "En als de knop nodig is, omdat Dewi anders niet kan?" Dat is een blokkerende fout: herstellen mag. Het gaat om wat de hoofdtaak blokkeert.
-Minder dan 80% goed: slide 7 terug, de eerste twee regels.
+Heeft minder dan 80% het goed, laat dan slide 7 nog eens zien, de eerste twee regels, en geef nog een voorbeeld.
 -->
 
 ---
@@ -216,7 +219,7 @@ VOORDOEN, hardop denken (0:08 tot 0:11). Eén idee: opruimen is herschrijven (D2
 Twee vragen bij elke klik: "Wat is de kleinste stap?" en "Zijn de tests nog groen?"
 Klik 0: "De waarschuwing staat op twee plekken, met een 5 erin zonder naam. Alle tests slagen. Dat is mijn vangnet. Zonder tests ruim ik niet op."
 Klik 1: "Stap 1: 5 wordt MINIMUM, bovenaan. Alle tests: groen."
-Voor klik 2: "Stap 2: de vraag 'is het bijna op?' wordt een functie. Wie denkt dat het goed gaat?" Klik 2: rood! Ik typte > in plaats van <. "Test faalt. Ik repareer niet in iets wat rood is. Laatste stap terugdraaien."
+Voor klik 2: "Stap 2: de vraag 'is het bijna op?' wordt een functie. Wie denkt dat het goed gaat?" De klas voorspelt groen of rood en let op de regel die verandert en op de drie tests. Een leerling zegt waarom de laatste stap terug moet. Ik loop de code regel voor regel na en noem de waarden hardop. Klik 2: rood! Ik typte > in plaats van <. "Test faalt. Ik repareer niet in iets wat rood is. Laatste stap terugdraaien."
 Klik 3: de stap opnieuw, nu met <. Groen. De vraag staat op één plek.
 Klik 4: de namen: n wordt naam, a wordt aantal, l wordt lijst. Alle tests nog groen. De tests noemen alleen verkoop en bestel, dus die blijven staan.
 Slotzin: "Kleine stappen zijn niet traag. Grote stappen zijn traag: dan zoek je een fout in alles."
@@ -234,7 +237,7 @@ clicks: 1
 CONTROLE 2 (0:11 tot 0:12). Wisbordjes, tegelijk omhoog.
 Goed is A: voor de stap was alles groen, dus de fout zit in die stap. Bij opruimen mag het gedrag niet veranderen, dus de test heeft gelijk.
 Wie B of D kiest: de test is het bewijs, niet het probleem. Wie C kiest: dan stapelen de fouten op en is het zoekgebied straks alles.
-Minder dan 80% goed: slide 9 terug, klik 2 en 3.
+Heeft minder dan 80% het goed, laat dan slide 9 nog eens zien, klik 2 en 3.
 -->
 
 ---
@@ -291,7 +294,7 @@ clicks: 1
 CONTROLE 3 (0:14 tot 0:15). Wisbordjes, tegelijk omhoog.
 Goed is C: de lezer kan het doen.
 Wie A kiest: dat is uitleg van de code, voor een andere README (vwo). Wie B kiest: het gaat over de makers, niet over wat Dewi doet. Wie D kiest: Dewi leest geen code.
-Minder dan 80% goed: slide 11 terug, de vier vragen hardop, een leerling zegt bij elke optie welke vraag het beantwoordt.
+Heeft minder dan 80% het goed, ga dan terug naar slide 11: ik zeg de vier vragen hardop en een leerling zegt bij elke optie welke vraag het beantwoordt.
 -->
 
 ---
@@ -306,7 +309,8 @@ Minder dan 80% goed: slide 11 terug, de vier vragen hardop, een leerling zegt bi
 <Timer :minuten="7" />
 
 <!--
-ZELFSTANDIG WERKEN (0:15 tot 0:22). Eerst twee minuten staand overleg, zoals in P.5 en P.8: wat is af, wat staat nog open, waar kan ik hulp bij gebruiken?
+ZELFSTANDIG WERKEN (0:15 tot 0:22). Ik zeg de zes punten, ze gelden voor de drie stukken van de werktijd: wat (deel A, B en C, per route), hoe (in de groep, de eerste twee minuten van elk stuk zonder hulp), hoe lang (de timer op de slide), hulp (eerst de hulpkaart, dan een groepslid, dan ik), het werk (ik teken af bij P.9a en P.9b, deel D en E zijn huiswerk) en klaar (de README van een andere groep lezen).
+Eerst twee minuten staand overleg, zoals in P.5 en P.8: wat is af, wat staat nog open, waar kan ik hulp bij gebruiken?
 Dan werkblad deel A: de schatting van elke taak uit P.8 tegen de werkelijke tijd uit het logboek, en de bevroren lijst: wat is af, wat is open, wat wordt een bekend gebrek.
 Ik teken de bevroren lijst af (mijlpaal P.9a): zie het lesplan. Ik kijk daarbij ook of de eisenlijst en de functiekaarten zijn bijgewerkt (huiswerk van P.8). Voor de vergelijking: kwam de factor 1,5 uit? Meestal blijft er een afwijking over, en dat is een leerpunt voor een volgend project.
 Veel gezien: "nog één kleine functie". "Staat het op de lijst? Dan valt er iets af. Zo niet: idee voor later."
@@ -361,7 +365,7 @@ Ik teken af (mijlpaal P.9b): zie het lesplan.
 4. Wie test jullie in P.10, en wanneer?
 
 <!--
-EXIT-TICKET (0:45 tot 0:49). Eerst bewaren en delen (vastleggen en delen zoals in P.4). Dan op een briefje, alleen, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:45 tot 0:49). Na de les noteer ik per vraag het percentage goed en fout. Eerst bewaren en delen (vastleggen en delen zoals in P.4). Dan op een briefje, alleen, naam erop, inleveren bij de deur.
 1) Wel: fouten herstellen (zeker de blokkerende), opruimen, README. Niet: nieuwe functies. Een idee gaat op de lijst voor later. Doel 1.
 2) De laatste stap terugdraaien: de test heeft gelijk, het gedrag mocht niet veranderen. Doel 2.
 3) Wat is het en voor wie, hoe start je het, hoe doe je de hoofdtaak, wat kan het niet. Doel 3.

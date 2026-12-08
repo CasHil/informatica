@@ -6,13 +6,13 @@ Verwacht in ronde 1 (alleen de zender praat): de ontvanger mist bij kaart A stro
 
 ## Opdracht 1
 
-**a.** Stuk 2. De ontvanger gooit het tweede weg (hij heeft het al, het stuknummer laat dat zien) en bevestigt het toch weer.
+**a.** (T1) Stuk 2. De ontvanger gooit het tweede weg (hij heeft het al, het stuknummer laat dat zien) en bevestigt het toch weer.
 
-**b.** 4 + 2 = **6** stukken.
+**b.** (T1) 4 + 2 = **6** stukken.
 
-**c.** De ontvanger bevestigt eerst stuk 1, 2 en 4 (3 bevestigingen) en later stuk 2 en 3 (2 bevestigingen): **5** bevestigingen. Daarvan raakte **1** zoek (de bevestiging van stuk 2).
+**c.** (T1) De ontvanger bevestigt eerst stuk 1, 2 en 4 (3 bevestigingen) en later stuk 2 en 3 (2 bevestigingen): **5** bevestigingen. Daarvan raakte **1** zoek (de bevestiging van stuk 2).
 
-**d.** De zender zag alleen dat er geen bevestiging voor stuk 2 kwam. Hij kon niet zien of het stuk of de bevestiging kwijt was, dus hij stuurde het opnieuw.
+**d.** (T2) De zender zag alleen dat er geen bevestiging voor stuk 2 kwam. Hij kon niet zien of het stuk of de bevestiging kwijt was, dus hij stuurde het opnieuw.
 
 Veelgemaakte fouten: bij b 5 antwoorden (stuk 2 niet meegeteld omdat het was aangekomen); bij c 3 antwoorden (de latere bevestigingen vergeten); bij d zeggen dat de zender "stom" is in plaats van dat hij het niet kan zien.
 
@@ -25,15 +25,15 @@ Veelgemaakte fouten: bij b 5 antwoorden (stuk 2 niet meegeteld omdat het was aan
 | 3 | stuk 5 | 4 | geen | stuk 5 | 2 | de bevestiging van stuk 5 |
 | 4 | stuk 5 | 5 | geen | stuk 5 | 3 | geen |
 
-**a.** 4 rondes.
+**a.** (T1) 4 rondes.
 
-**b.** 5 + 2 + 1 + 1 = **9** stukken. Stuk 5 kwam twee keer aan (in ronde 3 en 4); de ontvanger gooit het tweede weg en bevestigt het weer.
+**b.** (T1) 5 + 2 + 1 + 1 = **9** stukken. Stuk 5 kwam twee keer aan (in ronde 3 en 4); de ontvanger gooit het tweede weg en bevestigt het weer.
 
 Veelgemaakte fouten: de worpen in een andere volgorde gebruiken (de reeks van 15 loopt van links naar rechts, ronde voor ronde); niet zien dat in ronde 3 het stuk wel aankomt maar de bevestiging niet; bij a 3 antwoorden omdat de laatste ronde alleen een dubbel stuk bevat.
 
 ## Opdracht 3
 
-**a.**
+**a.** (T1)
 
 | toepassing | TCP of UDP | reden |
 | --- | --- | --- |
@@ -42,27 +42,27 @@ Veelgemaakte fouten: de worpen in een andere volgorde gebruiken (de reeks van 15
 | een e-mail versturen | TCP | er mag geen woord kwijt |
 | een online spel | UDP | de positie van een halve seconde geleden hoeft niet meer opnieuw |
 
-**b.** Bevestigen en opnieuw sturen kosten tijd. Een stukje informatie dat na een halve seconde alsnog aankomt, is voor een spel waardeloos: het volgende stukje is al onderweg.
+**b.** (T2) Bevestigen en opnieuw sturen kosten tijd. Een stukje informatie dat na een halve seconde alsnog aankomt, is voor een spel waardeloos: het volgende stukje is al onderweg.
 
 Veelgemaakte fouten: "UDP is sneller" als enige reden (dat is waar, maar het gaat om waarom je het gat accepteert); alles TCP kiezen omdat het "veiliger" is (betrouwbaar is niet hetzelfde als beveiligd, dat komt in L4).
 
 ## Opdracht 4
 
-**a.** De zender stuurt stukken opnieuw terwijl de bevestiging nog onderweg is. Er komen onnodig dubbele stukken, dus meer verkeer.
+**a.** (T2) De zender stuurt stukken opnieuw terwijl de bevestiging nog onderweg is. Er komen onnodig dubbele stukken, dus meer verkeer.
 
-**b.** De zender wacht te lang. Een kwijt stuk wordt laat hersteld, dus alles loopt vertraging op.
+**b.** (T2) De zender wacht te lang. Een kwijt stuk wordt laat hersteld, dus alles loopt vertraging op.
 
-**c.** In beide gevallen ziet de zender alleen stilte: er komt geen bevestiging.
+**c.** (I) In beide gevallen ziet de zender alleen stilte: er komt geen bevestiging.
 
-**d.** De zender blijft het stuk opnieuw sturen, want hij ziet nooit een bevestiging. Het net loopt vol met dubbele stukken en de zender komt nooit verder.
+**d.** (I) De zender blijft het stuk opnieuw sturen, want hij ziet nooit een bevestiging. Het net loopt vol met dubbele stukken en de zender komt nooit verder.
 
 **e.** De bevestiging zegt wat is aangekomen, het stuknummer laat de ontvanger zien welk stuk het is. Zonder nummers kan hij een dubbel stuk niet van een nieuw onderscheiden en de volgorde niet herstellen.
 
 ## Opdracht 5
 
-**a.** `stuur_stuk(0)` geeft **1** terug: bij kans 0 raakt niets kwijt (`random.random() > 0` is bijna altijd `True`), dus het stuk komt de eerste keer aan en wordt bevestigd. `stuur_woord(0, 6)` geeft **6**.
+**a.** (T1) `stuur_stuk(0)` geeft **1** terug: bij kans 0 raakt niets kwijt (`random.random() > 0` is bijna altijd `True`), dus het stuk komt de eerste keer aan en wordt bevestigd. `stuur_woord(0, 6)` geeft **6**.
 
-**b.**
+**b.** (T2)
 
 ```python
 def gemiddeld(kans, stukken, herhalingen):
@@ -74,13 +74,13 @@ def gemiddeld(kans, stukken, herhalingen):
 
 De uitkomst van `gemiddeld(0.25, 6, 1000)` ligt telkens ongeveer tussen 10,4 en 11,0 (het gemiddelde over veel herhalingen is 10,67). Het verschilt per run omdat `random` elke keer anders is; met `random.seed(1)` vooraf is het wel steeds hetzelfde.
 
-**c. (vwo)** Per stuk is het verwachte aantal pogingen 1 / (1 − 0,25)² = 1 / 0,5625 = 1,78. Voor zes stukken: 6 × 1,78 = **10,67**. Dat komt overeen met b. Bij kans 0,5: 1 / 0,25 = 4 per stuk, dus 6 × 4 = **24** voor zes stukken. De reden voor het kwadraat: een poging slaagt alleen als het stuk én de bevestiging aankomen, dat is kans 0,75 × 0,75 = 0,5625.
+**c. (vwo)** (I) Per stuk is het verwachte aantal pogingen 1 / (1 − 0,25)² = 1 / 0,5625 = 1,78. Voor zes stukken: 6 × 1,78 = **10,67**. Dat komt overeen met b. Bij kans 0,5: 1 / 0,25 = 4 per stuk, dus 6 × 4 = **24** voor zes stukken. De reden voor het kwadraat: een poging slaagt alleen als het stuk én de bevestiging aankomen, dat is kans 0,75 × 0,75 = 0,5625.
 
 Veelgemaakte fouten: `random.random() < kans` gebruiken (dan wordt de kans op aankomst omgedraaid); de `return` binnen de `while` vergeten; bij c het kwadraat vergeten (6 / 0,75 = 8).
 
 ## Exit-ticket
 
-1. De zender wacht een tijd (de time-out) en stuurt het stuk opnieuw.
-2. 6 + stuk 2 opnieuw + stuk 4 opnieuw = **8**. Hij weet niet dat stuk 4 wel was aangekomen.
-3. Bijvoorbeeld videobellen of een online spel: een stukje dat te laat komt, is niets meer waard, dus wachten is erger dan een gat.
-4. Open vraag: sorteer op vraag 2.
+1. (R) Doel 1. De zender wacht een tijd (de time-out) en stuurt het stuk opnieuw. Veelgemaakte antwoorden: "hij stopt" of "hij stuurt het hele woord opnieuw".
+2. (T1) Doel 2. 6 + stuk 2 opnieuw + stuk 4 opnieuw = **8**. Hij weet niet dat stuk 4 wel was aangekomen. Veelgemaakte antwoorden: 7 (het stuk bij de verloren bevestiging niet meegeteld) en 6 (alleen de eerste keer).
+3. (T2) Doel 3. Bijvoorbeeld videobellen of een online spel: een stukje dat te laat komt, is niets meer waard, dus wachten is erger dan een gat. Veelgemaakte antwoorden: "TCP, want betrouwbaar is altijd beter" of "UDP, want sneller" zonder reden.
+4. Open vraag, geen label. Noteer wat leerlingen zeggen en gebruik het aan het begin van L1.4.

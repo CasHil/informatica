@@ -8,7 +8,7 @@ De lijst bij alle opdrachten:
 
 ## Opdracht 1
 
-**a.** Zoek 23.
+**a.** (T1) Zoek 23.
 
 | ronde | laag | hoog | midden | getal op midden | besluit |
 | --- | --- | --- | --- | --- | --- |
@@ -18,7 +18,7 @@ De lijst bij alle opdrachten:
 
 Aantal vergelijkingen: **3**. Ronde 4 blijft leeg.
 
-**b.** Zoek 90.
+**b.** (T1) Zoek 90.
 
 | ronde | laag | hoog | midden | getal op midden | besluit |
 | --- | --- | --- | --- | --- | --- |
@@ -31,7 +31,7 @@ Aantal vergelijkingen: **4**.
 
 ## Opdracht 2
 
-**a.** Zoek 60.
+**a.** (T1) Zoek 60.
 
 | ronde | laag | hoog | midden | getal op midden | besluit |
 | --- | --- | --- | --- | --- | --- |
@@ -42,15 +42,15 @@ Aantal vergelijkingen: **4**.
 
 Ronde 5 is er niet.
 
-**b.** `laag` = 10 en `hoog` = 9.
+**b.** (T1) `laag` = 10 en `hoog` = 9.
 
-**c.** `laag` is groter dan `hoog`: er is geen plek meer over waar 60 kan staan. In de code is de voorwaarde `laag <= hoog` dan niet meer waar, de lus stopt en de functie geeft -1 terug.
+**c.** (T1) `laag` is groter dan `hoog`: er is geen plek meer over waar 60 kan staan. In de code is de voorwaarde `laag <= hoog` dan niet meer waar, de lus stopt en de functie geeft -1 terug.
 
-**d.** 15. Lineair zoeken uit B1.2 bekijkt elk element. Een leerling die opmerkt dat je in een gesorteerde lijst al bij 72 kunt stoppen (11 vergelijkingen), heeft een goed punt. Geef daar een compliment voor.
+**d.** (T2) 15. Lineair zoeken uit B1.2 bekijkt elk element. Een leerling die opmerkt dat je in een gesorteerde lijst al bij 72 kunt stoppen (11 vergelijkingen), heeft een goed punt. Geef daar een compliment voor.
 
 ## Opdracht 3
 
-**a.**
+**a.** (T1)
 
 | aantal getallen | lineair (ergste geval) | binair (ergste geval) | halveren |
 | --- | --- | --- | --- |
@@ -61,17 +61,17 @@ Ronde 5 is er niet.
 
 Veelgemaakte fout: de laatste stap niet meetellen (3, 5, 8 en 19). Ook als er nog één element over is, moet je dat element bekijken.
 
-**b.** Lineair: 1 000 000 erbij. Binair: 1 erbij (21 in totaal).
+**b.** (T2) Lineair: 1 000 000 erbij. Binair: 1 erbij (21 in totaal).
 
-**c.** Voorbeeld van een goed antwoord: de contacten staan op alfabetische volgorde, dus de telefoon kan binair zoeken. Voor duizenden namen zijn dan maar een stuk of twaalf vergelijkingen nodig.
+**c.** (T2) Voorbeeld van een goed antwoord: de contacten staan op alfabetische volgorde, dus de telefoon kan binair zoeken. Voor duizenden namen zijn dan maar een stuk of twaalf vergelijkingen nodig.
 
 Punten om op te letten: de leerling noemt dat de lijst gesorteerd is, en dat het aantal stappen klein blijft.
 
 ## Opdracht 4
 
-**a.** `5`, `-1` en `14`.
+**a.** (T1) `5`, `-1` en `14`.
 
-**b.**
+**b.** (T2)
 
 1. Zoeken naar 99 met `laag = midden`:
 
@@ -87,7 +87,7 @@ Punten om op te letten: de leerling noemt dat de lijst gesorteerd is, en dat het
 2. Vanaf ronde 5 verandert er niets meer: (13 + 14) // 2 = 13, en `laag` wordt weer 13. De lus stopt nooit. Bij 23 gaat het goed omdat het doel gevonden wordt voordat `laag` en `hoog` naast elkaar staan.
 3. Eén voorbeeld dat goed gaat, bewijst niet dat de code klopt. Test ook de randen: het eerste element, het laatste element en een getal dat er niet in zit.
 
-**c.** Eén mogelijke oplossing:
+**c.** (T2) Eén mogelijke oplossing:
 
 ```python
 def binair_zoeken(lijst, doel):
@@ -110,7 +110,7 @@ Uitvoer met de grote lijst: `(999999, 20)` en `(-1, 20)`. Beide zoektochten zijn
 
 ## Opdracht 5
 
-**a.**
+**a.** (T2)
 
 | n | log₂ n | ⌊log₂ n⌋ + 1 | geteld in opdracht 3 |
 | --- | --- | --- | --- |
@@ -118,15 +118,15 @@ Uitvoer met de grote lijst: `(999999, 20)` en `(-1, 20)`. Beide zoektochten zijn
 | 15 | ongeveer 3,9 | 4 | 4 |
 | 500 | ongeveer 8,97 | 9 | 9 |
 
-**b.** Precies k. Bij 2ᵏ − 1 elementen blijven er na het bekijken van het midden aan beide kanten evenveel elementen over, namelijk 2ᵏ⁻¹ − 1. Dat is weer een lengte van dezelfde vorm. Zo ga je van 15 naar 7 naar 3 naar 1.
+**b.** (I) Precies k. Bij 2ᵏ − 1 elementen blijven er na het bekijken van het midden aan beide kanten evenveel elementen over, namelijk 2ᵏ⁻¹ − 1. Dat is weer een lengte van dezelfde vorm. Zo ga je van 15 naar 7 naar 3 naar 1.
 
-**c.**
+**c.** (I)
 
 1. Vóór de eerste ronde is `laag` = 0 en `hoog` de laatste plek. Dat is de hele lijst, dus als het doel erin zit, zit het daartussen.
 2. `laag = midden + 1` gebeurt alleen als het getal op `midden` kleiner is dan het doel. De lijst is gesorteerd, dus alle getallen op plek `midden` en lager zijn ook kleiner dan het doel. Daar kan het doel niet staan. Het staat dus, als het er is, van `midden + 1` tot en met `hoog`.
 3. Dan is er geen enkele plek meer van `laag` tot en met `hoog`. Het doel zit dus niet in de lijst, en -1 teruggeven is juist.
 
-**d.** Bijvoorbeeld:
+**d.** (T2) Bijvoorbeeld:
 
 - De lijst is niet gesorteerd en je zoekt maar één keer. Eerst sorteren kost meer dan één keer alles aflopen.
 - De lijst is heel kort. Bij vijf elementen scheelt het niets en is lineair zoeken eenvoudiger.
@@ -135,7 +135,7 @@ Ook goed: de gegevens komen één voor één binnen en je kunt niet naar het mid
 
 ## Opdracht 6
 
-Eén mogelijke oplossing:
+(I) Eén mogelijke oplossing:
 
 ```python
 laag = 1
@@ -160,6 +160,6 @@ Tien gokken zijn altijd genoeg: 1000, 500, 250, 125, 62, 31, 15, 7, 3, 1 zijn ti
 
 ## Exit-ticket
 
-1. In een gesorteerde lijst weet je na één vergelijking welke helft afvalt: alles links is kleiner, alles rechts is groter. Zonder volgorde weet je dat niet.
-2. 7 (100, 50, 25, 12, 6, 3, 1).
-3. Eigen antwoord. Gebruik deze antwoorden voor de start van B1.4.
+1. (R) In een gesorteerde lijst weet je na één vergelijking welke helft afvalt: alles links is kleiner, alles rechts is groter. Zonder volgorde weet je dat niet.
+2. (T1) 7 (100, 50, 25, 12, 6, 3, 1). Veelgemaakte antwoorden: 6 (de laatste vergelijking niet meegeteld), 50 (één keer halveren) en 100 (lineair denken).
+3. Eigen antwoord, geen label. Gebruik deze antwoorden voor de start van B1.4.

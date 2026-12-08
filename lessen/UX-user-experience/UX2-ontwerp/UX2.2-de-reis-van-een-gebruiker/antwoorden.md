@@ -2,13 +2,13 @@
 
 Voor de docent: uitwerkingen van alle opdrachten en de controlevragen, met veelgemaakte fouten. De apps en de personen zijn verzonnen. De cijfers van de gevoelslijn zijn een oordeel; er is geen enkel juist cijfer, maar de volgorde (waar zakt het het diepst) moet te verdedigen zijn met de rij Denkt.
 
-## Opdracht 0: Noor
+## Opdracht 0: Noor (T1)
 
 Er is geen goede lijn. Een passende lijn: zin 1 cijfer 2, zin 2 cijfer 3, zin 3 cijfer 1, zin 4 cijfer 3, zin 5 cijfer 5. De meeste leerlingen laten zin 3 diep zakken (account en framenummer); sommigen zetten zin 1 even laag, want de band is lek. Beide is goed. Het woord bij het laagste punt: account, framenummer, gedoe, onzeker.
 
 Wat je wilt horen bij het vergelijken: "Mijn lijn zakt ook bij het formulier." Het is geen fout als iemand zin 4 laag zet; vraag dan waarom, want het scenario zegt alleen dat ze niet weet hoe lang het duurt.
 
-## Opdracht 1: de reis van Daan
+## Opdracht 1: de reis van Daan (T1)
 
 | | 1 Broek past niet | 2 Retourregels zoeken | 3 Formulier invullen | 4 Pakket wegbrengen | 5 Wachten op geld |
 | --- | --- | --- | --- | --- | --- |
@@ -23,7 +23,7 @@ Ontwerpidee: een automatische mail na het wegbrengen: "Wij hebben je pakket ontv
 
 **Controle 4 (stap 3).** Goed: cijfer 2 en een woord als gefrustreerd, geërgerd, gedoe. Fout: cijfer 4 of 5 (de leerling kijkt naar wat Daan doet, niet naar wat hij denkt); een woord als "formulier" (dat is een voorwerp, geen gevoel). Bij cijfer 3: vraag welke zin uit het scenario dat gevoel rechtvaardigt.
 
-## Opdracht 2 tot en met 4: eigen reis
+## Opdracht 2 tot en met 4: eigen reis (opdracht 2 en 3: T1, opdracht 4a en 4b: T2)
 
 De uitwerking hangt af van het scenario van het tweetal. Controleer bij mijlpaal 1:
 
@@ -41,13 +41,13 @@ De uitwerking hangt af van het scenario van het tweetal. Controleer bij mijlpaal
 
 Een scenario uit UX2.1 met drie of vier zinnen levert vijf stappen op door een zin te splitsen (bijvoorbeeld "ze opent de app en moet inloggen" in twee stappen) of door de afloop toe te voegen. Een oorzaak mag in een eerdere stap zitten dan het dalpunt (zie de reservekaart). Dat is geen fout; het ontwerpidee hoort dan bij die eerdere stap.
 
-## Opdracht 5
+## Opdracht 5 (T2)
 
 **a.** Een tweede persona geeft vaak een ander dalpunt (iemand van 70 zakt eerder bij een klein lettertype, iemand die de dienst vaak gebruikt bij een stap die hij overbodig vindt). Het gaat om de redenering: elk dalpunt heeft zijn eigen oorzaak in de rij Denkt.
 
 **b.** Een tweede dalpunt met een tweede idee; de controle is dezelfde als bij 4a.
 
-## Opdracht 6 (vwo)
+## Opdracht 6 (vwo) (I)
 
 Een goede keuze noemt twee van drie: diepte van het dal (een cijfer 1 weegt zwaarder dan een 2), bereik (hoeveel van de persona's of van het scenario erdoor geraakt worden) en of een prototype het kan laten zien. Een leerling die kiest omdat het "leuker" is, krijgt de vraag: "Wat zie je in de test?"
 
@@ -76,7 +76,7 @@ De goede letters zijn A, B, C, D en bij moment 4 een eigen antwoord: ze volgen e
 
 ## Exit-ticket
 
-1. **Doet.** Ze klikt op Terug is zichtbaar gedrag.
-2. **Stap 2** (cijfer 1). Wie stap 5 zegt, kijkt naar het hoogste cijfer.
-3. Een idee dat de oorzaak aanpakt, met een meetteken: bijvoorbeeld "bij stap 2 een duidelijke titel boven het formulier; de tester vindt het formulier zonder zoeken, ik tel de tikken". Niet goed: "mooier maken", "meer uitleg" zonder iets wat je in de test ziet.
-4. Vrije reflectie; ik sorteer de briefjes op vraag 3.
+1. (R) **Doet** (doel 1). Ze klikt op Terug is zichtbaar gedrag. Veelgemaakte antwoorden: Voelt (ze is geïrriteerd) of Denkt.
+2. (T1) **Stap 2** (doel 2, cijfer 1). Veelgemaakte antwoorden: stap 5 (het hoogste cijfer, of het laatste punt) en stap 3 (het middelste).
+3. (T2) (doel 3) Een idee dat de oorzaak aanpakt, met een meetteken: bijvoorbeeld "bij stap 2 een duidelijke titel boven het formulier; de tester vindt het formulier zonder zoeken, ik tel de tikken". Veelgemaakte antwoorden: "mooier maken" en "meer uitleg" zonder iets wat je in de test ziet.
+4. (geen label) Vrije reflectie; ik sorteer de briefjes op vraag 3.

@@ -34,6 +34,7 @@ Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: B. Zoeken op naam loopt de hele lijst af (hoogstens 10 000). Een index opvragen is één stap: de computer weet waar vakje 500 ligt.
 Wie A kiest, draait de twee om. Wie C kiest, denkt dat je naar plek 500 moet lopen. Wie D kiest, rekent met het gemiddelde in plaats van het ergste geval.
 Vervolgvraag mondeling: "En als het een keten was?" Dan kost index 500 echt 501 stappen: je bekijkt alle knopen van de kop tot en met die met index 500 (B2.1).
+Ophaalvraag uit een eerdere unit, mondeling: "Een gesorteerde lijst van 1000 getallen: hoeveel vergelijkingen heeft binair zoeken (B1.3) hoogstens nodig?" (tien). Ik kies de leerling met een naamstokje, wacht minstens drie seconden en laat een tweede leerling het antwoord herhalen.
 -->
 
 ---
@@ -47,6 +48,7 @@ clicks: 4
 <!--
 VOORKENNIS 2 (0:03 tot 0:07). De tabel van B2.1, nu bij 10 000 in plaats van 1000, met de dictionary erbij. Eerst voorspellen: iedereen schrijft per rij de drie getallen op het wisbordje, daarna klik ik.
 Telregels van B2.1: een vakje of knoop bekijken is een stap, een element verplaatsen is een stap, een knoop maken of een wijzer aanpassen is een stap.
+Verbinding: dit is de tabel van B2.1, nu bij 10 000 en met de dictionary erbij.
 Rij 1: zoeken op naam. Lijst en keten lopen in het ergste geval alles langs: 10 000. Een dictionary vindt een sleutel in één stap. Dat is het gewone geval; hoe dat kan, komt in B2.6 aan bod (alleen vwo). Havo neemt het aan, zoals in D1.16.
 Rij 2: opvragen op index. Lijst 1: de vakjes liggen naast elkaar. Keten: van de kop langs de knopen; voor de laatste knoop 10 000. Dictionary: kan niet, er is geen index, alleen sleutels.
 Rij 3: toevoegen als de plek niet uitmaakt. Lijst: append, 1. Keten: voorin, een nieuwe knoop en de kop aanpassen, 2. Dictionary 1. Deze bewerking beslist bijna nooit de keuze.
@@ -65,7 +67,8 @@ clicks: 1
 <!--
 ONTDEKKEN (0:07 tot 0:09). Eerst voorspellen. Laat de klas een hand opsteken bij de structuur met de minste stappen. Tel de handen en noteer ze op het bord.
 Daarna klikken: dictionary, 1010 stappen. De lijst 10 000 010 en de keten 10 000 020: bijna tienduizend keer zoveel.
-Vraag: "Welke bewerking beslist? Het toevoegen of het zoeken?" Zoeken: 1000 × 10 000 is tien miljoen, toevoegen is 10.
+Zeg waarop de klas let: welke bewerking de meeste stappen kost.
+Vraag: "Welke bewerking beslist? Het toevoegen of het zoeken?" Zoeken: 1000 × 10 000 is tien miljoen, toevoegen is 10. Een leerling verklaart waarom de dictionary wint.
 -->
 
 ---
@@ -80,6 +83,7 @@ clicks: 1
 ONTDEKKEN (0:09 tot 0:11). Zelfde werkwijze: handen, tellen, dan klikken.
 De lijst wint met 5010 stappen. De dictionary kan het niet: je vraagt nummer 7 van de afspeellijst op, en een dictionary heeft geen index. De keten is bijna 10 000 keer zo traag.
 Dit is dezelfde dictionary die net won. Laat dat even bezinken: de beste structuur van duel 1 valt hier af.
+Zeg waarop de klas let: welke bewerking de dictionary hier niet heeft. Een leerling verklaart waarom de lijst wint.
 -->
 
 ---
@@ -92,6 +96,7 @@ clicks: 1
 
 <!--
 ONTDEKKEN (0:11 tot 0:14). Zelfde werkwijze. De klus: het overzicht "laatst geopend", het nieuwste bestand komt steeds voorin. Nu wint de keten, met 20 000 stappen, tegen ruim 100 miljoen voor de lijst.
+Zeg waarop de klas let: waar de lijst veel stappen voor nodig heeft. Een leerling verklaart waarom de keten hier wint.
 Een derde winnaar in drie duels. Vraag: "Welke structuur is de beste?" Laat de klas zelf zeggen dat die niet bestaat; het hangt af van wat je het vaakst doet.
 Zegt een leerling: "Zet het nieuwste dan achteraan met append en lees van achteren naar voren"? Geef die leerling gelijk: zo doet een programmeur het, en dan is de dure bewerking weg. Het duel telt de bewerking voorin invoegen zoals B2.1 die telde. Slim kiezen wat je bewaart en waar je het bewaart, is precies het onderwerp van vandaag.
 -->
@@ -115,14 +120,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Stappen tellen voor een mix van bewerkingen
-- Bij een situatie de vorm van de gegevens noemen
-- Een keuze onderbouwen met tellen en met elegantie
+- Uitrekenen: totaal stappen van een mix
+- Kiezen: eerst de vorm, dan de structuur
+- Onderbouwen: kiezen met tellen of elegantie
 
 </Stagger>
 
 <!--
 DOELEN (0:15 tot 0:16). Bewust na de duels: de klas heeft zelf gezien dat er geen beste structuur is.
+Per doel noem ik het werkwoord en hoe je het laat zien (het criterium): ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: elke app, elk spel en elke database kiest een structuur. Een verkeerde keuze maakt het programma traag of de code ingewikkeld. Dit is ook de vraag bij het kiezen van een representatie (C3).
 Wat er niet bij komt: geheugengebruik, en hoe een dictionary van binnen werkt (dat is B2.6, alleen vwo).
 -->
@@ -277,16 +283,25 @@ Minder dan 80% goed: nog één geval samen doen voor het zelfstandig werken.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2a, 2b en 3
-- Vwo: opdracht 2a, 2b, 3 en 5a
-- De rest is huiswerk
+- Opdracht 2a, 2b, 3; vwo ook 5a
+- Alleen; de eerste twee minuten geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Opdracht 6
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Ik kijk mee. De rest is huiswerk.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 2, 3 en 4 goed gingen.
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 2, 3 en 4 goed gingen.
+Ik zeg de zes punten: wat (de opdrachten per route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Wie bij controle 2, 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 2a.
 Alles op papier, een rekenmachine mag. Havo: 2a en 2b 4 minuten, opdracht 3 (zes situaties) 6 minuten. Vwo: 2a en 2b 3 minuten, opdracht 3 4 minuten, 5a 3 minuten.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Klaar? Opdracht 6.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Huiswerk: 2c en opdracht 4 voor iedereen (4c op de computer); vwo ook 5b en 5c.
 -->
 
@@ -304,7 +319,7 @@ EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. B
 Vraag 1 (doel 1), met de rekensom erbij: lijst 5000 × 10 001 + 5 × 1 = 50 005 005. Keten 5000 × 2 + 5 × 10 000 = 60 000. De keten wint.
 Vraag 2 (doel 2): een graaf (haltes zijn knopen, verbindingen zijn kanten, B2.4).
 Vraag 3 (doel 3): met 10 namen merk je het verschil in stappen niet; dan kies je de structuur die het best past bij de vorm: een lijst (elegantie).
-Ik sorteer de briefjes na de les op vraag 1. Wie dat fout heeft, doet opdracht 2 nog een keer als huiswerk.
+Ik sorteer de briefjes na de les op vraag 1 en noteer per antwoord het percentage. Wie dat fout heeft, doet opdracht 2 nog een keer als huiswerk. Is minder dan 80% goed, dan begin ik de volgende les met één wisbordvraag waarin de klas een mix uitrekent.
 -->
 
 ---

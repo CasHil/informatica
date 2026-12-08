@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Alle namen, titels en gegevens zijn verzonnen. Alles op dit werkblad doe je op papier, met potlood. In deze lijsten komt elke naam maar één keer voor als het om dezelfde persoon of hetzelfde ding gaat. In het echt kies je een nummer als sleutel, zoals in H1.2.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: de uitleenlijst van de bieb
 
 De schoolbieb houdt alle uitleningen bij in één lijst. In elke rij staat één uitlening.

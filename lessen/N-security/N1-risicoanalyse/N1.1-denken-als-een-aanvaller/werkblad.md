@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Alles op dit werkblad is verzonnen. Je schrijft op wat er mis kan gaan, zodat je het kunt voorkomen. Je probeert niets uit op een echt systeem.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 0: de slimme fietsenstalling (ontdekken, in de les)
 
 Je opent het slot met een qr-code in de app. Een camera kijkt mee. De beheerder ziet op een pagina wie er staat. Met een gebruiker, de app, een server met een database, het slot, de camera en de beheerder erbij.
@@ -17,7 +19,7 @@ Schrijf in tweetallen zoveel plekken op als je kunt waar iets mis kan gaan. Wees
 5. ................................................................
 6. ................................................................
 
-Zet een kruisje bij elke plek van jou die ook op de kaart van slide 4 stond.
+Zet een kruisje bij elke plek van jou die ook op de kaart van slide 5 stond.
 
 ## Wat je nu weet
 
@@ -81,11 +83,11 @@ kantine = [
 ]
 ```
 
-**a.** Hoeveel ingangen heeft de kantine? Tel ze, met de hand.
+**a.** (traceren) Hoeveel ingangen heeft de kantine? Tel ze, met de hand.
 
-**b.** De beheerder mag het menu alleen nog in de kantine zelf aanpassen. Die ingang vervalt. Hoeveel ingangen blijven er?
+**b.** (traceren) De beheerder mag het menu alleen nog in de kantine zelf aanpassen. Die ingang vervalt. Hoeveel ingangen blijven er?
 
-**c.** Wat is het nadeel van deze keuze? Schrijf één zin.
+**c.** (uitleggen) Wat is het nadeel van deze keuze? Schrijf één zin.
 
 ## Opdracht 4: Python, de teller (huiswerk)
 
@@ -105,13 +107,13 @@ def aantal_ingangen(systeem):
     return totaal
 ```
 
-**a.** Voorspel wat `print(aantal_ingangen(kantine))` laat zien. Controleer het in Python.
+**a.** (traceren) Voorspel wat `print(aantal_ingangen(kantine))` laat zien. Controleer het in Python.
 
-**b.** Voeg bij de kassa de ingang `"saldo opwaarderen"` toe (met `append`). Wat laat het programma nu zien? Klopt dat met wat je verwachtte?
+**b.** (schrijven) Voeg bij de kassa de ingang `"saldo opwaarderen"` toe (met `append`). Wat laat het programma nu zien? Klopt dat met wat je verwachtte?
 
-**c.** Schrijf een regel code die alleen het aantal ingangen van de app telt en print.
+**c.** (schrijven) Schrijf een regel code die alleen het aantal ingangen van de app telt en print.
 
-**d.** (vwo) Schrijf een functie `meeste_ingangen(systeem)` die de `"naam"` van het onderdeel teruggeeft met de meeste ingangen. Test hem met `kantine`. Wat geeft hij bij een gelijke stand?
+**d.** (schrijven, vwo) Schrijf een functie `meeste_ingangen(systeem)` die de `"naam"` van het onderdeel teruggeeft met de meeste ingangen. Test hem met `kantine`. Wat geeft hij bij een gelijke stand?
 
 ## Opdracht 5: kleiner is niet altijd beter (vwo)
 

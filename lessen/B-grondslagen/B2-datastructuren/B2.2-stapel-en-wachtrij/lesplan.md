@@ -24,19 +24,19 @@ Woorden in deze les: **stapel** (laatste erin, eerste eruit; LIFO), **wachtrij**
 
 Aan het eind van deze les kan de leerling:
 
-1. van een reeks bewerkingen op een stapel en op een wachtrij voorspellen in welke volgorde de getallen eruit komen en wat er nog in zit;
-2. een programma met `append`, `pop()` en `pop(0)` op een lijst voorspellen, en zo een stapel en een wachtrij op een lijst bouwen;
-3. het aantal stappen tellen voor eruit halen bij een stapel, een wachtrij op een lijst en een wachtrij als keten, en bij een gegeven situatie een stapel of een wachtrij kiezen.
+1. van een reeks bewerkingen op een stapel en op een wachtrij **voorspellen** in welke volgorde de getallen eruit komen en wat er nog in zit (toepassen). Je laat het zien door die volgorde voor een reeks op te schrijven;
+2. **voorspellen** wat een programma afdrukt dat met `append`, `pop()` en `pop(0)` een stapel of een wachtrij op een lijst bouwt (toepassen). Je laat het zien door de uitvoer en de inhoud van de lijst op te schrijven;
+3. het aantal stappen **tellen** voor eruit halen bij een stapel, een wachtrij op een lijst en een wachtrij als keten, en bij een gegeven situatie een stapel of een wachtrij **kiezen** (toepassen). Je laat het zien door de stappen in een tabel in te vullen en bij een situatie de regel te noemen.
 
 Waarom dit ertoe doet: bijna elk programma laat werk op zijn beurt wachten (een wachtrij: printopdrachten, berichten, verzoeken aan een server) of onthoudt wat het deed om het terug te kunnen draaien (een stapel: ongedaan maken, de terugknop). Eindterm B2 vraagt ook om de vergelijking: dezelfde regel op een lijst of op een keten bouwen, en zien dat de ene bouw bij een wachtrij van 1000 duizend keer zoveel stappen kost.
 
-De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de leerlingen vinden eerst de twee regels, zonder de woorden stapel en wachtrij.
+De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de leerlingen vinden eerst de twee regels, zonder de woorden stapel en wachtrij. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over de keten, wisbordjes | Schrijft een letter, steekt op |
+| 0:00 | Voorkennis activeren | 2 | Traceervraag over een lijst, wisbordjes; mondeling twee ophaalvragen | Schrijft een letter, steekt op |
 | 0:03 | Ontdekken | 3 | Twee dichte machines met dezelfde opdrachten, laat voorspellen | Gokt, voorspelt de tweede keer |
 | 0:09 | Ontdekken | 4 | Vraagt om de regel van elke machine in één zin | Schrijft de regel met de buur |
 | 0:11 | Ontdekken | 5 | De namen stapel en wachtrij, nu zie je wat erin zit | Zegt voor wat eruit komt |
@@ -53,19 +53,25 @@ De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de leerl
 | 0:34 | Zelfstandig werken | 16 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:46 | Afsluiting | 17, 18 | Exit-ticket, vooruitblik | Vult briefje in |
 
-Optelsom van de tijden (per rij van de tabel): 3 + 6 + 2 + 1 + 1 + 3 + 1 + 3 + 1 + 3 + 1 + 1 + 2 + 6 + 12 + 4 = 50 minuten.
+Samen (per rij van de tabel): 3 + 6 + 2 + 1 + 1 + 3 + 1 + 3 + 1 + 3 + 1 + 1 + 2 + 6 + 12 + 4 = 50 minuten.
+
+Het langste stuk uitleg achter elkaar is stap 3 op slide 11 en 12: 4 minuten, waarin de klas bij elke klik eerst het aantal stappen zegt.
 
 Loopt de les uit: sla slide 12 (de abstracte zin) over en zeg hem bij controle 3; het zelfstandig werken wordt 9 minuten en opdracht 4 voor havo wordt huiswerk. Controle 5 en het exit-ticket sla ik nooit over: daar zit doel 2, de enige plek waar de leerling zelf code voorspelt.
 
 ## Voorkennis activeren
 
-**Slide 2, 3 minuten.** Eén ophaalvraag uit B2.1: hoeveel stappen kost een nieuwe naam voorin in een keten van 1000? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
+**Slide 2, 3 minuten.** Een traceervraag uit D1.13, want deze les gaat over code: een lijst met drie namen, `append("Eva")` en dan `print(namen[len(namen) - 1])`. Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
 
-- Goed antwoord: B (2). Een nieuwe knoop met een wijzer naar de oude eerste, en de kop aanpassen.
-- Wie D (1001) kiest, past de rij-regel toe.
-- Wie C (1000) kiest, denkt dat je alles langs moet.
-- Wie A (1) kiest, vergeet de kop aan te passen.
-- Mondeling: "En bij een rij?" 1001. Dit heb ik straks bij slide 11 nodig.
+- Goed antwoord: B (Eva). Na `append` heeft de lijst vier namen, de laatste index is 3.
+- Wie A (Sam) kiest, pakt index 0 of denkt dat `append` voorin zet. Dat is voor `pop(0)` en `pop()` een slecht teken: ik loop slide 7 dan extra langzaam na.
+- Wie C (Daan) kiest, ziet de regel met `append` over het hoofd: de leerling loopt de code niet regel voor regel na.
+- Wie D kiest, gebruikt `len(namen)` zelf als index. Dat is de `IndexError` uit D1.13.
+
+Daarna twee ophaalvragen, mondeling, met een naamstokje en minstens drie seconden wachttijd:
+
+- Uit B2.1: "Een keten van 1000, een nieuwe naam voorin: hoeveel stappen?" Twee. "En bij een rij?" 1001. Dit heb ik straks bij slide 11 nodig.
+- Uit B1.7 (een eerdere unit): "Een algoritme is kwadratisch. De invoer wordt twee keer zo groot. Hoeveel keer zoveel stappen?" Vier. Dit heb ik straks bij opdracht 4b nodig. Zegt iemand "twee keer zoveel", dan haalt hij kwadratisch en lineair door elkaar.
 
 ## Uitleg in kleine stappen
 
@@ -78,7 +84,9 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 2 | 9 | Een wachtrij op een lijst: `append` en `pop(0)` | Geen `deque` |
 | 3 | 11, 12 | Dezelfde regel kost bij een andere bouw niet evenveel stappen: abstract tegenover bouw | Geen ringbuffer, geen O-notatie |
 
-**Ontdekken (slide 3 tot en met 5, 9 minuten).**
+**Verbinding:** op slide 11 tel ik eruit halen met dezelfde telregels als in B2.1: het opschuiven van een wachtrij op een lijst is hetzelfde opschuiven als bij voorin invoegen in een rij (vorige les naar deze les). Daarna zet ik de stappen bij verdubbeling naast de verdubbelproef van B1.7.
+
+**Ontdekken (slide 3 tot en met 5, 9 minuten).** Op slide 3 voorspelt de klas twee keer. Ik zeg waarop ze let: wat er als eerste uit A en uit B komt, en welke opdracht daar bij hoort. Na slide 4 verklaart een leerling het verschil tussen de machines.
 
 1. Slide 3 (6 minuten): twee dichte machines, A en B, krijgen dezelfde opdrachten: erin 1, erin 2, erin 3, eruit, erin 4, eruit, eruit, eruit. De klas ziet wat erin gaat en wat eruit komt. Voor klik 4 en voor klik 6 schrijft iedereen twee getallen op het wisbordje: wat komt eruit bij A, wat bij B? De eerste keer is het gokken. Klik 4 geeft A = 3 en B = 1. De tweede keer, na "erin 4", moet je een regel gebruiken: A = 4 en B = 2. Wie beide goed heeft, heeft de regels gevonden.
 2. Slide 4 (2 minuten): tweetallen schrijven de regel van A en van B in één zin. Een leerling leest voor. Goed is: A pakt het laatste dat erin ging, B het eerste.
@@ -88,7 +96,7 @@ Ik zeg tot slide 5 niets over borden of kassa's. Vragen die helpen: "Waarom 4 bi
 
 ## Voordoen (hardop denken)
 
-**Slide 7, 3 minuten: een stapel op een lijst.** Eén klik per regel. Ik zeg elke keer: "Wat komt erbij? Wat gaat eruit?"
+**Slide 7, 3 minuten: een stapel op een lijst.** Ik loop de code regel voor regel na en noem de waarden hardop: de inhoud van de lijst na elke regel en de waarde van x. Haakt een leerling af (hij zegt een verkeerd getal bij klik 4 of 6), dan teken ik de stapel als blokjes op het bord en doe ik die regel nog een keer. Eén klik per regel. Ik zeg elke keer: "Wat komt erbij? Wat gaat eruit?"
 
 | Klik | Wat ik zeg |
 | --- | --- |
@@ -107,7 +115,7 @@ Voor klik 4 en 6 vraag ik: "Welk getal komt eraf?" De klas zegt het voor.
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -135,22 +143,31 @@ Wat de foute antwoorden betekenen:
 
 **Slide 16, 12 minuten.** Begin pas als moment 3, 4 en 5 goed gingen. Ging moment 5 slecht, dan doe ik opdracht 1c eerst klassikaal en wordt opdracht 4 voor havo huiswerk.
 
+De instructie telt mee in de twaalf minuten en staat ook op de slide:
+
+- Wat: havo opdracht 2, 3 en 4; vwo opdracht 2, 4 en 5.
+- Hoe: alleen, op papier. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: twaalf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 7 (computer).
+
 Tijdsindeling per route (de computer is nodig voor opdracht 7; alles anders mag op papier):
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 2 | Dezelfde reeks door een stapel en een wachtrij | in de les | in de les | 4 (havo), 3 (vwo) |
-| 3 | Stapel of wachtrij kiezen, vier situaties | in de les | huiswerk | 3 |
-| 4 | Stappen tellen bij drie manieren van bouwen (4a) en het totaal voor 1000 klanten (4b, vraag 1 en 2); 4b vraag 3 en 4c zijn huiswerk | in de les | in de les | 5 (havo), 3 (vwo) |
-| 5 | `haakjes_kloppen` schrijven met een stapel | overslaan | in de les | 6 |
-| 6 | `omkeren` volgen met een spoortabel (de `while` is D1.7) | huiswerk | huiswerk | 6 |
-| 7 | Tijd meten: `pop(0)` tegen `deque` | extra | extra | 12 (met computer opstarten) |
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 2 | vastzetting | Dezelfde reeks door een stapel en een wachtrij | in de les | in de les | 4 (havo), 3 (vwo) |
+| 3 | verdieping | Stapel of wachtrij kiezen, vier situaties | in de les | huiswerk | 3 |
+| 4 | verdieping | Stappen tellen bij drie manieren van bouwen (4a) en het totaal voor 1000 klanten (4b, vraag 1 en 2); 4b vraag 3 en 4c zijn huiswerk | in de les | in de les | 5 (havo), 3 (vwo) |
+| 5 | synthese | `haakjes_kloppen` schrijven met een stapel | overslaan | in de les | 6 |
+| 6 | vastzetting | `omkeren` volgen met een spoortabel (de `while` is D1.7) | huiswerk | huiswerk | 6 |
+| 7 | verdieping | Tijd meten: `pop(0)` tegen `deque` | extra | extra | 12 (met computer opstarten) |
 
 Havo: 4 + 3 + 5 = 12 minuten. Vwo: 3 + 3 + 6 = 12 minuten. Wie bij vwo opdracht 5 niet af heeft, maakt hem thuis af.
 
 Huiswerk: havo ongeveer 12 minuten (opdracht 4b vraag 3 en 4c, opdracht 6, plus wat van opdracht 3 af is). Vwo ongeveer 25 minuten (3, 4b vraag 3 en 4c, 5 afmaken, 6).
 
-Ik loop eerst langs de leerlingen die bij moment 2 of 3 twijfelden.
+Ik loop eerst langs de leerlingen die bij moment 2 of 3 twijfelden. Wie bij moment 3, 4 of 5 onder de balk zat, werkt de eerste minuten met mij aan opdracht 2, de makkelijkste, en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 en 4 vraag ik "Hoe controleer je dat?", bij opdracht 3 en 5 "Wat is je volgende stap?".
 
 ## Afsluiting (exit-ticket)
 
@@ -160,7 +177,7 @@ Ik loop eerst langs de leerlingen die bij moment 2 of 3 twijfelden.
 2. Wat print het programma op de slide? (doel 2; antwoord: 5)
 3. Een wachtrij van 500 op een lijst: hoeveel stappen kost één keer `pop(0)`? (doel 3; antwoord: 500; wie wil, noemt de keten met kop en staart met 2 stappen)
 
-Na de les sorteer ik de briefjes op vraag 2. Wie 4 schrijft, haalt `pop(0)` en `pop()` door elkaar. Bij veel van die briefjes begin ik B2.3 met één extra wisbordvraag over `pop(0)`.
+Na de les noteer ik per antwoord het percentage. Vraag 1: 1 goed … %, fout … %. Vraag 2: 5 goed … %, 4 … % (`pop(0)` en `pop()` door elkaar), anders … %. Vraag 3: 500 goed … %, fout … %. Is minder dan 80% goed bij vraag 2, dan begin ik B2.3 met één extra wisbordvraag over `pop(0)`, voordat ik aan de nieuwe stof begin.
 
 Slide 18 is de vooruitblik: in een keten wijst elke knoop naar één volgende. Wat als elke knoop twee wijzers krijgt? Dan is het geen rij meer, maar een boom. Dat is B2.3.
 
@@ -173,21 +190,27 @@ Slide 18 is de vooruitblik: in een keten wijst elke knoop naar één volgende. W
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een stapel en een wachtrij zijn hetzelfde | Antwoord A bij moment 1, B bij moment 2 | Dezelfde reeks naast elkaar (slide 3 klik 8) |
-| `pop()` haalt het eerste element eruit | Antwoord 4 bij het exit-ticket | Slide 7: `pop()` pakt het laatste, `pop(0)` het eerste |
-| `pop` verwijdert alleen, het geeft niets terug | Schrijft `x = lijst.pop()` en denkt dat x leeg is | Slide 7, klik 4: x wordt 2 |
-| Eruit halen kost altijd één stap | Antwoord A bij moment 3 | Slide 11: opschuiven telt mee |
-| Een wachtrij op een lijst is snel, want Python is snel | Zegt dit bij slide 11 | Een snellere computer verandert 1000 stappen per keer niet in 2: het is de bouw. Zie opdracht 4c |
-| Een stapel moet een lijst zijn | Zegt dat de lijst de stapel is | Slide 12: de regel staat vast, de bouw kies je |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Stapel | stapel | Laatste erin, eerste eruit | Ongedaan maken in een tekenprogramma | De printopdrachten van de klas |
+| Wachtrij | wachtrij | Eerste erin, eerste eruit | De printopdrachten van de klas | De terugknop van een browser |
+| Bouw | bouw | Hoe je een stapel of wachtrij maakt, bijvoorbeeld op een lijst of als keten | Een wachtrij als keten met kop en staart | De regel zelf (eerste erin, eerste eruit) |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een stapel en een wachtrij zijn hetzelfde | Antwoord A bij moment 1, B bij moment 2 | De machines op slide 3 eerst laten voorspellen, voor ze een naam hebben | Dezelfde reeks naast elkaar (slide 3 klik 8) | Hypothese |
+| `pop()` haalt het eerste element eruit | Antwoord 4 bij het exit-ticket | Voor klik 4 en 6 op slide 7 laten zeggen welk getal eraf komt | Slide 7: `pop()` pakt het laatste, `pop(0)` het eerste | Hypothese |
+| `pop` verwijdert alleen, het geeft niets terug | Schrijft `x = lijst.pop()` en denkt dat x leeg is | Bij klik 4 zeggen dat `pop` twee dingen tegelijk doet | Slide 7, klik 4: x wordt 2 | Hypothese |
+| Eruit halen kost altijd één stap | Antwoord A bij moment 3 | Op slide 11 eerst het aantal stappen laten zeggen | Slide 11: opschuiven telt mee | Hypothese |
+| Een wachtrij op een lijst is snel, want Python is snel | Zegt dit bij slide 11 | Bij slide 9 klik 4 zeggen dat de 2 opschuift | Een snellere computer verandert 1000 stappen per keer niet in 2: het is de bouw. Zie opdracht 4c | Hypothese |
+| Een stapel moet een lijst zijn | Zegt dat de lijst de stapel is | Op slide 11 klik 4 de keten als andere bouw laten zien | Slide 12: de regel staat vast, de bouw kies je | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- B2.2` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, lege briefjes voor het exit-ticket (het programma van vraag 2 staat op slide 17).
-- Computers met Python voor opdracht 7, en voor wie opdracht 5 en 6 wil uitproberen (mag ook als huiswerk). In de les zelf gaat alles op papier.
+- Wisbordjes en stiften, lege briefjes voor het exit-ticket (het programma van vraag 2 staat op slide 17). Doel: bij elk controlemoment en het exit-ticket antwoordt iedereen (doel 1, 2 en 3).
+- Computers met Python voor opdracht 7 (dient doel 3: het verschil in stappen meten), en voor wie opdracht 5 en 6 wil uitproberen (mag ook als huiswerk). In de les zelf gaat alles op papier.
 - Foutmelding in de antwoorden (opdracht 5c, vwo): `IndexError: pop from empty list`. Dit is de tekst van Python 3.11 en nieuwer; op oudere versies is de tekst hetzelfde, maar staan er geen `^^^^`-tekens onder de regel in de traceback. Op de slides komt geen foutmelding voor.
 - Slide 3, 5, 7, 9 en 11 zijn animaties waarvan de stand alleen van het kliknummer afhangt: vooruit, terug en direct naar de slide springen geven hetzelfde beeld. Slide 5 begint na de vijfde opdracht van slide 3.
 - Dat `pop(0)` op een lijst alle andere elementen opschuift, is voor CPython juist (`list.pop(0)` kost n stappen). Opdracht 7 laat het meten; de getallen verschillen per computer.

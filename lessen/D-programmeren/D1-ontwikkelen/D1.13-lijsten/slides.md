@@ -30,6 +30,7 @@ clicks: 1
 VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.8. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is B: range begint bij 0 en de stop doet niet mee. Vijf getallen, van 0 tot en met 4.
 Wie A kiest, telt vanaf 1. Wie C kiest, laat de stop meedoen. Wie D kiest, ziet range als één getal.
+Tweede vraag mondeling, uit S.2: "Een vakje op het raster van de robot heette bijvoorbeeld C3. Waarom wijst zo'n naam precies één vakje aan?" (een letter en een nummer samen). Wie "gewoon omdat het zo heet" zegt, vraag ik wat er gebeurt als twee vakjes dezelfde naam hadden.
 Brug: "In D1.8 zei ik: computers tellen vanaf 0, en bij lijsten komt dat goed uit. Vandaag zie je waarom." Deze vijf getallen komen straks terug onder de vakjes.
 -->
 
@@ -79,7 +80,7 @@ Welk cijfer? 1
 <!--
 ONTDEKKEN (0:08 tot 0:10). Zo schrijft Python het idee van de klas: één naam, de vijf cijfers tussen rechte haken, en het nummer tussen rechte haken achter de naam. Drie regels, ook bij dertig cijfers.
 Voorspellen op het wisbordje: "Ik typ 1. Wat print dit?" Tegelijk omhoog. Geen norm: dit is een voorspelling. Ik verwacht vooral 7.
-Dan klikken: 5. "Wie had 7?" Ik laat de klas zelf zeggen wat er vreemd is: nummer 1 geeft het tweede cijfer. "Wat moet ik typen om de 7 te krijgen?" 0.
+Dan klikken: 5. De klas let op welk element bij nummer 1 hoort; een leerling zegt wat opvalt. "Wie had 7?" Ik laat de klas zelf zeggen wat er vreemd is: nummer 1 geeft het tweede cijfer. "Wat moet ik typen om de 7 te krijgen?" 0.
 Ik leg nog niet uit waarom. Wel de link met de ophaalvraag: ook range begon bij 0.
 -->
 
@@ -102,14 +103,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Elementen opvragen en veranderen met een index
-- De lengte bepalen en een IndexError verklaren
-- Een lijst laten groeien met append
+- Opvragen: elementen met een index
+- Bepalen: de laatste index met len
+- Voorspellen: de lijst na elke regel
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). De doelen komen bewust na de ontdekking: de klas heeft "naam plus nummer" dan zelf bedacht.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: bijna alle gegevens komen in rijen. De cijfers van een klas, de berichten in een chat, de nummers in een afspeellijst. Met een lijst bewaar je ze onder één naam, en met een index pak je er precies één uit.
 -->
 
@@ -140,7 +142,7 @@ const stappenI = [
 UITLEG stap 1 en VOORDOEN, hardop denken (0:12 tot 0:16). Eén nieuw idee: de index zegt hoeveel vakjes je opschuift vanaf het begin van de lijst. Het eerste element is nul stappen ver, dus index 0.
 Ik speel de computer, één klik per denkstap, de zinnen staan in het lesplan. Bij elke regel met haken dezelfde twee vragen: "Hoeveel stappen opzij?" "Wat zit daar?"
 Voor klik 2: "Welk vakje is cijfers[0]?" Voor klik 3 zegt de klas het antwoord voor. Voor klik 5: "Wat rekent de computer eerst uit?"
-Na klik 5: de indexen onder de vakjes zijn 0 1 2 3 4. Dat is precies range(5) van de ophaalvraag.
+Na klik 5: de indexen onder de vakjes zijn 0 1 2 3 4. Dat is precies range(5) van de ophaalvraag (verbinding met D1.8). De klas let op het aantal stappen; een leerling verklaart waarom cijfers[0] het eerste element is.
 Bewust nog niet: negatieve indexen en stukken uit een lijst.
 -->
 
@@ -191,6 +193,7 @@ const stappenL = [
 UITLEG stap 2 (0:18 tot 0:22). Eén nieuw idee: len geeft het aantal elementen, en omdat de index bij 0 begint, heeft het laatste element index len - 1.
 Voor klik 2: "Wat is de lengte van deze lijst?" Voor klik 3: "En welke index heeft het laatste vakje?" Laat het verschil vallen: 5 vakjes, maar de laatste index is 4.
 Voor klik 5 voorspellen, hardop: "De lijst heeft vijf elementen. Wat is cijfers[5]?" Veel leerlingen zeggen 9.
+De klas let op de stippellijn en een leerling verklaart waarom Python stopt.
 Klik 5: het vakje met de stippellijn bestaat niet. IndexError: de index valt buiten de lijst (out of range). Ik lees de melding voor van achter naar voren, zoals in D1.1.
 Bij een IndexError kijk je naar twee dingen: hoe lang is de lijst, en welke index vroeg je?
 -->
@@ -235,7 +238,7 @@ const stappenV = [
 <!--
 UITLEG stap 3 (0:24 tot 0:26). Eén nieuw idee: lijst[index] is een vakje zoals elk ander. Staat het links van de =, dan gaat er een nieuwe waarde in.
 Voor klik 2: "Welk vakje verandert, en wat gebeurt er met de 5?" Die is weg, net als bij een gewone variabele in D1.2.
-Voor klik 3: "Wat doet de computer eerst?" Eerst rechts uitrekenen, dan links bewaren. Dit is x = x + 1 uit D1.2, nu met een vakje van de lijst.
+Voor klik 3: "Wat doet de computer eerst?" Eerst rechts uitrekenen, dan links bewaren. Dit is x = x + 1 uit D1.2, nu met een vakje van de lijst. Dat is de verbinding met D1.2.
 De rest van de lijst blijft staan. De lijst is niet langer geworden.
 -->
 
@@ -265,6 +268,7 @@ const stappenA = [
 <!--
 UITLEG stap 4 (0:26 tot 0:29). Eén nieuw idee: een lijst kan groeien. append zet één element achteraan, en de lengte wordt één groter.
 Nieuw is ook de schrijfwijze met de punt. Ik zeg het voor als een zin: "scores, zet 12 achteraan." Eerst de lijst, dan de punt, dan wat de lijst moet doen.
+De klas voorspelt waar het nieuwe vakje komt en een leerling verklaart waarom daar.
 Voor klik 2: "Hoe lang is de lege lijst?" 0. Voor klik 3: "Waar komt de 30, en welke index krijgt hij?"
 Na klik 5: zo bouw je een lijst op als je vooraf niet weet wat erin komt, bijvoorbeeld met input in een lus (opdracht 3).
 Bewust nog niet: elementen weghalen of ertussen zetten, sorteren. Wie vraagt of scores[0] = 12 ook werkt bij een lege lijst: probeer het straks uit. Het geeft een IndexError, want vakje 0 bestaat nog niet.
@@ -319,14 +323,17 @@ Minder dan 80% goed: 1c samen op het bord, daarna pas zelfstandig werken.
 
 # Nu jij: werk verder op het werkblad
 
-- Havo: opdracht 2 en 3
-- Vwo: opdracht 3 en 5
-- Klaar? Opdracht 7
+- Havo: 2, 3. Vwo: 3, 5
+- Alleen; eerste twee minuten zonder hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Opdracht 7. Ik kijk mee
 
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:46). Alleen starten als controle 4 goed ging.
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 4 goed ging.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 7).
+Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 2. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 2 is op papier, opdracht 3 op de computer, opdracht 5 eerst op papier en dan op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Veel gezien bij opdracht 3: de lege lijst in de lus zetten (dan blijft er één element over), en boodschappen[3] voor het laatste element.
 Huiswerk havo, ongeveer 25 minuten: opdracht 4a tot en met 4c en opdracht 6a tot en met 6d. Huiswerk vwo, ongeveer 30 minuten: opdracht 4, 5e en 6.
@@ -363,7 +370,7 @@ print(rij)
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1) b. De index telt de stappen vanaf het begin, dus "a" heeft index 0. 2) Index 11. Index 12 bestaat niet: IndexError. 3) [2, 5, 6].
-Ik sorteer de briefjes na de les op vraag 1 en 2. De ophaalvraag van D1.14 gaat over len en de laatste index: bij veel fouten doe ik daar één extra voorbeeld op het bord.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 1 of 2, dan doe ik bij de ophaalvraag van D1.14 over len en de laatste index één extra voorbeeld op het bord.
 -->
 
 ---

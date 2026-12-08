@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............  Groep:
 
 Product van de groep: ......................................................
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: Pauzehap
 
 Pauzehap is de bestel-app van de kantine uit F1.3: je bestelt vooraf en haalt om 10:25 af.

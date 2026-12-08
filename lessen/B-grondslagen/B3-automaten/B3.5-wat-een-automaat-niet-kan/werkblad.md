@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Woorden: een **voorvoegsel** is het begin van een woord (het lege woord, a, aa, aaa, ...). Een **staart** is wat je erachter zet. De taal a<sup>n</sup>b<sup>n</sup> bestaat uit n keer a gevolgd door n keer b: het lege woord, ab, aabb, aaabbb, ...
 
 ## Opdracht 1: samen (het duivenhokargument)
@@ -84,11 +86,11 @@ def klopt(haakjes):
     return aantal == 0
 ```
 
-**a.** Voorspel eerst, draai dan: `klopt("(())")`, `klopt("()()")`, `klopt("())(")`, `klopt("(()")`, `klopt("")`.
+**a.** (traceren) Voorspel eerst, draai dan: `klopt("(())")`, `klopt("()()")`, `klopt("())(")`, `klopt("(()")`, `klopt("")`.
 
-**b.** `"(" * 1000` is een tekst van duizend keer `(`. Draai `klopt("(" * 1000 + ")" * 1000)`. Wat komt eruit? Wat is de grootste waarde die `aantal` onderweg krijgt?
+**b.** (traceren) `"(" * 1000` is een tekst van duizend keer `(`. Draai `klopt("(" * 1000 + ")" * 1000)`. Wat komt eruit? Wat is de grootste waarde die `aantal` onderweg krijgt?
 
-**c.** Welk onderdeel van dit programma kan een eindige automaat niet? Schrijf het in één zin op.
+**c.** (uitleggen) Welk onderdeel van dit programma kan een eindige automaat niet? Schrijf het in één zin op.
 
 ## Opdracht 6: extra (deelbaar door 3)
 

@@ -2,7 +2,9 @@
 
 Naam: ............................................  Klas: ..............
 
-Hulpkaart. Een patroon past bij een woord als het **hele** woord eraan voldoet.
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
+Een patroon past bij een woord als het **hele** woord eraan voldoet. Dit zijn de tekens:
 
 | teken | betekenis | voorbeeld |
 | --- | --- | --- |
@@ -20,11 +22,11 @@ Een Nederlandse postcode heeft vier cijfers en twee hoofdletters, zoals `1234 AB
 
 **a.** Het eerste cijfer doen we samen: `[1-9]`.
 
-**b.** Schrijf het hele patroon op: ........................................................
+**b.** (schrijven) Schrijf het hele patroon op: ........................................................
 
 ## Opdracht 2: patronen lezen
 
-Kruis aan of het woord past. Het hele woord moet passen.
+(traceren) Kruis aan of het woord past. Het hele woord moet passen.
 
 | patroon | woord | past? |
 | --- | --- | --- |
@@ -52,7 +54,7 @@ def past(patroon, tekst):
     return re.fullmatch(patroon, tekst) is not None
 ```
 
-**a.** Voorspel eerst, draai dan. Gebruik voor elke regel een print, zoals `print(past("ab*", "abbb"))`.
+**a.** (traceren) Voorspel eerst, draai dan. Gebruik voor elke regel een print, zoals `print(past("ab*", "abbb"))`.
 
 | patroon | woord | mijn voorspelling | uitkomst |
 | --- | --- | --- | --- |
@@ -63,7 +65,7 @@ def past(patroon, tekst):
 | `(ha)+` | hahah | | |
 | `a+b+` | aab | | |
 
-**b.** Test je postcodepatroon van opdracht 1b op deze woorden. Voorspel eerst.
+**b.** (traceren) Test je postcodepatroon van opdracht 1b op deze woorden. Voorspel eerst.
 
 | woord | mijn voorspelling | uitkomst |
 | --- | --- | --- |
@@ -80,15 +82,15 @@ Verzin zelf nog twee woorden die bij je patroon moeten passen, en twee die er ni
 
 Schrijf een patroon bij elke beschrijving. Test het met `past`.
 
-**a.** Een of meer keer `ha`, en eventueel een uitroepteken erachter: ha, haha!, hahaha. Patroon: ..............................
+**a.** (schrijven) Een of meer keer `ha`, en eventueel een uitroepteken erachter: ha, haha!, hahaha. Patroon: ..............................
 
-**b.** Een tijd zoals `9:05` of `12:30`: één of twee cijfers, een dubbele punt, en twee cijfers voor de minuten (tussen 00 en 59; de uren controleer je niet). Patroon: ..............................
+**b.** (schrijven) Een tijd zoals `9:05` of `12:30`: één of twee cijfers, een dubbele punt, en twee cijfers voor de minuten (tussen 00 en 59; de uren controleer je niet). Patroon: ..............................
 
-**c.** `ja` of `nee`, gevolgd door nul of meer uitroeptekens. Patroon: ..............................
+**c.** (schrijven) `ja` of `nee`, gevolgd door nul of meer uitroeptekens. Patroon: ..............................
 
-**d.** Een geldbedrag: één of meer cijfers, en eventueel een komma met precies twee cijfers erachter (12, 12,50 en 7,05 passen; 12,5 en ,50 niet). Patroon: ..............................
+**d.** (schrijven) Een geldbedrag: één of meer cijfers, en eventueel een komma met precies twee cijfers erachter (12, 12,50 en 7,05 passen; 12,5 en ,50 niet). Patroon: ..............................
 
-**e.** (extra) In B4.3 stond de regel voor een geheel getal in Python: `decinteger ::= nonzerodigit digit* | "0"+`. Schrijf die regel als patroon. Test: 0, 000 en 700 passen, 007 niet. Patroon: ..............................
+**e.** (schrijven, extra) In B4.3 stond de regel voor een geheel getal in Python: `decinteger ::= nonzerodigit digit* | "0"+`. Schrijf die regel als patroon. Test: 0, 000 en 700 passen, 007 niet. Patroon: ..............................
 
 ## Opdracht 5: patroon en automaat
 

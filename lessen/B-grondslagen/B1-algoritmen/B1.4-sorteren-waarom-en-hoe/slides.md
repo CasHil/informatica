@@ -32,6 +32,7 @@ Met binair zoeken. Schrijf de letter op je wisbordje.
 VOORKENNIS (0:00 tot 0:03). Ophalen uit B1.3. Iedereen schrijft, op mijn teken tegelijk omhoog.
 Goed is A: 1000, 500, 250, 125, 62, 31, 15, 7, 3, 1. Tien stappen.
 Wie B kiest, denkt aan het gemiddelde van lineair zoeken. Wie C kiest, aan lineair zoeken in het ergste geval. Wie D kiest, verwart het met een miljoen.
+Mondeling, uit D1.14, een traceervraag: kleinste = 7, dan voor elk getal in [9, 4, 6]: is het getal kleiner dan kleinste? Dan wordt kleinste dat getal. "Welke waarde heeft kleinste aan het eind?" Vier. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Wie 6 zegt, onthoudt de laatste in plaats van de kleinste.
 Mondeling: "En als diezelfde 1000 getallen door elkaar staan?" Binair kan niet, lineair kost tot 1000.
 "Van 1000 naar 10. Maar alleen als iemand eerst de volgorde maakt. Wie doet dat, en hoe?"
 -->
@@ -75,14 +76,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen wanneer sorteren loont
-- Sorteren door selectie met de hand uitvoeren
-- De wissel aanwijzen in Python
+- Beoordelen: loont sorteren? Geef een reden
+- Uitvoeren: schrijf de rij na elke ronde
+- Aanwijzen: de regels die wisselen
 
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). De doelen komen bewust na het kaartjesspel.
+DOELEN (0:12 tot 0:13). De doelen komen bewust na het kaartjesspel. Per doel een werkwoord en hoe je het laat zien: ik kom er bij de controle en het exit-ticket op terug.
 "Waarom? Binair zoeken is enorm snel, maar alleen als de lijst gesorteerd is. Je contacten, je bestanden en de producten in een webwinkel worden voortdurend gesorteerd. Vandaag leren we een manier om dat te doen, en wanneer het de moeite waard is."
 -->
 
@@ -99,7 +100,7 @@ UITLEG stap 1 en VOORDOEN, hardop denken (0:13 tot 0:19). Ronde 1 per vergelijki
 Bij elke ronde drie vragen: "Waar begint het ongesorteerde deel?" "Wat is daar de kleinste?" "Met welke plek wissel ik?"
 Klik 1 tot 6: het kaartspel van D1.14, met het wisbordje rechts. "Dat zie ik niet in één keer, dus ik doe wat de computer doet."
 Klik 7: wissel met plek 0. "Plek 0 is klaar: die kaart verhuist nooit meer."
-Vanaf klik 8 zegt de klas de kleinste voor ik klik.
+Vanaf klik 8 zegt de klas de kleinste voor ik klik. Waarop de klas let: de grenslijn en het wisbordje. Na klik 16 verklaart een leerling waarom de laatste kaart vanzelf goed ligt.
 Klik 15: 35 ligt al goed, geen wissel. Klik 16: de laatste kaart ligt vanzelf goed. Zes kaarten, vijf rondes.
 Loopt de les uit: ronde 2 tot 5 sneller, de klas zegt alleen de kleinste.
 -->
@@ -179,6 +180,7 @@ def plek_van_kleinste(lijst, start):
 
 <!--
 UITLEG stap 2 (0:28 tot 0:30). Eerst de functiekaart, zoals in D1.19. Erin: de lijst en de plek waar het ongesorteerde deel begint. Eruit: de plek van de kleinste in dat deel.
+Ik loop de code regel voor regel na met de rij van slide 6 (35, 29, 42, 18, 7, 13) en start 0, en noem de waarden hardop: plek_kleinste is 0, i is 1, lijst[1] is 29, kleiner dan 35, dus plek_kleinste wordt 1. Uitkomst: 4, net als op slide 6. Wie afhaakt, ziet eerst de grenslijn van slide 6 terug.
 Klik 1, regel 2: de kleinste tot nu toe is de eerste van het deel. We onthouden de plek, niet de waarde: straks moeten we weten waar hij ligt.
 Klik 2, regel 3: de rest van het deel, range(start, stop) uit D1.8.
 Klik 3, regel 4 en 5: kleiner dan wat ik heb? Dan onthoud ik deze plek. Het kaartspel van D1.14.
@@ -255,6 +257,7 @@ Een lijst van 1000 getallen. Hoeveel vergelijkingen hoogstens?
 
 <!--
 UITLEG stap 3 (0:34 tot 0:37). Eén nieuw idee: sorteren kost meer dan één keer zoeken, en loont pas als je vaak zoekt. Per regel eerst voorspellen, dan klikken.
+Waarop de klas let: hoe het aantal per regel verandert. Na klik 2 verklaart een leerling waarom ronde 1 al evenveel werk kost als één keer lineair zoeken.
 Klik 1: één keer lineair zoeken in 1000 getallen door elkaar: hoogstens 1000.
 Klik 2: "Wat kost alleen ronde 1 van sorteren door selectie?" 999: de eerste kaart is de kleinste tot nu toe, de andere 999 vergelijk je ermee. "Dat is al net zoveel werk als één keer lineair zoeken. En dan komen er nog 998 rondes." Zoek je één keer: niet sorteren.
 Klik 3: duizend keer zoeken zonder sorteren: duizend keer 1000 is een miljoen.
@@ -284,12 +287,21 @@ Minder dan 80% goed: de vorige slide nog een keer: regel 1 en 2 tegenover regel 
 
 - Havo: opdracht 2a en 5
 - Vwo: opdracht 3 en 6
-- Klaar? Opdracht 7
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Alleen. Klaar? Opdracht 7. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="7" />
 
 <!--
 ZELFSTANDIG WERKEN (0:39 tot 0:46). Alleen starten als controle 3 en 5 goed gingen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 7).
+Wie bij controle 3 of 5 fout had, werkt eerst met mij aan opdracht 1.
 Alles op papier. Huiswerk havo: 2b en 3. Huiswerk vwo: 2b, 4 (computer) en 5.
 Ik loop eerst langs wie twijfelde. Dat zie ik vaak: wisselen met plek 0 in plaats van met het begin van het ongesorteerde deel, en kaarten die verdwijnen. "Tel je kaarten: zijn het er nog zes?"
 -->
@@ -307,7 +319,7 @@ EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Vraag 2 voluit: een app zoekt elke seconde in dezelfde lijst van een miljoen namen. Waarom loont het om die één keer te sorteren?
 1: 1 4 6 7 3 en 1 3 6 7 4. (doel 2) Wie 1 6 4 7 3 schrijft, schuift op. Wie na ronde 2 al 1 3 4 6 7 schrijft, sorteert in zijn hoofd door.
 2: daarna binair zoeken, zo'n 20 vergelijkingen per zoekvraag in plaats van een miljoen; sorteren gebeurt maar één keer. (doel 1)
-Ik sorteer de briefjes op vraag 1.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 1, dan neem ik aan het begin van B1.5 extra tijd voor de wisbordvraag over ronde 1.
 -->
 
 ---

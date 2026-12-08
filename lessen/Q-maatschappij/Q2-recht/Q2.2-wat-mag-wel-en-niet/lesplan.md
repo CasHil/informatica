@@ -18,19 +18,19 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. bij een situatie zeggen of het computervredebreuk is, met de woorden toestemming en opzet;
-2. met vier vragen uitleggen of iemand schade moet vergoeden (aansprakelijkheid), ook zonder opzet;
-3. bij een gevonden gat in andermans systeem de goede stappen kiezen om het te melden.
+1. bij een situatie **bepalen** of het computervredebreuk is, met de woorden toestemming en opzet (toepassen). Je laat het zien door bij een situatie op te schrijven of er toestemming was en of het opzettelijk was;
+2. met vier vragen **uitleggen** of iemand schade moet vergoeden (aansprakelijkheid), ook zonder opzet (begrijpen). Je laat het zien door de vier vragen bij een situatie te beantwoorden;
+3. bij een gevonden gat in andermans systeem de goede stappen **kiezen** om het te melden (toepassen). Je laat het zien door te zeggen wat je wel en niet doet.
 
 Waarom dit ertoe doet: leerlingen bouwen en gebruiken systemen. Wie weet waar de grens ligt, maakt geen fout zonder het te willen, en weet wat te doen als er iets misgaat.
 
-De doelen komen op slide 6, na de ontdekking. Dat is bewust: de leerlingen vinden zelf dat toestemming en schade bepalen wat er gebeurt.
+De doelen komen op slide 6, na de ontdekking. Dat is bewust: de leerlingen vinden zelf dat toestemming en schade bepalen wat er gebeurt. De slide toont per doel het werkwoord en het criterium. Doel 1 wordt gecontroleerd bij moment 1 en 4, doel 2 bij moment 2 en 4, doel 3 bij moment 3 en 4. Vraag 2 van het exit-ticket vraagt de vier vragen te noemen; dat is lager dan het doel, en de toepassing zit in moment 2 en opdracht 2.
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over Q2.1, wisbordjes | Schrijft een letter, steekt op |
+| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over Q2.1 met wisbordjes, een mondelinge vraag over E2.1 | Schrijft een letter, steekt op, antwoordt |
 | 0:03 | Ontdekken | 3, 4 | Eén handeling in vier versies, per klik | Schrijft strafbaar ja of nee, vergelijkt |
 | 0:12 | Naam en leerdoelen | 5, 6 | Geeft de naam computervredebreuk, benoemt de doelen | Luistert |
 | 0:13 | Uitleg stap 1 en controle 1 | 7 | Wisbordvraag over toestemming | Schrijft, steekt op |
@@ -39,6 +39,8 @@ De doelen komen op slide 6, na de ontdekking. Dat is bewust: de leerlingen vinde
 | 0:28 | Begeleide inoefening en controle 4 | 14 | Drie situaties | Opdracht 1 met de buur |
 | 0:34 | Zelfstandig werken | 15 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:45 | Afsluiting | 16, 17 | Exit-ticket | Vult briefje in |
+
+Het langste stuk uitleg achter elkaar is slide 8 en 9 samen: 6 minuten, daarna volgt controle 2.
 
 Tijdsom: 3 + 9 + 1 + 3 + 8 + 4 + 6 + 11 + 5 = 50 minuten (voorkennis 3, ontdekken 9 inclusief de naam op slide 5, doelen 1, stap 1 3, stap 2 8, stap 3 4, begeleid 6, zelfstandig 11, exit 5).
 
@@ -52,6 +54,8 @@ Loopt de les uit: sla de uitleg over de manier van melden (slide 12) in tweeën 
 - Wie A kiest, kijkt alleen naar BY.
 - Wie C kiest, verwart ND met NC.
 - Wie D kiest, denkt dat betalen een voorwaarde is; geen licentie in Q2.1 vroeg dat.
+
+Mondelinge ophaalvraag uit E2.1, een eerdere unit: "Noem één van de drie eigenschappen van informatie die een aanval kan raken." Goed: vertrouwelijkheid, integriteit of beschikbaarheid. Ik wacht minstens drie seconden, kies een leerling met een naamstokje en laat een tweede leerling het in eigen woorden herhalen. Wie het niet weet, hoort het antwoord; bij Sam die chats leest, past vertrouwelijkheid.
 
 Verbinding met vandaag, hardop: "In Q2.1 vroegen we steeds: wie gaf toestemming? Die vraag nemen we mee naar computers, en dan komen schade en betalen erbij."
 
@@ -68,12 +72,14 @@ Elke stap brengt één nieuw idee. Tussen de stappen doet de leerling iets.
 | 2 | 8, 9 | Aansprakelijkheid: schade betalen kan ook zonder opzet, met vier vragen | Contractenrecht in detail, hoogte van schadebedragen |
 | 3 | 11, 12 | Een gevonden gat verantwoord melden, in vier stappen | Zelf zoeken naar gaten, de wettelijke beoordeling door het OM |
 
+**Verbinding:** op slide 2 en 7 zeg ik hardop dat toestemming in Q2.1 de grens was voor andermans werk en in deze les de grens is voor andermans computer (van de vorige les naar deze).
+
 **Ontdekken (slide 3 en 4, 8 minuten).**
 
 1. Slide 3: ik zet de scène neer. Daan loopt weg, zijn laptop staat aan, Sam zit ernaast.
 2. Slide 4, klik 1 tot en met 4: vier versies. Na elke versie krijgt de klas 30 seconden om op het blaadje "strafbaar, ja of nee" te schrijven, met een reden in drie woorden. Daarna tel ik met handen en schrijf de tellingen op het bord. Versie 1 en 3 verdelen de klas. Vraag bij versie 3: "Sam bedoelt het goed. Verandert dat iets?"
 3. Klik 5 tot en met 7: binnengedrongen zonder toestemming, schade, gevolg. Vergelijking met het blaadje: welke twee dingen veranderen er van versie tot versie? Antwoord: toestemming en schade.
-4. Een leerling zegt in eigen woorden wat Sam in versie 3 fout deed, ook al bedoelde hij het goed.
+4. Een leerling zegt in eigen woorden wat Sam in versie 3 fout deed, ook al bedoelde hij het goed. Voor het vergelijken zeg ik waar de klas op let: of Sam binnendringt en of er schade is. De leerling die versie 3 verklaart, kies ik met een naamstokje.
 
 ## Voordoen (hardop denken)
 
@@ -101,7 +107,7 @@ Ik zeg duidelijk: "Ik leer jullie niet om zelf te zoeken naar gaten in systemen 
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk en ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort, en pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -120,17 +126,26 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 15, 11 minuten.** Alleen starten als moment 4 goed ging. Valt het tegen, dan eerst opdracht 1 samen afmaken en alleen opdracht 2 laten doen.
+**Slide 15, 11 minuten.** Begin pas als moment 4 goed ging. Valt het tegen, dan eerst opdracht 1 samen afmaken en alleen opdracht 2 laten doen.
 
-| Opdracht | Inhoud | Minuten | Havo | Vwo |
-| --- | --- | --- | --- | --- |
-| 2 | Zes situaties: strafbaar, betalen, allebei of geen | 6 (havo), 5 (vwo) | in de les | in de les |
-| 3 | De vier vragen op een eigen gratis app | 5 | in de les | overslaan |
-| 4 | Leeftijd: wat verandert er omdat je 15 bent? | 3 | extra | in de les |
-| 5 | Is het eerlijk dat je strafbaar bent als je niets stuk maakt? | 3 | extra | in de les |
-| 6 | Meldpagina van een organisatie opzoeken (computer) | 15 (thuis) | huiswerk | huiswerk |
+De instructie telt mee in de elf minuten en staat ook op de slide:
 
-Geen computer nodig in de les. Huiswerk: opdracht 6 voor iedereen, ongeveer 15 minuten. Havo: opdracht 4 erbij als er in de les geen tijd voor was (ongeveer 3 minuten). Vwo: wat in de les niet af kwam. Per route ongeveer 15 tot 20 minuten.
+- Wat: havo opdracht 2 en 3; vwo opdracht 2, 4 en 5.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: elf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Opdracht 6 doe je thuis.
+- Klaar: opdracht 6.
+
+| Opdracht | Soort | Inhoud | Minuten | Havo | Vwo |
+| --- | --- | --- | --- | --- | --- |
+| 2 | vastzetting | Zes situaties: strafbaar, betalen, allebei of geen | 6 (havo), 5 (vwo) | in de les | in de les |
+| 3 | vastzetting | De vier vragen op een eigen gratis app | 5 | in de les | overslaan |
+| 4 | verdieping | Leeftijd: wat verandert er omdat je 15 bent? | 3 | extra | in de les |
+| 5 | synthese | Is het eerlijk dat je strafbaar bent als je niets stuk maakt? | 3 | extra | in de les |
+| 6 | verdieping | Meldpagina van een organisatie opzoeken (computer) | 15 (thuis) | huiswerk | huiswerk |
+
+Geen computer nodig in de les. Wie bij moment 4 fout had, werkt de eerste minuten met mij aan opdracht 1 en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 en 3 vraag ik "Hoe controleer je dat?" en bij 4 en 5 "Wat is je volgende stap?". Huiswerk: opdracht 6 voor iedereen, ongeveer 15 minuten. Havo: opdracht 4 erbij als er in de les geen tijd voor was (ongeveer 3 minuten). Vwo: wat in de les niet af kwam. Per route ongeveer 15 tot 20 minuten.
 
 ## Afsluiting (exit-ticket)
 
@@ -140,7 +155,7 @@ Geen computer nodig in de les. Huiswerk: opdracht 6 voor iedereen, ongeveer 15 m
 2. Noem de vier vragen over aansprakelijkheid (doel 2; antwoord: wat ging er mis, is het te verwijten, is er schade, komt de schade hierdoor)
 3. Hoe meld je een gevonden gat? (doel 3; antwoord: niet verder kijken, niets kopiëren of veranderen, melden bij de organisatie, niet online zetten)
 
-Na de les sorteer ik de briefjes op vraag 2. Wie twijfelt, krijgt de vier vragen bij de terugkoppeling nog eens. Slide 17 is de vooruitblik op Q3.1: wat kun je doen zodat gegevens niet lekken? Q3.1 begint met een ophaalvraag uit F3.1, niet uit Q2.2.
+Na de les sorteer ik de briefjes op vraag 2 en noteer ik per antwoord het percentage. Vraag 1: goed … %. Vraag 2: alle vier goed … %, drie goed … %, minder … %. Vraag 3: goed … %, "online zetten" of "kopiëren" genoemd als stap … %. Is minder dan 80% goed bij vraag 2, dan loop ik aan het begin van Q3.1, voor de ophaalvraag, de vier vragen nog één keer langs met het voorbeeld van de webshop. Wie twijfelt, krijgt de vier vragen bij de terugkoppeling nog eens. Slide 17 is de vooruitblik op Q3.1: wat kun je doen zodat gegevens niet lekken? Q3.1 begint met een ophaalvraag uit F3.1, niet uit Q2.2.
 
 ## Differentiatie havo/vwo
 
@@ -151,21 +166,26 @@ Na de les sorteer ik de briefjes op vraag 2. Wie twijfelt, krijgt de vier vragen
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Het is alleen strafbaar als je iets kapot maakt | Antwoord A bij controle 1 | Versie 2 op slide 4: geen schade, wel strafbaar |
-| Goede bedoelingen maken het goed | "Hij wilde het alleen vertellen" bij versie 3 | Slide 11: goede bedoelingen halen de toestemming niet weg |
-| Alleen strafbare zaken kosten geld | Antwoord C bij controle 2 | Twee sporen: strafrecht en aansprakelijkheid |
-| Wie een foutje maakt, hoeft nooit te betalen | Antwoord D bij controle 2 | De vier vragen: verwijtbaar en schade |
-| Een gat vinden betekent dat je het mag uitproberen | Antwoord C bij controle 3 | Slide 12, klik 1: niet meer doen dan nodig; en zelf zoeken zonder toestemming is versie 3 |
-| Als je jong bent, kan er niets gebeuren | Opmerking in de klas | Opdracht 4: vanaf 12 jaar kan je strafbaar zijn, vanaf 14 ben je zelf aansprakelijk |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Computervredebreuk | computervredebreuk | Opzettelijk en zonder toestemming binnendringen in andermans computer of systeem | Sam raadt het wachtwoord van Daan en leest zijn chats | Noor ziet per toeval een gat en meldt het meteen |
+| Aansprakelijkheid | aansprakelijkheid | Schade moeten vergoeden aan de ander, ook zonder opzet | Daan betaalt de bakker voor de verloren bestellingen | Een straf van de staat |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Het is alleen strafbaar als je iets kapot maakt | Antwoord A bij moment 1 | Versie 2 laten zien vóór de naam valt (slide 4) | Versie 2 op slide 4: geen schade, wel strafbaar | Hypothese |
+| Goede bedoelingen maken het goed | "Hij wilde het alleen vertellen" bij versie 3 | De klas versie 3 eerst zelf laten beoordelen (slide 4) | Slide 11: goede bedoelingen halen de toestemming niet weg | Hypothese |
+| Alleen strafbare zaken kosten geld | Antwoord C bij moment 2 | Strafrecht en aansprakelijkheid als twee sporen noemen (slide 8) | Twee sporen: strafrecht en aansprakelijkheid | Hypothese |
+| Wie een foutje maakt, hoeft nooit te betalen | Antwoord D bij moment 2 | De vier vragen bij elk voorbeeld doorlopen (slide 9) | De vier vragen: verwijtbaar en schade | Hypothese |
+| Een gat vinden betekent dat je het mag uitproberen | Antwoord C bij moment 3 | Zeggen dat ik niet leer zoeken naar gaten (slide 11) | Slide 12, klik 1: niet meer doen dan nodig; zelf zoeken zonder toestemming is versie 3 | Hypothese |
+| Als je jong bent, kan er niets gebeuren | Opmerking in de klas; opdracht 4 | De leeftijdsgrenzen in opdracht 4 laten opzoeken | Opdracht 4: vanaf 12 jaar kan je strafbaar zijn, vanaf 14 ben je zelf aansprakelijk | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- Q2.2` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, losse blaadjes voor slide 4, briefjes voor het exit-ticket.
-- Slide 4 gebruikt het eigen onderdeel `VierVersies`. Het beeld hangt alleen aan het kliknummer, dus vooruit, terug en springen geven hetzelfde.
+- Wisbordjes en stiften, losse blaadjes voor slide 4 (doel 1: eerst zelf voorspellen wat strafbaar is), briefjes voor het exit-ticket.
+- Slide 4 gebruikt het eigen onderdeel `VierVersies` (dient doel 1). Het beeld hangt alleen aan het kliknummer, dus vooruit, terug en springen geven hetzelfde.
 - Bronnen, stand 7 december 2026. Dit is geen juridisch advies; de les geeft hoofdregels.
   - Wetboek van Strafrecht, wetten.overheid.nl (BWBR0001854): artikel 138ab (computervredebreuk: wie opzettelijk en wederrechtelijk binnendringt in een geautomatiseerd werk). De tekst van lid 1 is bevestigd via de pagina van het Openbaar Ministerie (om.nl, wetsartikel computervredebreuk). Artikel 138b (belemmeren van gegevensverkeer) komt uit L4.1. nakijken: artikel 350a (gegevens vernielen of onbruikbaar maken) en artikel 326 (oplichting, bij een nepbericht om wachtwoorden te verzamelen); deze twee nummers staan niet in een geraadpleegde bron. De les noemt ze alleen in de sprekersnotities, nooit op een slide.
   - Burgerlijk Wetboek boek 6, wetten.overheid.nl (BWBR0005289): artikel 162 (onrechtmatige daad), artikel 74 (een afspraak niet nakomen), artikel 164 en 169 (jonger dan 14, ouders). De les vat dit samen in vier vragen in gewone woorden; het wetsartikel noemt vijf voorwaarden (onder andere dat de regel die je overtreedt, juist bedoeld moet zijn om dat soort schade te voorkomen).

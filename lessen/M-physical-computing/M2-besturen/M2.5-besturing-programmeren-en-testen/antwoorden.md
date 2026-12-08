@@ -2,6 +2,17 @@
 
 Alle programma's en uitkomsten zijn gedraaid met `materiaal/oplossing_*.py`, `sim_microbit.py` (de versie van M1.1) en `scenarios.py` (Python 3.13, op 7 december 2026 opnieuw gedraaid). De wereld is deterministisch: dezelfde invoer geeft steeds dezelfde uitkomst.
 
+## Niveau per opdracht (RTTI)
+
+| Opdracht | Niveau |
+| --- | --- |
+| 1a, de instellingen | (T1) |
+| 1b, van pijl naar regel | (T2) |
+| 1c, de acties | (T1) |
+| Stap 2, de testtabel | (T2) |
+| Stap 3, een fout inperken | (I) |
+| Voor vwo, het ronde-onderzoek | (I) |
+
 ## De uitwerkingen
 
 De drie programma's staan in `materiaal/`: [oplossing_kamer.py](materiaal/oplossing_kamer.py), [oplossing_plantenbak.py](materiaal/oplossing_plantenbak.py) en [oplossing_slagboom.py](materiaal/oplossing_slagboom.py). Andere uitwerkingen met dezelfde werking zijn goed. De kamer, in het kort:
@@ -139,7 +150,7 @@ Niveaus voor de regelvraag (0 tot 3): 0 kan het niet; 1 leest voor; 2 legt uit w
 
 ## Het exit-ticket
 
-1. Een goede regel is bijvoorbeeld `elif toestand == "aan" and graden > BOVEN:` met `toestand = "uit"` erna, die hoort bij de pijl van aan naar uit.
-2. Een test met een soort, wat je kiest, een verwachting en een uitkomst.
-3. Bijvoorbeeld: "BOVEN van 20 naar 20,5 veranderd: K2 ging van 115 naar 57." Eén verandering en een getal.
-4. Open vraag.
+1. (T1) Doel 1. Een goede regel is bijvoorbeeld `elif toestand == "aan" and graden > BOVEN:` met `toestand = "uit"` erna, die hoort bij de pijl van aan naar uit. Veelgemaakte foute antwoorden: een regel zonder voorwaarde of zonder toestand die verandert (alleen `pin1.write_digital(0)`), en een `if` waar een `elif` hoort, zodat de toestand twee keer kan verspringen.
+2. (T2) Doel 2. Een test met een soort, wat je kiest, een verwachting en een uitkomst. Veelgemaakte foute antwoorden: een test zonder verwachting vooraf, of zonder soort ("ik draaide het programma en het was goed").
+3. (I) Doel 3. Bijvoorbeeld: "BOVEN van 20 naar 20,5 veranderd: K2 ging van 115 naar 57." Eén verandering en een getal. Veelgemaakte foute antwoorden: twee dingen tegelijk veranderd, of "het werkt nu" zonder getal van de toets.
+4. Open vraag, geen label.

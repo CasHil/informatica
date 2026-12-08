@@ -33,6 +33,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.25 en P.10: bekend gebrek.
 Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: B. Wie C kiest, noemt waar het gebrek vandaan komt. Een tester kan ook een probleem vinden dat je oplost; dan is het geen gebrek meer.
 Wie A kiest, verwart het met een verzwegen fout: die telt tegen je, een opgeschreven gebrek telt voor je (zie P.1).
+Tweede vraag mondeling, uit D1.25: "Je gaf een demo met een voorbereide proef. Waarom schrijf je de invoer vooraf op?" (zodat er op het moment zelf niets misgaat). Ik kies de leerling met een naamstokje en wacht minstens drie seconden.
 Brug: "Vandaag vertel je wat je gemaakt hebt, aan een gebruiker die niets weet van jouw code. Wat moet die weten?"
 Waren er in de exit-tickets van P.10 veel oordelen? Zet er nu één om in een waarneming op het bord ("de tester snapt het niet" wordt "de tester typt het hele woord toevoegen"). Dat is het bewijs voor deel 3.
 -->
@@ -61,7 +62,7 @@ clicks: 7
 ONTDEKKEN (0:04 tot 0:08). Eén klik per zin. Klik 1 tot 3: pitch 1, over de techniek. Pauze, de klas schrijft op wat Ria nog niet weet.
 Klik 4 tot 7: pitch 2, over Ria. Bij elke klik gaat in de tabel een vraag op "ja".
 Vraag na klik 3: "Wat weet Ria nu?" (dat het in Python is; ze kan er niets mee). Na klik 7: "Welke pitch zou je als Ria willen horen? Waarom?"
-Laat de klas zelf zeggen: de tabel onder de pitch toont vier vragen die elke gebruiker heeft. Pitch 1 beantwoordt er geen.
+De klas let erop welke vragen op "ja" gaan; een leerling verklaart waarom pitch 1 er geen beantwoordt. Laat de klas zelf zeggen: de tabel onder de pitch toont vier vragen die elke gebruiker heeft. Pitch 1 beantwoordt er geen.
 Vragen die helpen: "Wat wil Ria als eerste weten?" "Waar zag je dat het werkt?"
 -->
 
@@ -84,15 +85,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een pitch van twee minuten geven
-- Zo opleveren dat een ander het kan gebruiken
-- Een presentatie beoordelen en feedback geven
+- Geven: een pitch in vier delen
+- Opleveren: een dossier voor twee lezers
+- Beoordelen: een kaart met top en tip
 
 </Stagger>
 
 <!--
 DOELEN (0:09 tot 0:10). De doelen komen bewust na de ontdekking.
 Doel 1: vier delen en een voorbereide proef. Doel 2: startinstructie, wat het kan en niet kan, code met README en tests. Doel 3: vier criteria, een top en een tip.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij de markt en het exit-ticket op terug.
 Waarom dit ertoe doet: een product is pas af als een ander het kan gebruiken zonder jou erbij, en een gebruiker beslist in twee minuten of hij het wil.
 -->
 
@@ -130,7 +132,7 @@ clicks: 1
 CONTROLE 1 (0:11 tot 0:12). Wisbordjes, tegelijk omhoog.
 Goed: D. Een zin met "testers deden" en een uitkomst is bewijs. Wie B kiest, verwart bewijs met laten zien: laten zien doe je zelf, bewijs komt van anderen.
 Wie A kiest, kijkt naar het begin van de pitch; dat is het probleem van de gebruiker, nog niet wat de test leerde.
-Minder dan 80% goed: nog drie zinnen op het bord: welk deel?
+Heeft minder dan 80% het goed, zet dan nog drie zinnen op het bord: welk deel?
 -->
 
 ---
@@ -142,7 +144,7 @@ clicks: 6
 <ZegWeg />
 
 <!--
-VOORDOEN (0:12 tot 0:15). Eén klik per feit. Ik denk hardop en vraag steeds hetzelfde: helpt dit Ria beslissen of ze het wil gebruiken?
+VOORDOEN (0:12 tot 0:15). Eén klik per feit. Voor elke klik voorspelt de klas: zeggen of weglaten? Ze let erop of het feit Ria helpt beslissen, en een leerling verklaart mijn keuze. Ik denk hardop en vraag steeds hetzelfde: helpt dit Ria beslissen of ze het wil gebruiken?
 Klik 1: "84 regels Python. Ria vraagt niet hoe lang het is. Laat ik weg. Als iemand ernaar vraagt, zeg ik het."
 Klik 2: "Drie testers kozen de dag zonder hulp. Dit is het bewijs dat de verbetering werkt. Zeggen."
 Klik 3: "Een lijst met dictionaries. Voor mij handig, voor Ria niets. Weglaten."
@@ -164,7 +166,7 @@ clicks: 1
 CONTROLE 2 (0:15 tot 0:16). Wisbordjes, tegelijk omhoog.
 Goed: B. De andere drie gaan over hoe het gebouwd is. Ria besluit op wat het voor haar doet.
 Wie A, C of D kiest, vertelt wat de maker mooi vindt. Vraag: "Wat zou Ria daarmee doen?"
-Minder dan 80% goed: nog twee feiten, ik zeg hardop "helpt dit haar beslissen?"
+Heeft minder dan 80% het goed, geef dan nog twee feiten en zeg ik hardop "helpt dit haar beslissen?"
 -->
 
 ---
@@ -218,7 +220,7 @@ clicks: 1
 CONTROLE 3 (0:18 tot 0:19). Wisbordjes, tegelijk omhoog.
 Goed: C. De code is voor de volgende maker (rechterkant), niet voor Ria. Een telefoonnummer is een vangnet, geen overdracht.
 Wie A kiest, zet de maker en de gebruiker door elkaar: terug naar slide 11.
-Minder dan 80% goed: samen de README van Kluslijst doorlopen (werkblad opdracht 3, voorbeeld in antwoorden).
+Heeft minder dan 80% het goed, loop dan samen de README van Kluslijst door (werkblad opdracht 3, voorbeeld in antwoorden).
 -->
 
 ---
@@ -256,7 +258,7 @@ CONTROLE 4 (0:21 tot 0:22). Wisbordjes, tegelijk omhoog.
 Goed: A. Een top noemt wat je zag en bij welk criterium: "Ik zag dat de proef de taak van Ria precies liet zien (criterium 2)."
 Een tip zegt wat je anders had gedaan, in dezelfde taal: "Zeg de bekende gebreken eerder." Geen oordeel over de mensen.
 Wie B, C of D kiest, schrijft een compliment of een algemene tip. Voor de markt: één voorbeeld voorlezen van een goede top en tip.
-Minder dan 80% goed: nog twee voorbeelden op het bord: top of niet?
+Heeft minder dan 80% het goed, zet dan nog twee voorbeelden op het bord: top of niet?
 -->
 
 ---
@@ -271,7 +273,7 @@ Minder dan 80% goed: nog twee voorbeelden op het bord: top of niet?
 <Timer :minuten="7" />
 
 <!--
-PRACTICUM, VOORBEREIDEN (0:22 tot 0:29). Alleen starten als controle 2 en 3 goed gingen. Werkblad opdracht 2 en 3.
+PRACTICUM, VOORBEREIDEN (0:22 tot 0:29). Begin pas als controle 2 en 3 goed gingen. Werkblad opdracht 2 en 3. Ik zeg de zes punten: wat (opdracht 2 en 3), hoe (in de groep, de eerste twee minuten schrijft iedereen zonder hulp), hoe lang (de timer, daarna twee rondes markt), hulp (hulpkaart, groepslid, ik), het werk (oplevering naar de afgesproken plek, ik kijk naar de pitch) en klaar (de pitch oefenen met de klok). Ik vraag "Hoe weet je dat dit Ria helpt beslissen?".
 Richttijd: 3 minuten de vier delen schrijven, 1 minuut de proef kiezen en oefenen, 1 minuut verdelen, 2 minuten het opleverdossier. Wie klaar is oefent de pitch met de klok.
 Ik loop langs de groepen: begint de pitch bij Ria en niet bij de code? Is de proef opgeschreven? Staat er een bekend gebrek?
 Groepen waar het opleverdossier leeg is: de oplevering is de eerste prioriteit; de pitch mag korter.
@@ -313,9 +315,9 @@ Om 0:45: "Laat de laatste feedbackkaart bij de groep achter."
 3. Schrijf een top en een tip
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:46 tot 0:50). Na de les noteer ik per antwoord het percentage. Op een briefje, naam erop, inleveren bij de deur.
 Vraag 1 (doel 1): eerste zin: voor wie en welk probleem, in de woorden van de gebruiker (geen "wij hebben ... gemaakt"). Vraag 2 (doel 2): bijvoorbeeld hoe je het start en wat het niet kan. Vraag 3 (doel 3): een top en een tip over één criterium van een groep die je zag.
-De groepen leveren ook het opleverdossier in op de afgesproken plek (werkblad opdracht 3, eerste regel). Ik lees de briefjes na de les.
+De groepen leveren ook het opleverdossier in op de afgesproken plek (werkblad opdracht 3, eerste regel). Is minder dan 80% goed bij vraag 1, dan begin ik P.12 met één voorbeeld van een eerste zin die bij de gebruiker begint.
 -->
 
 ---

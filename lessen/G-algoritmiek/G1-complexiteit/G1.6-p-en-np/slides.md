@@ -33,6 +33,7 @@ Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken.
 2^30 = 1 073 741 824, ruim een miljard. Wie A of B kiest, rekent 2 keer 30 of 30 keer 30: lineair of kwadratisch gedacht.
 Wie D kiest, schat 2^40. Vraag: "Wat verdubbelt er bij elke n erbij?" Het hele aantal.
 Dit getal heb ik zo nodig.
+Tweede vraag mondeling, uit B1.2: "Je zoekt met lineair zoeken in 1000 getallen. Hoeveel vergelijkingen in het ergste geval?" (1000). Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
 -->
 
 ---
@@ -77,6 +78,7 @@ clicks: 3
 
 <!--
 ONTDEKKEN (0:08 tot 0:10). Links staat wat controleren kost: elk getal één keer langs, dus n stappen.
+De klas let op het getal in de kolom alles proberen, tegenover controleren; een leerling verklaart waarom dat zo veel groter is.
 Voorspel: "Elk getal zit er wel of niet in. Hoeveel groepen zijn er bij 12 getallen?" Laat ze rekenen met wat ze net deden (2^30).
 Klik 1: 4096. Klik 2: 20 getallen geven ruim een miljoen. Klik 3: 30 getallen, ruim een miljard.
 Zeg: "Controleren groeit met n. Alles proberen groeit met 2^n." Eén voorstel nakijken is dus altijd klein werk.
@@ -121,15 +123,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Bij een probleem het voorstel en de controle benoemen
-- Uitleggen wat P en NP zijn
-- Zeggen wat de vraag P = NP inhoudt
+- Uitleggen: voorstel en controle, met stappen
+- Uitleggen: P en NP, met een voorbeeld
+- Uitleggen: de vraag P = NP
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). Waarom dit ertoe doet: veel problemen waar bedrijven en wetenschap op stuklopen (roosters, routes, vouwen van eiwitten) zijn van dit soort.
 Hoe de wereld ze aanpakt en welke vraag al ruim vijftig jaar open staat, weet je na deze les.
+Per doel een werkwoord en hoe je het laat zien: daar kom ik bij de controlemomenten en het exit-ticket op terug.
 -->
 
 ---
@@ -150,6 +153,8 @@ def controleer(getallen, keuze, doel):
 
 <!--
 UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: controleren is een lus die één keer langs de getallen gaat.
+Verbinding: de lus is dezelfde controle als wat de klas op slide 4 met pen deed: som op papier en code zijn twee weergaven.
+Ik loop de code regel voor regel na en zeg de waarden van som hardop. Haakt een leerling af, dan reken ik Daans groep nog eens op papier.
 De lijst keuze zegt per getal True (in de groep) of False. Voor Daan: [False, False, True, False, True, False, True, False, False, True, False, True].
 Klik 1, hardop: "Ik loop langs elk van de twaalf getallen. Zit het in de groep? Dan tel ik het erbij. Twaalf keer kijken, hoogstens twaalf keer optellen."
 Klik 2: "Aan het eind vergelijk ik met het doel. Dat is alles."
@@ -221,6 +226,7 @@ clicks: 4
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 3 (0:23 tot 0:28). Doel 2. Per rij: eerst iedereen op het wisbordje "P of NP" (kort), dan klikken.
+De klas let op wat het voorstel is en of ik het snel kan controleren; een leerling verklaart waarom de uitkomst klopt.
 Ik doe rij 1: "Sorteren vind ik zelf snel. Dus P. En dus ook in NP."
 Wij doen rij 2 en 3: "Wat is het voorstel? Kan ik het snel controleren? Kan ik het snel vinden?"
 Rij 3 is de vraag "is er een rugzak met minstens 500 punten?". Jij doet rij 4 alleen: de klas schrijft. Antwoord: een vraagteken: niet snel te controleren, voor zover bekend. "Is dit de kortste?" vraagt om alle andere rondreizen te vergelijken. "Is er een rondreis onder 900 km?" is de ja-nee-vorm die wel te controleren is. Let op: de kortste route van A naar B (B1.9) is iets anders en zit gewoon in P.
@@ -282,15 +288,23 @@ Daarna pas zelfstandig werken.
 # Nu jij: werk alleen verder op het werkblad
 
 - Opdracht 1 voor iedereen
-- Basis: opdracht 2
-- Verdieping: opdracht 3
+- Basis: opdracht 2, verdieping: opdracht 3
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? De opdracht van de andere route. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Alleen starten als controle 3 tot en met 5 goed gingen.
 Opdracht 1: 6 minuten. Daarna basis opdracht 2 (6 minuten) of verdieping opdracht 3a en 3b (5 minuten, de rest is ruimte om af te ronden).
-Opdracht 4 (Python) en 5 (verdieping) zijn huiswerk. Ik loop eerst langs wie bij de wisbordjes twijfelde.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (de opdracht van de andere route).
+Opdracht 4 (Python) en 5 (verdieping) zijn huiswerk. Wie bij controle 3, 4 of 5 fout had, werkt eerst met mij aan de eerste regel van opdracht 1. Daarna loop ik rond en vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 -->
 
 ---
@@ -302,7 +316,7 @@ Opdracht 4 (Python) en 5 (verdieping) zijn huiswerk. Ik loop eerst langs wie bij
 3. Wat is de open vraag?
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Doel 1 tot en met 3.
+EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Doel 1 tot en met 3. Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik de volgende vwo-les met één voorbeeld van een probleem in P dat ook in NP ligt.
 Goed: 1 een kleur per gebied, kijk bij elke grens of de kleuren verschillen. 2 P is snel te vinden, NP is een voorstel snel te controleren, P ligt binnen NP. 3 Is P gelijk aan NP: is alles wat je snel controleert ook snel te vinden.
 -->
 

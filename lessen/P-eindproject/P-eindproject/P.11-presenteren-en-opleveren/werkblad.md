@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............  Groep:
 
 Product van de groep: ......................................................
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: jij bent Ria
 
 Je hoort twee pitches over Kluslijst. Schrijf bij elke pitch op wat je als Ria nog niet weet.

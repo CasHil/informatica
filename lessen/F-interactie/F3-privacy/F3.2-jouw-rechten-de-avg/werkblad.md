@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Alle personen en bedrijven op dit blad zijn verzonnen.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: wat wil jij eisen?
 
 Schrijf bij elke situatie in één zin wat je zou willen kunnen eisen, **voordat** de klas de naam ziet. Vul de laatste kolom in na de klik.

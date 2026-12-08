@@ -10,7 +10,7 @@
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | E1.8 Het web: client, server en HTTP |
 | **Volgende les** | E2.1 Wat kan er misgaan? Bedreigingen |
-| **Voorkennis** | de drie lagen fysiek, logisch en toepassing (E1.1), het besturingssysteem (E1.4), vertalen naar machinecode (E1.5), pakketjes (E1.6), adressen, DNS en routers (E1.7), verzoek, antwoord en statuscode (E1.8) |
+| **Voorkennis** | de drie lagen fysiek, logisch en toepassing (E1.1), het besturingssysteem (E1.4), vertalen naar machinecode (E1.5), pakketjes (E1.6), adressen, DNS en routers (E1.7), verzoek, antwoord en statuscode (E1.8), een functie die een andere functie aanroept en een antwoord terugkrijgt (D1.11) |
 
 **Aansluiting op E1.1 en E1.6.** Deze les blijft bij de drie lagen van E1.1: kabels, radio en chips horen bij de fysieke laag, het besturingssysteem en wat het voor het netwerk doet bij de logische laag, en apps bij de toepassingslaag. E1.6 legde zelf de vier netwerklagen naast die drie: de laag toepassing is de toepassingslaag, transport en internet zijn software in het besturingssysteem (logische laag), en verbinding is wifi of kabel (fysieke laag). Op slide 9 (klik 4) zeg ik dat: HTTP is de afspraak van de laag toepassing, IP die van de laag internet. Routers zijn zelf ook computers met lagen; die teken ik niet uit. **Keuze:** de database van een dienst zit in de toepassingslaag (het is software van de dienst zelf), de schijf is fysiek. Het lesplan en het werkblad zeggen dat expliciet, omdat andere bronnen hem anders indelen. Het begrip stuurprogramma komt uit E1.1.
 
@@ -18,13 +18,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. een app ontleden: de onderdelen op de telefoon en op de server noemen en in de fysieke, de logische of de toepassingslaag zetten;
-2. uitleggen hoe één actie (een tik) door de lagen reist: omlaag op de telefoon, over het netwerk, omhoog en omlaag op de server, en terug, waarbij een laag alleen met zijn buren praat;
-3. met de lagen bepalen in welke laag een storing zit, of welke laag verandert bij een wijziging.
+1. de onderdelen van een app op de telefoon en op de server **indelen** in de fysieke, de logische of de toepassingslaag (toepassen). Je laat het zien door bij een berichten-app een onderdeel per laag te noemen;
+2. **uitleggen** hoe één actie (een tik) door de lagen reist: omlaag op de telefoon, over het netwerk, omhoog en omlaag op de server, en terug, waarbij een laag alleen met zijn buren praat (begrijpen). Je laat het zien door de lagen op te noemen waar een bericht doorheen gaat;
+3. met de lagen **bepalen** in welke laag een storing zit, of welke laag verandert bij een wijziging (toepassen). Je laat het zien door bij "één app doet niets, de rest werkt" de laag te noemen.
 
 Waarom dit ertoe doet: elke app is een stapel van onderdelen op twee computers. Wie ze kan ontleden, ziet waar iets stuk is en wat er verandert bij een update. Het is ook de bril (A2) waarmee we in E2 kijken naar wat er kan misgaan.
 
-De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de leerlingen zetten eerst zelf de reis van één tik in volgorde en zien daarna dat die reis lagen heeft.
+De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de leerlingen zetten eerst zelf de reis van één tik in volgorde en zien daarna dat die reis lagen heeft. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -40,6 +40,8 @@ De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de leerl
 | 0:34 | Zelfstandig werken | 15 | Loopt rond | Werkblad, eigen route |
 | 0:46 | Afsluiting | 16, 17 | Exit-ticket met terugblik op E1 | Vult briefje in |
 
+Het langste stuk uitleg achter elkaar is stap 2 op slide 9: 4 minuten, met een voorspelling vooraf en controle 2 erna.
+
 Tijdsom: 3 (voorkennis) + 9 (ontdekken) + 1 (doelen) + 4 (stap 1 en controle 1) + 5 (stap 2 en controle 2) + 4 (stap 3 en controle 3) + 8 (begeleide inoefening met controle 4) + 12 (zelfstandig) + 4 (afsluiting) = 50 minuten.
 
 **Loopt de les uit?** Eerst vervalt slide 11 (storingen met Voorspel): ik doe één voorbeeld mondeling en ga direct naar controle 3. Daarna kort ik het zelfstandig werken in: opdracht 4 (havo) en 5 (vwo) worden huiswerk. Ontdekken en exit-ticket sla ik nooit over.
@@ -53,6 +55,9 @@ Tijdsom: 3 (voorkennis) + 9 (ontdekken) + 1 (doelen) + 4 (stap 1 en controle 1) 
 - Wie C kiest, haalt het besturingssysteem en de apps door elkaar: een app doet iets voor jou, het besturingssysteem doet iets voor de apps.
 - Wie D kiest, is de drie lagen vergeten: terug naar E1.1.
 - Vervolgvraag, mondeling: "En de browser?" (toepassingslaag).
+- Tweede vraag, mondeling, uit D1.11: "Een functie roept een andere functie aan. Waar komt het antwoord van de tweede functie terecht?" Goed: bij de functie die haar aanriep, via `return`. Dat is straks de reis omlaag en weer omhoog: elke laag vraagt de laag eronder en krijgt het antwoord terug. Zegt een leerling "op het scherm", dan zeg ik het antwoord en ga ik door.
+- Uitkomst van het exit-ticket van E1.8: was minder dan 80% goed bij vraag 2, dan vraag ik mondeling: "Bij een 4xx ligt het aan de vrager en bij een 5xx aan de server. Welke is 404?" (de vrager). Dat kost een halve minuut.
+- Ik wacht na elke mondelinge vraag minstens drie seconden en kies de leerling met een naamstokje.
 
 ## Uitleg in kleine stappen
 
@@ -73,6 +78,10 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 4. Slide 5: de klas zegt de ontdekking in eigen woorden: omlaag, over het netwerk, omhoog.
 
 De goede volgorde: F, C, H, A, J, D, B, I, E, G.
+
+**Verbinding:** op slide 4 zeg ik dat de reis van de kaartjes de drie lagen van E1.1 volgt (omlaag, over het netwerk, omhoog), en op slide 9 (klik 4) koppel ik HTTP en IP aan E1.6, E1.7 en E1.8 (van vorige lessen naar deze app).
+
+**Demo's (slide 9 en 11).** De klas voorspelt eerst: op slide 9 of de app rechtstreeks met de wifi-chip praat, op slide 11 welke laag het is. Ik zeg waarop ze letten: op slide 9 op wie met wie praat, op slide 11 op wat nog wel werkt. Daarna verklaart een leerling waarom de app de wifi-chip niet zelf bedient.
 
 ## Voordoen (hardop denken)
 
@@ -98,7 +107,7 @@ Ik maak één keuze hardop: "De database zet ik in de toepassingslaag: hij hoort
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -125,15 +134,26 @@ Wat de foute antwoorden betekenen:
 
 **Slide 15, 12 minuten.** Alleen starten als moment 3 en 4 goed gingen. Anders eerst 1c klassikaal en de tijd inkorten.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 2 | Wie vraagt wat aan wie | in de les (a en b) | in de les (alleen a) | 3 (vwo 2) |
-| 3 | Waar zit de storing | in de les (a tot en met d) | in de les (a tot en met d) | 4 (vwo 3) |
-| 4 | Wat verandert er | in de les | extra | 5 |
-| 5 | Eigen app ontleden, database, grenzen van drie lagen | extra | in de les (a en b), c als huiswerk | 7 |
-| 6 | Zelf een app ontleden | huiswerk | huiswerk | 15 |
+De instructie telt mee in de twaalf minuten en staat ook op de slide:
+
+- Wat: havo opdracht 2, 3 en 4; vwo opdracht 2, 3 en 5.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: twaalf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat huiswerk heet, doe je thuis.
+- Klaar: opdracht 3e of opdracht 6.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 2 | vastzetting | Wie vraagt wat aan wie | in de les (a en b) | in de les (alleen a) | 3 (vwo 2) |
+| 3 | vastzetting | Waar zit de storing | in de les (a tot en met d) | in de les (a tot en met d) | 4 (vwo 3) |
+| 4 | verdieping | Wat verandert er | in de les | extra | 5 |
+| 5 | synthese | Eigen app ontleden, database, grenzen van drie lagen | extra | in de les (a en b), c als huiswerk | 7 |
+| 6 | synthese | Zelf een app ontleden | huiswerk | huiswerk | 15 |
 
 Havo: 3 + 4 + 5 = 12 minuten. Vwo: 2 + 3 + 7 = 12 minuten. Opdracht 3e is extra. Alles kan op papier: computers zijn niet nodig.
+
+Wie bij moment 3 of 4 fout had, werkt de eerste minuten met mij aan opdracht 1c en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 en 3 vraag ik "Hoe controleer je dat?", bij opdracht 4 en 5 "Wat is je volgende stap?".
 
 **Huiswerk (geschat).** Havo: opdracht 6 (15 minuten) plus wat van opdracht 4 niet af is (3 minuten). Vwo: opdracht 5c (5 minuten) en opdracht 6 (15 minuten).
 
@@ -146,32 +166,38 @@ Havo: 3 + 4 + 5 = 12 minuten. Vwo: 2 + 3 + 7 = 12 minuten. Opdracht 3e is extra.
 3. Eén app doet niets, de rest werkt. Welke laag? (doel 3: toepassingslaag)
 4. Welke les van E1 hielp het meest? (terugblik op E1, geen vast antwoord)
 
-Na de les sorteer ik de briefjes op vraag 2 en 3. Wat niet goed ging, pak ik zelf kort aan in de volgende les; dat staat niet in het lesplan van E2.1, dus reken er een paar minuten voor. Slide 17 kijkt vooruit naar E2: elke laag en elke verbinding is een plek waar iets mis kan gaan. E2.1 is de volgende les en behandelt bedreigingen; versleuteling (ook het https dat in de les voorbijkomt) is E2.2.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: goed … %, fout … %. Vraag 3: toepassingslaag … %, andere laag … %, anders … %. Is minder dan 80% goed bij vraag 2 of 3, dan pak ik dat aan het begin van E2.1 zelf kort aan met één mondelinge vraag over de lagen; dat staat niet in het lesplan van E2.1, dus ik reken er een paar minuten voor. Slide 17 kijkt vooruit naar E2: elke laag en elke verbinding is een plek waar iets mis kan gaan. E2.1 is de volgende les en behandelt bedreigingen; versleuteling (ook het https dat in de les voorbijkomt) is E2.2.
 
 ## Differentiatie havo/vwo
 
-- **Havo:** het idee en de handeling: een app in lagen zetten, een reis volgen, een storing en een wijziging aan een laag koppelen.
-- **Vwo:** opdracht 5. Een eigen app ontleden, een argument voor en tegen de indeling van de database geven, en bedenken wat drie lagen goed en slecht beschrijven (A2: wat levert de bril op?).
+- **Havo:** het idee en de handeling: een app in lagen zetten en een reis volgen (vastzetting), een storing en een wijziging aan een laag koppelen (verdieping).
+- **Vwo:** opdracht 5 (synthese). Een eigen app ontleden, een argument voor en tegen de indeling van de database geven, en bedenken wat drie lagen goed en slecht beschrijven (A2: wat levert de bril op?).
 - **Sneller klaar (beide):** opdracht 1d en opdracht 3e.
 - **Meer steun nodig:** opdracht 1 met de lagen en de lijst onderdelen erbij, en de animatie van slide 4 als geheugensteun.
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een app praat rechtstreeks met de hardware | Antwoord A bij moment 2 | Slide 9, klik 1: elke laag praat met zijn buren |
-| Alles wat je niet ziet is "fysiek" | Antwoord A bij de ophaalvraag | Fysiek is wat je kunt aanraken |
-| Een database is een fysiek onderdeel | Antwoord A bij moment 1 | Database is software, de schijf het ding |
-| De server is één ding in plaats van drie lagen | Zet "de server" in één cel | Slide 7, klik 2: ook de server heeft drie lagen |
-| Een storing zit altijd in de app | Antwoord op opdracht 3d | Wat werkt nog wel? Dit kan ook het netwerk zijn |
-| Bij een nieuwe telefoon verandert de server | Antwoord op opdracht 4c | Alleen de app (de toepassingslaag van de telefoon) is nieuw |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Onderdeel | onderdeel | Iets met één taak in één laag | de wifi-chip | "de hele telefoon" |
+| Laag | laag | Een groep onderdelen die op dezelfde manier met de rest samenwerken: fysiek, logisch of toepassing | het besturingssysteem in de logische laag | de vier netwerklagen van E1.6 |
+| Interactie | praten met de buren | Een laag vraagt alleen de laag eronder of erboven | de app vraagt het besturingssysteem | de app die de wifi-chip rechtstreeks bedient |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een app praat rechtstreeks met de hardware | Antwoord A bij moment 2 | Eerst laten voorspellen (slide 9) | Slide 9, klik 1: elke laag praat met zijn buren | Hypothese |
+| Alles wat je niet ziet is "fysiek" | Antwoord A bij de ophaalvraag | Bij elk onderdeel vragen "kan ik het aanraken?" | Fysiek is wat je kunt aanraken | Hypothese |
+| Een database is een fysiek onderdeel | Antwoord A bij moment 1 | Database en schijf apart noemen (slide 7) | Database is software, de schijf het ding | Hypothese |
+| De server is één ding in plaats van drie lagen | Zet "de server" in één cel | Slide 7 met de server als aparte klik | Slide 7, klik 2: ook de server heeft drie lagen | Hypothese |
+| Een storing zit altijd in de app | Antwoord op opdracht 3d | "Wat werkt nog wel?" vooraf zeggen (slide 11) | Wat werkt nog wel? Dit kan ook het netwerk zijn | Hypothese |
+| Bij een nieuwe telefoon verandert de server | Antwoord op opdracht 4c | Bij een wijziging eerst vragen welke laag verandert | Alleen de app (de toepassingslaag van de telefoon) is nieuw | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- E1.9` vanuit `tooling/projects/informatica`).
-- [Kaartjes](kaarten.md): één set van tien per tweetal, afdrukken, knippen en schudden.
+- [Kaartjes](kaarten.md) (dienen doel 2: de klas ontdekt de reis van een tik): één set van tien per tweetal, afdrukken, knippen en schudden.
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Wisbordjes en stiften (controlemomenten voor alle drie de doelen), briefjes voor het exit-ticket.
 - Computers niet nodig.
 - Slide 4, 7, 9 en 11 zijn klikgestuurd: terug klikken en springen werkt. Bedien ze in het venster dat de klas ziet.
 - De rooster-app, de berichten-app en alle adressen zijn verzonnen. rooster.example.nl hoort bij het voorbeelddomein example.nl (RFC 2606). Echte apps gebruiken meestal https en vaak andere afspraken dan GET (bijvoorbeeld een open verbinding voor nieuwe berichten); dat laten we weg. Versleuteling is E2.2.

@@ -30,7 +30,8 @@ Denk aan de drie vragen van vorige les. Schrijf de letter op je wisbordje.
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit F1.1. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is A: je ziet niet wat je kunt doen. Wie B kiest, verwart het met "niets gebeurt na een tik". Wie C kiest, denkt aan een fout na een actie; hier is nog niets gedaan.
-Vervolgvraag: "Wat waren de drie voorbeelden van vorige les?" (formulier, pictogrammen, deur). Brug: "Drie vragen is een ruwe sortering. Vandaag sorteren jullie zelf, en daarna vergelijken we met een onderzoeker."
+Vervolgvraag: "Wat waren de drie voorbeelden van vorige les?" (formulier, pictogrammen, deur). Tweede vraag mondeling, uit E2.3: "Waarom bewaart een site een hash met zout en niet je wachtwoord zelf?" (bij een lek zijn de wachtwoorden niet direct te lezen). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Een tweede leerling herhaalt het antwoord in eigen woorden.
+Brug: "Drie vragen is een ruwe sortering. Vandaag sorteren jullie zelf, en daarna vergelijken we met een onderzoeker."
 -->
 
 ---
@@ -69,14 +70,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Bij een probleem de vuistregel noemen
-- Een eigen voorbeeld en verbetering geven
-- Uitleggen waarom het vuistregels heten
+- Noemen: bij elk probleem de vuistregel
+- Bedenken: een eigen voorbeeld en verbetering
+- Uitleggen: waarom het vuistregels heten
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). De doelen komen bewust na het groeperen: jullie hebben zelf een eigen indeling gemaakt voor je mijn indeling zag.
+Per doel een werkwoord en hoe je het laat zien: het regelnummer opschrijven, een voorbeeld bij regel 5 met verbetering opschrijven, en in twee zinnen zeggen dat regels kunnen botsen. Dat zijn de criteria voor het exit-ticket.
 Waarom dit ertoe doet: in F1.3 beoordelen jullie een complete interface. Met tien namen kun je problemen zoeken, noteren en met elkaar bespreken. Zonder namen blijft het bij "het is raar".
 -->
 
@@ -88,6 +90,7 @@ Eerst zie je het probleem. Dan zoek je de regel.
 
 <!--
 UITLEG stap 1 (0:12 tot 0:13). Eén nieuw idee: de regel is een etiket op een soort probleem, geen opdracht om uit het hoofd te leren.
+Verbinding: de tien problemen van slide 3 zijn die van F1.1; de drie vragen worden zo de tien regels.
 Zeg: "We lopen de tien in drie rondes langs, steeds met een voorbeeld dat jullie al kennen. Ronde 1 doe ik voor, ronde 2 doen we samen, ronde 3 doen jullie. Per regel eerst het probleem: noem de regel als je hem weet. Dan de naam."
 Op het werkblad staat de vuistregelkaart; de nummers zijn die van Nielsen.
 -->
@@ -224,15 +227,17 @@ Vraag: "Wat kies je, en waarom?" Een goede keuze noemt de gebruiker: een nieuwko
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 3 (a tot en met f) en 4
-- Vwo: opdracht 3 en 5
-- Klaar? Opdracht 6
+- Opdracht 3, dan havo 4 of vwo 5
+- Alleen; eerste twee minuten geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Opdracht 6. Ik kijk mee.
 
 <Timer :minuten="13" />
 
 <!--
-ZELFSTANDIG WERKEN (0:32 tot 0:45). Alleen starten als controle 1 tot en met 3 goed gingen. Anders eerst opdracht 3a en 3b klassikaal.
-Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
+ZELFSTANDIG WERKEN (0:32 tot 0:45). Begin pas als controle 1 tot en met 3 goed gingen. Zo niet, doe dan eerst opdracht 3a en 3b klassikaal.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 6).
+Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 1, 2 of 3 onder de balk zat, werkt eerst met mij aan opdracht 3a en 3b. Ik vraag "Hoe weet je dat het deze regel is en niet de regel ernaast?".
 Havo: opdracht 3a tot en met 3f (6 minuten) en opdracht 4 (6 minuten). Vwo: opdracht 3 (6 minuten, alleen het nummer) en opdracht 5 (6 minuten). Elk 1 minuut overgang. De rest is huiswerk.
 -->
 
@@ -247,7 +252,7 @@ Havo: opdracht 3a tot en met 3f (6 minuten) en opdracht 4 (6 minuten). Vwo: opdr
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoord 1: regel 1, laat zien wat er gebeurt. Antwoord 2: een voorbeeld waarin het ontwerp een fout toelaat, met een verbetering die de fout onmogelijk maakt of vooraf om bevestiging vraagt. Antwoord 3: ze helpen problemen te vinden maar zijn geen wetten; twee regels kunnen botsen en dan kies je met de gebruiker in gedachten.
-Ik sorteer de briefjes op vraag 2. Dat bepaalt of ik F1.3 begin met een extra voorbeeld bij regel 5 en 9.
+Vraag 1 meet doel 1, vraag 2 doel 2, vraag 3 doel 3. Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 2, dan begin ik F1.3 met één extra voorbeeld bij regel 5 en 9.
 -->
 
 ---

@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Dit is de functie uit de les. Hij werkt voor elke automaat; alleen `tabel`, `begin` en `eind` verschillen.
 
 ```python
@@ -22,13 +24,13 @@ Deze automaat accepteert woorden met een even aantal a's. Je kent hem uit de vor
 
 ![Automaat met q0 en q1: a wisselt van toestand, b blijft](afb/even-a.svg)
 
-**a.** Het laatje van q0 doen we samen: `"q0": {"a": "q1", "b": "q0"},`
+**a.** (traceren) Het laatje van q0 doen we samen: `"q0": {"a": "q1", "b": "q0"},`
 
-**b.** Schrijf het laatje van q1 op. Kijk naar de pijlen die uit q1 vertrekken.
+**b.** (schrijven) Schrijf het laatje van q1 op. Kijk naar de pijlen die uit q1 vertrekken.
 
 `"q1": ..................................................................,`
 
-**c.** Maak de drie regels af.
+**c.** (schrijven) Maak de drie regels af.
 
 ```python
 tabel = {
@@ -39,7 +41,7 @@ begin = "........"
 eind = [........]
 ```
 
-**d.** Voorspel `accepteert("abaa")`. Vul de spoortabel in. Het begin is al gedaan.
+**d.** (traceren) Voorspel `accepteert("abaa")`. Vul de spoortabel in. Het begin is al gedaan.
 
 | symbool | toestand voor | toestand na |
 | --- | --- | --- |
@@ -56,7 +58,7 @@ Deze automaat accepteert woorden waarin ergens `ba` staat. Begin q0, eind q2.
 
 ![Automaat met q0, q1 en q2: ba levert een eindtoestand op](afb/bevat-ba.svg)
 
-**a.** Schrijf de tabel, `begin` en `eind` op. Elke toestand heeft hier voor a en b een pijl.
+**a.** (schrijven) Schrijf de tabel, `begin` en `eind` op. Elke toestand heeft hier voor a en b een pijl.
 
 ```python
 tabel = {
@@ -68,15 +70,15 @@ begin = "........"
 eind = [........]
 ```
 
-**b.** Volg het woord **aabba** door de tabel. Schrijf de toestand na elk symbool op: q0, ........ Is het geaccepteerd?
+**b.** (traceren) Volg het woord **aabba** door de tabel. Schrijf de toestand na elk symbool op: q0, ........ Is het geaccepteerd?
 
-**c.** Volg het woord **abab** op dezelfde manier. Is het geaccepteerd?
+**c.** (traceren) Volg het woord **abab** op dezelfde manier. Is het geaccepteerd?
 
-**d.** In welke toestand kom je zodra `ba` is voorgekomen? Wat doen a en b daarna? Waarom moet dat zo?
+**d.** (uitleggen) In welke toestand kom je zodra `ba` is voorgekomen? Wat doen a en b daarna? Waarom moet dat zo?
 
 ## Opdracht 3: computer
 
-**a.** Typ de functie hierboven over in je editor, met deze tabel (de automaat "eindigt op ab" van de les):
+**a.** (schrijven) Typ de functie hierboven over in je editor, met deze tabel (de automaat "eindigt op ab" van de les):
 
 ```python
 tabel = {
@@ -88,7 +90,7 @@ begin = "q0"
 eind = ["q2"]
 ```
 
-**b.** Voorspel eerst, draai dan. Gebruik bijvoorbeeld `print(accepteert("ab"))`.
+**b.** (traceren) Voorspel eerst, draai dan. Gebruik bijvoorbeeld `print(accepteert("ab"))`.
 
 | woord | mijn voorspelling | uitkomst |
 | --- | --- | --- |
@@ -99,7 +101,7 @@ eind = ["q2"]
 | abaab | | |
 | (leeg woord, `""`) | | |
 
-**c.** Vervang `tabel`, `begin` en `eind` door die van opdracht 2 en test vier woorden. Verander de functie niet. Klopt het met je antwoorden van 2b en 2c?
+**c.** (schrijven) Vervang `tabel`, `begin` en `eind` door die van opdracht 2 en test vier woorden. Verander de functie niet. Klopt het met je antwoorden van 2b en 2c?
 
 ## Opdracht 4: geen pijl (huiswerk)
 
@@ -111,13 +113,13 @@ begin = "q0"
 eind = ["q2"]
 ```
 
-**a.** Voorspel zonder te draaien: `accepteert("ab")`, `accepteert("a")`, `accepteert("abb")`, `accepteert("ba")`.
+**a.** (traceren) Voorspel zonder te draaien: `accepteert("ab")`, `accepteert("a")`, `accepteert("abb")`, `accepteert("ba")`.
 
-**b.** Draai ze. Klopt het?
+**b.** (traceren) Draai ze. Klopt het?
 
-**c.** Haal in de functie de twee regels met `if` en `return False` weg. Draai `accepteert("ba")`. Welke foutmelding krijg je? Welke sleutel kon Python niet vinden?
+**c.** (uitleggen) Haal in de functie de twee regels met `if` en `return False` weg. Draai `accepteert("ba")`. Welke foutmelding krijg je? Welke sleutel kon Python niet vinden?
 
-**d.** Zet de regels terug. Leg in één zin uit wat die twee regels doen.
+**d.** (uitleggen) Zet de regels terug. Leg in één zin uit wat die twee regels doen.
 
 ## Opdracht 5: terug van tabel naar tekening (vwo)
 
@@ -131,14 +133,14 @@ begin = "q0"
 eind = ["q2"]
 ```
 
-**a.** Teken de automaat. Let op: q2 heeft geen pijl voor b.
+**a.** (schrijven) Teken de automaat. Let op: q2 heeft geen pijl voor b.
 
-**b.** Welke woorden accepteert hij? Test `abab`, `bb`, `b` en `bbb` en formuleer het in één zin.
+**b.** (traceren) Welke woorden accepteert hij? Test `abab`, `bb`, `b` en `bbb` en formuleer het in één zin.
 
-**c.** Je wilt een automaat die woorden accepteert met precies 100 b's. Hoeveel laatjes heeft de tabel dan minstens? Leg uit.
+**c.** (uitleggen) Je wilt een automaat die woorden accepteert met precies 100 b's. Hoeveel laatjes heeft de tabel dan minstens? Leg uit.
 
-**d.** Kun je ook een automaat maken voor "evenveel a's als b's", voor woorden van elke lengte? Schrijf op wat je denkt, ook als je het niet zeker weet. Daar kijken we in B3.5 naar.
+**d.** (uitleggen) Kun je ook een automaat maken voor "evenveel a's als b's", voor woorden van elke lengte? Schrijf op wat je denkt, ook als je het niet zeker weet. Daar kijken we in B3.5 naar.
 
-## Opdracht 6: extra
+## Opdracht 6: extra (schrijven)
 
 Schrijf één functie `accepteert(tabel, begin, eind, woord)` die alles als parameter krijgt, zodat je hem met elke automaat kunt aanroepen. Test hem met de tabellen van opdracht 1, 2 en 5. Laat daarna de gebruiker met `input()` een woord intypen en print `geaccepteerd` of `afgewezen`.

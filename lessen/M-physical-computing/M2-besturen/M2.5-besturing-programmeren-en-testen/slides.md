@@ -35,6 +35,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit M2.4: ijken. De sensor geeft een getal, 
 Iedereen schrijft een letter op het wisbordje, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is A: 430 gedeeld door 20 is 21,5.
 Wie B kiest, vermenigvuldigt in plaats van deelt. Wie C kiest, vergeet de omrekening. Wie D neemt de ijkfactor zelf.
+Tweede vraag mondeling, uit D1.6: "Drie losse if's onder elkaar en meer dan één voorwaarde is waar: hoeveel blokken draaien er? En bij if, elif, else?" Meer dan één; bij een keten hoogstens één. Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 Brug: "In jullie programma staat zo'n regel bovenaan de lus. Vandaag komt de rest."
 -->
 
@@ -52,8 +53,10 @@ De klas kent het diagram van de kamer uit M2.4: aan onder 19,5 graden, uit boven
 Klik 1 en 2: meting 19,4 en 19,8. Links: aan, aan. Rechts: aan, aan. Geen verschil.
 Voor klik 3 vraag ik: "Meting 3 is 20,2. Staat de verwarming aan of uit? Wisbordje A of B." Links is het uit (20,2 is niet onder 20). Rechts blijft hij aan: hij is pas uit boven 20,5. Klik 3 en laat zien dat de twee kolommen nu verschillen: dat is al een eerste verrassing.
 Klik 4 tot en met 7: 20,6 (uit), 20,2 (uit, rechts nog steeds uit), 19,8 (links aan, rechts nog uit) en 19,4 (aan). Voor klik 6 vraag ik opnieuw: "19,8: aan of uit?" Eerder was het aan, nu uit.
-Klik 8: de rijen met een verschil zijn geel. "Dezelfde meting, twee antwoorden. Wat weet de rechter besturing wat de linker niet weet?" Wat er daarvoor was.
-Een leerling zegt het in eigen woorden. Vraag door: "Wat heeft jullie diagram dat dit mogelijk maakt?" Toestanden.
+Klik 8: de rijen met een verschil zijn geel. "Dezelfde meting, twee antwoorden. Wat weet de rechter besturing wat de linker niet weet?" Antwoord: wat er in de vorige metingen gebeurde.
+Zeg waarop de klas let: de gele rijen. Een leerling verklaart in eigen woorden waarom dezelfde meting twee antwoorden geeft.
+Verbinding: het geheugen rechts is de toestand uit het diagram van M2.4.
+Vraag door: "Wat heeft jullie diagram dat dit mogelijk maakt?" Toestanden.
 -->
 
 ---
@@ -75,14 +78,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een diagram omzetten naar een programma
-- Je besturing testen tegen de eisen
-- Een fout inperken door één ding te veranderen
+- Omzetten: elke pijl wordt een regel
+- Testen: zes tests, verwachting vooraf
+- Inperken: één ding veranderen, getal vergelijken
 
 </Stagger>
 
 <!--
 DOELEN (0:09 tot 0:10). De doelen komen na de ontdekking.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria voor de controlemomenten en het exit-ticket. Doel 1 laat je zien met tabel 1b en een draaiend programma, doel 2 met zes tests met verwachting vooraf, doel 3 met wat je veranderde en wat het getal deed.
 Waarom dit ertoe doet: een besturing die vaak schakelt of te laat reageert is slecht, ook als hij "werkt". Met een toets zie je in een getal wat er niet klopt. En wie bij een fout maar iets gaat veranderen, weet daarna niet welk stuk de fout was.
 -->
 
@@ -145,7 +149,8 @@ Klik 6: "Actie van open: het alarm blijft uit."
 Klik 7 tot 9: "Een paar rondes later, op 3500 ms. De deur is nog open. 3500 min 500 is 3000: genoeg. Naar alarm."
 Klik 10: "Actie van alarm: de zoemer aan."
 Klik 11 tot 13: "De deur gaat dicht (klik 11). De eerste voorwaarde: geen deur, dus dicht, uit welke toestand dan ook (klik 12). Dan de actie: het alarm uit (klik 13)."
-Wijs steeds terug naar de pijl in het diagram. Laat ze voor een klik de volgende stap voorspellen.
+Wijs steeds terug naar de pijl in het diagram. Laat ze voor een klik de volgende stap voorspellen. Dat is de verbinding van deze les: elke bol en pijl uit het diagram van M2.4 is hier een waarde van toestand en een if of elif.
+Ik loop de code regel voor regel na en noem de waarden hardop. Haakt iemand af, dan ga ik terug naar de pijl in het diagram en vraag ik welke pijl bij deze regel hoort.
 Let op: regel 3 en regel 11 gelden in elke ronde; de rondes ertussen sla ik over. Zeg dat.
 -->
 
@@ -179,8 +184,8 @@ clicks: 4
 ]" :breed="310" />
 
 <!--
-UITLEG stap 2 (0:19 tot 0:22). Eén idee: elke eis krijgt een gewoon geval, een randgeval en een storing, met de uitkomst die je verwacht vóór je uitvoert. Het zijn dezelfde namen als bij D2.3 (testen): gewoon geval, randgeval, ongeldig.
-Per rij eerst voorspellen: "Wat verwachten jullie?" Dan klikken.
+UITLEG stap 2 (0:19 tot 0:22). Eén idee: elke eis krijgt een gewoon geval, een randgeval en een ongeldig geval (de storing), met de uitkomst die je verwacht vóór je uitvoert. Het zijn dezelfde namen als bij D2.3 (testen): gewoon geval, randgeval, ongeldig.
+Per rij eerst voorspellen: "Wat verwachten jullie?" Dan klikken. Zeg waarop de klas let: de soort van de test en de verwachting vóór de uitkomst. Een leerling verklaart waarom een rij bij die soort hoort.
 Rij 3: precies op de grens. De deur gaat open op 500 ms, de eerste ronde na 3000 ms is 3500: dan geldt >=. Een randgeval vindt een fout in > tegenover >=.
 Rij 4: een sensor die iets onmogelijks geeft. Bij de kamer is dat sensorwaarde 0: de kabel zit los. Wat het programma dan doet is een ontwerpkeuze, en die staat in het model (toestand fout).
 Elke eis uit M2.4 krijgt zo'n rij in de testtabel van het werkblad. De verwachting schrijven jullie op vóór het uitvoeren.
@@ -216,7 +221,7 @@ clicks: 2
 <!--
 UITLEG stap 3 (0:23 tot 0:26). Eén idee: bij een fout in de toets verander je één ding en draai je opnieuw. Dan zie je in het getal wat het veranderde.
 Stand 0: de toets zegt FOUT bij K2: 115 keer schakelen (het rapport staat onder de samenvatting). Waar zit het zoekgebied? In de twee getallen die bepalen wanneer de verwarming wisselt: ONDER en BOVEN. Dat is inperken (D2.2).
-Voor klik 1: "Ik verander alleen BOVEN naar 20,5. Wat verwachten jullie? Beter of slechter?" Klik: 57. Beter.
+Voor klik 1: "Ik verander alleen BOVEN naar 20,5. Wat verwachten jullie? Beter of slechter?" Klik: 57. Beter. Zeg waarop de klas let: het getal bij K2. Een leerling verklaart waarom één verandering tegelijk laat zien wat die deed.
 Voor klik 2: "Nu ook ONDER." Klik: 21. Goed.
 Zeg: "Als ik beide tegelijk had veranderd, wist ik niet dat BOVEN al 58 keer schakelen bespaarde en ONDER de rest. Ik zou niet weten wat ik moet onthouden voor het volgende proces."
 De getallen komen uit scenarios.py, scenario 0 van de kamer (gedraaid; zie de antwoorden).
@@ -242,14 +247,17 @@ Minder dan 80% goed: nog een keer slide 11 laten zien en vragen wat ze bij klik 
 
 # Nu jij: programmeer en test
 
-- Stap 1: sjabloon invullen, mijlpaal 3
-- Stap 2: testtabel invullen, uitvoeren
-- Stap 3: storing testen, mijlpaal 4
+- Wat: stap 1, 2 en 3
+- Hoe: tweetal, eerste twee minuten zonder hulp
+- Vast? Hulpkaart, buurtweetal, dan ik
+- Klaar? Logboek, daarna extra opdracht
 
 <Timer :minuten="19" />
 
 <!--
 PRACTICUM (0:27 tot 0:46). Alleen starten als controle 2 en 3 goed gingen. Zo niet, doe eerst één voorbeeld klassikaal.
+Ik zeg de zes punten: wat (stap 1, 2 en 3 met het eigen sjabloon), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buurtweetal, ik), het werk (mijlpaal 3 door het buurtweetal, mijlpaal 4 door mij, de rest is huiswerk) en klaar (het logboek, daarna een sneller-klaar-opdracht).
+Ik loop rond met vragen over de aanpak: "Hoe weet je dat deze regel bij die pijl hoort?" en "Hoe controleer je dat?".
 Mijlpaal 3 tekent een buurtweetal af; mijlpaal 4 teken ik af (ik stel elke leerling een regelvraag; zie het lesplan).
 Tijdbewaking: 0:34 elk tweetal heeft het sjabloon ingevuld en draait scenario 0; 0:40 elk tweetal begint aan de testtabel; 0:44 "Leg je pen neer. Schrijf in je logboek wat af is en wat je thuis doet."
 -->
@@ -266,7 +274,7 @@ Tijdbewaking: 0:34 elk tweetal heeft het sjabloon ingevuld en draait scenario 0;
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, alleen, naam erop, ook als je in een tweetal werkt. Inleveren bij de deur.
 Antwoorden. 1: een if of elif met de voorwaarde van de pijl en een toestand die verandert (doel 1). 2: een test met een eigen verwachting vóór uitvoeren, soort erbij (doel 2). 3: één verandering en het effect op een getal van de toets (doel 3).
-Na de les leg ik de briefjes per tweetal naast elkaar. Schrijven twee partners een andere regel op of kunnen ze geen pijl aanwijzen, dan begin ik in M2.6 bij dat tweetal.
+Na de les leg ik de briefjes per tweetal naast elkaar en noteer ik per vraag het percentage goed en fout. Schrijven twee partners een andere regel op of kunnen ze geen pijl aanwijzen, dan loop ik in het eerste blok van M2.6 eerst langs dat tweetal.
 -->
 
 ---

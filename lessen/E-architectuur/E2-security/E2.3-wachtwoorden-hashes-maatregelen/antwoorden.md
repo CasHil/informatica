@@ -2,13 +2,15 @@
 
 ## Opdracht 0
 
-**a.** Je kunt zien welke gebruikers er zijn en dat elke code even lang is. Je kunt niet lezen wat de wachtwoorden zijn.
+**a.** (I) Je kunt zien welke gebruikers er zijn en dat elke code even lang is. Je kunt niet lezen wat de wachtwoorden zijn.
 
-**b.** Sam en Daan hebben dezelfde code. Dezelfde invoer geeft dezelfde uitvoer, dus ze hebben hetzelfde wachtwoord (pizza). Dat is een zwak punt: wie het wachtwoord van Sam kent, kent dat van Daan.
+**b.** (T2) Sam en Daan hebben dezelfde code. Dezelfde invoer geeft dezelfde uitvoer, dus ze hebben hetzelfde wachtwoord (pizza). Dat is een zwak punt: wie het wachtwoord van Sam kent, kent dat van Daan.
 
-**c.** Goed: de site maakt van wat je typt dezelfde code en kijkt of die gelijk is aan wat er staat. Dat is precies hoe een hash werkt. Accepteer ook een omschrijving zonder het woord hash ("dezelfde machine gebruiken").
+**c.** (I) Goed: de site maakt van wat je typt dezelfde code en kijkt of die gelijk is aan wat er staat. Dat is precies hoe een hash werkt. Accepteer ook een omschrijving zonder het woord hash ("dezelfde machine gebruiken").
 
 ## Opdracht 1
+
+(T1) Maatregel en laag per bedreiging:
 
 | Bedreiging | Maatregel | Laag |
 | --- | --- | --- |
@@ -20,7 +22,7 @@ Vergelijking met het huiswerk: leerlingen schreven in E2.1 eigen woorden op. Een
 
 ## Opdracht 2
 
-**a.**
+**a.** (T1)
 
 | Wat er getypt wordt | Hash daarvan | Gelijk? | Binnen? |
 | --- | --- | --- | --- |
@@ -30,11 +32,11 @@ Vergelijking met het huiswerk: leerlingen schreven in E2.1 eigen woorden op. Een
 
 Een hoofdletter of een teken erbij geeft een totaal andere hash: de site hoeft niet te kijken hoe dichtbij het is.
 
-**b.** Nee. Door het zout zijn de hashes anders, terwijl het wachtwoord hetzelfde is. Een aanvaller ziet dus niet wie hetzelfde wachtwoord heeft.
+**b.** (T2) Nee. Door het zout zijn de hashes anders, terwijl het wachtwoord hetzelfde is. Een aanvaller ziet dus niet wie hetzelfde wachtwoord heeft.
 
 ## Opdracht 3
 
-**a.**
+**a.** (T1)
 
 | Soort | Aantal mogelijkheden | Tijd bij 10^10 per seconde |
 | --- | --- | --- |
@@ -44,17 +46,19 @@ Een hoofdletter of een teken erbij geeft een totaal andere hash: de site hoeft n
 | 12 kleine letters | ongeveer 9,5 · 10^16 | ongeveer 9,5 miljoen seconden, ongeveer 110 dagen |
 | 8 tekens uit 94 soorten | ongeveer 6,1 · 10^15 | ongeveer 610 000 seconden, ongeveer 7 dagen |
 
-**b.** 26 keer zoveel.
+**b.** (T1) 26 keer zoveel.
 
-**c.** Vier letters erbij: 26^4 = 456 976 keer zoveel. Overstappen op 94 soorten bij 8 tekens: (94/26)^8, ongeveer 29 000 keer zoveel. Vier letters erbij helpt dus veel meer (ongeveer 16 keer zoveel winst). Lengte wint van ingewikkeld.
+**c.** (T2) Vier letters erbij: 26^4 = 456 976 keer zoveel. Overstappen op 94 soorten bij 8 tekens: (94/26)^8, ongeveer 29 000 keer zoveel. Vier letters erbij helpt dus veel meer (ongeveer 16 keer zoveel winst). Lengte wint van ingewikkeld.
 
-**d.** 26^8 gedeeld door 10 000 is ongeveer 2,1 · 10^7 seconden, ongeveer 242 dagen. Dat is 10^6 (een miljoen) keer langzamer dan bij 10 miljard per seconde. Een trage hash is een maatregel op de hashfunctie zelf.
+**d.** (T2) 26^8 gedeeld door 10 000 is ongeveer 2,1 · 10^7 seconden, ongeveer 242 dagen. Dat is 10^6 (een miljoen) keer langzamer dan bij 10 miljard per seconde. Een trage hash is een maatregel op de hashfunctie zelf.
 
-**e.** Een woord of een naam staat op een lijst met veelgebruikte wachtwoorden. Die lijst loopt een aanvaller eerst af: dat zijn weinig pogingen. De rekentijden gaan alleen over alle mogelijkheden proberen.
+**e.** (I) Een woord of een naam staat op een lijst met veelgebruikte wachtwoorden. Die lijst loopt een aanvaller eerst af: dat zijn weinig pogingen. De rekentijden gaan alleen over alle mogelijkheden proberen.
 
 Veelgemaakte fouten: 26 en 94 verwisselen; lengte en aantal soorten optellen in plaats van de macht nemen (26 + 8 in plaats van 26^8).
 
 ## Opdracht 4
+
+**a.** (T2)
 
 | Bedreiging | Maatregel | Laag | Eigenschap |
 | --- | --- | --- | --- |
@@ -65,25 +69,25 @@ Veelgemaakte fouten: 26 en 94 verwisselen; lengte en aantal soorten optellen in 
 | Een virus versleutelt alle bestanden | updates en back-up | logische laag (updates) en fysieke laag (back-up) | beschikbaarheid |
 | Water of brand in de serverruimte | back-up op een andere plek | fysieke laag | beschikbaarheid |
 
-**b.** Het virus: updates dichten de fout waardoor het virus binnenkwam (voorkomen); een back-up zorgt dat je nog een kopie hebt als het toch gebeurt (herstellen). Elke maatregel doet een ander deel, in een andere laag.
+**b.** (I) Het virus: updates dichten de fout waardoor het virus binnenkwam (voorkomen); een back-up zorgt dat je nog een kopie hebt als het toch gebeurt (herstellen). Elke maatregel doet een ander deel, in een andere laag.
 
-**c.** Beschikbaarheid. Een gebruiker die zijn telefoon kwijt is of geen bereik heeft, komt er niet in. Een goede afweging: een herstelcode of een tweede apparaat, en niet elke keer vragen als het niet nodig is.
+**c.** (I) Beschikbaarheid. Een gebruiker die zijn telefoon kwijt is of geen bereik heeft, komt er niet in. Een goede afweging: een herstelcode of een tweede apparaat, en niet elke keer vragen als het niet nodig is.
 
 ## Opdracht 5
 
-**a.** `pizza`: `9ed1515819de...` (64 tekens), "Welkom". `Pizza`: een heel andere hash, "Geweigerd". Lege invoer: `e3b0c44298fc...`, "Geweigerd" (ook een lege tekst heeft een hash).
+**a.** (T1) `pizza`: `9ed1515819de...` (64 tekens), "Welkom". `Pizza`: een heel andere hash, "Geweigerd". Lege invoer: `e3b0c44298fc...`, "Geweigerd" (ook een lege tekst heeft een hash).
 
-**b.** `vingerafdruk("pizza")[:12]` geeft `9ed1515819de`, gelijk aan de tabel.
+**b.** (T1) `vingerafdruk("pizza")[:12]` geeft `9ed1515819de`, gelijk aan de tabel.
 
-**c.** `vingerafdruk("q8Lw" + "pizza")[:12]` geeft `4f7a0d73d948`, anders dan `9ed1515819de`. Het wachtwoord is hetzelfde, het zout maakt de hash anders.
+**c.** (T2) `vingerafdruk("q8Lw" + "pizza")[:12]` geeft `4f7a0d73d948`, anders dan `9ed1515819de`. Het wachtwoord is hetzelfde, het zout maakt de hash anders.
 
-**d.** Eigen antwoord. Controleer: de hash is van zout plus wachtwoord, en de klasgenoot ziet het wachtwoord niet.
+**d.** (T2) Eigen antwoord. Controleer: de hash is van zout plus wachtwoord, en de klasgenoot ziet het wachtwoord niet.
 
-**e.** Op een gewone computer meestal 10^5 tot enkele 10^6 hashes per seconde (de uitkomst hangt af van de computer en van Python). Bij 10^6 per seconde is 26^8 gedeeld door 10^6 ongeveer 2,1 · 10^5 seconden, ruim twee dagen; bij 10^5 per seconde ruim 24 dagen. Het verschil met 21 seconden: de aanname van 10^10 per seconde komt van speciale hardware, niet van een gewone computer met Python.
+**e.** (I) Op een gewone computer meestal 10^5 tot enkele 10^6 hashes per seconde (de uitkomst hangt af van de computer en van Python). Bij 10^6 per seconde is 26^8 gedeeld door 10^6 ongeveer 2,1 · 10^5 seconden, ruim twee dagen; bij 10^5 per seconde ruim 24 dagen. Het verschil met 21 seconden: de aanname van 10^10 per seconde komt van speciale hardware, niet van een gewone computer met Python.
 
 ## Opdracht 6
 
-**a.** Bijvoorbeeld:
+**a.** (T2) Bijvoorbeeld:
 
 ```python
 import hashlib
@@ -98,16 +102,16 @@ for woord in woorden:
         print("gevonden:", woord)
 ```
 
-**b.** Gevonden: `c7052310ddf1` is welkom. Niet gevonden: `9871e0edd0ca` is `tulp7x`, dat staat niet in het lijstje (het bevat een cijfer en is geen woord).
+**b.** (T2) Gevonden: `c7052310ddf1` is welkom. Niet gevonden: `9871e0edd0ca` is `tulp7x`, dat staat niet in het lijstje (het bevat een cijfer en is geen woord).
 
-**c.** Een wachtwoord dat een gewoon woord is, vindt iemand snel door een lijst af te lopen, zonder alle mogelijkheden te proberen. Daarom helpt lengte en willekeur, niet het hebben van een bekend woord. De volgende stap (hoe je zulke wachtwoorden verstandig kiest en onthoudt) is een gewoonte, geen techniek.
+**c.** (I) Een wachtwoord dat een gewoon woord is, vindt iemand snel door een lijst af te lopen, zonder alle mogelijkheden te proberen. Daarom helpt lengte en willekeur, niet het hebben van een bekend woord. De volgende stap (hoe je zulke wachtwoorden verstandig kiest en onthoudt) is een gewoonte, geen techniek.
 
 ## Exit-ticket
 
-1. Een hash is niet terug te rekenen, dus bij een lek ligt er geen wachtwoord op straat. De site maakt een hash van wat je typt en vergelijkt die met de hash in de database. Veelgemaakte fout: "de site versleutelt het wachtwoord" (versleutelen kan terug, een hash niet).
-2. 26 keer zoveel (bij kleine letters). Accepteer ook: "elke letter erbij vermenigvuldigt het aantal met het aantal soorten tekens".
-3. Een back-up op een andere plek, fysieke laag. Veelgemaakte fout: "updates" of "firewall": die helpen bij fouten en pakketjes, niet bij verbrande hardware.
-4. Open; sorteer voor de volgende les.
+1. (R, doel 1) Een hash is niet terug te rekenen, dus bij een lek ligt er geen wachtwoord op straat. De site maakt een hash van wat je typt en vergelijkt die met de hash in de database. Veelgemaakte fout: "de site versleutelt het wachtwoord" (versleutelen kan terug, een hash niet).
+2. (T1, doel 2) 26 keer zoveel (bij kleine letters). Accepteer ook: "elke letter erbij vermenigvuldigt het aantal met het aantal soorten tekens".
+3. (T2, doel 3) Een back-up op een andere plek, fysieke laag. Veelgemaakte fout: "updates" of "firewall": die helpen bij fouten en pakketjes, niet bij verbrande hardware.
+4. Open, geen label; gebruik de antwoorden voor het begin van de volgende les over beveiliging.
 
 ## Controle van de moment-antwoorden in het deck
 

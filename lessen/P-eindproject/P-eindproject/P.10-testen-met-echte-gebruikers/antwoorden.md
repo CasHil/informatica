@@ -32,7 +32,7 @@ while True:
 
 Ria's invoer in de test: `toevoegen`, `t`, `was ophangen`, `4`, `l`, `a`, `was ophangen`. De laatste invoer geeft `ValueError: invalid literal for int() with base 10: 'was ophangen'`. Ik heb dit uitgevoerd; de uitvoer op slide 4 is gelijk aan wat het programma toont (de lijst is leeg na het opnieuw starten, omdat de klussen alleen in het geheugen staan). Typ je `7` bij Nummer terwijl er twee klussen zijn, dan staat er `IndexError: list index out of range` (notitie A). Afvinken zet `af` op `True`, maar de lijst toont het niet (notitie B).
 
-## Opdracht 1
+## Opdracht 1 (T1)
 
 Voorspelling: een getal; het gaat om het verschil met wat er gebeurt. De vijf momenten:
 
@@ -50,7 +50,7 @@ Wat Daan vroeg en wat Ria zei: "Vond je het duidelijk?" en "Ja hoor, ging prima.
 
 ## Opdracht 2
 
-**Notitie A** (Ria typt 7 bij Nummer, twee klussen, IndexError):
+**Notitie A** (T1) (Ria typt 7 bij Nummer, twee klussen, IndexError):
 
 | Onderdeel | Antwoord |
 | --- | --- |
@@ -60,7 +60,7 @@ Wat Daan vroeg en wat Ria zei: "Vond je het duidelijk?" en "Ja hoor, ging prima.
 | Vuistregel | Regel 9 (help bij fouten) of regel 5 (voorkom fouten); beide goed met uitleg |
 | Ernst | 3 (groot). Hoe vaak: elke keer dat iemand een nummer buiten de lijst typt. Hoe erg: het programma stopt en de lijst is weg. Te omzeilen: nee, alleen opnieuw beginnen |
 
-**Notitie B** (Ria vinkt klus 1 af, het scherm blijft leeg):
+**Notitie B** (T2) (Ria vinkt klus 1 af, het scherm blijft leeg):
 
 | Onderdeel | Antwoord |
 | --- | --- |
@@ -76,7 +76,7 @@ Veelgemaakte fouten:
 - De drie delen door elkaar: "wat gebeurde er" bevat wat de gebruiker verwachtte. Laat de leerling elk deel in één zin schrijven.
 - Een ernst zonder reden of met alleen het aantal gebruikers als reden.
 
-## Opdracht 3 en 4: wat ik zoek in het testrapport
+## Opdracht 3 en 4: wat ik zoek in het testrapport (T2; 4b en 4c: I)
 
 Een goed rapport heeft:
 
@@ -104,7 +104,7 @@ Sorteren op ernst, dan op aantal testers: E (3, drie testers), D (3, één teste
 
 ## Opdracht 5 (vwo)
 
-**a.** Met 1 - 0,69ⁿ:
+**a.** (T1) Met 1 - 0,69ⁿ:
 
 | Aantal testers n | 1 | 2 | 3 | 4 | 5 |
 | --- | --- | --- | --- | --- | --- |
@@ -112,19 +112,19 @@ Sorteren op ernst, dan op aantal testers: E (3, drie testers), D (3, één teste
 
 (0,69¹ = 0,69; 0,69² = 0,4761; 0,69³ = 0,3285; 0,69⁴ = 0,2267; 0,69⁵ = 0,1564.)
 
-**b.** Twee testers: ongeveer 52%, dus ruim de helft. Een zin die klopt: "Met twee testers vonden we ongeveer de helft van de problemen die er zijn; wat we niet zagen, weten we niet." Niet: "We hebben alles gevonden."
+**b.** (T2) Twee testers: ongeveer 52%, dus ruim de helft. Een zin die klopt: "Met twee testers vonden we ongeveer de helft van de problemen die er zijn; wat we niet zagen, weten we niet." Niet: "We hebben alles gevonden."
 
-**c.** Redenen (twee van): de testers zijn vrienden of klasgenoten en geen echte gebruikers; niet elk probleem is even makkelijk te vinden (sommige zijn zo opvallend dat iedereen ze ziet, andere alleen voor een bepaalde gebruiker); de formule gaat uit van dezelfde kans voor elke tester en voor elk probleem; 0,31 is een gemiddelde over andere producten en testers; twee testers is een kleine steekproef. Ik hoor graag dat de leerling zegt: "Het is een schatting, geen bewijs."
+**c.** (I) Redenen (twee van): de testers zijn vrienden of klasgenoten en geen echte gebruikers; niet elk probleem is even makkelijk te vinden (sommige zijn zo opvallend dat iedereen ze ziet, andere alleen voor een bepaalde gebruiker); de formule gaat uit van dezelfde kans voor elke tester en voor elk probleem; 0,31 is een gemiddelde over andere producten en testers; twee testers is een kleine steekproef. Ik hoor graag dat de leerling zegt: "Het is een schatting, geen bewijs."
 
-## Opdracht 6
+## Opdracht 6 (I)
 
 Een eigen antwoord. Een goed antwoord noemt ten minste één probleem dat verdween en kijkt of er een nieuw probleem is bijgekomen door de verandering (zoals in D1.24: alle tests opnieuw).
 
 ## Exit-ticket
 
-1. Niets uitleggen of helpen; vragen "wat denk je nu?" en opschrijven wat hij doet.
-2. Deed: typte 7 terwijl er twee klussen waren. Verwachtte: een melding dat die klus niet bestaat. Gebeurde: het programma stopte met een foutmelding en de lijst was weg. Regel 9 of 5. Ernst 3. Het gaat om de drie delen: een briefje met "Ria snapt het niet" is niet goed.
-3. Y: de ernst gaat voor. X komt daarna, als er tijd is.
+1. (R, doel 1) Niets uitleggen of helpen; vragen "wat denk je nu?" en opschrijven wat hij doet. Veelgemaakte antwoorden: uitleggen wat de tester moet typen, en zeggen dat het product het fout doet.
+2. (T1, doel 2) Deed: typte 7 terwijl er twee klussen waren. Verwachtte: een melding dat die klus niet bestaat. Gebeurde: het programma stopte met een foutmelding en de lijst was weg. Regel 9 of 5. Ernst 3. Het gaat om de drie delen: een briefje met "Ria snapt het niet" is niet goed. Veelgemaakte antwoorden: een oordeel over Ria, en een ernst zonder reden.
+3. (T2, doel 3) Y: de ernst gaat voor. X komt daarna, als er tijd is. Veelgemaakt antwoord: X, omdat alle testers het zagen (het aantal testers telt mee als ernst).
 
 ## Veelgemaakte fouten en wat je dan doet
 

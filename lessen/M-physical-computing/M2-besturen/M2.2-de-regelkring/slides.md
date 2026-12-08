@@ -33,6 +33,7 @@ VOORKENNIS (0:00 tot 0:04). Ophalen uit M1.4: ijken met twee punten.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: A. (220 min 140) is 80, keer 40 is 3200, gedeeld door 128 is 25.
 Wie B (80 graden) kiest, vergeet de verhouding. Wie C (35) kiest, rekent met ruw 252 uit de les. Wie D (20) kiest, rekent met ruw 204.
+Tweede vraag mondeling, uit D1.10 en D1.11: "Wat geeft dubbel(7) terug bij def dubbel(x): return x * 2?" (veertien). Ik wacht minstens drie seconden, kies de leerling met een naamstokje en laat een tweede leerling het antwoord herhalen. Wie "x * 2" of "7" zegt, ziet nog niet dat een functie een waarde teruggeeft: dat heb ik straks nodig bij regel.
 Brugzin: "Vandaag gebruiken we die graden om iets te besturen: de verwarming van een kamer."
 -->
 
@@ -50,6 +51,7 @@ Eerst uitleggen, nog zonder klik: "Plan 1 is een vast schema: de verwarming staa
 Klik 1: het schema op een gewone dag. Voorspel eerst met de klas: "Waar eindigt de temperatuur na een uur?" Op het bord: 20,0. Het schema werkt.
 Klik 2: hetzelfde schema op een koude dag (4 graden buiten). Voorspellen: "Wat gebeurt er nu?" Het wordt maar 15,0. Vraag: "Wat is er mis met het schema?" Antwoord: het weet niet dat het kouder is.
 Klik 3: plan 2 op de koude dag. Het komt op 20,0, zonder dat iemand iets heeft aangepast. Vraag: "Hoe weet plan 2 dat het koud is?" Antwoord: het kijkt naar de thermometer.
+Dit is voorspellen, waarnemen, verklaren. De klas let op waar de lijn na een uur eindigt en of iemand iets heeft aangepast. Aan het eind verklaart een leerling waarom plan 2 de kou wel aankan.
 Ik zeg nog niets over een regelkring. Vragen die helpen: "Wat doet plan 2 anders?", "Wat moet plan 1 weten om te kunnen werken?"
 -->
 
@@ -73,15 +75,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een regelkring in een systeem aanwijzen
-- Een aan/uit-regelaar schrijven en volgen
-- Aan een grafiek zien wat de regelaar doet
+- Aanwijzen: de onderdelen van een regelkring
+- Voorspellen: wat de regelaar teruggeeft
+- Verklaren: waarom de temperatuur schommelt
 
 </Stagger>
 
 <!--
 DOELEN (0:13 tot 0:14). De doelen komen na de ontdekking, zodat de klas het verschil tussen een vast schema en kijken zelf heeft gezien.
 Waarom dit ertoe doet: bijna elke automatische besturing is zo gebouwd: thermostaten, cruisecontrol, een koelkast. Wie de kring ziet, kan hem bouwen en zien waarom hij soms schommelt.
+Per doel een werkwoord en hoe je het laat zien: aanwijzen (controle 1 en 4), voorspellen (controle 2 en 5) en verklaren (controle 3). Bij het exit-ticket kom ik erop terug.
 -->
 
 ---
@@ -187,6 +190,7 @@ UITLEG stap 3 (0:25 tot 0:28). Eén nieuw idee: de aan/uit-regelaar slingert om 
 Klik 1: de temperatuur stijgt, zakt door het doel heen en schommelt dan. De strook onderin is de verwarming: aan als de balk er staat.
 Klik 2: de hoogste temperatuur is 21,9, bijna 2 graden te warm. Vraag: "Waarom gaat het door het doel heen?" Antwoord: de verwarming staat bij 20 uit, maar hij is nog warm en de kamer warmt nog even door. De verwarming reageert traag.
 Klik 3: 7 keer aan of uit gezet in een uur. Zeg: "Een echte verwarmingsketel hoort dit niet te doen. Dat vinden we vervelend. Dat kan beter. Vwo-leerlingen werken dat later uit (M2.7), nu is dit goed genoeg."
+De klas let op de top van de curve en op de strook van de verwarming. Een leerling verklaart waarom de temperatuur door het doel gaat.
 Bewust niet erbij: hysterese en proportionele regeling.
 -->
 
@@ -254,15 +258,23 @@ Minder dan 80% goed op controle 5: opdracht 1b samen doen voordat ze zelfstandig
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Opdracht 2: kringen herkennen
-- Opdracht 3: de regelaar volgen
-- Vwo: opdracht 2e erbij
-- Klaar? Opdracht 4 met de computer
+- Havo: 2a tot en met 2d, 3a
+- Vwo: 2a tot en met 2e, 3a
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Ik kijk mee. Klaar? Opdracht 4.
+
+</div>
 
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:46). Alleen starten als controle 3 tot en met 5 goed gingen.
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 3 tot en met 5 goed gingen.
+Ik zeg de zes punten: wat (de route: havo 2a tot en met 2d en 3a; vwo 2a tot en met 2e en 3a; vond je opdracht 1b lastig, begin daar), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4 met de computer).
+Wie bij controle 3 tot en met 5 fout had, werkt eerst met mij aan opdracht 1b. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" en "Wat is je volgende stap?".
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Opdracht 2 en 3 kunnen op papier. Vwo doet 3b thuis. Opdracht 4 en 5 (regelkring.py in de nagebootste kamer) zijn huiswerk, of in de les voor wie klaar is en een computer heeft.
 Computers pas opstarten voor wie klaar is met opdracht 2 en 3.

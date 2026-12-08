@@ -18,13 +18,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. bij een techniek een keten van gevolgen opschrijven: een eerste gevolg en minstens twee vervolggevolgen;
-2. bij elk gevolg zeggen of het zeker, waarschijnlijk of mogelijk is, en welke aanname erachter zit (het stuk na "als");
-3. bij een voorspelling een signaal bedenken (een getal of gebeurtenis met een plek en een moment) waaraan je later ziet of hij klopt.
+1. bij een techniek een keten van gevolgen **opschrijven**: een eerste gevolg en minstens twee vervolggevolgen (toepassen). Je laat het zien door de keten op te schrijven;
+2. bij elk gevolg **beoordelen** of het zeker, waarschijnlijk of mogelijk is, en welke aanname erachter zit (het stuk na "als") (evalueren). Je laat het zien door bij elk gevolg een label en een aanname op te schrijven;
+3. bij een voorspelling een signaal **bedenken** (een getal of gebeurtenis met een plek en een moment) waaraan je later ziet of hij klopt (toepassen). Je laat het zien door één signaal op te schrijven met getal of gebeurtenis, plek en moment.
 
 Waarom dit ertoe doet: scholen, bedrijven en de overheid kiezen nu al voor wat over tien jaar gebeurt. Wie alleen het eerste gevolg ziet, wordt verrast. En wie een voorspelling zonder aanname doet, kan er later niets van leren.
 
-De doelen komen op slide 7, na de autoketen. Dat is bewust: de leerlingen merken eerst zelf dat het tweede gevolg moeilijker is dan het eerste.
+De doelen komen op slide 7, na de autoketen. Dat is bewust: de leerlingen merken eerst zelf dat het tweede gevolg moeilijker is dan het eerste. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -41,7 +41,9 @@ De doelen komen op slide 7, na de autoketen. Dat is bewust: de leerlingen merken
 | 0:35 | Zelfstandig werken | 15 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:45 | Afsluiting | 16, 17 | Exit-ticket | Vult briefje in |
 
-Tijdsom: 3 + 8 + 1 + 3 + 5 + 5 + 4 + 6 + 10 + 5 = 50 minuten.
+Totale tijd: 3 + 8 + 1 + 3 + 5 + 5 + 4 + 6 + 10 + 5 = 50 minuten.
+
+Het langste stuk uitleg achter elkaar is het voordoen op slide 9: 5 minuten, waarin de klas voor elke klik zegt wat volgt.
 
 Loopt de les uit: sla de tweede schrijfvraag van slide 3 over en doe slide 4 mondeling (twee minuten winst), en kort het zelfstandig werken in tot opdracht 3 alleen. Sla het exit-ticket nooit over.
 
@@ -53,6 +55,7 @@ Loopt de les uit: sla de tweede schrijfvraag van slide 3 over en doe slide 4 mon
 - Wie A kiest, noemt het bedoelde effect. Vraag: "Waarvoor is de app uit Q1.1 gemaakt?"
 - Wie C kiest, denkt dat een neveneffect altijd slecht is. Herinner aan wie in Q1.1 ook sneller reisde zonder app.
 - Wie D kiest, denkt dat een effect bij de gebruikers hoort. Herinner aan de bewoners van de woonstraat.
+- Tweede vraag, mondeling, uit F2.2: "Wat betekent het dat een uitspraak toetsbaar is?" Goed: je kunt zeggen wat je zou meten om te zien of hij klopt. Ik wacht minstens drie seconden en kies de leerling met een naamstokje; een tweede leerling zegt het in eigen woorden na. Wie het niet weet, hoort het kort opnieuw met het voorbeeld uit F2.2. Ik heb het straks nodig bij het signaal.
 
 Verbinding met vandaag: Q1.3 eindigde met de vraag wat dit betekent voor over tien jaar. In Q1.1 verklaarde je een effect dat er al was. Vandaag kijk je vooruit. Dat is moeilijker, want niemand heeft het resultaat nog gezien.
 
@@ -66,6 +69,10 @@ Elke stap brengt één nieuw idee. Tussen de stappen doet de leerling iets.
 | 1 | 6 | De naam: voorspellen is dezelfde keten als in Q1.1, maar vooruit. Het eerste gevolg is de schakel direct na de techniek | Geen derde gevolgen, geen vakterm als "tweede-orde-effect" |
 | 2 | 10 | Elk gevolg heeft een zekerheid (zeker, waarschijnlijk, mogelijk) en een aanname | Geen percentages, geen kansberekening |
 | 3 | 12 | Een signaal: iets wat je kunt tellen of zien en waaraan je later controleert | Geen onderzoek opzetten |
+
+**Verbinding:** op slide 6 zeg ik dat dit de keten met "dus" uit Q1.1 is (verklaren), maar nu vooruit (voorspellen): dezelfde schakels, een nieuwe naam voor de eerste.
+
+**Demo (slide 5).** De klas voorspelt vooraf op slide 4 hoeveel van hun eigen vervolggevolgen erin staan, en zegt voor elke klik wat er komt. Ik zeg waarop ze let: welke gevolgen niemand had voorspeld. Na klik 5 verklaart een leerling waarom de vervolggevolgen moeilijker te raden zijn dan de eerste.
 
 **Ontdekken (slide 3 tot en met 6, 8 minuten).**
 
@@ -98,11 +105,11 @@ Daarna zeg ik: "Merk je dat ik steeds 'alleen als' zei? Dat is de aanname. Daar 
 | Dorpen krijgen vaker een bus | mogelijk | de gemeente geeft het geld aan meer ritten uit |
 | Nieuw werk: meekijken op afstand | mogelijk | de regels eisen dat iemand meekijkt |
 
-Ik zeg bij elke klik: "Dit is ..., want als ..." en benoem de betekenis: zeker volgt direct uit de techniek zelf of gebeurt al; waarschijnlijk past bij een trend die al loopt; mogelijk hangt af van keuzes van mensen of van regels.
+Ik zeg vooraf waarop de klas let: past het label bij wat de techniek zelf doet of bij wat mensen kiezen? Bij elke klik verklaart een leerling waarom het label past. Ik zeg bij elke klik: "Dit is ..., want als ..." en benoem de betekenis: zeker volgt direct uit de techniek zelf of gebeurt al; waarschijnlijk past bij een trend die al loopt; mogelijk hangt af van keuzes van mensen of van regels.
 
 ## Begeleide inoefening en controle van begrip
 
-Drie controlemomenten met wisbordjes, plus één moment waarop iedereen opschrijft en voorleest. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk en ik ga pas verder als ongeveer 80% het goed heeft.
+Drie controlemomenten met wisbordjes, plus één moment waarop iedereen opschrijft en voorleest. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en geef ik de beurt willekeurig, met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort, voordat de klas zelfstandig gaat werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -128,14 +135,25 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 15, 10 minuten.** Alleen starten als moment 4 goed ging. Valt het tegen, dan eerst opdracht 1 samen afmaken en het zelfstandig werken inkorten tot opdracht 3.
+**Slide 15, 10 minuten.** Begin pas als moment 4 goed ging. Valt het tegen, dan eerst opdracht 1 samen afmaken en het zelfstandig werken inkorten tot opdracht 3.
 
-| Opdracht | Inhoud | Minuten | Havo | Vwo |
-| --- | --- | --- | --- | --- |
-| 2 | Vijf gevolgen van de bussenketen labelen en de aanname noemen | 3 | in de les | huiswerk |
-| 3 | Eigen keten bij een techniek naar keuze, met labels en een signaal | 7 | in de les (één keten) | in de les (twee takken) |
-| 4 | Welk gevolg is het onzekerst, en wie wint en verliest | 3 | extra | in de les |
-| 5 | Interview: een keten over een techniek uit het leven van iemand ouder | 15 (thuis) | huiswerk | huiswerk |
+De instructie telt mee in de tien minuten en staat ook op de slide:
+
+- Wat: havo opdracht 2 en 3; vwo opdracht 3 en 4.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: tien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 5.
+
+| Opdracht | Soort | Inhoud | Minuten | Havo | Vwo |
+| --- | --- | --- | --- | --- | --- |
+| 2 | vastzetting | Vijf gevolgen van de bussenketen labelen en de aanname noemen | 3 | in de les | huiswerk |
+| 3 | synthese | Eigen keten bij een techniek naar keuze, met labels en een signaal | 7 | in de les (één keten) | in de les (twee takken) |
+| 4 | verdieping | Welk gevolg is het onzekerst, en wie wint en verliest | 3 | extra | in de les |
+| 5 | synthese | Interview: een keten over een techniek uit het leven van iemand ouder | 15 (thuis) | huiswerk | huiswerk |
+
+Wie bij moment 4 onder de balk zat, werkt de eerste minuten met mij aan opdracht 2 (de labels op een gegeven keten, het makkelijkst) en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 vraag ik "Wat is je volgende stap?", bij 3 en 4 "Hoe controleer je dat?".
 
 Geen computer nodig; opstarten kost niets. Huiswerk: havo ongeveer 15 minuten (opdracht 5, plus afmaken wat in de les niet lukte), vwo ongeveer 20 minuten (opdracht 2 van 3 minuten en opdracht 5).
 
@@ -147,7 +165,7 @@ Geen computer nodig; opstarten kost niets. Huiswerk: havo ongeveer 15 minuten (o
 2. Geef elk gevolg een label (doel 2).
 3. Bedenk één signaal (doel 3).
 
-Een slimme bril is verzonnen: hij filmt en toont je alles om je heen. Voorbeeld: "Mensen filmen elkaar zonder dat het opvalt" (zeker), "Winkels vragen om de bril af te doen" (mogelijk), signaal: het aantal winkels met een bordje, in een stad en een jaar. Na de les sorteer ik de briefjes op vraag 3. Wie nog geen signaal met een getal, plek of moment bedenkt, krijgt bij de terugkoppeling een extra voorbeeld.
+Een slimme bril is verzonnen: hij filmt en toont je alles om je heen. Voorbeeld: "Mensen filmen elkaar zonder dat het opvalt" (zeker), "Winkels vragen om de bril af te doen" (mogelijk), signaal: het aantal winkels met een bordje, in een stad en een jaar. Na de les noteer ik per vraag het percentage per antwoord: goed … %, fout … %. Ik sorteer de briefjes op vraag 3. Wie nog geen signaal met een getal, plek of moment bedenkt, krijgt bij de terugkoppeling een extra voorbeeld. Is minder dan 80% goed bij vraag 3, dan begin ik de volgende les met één minuut over goede en slechte signalen. Is minder dan 80% goed bij vraag 2, dan neem ik het label per gevolg aan het begin van de volgende les nog één keer door met de bussenketen van slide 10.
 
 Slide 17 is de vooruitblik op Q2.1: techniek wordt gemaakt en gedeeld; van wie is wat je maakt? Q1.5 (vwo) komt in de volgende les van dit thema voor vwo terug op labels, aannames en signalen.
 
@@ -160,20 +178,27 @@ Slide 17 is de vooruitblik op Q2.1: techniek wordt gemaakt en gedeeld; van wie i
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Voorspellen is hetzelfde als verklaren | Een keten zonder label of aanname, alsof de toekomst vaststaat | Slide 6: in Q1.1 wist je de afloop, nu niet; daarom label, aanname en signaal |
-| Een voorspelling is een gok | "Dat weet niemand" bij de keten | Een voorspelling noemt zijn aanname en zijn signaal; dan kun je er later iets van leren |
-| Het eerste gevolg is het hele effect | Ketens van één stap | Slide 5: niemand bedoelde files |
-| Zeker betekent "ik vind het zeker" | Labels op gevoel | Zeker = volgt direct uit de techniek of gebeurt al |
-| Alle gevolgen zijn slecht (of goed) | Ketens met alleen één kleur | Vraag per gevolg: voor wie? (winnaar en verliezer uit Q1.1; opdracht 4) |
-| Een signaal is een mening | "Mensen vinden het fijn" | Controle 3: getal of gebeurtenis, plek, moment |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Vervolggevolg | vervolggevolg | Wat verandert doordat mensen met het eerste gevolg iets gaan doen | Winkelstraten krijgen minder klanten | Een buskilometer wordt goedkoper (dat is een eerste gevolg) |
+| Label | label | Hoe zeker een gevolg is: zeker, waarschijnlijk of mogelijk | Dorpen krijgen vaker een bus: mogelijk | Een percentage |
+| Aanname | aanname | Het stuk na "als": wat waar moet zijn voor het gevolg | De gemeente geeft het geld aan meer ritten uit | Het gevolg zelf |
+| Signaal | signaal | Een getal of gebeurtenis met een plek en een moment waaraan je later ziet of het klopt | Het aantal bezorgde pakjes per jaar in de gemeente | "Mensen vinden bezorgen fijn" |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Voorspellen is hetzelfde als verklaren | Een keten zonder label of aanname, alsof de toekomst vaststaat | Bij slide 6 benoemen dat de afloop nu niet bekend is | Slide 6: in Q1.1 wist je de afloop, nu niet; daarom label, aanname en signaal | Hypothese |
+| Een voorspelling is een gok | "Dat weet niemand" bij de keten | Bij slide 10 bij elk label de aanname zeggen | Een voorspelling noemt zijn aanname en zijn signaal; dan kun je er later iets van leren | Hypothese |
+| Het eerste gevolg is het hele effect | Ketens van één stap | Slide 5 laten voorspellen vóór de klik | Slide 5: niemand bedoelde files | Hypothese |
+| Zeker betekent "ik vind het zeker" | Labels op gevoel | Bij slide 10 het label eerst laten voorspellen en dan laten verklaren | Zeker = volgt direct uit de techniek of gebeurt al | Hypothese |
+| Alle gevolgen zijn slecht (of goed) | Ketens met alleen één kleur | Bij opdracht 4 per gevolg vragen: voor wie? | Vraag per gevolg: voor wie? (winnaar en verliezer uit Q1.1; opdracht 4) | Hypothese |
+| Een signaal is een mening | "Mensen vinden het fijn" | Controle 3 voor het zelfstandig werken | Controle 3: getal of gebeurtenis, plek, moment | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- Q1.4` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, losse blaadjes voor slide 3, briefjes voor het exit-ticket.
-- Slide 5, 9 en 10 gebruiken het eigen onderdeel `GevolgenKeten`. Het beeld hangt alleen aan het kliknummer, dus vooruit, terug en springen geven hetzelfde.
+- Slide 5, 9 en 10 gebruiken het eigen onderdeel `GevolgenKeten` (doel 1 en 2). Het beeld hangt alleen aan het kliknummer, dus vooruit, terug en springen geven hetzelfde.
 - Bronnen en feiten: de les gebruikt geen cijfers. De autoketen (buitenwijken, files, winkels langs de snelweg) is algemeen bekende geschiedenis; wie dat in de klas wil onderbouwen, vindt achtergrond bij het Kennisinstituut voor Mobiliteitsbeleid (kimnet.nl). nakijken: of de huidige stand van zelfrijdende proefbussen in Nederland nog klopt, als je daarover vertelt; de les zelf gaat uit van een verzonnen bus.
 - Geen foutmeldingen in deze les; geen Python.

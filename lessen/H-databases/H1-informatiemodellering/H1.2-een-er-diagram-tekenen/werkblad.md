@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Alle clubs, personen en gegevens in dit werkblad zijn verzonnen. Teken met potlood en liniaal.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: elk lid precies één keer terugvinden
 
 Smash heeft er nieuwe leden bij. Dit zijn zes leden:

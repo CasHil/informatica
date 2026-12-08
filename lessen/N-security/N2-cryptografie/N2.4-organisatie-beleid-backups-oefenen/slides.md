@@ -30,6 +30,7 @@ VOORKENNIS (0:00 tot 0:03). CONTROLE 1. Ophalen uit E2.3: de back-up als enige m
 Goed: B. Updates voorkomen, een firewall houdt buiten, een back-up herstelt.
 Wie A kiest, denkt dat een back-up een fout wegneemt. Wie C kiest, verwart hem met een firewall. Wie D kiest, verwart hem met versleuteling (N2.2).
 Minder dan 80% goed: de drie woorden voorkomen, buiten houden, herstellen op het bord en elk met een voorbeeld uit E2.3.
+Tweede vraag mondeling, uit N1.5: "Een risico is kans maal gevolg. Welke twee dingen vermenigvuldig je?" (kans en gevolg). Ik heb dat straks nodig bij minste rechten. Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 Overgang: "Een back-up herstelt. Maar herstelt hij ook echt? Dat gaan we zelf uitzoeken."
 -->
 
@@ -60,6 +61,7 @@ clicks: 5
 ONTDEKKEN (0:05 tot 0:10). Klik 0: de vier opzetten. Laat de klas ze lezen: wat is opzet 2 precies (een vrijdagse kopie, in de tas, aangesloten)? Opzet 3: een cloudmap die alles bijwerkt (synchroniseren). Opzet 4: schijf thuis en een schijf bij familie.
 Per klik een ramp: eerst iedereen de nummers op het bordje (10 seconden), op mijn teken omhoog, dan klikken.
 Klik 1, tas gestolen: 3 en 4 blijven (2 ligt in dezelfde tas). Klik 2, opslag defect: 2, 3 en 4. Klik 3, map gewist en een week niets gemerkt: 2 en 4 (versies van vorige vrijdag); 3 niet, want de cloudmap heeft het wissen meegenomen. Klik 4, ransomware: alleen 4 (de schijf van opzet 2 is aangesloten en dus ook versleuteld; opzet 3 synchroniseert de versleutelde bestanden). Klik 5, brand: 3 en 4.
+De klas let op twee dingen: ligt de kopie op een andere plek, en verandert de kopie mee? Na elke ramp verklaart een leerling, gekozen met een naamstokje, waarom een opzet het wel of niet overleeft.
 Eindstand: 0, 2, 3 en 5 van 5. Vraag: "Wat heeft opzet 4 wat de andere niet hebben?" Laat het patroon komen: meer kopieën, een andere plek, een kopie die niet meeverandert. Geen namen nog.
 -->
 
@@ -82,14 +84,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een back-upopzet beoordelen en verbeteren
-- Dataverlies en hersteltijd uitrekenen
-- Een organisatorische maatregel kiezen en verantwoorden
+- Beoordelen: overleeft deze opzet elke ramp?
+- Uitrekenen: dataverlies in uren, schade in euro
+- Kiezen: een maatregel en wat hij toevoegt
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). Na de ontdekking: de klas heeft het patroon net zelf gezien.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: techniek alleen is niet genoeg. Wat een organisatie vooraf afspreekt, bewaart en oefent, bepaalt hoe erg het wordt als het misgaat. In de eindopdracht (N2.5) adviseer je ook over dit soort maatregelen.
 -->
 
@@ -160,7 +163,7 @@ clicks: 4
 <!--
 UITLEG stap 2 (0:15 tot 0:19). Eén klik per stap. Eerst voorspellen.
 Klik 0: "Elke nacht om 02:00 een back-up."
-Klik 1: "Om 16:00 valt het systeem uit." Voorspel: "Hoeveel uur werk van die dag ben je kwijt?"
+Klik 1: "Om 16:00 valt het systeem uit." De klas let op het begin en het eind van de tijdlijn; een leerling verklaart de uitkomst. Voorspel: "Hoeveel uur werk van die dag ben je kwijt?"
 Klik 2: "Van 02:00 tot 16:00: 14 uur. Dat is het dataverlies: het werk sinds de laatste back-up. Het is hoogstens zo groot als de tijd tussen twee back-ups."
 Klik 3: "Het terugzetten kost 4 uur. Dat is de hersteltijd: zo lang ligt het stil."
 Klik 4: "Een back-up elk uur: hoogstens 1 uur kwijt. Maar het kost meer opslag en rekentijd. Je kiest dus het schema met de organisatie: wat mag je kwijt, hoe lang mag het stil?" Vakwoorden (alleen noemen): RPO voor het dataverlies, RTO voor de hersteltijd.
@@ -191,7 +194,7 @@ clicks: 4
 <Rechten />
 
 <!--
-UITLEG stap 3 (0:21 tot 0:25). Eén klik per stap. Eerst voorspellen bij klik 0: "Iedereen mag alles. Het account van de stagiair wordt gehackt. Hoeveel mappen ziet de aanvaller?"
+UITLEG stap 3 (0:21 tot 0:25). Eén klik per stap. Eerst voorspellen bij klik 0, de klas let op hoeveel mappen de aanvaller ziet en een leerling verklaart het verschil na klik 3: "Iedereen mag alles. Het account van de stagiair wordt gehackt. Hoeveel mappen ziet de aanvaller?"
 Klik 1: "Zes van zes: een gehackt account is net zo machtig als de persoon, en iedereen kan alles."
 Klik 2: "Minste rechten: elke persoon krijgt alleen wat hij nodig heeft. De stagiair alleen de planning, de assistent drie mappen."
 Klik 3: "Dezelfde hack. Nu ziet de aanvaller één van zes. Het gevolg is kleiner geworden, de kans niet. Van de vier keuzes uit N1.5 is dit verkleinen: risico is kans maal gevolg, dus het risico daalt."
@@ -318,15 +321,23 @@ Minder dan 80% goed: nog één voorbeeld: een brandoefening op school. Wat leer 
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Opdracht 2 en 3: opzetten en rekenen
-- Havo: opdracht 4a en 4b
-- Vwo: opdracht 2d en 3c
-- Opdracht 2c, 4c en 5: huiswerk
+- Havo: opdracht 2, 3, 4a en 4b
+- Vwo: opdracht 2, 2d, 3 en 3c
+- De eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Huiswerk: 2c, 4c en 5. Klaar? Opdracht 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 4 en 5 goed gingen. Anders eerst een voorbeeld samen en korter werken.
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 4 en 5 goed gingen. Ging het niet goed, doe dan eerst een voorbeeld samen en kort het werken in.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2a. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 De eerste minuut gaat op aan opstarten. Havo: opdracht 2a en 2b (3 minuten), 3a en 3b (3 minuten), 4a en 4b (3 minuten). Vwo: 2a en 2b (3 minuten), 2d (2 minuten), 3a en 3b (2 minuten), het begin van 3c (2 minuten); 4a en 4b thuis.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Klaar: opdracht 6. Geen computer nodig in de les.
 -->
@@ -344,10 +355,10 @@ Back-up 22:00. Storing 03:00. Herstel 3 uur, 100 euro per uur.
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
-1. Doel 1: een wijziging of versleuteling wordt ook bijgewerkt; er is geen oude versie.
-2. Doel 2: 5 uur dataverlies (van 22:00 tot 03:00 over middernacht) en 3 uur stil maal 100 euro is 300 euro.
-3. Doel 3: bijvoorbeeld minste rechten (verkleint het gevolg van een gehackt account), een draaiboek (iedereen weet wat te doen) of een herstelproef. Wat hij doet wat techniek niet doet: afspraken vastleggen en vooraf testen.
-Ik sorteer de briefjes na de les op vraag 2. Bij veel foute antwoorden begin ik N2.5 met één voorbeeld op het bord.
+1. Doel 1 (beoordelen): een wijziging of versleuteling wordt ook bijgewerkt; er is geen oude versie.
+2. Doel 2 (uitrekenen): 5 uur dataverlies (van 22:00 tot 03:00 over middernacht) en 3 uur stil maal 100 euro is 300 euro.
+3. Doel 3 (kiezen): bijvoorbeeld minste rechten (verkleint het gevolg van een gehackt account), een draaiboek (iedereen weet wat te doen) of een herstelproef. Wat hij doet wat techniek niet doet: afspraken vastleggen en vooraf testen.
+Na de les noteer ik per antwoord het percentage. Is bij een vraag minder dan 80% goed, dan begin ik N2.5 met één voorbeeld op het bord van wat daar misging.
 -->
 
 ---

@@ -30,6 +30,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit G1.1, en het exit-ticket van vorige les:
 Goed: A. Bij 2ⁿ staat n in de macht, en één n erbij verdubbelt het werk.
 B beschrijft kwadratisch (polynomiaal): n onderaan, verdubbelen geeft × 4. C: de leerling koppelt "exponentieel" aan "groot" en niet aan waar n staat. D: de leerling denkt dat het een andere naam is voor een macht.
 Minder dan 80% goed: nog één keer de twee proefjes van G1.1 op het bord (n verdubbelen, n + 1), en dan deze vraag opnieuw met 2ⁿ en n² als voorbeeld.
+Tweede vraag, mondeling, uit B1.3: "Je zoekt met binair zoeken in 1000 getallen. Hoeveel vergelijkingen heb je hoogstens nodig?" Tien. Ik wacht minstens drie seconden, kies een leerling met een naamstokje en laat een tweede leerling het in eigen woorden herhalen. Wie 500 of 1000 zegt, denkt aan lineair zoeken. Dit getal heb ik straks nodig bij het halveren op slide 7.
 -->
 
 ---
@@ -60,6 +61,7 @@ ONTDEKKEN (0:05 tot 0:10). Eén klik is één proef. Voor elke klik zeg ik n en 
 A, selection sort: n = 10 000 geeft ongeveer 50 miljoen (past), n = 100 000 geeft bijna 5 miljard (past niet), n = 44 000 geeft 968 miljoen (past, net). A haalt dus ongeveer 44 000 getallen.
 B, merge sort: n = 1 miljoen geeft 20 miljoen (past), n = 10 miljoen geeft 233 miljoen (past), n = 100 miljoen geeft 2,7 miljard (past niet), n = 30 miljoen geeft 745 miljoen (past). B haalt tussen 30 en 40 miljoen.
 Let op de as: elk streepje is tien keer zoveel. Een balk die net iets langer is, doet veel meer stappen.
+Ik zeg waarop de klas let: de as, waar elk streepje tien keer zoveel is. Een leerling verklaart waarom B zoveel meer getallen haalt.
 Vraag aan de klas: "Waarom past B zoveel meer?" Laat ze zeggen: het aantal stappen groeit rustiger. Zeg nog niet "n log n".
 -->
 
@@ -82,14 +84,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Groeiklassen op volgorde zetten
-- Uitrekenen hoe groot n mag zijn
-- Twee algoritmen eerlijk vergelijken
+- Ordenen: de zes groeiklassen op volgorde
+- Berekenen: het grootste n bij gegeven stappen
+- Vergelijken: twee algoritmen, ook het kruispunt
 
 </Stagger>
 
 <!--
-DOELEN (0:11). Waarom dit ertoe doet: wie een algoritme kiest voor veel gegevens, kijkt eerst naar de groei. Een snellere computer of een slimme truc helpt veel minder dan een algoritme met een rustiger groei.
+DOELEN (0:11). Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug. Waarom dit ertoe doet: wie een algoritme kiest voor veel gegevens, kijkt eerst naar de groei. Een snellere computer of een slimme truc helpt veel minder dan een algoritme met een rustiger groei.
 Controle: doel 1 bij controle 1 en het exit-ticket, doel 2 bij controle 2, controle 4 en het exit-ticket, doel 3 bij controle 3 en het exit-ticket.
 -->
 
@@ -114,6 +116,7 @@ clicks: 4
 UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: log₂ n is hoe vaak je n kunt halveren tot er 1 overblijft. Je kent dit van binair zoeken (B1.3). Voor elke klik schrijft iedereen een getal op het wisbordje.
 Verband met merge sort (B1.6): de rij wordt in log₂ n lagen samengevoegd, en elke laag bekijkt alle n getallen. Dus ongeveer n keer log₂ n stappen. Bij 8 getallen: 3 lagen, 24 stappen (de echte telling was 17, een bovengrens volstaat).
 Het getal blijft klein: een miljard halveren duurt maar dertig keer. Daarom groeit n log₂ n maar een beetje sneller dan n.
+Ik zeg waarop de klas let: hoe klein het getal blijft. Een leerling verklaart waarom een miljard maar dertig keer halveert.
 Wat er niet bij komt: logaritmes met andere grondtallen en het rekenen met log (vwo: werkblad opdracht 5).
 -->
 
@@ -130,6 +133,8 @@ UITLEG stap 1 (0:14 tot 0:16). Eén klik per n: 10, 100, 1000. Voor elke klik vo
 Van kort naar lang: log₂ n, n, n · log₂ n, n², n³, 2ⁿ. Bij n = 1000 loopt 2ⁿ de pagina af: het getal heeft 302 cijfers.
 Koppel aan de algoritmen: binair zoeken is log₂ n, lineair zoeken is n, merge sort is n · log₂ n, selection sort is n², alle teams langsgaan (G1.1) is 2ⁿ. n³ komt van een algoritme met drie lussen in elkaar.
 Alles tot en met n³ is polynomiaal (G1.1); 2ⁿ is exponentieel. Boven 2ⁿ zit nog iets; daar komen we bij G1.3 aan.
+Een leerling verklaart waarom 2ⁿ de pagina afloopt.
+Verbinding: elke groeiklasse koppel ik aan een algoritme dat ze kennen.
 -->
 
 ---
@@ -209,7 +214,7 @@ clicks: 5
 <!--
 UITLEG stap 2 (0:23 tot 0:25). Zelfde vraag, maar nu met 10¹² stappen in een seconde (een computer die 1000 keer sneller is). Voor elke klik: "Hoeveel groter wordt n?" Wisbordjes, niet nakijken.
 n: 1000 keer zoveel. n log n: ruim 700 keer zoveel. n²: 32 keer (31,6). n³: 10 keer. 2ⁿ: van 29 naar 39, dus 10 erbij.
-Hoe rustiger de groei, hoe meer een snellere computer oplevert. Bij 2ⁿ levert 1000 keer sneller maar 10 erbij op, zoals in G1.1.
+Ik zeg waarop de klas let: hoeveel groter n wordt. Hoe rustiger de groei, hoe meer een snellere computer oplevert. Een leerling verklaart waarom 2ⁿ er maar 10 bij krijgt. Bij 2ⁿ levert 1000 keer sneller maar 10 erbij op, zoals in G1.1.
 Wat er niet bij komt: een formule voor de winst (vwo, werkblad opdracht 5).
 -->
 
@@ -224,6 +229,7 @@ clicks: 5
 <!--
 UITLEG stap 3 (0:25 tot 0:28). Eén nieuw idee: de vaste factor telt bij kleine n, de groeiklasse bij grote n. Voor elke klik: "Wie heeft de minste stappen? X, Y of even veel?" Wisbordjes (letter X of Y).
 n = 10: X doet 10 000, Y doet 100: Y wint. n = 100: Y. n = 1000: allebei een miljoen, gelijk. n = 10 000: X wint, 10 miljoen tegen 100 miljoen. n = 1 miljoen: X wint, een miljard tegen een biljoen.
+Ik zeg waarop de klas let: wie de minste stappen heeft. Een leerling verklaart waarom de winnaar na n = 1000 wisselt. Het n waar ze evenveel doen, noem ik het kruispunt.
 Zeg: "Y lijkt beter tot n = 1000. Daarna wint X, en het verschil wordt steeds groter. Kies je op een tabel met alleen kleine n, dan kies je verkeerd." Dit is de misconceptie van G1.1 (kleine getallen in de tabel).
 Wat er niet bij komt: formele O-notatie. Vwo kent die uit B1.10 en past hem toe in opdracht 5.
 -->
@@ -271,14 +277,21 @@ layout: default
 
 # Opdrachten voor alleen werken
 
-- Havo: opdracht 2, dan 3a en 3b, dan 4
-- Vwo: opdracht 2, dan 4, dan 5a en 5b
-- Snel klaar? Opdracht 3c of 6
+- Havo: 2, 3a, 3b, 4
+- Vwo: 2, 4, 5a, 5b
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? 3c of 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:46, 12 minuten). Alleen starten als controle 3 en 4 goed gingen. Alles op papier met rekenmachine. Ik loop eerst langs de leerlingen die bij controle 3 of 4 twijfelden.
+ZELFSTANDIG WERKEN (0:34 tot 0:46, 12 minuten). Begin pas als controle 3 en 4 goed gingen. Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (3c of 6). Alles op papier met rekenmachine. Ik loop eerst langs de leerlingen die bij controle 3 of 4 twijfelden; wie onder de balk zat, werkt eerst met mij aan opdracht 2a. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Huiswerk havo: opdracht 3c, 4c en 6 (Python, 15 minuten). Huiswerk vwo: opdracht 4c, 5c en 6.
 -->
 

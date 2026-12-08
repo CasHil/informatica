@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Een handelsreiziger moet langs alle steden en weer terug naar de stad waar hij begon, en wil zo weinig mogelijk kilometers rijden. Dat is een **rondreis**. Een computer bekijkt **10⁹ rondreizen per seconde**. Een dag is 86 400 seconden, dus 8,64 · 10¹³ rondreizen. Het aantal rondreizen bij n steden is **(n − 1)! / 2**, waarbij n! = n · (n − 1) · … · 2 · 1.
 
 ## Opdracht 0: de kortste rondreis (tweetallen)
@@ -95,17 +97,17 @@ Er bestaat een methode die ongeveer n² · 2ⁿ stappen kost, in plaats van (n �
 
 Open `rondreis.py`. Het programma probeert alle volgordes van n steden met stad 0 als start, en meet hoe lang dat duurt.
 
-**a.** Voorspel: hoeveel volgordes probeert het bij n = 10? Hoeveel keer zoveel tijd verwacht je dan ten opzichte van n = 9?
+**a.** (traceren) Voorspel: hoeveel volgordes probeert het bij n = 10? Hoeveel keer zoveel tijd verwacht je dan ten opzichte van n = 9?
 
-**b.** Draai het programma en vul de tabel in.
+**b.** (traceren) Draai het programma en vul de tabel in.
 
 | n | 8 | 9 | 10 |
 | --- | --- | --- | --- |
 | geprobeerd | | | |
 | seconden | | | |
 
-**c.** Deel de tijd van n = 10 door de tijd van n = 9. Klopt dat ongeveer met je voorspelling?
+**c.** (uitleggen) Deel de tijd van n = 10 door de tijd van n = 9. Klopt dat ongeveer met je voorspelling?
 
-**d.** Het programma probeert (n − 1)! volgordes, maar er zijn (n − 1)! / 2 rondreizen. Wat probeert het programma dubbel?
+**d.** (uitleggen) Het programma probeert (n − 1)! volgordes, maar er zijn (n − 1)! / 2 rondreizen. Wat probeert het programma dubbel?
 
-**e.** Schat hoe lang n = 13 zou duren, met de tijd van n = 10 en het aantal keer dat je erbij krijgt per stad. Probeer het niet echt.
+**e.** (uitleggen) Schat hoe lang n = 13 zou duren, met de tijd van n = 10 en het aantal keer dat je erbij krijgt per stad. Probeer het niet echt.

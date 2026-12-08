@@ -34,6 +34,7 @@ Goed: B. De zender weet niet welk stuk kwijt is, dus hij stuurt alleen wat onbev
 Wie A kiest, denkt dat verlies het hele bericht ongeldig maakt.
 Wie C kiest, vindt een gat niet erg: een foto met een gat is kapot, het stuk is wel nodig.
 Wie D kiest, ziet de time-out niet als het moment om iets te doen.
+Tweede ophaalvraag, mondeling, uit B2.2: "Er staan drie pakketjes in een wachtrij: A, B en C, in die volgorde. Welk pakketje gaat er als eerste uit?" Wacht minstens drie seconden en kies de leerling met een naamstokje. Goed: A, de wachtrij werkt eerste erin, eerste eruit. Wie C zegt, denkt aan een stapel. Ik gebruik dit straks bij de rij in de router.
 Koppel door: "Zo'n herstel kost een stuk extra. Aan het eind van de vorige les vroegen we: wat als er heel veel kwijtraken, omdat het druk is? Dat gaan jullie zelf uitzoeken."
 Minder dan 80% goed: één minuut terug naar L1.3 slide 8, het herstel van één kwijt stuk.
 -->
@@ -66,7 +67,7 @@ clicks: 8
 <!--
 ONTDEKKEN (0:06 tot 0:10). Eén klik is één tik. Ik zeg bij elke klik niets voor de klas het zelf ziet; ik vraag steeds eerst: "Wat is de rij na deze tik?"
 Klik 1 tot 3: de rij groeit, er gaat nog niets verloren. Voor klik 4 vraag ik: "Past het nog?" (rij 3 plus 3 is 6: precies vol). Voor klik 5: "Nu komen er 3 bij en er is plek voor 2." Gele blokje: dat pakketje valt weg.
-Na klik 8: "Wat merk je als je zelf op dit netwerk zit?" (trager, soms kwijt). Vraag een leerling om in eigen woorden te zeggen wat er gebeurde. Vergelijk met de voorspellingen van de tweetallen.
+Na klik 8: "Wat merk je als je zelf op dit netwerk zit?" (trager, soms kwijt). De klas let op wanneer de rij vol is en wat er dan gebeurt. Een leerling verklaart in eigen woorden wat er gebeurde. Vergelijk met de voorspellingen van de tweetallen.
 Wie vraagt "wat als er maar twee afzenders zijn?": de rij blijft leeg, er gebeurt niets. Dat komt terug in opdracht 2.
 Nog geen namen. Zeg niet "buffer" of "congestie".
 -->
@@ -93,14 +94,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een wachtrij tik voor tik uitrekenen
-- Uitleggen waarom opnieuw sturen soms niet helpt
-- Voorspellen hoe afzenders afremmen
+- Uitrekenen: de rij tik voor tik
+- Uitleggen: waarom opnieuw sturen niet helpt
+- Voorspellen: wat afzenders de volgende ronde sturen
 
 </Stagger>
 
 <!--
 DOELEN (0:10 tot 0:11). Waarom dit ertoe doet: elke keer dat een video hapert of een spel lagged, zit er ergens een rij vol. Wie dat snapt, ziet ook waarom meer afzenders niet zomaar "gewoon meer snelheid" betekent.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Doel 1 controleren we met controle 1, 2 en 5, doel 2 met controle 3, doel 3 met controle 4. Alle drie komen terug in het exit-ticket.
 -->
 
@@ -169,7 +171,7 @@ clicks: 8
 <Wachtrij :aankomsten="[3, 3, 3, 3, 3, 3, 3, 3]" :snelheid="2" :buffer="6" :opnieuw="true" />
 
 <!--
-UITLEG stap 3 (0:21 tot 0:25). Eén nieuw idee: opnieuw sturen telt mee als extra aanbod. Eerst voorspellen, dan klikken. Vraag voor klik 1: "Elke afzender stuurt elke tik een nieuw pakketje én wat vorige tik wegviel. Wat gebeurt er met het verlies?"
+UITLEG stap 3 (0:21 tot 0:25). Eén nieuw idee: opnieuw sturen telt mee als extra aanbod. Eerst voorspellen, dan klikken. De klas let op het aanbod en op het verlies. Na klik 8 verklaart een leerling waarom de rij vol blijft. Vraag voor klik 1: "Elke afzender stuurt elke tik een nieuw pakketje én wat vorige tik wegviel. Wat gebeurt er met het verlies?"
 Klik 1 tot 4: hetzelfde als eerder, er valt niets weg. Klik 5: één pakketje valt weg. Klik 6: nu komt dat pakketje opnieuw, dus 4 binnen, en er is plek voor 2.
 Klik 7 en 8: het aanbod groeit (5, dan 6) en het verlies groeit mee (3, dan 4). De router stuurt steeds 2: het netwerk is vol en blijft vol.
 Hardop: "Opnieuw sturen repareert het ene pakketje, maar maakt de rij voor de rest nóg drukker. Het probleem is niet dat er iets kwijt is. Het probleem is dat er te veel wordt gestuurd."
@@ -219,7 +221,7 @@ clicks: 13
 <Zaagtand />
 
 <!--
-UITLEG stap 4 (0:28 tot 0:31). Eén klik per ronde. Voor elke klik vraag ik: "Past het binnen 12?"
+UITLEG stap 4 (0:28 tot 0:31). Eén klik per ronde. Voor elke klik vraag ik: "Past het binnen 12?" De klas let op het totaal en op het verschil tussen Sam en Noor. Een leerling verklaart waarom ze naar elkaar toe groeien.
 Klik 1 en 2: ronde 1 is 2 plus 8 is 10, ronde 2 is 3 plus 9 is 12: past (12 is niet meer dan 12). Klik 3: 4 plus 10 is 14, meer dan 12, het gele kader "weg" verschijnt. Daarna sturen beiden de helft: 2 en 5.
 Klik 4 tot 6: weer één erbij per ronde. Klik 7: ronde 7 is 5 plus 8 is 13, opnieuw weg, daarna 2 en 4.
 Wijs op twee dingen. Eén: het totaal gaat omhoog en valt omlaag, een zaagtand. Twee: Sam en Noor komen steeds dichter bij elkaar (verschil eerst 6, dan 3, dan 2, dan 1). Dat komt omdat halveren een groot getal meer laat zakken dan een klein getal. Dit is genoeg voor havo; vwo werkt het uit in opdracht 5.
@@ -269,15 +271,23 @@ Minder dan 80% goed: opdracht 1b klassikaal.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2, 3 en 4
-- Vwo: opdracht 2, 4 en 5
-- Vond je opdracht 1 lastig? Doe eerst 1b
+- Havo: 2, 3, 4
+- Vwo: 2, 4, 5
+- Alleen. Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Lastig? Begin met 1b. Klaar? Opdracht 5 of 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:47). Alleen starten als controle 4 en 5 goed gingen. Anders: opdracht 1b klassikaal en de tijd inkorten tot 8 minuten.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+ZELFSTANDIG WERKEN (0:37 tot 0:47). Begin pas als controle 4 en 5 goed gingen. Gingen ze niet goed, doe dan opdracht 1b klassikaal en kort de tijd in tot 8 minuten.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5 of 6).
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie onder de balk bleef, werkt eerst met mij aan opdracht 1b. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?", en geef geen cijfer.
 Vwo: opdracht 2a tot en met c, 4 en 5a, b; opdracht 2d en 5c zijn huiswerk. Opdracht 6 (Python) is huiswerk, daar is een computer voor nodig.
 -->
 
@@ -292,7 +302,7 @@ Vwo: opdracht 2a tot en met c, 4 en 5a, b; opdracht 2d en 5c zijn huiswerk. Opdr
 <!--
 EXIT-TICKET (0:47 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1. De rij is 2 (4 binnen, 2 verstuurd) en de wachttijd is 1 tik (doel 1). 2. Het opnieuw sturen telt mee als extra aanbod: er komt meer binnen dan eruit gaat, dus de rij blijft vol (doel 2). 3. Bij succes 9, bij verlies 4 (doel 3).
-Ik sorteer de briefjes na de les op vraag 2. Dat bepaalt of ik L2.1 begin met één minuut herhaling over pakketjes die onderweg wachten.
+Na de les noteer ik per vraag het percentage goed. Heeft minder dan 80% vraag 2 goed, dan begin ik L2.1 met één minuut over de volle rij en het opnieuw sturen.
 -->
 
 ---

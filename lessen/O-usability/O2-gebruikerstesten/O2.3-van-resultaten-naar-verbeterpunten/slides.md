@@ -32,7 +32,8 @@ Welke drie vragen? Schrijf de letter op je wisbordje.
 VOORKENNIS (0:00 tot 0:03). Ophalen uit F1.3 en P.10.
 Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is A. Wie B kiest, haalt ernst en smaak door elkaar (F1.1: lelijk is geen probleem). Wie C of D kiest, weet niet meer wat de ernst meet: de ernst gaat over het probleem, niet over de test.
-Vervolgvraag, mondeling: "Wat is een ramp, ernst 4?" (je verliest gegevens of kunt niet terug).
+Vervolgvraag, mondeling, ook uit F1.3 (een eerdere unit): "Wat is een ramp, ernst 4?" (je verliest gegevens of kunt niet terug). Naamstokje, minstens drie seconden wachten, een tweede leerling herhaalt het in eigen woorden.
+Had minder dan 80% bij het exit-ticket van O2.2 vraag 1 "dan is het eerlijker" zonder twee waarnemers, laat dan één minuut de twee waarnemers van slide 3 van O2.2 zien en vraag welke regel dat had voorkomen.
 Brug: "Vorige les maakten jullie telbladen: een getal per tester. Maar welke problemen zitten erachter? Vandaag: wat doe je met een stapel notities?"
 -->
 
@@ -85,9 +86,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Notities ordenen tot problemen in een matrix
-- Problemen rangschikken met een score
-- Een verbeterpunt in drie delen schrijven
+- Ordenen: notities in een matrix zetten
+- Rangschikken: score berekenen, ramp meenemen
+- Schrijven: verbeterpunt in drie delen
 
 </Stagger>
 
@@ -107,7 +108,7 @@ clicks: 2
 
 <!--
 UITLEG STAP 1 (0:12 tot 0:15). Eén nieuw idee: je ordent notities tot problemen, en zet ze in een matrix. Dit is ook het voordoen, hardop denken.
-Eerst voorspellen: "Hoeveel verschillende problemen zitten in deze twaalf?" Wisbordje, getal. Dan klikken.
+Eerst voorspellen: "Hoeveel verschillende problemen zitten in deze twaalf?" Wisbordje, getal. Dan klikken. De klas let op de stippen per rij; een leerling verklaart waarom notitie 1 tot 4 één rij zijn. Verbinding: de notities zijn de opmerkingen van het telblad uit O2.2.
 Klik 1: "Ik leg notities bij elkaar die dezelfde oorzaak hebben. Notitie 1 tot en met 4: allemaal zoeken ze naar de knop. Dat is één probleem, de knop zit onder in beeld. Zo maak ik zes rijen. Elke stip is een tester die dit probleem tegenkwam. Notitie 5 en 6 zijn hetzelfde probleem als elkaar: je krijgt geen teken dat het gelukt is."
 Klik 2: "Nu tel ik per rij hoeveel van de vijf testers het kregen. Reserveerknop: vier van vijf. De klok: drie van vijf. Een kleur die Noor lelijk vindt: één van vijf. Ik schrijf 'vier van vijf' en geen percentage: bij vijf testers zegt 80 procent te veel."
 Wat niet: ernst en volgorde komen op slide 9.
@@ -141,7 +142,7 @@ clicks: 2
 <!--
 UITLEG STAP 2 (0:16 tot 0:19). Eén nieuw idee: een score maakt van twee getallen één volgorde. Ook dit is voordoen, hardop denken.
 Klik 1, de ernst: "Bij elk probleem zet ik de ernst uit F1.3, met de drie vragen. Reserveerknop: Daan gaf op, dus groot, drie. Afzeggen zonder vraag: je reservering is weg en je krijgt hem niet terug, vier. Kleur: smaak, één."
-Voor klik 2 voorspellen: "Welk probleem staat straks bovenaan? Schrijf de letter." Dan klikken.
+Voor klik 2 voorspellen: "Welk probleem staat straks bovenaan? Schrijf de letter." De klas let op de score per rij. Dan klikken, en een leerling verklaart waarom die rij bovenaan staat.
 Klik 2: "Score is ernst keer testers. Reserveerknop: drie keer vier is twaalf. De klok: drie keer drie is negen. Het tabblad: ernst één, maar vijf testers: vijf. Afzeggen: vier keer één is vier. Ik zet de rijen op volgorde. Bij gelijke score gaat de ernst voor, zoals in P.10: afzeggen staat boven reserveren."
 Zeg erbij: de score is een hulpmiddel om een gesprek te voeren, geen wet. Waarom? Zie slide 11.
 Wat niet: geen andere formules (kosten, moeite).
@@ -172,7 +173,7 @@ clicks: 1
 
 <!--
 UITLEG STAP 3 (0:20 tot 0:22). Eén nieuw idee: de score is een hulpmiddel en daarom controleer je na het sorteren de ramp.
-Voor de klik: "We hebben tijd voor drie verbeteringen. Welke drie?" Verwacht: A, B en F. Dan klikken.
+Voor de klik: "We hebben tijd voor drie verbeteringen. Welke drie?" Verwacht: A, B en F. De klas let op de rij met ernst 4. Dan klikken, en een leerling verklaart waarom E meegaat.
 Klik 1, hardop: "Bovenaan staan A, B en F: mijn drie. F heeft ernst één, maar vijf van vijf, en het kost bijna niets om het tabblad groter te maken. Nu de controle: zit er een ramp in de rest? Afzeggen zonder vraag heeft ernst vier: één tester, maar die verliest zijn reservering voorgoed. Wie weet hoeveel gebruikers het straks overkomt? Een ramp laat ik niet liggen, ook als er maar één tester was. Dus E gaat erbij en ik doe er vier. C valt af."
 Zeg: de regel is "kies de bovenste drie, en elk probleem met ernst 4 erbij". Eén tester is geen toeval-bewijs: vijf testers is klein.
 -->
@@ -248,17 +249,17 @@ Jij doet: notitie 4 tot en met 10 alleen, vier minuten. Daarna CONTROLE 5, write
 
 # Aan het werk, op jouw route
 
-Alleen starten na controle 5.
-
-| Route | Opdrachten | Tijd |
-| --- | --- | --- |
-| Havo | 3, 4 | 12 min |
-| Vwo | 3, 4, 5 | 12 min |
+- Opdracht 3 en 4; vwo ook 5a
+- Alleen. Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Begin aan opdracht 6
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:33 tot 0:45). Alleen als controle 5 goed ging (ongeveer 80%). Anders eerst rij P en R samen, dan de tijd inkorten tot 9 minuten.
+ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 5 goed ging (ongeveer 80%). Anders eerst rij P en R samen, dan de tijd inkorten tot 9 minuten.
+Ik zeg de zes punten: wat (havo opdracht 3 en 4, vwo ook 5a), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; 5b, 5 en 6 zijn huiswerk) en klaar (begin aan opdracht 6).
+Wie bij controle 1 tot en met 5 fout had, werkt eerst met mij aan opdracht 3. Ik vraag "Hoe controleer je dat je de ramp niet mist?" en "Hoe controleer je dat de controle te meten is?".
 Havo: opdracht 3 (score en volgorde, ernst gegeven, 5 minuten), opdracht 4 (een verbeterpunt voor het eerste probleem, 5 minuten), 2 minuten overgang.
 Vwo: opdracht 3 met eigen ernst en reden, 5 minuten; opdracht 4, 4 minuten; opdracht 5a, 3 minuten (5b is huiswerk).
 Huiswerk: havo opdracht 5 en 6 (ongeveer 18 minuten), vwo opdracht 5b en 6 (ongeveer 15 minuten).
@@ -279,7 +280,7 @@ Z: Sam en Yara liepen er tegenaan, Noor, Daan en Mo niet. Ernst 2.
 <!--
 AFSLUITING (0:45 tot 0:49). Briefje met naam. Z is het probleem "de zoekbalk vindt 'Oplader' niet als je een hoofdletter typt"; Sam en Yara typten het opnieuw. Ik lees dat voor.
 Vraag 1 toetst doel 1 (twee stippen, 2 van 5), vraag 2 en 3 doel 2 (score 4, ja meenemen), vraag 4 doel 3 (drie delen). Onderaan het briefje: "Wat snap je nog niet?"
-Na de les sorteer ik de briefjes op vraag 4. Schrijft meer dan een kwart alleen een wens, dan begin ik O3.1 met één verbeterpunt in drie delen.
+Na de les noteer ik per vraag het percentage goed en fout. Schrijft meer dan een kwart alleen een wens, dan schrijf ik aan het begin van O3.1, vóór de ophaalvraag, één minuut samen met de klas het verbeterpunt voor Z op het bord.
 -->
 
 ---

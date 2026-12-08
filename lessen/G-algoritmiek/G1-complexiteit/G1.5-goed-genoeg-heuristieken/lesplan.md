@@ -22,13 +22,13 @@ Wat deze les niet doet: slimme exacte methoden (vertakken en afkappen, dynamisch
 
 Aan het eind van deze les kan de leerling:
 
-1. een gulzige regel stap voor stap uitvoeren (de dichtstbijzijnde nog niet bezochte stad, of het voorwerp met de meeste punten per kilo) en zo een oplossing bouwen;
-2. uitrekenen hoeveel procent langer een route is dan de beste (of hoeveel procent van het beste een rugzak haalt);
-3. een route verbeteren door een kruising weg te halen en zeggen wanneer je stopt.
+1. een gulzige regel stap voor stap **uitvoeren** (de dichtstbijzijnde nog niet bezochte stad, of het voorwerp met de meeste punten per kilo) en zo een oplossing bouwen (toepassen). Je laat het zien door bij elke stap de gekozen stad of het gekozen voorwerp op te schrijven;
+2. **uitrekenen** hoeveel procent langer een route is dan de beste (of hoeveel procent van het beste een rugzak haalt) (toepassen). Je laat het zien door het percentage met de som op te schrijven;
+3. **uitleggen** wat het weghalen van een kruising met de route doet en wanneer je stopt met verbeteren (begrijpen). Je laat het zien door dat in twee zinnen op te schrijven.
 
 Waarom dit ertoe doet: bezorgdiensten, roosters en planningen lossen bijna altijd een probleem op waarbij alles proberen onhaalbaar is. Ze gebruiken regels die snel een goede oplossing geven. Wie dat begrijpt, weet ook dat "goed" en "beste" niet hetzelfde zijn, en kan meten hoe goed een oplossing is.
 
-De doelen komen op slide 5, na het zoeken van een ronde: de leerlingen hebben dan zelf al een regel gebruikt.
+De doelen komen op slide 5, na het zoeken van een ronde: de leerlingen hebben dan zelf al een regel gebruikt. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -52,6 +52,8 @@ De doelen komen op slide 5, na het zoeken van een ronde: de leerlingen hebben da
 
 Tijdsom: 3 (voorkennis) + 4 (zoeken) + 3 (klassenrondes) + 1 (doelen) + 5 (gulzig) + 1 (controle 1) + 3 (programma) + 1 (controle 2) + 3 (kwaliteit) + 1 (controle 3) + 5 (kruisingen) + 1 (controle 4) + 4 (rugzak met controle 5) + 10 (zelfstandig) + 5 (exit-ticket 4 en vooruitblik 1) = 50 minuten.
 
+Het langste stuk uitleg achter elkaar is het voordoen van de gulzige regel op slide 6 (5 minuten), waarin de klas voor elke klik de volgende stad voorspelt. Het voordoen van de kruisingen op slide 12 duurt ook 5 minuten.
+
 Loopt de les uit: slide 8 (de regel als programma) sla ik over en ik zeg alleen "één keer langs alle steden per stap": controle 2 gaat dan over de som 19 × 20 die ik op het bord zet. Daarna kort ik het zelfstandig werken in tot 7 minuten (opdracht 3 en 5a, de rest huiswerk). Controle 1, 3, 4 en 5 en het exit-ticket sla ik nooit over: daar zitten alle drie de doelen.
 
 ## Voorkennis activeren
@@ -63,6 +65,7 @@ Loopt de les uit: slide 8 (de regel als programma) sla ik over en ik zeg alleen 
 - Wie B kiest, schat een factor 100.
 - Wie D heeft het getal voor 60 voorwerpen onthouden.
 - Vervolgvraag: "Kunnen we dit dan nooit oplossen?" Laat de vraag hangen: het wordt de vraag van de les.
+- Tweede vraag, mondeling, uit B1.2 (een eerdere unit): "Je zoekt met lineair zoeken in een lijst van 1000 getallen. Hoeveel vergelijkingen in het ergste geval?" 1000: één keer langs alles. Dat heb ik straks nodig bij slide 8, waar de gulzige regel per stap één keer langs alle steden loopt. Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
 
 ## Uitleg in kleine stappen
 
@@ -79,6 +82,10 @@ Loopt de les uit: slide 8 (de regel als programma) sla ik over en ik zeg alleen 
 1. Slide 3, 4 minuten: de kaart met negen steden, begin en eind in A. Ze schrijven de route als letters en tellen de afstanden uit de tabel op (werkblad opdracht 1). Ik zeg niets over een aanpak. Ik loop rond en kijk welke regel ze volgen ("dichtstbij", "geen kruisingen", "eerst links, dan rechts").
 2. Slide 4, 3 minuten: ik toets twee of drie routes van leerlingen in met de kaart (laagste, hoogste, een tussenin) en schrijf de regels die ze volgden op het bord. Dan "Toon de beste": 21,8. Vraag: "Mensen zijn hier goed in. Een computer kan niet kijken. Welke regel moet je hem geven?" Dat is de ontdekking: je beschrijft de regel uit je hoofd, in stappen.
 3. Zeg tot slide 6 niets over "gulzig" of "heuristiek".
+
+**Verbinding:** op slide 8 laat ik bij elke regel code de zin aanwijzen die ik op slide 6 hardop zei (van weergave naar weergave: de route op de kaart en het programma). Op slide 14 en 15 koppel ik de gulzige regel terug aan de rugzak van G1.4.
+
+Bij de demo's (slide 4, 6, 10, 12 en 15) voorspelt de klas eerst en ik zeg waar ze op moet letten: op slide 4 op welke regel de routes volgen, op slide 6 op de steden die al bezocht zijn, op slide 10 op waar 28,3 tussen de 20 160 rondes valt, op slide 12 op welke kanten kruisen, op slide 15 op wat de kolom per kilo verandert. Een leerling verklaart telkens het verschil tussen voorspelling en beeld.
 
 Vragen die helpen: "Waar begon je?", "Waarom ging je daarheen?", "Wat deed je als je vastzat?"
 
@@ -99,6 +106,8 @@ Vragen die helpen: "Waar begon je?", "Waarom ging je daarheen?", "Wat deed je al
 | 8 | "G naar E is 1,0." |
 | 9 | "Alles bezocht. Terug naar A: 5,7. Totaal 28,3." |
 
+De code op slide 8 loop ik regel voor regel na en ik zeg de waarden van `kortste` en `beste` hardop (bijvoorbeeld "kortste is 1000, beste is leeg; stad B op 4,1: dichterbij, dus kortste wordt 4,1"). Haakt een leerling af, dan ga ik terug naar slide 6 en laat ik de keuze voor één stap met de vinger op de kaart zien.
+
 Daarna de namen: "Een regel die steeds het beste van nu kiest en nooit terugkijkt, heet gulzig. Een regel die snel een goede oplossing geeft zonder te beloven dat het de beste is, heet een heuristiek." En: "De beste ronde was 21,8. Dit is 28,3. We zijn er niet, maar dicht genoeg?" Dat is de vraag van stap 3.
 
 **Slide 12, 5 minuten (kruisingen).** Twee klikken per ronde.
@@ -117,7 +126,7 @@ Eerlijk erbij: "Dit was toevallig de beste route. Zonder kruisingen kan een rout
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vijf controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -141,19 +150,30 @@ Wat de foute antwoorden betekenen:
 
 **Slide 17, 10 minuten.** Alleen starten als moment 1, 3 en 5 goed gingen. Gingen ze slecht, dan doe ik opdracht 3a klassikaal en de leerlingen doen alleen opdracht 3.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 3 | Gulzige route vanaf een andere stad, lengte en procenten | in de les (3a tot en met 3c), 3d huiswerk | overslaan | 4 |
-| 4 | Kwaliteit in procenten, vier uitkomsten | 4a in de les, 4b huiswerk | 4a en 4b in de les | 3 (vwo 2) |
-| 5 | Kruisingen weghalen op de route van 3d | 5a en 5b in de les | 5a, 5b en 5c in de les | 3 (vwo 3) |
-| 6 | Wanneer gaat gulzig mis, hoe lang duurt het | niet | 6a en 6b in de les, 6c huiswerk | 5 |
-| 7 | Python: `rondes.py`, alle beginsteden | huiswerk | huiswerk | 15 |
+De instructie telt mee in de tien minuten en staat ook op de slide:
+
+- Wat: havo opdracht 3, 4 en 5; vwo opdracht 4, 5 en 6. Twijfel je, begin dan met opdracht 3.
+- Hoe: alleen, op papier, rekenmachine mag. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: tien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: het volgende onderdeel van je route, daarna opdracht 7b.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 3 | vastzetting | Gulzige route vanaf een andere stad, lengte en procenten | in de les (3a tot en met 3c), 3d huiswerk | overslaan | 4 |
+| 4 | vastzetting | Kwaliteit in procenten, vier uitkomsten | 4a in de les, 4b huiswerk | 4a en 4b in de les | 3 (vwo 2) |
+| 5 | vastzetting | Kruisingen weghalen op de route van 3d | 5a en 5b in de les | 5a, 5b en 5c in de les | 3 (vwo 3) |
+| 6 | verdieping | Wanneer gaat gulzig mis, hoe lang duurt het | niet | 6a en 6b in de les, 6c huiswerk | 5 |
+| 7 | synthese | Python: `rondes.py`, alle beginsteden | huiswerk | huiswerk | 15 |
 
 Wat in tien minuten past, opstarten meegeteld: werkblad pakken en kaart erbij 1 minuut. Havo: opdracht 3a tot en met 3c (3 minuten), opdracht 4a (3 minuten), opdracht 5a en 5b (3 minuten). Vwo: opdracht 4a en 4b (2 minuten), opdracht 5 (3 minuten), opdracht 6a en 6b (4 minuten). Alles op papier; een rekenmachine mag.
 
 Huiswerk havo: opdracht 3d, 4b, 5c en opdracht 7 (15 minuten, computer opstarten meegeteld): ongeveer 25 minuten. Huiswerk vwo: opdracht 6c (3 minuten) en opdracht 7 (15 minuten): ongeveer 20 minuten. Het bestand [`rondes.py`](rondes.py) staat klaar; het draait in een paar seconden in elke Python 3-omgeving, bijvoorbeeld Thonny, en gebruikt alleen wat in D1 is geleerd. Alle routes proberen (8 × 7 × ... × 1 = 40 320) kost ongeveer een seconde.
 
-Ik loop eerst langs de leerlingen die bij moment 1, 3 of 5 twijfelden.
+Wie bij moment 1, 3 of 5 fout had, werkt de eerste minuten met mij aan de makkelijkste opdracht (3a) en gaat daarna zelfstandig verder. Ik loop eerst langs de leerlingen die twijfelden. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 3 en 4 vraag ik "Hoe controleer je dat?", bij 5 en 6 "Wat is je volgende stap?".
+
+De opdrachten op het werkblad lezen geen code; alleen opdracht 7 gaat over een programma (huiswerk, `rondes.py`). Daarom staan er geen labels traceren, uitleggen of schrijven bij de opdrachten.
 
 ## Afsluiting (exit-ticket)
 
@@ -163,7 +183,7 @@ Ik loop eerst langs de leerlingen die bij moment 1, 3 of 5 twijfelden.
 2. Gulzig 24, het beste is 30. Hoeveel procent van het beste? (doel 2: 80%)
 3. Je haalt een kruising weg. Wat gebeurt er met de lengte? Wanneer stop je? (doel 3: korter; stoppen als geen ruil de route nog korter maakt)
 
-Na de les sorteer ik op vraag 2: wie 6, 20% of 25% schrijft, rekent met het verschil in plaats van met het beste; die leerlingen krijgen opdracht 4a opnieuw.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed (D) … %, fout … %. Vraag 2: 80% … %, 6, 20% of 25% … %, anders … %. Vraag 3: korter en stoppen als geen ruil korter maakt … %, anders … %. Is minder dan 80% goed bij vraag 2, dan begin ik de volgende les met één extra percentageopgave. Wie 6, 20% of 25% schrijft, rekent met het verschil in plaats van met het beste; die leerlingen krijgen opdracht 4a opnieuw.
 
 **Slide 19, 1 minuut.** Vooruitblik: sommige problemen zijn te zwaar om te proberen, en dan neem je genoegen met goed genoeg. Maar is alles wat je kunt opschrijven ook uit te rekenen? Dat is een andere vraag. Geen belofte over een antwoord.
 
@@ -176,20 +196,26 @@ Na de les sorteer ik op vraag 2: wie 6, 20% of 25% schrijft, rekent met het vers
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| De gulzige regel geeft de beste oplossing | Zegt "dit is dus de beste ronde" | Slide 10: 28,3 tegenover 21,8; opdracht 3d: 30,5 vanaf een andere stad |
-| Een stad die je al had mag nog (je kijkt alleen naar afstand) | Antwoord A bij moment 1 | Bezochte steden grijs maken (slide 6) |
-| Een heuristiek is een slordig algoritme | Zegt "dat is gokken" | Het is een duidelijke regel met stappen; alleen de garantie ontbreekt |
-| Geen kruisingen betekent de beste route | Antwoord B bij moment 4 | Opdracht 5c: 29% langer dan de beste |
-| Procent langer en procent van het beste door elkaar | Antwoord C bij moment 3, A of B bij moment 5 | Eerst vragen: moet het groter of kleiner zijn om beter te zijn? |
-| Een slimme regel is een snelle computer | Zegt "gewoon een snellere computer" | Slide 2 en 9: tien erbij is 1000 keer zoveel; de regel is n × n |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Steeds het beste van nu | gulzige regel | Een regel die steeds de beste keuze van dit moment neemt en nooit terugkijkt | Steeds naar de dichtstbijzijnde stad die je nog niet had | Alle rondes proberen |
+| Snelle regel zonder garantie | heuristiek | Een regel die snel een goede oplossing geeft, zonder te beloven dat het de beste is | De gulzige regel bij de rugzak | Alle rugzakken proberen |
+| Een kruising weghalen | ruil | Twee kruisende kanten vervangen door twee nieuwe, door het stuk ertussen om te keren | C–B en D–G ruilen (slide 12) | Een stad overslaan |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| De gulzige regel geeft de beste oplossing | Zegt "dit is dus de beste ronde" (bij slide 6) | Slide 6: ik zeg erbij dat de beste ronde 21,8 was | Slide 10: 28,3 tegenover 21,8; opdracht 3d: 30,5 vanaf een andere stad | Hypothese |
+| Een stad die je al had mag nog (je kijkt alleen naar afstand) | Antwoord A bij moment 1 | Bij elke klik op slide 6 dezelfde twee zinnen: "Welke steden heb ik nog niet?" | Bezochte steden grijs maken (slide 6) | Hypothese |
+| Een heuristiek is een slordig algoritme | Zegt "dat is gokken" (bij slide 6) | Slide 8: de regel als programma laat zien dat hij uit duidelijke stappen bestaat | Het is een duidelijke regel met stappen; alleen de garantie ontbreekt | Hypothese |
+| Geen kruisingen betekent de beste route | Antwoord B bij moment 4 | Slide 12: ik zeg eerlijk dat de beste route toeval was | Opdracht 5c: 29% langer dan de beste | Hypothese |
+| Procent langer en procent van het beste door elkaar | Antwoord C bij moment 3, A of B bij moment 5 | Slide 10: de som op het bord, "verschil gedeeld door de beste" | Eerst vragen: moet het groter of kleiner zijn om beter te zijn? | Hypothese |
+| Een slimme regel is een snelle computer | Zegt "gewoon een snellere computer" (bij slide 9) | Slide 2 en 9: tien erbij is 1000 keer zoveel; de regel is n × n | Slide 2 en 9 nog eens laten zien | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- G1.5` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md) met [kaart](kaart.svg) en de afstandstabel (print het werkblad met de kaart), [antwoorden](antwoorden.md) en [`rondes.py`](rondes.py) voor opdracht 7.
-- Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachines, eventueel een liniaal.
+- [Werkblad](werkblad.md) met [kaart](kaart.svg) en de afstandstabel (print het werkblad met de kaart; ze dienen doel 1 en 3), [antwoorden](antwoorden.md) en [`rondes.py`](rondes.py) voor opdracht 7 (doel 1).
+- Wisbordjes en stiften (controle van begrip bij alle drie de doelen), briefjes voor het exit-ticket, rekenmachines (doel 2), eventueel een liniaal.
 - Alle getallen zijn met Python nagerekend: de kaart (negen steden, coördinaten op een rooster van 1 tot 10), de beste ronde (21,8) uit alle 20 160 rondes, de gulzige route vanaf A (28,3, korter dan 20 085 van de 20 160 rondes, 74 rondes zijn korter), het gemiddelde van alle rondes (41,9), de kruisingenreeks van slide 12 (28,3, 24,3, 22,7, 21,8) en de route van opdracht 5 (30,5, 28,2, 28,1).
 - 10⁹ stappen per seconde is de rekenafspraak van G1.1; 19!/2 is ongeveer 6,1 × 10¹⁶ routes (20 steden), 24!/2 is ongeveer 3,1 × 10²³ (25 steden).
 - Op slide 12 loopt de kant C–D (klik 2 en 3) vlak langs stad A: wijs de uiteinden aan als de klas twijfelt.

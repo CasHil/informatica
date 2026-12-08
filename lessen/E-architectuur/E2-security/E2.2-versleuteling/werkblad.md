@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Alfabetstrook, met de plek van elke letter (A is plek 0):
 
 | A | B | C | D | E | F | G | H | I | J | K | L | M | N | O | P | Q | R | S | T | U | V | W | X | Y | Z |
@@ -95,13 +97,13 @@ def versleutel(tekst, sleutel):
 
 `ALFABET.find(letter)` geeft de plek van de letter in het alfabet, of -1 als hij er niet in staat (bijvoorbeeld een spatie). `% 26` zorgt dat je na Z weer bij A begint.
 
-**a.** Voorspel wat `print(versleutel("GEHEIM", 3))` geeft. Typ de code over en controleer.
+**a.** (traceren) Voorspel wat `print(versleutel("GEHEIM", 3))` geeft. Typ de code over en controleer.
 
-**b.** Ontsleutelen is versleutelen met 26 min de sleutel. Ontsleutel `JHKHLP` (sleutel 3) met je functie.
+**b.** (traceren) Ontsleutelen is versleutelen met 26 min de sleutel. Ontsleutel `JHKHLP` (sleutel 3) met je functie.
 
-**c.** Schrijf een `for`-lus die alle sleutels van 1 tot en met 25 probeert op `FN INCCNW MN YANBNWCJCRN NNW MJP NNAMNA` en elke uitkomst met de sleutel print. Bij welke sleutel staat er Nederlands?
+**c.** (schrijven) Schrijf een `for`-lus die alle sleutels van 1 tot en met 25 probeert op `FN INCCNW MN YANBNWCJCRN NNW MJP NNAMNA` en elke uitkomst met de sleutel print. Bij welke sleutel staat er Nederlands?
 
-**d.** Gebruik alleen een zelfverzonnen zin. Schrijf nooit een echt wachtwoord in je programma.
+**d.** (schrijven) Gebruik alleen een zelfverzonnen zin. Schrijf nooit een echt wachtwoord in je programma.
 
 ## Opdracht 6: hoeveel sleutels? (extra, havo en vwo)
 

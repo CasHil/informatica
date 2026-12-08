@@ -22,18 +22,24 @@ Hardware is niet nodig. Heb je micro:bits met een temperatuursensor op pin0, laa
 clicks: 1
 ---
 
-# Wat komt hier uit?
+# Wat print dit programma?
 
-`metingen = [4, 6, 8, 6]`
+```python
+metingen = [4, 6, 8, 6]
+totaal = 0
+for m in metingen:
+    totaal = totaal + m
+print(totaal / len(metingen))
+```
 
-Je telt ze op en deelt door het aantal metingen.
-
-<Keuze :opties="['6', '24', '4', '8']" :goed="0" />
+<Keuze :opties="['6.0', '24', '4', '8']" :goed="0" />
 
 <!--
-VOORKENNIS (0:00 tot 0:04). Ophalen uit D1.14 (totaal in een lus) en M1.2 (een sensor geeft een getal).
+VOORKENNIS (0:00 tot 0:04). Ophalen uit D1.14 (totaal in een lus) en M1.2 (een sensor geeft een getal). Dit is een traceervraag.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
-Wie B (24) kiest, is vergeten te delen. Wie C (4) kiest, deelt wel maar neemt het aantal als uitkomst. Wie D (8) kiest, pakt het grootste getal.
+Goed: A (6.0). Delen met / geeft een kommagetal. Wie B (24) kiest, stopt bij het totaal en vergeet te delen. Wie C (4) kiest, deelt wel maar neemt het aantal als uitkomst. Wie D (8) kiest, pakt het grootste getal.
+Wie dit niet kan nalopen, kan de spoortabel van slide 10 niet volgen: bij slide 10 doe ik de eerste twee rondes dan extra langzaam.
+Vraag mondeling, uit D1.8: "Hoe vaak draait for ronde in range(4)?" (vier keer). Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
 Zeg erbij: dit rekenen hebben we zo nodig, op metingen van een sensor.
 -->
 
@@ -61,6 +67,7 @@ clicks: 6
 
 <!--
 ONTDEKKEN (0:06 tot 0:11). Eén klik is twee nieuwe metingen. Dit is een echte sensorwaarde (ruw, 0 tot 1023) van een sensor die stil ligt.
+De klas let op hoe de stippen verschillen. Een leerling verklaart waarom de metingen verschillen terwijl de sensor stil ligt.
 Klik 1 tot en met 3: laat de metingen binnenkomen en vraag na klik 3: "Schrijf je beste schatting van de echte waarde op je wisbordje." Wat doe je met zes getallen die verschillen?
 Klik 4 en 5: nog vier metingen. Laat twee leerlingen hun schatting en hun methode zeggen. Verwacht: "het midden", "het gemiddelde", "waar de meeste stippen zijn".
 Klik 6: de streep staat op het gemiddelde, 204. Dat is wat jullie net bedacht hebben.
@@ -88,14 +95,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Ruis meten met de spreiding
-- Ruis verkleinen door te middelen
-- Een sensor ijken met twee punten
+- Berekenen: de spreiding van een rij
+- Uitleggen: minder ruis, meer tijd
+- Omrekenen: ruw naar graden met ijkpunten
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). De doelen komen na de ontdekking, zodat ze het gemiddelde zelf hebben bedacht.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: in M2 laat een regelaar een verwarming of een slagboom beslissen op wat de sensor zegt. Een sensor die 3 graden ruist of 5 graden te hoog meet, laat een systeem de verkeerde kant op sturen.
 -->
 
@@ -144,7 +152,7 @@ Eerst voorspellen, vóór de eerste klik: "Je neemt 12 keer het gemiddelde van 4
 Klik 1: 12 losse metingen, spreiding 10 (de gele streep is de echte waarde, 204).
 Klik 2: 12 gemiddelden van 4 metingen. De stippen liggen dichter bij elkaar, spreiding 4,5.
 Klik 3: gemiddelden van 16. Spreiding 2,4. Vwo: "vier keer zoveel metingen, ongeveer de helft van de ruis". Havo: alleen "meer metingen, minder ruis".
-Let op de tijd per rij: 10, 40 en 160 ms. Die kosten komen in controle 2 terug.
+De klas let op de spreiding per rij en op de tijd per rij: 10, 40 en 160 ms. Na klik 3 verklaart een leerling wat het middelen kost. Die kosten komen in controle 2 terug.
 De getallen zijn de eerste twaalf uitkomsten van materiaal/meten.py: wie opdracht 4 draait, ziet dezelfde 10,0, 4,5 en 2,4.
 Bewust niet erbij: een bewegend gemiddelde of de mediaan.
 -->
@@ -184,7 +192,7 @@ const stappen = [
 </style>
 
 <!--
-VOORDOEN (0:19 tot 0:23). Eén klik per denkstap. Dit is de spoortabel uit D1.7, nu met een sensor erin. Ik lees de gedachte voor, met mijn eigen woorden.
+VOORDOEN (0:19 tot 0:23). Eén klik per denkstap. Dit is de spoortabel uit D1.7, nu met een sensor erin. Ik lees de gedachte voor, met mijn eigen woorden, loop de code regel voor regel na en noem de waarden van totaal hardop. Haakt iemand af, dan ga ik een klik terug.
 Eerste vier metingen van de vorige slide: 204, 207, 202, 205. Zeg bij elke ronde dezelfde zin: "De sensor geeft een ander getal, dus ik meet opnieuw."
 Bij klik 10: "Het totaal gedeeld door het aantal metingen. Dat 4 staat op twee plaatsen: in de lus en bij het delen. Wat als ik 16 wil? Dan moet ik beide veranderen." Dat is wat de functie meet_gemiddeld(aantal) in het werkblad oplost.
 Op een echte micro:bit staat tussen de metingen een sleep(10): de sensor heeft even tijd nodig. Dat zie je in de volgende vraag.
@@ -325,16 +333,24 @@ Minder dan 80% goed op 252: opdracht 1d samen doen voordat je ze laat werken.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Opdracht 2a tot en met c: Noors sensor
-- Opdracht 3: ruis of afwijking?
-- Klaar? Opdracht 2d en 2e
-- Daarna opdracht 4 met de computer
+- Opdracht 2a tot en met c, dan 3
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Opdracht 2d, 2e, dan 4
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Alleen werken. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Alleen starten als controle 4 en 5 goed gingen.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Ik zeg de zes punten: wat (opdracht 2a tot en met c en 3), hoe (alleen; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 4 en 5 of 6 en 7 en wat niet af is doe je thuis) en klaar (opdracht 2d, 2e, daarna 4).
+Wie bij controle 4 of 5 onder de balk zat, werkt eerst met mij aan opdracht 1d.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Hoe weet je welk middel past?".
 Opdracht 2a tot en met c (5 minuten) en 3 (3 minuten) kunnen op papier. 2d en 2e zijn voor wie klaar is. Opdracht 4 en 5 (Python met meten.py en ijken.py) zijn huiswerk, of in de les voor wie al klaar is en een computer heeft.
 Computers pas opstarten voor wie klaar is met opdracht 2 en 3: opstarten kost minuten van de 8.
 -->
@@ -350,7 +366,7 @@ Computers pas opstarten voor wie klaar is met opdracht 2 en 3: opstarten kost mi
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 Spreiding 6 (207 min 201), want ruis: elke meting wijkt een beetje af (doel 1). 2 Ongeveer 80 ms (8 keer 10), je wint minder ruis (doel 2). 3 (204 min 140) is 64, keer 40 gedeeld door 128 is 20 graden (doel 3).
-Ik sorteer de briefjes na de les op vraag 3: dat laat zien wie ijken snapt. Bij veel fouten: M2.2 opent met een ijkopgave, daar pak ik het dan uitgebreider op.
+Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 3, dan pak ik omrekenen in M2.2 uitgebreider op: die les opent met een ijkopgave. Is het bij vraag 1 of 2 minder dan 80%, dan begin ik de volgende les met één opgave over spreiding en de tijd van 8 metingen.
 -->
 
 ---

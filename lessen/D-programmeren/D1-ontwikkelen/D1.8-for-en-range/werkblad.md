@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Dit heb je nodig:
 
 ```python
@@ -22,7 +24,7 @@ for i in range(1, 10, 3):   # i wordt 1, dan 4, dan 7
 
 Schrijf elke tellus als for-lus. Schrijf eerst de start, de stop en de stap op.
 
-**a.** Deze doen we samen.
+**a.** (schrijven) Deze doen we samen.
 
 ```python
 i = 0
@@ -31,7 +33,7 @@ while i < 4:
     i = i + 1
 ```
 
-**b.** In tweetallen. Let op het teken in de voorwaarde.
+**b.** (schrijven) In tweetallen. Let op het teken in de voorwaarde.
 
 ```python
 i = 1
@@ -40,7 +42,7 @@ while i <= 10:
     i = i + 1
 ```
 
-**c.** Alleen.
+**c.** (schrijven) Alleen.
 
 ```python
 i = 5
@@ -51,7 +53,7 @@ while i < 50:
 
 ## Opdracht 2: welke getallen komen eruit? (havo)
 
-**a.** Schrijf op welke getallen elke range oplevert. Teken een getallenlijn als dat helpt: een dichte stip voor de start, een open rondje voor de stop.
+**a.** (traceren) Schrijf op welke getallen elke range oplevert. Teken een getallenlijn als dat helpt: een dichte stip voor de start, een open rondje voor de stop.
 
 | range | getallen | hoeveel? |
 | --- | --- | --- |
@@ -61,7 +63,7 @@ while i < 50:
 | `range(1, 10, 2)` | | |
 | `range(4, 4)` | | |
 
-**b.** Andersom. Schrijf een range die precies deze getallen oplevert.
+**b.** (schrijven) Andersom. Schrijf een range die precies deze getallen oplevert.
 
 1. 0, 1, 2, 3, 4, 5, 6, 7
 2. 10, 11, 12, 13, 14, 15
@@ -69,16 +71,16 @@ while i < 50:
 
 ## Opdracht 3: de tafel van 7 (havo en vwo, computer)
 
-**a.** Dit programma moet de tafel van 7 printen, van `1 x 7 = 7` tot en met `10 x 7 = 70`. Vul de range in, typ het programma over en test het.
+**a.** (schrijven) Dit programma moet de tafel van 7 printen, van `1 x 7 = 7` tot en met `10 x 7 = 70`. Vul de range in, typ het programma over en test het.
 
 ```python
 for i in range(......):
     print(i, "x 7 =", i * 7)
 ```
 
-**b.** Pas het programma aan zodat het eerst vraagt welke tafel je wilt zien. Test met 7 en met 12.
+**b.** (schrijven) Pas het programma aan zodat het eerst vraagt welke tafel je wilt zien. Test met 7 en met 12.
 
-**c.** Hoeveel regels had je nodig gehad met `while`? Welke regels spaar je uit?
+**c.** (uitleggen) Hoeveel regels had je nodig gehad met `while`? Welke regels spaar je uit?
 
 ## Opdracht 4: een totaal opbouwen (havo en vwo)
 
@@ -89,7 +91,7 @@ for i in range(1, 6):
 print(totaal)
 ```
 
-**a.** Papier. Vul de spoortabel in. Wat print het programma?
+**a.** (traceren) Papier. Vul de spoortabel in. Wat print het programma?
 
 | ronde | `i` | `totaal` na het blok |
 | --- | --- | --- |
@@ -100,13 +102,15 @@ print(totaal)
 | 4 | | |
 | 5 | | |
 
-**b.** Computer. Pas het programma aan zodat het alle getallen van 1 tot en met 100 optelt. Voorspel eerst: is de uitkomst meer of minder dan 1000?
+**b.** (schrijven) Computer. Pas het programma aan zodat het alle getallen van 1 tot en met 100 optelt. Voorspel eerst: is de uitkomst meer of minder dan 1000?
 
-**c.** Computer. Tel nu alleen de even getallen van 2 tot en met 100 op.
+**c.** (schrijven) Computer. Tel nu alleen de even getallen van 2 tot en met 100 op.
 
-**d.** Yara zet de regel `totaal = 0` in het blok, als eerste regel onder `for`. Wat print het programma van 4a dan? Leg uit waarom.
+**d.** (uitleggen) Yara zet de regel `totaal = 0` in het blok, als eerste regel onder `for`. Wat print het programma van 4a dan? Leg uit waarom.
 
 ## Opdracht 5: for of while? (havo en vwo, papier)
+
+Dit is uitleggen: kies en geef een reden.
 
 Kies bij elke situatie `for` of `while` en schrijf in een paar woorden op waarom.
 
@@ -121,7 +125,7 @@ Kies bij elke situatie `for` of `while` en schrijf in een paar woorden op waarom
 
 De stap mag ook negatief zijn. Dan loopt de range naar beneden, en stopt hij vóór de stop.
 
-**a.** Voorspel wat deze ranges opleveren. Controleer daarna op de computer met `for i in range(...): print(i)`.
+**a.** (traceren) Voorspel wat deze ranges opleveren. Controleer daarna op de computer met `for i in range(...): print(i)`.
 
 | range | voorspelling | uitkomst |
 | --- | --- | --- |
@@ -129,9 +133,9 @@ De stap mag ook negatief zijn. Dan loopt de range naar beneden, en stopt hij vó
 | `range(10, 0, -3)` | | |
 | `range(1, 10, -1)` | | |
 
-**b.** Schrijf het aftelprogramma van vorige les (5, 4, 3, 2, 1, Start!) met een for-lus.
+**b.** (schrijven) Schrijf het aftelprogramma van vorige les (5, 4, 3, 2, 1, Start!) met een for-lus.
 
-**c.** Leg uit waarom `range(1, 10, -1)` niets oplevert. Gebruik de woorden start, stop en stap.
+**c.** (uitleggen) Leg uit waarom `range(1, 10, -1)` niets oplevert. Gebruik de woorden start, stop en stap.
 
 ## Opdracht 7: een lus in een lus (vwo)
 
@@ -144,14 +148,14 @@ for rij in range(1, 4):
     print()
 ```
 
-**a.** Voorspel eerst wat er op het scherm komt. Voer het programma daarna uit.
+**a.** (traceren) Voorspel eerst wat er op het scherm komt. Voer het programma daarna uit.
 
-**b.** Hoe vaak wordt de regel `print(rij * kolom, end=" ")` uitgevoerd? Leg uit hoe je daaraan komt.
+**b.** (uitleggen) Hoe vaak wordt de regel `print(rij * kolom, end=" ")` uitgevoerd? Leg uit hoe je daaraan komt.
 
-**c.** Pas het programma aan zodat het alle tafels van 1 tot en met 10 laat zien, in tien rijen van tien. Hoe vaak wordt de binnenste `print` nu uitgevoerd?
+**c.** (schrijven) Pas het programma aan zodat het alle tafels van 1 tot en met 10 laat zien, in tien rijen van tien. Hoe vaak wordt de binnenste `print` nu uitgevoerd?
 
 ## Opdracht 8: extra
 
-**a.** Het gemiddelde. Schrijf een programma dat eerst vraagt hoeveel cijfers je hebt, daarna elk cijfer vraagt en aan het eind het gemiddelde print. Je hebt een for-lus, `input()` in het blok en een totaal nodig.
+**a.** (schrijven) Het gemiddelde. Schrijf een programma dat eerst vraagt hoeveel cijfers je hebt, daarna elk cijfer vraagt en aan het eind het gemiddelde print. Je hebt een for-lus, `input()` in het blok en een totaal nodig.
 
-**b.** Fizz Buzz. Print de getallen 1 tot en met 30 onder elkaar. Is het getal deelbaar door 3, print dan `Fizz` in plaats van het getal. Is het deelbaar door 5, print dan `Buzz`. Is het deelbaar door 3 en door 5, print dan `FizzBuzz`. Tip: `getal % 3 == 0`.
+**b.** (schrijven) Fizz Buzz. Print de getallen 1 tot en met 30 onder elkaar. Is het getal deelbaar door 3, print dan `Fizz` in plaats van het getal. Is het deelbaar door 5, print dan `Buzz`. Is het deelbaar door 3 en door 5, print dan `FizzBuzz`. Tip: `getal % 3 == 0`.

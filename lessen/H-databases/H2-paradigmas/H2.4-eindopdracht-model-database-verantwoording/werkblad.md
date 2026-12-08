@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............  Inleve
 
 Je maakt alleen een database voor een situatie naar keuze, met een verantwoording waarin je tabellen afweegt tegen een ander paradigma. Alle situaties en namen zijn verzonnen. Je werkt met `bouw.py` van H2.3 (`rijen` laad je zelf).
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## De regels over eigen werk
 
 1. Hulp vragen om iets te begrijpen mag altijd: aan de docent, een klasgenoot, je werkbladen van H1 en H2. Of een AI-hulp mag, en waarvoor, zegt de docent: ..................................
@@ -65,7 +67,7 @@ Afgetekend door de docent: ............
 
 ## Stap 3: van model naar tabellen
 
-Schrijf per tabel de kolommen met type en regel. Zet erachter welke tabel moet bestaan voordat je rijen kunt laden.
+(schrijven) Schrijf per tabel de kolommen met type en regel. Zet erachter welke tabel moet bestaan voordat je rijen kunt laden.
 
 | tabel | kolom | type | regel (`PRIMARY KEY`, `NOT NULL`, `REFERENCES ...`) |
 | --- | --- | --- | --- |
@@ -78,7 +80,7 @@ In welke volgorde vul je de rijen? .............................................
 
 ## Stap 4: de database bouwen (mijlpaal 2)
 
-Wat er in `tabellen.sql` en de rijen moet staan:
+(schrijven) Wat er in `tabellen.sql` en de rijen moet staan:
 
 | | Havo | Vwo |
 | --- | --- | --- |
@@ -91,9 +93,9 @@ Plak hier of in een apart bestand de uitvoer van `nieuw`, `@tabellen.sql` en `ta
 
 ## Stap 5: vragen en foute rijen (mijlpaal 3)
 
-**a.** Schrijf de drie vragen als `SELECT`. Vraag 1 en 2 hebben een `JOIN` en `COUNT` met `GROUP BY`; vraag 3 heeft twee `JOIN`s. Schrijf bij elke vraag het pad en het aantal `JOIN`s. Plak de uitvoer.
+**a.** (schrijven) Schrijf de drie vragen als `SELECT`. Vraag 1 en 2 hebben een `JOIN` en `COUNT` met `GROUP BY`; vraag 3 heeft twee `JOIN`s. Schrijf bij elke vraag het pad en het aantal `JOIN`s. Plak de uitvoer.
 
-**b.** Probeer minstens twee foute rijen. Schrijf op: de rij, de melding, en welke regel hem tegenhield.
+**b.** (uitleggen) Probeer minstens twee foute rijen. Schrijf op: de rij, de melding, en welke regel hem tegenhield.
 
 | foute rij | melding | regel |
 | --- | --- | --- |

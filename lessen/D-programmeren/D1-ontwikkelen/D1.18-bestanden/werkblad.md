@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Dit heb je nodig
 
 - Wat in variabelen staat, staat in het **geheugen**. Dat wordt leeg als het programma stopt.
@@ -45,7 +47,7 @@ kaas
 appels
 ```
 
-**a.** Wat zet dit programma op het scherm? Dit doen we samen.
+**a.** (traceren) Wat zet dit programma op het scherm? Dit doen we samen.
 
 ```python
 with open("boodschappen.txt", encoding="utf-8") as bestand:
@@ -53,7 +55,7 @@ with open("boodschappen.txt", encoding="utf-8") as bestand:
         print("-", regel.strip())
 ```
 
-**b.** Daarna wordt dit programma uitgevoerd. Wat staat er nu in het bestand? In tweetallen.
+**b.** (traceren) Daarna wordt dit programma uitgevoerd. Wat staat er nu in het bestand? In tweetallen.
 
 ```python
 with open("boodschappen.txt", "a", encoding="utf-8") as bestand:
@@ -61,7 +63,7 @@ with open("boodschappen.txt", "a", encoding="utf-8") as bestand:
     bestand.write("thee")
 ```
 
-**c.** Daarna wordt dit programma uitgevoerd. Wat staat er nu in het bestand? Alleen.
+**c.** (traceren) Daarna wordt dit programma uitgevoerd. Wat staat er nu in het bestand? Alleen.
 
 ```python
 producten = []
@@ -78,7 +80,7 @@ with open("boodschappen.txt", "w", encoding="utf-8") as bestand:
 
 Op de computer. Bewaar je programma eerst in je eigen map.
 
-**a.** Typ dit programma over en voer het uit.
+**a.** (schrijven) Typ dit programma over en voer het uit.
 
 ```python
 hobbys = ["voetbal", "gamen", "tekenen"]
@@ -90,17 +92,17 @@ print("Klaar")
 
 Zoek het bestand `hobbys.txt` op in je map en open het met een teksteditor (bijvoorbeeld Kladblok). Wat staat erin?
 
-**b.** Voer het programma nog een keer uit. Hoeveel regels heeft het bestand nu? Verander daarna `"w"` in `"a"` en voer het programma twee keer uit. Hoeveel regels nu? Leg het verschil uit.
+**b.** (uitleggen) Voer het programma nog een keer uit. Hoeveel regels heeft het bestand nu? Verander daarna `"w"` in `"a"` en voer het programma twee keer uit. Hoeveel regels nu? Leg het verschil uit.
 
-**c.** Zet `"w"` terug en haal `+ "\n"` weg. Voer het programma uit en bekijk het bestand. Wat zie je, en hoe komt dat? Zet `+ "\n"` daarna weer terug en voer het programma nog één keer uit.
+**c.** (uitleggen) Zet `"w"` terug en haal `+ "\n"` weg. Voer het programma uit en bekijk het bestand. Wat zie je, en hoe komt dat? Zet `+ "\n"` daarna weer terug en voer het programma nog één keer uit.
 
-**d.** Schrijf een tweede programma dat `hobbys.txt` leest en elke hobby op het scherm zet, zonder lege regels ertussen.
+**d.** (schrijven) Schrijf een tweede programma dat `hobbys.txt` leest en elke hobby op het scherm zet, zonder lege regels ertussen.
 
 ## Opdracht 3: het gastenboek dat onthoudt (havo en vwo)
 
 Op de computer. Het gastenboek van het begin van de les vergat alles. Nu niet meer.
 
-**a.** Schrijf een programma dat:
+**a.** (schrijven) Schrijf een programma dat:
 
 1. vraagt wie je bent;
 2. die naam achter in het bestand `gasten.txt` schrijft;
@@ -108,7 +110,7 @@ Op de computer. Het gastenboek van het begin van de les vergat alles. Nu niet me
 
 Voer het programma drie keer uit, met drie verschillende namen. Welke modus heb je bij stap 2 nodig, en waarom?
 
-**b.** (havo: huiswerk) Zet voor elke gast een nummer en print aan het eind hoeveel gasten er zijn:
+**b.** (schrijven, havo: huiswerk) Zet voor elke gast een nummer en print aan het eind hoeveel gasten er zijn:
 
 ```text
 1 Sam
@@ -119,7 +121,7 @@ Er zijn 3 gasten.
 
 Tip: gebruik een teller die in de lus elke ronde 1 groter wordt.
 
-**c.** (havo: huiswerk) Wie al in het gastenboek staat, hoeft er niet nog een keer in. Lees het bestand eerst in een lijst `gasten`. Schrijf de naam alleen in het bestand als hij nog niet in de lijst staat.
+**c.** (schrijven, havo: huiswerk) Wie al in het gastenboek staat, hoeft er niet nog een keer in. Lees het bestand eerst in een lijst `gasten`. Schrijf de naam alleen in het bestand als hij nog niet in de lijst staat.
 
 - Tip 1: `in` ken je van de dictionary (D1.16). Het werkt ook bij een lijst: `if naam in gasten:` vraagt of de naam een element van de lijst is.
 - Tip 2: lezen uit een bestand dat nog niet bestaat, geeft een foutmelding. Open het bestand daarom eerst één keer met `"a"` en schrijf er een lege tekst in: `bestand.write("")`. Dan bestaat het zeker.
@@ -128,7 +130,7 @@ Tip: gebruik een teller die in de lus elke ronde 1 groter wordt.
 
 Op papier. Voer niets uit.
 
-**a.** Wat staat er na dit programma in `test.txt`?
+**a.** (traceren) Wat staat er na dit programma in `test.txt`?
 
 ```python
 with open("test.txt", "w", encoding="utf-8") as bestand:
@@ -137,14 +139,14 @@ with open("test.txt", "w", encoding="utf-8") as bestand:
     bestand.write("drie\n")
 ```
 
-**b.** Daarna wordt dit programma twee keer achter elkaar uitgevoerd. Wat staat er nu in `test.txt`?
+**b.** (traceren) Daarna wordt dit programma twee keer achter elkaar uitgevoerd. Wat staat er nu in `test.txt`?
 
 ```python
 with open("test.txt", "w", encoding="utf-8") as bestand:
     bestand.write("vier\n")
 ```
 
-**c.** Daarna wordt dit programma uitgevoerd. Wat komt er op het scherm? Leg uit waarom de twee getallen verschillen.
+**c.** (traceren) Daarna wordt dit programma uitgevoerd. Wat komt er op het scherm? Leg uit waarom de twee getallen verschillen.
 
 ```python
 with open("test.txt", encoding="utf-8") as bestand:
@@ -152,7 +154,7 @@ with open("test.txt", encoding="utf-8") as bestand:
         print(len(regel), len(regel.strip()))
 ```
 
-**d.** Dit programma geeft een foutmelding die eindigt met `io.UnsupportedOperation: not writable`. Wat is er mis, en hoe los je het op?
+**d.** (uitleggen) Dit programma geeft een foutmelding die eindigt met `io.UnsupportedOperation: not writable`. Wat is er mis, en hoe los je het op?
 
 ```python
 with open("test.txt", encoding="utf-8") as bestand:
@@ -163,7 +165,7 @@ with open("test.txt", encoding="utf-8") as bestand:
 
 Op de computer, in een nieuwe, lege map.
 
-**a.** Typ dit programma over en voer het uit.
+**a.** (traceren) Typ dit programma over en voer het uit.
 
 ```python
 with open("highscore.txt", encoding="utf-8") as bestand:
@@ -175,11 +177,11 @@ print("De highscore is", highscore)
 1. Lees de laatste regel van de foutmelding. Wat is er aan de hand?
 2. Schrijf een tweede programma van twee regels dat het bestand `highscore.txt` maakt met het getal 0 erin. Voer het één keer uit. Werkt het eerste programma nu?
 
-**b.** Breid het eerste programma uit. Het vraagt om je score. Is die hoger dan de highscore, dan print het `Nieuw record!` en schrijft het de nieuwe highscore in het bestand. Voer het een paar keer uit met verschillende scores. Blijft de hoogste bewaard?
+**b.** (schrijven) Breid het eerste programma uit. Het vraagt om je score. Is die hoger dan de highscore, dan print het `Nieuw record!` en schrijft het de nieuwe highscore in het bestand. Voer het een paar keer uit met verschillende scores. Blijft de hoogste bewaard?
 
 Let op: `write` wil tekst. Een getal maak je tekst met `str()`.
 
-**c.** (huiswerk)
+**c.** (uitleggen, huiswerk)
 
 1. Haal `str()` weg en haal een nieuw record. Welke foutmelding krijg je? Kijk daarna in het bestand. Wat is er met de oude highscore gebeurd, en waarom?
 2. Waarom gebruik je hier `"w"` en niet `"a"`? Wat zou het programma met `"a"` als highscore laten zien na drie records?
@@ -199,19 +201,19 @@ Yara;4B;7.0
 
 Nieuw: `split(";")` knipt een tekst in stukken op elke puntkomma en geeft een lijst terug. `"Sam;4A;6.5".split(";")` geeft `["Sam", "4A", "6.5"]`.
 
-**a.** Schrijf een programma dat het bestand leest en er een lijst van dictionaries van maakt, zoals in D1.17: elke leerling een dictionary met de sleutels `naam`, `klas` en `cijfer`. Print de eerste dictionary om te controleren.
+**a.** (schrijven) Schrijf een programma dat het bestand leest en er een lijst van dictionaries van maakt, zoals in D1.17: elke leerling een dictionary met de sleutels `naam`, `klas` en `cijfer`. Print de eerste dictionary om te controleren.
 
-**b.** Het cijfer moet een getal zijn, geen tekst. Hoe zie je aan wat je bij a print of dat zo is? Pas je programma zo nodig aan met `float()`.
+**b.** (uitleggen) Het cijfer moet een getal zijn, geen tekst. Hoe zie je aan wat je bij a print of dat zo is? Pas je programma zo nodig aan met `float()`.
 
-**c.** Print het gemiddelde cijfer.
+**c.** (schrijven) Print het gemiddelde cijfer.
 
-**d.** Laat het programma aan het eind een regel voor Tess (4A, 7.5) achter in het bestand zetten. Voer het programma daarna nog een keer uit. Wat is het gemiddelde nu?
+**d.** (schrijven) Laat het programma aan het eind een regel voor Tess (4A, 7.5) achter in het bestand zetten. Voer het programma daarna nog een keer uit. Wat is het gemiddelde nu?
 
-**e.** Waarom staat er in het bestand een puntkomma tussen de gegevens, en geen spatie? Bedenk een naam waarbij een spatie misgaat.
+**e.** (uitleggen) Waarom staat er in het bestand een puntkomma tussen de gegevens, en geen spatie? Bedenk een naam waarbij een spatie misgaat.
 
 ## Opdracht 7: extra
 
-Maak een boodschappenlijst die blijft bestaan.
+(schrijven) Maak een boodschappenlijst die blijft bestaan.
 
 1. Bij de start leest het programma `boodschappen.txt` in een lijst.
 2. Daarna toont het een menu: `t` = tonen, `n` = nieuw product, `w` = alles wissen, `s` = stoppen. Het menu komt terug tot je `s` kiest.

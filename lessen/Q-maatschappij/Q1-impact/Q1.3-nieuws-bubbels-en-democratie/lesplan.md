@@ -18,13 +18,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. uitleggen waarom een correctie een nepbericht niet inhaalt, met twee redenen uit het model (later begonnen, minder doorgevers);
-2. een effect van techniek op nieuws bij een schakel zetten (maken, verspreiden, controleren) en zeggen of het een plus of een min is voor de democratie, met een reden;
-3. bij een maatregel tegen nepnieuws een winnaar en een verliezer noemen.
+1. **uitleggen** waarom een correctie een nepbericht niet inhaalt, met twee redenen uit het model (begrijpen). Je laat het zien door twee redenen op te schrijven (later begonnen, minder doorgevers);
+2. bij een effect van techniek op nieuws **onderscheiden** bij welke schakel het hoort (maken, verspreiden, controleren) en of het een plus of een min is voor de democratie (analyseren). Je laat het zien door de schakel, plus of min en een reden op te schrijven;
+3. bij een maatregel tegen nepnieuws een winnaar en een verliezer **noemen** (begrijpen). Je laat het zien door ze op te schrijven, waarbij de verliezer een groep is die de maatregel niet koos.
 
 Waarom dit ertoe doet: in een democratie kiezen mensen op wat ze weten. Wie begrijpt hoe berichten zich verspreiden, ziet beter waar het mis kan gaan en welke maatregelen een prijs hebben.
 
-De doelen komen op slide 8, na de ontdekking: de klas heeft dan zelf gezien dat het bericht sneller was dan de correctie.
+De doelen komen op slide 8, na de ontdekking: de klas heeft dan zelf gezien dat het bericht sneller was dan de correctie. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -44,6 +44,8 @@ Tijden: 3 + 11 + 1 + 3 + 3 + 4 + 4 + 5 + 11 + 4 + 1 = **50 minuten**.
 | 0:45 | Afsluiting | 18 | Exit-ticket | Vult briefje in |
 | 0:49 | Vooruitblik | 19 | Eén zin | Luistert |
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 13: 4 minuten, waarin de klas de vraag vóór elke klik zegt.
+
 Loopt de les uit: laat slide 9 (de twee redenen) vervallen, de klas heeft ze bij de simulatie al genoemd; kort het zelfstandig werken in tot 7 minuten (havo alleen opdracht 3; vwo alleen opdracht 5a) en maak de rest huiswerk. Controle 1 blijft staan. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
@@ -54,6 +56,7 @@ Loopt de les uit: laat slide 9 (de twee redenen) vervallen, de klas heeft ze bij
 - Wie A kiest, neemt de bubbel als feit: F2.2 zei bewust "claim". Vraag: "Wat zou je meten om dat te toetsen?"
 - Wie C of D kiest, kent het begrip niet meer. Pak slide 13 van F2.2 erbij.
 - Brug: "Vandaag niet de vraag of bubbels bestaan. Vandaag: wat doet het delen van berichten met wat een groep weet, en dus met een democratie?"
+- Tweede vraag, mondeling, uit F3.3: "Wat is een belanghebbende?" Goed: iemand die iets wint of inlevert door een maatregel. Ik wacht minstens drie seconden en kies de leerling met een naamstokje; een tweede leerling zegt het in eigen woorden na. Wie het niet weet, hoort het woord nog één keer met een voorbeeld uit F3.3.
 
 ## Uitleg in kleine stappen
 
@@ -74,6 +77,10 @@ Elke stap heeft één nieuw idee. Tussen de stappen zit een wisbordvraag.
 4. Slide 6 (6 minuten): ik bedien het onderdeel `Deelketen`, één klik per ronde. Werkblad opdracht 1b. Klik 3: 25 en 1. Klik 5: 36 en 11. Klik 8: 36 en 28. Vragen: "Welk getal groeit het snelst?", "Wie ziet nu beide?" (donker punt met gele rand: zag eerst het bericht).
 5. Slide 7 (1 minuut): "De correctie komt later en minder ver." De klas heeft dit zelf gezien.
 
+**Demo (slide 6).** De klas voorspelt vooraf op slide 5 (opdracht 1a). Ik zeg waarop ze let: welk getal het snelst groeit en wie beide berichten ziet. Na klik 8 verklaart een leerling waarom de correctie achterblijft, en een tweede leerling zegt dat in eigen woorden na.
+
+**Verbinding:** op slide 13 stel ik bij de nepstem dezelfde soort vragen als bij FlitsMarkt in Q1.1 (wie wint, wie verliest, een keten met "dus"), nu met de schakels maken, verspreiden en controleren van slide 11 (van de vorige les naar deze).
+
 Het model is een speelgoedmodel. Ik zeg dat letterlijk: "Dit laat zien wat er kan gebeuren, niet wat er in een echte groep gebeurt." Het model bevat de aanname dat 8 van de 10 mensen het bericht doorsturen en 4 van de 10 de correctie. Dat is een keuze van mij, geen meting.
 
 ## Voordoen (hardop denken)
@@ -91,7 +98,7 @@ Ik zeg erbij: het hele voorbeeld is verzonnen. Of het in het echt zo gaat, kun j
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje en ga ik pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje en ga ik pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en geef ik de beurt willekeurig, met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort, voordat de klas zelfstandig gaat werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -111,15 +118,26 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 17, 11 minuten.** Alleen starten als moment 3 en 4 goed gingen. Zo niet, doe eerst opdracht 2b klassikaal en kort het zelfstandig werken in. Werkblad en pen volstaan; geen computer.
+**Slide 17, 11 minuten.** Begin pas als moment 3 en 4 goed gingen. Gingen ze niet goed, doe dan eerst opdracht 2b klassikaal en kort het zelfstandig werken in. Werkblad en pen volstaan; geen computer.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 3 | Drie maatregelen van een school afwegen | in de les | overslaan | 5 |
-| 4 | Vier effecten bij een schakel en plus of min | in de les | in de les | 4 |
-| 5a, 5b | De les van het model: voorspellen en aannames | extra | in de les | 5 |
-| 5c | Misinformatie en desinformatie | huiswerk | huiswerk | 4 |
-| 6 | Jouw nieuws | huiswerk | huiswerk | 10 |
+De instructie telt mee in de elf minuten en staat ook op de slide:
+
+- Wat: havo opdracht 3 en 4; vwo opdracht 4, 5a en 5b.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: elf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 6.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 3 | vastzetting | Drie maatregelen van een school afwegen | in de les | overslaan | 5 |
+| 4 | vastzetting | Vier effecten bij een schakel en plus of min | in de les | in de les | 4 |
+| 5a, 5b | verdieping | De les van het model: voorspellen en aannames | extra | in de les | 5 |
+| 5c | verdieping | Misinformatie en desinformatie | huiswerk | huiswerk | 4 |
+| 6 | synthese | Jouw nieuws | huiswerk | huiswerk | 10 |
+
+Wie bij moment 3 of 4 onder de balk zat, werkt de eerste minuten met mij aan opdracht 4 (de schakel kiezen, het makkelijkst) en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 3 vraag ik "Wat is je volgende stap?", bij 4 en 5 "Hoe controleer je dat?".
 
 Per route: havo 5 + 4 = 9 minuten, plus 2 minuten pakken en beginnen; vwo 4 + 5 = 9 minuten, plus 2. Huiswerk: opdracht 6 voor iedereen, ongeveer 10 minuten, niet inleveren; vwo ook 5c (ongeveer 4 minuten) en de extra vraag van opdracht 6 (ongeveer 5 minuten); havo maakt af wat in de les niet lukte (ongeveer 5 minuten).
 
@@ -131,7 +149,7 @@ Per route: havo 5 + 4 = 9 minuten, plus 2 minuten pakken en beginnen; vwo 4 + 5 
 2. Een app laat gebruikers met één knop een nepfoto maken van een gebouw dat brandt (verzonnen). Welke schakel, en plus of min? Leg uit. (doel 2)
 3. Een gemeente laat alleen berichten van erkende kranten zien in haar nieuws-app (verzonnen). Noem een winnaar en een verliezer. (doel 3)
 
-Ik sorteer de briefjes na de les op vraag 3: komt er een groep die de maatregel niet koos, maar er wel last van heeft?
+Na de les noteer ik per vraag het percentage per antwoord: goed … %, fout … %. Bij vraag 3 let ik op een verliezer die de maatregel niet koos maar er wel last van heeft. Is minder dan 80% goed bij vraag 3, dan geef ik aan het begin van Q1.4 één extra voorbeeld van zo'n groep. Is minder dan 80% goed bij vraag 1 of 2, dan laat ik aan het begin van Q1.4 slide 6 of slide 11 van deze les nog één keer zien.
 
 Slide 19 is de vooruitblik: tot nu toe verklaarden we wat er al gebeurd is. Wat betekent dat voor over tien jaar? Dat is Q1.4.
 
@@ -144,18 +162,24 @@ Slide 19 is de vooruitblik: tot nu toe verklaarden we wat er al gebeurd is. Wat 
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| De simulatie laat zien wat er echt gebeurt | "Dus nepnieuws wint altijd" | Slide 6: het is een speelgoedmodel met aannames (8 en 4 van de 10); kan en vinden uit F2.1 |
-| Een correctie is nutteloos | "Dan hoef je niet te corrigeren" | De correctie bereikte 28 van de 36; het gaat om de voorsprong, niet om nutteloosheid |
-| Plus en min zijn het oordeel over de techniek | Eén zin als "AI is slecht" | Slide 11: het zijn effecten per schakel; de afweging komt pas bij wie wint en verliest |
-| Een maatregel tegen nepnieuws heeft geen nadeel | Antwoord A bij moment 3 | Slide 14: ook maatregelen hebben winnaars en verliezers |
-| Filterbubbels zijn bewezen | Antwoord A bij de ophaalvraag | F2.2: een claim waar onderzoekers het over oneens zijn |
-| Nepnieuws is altijd opzet | "Wie dat deelt, wil misleiden" | Opdracht 5c: misinformatie (per ongeluk) en desinformatie (met opzet) |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Schakel | schakel | Een stap in de reis van nieuws: maken, verspreiden of controleren | Een app maakt met één knop een nepfoto (maken) | Een mening over nieuws in het algemeen |
+| Correctie | correctie | Het bericht dat een nepbericht tegenspreekt | De factcheck na een dag | Het nepbericht zelf |
+| Maatregel | maatregel | Iets wat een school, platform of gemeente doet tegen nepnieuws | Een platform verwijdert twijfelachtige berichten | Een effect van techniek op nieuws |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| De simulatie laat zien wat er echt gebeurt | "Dus nepnieuws wint altijd" | Bij slide 6 zeggen dat het een speelgoedmodel is met aannames | Slide 6: het is een speelgoedmodel met aannames (8 en 4 van de 10); kan en vinden uit F2.1 | Hypothese |
+| Een correctie is nutteloos | "Dan hoef je niet te corrigeren" | Het getal 28 van 36 noemen bij klik 8 | De correctie bereikte 28 van de 36; het gaat om de voorsprong, niet om nutteloosheid | Hypothese |
+| Plus en min zijn het oordeel over de techniek | Eén zin als "AI is slecht" | Op slide 11 zeggen dat plus en min bij een schakel horen | Slide 11: het zijn effecten per schakel; de afweging komt pas bij wie wint en verliest | Hypothese |
+| Een maatregel tegen nepnieuws heeft geen nadeel | Antwoord A bij moment 3 | Bij slide 14 altijd vragen: "Wie verliest hier?" | Slide 14: ook maatregelen hebben winnaars en verliezers | Hypothese |
+| Filterbubbels zijn bewezen | Antwoord A bij de ophaalvraag | De ophaalvraag over F2.2 op slide 2 | F2.2: een claim waar onderzoekers het over oneens zijn | Hypothese |
+| Nepnieuws is altijd opzet | "Wie dat deelt, wil misleiden" | Het verschil met opdracht 5c vooraf noemen bij slide 12 | Opdracht 5c: misinformatie (per ongeluk) en desinformatie (met opzet) | Hypothese |
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- Q1.3` vanuit `tooling/projects/informatica`). Slide 6 (`components/Deelketen.vue`) is een klik-aangedreven onderdeel: bedien het in het venster dat de klas ziet.
+- Deck: `slides.md` in deze map (`npm run les -- Q1.3` vanuit `tooling/projects/informatica`). Slide 6 (`components/Deelketen.vue`) is een klik-aangedreven onderdeel (dient doel 1): bedien het in het venster dat de klas ziet.
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - Wisbordjes, briefjes voor het exit-ticket, bord voor het turven.
 - De simulatie is een speelgoedmodel: 36 punten op een cirkel, elk punt kent de punten 3 en 8 stappen verderop (links en rechts), dus vier anderen. Het bericht begint bij punt 0, de correctie bij punt 9 in ronde 3. Een punt dat het bericht ziet, deelt het door als (7u + 1) mod 10 < 8 (acht van de tien punten); de correctie als (7u + 4) mod 10 < 4 (vier van de tien). De tellers (1, 5, 13, 25, 32, 36 en 0, 0, 0, 1, 5, 11, 17, 25, 28) zijn nagerekend met een script.

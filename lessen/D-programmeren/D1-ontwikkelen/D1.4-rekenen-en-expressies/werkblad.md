@@ -2,6 +2,10 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
+Bij elke opdracht staat tussen haakjes wat je doet: traceren (nalopen wat de code doet), uitleggen (in woorden zeggen wat er gebeurt) of schrijven (zelf code maken of herstellen).
+
 Dit heb je nodig:
 
 | teken | betekenis | voorbeeld | uitkomst |
@@ -33,25 +37,25 @@ Reken stap voor stap uit. Onderstreep het stuk dat aan de beurt is en schrijf de
 14
 ```
 
-**a.** Deze doen we samen.
+**a.** (traceren) Deze doen we samen.
 
 ```text
 20 - 4 * 3
 ```
 
-**b.** In tweetallen.
+**b.** (traceren) In tweetallen.
 
 ```text
 (20 - 4) * 3
 ```
 
-**c.** In tweetallen.
+**c.** (traceren) In tweetallen.
 
 ```text
 17 // 5 + 17 % 5
 ```
 
-**d.** Alleen.
+**d.** (traceren) Alleen.
 
 ```text
 1 + 2 ** 3 / 4
@@ -59,7 +63,7 @@ Reken stap voor stap uit. Onderstreep het stuk dat aan de beurt is en schrijf de
 
 ## Opdracht 2: voorspel de uitkomst (havo)
 
-Schrijf de uitkomst op zoals Python hem laat zien, en het type: `int` of `float`.
+(traceren) Schrijf de uitkomst op zoals Python hem laat zien, en het type: `int` of `float`.
 
 | expressie | uitkomst | type |
 | --- | --- | --- |
@@ -84,13 +88,13 @@ rest = ..........
 print(minuten, "minuten is", uren, "uur en", rest, "minuten")
 ```
 
-**a.** Vul de twee regels aan. Typ het programma over en test het met 200. Er moet komen te staan:
+**a.** (schrijven) Vul de twee regels aan. Typ het programma over en test het met 200. Er moet komen te staan:
 
 ```text
 200 minuten is 3 uur en 20 minuten
 ```
 
-**b.** Voorspel eerst wat het programma zegt bij 59, bij 120 en bij 135 minuten. Test daarna of het klopt.
+**b.** (traceren) Voorspel eerst wat het programma zegt bij 59, bij 120 en bij 135 minuten. Test daarna of het klopt.
 
 | invoer | jouw voorspelling: uur en minuten | klopt het? |
 | --- | --- | --- |
@@ -98,11 +102,11 @@ print(minuten, "minuten is", uren, "uur en", rest, "minuten")
 | 120 | | |
 | 135 | | |
 
-**c.** Verander `//` in `/` en test met 200. Wat komt er nu op het scherm? Leg uit waarom je hier `//` nodig hebt.
+**c.** (uitleggen) Verander `//` in `/` en test met 200. Wat komt er nu op het scherm? Leg uit waarom je hier `//` nodig hebt.
 
 ## Opdracht 4: haakjes zetten (havo en vwo)
 
-**a.** Zonder haakjes is `2 + 3 * 4 - 1` gelijk aan 13. Zet haakjes zodat de uitkomst klopt. De getallen en tekens blijven op hun plek.
+**a.** (schrijven) Zonder haakjes is `2 + 3 * 4 - 1` gelijk aan 13. Zet haakjes zodat de uitkomst klopt. De getallen en tekens blijven op hun plek.
 
 | uitkomst | met haakjes |
 | --- | --- |
@@ -110,7 +114,7 @@ print(minuten, "minuten is", uren, "uur en", rest, "minuten")
 | 11 | |
 | 15 | |
 
-**b.** Een broek kost 40 euro en een shirt 20 euro. Vandaag krijg je de helft korting op alles. Sam typt:
+**b.** (schrijven) Een broek kost 40 euro en een shirt 20 euro. Vandaag krijg je de helft korting op alles. Sam typt:
 
 ```python
 print(40 + 20 / 2)
@@ -124,7 +128,7 @@ print(40 + 20 / 2)
 
 Een hardloper doet 3725 seconden over een wedstrijd. Dat wil je laten zien als uren, minuten en seconden. Een uur is 3600 seconden.
 
-**a.** Reken met de hand uit:
+**a.** (traceren) Reken met de hand uit:
 
 | expressie | uitkomst | wat het betekent |
 | --- | --- | --- |
@@ -133,23 +137,23 @@ Een hardloper doet 3725 seconden over een wedstrijd. Dat wil je laten zien als u
 | de rest van hierboven `// 60` | | |
 | de rest van hierboven `% 60` | | |
 
-**b.** Schrijf een programma dat een aantal seconden vraagt en de uren, minuten en seconden laat zien. Test met 3725 en met 86399.
+**b.** (schrijven) Schrijf een programma dat een aantal seconden vraagt en de uren, minuten en seconden laat zien. Test met 3725 en met 86399.
 
-**c.** De rest is voor meer dingen handig.
+**c.** (uitleggen) De rest is voor meer dingen handig.
 
 1. Wat is `getal % 2` als `getal` even is? En als het oneven is?
 2. Wat is `137 % 10`? En `137 // 10`? Wat doen deze twee sommen met een getal?
 
 ## Opdracht 6: verdelen en een fout opsporen (huiswerk)
 
-**a.** Een pizza heeft 8 punten. Schrijf een programma dat vraagt hoeveel punten er zijn en zegt hoeveel hele pizza's dat zijn en hoeveel losse punten.
+**a.** (schrijven) Een pizza heeft 8 punten. Schrijf een programma dat vraagt hoeveel punten er zijn en zegt hoeveel hele pizza's dat zijn en hoeveel losse punten.
 
 ```text
 Hoeveel punten? 23
 2 hele pizza's en 7 losse punten
 ```
 
-**b.** Dit programma moet het gemiddelde van drie cijfers uitrekenen.
+**b.** (uitleggen) Dit programma moet het gemiddelde van drie cijfers uitrekenen.
 
 ```python
 a = int(input("Eerste cijfer? "))
@@ -174,7 +178,7 @@ score += 5          # doet precies hetzelfde
 
 Dat kan met elk rekenteken: `-=`, `*=`, `/=`, `//=`, `%=` en `**=`.
 
-**a.** Wat komt er op het scherm? Schrijf na elke regel op wat er in het vakje `score` zit.
+**a.** (traceren) Wat komt er op het scherm? Schrijf na elke regel op wat er in het vakje `score` zit.
 
 ```python
 score = 10
@@ -185,7 +189,7 @@ score //= 3
 print(score)
 ```
 
-**b.** Schrijf korter:
+**b.** (schrijven) Schrijf korter:
 
 ```python
 teller = teller + 1
@@ -193,11 +197,11 @@ prijs = prijs * 2
 saldo = saldo - 10
 ```
 
-**c.** In het vakje `x` zit 4. Wat zit erin na `x *= 2 + 3`? Kies eerst: 11 of 20. Test het daarna en leg de uitkomst uit met de zin "een expressie wordt eerst één waarde".
+**c.** (traceren en uitleggen) In het vakje `x` zit 4. Wat zit erin na `x *= 2 + 3`? Kies eerst: 11 of 20. Test het daarna en leg de uitkomst uit met de zin "een expressie wordt eerst één waarde".
 
 ## Opdracht 8: extra, wisselgeld
 
-Een automaat geeft wisselgeld terug in zo min mogelijk munten. Schrijf een programma dat een bedrag in centen vraagt en zegt hoeveel munten van 2 euro, van 1 euro en van 50 cent je krijgt, en hoeveel centen er dan nog over zijn.
+(schrijven) Een automaat geeft wisselgeld terug in zo min mogelijk munten. Schrijf een programma dat een bedrag in centen vraagt en zegt hoeveel munten van 2 euro, van 1 euro en van 50 cent je krijgt, en hoeveel centen er dan nog over zijn.
 
 ```text
 Bedrag in centen? 380

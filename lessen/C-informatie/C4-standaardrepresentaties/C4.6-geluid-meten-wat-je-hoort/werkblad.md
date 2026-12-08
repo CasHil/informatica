@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: geef een golf door in getallen
 
 Een geluidsgolf is drie keer gemeten. De metingen zijn hoogtes tussen -4 en 4. De tijd loopt van 0 tot 16. Werk in tweetallen: één tekent A en B, de ander tekent C. Gebruik ruitjespapier: tijd horizontaal, hoogte verticaal, de nul in het midden. Teken elke meting als een punt en verbind de punten met rechte lijnen.
@@ -84,9 +86,9 @@ Reken zonder compressie. 1 MB is 1 000 000 bytes en 1 GB is 1 000 000 000 bytes.
 
 ## Opdracht 7: Python (huiswerk, computer nodig)
 
-**a.** Schrijf een functie `geluidgrootte(frequentie, bytes_per_sample, kanalen, seconden)` die het aantal bytes teruggeeft. Controleer: `geluidgrootte(44100, 2, 2, 60)` is 10584000.
+**a.** (schrijven) Schrijf een functie `geluidgrootte(frequentie, bytes_per_sample, kanalen, seconden)` die het aantal bytes teruggeeft. Controleer: `geluidgrootte(44100, 2, 2, 60)` is 10584000.
 
-**b.** Voorspel wat dit programma op het scherm zet. Draai het daarna. Je ziet lijst C van opdracht 1.
+**b.** (traceren) Voorspel wat dit programma op het scherm zet. Draai het daarna. Je ziet lijst C van opdracht 1.
 
 ```python
 import math
@@ -98,4 +100,4 @@ for tijd in range(17):
 
 Verander `range(17)` in `range(0, 17, 2)`. Welke lijst krijg je? En in `range(0, 17, 4)`?
 
-**c.** (vwo) Schrijf een functie `afronden(hoogte, bits)` die een hoogte tussen -4 en 4 afrondt op het dichtstbijzijnde van 2 ** bits niveaus. De niveaus liggen even ver uit elkaar, van -4 tot en met 4. Hint: de afstand tussen twee niveaus is `8 / (2 ** bits - 1)`. Controle: `afronden(2.26, 2)` is ongeveer 1.33 en `afronden(2.26, 1)` is 4.0.
+**c.** (vwo) (schrijven) Schrijf een functie `afronden(hoogte, bits)` die een hoogte tussen -4 en 4 afrondt op het dichtstbijzijnde van 2 ** bits niveaus. De niveaus liggen even ver uit elkaar, van -4 tot en met 4. Hint: de afstand tussen twee niveaus is `8 / (2 ** bits - 1)`. Controle: `afronden(2.26, 2)` is ongeveer 1.33 en `afronden(2.26, 1)` is 4.0.

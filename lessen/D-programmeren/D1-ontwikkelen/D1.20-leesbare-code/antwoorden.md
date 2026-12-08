@@ -45,7 +45,7 @@ De korting van 15 naar 20: in het eerste programma regel 4, maar dat kun je alle
 
 ## Opdracht 1
 
-**a.**
+**a.** (T1)
 
 | oude naam | wat zit erin? | nieuwe naam |
 | --- | --- | --- |
@@ -58,11 +58,11 @@ De korting van 15 naar 20: in het eerste programma regel 4, maar dat kun je alle
 
 Veelgemaakte fout: `lijst` voor `l`. Dat zegt welk soort ding het is, niet wat erin zit.
 
-**b.** `tel_volwassenen`. Ook goed: `tel_18_plus`, `aantal_volwassenen` is minder goed (geen werkwoord, klinkt als een vakje). Niet goed: `tel` (wat?), `volwassenen` (klinkt als een lijst), `functie1`.
+**b.** (T1) `tel_volwassenen`. Ook goed: `tel_18_plus`, `aantal_volwassenen` is minder goed (geen werkwoord, klinkt als een vakje). Niet goed: `tel` (wat?), `volwassenen` (klinkt als een lijst), `functie1`.
 
-**c.** 18, de leeftijd waarop iemand volwassen is. Bijvoorbeeld `VOLWASSEN_VANAF = 18`. De 0 en de 1 zijn de start en de stap van een teller: die krijgen geen naam.
+**c.** (T1) 18, de leeftijd waarop iemand volwassen is. Bijvoorbeeld `VOLWASSEN_VANAF = 18`. De 0 en de 1 zijn de start en de stap van een teller: die krijgen geen naam.
 
-**d.**
+**d.** (T1)
 
 ```python
 VOLWASSEN_VANAF = 18
@@ -83,7 +83,7 @@ Het programma print nog steeds `3` (22, 30 en 18).
 
 ## Opdracht 2
 
-**a.**
+**a.** (I)
 
 | | oordeel | waarom |
 | --- | --- | --- |
@@ -96,13 +96,13 @@ Het programma print nog steeds `3` (22, 30 en 18).
 
 Bij 4 mag een leerling ook "overbodig" zeggen met als reden dat de naam het al zegt. Dat is een goed argument; het commentaar voegt alleen de grens toe.
 
-**b.** Met een constante: `LESWEKEN = 40` bovenaan en `lessen = lessen_per_week * LESWEKEN`. Een goede naam is beter dan commentaar: hij staat op elke plek waar het getal gebruikt wordt.
+**b.** (T2) Met een constante: `LESWEKEN = 40` bovenaan en `lessen = lessen_per_week * LESWEKEN`. Een goede naam is beter dan commentaar: hij staat op elke plek waar het getal gebruikt wordt.
 
-**c.** Een lezer vertrouwt het commentaar en leest de code niet meer na. Hij denkt dat de korting 10% is en rekent daarmee verder. Commentaar wordt niet uitgevoerd, dus niemand merkt dat het niet klopt. Daarom: verander je de code, verander dan ook het commentaar.
+**c.** (I) Een lezer vertrouwt het commentaar en leest de code niet meer na. Hij denkt dat de korting 10% is en rekent daarmee verder. Commentaar wordt niet uitgevoerd, dus niemand merkt dat het niet klopt. Daarom: verander je de code, verander dan ook het commentaar.
 
 ## Opdracht 3
 
-**a.**
+**a.** (T1)
 
 | oude naam of getal | nieuwe naam |
 | --- | --- |
@@ -117,7 +117,7 @@ Bij 4 mag een leerling ook "overbodig" zeggen met als reden dat de naam het al z
 
 Andere namen zijn goed als ze zeggen wat het is. Let op de functienaam (een werkwoord) en op de hoofdletters bij de constanten.
 
-**b, c en d.**
+**b, c en d.** (T1)
 
 ```python
 DAGPRIJS = 9
@@ -147,11 +147,11 @@ Veelgemaakte fouten:
 - `dagen >= KORTING_NA_DAGEN` typen in plaats van `>`. De twee tests laten dat niet zien; `bereken_huur(5, False)` wel: dat moet 45 zijn.
 - `True` en `False` vervangen door `"ja"` en `"nee"`. Dan is er meer veranderd dan een naam: `if met_helm:` is bij de tekst `"nee"` ook waar.
 
-**e.** Eén regel: `DAGPRIJS = 10`. Het programma print daarna `23` (2 × 10 + 3) en `60` (7 × 10 = 70, min 10). In het oude programma moest je weten welke 9 de dagprijs is; hier stond hij er één keer, maar in een groter programma staat zo'n getal op meer plekken.
+**e.** (T2) Eén regel: `DAGPRIJS = 10`. Het programma print daarna `23` (2 × 10 + 3) en `60` (7 × 10 = 70, min 10). In het oude programma moest je weten welke 9 de dagprijs is; hier stond hij er één keer, maar in een groter programma staat zo'n getal op meer plekken.
 
 ## Opdracht 4
 
-**a.**
+**a.** (T2)
 
 ```python
 def bereken_huur(dagen, met_helm):
@@ -171,15 +171,15 @@ bereken_huur(dagen, met_helm)
 
 Het verschil: commentaar achter een `#` slaat Python over. Een docstring bewaart Python bij de functie, zodat iemand die de functie gebruikt de uitleg kan opvragen zonder de code te openen. In sommige editors sluit je het hulpscherm met de toets `q`.
 
-**b.** `met_helm`. De regel `if met_helm:` lees je als een zin: als (de huurder een fiets) met helm (wil). Bij `helm` denk je aan een ding, niet aan ja of nee. `helm_ja_nee` zegt niet welke van de twee `True` is. Namen voor `True`/`False` beginnen vaak met `is_`, `heeft_` of `met_`.
+**b.** (I) `met_helm`. De regel `if met_helm:` lees je als een zin: als (de huurder een fiets) met helm (wil). Bij `helm` denk je aan een ding, niet aan ja of nee. `helm_ja_nee` zegt niet welke van de twee `True` is. Namen voor `True`/`False` beginnen vaak met `is_`, `heeft_` of `met_`.
 
-**c.** Een naam die niet klopt is erger. Bij `t` weet de lezer dat hij moet uitzoeken wat erin zit. Bij `totaal` gelooft hij de naam en rekent hij verder met een gemiddelde alsof het een totaal is. Oplossing: een tweede vakje met een eigen naam, zoals `gemiddeld_per_dag`.
+**c.** (I) Een naam die niet klopt is erger. Bij `t` weet de lezer dat hij moet uitzoeken wat erin zit. Bij `totaal` gelooft hij de naam en rekent hij verder met een gemiddelde alsof het een totaal is. Oplossing: een tweede vakje met een eigen naam, zoals `gemiddeld_per_dag`.
 
-**d.** Nee, Python geeft geen foutmelding. Het programma rekent verder met 12 en print `27` en `74`. De hoofdletters zijn een afspraak tussen programmeurs: "dit vakje verander ik niet". Python controleert die afspraak niet.
+**d.** (T2) Nee, Python geeft geen foutmelding. Het programma rekent verder met 12 en print `27` en `74`. De hoofdletters zijn een afspraak tussen programmeurs: "dit vakje verander ik niet". Python controleert die afspraak niet.
 
 ## Opdracht 5
 
-**a.**
+**a.** (T2)
 
 | oude naam | wat is het? | nieuwe naam |
 | --- | --- | --- |
@@ -193,9 +193,9 @@ Het verschil: commentaar achter een `#` slaat Python over. Een docstring bewaart
 | `q` | de lijst met vragen (hoofdprogramma) | `vragen` |
 | `p` | de score (hoofdprogramma) | `score` |
 
-**b.** 0.5: de grens voor een voldoende, de helft goed. Bijvoorbeeld `VOLDOENDE_VANAF = 0.5`.
+**b.** (T2) 0.5: de grens voor een voldoende, de helft goed. Bijvoorbeeld `VOLDOENDE_VANAF = 0.5`.
 
-**c en d.**
+**c en d.** (T2)
 
 ```python
 VOLDOENDE_VANAF = 0.5
@@ -228,7 +228,7 @@ Let op: de teksten `"tekst"` en `"antwoord"` tussen de rechte haken zijn geen na
 
 ## Opdracht 6
 
-De drie getallen met een betekenis in het cijferrapport: 5.5 (de grens voor een onvoldoende), 6 (het gemiddelde dat je nodig hebt) en 2 (het aantal onvoldoendes dat mag). Bijvoorbeeld `ONVOLDOENDE_ONDER = 5.5`, `GEMIDDELDE_VOOR_OVER = 6` en `MAX_ONVOLDOENDES = 2`. Het programma moet daarna nog steeds `Gemiddelde: 6.2`, `Onvoldoendes: 2` en `Over` printen.
+(T2) De drie getallen met een betekenis in het cijferrapport: 5.5 (de grens voor een onvoldoende), 6 (het gemiddelde dat je nodig hebt) en 2 (het aantal onvoldoendes dat mag). Bijvoorbeeld `ONVOLDOENDE_ONDER = 5.5`, `GEMIDDELDE_VOOR_OVER = 6` en `MAX_ONVOLDOENDES = 2`. Het programma moet daarna nog steeds `Gemiddelde: 6.2`, `Onvoldoendes: 2` en `Over` printen.
 
 ## Controlemomenten in de les
 
@@ -243,7 +243,7 @@ De drie getallen met een betekenis in het cijferrapport: 5.5 (de grens voor een 
 
 ## Exit-ticket
 
-1. Bijvoorbeeld `bereken_prijs_met_btw(prijs, aantal)`. Goed als de functienaam een werkwoord heeft en de twee parameters zeggen wat erin zit. Een leerling die ook `BTW = 1.21` als constante noemt, heeft doel 1 helemaal.
-2. Nee. Het zegt wat er al staat (en het gebruikt de onduidelijke namen). Nuttig zou zijn: wat 1.21 betekent.
-3. Constanten, functies, hoofdprogramma.
+1. (T1) Doel 1. Bijvoorbeeld `bereken_prijs_met_btw(prijs, aantal)`. Veelgemaakte fouten: alleen de functie een naam geven, of namen als `prijs1`. Goed als de functienaam een werkwoord heeft en de twee parameters zeggen wat erin zit. Een leerling die ook `BTW = 1.21` als constante noemt, heeft doel 1 helemaal.
+2. (T2) Doel 2. Nee. Het zegt wat er al staat (en het gebruikt de onduidelijke namen). Nuttig zou zijn: wat 1.21 betekent.
+3. (R) Doel 3. Constanten, functies, hoofdprogramma. Veelgemaakte fout: het hoofdprogramma bovenaan.
 4. Eigen antwoord.

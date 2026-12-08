@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Zo tellen we in deze les:
 
 - Een **vergelijking** is: twee getallen bekijken en zeggen welke groter is. Ook als het antwoord "nee" is, telt het.
@@ -77,7 +79,7 @@ Dit was de tabel uit de les, voor 8 getallen (v = vergelijkingen, w = wissels):
 | omgekeerd | 28 v, 4 w | 28 v, 28 w |
 | 5 2 7 1 8 3 6 4 | 28 v, 5 w | 18 v, 13 w |
 
-**a.** Voorspel eerst. Vul de tabel in met wat jij denkt. Een schatting is genoeg: meer of minder dan 100? Meer of minder dan 1000? (Vwo: reken het uit met opdracht 4.)
+**a.** (traceren) Voorspel eerst. Vul de tabel in met wat jij denkt. Een schatting is genoeg: meer of minder dan 100? Meer of minder dan 1000? (Vwo: reken het uit met opdracht 4.)
 
 | rij van 100 | selection sort: vergelijkingen | selection sort: wissels | insertion sort: vergelijkingen | insertion sort: wissels |
 | --- | --- | --- | --- | --- |
@@ -85,16 +87,16 @@ Dit was de tabel uit de les, voor 8 getallen (v = vergelijkingen, w = wissels):
 | omgekeerd | | | | |
 | door elkaar | | | | |
 
-**b.** Voer het programma uit en schrijf de echte getallen eronder. Welke voorspelling klopte niet?
+**b.** (traceren) Voer het programma uit en schrijf de echte getallen eronder. Welke voorspelling klopte niet?
 
-**c.** Voer het programma nog een keer uit. Welke getallen veranderen? Waarom juist die?
+**c.** (uitleggen) Voer het programma nog een keer uit. Welke getallen veranderen? Waarom juist die?
 
-**d.** Bij "door elkaar" doet insertion sort ongeveer de helft van het ergste geval. Kun je bedenken waarom? Tip: hoe ver zakt een nieuwe kaart gemiddeld?
+**d.** (uitleggen) Bij "door elkaar" doet insertion sort ongeveer de helft van het ergste geval. Kun je bedenken waarom? Tip: hoe ver zakt een nieuwe kaart gemiddeld?
 
 ## Opdracht 6: extra
 
 Een rij van 100 getallen staat bijna goed: alleen 50 en 51 zijn verwisseld.
 
-**a.** Voorspel voor beide algoritmen het aantal vergelijkingen en wissels.
+**a.** (traceren) Voorspel voor beide algoritmen het aantal vergelijkingen en wissels.
 
-**b.** Voeg in `maak_rij` een soort `"bijna"` toe die zo'n rij maakt, en zet hem in het lijstje van het hoofdprogramma. Klopte je voorspelling?
+**b.** (schrijven) Voeg in `maak_rij` een soort `"bijna"` toe die zo'n rij maakt, en zet hem in het lijstje van het hoofdprogramma. Klopte je voorspelling?

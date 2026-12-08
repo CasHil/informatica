@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Afspraken voor diagrammen en BNF:
 
 - Een **ovaal** (in tekst: `( x )`) is een terminal. Een **rechthoek** (in tekst: `[ x ]`) is een nonterminal.

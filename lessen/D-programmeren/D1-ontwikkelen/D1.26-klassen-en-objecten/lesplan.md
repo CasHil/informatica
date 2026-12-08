@@ -16,13 +16,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. van een gegeven klasse objecten maken (`noor = Speler("Noor")`), een attribuut lezen met een punt (`noor.levens`), en uitleggen wat `__init__` doet op het moment dat het object wordt gemaakt;
-2. een methode schrijven en aanroepen, en bij een aanroep zeggen welk object `self` is (bij `noor.raak()` is dat het object van `noor`);
-3. voorspellen wat een programma met twee of meer objecten van dezelfde klasse print: elk object heeft zijn eigen attributen.
+1. van een gegeven klasse objecten **maken** (`noor = Speler("Noor")`) en een attribuut lezen met een punt (`noor.levens`) (toepassen). Je laat het zien door de regel te schrijven die een speler met een gegeven naam maakt (controlemoment 1 en exit-ticket vraag 1);
+2. een methode **schrijven** en bij een aanroep zeggen welk object `self` is (toepassen; bij `noor.raak()` is dat het object van `noor`). Je laat het zien door een methode te schrijven en bij een aanroep `self` aan te wijzen (controlemoment 2, opdracht 1a en 1b en exit-ticket vraag 2);
+3. **voorspellen** wat een programma met twee of meer objecten van dezelfde klasse print: elk object heeft zijn eigen attributen (toepassen). Je laat het zien door de uitvoer op te schrijven (controlemoment 3 en 4 en exit-ticket vraag 3).
 
 Waarom dit ertoe doet: in het practicum had bijna iedereen dingen met eigenschappen (spelers, vragen, producten) en losse functies die daar iets mee deden. In een groter programma raakt dat uit elkaar: niemand bewaakt dat elk ding dezelfde eigenschappen heeft, en je moet zelf onthouden welke functie bij welk ding hoort. Een klasse zet de gegevens en de functies die erbij horen op één plek. Bijna alle grote programma's zijn zo opgebouwd, en alles wat de leerlingen al gebruikten met een punt (`lijst.append`, `tekst.lower`, `bestand.write`) blijkt zo te werken.
 
-De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de leerlingen schrijven eerst zelf een functie die spelers maakt, en zien zelf dat alle functies dezelfde eerste parameter hebben. Daarna krijgt het een naam.
+De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de leerlingen schrijven eerst zelf een functie die spelers maakt, en zien zelf dat alle functies dezelfde eerste parameter hebben. Daarna krijgt het een naam. De slide toont per doel het werkwoord en het criterium.
 
 Vaste woorden in deze les: een **klasse** is de mal (het woord "mal" gebruik ik als beeld, "klasse" als vakterm). Een **object** is één ding dat met de mal is gemaakt. Een **attribuut** is een eigenschap van een object (`noor.levens`); het meervoud is attributen. Een **methode** is een functie in een klasse (het woord uit D1.15; meervoud methoden). Een object teken ik als een **kaart**, zoals de dictionary in D1.17, met **naamkaartjes** eraan (D1.13). Ik zeg "een object maken", niet "instantiëren".
 
@@ -44,6 +44,8 @@ Vaste woorden in deze les: een **klasse** is de mal (het woord "mal" gebruik ik 
 | 0:46 | Afsluiting | 15, 16 | Exit-ticket, vooruitblik | Vult briefje in |
 
 Optelling: 3 + 8 + 1 + 3 + 4 + 2 + 4 + 2 + 3 + 6 + 10 + 4 = 50 minuten.
+
+Het langste stuk uitleg achter elkaar zijn slide 7 en 8 samen: 7 minuten (0:12 tot 0:19), met bij elke klik een vraag aan de klas.
 
 Loopt de les uit: eerst vervalt op slide 7 het hardop nalopen van klik 3 en 4 (ik klik ze door en zeg alleen "dit komt zo"; scheelt een minuut). Daarna vervalt opdracht 1b uit de begeleide inoefening: ik geef de methode `genees` dan kant en klaar op het bord (scheelt twee minuten). Is dat niet genoeg, dan kort ik het zelfstandig werken in tot zeven minuten; opdracht 3b en 5a worden dan ook voor de verdiepingsroute huiswerk. Stap 3 (slide 10 en 11), controle 3 en het exit-ticket sla ik nooit over: D1.27 rekent erop dat de leerlingen weten wat `self` is.
 
@@ -67,6 +69,7 @@ Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk o
 - Wie C (1) kiest, telt twee keer af.
 - Wie D (een foutmelding) kiest, denkt dat een functie niet bij een dictionary van het hoofdprogramma kan.
 - Vervolgvraag, mondeling: "Bij welk ding hoort de functie `raak`?" Bij een speler. "Waar zie je dat aan?" Aan de parameter. Dat antwoord heb ik bij het ontdekken nodig.
+- Tweede vraag, mondeling, uit C5.1 (een eerdere unit): "Een tabel met leerlingen is een lijst van dictionaries. Wat is dan een rij, en wat is een kolom?" Een rij is één dictionary, dus één ding. Een kolom is één sleutel, dus één eigenschap. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie dit niet weet, ziet een dictionary nog niet als één ding met eigenschappen: ik teken dan de kaart van Noor met zijn sleutels. Een object blijkt straks zo'n rij te zijn.
 
 Valt deze vraag tegen (minder dan 80% goed), dan teken ik de kaart van Noor op het bord met twee naamkaartjes eraan, `noor` en `speler`, en loop ik regel 2 na. Zonder dit beeld is `self` straks niet te volgen.
 
@@ -99,9 +102,15 @@ Bewust niet in deze les: overerving, attributen van de klasse zelf, `__str__` (a
 3. Nog op slide 4, vraag d van het werkblad (1 minuut): "Kijk naar `raak` en `leeft`. Wat hebben ze gemeen?" Ze krijgen allebei een speler als eerste parameter: het zijn functies van een speler. "En `maak_speler`?" Die hoort er ook bij.
 4. Slide 5 (1 minuut). De ontdekking in één zin: één mal voor alle spelers, met hun functies erbij. Python heeft daar een vorm voor. Die heet een klasse.
 
+**Wat de klas voorspelt bij de animaties (slide 7, 8 en 10).** Op slide 7 zegt de klas voor elke klik welke regels rechts bij elkaar horen. Op slide 8 voorspelt ze voor klik 7 wat er bij komt, en op slide 10 zegt ze bij elke aanroep wie `self` is. Ik zeg waarop ze moet letten: aan welke kaart hangt het kaartje `self`? Na slide 10 verklaart een leerling waarom de kaart van `daan` niet verandert bij `noor.raak()`.
+
+**Verbinding:** op slide 7 zet ik het programma van de klas naast dezelfde klasse (van weergave naar weergave), en op slide 8 teken ik het object als dezelfde kaart als de dictionary uit D1.17.
+
 Ik noem tot slide 5 de woorden klasse en object niet. Vragen die helpen: "Hoe weet je zeker dat de vierde speler ook goed wordt gemaakt?", "Wie controleert dat?".
 
 ## Voordoen (hardop denken)
+
+Bij code loop ik elke regel na en noem ik de waarden hardop: de naam, het aantal levens en aan welke kaart `self` hangt. Zie ik leerlingen afhaken (ze kijken weg of kunnen niet zeggen aan welke kaart `self` hangt), dan stop ik, stel ik de vaste vraag aan een leerling die ik met een naamstokje kies en ga ik één klik terug.
 
 **Slide 7, 3 minuten: twee keer hetzelfde programma.** Links het programma dat de klas net schreef, rechts de klasse. Eén klik per paar regels. Voor elke klik vraag ik: "Welke regels rechts horen hierbij?"
 
@@ -144,7 +153,7 @@ Na klik 7 vraag ik: "Ik typ nu `daan.raak()`. Aan welke kaart hangt self dan?" A
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Stap 4 leg ik uit op slide 10 (klik 5 en 7: de kaart van daan verandert niet, elk object heeft eigen waarden); slide 12 controleert dat en daarna zeg ik de regel. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. De voorspellingen bij het ontdekken en op slide 8 (klik 7) zijn geen controlemomenten.
+Vier controlemomenten. Stap 4 leg ik uit op slide 10 (klik 5 en 7: de kaart van daan verandert niet, elk object heeft eigen waarden); slide 12 controleert dat en daarna zeg ik de regel. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken. De voorspellingen bij het ontdekken en op slide 8 (klik 7) zijn geen controlemomenten.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -174,22 +183,33 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 14, 10 minuten.** Alleen starten als moment 2 en 4 goed gingen. Anders doe ik 1c samen op het bord met twee kaarten en kort ik het zelfstandig werken in; wat dan niet lukt, wordt huiswerk.
+**Slide 14, 10 minuten.** Begin pas als moment 2 en 4 goed gingen. Anders doe ik 1c samen op het bord met twee kaarten en kort ik het zelfstandig werken in; wat dan niet lukt, wordt huiswerk.
 
-| Opdracht | Inhoud | Basisroute | Verdiepingsroute |
-| --- | --- | --- | --- |
-| 2 | Een klasse `Huisdier` lezen op papier: objecten tellen, uitvoer voorspellen, `self` aanwijzen, een `TypeError` uitleggen | in de les | overslaan |
-| 3a | Een klasse `Rekening` schrijven op de computer, met `stort` | in de les | in de les |
-| 3b | `neem_op`: opnemen met een regel | huiswerk | in de les |
-| 3c | Een methode `overzicht` | huiswerk | huiswerk |
-| 4 | Van dictionary naar klasse: een klasse `Nummer` en een lijst met objecten | huiswerk | huiswerk |
-| 5a | Waarom een methode en geen losse toekenning | overslaan | in de les |
-| 5b | Wat een tikfout in een attribuut doet | overslaan | huiswerk |
-| 5c | `__str__`: een object printen | overslaan | huiswerk |
-| 6 | Een klasse `Dobbelsteen` met `random` | overslaan | huiswerk |
-| 7 | Een speler met een rugzak (een lijst als attribuut) | extra | extra |
+De instructie telt mee in de tien minuten en staat ook op de slide:
+
+- Wat: basisroute opdracht 2, dan 3a; verdiepingsroute 3a, 3b, dan 5a.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: tien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 7.
+
+| Opdracht | Soort | Inhoud | Basisroute | Verdiepingsroute |
+| --- | --- | --- | --- | --- |
+| 2 | vastzetting | Een klasse `Huisdier` lezen op papier: objecten tellen, uitvoer voorspellen, `self` aanwijzen, een `TypeError` uitleggen | in de les | overslaan |
+| 3a | synthese | Een klasse `Rekening` schrijven op de computer, met `stort` | in de les | in de les |
+| 3b | verdieping | `neem_op`: opnemen met een regel | huiswerk | in de les |
+| 3c | vastzetting | Een methode `overzicht` | huiswerk | huiswerk |
+| 4 | synthese | Van dictionary naar klasse: een klasse `Nummer` en een lijst met objecten | huiswerk | huiswerk |
+| 5a | verdieping | Waarom een methode en geen losse toekenning | overslaan | in de les |
+| 5b | verdieping | Wat een tikfout in een attribuut doet | overslaan | huiswerk |
+| 5c | verdieping | `__str__`: een object printen | overslaan | huiswerk |
+| 6 | synthese | Een klasse `Dobbelsteen` met `random` | overslaan | huiswerk |
+| 7 | synthese | Een speler met een rugzak (een lijst als attribuut) | extra | extra |
 
 Wat de leerling in tien minuten doet. Basisroute: opdracht 2 op papier (5 minuten), daarna 3a (5 minuten). Verdiepingsroute: 3a en 3b (7 minuten), daarna 5a (3 minuten). Het is voor iedereen de eerste klasse die ze zelf typen, dus meer past er niet in. Wie 3a niet afkrijgt, maakt hem thuis af.
+
+Wie bij moment 2 of 4 nog onder de balk zat, werkt de eerste minuten met mij aan opdracht 2, de makkelijkste, en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 en 3a vraag ik "Wat is je volgende stap?", bij 3b en 5a "Hoe controleer je dat?".
 
 Wie welke route neemt: ik wijs de basisroute aan voor wie bij moment 2 of 4 twijfelde, de rest kiest zelf.
 
@@ -208,6 +228,8 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel 
 
 Na de les sorteer ik de briefjes op vraag 2. Wie `trucs = trucs + 1` schrijft zonder `self.`, of bij `self` "de klasse" of "alle honden" antwoordt, ziet `self` nog niet als één object. Die leerlingen krijgen bij de ophaalvraag van D1.27 als eerste de beurt bij de vervolgvraag; dat staat ook in het lesplan van D1.27.
 
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: goed … %, `trucs = trucs + 1` zonder `self.` … %, "self is de klasse" of "alle honden" … %. Vraag 3: 0 … %, 2 … %, anders … %. Is bij vraag 2 minder dan 80% goed, dan stel ik aan het begin van D1.27 de vervolgvraag over `self` eerst aan de leerlingen die hier vastliepen.
+
 Slide 16 is de vooruitblik: één speler kan nu voor zichzelf zorgen. Maar een spel heeft teams. Kan een object andere objecten vasthouden?
 
 ## Differentiatie havo/vwo
@@ -216,29 +238,35 @@ Deze les is alleen voor vwo. Havo slaat D1.26, D1.27 en D1.28 over en gaat na he
 
 Binnen vwo zijn er twee routes in het zelfstandig werken:
 
-- **Basisroute:** een klasse lezen (opdracht 2), een kleine klasse schrijven met een `__init__` en twee methoden (opdracht 3; in de les 3a, thuis 3b en 3c), en thuis een dictionary uit D1.17 ombouwen tot een klasse (opdracht 4). Dat is wat doel 1 tot en met 3 vragen.
-- **Verdiepingsroute:** slaat de leesopdracht over en onderzoekt waar een klasse wel en niet tegen beschermt (opdracht 5). Een methode kan een regel bewaken (levens nooit onder 0), maar Python verbiedt niemand om het attribuut rechtstreeks te veranderen, en een tikfout in een attribuut maakt stil een nieuw attribuut, net als bij een dictionary. Thuis `__str__` (5c) en een klasse die een bibliotheek gebruikt (opdracht 6, met `random` uit D1.21).
-- **Sneller klaar (beide):** opdracht 7, een speler met een lijst als attribuut. Dat is de aanloop naar D1.27.
+- **Basisroute:** een klasse lezen (opdracht 2, vastzetting), een kleine klasse schrijven met een `__init__` en twee methoden (opdracht 3, synthese; in de les 3a, thuis 3b en 3c), en thuis een dictionary uit D1.17 ombouwen tot een klasse (opdracht 4, synthese). Dat is wat doel 1 tot en met 3 vragen.
+- **Verdiepingsroute:** slaat de leesopdracht over en onderzoekt waar een klasse wel en niet tegen beschermt (opdracht 5, verdieping). Een methode kan een regel bewaken (levens nooit onder 0), maar Python verbiedt niemand om het attribuut rechtstreeks te veranderen, en een tikfout in een attribuut maakt stil een nieuw attribuut, net als bij een dictionary. Thuis `__str__` (5c) en een klasse die een bibliotheek gebruikt (opdracht 6, synthese, met `random` uit D1.21).
+- **Sneller klaar (beide):** opdracht 7 (synthese), een speler met een lijst als attribuut. Dat is de aanloop naar D1.27.
 - **Meer steun nodig:** bij elke aanroep een geel plakbriefje "self" op de goede kaart leggen. De kaarten van de objecten tekent de leerling zelf, zoals bovenaan het werkblad.
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| De klasse is zelf een speler | `Speler.raak()`, of antwoord A bij moment 2 | Slide 8, klik 1: na `class` is er nog geen enkele kaart. De mal is geen koekje |
-| `self` moet je zelf meegeven | Antwoord B bij moment 1; `noor.raak(noor)` | Slide 10, klik 4: het object voor de punt wordt `self` |
-| `self` is een vast object, of alle objecten tegelijk | Antwoord B bij moment 2; "alle honden" in het exit-ticket | De vraag "Wie staat er voor de punt?"; het gele plakbriefje dat per aanroep verhuist |
-| In een methode kun je een attribuut zonder `self.` gebruiken | `levens = levens - 1` in `raak`; een `UnboundLocalError` of `NameError` | "Van welke speler?" Zonder `self.` is het een tijdelijk vakje in het kader van de methode (D1.12), dat verdwijnt |
-| Twee objecten met dezelfde waarden zijn hetzelfde object | Antwoord A bij moment 3 | Slide 12: twee kaarten, elk een eigen naamkaartje |
-| `__init__` roep je zelf aan | Antwoord C bij moment 1; `noor.__init__("Noor")` | Slide 8, klik 2 en 3: je roept de klasse aan, Python roept `__init__` aan |
-| Een klasse beschermt tegen elke fout | Zegt dat een tikfout in een attribuut nu een foutmelding geeft | Opdracht 5b (verdieping): `noor.leven = 2` maakt stil een nieuw attribuut. Wat de klasse wel regelt: elk object begint compleet |
-| Een object is een dictionary met een andere naam | `noor["levens"]`; antwoord D bij moment 1 | Slide 7: zelfde idee, andere schrijfwijze. Een object heeft daarbij eigen methoden |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Klasse | klasse | De mal waarmee je objecten maakt | `class Speler:` | `noor`, dat is een object |
+| Object | object | Eén ding dat met de mal is gemaakt, als kaart met een naamkaartje | `noor = Speler("Noor")` | De klasse `Speler` zelf |
+| `self` | `self` | Het object voor de punt, bij een aanroep van een methode | Bij `daan.raak()` is `self` het object van `daan` | De klasse, of alle objecten tegelijk |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| De klasse is zelf een speler | `Speler.raak()`, of antwoord A bij moment 2 | Ik zeg "klasse" voor de mal en "object" voor een kaart, en wissel die woorden niet af | Slide 8, klik 1: na `class` is er nog geen enkele kaart. De mal is geen koekje | Hypothese |
+| `self` moet je zelf meegeven | Antwoord B bij moment 1; `noor.raak(noor)` | Op slide 8 (klik 3) zeg ik dat Python `self` zelf invult | Slide 10, klik 4: het object voor de punt wordt `self` | Hypothese |
+| `self` is een vast object, of alle objecten tegelijk | Antwoord B bij moment 2; "alle honden" in het exit-ticket | De vaste vraag "Wie staat er voor de punt?" bij elke aanroep op slide 10 | Het gele plakbriefje dat per aanroep verhuist | Hypothese |
+| In een methode kun je een attribuut zonder `self.` gebruiken | `levens = levens - 1` in `raak`; een `UnboundLocalError` of `NameError` (opdracht 3, tijdens het rondlopen) | Op slide 10 (klik 5) zeg ik hardop "self.levens: de levens op de kaart van self" | "Van welke speler?" Zonder `self.` is het een tijdelijk vakje in het kader van de methode (D1.12), dat verdwijnt | Hypothese |
+| Twee objecten met dezelfde waarden zijn hetzelfde object | Antwoord A bij moment 3 | Op slide 10 (klik 5) benoem ik dat de kaart van daan blijft zoals hij was | Slide 12: twee kaarten, elk een eigen naamkaartje | Hypothese |
+| `__init__` roep je zelf aan | Antwoord C bij moment 1; `noor.__init__("Noor")` | Op slide 8 zeg ik dat Python `__init__` aanroept, niet de leerling | Slide 8, klik 2 en 3: je roept de klasse aan, Python roept `__init__` aan | Hypothese |
+| Een klasse beschermt tegen elke fout | Zegt dat een tikfout in een attribuut nu een foutmelding geeft (opdracht 5b; geen controlemoment) | Op slide 8 (klik 5) zeg ik alleen dat een speler zonder levens niet meer ontstaat | Opdracht 5b (verdieping): `noor.leven = 2` maakt stil een nieuw attribuut. Wat de klasse wel regelt: elk object begint compleet | Hypothese |
+| Een object is een dictionary met een andere naam | `noor["levens"]`; antwoord D bij moment 1 | Op slide 7 zeg ik dat het dezelfde kaart is in een andere schrijfwijze, mét eigen methoden | Slide 7: zelfde idee, andere schrijfwijze. Een object heeft daarbij eigen methoden | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- D1.26` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, briefjes voor het exit-ticket, een paar gele plakbriefjes met "self" erop.
-- Computers met Python (bijvoorbeeld Thonny) voor opdracht 3, 4, 5, 6 en 7. De opdracht Ontdekken en opdracht 1 en 2 zijn op papier.
+- Wisbordjes en stiften (de controlemomenten, doel 1 tot en met 3), briefjes voor het exit-ticket, een paar gele plakbriefjes met "self" erop (herstel bij moment 2, doel 2).
+- Computers met Python (bijvoorbeeld Thonny) voor opdracht 3, 4, 5, 6 en 7 (zelf een klasse schrijven en testen, doel 2). De opdracht Ontdekken en opdracht 1 en 2 zijn op papier.
 - De foutmelding op slide 4 (`KeyError: 'levens'`) is in elke versie van Python 3 gelijk. De meldingen in het werkblad en de antwoorden zijn die van Python 3.11 en nieuwer (nagelopen met Python 3.13). Wat op oudere versies anders is: tot en met Python 3.9 staat er `__init__() missing 1 required positional argument: 'soort'` en `stort() takes 1 positional argument but 2 were given`, zonder de naam van de klasse ervoor; vanaf 3.10 staat die er wel (`Huisdier.__init__()`, `Rekening.stort()`). Vanaf 3.11 staat er in het venster boven de melding ook een regel met `~` en `^` onder het stuk code waar het misging.
 - Slide 7 gebruikt het eigen onderdeel `Vertaal` (twee programma's naast elkaar, per klik lichten de regels op die bij elkaar horen). Slide 8 en 10 gebruiken het gedeelde onderdeel `ObjectSpoor` (in `addon/components/`): de code met de regel die nu draait, en elk object als kaart met naamkaartjes. Hetzelfde onderdeel staat in D1.27. Het beeld hangt alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.

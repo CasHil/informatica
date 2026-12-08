@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 In deze les is een **voorstel** een mogelijke oplossing (een groep getallen, een rondreis, een kleuring). **Controleren** is nagaan of één voorstel klopt. **P** is een probleem dat je zelf snel oplost. **NP** is een probleem waarvan je een voorstel snel kunt controleren. Snel betekent: polynomiaal.
 
 ## Opdracht 1: voorstel, controle en soort (iedereen, 6 minuten)

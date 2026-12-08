@@ -34,6 +34,7 @@ De korte namen (geheim, kloppend, bereikbaar) staan nu bij de opties: ze worden 
 Goed: B, integriteit: de gegevens kloppen niet meer. Wie A kiest, denkt dat "niemand merkt het" geheim betekent: vraag "Heeft iemand het cijfer gelezen of veranderd?"
 Wie C kiest: vraag "Kon je erbij?"
 Minder dan 80% goed: de drie woorden met korte uitleg op het bord (geheim, kloppend, bereikbaar), dan door.
+Mondelinge ophaalvraag uit D1.4: "Wat geeft (100 - 99) / 100 in Python?" (0.01). Ik wacht drie seconden, kies een leerling met een naamstokje en laat een tweede leerling in eigen woorden zeggen welke volgorde Python rekent. Wie het niet weet, is nog niet klaar voor slide 12: ik reken die som dan eerst op het bord, haakjes eerst.
 Overgang: "Allemaal belangrijk. Maar even belangrijk? Dat gaan we uitzoeken."
 -->
 
@@ -74,15 +75,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Per eigenschap hoog, midden of laag kiezen, met reden
-- Bij een maatregel zeggen wat omhoog en omlaag gaat
-- De uitvaltijd uit een percentage berekenen
+- Kiezen: hoog, midden of laag, met reden
+- Noemen: wat omhoog en omlaag gaat
+- Berekenen: de uitvaltijd uit een percentage
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). Bewust na de ontdekking: de klas heeft zelf gezien dat de verdeling per systeem verschilt.
 Waarom dit ertoe doet: wie alles even zwaar neemt, geeft geld en moeite uit aan de verkeerde plek. En een maatregel die één eigenschap beschermt, kan een andere schaden.
+Per doel zeg ik het werkwoord en het criterium: kiezen (bij de webagenda een niveau met reden), noemen (bij een maatregel omhoog en omlaag), berekenen (de uitvaltijd bij 99,9% en 99,99%).
 Dit sluit aan op N1.1: een aanvaller wil een activum; vandaag kijken we welke eigenschap van dat activum het zwaarst telt.
 -->
 
@@ -136,7 +138,7 @@ clicks: 3
 
 <!--
 UITLEG stap 2 (0:15 tot 0:19). Eén nieuw idee: een afweging. Het dossier op de spoedeisende hulp. Alle niveaus zijn een schatting om de afweging te laten zien, geen meting.
-Eerst voorspellen bij elke klik: "Wat gaat omhoog? Wat gaat omlaag?" Dan klikken.
+Eerst voorspellen bij elke klik: "Wat gaat omhoog? Wat gaat omlaag?" Dan klikken. De klas let op de balken die veranderen; een leerling verklaart waarom de ene balk zakt.
 Klik 1: sms-code. Geheim omhoog. Bereikbaar omlaag: een arts met een bewusteloze patiënt heeft zijn telefoon niet bij de hand of geen bereik.
 Klik 2: alleen de eigen arts. Geheim nog hoger, maar bereikbaar bijna weg: de dienstdoende arts mag er niet bij. Zeg: "Veilig is niet hetzelfde als goed."
 Klik 3: noodtoegang met logboek. Iedereen mag er bij nood bij, maar alles wordt vastgelegd en achteraf bekeken. Geheim iets lager dan de strengste stand, bereikbaar weer hoog, en kloppend omhoog doordat je kunt zien wie iets deed.
@@ -189,7 +191,7 @@ clicks: 3
 ]" />
 
 <!--
-UITLEG stap 3, vervolg (0:22 tot 0:24). Per rij eerst iedereen op het wisbordje: hoeveel uur? Dan klikken.
+UITLEG stap 3, vervolg (0:22 tot 0:24). Per rij eerst iedereen op het wisbordje: hoeveel uur? Dan klikken. De klas let op hoe elke extra negen de uitval tien keer kleiner maakt; een leerling verklaart waarom 99% toch ruim drie dagen is.
 Rekenen: een jaar heeft 365 × 24 = 8760 uur. Bij 99% valt 1% uit: 8760 × 0,01 = 87,6 uur. Bij 99,9%: 0,1%, dus 8,76 uur. Bij 99,99%: 0,01%, dus 0,876 uur, ongeveer 52,6 minuten.
 Zeg: "Elke extra negen maakt de uitval tien keer kleiner. Dat kost ook tien keer meer moeite en geld." Dat is weer een afweging.
 Wie de uitkomsten ver ernaast schat, denkt dat 99% bijna 100% is: ja, maar 1% van een jaar is nog steeds ruim drie dagen.
@@ -219,7 +221,7 @@ Uitvoer: <b>87.6</b> en <b>8.76</b>
 
 <!--
 UITLEG stap 3, vervolg (0:24 tot 0:25). Drie ideeën van eerder: een functie met een parameter en return (D1.11), rekenen met haakjes (D1.4), round() om afrondfouten te verbergen (decimale getallen hebben soms een staartje; zonder round staat er 8.759999999999502).
-Laat eerst voorspellen wat er verschijnt, dan klikken. De uitvoer gebruikt een punt als decimaalteken: dat is Python, geen fout.
+Laat eerst voorspellen wat er verschijnt, dan klikken. Ik loop de code regel voor regel na en zeg de waarden hardop: percentage is 99, een jaar is 365 keer 24 is 8760 uur, 100 min 99 is 1, 8760 keer 1 gedeeld door 100 is 87,6. Haakt iemand af, dan reken ik dezelfde som op het bord en loop ik de code nog een keer na. Dit is dezelfde som als op slide 11. De uitvoer gebruikt een punt als decimaalteken: dat is Python, geen fout.
 -->
 
 ---
@@ -288,14 +290,23 @@ Minder dan 80% goed: opdracht 1b (ingevulde afwegingen) samen doen voor het zelf
 
 - Havo: opdracht 2 en 3
 - Vwo: opdracht 2, 3 en 7
-- Vond je 1 lastig? Begin met 1b
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Lastig? Begin met 1b. Klaar? Opdracht 6.
+
+</div>
 
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:46). Alleen starten als controle 3 en 5 goed gingen; anders eerst opdracht 1b klassikaal.
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 3 en 5 goed gingen; anders eerst opdracht 1b klassikaal.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Wie bij controle 3 of 5 fout had, werkt eerst met mij aan opdracht 1b. Daarna loop ik rond, eerst langs de leerlingen die bij de wisbordjes twijfelden, en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Havo: opdracht 2 (maatregelen en afwegingen, 5 minuten) en 3 (uitvaltijd uitrekenen, 6 minuten). Vwo: opdracht 2 (4 minuten), 3 (4 minuten) en 7 (twee onderdelen na elkaar, 3 minuten).
-Opdracht 4, 5 en 6 hebben een computer nodig of zijn extra: huiswerk. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Opdracht 4, 5 en 6 hebben een computer nodig of zijn extra: huiswerk.
 -->
 
 ---
@@ -309,7 +320,7 @@ Opdracht 4, 5 en 6 hebben een computer nodig of zijn extra: huiswerk. Ik loop ee
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 1: geheim hoog (medische gegevens), kloppend hoog (verkeerde medicijnen), bereikbaar midden of hoog: reden telt (doel 1). 2: geheim omhoog; bereikbaar omlaag want sleutel kwijt is alles kwijt (doel 2). 3: ongeveer 53 minuten (52,6) (doel 3).
-Ik sorteer de briefjes na de les op vraag 2: wie "alles omhoog" zegt, krijgt aan het begin van N1.3 één voorbeeld van mij op het bord.
+Na de les noteer ik per antwoord het percentage (goed … %, fout … %). Is minder dan 80% goed bij vraag 2, dan geef ik aan het begin van N1.3 één voorbeeld van mij op het bord.
 -->
 
 ---

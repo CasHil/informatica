@@ -38,6 +38,7 @@ Goed is B: 2 past 3 keer in 7, er blijft 1 over.
 Wie A kiest, deelt gewoon (7 / 2). Wie C kiest, geeft de hele keren (7 // 2). Wie D kiest, denkt dat 7 precies deelbaar is.
 Vervolgvraag, mondeling: "En als je 8 typt?" 0. "Dus aan de rest zie je of een getal even is. Dat gebruiken we straks."
 Brug: "Dit programma doet bij elke invoer dezelfde regels. Vandaag verandert dat."
+Tweede vraag mondeling, uit S.1: "Bij de puzzel met de wolf, de geit en de kool zei je van elke toestand of die was toegestaan. Welke twee antwoorden kon je geven?" (ja of nee). Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
 -->
 
 ---
@@ -73,7 +74,7 @@ const op = '>='
 />
 
 <!--
-ONTDEKKEN (0:06 tot 0:09). Dit is wat de klas net deed, nu als beeld. Eerst voorspellen, dan klikken.
+ONTDEKKEN (0:06 tot 0:09). Dit is wat de klas net deed, nu als beeld. Eerst voorspellen, dan klikken. Ik zeg waar de klas op let: welke weg elke bezoeker neemt en wat er bij 140 gebeurt. Een leerling verklaart waarom 140 dezelfde weg neemt als 150.
 Drie bezoekers, elk drie klikken: de bezoeker komt aan, de vraag wordt gesteld, de bezoeker neemt een weg.
 Voor de derde klik van elke bezoeker vraag ik: "Links of rechts?" De klas wijst.
 Bij 140 wacht ik extra lang: dit is het grensgeval van net.
@@ -101,14 +102,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Vergelijkingen uitrekenen tot True of False
-- Voorspellen welke regels een programma uitvoert
-- Zelf een programma laten kiezen
+- Bepalen: True of False bij een vergelijking
+- Voorspellen: welke regels draaien
+- Schrijven: een programma met if en else
 
 </Stagger>
 
 <!--
 DOELEN (0:10 tot 0:11). De doelen komen bewust na het poortje: de leerlingen hebben dan zelf al gekozen op een vraag.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: bijna elk programma kiest. Klopt het wachtwoord? Is er nog saldo? Heb je het level gehaald? Zonder keuzes doet een programma voor iedereen hetzelfde.
 -->
 
@@ -132,7 +134,7 @@ Rij 1 en 2 zijn het poortje van net: ja heet in Python True, nee heet False. Met
 Rij 3 is de valkuil: > betekent groter dan. 140 is niet groter dan 140. Vergelijk met rij 1: daar staat >=.
 Rij 4: != lees je als "is niet gelijk aan". 7 is niet gelijk aan 5, dus dat is waar.
 De tekens <= en < werken net zo, die staan op het werkblad. Het is-gelijk-teken komt op de volgende slide.
-Minder dan 80% goed bij rij 3: op het bord 140 >= 140 en 140 > 140 onder elkaar, klas zegt de uitkomst.
+Heeft minder dan 80% rij 3 goed, zet dan op het bord 140 >= 140 en 140 > 140 onder elkaar en laat de klas de uitkomst zeggen.
 Bewust nog niet: het type heet bool. Die naam noem ik één keer, meer niet.
 -->
 
@@ -186,7 +188,7 @@ Goed is D: 15 is niet gelijk aan 16, dus False.
 Wie B kiest, leest == als =: "er komt 16 in het vakje". Terug naar de vorige slide: twee tekens is een vraag.
 Wie A kiest, denkt dat een vergelijking de waarde van het vakje teruggeeft.
 Wie C kiest, weet dat er True of False uitkomt maar kijkt niet in het vakje.
-Minder dan 80% goed: nog één op het bord. In punten zit 10: wat is punten == 10? En wat zit er daarna in punten?
+Heeft minder dan 80% het goed, doe dan nog één op het bord. In punten zit 10: wat is punten == 10? En wat zit er daarna in punten?
 -->
 
 ---
@@ -214,7 +216,7 @@ const waar = 'Stap maar in!\nVeel plezier.'
 
 <!--
 UITLEG stap 3 en VOORDOEN (0:16 tot 0:20). Eén nieuw idee: if, een voorwaarde, een dubbele punt, en daaronder een blok dat inspringt. Het blok draait alleen als de voorwaarde True is.
-Ik wijs eerst drie dingen aan in de code: het woord if, de dubbele punt aan het eind van regel 2, en de vier spaties voor regel 3 en 4.
+Ik wijs eerst drie dingen aan in de code: het woord if, de dubbele punt aan het eind van regel 2, en de vier spaties voor regel 3 en 4. Ik loop de code regel voor regel na en noem de waarden hardop. Verbinding: elke regel hoort bij een plek in het diagram van slide 4.
 Klik 1 tot en met 4: ik typ 150. De hardop-denkzinnen staan in het lesplan. Voor klik 3 voorspelt de klas: links of rechts?
 Klik 5 tot en met 7: ik typ 120. Voor klik 7 vraag ik: "Welke regels slaat Python over?" Regel 3 en 4. "Hoe weet Python waar het blok ophoudt?" Regel 5 springt niet meer in.
 Vier spaties is de afspraak. In Thonny en de meeste editors komen ze vanzelf na de dubbele punt.
@@ -241,7 +243,7 @@ CONTROLE 3 (0:20 tot 0:22). Wisbordjes, tegelijk omhoog. Let op: dit is niet het
 Goed is B. Alleen regel 3 hoort bij de if. Regel 4 en 5 draaien altijd. Een bezoeker van 120 krijgt dus "Veel plezier." zonder dat hij in mag stappen.
 Wie A kiest, leest wat het programma bedoelt en niet wat er staat. De inspringing beslist, niet de betekenis van de tekst.
 Wie C kiest, denkt dat de if niets overslaat. Wie D kiest, denkt dat bij False het hele programma stopt.
-Minder dan 80% goed: terug naar de vorige slide, klik 5 tot en met 7, en dan samen aanwijzen welke regels hier inspringen.
+Heeft minder dan 80% het goed, ga dan terug naar de vorige slide (klik 5 tot en met 7) en wijs samen aan welke regels hier inspringen.
 -->
 
 ---
@@ -298,7 +300,7 @@ Goed is B: 50 > 50 is False, dus het blok onder else draait. Regel 6 springt nie
 Wie A kiest, leest > als >=. Terug naar de rij 140 > 140.
 Wie C kiest, denkt dat beide blokken draaien. Er draait er altijd precies één.
 Wie D kiest, denkt dat regel 6 bij de else hoort. Kijk naar de inspringing.
-Minder dan 80% goed: het diagram van de vorige slide op het bord tekenen voor dit programma, met 50 als balletje.
+Heeft minder dan 80% het goed, teken dan het diagram van de vorige slide op het bord voor dit programma, met 50 als balletje.
 -->
 
 ---
@@ -330,21 +332,30 @@ BEGELEIDE INOEFENING en CONTROLE 5 (0:28 tot 0:34). Op papier.
 1b (invoer 7) in tweetallen. 1c is een ander programma, dat staat op het werkblad: alleen.
 Dan klikken en op het wisbordje: de uitvoer van 1c bij invoer 10. Goed: "Level omhoog!" en daaronder "Je hebt 0 punten".
 Wie "Je hebt 10 punten" schrijft, leest >= als > of slaat regel 4 over. Wie alleen "Level omhoog!" schrijft, denkt dat regel 5 bij de if hoort.
-Minder dan 80% goed: 1c samen op het bord, regel voor regel, daarna pas zelfstandig werken.
+Heeft minder dan 80% het goed, doe dan 1c samen op het bord, regel voor regel, en laat daarna pas zelfstandig werken beginnen.
 -->
 
 ---
 
 # Nu jij: werk verder op het werkblad
 
-- Havo: opdracht 2, 3 en 4
-- Vwo: opdracht 3, 4 en 5
-- Klaar? Opdracht 7
+- Havo: 2, 3 en 4
+- Vwo: 3, 4 en 5
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 7. Thuis: 6.
+
+</div>
 
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:45). Alleen starten als controle 4 en 5 goed gingen.
+ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 4 en 5 goed gingen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Wie bij controle 4 of 5 onder de balk zat, werkt eerst met mij aan opdracht 3. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?"
 Opdracht 3 is op de computer: het poortje van de achtbaan. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Veel gezien: de dubbele punt vergeten, = typen waar == moet, else laten inspringen, int() vergeten bij de invoer.
 Huiswerk havo: opdracht 4 afmaken en opdracht 6, ongeveer 20 minuten. Huiswerk vwo: opdracht 5c en opdracht 6, ongeveer 15 minuten.
@@ -383,7 +394,7 @@ print("klaar")
 <!--
 EXIT-TICKET (0:45 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1) False en True. 2) klein en klaar, want 12 > 12 is False. 3) if temperatuur < 0: print("Het vriest") else: print("Geen vorst"), met dubbele punten en inspringing.
-Ik sorteer de briefjes na de les op vraag 2: dat bepaalt de start van D1.6.
+Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 2 goed, dan doe ik bij de ophaalvraag van D1.6 het diagram van slide 12 nog een keer op het bord.
 -->
 
 ---

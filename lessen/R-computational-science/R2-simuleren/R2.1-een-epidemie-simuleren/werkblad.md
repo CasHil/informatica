@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Het model uit de les: elke persoon is **V** (vatbaar, gezond), **B** (besmet) of **H** (hersteld). Een besmette persoon ontmoet per dag een aantal willekeurige mensen. Is zo iemand gezond, dan wordt hij besmet met kans `KANS`. Elke besmette persoon herstelt per dag met kans `HERSTEL`. `KANS`, `HERSTEL` en `CONTACTEN` zijn instellingen van het model. Hersteld blijft hersteld. Alle mensen veranderen tegelijk: je leest uit de toestand van gisteren en schrijft in een kopie.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: één dag met de hand (alle routes, 4 minuten, op papier)
 
 Zes mensen, nummer 0 tot en met 5. Elke besmette persoon ontmoet maar **één** persoon per dag. `KANS = 0.4` en `HERSTEL = 0.25`.
@@ -17,11 +19,11 @@ Eerst doet de computer persoon 1, dan persoon 4. Persoon 1 ontmoet persoon 3. Pe
 
 `0.35   0.80   0.10   0.60`
 
-**a.** Vul de rij "nieuw" in. Een worp telt als kleiner dan de kans, dan gebeurt het.
+**a.** (traceren) Vul de rij "nieuw" in. Een worp telt als kleiner dan de kans, dan gebeurt het.
 
-**b.** Schrijf bij elke worp waarvoor hij wordt gebruikt. Eén worp blijft over: welke, en waarom?
+**b.** (uitleggen) Schrijf bij elke worp waarvoor hij wordt gebruikt. Eén worp blijft over: welke, en waarom?
 
-**c.** Persoon 3 is vandaag besmet geraakt. Besmet hij vandaag al iemand? Welke regel in de code zorgt daarvoor?
+**c.** (uitleggen) Persoon 3 is vandaag besmet geraakt. Besmet hij vandaag al iemand? Welke regel in de code zorgt daarvoor?
 
 ## Opdracht 2: het model draaien (alle routes, 5 minuten, computer)
 

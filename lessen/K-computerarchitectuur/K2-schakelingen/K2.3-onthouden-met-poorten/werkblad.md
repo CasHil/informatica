@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 De flipflop heeft twee ingangen, `S` en `R`, en twee uitgangen, `Q` en `niet Q`. Er zitten twee NOR-poorten in. Een NOR geeft 1 alleen als beide ingangen 0 zijn.
 
 - bovenste poort: ingangen `R` en `niet Q`, uitgang `Q`

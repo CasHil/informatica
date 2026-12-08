@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Zo werkt het leren van een spamfilter:
 
 - Een **voorbeeld** is een bericht met het goede antwoord erbij: spam (+1) of geen spam (-1).
@@ -61,7 +63,7 @@ Zeg of de stelling klopt en leg uit met één zin.
 
 ## Opdracht 4: dieper nadenken (vwo)
 
-**a.** Iemand zet het bericht "nu nu nu nu" als spam bij de voorbeelden. Wat gebeurt er met de score van "nu"? Waarom is dat een probleem? Hoe zou je het in de code oplossen?
+**a.** (uitleggen) Iemand zet het bericht "nu nu nu nu" als spam bij de voorbeelden. Wat gebeurt er met de score van "nu"? Waarom is dat een probleem? Hoe zou je het in de code oplossen?
 
 **b.** Een spammer schrijft "gr4tis" in plaats van "gratis". Wat doet een regel `if "gratis" in bericht`? Wat doet het lerende programma? Wat moet er gebeuren voordat het programma "gr4tis" herkent?
 
@@ -104,11 +106,11 @@ print(scores["nu"])
 print(beoordeel("klik hier voor gratis muziek", scores))
 ```
 
-**a.** Voorspel de twee getallen en controleer.
+**a.** (traceren) Voorspel de twee getallen en controleer.
 
-**b.** Voeg de twee voorbeelden "ik kom nu naar huis" en "bel me nu even" toe (punt -1). Wat is de score van "nu" nu, en wat geeft `beoordeel("ik ben nu thuis", scores)`?
+**b.** (traceren) Voeg de twee voorbeelden "ik kom nu naar huis" en "bel me nu even" toe (punt -1). Wat is de score van "nu" nu, en wat geeft `beoordeel("ik ben nu thuis", scores)`?
 
-**c.** Bedenk drie eigen berichten. Voorspel de som en controleer. Zit er een bij waar het programma zich vergist? Welke voorbeelden zou je toevoegen?
+**c.** (uitleggen) Bedenk drie eigen berichten. Voorspel de som en controleer. Zit er een bij waar het programma zich vergist? Welke voorbeelden zou je toevoegen?
 
 ## Afsluiting: exit-ticket
 

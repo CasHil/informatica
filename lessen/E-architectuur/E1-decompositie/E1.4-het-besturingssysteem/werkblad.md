@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Het besturingssysteem heeft vier taken:
 
 | Taak | Wat het doet |
@@ -90,6 +92,6 @@ print("Mijn procesnummer:", os.getpid())
 print("Aantal kernen:", os.cpu_count())
 ```
 
-**a.** Is het procesnummer de tweede keer hetzelfde? Wat zegt dat over hoe het besturingssysteem jouw programma ziet?
+**a.** (uitleggen) Is het procesnummer de tweede keer hetzelfde? Wat zegt dat over hoe het besturingssysteem jouw programma ziet?
 
-**b.** Het aantal kernen is wat jouw computer meldt. Hoeveel programma's staan er in Taakbeheer (opdracht 4)? Zijn er meer programma's dan kernen?
+**b.** (uitleggen) Het aantal kernen is wat jouw computer meldt. Hoeveel programma's staan er in Taakbeheer (opdracht 4)? Zijn er meer programma's dan kernen?

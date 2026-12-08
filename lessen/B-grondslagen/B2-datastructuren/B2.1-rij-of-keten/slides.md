@@ -35,6 +35,22 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.13: index, len en het laatste element
 Goed is B: len is 5, de laatste index is 4, dat is Lars.
 Wie A kiest, telt vanaf 1 of vergeet de min één. Wie C kiest, weet niet wat de index doet. Wie D kiest, gebruikt len(lijst) als index: die bestaat niet (IndexError).
 Zeg erbij: "Python springt hier in één keer naar vakje 4. Onthoud dat; het komt zo terug."
+Tweede ophaalvraag, mondeling, uit B1.7 (een eerdere unit): "Lineair zoeken kost bij 1000 namen 1000 vergelijkingen. Hoeveel keer zoveel stappen bij 2000 namen?" Twee keer zoveel. Ik kies een leerling met een naamstokje, wacht minstens drie seconden en laat een tweede leerling het in eigen woorden herhalen. Wie "één erbij" zegt, haalt binair zoeken door elkaar met lineair zoeken.
+-->
+
+---
+
+# Zo hangt deze unit samen
+
+- Gegevens bewaren kan op veel manieren
+- Elke manier past bij andere taken
+- Je vergelijkt ze door stappen te tellen
+- Eerst rij en keten, dan stapel, boom, graaf
+
+<!--
+OVERZICHT van de unit (0:02 tot 0:03, binnen de drie minuten van de opening). B2.1 is de eerste les van de unit, dus ik zeg in één minuut wat de unit oplevert en hoe de lessen samenhangen.
+Zeg: "In deze unit bewaren we gegevens op verschillende manieren. Elke manier past bij andere taken. Dat vergelijken we door stappen te tellen, zoals in B1.7. Vandaag rij en keten; daarna stapel en wachtrij, bomen en grafen."
+Ik verklap de ontdekking van vandaag niet: welke taak snel is bij welke manier, vinden ze zo zelf.
 -->
 
 ---
@@ -50,6 +66,7 @@ ONTDEKKEN (0:03 tot 0:05). Eerst voorspellen: de rij heeft vijf vakjes en een le
 Iedereen schrijft een getal op het wisbordje en steekt tegelijk op. Dan pas klikken.
 Klik 1: iedereen schuift één vakje op, van achteren naar voren. Zeg: "Dat zijn vijf stappen: vijf namen die verhuizen."
 Klik 2: Yara op vakje 0. Zes stappen. Ik zeg nog niets over een keten.
+Zeg waarop de klas let: hoeveel namen van vakje wisselen. Een leerling verklaart daarna waarom het er vijf zijn: Yara moet in vakje 0 en daar staat al iemand.
 -->
 
 ---
@@ -92,6 +109,7 @@ clicks: 6
 ONTDEKKEN (0:09 tot 0:12). Eerst voorspellen: iedereen schrijft twee getallen op het wisbordje, rij en keten.
 Klik 1: de rij springt naar vakje 4. Eén stap. Klik 2 tot en met 6: de keten loopt knoop voor knoop, de klas telt hardop mee. Vijf stappen.
 Wie bij de keten 4 schreef, telt de wijzers in plaats van de knopen. Laat zien: je bekijkt elke knoop onderweg, ook de eerste.
+Zeg waarop de klas let: hoeveel vakjes of knopen ik bekijk. Een leerling verklaart waarom de keten er vijf nodig heeft en de rij één: in de keten ken je alleen de kop.
 Vraag: "Wie wint nu?" De rij wint hier, de keten won net. Dat is de ontdekking van de volgende slide.
 -->
 
@@ -117,14 +135,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een keten tekenen en erin invoegen
-- Stappen tellen in een rij en een keten
-- Kiezen tussen rij en keten, met reden
+- Tekenen: nieuwe knoop erin, wijzers goed
+- Tellen: stappen bij 1000 en 2000
+- Kiezen: rij of keten, stappen als reden
 
 </Stagger>
 
 <!--
-DOELEN (0:13 tot 0:14). Waarom dit ertoe doet: elke app bewaart rijen gegevens, en de manier waarop je ze bewaart bepaalt of de app snel blijft bij 100 of bij 100 000 namen.
+DOELEN (0:13 tot 0:14). Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, en ik kom er bij het exit-ticket op terug. Waarom dit ertoe doet: elke app bewaart rijen gegevens, en de manier waarop je ze bewaart bepaalt of de app snel blijft bij 100 of bij 100 000 namen.
 Eindterm B2: datastructuren vergelijken op elegantie en efficiëntie. Vandaag vergelijken we twee. Elke volgende les in B2 bevat zo'n vergelijking.
 -->
 
@@ -159,7 +177,7 @@ Je hebt alleen de kop. Schrijf de letter op je wisbordje.
 CONTROLE 1 (0:16 tot 0:17), doel 1 en 2. Wisbordjes, tegelijk omhoog.
 Goed is C: Sam, Noor, Daan, Eva. Eva is de vierde knoop, dus vier knopen bekijken.
 Wie B kiest, telt de wijzers (drie) en vergeet de laatste knoop zelf te bekijken. Wie A kiest, denkt aan een rij: één sprong. Wie D kiest, loopt te ver: Lars hoef je niet te bekijken.
-Minder dan 80% goed: terug naar slide 6, klik 2 tot en met 6 opnieuw, de klas telt hardop mee.
+Minder dan 80% goed: terug naar slide 7, klik 2 tot en met 6 opnieuw, de klas telt hardop mee.
 -->
 
 ---
@@ -240,7 +258,7 @@ clicks: 6
 
 <!--
 UITLEG stap 3 (0:25 tot 0:28). Eén nieuw idee: dezelfde taken, nu bij n = 1000. Telregels: een vakje of knoop bekijken is een stap, een element verplaatsen is een stap, een nieuwe knoop maken of een wijzer aanpassen is een stap.
-Voor elke klik: de klas schrijft het getal op het wisbordje, dan pas klikken. Dat is het vooruitkijken uit B1.7.
+Voor elke klik: de klas schrijft het getal op het wisbordje, dan pas klikken. Dat is het vooruitkijken uit B1.7. Zeg waarop de klas let: welke taak de structuur in één of twee stappen doet en welke in bijna n stappen. Een leerling verklaart na elke rij waarom.
 Rij: index 500 opvragen is één stap. Keten: de 501 knopen van de eerste tot en met die met index 500.
 Rij voorin: 1000 verplaatsen en één neerzetten: 1001. Keten voorin: twee stappen, hoe lang de keten ook is.
 Achteraan: Python doet append in ongeveer één stap, af en toe moet Python alles naar een grotere plek kopiëren (vwo-opdracht 6). Keten achteraan: 1000 knopen bekijken, een nieuwe knoop, één wijzer: 1002.
@@ -276,7 +294,7 @@ clicks: 1
 CONTROLE 4 (0:29 tot 0:31), doel 3. Wisbordjes, tegelijk omhoog.
 Goed is B. Een nieuw bericht voorin kost bij een rij 1001 stappen, bij een keten 2. De tien nieuwste lezen kost bij een keten 10 stappen.
 Wie A kiest, kijkt naar één taak (opvragen) en vergeet de andere taak die steeds terugkomt.
-Wie C kiest, telt niet na: laat de stappen van het invoegen uitschrijven. Wie D kiest, denkt dat je in een keten kunt springen: dat kan alleen in een rij (slide 6).
+Wie C kiest, telt niet na: laat de stappen van het invoegen uitschrijven. Wie D kiest, denkt dat je in een keten kunt springen: dat kan alleen in een rij (slide 7).
 Een slimme leerling zegt: "Zet de nieuwste achteraan in de rij." Klopt: dan is append één stap. Zeg: "Slim: dan gebruik je de rij aan de kant waar hij snel is. Daar gaat de volgende les over."
 -->
 
@@ -313,13 +331,22 @@ Minder dan 80% goed: opdracht 1c samen op het bord uitschrijven voor het zelfsta
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: opdracht 2, 3 en 4a
-- Vwo: opdracht 2, 3 en 5a en 5b
-- Klaar? Opdracht 7 (computer)
+- Vwo: opdracht 2, 3, 5a en 5b
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 7. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 3, 4 en 5 goed gingen. Ging controle 5 slecht: eerst opdracht 1c klassikaal, en opdracht 3 wordt voor havo huiswerk.
+Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7, met computer).
+Wie bij controle 3, 4 of 5 onder de balk zat, werkt eerst met mij aan opdracht 2a, de makkelijkste. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Tijdsindeling: opdracht 2 duurt 4 minuten, opdracht 3 duurt 3 minuten en opdracht 4a 3 minuten (havo). Vwo: opdracht 2 duurt 3 minuten, opdracht 3 duurt 2 minuten en 5a en 5b samen 5 minuten.
 Ik loop eerst langs de leerlingen die bij controle 2 of 3 twijfelden. Opdracht 4b is huiswerk, voor vwo ook 4a en 6. Opdracht 5c is extra. Opdracht 7 heeft een computer nodig.
 -->
@@ -339,7 +366,7 @@ EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Vraag 1 (doel 1): een nieuwe knoop Yara met een wijzer naar Sam, en de kop die naar Yara wijst. Sam en Noor veranderen niet.
 Vraag 2 (doel 2), voluit: hoeveel stappen kost een nieuwe naam voorin bij 500 namen, in de rij en in de keten? Rij 501 (500 verplaatsen en één neerzetten), keten 2. De leerling noemt beide.
 Vraag 3 (doel 3), er wordt nooit ingevoegd: de rij, want opvragen is één stap en in een keten zijn het er 301.
-Ik sorteer de briefjes na de les op vraag 2: wie 2 bij de rij schrijft, past de ketenregel toe op de rij, en wie 501 bij de keten schrijft, andersom.
+Na de les noteer ik per antwoord het percentage. Wie 2 bij de rij schrijft, past de ketenregel toe op de rij, en wie 501 bij de keten schrijft, andersom.
 -->
 
 ---

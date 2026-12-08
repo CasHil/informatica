@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Je zet vandaag een programma om van imperatief naar een nieuw paradigma. Het gedrag verandert niet; de code wel. Het vangnet is de uitvoer.
 
 ## Het programma (`startcode.py`)
@@ -81,17 +83,17 @@ Let op Yara: zij heeft precies 5,5 en is dus voldoende.
 | 3 | De uitvoer is gelijk (havo: regel 1 en 2, vwo: alle zes) | |
 | 4 | De vergelijking in vier zinnen (huiswerk) | |
 
-## Stap 1: opstarten (3 minuten)
+## Stap 1: opstarten (3 minuten, traceren)
 
 Open `startcode.py`, voer het uit en vergelijk de uitvoer met het vangnet. Staat er iets anders? Kijk dan of de getallen goed zijn.
 
-## Stap 2: kies je route (1 minuut)
+## Stap 2: kies je route (1 minuut, uitleggen)
 
 Ik kies: functioneel / objectgeoriënteerd (omcirkel). Mijn reden in één zin:
 
 ........................................................................
 
-## Stap 3: zet het eerste stuk om (6 minuten)
+## Stap 3: zet het eerste stuk om (6 minuten, schrijven)
 
 Doe één stap tegelijk en voer na elke stap uit: de uitvoer moet gelijk blijven.
 
@@ -118,7 +120,7 @@ klas = [
 - In een methode staat `self.cijfers`, niet `cijfers`.
 - Een methode mag een andere methode van hetzelfde object aanroepen: `self.gemiddelde()`.
 
-## Stap 4: de rest van het basisdeel (8 minuten)
+## Stap 4: de rest van het basisdeel (8 minuten, schrijven)
 
 Zet `namen_voldoende` en `beste` om.
 
@@ -126,11 +128,11 @@ Zet `namen_voldoende` en `beste` om.
 
 **Objectgeoriënteerde route.** Een klasse `Klas` met `__init__(self, leerlingen)`, een methode `namen_voldoende(self)` en een methode `beste(self)`. `Klas` bewaart de lijst met `Leerling`-objecten in `self.leerlingen`. Een methode van `Klas` roept methoden van `Leerling` aan, bijvoorbeeld `leerling.is_voldoende()`.
 
-## Stap 5: `rapport` (vwo, 6 minuten)
+## Stap 5: `rapport` (vwo, 6 minuten, schrijven)
 
 Zet ook `rapport` om. Functioneel: een functie `regel(leerling)` die een tekst teruggeeft; het hoofdprogramma print. Objectgeoriënteerd: een methode `regel(self)` bij `Leerling` en een methode `rapport(self)` bij `Klas`. Vergelijk met de laatste vier regels van het vangnet.
 
-## Stap 6: de vergelijking (huiswerk, 10 minuten)
+## Stap 6: de vergelijking (huiswerk, 10 minuten, uitleggen)
 
 Schrijf vier zinnen. Gebruik de keuzekaart van J2.1.
 
@@ -141,7 +143,7 @@ Schrijf vier zinnen. Gebruik de keuzekaart van J2.1.
 | **Criterium 1** (begrijpelijk, wijzigbaar of testbaar): beter, slechter of gelijk, en waarom | |
 | **Een nadeel van de nieuwe versie** | |
 
-## Stap 7: de wijzigingstest (vwo, huiswerk, 15 minuten)
+## Stap 7: de wijzigingstest (vwo, huiswerk, 15 minuten, schrijven)
 
 Nieuwe eis: een gemiddelde van 5,0 tot 5,5 is niet "onvoldoende" maar "herkansing". Noor krijgt dan "Noor 5.0 herkansing".
 

@@ -22,19 +22,19 @@ R2.3 gebruikt niets uit deze les: R2.3 gaat over een afkoelmodel en een afwijkin
 
 Aan het eind van deze les kan de leerling:
 
-1. de drie regels van het rooster toepassen: de levende buren van een cel tellen en de nieuwe toestand bepalen, en zo één generatie met de hand uitrekenen;
-2. in de code van `volgende` aanwijzen waar de nieuwe toestand wordt bepaald, en `rooster[r][k]` lezen als rij `r`, kolom `k`;
-3. uitleggen dat het gedrag van een patroon (bewegen, groeien) uit de regels volgt zonder in de regels te staan (emergent gedrag), en dat dit model geen toeval gebruikt.
+1. één generatie met de hand **uitvoeren** door de drie regels van het rooster toe te passen (toepassen). Je laat het zien door de levende buren van een cel te tellen en de nieuwe toestand op te schrijven (controle 1 en 2, opdracht 1a, exit-ticket vraag 1);
+2. `rooster[r][k]` **lezen** als rij `r`, kolom `k` (begrijpen). Je laat het zien door bij een rooster in code de waarde van een cel te noemen (controle 3, exit-ticket vraag 2);
+3. **uitleggen** dat het gedrag van een patroon (bewegen, groeien) uit de regels volgt zonder in de regels te staan (emergent gedrag), en dat dit model geen toeval gebruikt (begrijpen). Je laat het zien door op te schrijven waar de beweging van het zweefvliegtuig staat (controle 4, exit-ticket vraag 3).
 
 Waarom dit ertoe doet: veel verschijnselen die op een plan lijken, komen uit simpele regels per deel: een file, een zwerm vogels, wijken waar mensen vaker bij gelijken wonen. Met zo'n model onderzoek je welke regels genoeg zijn.
 
-De doelen komen op slide 10, na de ontdekking. De klas ziet eerst zelf dat een patroon beweegt waar de regels niets over zeggen.
+De doelen komen op slide 10, na de ontdekking. De klas ziet eerst zelf dat een patroon beweegt waar de regels niets over zeggen. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2, 3 | Twee ophaalvragen uit R2.1, wisbordjes | Schrijft een letter, steekt op |
+| 0:00 | Voorkennis activeren | 2, 3 | Twee ophaalvragen uit R2.1, wisbordjes, en een traceervraag uit D1.17 | Schrijft een letter, steekt op |
 | 0:04 | Ontdekken: de regels | 4 | Leest de drie regels voor | Luistert |
 | 0:06 | Ontdekken: de knipper | 5 | Klas tekent de volgende generatie | Tekent op het wisbordje (controle 1) |
 | 0:09 | Ontdekken: het zweefvliegtuig | 6, 7 | Wisbordvraag, dan vier klikken | Voorspelt, kijkt |
@@ -48,16 +48,20 @@ De doelen komen op slide 10, na de ontdekking. De klas ziet eerst zelf dat een p
 | 0:35 | Zelfstandig werken | 17 | Loopt rond | Werkblad, eigen route |
 | 0:46 | Afsluiting | 18, 19 | Exit-ticket, vooruitblik | Vult briefje in |
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 11: 7 minuten, waarin de klas vanaf klik 3 de vier zinnen meezegt.
+
 Tijden: 4 + 2 + 3 + 3 + 3 + 1 + 7 + 3 + 4 + 2 + 3 + 11 + 4 = 50 minuten (voorkennis 4, regels 2, knipper 3, zweefvliegtuig 3, groei en statement 3, doelen 1, voordoen 7, controle 2 en 3 3, code 4, controle 4 2, samen 3, zelfstandig 11, afsluiting 4).
 
 Loopt de les uit: schrap slide 8 (de groei) en controle 3 (slide 13); opdracht 2c tot en met 2e worden huiswerk. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
-**Slide 2 en 3, 4 minuten.** Twee wisbordvragen uit R2.1, iedereen antwoordt tegelijk op mijn teken.
+**Slide 2 en 3, 4 minuten.** Twee wisbordvragen uit R2.1 en een mondelinge traceervraag uit D1.17, iedereen antwoordt tegelijk op mijn teken.
 
 - Slide 2: waarom schrijft het epidemiemodel in een kopie? Goed: B (alle mensen veranderen tegelijk). Wie A of D kiest, zoekt het bij `random` of de seed.
 - Slide 3: welke van deze is geen toestand in het epidemiemodel? Goed: D (overleden). Wie C kiest, haalt "hersteld" en "immuun" door elkaar.
+
+- Mondeling, uit D1.17 (een eerdere unit), een traceervraag: `leerlingen = [{"naam": "Mo", "cijfer": 6}, {"naam": "Eva", "cijfer": 8}]`, dan `print(leerlingen[1]["cijfer"])`. "Wat komt er op het scherm?" Acht. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Wie 6 zegt, telt vanaf 1; wie "Eva" zegt, leest de tweede haak niet. Dat heb ik straks nodig bij `rooster[r][k]` (slide 13).
 
 Brug: "Vandaag zijn er maar twee toestanden, levend en dood, en geen toeval."
 
@@ -77,9 +81,11 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 
 1. Ik lees de drie regels voor. Ik zeg niets over wat ze doen.
 2. Knipper (slide 5): iedereen tekent de volgende generatie van drie cellen op het wisbordje. Dat is controle 1.
-3. Zweefvliegtuig (slide 6 en 7): iedereen voorspelt met een letter wat er na vier generaties gebeurt. Dan vier klikken. De stippelrand toont de cel van de vorige generatie.
+3. Zweefvliegtuig (slide 6 en 7): iedereen voorspelt met een letter wat er na vier generaties gebeurt. Dan vier klikken. De stippelrand toont de cel van de vorige generatie. De klas let op de vorm en op de plek van het patroon na vier generaties. Een leerling verklaart het verschil: de vorm is gelijk, de plek niet.
 4. Het R-pentomino (slide 8): vijf cellen, na 100 generaties 121. Ik laat een getal voorspellen voor ik klik.
 5. Slide 9: "In de regels staat nergens bewegen." Pas daarna het woord emergent (slide 15 maakt het af).
+
+**Verbinding:** op slide 14 wijst de klas bij elke klik de zin aan die ik bij het voordoen op slide 11 hardop zei (van weergave naar weergave: de cellen en de code), en `volgende` is de `dag()` van R2.1: lees uit het oude, schrijf in een nieuw rooster.
 
 Ik zeg tot slide 9 niets over "emergent", "Conway" of "Game of Life". Vragen die helpen: "Wat blijft er hetzelfde?", "Wat is er veranderd?".
 
@@ -98,11 +104,11 @@ Ik zeg tot slide 9 niets over "emergent", "Conway" of "Game of Life". Vragen die
 
 **Slide 13, 2 minuten (stap 2).** Ik zeg: "Het rooster is een lijst met lijsten erin. `rooster[0]` is de hele bovenste rij. Daar pak ik met de tweede haak één cel uit: `rooster[0][1]` is de cel in rij 0, kolom 1. Eerst waar ik moet zijn, dan wat ik daar pak." Dezelfde twee haken als bij `leerlingen[1]["cijfer"]` in D1.17, maar nu met twee getallen.
 
-**Slide 14, 4 minuten.** Elke klik markeert regels van `volgende`. De dubbele `for`: "De buitenste lus loopt over de rijen. Voor elke rij loopt de binnenste lus over alle kolommen. Samen komt elke cel één keer langs." Dit lees ik voor en laat ik niet schrijven. Dan het nieuwe rooster: "Het begint helemaal dood: wat ik niet op 1 zet, is dood. Dat is regel 3." Dan de twee `if`-takken. De functie `buren` laat ik zien in het bestand zonder uitleg; ik zeg alleen dat hij de acht cellen om `r` en `k` telt en cellen buiten het rooster overslaat.
+**Slide 14, 4 minuten.** Ik loop de code regel voor regel na en zeg de waarden hardop: bij `n = buren(rooster, r, k)` zeg ik "voor rij 1, kolom 2 is dat 3", bij de `if` zeg ik welke regel van slide 4 dit is. Haakt een leerling af, dan ga ik terug naar de cel op slide 11 en wijs ik de klik aan die bij deze regel hoort. Elke klik markeert regels van `volgende`. De dubbele `for`: "De buitenste lus loopt over de rijen. Voor elke rij loopt de binnenste lus over alle kolommen. Samen komt elke cel één keer langs." Dit lees ik voor en laat ik niet schrijven. Dan het nieuwe rooster: "Het begint helemaal dood: wat ik niet op 1 zet, is dood. Dat is regel 3." Dan de twee `if`-takken. De functie `buren` laat ik zien in het bestand zonder uitleg; ik zeg alleen dat hij de acht cellen om `r` en `k` telt en cellen buiten het rooster overslaat.
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk geldt: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Ik doe: de voordoen op slide 11 en de eerste cel van opdracht 1a. Wij doen: controle 1 (knipper) en opdracht 1a. Jij doet: controle 2 tot en met 4 en het zelfstandig werken.
+Vier controlemomenten. Bij elk geldt: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Na een mondelinge vraag wacht ik minstens drie seconden en geef ik de beurt willekeurig met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort, voordat het zelfstandig werken begint. Ik doe: de voordoen op slide 11 en de eerste cel van opdracht 1a. Wij doen: controle 1 (knipper) en opdracht 1a. Jij doet: controle 2 tot en met 4 en het zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -122,17 +128,28 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 17, 11 minuten, waarvan 2 voor het opstarten van de computer.** Alleen starten als controle 2 tot en met 4 goed gingen. Anders eerst opdracht 1b klassikaal en de tijd inkorten. Het bestand `leven.py` (in deze map) staat klaar.
+**Slide 17, 11 minuten, waarvan 2 voor het opstarten van de computer.** Begin pas als controle 2 tot en met 4 goed gingen. Gingen ze niet goed, doe dan eerst opdracht 1b klassikaal en kort het zelfstandig werken in. Het bestand `leven.py` (in deze map) staat klaar.
 
-| Opdracht | Inhoud | Minuten | Havo | Vwo |
-| --- | --- | --- | --- | --- |
-| 1b, 1c | Een T met de hand, twee generaties | 3 | in de les | in de les |
-| 2 | `leven.py` draaien: zweefvliegtuig, knipper, blok | 6 | in de les | in de les |
-| 3 | De T in de code: aantal cellen per generatie | 12 | huiswerk, of in de les als je klaar bent | overslaan |
-| 4 | R-pentomino, 100 generaties, determinisme | 12 | extra | huiswerk, of in de les als je klaar bent |
-| 5 | Een regel veranderen | 15 | extra | extra |
+De instructie telt mee in de elf minuten en staat ook op de slide:
+
+- Wat: opdracht 1b en 2 voor iedereen. Klaar? Havo opdracht 3, vwo opdracht 4.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond. Opdracht 1b is op papier, dus je kunt beginnen terwijl de computer opstart.
+- Hoe lang: elf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat huiswerk is, doe je thuis.
+- Klaar: opdracht 3 (havo), opdracht 4 (vwo) of opdracht 5.
+
+| Opdracht | Soort | Inhoud | Minuten | Havo | Vwo |
+| --- | --- | --- | --- | --- | --- |
+| 1b, 1c | vastzetting | Een T met de hand, twee generaties | 3 | in de les | in de les |
+| 2 | vastzetting | `leven.py` draaien: zweefvliegtuig, knipper, blok | 6 | in de les | in de les |
+| 3 | verdieping | De T in de code: aantal cellen per generatie | 12 | huiswerk, of in de les als je klaar bent | overslaan |
+| 4 | synthese | R-pentomino, 100 generaties, determinisme | 12 | extra | huiswerk, of in de les als je klaar bent |
+| 5 | verdieping | Een regel veranderen | 15 | extra | extra |
 
 Huiswerk: havo ongeveer 12 minuten (opdracht 3), vwo ongeveer 12 minuten (opdracht 4). Opdracht 1b is op papier en kan meteen, ook terwijl de computers opstarten.
+
+Wie bij controle 2, 3 of 4 onder de balk zat, werkt de eerste minuten met mij aan opdracht 1b, de makkelijkste opdracht, en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 1 en 2 vraag ik "Hoe controleer je dat?", bij opdracht 3 en 4 "Wat is je volgende stap?".
 
 ## Afsluiting (exit-ticket)
 
@@ -143,7 +160,7 @@ Huiswerk: havo ongeveer 12 minuten (opdracht 3), vwo ongeveer 12 minuten (opdrac
 3. Waar staat de beweging van het zweefvliegtuig? Goed: nergens in de regels, het komt uit het samenspel; emergent gedrag (doel 3).
 4. Wat snap je nog niet?
 
-Na de les sorteer ik op vraag 2: bij veel fouten leg ik in R2.3 (waar `model[i]` en `meting[i]` staan) nog eens uit dat een index bij 0 begint.
+Na de les noteer ik per antwoord het percentage. Vraag 1: dood … %, blijft levend … %, anders … %. Vraag 2: goed … %, rij en kolom verwisseld … %, vanaf 1 geteld … %. Vraag 3: nergens, samenspel … %, in een regel of toeval … %. Heeft minder dan 80% vraag 2 goed, dan laat ik aan het begin van R2.3 eerst op het bord zien dat een index bij 0 begint. Heeft minder dan 80% vraag 1 of 3 goed, dan begin ik R2.3 met drie cellen van het zweefvliegtuig uit slide 11 van deze les.
 
 Slide 19 is de vooruitblik: tot nu toe bouwden we modellen en draaiden we ze. In R2.3 vragen we of een model ook klopt met de werkelijkheid.
 
@@ -156,20 +173,26 @@ Slide 19 is de vooruitblik: tot nu toe bouwden we modellen en draaiden we ze. In
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Het patroon beweegt omdat er een regel voor bewegen is | Controle 4, antwoord A of D | Slide 7: de cellen bewegen niet, de vorm wel |
-| Levende cellen blijven altijd leven | Meer dan drie cellen bij controle 1 | De drie regels: "alle andere cellen zijn dood" |
-| Meer buren is beter | Controle 2, antwoord B | Bij 4 buren is het te vol |
-| Een cel verandert direct, de volgende kijkt naar het nieuwe | Opdracht 1: de rij verschuift | Slide 11: ik kijk steeds naar generatie 0 (de kopie van R2.1) |
-| Er zit toeval in | Controle 4, antwoord B | Opdracht 4b: dezelfde start geeft dezelfde uitkomst |
-| `rooster[r][k]`: eerst kolom, dan rij | Controle 3 | Eerst de rij: lijst van rijen |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Generatie | generatie | Eén stap van het model, waarin alle cellen tegelijk veranderen | De knipper na één stap | Eén cel die verandert |
+| Buren | buren | De acht cellen rondom een cel | De levende cellen om de cel in rij 1, kolom 2 | De cel zelf |
+| Emergent gedrag | emergent gedrag | Gedrag van het geheel dat in de regels voor één cel niet staat | Het zweefvliegtuig dat beweegt | De regel "levend met 2 of 3 buren blijft levend" |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Het patroon beweegt omdat er een regel voor bewegen is | Controle 4, antwoord A of D | Op slide 4 zeggen dat de regels alleen over één cel gaan | Slide 7: de cellen bewegen niet, de vorm wel | Hypothese |
+| Levende cellen blijven altijd leven | Meer dan drie cellen bij controle 1 | Regel 3 voorlezen: "alle andere cellen zijn dood" | De drie regels: "alle andere cellen zijn dood" | Hypothese |
+| Meer buren is beter | Controle 2, antwoord B | Bij elke cel de regel hardop noemen, niet alleen het getal 3 | Bij 4 buren is het te vol | Hypothese |
+| Een cel verandert direct, de volgende kijkt naar het nieuwe | Opdracht 1: de rij verschuift | Op slide 11 steeds zeggen dat ik naar generatie 0 kijk | Slide 11: ik kijk steeds naar generatie 0 (de kopie van R2.1) | Hypothese |
+| Er zit toeval in | Controle 4, antwoord B | Op slide 4 zeggen dat dezelfde start altijd hetzelfde geeft | Opdracht 4b: dezelfde start geeft dezelfde uitkomst | Hypothese |
+| `rooster[r][k]`: eerst kolom, dan rij | Controle 3 | De traceervraag uit D1.17 bij het begin: eerst waar je moet zijn, dan wat je pakt | Eerst de rij: lijst van rijen | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- R2.2` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Het bestand [leven.py](leven.py): het rooster, de drie regels en vier patronen. Deel het uit of zet het op de leeromgeving.
+- Het bestand [leven.py](leven.py): het rooster, de drie regels en vier patronen; het dient doel 2 (de code lezen) en doel 3 (zien dat de beweging uit het samenspel komt). Deel het uit of zet het op de leeromgeving.
 - Wisbordjes en stiften, briefjes voor het exit-ticket. Computers met Python 3.11 of nieuwer (bijvoorbeeld Thonny).
 - Bron voor de drie regels: het "Spel van het leven" van John Conway, bekendgemaakt door Martin Gardner in zijn rubriek in Scientific American, oktober 1970 (nakijken: de maand en de titel van de rubriek). De getallen in deze les (5, 11, 27, 79 en 121 levende cellen na 0, 10, 30, 60 en 100 generaties; 1103 generaties bij 116 cellen) heb ik zelf met `leven.py` en een rooster zonder rand nagerekend.
 - Voor de vwo-leerling die ernaar vraagt: een bekend voorbeeld van een model uit de sociale wetenschap met eenvoudige regels per persoon is het segregatiemodel van Thomas Schelling, 1971 (nakijken: Journal of Mathematical Sociology, jaargang 1). Het staat niet in de les.

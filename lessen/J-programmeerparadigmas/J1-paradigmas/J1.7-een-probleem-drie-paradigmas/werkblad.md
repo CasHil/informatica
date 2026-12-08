@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Een kassa rekent een winkelmand af. Producten van 5 euro of meer krijgen 1 euro korting. Dit is de mand:
 
 ```python
@@ -60,7 +62,7 @@ def totaal(mand):
 
 ## Opdracht 1: wat verandert, waar woont de regel
 
-Het totaal dat alle drie uitrekenen: ........
+(traceren en uitleggen) Het totaal dat alle drie uitrekenen: ........
 
 | | Sam | Noor | Daan |
 | --- | --- | --- | --- |
@@ -81,7 +83,7 @@ def lange_namen(namen):
     return uit
 ```
 
-**a.** De voorwaarde krijgt een functie. De eerste is al ingevuld; vul de tweede in.
+**a.** (schrijven) De voorwaarde krijgt een functie. De eerste is al ingevuld; vul de tweede in.
 
 ```python
 def is_lang(naam):
@@ -91,20 +93,20 @@ def hoofdletters(naam):
     return ..............................
 ```
 
-**b.** Schrijf de functionele versie. Gebruik `map`, `filter` en `list`.
+**b.** (schrijven) Schrijf de functionele versie. Gebruik `map`, `filter` en `list`.
 
 ```python
 def lange_namen(namen):
     return ..............................................................
 ```
 
-**c.** Welke variabele die in de lus veranderde, is er niet meer?
+**c.** (uitleggen) Welke variabele die in de lus veranderde, is er niet meer?
 
 ........................................
 
 ## Opdracht 3: zelf omzetten (havo)
 
-**a.** Zet dit programma om naar een functionele versie, met `is_even`, `kwadraat`, `filter` en `map`. Geef daarna aan wat `kwadraten_van_even([1, 2, 3, 4])` oplevert.
+**a.** (schrijven) Zet dit programma om naar een functionele versie, met `is_even`, `kwadraat`, `filter` en `map`. Geef daarna aan wat `kwadraten_van_even([1, 2, 3, 4])` oplevert.
 
 ```python
 def kwadraten_van_even(getallen):
@@ -130,7 +132,7 @@ def kwadraten_van_even(getallen):
 
 Uitkomst voor `[1, 2, 3, 4]`: ........
 
-**b.** (huiswerk) Zet dit om naar `filter` en `len`, voer beide versies uit en laat zien dat de uitkomst gelijk is voor `["Sam", "Noor", "Daan", "Yara", "Ali", "Mirthe"]`.
+**b.** (schrijven, huiswerk) Zet dit om naar `filter` en `len`, voer beide versies uit en laat zien dat de uitkomst gelijk is voor `["Sam", "Noor", "Daan", "Yara", "Ali", "Mirthe"]`.
 
 ```python
 def aantal_lang(namen):
@@ -145,7 +147,7 @@ def aantal_lang(namen):
 
 De winkel verkoopt ook flessen. Een fles kost 1 euro **extra** (statiegeld) en krijgt nooit korting. Een fles cola van 2 euro kost dus 3 euro. Met de fles cola erbij is het totaal van de mand 21.
 
-**a.** Wat pas je aan in elk programma? Schrijf in één of twee zinnen op welke regel of welk stuk.
+**a.** (uitleggen) Wat pas je aan in elk programma? Schrijf in één of twee zinnen op welke regel of welk stuk.
 
 | Programma | Wat pas je aan? |
 | --- | --- |
@@ -153,17 +155,17 @@ De winkel verkoopt ook flessen. Een fles kost 1 euro **extra** (statiegeld) en k
 | Noor | |
 | Daan | |
 
-**b.** In welk programma blijft de lus in `totaal` gelijk, en waarom?
+**b.** (uitleggen) In welk programma blijft de lus in `totaal` gelijk, en waarom?
 
 ........................................................................
 
-**c.** (vwo) De winkel heeft veertig soorten producten, elk met een eigen regel. Welk programma zou je kiezen? Geef één voordeel en één nadeel van je keuze.
+**c.** (uitleggen, vwo) De winkel heeft veertig soorten producten, elk met een eigen regel. Welk programma zou je kiezen? Geef één voordeel en één nadeel van je keuze.
 
 ........................................................................
 
 ## Opdracht 5: de klasse Fles schrijven (vwo)
 
-Schrijf op papier de klasse `Fles`. Het is een soort `Product` (zie Daan) met een eigen `te_betalen`. Laat zien dat de mand met `Fles("cola", 2)` erbij 21 oplevert.
+(schrijven) Schrijf op papier de klasse `Fles`. Het is een soort `Product` (zie Daan) met een eigen `te_betalen`. Laat zien dat de mand met `Fles("cola", 2)` erbij 21 oplevert.
 
 ```python
 class Fles(Product):
@@ -179,6 +181,6 @@ Welk woord uit de vorige les noem je wat hier gebeurt als `totaal` een `Fles` en
 
 ## Opdracht 6: extra
 
-Schrijf `aantal_voldoende` objectgericht: een klasse `Cijfer` met een methode `is_voldoende`, en een functie die de objecten telt. Voer uit met `[4, 5.5, 8]` (uitkomst 2). Wat is er in vergelijking met de `filter`-versie veranderd, en wat niet?
+(schrijven) Schrijf `aantal_voldoende` objectgericht: een klasse `Cijfer` met een methode `is_voldoende`, en een functie die de objecten telt. Voer uit met `[4, 5.5, 8]` (uitkomst 2). Wat is er in vergelijking met de `filter`-versie veranderd, en wat niet?
 
 ........................................................................

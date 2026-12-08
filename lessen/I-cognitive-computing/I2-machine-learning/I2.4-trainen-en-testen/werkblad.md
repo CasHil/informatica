@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 In de les leerden Noor (een lijn) en Daan (een onthouder) van dezelfde acht leerlingen.
 
 | uren | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
@@ -57,7 +59,7 @@ Ik kies model: ........ Reden: ...............................................
 
 ## Opdracht 4: de trainingslus met de hand (vwo in de les, havo huiswerk)
 
-Het programma begint met a = 0, b = 0 en beste fout 299,0. In elke ronde staat de proef al voor je klaar. Houd je hem? Dat is zo als de fout van de proef **kleiner** is dan de beste fout.
+**a.** (traceren) Het programma begint met a = 0, b = 0 en beste fout 299,0. In elke ronde staat de proef al voor je klaar. Houd je hem? Dat is zo als de fout van de proef **kleiner** is dan de beste fout.
 
 | ronde | proef a | proef b | fout van de proef | houden? (ja of nee) | a en b daarna | beste fout daarna |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -67,9 +69,9 @@ Het programma begint met a = 0, b = 0 en beste fout 299,0. In elke ronde staat d
 | 4 | 0,083 | 0,026 | 258,06 | | | |
 | 5 | 0,002 | −0,257 | 322,74 | | | |
 
-**b.** Hoeveel keer wordt `fout(...)` minstens aangeroepen in de trainingslus van de les (200 rondes en één keer vóór de lus)?
+**b.** (uitleggen) Hoeveel keer wordt `fout(...)` minstens aangeroepen in de trainingslus van de les (200 rondes en één keer vóór de lus)?
 
-**c.** Wat gebeurt er met de fout als een proef nooit wordt weggegooid? Leg uit.
+**c.** (uitleggen) Wat gebeurt er met de fout als een proef nooit wordt weggegooid? Leg uit.
 
 ## Opdracht 5: eerlijk testen (vwo)
 
@@ -123,10 +125,10 @@ for n in [2, 4, 8, 16, 32, 64]:
     print(n, round(f_train, 2), round(f_test, 2))
 ```
 
-**a.** Voer het uit. Bij welke *n* is de fout op de testdata het grootst? Wat is dan de fout op de trainingsdata?
+**a.** (traceren) Voer het uit. Bij welke *n* is de fout op de testdata het grootst? Wat is dan de fout op de trainingsdata?
 
-**b.** Bij *n* = 8 is de testfout kleiner dan de trainingsfout, terwijl de les het omgekeerde liet zien. Hoe kan dat? (Tip: er zijn maar acht voorbeelden en de ruis is willekeurig.)
+**b.** (uitleggen) Bij *n* = 8 is de testfout kleiner dan de trainingsfout, terwijl de les het omgekeerde liet zien. Hoe kan dat? (Tip: er zijn maar acht voorbeelden en de ruis is willekeurig.)
 
-**c.** (Vwo) Reken het gemiddelde uit over 30 keer trainen met andere voorbeelden (`seed` van 1 tot en met 30, `alle = maak(64, seed)` binnen de lus). Komen jouw getallen overeen met de grafiek in de les?
+**c.** (Vwo, schrijven) Reken het gemiddelde uit over 30 keer trainen met andere voorbeelden (`seed` van 1 tot en met 30, `alle = maak(64, seed)` binnen de lus). Komen jouw getallen overeen met de grafiek in de les?
 
-**d.** (Vwo) Kun je de testfout lager krijgen dan 0,33? Leg uit waarom wel of niet.
+**d.** (Vwo, uitleggen) Kun je de testfout lager krijgen dan 0,33? Leg uit waarom wel of niet.

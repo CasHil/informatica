@@ -33,6 +33,7 @@ Zoals in E1.7. Schrijf de letter op je wisbordje.
 VOORKENNIS (0:00 tot 0:03). Ophalen uit E1.7. Iedereen schrijft, op mijn teken tegelijk omhoog, daarna klik ik.
 Goed: D. Zonder adres kan er geen pakketje met een Aan worden gemaakt, dus de browser meldt dat de server niet gevonden is.
 Wie A kiest, denkt dat een router namen kan oplossen: dat deed R1 in het rollenspel van E1.7 niet. Wie B kiest, vergeet dat Aan een adres moet zijn. Wie C kiest, denkt dat een computer adressen verzint: wie het netwerk beheert, geeft de adressen uit (L2.1).
+Tweede vraag, mondeling, uit L1.4: "Wat gebeurt er met een pakketje als de rij van een router vol is?" (het valt weg). Ik wacht minstens drie seconden en kies een leerling met een naamstokje; een tweede leerling zegt het in eigen woorden. Wie "het wacht langer" zegt, denkt aan een rij die nooit vol raakt: herhaal dat er een vast aantal plekken is. Dat heb ik straks nodig bij de loketten.
 Koppel door: "Er zijn ruim driehonderd miljoen domeinnamen. Wie heeft het boek met al die namen?" (nakijken: het aantal wisselt per jaar; zie Materiaal.)
 Minder dan 80% goed: één minuut terug naar het telefoonboek van E1.7.
 -->
@@ -64,10 +65,10 @@ clicks: 3
 <!--
 ONTDEKKEN (0:05 tot 0:10). Op het scherm staan de vier loketten. Voor de eerste klik, 2 minuten in tweetallen op het wisbordje: "In welke volgorde bezoek je de loketten? Welk loket geeft het adres?"
 Verwacht: P, R, T. Wie P, R, T zegt, mag uitleggen waarom: "Het eindigt op .example, dus naar R. Dan fietsclub, dus naar T."
-Klik 1 tot 3 laten de stappen zien. Vraag steeds: "Welke regel gebruik je?"
+Zeg waarop de klas let: welk loket een verwijzing geeft en welk een adres. Klik 1 tot 3 laten de stappen zien. Vraag steeds: "Welke regel gebruik je?"
 Dan zonder klikken, op het wisbordje: "En mail.fietsclub.example? In welke volgorde?" (zelfde: P, R, T, nu de regel mail).
 Vraag: "Welk loket kende het adres? Welk loket kende alles?" Antwoord: alleen T gaf een adres, geen enkel loket kende alles.
-Laat een leerling zeggen hoe je de naam leest: van rechts naar links. Noem het nog niet DNS-hiërarchie.
+Een leerling verklaart hoe hij de naam las: van rechts naar links. Noem het nog niet DNS-hiërarchie.
 -->
 
 ---
@@ -90,14 +91,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een DNS-opzoeking stap voor stap volgen
-- Uitleggen waarom opnieuw opzoeken sneller gaat
-- Voorspellen hoe lang een oud adres blijft
+- Volgen: de servers in volgorde noemen
+- Uitleggen: waarom opnieuw opzoeken sneller gaat
+- Voorspellen: welk adres de resolver geeft
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). Waarom dit ertoe doet: elke app die je opent, begint met een naam opzoeken. Wie dit snapt, begrijpt waarom een site soms nog "op het oude adres" staat na een verhuizing en waarom DNS niet bij elk bezoek een rondreis maakt.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Doel 1 controleren we met controle 1 en 4, doel 2 met controle 2, doel 3 met controle 3. Alle drie komen terug in het exit-ticket.
 -->
 
@@ -113,7 +115,7 @@ clicks: 8
 UITLEG stap 1 en VOORDOEN (0:12 tot 0:18). Eén nieuw idee: jouw telefoon vraagt het niet zelf rond, een resolver doet het zoekwerk. Dat is de DNS-server die je school, thuisrouter of provider instelt.
 Drie zinnen bij elk bericht, steeds dezelfde: "Wie vraag ik? Wat weet die? Verwijst hij door of geeft hij een adres?" Eerst voorspellen: voor klik 2 vraag ik "welke server vraagt de resolver als eerste?" (de wortelserver, de enige die hij altijd kent).
 Klik 1: "Jij weet alleen de naam. Jij vraagt de resolver." Klik 2: "De resolver begint bij de wortelserver, net als jullie bij loket P." Klik 3: "De wortelserver kent geen adres, wel wie .example kent: een verwijzing." Klik 4 en 5: "Zelfde vraag aan de .example-server, weer een verwijzing, nu naar fietsclub.example." Klik 6 en 7: "De server van het domein kent het adres. Dit is het eerste bericht dat een adres bevat, in het geel." Klik 8: "De resolver geeft het adres aan jou." Dat adres is het Aan dat de routers uit L2.1 gebruiken.
-Vanaf klik 4 laat ik de klas de drie zinnen meezeggen. Achtmaal een bericht: vier heen, vier terug.
+De klas let op de gele berichten, want alleen daarin staat een adres. Na klik 3 verklaart een leerling waarom de wortelserver geen adres geeft. Vanaf klik 4 laat ik de klas de drie zinnen meezeggen. Achtmaal een bericht: vier heen, vier terug.
 Nog niet: het geheugen van de resolver.
 -->
 
@@ -187,7 +189,7 @@ clicks: 5
 
 <!--
 UITLEG stap 3 (0:24 tot 0:28). Eén nieuw idee: elk antwoord heeft een TTL (time to live), de tijd in seconden dat de resolver het mag onthouden. Hier 3600 seconden, dus een uur. Daarna vergeet hij het en vraagt opnieuw.
-Voor elke klik voorspelt de klas: "Welk adres krijgt Noor?" Klik 1: de resolver onthoudt .50 tot 11:00. Klik 2: om 10:20 verhuist de fietsclub naar .60. Klik 3: Noor vraagt om 10:30: de resolver heeft nog .50 onthouden en geeft dat. Klik 4: om 11:00 is de TTL op. Klik 5: Daan vraagt om 11:05: nu krijgt hij .60.
+Voor elke klik voorspelt de klas: "Welk adres krijgt Noor?" De klas let op het tijdstip van de wijziging en dat van het einde van de TTL. Na klik 3 verklaart een leerling waarom Noor nog het oude adres krijgt. Klik 1: de resolver onthoudt .50 tot 11:00. Klik 2: om 10:20 verhuist de fietsclub naar .60. Klik 3: Noor vraagt om 10:30: de resolver heeft nog .50 onthouden en geeft dat. Klik 4: om 11:00 is de TTL op. Klik 5: Daan vraagt om 11:05: nu krijgt hij .60.
 Boodschap: een verhuizing werkt niet meteen overal. Wie snel wil verhuizen, zet de TTL vooraf laag. Daar gaat opdracht 3d over.
 Kort noemen, niet uitwerken: er is geen teken van de domeinserver aan de resolver dat er iets is veranderd.
 -->
@@ -236,15 +238,23 @@ Minder dan 80% goed: opdracht 1b klassikaal.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2a tot en met c, 3 en 4
-- Vwo: opdracht 2c en 2d, 3 en 5
-- Vond je opdracht 1 lastig? Doe eerst 1d
+- Havo: 2a-c, 3, 4
+- Vwo: 2c, 2d, 3, 5
+- Alleen. Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Lastig? Begin met 1d. Klaar? 3d.
+
+</div>
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:47). Alleen starten als controle 3 en 4 goed gingen. Anders: opdracht 1b klassikaal en daarna 1d als steun en de tijd inkorten tot 9 minuten.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+ZELFSTANDIG WERKEN (0:35 tot 0:47). Begin pas als controle 3 en 4 goed gingen. Anders: opdracht 1b klassikaal en daarna 1d als steun en de tijd inkorten tot 9 minuten.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 3d, daarna 6).
+Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 1d. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Opdracht 6 (Python) is huiswerk, daar is een computer voor nodig.
 -->
 
@@ -259,7 +269,7 @@ Opdracht 6 (Python) is huiswerk, daar is een computer voor nodig.
 <!--
 EXIT-TICKET (0:47 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1. wortelserver, .example-server, domeinserver (doel 1). 2. De resolver onthoudt het antwoord en vraagt geen servers meer (doel 2). 3. Het oude adres, want de TTL loopt nog 20 minuten (doel 3).
-Ik sorteer de briefjes na de les op vraag 3. Dat bepaalt of ik L3.1 begin met één minuut over het geheugen van de resolver.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 3, dan begin ik L3.1 met één minuut over het geheugen van de resolver en de TTL.
 -->
 
 ---

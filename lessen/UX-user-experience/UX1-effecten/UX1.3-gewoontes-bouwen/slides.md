@@ -29,8 +29,9 @@ clicks: 1
 VOORKENNIS (0:00 tot 0:04), CONTROLE 1. Ophalen uit UX1.2: de drie soorten effect.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: D. De camera ziet het (camera-toets). Wie A kiest, verwart denken met doen; wie B kiest, verwart een gevoel met het gedrag dat erop volgt.
+Tweede vraag, mondeling, uit F2.2: "Een feed werkt als een lus. Wat zijn de drie stappen?" (tonen, meten, meer van wat scoort). Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
 Brug: "Vandaag gaat het om gedrag dat steeds terugkomt. Hoe vaak open jij een app zonder erbij na te denken?"
-Als vraag 2 van het exit-ticket van UX1.2 slecht ging (gevoel stuurt gedrag): doe eerst slide 10 van UX1.2 nog één keer, 2 minuten, en kort het ontdekken in tot 6 minuten.
+Was bij vraag 2 van het exit-ticket van UX1.2 minder dan 80% goed (gevoel stuurt gedrag): doe eerst slide 10 van UX1.2 nog één keer, 2 minuten, en kort het ontdekken in tot 6 minuten.
 -->
 
 ---
@@ -59,6 +60,7 @@ clicks: 20
 
 <!--
 ONTDEKKEN (0:06 tot 0:12). Eén klik is één tik in beide apps. Klik rustig door tot en met tik 12 (ongeveer een minuut); laat de klas zien welke bolletjes geel worden.
+Voordat ik doorklik, voorspelt de klas de twee getallen. De klas let op de teller onder elke rij; een leerling verklaart het verschil.
 Stop na klik 12: "Vanaf nu geven ze geen ster meer. Maar dat weet jij niet. Wat doe je? Hoeveel tikken zonder ster wacht je in A, hoeveel in B?" Laat de klas een getal op het wisbordje schrijven (twee getallen).
 Klik 13 tot 20: onder elke rij staat hoeveel tikken achter elkaar zonder ster, en wanneer dat langer is dan de langste stilte tot dan. In A weet je het na tik 15: elke derde tik was een ster, nu blijft hij weg. In B pas na tik 17: stiltes van vijf tikken waren al normaal.
 Vraag: "Waarom duurt het in B langer om te weten dat het voorbij is?" Laat de klas het zelf zeggen: de stilte hoort erbij.
@@ -85,14 +87,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- De vier delen van een haak aanwijzen
+- Aanwijzen: de vier delen van een haak
 - Uitleggen waarom variabel moeilijk loslaat
-- Een haak bedenken voor een gewoonte die je zelf wilt
+- Ontwerpen: haak met verwacht effect
 
 </Stagger>
 
 <!--
-DOELEN (0:13 tot 0:14). Bewust na het ontdekken.
+DOELEN (0:13 tot 0:14). Bewust na het ontdekken. Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: veel apps zijn gebouwd om gewoontes te maken. Wie het patroon ziet, snapt waarom hij terugkomt, en kan het ook voor een goed doel gebruiken: water drinken, oefenen, bewegen.
 Vandaag niet: of het mag of eerlijk is om gewoontes te bouwen waar de gebruiker niet om vroeg.
 -->
@@ -155,7 +157,7 @@ clicks: 4
 
 <!--
 UITLEG stap 2 (0:19 tot 0:21). Eén nieuw idee: waarom een variabele beloning vasthoudt. Eén klik per regel.
-Klik 1: "Bij A weet je het: na drie tikken. Bij B niet." Klik 2: "Dus is elke tik misschien de goede." Klik 3: "En dan voelt stoppen als net de ster missen." Klik 4: zeg dat dit een verwachting is.
+Klik 1: "Bij A weet je het: na drie tikken. Bij B niet." Klik 2: "Dus is elke tik misschien de goede." Klik 3: "En dan voelt stoppen als net de ster missen." Klik 4: zeg dat dit een verwacht effect is.
 Eerlijk zijn: het idee komt uit onderzoek van B. F. Skinner in de jaren vijftig, vooral met dieren. Bij mensen is het effect per persoon anders en per situatie. Apps gebruiken het toch vaak. Ik zeg: "Dit kan werken. Of het bij jou werkt, weet je pas als je het meemaakt."
 Let op: dit is een gedragsmatig effect (blijven tikken) dat via een gevoel loopt (spanning, nieuwsgierigheid). Vraag de klas welke soort effecten dat zijn (UX1.2).
 -->
@@ -221,7 +223,7 @@ clicks: 3
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:26 tot 0:30). Wij doen. Looptijd is een verzonnen hardloop-app. Dit is een gewoonte die de gebruiker zelf wil.
 Voor klik 1: de prikkel en de actie staan er al. Iedereen schrijft op het wisbordje een beloning of een investering voor Looptijd en zet erbij welk deel het is. Steek op. Ik kies twee antwoorden en vraag: "Is dit een beloning of een investering?" (Beloning: je krijgt iets nadat je gerend hebt. Investering: je stopt er iets in dat blijft.)
-Klik 1, 2, 3: het voorbeeld. Eigen ideeën zijn goed als het deel klopt.
+Klik 1, 2, 3: het voorbeeld. Een leerling verklaart waarom het deel een beloning of een investering is. Eigen ideeën zijn goed als het deel klopt.
 Minder dan 80% heeft het deel goed: nog één voorbeeld op het bord (een leer-app), steeds met de vragen van slide 7.
 -->
 
@@ -244,16 +246,18 @@ Alleen doorgaan naar zelfstandig werken als controle 2 tot en met 5 goed gingen.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2 en 3
-- Vwo: opdracht 3 en 4
-- Klaar? Opdracht 5 is huiswerk
+- Havo 2 en 3, vwo 3 en 4
+- Alleen; eerste twee minuten geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+- Klaar? Begin aan opdracht 5
 
 <Timer :minuten="14" />
 
 <!--
 ZELFSTANDIG WERKEN (0:31 tot 0:45). Alleen starten als controle 2 tot en met 5 goed gingen.
 Havo: opdracht 2 (5 minuten) en 3 (7 minuten). Vwo: opdracht 3 (7 minuten) en 4 (5 minuten). Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
-Opdracht 5 is huiswerk, ongeveer 10 minuten.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 5 doe je thuis, ongeveer 10 minuten) en klaar (opdracht 5 beginnen, havo ook opdracht 4).
+Wie bij controle 2 tot en met 5 fout had, werkt eerst met mij aan opdracht 2. Tijdens het rondlopen vraag ik bij opdracht 2 "Hoe weet je dat dit dat deel is?" en bij opdracht 3 en 4 "Hoe controleer je dat?".
 -->
 
 ---
@@ -262,12 +266,12 @@ Opdracht 5 is huiswerk, ongeveer 10 minuten.
 
 1. Noem de vier delen van een haak, met een voorbeeld
 2. Waarom blijft een variabele beloning vasthouden?
-3. Bedenk een haak voor een goede gewoonte. Schrijf je verwachting op
+3. Bedenk een haak voor een goede gewoonte. Schrijf je verwacht effect op
 4. Wat snap je nog niet?
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Vraag 1 toetst doel 1, vraag 2 doel 2, vraag 3 doel 3.
-Antwoorden in antwoorden.md. Ik sorteer na de les op vraag 3: wie alle vier de delen heeft, heeft het idee.
+Antwoorden in antwoorden.md. Na de les noteer ik per antwoord het percentage (goed … %, fout … %). Wie bij vraag 3 alle vier de delen heeft, heeft het idee. Is minder dan 80% goed bij vraag 3, dan klik ik aan het begin van de volgende les slide 7 van deze les nog eens door.
 -->
 
 ---

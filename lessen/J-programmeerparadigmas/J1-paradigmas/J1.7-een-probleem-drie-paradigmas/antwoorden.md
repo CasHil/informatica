@@ -4,9 +4,11 @@ Alle code is uitgevoerd met Python 3.13. Alle uitkomsten zijn nagerekend: de man
 
 ## Ophaalvraag (slide 2)
 
-C. `noteer` verandert de lijst buiten de functie. De andere drie geven alleen een waarde terug.
+(T1) C. `noteer` verandert de lijst buiten de functie. De andere drie geven alleen een waarde terug.
 
 ## Opdracht 1
+
+(T1)
 
 | | Sam | Noor | Daan |
 | --- | --- | --- | --- |
@@ -20,14 +22,14 @@ Daans `totaal` heeft nog steeds een lus en een variabele die verandert (`som`). 
 
 ## Opdracht 2
 
-**a.**
+**a.** (T1)
 
 ```python
 def hoofdletters(naam):
     return naam.upper()
 ```
 
-**b.**
+**b.** (T1)
 
 ```python
 def lange_namen(namen):
@@ -38,11 +40,11 @@ Voor `["Sam", "Noor", "Daan", "Yara", "Ali", "Mirthe"]` geeft beide versies `['N
 
 Veelgemaakte fouten: het `list(...)` vergeten (dan print je een `map`-object); eerst `map` en dan `filter` (`filter(is_lang, map(hoofdletters, namen))`): dat geeft hier toevallig hetzelfde, omdat hoofdletters de lengte niet veranderen, maar de volgorde maakt uit zodra de bewerking de voorwaarde verandert; `filter(is_lang(naam), namen)`: de functie wordt dan aangeroepen en niet doorgegeven.
 
-**c.** `uit`, de lijst die in de lus werd aangevuld met `uit.append`. De functionele versie bouwt geen lijst op die verandert.
+**c.** (T1) `uit`, de lijst die in de lus werd aangevuld met `uit.append`. De functionele versie bouwt geen lijst op die verandert.
 
 ## Opdracht 3 (havo)
 
-**a.**
+**a.** (T1)
 
 ```python
 def is_even(getal):
@@ -57,7 +59,7 @@ def kwadraten_van_even(getallen):
 
 Uitkomst voor `[1, 2, 3, 4]`: `[4, 16]`. Voor `[]` en `[1, 3]` komt een lege lijst: ook dat geven beide versies.
 
-**b.**
+**b.** (T1)
 
 ```python
 def is_lang(naam):
@@ -71,7 +73,7 @@ Beide versies geven 4 voor de zes namen (Noor, Daan, Yara, Mirthe).
 
 ## Opdracht 4
 
-**a.** Verwachte antwoorden (de details mogen verschillen):
+**a.** (T2) Verwachte antwoorden (de details mogen verschillen):
 
 | Programma | Wat pas je aan? |
 | --- | --- |
@@ -96,11 +98,13 @@ def totaal(mand):
 
 Noor lijkt hierop, in `met_korting`. Beide geven 21 met `{"naam": "cola", "prijs": 2, "soort": "fles"}` in de mand.
 
-**b.** Bij Daan, de lus roept `product.te_betalen()` aan en weet niet of het een gewoon product of een fles is. Dat is polymorfie uit J1.6.
+**b.** (T2) Bij Daan, de lus roept `product.te_betalen()` aan en weet niet of het een gewoon product of een fles is. Dat is polymorfie uit J1.6.
 
-**c.** (vwo) Er is geen goed of fout; let op de afweging. Een goed antwoord kiest Daan (elke soort een eigen klasse met een eigen `te_betalen`; de lus blijft klein) en noemt als nadeel: veel klassen, meer regels vooraf. Een ander goed antwoord kiest Noor of Sam met een tabel van regels per soort, en noemt als nadeel: één functie die steeds langer wordt en bij elke nieuwe soort moet worden aangepast. Onvoldoende is een antwoord zonder nadeel ("is gewoon beter"). Dit is het onderwerp van J2.1.
+**c.** (I, vwo) Er is geen goed of fout; let op de afweging. Een goed antwoord kiest Daan (elke soort een eigen klasse met een eigen `te_betalen`; de lus blijft klein) en noemt als nadeel: veel klassen, meer regels vooraf. Een ander goed antwoord kiest Noor of Sam met een tabel van regels per soort, en noemt als nadeel: één functie die steeds langer wordt en bij elke nieuwe soort moet worden aangepast. Onvoldoende is een antwoord zonder nadeel ("is gewoon beter"). Dit is het onderwerp van J2.1.
 
 ## Opdracht 5 (vwo)
+
+(T2)
 
 ```python
 class Fles(Product):
@@ -111,6 +115,8 @@ class Fles(Product):
 Uitkomst van `print(totaal(mand))`: 21. Het woord is **polymorfie**: dezelfde aanroep, `product.te_betalen()`, doet iets anders, afhankelijk van het soort object. Ook goed: overschrijven (van een methode).
 
 ## Opdracht 6 (extra)
+
+(T2)
 
 ```python
 class Cijfer:
@@ -132,8 +138,8 @@ def aantal_voldoende(cijfers):
 
 ## Exit-ticket
 
-1. Objectgeoriënteerd: gegevens (`prijs`) en gedrag (`te_betalen`) zitten samen in een klasse. Ook goed: de kortingsregel zit bij het product. Niet goed: "er is een lus".
-2. 
+1. (T1, doel 1) Objectgeoriënteerd: gegevens (`prijs`) en gedrag (`te_betalen`) zitten samen in een klasse. Ook goed: de kortingsregel zit bij het product. Niet goed: "er is een lus". Veelgemaakte fout: imperatief, omdat Daans `totaal` een lus en een veranderende `som` heeft.
+2. (T1, doel 2)
 ```python
 def is_even(getal):
     return getal % 2 == 0
@@ -141,8 +147,8 @@ def is_even(getal):
 def aantal_even(lijst):
     return len(list(filter(is_even, lijst)))
 ```
-`aantal_even([1, 2, 4, 7])` geeft 2, `aantal_even([])` geeft 0.
-3. Bij Daan: een nieuwe subklasse `Fles`. Ook goed: Noor, als de leerling uitlegt dat `totaal` niet verandert (wel `met_korting`). Bij Noor is de lus er niet.
+`aantal_even([1, 2, 4, 7])` geeft 2, `aantal_even([])` geeft 0. Veelgemaakte fouten: `sum` of `map` in plaats van `len` (telt de waarden op in plaats van de overgebleven getallen), en `filter` zonder `list(...)` of `len`.
+3. (T2, doel 3) Bij Daan: een nieuwe subklasse `Fles`. Ook goed: Noor, als de leerling uitlegt dat `totaal` niet verandert (wel `met_korting`). Bij Noor is de lus er niet.
 
 ## Veelgemaakte fouten in het hele werkblad
 

@@ -24,13 +24,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. de kans dat minstens één van n mensen een misser maakt berekenen met 1 − (1 − p)^n en uitleggen waarom "iedereen moet beter opletten" geen maatregel is;
-2. een menselijke fout indelen als misleiding, vergissing of omweg en de oorzaak noemen;
-3. bij elke soort een maatregel kiezen die bij de oorzaak past, en zeggen welke maatregel niet past.
+1. de kans dat minstens één van n mensen een misser maakt **berekenen** met 1 − (1 − p)^n (toepassen). Je laat het zien door die kans uit te rekenen voor 20 mensen met 5% per persoon;
+2. een menselijke fout **indelen** als misleiding, vergissing of omweg en de oorzaak noemen (begrijpen). Je laat het zien door bij drie gevallen de soort en de oorzaak op te schrijven;
+3. bij elke soort een maatregel **kiezen** die bij de oorzaak past, en zeggen welke maatregel niet past (toepassen). Je laat het zien door bij een geval een maatregel te noemen die past, een die niet past, en te zeggen waarom "iedereen moet beter opletten" geen maatregel is.
 
 Waarom dit ertoe doet: bij mensen is de kans op een misser nooit nul. Wie een systeem bouwt dat steunt op "iedereen let altijd op", bouwt op een kans die bij een grote groep bijna 100% is. Een risicoanalyse (N1.5) begint bij zo'n kans.
 
-De doelen staan op slide 6, na de ontdekking. Dat is bewust: de klas ziet eerst zelf dat het grote bedrijf elke keer misgaat, voordat de som en de naam komen.
+De doelen staan op slide 6, na de ontdekking. Dat is bewust: de klas ziet eerst zelf dat het grote bedrijf elke keer misgaat, voordat de som en de naam komen. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -54,7 +54,9 @@ De doelen staan op slide 6, na de ontdekking. Dat is bewust: de klas ziet eerst 
 | 0:45 | 4 | Afsluiting | 17 | Exit-ticket | Vult briefje in |
 | 0:49 | 1 | Vooruitblik | 18 | Slotvraag: welk risico eerst? | Luistert |
 
-Tijdsom: 3 + 2 + 4 + 1 + 1 + 3 + 2 + 1 + 2 + 3 + 1 + 5 + 1 + 4 + 12 + 4 + 1 = 50 minuten (de minuten staan in de sprekersnotities per slide).
+Totale tijd: 3 + 2 + 4 + 1 + 1 + 3 + 2 + 1 + 2 + 3 + 1 + 5 + 1 + 4 + 12 + 4 + 1 = 50 minuten (de minuten staan in de sprekersnotities per slide).
+
+Het langste stuk uitleg achter elkaar is 5 minuten: slide 7 en 8 samen (0:11 tot 0:16), waarin de klas bij elke klik voorspelt, en het voordoen op slide 13.
 
 **Loopt de les uit:** slide 10 (training) wordt een mondelinge opmerking bij slide 7 ("en als iedereen veel beter oplet? Probeer 1 op 100 op de rekenmachine") en het zelfstandig werken wordt 9 minuten: havo doet opdracht 1a, 1b en 2c en 2d, vwo opdracht 1c en 3a. De rest gaat naar huiswerk (dan ongeveer 10 minuten meer). Het exit-ticket gaat nooit weg.
 
@@ -67,6 +69,7 @@ Tijdsom: 3 + 2 + 4 + 1 + 1 + 3 + 2 + 1 + 2 + 3 + 1 + 5 + 1 + 4 + 12 + 4 + 1 = 50
 - Wie C kiest, verspreidt het zonder te controleren.
 - Wie D kiest, stopt wel, maar meldt niet: de volgende ontvanger krijgt hetzelfde bericht.
 - Overgang: "Jullie weten hoe je dit herkent. Maar wat gebeurt er als een heel bedrijf dit bericht krijgt?" Aansluiting op N1.3: "Vorige les las een programma zijn invoer als opdracht. Een mens kan dat ook doen." Waren er bij N1.3 briefjes met een fout bij vraag 2 (injectie)? Voeg dan één zin toe: "Injectie is gegevens die als opdracht worden gelezen." Meer niet: dat is geen nieuwe stof.
+- Ophaalvraag uit een eerdere unit (D1.4), mondeling, direct na controle 1: "Wat geeft `2 ** 3` in Python?" Acht. De klas schrijft het op het wisbordje. Die `**` heb ik straks nodig op slide 8 (`0.95 ** 10`). Wie 6 antwoordt, verwart `**` met `*`: ik schrijf `2 * 3` en `2 ** 3` naast elkaar op het bord.
 
 ## Uitleg in kleine stappen
 
@@ -85,6 +88,10 @@ Elke stap brengt één nieuw idee. Tussen de stappen doet de leerling iets.
 2. Slide 4, 4 minuten: `Campagne`. Links een bakkerij met 10 mensen, rechts een keten met 100. Elke klik is een nieuw nepbericht naar beide. Gele stippen klikten (kans 5% per persoon, met een vaste seed getrokken, dus altijd hetzelfde beeld). Ik vraag voor elke klik: "Gaat het deze keer mis, links? En rechts?" De klas steekt een duim omhoog of omlaag. Na acht klikken: links 3 van 8, rechts 8 van 8.
 3. Slide 5, 1 minuut: "Eén misser is genoeg." Een leerling zegt het in eigen woorden. Ik vraag: "Welke persoon is hier dom?" (niemand: ze klikken maar 1 op 20 keer.)
 
+**Wat de klas let op bij de demo's.** Bij `Campagne` (slide 4) voorspelt de klas per klik of het misgaat en let ze op het verschil tussen links en rechts. Na klik 8 verklaart een leerling waarom rechts elke keer misgaat. Bij `KansBalk` (slide 7) voorspelt de klas de gele balk voor elke klik, let ze op hoe snel hij groeit, en verklaart een leerling waarom 2 mensen niet precies 10% geven.
+
+**Verbinding:** op slide 8 zet ik de balken van slide 7 naast de som in Python (twee weergaven van dezelfde kans: 40% op de balk is 0.4013 in de rij). Op slide 13 haal ik de 100 mensen van slide 4 terug om te laten zien waarom "let beter op" een vergissing niet oplost (van de som naar de maatregel).
+
 Ik zeg tot slide 5 niet "kans" of "formule". Vragen die helpen: "Wat is het verschil tussen links en rechts?" (aantal mensen), "Wie moet er nu opletten?" (iedereen, elke keer).
 
 ## Voordoen (hardop denken)
@@ -101,11 +108,11 @@ Ik zeg tot slide 5 niet "kans" of "formule". Vragen die helpen: "Wat is het vers
 
 Vanaf klik 3 laat ik de klas de vraag voor de volgende klik zeggen. Ik zeg erbij dat bedrijf en namen verzonnen zijn.
 
-**Slide 8, 2 minuten (de som).** Eerst voorspellen: "Wat komt er uit?" De kans dat niemand klikt is 0,95 keer zichzelf, zoveel keer als er mensen zijn. Daarom is "minstens één klikt" één min dat. Ik doe rij 1 voor: "0.95 ** 10 is 0,5987. Dus één min dat is 0,4013: 40%. Dezelfde 40% als op de balk."
+**Slide 8, 2 minuten (de som).** Eerst voorspellen: "Wat komt er uit?" De kans dat niemand klikt is 0,95 keer zichzelf, zoveel keer als er mensen zijn. Daarom is "minstens één klikt" één min dat. Ik doe rij 1 voor: "0.95 ** 10 is 0,5987. Dus één min dat is 0,4013: 40%. Dezelfde 40% als op de balk." Bij de code loop ik elke rij regel voor regel na en zeg ik de waarden hardop. Haakt een leerling af, dan doe ik rij 1 nog eens met 2 mensen (0.95 ** 2 is 0,9025, dus 1 min dat is 0,0975) en zet ik de balk van slide 7 ernaast.
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vijf controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Na elke vraag wacht ik minstens drie seconden. Bij een mondelinge vraag kies ik de leerling met een naamstokje en laat ik een goed antwoord door een tweede leerling in eigen woorden herhalen. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom, een andere uitleg en een extra opgave; pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -130,19 +137,30 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 16, 12 minuten.** Alleen starten als controle 4 en 5 goed gingen. Anders opdracht 2b eerst klassikaal en het zelfstandig werken inkorten tot 9 minuten (zie boven). Geen computer in de les; een rekenmachine mag.
+**Slide 16, 12 minuten.** Begin pas als controle 4 en 5 goed gingen. Gingen ze niet goed, doe dan eerst opdracht 2b klassikaal en kort het zelfstandig werken in tot 9 minuten (zie boven). Geen computer in de les; een rekenmachine mag.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 1a en 1b | Kansen berekenen met de formule en de rekenmachine | in de les | overslaan | 4 |
-| 1c | 600 mensen, 1% per persoon: kans en wat dat zegt | in de les | in de les | 2 |
-| 2c tot en met 2e | Drie gevallen: soort, oorzaak, maatregel die past en die niet past | in de les | huiswerk | 5 |
-| 3a | Een dag in de bakkerij: drie kwetsbaarheden, soort en oorzaak | huiswerk | in de les | 3 |
-| 3b | Bij elke kwetsbaarheid een maatregel die past | niet | in de les | 2 |
-| 4a en 4b | Vanaf hoeveel mensen 50% en 90%? | niet | in de les | 4 |
-| 4c | Twee redenen waarom het model niet klopt | niet | huiswerk | 3 |
-| 5 | Python: functie `kans_minstens_een` en een tabel | huiswerk | huiswerk | 15 |
-| 3c | Waarom Sam niets zegt, en wat een bedrijf kan doen | extra | extra | |
+De instructie telt mee in de twaalf minuten en staat ook op de slide:
+
+- Wat: havo opdracht 1 en 2c tot en met 2e; vwo opdracht 1c, 3a, 3b, 4a en 4b. Vond je opdracht 2 lastig, begin dan met 2a.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: twaalf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 3c.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 1a en 1b | vastzetting | Kansen berekenen met de formule en de rekenmachine | in de les | overslaan | 4 |
+| 1c | verdieping | 600 mensen, 1% per persoon: kans en wat dat zegt | in de les | in de les | 2 |
+| 2c tot en met 2e | vastzetting | Drie gevallen: soort, oorzaak, maatregel die past en die niet past | in de les | huiswerk | 5 |
+| 3a | verdieping | Een dag in de bakkerij: drie kwetsbaarheden, soort en oorzaak | huiswerk | in de les | 3 |
+| 3b | verdieping | Bij elke kwetsbaarheid een maatregel die past | niet | in de les | 2 |
+| 4a en 4b | verdieping | Vanaf hoeveel mensen 50% en 90%? | niet | in de les | 4 |
+| 4c | synthese | Twee redenen waarom het model niet klopt | niet | huiswerk | 3 |
+| 5 | synthese | Python: functie `kans_minstens_een` en een tabel | huiswerk | huiswerk | 15 |
+| 3c | verdieping | Waarom Sam niets zegt, en wat een bedrijf kan doen | extra | extra | |
+
+Wie bij controle 4 of 5 onder de balk zat, werkt de eerste minuten met mij aan opdracht 2b, de makkelijkste, en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 1 en 2 vraag ik "Wat is je volgende stap?", bij 3 en 4 "Hoe controleer je dat?".
 
 Opstarten (werkblad pakken, rekenmachine): 1 minuut. Havo: 1 + 4 (1a en 1b) + 2 (1c) + 5 (2c tot 2e) = 12. Vwo: 1 + 2 (1c) + 5 (3a en 3b) + 4 (4a en 4b) = 12. Vwo 4a en 4b gaat sneller als de leerling begint bij de balken van slide 7 (14 en 45 liggen daartussen) en dan rekent.
 
@@ -154,10 +172,10 @@ Opstarten (werkblad pakken, rekenmachine): 1 minuut. Havo: 1 + 4 (1a en 1b) + 2 
 
 1. Kans dat minstens één van 20 mensen klikt, elk 5%? (doel 1; 64%)
 2. Een medewerker mailt een bestand naar zijn privémail om thuis te werken. Soort en maatregel? (doel 2 en 3; omweg, veilig thuis werken makkelijker maken)
-3. Waarom helpt "let beter op" niet tegen vergissingen? (doel 1 en 3; elke persoon houdt een kans op een fout, bij veel mensen of mails is er altijd minstens één misser, dus het systeem moet de fout opvangen)
+3. Waarom helpt "let beter op" niet tegen vergissingen? (doel 3; elke persoon houdt een kans op een fout, bij veel mensen of mails is er altijd minstens één misser, dus het systeem moet de fout opvangen)
 4. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 1 en 3. Bij veel fouten bij vraag 1 begin ik N1.5 met één kansvoorbeeld op het bord.
+Na de les noteer ik per vraag het percentage: vraag 1 goed … %, fout … % (5%, 100% of 36%); vraag 2 goed … %, fout … % (misleiding of vergissing); vraag 3 goed … %, fout … %. Is minder dan 80% goed bij vraag 1, dan open ik de volgende les met één kansvoorbeeld op het bord: dezelfde som, met een andere groep. Is minder dan 80% goed bij vraag 2 of 3, dan vraag ik aan het begin van de volgende les eerst een wisbordvraag over de drie soorten.
 
 **Slide 18** is de vooruitblik: deze les ging over één deel van een risico, de kans. In N1.5 komt daar het gevolg bij (de schade, zoals het belang in N1.2) en leer je risico's rangschikken om te kiezen wat je eerst aanpakt.
 
@@ -170,20 +188,29 @@ Na de les sorteer ik de briefjes op vraag 1 en 3. Bij veel fouten bij vraag 1 be
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een goede medewerker maakt geen fouten | Slide 3, antwoord 5% of 25% | Slide 4: acht keer dezelfde 5%, en het grote bedrijf gaat elke keer mis |
-| De kans bij 10 mensen is 10 keer de kans bij één | Moment 2, antwoord 100% of "50%" | De balken: bij twee mensen is het 9,8% in plaats van 10% (de kans telt maar één keer) |
-| Fouten van mensen zijn domheid | "Dat zou mij niet gebeuren" | De drie soorten: geen enkele is domheid; de kans is een eigenschap van de situatie (haast, vermoeidheid) |
-| Strengere regels lossen een omweg op | Moment 4, antwoord B; opdracht 2d | De omweg bestaat omdat de veilige weg te lastig is; maak die makkelijker |
-| Wie fouten bestraft, krijgt minder fouten | Moment 4, antwoord C | F4.1: mensen melden dan geen fouten meer, en juist melden helpt |
-| Training lost het op | Moment 4, antwoord A | Slide 10: ook 1 op 1000 geeft bij 100 mensen nog 9,5% per bericht |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| De kans bij een groep | kans op minstens één misser | De kans dat in een groep van n mensen minstens één persoon een misser maakt | 40% bij 10 mensen met 5% per persoon | De 5% van één persoon |
+| Vergissing | vergissing | Je wilt het goed doen en het gaat per ongeluk mis | Noor typt 5000 in plaats van 500 | Sam die zijn wachtwoord met opzet deelt |
+| Omweg | omweg | Je weet de regel en kiest een makkelijkere weg, omdat de veilige weg te lastig is | Een klantenlijst op een usb-stick omdat inloggen op afstand niet werkt | Een telefoontje dat je onder druk zet |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een goede medewerker maakt geen fouten | Slide 3, antwoord 5% of 25% | Eerst laten voorspellen (slide 3), dan pas de som | Slide 4: acht keer dezelfde 5%, en het grote bedrijf gaat elke keer mis | Hypothese |
+| De kans bij 10 mensen is 10 keer de kans bij één | Moment 2, antwoord 100% of "50%" | Bij elke klik van de balk eerst een gok laten opschrijven (slide 7) | De balken: bij twee mensen is het 9,8% in plaats van 10% (de kans telt maar één keer) | Hypothese |
+| Fouten van mensen zijn domheid | "Dat zou mij niet gebeuren" | Op slide 5 vragen "Welke persoon is hier dom?" en zeggen dat niemand het is | De drie soorten: geen enkele is domheid; de kans is een eigenschap van de situatie (haast, vermoeidheid) | Hypothese |
+| Strengere regels lossen een omweg op | Moment 4, antwoord B; opdracht 2d | Bij elke omweg eerst vragen "Waarom doet Sam dit?" | De omweg bestaat omdat de veilige weg te lastig is; maak die makkelijker | Hypothese |
+| Wie fouten bestraft, krijgt minder fouten | Moment 4, antwoord C | Het woord "schuld" niet gebruiken bij een fout; praten over de oorzaak | F4.1: mensen melden dan geen fouten meer, en juist melden helpt | Hypothese |
+| Training lost het op | Moment 4, antwoord A | De som van slide 10 laten voorspellen voordat de training ter sprake komt | Slide 10: ook 1 op 1000 geeft bij 100 mensen nog 9,5% per bericht | Hypothese |
+
+Het exit-ticket toetst de eerste, tweede en vierde rij (vraag 1, 3 en 2).
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- N1.4` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachines (rekenmachine-app op de telefoon mag niet; de telefoon is dicht).
+- Wisbordjes en stiften (doel: controle van begrip, iedereen antwoordt), briefjes voor het exit-ticket, rekenmachines (doel 1; rekenmachine-app op de telefoon mag niet; de telefoon is dicht).
 - Computer met Python 3 voor opdracht 5 (thuis); in de les is geen computer nodig.
+- `Campagne` (slide 4) en `KansBalk` (slide 7) dienen doel 1, `Soorten` (slide 11) doel 2 en `Denkstappen` (slide 13) doel 3.
 - Slide 4, 7, 11 en 13 zijn kliksgestuurd en dus terug te klikken: elk beeld hangt alleen van het kliknummer af. De uitkomsten in `Campagne` zijn met Python getrokken (kans 5%, seed 136) en staan vast in het onderdeel; de kans op minstens één klik is bij 10 mensen 40% (hier 3 van 8) en bij 100 mensen 99,4% (hier 8 van 8).
 - Alle getallen in de deck zijn uitgerekend met Python (zie `antwoorden.md`). De kansen per persoon (5%, 1%, 0,1%) zijn rekenvoorbeelden en geen metingen. Er staan geen foutmeldingen in de les; de Python-opdracht 5 print alleen getallen (met een punt als decimaalteken), dus er is geen verschil tussen Python-versies vanaf 3.8. Ik noem geen cijfers over hoeveel inbraken door menselijke fouten komen; die verschillen per bron en jaar, en horen hier niet.

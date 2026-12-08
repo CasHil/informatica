@@ -37,6 +37,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.3: input() geeft tekst, int() maakt e
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Wie A kiest, slaat regel 2 over: zonder int() was het 77 geweest. Vraag: "Welk type zit er in getal?"
 Brug: "We kunnen nu getallen vragen, maar alleen nog optellen. Vandaag de rest van de rekenmachine."
+Tweede vraag mondeling, uit S.2: "Wat deed je na elke stap met de plek van de robot?" (de nieuwe plek opschrijven en daarmee verder). Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
 -->
 
 ---
@@ -90,7 +91,8 @@ clicks: 6
 <Verdeel :totaal="200" :per="60" groep="uur" eenheid="minuten" />
 
 <!--
-ONTDEKKEN (0:07 tot 0:11). Dit is wat de leerlingen in hun hoofd deden, nu als beeld. Eerst voorspellen, dan klikken.
+ONTDEKKEN (0:07 tot 0:11). Dit is wat de leerlingen in hun hoofd deden, nu als beeld. Eerst voorspellen, dan klikken. Ik zeg waar de klas op let: wat er over is als er geen heel uur meer in past. Een leerling verklaart waarom er twee antwoorden zijn.
+Verbinding: de balk en de tekens // en % zijn dezelfde verdeling in twee weergaven, plaatje en code.
 Klik 1, 2, 3: steeds een heel uur eraf. Ik vraag na elke klik: "Past er nog een in?"
 Klik 4: 20 over. Daar past geen heel uur meer in. Twee antwoorden dus: 3 hele keren, en 20 over.
 Nu pas de namen. Klik 5: "hoe vaak past het" schrijf je in Python met twee schuine strepen: 200 // 60 is 3.
@@ -106,14 +108,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- De uitkomst van een som in Python voorspellen
-- Een som in de goede volgorde uitrekenen
-- Verdelen in hele keren en een rest
+- Voorspellen: uitkomst en type van een som
+- Uitrekenen: elke stap op een nieuwe regel
+- Verdelen: hele keren en rest
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). De doelen komen bewust na de puzzel: de leerlingen hebben // en % dan al zelf nodig gehad.
+Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: elk programma rekent. Een prijs met korting, een score, de tijd die nog over is. Python rekent precies volgens vaste regels. Wie die regels kent, schrijft sommen die doen wat hij bedoelt.
 -->
 
@@ -133,7 +136,7 @@ Goed is A: 5 past 3 keer in 17 (dat is 15), en er blijven 2 over. Drie volle zak
 Wie B kiest, deelt gewoon: dat is 17 / 5.
 Wie C kiest, haalt de twee tekens door elkaar.
 Wie D kiest, weet wat // doet maar niet wat de rest is.
-Minder dan 80% goed: nog een keer met een balk op het bord, 14 // 4 en 14 % 4 (3 en 2).
+Heeft minder dan 80% het goed, doe het dan nog een keer met een balk op het bord, 14 // 4 en 14 % 4 (3 en 2).
 -->
 
 ---
@@ -187,7 +190,7 @@ clicks: 4
 
 <!--
 UITLEG stap 3 en CONTROLE 3 (0:19 tot 0:22). Eén nieuw idee: Python rekent niet van links naar rechts, maar in een vaste volgorde.
-Eerst kiezen op het wisbordje: 20 of 14? Tegelijk omhoog. Ik turf.
+Eerst kiezen op het wisbordje: 20 of 14? Tegelijk omhoog. Ik turf. Ik zeg waar de klas op let: welk stuk oplicht. Een leerling verklaart waarom dat stuk eerst aan de beurt is. Ik loop de som stap voor stap na en noem elke tussenwaarde hardop.
 Klik 1: het stuk dat eerst aan de beurt is, licht op. "Welk stuk rekent Python eerst uit?" 3 * 4, want keer gaat voor plus.
 Klik 2: het stuk is vervangen door zijn uitkomst. De som is korter geworden: 2 + 12.
 Klik 3 en 4: nog één som over, 14.
@@ -255,7 +258,7 @@ Goed is B: eerst 4 / 2 = 2.0, dan 10 - 2.0 = 8.0.
 Wie A kiest, rekent van links naar rechts: (10 - 4) / 2.
 Wie C kiest, heeft de volgorde goed maar vergeet dat / een kommagetal geeft.
 Wie D kiest, maakt beide fouten.
-Minder dan 80% goed: 10 - 4 / 2 samen op het bord uitschrijven, regel voor regel zoals op de vorige slides.
+Heeft minder dan 80% het goed, schrijf dan 10 - 4 / 2 samen op het bord uit, regel voor regel zoals op de vorige slides.
 -->
 
 ---
@@ -272,7 +275,7 @@ In het vakje minuten zit 200. Voorspel: wat zit er straks in het vakje uren?
 Klik 1 en 2: Python kijkt eerst in het vakje en zet de waarde op de plek van de naam.
 Klik 3 en 4: dan rekent hij de som uit tot er één waarde over is.
 Klik 5: nu pas gaat die waarde het vakje in. In het vakje zit 3, niet de som.
-Dit zagen we al bij x = x + 1 in D1.2: eerst rechts uitrekenen. Het geldt overal waar een expressie staat, ook tussen de haakjes van print().
+Verbinding: dit zagen we al bij x = x + 1 in D1.2: eerst rechts uitrekenen. Het geldt overal waar een expressie staat, ook tussen de haakjes van print().
 -->
 
 ---
@@ -296,22 +299,30 @@ BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:36). Op papier.
 1a (20 - 4 * 3) schrijf ik op het bord uit, de klas zegt voor. 1b en 1c in tweetallen. 1d alleen: dat is de som op deze slide.
 Dan klikken en op het wisbordje: de uitkomst van 1d. Goed: 3.0 (eerst 2 ** 3 = 8, dan 8 / 4 = 2.0, dan 1 + 2.0).
 Wie 3 schrijft, vergeet dat / een kommagetal geeft. Wie 6.75 schrijft, rekent van links naar rechts. Wie 2.5 schrijft, leest ** als keer.
-Minder dan 80% goed: 1d samen op het bord, daarna pas zelfstandig werken.
+Heeft minder dan 80% het goed, doe dan 1d samen op het bord en laat daarna pas zelfstandig werken beginnen.
 -->
 
 ---
 
 # Nu jij: werk verder op het werkblad
 
-- Havo: opdracht 2, 3 en 4
-- Vwo: opdracht 3, 4 en 5a
-- Klaar? Opdracht 7 of 8
-- Huiswerk: je route afmaken en opdracht 6
+- Havo: 2, 3 en 4
+- Vwo: 3, 4 en 5a
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 7 of 8. Thuis: 6.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 4 en 5 goed gingen.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 en 5 goed gingen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is en opdracht 6 doe je thuis) en klaar (opdracht 7 of 8).
+Wie bij controle 4 of 5 onder de balk zat, werkt eerst met mij aan opdracht 3. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?"
 Opdracht 3 is op de computer: het programma van de filmmarathon. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Veel gezien: / gebruiken waar // moet, en int() vergeten bij de invoer.
 Huiswerk: havo maakt opdracht 4 af, vwo opdracht 5b en 5c. Opdracht 6 is voor iedereen. Opdracht 7 en 8 zijn extra.
@@ -329,7 +340,7 @@ Huiswerk: havo maakt opdracht 4 af, vwo opdracht 5b en 5c. Opdracht 6 is voor ie
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1) 11 en 14. 2) 3.0, en 4 1. 3) 135 // 60 (dat is 2) en 135 % 60 (dat is 15).
-Ik sorteer de briefjes na de les op vraag 3: dat bepaalt de start van D1.5.
+Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 3 goed, dan teken ik bij de ophaalvraag van D1.5 de balk op het bord.
 -->
 
 ---

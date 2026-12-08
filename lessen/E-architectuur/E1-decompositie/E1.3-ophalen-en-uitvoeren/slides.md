@@ -34,6 +34,8 @@ Goed: B. SCHRIJF zet de inhoud van A in het geheugen, op adres 4.
 Wie A kiest, draait lezen en schrijven om. Lezen gaat van het geheugen naar de processor, schrijven andersom.
 Wie C kiest, ziet "A" en "4" als getallen om te rekenen. 4 is een adres, geen getal om mee te rekenen.
 Wie D kiest, denkt dat schrijven het vakje van de processor leeg maakt. A houdt zijn getal; alleen adres 4 verandert.
+Tweede vraag mondeling, uit D1.7: "Wanneer stopt een while-lus?" (als de voorwaarde onwaar wordt). Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Dat heb ik straks nodig bij STOP.
+Was minder dan 80% goed bij vraag 2 van het exit-ticket van E1.2, dan doe ik eerst één extra reeks op het bord: LEES 1 naar A (adres 1 bevat 3), A = A + A, SCHRIJF A naar 4 (6).
 Mondeling: "Vorige les gaf ik jullie de opdrachten: LEES, SCHRIJF, A = A + B. Een echte processor krijgt zijn opdrachten niet van mij. Vandaag zoeken we uit van wie dan wel."
 -->
 
@@ -137,15 +139,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Ophalen, decoderen en uitvoeren in volgorde noemen
-- Een programma van de machine uitvoeren
-- Zeggen wat een sprong met de teller doet
+- Noemen: ophalen, decoderen, uitvoeren in volgorde
+- Uitvoeren: een programma van de machine
+- Voorspellen: wat een sprong doet
 
 </Stagger>
 
 <!--
 DOELEN (0:17 tot 0:18). De doelen komen na het spel: de leerlingen hebben de drie stappen net zelf gedaan.
 Waarom dit ertoe doet: elk programma dat je schrijft, ook je Python-programma's van D1, wordt uiteindelijk zo uitgevoerd: een voor een, door een processor die ophaalt en uitvoert. Wie dit snapt, begrijpt waarom een computer niets "van zichzelf" doet.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria voor het exit-ticket.
 Doel 1 komt terug bij controle 1 en 2, doel 2 bij de voorbeelden en controle 4, doel 3 bij controle 3 en 4. Alle drie staan in het exit-ticket.
 -->
 
@@ -186,6 +189,7 @@ Klik 7 tot 9 (AFTREK 10): "Teller 2, cel 2: AFTREK 10. Teller wordt 3. Trek de i
 Klik 10 tot 12 (BEWAAR 11): "Teller 3, cel 3: BEWAAR 11. Teller wordt 4. Nu schrijf ik: cel 11 krijgt de 9. Alleen hier verandert het geheugen."
 Klik 13 tot 15 (STOP): "Teller 4, cel 4: STOP. Teller wordt 5. De machine houdt op."
 Zeg het zelf twee keer hardop: "Ophalen: de teller zegt waar. Decoderen: wat moet ik doen? Uitvoeren: doen." Opdrachten en getallen staan allebei in het geheugen. De processor weet het verschil omdat de teller naar de opdrachten wijst.
+De klas let op de teller en op A. Na klik 15 verklaart een leerling (naamstokje) waarom de teller al bij het ophalen een verder gaat; een tweede leerling zegt het in eigen woorden na. Ik loop elke opdracht regel voor regel na en noem de waarden hardop; haakt iemand af, dan doe ik die opdracht nog eens in drie stappen met de klas.
 -->
 
 ---
@@ -265,12 +269,21 @@ clicks: 0
 
 - Havo: opdracht 3 en 4
 - Vwo: opdracht 4 en 5
-- Klaar? Opdracht 6
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 3 en 4 goed gingen (ongeveer 80%).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 6 is huiswerk) en klaar (opdracht 6, a en c op papier).
+Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 3. Ik vraag bij opdracht 3 "Wat is je volgende stap?" en bij opdracht 4 "Hoe controleer je dat?".
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Havo: opdracht 3 ongeveer 5 minuten, opdracht 4 ongeveer 4. Vwo: opdracht 4 ongeveer 3, opdracht 5 ongeveer 6.
 Alles is op papier. Opdracht 6 is huiswerk en heeft een computer met Python nodig.
 -->
@@ -289,7 +302,7 @@ clicks: 0
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 ophalen, decoderen, uitvoeren; de teller wijst naar de cel met de volgende opdracht en gaat bij het ophalen een verder (doel 1). 2 LAAD 5: A = 4; TEL 5: A = 8; BEWAAR 6: cel 6 wordt 8 (doel 2). 3 De teller wordt 7: de volgende opdracht wordt opgehaald uit cel 7 (doel 3).
-Ik sorteer de briefjes na de les op vraag 2: wie 4 schrijft, vergeet TEL 5; wie 9 schrijft, telt 4 + 5 (het adres als getal). Bij veel foute antwoorden leg ik aan het begin van E1.4 de drie stappen in één minuut opnieuw uit.
+Ik sorteer de briefjes na de les op vraag 2 en noteer per antwoord het percentage: wie 4 schrijft, vergeet TEL 5; wie 9 schrijft, telt 4 + 5 (het adres als getal). Is minder dan 80% goed bij vraag 2, dan leg ik aan het begin van E1.4 de drie stappen in één minuut opnieuw uit.
 -->
 
 ---

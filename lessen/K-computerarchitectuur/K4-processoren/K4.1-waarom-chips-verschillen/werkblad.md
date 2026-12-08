@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Een **kern** is een processor op de chip. De **kloksnelheid** zegt hoeveel slagen per seconde een kern doet (1 GHz is een miljard slagen). In de les gebruiken we een eenvoudig model, geen meting.
 
 ## Opdracht 1: ontwerp de chip (individueel, daarna klassikaal)

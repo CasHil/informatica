@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 De vriendengroep uit de les, als dictionary van lijsten. Bij elke knoop staan de buren in een vaste volgorde. In die volgorde pak je ze ook bij breedte eerst.
 
 ```python
@@ -20,7 +22,7 @@ vrienden = {
 
 Regels: pak de eerste uit de wachtrij. Bekijk zijn buren, in de volgorde van de lijst. Een buur die nog niet bij bezocht staat, komt achteraan in de wachtrij en bij bezocht.
 
-**a.** Begin bij **Tim**. De eerste regel is ingevuld.
+**a.** (traceren) Begin bij **Tim**. De eerste regel is ingevuld.
 
 | uit de wachtrij | nieuwe buren | wachtrij daarna |
 | --- | --- | --- |
@@ -34,7 +36,7 @@ Regels: pak de eerste uit de wachtrij. Bekijk zijn buren, in de volgorde van de 
 
 Volgorde waarin de knopen uit de wachtrij kwamen: ..........................................
 
-**b.** Begin nu alleen bij **Yara**. Maak dezelfde tabel op de achterkant.
+**b.** (traceren) Begin nu alleen bij **Yara**. Maak dezelfde tabel op de achterkant.
 
 Volgorde: ..........................................
 
@@ -42,7 +44,7 @@ Volgorde: ..........................................
 
 ![Graaf A: Eva, Bo, Fenna, Ravi en Jip](figuren/graaf-a.svg)
 
-**a.** Schrijf graaf A als dictionary van lijsten. De volgorde van de buren in een lijst mag je zelf kiezen.
+**a.** (schrijven) Schrijf graaf A als dictionary van lijsten. De volgorde van de buren in een lijst mag je zelf kiezen.
 
 ```python
 vriendengroep = {
@@ -86,11 +88,11 @@ groep = {
 }
 ```
 
-**a.** Begin bij **Lars**. Schrijf de volgorde op waarin de knopen uit de wachtrij komen. Maak zelf een tabel zoals bij opdracht 1.
+**a.** (traceren) Begin bij **Lars**. Schrijf de volgorde op waarin de knopen uit de wachtrij komen. Maak zelf een tabel zoals bij opdracht 1.
 
-**b.** Schrijf bij elke naam de ronde (Lars is ronde 0). Wie ligt het verst van Lars? Hoeveel kanten zitten er tussen hen?
+**b.** (traceren) Schrijf bij elke naam de ronde (Lars is ronde 0). Wie ligt het verst van Lars? Hoeveel kanten zitten er tussen hen?
 
-**c.** (vwo, extra) Begin nu bij **Roos**. Welke volgorde krijg je? Wat valt je op?
+**c.** (traceren, vwo, extra) Begin nu bij **Roos**. Welke volgorde krijg je? Wat valt je op?
 
 ## Opdracht 5: breedte eerst in Python (huiswerk)
 
@@ -109,11 +111,11 @@ def breedte_eerst(graaf, start):
 
 `in` ken je van dictionaries (D1.16: zit deze sleutel erin?). Het werkt ook bij een lijst: zit dit element erin? `not in` is het tegenovergestelde: waar als het element niet in de lijst zit.
 
-**a.** Voorspel wat `print(breedte_eerst(vrienden, "Tim"))` laat zien. Typ de code met de dictionary `vrienden` van de eerste bladzijde over en controleer.
+**a.** (traceren) Voorspel wat `print(breedte_eerst(vrienden, "Tim"))` laat zien. Typ de code met de dictionary `vrienden` van de eerste bladzijde over en controleer.
 
-**b.** Wat zou er gebeuren als je de regel `if buur not in bezocht:` weglaat (de twee regels eronder blijven staan, maar springen niet meer in)? Voorspel eerst. Test het daarna op `{"A": ["B"], "B": ["A"]}` met start `"A"` en stop het programma met de stopknop.
+**b.** (uitleggen) Wat zou er gebeuren als je de regel `if buur not in bezocht:` weglaat (de twee regels eronder blijven staan, maar springen niet meer in)? Voorspel eerst. Test het daarna op `{"A": ["B"], "B": ["A"]}` met start `"A"` en stop het programma met de stopknop.
 
-**c.** (vwo) Pas de functie aan. Hij geeft nu een dictionary terug met per knoop de ronde (het aantal kanten vanaf de start), bijvoorbeeld `{"Tim": 0, "Lieke": 1, ...}`. Tip: begin met `afstand = {start: 0}`, en gebruik `buur not in afstand`.
+**c.** (schrijven, vwo) Pas de functie aan. Hij geeft nu een dictionary terug met per knoop de ronde (het aantal kanten vanaf de start), bijvoorbeeld `{"Tim": 0, "Lieke": 1, ...}`. Tip: begin met `afstand = {start: 0}`, en gebruik `buur not in afstand`.
 
 ## Opdracht 6: kanten met een gewicht (vwo, huiswerk)
 
@@ -130,10 +132,10 @@ wegen = {
 }
 ```
 
-**a.** Wat is `wegen["B"]["D"]`? Welke buren heeft C? Hoe lang is de route A, B, D?
+**a.** (traceren) Wat is `wegen["B"]["D"]`? Welke buren heeft C? Hoe lang is de route A, B, D?
 
-**b.** Breedte eerst vanaf A zet D in ronde 2. Is de route met de minste kanten ook de kortste route? Reken alle routes van A naar D uit waarin geen knoop twee keer voorkomt. Welk algoritme uit B1.9 vindt de kortste zonder alles te proberen?
+**b.** (uitleggen) Breedte eerst vanaf A zet D in ronde 2. Is de route met de minste kanten ook de kortste route? Reken alle routes van A naar D uit waarin geen knoop twee keer voorkomt. Welk algoritme uit B1.9 vindt de kortste zonder alles te proberen?
 
 ## Opdracht 7: extra
 
-Schrijf een functie `meeste_vrienden(graaf)` die de naam teruggeeft van de knoop met de meeste buren. Test met `vrienden`. Wat geeft je functie bij gelijke stand?
+(schrijven) Schrijf een functie `meeste_vrienden(graaf)` die de naam teruggeeft van de knoop met de meeste buren. Test met `vrienden`. Wat geeft je functie bij gelijke stand?

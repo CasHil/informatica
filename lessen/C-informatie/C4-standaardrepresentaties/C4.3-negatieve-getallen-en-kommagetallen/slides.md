@@ -32,6 +32,8 @@ Schrijf de letter op je wisbordje.
 VOORKENNIS (0:00 tot 0:03). Ophalen uit C4.1: n bits geven 2 tot de macht n getallen, van 0 tot en met dat getal min 1.
 Wie 8 kiest, telt de bits. Wie 64 kiest, rekent 8 keer 8. Wie 255 kiest, noemt het grootste getal: er zijn 256 getallen, want 0 telt mee.
 Vervolgvraag mondeling: "Wat is het grootste getal in één byte?" 255. Onthoud dat: vandaag gaat de helft van die 256 getallen iets anders betekenen.
+Tweede vraag mondeling, uit D1.3: "Welk datatype heeft het getal 0.1 in Python?" (float). Ik heb dat straks nodig op slide 12.
+Was bij vraag 2 van het exit-ticket van C4.2 minder dan 80% goed, dan zet ik vóór de ophaalvraag eerst één hexgetal samen met de klas om naar decimaal.
 -->
 
 ---
@@ -43,7 +45,7 @@ clicks: 5
 <Teller :start="0" richting="af" :label-at="5" :rijen="6" />
 
 <!--
-ONTDEKKEN deel 1 (0:03 tot 0:07). Eerst voorspellen, voor ik klik: "De teller staat op 00000000. Hij telt één af. Wat komt er te staan?" Laat ze in tweetallen een stand opschrijven. Mensen zeggen "-1", maar er zijn geen min-lampjes: er zijn alleen nullen en enen.
+ONTDEKKEN deel 1 (0:03 tot 0:07). Eerst voorspellen, voor ik klik: "De teller staat op 00000000. Hij telt één af. Wat komt er te staan?" Laat ze in tweetallen een stand opschrijven. Ik zeg waarop de klas let: de nullen en enen. Een leerling verklaart waarom 11111111 hier -1 is. Mensen zeggen "-1", maar er zijn geen min-lampjes: er zijn alleen nullen en enen.
 Klik 1: 11111111. Dat is net een kilometerteller van een auto die achteruit rijdt van 00000 naar 99999. Een byte kan niet verder dan 0, dus de teller springt naar het hoogste getal. Kolom "gewoon": 255.
 Klik 2, 3, 4: 11111110, 11111101, 11111100. Elke klik een lager gewoon getal.
 Vraag bij klik 4: "Wat voor getal is deze stand als je het als 1 minder dan 0 telt? En 11111110?" Laat ze eerst zeggen: -1, -2, -3, -4.
@@ -73,15 +75,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Bytes met min-teken lezen en schrijven
-- Uitleggen waarom kommagetallen niet kloppen
-- Kommagetallen veilig vergelijken
+- Omzetten: bytes met min-teken, beide kanten
+- Uitleggen: waarom kommagetallen niet kloppen
+- Vergelijken: kies de veilige vergelijking
 
 </Stagger>
 
 <!--
 DOELEN (0:08 tot 0:09). Ze volgen bewust na het ontdekken. Doel 2: vanaf slide 12 gaat het over kommagetallen; ik verklap het resultaat niet.
-Waarom dit ertoe doet: een computer rekent met bits, en wie niet weet hoe negatieve getallen en kommagetallen erin staan, snapt niet waarom een teller kan omklappen of waarom 0.1 + 0.2 niet precies 0.3 is. Dat laatste beloofde ik in D1.4 en D2.3: vandaag leg ik het uit.
+Waarom dit ertoe doet: een computer rekent met bits, en wie niet weet hoe negatieve getallen en kommagetallen erin staan, snapt niet waarom een teller kan omklappen of waarom 0.1 + 0.2 niet precies 0.3 is. Dat laatste beloofde ik in D1.4 en D2.3: vandaag leg ik het uit. Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij de controlemomenten en het exit-ticket op terug.
 Doel 1 controleren we met wisbordjes op slide 7, 9 en 11. Doel 2 op slide 16 en in het exit-ticket. Doel 3 op slide 18 en in het exit-ticket.
 -->
 
@@ -217,7 +219,7 @@ False
 </div>
 
 <!--
-ONTDEKKEN deel 2 (0:23 tot 0:25). Eerst voorspellen: iedereen schrijft het op, ook de tweede regel. De meesten zeggen 0.3 en True.
+ONTDEKKEN deel 2 (0:23 tot 0:25). Eerst voorspellen: iedereen schrijft het op, ook de tweede regel. Ik zeg waarop de klas let: de laatste cijfers. Na slide 14 verklaart een leerling wat er gebeurd is. Ik loop de regel na en zeg de uitkomst hardop. De meesten zeggen 0.3 en True.
 Klik 1: 0.30000000000000004. Klik 2 en 3: de vergelijking is False. De computer zegt dat 0.1 + 0.2 niet gelijk is aan 0.3.
 Dit is de verrassing die ik in D1.4 (de 5 aan het eind van 3.3333333333333335) en in D2.3 (de test van gemiddelde) heb beloofd. De computer rekent niet fout, hij bewaart sommige kommagetallen niet precies. Vandaag ontdekken we waarom.
 Opdracht 3 op het werkblad gaat hierover, met de kaarten van de volgende slide.
@@ -233,7 +235,7 @@ Opdracht 3 op het werkblad gaat hierover, met de kaarten van de volgende slide.
 ONTDEKKEN deel 2 (0:25 tot 0:28). Interactief: ik bedien de kaarten in het venster dat de klas ziet. De kaarten zijn de plekken achter de komma: een half, een kwart, een achtste, enzovoort, elk de helft van de vorige. Net als 8, 4, 2, 1, alleen dan verder.
 Eerst doel 0,75: de klas zegt welke kaarten (een half en een kwart). Dan 0,625 (een half en een achtste). Beide lukken precies.
 Dan 0,3 (werkblad opdracht 3, 2 minuten in tweetallen): "Kom zo dichtbij als je kunt. Lukt het precies?" Ik laat ze gokken, ik klik "Zo dichtbij mogelijk": 0,30078125, verschil 0,00078125.
-Vraag: "Wat als ik er meer kaarten bij zet?" Je komt dichterbij, maar niet precies. Vraag ook: "Welke getallen lukken precies?" Halven, kwarten, achtsten en hun optelsommen, zoals 3/4 en 5/8.
+Ik zeg waarop de klas let: welke getallen precies lukken. Een leerling verklaart waarom 0,75 wel past en 0,3 niet. Vraag: "Wat als ik er meer kaarten bij zet?" Je komt dichterbij, maar niet precies. Vraag ook: "Welke getallen lukken precies?" Halven, kwarten, achtsten en hun optelsommen, zoals 3/4 en 5/8.
 -->
 
 ---
@@ -246,7 +248,7 @@ clicks: 6
 
 <!--
 UITLEG stap 4 (0:28 tot 0:30). Eén nieuw idee: een breuk die niet past, heeft eindeloos veel cijfers. Je kent dat al: 1/3 is 0,333... en je kunt het in decimalen nooit helemaal opschrijven.
-Zo is 1/10 in bits ook eindeloos: 0,0 0011 0011 0011 ... Het groepje 0011 herhaalt zich. Een computer bewaart een vast aantal bits (Python gebruikt er 64 per kommagetal, ongeveer 16 cijfers nauwkeurig) en kapt dus af.
+Verbinding: dit verklaart de 5 aan het eind van 3.3333333333333335 uit D1.4. Zo is 1/10 in bits ook eindeloos: 0,0 0011 0011 0011 ... Het groepje 0011 herhaalt zich. Een computer bewaart een vast aantal bits (Python gebruikt er 64 per kommagetal, ongeveer 16 cijfers nauwkeurig) en kapt dus af.
 Klik 1: 0,33. Klik 2: 0,3333. Klik 3 en 4: de bits herhalen ook. Klik 5 en 6: afkappen.
 Dit is het antwoord op D1.4: de 5 aan het eind van 3.3333333333333335 is zo'n afgekapt eind van een eindeloze breuk.
 De verschuivende komma van Python: bij een kommagetal bewaart de computer ook waar de komma staat, zoals 1,5 keer 10 tot de derde, zodat grote en kleine getallen passen. Dat is één zin. Het aantal bits blijft vast, dus 0,1 blijft een afgekapte waarde. De indeling van die 64 bits (IEEE 754) komt hier niet aan bod.
@@ -358,13 +360,21 @@ Minder dan 80% goed: nog één keer slide 17, en samen een som kiezen (0.1 * 3 =
 
 - Havo: opdracht 2, 4 en 5a
 - Vwo: opdracht 2b, 5 en 6a, 6b
-- Klaar? Opdracht 8, of 7 thuis
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 8, of 7 thuis. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Alleen starten als controle 3, 4 en 5 goed gingen.
-Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 8, of 7 thuis).
+Wie bij controle 3, 4 of 5 onder de balk bleef, werkt eerst met mij aan opdracht 2a. Daarna loop ik rond en kijk ik eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 7 (Python) is huiswerk. Computer opstarten kost te veel van deze elf minuten.
 -->
 
@@ -382,7 +392,7 @@ Schrijf onderaan wat je nog niet snapt.
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: -10 (11110110 is -128 + 64 + 32 + 16 + 4 + 2); -9 is 11110111 (9 is 00001001, omgedraaid 11110110, plus 1 is 11110111); 0.1 is in bits een eindeloze breuk, de computer kapt af; rond af met round() voor je vergelijkt.
-Ik sorteer de briefjes na de les op vraag 3. Wie daar niets schrijft, krijgt aan het begin van C4.4 de uitleg nog een keer op het bord.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 3, dan ga ik in C4.4 tijdens de tweetallen van de eerste opdracht eerst naar die leerlingen en teken ik een minuut 1/3 in decimalen naast 0,1 in bits.
 -->
 
 ---

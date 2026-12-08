@@ -32,10 +32,11 @@ import { evenA } from './components/automaten'
 <Keuze :opties="['q0', 'q1', 'Nergens: het getal is te groot', 'Hij raakt de tel kwijt']" :goed="1" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophaalvraag uit B3.3 en B3.4: deze automaat accepteert een even aantal a's (in B3.3 heetten de toestanden even en oneven, in B3.4 q0 en q1). Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
+VOORKENNIS (0:00 tot 0:03). Ophaalvraag uit B3.3 en B3.4: deze automaat accepteert een even aantal a's (in B3.3 heetten de toestanden even en oneven, in B3.4 q0 en q1). Iedereen schrijft een letter op het wisbordje en houdt die op mijn teken tegelijk omhoog.
 Goed: B (q1). Elke a wisselt van toestand: oneven aantal a's, dus q1. 1001 is oneven. De automaat telt niet echt: hij onthoudt alleen even of oneven.
 Wie C of D kiest, denkt dat een groot getal een probleem is. Dat is een goede aanloop: "Dit kan hij wel, met twee toestanden. Straks zien we wat hij niet kan."
 Vervolgvraag: "Hoeveel a's heeft hij na 1001 a's onthouden?" Niet het getal, alleen of het even of oneven is.
+Tweede vraag, mondeling, uit D1.8: n = 0 en daarna drie keer n = n + 1. Wat is n? Drie. Ik wacht minstens drie seconden en kies een leerling met een naamstokje; een tweede leerling herhaalt het antwoord. Een variabele kan blijven groeien: dat heb ik op slide 14 nodig.
 -->
 
 ---
@@ -80,6 +81,7 @@ clicks: 3
 <!--
 ONTDEKKEN (0:07 tot 0:09). Dit is de automaat die de meeste tweetallen tekenden: vijf toestanden, tot twee a's. Ik laat het woord aaabbb erdoorheen lopen. Afspraak uit B3.4: geen pijl betekent vastzitten, en dat is afgewezen.
 De dubbele cirkel om q0 betekent dat deze automaat ook het lege woord accepteert (nul a's, nul b's); wie dat niet tekende, heeft het ook goed.
+De klas voorspelt of de automaat het woord aankan; ik zeg dat ze letten op de plek waar een pijl ontbreekt, en een leerling verklaart waarom hij vastzit.
 Klik 1 en 2: twee a's gaan goed. Klik 3: de derde a heeft geen pijl. Hij zit vast, het woord is afgewezen, maar aaabbb hoort erbij.
 Vraag: "Wat moeten jullie veranderen?" Antwoord: één toestand erbij voor een derde a, en een toestand voor de derde b.
 -->
@@ -94,6 +96,7 @@ clicks: 4
 
 <!--
 ONTDEKKEN (0:09 tot 0:12). Dezelfde automaat, nu met een derde a erbij: zeven toestanden. aaabbb gaat nu goed (volg het met de vinger op het scherm als de klas het wil zien), maar ik kies aaaabbbb.
+Eerst voorspelt de klas of aaaabbbb lukt, ik zeg dat ze letten op de vierde a, en een leerling verklaart waarom het weer vastloopt.
 Klik 1 tot 3: drie a's gaan goed. Klik 4: de vierde a heeft geen pijl. Vast.
 Vraag aan de klas, mondeling: "Als ik jullie automaat nog groter laat maken, kan ik dan weer een woord vinden?" Ja, altijd een a meer.
 "Kan er een automaat zijn die voor elk woord werkt?" Laat ze één minuut met hun buur praten. Dan slide 6.
@@ -119,14 +122,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen wat een automaat onthoudt
-- Beredeneren waarom geen automaat dit kan
-- Beslissen: kan een automaat deze taal?
+- Uitleggen: wat onthoudt hij, in twee zinnen
+- Beredeneren: kies de staart die verraadt
+- Beslissen: ja of nee, met een reden
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). De doelen komen na het spel: ze hebben zelf gezien dat elke grens wordt overtroffen.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria voor controle 1 tot en met 4 en het exit-ticket.
 Waarom dit ertoe doet: wie weet wat een eindig geheugen niet kan, weet ook wanneer je meer nodig hebt. Haakjes in een som, tags in een webpagina of blokken in Python: daar helpt een eindige automaat niet. Daarom bestaan er sterkere gereedschappen: de grammatica's van B4.
 "Dit" in het tweede doel is de taal van net: ab, aabb, aaabbb, enzovoort, voor elke lengte. Op het werkblad heet die taal a^n b^n.
 -->
@@ -154,6 +158,7 @@ import { evenA } from './components/automaten'
 <!--
 UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: de toestand is het enige geheugen.
 Klik 1: "Ik lees aa. Elke a wisselt, twee keer wisselen brengt me terug in q0." Klik 2: "Ik lees bb. b doet niets, ik blijf in q0." Klik 3: "Twee verschillende woorden, dezelfde toestand. Vanaf nu behandelt de automaat ze precies hetzelfde."
+Verbinding: dit is hetzelfde idee als de kluis van B3.1: dezelfde toestand, dezelfde toekomst.
 Dit is het hele idee van de les. Alles wat hierna komt is een gevolg: dezelfde toestand, dus hetzelfde gedrag bij alles wat erna komt.
 Daarna CONTROLE 1 op de volgende slide.
 -->
@@ -183,11 +188,12 @@ clicks: 5
 
 <!--
 VOORDOEN, hardop denken (0:17 tot 0:23). Stel dat er een automaat met drie toestanden is die aabb, aaabbb en alle woorden a^n b^n kan. Ik laat zien dat dat niet kan. Eén klik per denkstap.
+De klas voorspelt per klik in welke toestand het voorvoegsel eindigt; ik zeg dat ze letten op welke toestand dubbel is, en een leerling verklaart waarom dat een tegenspraak geeft.
 Klik 0: "Ik geef hem alleen de a's: eerst niets, dan a, aa, aaa. Vier voorvoegsels. In welke toestand eindigt elk?"
 Klik 1: "Het lege woord eindigt in het begin: q0." Klik 2: "Eén a: q1." Klik 3: "Twee a's: q2. Tot nu toe verschillend."
 Klik 4: "Drie a's. Hij heeft maar drie toestanden en we hebben vier voorvoegsels. Een van de toestanden is dubbel. Hier is dat q1: a en aaa eindigen allebei in q1." (Het kan elk paar zijn; dit is een voorbeeld.)
 Klik 5: "Nu zet ik b's erachter. ab hoort erbij: één a, één b. aaab hoort er niet bij: drie a's, één b. Maar a en aaa staan in dezelfde toestand. De automaat leest dezelfde b vanuit dezelfde toestand: hij kan niet ja zeggen voor ab en nee voor aaab. Dat kan niet kloppen."
-Zeg er nadrukkelijk bij dat de toestanden bij een andere automaat anders kunnen liggen. Het argument blijft hetzelfde. "Met k toestanden heb je k + 1 voorvoegsels; één te veel." De naam: het duivenhokprincipe. Doel 2 wordt in controle 2 en 4 gecontroleerd.
+Zeg er nadrukkelijk bij dat de toestanden bij een andere automaat anders kunnen liggen. Het argument blijft hetzelfde. "Met k toestanden heb je k + 1 voorvoegsels; één te veel." De naam: het duivenhokargument (in de wiskunde ook het duivenhokprincipe). Doel 2 wordt in controle 2 en 4 gecontroleerd.
 -->
 
 ---
@@ -277,9 +283,12 @@ def gelijk(woord):
 ]" :breed="560" />
 
 <!--
-UITLEG stap 3, vervolg (0:29 tot 0:31). Nieuw voor de klas: een tekst keer een getal herhaalt de tekst ("a" * 3 is "aaa"); dat staat onder de code. Eerst voorspellen, dan klikken. Hardop denken: "n is de helft van de lengte. Het woord moet precies n a's en dan n b's zijn." 
+UITLEG stap 3, vervolg (0:29 tot 0:31). Nieuw voor de klas: een tekst keer een getal herhaalt de tekst ("a" * 3 is "aaa"); dat staat onder de code. Eerst voorspellen, dan klikken. Ik loop de code regel voor regel na en noem de waarden hardop. Haakt een leerling af, dan ga ik terug naar aabb en zeg ik bij elke regel de waarde van n en van de twee teksten.
+Hardop denken: "n is de helft van de lengte. Het woord moet precies n a's en dan n b's zijn." 
 Klik 1: aabb: n is 2, "aa" plus "bb" is aabb. True. Klik 2: abab: n is 2, aabb is niet abab. False. Klik 3: duizend a's en duizend b's: n is 1000. True. (Een oneven woord zoals aab geeft ook False: n is 1, "ab" is niet aab. Noem dat als er tijd is.)
 Het vakje n kan elk getal bewaren, ook 1000 of een miljoen. Een automaat heeft alleen zijn toestand. Dat is het verschil tussen een programma en een eindige automaat: een variabele die onbegrensd groeit. (Vraagt iemand naar het eindige geheugen van een echte computer: zie het lesplan.)
+De klas voorspelt de uitkomst, ik zeg dat ze letten op de waarde van n, en een leerling verklaart waarom n kan groeien en een toestand niet.
+Verbinding: de lus met een tabel uit B3.4 naast het programma met een teller: dezelfde taal, twee gereedschappen.
 Dit is geen nieuwe stof maar een koppeling met B3.4 en D1: een programma met een lus en een teller doet meer dan een lus met een tabel.
 -->
 
@@ -335,16 +344,23 @@ Minder dan 80% goed: opdracht 1b klassikaal, per staart de twee woorden schrijve
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Basis: opdracht 2 en 3
-- Verdieping: opdracht 2 en 4
+- Basis 2, 3. Verdieping 2, 4
+- Alleen. Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
 - Thuis: opdracht 5
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 6.
+
+</div>
 
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:46). Alleen starten als controle 4 goed ging; anders eerst opdracht 1b klassikaal.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Geen computer nodig in de les.
-Opdracht 5 (computer) is voor beide routes huiswerk; wie vroeg klaar is, begint aan opdracht 6.
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 4 goed ging; anders eerst opdracht 1b klassikaal.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 5 is huiswerk) en klaar (opdracht 6).
+Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 1b. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Geen computer nodig in de les.
 -->
 
 ---
@@ -359,7 +375,7 @@ Opdracht 5 (computer) is voor beide routes huiswerk; wie vroeg klaar is, begint 
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoord 1 (doel 1): alleen zijn toestand; niets over wat er vóór de toestand gelezen is, behalve wat in de toestand zit.
 Antwoord 2 (doel 3): precies 50 a's kan (51 toestanden; er is een grens). Evenveel a's als b's kan niet: het getal heeft geen grens. Controleer dat de leerling "grens" noemt.
-Ik sorteer de briefjes na de les op vraag 2 en neem de verwarring met "te groot" mee naar B4.5.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan laat ik de volgende les één voorbeeld zien (precies 50 a's kan, evenveel a's als b's niet) en neem ik de verwarring met "te groot" mee naar B4.5.
 -->
 
 ---

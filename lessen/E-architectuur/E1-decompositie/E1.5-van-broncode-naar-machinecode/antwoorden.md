@@ -2,7 +2,7 @@
 
 ## Opdracht 1
 
-**a.** `x = 9 - 4`, `y = x + 1`, `print(y)` met x in cel 0 en y in cel 1:
+**a.** (T1) `x = 9 - 4`, `y = x + 1`, `print(y)` met x in cel 0 en y in cel 1:
 
 ```
 LAAD #9
@@ -18,7 +18,7 @@ TOON 1
 
 Veelgemaakte fouten: `TOON 0` in plaats van `TOON 1` (dan staat er 5); `TEL #4` in plaats van `AFTREK #4` (dan komt er 14); `LAAD #0` bij de tweede regel in plaats van `LAAD 0` (het getal 0 in plaats van de inhoud van cel 0: dan staat er 1); `LAAD 9` zonder `#` (A krijgt dan de inhoud van cel 9, en die is leeg: er staat 1). Het verschil tussen `LAAD 0` en `LAAD #0` is de kern van deze opdracht.
 
-**b.** `p = 6 + 2`, `q = p - 3`, `print(q)` met p in cel 0 en q in cel 1:
+**b.** (T1) `p = 6 + 2`, `q = p - 3`, `print(q)` met p in cel 0 en q in cel 1:
 
 ```
 LAAD #6
@@ -32,7 +32,7 @@ TOON 1
 
 Het programma laat **5** zien (p is 8, q is 5).
 
-**c.**
+**c.** (T2)
 
 ```python
 punten = 25
@@ -44,7 +44,7 @@ Het programma laat **35** zien. De eerste twee kaartjes (`LAAD #25`, `BEWAAR 0`)
 
 ## Opdracht 2
 
-**a.**
+**a.** (T1)
 
 | Programma | Aantal regels | Hoe vaak draait het | Interpreter | Compiler |
 | --- | --- | --- | --- | --- |
@@ -54,13 +54,13 @@ Het programma laat **35** zien. De eerste twee kaartjes (`LAAD #25`, `BEWAAR 0`)
 
 De interpreter vertaalt bij elke keer draaien alle regels opnieuw (aantal regels maal aantal keren). De compiler vertaalt één keer.
 
-**b.** De compiler wint het meest bij C (1000 tegen 20). Bij A wint hij niets: één keer draaien betekent dat beide 5 regels vertalen.
+**b.** (T1) De compiler wint het meest bij C (1000 tegen 20). Bij A wint hij niets: één keer draaien betekent dat beide 5 regels vertalen.
 
-**c.** Interpreter: 10 × 20 = 200 regels. Compiler: na elke aanpassing alles opnieuw vertalen, dus ook 10 × 20 = 200 regels. Bij het ontwikkelen is er dus geen winst voor de compiler: je vertaalt toch steeds opnieuw. De interpreter is dan fijner, omdat je direct ziet wat er gebeurt; bij de compiler moet je elke keer eerst wachten tot het vertalen klaar is. (Echte compilers vertalen vaak alleen het stuk dat veranderd is; wie dat opmerkt, krijgt een extra compliment. Voor dit antwoord is de aanname "alles opnieuw" bedoeld.)
+**c.** (T2) Interpreter: 10 × 20 = 200 regels. Compiler: na elke aanpassing alles opnieuw vertalen, dus ook 10 × 20 = 200 regels. Bij het ontwikkelen is er dus geen winst voor de compiler: je vertaalt toch steeds opnieuw. De interpreter is dan fijner, omdat je direct ziet wat er gebeurt; bij de compiler moet je elke keer eerst wachten tot het vertalen klaar is. (Echte compilers vertalen vaak alleen het stuk dat veranderd is; wie dat opmerkt, krijgt een extra compliment. Voor dit antwoord is de aanname "alles opnieuw" bedoeld.)
 
 ## Opdracht 3
 
-Het gaat om de reden, niet om één goed antwoord. Verwachte keuzes:
+(T2) Het gaat om de reden, niet om één goed antwoord. Verwachte keuzes:
 
 | | Situatie | Kies | Reden (voorbeeld) |
 | --- | --- | --- | --- |
@@ -73,13 +73,13 @@ Veelgemaakte fouten: "compiler, want die is sneller" zonder te zeggen waarom het
 
 ## Opdracht 4
 
-**a.** `LOAD_FAST x` lijkt op `LAAD a` (de waarde uit de cel van x naar A halen). `BINARY_OP +` lijkt op `TEL` (twee dingen bij elkaar optellen). Het verschil: `TEL a` of `TEL #n` heeft zijn getal of cel bij de instructie, `BINARY_OP +` telt twee waarden op die eerder geladen zijn. `LOAD_CONST 1` lijkt op `LAAD #1`; wie dat erbij zet, heeft het ook goed.
+**a.** (T2) `LOAD_FAST x` lijkt op `LAAD a` (de waarde uit de cel van x naar A halen). `BINARY_OP +` lijkt op `TEL` (twee dingen bij elkaar optellen). Het verschil: `TEL a` of `TEL #n` heeft zijn getal of cel bij de instructie, `BINARY_OP +` telt twee waarden op die eerder geladen zijn. `LOAD_CONST 1` lijkt op `LAAD #1`; wie dat erbij zet, heeft het ook goed.
 
-**b.** Voordeel: dezelfde bytecode werkt op elke soort processor, alleen de interpreter hoeft per processor gemaakt te worden. Nadeel: de interpreter moet de bytecode nog uitvoeren, dat is trager dan machinecode die de processor direct begrijpt. Ook goed: bytecode is makkelijker te maken dan machinecode voor elke soort processor.
+**b.** (I) Voordeel: dezelfde bytecode werkt op elke soort processor, alleen de interpreter hoeft per processor gemaakt te worden. Nadeel: de interpreter moet de bytecode nog uitvoeren, dat is trager dan machinecode die de processor direct begrijpt. Ook goed: bytecode is makkelijker te maken dan machinecode voor elke soort processor.
 
-**c.** Python vertaalt eerst de hele tekst naar bytecode. Een vergeten haakje maakt vertalen onmogelijk, dus het programma start niet en "een" en "twee" verschijnen niet. `pritn("drie")` is wel te vertalen: het is een naam met haakjes erachter. Of die naam bestaat, ziet Python pas als de regel wordt uitgevoerd, dus eerst "een" en "twee", dan de `NameError`.
+**c.** (I) Python vertaalt eerst de hele tekst naar bytecode. Een vergeten haakje maakt vertalen onmogelijk, dus het programma start niet en "een" en "twee" verschijnen niet. `pritn("drie")` is wel te vertalen: het is een naam met haakjes erachter. Of die naam bestaat, ziet Python pas als de regel wordt uitgevoerd, dus eerst "een" en "twee", dan de `NameError`.
 
-**d.** Je hoeft niet alles vooraf te vertalen en kunt snel starten (voordeel van de interpreter), terwijl de stukken die vaak draaien toch snelle machinecode worden (voordeel van de compiler).
+**d.** (I) Je hoeft niet alles vooraf te vertalen en kunt snel starten (voordeel van de interpreter), terwijl de stukken die vaak draaien toch snelle machinecode worden (voordeel van de compiler).
 
 ## Opdracht 5
 
@@ -97,13 +97,13 @@ Voorbeelduitvoer van `dis.dis(stap)` met Python 3.11 of 3.12 (3.13 wijkt iets af
              14 RETURN_VALUE
 ```
 
-**a.** Ja, de vier instructies van `b = a + 1` staan er, plus `LOAD_FAST b` en `RETURN_VALUE` voor `return b`. Erbij staan regelnummers, een positie, `RESUME` en de namen tussen haakjes. Dat laatste is extra informatie, het is geen extra instructie voor de processor.
+**a.** (T1) Ja, de vier instructies van `b = a + 1` staan er, plus `LOAD_FAST b` en `RETURN_VALUE` voor `return b`. Erbij staan regelnummers, een positie, `RESUME` en de namen tussen haakjes. Dat laatste is extra informatie, het is geen extra instructie voor de processor.
 
-**b.** Met het vergeten haakje: alleen `SyntaxError: '(' was never closed`, er wordt niets uitgevoerd. Met `pritn("drie")`: eerst "een" en "twee" en dan `NameError: name 'pritn' is not defined. Did you mean: 'print'?` (de suggestie staat in Python 3.10 en nieuwer). Dit past bij het antwoord op 4c.
+**b.** (T2) Met het vergeten haakje: alleen `SyntaxError: '(' was never closed`, er wordt niets uitgevoerd. Met `pritn("drie")`: eerst "een" en "twee" en dan `NameError: name 'pritn' is not defined. Did you mean: 'print'?` (de suggestie staat in Python 3.10 en nieuwer). Dit past bij het antwoord op 4c.
 
 ## Exit-ticket
 
-1. De processor kent alleen machinecode (zijn eigen instructies). Python is geen machinecode, dus het moet vertaald worden. Wie schrijft "Python is een andere taal" zonder machinecode te noemen, heeft doel 1 nog niet goed.
-2. Eén van: de compiler vertaalt alles vooraf, de interpreter tijdens het draaien; bij een compiler zie je (vertaal)fouten voordat er iets draait; een compiler levert machinecode die je zonder vertaler kunt verspreiden; de interpreter vertaalt bij elke keer draaien opnieuw.
-3. Bytecode.
+1. (T1) Doel 1. De processor kent alleen machinecode (zijn eigen instructies). Python is geen machinecode, dus het moet vertaald worden. Veelgemaakte fout: "Python is een andere taal" zonder machinecode te noemen; dan heeft de leerling doel 1 nog niet goed.
+2. (T1) Doel 2. Eén van: de compiler vertaalt alles vooraf, de interpreter tijdens het draaien; bij een compiler zie je (vertaal)fouten voordat er iets draait; een compiler levert machinecode die je zonder vertaler kunt verspreiden; de interpreter vertaalt bij elke keer draaien opnieuw. Veelgemaakte fout: "de interpreter is sneller" of "de compiler zoekt fouten" zonder te zeggen wanneer er vertaald wordt.
+3. (R) Doel 3. Bytecode. Veelgemaakte fout: "machinecode" (dan ziet de leerling de interpreter als tussenstap nog niet).
 4. Open vraag: sorteer de briefjes na de les.

@@ -20,19 +20,19 @@ Woorden in deze les: **model** (de lijn die uit uren een cijfer voorspelt), **kn
 
 Aan het eind van deze les kan de leerling:
 
-1. de fout van een lijn bij een rij punten uitrekenen (lijn min echt, kwadrateren, optellen) en daarmee van twee lijnen zeggen welke beter past;
-2. in eigen woorden uitleggen wat "leren" hier betekent: de knoppen *a* en *b* zo zetten dat de fout zo klein mogelijk is, door te proberen;
-3. met een getrainde lijn een voorspelling uitrekenen en in de zoekcode aanwijzen hoe vaak de fout wordt uitgerekend.
+1. de fout van een lijn bij een rij punten **berekenen** (lijn min echt, kwadrateren, optellen) en daarmee van twee lijnen zeggen welke beter past (toepassen). Je laat het zien door de tabel met verschil en kwadraat in te vullen en de lijn met de kleinste fout aan te wijzen;
+2. in eigen woorden **uitleggen** wat "leren" hier betekent: de knoppen *a* en *b* zo zetten dat de fout zo klein mogelijk is, door te proberen (begrijpen). Je laat het zien door dat in één zin op te schrijven;
+3. met een getrainde lijn een cijfer **voorspellen** en in de zoekcode aanwijzen hoe vaak de fout wordt uitgerekend (toepassen). Je laat het zien door het cijfer voor een aantal uren uit te rekenen en het aantal aanroepen te noemen.
 
 Waarom dit ertoe doet: bijna elk systeem dat "leert" (aanbevelingen, spraakherkenning, een spamfilter) draait aan knoppen tot een foutmaat klein is. Wie dit met twee knoppen snapt, snapt het ook met twee miljard.
 
-De doelen komen op slide 6, na het tekenen en de lijnendemo. Dat is een bewuste keuze: de leerlingen ontdekken eerst zelf dat "beter" betekent "kleinere fout" en daarna geef ik het een naam en zeg ik wat ze ermee gaan kunnen.
+De doelen komen op slide 6, na het tekenen en de lijnendemo. Dat is een bewuste keuze: de leerlingen ontdekken eerst zelf dat "beter" betekent "kleinere fout" en daarna geef ik het een naam en zeg ik wat ze ermee gaan kunnen. De slide toont per doel het werkwoord en het criterium. Elk doel is op hetzelfde niveau gecontroleerd: doel 1 bij moment 3 en exit-vraag 1, doel 2 bij exit-vraag 2, doel 3 bij moment 4 en 5 en exit-vraag 3.
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over een lus met kwadraten, wisbordjes | Schrijft een letter, steekt op |
+| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over een lus met kwadraten, wisbordjes, en een mondelinge vraag uit I1.2 | Schrijft een letter, steekt op |
 | 0:04 | Ontdekken | 3, 4, 5 | Laat tekenen, bedient de lijnendemo, vraagt "wie is beter?" | Tekent een lijn, vergelijkt, roept waarden voor *a* en *b* |
 | 0:12 | Leerdoelen | 6 | Noemt de drie doelen en het waarom | Luistert |
 | 0:13 | Uitleg stap 1 | 7, 8 | Het model: een lijn met twee knoppen. Controle 1 | Rekent een voorspelling uit, wisbordje |
@@ -43,7 +43,9 @@ De doelen komen op slide 6, na het tekenen en de lijnendemo. Dat is een bewuste 
 | 0:37 | Zelfstandig werken | 17 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:46 | Afsluiting | 18, 19 | Exit-ticket, vooruitblik | Vult briefje in |
 
-Tijdsom: 4 + 8 + 1 + 3 + 7 + 5 + 7 + 2 + 9 + 4 = 50 minuten.
+Totale tijd: 4 + 8 + 1 + 3 + 7 + 5 + 7 + 2 + 9 + 4 = 50 minuten.
+
+Het langste stuk uitleg achter elkaar is het voordoen op slide 9: 6 minuten, waarin de klas vanaf klik 4 meezegt.
 
 **Loopt de les uit?** Sla slide 13 (de foutfunctie in code) over en zeg alleen "dit is dezelfde berekening als op het bord, in code"; knip dan de ontdekfase met 2 minuten. Het zelfstandig werken wordt dan 6 minuten: opdracht 3 alleen met lijn A, opdracht 4 en 5 huiswerk. Het exit-ticket vervalt nooit.
 
@@ -56,7 +58,9 @@ Tijdsom: 4 + 8 + 1 + 3 + 7 + 5 + 7 + 2 + 9 + 4 = 50 minuten.
 - Wie C (36) kiest, kwadrateert het eindtotaal (6 in het kwadraat) in plaats van elk element.
 - Wie D (9) kiest, ziet de lus niet: dat is `k * k` voor één element.
 
-Dit patroon, `totaal = totaal + …`, gebruik ik straks om een fout uit te rekenen. Brug naar I2.1, na het antwoord: "Vorige les haalde het spamprogramma uit voorbeelden een score per woord: gratis kreeg 1, koffie min 1. Andere voorbeelden, andere scores. Maar de vraag aan het eind was: hoe leer je met getallen, zoals de prijs van een tweedehandsfiets? Vandaag: uren oefenen tegen cijfer. Hetzelfde idee: de computer zoekt zelf de getallen, nu twee in plaats van duizenden woorden. We beginnen met een lijn."
+Wie A of C kiest, kan een lus met een groeiend totaal nog niet naspelen: dan loop ik de lus samen na, met de waarden van `k` en `totaal` hardop. Dit patroon, `totaal = totaal + …`, gebruik ik straks om een fout uit te rekenen.
+
+Mondelinge ophaalvraag uit een eerdere unit (I1.2), na het antwoord: "Welk van de vier processen doet ons model vandaag?" Goed: leren. Ik kies de leerling met een naamstokje, wacht minstens drie seconden en laat een tweede leerling het antwoord in eigen woorden herhalen. Brug naar I2.1, na het antwoord: "Vorige les haalde het spamprogramma uit voorbeelden een score per woord: gratis kreeg 1, koffie min 1. Andere voorbeelden, andere scores. Maar de vraag aan het eind was: hoe leer je met getallen, zoals de prijs van een tweedehandsfiets? Vandaag: uren oefenen tegen cijfer. Hetzelfde idee: de computer zoekt zelf de getallen, nu twee in plaats van duizenden woorden. We beginnen met een lijn."
 
 ## Uitleg in kleine stappen
 
@@ -69,6 +73,8 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 2 | 9, 10, 11 | De fout: lijn min echt, kwadrateren, optellen | Geen formule met sommatieteken |
 | 3 | 12 tot en met 15 | Leren is zoeken: veel knopstanden proberen en de beste onthouden | Geen slimme methode, geen formule voor de beste lijn |
 | 4 | 16 | Het getrainde model gebruiken om te voorspellen | Geen grens van het model: dat komt alleen in opdracht 4b |
+
+**Verbinding:** op slide 14 vraag ik bij elke regel van de zoekcode welke stap van de zoekanimatie op slide 12 dat is (van weergave naar weergave), en op slide 2 verbind ik het spamprogramma van I2.1 met de lijn van vandaag (de score per woord wordt een knop).
 
 **Ontdekken (slide 3 tot en met 5, 8 minuten).**
 
@@ -107,11 +113,13 @@ Vanaf klik 4 laat ik de klas het verschil en het kwadraat zeggen. Een negatief v
 | 2 tot 8 | "Nu a is 0,1. Alle b's. De beste lijn tot nu toe draait steeds beter bij de stippen en het getal zakt." |
 | 9 | "In totaal 1281 lijnen. Na a is 0,7 vond hij niets beters meer. Dit is het model trainen." |
 
+**Slide 13 en 14, code.** Ik loop de code regel voor regel na en zeg de waarden hardop. Bij `fout(0.5, 3)`: "i is 0, uren van 0 is 1. Voorspeld is 0,5 maal 1 plus 3, dat is 3,5. Totaal wordt 0 plus 3,5 min 3,5 in het kwadraat: nul." Haakt iemand af (een wisbordje dat niet omhoog gaat), dan ga ik terug naar de tabel op slide 9 en wijs ik aan welke stap in de code dat is.
+
 **Slide 14, 2 minuten.** De code per klik. Eén ding is nieuw: de lus in een lus. "De binnenste lus doet alle 61 b's, voor elke a opnieuw." Daarna controle 4.
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en geef ik de beurt met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -139,18 +147,27 @@ Wat de foute antwoorden betekenen:
 
 **Slide 17, 9 minuten.** Alleen starten als moment 3 en 4 goed gingen. Anders eerst opdracht 3a klassikaal en de tijd voor zelfstandig werken inkorten.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 3 | Twee lijnen vergelijken bij vier punten | in de les | in de les | 5 voor havo (twee tabellen), 4 voor vwo |
-| 4 | Het getrainde model gebruiken, de grens van het model | in de les | huiswerk | 4 |
-| 5 | Waarom een kwadraat? Twee lijnen met afstand en met kwadraat | extra (a tot en met d) | a tot en met d in de les, e huiswerk | 5 |
-| 6 | Python: het zoekprogramma uitvoeren en aanpassen | huiswerk | huiswerk | 20 tot 25 met opstarten van de computer |
+De instructie telt mee in de negen minuten en staat ook op de slide:
+
+- Wat: havo opdracht 3, dan 4; vwo opdracht 3, dan 5.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: negen minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 6.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 3 | vastzetting | Twee lijnen vergelijken bij vier punten | in de les | in de les | 5 voor havo (twee tabellen), 4 voor vwo |
+| 4 | verdieping | Het getrainde model gebruiken, de grens van het model | in de les | huiswerk | 4 |
+| 5 | verdieping | Waarom een kwadraat? Twee lijnen met afstand en met kwadraat | extra (a tot en met d) | a tot en met d in de les, e huiswerk | 5 |
+| 6 | synthese | Python: het zoekprogramma uitvoeren en aanpassen | huiswerk | huiswerk | 20 tot 25 met opstarten van de computer |
 
 Havo: 5 + 4 = 9 minuten in de les. Vwo: 4 + 5 = 9 minuten in de les.
 
 **Huiswerk.** Havo: opdracht 6 (ongeveer 20 minuten, inclusief opstarten), opdracht 5 als extra. Vwo: opdracht 4 en 5e (ongeveer 7 minuten samen) en opdracht 6a tot en met 6d (ongeveer 25 minuten).
 
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 3 en 4 kunnen op papier; opdracht 6 heeft een computer nodig met Python en `import statistics` (Python 3.10 of nieuwer voor `linear_regression`; de basisversie van de cursus is 3.11).
+Wie bij een controlemoment onder de balk zat, werkt de eerste minuten met mij aan opdracht 3a en gaat daarna zelfstandig verder. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 3 vraag ik "Hoe controleer je dat?", bij opdracht 4 en 5 "Wat is je volgende stap?". Opdracht 3 en 4 kunnen op papier; opdracht 6 heeft een computer nodig met Python en `import statistics` (Python 3.10 of nieuwer voor `linear_regression`; de basisversie van de cursus is 3.11).
 
 ## Afsluiting (exit-ticket)
 
@@ -160,7 +177,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 3 e
 2. Wat betekent "leren" hier? Antwoord: de knoppen *a* en *b* zo zetten dat de fout zo klein mogelijk is, door te proberen. (doel 2)
 3. Het model is *a* = 0,7 en *b* = 2,7. Welk cijfer voor 4 uur? Antwoord: 5,5. (doel 3)
 
-Na de les sorteer ik de briefjes op vraag 1. Wie 0 antwoordt, heeft de verschillen opgeteld zonder te kwadrateren. Bij veel foute antwoorden begin ik I2.3 met één rekenvoorbeeld van de fout. Slide 19 is de vooruitblik: een lijn heeft twee knoppen, wat als het er duizend zijn?
+Na de les noteer ik per antwoord het percentage. Vraag 1: 2 … %, 0 … %, anders … %. Vraag 2: goed … %, fout … %. Vraag 3: 5,5 … %, anders … %. Wie 0 antwoordt bij vraag 1, heeft de verschillen opgeteld zonder te kwadrateren. Is minder dan 80% goed bij vraag 1, dan begin ik I2.3 met één rekenvoorbeeld van de fout. Slide 19 is de vooruitblik: een lijn heeft twee knoppen, wat als het er duizend zijn?
 
 ## Differentiatie havo/vwo
 
@@ -171,19 +188,25 @@ Na de les sorteer ik de briefjes op vraag 1. Wie 0 antwoordt, heeft de verschill
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| De computer "begrijpt" het verband | Zegt bij het exit-ticket dat de computer slim is | Slide 12: het is zoeken, 1281 keer een fout uitrekenen |
-| De verschillen optellen is genoeg | Antwoord A bij moment 2 of −3 bij moment 3 | Slide 10: de vlakke lijn heeft som 0 maar fout 22,875 |
-| De beste lijn gaat door alle punten | Tekent een zigzag in opdracht 1 | Kijk samen naar de acht stippen: geen enkele rechte lijn raakt ze allemaal. Er blijft altijd een fout |
-| Meer decimalen geeft een veel betere lijn | Vraagt waarom de computer niet fijner zoekt | Opdracht 6d: fout 2,1600 tegen 2,1552, bij 100 keer zoveel werk |
-| Het model geldt voor elk aantal uren | Vult bij 14 uur 12,5 in zonder bezwaar | Opdracht 4b: het model heeft alleen 1 tot 8 uur gezien |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Model | model | Een lijn die uit uren een cijfer voorspelt | voorspeld cijfer = 0,7 · uren + 2,7 | De stippen zelf |
+| Knoppen | knoppen | De twee getallen *a* en *b* waaraan je draait | *a* = 0,7 en *b* = 2,7 | Het aantal uren |
+| Fout | fout | De som van de kwadraten van lijn min echt | 7,0 voor *a* = 0,5 en *b* = 3 | De afstand van één punt |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| De computer "begrijpt" het verband | Zegt bij het exit-ticket dat de computer slim is | Zeg "het probeert", niet "het snapt" | Slide 12: het is zoeken, 1281 keer een fout uitrekenen | Hypothese |
+| De verschillen optellen is genoeg | Antwoord A bij moment 2 of −3 bij moment 3 | Herhaal het recept: lijn min echt, kwadraat, optellen | Slide 10: de vlakke lijn heeft som 0 maar fout 22,875 | Hypothese |
+| De beste lijn gaat door alle punten | Tekent een zigzag in opdracht 1 | Laat eerst tekenen en vergelijken (slide 3) | Kijk samen naar de acht stippen: geen enkele rechte lijn raakt ze allemaal. Er blijft altijd een fout | Hypothese |
+| Meer decimalen geeft een veel betere lijn | Vraagt waarom de computer niet fijner zoekt | Noem het aantal lijnen (1281, slide 12) | Opdracht 6d: fout 2,1600 tegen 2,1552, bij 100 keer zoveel werk | Hypothese |
+| Het model geldt voor elk aantal uren | Vult bij 14 uur 12,5 in zonder bezwaar | Waarschuw bij moment 5 dat het model alleen 1 tot 8 uur kent | Opdracht 4b: het model heeft alleen 1 tot 8 uur gezien | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- I2.2` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md) (print het mét het raster `raster.svg`, één per leerling) en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, linialen, briefjes voor het exit-ticket.
+- Wisbordjes en stiften (de controlemomenten, doel 1 tot 3), linialen (opdracht 1, doel 1), briefjes voor het exit-ticket.
 - Computers met Python voor opdracht 6 (mag huiswerk zijn). Opdracht 6d gebruikt `statistics.linear_regression` (Python 3.10 of nieuwer).
-- Slide 4 is interactief en hangt niet aan het kliknummer. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. Slide 10 gebruikt hetzelfde onderdeel zonder knoppen.
+- Slide 4 is interactief (de lijnendemo, doel 1) en hangt niet aan het kliknummer. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. Slide 10 gebruikt hetzelfde onderdeel zonder knoppen.
 - Alle gegevens (uren en cijfers) zijn verzonnen en komen van geen echte leerlingen.

@@ -32,6 +32,8 @@ Schrijf de letter op je wisbordje.
 VOORKENNIS (0:00 tot 0:03). Ophalen uit C4.1: de plekwaarden 8, 4, 2, 1. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken: 8 + 4 + 2 + 1 = 15.
 Wie 4 kiest, telt de enen. Wie 8 kiest, kijkt alleen naar de eerste kaart. Wie 16 kiest, haalt het aantal mogelijkheden door elkaar met de grootste waarde: er zijn 16 groepjes, het grootste is 15.
 Vervolgvraag mondeling: "Hoeveel verschillende groepjes van vier bits bestaan er?" 16, want 2 ** 4. Zeg: onthoud dat getal, we hebben het zo nodig.
+Tweede vraag mondeling, uit D1.4: "Wat geven 200 // 16 en 200 % 16 in Python?" (12 en 8). Ik heb dat straks nodig bij slide 13.
+Was bij vraag 2 van het exit-ticket van C4.1 minder dan 80% goed, dan zet ik vóór de ophaalvraag eerst één getal samen met de klas om naar binair.
 -->
 
 ---
@@ -76,6 +78,7 @@ clicks: 4
 
 <!--
 ONTDEKKEN (0:08 tot 0:11). Eerst de klas laten zeggen wat ze zouden doen, dan klikken. Ik gebruik hun ideeën: "Wie had groepjes van vier?"
+Ik zeg waarop de klas let: de lengte van het resultaat en of je het kunt terugzetten. Een leerling verklaart waarom vier bits.
 Klik 1: groepjes van vier. Waarom vier? Omdat er maar 16 verschillende groepjes bestaan, en dat zijn precies 16 tekens die je nodig hebt. Bij groepjes van twee heb je nog lange rijen, bij groepjes van acht zijn het er 256 tekens.
 Klik 2: elk groepje als gewoon getal: 1, 14, 3, 10, 2, 11. Vraag: "Wat gaat er mis als ik ze achter elkaar schrijf: 114310211?" Je kunt niet meer zien waar een groepje ophoudt.
 Klik 3: de getallen van 10 en meer zijn geel: twee cijfers voor één groepje.
@@ -105,15 +108,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Binair en hex omzetten, beide kanten
-- Hex en decimaal omzetten, beide kanten
-- Een kleurcode lezen
+- Omzetten: bits en hex, per groepje
+- Omzetten: hex en decimaal, met berekening
+- Lezen: de drie waarden van een kleurcode
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). Ze volgen bewust na het ontdekken: de leerlingen hebben het kortschrift dan zelf gevonden.
-Waarom dit ertoe doet: hex is de schrijfwijze van de informatica voor wat in een computer zit. Kleurcodes, adressen en bestanden in de volgende lessen laten je hex zien. Wie het niet leest, ziet alleen een muur van tekens.
+Waarom dit ertoe doet: hex is de schrijfwijze van de informatica voor wat in een computer zit. Kleurcodes, adressen en bestanden in de volgende lessen laten je hex zien. Wie het niet leest, ziet alleen een muur van tekens. Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij de controlemomenten en het exit-ticket op terug.
 Doel 1 controleren we met wisbordjes op slide 9 en 11, doel 2 op slide 14 en 16, doel 3 op slide 16 en in het exit-ticket.
 -->
 
@@ -186,7 +189,7 @@ clicks: 4
 <Hexrekenen modus="naarDecimaal" hex="3F" />
 
 <!--
-UITLEG stap 3 (0:23 tot 0:26). Eén nieuw idee: bij twee hextekens telt het linkse zestien keer. Voorspel eerst: "Is 3F groter of kleiner dan 3 plus F?"
+UITLEG stap 3 (0:23 tot 0:26). Eén nieuw idee: bij twee hextekens telt het linkse zestien keer. Voorspel eerst: "Is 3F groter of kleiner dan 3 plus F?" Ik zeg waarop de klas let: het zestien keer. Een leerling verklaart daarna waarom het linkse teken zwaarder telt.
 Hardop denken, één klik per stap. Klik 1: "Net als bij 3407: de plek links is meer waard. Hier is dat 16 keer, want een groepje heeft 16 mogelijkheden." Klik 2: "3 is 3 en F is 15." Klik 3: "3 keer 16 is 48. 15 keer 1 is 15." Klik 4: "48 plus 15 is 63."
 Controle via bits: 3F is 0011 1111 is 32 + 16 + 8 + 4 + 2 + 1 = 63. Het klopt.
 Bewust niet: drie of meer hextekens (vwo, opdracht 6).
@@ -203,7 +206,7 @@ clicks: 4
 <!--
 UITLEG stap 3 (0:26 tot 0:28). Dezelfde stap, andersom. Dit zijn // en % uit D1.4: // geeft hoe vaak 16 erin past, % wat overblijft.
 Klik 1: "200 // 16 is 12. Zo vaak past 16 erin: dat is het linkse teken." Klik 2: "200 % 16 is 8. Dat is wat overblijft: het rechtse teken." Klik 3: "12 is C. 8 blijft 8." Klik 4: "C8. Controle: 12 keer 16 is 192, plus 8 is 200."
-Alternatief voor wie het liever via bits doet: 200 is 11001000 (C4.1), en dat is 1100 en 1000, dus C en 8. Beide manieren geven C8.
+Ik loop de twee regels na en zeg de waarden hardop. Alternatief voor wie het liever via bits doet: 200 is 11001000 (C4.1), en dat is 1100 en 1000, dus C en 8. Beide manieren geven C8.
 -->
 
 ---
@@ -229,8 +232,8 @@ Minder dan 80% goed: terug naar slide 12, klik 1 tot en met 4 met A5.
 <!--
 UITLEG stap 4 (0:29 tot 0:33). Eén nieuw idee: een kleurcode is #RRGGBB: drie bytes, elk als twee hextekens. De bytes zeggen hoeveel rood, groen en blauw er in de kleur zit, van 0 tot en met 255. Hoe kleuren in beeld mengen is stof voor een latere les over beeld.
 De 24 bits van het begin van de les waren deze code: 1E3A2B. Laat de klas zien dat de kleur op het scherm de donkergroene kleur van de slides is.
-Voorspel eerst: "Wat is #FFFFFF?" Typ het of klik op wit: alles op 255. "En #000000?" Zwart. Daarna typ ik #F2B705 (zonnebloem): F2 is 242 rood, B7 is 183 groen, 05 is 5 blauw.
-Vraag: "Waarom is hex hier handig?" Een byte is altijd precies twee tekens, dus een kleurcode is altijd zes tekens lang. In decimaal wisselt de lengte (0 tot 255).
+Voorspel eerst: "Wat is #FFFFFF?" Ik zeg waarop de klas let: de drie waarden naast de kleur. Typ het of klik op wit: alles op 255. "En #000000?" Zwart. Daarna typ ik #F2B705 (zonnebloem): F2 is 242 rood, B7 is 183 groen, 05 is 5 blauw.
+Vraag: "Waarom is hex hier handig?" Een byte is altijd precies twee tekens, dus een kleurcode is altijd zes tekens lang. In decimaal wisselt de lengte (0 tot 255). Een leerling verklaart dit in eigen woorden.
 Dit is een invoerveld: tikken werkt in het venster dat de klas ziet.
 -->
 
@@ -268,13 +271,21 @@ Minder dan 80% goed bij controle 4 of 5: samen nog één voorbeeld op het bord (
 
 - Havo: opdracht 3 en 4
 - Vwo: opdracht 3c, 3d, 4 en 6
-- Klaar? Opdracht 7 of 5 op de computer
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 7 of 5 op de computer. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Alleen starten als controle 4 en 5 goed gingen.
-Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7, of 5 op de computer).
+Wie bij controle 4 of 5 onder de balk bleef, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en kijk ik eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 5 (Python) is huiswerk. Computer opstarten kost te veel van deze acht minuten.
 -->
 
@@ -290,7 +301,7 @@ Opdracht 5 (Python) is huiswerk. Computer opstarten kost te veel van deze acht m
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: D4 (1101 is 13 is D, 0100 is 4); 47 (2 keer 16 is 32, plus 15); 255 (FF is 15 keer 16 plus 15). Doel 3 is vraag 3: de eerste twee tekens.
-Ik sorteer de briefjes na de les op vraag 2. Wie daar faalt, begint C4.3 met één omzetting hex naar decimaal.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan zet ik aan het begin van C4.3 eerst één hexgetal samen met de klas om naar decimaal.
 -->
 
 ---

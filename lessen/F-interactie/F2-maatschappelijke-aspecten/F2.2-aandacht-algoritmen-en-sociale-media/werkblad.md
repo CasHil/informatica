@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 De vraag van vandaag: **Mag een app standaard je kijktijd optimaliseren?** Er is geen goed antwoord. Je standpunt is: **J** (ja), **V** (ja, onder voorwaarden) of **N** (nee).
 
 ## Deel A: de argumentkaarten

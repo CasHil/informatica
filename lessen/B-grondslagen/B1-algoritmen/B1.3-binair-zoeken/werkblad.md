@@ -8,6 +8,8 @@ Bij alle opdrachten gebruik je deze gesorteerde lijst. Boven elk getal staat de 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **getal** | 2 | 5 | 8 | 12 | 16 | 23 | 38 | 45 | 46 | 56 | 72 | 81 | 90 | 95 | 99 |
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 Zo reken je het midden uit: tel `laag` en `hoog` op, deel door 2 en rond naar beneden af.
 
 ## Opdracht 1: samen zoeken
@@ -88,7 +90,7 @@ def binair_zoeken(lijst, doel):
 getallen = [2, 5, 8, 12, 16, 23, 38, 45, 46, 56, 72, 81, 90, 95, 99]
 ```
 
-**a.** Voorspel eerst, zonder de code te draaien. Wat geven deze drie aanroepen terug?
+**a.** (traceren) Voorspel eerst, zonder de code te draaien. Wat geven deze drie aanroepen terug?
 
 ```python
 print(binair_zoeken(getallen, 23))
@@ -98,7 +100,7 @@ print(binair_zoeken(getallen, 99))
 
 Typ de code daarna over en controleer je voorspelling.
 
-**b.** Een klasgenoot heeft één regel anders geschreven:
+**b.** (traceren en uitleggen) Een klasgenoot heeft één regel anders geschreven:
 
 ```python
         elif lijst[midden] < doel:
@@ -111,7 +113,7 @@ Bij `binair_zoeken(getallen, 23)` werkt het nog goed. Bij `binair_zoeken(getalle
 2. Wat gaat er mis? Leg uit waarom dat bij 23 niet gebeurt.
 3. Wat leert dit je over testen met maar één voorbeeld?
 
-**c.** (huiswerk) Pas de functie aan zodat hij ook telt hoeveel vergelijkingen hij doet. Laat hem de plek en het aantal teruggeven. Twee waarden geef je terug met een komma ertussen: `return midden, vergelijkingen`. Python laat dat zien als `(5, 3)`. Test met een grote lijst:
+**c.** (schrijven, huiswerk) Pas de functie aan zodat hij ook telt hoeveel vergelijkingen hij doet. Laat hem de plek en het aantal teruggeven. Twee waarden geef je terug met een komma ertussen: `return midden, vergelijkingen`. Python laat dat zien als `(5, 3)`. Test met een grote lijst:
 
 ```python
 groot = list(range(0, 3_000_000, 3))   # 1 000 000 getallen: 0, 3, 6, ...

@@ -4,6 +4,8 @@ Alle code is uitgevoerd met Python 3.13; alle tellingen zijn nagerekend met een 
 
 ## Opdracht 1
 
+(T1)
+
 | stap | rijtjes | vergelijkingen |
 | --- | --- | --- |
 | begin | 14 3 9 21 7 18 2 11 | |
@@ -23,11 +25,11 @@ Veelgemaakte fouten: op waarde splitsen (de kleine getallen links); de paren ach
 
 ## Opdracht 2
 
-**a.** 3 of 1? 1. 3 of 9? 3. 8 of 9? 8. 10 of 9? 9. 10 of 12? 10. 15 of 12? 12. Nu is de rechterrij op.
+**a.** (T1) 3 of 1? 1. 3 of 9? 3. 8 of 9? 8. 10 of 9? 9. 10 of 12? 10. 15 of 12? 12. Nu is de rechterrij op.
 
 Uitkomst: **1 3 8 9 10 12 15**, **6 vergelijkingen**. De 15 ging er zonder vergelijken achter: er was niets meer om hem mee te vergelijken, en de linkerrij is gesorteerd, dus wat over is, is groter dan alles in de uitkomst.
 
-**b.**
+**b.** (T2)
 
 ```python
 def samenvoegen(links, rechts):
@@ -56,11 +58,11 @@ Ook goed: `i += 1` in plaats van `i = i + 1`.
 
 ## Opdracht 3
 
-**a.** De eerste twee zijn gewone gevallen (de tweede met rijen van ongelijke lengte). De derde is een randgeval: één rij is leeg.
+**a.** (T1) De eerste twee zijn gewone gevallen (de tweede met rijen van ongelijke lengte). De derde is een randgeval: één rij is leeg.
 
-**b.** Met de functie uit 2b: `Alle tests geslaagd`.
+**b.** (T1) Met de functie uit 2b: `Alle tests geslaagd`.
 
-**c.** Bijvoorbeeld:
+**c.** (T2) Bijvoorbeeld:
 
 ```python
 assert samenvoegen([7], []) == [7]
@@ -69,11 +71,11 @@ assert samenvoegen([2, 2], [2]) == [2, 2, 2]
 
 Beide slagen.
 
-**d.** Het programma stopt al bij de eerste test, met een `AssertionError` op die regel: de uitkomst is `[1, 2, 3, 4, 6]` in plaats van `[1, 2, 3, 4, 6, 9]`. Ook de derde test zou falen (uitkomst `[]`), maar die wordt niet meer bereikt.
+**d.** (I) Het programma stopt al bij de eerste test, met een `AssertionError` op die regel: de uitkomst is `[1, 2, 3, 4, 6]` in plaats van `[1, 2, 3, 4, 6, 9]`. Ook de derde test zou falen (uitkomst `[]`), maar die wordt niet meer bereikt.
 
 ## Opdracht 4
 
-**a.**
+**a.** (T2)
 
 ```python
 def samenvoeg_sorteer(lijst):
@@ -87,7 +89,7 @@ def samenvoeg_sorteer(lijst):
 
 Basisgeval: `if len(lijst) <= 1: return lijst` (een rijtje van hoogstens één is gesorteerd). Recursieve stap: de twee aanroepen op de helften; die zijn korter, dus ze komen dichter bij het basisgeval. `len(lijst) == 1` is bijna goed, maar gaat mis bij een lege lijst: dan roept de functie zichzelf steeds opnieuw aan met een lege lijst, tot de `RecursionError`.
 
-**b.**
+**b.** (T2)
 
 | volgorde | aanroep | geeft terug |
 | --- | --- | --- |
@@ -101,9 +103,9 @@ Basisgeval: `if len(lijst) <= 1: return lijst` (een rijtje van hoogstens één i
 
 Stapel als `samenvoeg_sorteer([5])` bezig is, van onder naar boven: het kader van `[5, 1, 7, 3]` (bladwijzer op de regel `links = ...`), het kader van `[5, 1]` (bladwijzer op `links = ...`), het kader van `[5]` bovenaan.
 
-**c.** Bij 8 getallen: 1 + 2 + 4 + 8 = **15** aanroepen. Bij `[4, 1, 3]`: **5** aanroepen (`[4, 1, 3]`, `[4]`, `[1, 3]`, `[1]`, `[3]`), en de uitkomst is `[1, 3, 4]`. De helften zijn hier ongelijk (1 en 2); dat maakt niets uit.
+**c.** (T2) Bij 8 getallen: 1 + 2 + 4 + 8 = **15** aanroepen. Bij `[4, 1, 3]`: **5** aanroepen (`[4, 1, 3]`, `[4]`, `[1, 3]`, `[1]`, `[3]`), en de uitkomst is `[1, 3, 4]`. De helften zijn hier ongelijk (1 en 2); dat maakt niets uit.
 
-**d.** Eén mogelijke oplossing:
+**d.** (T2) Eén mogelijke oplossing:
 
 ```python
 import random
@@ -124,16 +126,16 @@ Uitvoer: `1000 True`.
 
 ## Opdracht 5
 
-**a.** 8 samenvoegingen tot paren, 4 tot vieren, 2 tot achten, 1 tot zestien.
+**a.** (T2) 8 samenvoegingen tot paren, 4 tot vieren, 2 tot achten, 1 tot zestien.
 
-**b.** Hoogstens 1, 3, 7 en 15.
+**b.** (T2) Hoogstens 1, 3, 7 en 15.
 
-**c.** 8 × 1 + 4 × 3 + 2 × 7 + 1 × 15 = **49**, tegen 120 bij selection sort. Bij 8 getallen was het 17 tegen 28. De rij is twee keer zo lang: selection sort doet ruim vier keer zoveel werk, merge sort bijna drie keer. Hoe dat verder gaat bij grotere rijen, is de vraag van B1.7.
+**c.** (I) 8 × 1 + 4 × 3 + 2 × 7 + 1 × 15 = **49**, tegen 120 bij selection sort. Bij 8 getallen was het 17 tegen 28. De rij is twee keer zo lang: selection sort doet ruim vier keer zoveel werk, merge sort bijna drie keer. Hoe dat verder gaat bij grotere rijen, is de vraag van B1.7.
 
 Nagerekend: van 20 000 willekeurige rijen van 16 getallen had geen enkele meer dan 49 vergelijkingen nodig.
 
 ## Exit-ticket
 
-1. 1 2 3 6 8 9, met **5** vergelijkingen (1 of 2, 6 of 2, 6 of 3, 6 of 9, 8 of 9; dan 9 erachter).
-2. Splitsen: 7 3 \| 5 1, dan 7 \| 3 \| 5 \| 1. Samenvoegen: 3 7 \| 1 5, dan 1 3 5 7.
-3. `[1, 2, 3, 4]`. De eerste lus draait **drie** keer (1 of 2, 4 of 2, 4 of 3). Daarna is rechts op en zet de lus onderaan de 4 erachter.
+1. (T1) Doel 1. 1 2 3 6 8 9, met **5** vergelijkingen (1 of 2, 6 of 2, 6 of 3, 6 of 9, 8 of 9; dan 9 erachter). Veelgemaakte antwoorden: 6 (de laatste kaart als vergelijking geteld) en 9 (alles met alles vergeleken, 3 × 3).
+2. (T1) Doel 2. Splitsen: 7 3 \| 5 1, dan 7 \| 3 \| 5 \| 1. Samenvoegen: 3 7 \| 1 5, dan 1 3 5 7. Veelgemaakte antwoorden: 3 1 \| 7 5 en 1 3 \| 5 7 (gesplitst op waarde) en 3 7 5 1 (de paren achter elkaar geplakt).
+3. (T2) Doel 3. `[1, 2, 3, 4]`. De eerste lus draait **drie** keer (1 of 2, 4 of 2, 4 of 3). Daarna is rechts op en zet de lus onderaan de 4 erachter. Veelgemaakte antwoorden: `[1, 4, 2, 3]` (de rijen achter elkaar geplakt) en vier keer (de laatste kaart als ronde geteld).

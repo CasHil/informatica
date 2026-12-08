@@ -18,13 +18,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. in een tijdschema laten zien hoe een pijplijn van drie stappen instructies laat overlappen, en uitrekenen dat n instructies n + 2 klokslagen kosten (tegenover 3n);
-2. uitleggen waarom een genomen sprong de pijplijn twee klokslagen kost, en het aantal klokslagen van een programma met sprongen uitrekenen (instructies + 2 + 2 per genomen sprong);
-3. bij een groep rekentaken zeggen welke tegelijk kunnen en hoeveel tijdvakken twee kernen nodig hebben, en uitleggen waarom meer kernen niet altijd sneller is.
+1. met een tijdschema van een pijplijn van drie stappen **uitrekenen** dat n instructies n + 2 klokslagen kosten, tegenover 3n zonder overlap (toepassen). Je laat het zien door bij een programma zonder sprongen het aantal klokslagen op te schrijven;
+2. **uitleggen** waarom een genomen sprong de pijplijn twee klokslagen kost (begrijpen), en daarmee het aantal klokslagen van een programma met sprongen uitrekenen (instructies + 2 + 2 per genomen sprong). Je laat het zien door in één zin op te schrijven waarom de twee instructies achter de sprong wegvallen;
+3. bij een groep rekentaken **bepalen** welke tegelijk kunnen en hoeveel tijdvakken twee kernen nodig hebben (toepassen), en uitleggen waarom meer kernen niet altijd sneller is. Je laat het zien door bij vijf taken de tijdvakken voor één en voor twee kernen op te schrijven.
 
 Waarom dit ertoe doet: bijna elke chip gebruikt deze trucs. Ze verklaren waarom een telefoon en een supercomputer er zo anders uitzien (K4): hoe sneller je instructies laat overlappen en verdelen, hoe meer een programma met sprongen en afhankelijkheden tegenwerkt. Wie dit snapt, ziet waarom een lus met veel sprongen duurder is dan hij lijkt.
 
-De doelen komen op slide 6, na het wasserette-probleem: de leerlingen hebben dan zelf het idee van overlappen gevonden.
+De doelen komen op slide 6, na het wasserette-probleem: de leerlingen hebben dan zelf het idee van overlappen gevonden. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -49,6 +49,8 @@ De doelen komen op slide 6, na het wasserette-probleem: de leerlingen hebben dan
 
 De tijden tellen op tot 50 minuten: 3 + 1 + 4 + 2 + 1 + 3 + 1 + 6 + 1 + 3 + 1 + 6 + 1 + 12 + 4 + 1 = 50.
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 9: 6 minuten, met een voorspelling van de klas bij klik 3 en 4.
+
 **Loopt de les uit:** knip eerst het zelfstandig werken in tot opdracht 3 (basis) of 5 (verdieping), laat slide 11 (kernen) in het voordoen korter (alleen klik 1 en 2) en laat de slotvraag op slide 17 weg. Controle 2, controle 4 en het exit-ticket sla ik nooit over.
 
 ## Voorkennis activeren
@@ -59,7 +61,7 @@ De tijden tellen op tot 50 minuten: 3 + 1 + 4 + 2 + 1 + 3 + 1 + 6 + 1 + 3 + 1 + 
 - Wie A (4) kiest, telt instructies en vergeet de stappen.
 - Wie C (7) kiest, rekent 4 + 3: dat is het antwoord als de instructies overlappen, maar ze staan hier achter elkaar. Bewaar die gedachte, ze komt in de ontdekking terug.
 - Wie D (16) kiest, rekent 4 × 4.
-- Mondeling uit K3.3: "Het programma voor 4 keer 2 voerde 19 instructies uit. Hoeveel stappen is dat?" (57). "Wat vinden jullie daarvan?" Dat gevoel van "dat kan sneller" is het begin van de ontdekking.
+- Mondeling uit een eerdere unit (K3.3): "Het programma voor 4 keer 2 voerde 19 instructies uit. Hoeveel stappen is dat?" (57). Ik kies de leerling met een naamstokje, wacht minstens drie seconden en laat een tweede leerling het antwoord in eigen woorden herhalen. "Wat vinden jullie daarvan?" Dat gevoel van "dat kan sneller" is het begin van de ontdekking.
 
 ## Uitleg in kleine stappen
 
@@ -76,6 +78,8 @@ De tijden tellen op tot 50 minuten: 3 + 1 + 4 + 2 + 1 + 3 + 1 + 6 + 1 + 3 + 1 + 
 2. Slide 4 (4 minuten). Ik leg de regels uit: één wasmachine, één droger, één persoon die opvouwt. Elk apparaat kan maar één lading tegelijk. Je mag een lading pas drogen als hij gewassen is, en pas opvouwen als hij droog is. Tweetallen vullen op het werkblad (opdracht 1a) een tabel met uren in en schrijven op hoe lang het duurt. Ik loop rond en kijk wie achter elkaar plant (12 uur) en wie overlapt (6 uur). Ik zeg niet welke goed is. Vraag aan wie 12 heeft: "Wat doet de wasmachine in uur 4?" (Niets.)
 3. Slide 5 (2 minuten). Ik klik uur voor uur. In uur 3 is de klas stil: drie ladingen tegelijk. "Wat doet de wasmachine in uur 5? Niets, er is geen nieuwe lading meer." Een leerling zegt in eigen woorden wat er gebeurde. Dan pas de slide met de doelen.
 
+**Verbinding:** op slide 7 zeg ik dat de wasserette van slide 4 en 5 dezelfde band is, met instructies in plaats van ladingen (van de leefwereld naar de stof), en op slide 13 gaat het programma voor 4 keer 2 uit K3.3 terug naar de pijplijn: dezelfde lus, nu in klokslagen (van de vorige les naar deze).
+
 ## Voordoen (hardop denken)
 
 **Slide 9, 6 minuten.** Een fragment met een sprong: cel 0 LAAD 13, cel 1 SPRING 4, cel 2 AFTREK 14, cel 3 BEWAAR 13, cel 4 TEL 15, cel 5 BEWAAR 12, cel 6 STOP. De machine voert uit: cel 0, 1, 4, 5, 6 (vijf instructies). Eén klik per klokslag (9). Ik zeg bij elke klik dezelfde vraag: "Welke cel haalt hij nu op, en weet hij al wat er gebeurt?"
@@ -89,6 +93,8 @@ De tijden tellen op tot 50 minuten: 3 + 1 + 4 + 2 + 1 + 3 + 1 + 6 + 1 + 3 + 1 + 
 | 5 | "Klokslag 5: nu pas haalt hij cel 4 op. Zonder sprong had hij dat in klokslag 3 gedaan. We zijn twee klokslagen kwijt." |
 | 6 tot 9 | "Daarna loopt de band weer vol: TEL, BEWAAR, STOP. In klokslag 9 klaar. Vijf instructies, 9 klokslagen: vijf plus twee om de band te vullen, plus twee voor de sprong." |
 
+De klas voorspelt bij klik 3 en 4 welke cel de machine ophaalt en let op de teller en de gele vakjes; na klik 5 verklaart een leerling waarom cel 2 en 3 weg moeten. Ik loop de cellen regel voor regel na en noem de waarde van de teller hardop. Haakt een leerling af, dan doe ik klokslag 3 en 4 nog eens en vraag ik: "Welke cel haalt hij nu op, en weet hij al wat er gebeurt?"
+
 Daarna op het bord: **klokslagen = instructies + 2 + 2 × genomen sprongen**. Ik zeg erbij: "In ons model. Een echte processor weet vaak eerder dat hij moet springen en probeert te gokken welke kant het op gaat; daar komen we in opdracht 5 op terug." Sprongen die niet genomen worden (SPRING0 met A niet nul) kosten niets: de machine had goed gegokt.
 
 **Slide 7 (2 minuten).** Ik zeg bij klik 3: "Kijk naar de kolom van klokslag 3. Drie instructies tegelijk, elk in een andere stap. Welke?" Dan: "Dit heet een pijplijn, een lopende band. Eén instructie is niet sneller. Maar per klokslag komt er één opdracht klaar, zodra de band vol is." Daarna de formule op het bord: n instructies kosten n + 2 klokslagen, want de eerste opdracht doet er drie klokslagen over, en daarna komt er elke klokslag één bij.
@@ -97,7 +103,7 @@ Daarna op het bord: **klokslagen = instructies + 2 + 2 × genomen sprongen**. Ik
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -121,20 +127,29 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 15, 12 minuten.** Alleen starten als controle 3 en 4 goed gingen. Anders eerst opdracht 2b klassikaal afmaken en het zelfstandig werken inkorten tot opdracht 3 (basis) of 5 (verdieping). Op papier; geen computer in de les.
+**Slide 15, 12 minuten.** Begin pas als controle 3 en 4 goed gingen. Anders eerst opdracht 2b klassikaal afmaken en het zelfstandig werken inkorten tot opdracht 3 (basis) of 5 (verdieping). Op papier; geen computer in de les.
 
-| Opdracht | Inhoud | Basis (vwo) | Verdieping (vwo) | Minuten |
-| --- | --- | --- | --- | --- |
-| 3 | Het tijdschema van het sprongfragment zelf tekenen | in de les | in de les | 6 basis, 5 verdieping |
-| 4 | Vijf taken met afhankelijkheden: één kern, twee kernen, honderd kernen | in de les (a tot en met d) | alleen d | 5 basis, 2 verdieping |
-| 5 | Gokken: wat wint een processor als hij een sprong goed voorspelt? | huiswerk (extra) | in de les, begin | 5 in de les, rest huiswerk |
-| 6 | Python: klokslagen uitrekenen uit een lijst van uitgevoerde cellen | huiswerk | huiswerk | 15 |
+De instructie staat ook op de slide en zegt zes dingen:
+
+- Wat: basis opdracht 3 en 4; verdieping opdracht 3, 4d en 5.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: twaalf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat huiswerk is, doe je thuis.
+- Klaar: opdracht 6.
+
+| Opdracht | Soort | Inhoud | Basis (vwo) | Verdieping (vwo) | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 3 | vastzetting | Het tijdschema van het sprongfragment zelf tekenen | in de les | in de les | 6 basis, 5 verdieping |
+| 4 | vastzetting (4d verdieping) | Vijf taken met afhankelijkheden: één kern, twee kernen, honderd kernen | in de les (a tot en met d) | alleen d | 5 basis, 2 verdieping |
+| 5 | verdieping | Gokken: wat wint een processor als hij een sprong goed voorspelt? | huiswerk (extra) | in de les, begin | 5 in de les, rest huiswerk |
+| 6 | synthese | Python: klokslagen uitrekenen uit een lijst van uitgevoerde cellen | huiswerk | huiswerk | 15 |
 
 Basis: opdracht 3 (6) en 4 (5), één minuut ruimte. Verdieping: opdracht 3 (5), 4d (2) en 5 (5, het begin; de rest is huiswerk). Wie klaar is, begint aan opdracht 6.
 
 **Huiswerk:** opdracht 6, ongeveer 15 minuten inclusief opstarten van de computer en Thonny, voor beide routes. Basis: daarnaast opdracht 5 als extra (hoogstens 10 minuten). Verdieping: wat van opdracht 5 niet af is (hoogstens 5 minuten). De code gebruikt een `for`-lus en indexen (D1.8 en D1.13); het stramien staat op het werkblad.
 
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Wie bij controle 3 of 4 fout had, werkt de eerste minuten met mij aan opdracht 3, de makkelijkste, en gaat daarna zelfstandig verder. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 3 en 4 vraag ik "Welke cel haalt hij nu op?" en bij 5 "Hoe controleer je dat?".
 
 ## Afsluiting (exit-ticket)
 
@@ -145,7 +160,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 3. A en B kunnen tegelijk, C heeft A en B nodig. Hoeveel tijdvakken met twee kernen? (doel 3; 2)
 4. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 2: wie "de sprong is langzaam" schrijft, heeft de pijplijn niet gezien; ik zet het nog eens op het bord voor ik het thema afsluit.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: goed … %, fout … %. Vraag 3: goed … %, fout … %. Wie bij vraag 2 "de sprong is langzaam" schrijft, heeft de pijplijn niet gezien. Is minder dan 80% goed bij vraag 2, dan begin ik de volgende les met de vraag van controle 2 (slide 10) en zet ik slide 9 nog eens klik voor klik op het bord. Is minder dan 80% goed bij vraag 1 of 3, dan doe ik de som of het schema van controle 1 of 3 nog eens op het bord.
 
 **Slide 17, 1 minuut.** Slotvraag: "Waarom gebruiken een telefoon en een supercomputer dezelfde trucs, maar met andere aantallen kernen?" Dit is geen controle; het sluit het thema af en wijst terug naar K4.1 (variatie). Ik beloof niets aan een les.
 
@@ -159,14 +174,20 @@ Na de les sorteer ik de briefjes op vraag 2: wie "de sprong is langzaam" schrijf
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een pijplijn maakt één opdracht sneller | "Een opdracht duurt nu een klokslag" | Slide 7: opdracht 1 doet er nog steeds drie klokslagen over; per klokslag komt er één opdracht klaar |
-| Overlappen is gratis | Antwoord B of D bij controle 1 | Het vullen kost 2 klokslagen, formule n + 2 |
-| De machine weet direct dat hij springt | Antwoord B bij controle 2 | Slide 9 klik 3: pas bij uitvoeren is de teller bekend |
-| Meer kernen is altijd sneller | Antwoord A of D bij controle 3 | Slide 11 klik 3: de keten A, C, E; opdracht 4d |
-| Elke sprong kost twee klokslagen | De leerling telt ook niet-genomen SPRING0 | Slide 9: bij A niet nul gaat de machine gewoon verder, goed gegokt |
-| Een kern is een soort instructie | "Een kern van het programma" | Eén zin: een kern is een volledige processor; een chip kan er meer hebben |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Pijplijn | pijplijn | De stappen van opeenvolgende instructies overlappen, zodat er per klokslag één instructie klaar komt | Zes instructies in acht klokslagen | Zes instructies na elkaar in achttien klokslagen |
+| Klokslag | klokslag | De tijd van één stap van een instructie | Ophalen is één klokslag | Een hele instructie |
+| Kern | kern | Een volledige processor; een chip kan er meer hebben | Een chip met twee kernen | Een stukje van een programma |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een pijplijn maakt één opdracht sneller | "Een opdracht duurt nu een klokslag" | Op slide 7 bij klik 3 vragen welke instructies tegelijk bezig zijn | Slide 7: opdracht 1 doet er nog steeds drie klokslagen over; per klokslag komt er één opdracht klaar | Hypothese |
+| Overlappen is gratis | Antwoord B of D bij controle 1 | De wasserette: in uur 5 staat de wasmachine stil | Het vullen kost 2 klokslagen, formule n + 2 | Hypothese |
+| De machine weet direct dat hij springt | Antwoord B bij controle 2 | Bij klik 3 en 4 van slide 9 eerst laten voorspellen | Slide 9 klik 3: pas bij uitvoeren is de teller bekend | Hypothese |
+| Meer kernen is altijd sneller | Antwoord A of D bij controle 3 | Voor klik 2 van slide 11 laten voorspellen wat tegelijk kan | Slide 11 klik 3: de keten A, C, E; opdracht 4d | Hypothese |
+| Elke sprong kost twee klokslagen | De leerling telt ook niet-genomen SPRING0 | Op slide 9 zeggen dat een sprong die niet wordt genomen niets kost | Slide 9: bij A niet nul gaat de machine gewoon verder, goed gegokt | Hypothese |
+| Een kern is een soort instructie | "Een kern van het programma" | Op slide 11 eerst de zin "een kern is één complete processor" | Eén zin: een kern is een volledige processor; een chip kan er meer hebben | Hypothese |
 
 ## Materiaal
 
@@ -174,5 +195,5 @@ Na de les sorteer ik de briefjes op vraag 2: wie "de sprong is langzaam" schrijf
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python voor opdracht 6 (mag huiswerk zijn). Het stramien staat op het werkblad; er zijn geen foutmeldingen op de slides, dus er is geen versieverschil om te noemen.
-- Component `Band.vue` (in `components/`): `scenario="was"` voor slide 4 en 5, `scenario="band"` voor slide 7, `scenario="sprong"` voor slide 9. `Kernen.vue` voor slide 11. Alle toestanden hangen aan het kliknummer, dus terugklikken en direct springen werken. Als een tweede les een tijdschema nodig heeft, verhuis `Band.vue` naar `addon/components/`.
+- Component `Band.vue` (in `components/`; dient doel 1 en 2): `scenario="was"` voor slide 4 en 5, `scenario="band"` voor slide 7, `scenario="sprong"` voor slide 9. `Kernen.vue` voor slide 11 (dient doel 3). De wasserette op slide 4 en 5 dient doel 1: de klas ontdekt het overlappen. Alle toestanden hangen aan het kliknummer, dus terugklikken en direct springen werken. Als een tweede les een tijdschema nodig heeft, verhuis `Band.vue` naar `addon/components/`.
 - Het model is vereenvoudigd en verzonnen, zoals de machine van E1.3: elke stap kost precies één klokslag, de sprong kost twee klokslagen omdat de teller pas in de uitvoerstap verandert. Echte processors hebben meer stappen, meer gokken en slimmere trucs. Over een bepaalde chip doe ik geen uitspraken, dus er is niets nakijken.

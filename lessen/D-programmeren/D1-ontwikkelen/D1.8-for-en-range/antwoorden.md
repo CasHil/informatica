@@ -4,7 +4,7 @@ Alle programma's zijn uitgevoerd met Python 3. De uitvoer staat erbij.
 
 ## Opdracht 1
 
-**a.** Start 0, stop 4, stap 1.
+**a.** (T1) Start 0, stop 4, stap 1.
 
 ```python
 for i in range(4):
@@ -13,7 +13,7 @@ for i in range(4):
 
 Ook goed: `range(0, 4)` of `range(0, 4, 1)`. Uitvoer: 0, 1, 2, 3.
 
-**b.** Start 1, stop 11, stap 1.
+**b.** (T1) Start 1, stop 11, stap 1.
 
 ```python
 for i in range(1, 11):
@@ -22,7 +22,7 @@ for i in range(1, 11):
 
 De voorwaarde is `i <= 10`: de 10 doet nog mee. Bij `range` doet de stop niet mee, dus de stop is 11. Veelgemaakte fout: `range(1, 10)`, dat stopt bij 9.
 
-**c.** Start 5, stop 50, stap 5.
+**c.** (T1) Start 5, stop 50, stap 5.
 
 ```python
 for i in range(5, 50, 5):
@@ -35,7 +35,7 @@ Veelgemaakte fouten: `range(5, 45, 5)` (de laatste stap van de stop afgetrokken,
 
 ## Opdracht 2
 
-**a.**
+**a.** (T1)
 
 | range | getallen | hoeveel? |
 | --- | --- | --- |
@@ -49,7 +49,7 @@ Bij `range(4, 4)` is de start al niet kleiner dan de stop. De lus maakt nul rond
 
 Veelgemaakte fout: de stop meetellen (bij `range(0, 20, 5)` ook 20 opschrijven).
 
-**b.** Bijvoorbeeld:
+**b.** (T1) Bijvoorbeeld:
 
 1. `range(8)`
 2. `range(10, 16)`
@@ -57,7 +57,7 @@ Veelgemaakte fout: de stop meetellen (bij `range(0, 20, 5)` ook 20 opschrijven).
 
 ## Opdracht 3
 
-**a.**
+**a.** (T1)
 
 ```python
 for i in range(1, 11):
@@ -68,7 +68,7 @@ Uitvoer: `1 x 7 = 7`, `2 x 7 = 14` en zo verder tot en met `10 x 7 = 70`.
 
 Veelgemaakte fouten: `range(10)` (begint bij `0 x 7 = 0` en stopt bij 9) en `range(1, 10)` (stopt bij 9).
 
-**b.**
+**b.** (T2)
 
 ```python
 tafel = int(input("Welke tafel? "))
@@ -78,11 +78,11 @@ for i in range(1, 11):
 
 Met 7 is de laatste regel `10 x 7 = 70`, met 12 is dat `10 x 12 = 120`. Wie `int()` vergeet, krijgt met 7 de regels `1 x 7 = 7`, `2 x 7 = 77`, `3 x 7 = 777`: tekst keer een getal herhaalt de tekst.
 
-**c.** Vier regels in plaats van twee. Je spaart de start (`i = 1`) en de stap (`i = i + 1`) uit, en de voorwaarde zit in de `range`.
+**c.** (T2) Vier regels in plaats van twee. Je spaart de start (`i = 1`) en de stap (`i = i + 1`) uit, en de voorwaarde zit in de `range`.
 
 ## Opdracht 4
 
-**a.**
+**a.** (T1)
 
 | ronde | `i` | `totaal` na het blok |
 | --- | --- | --- |
@@ -95,13 +95,15 @@ Met 7 is de laatste regel `10 x 7 = 70`, met 12 is dat `10 x 12 = 120`. Wie `int
 
 Het programma print `15`.
 
-**b.** Verander de range in `range(1, 101)`. Uitvoer: `5050`. Dat is veel meer dan 1000.
+**b.** (T2) Verander de range in `range(1, 101)`. Uitvoer: `5050`. Dat is veel meer dan 1000.
 
-**c.** `range(2, 101, 2)`. Uitvoer: `2550`. Ook goed: `range(2, 102, 2)`. Een oplossing met `if i % 2 == 0:` in het blok is ook goed, maar de stap is korter.
+**c.** (T2) `range(2, 101, 2)`. Uitvoer: `2550`. Ook goed: `range(2, 102, 2)`. Een oplossing met `if i % 2 == 0:` in het blok is ook goed, maar de stap is korter.
 
-**d.** Het programma print `5`. Elke ronde wordt `totaal` eerst weer 0 en daarna 0 + i. Na de laatste ronde zit er dus alleen de laatste `i` in. De startwaarde hoort vóór de lus: wat in het blok staat, gebeurt elke ronde opnieuw.
+**d.** (I) Het programma print `5`. Elke ronde wordt `totaal` eerst weer 0 en daarna 0 + i. Na de laatste ronde zit er dus alleen de laatste `i` in. De startwaarde hoort vóór de lus: wat in het blok staat, gebeurt elke ronde opnieuw.
 
 ## Opdracht 5
+
+(T2)
 
 1. `for`: je weet vooraf dat het tien keer is.
 2. `while`: je weet niet na hoeveel pogingen de pincode goed is.
@@ -114,7 +116,7 @@ Alles wat met `for` kan, kan ook met `while`. Andersom niet altijd. De vraag is 
 
 ## Opdracht 6
 
-**a.**
+**a.** (T2)
 
 | range | uitkomst |
 | --- | --- |
@@ -124,7 +126,7 @@ Alles wat met `for` kan, kan ook met `while`. Andersom niet altijd. De vraag is 
 
 Ook hier doet de stop niet mee: de 0 komt er niet in voor.
 
-**b.**
+**b.** (T2)
 
 ```python
 for i in range(5, 0, -1):
@@ -134,11 +136,11 @@ print("Start!")
 
 Uitvoer: 5, 4, 3, 2, 1 en `Start!`.
 
-**c.** Met een negatieve stap gaat de range door zolang het getal groter is dan de stop. De start is 1, en 1 is niet groter dan de stop 10. Er komt dus geen enkel getal uit. De range gaat niet "de andere kant op tot hij er is": hij stopt meteen.
+**c.** (I) Met een negatieve stap gaat de range door zolang het getal groter is dan de stop. De start is 1, en 1 is niet groter dan de stop 10. Er komt dus geen enkel getal uit. De range gaat niet "de andere kant op tot hij er is": hij stopt meteen.
 
 ## Opdracht 7
 
-**a.**
+**a.** (T2)
 
 ```text
 1 2 3 
@@ -146,9 +148,9 @@ Uitvoer: 5, 4, 3, 2, 1 en `Start!`.
 3 6 9 
 ```
 
-**b.** 9 keer. De buitenste lus maakt 3 rondes. In elke ronde loopt de binnenste lus helemaal opnieuw, ook 3 rondes. Dat is 3 keer 3.
+**b.** (I) 9 keer. De buitenste lus maakt 3 rondes. In elke ronde loopt de binnenste lus helemaal opnieuw, ook 3 rondes. Dat is 3 keer 3.
 
-**c.** Verander beide ranges in `range(1, 11)`. De binnenste `print` wordt 10 keer 10 is 100 keer uitgevoerd.
+**c.** (T2) Verander beide ranges in `range(1, 11)`. De binnenste `print` wordt 10 keer 10 is 100 keer uitgevoerd.
 
 ```python
 for rij in range(1, 11):
@@ -161,7 +163,7 @@ De laatste rij is `10 20 30 40 50 60 70 80 90 100`. De kolommen staan niet netje
 
 ## Opdracht 8
 
-**a.**
+**a.** (T2)
 
 ```python
 aantal = int(input("Hoeveel cijfers? "))
@@ -174,7 +176,7 @@ print("Gemiddelde:", totaal / aantal)
 
 Met de invoer 3, 7, 8 en 6 print het programma `Gemiddelde: 7.0`. Bij 0 cijfers geeft het programma een ZeroDivisionError. Wie dat opmerkt en oplost met een `if`, verdient een compliment.
 
-**b.**
+**b.** (T2)
 
 ```python
 for getal in range(1, 31):
@@ -203,9 +205,9 @@ De eerste vijftien regels: 1, 2, Fizz, 4, Buzz, Fizz, 7, 8, Fizz, Buzz, 11, Fizz
 
 ## Exit-ticket
 
-1. `range(4)` levert 0, 1, 2, 3. `range(3, 9, 2)` levert 3, 5, 7.
-2. `for i in range(1, 6):` met `print(i)` in het blok. Veelgemaakte fout: `range(1, 5)` of `range(5)`.
-3. `6`. Het totaal wordt 1, 3 en 6 (0 + 1 + 2 + 3).
-4. `for`: je weet vooraf dat het tien keer is.
+1. (T1) `range(4)` levert 0, 1, 2, 3. `range(3, 9, 2)` levert 3, 5, 7. Veelgemaakte fouten: 1, 2, 3, 4 voor `range(4)` (tellen zoals mensen tellen) en 3, 5, 7, 9 voor `range(3, 9, 2)` (de stop doet mee gerekend).
+2. (T1) `for i in range(1, 6):` met `print(i)` in het blok. Veelgemaakte fouten: `range(1, 5)` (de stop is het laatste getal gerekend, dan stopt de lus bij 4) en `range(5)` (begint bij 0).
+3. (T1) `6`. Het totaal wordt 1, 3 en 6 (0 + 1 + 2 + 3). Veelgemaakte fouten: `3` (de rondes geteld) en `10` (de stop 4 meegerekend).
+4. (T1) `for`: je weet vooraf dat het tien keer is. Veelgemaakte fout: `while`, omdat je "vraagt" (de leerling kijkt naar de invoer en niet naar de vraag of je vooraf weet hoe vaak).
 
 Gebruik vraag 1 en 4 voor de start van D1.9.

@@ -38,6 +38,7 @@ Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is A. Eerst rechts uitrekenen: speler["levens"] is 3, min 1 is 2. Dan bewaren bij de sleutel levens.
 Wie B kiest, denkt dat de dictionary niet verandert. Wie C kiest, rekent alleen de min 1 uit. Wie D kiest, denkt dat je een sleutel niet links en rechts mag gebruiken.
 Vervolgvraag, mondeling: "Wat beschrijft deze dictionary?" Eén speler. De sleutels zijn zijn eigenschappen. Dat gebruik heb ik vandaag nodig.
+Tweede vraag, mondeling, uit S.2: "De robot voert herhaal 3 keer: vooruit, draai links uit. Hoeveel opdrachten zijn dat?" Zes. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Een lus in Python herhaalt ook een blok: op slide 9 is dat één ronde per kaart.
 -->
 
 ---
@@ -118,9 +119,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een waarde opzoeken met index en sleutel
-- Met een lus alle kaarten langsgaan
-- Een kaart veranderen en een kaart toevoegen
+- Opzoeken: de uitkomst van index en sleutel
+- Lopen: opschrijven wat de lus print
+- Veranderen en toevoegen: de twee regels schrijven
 
 </Stagger>
 
@@ -157,7 +158,7 @@ const stappenA = [
 <!--
 UITLEG stap 1 en VOORDOEN, hardop denken (0:12 tot 0:17). Eén nieuw idee: twee paar haken lees je van links naar rechts. Het eerste paar pakt een kaart uit de lijst, het tweede zoekt op die kaart een sleutel.
 Dit is vraag a van het ontdekken: het cijfer op de derde kaart. Hier eerst met de tweede kaart.
-Klik 0: iedereen schrijft een voorspelling op het wisbordje. Dit is een voorspelling, geen controle.
+Klik 0: iedereen schrijft een voorspelling op het wisbordje. Dit is een voorspelling, geen controle. De klas let op welke kaart en welke sleutel er in de expressie staan. Na klik 3 verklaart een leerling in eigen woorden hoe het antwoord ontstaat.
 Bij elke opzoeking stel ik hardop twee vragen: "Welke kaart?" "Welke sleutel?"
 Klik 1: leerlingen[1] is een hele dictionary. Als ik die zou printen, kreeg ik de hele kaart van Noor.
 Klik 2 en 3: op die ene kaart zoek ik op zoals vorige les.
@@ -227,6 +228,7 @@ const stappenL = [
 <!--
 UITLEG stap 2 en VOORDOEN, hardop denken (0:19 tot 0:24). Eén nieuw idee: als je door een lijst van dictionaries loopt, is de lusvariabele elke ronde een hele kaart. Daarna zoek je op die kaart met een sleutel.
 Dit is vraag b van het ontdekken: de namen van iedereen in 4B. De lus over een lijst met een if erin kennen ze uit D1.14 (tellen).
+Voor klik 1 voorspelt de klas wat de lus op het scherm zet. Ze let op wat er per ronde in leerling zit. Na klik 11 verklaart een leerling waarom er twee namen staan.
 Ik speel de computer. Bij elke ronde dezelfde twee zinnen: "Welke kaart heb ik nu?" "Wat staat er op deze kaart bij klas?"
 Klik 1: de wijzer leerling staat boven de kaart. Er is geen index nodig: de lus geeft de kaart zelf.
 Vanaf klik 6 zegt de klas mee. Klik 7 tot en met 10 gaan vlot.
@@ -308,7 +310,7 @@ const stappenV = [
 
 <!--
 UITLEG stap 3 en VOORDOEN, hardop denken (0:26 tot 0:29). Eén nieuw idee: veranderen en toevoegen werken zoals de leerlingen het al kennen, alleen op de goede laag. Een waarde veranderen doe je op één kaart (D1.16). Een kaart toevoegen doe je aan de lijst (append, D1.13).
-Klik 0: de klas voorspelt. Klik 1 en 2: weer "Welke kaart?" en "Welke sleutel?". Alleen de kaart van Daan verandert.
+Klik 0: de klas voorspelt en let op welke kaart er verandert. Klik 1 en 2: weer "Welke kaart?" en "Welke sleutel?". Alleen de kaart van Daan verandert. Een leerling verklaart waarom de andere kaarten blijven staan.
 Klik 3: eerst de kaart maken. Ik benadruk: dezelfde drie sleutels, precies zo gespeld. Anders vindt de lus van net deze kaart niet.
 Klik 4: append is van de lijst, niet van de dictionary. Klik 5: len telt kaarten, niet gegevens.
 Vraag: "Wat is leerlingen[4]["naam"]?" Tess.
@@ -377,11 +379,18 @@ Minder dan 80% goed: 1c samen op het bord met een spoortabel, daarna pas zelfsta
 
 ---
 
-# Nu jij: werk verder op het werkblad
+# Nu jij: werk alleen verder op het werkblad
 
 - Havo: opdracht 2, dan 3a en 3b
 - Vwo: opdracht 3, dan 5a en 5b
-- Klaar? Opdracht 7
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 7. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="9" />
 
@@ -389,6 +398,8 @@ Minder dan 80% goed: 1c samen op het bord met een spoortabel, daarna pas zelfsta
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Alleen starten als controle 2 en 4 goed gingen.
 Opdracht 2 en 5a zijn op papier. Opdracht 3 en 5b zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Veel gezien: een komma vergeten tussen twee kaarten, een sleutel anders gespeld dan in de lijst (KeyError), en leerlingen["naam"] in de lus in plaats van leerling["naam"] (TypeError).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Wie bij controle 2 of 4 fout had, werkt eerst met mij aan opdracht 2a of 3a. Ik vraag bij het rondlopen "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Huiswerk havo, ongeveer 20 minuten: 3c en 4. Huiswerk vwo, ongeveer 30 minuten: 4, 5c en 6.
 -->
 
@@ -411,7 +422,7 @@ dieren = [
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1) kat. 2) for dier in dieren: met in het blok print(dier["naam"]). 3) dieren[0]["leeftijd"] = 5.
-Ik sorteer de briefjes na de les op vraag 2. Wie dieren["naam"] in de lus schrijft, heeft de lusvariabele nog niet als kaart gezien: die leerlingen help ik in D1.18 als eerste op weg bij het zelfstandig werken.
+Na de les noteer ik per antwoord het percentage. Wie dieren["naam"] in de lus schrijft, heeft de lusvariabele nog niet als kaart gezien. Is minder dan 80% goed bij vraag 2, dan let ik bij de ophaalvraag van D1.18 extra op deze leerlingen en loop ik bij het zelfstandig werken als eerste langs hen.
 -->
 
 ---

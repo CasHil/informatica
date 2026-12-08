@@ -34,6 +34,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit C5.1: een verwijzing zoek je op in de pr
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: D. leerling_id in cijfers verwijst naar de primaire sleutel leerling_id in leerlingen.
 Wie A kiest, zoekt in dezelfde tabel waar de verwijzing staat. Wie B kiest, zoekt in de verkeerde tabel (vak_id is een andere verwijzing). Wie C kiest, zoekt in de verkeerde kolom.
+Mondelinge traceervraag uit D1.6 (een eerdere unit): "In Python is klas gelijk aan "4V" en woonplaats gelijk aan "Zeist". Loopt `if klas == "4V" and woonplaats == "Utrecht":` de code in?" Nee: de eerste voorwaarde klopt, de tweede niet, en `and` eist allebei. Dat heb ik straks nodig bij AND. Wacht minstens drie seconden en kies de leerling met een naamstokje. Zegt iemand ja, dan loop ik de twee voorwaarden één voor één na.
 Zeg erna: "Vorige les lazen we in tabellen. Vandaag stellen we er zelf vragen aan, in een taal die een computer snapt."
 -->
 
@@ -60,6 +61,7 @@ ONTDEKKEN (0:03 tot 0:09). Werkblad opdracht 1. Eerst voorspellen, dan kijken.
 Klik 0: de tabel leerlingen. Zeg: "Straks licht er iets op. Dat is het antwoord op een vraag. Jullie bedenken de vraag."
 Klik 1: de gele cellen. In tweetallen 2 minuten: schrijf de vraag in gewone woorden. Laat twee of drie vragen horen. Goed: "Voornaam en klas van de leerlingen uit Zeist."
 Klik 2: de kolommen alleen. Klik 3: de rijen alleen. Vraag: "Waaruit bestaat de vraag? Hoeveel delen heeft ze?" Twee: welke kolommen, welke rijen.
+De klas let op welke cellen geel zijn. Een leerling verklaart waarom de vraag uit twee delen bestaat.
 Noem nog geen SELECT of WHERE. Vraag die helpt: "Wat staat er in de vraag over kolommen, en wat over rijen?"
 -->
 
@@ -83,15 +85,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- SELECT, FROM en WHERE aanwijzen en uitleggen
-- Een vraag vertalen in een zoekopdracht
-- Voorspellen wat een zoekopdracht oplevert
+- Aanwijzen: wat SELECT, FROM en WHERE kiezen
+- Vertalen: een vraag in een zoekopdracht
+- Voorspellen: welke rijen een zoekopdracht geeft
 
 </Stagger>
 
 <!--
 DOELEN (0:09 tot 0:10). De doelen komen bewust na de ontdekking.
 Waarom dit ertoe doet: bijna elke app vraagt zo aan een database om gegevens. Wie de vraag goed vertaalt, krijgt precies de gegevens die hij wil, niet te veel en niet te weinig.
+Per doel een werkwoord en hoe je het laat zien: aanwijzen door tabel, kolommen en rijen te benoemen, vertalen door de hele zoekopdracht te schrijven, voorspellen door de rijen op te schrijven en daarna uit te voeren.
 Doel 1 wordt gecontroleerd bij controle 1 en 2. Doel 3 bij controle 3 en bij opdracht 4 van het werkblad. Doel 2 bij controle 4 en in het exit-ticket.
 -->
 
@@ -134,7 +137,7 @@ clicks: 1
 CONTROLE 1 (0:13 tot 0:14). Doel 1. Wisbordjes, tegelijk omhoog, dan klikken.
 Goed: C. De woonplaats staat in leerlingen, en SELECT noemt alleen de kolom woonplaats.
 Wie A kiest, denkt dat de ster één kolom is: het zijn alle kolommen. Wie B kiest, kiest de verkeerde tabel (woonplaats staat niet in vakken). Wie D kiest, zet FROM voor SELECT: de volgorde ligt vast.
-Minder dan 80% goed: slide 6 nog eens, klik 1 en 2, en vraag bij A en B "welke kolommen komen er dan?".
+Heeft minder dan 80% het goed, laat dan slide 6 nog eens zien, klik 1 en 2, en vraag bij A en B: "Welke kolommen komen er dan?"
 -->
 
 ---
@@ -184,7 +187,7 @@ WHERE klas = '4V';
 CONTROLE 2 (0:17 tot 0:18). Doel 1. Tabel leerlingen op het werkblad. Wisbordjes, tegelijk omhoog.
 Goed: A (4): Noor, Yara, Lotte en Fenna zitten in 4V.
 Wie B kiest, vergeet dat WHERE rijen weghaalt. Wie C kiest, telt de rijen van Zeist of 4H (leest de voorwaarde niet). Wie D kiest, denkt dat '4V' niet bestaat of dat de aanhalingstekens een fout zijn.
-Minder dan 80% goed: slide 8 klik 2, loop de rijen van leerlingen één voor één langs: klopt de voorwaarde?
+Heeft minder dan 80% het goed, laat dan slide 8 klik 2 zien en loop de rijen van leerlingen één voor één langs: klopt de voorwaarde?
 -->
 
 ---
@@ -209,6 +212,7 @@ UITLEG stap 3 (0:18 tot 0:20). Eén nieuw idee: de voorwaarde mag ook een getal 
 Klik 0: "cijfer < 5.5: de onvoldoendes. Hoeveel? Tel de gele rijen." Voorspel eerst in tweetallen, dan klikken. Klik 1: "8 of hoger." Klik 2: "<> is: niet gelijk aan." (SQLite begrijpt ook !=.)
 Regel om op te schrijven: tekst tussen enkele aanhalingstekens, getallen zonder. Vraag: "Waarom 'Zeist' met aanhalingstekens en 5.5 zonder?" Tekst is geen getal.
 De tabel cijfers heeft vijf kolommen; hier zie je er drie (leerling_id en datum vallen weg om ruimte te maken). De cijfers hebben een punt als decimaalteken, geen komma.
+De klas let op de gele rijen. Een leerling verklaart waarom een getal geen aanhalingstekens krijgt.
 Niet erbij: AND, OR, NOT, LIKE, BETWEEN.
 -->
 
@@ -234,6 +238,7 @@ const stappen = [
 <!--
 UITLEG stap 4 (0:20 tot 0:23). Eén nieuw idee: AND voegt een voorwaarde toe; de rij moet aan beide voldoen.
 Klik 0: de gele rijen van Zeist. Voorspel: "Welke van de drie valt af als er bij komt: klas is 4H?" Klik 1: de tweede voorwaarde. Klik 2: Fenna valt af.
+De klas let op welke rij uit de gele groep verdwijnt. Een leerling verklaart waarom Fenna afvalt.
 Zeg: "Meer voorwaarden betekent minder rijen." (AND maakt het resultaat kleiner of gelijk.)
 Niet erbij: OR en haakjes (alleen vwo, werkblad opdracht 6).
 -->
@@ -255,7 +260,7 @@ WHERE klas = '4V' AND woonplaats = 'Bunnik';
 CONTROLE 3 (0:23 tot 0:24). Doel 3: voorspellen wat een zoekopdracht oplevert. Wisbordjes, tegelijk omhoog.
 Goed: B. Yara zit in 4V en woont in Bunnik. Ravi woont in Bunnik maar zit in 4H.
 Wie A kiest, leest AND als "of": alle leerlingen uit Bunnik. Wie C kiest, leest alleen de eerste voorwaarde (alle 4V). Wie D kiest, denkt dat er geen rij aan beide voldoet.
-Minder dan 80% goed: slide 11 nog eens; laat per leerling uit de tabel zeggen: klas 4V? woont in Bunnik? Beide ja? Dan telt hij mee.
+Heeft minder dan 80% het goed, laat dan slide 11 nog eens zien en laat per leerling uit de tabel zeggen: zit hij in 4V? Woont hij in Bunnik? Zijn beide ja, dan telt hij mee.
 -->
 
 ---
@@ -341,25 +346,27 @@ const stappen = [
 CONTROLE 4 (0:32 tot 0:35). Doel 2: een vraag vertalen. Werkblad opdracht 2b. Iedereen schrijft de hele zoekopdracht op het wisbordje, 90 seconden, zonder te kijken. Op mijn teken tegelijk omhoog. Dan klik.
 Goed: SELECT voornaam, klas FROM leerlingen WHERE woonplaats = 'Utrecht' AND klas = '4V'. Resultaat: Noor en Lotte. Het mag in één regel, volgorde van de voorwaarden mag wisselen.
 Fouten: SELECT * (te veel kolommen), WHERE ... OR (verkeerd woord), woonplaats = Utrecht zonder aanhalingstekens, == in plaats van =, de voorwaarden in twee WHERE's, FROM weg of in de verkeerde volgorde.
-Minder dan 80% goed: doe nog één vraag samen met de drie vragen (tabel, rijen, kolommen): "Voornaam van de leerlingen uit 4H die in Zeist wonen." Pas dan het zelfstandig werken.
+Heeft minder dan 80% het goed, doe dan nog één vraag samen met de drie vragen (tabel, rijen, kolommen): "Voornaam van de leerlingen uit 4H die in Zeist wonen." Pas daarna begint het zelfstandig werken.
 -->
 
 ---
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Iedereen: opdracht 3 op papier, dan opdracht 4 op de computer
-- Havo: opdracht 5a en 5b
-- Vwo: opdracht 6a en 6b
+- Iedereen: opdracht 3, dan 4 (computer)
+- Havo 5a en 5b, vwo 6a en 6b
+- Eerst twee minuten zonder hulp
+- Hulp: kaart, buur, docent. Klaar: opdracht 7
 
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:46). Alleen starten als controle 3 en 4 goed gingen; anders eerst "Voornaam van de leerlingen uit 4H die in Zeist wonen" klassikaal en korter werken.
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 3 en 4 goed gingen; ging dat niet goed, doe dan eerst "Voornaam van de leerlingen uit 4H die in Zeist wonen" klassikaal en werk korter.
+De instructie zeg ik hardop: wat (opdracht 3 en 4 voor iedereen, daarna havo 5a en 5b of vwo 6a en 6b), hoe (alleen; de eerste twee minuten zonder hulp), hoe lang (de timer, elf minuten), hulp (eerst de hulpkaart op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; wat niet af is, is huiswerk) en klaar (opdracht 7).
 Zeg: "Zet je computer nu aan en open vraag.py. Begin ondertussen met opdracht 3 op papier." Opstarten kost zo'n 3 minuten.
-Begroting: opdracht 3 vijf minuten (papier, computer start ondertussen), opdracht 4 vier minuten (invoeren en vergelijken), opdracht 5 of 6 twee minuten.
+Tijdsindeling: opdracht 3 vijf minuten (papier, computer start ondertussen), opdracht 4 vier minuten (invoeren en vergelijken), opdracht 5 of 6 twee minuten.
 Valt de computer uit: opdracht 4 doe ik klassikaal op het scherm, de leerlingen schrijven de uitvoer op.
-Ik loop eerst langs de leerlingen die bij controle 4 twijfelden. Wat niet af is: huiswerk.
+Ik loop eerst langs de leerlingen die bij controle 4 twijfelden. Wie onder de balk bleef, werkt eerst met mij aan opdracht 3a. Feedbackvraag onderweg: "Hoe controleer je dat je zoekopdracht klopt?" Wat niet af is, is huiswerk.
 -->
 
 ---
@@ -378,7 +385,7 @@ WHERE vak_id = 2 AND cijfer > 7;
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Plus: "Wat snap je nog niet helemaal?"
 Antwoorden: 1. SELECT kiest de kolommen, WHERE de rijen (doel 1). 2. SELECT voornaam FROM leerlingen WHERE klas = '4H'; (doel 2). 3. 2 rijen: cijfer_id 5 (9.0) en 16 (8.0) (doel 3). Wie 3 antwoordt, telt 7.0 mee: 7 is niet groter dan 7.
-Na de les sorteer ik de briefjes op vraag 2. Bij veel fouten begin ik C5.3 met één vertaalvraag samen.
+Na de les noteer ik per vraag het percentage goed. Is minder dan 80% goed bij vraag 2, dan laat ik aan het begin van C5.3 eerst één vertaalvraag samen oplossen, voordat ik de ophaalvraag stel.
 -->
 
 ---

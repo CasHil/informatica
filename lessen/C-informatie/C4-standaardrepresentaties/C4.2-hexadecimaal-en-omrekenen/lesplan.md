@@ -18,13 +18,13 @@ Aanname over de buren: ik neem aan dat C4.5 (Beeld: pixels en kleur) uitlegt hoe
 
 Aan het eind van deze les kan de leerling:
 
-1. een binair getal van acht bits omzetten naar hexadecimaal en andersom, door groepjes van vier bits apart om te zetten;
-2. een hexadecimaal getal van twee tekens omzetten naar decimaal en andersom, met 16 keer het linkse teken plus het rechtse teken (andersom met `//` en `%` door 16);
-3. een kleurcode `#RRGGBB` lezen als drie bytes en de waarde van elk deel (0 tot en met 255) noemen.
+1. een binair getal van acht bits **omzetten** naar hexadecimaal en andersom, door groepjes van vier bits apart om te zetten (toepassen). Je laat het zien door de groepjes van vier apart op te schrijven;
+2. een hexadecimaal getal van twee tekens **omzetten** naar decimaal en andersom, met 16 keer het linkse teken plus het rechtse teken (andersom met `//` en `%` door 16) (toepassen). Je laat het zien door de berekening op te schrijven;
+3. een kleurcode `#RRGGBB` **lezen** als drie bytes en de waarde van elk deel (0 tot en met 255) noemen (toepassen). Je laat het zien door voor een kleurcode de drie waarden op te schrijven.
 
 Waarom dit ertoe doet: wie in informatica naar geheugen, bestanden, adressen of kleuren kijkt, ziet hex en geen nullen en enen. Hex is geen ander getal maar een kortere schrijfwijze die je zonder rekenen in bits kunt terugzetten.
 
-De doelen komen op slide 7, na het ontdekken. Dat is een bewuste keuze: de leerlingen vinden zelf dat vier bits in één teken passen, daarna krijgt het een naam en zeg ik wat ze ermee gaan kunnen.
+De doelen komen op slide 7, na het ontdekken. Dat is een bewuste keuze: de leerlingen vinden zelf dat vier bits in één teken passen, daarna krijgt het een naam en zeg ik wat ze ermee gaan kunnen. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -41,6 +41,8 @@ De doelen komen op slide 7, na het ontdekken. Dat is een bewuste keuze: de leerl
 | 0:38 | Zelfstandig werken | 17 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:46 | Afsluiting | 18, 19 | Exit-ticket, vooruitblik | Vult briefje in |
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 10: 4 minuten, waarin de klas de drie vragen meezegt.
+
 De tijden tellen op tot 50 minuten: 3 + 9 + 1 + 4 + 6 + 6 + 4 + 5 + 8 + 4 = 50.
 
 Loopt de les uit: laat op slide 15 de voorbeelden weg (alleen #FF8000 typen), kort het zelfstandig werken in tot opdracht 3a en 3c en maak opdracht 4 huiswerk. Controle 5 en vraag 3 van het exit-ticket blijven staan, zodat doel 3 gecontroleerd blijft. Controle 4 en het exit-ticket sla ik nooit over.
@@ -54,6 +56,8 @@ Loopt de les uit: laat op slide 15 de voorbeelden weg (alleen #FF8000 typen), ko
 - Wie B (8) kiest, kijkt alleen naar de kaart van 8.
 - Wie D (16) kiest, haalt het aantal mogelijkheden door elkaar met het grootste getal.
 - Vervolgvraag, mondeling: "Hoeveel verschillende groepjes van vier bits bestaan er?" 16, want 2 ** 4 (D1.4). Dat getal heb ik zo nodig bij het ontdekken.
+- Tweede vraag, mondeling, uit D1.4: "Wat geven `200 // 16` en `200 % 16` in Python?" 12 en 8. Dat heb ik straks nodig bij slide 13. Wie het niet weet, hoort het antwoord van een buur en ik leg het op slide 13 nog eens uit.
+- Was bij vraag 2 van het exit-ticket van C4.1 minder dan 80% goed, dan zet ik vóór de ophaalvraag eerst één getal samen met de klas om naar binair.
 
 ## Uitleg in kleine stappen
 
@@ -66,6 +70,10 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 2 | 10 | Omzetten tussen bits en hex gaat per groepje van vier, los van de rest | Geen decimaal |
 | 3 | 12, 13 | Bij twee hextekens telt het linkse teken 16 keer; andersom met `//` en `%` door 16 | Geen drie of meer tekens (vwo, opdracht 6) |
 | 4 | 15 | Een kleurcode `#RRGGBB` is drie bytes, elk twee hextekens | Niet hoe kleuren mengen, niet wat een pixel is |
+
+**Verbinding:** op slide 6 zeg ik dat hex dezelfde waarde is als binair en decimaal (drie schrijfwijzen van één getal), en op slide 15 laat ik zien dat de 24 bits van slide 3 deze kleurcode zijn (van de opener naar de toepassing).
+
+**Demo's.** Op slide 5 zegt de klas eerst wat ze zouden doen. Ze letten op de lengte van het resultaat en of je het kunt terugzetten, en een leerling verklaart waarom vier bits. Op slide 12 en 13 voorspelt de klas eerst (groter of kleiner), letten ze op het zestien keer, en verklaart een leerling waarom het linkse teken zwaarder telt. Op slide 15 voorspelt de klas wat `#FFFFFF` is, letten ze op de drie waarden naast de kleur, en verklaart een leerling waarom een kleurcode altijd zes tekens lang is.
 
 Bewust niet in deze les: rekenen in hex (optellen, vermenigvuldigen), octaal, en de kleine letters die Python gebruikt (`0xc8`): dat staat alleen in opdracht 5.
 
@@ -99,7 +107,7 @@ Vanaf klik 3 zegt de klas de drie vragen mee.
 | 3 | "Drie keer zestien is 48. Vijftien keer één is 15." |
 | 4 | "48 plus 15 is 63. Controle met bits: 3F is 0011 1111, dat is 32 + 16 + 8 + 4 + 2 + 1, ook 63." |
 
-**Slide 13, 2 minuten.** 200 omzetten naar hex. Dit zijn `//` en `%` uit D1.4: dezelfde twee tekens als bij minuten omzetten naar uren.
+**Slide 13, 2 minuten.** 200 omzetten naar hex. Dit zijn `//` en `%` uit D1.4: dezelfde twee tekens als bij minuten omzetten naar uren. Dit is geen programmeerles, maar de twee rekenregels behandel ik als code: ik loop ze één voor één na en zeg de waarden hardop. Haakt een leerling af, dan zet ik 200 om via bits (11001000, dus 1100 en 1000) en laat ik zien dat dat ook C8 geeft.
 
 | Klik | Wat ik zeg |
 | --- | --- |
@@ -110,7 +118,7 @@ Vanaf klik 3 zegt de klas de drie vragen mee.
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -136,24 +144,33 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 17, 8 minuten.** Alleen starten als moment 4 en 5 goed gingen. Anders eerst 2b en 2c klassikaal en iedereen doet alleen opdracht 3a en 3c.
+**Slide 17, 8 minuten.** Begin pas als moment 4 en 5 goed gingen. Gingen ze niet goed, doe dan eerst 2b en 2c klassikaal en laat iedereen alleen opdracht 3a en 3c doen.
 
-| Opdracht | Inhoud | Havo | Vwo |
-| --- | --- | --- | --- |
-| 3a | Bits naar hex (havo 3 nummers, 1,5 minuut) | in de les | overslaan als opdracht 2 goed ging |
-| 3b | Hex naar bits (havo 2 nummers, 1 minuut) | in de les | overslaan als opdracht 2 goed ging |
-| 3c | Hex naar decimaal (havo 2 nummers, 1,5 minuut) | in de les | in de les (1,5 minuut) |
-| 3d | Decimaal naar hex (havo 2 nummers, 1,5 minuut) | in de les | alle vier (2 minuten) |
-| 4 | Kleurcodes lezen: a (2 minuten), c (1 minuut), b en d (1 minuut) | 4a in de les, de rest huiswerk | 4a en 4c in de les, b en d huiswerk |
-| 6 | Drie hextekens, waarom zestien (a en b: 3 minuten) | geen | in de les |
-| 5 | Python: `hex()` en `int(tekst, 16)`, vwo ook de functie `kleurcode` | huiswerk | huiswerk |
-| 7 | Hex in het wild | extra | extra |
+De instructie telt mee in de acht minuten en staat ook op de slide:
+
+- Wat: havo opdracht 3 en 4; vwo opdracht 3c, 3d, 4 en 6.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: acht minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 7, of opdracht 5 als de computer er al staat.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo |
+| --- | --- | --- | --- | --- |
+| 3a | vastzetting | Bits naar hex (havo 3 nummers, 1,5 minuut) | in de les | overslaan als opdracht 2 goed ging |
+| 3b | vastzetting | Hex naar bits (havo 2 nummers, 1 minuut) | in de les | overslaan als opdracht 2 goed ging |
+| 3c | vastzetting | Hex naar decimaal (havo 2 nummers, 1,5 minuut) | in de les | in de les (1,5 minuut) |
+| 3d | vastzetting | Decimaal naar hex (havo 2 nummers, 1,5 minuut) | in de les | alle vier (2 minuten) |
+| 4 | verdieping | Kleurcodes lezen: a (2 minuten), c (1 minuut), b en d (1 minuut); 4c is een synthese | 4a in de les, de rest huiswerk | 4a en 4c in de les, b en d huiswerk |
+| 6 | verdieping | Drie hextekens, waarom zestien (a en b: 3 minuten) | geen | in de les |
+| 5 | vastzetting | Python: `hex()` en `int(tekst, 16)`, vwo ook de functie `kleurcode` (5c is een synthese) | huiswerk | huiswerk |
+| 7 | verdieping | Hex in het wild | extra | extra |
 
 Haalbaarheid: havo doet 3a tot en met 3d met twee of drie nummers per onderdeel (ongeveer 5,5 minuten) en opdracht 4a (2 minuten); 4b, 4c en 4d zijn huiswerk. Vwo doet 3c en 3d (3,5 minuten), 4a en 4c (3 minuten) en 6a (1,5 minuut); 6b en 6c zijn huiswerk. Opdracht 5 vraagt een computer en is daarom voor beide routes huiswerk.
 
 Huiswerk: havo ongeveer 12 minuten (4b, 4c, 4d en opdracht 5a en 5b), vwo ongeveer 20 minuten (4b, 4d, 6b, 6c en opdracht 5, inclusief 5c).
 
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel zie: de tekens van een omgezet paar omdraaien, en bij hex naar bits de nullen vooraan weglaten.
+Wie bij moment 4 of 5 onder de balk bleef, werkt de eerste minuten met mij aan de makkelijkste opdracht (3a) en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 3 vraag ik "Hoe controleer je dat?" (terugrekenen), bij opdracht 4 en 6 "Wat is je volgende stap?". Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel zie: de tekens van een omgezet paar omdraaien, en bij hex naar bits de nullen vooraan weglaten.
 
 ## Afsluiting (exit-ticket)
 
@@ -164,7 +181,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel 
 3. Hoeveel rood zit er in #FF8000? (doel 3; antwoord: 255)
 4. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 2. Dat bepaalt de start van C4.3: bij veel foute antwoorden begin ik daar met één omzetting hex naar decimaal op het bord.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed (D4) … %, fout … %. Vraag 2: goed (47) … %, fout … %. Vraag 3: 255 … %, anders … %. Is minder dan 80% goed bij vraag 2, dan zet ik aan het begin van C4.3 eerst één hexgetal samen met de klas om naar decimaal, voordat ik de ophaalvraag stel.
 
 Slide 19 is de vooruitblik (1 minuut): tot nu toe zijn alle getallen gehele getallen vanaf 0. Hoe schrijf je met alleen nullen en enen een getal onder nul? Dat is de volgende les, C4.3.
 
@@ -177,21 +194,27 @@ Slide 19 is de vooruitblik (1 minuut): tot nu toe zijn alle getallen gehele geta
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een hexgetal is een ander soort getal | "Is 1F hetzelfde als 31?" | Het is dezelfde waarde, een andere schrijfwijze, net als 1101 en 13 |
-| De plek links telt tien keer | Antwoord A bij moment 3 (105) | Slide 12: zestien keer, want één plek heeft zestien mogelijkheden |
-| A is 1, B is 2 | Antwoord A bij moment 1 | Slide 8, klik 2: A is 10, want de cijfers 0 tot en met 9 zijn op |
-| Een teken is dezelfde 4 bits, de volgorde doet er niet toe | Antwoord B bij moment 2 | Elk teken heeft zijn eigen plek, links blijft links |
-| Hex is korter omdat het kleiner is | Zegt "het getal wordt kleiner" | Het getal blijft gelijk, alleen de schrijfwijze is korter |
-| Bij 0F kun je de nul weglaten | Schrijft F voor 0F, of 1111 voor 00001111 | Een byte is altijd twee tekens, acht bits |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Hexadecimaal | hexadecimaal (kort: hex) | Een schrijfwijze met zestien tekens, waarbij één teken vier bits is | B3 voor 10110011 | Een andere waarde dan het binaire getal |
+| Teken | teken | Eén van de zestien tekens 0 tot en met 9 en A tot en met F | E (dat is 14) | E5 (twee tekens) |
+| Kleurcode | kleurcode | `#RRGGBB`: drie bytes, elk als twee hextekens | #3C7A00 | #3C7A0 (vijf tekens) |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een hexgetal is een ander soort getal | "Is 1F hetzelfde als 31?" | Op slide 6 zeggen: dezelfde waarde, een andere schrijfwijze | Het is dezelfde waarde, net als 1101 en 13 | Hypothese |
+| De plek links telt tien keer | Antwoord A bij moment 3 (105) | Op slide 12 eerst laten voorspellen en zeggen dat één plek zestien mogelijkheden heeft | Slide 12: zestien keer, want één plek heeft zestien mogelijkheden | Hypothese |
+| A is 1, B is 2 | Antwoord A bij moment 1 | Op slide 8 eerst de cijfers 0 tot en met 9 laten tellen, dan pas de letters | Slide 8, klik 2: A is 10, want de cijfers 0 tot en met 9 zijn op | Hypothese |
+| Een teken is dezelfde 4 bits, de volgorde doet er niet toe | Antwoord B bij moment 2 | Zeggen dat het eerste teken de eerste vier bits is | Elk teken heeft zijn eigen plek, links blijft links | Hypothese |
+| Hex is korter omdat het kleiner is | Zegt "het getal wordt kleiner" | Zeggen: de schrijfwijze is korter, het getal blijft gelijk | Het getal blijft gelijk, alleen de schrijfwijze is korter | Hypothese |
+| Bij 0F kun je de nul weglaten | Schrijft F voor 0F, of 1111 voor 00001111 | Zeggen: een byte is altijd twee tekens | Een byte is altijd twee tekens, acht bits | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- C4.2` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Computers met Python (bijvoorbeeld Thonny) voor opdracht 5, mag thuis.
-- Slide 15 is interactief (typ een code, of kies een voorbeeld) en hangt niet aan het kliknummer. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. Slide 5, 8, 10, 12 en 13 hangen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.
-- De kleuren in het vlak op slide 15 zijn de gegevens zelf (de kleur die de code aangeeft), geen versiering.
+- Computers met Python (bijvoorbeeld Thonny) voor opdracht 5, mag thuis. Doel: de omzettingen van doel 2 controleren.
+- Slide 15 is interactief (typ een code, of kies een voorbeeld; het dient doel 3) en hangt niet aan het kliknummer. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. Slide 5, 8, 10, 12 en 13 hangen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.
+- De kleuren in het vlak op slide 15 zijn de gegevens zelf (de kleur die de code aangeeft), geen versiering. Doel: de waarden van een kleurcode (doel 3) aan een kleur koppelen.
 - `hex()` en `int(tekst, 16)` werken in elke Python 3. Er staan geen foutmeldingen in deze les.

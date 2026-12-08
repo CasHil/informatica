@@ -15,6 +15,8 @@ Binnendringen zonder toestemming heet computervredebreuk en is strafbaar.
 
 Handtekening: ............................................  (ik heb de regels gelezen)
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: de kluis bouwen (M1)
 
 Schrijf een programma met een dictionary `gebruikers` (drie namen, elk met een pin van vier cijfers, als tekst) en een functie `inloggen(naam, pin)`.
@@ -25,9 +27,9 @@ Schrijf een programma met een dictionary `gebruikers` (drie namen, elk met een p
 - Een verkeerde pin geeft een melding.
 - Een onbekende naam geeft een melding.
 
-**b.** Schrijf de functie. Kijk pas in het voorbeeld als je vastzit.
+**b.** (schrijven) Schrijf de functie. Kijk pas in het voorbeeld als je vastzit.
 
-**c.** Schrijf drie tests met `assert` en laat ze slagen:
+**c.** (schrijven) Schrijf drie tests met `assert` en laat ze slagen:
 
 ```python
 assert inloggen("sam", "4821") == "Welkom sam"
@@ -52,7 +54,7 @@ Afgetekend door docent (M1): .........
 
 ## Opdracht 2: lees je code als een aanvaller
 
-Beantwoord de drie vragen voor je eigen kluis. Eén zin per vraag.
+Beantwoord de drie vragen voor je eigen kluis (uitleggen). Eén zin per vraag.
 
 1. Wat verraadt de melding aan iemand die niet is ingelogd?
 
@@ -81,11 +83,11 @@ def bestaat(naam):
 
 `str(getal).zfill(4)` vult links aan met nullen: 7 wordt `"0007"`.
 
-**a.** Voorspel wat `print(raad_pin("noor"))` laat zien. Draai het daarna.
+**a.** (traceren) Voorspel wat `print(raad_pin("noor"))` laat zien. Draai het daarna.
 
 Voorspelling: ........................  Uitvoer: ........................
 
-**b.** Voorspel en draai `bestaat` voor deze namen. Vul de tabel in.
+**b.** (traceren) Voorspel en draai `bestaat` voor deze namen. Vul de tabel in.
 
 ```python
 for naam in ["sam", "eva", "daan", "joep"]:
@@ -99,7 +101,7 @@ for naam in ["sam", "eva", "daan", "joep"]:
 | daan | | |
 | joep | | |
 
-**c.** Welke twee gaten heb je nu gemeten? Schrijf elk in één zin met je meting erbij.
+**c.** (uitleggen) Welke twee gaten heb je nu gemeten? Schrijf elk in één zin met je meting erbij.
 
 Gat 1: ............................................................
 
@@ -111,14 +113,14 @@ Afgetekend door docent (M2): .........
 
 Elke fix doe je in vier stappen: de eis, de code, de tests, opnieuw meten.
 
-**a. Gat 1: een gelijke melding.**
+**a. (schrijven) Gat 1: een gelijke melding.**
 
 1. Eis: een onbekende naam en een foute pin krijgen dezelfde melding: `"Naam of pin klopt niet"`.
 2. Verander de code.
 3. Draai de tests. Welke falen, en waarom? ........................................
 4. Pas de tests aan de nieuwe eis aan en draai opnieuw.
 
-**b. Gat 2: een teller.**
+**b. (schrijven) Gat 2: een teller.**
 
 1. Eis: na drie foute pogingen voor één naam geeft `inloggen` altijd `"Geblokkeerd"`, ook bij de goede pin.
 2. Bovenaan komt `pogingen = {}`. In `inloggen`: een naam die nog niet in `pogingen` staat, krijgt 0. Is de teller 3 of meer, dan `"Geblokkeerd"`. Bij een goede pin zet je de teller op 0. Bij een foute pin tel je er één bij. Dit doe je ook voor namen die niet bestaan.
@@ -133,7 +135,7 @@ assert inloggen("daan", "7305") == "Geblokkeerd"
 
 4. Draai alle tests. Ze moeten slagen. Zet de test met daan als laatste.
 
-**c. Hertest.** Draai de tests én de probes opnieuw. Wat zie je nu?
+**c. (traceren) Hertest.** Draai de tests én de probes opnieuw. Wat zie je nu?
 
 | | voor de fix | na de fix |
 | --- | --- | --- |
@@ -141,7 +143,7 @@ assert inloggen("daan", "7305") == "Geblokkeerd"
 | `bestaat("sam")` | | |
 | `bestaat("eva")` | | |
 
-**d.** Welk nadeel heeft blokkeren na drie pogingen? Welke eigenschap (vertrouwelijkheid, integriteit, beschikbaarheid) raakt dat? ............................................
+**d.** (uitleggen) Welk nadeel heeft blokkeren na drie pogingen? Welke eigenschap (vertrouwelijkheid, integriteit, beschikbaarheid) raakt dat? ............................................
 
 Afgetekend door docent (M3): .........
 
@@ -153,9 +155,9 @@ Een melding heeft drie delen:
 2. Wat een aanvaller daarmee kon.
 3. Wat ik deed, en het bewijs dat het dicht is (en het nadeel).
 
-**a.** Schrijf een melding over gat 2 (de pogingen). In de les.
+**a.** (uitleggen) Schrijf een melding over gat 2 (de pogingen). In de les.
 
-**b.** Schrijf een melding over gat 1 (de namen). Huiswerk.
+**b.** (uitleggen) Schrijf een melding over gat 1 (de namen). Huiswerk.
 
 Afgetekend door docent (M4): .........
 
@@ -163,7 +165,7 @@ Afgetekend door docent (M4): .........
 
 De pins staan leesbaar in je programma. Sla alleen een hash met zout op. Dit is de aanpak uit E2.3.
 
-**a.** Maak een versie met `registreren(naam, pin)`. Hij bewaart een zout (een willekeurig getal als tekst) en de hash van zout plus pin. `inloggen` vergelijkt de hash van wat iemand typt met de bewaarde hash. Begin zo:
+**a.** (schrijven) Maak een versie met `registreren(naam, pin)`. Hij bewaart een zout (een willekeurig getal als tekst) en de hash van zout plus pin. `inloggen` vergelijkt de hash van wat iemand typt met de bewaarde hash. Begin zo:
 
 ```python
 import hashlib
@@ -180,7 +182,7 @@ def maak_hash(pin, zout):
 
 Schrijf `registreren` en pas `inloggen` aan. Roep `registreren("sam", "4821")` en de andere twee aan. Je tests moeten blijven slagen.
 
-**b.** Meet hoe snel je tienduizend hashes maakt:
+**b.** (traceren) Meet hoe snel je tienduizend hashes maakt:
 
 ```python
 import time
@@ -193,11 +195,11 @@ print(time.perf_counter() - start)
 
 Uitvoer: ........ seconde.
 
-**c.** Er zijn maar tienduizend pins van vier cijfers. Wat zegt je meting over de veiligheid van een hash van een korte pin, als iemand de hash heeft? Wat is een betere maatregel dan alleen hashen?
+**c.** (uitleggen) Er zijn maar tienduizend pins van vier cijfers. Wat zegt je meting over de veiligheid van een hash van een korte pin, als iemand de hash heeft? Wat is een betere maatregel dan alleen hashen?
 
 ## Opdracht 7: is hij nu veilig? (huiswerk)
 
-Je kluis heeft een teller. Schrijf op, in vier of vijf zinnen:
+Je kluis heeft een teller. (uitleggen) Schrijf op, in vier of vijf zinnen:
 
 1. Twee risico's die nog over zijn (bijvoorbeeld: Sam wordt buitengesloten; of de blokkade gaat nooit meer weg).
 2. Welke eigenschap (vertrouwelijkheid, integriteit, beschikbaarheid) elk risico raakt.

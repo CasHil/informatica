@@ -4,13 +4,22 @@ Alle getallen zijn uitgevoerd met Python 3.13, met de modellen uit de antwoorden
 
 ## Slides: antwoorden op de wisbordvragen
 
-- Slide 2 (ophaalvraag): C (het controlefeit).
-- Slide 4: B (12, 13 en 15 jaar bij plaats 500, 1000 en 2000, groei 0,5, begin 20: een tot twee jaar per verdubbeling).
-- Slide 7 (controle 1): C (alleen de plaats veranderen).
-- Slide 10 (controle 2): A.
-- Slide 12 (controle 3): D.
-- Exit-ticket: zie lesplan.
+- Slide 2 (ophaalvraag): (R) C (het controlefeit).
+- Slide 4: (T2) B (12, 13 en 15 jaar bij plaats 500, 1000 en 2000, groei 0,5, begin 20: een tot twee jaar per verdubbeling).
+- Slide 7 (controle 1): (T1) C (alleen de plaats veranderen).
+- Slide 10 (controle 2): (T2) A.
+- Slide 12 (controle 3): (T1) D.
 - Voorbeeld op slide 8: model D, inleg 50, 100 en 150 geeft 23, 15 en 11 jaar tot een saldo van 3000 (begin 1000, rente 0,02).
+
+## Exit-ticket
+
+1. (T1) Wat is jouw vraag en wat verander je? Doel 1. Goed: een vraag met één getal om te meten en één veranderde instelling. Veelgemaakte fouten: een vage vraag ("Wat gebeurt er als ...?"), of twee instellingen die veranderen.
+2. (T2) Wat is je conclusie in drie delen? Doel 3. Goed: in dit model, met getallen, met voorwaarden. Veelgemaakte fouten: de voorwaarden ontbreken (niveau 2), of de conclusie gaat over de echte wereld (niveau 1).
+3. (R) Wanneer lever je in en wat gebeurt er dan? Geen leerdoel; dit is organisatie. Goed: de inleverdatum en een gesprek van ongeveer vijf minuten.
+
+## RTTI van het werkblad
+
+Het werkblad heeft stappen in plaats van opdrachtletters. Stap 1 (mijlpaal 2 laten aftekenen): (T1). Stap 2 (vraag en proefplan): (T2), een nieuwe vraag bij het eigen model. Stap 3 (proeven en tabel): (T2). Stap 4 (conclusie): (T2); de aanname bij vwo: (I). Stap 5 (verslag): (T2).
 
 ## Voorbeeldvragen per model, met antwoord
 

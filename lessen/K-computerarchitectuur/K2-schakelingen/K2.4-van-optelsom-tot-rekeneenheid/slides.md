@@ -31,6 +31,7 @@ Ophalen uit C4.3. Schrijf de letter op je wisbordje.
 VOORKENNIS (0:00 tot 0:03). Ophalen uit C4.3: negatieve getallen met twee-complement. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 0011 omdraaien geeft 1100, en 1 erbij geeft 1101. Wie A kiest, vergeet de 1 erbij. Wie C kiest, trekt 1 af in plaats van er 1 bij te tellen (1100 min 1 is 1011).
 Wie D kiest, schrijft alleen het getal 3. Minder dan 80% goed: -5 in acht bits op het bord, stap voor stap, voor ik verder ga.
+Tweede vraag mondeling, uit K1.1 (andere unit): "Wat geeft 1 AND 0, en wat geeft 1 OR 0?" (nul, één). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Ik heb dit straks nodig bij AND en OR op slide 13.
 -->
 
 ---
@@ -86,14 +87,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Vier bits optellen met vier optellers
-- Aftrekken met dezelfde schakeling
-- Zeggen wat de opdrachtcode en nul-vlag doen
+- Optellen: vier bits met vier optellers
+- Uitrekenen: aftrekken, B om en Oin 1
+- Bepalen: uitkomst en nul-vlag bij een code
 
 </Stagger>
 
 <!--
 DOELEN (0:10 tot 0:11). De doelen komen bewust na de ontdekking: je vond zelf dat één schakeling kan optellen en aftrekken.
+Per doel staan het werkwoord en het criterium op de slide: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: elke opdracht TEL, AFTREK, vergelijken en bijna elke sprong die je in E1.3 zag, komt uit zo'n rekeneenheid. Wie dit snapt, ziet dat een processor niets "weet", maar schakelt.
 -->
 
@@ -107,7 +109,7 @@ clicks: 4
 
 <!--
 UITLEG stap 1 (0:11 tot 0:14). Eén nieuw idee: de overdracht van elke kolom gaat naar de kolom links ernaast. Dat zijn vier volledige optellers uit K2.2 achter elkaar.
-Voor elke klik: de klas voorspelt de som en de overdracht van die kolom. Klik 1 (eerste kolom): 0 + 1 + 0 = 1, overdracht 0. Klik 2: 1 + 1 + 0 = 10. Klik 3: 1 + 1 + 1 = 11. Klik 4: 0 + 0 + 1 = 1.
+Voor elke klik: de klas voorspelt de som en de overdracht van die kolom. Zeg waarop de klas let: de overdracht die naar links loopt. Een leerling verklaart waarom kolom 3 een overdracht krijgt. Klik 1 (eerste kolom): 0 + 1 + 0 = 1, overdracht 0. Klik 2: 1 + 1 + 0 = 10. Klik 3: 1 + 1 + 1 = 11. Klik 4: 0 + 0 + 1 = 1.
 Uitkomst 1101 is 13 (6 + 7). Als de overdracht links uit 1 is, past de uitkomst niet in vier bits: overloop. Dat doen we in het werkblad.
 Laat zien: de eerste kolom heeft overdracht-in 0.
 -->
@@ -163,7 +165,7 @@ clicks: 5
 <Optelketen a="0110" b="0011" aftrekken />
 
 <!--
-VOORDOEN (0:18 tot 0:23). Eén klik per denkstap. De klas voorspelt vóór elke klik som en overdracht.
+VOORDOEN (0:18 tot 0:23). Eén klik per denkstap. De klas voorspelt vóór elke klik som en overdracht en let op de overdracht naar links; een leerling verklaart waarom de overdracht links van kolom 4 vervalt.
 Klik 0: "Ik wil 6 min 3. A is 0110, B is 0011."
 Klik 1: "Eerst B omdraaien: 1100. En de overdracht in de eerste kolom zet ik op 1. Dat is het 'er 1 bij tellen' van net."
 Klik 2: "Eerste kolom: 0 plus 0 plus 1 is 1. Som 1, geen overdracht."
@@ -204,7 +206,7 @@ clicks: 5
 
 <!--
 UITLEG stap 3 (0:24 tot 0:28). Eén nieuw idee: de rekeneenheid rekent alles tegelijk uit en de opdrachtcode kiest één uitkomst. De opdrachtcode zit in de opdracht die de processor ophaalde (E1.3: TEL en AFTREK).
-Klik 0: "A is 5, B is 3. Code 00 is TEL: 1000." Klik 1: "Code 01 is AFTREK: 0010." Klik 2: AND op elke plek apart: 0001. Klik 3: OR op elke plek: 0111. Alle vier rijen zijn steeds uitgerekend; de code kiest er één.
+Klik 0: "A is 5, B is 3. Code 00 is TEL: 1000." Klik 1: "Code 01 is AFTREK: 0010." Klik 2: AND op elke plek apart: 0001. Klik 3: OR op elke plek: 0111. Alle vier rijen zijn steeds uitgerekend; de code kiest er één. Voor elke klik voorspelt de klas welke uitkomst naar buiten gaat; een leerling verklaart waarom de code alleen kiest.
 Klik 4: "6 min 6 geeft 0000. De nul-vlag gaat aan: de uitkomst was nul." Een processor vergelijkt zo twee getallen: trek ze af en kijk of de nul-vlag aan staat. Link naar K3.3 (alleen vwo): daar springt de machine als A nul is; de nul-vlag is wat zo'n sprong mogelijk maakt. K3.1 en K3.2 gebruiken geen vlag. Klik 5: bij optellen is de uitkomst niet nul, dus de vlag gaat weer uit. AND en OR nemen elke plek apart (K1).
 Zeg erbij dat een echte processor meer bewerkingen heeft en meer vlaggen (bijvoorbeeld voor overloop of negatief).
 -->
@@ -249,14 +251,23 @@ Minder dan 80% goed: opdracht 1 nog een keer samen, en het zelfstandig werken in
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 1b, 2, 3 en 4
-- Vwo: opdracht 3, 5 en 6
-- Klaar? Opdracht 7
+- Havo: 1b, 2, 3 en 4
+- Vwo: 3, 5 en 6
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 7. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:46). Alleen starten als controle 5 goed ging.
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 5 goed ging.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is, is huiswerk) en klaar (opdracht 7).
+Wie bij controle 5 onder de balk zat, werkt eerst met mij aan opdracht 1b (havo) of 3a (vwo). Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
 Alles kan op papier. Wat niet af is, is huiswerk.
 -->
@@ -272,7 +283,7 @@ Alles kan op papier. Wat niet af is, is huiswerk.
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1) 1001 (6 + 3 = 9; doel 1). 2) B wordt 1100 en Oin wordt 1 (doel 2). 3) De opdrachtcode kiest welke van de uitkomsten naar buiten gaat; de nul-vlag is 1 als de uitkomst 0 is (doel 3).
-Ik sorteer de briefjes na de les op vraag 3. De nul-vlag komt alleen terug in K3.3 (vwo), bij de sprong die springt als A nul is.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 3, dan begin ik K3.1 met één keer slide 13 van deze les. De nul-vlag komt alleen terug in K3.3 (vwo), bij de sprong die springt als A nul is.
 -->
 
 ---

@@ -4,11 +4,11 @@ Alle SQL is uitgevoerd met SQLite 3.53.1 en `PRAGMA foreign_keys = ON` (zoals `b
 
 ## Opdracht 1 en 2
 
-**1a.** Bijna iedereen kiest B. Een goed antwoord noemt de eis uit de situatie ("B zegt wat het café nodig heeft") of de prijs ("B zegt wat het niet kan").
+**1a.** (T2) Bijna iedereen kiest B. Een goed antwoord noemt de eis uit de situatie ("B zegt wat het café nodig heeft") of de prijs ("B zegt wat het niet kan").
 
-**1b.** eis: "Het café legt ..."; voordeel: "Dat past ..."; prijs: "Het kost ..."; keuze: "Daarom ...". (In de lopende tekst van de slide staan ze in die volgorde.)
+**1b.** (T1) eis: "Het café legt ..."; voordeel: "Dat past ..."; prijs: "Het kost ..."; keuze: "Daarom ...". (In de lopende tekst van de slide staan ze in die volgorde.)
 
-**2.** Een goed antwoord, als voorbeeld (de leerling mag anders, zolang de vier delen er zijn):
+**2.** (T2) Een goed antwoord, als voorbeeld (de leerling mag anders, zolang de vier delen er zijn):
 
 - Eis: het café wil per reparatie de bezoeker en de vrijwilliger kunnen opzoeken en in één keer een document met alles erin tonen.
 - Voordeel: een document heeft alles bij elkaar, zonder `JOIN`.
@@ -18,6 +18,8 @@ Alle SQL is uitgevoerd met SQLite 3.53.1 en `PRAGMA foreign_keys = ON` (zoals `b
 Een antwoord zonder prijs of met een prijs die geen prijs is ("het is minder mooi") is niveau 1.
 
 ## De situaties
+
+Niveau van de onderdelen van het werkblad (RTTI): stap 2a (T2), 2b (T2), 2c (T2), stap 3 (T2), stap 4 (T2), stap 5a (T2), 5b (T1), stap 6 onderdeel 1 tot en met 4 (I). Stap 6 onderdeel 5 (terugblik) krijgt geen label.
 
 ### Situatie A Padelclub De Smash
 
@@ -480,6 +482,12 @@ Dezelfde afspraak als in het practicum van D1.22 tot en met D1.25: de keuze en d
 
 - **Signalen:** een database met veel meer tabellen of regels dan de les gaf (triggers, views, `ALTER TABLE`); een afweging die over alle paradigma's tegelijk een algemeen verhaal vertelt zonder de eigen situatie; een verantwoording zonder de foute rijen van stap 5.
 - **Het gesprek (3 minuten, steekproef van ongeveer een op de vier leerlingen en bij elke twijfel):** (1) "Laat de database één foute rij weigeren en zeg welke regel hem tegenhield." (2) "Wijs in je model de tussentabel aan en zeg waarom hij nodig is." (3) "Wat verandert in je afweging als je situatie groeit?" Op niveau als de leerling het in eigen woorden zegt en de uitvoer klopt.
+
+## Exit-ticket
+
+1. (T2) Doel 1. De tabel met twee verwijzingen, met als reden het veel-op-veel verband en de eigen gegevens (bijvoorbeeld `reserveringen` tussen `spelers` en `banen`, met een datum). Veelgemaakte fouten: een tabel met alleen eigen gegevens noemen, of de tabel met de meeste kolommen.
+2. (T2) Doel 2. Eén zin uit de eigen situatie, zoals "De club telt reserveringen per baan". Veelgemaakte fouten: een kenmerk van het paradigma ("tabellen zijn handig") en een keuze in plaats van een eis ("ik kies tabellen").
+3. Doel 3. Geen label: een onderdeel uit de beoordeling van het werkblad met één actie voor thuis. Veelgemaakte fout: "alles" of een onderdeel zonder actie.
 
 ## Wat ik na de les doe
 

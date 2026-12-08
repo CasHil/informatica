@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Alle berichten in dit werkblad zijn verzonnen. De adressen eindigen op example.nl en de namen bestaan niet. Je leert berichten herkennen en melden. Je schrijft nergens zelf een bericht dat iemand moet misleiden.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: zes berichten, echt of nep?
 
 Werk met je buurman of buurvrouw. Zet bij elk bericht **E** (echt) of **N** (nep). Schrijf bij elke N één woord: waarom?

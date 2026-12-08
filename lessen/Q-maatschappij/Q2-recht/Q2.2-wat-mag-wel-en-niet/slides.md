@@ -34,6 +34,7 @@ Uit Q2.1. Schrijf de letter op je wisbordje.
 VOORKENNIS (0:00 tot 0:03). Ophalen uit Q2.1: een licentie is toestemming met voorwaarden; ND is geen aanpassingen.
 Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: B. Wie A kiest, kijkt alleen naar BY. Wie C kiest, verwart ND met NC. Wie D: betalen is hier geen voorwaarde.
+Mondelinge ophaalvraag uit E2.1 (andere unit): "Noem één van de drie eigenschappen van informatie die een aanval kan raken." Goed: vertrouwelijkheid, integriteit of beschikbaarheid. Ik wacht minstens drie seconden, kies een leerling met een naamstokje en laat een tweede leerling het in eigen woorden herhalen. Wie het niet weet, hoort het antwoord; straks past "vertrouwelijkheid" bij Sam die chats leest.
 Verbinding, hardop: "In Q2.1 vroegen we steeds: wie gaf toestemming? Die vraag nemen we mee naar computers. Dan komen schade en betalen erbij."
 -->
 
@@ -60,6 +61,7 @@ clicks: 7
 
 <!--
 ONTDEKKEN (0:04 tot 0:12). Eén klik per versie (klik 1 tot en met 4). Na elke versie krijgt de klas 30 seconden om "ja" of "nee" op het blaadje te zetten, met een reden in drie woorden. Daarna met handen: ik tel op het bord.
+Waar let de klas op: of Sam binnendringt en of er schade is. Een leerling verklaart aan het eind wat Sam in versie 3 fout deed, ook al bedoelde hij het goed.
 Let op: versie 1 en 3 verdelen de klas. Vraag bij versie 3: "Sam bedoelt het goed. Verandert dat iets?"
 Klik 5: binnengedrongen zonder toestemming, klik 6: schade, klik 7: het gevolg. Vergelijk met het blad: "Welke twee dingen veranderen er van versie tot versie?" Antwoord: toestemming (wel of niet binnengedrongen) en schade.
 Ik zeg nog niet de namen. Als een leerling het woord computervredebreuk kent (N1.1, L4.1), laat dat staan en bevestig het straks.
@@ -88,17 +90,18 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Zeggen wanneer iets computervredebreuk is
-- Uitleggen wanneer je moet betalen voor schade
-- Een gevonden gat op een goede manier melden
+- Bepalen: is het computervredebreuk, ja of nee?
+- Uitleggen: moet iemand schade betalen?
+- Kiezen: de goede stappen bij een gat
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). Bewust na de ontdekking.
-1) Bij een situatie zeggen of het computervredebreuk is, met de woorden toestemming en opzet.
-2) Met vier voorwaarden uitleggen of iemand schade moet vergoeden (aansprakelijkheid).
-3) Bij een gevonden gat de goede stappen kiezen om het te melden.
+1) Bepalen of het computervredebreuk is: je laat het zien door bij een situatie toestemming en opzet te beoordelen.
+2) Uitleggen of iemand schade moet vergoeden (aansprakelijkheid): je laat het zien door de vier vragen bij een situatie te beantwoorden.
+3) Bij een gevonden gat de goede stappen kiezen: je laat het zien door te zeggen wat je wel en niet doet.
+Dat zijn de criteria: ik kom er bij de controlemomenten en het exit-ticket op terug.
 Waarom: jullie bouwen en gebruiken systemen. Wie weet waar de grens ligt, maakt geen fout zonder het te willen, en weet wat te doen als er iets misgaat.
 -->
 
@@ -262,13 +265,21 @@ Zeg: "Wie kan nu zelf zeggen of iets strafbaar is, betalen, of allebei? Hand omh
 
 - Havo: opdracht 2 en 3
 - Vwo: opdracht 2, 4 en 5
-- Klaar? Opdracht 6
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 6. Ik kijk tijdens het rondlopen mee.
+
+</div>
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Alleen starten als bij CONTROLE 4 ongeveer 80% het goed deed.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 6 is huiswerk) en klaar (opdracht 6).
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Havo: opdracht 2 (zes situaties) in 6 minuten, opdracht 3 in 5 minuten. Vwo: opdracht 2 in 5 minuten, 4 in 3 minuten, 5 in 3 minuten. Opdracht 6 is huiswerk.
 Valt het tegen: alleen opdracht 2 doen.
 -->
@@ -284,7 +295,7 @@ Valt het tegen: alleen opdracht 2 doen.
 <!--
 EXIT-TICKET (0:45 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 1) Opzettelijk binnendringen zonder toestemming (doel 1). 2) Wat ging er mis, is het te verwijten, is er schade, komt de schade hierdoor (doel 2). 3) Niet verder kijken, niets kopiëren of veranderen, melden bij de organisatie, niet online zetten (doel 3).
-Ik sorteer de briefjes op vraag 2. Wie nog twijfelt, krijgt de vier vragen bij de terugkoppeling nog eens.
+Ik sorteer de briefjes op vraag 2 en noteer per antwoord het percentage. Wie nog twijfelt, krijgt de vier vragen bij de terugkoppeling nog eens.
 -->
 
 ---

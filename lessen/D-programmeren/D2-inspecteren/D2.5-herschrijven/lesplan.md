@@ -16,13 +16,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. van een verandering zeggen of het herschrijven is (de code verandert, het gedrag niet, de tests blijven gelijk en slagen) of een wens (het gedrag verandert, en een test verandert mee);
-2. een stuk code dat op meer plekken staat in één functie zetten, en die functie op elke plek aanroepen;
-3. herschrijven in kleine stappen: vóór de eerste stap het vangnet nakijken, na elke stap alle tests uitvoeren, en bij een test die faalt de laatste stap terugdraaien.
+1. van een verandering **onderscheiden** (analyseren) of het herschrijven is (de code verandert, het gedrag niet, de tests blijven gelijk en slagen) of een wens (het gedrag verandert, en een test verandert mee). Je laat het zien door bij een verandering te zeggen of er een test verandert, en waarom;
+2. een stuk code dat op meer plekken staat in één functie **zetten** (toepassen), en die functie op elke plek aanroepen. Je laat het zien door de functie te schrijven en de nieuwe regel op elke plek op te schrijven;
+3. in kleine stappen **herschrijven** (toepassen): vóór de eerste stap het vangnet nakijken, na elke stap alle tests uitvoeren, en bij een test die faalt de laatste stap terugdraaien. Je laat het zien door na elke stap alle tests uit te voeren en bij een rode test de laatste stap terug te draaien.
 
 Waarom dit ertoe doet: een programma dat werkt, wordt na elke wens een beetje rommeliger. Wat op drie plekken staat, vergeet je bij de volgende wens op één plek, en geen test merkt het. Wie eerst herschrijft, maakt de volgende wens klein: één regel in plaats van drie. Eindterm D2 vraagt dat je gegeven code kunt aanpassen na evaluatie; herschrijven is aanpassen waarbij de werking juist gelijk moet blijven, en de tests bewijzen dat.
 
-De doelen komen op slide 6, na de puzzel met de vier twaalven. Dat is een bewuste keuze: de leerlingen merken eerst zelf dat dubbele code een wens gevaarlijk maakt, daarna krijgt het herschrijven een naam.
+De doelen komen op slide 6, na de puzzel met de vier twaalven. Dat is een bewuste keuze: de leerlingen merken eerst zelf dat dubbele code een wens gevaarlijk maakt, daarna krijgt het herschrijven een naam. De slide toont per doel het werkwoord en het criterium.
 
 Wat al bekend is en wat nieuw is. In D1.20 hebben de leerlingen hun eigen code opgeknapt: namen, constanten, commentaar en volgorde, en na elke stap gekeken of de uitvoer gelijk bleef. Die vijf vragen herhaal ik niet; ze komen terug in opdracht 3. In D1.20 is het woord "refactoren" bewust niet gevallen en zijn functies niet gesplitst. Nieuw in deze les: het woord **herschrijven**; dubbele code naar één functie; de tests als bewijs in plaats van met het oog vergelijken; en wat je doet als een test faalt (terug, niet zoeken).
 
@@ -45,6 +45,8 @@ Vaste woorden in deze les: **herschrijven** (Engels: refactoren, noem ik één k
 | 0:36 | Zelfstandig werken | 14 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:45 | Afsluiting | 15, 16 | Exit-ticket, vooruitblik | Vult briefje in |
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 9: 7 minuten, waarin de klas bij klik 3, 4 en 5 antwoordt met "groen of rood?".
+
 Tijd: 3 + 7 + 1 + 3 + 2 + 7 + 2 + 3 + 2 + 6 + 9 + 5 = 50 minuten.
 
 Loopt de les uit: op slide 4 laat ik de poging van Daan (klik 3) weg en zeg ik in één zin dat de 12 op regel 32 iets anders betekent; die vraag komt terug in opdracht 3c. Scheelt dat te weinig, dan doe ik slide 11 in twee zinnen zonder klikken en kort ik het zelfstandig werken in tot 7 minuten: stap 6 tot en met 8 van opdracht 2 (`is_senior`) worden dan voor iedereen huiswerk, en vwo maakt ook 4a thuis. Controle 4 en het exit-ticket sla ik nooit over.
@@ -59,6 +61,7 @@ Loopt de les uit: op slide 4 laat ik de poging van Daan (klik 3) weg en zeg ik i
 - Wie D kiest (sneller), denkt aan de computer. Opknappen is voor de lezer.
 - Vervolgvraag, mondeling: "Hoe controleerde je dat in D1.20?" Met het oog: invoer 12, uitvoer 135.0. "En sinds D2.3?" Met asserts: de computer vergelijkt.
 - Brug: "Vorige les heb je het programma van Sam uitgebreid. Daan ook. Dit is zijn versie."
+- Tweede vraag, mondeling, uit D1.19 (een functie met `return` en een vergelijking), als traceervraag omdat dit een programmeerles is. Op het bord: `def is_groot(x):` met daaronder `return x > 10`. "Wat geeft `is_groot(12)`, en wat geeft `is_groot(10)`?" Goed: `True` en `False`. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Wie 12 of 10 zegt, ziet het `return` als de invoer; wie "niets" zegt, denkt dat een vergelijking alleen in een `if` iets doet. Dat heb ik straks nodig bij `is_kind`: dan loop ik de functie eerst met de klas na voordat ik slide 3 laat zien.
 
 Tijdens het schrijven kijk ik bij de leerlingen die op het exit-ticket van D2.4 bij vraag 2 "na regel 6" schreven.
 
@@ -82,10 +85,12 @@ Bewust niet in deze les:
 **Ontdekken (slide 3 tot en met 5, 7 minuten).**
 
 1. Slide 3: Daan heeft het programma van Sam uitgebreid met de wensen van vorige les. Het staat op het werkblad, 67 regels, en alle tests slagen. De nieuwe wens van het zwembad: kinderen tot 13 jaar betalen 4 euro. Eén minuut, alleen: zoek op het werkblad welke regels je verandert (Ontdekken a). Wisbordje: de regelnummers. Ik turf hoeveel regels iedereen noemt (twee, drie, vier) en zeg niet wat goed is.
-2. Slide 4, klik 1: Noor veranderde regel 5 en 35, en de test op regel 55 (die mag mee, want de wens verandert de eis, D2.4). Alle tests slagen. "Klaar?"
+2. Slide 4 is een demo: de klas voorspelt vóór elke klik of de tests groen blijven, en let op de regels die veranderen en op de bon. Klik 1: Noor veranderde regel 5 en 35, en de test op regel 55 (die mag mee, want de wens verandert de eis, D2.4). Alle tests slagen. "Klaar?"
 3. Klik 2: Ben van 12 komt zwemmen. Op de bon staat `Ben kind 4`, en eronder `Aantal kinderen: 0`. "Welke regel vergat Noor?" Regel 26, in `tk`. "Waarom zag geen test het?" De enige test van `tk` gebruikt de familie, en daar zit niemand van 12 in.
 4. Klik 3: Daan veranderde alle vier de twaalven. Weer alles groen. "Klopt het nu?" Een groep van 13 krijgt geen melding meer. De 12 op regel 32 gaat over groepen, niet over kinderen.
 5. Een leerling zegt in eigen woorden wat er misging, bij allebei. Daarna pas slide 5 met de zin "Wat op drie plekken staat, vergeet je op één plek".
+
+**Verbinding:** op slide 7 zet ik de wens uit D2.4 naast herschrijven (van de vorige les naar deze les), en zeg ik dat herschrijven het opknappen van D1.20 is, nu met de tests als bewijs in plaats van het oog.
 
 Ik zeg tot slide 5 niets over herschrijven. Vragen die helpen: "Hoe wist je dat regel 32 er niet bij hoort?", "Hoe had je geweten dat je regel 26 vergat?".
 
@@ -97,7 +102,7 @@ Ik zeg tot slide 5 niets over herschrijven. Vragen die helpen: "Hoe wist je dat 
 - Klik, rechts: "Vandaag doe ik iets anders. Ik verander de code, maar het programma doet precies hetzelfde. Dat heet herschrijven. In het Engels zeggen programmeurs refactoren. De tests verander ik niet. Ze moeten na elke stap allemaal slagen. Dat is mijn bewijs dat het gedrag hetzelfde is."
 - "In D1.20 heette dit opknappen, en je vergeleek de uitvoer met je oog. Nu doet de computer dat, met alle tests tegelijk."
 
-**Slide 9, 7 minuten (stap 2).** De vraag "is dit een kind?" staat drie keer in het programma. Ik zet hem in één functie. Elke klik is één stap, en na elke stap voer ik alle tests uit. Ik stel mezelf steeds dezelfde twee vragen:
+**Slide 9, 7 minuten (stap 2).** Ik loop de code regel voor regel na en zeg de waarden hardop, bijvoorbeeld `is_kind(11)` geeft `True` en `is_kind(12)` geeft `False`. Haakt een leerling af, dan ga ik terug naar de vorige stap en laat ik een leerling voorspellen wat de tests nu doen. De vraag "is dit een kind?" staat drie keer in het programma. Ik zet hem in één functie. Elke klik is één stap, en na elke stap voer ik alle tests uit. Ik stel mezelf steeds dezelfde twee vragen:
 
 1. "Wat is de kleinste stap die ik nu kan zetten?"
 2. "Zijn de tests nog groen?"
@@ -112,7 +117,7 @@ Ik zeg tot slide 5 niets over herschrijven. Vragen die helpen: "Hoe wist je dat 
 | 5 | "Stap 4: de bon. Alle tests. Groen. De vraag 'is dit een kind' staat nu op één plek." |
 | 6 | "En nu de wens van slide 3. Eén regel: 12 wordt 13. Dat is geen herschrijven meer: het gedrag verandert. Dus de tests over 12 veranderen mee, net als in D2.4. En de 12 op regel 32 heb ik niet aangeraakt." |
 
-Vóór klik 3, 4 en 5 zegt de klas: "Groen of rood?" Daarna klik ik. Na klik 6: "Vier stappen, en na elke stap alle tests. Dat voelt langzaam. Kijk straks wat er gebeurt als het misgaat." Dat laat ik na controle 2 zien, op slide 11.
+Vóór klik 3, 4 en 5 zegt de klas: "Groen of rood?" Daarna klik ik. De klas let op de lijst met tests en op welke regel in de code verandert; na klik 3 verklaart een leerling waarom de tests nog groen zijn. Na klik 6: "Vier stappen, en na elke stap alle tests. Dat voelt langzaam. Kijk straks wat er gebeurt als het misgaat." Dat laat ik na controle 2 zien, op slide 11.
 
 **Slide 11, 3 minuten (stap 3).**
 
@@ -127,7 +132,7 @@ Slotzin: "Kleine stappen zijn niet traag. Grote stappen zijn traag, want dan zoe
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten na de uitleg. Bij elk moment antwoordt iedereen tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. (Het turven op slide 3 is ook een wisbordronde, maar telt niet als controle: het komt vóór de uitleg.)
+Vier controlemomenten na de uitleg. Bij elk moment antwoordt iedereen tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Na elke vraag wacht ik minstens drie seconden, en bij een mondelinge vervolgvraag geef ik de beurt willekeurig met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort voordat het zelfstandig werken begint. (Het turven op slide 3 is ook een wisbordronde, maar telt niet als controle: het komt vóór de uitleg.)
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -159,15 +164,24 @@ Wat de foute antwoorden betekenen:
 
 **Slide 14, 9 minuten.** Alleen starten als moment 4 goed ging. Anders schrijf ik regel 7 en 37 samen met de klas op het bord, en daarna begint iedereen aan opdracht 2.
 
+De instructie telt mee in de negen minuten en staat ook op de slide:
+
+- Wat: opdracht 2; vwo daarna opdracht 4a.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond. Na elke stap voer je uit en vul je het logboek in.
+- Hoe lang: negen minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat huiswerk is, staat hieronder.
+- Klaar: opdracht 6.
+
 De computers staan sinds het begin van de les aan, met `zwembad2.py` open (zie Materiaal). Zonder computer kan opdracht 2 op papier: de leerling schrijft na elke stap de veranderde regel op en spoort één test.
 
-| Opdracht | Inhoud | Havo | Vwo |
-| --- | --- | --- | --- |
-| 2 | Op de computer: `is_kind` en `is_senior` invoeren, stap voor stap, met een logboek | in de les | in de les |
-| 3 | Namen en constanten (D1.20), en een getal met twee betekenissen | 3a tot en met 3c huiswerk, 3d en 3e extra | huiswerk |
-| 4 | Een dubbele aanroep naar `prijs_van(persoon)`, en: wanneer stop je met herschrijven? | extra | 4a in de les, 4b en 4c huiswerk |
-| 5 | De wens van slide 3 in de herschreven versie | huiswerk | huiswerk |
-| 6 | Je eigen practicumprogramma: één stuk dubbele code eruit | extra | extra |
+| Opdracht | Soort | Inhoud | Havo | Vwo |
+| --- | --- | --- | --- | --- |
+| 2 | vastzetting | Op de computer: `is_kind` en `is_senior` invoeren, stap voor stap, met een logboek | in de les | in de les |
+| 3 | verdieping | Namen en constanten (D1.20), en een getal met twee betekenissen | 3a tot en met 3c huiswerk, 3d en 3e extra | huiswerk |
+| 4 | verdieping | Een dubbele aanroep naar `prijs_van(persoon)`, en: wanneer stop je met herschrijven? | extra | 4a in de les, 4b en 4c huiswerk |
+| 5 | verdieping | De wens van slide 3 in de herschreven versie | huiswerk | huiswerk |
+| 6 | synthese | Je eigen practicumprogramma: één stuk dubbele code eruit | extra | extra |
 
 Wat de leerling in negen minuten doet.
 
@@ -176,7 +190,7 @@ Wat de leerling in negen minuten doet.
 
 Huiswerk: havo opdracht 3a tot en met 3c en opdracht 5, ongeveer 20 minuten met een computer. Vwo opdracht 3, opdracht 4b en 4c en opdracht 5, ongeveer 30 minuten. Wat van opdracht 2 niet af is, komt daar voor beide routes bij. Wie thuis geen Python heeft, doet opdracht 3 en 5 op papier en schrijft bij elke stap welke tests hij zou uitvoeren.
 
-Ik loop eerst langs de leerlingen die bij moment 4 `is_senior(persoon)` schreven. Mijn vaste vragen: "Was het groen voor je begon?", "Wat was je laatste stap?", "Welke test is rood, en wat deed je vlak daarvoor?", "Moest je een test veranderen? Dan was het geen herschrijven."
+Wie bij moment 4 onder de balk bleef, werkt de eerste minuten met mij aan opdracht 2, de makkelijkste, met alleen `is_kind`, en gaat daarna zelfstandig verder. Ik loop eerst langs de leerlingen die bij moment 4 `is_senior(persoon)` schreven. Mijn vaste vragen, op het niveau van de aanpak en zonder cijfer: "Was het groen voor je begon?", "Wat was je laatste stap?", "Welke test is rood, en wat deed je vlak daarvoor?", "Moest je een test veranderen? Dan was het geen herschrijven."
 
 ## Afsluiting (exit-ticket)
 
@@ -185,6 +199,8 @@ Ik loop eerst langs de leerlingen die bij moment 4 `is_senior(persoon)` schreven
 1. Welke verandering is herschrijven, en waarom? (a) De korting vanaf 7 dagen wordt 6 euro. (b) De regels die bijna dubbel zijn, gaan naar één functie `huur(dagen, dagprijs)`. (doel 1; antwoord: b, want het gedrag en de tests blijven gelijk; bij a verandert de uitkomst)
 2. Schrijf de functie `huur(dagen, dagprijs)` en de nieuwe regel in `huur_fiets`. (doel 2; antwoord in de antwoorden)
 3. Je hebt drie stappen: `huur` maken, `huur_fiets` laten aanroepen, `huur_step` laten aanroepen. Wanneer voer je de tests uit? (doel 3; antwoord: vóór de eerste stap en na elke stap)
+
+Na de les noteer ik per vraag het percentage: vraag 1 goed … %, fout … %; vraag 2 goed … %, fout … %; vraag 3 goed … %, fout … % (waarvan "aan het eind" … %). Heeft minder dan 80% vraag 3 goed, dan begin ik de volgende les met één wisbordvraag: "Wanneer voer je de tests uit als je iets verandert?"
 
 Na de les sorteer ik de briefjes op vraag 3. Wie alleen "aan het eind" schrijft, spreek ik aan het begin van D2.6 kort aan: het verwerken van feedback op je eigen programma gaat daar precies zo, in kleine stappen met de tests.
 
@@ -199,22 +215,28 @@ Na de les sorteer ik de briefjes op vraag 3. Wie alleen "aan het eind" schrijft,
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Herschrijven is elke verandering aan de code | Antwoord A of D bij moment 1 | Slide 7: "Verandert er een test?" Ja, dan is het een wens |
-| Als alle tests slagen, is het goed | Vindt de poging van Noor op slide 4 klaar | Slide 4, klik 2: de tests waren groen en de bon klopte niet. Een vangnet met gaten vangt niets: slide 9, klik 1 |
-| Hetzelfde getal is dezelfde constante | Vervangt ook de 12 op regel 32 | Slide 4, klik 3; opdracht 3c: zou de grote groep veranderen als de kindergrens verandert? |
-| Kleine stappen kosten te veel tijd | Doet alle drie de plekken tegelijk; antwoord A bij moment 2 | Slide 11: de fout zat in de ene stap, en die was in tien seconden terug |
-| Bij een rode test ga je zoeken | Antwoord A bij moment 3; zit lang te staren | Terugdraaien. Vóór de stap was het groen |
-| Een test die in de weg zit, pas je aan | Antwoord D bij moment 2, B bij moment 3 | Bij herschrijven heeft de test altijd gelijk. Alleen een wens verandert een test (D2.4) |
-| Meer functies is altijd beter | Maakt een functie voor elke regel | Opdracht 4c: een functie verdient zijn plek als hij dubbele code weghaalt of een naam geeft aan iets wat je niet direct ziet |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| De code veranderen zonder het gedrag te veranderen | herschrijven | De code verandert, het gedrag en de tests blijven gelijk | Drie keer `< 12` vervangen door `is_kind` | De kindergrens van 12 naar 13 |
+| Wat het programma erbij moet kunnen | wens | Het gedrag verandert, dus er verandert een test mee | Kinderen tot 13 jaar betalen 4 euro | Een functie `is_kind` maken |
+| Eén kleine verandering met daarna alle tests | stap | Eén verandering, daarna alle tests uitvoeren | Alleen `prijs` laten aanroepen: `is_kind` | Drie plekken tegelijk veranderen |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Herschrijven is elke verandering aan de code | Antwoord A of D bij moment 1 | Op slide 7 de wens en het herschrijven naast elkaar zetten | Slide 7: "Verandert er een test?" Ja, dan is het een wens | Hypothese |
+| Als alle tests slagen, is het goed | Vindt de poging van Noor op slide 4 klaar | Op slide 4 eerst laten voorspellen wat de tests doen | Slide 4, klik 2: de tests waren groen en de bon klopte niet. Een vangnet met gaten vangt niets: slide 9, klik 1 | Hypothese |
+| Hetzelfde getal is dezelfde constante | Vervangt ook de 12 op regel 32 | Bij Ontdekken vragen waarom regel 32 er niet bij hoort | Slide 4, klik 3; opdracht 3c: zou de grote groep veranderen als de kindergrens verandert? | Hypothese |
+| Kleine stappen kosten te veel tijd | Doet alle drie de plekken tegelijk; antwoord A bij moment 2 | Op slide 9 na elke stap "groen of rood?" vragen | Slide 11: de fout zat in de ene stap, en die was in tien seconden terug | Hypothese |
+| Bij een rode test ga je zoeken | Antwoord A bij moment 3; zit lang te staren | Op slide 11 zeggen dat het vóór de stap groen was | Terugdraaien. Vóór de stap was het groen | Hypothese |
+| Een test die in de weg zit, pas je aan | Antwoord D bij moment 2, B bij moment 3 | Op slide 7 zeggen dat de tests bij herschrijven niet veranderen | Bij herschrijven heeft de test altijd gelijk. Alleen een wens verandert een test (D2.4) | Hypothese |
+| Meer functies is altijd beter | Maakt een functie voor elke regel | Opdracht 4c vooraf noemen bij slide 9 | Opdracht 4c: een functie verdient zijn plek als hij dubbele code weghaalt of een naam geeft aan iets wat je niet direct ziet | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- D2.5` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Het programma [`zwembad2.py`](zwembad2.py) uit deze map: de versie van Sam met de wensen van D2.4, uitgebreid door Daan. Zet het vóór de les klaar op de plek waar de leerlingen bestanden ophalen. Het staat ook met regelnummers op het werkblad. In de antwoorden staat de herschreven versie; die geeft precies dezelfde uitvoer.
+- Het programma [`zwembad2.py`](zwembad2.py) uit deze map (dient doel 1 tot en met 3): de versie van Sam met de wensen van D2.4, uitgebreid door Daan. Zet het vóór de les klaar op de plek waar de leerlingen bestanden ophalen. Het staat ook met regelnummers op het werkblad. In de antwoorden staat de herschreven versie; die geeft precies dezelfde uitvoer.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Computers met Python 3. Welke editor maakt niet uit; Thonny is een voorbeeld. Bij binnenkomst starten de leerlingen de computer en openen ze `zwembad2.py`; daarna gaat het scherm omlaag tot het zelfstandig werken.
+- Computers met Python 3 (doel 2 en 3, opdracht 2). Welke editor maakt niet uit; Thonny is een voorbeeld. Bij binnenkomst starten de leerlingen de computer en openen ze `zwembad2.py`; daarna gaat het scherm omlaag tot het zelfstandig werken.
 - De enige foutmelding in deze les is de `TypeError` op slide 11 (`'<' not supported between instances of 'dict' and 'int'`). Op de slide staat alleen de naam. De laatste regel van de melding is in elke versie van Python 3 gelijk; Python 3.11 en nieuwer zet er dakjes (`^^^^`) onder het stuk van de regel waar het misging, Python 3.10 en ouder niet (nagelopen met Python 3.13 op 2026-12-06).
 - Slide 4, 9, 11 en 13 gebruiken het gedeelde onderdeel `Vangnet` (uit `addon/components/`, hetzelfde als in D2.4). Het beeld hangt alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.

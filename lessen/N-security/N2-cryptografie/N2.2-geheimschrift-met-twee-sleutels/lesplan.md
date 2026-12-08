@@ -22,13 +22,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. uitrekenen hoeveel gedeelde sleutels n mensen nodig hebben (n × (n − 1) : 2) en dat vergelijken met n sleutelparen;
-2. in eigen woorden uitleggen waarom een open slot openbaar kan zijn: de bewerking is heen makkelijk en terug heel moeilijk, behalve met het geheim (de valdeur), en dat uitleggen aan de hand van een lijst met namen en nummers;
-3. in een situatie kiezen tussen een gedeelde sleutel, een sleutelpaar of beide (hybride) en de keuze verantwoorden met het aantal mensen, het afspreken en de hoeveelheid gegevens, met de grens ervan.
+1. **uitrekenen** hoeveel gedeelde sleutels n mensen nodig hebben (n × (n − 1) : 2) en dat vergelijken met n sleutelparen (toepassen). Je laat het zien door beide aantallen op te schrijven voor 20 en voor 660 mensen;
+2. in eigen woorden **uitleggen** waarom een open slot openbaar kan zijn: de bewerking is heen makkelijk en terug heel moeilijk, behalve met het geheim (de valdeur), aan de hand van een lijst met namen en nummers (begrijpen). Je laat het zien door dat in twee zinnen op te schrijven;
+3. in een situatie een keuze tussen een gedeelde sleutel, een sleutelpaar of beide (hybride) **verantwoorden** (evalueren). Je laat het zien door bij een situatie de keuze, een reden met een getal of feit en de grens op te schrijven.
 
 Waarom dit ertoe doet: wie een systeem beveiligt, moet kiezen en die keuze kunnen verdedigen. Versleuteling is niet "aan of uit": een goed advies zegt welke sleutels bij welke situatie passen, en wat de keuze niet dekt. Dat is de eindterm van N2 en het advies in de eindopdracht (N2.5).
 
-De doelen komen op slide 6, na de ontdekking. Dat is bewust: de klas telt eerst zelf hoe snel het aantal sleutels groeit, daarna zeg ik wat ze ermee gaan kunnen.
+De doelen komen op slide 6, na de ontdekking. Dat is bewust: de klas telt eerst zelf hoe snel het aantal sleutels groeit, daarna zeg ik wat ze ermee gaan kunnen. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -45,7 +45,9 @@ De doelen komen op slide 6, na de ontdekking. Dat is bewust: de klas telt eerst 
 | 0:36 | Zelfstandig werken | 17 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:46 | Afsluiting | 18, 19 | Exit-ticket, vooruitblik | Vult briefje in |
 
-Tijdsom: 3 (voorkennis) + 7 (ontdekken) + 1 (doelen) + 4 (stap 1) + 8 (stap 2) + 5 (stap 3) + 3 (voordoen) + 5 (begeleid) + 10 (zelfstandig) + 4 (afsluiting, inclusief inleveren) = 50 minuten (de minuten staan in de sprekersnotities per slide).
+Totale tijd: 3 (voorkennis) + 7 (ontdekken) + 1 (doelen) + 4 (stap 1) + 8 (stap 2) + 5 (stap 3) + 3 (voordoen) + 5 (begeleid) + 10 (zelfstandig) + 4 (afsluiting, inclusief inleveren) = 50 minuten (de minuten staan in de sprekersnotities per slide).
+
+Het langste stuk uitleg achter elkaar is 3 minuten (slide 8, slide 10, slide 12 en het voordoen op slide 14), telkens gevolgd door een wisbordvraag of een opdracht.
 
 **Loopt de les uit:** eerst vervalt slide 15 (wij kiezen): ik doe de twee vriendinnen in één zin bij slide 14 en ga direct naar slide 16. Daarna kort ik de zoekwedstrijd (slide 9) in tot één ronde. Dan kort ik het zelfstandig werken in tot opdracht 2 en 4a. Het ontdekken, controle 3 en het exit-ticket gaan nooit weg.
 
@@ -56,6 +58,7 @@ Tijdsom: 3 (voorkennis) + 7 (ontdekken) + 1 (doelen) + 4 (stap 1) + 8 (stap 2) +
 - Goed antwoord: B (het open slot geeft hij aan iedereen, de sleutel houdt hij).
 - Wie A kiest, denkt dat het slot geheim moet blijven. Wie C kiest, zet slot en sleutel op één hoop. Wie D kiest, ziet niet dat Noor het slot moet kunnen gebruiken.
 - Bij minder dan 80% goed teken ik het hangslot (open slot naar Noor, kistje, sleutel bij Sam) in één minuut op het bord.
+- Ophaalvraag uit een eerdere unit, mondeling, uit B1.3: "Hoeveel vergelijkingen heeft binair zoeken hoogstens bij 1000 getallen?" Tien. Ik kies de leerling met een naamstokje en wacht minstens drie seconden. Dat heb ik straks nodig bij de valdeur. Weet de klas het niet, dan laat ik zien dat 1000 vijfhonderd, 250, 125 … tot 1 halveert.
 - Overgang: "Vorige les (N2.1) eindigde met de vraag: hoe krijgt de ander de sleutel? Het hangslot uit E2.2 was het antwoord. Een slot en een sleutel per persoon. Waarom is dat zo handig? Dat gaan we uitrekenen."
 
 ## Uitleg in kleine stappen
@@ -68,6 +71,10 @@ Elke stap brengt één nieuw idee. Tussen de stappen doet de leerling iets.
 | 1 | 7, 8 | Het aantal gedeelde sleutels is n × (n − 1) : 2 | De formule met letters en het kwadraat zijn voor vwo (opdracht 2d) |
 | 2 | 9, 10, 11 | Een open slot kan bestaan omdat de bewerking heen makkelijk en terug heel moeilijk is, behalve met het geheim (de valdeur) | De echte som, priemgetallen en RSA (N2.6) |
 | 3 | 12, 13 | Een sleutelpaar is traag, dus: eerst een sleutelpaar om een sleutel af te spreken, daarna een gedeelde sleutel (hybride) | Sleutellengtes, namen van algoritmen |
+
+**Verbinding:** op slide 10 koppel ik de lijst met namen aan het zoeken van B1.2 en B1.3 (halveren tegenover doorlopen), en op slide 12 klik 3 koppel ik hybride aan het kistje van HTTPS uit E2.2: dezelfde oplossing, nu met de reden.
+
+**Bij elke demo** (slide 4, 9, 10 en 12) voorspelt de klas eerst, zeg ik waarop ze let (het aantal lijnen tegenover het aantal mensen, wie het eerst klaar is, de stappen aan beide kanten, de drie totalen) en verklaart een leerling na afloop wat er gebeurde.
 
 **Ontdekken (slide 3 tot en met 5, 7 minuten).**
 
@@ -100,7 +107,7 @@ Vragen die helpen: "Wat gebeurt er met het aantal lijnen als er één persoon bi
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft.
+Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort; pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -125,18 +132,29 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 17, 10 minuten.** Alleen starten als controle 4 en 5 goed gingen. Anders eerst nog een scenario samen (bijvoorbeeld een klas van 30) en het zelfstandig werken inkorten tot opdracht 2 en 4a. Geen computer in de les.
+**Slide 17, 10 minuten.** Begin pas als controle 4 en 5 goed gingen. Gingen ze niet goed, doe dan eerst nog een scenario samen (bijvoorbeeld een klas van 30) en kort het zelfstandig werken in tot opdracht 2 en 4a. Geen computer in de les.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 2a tot en met 2c | Sleutels tellen met een tabel en de som | in de les | 2a en 2c in de les (2 minuten) | 3 |
-| 2d | Het kwadraat: 10 keer zoveel mensen, 100 keer zoveel sleutels | niet | in de les | 2 |
-| 3b en 3c | De zoekwedstrijd nabespreken: stappen tellen, invullen | in de les | in de les | 3 (vwo 2) |
-| 3d en 3e | Schatten: een miljoen namen; de woorden invullen | huiswerk | huiswerk | 2 |
-| 4a | Kiezen en verantwoorden: situatie i en iii (werkblad: i en iii) | in de les | in de les | 3 |
-| 4b | Situatie ii en iv | huiswerk | huiswerk | 3 |
-| 5 | Python: sleutels tellen met een functie | huiswerk | huiswerk | 15 |
-| 6 | Python: de valdeur met een dictionary (extra) | extra | extra | 10 |
+De instructie telt mee in de tien minuten en staat ook op de slide:
+
+- Wat: havo opdracht 2, 3b, 3c en 4a; vwo opdracht 2a, 2c, 2d, 3b, 3c en 4a. Vond je het lastig, begin dan met 2a.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: tien minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
+- Klaar: opdracht 6.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 2a tot en met 2c | vastzetting | Sleutels tellen met een tabel en de som | in de les | 2a en 2c in de les (2 minuten) | 3 |
+| 2d | verdieping | Het kwadraat: 10 keer zoveel mensen, 100 keer zoveel sleutels | niet | in de les | 2 |
+| 3b en 3c | vastzetting | De zoekwedstrijd nabespreken: stappen tellen, invullen | in de les | in de les | 3 (vwo 2) |
+| 3d en 3e | verdieping | Schatten: een miljoen namen; de woorden invullen | huiswerk | huiswerk | 2 |
+| 4a | verdieping | Kiezen en verantwoorden: situatie i en iii (werkblad: i en iii) | in de les | in de les | 3 |
+| 4b | verdieping | Situatie ii en iv | huiswerk | huiswerk | 3 |
+| 5 | synthese | Python: sleutels tellen met een functie | huiswerk | huiswerk | 15 |
+| 6 | synthese | Python: de valdeur met een dictionary (extra) | extra | extra | 10 |
+
+Wie bij controle 4 of 5 fout had, werkt de eerste minuten met mij aan opdracht 2a en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 en 3 vraag ik "Wat is je volgende stap?", bij 4 "Hoe controleer je dat?".
 
 De eerste minuut gaat op aan opstarten (werkblad pakken, rekenmachine erbij). Havo: 1 + 3 (opdracht 2a tot en met 2c) + 3 (3b en 3c) + 3 (4a) = 10. Vwo: 1 + 2 (2a en 2c) + 2 (2d) + 2 (3b en 3c, korter omdat de wedstrijd net is gedaan) + 3 (4a) = 10.
 
@@ -151,7 +169,7 @@ De eerste minuut gaat op aan opstarten (werkblad pakken, rekenmachine erbij). Ha
 3. Je stuurt een groot bestand naar een webwinkel die je niet kent. Welke keuze, en waarom? (doel 3; hybride)
 4. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 3. Bij veel fouten geef ik vóór N2.3 een extra minuut met de vier vragen (hoeveel mensen, kennen ze elkaar, hoeveel gegevens, wat is de grens); N2.3 gebruikt zijn eigen drie vragen.
+Na de les noteer ik per antwoord het percentage. Vraag 1: 190 en 20 goed … %, anders … %. Vraag 2: goed … %, fout … %. Vraag 3: hybride … %, alleen sleutelpaar … %, alleen gedeelde sleutel … %, anders … %. Heeft minder dan 80% vraag 3 goed, dan begin ik de volgende les met één minuut de vier vragen (hoeveel mensen, kennen ze elkaar, hoeveel gegevens, wat is de grens) op een nieuwe situatie. Is vraag 1 of 2 onder de 80%, dan vraag ik het aan het begin van de volgende les nog eens aan een willekeurige leerling.
 
 Slide 19 is de vooruitblik: een sleutelpaar lost het aantal sleutels op, maar Noor krijgt een open slot "van Sam". Hoe weet ze dat het echt van Sam is? Dat is de opening van N2.3, die ik zelf heb gebouwd; de vraag staat daar op slide 3.
 
@@ -160,26 +178,34 @@ Slide 19 is de vooruitblik: een sleutelpaar lost het aantal sleutels op, maar No
 - **Havo:** sleutels tellen met een tabel en de som met getallen (opdracht 2a tot en met 2c), de valdeur met twee cijfers (opdracht 3), en kiezen met de vier vragen (opdracht 4). Geen formule met letters.
 - **Vwo:** daarnaast het kwadraat: 10 keer zoveel mensen is 100 keer zoveel gedeelde sleutels (opdracht 2d), bij de keuzesituaties getallen noemen (4a en 4b), en Python voor het schalen (opdracht 5d). In N2.6 komt de volledige uitleg van RSA.
 - **Sneller klaar (beide):** opdracht 6, de valdeur in Python.
-- **Meer steun nodig:** opdracht 2a samen met mij met de tekening van zes punten; de hulpkaart met de vier vragen.
+- **Meer steun nodig:** opdracht 2a samen met mij met de tekening van zes punten; de vier vragen bij elke keuze.
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| Een sleutelpaar is twee gedeelde sleutels | Moment 2, antwoord B | Slide 4, klik 5: een paar hoort bij één persoon, het slot is openbaar |
-| Het open slot moet geheim blijven | Moment 1, antwoord A | Slide 10: de lijst op naam mag iedereen zien; terug zoeken blijft veel werk zonder de tweede lijst |
-| Ingewikkeld is veilig | Moment 3, antwoord B | Veilig is: het aantal stappen dat de aanvaller nodig heeft (slide 10, klik 3) |
-| Het sleutelpaar is altijd beter dan een gedeelde sleutel | "Dan gebruik je altijd twee sleutels" | Slide 12: een sleutelpaar is traag; bij twee mensen die elkaar kennen volstaat één sleutel (slide 15) |
-| Een sleutelpaar maakt alles veilig | "Dan is het klaar" | De grens in elke keuze: hoe weet je dat het slot van die persoon is? (N2.3) |
-| Het aantal gedeelde sleutels is n × n | Moment 2, antwoord D | Slide 7: niet met jezelf, en elk tweetal telt één keer |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Gedeelde sleutel | gedeelde sleutel | Eén sleutel die twee mensen allebei hebben | De sleutel van twee neven voor hun gedeelde bestand | Een open slot met een eigen sleutel |
+| Sleutelpaar | sleutelpaar | Een open slot en een eigen sleutel die bij één persoon horen | Sam met zijn slot in een openbaar boek | Twee gedeelde sleutels |
+| Valdeur | valdeur | Een bewerking die heen makkelijk is en terug heel moeilijk, behalve met het geheim | Naam naar nummer opzoeken, terug met de tweede lijst | Een bewerking die beide kanten even lastig is |
+| Hybride | hybride | Eerst een sleutelpaar om een sleutel af te spreken, daarna die gedeelde sleutel | Een groot bestand naar een server die je niet kent | Alles met alleen een sleutelpaar |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een sleutelpaar is twee gedeelde sleutels | Moment 2, antwoord B | Bij slide 4 klik 5 steeds zeggen: een paar hoort bij één persoon | Slide 4, klik 5: een paar hoort bij één persoon, het slot is openbaar | Hypothese |
+| Het open slot moet geheim blijven | Moment 1, antwoord A | De klas bij slide 2 laten zeggen wie het slot mag zien | Slide 10: de lijst op naam mag iedereen zien; terug zoeken blijft veel werk zonder de tweede lijst | Hypothese |
+| Ingewikkeld is veilig | Moment 3, antwoord B | Bij slide 10 het aantal stappen noemen, niet het woord ingewikkeld | Veilig is: het aantal stappen dat de aanvaller nodig heeft (slide 10, klik 3) | Hypothese |
+| Het sleutelpaar is altijd beter dan een gedeelde sleutel | "Dan gebruik je altijd twee sleutels" | Slide 12 voordat de keuzes komen: eerst de snelheid | Slide 12: een sleutelpaar is traag; bij twee mensen die elkaar kennen volstaat één sleutel (slide 15) | Hypothese |
+| Een sleutelpaar maakt alles veilig | "Dan is het klaar" | Bij elke keuze de grens hardop zeggen (slide 14) | De grens in elke keuze: hoe weet je dat het slot van die persoon is? (N2.3) | Hypothese |
+| Het aantal gedeelde sleutels is n × n | Moment 2, antwoord D | Slide 7: eerst zes mensen tellen | Slide 7: niet met jezelf, en elk tweetal telt één keer | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- N2.2` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachine.
+- Wisbordjes en stiften (controle van begrip bij alle doelen), briefjes voor het exit-ticket (controle van doel 1, 2 en 3), rekenmachine.
 - Opdracht 5 en 6 vragen een computer met Python (mag thuis); in de les is geen computer nodig. Thonny is een voorbeeld; elke Python-omgeving werkt.
-- Slide 4, 10 en 12 zijn kliksgestuurd (`SleutelNet`, `Valdeur`, `Hybride`) en dus terug te klikken; het beeld hangt alleen aan het kliknummer.
+- Slide 4, 10 en 12 zijn kliksgestuurd (`SleutelNet` voor doel 1, `Valdeur` voor doel 2, `Hybride` voor doel 3) en dus terug te klikken; het beeld hangt alleen aan het kliknummer.
+- De kluislijst van opdracht 3 (de lijst voor de zoekwedstrijd) dient doel 2.
 - Alle getallen zijn nagerekend met Python 3. Alle namen en berichten zijn verzonnen; er zijn geen echte gegevens gebruikt.
 - De snelheidsverhouding op slide 12 (een sleutelpaar rekent 100 keer zoveel per stukje als een gedeelde sleutel) is een rekenvoorbeeld voor de orde van grootte, geen meting. In de praktijk is versleutelen met een sleutelpaar duizenden keren trager dan met een gedeelde sleutel zoals AES; nakijken: een actuele meting, bijvoorbeeld het commando `openssl speed` op een eigen computer. Ook zijn er maximum aantallen bytes die één bewerking met een sleutelpaar aankan, en daarom gebruikt echte software hybride versleuteling.
 - Moderne TLS (TLS 1.3, RFC 8446, 2018) spreekt de sleutel af met een Diffie-Hellman-uitwisseling, niet met een kistje; dit deck blijft bij het beeld van E2.2 (nakijken: details in het deck zijn bewust vereenvoudigd).

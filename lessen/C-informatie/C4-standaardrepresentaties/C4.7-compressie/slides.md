@@ -31,6 +31,7 @@ Zwart-wit, één bit per pixel. Schrijf de letter op je wisbordje.
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit C4.1 en C4.5: een zwart-wit pixel is één bit, het plaatje is breedte maal hoogte pixels.
 Wie 36 kiest, telt 24 en 12 op. Wie 144 kiest, deelt door twee of rekent 12 maal 12. Wie 24 kiest, telt alleen één rij.
+Tweede vraag mondeling, uit B2.3: "Hoe heet een knoop van een boom zonder kinderen?" (een blad). Dat heb ik straks nodig bij de codeboom.
 Vervolgvraag mondeling: "Hoeveel bits als elke pixel 8 bits kreeg, zoals bij grijs?" 2304. Dat getal heb ik aan het eind van de les nodig.
 Zeg: dit getal, 288, onthoudt iedereen. Zo meteen proberen we eronder te komen.
 -->
@@ -63,6 +64,7 @@ clicks: 4
 ONTDEKKEN (0:06 tot 0:09). Eerst voorspellen: "Hoeveel getallen heeft de hele afbeelding nodig, denk je?" Laat ze een getal opschrijven.
 Klik 1: de eerste drie rijen. De witte en zwarte vakjes wisselen. "11, 2, 11": elke rij is een paar stukken.
 Klik 2: acht rijen. Klik 3: alle rijen. De onderste rij begint met zwart: dat is het getal 0 vooraan.
+Waarop de klas let: dat elke rij een paar stukken is. Na klik 4 verklaart een leerling waarom het aantal getallen kleiner is dan het aantal pixels.
 Klik 4: 39 getallen. Een getal tot en met 24 past in 5 bits (2 tot de macht 5 is 32, dat weten we uit C4.1). Dus 39 maal 5 is 195 bits tegen 288.
 Vraag: "Wie had minder dan 39 getallen gezegd?" Dat kan: rij 7 en 8 zijn gelijk, en ook rij 9, 10 en 11. Wie dat zei ("zelfde als de vorige"), gebruikte een ander trucje. Het idee van deze les is stukken tellen per rij.
 -->
@@ -90,15 +92,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Pixelrijen als stukken schrijven en lezen
-- Korte codes lezen met een boom
-- Uitleggen wanneer verlies mag
+- Omzetten: pixelrijen en stukken
+- Lezen: een bericht met de boom
+- Uitleggen: wanneer verlies mag
 
 </Stagger>
 
 <!--
 DOELEN (0:10 tot 0:11). Ze volgen bewust na het ontdekken.
 Waarom dit ertoe doet: elke foto, elk liedje en elke film die je verstuurt of streamt is gecomprimeerd. Wie weet hoe, snapt waarom een plaatje korrelig wordt en waarom een zip van een werkstuk nooit een letter mag verliezen.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Doel 1 controleren we met wisbordjes op slide 7, 8 en 9. Doel 2 op slide 13 en 14. Doel 3 op slide 17 en in het exit-ticket.
 -->
 
@@ -131,6 +134,7 @@ clicks: 1
 UITLEG stap 1 en CONTROLE 2 (0:13 tot 0:15). Doel 1, wanneer helpt het? Eerst voorspellen: iedereen schrijft A, B of C op het wisbordje en steekt tegelijk op.
 Klik 1: A (vlak) 140 bits, B (dambord) 1470 bits, C (huis) 195 bits. Het dambord heeft op elke pixel een nieuw stuk: 294 getallen van 5 bits, dat is meer dan 288.
 Wie A kiest, ziet dat het vlak weinig zwart heeft maar niet dat de stukken groot zijn. Wie C kiest, ziet de details van het huis.
+Waarop de klas let: hoe lang de stukken zijn. Een leerling verklaart waarom het dambord groter wordt.
 Zeg: run-length helpt bij lange stukken, het schaadt bij steeds wisselende pixels. Dit is geen foutje: er bestaat geen truc die alles kleiner maakt (vwo, opdracht 7).
 Minder dan 80% goed: schrijf één rij van het dambord als stukken op het bord (0 1 1 1 1 ...), dan zien ze dat elke pixel een stuk is.
 -->
@@ -213,6 +217,7 @@ Klik 1: "Een 1: rechts. Nog geen blad, ik ga door." Klik 2: "Een 0: links. Nu be
 Klik 3: "Een 0. Meteen een blad: zon." Klik 4: "1, rechts." Klik 5: "1, weer rechts." Klik 6: "0, links: regen." Klik 7, 8, 9: "1, 1, 1: storm." Klik 10: "0: zon."
 Dus 1001101110 is wolk, zon, regen, storm, zon. Tien bits voor vijf uren: voor deze vijf uren is dat net zoveel als de vaste code. De winst zit in een hele dag met veel zon.
 Benoem de keuze: zon is het vaakst en hangt het dichtst bij de wortel: 1 bit. Storm komt het minst voor: 3 bits.
+Waarop de klas let: wanneer ik bij een blad ben. Een leerling verklaart waarom ik daarna terug naar de wortel ga.
 Niet erbij: hoe je de boom zelf bouwt. Dat doet het vwo in opdracht 5 (Huffman).
 -->
 
@@ -263,6 +268,7 @@ Afronden en dan weggooien heet compressie met verlies.
 <!--
 UITLEG stap 3 (0:29 tot 0:32). Eén idee: je mag informatie weggooien die je nauwelijks mist. Dat heet compressie met verlies (lossy). Run-length en de codeboom waren compressie zonder verlies (lossless): je krijgt precies het origineel terug.
 Dit is een grijs plaatje van 24 bij 12 pixels, elke pixel 8 bits: 2304 bits. Na run-length is een stuk een waarde (8 bits) en een lengte (5 bits): 13 bits per stuk. Bedien deze slide in het venster dat de klas ziet.
+Waarop de klas let: het aantal stukken en het percentage. Een leerling verklaart waarom afronden het plaatje kleiner maakt.
 Eerst "niet": 288 stukken, 3744 bits: 163%. Run-length maakt het plaatje groter, want de pixels verschillen steeds een beetje (de korrel).
 Vraag voor ik klik: "Wat gebeurt er als ik alle waarden afrond op stappen van 32?" Laat ze voorspellen. Klik 32: 49 stukken, 637 bits, 28%. De lucht is een paar vlakken geworden.
 Vraag: "Zie je verschil?" Ja, het is bandvormig. Klik 64 (27%), 128 (10%): wanneer wordt het te veel? Zoek met de klas het punt waar het niet meer mooi is.
@@ -309,12 +315,21 @@ Minder dan 80% goed: nog drie voorbeelden: een zip met je programmeercode (zonde
 
 - Havo: opdracht 2a, 2b, 3 en 4a
 - Vwo: opdracht 3a, 3b en 5
-- Opdracht 1 lastig? Begin met 1d
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Opdracht 1 lastig? Begin met 1d. Klaar? Opdracht 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 3, 5 en 6 goed gingen.
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 3, 5 en 6 goed gingen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6, als de computer er staat).
+Wie bij controle 3, 5 of 6 fout had, werkt eerst met mij aan opdracht 1d. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
 Havo: opdracht 2a en 2b (3 min), 3 (4 min), 4a (3 min). Vwo: eerst één minuut aan het bord voor de vwo-leerlingen: de vier aantallen 5, 2, 1, 1 samenvoegen tot 2, 4, 9 en de codes aflezen (A 0, B 10, C 110, D 111). Daarna opdracht 3a en 3b (3 min) en 5a tot en met 5d (6 min). De rest is huiswerk (havo 2c en 4b, vwo 3c, 5e, 4a, 4b en 7), opdracht 6 (Python) is extra. De computer opstarten kost te veel van deze tien minuten.
 -->
@@ -333,7 +348,7 @@ EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1 (doel 1): 0 wit, 6 zwart, 12 wit, 6 zwart, dus ######............###### (6 + 12 + 6 is 24).
 2 (doel 2): 10 wolk, 111 storm, 0 zon, 0 zon: wolk, storm, zon, zon.
 3 (doel 3): bij foto, geluid en film, als je het verschil niet merkt; nooit bij tekst, programma's of getallen.
-Ik sorteer de briefjes na de les op vraag 2. Bij veel fouten geef ik de klas extra boomoefening mee als huiswerk.
+Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 2, dan geef ik extra boomoefening mee als huiswerk en lees ik aan het begin van de volgende les één bericht met de boom samen met de klas voor.
 -->
 
 ---

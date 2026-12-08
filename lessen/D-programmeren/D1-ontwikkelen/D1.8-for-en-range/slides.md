@@ -37,6 +37,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.7: de tellus met start, voorwaarde en
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is A. Wie B kiest, kijkt niet naar de start. Wie C kiest, leest < als "tot en met". Wie D kiest, ziet de stap op regel 4 niet.
 Vervolgvraag, mondeling: "Wijs aan: de start, de voorwaarde, de stap." Regel 1, 2 en 4. Die drie heb ik zo nodig.
+Ophaalvraag uit S.2, mondeling, beurt willekeurig: "In S.2 stond bij het vierkant herhaal 4 keer in plaats van een rij losse regels. Hoe vaak werd het blok uitgevoerd?" Vier keer. Dat is straks range(4).
 -->
 
 ---
@@ -66,7 +67,7 @@ for i in range(5):
 ONTDEKKEN (0:03 tot 0:05). Dit hebben ze nog nooit gezien. Dat is de bedoeling.
 "Je kent for niet en je kent range niet. Gok toch. Schrijf op je wisbordje wat er op het scherm komt." CONTROLE 1, zonder norm.
 Ik verwacht vooral "1 2 3 4 5", ook "5" en "0 1 2 3 4 5". Ik turf de antwoorden op het bord.
-Dan klikken. Drie verrassingen, laat de klas ze zelf noemen: het begint bij 0, de 5 komt er niet in voor, en toch zijn het 5 getallen.
+Dan klikken. De klas let op het eerste en het laatste getal. Drie verrassingen, laat de klas ze zelf noemen: het begint bij 0, de 5 komt er niet in voor, en toch zijn het 5 getallen.
 Ik leg nog niets uit. "Je kent een programma dat precies dit doet."
 -->
 
@@ -104,7 +105,7 @@ ONTDEKKEN (0:05 tot 0:08). Links de tellus van vorige les, rechts het nieuwe pro
 Tweetallen, één minuut: "Links staan vier regels, rechts twee. Welke regels van links hoef je rechts niet meer te typen? Waar zijn ze gebleven?"
 Laat een leerling aanwijzen: de start (i = 0), de voorwaarde (i < 5) en de stap (i = i + 1). Alleen print(i) is over.
 "Waar staat de 5 van links in het rechter programma?" Tussen de haakjes van range. "En de 0 en de + 1?" Die staan nergens: dat doet range uit zichzelf.
-Nu snappen ze ook waarom de 5 niet geprint wordt: links staat i < 5.
+Een leerling verklaart waarom de 5 niet geprint wordt: links staat i < 5.
 -->
 
 ---
@@ -128,9 +129,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Voorspellen welke getallen range oplevert
-- Kiezen tussen for en while
-- Een totaal opbouwen in een lus
+- Voorspellen: de getallen van een range
+- Kiezen: for of while, met de range
+- Uitvoeren: een totaal per ronde bijhouden
 
 </Stagger>
 
@@ -188,7 +189,7 @@ clicks: 6
 <!--
 UITLEG stap 2 (0:15 tot 0:18). Eén nieuw idee: range(start, stop). Hetzelfde plaatje, de dichte stip schuift op.
 Eerst voorspellen op het wisbordje: "Welke getallen levert range(2, 7)?" Dan klikken.
-Klik 1 tot en met 5: 2, 3, 4, 5, 6. Klik 6: 7 is de stop en doet niet mee.
+Klik 1 tot en met 5: 2, 3, 4, 5, 6. Klik 6: 7 is de stop en doet niet mee. De klas let op de dichte stip en het open rondje. Een leerling verklaart waarom 7 niet meedoet.
 "Hoe schrijf je 1 tot en met 10?" range(1, 11). De stop is altijd één verder dan het laatste getal dat je wilt.
 "Hoeveel getallen levert range(2, 7)?" 5: stop min start.
 -->
@@ -204,7 +205,7 @@ clicks: 4
 <!--
 UITLEG stap 3 (0:18 tot 0:21). Eén nieuw idee: range(start, stop, stap). De boogjes laten de stap zien.
 Eerst voorspellen op het wisbordje: "Welke getallen levert range(1, 10, 3)?" Dan klikken.
-Klik 1, 2, 3: 1, 4, 7. Klik 4: het volgende zou 10 zijn, en dat is de stop.
+Klik 1, 2, 3: 1, 4, 7. Klik 4: het volgende zou 10 zijn, en dat is de stop. De klas let op de boogjes. Een leerling verklaart waarom de 10 ontbreekt.
 Ik wijs terug naar vorige les: start, voorwaarde, stap. Het zijn dezelfde drie onderdelen, nu op één regel.
 Bewust nog niet: een negatieve stap (aftellen). Die staat in opdracht 6 voor vwo. Vraagt iemand ernaar, dan laat ik het op de slide na de volgende zien.
 -->
@@ -356,14 +357,17 @@ Minder dan 80% goed: 1c samen op het bord, daarna pas zelfstandig werken.
 
 # Nu jij: werk verder op het werkblad
 
-- Havo: opdracht 2, 3 en 4a
-- Vwo: opdracht 3, 4 en 6a
+- Havo 2, 3, 4a. Vwo 3, 4, 6a
+- Alleen; eerste twee minuten geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
 - Klaar? Opdracht 7 of 8
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Alleen starten als controle 4 en 6 goed gingen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7 of 8).
+Wie bij controle 4 of 6 fout had, werkt eerst met mij aan opdracht 3a. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Opdracht 2 en 4a zijn op papier. Opdracht 3 en 4b zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Veel gezien: range(1, 10) voor 1 tot en met 10, de dubbele punt vergeten, en totaal = 0 in het blok zetten.
 Huiswerk havo, ongeveer 15 minuten: 4b, 4c, 4d en 5. Huiswerk vwo, ongeveer 20 minuten: 5, 6b, 6c en 7.

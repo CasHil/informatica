@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Opdracht 1: ontdekken met vier kaarten
 
 Je hebt vier kaarten met 8, 4, 2 en 1 stippen. Elke kaart ligt open (o) of dicht (d). Je telt de stippen die je ziet.
@@ -61,21 +63,21 @@ Controleer elk antwoord door terug te lezen: tel de waarden van de enen op.
 
 Gebruik Python alleen om je antwoorden te controleren, nadat je zelf hebt gerekend.
 
-**a.** Controleer je antwoorden van opdracht 3 met `bin(...)` en `int("...", 2)`. Typ bijvoorbeeld:
+**a.** (schrijven) Controleer je antwoorden van opdracht 3 met `bin(...)` en `int("...", 2)`. Typ bijvoorbeeld:
 
 ```python
 print(bin(45))
 print(int("101101", 2))
 ```
 
-**b.** Voorspel wat dit programma straks op het scherm zet. Draai het daarna. Welk patroon zie je in de laatste bit?
+**b.** (traceren) Voorspel wat dit programma straks op het scherm zet. Draai het daarna. Welk patroon zie je in de laatste bit?
 
 ```python
 for n in range(8):
     print(n, bin(n))
 ```
 
-**c.** Waarom staat er bij `bin(5)` niet `0b00000101`? Hoeveel nullen zet Python voor een binair getal? Probeer het met een paar getallen.
+**c.** (uitleggen) Waarom staat er bij `bin(5)` niet `0b00000101`? Hoeveel nullen zet Python voor een binair getal? Probeer het met een paar getallen.
 
 ## Opdracht 6: de andere kant op, delen door 2 (vwo)
 
@@ -96,7 +98,7 @@ Er is een tweede manier om een getal om te zetten naar binair, zonder kaarten. J
 
 **c.** Wat vertelt `n % 2` over de allerlaatste bit van n? Leg uit waarom de rest-kolom de bits van rechts naar links geeft.
 
-**d.** (huiswerk) Schrijf een functie `naar_binair(getal)` die een tekst met nullen en enen teruggeeft, met een `while`-lus en de twee tekens uit de tabel. Test haar met `bin(...)`.
+**d.** (schrijven, huiswerk) Schrijf een functie `naar_binair(getal)` die een tekst met nullen en enen teruggeeft, met een `while`-lus en de twee tekens uit de tabel. Test haar met `bin(...)`.
 
 ## Opdracht 7: extra, tellen op je vingers
 

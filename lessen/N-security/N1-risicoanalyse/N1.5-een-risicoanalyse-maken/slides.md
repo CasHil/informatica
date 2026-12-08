@@ -31,6 +31,7 @@ Ongeveer. Schrijf de letter op je wisbordje.
 VOORKENNIS (0:00 tot 0:03). CONTROLE 1. Ophalen uit N1.4: 1 min 0,95 tot de macht 20 is 0,64.
 Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Wie A kiest, denkt dat de kans niet groeit met de groep. Wie B kiest, schat zonder te rekenen. Wie D kiest, telt 5% twintig keer op (100%): de kans groeit, maar je mag kansen niet zomaar optellen.
+Ophaalvraag uit E2.3, mondeling: "Noem een maatregel tegen het kwijtraken van gegevens." (een back-up). Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 Overgang: "Dat was de kans. Vandaag zetten we hem naast iets anders, en kiezen we wat we eerst aanpakken."
 -->
 
@@ -76,6 +77,8 @@ Klik 2: ook het gevolg. A staat rechtsboven, C linksboven, D en F onderaan. Vraa
 Klik 3: de vakjes krijgen een getal: kans maal gevolg. Donker is hoog (6 of meer), geel midden (3 of 4), licht laag (1 of 2). Vraag: "Wat doet het getal met rechtsboven?" Het wordt groot.
 Klik 4: de lijst op volgorde: A (9), B (6), E (6), C (3), F (3), D (2). Vraag: "Wie koos A en B? Wie koos D?" De stemmen op het bord van slide 3 tonen verschil; de matrix geeft een eerlijke reden.
 Dit zijn mijn cijfers. Jullie cijfers mogen anders zijn, als er een reden bij staat.
+De klas let op wat er met de volgorde van hun stemmen gebeurt. Na klik 4 verklaart een leerling waarom C lager staat dan A.
+Verbinding: de lijst van klik 4 en de stemmen van slide 3 zijn twee weergaven van dezelfde zes zorgen.
 -->
 
 ---
@@ -98,14 +101,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een risico scoren met kans maal gevolg
-- Risico's rangschikken en je scores verdedigen
-- Kiezen: verkleinen, vermijden, overdragen of accepteren
+- Scoren: kans, gevolg en risico uitrekenen
+- Rangschikken: zorgen op volgorde, met reden
+- Kiezen: een van vier, met een reden
 
 </Stagger>
 
 <!--
 DOELEN (0:14 tot 0:15). Bewust na de ontdekking: de klas heeft zelf gemerkt dat de volgorde van hun stemmen niet overal klopt.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, en ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: een club of bedrijf heeft nooit geld voor alles. Een risicoanalyse laat zien wat je eerst aanpakt, en waarom, zodat het geen gokken is. Dit is wat een adviseur doet voor een organisatie.
 Doel 1 controleer ik op slide 10, doel 2 op slide 12 en 15, doel 3 op slide 14 en in het exit-ticket.
 -->
@@ -150,6 +154,7 @@ UITLEG stap 1, de som (0:17 tot 0:19). Eerst voorspellen: "Wat komt er uit?" Dan
 Rij 1: 3 maal 3 is 9. Rij 2: 2 maal 3 is 6. Rij 3 en 4: allebei 3, maar het zijn verschillende risico's: een kleine kans met een groot gevolg (C, de back-up) en een grote kans met een klein gevolg (F, het wifi-wachtwoord). Hetzelfde getal, andere aanpak (zie slide 13).
 De klassen (laag, midden, hoog) zijn een afspraak: 1 en 2 laag, 3 en 4 midden, 6 en 9 hoog (5, 7 en 8 komen niet voor met 1, 2 en 3).
 Bewust niet: kans als percentage. Dat komt bij vwo (opdracht 5).
+De klas let op rij 3 en 4: hetzelfde getal. Een leerling verklaart waarom het toch verschillende risico's zijn.
 -->
 
 ---
@@ -259,15 +264,23 @@ Alleen verder als controle 5 goed ging.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 3, 4a (A tot en met C) en 4b
-- Vwo: opdracht 3a, 3b en 5
-- Vond je opdracht 3 lastig? Begin met 3a
+- Havo: 3, 4a (A tot en met C), 4b
+- Vwo: 3a, 3b, 5
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Lastig? Begin met 3a. Klaar? Opdracht 6.
+
+</div>
 
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:45). Alleen starten als controle 5 goed ging.
-Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
+ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 5 goed ging.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2b. Daarna loop ik rond en vraag ik "Hoe controleer je dat?".
 Opdracht 6 (Python) is huiswerk voor iedereen. Havo: 1 min opstarten, 5 min opdracht 3, 5 min opdracht 4a (zorg A tot en met C) en 4b. Vwo: 1 min opstarten, 4 min opdracht 3a en 3b, 6 min opdracht 5.
 -->
 

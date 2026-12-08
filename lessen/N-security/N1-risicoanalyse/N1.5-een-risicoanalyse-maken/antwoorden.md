@@ -4,7 +4,7 @@ De cijfers zijn een onderbouwde schatting, geen meting. Een leerling die een cij
 
 ## Opdracht 1
 
-**a.** Mijn scores:
+**a.** (T1) Mijn scores:
 
 | Zorg | Kans | Gevolg | Risico | Klasse | Reden |
 | --- | --- | --- | --- | --- | --- |
@@ -21,7 +21,7 @@ Veelgemaakte fouten:
 - Een leerling zet bij kans een reden voor het gevolg (en andersom). Wijs op de twee vragen: hoe vaak, en hoe erg.
 - Een leerling telt op in plaats van te vermenigvuldigen: A wordt 6 in plaats van 9.
 
-**b.** Het raster (rijen van boven naar beneden: gevolg 3, 2, 1; kolommen kans 1, 2, 3):
+**b.** (T1) Het raster (rijen van boven naar beneden: gevolg 3, 2, 1; kolommen kans 1, 2, 3):
 
 | | kans 1 | kans 2 | kans 3 |
 | --- | --- | --- | --- |
@@ -29,19 +29,19 @@ Veelgemaakte fouten:
 | **gevolg 2** | | | E |
 | **gevolg 1** | | D | F |
 
-**c.** De eerste twee zijn A (9) en één van B of E (beide 6). B of E: het risico is gelijk. Een goed antwoord zegt waarom hij er één kiest: bijvoorbeeld B, omdat de gegevens van kinderen dan echt weg zijn, en een maatregel (de schijf versleutelen) nauwelijks iets kost; of E, omdat trainers het meest te maken hebben met zulke berichten. Of de eerste keuze uit de les nu anders is, is persoonlijk: veel leerlingen kozen C of D; de matrix laat zien dat C (kleine kans, groot gevolg) maar midden is en D laag.
+**c.** (I) De eerste twee zijn A (9) en één van B of E (beide 6). B of E: het risico is gelijk. Een goed antwoord zegt waarom hij er één kiest: bijvoorbeeld B, omdat de gegevens van kinderen dan echt weg zijn, en een maatregel (de schijf versleutelen) nauwelijks iets kost; of E, omdat trainers het meest te maken hebben met zulke berichten. Of de eerste keuze uit de les nu anders is, is persoonlijk: veel leerlingen kozen C of D; de matrix laat zien dat C (kleine kans, groot gevolg) maar midden is en D laag.
 
 ## Opdracht 2
 
-**a.** Zorg F: kans 3 (iedereen kent het), gevolg 1 (wifi losstaand), risico 3, midden.
+**a.** (T1) Zorg F: kans 3 (iedereen kent het), gevolg 1 (wifi losstaand), risico 3, midden.
 
-**b.** Zorg D: kans 2, gevolg 1, risico 2, laag.
+**b.** (T1) Zorg D: kans 2, gevolg 1, risico 2, laag.
 
-**c.** Zorg G: kans 2 (het account blijft meestal ongebruikt, maar een vertrokken trainer of iemand die het kent kan het gebruiken), gevolg 3 (namen van kinderen), risico 6, hoog. Een leerling met kans 3 en reden ("al jaren aan") heeft ook gelijk: risico 9. Kans 1 zonder reden: vraag door.
+**c.** (T1) Zorg G: kans 2 (het account blijft meestal ongebruikt, maar een vertrokken trainer of iemand die het kent kan het gebruiken), gevolg 3 (namen van kinderen), risico 6, hoog. Een leerling met kans 3 en reden ("al jaren aan") heeft ook gelijk: risico 9. Kans 1 zonder reden: vraag door.
 
 ## Opdracht 3
 
-**a.** Mijn scores:
+**a.** (T2) Mijn scores:
 
 | Zorg | Kans | Gevolg | Risico | Klasse | Reden |
 | --- | --- | --- | --- | --- | --- |
@@ -49,13 +49,13 @@ Veelgemaakte fouten:
 | I | 2 | 1 | 2 | laag | Een kassa valt soms uit (kans 2); een middag handmatig noteren, schade klein (gevolg 1) |
 | J | 2 | 2 | 4 | midden | Overname van een account gebeurt soms (kans 2); een vreemde kan namens de club berichten plaatsen, vertrouwen raakt beschadigd (gevolg 2) |
 
-**b.** H (6) eerst. Goed antwoord: het hoogste risico, met een reden. Een leerling die J kiest omdat de club ervoor in het nieuws komt, noemt een reden voor een hoger gevolg: mag, als hij het gevolg dan ook 3 noemt.
+**b.** (T2) H (6) eerst. Goed antwoord: het hoogste risico, met een reden. Een leerling die J kiest omdat de club ervoor in het nieuws komt, noemt een reden voor een hoger gevolg: mag, als hij het gevolg dan ook 3 noemt.
 
-**c.** Mijn lijst van hoog naar laag: A (9); B, E, G en H (6); J (4); C en F (3); D en I (2). Bij gelijke risico's: een goede leerling kiest op basis van wat het goedkoopst is, wat het meeste mensen raakt of wat het sterkst afhangt van gedrag (E en H zijn mensen, F en G zijn instellingen). Er is geen vaste volgorde, zolang er een reden bij staat.
+**c.** (I) Mijn lijst van hoog naar laag: A (9); B, E, G en H (6); J (4); C en F (3); D en I (2). Bij gelijke risico's: een goede leerling kiest op basis van wat het goedkoopst is, wat het meeste mensen raakt of wat het sterkst afhangt van gedrag (E en H zijn mensen, F en G zijn instellingen). Er is geen vaste volgorde, zolang er een reden bij staat.
 
 ## Opdracht 4
 
-**a.** Voorbeeldantwoord:
+**a.** (T2) Voorbeeldantwoord:
 
 | Zorg | Keuze | Maatregel (bij verkleinen) | Reden |
 | --- | --- | --- | --- |
@@ -66,13 +66,13 @@ Veelgemaakte fouten:
 | E | verkleinen | stop, controleer, meld (F4.1) en een tweede stap bij het inloggen (E2.3) | Kans verkleinen, en het gevolg beperken als iemand toch klikt |
 | F | verkleinen (of accepteren) | het wachtwoord nu wijzigen en niet meer ophangen | Gratis en snel; of accepteren als je het toch laat staan, omdat het gevolg klein is |
 
-**b.** D (laag: 2) en eventueel F (midden: 3, gevolg 1). Reden: de schade is klein en een maatregel zou meer kosten dan hij oplevert. Belangrijk: accepteren is een keuze met een reden, die je opschrijft, en je kijkt later of de kans stijgt.
+**b.** (T2) D (laag: 2) en eventueel F (midden: 3, gevolg 1). Reden: de schade is klein en een maatregel zou meer kosten dan hij oplevert. Belangrijk: accepteren is een keuze met een reden, die je opschrijft, en je kijkt later of de kans stijgt.
 
-**c.** Overdragen (een verzekering) is slim als het gevolg groter is dan de club zelf kan dragen, en versleutelen alleen een deel van het risico dekt (de laptop is weg, de gegevens niet). Voor de ledenlijst is versleutelen beter en goedkoper; voor de laptop zelf (een materiële schade) is een verzekering een redelijke aanvulling. Beide kunnen samen.
+**c.** (I) Overdragen (een verzekering) is slim als het gevolg groter is dan de club zelf kan dragen, en versleutelen alleen een deel van het risico dekt (de laptop is weg, de gegevens niet). Voor de ledenlijst is versleutelen beter en goedkoper; voor de laptop zelf (een materiële schade) is een verzekering een redelijke aanvulling. Beide kunnen samen.
 
 ## Opdracht 5 (vwo)
 
-**a.**
+**a.** (T1)
 
 | Zorg | Kans per jaar | Schade (euro) | Verwachte schade per jaar |
 | --- | --- | --- | --- |
@@ -80,7 +80,7 @@ Veelgemaakte fouten:
 | C | 0,1 | 6000 | 600 |
 | D | 1 | 50 | 50 |
 
-**b.**
+**b.** (T2)
 
 | Zorg | Maatregel | Kosten per jaar | Verwachte schade met | Winst per jaar |
 | --- | --- | --- | --- | --- |
@@ -90,9 +90,9 @@ Veelgemaakte fouten:
 
 Dus A en C doe je, D niet: de maatregel kost meer dan de schade (accepteren). Dit sluit aan bij de matrix: D is laag.
 
-**c.** Ja, de club neemt hem toch. De verwachte schade is een gemiddelde over veel jaren: 2000 euro per jaar. Maar een brand komt eenmaal, en dan is de schade 200.000 euro: twintig keer het jaarbudget van 10.000 euro. Die kan de club niet betalen, dus de club bestaat dan niet meer. Een verzekerde premie van 2500 euro is te dragen. Overdragen is verstandig als het gevolg groter is dan wat je zelf kunt dragen, ook als de premie hoger is dan de verwachte schade. De som kans maal schade ziet dit verschil niet.
+**c.** (I) Ja, de club neemt hem toch. De verwachte schade is een gemiddelde over veel jaren: 2000 euro per jaar. Maar een brand komt eenmaal, en dan is de schade 200.000 euro: twintig keer het jaarbudget van 10.000 euro. Die kan de club niet betalen, dus de club bestaat dan niet meer. Een verzekerde premie van 2500 euro is te dragen. Overdragen is verstandig als het gevolg groter is dan wat je zelf kunt dragen, ook als de premie hoger is dan de verwachte schade. De som kans maal schade ziet dit verschil niet.
 
-**d.** Voorbeelden van goede antwoorden: of een risico te dragen is voor de organisatie (zoals bij c), de onzekerheid in je schatting van de kans, afhankelijkheden (twee risico's tegelijk, bijvoorbeeld brand en geen back-up), niet in geld uit te drukken schade zoals vertrouwen of de veiligheid van kinderen, en of een maatregel zelf een nieuwe zwakke plek maakt.
+**d.** (I) Voorbeelden van goede antwoorden: of een risico te dragen is voor de organisatie (zoals bij c), de onzekerheid in je schatting van de kans, afhankelijkheden (twee risico's tegelijk, bijvoorbeeld brand en geen back-up), niet in geld uit te drukken schade zoals vertrouwen of de veiligheid van kinderen, en of een maatregel zelf een nieuwe zwakke plek maakt.
 
 ## Opdracht 6
 
@@ -102,7 +102,7 @@ for zorg in zorgen:
     print(zorg["letter"], score, klasse(score))
 ```
 
-**a.** Uitvoer:
+**a.** (T1) Uitvoer:
 
 ```
 A 9 hoog
@@ -113,7 +113,7 @@ E 6 hoog
 F 3 midden
 ```
 
-**b.**
+**b.** (T2)
 
 ```python
 hoogste = zorgen[0]
@@ -125,7 +125,7 @@ print(hoogste["letter"])
 
 Uitvoer: `A`. Bij `>=` in plaats van `>` zou het laatste van gelijke waarden winnen; hier is A het enige met 9, dus het maakt niet uit.
 
-**c.**
+**c.** (T2)
 
 ```python
 hoog = []
@@ -137,11 +137,11 @@ print(hoog)
 
 Uitvoer: `['A', 'B', 'E']`.
 
-**d.** Eigen werk; de volgorde moet kloppen met de cijfers die de leerling opgaf.
+**d.** (T2) Eigen werk; de volgorde moet kloppen met de cijfers die de leerling opgaf.
 
 ## Exit-ticket
 
-1. 2 maal 3 is 6: hoog. (Doel 1)
-2. B (6) eerst, dan A (3), dan C (2). Reden: het hoogste risico het eerst. (Doel 2)
-3. Het risico is laag, of de maatregel kost meer dan de schade. Je kiest het bewust, met een reden, en schrijft het op. (Doel 3)
-4. Vraag: sorteer de briefjes op vraag 2 en 3.
+1. (T1) 2 maal 3 is 6: hoog. (Doel 1.) Veelgemaakte fouten: 5 (opgeteld), 8 (2 tot de macht 3) en 9 (het hoogste getal van de schaal in het kwadraat).
+2. (T2) B (6) eerst, dan A (3), dan C (2). Reden: het hoogste risico het eerst. (Doel 2.) Veelgemaakte fouten: A, B, C (alleen op gevolg gekeken) en B, C, A (alleen op kans gekeken).
+3. (I) Het risico is laag, of de maatregel kost meer dan de schade. Je kiest het bewust, met een reden, en schrijft het op. (Doel 3.) Veelgemaakte fouten: "omdat je geen zin hebt" of "omdat het nooit gebeurt" (geen reden, of een kans van nul), en "omdat het niet erg is" zonder naar de kans te kijken.
+4. Eigen antwoord, geen label. Gebruik de antwoorden bij het sorteren van de briefjes op vraag 2 en 3.

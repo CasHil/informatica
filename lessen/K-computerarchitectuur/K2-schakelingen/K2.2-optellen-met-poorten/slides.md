@@ -31,6 +31,7 @@ Rekenen zoals in C4.1. Schrijf de letter op je wisbordje.
 VOORKENNIS (0:00 tot 0:03). Ophalen uit C4.1: binair optellen met overdracht. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 3 + 1 = 4 = 100. Wie B kiest, gebruikt het cijfer 2: dat bestaat niet in binair.
 Wie C kiest, vergeet de overdracht. Vervolgvraag: "Wat doe je als je 1 + 1 opschrijft?" Je schrijft 0 en je onthoudt 1.
+Tweede vraag mondeling, uit K1.1 (andere unit): "Wat geeft A OR B als A = 1 en B = 1?" (één). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Ik heb dit straks nodig bij XOR.
 -->
 
 ---
@@ -99,14 +100,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een halve opteller laten rekenen
-- Uitleggen waarom er een derde ingang is
-- Een volledige opteller doorrekenen
+- Geven: som en overdracht van twee bits
+- Uitleggen: waarom er een derde ingang is
+- Doorrekenen: som en Ouit van drie bits
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). De doelen komen bewust na de ontdekking: ze vonden zelf dat optellen uit twee poorten bestaat.
+Per doel staan het werkwoord en het criterium op de slide: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: elke rekenopdracht van elke processor begint met deze poortjes. Wie ze snapt, ziet dat rekenen geen magie is.
 -->
 
@@ -150,7 +152,7 @@ clicks: 3
 
 <!--
 UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: som is XOR, overdracht is AND, samen heet het een halve opteller.
-Per klik: eerst voorspellen ("wat gaat som en wat gaat overdracht worden?"), dan klikken. Wijs bij elke klik de draad aan die aan gaat.
+Per klik: eerst voorspellen ("wat gaat som en wat gaat overdracht worden?"), dan klikken. Zeg waarop de klas let: de draad die aan gaat. Een leerling verklaart waarom de overdracht bij 1 + 1 aan gaat.
 Bij klik 3: "Dezelfde tabel als net, maar nu van staal en koper." Zeg dat "half" betekent: er is geen ingang voor een overdracht van rechts. Dat komt zo.
 -->
 
@@ -237,7 +239,7 @@ Klik 2: "Nu kan er op twee plekken een overdracht ontstaan: in de eerste of in d
 Klik 3: "Nu zet ik Oin op 1: 1 plus 1 plus 1 is 3, dus 11. Kijk: de eerste halve opteller geeft som 0, de tweede maakt er 1 van. Overdracht uit komt uit de eerste."
 Klik 4: "1 plus 0 plus 1: 10. Nu komt de overdracht uit de tweede halve opteller. Dat is waarom ik een OR nodig heb."
 Klik 5: "0 plus 0 plus 1 is 1. Nergens een overdracht."
-Voor elke klik: laat de klas voorspellen wat som en Ouit worden.
+Voor elke klik: laat de klas voorspellen wat som en Ouit worden. De klas let op welke halve opteller de overdracht maakt; een leerling verklaart waarom er een OR nodig is.
 -->
 
 ---
@@ -293,14 +295,23 @@ Minder dan 80% goed: opdracht 1 nog twee rijen samen doen en het zelfstandig wer
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 1, 2 en 3
-- Vwo: opdracht 1 (snel), 2b, 4 en 5
-- Klaar? Opdracht 6
+- Havo: 1, 2 en 3
+- Vwo: 1 (snel), 2b, 4 en 5
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 6. Ik kijk mee.
+
+</div>
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:46). Alleen starten als controle 4 goed ging.
+ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 4 goed ging.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Wie bij controle 4 onder de balk zat, werkt eerst met mij aan opdracht 1. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
 Opdracht 4b (Python) en 4c zijn huiswerk voor vwo; opdracht 6 is vrijwillig.
 -->
@@ -316,7 +327,7 @@ Opdracht 4b (Python) en 4c zijn huiswerk voor vwo; opdracht 6 is vrijwillig.
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1) XOR en AND. 2) Voor de overdracht van de kolom ernaast. 3) som 1, Ouit 1 (1 + 1 + 1 = 11).
-Vraag 1 hoort bij doel 1, vraag 2 bij doel 2, vraag 3 bij doel 3. Ik sorteer de briefjes na de les op vraag 3.
+Vraag 1 hoort bij doel 1, vraag 2 bij doel 2, vraag 3 bij doel 3. Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 3, dan begin ik K2.3 met één rij 1 + 1 + 1 op het bord.
 -->
 
 ---

@@ -18,13 +18,13 @@
 
 Aan het eind van deze les kan de leerling:
 
-1. een rekenopgave in machinetaal programmeren met eerst een geheugenplan (wat staat in welke cel) en dan de instructies, en het programma met een getal testen waarvan het antwoord bekend is;
-2. een tijdelijke cel gebruiken zodat een getal niet wordt overschreven voordat het is bewaard (twee cellen omwisselen);
-3. een fout in een programma vinden door uit te voeren wat er staat in plaats van wat je bedoelde (bijvoorbeeld een vergeten hekje).
+1. een rekenopgave in machinetaal **schrijven** met eerst een geheugenplan (wat staat in welke cel) en dan de instructies, en het programma met een getal testen waarvan het antwoord bekend is (toepassen). Je laat het zien door de instructies voor 3 × x + 5 te schrijven;
+2. een tijdelijke cel **gebruiken** zodat een getal niet wordt overschreven voordat het is bewaard (toepassen). Je laat het zien door twee cellen om te wisselen;
+3. een fout in een programma **opsporen** door uit te voeren wat er staat in plaats van wat je bedoelde, bijvoorbeeld een vergeten hekje (analyseren). Je laat het zien door te zeggen welke instructie het misgaat en waarom.
 
 Waarom dit ertoe doet: een programma in machinetaal heeft geen variabelen met namen en geen foutmelding die zegt waar het misging. Wie vooraf plant wat waar staat en een fout kan opsporen met de hand, programmeert ook in Python beter. Het is ook de ervaring achter een vraag die in K4.1 terugkomt: waarom wil een chip soms meer instructies hebben.
 
-De doelen komen op slide 6, na het wisselraadsel: de leerlingen hebben dan zelf gezien dat A maar één getal vasthoudt.
+De doelen komen op slide 6, na het wisselraadsel: de leerlingen hebben dan zelf gezien dat A maar één getal vasthoudt. De slide toont per doel het werkwoord en het criterium.
 
 ## Lesverloop in één oogopslag
 
@@ -40,6 +40,8 @@ De doelen komen op slide 6, na het wisselraadsel: de leerlingen hebben dan zelf 
 | 0:33 | Zelfstandig werken | 16 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:45 | Afsluiting | 17, 18 | Exit-ticket, vooruitblik | Vult briefje in |
 
+Het langste stuk uitleg achter elkaar is het voordoen op slide 9 en 10: 6 minuten, tot controle 2. De klas voorspelt en rekent daarbij mee.
+
 De tijden tellen op tot 50 minuten: 3 + 8 + 1 + 5 + 6 + 4 + 6 + 12 + 5 = 50.
 
 **Loopt de les uit:** schrap de test met x is 5 (slide 10) en laat de leerlingen het resultaat zelf uitrekenen; daarna sla ik slide 15 over (de speeltuin als controle) en kort het zelfstandig werken in tot opdracht 3 en 5a. De rest is huiswerk. Controle 1 tot en met 4 en het exit-ticket sla ik nooit over.
@@ -53,6 +55,7 @@ De tijden tellen op tot 50 minuten: 3 + 8 + 1 + 5 + 6 + 4 + 6 + 12 + 5 = 50.
 - Wie C kiest, voegt een hekje toe dat er niet staat. `BEWAAR` kent geen hekje: je bewaart altijd in een cel.
 - Wie D kiest, leest 4 als `TEL`.
 - Bij minder dan 80% goed: kaart erbij en twee omzettingen op het bord (303, 905).
+- Mondelinge ophaalvraag uit E1.3 (een eerdere unit): "De teller staat op 3 en de instructie in cel 3 is `TEL 10`. Waar staat de teller daarna?" Op 4: de teller loopt door naar de volgende cel. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Wie het niet weet, heeft het ophalen en uitvoeren nog niet gezien; ik zeg het antwoord kort en gebruik het bij slide 13, waar de teller langs het eind van het programma loopt.
 - Brugzin: "Vorige les las je instructies. Vandaag schrijf je er een programma mee. Eerst een raadsel."
 
 ## Uitleg in kleine stappen
@@ -64,13 +67,17 @@ De tijden tellen op tot 50 minuten: 3 + 8 + 1 + 5 + 6 + 4 + 6 + 12 + 5 = 50.
 | 2 | 9, 10 | Eerst een geheugenplan, dan de woorden, dan de instructies, en testen met een getal waarvan je het antwoord weet | Namen voor cellen, lussen |
 | 3 | 12, 13 | Een fout vind je door uit te voeren wat er staat, niet wat je bedoelde | Foutmeldingen van een echte assembleertaal |
 
+**Verbinding:** op slide 13 zeg ik dat het vergeten hekje dezelfde fout is als 206 en 706 in K3.1 (de vorige les): een celnummer of een getal. Op slide 9 gaat de opgave van formule via woorden naar instructies: drie weergaven van hetzelfde programma.
+
 **Ontdekken (slide 3 tot en met 5, 8 minuten).** Dit is de kern van de les.
 
 1. Slide 3 (4 minuten, werkblad opdracht 1). Cel 10 bevat 7 en cel 11 bevat 2. Opdracht: schrijf een programma (vanaf cel 0, eindigt met `STOP`) dat de getallen omwisselt. Tweetallen, kaart erbij, op papier. Ik zeg niets over een derde cel. Vraag aan wie klaar is: "Heb je het uitgevoerd, regel voor regel?"
-2. Slide 4 (4 minuten). Ik typ het programma van een tweetal in de speeltuin. Eerst voorspelt de klas wat er in cel 10 en 11 komt. Dan klik ik op Draai: 2 en 2. "Waar ging de 7 heen? Welke instructie maakte hem kwijt?" Een leerling zegt het in eigen woorden (`BEWAAR 10` zette de 2 over de 7 heen; de 7 stond nergens anders). Als een tweetal al een derde cel gebruikte, laat ik dat tweetal zeggen waarom.
+2. Slide 4 (4 minuten). Ik typ het programma van een tweetal in de speeltuin. Eerst voorspelt de klas wat er in cel 10 en 11 komt. De klas let op wat er na afloop in cel 10 en 11 staat en op welke instructie de 7 kwijtmaakt. Dan klik ik op Draai: 2 en 2. "Waar ging de 7 heen? Welke instructie maakte hem kwijt?" Een leerling zegt het in eigen woorden (`BEWAAR 10` zette de 2 over de 7 heen; de 7 stond nergens anders). Als een tweetal al een derde cel gebruikte, laat ik dat tweetal zeggen waarom.
 3. Slide 5: "A houdt maar één getal vast." Nu is het idee er.
 
 ## Voordoen (hardop denken)
+
+Ik loop elk programma regel voor regel na en noem de waarden van A en van de cellen hardop. Haakt een leerling af (de leerling weet niet meer waar de 7 staat), dan zet ik de cellen op het bord en doe ik de laatste instructie nog eens voor.
 
 **Slide 7, 5 minuten (stap 1).** Het goede wisselprogramma: `LAAD 10`, `BEWAAR 12`, `LAAD 11`, `BEWAAR 10`, `LAAD 12`, `BEWAAR 11`, `STOP`. Cel 12 is de tijdelijke cel.
 
@@ -96,11 +103,11 @@ Regel in één zin: "Voor ik een cel overschrijf, kijk ik of de oude inhoud nog 
 
 Controle 2 (slide 11): x is 6, wat komt er op het scherm? (20).
 
-**Slide 13, 2 minuten (stap 3).** Eerst controle 3 op slide 12 (de klas voorspelt), daarna de klikken. "LAAD 5: cel 5 is leeg, dat is 0. A is 0. TEL 3: cel 3 bevat 910, want daar staat `TOON 10`. A wordt 910. Bewaar, toon: 910." Zeg erbij: "Een getal dat er raar uitziet, is een aanwijzing: kijk of het een instructie is." Aanpak bij een fout: voer met de hand uit, schrijf per instructie A op, kijk waar A voor het eerst iets anders is dan je verwachtte.
+**Slide 13, 2 minuten (stap 3).** Eerst controle 3 op slide 12 (de klas voorspelt), daarna de klikken. De klas let op de waarde van A bij elke klik; een leerling verklaart waarom A na `TEL 3` 910 is. "LAAD 5: cel 5 is leeg, dat is 0. A is 0. TEL 3: cel 3 bevat 910, want daar staat `TOON 10`. A wordt 910. Bewaar, toon: 910." Zeg erbij: "Een getal dat er raar uitziet, is een aanwijzing: kijk of het een instructie is." Aanpak bij een fout: voer met de hand uit, schrijf per instructie A op, kijk waar A voor het eerst iets anders is dan je verwachtte.
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje (of schrijft en toont), en ik ga pas verder als ongeveer 80% het goed heeft.
+Vier controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje (of schrijft en toont), en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
@@ -127,15 +134,24 @@ Wat de foute antwoorden betekenen:
 
 **Slide 16, 12 minuten.** Alleen starten als controle 3 en 4 goed gingen. Anders eerst opdracht 2 klassikaal afmaken en de tijd inkorten. Alles op papier; er is geen computer nodig in de les.
 
-| Opdracht | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 3 | Drie cellen laten doorschuiven (a, b, c wordt b, c, a) met één tijdelijke cel | in de les | in de les | 5 havo, 3 vwo |
-| 4 | Een vuistregel voor temperatuur (F = 2 × C + 30) | in de les | huiswerk | 3 |
-| 5 | Drie programma's met een fout: de fout vinden en herstellen | 5a en 5b in de les | 5a tot en met 5c in de les | 4 (havo en vwo) |
-| 6 | De machine in Python: `machine.py` draaien en eigen programma's testen | huiswerk | huiswerk | 15 |
-| 7 | Twee cellen omwisselen zonder tijdelijke cel | extra | in de les | 5 |
+De instructie telt mee in de twaalf minuten en staat ook op de slide:
 
-Havo: opdracht 3 (5), 4 (3) en 5a en 5b (4). Vwo: opdracht 3 (3), 5 (4) en 7 (5). Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+- Wat: havo opdracht 3, 4, 5a en 5b; vwo opdracht 3, 5 en 7.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
+- Hoe lang: twaalf minuten, met de timer op de slide.
+- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
+- Het werk: ik kijk tijdens het rondlopen mee. Wat huiswerk is, doe je thuis.
+- Klaar: havo opdracht 7; vwo begint alvast aan opdracht 4.
+
+| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 3 | verdieping | Drie cellen laten doorschuiven (a, b, c wordt b, c, a) met één tijdelijke cel | in de les | in de les | 5 havo, 3 vwo |
+| 4 | vastzetting | Een vuistregel voor temperatuur (F = 2 × C + 30) | in de les | huiswerk | 3 |
+| 5 | verdieping | Drie programma's met een fout: de fout vinden en herstellen | 5a en 5b in de les | 5a tot en met 5c in de les | 4 (havo en vwo) |
+| 6 | verdieping | De machine in Python: `machine.py` draaien en eigen programma's testen | huiswerk | huiswerk | 15 |
+| 7 | synthese | Twee cellen omwisselen zonder tijdelijke cel | extra | in de les | 5 |
+
+Havo: opdracht 3 (5), 4 (3) en 5a en 5b (4). Vwo: opdracht 3 (3), 5 (4) en 7 (5). Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 3 of 4 onder de balk zat, werkt de eerste minuten met mij aan opdracht 3 met het geheugenplan al ingevuld (cel 13 is de tijdelijke cel) en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 3 en 4 vraag ik "Wat is je volgende stap?", bij 5 "Hoe controleer je dat?" (voer het uit met de hand en schrijf per instructie A op).
 
 **Huiswerk:** opdracht 6, ongeveer 15 minuten inclusief het opstarten van de computer en Thonny, voor beide routes. Havo: wat niet af is erbij (hoogstens 3 minuten). Vwo: opdracht 4 erbij (3 minuten). De code gebruikt alleen wat in D1 is behandeld (functies aanroepen, een tekst met drie aanhalingstekens, een woordenboek met `10: 7`, D1.16; het patroon staat in het werkblad); de leerlingen hoeven `machine.py` niet te lezen.
 
@@ -148,7 +164,7 @@ Havo: opdracht 3 (5), 4 (3) en 5a en 5b (4). Vwo: opdracht 3 (3), 5 (4) en 7 (5)
 3. `LAAD 5`, `TEL 4`, `BEWAAR 10`, `TOON 10`, `STOP`. Het moest 5 + 4 worden. Wat is er mis? (doel 3; de hekjes ontbreken: `LAAD #5` en `TEL #4`; nu toont het scherm 0, want cel 5 is leeg en cel 4 is `STOP`)
 4. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 1 en 3. Wie bij 1 geen derde cel gebruikt, krijgt het briefje terug met de vraag "waar staat je 7 na regel 2?" en voert het wisselprogramma opnieuw met de hand uit; K4.1 heeft dit niet nodig.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed (een tijdelijke cel) … %, geen derde cel … %, anders … %. Vraag 2: goed … %, fout … %. Vraag 3: hekjes genoemd … %, anders … %. Is minder dan 80% goed bij vraag 1, dan zet ik aan het begin van K4.1 het wisselprogramma op het bord, de klas zegt bij elke instructie waar de 7 staat, en daarna volgt de ophaalvraag van K4.1. Wie bij vraag 1 geen derde cel gebruikt, krijgt het briefje terug met de vraag "waar staat je 7 na regel 2?".
 
 Slide 18 is de vooruitblik op K4.1: voor 3 × x had je drie regels nodig. Een chipontwerper kan een instructie `MAAL` toevoegen. Wat kost dat?
 
@@ -161,20 +177,26 @@ Slide 18 is de vooruitblik op K4.1: voor 3 × x had je drie regels nodig. Een ch
 
 ## Misconcepties
 
-| Misconceptie | Hoe je hem herkent | Wat helpt |
-| --- | --- | --- |
-| `LAAD 11` en `BEWAAR 10` kopiëren, dus de oorspronkelijke cel blijft ook | Het eerste wisselprogramma: LAAD 11, BEWAAR 10, LAAD 10, BEWAAR 11 | Slide 4: Draai, kijk naar cel 10 en 11 |
-| A onthoudt de oude waarde nadat hij is overschreven | Leerling zegt "A had toch nog de 7" | Slide 7: A krijgt bij elke LAAD een nieuw getal |
-| Een programma schrijf je van boven naar beneden zonder plan | Leerling begint meteen met instructies | Slide 9: eerst het geheugenplan |
-| `LAAD 5` is het getal 5 | Antwoord A bij controle 3 | Slide 13: 910; het hekje maakt het verschil |
-| Een programma zonder STOP stopt vanzelf | Opdracht 5c: "dit werkt toch?" | Een lege cel is 0 en 0 is `STOP`; zet er een getal neer en het gaat mis |
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Tijdelijke cel | tijdelijke cel | Een extra cel waarin je een getal veiligzet voordat je een cel overschrijft | Cel 12 in het wisselprogramma | De cel met de uitkomst |
+| Geheugenplan | geheugenplan | Het overzicht van wat in welke cel staat, vóór je de instructies schrijft | Cel 10 is x, cel 11 is de prijs | De lijst van instructies |
+| Overschrijven | overschrijven | Een cel een nieuwe inhoud geven, waardoor de oude weg is | `BEWAAR 10` terwijl de 7 nergens anders staat | `LAAD 10`, dat cel 10 alleen leest |
+
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| `LAAD 11` en `BEWAAR 10` kopiëren, dus de oorspronkelijke cel blijft ook | Het eerste wisselprogramma: LAAD 11, BEWAAR 10, LAAD 10, BEWAAR 11 | De klas laat het eerste programma voorspellen vóór Draai (slide 4) | Slide 4: Draai, kijk naar cel 10 en 11 | Hypothese |
+| A onthoudt de oude waarde nadat hij is overschreven | Leerling zegt "A had toch nog de 7" | Bij slide 7 bij elke klik de waarde van A hardop zeggen | Slide 7: A krijgt bij elke LAAD een nieuw getal | Hypothese |
+| Een programma schrijf je van boven naar beneden zonder plan | Leerling begint meteen met instructies | Het voordoen begint met het geheugenplan (slide 9) | Slide 9: eerst het geheugenplan | Hypothese |
+| `LAAD 5` is het getal 5 | Antwoord A bij controle 3 | Bij slide 13 de klas eerst laten voorspellen | Slide 13: 910; het hekje maakt het verschil | Hypothese |
+| Een programma zonder STOP stopt vanzelf | Opdracht 5c: "dit werkt toch?" | Elk voorbeeld in de les eindigt met `STOP` | Een lege cel is 0 en 0 is `STOP`; zet er een getal neer en het gaat mis | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- K3.2` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, met de instructiekaart op de achterkant, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Componenten in `components/`: `Machine.vue` en `Kaart.vue` (kopieën van K3.1, zelfde regels; als een derde les ze nodig heeft, hoort `Machine.vue` in de gedeelde addon), `Speeltuin.vue` (typ een programma, geef beginwaarden, Stap of Draai; bedien je zelf in het venster dat de klas ziet, hij hangt niet aan het kliknummer) en `motor.ts`.
-- `machine.py` in deze map: dezelfde machine als gewone Python, voor opdracht 6 (huiswerk) en voor K4.2. `from machine import draai`; `draai(programma, {10: 7, 11: 2}, spoor=True)` toont een spoortabel. Zet het bestand op de plek waar leerlingen het kunnen ophalen. Python 3.11 of nieuwer (elke Python 3 werkt voor dit bestand). De foutmeldingen die `machine.py` geeft (bijvoorbeeld "cel 4 bevat 7: dat is geen instructie") zijn van het bestand zelf en hangen niet af van de Python-versie; de regel `machine.MachineFout: ...` onder een traceback is hetzelfde in alle versies, alleen de opmaak van de traceback verschilt per versie.
+- Componenten in `components/`: `Machine.vue` (dient doel 2 en 3) en `Kaart.vue` (beide kopieën van K3.1, zelfde regels; als een derde les ze nodig heeft, hoort `Machine.vue` in de gedeelde addon), `Speeltuin.vue` (dient doel 1 en 2: een eigen programma voorspellen en controleren; typ een programma, geef beginwaarden, Stap of Draai; bedien je zelf in het venster dat de klas ziet, hij hangt niet aan het kliknummer) en `motor.ts`.
+- `machine.py` in deze map: dezelfde machine als gewone Python, voor opdracht 6 (huiswerk, dient doel 1 en 3) en voor K4.2. `from machine import draai`; `draai(programma, {10: 7, 11: 2}, spoor=True)` toont een spoortabel. Zet het bestand op de plek waar leerlingen het kunnen ophalen. Python 3.11 of nieuwer (elke Python 3 werkt voor dit bestand). De foutmeldingen die `machine.py` geeft (bijvoorbeeld "cel 4 bevat 7: dat is geen instructie") zijn van het bestand zelf en hangen niet af van de Python-versie; de regel `machine.MachineFout: ...` onder een traceback is hetzelfde in alle versies, alleen de opmaak van de traceback verschilt per versie.
 - De Vue-motor (`motor.ts`) en `machine.py` volgen dezelfde regels; de uitkomsten van alle programma's in deze les zijn met `machine.py` nagerekend.
 - De machine is verzonnen, geen bestaande processor. Er is hier niets nakijken.

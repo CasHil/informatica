@@ -4,7 +4,7 @@ Het voorbeeld is verzonnen: Eva, Tim en Mo maakten een voorraadhulp voor Dewi, d
 
 ## Deel A: het ingevulde formulier (voorbeeld)
 
-| Opdracht | Gelukt? |
+(T2) | Opdracht | Gelukt? |
 | --- | --- |
 | Opdracht 1: drie pakken melk invoeren | met hulp (de maker zei één keer: kleine letters) |
 
@@ -21,7 +21,7 @@ Het voorbeeld is verzonnen: Eva, Tim en Mo maakten een voorraadhulp voor Dewi, d
 
 ## Deel B en C: het voorbeeld uit de les (slide 14)
 
-| Nr | Opmerking | Last | Werk | Vak | Besluit |
+(T1) | Nr | Opmerking | Last | Werk | Vak | Besluit |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Melk met hoofdletter is onbekend | 3 | klein | doen | nu |
 | 2 | 3 pakken laat het programma stoppen | 3 | klein | doen | nu |
@@ -47,9 +47,9 @@ De mijlpaal uit de tabel in P.1: demo gegeven en feedbacklijst (tops en tips) me
 
 ## Exit-ticket
 
-1. **De maker zwijgt, laat de gebruiker bedienen, noteert haakmomenten en helpt pas na een minuut.** Waarom: een demo waarin de maker bedient laat alleen zien dat het werkt voor iemand die de weg kent. Fout: "de maker legt het uit" (dat is juist wat niet moet) of "de maker vertelt wat het programma kan".
-2. **Een haakmoment in drie delen.** Voorbeeld: waar: bij het aantal. Wat ik merkte: Dewi typte 3 pakken en het programma stopte met een foutmelding. Voorstel: lees alleen het getal. Fout: "het programma is slecht" (oordeel), of alleen een voorstel.
-3. **De opmerking met veel last en weinig werk, of een die de hoofdtaak blokkeert.** Voorbeeld: "melk met hoofdletter: Dewi kon haar taak niet zonder hulp doen, en het is één regel". Fout: kiezen op wat de groep leuk vindt.
+1. (R) Doel 1. **De maker zwijgt, laat de gebruiker bedienen, noteert haakmomenten en helpt pas na een minuut.** Waarom: een demo waarin de maker bedient laat alleen zien dat het werkt voor iemand die de weg kent. Veelgemaakte fout: "de maker legt het uit" (dat is juist wat niet moet) of "de maker vertelt wat het programma kan".
+2. (T1) Doel 2. **Een haakmoment in drie delen.** Voorbeeld: waar: bij het aantal. Wat ik merkte: Dewi typte 3 pakken en het programma stopte met een foutmelding. Voorstel: lees alleen het getal. Veelgemaakte fouten: "het programma is slecht" (oordeel), of alleen een voorstel.
+3. (T2) Doel 3. **De opmerking met veel last en weinig werk, of een die de hoofdtaak blokkeert.** Voorbeeld: "melk met hoofdletter: Dewi kon haar taak niet zonder hulp doen, en het is één regel". Veelgemaakte fout: kiezen op wat de groep leuk vindt.
 4. Open vraag: tel hoeveel leerlingen "kiezen" noemen; bij veel is er in P.8 meer tijd nodig voor het plan.
 
 ## Veelgemaakte fouten
@@ -72,4 +72,4 @@ Het logboek (drie vragen) bewaart elke leerling zelf; ik kijk het in bij de rege
 
 ## Huiswerk, vwo
 
-Een goed antwoord noemt iets concreets wat de bediener zag (bijvoorbeeld: de gebruiker zocht een woord dat in het programma anders heet) en iets wat de makers niet zagen omdat ze de woorden kennen. Het verband met de keuze van testers: een klasgenoot kent het project, een echte gebruiker niet; voor wat de gebruiker nodig heeft, is de echte gebruiker de beste tester, voor fouten in het programma zelf is elke nieuwe bediener nuttig. Fout: "de echte gebruiker is altijd belangrijker" zonder reden.
+(I) Een goed antwoord noemt iets concreets wat de bediener zag (bijvoorbeeld: de gebruiker zocht een woord dat in het programma anders heet) en iets wat de makers niet zagen omdat ze de woorden kennen. Het verband met de keuze van testers: een klasgenoot kent het project, een echte gebruiker niet; voor wat de gebruiker nodig heeft, is de echte gebruiker de beste tester, voor fouten in het programma zelf is elke nieuwe bediener nuttig. Fout: "de echte gebruiker is altijd belangrijker" zonder reden.

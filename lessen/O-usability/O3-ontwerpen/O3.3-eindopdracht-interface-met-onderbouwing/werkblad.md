@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Je maakt vandaag de onderbouwing van het ontwerp uit O3.2. Het dossier van O3.2 ligt naast je. Het ontwerp en de test zijn van jullie tweetal; de onderbouwing, de terugblik en het logboek schrijf je alleen. De apps (Studieplek, Broodkar, Roosterbord, Fietsklik) zijn verzonnen.
 
+**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+
 ## Wat lever je in?
 
 - [ ] Het dossier uit O3.2: blad 1 tot en met 4 compleet, versie 2 getekend

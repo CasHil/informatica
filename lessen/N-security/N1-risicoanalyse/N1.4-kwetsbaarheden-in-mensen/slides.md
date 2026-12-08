@@ -32,6 +32,7 @@ VOORKENNIS (0:00 tot 0:03). CONTROLE 1. Ophalen uit F4.1: stop, controleer via e
 Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Wie A kiest, geeft toe aan de druk (precies wat het bericht wil). Wie C kiest, verspreidt het zonder te controleren. Wie D kiest, stopt wel, maar meldt niet: de volgende ontvanger krijgt hetzelfde bericht.
 Overgang: "Jullie weten hoe je dit herkent. Maar wat gebeurt er als een heel bedrijf dit bericht krijgt?" Aansluiting op N1.3: vorige les las een programma zijn invoer als opdracht. Een mens kan dat ook doen: een bericht dat zegt "doe dit nu". Heeft de klas bij N1.3 de vraag over injectie fout beantwoord, zeg dan nu in één zin: "injectie is gegevens die als opdracht worden gelezen".
+Ophaalvraag uit D1.4, mondeling, na de overgang: "Wat geeft 2 ** 3 in Python?" (acht). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Die ** komt terug op slide 8.
 -->
 
 ---
@@ -64,6 +65,7 @@ ONTDEKKEN (0:05 tot 0:09). Elke klik is één nieuw nepbericht, naar dezelfde tw
 Voor elke klik vraag ik: "Gaat het bericht deze keer mis, links? En rechts?" De klas steekt een duim omhoog of omlaag.
 Na klik 8 staat er links 3 van 8 en rechts 8 van 8. Vraag: "Wat is het verschil tussen links en rechts?" (aantal mensen). "Welke persoon is hier dom?" Niemand: iedereen klikt maar 1 op 20 keer.
 Ik gebruik het woord kans nog niet. Het gaat over wat ze zien: in het grote bedrijf lukt het elke keer.
+De klas let op het verschil tussen links en rechts. Na klik 8 verklaart een leerling waarom rechts elke keer misgaat.
 -->
 
 ---
@@ -86,14 +88,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- De kans op minstens één misser berekenen
-- Fouten indelen: misleiding, vergissing, omweg
-- Bij elke soort een passende maatregel kiezen
+- Berekenen: de kans voor 20 mensen
+- Indelen: soort en oorzaak per geval
+- Kiezen: welke maatregel past, welke niet
 
 </Stagger>
 
 <!--
 DOELEN (0:10 tot 0:11). Bewust na de ontdekking: de klas heeft het effect gezien voordat het een naam krijgt.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, en ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: een risicoanalyse (N1.5) begint bij de vraag hoe groot de kans is. Voor mensen is die kans nooit nul, en hoe groter de groep, hoe groter de kans. Wie dat snapt, bouwt systemen die een fout opvangen in plaats van er niet op te rekenen.
 Doel 1 controleer ik op slide 9, doel 2 op slide 12, doel 3 op slide 14 en 15.
 -->
@@ -112,6 +115,7 @@ Klik 0 (1 persoon): 5%. Klik 1 (2 mensen): 9,8% (bijna dubbel). Klik 2 (5): 22,6
 Ik zeg: "De donkere balk is de kans op geen enkele misser. Dat krimpt bij elke persoon erbij met 5%: 95% van 95% van 95% enzovoort. De gele balk is wat er overblijft."
 Vraag: "Waarom is de gele balk bij 2 mensen niet precies 10%?" (de kans dat beide klikken telt maar één keer; de som zou te veel zijn).
 Kans (hier: 1 op 20) is een getal tussen 0 en 1 of 0% en 100%.
+De klas let op hoe snel de gele balk groeit. Na klik 6 verklaart een leerling waarom de balk bij 2 mensen niet precies 10% is.
 -->
 
 ---
@@ -138,6 +142,7 @@ De kans dat niemand klikt: 0,95 keer zichzelf, zoveel keer als er mensen zijn (D
 Rij 1: 0.95 ** 10 = 0,5987. Rij 2: één min dat is 0,4013, dus 40,1%: dezelfde 40% als op de balk. Rij 3: 99,4%.
 Waarom "één min": minstens één klikt is het tegenovergestelde van niemand klikt.
 Bewust niet: waarom de kansen mogen worden vermenigvuldigd (onafhankelijk). Dat komt bij vwo (opdracht 4c).
+Verbinding: de balk van slide 7 en deze rijen zijn twee weergaven van dezelfde kans. Ik loop de code regel voor regel na en zeg de waarden hardop: "0.95 tot de macht 10 is 0,5987."
 -->
 
 ---
@@ -275,15 +280,23 @@ Alleen verder als controle 5 goed ging.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 1 en 2c tot en met 2e
-- Vwo: opdracht 1c, 3a, 3b, 4a en 4b
-- Vond je opdracht 2 lastig? Begin met 2a
+- Havo: 1, 2c, 2d, 2e
+- Vwo: 1c, 3a, 3b, 4a, 4b
+- Eerste twee minuten: geen hulp
+- Vast? Hulpkaart, dan buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Lastig? Begin met 2a. Klaar? Opdracht 3c.
+
+</div>
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:33 tot 0:45). Alleen starten als controle 5 goed ging.
-Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
+ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 5 goed ging.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 3c).
+Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2b. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Opdracht 5 (Python) is huiswerk voor iedereen. Havo: 1 min opstarten, 4 min opdracht 1a en 1b, 2 min opdracht 1c, 5 min opdracht 2c tot en met 2e. Vwo: 1 min opstarten, 2 min opdracht 1c, 5 min opdracht 3a en 3b, 4 min opdracht 4a en 4b.
 -->
 
