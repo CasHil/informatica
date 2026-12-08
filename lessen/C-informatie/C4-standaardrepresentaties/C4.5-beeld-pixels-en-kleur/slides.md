@@ -5,7 +5,7 @@ addons:
 title: "C4.5 Beeld: pixels en kleur"
 info: Informatica havo/vwo, domein C Informatie, subdomein C4 Standaardrepresentaties.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Een plaatje is een rij getallen

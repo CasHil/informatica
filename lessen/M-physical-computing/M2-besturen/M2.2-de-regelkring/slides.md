@@ -5,7 +5,7 @@ addons:
 title: "M2.2 Meten, beslissen, bijsturen: de regelkring"
 info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M2 Ontwikkeling.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Meten, beslissen, bijsturen

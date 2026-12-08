@@ -343,9 +343,11 @@ function domeinRij(d) {
 }
 
 function voorpagina() {
-  const kern = domeinen.filter((d) => d.groep === 'kern')
-  const g1 = domeinen.filter((d) => d.groep === 'keuze1')
-  const g2 = domeinen.filter((d) => d.groep === 'keuze2')
+  // Casper wants the domains alphabetical by letter (8 December 2026), not in teaching order.
+  const groep = (g) => domeinen.filter((d) => d.groep === g).sort((a, b) => a.letter.localeCompare(b.letter, 'nl'))
+  const kern = groep('kern')
+  const g1 = groep('keuze1')
+  const g2 = groep('keuze2')
   const inhoud = `<section class="paneel held">
 <h1>Informatica voor havo en vwo</h1>
 <p class="lead">${volgorde.length} lessen voor het hele examenprogramma, met per les een interactief deck, een lesplan en een werkblad.</p>

@@ -5,7 +5,7 @@ addons:
 title: "J2.2 Practicum: een programma in een nieuw paradigma"
 info: Informatica havo/vwo, keuzethema J Programmeerparadigma's, subdomein J2 Keuze van een paradigma.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Een programma in een nieuw paradigma

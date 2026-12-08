@@ -5,7 +5,7 @@ addons:
 title: "B4.1 Een taal met regels"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B4 Grammatica's.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Een taal met regels

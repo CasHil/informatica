@@ -5,7 +5,7 @@ addons:
 title: "L3.1 Client-server, peer-to-peer en de cloud"
 info: Informatica havo/vwo, keuzethema L Netwerken, subdomein L3 Distributie.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Wie doet wat?

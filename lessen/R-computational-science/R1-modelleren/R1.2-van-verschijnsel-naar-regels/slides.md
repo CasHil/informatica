@@ -5,7 +5,7 @@ addons:
 title: "R1.2 Van verschijnsel naar regels"
 info: Informatica havo/vwo, keuzethema R Computational science, subdomein R1 Modelleren.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Van meting naar regel

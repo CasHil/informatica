@@ -5,7 +5,7 @@ addons:
 title: "L4.3 Eindopdracht: een netwerk ontwerpen en beveiligen"
 info: Informatica havo/vwo, keuzethema L Netwerken, subdomein L4 Netwerksecurity. Eindopdracht.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Jij adviseert

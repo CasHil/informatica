@@ -5,7 +5,7 @@ addons:
 title: "UX1.6 Ethiek van beïnvloeden"
 info: Informatica vwo, keuzethema User experience, subdomein UX1 Effecten.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Mag je dat ontwerpen?

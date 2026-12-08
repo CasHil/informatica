@@ -5,7 +5,7 @@ addons:
 title: "B1.10 Groei vergelijken: van lineair tot exponentieel"
 info: Informatica vwo, domein B Grondslagen, subdomein B1 Algoritmen.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Groei vergelijken

@@ -5,7 +5,7 @@ addons:
 title: "P.6 Bouwronde 2: verder bouwen en testen"
 info: Informatica havo/vwo, eindproject P.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Bouwronde 2

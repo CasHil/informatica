@@ -5,7 +5,7 @@ addons:
 title: "E1.7 Het internet: adressen, namen en routes"
 info: Informatica havo/vwo, domein E Architectuur, subdomein E1 Decompositie.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Adres, naam en route

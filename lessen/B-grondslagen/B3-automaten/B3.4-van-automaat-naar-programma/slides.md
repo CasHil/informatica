@@ -5,7 +5,7 @@ addons:
 title: "B3.4 Van automaat naar programma"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B3 Automaten.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Van tekening naar programma

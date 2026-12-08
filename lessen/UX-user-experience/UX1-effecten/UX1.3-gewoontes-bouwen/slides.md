@@ -5,7 +5,7 @@ addons:
 title: "UX1.3 Gewoontes bouwen: haken en beloningen"
 info: Informatica havo/vwo, keuzethema User experience, subdomein UX1 Effecten.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Waarom blijf je terugkomen?

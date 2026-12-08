@@ -5,7 +5,7 @@ addons:
 title: "I3.3 Onder de motorkap: gradiënten volgen"
 info: Informatica vwo, thema I Cognitive computing, subdomein I3 Toepassen.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Dalen in de mist

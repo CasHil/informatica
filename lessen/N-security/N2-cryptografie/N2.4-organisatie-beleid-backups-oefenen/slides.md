@@ -5,7 +5,7 @@ addons:
 title: "N2.4 Organisatie: beleid, back-ups en oefenen"
 info: Informatica havo/vwo, keuzethema N Security, subdomein N2 Maatregelen.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Als het misgaat

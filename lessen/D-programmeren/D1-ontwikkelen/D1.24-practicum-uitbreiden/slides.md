@@ -5,7 +5,7 @@ addons:
 title: "D1.24 Practicum eigen programma: uitbreiden en opknappen"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Uitbreiden en opknappen

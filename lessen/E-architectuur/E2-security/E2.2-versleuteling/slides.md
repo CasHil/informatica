@@ -5,7 +5,7 @@ addons:
 title: "E2.2 Versleuteling"
 info: Informatica havo/vwo, domein E Architectuur, subdomein E2 Security.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Geheim bericht

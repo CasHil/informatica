@@ -5,7 +5,7 @@ addons:
 title: "C5.4 Tabellen combineren met JOIN"
 info: Informatica havo/vwo, domein C Informatie, subdomein C5 Gestructureerde data.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Tabellen combineren

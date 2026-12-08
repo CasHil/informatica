@@ -5,7 +5,7 @@ addons:
 title: "J2.1 Welk paradigma past bij welk probleem?"
 info: Informatica havo/vwo, keuzethema J Programmeerparadigma's, subdomein J2 Keuze van een paradigma.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Welk paradigma past bij welk probleem?

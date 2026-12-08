@@ -5,7 +5,7 @@ addons:
 title: "J1.8 Logisch programmeren"
 info: Informatica vwo, keuzethema J Programmeerparadigma's, subdomein J1 Alternatief paradigma.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Feiten en regels

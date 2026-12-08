@@ -5,7 +5,7 @@ addons:
 title: "E1.3 Ophalen en uitvoeren"
 info: Informatica havo/vwo, domein E Architectuur, subdomein E1 Decompositie.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Ophalen en uitvoeren

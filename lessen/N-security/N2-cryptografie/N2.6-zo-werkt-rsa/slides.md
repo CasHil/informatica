@@ -5,7 +5,7 @@ addons:
 title: "N2.6 Zo werkt RSA"
 info: Informatica havo/vwo, keuzethema N Security, subdomein N2 Maatregelen. Alleen vwo.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Zo werkt RSA

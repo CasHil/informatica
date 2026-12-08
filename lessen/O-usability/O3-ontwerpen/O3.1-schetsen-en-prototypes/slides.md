@@ -5,7 +5,7 @@ addons:
 title: "O3.1 Schetsen en prototypes"
 info: Informatica havo/vwo, keuzethema O Usability, subdomein O3 Ontwerp.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Ontwerp het voor je bouwt

@@ -5,7 +5,7 @@ addons:
 title: "R2.6 Eindopdracht: een vraag uit een ander vak"
 info: Informatica havo/vwo, keuzethema R Computational science, subdomein R2 Simuleren.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Een vraag beantwoorden met je model

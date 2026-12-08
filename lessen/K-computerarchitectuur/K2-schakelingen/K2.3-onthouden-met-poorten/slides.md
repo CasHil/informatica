@@ -5,7 +5,7 @@ addons:
 title: "K2.3 Onthouden met poorten"
 info: Informatica havo/vwo, keuzethema K Computerarchitectuur, subdomein K2 Digitale schakelingen.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Onthouden met poorten

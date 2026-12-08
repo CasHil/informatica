@@ -5,7 +5,7 @@ addons:
 title: "D1.22 Practicum eigen programma: idee, eisen en ontwerp"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Je eigen programma

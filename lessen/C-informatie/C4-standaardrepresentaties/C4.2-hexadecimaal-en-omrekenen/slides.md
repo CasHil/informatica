@@ -5,7 +5,7 @@ addons:
 title: "C4.2 Hexadecimaal en omrekenen"
 info: Informatica havo/vwo, domein C Informatie, subdomein C4 Standaardrepresentaties.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Korter dan nullen en enen

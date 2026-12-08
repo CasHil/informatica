@@ -5,7 +5,7 @@ addons:
 title: "Q2.2 Wat mag wel en niet: computercriminaliteit en aansprakelijkheid"
 info: Informatica havo/vwo, keuzethema Q Maatschappelijke en individuele invloed van informatica, subdomein Q2 Juridische aspecten.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Wat mag wel en niet?

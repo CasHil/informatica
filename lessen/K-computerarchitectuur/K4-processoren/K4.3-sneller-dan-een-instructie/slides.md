@@ -5,7 +5,7 @@ addons:
 title: "K4.3 Sneller dan één instructie tegelijk"
 info: Informatica vwo, keuzethema K Computerarchitectuur, subdomein K4 Variatie in computerarchitectuur.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Sneller dan één instructie tegelijk

@@ -5,7 +5,7 @@ addons:
 title: "I1.2 Waarnemen, leren, redeneren, handelen"
 info: Informatica havo/vwo, keuzethema I Cognitive computing, subdomein I1 Intelligent gedrag.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Vier processen

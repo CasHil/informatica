@@ -5,7 +5,7 @@ addons:
 title: "E2.3 Wachtwoorden, hashes en andere technische maatregelen"
 info: Informatica havo/vwo, domein E Architectuur, subdomein E2 Security.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Een gelekte database

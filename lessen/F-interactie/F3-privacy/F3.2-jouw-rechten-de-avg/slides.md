@@ -5,7 +5,7 @@ addons:
 title: "F3.2 Jouw rechten: de AVG"
 info: Informatica havo/vwo, domein F Interactie, subdomein F3 Privacy.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Jouw rechten

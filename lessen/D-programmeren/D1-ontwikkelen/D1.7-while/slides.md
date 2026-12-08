@@ -5,7 +5,7 @@ addons:
 title: "D1.7 Herhalen met while"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Steeds opnieuw

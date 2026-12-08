@@ -5,7 +5,7 @@ addons:
 title: "J1.7 Eén probleem, drie paradigma's"
 info: Informatica havo/vwo, keuzethema J Programmeerparadigma's, subdomein J1 Alternatief paradigma.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Eén probleem, drie paradigma's

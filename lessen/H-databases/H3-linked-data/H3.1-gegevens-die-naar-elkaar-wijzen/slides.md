@@ -5,7 +5,7 @@ addons:
 title: "H3.1 Linked data: gegevens die naar elkaar wijzen"
 info: Informatica vwo, keuzethema H Databases, subdomein H3 Linked data.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Gegevens die naar elkaar wijzen

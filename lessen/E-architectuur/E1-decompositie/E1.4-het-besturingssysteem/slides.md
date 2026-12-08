@@ -5,7 +5,7 @@ addons:
 title: "E1.4 Het besturingssysteem"
 info: Informatica havo/vwo, domein E Architectuur, subdomein E1 Decompositie.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Wie beheert de computer?

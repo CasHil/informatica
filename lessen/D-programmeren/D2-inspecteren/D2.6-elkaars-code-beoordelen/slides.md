@@ -5,7 +5,7 @@ addons:
 title: "D2.6 Elkaars code beoordelen"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D2 Inspecteren en aanpassen.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Elkaars code beoordelen

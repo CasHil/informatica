@@ -5,7 +5,7 @@ addons:
 title: "F3.1 Wat weten ze van jou?"
 info: Informatica havo/vwo, domein F Interactie, subdomein F3 Privacy.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Wat weten ze van jou?

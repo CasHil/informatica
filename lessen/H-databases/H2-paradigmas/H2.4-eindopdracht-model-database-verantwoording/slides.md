@@ -5,7 +5,7 @@ addons:
 title: "H2.4 Eindopdracht: model, database en verantwoording"
 info: Informatica havo/vwo, keuzethema H Databases, subdomein H2 Databaseparadigma's.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Eindopdracht databases

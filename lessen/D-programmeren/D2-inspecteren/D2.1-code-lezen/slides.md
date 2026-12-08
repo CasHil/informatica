@@ -5,7 +5,7 @@ addons:
 title: "D2.1 Code lezen"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D2 Inspecteren en aanpassen.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Code lezen

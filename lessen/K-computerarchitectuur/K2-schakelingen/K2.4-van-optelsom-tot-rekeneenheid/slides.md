@@ -5,7 +5,7 @@ addons:
 title: "K2.4 Van optelsom tot rekeneenheid"
 info: Informatica havo/vwo, keuzethema K Computerarchitectuur, subdomein K2 Digitale schakelingen.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Van optelsom tot rekeneenheid

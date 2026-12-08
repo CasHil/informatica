@@ -5,7 +5,7 @@ addons:
 title: "B2.2 Stapel en wachtrij"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B2 Datastructuren.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Wie moet er eerst uit?

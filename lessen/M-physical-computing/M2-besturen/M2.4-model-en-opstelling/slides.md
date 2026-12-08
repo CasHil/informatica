@@ -5,7 +5,7 @@ addons:
 title: "M2.4 Practicum: het proces modelleren en de opstelling bouwen"
 info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M2 Besturen.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Een proces bestuurd

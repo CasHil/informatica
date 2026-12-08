@@ -5,7 +5,7 @@ addons:
 title: "Q1.1 Elke techniek heeft winnaars en verliezers"
 info: Informatica havo/vwo, keuzethema Q Maatschappelijke en individuele invloed, subdomein Q1 Maatschappelijke invloed.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Winnaars en verliezers

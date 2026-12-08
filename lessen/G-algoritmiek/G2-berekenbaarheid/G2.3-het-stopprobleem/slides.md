@@ -5,7 +5,7 @@ addons:
 title: "G2.3 Het stopprobleem: wat geen computer kan"
 info: Informatica havo/vwo, keuzethema G Algoritmiek, berekenbaarheid en logica, subdomein G2 Berekenbaarheid.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Het stopprobleem

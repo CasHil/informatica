@@ -5,7 +5,7 @@ addons:
 title: "D1.11 Parameters en return"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Iets erin, iets eruit

@@ -5,7 +5,7 @@ addons:
 title: "O2.1 Een gebruikerstest opzetten"
 info: Informatica havo/vwo, keuzethema O Usability, subdomein O2 Gebruikersonderzoek.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Een gebruikerstest opzetten

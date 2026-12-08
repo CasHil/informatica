@@ -5,7 +5,7 @@ addons:
 title: "P.7 Tussentijdse demo en feedback"
 info: Informatica havo/vwo, eindproject kern.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Laat de gebruiker bedienen

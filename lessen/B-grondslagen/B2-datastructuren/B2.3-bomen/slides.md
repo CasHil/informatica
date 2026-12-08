@@ -5,7 +5,7 @@ addons:
 title: "B2.3 Bomen"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B2 Datastructuren.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Bomen

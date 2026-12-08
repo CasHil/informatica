@@ -5,7 +5,7 @@ addons:
 title: "H1.5 Een database bouwen met SQL"
 info: Informatica havo/vwo, keuzethema H Databases, subdomein H1 Informatiemodellering.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Van papier naar database

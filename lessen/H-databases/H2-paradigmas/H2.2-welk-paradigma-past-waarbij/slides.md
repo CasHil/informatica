@@ -5,7 +5,7 @@ addons:
 title: "H2.2 Welk paradigma past bij welke toepassing?"
 info: Informatica havo/vwo, keuzethema H Databases, subdomein H2 Databaseparadigma's.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Welke vorm past waarbij?

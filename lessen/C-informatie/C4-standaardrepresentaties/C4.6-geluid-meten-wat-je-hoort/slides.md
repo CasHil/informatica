@@ -5,7 +5,7 @@ addons:
 title: "C4.6 Geluid: meten wat je hoort"
 info: Informatica havo/vwo, domein C Informatie, subdomein C4 Standaardrepresentaties.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Geluid is een rij metingen

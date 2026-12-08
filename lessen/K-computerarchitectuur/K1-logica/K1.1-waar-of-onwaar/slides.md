@@ -5,7 +5,7 @@ addons:
 title: "K1.1 Waar of onwaar: rekenen met AND, OR en NOT"
 info: Informatica havo/vwo, keuzethema K Computerarchitectuur, subdomein K1 Booleaanse algebra.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Waar of onwaar

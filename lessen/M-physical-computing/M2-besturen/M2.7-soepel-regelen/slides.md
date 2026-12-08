@@ -5,7 +5,7 @@ addons:
 title: "M2.7 Soepel regelen"
 info: Informatica vwo, keuzethema M Physical computing, subdomein M2 Ontwikkeling.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Soepel regelen

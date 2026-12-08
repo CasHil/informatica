@@ -5,7 +5,7 @@ addons:
 title: "M1.3 Actuatoren: van een getal naar de wereld"
 info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M1 Sensoren en actuatoren.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Van een getal naar de wereld

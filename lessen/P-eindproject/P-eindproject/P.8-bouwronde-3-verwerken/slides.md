@@ -5,7 +5,7 @@ addons:
 title: "P.8 Bouwronde 3: verwerken wat de demo opleverde"
 info: Informatica havo/vwo, eindproject kern.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Van opmerking naar plan

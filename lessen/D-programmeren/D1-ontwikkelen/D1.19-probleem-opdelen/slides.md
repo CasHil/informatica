@@ -5,7 +5,7 @@ addons:
 title: "D1.19 Een groot probleem opdelen"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Een groot probleem opdelen

@@ -5,7 +5,7 @@ addons:
 title: "Q1.2 Werk, economie en automatisering"
 info: Informatica havo/vwo, keuzethema Q Maatschappelijke en individuele invloed, subdomein Q1 Maatschappelijke invloed.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Werk en automatisering

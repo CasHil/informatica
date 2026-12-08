@@ -5,7 +5,7 @@ addons:
 title: "C4.4 Tekst: van ASCII tot Unicode"
 info: Informatica havo/vwo, domein C Informatie, subdomein C4 Standaardrepresentaties.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Elk teken is een nummer

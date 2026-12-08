@@ -5,7 +5,7 @@ addons:
 title: "F2.2 Aandacht, algoritmen en sociale media"
 info: Informatica havo/vwo, domein F Interactie, subdomein F2 Maatschappelijke aspecten, met A4 (ethisch handelen).
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Wat kiest je feed voor jou?

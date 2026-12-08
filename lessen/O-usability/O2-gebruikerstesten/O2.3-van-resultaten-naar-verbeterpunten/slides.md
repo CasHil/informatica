@@ -5,7 +5,7 @@ addons:
 title: "O2.3 Van resultaten naar verbeterpunten"
 info: Informatica havo/vwo, keuzethema O Usability, subdomein O2 Gebruikersonderzoek.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Wat doe je met de uitslag?

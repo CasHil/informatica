@@ -5,7 +5,7 @@ addons:
 title: "C1.1 Gegevens, informatie en waarvoor je ze verwerkt"
 info: Informatica havo/vwo, domein C Informatie, subdomein C1 Doelstellingen.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Wat doe je met gegevens?

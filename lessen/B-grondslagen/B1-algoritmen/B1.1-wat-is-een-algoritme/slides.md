@@ -5,7 +5,7 @@ addons:
 title: "B1.1 Wat is een algoritme?"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B1 Algoritmen.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Een plan voor elk geval

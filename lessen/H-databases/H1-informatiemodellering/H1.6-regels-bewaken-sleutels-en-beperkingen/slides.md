@@ -5,7 +5,7 @@ addons:
 title: "H1.6 Regels bewaken: sleutels en beperkingen"
 info: Informatica havo/vwo, keuzethema H Databases, subdomein H1 Informatiemodellering.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Een database die nee zegt

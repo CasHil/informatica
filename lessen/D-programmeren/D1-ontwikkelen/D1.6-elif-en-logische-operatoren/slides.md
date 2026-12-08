@@ -5,7 +5,7 @@ addons:
 title: "D1.6 Meer keuzes: elif, and, or, not"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Meer dan twee wegen

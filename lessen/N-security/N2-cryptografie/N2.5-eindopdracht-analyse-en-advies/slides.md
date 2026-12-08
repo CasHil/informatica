@@ -5,7 +5,7 @@ addons:
 title: "N2.5 Eindopdracht: analyse en advies voor een echte toepassing"
 info: Informatica havo/vwo, keuzethema N Security. Eindopdracht.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Jij adviseert

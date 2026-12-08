@@ -5,7 +5,7 @@ addons:
 title: "J1.3 Functies als waarde: map, filter, reduce"
 info: Informatica havo/vwo, thema J Programmeerparadigma's, subdomein J1 Alternatief paradigma.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Een functie als waarde

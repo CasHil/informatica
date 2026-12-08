@@ -5,7 +5,7 @@ addons:
 title: "L2.1 Adressen en routes"
 info: Informatica havo/vwo, keuzethema L Netwerken, subdomein L2 Internet.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Adressen en routes

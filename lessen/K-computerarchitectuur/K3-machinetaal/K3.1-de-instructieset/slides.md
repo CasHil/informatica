@@ -5,7 +5,7 @@ addons:
 title: "K3.1 De instructieset"
 info: Informatica havo/vwo, keuzethema K Computerarchitectuur, subdomein K3 Machinetaal.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # De instructieset

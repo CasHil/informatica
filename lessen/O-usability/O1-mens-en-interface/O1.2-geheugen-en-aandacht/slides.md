@@ -5,7 +5,7 @@ addons:
 title: "O1.2 Geheugen en aandacht"
 info: Informatica havo/vwo, keuzethema O Usability, subdomein O1 Gebruikersinterfaces.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Geheugen en aandacht

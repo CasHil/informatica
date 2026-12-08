@@ -5,7 +5,7 @@ addons:
 title: "O1.4 Ontwerpen voor iedereen"
 info: Informatica havo/vwo, keuzethema O Usability, subdomein O1 Gebruikersinterfaces.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Ontwerpen voor iedereen

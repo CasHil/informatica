@@ -5,7 +5,7 @@ addons:
 title: "I2.7 Leren door belonen"
 info: Informatica vwo, thema I Cognitive computing, subdomein I2 Kenmerken.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Leren door belonen

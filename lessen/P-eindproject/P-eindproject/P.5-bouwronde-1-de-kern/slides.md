@@ -5,7 +5,7 @@ addons:
 title: "P.5 Bouwronde 1: de kern"
 info: Informatica havo/vwo, eindproject P.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Bouwronde 1

@@ -5,7 +5,7 @@ addons:
 title: "D1.13 Lijsten: veel waarden onder één naam"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Veel waarden onder één naam

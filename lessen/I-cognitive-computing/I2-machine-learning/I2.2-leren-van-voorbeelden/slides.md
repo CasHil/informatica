@@ -5,7 +5,7 @@ addons:
 title: "I2.2 Leren van voorbeelden: een lijn door punten"
 info: Informatica havo/vwo, thema I Cognitive computing, subdomein I2 Kenmerken.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Een lijn die leert

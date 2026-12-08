@@ -5,7 +5,7 @@ addons:
 title: "R1.3 Stap voor stap in de tijd"
 info: Informatica havo/vwo, keuzethema R Computational science, subdomein R1 Modelleren.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Hoe groot is een stap?

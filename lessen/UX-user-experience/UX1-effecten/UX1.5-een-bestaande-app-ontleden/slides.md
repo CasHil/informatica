@@ -5,7 +5,7 @@ addons:
 title: "UX1.5 Een bestaande app ontleden"
 info: Informatica havo/vwo, keuzethema User experience, subdomein UX1 Effecten.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Alles op een scherm is een keuze

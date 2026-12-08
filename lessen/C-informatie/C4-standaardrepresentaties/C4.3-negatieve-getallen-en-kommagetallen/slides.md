@@ -5,7 +5,7 @@ addons:
 title: "C4.3 Negatieve getallen en kommagetallen"
 info: Informatica havo/vwo, domein C Informatie, subdomein C4 Standaardrepresentaties.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Onder nul en achter de komma

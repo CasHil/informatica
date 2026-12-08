@@ -5,7 +5,7 @@ addons:
 title: "N1.3 Kwetsbaarheden in software"
 info: Informatica havo/vwo, keuzethema N Security, subdomein N1 Risicoanalyse.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Kwetsbaarheden in software

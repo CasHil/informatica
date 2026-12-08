@@ -5,7 +5,7 @@ addons:
 title: "F2.1 Hoe techniek ons contact veranderde"
 info: Informatica havo/vwo, domein F Interactie, subdomein F2 Maatschappelijke aspecten.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Van brief tot videobellen

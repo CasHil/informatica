@@ -5,7 +5,7 @@ addons:
 title: "S.1 Wat is informatica?"
 info: Informatica havo/vwo, startlessen leerjaar 4.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Wat is informatica?

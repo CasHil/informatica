@@ -5,7 +5,7 @@ addons:
 title: "H3.2 Bronnen combineren met SPARQL"
 info: Informatica vwo, keuzethema H Databases, subdomein H3 Linked data.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Eén vraag aan alle bronnen

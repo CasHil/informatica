@@ -5,7 +5,7 @@ addons:
 title: "Q4.1 Kunst, muziek en games in een digitale wereld"
 info: Informatica havo/vwo, keuzethema Q Maatschappij, subdomein Q4 Cultuur.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Wie bepaalt wat we mooi vinden?

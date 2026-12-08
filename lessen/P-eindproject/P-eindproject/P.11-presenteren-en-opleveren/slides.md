@@ -5,7 +5,7 @@ addons:
 title: "P.11 Presenteren en opleveren"
 info: Informatica havo/vwo, eindproject kern (P).
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Laat zien wat je gemaakt hebt

@@ -5,7 +5,7 @@ addons:
 title: "R2.5 Practicum: een eigen model"
 info: Informatica havo/vwo, keuzethema R Computational science, subdomein R2 Simuleren.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Je eigen model

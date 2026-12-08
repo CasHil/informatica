@@ -5,7 +5,7 @@ addons:
 title: "Q3.1 Privacy beschermen: techniek, wet en gedrag"
 info: Informatica havo/vwo, keuzethema Q Maatschappij, subdomein Q3 Privacy.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Wie beschermt jouw gegevens?

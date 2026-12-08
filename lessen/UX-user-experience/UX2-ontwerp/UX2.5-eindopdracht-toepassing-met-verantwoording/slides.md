@@ -5,7 +5,7 @@ addons:
 title: "UX2.5 Eindopdracht: een toepassing met verantwoording"
 info: Informatica havo/vwo, keuzethema UX User experience, subdomein UX2 Ontwerp.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Laat zien waarom het werkt

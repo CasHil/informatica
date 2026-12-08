@@ -5,7 +5,7 @@ addons:
 title: "M2.3 Op tijd reageren"
 info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M2 Besturen.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Op tijd reageren

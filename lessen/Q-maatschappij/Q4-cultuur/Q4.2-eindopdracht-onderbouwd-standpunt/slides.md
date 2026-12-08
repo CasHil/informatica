@@ -5,7 +5,7 @@ addons:
 title: "Q4.2 Eindopdracht: een onderbouwd standpunt"
 info: Informatica havo/vwo, keuzethema Q Maatschappij, subdomein Q4 Cultuur.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Zeg wat je vindt, en laat zien waarom

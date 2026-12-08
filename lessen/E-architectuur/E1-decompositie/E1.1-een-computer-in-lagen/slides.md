@@ -5,7 +5,7 @@ addons:
 title: "E1.1 Een computer in lagen"
 info: Informatica havo/vwo, domein E Architectuur, subdomein E1 Decompositie.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Een computer in lagen

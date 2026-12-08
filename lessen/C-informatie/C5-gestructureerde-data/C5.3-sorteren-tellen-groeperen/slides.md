@@ -5,7 +5,7 @@ addons:
 title: "C5.3 Sorteren, tellen en groeperen"
 info: Informatica havo/vwo, domein C Informatie, subdomein C5 Gestructureerde data.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Hoeveel cijfers heeft elk vak?

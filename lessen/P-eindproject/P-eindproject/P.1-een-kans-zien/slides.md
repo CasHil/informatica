@@ -5,7 +5,7 @@ addons:
 title: "P.1 Een kans zien: voor wie maak je wat?"
 info: Informatica havo/vwo, eindproject kern, les 1.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Een kans zien

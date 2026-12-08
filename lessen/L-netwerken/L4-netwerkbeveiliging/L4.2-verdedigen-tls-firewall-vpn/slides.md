@@ -5,7 +5,7 @@ addons:
 title: "L4.2 Verdedigen: TLS, firewalls en VPN"
 info: Informatica havo/vwo, keuzethema L Netwerken, subdomein L4 Netwerksecurity.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Wat houdt ze tegen?

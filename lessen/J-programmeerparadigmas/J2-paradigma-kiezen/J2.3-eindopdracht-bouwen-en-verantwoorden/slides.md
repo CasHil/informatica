@@ -5,7 +5,7 @@ addons:
 title: "J2.3 Eindopdracht: bouwen en de keuze verantwoorden"
 info: Informatica havo/vwo, keuzethema J Programmeerparadigma's, subdomein J2 Keuze van een paradigma.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Eindopdracht: bouwen en verantwoorden

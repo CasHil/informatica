@@ -5,7 +5,7 @@ addons:
 title: "N1.1 Denken als een aanvaller"
 info: Informatica havo/vwo, keuzethema N Security, subdomein N1 Risicoanalyse.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Denken als een aanvaller

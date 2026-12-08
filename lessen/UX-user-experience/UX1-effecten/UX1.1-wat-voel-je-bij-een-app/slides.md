@@ -5,7 +5,7 @@ addons:
 title: "UX1.1 Wat voel je bij een app?"
 info: Informatica havo/vwo, keuzethema User experience, subdomein UX1 Effecten.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Wat voel je bij een app?

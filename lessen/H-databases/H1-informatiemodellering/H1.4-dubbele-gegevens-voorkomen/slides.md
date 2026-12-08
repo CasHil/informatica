@@ -5,7 +5,7 @@ addons:
 title: "H1.4 Dubbele gegevens voorkomen: normaliseren"
 info: Informatica havo/vwo, keuzethema H Databases, subdomein H1 Informatiemodellering.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Eén feit, één plek

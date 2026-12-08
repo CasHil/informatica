@@ -5,7 +5,7 @@ addons:
 title: "C5.6 Gestructureerde data buiten de database: CSV, JSON, XML"
 info: Informatica havo/vwo, domein C Informatie, subdomein C5 Gestructureerde data.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Gegevens als bestand

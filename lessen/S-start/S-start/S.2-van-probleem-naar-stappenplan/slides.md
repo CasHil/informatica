@@ -5,7 +5,7 @@ addons:
 title: "S.2 Van probleem naar stappenplan"
 info: Informatica havo/vwo, startlessen leerjaar 4.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Van probleem naar stappenplan

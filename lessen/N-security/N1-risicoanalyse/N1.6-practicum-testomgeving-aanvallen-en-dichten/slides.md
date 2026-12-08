@@ -5,7 +5,7 @@ addons:
 title: "N1.6 Practicum: een testomgeving aanvallen en dichten"
 info: Informatica havo/vwo, keuzethema N Security, subdomein N1 Risicoanalyse. Alleen vwo.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Aanvallen en dichten

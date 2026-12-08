@@ -5,7 +5,7 @@ addons:
 title: "B1.3 Binair zoeken"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B1 Algoritmen.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Slim zoeken

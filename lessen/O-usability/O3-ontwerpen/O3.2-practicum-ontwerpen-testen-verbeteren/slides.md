@@ -5,7 +5,7 @@ addons:
 title: "O3.2 Practicum: ontwerpen, testen, verbeteren"
 info: Informatica havo/vwo, keuzethema O Usability, subdomein O3 Ontwerp.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Ontwerp, test, verbeter

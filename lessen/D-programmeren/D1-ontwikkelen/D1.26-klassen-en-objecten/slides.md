@@ -5,7 +5,7 @@ addons:
 title: "D1.26 Klassen en objecten"
 info: Informatica vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Klassen en objecten

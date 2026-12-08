@@ -5,7 +5,7 @@ addons:
 title: "C5.1 Tabellen en hun verbanden"
 info: Informatica havo/vwo, domein C Informatie, subdomein C5 Gestructureerde data.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Waar bewaar je alle cijfers?

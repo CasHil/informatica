@@ -5,7 +5,7 @@ addons:
 title: "L1.1 Afspraken om te kunnen praten: protocollen"
 info: Informatica havo/vwo, keuzethema L Netwerken, subdomein L1 Netwerkcommunicatie.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Afspraken om te kunnen praten

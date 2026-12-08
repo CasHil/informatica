@@ -5,7 +5,7 @@ addons:
 title: "F1.1 Goed en slecht ontwerp herkennen"
 info: Informatica havo/vwo, domein F Interactie, subdomein F1 Usability.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Waarom snap je dit niet?

@@ -5,7 +5,7 @@ addons:
 title: "D1.23 Practicum eigen programma: de kern bouwen en testen"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # De kern bouwen

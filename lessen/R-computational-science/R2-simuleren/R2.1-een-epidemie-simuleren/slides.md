@@ -5,7 +5,7 @@ addons:
 title: "R2.1 Een epidemie simuleren"
 info: Informatica havo/vwo, keuzethema R Computational science, subdomein R2 Simuleren.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Een epidemie simuleren

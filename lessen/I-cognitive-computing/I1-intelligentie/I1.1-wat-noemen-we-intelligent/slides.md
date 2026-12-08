@@ -5,7 +5,7 @@ addons:
 title: "I1.1 Wat noemen we intelligent?"
 info: Informatica havo/vwo, keuzethema I Cognitive computing, subdomein I1 Intelligent gedrag.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Wat is intelligent?

@@ -5,7 +5,7 @@ addons:
 title: "UX2.1 Voor wie ontwerp je? Persona's en scenario's"
 info: Informatica havo/vwo, keuzethema User experience, subdomein UX2 Ontwerp.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Voor wie ontwerp je?

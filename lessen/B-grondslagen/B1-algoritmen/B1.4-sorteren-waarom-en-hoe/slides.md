@@ -5,7 +5,7 @@ addons:
 title: "B1.4 Sorteren: waarom en hoe"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B1 Algoritmen.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Wie sorteert de lijst?

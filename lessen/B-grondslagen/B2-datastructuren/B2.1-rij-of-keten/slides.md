@@ -5,7 +5,7 @@ addons:
 title: "B2.1 Rij of keten"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B2 Datastructuren.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Rij of keten

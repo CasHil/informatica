@@ -5,7 +5,7 @@ addons:
 title: "B4.5 Grammatica en automaat: twee kanten van één taal"
 info: Informatica vwo, domein B Grondslagen, subdomein B4 Grammatica's.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Twee kanten van één taal

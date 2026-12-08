@@ -5,7 +5,7 @@ addons:
 title: "C4.1 Tellen met twee cijfers"
 info: Informatica havo/vwo, domein C Informatie, subdomein C4 Standaardrepresentaties.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Tellen met twee cijfers

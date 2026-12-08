@@ -5,7 +5,7 @@ addons:
 title: "G1.3 Het handelsreizigersprobleem"
 info: Informatica havo/vwo, keuzethema G Algoritmiek, berekenbaarheid en logica, subdomein G1 Complexiteit.
 layout: cover
-transition: fade
+transition: slide-left
 ---
 
 # Het handelsreizigersprobleem
