@@ -64,7 +64,7 @@ const storing: Beeld[] = [
   { pakket: 'r1', dns: 'geen', tabel: 'r1', rij: 2, kruis: true, pad: ['sam', 'r1'], zin: 'R1 neemt de reserveregel: geef het pakketje aan R4.' },
   { pakket: 'r4', dns: 'geen', tabel: 'r4', rij: 1, kruis: true, pad: ['sam', 'r1', 'r4'], zin: 'R4 leest 203.0.113 en geeft het door aan R3.' },
   { pakket: 'r3', dns: 'geen', tabel: 'r3', rij: 1, kruis: true, pad: ['sam', 'r1', 'r4', 'r3'], zin: 'R3 ziet dat het pakketje voor zijn eigen netwerk is. Bezorgen.' },
-  { pakket: 'srv', dns: 'geen', tabel: null, rij: -1, kruis: true, pad: ['sam', 'r1', 'r4', 'r3', 'srv'], zin: 'Een andere weg, maar het pakketje komt toch aan. Niemand hoefde de hele route te kennen.' },
+  { pakket: 'srv', dns: 'geen', tabel: null, rij: -1, kruis: true, pad: ['sam', 'r1', 'r4', 'r3', 'srv'], zin: 'Een andere weg, en het komt toch aan. Niemand hoefde de hele route te kennen.' },
 ]
 
 const beelden = computed(() => (props.modus === 'storing' ? storing : normaal))

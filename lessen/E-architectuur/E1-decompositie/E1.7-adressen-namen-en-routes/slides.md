@@ -156,7 +156,7 @@ clicks: 1
 
 # Waarom is IPv6 nodig?
 
-<Keuze :opties="['Webpagina's laden dan sneller', 'Namen worden dan korter', 'Dan hoeft DNS niet meer', 'Er zijn te weinig IPv4-adressen voor alle apparaten']" :goed="3" />
+<Keuze :opties="['Webpagina\'s laden dan sneller', 'Namen worden dan korter', 'Dan hoeft DNS niet meer', 'Er zijn te weinig IPv4-adressen voor alle apparaten']" :goed="3" />
 
 <!--
 CONTROLE 2 (0:21 tot 0:22). Goed: D. Wie A kiest, denkt dat een groter getal sneller betekent: een adres zegt niets over snelheid.
@@ -197,7 +197,7 @@ Heeft minder dan 80% het goed, dan laat ik de tabel opnieuw zien en zoeken we sa
 clicks: 7
 ---
 
-# Elke router kijkt alleen naar het begin van het adres
+# Elke router kijkt alleen naar het begin
 
 <PakketReis />
 
