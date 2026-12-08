@@ -120,7 +120,7 @@ Vijf controlemomenten. Bij elk moment geldt: iedereen antwoordt tegelijk op een 
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 10 | Dubbel zoveel getallen: hoeveel meer controlewerk? | A (ongeveer twee keer zoveel) | 1 | Terug naar slide 9, klik 3: één lus |
+| 1 | 10 | Twee keer zoveel getallen: hoeveel meer controlewerk? | A (ongeveer twee keer zoveel) | 1 | Terug naar slide 9, klik 3: één lus |
 | 2 | 12 | Hoe controleer je een rondreis onder 900 km? | C (elke stad langs, afstanden optellen) | 1 | Slide 11, klik 1: wat is het voorstel? |
 | 3 | 13 | P, NP of onbekend, vier rijen | P, NP, NP, onbekend | 2 | Werkblad opdracht 1, eerste regel samen |
 | 4 | 14 | Een probleem zit in P. Zit het ook in NP? | B (ja, wat je snel vindt, controleer je snel) | 2 | De redenering hardop: "ik los het zelf op en vergelijk" |

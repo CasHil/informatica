@@ -63,7 +63,7 @@ Het langste stuk uitleg achter elkaar is stap 2 (slide 10 en 11): ongeveer 4 min
 
 ## Voorkennis activeren
 
-**Slide 2, 2 minuten (controle 1).** Eén ophaalvraag uit L3.1 en E2.1: een server met alle gegevens valt om. Welke eigenschap raakt dat? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
+**Slide 2, 2 minuten (controle 1).** Eén ophaalvraag uit L3.1 en E2.1: een server met alle gegevens valt uit. Welke eigenschap raakt dat? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
 
 - Goed antwoord: C (beschikbaarheid).
 - Wie A kiest (vertrouwelijkheid), denkt dat "niemand erbij kan" een geheim lek is.
@@ -116,7 +116,7 @@ Vijf controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbord
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 2 | Eén server met alles valt om: welke eigenschap? | C (beschikbaarheid) | voorkennis | De drie eigenschappen van E2.1 met één voorbeeld elk |
+| 1 | 2 | Eén server met alles valt uit: welke eigenschap? | C (beschikbaarheid) | voorkennis | De drie eigenschappen van E2.1 met één voorbeeld elk |
 | 2 | 9 | Welke aanval is actief? | B (een bedrag onderweg veranderen) | 1 | Slide 5, klik 1 en 2: wat merken Sam en de bank? |
 | 3 | 12 | Zonder afspraken: wat kan de tussenman? | D (lezen, veranderen en tegenhouden) | 2 | Slide 5 terug; een leerling noemt de drie |
 | 4 | 14 | Nepverkeer van 1000 adressen: waarom helpt blokkeren niet? | A (je blokkeert ook echte klanten) | 3 | Slide 13, klik 3: de stippen door elkaar |

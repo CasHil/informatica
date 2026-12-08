@@ -127,7 +127,7 @@ Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 
 **Begeleide inoefening (slide 16, 6 minuten), werkblad opdracht 2.** Drie getallen met de kaarten van 32 tot 1.
 
-- 2a (6): ik schrijf de regels op het bord, de klas zegt voor (ik doe, jullie helpen).
+- 2a (6): ik schrijf de regels op het bord, de klas zegt het mee (ik doe, jullie helpen).
 - 2b (19): in tweetallen (wij doen).
 - 2c (37): alleen (jij doet). Daarna op het wisbordje, klik op de slide voor het antwoord.
 

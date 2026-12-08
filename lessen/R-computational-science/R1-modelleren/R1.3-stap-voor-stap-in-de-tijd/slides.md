@@ -14,7 +14,7 @@ Een vallende bal
 
 <!--
 Les R1.3. Vorige les: R1.2 Van verschijnsel naar regels. Volgende les: R1.4 Toeval in een model.
-Klaarleggen: wisbordjes en stiften, werkblad R1.3 (één per leerling), exit-tickets, rekenmachine.
+Ik leg klaar: wisbordjes en stiften, werkblad R1.3 (één per leerling), exit-tickets, rekenmachine.
 -->
 
 ---
@@ -28,7 +28,7 @@ clicks: 1
 <Keuze :opties="['72', '74', '76', '60']" :goed="1" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit R1.2: de modelregel temp = temp - factor * (temp - kamer). Iedereen schrijft een letter op het wisbordje, op mijn teken tegelijk omhoog. Daarna klikken.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit R1.2: de modelregel temp = temp - factor * (temp - kamer). Iedereen schrijft een letter op het wisbordje. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is B: 80 min 0,1 keer 60 is 74. Wie A kiest, neemt 10% van 80: de factor hoort bij het verschil met de kamer. Wie C kiest, rekent 0,1 keer 40. Wie D kiest, geeft het verschil.
 Brug: "Dit was één stap van 5 minuten. Vandaag vragen we: waarom 5 minuten? Mocht het ook anders?"
 Tweede vraag mondeling, uit B1.7, aan een leerling die ik met een naamstokje kies: "Een lineair algoritme doet bij 100 getallen 100 stappen. Hoeveel bij 200?" (200, twee keer zoveel). Een tweede leerling herhaalt het antwoord. Ik heb dat straks nodig bij slide 7.
@@ -47,7 +47,7 @@ Tweede vraag mondeling, uit B1.7, aan een leerling die ik met een naamstokje kie
 ONTDEKKEN (0:03 tot 0:07). Een bal wordt losgelaten, zonder luchtweerstand (dat is een aanname, R1.1). De snelheid neemt elke seconde met 9,8 meter per seconde toe: dat is de zwaartekracht.
 Ik lees de regels voor. Iedereen rekent zelf, in tweetallen: eerst met stappen van 1 seconde (één stap), dan met stappen van 0,5 seconde (twee stappen). Het werkblad heeft hiervoor een tabel (opdracht 1a). Wie sneller is: stappen van 0,25.
 Verwacht: stap 1 s geeft 0 meter (de snelheid begint op 0, dus de eerste stap valt niets), daarna is de snelheid 9,8. Stap 0,5 s geeft 2,45 meter. Leerlingen reageren: "0 meter? Dat kan niet!"
-Volgorde in elke stap: eerst de afstand, met de snelheid van het begin van de stap, dan de nieuwe snelheid. Zeg dat nu zonder uitleg; de reden komt op slide 11.
+Volgorde in elke stap: eerst de afstand, met de snelheid van het begin van de stap, dan de nieuwe snelheid. Ik zeg dat nu zonder uitleg; de reden komt op slide 11.
 -->
 
 ---
@@ -57,12 +57,12 @@ Volgorde in elke stap: eerst de afstand, met de snelheid van het begin van de st
 <StapGrootte />
 
 <!--
-ONTDEKKEN (0:07 tot 0:12). Bedien deze slide in het venster dat de klas ziet. Eerst voorspellen, dan klikken.
-Waarop de klas let: hoe dicht het antwoord bij de gele lijn komt. Een leerling verklaart waarom 1 stap 0 meter geeft.
-Zeg: "In het echt valt de bal 4,9 meter in 1 seconde. Dat is de gele lijn." Klik 1 stap: 0 meter. Klik 2 stappen: 2,45 meter. Dat hebben de klassen net zelf uitgerekend: laat ze het zeggen.
-Vraag: "Wat gebeurt er met 10 stappen?" Wisbordje met een getal, tegelijk omhoog. Klik: 4,41. Vraag: "En met 100?" Klik: 4,85.
-Vraag door: "Wat valt je op?" Hoe kleiner de stap, hoe dichter bij 4,9. Maar de antwoorden komen nooit helemaal op 4,9.
-Vraag: "Is er een stap waarbij het precies klopt?" Nee, bij deze regel niet. Dat is niet erg: je kiest een stap die goed genoeg is. De volgende slides gaan over wat een kleinere stap kost.
+ONTDEKKEN (0:07 tot 0:12). Ik bedien deze slide in het venster dat de klas ziet. Eerst voorspelt de klas, dan klik ik.
+De klas let hierop: hoe dicht het antwoord bij de gele lijn komt. Een leerling verklaart waarom 1 stap 0 meter geeft.
+Ik zeg: "In het echt valt de bal 4,9 meter in 1 seconde. Dat is de gele lijn." Ik klik op 1 stap: 0 meter. Dan klik ik op 2 stappen: 2,45 meter. Dat hebben de leerlingen net zelf uitgerekend, dus ik laat ze het zeggen.
+Ik vraag: "Wat gebeurt er met 10 stappen?" Iedereen schrijft een getal op het wisbordje en houdt het tegelijk omhoog. Dan klik ik: 4,41. Ik vraag: "En met 100?" Ik klik: 4,85.
+Ik vraag door: "Wat valt je op?" Hoe kleiner de stap, hoe dichter bij 4,9. Maar de antwoorden komen nooit helemaal op 4,9.
+Ik vraag: "Is er een stap waarbij het precies klopt?" Nee, bij deze regel niet. Dat is niet erg: je kiest een stap die goed genoeg is. De volgende slides gaan over wat een kleinere stap kost.
 -->
 
 ---
@@ -85,16 +85,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Voorspellen: stappen en fout bij kleinere tijdstap
-- Narekenen: plaats en snelheid na twee ronden
-- Aanpassen: de regel voor een andere tijdstap
+- Stappen en fout voorspellen bij kleinere tijdstap
+- Plaats en snelheid na twee ronden narekenen
+- De regel aanpassen voor een andere tijdstap
 
 </Stagger>
 
 <!--
 DOELEN (0:13 tot 0:14). De doelen komen na de ontdekking: de klas heeft zelf gezien dat de tijdstap het antwoord verandert.
 Waarom dit ertoe doet: weermodellen, ziektemodellen en spelfysica rekenen allemaal in tijdstappen. Een te grote stap geeft een fout antwoord, een te kleine kost te veel rekentijd.
-Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
+Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Controle: doel 1 bij controle 1, doel 2 bij controle 2, 3 en 5, doel 3 bij controle 4. Alle drie staan ze in het exit-ticket.
 -->
 
@@ -102,7 +102,7 @@ Controle: doel 1 bij controle 1, doel 2 bij controle 2, 3 en 5, doel 3 bij contr
 clicks: 3
 ---
 
-# Tien keer kleiner: tien keer meer stappen
+# Tien keer kleiner betekent tien keer meer stappen
 
 De echte afstand is 4,9 meter.
 
@@ -120,27 +120,27 @@ De echte afstand is 4,9 meter.
 </style>
 
 <!--
-UITLEG stap 1 (0:14 tot 0:17). Eén nieuw idee: wat een kleinere tijdstap kost en oplevert. Per rij eerst voorspellen, dan klikken.
-Rij 1: tijdstap 1 s, een stap, de bal valt 0 meter: de fout is 4,9. Rij 2: "Wat is de fout bij 10 stappen?" 4,9 min 4,41 is 0,49. Rij 3: bij 100 stappen 4,9 min 4,851 is 0,049.
+UITLEG stap 1 (0:14 tot 0:17). Eén nieuw idee: wat een kleinere tijdstap kost en oplevert. Per rij voorspelt de klas eerst, daarna klik ik.
+Rij 1: tijdstap 1 s, een stap, de bal valt 0 meter: de fout is 4,9. Bij rij 2 vraag ik: "Wat is de fout bij 10 stappen?" 4,9 min 4,41 is 0,49. Rij 3: bij 100 stappen 4,9 min 4,851 is 0,049.
 Het patroon: de tijdstap wordt tien keer kleiner, het aantal stappen tien keer groter en de fout ongeveer tien keer kleiner.
-Waarop de klas let: de kolom met het aantal stappen. Een leerling verklaart wat er met de fout gebeurt.
-Link naar B1.7: "Dit is een verdubbelproef: maak n tien keer zo groot en kijk wat het aantal stappen doet." Het aantal stappen is lineair in 1 gedeeld door de tijdstap.
-Bewust niet: waarom de fout precies zo groeit (het werkblad vraagt dat vwo in opdracht 4).
+De klas let hierop: de kolom met het aantal stappen. Een leerling verklaart wat er met de fout gebeurt.
+Ik koppel dit aan B1.7: "Dit is een verdubbelproef: maak n tien keer zo groot en kijk wat het aantal stappen doet." Het aantal stappen is lineair in 1 gedeeld door de tijdstap.
+Dat doe ik bewust niet: waarom de fout precies zo groeit (vwo doet dat in opdracht 4 van het werkblad).
 -->
 
 ---
 clicks: 1
 ---
 
-# De tijdstap wordt 100 keer kleiner. Hoeveel stappen erbij?
+# De tijdstap wordt 100 keer kleiner. Hoeveel stappen komen erbij?
 
 <Keuze :opties="['100 keer zoveel', '10 keer zoveel', '2 keer zoveel', 'Er komen 100 stappen bij']" :goed="0" />
 
 <!--
-CONTROLE 1 (0:17 tot 0:18). Doel 1. Wisbordjes, tegelijk omhoog.
+CONTROLE 1 (0:17 tot 0:18). Doel 1. Alle wisbordjes gaan tegelijk omhoog.
 Goed is A: tijdstap 1 s geeft 1 stap, tijdstap 0,01 s geeft 100 stappen. Honderd keer zoveel.
 Wie B kiest, rekent met de fout in plaats van met het aantal stappen. Wie C kiest, denkt dat het aantal stappen met de wortel groeit. Wie D kiest, telt erbij op in plaats van te vermenigvuldigen.
-Minder dan 80% goed: terug naar slide 7 en rij 2 en 3 naast elkaar leggen: 10 stappen en 100 stappen.
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 7 en leg ik rij 2 en 3 naast elkaar: 10 stappen en 100 stappen.
 -->
 
 ---
@@ -175,7 +175,7 @@ const stappen = [
   { regel: 1, vars: { g: 9.8 }, zeg: 'De zwaartekracht: 9,8. Een instelling.' },
   { regel: 2, vars: { stappen: 2 }, zeg: 'Twee stappen in 1 seconde. Ook een instelling.' },
   { regel: 3, vars: { dt: 0.5 }, zeg: 'De tijdstap is 1 gedeeld door 2: een halve seconde.' },
-  { regel: 4, vars: { plaats: 0 }, zeg: 'Toestand 1: de bal is nog nergens gevallen.' },
+  { regel: 4, vars: { plaats: 0 }, zeg: 'Toestand 1: de plaats. De bal is nog niet gevallen.' },
   { regel: 5, vars: { snelheid: 0 }, zeg: 'Toestand 2: de snelheid is 0.' },
   { regel: 6, vars: { stap: 0 }, zeg: 'Ronde 1 van 2.' },
   { regel: 7, vars: { plaats: 0.0 }, zeg: 'Eerst de plaats, met de snelheid van het begin: 0 keer 0,5 is 0.' },
@@ -183,14 +183,14 @@ const stappen = [
   { regel: 6, vars: { stap: 1 }, zeg: 'Ronde 2 van 2.' },
   { regel: 7, vars: { plaats: 2.45 }, zeg: 'De plaats, met de snelheid van het begin van deze ronde: 4,9 keer 0,5 is 2,45.' },
   { regel: 8, vars: { snelheid: 9.8 }, zeg: 'Dan de nieuwe snelheid: 4,9 plus 4,9 is 9,8.' },
-  { regel: 9, uit: '2.45', zeg: 'Gevallen na 1 seconde: 2,45 meter. Dat zagen we ook in de demo.' },
+  { regel: 9, uit: '2.45', zeg: 'Valafstand na 1 seconde: 2,45 meter. Dat zagen we ook in de demo.' },
 ]
 </script>
 
 <!--
-UITLEG stap 2 (0:18 tot 0:23). Doel 2. Eén klik per denkstap; ik zeg de zin op de slide hardop en de klas zegt mee vanaf klik 6. Ik loop de code regel voor regel na en zeg de waarden van plaats en snelheid hardop. Haakt iemand af, dan laat ik de tabel van slide 3 terugkomen en ga ik een klik terug. Twee toestanden: plaats en snelheid.
-Klik 1 tot 3: de instellingen, de tijdstap volgt uit het aantal stappen. Klik 4 en 5: de twee toestanden. Klik 6 tot 8: ronde 1. Klik 9 tot 11: ronde 2. Klik 12: de uitvoer.
-Vraag bij klik 7: "Welke snelheid gebruik ik, de oude of de nieuwe?" De oude, die van het begin van de stap.
+UITLEG stap 2 (0:18 tot 0:23). Doel 2. Eén klik per denkstap; ik zeg de zin op de slide hardop en de klas zegt mee vanaf klik 6. Ik loop de code regel voor regel na en zeg de waarden van plaats en snelheid hardop. Haakt iemand af, dan laat ik de tabel van slide 3 weer zien en ga ik een klik terug. Twee toestanden: plaats en snelheid.
+Bij klik 1 tot 3: de instellingen, de tijdstap volgt uit het aantal stappen. Bij klik 4 en 5: de twee toestanden. Bij klik 6 tot 8: ronde 1. Bij klik 9 tot 11: ronde 2. Bij klik 12: de uitvoer.
+Bij klik 7 vraag ik: "Welke snelheid gebruik ik, de oude of de nieuwe?" De oude, die van het begin van de stap.
 Waarom dt = 1 / stappen en niet steeds 0.1 optellen: kommagetallen zijn niet precies (C4.3), na tien keer 0.1 optellen is het resultaat niet precies 1. Zo vermijden we dat.
 In Python staat in het geheugen 2.45 en print(round(plaats, 2)) toont 2.45. Bij 10 stappen komt 4.410000000000001 uit; round maakt er 4.41 van.
 -->
@@ -204,10 +204,10 @@ clicks: 1
 <Keuze :opties="['0 en 4,9', '2,45 en 9,8', '4,9 en 9,8', '2,45 en 4,9']" :goed="1" />
 
 <!--
-CONTROLE 2 (0:23 tot 0:24). Doel 2. Wisbordjes, tegelijk omhoog.
+CONTROLE 2 (0:23 tot 0:24). Doel 2. Alle wisbordjes gaan tegelijk omhoog.
 Goed is B: plaats 2,45 en snelheid 9,8.
 Wie A kiest, geeft de waarden na ronde 1 (plaats 0, snelheid 4,9). Wie C kiest, rekent de plaats met de nieuwe snelheid (9,8 maal 0,5 is 4,9 erbij): de volgorde is verkeerd. Wie D kiest, heeft de snelheid van ronde 1 genomen.
-Minder dan 80% goed: slide 9 nog eens, klik 6 tot en met 11, met de twee vakjes hardop.
+Heeft minder dan 80% het goed, dan laat ik slide 9 nog eens zien, klik 6 tot en met 11, en zeg ik de twee vakjes hardop.
 -->
 
 ---
@@ -220,7 +220,7 @@ build: words
 <!--
 UITLEG stap 3 (0:24 tot 0:26). Eén nieuw idee: de volgorde in de stap. Alle nieuwe waarden hangen af van de toestand aan het begin van de stap. Daarom eerst de plaats (oude snelheid), dan pas de snelheid.
 Als je de regels omdraait, gebruik je de nieuwe snelheid voor de afstand: de bal valt dan te ver. Dat is een andere simulatie, met een ander antwoord. De volgende slide laat het zien.
-Dit is de modelregel (R1.2) van dit model, nu met twee delen: plaats en snelheid. Zeg erbij dat welke volgorde je kiest een keuze is die je moet kunnen verantwoorden. Hier kiezen we de volgorde die bij de regels van slide 3 hoort.
+Dit is de modelregel (R1.2) van dit model, nu met twee delen: plaats en snelheid. Ik zeg erbij dat je de volgorde zelf kiest en die keuze moet kunnen verantwoorden. Hier kiezen we de volgorde die bij de regels van slide 3 hoort.
 -->
 
 ---
@@ -259,10 +259,10 @@ print(round(plaats, 2))
 </style>
 
 <!--
-CONTROLE 3 (0:26 tot 0:27). Doel 2. De twee regels in de lus zijn omgedraaid. Wisbordjes, tegelijk omhoog.
+CONTROLE 3 (0:26 tot 0:27). Doel 2. De twee regels in de lus zijn omgedraaid. Alle wisbordjes gaan tegelijk omhoog.
 Goed is C: de snelheid wordt eerst 9,8 en dan valt de bal 9,8 maal 1 is 9,8 meter. De echte afstand is 4,9: het gewone programma geeft 0 (te laag), dit geeft 9,8 (te hoog).
 Wie A kiest, rekent met het gewone programma. Wie B kiest, rekent het gemiddelde: dat is precies goed, maar de computer middelt niet. Wie D kiest, telt de snelheid twee keer.
-Minder dan 80% goed: samen doorrekenen met de twee vakjes plaats en snelheid.
+Heeft minder dan 80% het goed, dan reken ik het samen door met de twee vakjes plaats en snelheid.
 -->
 
 ---
@@ -301,10 +301,10 @@ print(round(plaats, 2))
 </style>
 
 <!--
-CONTROLE 4 (0:27 tot 0:29). Doel 3. Wisbordjes, tegelijk omhoog.
+CONTROLE 4 (0:27 tot 0:29). Doel 3. Alle wisbordjes gaan tegelijk omhoog.
 Goed is D: 1000 stappen van 0,001 seconde. Dan volgt dt = 1 gedeeld door 1000 vanzelf uit regel 3.
 Wie A kiest, past alleen de tijdstap aan: de lus blijft 10 keer draaien en de bal valt maar 0,01 seconde. Wie B kiest, verandert de zwaartekracht. Wie C kiest, krijgt een foutmelding: range wil een geheel getal. (Python 3.11+: TypeError: 'float' object cannot be interpreted as an integer.)
-Minder dan 80% goed: terug naar slide 9, klik 2 en 3: waar komt de tijdstap vandaan?
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 9, klik 2 en 3, en vraag ik: waar komt de tijdstap vandaan?
 -->
 
 ---
@@ -325,26 +325,26 @@ clicks: 3
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:29 tot 0:34). Doel 2. Werkblad opdracht 1b: de tabel voor de maan.
 Snelheid na elke stap: 0,4, 0,8, 1,2, 1,6 (elke stap erbij: 1,6 keer 0,25 is 0,4).
-Ik doe: stap 1. "Plaats: oude snelheid 0 keer 0,25 is 0. Daarna de snelheid: 0 plus 0,4." Klik 1.
-Wij doen: stap 2 in tweetallen. Plaats is 0 plus 0,4 keer 0,25 is 0,1. Snelheid 0,8. Klik 2.
-Jij doet: stap 3 alleen. Plaats is 0,1 plus 0,8 keer 0,25 is 0,3. Snelheid 1,2. Getal op het wisbordje, tegelijk omhoog (CONTROLE 5). Klik 3.
-Fouten: 0,4 of 0,6 (de nieuwe snelheid gebruikt voor de plaats: 0,1 + 1,2 maal 0,25 is 0,4), 1,2 (de snelheid in plaats van de plaats).
-Minder dan 80% goed: stap 3 klassikaal, met een tabel met vier kolommen (stap, plaats, snelheid).
+Ik doe: stap 1. "Plaats: oude snelheid 0 keer 0,25 is 0. Daarna de snelheid: 0 plus 0,4." Dan klik ik (klik 1).
+Wij doen: stap 2 in tweetallen. Plaats is 0 plus 0,4 keer 0,25 is 0,1. Snelheid 0,8. Dan klik ik (klik 2).
+Jij doet: stap 3 alleen. Plaats is 0,1 plus 0,8 keer 0,25 is 0,3. Snelheid 1,2. Iedereen zet het getal op het wisbordje en houdt het tegelijk omhoog (CONTROLE 5). Dan klik ik (klik 3).
+Veelgemaakte fouten: 0,4 of 0,6 (de leerling gebruikt de nieuwe snelheid voor de plaats: 0,1 + 1,2 maal 0,25 is 0,4), 1,2 (de snelheid in plaats van de plaats).
+Heeft minder dan 80% het goed, dan doe ik stap 3 klassikaal, met een tabel met vier kolommen (stap, plaats, snelheid).
 Eindresultaat na stap 4: 0,6 meter. Echt: 0,8. Dezelfde fout als op de aarde.
 -->
 
 ---
 
-# Nu jij: werk alleen verder op het werkblad
+# Werk nu zelf verder op het werkblad
 
 - Havo: 2a, 2b, 3
 - Vwo: 2a, 2b, 4a, 4c
-- Eerste twee minuten: geen hulp
+- De eerste twee minuten geen hulp
 - Vast? Hulpkaart, dan buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Eerst opdracht 1 afmaken. Klaar? Opdracht 6. Thuis: opdracht 5.
+Maak eerst opdracht 1 af. Klaar? Dan opdracht 6. Thuis maak je opdracht 5.
 
 </div>
 
@@ -353,13 +353,13 @@ Eerst opdracht 1 afmaken. Klaar? Opdracht 6. Thuis: opdracht 5.
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 5 voor ongeveer 80% goed ging; anders doe ik eerst opdracht 1 klassikaal.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 5 doe je thuis) en klaar (opdracht 6).
-Wie bij controle 5 onder de balk bleef, werkt eerst met mij aan opdracht 1b. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?". De les kan helemaal op papier met een rekenmachine; opdracht 5 (Python) is huiswerk, omdat het opstarten van de computer anders de tijd opeet.
-Klaar? Opdracht 6.
+Wie bij controle 5 onder de 80% bleef, werkt eerst met mij aan opdracht 1b. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?". De les kan helemaal op papier met een rekenmachine; opdracht 5 (Python) is huiswerk, omdat het opstarten van de computer anders de tijd opeet.
+Wie klaar is, doet opdracht 6.
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Tijdstap 10 keer kleiner: effect op stappen en fout?
 2. `g = 1.6`, 2 stappen in 1 s: plaats na stap 2?
@@ -367,7 +367,7 @@ Klaar? Opdracht 6.
 4. Wat snap je nog niet helemaal?
 
 <!--
-EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:45 tot 0:49). Ze schrijven het op een briefje met hun naam en leveren dat bij de deur in.
 Antwoorden: 1. Tien keer zoveel stappen, ongeveer tien keer kleinere fout. 2. Snelheid na stap 1: 1,6 maal 0,5 is 0,8; plaats na stap 1 is 0; plaats na stap 2 is 0 plus 0,8 maal 0,5 is 0,4. 3. Regel 2: stappen = 100.
 Doel 1 is vraag 1, doel 2 vraag 2, doel 3 vraag 3. Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan reken ik aan het begin van R1.4 eerst één stap van de maan op het bord voor.
 -->

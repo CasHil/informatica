@@ -28,7 +28,7 @@ clicks: 1
 
 <!--
 VOORKENNIS (0:00 tot 0:02). Ophalen uit S.2, de robot op het rooster.
-Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Wie A kiest, denkt dat een robot meedenkt zoals een mens. Vraag: "Wat deed de robot vorige les met het foute stappenplan van Sam? Zei hij er iets van?"
 Brug: "Vandaag is de robot een echte computer. Jullie schrijven het stappenplan."
 Tweede vraag mondeling, uit S.1: "Hoe loste de computer de puzzel met de wolf, de geit en de kool op?" (hij probeerde volgens vaste stappen alles, zonder de puzzel te begrijpen). Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
@@ -79,7 +79,7 @@ Wisbordjes omhoog met de volgorde. Goed is B D E A C.
 
 <!--
 ONTDEKKEN (0:06 tot 0:10). Bedien deze slide in het venster dat de klas ziet.
-Ronde 1: ik klik de volgorde aan die de meeste bordjes laten zien (B D E A C). Voor ik op "Voer uit" klik, voorspelt de klas: "Wat staat er straks op de eerste regel van het scherm? Schrijf het precies op." Ik zeg waar ze op moet letten: wat er in de code staat en niet op het scherm komt. Dan uitvoeren.
+Ronde 1: ik klik de volgorde aan die de meeste bordjes laten zien (B D E A C). Voordat ik op "Voer uit" klik, voorspelt de klas: "Wat staat er straks op de eerste regel van het scherm? Schrijf het precies op." Ik zeg waarop de klas moet letten: wat er wel in de code staat en niet op het scherm komt. Dan uitvoeren.
 Vraag: "Wat staat er wel in de code en niet op het scherm?" (print, haakjes, aanhalingstekens) Een leerling verklaart het verschil.
 Ronde 2 (Opnieuw): ik klik een foute volgorde aan, bijvoorbeeld C A E D B. "Geeft de computer een foutmelding?" Uitvoeren: nee, hij zet de mop gewoon door elkaar neer.
 Vraag: "Waarom verbetert de computer de volgorde niet?" Een leerling zegt het in eigen woorden.
@@ -138,7 +138,7 @@ const stappen1 = [
 
 <!--
 UITLEG stap 1 en VOORDOEN (0:12 tot 0:16). Eén nieuw idee: de computer voert regel voor regel uit, van boven naar beneden, en print zet tekst op het scherm.
-Ik speel de computer en denk hardop. Voor elke klik: "Wat komt er nu bij op het scherm?"
+Ik speel de computer en denk hardop. Voor elke klik vraag ik: "Wat komt er nu bij op het scherm?"
 Klik 1: "Ik ben de computer. Ik begin altijd bovenaan, bij regel 1. Er staat print. Dat betekent: zet iets op het scherm. Wat? Alles tussen de aanhalingstekens. De aanhalingstekens zelf laat ik weg: die vertellen mij alleen waar de tekst begint en waar hij ophoudt."
 Klik 2: "Regel 1 is klaar. Ik kijk niet vooruit en niet terug, ik ga één regel omlaag. Weer print. Ik begin op een nieuwe regel op het scherm."
 Klik 3: "Eén omlaag. Hetzelfde werk. Daarna is er geen regel meer, dus ik stop."
@@ -163,7 +163,7 @@ CONTROLE 1 (0:16 tot 0:18). Wisbordjes, tegelijk omhoog. Goed: B.
 A: de leerling denkt dat de computer er iets logisch van maakt. Terug naar de stroken: de foute volgorde gaf ook geen foutmelding.
 C: de leerling denkt dat de aanhalingstekens bij de tekst horen. Terug naar slide 8, klik 1.
 D: de leerling weet nog niet dat elke print op een nieuwe regel begint.
-Heeft minder dan 80% het goed, laat dan nog één voorbeeld op het bord zien (print("A") en print("B")) voordat ik verder ga.
+Heeft minder dan 80% het goed, dan laat ik nog één voorbeeld op het bord zien (print("A") en print("B")) voordat ik verder ga.
 -->
 
 ---
@@ -238,7 +238,7 @@ Wat krijg je dan wel? Een foutmelding. Die staat op de volgende slide.
 clicks: 3
 ---
 
-# Een foutmelding vertelt waar en wat
+# Een foutmelding zegt waar en wat er mis is
 
 <FoutLezen />
 
@@ -294,7 +294,7 @@ CONTROLE 3 (0:26 tot 0:28). Schrijf op je wisbordje: het regelnummer en het teke
 Goed: regel 3, een haakje sluiten.
 Wie regel 4 schrijft, kijkt naar de code en niet naar de melding: wijs "line 3" aan.
 Wie "aanhalingsteken" schrijft, leest de laatste regel niet: "( was never closed" gaat over een haakje.
-Heeft minder dan 80% het goed, ga dan terug naar de vorige slide en lees de drie stappen nog eens hardop.
+Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide en lees ik de drie stappen nog eens hardop.
 Let op bij Python 3.9 en ouder: daar meldt Python deze fout pas een regel later (line 4, "invalid syntax"). Vandaar: "in die regel of vlak daarvoor."
 -->
 
@@ -391,7 +391,7 @@ print("Sam")
 <div>
 
 1. Wat komt er op het scherm?
-2. Ander programma. Python zegt: `line 4`, `unterminated string`. Wat doe je?
+2. In een ander programma meldt Python `line 4`, `unterminated string`. Wat doe je?
 3. Schrijf één regel code die `Ik ben Noor` laat zien.
 
 </div>

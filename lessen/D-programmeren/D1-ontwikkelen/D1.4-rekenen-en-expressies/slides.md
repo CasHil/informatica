@@ -157,7 +157,7 @@ UITLEG stap 2 en CONTROLE 2 (0:14 tot 0:17). Eén nieuw idee: delen met één sc
 Per rij: de klas schrijft de voorspelling op, omhoog, dan klikken.
 De verrassing zit in rij 2: 6 / 2 is 3.0, niet 3. Vraag: "Welk type is 3.0?" Een float, dat weten ze uit D1.3.
 Regel om te onthouden: / geeft altijd een float, ook als het precies uitkomt. // geeft bij hele getallen een int.
-Had minder dan 80% rij 2 goed? Dan één extra som op het wisbordje voor ik doorga: wat print print(10 / 5)? Goed is 2.0, met een punt.
+Had minder dan 80% rij 2 goed? Dan één extra som op het wisbordje voordat ik doorga: wat print print(10 / 5)? Goed is 2.0, met een punt.
 Bewust nog niet: negatieve getallen bij // en %, delen door nul.
 -->
 
@@ -165,7 +165,7 @@ Bewust nog niet: negatieve getallen bij // en %, delen door nul.
 clicks: 3
 ---
 
-# Keer is één sterretje, een macht twee
+# Keer schrijf je met één sterretje, macht met twee
 
 <Voorspel :rijen="[
   { code: '6 * 7', uit: '42', bij: '6 keer 7' },
@@ -322,7 +322,7 @@ Klaar? Opdracht 7 of 8. Thuis: 6.
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 en 5 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is en opdracht 6 doe je thuis) en klaar (opdracht 7 of 8).
-Wie bij controle 4 of 5 onder de balk zat, werkt eerst met mij aan opdracht 3. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?"
+Wie bij controle 4 of 5 onder de 80% zat, werkt eerst met mij aan opdracht 3. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?"
 Opdracht 3 is op de computer: het programma van de filmmarathon. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Veel gezien: / gebruiken waar // moet, en int() vergeten bij de invoer.
 Huiswerk: havo maakt opdracht 4 af, vwo opdracht 5b en 5c. Opdracht 6 is voor iedereen. Opdracht 7 en 8 zijn extra.

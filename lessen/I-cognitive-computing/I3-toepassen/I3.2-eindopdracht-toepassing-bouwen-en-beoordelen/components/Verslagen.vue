@@ -11,7 +11,7 @@ import { useSlideContext } from '@slidev/client'
 const rijen = [
   { naam: 'Eerlijke test', a: 'Score: 98%.', b: 'Score: 98% op mijn tekeningen (trainingsdata), 71% op die van een ander tweetal (testdata).' },
   { naam: 'Fouten verklaard', a: 'Het model herkent letters.', b: 'Het ziet een T in een L die in het midden staat: daar had het nooit een voorbeeld van.' },
-  { naam: 'Data genoemd', a: 'Ik heb het model getraind.', b: '14 tekeningen, alle door ons tweetal gemaakt, geen enkele schuin of dik.' },
+  { naam: 'Data genoemd', a: 'Ik heb het model getraind.', b: 'Veertien tekeningen, alle door ons tweetal gemaakt, geen enkele schuin of dik.' },
   { naam: 'Grens benoemd', a: 'Het werkt altijd.', b: 'Bij twijfel zegt het programma: weet ik niet. Dan kijkt een mens.' },
 ]
 const { $clicks } = useSlideContext()

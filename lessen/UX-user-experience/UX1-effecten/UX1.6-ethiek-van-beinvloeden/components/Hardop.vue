@@ -34,7 +34,7 @@ const ontwerpen: Ontwerp[] = [
     kop: 'Bedtijdherinnering',
     tekst: 'Wil je elke avond een herinnering?',
     knoppen: [{ t: 'Ja, graag' }, { t: 'nee', klein: true }],
-    zegt: 'Ik maak Nee klein, zodat je hem mist.',
+    zegt: 'Ik maak Nee klein, zodat je hem over het hoofd ziet.',
     werkt: false,
   },
   {

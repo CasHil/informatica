@@ -167,7 +167,7 @@ Havo: 4 + 3 + 5 = 12 minuten. Vwo: 3 + 3 + 6 = 12 minuten. Wie bij vwo opdracht 
 
 Huiswerk: havo ongeveer 12 minuten (opdracht 4b vraag 3 en 4c, opdracht 6, plus wat van opdracht 3 af is). Vwo ongeveer 25 minuten (3, 4b vraag 3 en 4c, 5 afmaken, 6).
 
-Ik loop eerst langs de leerlingen die bij moment 2 of 3 twijfelden. Wie bij moment 3, 4 of 5 onder de balk zat, werkt de eerste minuten met mij aan opdracht 2, de makkelijkste, en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 en 4 vraag ik "Hoe controleer je dat?", bij opdracht 3 en 5 "Wat is je volgende stap?".
+Ik loop eerst langs de leerlingen die bij moment 2 of 3 twijfelden. Wie bij moment 3, 4 of 5 onder de 80% zat, werkt de eerste minuten met mij aan opdracht 2, de makkelijkste, en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 en 4 vraag ik "Hoe controleer je dat?", bij opdracht 3 en 5 "Wat is je volgende stap?".
 
 ## Afsluiting (exit-ticket)
 

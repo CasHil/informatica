@@ -94,7 +94,7 @@ Ik zeg tot slide 6 niets over pakketjes, routers of lagen. Vragen die helpen: "H
 
 | Klik | Wat ik zeg |
 | --- | --- |
-| 1 | "Dit liggen er: 4, 2 en 1. Hoe ze aankwamen zegt niets over de volgorde van de zin. Ik leg ze eerst op nummer." |
+| 1 | "Dit heb ik: 4, 2 en 1. Hoe ze aankwamen zegt niets over de volgorde van de zin. Ik leg ze eerst op nummer." |
 | 2 | "Nu kijk ik welk vakje leeg is. Vakje 3. Stuk 3 mist. Ik ga nog niet lezen, want de zin zou niet kloppen." |
 | 3 | "Ik stuur Sam een bericht: stuur stuk 3 opnieuw. Alleen dat ene stuk, niet alles." |
 | 4 | "Stuk 3 is er. Alle vier de vakjes zijn vol." |
@@ -124,7 +124,7 @@ Wat de foute antwoorden betekenen:
 - Moment 1, antwoord B: leest "Van" niet; Van staat er wel op. Laat de buitenkant opnoemen.
 - Moment 1, antwoord C: denkt aan geheimhouding in plaats van aan wat er op de buitenkant moet staan. Terug naar slide 8.
 - Moment 1, antwoord D: verwart aankomen met compleet zijn. Aankomen kan altijd, maar Yara weet niet of alles er is.
-- Moment 2, antwoord A: vertrouwt op gokken. Vraag: "Zou je raden bij ik kook ..?" Een raad kan fout zijn.
+- Moment 2, antwoord A: vertrouwt op gokken. Vraag: "Zou je raden bij ik kook ..?" Een gok kan fout zijn.
 - Moment 2, antwoord B: leest door ondanks het gat, de zin klopt dan niet meer (zie opdracht 2c).
 - Moment 2, antwoord C: stuurt te veel opnieuw. Alleen wat mist.
 - Moment 3, antwoord A: denkt dat de app dat doet. De app maakt het bericht, meer niet.
@@ -171,7 +171,7 @@ Wie bij moment 3 of 4 fout had, werkt de eerste minuten met mij aan opdracht 1e 
 3. Noem de vier netwerklagen en één klus. (doel 3)
 4. Wat snap je nog niet helemaal?
 
-Na de les noteer ik per antwoord het percentage. Vraag 2: alleen stuk 2 opnieuw vragen … % goed, alles opnieuw … %, raden of doorlezen … %, anders … %. Is minder dan 80% goed bij vraag 2, dan stel ik aan het begin van E1.7 bij de ophaalvraag één extra mondelinge vraag: "Een stuk mist. Wat vraagt de ontvanger opnieuw?" Is vraag 3 onder de 80%, dan vraag ik er in E1.7 één keer om de vier lagen te noemen.
+Na de les noteer ik per antwoord het percentage. Vraag 2: alleen stuk 2 opnieuw vragen … % goed, alles opnieuw … %, raden of doorlezen … %, anders … %. Is bij vraag 2 minder dan 80% goed, dan stel ik aan het begin van E1.7 bij de ophaalvraag één extra mondelinge vraag: "Een stuk mist. Wat vraagt de ontvanger opnieuw?" Is vraag 3 onder de 80%, dan vraag ik er in E1.7 één keer om de vier lagen te noemen.
 
 Slide 19 is de vooruitblik: in het spel kozen tussenstations zelf een buur. Hoe doet een echte router dat, en hoe ziet een adres er echt uit? E1.7 gaat daar over.
 

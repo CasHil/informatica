@@ -29,8 +29,8 @@ Schrijf de letter op je wisbordje.
 
 <!--
 VOORKENNIS (0:00 tot 0:02). Ophalen uit S.2, de les over het stappenplan aan het begin van het jaar: de robot op het raster.
-Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
-Goed is B: een van de drie opdrachten die hij kent, op één manier uit te voeren.
+Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
+Goed is B: een van de drie opdrachten die de robot kent, en die kan hij maar op één manier uitvoeren.
 Wie A kiest, denkt dat de robot weet waar hij heen moet. Wie C kiest, ziet niet dat "een stukje" op meer manieren kan. Wie D kiest, is het huisje vergeten: de robot vult nooit iets in.
 Mondeling: "Hoe heette zo'n lijst met opdrachten?" Een stappenplan. "En als de computer het uitvoert?" Een programma.
 Mondeling, uit D1.7, een traceervraag: i = 0, dan while i < 3 met i = i + 1 erin. "Welke waarde heeft i als de lus stopt?" Drie. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Wie 2 of 4 zegt, loopt een while-lus nog niet goed na.
@@ -84,10 +84,10 @@ We rekenen met munten van 5 cent en hoger: bij de kassa in Nederland wordt conta
 ONTDEKKEN (0:04 tot 0:11). Drie minuten schrijven. Ik zeg NIET "voor elk bedrag": dat moeten ze zelf merken.
 Daarna ben ik de kassa (4 minuten). "Er komt een nieuwe klant. Die krijgt 140 cent terug." Ik voer het plan van een tweetal letterlijk uit op het bord.
 "Geef 50, 20, 10, 5": ik geef 85 cent. "Maar de klant krijgt 140." Werkt alleen voor 85.
-"Pak de grootste munt": ik pak 2 euro. Te veel. Er mist "die past".
+"Pak de grootste munt": ik pak 2 euro. Te veel. Er staat niet bij dat de munt moet passen.
 Een plan zonder einde: na 100, 20, 20 blijf ik bij de la staan. "Er staat nergens wanneer ik moet ophouden."
 Een plan dat werkt: 100, 20, 20. "Werkt het ook voor 35?" 20, 10, 5.
-Loopt de les uit: maar één plan uitvoeren.
+Loopt de les uit, dan voer ik maar één plan uit.
 -->
 
 ---
@@ -159,10 +159,10 @@ Je doet precies wat er op de shampoofles staat.
 
 <!--
 CONTROLE 1 (0:16 tot 0:18). Wisbordjes, tegelijk omhoog. Doel 1.
-Goed is C. Vraag: "Welke eis mist?" Het stopt niet.
-Wie A of B kiest, vult zelf een einde in. Precies wat de robot nooit doet.
-Wie D kiest, zoekt een andere fout ("wat is inwrijven?"). Dat klopt, maar het grote probleem is dat nergens staat wanneer je stopt.
-Minder dan 80% goed: "Waar staat wanneer je ophoudt?" Vergelijk het met stap 2 van het wisselgeld, zo meteen.
+Goed is C. Vraag: "Welke eis ontbreekt?" Het stopt niet.
+Wie A of B kiest, bedenkt zelf een einde. Dat doet de robot nooit.
+Wie D kiest, zoekt een andere fout ("wat is inwrijven?"). Dat klopt, maar het grootste probleem is dat nergens staat wanneer je stopt.
+Heeft minder dan 80% het goed, dan vraag ik: "Waar staat wanneer je ophoudt?" Ik vergelijk het met stap 2 van het wisselgeld, zo meteen.
 -->
 
 ---
@@ -178,7 +178,7 @@ UITLEG stap 2 en VOORDOEN, hardop denken (0:18 tot 0:23). Eén nieuw idee: een a
 "Hoeveel moet er nog terug?" "Welke munt heb ik in mijn hand?" "Past hij?"
 Vanaf klik 4 zegt de klas de vragen mee en voorspelt het antwoord voor ik klik. Waarop de klas let: de munt in mijn hand en of hij past. Na klik 8 verklaart een leerling waarom 20 twee keer wordt gegeven.
 Klik 7: na een munt die paste, probeer ik dezelfde munt nog een keer. Daarom kan 20 twee keer.
-Klik 8: stap 2 is de rem. Zonder die stap stopt het algoritme nooit.
+Klik 8: stap 2 zorgt dat het algoritme stopt. Zonder die stap stopt het nooit.
 Daarna: zo komt het in een spoortabel, één regel per klik. Dat is werkblad opdracht 1.
 -->
 
@@ -194,7 +194,7 @@ clicks: 1
 CONTROLE 2 (0:23 tot 0:25). Doel 2. Sporen in het hoofd, wisbordjes tegelijk omhoog.
 Goed is A: 2 euro en 1 euro passen niet, 50 past (nog 25), 50 past niet, 20 past (nog 5), 20 en 10 passen niet, 5 past.
 Wie B kiest, pakt na 50 meteen de volgende munt. Wie C kiest, begint niet bij de grootste. Wie D kiest, verzint een munt die er niet is.
-Minder dan 80% goed: terug naar de vorige slide, klik 2 tot en met 4, met de drie vragen.
+Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, klik 2 tot en met 4, met de drie vragen.
 -->
 
 ---
@@ -217,7 +217,7 @@ Schrijf de uitvoer op je wisbordje.
 BEGELEIDE INOEFENING en CONTROLE 3 (0:25 tot 0:28). De tabel heeft de kolommen van het voordoen: nog terug, munt in de hand, past hij?, gegeven. Regel 1 en 2 vul ik op het bord in, de klas zegt voor. Regel 3 en 4 in tweetallen, de rest alleen.
 Klik: de uitvoer op het wisbordje. Goed: 100, 50, 20, 20.
 Wie 100, 50, 20, 10 schrijft, probeert 20 maar één keer. Wie 200 heeft, vergelijkt niet of de munt past.
-Minder dan 80% goed: de tabel samen afmaken, zelfstandig werken inkorten.
+Heeft minder dan 80% het goed, dan maken we de tabel samen af en kort ik het zelfstandig werken in.
 -->
 
 ---
@@ -226,16 +226,16 @@ clicks: 1
 
 # Sam schreef: geef 50, 20, 10 en 5
 
-Welke eis mist? Schrijf er een bedrag bij waarbij het misgaat.
+Welke eis ontbreekt? Schrijf een bedrag op waarbij het misgaat.
 
-<Keuze :opties="['Elke stap is precies', 'Het werkt voor elke invoer', 'Het stopt altijd', 'Er mist niets']" :goed="1" />
+<Keuze :opties="['Elke stap is precies', 'Het werkt voor elke invoer', 'Het stopt altijd', 'Er ontbreekt niets']" :goed="1" />
 
 <!--
 CONTROLE 4 (0:28 tot 0:30). Doel 1. Letter en bedrag op het wisbordje.
 Goed is B, met elk bedrag dat niet 85 is (bijvoorbeeld 140: het plan geeft 85).
 Wie A kiest, vindt het vaag. Het is juist heel precies, alleen voor één bedrag.
 Wie C kiest: het stopt wel, na vier munten. Wie D kiest, test alleen met 85.
-Minder dan 80% goed: Sams plan op het bord uitvoeren voor 140.
+Heeft minder dan 80% het goed, dan voer ik Sams plan op het bord uit voor 140.
 -->
 
 ---
@@ -261,7 +261,7 @@ def wisselgeld(bedrag):
 <!--
 UITLEG stap 3 (0:30 tot 0:34). Eén nieuw idee: een programma is een algoritme in een programmeertaal. Bij elke klik vraag ik: "Welke stap in woorden is dit?"
 Klik 1, regel 2 en 4: stap 1. "De munten staan in een lijst, van groot naar klein. Index 0 is de grootste."
-Klik 2, regel 5: stap 2, de rem. Klik 3, regel 6 tot en met 8: stap 3. Klik 4, regel 9 en 10: stap 4. "De volgende munt is de volgende index."
+Klik 2, regel 5: stap 2, de stopvoorwaarde. Klik 3, regel 6 tot en met 8: stap 3. Klik 4, regel 9 en 10: stap 4. "De volgende munt is de volgende index."
 Klik 5, regel 11: de uitvoer.
 "Het algoritme is het idee. Het programma is één manier om het op te schrijven."
 -->
@@ -307,7 +307,7 @@ def wisselgeld(bedrag):
 CONTROLE 5 (0:34 tot 0:36). Doel 3. Wisbordjes, tegelijk omhoog.
 Goed is D: i = i + 1, de volgende index in de lijst.
 Wie A kiest, wijst stap 1 aan (i = 0, de grootste munt). Wie B kiest, de vraag of hij past. Wie C kiest, het aftrekken.
-Minder dan 80% goed: de vorige slide nog een keer; de klas zegt bij elke groep regels de stap.
+Heeft minder dan 80% het goed, dan laat ik de vorige slide nog een keer zien en zegt de klas bij elke groep regels de stap.
 -->
 
 ---
@@ -328,10 +328,10 @@ Alleen. Klaar? Opdracht 6. Ik kijk mee.
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 4 en 5 goed gingen. Anders opdracht 2a klassikaal en korter zelfstandig werken.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Ik begin pas als controle 4 en 5 goed gingen. Anders doe ik opdracht 2a klassikaal en werkt de klas korter zelfstandig.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 6).
 Alles op papier. Opdracht 4d is huiswerk op de computer, vwo ook opdracht 5.
-Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2a.
+Wie bij controle 4 of 5 een fout had, werkt eerst met mij aan opdracht 2a.
 Ik loop eerst langs wie bij de wisbordjes twijfelde. Bij opdracht 2: "Kun je deze stap op twee manieren uitvoeren?"
 -->
 
@@ -339,7 +339,7 @@ Ik loop eerst langs wie bij de wisbordjes twijfelde. Bij opdracht 2: "Kun je dez
 
 # Laat zien wat je meeneemt
 
-1. Begin bij 50, trek steeds 3 af, stop bij 0. Algoritme?
+1. Begin bij 50, trek steeds 3 af, stop bij 0. Is dit een algoritme?
 2. Welke munten geeft de kassa bij 160 cent?
 3. Wat snap je nog niet helemaal?
 

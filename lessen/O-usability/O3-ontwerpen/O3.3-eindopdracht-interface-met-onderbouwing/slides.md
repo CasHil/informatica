@@ -28,7 +28,7 @@ clicks: 1
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit O3.2.
-Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is A. Wie B kiest, haalt het aantal testers erbij: de verwachting verandert dat niet. Wie C kiest, ziet de verwachting als een regel van de docent en niet als een manier om te leren. Wie D kiest, denkt dat opschrijven het ontwerp verbetert; het maakt alleen de test bruikbaar.
 Vervolgvraag, mondeling: "Wat gebeurt er met een verwachting die niet klopte?" (je leert iets: het model of het ontwerp moet anders; dat staat in je onderbouwing).
 Tweede vraag mondeling, uit O1.3 (een eerdere unit): "Wat zegt de wet van Hick over een menu met meer links?" (meer keuzes, dus langer kiezen). Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
@@ -44,9 +44,9 @@ clicks: 2
 <Bewijs />
 
 <!--
-ONTDEKKEN (0:03 tot 0:06). Vier uitspraken over dezelfde knop, door elkaar, met de letters A tot en met D. Eerst wisbordje: schrijf de vier letters van sterkst naar zwakst. Ik tel op het bord hoe de klas ordent.
-Klik 1: de rijen schuiven. Sterkst is B (model, test en aanpassing), dan D (model en test), dan A (alleen model), zwakst C (mening). Vraag: "Waarom staat C onderaan?" (niemand kan het nakijken).
-Klik 2: "Elke laag kan de lezer nakijken. Een mening kan dat niet." Vraag: "Welke laag kost de ontwerper meer werk?" (de test).
+ONTDEKKEN (0:03 tot 0:06). Vier uitspraken over dezelfde knop, door elkaar, met de letters A tot en met D. Eerst schrijft de klas op het wisbordje de vier letters van sterkst naar zwakst. Ik tel op het bord hoe de klas ordent.
+Klik 1: de rijen schuiven. Sterkst is B (model, test en aanpassing), dan D (model en test), dan A (alleen model), zwakst C (mening). Ik vraag: "Waarom staat C onderaan?" (niemand kan het nakijken).
+Klik 2: "Elke laag kan de lezer nakijken. Een mening kan dat niet." Ik vraag: "Welke laag kost de ontwerper meer werk?" (de test).
 De klas let op welke laag je kunt nakijken. Een leerling, door mij gekozen met een naamstokje, verklaart waarom B bovenaan staat en C onderaan.
 Ik zeg niets over de woorden onderbouwing of dossier; die komen op de volgende slide.
 -->
@@ -104,7 +104,7 @@ Klik 1: "Het model in eigen woorden. Niet alleen 'Fitts', maar wat Fitts voorspe
 Klik 2: "De verwachting uit mijn tabel, en wat de test liet zien. Hier klopte hij niet. Dat schrijf ik gewoon op."
 Klik 3: "Wat het betekent. Dit is het belangrijkste deel: ik leg uit wat een niet-kloppende verwachting me vertelt. Hier: mijn model voorspelde de knoppen goed, maar de fout zat op scherm 1. En ik zeg wat ik daarom verander."
 Verbinding: ik zeg hardop dat de vier delen drie onderdelen samenbrengen: het model uit O1, de uitslag uit het onderzoek van O2, de keuze en versie 2 uit het ontwerp van O3.
-Wat niet: geen nieuwe modellen, geen statistiek (O2.4 voor vwo).
+Wat er niet bij komt: nieuwe modellen en statistiek (O2.4 voor vwo).
 -->
 
 ---
@@ -118,7 +118,7 @@ clicks: 1
 <!--
 CONTROLE 1 (0:11 tot 0:12). Doel 1. Wisbordjes, tegelijk omhoog.
 Goed is D: een mening is geen laag die je kunt nakijken. Wie A, B of C kiest, haalt een onderdeel weg dat de onderbouwing juist sterk maakt: vraag welke laag de lezer kan nakijken.
-Als het tegenvalt: slide 3 terug en laat C zien. Dan één onderbouwing van een leerling klassikaal doorlopen met de vier zinnen.
+Valt het tegen, dan ga ik terug naar slide 3 en laat ik C zien. Daarna lopen we één onderbouwing van een leerling klassikaal door, met de vier zinnen.
 -->
 
 ---
@@ -131,9 +131,9 @@ Als het tegenvalt: slide 3 terug en laat C zien. Dan één onderbouwing van een 
 - Je logboek, ingevuld
 
 <!--
-DE OPDRACHT (0:12 tot 0:14). Het werkblad van O3.3 heeft de onderbouwing per keuze (havo drie, vwo vier), de terugblik en het logboek. De leerlingen werken alleen: het ontwerp en de test zijn van het tweetal, de onderbouwing is van jou. Ze mogen de uitslag en de matrix uit het gedeelde dossier gebruiken; de zinnen schrijft ieder zelf.
+DE OPDRACHT (0:12 tot 0:14). Het werkblad van O3.3 heeft de onderbouwing per keuze (havo drie, vwo vier), de terugblik en het logboek. De leerlingen werken zelfstandig: het ontwerp en de test zijn van het tweetal, de onderbouwing is van jou. Ze mogen de uitslag en de matrix uit het gedeelde dossier gebruiken; de zinnen schrijft ieder zelf.
 Mijlpalen: wie mijlpaal 3 of 4 van O3.2 nog niet heeft afgetekend, meldt zich bij mij. Dat doe ik tijdens het schrijven; ik stel bij elk tweetal één vraag.
-Levering: werkblad en dossier aan het eind van de les, bij mij. Wat nog niet af is, mag tot de afgesproken dag; dat bepaalt het PTA van de school.
+Inleveren: werkblad en dossier aan het eind van de les, bij mij. Wat nog niet af is, mag tot de afgesproken dag; dat bepaalt het PTA van de school.
 -->
 
 ---
@@ -155,17 +155,17 @@ Eigen werk: ontwerp, notities en zinnen zijn van jullie. Mag je hulp gebruiken, 
 # Schrijf de onderbouwing van twee keuzes
 
 - Onderbouwing 1 en 2 op het werkblad
-- Alleen; eerste twee minuten geen hulp
+- De eerste twee minuten werk je zonder hulp
 - Vast? Hulpkaart, dan buur, dan ik
 - Klaar? Volgende keuze. Ik kijk mee
 
 <Timer :minuten="13" />
 
 <!--
-SCHRIJVEN 1 (0:15 tot 0:28). Alleen. Begin pas als controle 1 goed ging. Ik zeg de zes punten: wat (onderbouwing 1 en 2; havo schrijft er in totaal drie, vwo vier), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik; de zinnen schrijf je zelf), het werk (ik teken af; aan het eind lever je dossier en werkblad in) en klaar (de volgende keuze en de rubric). Ik teken af (mijlpaal 3 en 4 van O3.2) en stel mijn korte vragen. Wie klaar is met twee keuzes, gaat door met de volgende.
-Controleer zelf (op het werkblad): staat het model in eigen woorden, heeft de verwachting een getal, staat er wat de test liet zien (ook als hij niet klopt), en staat er wat het betekent?
+SCHRIJVEN 1 (0:15 tot 0:28). Zelfstandig schrijven. Begin pas als controle 1 goed ging. Ik zeg de zes punten: wat (onderbouwing 1 en 2; havo schrijft er in totaal drie, vwo vier), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik; de zinnen schrijf je zelf), het werk (ik teken af; aan het eind lever je dossier en werkblad in) en klaar (de volgende keuze en de rubric). Ik teken af (mijlpaal 3 en 4 van O3.2) en stel mijn korte vragen. Wie klaar is met twee keuzes, gaat door met de volgende.
+De leerlingen controleren zelf (op het werkblad): staat het model in eigen woorden, heeft de verwachting een getal, staat er wat de test liet zien (ook als hij niet klopt), en staat er wat het betekent?
 Havo: elke keuze vier zinnen. Vwo: ook bij elke keuze wat twee testers niet kunnen zeggen.
-Ik loop eerst langs de leerlingen die mijlpaal 3 of 4 nog niet hebben. Wie bij controle 1 onder de balk zat, schrijft eerst met mij de eerste onderbouwing. Ik vraag "Wat is je volgende stap?" en bij de uitslag "Hoe controleer je dat?".
+Ik loop eerst langs de leerlingen die mijlpaal 3 of 4 nog niet hebben. Wie bij controle 1 onder de 80% zat, schrijft eerst met mij de eerste onderbouwing. Ik vraag "Wat is je volgende stap?" en bij de uitslag "Hoe controleer je dat?".
 -->
 
 ---
@@ -179,7 +179,7 @@ clicks: 1
 <!--
 CONTROLE 2 (0:28 tot 0:29). Doel 2. Wisbordjes, tegelijk omhoog.
 Goed is C. Wie A kiest, laat het sterkste deel weg. Wie B of D kiest, legt de schuld buiten het ontwerp: een tester die doet wat hij doet, is data (F1.1).
-Als het tegenvalt: voorbeeld van slide 6 klik 3 samen nalopen en vragen: "Wat vertelt dit je?"
+Valt het tegen, dan lopen we het voorbeeld van slide 6 klik 3 samen na en vraag ik: "Wat vertelt dit je?"
 -->
 
 ---
@@ -195,8 +195,8 @@ Welk niveau krijgt dit bij Onderbouwing?
 <!--
 CONTROLE 3 (0:29 tot 0:30). Doel 1. Wisbordjes, tegelijk omhoog. De rubric staat achterop het werkblad (onderdeel 5).
 Goed is B, niveau 1 (Begin): het model wordt genoemd maar niet uitgelegd, en er is geen koppeling aan de test. Niveau 0 is voor alleen meningen. Niveau 2 vraagt model in eigen woorden, een telbare verwachting en de uitslag.
-Wie C of D kiest, leest "model genoemd" als "model gebruikt". Als het tegenvalt: lees samen niveau 1 en niveau 2 van onderdeel 5.
-Daarna de collegiale check.
+Wie C of D kiest, leest "model genoemd" als "model gebruikt". Valt het tegen, dan lezen we samen niveau 1 en niveau 2 van onderdeel 5.
+Daarna volgt de collegiale check.
 -->
 
 ---
@@ -208,7 +208,7 @@ Daarna de collegiale check.
 Zoek in het werk van je buur drie dingen: een model in eigen woorden, een getal, een uitslag.
 
 <!--
-COLLEGIALE CHECK (0:30 tot 0:34). Tweetal wisselt de werkbladen. Elke lezer geeft twee tips: één wat al sterk is, één wat nog mist (model niet uitgelegd, geen getal, uitslag vergeten, wat het betekent ontbreekt). Dit geeft geen punten; de lezer tekent niets af.
+COLLEGIALE CHECK (0:30 tot 0:34). Tweetal wisselt de werkbladen. Elke lezer geeft twee tips: één over wat al sterk is, één over wat nog ontbreekt (model niet uitgelegd, geen getal, uitslag vergeten, wat het betekent ontbreekt). Dit geeft geen punten; de lezer tekent niets af.
 Ik loop rond en kijk of ze het niveau van de rubric gebruiken. Een tip als "mooi" is geen tip.
 -->
 
@@ -223,7 +223,7 @@ Ik loop rond en kijk of ze het niveau van de rubric gebruiken. Een tip als "mooi
 <Timer :minuten="10" />
 
 <!--
-SCHRIJVEN 2 (0:34 tot 0:44). Doel 3, eerst 1 minuut voordoen, hardop denkend, met de voorbeeldterugblik van Studieplek: "Wat kunnen twee testers niet zeggen? Niet hoe vaak het voorkomt, dus ik schrijf 2 van 2 en geen 100 procent." "Beide testers zitten in mijn klas en kennen de mediatheek al. Over leerlingen die de app niet kennen weet ik niets." "Dan de volgende test, zo concreet dat een ander hem kan doen: vijf testers, de taak boek een plek voor morgen om tien uur, en ik tel hoeveel van de vijf de eerste keer op Kies tikken." Daarna schrijven de leerlingen alleen (9 minuten). De rest van de onderbouwing, daarna de terugblik: wat kunnen twee testers niet zeggen (geen percentage, geen andere gebruikers), wat zou je nu anders doen, welke volgende test (welke taak, hoeveel testers, wat meten) zou het antwoord geven? Dan het logboek.
+SCHRIJVEN 2 (0:34 tot 0:44). Doel 3, eerst 1 minuut voordoen, hardop denkend, met de voorbeeldterugblik van Studieplek: "Wat kunnen twee testers niet zeggen? Niet hoe vaak het voorkomt, dus ik schrijf 2 van 2 en geen 100 procent." "Beide testers zitten in mijn klas en kennen de mediatheek al. Over leerlingen die de app niet kennen weet ik niets." "Dan de volgende test, zo concreet dat een ander hem kan doen: vijf testers, de taak boek een plek voor morgen om tien uur, en ik tel hoeveel van de vijf de eerste keer op Kies tikken." Daarna schrijven de leerlingen zelfstandig (9 minuten). De rest van de onderbouwing, daarna de terugblik: wat kunnen twee testers niet zeggen (geen percentage, geen andere gebruikers), wat zou je nu anders doen, welke volgende test (welke taak, hoeveel testers, wat meten) zou het antwoord geven? Dan het logboek.
 Vwo: de terugblik noemt drie dingen die twee testers niet kunnen zeggen en een volgende test met een meting. Havo: twee dingen en een volgende test.
 Wie klaar is, controleert zijn werk met de rubric achterop het werkblad.
 Ik zeg bij 0:42 dat de laatste twee minuten voor het logboek zijn.

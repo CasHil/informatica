@@ -194,7 +194,7 @@ Wie bij moment 3 of 4 fout had, werkt de eerste minuten met mij aan opdracht 2a 
 3. Hoe krijgt een functie zijn gegevens, en hoe komt de uitkomst terug? (doel 3)
 4. Wat snap je nog niet?
 
-Na de les noteer ik per antwoord het percentage. Vraag 1: 7 … %, 100 … %, anders … %. Vraag 2: goed (`return` en opvangen) … %, alleen `return` … %, anders … %. Vraag 3: goed … %, fout … %. Is minder dan 80% goed bij vraag 1, dan zet ik aan het begin van D1.13 dit programma met de twee kaders op het bord en laat ik een leerling het uitleggen.
+Na de les noteer ik per antwoord het percentage. Vraag 1: 7 … %, 100 … %, anders … %. Vraag 2: goed (`return` en opvangen) … %, alleen `return` … %, anders … %. Vraag 3: goed … %, fout … %. Heeft minder dan 80% vraag 1 goed, dan zet ik aan het begin van D1.13 dit programma met de twee kaders op het bord en laat ik een leerling het uitleggen.
 
 Slide 19 is de vooruitblik: tot nu toe past er in elk vakje één waarde. Wat als je dertig cijfers wilt bewaren?
 

@@ -118,7 +118,7 @@ Op slide 7, 8, 10 en 11 staat boven het programma en daaronder het bestand `gast
 
 | Klik | Regel | Wat ik zeg |
 | --- | --- | --- |
-| 1 | 1 | "open doet het bestand gasten.txt open. Er staat geen modus bij, dus ik ga lezen. Binnen dit blok heet het open bestand: bestand. encoding="utf-8" zet ik er altijd bij." |
+| 1 | 1 | "open opent het bestand gasten.txt. Er staat geen modus bij, dus ik ga lezen. Binnen dit blok heet het geopende bestand: bestand. encoding="utf-8" zet ik er altijd bij." |
 | 2 | 2 | "for loopt door het bestand zoals door een lijst. Elke ronde krijgt regel de volgende regel tekst. Nu de eerste." |
 | 3 | 3 | "Ik print de regel: Sam. Kijk goed naar het scherm. Wat is er anders dan je voorspelde?" |
 | 4 | 2 | "Terug naar boven. De volgende regel van het bestand." |
@@ -141,7 +141,7 @@ De lege regels leg ik hier nog niet uit: "Onthoud ze. Daar is de volgende slide 
 
 Na klik 10: "Dit schrijf je bijna altijd bij lezen: `regel.strip()`."
 
-**Slide 10, 4 minuten: schrijven.** Het bestand bestaat nog niet. Dit is de eerste helft van het antwoord op de highscore-vraag: opschrijven voor het stopt.
+**Slide 10, 4 minuten: schrijven.** Het bestand bestaat nog niet. Dit is de eerste helft van het antwoord op de highscore-vraag: opschrijven voordat het stopt.
 
 | Klik | Regel | Wat ik zeg |
 | --- | --- | --- |
@@ -181,7 +181,7 @@ Doel 1 (uitleggen waarom een bestand blijft en een variabele niet) controleer ik
 
 **Begeleide inoefening (slide 13, 6 minuten), werkblad opdracht 1.** Een bestand `boodschappen.txt` met drie regels: brood, kaas, appels. Op papier.
 
-- 1a: lezen en printen met een streepje ervoor. Ik speel de computer op het bord, de klas zegt voor (ik doe, jullie helpen).
+- 1a: lezen en printen met een streepje ervoor. Ik speel de computer op het bord en de klas zegt wat ik moet opschrijven (ik doe, jullie helpen).
 - 1b: twee keer `write` met `"a"`, in tweetallen (wij doen). Ik stel de tweetallen samen, met twee rollen: de een schrijft en zegt wat hij doet, de ander denkt mee en let op fouten. Ze wisselen bij 1c. Achter thee staat geen regeleinde.
 - 1c: alleen (jij doet). Het programma leest het bestand van 1b in een lijst en schrijft met `"w"` twee elementen terug. Daarna op het wisbordje de inhoud van het bestand.
 
@@ -238,7 +238,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden, en langs de 
 3. Daarna schrijf je `"vis\n"` met modus `"w"`. Wat staat er in het bestand? (doel 3, antwoord: alleen vis)
 4. Wat snap je nog niet?
 
-Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, anders … %. Vraag 2: `["kat", "hond"]` … %, met regeleinde … %, anders … %. Vraag 3: alleen vis … %, drie dieren … %, anders … %. Wie drie dieren opschrijft, haalt `"w"` en `"a"` door elkaar. Is minder dan 80% goed bij vraag 3, dan zet ik aan het begin van de volgende les, voordat die begint, de twee modi nog eens op het bord (`"w"` maakt leeg, `"a"` voegt toe). Die leerlingen spreek ik ook aan voor ze thuis aan opdracht 3 beginnen, of ik schrijf het op hun briefje.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, anders … %. Vraag 2: `["kat", "hond"]` … %, met regeleinde … %, anders … %. Vraag 3: alleen vis … %, drie dieren … %, anders … %. Wie drie dieren opschrijft, haalt `"w"` en `"a"` door elkaar. Heeft minder dan 80% vraag 3 goed, dan zet ik aan het begin van de volgende les de twee modi nog eens op het bord (`"w"` maakt leeg, `"a"` voegt toe). Die leerlingen spreek ik ook aan voor ze thuis aan opdracht 3 beginnen, of ik schrijf het op hun briefje.
 
 Slide 16 is de vooruitblik: je programma's worden groter. Hoe houd je overzicht?
 

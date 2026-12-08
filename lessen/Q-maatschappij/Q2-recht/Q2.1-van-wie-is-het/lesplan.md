@@ -156,7 +156,7 @@ Geen computer nodig in de les. Wie bij moment 4 fout had, werkt de eerste minute
 
 **Slide 18, 5 minuten.** Drie vragen op een briefje, naam erop, inleveren bij de deur:
 
-1. Noem de drie vragen die beslissen of iets mag (doel 1, op het niveau van noemen; de toepassing toets ik bij moment 3; antwoord: van wie is het, toestemming van de maker, een uitzondering).
+1. Welke drie vragen beslissen of het mag? of iets mag (doel 1, op het niveau van noemen; de toepassing toets ik bij moment 3; antwoord: van wie is het, toestemming van de maker, een uitzondering).
 2. Wat betekent NC in een licentie? (doel 2; antwoord: niet voor geld).
 3. Schrijf de vermelding bij de foto "Fiets", Daan Smit, voorbeeld.example/fiets, CC BY 4.0 (doel 3).
 

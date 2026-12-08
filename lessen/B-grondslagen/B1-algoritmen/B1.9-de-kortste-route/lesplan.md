@@ -156,7 +156,7 @@ Wat past er in acht minuten? Het werkblad en de tabel klaarleggen kost 1 minuut.
 
 Huiswerk havo: de rest van opdracht 2 en opdracht 4, ongeveer 15 minuten. Huiswerk vwo: de rest van opdracht 3, opdracht 4a en 5, ongeveer 20 minuten. Opdracht 6 is extra en heeft een computer nodig: ongeveer 15 minuten, opstarten meegeteld.
 
-Wie bij moment 2, 3 of 5 onder de balk zat, werkt de eerste minuten met mij aan de eerste rondes van opdracht 2, de makkelijkste, en gaat daarna zelfstandig verder. Ik loop eerst langs de leerlingen die bij moment 5 een ander getal dan 9 hadden. Tijdens het rondlopen vraag ik naar de aanpak, niet naar het antwoord: bij opdracht 2 "Hoe controleer je dat?", bij opdracht 3 en 4 "Wat is je volgende stap?".
+Wie bij moment 2, 3 of 5 onder de 80% zat, werkt de eerste minuten met mij aan de eerste rondes van opdracht 2, de makkelijkste, en gaat daarna zelfstandig verder. Ik loop eerst langs de leerlingen die bij moment 5 een ander getal dan 9 hadden. Tijdens het rondlopen vraag ik naar de aanpak, niet naar het antwoord: bij opdracht 2 "Hoe controleer je dat?", bij opdracht 3 en 4 "Wat is je volgende stap?".
 
 ## Afsluiting (exit-ticket)
 

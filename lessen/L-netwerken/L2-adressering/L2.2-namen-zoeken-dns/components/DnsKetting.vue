@@ -29,7 +29,7 @@ interface Bericht { van: string; naar: string; tekst: string; zeg: string; antwo
 
 const alle = computed<Bericht[]>(() => {
   if (props.scenario === 'antwoord') return [
-    { van: 'jij', naar: 'res', tekst: 'www.fietsclub.example?', zeg: 'Noor vraagt hetzelfde als Jij een minuut eerder.' },
+    { van: 'jij', naar: 'res', tekst: 'www.fietsclub.example?', zeg: 'Noor vraagt hetzelfde als jij een minuut eerder.' },
     { van: 'res', naar: 'jij', tekst: '203.0.113.50 (uit geheugen)', zeg: 'De resolver heeft het antwoord onthouden en vraagt geen enkele server. Twee berichten.', antwoord: true, adres: true },
   ]
   if (props.scenario === 'verwijzing') return [

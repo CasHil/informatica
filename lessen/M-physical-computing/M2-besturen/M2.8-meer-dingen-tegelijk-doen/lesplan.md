@@ -78,7 +78,7 @@ Loopt de les uit: sla slide 4 (de kaart) en de tweede rol in het spel over, en k
 
 1. Slide 3 en 4. Een leerling is de micro:bit en voert de kaart uit: lamp aan (hand omhoog), ogen dicht en tel stil tot twee, lamp uit (hand omlaag), ogen dicht en tel tot twee, dan kijken of iemand een hand opsteekt. De klas is de knop en steekt na een paar rondes op eigen moment kort (een seconde of korter) een hand op. Na drie rondes vraag ik de processor hoeveel handen hij zag en de klas hoeveel er stonden.
 2. Slide 5. De tijdlijn van `taken_1_slaap.py`. Eerst voorspellen: de dozen zijn de drukken, welke ziet het programma? Klik 1 en 2 laten het zien: één druk 797 ms te laat, één helemaal gemist, één 793 ms te laat.
-3. Slide 6. "Hoe zie je knop en lamp tegelijk?" Ik laat een paar leerlingen hardop zeggen wat de processor moet doen. Klik pas als iemand "op de klok kijken" zegt.
+3. Slide 6. "Hoe houd je knop en lamp tegelijk in de gaten?" Ik laat een paar leerlingen hardop zeggen wat de processor moet doen. Klik pas als iemand "op de klok kijken" zegt.
 
 Ik zeg niets over `running_time()` of periodes tot slide 6. Vragen die helpen: "Wat moet de processor ELKE keer doen?", "Hoe weet jij of de pauze bijna voorbij is?".
 
@@ -175,9 +175,9 @@ Huiswerk: basis ongeveer 10 minuten (opdracht 3b en 3c), verdieping ongeveer 25 
 
 **Slide 18, 4 minuten.** Drie vragen op een briefje, naam erop, inleveren bij de deur:
 
-1. Een programma kijkt één keer per 2 seconden naar een knop. Wat kan het missen? (doel 1)
-2. nu is 2600, laatste_knipper is 2000, KNIPPER is 500. Wat gebeurt er? (doel 2, antwoord: de lamp wisselt, laatste_knipper wordt 2600)
-3. Een sensor heeft 800 ms nodig. Hoe wacht je niet? (doel 3)
+1. Een programma kijkt elke twee seconden naar een knop. Wat kan het missen? (doel 1)
+2. Als nu 2600 is, laatste_knipper 2000 en KNIPPER 500, wat gebeurt er dan? (doel 2, antwoord: de lamp wisselt, laatste_knipper wordt 2600)
+3. Een sensor heeft 800 ms nodig. Hoe zorg je dat het programma niet wacht? (doel 3)
 
 Na de les noteer ik per vraag het percentage. Vraag 1: goed … %, fout … % (een druk van 2 seconden of langer genoemd). Vraag 2: goed … %, fout … % (`laatste_knipper` blijft 2000). Vraag 3: goed … %, fout … % (een kortere `sleep`). Dit is de laatste les van thema M, dus er is geen volgende les om op terug te komen. Is minder dan 80% goed bij vraag 3, dan geef ik die leerlingen `taken_4_toestand.py` als voorbeeld mee en vraag ik hen de twee stappen in woorden op te schrijven. Slide 19 is de terugblik op het thema: van sensor naar getal (M1) via een regelkring (M2.2 en M2.7) naar meer taken op één processor.
 

@@ -67,7 +67,7 @@ Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk o
 - Goed antwoord: B (2). De parameter `speler` is een tweede naamkaartje aan de dictionary van `noor`. De functie verandert via dat kaartje de inhoud.
 - Wie A (3) kiest, denkt dat de functie een kopie krijgt. Dat is de regel van D1.12 te ver doorgetrokken: een toekenning aan de naam `speler` zelf zou buiten niets veranderen, een toekenning aan een sleutel op de kaart wel. Dit is het naamkaartje uit opdracht 5 van D1.13 en opdracht 6 van D1.17.
 - Wie C (1) kiest, telt twee keer af.
-- Wie D (een foutmelding) kiest, denkt dat een functie niet bij een dictionary van het hoofdprogramma kan.
+- Wie D (een foutmelding) kiest, denkt dat een functie de dictionary van het hoofdprogramma niet kan gebruiken.
 - Vervolgvraag, mondeling: "Bij welk ding hoort de functie `raak`?" Bij een speler. "Waar zie je dat aan?" Aan de parameter. Dat antwoord heb ik bij het ontdekken nodig.
 - Tweede vraag, mondeling, uit C5.1 (een eerdere unit): "Een tabel met leerlingen is een lijst van dictionaries. Wat is dan een rij, en wat is een kolom?" Een rij is één dictionary, dus één ding. Een kolom is één sleutel, dus één eigenschap. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie dit niet weet, ziet een dictionary nog niet als één ding met eigenschappen: ik teken dan de kaart van Noor met zijn sleutels. Een object blijkt straks zo'n rij te zijn.
 

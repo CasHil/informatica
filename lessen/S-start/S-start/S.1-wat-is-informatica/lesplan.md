@@ -72,7 +72,7 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 **Ontdekken (slide 4 tot en met 6, 9 minuten).**
 
 1. Slide 4 (4 minuten). Ik vertel het raadsel en wijs de vier regels aan. In tweetallen: een blaadje in vier stukjes scheuren, B, W, G en K erop, een pen als rivier. "Schuif en tel je overtochten."
-2. Ik loop rond en verklap niets. Wie vastzit, krijgt één vraag: "Mag de boer ook iets mee terug nemen?" Wie het raadsel kent: "Vind een oplossing die echt anders is."
+2. Ik loop rond en verklap niets. Wie vastzit, krijgt één vraag: "Mag de boer ook iets terug meenemen?" Wie het raadsel kent: "Vind een oplossing die echt anders is."
 3. Slide 5 (4 minuten). Eén tweetal dicteert, ik klik in de rivierdemo. Ik laat eerst bewust een fout toe ("eerst de wolf"), zodat de klas de melding ziet. Daarna de oplossing van 7 overtochten. Als er tijd is: de tweede oplossing, met wolf en kool omgewisseld.
 4. Slide 6 (1 minuut). "Jullie vonden 7. Niemand vond 5. Bewijst dat dat 5 niet kan?" Twee leerlingen noemen een idee. Ik reageer nog niet inhoudelijk; het antwoord komt op slide 13.
 
@@ -111,7 +111,7 @@ Zeven momenten waarop iedereen antwoordt. De regel is steeds dezelfde: iedereen 
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Schrijf de toestand op nadat de boer alleen is teruggevaren | `BWK \| G` | 1 | Nog één samen: "de boer brengt de wolf weg" (`K \| BWG`) |
 | 2 | 9 | Welke toestand is niet veilig? | C (`WG \| BK`) | 1 | Twee toestanden op het bord (`GK \| BW`, `BGK \| W`), mondeling per rij |
-| 3 | 11 | `K \| BWG`: welke overtocht terug is niet veilig? | A (boer alleen) | 2 | De drie overtochten op het bord uitschrijven |
+| 3 | 11 | Bij `K \| BWG`: welke overtocht terug is niet veilig? | A (boer alleen) | 2 | De drie overtochten op het bord uitschrijven |
 | 4 | 12 | Hoeveel toestanden heeft jouw kaart? | 10 | 2 | De kaart op slide 13 samen nalopen, zelfstandig werken inkorten |
 | 5 | 13 | Kan het in minder dan 7 overtochten? Ja of nee | Nee | 2 | Een leerling die "ja" zegt wijst een kortere route aan op de kaart |
 | 6 | 14 | Moet de computer de puzzel snappen om de vier stappen te volgen? Ja of nee | Nee | 3 | "Bij welke van de vier stappen moet je nadenken?" Samen de stappen nalopen |
@@ -192,7 +192,7 @@ Na de les sorteer ik de briefjes op vraag 3 en noteer ik het percentage per antw
 | --- | --- | --- | --- | --- |
 | Informatica gaat over apparaten of over handig zijn met programma's | De woorden op slide 2 | Slide 4: de les begint met een puzzel, niet met een apparaat | Slide 17: dezelfde vraag opnieuw; we hebben 50 minuten geen computer gebruikt | Hypothese |
 | Als niemand een kortere oplossing vindt, bestaat die niet | Antwoord op slide 6: "we hebben het toch geprobeerd?" | Slide 6: de vraag laten hangen, niet beantwoorden | Slide 13: pas de kaart met alle toestanden bewijst het | Hypothese |
-| Teruggaan is fout of zonde | Leerling weigert de geit mee terug te nemen | Op slide 4 "Mag de boer ook iets mee terug nemen?" vragen | De kaart: de lijn K \| BWG naar BGK \| W is een overtocht terug, en zonder die lijn is er geen route | Hypothese |
+| Teruggaan is fout of zonde | Leerling weigert de geit mee terug te nemen | Op slide 4 "Mag de boer ook iets terug meenemen?" vragen | De kaart: de lijn K \| BWG naar BGK \| W is een overtocht terug, en zonder die lijn is er geen route | Hypothese |
 | Een toestand is veilig als het goed gaat op de kant waar de boer aankomt | Antwoord D bij moment 3 | Op slide 10 steeds de drie zinnen zeggen | "Kijk naar de kant waar de boer wegging" | Hypothese |
 | Een computer lost de puzzel op doordat hij slim is | Antwoord "ja" bij moment 6, exit-ticket vraag 3 | Slide 14: eerst "Moet de computer de puzzel snappen?" vragen | Slide 14: vier domme stappen, heel vaak herhaald | Hypothese |
 

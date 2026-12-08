@@ -22,7 +22,7 @@ Per geval: wat is de vorm van de gegevens, welke bewerking komt het vaakst voor,
 | Geval | Vorm | Vaakste bewerking | Structuur |
 | --- | --- | --- | --- |
 | Webwinkel: 20 000 keer per dag zoeken op productnummer | naam met waarde | zoeken op naam | Dictionary |
-| Telefoon: nieuwste venster bovenop, de terugknop sluit het bovenste | | | |
+| Telefoon: het nieuwste venster ligt bovenop en de terugknop sluit het bovenste | | | |
 | Toernooi met 8 teams in vaste volgorde, één keer doorlopen | | | |
 
 Hoeveel stappen kost het webwinkelgeval met een lijst? En met een dictionary?

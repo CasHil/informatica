@@ -172,7 +172,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Computers ga
 **Slide 16, 4 minuten.** Drie vragen op een briefje, naam erop, inleveren bij de deur:
 
 1. Wat is het verschil tussen een toestand en een gebeurtenis? (doel 1)
-2. Een systeem zit in "oversteken". Er komt een knop. Wat gebeurt er? (doel 2; antwoord: niets, er staat geen pijl)
+2. Het systeem zit in "oversteken" en iemand drukt op de knop. Wat gebeurt er? (doel 2; antwoord: niets, er staat geen pijl)
 3. Hoe wordt een toestand in code een tak? (doel 3; antwoord: `elif toestand == "naam"`, met de actie, en daarin een `if` of `sleep` per pijl die `toestand` verandert)
 
 Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, toestand en gebeurtenis omgedraaid of door elkaar … %. Vraag 2: niets … %, "dan wordt het herstel" of "de lamp gaat uit" … %, anders … %. Vraag 3: `elif` met een `if` of `sleep` … %, alleen een `if` of een nieuwe lus … %, anders … %. Is minder dan 80% goed bij vraag 3, dan begin ik M2.2 met één minuut: ik laat op het bord zien welke regel in de code bij één cirkel en één pijl van het voetgangerslicht hoort, voordat de ophaalvraag begint. Is minder dan 80% goed bij vraag 1 of 2, dan laat ik aan het begin van M2.2 een leerling een nieuwe reeks gebeurtenissen in het voetgangerslicht volgen.

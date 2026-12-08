@@ -201,7 +201,7 @@ Op de slide staat het probleem: een programma telt een boodschappenlijst op en z
 3. Waarom geef je functies eerst een voorlopige versie? (doel 3)
 4. Wat snap je nog niet?
 
-Voorbeelden van goede antwoorden staan in het antwoordblad. Na de les noteer ik per antwoord het percentage. Vraag 1: drie deeltaken met werkwoord … %, anders … %. Vraag 2: erin en eruit goed … %, `print` bij "eruit" … %, anders … %. Vraag 3: `NameError` of één functie tegelijk … %, anders … %. Is minder dan 80% goed bij vraag 2, dan let ik bij de ophaalvraag van D1.20 extra op deze leerlingen: die les opent met een ophaalvraag over de functiekaart.
+Voorbeelden van goede antwoorden staan in het antwoordblad. Na de les noteer ik per antwoord het percentage. Vraag 1: drie deeltaken met werkwoord … %, anders … %. Vraag 2: erin en eruit goed … %, `print` bij "eruit" … %, anders … %. Vraag 3: `NameError` of één functie tegelijk … %, anders … %. Heeft minder dan 80% vraag 2 goed, dan let ik bij de ophaalvraag van D1.20 extra op deze leerlingen: die les opent met een ophaalvraag over de functiekaart.
 
 Slide 16 is de vooruitblik: je programma is nu netjes opgedeeld. Maar snapt iemand anders wat erin staat?
 

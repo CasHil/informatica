@@ -33,7 +33,7 @@ const tekst = computed(() => [
   'Muziek en Chat starten. Het besturingssysteem geeft elk drie eigen vakjes.',
   'Spel en Tekst starten. Ook zij krijgen elk drie eigen vakjes.',
   'Spel schrijft in vakje 5, een vakje van Chat. Het besturingssysteem weigert.',
-  'Het besturingssysteem stopt Spel. De vakjes van Spel zijn weer vrij. Chat is ongedeerd.',
+  'Het besturingssysteem stopt Spel. De vakjes van Spel zijn weer vrij. Chat merkt er niets van.',
 ][Math.min(stap.value, 4)])
 </script>
 

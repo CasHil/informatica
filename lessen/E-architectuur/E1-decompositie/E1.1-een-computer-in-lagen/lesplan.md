@@ -126,8 +126,8 @@ Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 Wat de foute antwoorden betekenen:
 
 - Moment 1, antwoord A: de leerling verwart de camera met de camera-app. De camera is het onderdeel, de app het programma dat hem gebruikt.
-- Moment 1, antwoord B: de leerling rekent alle software tot de logische laag. Vraag: "Werkt de camera-app direct met de camera, of via iets anders?"
-- Moment 2, antwoord A: de leerling slaat de logische laag over. Terug naar de reis: "Waar ging de vraag naartoe na Word?"
+- Moment 1, antwoord B: de leerling rekent alle software tot de logische laag. Ik vraag: "Werkt de camera-app direct met de camera, of via iets anders?"
+- Moment 2, antwoord A: de leerling slaat de logische laag over. Dan ga ik terug naar de reis: "Waar ging de vraag naartoe na Word?"
 - Moment 2, antwoord C: de leerling bedoelt de gebruiker. Jij zit boven de toepassingslaag en praat alleen met de app.
 - Moment 2, antwoord D: het scherm is een onderdeel, geen software.
 - Moment 3, antwoord D: de leerling denkt dat alles meeverandert. Vraag: "Moet je WhatsApp opnieuw installeren?" Nee, de app werkt gewoon sneller.
@@ -164,7 +164,7 @@ In de tabel is opstarten meegeteld: de opdrachten zijn op papier, dus er is geen
 
 **Huiswerk:** opdracht 6, ongeveer 10 minuten, voor beide routes. Havo: wat in de les niet af kwam van opdracht 4 erbij (hoogstens 3 minuten). Vwo: wat niet af kwam van opdracht 5 erbij (hoogstens 4 minuten).
 
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 3 of 4 onder de balk zat, werkt de eerste minuten met mij aan opdracht 2 (de makkelijkste) en gaat daarna zelfstandig verder. Ik geef opmerkingen over de aanpak, geen cijfer: bij opdracht 3 vraag ik "Wat is je volgende stap?", bij opdracht 4 "Hoe controleer je dat?".
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 3 of 4 onder de 80% zat, werkt de eerste minuten met mij aan opdracht 2 (de makkelijkste) en gaat daarna zelfstandig verder. Ik geef opmerkingen over de aanpak, geen cijfer: bij opdracht 3 vraag ik "Wat is je volgende stap?", bij opdracht 4 "Hoe controleer je dat?".
 
 ## Afsluiting (exit-ticket)
 

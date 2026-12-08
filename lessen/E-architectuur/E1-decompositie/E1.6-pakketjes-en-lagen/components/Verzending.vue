@@ -62,7 +62,7 @@ const stukken: Record<number, string> = { 1: 'Yara, kom vanavond', 2: 'om zeven 
 const melding = computed(() => {
   if (t.value === 0) return 'Sam heeft vier pakketjes klaar.'
   if (t.value < 3) return 'Elk pakketje kiest zijn eigen weg.'
-  if (t.value === 3) return 'Pakketje 4 is er eerst. Pakketje 3 is verloren.'
+  if (t.value === 3) return 'Pakketje 4 is als eerste aangekomen. Pakketje 3 is verloren.'
   if (t.value < 5) return 'Pakketje 2 volgt, daarna pakketje 1.'
   if (t.value === 5) return 'Alles is er, behalve stuk 3.'
   if (t.value === 6) return 'Yara vraagt: stuur stuk 3 opnieuw.'

@@ -172,7 +172,7 @@ Havo: 4 + 3 + 3 = 10 minuten. Vwo: 3 + 2 + 5 = 10 minuten. Opdracht 4a is voor v
 
 Huiswerk: havo ongeveer 13 minuten (opdracht 1d en 4b, plus 3c als die in de les niet af kwam). Vwo ongeveer 28 minuten (1d, 4a, 4b en 6).
 
-Ik loop eerst langs de leerlingen die bij moment 2 of 3 twijfelden. Wie bij moment 3, 4 of 5 onder de balk zat, werkt de eerste minuten met mij aan opdracht 2a, de makkelijkste, en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 en 4a vraag ik "Hoe controleer je dat?", bij opdracht 3 en 5 "Wat is je volgende stap?".
+Ik loop eerst langs de leerlingen die bij moment 2 of 3 twijfelden. Wie bij moment 3, 4 of 5 onder de 80% zat, werkt de eerste minuten met mij aan opdracht 2a, de makkelijkste, en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 en 4a vraag ik "Hoe controleer je dat?", bij opdracht 3 en 5 "Wat is je volgende stap?".
 
 ## Afsluiting (exit-ticket)
 

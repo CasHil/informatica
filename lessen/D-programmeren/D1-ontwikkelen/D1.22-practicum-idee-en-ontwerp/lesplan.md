@@ -101,7 +101,7 @@ Bewust niet in deze les:
 
 **Ontdekken (slide 3 en 4, 4 minuten).**
 
-1. Slide 3. "Ik leen vaak spullen uit en weet dan niet meer aan wie. Ik wil daar een programma voor: mijn uitleenlijst. Dit zijn mijn zeven wensen. Ik heb één les om te bouwen. Welke drie wensen bouw ik het eerst, zodat ik na die les al iets heb waar ik wat aan heb?" Eén wisbordje per tweetal, één minuut, drie letters.
+1. Slide 3. "Ik leen vaak spullen uit en weet dan niet meer aan wie. Ik wil daar een programma voor: mijn uitleenlijst. Dit zijn mijn zeven wensen. Ik heb één les om te bouwen. Welke drie wensen bouw ik als eerste, zodat ik na die les al iets heb waar ik wat aan heb?" Eén wisbordje per tweetal, één minuut, drie letters.
 2. Bordjes omhoog. Ik tel hardop welke letters ik veel zie. Ik vraag één tweetal: "Waarom deze drie?"
 3. Klik 1: mijn drie (A, B en D). "Zonder toevoegen en tonen heb ik niets. Met tellen erbij doet het programma iets wat een papiertje niet kan. Had je iets anders als derde? Dat mag, zolang het klein is en al iets doet." Klik 2: wat later kan. "Bewaren voelt belangrijk. Toch kan ik zonder bestand al alles testen." Klik 3: wens F. "Een bericht sturen kan ik niet met wat we geleerd hebben. Die wens streep ik weg. Dat is geen falen: dat is kiezen."
 4. Een leerling zegt in eigen woorden wat we net hebben gedaan. Dan klik 4 en slide 4: de namen. Het kleine deel dat je het eerst bouwt en dat al iets nuttigs doet, heet de kern. Wat er daarna bij kan, zijn uitbreidingen.
@@ -145,7 +145,7 @@ Vier controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag op slide 
 
 Wat de foute antwoorden betekenen:
 
-- Moment 2, antwoord A (gebruiksvriendelijk) of B (werkt goed): de leerling schrijft een wens en geen eis. Er is geen invoer met een verwachte uitkomst te bedenken.
+- Moment 2, antwoord A (gebruiksvriendelijk) of B (werkt goed): de leerling schrijft een wens en geen eis. Daar bedenk je geen invoer met een verwachte uitkomst bij.
 - Moment 2, antwoord D (gebruikt een for-lus): dat zegt hoe de code eruitziet. Een eis zegt wat de gebruiker merkt (D1.9).
 - Moment 3, antwoord B (highscore in een bestand): zonder spel is er geen score om te bewaren. Antwoord C (de computer speelt mee) en D (moeilijkheidsgraad): mooi, maar het spel werkt ook zonder. Dat is het kenmerk van een uitbreiding.
 - Moment 4, antwoord A (twee losse lijsten): dat kan, maar zodra één lijst verschuift, klopt niets meer (D1.16). Antwoord C: in één lange tekst kun je niet rekenen. Antwoord D: dan kun je niet met een lus langs alle cijfers.

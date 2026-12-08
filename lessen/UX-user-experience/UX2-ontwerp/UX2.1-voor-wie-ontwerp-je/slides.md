@@ -30,7 +30,7 @@ Schrijf de letter op je wisbordje.
 
 <!--
 VOORKENNIS (0:00 tot 0:02). Ophalen uit F1.3: de klacht in drie delen. Goed: A.
-Wie C kiest, haalt de ernst door elkaar met de klacht: de ernst bepaal je daarna. Wie B of D kiest, kent de drie delen niet meer: schrijf ze op het bord en laat een voorbeeld zien.
+Wie C kiest, haalt de ernst door elkaar met de klacht: de ernst bepaal je daarna. Wie B of D kiest, kent de drie delen niet meer: ik schrijf ze op het bord en laat een voorbeeld zien.
 Mondeling, uit UX1.5: "Welke drie delen heeft een ontleding van een ontwerpkeuze?" (keuze, effect, voor wie). Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Wie dit niet weet, kent de ontleding nog niet goed: ik heb "voor wie" straks nodig bij de ontdekking.
 -->
 
@@ -38,7 +38,7 @@ Mondeling, uit UX1.5: "Welke drie delen heeft een ontleding van een ontwerpkeuze
 clicks: 4
 ---
 
-# Dit leer je in de hele unit
+# Dit leer je in UX2
 
 <Stagger :at="1">
 
@@ -52,7 +52,7 @@ clicks: 4
 <!--
 OVERZICHT (0:02 tot 0:03). Voorstructurering: wat UX2 oplevert en hoe de lessen samenhangen.
 "In UX2 ontwerp je zelf een toepassing. Vandaag: voor wie. Dan de reis van die gebruiker, dan een prototype dat je kunt aantikken. Aan het eind bouw je bij, test je en verantwoord je je keuzes."
-Eén klik per punt. Brug naar de ontdekking: "Elke klacht komt van iemand. Van wie? Dat is vandaag de vraag. Eerst kiezen."
+Ik klik per punt. Brug naar de ontdekking: "Elke klacht komt van iemand. Van wie? Dat is vandaag de vraag. Eerst kiezen."
 -->
 
 ---
@@ -63,7 +63,7 @@ Eén klik per punt. Brug naar de ontdekking: "Elke klacht komt van iemand. Van w
 
 <!--
 ONTDEKKEN (0:03 tot 0:05). Leenhoek is een verzonnen bibliotheek-app. Vier mogelijke startschermen A tot en met D.
-"Welk scherm is het beste? Schrijf de letter op je wisbordje." Tegelijk omhoog, ik turf op het bord. Ik zeg niet wat goed is en vraag één leerling waarom.
+"Welk scherm is het beste? Schrijf de letter op je wisbordje." Alle bordjes gaan tegelijk omhoog en ik turf op het bord. Ik zeg niet wat goed is en vraag één leerling waarom.
 Verwacht: veel D (mooi) en A (gewoon). Dat is prima.
 -->
 
@@ -76,13 +76,13 @@ clicks: 4
 <PersonaKeuze />
 
 <!--
-ONTDEKKEN (0:05 tot 0:10). Per klik één persoon. Eerst de klas: "Welk scherm kiest deze persoon?" op het wisbordje, dan klikken.
+ONTDEKKEN (0:05 tot 0:10). Per klik komt er één persoon bij. Eerst schrijft de klas op het wisbordje welk scherm deze persoon kiest, dan klik ik.
 Klik 1: Bep, 74 (verlengen, tablet, bril in andere kamer): B, drie grote knoppen.
 Klik 2: Sam, 16 (boekverslag, in de bus): A, zoekbalk met direct resultaat.
 Klik 3: Yusuf, 35 (drie kinderboeken, vergeet de datum): C, mijn boeken met datum.
-Klik 4: D past bij niemand. Vraag: "Wie koos D? Voor wie koos je?" Meestal voor zichzelf.
+Klik 4 laat zien dat D bij niemand past. Ik vraag: "Wie koos D? Voor wie koos je?" Meestal voor zichzelf.
 Waar de klas op let: wat de persoon wil en wat hem lastig valt. Na klik 4 verklaart een leerling waarom D bij niemand past.
-Ik leg de ontdekking niet in de mond: een leerling zegt dat het beste scherm afhangt van voor wie.
+Ik leg de klas de ontdekking niet in de mond: een leerling zegt dat het beste scherm afhangt van voor wie.
 -->
 
 ---
@@ -112,7 +112,7 @@ clicks: 3
 </Stagger>
 
 <!--
-UITLEG stap 1 (0:11 tot 0:13). Eén nieuw idee: de persona. Per klik één deel.
+UITLEG stap 1 (0:11 tot 0:13). Eén nieuw idee: de persona. Ik klik per deel.
 Een persona is verzonnen, maar gebouwd op wat je weet over echte gebruikers. Een naam helpt je aan één mens te denken in plaats van aan "gebruikers". De naam is verzonnen: niet van iemand die je kent.
 De frustratie is het belangrijkste deel: daar zit wat je kunt verbeteren.
 Bewust nog niet: het scenario (stap 2), en waar de persona vandaan komt (stap 4).
@@ -126,9 +126,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Schrijven: een persona met doel en frustratie
-- Schrijven: een scenario over één taak
-- Onderbouwen: een besluit met "want"
+- Een persona met doel en frustratie schrijven
+- Een scenario over één taak schrijven
+- Een besluit onderbouwen met "want"
 
 </Stagger>
 
@@ -165,9 +165,9 @@ Schrijf de letter op je wisbordje.
 <Keuze :opties="['Jongeren van 15 tot 25 die graag lezen', 'Lieke, 16: voor vrijdag een boek voor haar boekverslag, en haar bus gaat zo', 'Een gebruiker die gemak wil', 'Ik zelf']" :goed="1" />
 
 <!--
-CONTROLE 1 (0:17 tot 0:19). Tweetallen mogen 10 seconden overleggen, dan schrijven en tegelijk omhoog. Goed: B.
+CONTROLE 1 (0:17 tot 0:19). De tweetallen mogen 10 seconden overleggen. Daarna schrijft iedereen en gaan de bordjes tegelijk omhoog. Goed: B.
 Wie A kiest, kiest een groep in plaats van een persoon: je weet niet wat die groep wil. Wie C kiest, schrijft een wens zonder persoon, doel of frustratie. Wie D kiest, ontwerpt voor zichzelf: dat is de valkuil van slide 6.
-Minder dan 80% goed: nog één voorbeeld op het bord: "Mila, 17: zoekt een rooster en heeft haast" tegenover "tieners".
+Heeft minder dan 80% het goed, dan zet ik nog één voorbeeld op het bord: "Mila, 17: zoekt een rooster en heeft haast" tegenover "tieners".
 -->
 
 ---
@@ -185,7 +185,7 @@ clicks: 3
 </Stagger>
 
 <!--
-UITLEG stap 2 (0:19 tot 0:21). Eén nieuw idee: het scenario. Per klik één regel.
+UITLEG stap 2 (0:19 tot 0:21). Eén nieuw idee: het scenario. Ik klik per regel.
 Een scenario is een kort verhaal over wat de persona wil doen, op één moment. Het begint met een aanleiding en eindigt met een afloop. Een lijst met functies ("Lars kan inloggen, zoeken en melden") is geen scenario.
 Bewust nog niet: de gevoelens van de persona per stap en een tekening: dat is voor later in dit thema.
 -->
@@ -199,13 +199,13 @@ clicks: 5
 <PersonaKaart deel="scenario" />
 
 <!--
-VOORDOEN, hardop denken (0:21 tot 0:24). Eén klik per zin. Ik zeg wat elke zin doet.
+VOORDOEN, hardop denken (0:21 tot 0:24). Ik klik per zin en zeg wat elke zin doet.
 Klik 1: "Eerst de aanleiding: waarom nu? Lars fietst naar huis en bedenkt dat hij morgen een toets heeft."
 Klik 2: "Dan wat hij wil: zijn trainer laten weten dat hij niet komt. Dit is het doel van de persona, nu in een situatie."
 Klik 3: "Nu doet hij iets: hij opent Zaalklaar en moet inloggen. Ik schrijf wat hij doet, geen schermnamen."
 Klik 4: "Hier komt de moeite: zijn team zoeken tussen veertien. Dit is de frustratie in actie."
 Klik 5: "En de afloop: het lukt pas thuis, te laat. Ik hoef de oplossing niet te schrijven: dat doe ik straks bij het ontwerpen."
-Vijf zinnen, één taak. Zeg erbij: het scenario hoort bij één persona.
+Vijf zinnen, één taak. Ik zeg erbij: het scenario hoort bij één persona.
 -->
 
 ---
@@ -221,7 +221,7 @@ Schrijf de letter op je wisbordje.
 <!--
 CONTROLE 2 (0:24 tot 0:26). Wisbordjes, tegelijk omhoog. Goed: C.
 Wie A kiest, schrijft een lijst met functies. Wie B kiest, schrijft een eis. Wie D kiest, schrijft een persona-regel, geen verhaal.
-Minder dan 80% goed: slide 12 nog eens, en de vraag "wat gebeurt er, in welke volgorde?" op het bord.
+Heeft minder dan 80% het goed, dan doe ik slide 12 nog eens en zet ik de vraag "wat gebeurt er, in welke volgorde?" op het bord.
 -->
 
 ---
@@ -234,7 +234,7 @@ clicks: 3
 
 - Direct melden, want Lars heeft haast
 - Alleen zijn team, want hij speelt daar
-- Geen smaak: het volgt uit Lars
+- Het volgt uit Lars, niet uit smaak
 
 </Stagger>
 
@@ -258,7 +258,7 @@ Schrijf de letter op je wisbordje.
 <!--
 CONTROLE 3 (0:28 tot 0:30). Wisbordjes, tegelijk omhoog. Goed: A (Bep uit slide 5).
 Wie B kiest, geeft smaak als reden. Wie C kiest, gebruikt een groep, geen persoon. Wie D kiest, gebruikt "gebruikers" in het algemeen.
-Minder dan 80% goed: twee besluiten op het bord, de klas zegt bij elk "persona of smaak?".
+Heeft minder dan 80% het goed, dan zet ik twee besluiten op het bord en zegt de klas bij elk: "persona of smaak?"
 -->
 
 ---
@@ -286,15 +286,15 @@ Schrijf de letter op je wisbordje.
 <!--
 CONTROLE 4 (0:31 tot 0:33). Wisbordjes, tegelijk omhoog. Goed: D.
 Wie A kiest, begint bij de versiering. Wie B kiest, ontwerpt voor zichzelf. Wie C kiest, maakt een gemiddelde persoon die niemand is.
-Minder dan 80% goed: slide 16 nog eens en het verschil met slide 5 (D past bij niemand).
+Heeft minder dan 80% het goed, dan doe ik slide 16 nog eens en leg ik het verschil met slide 5 uit (D past bij niemand).
 -->
 
 ---
 
-# Nu jij: maak in tweetallen een persona en scenario
+# Maak nu in tweetallen een persona en scenario
 
 - Opdracht 1 tot en met 4
-- Tweetal; eerste twee minuten zonder hulp
+- Tweetal, de eerste twee minuten zonder hulp
 - Vast? Hulpkaart, dan buur, dan ik
 - Klaar? Begin aan opdracht 5
 
@@ -307,16 +307,16 @@ Bewaar het werkblad voor UX2.2. Ik kijk mee.
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:33 tot 0:45). Alleen starten als controle 3 en 4 goed gingen. Zo niet: eerst opdracht 1 en 2 klassikaal en de tijd inkorten.
+ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, dan doen we eerst opdracht 1 en 2 klassikaal en kort ik de tijd in.
 Per tweetal één werkblad (opdracht 1 tot en met 4; opdracht 5 tot en met 7 zijn huiswerk); iedereen maakt het exit-ticket zelf.
 Ik zeg de zes punten: wat (opdracht 1 tot en met 4), hoe (in een tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; het werkblad bewaren voor UX2.2; opdracht 5 is huiswerk) en klaar (opdracht 5).
 Wie bij controle 3 of 4 fout had, werkt de eerste minuten met mij aan opdracht 3. Daarna loop ik langs de tweetallen die twijfelden en vraag ik: "Wie is dit? Wat wil hij of zij? Wat gaat er mis?" en "Hoe controleer je dat je persona uit het gesprek komt?"
-Bewaar het werkblad: je persona en scenario kun je later gebruiken.
+Ik zeg: bewaar het werkblad, want je persona en scenario kun je later gebruiken.
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Maak een persona voor een bushalte-app
 2. Schrijf in drie zinnen een scenario

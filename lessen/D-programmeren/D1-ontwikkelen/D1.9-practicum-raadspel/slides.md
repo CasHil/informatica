@@ -28,7 +28,7 @@ clicks: 1
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.7 en D1.8: for of while, en de voorwaarde zegt wanneer je doorgaat.
-Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft een letter en houdt hem op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is B: je weet niet hoe vaak, dus while. En je gaat door zolang de gok niet gelijk is aan het geheim.
 Wie A kiest, kiest een vast aantal rondes: je weet niet vooraf hoe vaak de speler moet raden.
 Wie C kiest, herhaalt niet: if doet het blok één keer.
@@ -169,7 +169,7 @@ CONTROLE 2 (0:16 tot 0:18). Wisbordjes, tegelijk omhoog.
 Goed is B: 50 > 37 is waar, dus de eerste tak. Het geheim is lager dan de gok.
 Wie A kiest, leest de melding als oordeel over de gok ("je zit hoger"). Afspraak nog een keer zeggen: de melding zegt waar het geheim zit.
 Wie D kiest, denkt dat er pas na een lus iets gebeurt.
-Minder dan 80% goed: slide 8 terug, de drie tests nog een keer hardop.
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 8 en doe ik de drie tests nog een keer hardop.
 -->
 
 ---
@@ -212,7 +212,7 @@ Goed is C: vragen en vergelijken worden herhaald.
 Wie A kiest, kiest elke ronde een nieuw geheim getal: dan is het spel niet te winnen. Terug naar het schema: "Kies een geheim getal" staat boven de pijl terug.
 Wie B kiest, herhaalt alleen het vragen: de speler krijgt geen Hoger of Lager.
 Wie D kiest, vraagt nooit opnieuw: de gok verandert niet, dus een oneindige lus (D1.7).
-Minder dan 80% goed: terug naar slide 6, klik 5. Dit moet goed gaan voor ik ze loslaat.
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 6, klik 5. Dit moet goed gaan voor ik ze loslaat.
 De regel met while geef ik niet: die stond op slide 2.
 -->
 
@@ -252,7 +252,7 @@ Wie B kiest, zet de teller elke ronde terug op 0: het programma zegt dan altijd 
 Wie C kiest, heeft hetzelfde idee, maar het loopt eerder mis: in de eerste ronde moet er 1 bij een vakje dat nog niet bestaat (NameError).
 Wie D kiest, maakt de teller pas als het spel voorbij is.
 Vervolgvraag: "En pogingen = pogingen + 1?" In de lus, één keer per gok.
-Minder dan 80% goed: spoortabel op het bord met de kolommen gok en pogingen, twee rondes.
+Heeft minder dan 80% het goed, dan maak ik op het bord een spoortabel met de kolommen gok en pogingen, voor twee rondes.
 -->
 
 ---

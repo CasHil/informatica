@@ -29,12 +29,12 @@ Je stuurt een foto. Schrijf de letter op je wisbordje.
 <Keuze :opties="['Fysieke laag', 'Logische laag', 'Toepassingslaag', 'In geen enkele laag']" :goed="2" />
 
 <!--
-VOORKENNIS (0:00 tot 0:04). Ophalen uit E1.1: de drie lagen. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+VOORKENNIS (0:00 tot 0:04). Ophalen uit E1.1: de drie lagen. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is C: de chat-app is een programma dat jij zelf gebruikt.
-Wie B kiest, verwart de app met het besturingssysteem (E1.4): het besturingssysteem beheert, de app doe jij mee.
+Wie B kiest, verwart de app met het besturingssysteem (E1.4): het besturingssysteem beheert, de app is een programma waar jij zelf mee werkt.
 Wie A kiest, denkt dat alles wat je ziet hardware is.
 Tweede vraag mondeling, uit C4.8: "Eén bit valt onderweg om. Hoe merkt de ontvanger dat met één extra bit?" Goed: hij telt de enen en komt op een oneven aantal (de pariteitsbit klopt niet). Wie zegt dat hij het zo ziet, heeft C4.8 vergeten: ik geef het antwoord en ga door. Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
-Zeg na de klik: "Die app zit in de toepassingslaag. Maar de foto moet naar een telefoon aan de andere kant van de stad. Hoe komt die daar? Dat gaan jullie zelf uitzoeken."
+Na de klik zeg ik: "Die app zit in de toepassingslaag. Maar de foto moet naar een telefoon aan de andere kant van de stad. Hoe komt die daar? Dat gaan jullie zelf uitzoeken."
 -->
 
 ---
@@ -49,9 +49,9 @@ Zeg na de klik: "Die app zit in de toepassingslaag. Maar de foto moet naar een t
 <!--
 ONTDEKKEN, ronde 1 (0:04 tot 0:07). Groepjes van zeven: zender (Sam), ontvanger (Yara) en vijf tussenstations, elk op een plek van de netwerkkaart.
 Regels: je mag alleen een strookje geven aan iemand met wie je op de kaart een lijn deelt. Tussenstations praten niet en mogen niets bijschrijven. Op de strookjes staan alleen de woorden.
-Zender knipt de zin "Yara, kom vanavond om zeven uur eten bij mij, ik kook pasta" in vier strookjes van drie woorden en stuurt ze weg.
-Verwachte uitkomst: tussenstations weten niet waarheen. Strookjes blijven hangen of dwalen. Als er wat aankomt, ligt het door elkaar en weet Yara niet in welke volgorde.
-Ik grijp niet in. Na twee of drie minuten stoppen: "Wat ging er mis?" Laat twee groepjes antwoorden.
+De zender knipt de zin "Yara, kom vanavond om zeven uur eten bij mij, ik kook pasta" in vier strookjes van drie woorden en stuurt ze weg.
+Verwachte uitkomst: tussenstations weten niet waarheen. Strookjes blijven liggen of raken zoek. Als er wat aankomt, ligt het door elkaar en weet Yara niet in welke volgorde.
+Ik grijp niet in. Na twee of drie minuten stop ik het spel en vraag ik: "Wat ging er mis?" Twee groepjes antwoorden.
 -->
 
 ---
@@ -59,17 +59,17 @@ Ik grijp niet in. Na twee of drie minuten stoppen: "Wat ging er mis?" Laat twee 
 # Ronde 2: schrijf op de buitenkant
 
 - Je mag nu op de buitenkant schrijven
-- Tussenstations kiezen zelf een buur, niet terug
+- Een tussenstation kiest nooit de vorige buur
 - Storm: ik haal één pakketje weg
 - Yara mist iets? Yara vraagt het opnieuw
 
 <!--
-ONTDEKKEN, ronde 2 (0:07 tot 0:12). Nieuwe strookjes, zelfde zin. Ik geef niets cadeau: de groepjes bedenken zelf wat er op de buitenkant moet.
-Zender mag schrijven wat hij wil op de buitenkant. Tussenstations lezen de buitenkant en kiezen een buur op de kaart die niet de vorige is.
+ONTDEKKEN, ronde 2 (0:07 tot 0:12). Nieuwe strookjes, dezelfde zin. Ik geef niets cadeau: de groepjes bedenken zelf wat er op de buitenkant moet.
+De zender mag schrijven wat hij wil op de buitenkant. Tussenstations lezen de buitenkant en kiezen een buur op de kaart die niet de vorige is.
 Storm: ik loop langs en pak bij elk groepje één strookje weg (dat ik op een tussenstation vind). Dat is het verlies.
 Verwacht: de meeste groepjes schrijven "Aan: Yara" en een nummer. Sommige vergeten "Van". Yara mist een stuk en moet een strookje terugsturen met "stuur stuk 3 opnieuw". De zender stuurt het dan nog eens.
-Als een groepje te vroeg klaar is: laat de strookjes van de ontvanger door elkaar schudden en nog eens ordenen zonder nummers. Dat voelt hoe nodig het nummer is.
-Rondlopen en noteren wat leerlingen op de buitenkant zetten: dat gebruik ik bij de nabespreking.
+Is een groepje te vroeg klaar, dan laat ik de ontvanger de strookjes door elkaar schudden en nog eens ordenen, zonder nummers. Zo voelen ze hoe nodig het nummer is.
+Ik loop rond en noteer wat leerlingen op de buitenkant zetten. Dat gebruik ik bij de nabespreking.
 -->
 
 ---
@@ -79,10 +79,10 @@ layout: statement
 # Wat moest er op de buitenkant staan?
 
 <!--
-ONTDEKKEN, nabespreking (0:12 tot 0:13). Vraag aan de klas, schrijf op het bord wat de groepjes noemen.
-Verwacht: Aan, Van, het nummer ("stuk 2 van 4"). Vraag door: "Waarom Van? Wat deed Yara met een gemist stuk?" (terugsturen, opnieuw vragen). "Waarom 'van 4'?" (zodat Yara weet wanneer ze klaar is).
-Vraag ook: "Kwamen de strookjes in dezelfde volgorde aan als ze weggingen?" en "Wat deed een tussenstation?" (alleen lezen waar het heen moet en doorgeven).
-Noem de namen nog niet, dat is de volgende slide.
+ONTDEKKEN, nabespreking (0:12 tot 0:13). Ik vraag het aan de klas en schrijf op het bord wat de groepjes noemen.
+Verwacht: Aan, Van, het nummer ("stuk 2 van 4"). Ik vraag door: "Waarom Van? Wat deed Yara met een gemist stuk?" (terugsturen, opnieuw vragen). "Waarom 'van 4'?" (zodat Yara weet wanneer ze klaar is).
+Ik vraag ook: "Kwamen de strookjes in dezelfde volgorde aan als ze weggingen?" en "Wat deed een tussenstation?" (alleen lezen waar het heen moet en doorgeven).
+Ik noem de namen nog niet: dat komt op de volgende slide.
 -->
 
 ---
@@ -93,9 +93,9 @@ layout: statement
 
 <!--
 DE NAAM (0:13 tot 0:14). Nu krijgt het idee zijn naam.
-Een bericht wordt in stukjes geknipt. Elk stukje krijgt een buitenkant en heet een pakketje. Dit is hoe berichten, foto's en video's over het internet gaan: alles als pakketjes.
+Een bericht wordt in stukjes geknipt. Elk stukje krijgt een buitenkant en heet een pakketje. Zo gaan berichten, foto's en video's over het internet: alles als pakketjes.
 Het tussenstation uit het spel heet in het echt een router. Meer zeg ik er nu niet over: hoe een router weet welke buur hij moet kiezen, is de volgende les (E1.7).
-Schrijf "pakketje" en "router" op het bord.
+Ik schrijf "pakketje" en "router" op het bord.
 -->
 
 ---
@@ -128,11 +128,11 @@ clicks: 4
 <Pakketje />
 
 <!--
-UITLEG stap 1 (0:15 tot 0:18). Eén nieuw idee: de buitenkant van een pakketje, regel voor regel. Eerst voorspellen.
+UITLEG stap 1 (0:15 tot 0:18). Eén nieuw idee: de buitenkant van een pakketje, regel voor regel. De klas voorspelt eerst.
 Voor de eerste klik: "Pak jullie ronde 2 erbij. Welke drie dingen stonden op bijna elke buitenkant?" Twee leerlingen antwoorden.
 Klik 1: de inhoud, drie woorden. Klik 2: Aan. "Zonder Aan weet geen tussenstation waarheen." Klik 3: Van. "Zo kan Yara antwoorden en iets opnieuw vragen." Klik 4: Stuk 2 van 4. "Zo kan Yara de volgorde herstellen en weten wanneer ze klaar is."
-Let op: elke regel die erbij komt, en wat die regel oplost. Een leerling verklaart waarom het stuknummer erop moet.
-Nog niet erbij: hoe het adres er echt uitziet (E1.7).
+De klas let op elke regel die erbij komt en op wat die regel oplost. Een leerling verklaart waarom het stuknummer erop moet.
+Ik laat nog weg hoe het adres er echt uitziet (E1.7).
 -->
 
 ---
@@ -146,12 +146,12 @@ Een pakketje heeft geen stuknummer.
 <Keuze :opties="['De stukjes op volgorde zetten', 'Zien van wie het komt', 'Het pakketje openen', 'Zien dat het aankomt']" :goed="0" />
 
 <!--
-CONTROLE 1 (0:18 tot 0:19), doel 1. Wisbordjes, tegelijk omhoog.
+CONTROLE 1 (0:18 tot 0:19), doel 1. De bordjes gaan tegelijk omhoog.
 Goed is A: zonder nummer weet Yara de volgorde niet, en ook niet of er een stuk mist.
-Wie B kiest, leest "Van" niet: Van staat er juist wel op. Laat de klas de buitenkant nog eens opnoemen.
-Wie C kiest, denkt aan geheimhouding in plaats van aan wat er op de buitenkant moet staan: terug naar slide 8.
+Wie B kiest, leest "Van" niet: Van staat er juist wel op. Ik laat de klas de buitenkant nog eens opnoemen.
+Wie C kiest, denkt aan geheimhouding in plaats van aan wat er op de buitenkant moet staan. Dan ga ik terug naar slide 8.
 Wie D kiest, verwart aankomen met compleet zijn: aankomen kan altijd, maar Yara weet niet of alles er is.
-Minder dan 80% goed: slide 8 nog een keer, klik 4 apart: "wat gaat er mis zonder dit regeltje?"
+Heeft minder dan 80% het goed, dan speel ik slide 8 nog een keer af en doe ik klik 4 apart: "Wat gaat er mis zonder dit regeltje?"
 -->
 
 ---
@@ -164,12 +164,12 @@ clicks: 9
 
 <!--
 UITLEG stap 2 (0:19 tot 0:22). Eén nieuw idee: elk pakketje zoekt zijn eigen weg, dus de volgorde en de aankomst kloppen niet vanzelf.
-Voor klik 1: "Elk pakketje mag zijn eigen weg kiezen. Welk pakketje komt het eerst aan?" Handen omhoog voor 1, 2, 3 of 4. (Het is pakketje 4: de kortste weg.)
-De R's zijn de tussenstations, de routers. Elke klik is één stap over een verbinding. Laat de klas hardop meetellen.
+Voor klik 1: "Elk pakketje mag zijn eigen weg kiezen. Welk pakketje komt als eerste aan?" Handen omhoog voor 1, 2, 3 of 4. (Het is pakketje 4: de kortste weg.)
+De R's zijn de tussenstations, de routers. Elke klik is één stap over een verbinding. De klas telt hardop mee.
 Klik 3: "Pakketje 4 is er al. Pakketje 3 is verdwenen, een storm of een kapotte verbinding." Klik 5: "Yara heeft 4, 2 en 1. Stuk 3 mist." Klik 6: Yara vraagt het opnieuw. Klik 7 tot 9: stuk 3 neemt een andere weg en komt aan.
-Let op: de weg die elk pakketje neemt, en welk pakketje het eerst aankomt. Na klik 9 verklaart een leerling waarom de volgorde van aankomst niet klopt.
-Zeg: in het echt gebeurt dit duizenden keren per seconde. Verlies is gewoon, niet bijzonder.
-Nog niet erbij: hoe de routers de weg kiezen (E1.7).
+De klas let op de weg die elk pakketje neemt en op welk pakketje als eerste aankomt. Na klik 9 verklaart een leerling waarom de volgorde van aankomst niet klopt.
+Ik zeg erbij: in het echt gebeurt dit duizenden keren per seconde. Verlies komt gewoon vaak voor.
+Ik laat nog weg hoe de routers de weg kiezen (E1.7).
 -->
 
 ---
@@ -183,12 +183,12 @@ Stuk 3 mist.
 <Keuze :opties="['Ze raadt wat stuk 3 was', 'Ze leest de zin zonder stuk 3', 'Ze begint opnieuw bij stuk 1', 'Ze vraagt stuk 3 opnieuw']" :goed="3" />
 
 <!--
-CONTROLE 2 (0:22 tot 0:23), doel 2. Wisbordjes, tegelijk omhoog.
+CONTROLE 2 (0:22 tot 0:23), doel 2. De bordjes gaan tegelijk omhoog.
 Goed is D: alleen het ontbrekende stuk opnieuw, niet alles.
-Wie A kiest, vertrouwt op gokken: "Zou je raden bij 'ik kook ...'?" Een raad kan fout zijn.
+Wie A kiest, vertrouwt op gokken: "Zou je raden bij 'ik kook ...'?" Een gok kan fout zijn.
 Wie B kiest, leest door ondanks het gat: de zin klopt dan niet meer.
 Wie C kiest, stuurt te veel opnieuw: dat kost tijd. Alleen wat mist.
-Minder dan 80% goed: slide 10, klik 5 tot 9 nog een keer, daarna vragen: wat stuurde Sam de tweede keer?
+Heeft minder dan 80% het goed, dan speel ik slide 10, klik 5 tot 9, nog een keer af en vraag ik daarna: "Wat stuurde Sam de tweede keer?"
 -->
 
 ---
@@ -200,14 +200,14 @@ clicks: 5
 <Ontvangst />
 
 <!--
-VOORDOEN, hardop denken (0:23 tot 0:26). Eén klik per denkstap. Ik denk hardop, de klas zegt na elke klik mee wat de volgende stap is.
-Voor klik 1: "Dit liggen er: 4, 2 en 1. Waar begin ik?"
+VOORDOEN, hardop denken (0:23 tot 0:26). Bij elke klik hoort één denkstap. Ik denk hardop en de klas zegt na elke klik wat de volgende stap is.
+Voor klik 1: "Dit heb ik: 4, 2 en 1. Waar begin ik?"
 Klik 1: "Ik leg ze eerst op nummer. De volgorde van aankomst zegt niets, het nummer zegt alles."
 Klik 2: "Nu kijk ik welk vakje leeg is. Vakje 3. Dus stuk 3 mist. Ik ga nog niet lezen, want de zin zou niet kloppen."
 Klik 3: "Ik stuur Sam een bericht: stuur stuk 3 opnieuw. Alleen dat ene stuk, niet alles."
 Klik 4: "Stuk 3 is er. Alle vier de vakjes zijn vol."
 Klik 5: "Pas nu lees ik van 1 tot en met 4: Yara, kom vanavond om zeven uur eten bij mij, ik kook pasta."
-Zeg erbij: dit klusje "ordenen, gat zien, opnieuw vragen" is werk voor één laag. Welke, zien we nu.
+Ik zeg erbij: dit klusje "ordenen, gat zien, opnieuw vragen" is werk voor één laag. Welke, zien we nu.
 -->
 
 ---
@@ -219,13 +219,13 @@ clicks: 4
 <Inpakken />
 
 <!--
-UITLEG stap 3 (0:26 tot 0:28). Eén nieuw idee: een netwerk is in vier lagen verdeeld, elk met één klus. Eerst voorspellen.
-Voor klik 1: "Wie moet in je telefoon de zin in stukken knippen en tellen? De chat-app of iets anders?" Laat twee leerlingen gokken.
+UITLEG stap 3 (0:26 tot 0:28). Eén nieuw idee: een netwerk is in vier lagen verdeeld, elk met één klus. De klas voorspelt eerst.
+Voor klik 1: "Wie moet in je telefoon de zin in stukken knippen en tellen? De chat-app of iets anders?" Twee leerlingen gokken.
 Klik 1: toepassing. De app maakt het bericht. Klik 2: transport. Knipt in stukken, telt, vraagt een gemist stuk opnieuw: dat was het werk van Yara bij de ontvangst. Klik 3: internet. Zet Aan en Van erop en kiest de weg (hoe, dat is E1.7). Klik 4: verbinding. Brengt het pakketje naar de volgende buur, over wifi of kabel.
-Let op: de klus per laag. Een leerling verklaart waarom de app de zin niet zelf knipt.
+De klas let op de klus per laag. Een leerling verklaart waarom de app de zin niet zelf knipt.
 Aan de ontvangstkant gaat het omgekeerd: van verbinding terug naar toepassing. Elke laag pakt zijn eigen buitenkant uit.
-Verbind met E1.1: dit zijn de lagen van het netwerk, een andere indeling dan fysiek, logisch en toepassing. De app is de toepassingslaag van E1.1. Wifi en kabel zijn fysieke laag. Transport en internet zijn software in de logische laag.
-Nog niet erbij: het woord protocol, andere modellen met meer lagen.
+Ik koppel dit aan E1.1: dit zijn de lagen van het netwerk, een andere indeling dan fysiek, logisch en toepassing. De app is de toepassingslaag van E1.1. Wifi en kabel zijn fysieke laag. Transport en internet zijn software in de logische laag.
+Ik laat het woord protocol en andere modellen met meer lagen nog weg.
 -->
 
 ---
@@ -237,12 +237,12 @@ clicks: 1
 <Keuze :opties="['Toepassing', 'Transport', 'Internet', 'Verbinding']" :goed="1" />
 
 <!--
-CONTROLE 3 (0:28 tot 0:29), doel 3. Wisbordjes, tegelijk omhoog.
+CONTROLE 3 (0:28 tot 0:29), doel 3. De bordjes gaan tegelijk omhoog.
 Goed is B: transport knipt, telt en vraagt opnieuw.
 Wie A kiest, denkt dat de app dat doet. De app maakt het bericht, meer niet.
 Wie C kiest, verwart nummers met adressen: internet zet Aan en Van erop, transport het stuknummer.
 Wie D kiest, denkt aan de kabel of wifi: verbinding brengt het naar de volgende buur, meer niet.
-Minder dan 80% goed: slide 13, klik 2 nog een keer, vraag: wat staat er op de buitenkant van deze laag?
+Heeft minder dan 80% het goed, dan speel ik slide 13, klik 2, nog een keer af en vraag ik: "Wat staat er op de buitenkant van deze laag?"
 -->
 
 ---
@@ -258,7 +258,7 @@ clicks: 3
 <!--
 BEGELEIDE INOEFENING (0:29 tot 0:32). Werkblad opdracht 1.
 Ik doe regel 1, hardop: "Een browser is een programma dat ik zelf gebruik. Dus toepassing."
-Wij doen regel 2 en 3: de klas zegt voor, ik klik en schrijf. Bij regel 3: "Wat staat er op de buitenkant? Aan en Van. Dat zet de laag internet erop."
+Wij doen regel 2 en 3: de klas zegt het antwoord en ik klik en schrijf. Bij regel 3: "Wat staat er op de buitenkant? Aan en Van. Dat zet de laag internet erop."
 Jij doet regel 4 op de volgende slide met een wisbordje (controle 4). Daarna werkblad opdracht 1e en 1f en rondlopen.
 -->
 
@@ -273,12 +273,12 @@ Je telefoon zendt het naar de router thuis.
 <Keuze :opties="['Toepassing', 'Transport', 'Internet', 'Verbinding']" :goed="3" />
 
 <!--
-CONTROLE 4 (0:32 tot 0:34), doel 3. Wisbordjes, tegelijk omhoog. Jij doet.
+CONTROLE 4 (0:32 tot 0:34), doel 3. De bordjes gaan tegelijk omhoog. Jij doet.
 Goed is D: het gaat om de stap over één wifi- of kabelverbinding.
 Wie A kiest, denkt aan wat er op het scherm komt, niet aan wat het pakketje doet.
 Wie B kiest, denkt aan het knippen en tellen. Dat was de vorige stap.
 Wie C kiest, denkt aan de route: internet kiest welke weg, verbinding brengt het één stap verder.
-Starten met zelfstandig werken als ongeveer 80% goed heeft. Anders: opdracht 1e en 1f eerst klassikaal en het zelfstandig werken met twee minuten inkorten.
+Ik begin pas met het zelfstandig werken als ongeveer 80% het goed heeft. Anders doe ik opdracht 1e en 1f eerst klassikaal en kort ik het zelfstandig werken met twee minuten in.
 -->
 
 ---
@@ -288,7 +288,7 @@ Starten met zelfstandig werken als ongeveer 80% goed heeft. Anders: opdracht 1e 
 - Havo: 1e, 1f, 2, 3
 - Vwo: 2, 3, 4
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Hulpkaart, dan je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -299,7 +299,7 @@ Klaar? Havo opdracht 4, vwo 5.
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:46). Alleen starten als controle 4 goed ging.
+ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 4 goed ging.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (havo opdracht 4, vwo opdracht 5).
 Wie bij de wisbordjes twijfelde, werkt eerst met mij aan opdracht 1e. Daarna loop ik rond en vraag ik bij opdracht 2 "Hoe controleer je dat?" en bij opdracht 3 "Wat is je volgende stap?".
 Opdracht 5 is huiswerk (havo 8 minuten, vwo 8 plus opdracht 6, samen ongeveer 14).
@@ -307,7 +307,7 @@ Opdracht 5 is huiswerk (havo 8 minuten, vwo 8 plus opdracht 6, samen ongeveer 14
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Waarom heeft een pakketje een buitenkant?
 2. Pakketje 2 van 5 mist. Wat doet de ontvanger?
@@ -315,9 +315,9 @@ Opdracht 5 is huiswerk (havo 8 minuten, vwo 8 plus opdracht 6, samen ongeveer 14
 4. Wat snap je nog niet helemaal?
 
 <!--
-EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:46 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Antwoorden: 1. Aan zodat tussenstations weten waarheen, Van zodat de ontvanger kan antwoorden, stuknummer zodat de volgorde en het ontbrekende stuk te zien zijn (doel 1). 2. Alleen stuk 2 opnieuw vragen en pas lezen als alles er is (doel 2). 3. Toepassing, transport, internet, verbinding, met bijvoorbeeld transport knipt en telt (doel 3).
-Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan stel ik aan het begin van E1.7 één extra mondelinge vraag over het opnieuw vragen.
+Na de les noteer ik per antwoord het percentage. Is bij vraag 2 minder dan 80% goed, dan stel ik aan het begin van E1.7 één extra mondelinge vraag over het opnieuw vragen.
 -->
 
 ---

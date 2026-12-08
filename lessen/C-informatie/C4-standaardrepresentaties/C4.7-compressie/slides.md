@@ -38,7 +38,7 @@ Zeg: dit getal, 288, onthoudt iedereen. Zo meteen proberen we eronder te komen.
 
 ---
 
-# Dicteer dit plaatje. Elk getal kost geld.
+# Dicteer dit plaatje. Elk getal dat je zegt, kost tijd.
 
 <RunBeeld />
 
@@ -61,12 +61,12 @@ clicks: 4
 <RunBeeld />
 
 <!--
-ONTDEKKEN (0:06 tot 0:09). Eerst voorspellen: "Hoeveel getallen heeft de hele afbeelding nodig, denk je?" Laat ze een getal opschrijven.
+ONTDEKKEN (0:06 tot 0:09). Eerst voorspellen: "Hoeveel getallen heeft het hele plaatje nodig, denk je?" Laat ze een getal opschrijven.
 Klik 1: de eerste drie rijen. De witte en zwarte vakjes wisselen. "11, 2, 11": elke rij is een paar stukken.
 Klik 2: acht rijen. Klik 3: alle rijen. De onderste rij begint met zwart: dat is het getal 0 vooraan.
 Waarop de klas let: dat elke rij een paar stukken is. Na klik 4 verklaart een leerling waarom het aantal getallen kleiner is dan het aantal pixels.
 Klik 4: 39 getallen. Een getal tot en met 24 past in 5 bits (2 tot de macht 5 is 32, dat weten we uit C4.1). Dus 39 maal 5 is 195 bits tegen 288.
-Vraag: "Wie had minder dan 39 getallen gezegd?" Dat kan: rij 7 en 8 zijn gelijk, en ook rij 9, 10 en 11. Wie dat zei ("zelfde als de vorige"), gebruikte een ander trucje. Het idee van deze les is stukken tellen per rij.
+Vraag: "Wie had minder dan 39 getallen gezegd?" Dat kan: rij 7 en 8 zijn gelijk, en ook rij 9, 10 en 11. Wie dat zei ("dezelfde als de vorige"), gebruikte een ander trucje. Het idee van deze les is stukken tellen per rij.
 -->
 
 ---
@@ -131,11 +131,11 @@ clicks: 1
 <PlaatVergelijk />
 
 <!--
-UITLEG stap 1 en CONTROLE 2 (0:13 tot 0:15). Doel 1, wanneer helpt het? Eerst voorspellen: iedereen schrijft A, B of C op het wisbordje en steekt tegelijk op.
+UITLEG stap 1 en CONTROLE 2 (0:13 tot 0:15). Doel 1, wanneer helpt het? Eerst voorspellen: iedereen schrijft A, B of C op het wisbordje en houdt tegelijk het bordje omhoog.
 Klik 1: A (vlak) 140 bits, B (dambord) 1470 bits, C (huis) 195 bits. Het dambord heeft op elke pixel een nieuw stuk: 294 getallen van 5 bits, dat is meer dan 288.
 Wie A kiest, ziet dat het vlak weinig zwart heeft maar niet dat de stukken groot zijn. Wie C kiest, ziet de details van het huis.
 Waarop de klas let: hoe lang de stukken zijn. Een leerling verklaart waarom het dambord groter wordt.
-Zeg: run-length helpt bij lange stukken, het schaadt bij steeds wisselende pixels. Dit is geen foutje: er bestaat geen truc die alles kleiner maakt (vwo, opdracht 7).
+Zeg: run-length helpt bij lange stukken, bij steeds wisselende pixels maakt het het plaatje juist groter. Dit is geen foutje: er bestaat geen truc die alles kleiner maakt (vwo, opdracht 7).
 Minder dan 80% goed: schrijf één rij van het dambord als stukken op het bord (0 1 1 1 1 ...), dan zien ze dat elke pixel een stuk is.
 -->
 
@@ -233,7 +233,7 @@ Zon 0, wolk 10, regen 110, storm 111
 
 <!--
 CONTROLE 4 (0:26 tot 0:27). Doel 2, lezen. Wisbordjes, tegelijk omhoog. Daarna klikken: 110 is regen, 0 is zon, 10 is wolk.
-Wie "wolk, zon, regen" kiest, leest van achteren. Wie "storm, zon, wolk" kiest, stopt te vroeg bij 11 of verwart regen en storm. Wie "regen, wolk, zon" kiest, leest 0 10 als 01 0: hij mist dat 0 al een blad is.
+Wie "wolk, zon, regen" kiest, leest van achteren. Wie "storm, zon, wolk" kiest, stopt te vroeg bij 11 of verwart regen en storm. Wie "regen, wolk, zon" kiest, leest 0 10 als 01 0: hij ziet niet dat 0 al een blad is.
 Minder dan 80% goed: slide 12 nog een keer, nu met 110010, en de klas zegt de zin mee.
 -->
 
@@ -253,7 +253,7 @@ clicks: 2
 CONTROLE 5 (0:27 tot 0:29). Doel 2, rekenen. Iedereen rekent zelf, anderhalve minuut: 14 maal 1, 6 maal 2, 3 maal 3, 1 maal 3. Wisbordje, tegelijk omhoog.
 Klik 1: 38 is goed (14 + 12 + 9 + 3). Klik 2: het bericht met de korte codes eronder.
 Wie 24 kiest, geeft elk uur één bit. Wie 36 kiest, geeft storm één bit in plaats van drie. Wie 48 kiest, rekent nog met de vaste code.
-Zeg: van 48 naar 38 bits is een kwart kleiner. Gewoon doordat zon vaak voorkomt. Hoe scheefer het bericht, hoe groter de winst. Het bericht blijft precies hetzelfde: je kunt het terugkrijgen.
+Zeg: van 48 naar 38 bits is een kwart kleiner. Dat komt alleen doordat zon vaak voorkomt. Hoe scheefer het bericht, hoe groter de winst. Het bericht blijft precies hetzelfde: je kunt het terugkrijgen.
 Minder dan 80% goed: samen de bits van wolk uitrekenen (6 keer 2 is 12) en de klas de rest zelf laten doen.
 -->
 
@@ -355,10 +355,10 @@ Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goe
 layout: end
 ---
 
-# Wat als er een bit omvalt?
+# Wat als er een bit omklapt?
 
 Volgende les: fouten ontdekken en herstellen
 
 <!--
-AFSLUITING (0:49 tot 0:50). Vooruitblik op C4.8. We hebben bits weggehaald. Nu andersom: wat als een bit onderweg verandert? Lees 110010 met de boom van slide 12 en laat één bit omvallen: alle codes erna schuiven op. Kunnen we fouten ontdekken en zelfs herstellen? C4.8 begint met een letter waarvan één bit omvalt.
+AFSLUITING (0:49 tot 0:50). Vooruitblik op C4.8. We hebben bits weggehaald. Nu andersom: wat als een bit onderweg verandert? Lees 110010 met de boom van slide 12 en laat één bit omklappen: alle codes erna schuiven op. Kunnen we fouten ontdekken en zelfs herstellen? C4.8 begint met een letter waarvan één bit omklapt.
 -->

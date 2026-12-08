@@ -74,8 +74,8 @@ Groep: ........................   Gezien in ronde: ........
 | --- | --- |
 | 1 Gebruiker en probleem zijn duidelijk | |
 | 2 De proef werkt en laat de taak zien | |
-| 3 Bewijs en eerlijkheid over gebreken | |
-| 4 Iedereen spreekt en antwoordt op vragen | |
+| 3 Er is bewijs, en de gebreken zijn genoemd | |
+| 4 Iedereen spreekt en beantwoordt vragen | |
 
 Top (wat zag je, bij welk criterium?): ..................................................................
 

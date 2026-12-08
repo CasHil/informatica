@@ -17,7 +17,7 @@ const k = computed(() => Math.min(3, $clicks.value ?? 0))
   <div class="pnp">
     <svg viewBox="0 0 880 350" class="pnp-svg" role="img" aria-label="P ligt binnen NP">
       <rect x="2" y="2" width="876" height="346" rx="10" class="pnp-kader" />
-      <text x="20" y="34" class="pnp-kop">Vragen waar het antwoord ja of nee is</text>
+      <text x="20" y="34" class="pnp-kop">Vragen met ja of nee als antwoord</text>
       <g class="pnp-laag" :class="{ 'is-aan': k >= 1 }">
         <ellipse cx="440" cy="200" rx="400" ry="135" class="pnp-np" />
         <text x="440" y="112" class="pnp-naam" text-anchor="middle">NP: een voorstel is snel te controleren</text>
@@ -33,7 +33,7 @@ const k = computed(() => Math.min(3, $clicks.value ?? 0))
       </g>
       <g class="pnp-laag" :class="{ 'is-aan': k >= 3 }">
         <ellipse cx="660" cy="236" rx="135" ry="62" class="pnp-vraag" />
-        <text x="600" y="160" class="pnp-vraagtekst" text-anchor="middle">Zit hier iets? Niemand weet het.</text>
+        <text x="600" y="160" class="pnp-vraagtekst" text-anchor="middle">Staat hier iets in? Niemand weet het.</text>
       </g>
     </svg>
   </div>

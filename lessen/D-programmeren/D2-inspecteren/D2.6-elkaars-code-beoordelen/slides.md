@@ -22,7 +22,7 @@ Bij binnenkomst: computer aan, eigen practicumprogramma (de versie van D1.25) op
 clicks: 1
 ---
 
-# Met welke melding kunnen de makers iets?
+# Welke melding helpt de makers het best?
 
 Denk aan de testronde van D1.24. Schrijf de letter op je wisbordje.
 
@@ -115,7 +115,7 @@ const stappen = [
 ]
 </script>
 
-# Met welke opmerking kan Sem iets?
+# Welke opmerking helpt Sem verder?
 
 <Opmerkingen :code="code" :opmerkingen="opm" :stappen="stappen" />
 
@@ -192,7 +192,7 @@ CONTROLE 1 (0:14 tot 0:16), doel 1. Wisbordjes, tegelijk omhoog. Daarna klikken.
 Goed is C: de opmerking gaat over de tests.
 Wie A kiest, denkt aan wat het programma doet bij 0 euro. Dat is ook een goede opmerking, maar een andere: "ik probeerde 0 euro en het bleef hangen" hoort bij werkt.
 Wie B of D kiest, weet nog niet waar getest over gaat.
-Minder dan 80% goed: terug naar de vorige slide, bij elk criterium "waar kijk je?"
+Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, bij elk criterium "waar kijk je?"
 -->
 
 ---
@@ -258,7 +258,7 @@ clicks: 1
 CONTROLE 2 (0:21 tot 0:23), doel 2. Wisbordjes, tegelijk omhoog. Daarna klikken.
 Goed is A: waar, wat ik merkte, voorstel.
 Wie B kiest: aardig, maar Sem weet niet wat hij moet houden. Wie C kiest: wel een regel, maar geen "wat ik merkte" en geen voorstel. Wie D kiest: gaat over Sem, en "altijd" klopt nooit.
-Minder dan 80% goed: terug naar slide 4, laatste klik: de drie delen aanwijzen in C, en dan in A van deze slide.
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 4, laatste klik: de drie delen aanwijzen in C, en dan in A van deze slide.
 -->
 
 ---
@@ -321,7 +321,7 @@ CONTROLE 3 (0:25 tot 0:27), doel 3. Wisbordjes, tegelijk omhoog. Daarna klikken.
 Goed is C: de maker beslist, en de reden laat zien dat je de tip gelezen hebt.
 Wie A kiest, verdedigt zich. Wat de beoordelaar merkte, is waar, ook als jij het anders bedoelde.
 Wie B kiest: dan weet de beoordelaar niet of je hem gelezen hebt. Wie D kiest: feedback is een advies, geen opdracht.
-Minder dan 80% goed: terug naar de vorige slide, klik 2.
+Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, klik 2.
 -->
 
 ---
@@ -344,7 +344,7 @@ BEGELEIDE INOEFENING en CONTROLE 4 (0:27 tot 0:31), doel 2. Werkblad opdracht 1.
 1b, een tip bij leesbaar over kan: in tweetallen (wij doen). Twee tweetallen lezen voor.
 1c, een tip bij getest over kan: alleen (jij doet). CONTROLE 4: op het wisbordje, tegelijk omhoog. Dan pas klikken: een voorbeeld.
 Wie geen regel heeft, of alleen "meer testen" schrijft: welk deel ontbreekt? Wie kan(100, 10) == False verwacht: samen sporen, 100 euro is precies 10 weken en <= 10 geeft True.
-Minder dan 80% goed: drie bordjes overschrijven op het bord, de klas wijst per bordje de drie delen aan.
+Heeft minder dan 80% het goed, dan schrijf ik drie bordjes over op het bord en wijst de klas per bordje de drie delen aan.
 -->
 
 ---
@@ -359,7 +359,7 @@ Minder dan 80% goed: drie bordjes overschrijven op het bord, de klas wijst per b
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN deel 1 (0:31 tot 0:41). Werkblad opdracht 2. Alleen starten als controle 4 goed ging. Anders eerst één goede tip bij getest op het bord, de klas wijst de drie delen aan.
+ZELFSTANDIG WERKEN deel 1 (0:31 tot 0:41). Werkblad opdracht 2. Begin pas als controle 4 goed ging. Anders eerst één goede tip bij getest op het bord, de klas wijst de drie delen aan.
 Ik zeg de zes punten: wat (opdracht 2, per criterium één tip en minstens één top; vwo ook de opbouw), hoe (samen, de eerste twee minuten zonder hulp), hoe lang (de timer van tien minuten, daarna vier minuten voor opdracht 3), hulp (hulpkaart, buur, ik), het werk (het formulier blijft liggen en gaat naar de makers, zonder cijfer) en klaar (opdracht 6). Schuif twee computers door, zie de lijst.
 Wie bij controle 4 onder de balk bleef, schrijft eerst met mij één tip bij getest uit.
 Tweetal 1 beoordeelt 3, 2 beoordeelt 4, enzovoort (de lijst bij de deur). De eindbalans van D1.25 ligt naast elke computer.

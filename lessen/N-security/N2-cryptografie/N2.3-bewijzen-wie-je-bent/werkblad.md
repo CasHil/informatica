@@ -150,5 +150,5 @@ Vul de tabel in: wat kan er misgaan, en is dat een technisch of een menselijk pr
 
 1. Eve verandert één teken van een ondertekend bericht. Wat ziet Noor?
 2. Wat zit er in een certificaat?
-3. Waarom stuurt inloggen met een sleutelpaar geen geheim over de lijn?
+3. Waarom gaat er bij inloggen met een sleutelpaar geen geheim over de lijn?
 4. Wat snap je nog niet helemaal?

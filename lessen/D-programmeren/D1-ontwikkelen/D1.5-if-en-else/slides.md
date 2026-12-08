@@ -355,7 +355,7 @@ Klaar? Opdracht 7. Thuis: 6.
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 4 en 5 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
-Wie bij controle 4 of 5 onder de balk zat, werkt eerst met mij aan opdracht 3. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?"
+Wie bij controle 4 of 5 onder de 80% zat, werkt eerst met mij aan opdracht 3. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?"
 Opdracht 3 is op de computer: het poortje van de achtbaan. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Veel gezien: de dubbele punt vergeten, = typen waar == moet, else laten inspringen, int() vergeten bij de invoer.
 Huiswerk havo: opdracht 4 afmaken en opdracht 6, ongeveer 20 minuten. Huiswerk vwo: opdracht 5c en opdracht 6, ongeveer 15 minuten.

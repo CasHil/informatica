@@ -20,7 +20,7 @@ const bytes = [
   { hex: 'AB', nu: 'ë' },
 ]
 const lezers = [
-  { code: 'encoding="utf-8"', uit: 'Zoë', goed: true, bij: 'zelfde afspraak als de schrijver' },
+  { code: 'encoding="utf-8"', uit: 'Zoë', goed: true, bij: 'dezelfde afspraak als de schrijver' },
   { code: 'encoding="latin-1"', uit: 'ZoÃ«', goed: false, bij: 'twee bytes gelezen als twee tekens' },
   { code: 'encoding="ascii"', uit: 'UnicodeDecodeError', goed: false, bij: 'byte C3 bestaat niet in ASCII' },
 ]

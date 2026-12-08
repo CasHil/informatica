@@ -179,7 +179,7 @@ De instructie telt mee in de tien minuten en staat ook op de slide:
 
 Haalbaarheid: opdracht 2 kost twee minuten en opdracht 3 vijf tot zes minuten (de editor starten, vijf regels typen en twee keer testen). Daarna is er nog twee tot drie minuten over. Dat is genoeg om opdracht 4 over te typen en de foutmelding te zien (4a), niet om hem af te maken. Vwo slaat opdracht 2 over, maakt opdracht 3 en 4 af en begint aan de voorspellingen van 5a. De laatste opdracht van de route gaat dus mee naar huis, samen met opdracht 6. Dat is thuis ongeveer een kwartier (havo en vwo allebei: de laatste opdracht van de route en opdracht 6).
 
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij moment 3 of 4 onder de balk zat, werkt de eerste minuten met mij aan opdracht 3 (het programma in twee regels) en gaat daarna zelfstandig verder. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?" Ik geef opmerkingen, geen cijfer. Wat ik veel zie: de tweede haak vergeten bij `int(input("..."))`, en een komma typen waar een punt moet.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij moment 3 of 4 onder de 80% zat, werkt de eerste minuten met mij aan opdracht 3 (het programma in twee regels) en gaat daarna zelfstandig verder. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?" Ik geef opmerkingen, geen cijfer. Wat ik veel zie: de tweede haak vergeten bij `int(input("..."))`, en een komma typen waar een punt moet.
 
 ## Afsluiting (exit-ticket)
 

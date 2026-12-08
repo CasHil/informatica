@@ -83,7 +83,7 @@ function nieuw() { leeg(); geprobeerd.value = 0; beste.value = 0 }
       </div>
       <p class="rz-regel">Gewicht: <b>{{ gewicht }}</b> van {{ maximum }} kg <span v-if="teZwaar" class="rz-mark">te zwaar</span></p>
       <p class="rz-regel">Waarde: <b>{{ waarde }}</b> punten</p>
-      <p class="les-bijschrift">Beste die past tot nu toe: {{ beste }} punten, na {{ geprobeerd }} klikken</p>
+      <p class="les-bijschrift">Beste rugzak die past, tot nu toe: {{ beste }} punten, na {{ geprobeerd }} klikken</p>
       <p v-if="toonBeste" class="rz-regel">De beste van alle {{ 2 ** spullen.length }} rugzakken: <b>{{ optimum.waarde }}</b> punten</p>
       <div class="rz-knoppen">
         <button class="les-knop is-stil" @click.stop="leeg">Leeg</button>

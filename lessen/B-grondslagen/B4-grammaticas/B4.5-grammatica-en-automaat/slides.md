@@ -34,7 +34,7 @@ S → b
 VOORKENNIS (0:00 tot 0:03). Ophaalvraag uit B4.2: afleiden met regels. Dit is geen genummerd controlemoment. Iedereen schrijft een letter op het wisbordje en steekt het bordje op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: A (aab). S ⇒ aS ⇒ aaS ⇒ aab. Elke keer dat je de eerste regel gebruikt, komt er een a bij, en met de tweede regel stop je met een b.
 Wie B, C of D kiest, zet de b niet aan het eind: de enige regel die S laat verdwijnen is S → b, dus b komt altijd laatste.
-Zeg erbij: hoofdletters zijn nonterminals, kleine letters zijn terminals (B4.1). Nieuw vandaag: een nonterminal is één letter (S in plaats van een woord als SOM) en de symbolen staan zonder spaties aan elkaar. Dat blijft zo de hele les.
+Ik zeg erbij: hoofdletters zijn nonterminals, kleine letters zijn terminals (B4.1). Nieuw vandaag: een nonterminal is één letter (S in plaats van een woord als SOM) en de symbolen staan zonder spaties aan elkaar. Dat blijft zo de hele les.
 Vervolgvraag: "Welke taal is dit?" Nul of meer a's en dan één b. "En als patroon?" a*b (B4.4).
 Tweede ophaalvraag, mondeling, uit B3.5 (een eerdere unit): "Welke taal kan een eindige automaat niet herkennen, en waarom niet?" Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Goed: evenveel a's als b's, want een eindige automaat heeft een eindig geheugen en kan niet onbegrensd tellen. Een tweede leerling zegt het in eigen woorden na. Ik heb dit straks nodig bij slide 8.
 -->
@@ -69,7 +69,7 @@ build: words
 <!--
 ONTDEKKEN (0:10 tot 0:11). De ontdekking in één zin, door de leerlingen zelf gevonden. Nu de namen.
 Een nonterminal is een toestand. Het startsymbool S is de begintoestand. Een regel A → aB is een pijl van A naar B met a. Een regel A → ε maakt A tot eindtoestand.
-Dit is dezelfde taal in drie jassen: een patroon (B4.4), een automaat (B3), een grammatica (B4). Vanaf hier is het gereedschap: wat je met de ene beschrijving kunt, kun je ook met de andere.
+Dit is dezelfde taal op drie manieren beschreven: een patroon (B4.4), een automaat (B3), een grammatica (B4). Vanaf hier is het gereedschap: wat je met de ene beschrijving kunt, kun je ook met de andere.
 -->
 
 ---
@@ -80,9 +80,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Omzetten: automaat naar grammatica en terug
-- Uitleggen: wat een grammatica extra kan
-- Kiezen: welke beschrijving past, met reden
+- Automaat en grammatica in elkaar omzetten
+- Uitleggen wat een grammatica extra kan
+- Met een reden de passende beschrijving kiezen
 
 </Stagger>
 
@@ -126,7 +126,7 @@ UITLEG stap 1 (0:12 tot 0:16). Eén nieuw idee: de vertaalregels tussen grammati
 De klas voorspelt per klik wat de regel wordt en let op wat links en rechts van de pijl staat. Een leerling verklaart waarom A → ε een eindtoestand maakt.
 Verbinding: de regels en de tekening zijn twee weergaven van dezelfde automaat.
 Hardop denken: "Klik 1: A → aB. Links van de pijl staat waar ik vandaan kom, rechts wat ik lees en waar ik heen ga. Een a lezen en dan B: een pijl van A naar B met a. Klik 2: A → ε. Er komt niets meer: het woord mag hier stoppen. Dus A is een eindtoestand. Klik 3: S is het startsymbool. Daar begint de afleiding, dus daar begint de automaat."
-Let op wat eruit komt: alles wat de automaat leest, staat in de regels. Een regel die nog iets achter de nonterminal zet (zoals A → aBb) heeft geen pijl; dat komt in stap 2.
+Ik zeg erbij: alles wat de automaat leest, staat in de regels. Een regel die nog iets achter de nonterminal zet (zoals A → aBb) heeft geen pijl; dat komt in stap 2.
 Bewust nog niet erbij: regels met twee hulpsymbolen, en de omzetting van een regel naar meerdere pijlen.
 -->
 
@@ -134,7 +134,7 @@ Bewust nog niet erbij: regels met twee hulpsymbolen, en de omzetting van een reg
 clicks: 1
 ---
 
-# Wat wordt de regel A → bC?
+# Wat wordt de regel A → bC in de automaat?
 
 <Keuze :opties="['Een eindtoestand C', 'Een pijl van A naar C met b', 'Een pijl van C naar A met b', 'Een pijl van b naar A met C']" :goed="1" />
 
@@ -142,7 +142,7 @@ clicks: 1
 CONTROLE 1 (0:16 tot 0:17), doel 1. Wisbordjes, tegelijk omhoog, dan klikken.
 Goed: B. Links van de pijl staat waar je vandaan komt (A), rechts wat je leest (b) en waar je heen gaat (C).
 Wie A kiest, verwart deze regel met een ε-regel: die maakt een eindtoestand, deze regel leest een b. Wie C kiest, draait de richting om. Wie D kiest, ziet b als toestand: kleine letters zijn symbolen, hoofdletters toestanden.
-Minder dan 80% goed: ga terug naar slide 3, klik 3 (A → bB) en zeg de regel hardop in woorden.
+Minder dan 80% goed: dan ga ik terug naar slide 3, klik 3 (A → bB) en zeg ik de regel hardop in woorden.
 -->
 
 ---
@@ -162,7 +162,7 @@ Klik 3: "En nog een keer. Drie a's links, drie b's rechts. Elke keer komen er ee
 Klik 4: "Nu S → ε: S verdwijnt. Wat overblijft, is aaabbb."
 De klas let op waar S blijft staan en wat er links en rechts bij komt. Een leerling verklaart waarom elke a samen met een b komt.
 Daarna zeg ik het verband met B3.5 hardop: "De automaat kon dit niet: tellen zonder grens past niet in een eindig aantal toestanden. De grammatica hoeft niet te tellen. Het zit in de regel: elke a komt samen met een b. En je mag de regel zo vaak toepassen als je wilt: er is geen grens."
-Haal B4.1 op: "In opdracht 6 schreven jullie zelf S → a b | a S b. Dit is die regel; met S → ε hoort ook het lege woord erbij."
+Ik haal B4.1 op: "In opdracht 6 schreven jullie zelf S → a b | a S b. Dit is die regel; met S → ε hoort ook het lege woord erbij."
 Bewust nog niet erbij: de ontleedboom (B4.2), en een bewijs dat geen enkele automaat dit kan (dat hebben we in B3.5 gezien).
 -->
 
@@ -176,7 +176,7 @@ clicks: 1
 
 <!--
 CONTROLE 2 (0:23 tot 0:25), doel 2. Wisbordjes.
-Goed: C (S → aSb). Bij een pijl komt na het gelezen symbool precies één toestand. Hier staat S in het midden, met nog een b erachter: de automaat moet onthouden dat er nog een b moet komen, en dat zijn er onbegrensd veel. Dat kan een eindige automaat niet (B3.5). Zeg het precies: de regel kan geen pijl worden; dat er voor deze taal ook geen andere automaat is, weten we uit B3.5.
+Goed: C (S → aSb). Bij een pijl komt na het gelezen symbool precies één toestand. Hier staat S in het midden, met nog een b erachter: de automaat moet onthouden dat er nog een b moet komen, en dat zijn er onbegrensd veel. Dat kan een eindige automaat niet (B3.5). Ik zeg het precies: de regel kan geen pijl worden; dat er voor deze taal ook geen andere automaat is, weten we uit B3.5.
 Wie A of D kiest, ziet niet dat die regels pijlen worden (A → aB: pijl met a; S → bS: lus). Wie B kiest, vergeet dat een regel met ε wel in de automaat past: niet als pijl, maar als eindtoestand.
 Minder dan 80% goed: doe slide 8, klik 1 nog eens: "waar staat de S? In het midden, met een b erachter."
 -->
@@ -259,7 +259,7 @@ Fouten: de richting omgedraaid (T → Sa), de ε-regel vergeten, of de lus (S �
 
 - Basis: opdracht 2, 3, 5
 - Verdieping: opdracht 2, 4, 5
-- Eerste twee minuten: geen hulp
+- De eerste twee minuten werk je alleen
 - Vast? Hulpkaart, dan buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
@@ -271,7 +271,7 @@ Klaar? Opdracht 6.
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Start alleen als controle 3 en 4 goed gingen; anders doe ik eerst opdracht 1c en 1d klassikaal en kort ik de tijd in tot 7 minuten.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Ik start alleen als controle 3 en 4 goed gingen. Anders doe ik eerst opdracht 1c en 1d klassikaal en kort ik de tijd in tot 7 minuten.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 1c en 1d. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Alles kan op papier; er is geen computer nodig.
 Huiswerk basis: opdracht 4 en de rest van 5. Huiswerk verdieping: opdracht 6 en de rest van 5.
@@ -281,7 +281,7 @@ Huiswerk basis: opdracht 4 en de rest van 5. Huiswerk verdieping: opdracht 6 en 
 
 # Laat zien wat je meeneemt
 
-1. Pijl a van S naar A, lus b op A, eindtoestand A. Welke regels?
+1. Een pijl a van S naar A, een lus b op A en A als eindtoestand. Welke regels?
 2. Haakjes die kloppen: automaat of grammatica? Leg uit
 3. Wat snap je nog niet helemaal?
 
@@ -297,7 +297,7 @@ Na de les noteer ik per antwoord het percentage. Wie "te lang" noemt in plaats v
 layout: end
 ---
 
-# Drie jassen, één taal
+# Drie beschrijvingen, één taal
 
 Patroon, automaat en grammatica
 

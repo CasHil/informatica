@@ -43,7 +43,7 @@ const toonKlopt = computed(() => tweede.value || stap.value > n.value + 2)
       <span class="bo-oordeel" :class="{ 'is-open': toonOordeel, 'is-spam': oordeelSpam }">{{ oordeelSpam ? 'spam' : 'geen spam' }}</span>
       <span class="bo-klopt" :class="{ 'is-open': toonKlopt, 'is-fout': oordeelSpam !== echt }">{{ oordeelSpam === echt ? 'klopt' : 'fout' }}</span>
     </p>
-    <p v-if="scores2" class="bo-extra" :class="{ 'is-open': tweede }">Nu met 2 voorbeelden meer.</p>
+    <p v-if="scores2" class="bo-extra" :class="{ 'is-open': tweede }">Nu met twee voorbeelden meer.</p>
   </div>
 </template>
 

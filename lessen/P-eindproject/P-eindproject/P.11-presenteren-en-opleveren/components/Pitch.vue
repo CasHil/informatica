@@ -14,7 +14,7 @@ const { $clicks } = useSlideContext()
 const k = computed(() => Math.max(0, $clicks.value ?? 0))
 const een = ['Wij maakten Kluslijst in Python.', 'Het heeft een while-lus en een lijst met dictionaries.', 'Het is 84 regels en heeft vijf functies.']
 const twee = ['Ria vergat steeds wie de was ophing.', 'Kijk: ze zet de klus op donderdag en vinkt hem af.', 'Drie testers deden dit zonder hulp. De dag kies je nu met ma tot zo.', 'Wat nog niet kan: het hele woord typen. Alleen de letter werkt.']
-const vragen = ['Voor wie, welk probleem?', 'Wat kan ik ermee?', 'Hoe weet ik dat het werkt?', 'Wat kan het niet?']
+const vragen = ['Voor wie, welk probleem?', 'Wat kan ik ermee?', 'Hoe weet ik dat het werkt?', 'Wat kan het nog niet?']
 const klaar1 = computed(() => k.value >= 3)
 </script>
 

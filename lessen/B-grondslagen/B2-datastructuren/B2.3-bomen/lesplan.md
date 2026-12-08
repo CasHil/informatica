@@ -186,7 +186,7 @@ Havo: 3 + 3 + 3 = 9 minuten. Vwo: 2 + 3 + 4 = 9 minuten.
 
 Huiswerk: havo ongeveer 16 minuten (4c, 4e, 5, 6a en 6b). Vwo ongeveer 24 minuten (2, 4c, 4e, 5, 6a, 6b en 6c testen).
 
-Ik loop eerst langs de leerlingen die bij moment 2 of 3 twijfelden. Wie bij moment 3, 4 of 5 onder de balk zat, werkt de eerste minuten met mij aan opdracht 3, het getal 45, waarvan de route in opdracht 1c al is voorgedaan, en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 en 3 vraag ik "Hoe controleer je dat?", bij opdracht 4 en 6 "Wat is je volgende stap?".
+Ik loop eerst langs de leerlingen die bij moment 2 of 3 twijfelden. Wie bij moment 3, 4 of 5 onder de 80% zat, werkt de eerste minuten met mij aan opdracht 3, het getal 45, waarvan de route in opdracht 1c al is voorgedaan, en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 en 3 vraag ik "Hoe controleer je dat?", bij opdracht 4 en 6 "Wat is je volgende stap?".
 
 ## Afsluiting (exit-ticket)
 

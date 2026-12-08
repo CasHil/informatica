@@ -38,7 +38,7 @@ print(noor["levens"])
 VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.17: een dictionary per ding, en een functie die er iets mee doet.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is B: de parameter speler is een tweede naamkaartje aan de dictionary van noor. De functie verandert via dat kaartje de inhoud.
-Wie A kiest, denkt dat de functie een kopie krijgt. Wie C kiest, telt twee keer af. Wie D kiest, denkt dat een functie niet bij een dictionary van het hoofdprogramma kan.
+Wie A kiest, denkt dat de functie een kopie krijgt. Wie C kiest, telt twee keer af. Wie D kiest, denkt dat een functie de dictionary van het hoofdprogramma niet kan gebruiken.
 Vervolgvraag: "Bij welk ding hoort de functie raak?" Bij een speler. "Waar zie je dat aan?" Aan de parameter.
 Tweede vraag mondeling, uit C5.1 (een eerdere unit): "Een tabel met leerlingen is een lijst van dictionaries. Wat is dan een rij, en wat is een kolom?" Een rij is één dictionary, dus één ding. Een kolom is één sleutel, dus één eigenschap. Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 Minder dan 80% goed: de kaart van Noor op het bord met twee naamkaartjes, noor en speler.
@@ -159,14 +159,14 @@ noor = Speler("Noor")
 noor.raak()
 print(noor.levens)`
 const paren = [
-  { l: [1], r: [1, 2], zeg: 'Jullie maker heet in een klasse __init__. Vooraan staat een extra parameter: self, de kaart die gevuld wordt.' },
+  { l: [1], r: [1, 2], zeg: 'In een klasse heet jullie maker __init__. Er komt een extra parameter voor: self, de kaart die gevuld wordt.' },
   { l: [2, 3], r: [3, 4], zeg: 'Links krijgt de kaart sleutels. Rechts krijgt hij attributen: self, een punt, de naam.' },
   { l: [5, 6], r: [6, 7], zeg: 'De functie raak staat nu in de klasse. De parameter speler heet daar self.' },
   { l: [9, 10, 11], r: [9, 10, 11], zeg: 'Maken: de naam van de klasse met haakjes. Aanroepen: eerst de speler, dan een punt.' },
 ]
 </script>
 
-# Een klasse is jullie programma in een andere vorm
+# Een klasse is hetzelfde programma in een andere vorm
 
 <Vertaal :links="oud" :rechts="nieuw" kop-links="Dictionary en losse functies" kop-rechts="Klasse" :paren="paren" />
 
@@ -275,7 +275,7 @@ const stappenB = [
 
 <!--
 UITLEG stap 3 en VOORDOEN, hardop denken (0:21 tot 0:25). Eén nieuw idee: bij een aanroep van een methode wordt het object voor de punt self.
-Vaste vraag bij elke aanroep: "Wie staat er voor de punt?" De klas zegt het voor ik klik. Waar de klas op let: aan welke kaart hangt self, en welke kaart verandert?
+Vaste vraag bij elke aanroep: "Wie staat er voor de punt?" De klas zegt het voordat ik klik. Waar de klas op let: aan welke kaart hangt self, en welke kaart verandert?
 Klik 4: de haakjes zijn leeg, en toch heeft raak een parameter. Die krijgt het object voor de punt.
 Na klik 7 verklaart een leerling waarom de kaart van daan niet is veranderd.
 Daarna: "Ik typ nu daan.raak(). Aan welke kaart hangt self dan?" Aan die van daan. "En raak(noor)?" Een NameError: de naam raak bestaat alleen in de klasse.

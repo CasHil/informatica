@@ -13,7 +13,7 @@ const c = computed(() => $clicks.value ?? 0)
 const cellen = [
   { naam: 'Overal dezelfde fouten', w: 'de maker van de app', v: 'wie blind vertrouwt' },
   { naam: 'Gelijke tutor', w: 'leerlingen zonder hulp thuis', v: 'bijlesbureaus' },
-  { naam: 'Weinig gebruik', w: 'leraren die zelf uitleggen', v: 'wie er wel op leunde' },
+  { naam: 'Weinig gebruik', w: 'leraren die zelf uitleggen', v: 'wie er wel op rekende' },
   { naam: 'Tutor voor wie betaalt', w: 'gezinnen met geld', v: 'gezinnen zonder geld' },
 ]
 </script>

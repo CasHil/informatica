@@ -381,7 +381,7 @@ Klaar? Opdracht 7. Thuis: opdracht 6.
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 3 en 4 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; de laatste opdracht van je route en opdracht 6 doe je thuis) en klaar (opdracht 7).
-Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 3. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?"
+Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 3. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?"
 Opdracht 3 en 4 zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Veel gezien: de tweede haak vergeten bij int(input("...")), en een komma typen in plaats van een punt.
 De laatste opdracht van je route hoeft niet af: havo maakt opdracht 4 thuis af, vwo opdracht 5. Opdracht 6 is huiswerk voor iedereen.

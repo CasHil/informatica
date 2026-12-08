@@ -29,12 +29,12 @@ Schrijf de letter op je wisbordje.
 <Keuze :opties="['Dat kan niet', 'LAAD x, twee keer TEL x', 'Drie keer BEWAAR', 'SPRING naar MAAL']" :goed="1" />
 
 <!--
-VOORKENNIS (0:00 tot 0:02). Ophalen uit K3.1. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+VOORKENNIS (0:00 tot 0:02). Ophalen uit K3.1. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed: B. Wat niet op de kaart staat, bouw je uit wat er wel op staat: een keer laden en twee keer erbij tellen.
-Wie A kiest, denkt dat de instructieset de grens van wat kan is; het is de grens van wat in één instructie kan. Wie C kiest, verwart BEWAAR met rekenen. Wie D kiest, verzint een instructie.
-Minder dan 80% goed: slide 15 van K3.1 nog eens (klik voor klik).
+Wie A kiest, denkt dat de instructieset bepaalt wat een machine kan, terwijl hij alleen bepaalt wat in één instructie kan. Wie C kiest, verwart BEWAAR met rekenen. Wie D kiest, verzint een instructie.
+Heeft minder dan 80% het goed, dan laat ik slide 15 van K3.1 nog eens zien (klik voor klik).
 Tweede vraag, mondeling, uit E1.5: "Waarom draait een programma voor een telefoon niet zomaar op een pc?" (machinecode hoort bij één soort processor). Ik wacht minstens drie seconden, kies een leerling met een naamstokje en laat een tweede leerling het in eigen woorden herhalen.
-Brugzin: "Een chipontwerper kan MAAL wel toevoegen. Wat kost dat? En waarom bestaan er dan zoveel verschillende chips?"
+Als brug zeg ik: "Een chipontwerper kan MAAL wel toevoegen. Wat kost dat? En waarom bestaan er dan zoveel verschillende chips?"
 -->
 
 ---
@@ -48,17 +48,17 @@ Brugzin: "Een chipontwerper kan MAAL wel toevoegen. Wat kost dat? En waarom best
 
 <!--
 OVERZICHT (0:02 tot 0:03). Binnen de drie minuten van de voorkennis. Ik laat in een minuut zien wat dit thema oplevert: vandaag K4.1, daarna de eindopdracht K4.2 voor iedereen, en K4.3 alleen voor vwo. Ik zeg niet wat de chipkiezer laat zien: dat ontdekken ze zo.
-Rode draad: bij elke keuze voor een chip kost iets iets anders. Daar komen we vandaag mee.
+De rode draad: elke keuze voor een chip kost iets anders. Daar beginnen we vandaag mee.
 -->
 
 ---
 
 # Jij ontwerpt de chip
 
-Kies kernen en kloksnelheid. Het apparaat bepaalt hoeveel vermogen mag.
+Kies kernen en kloksnelheid. Het apparaat bepaalt hoeveel vermogen de chip mag gebruiken.
 
 <!--
-ONTDEKKEN (0:03 tot 0:04). Regels hardop. "Een kern is een processor op de chip. Een chip met vier kernen kan vier dingen tegelijk doen. De kloksnelheid is hoeveel instructies per seconde een kern doet: 2 GHz is twee miljard slagen per seconde. Jij kiest hoeveel kernen en hoe snel. Maar elke chip wordt warm, en een horloge kan veel minder warmte kwijt dan een server. Het apparaat zegt hoeveel vermogen de chip mag gebruiken."
+ONTDEKKEN (0:03 tot 0:04). Ik lees de regels hardop voor. "Een kern is een processor op de chip. Een chip met vier kernen kan vier dingen tegelijk doen. De kloksnelheid is hoeveel instructies per seconde een kern doet: 2 GHz is twee miljard slagen per seconde. Jij kiest hoeveel kernen en hoe snel. Maar elke chip wordt warm, en een horloge kan veel minder warmte kwijt dan een server. Het apparaat zegt hoeveel vermogen de chip mag gebruiken."
 Op het werkblad (opdracht 1) staat een tabel voor drie rondes. Iedereen schrijft zijn eigen keuze eerst op.
 -->
 
@@ -73,7 +73,7 @@ ONTDEKKEN (0:04 tot 0:11). Bedien deze slide in het venster dat de klas ziet. Dr
 Ronde 1: telefoon (5 W), taak goed te verdelen. Beste: 16 kernen op 1 GHz (tijd 15,6). Twee kernen op 2 GHz haalt 27,5. Verrassing: veel langzame kernen winnen.
 Ronde 2: telefoon, taak bijna alles na elkaar. Beste: 2 kernen op 2 GHz (47,5). 16 kernen op 1 GHz haalt 90,6. Nu verliest de chip van ronde 1.
 Ronde 3: laptop (30 W), taak bijna alles na elkaar. Beste: 1 kern op 4 GHz (25). Wie hier vier kernen koos, heeft kernen die niets te doen hebben.
-Waarop de klas let: welke kernen werk hebben en welke wachten, en hoe de tijd verandert als de taak verandert. Na de uitslag verklaart een leerling in eigen woorden waarom de winnaar wint.
+Waarop de klas let: welke kernen werk hebben en welke wachten, en hoe de tijd verandert als de taak verandert. Na de uitslag legt een leerling in eigen woorden uit waarom de winnaar wint.
 Ik zeg niets over de formule; die staat op het werkblad (opdracht 3). Vragen die helpen: "Waarom wint hier de langzame chip?" "Wat doen de andere kernen bij dit werk?" "Welke chip zou je kiezen als je niet weet welk werk komt?"
 -->
 
@@ -123,7 +123,7 @@ clicks: 3
 </Stagger>
 
 <!--
-UITLEG stap 1 (0:13 tot 0:14). Eén nieuw idee: een vaste volgorde om een chip te kiezen. Per klik één vraag, ik koppel elk aan wat ze net ontdekten.
+UITLEG stap 1 (0:13 tot 0:14). Eén nieuw idee: een vaste volgorde om een chip te kiezen. Per klik één vraag, en ik koppel elke vraag aan wat ze net ontdekten.
 Klik 1: "De grens eerst. Bij de telefoon was dat 5 watt. Daar begint alles mee."
 Klik 2: "Dan het werk: ronde 1 en 2 gaven een andere winnaar. Het werk bepaalt of kernen helpen."
 Klik 3: "Dan de instructies: dat komt zo, bij MAAL."
@@ -137,9 +137,9 @@ clicks: 3
 # Voorbeeld: een slimme deurbel
 
 <div class="deur">
-<p v-click><b>Grens:</b> een batterij van een paar maanden, klein, goedkoop</p>
+<p v-click><b>Grens:</b> een batterij die maanden meegaat, klein, goedkoop</p>
 <p v-click><b>Werk:</b> af en toe een foto, één ding tegelijk</p>
-<p v-click><b>Keus:</b> één of twee kernen, lage klok, weinig instructies</p>
+<p v-click><b>Keuze:</b> één of twee kernen, lage klok, weinig instructies</p>
 </div>
 
 <style>
@@ -148,10 +148,10 @@ clicks: 3
 
 <!--
 VOORDOEN, hardop denken (0:14 tot 0:17). Drie klikken, de drie vragen.
-Voor klik 1: "Ik begin bij de grens. Een deurbel hangt aan een batterij en moet maanden meegaan. Dus energie is het zwaarst. Kloksnelheid kost veel energie, dat zagen we."
+Vóór klik 1 zeg ik: "Ik begin bij de grens. Een deurbel hangt aan een batterij en moet maanden meegaan. Dus energie is het zwaarst. Kloksnelheid kost veel energie, dat zagen we."
 Klik 2: "Het werk: een foto maken en versturen. Dat is meestal één ding tegelijk. Dus extra kernen helpen niet, ze kosten alleen energie."
 Klik 3: "Dan kies ik één kern of twee, een lage kloksnelheid, en een instructieset die klein blijft. Dit is de afweging, niet een formule."
-Vraag aan de klas: "Wat zou ik anders kiezen bij een videodeurbel die live beeld verwerkt?" (meer kernen of een speciale chip voor beeld).
+Ik vraag de klas: "Wat zou ik anders kiezen bij een videodeurbel die live beeld verwerkt?" (meer kernen of een speciale chip voor beeld).
 -->
 
 ---
@@ -166,7 +166,7 @@ clicks: 1
 CONTROLE 1 (0:16 tot 0:17). Doel 1. Wisbordjes, tegelijk omhoog.
 Goed: C. De grens is energie; alles anders is daarna een gevolg.
 Wie A kiest, denkt dat sneller altijd beter is; sneller kost bij een batterij vooral energie. Wie B kiest, haalt kernen erbij: bij één klein werkje helpen ze niet. Wie D kiest, ziet geheugen als eis; het kost ook energie, maar een thermometer heeft er weinig nodig.
-Minder dan 80% goed: slide 9, klik 1: de grens eerst.
+Heeft minder dan 80% het goed, dan laat ik slide 9, klik 1 nog eens zien: de grens eerst.
 -->
 
 ---
@@ -178,8 +178,8 @@ clicks: 8
 <Moore />
 
 <!--
-UITLEG stap 2a (0:17 tot 0:20). Eén nieuw idee: de technologie levert steeds meer transistors. Vóór de eerste klik: "In 1971 had de eerste microprocessor 2300 transistors. Als het aantal elke twee jaar verdubbelt, hoeveel is het in 2022?" Laat twee leerlingen gokken.
-Klik 1 tot 8: een chip per klik. Het lichte blokje is wat je krijgt als je elke twee jaar verdubbelt: dat zit er steeds dichtbij. Eén streep is tien keer zoveel. Waarop de klas let: hoe dicht het lichte blokje bij de echte chip blijft. Na klik 8 vergelijkt een leerling zijn gok met dat blokje en verklaart het verschil.
+UITLEG stap 2a (0:17 tot 0:20). Eén nieuw idee: de technologie levert steeds meer transistors. Vóór de eerste klik: "In 1971 had de eerste microprocessor 2300 transistors. Als het aantal elke twee jaar verdubbelt, hoeveel is het in 2022?" Ik laat twee leerlingen gokken.
+Klik 1 tot 8: een chip per klik. Het lichte blokje is wat je krijgt als je elke twee jaar verdubbelt: dat zit er steeds dichtbij. Eén streep is tien keer zoveel. Waarop de klas let: hoe dicht het lichte blokje bij de echte chip blijft. Na klik 8 vergelijkt een leerling zijn gok met dat blokje en legt het verschil uit.
 "Gordon Moore zag dit in 1965 en zei het in 1975 voor het eerst zo: elke twee jaar. We noemen dat de wet van Moore. Het is geen natuurwet; het is een afspraak die de industrie ruim vijftig jaar heeft waargemaakt." De getallen zijn afgerond (zie Materiaal).
 Bewust niet: hoe transistors kleiner worden, en of de wet nu afloopt (dat is een mooi onderwerp voor het exit-gesprek, niet voor nu).
 -->
@@ -206,7 +206,7 @@ clicks: 4
 </style>
 
 <!--
-UITLEG stap 2b (0:20 tot 0:22). Eén nieuw idee: waarom stopte de klok? Voor de eerste klik: "Een kern op 2 GHz in plaats van 1 GHz. Hoeveel meer energie? Schrijf een getal." Dan klikken. Waarop de klas let: de lengte van de balken. Een leerling verklaart waarom dubbele klok geen dubbele energie geeft.
+UITLEG stap 2b (0:20 tot 0:22). Eén nieuw idee: waarom stopte de klok? Vóór de eerste klik vraag ik: "Een kern op 2 GHz in plaats van 1 GHz. Hoeveel meer energie? Schrijf een getal." Dan klik ik. De klas let op de lengte van de balken. Een leerling legt uit waarom een dubbele klok geen dubbele energie geeft.
 Dit is het model uit de ontdekking: vermogen = 0,25 × kernen × klok tot de derde macht. Dubbele klok geeft acht keer zoveel (2 × 2 × 2), want een snellere chip heeft ook meer spanning nodig. Dat is een vereenvoudiging; de echte formule heeft meer termen, maar de richting klopt.
 Alle energie wordt warmte, en een chip kan maar een beperkte hoeveelheid warmte kwijt. Rond 2005 zaten pc-chips op ongeveer 3,5 GHz; daarna steeg de klok veel langzamer (basisklok nog rond 3 à 4 GHz, turbo in 2024 tot 6,2 GHz). Je krijgt nog steeds meer transistors, maar je mag ze niet allemaal harder laten werken. Bron: H. Sutter, "The Free Lunch Is Over", Dr. Dobb's Journal 30(3), maart 2005; Intel, specificaties Core i9-14900KS.
 -->
@@ -219,7 +219,7 @@ build: words
 # Dus kwamen er <Marker>meer kernen</Marker> in plaats van meer GHz
 
 <!--
-UITLEG stap 2c (0:22 tot 0:23). Eén nieuw idee in één zin. Moore gaf transistors, de warmte stopte de klok, dus gaven de ontwerpers elke nieuwe transistor een eigen kern. Rond 2005 kwamen de eerste pc-chips met twee kernen (nakijken). Nu zitten er in een telefoon zes tot tien, in een server tientallen.
+UITLEG stap 2c (0:22 tot 0:23). Eén nieuw idee in één zin. Moore gaf transistors, de warmte stopte de klok, dus gebruikten de ontwerpers de extra transistors voor extra kernen. Rond 2005 kwamen de eerste pc-chips met twee kernen (nakijken). Nu zitten er in een telefoon zes tot tien, in een server tientallen.
 Maar zoals ronde 2 liet zien: een kern helpt alleen als er werk is om te verdelen. Daarom bestaat ook de volgende vraag.
 -->
 
@@ -227,15 +227,15 @@ Maar zoals ronde 2 liet zien: een kern helpt alleen als er werk is om te verdele
 clicks: 1
 ---
 
-# Alles na elkaar, dubbele kernen. Wat gebeurt er?
+# Alles na elkaar, maar dubbel zoveel kernen: wat gebeurt er?
 
 <Keuze :opties="['Twee keer zo snel', 'Half zo snel', 'Het programma crasht', 'Bijna niets']" :goed="3" />
 
 <!--
 CONTROLE 2 (0:23 tot 0:25). Doel 1 en 2. Wisbordjes, tegelijk omhoog.
 Goed: D. Een programma dat alles na elkaar doet, gebruikt één kern. De andere kernen wachten.
-Wie A kiest, denkt dat kernen altijd werk verdelen; ronde 3 liet het tegendeel zien. Wie B kiest, verwart kernen met tragere chip. Wie C kiest, denkt aan een fout; het programma draait gewoon.
-Minder dan 80% goed: ronde 3 van de ontdekking opnieuw in de chipkiezer: laptop, bijna alles na elkaar, 1 kern op 4 GHz tegen 8 kernen op 2 GHz (25 tegen 45,6).
+Wie A kiest, denkt dat kernen altijd werk verdelen; ronde 3 liet het tegendeel zien. Wie B kiest, denkt dat meer kernen een tragere chip geven. Wie C kiest, denkt aan een fout; het programma draait gewoon.
+Heeft minder dan 80% het goed, dan doe ik ronde 3 van de ontdekking opnieuw in de chipkiezer: laptop, bijna alles na elkaar, 1 kern op 4 GHz tegen 8 kernen op 2 GHz (25 tegen 45,6).
 -->
 
 ---
@@ -282,7 +282,7 @@ Korter programma, maar een ingewikkelder chip en een langzamere MAAL
 <!--
 UITLEG stap 3 (0:25 tot 0:30). Eén nieuw idee: twee soorten instructiesets. Hier 5 keer x (met de 5 al in cel 14, uit K3.1 opdracht 5), zonder STOP en TOON.
 Klik 1 zet de chip met MAAL ernaast: drie instructies in plaats van zes. "Dit is wat vorige les al in vwo-opdracht 5 stond: een extra instructie bespaart regels."
-Klik 2: "Maar het kost: de chip heeft een vermenigvuldiger nodig (een stapel optellers, zoals je ze in K2.2 en K2.4 bouwde), en MAAL duurt langer dan TEL. Zeg dat MAAL 3 klokslagen kost en TEL één: dan is het programma links 6 slagen en rechts 1 + 3 + 1 = 5. Kost MAAL 5 slagen, dan wint het linkerprogramma. Het hangt af van het getal."
+Klik 2: "Maar het kost: de chip heeft een vermenigvuldiger nodig (een stapel optellers, zoals je ze in K2.2 en K2.4 bouwde), en MAAL duurt langer dan TEL. Stel dat MAAL 3 klokslagen kost en TEL één: dan is het programma links 6 slagen en rechts 1 + 3 + 1 = 5. Kost MAAL 5 slagen, dan wint het linkerprogramma. Het hangt af van het getal."
 Namen: een instructieset met veel, ingewikkelde instructies heet CISC; een met weinig, simpele instructies heet RISC. Voorbeelden (nakijken): veel pc's en servers draaien x86, bijna alle telefoons ARM; RISC-V is een open instructieset. Een programma voor de ene instructieset draait niet op de andere (machinecode, E1.5).
 Bewust niet: pijplijnen (K4.3) en hoe microcode werkt.
 -->
@@ -299,7 +299,7 @@ clicks: 1
 CONTROLE 3 (0:29 tot 0:30). Doel 3. Wisbordjes, tegelijk omhoog.
 Goed: A. Minder instructies per programma; meer schakelingen in de chip.
 Wie B kiest, vergeet dat MAAL langer duurt: korter is niet altijd sneller. Wie C draait het om. Wie D denkt dat een extra instructie een andere wegneemt; niets verdwijnt.
-Minder dan 80% goed: de klokslagen op het bord: 6 tegen 5 (MAAL kost 3) en 6 tegen 7 (MAAL kost 5).
+Heeft minder dan 80% het goed, dan zet ik de klokslagen op het bord: 6 tegen 5 (MAAL kost 3) en 6 tegen 7 (MAAL kost 5).
 -->
 
 ---
@@ -312,18 +312,18 @@ clicks: 1
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:34). Werkblad opdracht 2 (de tabel met apparaten). Ik doe de eerste regel voor (deurbel, zie slide 9), wij doen de supercomputer samen: grens (stroom en koeling, miljoenen watts), werk (extreem goed te verdelen: veel cellen van de atmosfeer), keuze (heel veel kernen, vaak grafische chips). Jij doet de overige drie regels zelf.
-Goed (slide, wisbordje): B. Wie A kiest, kiest voor een taak die niet te verdelen is. Wie C kiest, kiest voor de grens van een horloge. Wie D vergeet dat rekenen ook kernen vraagt.
-Minder dan 80% goed: de drie vragen van slide 8 hardop met de supercomputer, regel voor regel.
+Goed (slide, wisbordje): B. Wie A kiest, kiest voor een taak die niet te verdelen is. Wie C kiest, neemt de grens van een horloge. Wie D vergeet dat rekenen ook kernen vraagt.
+Heeft minder dan 80% het goed, dan loop ik de drie vragen van slide 8 hardop door met de supercomputer, regel voor regel.
 -->
 
 ---
 
-# Nu jij: werk alleen verder
+# Werk nu zelf verder
 
 - Havo: 2, 3a en 3b
 - Vwo: 3a, 3b, 4 en 5
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Hulpkaart, dan je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -335,24 +335,24 @@ Klaar? Opdracht 6. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
-Wie bij controle 3 of 4 fout had, werkt de eerste minuten met mij aan opdracht 2, de makkelijkste. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag bij opdracht 2 en 3 "Welke van de drie vragen gebruik je nu?" en bij 4 en 5 "Hoe controleer je dat?".
-Richttijd, opstarten meegeteld: havo opdracht 2 (de rest van de tabel, 4 minuten) en 3a en 3b (rekenen met het model, rij A staat erbij, 6 minuten). Vwo: opdracht 3a en 3b (4 minuten), 4 (4 minuten) en 5 (3 minuten). Opdracht 3c en wat niet af is is huiswerk. Alles op papier; rekenmachine mag.
+Wie bij controle 3 of 4 een fout had, werkt de eerste minuten met mij aan opdracht 2, de makkelijkste. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag bij opdracht 2 en 3 "Welke van de drie vragen gebruik je nu?" en bij 4 en 5 "Hoe controleer je dat?".
+Richttijd, opstarten meegeteld: havo opdracht 2 (de rest van de tabel, 4 minuten) en 3a en 3b (rekenen met het model, rij A staat erbij, 6 minuten). Vwo: opdracht 3a en 3b (4 minuten), 4 (4 minuten) en 5 (3 minuten). Opdracht 3c en wat niet af is, wordt huiswerk. Alles op papier; rekenmachine mag.
 Huiswerk: opdracht 3c, wat niet af is, plus opdracht 6 (samen ongeveer 15 minuten).
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Waarom meer kernen in plaats van meer GHz?
-2. Taak voor veel kernen, taak voor één kern
-3. Chip met `MAAL` of zonder: voor- en nadeel
+2. Noem taken voor veel kernen en één kern
+3. Voor- en nadeel van een chip met `MAAL`
 4. Wat snap je nog niet helemaal?
 
 <!--
-EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Antwoorden: 1. Moore gaf steeds meer transistors, maar een hogere klok kost veel meer energie en dus warmte; dus kregen de transistors elk een eigen kern (doel 2). 2. Voor veel kernen: weerberekening, beeld bewerken, veel gebruikers tegelijk; voor één kern: een lange rij rekenstappen die op elkaar bouwen (doel 1). 3. Voordeel: kortere programma's. Nadeel: ingewikkelder chip, meer transistors, MAAL duurt langer (doel 3).
-Vraag 1 gaat over doel 2, vraag 2 over doel 1 (de taak bepaalt of kernen helpen), vraag 3 over doel 3. Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 1 of 2, dan begin ik K4.2 met een wisbordvraag over de drie vragen bij één nieuw apparaat; is het minder dan 80% bij vraag 3, dan zet ik de klokslagen van MAAL nog eens op het bord.
+Vraag 1 gaat over doel 2, vraag 2 over doel 1 (de taak bepaalt of kernen helpen), vraag 3 over doel 3. Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 1 of 2 goed, dan begin ik K4.2 met een wisbordvraag over de drie vragen bij één nieuw apparaat; heeft minder dan 80% vraag 3 goed, dan zet ik de klokslagen van MAAL nog eens op het bord.
 -->
 
 ---

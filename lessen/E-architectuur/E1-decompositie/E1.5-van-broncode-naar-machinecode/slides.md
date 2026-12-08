@@ -30,17 +30,17 @@ Schrijf de letter op je wisbordje.
 
 <!--
 VOORKENNIS (0:00 tot 0:04). Ophalen uit E1.3: de processor voert instructies van de kleine machine uit, zoals laden en optellen.
-Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Wie A kiest, denkt dat de processor Python leest. Dat is de vraag van vandaag: je gaat zelf ontdekken waarom dat niet kan.
 Wie D kiest, verwart processor en besturingssysteem (E1.4): het besturingssysteem is ook een programma en heeft ook instructies nodig.
 Tweede vraag mondeling, een traceervraag uit D1.2: "n = 4, daarna n = n + 1, daarna print(n). Wat komt er op het scherm?" (5). Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
 Was minder dan 80% goed bij vraag 1 van het exit-ticket van E1.4, dan besteed ik eerst één minuut aan de beurten van Spel en Muziek.
-Zeg na de klik: "Maar jij schrijft print(b). Hoe komt dat bij de processor?"
+Na de klik zeg ik: "Maar jij schrijft print(b). Hoe komt dat bij de processor?"
 -->
 
 ---
 
-# Ronde 1: de vertaler staat naast de processor
+# Ronde 1: vertalen en uitvoeren, regel voor regel
 
 - Groepje van drie: programmeur, vertaler, processor
 - De programmeur geeft één regel Python
@@ -51,9 +51,9 @@ Zeg na de klik: "Maar jij schrijft print(b). Hoe komt dat bij de processor?"
 ONTDEKKEN, ronde 1 (0:04 tot 0:07). Zie lesplan voor het materiaal.
 Programma van drie regels: a = 3 + 4, b = a + 1 en print(b, met het haakje vergeten in regel 3.
 De processor heeft een geheugenblaadje met cel 0 en 1 en een vakje A, en kent alleen vijf soorten kaartjes. De vertaler heeft het vertaalblad (patronen met de kaartjes erbij).
-De programmeur geeft één regel tegelijk. De vertaler zegt de kaartjes voor, de processor voert uit en schrijft in de cellen. Dan pas de volgende regel.
+De programmeur geeft één regel tegelijk. De vertaler zegt de kaartjes voor, de processor voert uit en schrijft in de cellen. Daarna pas de volgende regel.
 Verwachte uitkomst: regel 1 en 2 gaan goed, bij regel 3 zegt de vertaler "dit kan ik niet lezen". De processor heeft al werk gedaan, maar er is niets op het scherm gekomen.
-Zeg niets over interpreter of compiler. Vraag: "Hoeveel regels heeft de vertaler vertaald?"
+Ik zeg niets over interpreter of compiler. Ik vraag: "Hoeveel regels heeft de vertaler vertaald?"
 -->
 
 ---
@@ -66,11 +66,11 @@ Zeg niets over interpreter of compiler. Vraag: "Hoeveel regels heeft de vertaler
 - Verbeter de fout en draai het twee keer
 
 <!--
-ONTDEKKEN, ronde 2 (0:07 tot 0:11). Zelfde groepjes, zelfde programma (met het vergeten haakje).
+ONTDEKKEN, ronde 2 (0:07 tot 0:11). Dezelfde groepjes, hetzelfde programma (met het vergeten haakje).
 De vertaler vertaalt eerst alle drie de regels op een strook papier. Bij regel 3 loopt hij vast. De programmeur herstelt het haakje, de vertaler maakt regel 3 af.
 Dan geeft de vertaler de strook aan de processor, die hem twee keer uitvoert (tweede keer: geheugenblaadje eerst wissen).
-Vraag tussendoor: "Waar was de fout het eerst te zien? Wie had het werk al gedaan?" En: "Wat deed de vertaler tijdens de tweede keer?" (niets: hij was klaar).
-Laat groepjes turven: hoe vaak heeft de vertaler regels vertaald in ronde 1 (3, plus nog eens als je ronde 1 na verbetering weer zou doen) en hoe vaak in ronde 2 (3)?
+Tussendoor vraag ik: "Waar zag je de fout als eerste? Wie had het werk al gedaan?" En: "Wat deed de vertaler tijdens de tweede keer?" (niets: hij was klaar).
+Ik laat groepjes turven hoeveel regels de vertaler in ronde 1 vertaalde (3, plus nog eens als je ronde 1 na verbetering weer zou doen) en hoeveel in ronde 2 (3).
 -->
 
 ---
@@ -80,10 +80,10 @@ layout: statement
 # Wat was het verschil tussen ronde 1 en 2?
 
 <!--
-ONTDEKKEN, nabespreking (0:11 tot 0:13). Drie of vier antwoorden uit de klas, schrijf op het bord.
+ONTDEKKEN, nabespreking (0:11 tot 0:13). Ik vraag drie of vier antwoorden uit de klas en schrijf ze op het bord.
 Verwacht: "in ronde 2 zag je de fout eerder", "de vertaler hoefde maar één keer te werken", "in ronde 1 was er al wat uitgevoerd".
-Vraag door: "Stel dat het programma 1000 keer moet draaien. Wat is dan handiger?"
-Daarna een leerling die in één zin zegt: de processor begrijpt alleen kaartjes, iemand moet vertalen, en dat kan op twee momenten.
+Ik vraag door: "Stel dat het programma 1000 keer moet draaien. Wat is dan handiger?"
+Daarna zegt een leerling in één zin: de processor begrijpt alleen kaartjes, iemand moet vertalen, en dat kan op twee momenten.
 -->
 
 ---
@@ -103,7 +103,7 @@ clicks: 3
 <!--
 DOELEN (0:13 tot 0:14). De doelen komen bewust na het spel: de leerlingen hebben beide manieren zelf gedaan.
 Waarom dit ertoe doet: elk programma dat je ooit schrijft of installeert, is eerst vertaald. Het verklaart waarom een app voor een iPhone niet op een Windows-laptop draait en waarom Python-programma's langzamer kunnen zijn dan spellen.
-Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria voor het exit-ticket.
+Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria voor het exit-ticket.
 Doel 1 controleer ik met controle 1, doel 2 met controle 2 en 4 en het exit-ticket, doel 3 met controle 3.
 -->
 
@@ -123,11 +123,11 @@ clicks: 3
 
 <!--
 UITLEG stap 1 (0:14 tot 0:17). Eén nieuw idee: wat de processor uitvoert heet machinecode; wat jij schrijft heet broncode.
-Wijs terug op de kaartjes uit het spel: LAAD, TEL en BEWAAR zijn de instructies van de kleine machine uit E1.3. Twee kleine aanpassingen, zeg ze hardop: een # voor een getal betekent het getal zelf (LAAD #3: zet 3 in A), zonder # is het een celnummer zoals in E1.3 (LAAD 0: de inhoud van cel 0 naar A). En TOON laat een cel op het scherm zien.
-Eén klik per regel. Vraag vooraf bij elke klik: "Hoeveel kaartjes denk je dat hier nodig zijn?" Eén regel Python wordt meestal meer dan één instructie.
-Verbinding: dezelfde berekening als broncode en als machinecode.
-Benoem na klik 3: elke soort processor heeft zijn eigen machinecode. Een telefoon (meestal ARM), een oudere laptop (vaak x86-64) en een nieuwere Mac (ARM) hebben niet dezelfde instructies. Dezelfde broncode geeft dus verschillende machinecode.
-Nog niet erbij: compilers en interpreters. Dat is de volgende stap.
+Ik wijs terug naar de kaartjes uit het spel: LAAD, TEL en BEWAAR zijn de instructies van de kleine machine uit E1.3. Twee kleine aanpassingen, die ik hardop zeg: een # voor een getal betekent het getal zelf (LAAD #3: zet 3 in A), zonder # is het een celnummer zoals in E1.3 (LAAD 0: de inhoud van cel 0 naar A). En TOON laat een cel op het scherm zien.
+Elke klik is één regel. Voor elke klik vraag ik: "Hoeveel kaartjes denk je dat hier nodig zijn?" Eén regel Python wordt meestal meer dan één instructie.
+Het is dezelfde berekening, eerst als broncode en dan als machinecode.
+Na klik 3 zeg ik: elke soort processor heeft zijn eigen machinecode. Een telefoon (meestal ARM), een oudere laptop (vaak x86-64) en een nieuwere Mac (ARM) hebben niet dezelfde instructies. Dezelfde broncode geeft dus verschillende machinecode.
+Ik laat compilers en interpreters nog weg. Die komen in de volgende stap.
 -->
 
 ---
@@ -139,13 +139,13 @@ clicks: 1
 <Keuze :opties="['Ja, machinecode is overal gelijk', 'Ja, als het geheugen groot genoeg is', 'Alleen met hetzelfde besturingssysteem', 'Nee, de broncode moet opnieuw vertaald']" :goed="3" />
 
 <!--
-CONTROLE 1 (0:17 tot 0:18), doel 1. Wisbordjes, tegelijk omhoog.
-Vraag erbij: een compiler maakte machinecode voor een telefoonprocessor, draait die op een laptop met een andere soort processor? (Let op: sommige laptops, zoals nieuwere Macs, hebben ook een ARM-processor; het gaat om een andere soort.)
+CONTROLE 1 (0:17 tot 0:18), doel 1. De bordjes gaan tegelijk omhoog.
+Ik vraag erbij: een compiler maakte machinecode voor een telefoonprocessor, draait die op een laptop met een andere soort processor? (Let op: sommige laptops, zoals nieuwere Macs, hebben ook een ARM-processor; het gaat om een andere soort.)
 Goed is D. Machinecode hoort bij één soort processor; je vertaalt dezelfde broncode opnieuw voor een andere soort.
-Wie A kiest, denkt dat machinecode universeel is. Terug naar slide 7: zelfde regel, andere instructies per processor.
+Wie A kiest, denkt dat machinecode universeel is. Dan ga ik terug naar slide 7: dezelfde regel, andere instructies per processor.
 Wie B kiest, verwart geheugen met instructies (E1.2): hoeveel geheugen zegt niets over welke instructies de processor kent.
 Wie C kiest, heeft deels gelijk (een ander besturingssysteem heeft ook een ander uitvoerbaar formaat), maar de processor is de eerste voorwaarde.
-Minder dan 80% goed: slide 7 nog een keer, nu met "welke processor?" bij elke klik.
+Heeft minder dan 80% het goed, dan speel ik slide 7 nog een keer af. Bij elke klik vraag ik nu: "Welke processor?"
 -->
 
 ---
@@ -157,11 +157,11 @@ clicks: 5
 <Vertaal variant="fout" />
 
 <!--
-UITLEG stap 2, deel 1 (0:18 tot 0:20). Eén nieuw idee: wanneer wordt er vertaald? Eerst voorspellen.
-Voor de eerste klik: "Een vergeten haakje in regel 3. Aan de linkerkant wordt er per regel vertaald en meteen uitgevoerd. Aan de rechterkant eerst alles vertaald. Wie meldt de fout eerst, en hoeveel regels zijn dan al uitgevoerd?" Klas voorspelt met handopsteken.
+UITLEG stap 2, deel 1 (0:18 tot 0:20). Eén nieuw idee: wanneer wordt er vertaald? De klas voorspelt eerst.
+Voor de eerste klik: "Een vergeten haakje in regel 3. Aan de linkerkant wordt er per regel vertaald en meteen uitgevoerd. Aan de rechterkant eerst alles vertaald. Wie meldt de fout eerst, en hoeveel regels zijn dan al uitgevoerd?" De klas voorspelt door een hand op te steken.
 Klik 1 tot 5, let op de telling onderaan. Dit zijn de twee rondes van het spel.
 De klas let op de telling onderaan en op welke regels er al zijn uitgevoerd als de fout komt. Na klik 5 verklaart een leerling (naamstokje) waarom rechts niets is uitgevoerd.
-Zeg: bovenaan ronde 1, onderaan ronde 2. De namen interpreter en compiler krijgen ze pas op slide 11.
+Ik zeg erbij: bovenaan ronde 1, onderaan ronde 2. De namen interpreter en compiler krijgen ze pas op slide 11.
 -->
 
 ---
@@ -173,10 +173,10 @@ clicks: 12
 <Vertaal variant="tweemaal" />
 
 <!--
-UITLEG stap 2, deel 2 (0:20 tot 0:21). Voorspel eerst: "Hoeveel regels vertaalt ronde 1 in totaal? En ronde 2?" (6 en 3)
-Klik door tot 12. Let op: ronde 2 is eerder klaar omdat er bij de tweede keer niet opnieuw vertaald wordt.
+UITLEG stap 2, deel 2 (0:20 tot 0:21). De klas voorspelt eerst: "Hoeveel regels vertaalt ronde 1 in totaal? En ronde 2?" (6 en 3)
+Ik klik door tot 12. Ronde 2 is eerder klaar, omdat er bij de tweede keer niet opnieuw vertaald wordt.
 De klas let op de twee tellingen; na klik 12 verklaart een leerling waarom de tweede keer rechts sneller klaar is.
-Eerlijk zijn: vertalen kost bij de compiler één keer veel tijd. Bij een programma dat één keer draait, verlies je dat. Bij een programma dat duizend keer draait, win je het terug.
+Ik zeg eerlijk dat vertalen bij de compiler één keer veel tijd kost. Bij een programma dat één keer draait, verlies je dat. Bij een programma dat duizend keer draait, win je het terug.
 -->
 
 ---
@@ -184,12 +184,12 @@ layout: statement
 build: words
 ---
 
-# De tolk heet <Marker>interpreter</Marker>, de vertaler vooraf <Marker>compiler</Marker>
+# Vertalen tijdens het draaien heet <Marker>interpreter</Marker>, vooraf vertalen <Marker>compiler</Marker>
 
 <!--
 UITLEG stap 2, namen (0:21 tot 0:22). Nu krijgen de twee manieren hun naam.
 Interpreter: vertaalt en voert uit tijdens het draaien, regel voor regel. Compiler: vertaalt eerst alles, het resultaat (machinecode) wordt daarna uitgevoerd. Voorbeelden: C, C++ en Rust worden meestal gecompileerd naar machinecode.
-Schrijf op het bord: "wanneer vertaald?", "wanneer zie je fouten?", "wat heb je nodig om het te draaien?" Interpreter: tijdens, pas als de regel aan de beurt is, de interpreter zelf. Compiler: vooraf, vóór er iets draait, alleen de machinecode.
+Ik schrijf op het bord: "wanneer vertaald?", "wanneer zie je fouten?", "wat heb je nodig om het te draaien?" Interpreter: tijdens, pas als de regel aan de beurt is, de interpreter zelf. Compiler: vooraf, vóór er iets draait, alleen de machinecode.
 -->
 
 ---
@@ -201,12 +201,12 @@ clicks: 1
 <Keuze :opties="['Bij de compiler', 'Bij de interpreter', 'Bij allebei', 'Bij geen van beide']" :goed="0" />
 
 <!--
-CONTROLE 2 (0:22 tot 0:23), doel 2. Wisbordjes, tegelijk omhoog.
+CONTROLE 2 (0:22 tot 0:23), doel 2. De bordjes gaan tegelijk omhoog.
 Goed is A. De compiler vertaalt alles vooraf en ziet de fout dus voordat er iets draait.
-Wie B kiest, draait het om: terug naar slide 9, de interpreter had regel 1 en 2 al uitgevoerd.
-Wie C kiest, kijkt niet naar het moment van vertalen: laat de twee banen op slide 9 nog eens zien.
+Wie B kiest, draait het om: dan ga ik terug naar slide 9: de interpreter had regel 1 en 2 al uitgevoerd.
+Wie C kiest, kijkt niet naar het moment van vertalen: ik laat de twee banen op slide 9 nog eens zien.
 Wie D kiest, denkt dat fouten pas bij het draaien zichtbaar worden: dat gold alleen voor de interpreter.
-Wacht met het goede antwoord tot iedereen heeft opgestoken. Zeg: "Maar zo meteen zie je dat Python hier iets slims doet."
+Ik wacht met het goede antwoord tot iedereen het bordje omhoog houdt. Dan zeg ik: "Maar zo meteen zie je dat Python hier iets slims doet."
 -->
 
 ---
@@ -224,13 +224,13 @@ Uit de functie `stap(a)`, met `dis.dis(stap)`:
 
 <!--
 UITLEG stap 3 (0:23 tot 0:26). Eén nieuw idee: Python vertaalt de hele tekst eerst naar bytecode.
-Demo voor de klas, in de terminal of Thonny-shell: `import dis` en dan `dis.dis(stap)`. De uitvoer heeft meer kolommen en een regel RESUME; op de slide staat de ingekorte versie.
+Ik doe een demo voor de klas, in de terminal of de Thonny-shell: `import dis` en dan `dis.dis(stap)`. De uitvoer heeft meer kolommen en een regel RESUME; op de slide staat de ingekorte versie.
 Let op: de precieze uitvoer van `dis` verschilt per Python-versie (bij 3.13 staan twee LOAD_FAST-instructies soms samengevoegd). Voor deze regel `b = a + 1` is het in 3.11, 3.12 en 3.13 gelijk.
 Klik 1: "LOAD_FAST zet de waarde van a op een werkplek, LOAD_CONST een getal, BINARY_OP + telt ze op." Dat lijkt op LAAD 0, LAAD #1 en TEL van de kleine machine.
 Klik 2: "Bytecode is machinecode voor een denkbeeldige machine. Je processor kent hem niet. Een programma dat de interpreter heet (geschreven in C en zelf gecompileerd) voert de bytecode uit."
-Dan de demo met een bestand met drie regels `print("een")`, `print("twee")`, `print("drie"` (haakje vergeten). Draai het: er verschijnt niets uit regel 1 en 2, alleen "SyntaxError: '(' was never closed". Dat is precies wat een compiler doet: alles vooraf vertalen. Verander regel 3 in `pritn("drie")` en draai opnieuw: dit keer verschijnt "een" en "twee", dan pas de NameError. Een onbekende naam ziet Python pas als hij die regel uitvoert.
+Dan de demo met een bestand met drie regels `print("een")`, `print("twee")`, `print("drie"` (haakje vergeten). Ik draai het: er verschijnt niets uit regel 1 en 2, alleen "SyntaxError: '(' was never closed". Dat is precies wat een compiler doet: alles vooraf vertalen. Ik verander regel 3 in `pritn("drie")` en draai opnieuw: dit keer verschijnt "een" en "twee", dan pas de NameError. Een onbekende naam ziet Python pas als hij die regel uitvoert.
 Bij de demo voorspelt de klas eerst welke regels verschijnen. Ze let op of "een" en "twee" op het scherm komen. Daarna verklaart een leerling (naamstokje) het verschil tussen SyntaxError en NameError.
-Nog niet erbij: wat de bytecode precies per instructie doet, de stapel, `.pyc`-bestanden.
+Ik ga hier niet in op wat de bytecode precies per instructie doet, de stapel en `.pyc`-bestanden.
 -->
 
 ---
@@ -242,19 +242,19 @@ clicks: 1
 <Keuze :opties="['Python is alleen een compiler', 'Python vertaalt eerst alles, en voert de vertaling dan uit', 'Python leest regel voor regel', 'Python heeft geen vertaler']" :goed="1" />
 
 <!--
-CONTROLE 3 (0:26 tot 0:27), doel 3. Wisbordjes, tegelijk omhoog.
+CONTROLE 3 (0:26 tot 0:27), doel 3. De bordjes gaan tegelijk omhoog.
 Goed is B. Python compileert naar bytecode en de interpreter voert de bytecode uit. Allebei dus.
 Wie A kiest, vergeet dat er daarna een interpreter nodig is om de bytecode uit te voeren (er komt geen machinecode voor je processor uit).
 Wie C kiest, gaat voorbij aan wat we net zagen: dan hadden regel 1 en 2 gedraaid.
-Wie D kiest, denkt dat Python direct op de processor draait. Terug naar de kleine machine: de processor kent geen print(b).
-Minder dan 80% goed: demo van slide 13 nog een keer, en vraag steeds: "Wat is er al vertaald, wat is er al uitgevoerd?"
+Wie D kiest, denkt dat Python direct op de processor draait. Dan ga ik terug naar de kleine machine: de processor kent geen print(b).
+Heeft minder dan 80% het goed, dan doe ik de demo van slide 13 nog een keer en vraag ik steeds: "Wat is er al vertaald, wat is er al uitgevoerd?"
 -->
 
 ---
 clicks: 3
 ---
 
-# Welke vertaalwijze past bij een spel voor twee miljoen telefoons?
+# Hoe vertaal je een spel voor twee miljoen telefoons?
 
 <Stagger :at="1">
 
@@ -265,11 +265,11 @@ clicks: 3
 </Stagger>
 
 <!--
-VOORDOEN, hardop denken (0:27 tot 0:30). Eén klik per denkstap. Ik zeg de drie vragen vooraf hardop.
-Klik 1: "Eerste vraag: hoe vaak draait het? Twee miljoen telefoons, elke dag. Dan is het jammer om elke keer opnieuw te vertalen. Dus: eens vertalen." 
+VOORDOEN, hardop denken (0:27 tot 0:30). Bij elke klik hoort één denkstap. Ik zeg de drie vragen vooraf hardop.
+Klik 1: "Eerste vraag: hoe vaak draait het? Twee miljoen telefoons, elke dag. Dan is het jammer om elke keer opnieuw te vertalen. Dus: één keer vertalen." 
 Klik 2: "Tweede vraag: wie draait het? Spelers hebben geen Python en geen vertaler op hun telefoon. Ik lever dus het eindresultaat: machinecode."
-Klik 3: "Derde vraag: welke processor? Een telefoon en een laptop hebben een andere soort. Ik vertaal dus meer dan één keer, eens per soort."
-Daarna een tegenvoorbeeld: "Mijn eigen scriptje voor het cijferoverzicht, dat ik dagelijks aanpas, draait alleen bij mij, één keer per dag. Dan wil ik niet elke keer eerst alles vertalen en inpakken: een interpreter past beter." Zeg: de drie vragen zijn het stappenplan voor de oefening.
+Klik 3: "Derde vraag: welke processor? Een telefoon en een laptop hebben een andere soort. Ik vertaal dus meer dan één keer, één keer per soort."
+Daarna een tegenvoorbeeld: "Mijn eigen scriptje voor het cijferoverzicht, dat ik dagelijks aanpas, draait alleen bij mij, één keer per dag. Dan wil ik niet elke keer eerst alles vertalen en inpakken: een interpreter past beter." Ik zeg erbij: de drie vragen zijn het stappenplan voor de oefening.
 -->
 
 ---
@@ -296,10 +296,10 @@ LAAD #9, AFTREK #4, BEWAAR 0, LAAD 0, TEL #1, BEWAAR 1, TOON 1. Op het scherm st
 BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:35), doel 1 en 2. Werkblad opdracht 1.
 Ik loop de code regel voor regel na en noem de waarden hardop; haakt iemand af, dan doe ik die regel nog eens met de kaartjes op het bord.
 Ik doe regel 1 hardop: "x = 9 - 4. Eerst LAAD #9, dan AFTREK #4, dan BEWAAR 0, want x is cel 0. Het getal 9 krijgt een hekje, de 0 is een celnummer."
-Wij doen regel 2: de klas zegt voor, ik schrijf. Jij doet regel 3 en voert alles uit: wat staat er op het scherm? Schrijf het getal op je wisbordje, dan klikken (antwoord 6).
-Wie 5 schrijft, heeft de laatste regel niet meegenomen (x is 5, y is 6). Wie 4 schrijft, heeft TEL #1 vergeten. Wie iets anders schrijft, let op het verschil tussen LAAD 0 en LAAD #0.
-Daarna koppel ik terug naar doel 2: "Hoeveel keer had de interpreter vertaald als dit programma 10 keer draait? En de compiler?" (30 en 3). Klaar als ongeveer 80% het goede getal heeft.
-Valt het tegen: regel 2 nog eens hardop en dan pas opdracht 1b.
+Wij doen regel 2: de klas zegt de kaartjes en ik schrijf ze op. Jij doet regel 3 en voert alles uit: wat staat er op het scherm? De klas schrijft het getal op het wisbordje, daarna klik ik (antwoord 6).
+Wie 5 schrijft, heeft de laatste regel niet meegenomen (x is 5, y is 6). Wie 4 schrijft, heeft TEL #1 vergeten. Wie iets anders schrijft, let niet op het verschil tussen LAAD 0 en LAAD #0.
+Daarna koppel ik terug naar doel 2: "Hoeveel keer had de interpreter vertaald als dit programma 10 keer draait? En de compiler?" (30 en 3). Ik ga verder als ongeveer 80% het goede getal heeft.
+Valt het tegen, dan doe ik regel 2 nog eens hardop en daarna pas opdracht 1b.
 -->
 
 ---
@@ -309,7 +309,7 @@ Valt het tegen: regel 2 nog eens hardop en dan pas opdracht 1b.
 - Havo: opdracht 1b, 2 en 3
 - Vwo: opdracht 2, 3 en 4
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Hulpkaart, dan je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -320,16 +320,16 @@ Klaar? Begin aan opdracht 5. Ik kijk mee.
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:46). Alleen starten als controle 4 goed ging.
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 4 goed ging.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 5 doe je thuis) en klaar (begin aan opdracht 5).
-Wie bij controle 4 onder de balk zat, werkt eerst met mij aan opdracht 1b. Ik vraag bij opdracht 1b en 2 "Wat is je volgende stap?" en bij opdracht 3 "Hoe controleer je dat?".
+Wie bij controle 4 onder de 80% zat, werkt eerst met mij aan opdracht 1b. Ik vraag bij opdracht 1b en 2 "Wat is je volgende stap?" en bij opdracht 3 "Hoe controleer je dat?".
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
 Opdracht 5 heeft een computer nodig en is huiswerk.
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Waarom kan de processor niet direct Python uitvoeren?
 2. Noem een verschil tussen een interpreter en een compiler.
@@ -337,9 +337,9 @@ Opdracht 5 heeft een computer nodig en is huiswerk.
 4. Wat snap je nog niet helemaal?
 
 <!--
-EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:46 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Antwoorden: 1. De processor kent alleen machinecode (zijn eigen instructies), en Python is geen machinecode (doel 1). 2. Bijvoorbeeld: de compiler vertaalt alles vooraf, de interpreter tijdens het draaien; of: bij de compiler zie je fouten vóór het draaien (doel 2). 3. Bytecode (doel 3).
-Ik sorteer de briefjes na de les op vraag 1 en noteer per antwoord het percentage. Is minder dan 80% goed bij vraag 1, dan begin ik E1.6 met één minuut terug naar de kleine machine.
+Ik sorteer de briefjes na de les op vraag 1 en noteer per antwoord het percentage. Is bij vraag 1 minder dan 80% goed, dan begin ik E1.6 met één minuut terug naar de kleine machine.
 -->
 
 ---

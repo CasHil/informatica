@@ -44,7 +44,7 @@ const aanDeBeurt: string[][] = [
 ]
 const zinnen = [
   'Je tikt op Morgen in de rooster-app. Wat gebeurt er allemaal?',
-  'Het scherm voelt je tik.',
+  'Het scherm merkt je tik op.',
   'Het besturingssysteem geeft de tik door aan de app.',
   'De app schrijft een verzoek: GET /klas4/morgen, Host: rooster.example.nl.',
   'Het besturingssysteem zoekt het adres bij DNS en maakt pakketjes.',

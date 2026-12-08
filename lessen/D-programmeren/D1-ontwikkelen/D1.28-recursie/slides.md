@@ -42,7 +42,7 @@ Goed is B: het kader van plus_kwadraat (met a en b, bladwijzer bij regel 7) en d
 Wie A kiest, denkt dat het onderste kader verdwijnt zodra de functie een andere aanroept. Wie C kiest, telt het hoofdprogramma mee als kader. Wie D kiest, denkt dat een kader pas bij return ontstaat.
 Vervolgvraag: "Welk kader verdwijnt het eerst?" Het bovenste. "Wat doet plus_kwadraat intussen?" Wachten bij zijn bladwijzer.
 Terwijl de klas schrijft, spreek ik kort de leerlingen die bij het exit-ticket van D1.27 op vraag 3 het antwoord 350 gaven: één kaart, twee plekken die hem vasthouden.
-Tweede vraag mondeling, uit B1.3 (een eerdere unit): "Een gesorteerde lijst heeft 100 getallen. Hoeveel vergelijkingen kost binair zoeken hoogstens?" Zeven: 100, 50, 25, 12, 6, 3, 1. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. De les leunt er niet op. Ik zeg erbij dat er na elke vergelijking een kleinere versie van hetzelfde probleem overblijft: dat komt vandaag terug.
+Tweede vraag mondeling, uit B1.3 (een eerdere unit): "Een gesorteerde lijst heeft 100 getallen. Hoeveel vergelijkingen kost binair zoeken hoogstens?" Zeven: 100, 50, 25, 12, 6, 3, 1. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. De les hangt daar niet van af. Ik zeg erbij dat er na elke vergelijking een kleinere versie van hetzelfde probleem overblijft: dat komt vandaag terug.
 -->
 
 ---
@@ -79,7 +79,7 @@ Bespreken: "Hoe wist je hoogte 10 zo snel?" Ik gebruikte het antwoord van hoogte
 
 Vier leerlingen op een rij. De eerste krijgt de vraag voor hoogte 4.
 
-- Weet je het zeker? Zeg het antwoord
+- Weet je het antwoord? Zeg het
 - Anders: vraag je buur één hoogte lager
 - Wacht, en tel je eigen kolom erbij
 
@@ -150,7 +150,7 @@ const code = `def blokjes(n):
 
 print(blokjes(3))`
 const stappen = [
-  { regel: 1, zeg: 'def: ik onthoud de naam blokjes. Op regel 4 staat die naam zelf. Dat mag: ik voer het blok nu nog niet uit.' },
+  { regel: 1, zeg: 'def: ik onthoud de naam blokjes. Op regel 4 staat die naam ook. Dat mag: ik voer het blok nu nog niet uit.' },
   { regel: 6, roep: 'blokjes(3)', vars: { n: 3 }, zeg: 'Een aanroep. Bladwijzer bij regel 6, een kader, en n is 3.' },
   { regel: 2, zeg: 'Is n gelijk aan 1? Nee. Ik sla regel 3 over.' },
   { regel: 4, roep: 'blokjes(2)', vars: { n: 2 }, zeg: '3 plus blokjes(2). Dat weet ik nog niet. Bladwijzer bij regel 4, en een nieuw kader bovenop: n is 2.' },
@@ -188,7 +188,7 @@ Het gele vakje naast de regel is wat het kader teruggeeft.
 clicks: 1
 ---
 
-# blokjes(4): hoeveel kaders liggen er op het hoogste punt?
+# blokjes(4): hoeveel kaders liggen er tegelijk?
 
 <Keuze :opties="['1', '3', '4', '10']" :goed="2" />
 
@@ -397,7 +397,7 @@ Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder
 Wie bij controle 2 of 4 twijfelde, werkt eerst met mij aan opdracht 2a. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Opdracht 2, 3 en 5a zijn op papier, 5b is op de computer. De verdiepingsroute slaat 3a over (dat is de vorige slide met het basisgeval weg) en maakt 5b thuis af. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Veel gezien: bij 2b de uitvoer 3 2 1 (de leerling vergeet dat print pas na de terugkeer komt), en bij 3 het basisgeval wel vinden maar niet nagaan of de stap er komt.
-Mijn vraag: "Teken de stapel. Welk kader is als eerste klaar?" Bij opdracht 2: "Welk kader print het eerst?"
+Mijn vraag: "Teken de stapel. Welk kader is als eerste klaar?" Bij opdracht 2: "Welk kader print als eerste?"
 Huiswerk: basisroute 2c, 2d, 3c, 4a en 4b (ongeveer 25 minuten), verdiepingsroute 5b afmaken, 4a, 4c, 5c, 5d en 6 (ongeveer 45 minuten).
 -->
 

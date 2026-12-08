@@ -28,18 +28,18 @@ Uit L1.2. Schrijf de letter op je wisbordje.
 <Keuze :opties="['Verbinding', 'Internet', 'Transport', 'Toepassing']" :goed="0" />
 
 <!--
-VOORKENNIS (0:00 tot 0:04). Ophalen uit L1.2: de reis van het pakketje. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+VOORKENNIS (0:00 tot 0:04). Ophalen uit L1.2: de reis van het pakketje. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is A (verbinding). Wie B kiest, denkt dat het adres onderweg verandert: de kop internet blijft gelijk tot de server. Wie C of D kiest, ziet niet welke kop over de volgende buur gaat.
-L1.2 beloofde: wie op het exit-ticket "internet" schreef, krijgt nu één minuut herhaling. Laat dan L1.2 slide 10 zien (klik 1 en 2) en zeg: "De router vervangt alleen de kop verbinding."
+L1.2 beloofde: wie op het exit-ticket "internet" schreef, krijgt nu één minuut herhaling. Dan laat ik L1.2 slide 10 zien (klik 1 en 2) en zeg ik: "De router vervangt alleen de kop verbinding."
 Tweede ophaalvraag, mondeling, uit C4.8: "Bij 1000101 hoort even pariteit. Welk bit komt erbij?" Wacht minstens drie seconden en kies de leerling met een naamstokje. Goed: 1 (er zijn drie enen, met dit bit vier). Zegt de leerling 0, dan telde hij de enen niet; ik laat het op het bord zien. Ik gebruik dit straks: ook een ontvanger moet kunnen merken dat er iets mis is.
-Zeg na de klik: "Die reis ging goed. Vandaag gaat het mis: wat als een pakketje onderweg zoekraakt? Dat gaan jullie zelf uitzoeken."
+Na de klik zeg ik: "Die reis ging goed. Vandaag gaat het mis: wat als een pakketje onderweg zoekraakt? Dat gaan jullie zelf uitzoeken."
 -->
 
 ---
 layout: statement
 ---
 
-# Krijg een woord heelhuids aan de overkant
+# Zorg dat het hele woord aankomt
 
 Drie spelers: zender, kanaal en ontvanger. Het kanaal raakt soms iets kwijt.
 
@@ -55,10 +55,10 @@ layout: default
 
 # Ronde 1: alleen de zender praat
 
-- Zender: één strookje per letter, met nummer en letter
-- Kanaal: leest per strookje het volgende getal van de kaart
-- 1 of 2 is kwijt, anders geef je het door
-- Ontvanger schrijft op wat er komt
+- Zender: strookje met nummer en letter
+- Kanaal: leest elke keer het volgende getal
+- Bij 1 of 2 kwijt, anders door
+- De ontvanger schrijft op wat binnenkomt
 
 <!--
 ONTDEKKEN, ronde 1 (0:04 tot 0:07). Z schrijft zes strookjes (bijvoorbeeld "3 N") en geeft ze één voor één aan K. K leest per strookje het volgende getal van de kanaalkaart, in volgorde. Bij 1 of 2 legt K het strookje opzij (kwijt), anders geeft hij het aan O. O schrijft het op in de tabel op het werkblad bij het nummer van het strookje.
@@ -73,10 +73,10 @@ layout: default
 
 # Ronde 2: de ontvanger mag terugsturen
 
-- Nieuw woord, zelfde kanaalkaart: ga verder
+- Nieuw woord, dezelfde kanaalkaart: ga verder
 - Spreek 30 seconden af wat jullie doen
-- Alles wat je terugstuurt gaat ook door het kanaal
-- Klaar als de ontvanger het hele woord heeft
+- Terugsturen gaat ook via het kanaal
+- Klaar zodra de ontvanger het woord heeft
 
 <!--
 ONTDEKKEN, ronde 2 (0:07 tot 0:12). Nieuw woord voor Z. O mag nu strookjes terugsturen, ook via K, en K gebruikt voor elk strookje, heen of terug, het volgende getal op de kaart. 1 of 2 is weer kwijt.
@@ -93,10 +93,10 @@ build: words
 # Een bericht dat zegt "ontvangen" heet een <Marker>bevestiging</Marker>
 
 <!--
-ONTDEKKEN, nabespreking en de naam (0:12 tot 0:15). Vraag eerst: "Wie had het hele woord in ronde 1? In ronde 2?" Handen omhoog. Dan: "Wat stuurde de ontvanger terug?" Schrijf op het bord wat de groepjes noemen (een letter terug, een lijstje, "ontvangen").
-Vraag: "Wat deed de zender als er niets terugkwam?" Hij wachtte en stuurde daarna opnieuw. Zeg: "Dat wachten heet time-out. Dat laatste heet opnieuw sturen." Schrijf de drie woorden op het bord: bevestiging, time-out, opnieuw sturen.
-Vraag ook: "Hoe wist de zender of het stuk kwijt was of de bevestiging?" Hij wist het niet. Dat gaat zo terugkomen.
-Sturen leerlingen terug "stuur stuk 3 opnieuw" (zoals in E1.6)? Prima, laat het toe. Vraag dan: "Hoe weet de ontvanger dat het laatste stuk mist? En als die vraag zelf zoekraakt?" De zender die bevestigingen wil zien, lost dat op.
+ONTDEKKEN, nabespreking en de naam (0:12 tot 0:15). Ik vraag eerst: "Wie had het hele woord in ronde 1? In ronde 2?" Handen omhoog. Dan vraag ik: "Wat stuurde de ontvanger terug?" Ik schrijf op het bord wat de groepjes noemen (een letter terug, een lijstje, "ontvangen").
+Ik vraag: "Wat deed de zender als er niets terugkwam?" Hij wachtte en stuurde daarna opnieuw. Ik zeg: "Dat wachten heet time-out. Dat laatste heet opnieuw sturen." Ik schrijf de drie woorden op het bord: bevestiging, time-out, opnieuw sturen.
+Ik vraag ook: "Hoe wist de zender of het stuk kwijt was of de bevestiging?" Hij wist het niet. Dat komt zo terug.
+Sturen leerlingen terug "stuur stuk 3 opnieuw" (zoals in E1.6)? Dat is prima, ik laat het toe. Dan vraag ik: "Hoe weet de ontvanger dat het laatste stuk mist? En als die vraag zelf zoekraakt?" De zender die bevestigingen wil zien, lost dat op.
 -->
 
 ---
@@ -116,7 +116,7 @@ clicks: 3
 <!--
 DOELEN (0:15 tot 0:16). De doelen komen bewust na het spel: de leerlingen hebben net zelf een bevestiging bedacht.
 Waarom dit ertoe doet: elke foto, elke pagina en elk bericht komt over een net dat dingen kwijtraakt. Wie weet hoe dat wordt hersteld, snapt ook waarom het soms even stilvalt.
-Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
+Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Doel 1 wordt gecontroleerd bij controle 1 en 2 en in het exit-ticket (vraag 1), doel 2 bij controle 3 en in het exit-ticket (vraag 2), doel 3 bij controle 4 en in het exit-ticket (vraag 3).
 -->
 
@@ -129,13 +129,13 @@ clicks: 5
 <Herstel scenario="een" />
 
 <!--
-UITLEG stap 1 (0:16 tot 0:20). Eén nieuw idee: bevestiging, time-out en opnieuw sturen samen herstellen het verlies. De zender stuurt het woord KANAAL in zes stukken. Eén klik per stap. Voor elke klik vraag ik: "Wat gebeurt er nu?" De klas voorspelt. De klas let op wat de zender wel en niet ziet. Na klik 4 verklaart een leerling waarom alleen stuk 2 opnieuw gaat. Ik zeg erbij: wat jullie in ronde 2 terugstuurden, heet nu bevestiging.
+UITLEG stap 1 (0:16 tot 0:20). Eén nieuw idee: bevestiging, time-out en opnieuw sturen samen herstellen het verlies. De zender stuurt het woord KANAAL in zes stukken. Bij elke klik hoort één stap. Vóór elke klik vraag ik: "Wat gebeurt er nu?" De klas voorspelt. De klas let op wat de zender wel en niet ziet. Na klik 4 verklaart een leerling waarom alleen stuk 2 opnieuw gaat. Ik zeg erbij: wat jullie in ronde 2 terugstuurden, heet nu bevestiging.
 Klik 1: de zender stuurt alle zes en wacht op een bevestiging per stuk.
 Klik 2: stuk 2 raakt kwijt. De ontvanger heeft vijf stukken en een gat.
 Klik 3: de ontvanger bevestigt de vijf stukken die hij heeft. Het gat blijft een gat.
 Klik 4: bij stuk 2 komt niets. De zender wacht een tijdje: dat is de time-out. Daarna stuurt hij alleen stuk 2 opnieuw.
 Klik 5: stuk 2 komt aan, de ontvanger bevestigt, het woord is compleet. Zeven stukken verstuurd, zes nodig.
-Wat er bewust nog niet bij komt: wat als een bevestiging zoekraakt (volgende stap), hoe lang de time-out is, en hoeveel stukken tegelijk onderweg mogen zijn (L1.4).
+Wat hier bewust nog niet aan bod komt: wat er gebeurt als een bevestiging zoekraakt (volgende stap), hoe lang de time-out duurt en hoeveel stukken tegelijk onderweg mogen zijn (L1.4).
 -->
 
 ---
@@ -144,13 +144,13 @@ clicks: 1
 
 # De zender hoort niets over stuk 4. Wat weet hij?
 
-<Keuze :opties="['Stuk 4 is zeker kwijt', 'Stuk 4 of de bevestiging is kwijt, of het duurt nog', 'De ontvanger heeft stuk 4 weggegooid', 'Het hele net is kapot']" :goed="1" />
+<Keuze :opties="['Stuk 4 is zeker kwijt', 'Stuk 4 of de bevestiging is kwijt, of nog onderweg', 'De ontvanger heeft stuk 4 weggegooid', 'Het hele net is kapot']" :goed="1" />
 
 <!--
 CONTROLE 1 (0:20 tot 0:21). Wisbordjes, tegelijk omhoog. Doel 1.
 Goed is B. Stilte is hetzelfde, of het stuk kwijt is of de bevestiging: de zender kan het niet zien. Het kan ook gewoon nog onderweg zijn. Daarom wacht de zender (time-out) en stuurt hij daarna opnieuw.
 Wie A kiest, denkt dat stilte altijd verlies van het stuk betekent. Wie C kiest, bedenkt een oorzaak die er niet in het verhaal staat. Wie D kiest, ziet één kwijt stuk als een kapot net.
-Minder dan 80% goed: terug naar slide 8, klik 3 en 4: wat ziet de zender precies?
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 8, klik 3 en 4 en vraag ik: wat ziet de zender precies?
 -->
 
 ---
@@ -162,7 +162,7 @@ clicks: 7
 <Herstel scenario="twee" />
 
 <!--
-VOORDOEN, hardop denken (0:21 tot 0:26). Dezelfde zes stukken, nu raakt ook een bevestiging kwijt. Eén klik per denkstap. Voor elke klik vraag ik: "Wat denk je dat er nu gebeurt?" De klas let op wat de zender wel en niet ziet. Na klik 5 verklaart een leerling waarom de zender beide stukken opnieuw stuurt.
+VOORDOEN, hardop denken (0:21 tot 0:26). Dezelfde zes stukken, nu raakt ook een bevestiging kwijt. Bij elke klik hoort één denkstap. Vóór elke klik vraag ik: "Wat denk je dat er nu gebeurt?" De klas let op wat de zender wel en niet ziet. Na klik 5 verklaart een leerling waarom de zender beide stukken opnieuw stuurt.
 Klik 1: "De zender stuurt alle zes en wacht."
 Klik 2: "Stuk 2 raakt zoek. Dat gaat net als zonet."
 Klik 3: "De ontvanger bevestigt vijf stukken. Maar kijk: de bevestiging van stuk 5 raakt zoek. Dat stuk is wel aangekomen."
@@ -170,7 +170,7 @@ Klik 4: "De zender mist twee bevestigingen, bij stuk 2 en bij stuk 5. Wat ziet h
 Klik 5: "Na de time-out stuurt hij beide opnieuw. Dat zijn nu twee stukken extra: acht in totaal. Hij kan niet anders: hij weet niet welke van de twee zoek was."
 Klik 6: "Stuk 2 is nieuw voor de ontvanger. Stuk 5 had hij al. Hij kent het stuknummer, dus hij gooit het weg. Maar hij bevestigt wel weer: anders blijft de zender stuk 5 eindeloos opnieuw sturen."
 Klik 7: "Nu komen de twee bevestigingen aan. Alles is bevestigd. Acht stukken verstuurd, zes nodig."
-Zeg erbij: het stuknummer van E1.6 is hier ook de reden dat een dubbel stuk niet dubbel in het woord komt.
+Ik zeg erbij dat het stuknummer van E1.6 ook de reden is dat een dubbel stuk niet dubbel in het woord komt.
 -->
 
 ---
@@ -179,13 +179,13 @@ clicks: 1
 
 # Stuk 5 komt twee keer aan. Wat doet de ontvanger?
 
-<Keuze :opties="['Voegt het er nog eens aan toe', 'Gooit het weg en zwijgt', 'Gooit het weg en bevestigt opnieuw', 'Vraagt een nieuw stuk 6']" :goed="2" />
+<Keuze :opties="['Voegt het nog een keer toe', 'Gooit het weg en zwijgt', 'Gooit het weg en bevestigt opnieuw', 'Vraagt een nieuw stuk 6']" :goed="2" />
 
 <!--
 CONTROLE 2 (0:26 tot 0:27). Wij doen, doel 1. Wisbordjes, tegelijk omhoog.
 Goed is C. Het stuknummer laat zien dat hij het stuk al heeft, dus weggooien. Bevestigen moet wel: de eerste bevestiging is zoekgeraakt, en zonder nieuwe bevestiging stuurt de zender het stuk eindeloos opnieuw.
 Wie A kiest, zet het stuk dubbel in het woord (KANAAAL). Wie B kiest, begrijpt niet dat de zender de bevestiging nodig heeft. Wie D kiest, haalt de volgorde van stukken door elkaar.
-Minder dan 80% goed: terug naar slide 10, klik 6 en 7.
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 10, klik 6 en 7.
 -->
 
 ---
@@ -199,10 +199,10 @@ Acht stukken. Stuk 3 raakt zoek, en de bevestiging van stuk 6 ook.
 <Keuze :opties="['10', '9', '8', '12']" :goed="0" />
 
 <!--
-CONTROLE 3 (0:27 tot 0:29). Jij doet, doel 2. Wisbordjes, tegelijk omhoog. Eerst zelf tellen, dan pas klikken.
-Goed is A: 8 eerste keer, plus stuk 3 opnieuw, plus stuk 6 opnieuw is 10. De zender stuurt stuk 6 opnieuw, ook al was dat stuk aangekomen: hij weet het niet.
+CONTROLE 3 (0:27 tot 0:29). Jij doet, doel 2. Wisbordjes, tegelijk omhoog. De klas telt eerst zelf, daarna klik ik.
+Goed is A: 8 de eerste keer, plus stuk 3 opnieuw, plus stuk 6 opnieuw is 10. De zender stuurt stuk 6 opnieuw, ook al was dat stuk aangekomen: hij weet het niet.
 Wie B kiest, telt maar één opnieuw (meestal stuk 3). Wie C kiest, telt alleen de eerste keer. Wie D kiest, telt per kwijt stuk twee extra.
-Minder dan 80% goed: terug naar slide 10, klik 5: wijs elk stuk aan en tel hardop.
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 10, klik 5. Ik wijs elk stuk aan en tel hardop.
 -->
 
 ---
@@ -237,9 +237,9 @@ class: cols-2-slide
 
 <!--
 UITLEG stap 3 (0:29 tot 0:31). Eén nieuw idee: de laag transport heeft twee protocollen, en je kiest wat bij de toepassing past. TCP is wat we net zagen: bevestigen, wachten, opnieuw sturen. UDP stuurt en vergeet.
-Eerst links, dan na de klik rechts. Ik zeg: TCP is wat we net zagen (de brug naar slide 8); UDP lijkt op telefoneren. Vraag voor de klik: "Zou je altijd TCP willen?" Laat een paar leerlingen antwoorden, dan klikken.
-Vergelijk met telefoneren tegenover een aangetekende brief: bij de brief weet je zeker dat het aankomt, bij een gesprek is een kwijt woord minder erg dan wachten.
-Wat er bewust niet bij komt: hoe UDP of TCP verder is opgebouwd, en wat de app doet met de gaten.
+Eerst links, dan na de klik rechts. Ik zeg: TCP is wat we net zagen (de brug naar slide 8); UDP lijkt op telefoneren. Vóór de klik vraag ik: "Zou je altijd TCP willen?" Een paar leerlingen antwoorden, dan klik ik.
+Ik vergelijk het met telefoneren tegenover een aangetekende brief: bij de brief weet je zeker dat het aankomt, bij een gesprek is een kwijt woord minder erg dan wachten.
+Wat hier bewust niet aan bod komt: hoe UDP of TCP verder is opgebouwd en wat de app doet met de gaten.
 -->
 
 ---
@@ -256,21 +256,21 @@ clicks: 4
 ]" />
 
 <!--
-CONTROLE 4 (0:31 tot 0:33). Doel 3. Voor elke klik schrijft iedereen "TCP" of "UDP" op het wisbordje en steekt tegelijk op. Daarna klik ik en vraag ik: "Waarom?"
-Rij 1: TCP, een bestand dat een byte mist is stuk. Rij 2: UDP, een kwijt stukje beeld is erger als je erop wacht dan als je het mist. Rij 3: TCP. Rij 4: UDP, de positie van een speler van een halve seconde geleden is niets meer waard.
-Let op: "vaak" is het juiste woord. Veel apps kiezen een van de twee, soms een mengvorm; de regel is: wat past bij de toepassing.
-Wie bij rij 2 of 4 TCP schrijft, denkt dat betrouwbaar altijd beter is: terug naar het verschil in wachten.
-Minder dan 80% goed: nog één rij op het bord: "een foto versturen".
+CONTROLE 4 (0:31 tot 0:33). Doel 3. Vóór elke klik schrijft iedereen "TCP" of "UDP" op het wisbordje en houdt het tegelijk omhoog. Daarna klik ik en vraag ik: "Waarom?"
+Rij 1: TCP, een bestand dat een byte mist is stuk. Rij 2: UDP, want wachten op een kwijt stukje beeld is erger dan het missen. Rij 3: TCP. Rij 4: UDP, de positie van een speler van een halve seconde geleden is niets meer waard.
+Ik zeg erbij dat "vaak" het juiste woord is. Veel apps kiezen een van de twee, soms een mengvorm. De regel is: kies wat bij de toepassing past.
+Wie bij rij 2 of 4 TCP schrijft, denkt dat betrouwbaar altijd beter is. Dan ga ik terug naar het verschil in wachten.
+Heeft minder dan 80% het goed, dan doe ik nog één rij op het bord: "een foto versturen".
 -->
 
 ---
 
-# Nu jij: werk alleen verder op het werkblad
+# Werk nu zelf verder op het werkblad
 
 - Havo: 1, 2, 3
 - Vwo: 1, 3, 4
-- Alleen. Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Eerst twee minuten alleen, zonder hulp
+- Vast? Hulpkaart, dan je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -284,17 +284,17 @@ Klaar? Opdracht 5 (computer). Ik kijk mee.
 ZELFSTANDIG WERKEN (0:33 tot 0:46). Begin pas als controle 2 tot en met 4 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5).
 Opdracht 1 voor iedereen (3 minuten). Havo daarna opdracht 2 (4 minuten) en 3 (3 minuten). Vwo slaat 2 over, doet 3 (3 minuten) en 4 (5 minuten).
-Ik loop eerst langs de leerlingen die bij controle 1, 2 of 3 twijfelden. Wie onder de balk bleef, werkt eerst met mij aan opdracht 1. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?", en geef geen cijfer.
+Ik loop eerst langs de leerlingen die bij controle 1, 2 of 3 twijfelden. Wie onder de 80% bleef, werkt eerst met mij aan opdracht 1. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?" en ik geef geen cijfer.
 Huiswerk: opdracht 5 (computer) voor allebei; havo doet a en b, vwo ook c.
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Wat doet de zender zonder bevestiging?
 2. Zes stukken: stuk 2 en de bevestiging van stuk 4 raken zoek. Hoeveel stukken verstuurt de zender?
-3. Noem iets wat UDP kiest. Waarom?
+3. Noem een toepassing die UDP gebruikt. Waarom?
 4. Wat snap je nog niet?
 
 <!--

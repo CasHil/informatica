@@ -116,7 +116,7 @@ In deze les staat geen code op de slides: het programma van opdracht 5 is huiswe
 | 11 | "Is 8 groter dan 6? Ja: wissel." |
 | 12 | "Is 5 groter dan 6? Nee: ligt goed. Klaar. Zeven vergelijkingen, vijf wissels." |
 
-Vanaf klik 6 laat ik de klas "wissel" of "ligt goed" zeggen voor ik klik. Waarop de klas let: de buur links van de kaart die zakt. Na klik 12 verklaart een leerling waarom de 3 bij klik 5 niet meer bekeken hoeft te worden. Bij klik 12 wijs ik naar het bord: selection sort deed op deze rij 4 + 3 + 2 + 1 = 10 vergelijkingen en 3 wissels. "Insertion sort: minder vergelijkingen, meer wissels. Is dat altijd zo? Dat zoeken we uit."
+Vanaf klik 6 laat ik de klas "wissel" of "ligt goed" zeggen voordat ik klik. Waarop de klas let: de buur links van de kaart die zakt. Na klik 12 verklaart een leerling waarom de 3 bij klik 5 niet meer bekeken hoeft te worden. Bij klik 12 wijs ik naar het bord: selection sort deed op deze rij 4 + 3 + 2 + 1 = 10 vergelijkingen en 3 wissels. "Insertion sort: minder vergelijkingen, meer wissels. Is dat altijd zo? Dat zoeken we uit."
 
 ## Begeleide inoefening en controle van begrip
 

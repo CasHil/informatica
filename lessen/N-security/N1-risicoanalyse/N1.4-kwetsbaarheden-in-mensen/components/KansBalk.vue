@@ -26,7 +26,7 @@ const pct = (x: number) => `${(x * 100).toLocaleString('nl-NL', { minimumFractio
 
 <template>
   <div class="kb">
-    <p class="kb-uitleg">Elke persoon maakt een misser met kans {{ (kans * 100).toLocaleString('nl-NL') }}%.</p>
+    <p class="kb-uitleg">Elke persoon heeft {{ (kans * 100).toLocaleString('nl-NL') }}% kans op een misser.</p>
     <div v-for="r in rijen" :key="r.n" class="kb-rij" :class="{ 'is-open': r.open, 'is-nu': r.nu }">
       <span class="kb-n">{{ r.n }} {{ r.n === 1 ? 'persoon' : 'mensen' }}</span>
       <div class="kb-spoor">

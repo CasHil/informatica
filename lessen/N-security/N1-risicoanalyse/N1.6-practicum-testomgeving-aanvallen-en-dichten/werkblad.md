@@ -214,6 +214,6 @@ Eerst moet je binnen de spelregels blijven. Daarna tellen vijf onderdelen: de kl
 
 1. Een webwinkel telt geen pogingen bij het inloggen. Wat doe je?
 
-2. Noem een gat uit je kluis en hoe je het mat.
+2. Noem een gat uit je kluis en hoe je dat gemeten hebt.
 
 3. Noem een nadeel van blokkeren na drie pogingen.

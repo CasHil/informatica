@@ -156,7 +156,7 @@ De instructie telt mee in de tien minuten en staat ook op de slide:
 | 5e | verdieping | Hashes per seconde meten | niet | huiswerk | 5 minuten |
 | 6 | verdieping | Waarom een woord niet genoeg is (computer) | extra | extra | 10 minuten |
 
-De eerste minuut gaat op aan opstarten (opdracht opzoeken, rekenmachine pakken). Havo: 1 + 2 + 4 + 3 = 10. Vwo: 1 + 4 + 1 + 4 = 10 (opdracht 4c is dan huiswerk). Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij moment 5 of 6 onder de balk bleef, werkt de eerste minuten met mij aan de makkelijkste opdracht (opdracht 2; vwo: de eerste rijen van 3a) en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 en 4 vraag ik "Wat is je volgende stap?", bij opdracht 3 "Hoe controleer je dat?".
+De eerste minuut gaat op aan opstarten (opdracht opzoeken, rekenmachine pakken). Havo: 1 + 2 + 4 + 3 = 10. Vwo: 1 + 4 + 1 + 4 = 10 (opdracht 4c is dan huiswerk). Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij moment 5 of 6 onder de 80% bleef, werkt de eerste minuten met mij aan de makkelijkste opdracht (opdracht 2; vwo: de eerste rijen van 3a) en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 en 4 vraag ik "Wat is je volgende stap?", bij opdracht 3 "Hoe controleer je dat?".
 
 **Huiswerk:** opdracht 5 (computer, ongeveer 15 minuten) en 3e (1 minuut) voor beide routes. Vwo erbij: 4c (3 minuten) en 5e (5 minuten). Havo totaal ongeveer 16 minuten, vwo ongeveer 24 minuten.
 

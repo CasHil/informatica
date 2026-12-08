@@ -154,7 +154,7 @@ De instructie telt mee in de elf minuten en staat ook op de slide:
 
 Telt per route: havo 2 + 4 + 4 = 10 minuten (1 minuut ruimte voor uitdelen en pennen pakken); vwo 3 + 3 + 5 = 11 minuten.
 
-Wie bij moment 4 of 5 onder de balk zat, werkt de eerste minuten met mij aan opdracht 1e en 1f (de makkelijkste) en gaat daarna zelfstandig verder. Ik geef opmerkingen over de aanpak, geen cijfer: bij opdracht 2 vraag ik "Wat is je volgende stap?", bij opdracht 3 "Hoe controleer je dat?".
+Wie bij moment 4 of 5 onder de 80% zat, werkt de eerste minuten met mij aan opdracht 1e en 1f (de makkelijkste) en gaat daarna zelfstandig verder. Ik geef opmerkingen over de aanpak, geen cijfer: bij opdracht 2 vraag ik "Wat is je volgende stap?", bij opdracht 3 "Hoe controleer je dat?".
 
 **Huiswerk:** havo opdracht 4 (ongeveer 8 minuten), vwo opdracht 4 en 6 (ongeveer 18 minuten). Opdracht 5 is voor de havo-leerling die klaar is extra.
 
@@ -167,7 +167,7 @@ Wie bij moment 4 of 5 onder de balk zat, werkt de eerste minuten met mij aan opd
 3. In welke laag werkt het besturingssysteem, en welke laag zit erboven en eronder? (doel 3)
 4. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 1 en noteer ik per antwoord het percentage. Vraag 1: goed (de processor wisselt van beurt) … %, "twee dingen tegelijk" … %, anders … %. Vraag 2 en 3: goed … %, fout … %. Is minder dan 80% goed bij vraag 1, dan begin ik E1.5 met één minuut extra over de beurten (zie E1.5, Voorkennis activeren).
+Na de les sorteer ik de briefjes op vraag 1 en noteer ik per antwoord het percentage. Vraag 1: goed (de processor wisselt van beurt) … %, "twee dingen tegelijk" … %, anders … %. Vraag 2 en 3: goed … %, fout … %. Is bij vraag 1 minder dan 80% goed, dan begin ik E1.5 met één minuut extra over de beurten (zie E1.5, Voorkennis activeren).
 
 Slide 19 is de vooruitblik: de processor begrijpt alleen machinecode, jouw Python-programma is dat niet. Wie vertaalt? E1.5 gaat daar over.
 

@@ -21,7 +21,7 @@ const n = computed(() => Math.min(rijen.length, Math.max(0, $clicks.value ?? 0) 
     <div class="tm-kop">
       <span />
       <b>Kraanmodel<br /><small>hoger is meer warmte</small></b>
-      <b>Aan-uit-model<br /><small>de ketel loopt tot de instelling is gehaald</small></b>
+      <b>Aan-uit-model<br /><small>de ketel loopt tot de kamer de instelling haalt</small></b>
     </div>
     <div v-for="(r, i) in rijen" :key="i" class="tm-rij" :class="{ 'is-uit': i >= n, 'is-let': r.let }">
       <span class="tm-tekst">{{ r.tekst }}</span>

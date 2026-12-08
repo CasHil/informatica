@@ -16,11 +16,11 @@ const groepen = computed(() => Array.from({ length: stap.value }, () => '0011'))
 const zeg = computed(() => [
   'Twee breuken. Kun je ze exact opschrijven?',
   'Je schrijft cijfers achter de komma, steeds meer.',
-  'Er komt geen einde aan: 1/3 blijft 3 houden.',
+  'Er komt geen einde aan: je blijft 3 schrijven.',
   'Bij 1/10 in bits herhaalt 0011 zich ook steeds.',
   'Met meer bits kom je dichterbij, maar nooit precies.',
   'Een computer bewaart een vast aantal bits.',
-  'Dus hij kapt af. 0,1 wordt een iets andere waarde.',
+  'Dus hij kapt af, en 0,1 wordt een net iets andere waarde.',
 ][stap.value])
 </script>
 

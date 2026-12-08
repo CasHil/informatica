@@ -74,7 +74,7 @@ const stappen = [
   { regel: 1, vars: { cijfers: '{}' }, zeg: 'Een lege dictionary.' },
   { regel: 2, vars: { cijfers: '{"Sam": 7.5}' }, zeg: 'Een laatje met sleutel Sam.' },
   { regel: 3, vars: { cijfers: '{"Sam": 7.5, "Noor": 6.0}' }, zeg: 'Een tweede laatje.' },
-  { regel: 4, vars: { cijfers: '{"Sam": 4.0, "Noor": 6.0}' }, zeg: 'Het laatje Sam bestaat al. De waarde wordt overschreven.' },
+  { regel: 4, vars: { cijfers: '{"Sam": 4.0, "Noor": 6.0}' }, zeg: 'Het laatje Sam bestaat al. De nieuwe waarde overschrijft de oude.' },
   { regel: 5, uit: '2', zeg: 'Twee laatjes, niet drie.' },
 ]
 </script>
@@ -125,9 +125,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Kiezen: een sleutel, voor elk ding anders
+- Kiezen: een sleutel die nooit dubbel is
 - Voorspellen: hoeveel kaarten een lus bekijkt
-- Onderbouwen: een vorm kiezen, met één vraag
+- Onderbouwen: een vormkeuze met een reden
 
 </Stagger>
 
@@ -226,9 +226,9 @@ clicks: 3
 <table>
 <thead><tr><th>De vraag</th><th>Lijst van dictionaries</th><th>Dictionary</th></tr></thead>
 <tbody>
-<tr v-click><td>Meer gegevens per ding?</td><td>zoveel je wilt</td><td>één waarde per sleutel</td></tr>
+<tr v-click><td>Meerdere gegevens per ding?</td><td>zoveel je wilt</td><td>één waarde per sleutel</td></tr>
 <tr v-click><td>Zoeken op een sleutel?</td><td>lus langs alle kaarten</td><td>direct</td></tr>
-<tr v-click><td>Twee dingen, zelfde sleutel?</td><td>geen probleem</td><td>de laatste wint</td></tr>
+<tr v-click><td>Twee dingen met dezelfde sleutel?</td><td>geen probleem</td><td>de laatste wint</td></tr>
 </tbody>
 </table>
 
@@ -286,8 +286,8 @@ Wie dictionary schrijft, ziet de drie gegevens niet: er is maar één waarde per
 # Nu jij: werk alleen verder
 
 - Havo: 3 en 4. Vwo: 3 en 5.
-- Alleen; eerste twee minuten zonder hulp
-- Hulp: kaart, buur, docent
+- Alleen, de eerste twee minuten zonder hulp
+- Hulp: eerst kaart, dan buur, dan ik
 - Klaar? Opdracht 6. De rest is huiswerk
 
 <Timer :minuten="9" />

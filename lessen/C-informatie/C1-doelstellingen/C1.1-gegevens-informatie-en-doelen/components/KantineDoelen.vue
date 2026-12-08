@@ -25,8 +25,8 @@ const rijen = [
 const mensen = [
   { wie: 'Noor', vraag: 'Ik kocht iets om 10:15. Wat was dat?', antwoord: 'Thee, 1,20', doel: 'terugvinden', rijen: [3] },
   { wie: 'De beheerder', vraag: 'Wat verkoop ik het meest?', antwoord: 'Kaas: 3 keer', doel: 'samenvatten', rijen: [0, 1, 2, 3, 4, 5, 6, 7] },
-  { wie: 'De boekhouder', vraag: 'Dit moet ik na een jaar nog kunnen nakijken.', antwoord: 'Alle rijen worden opgeslagen', doel: 'bewaren', rijen: [0, 1, 2, 3, 4, 5, 6, 7] },
-  { wie: 'De kassa', vraag: 'Ik heb 3 kaasbroodjes. Wat doe ik als ze op zijn?', antwoord: 'Na 10:24: toon uitverkocht', doel: 'besturen', rijen: [0, 2, 5] },
+  { wie: 'De boekhouder', vraag: 'Dit moet ik na een jaar nog kunnen nakijken.', antwoord: 'Alle rijen blijven bewaard', doel: 'bewaren', rijen: [0, 1, 2, 3, 4, 5, 6, 7] },
+  { wie: 'De kassa', vraag: 'Ik heb 3 kaasbroodjes. Wat doe ik als ze op zijn?', antwoord: 'Na 10:24 toont de kassa: uitverkocht', doel: 'besturen', rijen: [0, 2, 5] },
 ]
 const aan = computed(() => (stap.value > 0 ? mensen[stap.value - 1].rijen : []))
 </script>

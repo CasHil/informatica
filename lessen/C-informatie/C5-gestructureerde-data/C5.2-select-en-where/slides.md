@@ -31,7 +31,7 @@ In de tabel cijfers staat een cijfer met leerling_id 3.
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit C5.1: een verwijzing zoek je op in de primaire sleutel van de andere tabel.
-Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Daarna klik ik pas.
 Goed: D. leerling_id in cijfers verwijst naar de primaire sleutel leerling_id in leerlingen.
 Wie A kiest, zoekt in dezelfde tabel waar de verwijzing staat. Wie B kiest, zoekt in de verkeerde tabel (vak_id is een andere verwijzing). Wie C kiest, zoekt in de verkeerde kolom.
 Mondelinge traceervraag uit D1.6 (een eerdere unit): "In Python is klas gelijk aan "4V" en woonplaats gelijk aan "Zeist". Loopt `if klas == "4V" and woonplaats == "Utrecht":` de code in?" Nee: de eerste voorwaarde klopt, de tweede niet, en `and` eist allebei. Dat heb ik straks nodig bij AND. Wacht minstens drie seconden en kies de leerling met een naamstokje. Zegt iemand ja, dan loop ik de twee voorwaarden één voor één na.
@@ -152,7 +152,7 @@ const kort = ['SELECT voornaam, klas', 'FROM leerlingen']
 const lang = ['SELECT voornaam, klas', 'FROM leerlingen', "WHERE woonplaats = 'Zeist'"]
 const stappen = [
   { sql: kort, kol: ['voornaam', 'klas'] },
-  { sql: lang, regel: [2], kol: ['voornaam', 'klas'], zeg: "WHERE: een voorwaarde. Elke rij wordt gecontroleerd." },
+  { sql: lang, regel: [2], kol: ['voornaam', 'klas'], zeg: "WHERE: een voorwaarde. De computer controleert elke rij." },
   { sql: lang, regel: [2], rij: [0, 4, 7], zeg: "Alleen de rijen waar de voorwaarde klopt blijven over." },
   { sql: lang, regel: [0, 1, 2], rij: [0, 4, 7], kol: ['voornaam', 'klas'], uit: { kolommen: ['voornaam', 'klas'], rijen: [['Sam', '4H'], ['Milan', '4H'], ['Fenna', '4V']] }, zeg: 'Het resultaat: 3 rijen, 2 kolommen.' },
 ]
@@ -166,7 +166,7 @@ Klik 0: de vorige slide, het eindpunt. Zeg: "Dit gaf alle acht de rijen."
 Klik 1: "WHERE woonplaats = 'Zeist'. Voor elke rij vraagt de computer: klopt dit?" Klik 2: "Sam ja, Noor nee, Daan nee ... Milan ja, Fenna ja." Klik 3: het resultaat.
 Let op: WHERE kijkt naar woonplaats, maar SELECT laat woonplaats niet eens zien. Je mag in WHERE een kolom gebruiken die je niet selecteert.
 Tekst staat tussen enkele aanhalingstekens ('Zeist'), een enkel gelijkteken is "is gelijk aan". In Python is dat ==: niet door elkaar halen.
-Hoofdletters tellen mee: 'zeist' vindt niemand. De zoekopdracht eindigt met een puntkomma als je er meer dan één tegelijk typt; bij vraag.py mag hij ook weg.
+Hoofdletters tellen mee: 'zeist' levert geen rij op. De zoekopdracht eindigt met een puntkomma als je er meer dan één tegelijk typt; bij vraag.py mag hij ook weg.
 Niet erbij: vergelijken met getallen en AND: dat komt op de volgende slides.
 -->
 
@@ -343,7 +343,7 @@ const stappen = [
 <TabelSpoor :tabel="leerlingen" :stappen="stappen" />
 
 <!--
-CONTROLE 4 (0:32 tot 0:35). Doel 2: een vraag vertalen. Werkblad opdracht 2b. Iedereen schrijft de hele zoekopdracht op het wisbordje, 90 seconden, zonder te kijken. Op mijn teken tegelijk omhoog. Dan klik.
+CONTROLE 4 (0:32 tot 0:35). Doel 2: een vraag vertalen. Werkblad opdracht 2b. Iedereen schrijft de hele zoekopdracht op het wisbordje, 90 seconden, zonder te kijken. Op mijn teken gaan alle bordjes tegelijk omhoog. Dan klik ik.
 Goed: SELECT voornaam, klas FROM leerlingen WHERE woonplaats = 'Utrecht' AND klas = '4V'. Resultaat: Noor en Lotte. Het mag in één regel, volgorde van de voorwaarden mag wisselen.
 Fouten: SELECT * (te veel kolommen), WHERE ... OR (verkeerd woord), woonplaats = Utrecht zonder aanhalingstekens, == in plaats van =, de voorwaarden in twee WHERE's, FROM weg of in de verkeerde volgorde.
 Heeft minder dan 80% het goed, doe dan nog één vraag samen met de drie vragen (tabel, rijen, kolommen): "Voornaam van de leerlingen uit 4H die in Zeist wonen." Pas daarna begint het zelfstandig werken.

@@ -155,7 +155,7 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 14 en 15, 14 minuten.** Alleen starten als moment 4 goed ging. Anders schrijf ik één goede tip bij getest op het bord en laat ik de klas de drie delen aanwijzen; daarna begint de beoordeling.
+**Slide 14 en 15, 14 minuten.** Begin pas als moment 4 goed ging. Anders schrijf ik één goede tip bij getest op het bord en laat ik de klas de drie delen aanwijzen; daarna begint de beoordeling.
 
 De instructie telt mee in de veertien minuten en staat ook op slide 14:
 

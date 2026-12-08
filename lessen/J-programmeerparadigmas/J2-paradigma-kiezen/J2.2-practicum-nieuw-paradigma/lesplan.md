@@ -72,7 +72,7 @@ Er komt geen nieuwe stof bij. Er is één nieuw idee, de rest is toepassen.
 
 **Ontdekken (slide 3 en 4, 5 minuten).**
 
-1. Slide 3. Twee uitvoeren van hetzelfde programma, voor en na het omzetten. Tweetallen, 1 minuut: "Welke regel kan dit hebben veroorzaakt?" Ze schrijven één regel op.
+1. Slide 3. Twee keer de uitvoer van hetzelfde programma, voor en na het omzetten. Tweetallen, 1 minuut: "Welke regel kan dit hebben veroorzaakt?" Ze schrijven één regel op.
 2. Klik 1: "Wat is er veranderd?" Yara is nu onvoldoende en staat niet meer in de lijst. Klik 2: Yara heeft precies 5,5. Alleen de grens liet het verschil zien.
 3. Ik vraag: "Wie had dit gemerkt?" Alleen wie Yara had meegenomen. Nog niets zeggen over "vangnet". Dan slide 4: de naam.
 
@@ -84,7 +84,7 @@ De klas let op welke regel in de uitvoer verschilt (Yara, de grens). Een leerlin
 
 ## Voordoen (hardop denken)
 
-**Slide 8, 5 minuten.** Ik loop de code regel voor regel na en noem de waarden hardop (bij `is_voldoende`: `g` is 5,5, dus `g >= 5.5` is waar). Haakt een leerling af, dan ga ik terug naar de laatste groene stand en vraag ik wat daar verandert. Ik zet `is_voldoende` om naar een methode van een klasse `Leerling`, met het vangnet (drie regels uitvoer) rechts. Eén klik per stand. De functionele route hebben ze in J1.7 gezien (lus naar `filter`); ik doe vandaag de objectgeoriënteerde.
+**Slide 8, 5 minuten.** Ik loop de code regel voor regel na en noem de waarden hardop (bij `is_voldoende`: `g` is 5,5, dus `g >= 5.5` is waar). Haakt een leerling af, dan ga ik terug naar de laatste groene stand en vraag ik wat daar verandert. Ik zet `is_voldoende` om naar een methode van een klasse `Leerling`, met het vangnet (drie regels uitvoer) rechts. Bij elke stand hoort één klik. De functionele route hebben ze in J1.7 gezien (lus naar `filter`); ik doe vandaag de objectgeoriënteerde.
 
 | Klik | Wat ik zeg |
 | --- | --- |
@@ -105,10 +105,10 @@ Dit is een practicumles: er is geen aparte begeleide inoefening op papier. Wel z
 
 Wat de foute antwoorden betekenen:
 
-- Moment 1, antwoord B (Noor, 5,0): Noor zit onder de grens; ze vangt geen fout van `>=` tegenover `>`. Vraag: "Wat doet Noor als je `>=` in `>` verandert?" Niets.
+- Moment 1, antwoord B (Noor, 5,0): Noor zit onder de grens; ze vangt geen fout van `>=` tegenover `>`. Ik vraag: "Wat doet Noor als je `>=` in `>` verandert?" Niets.
 - Moment 1, antwoord A of C: ver van de grens; zo'n leerling vangt geen enkele grensfout.
 - Moment 2, antwoord B, C of D: het stond er al. De leerling kijkt niet welke naam in de methode bestaat.
-- Moment 3, antwoord B (de test aanpassen): dat is het gedrag veranderen en geen herschrijven. Vraag: "Wat blijft er dan over van het vangnet?"
+- Moment 3, antwoord B (de test aanpassen): dat is het gedrag veranderen en geen herschrijven. Ik vraag: "Wat blijft er dan over van het vangnet?"
 - Moment 3, antwoord A of D: tijd verspillen of op toeval hopen.
 
 **Het aftekenen** gaat in vier mijlpalen. Ik loop rond met de klassenlijst en zet een paraaf achter de naam; de leerling zet de paraaf ook op het werkblad.
@@ -147,7 +147,7 @@ De instructie telt mee in de tien minuten van deel 1 en staat ook op slide 10:
 
 Haalbaarheid: deel 1 is 10 minuten voor stap 1 tot en met 3 (10 minuten werk, met opstarten). Deel 2 is 14 minuten: stap 4 (8) en stap 5 (6) voor vwo; havo stopt na stap 4 en begint met stap 6. Dat is krap, en ik weet het: wat niet af is, is huiswerk, en mijlpaal 3 kan voor havo ook aan het begin van J2.3 worden afgetekend.
 
-Wie bij controle 1, 2 of 3 onder de balk zat, werkt de eerste minuten met mij aan stap 3 (`namen_voldoende`) en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij stap 3 en 4 vraag ik "Hoe weet je dat deze stap het gedrag niet veranderde?", bij stap 6 "Waarom is dit je beste argument?".
+Wie bij controle 1, 2 of 3 onder de 80% zat, werkt de eerste minuten met mij aan stap 3 (`namen_voldoende`) en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij stap 3 en 4 vraag ik "Hoe weet je dat deze stap het gedrag niet veranderde?", bij stap 6 "Waarom is dit je beste argument?".
 
 Tijdbewaking:
 
@@ -200,7 +200,7 @@ Slide 13 sluit af met de vooruitblik: volgende les start de eindopdracht, een ei
 | Klopt de uitvoer, dan klopt het programma | "Het geeft hetzelfde" na één proef | De ontdekking op slide 3 (Yara op de grens) vóór de naam "vangnet" | Slide 3: het vangnet moet de grensgevallen bevatten | Hypothese |
 | Rood betekent dat de test fout is | De leerling past de test aan (controle 3, antwoord B) | Controle 3 vóór het werken | Controle 3: de laatste stap is het zoekgebied | Hypothese |
 | Functioneel betekent zonder lussen overal | De leerling zoekt een `map` voor elke regel | Zeggen dat het kenmerk "functies zonder bijwerkingen" is | Het kenmerk is functies zonder bijwerkingen; een lus mag in een hulpfunctie | Hypothese |
-| Een klasse is een dictionary met een andere schrijfwijze | De leerling zet alle functies zonder methoden in een klasse | De vraag "welke gegevens horen bij welk gedrag?" bij het voordoen | Vraag: "Welke gegevens horen bij welk gedrag?" | Hypothese |
+| Een klasse is een dictionary met een andere schrijfwijze | De leerling zet alle functies zonder methoden in een klasse | De vraag "welke gegevens horen bij welk gedrag?" bij het voordoen | Ik vraag: "Welke gegevens horen bij welk gedrag?" | Hypothese |
 
 ## Materiaal
 

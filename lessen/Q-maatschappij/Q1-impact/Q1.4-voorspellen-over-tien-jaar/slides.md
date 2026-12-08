@@ -30,8 +30,8 @@ Uit Q1.1. Schrijf de letter op je wisbordje.
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit Q1.1: het neveneffect.
-Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
-Goed: B. Wie A kiest, noemt het bedoelde effect: vraag "Waarvoor was de routeapp gemaakt?" Wie C kiest: ook wie geen app had, werd sneller. Wie D kiest: denk aan de bewoners van de woonstraat.
+Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
+Goed: B. Wie A kiest, noemt het bedoelde effect. Dan vraag ik: "Waarvoor was de routeapp gemaakt?" Wie C kiest, vergeet dat ook wie geen app had, sneller werd. Wie D kiest, vergeet de bewoners van de woonstraat.
 Tweede vraag, mondeling, uit F2.2: "Wat betekent het dat een uitspraak toetsbaar is?" Je kunt zeggen wat je zou meten om te zien of hij klopt. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Een tweede leerling zegt het in eigen woorden na. Dit heb ik straks nodig bij het signaal.
 Link naar vandaag: Q1.3 eindigde met de vraag wat dit betekent voor over tien jaar. In Q1.1 verklaarde je een effect dat al bestond. Vandaag kijken we vooruit: wat verandert er straks, en waarom is dat moeilijker?
 -->
@@ -54,8 +54,8 @@ En wat veranderde daardoor weer? Schrijf het eronder.
 <!--
 ONTDEKKEN (0:03 tot 0:06). Eerst alleen de vraag op het scherm. Iedereen schrijft op een blaadje één gevolg (1 minuut).
 Klik: de tweede vraag verschijnt; nu schrijft iedereen onder het eerste gevolg een tweede, een gevolg van dat gevolg (1 minuut).
-Loop rond en let op: hoeveel leerlingen komen bij een tweede gevolg dat ver van het eerste af ligt? Ik zeg nog niet dat het een keten is.
-Vraag er drie voor te lezen, van verschillende tafels. Schrijf ze op het bord als pijltjes: eerste, dan tweede.
+Ik loop rond en let erop hoeveel leerlingen bij een tweede gevolg komen dat ver van het eerste af ligt. Ik zeg nog niet dat het een keten is.
+Ik laat drie leerlingen van verschillende tafels voorlezen en schrijf hun gevolgen als pijltjes op het bord: eerste, dan tweede.
 -->
 
 ---
@@ -66,8 +66,8 @@ build: lines
 # Kon je het tweede gevolg zonder het eerste bedenken?
 
 <!--
-ONTDEKKEN (0:06 tot 0:07). Overgang. Vraag de klas: "Kon je het tweede gevolg bedenken zonder het eerste?" Nee, het eerste stuurt het tweede.
-Voorspellen voor we kijken: "Als ik jullie nu het echte verhaal laat zien, hoeveel van jullie tweede gevolgen staan erin?" Handen omhoog schatten, niet tellen.
+ONTDEKKEN (0:06 tot 0:07). Overgang. Ik vraag de klas: "Kon je het tweede gevolg bedenken zonder het eerste?" Nee, het eerste stuurt het tweede.
+Ik laat de klas eerst voorspellen: "Als ik jullie nu het echte verhaal laat zien, hoeveel van jullie tweede gevolgen staan erin?" De handen gaan omhoog en ik schat het aantal, ik tel niet.
 -->
 
 ---
@@ -79,11 +79,11 @@ clicks: 5
 <GevolgenKeten set="auto" modus="bouw" />
 
 <!--
-ONTDEKKEN (0:07 tot 0:11). Eén klik per knoop. Voor elke klik: "Wat komt hierna?" De klas zegt het, daarna klik ik.
+ONTDEKKEN (0:07 tot 0:11). Ik klik één keer per knoop. Voordat ik klik, vraag ik: "Wat komt hierna?" De klas zegt het, daarna klik ik.
 Ik zeg waarop de klas let: welke gevolgen niemand had voorspeld. Na klik 5 verklaart een leerling waarom de vervolggevolgen moeilijker te raden zijn dan de eerste.
 Klik 1 en 2: de eerste gevolgen. Klik 3 tot 5: de vervolggevolgen. Die zijn moeilijker te bedenken: wie de eerste auto's zag, dacht aan sneller reizen, niet aan de file.
-Zeg: "Niemand heeft files bedoeld. Het is een neveneffect, zoals in Q1.1: het volgde uit wat mensen met de auto gingen doen." Dit is algemeen bekende geschiedenis, geen cijfers.
-Laat 2 of 3 leerlingen zeggen welk van hun eigen gevolgen op het scherm staat.
+Ik zeg: "Niemand heeft files bedoeld. Het is een neveneffect, zoals in Q1.1: het volgde uit wat mensen met de auto gingen doen." Dit is algemeen bekende geschiedenis, geen cijfers.
+Ik laat twee of drie leerlingen zeggen welke van hun eigen gevolgen op het scherm staan.
 -->
 
 ---
@@ -113,7 +113,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). Bewust na de ontdekking: jullie ketenden net zelf.
+DOELEN (0:11 tot 0:12). Ik laat de doelen bewust na de ontdekking zien: de klas heeft net zelf een keten gemaakt.
 1) Bij een techniek een eerste gevolg en minstens twee vervolggevolgen opschrijven.
 2) Per gevolg zeggen: zeker, waarschijnlijk of mogelijk, en welke aanname erachter zit.
 3) Bij een voorspelling een signaal bedenken waaraan je over een paar jaar ziet of hij klopt.
@@ -127,16 +127,16 @@ clicks: 1
 
 # Wat is het laatste gevolg in deze keten?
 
-Drone brengt pakje in tien minuten, mensen bestellen vaker online, winkelstraten krijgen minder klanten.
+Een drone brengt een pakje binnen tien minuten. Mensen bestellen vaker online. Winkelstraten krijgen minder klanten.
 
 <Keuze :opties="['Een vervolggevolg', 'Een eerste gevolg', 'Een aanname', 'Een signaal']" :goed="0" />
 
 <!--
-CONTROLE 1 (0:12 tot 0:15). Doel 1. Wisbordjes, tegelijk omhoog.
+CONTROLE 1 (0:12 tot 0:15). Doel 1. Alle bordjes gaan tegelijk omhoog.
 Goed: A. Het eerste gevolg is "mensen bestellen vaker online". Het laatste volgt daaruit.
-Wie B kiest: legt de pijl verkeerd; vraag "Komt het direct van de drone, of via wat mensen gaan doen?"
-Wie C of D kiest: de woorden aanname en signaal komen pas straks. Zeg dat en wijs terug naar de auto.
-Minder dan 80% goed: nog één keten samen op het bord (bijvoorbeeld de smartphone: foto's maken, delen, ...).
+Wie B kiest, legt de pijl verkeerd. Dan vraag ik: "Komt het direct van de drone, of via wat mensen gaan doen?"
+Wie C of D kiest, kent de woorden aanname en signaal nog niet: die komen pas straks. Dat zeg ik, en ik wijs terug naar de auto.
+Heeft minder dan 80% het goed, dan maak ik nog één keten samen met de klas op het bord (bijvoorbeeld de smartphone: foto's maken, delen, ...).
 -->
 
 ---
@@ -148,13 +148,13 @@ clicks: 4
 <GevolgenKeten set="bus" modus="bouw" />
 
 <!--
-VOORDOEN, hardop denken (0:15 tot 0:20). Eén klik per denkstap. De labels komen op de volgende slide.
+VOORDOEN, hardop denken (0:15 tot 0:20). Bij elke klik hoort één denkstap. De labels komen op de volgende slide.
 Klik 0: "Ik begin bij de techniek en vraag: wat verandert er direct, zonder dat iemand iets beslist?"
 Klik 1: "Een bus zonder chauffeur hoeft geen loon te betalen. Een buskilometer wordt dus goedkoper. Dat volgt uit de techniek zelf."
 Klik 2: "Tweede eerste gevolg: er zijn minder chauffeurs nodig. Dat gebeurt als het bedrijf kiest om te besparen."
 Klik 3: "Nu vraag ik bij het eerste gevolg: en dan? Goedkoper betekent: iemand kan meer ritten betalen. Dorpen krijgen vaker een bus. Maar alleen als iemand het geld daarvoor gebruikt."
 Klik 4: "En bij de chauffeurs: wie zorgt dat de bus veilig rijdt? Misschien iemand die op afstand meekijkt. Nieuw werk, maar alleen als de regels dat eisen."
-Zeg: "Merk je dat ik steeds 'alleen als' zei? Dat is de aanname. Daar gaat de volgende slide over."
+Ik zeg: "Merk je dat ik steeds 'alleen als' zei? Dat is de aanname. Daar gaat de volgende slide over."
 -->
 
 ---
@@ -168,9 +168,9 @@ clicks: 4
 <!--
 UITLEG stap 2 (0:20 tot 0:23). Eén nieuw idee: de zekerheid. Eén klik per gevolg: eerst voorspelt de klas het label, dan klik ik.
 Zeker: volgt direct uit de techniek zelf, of gebeurt al. Waarschijnlijk: past bij een trend die al loopt. Mogelijk: hangt af van keuzes van mensen of van regels.
-Per klik de zin: "Dit is ... , want als ..." De aanname is het stuk na "als".
+Bij elke klik zeg ik de zin: "Dit is ... , want als ..." De aanname is het stuk na "als".
 Ik zeg waarop de klas let: of het label klopt met wat de techniek zelf doet of met wat mensen kiezen. Een leerling verklaart bij elke klik waarom dat label past.
-Let op: een label is geen cijfer. Het zegt waar de voorspelling op leunt. Er komt niet bij: percentages of kansberekening.
+Let op: een label is geen cijfer. Het zegt waarop de voorspelling berust. Er komt niet bij: percentages of kansberekening.
 -->
 
 ---
@@ -184,11 +184,11 @@ Elk jaar komen er meer proefroutes met bussen zonder chauffeur. Over tien jaar z
 <Keuze :opties="['Zeker', 'Waarschijnlijk', 'Mogelijk', 'Onmogelijk']" :goed="1" />
 
 <!--
-CONTROLE 2 (0:23 tot 0:25). Doel 2. Wisbordjes, tegelijk omhoog.
+CONTROLE 2 (0:23 tot 0:25). Doel 2. Alle bordjes gaan tegelijk omhoog.
 Goed: B. Het past bij een trend die al loopt, maar het is niet het directe gevolg van de techniek zelf: hangt af van geld en regels.
-Wie A kiest: verwart "het gebeurt al" met "het blijft gebeuren". Vraag: "Wat kan het stoppen?"
-Wie C kiest: let op, niet fout te redeneren; zegt iemand dat de trend kan stoppen, bevestig dat en noem de aanname erbij. Maar met een trend zou ik waarschijnlijk zeggen.
-Minder dan 80% goed: terug naar de vorige slide, label per knoop opnieuw uitleggen.
+Wie A kiest, verwart "het gebeurt al" met "het blijft gebeuren". Ik vraag: "Wat kan het stoppen?"
+Wie C kiest, redeneert niet per se fout. Zegt iemand dat de trend kan stoppen, dan bevestig ik dat en noem ik de aanname erbij. Maar bij een trend die al loopt, zeg ik waarschijnlijk.
+Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide en leg ik het label per knoop opnieuw uit.
 -->
 
 ---
@@ -216,10 +216,10 @@ clicks: 1
 <Keuze :opties="['Mensen vinden bezorgen fijn', 'Er komt een nieuwe app', 'Het wordt drukker', 'Het aantal bezorgde pakjes per jaar']" :goed="3" />
 
 <!--
-CONTROLE 3 (0:27 tot 0:29). Doel 3. Wisbordjes, tegelijk omhoog.
+CONTROLE 3 (0:27 tot 0:29). Doel 3. Alle bordjes gaan tegelijk omhoog.
 Goed: D. Het is een getal, voor een heel jaar, en je kunt het jaar erna vergelijken.
-Wie A kiest: een mening is geen signaal. Wie B kiest: een gebeurtenis, maar zegt niets over meer bestellen. Wie C kiest: te vaag, drukker waar en hoeveel?
-Minder dan 80% goed: nog twee voorbeelden op het bord voor ze zelf aan de slag gaan.
+Wie A kiest, geeft een mening, en die is geen signaal. Wie B kiest, noemt een gebeurtenis die niets zegt over meer bestellen. Wie C kiest, is te vaag: drukker waar en hoeveel?
+Heeft minder dan 80% het goed, dan zet ik nog twee voorbeelden op het bord voordat ze zelf aan de slag gaan.
 -->
 
 ---
@@ -232,57 +232,57 @@ Opdracht 1. Zet de keten in je schrift.
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Eerst met je buur: één eerste gevolg en één vervolggevolg. Dan een label en een signaal.
+Eerst bedenk je met je buur één eerste gevolg en één vervolggevolg. Daarna kies je een label en een signaal.
 
 </div>
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Wie heeft een signaal met een getal erin? Lees voor.
+Wie heeft een signaal met een getal erin? Lees het voor.
 
 </div>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:35). Ik doe (de bus, net), wij doen (dit oortje), jij doet (zo meteen).
 Klik 1 (twee minuten): tweetallen vullen de keten in op werkblad opdracht 1. Ik loop rond. Voorbeeldantwoord: eerste gevolg "mensen kunnen overal praten zonder een taal te leren"; vervolggevolg "minder mensen leren een vreemde taal" (mogelijk).
-Klik 2: laat 2 signalen voorlezen en vraag de klas: getal, plek, moment? Zo niet: scherper maken.
-Zeg: "Wie kan nu zonder mij een keten met drie delen maken? Steek je hand op." Pas als ongeveer 80% dat kan, begin ik met zelfstandig werken.
+Klik 2: ik laat twee signalen voorlezen en vraag de klas: getal, plek, moment? Zo niet, dan maken we het scherper.
+Ik zeg: "Wie kan nu zonder mij een keten met drie delen maken? Steek je hand op." Pas als ongeveer 80% dat kan, begin ik met zelfstandig werken.
 -->
 
 ---
 
-# Nu jij: werk alleen verder op het werkblad
+# Werk nu zelf verder op het werkblad
 
 - Havo: opdracht 2 en 3
 - Vwo: opdracht 3 en 4
-- Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- De eerste twee minuten zonder hulp
+- Vast? Hulpkaart, dan je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 5. Ik kijk mee.
+Klaar? Dan maak je opdracht 5. Ik kijk mee.
 
 </div>
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als de handen bij het wij-doen-moment omhoog gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5). Wie bij controle 4 onder de balk zat, werkt eerst met mij aan opdracht 2.
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Ik begin pas als bij het wij-doen-moment de handen omhoog gingen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5). Wie bij controle 4 onder de 80% zat, werkt eerst met mij aan opdracht 2.
 Ik loop eerst langs de leerlingen die bij de controles twijfelden. Havo kiest een techniek uit opdracht 3 en maakt één keten; vwo maakt twee takken en doet opdracht 4.
 Opdracht 2 is voor vwo huiswerk. Opdracht 5 is huiswerk. Ik vraag naar de aanpak: "Hoe controleer je dat?"
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Maak een keten van drie gevolgen voor een slimme bril.
 2. Geef elk gevolg een label.
 3. Bedenk één signaal.
 
 <!--
-EXIT-TICKET (0:45 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Doel 1, 2 en 3 in die volgorde.
+EXIT-TICKET (0:45 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Doel 1, 2 en 3 in die volgorde.
 Goed: eerste gevolg, daarna minstens twee vervolggevolgen, elk met zeker, waarschijnlijk of mogelijk, en een signaal met getal, plek of moment.
 Een slimme bril is verzonnen: hij filmt en toont je alles om je heen. Voorbeeld: "Mensen filmen elkaar zonder dat het opvalt" (zeker), "Winkels vragen een bril af te doen" (mogelijk), signaal: aantal winkels met een bordje.
 Ik sorteer de briefjes na de les op vraag 3: wie nog geen signaal met een getal, plek of moment kan bedenken, krijgt bij de terugkoppeling een extra voorbeeld. Ik noteer per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 3, dan begin ik de volgende les met één minuut over goede en slechte signalen.

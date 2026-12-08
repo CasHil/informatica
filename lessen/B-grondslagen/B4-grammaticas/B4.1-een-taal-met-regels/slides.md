@@ -29,7 +29,7 @@ clicks: 1
 VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.1 en D2.2: een SyntaxError is een fout in de vorm, niet in de betekenis.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Wie D kiest, denkt aan een NameError: dat komt pas bij het uitvoeren. Wie A of C kiest, ziet niet dat links van = een getal staat.
-Laat één leerling zeggen hoe Python dit weet. Ik vang op: "Python heeft regels voor hoe een regel eruit mag zien." Daar gaat deze les over.
+Ik laat één leerling zeggen hoe Python dit weet. Ik vang op: "Python heeft regels voor hoe een regel eruit mag zien." Daar gaat deze les over.
 Python 3.11 en nieuwer zegt bij B: cannot assign to literal here. Maybe you meant '==' instead of '='?
 Tweede ophaalvraag, mondeling, uit B3.3: "Wanneer accepteert een automaat een woord?" Wacht minstens drie seconden en kies de leerling met een naamstokje. Goed: als hij na het laatste symbool in een eindtoestand staat. Ik heb dit straks nodig bij slide 6, waar ik zeg dat een automaat beslist en een grammatica maakt.
 -->
@@ -146,9 +146,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Maken: een woord, elke stap opgeschreven
-- Uitleggen: verschil tussen terminal en nonterminal
-- Aanpassen: een regel, zodat de taal verandert
+- Een woord maken en elke stap opschrijven
+- Het verschil tussen terminal en nonterminal uitleggen
+- Een regel aanpassen, zodat de taal verandert
 
 </Stagger>
 
@@ -179,7 +179,7 @@ Een woord in hoofdletters heet een **nonterminal**. Het moet nog worden vervange
 <!--
 UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: de vorm van een regel en de eerste soort symbool.
 Ik wijs: "Links van de pijl staat één nonterminal. Rechts staat waar het voor mag worden gezet." De pijl lees je als "wordt".
-"Een nonterminal is een plaatsvervanger: er moet nog iets voor in de plaats komen." Noem twee uit de machine: SOM en CIJFER.
+"Een nonterminal is een plaatsvervanger: er moet nog iets voor in de plaats komen." Ik noem er twee uit de machine: SOM en CIJFER.
 Het streepje | in de machine betekent "of": SOM → CIJFER of SOM → CIJFER + SOM. Dat zijn twee regels in één regel.
 Nog niet: eindsymbolen, startsymbool.
 -->
@@ -242,11 +242,11 @@ clicks: 4
 <!--
 VOORDOEN, hardop denken (0:16 tot 0:21). Eén klik per regel. Nieuw idee: het startsymbool en het stoppen. Ik zeg per klik:
 Klik 0: "Ik wil het woord 3+4 maken. Ik begin bij SOM. Dat heet het startsymbool: daar begint elk woord. Is dit al een woord? Nee, er staat een nonterminal."
-Klik 1: "Ik wil een plus, dus ik kies SOM → CIJFER + SOM. Ik haal SOM weg en zet de rechterkant erin." Wijs het gele SOM aan.
+Klik 1: "Ik wil een plus, dus ik kies SOM → CIJFER + SOM. Ik haal SOM weg en zet de rechterkant erin." Ik wijs het gele SOM aan.
 Klik 2: "Het meest linkse hoofdletterwoord is CIJFER. Ik wil 3. Ik kies CIJFER → 3."
 Klik 3: "Nu SOM. Ik wil geen plus meer, dus SOM → CIJFER."
 Klik 4: "Nog één CIJFER: ik kies 4. Kijk: alleen terminals. Ik ben klaar, 3+4 is een woord."
-Zeg erbij: ik vervang steeds het meest linkse hoofdletterwoord, zodat jullie mijn stappen kunnen volgen. De volgorde mag ook anders (dat komt in B4.2).
+Ik zeg erbij: ik vervang steeds het meest linkse hoofdletterwoord, zodat jullie mijn stappen kunnen volgen. De volgorde mag ook anders (dat komt in B4.2).
 -->
 
 ---
@@ -361,15 +361,15 @@ clicks: 4
     { code: '42', uit: 'ja', bij: 'Gewoon een getal' },
     { code: '007', uit: 'nee', bij: 'SyntaxError: voorloopnullen mogen niet' },
     { code: '0', uit: 'ja', bij: 'Eén nul is een getal' },
-    { code: '4 2', uit: 'nee', bij: 'SyntaxError: een spatie breekt het getal' },
+    { code: '4 2', uit: 'nee', bij: 'SyntaxError: een spatie mag niet in een getal' },
   ]"
 />
 
 <!--
 UITLEG echte taal (0:33 tot 0:36). Geen nieuw begrip: we passen het idee van de les toe op Python zelf.
 Per rij: de klas zegt ja of nee (duim omhoog of omlaag), dan klik ik. Daarna typ ik 007 echt in Python om de foutmelding te laten zien. Python 3.11 en nieuwer geeft: SyntaxError: leading zeros in decimal integer literals are not permitted; use an 0o prefix for octal integers.
-"Python heeft ook een regelboek, en dat staat het getal 007 niet toe. Wij schrijven de echte regel in B4.3 op." Dat is een belofte aan B4.3, die die les moet inlossen.
-Vraag: "Wat denk je dat de regel voor een getal is?" Laat twee leerlingen gokken, zonder te beoordelen.
+"Python heeft ook een regelboek, en dat staat het getal 007 niet toe. Wij schrijven de echte regel in B4.3 op." Die belofte los ik in B4.3 in.
+Vraag: "Wat denk je dat de regel voor een getal is?" Ik laat twee leerlingen gokken, zonder te beoordelen.
 De klas zegt eerst ja of nee en let op wat bij 007 en 4 2 misgaat. Een leerling verklaart welk deel van de regel overtreden wordt. Ik wacht minstens drie seconden en kies met een naamstokje.
 -->
 
@@ -379,7 +379,7 @@ De klas zegt eerst ja of nee en let op wat bij 007 en 4 2 misgaat. Een leerling 
 
 - Havo: opdracht 3, 4, 5
 - Vwo: opdracht 3, 4, 6
-- Eerste twee minuten: geen hulp
+- De eerste twee minuten werk je alleen
 - Vast? Hulpkaart, dan buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
@@ -391,7 +391,7 @@ Lastig? Begin met 2. Klaar? Opdracht 7.
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 4 en 5 goed gingen.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Ik begin pas als controle 4 en 5 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 7 heeft een computer nodig en is extra of huiswerk.
 -->

@@ -32,7 +32,7 @@ def korting(prijs):
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.11 en D1.12: wat een functie teruggeeft, moet je bij de aanroep opvangen.
-Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is B: de aanroep wordt 15, en die waarde gaat in het vakje nieuw.
 Wie A kiest, roept de functie aan en gooit de uitkomst weg. Wie C kiest, draait de toekenning om: eerst rechts uitrekenen, dan links bewaren. Wie D kiest, vergeet de haakjes en het argument.
 Tweede vraag, mondeling, uit S.2: "Wat deed je in S.2 voordat je het stappenplan voor de robot schreef?" Je splitste het probleem in stukken. Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
@@ -64,7 +64,7 @@ clicks: 3
 <Opdeelboom />
 
 <!--
-ONTDEKKEN (0:07 tot 0:11). Mijn versie naast die van de klas op het bord. Eerst voorspellen, dan klikken. De klas let op de verschillen met haar eigen bordje.
+ONTDEKKEN (0:07 tot 0:11). Mijn versie naast die van de klas op het bord. Eerst voorspellen, dan klikken. De klas let op de verschillen met wat ze zelf op het bordje hadden.
 Klik 1: drie klussen. "Lijkt dit op die van jullie?" Verschillen zijn prima: er is niet één goede opdeling.
 Klik 2: "Kun je 'stel alle vragen' in een paar regels bouwen?" Laat de klas antwoorden. Nee: er zit een kleinere klus in die steeds terugkomt.
 Klik 3: "Alle vragen stellen is steeds opnieuw één vraag stellen. Die kleine klus kan ik wel in een paar regels bouwen."
@@ -92,7 +92,7 @@ clicks: 3
 
 - Opdelen: deeltaken met een werkwoord opschrijven
 - Maken: naam, erin en eruit opschrijven
-- Uitleggen: waarom een voorlopige versie
+- Uitleggen: waarom je een voorlopige versie maakt
 
 </Stagger>
 
@@ -130,7 +130,7 @@ CONTROLE 1 (0:15 tot 0:16). Wisbordjes, tegelijk omhoog. De boom is nu uit beeld
 Goed is A: voor "Alles goed" moet de functie weten hoeveel vragen er waren.
 Wie B kiest, geeft meer mee dan nodig: de functie hoeft de vragen niet te kennen. Wie C kiest, haalt geef_oordeel en stel_vraag door elkaar. Wie D kiest, denkt dat de functie zelf bij het vakje score kan. Terug naar D1.12: gegevens gaan erin via de parameters.
 Vervolgvraag mondeling: "En wat komt eruit?" Een tekst. "Print de functie die tekst zelf?" Nee: hij geeft hem terug.
-Minder dan 80% goed: terug naar de vorige slide, de kaart van geef_oordeel samen lezen.
+Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide en lezen we de kaart van geef_oordeel samen.
 -->
 
 ---
@@ -163,7 +163,7 @@ Goed is A: een voorlopige versie geeft iets terug van de soort die de kaart belo
 Wie B kiest, haalt print en return door elkaar (D1.11): de functie geeft dan None terug, en het hoofdprogramma print None.
 Wie C kiest: een kale return geeft ook None terug.
 Wie D kiest: na een def moet een ingesprongen blok komen, anders krijg je een IndentationError.
-Minder dan 80% goed: ik typ versie B in en voer uit, de klas ziet None verschijnen.
+Heeft minder dan 80% het goed, dan typ ik versie B in en voer ik uit. De klas ziet dan None verschijnen.
 -->
 
 ---
@@ -195,7 +195,7 @@ clicks: 1
 CONTROLE 3 (0:27 tot 0:28). Wisbordjes, tegelijk omhoog.
 Goed is B. Wie A kiest, bouwt weer alles in één keer: bij een fout weet je dan niet in welke functie hij zit.
 Wie C kiest: dan kent Python de namen niet meer en krijg je de NameError terug. Wie D kiest: het hoofdprogramma is juist klaar.
-Minder dan 80% goed: terug naar de vorige slide, klik 1 en 2 opnieuw.
+Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide en laat ik klik 1 en 2 opnieuw zien.
 -->
 
 ---
@@ -214,12 +214,12 @@ Schrijf op je wisbordje de regel die <code>gemiddelde</code> aanroept.
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:28 tot 0:34). Werkblad opdracht 1.
-1a, de boom: de eerste deeltaak vul ik op het bord in, de klas zegt voor (ik doe). De andere twee in tweetallen (wij doen). Bordjes omhoog met de drie deeltaken: reken het gemiddelde uit, tel de onvoldoendes, bepaal of Sam over is. Andere woorden zijn goed als elke deeltaak één ding doet.
+1a, de boom: de eerste deeltaak vul ik op het bord in en de klas zegt wat ik moet opschrijven (ik doe). De andere twee in tweetallen (wij doen). Bordjes omhoog met de drie deeltaken: reken het gemiddelde uit, tel de onvoldoendes, bepaal of Sam over is. Andere woorden zijn goed als elke deeltaak één ding doet.
 1b, de kaarten: gemiddelde samen, de andere twee in tweetallen.
 1c, het hoofdprogramma: alleen (jij doet). Dan klikken: de regel op het wisbordje.
 Goed: gem = gemiddelde(cijfers). Een andere naam voor het vakje is ook goed.
 Wie gemiddelde(cijfers) zonder toekenning schrijft, gooit de uitkomst weg. Wie gemiddelde() schrijft, vergeet wat erin gaat. Wie def ervoor zet, haalt definiëren en aanroepen door elkaar.
-Minder dan 80% goed: 1c samen op het bord, en het zelfstandig werken begint bij opdracht 2a met mijn hoofdprogramma.
+Heeft minder dan 80% het goed, dan doen we 1c samen op het bord. Het zelfstandig werken begint dan bij opdracht 2a met mijn hoofdprogramma.
 -->
 
 ---
@@ -240,7 +240,7 @@ Klaar? Opdracht 6. Ik kijk mee.
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:46). Alleen starten als controle 4 goed ging.
+ZELFSTANDIG WERKEN (0:34 tot 0:46). Ik begin pas als controle 4 goed ging.
 Opdracht 2 is op de computer: het geraamte overtypen, uitvoeren, dan één functie tegelijk afmaken en testen.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Ik let op wie alles tegelijk typt en pas aan het eind uitvoert: "Wanneer heb je voor het laatst uitgevoerd?"
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
@@ -262,7 +262,7 @@ Een programma telt een boodschappenlijst op en zegt of je genoeg geld hebt.
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Vraag 1 hoort bij doel 1, vraag 2 bij doel 2, vraag 3 bij doel 3. Voorbeelden van goede antwoorden staan in het antwoordblad.
-Na de les noteer ik per antwoord het percentage. Wie bij "eruit" een print noemt in plaats van een waarde, haal ik aan het begin van D1.20 erbij: die les opent met de functiekaart. Is minder dan 80% goed bij vraag 2, dan let ik bij die ophaalvraag extra op deze leerlingen.
+Na de les noteer ik per antwoord het percentage. Wie bij "eruit" een print noemt in plaats van een waarde, haal ik aan het begin van D1.20 erbij: die les opent met de functiekaart. Heeft minder dan 80% vraag 2 goed, dan let ik bij die ophaalvraag extra op deze leerlingen.
 -->
 
 ---

@@ -36,9 +36,9 @@ print(totaal)
 
 <!--
 VOORKENNIS (0:00 tot 0:04). Ophalen uit D1.14: een totaal dat elke ronde groeit. Dit patroon heb ik straks nodig om een fout uit te rekenen.
-Iedereen schrijft een letter op het wisbordje, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft een letter op het wisbordje. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed: B (1 + 9 + 4 = 14). Wie A kiest, telt de elementen op zonder te kwadrateren. Wie C kiest, kwadrateert het totaal in plaats van elk element.
-Brug naar I2.1, na het antwoord: "Vorige les haalde het spamprogramma uit voorbeelden een score per woord: gratis kreeg 1, koffie min 1. Andere voorbeelden, andere scores. De vraag aan het eind was: hoe leer je met getallen, zoals de prijs van een tweedehandsfiets? Vandaag: uren oefenen tegen cijfer, zelfde idee. We beginnen met een lijn."
+Brug naar I2.1, na het antwoord: "Vorige les haalde het spamprogramma uit voorbeelden een score per woord: gratis kreeg 1, koffie min 1. Andere voorbeelden, andere scores. De vraag aan het eind was: hoe leer je met getallen, zoals de prijs van een tweedehandsfiets? Vandaag gaat het om uren oefenen en het cijfer, met hetzelfde idee. We beginnen met een lijn."
 Mondelinge vraag uit een eerdere unit (I1.2): "Welk van de vier processen doet ons model vandaag?" Goed: leren. Naamstokje, minstens drie seconden wachten, een tweede leerling herhaalt het antwoord in eigen woorden.
 -->
 
@@ -52,7 +52,7 @@ Teken op je werkblad de lijn die het best past.
 
 <!--
 ONTDEKKEN (0:04 tot 0:07). Opdracht 1 op het werkblad: de acht punten staan op het raster. Linialen erbij.
-Twee minuten tekenen, daarna één minuut vergelijken met je buurman of buurvrouw: wiens lijn past beter? Hoe weet je dat?
+De klas tekent twee minuten en vergelijkt daarna één minuut met de buurman of buurvrouw: wiens lijn past beter? Hoe weet je dat?
 Ik zeg nog niets over fout, kwadraten of a en b. Ik loop rond en kijk welke lijnen steil zijn, welke vlak.
 Ook op het werkblad: wat haalt iemand die 5,5 uur oefent? (opdracht 1b)
 -->
@@ -65,12 +65,12 @@ Ook op het werkblad: wat haalt iemand die 5,5 uur oefent? (opdracht 1b)
 
 <!--
 ONTDEKKEN (0:07 tot 0:11). Bedien deze slide in het venster dat de klas ziet. De knoppen a en b zijn de twee getallen die een lijn vastleggen.
-Stap 1, zonder getallen: de klas stuurt. "Steiler? Hoger?" Ik draai tot ze tevreden zijn. Dan een tweede lijn van een tweetal die het er niet mee eens is. Vraag: "Welke is beter, en hoe weet je dat?"
+Stap 1, zonder getallen: de klas geeft aanwijzingen. "Steiler? Hoger?" Ik draai tot ze tevreden zijn. Dan laat ik een tweetal dat het er niet mee eens is een tweede lijn instellen. Ik vraag: "Welke is beter, en hoe weet je dat?"
 Stap 2: vink "Toon afstanden" aan. "Wat zie je? Hoe lang zijn de streepjes?" Leerlingen zeggen: tel de lengtes op.
-Stap 3: vink "Toon totale fout" aan. Zeg: "Dit getal telt per punt het kwadraat van de afstand. Waarom een kwadraat doen we zo meteen." Bewaar een paar lijnen.
-Spel: leerlingen lezen a en b van hun eigen lijn af (a is de stijging per uur, b het cijfer bij nul uur) en roepen die. Ik voer in en bewaar. Wie komt onder 3?
-De klas let op het getal van de totale fout. Een leerling verklaart waarom een lijn een lager getal heeft dan een andere.
-Ik verklap niet wat de laagste fout is (voor mij: 2,16 bij a = 0,7 en b = 2,7). Laat ze zoeken. Bij de volgende slide zeg ik waar ze mee bezig waren.
+Stap 3: vink "Toon totale fout" aan. Ik zeg: "Dit getal telt per punt het kwadraat van de afstand. Waarom een kwadraat? Dat doen we zo meteen." Ik bewaar een paar lijnen.
+Het spel: leerlingen lezen a en b van hun eigen lijn af (a is de stijging per uur, b het cijfer bij nul uur) en roepen die. Ik voer ze in en bewaar de lijn. Wie komt onder 3?
+De klas let op het getal van de totale fout. Een leerling legt uit waarom een lijn een lager getal heeft dan een andere.
+Ik verklap niet wat de laagste fout is (voor mij: 2,16 bij a = 0,7 en b = 2,7). De klas mag zoeken. Bij de volgende slide zeg ik waar ze mee bezig waren.
 -->
 
 ---
@@ -82,7 +82,7 @@ build: words
 
 <!--
 ONTDEKKEN (0:11 tot 0:12). De ontdekking in één zin, net door de klas gevonden: een lijn is beter als de totale fout kleiner is.
-Vraag een leerling om in eigen woorden te zeggen wat "fout" hier was: hoe ver de punten van de lijn af zitten.
+Ik vraag een leerling om in eigen woorden te zeggen wat "fout" hier was: hoe ver de punten van de lijn af zitten.
 -->
 
 ---
@@ -101,7 +101,7 @@ clicks: 3
 
 <!--
 DOELEN (0:12 tot 0:13). De doelen komen bewust na het spel: de klas heeft de kern net zelf gevonden.
-Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
+Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: elke app die iets "leert", van aanbevelingen tot spraakherkenning, doet dit in het groot: knoppen zoeken waarbij de fout klein is. Als je dit snapt, is de rest geen magie meer.
 -->
 
@@ -117,7 +117,7 @@ Waarom dit ertoe doet: elke app die iets "leert", van aanbevelingen tot spraakhe
 <!--
 UITLEG stap 1 (0:13 tot 0:15). Eén nieuw idee: de lijn als model met twee knoppen.
 "Dit is ons model: een regeltje dat uit uren een cijfer maakt. De computer kent a en b niet vooraf. Dat zijn de knoppen waaraan we draaien." Dit kennen ze uit wiskunde: y = ax + b.
-Niet hier: nog niets over fout of leren. Alleen: met a en b kun je voor elke waarde van uren een voorspelling maken.
+Hier nog niets over fout of leren. Het gaat alleen om dit: met a en b kun je voor elke waarde van uren een voorspelling maken.
 Voorbeeld hardop: a = 0,5 en b = 2. Voor 4 uur: 0,5 maal 4 is 2, plus 2 is 4.
 -->
 
@@ -130,10 +130,10 @@ clicks: 1
 <Keuze :opties="['2,5', '3,5', '5', '8']" :goed="2" />
 
 <!--
-CONTROLE 1 (0:15 tot 0:16). Wisbordjes, tegelijk omhoog.
+CONTROLE 1 (0:15 tot 0:16). Iedereen houdt het wisbordje tegelijk omhoog.
 Goed: C. 0,5 maal 6 is 3, plus 2 is 5.
 Wie D kiest, vergeet a en telt alleen 6 + 2. Wie B kiest, rekent met 3 uur in plaats van 6.
-Minder dan 80% goed: nog één voorbeeld op het bord (a = 2, b = 1, voor 3 uur: 7) voor ik verder ga.
+Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld op het bord (a = 2, b = 1, voor 3 uur: 7) voordat ik verderga.
 -->
 
 ---
@@ -151,7 +151,7 @@ Klik 2: "Punt 1: de lijn zegt 3,5, het echte cijfer is 3,5. Verschil nul, kwadra
 Klik 3: "Punt 2: de lijn zegt 4,0, echt 4,5. Lijn min echt is min 0,5. Ik kwadrateer: 0,25."
 Klik 4 en 5: "Hetzelfde recept: lijn min echt, dan kwadrateren." Vanaf klik 4 laat ik de klas het verschil en het kwadraat zeggen.
 Klik 6: "Punt 5: lijn 5,5, echt 6,5: verschil min 1, kwadraat 1." Klik 7: "Punt 6 zit er precies op: nul."
-Klik 8 en 9: de grootste missers, verschil min 1,5, kwadraat 2,25 elk.
+Klik 8 en 9: de punten die er het verst naast zitten, verschil min 1,5, kwadraat 2,25 elk.
 Klik 10: "Alles bij elkaar: 7,0. Dat getal is de fout van deze lijn."
 Het recept blijft in drie woorden: lijn min echt, kwadraat, optellen. Ik zeg erbij dat een negatief verschil betekent: de lijn zit onder het punt.
 -->
@@ -167,13 +167,13 @@ clicks: 1
 <div style="font-size: 24px; max-width: 360px">Een vlakke lijn. Is dit een goede lijn?</div>
 </div>
 
-<Keuze :opties="['Ja, de som is 0', 'Nee, plus en min heffen op', 'Ja, hij ligt in het midden', 'Nee, een lijn moet schuin']" :goed="1" />
+<Keuze :opties="['Ja, de som is 0', 'Nee, plus en min heffen elkaar op', 'Ja, hij ligt in het midden', 'Nee, een lijn moet schuin']" :goed="1" />
 
 <!--
 CONTROLE 2 (0:22 tot 0:23). Waarom kwadrateren we? Ik vraag eerst: "Als ik de verschillen gewoon optel, krijg ik hier 0. Is dit een goede lijn?"
 Goed: B. De punten boven de lijn tellen min, de punten eronder tellen plus, en samen is het nul. Een kwadraat is nooit negatief, dus alle afwijkingen tellen mee, en grote missers wegen zwaarder.
-Wie A kiest, vertrouwt het getal blind. Wie C kiest, ziet dat het het gemiddelde is maar niet dat het niets verklaart. Wie D kiest: een schuine lijn is niet nodig om het te weerleggen, het gaat om het optellen.
-De fout van deze vlakke lijn is 22,875 (zeg het, dat is veel groter dan 7,0).
+Wie A kiest, vertrouwt het getal blind. Wie C kiest, ziet wel dat de lijn in het midden ligt, maar niet dat een som van 0 niets zegt over de fout. Wie D kiest, verwart het met de vorm van de lijn: het gaat om het optellen, niet om schuin of vlak.
+Ik zeg erbij: de fout van deze vlakke lijn is 22,875, veel groter dan 7,0.
 -->
 
 ---
@@ -195,10 +195,10 @@ Lijn: voorspeld = 1 · uren + 1
 <!--
 BEGELEIDE INOEFENING en CONTROLE 3 (0:23 tot 0:28). Werkblad opdracht 2: drie punten, één lijn.
 Ik doe: punt 1 staat er al, ik zeg hardop: "Lijn min echt is 2 min 2, nul. Kwadraat nul."
-Wij doen: punt 2 samen: 3 min 5 is min 2, kwadraat 4. De klas zegt voor.
-Jij doet: punt 3 alleen op je werkblad (1 minuut). Dan de totale fout op het wisbordje, daarna klikken.
+Wij doen: punt 2 samen: 3 min 5 is min 2, kwadraat 4. De klas zegt de getallen hardop voordat ik ze opschrijf.
+Jij doet: punt 3 alleen op je werkblad (één minuut). Dan schrijft iedereen de totale fout op het wisbordje en daarna klik ik.
 Goed: C (0 + 4 + 1 = 5). Wie −3 kiest, telt de verschillen op zonder te kwadrateren (0, −2, −1). Wie 3 kiest, telt de afstanden op zonder te kwadrateren. Wie 9 kiest, kwadrateert het totaal van de verschillen: (−3) in het kwadraat.
-Minder dan 80% goed: punt 3 samen op het bord en dan opdracht 3 van het werkblad inkorten.
+Heeft minder dan 80% het goed, dan doe ik punt 3 samen op het bord en kort ik opdracht 3 van het werkblad in.
 -->
 
 ---
@@ -211,12 +211,12 @@ clicks: 9
 
 <!--
 UITLEG stap 2 (0:28 tot 0:31). Eén nieuw idee: leren is zoeken naar de knopstand met de kleinste fout.
-Eerst voorspellen: "Hoeveel lijnen denk je dat de computer probeert? Tien? Honderd? Duizend?" Laat ze gokken, klik dan.
+Eerst voorspellen: "Hoeveel lijnen denk je dat de computer probeert? Tien? Honderd? Duizend?" De klas mag gokken, dan klik ik.
 Hardop: "Begin: a is 0 en b is 0. De fout is bijna 300." Klik 1: "Alle waarden van b bij a = 0 geprobeerd, de beste is b = 5,9."
-Klik 2 tot 8: telkens een nieuwe a, de beste lijn tot nu toe draait steeds beter bij de punten. Het getal "kleinste fout" zakt.
+Klik 2 tot 8: telkens een nieuwe a, de beste lijn tot nu toe past steeds beter bij de punten. Het getal "kleinste fout" zakt.
 Klik 9: "In totaal 1281 lijnen. Na a = 0,7 vond hij niets beters meer: a = 0,7, b = 2,7, fout 2,16." Dat is wat jullie net met de hand zochten.
-De klas let op het getal "kleinste fout": het zakt. Een leerling verklaart waarom de beste lijn steeds beter bij de punten past.
-Zeg: "Dit heet het model trainen. Het model leert niet door na te denken, maar door te proberen en de beste knopstand te onthouden."
+De klas let op het getal "kleinste fout": het zakt. Een leerling legt uit waarom de beste lijn steeds beter bij de punten past.
+Ik zeg: "Dit heet het model trainen. Het model leert niet door na te denken, maar door te proberen en de beste knopstand te onthouden."
 -->
 
 ---
@@ -266,7 +266,7 @@ for a10 in range(0, 21):
 <!--
 UITLEG (0:32 tot 0:34). Eén nieuw ding: een lus in een lus. De binnenste lus doet alle 61 waarden van b voor elke waarde van a.
 Per klik: eerst "begin met een enorme fout, zodat de eerste lijn altijd beter is". Dan "a loopt van 0 tot 2 in stapjes van 0,1; voor elke a loopt b van 0 tot 6". We tellen in hele getallen (a10 en b10) en delen door 10: dat voorkomt rare afrondingen.
-Dan: de lijn proberen. Laatste klik: is het beter dan alles tot nu toe? Onthoud dan de fout en de knopstand.
+Dan: de lijn proberen. Laatste klik: is het beter dan alles tot nu toe? Dan onthoudt het programma de fout en de knopstand.
 Dit is dezelfde zoektocht als in de animatie.
 -->
 
@@ -281,17 +281,17 @@ clicks: 1
 <Keuze :opties="['21', '61', '82', '1281']" :goed="3" />
 
 <!--
-CONTROLE 4 (0:34 tot 0:35). Wisbordjes. Goed: D. De binnenste lus draait 61 keer voor elke van de 21 waarden van a: 21 maal 61 is 1281.
+CONTROLE 4 (0:34 tot 0:35). Iedereen antwoordt op het wisbordje. Goed: D. De binnenste lus draait 61 keer voor elk van de 21 waarden van a: 21 maal 61 is 1281.
 Wie C kiest, telt 21 + 61 op: de lussen staan in elkaar, niet achter elkaar. Wie A of B kiest, ziet maar één lus.
 Dit is ook het antwoord op "wat is trainen": 1281 keer een fout uitrekenen en de beste onthouden (doel 2).
-Minder dan 80% goed: ik loop de eerste twee waarden van a op het bord door (a10 = 0: 61 keer b10, a10 = 1: 61 keer b10).
+Heeft minder dan 80% het goed, dan loop ik de eerste twee waarden van a op het bord door (a10 = 0: 61 keer b10, a10 = 1: 61 keer b10).
 -->
 
 ---
 clicks: 1
 ---
 
-# Getraind model. Welk cijfer voor 6 uur?
+# Dit model is getraind. Welk cijfer voor 6 uur?
 
 `a = 0,7` en `b = 2,7`
 
@@ -300,17 +300,17 @@ clicks: 1
 <!--
 CONTROLE 5 (0:35 tot 0:37). Het getrainde model gebruiken (doel 3). Goed: A. 0,7 maal 6 is 4,2, plus 2,7 is 6,9.
 Wie B kiest, vergeet b. Wie C kiest, vergeet a (6 plus 2,7). Wie D kiest, vermenigvuldigt 0,7 met 2,7.
-Waarschuw mondeling: bij 14 uur geeft het model 12,5. Dat is geen cijfer meer: het model kent alleen uren tussen 1 en 8.
+Ik waarschuw mondeling: bij 14 uur geeft het model 12,5. Dat is geen cijfer meer: het model kent alleen uren tussen 1 en 8.
 -->
 
 ---
 
-# Nu jij: werk alleen verder op het werkblad
+# Werk nu zelf verder op het werkblad
 
 - Havo: opdracht 3, dan 4
 - Vwo: opdracht 3, dan 5
-- Alleen. Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Alleen, de eerste twee minuten zonder hulp
+- Vast? Hulpkaart, dan je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -321,15 +321,15 @@ Klaar? Opdracht 6. Ik kijk mee.
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:46). Alleen starten als controle 3 en 4 goed gingen. Anders eerst opdracht 3a klassikaal.
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 3 en 4 goed gingen. Anders doe ik eerst opdracht 3a klassikaal.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
-Wie bij een controle fout had, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Wie bij een controle een fout had, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 6 (Python) heeft een computer nodig en is huiswerk, tenzij iemand snel klaar is.
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Bereken de fout van de lijn
 2. Wat betekent leren hier?
@@ -338,9 +338,9 @@ Opdracht 6 (Python) heeft een computer nodig en is huiswerk, tenzij iemand snel 
 Lijn: voorspeld = 2 · uren, punten (1, 3) en (2, 3). Model: a = 0,7 en b = 2,7.
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Antwoorden: 1. Voorspeld 2 en 4; verschillen −1 en 1; kwadraten 1 en 1; fout 2 (doel 1). 2. De knoppen a en b zo zetten dat de fout zo klein mogelijk is, door veel te proberen (doel 2). 3. 0,7 maal 4 is 2,8, plus 2,7 is 5,5 (doel 3).
-Na de les noteer ik per antwoord het percentage. Ik sorteer de briefjes op vraag 1: is minder dan 80% goed, dan begin ik I2.3 met één rekenvoorbeeld van de fout.
+Na de les noteer ik per antwoord het percentage. Ik sorteer de briefjes op vraag 1. Is minder dan 80% goed, dan begin ik I2.3 met één rekenvoorbeeld van de fout.
 -->
 
 ---

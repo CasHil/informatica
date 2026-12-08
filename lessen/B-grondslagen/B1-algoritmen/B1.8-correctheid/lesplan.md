@@ -163,7 +163,7 @@ Wat past er in elf minuten? Alles gaat op papier, dus er hoeft geen computer op 
 
 Huiswerk: havo 3b, 4b en 7, ongeveer 25 minuten (de computer opstarten meegeteld). Vwo 3a, 4a, 4b, 5c, 6 en 7, ongeveer 40 minuten (4 + 3 + 3 + 4 + 10 + 15, de computer opstarten meegeteld); 5d is extra. De slotvraag van opdracht 2 ("weet je dan zeker dat het klopt?") stel ik klassikaal in de laatste halve minuut van het zelfstandig werken. Leerlingen die er niet aan toekomen, maken hem als huiswerk.
 
-Wie bij moment 3, 4 of 5 onder de balk zat, werkt de eerste minuten met mij aan de makkelijkste opdracht van de route: 2a voor havo, 2b voor vwo. Daarna gaat die leerling zelfstandig verder. Ik loop eerst langs de leerlingen die bij moment 3 of 4 een foute letter kozen. Tijdens het rondlopen vraag ik naar de aanpak, niet naar het antwoord: bij opdracht 2 "Hoe controleer je dat?", bij opdracht 3 en 4 "Wat is je volgende stap?".
+Wie bij moment 3, 4 of 5 onder de 80% zat, werkt de eerste minuten met mij aan de makkelijkste opdracht van de route: 2a voor havo, 2b voor vwo. Daarna gaat die leerling zelfstandig verder. Ik loop eerst langs de leerlingen die bij moment 3 of 4 een foute letter kozen. Tijdens het rondlopen vraag ik naar de aanpak, niet naar het antwoord: bij opdracht 2 "Hoe controleer je dat?", bij opdracht 3 en 4 "Wat is je volgende stap?".
 
 ## Afsluiting (exit-ticket)
 

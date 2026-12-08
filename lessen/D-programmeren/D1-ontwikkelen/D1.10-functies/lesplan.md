@@ -98,7 +98,7 @@ De klas let op wanneer er iets op het scherm komt. Een leerling verklaart waarom
 
 1. "Is dit een aanroep?" (een naam met haakjes)
 2. "Bladwijzer leggen en springen."
-3. "Blok op, terug naar de bladwijzer."
+3. "Blok klaar, terug naar de bladwijzer."
 
 | Klik | Regel | Wat ik zeg |
 | --- | --- | --- |
@@ -111,10 +111,10 @@ De klas let op wanneer er iets op het scherm komt. Een leerling verklaart waarom
 | 7 | 7 | "Ik ga verder met de regel na de aanroep: Couplet 2." |
 | 8 | 8 | "Is dit een aanroep? Ja. Bladwijzer bij regel 8, en springen." |
 | 9 | 2 | "Dezelfde regels als net, voor de tweede keer." |
-| 10 | 3 | "Het blok is weer op." |
+| 10 | 3 | "Het blok is weer klaar." |
 | 11 | 8 | "Terug naar de bladwijzer. Die ligt nu bij regel 8, niet bij regel 6. Er komt niets meer: het programma is klaar." |
 
-Voor klik 3 vraag ik: "Welke regel komt hierna?" Voor klik 6: "Het blok is op. Waar ga ik nu heen?" De klas let op de gele bladwijzer. Een leerling verklaart waarom ik na regel 3 weer bij regel 6 uitkom. Vanaf klik 8 zegt de klas de regelnummers voor en zeg ik alleen de drie zinnen. Bij klik 11 benoem ik dat de functie niet weet waar hij vandaan kwam: de bladwijzer onthoudt dat.
+Voor klik 3 vraag ik: "Welke regel komt hierna?" Voor klik 6: "Het blok is klaar. Waar ga ik nu heen?" De klas let op de gele bladwijzer. Een leerling verklaart waarom ik na regel 3 weer bij regel 6 uitkom. Vanaf klik 8 zegt de klas de regelnummers voor en zeg ik alleen de drie zinnen. Bij klik 11 benoem ik dat de functie niet weet waar hij vandaan kwam: de bladwijzer onthoudt dat.
 
 Ik loop de code regel voor regel na en zeg bij elke regel het regelnummer en wat er op het scherm komt hardop. Haken leerlingen af (ze noemen na het blok het verkeerde regelnummer, of kijken niet meer mee), dan ga ik terug naar klik 1 en laat ik een leerling aanwijzen waar de bladwijzer ligt.
 

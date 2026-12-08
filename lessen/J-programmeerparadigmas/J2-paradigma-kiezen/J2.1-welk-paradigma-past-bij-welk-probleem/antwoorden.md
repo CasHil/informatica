@@ -77,4 +77,4 @@ De antwoorden bij 4 en 5 mogen verschillen. Dat is de les: er is meer dan één 
 
 - Een keuzekaart zonder nadeel: de leerling maakt reclame.
 - Het paradigma dat de leerling kent, als reden: "ik kies imperatief" zonder het probleem te noemen.
-- Elk probleem met één label: wie "objectgeoriënteerd" schrijft bij de sensoren van opdracht 2, zoekt een toestand die er niet is. Vraag: "Wat onthoudt het programma?"
+- Elk probleem met één label: wie "objectgeoriënteerd" schrijft bij de sensoren van opdracht 2, zoekt een toestand die er niet is. Ik vraag: "Wat onthoudt het programma?"

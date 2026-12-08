@@ -12,7 +12,7 @@
 | **Volgende les** | J1.6 Overerving en polymorfie |
 | **Voorkennis** | een methode aanroepen met een punt (`scores.append(12)`, `naam.upper()`; D1.13, D1.15); functies met parameters en `return` (D1.10, D1.11); `if` (D1.5); het kader met tijdelijke vakjes dat bij een aanroep ontstaat en verdwijnt (D1.12); een dictionary per ding met sleutels als eigenschappen (D1.16, D1.17); het woord paradigma, de naam objectgeoriënteerd en toestand (J1.1); zuivere functie en bijwerking (J1.2) |
 
-**Aanname.** Uit de echte J1.1 tot en met J1.4 reken ik op: het woord paradigma, de vier namen (imperatief, functioneel, objectgeoriënteerd, logisch) en toestand als "wat er op één moment in alle vakjes staat" (J1.1); zuivere functie en bijwerking (J1.2); en niets uit J1.3 of J1.4. Havo-leerlingen hebben D1.26 en D1.27 (klassen en objecten) niet gehad, dus ik begin bij nul: klasse, object, attribuut, `__init__`, `self`, methode. Vwo-leerlingen kennen ze wel; voor hen is dit een snelle herhaling met een ander perspectief (het object bewaakt zijn eigen gegevens) en een verdiepingsroute. Het woord methode ken ik uit D1.13 en D1.15 (`append`, `upper`); ik gebruik het op dezelfde manier. Een methode als `opnemen` verandert het object en heeft dus een bijwerking in de zin van J1.2: dat zeg ik op slide 13 eerlijk, zodat J1.7 erop kan bouwen. J1.6 en J1.7 gebruiken de woorden klasse, object, methode, attribuut en `self` zoals hier, en de klasse `Rekening` met `storten` en `opnemen`. De les belooft in de afsluiting alleen dat J1.6 over klassen gaat die van elkaar afstammen; ik doe daar niets voor.
+**Aanname.** Uit de echte J1.1 tot en met J1.4 reken ik op: het woord paradigma, de vier namen (imperatief, functioneel, objectgeoriënteerd, logisch) en toestand als "wat er op één moment in alle vakjes staat" (J1.1); zuivere functie en bijwerking (J1.2); en niets uit J1.3 of J1.4. Havo-leerlingen hebben D1.26 en D1.27 (klassen en objecten) niet gehad, dus ik begin bij nul: klasse, object, attribuut, `__init__`, `self`, methode. Vwo-leerlingen kennen ze wel; voor hen is dit een snelle herhaling met een ander perspectief (het object beheert zijn eigen gegevens) en een verdiepingsroute. Het woord methode ken ik uit D1.13 en D1.15 (`append`, `upper`); ik gebruik het op dezelfde manier. Een methode als `opnemen` verandert het object en heeft dus een bijwerking in de zin van J1.2: dat zeg ik op slide 13 eerlijk, zodat J1.7 erop kan bouwen. J1.6 en J1.7 gebruiken de woorden klasse, object, methode, attribuut en `self` zoals hier, en de klasse `Rekening` met `storten` en `opnemen`. De les belooft in de afsluiting alleen dat J1.6 over klassen gaat die van elkaar afstammen; ik doe daar niets voor.
 
 ## Leerdoelen
 
@@ -79,7 +79,7 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 
 | Stap | Slide | Het ene nieuwe idee | Wat er niet bij komt |
 | --- | --- | --- | --- |
-| 0 | 3, 4, 5 | Een ding bewaakt zijn eigen gegevens: niemand schrijft op zijn kaart, je stuurt een bericht en hij beslist (zelf ontdekt) | Nog geen code, geen namen |
+| 0 | 3, 4, 5 | Een ding beheert zijn eigen gegevens: niemand schrijft op zijn kaart, je stuurt een bericht en hij beslist (zelf ontdekt) | Nog geen code, geen namen |
 | 1 | 7, 8 | Een klasse is de mal; `Rekening(...)` maakt een object, en `__init__` vult de nieuwe kaart met attributen via `self` | Nog geen methoden |
 | 2 | 9, 10 | Een methode is een functie in de klasse; het object voor de punt wordt `self` | Nog geen `if` in een methode |
 | 3 | 11, 12 | Een methode kijkt naar `self` en beslist, en meldt met `return` of het gelukt is | Geen `__str__`, geen privé-attributen, geen klasse-attributen |
@@ -93,7 +93,7 @@ Bewust niet in deze les: een klasse die een andere klasse gebruikt of erft (J1.6
 
 1. Slide 3, ronde 1 (2 minuten). Drie leerlingen voor de klas met een kaart: Sam saldo 100, Noor saldo 20, Daan saldo 0. Ik ben het programma. Ik pak de kaart van Noor, kras haar saldo door en schrijf -30. De klas reageert. "Kan dat bij een echte bank? Wat kan er allemaal misgaan als iedereen op elke kaart mag schrijven?" Antwoorden: een saldo onder nul, een verkeerd bedrag, iemand die de verkeerde kaart pakt.
 2. Slide 3, ronde 2 (2 minuten). Nieuwe regel: ik mag niet op een kaart schrijven. Ik mag alleen iets tegen de eigenaar roepen. "Noor, stort 30." Noor schrijft 50 op haar kaart. "Noor, neem 80 op." Noor kijkt naar haar eigen kaart en zegt: dat gaat niet. "Noor, neem 15 op." Noor schrijft 35. In tweetallen vullen de leerlingen werkblad Ontdekken a en b in: wat deed elke eigenaar, en wie wist het saldo?
-3. Slide 4 (3 minuten). Hetzelfde in beeld. Eerst voorspellen bij elke klik: "Wat doet de kaart?" Klik 2 is de weigering. Klik 4: precies het saldo mag. De klas let op wat er met het saldo gebeurt en wie beslist; een leerling verklaart waarom de kaart bij klik 2 weigert.
+3. Slide 4 (3 minuten). Hetzelfde in beeld. Bij elke klik laat ik de klas eerst voorspellen: "Wat doet de kaart?" Klik 2 is de weigering. Klik 4: precies het saldo mag. De klas let op wat er met het saldo gebeurt en wie beslist; een leerling verklaart waarom de kaart bij klik 2 weigert.
 4. Slide 5 (1 minuut). De ontdekking in één zin. Nu krijgt het een naam: een object.
 
 Ik zeg tot slide 5 de woorden object, klasse en methode niet. Vragen die helpen: "Wie weet het saldo van Noor?", "Wie beslist of het mag?". Vwo-leerlingen kennen dit uit D1.26: ik vraag hen een kaart te spelen en niets te verklappen.
@@ -129,7 +129,7 @@ De klas let op het kaartje `self`; een leerling verklaart waarom de kaart van No
 
 **Slide 11, 3 minuten.** De methode `opnemen`. Eerst voorspellen: "Wat print regel 13, wat regel 14?" De klas let op wat `self.saldo` is bij de vergelijking; een leerling verklaart waarom de weigering niets verandert. Mijn zinnen: "`noor.opnemen(50)`. Voor de punt staat noor, dus self is de kaart van Noor. Is 50 groter dan self.saldo, dat is 20? Ja, dus `return False`. Er verandert niets aan de kaart. Het object zegt nee." Dan: "`noor.opnemen(15)`. Is 15 groter dan 20? Nee. Dus het saldo wordt 5 en het object zegt True. Het programma buiten de klasse weet niet hoe `opnemen` beslist. Het vraagt het alleen."
 
-**Slide 13, 2 minuten.** Links een dictionary, rechts een object. Klik 1: "Eerste kenmerk: het saldo en de methode zitten samen in één klasse. Je hoeft niet te onthouden welke functie bij welk ding hoort." Klik 2: "Tweede kenmerk: je zegt niet hoe het saldo verandert. Je vraagt het object iets en het object bewaakt zijn eigen gegevens." Dan eerlijk: "Python dwingt dit niet af. Je kunt `noor.saldo = -30` gewoon typen. In Python is het een afspraak om de methoden te gebruiken. Andere talen kunnen het afdwingen." En: "Vergelijk met J1.2: `opnemen` verandert de kaart. Dat is een bijwerking. Een object is de plek waar toestand en de functies die haar veranderen bij elkaar blijven."
+**Slide 13, 2 minuten.** Links een dictionary, rechts een object. Klik 1: "Eerste kenmerk: het saldo en de methode zitten samen in één klasse. Je hoeft niet te onthouden welke functie bij welk ding hoort." Klik 2: "Tweede kenmerk: je zegt niet hoe het saldo verandert. Je vraagt het object iets en het object beheert zijn eigen gegevens." Dan eerlijk: "Python dwingt dit niet af. Je kunt `noor.saldo = -30` gewoon typen. In Python is het een afspraak om de methoden te gebruiken. Andere talen kunnen het afdwingen." En: "Ik vergelijk het met J1.2: `opnemen` verandert de kaart. Dat is een bijwerking. Een object is de plek waar toestand en de functies die haar veranderen bij elkaar blijven."
 
 ## Begeleide inoefening en controle van begrip
 
@@ -194,10 +194,10 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel 
 
 1. `a = Lamp()`, `b = Lamp()`, `a.helderder()`: wat zijn `a.helderheid` en `b.helderheid`? (doel 1; antwoord: 6 en 5)
 2. Schrijf de methode `dimmen`: de helderheid gaat 1 omlaag, nooit onder 0. (doel 2; antwoord: `def dimmen(self):`, `if self.helderheid > 0:`, `self.helderheid = self.helderheid - 1`)
-3. Noem twee kenmerken van objectgeoriënteerd programmeren. (doel 3; antwoord: gegevens en gedrag zitten samen in één object; je gebruikt het object via zijn methoden en het bewaakt zijn eigen gegevens)
+3. Noem twee kenmerken van objectgeoriënteerd programmeren. (doel 3; antwoord: gegevens en gedrag zitten samen in één object; je gebruikt het object via zijn methoden en het beheert zijn eigen gegevens)
 4. Wat snap je nog niet?
 
-Na de les noteer ik per antwoord het percentage. Vraag 1: 6 en 5 … %, 6 en 6 … %, anders … %. Vraag 2: goed … %, `self` vergeten … %, controle weggelaten … %. Vraag 3: beide kenmerken … %, één … %. Is minder dan 80% goed bij vraag 1 of 2, dan begin ik de volgende les met één extra kaartenopgave op het bord. Wie `self` vergeet of de controle weglaat, krijgt zijn briefje terug met de vraag: "Welke kaart is self? Wat moet er gebeuren als de helderheid al 0 is?" Ik beloof geen tijd in J1.6: die les gaat over een ander idee.
+Na de les noteer ik per antwoord het percentage. Vraag 1: 6 en 5 … %, 6 en 6 … %, anders … %. Vraag 2: goed … %, `self` vergeten … %, controle weggelaten … %. Vraag 3: beide kenmerken … %, één … %. Is minder dan 80% goed bij vraag 1 of 2, dan begin ik de volgende les met één extra kaartenopgave op het bord. Wie `self` vergeet of de controle weglaat, krijgt zijn briefje terug met de vraag: "Welke kaart is self? Wat moet er gebeuren als de helderheid al 0 is?" Ik beloof niets over J1.6: die les gaat over een ander idee.
 
 Slide 17 is de vooruitblik: vandaag één klasse `Rekening`. Wat als er twee soorten rekeningen zijn die veel delen en op één punt verschillen?
 
@@ -205,7 +205,7 @@ Slide 17 is de vooruitblik: vandaag één klasse `Rekening`. Wat als er twee soo
 
 - **Basisroute (havo en wie meer steun nodig heeft):** de gegevens van twee objecten volgen door een rij aanroepen (opdracht 2, vastzetting), fouten herkennen (3a en 3b, vastzetting) en thuis de klasse typen en testen (4). Dat is wat doel 1 en 2 vragen.
 - **Verdiepingsroute (vwo en wie snel is):** slaat opdracht 2 en 3a, 3b over en werkt het randgeval uit (3c, verdieping: de grens van `>=` en `>`), schrijft `overboeken`, een methode die met een tweede object werkt (5), en ontwerpt thuis een eigen klasse met gegevens, een methode die controleert en een methode die iets verandert (6).
-- **Vwo en D1.26 en D1.27:** vwo-leerlingen hebben klassen al gezien. Voor hen is nieuw: het perspectief "het object bewaakt zijn eigen gegevens" en het ontwerp van opdracht 6.
+- **Vwo en D1.26 en D1.27:** vwo-leerlingen hebben klassen al gezien. Voor hen is nieuw: het perspectief "het object beheert zijn eigen gegevens" en het ontwerp van opdracht 6.
 - **Sneller klaar (beide):** opdracht 7, een lijst als attribuut (`geschiedenis`).
 - **Meer steun nodig:** bij elke opdracht de kaarten tekenen: per object een kaart met zijn attributen, en bij een aanroep een geel plakbriefje `self`. Of het spel van slide 3 nog eens met kaartjes op tafel.
 
@@ -232,7 +232,7 @@ Slide 17 is de vooruitblik: vandaag één klasse `Rekening`. Wat als er twee soo
 - Deck: `slides.md` in deze map (`npm run les -- J1.5` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Drie kaarten (A5 of systeemkaarten) met een naam en een saldo (Sam 100, Noor 20, Daan 0), en een stift om op door te strepen, voor het spel op slide 3. Het spel dient het ontdekken van doel 3: een ding bewaakt zijn eigen gegevens.
+- Drie kaarten (A5 of systeemkaarten) met een naam en een saldo (Sam 100, Noor 20, Daan 0), en een stift om op door te strepen, voor het spel op slide 3. Het spel dient het ontdekken van doel 3: een ding beheert zijn eigen gegevens.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 4, 6 en 7. De opdracht Ontdekken en opdracht 1, 2, 3 en 5 zijn op papier.
 - De foutmeldingen in opdracht 3 zijn die van Python 3.11 en nieuwer (nagelopen met 3.13): `UnboundLocalError: cannot access local variable 'saldo' where it is not associated with a value` en `TypeError: Rekening.storten() takes 1 positional argument but 2 were given`. Wat op oudere versies anders is: tot en met Python 3.10 staat bij de eerste `local variable 'saldo' referenced before assignment`; tot en met Python 3.9 staat bij de tweede `storten() takes 1 positional argument but 2 were given` zonder `Rekening.`.
 - Slide 4 gebruikt het eigen onderdeel `Berichten` (drie rekeningkaarten die berichten krijgen en zelf weigeren of aannemen; dient doel 3). Slide 7, 9 en 11 gebruiken de gedeelde `ObjectSpoor` (doel 1). Alles hangt alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.

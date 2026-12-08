@@ -55,7 +55,7 @@ Daarna meteen door naar het raadsel.
 
 # Breng de wolf, de geit en de kool over
 
-- Naast de boer past één ding
+- De boer neemt hooguit één ding mee
 - Alleen de boer kan varen
 - Wolf en geit nooit samen zonder boer
 - Geit en kool nooit samen zonder boer
@@ -63,7 +63,7 @@ Daarna meteen door naar het raadsel.
 <!--
 ONTDEKKEN (0:04 tot 0:08). Een boer staat links van de rivier met een wolf, een geit en een kool. Alles moet naar rechts.
 In tweetallen: scheur een blaadje in vier stukjes, schrijf er B, W, G en K op, leg een pen neer als rivier. Schuif en tel je overtochten. Drie minuten.
-Ik loop rond en zeg niets over de oplossing. Wie vastzit: "Mag de boer ook iets mee terug nemen?"
+Ik loop rond en zeg niets over de oplossing. Wie vastzit: "Mag de boer ook iets terug meenemen?"
 Wie het raadsel kent: "Vind een tweede oplossing die echt anders is."
 -->
 
@@ -180,7 +180,7 @@ Bij klik 5 stop ik. De vraag op de volgende slide is de volgende stap van de kaa
 clicks: 1
 ---
 
-# K | BWG: welke overtocht terug is niet veilig?
+# Bij K | BWG: welke overtocht terug is niet veilig?
 
 <Keuze :opties="['Boer alleen', 'Boer met wolf', 'Boer met geit', 'Alle drie veilig']" :goed="0" />
 
@@ -208,7 +208,7 @@ Hoeveel toestanden heeft jouw kaart? Schrijf het getal op je wisbordje.
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:25 tot 0:31). Het begin van de kaart staat al op het werkblad.
-Ik doe: vanaf K | BWG op het bord, met de drie zinnen (de overtocht van controle 3). Wij doen: W | BGK, de klas zegt voor. Jij doet: de rest, tot iedereen rechts staat.
+Ik doe: vanaf K | BWG op het bord, met de drie zinnen (de overtocht van controle 3). Wij doen: W | BGK, de klas zegt het mee. Jij doet: de rest, tot iedereen rechts staat.
 Klik als de meesten klaar zijn: het aantal toestanden op het wisbordje. Goed: 10.
 Wie 8 of 9 heeft, is een tak vergeten. Wie meer dan 10 heeft, heeft een toestand twee keer getekend of een onveilige laten staan.
 Minder dan 80% goed: we lopen de kaart op de volgende slide samen na en ik kort het zelfstandig werken in.

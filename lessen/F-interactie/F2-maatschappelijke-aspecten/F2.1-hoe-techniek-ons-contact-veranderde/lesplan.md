@@ -149,7 +149,7 @@ Wie bij moment 4 of 5 onder de balk zat, werkt de eerste minuten met mij aan B1,
 **Slide 19, 4 minuten.** Drie vragen op een briefje, naam erop, inleveren bij de deur:
 
 1. Waar ging blijvendheid omlaag, en waarom? (doel 1; antwoord: bij telefoon en videobellen, omdat het live gebeurt)
-2. Bericht verdwijnt na een uur: drie cijfers, met een reden. (doel 2; zie antwoorden voor wat goed is)
+2. Verdwijnend bericht: geef de drie cijfers, met een reden. (doel 2; zie antwoorden voor wat goed is)
 3. Een nieuwe gewoonte, en erbij of het kan of vinden is. (doel 3)
 
 Na de les noteer ik per antwoord het percentage. Vraag 1: bij de telefoon en videobellen goed … %, fout … %. Vraag 2: drie cijfers met reden … %, cijfers zonder reden … %, anders … %. Vraag 3: gewoonte met het juiste kan of vinden … %, anders … %. Is minder dan 80% goed bij vraag 3, dan begin ik F2.2 met twee zinnen op het bord die de klas sorteert in kan en vinden, nog voor de ophaalvraag.

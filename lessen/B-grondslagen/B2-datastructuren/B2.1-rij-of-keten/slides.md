@@ -31,10 +31,10 @@ print(lijst[len(lijst) - 1])
 <Keuze :opties="['Eva', 'Lars', 'Sam', 'Een foutmelding']" :goed="1" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.13: index, len en het laatste element. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna klikken.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.13: index, len en het laatste element. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is B: len is 5, de laatste index is 4, dat is Lars.
 Wie A kiest, telt vanaf 1 of vergeet de min één. Wie C kiest, weet niet wat de index doet. Wie D kiest, gebruikt len(lijst) als index: die bestaat niet (IndexError).
-Zeg erbij: "Python springt hier in één keer naar vakje 4. Onthoud dat; het komt zo terug."
+Ik zeg erbij: "Python springt hier in één keer naar vakje 4. Onthoud dat; het komt zo terug."
 Tweede ophaalvraag, mondeling, uit B1.7 (een eerdere unit): "Lineair zoeken kost bij 1000 namen 1000 vergelijkingen. Hoeveel keer zoveel stappen bij 2000 namen?" Twee keer zoveel. Ik kies een leerling met een naamstokje, wacht minstens drie seconden en laat een tweede leerling het in eigen woorden herhalen. Wie "één erbij" zegt, haalt binair zoeken door elkaar met lineair zoeken.
 -->
 
@@ -49,7 +49,7 @@ Tweede ophaalvraag, mondeling, uit B1.7 (een eerdere unit): "Lineair zoeken kost
 
 <!--
 OVERZICHT van de unit (0:02 tot 0:03, binnen de drie minuten van de opening). B2.1 is de eerste les van de unit, dus ik zeg in één minuut wat de unit oplevert en hoe de lessen samenhangen.
-Zeg: "In deze unit bewaren we gegevens op verschillende manieren. Elke manier past bij andere taken. Dat vergelijken we door stappen te tellen, zoals in B1.7. Vandaag rij en keten; daarna stapel en wachtrij, bomen en grafen."
+Ik zeg: "In deze unit bewaren we gegevens op verschillende manieren. Elke manier past bij andere taken. Dat vergelijken we door stappen te tellen, zoals in B1.7. Vandaag rij en keten; daarna stapel en wachtrij, bomen en grafen."
 Ik verklap de ontdekking van vandaag niet: welke taak snel is bij welke manier, vinden ze zo zelf.
 -->
 
@@ -62,11 +62,11 @@ clicks: 2
 <RijKeten taak="voorin" toon="rij" />
 
 <!--
-ONTDEKKEN (0:03 tot 0:05). Eerst voorspellen: de rij heeft vijf vakjes en een leeg zesde vakje. Yara moet in vakje 0.
-Iedereen schrijft een getal op het wisbordje en steekt tegelijk op. Dan pas klikken.
-Klik 1: iedereen schuift één vakje op, van achteren naar voren. Zeg: "Dat zijn vijf stappen: vijf namen die verhuizen."
+ONTDEKKEN (0:03 tot 0:05). De klas voorspelt eerst: de rij heeft vijf vakjes en een leeg zesde vakje. Yara moet in vakje 0.
+Iedereen schrijft een getal op het wisbordje en houdt het tegelijk omhoog. Pas daarna klik ik.
+Klik 1: iedereen schuift één vakje op, van achteren naar voren. Ik zeg: "Dat zijn vijf stappen: vijf namen die verhuizen."
 Klik 2: Yara op vakje 0. Zes stappen. Ik zeg nog niets over een keten.
-Zeg waarop de klas let: hoeveel namen van vakje wisselen. Een leerling verklaart daarna waarom het er vijf zijn: Yara moet in vakje 0 en daar staat al iemand.
+Ik zeg waarop de klas let: hoeveel namen van vakje wisselen. Een leerling verklaart daarna waarom het er vijf zijn: Yara moet in vakje 0 en daar staat al iemand.
 -->
 
 ---
@@ -80,7 +80,7 @@ Bedenk het met je buur. Teken het.
 <!--
 ONTDEKKEN (0:05 tot 0:07). Tweetallen, twee minuten, tekenen op papier of wisbordje. Ik loop rond en luister.
 Vragen die helpen: "Wat als elke naam een briefje heeft met wie er na hem komt?" Alleen als niemand er zelf op komt.
-Veel tweetallen bedenken pijlen of briefjes. Laat één tweetal tekenen op het bord voor de volgende slide.
+Veel tweetallen bedenken pijlen of briefjes. Ik laat één tweetal op het bord tekenen voor de volgende slide.
 -->
 
 ---
@@ -92,7 +92,7 @@ clicks: 2
 <RijKeten taak="voorin" toon="beide" :vanaf="2" />
 
 <!--
-ONTDEKKEN (0:07 tot 0:09). De rij is al klaar: zes stappen. Vergelijk met wat het tweetal tekende.
+ONTDEKKEN (0:07 tot 0:09). De rij is al klaar: zes stappen. Ik vergelijk dit met wat het tweetal tekende.
 Klik 1: Yara is een nieuwe knoop. Hij wijst naar Sam. Eén stap. Sam, Noor, Daan, Eva en Lars staan nog precies waar ze stonden.
 Klik 2: de kop wijst nu naar Yara. Twee stappen. Vraag: "Zes tegen twee. En als de rij 1000 lang is?"
 -->
@@ -106,10 +106,10 @@ clicks: 6
 <RijKeten taak="opvragen" toon="beide" />
 
 <!--
-ONTDEKKEN (0:09 tot 0:12). Eerst voorspellen: iedereen schrijft twee getallen op het wisbordje, rij en keten.
+ONTDEKKEN (0:09 tot 0:12). De klas voorspelt eerst: iedereen schrijft twee getallen op het wisbordje, rij en keten.
 Klik 1: de rij springt naar vakje 4. Eén stap. Klik 2 tot en met 6: de keten loopt knoop voor knoop, de klas telt hardop mee. Vijf stappen.
-Wie bij de keten 4 schreef, telt de wijzers in plaats van de knopen. Laat zien: je bekijkt elke knoop onderweg, ook de eerste.
-Zeg waarop de klas let: hoeveel vakjes of knopen ik bekijk. Een leerling verklaart waarom de keten er vijf nodig heeft en de rij één: in de keten ken je alleen de kop.
+Wie bij de keten 4 schreef, telt de wijzers in plaats van de knopen. Ik laat zien dat je elke knoop onderweg bekijkt, ook de eerste.
+Ik zeg waarop de klas let: hoeveel vakjes of knopen ik bekijk. Een leerling verklaart waarom de keten er vijf nodig heeft en de rij één: in de keten ken je alleen de kop.
 Vraag: "Wie wint nu?" De rij wint hier, de keten won net. Dat is de ontdekking van de volgende slide.
 -->
 
@@ -123,7 +123,7 @@ De rij heet **array**. De keten heet **gekoppelde lijst**.
 
 <!--
 ONTDEKKEN (0:12 tot 0:13). De ontdekking in één zin, net door de klas gezien: de rij is snel bij opvragen, de keten is snel bij voorin invoegen.
-Nu krijgen de twee hun vakterm. Een Python-lijst is een array, geen keten: dat is waarom lijst[4] zo snel is.
+Nu krijgen de twee hun vakterm. Een Python-lijst is een array, geen keten: daarom is lijst[4] zo snel.
 Een leerling zegt de ontdekking in eigen woorden voordat ik verder ga.
 -->
 
@@ -135,9 +135,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Tekenen: nieuwe knoop erin, wijzers goed
+- Tekenen: een nieuwe knoop met goede wijzers
 - Tellen: stappen bij 1000 en 2000
-- Kiezen: rij of keten, stappen als reden
+- Kiezen: rij of keten, met stappen als reden
 
 </Stagger>
 
@@ -177,7 +177,7 @@ Je hebt alleen de kop. Schrijf de letter op je wisbordje.
 CONTROLE 1 (0:16 tot 0:17), doel 1 en 2. Wisbordjes, tegelijk omhoog.
 Goed is C: Sam, Noor, Daan, Eva. Eva is de vierde knoop, dus vier knopen bekijken.
 Wie B kiest, telt de wijzers (drie) en vergeet de laatste knoop zelf te bekijken. Wie A kiest, denkt aan een rij: één sprong. Wie D kiest, loopt te ver: Lars hoef je niet te bekijken.
-Minder dan 80% goed: terug naar slide 7, klik 2 tot en met 6 opnieuw, de klas telt hardop mee.
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 7 en doe ik klik 2 tot en met 6 opnieuw, terwijl de klas hardop meetelt.
 -->
 
 ---
@@ -210,9 +210,9 @@ clicks: 1
 <!--
 CONTROLE 2 (0:21 tot 0:22), doel 1. Wisbordjes, tegelijk omhoog.
 Goed is A: de wijzer van Noor was de enige plek die Daan kende. Als die wijst naar Mila voordat Mila naar Daan wijst, kan niemand Daan, Eva en Lars nog vinden.
-Wie C kiest, ziet de wijzers als losse dingen: laat de klas het op papier proberen met één potlood.
+Wie C kiest, ziet de wijzers als losse dingen. Ik laat de klas het op papier proberen met één potlood.
 Wie B of D kiest, leest de vraag niet nauwkeurig: terug naar klik 5 en 6 van de vorige slide.
-Minder dan 80% goed: nog één keer klik 5 en 6, deze keer in omgekeerde volgorde, en laat de klas zeggen wat er gebeurt.
+Heeft minder dan 80% het goed, dan doe ik klik 5 en 6 nog één keer, nu in omgekeerde volgorde, en laat ik de klas zeggen wat er gebeurt.
 -->
 
 ---
@@ -238,7 +238,7 @@ def pak(geheugen, kop, index):
 
 <!--
 UITLEG stap 2 (0:22 tot 0:25). Eén nieuw idee: hoe je een keten in Python namaakt, zonder klassen. De lijst geheugen is het geheugen: elk vakje is een knoop.
-Klik 1 (regel 1 tot 7): "Sam staat in vakje 0, en zijn wijzer is 2. Kijk in vakje 2: Noor. Noor wijst naar 1: Daan. Daan wijst naar 3: Eva. Eva wijst naar None: het einde." Teken de pijlen mee op het bord. De volgorde in de keten is niet de volgorde in het geheugen.
+Klik 1 (regel 1 tot 7): "Sam staat in vakje 0, en zijn wijzer is 2. Kijk in vakje 2: Noor. Noor wijst naar 1: Daan. Daan wijst naar 3: Eva. Eva wijst naar None: het einde." Ik teken de pijlen mee op het bord. De volgorde in de keten is niet de volgorde in het geheugen.
 Klik 2 (regel 8 tot 12): "pak loopt index keer één wijzer langs. pak(geheugen, 0, 3) begint bij vakje 0, gaat naar 2, naar 1, naar 3. Daar staat Eva."
 Vraag mondeling: "Wat geeft pak(geheugen, 0, 2)?" Daan. Dit is geen controlemoment; het antwoord is Daan.
 Dit is een model, geen echte Python-keten: Python heeft zelf geen gekoppelde lijst. Voor vwo: wie D1.26 heeft gehad, kan dit ook als klasse Knoop (werkblad opdracht 5c).
@@ -258,10 +258,10 @@ clicks: 6
 
 <!--
 UITLEG stap 3 (0:25 tot 0:28). Eén nieuw idee: dezelfde taken, nu bij n = 1000. Telregels: een vakje of knoop bekijken is een stap, een element verplaatsen is een stap, een nieuwe knoop maken of een wijzer aanpassen is een stap.
-Voor elke klik: de klas schrijft het getal op het wisbordje, dan pas klikken. Dat is het vooruitkijken uit B1.7. Zeg waarop de klas let: welke taak de structuur in één of twee stappen doet en welke in bijna n stappen. Een leerling verklaart na elke rij waarom.
+Voor elke klik schrijft de klas het getal op het wisbordje. Pas daarna klik ik. Dat is het vooruitkijken uit B1.7. Ik zeg waarop de klas let: welke taak de structuur in één of twee stappen doet en welke in bijna n stappen. Een leerling verklaart na elke rij waarom.
 Rij: index 500 opvragen is één stap. Keten: de 501 knopen van de eerste tot en met die met index 500.
 Rij voorin: 1000 verplaatsen en één neerzetten: 1001. Keten voorin: twee stappen, hoe lang de keten ook is.
-Achteraan: Python doet append in ongeveer één stap, af en toe moet Python alles naar een grotere plek kopiëren (vwo-opdracht 6). Keten achteraan: 1000 knopen bekijken, een nieuwe knoop, één wijzer: 1002.
+Achteraan: Python doet append in ongeveer één stap. Af en toe moet Python alles naar een grotere plek kopiëren (vwo-opdracht 6). Keten achteraan: 1000 knopen bekijken, een nieuwe knoop, één wijzer: 1002.
 Dit is het moment van eindterm B2: wie wint, hangt af van de taak. Er is geen beste structuur, er is een beste structuur voor deze taak.
 -->
 
@@ -277,7 +277,7 @@ clicks: 1
 CONTROLE 3 (0:28 tot 0:29), doel 2. Wisbordjes, tegelijk omhoog. Dit is de verdubbelproef van B1.7 op een nieuwe situatie.
 Goed is D: n + 1 stappen, dus bij 2000 namen is het 2001. Het werk groeit lineair: twee keer zoveel namen, ongeveer twee keer zoveel stappen.
 Wie A kiest, denkt "er komt één stap bij" zoals bij binair zoeken. Wie B kiest, denkt dat het gelijk blijft (dat geldt voor de keten, niet voor de rij). Wie C kiest, denkt kwadratisch.
-Minder dan 80% goed: teken een rij van 4 en een rij van 8 op het bord en tel de verplaatsingen.
+Heeft minder dan 80% het goed, dan teken ik een rij van 4 en een rij van 8 op het bord en tellen we de verplaatsingen.
 -->
 
 ---
@@ -321,9 +321,9 @@ Opdracht 1c: rij 1, keten 7.
 BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:36). Telregels staan bovenaan het werkblad.
 Opdracht 1a, ik doe: bij de rij is het één stap, bij de keten vier (Sam, Noor, Daan, Eva). Ik zeg het hardop en teken de pijlen.
 Opdracht 1b, wij doen: in tweetallen, twee minuten. Rij 6 (vijf verplaatsingen en Yara neerzetten), keten 2.
-Opdracht 1c, jij doet: alleen. Na twee minuten op het wisbordje: rij en keten (controle 5). Pas dan klikken. Rij 1 (er is nog een leeg vakje), keten 7 (vijf knopen bekijken, een nieuwe knoop, de wijzer van Lars).
+Opdracht 1c, jij doet: alleen. Na twee minuten schrijft de klas rij en keten op het wisbordje (controle 5). Pas daarna klik ik. Rij 1 (er is nog een leeg vakje), keten 7 (vijf knopen bekijken, een nieuwe knoop, de wijzer van Lars).
 Wie bij de keten 2 schrijft, vergeet dat je eerst het einde moet vinden. Wie 5 of 6 schrijft, bekijkt de knopen wel, maar vergeet de nieuwe knoop of de wijzer van Lars.
-Minder dan 80% goed: opdracht 1c samen op het bord uitschrijven voor het zelfstandig werken begint.
+Heeft minder dan 80% het goed, dan schrijven we opdracht 1c samen op het bord uit voordat het zelfstandig werken begint.
 -->
 
 ---
@@ -344,9 +344,9 @@ Klaar? Opdracht 7. Ik kijk mee.
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 3, 4 en 5 goed gingen. Ging controle 5 slecht: eerst opdracht 1c klassikaal, en opdracht 3 wordt voor havo huiswerk.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Ik begin pas als controle 3, 4 en 5 goed gingen. Ging controle 5 slecht, dan doe ik eerst opdracht 1c klassikaal en wordt opdracht 3 voor havo huiswerk.
 Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7, met computer).
-Wie bij controle 3, 4 of 5 onder de balk zat, werkt eerst met mij aan opdracht 2a, de makkelijkste. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Wie bij controle 3, 4 of 5 onder de 80% zat, werkt eerst met mij aan opdracht 2a, de makkelijkste. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Tijdsindeling: opdracht 2 duurt 4 minuten, opdracht 3 duurt 3 minuten en opdracht 4a 3 minuten (havo). Vwo: opdracht 2 duurt 3 minuten, opdracht 3 duurt 2 minuten en 5a en 5b samen 5 minuten.
 Ik loop eerst langs de leerlingen die bij controle 2 of 3 twijfelden. Opdracht 4b is huiswerk, voor vwo ook 4a en 6. Opdracht 5c is extra. Opdracht 7 heeft een computer nodig.
 -->

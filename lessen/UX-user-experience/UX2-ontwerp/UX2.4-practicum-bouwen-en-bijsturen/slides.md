@@ -30,10 +30,10 @@ Uit UX2.3. Schrijf de letter op je wisbordje.
 <Keuze :opties="['Een onbereikbaar scherm', 'Een toestand', 'Een doodlopende knop', 'Een persona']" :goed="2" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit UX2.3. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit UX2.3. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is C. Wie A kiest, haalt de twee fouten door elkaar: onbereikbaar is een scherm zonder knop die ernaar wijst. Wie B kiest, denkt aan het scherm mislukt uit UX2.3 (een toestand van de app); wie D kiest, kijkt naar iets uit UX2.1.
 Terwijl ze schrijven, loop ik langs en teken ik mijlpaal 2 af bij wie die nog niet had (schermenlijst klopt).
-Ophaalvraag uit een eerdere unit, mondeling (UX1.2): "Een melding laat je je schuldig voelen. Is dat een effect op denken, doen of voelen?" Voelen (affectief). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie dit niet weet, kent de drie soorten effect nog niet goed; dan herhaal ik ze kort bij slide 6, klik 4.
+Ophaalvraag uit een eerdere les, mondeling (UX1.2): "Een melding laat je je schuldig voelen. Is dat een effect op denken, doen of voelen?" Voelen (affectief). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie dit niet weet, kent de drie soorten effect nog niet goed; dan herhaal ik ze kort bij slide 6, klik 4.
 Brug: "Een prototype dat klopt, is nog niet een prototype dat werkt voor een ander. Dat testen we vandaag."
 -->
 
@@ -43,12 +43,12 @@ clicks: 3
 
 # Hoeveel tikken heeft een nieuwe tester nodig?
 
-Ik als maker: 3. Schrijf jouw voorspelling voor een tester die het nooit zag.
+Ik als maker: 3. Schrijf je voorspelling op voor een tester die de app nog nooit zag.
 
 <Tikpad fase="sporen" />
 
 <!--
-ONTDEKKEN (0:03 tot 0:06). Prototype van Noor uit UX2.3: start, tijd, gegevens, klaar. Ik als maker tik in 3: Afspraak maken, Woensdag 16:00, Bevestig. Eerst voorspellen op het wisbordje: hoeveel tikken heeft een tester nodig die het nooit zag? Ik tel de verdeling op het bord. Daarna pas klikken.
+ONTDEKKEN (0:03 tot 0:06). Prototype van Noor uit UX2.3: start, tijd, gegevens, klaar. Ik als maker tik in 3: Afspraak maken, Woensdag 16:00, Bevestig. Eerst voorspellen op het wisbordje: hoeveel tikken heeft een tester nodig die het nooit zag? Ik tel de verdeling op het bord. Pas daarna klik ik.
 Klik 1: tikken 1 en 2. De tweede (geel) is een tik op de titel: er gebeurt niets. Klik 2: tikken 3 en 4. De vierde is Andere tijd kiezen op het scherm gegevens. Klik 3: tikken 5 en 6 en de samenvatting: 6 tikken, 3 nodig. Dit is een verzonnen test.
 Vragen die helpen zonder te verklappen: "Waarom 6 en niet 3?", "Waar zitten de gele cirkels?", "Wat zei de tester volgens jou op dat moment?"
 Waarop de klas let: de gele cirkels. Een leerling verklaart waarom het er zes zijn en geen drie.
@@ -74,14 +74,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Afnemen: tikken, plek, uitspraak, gevoel noteren
-- Kiezen: probleem en verwachting als getal
-- Uitleggen: waarom één wijziging per versie
+- Noteren bij een test: tikken, plek, uitspraak, gevoel
+- Een probleem kiezen en een getal verwachten
+- Uitleggen waarom één wijziging per versie
 
 </Stagger>
 
 <!--
-DOELEN (0:07 tot 0:08). Eén klik per doel.
+DOELEN (0:07 tot 0:08). Ik klik per doel.
 Waarom dit ertoe doet: een prototype dat alleen jij kunt gebruiken, zegt niets. Met één tester, één taak en één wijziging per keer leer je wat het ontwerp doet, en je kunt het later verantwoorden in UX2.5. Dat is eindterm P2 (ontwerpbeslissingen verantwoorden) met P1 (het effect dat je verwacht).
 Elk doel heeft een werkwoord en een criterium (Je laat het zien door …). Doel 1 controleer ik op slide 7 en 12, doel 3 op slide 9, doel 2 en 3 ook in het exit-ticket.
 -->
@@ -102,7 +102,7 @@ Klik 1: "Ik tel de tikken en weet hoeveel er nodig waren. Zes, drie nodig. Het v
 Klik 2: "Waar zocht hij? Ik schrijf op wat ik zie: hij tikte op Andere tijd kiezen. Geen oordeel als 'dom'."
 Klik 3: "Wat zei hij? Ik laat hem hardop denken. Als hij vraagt wat hij moet doen, antwoord ik niet; ik schrijf op wat hij vroeg."
 Klik 4: "Achteraf vraag ik: hoe voelde dit, van 1 tot 5? Vergelijk met het cijfer uit de reis. Dat zegt of het dalpunt is opgelost."
-Wat niet: geen statistiek, één tester is geen bewijs. Dat zeg ik hardop: dit is een eerste signaal.
+Statistiek doe ik niet: één tester is geen bewijs. Dat zeg ik hardop: dit is een eerste signaal.
 Waarop de klas let: wat ik wel en niet opschrijf. Een leerling verklaart waarom ik de tester niet zeg waar hij moet tikken.
 Verbinding: klik 1 en 4 zijn het meetteken en het dalpunt uit de reis van UX2.2.
 -->
@@ -118,7 +118,7 @@ clicks: 1
 <!--
 CONTROLE 1 (0:11 tot 0:12). Doel 1. Wisbordjes, tegelijk omhoog.
 Goed is B. Wie A of C kiest, helpt: dan merk je nooit dat de knop niet te vinden is. Wie D kiest, geeft de taak opnieuw; als de taak niet duidelijk is, is dat een probleem van de taak, niet van de tester. Dat noteer je ook.
-Als het tegenvalt: slide 6 klik 3 herhalen: de vraag van de tester is een waarneming.
+Valt het tegen, dan herhaal ik slide 6 klik 3: de vraag van de tester is een waarneming.
 -->
 
 ---
@@ -130,12 +130,12 @@ clicks: 3
 <Tikpad fase="versies" />
 
 <!--
-UITLEG STAP 2 en VOORDOEN (0:12 tot 0:14). Eén nieuw idee: per versie één wijziging, met een verwachting in een getal. Eerst voorspellen: "Wat verandert er als ik dit link maak?"
+UITLEG STAP 2 en VOORDOEN (0:12 tot 0:14). Eén nieuw idee: per versie één wijziging, met een verwachting in een getal. Eerst voorspellen: "Wat verandert er als ik hier een link van maak?"
 Hardop denken:
 Klik 1: "Het grootste probleem zit bij Andere tijd kiezen. Mijn ene wijziging: een klein tekstlinkje in plaats van een knop. Ik bewaar eerst versie 1 en verander alleen de kopie."
 Klik 2: "Mijn verwachting: 3 tikken. Ik schrijf het op voor de test. Anders kan ik achteraf altijd zeggen dat ik het wist."
 Klik 3: "De uitslag: 4 tikken. De verwachting klopte niet: de tik op de titel is gebleven. Dat is geen mislukking: ik heb een nieuw probleem gevonden, en het eerste is weg. In UX2.5 schrijf ik hier iets over."
-Wat niet: nog niet twee dingen tegelijk veranderen. Dan weet je niet welke wijziging hielp.
+Twee dingen tegelijk veranderen doe ik niet: dan weet je niet welke wijziging hielp.
 Waarop de klas let: het aantal tikken in versie 2. Een leerling verklaart waarom het er vier zijn en niet drie.
 -->
 
@@ -152,7 +152,7 @@ Versie 1 had er 6. Wat weet je?
 <!--
 CONTROLE 2 (0:14 tot 0:15). Doel 3. Wisbordjes, tegelijk omhoog.
 Goed is D. Wie A kiest, neemt aan dat beide hielpen: een van de twee kan ook niets doen of schaden. Wie B kiest, legt de schuld buiten het ontwerp. Wie C kiest, draait het getal om: 4 is minder dan 6.
-Als het tegenvalt: slide 8 klik 1 en 2 samen herhalen: één wijziging, dan ligt het verschil aan die ene wijziging.
+Valt het tegen, dan herhalen we slide 8 klik 1 en 2 samen: bij één wijziging ligt het verschil aan die ene wijziging.
 -->
 
 ---
@@ -170,14 +170,14 @@ Rooster: bouwen 11 minuten, testen 9, bijsturen 8. Ik zeg de overgangen hardop e
 
 # Bouw versie 1 af
 
-- Maak versie 1 af, bewaar als v1
+- Maak versie 1 af en bewaar hem als v1
 - Tweetal; eerste twee minuten zonder hulp
 - Vast? Hulpkaart, dan buur, dan ik
 - Laat mij mijlpaal 3 aftekenen
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Havo minstens vijf schermen, vwo zes. Klaar? Is je meetteken telbaar?
+Havo: minstens vijf schermen, vwo: zes. Klaar? Check of je meetteken telbaar is.
 
 </div>
 
@@ -186,12 +186,12 @@ Havo minstens vijf schermen, vwo zes. Klaar? Is je meetteken telbaar?
 <!--
 PRACTICUM A: BOUWEN (0:16 tot 0:27). Werkblad opdracht 1. Tweetallen werken in hun bestand uit UX2.3. Opstarten en bestand terugvinden: reken op 2 minuten.
 Ik zeg de zes punten: wat (versie 1 afmaken, per niveau), hoe (tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer, 11 minuten), hulp (hulpkaart, buur, ik), het werk (ik teken mijlpaal 3 af; wat niet af is, is huiswerk) en klaar (is het meetteken telbaar). Elke knop leidt ergens heen en elk scherm is bereikbaar: dat zijn de twee controlevragen uit UX2.3.
-Onder de balk bij controle 2 of 3? Dan werk ik eerst met die tweetallen aan de taakkaart en het bewaren als v1. Ik vraag tijdens het rondlopen: "Hoe controleer je dat elke knop ergens heen leidt?"
+Zit een tweetal bij controle 2 of 3 onder de 80%? Dan werk ik eerst met dat tweetal aan de taakkaart en het bewaren als v1. Ik vraag tijdens het rondlopen: "Hoe controleer je dat elke knop ergens heen leidt?"
 Havo: minstens vijf schermen, een scherm voor mislukt, de twee controlevragen goed (schermenlijst uit UX2.3), bewaard als v1 (een kopie die niet meer verandert). Vwo: minstens zes schermen, ook een scherm voor mislukt, padcheck.py gedraaid (wie opdracht 7 van UX2.3 niet deed, draait het nu).
 Taakkaart: in de laatste twee minuten schrijft elk tweetal één zin uit het scenario zonder aanwijzing (werkblad opdracht 2). Controle 3 toetst die zin.
 Ik loop eerst langs de tweetallen die in UX2.3 niet af waren. Mijlpaal 3 teken ik af zodra een tweetal klaar is: ze tikken de hele taak voor mij. Dat kost ongeveer een halve minuut per tweetal.
 Wie klaar is, kijkt of het meetteken uit UX2.2 telbaar is in het prototype.
-Wat als het tegenvalt: wie na 8 minuten nog geen vijf schermen heeft, test met wat er is (minstens de route van de taak); versie 1 maakt hij thuis af.
+Valt het tegen, dan geldt: wie na 8 minuten nog geen vijf schermen heeft, test met wat er is (minstens de route van de taak) en maakt versie 1 thuis af.
 -->
 
 ---
@@ -205,7 +205,7 @@ clicks: 1
 <!--
 CONTROLE 3 (0:27 tot 0:28). Doel 1. Wisbordjes, tegelijk omhoog.
 Goed is C: een taak uit het scenario, zonder aanwijzing. Wie A kiest, noemt de knop al. Wie B kiest, vraagt een mening en geen gedrag. Wie D kiest, geeft de weg door het prototype.
-Als het tegenvalt: de taak uit het scenario van elk tweetal klassikaal herschrijven. Tweetallen die twijfelen, schrijven hem op hun werkblad en laten hem door mij lezen.
+Valt het tegen, dan schrijven we de taak uit het scenario van elk tweetal klassikaal opnieuw. Tweetallen die twijfelen, schrijven de taak op hun werkblad en laten mij die lezen.
 -->
 
 ---
@@ -214,7 +214,7 @@ Als het tegenvalt: de taak uit het scenario van elk tweetal klassikaal herschrij
 
 - Vier minuten per test, dan wisselen
 - De tester kent het prototype niet
-- Eén telt tikken, één noteert zijn zinnen
+- Eén telt tikken, de ander noteert
 - Niemand helpt de tester
 
 <Timer :minuten="9" />
@@ -222,7 +222,7 @@ Als het tegenvalt: de taak uit het scenario van elk tweetal klassikaal herschrij
 <!--
 PRACTICUM B: TESTEN (0:28 tot 0:37). Werkblad opdracht 2 (testnotitie). Groepen van vier. Ronde 1 (4 minuten): iemand van tweetal 2 test het prototype van tweetal 1; tweetal 1 zwijgt. Eén van tweetal 1 telt de tikken en noteert waar hij zoekt, de ander noteert wat de tester zegt. Na de taak vraagt de notulist: "Hoe voelde dit, van 1 tot 5?" Dan 1 minuut wisselen. Ronde 2 (4 minuten): andersom, met een andere tester uit tweetal 1.
 De taak staat op de kaart van de tester (uit het scenario, zonder aanwijzing). Ik zeg: "Doe alsof je dit nog nooit zag."
-Ik loop rond en zwijg ook zelf. Wie de tester helpt, krijg ik te horen. Mijlpaal 4 (test gedaan: de notitie is ingevuld) teken ik af bij de tweetallen die klaar zijn.
+Ik loop rond en zwijg ook zelf. Ik hoor het als iemand de tester helpt. Mijlpaal 4 (test gedaan: de notitie is ingevuld) teken ik af bij de tweetallen die klaar zijn.
 Vwo: een tweede tester doet het thuis of in de pauze (niet in de les; zie het lesplan).
 -->
 
@@ -248,8 +248,8 @@ Mijlpaal 4 en 5 teken ik af. Wat niet af is, is huiswerk van 10 minuten (versie 
 # Exit-ticket
 
 1. Waarom zwijg je als de tester vastloopt?
-2. Test: 7 tikken, 3 nodig. Meetteken?
-3. A kostte 1 extra tik, B 3. Wat eerst?
+2. Een test: 7 tikken, 3 nodig. Wat is het meetteken?
+3. A kostte 1 extra tik, B kostte er 3. Wat pak je eerst aan?
 4. Versie 2: wat verander je, wat verwacht je?
 
 Achterkant: wat snap je nog niet?

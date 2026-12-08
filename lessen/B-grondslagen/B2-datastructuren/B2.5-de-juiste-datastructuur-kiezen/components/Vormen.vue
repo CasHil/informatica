@@ -14,10 +14,10 @@ const onthuld = computed(() => ($clicks.value ?? 0) >= props.at)
 const tegels = [
   { zin: 'Dingen in een vaste volgorde', naam: 'Lijst', plaatje: 'rij' },
   { zin: 'Een naam met een waarde erbij', naam: 'Dictionary', plaatje: 'paren' },
-  { zin: 'Alleen de laatste erbij of eraf', naam: 'Stapel', plaatje: 'stapel' },
+  { zin: 'Wie als laatste komt, gaat eerst weg', naam: 'Stapel', plaatje: 'stapel' },
   { zin: 'Wie het eerst komt, gaat eerst', naam: 'Wachtrij', plaatje: 'rijtje' },
   { zin: 'Mappen met mappen erin', naam: 'Boom', plaatje: 'boom' },
-  { zin: 'Wie hangt met wie samen', naam: 'Graaf', plaatje: 'graaf' },
+  { zin: 'Wie is met wie verbonden', naam: 'Graaf', plaatje: 'graaf' },
 ]
 </script>
 

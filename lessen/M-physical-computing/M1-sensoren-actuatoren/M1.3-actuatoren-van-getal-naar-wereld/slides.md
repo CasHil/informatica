@@ -33,11 +33,11 @@ print(procent)
 
 <!--
 VOORKENNIS (0:00 tot 0:04). Ophalen uit M1.2: omrekenen van de ruwe waarde naar procent. Dit is een traceervraag.
-Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna klikken.
+Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed: C. 767 * 100 / 1023 = 74,98, afgerond 75. Wie B kiest, neemt het midden van de schaal.
 Wie dit niet kan nalopen, rekent straks de dimmer ook niet goed om: bij het voordoen doe ik dan eerst één rekenstap extra op het bord.
 Vraag mondeling, uit D1.8: "Welke getallen geeft range(3)?" (0, 1 en 2). Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Dat heb ik bij opdracht 2b nodig.
-Vervolgvraag mondeling: "En andersom: de sensor is een lamp, ik wil 75 procent. Welk getal zou dat zijn?" Laat de klas gokken. Dat is de les van vandaag, de andere kant op.
+Vervolgvraag mondeling: "En andersom: de sensor is een lamp, ik wil 75 procent. Welk getal zou dat zijn?" Ik laat de klas gokken. Dat is de les van vandaag, de andere kant op.
 -->
 
 ---
@@ -49,9 +49,9 @@ layout: statement
 De schakelaar kent alleen aan en uit.
 
 <!--
-ONTDEKKEN (0:04 tot 0:06). Zeg nog niets over snelheid of PWM.
-Tweetallen, 1 minuut, op papier of in het hoofd: "Je hebt een lamp en een schakelaar. De schakelaar kent alleen aan en uit. Hoe laat je de lamp half zo fel branden?"
-Verzamel twee of drie ideeën op het bord: een tweede lamp, een gloeilamp met weerstand, "heel snel knipperen". Beoordeel ze niet.
+ONTDEKKEN (0:04 tot 0:06). Ik zeg nog niets over snelheid of PWM.
+De klas denkt één minuut na in tweetallen, op papier of in het hoofd: "Je hebt een lamp en een schakelaar. De schakelaar kent alleen aan en uit. Hoe laat je de lamp half zo fel branden?"
+Ik verzamel twee of drie ideeën op het bord: een tweede lamp, een gloeilamp met weerstand, "heel snel knipperen". Ik beoordeel ze niet.
 -->
 
 ---
@@ -61,11 +61,11 @@ Verzamel twee of drie ideeën op het bord: een tweede lamp, een gloeilamp met we
 <Pwm />
 
 <!--
-ONTDEKKEN (0:06 tot 0:11). Bedien deze slide in het venster dat de klas ziet. Eerst voorspellen: "Wat zie je als het lampje de helft van de tijd aan is, heel snel?"
-Zet de knop op Vertraagd en de schuif op 50: de klas ziet knipperen en het signaal erboven (hoog is aan). Zet op Echt snel: de lamp lijkt half zo fel. Verander de schuif naar 25 en 75: het blijft kloppen.
+ONTDEKKEN (0:06 tot 0:11). Bedien deze slide in het venster dat de klas ziet. Eerst voorspelt de klas: "Wat zie je als het lampje de helft van de tijd aan is, heel snel?"
+Ik zet de knop op Vertraagd en de schuif op 50. De klas ziet het knipperen en het signaal erboven (hoog is aan). Dan zet ik de knop op Echt snel: de lamp lijkt half zo fel. Daarna zet ik de schuif op 25 en 75: het blijft kloppen.
 De klas let op het signaal erboven en op de lamp. Een leerling verklaart wat het oog doet.
-Vraag: "Wat doet je oog hier?" (het neemt het gemiddelde.) "Wat verandert er als de lamp een deel van de tijd langer aan is?"
-Noem het signaal nog niet bij zijn naam.
+Ik vraag: "Wat doet je oog hier?" (het neemt het gemiddelde.) "Wat verandert er als de lamp een deel van de tijd langer aan is?"
+Ik noem het signaal nog niet bij zijn naam.
 -->
 
 ---
@@ -96,7 +96,7 @@ clicks: 3
 <!--
 DOELEN (0:11 tot 0:12). Ik noem ze na de ontdekking.
 Waarom dit ertoe doet: een computer kent alleen getallen. Om iets in de wereld te laten gebeuren, zet je een getal om in licht, geluid of beweging. Dat is de andere helft van de keten van M1.1.
-Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
+Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria; ik kom er bij het exit-ticket op terug.
 Doel 1 wordt gecontroleerd bij controle 1, doel 2 bij controle 2 en in het exit-ticket, doel 3 bij controle 3 en 4. Alle drie zitten ook in het exit-ticket.
 -->
 
@@ -121,8 +121,8 @@ Klik 0: "Dit zijn drie opdrachten, van boven naar beneden."
 Klik 1: "write_digital(1): pin1 aan. Digitaal, net als de knop in M1.2: twee waarden."
 Klik 2: "sleep(2000): twee seconden wachten. De pin blijft intussen aan: een pin onthoudt zijn stand tot je hem verandert."
 Klik 3: "write_digital(0): pin1 uit."
-Zeg: "Denk aan het display in M1.1: een lampje blijft aan tot het programma iets anders zegt."
-Veiligheid: een pin geeft weinig stroom. Een motor of een grote lamp hoort via een driverbordje of een transistor. Sluit nooit zelf iets aan zonder dat de docent het heeft gezien. Bron: micro:bit developer documentation, Edge connector and pinout.
+Ik zeg: "Denk aan het display in M1.1: een lampje blijft aan tot het programma iets anders zegt."
+Veiligheid: een pin geeft weinig stroom. Een motor of een grote lamp hoort via een driverbordje of een transistor. Leerlingen sluiten nooit zelf iets aan zonder dat ik het heb gezien. Bron: micro:bit developer documentation, Edge connector and pinout.
 Wat er niet bij komt: hoe het ledje of de zoemer werkt, en weerstanden.
 -->
 
@@ -135,10 +135,10 @@ clicks: 1
 <Keuze :opties="['aan, uit, wacht 2 s', 'wacht 2 s, aan, uit', 'uit, wacht 2 s, aan', 'aan, wacht 2 s, uit']" :goed="3" />
 
 <!--
-CONTROLE 1 (0:15 tot 0:16). Doel 1. Wisbordjes, tegelijk omhoog.
+CONTROLE 1 (0:15 tot 0:16). Doel 1. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: D. Eerst aan, dan wachten terwijl hij aan blijft, dan uit.
 Wie A kiest, schakelt aan en direct uit: de lamp brandt niet merkbaar. Wie B kiest, wacht voordat er iets gebeurt. Wie C kiest, begint met uit.
-Minder dan 80% goed: slide 7, klik voor klik, en de klas laat met de arm zien wat de pin doet.
+Heeft minder dan 80% het goed, dan laat ik slide 7 nog eens zien, klik voor klik. De klas laat met de arm zien wat de pin doet.
 -->
 
 ---
@@ -164,9 +164,9 @@ clicks: 4
 
 <!--
 UITLEG stap 2 (0:16 tot 0:20). Eén nieuw idee: write_analog(waarde) schakelt snel aan en uit; de waarde bepaalt hoe lang hij aan is. Dezelfde schaal als read_analog in M1.2.
-Eerst voorspellen: de klas schrijft op wat bij 256 en bij 512 hoort. Dan klikken, rij voor rij.
+Eerst voorspelt de klas: ze schrijft op wat bij 256 en bij 512 hoort. Dan klik ik, rij voor rij.
 Klik 1: 0 is nooit aan. Klik 2: 256 is een kwart van 1023, dus een kwart van de tijd aan. Klik 3: 512 is de helft. Klik 4: 1023 is altijd aan.
-Zeg: "Het is dezelfde schaal als de sensor, maar nu de andere kant op: van procent naar waarde. Waarde is procent keer 1023 gedeeld door 100."
+Ik zeg: "Het is dezelfde schaal als de sensor, maar nu de andere kant op: van procent naar waarde. Waarde is procent keer 1023 gedeeld door 100."
 Wat er niet bij komt: de snelheid van het schakelen (standaard 20 milliseconden per periode; nakijken, zie lesplan Materiaal) en de eigenschap van servo's.
 -->
 
@@ -182,7 +182,7 @@ clicks: 1
 CONTROLE 2 (0:20 tot 0:22). Doel 2.
 Goed: B. 75 * 1023 / 100 = 767,25, afgerond 767.
 Wie A kiest, schrijft het percentage zelf als waarde: dat is 7 procent van de schaal. Wie C kiest, denkt dat 1000 het maximum is. Wie D kiest, neemt het maximum.
-Minder dan 80% goed: slide 9 nog een keer en reken 25% en 50% samen na.
+Heeft minder dan 80% het goed, dan laat ik slide 9 nog een keer zien en rekenen we 25% en 50% samen na.
 -->
 
 ---
@@ -198,8 +198,8 @@ const programma = (inv) => ({ pin1: Math.round((255 - inv.licht) * 1023 / 255) }
 
 <!--
 UITLEG stap 3, deel 1 (0:22 tot 0:25). Bedien deze slide in het venster dat de klas ziet. Eén nieuw idee: van sensor naar actuator met een omrekening ertussen.
-Eerst voorspellen: "Het wordt donker. Wat moet de lamp doen?" (feller). De klas let op de balk bij licht 0 en bij licht 255. Schuif het licht omlaag en omhoog; laat de klas zeggen wat de balk doet en een leerling verklaren waarom het omgekeerd gaat.
-Vraag: "Bij licht 255 is de balk leeg, bij licht 0 vol. Welke formule hoort daarbij?" Laat ze zoeken voor de volgende slide.
+Eerst voorspelt de klas: "Het wordt donker. Wat moet de lamp doen?" (feller). De klas let op de balk bij licht 0 en bij licht 255. Ik schuif het licht omlaag en omhoog. De klas zegt wat de balk doet en een leerling verklaart waarom het omgekeerd gaat.
+Ik vraag: "Bij licht 255 is de balk leeg, bij licht 0 vol. Welke formule hoort daarbij?" Ik laat ze zoeken voordat we naar de volgende slide gaan.
 Dit is een dimmer die de lamp feller maakt in het donker: de keten van M1.1 met een omrekening ertussen.
 -->
 
@@ -207,7 +207,7 @@ Dit is een dimmer die de lamp feller maakt in het donker: de keten van M1.1 met 
 clicks: 4
 ---
 
-# Van lichtwaarde naar pin-waarde
+# Van lichtwaarde naar pinwaarde
 
 <script setup>
 const code = `licht = display.read_light_level()
@@ -231,7 +231,7 @@ Klik 1: "De sensor geeft 51 van maximaal 255. Dat is vrij donker."
 Klik 2: "De lamp moet feller worden als het donkerder wordt. Dus ik draai het om: 255 min 51 is 204. Dat is hoe donker het is."
 Klik 3: "Nu van de schaal van de sensor naar de schaal van de pin: keer 1023, gedeeld door 255. 204 keer 1023 gedeeld door 255 is 818,4. Afronden: 818."
 Klik 4: "Dat getal gaat naar de pin. 818 van 1023 is 80 procent: een donkere kamer geeft een felle lamp."
-Zeg: "Het patroon: eerst omdraaien als het omgekeerd moet, dan keer het nieuwe maximum, gedeeld door het oude maximum."
+Ik zeg: "Het patroon: eerst omdraaien als het omgekeerd moet, dan keer het nieuwe maximum, gedeeld door het oude maximum."
 Wat er niet bij komt: een nette functie (werkblad, opdracht 4) en ruis (M1.4).
 -->
 
@@ -244,10 +244,10 @@ clicks: 1
 <Keuze :opties="['0', '255', '818', '1023']" :goed="0" />
 
 <!--
-CONTROLE 3 (0:29 tot 0:30). Doel 3. Wisbordjes, tegelijk omhoog.
+CONTROLE 3 (0:29 tot 0:30). Doel 3. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: A. donker = 255 - 255 = 0, dus waarde = 0: de lamp is uit bij het felste licht.
 Wie D kiest, draait de richting om (licht is 0). Wie B kiest, schrijft het licht door zonder om te rekenen. Wie C kiest, rekent met 51 van de vorige slide.
-Minder dan 80% goed: slide 12, klik 2, met de getallen 255 en 0.
+Heeft minder dan 80% het goed, dan laat ik slide 12 nog eens zien, bij klik 2, met de getallen 255 en 0.
 -->
 
 ---
@@ -271,7 +271,7 @@ class: cols-2-slide
 
 **Jij doet**
 
-Werkblad opdracht 1: wat schrijft jouw programma naar de pin als het licht 128 is?
+Werkblad, opdracht 1: wat schrijft jouw programma naar de pin als het licht 128 is?
 
 Schrijf het getal op je wisbordje.
 
@@ -280,46 +280,46 @@ Schrijf het getal op je wisbordje.
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:36). Ik doe: ik zet de vier regels van slide 12 in een while True-lus met sleep(200) en start hem. Op de micro:bit: ledje op pin1 als dat aangesloten is; anders zie je alleen de waarde in de uitvoer als je print(waarde) toevoegt. In de simulatie staat er een regel in de uitvoer: "pin1: analoog 818 van 1023 (80%)".
-Wij doen: één tweetal bedenkt een licht en voorspelt de waarde. Jij doet: iedereen schrijft de waarde bij licht 128 op het wisbordje, op mijn teken omhoog.
+Wij doen: één tweetal bedenkt een licht en voorspelt de waarde. Jij doet: iedereen schrijft de waarde bij licht 128 op het wisbordje en houdt het op mijn teken omhoog.
 Goed: 509. donker = 255 - 128 = 127, 127 * 1023 / 255 = 509,49, afgerond 509. Wie 513 of 514 schrijft, rekent met 128 in plaats van 127: de min is verkeerd gelezen. Wie 512 schrijft, neemt het midden van de pinschaal en rekent niet om.
-Alleen verder als ongeveer 80% het goed heeft.
+Ik ga pas verder als ongeveer 80% het goed heeft.
 -->
 
 ---
 
-# Nu jij: werkblad verder
+# Werk nu zelf verder
 
 - Iedereen: opdracht 1 tot en met 4
-- Thuis: havo 5, vwo 6
-- Eerste twee minuten: geen hulp
+- Thuis: havo opdracht 5, vwo opdracht 6
+- De eerste twee minuten zonder hulp
 - Vast? Hulpkaart, dan buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 5 of 6. Ik kijk mee.
+Klaar? Maak opdracht 5 of 6. Ik kijk mee.
 
 </div>
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 4 goed ging.
-Budget: opdracht 1 (waarde berekenen, op papier) 2 minuten; opdracht 2 (aan, wacht, uit; programmeren) 3 minuten; opdracht 3 (percentages naar waarden, rekenen) 2 minuten; opdracht 4 (de dimmer als functie, Python) 3 minuten; opdracht 5 en 6 zijn huiswerk of extra.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 goed ging.
+Tijdsindeling: opdracht 1 (waarde berekenen, op papier) 2 minuten; opdracht 2 (aan, wacht, uit; programmeren) 3 minuten; opdracht 3 (percentages naar waarden, rekenen) 2 minuten; opdracht 4 (de dimmer als functie, Python) 3 minuten; opdracht 5 en 6 zijn huiswerk of extra.
 Ik zeg de zes punten: wat (opdracht 1 tot en met 4, thuis 5 of 6), hoe (alleen; 2 en 4c met je buur; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is doe je thuis) en klaar (opdracht 5 of 6).
-Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 1.
+Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 1.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Wat doet `pin1.write_digital(0)`?
 2. Welke waarde geeft 25% met `write_analog`? Hoe lang staat de pin dan aan?
 3. Het licht is 100. Wat schrijft de dimmer naar de pin?
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:46 tot 0:50). De klas schrijft de antwoorden op een briefje met naam erop en levert het in bij de deur.
 Antwoorden: 1 (doel 1) pin1 gaat uit (of: zet de spanning uit). 2 (doel 2) 256 (25 * 1023 / 100 = 255,75, dus 256), en een kwart van de tijd aan. 3 (doel 3) donker = 155, 155 * 1023 / 255 = 621,8, dus 622.
 Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 3, dan begint M1.4 met één omrekenvoorbeeld. Is het bij vraag 2 minder dan 80%, dan begint M1.4 met één opgave: 50% van 1023 is welk getal?
 -->

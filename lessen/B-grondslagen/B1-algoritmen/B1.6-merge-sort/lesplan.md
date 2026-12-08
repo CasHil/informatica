@@ -98,7 +98,7 @@ Bewust niet in deze les: de recursieve functie in de les zelf (vwo krijgt hem in
 
 ## Voordoen (hardop denken)
 
-**Slide 6, 4 minuten.** Links is 4 9 12 20, rechts is 3 7 15 18. Eén klik per stap. Elke stap zeg ik dezelfde twee zinnen, zodat de leerlingen het patroon horen: "Welke twee getallen wijzen i en j aan?" en "De kleinste gaat erachter, en die wijzer schuift een plek op."
+**Slide 6, 4 minuten.** Links is 4 9 12 20, rechts is 3 7 15 18. Eén klik per stap. Elke stap zeg ik dezelfde twee zinnen, zodat de leerlingen het patroon horen: "Welke twee getallen wijzen i en j aan?" en "De kleinste zet ik erachter, en die wijzer schuift een plek op."
 
 | Klik | Wat ik zeg |
 | --- | --- |
@@ -114,7 +114,7 @@ Bewust niet in deze les: de recursieve functie in de les zelf (vwo krijgt hem in
 
 Waarop de klas let: de twee wijzers. Na klik 8 verklaart een leerling waarom de 20 er zonder vergelijken achter gaat. Daarna: "Kan het meer dan zeven zijn?" Nee: elke vergelijking zet één getal in de uitkomst, en het laatste getal gaat er altijd zonder vergelijking achter. "Hoogstens één minder dan het aantal getallen."
 
-**Slide 10, 5 minuten: merge sort als ruit.** De rij 6 2 8 4 7 1 5 3. Eerst voorspellen, dan klikken. Waarop de klas let: de rijtjes in het midden en onderaan. Na klik 3 verklaart een leerling waarom het splitsen niet naar de getallen kijkt. Ik zeg: "Bovenaan door elkaar, in het midden losse kaarten, onderaan gesorteerd. Splitsen gaat naar beneden, samenvoegen ook, maar dan worden de rijtjes weer langer."
+**Slide 10, 5 minuten: merge sort als ruit.** De rij 6 2 8 4 7 1 5 3. De klas voorspelt eerst, daarna klik ik. Waarop de klas let: de rijtjes in het midden en onderaan. Na klik 3 verklaart een leerling waarom het splitsen niet naar de getallen kijkt. Ik zeg: "Bovenaan door elkaar, in het midden losse kaarten, onderaan gesorteerd. Splitsen gaat naar beneden, samenvoegen ook, maar dan worden de rijtjes weer langer."
 
 | Klik | Wat ik zeg |
 | --- | --- |

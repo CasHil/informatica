@@ -205,7 +205,7 @@ Wie bij moment 5 of 6 fout had, werkt de eerste minuten met mij aan opdracht 3a 
 3. Wat is het verschil tussen print en return? (doel 3)
 4. Wat snap je nog niet?
 
-Na de les noteer ik per antwoord het percentage. Vraag 1: `return` … %, `print` … %, anders … %. Vraag 2: 7 … %, 6 … %, anders … %. Vraag 3: goed … %, fout … %. Is minder dan 80% goed bij vraag 1 of 3, dan geef ik aan het begin van D1.12 bij de ophaalvraag op slide 2 extra tijd: een leerling zegt het verschil tussen `print` en `return` in één zin en ik zet opdracht 2c van D1.11 op het bord.
+Na de les noteer ik per antwoord het percentage. Vraag 1: `return` … %, `print` … %, anders … %. Vraag 2: 7 … %, 6 … %, anders … %. Vraag 3: goed … %, fout … %. Heeft minder dan 80% vraag 1 of 3 goed, dan geef ik aan het begin van D1.12 bij de ophaalvraag op slide 2 extra tijd: een leerling zegt het verschil tussen `print` en `return` in één zin en ik zet opdracht 2c van D1.11 op het bord.
 
 Slide 18 is de vooruitblik: na de aanroep waren de vakjes van de machine weer leeg. Waar is het vakje `x` gebleven?
 

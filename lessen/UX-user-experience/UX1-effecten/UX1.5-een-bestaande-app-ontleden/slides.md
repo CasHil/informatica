@@ -22,7 +22,7 @@ Alle apps in deze les zijn verzonnen: Flitsfilm (filmpjes) en Stapjes (wandelen)
 clicks: 1
 ---
 
-# Een scherm zegt "Nog 1 kamer!" en dat klopt niet. Welke soort?
+# "Nog 1 kamer!" klopt niet. Welke soort is dit?
 
 Schrijf de letter op je wisbordje.
 
@@ -30,8 +30,8 @@ Schrijf de letter op je wisbordje.
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit UX1.4: de drie soorten misleidend ontwerp.
-Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken. Goed: A (druk, effect voelen).
-Wie B kiest: moeite gaat over hoe lastig iets is; hier is het een getal. Wie C kiest: het staat er juist heel zichtbaar. Wie D kiest: het klopt niet, dus niet eerlijk.
+Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik. Goed: A (druk, effect voelen).
+Wie B kiest, vergeet dat moeite gaat over hoe lastig iets is, en hier is het een getal. Wie C kiest, vergeet dat het er juist heel zichtbaar staat. Wie D kiest, vergeet dat het niet klopt en dus niet eerlijk is.
 Tweede vraag mondeling, uit F2.2: "Waaraan verdient een gratis app, en wat wil die app dan van jouw kijktijd?" Aan je aandacht, via advertenties; hij wil dat je langer blijft. Ik kies de leerling met een naamstokje en wacht minstens drie seconden. Ik heb dit straks nodig bij "voor wie".
 Brug: "Vorige les zochten we ontwerp dat tegen je werkt. Vandaag gaan we alle ontwerpkeuzes zoeken, ook de gewone."
 -->
@@ -44,8 +44,8 @@ Brug: "Vorige les zochten we ontwerp dat tegen je werkt. Vandaag gaan we alle on
 
 <!--
 ONTDEKKEN (0:03 tot 0:05). Flitsfilm is een verzonnen app met korte filmpjes. Dit is het beginscherm.
-Eén minuut in stilte: schrijf op je wisbordje het aantal ontwerpkeuzes dat je telt. Een keuze is iets wat een ontwerper heeft besloten.
-Iedereen steekt tegelijk op. Ik turf op het bord en zeg niet wat goed is. Ik vraag één leerling om één keuze te noemen.
+Eén minuut in stilte: iedereen schrijft op het wisbordje hoeveel ontwerpkeuzes hij telt. Een keuze is iets wat een ontwerper heeft besloten.
+Dan houdt iedereen het bordje tegelijk omhoog. Ik turf op het bord en zeg niet wat goed is. Ik vraag één leerling om één keuze te noemen.
 -->
 
 ---
@@ -57,9 +57,9 @@ clicks: 8
 <Ontleedscherm />
 
 <!--
-ONTDEKKEN (0:05 tot 0:09). Eén klik per keuze. De klas zegt eerst of ze hem hadden. Zeg waarop de klas let: welke keuzes had je gemist, en wat staat er juist niet. Een leerling verklaart waarom de twee ontbrekende keuzes het moeilijkst te vinden zijn.
-Bij klik 1 tot en met 6: dit zijn dingen die er staan. Bij klik 7 en 8: dingen die er juist niet staan (geen klok, geen einde). Vraag bij klik 7: "Hoe weet je hoe lang je al kijkt?" Bij klik 8: "Wanneer houdt Flitsfilm vanzelf op?"
-Telling op het bord: hoeveel hadden er 6 of meer? Wie wel alle zes die er staan vond maar niet de twee die ontbreken: dat is de ontdekking.
+ONTDEKKEN (0:05 tot 0:09). Ik klik per keuze. De klas zegt eerst of ze hem hadden. Ik zeg waarop de klas let: welke keuzes had je gemist, en wat staat er juist niet. Een leerling verklaart waarom de twee ontbrekende keuzes het moeilijkst te vinden zijn.
+Bij klik 1 tot en met 6 gaat het om dingen die er staan. Bij klik 7 en 8 gaat het om dingen die er juist niet staan (geen klok, geen einde). Bij klik 7 vraag ik: "Hoe weet je hoe lang je al kijkt?" Bij klik 8: "Wanneer houdt Flitsfilm vanzelf op?"
+Ik tel op het bord hoeveel leerlingen er 6 of meer hadden. Wie alle zes de zichtbare keuzes vond, maar niet de twee die ontbreken: dat is de ontdekking.
 Ik noem nog geen effecten; dat komt na de volgende slide.
 -->
 
@@ -87,8 +87,8 @@ Schrijf de letter op je wisbordje.
 
 <!--
 CONTROLE 1 (0:10 tot 0:12). Wisbordjes, tegelijk omhoog. Goed: B.
-Wie A kiest, ziet alleen wat er staat: terug naar slide 4, klik 7 en 8. Wie C kiest: of de ontwerper het wist, doet er niet toe, het scherm doet iets met je. Wie D kiest: het gaat om elke app, betaald of niet.
-Minder dan 80% goed: nog één voorbeeld: een spelletjesapp waarin je nooit een einde van een level ziet.
+Wie A kiest, ziet alleen wat er staat: dan ga ik terug naar slide 4, klik 7 en 8. Wie C kiest, vergeet dat het niet uitmaakt of de ontwerper het wist, want het scherm doet iets met je. Wie D kiest, vergeet dat het om elke app gaat, betaald of niet.
+Heeft minder dan 80% het goed, dan geef ik nog één voorbeeld: een spelletjesapp waarin je nooit een einde van een level ziet.
 -->
 
 ---
@@ -106,7 +106,7 @@ clicks: 3
 </Stagger>
 
 <!--
-UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: een ontleding heeft drie delen. Per klik één deel.
+UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: een ontleding heeft drie delen. Ik klik per deel.
 Ik zeg de zin erbij: "Omdat ..., daardoor ...". Voorbeeld: "Omdat de video vanzelf doorgaat, hoef ik niets te doen om te blijven kijken."
 Denken, doen en voelen kennen ze uit UX1.2 (de camera-toets helpt): denken (wat je ziet, onthoudt of begrijpt), doen (wat je tikt of nalaat), voelen (wat het met je gevoel doet).
 Bewust nog niet: hoe zeker je bent van een effect (stap 3).
@@ -120,9 +120,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Aanwijzen: zes keuzes, ook weggelaten
+- Zes keuzes aanwijzen, ook de weggelaten
 - Ontleden: keuze, effect, voor wie
-- Beschrijven: wat je zou tellen
+- Beschrijven wat je zou tellen
 
 </Stagger>
 
@@ -144,11 +144,11 @@ clicks: 3
 ]" />
 
 <!--
-VOORDOEN, hardop denken (0:15 tot 0:18). Eén klik per denkstap.
+VOORDOEN, hardop denken (0:15 tot 0:18). Ik klik per denkstap.
 Klik 1: "Ik begin met de keuze, in mijn eigen woorden. Niet 'autoplay', maar wat ik zie: de volgende video start vanzelf."
 Klik 2: "Dan het effect. Wat moet ik doen om te blijven kijken? Niets. Wat moet ik doen om te stoppen? Iets doen. Dat gaat over doen, niet over denken of voelen. Dus: omdat het vanzelf gaat, kost doorkijken niets en stoppen wel een handeling."
 Klik 3: "Wie wint? De app: langer kijken is meer advertenties, dat weten we van F2.2. En ik? Ik heb gemak. Dat is geen misleiding. Maar ik let op: allebei, met de nadruk op de app."
-Zeg erbij: ik zeg 'verwacht', want ik heb het niet gemeten. Dat komt in stap 3.
+Ik zeg erbij: ik zeg 'verwacht', want ik heb het niet gemeten. Dat komt in stap 3.
 -->
 
 ---
@@ -163,8 +163,8 @@ Schrijf de letter op je wisbordje.
 
 <!--
 CONTROLE 2 (0:18 tot 0:20). Wisbordjes, tegelijk omhoog. Goed: C (doen).
-Wie A kiest, kijkt naar wat je ziet in plaats van wat je moet doen. Wie B kiest: het gevoel komt pas daarna; de keuze zelf verandert wat je moet doen. Wie D kiest, vindt het ongevaarlijk: terug naar de keten, klik 2.
-Minder dan 80% goed: nog één voorbeeld met doen: een knop "Volgende" in plaats van vanzelf doorgaan.
+Wie A kiest, kijkt naar wat je ziet in plaats van wat je moet doen. Wie B kiest, vergeet dat het gevoel pas daarna komt: de keuze zelf verandert wat je moet doen. Wie D kiest, vindt het ongevaarlijk: dan ga ik terug naar de keten, klik 2.
+Heeft minder dan 80% het goed, dan geef ik nog één voorbeeld met doen: een knop "Volgende" in plaats van vanzelf doorgaan.
 -->
 
 ---
@@ -179,29 +179,29 @@ Schrijf de letter op je wisbordje.
 
 <!--
 CONTROLE 3 (0:20 tot 0:22). Wisbordjes, tegelijk omhoog. Goed: A (denken).
-Zonder klok kun je niet inschatten hoe lang je kijkt: het gaat om wat je weet en schat. Wie B kiest, kan ook gelijk hebben als bijeffect: je kijkt door. Vraag: "Wat gebeurt er eerst?" Eerst moet je weten hoe lang, dan pas kun je kiezen. Dat is denken.
-Wie D kiest: niets zien is ook een effect. Terug naar CONTROLE 1.
-Minder dan 80% goed: werkblad opdracht 1, deel 6 (geen rustdag) samen invullen.
+Zonder klok kun je niet inschatten hoe lang je kijkt: het gaat om wat je weet en schat. Wie B kiest, kan ook gelijk hebben als bijeffect: je kijkt door. Ik vraag: "Wat gebeurt er eerst?" Eerst moet je weten hoe lang, dan pas kun je kiezen. Dat is denken.
+Wie D kiest, vergeet dat niets zien ook een effect is: dan ga ik terug naar controle 1.
+Heeft minder dan 80% het goed, dan vullen we werkblad opdracht 1, deel 6 (geen rustdag) samen in.
 -->
 
 ---
 clicks: 4
 ---
 
-# We verwachten dit, we weten het nog niet
+# We verwachten dit, maar weten het nog niet
 
 <Keten :rijen="[
   { naam: 'Keuze', tekst: 'Het hartje toont 12.480.' },
-  { naam: 'Effect', tekst: 'Ik verwacht dat je door de teller eerder blijft kijken.', soort: 'voelen' },
+  { naam: 'Effect', tekst: 'Ik verwacht dat je door de teller langer blijft kijken.', soort: 'voelen' },
   { naam: 'Voor wie', tekst: 'De app: meer kijktijd. Jij: het gevoel erbij te horen.' },
   { naam: 'Meetteken', tekst: 'Kijktijd met en zonder zichtbare teller.' },
 ]" />
 
 <!--
-UITLEG stap 3 (0:22 tot 0:25). Eén nieuw idee: het meetteken. Dat een verwacht effect geen bewijs is, kennen ze uit UX1.1; nu zeg je hoe je het zou controleren.
-Per klik één rij. Bij klik 2 zeg ik letterlijk: "Ik verwacht. Ik heb het niet gemeten."
+UITLEG stap 3 (0:22 tot 0:25). Eén nieuw idee: het meetteken. Dat een verwacht effect geen bewijs is, kennen ze uit UX1.1; nu zeg ik hoe je het zou controleren.
+Ik klik per rij. Bij klik 2 zeg ik letterlijk: "Ik verwacht. Ik heb het niet gemeten."
 Bij klik 4: een meetteken is iets wat je kunt zien of tellen: hier de kijktijd van twee groepen. Hoe je zo'n test goed doet, komt hier niet aan bod.
-Zeg erbij: het effect kan bij jou anders zijn dan bij je buur. Een verwacht effect is een gemiddelde gok.
+Ik zeg erbij: het effect kan bij jou anders zijn dan bij je buur. Een verwacht effect is een gemiddelde gok.
 -->
 
 ---
@@ -216,8 +216,8 @@ Schrijf de letter op je wisbordje.
 
 <!--
 CONTROLE 4 (0:25 tot 0:27). Wisbordjes, tegelijk omhoog. Goed: B.
-Wie A kiest: logisch is geen bewijs. Wie C kiest, zet een stempel zonder meting. Wie D kiest, gooit een bruikbare gok weg: een verwachting mag, als je het zo noemt.
-Minder dan 80% goed: slide 12, klik 2 en 4 nog eens, en de zin "ik verwacht" voor de klas laten zeggen.
+Wie A kiest, vergeet dat logisch geen bewijs is. Wie C kiest, zet een stempel zonder meting. Wie D kiest, laat een bruikbare gok vallen: een verwachting mag, als je het zo noemt.
+Heeft minder dan 80% het goed, dan klik ik slide 12, klik 2 en 4 nog eens door en zegt de klas de zin "ik verwacht" hardop.
 -->
 
 ---
@@ -233,19 +233,19 @@ clicks: 3
 ]" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:27 tot 0:31). Eerst zonder klikken: in tweetallen 2 minuten de drie delen op papier of op het wisbordje (werkblad opdracht 1, "samen"). Dan één klik per deel.
-Bij klik 2: er zijn twee goede antwoorden: doen (je tikt erop) en voelen (nieuwsgierigheid, onrust). Ik accepteer beide als de leerling een "omdat, daardoor" kan zeggen. Zet 'doen' hier als het sterkste, want het bolletje vraagt om een tik.
-Controle 5 op het wisbordje: soort effect (doen of voelen). Wie "denken" schrijft: vraag wat de leerling hierdoor weet. Beide kanten goed als er een reden bij staat.
-Minder dan 80% goed: stap 1 nog eens op het bord, met de ketting "omdat, daardoor".
+BEGELEIDE INOEFENING en CONTROLE 5 (0:27 tot 0:31). Eerst zonder klikken: in tweetallen 2 minuten de drie delen op papier of op het wisbordje (werkblad opdracht 1, "samen"). Daarna klik ik per deel.
+Bij klik 2 zijn er twee goede antwoorden: doen (je tikt erop) en voelen (nieuwsgierigheid, onrust). Ik accepteer beide als de leerling een "omdat, daardoor" kan zeggen. Ik noem 'doen' hier het sterkste, want het bolletje vraagt om een tik.
+Controle 5 op het wisbordje: soort effect (doen of voelen). Schrijft iemand "denken", dan vraag ik wat de leerling hierdoor weet. Beide kanten zijn goed als er een reden bij staat.
+Heeft minder dan 80% het goed, dan laat ik stap 1 nog eens op het bord zien, met de zin "omdat, daardoor".
 -->
 
 ---
 
-# Nu jij: ontleed het scherm van Stapjes
+# Ontleed nu zelf het scherm van Stapjes
 
 - Havo: opdracht 1 en 2
 - Vwo: opdracht 1 tot en met 3
-- Eerste twee minuten: geen hulp
+- De eerste twee minuten geen hulp
 - Vast? Hulpkaart, buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
@@ -259,13 +259,13 @@ Klaar? Opdracht 4. Ik kijk mee.
 <!--
 ZELFSTANDIG WERKEN (0:31 tot 0:45). Begin pas als controle 2 tot en met 5 goed gingen. Gingen ze niet goed, doe dan opdracht 1, deel 1 klassikaal.
 Ik zeg de zes punten: wat (de route; steeds keuze, effect, voor wie), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4).
-Wie bij controle 2 tot en met 5 fout had, werkt eerst met mij aan opdracht 1, deel 1. Ik loop eerst langs de leerlingen die bij een controle twijfelden. Ik vraag: "Zeg het in de vorm omdat, daardoor." en "Hoe controleer je dat het effect bij de keuze past?"
+Wie bij controle 2 tot en met 5 fout had, werkt eerst met mij aan opdracht 1, deel 1. Ik loop eerst langs de leerlingen die bij een controle twijfelden. Ik zeg: "Gebruik de vorm omdat, daardoor." en ik vraag "Hoe controleer je dat het effect bij de keuze past?"
 De rest van opdracht 1 en opdracht 4 zijn huiswerk. Geen computer nodig.
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Stapjes toont een reeks van 12 dagen. Ontleed dit.
 2. Noem een keuze die op het scherm ontbreekt

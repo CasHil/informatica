@@ -27,7 +27,7 @@ clicks: 1
 
 <!--
 VOORKENNIS (0:00 tot 0:04). Ophalen uit D1.13 en D1.15: een methode roep je aan met een punt.
-Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Pas daarna klik ik.
 Goed is B: scores is de lijst waar append voor werkt. De methode is append, het argument is 12.
 Wie A kiest, leest de zin van links naar rechts maar ziet niet welk deel de methode is. Wie C of D kiest, zoekt het ding in de haakjes.
 Vervolgvraag, mondeling: "En in naam.upper()? Wat is het ding en wat de methode?" naam en upper. Dit ding voor de punt is straks het hele idee.
@@ -45,10 +45,10 @@ Eén kaart is een rekening. Wat gaat er mis?
 
 <!--
 ONTDEKKEN (0:04 tot 0:08). Drie leerlingen staan voor de klas, elk met een kaart: Sam saldo 100, Noor saldo 20, Daan saldo 0. Ik ben het programma.
-Ronde 1, wat we al kennen (een dictionary met sleutels): ik pak de kaart van Noor, kras haar saldo door en schrijf -30. De klas reageert. Vraag: "Kan dat bij een echte bank? Wat voor fouten kunnen er gebeuren als iedereen op elke kaart mag schrijven?"
+Ronde 1, wat we al kennen (een dictionary met sleutels): ik pak de kaart van Noor, kras haar saldo door en schrijf -30. De klas reageert. Ik vraag: "Kan dat bij een echte bank? Wat voor fouten kunnen er gebeuren als iedereen op elke kaart mag schrijven?"
 Ronde 2, de nieuwe regel: ik mag niet op een kaart schrijven. Ik mag alleen een bericht roepen en de eigenaar beslist. "Noor, stort 30." Noor schrijft zelf 50 op haar kaart. "Noor, neem 80 op." Noor kijkt op haar eigen kaart en zegt: dat gaat niet. "Noor, neem 15 op." Noor schrijft 35.
 In tweetallen vullen de leerlingen op het werkblad de opdracht Ontdekken in (a en b). Ik zeg nog niet het woord object of methode. Vragen die helpen: "Wie weet het saldo van Noor?" "Wie beslist of het mag?"
-Vwo-leerlingen kennen klassen uit D1.26. Laat hen een kaart spelen en niets verklappen.
+Vwo-leerlingen kennen klassen uit D1.26. Ik laat hen een kaart spelen en verklap niets.
 -->
 
 ---
@@ -60,11 +60,11 @@ clicks: 4
 <Berichten />
 
 <!--
-ONTDEKKEN (0:08 tot 0:11). Het spel in beeld. Eerst voorspellen bij elke klik: "Wat doet de kaart?"
+ONTDEKKEN (0:08 tot 0:11). Het spel in beeld. Bij elke klik laat ik de klas eerst voorspellen: "Wat doet de kaart?"
 Klik 1: sam.storten(30). Het saldo van sam wordt 130. Klik 2: noor.opnemen(50). 50 is meer dan 20: de kaart weigert, het saldo blijft 20. Klik 3: noor.opnemen(15). Het saldo wordt 5. Klik 4: sam.opnemen(130). Dat is precies het saldo: dat mag.
 Schrijfwijze: eerst het ding, dan een punt, dan wat het ding moet doen. Dat ken je van scores.append(12).
 De klas let op wat er met het saldo gebeurt en wie beslist; een leerling verklaart waarom de kaart bij klik 2 weigert.
-Wijs op wat het programma NIET doet: het schrijft nergens zelf een saldo. Het stuurt een bericht. De kaart kent de regels.
+Ik wijs op wat het programma NIET doet: het schrijft nergens zelf een saldo. Het stuurt een bericht. De kaart kent de regels.
 -->
 
 ---
@@ -72,7 +72,7 @@ layout: statement
 build: words
 ---
 
-# Het ding bewaakt <Marker>zijn eigen</Marker> gegevens
+# Het ding beheert <Marker>zijn eigen</Marker> gegevens
 
 <!--
 ONTDEKKEN (0:11 tot 0:12). De ontdekking van de klas in één zin. De kaart heeft gegevens (naam, saldo) en gedrag (storten, opnemen). Beide zitten bij elkaar.
@@ -88,7 +88,7 @@ clicks: 3
 <Stagger :at="1">
 
 - Voorspellen: attributen en self bij twee objecten
-- Schrijven: een methode die zijn saldo bewaakt
+- Schrijven: een methode die zijn saldo controleert
 - Benoemen: twee kenmerken van objecten
 
 </Stagger>
@@ -97,7 +97,7 @@ clicks: 3
 DOELEN (0:12 tot 0:13). De doelen komen bewust na het spel: de klas heeft het idee dan zelf gevonden.
 Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: bijna elk groot programma is zo opgebouwd, van apps tot spellen. En je gebruikte het al: een lijst en een tekst zijn objecten met methoden.
-Je schrijft vandaag alleen één klasse. Over klassen die van elkaar afstammen gaat de volgende les.
+Vandaag schrijf je maar één klasse. De volgende les gaat over klassen die van elkaar afstammen.
 -->
 
 ---
@@ -131,9 +131,9 @@ const stappen = [
 
 <!--
 UITLEG stap 1 en VOORDOEN, hardop denken (0:13 tot 0:18). Eén nieuw idee: een klasse is de mal, een object is een kaart die met de mal is gemaakt, en __init__ vult de nieuwe kaart.
-Ik speel de computer, één klik per denkstap, de zinnen staan in het lesplan. Ik loop de code regel voor regel na en zeg de waarden van de attributen hardop. Vaste vraag: "Aan welke kaart hangt self?"
+Ik speel de computer. Bij elke klik hoort één denkstap, en de zinnen staan in het lesplan. Ik loop de code regel voor regel na en zeg de waarden van de attributen hardop. Vaste vraag: "Aan welke kaart hangt self?"
 Klik 3: ik geef twee waarden mee en er zijn drie parameters. self vult Python zelf in.
-Voor klik 7: "Wat komt er nu bij?" Eerst voorspellen, dan klikken. De klas let op de kaart waar self aan hangt; een leerling verklaart waarom de tweede kaart eigen waarden heeft.
+Vóór klik 7 vraag ik: "Wat komt er nu bij?" De klas voorspelt eerst, dan klik ik. De klas let op de kaart waar self aan hangt; een leerling verklaart waarom de tweede kaart eigen waarden heeft.
 Woorden: de kaart is een object, een regel op de kaart een attribuut. De mal is de klasse.
 -->
 
@@ -155,7 +155,7 @@ const opties = [
 <Keuze :opties="opties" :goed="0" />
 
 <!--
-CONTROLE 1 (0:18 tot 0:20). Wisbordjes, tegelijk omhoog. Doel 1.
+CONTROLE 1 (0:18 tot 0:20). Wisbordjes gaan tegelijk omhoog. Doel 1.
 Goed is A: de naam van de klasse met haakjes, en alleen de waarden die na self komen.
 Wie B kiest, telt de parameters van __init__: self vult Python zelf in. Wie C kiest, roept de maker zelf aan: je roept de klasse aan, Python roept __init__ aan. Wie D kiest, ziet een object nog als een dictionary.
 Heeft minder dan 80% het goed, ga dan terug naar de vorige slide, klik 2 tot en met 6. Daarna schrijft iedereen de regel voor een rekening van Daan met saldo 0.
@@ -209,7 +209,7 @@ clicks: 1
 <Keuze :opties="['De klasse Rekening', 'Het object van sam', 'Het object van noor', 'Niets: bedrag is de enige parameter']" :goed="2" />
 
 <!--
-CONTROLE 2 (0:25 tot 0:27). Wisbordjes, tegelijk omhoog. Doel 1.
+CONTROLE 2 (0:25 tot 0:27). Wisbordjes gaan tegelijk omhoog. Doel 1.
 Goed is C: het object voor de punt.
 Wie A kiest, haalt mal en kaart door elkaar. Wie B kiest, heeft onthouden wat er net gebeurde en leest de aanroep niet. Wie D kiest, denkt dat de haakjes bepalen wat er wordt meegegeven.
 Heeft minder dan 80% het goed, ga dan terug naar de vorige slide, klik 4 en 5. Een leerling loopt met een geel plakbriefje "self" naar de goede kaart op het bord.
@@ -244,7 +244,7 @@ const stappenC = [
   { regel: 13, hang: { self: null }, vars: { bedrag: null }, uit: 'False', zeg: 'Terug op regel 13: False staat op de plek van de aanroep en wordt geprint.' },
   { regel: 6, wacht: [14], hang: { self: 'a' }, vars: { bedrag: 15 }, zeg: 'noor.opnemen(15). Weer de kaart van noor. bedrag is nu 15.' },
   { regel: 7, wacht: [14], zeg: 'Is 15 groter dan 20? Nee. Regel 8 wordt overgeslagen.' },
-  { regel: 9, wacht: [14], zet: { a: { saldo: 5 } }, zeg: 'Het saldo op de kaart van self wordt 20 min 15 is 5.' },
+  { regel: 9, wacht: [14], zet: { a: { saldo: 5 } }, zeg: 'Het nieuwe saldo is 20 min 15, dus 5.' },
   { regel: 10, wacht: [14], geeft: 'True', zeg: 'return True. Het object zegt: gelukt.' },
   { regel: 14, hang: { self: null }, vars: { bedrag: null }, uit: 'True', zeg: 'Terug op regel 14: True wordt geprint.' },
   { regel: 15, uit: '5', zeg: 'Het saldo op de kaart is 5.' },
@@ -257,9 +257,9 @@ const stappenC = [
 
 <!--
 UITLEG stap 3 en VOORDOEN (0:27 tot 0:30). Eén nieuw idee: een methode kijkt naar de gegevens van self en beslist. Zo bewaakt het object zijn eigen gegevens.
-Eerst voorspellen, hardop: "Wat print regel 13? En regel 14?" De klas let op wat self.saldo is bij de vergelijking; een leerling verklaart waarom de weigering niets verandert. Dan klikken, de zinnen staan in het lesplan.
+Eerst vraag ik hardop: "Wat print regel 13? En regel 14?" De klas voorspelt. De klas let op wat self.saldo is bij de vergelijking; een leerling verklaart waarom de weigering niets verandert. Dan klik ik, en de zinnen staan in het lesplan.
 Klik 5: de kaart verandert niet bij een weigering. Dat is wat het programma van het spel ook zag.
-Klik 7 en 8: dezelfde methode, nu geslaagd. Zeg erbij: het programma buiten de klasse hoeft de regel niet te kennen.
+Klik 7 en 8: dezelfde methode, nu geslaagd. Ik zeg erbij: het programma buiten de klasse hoeft de regel niet te kennen.
 Return False of True is hier de manier waarop het object het resultaat meldt.
 -->
 
@@ -279,7 +279,7 @@ print(sam.saldo, noor.saldo)
 <Keuze :opties="['85 5', '85 20', '100 20', '100 5']" :goed="3" />
 
 <!--
-CONTROLE 3 (0:30 tot 0:32). Wisbordjes, tegelijk omhoog. Doel 1.
+CONTROLE 3 (0:30 tot 0:32). Wisbordjes gaan tegelijk omhoog. Doel 1.
 Goed is D: alleen het object van noor verandert. self was de kaart van noor.
 Wie A kiest, laat beide kaarten veranderen: de leerling denkt dat self alle rekeningen is. Wie B kiest, haalt 15 van sam af en laat noor staan. Wie C kiest, ziet niet dat de opname gelukt is.
 Heeft minder dan 80% het goed, laat dan slide 11 nog eens zien, klik 7 en 9, en teken de twee kaarten op het bord.
@@ -289,7 +289,7 @@ Heeft minder dan 80% het goed, laat dan slide 11 nog eens zien, klik 7 en 9, en 
 clicks: 2
 ---
 
-# Een dictionary kan elk getal krijgen, een object beslist zelf
+# Een dictionary accepteert elk getal, een object beslist zelf
 
 <div class="cols-2">
 <div>
@@ -325,9 +325,9 @@ noor.opnemen(50)
 <!--
 UITLEG stap 4 (0:32 tot 0:34). Eén nieuw idee: de twee kenmerken van het paradigma. Links de dictionary van het begin: niemand houdt je tegen. Rechts het object: je stuurt een bericht, het object kijkt naar zijn eigen saldo.
 Klik 1: kenmerk één. Het saldo (gegeven) en opnemen (gedrag) zitten samen in de klasse Rekening. Je hoeft niet te onthouden welke functie bij welke dictionary hoort.
-Klik 2: kenmerk twee. Je zegt niet hoe het saldo verandert; je vraagt het object iets en het object bewaakt zijn eigen gegevens.
-Eerlijk zijn: Python dwingt dat niet af. Je kunt noor.saldo = -30 gewoon typen. In Python is "gebruik de methoden" een afspraak. Andere talen kunnen het afdwingen.
-Vergelijk met J1.2: opnemen verandert de kaart, dat is een bijwerking. Een object is de plek waar toestand en de functies die haar veranderen bij elkaar blijven.
+Klik 2: kenmerk twee. Je zegt niet hoe het saldo verandert; je vraagt het object iets en het object beheert zijn eigen gegevens.
+Ik zeg eerlijk: Python dwingt dat niet af. Je kunt noor.saldo = -30 gewoon typen. In Python is "gebruik de methoden" een afspraak. Andere talen kunnen het afdwingen.
+Ik vergelijk het met J1.2: opnemen verandert de kaart, dat is een bijwerking. Een object is de plek waar toestand en de functies die haar veranderen bij elkaar blijven.
 Beide kenmerken komen terug in het exit-ticket (doel 3).
 -->
 
@@ -359,8 +359,8 @@ Wat staat er op het scherm? Schrijf het op je wisbordje.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:34 tot 0:39). Werkblad opdracht 1. Ik doe 1a op het bord: "Een boek heeft een titel. Die komt van buiten, dus self.titel = titel. Een nieuw boek is niet uitgeleend: self.uitgeleend = False." Wij doen 1b in tweetallen: de methode uitlenen. Als het boek al is uitgeleend: return False. Anders: uitgeleend wordt True en return True. Jij doet 1c: alleen voorspellen.
-Na het voorspellen op het wisbordje, dan klikken: True False. De eerste keer lukt het, de tweede keer niet: het boek onthoudt zijn eigen toestand.
+BEGELEIDE INOEFENING en CONTROLE 4 (0:34 tot 0:39). Werkblad opdracht 1. Ik doe 1a op het bord: "Een boek heeft een titel. Die komt van buiten, dus self.titel = titel. Een nieuw boek is niet uitgeleend: self.uitgeleend = False." We doen 1b in tweetallen: de methode uitlenen. Als het boek al is uitgeleend: return False. Anders: uitgeleend wordt True en return True. Jij doet 1c: alleen voorspellen.
+Na het voorspellen op het wisbordje klik ik: True False. De eerste keer lukt het, de tweede keer niet: het boek onthoudt zijn eigen toestand.
 Wie False False schrijft, ziet niet dat uitgeleend na de eerste keer True is. Wie True True schrijft, ziet de if niet. Wie "True" schrijft, leest alleen de eerste aanroep.
 Heeft minder dan 80% het goed, maak dan 1b samen af op het bord en kort het zelfstandig werken in.
 -->
@@ -372,7 +372,7 @@ Heeft minder dan 80% het goed, maak dan 1b samen af op het bord en kort het zelf
 - Basisroute: opdracht 2, 3a, 3b
 - Verdiepingsroute: opdracht 3c en 5
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Hulpkaart, dan je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -409,9 +409,9 @@ class Lamp:
 4. Wat snap je nog niet?
 
 <!--
-EXIT-TICKET (0:47 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
-Antwoorden: 1. 6 en 5 (doel 1). 2. def dimmen(self): if self.helderheid > 0: self.helderheid = self.helderheid - 1 (doel 2). 3. Gegevens en gedrag zitten samen in één object; je gebruikt het object via zijn methoden en het bewaakt zijn eigen gegevens (doel 3).
-Na de les sorteer ik de briefjes op vraag 2 en noteer ik per antwoord het percentage: wie self vergeet of de controle weglaat, krijgt zijn briefje terug met de vraag welke kaart self is. Ik beloof geen tijd in J1.6: die les gaat over een ander idee.
+EXIT-TICKET (0:47 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
+Antwoorden: 1. 6 en 5 (doel 1). 2. def dimmen(self): if self.helderheid > 0: self.helderheid = self.helderheid - 1 (doel 2). 3. Gegevens en gedrag zitten samen in één object; je gebruikt het object via zijn methoden en het beheert zijn eigen gegevens (doel 3).
+Na de les sorteer ik de briefjes op vraag 2 en noteer ik per antwoord het percentage: wie self vergeet of de controle weglaat, krijgt zijn briefje terug met de vraag welke kaart self is. Ik beloof niets over J1.6: die les gaat over een ander idee.
 -->
 
 ---

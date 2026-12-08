@@ -57,7 +57,7 @@ const eigenG = computed(() => getallen(props.eigen))
         <div class="br-adres">
           <span v-for="(x, j) in r.g" :key="j" :class="{ 'is-net': j < hele, 'is-gelijk': j < hele && x === eigenG[j], 'is-ongelijk': j < hele && x !== eigenG[j] }">{{ x }}<template v-if="j < 3">.</template></span>
         </div>
-        <div class="br-besluit">{{ r.zelfde ? 'zelfde netwerk: direct bezorgen' : 'ander netwerk: naar de router' }}</div>
+        <div class="br-besluit">{{ r.zelfde ? 'hetzelfde netwerk: direct bezorgen' : 'ander netwerk: naar de router' }}</div>
       </div>
     </div>
   </div>

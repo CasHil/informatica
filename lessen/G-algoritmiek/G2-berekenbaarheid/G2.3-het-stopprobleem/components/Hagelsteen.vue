@@ -49,7 +49,7 @@ const kort = computed(() => waarden.value.length <= 20)
       <circle :cx="piek[0]" :cy="piek[1]" r="7" class="hg-piek" />
     </svg>
     <p v-if="kort" class="hg-getallen">{{ waarden.join(', ') }}</p>
-    <p v-else class="hg-getallen">Het blijft een tijd omhoog en omlaag gaan voor het bij 1 komt.</p>
+    <p v-else class="hg-getallen">Het gaat een tijd omhoog en omlaag, voordat het bij 1 komt.</p>
   </div>
 </template>
 

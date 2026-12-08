@@ -57,8 +57,8 @@ const zijAutos = computed(() => Array.from({ length: zij.value }, (_, i) => i))
       <span class="sv-regel">{{ tekst[c] }}</span>
     </div>
     <div v-if="c === 4" class="sv-balans">
-      <div class="sv-rij"><b>Bestuurders</b><span>30 min wordt 18 min</span><i>winnen</i></div>
-      <div class="sv-rij sv-verlies"><b>Bewoners van de woonstraat</b><span>0 auto's wordt 6 auto's langs de deur</span><i>verliezen</i></div>
+      <div class="sv-rij"><b>Bestuurders</b><span>van 30 naar 18 min</span><i>winnen</i></div>
+      <div class="sv-rij sv-verlies"><b>Bewoners van de woonstraat</b><span>van 0 naar 6 auto's langs de deur</span><i>verliezen</i></div>
     </div>
   </div>
 </template>

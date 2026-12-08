@@ -13,7 +13,7 @@ const stap = computed(() => Math.min(Math.max(0, ($clicks.value ?? 0) - props.at
 
 const lagen = [
   { naam: 'Toepassing', klus: 'De app maakt het bericht', rand: 'Je chat-app: "om zeven uur"' },
-  { naam: 'Transport', klus: 'Knipt in stukken, telt ze, vraagt een mist opnieuw', rand: 'Stuk 2 van 4' },
+  { naam: 'Transport', klus: 'Knipt in stukken, telt ze, vraagt een ontbrekend stuk opnieuw', rand: 'Stuk 2 van 4' },
   { naam: 'Internet', klus: 'Zet Aan en Van erop, kiest de weg', rand: 'Aan: Yara, Van: Sam' },
   { naam: 'Verbinding', klus: 'Brengt het naar de volgende buur', rand: 'Over wifi of kabel naar de buur' },
 ]

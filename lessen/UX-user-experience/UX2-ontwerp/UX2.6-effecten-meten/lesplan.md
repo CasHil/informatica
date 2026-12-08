@@ -63,7 +63,7 @@ Loopt de les uit: laat de ophaalvraag (slide 2) mondeling lopen (bespaart 1 minu
 - Goed antwoord: B (niet aangetoond dat B beter is).
 - Wie A of D kiest, leest 0,18 als "zeker genoeg"; boven 5% is het niet aangetoond.
 - Wie C kiest, noemt "niet aangetoond" gelijk: de bekende fout uit O2.4.
-- Ophaalvraag uit een eerdere unit, mondeling (D1.21): "Wat doet `random.shuffle(pot)` met de lijst `pot`?" De lijst zelf verandert; er komt geen nieuwe lijst terug. Dat heb ik straks nodig bij het voordoen. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie zegt dat `pot` ongewijzigd blijft, of dat er een nieuwe lijst terugkomt, leest de code nog niet goed genoeg; dan trace ik een korte lijst van drie getallen op het bord voordat ik verder ga.
+- Ophaalvraag uit een eerdere les, mondeling (D1.21): "Wat doet `random.shuffle(pot)` met de lijst `pot`?" De lijst zelf verandert; er komt geen nieuwe lijst terug. Dat heb ik straks nodig bij het voordoen. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie zegt dat `pot` ongewijzigd blijft, of dat er een nieuwe lijst terugkomt, leest de code nog niet goed genoeg; dan trace ik een korte lijst van drie getallen op het bord voordat ik verder ga.
 - Brug: "In UX1.6 maakten we Fitrun eerlijk. Het eerlijke ontwerp heeft misschien minder abonnees. Hoe weet je wat het ontwerp echt oplevert?"
 
 ## Uitleg in kleine stappen
@@ -127,7 +127,7 @@ Na de ophaalvraag (B) zijn de goede letters C, A en B: opeenvolgende vragen hebb
 
 Wat de foute antwoorden betekenen:
 
-- Moment 1, antwoord A, B of D: de leerling kiest een gedrag (doen) en leest daar een gevoel uit. Vraag: "Kun je uit een klik zien hoe iemand zich voelt?"
+- Moment 1, antwoord A, B of D: de leerling kiest een gedrag (doen) en leest daar een gevoel uit. Ik vraag: "Kun je uit een klik zien hoe iemand zich voelt?"
 - Moment 2, antwoord B of D: de leerling blijft bij O2.4 (nullen en enen). Antwoord C: hij kiest de uitkomst vooraf.
 - Moment 3, antwoord A of D: de snelle maat of de hoofdmaat beslist alleen. Antwoord C: hij denkt dat meer rondes de uitslag veranderen; het verkleint alleen de spreiding.
 - Moment 4: let op drie dingen: aangetoond of niet, het getal, geen "gelijk". Veelgemaakt: "A en B zijn gelijk", "er is 15% kans dat B beter is", "bewezen". Lees twee zinnen voor zonder naam en laat de klas het verschil horen.

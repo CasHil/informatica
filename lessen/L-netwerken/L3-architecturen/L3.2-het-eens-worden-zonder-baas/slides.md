@@ -29,11 +29,11 @@ Wat is die server? Schrijf de letter op je wisbordje.
 <Keuze :opties="['Een peer', 'Een client', 'Een zwakke schakel', 'Een router']" :goed="2" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). CONTROLE 1: iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+VOORKENNIS (0:00 tot 0:03). CONTROLE 1: iedereen schrijft een letter op en op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is C, uit L3.1. A: bij een peer doet iedereen mee, hier doet één computer alles. B: de client is de bezoeker. D: een router is een tussenstation.
-Minder dan 80% goed: slide 6 van L3.1 in één minuut herhalen.
-Zeg na de klik: "Dus we zetten de lijst op vijf computers. Dan valt niemand meer uit. Maar nu staan er vijf kopieën van de lijst. Wat als ze niet hetzelfde zeggen? Dat was opdracht 4d van vorige les: welke kopie klopt? Daar gaat het vandaag over."
-Tweede vraag, mondeling, uit D1.4 (traceren): "Welke waarde heeft x na x = 9 // 2? En na x = 9 // 2 + 1?" (4 en 5). Ik wacht minstens drie seconden en kies een leerling met een naamstokje; een tweede leerling spoort de regel in eigen woorden na. Wie 4,5 zegt, rondt niet naar beneden af: herhaal dat // altijd naar beneden afkapt. Dat heb ik straks nodig bij slide 13.
+Heeft minder dan 80% het goed, dan herhaal ik in één minuut slide 6 van L3.1.
+Na de klik zeg ik: "Dus we zetten de lijst op vijf computers. Dan valt niemand meer uit. Maar nu staan er vijf kopieën van de lijst. Wat als ze niet hetzelfde zeggen? Dat was opdracht 4d van vorige les: welke kopie klopt? Daar gaat het vandaag over."
+Tweede vraag, mondeling, uit D1.4 (traceren): "Welke waarde heeft x na x = 9 // 2? En na x = 9 // 2 + 1?" (4 en 5). Ik wacht minstens drie seconden en kies een leerling met een naamstokje; een tweede leerling spoort de regel in eigen woorden na. Wie 4,5 zegt, rondt niet naar beneden af. Dan herhaal ik dat // altijd naar beneden afkapt. Dat heb ik straks nodig bij slide 13.
 -->
 
 ---
@@ -56,9 +56,9 @@ clicks: 6
 <Kaartverkoop />
 
 <!--
-ONTDEKKEN (0:04 tot 0:09). Eén klik per stap. Voor elke klik: voorspellen met een handopsteking.
-Zeg waarop de klas let: het aantal ja's van Sam en van Noor. Een leerling verklaart na klik 3 waarom de kaart dubbel verkocht is. Klik 1 en 2: wat gebeurt er nu? Voor klik 3: "Als één ja genoeg is, wie heeft de kaart?" Klik 3: beide. Dubbel verkocht. De lijst klopt niet meer (integriteit, E2.1).
-Voor klik 4 en 5: "En bij twee ja's? En bij drie?" Klik 5: bij drie heeft niemand genoeg, de kaart blijft vrij. Veilig, maar niemand is blij.
+ONTDEKKEN (0:04 tot 0:09). Bij elke klik hoort één stap. Vóór elke klik voorspelt de klas met een handopsteking.
+Ik zeg waarop de klas let: het aantal ja's van Sam en van Noor. Een leerling verklaart na klik 3 waarom de kaart dubbel verkocht is. Klik 1 en 2: wat gebeurt er nu? Vóór klik 3 vraag ik: "Als één ja genoeg is, wie heeft de kaart?" Klik 3: beide. Dubbel verkocht. De lijst klopt niet meer (integriteit, E2.1).
+Vóór klik 4 en 5 vraag ik: "En bij twee ja's? En bij drie?" Klik 5: bij drie heeft niemand genoeg, de kaart blijft vrij. Veilig, maar niemand is blij.
 Klik 6: knoop 3 antwoordt Sam. Sam heeft 3 ja's, Noor 2. De kaart is van Sam.
 Knoop 3 is traag: zijn antwoord staat nog in een rij onderweg (L1.4). Ik zeg nog niets over meerderheid.
 -->
@@ -71,8 +71,8 @@ layout: statement
 
 <!--
 ONTDEKKEN (0:09 tot 0:12). Puzzel in tweetallen op papier: vijf cirkels, Sam en Noor. "Vind het kleinste aantal ja's waarbij Sam en Noor nooit allebei genoeg hebben. Elke knoop zegt maar één keer ja."
-Verwacht: 3. Een snel tweetal probeert 4 en 6 knopen: 3 en 4. Laat een tweetal uitleggen waarom 2 niet werkt (2 en 2 past naast elkaar).
-Vragen die helpen: "Wat is het kleinste aantal dat altijd past?" "Waarom 2 niet?"
+Verwacht: 3. Een snel tweetal probeert 4 en 6 knopen: 3 en 4. Een tweetal legt uit waarom 2 niet werkt (2 en 2 past naast elkaar).
+Vragen die ik stel: "Wat is het kleinste aantal dat altijd past?" "Waarom 2 niet?"
 -->
 
 ---
@@ -90,11 +90,11 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). De doelen komen bewust na de kaartverkoop: jullie hebben het idee dan al zelf gevonden.
-Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
-Noem de vakterm: dit heet consensus, het eens worden over één waarde zonder baas.
+DOELEN (0:12 tot 0:13). De doelen komen bewust na de kaartverkoop: de leerlingen hebben het idee dan al zelf gevonden.
+Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
+Ik noem de vakterm: dit heet consensus, het eens worden over één waarde zonder baas.
 Waarom dit ertoe doet: elke dienst met meer dan één server moet het eens worden over wat waar is. Daarom hebben ze een oneven aantal servers en vallen ze soms liever stil dan een fout te maken.
-Check na afloop: doel 1 is controle 3 en vraag 1 van het exit-ticket, doel 2 is controle 2 en 4, doel 3 is controle 4 en vraag 3 van het exit-ticket.
+Controle na afloop: doel 1 hoort bij controle 3 en vraag 1 van het exit-ticket, doel 2 bij controle 2 en 4, doel 3 bij controle 4 en vraag 3 van het exit-ticket.
 -->
 
 ---
@@ -113,7 +113,7 @@ clicks: 4
 <!--
 UITLEG stap 1 (0:13 tot 0:15). Eén nieuw idee: de meerderheid van n. Per rij: iedereen schrijft het getal op het wisbordje, dan klik ik.
 Let op n = 4: precies de helft (2) is geen meerderheid. En n = 6: 3 is de helft, 4 is meer dan de helft.
-Zeg na de laatste klik: "Met een formule: n // 2 + 1. Die schrijven we straks in Python." Het gaat om álle n knopen, ook als sommige uit zijn: dat komt op slide 11.
+Na de laatste klik zeg ik: "Met een formule: n // 2 + 1. Die schrijven we straks in Python." Het gaat om álle n knopen, ook als sommige uit zijn: dat komt op slide 11.
 -->
 
 ---
@@ -127,7 +127,7 @@ clicks: 1
 <!--
 CONTROLE 2 (0:15 tot 0:16). Wisbordjes, tegelijk omhoog.
 9 // 2 + 1 = 5. A (4): de helft afgerond zonder plus 1. C (6): tweederde, niet meer dan de helft. D (9): "iedereen moet ja zeggen": veilig, maar dan valt de groep stil bij één uitvaller (komt op slide 11).
-Minder dan 80% goed: slide 7 nog eens, nu met n = 7 en n = 8 erbij.
+Heeft minder dan 80% het goed, dan doe ik slide 7 nog eens, nu met n = 7 en n = 8 erbij.
 -->
 
 ---
@@ -139,13 +139,13 @@ clicks: 4
 <Overlap />
 
 <!--
-VOORDOEN, hardop denken (0:16 tot 0:20). Eén klik per denkstap. Voor klik 1: "Waar passen twee groepen van 2 in een rij van 5?"
+VOORDOEN, hardop denken (0:16 tot 0:20). Bij elke klik hoort één denkstap. Vóór klik 1 vraag ik: "Waar passen twee groepen van 2 in een rij van 5?"
 Klik 1: "Drempel 2. Sam heeft ja's van knoop 1 en 2."
 Klik 2: "Noor heeft knoop 4 en 5. Dat past naast elkaar: 2 en 2 is 4, er zijn 5. Beiden hebben genoeg: dubbel verkocht."
 Klik 3: "Nu drempel 3. Sam heeft drie knopen nodig, Noor ook. Samen zes, er zijn maar vijf. Zo ver mogelijk uit elkaar, en het past niet."
 Klik 4: "Knoop 3 zit in allebei. Hij zegt maar één keer ja. Dus een van de twee mist een ja."
 De klas let op de knoop die in beide groepen zit. Na klik 4 verklaart een leerling waarom een van de twee groepen er een ja mist.
-Zeg: "Twee groepen van meer dan de helft passen niet naast elkaar. Daarom zegt een meerderheid: niemand anders heeft er ook een."
+Ik zeg: "Twee groepen van meer dan de helft passen niet naast elkaar. Daarom zegt een meerderheid: niemand anders heeft er ook een."
 -->
 
 ---
@@ -159,7 +159,7 @@ clicks: 1
 <!--
 CONTROLE 3 (0:20 tot 0:21). Wisbordjes, tegelijk omhoog.
 Goed is D. A: waar, maar het zegt niet waarom het werkt. B: bij drempel 2 verkoop je hem toch dubbel. C: een knoop liegt niet, hij zegt ja tegen de eerste en nee tegen de tweede.
-Minder dan 80% goed: slide 9, klik 3 en 4, en vraag: "Hoeveel knopen zijn er, hoeveel hebben ze samen nodig?"
+Heeft minder dan 80% het goed, dan doe ik slide 9, klik 3 en 4, en vraag ik: "Hoeveel knopen zijn er, hoeveel hebben ze samen nodig?"
 Dit is doel 1.
 -->
 
@@ -172,9 +172,9 @@ clicks: 3
 <Uitval :n="5" />
 
 <!--
-UITLEG stap 3 (0:21 tot 0:23). Eén nieuw idee: uitval telt tegen de meerderheid van álle knopen. Voor elke klik voorspellen: "Kan de groep nog besluiten?" De klas let op het aantal werkende knopen tegenover het aantal dat nodig is. Na klik 3 verklaart een leerling waarom de groep niets besluit.
+UITLEG stap 3 (0:21 tot 0:23). Eén nieuw idee: uitval telt tegen de meerderheid van álle knopen. Vóór elke klik voorspelt de klas: "Kan de groep nog besluiten?" De klas let op het aantal werkende knopen tegenover het aantal dat nodig is. Na klik 3 verklaart een leerling waarom de groep niets besluit.
 Klik 1: 4 werken, nodig 3, ja. Klik 2: 3 werken, precies genoeg. Klik 3: 2 werken, nodig 3: niemand kan een besluit nemen. De kaart blijft vrij: liever geen besluit dan een fout besluit.
-Waarom álle knopen en niet de knopen die werken? Stel het netwerk breekt in tweeën: 3 knopen aan de ene kant, 2 aan de andere. Telt elke kant alleen zijn eigen knopen, dan denken allebei dat ze een meerderheid hebben en verkopen ze allebei de kaart. Telt de meerderheid van 5, dan kan alleen de kant met 3 beslissen.
+Waarom álle knopen en niet de knopen die werken? Stel dat het netwerk in tweeën breekt: 3 knopen aan de ene kant, 2 aan de andere. Telt elke kant alleen zijn eigen knopen, dan denken allebei dat ze een meerderheid hebben en verkopen ze allebei de kaart. Telt de meerderheid van 5, dan kan alleen de kant met 3 beslissen.
 -->
 
 ---
@@ -188,8 +188,8 @@ clicks: 1
 <!--
 CONTROLE 4 (0:23 tot 0:25). Wisbordjes, tegelijk omhoog.
 Meerderheid van 6 is 4, dus er mogen er 6 min 4 is 2 uitvallen. B (3): de helft van 6, maar 3 werkende knopen zijn geen meerderheid. C (4): de meerderheid zelf. D (1): rekent met 5 knopen.
-Dit is doel 2 en 3. Minder dan 80% goed: terug naar slide 11, tel de knopen na elke klik.
-Zeg: "Let op: 6 knopen verdragen er maar 2, net als 5. De zesde knoop helpt niet. Dat zie je zo in de tabel."
+Dit is doel 2 en 3. Heeft minder dan 80% het goed, dan ga ik terug naar slide 11 en tellen we de knopen na elke klik.
+Ik zeg: "Let op: 6 knopen verdragen er maar 2, net als 5. De zesde knoop helpt niet. Dat zie je zo in de tabel."
 -->
 
 ---
@@ -222,8 +222,8 @@ def kan_besluiten(n, uitgevallen):
 ```
 
 <!--
-BEGELEIDE INOEFENING, wij doen (0:27 tot 0:30). De klas zegt de regels voor, ik schrijf.
-Regel 2: "Hoeveel knopen werken er nog? n min uitgevallen." Regel 3: "Moeten die minstens een meerderheid zijn van álle n knopen." Benoem de valkuil: niet meerderheid(levend). Dat is precies het gebroken netwerk van slide 11.
+BEGELEIDE INOEFENING, wij doen (0:27 tot 0:30). De klas zegt welke regels ik moet schrijven en ik schrijf ze op.
+Regel 2: "Hoeveel knopen werken er nog? n min uitgevallen." Regel 3: "Moeten die minstens een meerderheid zijn van álle n knopen." Ik benoem de valkuil: niet meerderheid(levend). Dat is precies het gebroken netwerk van slide 11.
 Run: kan_besluiten(5, 2) is True, kan_besluiten(5, 3) is False.
 -->
 
@@ -245,17 +245,17 @@ Drempel 2: ongeveer 63%. Drempel 3: 0%.
 CONTROLE 5 (0:30 tot 0:32). Iedereen draait knopen.py en past de laatste regel aan, eerst proef(5, 2), dan proef(5, 3). Op mijn teken tegelijk omhoog.
 Verwacht: drempel 2 geeft 62,6%, drempel 3 geeft 0,0%. Dit is doel 1: de simulatie bevestigt wat de animatie liet zien.
 Wie een TypeError ziet ('>=' not supported between 'int' and 'NoneType'): meerderheid geeft nog niets terug.
-Minder dan 80% goed: slide 4, klik 4 en 5.
+Heeft minder dan 80% het goed, dan doe ik slide 4, klik 4 en 5 nog eens.
 -->
 
 ---
 
-# Nu jij: werk alleen verder
+# Werk nu zelf verder
 
 - Basis: opdracht 2, 3, 4
 - Verdieping: opdracht 2, 3, 5
-- Alleen. Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Eerst twee minuten alleen, zonder hulp
+- Vast? Hulpkaart, dan je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -266,7 +266,7 @@ Klaar? Opdracht 6. Ik kijk mee.
 <Timer :minuten="13" />
 
 <!--
-ZELFSTANDIG WERKEN (0:32 tot 0:45). Begin pas als controle 4 en 5 goed gingen. Anders opdracht 2 klassikaal en inkorten tot 8 minuten.
+ZELFSTANDIG WERKEN (0:32 tot 0:45). Begin pas als controle 4 en 5 goed gingen. Anders doe ik opdracht 2 klassikaal en kort ik de tijd in tot 8 minuten.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 5 (patstelling) is voor de verdieping; opdracht 6 (lees- en schrijfgroepen) is extra.
@@ -275,17 +275,17 @@ Huiswerk: basis wat niet af is, plus eventueel opdracht 5 (ongeveer 8 minuten); 
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Waarom een meerderheid van álle knopen?
-2. 7 knopen: meerderheid en maximale uitval?
-3. 6 knopen, 3 uit: nog besluiten?
+2. 7 knopen: wat is de meerderheid, en hoeveel mogen er uitvallen?
+3. 6 knopen, 3 uitgevallen: kan de groep nog besluiten?
 4. Wat snap je nog niet helemaal?
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden. Vraag 1 (doel 1): twee meerderheden delen altijd een knoop, dus niet twee verschillende besluiten. Bij de helft kunnen twee helften naast elkaar passen. Vraag 2 (doel 2): meerderheid 4, uitval 3. Vraag 3 (doel 3): nee, 3 werkende knopen is minder dan 4. Er wordt niets besloten: de kaart blijft vrij.
-Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 1, dan begin ik de volgende les met de animatie van slide 9 en vraag ik: welke knoop zit in beide groepen? Antwoorden als "een meerderheid is eerlijker" laten zien dat de kern mist.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 1, dan begin ik de volgende les met de animatie van slide 9 en vraag ik: welke knoop zit in beide groepen? Antwoorden als "een meerderheid is eerlijker" laten zien dat de kern ontbreekt.
 -->
 
 ---
@@ -297,5 +297,5 @@ layout: end
 Het eens worden zonder baas
 
 <!--
-AFSLUITING (0:49 tot 0:50). Eén zin: een groep zonder baas is veilig als elk besluit een meerderheid van alle knopen nodig heeft, en dat kost soms beschikbaarheid. Dan de brug naar L4.1 (vwo, opdracht 4): "Dit werkt als alle knopen eerlijk zijn. Wat als één knoop liegt of een kopie verandert?" Klas ruimt op.
+AFSLUITING (0:49 tot 0:50). Eén zin: een groep zonder baas is veilig als elk besluit een meerderheid van alle knopen nodig heeft, en dat kost soms beschikbaarheid. Dan de brug naar L4.1 (vwo, opdracht 4): "Dit werkt als alle knopen eerlijk zijn. Wat als één knoop liegt of een kopie verandert?" De klas ruimt op.
 -->

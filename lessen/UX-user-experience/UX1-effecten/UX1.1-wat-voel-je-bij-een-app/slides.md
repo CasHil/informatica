@@ -27,9 +27,9 @@ clicks: 1
 
 <!--
 VOORKENNIS (0:00 tot 0:04), CONTROLE 1. Ophalen uit F1.1: de drie vragen van een gebruiker.
-Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed: B. Wie D kiest, ziet een fout van het ontwerp nog als fout van de gebruiker (F1.1 stap 1): terug naar de deur.
-Wie A of C kiest, kent de drie vragen niet meer: pak de kaart van F1.1 erbij.
+Wie A of C kiest, kent de drie vragen niet meer: ik pak de kaart van F1.1 erbij.
 Tweede vraag, mondeling, uit F2.2: "Wat is het verschil tussen een uitspraak die je kunt toetsen en een mening?" Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Toetsbaar: je kunt het meten of vergelijken. Ik heb dit straks nodig bij het verwacht effect.
 Brug: "Een app kan alle drie de vragen goed beantwoorden en toch rot voelen. Daar gaat dit thema over."
 -->
@@ -88,9 +88,9 @@ clicks: 6
 <TweeApps />
 
 <!--
-ONTDEKKEN (0:07 tot 0:14). Eén klik per scherm. Klik 1: foutscherm. Klik 2: klaarscherm.
+ONTDEKKEN (0:07 tot 0:14). Ik klik per scherm. Klik 1 laat het foutscherm zien, klik 2 het klaarscherm.
 Stop na klik 2 en geef twee minuten: in tweetallen opschrijven wat er anders is, in eigen woorden (werkblad opdracht 1). Loop rond.
-Dan klik 3 tot 6: de vier verschillen lichten op. Per klik vraag ik eerst "Wat voel je hierbij?" en laat twee leerlingen een woord geven (vriendelijk, streng, snel, koud, speels).
+Bij klik 3 tot 6 lichten de vier verschillen op. Per klik vraag ik eerst "Wat voel je hierbij?" en laat twee leerlingen een woord geven (vriendelijk, streng, snel, koud, speels).
 Waarop de klas let: wat de maker koos (woorden, kleur, vorm), niet wat de app doet. Na elk verschil verklaart een leerling wat hij voelt en waarom.
 Zeg nog niet "ontwerpkeuze" of "effect": dat is de volgende slide.
 -->
@@ -117,8 +117,8 @@ clicks: 3
 <Stagger :at="1">
 
 - Uitleggen in twee zinnen waarom apps verschillen
-- Aanwijzen: keuze én effect in één zin
-- Kiezen: keuze bij gewenst gevoel, verwacht effect
+- Keuze en effect in één zin aanwijzen
+- Een keuze kiezen die bij het gevoel past
 
 </Stagger>
 
@@ -172,7 +172,7 @@ clicks: 1
 CONTROLE 2 (0:19 tot 0:20). Doel 1. Wisbordjes, tegelijk omhoog.
 Goed: A. B, C en D zijn bruikbaarheidsproblemen: vinden, kosten, feedback (F1).
 Wie B, C of D kiest: vraag "Kon je je doel bereiken?" Bij A kon dat wel, en toch is er iets.
-Minder dan 80% goed: nog twee klachten op het bord ("Ik word nerveus van de rode melding", "Ik kan Opslaan niet vinden") en laat de klas sorteren.
+Heeft minder dan 80% het goed, dan zet ik nog twee klachten op het bord ("Ik word nerveus van de rode melding", "Ik kan Opslaan niet vinden") en sorteert de klas ze.
 -->
 
 ---
@@ -189,7 +189,7 @@ Confetti na het betalen van je boete:
 
 <!--
 UITLEG stap 2 (0:20 tot 0:23). Eén nieuw idee: een ontwerper begint niet bij de kleur maar bij het gevoel dat bij het doel van de app past, en kiest daar keuzes bij.
-Voor de klik: "Wat voel je bij confetti na een boete?" Laat de klas eerst antwoorden.
+Voordat ik klik, vraag ik: "Wat voel je bij confetti na een boete?" De klas antwoordt eerst.
 Dezelfde keuze, andere app, ander effect. De ontwerper vraagt dus eerst: wat wil ik dat de gebruiker voelt, bij wie, en bij welke taak?
 -->
 
@@ -204,8 +204,8 @@ clicks: 1
 <!--
 CONTROLE 3 (0:23 tot 0:24). Doel 3. Wisbordjes, tegelijk omhoog.
 Goed: D. Wie A, B of C kiest, kiest "leuk" terwijl het doel "rustig en veilig" is. Vraag: "Wat voel je als je geld overmaakt en de app maakt een grapje?"
-Zeg erbij dat ik dit een verwacht effect noem: ik weet niet zeker of rust ook echt ontstaat. Dat komt zo bij het voordoen.
-Minder dan 80% goed: terug naar de boete: eerst het gevoel, dan de keuze.
+Ik zeg erbij dat ik dit een verwacht effect noem: ik weet niet zeker of rust ook echt ontstaat. Dat komt zo bij het voordoen.
+Heeft minder dan 80% het goed, dan ga ik terug naar de boete: eerst het gevoel, dan de keuze.
 -->
 
 ---
@@ -222,7 +222,7 @@ clicks: 4
 ]" />
 
 <!--
-VOORDOEN, hardop denken (0:24 tot 0:28). Pot is een verzonnen spaarapp. Eén klik per denkstap.
+VOORDOEN, hardop denken (0:24 tot 0:28). Pot is een verzonnen spaarapp. Ik klik per denkstap.
 Klik 1: "Eerst wat de ontwerper koos. Ik schrijf het op als een feit, zonder oordeel: confetti na elke storting."
 Klik 2: "Nu het effect: wat doet dit met mij? Ik voel me even beloond. Ik schrijf een gevoel op, geen oordeel als 'leuk' of 'stom'."
 Klik 3: "Bij wie? Bij Daan die net begint wel. Bij iemand die al jaren elke week spaart misschien niet. Het effect hangt dus af van de persoon."
@@ -244,10 +244,10 @@ clicks: 3
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:28 tot 0:32). Wij doen. Plantje is een verzonnen app voor kamerplanten.
-Voor klik 1: de klas let op de woorden "rekent op jou". Iedereen schrijft het effect in één zin op het wisbordje en steekt op. Ik loop langs en kies twee verschillende antwoorden (schuldig, zorgzaam, geïrriteerd) om te laten zien dat het effect per persoon verschilt. Een leerling verklaart waarom.
-Klik 1: het voorbeeldantwoord. Dan zelfde werkwijze voor "bij wie" (klik 2), alleen mondeling. Klik 3: het verwacht effect.
-Wie een oordeel opschrijft ("irritant", "leuk") in plaats van een gevoel: vraag "Wat voel je dan precies?"
-Minder dan 80% heeft een effect dat past bij de keuze: nog een melding op het bord ("Je plant is vandaag blij").
+Voordat ik klik, let de klas op de woorden "rekent op jou". Iedereen schrijft het effect in één zin op het wisbordje en houdt het omhoog. Ik loop langs en kies twee verschillende antwoorden (schuldig, zorgzaam, geïrriteerd) om te laten zien dat het effect per persoon verschilt. Een leerling verklaart waarom.
+Klik 1 geeft het voorbeeldantwoord. Voor "bij wie" (klik 2) werken we op dezelfde manier, maar mondeling. Klik 3 geeft het verwacht effect.
+Schrijft iemand een oordeel op ("irritant", "leuk") in plaats van een gevoel, dan vraag ik: "Wat voel je dan precies?"
+Past bij minder dan 80% het effect niet bij de keuze, dan zet ik nog een melding op het bord ("Je plant is vandaag blij").
 -->
 
 ---
@@ -261,23 +261,23 @@ clicks: 1
 <!--
 CONTROLE 5 (0:32 tot 0:33). Doel 2. Wisbordjes, tegelijk omhoog.
 Goed: C. A is een oordeel zonder keuze of effect. B is alleen een keuze. D is alleen een effect.
-Minder dan 80% goed: werkblad opdracht 2 samen beginnen voor ik ze loslaat.
-Alleen doorgaan naar zelfstandig werken als controle 3, 4 en 5 goed gingen.
+Heeft minder dan 80% het goed, dan beginnen we samen aan werkblad opdracht 2 voordat ik ze loslaat.
+Ik laat ze pas zelfstandig werken als controle 3, 4 en 5 goed gingen.
 -->
 
 ---
 
-# Nu jij: werk alleen verder op het werkblad
+# Werk nu zelf verder op het werkblad
 
 - Havo 2 en 3, vwo 3 en 4
-- Alleen; eerste twee minuten geen hulp
+- Alleen, de eerste twee minuten zonder hulp
 - Vast? Hulpkaart, dan buur, dan ik
 - Klaar? Begin aan opdracht 5
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:33 tot 0:45). Alleen starten als controle 3, 4 en 5 goed gingen.
+ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 3, 4 en 5 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 5 doe je thuis) en klaar (opdracht 5 beginnen, havo ook opdracht 4).
 Wie bij controle 3, 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag bij opdracht 2 "Hoe weet je dat het over het gevoel gaat?" en bij opdracht 3 en 4 "Hoe controleer je dat?". Havo: opdracht 2 (3 minuten) en 3 (5 minuten). Vwo: opdracht 3 (5 minuten) en 4 (5 minuten).
 Opdracht 5 is huiswerk voor iedereen, ongeveer 10 minuten.
@@ -285,7 +285,7 @@ Opdracht 5 is huiswerk voor iedereen, ongeveer 10 minuten.
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Twee apps zijn even bruikbaar maar voelen anders. Hoe kan dat?
 2. Noem een keuze uit een app van jou, plus het effect

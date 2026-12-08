@@ -28,7 +28,7 @@ Het maakt niet uit welke rij. Schrijf de letter op je wisbordje.
 <Keuze :opties="['7', '8', '28', '64']" :goed="2" />
 
 <!--
-VOORKENNIS (0:00 tot 0:04). Ophalen uit B1.5. Iedereen schrijft, tegelijk omhoog, dan klikken.
+VOORKENNIS (0:00 tot 0:04). Ophalen uit B1.5. Iedereen schrijft een letter op en houdt het bordje tegelijk omhoog. Daarna klik ik.
 Goed is C: 7 + 6 + 5 + 4 + 3 + 2 + 1 = 28.
 Wie A kiest, denkt aan insertion sort op een gesorteerde rij. Wie B kiest, telt één vergelijking per getal. Wie D kiest, vergelijkt alles met alles.
 Mondeling, uit D1.7, een traceervraag: i = 0, j = 5, dan while i < j met i = i + 1 en j = j - 1 erin. "Welke waarden hebben i en j als de lus stopt?" i is 3 en j is 2. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Wie i 2 en j 3 zegt, stopt een ronde te vroeg.
@@ -96,7 +96,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:10 tot 0:11). Per doel een werkwoord en hoe je het laat zien: ik kom er bij de controle en het exit-ticket op terug. Waarom dit ertoe doet: selection sort en insertion sort doen in het ergste geval 28 vergelijkingen voor 8 getallen. Vandaag leren we er een die met hoogstens 17 toekomt. Hoe langer de rij, hoe groter het verschil.
+DOELEN (0:10 tot 0:11). Per doel een werkwoord en hoe je het laat zien: ik kom er bij de controle en het exit-ticket op terug. Waarom dit ertoe doet: selection sort en insertion sort doen in het ergste geval 28 vergelijkingen voor 8 getallen. Vandaag leren we er een die hoogstens 17 vergelijkingen nodig heeft. Hoe langer de rij, hoe groter het verschil.
 Vwo leest daarnaast de recursieve functie, in het werkblad.
 -->
 
@@ -104,13 +104,13 @@ Vwo leest daarnaast de recursieve functie, in het werkblad.
 clicks: 8
 ---
 
-# De kleinste gaat erachter; schuif die wijzer één plek op
+# Zet de kleinste erachter en ga met die wijzer verder
 
 <Samenvoegen />
 
 <!--
-VOORDOEN, hardop denken (0:11 tot 0:15). Elke stap twee zinnen: "Welke twee getallen wijzen i en j aan?" en "De kleinste gaat erachter, en die wijzer schuift een plek op."
-Vanaf klik 3 zegt de klas het getal voor ik klik. Waarop de klas let: de twee wijzers. Na klik 8 verklaart een leerling waarom de 20 er zonder vergelijken achter gaat.
+VOORDOEN, hardop denken (0:11 tot 0:15). Elke stap twee zinnen: "Welke twee getallen wijzen i en j aan?" en "De kleinste zet ik erachter, en die wijzer schuift een plek op."
+Vanaf klik 3 zegt de klas het getal voordat ik klik. Waarop de klas let: de twee wijzers. Na klik 8 verklaart een leerling waarom de 20 er zonder vergelijken achter gaat.
 Klik 7: rechts is op, j staat voorbij het eind. Klik 8: de 20 gaat er zonder vergelijken achter.
 Daarna: "Kan het meer dan zeven zijn?" Nee: elke vergelijking zet één getal in de uitkomst, het laatste gaat er altijd zo achter.
 -->
@@ -129,7 +129,7 @@ Samenvoegen tot één gesorteerde rij. Schrijf de letter op je wisbordje.
 CONTROLE 1 (0:15 tot 0:17), doel 1. Wisbordjes, tegelijk omhoog.
 Goed is D: 2 of 3, 5 of 3, 5 of 4, 5 of 10, 9 of 10. Dan is links op en gaat 10 erachter.
 Wie B kiest, telt de laatste kaart mee. Wie C kiest, vergelijkt alles met alles (3 × 3). Wie A kiest, stopt te vroeg.
-Minder dan 80% goed: samen met de kaarten van een tweetal vooraan, i en j hardop.
+Heeft minder dan 80% het goed, dan doen we het samen met de kaarten van een tweetal vooraan en zeggen we i en j hardop.
 -->
 
 ---
@@ -164,10 +164,10 @@ clicks: 10
 <MergeBoom />
 
 <!--
-UITLEG stap 2 (0:21 tot 0:26). Eerst voorspellen, dan klikken. Waarop de klas let: de rijtjes in het midden en onderaan. Na klik 3 verklaart een leerling waarom het splitsen niet naar de getallen kijkt. "Bovenaan door elkaar, in het midden losse kaarten, onderaan gesorteerd."
+UITLEG stap 2 (0:21 tot 0:26). De klas voorspelt eerst, daarna klik ik. Waarop de klas let: de rijtjes in het midden en onderaan. Na klik 3 verklaart een leerling waarom het splitsen niet naar de getallen kijkt. "Bovenaan door elkaar, in het midden losse kaarten, onderaan gesorteerd."
 Klik 1: "Ik kijk nog niet naar de getallen, ik knip gewoon in het midden."
 Klik 3: "Losse kaarten. Nu begint het echte werk."
-Klik 5 tot en met 7 en klik 9: de klas zegt het samengevoegde rijtje voor.
+Klik 5 tot en met 7 en klik 9: de klas zegt het samengevoegde rijtje voordat ik klik.
 Klik 8: hardop samenvoegen zoals op slide 6: 2 of 4, 6 of 4, 6 of 8, de 8 erachter.
 Klik 10: samen 17 vergelijkingen. Selection sort: 28.
 Nu de naam: merge sort, in het Nederlands sorteren door samenvoegen (beide op het bord). De aanpak heet verdeel en heers: knip een groot probleem in stukjes die zo klein zijn dat ze vanzelf opgelost zijn, en zet ze slim weer in elkaar.
@@ -188,7 +188,7 @@ CONTROLE 2 (0:26 tot 0:28), doel 2. Wisbordjes, tegelijk omhoog.
 Goed is A. Splitsen op plek: 5 1 7 3 en 8 2 6 4. Paren: 1 5, 3 7, 2 8, 4 6. Rijtjes van vier: 1 3 5 7 en 2 4 6 8.
 Wie C kiest, verdeelt op waarde: klein links, groot rechts. Splitsen kijkt niet naar de getallen. Op deze fout let ik het meest.
 Wie B kiest, stopt na de paren. Wie D kiest, splitst alleen.
-Minder dan 80% goed: slide 10, klik 4 tot en met 9 opnieuw, de klas zegt voor.
+Heeft minder dan 80% het goed, dan doe ik slide 10, klik 4 tot en met 9, opnieuw en zegt de klas het antwoord voordat ik klik.
 -->
 
 ---
@@ -214,9 +214,9 @@ Schrijf de twee rijtjes van vier op je wisbordje.
 <!--
 BEGELEIDE INOEFENING en CONTROLE 3 (0:28 tot 0:34), doel 1 en 2. Het splitsen en het eerste paar doe ik voor op het bord: "14 of 3? 3. Eén vergelijking: 3 14."
 De andere paren en het eerste rijtje van vier in tweetallen. Het tweede rijtje van vier en het samenvoegen tot acht alleen.
-Na de rijtjes van vier klikken: wisbordjes omhoog. Goed: 3 9 14 21 en 2 7 11 18. Totaal na de laatste ronde: 17 vergelijkingen.
+Na de rijtjes van vier klik ik: wisbordjes omhoog. Goed: 3 9 14 21 en 2 7 11 18. Totaal na de laatste ronde: 17 vergelijkingen.
 Wie 3 14 9 21 schrijft, plakt de paren achter elkaar in plaats van samen te voegen.
-Minder dan 80% goed: laag 2 samen op het bord.
+Heeft minder dan 80% het goed, dan doen we laag 2 samen op het bord.
 -->
 
 ---
@@ -269,7 +269,7 @@ Wat doet de volgende ronde van de lus? Schrijf de letter op je wisbordje.
 CONTROLE 4 (0:38 tot 0:40), doel 3. Wisbordjes, tegelijk omhoog.
 Goed is B. links[1] is 5, rechts[0] is 3. 5 <= 3 is niet waar, dus het else-blok: append(3) en j = j + 1.
 Wie A kiest, leest links[i] als het kleinere getal of vergeet dat i al 1 is. Wie C kiest, pakt het goede getal maar schuift de verkeerde wijzer door. Wie D kiest, doet beide fout.
-Minder dan 80% goed: terug naar slide 13, één ronde samen met de animatie van slide 6.
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 13 en doen we één ronde samen met de animatie van slide 6.
 -->
 
 ---
@@ -290,9 +290,9 @@ Alleen. Klaar? Opdracht 5. Ik kijk mee.
 <Timer :minuten="7" />
 
 <!--
-ZELFSTANDIG WERKEN (0:40 tot 0:47). Alleen starten als controle 3 en 4 goed gingen. Alles op papier.
+ZELFSTANDIG WERKEN (0:40 tot 0:47). Ik begin pas als controle 3 en 4 goed gingen. Alles op papier.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 5).
-Wie bij controle 3 of 4 fout had, werkt eerst met mij aan de makkelijkste opdracht van de route.
+Wie bij controle 3 of 4 een fout had, werkt eerst met mij aan de makkelijkste opdracht van de route.
 Ik loop eerst langs wie bij controle 2 antwoord C koos.
 Huiswerk havo: opdracht 3 (ongeveer 15 minuten). Vwo: opdracht 3, 4b en 4c (ongeveer 25 minuten).
 -->

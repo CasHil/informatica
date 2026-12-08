@@ -13,7 +13,7 @@ transition: slide-left
 Van lineair tot exponentieel
 
 <!--
-Les B1.10, alleen vwo. Volgens de voorgestelde volgorde in leerjaar 5: B1.7 (stappen tellen) en B1.9 (de kortste route, met voor vwo opdracht 5 over het aantal routes) waren in leerjaar 4. Houd er dus rekening mee dat je de verdubbelproef moet ophalen. Volgende les: B2.1.
+Les B1.10, alleen vwo. Volgens de voorgestelde volgorde in leerjaar 5: B1.7 (stappen tellen) en B1.9 (de kortste route, met voor vwo opdracht 5 over het aantal routes) waren in leerjaar 4. Ik houd er dus rekening mee dat ik de verdubbelproef moet ophalen. Volgende les: B2.1.
 Klaarleggen: wisbordjes en stiften, werkblad B1.10 (één per leerling), exit-tickets, rekenmachines.
 -->
 
@@ -28,10 +28,10 @@ Bij n = 10, 20, 40 en 80 doet het 5, 20, 80 en 320 stappen. Schrijf de letter op
 <Keuze :opties="['zoals binair zoeken', 'lineair', 'kwadratisch', 'dat kun je niet zeggen']" :goed="2" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit B1.7: de verdubbelproef. Iedereen schrijft een letter en steekt het bordje tegelijk omhoog, dan klikken.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit B1.7: de verdubbelproef. Iedereen schrijft een letter op en houdt het bordje tegelijk omhoog. Daarna klik ik.
 Goed is C: elke verdubbeling van n geeft × 4 (5, 20, 80, 320). Wie B kiest, ziet dat het meer wordt, maar deelt niet: 20 / 5 is 4, niet 2. Wie A kiest, ziet "er komt steeds iets bij". Bij binair zoeken komt er steeds één bij, hier steeds meer. Wie D kiest, denkt dat je een formule nodig hebt: de verdubbelproef is juist de manier zonder formule.
-B1.7 is lang geleden. Laat na de klik één leerling de verdubbelproef navertellen: verdubbel n en kijk wat er met de stappen gebeurt. × 2 is lineair, × 4 is kwadratisch, één erbij is zoals binair zoeken (logaritmisch).
-Vervolgvraag: "In B1.7 verdubbelden we n. Vandaag doen we iets anders: n + 1." Zeg daar verder niets over.
+B1.7 is lang geleden. Na de klik laat ik één leerling de verdubbelproef navertellen: verdubbel n en kijk wat er met de stappen gebeurt. × 2 is lineair, × 4 is kwadratisch, één erbij is zoals binair zoeken (logaritmisch).
+Vervolgvraag: "In B1.7 verdubbelden we n. Vandaag doen we iets anders: n + 1." Daar zeg ik verder niets over.
 Tweede vraag mondeling, een traceervraag uit D1.8. Schrijf op het bord: stappen = 0, for i in range(5): for j in range(5): stappen = stappen + 1. "Welke waarde heeft stappen aan het eind?" (25). Wie 10 zegt, telt de twee lussen op. Wie 5 zegt, ziet de binnenste lus niet. Ik heb dit straks nodig bij n² stappen.
 Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 -->
@@ -45,10 +45,10 @@ clicks: 4
 <Wacht />
 
 <!--
-ONTDEKKEN (0:03 tot 0:07). Eerst de vraag, dan klikken. "Een computer doet 1 miljard stappen per seconde. Een algoritme doet n, n², n³ of 2ⁿ stappen. Hoe groot mag n zijn als je 1 seconde wacht?"
-Laat per rij eerst voorspellen: de tweetallen schrijven een getal op en een paar leerlingen zeggen het hardop. De klas let op hoe de grootste n krimpt van de eerste naar de laatste rij. Dan klikken.
+ONTDEKKEN (0:03 tot 0:07). Eerst stel ik de vraag, dan klik ik. "Een computer doet 1 miljard stappen per seconde. Een algoritme doet n, n², n³ of 2ⁿ stappen. Hoe groot mag n zijn als je 1 seconde wacht?"
+Per rij laat ik eerst voorspellen: de tweetallen schrijven een getal op en een paar leerlingen zeggen het hardop. De klas let op hoe de grootste n krimpt van de eerste naar de laatste rij. Dan klik ik.
 Klik 1: n: 1 miljard (dat verwachtten ze). Klik 2: n²: 31 622 (wortel van 10⁹). Klik 3: n³: 1000. Klik 4: 2ⁿ: 29. Dat is de verrassing: bijna iedereen gokt veel hoger.
-Vraag: "Waarom zo klein?" Een leerling verklaart het: 2¹⁰ is ongeveer 1000, dus 2³⁰ is ongeveer 10⁹. Nog geen naam: noem het "2ⁿ".
+Vraag: "Waarom zo klein?" Een leerling verklaart het: 2¹⁰ is ongeveer 1000, dus 2³⁰ is ongeveer 10⁹. Nog geen naam: ik noem het "2ⁿ".
 -->
 
 ---
@@ -60,7 +60,7 @@ clicks: 4
 <Wacht snel />
 
 <!--
-ONTDEKKEN (0:07 tot 0:11). De eerste twee kolommen staan er al. Voorspellen vóór elke klik: "Wat wordt de grootste n nu?" Iedereen schrijft een getal op het wisbordje. De klas let op de kolom van 2ⁿ.
+ONTDEKKEN (0:07 tot 0:11). De eerste twee kolommen staan er al. Vóór elke klik voorspelt de klas: "Wat wordt de grootste n nu?" Iedereen schrijft een getal op het wisbordje. De klas let op de kolom van 2ⁿ.
 Klik 1: n wordt 1000 keer zo groot (1 biljoen). Klik 2: n² wordt 32 keer zo groot (1 miljoen, wortel van 1000 is 31,6). Klik 3: n³ wordt 10 keer zo groot. Klik 4: 2ⁿ wordt 39: tien erbij.
 Vraag: "Zouden jullie voor dit algoritme een computer kopen die 1000 keer zo snel is?" Een leerling verklaart in eigen woorden waarom wel of niet.
 -->
@@ -71,7 +71,7 @@ build: words
 clicks: 1
 ---
 
-# Duizend keer sneller geeft bij 2ⁿ maar <Marker>10 erbij</Marker>
+# Duizend keer sneller? Bij 2ⁿ kan n maar <Marker>10 groter</Marker>
 
 Een slimmer algoritme wint van een snellere computer.
 
@@ -112,7 +112,7 @@ Dat heet **exponentiële** groei.
 <!--
 UITLEG stap 1 (0:13 tot 0:15). Eén nieuw idee: exponentieel. Groei waarbij n + 1 het werk verdubbelt. In B1.7 verdubbelden we n; hier gaat n steeds met 1 omhoog en verdubbelt het werk. Voor elke klik: "Hoe lang duurt deze?" De klas roept het of schrijft het op en let op de tijd bij elke klik. Een leerling verklaart waarom één erbij twee keer zoveel is.
 Klik 1 en 2: n = 29 paste nog net in een seconde; 30 geeft 1,1 seconde, 31 geeft 2,1 seconden. Hier zeg ik het hardop: "Eén erbij, twee keer zoveel." Klik 3: n = 40: 18 minuten. Klik 4: n = 50: 13 dagen. Klik 5: n = 60: 37 jaar. Klik 6: n = 100: 4 · 10¹³ jaar, bijna 3000 keer de leeftijd van het heelal (ongeveer 13,8 miljard jaar; bron in het lesplan).
-Bij binair zoeken was het precies andersom: n verdubbelen gaf één stap erbij. Exponentieel is de spiegel van logaritmisch. Verbinding: B1.3 en deze les als twee kanten van hetzelfde.
+Bij binair zoeken was het precies andersom: n verdubbelen gaf één stap erbij. Exponentieel is het omgekeerde van logaritmisch. Verbinding: B1.3 en deze les als twee kanten van hetzelfde.
 -->
 
 ---
@@ -179,7 +179,7 @@ VOORDOEN, hardop denken (0:21 tot 0:26). Eén nieuw idee: de O-notatie als regel
 Klik 1: n = 10: 3n² = 300, de rest is 70. Totaal 370, ongeveer 3,7 keer n². Klik 2: n = 100: 3n² is bijna alles. Totaal ÷ n² is 3,05. Klik 3: n = 1000: 3,005. Klik 4: n = 10 000: 3,0005.
 "De 5n en de 20 worden steeds onbelangrijker. De 3 blijft staan: dat is een vaste factor. Een vaste factor verandert niet wat verdubbelen doet, en dat is wat ik wilde weten."
 De regel: houd de grootste term, laat de vaste factor weg. 3n² + 5n + 20 is O(n²). In de O-notatie staat alleen wat bij grote n overblijft.
-Vergelijk met B1.7, opdracht 5c: toen zeiden we al dat de / 2 wegvalt. Nu zien we waarom.
+Ik vergelijk dit met B1.7, opdracht 5c: toen zeiden we al dat de / 2 wegvalt. Nu zien we waarom.
 -->
 
 ---
@@ -293,9 +293,9 @@ Klaar? Opdracht 6. Ik kijk mee.
 <Timer :minuten="8" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:45). Pas beginnen als controle 3, 4 en 5 goed gingen. Ze werken op papier; een rekenmachine mag.
+ZELFSTANDIG WERKEN (0:37 tot 0:45). Ik begin pas als controle 3, 4 en 5 goed gingen. De klas werkt op papier en een rekenmachine mag.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
-Wie bij controle 3, 4 of 5 onder de balk zat, werkt eerst met mij aan opdracht 2a (basis) of 3a (verdieping). Ik loop eerst langs de leerlingen die bij controle 4 antwoord B of C kozen en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Wie bij controle 3, 4 of 5 onder de 80% zat, werkt eerst met mij aan opdracht 2a (basis) of 3a (verdieping). Ik loop eerst langs de leerlingen die bij controle 4 antwoord B of C kozen en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Huiswerk basis: de rest van opdracht 2 en 3 en opdracht 6 (ongeveer 15 minuten). Verdieping: opdracht 4c, 5b en 6 (ongeveer 20 minuten). Opdracht 7 is extra en heeft een computer nodig.
 -->
 

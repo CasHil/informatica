@@ -29,7 +29,7 @@ Hoeveel vergelijkingen hoogstens? Schrijf de letter op je wisbordje.
 <Keuze :opties="['11', '12', '20', '2000']" :goed="0" />
 
 <!--
-VOORKENNIS (0:00 tot 0:04). Ophalen uit B1.3. Iedereen schrijft, tegelijk omhoog, dan klikken.
+VOORKENNIS (0:00 tot 0:04). Ophalen uit B1.3. Iedereen schrijft een letter op en houdt het bordje tegelijk omhoog. Daarna klik ik.
 Goed is A: één halvering extra maakt 2000 weer 1000.
 Wie C kiest, denkt lineair. Wie D kiest, verwart het met lineair zoeken. Wie B kiest, koppelt verdubbelen nog niet aan precies één halvering.
 Vervolgvraag: "En lineair zoeken, van 1000 naar 2000?" Schrijf op het bord: binair +1, lineair × 2.
@@ -41,14 +41,14 @@ Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 clicks: 3
 ---
 
-# Drie geheime algoritmen. Wat staat er bij 160?
+# Drie onbekende algoritmen. Wat staat er bij 160?
 
 <Verdubbeltabel />
 
 <!--
 ONTDEKKEN (0:04 tot 0:11). Tweetallen, drie minuten: "Voorspel de kolom n = 160. Schrijf erbij hoe je dat deed."
 Nog geen woorden als lineair of kwadratisch. Hulpvragen: "Wat gebeurt er met A als n verdubbelt? Deel eens 190 door 45." "Lijkt C op iets wat je kent?"
-Zeg waarop de klas let: wat er met elke rij gebeurt als n verdubbelt. Een leerling verklaart hoe hij tot zijn voorspelling kwam.
+Ik zeg waarop de klas let: wat er met elke rij gebeurt als n verdubbelt. Een leerling verklaart hoe hij tot zijn voorspelling kwam.
 Klik 1: de kolom 160. Wie zat in de buurt? Hoe deed je het?
 Klik 2: wat verdubbelen doet: × 4, × 2, + 1.
 "Welke algoritmen ken je die zo groeien?" C is binair zoeken, B lineair zoeken. A: wie herkent 45 of 28? Klik 3: de namen.
@@ -74,7 +74,7 @@ clicks: 3
 <Stagger :at="1">
 
 - Invullen: een verdubbeltabel afmaken
-- Uitleggen: de groei noemen, met één reden
+- Uitleggen: noem de groei en geef een reden
 - Voorspellen: wie wint, door te verdubbelen
 
 </Stagger>
@@ -87,7 +87,7 @@ Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er 
 
 ---
 
-# Seconden zeggen iets over de computer
+# Seconden zeggen vooral iets over de computer
 
 Sam sorteert 1000 getallen met selection sort: 2 seconden. Noor doet hetzelfde op haar oude laptop: 6 seconden.
 
@@ -97,7 +97,7 @@ Wie heeft het snellere algoritme?
 UITLEG stap 1 (0:13 tot 0:15). Mondeling, een paar leerlingen.
 Antwoord: hetzelfde algoritme. De seconden zeggen iets over de laptop.
 "Daarom tellen we stappen: vergelijkingen. Die zijn op elke computer hetzelfde: 499 500, bij Sam en bij Noor."
-Loopt de les uit, sla dan deze slide over en zeg deze zin bij het raadsel.
+Loopt de les uit, dan sla ik deze slide over en zeg ik deze zin bij het raadsel.
 -->
 
 ---
@@ -140,17 +140,17 @@ Wie A kiest, denkt aan binair zoeken. Wie D kiest, doet × 4 twee keer.
 clicks: 4
 ---
 
-# Bij grote n wint de langzaamste groei
+# Bij grote n wint de langzaamst groeiende lijn
 
 <Groeigrafiek />
 
 <!--
-UITLEG stap 3 (0:23 tot 0:28). Beide assen lopen tot 1000 en staan vast. Voor elke klik: "Waar gaat deze lijn heen? Wijs maar aan."
+UITLEG stap 3 (0:23 tot 0:28). Beide assen lopen tot 1000 en staan vast. Voordat ik klik: "Waar gaat deze lijn heen? Wijs maar aan."
 Klik 1, binair zoeken: zo plat dat je hem bijna niet ziet.
 Klik 2, lineair zoeken: een rechte lijn, bij 1000 getallen 1000.
 Klik 3, selection sort: eerst voorspellen. Bij 45 getallen 990 vergelijkingen, bij 46 al 1035: uit beeld.
 Klik 4: bij n = 1000 zou de grafiek 500 keer zo hoog moeten zijn.
-Zeg waarop de klas let: de hoogte van elke lijn bij n = 1000. Na klik 3 verklaart een leerling waarom selection sort uit beeld verdwijnt.
+Ik zeg waarop de klas let: de hoogte van elke lijn bij n = 1000. Na klik 3 verklaart een leerling waarom selection sort uit beeld verdwijnt.
 Slotzin: "Een snellere computer schuift de lijn een beetje, maar verandert de vorm niet."
 -->
 
@@ -194,7 +194,7 @@ Hoeveel stappen doet insertion sort in het ergste geval bij n = 800, ongeveer? S
 <!--
 BEGELEIDE INOEFENING en CONTROLE 3 (0:30 tot 0:36), doel 1. Lineair zoeken doe ik voor op het bord: 100, 200, 400, 800.
 Binair zoeken in tweetallen: 7, 8, 9, 10. Insertion sort alleen: 4950, dan steeds × 4.
-Eerst schrijft iedereen het op het wisbordje, dan klik ik. Goed: ongeveer 317 000 (alles tussen 300 000 en 320 000). Precies is het 319 600.
+Iedereen schrijft het eerst op het wisbordje. Daarna klik ik. Goed: ongeveer 317 000 (alles tussen 300 000 en 320 000). Precies is het 319 600.
 Wie rond 39 600 uitkomt, rekent × 2. Wie rond 4953 uitkomt, denkt aan binair zoeken.
 Heeft minder dan 80% het goed, maak dan de rij samen op het bord, met de pijlen × 4.
 -->
@@ -203,7 +203,7 @@ Heeft minder dan 80% het goed, maak dan de rij samen op het bord, met de pijlen 
 clicks: 1
 ---
 
-# K begint hoger dan L. Wie wint bij n = 80?
+# K begint hoger dan L. Wie heeft bij n = 80 de minste stappen?
 
 K: 100 stappen bij n = 10, groeit lineair. L: 30 stappen bij n = 10, groeit kwadratisch.
 
@@ -234,9 +234,9 @@ Klaar? Opdracht 7. Ik kijk mee.
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:38 tot 0:47). Pas starten als controle 3 en 4 goed gingen. Ze werken op papier; een rekenmachine mag.
+ZELFSTANDIG WERKEN (0:38 tot 0:47). Ik begin pas als controle 3 en 4 goed gingen. De klas werkt op papier en een rekenmachine mag.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
-Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 2. Ik loop eerst langs de leerlingen die bij controle 4 antwoord B kozen en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Wie bij controle 3 of 4 een fout had, werkt eerst met mij aan opdracht 2. Ik loop eerst langs de leerlingen die bij controle 4 antwoord B kozen en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Havo maakt van opdracht 3 onderdeel a tot en met d; 3e is huiswerk.
 Huiswerk havo: opdracht 3e en 6a (ongeveer 20 minuten). Vwo: opdracht 3, 6a en 6b (ongeveer 30 minuten).
 -->

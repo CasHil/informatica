@@ -20,7 +20,7 @@ Aan het eind van deze les kan de leerling:
 2. een methode **schrijven** die de objecten langsloopt die het object vasthoudt en van elk een methode aanroept of een attribuut leest (toepassen). Je laat het zien door de regel te schrijven die een speler vraagt of hij leeft (controlemoment 2, opdracht 1a en 1b en exit-ticket vraag 2);
 3. **voorspellen** wat een programma doet als twee plekken hetzelfde object vasthouden: het object is gedeeld, niet gekopieerd (toepassen). Je laat het zien door de uitvoer op te schrijven (controlemoment 3 en exit-ticket vraag 3).
 
-Waarom dit ertoe doet: geen enkel programma van enige omvang bestaat uit één klasse. Een spel heeft teams met spelers, een winkel een wagen met producten, een muziekapp afspeellijsten met nummers. Wie objecten kan laten samenwerken, bouwt een groot programma op uit kleine stukken die elk hun eigen werk doen. Dat is het opdelen van D1.19, nu met gegevens erbij.
+Waarom dit ertoe doet: een groter programma bestaat nooit uit één klasse. Een spel heeft teams met spelers, een winkel een wagen met producten, een muziekapp afspeellijsten met nummers. Wie objecten kan laten samenwerken, bouwt een groot programma op uit kleine stukken die elk hun eigen werk doen. Dat is het opdelen van D1.19, nu met gegevens erbij.
 
 De doelen komen op slide 5, na het rollenspel. Dat is een bewuste keuze: de leerlingen bedenken eerst zelf dat het team het aan de spelers moet vragen, en merken zelf dat het team de spelers vasthoudt en geen kopie van hun gegevens. De slide toont per doel het werkwoord en het criterium.
 
@@ -180,7 +180,7 @@ Wat de foute antwoorden betekenen:
 
 - Moment 1, antwoord A (Daan): de leerling telt de indexen vanaf 1.
 - Moment 1, antwoord C (Rood): de leerling stopt bij het team en leest daar het attribuut `naam`.
-- Moment 1, antwoord D (een foutmelding): de leerling denkt dat twee punten achter elkaar niet kan.
+- Moment 1, antwoord D (een foutmelding): de leerling denkt dat twee punten achter elkaar niet mogen.
 - Moment 2, antwoord A (`leeft(speler)`): de losse functie van vóór D1.26. Die naam bestaat niet: een `NameError`.
 - Moment 2, antwoord B (`self.leeft()`): de leerling vraagt het aan het team zelf. In deze methode is `self` het team, en een team heeft geen methode `leeft` (`AttributeError`). Dit is de fout die deze vraag moet vangen.
 - Moment 2, antwoord D (`Speler.leeft()`): de leerling vraagt het aan de mal in plaats van aan één speler.

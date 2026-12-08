@@ -113,7 +113,7 @@ Vier controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbord
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | Iemand maakt in een uur een nummer. Waar grijpt techniek in? | A (maken) | 1 | Slide 8 opnieuw, plus: "De app toont je elke dag nieuwe nummers" (kiezen) |
 | 2 | 11 | Met zicht op de tellers: wat klopt? | C (elke wereld krijgt een andere winnaar) | 2 | Slide 5, met zicht, wereld 1 tot 3: wie won, en kwam dat door het nummer? |
-| 3 | 13 | Welke zin onderbouwt zijn bewering? | D (nieuwe makers vallen minder op, want de populairste nummers krijgen de meeste luisteraars) | 3 | Bij elke zin: "Waarom?" Een bewering heeft een reden die een ander kan nakijken |
+| 3 | 13 | Welke bewering heeft een reden? | D (nieuwe makers vallen minder op, want de populairste nummers krijgen de meeste luisteraars) | 3 | Bij elke zin: "Waarom?" Een bewering heeft een reden die een ander kan nakijken |
 | 4 | 14 | Beeldgenerator: voor wie? (wisbordje) | Een groep met een kloppend effect (wie niet kan tekenen; illustratoren) | 3 | Opdracht 2c klassikaal, korter zelfstandig werken |
 
 **Begeleide inoefening (slide 14, 5 minuten), werkblad opdracht 2.** Een beeldgenerator maakt in seconden een beeld uit een tekstregel.

@@ -15,7 +15,7 @@ Wat de notities werkelijk zijn (voor de docent):
 | C Reserveren geeft geen teken | 5, 6 | Sam, Yara (2 van 5) | 2 (een dubbele reservering is terug te draaien) | 4 |
 | D Kleur is lelijk | 10 | Noor (1 van 5) | 1 (smaak, geen probleem voor de taak) | 1 |
 | E Afzeggen zonder vraag vooraf | 11 | Mo (1 van 5) | 4 (weg zonder terug) | 4 |
-| F Tabblad Mijn leningen valt weg | 12 | alle vijf (5 van 5) | 1 (2 tot 3 s zoeken) | 5 |
+| F Tabblad Mijn leningen valt niet op | 12 | alle vijf (5 van 5) | 1 (2 tot 3 s zoeken) | 5 |
 
 Taak 1 lukte bij 4 van 5 (Daan niet), taak 2 bij 2 van 5 (Noor en Yara wel), taak 3 bij 4 van 5 (Mo niet).
 Volgorde op score: A (12), B (9), F (5), E (4), C (4), D (1). C en E hebben dezelfde score; de ernst gaat voor, dus E staat boven C. De bovenste drie, plus elk probleem met ernst 4 (E, dat al op plek 4 staat), geven vier verbeteringen: A, B, F en E.

@@ -41,7 +41,7 @@ Tweede vraag mondeling, uit C1.1 (een eerdere unit): "In C1.1 stond de zin: de a
 
 ---
 
-# Dit is de weg door C3
+# Zo is unit C3 opgebouwd
 
 - Les 1: wat een vorm bewaart
 - Les 2: welke vorm past, en waarom
@@ -195,7 +195,7 @@ Kun je er de lijst met klassen weer van maken?
 <!--
 CONTROLE 2 (0:23 tot 0:25). Wisbordjes, tegelijk omhoog. Doel 2.
 Goed: D. De klassen zijn bij het omzetten weggelaten. Geen lus kan ze terughalen.
-Wie A kiest, ziet een lus als toverkunst: een lus verwerkt wat er is, hij maakt geen nieuwe gegevens. Wie B kiest: len() telt alleen. Wie C kiest, denkt dat een eerste leerling nog een kaart heeft: nergens staat nog een kaart.
+Wie A kiest, ziet een lus als toverkunst: een lus verwerkt wat er is, hij maakt geen nieuwe gegevens. Wie B kiest: len() telt alleen. Wie C kiest, denkt dat Sam nog ergens een kaart heeft: nergens staat nog een kaart.
 Minder dan 80% goed: slide 8 terug en de vraag hardop: "Waar staat de klas van Sam?"
 -->
 
@@ -292,8 +292,8 @@ Controle: de dictionary is {"Zomerwind": 2011, "Nachtvuur": 2019, "Maanbrug": 20
 # Nu jij: werk alleen verder
 
 - Havo: 3 en 4. Vwo: 3 en 5.
-- Alleen; eerste twee minuten zonder hulp
-- Hulp: kaart, buur, docent
+- Alleen, de eerste twee minuten zonder hulp
+- Hulp: eerst kaart, dan buur, dan ik
 - Klaar? Opdracht 6. De rest is huiswerk
 
 <Timer :minuten="10" />

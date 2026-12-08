@@ -30,12 +30,12 @@ Zoals in E1.7. Schrijf de letter op je wisbordje.
 <Keuze :opties="['De router kiest een ander adres', 'Het pakketje wordt toch verstuurd', 'De computer maakt zelf een adres', 'Je krijgt geen adres: server niet gevonden']" :goed="3" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit E1.7. Iedereen schrijft, op mijn teken tegelijk omhoog, daarna klik ik.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit E1.7. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog, daarna klik ik.
 Goed: D. Zonder adres kan er geen pakketje met een Aan worden gemaakt, dus de browser meldt dat de server niet gevonden is.
 Wie A kiest, denkt dat een router namen kan oplossen: dat deed R1 in het rollenspel van E1.7 niet. Wie B kiest, vergeet dat Aan een adres moet zijn. Wie C kiest, denkt dat een computer adressen verzint: wie het netwerk beheert, geeft de adressen uit (L2.1).
-Tweede vraag, mondeling, uit L1.4: "Wat gebeurt er met een pakketje als de rij van een router vol is?" (het valt weg). Ik wacht minstens drie seconden en kies een leerling met een naamstokje; een tweede leerling zegt het in eigen woorden. Wie "het wacht langer" zegt, denkt aan een rij die nooit vol raakt: herhaal dat er een vast aantal plekken is. Dat heb ik straks nodig bij de loketten.
-Koppel door: "Er zijn ruim vierhonderd miljoen domeinnamen. Wie heeft het boek met al die namen?" (411,6 miljoen aan het eind van Q3 2026; het aantal wisselt per kwartaal; zie Materiaal.) Bron: Verisign, The Domain Name Industry Brief (DNIB), Q3 2026 (dnib.com).
-Minder dan 80% goed: één minuut terug naar het telefoonboek van E1.7.
+Tweede vraag, mondeling, uit L1.4: "Wat gebeurt er met een pakketje als de rij van een router vol is?" (het valt weg). Ik wacht minstens drie seconden en kies een leerling met een naamstokje; een tweede leerling zegt het in eigen woorden. Wie "het wacht langer" zegt, denkt aan een rij die nooit vol raakt. Dan herhaal ik dat er een vast aantal plekken is. Dat heb ik straks nodig bij de loketten.
+Ik koppel door: "Er zijn ruim vierhonderd miljoen domeinnamen. Wie heeft het boek met al die namen?" (411,6 miljoen aan het eind van Q3 2026; het aantal wisselt per kwartaal; zie Materiaal.) Bron: Verisign, The Domain Name Industry Brief (DNIB), Q3 2026 (dnib.com).
+Heeft minder dan 80% het goed, dan ga ik één minuut terug naar het telefoonboek van E1.7.
 -->
 
 ---
@@ -50,8 +50,8 @@ Vier loketten weten elk een stukje.
 
 <!--
 ONTDEKKEN (0:03 tot 0:05). Ik zeg: "Het boek met alle namen staat niet op één computer. Er zijn vier loketten, elk weet een klein stukje. Jullie moeten het adres van www.fietsclub.example vinden. Je begint bij loket P."
-Vraag eerst: "Waarom zou één computer dat boek niet kunnen hebben?" Laat twee antwoorden komen (te groot, te druk, valt uit, wie bepaalt wat erin staat). Link met L1.4: één rij die vol raakt is precies wat je dan krijgt.
-Nog niets over servers of hiërarchie.
+Ik vraag eerst: "Waarom zou één computer dat boek niet kunnen hebben?" Ik laat twee antwoorden komen (te groot, te druk, valt uit, wie bepaalt wat erin staat). Ik koppel dat aan L1.4: één rij die vol raakt is precies wat je dan krijgt.
+Ik zeg nog niets over servers of hiërarchie.
 -->
 
 ---
@@ -63,12 +63,12 @@ clicks: 3
 <Loketten />
 
 <!--
-ONTDEKKEN (0:05 tot 0:10). Op het scherm staan de vier loketten. Voor de eerste klik, 2 minuten in tweetallen op het wisbordje: "In welke volgorde bezoek je de loketten? Welk loket geeft het adres?"
+ONTDEKKEN (0:05 tot 0:10). Op het scherm staan de vier loketten. Vóór de eerste klik, 2 minuten in tweetallen op het wisbordje: "In welke volgorde bezoek je de loketten? Welk loket geeft het adres?"
 Verwacht: P, R, T. Wie P, R, T zegt, mag uitleggen waarom: "Het eindigt op .example, dus naar R. Dan fietsclub, dus naar T."
-Zeg waarop de klas let: welk loket een verwijzing geeft en welk een adres. Klik 1 tot 3 laten de stappen zien. Vraag steeds: "Welke regel gebruik je?"
-Dan zonder klikken, op het wisbordje: "En mail.fietsclub.example? In welke volgorde?" (zelfde: P, R, T, nu de regel mail).
-Vraag: "Welk loket kende het adres? Welk loket kende alles?" Antwoord: alleen T gaf een adres, geen enkel loket kende alles.
-Een leerling verklaart hoe hij de naam las: van rechts naar links. Noem het nog niet DNS-hiërarchie.
+Ik zeg waarop de klas let: welk loket een verwijzing geeft en welk een adres. Klik 1 tot 3 laten de stappen zien. Ik vraag steeds: "Welke regel gebruik je?"
+Dan zonder klikken, op het wisbordje: "En mail.fietsclub.example? In welke volgorde?" (dezelfde route: P, R, T, nu met de regel mail).
+Ik vraag: "Welk loket kende het adres? Welk loket kende alles?" Antwoord: alleen T gaf een adres, geen enkel loket kende alles.
+Een leerling verklaart hoe hij de naam las: van rechts naar links. Ik noem het nog niet DNS-hiërarchie.
 -->
 
 ---
@@ -79,7 +79,7 @@ build: words
 # Lees de naam van <Marker>rechts naar links</Marker>
 
 <!--
-ONTDEKKEN (0:10 tot 0:11). De ontdekking in één zin, met de tweede helft erbij: elk loket wijst het volgende aan. Nu de namen, en koppel ze aan E1.7: loket P is de wortelserver (kent alleen de uiteinden, zoals .nl en .com). Loket R is de server van het topniveaudomein, hier .example, in het echt .nl. Loket T is de server van het domein zelf. Samen heet dit DNS: het is de hiërarchie, een boom van servers.
+ONTDEKKEN (0:10 tot 0:11). De ontdekking in één zin, met de tweede helft erbij: elk loket wijst het volgende aan. Nu geef ik de namen en koppel ik ze aan E1.7: loket P is de wortelserver (kent alleen de uiteinden, zoals .nl en .com). Loket R is de server van het topniveaudomein, hier .example, in het echt .nl. Loket T is de server van het domein zelf. Samen heet dit DNS: het is de hiërarchie, een boom van servers.
 In het echt zijn er 13 adressen voor wortelservers (letters a tot en met m), achter elk staan honderden machines verspreid over de wereld (nakijken op root-servers.org: de aantallen wisselen).
 -->
 
@@ -99,7 +99,7 @@ clicks: 3
 
 <!--
 DOELEN (0:11 tot 0:12). Waarom dit ertoe doet: elke app die je opent, begint met een naam opzoeken. Wie dit snapt, begrijpt waarom een site soms nog "op het oude adres" staat na een verhuizing en waarom DNS niet bij elk bezoek een rondreis maakt.
-Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
+Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Doel 1 controleren we met controle 1 en 4, doel 2 met controle 2, doel 3 met controle 3. Alle drie komen terug in het exit-ticket.
 -->
 
@@ -113,10 +113,10 @@ clicks: 8
 
 <!--
 UITLEG stap 1 en VOORDOEN (0:12 tot 0:18). Eén nieuw idee: jouw telefoon vraagt het niet zelf rond, een resolver doet het zoekwerk. Dat is de DNS-server die je school, thuisrouter of provider instelt.
-Drie zinnen bij elk bericht, steeds dezelfde: "Wie vraag ik? Wat weet die? Verwijst hij door of geeft hij een adres?" Eerst voorspellen: voor klik 2 vraag ik "welke server vraagt de resolver als eerste?" (de wortelserver, de enige die hij altijd kent).
-Klik 1: "Jij weet alleen de naam. Jij vraagt de resolver." Klik 2: "De resolver begint bij de wortelserver, net als jullie bij loket P." Klik 3: "De wortelserver kent geen adres, wel wie .example kent: een verwijzing." Klik 4 en 5: "Zelfde vraag aan de .example-server, weer een verwijzing, nu naar fietsclub.example." Klik 6 en 7: "De server van het domein kent het adres. Dit is het eerste bericht dat een adres bevat, in het geel." Klik 8: "De resolver geeft het adres aan jou." Dat adres is het Aan dat de routers uit L2.1 gebruiken.
-De klas let op de gele berichten, want alleen daarin staat een adres. Na klik 3 verklaart een leerling waarom de wortelserver geen adres geeft. Vanaf klik 4 laat ik de klas de drie zinnen meezeggen. Achtmaal een bericht: vier heen, vier terug.
-Nog niet: het geheugen van de resolver.
+Drie zinnen bij elk bericht, steeds dezelfde: "Wie vraag ik? Wat weet die? Verwijst hij door of geeft hij een adres?" De klas voorspelt eerst: vóór klik 2 vraag ik "welke server vraagt de resolver als eerste?" (de wortelserver, de enige die hij altijd kent).
+Klik 1: "Jij weet alleen de naam. Jij vraagt de resolver." Klik 2: "De resolver begint bij de wortelserver, net als jullie bij loket P." Klik 3: "De wortelserver kent geen adres, wel wie .example kent: een verwijzing." Klik 4 en 5: "Dezelfde vraag aan de .example-server, weer een verwijzing, nu naar fietsclub.example." Klik 6 en 7: "De server van het domein kent het adres. Dit is het eerste bericht dat een adres bevat, in het geel." Klik 8: "De resolver geeft het adres aan jou." Dat adres is het Aan dat de routers uit L2.1 gebruiken.
+De klas let op de gele berichten, want alleen daarin staat een adres. Na klik 3 verklaart een leerling waarom de wortelserver geen adres geeft. Vanaf klik 4 laat ik de klas de drie zinnen meezeggen. Acht berichten: vier heen, vier terug.
+Het geheugen van de resolver komt hier nog niet aan bod.
 -->
 
 ---
@@ -131,8 +131,8 @@ Naam: www.bakkerij.example. De resolver weet nog niets.
 
 <!--
 CONTROLE 1 (0:18 tot 0:19). Wisbordjes, tegelijk omhoog, dan klikken. Goed: C. De resolver begint bij de wortelserver, dan de server van het topniveaudomein, dan de server van het domein.
-Wie A kiest, begint bij de naam (links) in plaats van het eind (rechts): terug naar slide 5, "van rechts naar links". Wie B kiest, kent de wortel maar slaat de volgorde over. Wie D kiest, leest de naam in de goede richting maar begint met het domein.
-Minder dan 80% goed: naam op het bord en per stuk een pijl van rechts naar links tekenen.
+Wie A kiest, begint bij de naam (links) in plaats van het eind (rechts): dan ga ik terug naar slide 5, "van rechts naar links". Wie B kiest, kent de wortel maar slaat de volgorde over. Wie D kiest, leest de naam in de goede richting maar begint met het domein.
+Heeft minder dan 80% het goed, dan zet ik de naam op het bord en teken ik per stuk een pijl van rechts naar links.
 -->
 
 ---
@@ -144,9 +144,9 @@ clicks: 2
 <DnsKetting scenario="antwoord" />
 
 <!--
-UITLEG stap 2 (0:19 tot 0:21). Eén nieuw idee: het geheugen (de cache). Noor vraagt een minuut later dezelfde naam. Voor klik 1 vraag ik: "Hoeveel servers moet de resolver nu vragen?"
+UITLEG stap 2 (0:19 tot 0:21). Eén nieuw idee: het geheugen (de cache). Noor vraagt een minuut later dezelfde naam. Vóór klik 1 vraag ik: "Hoeveel servers moet de resolver nu vragen?"
 Klik 1: Noor vraagt. Klik 2: de resolver heeft het adres onthouden en antwoordt meteen. Twee berichten in plaats van acht.
-Zeg het nadrukkelijk: de resolver onthoudt niet alleen het adres, maar alles wat hij leert, ook wie hij moet vragen. Dat staat op de volgende slide als vraag.
+Ik zeg nadrukkelijk dat de resolver niet alleen het adres onthoudt, maar alles wat hij leert, ook wie hij moet vragen. Dat staat op de volgende slide als vraag.
 -->
 
 ---
@@ -162,7 +162,7 @@ De resolver heeft www.fietsclub.example net opgezocht. Tel vraag en antwoord apa
 <!--
 CONTROLE 2 (0:21 tot 0:22). Wisbordjes, dan klikken. Goed: B (4). Noor vraagt de resolver (1), de resolver vraagt direct de server van fietsclub.example (2), die antwoordt (3), de resolver antwoordt Noor (4). Wortel en .example slaat hij over: hij onthield wie fietsclub.example kent.
 Wie A kiest (2), denkt dat de naam hetzelfde is; het is een andere naam, dus het adres staat niet in het geheugen. Wie C kiest (6), vraagt ook nog de .example-server. Wie D kiest (8), onthoudt niets.
-Minder dan 80% goed: de volgende slide laat het zien; vraag daarna opnieuw.
+Heeft minder dan 80% het goed, dan laat de volgende slide het zien en vraag ik daarna opnieuw.
 -->
 
 ---
@@ -174,9 +174,9 @@ clicks: 4
 <DnsKetting scenario="verwijzing" />
 
 <!--
-UITLEG stap 2 (0:22 tot 0:24). De aanwijzing bij controle 2. Eerst voorspellen met de klas, dan klikken. Klik 1: Noor vraagt. Klik 2: de resolver vraagt meteen de server van fietsclub.example, want hij onthield wie dat is. Klik 3: de domeinserver geeft het adres van mail. Klik 4: Noor krijgt het adres.
-Daarmee vragen de wortelservers van de wereld niet bij elk bezoek. Dat scheelt enorm verkeer: denk aan L1.4, één rij die vol raakt.
-Hardop: "Hoe vaker de resolver iets al weet, hoe minder hij rondvraagt." Daar komt iets bij: onthouden kan ook verkeerd gaan. Dat is de volgende stap.
+UITLEG stap 2 (0:22 tot 0:24). De aanwijzing bij controle 2. Eerst voorspel ik met de klas, dan klik ik. Klik 1: Noor vraagt. Klik 2: de resolver vraagt meteen de server van fietsclub.example, want hij onthield wie dat is. Klik 3: de domeinserver geeft het adres van mail. Klik 4: Noor krijgt het adres.
+Daardoor krijgen de wortelservers van de wereld niet bij elk bezoek een vraag. Dat scheelt enorm verkeer: denk aan L1.4, één rij die vol raakt.
+Ik zeg hardop: "Hoe vaker de resolver iets al weet, hoe minder hij rondvraagt." Daar komt iets bij: onthouden kan ook verkeerd gaan. Dat is de volgende stap.
 -->
 
 ---
@@ -189,25 +189,25 @@ clicks: 5
 
 <!--
 UITLEG stap 3 (0:24 tot 0:28). Eén nieuw idee: elk antwoord heeft een TTL (time to live), de tijd in seconden dat de resolver het mag onthouden. Hier 3600 seconden, dus een uur. Daarna vergeet hij het en vraagt opnieuw.
-Voor elke klik voorspelt de klas: "Welk adres krijgt Noor?" De klas let op het tijdstip van de wijziging en dat van het einde van de TTL. Na klik 3 verklaart een leerling waarom Noor nog het oude adres krijgt. Klik 1: de resolver onthoudt .50 tot 11:00. Klik 2: om 10:20 verhuist de fietsclub naar .60. Klik 3: Noor vraagt om 10:30: de resolver heeft nog .50 onthouden en geeft dat. Klik 4: om 11:00 is de TTL op. Klik 5: Daan vraagt om 11:05: nu krijgt hij .60.
+Vóór elke klik voorspelt de klas: "Welk adres krijgt Noor?" De klas let op het tijdstip van de wijziging en dat van het einde van de TTL. Na klik 3 verklaart een leerling waarom Noor nog het oude adres krijgt. Klik 1: de resolver onthoudt .50 tot 11:00. Klik 2: om 10:20 verhuist de fietsclub naar .60. Klik 3: Noor vraagt om 10:30: de resolver heeft nog .50 onthouden en geeft dat. Klik 4: om 11:00 is de TTL op. Klik 5: Daan vraagt om 11:05: nu krijgt hij .60.
 Boodschap: een verhuizing werkt niet meteen overal. Wie snel wil verhuizen, zet de TTL vooraf laag. Daar gaat opdracht 3d over.
-Kort noemen, niet uitwerken: er is geen teken van de domeinserver aan de resolver dat er iets is veranderd.
+Ik noem kort, zonder het uit te werken, dat de domeinserver de resolver niet laat weten dat er iets is veranderd.
 -->
 
 ---
 clicks: 1
 ---
 
-# TTL is 1 uur. Het adres wijzigt om 10:20. Wat krijgt Noor om 10:50?
+# Het adres wijzigt om 10:20. Wat krijgt Noor om 10:50?
 
-De resolver leerde het adres om 10:00.
+De resolver leerde het adres om 10:00. De TTL is 1 uur.
 
 <Keuze :opties="['Het oude adres', 'Het nieuwe adres', 'Geen adres', 'Eerst oud, dan nieuw']" :goed="0" />
 
 <!--
 CONTROLE 3 (0:28 tot 0:30). Wisbordjes, dan klikken. Goed: A. De TTL loopt tot 11:00, dus om 10:50 geeft de resolver nog het oude adres, ook al is het adres om 10:20 gewijzigd.
 Wie B kiest, denkt dat de resolver wijzigingen ziet: hij vraagt pas na de TTL opnieuw. Wie C kiest, denkt dat de resolver na een wijziging geen adres meer heeft. Wie D kiest, denkt in twee stappen; er is maar één antwoord per vraag.
-Minder dan 80% goed: tijdlijn van de vorige slide nog eens klikken, nu met de vraag bij elke klik: "wat zou de resolver nu zeggen?"
+Heeft minder dan 80% het goed, dan klik ik de tijdlijn van de vorige slide nog eens door, nu met de vraag bij elke klik: "wat zou de resolver nu zeggen?"
 -->
 
 ---
@@ -216,7 +216,7 @@ clicks: 2
 
 # Samen: zoek het adres op je werkblad
 
-Opdracht 1. De loketten van het werkblad zijn dezelfde als net, met loket U erbij.
+Opdracht 1. Dit zijn dezelfde loketten als net, met loket U erbij.
 
 Zoek shop.bakkerij.example. Welk loket geeft het adres? Schrijf de letter op je wisbordje.
 
@@ -229,19 +229,19 @@ Loket U, via P en R.
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:35). Ik doe 1a voor (1 minuut): "shop.bakkerij.example. Eindigt op .example, dus P zegt: naar R. R: bakkerij, dus naar U. U: shop, dat is 198.51.100.21."
 Wij doen 1b in tweetallen (2 minuten): mail.fietsclub.example. Jij doet 1c alleen (2 minuten): www.bakkerij.test, met een verrassing: het loket S heeft alleen klas en geen bakkerij.
-Dan wisbordje, vraag op slide: welk loket geeft het adres van shop.bakkerij.example? Goed: U. Klik 1 toont de vraag, klik 2 toont het antwoord.
+Dan komt het wisbordje, met de vraag op de slide: welk loket geeft het adres van shop.bakkerij.example? Goed: U. Klik 1 toont de vraag, klik 2 toont het antwoord.
 Wie R schrijft, stopt bij de verwijzing en haalt een verwijzing en een adres door elkaar. Wie P schrijft, denkt dat het hoofdloket alles weet. Wie T schrijft, denkt dat het domein van de fietsclub ook de bakkerij kent.
-Minder dan 80% goed: opdracht 1b klassikaal.
+Heeft minder dan 80% het goed, dan doe ik opdracht 1b klassikaal.
 -->
 
 ---
 
-# Nu jij: werk alleen verder op het werkblad
+# Werk nu zelf verder op het werkblad
 
 - Havo: 2a-c, 3, 4
 - Vwo: 2c, 2d, 3, 5
-- Alleen. Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Eerst twee minuten alleen, zonder hulp
+- Vast? Hulpkaart, dan je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -252,7 +252,7 @@ Lastig? Begin met 1d. Klaar? 3d.
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:47). Begin pas als controle 3 en 4 goed gingen. Anders: opdracht 1b klassikaal en daarna 1d als steun en de tijd inkorten tot 9 minuten.
+ZELFSTANDIG WERKEN (0:35 tot 0:47). Begin pas als controle 3 en 4 goed gingen. Anders doe ik opdracht 1b klassikaal, daarna 1d als steun, en kort ik de tijd in tot 9 minuten.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 3d, daarna 6).
 Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 1d. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Opdracht 6 (Python) is huiswerk, daar is een computer voor nodig.
@@ -260,7 +260,7 @@ Opdracht 6 (Python) is huiswerk, daar is een computer voor nodig.
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Zet in volgorde voor www.bakkerij.example: domeinserver, wortelserver, .example-server.
 2. Waarom gaat de tweede opzoeking van dezelfde naam sneller?

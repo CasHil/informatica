@@ -134,7 +134,7 @@ Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 
 - Ik loop de code regel voor regel na en noem de waarden van A en de cellen hardop. Haakt een leerling af, dan doe ik die regel nog eens met de kaartjes op het bord.
 - Ik doe regel 1: "x = 9 - 4. Eerst LAAD #9, dan AFTREK #4, dan BEWAAR 0, want x is cel 0. Het getal krijgt een hekje, de 0 is een celnummer."
-- Wij doen regel 2: de klas zegt voor, ik schrijf.
+- Wij doen regel 2: de klas zegt de kaartjes en ik schrijf ze op.
 - Jij doet regel 3 en de uitvoering op het wisbordje: wat laat `TOON 1` zien? Daarna klik ik het antwoord.
 - Als koppeling naar doel 2: "Het programma draait 10 keer. Hoeveel regels vertaalt de interpreter? En de compiler?" (30 en 3)
 
@@ -169,7 +169,7 @@ De instructie telt mee in de elf minuten en staat ook op de slide:
 
 Telt per route: havo 4 + 3 + 4 = 11 minuten; vwo 3 + 3 + 5 = 11 minuten.
 
-Wie bij controle 4 onder de balk zat, werkt de eerste minuten met mij aan opdracht 1b (de makkelijkste) en gaat daarna zelfstandig verder. Ik geef opmerkingen over de aanpak, geen cijfer: bij opdracht 1b en 2 vraag ik "Wat is je volgende stap?", bij opdracht 3 "Hoe controleer je dat?".
+Wie bij controle 4 onder de 80% zat, werkt de eerste minuten met mij aan opdracht 1b (de makkelijkste) en gaat daarna zelfstandig verder. Ik geef opmerkingen over de aanpak, geen cijfer: bij opdracht 1b en 2 vraag ik "Wat is je volgende stap?", bij opdracht 3 "Hoe controleer je dat?".
 
 **Huiswerk:** havo opdracht 5 (ongeveer 10 minuten, computer nodig, plus wat in de les niet af kwam); vwo opdracht 5, 4d en wat van opdracht 4 niet af is (ongeveer 15 minuten).
 
@@ -182,7 +182,7 @@ Wie bij controle 4 onder de balk zat, werkt de eerste minuten met mij aan opdrac
 3. Wat maakt Python van je programma voordat het draait? (doel 3)
 4. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 1 en noteer ik per antwoord het percentage. Vraag 1: goed (de processor kent alleen machinecode) … %, "Python is een andere taal" … %, anders … %. Vraag 2 en 3: goed … %, fout … %. Is minder dan 80% goed bij vraag 1, dan begin ik E1.6 met één minuut terug naar de kleine machine van E1.3: elke instructie is een kaartje dat de processor kent.
+Na de les sorteer ik de briefjes op vraag 1 en noteer ik per antwoord het percentage. Vraag 1: goed (de processor kent alleen machinecode) … %, "Python is een andere taal" … %, anders … %. Vraag 2 en 3: goed … %, fout … %. Is bij vraag 1 minder dan 80% goed, dan begin ik E1.6 met één minuut terug naar de kleine machine van E1.3: elke instructie is een kaartje dat de processor kent.
 
 Slide 19 is de vooruitblik: de volgende les gaat over wat er gebeurt als een bericht van jouw computer naar een andere computer moet. Dat doen we met papieren pakketjes (E1.6).
 

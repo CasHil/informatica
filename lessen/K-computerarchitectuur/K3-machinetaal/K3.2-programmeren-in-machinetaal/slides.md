@@ -30,12 +30,12 @@ Schrijf de letter op je wisbordje.
 <Keuze :opties="['BEWAAR 12', 'LAAD 12', 'BEWAAR #12', 'TEL 12']" :goed="0" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit K3.1. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit K3.1. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed: A. Opcode 4 is BEWAAR, operand 12 is een celnummer.
-Wie B kiest, kent de opcodes niet uit het hoofd: de kaart mag erbij. Wie C kiest, voegt een hekje toe dat er niet staat (BEWAAR kent geen hekje). Wie D kiest, leest 4 als TEL.
-Minder dan 80% goed: kaart erbij, twee omzettingen op het bord (303, 905).
+Wie B kiest, kent de opcodes niet uit het hoofd. De kaart mag erbij. Wie C kiest, voegt een hekje toe dat er niet staat (BEWAAR kent geen hekje). Wie D kiest, leest 4 als TEL.
+Heeft minder dan 80% het goed, dan pak ik de kaart erbij en doe ik twee omzettingen op het bord (303, 905).
 Mondeling, uit E1.3: "De teller staat op 3 en de instructie in cel 3 is TEL 10. Waar staat de teller daarna?" Op 4. Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
-Brugzin: "Vorige les las je instructies. Vandaag schrijf je er een programma mee. Eerst een raadsel."
+Als brug zeg ik: "Vorige les las je instructies. Vandaag schrijf je er een programma mee. Eerst een raadsel."
 -->
 
 ---
@@ -48,7 +48,7 @@ Schrijf een programma dat de twee getallen omwisselt.
 
 <!--
 ONTDEKKEN (0:03 tot 0:07). Werkblad opdracht 1. Tweetallen, kaart erbij, op papier, ongeveer vier minuten. Het programma begint in cel 0 en eindigt met STOP. Na afloop moet in cel 10 een 2 staan en in cel 11 een 7.
-Ik zeg niets over een derde cel. Ik loop rond en kijk welke programma's ik zie. De meeste tweetallen schrijven LAAD 11, BEWAAR 10, LAAD 10, BEWAAR 11, STOP. Vraag aan wie klaar is: "Heb je het uitgevoerd, met de hand, regel voor regel?"
+Ik zeg niets over een derde cel. Ik loop rond en kijk welke programma's ik zie. De meeste tweetallen schrijven LAAD 11, BEWAAR 10, LAAD 10, BEWAAR 11, STOP. Ik vraag aan wie klaar is: "Heb je het uitgevoerd, met de hand, regel voor regel?"
 -->
 
 ---
@@ -58,9 +58,9 @@ Ik zeg niets over een derde cel. Ik loop rond en kijk welke programma's ik zie. 
 <Speeltuin programma="LAAD 11&#10;BEWAAR 10&#10;LAAD 10&#10;BEWAAR 11&#10;STOP" data="10=7, 11=2" />
 
 <!--
-ONTDEKKEN (0:07 tot 0:11). Bedien deze slide in het venster dat de klas ziet. Ik typ het programma van een tweetal (meestal het hierboven). Eerst voorspelt de klas: wat staat er in cel 10 en 11 na afloop? De klas let op cel 10 en 11 en op de instructie die de 7 kwijtmaakt. Dan Draai.
-Uitkomst: 2 en 2. De 7 is weg. Vraag: "Waar ging de 7 heen? Welke instructie maakte hem kwijt?" (BEWAAR 10 in stap 2: A bevatte de 2, de 7 stond alleen in cel 10 en werd overschreven).
-Laat een leerling de fout in eigen woorden zeggen. Daarna pas de volgende slide. Wie het al goed had (met een derde cel), laat ik zeggen waarom hij die erbij nam.
+ONTDEKKEN (0:07 tot 0:11). Bedien deze slide in het venster dat de klas ziet. Ik typ het programma van een tweetal (meestal het hierboven). Eerst voorspelt de klas: wat staat er in cel 10 en 11 na afloop? De klas let op cel 10 en 11 en op de instructie die de 7 kwijtmaakt. Dan druk ik op Draai.
+Uitkomst: 2 en 2. De 7 is weg. Ik vraag: "Waar ging de 7 heen? Welke instructie maakte hem kwijt?" (BEWAAR 10 in stap 2: A bevatte de 2, de 7 stond alleen in cel 10 en werd overschreven).
+Een leerling zegt de fout in eigen woorden. Daarna pas ga ik naar de volgende slide. Wie het al goed had (met een derde cel), laat ik zeggen waarom hij die erbij nam.
 -->
 
 ---
@@ -89,7 +89,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). Waarom dit ertoe doet: een programma in machinetaal kan geen variabelen met namen. Je moet zelf bijhouden wat waar staat. Wie dat plan niet maakt, overschrijft zijn eigen gegevens, zoals net.
+DOELEN (0:11 tot 0:12). Waarom dit ertoe doet: een programma in machinetaal kent geen variabelen met namen. Je moet zelf bijhouden wat waar staat. Wie dat plan niet maakt, overschrijft zijn eigen gegevens, zoals net.
 Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria. Doel 1 controleer ik bij CONTROLE 2 en 4, doel 2 bij CONTROLE 1, doel 3 bij CONTROLE 3. Alle drie komen terug in het exit-ticket.
 -->
 
@@ -106,7 +106,7 @@ UITLEG stap 1 (0:12 tot 0:17). Eén nieuw idee: de tijdelijke cel. Voor de eerst
 Klik 1: "Laad cel 10: A is 7." Klik 2: "Bewaar de 7 in cel 12. Cel 12 is mijn tijdelijke cel. Nu staat de 7 op twee plekken, dus ik mag cel 10 straks overschrijven."
 Klik 3: "Laad cel 11: A is 2." Klik 4: "Bewaar in cel 10: cel 10 is nu 2. De oude 7 is niet verloren, die staat in cel 12."
 Klik 5: "Laad cel 12: A is weer 7." Klik 6: "Bewaar in cel 11: cel 11 is 7." Klik 7: "STOP."
-Regel in één zin: voor je een cel overschrijft, controleer of de oude inhoud nog ergens anders staat of niet meer nodig is. Bewust niet: een wisselprogramma zonder derde cel (vwo-opdracht 7).
+De regel in één zin: voordat je een cel overschrijft, controleer je of de oude inhoud nog ergens anders staat of niet meer nodig is. Bewust niet: een wisselprogramma zonder derde cel (vwo-opdracht 7).
 -->
 
 ---
@@ -115,13 +115,13 @@ clicks: 1
 
 # Waarom mislukte het eerste programma?
 
-<Keuze :opties="['BEWAAR werkt niet', 'A is te klein', 'De 7 werd overschreven voor hij bewaard was', 'LAAD pakt de verkeerde cel']" :goed="2" />
+<Keuze :opties="['BEWAAR werkt niet', 'A is te klein', 'De 7 werd overschreven voordat hij bewaard was', 'LAAD pakt de verkeerde cel']" :goed="2" />
 
 <!--
 CONTROLE 1 (0:16 tot 0:17). Doel 2. Wisbordjes, tegelijk omhoog.
 Goed: C. BEWAAR 10 zette de 2 in cel 10 terwijl de 7 nergens anders stond.
-Wie A kiest, geeft de machine de schuld: BEWAAR deed precies wat er stond. Wie B kiest, denkt dat A zijn getal niet vasthoudt; A heeft ruimte genoeg, maar maar één plek. Wie D kiest, ziet de fout bij het laden; LAAD pakte de goede cel.
-Minder dan 80% goed: nog eens klik 1 tot en met 4 van de vorige slide, en de klas zegt bij elke klik waar de 7 staat.
+Wie A kiest, geeft de machine de schuld: BEWAAR deed precies wat er stond. Wie B kiest, denkt dat A zijn getal niet vasthoudt; A houdt zijn getal wel vast, maar heeft maar één plek. Wie D kiest, ziet de fout bij het laden; LAAD pakte de goede cel.
+Heeft minder dan 80% het goed, dan laat ik klik 1 tot en met 4 van de vorige slide nog eens zien en zegt de klas bij elke klik waar de 7 staat.
 -->
 
 ---
@@ -150,7 +150,7 @@ clicks: 3
 
 <!--
 VOORDOEN, hardop denken (0:17 tot 0:21). Drie stappen, één klik per stap. Een leerling leest de opgave voor.
-Vóór klik 1: "Ik begin niet met instructies. Ik begin met de vraag: wat staat waar? De invoer, x, zet ik in cel 10. De uitkomst krijgt cel 11. Het programma zelf staat vanaf cel 0, daar blijf ik van af."
+Vóór klik 1: "Ik begin niet met instructies. Ik begin met de vraag: wat staat waar? De invoer, x, zet ik in cel 10. De uitkomst krijgt cel 11. Het programma zelf staat vanaf cel 0, daar blijf ik vanaf."
 Klik 1: "De prijs is drie keer x plus 2. Dat is mijn formule."
 Klik 2: "Nu in woorden, in de volgorde van de machine. Laden: x. Er is geen MAAL, dus drie keer x is x drie keer: laden en twee keer erbij tellen. Dan 2 erbij. Hier is het getal zelf, dus met een hekje. Dan bewaren, tonen."
 Klik 3: "Pas nu schrijf ik de instructies. LAAD 10. TEL 10, TEL 10. TEL hekje 2. BEWAAR 11. TOON 11. STOP."
@@ -168,7 +168,7 @@ clicks: 7
 <!--
 VOORDOEN (0:21 tot 0:23). Ik test mijn programma met één getal waarvan ik het antwoord ken: 3 keer 5 plus 2 is 17.
 Klik 1: "A is 5." Klik 2: "10." Klik 3: "15." Klik 4: "Hekje 2, dus 17." Klik 5: "Bewaar in cel 11." Klik 6: "Toon: 17 op het scherm. Klopt met mijn eigen berekening." Klik 7: "Stop."
-Zeg: "Dit is testen: ik reken het zelf vooraf uit en vergelijk."
+Ik zeg: "Dit is testen: ik reken het zelf vooraf uit en vergelijk."
 -->
 
 ---
@@ -183,7 +183,7 @@ clicks: 1
 CONTROLE 2 (0:22 tot 0:23). Doel 1. Wisbordjes, tegelijk omhoog. Het programma van de vorige slide.
 Goed: B. 3 × 6 + 2 = 20.
 Wie A kiest, vergeet de +2 (TEL #2). Wie C kiest, telt maar één keer x erbij (2x + 2). Wie D kiest, neemt 6 + 2.
-Minder dan 80% goed: de klas voert het programma stap voor stap uit op het bord met x is 6.
+Heeft minder dan 80% het goed, dan voert de klas het programma stap voor stap uit op het bord met x is 6.
 -->
 
 ---
@@ -199,10 +199,10 @@ clicks: 1
 Het idee: 5 + 3 uitrekenen.
 
 <!--
-CONTROLE 3 (0:23 tot 0:25). Doel 3. Het programma is LAAD 5, TEL 3, BEWAAR 10, TOON 10, STOP en staat in cel 0 tot 4. Eerst de klas laten voorspellen, wisbordjes, tegelijk omhoog; daarna klikken. Dan de volgende slide: de machine laat zien wat er gebeurt.
+CONTROLE 3 (0:23 tot 0:25). Doel 3. Het programma is LAAD 5, TEL 3, BEWAAR 10, TOON 10, STOP en staat in cel 0 tot 4. Eerst laat ik de klas voorspellen op de wisbordjes, tegelijk omhoog; daarna klik ik. Dan volgt de volgende slide, waarop de machine laat zien wat er gebeurt.
 Goed: D (910). Er staat geen hekje. LAAD 5 haalt de inhoud van cel 5 (dat is 0, de eerste lege cel), TEL 3 telt de inhoud van cel 3 erbij en dat is 910, de instructie TOON 10.
 Wie A kiest, leest het programma zoals de schrijver het bedoelde, niet zoals de machine het uitvoert. Wie B of C kiest, ziet alleen de eerste of de tweede instructie.
-Minder dan 80% goed: nu niet uitleggen; de volgende slide laat het zien en ik vraag dan: "Wie ziet het?"
+Heeft minder dan 80% het goed, dan leg ik het nu niet uit. De volgende slide laat het zien en ik vraag dan: "Wie ziet het?"
 -->
 
 ---
@@ -214,11 +214,11 @@ clicks: 5
 <Machine :programma="['LAAD 5', 'TEL 3', 'BEWAAR 10', 'TOON 10', 'STOP']" />
 
 <!--
-UITLEG stap 3 (0:25 tot 0:27). Eén nieuw idee: een fout vind je door uit te voeren wat er staat, niet wat je bedoelde. Eerst een leerling die de fout wil zeggen, daarna klikken.
+UITLEG stap 3 (0:25 tot 0:27). Eén nieuw idee: een fout vind je door uit te voeren wat er staat, niet wat je bedoelde. Eerst laat ik een leerling de fout zeggen, daarna klik ik.
 Klik 1: "LAAD 5: cel 5 is leeg, dat is 0. A is 0." Klik 2: "TEL 3: cel 3 bevat 910, want daar staat TOON 10. A wordt 910." Klik 3: "Bewaar in cel 10." Klik 4: "Toon: 910." Klik 5: "Stop."
-De klas let op de waarde van A bij elke klik; een leerling verklaart waarom A na TEL 3 910 is.
-Zeg: "Een getal dat er raar uitziet, 910, is een aanwijzing: kijk of het een instructie is. Het celnummer is niet het getal: LAAD 5 is niet LAAD #5. Hetzelfde als 206 en 706 vorige les." Dat is de verbinding met K3.1.
-Aanpak bij een fout: voer het programma uit met de hand, schrijf per instructie A op, en kijk waar A voor het eerst iets anders is dan je verwachtte.
+De klas let op de waarde van A bij elke klik; een leerling legt uit waarom A na TEL 3 910 is.
+Ik zeg: "Een getal dat er raar uitziet, 910, is een aanwijzing: kijk of het een instructie is. Het celnummer is niet het getal: LAAD 5 is niet LAAD #5. Dat is hetzelfde verschil als bij 206 en 706 vorige les." Dat is de verbinding met K3.1.
+Mijn aanpak bij een fout: ik voer het programma met de hand uit, schrijf per instructie A op en kijk waar A voor het eerst iets anders is dan ik verwachtte.
 -->
 
 ---
@@ -240,7 +240,7 @@ Het totaal komt in cel 12 en op het scherm.
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:27 tot 0:33). Werkblad opdracht 2. Ik doe de plannen voor (twee minuten): formule 4k + 3p; woorden: laad k, tel k drie keer erbij (4k), tel p drie keer erbij (3p), bewaar, toon, stop.
 Wij doen de instructies voor 4k (de klas zegt: LAAD 10, TEL 10, TEL 10, TEL 10). Jij doet de rest alleen op papier (drie minuten), daarna schrijft iedereen op het wisbordje hoeveel instructies het programma heeft, STOP meegeteld.
-Goed: 10 (LAAD, drie keer TEL 10, drie keer TEL 11, BEWAAR 12, TOON 12, STOP). Wie 8 of 9 schrijft, mist TEL's: tel 4k nog eens uit. Wie 11 schrijft, telt een LAAD dubbel. Klik: het antwoord. Dan de volgende slide.
+Goed: 10 (LAAD, drie keer TEL 10, drie keer TEL 11, BEWAAR 12, TOON 12, STOP). Wie 8 of 9 schrijft, is TEL's vergeten: ik laat die leerlingen 4k nog eens uitschrijven. Wie 11 schrijft, telt een LAAD dubbel. Dan klik ik voor het antwoord en ga ik naar de volgende slide.
 -->
 
 ---
@@ -250,19 +250,19 @@ Goed: 10 (LAAD, drie keer TEL 10, drie keer TEL 11, BEWAAR 12, TOON 12, STOP). W
 <Speeltuin programma="LAAD 10&#10;TEL 10&#10;TEL 10&#10;TEL 10&#10;TEL 11&#10;TEL 11&#10;TEL 11&#10;BEWAAR 12&#10;TOON 12&#10;STOP" data="10=2, 11=3" />
 
 <!--
-BEGELEIDE INOEFENING, controle (0:32 tot 0:33). Bedien deze slide in het venster dat de klas ziet. Vooraf zeggen: "Twee kaartjes en drie popcorns: wat zou het scherm zeggen?" (4 × 2 + 3 × 3 = 17). Draai: 17.
+BEGELEIDE INOEFENING, controle (0:32 tot 0:33). Bedien deze slide in het venster dat de klas ziet. Vooraf vraag ik: "Twee kaartjes en drie popcorns: wat zou het scherm zeggen?" (4 × 2 + 3 × 3 = 17). Dan draai ik het programma: 17.
 Wijzig daarna een getal, bijvoorbeeld 10=0, 11=5: 15. Een leerling mag een ander tweetal-programma typen.
-Een fout van een tweetal uitvoeren is leerzamer dan altijd het goede voorbeeld: vraag eerst "wat verwacht je?".
+Het programma van een tweetal met een fout uitvoeren leert meer dan altijd het goede voorbeeld. Ik vraag eerst: "Wat verwacht je?"
 -->
 
 ---
 
-# Nu jij: werk alleen verder
+# Werk nu zelf verder
 
 - Havo: 3, 4, 5a, 5b
 - Vwo: 3, 5, 7
 - Alleen. Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Hulpkaart, dan je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -273,15 +273,15 @@ Klaar? Havo opdracht 7. Huiswerk: 6. Ik kijk mee.
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:33 tot 0:45). Alleen starten als controle 3 en 4 goed gingen. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Richttijd: havo opdracht 3 (5 minuten), 4 (3 minuten), 5a en 5b (4 minuten). Vwo: opdracht 3 (3 minuten), 5 (4 minuten), 7 (5 minuten). Alles op papier, geen computer in de les.
-De instructie telt mee in de twaalf minuten. De eerste twee minuten werkt iedereen zonder hulp. Ik kijk tijdens het rondlopen mee. Wie klaar is: havo opdracht 7, vwo begint alvast aan opdracht 4. Wie bij een controle onder de balk zat, werkt eerst met mij aan opdracht 3 met het plan ingevuld. Feedbackvragen op aanpakniveau: "Wat is je volgende stap?" en "Hoe controleer je dat?"
-Opdracht 6 is huiswerk: machine.py draaien (15 minuten met opstarten). Havo: wat niet af is erbij.
+De instructie telt mee in de twaalf minuten. De eerste twee minuten werkt iedereen zonder hulp. Ik kijk tijdens het rondlopen mee. Wie klaar is: havo opdracht 7, vwo begint alvast aan opdracht 4. Wie bij een controle onder de 80% zat, werkt eerst met mij aan opdracht 3 met het plan ingevuld. Feedbackvragen op aanpakniveau: "Wat is je volgende stap?" en "Hoe controleer je dat?"
+Opdracht 6 is huiswerk: machine.py draaien (15 minuten met opstarten). Havo: wat niet af is, komt erbij.
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Wissel cel 10 en 11 om. Welke cel gebruik je extra?
 2. Maak 3 × x + 5 (x in cel 10, uitkomst in cel 11)
@@ -289,9 +289,9 @@ Opdracht 6 is huiswerk: machine.py draaien (15 minuten met opstarten). Havo: wat
 4. Wat snap je nog niet helemaal?
 
 <!--
-EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Antwoorden: 1. een tijdelijke cel (bijvoorbeeld 12): LAAD 10, BEWAAR 12, LAAD 11, BEWAAR 10, LAAD 12, BEWAAR 11 (doel 2). 2. LAAD 10, TEL 10, TEL 10, TEL #5, BEWAAR 11, STOP (doel 1). 3. De hekjes ontbreken: LAAD #5 en TEL #4. Nu laadt hij cel 5 (leeg, 0) en telt cel 4 erbij (STOP, 0): het scherm toont 0 in plaats van 9 (doel 3).
-Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 1, dan zet ik aan het begin van K4.1 het wisselprogramma op het bord en zegt de klas bij elke instructie waar de 7 staat. Wie bij 1 geen derde cel gebruikt, krijgt het briefje terug met de vraag "waar staat je 7 na regel 2?".
+Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 1 goed, dan zet ik aan het begin van K4.1 het wisselprogramma op het bord en zegt de klas bij elke instructie waar de 7 staat. Wie bij 1 geen derde cel gebruikt, krijgt het briefje terug met de vraag "waar staat je 7 na regel 2?".
 -->
 
 ---

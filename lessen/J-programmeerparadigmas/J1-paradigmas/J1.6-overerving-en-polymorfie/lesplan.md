@@ -116,7 +116,7 @@ Ik loop de code bij elke aanroep regel voor regel na en zeg de waarden van `sald
 | 1 | `noor = Betaalrekening("Noor", 20)` | "Python zoekt `__init__`. Eerst in de klasse van het object: Betaalrekening. Staat hij daar? Nee, die klasse is leeg. Dan omhoog naar de bovenklasse Rekening: daar staat hij. Die wordt uitgevoerd, en Noor krijgt eigenaar en saldo." |
 | 2 | `noor.storten(10)` | "Dezelfde zoekweg: eerst Betaalrekening, daar niet, dan Rekening. Het saldo wordt 30. Let op wat er niet staat: geen enkele methode in Betaalrekening, en toch werkt het. De haakjes achter de naam zeggen: erft van Rekening." |
 
-**Slide 9, 4 minuten.** Betaalrekening krijgt een eigen `opnemen`, en regel 3 (`if self.saldo - bedrag < -100`) is het enige verschil met `Rekening`. Eerst voorspellen: "Sam heeft een gewone Rekening met saldo 20, Noor een Betaalrekening met saldo 20."
+**Slide 9, 4 minuten.** Betaalrekening krijgt een eigen `opnemen`, en regel 3 (`if self.saldo - bedrag < -100`) is het enige verschil met `Rekening`. Eerst laat ik de klas voorspellen: "Sam heeft een gewone Rekening met saldo 20, Noor een Betaalrekening met saldo 20."
 
 | Klik | Aanroep | Wat ik zeg |
 | --- | --- | --- |

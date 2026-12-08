@@ -23,7 +23,7 @@ clicks: 1
 
 # Waarom kon een computer de puzzel van vorige les oplossen?
 
-<Keuze :opties="['Hij snapt de puzzel', 'Hij volgt vaste stappen', 'Hij raadt slim', 'Hij kent het antwoord al']" :goed="1" />
+<Keuze :opties="['Hij snapt de puzzel', 'Hij volgt vaste stappen', 'Hij gokt slim', 'Hij kent het antwoord al']" :goed="1" />
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit S.1: de wolf, de geit en de kool. Wisbordjes, tegelijk omhoog, dan klikken.
@@ -127,7 +127,7 @@ Voor de eerste klik splits ik: "De vlag staat twee rijen hoger en twee kolommen 
 Ik loop het stappenplan regel voor regel na en noem het vakje en de kijkrichting hardop. Haakt een leerling af, dan voer ik één regel opnieuw uit met een gum op het raster.
 Bij elke regel zeg ik: "Waar staat hij? Waar kijkt hij heen? Wat moet er nu gebeuren?"
 Bij klik 3: "Hij moet naar rechts. Maar 'ga naar rechts' kent hij niet. Draaien en lopen zijn twee opdrachten."
-Vanaf klik 4 zegt de klas de regel voor ik klik.
+Vanaf klik 4 zegt de klas de regel voordat ik klik.
 -->
 
 ---

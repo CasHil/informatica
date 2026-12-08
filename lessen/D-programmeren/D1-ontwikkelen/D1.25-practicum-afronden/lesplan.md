@@ -51,7 +51,7 @@ Loopt de les uit: mijn eigen demo op slide 9 vervalt als eerste; ik lees dan all
 
 ## Voorkennis activeren
 
-**Slide 2, 3 minuten.** Eén ophaalvraag uit D1.24. Vlak voor het inleveren verander je nog één regel. Wat doe je daarna?
+**Slide 2, 3 minuten.** Eén ophaalvraag uit D1.24. Vlak vóór het inleveren verander je nog één regel. Wat doe je daarna?
 
 - A Meteen inleveren
 - B Alleen die regel testen
@@ -88,7 +88,7 @@ Bewust niet in deze les:
 **Ontdekken (slide 3 en 4, 4 minuten).**
 
 1. "Dit is mijn uitleenlijst na les 3. Vijf eisen. Bij elke eis staat de test waarmee ik hem bewezen heb. Alles is goed. Is hij af?" Ik laat de vraag even hangen.
-2. "Voor ik inlever, gebruik ik hem één keer zoals hij bedoeld is. Noor brengt mijn rekenmachine terug. Ik vink hem af: `a`, `1`. Dan vraag ik hoeveel Noor nog van mij heeft: `p`, `Noor`. Schrijf twee dingen op: wat er moet staan, en wat jij denkt dat er staat." Wisbordje, alleen, één minuut. Bordjes omhoog.
+2. "Voordat ik inlever, gebruik ik hem één keer zoals hij bedoeld is. Noor brengt mijn rekenmachine terug. Ik vink hem af: `a`, `1`. Dan vraag ik hoeveel Noor nog van mij heeft: `p`, `Noor`. Schrijf twee dingen op: wat er moet staan, en wat jij denkt dat er staat." Wisbordje, alleen, één minuut. Bordjes omhoog.
 3. Klik 1: het scherm zegt 2. "Noor heeft er nog maar één. Mijn programma zegt 2."
 4. Voor klik 2: "Alle tests waren goed. Hoe kan dit?" Een leerling legt uit. Klik 2: geen test deed afvinken en daarna tellen. Eis K3 zegt "hoeveel iemand van mij heeft", en dat klopt niet meer.
 5. Klik 3: "Wat nu? Ik heb twee eerlijke keuzes. Heb ik tijd, dan herstel ik het, schrijf ik de test erbij die ik miste, en doe ik alle tests opnieuw. Heb ik geen tijd, dan schrijf ik het op als bekend gebrek. Wat ik niet doe: het laten staan en hopen dat niemand afvinkt."
@@ -126,7 +126,7 @@ Vier controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag op slide 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 3 | Wat moet er staan, en wat denk je dat er staat? | Moet: 1. Er staat: 2 | 1 | Niets: het antwoord komt met klik 1 |
-| 2 | 7 | Vijf minuten voor inleveren vind je een fout. Wat nu? | B (opschrijven als bekend gebrek) | 1 | Slide 3 terug, klik 3: de twee eerlijke keuzes, en waarom herstellen zonder testen geen keuze is |
+| 2 | 7 | Vijf minuten vóór het inleveren vind je een fout. Wat nu? | B (opschrijven als bekend gebrek) | 1 | Slide 3 terug, klik 3: de twee eerlijke keuzes, en waarom herstellen zonder testen geen keuze is |
 | 3 | 10 | Waarmee begin je je demo? | D (voor wie het is en wat het kan) | 2 | De vier onderdelen van slide 9 nog een keer, een leerling zegt bij elk waarom |
 | 4 | 11 | Bij elke demo die je ziet: één top en één tip, op je werkblad | Een top en een tip die over het programma of de uitleg gaan | 2 | Ik lees na de eerste ronde één goede tip voor als voorbeeld |
 | Aftekenen | 8, 11 | Mijlpaal 5: ingeleverd en gedemonstreerd | Zie hieronder | 1, 2 | Niet ingeleverd om 0:22: het tweetal levert de laatste kopie in die werkt |

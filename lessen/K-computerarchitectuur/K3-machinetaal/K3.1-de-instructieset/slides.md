@@ -29,12 +29,12 @@ Schrijf de letter op je wisbordje.
 <Keuze :opties="['A wordt 9', 'Cel 9 wordt 9', 'A wordt 5', 'De teller wordt 9']" :goed="0" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit E1.3. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit E1.3. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed: A. TEL 9 telt de inhoud van cel 9 (5) bij A (4) op: A wordt 9.
 Wie B kiest, zet het antwoord in cel 9: dat doet BEWAAR, niet TEL. Wie C kiest, doet LAAD 9. Wie D kiest, verwart TEL met SPRING.
-Minder dan 80% goed: één voorbeeld op het bord met A is 2 en cel 6 bevat 3.
+Heeft minder dan 80% het goed, dan doe ik één voorbeeld op het bord met A is 2 en cel 6 bevat 3.
 Mondeling, uit K2.4: "Hoe trek je met een opteller toch af?" Alle bits van het tweede getal omdraaien en de overdracht-in op 1 zetten. Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
-Brugzin: "Deze machine kan dus zes dingen. Vandaag vragen we: wat kan een processor eigenlijk, en hoe ziet hij dat programma?"
+Als brug zeg ik: "Deze machine kan dus zes dingen. Vandaag vragen we: wat kan een processor eigenlijk, en hoe ziet hij zo'n programma?"
 -->
 
 ---
@@ -55,7 +55,7 @@ clicks: 4
 <!--
 OVERZICHT (0:02 tot 0:03). Voorstructurering: wat K3 oplevert en hoe de lessen samenhangen. Ik zeg de woorden opcode en instructieset nog niet.
 "Vandaag zie je wat een processor leest. Daarna schrijf je er zelf programma's mee. Vwo gaat verder met herhalen. Aan het eind kun je een programma in machinetaal schrijven."
-Eén klik per punt. Daarna meteen door naar het programma uit E1.3.
+Ik klik één keer per punt. Daarna ga ik meteen door naar het programma uit E1.3.
 -->
 
 ---
@@ -66,7 +66,7 @@ Eén klik per punt. Daarna meteen door naar het programma uit E1.3.
 
 <!--
 ONTDEKKEN (0:03 tot 0:04). Het programma uit het spel van E1.3: 7 plus 5 min 3, het antwoord in cel 11 en op het scherm (TOON uit E1.5).
-"Wij lezen dit makkelijk: woorden en celnummers. Dit is hoe wij het opschrijven." Zeg ook: "De machine heeft nu twintig cellen, 0 tot en met 19, vorige keer waren het er twaalf." Nog niets zeggen over getallen.
+"Wij lezen dit makkelijk: woorden en celnummers. Dit is hoe wij het opschrijven." Ik zeg ook: "De machine heeft nu twintig cellen, 0 tot en met 19, vorige keer waren het er twaalf." Ik zeg nog niets over getallen.
 -->
 
 ---
@@ -94,8 +94,8 @@ clicks: 1
 <Machine :programma="['LAAD 8', 'TEL 9', 'AFTREK 10', 'BEWAAR 11', 'TOON 11', 'STOP']" :data="{ 8: 7, 9: 5, 10: 3 }" modus="kaal" toon="code" :onthul="1" />
 
 <!--
-ONTDEKKEN (0:11). Bespreek opdracht 1. Eerst vraag ik een leerling te zeggen welk deel van het getal wat betekent (eerste cijfer: welke instructie; laatste twee cijfers: de cel). Dan klik ik: de woorden komen onder de getallen.
-Kijk ook naar 1c: wie die goed had, heeft zonder woorden een programma uitgevoerd. Dat is wat een processor doet.
+ONTDEKKEN (0:11). Ik bespreek opdracht 1. Eerst vraag ik een leerling te zeggen welk deel van het getal wat betekent (eerste cijfer: welke instructie; laatste twee cijfers: de cel). Dan klik ik: de woorden komen onder de getallen.
+Ik wijs ook op 1c: wie die goed had, heeft zonder woorden een programma uitgevoerd. Dat is wat een processor doet.
 -->
 
 ---
@@ -106,7 +106,7 @@ build: words
 # Een instructie is een <Marker>getal</Marker>
 
 <!--
-ONTDEKKEN (0:11). De ontdekking in één zin. Nu krijgt hij een naam: dit heet machinetaal. In het vak heet een opdracht van de processor een instructie. De lijst van alle instructies die een processor kent, heet de instructieset.
+ONTDEKKEN (0:11). De ontdekking in één zin. Die krijgt nu een naam: dit heet machinetaal. In het vak heet een opdracht van de processor een instructie. De lijst van alle instructies die een processor kent, heet de instructieset.
 -->
 
 ---
@@ -155,7 +155,7 @@ clicks: 2
 UITLEG stap 1 (0:12 tot 0:15). Eén nieuw idee: een instructie heeft twee delen.
 Klik 1: "Het eerste cijfer is de opcode. Dat zegt welke instructie het is. 2 is TEL."
 Klik 2: "De rest is de operand: waarmee de instructie werkt. Hier cel 9. Dus 209 is TEL 9."
-Zeg erbij: STOP is het getal 0. Een lege cel is dus 0, en 0 is STOP: komt de teller per ongeluk bij een lege cel, dan stopt de machine.
+Ik zeg erbij: STOP is het getal 0. Een lege cel is dus 0, en 0 is STOP: komt de teller per ongeluk bij een lege cel, dan stopt de machine.
 Bewust niet: hoe de processor het getal in de chip splitst, en instructies met meer dan één getal.
 -->
 
@@ -171,7 +171,7 @@ clicks: 1
 CONTROLE 1 (0:14 tot 0:15). Doel 1. Wisbordjes, tegelijk omhoog.
 Goed: C (214). Opcode 2 (TEL), dan de operand in twee cijfers: 14.
 Wie A kiest, zet de operand voor de opcode. Wie B kiest, gebruikt de opcode van AFTREK (3): de leerling kent de kaart nog niet. Wie D kiest, plakt er een nul tussen: de leerling denkt dat de operand drie cijfers heeft.
-Minder dan 80% goed: klik 2 van de vorige slide nog een keer met 209 en 214 naast elkaar.
+Heeft minder dan 80% het goed, dan laat ik klik 2 van de vorige slide nog een keer zien, met 209 en 214 naast elkaar.
 -->
 
 ---
@@ -187,7 +187,7 @@ UITLEG stap 2 (0:15 tot 0:18). Eén nieuw idee: de hele lijst. Dit is de instruc
 Klik 1: "Dit zijn de zes van E1.3, nu met hun getal. nn is het celnummer. 3 is AFTREK, 5 is SPRING."
 Klik 2: "De drie met een hekje kennen jullie uit E1.5: de operand is het getal zelf. LAAD 8 is 108: haal cel 8. LAAD #8 is 608: zet het getal 8 in A. Eén cijfer verschil, heel andere instructie."
 Klik 3: "En TOON, die laat de inhoud van een cel zien."
-Zeg: "Meer kan deze machine niet. Alles wat een programma doet, moet uit deze tien stukken gebouwd worden."
+Ik zeg: "Meer kan deze machine niet. Alles wat een programma doet, moet uit deze tien stukken gebouwd worden."
 De kaart staat ook op de achterkant van het werkblad. Bewust niet: nog geen voorwaardelijke sprongen en geen instructies met twee operands.
 -->
 
@@ -204,7 +204,7 @@ CONTROLE 2 (0:18 tot 0:19). Doel 1. Wisbordjes, tegelijk omhoog. Kaart erbij.
 Goed: B. Opcode 7 is TEL met een hekje: tel het getal 6 bij A op.
 Wie A kiest, vergeet het hekje: TEL 6 is 206. Dit is de fout "celnummer of getal" uit E1.5.
 Wie C kiest, haalt de opcodes 6 en 7 door elkaar: 606 is LAAD #6. Wie D kiest, ziet geen splitsing in opcode en operand.
-Minder dan 80% goed: 206 en 706 naast elkaar op het bord: "Wat is het verschil in wat A wordt?"
+Heeft minder dan 80% het goed, dan zet ik 206 en 706 naast elkaar op het bord en vraag ik: "Wat is het verschil in wat A wordt?"
 -->
 
 ---
@@ -225,7 +225,7 @@ Klik 4: "Teller 3: 410. Opcode 4: BEWAAR. Operand 10: cel 10. Alleen hier verand
 Klik 5: "Teller 4: 910. Opcode 9: TOON. Cel 10 staat op het scherm: 6."
 Klik 6: "Teller 5: 0. Dat is STOP. Klaar."
 Elke keer dezelfde drie vragen: "Wat is de opcode? Wat is de operand? Wat verandert er?" De klas let op wat er in A en in het geheugen verandert; vanaf klik 3 zegt een leerling de opcode en de operand zelf. Ik loop de getallen regel voor regel na en noem de waarden hardop. Haakt een leerling af, dan ga ik terug naar de kaart van slide 11.
-Zeg: dit is x = 9 minus 4 plus 1 uit E1.5, maar dan als getallen. Dit is wat de processor echt ziet.
+Ik zeg: dit is x = 9 minus 4 plus 1 uit E1.5, maar dan als getallen. Zo ziet de processor het echt.
 -->
 
 ---
@@ -242,7 +242,7 @@ De getallen staan in cel 0 tot en met 3.
 CONTROLE 3 (0:25 tot 0:26). Doel 3. Wisbordjes. Kaart erbij. Iedereen rekent eerst zelf, twee minuten kladpapier mag.
 Goed: D. 608: LAAD #8, A is 8. 707: TEL #7, A is 15. 411: BEWAAR 11, cel 11 wordt 15. 0: STOP.
 Wie A kiest, houdt na de eerste instructie op. Wie B kiest, neemt de laatste operand. Wie C kiest, neemt het celnummer van BEWAAR 11 in plaats van wat erin komt.
-Minder dan 80% goed: de klas laat de drie stappen per instructie nog eens zien met 608: opcode, operand, wat verandert.
+Heeft minder dan 80% het goed, dan doe ik de drie stappen per instructie nog eens voor met 608: opcode, operand, wat verandert.
 -->
 
 ---
@@ -255,9 +255,9 @@ clicks: 6
 
 <!--
 UITLEG stap 3 (0:26 tot 0:30). Eén nieuw idee: wat niet op de kaart staat, bouw je uit wat er wel op staat.
-Voor de eerste klik: "Cel 10 bevat x, nu 4. Er is geen instructie voor vermenigvuldigen. Hoe maak je 3 keer x?" Twee leerlingen zeggen het hardop; laat de klas het voorspellen. De klas let op het aantal keer TEL; na klik 3 verklaart een leerling waarom het er twee zijn en geen drie.
+Vóór de eerste klik zeg ik: "Cel 10 bevat x, nu 4. Er is geen instructie voor vermenigvuldigen. Hoe maak je 3 keer x?" Twee leerlingen zeggen het hardop en de klas voorspelt het. De klas let op het aantal keer TEL; na klik 3 legt een leerling uit waarom het er twee zijn en geen drie.
 Klik 1: "Laad x in A: 4." Klik 2: "Tel x erbij: 8." Klik 3: "Nog een keer: 12. Drie keer x is een keer laden en twee keer optellen." Klik 4: "Bewaar in cel 11." Klik 5: "Toon." Klik 6: "Stop."
-Zeg erbij: "Zo gaat het vaker. De instructieset is klein; wat een programmeur wil, bouwt hij daaruit. En wat niet kan met deze tien, kan niet." Een voorbeeld dat nog niet lukt: vermenigvuldigen met een getal dat je pas tijdens het programma weet. Daarvoor mist deze kaart iets (bewust niet uitgelegd).
+Ik zeg erbij: "Zo gaat het vaker. De instructieset is klein; wat een programmeur wil, bouwt hij daaruit. En wat niet kan met deze tien, kan niet." Een voorbeeld dat nog niet lukt: vermenigvuldigen met een getal dat je pas tijdens het programma weet. Daarvoor ontbreekt er iets op deze kaart (bewust niet uitgelegd).
 Bewust niet: lussen en voorwaarden.
 -->
 
@@ -272,15 +272,15 @@ clicks: 1
 <!--
 CONTROLE 4 (0:29 tot 0:30). Doel 2. Wisbordjes, tegelijk omhoog.
 Goed: A (4). Eén keer LAAD zet x in A, en vier keer TEL maakt 5 keer x.
-Wie B kiest, telt de keer van LAAD mee: LAAD is al een keer x. Wie C kiest, rekent vijf min twee, naar analogie met slide 15 (drie keer x kostte twee keer TEL). Wie D kiest, telt LAAD en BEWAAR mee.
-Minder dan 80% goed: 3 keer x en 4 keer x uitschrijven: LAAD, daarna één TEL minder dan het aantal.
+Wie B kiest, telt de keer van LAAD mee: LAAD is al een keer x. Wie C kiest, rekent vijf min twee, net als bij slide 15 (drie keer x kostte twee keer TEL). Wie D kiest, telt LAAD en BEWAAR mee.
+Heeft minder dan 80% het goed, dan schrijf ik 3 keer x en 4 keer x uit: LAAD, daarna één TEL minder dan het aantal.
 -->
 
 ---
 clicks: 1
 ---
 
-# Zet om. Schrijf het getal op je wisbordje
+# Zet om en schrijf het getal op je wisbordje
 
 <div style="font-size: 30px; line-height: 2; font-family: var(--f-mono)">
 <div>LAAD #12 </div>
@@ -294,17 +294,17 @@ clicks: 1
 BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:34). Werkblad opdracht 2. Ik doe a (LAAD #12) hardop voor: "Hekje, dus opcode 6. Operand 12. Dus 612." Wij doen b (905, de klas zegt het). Jij doet c en d alleen op het wisbordje, daarna klik ik.
 Goed: LAAD #12 is 612, 905 is TOON 5 (operand 05, schrijf 5), AFTREK 3 is 303, 412 is BEWAAR 12.
 Wie 112 schrijft voor LAAD #12, vergeet het hekje. Wie 3 of 33 schrijft voor AFTREK 3, vergeet dat de operand altijd twee cijfers heeft (03). Wie 905 leest als TOON 905 ziet de splitsing niet.
-Minder dan 80% goed: nog twee omzettingen op het bord, daarna pas zelfstandig.
+Heeft minder dan 80% het goed, dan doe ik nog twee omzettingen op het bord. Pas daarna gaan ze zelfstandig aan het werk.
 -->
 
 ---
 
-# Nu jij: werk alleen verder
+# Werk nu zelf verder
 
 - Havo: 2e, 2f, 3, 4a
 - Vwo: 3, 4a, 5
 - Alleen. Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Hulpkaart, dan je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -315,15 +315,15 @@ Klaar? Opdracht 6. Ik kijk mee.
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:45). Alleen starten als controle 3, 4 en 5 goed gingen. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
-De instructie telt mee in de elf minuten. De eerste twee minuten werkt iedereen zonder hulp. Ik kijk tijdens het rondlopen mee; wat huiswerk is, doe je thuis. Wie bij een controle onder de balk zat, werkt eerst met mij aan opdracht 2e. Feedbackvragen op aanpakniveau: "Wat is je volgende stap?" en "Hoe controleer je dat?"
+ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 3, 4 en 5 goed gingen. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+De instructie telt mee in de elf minuten. De eerste twee minuten werkt iedereen zonder hulp. Ik kijk tijdens het rondlopen mee; wat huiswerk is, doe je thuis. Wie bij een controle onder de 80% zat, werkt eerst met mij aan opdracht 2e. Feedbackvragen op aanpakniveau: "Wat is je volgende stap?" en "Hoe controleer je dat?"
 Richttijd: havo opdracht 2e en 2f (2 minuten), 3 (5 minuten) en 4a (4 minuten); vwo opdracht 3 (3 minuten), 4a (3 minuten) en 5 (5 minuten). Alles op papier, geen computer nodig.
 Huiswerk: wat niet af is, plus 4b (beide routes). Ongeveer 10 minuten.
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Zet om: AFTREK #3 en 207
 2. Maak 4 keer x zonder MAAL (x in cel 12, antwoord in cel 13)
@@ -331,9 +331,9 @@ Huiswerk: wat niet af is, plus 4b (beide routes). Ongeveer 10 minuten.
 4. Wat snap je nog niet helemaal?
 
 <!--
-EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Antwoorden: 1. 803 en TEL 7 (doel 1). 2. LAAD 12, TEL 12, TEL 12, TEL 12, BEWAAR 13, STOP (doel 2). 3. 609 is LAAD #9, 703 is TEL #3, 410 is BEWAAR 10: cel 10 wordt 12 (doel 3).
-Na de les noteer ik per antwoord het percentage. Bij vraag 3: 12 goed; 9 of 3 stopt na één instructie; 10 neemt het celnummer. Is minder dan 80% goed bij vraag 1 of 3, dan doe ik aan het begin van K3.2 bij de ophaalvraag (wat betekent 412?) de kaart erbij en nog twee omzettingen op het bord.
+Na de les noteer ik per antwoord het percentage. Bij vraag 3: 12 goed; 9 of 3 stopt na één instructie; 10 neemt het celnummer. Heeft minder dan 80% vraag 1 of 3 goed, dan doe ik aan het begin van K3.2 bij de ophaalvraag (wat betekent 412?) de kaart erbij en nog twee omzettingen op het bord.
 -->
 
 ---

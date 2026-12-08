@@ -35,7 +35,7 @@ for naam in namen:
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.13 en D1.14: append zet een element achteraan, en de lus pakt elke ronde het volgende element.
-Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is A. Wie B kiest, denkt dat append de lijst niet verandert. Wie C kiest, denkt dat append de lijst vervangt. Wie D kiest, twijfelt aan de for over een lijst.
 Vervolgvraag, mondeling: "Waar staan Sam, Noor en Daan terwijl het programma loopt?" In het geheugen, in het vakje namen. Die vraag heb ik zo nodig.
 Tweede vraag, mondeling, uit S.2: "Waarom moest het stappenplan voor de robot zo precies zijn?" Een computer doet wat er staat, niet wat je bedoelt. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Dat heb ik straks nodig bij het regeleinde.
@@ -71,7 +71,7 @@ const stappen = [
 <!--
 ONTDEKKEN (0:03 tot 0:07). Een gastenboek van vier regels. Niets nieuws in de code: lijst, input, append, print.
 Klik 1 tot en met 4: de eerste keer. Ik typ Sam.
-Na klik 4, voor ik verder klik: iedereen schrijft op het wisbordje wat er op het scherm komt als ik het programma opnieuw start en Noor typ. Ik turf: wie heeft Sam en Noor, wie alleen Noor?
+Na klik 4, voordat ik verder klik: iedereen schrijft op het wisbordje wat er op het scherm komt als ik het programma opnieuw start en Noor typ. Ik turf: wie heeft Sam en Noor, wie alleen Noor?
 De klas let op wat er na de herstart in de lijst zit. Klik 5: het programma stopt. Alle vakjes zijn weg. Laat dit even staan.
 Klik 6 tot en met 9: de tweede keer. Alleen Noor.
 Vraag: "Waarom is Sam weg?" Een leerling verklaart het in eigen woorden. Het geheugen wordt leeg als het programma stopt, en regel 1 begint weer met een lege lijst. Ik leg de link met D1.12: het kader van een functie verdwijnt als de functie klaar is. De vakjes van het hoofdprogramma verdwijnen als het programma klaar is.
@@ -95,7 +95,7 @@ Ook als je telefoon uit is geweest. Schrijf op je wisbordje wat het spel moet do
 <!--
 ONTDEKKEN (0:07 tot 0:09). Tweetallen, één minuut, op het wisbordje: "Wat moet het spel doen vóór het stopt? En wat als het weer start?"
 Ik zeg het woord bestand nog niet. Ik loop rond en luister. Veel leerlingen schrijven "opslaan". Ik vraag door: "Waar dan? Wat staat daar precies?"
-Twee tweetallen lezen voor. Dan klik 1 en 2: de twee helften. Opschrijven voor het stopt, teruglezen bij de start.
+Twee tweetallen lezen voor. Dan klik 1 en 2: de twee helften. Opschrijven voordat het stopt, teruglezen bij de start.
 Vergelijk met jezelf: wat je alleen onthoudt, kun je kwijtraken. Wat je in je agenda schrijft, staat er morgen nog.
 -->
 
@@ -141,7 +141,7 @@ const code = `with open("gasten.txt", encoding="utf-8") as bestand:
         print(regel)`
 const begin = 'Sam\nNoor\nDaan\n'
 const stappen = [
-  { regel: 1, zeg: 'open doet het bestand gasten.txt open. Binnen dit blok heet het open bestand: bestand.' },
+  { regel: 1, zeg: 'open opent het bestand gasten.txt. Binnen dit blok heet het geopende bestand: bestand.' },
   { regel: 2, lees: 0, zeg: 'for loopt door het bestand zoals door een lijst. Elke ronde krijgt regel de volgende regel tekst.' },
   { regel: 3, lees: 0, uit: 'Sam\n', zeg: 'Ik print de regel: Sam. Kijk goed naar het scherm.' },
   { regel: 2, lees: 1, zeg: 'Terug naar boven. De volgende regel van het bestand.' },
@@ -161,7 +161,7 @@ UITLEG stap 1 en VOORDOEN, hardop denken (0:11 tot 0:15). Eén nieuw idee: met w
 Onder de code staat het bestand op de schijf: drie regels. Iemand heeft het met een teksteditor gemaakt.
 Voor klik 1: ik lees regel 1 hardop voor als een zin: "Met het bestand gasten.txt open, onder de naam bestand." encoding="utf-8" zet ik er altijd bij: dan gaan letters als é en ë op elke computer goed.
 Voor klik 2: iedereen schrijft op het wisbordje wat er op het scherm komt. Dit is een voorspelling, geen controle. De klas let op wat er tussen de regels op het scherm staat.
-Klik 2 tot en met 7: per ronde één regel van het bestand. De klas zegt de regel voor ik klik.
+Klik 2 tot en met 7: per ronde één regel van het bestand. De klas zegt de regel voordat ik klik.
 Na klik 3 vraag ik: "Wat is er anders dan je voorspelde?" De lege regels. Ik leg het nog niet uit: "Onthoud die lege regels. Daar is de volgende slide voor."
 Klik 8: with is een blok, net als if en for. Na het blok is het bestand dicht. Je hoeft het niet zelf te sluiten.
 Bewust nog niet: schrijven, en wat er gebeurt als het bestand niet bestaat (vwo, opdracht 5).
@@ -197,7 +197,7 @@ const stappen = [
 
 <!--
 UITLEG stap 2 en VOORDOEN, hardop denken (0:15 tot 0:19). Eén nieuw idee: aan het eind van elke regel in een bestand staat een regeleinde. In Python schrijf je dat als \n. Met strip() haal je het eraf.
-Eerst de vraag van net: "Waar kwamen de lege regels vandaan?" Laat ze gokken. Na klik 2 verklaart een leerling het in eigen woorden.
+Eerst de vraag van net: "Waar kwamen de lege regels vandaan?" Ik laat ze gokken. Na klik 2 verklaart een leerling het in eigen woorden.
 Klik 1: het bestand met de regeleinden zichtbaar. In een teksteditor zie je ze niet: je ziet alleen dat de tekst op een nieuwe regel verdergaat.
 Klik 2: het geheugen erbij. In regel zit "Sam\n". Het zijn vier tekens: S, a, m en het regeleinde. De schuine streep en de n samen zijn één teken. Net als de spatie in D1.15: je ziet hem niet, maar hij telt mee.
 Dan de verklaring: print zet zelf ook een Enter achter wat hij print. Eén uit het bestand en één van print: samen een lege regel.
@@ -230,7 +230,7 @@ Goed is A: de lus leest drie regels, elke regel gaat zonder regeleinde in de lij
 Dit is het patroon om een bestand in een lijst te zetten: lege lijst, lus, append met strip.
 Wie B kiest, telt vanaf 1. Wie C kiest, denkt dat het hele bestand één element wordt.
 Wie D kiest, denkt dat de lijst na het blok van with niet meer bestaat. Het bestand is dan dicht, maar de lijst staat gewoon in het geheugen.
-Minder dan 80% goed: het programma naspelen op het bord met een vakje kleuren dat elke ronde groeit.
+Heeft minder dan 80% het goed, dan speel ik het programma na op het bord met een vakje kleuren dat elke ronde groeit.
 -->
 
 ---
@@ -259,7 +259,7 @@ const stappen = [
 
 <!--
 UITLEG stap 3 en VOORDOEN, hardop denken (0:21 tot 0:25). Eén nieuw idee: met de modus "w" open je een bestand om te schrijven, en bestand.write(tekst) schrijft precies de tekst die je geeft. Het regeleinde zet je er zelf achter.
-Dit is de eerste helft van het antwoord op de highscore-vraag: opschrijven voor het stopt.
+Dit is de eerste helft van het antwoord op de highscore-vraag: opschrijven voordat het stopt.
 Klik 1: de lijst staat in het geheugen. Klik 2: het tweede argument van open is de modus. Zonder modus lees je, met "w" schrijf je.
 Voor klik 4 vraag ik: "Wat zit er in naam? Wat schrijf ik dus in het bestand?" Sam en het regeleinde. De plus plakt twee teksten aan elkaar (D1.3).
 Na klik 4: "Wat gebeurt er als ik + "\n" vergeet?" Dan komt Noor er direct achter: SamNoor op één regel. Dat komt terug bij controle 2.
@@ -326,7 +326,7 @@ Goed is A. "a" laat rood staan. Achter groen staat geen \n, dus blauw komt er di
 Wie B kiest, denkt dat write net als print zelf een regeleinde zet.
 Wie C kiest, verwart "a" met "w": dan was rood weg geweest.
 Wie D kiest, vergeet dat er achter rood al een regeleinde in het bestand stond.
-Minder dan 80% goed: terug naar de slide met Sam en Noor, klik 3 tot en met 6, en dan deze vraag teken voor teken op het bord: rood, \n, groen, blauw, \n.
+Heeft minder dan 80% het goed, dan ga ik terug naar de slide met Sam en Noor, klik 3 tot en met 6. Daarna schrijf ik deze vraag teken voor teken op het bord: rood, \n, groen, blauw, \n.
 -->
 
 ---
@@ -351,12 +351,12 @@ Opdracht 1c: schrijf op je wisbordje wat er nu in het bestand staat.
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 3 (0:30 tot 0:36). Op papier.
-1a: lezen en printen met een streepje ervoor. Ik speel de computer op het bord, de klas zegt voor (ik doe, jullie helpen). Uitvoer: drie regels, zonder lege regels ertussen.
+1a: lezen en printen met een streepje ervoor. Ik speel de computer op het bord en de klas zegt wat ik moet opschrijven (ik doe, jullie helpen). Uitvoer: drie regels, zonder lege regels ertussen.
 1b: twee keer write met "a", in tweetallen (wij doen). Het bestand heeft daarna vijf regels. Achter thee staat geen regeleinde.
 1c: alleen (jij doet). Het programma leest het bestand van 1b in een lijst en schrijft met "w" twee elementen terug. Dan klikken en op het wisbordje: de inhoud van het bestand.
 Goed: twee regels, brood en thee. "w" maakt het bestand eerst leeg; op index 0 staat brood en op index 4 thee.
 Wie zeven regels schrijft, denkt dat "w" erachter schrijft. Wie brood en melk schrijft, telt de index vanaf 1. Wie "broodthee" op één regel schrijft, ziet de + "\n" niet.
-Minder dan 80% goed: 1c samen op het bord, met de lijst als rij vakjes, daarna pas zelfstandig werken.
+Heeft minder dan 80% het goed, dan doen we 1c samen op het bord, met de lijst als rij vakjes. Pas daarna gaat de klas zelfstandig werken.
 -->
 
 ---
@@ -377,10 +377,10 @@ Klaar? Opdracht 7. Ik kijk mee.
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 2 en 3 goed gingen.
-Alles is op de computer. Eerst zeggen: "Bewaar je programma in je eigen map voor je het start. Het tekstbestand komt in dezelfde map."
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Ik begin pas als controle 2 en 3 goed gingen.
+Alles is op de computer. Eerst zeggen: "Bewaar je programma in je eigen map voordat je het start. Het tekstbestand komt in dezelfde map."
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden, en langs wie bij het exit-ticket van D1.17 de lus fout had.
-Veel gezien: het programma niet bewaard (het tekstbestand staat dan ergens anders), de dubbele punt achter de regel met with vergeten, het regeleinde vergeten, en schrijven naar een bestand dat is geopend om te lezen.
+Dit gaat vaak mis: het programma niet bewaard (het tekstbestand staat dan ergens anders), de dubbele punt achter de regel met with vergeten, het regeleinde vergeten, en schrijven naar een bestand dat is geopend om te lezen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
 Wie bij controle 2 of 3 fout had, werkt eerst met mij aan opdracht 2a of 3a. Ik vraag bij het rondlopen "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Huiswerk havo, ongeveer 25 minuten: 3a afmaken, 3b, 3c en 4. Huiswerk vwo, ongeveer 30 minuten: 4, 5c en 6.
@@ -405,7 +405,7 @@ with open("dieren.txt", encoding="utf-8") as bestand:
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1) Een lijst staat in het geheugen van het programma en dat wordt leeg als het programma stopt. Een bestand staat op de schijf en blijft. 2) ["kat", "hond"]: twee teksten zonder regeleinde, dankzij strip. 3) Alleen vis. "w" maakt het bestand eerst leeg.
-Na de les noteer ik per antwoord het percentage. Wie drie dieren opschrijft, haalt "w" en "a" door elkaar. Is minder dan 80% goed bij vraag 3, dan zet ik aan het begin van de volgende les, voordat die begint, de twee modi nog eens op het bord.
+Na de les noteer ik per antwoord het percentage. Wie drie dieren opschrijft, haalt "w" en "a" door elkaar. Heeft minder dan 80% vraag 3 goed, dan zet ik aan het begin van de volgende les de twee modi nog eens op het bord.
 -->
 
 ---

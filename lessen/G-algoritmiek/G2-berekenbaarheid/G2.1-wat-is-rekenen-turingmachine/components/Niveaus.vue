@@ -15,7 +15,7 @@ const k = computed(() => Math.min(4, Math.max(0, ($clicks.value ?? 0) - props.at
 const rijen = [
   { niveau: 'Python', tekst: 'print(3 + 2)', stappen: '1 opdracht', kent: 'getallen en optellen' },
   { niveau: 'Machinetaal', tekst: 'LAAD 7, TEL 8, BEWAAR 9, STOP', stappen: '4 opdrachten', kent: 'het geheugen en optellen' },
-  { niveau: 'Turingmachine', tekst: '111+11 wordt 11111', stappen: '8 stappen', kent: 'lezen, schrijven, één vakje op' },
+  { niveau: 'Turingmachine', tekst: '111+11 wordt 11111', stappen: '8 stappen', kent: 'lezen, schrijven, één vakje opschuiven' },
 ]
 </script>
 

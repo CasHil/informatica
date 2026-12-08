@@ -98,9 +98,9 @@ Ik zeg niets over ontleedbomen. Daarna naar slide 5.
 />
 
 <!--
-ONTDEKKEN, de naam (0:09 tot 0:11). Dit is de boom die de Rekentaal bij 2+3*4 maakt. Wijs: 3 * 4 hangt onder één TERM, die eerst klaar is. De som komt daarna.
+ONTDEKKEN, de naam (0:09 tot 0:11). Dit is de boom die de Rekentaal bij 2+3*4 maakt. Ik wijs: 3 * 4 hangt onder één TERM, die eerst klaar is. De som komt daarna.
 "Dit heet een ontleedboom. Kijk onderaan, van links naar rechts: 2 + 3 * 4. Dat is het woord. Hoe dieper in de boom, hoe eerder het wordt uitgerekend."
-Vergelijk met de tekeningen van de leerlingen: waar zit het verband?
+Ik vergelijk de boom met de tekeningen van de leerlingen en vraag waar het verband zit.
 Hoe de boom ontstaat, zien ze zo meteen bij de afleiding.
 Verbinding: de boom is een tweede weergave van het woord dat ze net zelf tekenden.
 -->
@@ -113,9 +113,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Afleiden: een woord, elke stap opgeschreven
-- Tekenen: boom, en aanwijzen wat eerst rekent
-- Uitleggen: waarom een woord geen boom heeft
+- Een woord afleiden, elke stap opgeschreven
+- Een boom tekenen: wat gaat eerst?
+- Uitleggen waarom een woord geen boom heeft
 
 </Stagger>
 
@@ -139,7 +139,7 @@ CIJFER → 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
 Startsymbool: SOM.
 
 <!--
-UITLEG stap 1 (0:12 tot 0:14). Geen nieuw begrip, wel nieuwe regels. Alleen lezen: "Wat is hier anders dan in de Somtaal?" Er is een TERM erbij. Ik laat de vraag even hangen.
+UITLEG stap 1 (0:12 tot 0:14). Geen nieuw begrip, wel nieuwe regels. De klas leest ze en ik vraag: "Wat is hier anders dan in de Somtaal?" Er is een TERM erbij. Ik laat de vraag even hangen.
 "Een SOM is een of meer TERMen met plussen ertussen. Een TERM is een of meer cijfers met sterretjes ertussen." Het sterretje * is het maalteken in Python.
 Ik zeg nog niet waarom: dat zien ze straks in de boom. De Rekentaal maakt dezelfde woorden als de platte regel uit B4.1 opdracht 4; die vergelijking is een vraag voor vwo (werkblad opdracht 7).
 -->
@@ -216,7 +216,7 @@ clicks: 8
 
 <!--
 UITLEG stap 2 (0:20 tot 0:25). Eén nieuw idee: elke regeltoepassing hangt kinderen onder één knoop. Klik per stap; de gele knoop is de plek die net is vervangen.
-Zeg per klik kort: "Welke knoop gaat open? Wat hangt eronder?" Klik 1: SOM krijgt drie kinderen: TERM, plus, SOM. Klik 3: de 2 is een blad: daar valt niets meer te vervangen. Klik 5: TERM krijgt drie kinderen, het sterretje is een blad.
+Per klik zeg ik kort: "Welke knoop gaat open? Wat hangt eronder?" Klik 1: SOM krijgt drie kinderen: TERM, plus, SOM. Klik 3: de 2 is een blad: daar valt niets meer te vervangen. Klik 5: TERM krijgt drie kinderen, het sterretje is een blad.
 Na klik 8: "Lees de bladeren van links naar rechts: 2 + 3 * 4. Dat is het woord."
 Voor elke klik voorspelt de klas welke knoop opengaat. Ze letten op wat er onder de gele knoop komt te hangen, en een leerling verklaart waarom de boom na klik 8 het woord geeft.
 Verbinding: dezelfde acht stappen als op slide 8, nu als boom (van afleiding naar boom).
@@ -228,12 +228,12 @@ Termen uit B2.3: wortel (bovenaan, startsymbool), knoop, kind, kant (tak), blad 
 clicks: 1
 ---
 
-# In de boom van 4+2*5: wat rekent eerst?
+# Wat wordt eerst uitgerekend in de boom van 4+2*5?
 
 <Keuze :opties="['4 + 2', '4 * 5', 'De hele som', '2 * 5']" :goed="3" />
 
 <!--
-CONTROLE 2 (0:25 tot 0:27), doel 2. Wisbordjes. Laat ze de boom even schetsen als ze het niet zien.
+CONTROLE 2 (0:25 tot 0:27), doel 2. Wisbordjes. Ik laat ze de boom even schetsen als ze het niet zien.
 Goed: D. 2 * 5 hangt onder één TERM, dat is het diepste stuk. Wie A kiest, rekent van links naar rechts: terug naar slide 3. Wie B kiest, koppelt 4 en 5: dat zijn geen buren in de boom, want de 2 staat ertussen. Wie C kiest, noemt de wortel, niet het diepste stuk.
 Minder dan 80% goed: teken de boom van 4 + 2 * 5 op het bord en wijs hardop aan wat eerst wordt uitgerekend.
 -->
@@ -282,8 +282,8 @@ Expression(
 ```
 
 <!--
-UITLEG echte taal (0:29 tot 0:31). Geen nieuw begrip. Voer de code live uit. De boom van Python is wat soberder (Constant en Add in plaats van SOM, TERM en CIJFER), maar de vorm is dezelfde: het stuk met maal hangt dieper dan het stuk met plus.
-Lees voor: "BinOp: twee getallen en een teken. Rechts hangt weer een BinOp: 3 maal 4. Links staat de 2."
+UITLEG echte taal (0:29 tot 0:31). Geen nieuw begrip. Ik voer de code live uit. De boom van Python is wat soberder (Constant en Add in plaats van SOM, TERM en CIJFER), maar de vorm is dezelfde: het stuk met maal hangt dieper dan het stuk met plus.
+Ik lees voor: "BinOp: twee getallen en een teken. Rechts hangt weer een BinOp: 3 maal 4. Links staat de 2."
 Typ ik 2+*3, dan krijg ik een SyntaxError: Python kan geen boom maken.
 De klas voorspelt eerst of de boom op die van slide 10 lijkt en let op welk stuk dieper hangt. Een leerling verklaart waarom 3 maal 4 rechts hangt.
 Ik leg niet uit wat ast is. Het gaat om de vorm. Voor wie het wil proberen: werkblad opdracht 8.
@@ -311,7 +311,7 @@ clicks: 1
 
 <div class="les-bijschrift" style="font-size: 26px; color: var(--c-ink)">
 
-Werkblad opdracht 1. Wat rekent eerst? Schrijf het op je wisbordje.
+Werkblad opdracht 1. Wat wordt eerst uitgerekend? Schrijf het op je wisbordje.
 
 </div>
 
@@ -333,7 +333,7 @@ Minder dan 80% goed: nog één woord samen, bijvoorbeeld 6+2*3 (werkblad opdrach
 
 - Havo: opdracht 3, 4, 5
 - Vwo: opdracht 3, 4, 6
-- Eerste twee minuten: geen hulp
+- De eerste twee minuten werk je alleen
 - Vast? Hulpkaart, dan buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
@@ -345,7 +345,7 @@ Lastig? Begin met 2. Klaar? 7 of 8.
 <Timer :minuten="8" />
 
 <!--
-ZELFSTANDIG WERKEN (0:38 tot 0:46). Pas starten als controle 4 goed ging; anders eerst opdracht 2 klassikaal.
+ZELFSTANDIG WERKEN (0:38 tot 0:46). Ik begin pas als controle 4 goed ging. Anders doe ik eerst opdracht 2 klassikaal.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7 of 8).
 Wie bij controle 4 fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 7 en 8 zijn huiswerk of extra (8 heeft een computer nodig).
 -->

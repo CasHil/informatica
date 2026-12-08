@@ -56,7 +56,7 @@ onBeforeUnmount(() => clearInterval(id))
     <div class="blik-rij">
       <button class="les-knop" @click.stop="speel()">Speel blik af</button>
       <button class="les-knop" :class="{ 'is-stil': !alles }" @click.stop="alles = !alles">{{ alles ? 'Maak weer wazig' : 'Alles scherp' }}</button>
-      <span class="les-bijschrift" style="margin: 0">De cirkel is je scherpe plekje, naar verhouding.</span>
+      <span class="les-bijschrift" style="margin: 0">De cirkel is je scherpe plekje, op schaal.</span>
     </div>
   </div>
 </template>

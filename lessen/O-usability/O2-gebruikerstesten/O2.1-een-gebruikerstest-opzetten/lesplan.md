@@ -112,7 +112,7 @@ Ik zeg tot slide 5 niets over scenario's of testvragen. Vragen die helpen: "Welk
 | 2 | "Wie testen? De doelgroep: vijf leden van 60 jaar of ouder die de app niet kennen. Geen klasgenoten, want die lopen niet vast waar zij vastlopen." |
 | 3 | "De taak volgt uit de vraag. Je wilt het boek volgende week ophalen. Regel dat. Er staat geen Houd vast in, anders verklap ik de knop." |
 | 4 | "Het draaiboek: de vier zinnen van net. Elke tester hoort precies hetzelfde, in dezelfde volgorde. En de toestemming zit erin: stoppen mag altijd." |
-| 5 | "En voor ik iemand uitnodig, een proefronde. Eén klasgenoot doet de test. Klopt de taak? Kan hij de zinnen volgen? Zijn tijd tel ik niet mee. Dat scheelt een mislukte test met vijf echte leden." |
+| 5 | "En voordat ik iemand uitnodig, een proefronde. Eén klasgenoot doet de test. Klopt de taak? Kan hij de zinnen volgen? Zijn tijd tel ik niet mee. Dat scheelt een mislukte test met vijf echte leden." |
 
 Ik zeg erbij dat de volgorde van de vraag naar de rest loopt, niet andersom: wie met de taak begint, weet niet wat een goede taak is.
 
@@ -136,7 +136,7 @@ Wat de foute antwoorden betekenen:
 - Moment 2, antwoord B: smaak is niet met een taak te toetsen. Antwoord C: vraagt een mening van een ander in plaats van wat een gebruiker doet. Antwoord D: "alles" en "goed" zijn niet te beantwoorden.
 - Moment 3, antwoord A: geen doelgroep. Antwoord C: een tester die je kent of helpt, geeft andere uitkomsten. Antwoord D: meer is niet altijd beter, en je hebt geen tijd voor twintig tests.
 - Moment 4, antwoord A: dat is het doel van de echte test. Antwoord B: de klasgenoot is niet de doelgroep, zijn tijd telt niet mee. Antwoord C: de tester hoeft niets te oefenen.
-- Moment 5: veel leerlingen schrijven "Huur een fiets via de app." Dat noemt de actie van het scherm. Beter: wat wil je, en waarom nu.
+- Moment 5: veel leerlingen schrijven "Huur een fiets via de app." Dat noemt een actie van het scherm. Beter: wat wil je, en waarom nu.
 
 ## Zelfstandig werken
 

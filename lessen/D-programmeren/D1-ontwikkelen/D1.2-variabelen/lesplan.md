@@ -188,7 +188,7 @@ Ik loop eerst langs de leerlingen die bij moment 1 of 4 fout zaten. Ik laat ze v
 **Nabespreken: de wisselpuzzel (slide 17, 3 minuten).** Vwo heeft de puzzel in opdracht 5b gehad, havo ziet hem nu voor het eerst. Ik bedien de slide, de klas zegt de regels.
 
 - "a moet 8 worden en b moet 3. Ik mag alleen regels gebruiken van de vorm naam = naam. Wat is de eerste regel?" De klas zegt bijna altijd `a = b`.
-- Voor ik klik: "Wat zit er daarna in a? En waar is de 3 dan?" Klikken: de 3 staat in geen enkel vakje meer.
+- Voordat ik klik: "Wat zit er daarna in a? En waar is de 3 dan?" Klikken: de 3 staat in geen enkel vakje meer.
 - "Stap terug. Hoe redden we de 3 voordat we hem overschrijven?" Een vwo-leerling zegt het: eerst in een derde vakje bewaren. `hulp = a`, `a = b`, `b = hulp`.
 - Slotzin: "In een vakje past één waarde. Wie iets nieuws in een vakje stopt, is het oude kwijt."
 

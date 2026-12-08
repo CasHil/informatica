@@ -36,7 +36,7 @@ print(teller)
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.5 (if met een blok) en D1.2 (teller = teller - 1).
-Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft een letter en houdt hem op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is A: het blok onder if wordt één keer uitgevoerd, daarna gaat de computer verder onder het blok.
 Wie B kiest, vergeet dat regel 4 het vakje verandert. Wie D kiest, slaat de print in het blok over.
 Wie C kiest, denkt dat if het blok herhaalt. "Onthoud dit antwoord. Vandaag leer je het woord dat dit wel doet."
@@ -137,7 +137,7 @@ const stappenA = [
   { regel: 1, vars: { teller: 3 }, zeg: 'Vakje teller, daar gaat 3 in.' },
   { regel: 2, zeg: 'De vraag: is teller groter dan 0? 3 > 0 is waar. Ik ga het blok in.' },
   { regel: 3, uit: '3', zeg: 'Ik laat zien wat er in teller zit.' },
-  { regel: 4, vars: { teller: 2 }, zeg: 'Eerst rechts: 3 - 1 is 2. Die 2 gaat in teller. Het blok is uit.' },
+  { regel: 4, vars: { teller: 2 }, zeg: 'Eerst rechts: 3 - 1 is 2. Die 2 gaat in teller. Het blok is klaar.' },
   { regel: 2, zeg: 'Terug naar de vraag. In teller zit nu 2. 2 > 0? Waar.' },
   { regel: 3, uit: '2', zeg: 'Dezelfde regel, andere uitvoer.' },
   { regel: 4, vars: { teller: 1 }, zeg: '2 - 1 is 1.' },
@@ -156,7 +156,7 @@ const stappenA = [
 <!--
 UITLEG stap 1 en VOORDOEN, hardop denken (0:11 tot 0:17). Eén nieuw idee: na het blok springt de computer terug naar de vraag.
 Ik speel de computer. Eén klik per stap, de zinnen staan in het lesplan.
-Voor klik 5: "Het blok is uit. Naar welke regel ga ik nu?" De klas let op naar welke regel de markering springt. Een leerling verklaart waarom. Iedereen steekt het regelnummer op met de vingers. Veel leerlingen zeggen 5. Dan klikken: de gemarkeerde regel springt omhoog. Dat is de lus.
+Voor klik 5: "Het blok is klaar. Naar welke regel ga ik nu?" De klas let op naar welke regel de markering springt. Een leerling verklaart waarom. Iedereen houdt het regelnummer met de vingers omhoog. Veel leerlingen zeggen 5. Dan klikken: de gemarkeerde regel springt omhoog. Dat is de lus.
 Bij elke terugkeer dezelfde drie zinnen: "Ik ben terug bij de vraag. Wat zit er nu in het vakje? Is het nog waar?" Vanaf klik 8 zegt de klas mee.
 Klik 10: teller is 0, maar de lus stopt pas als de vraag opnieuw gesteld is.
 Klik 12: de vraag is één keer vaker gesteld dan het blok is uitgevoerd.
@@ -183,7 +183,7 @@ CONTROLE 2 (0:17 tot 0:19). Wisbordjes, tegelijk omhoog. De getallen komen onder
 Goed is A. Bij n = 4 is 4 < 4 niet waar, dus 4 wordt niet geprint.
 Wie B kiest, leest < als "tot en met". Wie C kiest, begint altijd bij 0 en kijkt niet naar regel 1.
 Wie D kiest, ziet regel 4 niet als deel van het blok.
-Minder dan 80% goed: terug naar de vorige slide, klik 10 en 11.
+Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, klik 10 en 11.
 -->
 
 ---
@@ -233,7 +233,7 @@ Goed is B. Bij getal = 10 moet de vraag nog ja opleveren, anders ontbreekt de 10
 Wie A kiest, mist de laatste ronde: die lus print 2 tot en met 8. Tip: reken altijd de laatste ronde na.
 Wie C kiest, schrijft op wanneer de lus moet stoppen. Bij de start is 2 == 10 niet waar: de lus doet niets.
 Wie D kiest, heeft het teken omgedraaid: ook dan doet de lus niets.
-Minder dan 80% goed: op het bord de laatste ronde nalopen met getal < 10.
+Heeft minder dan 80% het goed, dan loop ik op het bord de laatste ronde na met getal < 10.
 -->
 
 ---
@@ -248,7 +248,7 @@ print("Start!")`
 const stappenB = [
   { regel: 1, vars: { teller: 3 }, zeg: 'Vakje teller, daar gaat 3 in.' },
   { regel: 2, zeg: '3 > 0? Waar. Ik ga het blok in.' },
-  { regel: 3, uit: '3', zeg: 'Ik laat 3 zien. Het blok is nu al uit.' },
+  { regel: 3, uit: '3', zeg: 'Ik laat 3 zien. Het blok is nu al klaar.' },
   { regel: 2, zeg: 'Terug naar de vraag. In teller zit nog steeds 3. 3 > 0? Waar.' },
   { regel: 3, uit: '3', zeg: 'Weer 3.' },
   { regel: 2, zeg: 'Terug naar de vraag. Nog steeds 3. Nog steeds waar.' },
@@ -289,8 +289,8 @@ while x > 0:
 CONTROLE 4 (0:28 tot 0:30). Wisbordjes, tegelijk omhoog.
 Goed is C. Er is wel een stap, maar hij gaat de verkeerde kant op: 10, 11, 12. x komt nooit bij 0.
 Wie A kiest, leest wat de schrijver bedoelde, niet wat er staat. Wie B kiest, denkt aan if.
-Minder dan 80% goed: drie rondes op het bord. "Komt x ooit bij 0?"
-Dit moet goed gaan voor ik naar de spoortabel ga.
+Heeft minder dan 80% het goed, dan doe ik drie rondes op het bord. "Komt x ooit bij 0?"
+Dit moet goed gaan voordat ik naar de spoortabel ga.
 -->
 
 ---
@@ -321,7 +321,7 @@ Ik zeg weer de drie zinnen: "Ik ben bij de vraag. Wat zit er in saldo? Is het no
 Dan klikken, wisbordje: wat print het programma? Goed: 4 (saldo wordt 65, 80, 95, 110).
 Wie 3 schrijft, stopt bij 95 of telt de laatste ronde niet. Wie 5 schrijft, telt de vraag die nee oplevert mee. Wie 110 schrijft, geeft het saldo.
 Verschil met de tellus: hier weet je vooraf niet hoeveel rondes het worden. De lus stopt als er iets gebeurt.
-Minder dan 80% goed: opdracht 1 klassikaal afmaken en het zelfstandig werken inkorten.
+Heeft minder dan 80% het goed, dan maak ik opdracht 1 klassikaal af en kort ik het zelfstandig werken in.
 -->
 
 ---
@@ -336,7 +336,7 @@ Minder dan 80% goed: opdracht 1 klassikaal afmaken en het zelfstandig werken ink
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 4 en 5 goed gingen.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 en 5 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Opdracht 2 is op papier. Opdracht 3 en 5 zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.

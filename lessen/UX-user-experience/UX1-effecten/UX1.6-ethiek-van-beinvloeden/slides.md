@@ -29,9 +29,9 @@ Uit F3.3. Welke vraag zakt? Schrijf de letter op je wisbordje.
 <Keuze :opties="['Is het nodig voor het doel?', 'Kan ik nee zeggen zonder nadeel?', 'Kan het minder ingrijpend?', 'Geen van de drie']" :goed="1" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit F3.3: de drie vragen die een dilemma kleiner maken. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit F3.3: de drie vragen die een dilemma kleiner maken. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Tweede vraag mondeling, uit F2.2: "Waarom wil een gratis app dat jij langer blijft?" Hij verdient aan je aandacht: hoe langer je blijft, hoe meer advertenties. Ik kies de leerling met een naamstokje en wacht minstens drie seconden.
-Goed: B. Wie A kiest, verwart de vragen: of het nodig is, staat hier niet ter discussie. Wie C kiest, denkt aan minder gegevens; hier gaat het om de knop. Wie D kiest, ziet het probleem niet: haal de Nee-knop van de klas erbij.
+Goed: B. Wie A kiest, verwart de vragen: of het nodig is, staat hier niet ter discussie. Wie C kiest, denkt aan minder gegevens, maar hier gaat het om de knop. Wie D kiest, ziet het probleem niet: dan haal ik de Nee-knop van de klas erbij.
 Brug: "Vandaag gaat het niet over gegevens maar over gedrag: een ontwerp dat je iets laat doen, denken of voelen (UX1.2). In UX1.4 leerde je misleidend ontwerp herkennen met drie vragen. Vandaag ga je oordelen en eerlijk herontwerpen: wanneer is het overtuigen en wanneer manipuleren?"
 -->
 
@@ -44,7 +44,7 @@ layout: statement
 Ik laat vijf ontwerpen zien. Schrijf per ontwerp J of N.
 
 <!--
-ONTDEKKEN (0:03 tot 0:04). Alle apps zijn verzonnen. Werkvorm: bij elk ontwerp laat ik eerst het scherm zien. Ik vraag: "Stel, de maker zegt tegen de gebruiker hardop wat hij met dit ontwerp wil. Werkt het ontwerp dan nog?" Iedereen schrijft J of N op werkblad opdracht 1 en steekt het bordje op mijn teken tegelijk omhoog. Pas dan laat ik zien wat de maker zegt.
+ONTDEKKEN (0:03 tot 0:04). Alle apps zijn verzonnen. Werkvorm: bij elk ontwerp laat ik eerst het scherm zien. Ik vraag: "Stel, de maker zegt tegen de gebruiker hardop wat hij met dit ontwerp wil. Werkt het ontwerp dan nog?" Iedereen schrijft J of N op werkblad opdracht 1 en houdt het bordje op mijn teken tegelijk omhoog. Pas dan laat ik zien wat de maker zegt.
 Ik zeg nog niets over overtuigen of manipuleren.
 -->
 
@@ -57,15 +57,15 @@ clicks: 9
 <Hardop />
 
 <!--
-ONTDEKKEN (0:04 tot 0:11). Bedien deze slide in het venster dat de klas ziet. Zeg waarop de klas let: werkt het ontwerp nog als de maker het hardop zegt? Een leerling verklaart waarom het wel of niet meer werkt. Eén ontwerp per twee klikken: klik 1, 3, 5, 7 en 9 laten zien wat de maker hardop zegt.
-Vóór elke oneven klik: iedereen J of N op het bordje, handen tellen. Na de klik kort: "Wie had het goed?"
+ONTDEKKEN (0:04 tot 0:11). Bedien deze slide in het venster dat de klas ziet. Ik zeg waarop de klas let: werkt het ontwerp nog als de maker het hardop zegt? Een leerling verklaart waarom het wel of niet meer werkt. Elk ontwerp krijgt twee klikken: klik 1, 3, 5, 7 en 9 laten zien wat de maker hardop zegt.
+Vóór elke oneven klik zet iedereen J of N op het bordje en tel ik de handen. Na de klik vraag ik kort: "Wie had het goed?"
 1 Leerlijn, reeks van 12 dagen (de reeks is de investering uit UX1.3, hier eerlijk gebruikt). Hardop: "Ik laat zien hoeveel dagen je volhoudt." Het werkt nog. Effect: je voelt trots, je wilt doorgaan.
-2 Dommel, kleine Nee. Hardop: "Ik maak Nee klein, zodat je hem mist." Het werkt niet meer: je zoekt hem nu juist. Effect: je doet wat de maker wil zonder te kiezen.
+2 Dommel, kleine Nee. Hardop: "Ik maak Nee klein, zodat je hem over het hoofd ziet." Het werkt niet meer: je zoekt hem nu juist. Effect: je doet wat de maker wil zonder te kiezen.
 3 Kletsnet, "3 nieuwe berichten" terwijl het reclame is. Hardop: "Ik zeg dat je berichten hebt, ook als het alleen reclame is." Werkt niet meer: je opent de app niet. Effect: je denkt iets wat niet klopt, daarom doe je iets.
 4 Dommel, 21:00 "zoals je zelf instelde". Hardop: "Ik herinner je aan wat jij zelf wilde." Het werkt nog, en beter.
-5 Klikkoop, voor-aangevinkt "stuur mij aanbiedingen". Hardop: "Ik vink het alvast aan, want de meesten laten het staan." Hier splitst de klas. Ik zeg: "Wie het weet, vinkt het vaak uit: het werkt vooral als je het niet merkt." Ik beweer niet dat het nooit werkt; ik vraag waar het op leunt.
-Vragen die helpen: "Waar leunt dit ontwerp op?", "Wat moet de gebruiker vooral niet merken?"
-Wat ik zie na klik 9: drie keer "werkt niet", twee keer "werkt nog". Vraag de klas: "Wat hebben de drie gemeen?"
+5 Klikkoop, voor-aangevinkt "stuur mij aanbiedingen". Hardop: "Ik vink het alvast aan, want de meesten laten het staan." Hier splitst de klas. Ik zeg: "Wie het weet, vinkt het vaak uit: het werkt vooral als je het niet merkt." Ik beweer niet dat het nooit werkt; ik vraag waar het op rekent.
+Vragen die helpen: "Waar rekent dit ontwerp op?", "Wat moet de gebruiker vooral niet merken?"
+Wat ik zie na klik 9: drie keer "werkt niet", twee keer "werkt nog". Ik vraag de klas: "Wat hebben de drie gemeen?"
 -->
 
 ---
@@ -79,7 +79,7 @@ Manipuleren werkt omdat je het niet ziet.
 
 <!--
 ONTDEKKEN (0:11 tot 0:12). De ontdekking in één zin, net door een leerling gezegd. Nu krijgen de twee woorden hun betekenis. Beïnvloeden doet elk ontwerp: een knop, een kleur, een volgorde. Overtuigen is beïnvloeden dat je kunt zien en weerleggen. Manipuleren is beïnvloeden dat werkt omdat je het niet merkt, of dat tegen jouw eigen doel in gaat.
-Zeg: "Vandaag leren we toetsen wat een ontwerp doet, en een ontwerp eerlijk maken zonder dat de maker zijn doel kwijt is."
+Ik zeg: "Vandaag leren we toetsen wat een ontwerp doet, en een ontwerp eerlijk maken zonder dat de maker zijn doel kwijt is."
 -->
 
 ---
@@ -90,7 +90,7 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Beoordelen: drie toetsen en een oordeel
+- Met drie toetsen een oordeel geven
 - Herontwerpen: doel houden, toetsen laten slagen
 - Uitleggen: wie bepaalt wat goed is
 
@@ -105,7 +105,7 @@ Waarom dit ertoe doet: wie later apps bouwt, kiest elke dag knoppen en volgordes
 
 # Toets 1: werkt het nog hardop?
 
-Zeg de truc hardop tegen de gebruiker. Werkt hij dan niet meer, dan rekent het ontwerp erop dat je het mist.
+Zeg de truc hardop tegen de gebruiker. Werkt hij dan niet meer, dan rekent het ontwerp erop dat je het niet merkt.
 
 <!--
 UITLEG stap 1 (0:13 tot 0:14). Eén nieuw idee: de hardoptoets, de toets die jullie net zelf deden. Vaste vraag: "Werkt het nog als de maker het hardop zegt?"
@@ -125,9 +125,9 @@ Schrijf de letter op je wisbordje.
 
 <!--
 CONTROLE 1 (0:14 tot 0:16), doel 1. Goed: C. Een klok die steeds opnieuw begint, werkt alleen als je niet merkt dat hij niet klopt: hardop gezegd werkt hij niet meer.
-Fout A of B: de leerling noemt iets wat hij kent uit de ontdekking (de teller en de herinnering werkten nog). Laat de zin hardop zeggen en vraag: "Werkt het nog?"
+Fout A of B: de leerling noemt iets wat hij kent uit de ontdekking (de teller en de herinnering werkten nog). Ik laat de zin hardop zeggen en vraag: "Werkt het nog?"
 Fout D: een compliment is zichtbaar beïnvloeden; het werkt ook als je het weet.
-Minder dan 80% goed: slide 4 klik 1 en 2 samen opnieuw, en laat een leerling de zin hardop zeggen.
+Heeft minder dan 80% het goed, dan doen we slide 4 klik 1 en 2 samen opnieuw en zegt een leerling de zin hardop.
 -->
 
 ---
@@ -148,7 +148,7 @@ UITLEG stap 2 (0:16 tot 0:18). Eén nieuw idee: een ontwerp kan zichtbaar zijn e
 Toets 2 is de tweede vraag uit UX1.4 ("wat zou ik kiezen als ik alles zag?") als ontwerptoets: helpt het mijn doel, niet dat van de maker.
 Klik 1: de hardoptoets. Beide slagen: je ziet wat er gebeurt. Autoplay zakt dus niet voor toets 1.
 Klik 2: de doeltoets. Klipklap: jij kwam voor één video, de maker wil dat je blijft kijken. Dommel: de gebruiker wilde zelf eerder slapen.
-Zeg: "Zichtbaar is niet genoeg. Een zichtbaar ontwerp kan nog steeds tegen je werken."
+Ik zeg: "Zichtbaar is niet genoeg. Een zichtbaar ontwerp kan nog steeds tegen je werken."
 Wat er niet bij komt: of autoplay verboden of slecht is; alleen wiens doel het dient.
 -->
 
@@ -164,9 +164,9 @@ Sam wil één boek van 18 euro. De balk zegt: "Nog 32 euro tot gratis verzending
 
 <!--
 CONTROLE 2 (0:18 tot 0:20), doel 1. Goed: B. De balk is zichtbaar (toets 1 slaagt) en Sam kan gewoon afrekenen (toets 3 slaagt). Sams doel is één boek; de balk dient het doel van de winkel: een grotere bestelling.
-Fout A: de leerling verwart zichtbaar met eerlijk. Fout C: hij denkt dat de tips verplicht zijn. Fout D: "het is gewoon een aanbod". Vraag: "Wat kwam Sam doen? En wat wil de winkel?"
-Nuance: had Sam toch al 50 euro nodig gehad, dan slaagt de toets. De toets gaat over wat de gebruiker kwam doen. Ik zeg dat hardop.
-Minder dan 80% goed: slide 9 klik 2 opnieuw, en de zin "wat kwam jij doen?" laten herhalen.
+Fout A: de leerling verwart zichtbaar met eerlijk. Fout C: hij denkt dat de tips verplicht zijn. Fout D: "het is gewoon een aanbod". Ik vraag: "Wat kwam Sam doen? En wat wil de winkel?"
+Nuance: had Sam toch al 50 euro nodig gehad, dan slaagt de toets. De toets gaat over wat de gebruiker kwam doen. Dat zeg ik hardop.
+Heeft minder dan 80% het goed, dan doen we slide 9 klik 2 opnieuw en herhaalt de klas de zin "wat kwam jij doen?"
 -->
 
 ---
@@ -178,21 +178,21 @@ clicks: 3
 <Stagger :at="1">
 
 - Geen toets zakt: overtuigen
-- Eén toets zakt: wegen
+- Eén toets zakt: voor en tegen wegen
 - Twee of drie zakken: manipuleren
 
 </Stagger>
 
 <div v-click="3" class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Toets 3, uitweg, ken je uit F3.3 en UX1.4: is nee zeggen even makkelijk?
+Toets 3, de uitweg, ken je al uit F3.3 en UX1.4: is nee zeggen even makkelijk?
 
 </div>
 
 <!--
 UITLEG stap 3 (0:20 tot 0:22). Eén nieuw idee: de drie toetsen samen geven een oordeel. Toets 3 is bekend uit F3.3 ("Kan ik nee zeggen zonder nadeel?") en uit de grensvraag van UX1.4 (even makkelijk nee als ja), nu als ontwerptoets.
 Klik 1: nul zakken, overtuigen (de teller met je echte dagen). Klik 2: één zakt, wegen: hier is het een dilemma uit F3.3, met voor en tegen. Klik 3: twee of drie zakken, manipuleren, ook als het doel goed klinkt (de kleine Nee-knop bij een herinnering).
-Zeg erbij: "Dit is een hulpmiddel, geen natuurwet. Het telt toetsen, het weegt ze niet. Bij één zakkende toets die erg zwaar is, kun je ook al manipuleren. Daar komen we straks op terug." (Dat is slide 15.)
+Ik zeg erbij: "Dit is een hulpmiddel, geen natuurwet. Het telt toetsen, het weegt ze niet. Bij één zakkende toets die erg zwaar is, kun je ook al manipuleren. Daar komen we straks op terug." (Dat is slide 15.)
 Wat er niet bij komt: wetten tegen misleiding. UX1.4 noemde artikel 25 van de Digital Services Act al; vraagt een leerling ernaar: de wet geldt alleen voor onlineplatforms en geeft geen toetsen, jouw toetsen gaan over wat jij als ontwerper verantwoordt.
 -->
 
@@ -208,8 +208,8 @@ Zijn doel is wel goed. Wat is het oordeel? Schrijf de letter op.
 
 <!--
 CONTROLE 3 (0:22 tot 0:23), doel 1. Goed: D. Twee toetsen zakken. Een goed doel maakt een truc niet eerlijk: dat is de kleine Nee-knop bij de bedtijdherinnering van Dommel (slide 4).
-Fout A of C: de leerling laat het doel de methode vrijpleiten. Vraag: "Zou je dit de gebruiker hardop durven zeggen?" Fout B: de leerling telt de zakkers niet; terug naar slide 11.
-Minder dan 80% goed: slide 11 en de Nee-knop van Dommel samen toetsen.
+Fout A of C: de leerling laat het doel de methode vrijpleiten. Ik vraag: "Zou je dit de gebruiker hardop durven zeggen?" Fout B: de leerling telt de zakkers niet; terug naar slide 11.
+Heeft minder dan 80% het goed, dan toetsen we slide 11 en de Nee-knop van Dommel samen.
 -->
 
 ---
@@ -254,8 +254,8 @@ Je wilt de pagina verlaten. Er staat: "Wacht! Wil je 10% korting? Ja, geef korti
 BEGELEIDE INOEFENING en CONTROLE 4 (0:28 tot 0:34), doel 2. Werkblad opdracht 2. Pop-up van Klikkoop (verzonnen).
 Klik 1, ik doe: toets 1: hardop zakt ("ik laat je dom voelen als je nee zegt"). Toets 2: de korting helpt de gebruiker: slaagt.
 Klik 2, wij doen: toets 3: nee zeggen kost schaamte: zakt. Oordeel: twee zakken, manipuleren.
-Klik 3, jij doet, alleen: schrijf op je wisbordje één zin die het doel (de klant blijft) houdt en de toetsen laat slagen, en steek op. Eerst schrijven, dan op mijn teken tegelijk omhoog.
-Goede antwoorden: knoppen "Ja, geef korting" en "Nee, bedankt" even groot en even netjes; of een tekst zonder schaamte. Fout: "haal de pop-up weg" (doel kwijt) of "maak Nee kleiner" (toets 3 zakt nog). Fout: een nieuwe truc ("de pop-up komt pas na 5 seconden"): vraag "Zeg het hardop. Werkt het nog?"
+Bij klik 3 doet de klas het alleen: iedereen schrijft op het wisbordje één zin die het doel (de klant blijft) houdt en de toetsen laat slagen. Op mijn teken gaan alle bordjes tegelijk omhoog.
+Goede antwoorden: knoppen "Ja, geef korting" en "Nee, bedankt" even groot en even netjes; of een tekst zonder schaamte. Fout: "haal de pop-up weg" (doel kwijt) of "maak Nee kleiner" (toets 3 zakt nog). Bij een nieuwe truc ("de pop-up komt pas na 5 seconden") vraag ik: "Zeg het hardop. Werkt het nog?"
 Ik tel: ongeveer 80% goede zinnen? Zo niet, opdracht 2c klassikaal op het bord.
 -->
 
@@ -267,7 +267,7 @@ Dommel Slot staat standaard aan. Om 23:00 sluit het je telefoon tot 6:00. Uitzet
 
 <!--
 UITLEG stap 4 (0:34 tot 0:36). Eén nieuw idee: ook een goedbedoeld ontwerp kan de toets op "mijn doel" lastig maken, want iemand anders heeft bepaald wat goed voor jou is. Dit heet in het vak paternalisme (noem het één keer; geen toetsstof).
-Eerst vragen: "Wat vind je hiervan?" Twee of drie meningen, niet beantwoorden. Het slot is zichtbaar bij het installeren en uitzetten kan met één tik, dus toets 1 en 3 slagen ongeveer. Toets 2 is lastig.
+Eerst vraag ik: "Wat vind je hiervan?" Ik hoor twee of drie meningen en beantwoord ze niet. Het slot is zichtbaar bij het installeren en uitzetten kan met één tik, dus toets 1 en 3 slagen ongeveer. Toets 2 is lastig.
 Wat er niet bij komt: de wet over standaardinstellingen (AVG, privacy by default in artikel 25 lid 2, geldt alleen voor persoonsgegevens en niet voor gedrag). Bron: EDPB, Richtsnoeren 4/2019 over artikel 25 AVG (v2.0, NL).
 -->
 
@@ -283,23 +283,23 @@ Schrijf de letter op je wisbordje.
 
 <!--
 CONTROLE 5 (0:36 tot 0:38), doel 3. Goed: A. Het slot is zichtbaar en uitzetten is makkelijk, maar de maker bepaalt standaard wat jouw doel is. Een goed doel van de maker is niet hetzelfde als jouw doel.
-Fout B of C: de leerling kijkt naar toets 1 en 3, die slagen hier. Fout D: de leerling laat goede bedoelingen alle toetsen vervangen; vraag: "Wie heeft dat besloten?"
+Fout B of C: de leerling kijkt naar toets 1 en 3, die slagen hier. Fout D: de leerling laat goede bedoelingen alle toetsen vervangen; ik vraag: "Wie heeft dat besloten?"
 Daarna één lens uit F3.3 hardop: gevolgen ("je slaapt beter, dat is winst"), plichten en rechten ("jij hoort zelf over je telefoon te beslissen"), deugden ("een goede ontwerper zorgt voor je én respecteert je keuze"). Elke lens trekt een andere kant op. Dat is het punt.
-Minder dan 80% goed: slide 15 opnieuw, met de vraag "wie heeft besloten dat jij 23:00 wilt slapen?"
+Heeft minder dan 80% het goed, dan doe ik slide 15 opnieuw, met de vraag "wie heeft besloten dat jij 23:00 wilt slapen?"
 -->
 
 ---
 
-# Nu jij: werk alleen verder op het werkblad
+# Werk nu zelf verder op het werkblad
 
 - Basis: opdracht 3a, 3b, 3c en 4
 - Verdieping: opdracht 3b, 3c en 5
-- Eerste twee minuten: geen hulp
+- De eerste twee minuten geen hulp
 - Vast? Hulpkaart, buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-2c niet af? Eerst afmaken. Klaar? Opdracht 6.
+Opdracht 2c nog niet af? Maak die eerst af. Klaar? Opdracht 6.
 
 </div>
 
@@ -307,14 +307,14 @@ Minder dan 80% goed: slide 15 opnieuw, met de vraag "wie heeft besloten dat jij 
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:47). Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, doe dan eerst opdracht 2c klassikaal en kort het zelfstandig werken in. Geen computer nodig; pen en werkblad.
-Ik zeg de zes punten: wat (de route; eerst 2c afmaken), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6 alvast beginnen). Wie bij een controle onder de balk zat, werkt eerst met mij aan opdracht 2c.
+Ik zeg de zes punten: wat (de route; eerst 2c afmaken), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6 alvast beginnen). Wie bij een controle onder de 80% zat, werkt eerst met mij aan opdracht 2c.
 Basis: lezen 1 minuut, 3a 1, 3b 2, 3c 2, opdracht 4 3 minuten = 9. Verdieping: lezen 1, 3b 2, 3c 2, opdracht 5a en 5b 4 minuten = 9. Rest en opdracht 6 zijn huiswerk (basis ongeveer 8 minuten, verdieping ongeveer 12).
 Ik loop rond en begin bij wie bij controle 3 of 4 twijfelde. Bij basis vraag ik: "Hoe controleer je dat je herontwerp geen nieuwe truc is?" Bij verdieping vraag ik: "Welke lens geeft het andere antwoord?"
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 Spaarpot verstopt "Account verwijderen" achter vijf menu's. Bij elke stap staat: "Weet je het zeker?"
 

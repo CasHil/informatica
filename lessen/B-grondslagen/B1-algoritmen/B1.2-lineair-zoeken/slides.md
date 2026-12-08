@@ -30,8 +30,8 @@ Is dit een algoritme? Schrijf de letter op je wisbordje.
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit B1.1: de drie eisen.
-Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
-Goed is C: het moet voor elke invoer werken, ook voor een rij zonder 7. Dan zijn de kaarten op en staat er niet wat je doet: er komt geen uitvoer.
+Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
+Goed is C: het moet voor elke invoer werken, ook voor een rij zonder 7. Dan zijn de kaarten op en staat nergens wat je dan doet, dus er komt geen uitvoer.
 Wie A kiest, test alleen het gewone geval. "En als er geen 7 ligt?" Het randgeval uit D2.3.
 Wie B kiest, vindt omdraaien vaag, maar het is precies genoeg. Wie D kiest, ziet dat het plan alleen de 7 zoekt. Dat is geen fout: een plan voor elk doel maken we straks.
 Mondeling, uit D1.14, een traceervraag: for i in range(3): print(i). "Wat staat er op het scherm?" 0, 1, 2. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Wie 1, 2, 3 zegt, weet nog niet dat range(3) bij 0 begint.
@@ -57,7 +57,7 @@ layout: statement
 build: words
 ---
 
-# Zonder volgorde helpt alleen: <Marker>één voor één</Marker>
+# Zonder volgorde kijk je alleen <Marker>één voor één</Marker>
 
 <!--
 ONTDEKKEN (0:11 tot 0:12). De zin van de klas. Nu de naam: lineair zoeken. Je loopt langs een lijn, van voor naar achter.
@@ -73,7 +73,7 @@ clicks: 3
 
 - Uitvoeren: geef plek of -1
 - Tellen: noem het aantal vergelijkingen
-- Voorspellen: ergste geval bij langere lijst
+- Voorspellen: het ergste geval bij meer elementen
 
 </Stagger>
 
@@ -114,7 +114,7 @@ CONTROLE 1 (0:18 tot 0:20). Doel 2. Wisbordjes, tegelijk omhoog.
 Goed is B: plek 0, 1, 2, 3 en 4 zijn vijf vergelijkingen.
 Wie A kiest, telt de plek. De plekken beginnen bij 0, dus het zijn er één meer.
 Wie C kiest, denkt dat lineair zoeken na de vondst doorloopt. Wie D kiest, denkt dat je direct naar plek 4 kunt kijken.
-Minder dan 80% goed: terug naar de vorige slide, klik 1 tot en met 5, hardop meetellen.
+Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, klik 1 tot en met 5, en tellen we hardop mee.
 -->
 
 ---
@@ -136,7 +136,7 @@ UITLEG stap 2 (0:20 tot 0:22). Bij elke klik: "Welke zin van net is dit?"
 Klik 1, regel 2: welke plek is aan de beurt? Alle plekken, van 0 tot en met len - 1. De lus over de indexen uit D1.14: we hebben de plek nodig, want die geven we terug.
 Klik 2, regel 3: is het mijn doel? Eén vergelijking.
 Klik 3, regel 4: gevonden. return stopt de functie meteen, ook midden in de lus. Voor de meesten is dat nieuw.
-Klik 4, regel 5: staat NA de lus. Hier kom je alleen als alle plekken geweest zijn. -1 is de afspraak voor "zit er niet in": een echte plek is nooit -1.
+Klik 4, regel 5: staat NA de lus. Hier kom je alleen als alle plekken aan de beurt zijn geweest. -1 is de afspraak voor "zit er niet in": een echte plek is nooit -1.
 -->
 
 ---
@@ -176,8 +176,8 @@ UITLEG stap 2, vervolg (0:22 tot 0:25). Eerst voorspellen, hardop: "Wat print di
 Bij klik 2: lijst is de parameter. Het beeld toont hem als eigen rij; het is dezelfde rij, met de naam die de functie eraan geeft.
 Waarop de klas let: wanneer regel 5 aan de beurt komt. Na klik 10 verklaart een leerling waarom regel 5 pas na de lus komt. Ik loop de code regel voor regel na en noem de waarden hardop.
 Dan klikken. Klik 9 en 10 zijn waar het om gaat: pas als de lus helemaal klaar is, komt regel 5.
-"Regel 5 staat tegen de rand van de for, niet in de if. Stond hij in de lus, wat dan?" Dan zou de functie al na plek 0 -1 teruggeven.
-Loopt de les uit: snel doorklikken, alleen klik 9 tot en met 11 vertellen.
+"Regel 5 staat onder de for en niet in de lus. Stond hij in de lus, wat dan?" Dan zou de functie al na plek 0 -1 teruggeven.
+Loopt de les uit, dan klik ik snel door en vertel ik alleen klik 9 tot en met 11.
 -->
 
 ---
@@ -196,7 +196,7 @@ lineair_zoeken([5, 8, 5, 2], 5)
 CONTROLE 2 (0:25 tot 0:27). Doel 1. Wisbordjes, tegelijk omhoog.
 Goed is A: op plek 0 staat al een 5, en return stopt de functie meteen.
 Wie B kiest, denkt dat de lus doorloopt en de laatste vondst onthoudt. Wie C kiest, denkt dat de functie alle plekken verzamelt (dat doet vwo in opdracht 4). Wie D kiest, denkt dat twee keer hetzelfde getal een fout is.
-Minder dan 80% goed: terug naar de code: "Wat doet return midden in de lus?"
+Heeft minder dan 80% het goed, dan ga ik terug naar de code en vraag ik: "Wat doet return midden in de lus?"
 -->
 
 ---
@@ -216,10 +216,10 @@ Opdracht 1. Vul per plek de tabel in en tel de vergelijkingen.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 3 (0:27 tot 0:32). 1a (zoek 15) vul ik op het bord in, de klas zegt voor: plek 3, vier vergelijkingen. 1b (zoek 37) in tweetallen: plek 6, zeven. 1c (zoek 30) alleen.
+BEGELEIDE INOEFENING en CONTROLE 3 (0:27 tot 0:32). 1a (zoek 15) vul ik op het bord in en de klas zegt wat ik moet invullen: plek 3, vier vergelijkingen. 1b (zoek 37) in tweetallen: plek 6, zeven. 1c (zoek 30) alleen.
 Klik: op het wisbordje de uitvoer en het aantal bij 1c. Goed: -1 na 10 vergelijkingen.
 Wie 9 schrijft, telt de laatste plek niet mee. Wie geen -1 schrijft, vergeet de uitvoer.
-Minder dan 80% goed: 1c samen op het bord, zelfstandig werken inkorten.
+Heeft minder dan 80% het goed, dan doen we 1c samen op het bord en kort ik het zelfstandig werken in.
 -->
 
 ---
@@ -239,10 +239,10 @@ clicks: 3
 <p class="les-bijschrift">n is het aantal elementen in de lijst.</p>
 
 <!--
-UITLEG stap 3 (0:32 tot 0:34). De klas zegt voor, dan klik ik.
+UITLEG stap 3 (0:32 tot 0:34). De klas zegt het antwoord voordat ik klik.
 Klik 2: op plek 6 dus 7, zoals bij de wijzer.
 Klik 3: "Bij het ergste geval reken je met pech. Dan weet je zeker dat het nooit langer duurt."
-Bewust niet: het gemiddelde geval (vwo, opdracht 5).
+Het gemiddelde geval bespreek ik bewust niet (vwo, opdracht 5).
 -->
 
 ---
@@ -259,7 +259,7 @@ clicks: 4
 ]" :breed="290" />
 
 <!--
-UITLEG stap 4 (0:34 tot 0:36). Per regel eerst voorspellen, dan klikken.
+UITLEG stap 4 (0:34 tot 0:36). Bij elke regel voorspelt de klas eerst, daarna klik ik.
 Waarop de klas let: het aantal vergelijkingen ten opzichte van de lengte van de lijst.
 Na de laatste: "Wat valt je op?" Een leerling zegt het in eigen woorden. Het ergste geval groeit even hard als de lijst. Twee keer zo lang, twee keer zoveel.
 "Dat heet lineair. Daar komt de naam ook vandaan."
@@ -276,9 +276,9 @@ clicks: 1
 <!--
 CONTROLE 4 (0:36 tot 0:38). Doel 3. Wisbordjes, tegelijk omhoog.
 Goed is C: drie keer zo lang, drie keer zoveel.
-Wie A of B kiest, ziet dat het meer wordt maar rekent niet met drie keer zo lang.
+Wie A of B kiest, ziet dat het meer wordt, maar rekent niet met drie keer zo lang.
 Wie D kiest, vermenigvuldigt 300 met 300. "Kijk je elke naam één keer of vaker?"
-Minder dan 80% goed: terug naar de vorige slide. "Hoeveel keer zo lang? Dus hoeveel keer zoveel?"
+Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide en vraag ik: "Hoeveel keer zo lang? Dus hoeveel keer zoveel?"
 -->
 
 ---
@@ -299,9 +299,9 @@ Alleen. Klaar? Opdracht 6. Ik kijk mee.
 <Timer :minuten="8" />
 
 <!--
-ZELFSTANDIG WERKEN (0:38 tot 0:46). Alleen starten als controle 3 en 4 goed gingen.
+ZELFSTANDIG WERKEN (0:38 tot 0:46). Ik begin pas als controle 3 en 4 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 6).
-Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 1b.
+Wie bij controle 3 of 4 een fout had, werkt eerst met mij aan opdracht 1b.
 Alles op papier. Opdracht 3c is huiswerk op de computer, voor vwo ook opdracht 5.
 Ik loop eerst langs wie twijfelde. Veelgemaakte fouten: de plek tellen in plaats van de vergelijkingen, en bij opdracht 4 de return in de lus laten staan. "Wanneer stopt de functie?"
 -->
@@ -312,8 +312,8 @@ Ik loop eerst langs wie twijfelde. Veelgemaakte fouten: de plek tellen in plaats
 
 `[14, 3, 22, 9, 3, 17]`
 
-1. Je zoekt 17. Uitvoer? Hoeveel vergelijkingen?
-2. 1000 elementen: ergste geval? Wanneer gebeurt dat?
+1. Je zoekt 17. Wat is de uitvoer? Hoeveel vergelijkingen?
+2. Wat is het ergste geval bij 1000 elementen? Wanneer?
 3. Wat snap je nog niet helemaal?
 
 <!--

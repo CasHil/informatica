@@ -30,10 +30,10 @@ Welke drie vragen? Schrijf de letter op je wisbordje.
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit F1.3 en P.10.
-Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is A. Wie B kiest, haalt ernst en smaak door elkaar (F1.1: lelijk is geen probleem). Wie C of D kiest, weet niet meer wat de ernst meet: de ernst gaat over het probleem, niet over de test.
-Vervolgvraag, mondeling, ook uit F1.3 (een eerdere unit): "Wat is een ramp, ernst 4?" (je verliest gegevens of kunt niet terug). Naamstokje, minstens drie seconden wachten, een tweede leerling herhaalt het in eigen woorden.
-Had minder dan 80% bij het exit-ticket van O2.2 vraag 1 "dan is het eerlijker" zonder twee waarnemers, laat dan één minuut de twee waarnemers van slide 3 van O2.2 zien en vraag welke regel dat had voorkomen.
+Vervolgvraag, mondeling, ook uit F1.3 (een eerdere unit): "Wat is een ramp, ernst 4?" (je verliest gegevens of kunt niet terug). Ik gebruik het naamstokje, wacht minstens drie seconden en laat een tweede leerling het in eigen woorden herhalen.
+Heeft minder dan 80% bij vraag 1 van het exit-ticket van O2.2 "dan is het eerlijker" geschreven, zonder het idee van twee waarnemers, dan laat ik één minuut de twee waarnemers van slide 3 van O2.2 zien en vraag ik welke regel dat had voorkomen.
 Brug: "Vorige les maakten jullie telbladen: een getal per tester. Maar welke problemen zitten erachter? Vandaag: wat doe je met een stapel notities?"
 -->
 
@@ -61,7 +61,7 @@ De notities zijn de waarnemingen van de notulist, zonder oordeel: wat O2.2 "opme
 <!--
 ONTDEKKEN (0:04 tot 0:09). In tweetallen, werkblad opdracht 1: kies drie notities om als eerste aan te pakken en schrijf waarom. Eerst twee minuten stil lezen en kiezen, dan overleggen. Ik zeg niets over groeperen.
 Ik loop rond en luister op de criteria: "de meeste mensen", "het ergste", "het makkelijkste", "dit vond ik zelf lastig".
-Let op: de notities zijn niet gesorteerd en sommige gaan over hetzelfde. Wie dat ziet, krijgt geen antwoord van mij: "Schrijf het erbij."
+Let op: de notities zijn niet gesorteerd en sommige gaan over hetzelfde. Ziet iemand dat, dan krijgt die geen antwoord van mij, maar de opdracht: "Schrijf het erbij."
 -->
 
 ---
@@ -70,11 +70,11 @@ layout: statement
 
 # Waarom koos jij juist die drie?
 
-Meeste testers, ergste gevolg, of makkelijkst?
+Koos je op aantal testers, ergste gevolg of gemak?
 
 <!--
 ONTDEKKEN (0:09 tot 0:11). Vingerstem per notitienummer: ik schrijf de aantallen op het bord. De klas kiest niet hetzelfde. Dat is het probleem van vandaag.
-Vraag drie tweetallen: "Waarom deze?" Ik schrijf de redenen op het bord zonder te oordelen: veel testers, ernstig, makkelijk, eigen ervaring, grappig.
+Ik vraag drie tweetallen: "Waarom deze?" Ik schrijf de redenen op het bord zonder te oordelen: veel testers, ernstig, makkelijk, eigen ervaring, grappig.
 Slotvraag: "Als drie teams dit doen, krijgen ze drie verschillende lijsten. Hoe kom je tot één lijst waar je het over eens kunt zijn?" Dat is de vraag van vandaag.
 -->
 
@@ -108,10 +108,10 @@ clicks: 2
 
 <!--
 UITLEG STAP 1 (0:12 tot 0:15). Eén nieuw idee: je ordent notities tot problemen, en zet ze in een matrix. Dit is ook het voordoen, hardop denken.
-Eerst voorspellen: "Hoeveel verschillende problemen zitten in deze twaalf?" Wisbordje, getal. Dan klikken. De klas let op de stippen per rij; een leerling verklaart waarom notitie 1 tot 4 één rij zijn. Verbinding: de notities zijn de opmerkingen van het telblad uit O2.2.
-Klik 1: "Ik leg notities bij elkaar die dezelfde oorzaak hebben. Notitie 1 tot en met 4: allemaal zoeken ze naar de knop. Dat is één probleem, de knop zit onder in beeld. Zo maak ik zes rijen. Elke stip is een tester die dit probleem tegenkwam. Notitie 5 en 6 zijn hetzelfde probleem als elkaar: je krijgt geen teken dat het gelukt is."
-Klik 2: "Nu tel ik per rij hoeveel van de vijf testers het kregen. Reserveerknop: vier van vijf. De klok: drie van vijf. Een kleur die Noor lelijk vindt: één van vijf. Ik schrijf 'vier van vijf' en geen percentage: bij vijf testers zegt 80 procent te veel."
-Wat niet: ernst en volgorde komen op slide 9.
+Eerst voorspellen: "Hoeveel verschillende problemen zitten in deze twaalf?" Wisbordje, getal. Dan klik ik. De klas let op de stippen per rij; een leerling verklaart waarom notitie 1 tot 4 één rij zijn. Verbinding: de notities zijn de opmerkingen van het telblad uit O2.2.
+Klik 1: "Ik leg notities bij elkaar die dezelfde oorzaak hebben. Notitie 1 tot en met 4: allemaal zoeken ze naar de knop. Dat is één probleem, de knop zit onder in beeld. Zo maak ik zes rijen. Elke stip is een tester die dit probleem tegenkwam. Notitie 5 en 6 beschrijven samen één probleem: je krijgt geen teken dat het gelukt is."
+Klik 2: "Nu tel ik per rij hoeveel van de vijf testers het kregen. Reserveerknop: vier van vijf. De klok: drie van vijf. Een kleur die Noor lelijk vindt: één van vijf. Ik schrijf 'vier van vijf' en geen percentage: 80 procent klinkt stelliger dan vijf testers rechtvaardigen."
+Wat er niet bij komt: ernst en volgorde komen op slide 9.
 -->
 
 ---
@@ -125,10 +125,10 @@ Sam zoekt 40 s naar Reserveer. Daan zoekt 90 s en geeft op.
 <Keuze :opties="['Twee problemen, want twee testers', 'Twee problemen: opgeven is anders', 'Eén probleem, twee testers', 'Geen probleem, alleen waarnemingen']" :goed="2" />
 
 <!--
-CONTROLE 1 (0:15 tot 0:16). Doel 1. Iedereen schrijft, op mijn teken omhoog. Daarna pas klikken. Verder als ongeveer 80% het goed heeft.
+CONTROLE 1 (0:15 tot 0:16). Doel 1. Iedereen schrijft op en houdt op mijn teken het bordje omhoog. Pas daarna klik ik. Ik ga verder als ongeveer 80% het goed heeft.
 Goed is C: dezelfde oorzaak, dus één probleem; Sam en Daan staan allebei in de rij. Dat Daan opgeeft, is geen tweede probleem maar een ernstiger gevolg: dat komt in de ernst.
 Wie A kiest, telt testers als problemen. Wie B kiest, maakt van elk ander gedrag een ander probleem: vraag "Wat is de oorzaak?". Wie D kiest, stopt bij de waarnemingen (F1.1: een probleem heeft drie delen).
-Als het tegenvalt: slide 7, klik 1 nog een keer, en noem bij elke rij de oorzaak.
+Valt het tegen, dan laat ik slide 7, klik 1 nog een keer zien en noem ik bij elke rij de oorzaak.
 -->
 
 ---
@@ -142,10 +142,10 @@ clicks: 2
 <!--
 UITLEG STAP 2 (0:16 tot 0:19). Eén nieuw idee: een score maakt van twee getallen één volgorde. Ook dit is voordoen, hardop denken.
 Klik 1, de ernst: "Bij elk probleem zet ik de ernst uit F1.3, met de drie vragen. Reserveerknop: Daan gaf op, dus groot, drie. Afzeggen zonder vraag: je reservering is weg en je krijgt hem niet terug, vier. Kleur: smaak, één."
-Voor klik 2 voorspellen: "Welk probleem staat straks bovenaan? Schrijf de letter." De klas let op de score per rij. Dan klikken, en een leerling verklaart waarom die rij bovenaan staat.
+Vóór klik 2 voorspelt de klas: "Welk probleem staat straks bovenaan? Schrijf de letter." De klas let op de score per rij. Dan klik ik, en een leerling verklaart waarom die rij bovenaan staat.
 Klik 2: "Score is ernst keer testers. Reserveerknop: drie keer vier is twaalf. De klok: drie keer drie is negen. Het tabblad: ernst één, maar vijf testers: vijf. Afzeggen: vier keer één is vier. Ik zet de rijen op volgorde. Bij gelijke score gaat de ernst voor, zoals in P.10: afzeggen staat boven reserveren."
-Zeg erbij: de score is een hulpmiddel om een gesprek te voeren, geen wet. Waarom? Zie slide 11.
-Wat niet: geen andere formules (kosten, moeite).
+Ik zeg erbij: de score is een hulpmiddel om een gesprek te voeren, geen wet. Waarom? Zie slide 11.
+Wat er niet bij komt: andere formules (kosten, moeite).
 -->
 
 ---
@@ -158,9 +158,9 @@ clicks: 1
 
 <!--
 CONTROLE 2 (0:19 tot 0:20). Doel 2. Wisbordjes, tegelijk omhoog.
-Goed is B: 3 keer 2 is 6. Wie A kiest, telt op in plaats van te vermenigvuldigen (3 plus 2). Wie C kiest, rekent met drie testers (leest de ernst als aantal). Wie D schrijft de cijfers achter elkaar (3 en 2 wordt 32): benoem dat de score een product is.
-Als het tegenvalt: neem rij B van slide 9 samen (ernst 3, testers 3, score 9) en laat het product zien.
-Vervolgvraag: "Kan score 6 ook een ernst 2 met drie testers zijn?" Ja. Dat is een groot verschil in wat er speelt: dat is een zwak punt van een score.
+Goed is B: 3 keer 2 is 6. Wie A kiest, telt op in plaats van te vermenigvuldigen (3 plus 2). Wie C kiest, rekent met drie testers (leest de ernst als aantal). Wie D schrijft de cijfers achter elkaar (3 en 2 wordt 32): ik benoem dat de score een product is.
+Valt het tegen, dan nemen we rij B van slide 9 samen door (ernst 3, testers 3, score 9) en laat ik het product zien.
+Vervolgvraag: "Kan score 6 ook een ernst 2 met drie testers zijn?" Ja. Dat verschil is groot, en dat is een zwak punt van een score.
 -->
 
 ---
@@ -173,9 +173,9 @@ clicks: 1
 
 <!--
 UITLEG STAP 3 (0:20 tot 0:22). Eén nieuw idee: de score is een hulpmiddel en daarom controleer je na het sorteren de ramp.
-Voor de klik: "We hebben tijd voor drie verbeteringen. Welke drie?" Verwacht: A, B en F. De klas let op de rij met ernst 4. Dan klikken, en een leerling verklaart waarom E meegaat.
+Vóór de klik vraag ik: "We hebben tijd voor drie verbeteringen. Welke drie?" Ik verwacht: A, B en F. De klas let op de rij met ernst 4. Dan klik ik, en een leerling verklaart waarom E meegaat.
 Klik 1, hardop: "Bovenaan staan A, B en F: mijn drie. F heeft ernst één, maar vijf van vijf, en het kost bijna niets om het tabblad groter te maken. Nu de controle: zit er een ramp in de rest? Afzeggen zonder vraag heeft ernst vier: één tester, maar die verliest zijn reservering voorgoed. Wie weet hoeveel gebruikers het straks overkomt? Een ramp laat ik niet liggen, ook als er maar één tester was. Dus E gaat erbij en ik doe er vier. C valt af."
-Zeg: de regel is "kies de bovenste drie, en elk probleem met ernst 4 erbij". Eén tester is geen toeval-bewijs: vijf testers is klein.
+Ik zeg: de regel is "kies de bovenste drie, en elk probleem met ernst 4 erbij". Dat één tester het zag, bewijst niet dat het toeval is: vijf testers is een kleine groep.
 -->
 
 ---
@@ -188,9 +188,9 @@ clicks: 1
 
 <!--
 CONTROLE 3 (0:22 tot 0:23). Doel 2. Wisbordjes, tegelijk omhoog.
-Goed is D. Wie A kiest, vertrouwt op het aantal testers en vergeet wat het probleem doet. Wie B kiest, wil bewijs voor wat al ernstig is: de test kost tijd, de ramp niet. Wie C kiest, legt een ramp bij de rest die je mag laten liggen; vraag: "Wat verlies je als iemand het tegenkomt?".
-Als het tegenvalt: slide 11 nog een keer en vraag "wie is de gebruiker die dit overkomt?".
-Alleen als er zo weinig tijd is dat ook de ramp niet past, wordt het een bekend gebrek: dan schrijf je dat ook eerlijk op (zie P.9, D1.25).
+Goed is D. Wie A kiest, vertrouwt op het aantal testers en vergeet wat het probleem doet. Wie B kiest, wil bewijs voor wat al ernstig is: de test kost tijd, de ramp niet. Wie C kiest, zet een ramp bij de problemen die je mag laten liggen. Ik vraag dan: "Wat verlies je als iemand het tegenkomt?"
+Valt het tegen, dan laat ik slide 11 nog een keer zien en vraag ik: "Wie is de gebruiker die dit overkomt?"
+Is er zo weinig tijd dat ook de ramp niet past, dan wordt het een bekend gebrek en schrijf je dat eerlijk op (zie P.9, D1.25).
 -->
 
 ---
@@ -207,11 +207,11 @@ clicks: 3
 
 <!--
 UITLEG STAP 4 en VOORDOEN (0:23 tot 0:26). Eén nieuw idee: een verbeterpunt heeft drie delen, het laatste is hoe je meet of het werkt.
-Voor de klik: "Wat is er mis met deze zin? Schrijf één ding." (Je weet niet voor wie, wat er verandert, of het gelukt is.)
+Vóór de klik vraag ik: "Wat is er mis met deze zin? Schrijf één ding." (Je weet niet voor wie, wat er verandert, of het gelukt is.)
 Klik 1, hardop: "Eerst het probleem met bewijs: niet 'de knop is niet duidelijk', maar vier van vijf zochten lang en Daan gaf op. Dat is wat ik zag, met aantallen."
 Klik 2: "Dan de verandering: wat ziet de gebruiker straks anders? De knop blijft onder in beeld, ook als je scrolt. Niet 'duidelijker': iets wat ik kan tekenen."
 Klik 3: "Ten slotte de controle: hoe weet ik straks dat het beter is? Ik doe dezelfde taak met nieuwe testers en kijk of vijf van vijf de knop binnen tien seconden vinden. Dan kan ik het verschil laten zien aan het team."
-Wat niet: geen ontwerp van de nieuwe knop (dat is O3.1), geen statistiek (O2.4, vwo).
+Wat er niet bij komt: een ontwerp van de nieuwe knop (dat is O3.1) en statistiek (O2.4, vwo).
 -->
 
 ---
@@ -226,7 +226,7 @@ clicks: 1
 CONTROLE 4 (0:26 tot 0:27). Doel 3. Wisbordjes, tegelijk omhoog.
 Goed is B: bewijs, verandering en een meting.
 Wie A kiest, schrijft een wens, geen punt. Wie C kiest, heeft verandering maar de controle is niet te meten ("beter" voor wie, hoeveel?). Wie D legt de schuld bij de gebruiker (F1.1).
-Als het tegenvalt: neem A samen om tot drie delen met slide 13 erbij.
+Valt het tegen, dan werken we A samen om tot drie delen, met slide 13 erbij.
 -->
 
 ---
@@ -242,7 +242,7 @@ BEGELEIDE INOEFENING (0:27 tot 0:33). Ik doe, wij doen, jij doet. Doel 1.
 Werkblad opdracht 2: de app Kluis opent je schoolkluisje. Tien notities van vier testers (Fenna, Ravi, Tess, Joris). De matrix is leeg.
 Ik doe: notitie 1 (Fenna zoekt 40 s: de Open-knop is grijs) op het bord: "Dit is een probleem: de Open-knop ziet er uitgeschakeld uit. Ik maak rij P en zet een stip bij Fenna."
 Wij doen: notitie 2 en 3 samen: dezelfde rij, stippen bij Ravi en Joris.
-Jij doet: notitie 4 tot en met 10 alleen, vier minuten. Daarna CONTROLE 5, write-and-show, zonder slide: "Schrijf: hoeveel van de vier testers liepen tegen de grijze Open-knop aan?" Goed is 3. Wie 1 schrijft, telt notities in plaats van testers. Wie 4 schrijft, telt ook R (kluisnummer) mee. Als minder dan 80% het goed heeft: rij P samen nalopen, dan pas de zelfstandige fase.
+Jij doet: notities 4 tot en met 10 zelfstandig, vier minuten. Daarna CONTROLE 5, schrijven en laten zien, zonder slide: "Schrijf: hoeveel van de vier testers liepen tegen de grijze Open-knop aan?" Goed is 3. Wie 1 schrijft, telt notities in plaats van testers. Wie 4 schrijft, telt ook R (kluisnummer) mee. Heeft minder dan 80% het goed, dan lopen we rij P samen na en pas daarna volgt het zelfstandig werken.
 -->
 
 ---
@@ -250,14 +250,14 @@ Jij doet: notitie 4 tot en met 10 alleen, vier minuten. Daarna CONTROLE 5, write
 # Aan het werk, op jouw route
 
 - Opdracht 3 en 4; vwo ook 5a
-- Alleen. Eerste twee minuten: geen hulp
+- De eerste twee minuten werk je zonder hulp
 - Vast? Hulpkaart, dan buur, dan ik
 - Klaar? Begin aan opdracht 6
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 5 goed ging (ongeveer 80%). Anders eerst rij P en R samen, dan de tijd inkorten tot 9 minuten.
+ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 5 goed ging (ongeveer 80%). Anders doen we eerst rij P en R samen en kort ik de tijd in tot 9 minuten.
 Ik zeg de zes punten: wat (havo opdracht 3 en 4, vwo ook 5a), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; 5b, 5 en 6 zijn huiswerk) en klaar (begin aan opdracht 6).
 Wie bij controle 1 tot en met 5 fout had, werkt eerst met mij aan opdracht 3. Ik vraag "Hoe controleer je dat je de ramp niet mist?" en "Hoe controleer je dat de controle te meten is?".
 Havo: opdracht 3 (score en volgorde, ernst gegeven, 5 minuten), opdracht 4 (een verbeterpunt voor het eerste probleem, 5 minuten), 2 minuten overgang.

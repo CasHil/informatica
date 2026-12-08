@@ -8,7 +8,7 @@ De drie vragen (de test):
 
 1. Wat wil de app dat ik doe?
 2. Wat zou ik kiezen als ik alles zag?
-3. Duwt het ontwerp mij een andere kant op?
+3. Werkt het ontwerp mij tegen?
 
 De drie soorten: **moeite** (effect: doen), **druk** (effect: voelen), **verstopt** (effect: denken).
 

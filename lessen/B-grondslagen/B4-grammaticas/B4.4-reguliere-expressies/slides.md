@@ -37,7 +37,7 @@ import { aPlusBPlus } from './components/automaten'
 VOORKENNIS (0:00 tot 0:03). Ophaalvraag uit B3.3 en B3.4: een woord door een getekende automaat laten lopen. Afspraak uit B3.4: geen pijl betekent afgewezen. Iedereen schrijft een letter op het wisbordje en steekt het bordje op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: B (aab). q0 gaat met a naar q1, q1 blijft bij a, dan gaat het met b naar q2, een eindtoestand.
 Wie A of D kiest, begint met b: q0 heeft geen pijl voor b, dus de automaat zit vast en wijst af. Wie C kiest, leest abab: na ab zit je in q2, en q2 heeft geen pijl voor a.
-Zeg erbij: onthoud deze automaat, we komen er aan het eind van de les op terug.
+Ik zeg erbij: onthoud deze automaat, we komen er aan het eind van de les op terug.
 Dit is een traceervraag: de klas loopt het woord door de automaat.
 Tweede ophaalvraag, mondeling, uit D1.11 (een eerdere unit): "Wat geeft een functie zonder return terug?" Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Goed: None, het niets. Ik heb dit straks nodig bij slide 12, waar fullmatch None geeft als het woord niet past.
 -->
@@ -46,7 +46,7 @@ Tweede ophaalvraag, mondeling, uit D1.11 (een eerdere unit): "Wat geeft een func
 layout: statement
 ---
 
-# Ik verberg een regel. Raad hem aan de hand van woorden.
+# Ik verberg een regel. Raad hem door woorden te proberen.
 
 <!--
 ONTDEKKEN (0:03). Ik leg uit: ik heb een geheime regel voor woorden. Jullie noemen een woord, ik typ het in en jullie zien of het past. Wie weet wat de regel is, zegt het niet hardop: eerst op het wisbordje, daarna laat iedereen het tegelijk zien.
@@ -60,8 +60,8 @@ ONTDEKKEN (0:03). Ik leg uit: ik heb een geheime regel voor woorden. Jullie noem
 
 <!--
 ONTDEKKEN (0:03 tot 0:10). Bedien deze slide in het venster dat de klas ziet. Ik typ elk woord dat de klas noemt; het komt links (past) of rechts (past niet).
-Ronde 1 (verborgen: ba+!?). Wacht met ingrijpen. Gaan ze alleen raden? Vraag: "Wat zeggen de woorden die niet passen?" Goede voorbeelden: ba, baaa, baa! (past); b, ab, ba!! (past niet). Laat ze minstens één woord noemen met een uitroepteken.
-Na ongeveer drie minuten: wisbordjes, iedereen schrijft de regel in eigen woorden: "een b, dan een of meer a's, dan eventueel een uitroepteken". Toon het patroon pas na de wisbordjes.
+Ronde 1 (verborgen: ba+!?). Ik wacht met ingrijpen. Gaan ze alleen raden? Vraag: "Wat zeggen de woorden die niet passen?" Goede voorbeelden: ba, baaa, baa! (past); b, ab, ba!! (past niet). Ik laat ze minstens één woord noemen met een uitroepteken.
+Na ongeveer drie minuten: wisbordjes, iedereen schrijft de regel in eigen woorden: "een b, dan een of meer a's, dan eventueel een uitroepteken". Ik toon het patroon pas na de wisbordjes.
 Ronde 2 ("Volgend patroon", verborgen: (ha)+). Dit gaat sneller. Voorbeelden: ha, haha, hahaha past; hah, haa, hhaa past niet. Vraag: "Waarom past haa niet?" Het herhaalde stuk is ha, niet de a.
 Ik zeg nog niets over plus of haakjes: de klas moet ze eerst zelf missen.
 -->
@@ -86,9 +86,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Lezen: past dit woord bij het patroon?
-- Schrijven: een patroon, getest in Python
-- Omzetten: een patroon naar een automaat
+- Lezen of een woord bij het patroon past
+- Een patroon schrijven en in Python testen
+- Een patroon omzetten in een automaat
 
 </Stagger>
 
@@ -268,12 +268,12 @@ import { aVraag, aSter, aPlus } from './components/automaten'
 <div v-click="2">
 <AutomaatTekening :toestanden="aSter.toestanden" :overgangen="aSter.overgangen" begin="q0" :breed="270" :hoog="150" />
 
-<p style="font-size: var(--t-body); margin: 0"><code>a*</code> mag blijven</p>
+<p style="font-size: var(--t-body); margin: 0"><code>a*</code> mag blijven herhalen</p>
 </div>
 <div v-click="3">
 <AutomaatTekening :toestanden="aPlus.toestanden" :overgangen="aPlus.overgangen" begin="q0" :breed="270" :hoog="150" />
 
-<p style="font-size: var(--t-body); margin: 0"><code>a+</code> één keer, dan blijven</p>
+<p style="font-size: var(--t-body); margin: 0"><code>a+</code> één keer, dan herhalen</p>
 </div>
 </div>
 
@@ -302,7 +302,7 @@ UITLEG stap 4, vervolg (0:28 tot 0:30). Het patroon uit het spel als automaat. E
 Klik 1: de b is een pijl naar q1. Klik 2: de eerste a is een pijl naar q2; q2 is een eindtoestand, want ba past al. Klik 3: de tweede a is de lus op q2: dat is de plus. Klik 4: het uitroepteken is een pijl naar q3; q3 is ook een eindtoestand (het vraagteken: mag, hoeft niet). Klik 5: geaccepteerd.
 De klas voorspelt de pijlen en let op wat de b, de a, de lus en het uitroepteken worden. Een leerling verklaart waarom q3 ook een eindtoestand is.
 Verbinding: patroon en automaat zijn twee weergaven van dezelfde taal.
-Zeg het verband hardop: elke letter is een pijl, + is een lus, ? is een toestand die ook een eindtoestand is. Daarom herkent een patroon alleen wat een automaat kan. Dat komt in B4.5 (vwo) terug.
+Ik zeg het verband hardop: elke letter is een pijl, + is een lus, ? is een toestand die ook een eindtoestand is. Daarom herkent een patroon alleen wat een automaat kan. Dat komt in B4.5 (vwo) terug.
 -->
 
 ---
@@ -346,7 +346,7 @@ clicks: 3
 </div>
 <div>
 
-Schrijf één patroon dat bij alle goede woorden past en bij geen enkel foute.
+Schrijf één patroon dat bij alle goede woorden past en bij geen enkel fout woord.
 
 <div v-click="1"><code>[1-9]</code> eerste cijfer</div>
 <div v-click="2"><code>[0-9][0-9][0-9]</code> drie cijfers</div>
@@ -369,7 +369,7 @@ Jij doet, straks bij het zelfstandig werken: opdracht 3b op het werkblad, het pa
 
 - Havo: opdracht 2 en 3
 - Vwo: opdracht 3, 4a, 4b, 4c
-- Eerste twee minuten: geen hulp
+- De eerste twee minuten werk je alleen
 - Vast? Hulpkaart, dan buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
@@ -381,9 +381,9 @@ Klaar? Opdracht 4d en 4e.
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Start alleen als controle 4 en 5 goed gingen; anders loop ik eerst het postcodepatroon deel voor deel na op het bord en kort ik de tijd in tot 7 minuten.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Ik start alleen als controle 4 en 5 goed gingen. Anders loop ik eerst het postcodepatroon deel voor deel na op het bord en kort ik de tijd in tot 7 minuten.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4d en 4e).
-Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 3 heeft een computer nodig: zet de computers aan voordat ze eraan toe zijn.
+Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 3 heeft een computer nodig: ik zet de computers aan voordat de klas eraan toe is.
 Huiswerk havo: opdracht 4a tot en met 4c en 5a. Huiswerk vwo: opdracht 2, 4d en 5. Opdracht 6 is extra voor vwo.
 -->
 

@@ -57,7 +57,7 @@ Loopt de les uit: op slide 13 test ik alleen versie B en laat ik versie C weg. S
 
 - Goed antwoord: C (denkfout).
 - Wie A of B kiest, haalt de soorten door elkaar: een syntaxfout en een uitvoeringsfout geven altijd een melding.
-- Wie D kiest, gelooft een programma dat niet klaagt.
+- Wie D kiest, gelooft een programma dat geen melding geeft.
 - Vervolgvraag, mondeling: "Hoe kom je er dan achter?" Je moet zelf weten wat eruit hoort te komen: verwacht tegenover gekregen.
 - Deze vraag blijft een uitlegvraag over soorten fouten. Daarachter stel ik een traceervraag, mondeling, uit D1.5 (een eerdere unit): ik schrijf `leeftijd = 12` en `if leeftijd < 12: print("kind")` met `else: print("volwassene")` op het bord. "Wat print dit?" Antwoord: `volwassene`, want 12 is niet kleiner dan 12. Dat heb ik straks nodig bij de rand tussen kind en volwassene. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie `kind` zegt, leest `<` als `<=` en traceert nog niet precies genoeg voor randen.
 - Brug: "Vorige les wist je al dat er een fout was. Vandaag zoek je hem voordat iemand anders hem vindt."
@@ -110,7 +110,7 @@ Bij code loop ik de regels één voor één na en noem ik de waarden hardop. Haa
 | 4 | "Wat mag niet? Een leeftijd onder de 0. De eis zegt: ongeldig." |
 | vóór 5 | "De kolom verwacht is vol en ik heb nog niets uitgevoerd. Wie durft te zeggen dat alle acht kloppen?" |
 | 5 | "Nu pas voer ik uit. Zeven kloppen. Bij 65 verwacht ik senior en krijg ik volwassene: een fout op de rand." |
-| na 5 | "Had ik verwacht pas ingevuld na het uitvoeren, dan had ik bij 65 volwassene opgeschreven en gedacht: zal wel kloppen. En ik weet nu waar ik moet zoeken: bij de vergelijking met 65. De test is het naspelen van vorige les." |
+| na 5 | "Had ik de kolom verwacht pas na het uitvoeren ingevuld, dan had ik bij 65 volwassene opgeschreven en gedacht: zal wel kloppen. En ik weet nu waar ik moet zoeken: bij de vergelijking met 65. De test is het naspelen van vorige les." |
 
 Vóór klik 2 en klik 3 zegt de klas de twee leeftijden, daarna klik ik. Vóór klik 5 voorspelt de klas welke rijen kloppen; de klas let op de rij bij 65, en een leerling verklaart waarom die fout de test vangt.
 
@@ -132,14 +132,14 @@ Vier controlemomenten na de uitleg. Bij elk moment antwoordt iedereen tegelijk o
 | 1 | 8 | Gratis verzending vanaf 20 euro. Welke invoer is een randgeval? | B (20) | 1 | Terug naar slide 4, "Toon de grenzen": bij elke grens samen het paar aanwijzen |
 | 2 | 10 | Waar haal je de kolom verwacht vandaan? | D (uit de eis) | 2 | Terug naar slide 9, klik 4 en 5 |
 | 3 | 12 | Wat gebeurt er als je dit uitvoert? | A (`AssertionError` op regel 5) | 3 | Terug naar slide 11: de drie asserts hardop één voor één uitvoeren |
-| 4 | 13 | Schrijf je twee randgevallen bij de bovenste grens op, met wat je verwacht | 10 met voldoende, 10,5 (of 11) met ongeldig | 1, 2 | "Toon de grenzen" en samen de paren aanwijzen voor ik de versies test |
+| 4 | 13 | Schrijf je twee randgevallen bij de bovenste grens op, met wat je verwacht | 10 met voldoende, 10,5 (of 11) met ongeldig | 1, 2 | "Toon de grenzen" en samen de paren aanwijzen voordat ik de versies test |
 
 **Begeleide inoefening (slide 13, 5 minuten), werkblad opdracht 1.** Dezelfde eis als bij het ontdekken, twee nieuwe versies van de functie met elk een andere fout. De leerlingen vullen een testtabel van acht rijen in: invoer en verwacht.
 
 - Rij 1 (gewoon): ik vul hem op het bord in, de klas zegt voor (ik doe, jullie helpen).
 - Rij 2 en de twee randgevallen bij 5,5: in tweetallen (wij doen).
 - De randen bij 10 en bij 1: alleen (jij doet).
-- Daarna controle 4 op het wisbordje, en dan pas de demo: ik test op versie B en versie C de waarden die de klas noemt. "Wiens tabel had deze fout gevangen?" De klas let op welke rij van de eigen tabel de fout vangt.
+- Daarna controle 4 op het wisbordje, en dan pas de demo: ik test op versie B en versie C de waarden die de klas noemt. "Wiens tabel had deze fout gevangen?" De klas let op welke rij van de eigen tabel de fout vindt.
 
 Wat de foute antwoorden betekenen:
 

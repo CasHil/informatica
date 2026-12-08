@@ -14,7 +14,7 @@ Handtekeningen, certificaten en inloggen
 
 <!--
 Les N2.3. Vorige les: N2.2 (twee sleutels). Volgende les: N2.4 (organisatie).
-Klaarleggen: wisbordjes en stiften, werkblad N2.3 (één per leerling), strookjes papier voor het briefje (slide 4), exit-tickets.
+Ik leg klaar: wisbordjes en stiften, werkblad N2.3 (één per leerling), strookjes papier voor het briefje (slide 4), exit-tickets.
 -->
 
 ---
@@ -26,11 +26,11 @@ clicks: 1
 <Keuze :opties="['Eén teken van de hash verandert', 'De hash wordt een beetje anders', 'De hash is totaal anders', 'De hash blijft gelijk']" :goed="2" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). CONTROLE 1. Ophalen uit E2.3: de hash als vingerafdruk. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+VOORKENNIS (0:00 tot 0:03). CONTROLE 1. Ophalen uit E2.3: de hash als vingerafdruk. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed: C. Een kleine verandering geeft een totaal andere hash (E2.3, de machine).
-Wie A of B kiest, denkt dat een kleine verandering een kleine uitwerking heeft: laat de hashes van "Pizza" en "pizza" uit E2.3 zien als je die nog hebt, of schrijf er twee op het bord. Wie D kiest, verwart de hash met een label.
+Wie A of B kiest, denkt dat een kleine verandering een klein gevolg heeft. Ik laat de hashes van "Pizza" en "pizza" uit E2.3 zien als ik die nog heb, of schrijf er twee op het bord. Wie D kiest, verwart de hash met een label.
 Tweede ophaalvraag, mondeling, uit E2.3: "Waarom bewaart een site een hash en niet je wachtwoord?" (bij een lek vindt een aanvaller geen wachtwoorden). Ik kies de leerling met een naamstokje, wacht minstens drie seconden en laat een tweede leerling het in eigen woorden herhalen. Dat heb ik straks nodig bij controle 4.
-Heeft minder dan 80% het goed, laat dan een minuut de hash opnieuw zien voordat ik verder ga. Vandaag is dit het gereedschap voor de handtekening.
+Heeft minder dan 80% het goed, dan laat ik een minuut de hash opnieuw zien voordat ik verderga. Vandaag is dit het gereedschap voor de handtekening.
 -->
 
 ---
@@ -44,24 +44,24 @@ Hoe weet ze dat het echt van Sam is?
 
 <!--
 ONTDEKKEN (0:03 tot 0:04). Dit is de vraag waarmee N2.2 eindigde. In tweetallen een halve minuut, daarna twee of drie ideeën horen (bellen, een foto, iemand die Sam kent).
-Zeg: "Bewaar die ideeën. Daar komen we in deze les op terug. Eerst een eenvoudiger vraag: hoe weet je dat een briefje echt van Sam is?"
-Schrijf de ideeën op het bord (kort); in stap 2 (certificaat) haal ik ze terug.
+Ik zeg: "Bewaar die ideeën. Daar komen we in deze les op terug. Eerst een eenvoudiger vraag: hoe weet je dat een briefje echt van Sam is?"
+Ik schrijf de ideeën kort op het bord; in stap 2 (certificaat) haal ik ze terug.
 -->
 
 ---
 
 # Maak een briefje, onderteken het, en ruil
 
-- Schrijf: Geef Daan 5 euro, en teken
+- Schrijf "Geef Daan 5 euro" en onderteken het
 - Ruil met je buurman of buurvrouw
-- Verander het bedrag, houd je handtekening
+- Verander het bedrag en laat de handtekening staan
 
 <Timer :minuten="3" />
 
 <!--
-ONTDEKKEN (0:04 tot 0:08). Eén strookje papier per leerling. Schrijf "Geef <naam van je buur> 5 euro" en zet je handtekening eronder. Ruil. De ontvanger probeert het bedrag te veranderen zodat niemand het merkt: het strookje overschrijven of met de hand "50" maken. Ik doe dit puur met papier; er zijn geen echte handtekeningen of bedragen.
-Vraag na 3 minuten: "Lukte het? Wat maakt het zo makkelijk?" De handtekening staat naast de tekst en past bij elk bericht.
-Vraag: "Hoe maak je een handtekening die niet bij een ander bericht past?" Laat de ideeën komen: de handtekening over de tekst heen zetten, per regel tekenen, het bedrag in je handtekening verwerken. Dat laatste is wat we nu gaan doen met een hash.
+ONTDEKKEN (0:04 tot 0:08). Elke leerling krijgt één strookje papier, schrijft "Geef <naam van je buur> 5 euro" en zet zijn handtekening eronder. Dan ruilen ze. De ontvanger probeert het bedrag te veranderen zodat niemand het merkt: het strookje overschrijven of met de hand "50" maken. Ik doe dit puur met papier; er zijn geen echte handtekeningen of bedragen.
+Ik vraag na 3 minuten: "Lukte het? Wat maakt het zo makkelijk?" De handtekening staat naast de tekst en past bij elk bericht.
+Ik vraag: "Hoe maak je een handtekening die niet bij een ander bericht past?" Ik laat de ideeën komen: de handtekening over de tekst heen zetten, per regel tekenen, het bedrag in je handtekening verwerken. Dat laatste is wat we nu gaan doen met een hash.
 -->
 
 ---
@@ -73,12 +73,12 @@ clicks: 5
 <Stempel />
 
 <!--
-ONTDEKKEN (0:08 tot 0:11). Eerst voorspellen, dan klikken. Het stempel is de hash van het geheim van Sam en het bericht samen (kersen-42 is verzonnen).
+ONTDEKKEN (0:08 tot 0:11). Eerst laat ik de klas voorspellen, dan klik ik. Het stempel is de hash van het geheim van Sam en het bericht samen (kersen-42 is verzonnen).
 Klik 0: "Sam rekent het stempel uit: de hash van zijn geheim en het bericht. aa129398."
 Klik 1: "Bank kent het geheim, rekent hetzelfde uit. Gelijk: het komt van Sam en niet veranderd."
-Klik 2: voorspel: "Eve verandert 'Noor 5' in 'Eve 500' en houdt het stempel. Wat rekent de bank uit?" Een andere hash: 9cfebdf8. Ongeldig.
+Klik 2: ik laat de klas voorspellen: "Eve verandert 'Noor 5' in 'Eve 500' en houdt het stempel. Wat rekent de bank uit?" Een andere hash: 9cfebdf8. Ongeldig.
 Klik 3: "Eve kent het geheim niet. Ze kan geen nieuw stempel maken."
-Klik 4: Voorspel eerst: "Wat kan Noor, die het geheim ook kent?" Ze maakt zelf 'Noor 500' met een geldig stempel.
+Klik 4: eerst laat ik de klas voorspellen: "Wat kan Noor, die het geheim ook kent?" Ze maakt zelf 'Noor 500' met een geldig stempel.
 Klik 5: "Wie kan controleren, kan ook maken. Wat willen we? Iedereen mag controleren, alleen Sam mag maken."
 De klas let op wie het geheim kent; een leerling verklaart waarom iemand die kan controleren ook kan maken.
 Opmerking voor mij: dit is een MAC, in de praktijk gebruikt men HMAC (zie Materiaal). Hier is het een eenvoudig model.
@@ -92,7 +92,7 @@ build: words
 # Iedereen <Marker>controleert,</Marker> alleen Sam <Marker>maakt</Marker>
 
 <!--
-ONTDEKKEN (0:11 tot 0:12). De ontdekking in één zin. Een leerling zegt: "Dat is het sleutelpaar van vorige les, maar dan andersom." Laat dat zo staan: dat is de brug.
+ONTDEKKEN (0:11 tot 0:12). De ontdekking in één zin. Een leerling zegt: "Dat is het sleutelpaar van vorige les, maar dan andersom." Ik laat dat zo staan: dat is de brug.
 Vorige les: iedereen sluit af met het open slot, alleen Sam opent. Nu: alleen Sam sluit af, iedereen opent.
 -->
 
@@ -126,7 +126,7 @@ clicks: 5
 
 <!--
 UITLEG stap 1 en VOORDOEN (0:13 tot 0:19). Eén klik per denkstap. Ik zeg elke stap hardop.
-Klik 0: "Sam heeft een sleutelpaar, net als vorige les. De private sleutel blijft bij hem, de publieke is voor iedereen. Let op: vorige les sloten we af met het open slot. Nu doen we het andersom: Sam sluit af met zijn eigen sleutel."
+Klik 0: "Sam heeft een sleutelpaar, net als vorige les. De private sleutel blijft bij hem, de publieke is voor iedereen. Ik let op: vorige les sloten we af met het open slot. Nu doen we het andersom: Sam sluit af met zijn eigen sleutel."
 Klik 1: "Eerst de hash van het bericht: een vingerafdruk. 48719fa9."
 Klik 2: "Dan sluit Sam de hash af met zijn private sleutel. Alleen Sam kan dat. Dat is de handtekening."
 Klik 3: "Bericht en handtekening reizen samen. Eve ziet ze, maar kan er niets mee."
@@ -134,7 +134,7 @@ Klik 4: "Noor doet twee dingen. Eén: ze maakt zelf de hash van het bericht. Twe
 Klik 5: "Eve verandert het bericht. Noors hash is nu 7f80ba98. In de handtekening staat 48719fa9. Niet gelijk: ongeldig. Eve kan geen nieuwe handtekening maken, want ze heeft Sams private sleutel niet."
 De klas let op de twee hashes naast elkaar; een leerling verklaart waarom Eve geen nieuwe handtekening kan maken.
 Verbinding: bij klik 0 koppel ik de handtekening aan het hangslot van N2.2, dezelfde sleutels maar andersom.
-Zeg erbij: "De handtekening houdt het bericht niet geheim. Iedereen mag het lezen. Geheim houden is versleutelen, vorige les." Het afsluiten en openen is hier een doosje; hoe het in getallen gaat, is N2.6 (vwo).
+Ik zeg erbij: "De handtekening houdt het bericht niet geheim. Iedereen mag het lezen. Geheim houden is versleutelen, vorige les." Het afsluiten en openen is hier een doosje; hoe het in getallen gaat, is N2.6 (vwo).
 -->
 
 ---
@@ -146,23 +146,23 @@ clicks: 1
 <Keuze :opties="['Maken: alleen Sam. Controleren: iedereen', 'Maken: iedereen. Controleren: alleen Sam', 'Maken en controleren: alleen Sam', 'Maken en controleren: iedereen']" :goed="0" />
 
 <!--
-CONTROLE 2 (0:19 tot 0:20). Doel 1. Wisbordjes, tegelijk omhoog.
+CONTROLE 2 (0:19 tot 0:20). Doel 1. De bordjes gaan tegelijk omhoog.
 Goed: A. Maken met de private sleutel (alleen Sam), controleren met de publieke (iedereen).
-Wie B kiest, wisselt de sleutels om: dat was het hangslot van vorige les. Teken beide naast elkaar: hangslot, iedereen sluit, alleen Sam opent; handtekening, alleen Sam sluit, iedereen opent.
+Wie B kiest, wisselt de sleutels om: dat was het hangslot van vorige les. Ik teken beide naast elkaar: hangslot, iedereen sluit, alleen Sam opent; handtekening, alleen Sam sluit, iedereen opent.
 Wie C kiest, ziet niet dat controleren door iedereen het doel is. Wie D kiest, ziet niet dat alleen de eigenaar mag maken (anders kan Eve ook tekenen).
-Heeft minder dan 80% het goed, ga dan terug naar slide 8, klik 2 en 4.
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 8, klik 2 en 4.
 -->
 
 ---
 clicks: 3
 ---
 
-# Van wie is een open slot? Een certificaat
+# Van wie is een open slot? Dat zegt een certificaat
 
 <Keten />
 
 <!--
-UITLEG stap 2 (0:20 tot 0:24). Eén nieuw idee: een certificaat. Eerst voorspellen bij klik 0: "Noor ziet een slot met 'Sam' erbij. Welk idee van het begin van de les werkt hier echt?" Haal de ideeën van slide 3 terug (bellen: kan, maar niet altijd; een foto: te vervalsen).
+UITLEG stap 2 (0:20 tot 0:24). Eén nieuw idee: een certificaat. Eerst laat ik de klas voorspellen bij klik 0: "Noor ziet een slot met 'Sam' erbij. Welk idee van het begin van de les werkt hier echt?" Ik haal de ideeën van slide 3 terug (bellen: kan, maar niet altijd; een foto: te vervalsen).
 Klik 1: "Een certificaat is een handtekening van een partij die Noor vertrouwt, onder de naam en het open slot. Zo'n partij heet een certificeringsinstantie. Noor controleert die handtekening met de publieke sleutel van die partij."
 Klik 2: "Die partij heeft zelf een certificaat, van een partij hoger. De keten eindigt bij een partij die al in jouw telefoon of browser staat. Daar begint het vertrouwen."
 Klik 3: "Eve stuurt haar eigen slot met Sams naam. Niemand die Noor vertrouwt tekent dat. Ze tekent zelf, en dan staat er geen vertrouwde partij in de keten. Noor krijgt een waarschuwing."
@@ -180,10 +180,10 @@ clicks: 1
 <Keuze :opties="['Of het slot er mooi uitziet', 'Of een vertrouwde partij naam en slot heeft ondertekend', 'Of het slot lang genoeg is', 'Niets, een slot is altijd echt']" :goed="1" />
 
 <!--
-CONTROLE 3 (0:24 tot 0:25). Doel 2. Wisbordjes, tegelijk omhoog.
+CONTROLE 3 (0:24 tot 0:25). Doel 2. De bordjes gaan tegelijk omhoog.
 Goed: B. Het certificaat is de handtekening van een vertrouwde partij onder naam en slot.
 Wie A of C kiest, kijkt naar het slot zelf; het slot bewijst zijn eigenaar niet. Wie D kiest, vergeet Eve: iedereen kan een slot maken met elke naam.
-Heeft minder dan 80% het goed, laat dan slide 10 zien, klik 1 en 3 naast elkaar.
+Heeft minder dan 80% het goed, dan laat ik slide 10 zien, klik 1 en 3 naast elkaar.
 -->
 
 ---
@@ -195,14 +195,14 @@ clicks: 4
 <Uitdaging />
 
 <!--
-UITLEG stap 3 (0:25 tot 0:28). Eén nieuw idee: uitdaging en antwoord. Eerst voorspellen: "Hoe kan een server controleren dat jij het bent, zonder dat je een wachtwoord stuurt?"
+UITLEG stap 3 (0:25 tot 0:28). Eén nieuw idee: uitdaging en antwoord. Eerst laat ik de klas voorspellen: "Hoe kan een server controleren dat jij het bent, zonder dat je een wachtwoord stuurt?"
 Klik 0: "De server bewaart alleen het open slot van Noor. Bij een lek vindt een aanvaller alleen open sloten. Vergelijk E2.3: daar bewaarde de site een hash."
 Klik 1: "De server stuurt een willekeurige uitdaging, 8d3f21. Elke keer een andere."
 Klik 2: "Het apparaat ondertekent de uitdaging en de naam van de site met de private sleutel. Dat gebeurt op het apparaat, vaak na een vingerafdruk of pincode."
 Klik 3: "De server controleert met het open slot. Klopt het, dan ben je ingelogd. Er ging geen geheim over de lijn."
 Klik 4: "Een nepsite stuurt dezelfde vraag. Het apparaat ondertekent de naam van de nepsite. Dat antwoord is voor de echte site niets waard."
 De klas let op wat er over de lijn gaat; een leerling verklaart waarom de nepsite niets heeft aan het antwoord.
-Dit is hoe een passkey werkt. Wat er niet bij komt: de technische standaard (WebAuthn) en hoe je een apparaat kwijt raakt of terugkrijgt; alleen in opdracht 6.
+Dit is hoe een passkey werkt. Wat er niet bij komt: de technische standaard (WebAuthn) en hoe je een apparaat kwijtraakt of terugkrijgt; alleen in opdracht 6.
 -->
 
 ---
@@ -214,10 +214,10 @@ clicks: 1
 <Keuze :opties="['Het wachtwoord', 'De hash van het wachtwoord', 'De private sleutel van Noor', 'Alleen het open slot van Noor']" :goed="3" />
 
 <!--
-CONTROLE 4 (0:28 tot 0:29). Doel 3. Wisbordjes, tegelijk omhoog.
+CONTROLE 4 (0:28 tot 0:29). Doel 3. De bordjes gaan tegelijk omhoog.
 Goed: D. De site bewaart alleen het open slot.
 Wie A of B kiest, denkt nog aan inloggen met wachtwoord (E2.3). Wie C kiest, verwisselt de sleutels: de private sleutel verlaat het apparaat nooit.
-Heeft minder dan 80% het goed, ga dan terug naar slide 12, klik 0 en klik 3, en laat de klas zeggen wat er bewaard wordt.
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 12, klik 0 en klik 3, en laat ik de klas zeggen wat er bewaard wordt.
 -->
 
 ---
@@ -235,8 +235,8 @@ Een handtekening: de maker sluit de hash af met zijn private sleutel. Jij contro
 </div>
 
 <!--
-BEGELEIDE INOEFENING, wij doen (0:29 tot 0:31). Ik doe: de voordoen op slide 8 en de keten op slide 10. Wij doen: de klas zegt de keuze, ik schrijf.
-Vragen: "Gaat het over van wie? Dat is een handtekening of een certificaat. Gaat het over het slot? Dan een certificaat. Gaat het over inloggen? Uitdaging en antwoord."
+BEGELEIDE INOEFENING, wij doen (0:29 tot 0:31). Ik doe: het voordoen op slide 8 en de keten op slide 10. Wij doen: de klas zegt de keuze, ik schrijf.
+Ik stel de vragen: "Wil je weten van wie het is? Dan is het een handtekening of een certificaat. Gaat het om het slot? Dan een certificaat. Gaat het om inloggen? Uitdaging en antwoord."
 Hier: van wie en niet veranderd, dus een handtekening. Het certificaat komt erbij als je wilt weten dat het publieke slot echt van de maker is.
 -->
 
@@ -258,12 +258,12 @@ clicks: 1
 <!--
 BEGELEIDE INOEFENING, jij doet, CONTROLE 5 (0:31 tot 0:34). Schrijf-en-toon: iedereen schrijft twee woorden op het wisbordje (bij 1 en bij 2), op mijn teken tegelijk omhoog. Doel 2 en 3.
 Goed: 1 certificaat, 2 uitdaging en antwoord. Wie "handtekening" bij 1 schrijft: de handtekening onder naam en slot maakt het certificaat; maar de vraag "klopt het slot" heet certificaat. Wie bij 2 "wachtwoord" schrijft: dat gaat over de lijn.
-Heeft minder dan 80% het goed, doe dan nog één geval samen, bijvoorbeeld "een pdf van school, is hij veranderd?" (handtekening). Pas daarna gaat de klas zelfstandig werken.
+Heeft minder dan 80% het goed, dan doe ik nog één geval samen met de klas, bijvoorbeeld "een pdf van school, is hij veranderd?" (handtekening). Pas daarna gaat de klas zelfstandig werken.
 -->
 
 ---
 
-# Nu jij: werk alleen verder op het werkblad
+# Werk nu zelf verder op het werkblad
 
 - Opdracht 3 en 4, vwo ook 4c
 - Eerste twee minuten: geen hulp
@@ -281,22 +281,22 @@ Lastig? Begin met 3a. Klaar? Opdracht 6.
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 4 en 5 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
-Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 3a. Heeft de klas het als geheel niet, doe dan eerst nog een geval samen en werk korter.
+Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 3a. Heeft de klas het als geheel niet begrepen, dan doe ik eerst nog een geval samen en werkt de klas korter zelfstandig.
 De eerste minuut gaat op aan opstarten (werkblad pakken). Havo: opdracht 3a (2 minuten), 3b en 3c (2 minuten), 4a en 4b (3 minuten), 4d (2 minuten). Vwo: 3a (2 minuten), 3b en 3c (1 minuut), 4a en 4b (2 minuten), 4c (3 minuten), 4d (2 minuten).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Wat is je volgende stap?" of "Hoe controleer je dat?". Geen computer nodig in de les.
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Eve verandert één teken. Wat ziet Noor?
 2. Wat zit in een certificaat?
-3. Waarom stuurt inloggen met sleutelpaar geen geheim?
+3. Waarom gaat er bij inloggen met een sleutelpaar geen geheim over de lijn?
 4. Wat snap je nog niet?
 
 <!--
-EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:45 tot 0:49). De klas schrijft de antwoorden op een briefje met naam en levert het in bij de deur.
 1. Doel 1: een ondertekend bericht waarvan één teken is veranderd: de hash van Noor is anders dan die in de handtekening, dus ongeldig.
 2. Doel 2: de naam, het open slot en de handtekening van een partij die je vertrouwt.
 3. Doel 3: de server stuurt een willekeurige uitdaging, het apparaat ondertekent met de private sleutel (blijft bij het apparaat), de server controleert met het open slot. Alleen een handtekening gaat over de lijn.
@@ -307,7 +307,7 @@ Na de les noteer ik per antwoord het percentage: vraag 1 goed … %, vraag 2 goe
 layout: end
 ---
 
-# Wie draait de maatregelen?
+# Wie regelt de maatregelen?
 
 Volgende les: organisatie, back-ups en oefenen
 

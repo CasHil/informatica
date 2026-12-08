@@ -166,7 +166,7 @@ Moment 3 heeft twee delen, omdat doel 3 twee helften heeft: eerst de meerkeuzevr
 
 **Begeleide inoefening (slide 13, 6 minuten), werkblad opdracht 1.** De lijst `leerlingen` zoals die bovenaan het werkblad staat: vier kaarten, Daan heeft 5.5.
 
-- 1a: drie expressies. Ik doe de eerste op het bord met de twee vragen, de klas zegt de andere twee voor (ik doe, jullie helpen). Bij `leerlingen[2]` zonder tweede paar haken: dat is de hele kaart.
+- 1a: drie expressies. Ik doe de eerste op het bord met de twee vragen, en de klas doet de andere twee hardop mee (ik doe, jullie helpen). Bij `leerlingen[2]` zonder tweede paar haken: dat is de hele kaart.
 - 1b: een lus met `cijfer >= 7`, in tweetallen (wij doen). Ik stel de tweetallen samen, met twee rollen: de een schrijft en zegt wat hij doet, de ander denkt mee en let op fouten. Ze wisselen bij 1c.
 - 1c: het gemiddelde, alleen (jij doet). Dit is vraag c van het ontdekken. Daarna op het wisbordje de uitvoer.
 
@@ -225,7 +225,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel 
 3. Geef het eerste dier de leeftijd 5. (doel 3, antwoord: `dieren[0]["leeftijd"] = 5`)
 4. Wat snap je nog niet?
 
-Na de les noteer ik per antwoord het percentage. Vraag 1: kat … %, anders … %. Vraag 2: goede lus … %, `dieren["naam"]` … %, anders … %. Vraag 3: `dieren[0]["leeftijd"] = 5` … %, anders … %. Wie in de lus `dieren["naam"]` schrijft, ziet de lusvariabele nog niet als één kaart. Is minder dan 80% goed bij vraag 2, dan let ik bij de ophaalvraag van D1.18 (een lus over een lijst) extra op deze leerlingen en loop ik bij het zelfstandig werken als eerste langs hen; dat staat ook in het lesplan van D1.18. D1.18 leunt op de lus over een lijst, niet op de dictionaries van deze les.
+Na de les noteer ik per antwoord het percentage. Vraag 1: kat … %, anders … %. Vraag 2: goede lus … %, `dieren["naam"]` … %, anders … %. Vraag 3: `dieren[0]["leeftijd"] = 5` … %, anders … %. Wie in de lus `dieren["naam"]` schrijft, ziet de lusvariabele nog niet als één kaart. Heeft minder dan 80% vraag 2 goed, dan let ik bij de ophaalvraag van D1.18 (een lus over een lijst) extra op deze leerlingen en loop ik bij het zelfstandig werken als eerste langs hen; dat staat ook in het lesplan van D1.18. D1.18 leunt op de lus over een lijst, niet op de dictionaries van deze les.
 
 Slide 16 is de vooruitblik: de kaart van Tess die je net toevoegde, is weg zodra het programma stopt. Waar blijven je gegevens?
 

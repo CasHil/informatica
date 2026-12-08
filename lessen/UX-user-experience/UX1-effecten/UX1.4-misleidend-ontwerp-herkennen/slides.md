@@ -30,9 +30,9 @@ Schrijf de letter op je wisbordje.
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit F2.2: het verdienmodel van aandacht.
-Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken.
+Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Tweede vraag mondeling, uit F1.2: "Welke vuistregel gaat over ongedaan maken en terug kunnen?" Regel 3, laat de gebruiker de baas zijn. Ik kies de leerling met een naamstokje en wacht minstens drie seconden.
-Wie B kiest, denkt aan betaalde apps: de app is gratis, dus er is een ander verdienmodel. Wie C kiest: wachtwoorden verkopen mag niet en is geen verdienmodel.
+Wie B kiest, denkt aan betaalde apps: de app is gratis, dus er is een ander verdienmodel. Wie C kiest, vergeet dat wachtwoorden verkopen niet mag en geen verdienmodel is.
 Brug: "Wie aan jouw aandacht verdient, wil dat jij blijft. Vorige les eindigde met de vraag: wie wil de gewoonte eigenlijk? Vandaag een test die dat vraagt. Eerst voorspellen."
 -->
 
@@ -48,7 +48,7 @@ Voorspel. Schrijf de letter op je wisbordje.
 
 <!--
 ONTDEKKEN (0:03 tot 0:04). Sportvos is een verzonnen sportabonnement.
-Eerst iedereen schrijven en tegelijk opsteken, ik tel de verdeling op het bord zonder te zeggen wat goed is. Dan pas klikken: 8.
+Eerst schrijft iedereen een letter op en gaan de bordjes tegelijk omhoog. Ik tel de verdeling op het bord zonder te zeggen wat goed is. Pas daarna klik ik: 8.
 Daarna meteen door naar de volgende slide: nu laat ik het zien.
 -->
 
@@ -61,9 +61,9 @@ clicks: 11
 <Opzegdemo />
 
 <!--
-ONTDEKKEN (0:04 tot 0:09). Zeg waarop de klas let: hoeveel schermen kost het, en wat doet elk scherm met je gevoel. Klik 1 tot en met 3: aanmelden. Klik 4 tot en met 11: opzeggen.
-Per klik de klas laten zeggen wat ze zien. Bij klik 7 (scherm "Liever pauzeren?") wijs ik op de grote knop en de kleine tekstlink. Bij klik 8: "Wat doet de zin over de reeks met je gevoel?" (de reeks is de investering uit UX1.3: wat je erin stopt, wordt nu tegen je gebruikt). Bij klik 9 het verplichte formulier, bij klik 10 de korting, bij klik 11 pas de bevestiging per e-mail.
-Vragen na klik 11: "Wie wil dat opzeggen zo gaat?" "Wie wil dat het zo gaat?" Laat een leerling zeggen: de app wil dat je blijft, jij wilt weg, en het ontwerp heeft de kant van de app gekozen.
+ONTDEKKEN (0:04 tot 0:09). Ik zeg waarop de klas let: hoeveel schermen kost het, en wat doet elk scherm met je gevoel. Klik 1 tot en met 3 laat het aanmelden zien, klik 4 tot en met 11 het opzeggen.
+Bij elke klik zegt de klas wat ze ziet. Bij klik 7 (scherm "Liever pauzeren?") wijs ik op de grote knop en de kleine tekstlink. Bij klik 8: "Wat doet de zin over de reeks met je gevoel?" (de reeks is de investering uit UX1.3: wat je erin stopt, wordt nu tegen je gebruikt). Bij klik 9 zie je het verplichte formulier, bij klik 10 de korting en pas bij klik 11 de bevestiging per e-mail.
+Na klik 11 vraag ik: "Wil jij dat opzeggen zo gaat?" "Wie wil dat het zo gaat?" Een leerling zegt: de app wil dat je blijft, jij wilt weg, en het ontwerp heeft de kant van de app gekozen.
 Een leerling verklaart het verschil tussen 3 en 8 schermen. Ik noem het woord misleidend nog niet.
 -->
 
@@ -83,19 +83,19 @@ Verbind met F1: een vergeten vuistregel is een ongelukje van de ontwerper. Dit i
 clicks: 3
 ---
 
-# Drie vragen ontmaskeren misleidend ontwerp
+# Met drie vragen herken je misleidend ontwerp
 
 <Stagger :at="1">
 
 1. Wat wil de app dat ik doe?
 2. Wat zou ik kiezen als ik alles zag?
-3. Duwt het ontwerp mij een andere kant op?
+3. Werkt het ontwerp mij tegen?
 
 </Stagger>
 
 <!--
 UITLEG stap 1 (0:10 tot 0:12). Eén nieuw idee: de test. Per klik één vraag, ik pas hem hardop toe op Sportvos.
-1: de app wil dat je blijft. 2: ik zou weggaan, want ik wilde opzeggen. 3: ja, de moeite en de reeks duwen terug.
+1: de app wil dat je blijft. 2: ik zou weggaan, want ik wilde opzeggen. 3: ja, de moeite en de reeks werken me tegen.
 Nu krijgt het een naam: bij ja op vraag 3 is dit misleidend ontwerp. Het ontwerp gebruikt hoe mensen denken, doen en voelen om je iets te laten kiezen wat je anders niet had gekozen. Dat is een ontwerpkeuze (UX1.1) met een verwacht effect van de maker dat jij niet wilt: dat je blijft. In het Engels heet het ook wel dark pattern.
 Bewust nog niet: de soorten (komt straks) en de wet.
 -->
@@ -108,9 +108,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Beoordelen: de drie vragen invullen
-- Indelen: soort en effect noemen
-- Onderscheiden: twee grensvragen stellen
+- Een ontwerp beoordelen met de drie vragen
+- Een ontwerp indelen: soort en effect noemen
+- Met twee grensvragen eerlijk en misleidend onderscheiden
 
 </Stagger>
 
@@ -129,12 +129,12 @@ clicks: 4
 <Hotelkaart />
 
 <!--
-VOORDOEN, hardop denken (0:13 tot 0:17). Eén klik per denkstap. Hotel Duinroos en Reisbeer zijn verzonnen. Eerst een halve minuut: wat doet dit scherm met jou? (de klas zegt: haast).
+VOORDOEN, hardop denken (0:13 tot 0:17). Ik klik per denkstap. Hotel Duinroos en Reisbeer zijn verzonnen. Eerst een halve minuut: wat doet dit scherm met jou? (de klas zegt: haast).
 Klik 1: "Eerste vraag: wat wil de site van mij? Dat ik nu boek. Een site verdient aan een boeking."
 Klik 2: "Tweede vraag: wat zou ik doen als ik alles zag? Ik zou rustig vergelijken, ook met andere hotels."
-Klik 3: "Derde vraag: duwt het ontwerp mij een andere kant op dan ik zelf kies? Ja. De klok en het getal 14 maken me gejaagd."
+Klik 3: "Derde vraag: werkt het ontwerp mij tegen, dus duwt het me een andere kant op dan ik zelf kies? Ja. De klok en het getal 14 maken me gejaagd."
 Klik 4: "Maar wacht. Ik wil ook weten of het klopt. Als ik de pagina herlaad en de klok staat weer op 04:59, dan is de haast verzonnen. Dan is dit niet gewoon een aanbieding, dan is het misleidend."
-Zeg erbij: stap 4 is mijn extra controle. Zonder die controle weet ik het niet zeker. Ik noem dat nog niet de grens, dat komt straks.
+Ik zeg erbij: stap 4 is mijn extra controle. Zonder die controle weet ik het niet zeker. Ik noem dat nog niet de grens, dat komt straks.
 -->
 
 ---
@@ -145,12 +145,12 @@ clicks: 1
 
 Aanmelden kost één tik. Is dit misleidend ontwerp?
 
-<Keuze :opties="['Nee, het is gewoon lastig', 'Ja: de app wil dat je blijft, jij wilt weg, het ontwerp duwt tegen je in', 'Nee, het kan toch', 'Ja, want brieven zijn ouderwets']" :goed="1" />
+<Keuze :opties="['Nee, het is gewoon lastig', 'Ja: de app wil dat je blijft, jij wilt weg, het ontwerp werkt je tegen', 'Nee, het kan toch', 'Ja, want brieven zijn ouderwets']" :goed="1" />
 
 <!--
-CONTROLE 1 (0:17 tot 0:19). Tweetallen mogen 10 seconden overleggen, dan schrijven en tegelijk omhoog.
-Goed: B. Wie A kiest, ziet geen reden achter de moeite: vraag "Wie wint bij die brief?". Wie C kiest: dat het kan, maakt het niet eerlijk (zie opdracht 2). Wie D kiest, kijkt naar het middel en niet naar de drie vragen.
-Minder dan 80% goed: nog één voorbeeld met de drie vragen op het bord: een proefabonnement dat zonder melding doorloopt.
+CONTROLE 1 (0:17 tot 0:19). De tweetallen mogen 10 seconden overleggen. Daarna schrijft iedereen en gaan de bordjes tegelijk omhoog.
+Goed: B. Wie A kiest, ziet geen reden achter de moeite: ik vraag "Wie wint bij die brief?" Wie C kiest, vergeet dat het niet eerlijk wordt doordat het kan (zie opdracht 2). Wie D kiest, kijkt naar het middel en niet naar de drie vragen.
+Heeft minder dan 80% het goed, dan zet ik nog één voorbeeld met de drie vragen op het bord: een proefabonnement dat zonder melding doorloopt.
 -->
 
 ---
@@ -162,18 +162,18 @@ clicks: 3
 <Patronen />
 
 <!--
-UITLEG stap 2 (0:19 tot 0:22). Eén nieuw idee: de indeling in drie soorten. Per klik één rij, ik koppel terug aan UX1.2 (denken, doen, voelen).
+UITLEG stap 2 (0:19 tot 0:22). Eén nieuw idee: de indeling in drie soorten. Bij elke klik hoort één rij, en ik koppel terug aan UX1.2 (denken, doen, voelen).
 1: Moeite. Dat zagen we bij Sportvos: je geeft op omdat opzeggen te veel werk is. Hoofdeffect: doen.
 2: Druk. Dat zagen we bij Reisbeer: haast of schaamte. Hoofdeffect: voelen. Een knop als "Nee, ik wil niet slagen" werkt ook zo.
 3: Verstopt. Het staat er wel, maar je ziet het niet: het vinkje staat al aan, de kosten staan klein. Hoofdeffect: denken (aandacht en lezen).
-Zeg: een scherm kan twee soorten tegelijk hebben. Wij zoeken het sterkste. Bewust nog niet: wetgeving.
+Ik zeg: een scherm kan twee soorten tegelijk hebben, en wij zoeken de sterkste. Over wetgeving begin ik bewust nog niet.
 -->
 
 ---
 clicks: 1
 ---
 
-# Bij "Nee, ik wil niet gezond leven" is de soort?
+# Welke soort is "Nee, ik wil niet gezond leven"?
 
 Zo heet de weigerknop naast een grote knop "Ja, start nu".
 
@@ -181,8 +181,8 @@ Zo heet de weigerknop naast een grote knop "Ja, start nu".
 
 <!--
 CONTROLE 2 (0:22 tot 0:24). Wisbordjes, tegelijk omhoog. Tweetallen mogen kort overleggen.
-Goed: C (druk). De knop laat je schamen: effect voelen. Wie A kiest: weigeren kost hier één tik, dus geen moeite. Wie B kiest: alles staat er goed zichtbaar. Wie D kiest: er is niets onwaars, maar de tekst werkt op je gevoel; dat is genoeg voor de test.
-Minder dan 80% goed: terug naar slide 10, rij 2.
+Goed: C (druk). De knop laat je schamen: effect voelen. Wie A kiest, vergeet dat weigeren hier één tik kost, dus geen moeite. Wie B kiest, vergeet dat alles er goed zichtbaar staat. Wie D kiest, ziet dat er niets onwaars staat, maar de tekst werkt op je gevoel; dat is genoeg voor de test.
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 10, rij 2.
 -->
 
 ---
@@ -197,8 +197,8 @@ Welke soort?
 
 <!--
 CONTROLE 3 (0:24 tot 0:26). Nu zonder overleg: iedereen schrijft alleen.
-Goed: A (verstopt). De prijs klopt, alleen de kosten zie je niet op tijd: effect denken. Wie B kiest, telt de pagina's als stappen. Wie C kiest: er is geen haast. Wie D kiest: "het staat er toch": de test vraagt of het ontwerp je tegenwerkt, niet of het ergens staat.
-Minder dan 80% goed: werkblad opdracht 1B klassikaal doen voor het zelfstandig werken.
+Goed: A (verstopt). De prijs klopt, alleen de kosten zie je niet op tijd: effect denken. Wie B kiest, telt de pagina's als stappen. Wie C kiest, ziet haast die er niet is. Wie D kiest, zegt: "het staat er toch". Maar de test vraagt of het ontwerp je tegenwerkt, niet of het ergens staat.
+Heeft minder dan 80% het goed, dan doen we werkblad opdracht 1B klassikaal voordat ze zelfstandig werken.
 -->
 
 ---
@@ -246,8 +246,8 @@ Schrijf de letter op je wisbordje.
 
 <!--
 CONTROLE 4 (0:28 tot 0:30). Wisbordjes, tegelijk omhoog.
-Goed: D. Wie A kiest: druk is pas misleidend als het niet klopt of als nee zeggen moeilijk wordt. Wie B kiest: elke aanbieder wil verkopen; dat maakt het nog niet misleidend. Wie C kiest, koppelt de prijs aan de grens: die hoort er niet bij.
-Minder dan 80% goed: de twee grensvragen van slide 13 op het bord, dan opnieuw.
+Goed: D. Wie A kiest, vergeet dat druk pas misleidend is als het niet klopt of als nee zeggen moeilijk wordt. Wie B kiest, vergeet dat elke aanbieder wil verkopen en dat dit het nog niet misleidend maakt. Wie C kiest, koppelt de prijs aan de grens, en die hoort daar niet bij.
+Heeft minder dan 80% het goed, dan zet ik de twee grensvragen van slide 13 op het bord en doe ik de vraag opnieuw.
 -->
 
 ---
@@ -257,19 +257,19 @@ Minder dan 80% goed: de twee grensvragen van slide 13 op het bord, dan opnieuw.
 De Digital Services Act (EU, 2022), artikel 25. Het geldt voor onlineplatforms, niet voor kleine bedrijven.
 
 <!--
-UITLEG, de regel erbij (0:30 tot 0:31). Eén zin, als feit en niet als antwoord op de vraag wat jij ervan vindt.
-Bron: Verordening (EU) 2022/2065, artikel 25 (lid 1 en 3 nagelezen, december 2026). Lid 2: het geldt niet voor praktijken die al onder de richtlijn oneerlijke handelspraktijken (2005/29/EG) of de AVG vallen. Zeg twee beperkingen: het gaat om onlineplatforms (sociale media, marktplaatsen), niet om elke app of webshop, en kleine bedrijven zijn uitgezonderd. Lid 3 noemt zelf als voorbeeld: opzeggen moeilijker maken dan afnemen, zoals bij Sportvos. Nakijken: ingangsdatum (mijn informatie: 17 februari 2024) en de handhaving in Nederland.
-Zeg erbij: de wet noemt geen lijst van patronen. Daarom zijn de drie vragen van vandaag nuttig: ze vragen naar het effect op jouw keuze.
+UITLEG, de regel erbij (0:30 tot 0:31). Ik zeg het in één zin, als feit en niet als antwoord op de vraag wat jij ervan vindt.
+Bron: Verordening (EU) 2022/2065, artikel 25 (lid 1 en 3 nagelezen, december 2026). Lid 2: het geldt niet voor praktijken die al onder de richtlijn oneerlijke handelspraktijken (2005/29/EG) of de AVG vallen. Ik noem twee beperkingen: het gaat om onlineplatforms (sociale media, marktplaatsen), niet om elke app of webshop, en kleine bedrijven zijn uitgezonderd. Lid 3 noemt zelf als voorbeeld: opzeggen moeilijker maken dan afnemen, zoals bij Sportvos. Nakijken: ingangsdatum (mijn informatie: 17 februari 2024) en de handhaving in Nederland.
+Ik zeg erbij: de wet noemt geen lijst van patronen. Daarom zijn de drie vragen van vandaag nuttig: ze vragen naar het effect op jouw keuze.
 Voor vwo komt dit terug in opdracht 4.
 -->
 
 ---
 
-# Nu jij: werk alleen verder op het werkblad
+# Werk nu zelf verder op het werkblad
 
 - Havo: opdracht 1, 2, daarna 3
 - Vwo: opdracht 1, 2 en 4
-- Eerste twee minuten: geen hulp
+- De eerste twee minuten geen hulp
 - Vast? Hulpkaart, buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
@@ -291,9 +291,9 @@ Opdracht 3 (havo, rest) en opdracht 4 (vwo, rest) zijn huiswerk. Geen computer n
 
 # Laat zien wat je meeneemt
 
-1. Sportvos opzeggen: loop de drie vragen langs
-2. "3 mensen kijken mee", getal verzonnen: soort?
-3. "Sale tot zondag", sale stopt echt: misleidend?
+1. Sportvos opzeggen: pas de drie vragen toe
+2. "3 mensen kijken mee" is een verzonnen getal. Welke soort?
+3. "Sale tot zondag", en de sale stopt echt. Misleidend?
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.

@@ -67,7 +67,7 @@ Klik 0: alleen de rij van 64 bits. "Zie je hier een plaatje?" Nee.
 Klik 1: de bits in rijen van 8. Klik 2: een 1 is donker, een 0 is licht: een gezichtje. Voorspel eerst: "Wat gebeurt er met breedte 7?"
 Klik 3: breedte 7: het plaatje is scheef en klopt niet. Klik 4: breedte 9: ook scheef, anders scheef.
 Waarop de klas let: waar de rijen scheef gaan lopen. Na klik 4 verklaart een leerling waarom dezelfde bits een ander plaatje geven.
-Conclusie die de klas zelf zegt: de bits alleen zijn niet genoeg, je moet ook de breedte weten. Een bestand met een plaatje heeft die breedte dus erbij staan.
+Conclusie die de klas zelf zegt: de bits alleen zijn niet genoeg, je moet ook de breedte weten. In een bestand met een plaatje staat dus ook de breedte.
 -->
 
 ---
@@ -92,7 +92,7 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Lezen: de hoogte uit bits en breedte
+- Berekenen: de hoogte uit bits en breedte
 - Bepalen: tinten bij n bits per pixel
 - Uitrekenen: de bytes van een plaatje
 
@@ -125,7 +125,7 @@ Minder dan 80% goed: terug naar slide 4, klik 1: tel op het bord hoeveel rijen v
 clicks: 5
 ---
 
-# Wat doen meer bits per pixel?
+# Wat gebeurt er met meer bits per pixel?
 
 <Kleurdiepte />
 
@@ -305,7 +305,7 @@ Opdracht 7 (Python) is huiswerk. Computer opstarten kost te veel van deze tien m
 1. Wat moet je naast de bits weten voor een plaatje?
 2. Hoeveel tinten geven 3 bits per pixel?
 3. Welke drie lampjes maken een pixel?
-4. Hoeveel bytes is 50 × 20 pixels met 3 bytes?
+4. Hoeveel bytes is 50 × 20 pixels, met 3 bytes per pixel?
 5. Wat snap je nog niet?
 
 <!--

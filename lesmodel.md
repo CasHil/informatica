@@ -160,6 +160,8 @@ Casper vond veel zinnen stroef (december 2026). Een taalronde over domein B, met
 - **Een getal rekent niet:** "wordt eerst uitgerekend". Een zin heeft een onderwerp: "Daarom staat Python alleen … toe".
 - **Getallen onder de tien voluit in lopende tekst**, nooit een zin met een cijfer beginnen. Code en uitvoer van code blijven precies zoals ze zijn.
 
+Daarna bleek dat goede spelling niet genoeg is: een kop als "Twee wijzers bewaken het stuk" klopt, maar geen docent zegt het zo. Lees elke slide hardop en loop de checklist in [`briefs/natuurlijk-nederlands.md`](briefs/natuurlijk-nederlands.md) langs: geen vertaalde beeldspraak, wie doet wat, één woord per begrip, koppen die je hardop zou zeggen.
+
 ## Checklist voor de reviewer
 
 Een les is klaar als alle punten kloppen.

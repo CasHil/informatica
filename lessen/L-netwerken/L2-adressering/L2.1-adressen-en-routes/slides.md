@@ -29,12 +29,12 @@ Tabel van R1: begin 192.0.2 gaat naar Sam, begin 203.0.113 gaat naar R2. Schrijf
 <Keuze :opties="['Naar Sam', 'Terug naar de afzender', 'Naar R2', 'Het pakketje valt weg']" :goed="2" />
 
 <!--
-VOORKENNIS (0:00 tot 0:02). Ophalen uit E1.7. Iedereen schrijft, op mijn teken tegelijk omhoog, daarna klik ik.
+VOORKENNIS (0:00 tot 0:02). Ophalen uit E1.7. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog, daarna klik ik.
 Goed: C. Aan staat in de kop internet (L1.2) en R1 leest alleen dat begin: 203.0.113 staat in de tabel, dus R1 geeft door aan R2. R1 weet niet wat daarna komt.
 Wie A kiest, leest de verkeerde regel (192.0.2 is Sams eigen netwerk). Wie B kiest, denkt dat een router het pakketje terugstuurt als hij de bestemming niet kent. Wie D kiest, ziet niet dat 203.0.113 in de tabel staat: dan is er een bestemming.
-L1.4 beloofde: bij veel antwoorden op vraag 2 van dat exit-ticket (opnieuw sturen helpt wel) begin ik hier met één minuut: "Opnieuw sturen telt mee als extra aanbod, dus een volle rij blijft vol." Doe dat vóór de ophaalvraag, als de briefjes het laten zien.
-Tweede vraag, mondeling, uit C4.1: "Hoeveel verschillende getallen kun je maken met 8 bits?" (256, dat is 2 tot de macht 8). Ik wacht minstens drie seconden en kies een leerling met een naamstokje; een tweede leerling zegt het antwoord in eigen woorden. Wie 8 of 255 zegt, telt de bits of het grootste getal: herhaal kort dat elke bit het aantal verdubbelt. Dat heb ik straks nodig bij de streep.
-Koppel door: "Het begin was steeds drie getallen. Is dat altijd genoeg?"
+L1.4 beloofde: bij veel antwoorden op vraag 2 van dat exit-ticket (opnieuw sturen helpt wel) begin ik hier met één minuut: "Opnieuw sturen telt mee als extra aanbod, dus een volle rij blijft vol." Dat doe ik vóór de ophaalvraag, als de briefjes het laten zien.
+Tweede vraag, mondeling, uit C4.1: "Hoeveel verschillende getallen kun je maken met 8 bits?" (256, dat is 2 tot de macht 8). Ik wacht minstens drie seconden en kies een leerling met een naamstokje; een tweede leerling zegt het antwoord in eigen woorden. Wie 8 of 255 zegt, telt de bits of het grootste getal. Dan herhaal ik kort dat elke bit het aantal verdubbelt. Dat heb ik straks nodig bij de streep.
+Ik koppel door: "Het begin was steeds drie getallen. Is dat altijd genoeg?"
 -->
 
 ---
@@ -64,8 +64,8 @@ Wat doe je als een school meer apparaten heeft?
 <!--
 ONTDEKKEN (0:03 tot 0:06). Ik zet het probleem neer: de school heeft 600 apparaten (laptops, telefoons, printers, beamers). Elk apparaat heeft een eigen adres nodig. Een begin van drie getallen, zoals 203.0.113, laat er 256 toe: het laatste getal loopt van 0 tot en met 255.
 Tweetallen, 2 minuten, wisbordje: "Welk begin geef je de school? Bedenk twee manieren."
-Verwachte voorstellen: twee beginnen met drie getallen (203.0.113 en 203.0.114), of een begin van twee getallen (65 536 adressen). Beide kan. Vraag: "Wat is het nadeel?" Twee regels in elke tabel; 65 536 voor 600 is verspilling.
-Dan de prikkel: "Kan het begin ook korter of langer dan een heel getal zijn?" Laat dat even hangen. Zeg nog niets over bits of /22.
+Verwachte voorstellen: twee beginnen met drie getallen (203.0.113 en 203.0.114), of een begin van twee getallen (65 536 adressen). Beide kan. Ik vraag: "Wat is het nadeel?" Twee regels in elke tabel; 65 536 voor 600 is verspilling.
+Dan de prikkel: "Kan het begin ook korter of langer dan een heel getal zijn?" Ik laat dat even hangen en zeg nog niets over bits of /22.
 -->
 
 ---
@@ -80,8 +80,8 @@ clicks: 5
 ONTDEKKEN (0:06 tot 0:11). De 32 bits van het adres 10.4.8.77. Linkerdeel (donker) is het begin dat routers lezen, het rechterdeel (licht) kiest het apparaat. Een getal is 8 bits (E1.7 en C4.1).
 Klik 1: streep na 24 bits, dat is het begin van drie getallen: 2 tot de macht 8 is 256 adressen. "Dit is wat we kenden."
 Klik 2: streep na 16 bits, twee getallen: 65 536 adressen. "Te veel voor 600?"
-Voor klik 3 vraag ik: "Ik schuif de streep één bit naar links, van 24 naar 23. Hoeveel adressen zijn er dan?" Wisbordje. Goed: 512. Klik 3 toont het. Dan voor klik 4: "En nog één bit naar links?" 1 024. Past 600? Ja. Klik 5: 2 048, ook genoeg maar meer verspild.
-Zeg waarop de klas let: het aantal bits links van de streep en het aantal adressen. Laat een leerling verklaren wat er gebeurt met het aantal als de streep één bit naar links gaat (het verdubbelt). Dat is de ontdekking. Noem het nog niet /22 of netwerkdeel: dat is de volgende slide.
+Vóór klik 3 vraag ik: "Ik schuif de streep één bit naar links, van 24 naar 23. Hoeveel adressen zijn er dan?" Wisbordje. Goed: 512. Klik 3 toont het. Vóór klik 4 vraag ik: "En nog één bit naar links?" 1 024. Past 600? Ja. Klik 5: 2 048, ook genoeg maar meer verspild.
+Ik zeg waarop de klas let: het aantal bits links van de streep en het aantal adressen. Een leerling verklaart wat er met het aantal gebeurt als de streep één bit naar links gaat (het verdubbelt). Dat is de ontdekking. Ik noem het nog niet /22 of netwerkdeel: dat is de volgende slide.
 Het 600e apparaat past dus in een begin van 22 bits: 1 024 adressen, 424 over.
 -->
 
@@ -95,7 +95,7 @@ build: words
 <!--
 ONTDEKKEN (0:11). De ontdekking krijgt een naam. Het begin heet het netwerkdeel, de rest het apparaatdeel, en het aantal bits van het begin heet de prefixlengte, geschreven als /22 ("slash 22"). Het hele adres met streep: 10.4.8.77/22.
 Dit heet CIDR-notatie. Ik noem het woord één keer, de leerlingen hoeven het niet te kennen.
-Ook te zien in je instellingen: het subnetmasker 255.255.255.0 is dezelfde streep als /24 (24 bits aan). Een andere schrijfwijze, hetzelfde idee. Dat komt terug als bonusvraag in opdracht 2e.
+Je ziet het ook in je instellingen: het subnetmasker 255.255.255.0 is dezelfde streep als /24 (24 bits aan). Een andere schrijfwijze, hetzelfde idee. Dat komt terug als bonusvraag in opdracht 2e.
 Wat E1.7 het begin noemde (drie getallen), is dus /24.
 -->
 
@@ -115,7 +115,7 @@ clicks: 3
 
 <!--
 DOELEN (0:11 tot 0:12). Waarom dit ertoe doet: zo verdeelt elk bedrijf, elke school en elke provider zijn adressen, en zo beslist elke router in een fractie van een seconde waar een pakketje heen gaat. Het is ook waarom adressen schaars zijn.
-Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
+Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Doel 1 controleren we met controle 1 en 4, doel 2 met controle 2, doel 3 met controle 3 en 5. Alle drie komen terug in het exit-ticket.
 -->
 
@@ -137,9 +137,9 @@ Elke bit apparaatdeel verdubbelt het aantal.
 
 <!--
 UITLEG stap 1 (0:12 tot 0:15). Eén nieuw idee: het aantal adressen volgt uit de lengte van het apparaatdeel. Apparaatdeel is 32 min n bits, en elke bit verdubbelt.
-Voor elke klik schrijft iedereen de uitkomst op het wisbordje; dan klikken. Zeg waarop de klas let: 32 min n. Na de rijen verklaart een leerling hoe hij bij /20 aan 4 096 kwam. Bij /20: "32 min 20 is 12, 2 tot de macht 12 is 4 096." Bij /30: 32 min 30 is 2, dus 4.
+Vóór elke klik schrijft iedereen de uitkomst op het wisbordje, daarna klik ik. Ik zeg waarop de klas let: 32 min n. Na de rijen verklaart een leerling hoe hij bij /20 aan 4 096 kwam. Bij /20: "32 min 20 is 12, 2 tot de macht 12 is 4 096." Bij /30: 32 min 30 is 2, dus 4.
 Een rekenmachine mag. Machten van twee tot en met 2^12 kennen ze uit C4.1.
-Nog niet: de twee adressen die in de praktijk niet voor apparaten zijn (het eerste en het laatste). Dat is vwo-opdracht 5. Nog niet: n die geen veelvoud van 8 is, op bits uitwerken (alleen vwo).
+Hier nog niet: de twee adressen die in de praktijk niet voor apparaten zijn (het eerste en het laatste). Dat is vwo-opdracht 5. Ook nog niet: n die geen veelvoud van 8 is, op bits uitwerken (alleen vwo).
 -->
 
 ---
@@ -153,7 +153,7 @@ clicks: 1
 <!--
 CONTROLE 1 (0:15 tot 0:16). Wisbordjes, tegelijk omhoog, dan klikken. Goed: B. 32 min 28 is 4 bits voor apparaten, 2 tot de macht 4 is 16.
 Wie A kiest, geeft het aantal bits (4) in plaats van het aantal adressen. Wie C kiest, geeft n zelf. Wie D kiest, past /24 toe.
-Minder dan 80% goed: terug naar de rijen van de vorige slide, hardop: "Hoeveel bits blijven er over voor het apparaat?"
+Heeft minder dan 80% het goed, dan ga ik terug naar de rijen van de vorige slide en vraag ik hardop: "Hoeveel bits blijven er over voor het apparaat?"
 -->
 
 ---
@@ -166,8 +166,8 @@ clicks: 3
 
 <!--
 UITLEG stap 2 (0:16 tot 0:19). Eén nieuw idee: je vergelijkt het netwerkdeel van je eigen adres met dat van de bestemming. Gelijk betekent dezelfde straat: direct bezorgen. Anders ga je via de router van je netwerk, die heet de standaardgateway; die zet er een nieuwe kop verbinding op (L1.2).
-Jouw adres is 192.168.5.20/24: de eerste drie getallen zijn het netwerkdeel (gekleurd). Adressen die met 192.168 beginnen zijn voor gebruik binnen een thuis-, school- of bedrijfsnetwerk; op het internet worden ze niet doorgegeven. Hoe dat dan toch werkt, is NAT, daar ga ik nu niet op in.
-Voor elke klik vraag ik: "Hetzelfde netwerkdeel?" De klas let op de gele getallen, dat zijn de verschillen. Na klik 3 verklaart een leerling waarom 192.168.6.20 geen buur is. Klik 1: printer 192.168.5.77, alle drie gelijk, direct. Klik 2: server 203.0.113.80, het eerste getal al anders, naar de router (gele getallen zijn de verschillen). Klik 3: laptop van Daan 192.168.6.20, begint ook met 192.168, maar het derde getal verschilt: ander netwerk!
+Jouw adres is 192.168.5.20/24: de eerste drie getallen zijn het netwerkdeel (gekleurd). Adressen die met 192.168 beginnen zijn voor gebruik binnen een thuis-, school- of bedrijfsnetwerk; op het internet worden ze niet doorgegeven. Dat werkt via NAT, maar daar ga ik nu niet op in.
+Vóór elke klik vraag ik: "Hetzelfde netwerkdeel?" De klas let op de gele getallen, dat zijn de verschillen. Na klik 3 verklaart een leerling waarom 192.168.6.20 geen buur is. Klik 1: printer 192.168.5.77, alle drie gelijk, direct. Klik 2: server 203.0.113.80, het eerste getal al anders, naar de router (gele getallen zijn de verschillen). Klik 3: laptop van Daan 192.168.6.20, begint ook met 192.168, maar het derde getal verschilt: ander netwerk!
 Dat laatste is de valkuil: "bijna gelijk" is niet gelijk. Het hele netwerkdeel moet overeenkomen.
 -->
 
@@ -182,7 +182,7 @@ clicks: 1
 <!--
 CONTROLE 2 (0:19 tot 0:21). Wisbordjes, dan klikken. Goed: C. /24 betekent: eerste drie getallen gelijk. Alleen 192.168.5.200 heeft ze alle drie gelijk.
 Wie A kiest, ziet dat het begin gelijk lijkt, maar het derde getal verschilt. Wie B of D kiest, vergelijkt maar een deel van het netwerkdeel (het laatste getal 20 klopt, maar dat is het apparaatdeel).
-Minder dan 80% goed: nog eens slide 10 klikken en per getal hardop vergelijken.
+Heeft minder dan 80% het goed, dan klik ik slide 10 nog eens door en vergelijken we per getal hardop.
 -->
 
 ---
@@ -199,8 +199,8 @@ Drie zinnen, bij elke bestemming dezelfde: "Welke regels passen? Welke is het la
 Klik 1 tot 3 (10.4.8.77): "Dit adres begint met 10: de /8 past. Het begint met 10.4: de /16 past. Het begint met 10.4.8: de /24 past. De /0 past altijd. Vier passen; de langste is /24, dus R4." Waarom de langste? "Die weet het meest over waar het pakketje heen moet: 10.4.8 is een kleiner gebied dan 10."
 Klik 4 tot 6 (10.4.200.9): "/0, /8 en /16 passen. De /24 niet: het derde getal is 200, niet 8. Langste is /16, dus R3."
 Klik 7 tot 9 (198.51.100.7): "Alleen /0 past. Die regel past op alles: dat is de standaardroute, het vangnet. Dus R5, richting de rest van het internet."
-Benoem de standaardroute 0.0.0.0/0: lengte 0, dus altijd de laatste keuze, maar er is altijd een regel, anders zou een pakketje zonder passende regel wegvallen. Dat was in E1.7 nog niet aan de orde.
-Nog niet: hoe routers deze tabel te weten komen.
+Ik benoem de standaardroute 0.0.0.0/0: lengte 0, dus altijd de laatste keuze, maar er is altijd een regel, anders zou een pakketje zonder passende regel wegvallen. Dat was in E1.7 nog niet aan de orde.
+Hier nog niet: hoe routers aan deze tabel komen.
 -->
 
 ---
@@ -216,7 +216,7 @@ Dezelfde tabel: /0 naar R5, /8 naar R2, /16 naar R3, /24 (begin 10.4.8) naar R4.
 <!--
 CONTROLE 3 (0:27 tot 0:28). Wisbordjes, dan klikken. Goed: A (R3). /0, /8 en /16 passen. De /24 met begin 10.4.8 past niet: het derde getal is 7.
 Wie C kiest (R4), ziet de 10.4. en vergeet het derde getal te vergelijken. Wie B kiest (R2), neemt de eerste regel die past in plaats van de langste. Wie D kiest (R5), neemt de standaardroute terwijl er een betere regel is.
-Minder dan 80% goed: slide 12 nog eens klikken met 10.4.200.9 en bij elke regel hardop "past of past niet" zeggen.
+Heeft minder dan 80% het goed, dan klik ik slide 12 nog eens door met 10.4.200.9 en zeg ik bij elke regel hardop "past of past niet".
 -->
 
 ---
@@ -231,8 +231,8 @@ Zo klein mogelijk, maar alle apparaten moeten erin.
 
 <!--
 CONTROLE 4 (0:28 tot 0:30). Wisbordjes, dan klikken. Goed: C (/20). Zoek de kleinste macht van twee die 3000 aankan: 2^11 is 2 048 (te weinig), 2^12 is 4 096. Dus 12 bits voor apparaten: n is 32 min 12, is 20.
-Wie A kiest (/19): 8 192 adressen, past wel maar is dubbel zo veel als nodig. Wie B kiest (/21): 2 048, te weinig. Wie D kiest (/22): 1 024, veel te weinig.
-Minder dan 80% goed: tabel op het bord van /24 tot /19 met bij elk het aantal adressen.
+Wie A kiest (/19): 8 192 adressen, dat past wel maar is dubbel zoveel als nodig. Wie B kiest (/21): 2 048, te weinig. Wie D kiest (/22): 1 024, veel te weinig.
+Heeft minder dan 80% het goed, dan zet ik een tabel op het bord van /24 tot /19 met bij elk het aantal adressen.
 -->
 
 ---
@@ -262,17 +262,17 @@ BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:35). Tabel van de school staat op
 Ik doe 10.4.8.200 voor (1 minuut): "Welke regels passen? /0, /8, /16 en /24. De langste is /24, dus R4." Wij doen 10.4.9.1 in tweetallen (2 minuten). Jij doet 10.7.7.7 alleen (2 minuten).
 Dan wisbordje: naar welke router gaat 10.4.9.1? Goed: R3 (/0, /8 en /16 passen, /24 niet want 9 is niet 8). Klik 1 toont de vraag voor het wisbordje, klik 2 het antwoord.
 Wie R4 schrijft, vergelijkt het derde getal niet. Wie R2 schrijft, kiest de eerste die past. Wie R1 schrijft, kiest de standaardroute.
-Minder dan 80% goed: opdracht 1c klassikaal.
+Heeft minder dan 80% het goed, dan doe ik opdracht 1c klassikaal.
 -->
 
 ---
 
-# Nu jij: werk alleen verder op het werkblad
+# Werk nu zelf verder op het werkblad
 
 - Havo: 2, 3, 4
 - Vwo: 2b, 3, 5
-- Alleen. Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Eerst twee minuten alleen, zonder hulp
+- Vast? Hulpkaart, dan je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -283,7 +283,7 @@ Lastig? Begin met 1c. Klaar? 2c en 2d.
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:47). Begin pas als controle 4 en 5 goed gingen. Anders: opdracht 1c klassikaal en de tijd inkorten tot 9 minuten.
+ZELFSTANDIG WERKEN (0:35 tot 0:47). Begin pas als controle 4 en 5 goed gingen. Anders doe ik opdracht 1c klassikaal en kort ik de tijd in tot 9 minuten.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 2c en 2d, daarna 6).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 1c. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Opdracht 6 (Python met het pakket ipaddress) is huiswerk.
@@ -291,7 +291,7 @@ Opdracht 6 (Python met het pakket ipaddress) is huiswerk.
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Hoeveel adressen heeft een netwerk met /26?
 2. Zit 172.16.40.9 in hetzelfde /16-netwerk als 172.16.200.1?

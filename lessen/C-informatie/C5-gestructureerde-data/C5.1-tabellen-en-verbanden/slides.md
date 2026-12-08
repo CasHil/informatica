@@ -37,7 +37,7 @@ print(leerlingen[1]["woonplaats"])
 
 <!--
 VOORKENNIS (0:00 tot 0:04). Ophalen uit D1.17: lijst van dictionaries, eerst de index, dan de sleutel.
-Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Daarna klik ik pas.
 Goed: B (Utrecht). Index 1 is de tweede dictionary, dus Noor. Wie A kiest, telt vanaf 1. Wie C kiest, pakt de waarde bij "voornaam" in plaats van bij "woonplaats". Wie D kiest, denkt dat "woonplaats" geen sleutel is.
 Loop de code regel voor regel na en zeg de waarden hardop: "Index 1 is de tweede dictionary. Daarin zoek ik de sleutel woonplaats." Wie fout antwoordt, kan nog niet traceren en haakt straks af bij de tabel.
 Mondelinge ophaalvraag uit C3.2 (een eerdere unit): "Je zet in een dictionary twee keer dezelfde sleutel. Wat gebeurt er?" Het tweede paar overschrijft het eerste, er blijft één paar over. Dat heb ik straks nodig bij de primaire sleutel. Wacht minstens drie seconden en kies de leerling met een naamstokje.
@@ -46,7 +46,7 @@ Zeg erna: "Zo'n lijst is vandaag ons onderwerp. Ze heet ook wel een tabel."
 
 ---
 
-# Na deze unit stel je een database vragen
+# Na deze unit kun je vragen stellen aan een database
 
 - C5.1: lezen hoe gegevens in tabellen staan
 - C5.2: een vraag stellen met SELECT en WHERE
@@ -78,7 +78,7 @@ Ik zeg nog niets over tabellen of sleutels. Loop rond: wie telt er 3? (cijfer 19
 clicks: 2
 ---
 
-# Zoveel regels, en wie vergeet er één?
+# Veel regels aanpassen: vergeet je er één?
 
 <script setup lang="ts">
 import { plat } from './schooldata'
@@ -97,9 +97,9 @@ const stappen = [
 <!--
 ONTDEKKEN (0:08 tot 0:11). Klik 1: de vier regels van Sam (de kolom woonplaats). Vraag: "Zat jouw antwoord erop?"
 Klik 2: ook de docent van wiskunde wisselt: 10 regels. Samen 14 aanpassingen.
-Vraag: "Wat gebeurt er als je er één vergeet?" Sam woont dan in Zeist én in Bunnik. De lijst spreekt zichzelf tegen.
+Vraag: "Wat gebeurt er als je er één vergeet?" Sam woont dan in Zeist én in Bunnik. De lijst klopt dan niet meer.
 Vraag: "Wat staat hier steeds opnieuw?" Laat ze zelf zeggen: de woonplaats van Sam en de docent van wiskunde, bij elk cijfer.
-De klas let op de regels die oplichten en op wat daar steeds hetzelfde is. Een leerling verklaart waarom een vergeten regel de lijst laat tegenspreken.
+De klas let op de regels die oplichten en op wat daar steeds hetzelfde is. Een leerling verklaart waarom een vergeten regel de lijst onjuist maakt.
 -->
 
 ---
@@ -203,14 +203,14 @@ Heeft minder dan 80% het goed, geef dan nog één voorbeeld op het bord: 3 rijen
 clicks: 3
 ---
 
-# Een primaire sleutel maakt elke rij anders
+# Een primaire sleutel maakt elke rij uniek
 
 <script setup lang="ts">
 import { leerlingen } from './schooldata'
 const stappen = [
   {},
   { kol: ['leerling_id'], zeg: 'leerling_id: elke waarde komt één keer voor. Dit is de primaire sleutel.' },
-  { kol: ['klas'], rij: [0, 2, 4, 6], zeg: 'klas: 4H staat vier keer. Hiermee zijn rijen niet uit elkaar te houden.' },
+  { kol: ['klas'], rij: [0, 2, 4, 6], zeg: 'klas: 4H staat vier keer. Daarmee kun je rijen niet van elkaar onderscheiden.' },
   { kol: ['voornaam'], zeg: 'voornaam: nu uniek, maar er kan een tweede Sam komen. Kies een nummer.' },
 ]
 </script>

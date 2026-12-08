@@ -116,7 +116,7 @@ Drie controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbord
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | 50 pakketten wegen: past het in de bakfiets? | A (haalbaar: 50 keer optellen) | 1 | Slide 3: wat moet je doen, en hoeveel stappen? Controleren is iets anders dan de beste kiezen |
 | 2 | 8 | 5 × 10⁹ stappen, 10⁹ per seconde: hoe lang? | C (5 s) | 2 | Op het bord 5 000 000 000 : 1 000 000 000 |
-| 3 | 9 | Welke slotzin hoort bij een eerlijk advies? | B (ik mat op drie kaarten; bij 20 adressen weet ik het niet) | 3 | Slide 6 klik 4 terug: "Wat moet Daan nog weten voor hij beslist?" |
+| 3 | 9 | Welke slotzin hoort bij een eerlijk advies? | B (ik heb op drie kaarten gemeten; bij 20 adressen weet ik het niet) | 3 | Slide 6 klik 4 terug: "Wat moet Daan nog weten voordat hij beslist?" |
 
 **Ik doe, wij doen, jij doet.** Ik doe: het advies voor Daan (slide 6). Wij doen: de controles en de ontdekking, waar de klas elke keer meedoet en ik de redenen laat zeggen. Jij doet: de eindopdracht.
 

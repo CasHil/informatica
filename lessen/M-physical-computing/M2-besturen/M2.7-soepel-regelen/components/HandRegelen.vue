@@ -74,7 +74,7 @@ const lijn = computed(() => reeks.value.map((p, i) => `${i ? 'L' : 'M'}${X(p.m).
         <b>{{ komma(nu.t) }} °C</b>
         <span>na {{ nu.m }} minuten</span>
       </div>
-      <p class="hr-vraag">Kies het vermogen voor de volgende 3 minuten</p>
+      <p class="hr-vraag">Kies het vermogen voor de volgende drie minuten</p>
       <div class="hr-knoppen">
         <button v-for="p in keuzes" :key="p" class="les-knop" :disabled="klaar" @click="kies(p)">{{ p }}%</button>
       </div>
@@ -82,7 +82,7 @@ const lijn = computed(() => reeks.value.map((p, i) => `${i ? 'L' : 'M'}${X(p.m).
         <button class="les-knop is-stil" :disabled="!gekozen.length" @click="terug">Terug</button>
         <button class="les-knop is-stil" @click="opnieuw">Opnieuw</button>
       </div>
-      <p v-if="klaar" class="hr-score">Gemiddeld {{ komma(afwijking) }} graden van het doel, laatste 15 minuten.</p>
+      <p v-if="klaar" class="hr-score">In de laatste 15 minuten wijk je gemiddeld {{ komma(afwijking) }} graden van het doel af.</p>
     </div>
   </div>
 </template>

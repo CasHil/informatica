@@ -148,7 +148,7 @@ Havo: opdracht 2 (4) en 3a en 3b (6), één minuut ruimte. Vwo: opdracht 3a en 3
 
 1. Waarom meer kernen in plaats van meer GHz? (doel 2; Moore gaf meer transistors, maar een hogere klok kost veel meer energie en dus warmte)
 2. Een taak voor veel kernen en een taak voor één kern. (doel 1; veel kernen: weerberekening, beeld bewerken; één kern: een lange reeks stappen die op elkaar bouwen)
-3. Chip met `MAAL` of zonder: voor- en nadeel. (doel 3; korter programma tegen een ingewikkelder chip of een langzamere instructie)
+3. Voor- en nadeel van een chip met `MAAL`. (doel 3; korter programma tegen een ingewikkelder chip of een langzamere instructie)
 4. Wat snap je nog niet helemaal?
 
 Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: goed … %, fout … %. Vraag 3: goed … %, fout … %. Is minder dan 80% goed bij vraag 1 of 2, dan begin ik K4.2 met een wisbordvraag over de drie vragen (grens, werk, instructies) bij één nieuw apparaat. Is minder dan 80% goed bij vraag 3, dan zet ik de klokslagen van `MAAL` (6 tegen 5) nog eens op het bord.

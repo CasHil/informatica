@@ -11,9 +11,9 @@ const n = computed(() => Math.min(2, $clicks.value ?? 0))
 const met = computed(() => n.value >= 1)
 
 const kolommen = computed(() => [
-  { naam: 'Café-wifi', ziet: met.value ? 'alleen onleesbaar verkeer naar de VPN-server' : 'met welke sites je praat', warm: !met.value },
-  { naam: 'Provider', ziet: met.value ? 'alleen onleesbaar verkeer naar de VPN-server' : 'met welke sites je praat', warm: !met.value },
-  { naam: met.value ? 'VPN-aanbieder' : '(geen VPN)', ziet: met.value ? 'met welke sites je praat' : '-', warm: met.value },
+  { naam: 'Café-wifi', ziet: met.value ? 'alleen onleesbaar verkeer naar de VPN-server' : 'met welke sites je verbinding maakt', warm: !met.value },
+  { naam: 'Provider', ziet: met.value ? 'alleen onleesbaar verkeer naar de VPN-server' : 'met welke sites je verbinding maakt', warm: !met.value },
+  { naam: met.value ? 'VPN-aanbieder' : '(geen VPN)', ziet: met.value ? 'met welke sites je verbinding maakt' : '-', warm: met.value },
   { naam: 'De site', ziet: met.value ? 'het adres van de VPN-server, niet het jouwe' : 'jouw adres', warm: false },
 ])
 </script>
@@ -29,7 +29,7 @@ const kolommen = computed(() => [
       </div>
     </div>
     <p class="tn-zin">
-      <template v-if="n === 0">Zonder VPN kijken de wifi en de provider mee naar met wie je praat.</template>
+      <template v-if="n === 0">Zonder VPN zien de wifi en de provider met welke sites je verbinding maakt.</template>
       <template v-else-if="n === 1">Met VPN loopt alles door één versleutelde tunnel naar de VPN-server.</template>
       <template v-else>Je vertrouwt nu de VPN-aanbieder in plaats van de wifi.</template>
     </p>

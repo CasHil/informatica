@@ -55,7 +55,7 @@ Loopt de les uit: sla de vwo-slide (13) over; vwo leest het voorbeeld bovenaan o
 - Goed antwoord: D (4).
 - Wie B (5) kiest, leest `<` als "kleiner dan of gelijk aan". Er staat een 5,5 in de tabel; die telt niet mee.
 - Wie C (24) kiest, vergeet dat `WHERE` rijen weghaalt.
-- Wie A (3) heeft een rij gemist. Tel samen op het werkblad: 4,5, 5,0, 4,0 en 5,0.
+- Wie A (3) heeft een rij overgeslagen. Tel samen op het werkblad: 4,5, 5,0, 4,0 en 5,0.
 
 - Tweede vraag, mondeling, uit D1.16: "In een dictionary `cijfers = {"Daan": 4.5, "Sam": 6.5}`, wat geeft `cijfers["Daan"]`?" Dat is 4.5: je zoekt op een sleutel, niet op een plek. Dat zoeken op een waarde heb ik straks nodig bij de partners. Wie "Daan" of een foutmelding zegt, zoekt nog niet op sleutel: ik laat de laatjes uit D1.16 nog eens zien.
 
@@ -70,7 +70,7 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 0 | 3, 4, 5 | Rijen met dezelfde sleutelwaarde horen bij elkaar (zelf ontdekt) | Nog geen SQL, nog geen woord JOIN |
 | 1 | 7 | `JOIN ... ON` koppelt twee tabellen | Een tweede JOIN, rijen zonder partner |
 | 2 | 9 | Een derde tabel: dezelfde JOIN nog een keer | Andere soorten JOIN |
-| 3 | 11, 12 | Een JOIN houdt alleen rijen met een partner | Havo: LEFT JOIN. Geen `NULL`, geen `IS NULL` in de uitleg |
+| 3 | 11, 12 | Na een JOIN blijven alleen rijen met een partner over | Havo: LEFT JOIN. Geen `NULL`, geen `IS NULL` in de uitleg |
 | 3 (vwo) | 13 | `LEFT JOIN` houdt alle rijen van de linkertabel | `RIGHT JOIN`, `FULL JOIN`, de naam `NULL` alleen als "leeg" |
 
 **Ontdekken (slide 3 tot en met 5, 8 minuten).**

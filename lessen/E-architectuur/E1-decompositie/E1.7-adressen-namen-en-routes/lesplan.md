@@ -170,7 +170,7 @@ Wie bij moment 4 of 5 fout had, werkt de eerste minuten met mij aan opdracht 1c 
 3. Kent een router de hele route? Leg uit. (doel 3; nee, alleen de volgende stap voor het begin van het adres)
 4. Wat snap je nog niet helemaal?
 
-Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: goed … %, fout … %. Vraag 3: "nee, alleen de volgende stap" … %, "ja" … %, anders … %. Wie "ja" schrijft, krijgt als huiswerk opdracht 1d. Is minder dan 80% goed bij vraag 3, dan stel ik aan het begin van E1.8 bij de ophaalvraag één extra mondelinge vraag: "Welk deel van het adres leest een router?" Slide 19 is de vooruitblik op E1.8: het pakketje is er, maar wat zegt de browser tegen de server?
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: goed … %, fout … %. Vraag 3: "nee, alleen de volgende stap" … %, "ja" … %, anders … %. Wie "ja" schrijft, krijgt als huiswerk opdracht 1d. Is bij vraag 3 minder dan 80% goed, dan stel ik aan het begin van E1.8 bij de ophaalvraag één extra mondelinge vraag: "Welk deel van het adres leest een router?" Slide 19 is de vooruitblik op E1.8: het pakketje is er, maar wat zegt de browser tegen de server?
 
 ## Differentiatie havo/vwo
 

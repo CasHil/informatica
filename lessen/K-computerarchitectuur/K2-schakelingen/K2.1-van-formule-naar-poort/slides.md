@@ -28,10 +28,10 @@ Schrijf de letter op je wisbordje.
 <Keuze :opties="['NOT A AND NOT B', 'A OR B', 'NOT A AND B', 'NOT A OR NOT B']" :goed="3" />
 
 <!--
-VOORKENNIS (0:00 tot 0:02). Ophalen uit K1.2: De Morgan. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+VOORKENNIS (0:00 tot 0:02). Ophalen uit K1.2: De Morgan. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed: D. NOT gaat naar binnen en AND wordt OR.
 Wie A kiest, laat de AND staan (de fout uit het zoekspel van K1.2). Wie B kiest, haalt het NOT weg. Wie C kiest, ontkent maar één variabele.
-Zeg erbij: "Een kortere formule is een kleinere schakeling. Vandaag zien we waarom: elke operator is een onderdeel van een chip."
+Ik zeg erbij: "Een kortere formule is een kleinere schakeling. Vandaag zien we waarom: elke operator is een onderdeel van een chip."
 Tweede vraag mondeling, uit C4.1 (andere unit): "Hoeveel verschillende getallen kun je met drie bits maken?" (acht). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Ik heb dit straks nodig bij de acht standen van drie schakelaars.
 -->
 
@@ -59,8 +59,8 @@ Voorspel eerst: schrijf op werkblad opdracht 1a bij welke standen de lamp brandt
 
 <!--
 ONTDEKKEN (0:03 tot 0:07). Bedien deze slide in het venster dat de klas ziet; een klik op een schakelaar zet hem om. De kring is interactief en hangt niet aan het kliknummer.
-Eerst alleen kijken, niet klikken: "Stroom gaat rond: batterij, schakelaar A, schakelaar B, lamp, terug. Wanneer brandt de lamp?" De leerlingen vullen de tabel van opdracht 1a eerst in op papier (voorspellen), dan test ik elke stand en kijk ik wie goed zat.
-Zeg waarop de klas let: bij welke standen brandt de lamp? Vraag: "Welke operator uit K1.1 is dit?" Laat een leerling verklaren: AND, want beide schakelaars moeten dicht zijn.
+Eerst kijken we alleen en klik ik nog niet: "Stroom gaat rond: batterij, schakelaar A, schakelaar B, lamp, terug. Wanneer brandt de lamp?" De leerlingen vullen de tabel van opdracht 1a eerst in op papier (voorspellen), dan test ik elke stand en kijk ik wie goed zat.
+Ik zeg waarop de klas let: bij welke standen brandt de lamp? Ik vraag: "Welke operator uit K1.1 is dit?" Een leerling legt uit: AND, want beide schakelaars moeten dicht zijn.
 Het logboek rechts vult zich met de standen die ik probeer.
 -->
 
@@ -73,9 +73,9 @@ Voorspel weer eerst: opdracht 1b.
 <Kring soort="parallel" />
 
 <!--
-ONTDEKKEN (0:07 tot 0:10). Zelfde werkwijze. De stroom kan nu twee wegen nemen. Voorspellen op papier, dan testen. De klas let op de standen waarbij de lamp brandt; een leerling verklaart waarom het OR is.
-Vraag: "Welke operator is dit?" OR. Let op de laatste stand 1 1: lamp brandt, want één weg is genoeg.
-Vraag door: "En NOT? Kun je dat met een gewone schakelaar maken?" Een schakelaar die dicht is als de ingang 0 is: dat is lastig met een draaiend metaal. Een transistor kan dat wel (zie volgende slides). Ik laat het daarbij.
+ONTDEKKEN (0:07 tot 0:10). Dezelfde werkwijze. De stroom kan nu twee wegen nemen. Voorspellen op papier, dan testen. De klas let op de standen waarbij de lamp brandt; een leerling legt uit waarom het OR is.
+Ik vraag: "Welke operator is dit?" OR. Bij de laatste stand 1 1 brandt de lamp, want één weg is genoeg.
+Ik vraag door: "En NOT? Kun je dat met een gewone schakelaar maken?" Een schakelaar die dicht is als de ingang 0 is: dat is lastig te maken met een gewone schakelaar van metaal. Een transistor kan dat wel (zie volgende slides). Ik laat het daarbij.
 -->
 
 ---
@@ -127,8 +127,8 @@ clicks: 3
 <!--
 UITLEG stap 2 (0:12 tot 0:14). Eén nieuw idee: de tekening. Eén klik per poort. Links de ingangen, rechts de uitgang.
 AND heeft een rechte rug, OR een gebogen rug met punt. NOT is een driehoek met een rondje: het rondje betekent "omdraaien".
-Eerst voorspellen: "Wat denk je dat het rondje betekent?" (omdraaien). Het rondje komt straks terug.
-Zeg: "De naam in het blokje hoort er niet altijd bij; in een echte schakeling zie je alleen de vorm. Bij ons staat de naam erbij."
+Eerst laat ik de klas voorspellen: "Wat denk je dat het rondje betekent?" (omdraaien). Het rondje komt straks terug.
+Ik zeg: "De naam in het blokje hoort er niet altijd bij; in een echte schakeling zie je alleen de vorm. Bij ons staat de naam erbij."
 -->
 
 ---
@@ -143,8 +143,8 @@ clicks: 1
 
 <!--
 CONTROLE 1 (0:14 tot 0:15). Doel 1. Wisbordjes. De poort heeft een gebogen rug en geen rondje.
-Goed: C (OR). Wie A kiest, verwart de gebogen rug met de rechte; kijk naar de ingangen: AND is rechter van achteren. Wie B kiest, ziet een rondje dat er niet is. Wie D kiest, heeft de vormen nog niet gekoppeld.
-Mondeling daarna: "Teken in de lucht de poort van NOT." Minder dan 80% goed: slide 8 nog eens, maar nu eerst raden.
+Goed: C (OR). Wie A kiest, verwart de gebogen rug met de rechte; kijk naar de ingangen: AND heeft een rechte achterkant. Wie B kiest, ziet een rondje dat er niet is. Wie D kiest, heeft de vormen nog niet gekoppeld.
+Daarna vraag ik mondeling: "Teken in de lucht de poort van NOT." Heeft minder dan 80% het goed, dan laat ik slide 8 nog eens zien, maar dan laat ik de klas eerst raden.
 -->
 
 ---
@@ -171,7 +171,7 @@ Klik 1: "Welke poort kan ik nu uitrekenen? De OR: zijn beide ingangen bekend? Ja
 Klik 2: "De NOT heeft maar C nodig. C is 1, NOT draait om: 0."
 Klik 3: "De AND moet wachten tot de OR en de NOT klaar zijn. Nu zijn ze allebei bekend: 1 en 0. AND geeft 0. De lamp blijft uit."
 Regel: een poort kun je pas uitrekenen als al zijn ingangen bekend zijn. Dus van links naar rechts.
-Voorspel voor klik 1: "Welke draad wordt geel?" Laat de klas antwoorden voor je klikt. De klas let op welke draad geel wordt; een leerling verklaart waarom de AND moet wachten.
+Vóór klik 1 laat ik de klas voorspellen: "Welke draad wordt geel?" Ik laat ze antwoorden voordat ik klik. De klas let op welke draad geel wordt; een leerling legt uit waarom de AND moet wachten.
 -->
 
 ---
@@ -189,10 +189,10 @@ clicks: 1
 <Keuze :opties="['OR 1, NOT 1: lamp aan', 'OR 1, NOT 0: lamp uit', 'OR 0, NOT 1: lamp uit', 'OR 0, NOT 0: lamp uit']" :goed="0" />
 
 <!--
-CONTROLE 2 (0:19 tot 0:21). Doel 2. Wisbordjes: schrijf de letter, dan klikken: de draden kleuren.
+CONTROLE 2 (0:19 tot 0:21). Doel 2. Wisbordjes: de klas schrijft de letter op, daarna klik ik en kleuren de draden.
 Goed: A. OR(1, 0) is 1. NOT 0 is 1. AND(1, 1) is 1: lamp aan.
-Wie B kiest, draait de NOT niet om (NOT 0 is 1, niet 0). Wie C kiest, rekent OR(1, 0) als 0: dat is het misverstand uit K1.1 dat OR 1 geeft bij ten minste één 1. Wie D rekent alles fout: terug naar de voorgaande slide.
-Minder dan 80% goed: de klas rekent de kolom van de schakeling door met het logboek van een eerdere schakelaarsstand; kies bijvoorbeeld A = 0, B = 0, C = 0.
+Wie B kiest, draait de NOT niet om (NOT 0 is 1, niet 0). Wie C kiest, rekent OR(1, 0) als 0. Dan weet die leerling nog niet dat OR 1 geeft zodra minstens één ingang 1 is (K1.1). Wie D rekent alles fout: dan ga ik terug naar de vorige slide.
+Heeft minder dan 80% het goed, dan rekent de klas de schakeling nog eens door met een andere schakelaarsstand, bijvoorbeeld A = 0, B = 0, C = 0.
 -->
 
 ---
@@ -211,16 +211,16 @@ clicks: 3
   'Elke letter wordt een schakelaar.',
   'Eerst het haakje: A AND B wordt een AND-poort.',
   'NOT C wordt een NOT-poort.',
-  'Het laatste teken, OR, voegt de twee samen. Daarna de lamp.',
+  'De laatste operator, OR, voegt de twee samen. Daarna komt de lamp.',
 ]" />
 
 <!--
-VOORDOEN (0:21 tot 0:25). Doel 3. Voor je klikt, voorspelt de klas: "Hoeveel poorten komen er? Hoeveel operatoren staan er?" (drie, drie). Eén operator, één poort.
+VOORDOEN (0:21 tot 0:25). Doel 3. Voordat ik klik, voorspelt de klas: "Hoeveel poorten komen er? Hoeveel operatoren staan er?" (drie, drie). Eén operator, één poort.
 Klik 0: "Eerst de letters. Elke letter is een schakelaar: A, B, C."
 Klik 1: "Welk deel moet eerst? Het haakje. A AND B is één AND-poort met de schakelaars A en B als ingang."
 Klik 2: "NOT C: een NOT-poort met C als ingang."
-Klik 3: "Wat blijft over? De OR tussen de haakjes en NOT C. De OR-poort krijgt de uitgangen van de twee andere poorten als ingang. Het laatste dat ik uitreken, is de lamp."
-Regel: je bouwt van binnen naar buiten, zoals je een formule uitrekent. De laatste operator in de formule is de laatste poort voor de lamp. De klas let op het aantal poorten; een leerling verklaart waarom de OR als laatste komt.
+Klik 3: "Wat blijft over? De OR tussen de haakjes en NOT C. De OR-poort krijgt de uitgangen van de twee andere poorten als ingang. Als laatste komt de lamp."
+Regel: je bouwt van binnen naar buiten, zoals je een formule uitrekent. De laatste operator in de formule is de laatste poort voor de lamp. De klas let op het aantal poorten; een leerling legt uit waarom de OR als laatste komt.
 -->
 
 ---
@@ -240,8 +240,8 @@ clicks: 1
 <!--
 CONTROLE 3 (0:25 tot 0:27). Doel 3, de andere richting. Wisbordjes. Werk van links naar rechts: NOT B, daarna AND met A, daarna OR met C.
 Goed: B. De NOT hoort alleen bij B, de AND heeft A en NOT B, de OR heeft de uitgang van de AND en C.
-Wie A kiest, zet de NOT om een OR heen die er niet is. Wie C kiest, haalt de OR naar binnen: kijk waar C heen gaat (naar de laatste poort). Wie D plaatst de NOT om de hele AND.
-Minder dan 80% goed: samen per poort een stukje formule opschrijven.
+Wie A kiest, zet de NOT om een OR heen die er niet is. Wie C kiest, zet de OR te ver naar binnen: C gaat naar de laatste poort. Wie D zet de NOT om de hele AND.
+Heeft minder dan 80% het goed, dan schrijven we samen per poort een stukje formule op.
 -->
 
 ---
@@ -264,7 +264,7 @@ Werkblad opdracht 2. Daarna testen we jullie tekening.
 
 <!--
 BEGELEIDE INOEFENING (0:27 tot 0:31). Ik doe, wij doen, jij doet, op werkblad opdracht 2.
-Ik doe (1 min): opdracht 2a, NOT (A AND B), op het bord: één AND-poort, één NOT-poort erachter. Zeg: "Eén operator, één poort. NOT staat voor het haakje, dus de NOT-poort komt achter de AND."
+Ik doe (1 min): opdracht 2a, NOT (A AND B), op het bord: één AND-poort, één NOT-poort erachter. Ik zeg: "Eén operator, één poort. NOT staat voor het haakje, dus de NOT-poort komt achter de AND."
 Wij doen (1 min): 2b, A OR NOT B, de klas zegt waar elke poort heen gaat.
 Jij doet (2 min): 2c, A AND (B OR NOT C), alleen op papier. Na de klik laat ik de schakeling op het scherm zien; de schakelaars zijn aan te klikken (bedien in het venster dat de klas ziet). Ze controleren hun eigen tekening: A = 1, B = 0, C = 1 geeft lamp 0; A = 1, B = 0, C = 0 geeft lamp 1.
 -->
@@ -280,20 +280,20 @@ Elke operator wordt één poort.
 <Keuze :opties="['3', '4', '5', '6']" :goed="2" />
 
 <!--
-CONTROLE 4 (0:31 tot 0:33). Doel 3. Wisbordjes. Tel de operatoren: OR, NOT, NOT, OR, AND. Dat zijn er vijf.
+CONTROLE 4 (0:31 tot 0:33). Doel 3. Wisbordjes. De operatoren zijn OR, NOT, NOT, OR en AND. Dat zijn er vijf.
 Goed: C (5). Wie A kiest, telt de haakjes of het aantal letters. Wie B kiest, telt de twee NOT's als één (je mag een NOT delen, maar dat doen we hier niet). Wie D telt de lamp als poort mee.
-Zeg: "Dit is de formule van opdracht 4b uit K1.1: 1 als precies één van A en B 1 is. Vijf poorten voor zoiets kleins. Zou het met minder kunnen?" (in K2.2 komt dit terug).
-Pas bij ongeveer 80% goed start het zelfstandig werken. Minder: 2c klassikaal nogmaals, met de poorten genummerd.
+Ik zeg: "Dit is de formule van opdracht 4b uit K1.1: 1 als precies één van A en B 1 is. Vijf poorten voor zoiets kleins. Zou het met minder kunnen?" (in K2.2 komt dit terug).
+Het zelfstandig werken begint pas als ongeveer 80% het goed heeft. Is het minder, dan doen we 2c nog een keer klassikaal, met de poorten genummerd.
 -->
 
 ---
 
-# Nu jij: werk alleen verder op het werkblad
+# Werk nu zelf verder op het werkblad
 
 - Havo: opdracht 3, 4a en 5a
 - Vwo: opdracht 4, 5 en 6
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Hulpkaart, dan je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -306,7 +306,7 @@ Klaar? Opdracht 7. Ik kijk mee.
 <!--
 ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 4 goed ging.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
-Wie bij controle 4 onder de balk zat, werkt eerst met mij aan opdracht 3 (havo) of 4a (vwo). Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Wie bij controle 4 onder de 80% zat, werkt eerst met mij aan opdracht 3 (havo) of 4a (vwo). Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Havo: opdracht 3 (4 minuten, draden doorrekenen), 4a (3 minuten), 5a (4 minuten). Vwo: 4 (5 minuten), 5 (4 minuten), 6 (6 minuten; 6d mag huiswerk worden).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 7 is huiswerk (computer).
 Huiswerk: havo ongeveer 20 minuten (4b en 7), vwo ongeveer 15 minuten (7 en wat nog niet af is).
@@ -314,17 +314,17 @@ Huiswerk: havo ongeveer 20 minuten (4b en 7), vwo ongeveer 15 minuten (7 en wat 
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Teken de poort voor NOT en de poort voor AND
 2. Teken `NOT A OR B` als schakeling
 3. Wat snap je nog niet helemaal?
 
 <!--
-EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Antwoorden: 1 (doel 1): driehoek met rondje, en een poort met rechte rug en twee ingangen. 2 (doel 3): een NOT-poort op A en daarna een OR-poort met de uitgang van de NOT en B. De schakeling heeft twee poorten.
 Doel 2 is gecontroleerd bij controle 2 en in opdracht 3.
-Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik K2.2 met één schakeling doorrekenen.
+Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 2 goed, dan begin ik K2.2 met het doorrekenen van één schakeling.
 -->
 
 ---

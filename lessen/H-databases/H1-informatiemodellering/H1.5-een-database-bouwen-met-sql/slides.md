@@ -14,8 +14,8 @@ Een database bouwen met SQL
 
 <!--
 Les H1.5. Vorige les: H1.4 (dubbele gegevens voorkomen). Volgende les: H1.6 (regels bewaken: sleutels en beperkingen).
-Klaarleggen: computers met Python (bijvoorbeeld Thonny) en per leerling de bestanden bouw.py, leden_rest.sql, boeken_rest.sql en uitleningen_rijen.sql in één map. Werkblad H1.5, wisbordjes, exit-tickets.
-Test bouw.py van tevoren op één computer: `python3 bouw.py` moet "Typ SQL" tonen. Staan er al een bieb.db in de map, dan kunnen leerlingen `nieuw` typen.
+Ik leg klaar: computers met Python (bijvoorbeeld Thonny) en per leerling de bestanden bouw.py, leden_rest.sql, boeken_rest.sql en uitleningen_rijen.sql in één map. Werkblad H1.5, wisbordjes, exit-tickets.
+Ik test bouw.py van tevoren op één computer: `python3 bouw.py` moet "Typ SQL" tonen. Staat er al een bieb.db in de map, dan kunnen leerlingen `nieuw` typen.
 Alle namen, titels en gegevens zijn verzonnen.
 -->
 
@@ -36,11 +36,11 @@ JOIN leerlingen
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit C5.4: JOIN en ON. Vandaag bouwen we de tabellen waar die JOIN straks op werkt.
-Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna klikken.
+Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed: B. ON zegt welke rij bij welke rij hoort, via de verwijzing en de primaire sleutel.
 Wie A kiest, verwart ON met SELECT. Wie C kiest, verwart het met ORDER BY. Wie D kiest, verwart het met COUNT(*).
-Tweede vraag mondeling, uit C5.1: "Wat is een primaire sleutel?" (een kolom die voor elke rij anders is). Ik heb dat straks nodig bij PRIMARY KEY. Wie het niet weet, kent het begrip nog niet: laat de tabel van slide 3 zien en vraag welke kolom nooit twee keer hetzelfde heeft.
-Zeg erna: "In C5 stonden de tabellen er al. Vandaag bouwen jullie ze zelf, met de tabellen die jullie in H1.4 hebben bedacht."
+Tweede vraag mondeling, uit C5.1: "Wat is een primaire sleutel?" (een kolom die voor elke rij anders is). Ik heb dat straks nodig bij PRIMARY KEY. Weet iemand het niet, dan kent die leerling het begrip nog niet. Ik laat dan de tabel van slide 3 zien en vraag welke kolom nooit twee keer hetzelfde heeft.
+Daarna zeg ik: "In C5 stonden de tabellen er al. Vandaag bouwen jullie ze zelf, met de tabellen die jullie in H1.4 hebben bedacht."
 -->
 
 ---
@@ -57,9 +57,9 @@ Schrijf op wat de computer moet doen om deze tabel te maken.
 
 <!--
 ONTDEKKEN (0:03 tot 0:07). Werkblad opdracht 1, in tweetallen, twee minuten schrijven. De computer weet niets: geen tabel, geen kolommen.
-Zeg: "Jullie schrijven stappen op, in gewone woorden. Eén regel per stap. Wat moet de computer eerst weten?"
-Loop rond. Noem nog niets over CREATE of INSERT. Vragen die helpen: "Weet de computer al dat er een tabel leden is?" "Weet hij dat naam tekst is en lid_id een getal?"
-Laat twee tweetallen voorlezen. Bijna altijd staat er: eerst de tabel met zijn kolommen, dan de rijen. Als iemand "kolomtypes" noemt: noteer dat.
+Ik zeg: "Jullie schrijven stappen op, in gewone woorden. Eén regel per stap. Wat moet de computer eerst weten?"
+Ik loop rond en noem nog niets over CREATE of INSERT. Vragen die helpen: "Weet de computer al dat er een tabel leden is?" "Weet hij dat naam tekst is en lid_id een getal?"
+Ik laat twee tweetallen voorlezen. Bijna altijd staat er: eerst de tabel met zijn kolommen, dan de rijen. Noemt iemand "kolomtypes", dan noteer ik dat.
 -->
 
 ---
@@ -75,12 +75,12 @@ import { ontdek } from './sql'
 <SqlSpoor :stappen="ontdek" />
 
 <!--
-ONTDEKKEN (0:07 tot 0:10). Eerst voorspellen: "Straks klik ik op de eerste regel. Wat staat er dan rechts? Een tabel met rijen? Een lege tabel? Niets?" Hand op voor elke mogelijkheid.
-De klas let op wat er rechts verandert bij elke regel (is er een tabel, staan er rijen in?). Een leerling verklaart waarom de tabel na klik 1 er wel is maar leeg.
-Klik 1: CREATE TABLE. De tabel bestaat, de kolommen en hun types staan er (grijs onder de naam), maar er staat geen rij in. Vraag: "Wat is de computer nu aan het weten gekomen?" De vorm van de tabel.
+ONTDEKKEN (0:07 tot 0:10). De klas voorspelt eerst: "Straks klik ik op de eerste regel. Wat staat er dan rechts? Een tabel met rijen? Een lege tabel? Niets?" Voor elke mogelijkheid steken de leerlingen een hand op.
+De klas let op wat er rechts verandert bij elke regel (is er een tabel, staan er rijen in?). Een leerling legt uit waarom de tabel na klik 1 er wel is, maar leeg.
+Klik 1: CREATE TABLE. De tabel bestaat, de kolommen en hun types staan er (grijs onder de naam), maar er staat geen rij in. Ik vraag: "Wat weet de computer nu?" De vorm van de tabel.
 Klik 2: de eerste rij erbij. Klik 3: de tweede.
-Vraag: "Hoe vergelijkt dit met jullie stappen?" Waarschijnlijk: eerst de tabel, dan de rijen. Dat klopt.
-Zeg de tweede ontdekking hardop: "De computer wil van elke kolom weten welke soort waarde erin komt. TEXT voor tekst, INTEGER voor hele getallen."
+Ik vraag: "Hoe verhoudt dit zich tot jullie stappen?" Waarschijnlijk: eerst de tabel, dan de rijen. Dat klopt.
+De tweede ontdekking zeg ik hardop: "De computer wil van elke kolom weten welke soort waarde erin komt. TEXT voor tekst, INTEGER voor hele getallen."
 -->
 
 ---
@@ -91,8 +91,8 @@ build: words
 # Eerst de <Marker>structuur</Marker>, dan de gegevens
 
 <!--
-ONTDEKKEN (0:10). Dit hadden jullie zelf al opgeschreven. Eén opdracht zet de structuur (kolommen met type), een andere opdracht zet gegevens (rijen).
-Zeg: "Vandaag leren jullie beide opdrachten."
+ONTDEKKEN (0:10). Dit hadden de leerlingen zelf al opgeschreven. Eén opdracht zet de structuur (kolommen met type), een andere opdracht zet gegevens (rijen).
+Ik zeg: "Vandaag leren jullie beide opdrachten."
 -->
 
 ---
@@ -110,7 +110,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:10 tot 0:11). Bewust na de ontdekking.
+DOELEN (0:10 tot 0:11). De doelen komen bewust na de ontdekking.
 Waarom dit ertoe doet: een model op papier is nog geen database. Met SQL maak je er een die vragen kan beantwoorden. Het is ook de controle op wat je in H1.4 hebt bedacht: komt dezelfde informatie uit je tabellen terug?
 Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij de controlemomenten en het exit-ticket op terug.
 Doel 1 controleren we bij controle 1, doel 2 bij controle 2 en 3, doel 3 bij controle 4 en in het exit-ticket.
@@ -137,11 +137,11 @@ CREATE TABLE leden (
 | REAL | kommagetallen |
 
 <!--
-UITLEG stap 1 (0:11 tot 0:14). Eén nieuw idee: CREATE TABLE met kolommen en types. Klik 1 tot 3 door de regels.
-Klik 0: regel 1: "De tabel heet leden." Klik 1: regel 2: "Eerst de naam van de kolom, dan het type. lid_id is een heel getal. PRIMARY KEY: de kolom die voor elke rij anders is, die kennen jullie uit C5.1." Klik 2: regel 3 en 4: "Zelfde patroon: naam, dan type. Tussen de kolommen een komma, na de laatste niet." Klik 3: alles.
+UITLEG stap 1 (0:11 tot 0:14). Eén nieuw idee: CREATE TABLE met kolommen en types. Ik loop met de klikken door de regels.
+Klik 0, regel 1: "De tabel heet leden." Klik 1, regel 2: "Eerst de naam van de kolom, dan het type. lid_id is een heel getal. PRIMARY KEY: de kolom die voor elke rij anders is, die kennen jullie uit C5.1." Klik 2, regel 3 en 4: "Hetzelfde patroon: naam, dan type. Tussen de kolommen een komma, na de laatste niet." Klik 3: alles.
 Types: een datum bewaren we als TEXT, in de vorm 2026-09-07 (zoals in C5.1: dan sorteert het goed). REAL is voor kommagetallen: een prijs 9.5.
-Wat er bewust niet bij komt: wat PRIMARY KEY precies afdwingt, en REFERENCES voor een verwijzing. Dat is H1.6. Een kolom die naar een andere tabel wijst, schrijf je nu als gewone INTEGER.
-Hoofdletters: SQL let er niet op, maar we schrijven de woorden van SQL met hoofdletters, en onze eigen namen met kleine letters.
+Wat PRIMARY KEY precies afdwingt en REFERENCES voor een verwijzing komen niet aan bod. Dat is H1.6. Een kolom die naar een andere tabel wijst, schrijf je nu als gewone INTEGER.
+Hoofdletters maken voor SQL niet uit, maar wij schrijven de woorden van SQL met hoofdletters en onze eigen namen met kleine letters.
 -->
 
 ---
@@ -153,10 +153,10 @@ clicks: 1
 <Keuze :opties="['CREATE TABLE klassen (klas TEXT PRIMARY KEY mentor TEXT);', 'CREATE klassen (klas TEXT PRIMARY KEY, mentor TEXT);', 'CREATE TABLE klassen (klas TEXT PRIMARY KEY, mentor TEXT);', 'CREATE TABLE klassen (klas PRIMARY KEY TEXT, mentor TEXT);']" :goed="2" />
 
 <!--
-CONTROLE 1 (0:14 tot 0:15). Doel 1. Kolommen: klas (tekst, sleutel) en mentor (tekst). Wisbordjes, tegelijk omhoog. Daarna klikken.
+CONTROLE 1 (0:14 tot 0:15). Doel 1. Kolommen: klas (tekst, sleutel) en mentor (tekst). De klas houdt de wisbordjes tegelijk omhoog. Daarna klik ik.
 Goed: C.
-Wie A kiest, vergeet de komma tussen de kolommen. Wie B kiest, vergeet het woord TABLE. Wie D kiest, zet het type vóór de naam van de kolom: eerst de naam, dan het type (PRIMARY KEY volgt het type).
-Minder dan 80% goed: slide 7 terug, regel 2 en 3: "Naam, type. Naam, type." De klas zegt het hardop mee.
+Wie A kiest, vergeet de komma tussen de kolommen. Wie B kiest, vergeet het woord TABLE. Wie D kiest, zet het type vóór de naam van de kolom. Het moet eerst de naam zijn en dan het type (PRIMARY KEY volgt het type).
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 7, regel 2 en 3: "Naam, type. Naam, type." De klas zegt het hardop mee.
 -->
 
 ---
@@ -176,8 +176,8 @@ VALUES (1, 'Sam', '4H');
 
 <!--
 UITLEG stap 2 (0:15 tot 0:18). Eén nieuw idee: INSERT INTO met een lijst kolommen en een lijst waarden. Eén opdracht is één rij.
-Klik 0: regel 1: "In welke tabel, en welke kolommen vul ik?" Klik 1: regel 2: "De waarden, in dezelfde volgorde: lid_id is 1, naam is 'Sam', klas is '4H'." Klik 2: alles.
-Zeg: "Telt het aantal kolommen op regel 1 en het aantal waarden op regel 2? Dat moet gelijk zijn."
+Klik 0, regel 1: "In welke tabel, en welke kolommen vul ik?" Klik 1, regel 2: "De waarden, in dezelfde volgorde: lid_id is 1, naam is 'Sam', klas is '4H'." Klik 2: alles.
+Ik zeg: "Tel het aantal kolommen op regel 1 en het aantal waarden op regel 2. Die moeten gelijk zijn."
 Tekst met enkele aanhalingstekens: in C5.2 zagen jullie dat al bij WHERE klas = '4H'. Het getal 1 staat zonder.
 Bewust niet erbij: meer rijen in één INSERT, UPDATE en DELETE (vwo-opdracht 5 laat UPDATE zien).
 -->
@@ -193,10 +193,10 @@ boeken(boek_id, titel, schrijver)
 <Keuze :opties="['INSERT INTO boeken (boek_id, titel, schrijver) VALUES (1, De Gouden Kaart, Mila Vos);', 'INSERT INTO boeken (boek_id, titel, schrijver) VALUES (1, \'De Gouden Kaart\', \'Mila Vos\');', 'INSERT INTO boeken (boek_id, titel, schrijver) VALUES (1, \'De Gouden Kaart\');', 'INSERT boeken (boek_id, titel, schrijver) VALUES (1, \'De Gouden Kaart\', \'Mila Vos\');']" :goed="1" />
 
 <!--
-CONTROLE 2 (0:18 tot 0:19). Doel 2. Wisbordjes. Daarna klikken.
+CONTROLE 2 (0:18 tot 0:19). Doel 2. De klas gebruikt de wisbordjes. Daarna klik ik.
 Goed: B.
 Wie A kiest, vergeet de aanhalingstekens om tekst. Wie C kiest, geeft twee waarden voor drie kolommen. Wie D kiest, vergeet het woord INTO.
-Minder dan 80% goed: slide 9 terug en de twee tellingen doen: "Drie kolommen, dus drie waarden."
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 9 en doen we de twee tellingen: "Drie kolommen, dus drie waarden."
 -->
 
 ---
@@ -212,11 +212,11 @@ import { fouten } from './sql'
 <SqlSpoor :stappen="fouten" />
 
 <!--
-UITLEG stap 3 (0:19 tot 0:21). Eén nieuw idee: een foutmelding vertelt wat ontbreekt of niet klopt. Eerst voorspellen bij elke klik: "Gaat dit goed? Wat meldt de computer?" De klas let op welk woord in de melding de oorzaak noemt (table, values). Een leerling verklaart waarom de melding bij klik 3 over waarden gaat.
-Klik 1: INSERT in leden, maar leden bestaat niet. Melding: no such table: leden. "Die tabel is er niet, of ik typ een andere naam." Klik 2: CREATE TABLE leden: nu bestaat hij.
-Klik 3: INSERT met twee waarden voor drie kolommen. Melding: 2 values for 3 columns. "Tel de kolommen en de waarden." Klik 4: nu klopt het: de rij staat erin.
-Een INSERT zonder lijst kolommen geeft een andere tekst bij dezelfde fout (table leden has 3 columns but 2 values were supplied). De oorzaak is gelijk.
-Lees de melding altijd van voren naar achteren: welke tabel, welke kolom?
+UITLEG stap 3 (0:19 tot 0:21). Eén nieuw idee: een foutmelding vertelt wat ontbreekt of niet klopt. Bij elke klik voorspelt de klas eerst: "Gaat dit goed? Wat meldt de computer?" De klas let op welk woord in de melding de oorzaak noemt (table, values). Een leerling legt uit waarom de melding bij klik 3 over waarden gaat.
+Klik 1: INSERT in leden, maar leden bestaat niet. Melding: no such table: leden. "Die tabel is er niet, of ik heb een andere naam getypt." Klik 2: CREATE TABLE leden: nu bestaat hij.
+Klik 3: INSERT met twee waarden voor drie kolommen. Melding: 2 values for 3 columns. "Tel de kolommen en de waarden." Klik 4: nu klopt het en de rij staat erin.
+Een INSERT zonder lijst kolommen geeft bij dezelfde fout een andere tekst (table leden has 3 columns but 2 values were supplied). De oorzaak is gelijk.
+Ik zeg erbij dat je de melding altijd van voren naar achteren leest: welke tabel, welke kolom?
 -->
 
 ---
@@ -228,10 +228,10 @@ clicks: 1
 <Keuze :opties="['Een kolom heet anders', 'Je gaf te weinig waarden', 'Een waarde mist aanhalingstekens', 'De tabel boeken bestaat nog niet, of heet anders']" :goed="3" />
 
 <!--
-CONTROLE 3 (0:21 tot 0:22). Doel 2 (de INSERT lezen en herstellen). Wisbordjes. Daarna klikken.
-Goed: D. Bij een tabel die ontbreekt, maak je eerst met CREATE TABLE de tabel, of je verbetert de naam.
-Wie A kiest, leest "table" niet: een kolom zou "no such column" melden. Wie B kiest, haalt de melding van "2 values for 3 columns" erbij. Wie C kiest, vergeet dat een tekst zonder aanhalingstekens als kolomnaam wordt gelezen ("no such column").
-Minder dan 80% goed: slide 11 terug, klik 1 en 3, en laat de klas het verschil zeggen: "table" of "columns" in de melding.
+CONTROLE 3 (0:21 tot 0:22). Doel 2 (de INSERT lezen en herstellen). De klas gebruikt de wisbordjes. Daarna klik ik.
+Goed: D. Ontbreekt de tabel, dan maak je eerst de tabel met CREATE TABLE, of je verbetert de naam.
+Wie A kiest, leest "table" niet: een kolom zou "no such column" melden. Wie B kiest, haalt de melding "2 values for 3 columns" erbij. Wie C kiest, vergeet dat tekst zonder aanhalingstekens als kolomnaam wordt gelezen ("no such column").
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 11, klik 1 en 3, en laat ik de klas het verschil zeggen: "table" of "columns" in de melding.
 -->
 
 ---
@@ -247,12 +247,12 @@ import { voordoen } from './sql'
 <SqlSpoor :stappen="voordoen" />
 
 <!--
-VOORDOEN (0:22 tot 0:26). Hardop denken, één klik per stap. Ik loop de code regel voor regel na en noem de waarden hardop. Haken leerlingen af, ga dan terug naar de tabel op papier uit H1.4. Boeken(boek_id, titel, schrijver) uit H1.4.
+VOORDOEN (0:22 tot 0:26). Ik denk hardop, met één stap per klik. Ik loop de code regel voor regel na en noem de waarden hardop. Haken leerlingen af, dan ga ik terug naar de tabel op papier uit H1.4: boeken(boek_id, titel, schrijver).
 Klik 1: "Eerst de structuur. De tabel heet boeken. Kolom 1: boek_id, een heel getal, en de sleutel. Kolom 2: titel, tekst. Kolom 3: schrijver, tekst. Komma's tussen de kolommen, geen komma na de laatste. Puntkomma aan het eind."
 Klik 2: "Nu een rij. Drie kolommen, dus drie waarden. 1 zonder aanhalingstekens. De titel is tekst, dus met enkele aanhalingstekens. De schrijver ook."
 Klik 3: "Nog een rij. Ik tel weer: drie kolommen, drie waarden."
 Klik 4: "Nu controleer ik: SELECT * FROM boeken. Twee rijen, zoals ik wilde." (De uitkomst staat onder de code.)
-Zeg: "Ik controleer na elke tabel. Dan weet ik zeker dat de structuur klopt voordat ik doorga."
+Ik zeg: "Ik controleer na elke tabel. Dan weet ik zeker dat de structuur klopt voordat ik doorga."
 -->
 
 ---
@@ -268,12 +268,12 @@ import { check } from './sql'
 <SqlSpoor :stappen="check" een />
 
 <!--
-UITLEG stap 4 (0:26 tot 0:28). Eén nieuw idee: de controle uit H1.4, nu met SQL. Vier tabellen JOINen en kijken of de oorspronkelijke lijst terugkomt.
+UITLEG stap 4 (0:26 tot 0:28). Eén nieuw idee: de controle uit H1.4, nu met SQL. Je koppelt vier tabellen met JOIN en kijkt of de oorspronkelijke lijst terugkomt.
 Verbinding: dezelfde controle als in H1.4, nu met SQL, en dezelfde JOIN als in C5.4.
 Klik 0: leeg (de database met vier tabellen staat er, niet getoond). "In H1.4 vroegen jullie: kan ik bestelling 3 nog helemaal teruglezen? Nu doen we dat voor alle 10 uitleningen tegelijk."
-Klik 1: de query. Niet laten schrijven: dit is een keten van JOINs zoals in C5.4, één erbij. Lees hem voor: "van uitleningen, via lid_id naar leden, via klas naar klassen, via boek_id naar boeken."
-Klik 2: de uitkomst. "Tien rijen. Vergelijk met de lijst van H1.4: elke rij klopt." Wijs op Tim Ouwens bij nr 4 en op de mentor: Jansen, De Wit.
-Bewust niet erbij: zelf zo'n query bedenken met vier tabellen (de query staat op het werkblad).
+Klik 1: de query. De leerlingen schrijven hem niet zelf: het is een keten van JOINs zoals in C5.4, met één JOIN erbij. Ik lees hem voor: "van uitleningen, via lid_id naar leden, via klas naar klassen, via boek_id naar boeken."
+Klik 2: de uitkomst. "Tien rijen. Vergelijk met de lijst van H1.4: elke rij klopt." Ik wijs op Tim Ouwens bij nr 4 en op de mentor: Jansen, De Wit.
+Zelf zo'n query met vier tabellen bedenken hoort er bewust niet bij (de query staat op het werkblad).
 -->
 
 ---
@@ -287,11 +287,11 @@ Wat is waarschijnlijk mis?
 <Keuze :opties="['Er staat een rij te veel in leden', 'Een uitlening wijst naar een lid of boek dat niet bestaat', 'De query is te lang', 'SQLite laat altijd één rij weg']" :goed="1" />
 
 <!--
-CONTROLE 4 (0:28 tot 0:29). Doel 3. Wisbordjes. Daarna klikken.
+CONTROLE 4 (0:28 tot 0:29). Doel 3. De klas gebruikt de wisbordjes. Daarna klik ik.
 Goed: B. Een JOIN houdt alleen rijen over die een partner hebben (C5.4). Een uitlening met lid_id 9 verdwijnt, als er geen lid 9 is. Dat zie je dus pas als je telt.
 Wie A kiest: een rij te veel in leden zou het aantal niet verkleinen. Wie C kiest, denkt dat de lengte iets doet. Wie D gelooft in toeval.
-Minder dan 80% goed: slide 14 terug en de JOIN-regel lezen: "alleen rijen met een partner."
-Zeg erna: "Dit controleren wij vandaag met de query. In H1.6 zorgen we dat de database zo'n rij niet eens accepteert."
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 14 en lezen we de JOIN-regel: "alleen rijen met een partner."
+Daarna zeg ik: "Vandaag controleren we dit met de query. In H1.6 zorgen we dat de database zo'n rij niet eens accepteert."
 -->
 
 ---
@@ -305,11 +305,11 @@ Zeg erna: "Dit controleren wij vandaag met de query. In H1.6 zorgen we dat de da
 
 <!--
 BEGELEIDE INOEFENING (0:29 tot 0:37). Werkblad opdracht 2 (klassen, wij doen) en 3 (leden, jij doet). Computers aan.
-Regel 1 (2 minuten): bouw.py openen en starten. Wie al een bieb.db heeft, typt `nieuw`. Loop rond bij wie niet start.
+Regel 1 (2 minuten): bouw.py openen en starten. Wie al een bieb.db heeft, typt `nieuw`. Ik loop rond bij wie niet start.
 Regel 2 (wij doen, 2 minuten): ik typ op het scherm en zeg hardop mee, de klas typt: CREATE TABLE klassen (klas TEXT PRIMARY KEY, mentor TEXT); dan INSERT INTO klassen (klas, mentor) VALUES ('4H', 'Jansen'); en ('4V', 'De Wit'). Daarna `tabellen`: de klas ziet "klassen(klas TEXT (sleutel), mentor TEXT) 2 rijen".
-Regel 3 (jij doet, 3 minuten): zelf CREATE TABLE leden en de rijen van Sam en Noor (lid_id 1 en 2). Gegevens staan op het werkblad. Wie fouten krijgt: de melding lezen (slide 11).
-Regel 4: `@leden_rest.sql` voegt de andere drie leden toe. `tabellen` toont: leden met 5 rijen. Controle: wie 5 rijen heeft, steekt de hand op.
-Zijn minder dan 80% van de leerlingen na 3 minuten bij regel 4? Laat regel 3 klassikaal afmaken en kort het zelfstandig werken in.
+Regel 3 (jij doet, 3 minuten): zelf CREATE TABLE leden en de rijen van Sam en Noor (lid_id 1 en 2). Gegevens staan op het werkblad. Krijgt iemand fouten, dan leest die de melding (slide 11).
+Regel 4: `@leden_rest.sql` voegt de andere drie leden toe. `tabellen` toont: leden met 5 rijen. Ter controle steekt de hand op wie 5 rijen heeft.
+Is minder dan 80% van de leerlingen na 3 minuten bij regel 4? Dan laat ik regel 3 met de klas afmaken en kort ik het zelfstandig werken in.
 -->
 
 ---
@@ -318,8 +318,8 @@ Zijn minder dan 80% van de leerlingen na 3 minuten bij regel 4? Laat regel 3 kla
 
 - Havo: 4 en 5
 - Vwo: 4, 5 en 6
-- Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Eerste twee minuten zonder hulp
+- Vast? Hulpkaart, dan je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -330,38 +330,38 @@ Lees de foutmelding. Klaar? Opdracht 7. Ik kijk mee.
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als bij de begeleide inoefening de meeste leerlingen 5 leden hebben. Lukt dat niet, ga dan eerst samen verder.
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als bij de begeleide inoefening de meeste leerlingen 5 leden hebben. Lukt dat niet, dan gaan we eerst samen verder.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is en opdracht 5e en 7 doe je thuis) en klaar (opdracht 7).
-Wie bij controle 1 tot 4 fout had, werkt eerst met mij aan opdracht 4.
-Budget: havo opdracht 4 (boeken: CREATE, twee rijen, het bestand) in 4 minuten, opdracht 5 (uitleningen en de controle met JOIN) in 5 minuten. Vwo opdracht 4 in 3, 5 in 3, 6 (UPDATE) in 3.
+Wie bij controle 1 tot 4 een fout antwoord had, werkt eerst met mij aan opdracht 4.
+Tijd: havo opdracht 4 (boeken: CREATE, twee rijen, het bestand) in 4 minuten, opdracht 5 (uitleningen en de controle met JOIN) in 5 minuten. Vwo opdracht 4 in 3, 5 in 3, 6 (UPDATE) in 3.
 Ik loop eerst langs de leerlingen die bij controle 1 tot 4 een fout antwoord hadden en vraag "Hoe controleer je dat de tabel klopt?" of "Wat is je volgende stap?".
 Wat niet af is, en opdracht 7, is huiswerk.
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Schrijf de opdracht die `concerten(concert, datum)` maakt
 2. Voeg de rij Zomerfestival, 2026-07-04 toe
 3. Wat snap je nog niet helemaal?
 
 <!--
-EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
-Vraag 1 (doel 1): CREATE TABLE concerten (concert TEXT PRIMARY KEY, datum TEXT); Goed ook zonder PRIMARY KEY, mits de komma en het type kloppen.
+EXIT-TICKET (0:46 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
+Vraag 1 (doel 1): CREATE TABLE concerten (concert TEXT PRIMARY KEY, datum TEXT); Het is ook goed zonder PRIMARY KEY, als de komma en het type kloppen.
 Vraag 2 (doel 2): INSERT INTO concerten (concert, datum) VALUES ('Zomerfestival', '2026-07-04'); De datum met aanhalingstekens.
 Doel 3 (controleren) is in de les gecontroleerd bij controle 4 en in opdracht 5 van het werkblad.
-Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 1 of 2, dan schrijf ik aan het begin van de volgende les vóór de ophaalvraag één CREATE TABLE op het bord en zegt de klas "naam, type" mee.
+Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 1 of 2 goed, dan schrijf ik aan het begin van de volgende les vóór de ophaalvraag één CREATE TABLE op het bord en zegt de klas "naam, type" mee.
 -->
 
 ---
 layout: end
 ---
 
-# Wat als de database een fout rij weigert?
+# Wat als de database een foute rij weigert?
 
 Volgende les: sleutels en beperkingen
 
 <!--
-AFSLUITING (0:49 tot 0:50). Vooruitblik op H1.6. Vandaag accepteerde de database elke rij die de opdracht goed schreef, ook een uitlening van lid 9, dat niet bestaat. Volgende les leren jullie de database regels mee te geven, zodat hij dat weigert.
+AFSLUITING (0:49 tot 0:50). Vooruitblik op H1.6. Vandaag accepteerde de database elke rij die de opdracht goed schreef, ook een uitlening van lid 9, dat niet bestaat. Volgende les leren jullie de database regels mee te geven, zodat hij zo'n rij weigert.
 -->

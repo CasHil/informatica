@@ -47,7 +47,7 @@ Tweede vraag mondeling, uit B1.2 (een eerdere unit): "Een lijst heeft 500 namen.
 
 Vier leerlingen spelen een object. De klas roept methoden aan.
 
-- Een object volgt alleen zijn eigen kaart
+- Een object leest alleen zijn eigen kaart
 - Het team leest geen kaarten van spelers
 - Het team roept wel hun methoden aan
 
@@ -88,7 +88,7 @@ clicks: 3
 <!--
 DOELEN (0:11 tot 0:12). De doelen komen bewust na het rollenspel: de klas heeft het vragen en het vasthouden dan zelf gevonden.
 Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij de controlemomenten en het exit-ticket op terug.
-Waarom dit ertoe doet: geen enkel programma van enige omvang bestaat uit één klasse. Een spel heeft teams met spelers, een winkel een wagen met producten. Wie objecten kan laten samenwerken, kan een groot programma opbouwen uit kleine stukken die elk hun eigen werk doen.
+Waarom dit ertoe doet: een groter programma bestaat nooit uit één klasse. Een spel heeft teams met spelers, een winkel een wagen met producten. Wie objecten kan laten samenwerken, kan een groot programma opbouwen uit kleine stukken die elk hun eigen werk doen.
 -->
 
 ---
@@ -155,7 +155,7 @@ print(rood.spelers[2].naam)
 <!--
 CONTROLE 1 (0:18 tot 0:20). Wisbordjes, tegelijk omhoog. Doel 1. De spelers zijn in deze volgorde toegevoegd: Noor, Daan, Yara.
 Goed is B: het team, zijn lijst, de kaart op index 2 (de derde), de naam op die kaart.
-Wie A kiest, telt de indexen vanaf 1. Wie C kiest, stopt bij het team en leest daar de naam. Wie D kiest, denkt dat twee punten achter elkaar niet kan.
+Wie A kiest, telt de indexen vanaf 1. Wie C kiest, stopt bij het team en leest daar de naam. Wie D kiest, denkt dat twee punten achter elkaar niet mogen.
 Minder dan 80% goed: terug naar de vorige slide, klik 7, en samen rood.spelers[0].levens lezen in vier stappen.
 -->
 

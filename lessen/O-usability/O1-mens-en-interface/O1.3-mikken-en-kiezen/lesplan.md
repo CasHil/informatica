@@ -157,7 +157,7 @@ Wie bij moment 2 tot en met 5 fout had, werkt de eerste minuten met mij aan opdr
 
 **Slide 17, 4 minuten.** Vier vragen op een briefje, naam erop, inleveren bij de deur:
 
-1. Wat zegt de wet van Fitts? (doel 1; antwoord: hoe verder en kleiner een doel, hoe langer het duurt het te raken)
+1. Wat zegt de wet van Fitts? (doel 1; antwoord: hoe verder en kleiner een doel, hoe langer het duurt om het te raken)
 2. Een knop vlak bij de rand: waarom is hij makkelijk te raken? (doel 2; antwoord: de cursor stopt aan de rand, je kunt niet te ver schieten)
 3. Een menu gaat van 8 naar 16 opties: wat verandert er met de keuzetijd? (doel 3; antwoord: er komt een vast stukje bij, het wordt niet het dubbele)
 4. Wat snap je nog niet helemaal?
@@ -177,7 +177,7 @@ Slide 18 is de afsluiting: drie modellen van de gebruiker (oog, geheugen en aand
 
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
-| Wet van Fitts | wet van Fitts | Hoe verder en kleiner een doel, hoe langer het duurt het te raken (D : W) | Knop 15 mm breed op 150 mm afstand | Hoe lang het duurt om een lijst te lezen |
+| Wet van Fitts | wet van Fitts | Hoe verder en kleiner een doel, hoe langer het duurt om het te raken (D : W) | Knop 15 mm breed op 150 mm afstand | Hoe lang het duurt om een lijst te lezen |
 | Rand | rand | Een doel dat tegen de rand van het scherm zit, waar de cursor stopt | De menubalk bovenaan | Een knop met een strookje ruimte tegen de rand |
 | Wet van Hick | wet van Hick | Bij elke verdubbeling van het aantal opties komt er een vast stukje keuzetijd bij | Van 8 naar 16 opties: 0,15 s erbij | Twee keer zoveel opties, twee keer zoveel tijd |
 

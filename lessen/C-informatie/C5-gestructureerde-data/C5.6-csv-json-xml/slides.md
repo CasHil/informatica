@@ -197,7 +197,7 @@ UITLEG stap 2 en VOORDOEN (0:17 tot 0:20). Eén nieuw idee: json.load maakt van 
 Klik 1: "json is een bibliotheek."
 Klik 2: "Open het bestand."
 Klik 3: "json.load leest alles in één keer. Geen lege lijst, geen lus, geen append. Wat in het bestand een lijst is, is in Python een lijst. Wat een { } is, is een dictionary. Een getal blijft een getal."
-Klik 4: "Index 1, dan de sleutel cijfers: dat is de lijst. Index 0 is het eerste cijfer, en daar zit weer een dictionary in met de sleutels vak en cijfer. Het is dingen in dingen: je loopt er stap voor stap in: [1], ["cijfers"], [0], ["cijfer"]."
+Klik 4: "Index 1, dan de sleutel cijfers: dat is de lijst. Index 0 is het eerste cijfer, en daar zit weer een dictionary in met de sleutels vak en cijfer. Het is dingen in dingen: je loopt er stap voor stap doorheen: [1], ["cijfers"], [0], ["cijfer"]."
 Laat een leerling het pad hardop zeggen: "tweede leerling, zijn cijfers, eerste cijfer, het getal".
 Verschil met CSV: er hoeft niets met int() te gebeuren, want 8.5 is hier al een getal.
 -->
@@ -267,7 +267,7 @@ clicks: 1
 CONTROLE 3 (0:23 tot 0:24). Doel 1. Wisbordjes, dan klikken.
 Goed: B. Het tweede cijfer-ding is Informatica 6.0.
 Wie A kiest, pakt het eerste cijfer. Wie C kiest, pakt het laatste. Wie D kiest, leest niet wat er staat: Wiskunde komt niet voor bij Ravi.
-Wie niets weet, herkent XML niet als dingen in dingen: terug naar de vorige slide, klik 3.
+Wie het niet weet, herkent XML niet als dingen in dingen: terug naar de vorige slide, klik 3.
 Minder dan 80% goed: nog één voorbeeld op het bord met Fenna (geen cijfers): <cijfers></cijfers>.
 -->
 
@@ -374,10 +374,10 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
-1 is doel 1: XML; de waarde is 4H (de tekst tussen de tags). Een leerling die "HTML" zegt, ziet een lijkend idee: vertel dat HTML ook tags heeft, maar andere (voor een webpagina).
+1 is doel 1: XML; de waarde is 4H (de tekst tussen de tags). Een leerling die "HTML" zegt, ziet een verwant idee: vertel dat HTML ook tags heeft, maar andere (voor een webpagina).
 2 is doel 2: tekst (str), ook al zijn het cijfers; int() maakt er een getal van.
 Vraag 3 lees ik voor als: "Een app leest leerlingen, elk met een lijst cijfers: CSV of JSON?"
-3 is doel 3: JSON, want de lijst zit in de leerling. CSV kan het met Sam herhaald, maar dan is het geen lijst meer. Zeg erbij: leg uit waarom.
+3 is doel 3: JSON, want de lijst zit in de leerling. CSV kan het met Sam herhaald, maar dan is het geen lijst meer. Ik zeg erbij dat ze moeten uitleggen waarom.
 Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 3 goed, dan laat ik aan het begin van de volgende les de tabel van slide 13 nog eens zien.
 -->
 

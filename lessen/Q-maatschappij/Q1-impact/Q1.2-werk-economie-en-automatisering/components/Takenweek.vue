@@ -35,7 +35,7 @@ const totaal = taken.reduce((s, t) => s + t.uur, 0)
     <div class="tw-som">
       <template v-if="c === 0">Een week: <b>{{ totaal }}</b> uur</template>
       <template v-else-if="c === 1">Een week: <b>{{ totaal }}</b> uur, waarvan <b>10</b> uur door de kassa</template>
-      <template v-else><b>10</b> van <b>36</b> uur is ongeveer <b>28%</b>. De andere <b>26</b> uur blijven.</template>
+      <template v-else><b>10</b> van <b>36</b> uur is ongeveer <b>28%</b>. De andere <b>26</b> uur blijven over.</template>
     </div>
   </div>
 </template>

@@ -30,9 +30,9 @@ Schrijf de letter op je wisbordje.
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit F1.1: een klacht heeft drie delen.
-Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken.
+Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Wie D kiest, springt meteen naar een oplossing. Dat is precies wat we vandaag afleren: "wat bedoel je?" komt eerst.
-Tweede vraag mondeling, uit C2.1: "Een bakkerij houdt bestellingen bij. Noem één ding waar gegevens bij horen, en één gegeven op de kaart van dat ding." Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Goed: bijvoorbeeld de bestelling met het tijdstip, of de klant met zijn telefoonnummer. Noemt iemand een gegeven als ding, dan weet de klas het verschil nog niet goed: ik herhaal "ding is wie of wat, gegeven is één feit erover".
+Tweede vraag, mondeling, uit C2.1: "Een bakkerij houdt bestellingen bij. Noem één ding waar gegevens bij horen, en één gegeven op de kaart van dat ding." Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Goed: bijvoorbeeld de bestelling met het tijdstip, of de klant met zijn telefoonnummer. Noemt iemand een gegeven als ding, dan weet de klas het verschil nog niet goed: ik herhaal "ding is wie of wat, gegeven is één feit erover".
 Brug: "Een klacht in drie delen is eigenlijk een klein verhaal. Vandaag halen we verhalen op bij iemand die zelf iets nodig heeft."
 -->
 
@@ -78,7 +78,7 @@ Per groep één vraag op een bordje. Ik kies vier.
 ONTDEKKEN (0:05 tot 0:09). Ik speel Noor. De antwoorden staan in antwoorden.md (het Noor-script).
 Groepen schrijven één vraag. Ik lees er vier voor en antwoord precies volgens het script: op een wens-vraag een korte oplossing, op een verhaal-vraag een verhaal met feiten.
 Ik zet de vier vragen op het bord in twee kolommen, zonder de kolommen een naam te geven: "wat Noor wil" en "wat er gebeurde".
-Vraag aan de klas: "Welke vraag gaf je het meeste om mee te werken?" Laat ze het zelf zeggen.
+Vraag aan de klas: "Welke vraag gaf je het meeste om mee te werken?" Ik laat ze het zelf zeggen.
 -->
 
 ---
@@ -90,11 +90,11 @@ clicks: 7
 <Verhaal />
 
 <!--
-ONTDEKKEN (0:09 tot 0:12). Voorspellen vóór elke klik: "Wat zegt Noor hier denk je?"
+ONTDEKKEN (0:09 tot 0:12). Vóór elke klik voorspelt de klas: "Wat zegt Noor hier, denk je?"
 Klik 1 en 2: de wens-vraag. Het antwoord is een oplossing, en die bestaat al: het rooster en de chat heeft ze.
-Klik 3 tot en met 6: de verhaalvraag. Laat leerlingen de getallen aanwijzen: 9 van 14, 3 kinderen, 5 ouders.
+Klik 3 tot en met 6: de verhaalvraag. Ik laat leerlingen de getallen aanwijzen: 9 van 14, 3 kinderen, 5 ouders.
 Klik 7: het probleem staat niet in haar wens maar in haar verhaal. Een leerling zegt het in eigen woorden voor ik verder klik.
-Waarop de klas let: de getallen in Noors verhaal. Wie verklaart: een willekeurige leerling legt uit waarom het tweede antwoord meer oplevert dan het eerste, en een tweede leerling zegt dat in eigen woorden na.
+De klas let op de getallen in Noors verhaal. Een willekeurige leerling legt uit waarom het tweede antwoord meer oplevert dan het eerste, en een tweede leerling zegt dat in eigen woorden na.
 -->
 
 ---
@@ -178,7 +178,7 @@ clicks: 1
 CONTROLE 1 (0:16 tot 0:17). Wisbordjes, tegelijk omhoog. Goed: B.
 A, C en D zijn oplossingen (iets wat je maakt of doet). B is wat er misgaat in het leven van Noor.
 Wie A, C of D kiest: "Kun je zien of het gelukt is? Bij B wel: er staan geen kinderen meer voor niets op het veld."
-Minder dan 80% goed: nog twee zinnen op het bord sorteren voor ik verder ga.
+Heeft minder dan 80% het goed, dan laat ik nog twee zinnen op het bord sorteren voordat ik verderga.
 -->
 
 ---
@@ -238,7 +238,7 @@ clicks: 1
 <!--
 CONTROLE 2 (0:22 tot 0:24). Wisbordjes, tegelijk omhoog. Goed: C.
 A vraagt om een mening, B om een ja (altijd ja), D om een wens. Alleen C vraagt om een gebeurtenis.
-Minder dan 80% goed: samen A, B en D omschrijven naar "de laatste keer dat ...".
+Heeft minder dan 80% het goed, dan schrijven we A, B en D samen om naar "de laatste keer dat ...".
 -->
 
 ---
@@ -275,10 +275,10 @@ Pen neer. Schrijf het ene feit op je wisbordje.
 <Timer :minuten="3" />
 
 <!--
-BEGELEIDE INOEFENING (0:24 tot 0:30). Ik doe: de voorbeeldregels van de vorige slide. Wij doen: samen de eerste vraag bedenken ("Vertel over de laatste keer dat de kantine ...", 1 minuut). Jij doet: groepen van 3 of 4, de docent deelt de gebruikerskaarten uit (antwoorden.md, onderaan). Bij 4 leerlingen is de vierde waarnemer: telt de verhaalvragen.
-Drie minuten, dan klik: CONTROLE 3 op het wisbordje. Iedereen schrijft het ene feit uit het verhaal dat het probleem laat zien (bijvoorbeeld "12 minuten in de rij"). Een feit heeft een getal, een tijd of een naam. Een mening ("het is druk") is geen feit.
-Minder dan 80% goed: één groep leest het verhaal voor en de klas zoekt samen het feit.
-Daarna twee minuten nabespreken: "Welke vraag gaf het beste verhaal?"
+BEGELEIDE INOEFENING (0:24 tot 0:30). Ik doe: de voorbeeldregels van de vorige slide. Wij doen: samen de eerste vraag bedenken ("Vertel over de laatste keer dat de kantine ...", 1 minuut). Jij doet: groepen van 3 of 4, de docent deelt de gebruikerskaarten uit (antwoorden.md, onderaan). Bij vier leerlingen is de vierde de waarnemer en telt die de verhaalvragen.
+Na drie minuten klik ik: CONTROLE 3 op het wisbordje. Iedereen schrijft het ene feit uit het verhaal dat het probleem laat zien (bijvoorbeeld "12 minuten in de rij"). Een feit heeft een getal, een tijd of een naam. Een mening ("het is druk") is geen feit.
+Heeft minder dan 80% het goed, dan leest één groep het verhaal voor en zoekt de klas samen het feit.
+Daarna bespreken we twee minuten na: "Welke vraag gaf het beste verhaal?"
 -->
 
 ---
@@ -341,7 +341,7 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Bereikbaar: je spreekt hem drie keer
+- Bereikbaar: je kunt hem drie keer spreken
 - Software: past in Python op een laptop
 - Klein: de kern past in vier bouwronden
 
@@ -386,17 +386,17 @@ Ik keur je gebruiker goed.
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN, in de groep (0:36 tot 0:46). Alleen starten als controle 2 en 4 goed gingen. Blad 1 en 2 van het werkblad.
+ZELFSTANDIG WERKEN, in de groep (0:36 tot 0:46). Begin pas als controle 2 en 4 goed gingen. Blad 1 en 2 van het werkblad.
 Ik zeg de zes punten: wat (blad 1 en 2: een gebruiker kiezen, contextkaart, probleemstelling, interviewplan), hoe (in de groep, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik keur de gebruiker goed, wat niet af is, is huiswerk) en klaar (het interviewplan uitbreiden).
-Tijden: stap 1 en 2 samen 4 minuten, stap 3 3 minuten, stap 4 3 minuten. Wat niet af is, is huiswerk.
+Tijden: stap 1 en 2 samen 4 minuten, stap 3 drie minuten, stap 4 drie minuten. Wat niet af is, is huiswerk.
 Ik loop langs elke groep en keur de keuze van de gebruiker goed (mijlpaal 1, deel a). Drie vragen: kun je hem drie keer spreken? Is het een echt iemand buiten de groep? Past het probleem bij een programma?
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
-1. Jullie probleemstelling in één zin, en hoe bereik je de gebruiker?
+1. Wat is jullie probleemstelling in één zin? Hoe bereik je de gebruiker?
 2. Schrijf een vraag die om een verhaal vraagt
 3. Zijn wereld: één persoon, twee woorden, één gegeven
 

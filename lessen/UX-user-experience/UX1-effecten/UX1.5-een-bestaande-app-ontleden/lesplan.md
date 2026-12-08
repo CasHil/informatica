@@ -137,7 +137,7 @@ Op het werkblad staat het scherm van Stapjes (een verzonnen wandelapp) in acht g
 | 3 | verdieping | Een verwacht effect met meetteken | overslaan | in de les | 3 |
 | 4 | verdieping | Een scherm op je eigen telefoon ontleden | extra | huiswerk | zelf |
 
-Havo: 1 + 8 + 4 = 13, plus 1 minuut marge. Vwo: 1 + 9 + 4 = 14 (opdracht 3 in de les als er tijd is; anders huiswerk). Wie bij moment 2, 3, 4 of 5 onder de balk zat, werkt de eerste minuten met mij aan opdracht 1, deel 1 en gaat daarna zelfstandig verder. Ik loop eerst langs wie bij moment 2 en 3 twijfelde. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer. Ik vraag: "Zeg het in de vorm omdat, daardoor." en "Hoe controleer je dat het effect bij de keuze past?"
+Havo: 1 + 8 + 4 = 13, plus 1 minuut marge. Vwo: 1 + 9 + 4 = 14 (opdracht 3 in de les als er tijd is; anders huiswerk). Wie bij moment 2, 3, 4 of 5 onder de balk zat, werkt de eerste minuten met mij aan opdracht 1, deel 1 en gaat daarna zelfstandig verder. Ik loop eerst langs wie bij moment 2 en 3 twijfelde. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer. Ik zeg: "Gebruik de vorm omdat, daardoor." en ik vraag "Hoe controleer je dat het effect bij de keuze past?"
 
 **Huiswerk:** havo de rest van opdracht 1, ongeveer 6 minuten. Vwo de rest van opdracht 1 en opdracht 3 (ongeveer 8 minuten). Opdracht 4 is vrijwillig (5 minuten).
 

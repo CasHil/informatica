@@ -51,7 +51,7 @@ Verliest: ........................................................
 | a | Aanbevelingen maken onze smaak armer | cultuur, privacy |
 | b | Apps horen standaard niets te delen | privacy, recht |
 | c | AI-beelden schaden kunstenaars meer dan ze helpen | cultuur, recht |
-| d | Loot boxes verbieden voor jongeren onder 18 | recht, cultuur |
+| d | Loot boxes moeten voor jongeren onder 18 verboden zijn | recht, cultuur |
 | e | Scholen mogen gezichtsherkenning gebruiken | privacy, recht |
 | f | Streamingdiensten moeten kleine artiesten meer betalen | cultuur, maatschappij |
 

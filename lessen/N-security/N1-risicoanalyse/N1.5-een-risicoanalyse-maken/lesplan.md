@@ -92,7 +92,7 @@ Ik zeg tot slide 6 niet "risico" of "kans maal gevolg". Vragen die helpen: "Wat 
 
 ## Voordoen (hardop denken)
 
-**Slide 11, 5 minuten.** Zorg E: een nepbericht "van de bond" vraagt de penningmeester om het inlog van de trainersapp. Eerst voorspellen bij klik 0: "Welke cijfers geeft de klas hieraan?" Dan één klik per denkstap. Letterlijk:
+**Slide 11, 5 minuten.** Zorg E: een nepbericht "van de bond" vraagt de penningmeester om de inloggegevens van de trainersapp. Eerst voorspellen bij klik 0: "Welke cijfers geeft de klas hieraan?" Dan één klik per denkstap. Letterlijk:
 
 | Klik | Wat ik zeg |
 | --- | --- |
@@ -100,7 +100,7 @@ Ik zeg tot slide 6 niet "risico" of "kans maal gevolg". Vragen die helpen: "Wat 
 | 2 | "Kans. Hoe vaak komt zoiets voor? Hoeveel mensen kunnen het raken? Zulke berichten komen meerdere keren per jaar. Bij zes mensen met 5% is de kans op een misser per bericht ongeveer 26% (N1.4), en na vier berichten ruim 70%. Dus 3." |
 | 3 | "Gevolg. Wat is het ergste dat kan gebeuren? Rooster weg of veranderd, nummers van trainers gelezen. Ledenlijst en geld niet. Dagen werk, geen ramp. Dus 2." |
 | 4 | "3 maal 2 is 6. Dat is hoog, net als B en A." |
-| 5 | "Als mijn buur kans 2 zegt: dat mag. Hij geeft een reden, ik de mijne. Verschillen we één stap, dan praten we. Verschillen we twee, dan nemen we iets anders aan, bijvoorbeeld hoeveel berichten er binnenkomen. Dat gesprek is het eigenlijke werk." |
+| 5 | "Als mijn buur kans 2 zegt: dat mag. Hij geeft een reden, ik de mijne. Verschillen we één stap, dan praten we. Verschillen we twee, dan gaan we uit van iets anders, bijvoorbeeld hoeveel berichten er binnenkomen. Dat gesprek is het eigenlijke werk." |
 
 Vanaf klik 3 laat ik de klas de vraag voor de volgende klik zeggen. Ik zeg erbij dat een score een onderbouwde schatting is, geen meting.
 
@@ -113,7 +113,7 @@ Vijf controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbord
 | 1 | 2 | 20 mensen, elk 5%: kans op minstens één misser? | C (64%) | voorkennis | De balken van N1.4 hardop herhalen en 1 min 0,95^20 op het bord |
 | 2 | 10 | Kans 2, gevolg 3: hoeveel risico? | B (6) | 1 | De matrix van slide 5 klik 3 laten zien en het getal in het vakje aanwijzen |
 | 3 | 12 | Welke reden past bij kans 3? | D (het gebeurt vaker dan eens per jaar) | 2 | De twee vragen op het bord: hoe vaak voor kans, hoe erg voor gevolg |
-| 4 | 14 | Het wedstrijdschema wordt gewijzigd (risico 2): wat past? | B (accepteren en bijhouden) | 3 | Slide 13 klik 4 en de matrix van slide 5 naast elkaar |
+| 4 | 14 | Iemand wijzigt het wedstrijdschema (risico 2): wat past? | B (accepteren en bijhouden) | 3 | Slide 13 klik 4 en de matrix van slide 5 naast elkaar |
 | 5 | 15 | Oud account van een vertrokken trainer: kans en gevolg? | C (kans 2, gevolg 3) | 1 en 2 | Opdracht 2b samen doen en nog één zorg op het bord |
 
 Wat de foute antwoorden betekenen:

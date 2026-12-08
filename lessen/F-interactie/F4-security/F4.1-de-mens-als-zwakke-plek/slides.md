@@ -25,12 +25,12 @@ Alle berichten in deze les zijn verzonnen. De adressen eindigen op example.nl en
 Schrijf op je wisbordje: waar kwam het binnen? Mail, app, sms, telefoon of nooit.
 
 <!--
-VOORKENNIS (0:00 tot 0:04). Iedereen schrijft, op mijn teken tegelijk omhoog.
-Tel hardop: hoeveel mail, hoeveel app, hoeveel telefoon, hoeveel nooit. De meeste klassen hebben bijna allemaal iets gezien.
-Vraag aan twee leerlingen: "Hoe wist je dat het nep was?" Schrijf hun woorden op het bord; ze komen straks terug.
+VOORKENNIS (0:00 tot 0:04). Iedereen schrijft een letter op en houdt het bordje op mijn teken tegelijk omhoog.
+Ik tel hardop: hoeveel mail, hoeveel app, hoeveel telefoon, hoeveel nooit. De meeste klassen hebben bijna allemaal iets gezien.
+Ik vraag twee leerlingen: "Hoe wist je dat het nep was?" Ik schrijf hun woorden op het bord; ze komen straks terug.
 Brug uit F3.3: "Vorige keer ging het erom wat een bedrijf of school van je mag weten. Vandaag: wat als iemand het gewoon aan jou vraagt?"
-Wie "nooit" schrijft: "Dan heb je ze misschien niet herkend." Zeg niets over hoe het werkt, dat ontdekken ze zo.
-Tweede vraag mondeling, uit F3.2 (een eerdere unit): "Een bedrijf heeft een reden nodig om je gegevens te gebruiken. Hoe heet die reden?" Goed: grondslag. Naamstokje, minstens drie seconden wachten, een tweede leerling herhaalt het in eigen woorden. Zeg erbij: "Een vreemde die je een bericht stuurt, heeft die reden niet. Hij vraagt er gewoon om."
+Wie "nooit" schrijft: "Dan heb je ze misschien niet herkend." Ik zeg niets over hoe het werkt, want dat ontdekken ze zo.
+Tweede vraag mondeling, uit F3.2 (een eerdere unit): "Een bedrijf heeft een reden nodig om je gegevens te gebruiken. Hoe heet die reden?" Goed: grondslag. Naamstokje, minstens drie seconden wachten, een tweede leerling herhaalt het in eigen woorden. Ik zeg erbij: "Een vreemde die je een bericht stuurt, heeft die reden niet. Hij vraagt er gewoon om."
 -->
 
 ---
@@ -42,7 +42,7 @@ Tweede vraag mondeling, uit F3.2 (een eerdere unit): "Een bedrijf heeft een rede
 
 <!--
 OVERZICHT (binnen de vier minuten van de opener, een halve minuut). Ik klik niet. De voorstructurering van de unit: wat levert hij op en hoe de lessen samenhangen.
-Zeg: "Aan het eind van deze unit weet je waarom beveiliging bij mensen begint en bij afspraken helpt. Vandaag herkennen we neppe berichten, de volgende keer maken we afspraken."
+Ik zeg: "Aan het eind van deze unit weet je waarom beveiliging bij mensen begint en bij afspraken helpt. Vandaag herkennen we neppe berichten, de volgende keer maken we afspraken."
 -->
 
 ---
@@ -55,8 +55,8 @@ Werkblad opdracht 1. In tweetallen. Zet bij elk bericht E of N en schrijf bij el
 
 <!--
 ONTDEKKEN (0:04 tot 0:07). Ik zeg niet hoeveel er nep zijn en niets over trucs.
-Tweetallen, drie minuten, de timer start ik zelf. Loop rond en luister: welke woorden gebruiken ze? "Haast", "raar adres", "te mooi"?
-Schrijf drie goede woorden op het bord voor het klassengesprek.
+Tweetallen, drie minuten, de timer start ik zelf. Ik loop rond en luister: welke woorden gebruiken ze? "Haast", "raar adres", "te mooi"?
+Ik schrijf drie goede woorden op het bord voor het klassengesprek.
 -->
 
 ---
@@ -70,9 +70,9 @@ clicks: 1
 <!--
 ONTDEKKEN (0:07 tot 0:12, zes berichten in vijf minuten, dus ongeveer 50 seconden per bericht).
 Eerst iedereen op het wisbordje: E of N, tegelijk omhoog. Tel. Vraag een twijfelaar: "Waarom?"
-Waarop de klas let: de afzender, de zin die haast of druk zet en of het bericht iets vraagt. Na de klik verklaart een leerling waarom zijn oordeel klopte of niet.
-Dan klikken: het oordeel en alle aanwijzingen verschijnen. Noem de hefbomen nog NIET, dat doet de matrix straks.
-Een leerling mag zelf een stukje aantikken. Niet langer dan een minuut per bericht; wat afloopt, haal je bij de matrix in.
+De klas let op: de afzender, de zin die haast of druk zet en of het bericht iets vraagt. Na de klik legt een leerling uit waarom zijn oordeel klopte of niet.
+Dan klik ik: het oordeel en alle aanwijzingen verschijnen. Ik noem de hefbomen nog niet; dat doet de matrix straks.
+Een leerling mag zelf een stukje aantikken. Niet langer dan een minuut per bericht; wat uitloopt, haal ik bij de matrix in.
 -->
 
 ---
@@ -85,7 +85,7 @@ clicks: 1
 
 <!--
 ONTDEKKEN (rond 0:08). Dit is een echt bericht, met een link en een tijdslimiet. Veel leerlingen zeggen nep omdat er een link in staat.
-Vraag: "Wat is hier anders dan bij bericht 1?" Antwoord: Yara vroeg er zelf om, afzender en link horen bij elkaar, er is geen dreigement.
+Ik vraag: "Wat is hier anders dan bij bericht 1?" Antwoord: Yara vroeg er zelf om, afzender en link horen bij elkaar, er is geen dreigement.
 Dit bericht is belangrijk: een link is geen bewijs, en een tijdslimiet ook niet.
 -->
 
@@ -98,8 +98,8 @@ clicks: 1
 <Berichtkaart :nr="3" />
 
 <!--
-ONTDEKKEN (rond 0:09). Een chat aan een ouder. Vraag: "Wie heeft deze truc weleens gezien of ervan gehoord?"
-Let op wat er gebeurt: de aanvaller doet alsof hij iemand is van wie je houdt. Er is niets gehackt.
+ONTDEKKEN (rond 0:09). Een chat aan een ouder. Ik vraag: "Wie heeft deze truc weleens gezien of ervan gehoord?"
+Ik wijs erop wat er gebeurt: de aanvaller doet alsof hij iemand is van wie je houdt. Er is niets gehackt.
 -->
 
 ---
@@ -111,8 +111,8 @@ clicks: 1
 <Berichtkaart :nr="4" />
 
 <!--
-ONTDEKKEN (rond 0:10). Een echt bericht zonder enige druk. Laat zien dat "echt" ook gewoon saai kan zijn.
-Vraag: "Wat mist er in dit bericht?" Antwoord: haast, dreiging, een prijs, een vraag om geld of een code.
+ONTDEKKEN (rond 0:10). Een echt bericht zonder enige druk. Ik laat zien dat "echt" ook gewoon saai kan zijn.
+Ik vraag: "Wat mist er in dit bericht?" Antwoord: haast, dreiging, een prijs, een vraag om geld of een code.
 -->
 
 ---
@@ -125,7 +125,7 @@ clicks: 1
 
 <!--
 ONTDEKKEN (rond 0:10). Een telefoongesprek, hier als tekst. Het is een script dat aan een opa of oma wordt voorgelezen.
-Vraag: "Wat doet dit gesprek met je hoofd?" Laat ze het gevoel noemen: schrik, haast, ontzag.
+Ik vraag: "Wat doet dit gesprek met je hoofd?" Ik laat ze het gevoel noemen: schrik, haast, ontzag.
 -->
 
 ---
@@ -138,8 +138,8 @@ clicks: 1
 
 <!--
 ONTDEKKEN (rond 0:11). Een bericht waarin niets bedreigend is, maar het is wel te mooi om waar te zijn.
-Vraag: "Welk gevoel wil dit bericht bij jou oproepen?" Blijdschap, en daarna haast.
-Na dit bericht: "Welke woorden of gevoelens kwamen steeds terug in de neppe?" Neem twee antwoorden op en ga naar de matrix.
+Ik vraag: "Welk gevoel wil dit bericht bij jou oproepen?" Blijdschap, en daarna haast.
+Na dit bericht: "Welke woorden of gevoelens kwamen steeds terug in de neppe?" Ik neem twee antwoorden op en ga naar de matrix.
 -->
 
 ---
@@ -152,8 +152,8 @@ clicks: 6
 
 <!--
 ONTDEKKEN (0:12 tot 0:14, twee minuten). Eerst vragen, dan klikken. Voor klik 1 vraag ik: "Wat denk je: welke kolom heeft de meeste stippen?"
-Klik 1 tot en met 5: één kolom per klik. Zeg bij elke kolom de naam en laat een leerling een zin uit een bericht noemen die erbij hoort.
-Waarop de klas let: de stippen per kolom. Een leerling verklaart waarom haast in alle vier de neppe berichten zit.
+Klik 1 tot en met 5: één kolom per klik. Ik zeg bij elke kolom de naam en laat een leerling een zin uit een bericht noemen die erbij hoort.
+De klas let op: de stippen per kolom. Een leerling legt uit waarom haast in alle vier de neppe berichten zit.
 Haast zit in alle vier de neppe berichten. De naam voor zo'n gevoel dat iemand bij jou oproept is een hefboom.
 Klik 6: de echte mail met de tijdslimiet (lege ring). Ook echte berichten zetten soms druk. Dus druk is een alarm, geen bewijs.
 -->
@@ -200,9 +200,9 @@ clicks: 1
 <Keuze :opties="['Angst', 'Beloning', 'Autoriteit', 'Vertrouwdheid']" :goed="1" />
 
 <!--
-CONTROLE 1 (0:17 tot 0:18). Doel 1. Wisbordjes, tegelijk omhoog.
+CONTROLE 1 (0:17 tot 0:18). Doel 1. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: B (beloning). Wie A kiest, denkt aan het dreigement dat vaak volgt; dat is een andere zin.
-Wie C of D kiest, leest te veel in de afzender in plaats van in de zin zelf. Bij minder dan 80% goed: nog twee zinnen noemen ("Dit is de directeur", "Ik ben het, je oma") en per zin de hefboom laten kiezen.
+Wie C of D kiest, leest te veel in de afzender in plaats van in de zin zelf. Heeft minder dan 80% het goed, dan noem ik nog twee zinnen ("Dit is de directeur", "Ik ben het, je oma") en laat ik per zin de hefboom kiezen.
 -->
 
 ---
@@ -224,7 +224,7 @@ UITLEG stap 2 (0:18 tot 0:20). Eén nieuw idee: je reageert niet op het bericht 
 Stop: niet klikken, niet terugbellen op het nummer in het bericht, geen code, geen wachtwoord.
 Controleer: zelf de site of app openen, de persoon bellen op een nummer dat je al had, of het aan iemand vragen.
 Meld: aan je mentor of ICT-beheer op school, thuis aan een ouder. Wat er misgaat als je het niet meldt, zie je zo.
-Nog niet: er komt geen techniek bij (filters, spamfilter). Dat is wat de aanvaller niet tegenhoudt; hier gaat het om jou.
+Wat er niet bij komt: techniek zoals filters en een spamfilter. Die houden de aanvaller niet tegen; hier gaat het om jou.
 -->
 
 ---
@@ -242,7 +242,7 @@ Klik 2 (Beste klant): "Ze kennen mijn naam niet. Dit gaat naar heel veel mensen 
 Klik 3 (binnen 2 uur): "Dit is de hefboom haast. Mijn hartslag gaat omhoog, en dat is precies de bedoeling. Als ik dat voel, stop ik."
 Klik 4 (boete): "Hefboom angst: ik raak iets kwijt. Twee hefbomen in één bericht, dat is veel."
 Klik 5 (link): "Ik klik niet. Ik controleer via een andere weg: ik open zelf de app van de bezorger en kijk of er een pakket is. Dan meld ik het: mail doorsturen aan ICT-beheer en daarna verwijderen."
-Vraag aan het eind: "Welke stap was stop? Controleer? Meld?"
+Ik vraag aan het eind: "Welke stap was stop? Controleer? Meld?"
 -->
 
 ---
@@ -254,10 +254,10 @@ clicks: 1
 <Keuze :opties="['Snel doen, want het is de rector', 'Doorsturen naar vrienden', 'Bellen of op school vragen, en melden', 'Negeren en niemand iets vertellen']" :goed="2" />
 
 <!--
-CONTROLE 2 (0:25 tot 0:26). Doel 2. Wisbordjes.
+CONTROLE 2 (0:25 tot 0:26). Doel 2. De klas gebruikt de wisbordjes.
 Goed: C (controleer via een andere weg en meld). Wie A kiest, gaat mee in de hefboom autoriteit en haast.
 Wie B kiest, verspreidt het zonder te controleren. Wie D kiest, stopt wel, maar meldt niet: de volgende krijgt hetzelfde bericht.
-Minder dan 80% goed: terug naar slide 15, de drie woorden. Laat een leerling ze in eigen woorden zeggen.
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 15, de drie woorden. Een leerling zegt ze in eigen woorden.
 -->
 
 ---
@@ -283,10 +283,10 @@ clicks: 1
 <Keuze :opties="['Zeggen en het wachtwoord wijzigen', 'Wachten of er iets gebeurt', 'Het bericht verwijderen en zwijgen', 'Een ander de schuld geven']" :goed="0" />
 
 <!--
-CONTROLE 3 (0:28 tot 0:29). Doel 3. Wisbordjes.
-Goed: A. Wie B of C kiest, laat de aanvaller tijd: leg uit dat schaamte het enige is wat de aanvaller helpt.
+CONTROLE 3 (0:28 tot 0:29). Doel 3. De klas gebruikt de wisbordjes.
+Goed: A. Wie B of C kiest, laat de aanvaller tijd: ik leg uit dat schaamte het enige is wat de aanvaller helpt.
 Wie D kiest, maakt het erger: een melding hoort over wat er gebeurde, niet over wie schuld heeft.
-Minder dan 80% goed: vraag waarom "zwijgen" voor de aanvaller een cadeau is, en doe de vraag opnieuw met een andere uitkomst.
+Heeft minder dan 80% het goed, dan vraag ik waarom "zwijgen" voor de aanvaller een cadeau is. Daarna doe ik de vraag opnieuw met een andere uitkomst.
 -->
 
 ---
@@ -300,11 +300,11 @@ clicks: 1
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:34). Werkblad opdracht 2.
 Ik doe (1 min): ik lees het bericht hardop voor en vraag: "Wat voel ik?" Dan zeggen we de drie woorden.
-Wij doen (2 min): in tweetallen schrijven ze op het werkblad bij opdracht 2: welke hefbomen en wat doe je.
-Jij doet (1 min): CONTROLE 4 op het wisbordje, tegelijk omhoog: schrijf de hefbomen (kort, gescheiden door komma's) en één woord voor je eerste stap.
+Samen (2 min): in tweetallen schrijven ze op het werkblad bij opdracht 2: welke hefbomen en wat doe je.
+Alleen (1 min): CONTROLE 4 op het wisbordje, tegelijk omhoog: iedereen schrijft de hefbomen (kort, gescheiden door komma's) en één woord voor je eerste stap.
 Goed: vertrouwdheid, angst en haast; eerste stap: stop (of controleer via Daan zelf, op school of via bellen).
-Dan klikken: het oordeel (nep) en de aanwijzingen. Wie "autoriteit" schrijft, verwart het met vertrouwdheid: een vriend heeft geen titel, wel jouw vertrouwen.
-Minder dan 80% goed: opdracht 3a samen doen voor ze zelfstandig werken.
+Dan klik ik: het oordeel (nep) en de aanwijzingen. Wie "autoriteit" schrijft, verwart het met vertrouwdheid: een vriend heeft geen titel, wel jouw vertrouwen.
+Heeft minder dan 80% het goed, dan doen we opdracht 3a samen, voordat ze zelfstandig werken.
 -->
 
 ---
@@ -319,10 +319,10 @@ Minder dan 80% goed: opdracht 3a samen doen voor ze zelfstandig werken.
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:45). Alleen starten als controle 3 en 4 goed gingen.
+ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 3 en 4 goed gingen.
 Ik zeg de zes punten: wat (havo opdracht 3 en 4, vwo opdracht 3a, 4 en 5a en 5b), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee en lever niets in; opdracht 6 is huiswerk, ongeveer 10 minuten, computer niet nodig) en klaar (begin alvast aan opdracht 6).
 Wie bij controle 3 of 4 onder de 80% bleef, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Als de les uitloopt: opdracht 5 wordt huiswerk.
+Loopt de les uit, dan wordt opdracht 5 huiswerk.
 -->
 
 ---
@@ -344,7 +344,7 @@ Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goe
 layout: end
 ---
 
-# Wie alleen let op, verliest vroeg of laat
+# Wie alleen oplet, verliest vroeg of laat
 
 Volgende les: afspraken die helpen
 

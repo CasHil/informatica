@@ -46,7 +46,7 @@ Loopt de les uit: sla 8 miljard op slide 13 over en kort het zelfstandig werken 
 
 ## Voorkennis activeren
 
-**Slide 2, 4 minuten.** Eén ophaalvraag uit B1.2: hoeveel vergelijkingen kost lineair zoeken in 1000 elementen in het ergste geval? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
+**Slide 2, 4 minuten.** Eén ophaalvraag uit B1.2: hoeveel vergelijkingen kost lineair zoeken bij 1000 elementen in het ergste geval? Iedereen schrijft een letter op het wisbordje en houdt het op mijn teken tegelijk omhoog.
 
 - Goed antwoord: C (1000).
 - Wie B (500) kiest, denkt aan het gemiddelde geval. Benoem het verschil tussen gemiddeld en ergste geval.
@@ -62,7 +62,7 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 
 | Stap | Slide | Het ene nieuwe idee | Wat er niet bij komt |
 | --- | --- | --- | --- |
-| 0 | 3, 4, 5 | Elke vraag gooit de helft weg (zelf ontdekt) | Nog geen namen, geen code |
+| 0 | 3, 4, 5 | Met elke vraag valt de helft af (zelf ontdekt) | Nog geen namen, geen code |
 | 1 | 7 | Het werkt alleen op een gesorteerde lijst | Nog geen wijzers |
 | 2 | 8 | Drie wijzers: `laag`, `hoog`, `midden` | Nog geen Python |
 | 3 | 11 | Dezelfde stappen als code, en stoppen als `laag` groter is dan `hoog` | Geen teller, geen varianten |
@@ -73,7 +73,7 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 1. Eén ronde klassikaal: ik heb een getal onder de 100, de klas vraagt "hoger of lager dan …?". Ik turf de vragen op het bord.
 2. Eén ronde in tweetallen. Opdracht: tel je vragen, wie heeft de minste nodig?
 3. Vakjesdemo (slide 4). Een gesorteerde rij van 31 dichte vakjes. De klas zegt welk vakje open moet. Ronde 1 vrij, ronde 2 met "Toon wat wegvalt" aan en de vraag "kan het met minder?". Daarna voorspelt de klas hoeveel vakjes elke manier opent, en speel ik lineair en binair af op dezelfde rij.
-4. Nog op slide 4: een leerling zegt de strategie in eigen woorden. Daarna pas slide 5 met de zin "Elke vraag gooit de helft weg".
+4. Nog op slide 4: een leerling zegt de strategie in eigen woorden. Daarna pas slide 5 met de zin "Met elke vraag valt de helft af".
 
 **Halveren tellen (slide 13).** De klas voorspelt op een wisbordje hoeveel vergelijkingen 1000 getallen hoogstens kosten. Dan kijkt ze naar het aantal balken. Daarna verklaart een leerling waarom het er zo weinig zijn.
 

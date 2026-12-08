@@ -39,7 +39,7 @@ Woorden in deze les: **document** (één ding met al zijn gegevens erin, als dic
 | 0:17 | Uitleg stap 2, controle 2 | 10, 11 | Een vakje dat ontbreekt | Voorspelt, schrijft, steekt op |
 | 0:21 | Uitleg stap 3, controle 3 | 12, 13, 14 | De graaf: twee stappen, dan in Python | Voorspelt, volgt de lijnen, schrijft, steekt op |
 | 0:30 | Uitleg stap 4 | 15 | Een lus is niet vooraf vast | Luistert, vult aan |
-| 0:32 | Controle 4 | 16 | Welke vorm past eerst | Schrijft T, D of G, steekt op |
+| 0:32 | Controle 4 | 16 | Welke vorm past het best | Schrijft T, D of G, steekt op |
 | 0:34 | Begeleide inoefening, controle 5 | 17 | Ik doe, wij doen, jij doet | Schrijft een boek als document |
 | 0:38 | Zelfstandig werken | 18 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
 | 0:46 | Afsluiting | 19, 20 | Exit-ticket, vooruitblik | Vult briefje in |

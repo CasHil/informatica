@@ -76,8 +76,8 @@ Elke stap brengt één nieuw idee. Tussen de stappen doet de leerling iets.
 
 **Ontdekken (slide 4, 9 minuten).**
 
-1. Klik 0. De zes problemen liggen op de stapel. In tweetallen, 3 minuten, werkblad opdracht 1: per probleem één letter (I, F of O) en vijf woorden waarom. Niet overleggen met andere tweetallen.
-2. Per klik legt het probleem zich in zijn kolom en komt er een reden onder. Voor elke klik vraag ik: "Wie zei imperatief? Functioneel? Objectgeoriënteerd?" Handen. Bij het webwinkel- en het afsprakenprobleem verschillen de meningen: dat is de bedoeling. Vraag: "Wat zou je nodig hebben om hierover te beslissen?"
+1. Klik 0. De zes problemen liggen op de stapel. In tweetallen, 3 minuten, werkblad opdracht 1: per probleem één letter (I, F of O) en vijf woorden waarom. De tweetallen overleggen niet met andere tweetallen.
+2. Per klik legt het probleem zich in zijn kolom en komt er een reden onder. Vóór elke klik vraag ik: "Wie zei imperatief? Functioneel? Objectgeoriënteerd?" Handen. Bij het webwinkel- en het afsprakenprobleem verschillen de meningen: dat is de bedoeling. Ik vraag: "Wat zou je nodig hebben om hierover te beslissen?"
 3. Een leerling zegt in eigen woorden waar de klas naar keek bij het kiezen. Ik schrijf drie woorden op het bord: dingen die veranderen, een reeks bewerkingen, een volgorde van stappen. Dan pas slide 5.
 
 De klas voorspelt bij elk probleem in welke kolom het komt, en let daarna op de kolom waar het in valt en op de reden eronder. Bij een twijfelgeval verklaart een leerling waarom de kaart daar ligt.
@@ -110,16 +110,16 @@ Vier controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag op slide 
 | 3 | 13 | Welk argument is zwak? | D ("Dit paradigma is nieuwer") | 3 | Slide 12 nog eens met één voorbeeld per zwak argument, en één extra "welk argument is zwak?" |
 | 4 | 14 | Sensoren: paradigma, criterium en één nadeel op het wisbordje | Functioneel, criterium testbaar of begrijpelijk, een echt nadeel | 1 en 2 | Opdracht 2 samen, zin voor zin |
 
-**Begeleide inoefening (slide 14, 5 minuten), werkblad opdracht 2.** Een app rekent elk uur de temperaturen van 100 sensoren om en middelt ze per dag. Ik doe de eerste zin (het probleem in één zin: gegevens door een reeks bewerkingen, niets te onthouden). Wij doen de tweede in tweetallen (criterium). Jij doet de derde alleen: wat kost het? Controle 4: iedereen schrijft paradigma, criterium en nadeel op het wisbordje; op mijn teken omhoog. Ik tel hoeveel leerlingen een nadeel noemen.
+**Begeleide inoefening (slide 14, 5 minuten), werkblad opdracht 2.** Een app rekent elk uur de temperaturen van 100 sensoren om en middelt ze per dag. Ik doe de eerste zin (het probleem in één zin: gegevens door een reeks bewerkingen, niets te onthouden). We doen de tweede in tweetallen (criterium). Jij doet de derde alleen: wat kost het? Controle 4: iedereen schrijft paradigma, criterium en nadeel op het wisbordje; op mijn teken omhoog. Ik tel hoeveel leerlingen een nadeel noemen.
 
 Wat de foute antwoorden betekenen:
 
-- Moment 1, antwoord A (imperatief): kan met losse lijsten, maar elke nieuwe soort maakt de lus langer. Vraag: "Wat doe je met de nieuwe soort?"
+- Moment 1, antwoord A (imperatief): kan met losse lijsten, maar elke nieuwe soort maakt de lus langer. Ik vraag: "Wat doe je met de nieuwe soort?"
 - Moment 1, antwoord B (functioneel): de leerling ziet de bewerkingen maar mist dat elke vis iets onthoudt. Een functie zonder bijwerkingen kan niets onthouden.
-- Moment 2, antwoord B (begrijpelijk) of C (testbaar): de zin gaat over de grootte van de ingreep. Vraag: "Wat zou je zeggen als de zin ging over één functie los uitproberen?"
+- Moment 2, antwoord B (begrijpelijk) of C (testbaar): de zin gaat over de grootte van de ingreep. Ik vraag: "Wat zou je zeggen als de zin ging over één functie los uitproberen?"
 - Moment 2, antwoord D (snel): de zin zegt niets over tijd.
 - Moment 3, antwoord A, B of C: de leerling noemt een criterium als zwak. Het zijn sterke argumenten, mits het probleem erbij past.
-- Moment 4, geen nadeel: de leerling maakt een reclame in plaats van een afweging. Vraag: "Wat gaat er mis als iemand anders dit moet lezen?"
+- Moment 4, geen nadeel: de leerling maakt een reclame in plaats van een afweging. Ik vraag: "Wat gaat er mis als iemand anders dit moet lezen?"
 
 ## Zelfstandig werken
 
@@ -141,7 +141,7 @@ De instructie telt mee in de tien minuten en staat ook op de slide:
 | 4 | verdieping | Een probleem waar twee vragen ja zeggen: mengen en afwegen (4a en 4b; 4c is huiswerk) | 5 minuten | overslaan | in de les |
 | 5 | synthese | Zwakke argumenten omschrijven | 5 minuten | extra | extra |
 
-Havo: 3a en 3b, samen 10 minuten. Vwo: 3a en 4, samen 10 minuten. Alles op papier: er is geen computer nodig, dus er gaat geen tijd naar opstarten. Wie bij controle 3 of 4 onder de balk zat, werkt de eerste minuten met mij aan opdracht 3a en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 3 vraag ik "Hoe controleer je dat je keuze bij het probleem past?", bij opdracht 4 "Wat is je volgende stap?".
+Havo: 3a en 3b, samen 10 minuten. Vwo: 3a en 4, samen 10 minuten. Alles op papier: er is geen computer nodig, dus er gaat geen tijd naar opstarten. Wie bij controle 3 of 4 onder de 80% zat, werkt de eerste minuten met mij aan opdracht 3a en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 3 vraag ik "Hoe controleer je dat je keuze bij het probleem past?", bij opdracht 4 "Wat is je volgende stap?".
 
 **Huiswerk:** havo ongeveer 10 minuten (3b afmaken, of 5). Vwo ongeveer 15 minuten (3b, 4c en 4 afmaken, of 5).
 

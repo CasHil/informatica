@@ -94,7 +94,7 @@ De klas voorspelt per rij een vinkje of een kruisje en let op welke van de vijf 
 | 1 | "Eerst het probleem in één zin: een sportclub houdt leden en hun aanwezigheid bij." |
 | 2 | "Dan de drie vragen. Blijven er dingen bestaan die veranderen? Ja: elk lid heeft een aanwezigheid die groeit. Gaan gegevens door een reeks bewerkingen? Nee, niet vooral. Vaste volgorde van stappen? Nee. Eén keer ja." |
 | 3 | "Dus objectgeoriënteerd, en ik zeg erbij waarom: elk lid heeft een toestand." |
-| 4 | "Wat kost het? Meer regels vooraf. Wat is het alternatief? Een lijst van dictionaries; voor tien leden kan dat ook, maar de regels over aanwezigheid verspreiden zich. Ik schrijf beide op, want zonder nadeel heb ik hoogstens niveau 1." |
+| 4 | "Wat kost het? Meer regels vooraf. Wat is het alternatief? Een lijst van dictionaries; voor tien leden kan dat ook, maar de regels over aanwezigheid staan dan verspreid. Ik schrijf beide op, want zonder nadeel heb ik hoogstens niveau 1." |
 | 5 | "Dan de uren. Ik heb drie uur. Eerste uur de kern met tests. Tweede uur de tweede versie. Derde uur de verantwoording en de controle. Ik zet erbij wanneer ik de kern aan jou laat zien: dat is mijlpaal 2." |
 
 Wat ik niet doe: het sportclub-probleem uitwerken. De leerlingen hebben een eigen probleem.
@@ -139,7 +139,7 @@ De instructie telt mee in de negen minuten en staat ook op de slide:
 | 3 | synthese | De eerste functie of klasse schrijven | 3 minuten | in de les | in de les |
 | 4 | vastzetting | Eén test erbij en uitvoeren | 1 minuut | in de les | in de les |
 
-Alle vier de stappen horen bij de les (9 minuten). Alles hierna is thuis. Wat niet af is, is huiswerk. Wie bij controle 3 of 4 onder de balk zat, werkt de eerste minuten met mij aan het planblad (regel 1 tot en met 3) en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij stap 3 vraag ik "Hoe controleer je dat je eerste functie klopt?", bij het planblad "Welke van de drie vragen was ja?".
+Alle vier de stappen horen bij de les (9 minuten). Alles hierna is thuis. Wat niet af is, is huiswerk. Wie bij controle 3 of 4 onder de 80% zat, werkt de eerste minuten met mij aan het planblad (regel 1 tot en met 3) en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij stap 3 vraag ik "Hoe controleer je dat je eerste functie klopt?", bij het planblad "Welke van de drie vragen was ja?".
 
 **Wat thuis gebeurt: de tijd per onderdeel.**
 
@@ -201,7 +201,7 @@ Na de les noteer ik per antwoord het percentage. Vraag 1: plan dat volgt uit de 
 | --- | --- | --- | --- | --- |
 | De verantwoording is een verslag van wat je deed | Een tekst over de volgorde van het bouwen | Eerst slide 3: de klas ziet dat Noor zegt waarom, niet wat ze deed | Slide 3: Noors tekst vertelt niet wat ze deed, maar waarom | Hypothese |
 | Een goede keuze heeft geen nadeel | Verantwoording zonder nadeel; controle 2, antwoord A of D | Voordoen klik 4: het nadeel hardop noemen | Controle 2: zonder nadeel hoogstens niveau 1 | Hypothese |
-| Het tweede paradigma is een kopie | De tweede versie gebruikt het kenmerk niet | Slide 6: de regel dat minstens één versie niet imperatief is | Vraag: "Waar zit het kenmerk in deze versie?" | Hypothese |
+| Het tweede paradigma is een kopie | De tweede versie gebruikt het kenmerk niet | Slide 6: de regel dat minstens één versie niet imperatief is | Ik vraag: "Waar zit het kenmerk in deze versie?" | Hypothese |
 | Meer paradigma's is beter | Een kern vol klassen, map en filter zonder reden | Slide 5 en 9: de afweging telt het zwaarst | De verantwoording noemt waarom de keuze past bij het probleem, niet hoeveel er zijn | Hypothese |
 | Een eigen probleem is altijd beter | Een groot idee dat de uren overschrijdt | Controle 3 en het planblad met uren | Mijlpaal 1: haalbaar in 3 of 4 uur, anders kleiner | Hypothese |
 

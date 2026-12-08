@@ -30,7 +30,7 @@ clicks: 1
 VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.20.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is D: opknappen verandert hoe de code eruitziet, niet wat het programma doet. Vraag 5 van de vijf vragen.
-Wie A of C kiest, noemt wat je bij het opknappen juist verandert. Wie B kiest, denkt dat opknappen korter maken is; het programma mag langer worden.
+Wie A of C kiest, noemt wat je bij het opknappen juist verandert. Wie B kiest, denkt dat opknappen betekent: korter maken. Het programma mag langer worden.
 Vervolgvraag: "Hoe weet je dat de uitvoer gelijk is gebleven?" Na elke verandering uitvoeren.
 Ophaalvraag uit een eerdere unit (S.2), mondeling: "In S.2 was je robot voor je buur en voerde je zijn stappenplan letterlijk uit. Wat zag jij wat de maker zelf niet zag?" Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 Brug: "Bij een uitbreiding wil je dat er iets bij komt, en dat de rest hetzelfde blijft. Kijk of dat lukt."
@@ -76,8 +76,8 @@ clicks: 3
 <Stagger :at="1">
 
 - Toevoegen: vier stappen, alle tests opnieuw
-- Opknappen: noem een verandering, uitvoer gelijk
-- Melden: deed, verwachtte, gebeurde
+- Opknappen: verander de vorm, niet de uitvoer
+- Melden: wat je deed, verwachtte en zag
 
 </Stagger>
 
@@ -148,7 +148,7 @@ PRACTICUM, deel 1 (0:13 tot 0:27). Werkblad stap 1 tot en met 4.
 Ik zeg de zes punten: wat (stap 1 tot en met 4), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, ander tweetal, ik), het werk (ik teken mijlpaal 4 af) en klaar (de volgende uitbreiding in vier stappen). Stap 1 doet iedereen nu meteen: ik wacht tot elk tweetal een bestand met les3 in de naam open heeft.
 Ik teken eerst mijlpaal 3 af bij wie dat nog moet, in de volgorde van de exit-tickets van vorige les. Wie de kern nog niet af heeft, maakt eerst de kern af.
 Daarna mijlpaal 4: de eis en de test op het werkblad, de kolom "opnieuw getest", twee tests uitvoeren, en een regelvraag aan elk van de twee.
-Veel gezien: twee uitbreidingen tegelijk. "Welke test je het eerst? Zet de andere terug."
+Veel gezien: twee uitbreidingen tegelijk. "Welke test doe je als eerste? Zet de andere terug."
 Een KeyError na een nieuwe sleutel in de dictionary: "Hebben je proefgegevens die sleutel ook?"
 -->
 

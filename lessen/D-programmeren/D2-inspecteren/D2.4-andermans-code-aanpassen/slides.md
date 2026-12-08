@@ -29,7 +29,7 @@ clicks: 1
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit het practicum (D1.24).
-Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft een letter en houdt hem op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is B: een uitbreiding die zelf goed werkt, kan iets anders stukmaken. Dat zagen jullie in D1.24.
 Wie A kiest, is dat vergeten. Wie C kiest, gelooft een programma dat bij één voorbeeld werkt. Wie D kiest, haalt soorten testgevallen en momenten door elkaar.
 Vervolgvraag mondeling: "Wie voerde die tests in het practicum uit?" Jijzelf, met de hand. "En sinds vorige les?" De computer, met assert.
@@ -228,7 +228,7 @@ CONTROLE 1 (0:15 tot 0:17), doel 1. Wisbordjes, tegelijk omhoog. Daarna klikken.
 Goed is C: in bon staat geen return. Hij zet regels op het scherm en geeft niets terug.
 Wie A of D kiest, ziet wat op het scherm komt als iets wat eruit komt: print tegenover return (D1.11). Wie B kiest, heeft de kaart niet ingevuld.
 Vervolgvraag mondeling: "Kun je bon testen met een assert?" Nee, er komt niets terug om te vergelijken. Je test hem door de bon die je verwacht vooraf op te schrijven.
-Minder dan 80% goed: terug naar de vorige slide, klik 3. Een leerling zoekt op het werkblad een return in bon.
+Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, klik 3. Een leerling zoekt op het werkblad een return in bon.
 -->
 
 ---
@@ -279,7 +279,7 @@ CONTROLE 2 (0:21 tot 0:23), doel 2. Wisbordjes, tegelijk omhoog. Daarna klikken.
 Goed is A: prijs maakt het bedrag van één persoon, en daar gaat de pas eraf (regel 7 en 8).
 Wie C kiest, zoekt de plek waar hij het resultaat ziet, niet waar het gemaakt wordt. Wie B kiest, denkt dat alles met geld in totaal zit: totaal telt alleen op. Wie D kiest, verwart de gegevens (wie heeft een pas) met de regel (wat een pas waard is).
 Vervolgvraag mondeling: "Welke regel in prijs?" Regel 8.
-Minder dan 80% goed: terug naar de vorige slide, en samen vanaf de bon de aanroep volgen tot de functie die het bedrag maakt.
+Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, en samen vanaf de bon de aanroep volgen tot de functie die het bedrag maakt.
 -->
 
 ---
@@ -335,7 +335,7 @@ CONTROLE 3 (0:27 tot 0:29), doel 3. Wisbordjes, tegelijk omhoog. Daarna klikken.
 Goed is B: de oude test zegt dat ik iets heb stukgemaakt wat eerst werkte. Het zoekgebied is klein: mijn laatste verandering.
 Wie A of D kiest, ziet een test die niet klopt als een probleem van de test. Een test verander je alleen als de wens de eis verandert. Wie C kiest, vindt de nieuwe test genoeg.
 Vervolgvraag mondeling: "Wanneer mag je een oude test wel aanpassen?" Als de wens zegt dat de uitkomst anders moet worden. Dat komt in opdracht 5.
-Minder dan 80% goed: terug naar slide 4, klik 2. Daar klopte de nieuwe test, en toch kreeg de peuter geld toe.
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 4, klik 2. Daar klopte de nieuwe test, en toch kreeg de peuter geld toe.
 -->
 
 ---
@@ -404,7 +404,7 @@ CONTROLE 4 op het wisbordje: "Na welke regel zet je de twee nieuwe regels? Schri
 Wie "na regel 10" of "na regel 8" schrijft, doet de vorige verandering na. Wie bij de senior met pas 5 verwacht, heeft de tweede zin van de wens niet gebruikt.
 Dan pas klikken. De klas let op welke test rood wordt. Klik 1: de regels onderaan. Eén test klopt niet. Klik 2: na regel 6. Alles goed.
 "Vorige keer was onderaan goed. Nu niet. Waarom?" De regel voor gratis moest de pas overschrijven. De regel voor senioren moet vóór de pas komen.
-Minder dan 80% goed bij het wisbordje: eerst samen prijs(70, True) sporen met de regels onderaan, dan pas de demo.
+Heeft minder dan 80% het goed bij het wisbordje, dan sporen we eerst samen prijs(70, True) met de regels onderaan. Pas daarna volgt de demo.
 -->
 
 ---
@@ -419,7 +419,7 @@ Minder dan 80% goed bij het wisbordje: eerst samen prijs(70, True) sporen met de
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 4 goed ging. Anders bouw ik opdracht 2 klassikaal op mijn scherm.
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 4 goed ging. Anders bouw ik opdracht 2 klassikaal op mijn scherm.
 Ik zeg de zes punten: wat (opdracht 2, daarna havo 3a en 3b, vwo 4a en 4b), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer van tien minuten), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat huiswerk is, zeg ik erbij) en klaar (opdracht 6).
 Schermen omhoog: zwembad.py staat open. Eerst een kopie bewaren onder een nieuwe naam.
 Wie bij controle 4 onder de balk bleef, werkt eerst met mij aan opdracht 2.

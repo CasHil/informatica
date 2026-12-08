@@ -29,7 +29,7 @@ Elke pixel heeft 3 bytes. Schrijf de letter op je wisbordje.
 <Keuze :opties="['60', '200', '600', '30']" :goed="2" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit C4.5: bytes = pixels keer bytes per pixel. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken: 20 keer 10 is 200 pixels, keer 3 is 600 bytes.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit C4.5: bytes = pixels keer bytes per pixel. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Daarna klik ik: 20 keer 10 is 200 pixels, keer 3 is 600 bytes.
 Wie 60 kiest, deelt door 10 of vergeet een stap. Wie 200 kiest, vergeet de bytes per pixel. Wie 30 kiest, telt 20 plus 10.
 Tweede vraag mondeling, uit D1.8: "Welke getallen geeft range(0, 10, 4)?" (0, 4 en 8). Dat is straks lijst A: elke vier stappen een meting.
 Vervolgvraag mondeling: "Vorige les zetten we een plaatje in getallen. Wat kun je nog meer meten? Wat zou je meten bij geluid?" Ze noemen het volume of de toonhoogte. Ik laat het open: dat gaan we uitzoeken.
@@ -37,11 +37,11 @@ Vervolgvraag mondeling: "Vorige les zetten we een plaatje in getallen. Wat kun j
 
 ---
 
-# Geef een golf door in getallen
+# Beschrijf een golf met getallen
 
 - Drie lijsten met metingen: A, B en C
 - Teken elke lijst als punten met lijnen
-- Welke lijst geeft de golf best terug?
+- Welke lijst geeft de golf het beste weer?
 
 <Timer :minuten="6" />
 
@@ -136,7 +136,7 @@ Minder dan 80% goed: terug naar slide 6 en samen rekenen: 1 seconde is 100, 2 se
 clicks: 4
 ---
 
-# Wat doen meer bits per meting?
+# Wat verandert er met meer bits per meting?
 
 <Bitdiepte />
 
@@ -186,7 +186,7 @@ Drie vragen die de klas meezegt: "Hoeveel samples per seconde? Hoeveel bytes per
 clicks: 1
 ---
 
-# Telefoongeluid: 10 seconden in bytes
+# Hoeveel bytes is 10 seconden telefoongeluid?
 
 8 000 samples per seconde, 1 byte per sample, 1 kanaal.
 

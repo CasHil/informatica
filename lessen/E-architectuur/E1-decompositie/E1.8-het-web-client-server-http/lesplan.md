@@ -163,7 +163,7 @@ Wie bij moment 4 of 5 fout had, werkt de eerste minuten met mij aan opdracht 1c 
 3. Waarom kost één pagina meerdere verzoeken? (doel 3)
 4. Wat snap je nog niet helemaal?
 
-Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: "de vrager maakte de fout" … %, "de server" … %, anders … %. Vraag 3: goed … %, fout … %. Is minder dan 80% goed bij vraag 2, dan stel ik aan het begin van E1.9 bij de ophaalvraag één extra mondelinge vraag: "Bij een 4xx ligt het aan de vrager en bij een 5xx aan de server. Welke is 404?" Slide 19 is de vooruitblik op E1.9.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: "de vrager maakte de fout" … %, "de server" … %, anders … %. Vraag 3: goed … %, fout … %. Is bij vraag 2 minder dan 80% goed, dan stel ik aan het begin van E1.9 bij de ophaalvraag één extra mondelinge vraag: "Bij een 4xx ligt het aan de vrager en bij een 5xx aan de server. Welke is 404?" Slide 19 is de vooruitblik op E1.9.
 
 ## Differentiatie havo/vwo
 

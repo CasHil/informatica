@@ -158,7 +158,7 @@ Wie bij moment 4 fout had, werkt de eerste minuten met mij aan opdracht 3a (de m
 
 1. Wat is bij het lenen van een boek de gebeurtenis, en welk gegeven hoort erbij? (doel 1)
 2. Waar hoort "kaft gescheurd" bij: leerling, boek of uitlening? (doel 2, antwoord: boek)
-3. Doel: weten wie te laat is. Noem één gegeven dat je nodig hebt en dat de tekst niet geeft. (doel 3, antwoord: de datum waarop het boek terugkwam)
+3. Het doel is weten wie te laat is. Welk gegeven heb je nodig dat niet in de tekst staat? (doel 3, antwoord: de datum waarop het boek terugkwam)
 
 Na de les noteer ik per antwoord het percentage. Vraag 1: uitlening … %, leerling … %, anders … %. Vraag 2: boek … %, uitlening … %, anders … %. Vraag 3: terugbrengdatum … %, een gegeven uit de tekst … %, anders … %. Is bij een vraag minder dan 80% goed, dan begin ik de volgende les met één extra situatie hardop bij dat doel.
 

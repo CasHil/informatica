@@ -33,7 +33,7 @@ const dictBreedte = computed(() => `max(8px, ${(100 / g.value.n).toFixed(4)}%)`)
       <div class="st-balkvak"><div class="st-balk st-dict" :style="{ width: dictBreedte }" /></div>
       <div class="st-getal">1</div>
     </div>
-    <p class="les-bijschrift">Aantal kaarten dat de computer bekijkt. De bovenste balk is steeds even lang gemaakt.</p>
+    <p class="les-bijschrift">Zoveel kaarten bekijkt de computer. De bovenste balk is steeds even lang getekend.</p>
   </div>
 </template>
 

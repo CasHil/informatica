@@ -58,7 +58,7 @@ const SCENARIOS: Record<string, { rijen: Rij[]; klokken: number; fasen: string[]
       'Klokslag 2: cel 0 wordt gedecodeerd, cel 1 (SPRING 4) wordt opgehaald.',
       'Klokslag 3: SPRING 4 wordt gedecodeerd. De machine weet nog niet dat hij springt en haalt cel 2 op.',
       'Klokslag 4: SPRING 4 wordt uitgevoerd, de teller wordt 4. Cel 2 en 3 zijn al in de band: ze gaan weg.',
-      'Klokslag 5: nu pas haalt de machine cel 4 op. Twee klokslagen verloren.',
+      'Klokslag 5: nu pas haalt de machine cel 4 op. Dat kost twee klokslagen.',
       'Klokslag 6: daarna loopt de band weer vol.',
       'Klokslag 7: cel 6 (STOP) wordt opgehaald.',
       'Klokslag 8: STOP wordt gedecodeerd.',

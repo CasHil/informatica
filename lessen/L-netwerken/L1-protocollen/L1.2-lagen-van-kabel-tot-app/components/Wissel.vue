@@ -29,7 +29,7 @@ const regel = [
     <div v-for="(l, i) in lagen" :key="i" class="ws-laag" :class="{ 'is-nieuw': l.nieuw }">
       <span class="ws-naam">{{ l.naam }}</span>
       <span class="ws-ding">{{ l.ding }}</span>
-      <span class="ws-vlag" :style="{ visibility: stap >= 1 ? 'visible' : 'hidden' }">{{ l.nieuw ? 'nieuw' : 'zelfde' }}</span>
+      <span class="ws-vlag" :style="{ visibility: stap >= 1 ? 'visible' : 'hidden' }">{{ l.nieuw ? 'nieuw' : 'gelijk' }}</span>
     </div>
     <p class="ws-regel">{{ regel[stap] }}</p>
   </div>

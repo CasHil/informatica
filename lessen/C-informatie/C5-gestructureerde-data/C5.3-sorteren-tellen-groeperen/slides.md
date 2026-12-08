@@ -34,9 +34,9 @@ WHERE leerling_id = 7 AND cijfer < 5.5;
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit C5.2: WHERE met een vergelijking en AND. Tabel cijfers staat op het werkblad.
-Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Daarna klik ik pas.
 Goed: A. Leerling 7 heeft cijfer 17 (4.0), 18 (6.0) en 24 (5.0). Onder 5.5 zijn 17 en 24.
-Wie B kiest, leest alleen de eerste voorwaarde. Wie C of D kiest, mist één rij: de leerling kijkt de tabel niet helemaal door.
+Wie B kiest, leest alleen de eerste voorwaarde. Wie C of D kiest, ziet één rij over het hoofd: de leerling kijkt de tabel niet helemaal door.
 Mondelinge traceervraag uit D1.16 (een eerdere unit): "`d = {"Sam": 2}`. Wat is `"Noor" in d`, en wat doe je om Noor toe te voegen met de waarde 1?" Eerst False, dan `d["Noor"] = 1`. Dat heb ik straks nodig bij opdracht 7 (tellen met een dictionary). Wacht minstens drie seconden en kies de leerling met een naamstokje. Zegt iemand True, dan loop ik de dictionary sleutel voor sleutel na en noem ik de waarden hardop.
 Zeg erna: "Je kreeg rijen terug. Vandaag laten we de database sorteren en tellen."
 -->
@@ -90,7 +90,7 @@ layout: statement
 build: lines
 ---
 
-# Eerst op een hoop, dan tellen per hoop
+# Eerst bij elkaar zetten, dan per hoop tellen
 
 <!--
 ONTDEKKEN (0:09). De ontdekking in één zin, gezegd door een leerling: sorteren zet gelijke waarden bij elkaar, en tellen per hoop geeft één regel per hoop.
@@ -131,7 +131,7 @@ const stappen = [
   { sql: kort },
   { sql: [...kort, 'ORDER BY voornaam'], regel: [2], volgorde: [2, 7, 5, 4, 1, 6, 0, 3], zeg: 'Oplopend is de standaard: van A tot Z.' },
   { sql: [...kort, 'ORDER BY voornaam DESC'], regel: [2], volgorde: [3, 0, 6, 1, 4, 5, 7, 2], zeg: 'DESC betekent aflopend: van Z tot A.' },
-  { sql: [...kort, 'ORDER BY klas'], regel: [2], volgorde: [0, 2, 4, 6, 1, 3, 5, 7], zeg: 'Gelijke waarde: dan kiest de database zelf de volgorde.' },
+  { sql: [...kort, 'ORDER BY klas'], regel: [2], volgorde: [0, 2, 4, 6, 1, 3, 5, 7], zeg: 'Bij gelijke waarden kiest de database zelf de volgorde.' },
 ]
 </script>
 
@@ -141,7 +141,7 @@ const stappen = [
 UITLEG stap 1 (0:11 tot 0:14). Eén nieuw idee: ORDER BY sorteert het resultaat op een kolom.
 Voorspel bij elke klik eerst: "Wie staat bovenaan?" Klik 1: ORDER BY voornaam: Daan bovenaan, Yara onderaan. Klik 2: DESC: omgekeerd. ASC (oplopend) is de standaard en hoeft er niet bij.
 Klik 3: ORDER BY klas. Vier leerlingen hebben 4H. Zeg: "De database belooft niet wie van die vier bovenaan staat." Wie een vaste volgorde wil, geeft een tweede kolom (vwo, opdracht 6).
-ORDER BY staat altijd aan het eind van de zoekopdracht, na WHERE. Getallen sorteer je op waarde (4.5 komt voor 10), tekst op alfabet.
+ORDER BY staat altijd aan het eind van de zoekopdracht, na WHERE. Getallen sorteer je op waarde (4.5 komt voor 10), tekst in alfabetische volgorde.
 De klas let op wie bovenaan staat. Een leerling verklaart waarom Daan bovenaan staat en wat DESC verandert.
 Niet erbij: sorteren op twee kolommen (alleen vwo), LIMIT.
 -->
@@ -344,7 +344,7 @@ const stappen = [
 <TabelSpoor :tabel="leerlingen" :stappen="stappen" />
 
 <!--
-CONTROLE 4 (0:32 tot 0:35). Doel 1: sorteren, samen met WHERE. Werkblad opdracht 2b. Iedereen schrijft de hele zoekopdracht op het wisbordje, 90 seconden, zonder te kijken. Op mijn teken tegelijk omhoog. Dan klik.
+CONTROLE 4 (0:32 tot 0:35). Doel 1: sorteren, samen met WHERE. Werkblad opdracht 2b. Iedereen schrijft de hele zoekopdracht op het wisbordje, 90 seconden, zonder te kijken. Op mijn teken gaan alle bordjes tegelijk omhoog. Dan klik ik.
 Goed: SELECT voornaam FROM leerlingen WHERE klas = '4H' ORDER BY voornaam DESC; Resultaat: Sam, Ravi, Milan, Daan.
 Fouten: ORDER BY vóór WHERE (syntax error), geen DESC (Daan bovenaan), klas = 4H zonder aanhalingstekens, SELECT * (te veel kolommen), twee keer ORDER BY.
 Heeft minder dan 80% het goed, doe dan nog één vraag samen: "De cijfers van vak 3, het hoogste bovenaan." Pas daarna begint het zelfstandig werken.

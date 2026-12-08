@@ -35,7 +35,7 @@ print(getal + 1)
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.11: de aanroep wordt vervangen door de waarde die terugkomt.
-Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is A: dubbel(5) wordt 10, die gaat in getal, en 10 + 1 is 11.
 Wie C kiest, haalt print en return door elkaar: deze functie heeft een return. Wie D kiest, telt eerst 1 op en verdubbelt dan.
 Tweede vraag mondeling, uit S.1: "Je schreef daar een toestand op, zoals WK | BG. Wat zegt zo'n toestand?" (wie er op dat moment waar staat: een momentopname). Vandaag tekenen we ook een momentopname: welke vakjes bestaan er op dit punt? Wie "de oplossing" zegt, vraag ik: "Was dat één moment, of de hele weg?"
@@ -174,7 +174,7 @@ clicks: 3
 <!--
 DOELEN (0:11 tot 0:12). De doelen komen bewust na de drie programma's: de leerlingen hebben de regel dan zelf gevonden.
 Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
-Waarom dit ertoe doet: omdat elke functie zijn eigen vakjes heeft, kun je een functie gebruiken zonder te weten welke namen erin staan. Niets van binnen lekt naar buiten. Zo kunnen tien mensen aan één programma werken zonder elkaars variabelen te slopen.
+Waarom dit ertoe doet: omdat elke functie zijn eigen vakjes heeft, kun je een functie gebruiken zonder te weten welke namen erin staan. Niets van binnen komt naar buiten. Zo kunnen tien mensen aan één programma werken zonder elkaars variabelen per ongeluk te veranderen.
 -->
 
 ---
@@ -237,7 +237,7 @@ CONTROLE 1 (0:17 tot 0:19). Wisbordjes, tegelijk omhoog.
 Goed is A: de functie maakt een eigen vakje kleur in zijn kader. Dat verdwijnt. Het vakje van het hoofdprogramma is nooit aangeraakt.
 Wie B kiest, denkt dat er maar één vakje kleur is. Terug naar de vorige slide, klik 4: twee vakjes.
 Wie C kiest, denkt dat de functie ook print. Wie D kiest, verwart dit met het programma met totaal: hier bestaat kleur wel in het hoofdprogramma.
-Minder dan 80% goed: dit programma op het bord naspelen, een leerling tekent de twee kaders.
+Heeft minder dan 80% het goed, dan spelen we dit programma op het bord na en tekent een leerling de twee kaders.
 -->
 
 ---
@@ -302,7 +302,7 @@ CONTROLE 2 (0:23 tot 0:25). Wisbordjes, tegelijk omhoog.
 Goed is B: elke aanroep krijgt een nieuw, leeg kader. De teller van de vorige aanroep is verdwenen.
 Wie A kiest, denkt dat het vakje teller blijft bestaan tussen de aanroepen. Dat is de misconceptie die ik hier wil vangen.
 Wie C kiest, print voor het optellen. Wie D kiest, denkt dat alleen het eindresultaat geprint wordt.
-Minder dan 80% goed: op het bord drie keer een kader tekenen en uitvegen.
+Heeft minder dan 80% het goed, dan teken ik op het bord drie keer een kader en veeg ik het weer uit.
 -->
 
 ---
@@ -333,7 +333,7 @@ Het werkt dus. Is het ook verstandig? Dat komt op de volgende slide.
 clicks: 1
 ---
 
-# Naar buiten kijken kan, buiten veranderen niet
+# Een functie kan buiten lezen, maar niet veranderen
 
 <div class="cols-2">
 <div>
@@ -396,11 +396,11 @@ Opdracht 1c: schrijf de uitvoer op je wisbordje.
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:36). Op papier.
-1a doe ik voor op het bord, de klas zegt voor (ik doe, jullie helpen): twee kaders tekenen, uitvoer 20 15.
+1a doe ik voor op het bord en de klas zegt wat ik moet opschrijven (ik doe, jullie helpen): twee kaders tekenen, uitvoer 20 15.
 1b in tweetallen (wij doen): de wissel uit D1.2 in een functie. Uitvoer 1 2: er is in het hoofdprogramma niets gewisseld.
 1c alleen (jij doet). Dan klikken en op het wisbordje: de uitvoer van 1c. Goed: 4 8.
 Wie 8 16 schrijft, denkt dat de functie het vakje getal van het hoofdprogramma verandert. Wie 8 8 schrijft, denkt dat alleen de eerste aanroep dat doet. Wie 4 16 schrijft, denkt dat de uitkomst van regel 6 ergens bewaard blijft.
-Minder dan 80% goed: 1c samen op het bord met kaders, daarna pas zelfstandig werken.
+Heeft minder dan 80% het goed, dan doen we 1c samen op het bord met kaders. Pas daarna gaat de klas zelfstandig werken.
 -->
 
 ---
@@ -408,7 +408,7 @@ Minder dan 80% goed: 1c samen op het bord met kaders, daarna pas zelfstandig wer
 # Nu jij: werk verder op het werkblad
 
 - Havo: 2, 3. Vwo: bord, 3, 5
-- Alleen; eerste twee minuten zonder hulp
+- Alleen, de eerste twee minuten zonder hulp
 - Vast? Hulpkaart, dan buur, dan ik
 - Klaar? Opdracht 7. Ik kijk mee
 
@@ -420,7 +420,7 @@ Ik zeg de zes punten: wat (de route; opdracht 2, 3 en 5), hoe (alleen, de eerste
 Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 2a. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Havo begint meteen. De vwo-leerlingen komen drie minuten bij het bord voor de volgende slide en beginnen daarna aan opdracht 3 en 5.
 Opdracht 2 en 5 zijn op papier, opdracht 3 is op de computer. Ik loop na de vwo-instructie eerst langs de leerlingen die bij de wisbordjes twijfelden.
-Veel gezien bij opdracht 3: wel return toevoegen, maar de waarde bij de aanroep niet opvangen. Dan blijft de NameError.
+Dit gaat vaak mis bij opdracht 3: wel return toevoegen, maar de waarde bij de aanroep niet opvangen. Dan blijft de NameError.
 Huiswerk: opdracht 4 en 6, voor havo zonder 4d (ongeveer 25 minuten), voor vwo met 4d (ongeveer 30 minuten).
 -->
 
@@ -460,7 +460,7 @@ const stappenC = [
 
 <!--
 ZELFSTANDIG WERKEN, instructie voor vwo (0:36 tot 0:39). Alleen voor de vwo-groep bij het bord, havo werkt door. De klok van de vorige slide houd ik zelf in de gaten.
-Eén nieuw idee: als een functie een andere functie aanroept, komt er een kader bovenop. De kaders vormen een stapel: wat er het laatst bij kwam, gaat er het eerst weer af.
+Eén nieuw idee: als een functie een andere functie aanroept, komt er een kader bovenop. De kaders vormen een stapel: wat er als laatste bij kwam, gaat er als eerste weer af.
 Klik 6 is de klik waar het om gaat: twee bladwijzers, twee kaders. Klik 7 en 8: twee vakjes x met een verschillende waarde.
 Voor klik 10: "Naar welke bladwijzer ga ik terug?" De laatste.
 De klas let op de twee vakjes x; een leerling verklaart welke de bovenste functie gebruikt.
@@ -497,7 +497,7 @@ print(getal)
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1) 7. De functie maakt een eigen vakje getal in zijn kader; dat verdwijnt. Het vakje van het hoofdprogramma verandert niet. 2) Laat de functie de waarde teruggeven met return, en vang hem op bij de aanroep: totaal = bereken(). 3) Erin via parameters, eruit via return.
-Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 1, dan zet ik aan het begin van D1.13 dit programma met de twee kaders op het bord.
+Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 1 goed, dan zet ik aan het begin van D1.13 dit programma met de twee kaders op het bord.
 -->
 
 ---

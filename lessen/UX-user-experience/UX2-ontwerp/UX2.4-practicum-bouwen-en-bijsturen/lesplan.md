@@ -79,7 +79,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 6: 3 minuten, waa
 - Wie B kiest, denkt aan het scherm mislukt uit UX2.3 (een toestand van de app); dat is inhoud, geen fout in het pad.
 - Wie D kiest, kijkt naar iets uit UX2.1 en heeft de woorden uit de vorige les niet onthouden.
 - Vervolgvraag, mondeling: "Wat was jullie meetteken in UX2.2?" Dat gebruiken ze vandaag in de test.
-- Ophaalvraag uit een eerdere unit, mondeling (UX1.2): "Een melding laat je je schuldig voelen. Is dat een effect op denken, doen of voelen?" Voelen (affectief). Wie dat niet weet, kent de drie soorten effect nog niet goed genoeg; dan herhaal ik ze kort voordat het gevoelscijfer in de testnotitie aan bod komt (slide 6, klik 4). Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
+- Ophaalvraag uit een eerdere les, mondeling (UX1.2): "Een melding laat je je schuldig voelen. Is dat een effect op denken, doen of voelen?" Voelen (affectief). Wie dat niet weet, kent de drie soorten effect nog niet goed genoeg; dan herhaal ik ze kort voordat het gevoelscijfer in de testnotitie aan bod komt (slide 6, klik 4). Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 - Brug: "Een prototype dat klopt, is nog niet een prototype dat werkt voor een ander. Dat testen we vandaag."
 
 ## Uitleg in kleine stappen
@@ -117,7 +117,7 @@ Vragen die helpen zonder te verklappen: "Waarom 6 en niet 3?", "Waar zitten de g
 
 Ik zeg erbij: één tester is geen bewijs, het is een eerste signaal. Waarop de klas let: wat ik wel en niet opschrijf. Een leerling verklaart waarom ik de tester niet zeg waar hij moet tikken.
 
-**Slide 8, 2 minuten, één wijziging.** Eerst voorspellen: "Wat verandert er als ik dit link maak?" Drie klikken.
+**Slide 8, 2 minuten, één wijziging.** Eerst voorspellen: "Wat verandert er als ik hier een link van maak?" Drie klikken.
 
 | Klik | Wat ik zeg |
 | --- | --- |

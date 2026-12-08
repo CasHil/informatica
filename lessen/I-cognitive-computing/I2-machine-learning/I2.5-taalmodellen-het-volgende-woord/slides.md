@@ -28,9 +28,9 @@ Het model scoort 98% op de trainingsdata en 60% op de testdata.
 <Keuze :opties="['De computer rekent fout', 'Het model is te simpel', 'De testdata zijn fout', 'Het model is overfit']" :goed="3" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit I2.4. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
-Goed: D, overfitten: te precies op de trainingsdata gepast. Wie A kiest, zoekt de fout in de machine. Wie B kiest, draait het om: een te simpel model scoort ook op de trainingsdata slecht. Wie C kiest, zoekt de fout bij de testdata: er is geen reden voor.
-Vervolgvraag: "Hoe zie je dit?" Door te testen op data die het model nooit zag. Dat komt vandaag terug.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit I2.4. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
+Goed: D, overfitten: te precies op de trainingsdata afgestemd. Wie A kiest, zoekt de fout in de machine. Wie B kiest, draait het om: een te simpel model scoort ook op de trainingsdata slecht. Wie C kiest, zoekt de fout bij de testdata: er is geen reden voor.
+Vervolgvraag: "Hoe zie je dit?" Antwoord: door te testen op data die het model nooit zag. Dat komt vandaag terug.
 Tweede vraag mondeling, uit D1.16: "In punten = {"Sam": 7}: wat is de sleutel en wat is de waarde?" (sleutel "Sam", waarde 7). Ik wacht minstens drie seconden, kies met een naamstokje en laat een tweede leerling het in eigen woorden herhalen. Ik heb dit straks nodig bij de teller in Python.
 Brugzin: "Een model leert uit trainingsdata. Vandaag kijken we naar het model waar je elke dag mee praat: wat is zijn trainingsdata, en wat leert het?"
 -->
@@ -44,9 +44,9 @@ layout: statement
 Schrijf één woord op je wisbordje
 
 <!--
-ONTDEKKEN (0:03 tot 0:05). Iedereen schrijft één woord, op mijn teken tegelijk omhoog. Ik turf de drie vaakste woorden op het bord.
-Vraag: "Waarom schreef je dit woord?" Verwacht: omdat het logisch is, omdat je het vaak zegt.
-Zeg: "Niemand van jullie leerde dit uit een regel. Jullie hebben het vaak gehoord." Nog niets over kansen of modellen.
+ONTDEKKEN (0:03 tot 0:05). Iedereen schrijft één woord op. Op mijn teken gaan alle bordjes tegelijk omhoog. Ik turf de drie vaakste woorden op het bord.
+Ik vraag: "Waarom schreef je dit woord?" Ik verwacht: omdat het logisch is, omdat je het vaak zegt.
+Ik zeg: "Niemand van jullie leerde dit uit een regel. Jullie hebben het vaak gehoord." Nog niets over kansen of modellen.
 -->
 
 ---
@@ -68,7 +68,7 @@ de kat zit op de mat .
 <!--
 ONTDEKKEN (0:05 tot 0:08). Dit is alles wat de machine gelezen heeft. De tekst staat ook op het werkblad.
 In tweetallen: schrijf op welke woorden er op "de" volgen en hoe vaak. Tel ook de keren dat "de" in het midden van een zin staat.
-Loop rond: wie alleen de eerste woorden telt, mist "op de" en "eet de". Het punt aan het eind telt als een woord.
+Ik loop rond: wie alleen de eerste woorden telt, ziet "op de" en "eet de" over het hoofd. Het punt aan het eind telt als een woord.
 Controle van het antwoord op de volgende slide: kat 4, bank 3, hond 3, mat 3, vis 1.
 -->
 
@@ -79,9 +79,9 @@ Controle van het antwoord op de volgende slide: kat 4, bank 3, hond 3, mat 3, vi
 <Volgwoord :corpus="['de kat zit op de mat','de hond zit op de bank','de kat eet de vis','de hond eet het brood','de kat slaapt op de bank','de hond slaapt op de mat','het kind eet het brood','het kind zit op de bank','de kat zit op de mat']" :pad="['de']" />
 
 <!--
-ONTDEKKEN (0:08 tot 0:09). Vergelijk met jullie telling: kat 4, bank 3, hond 3, mat 3, vis 1. Samen 14.
-Vraag aan een leerling: "Zeg in eigen woorden wat deze tabel is." Verwacht: wat er na "de" kwam, en hoe vaak.
-Vraag: "Is dit een regel of een telling?" Een telling.
+ONTDEKKEN (0:08 tot 0:09). Ik vergelijk met jullie telling: kat 4, bank 3, hond 3, mat 3, vis 1. Samen 14.
+Ik vraag een leerling: "Zeg in eigen woorden wat deze tabel is." Ik verwacht: wat er na "de" kwam, en hoe vaak.
+Ik vraag: "Is dit een regel of een telling?" Een telling.
 -->
 
 ---
@@ -106,7 +106,7 @@ clicks: 3
 
 - Maken: tabel en kans uit een tekst
 - Bouwen: een zin, en waarom hij herhaalt
-- Uitleggen: hoe onwaarheid ontstaat, in twee zinnen
+- Uitleggen: hoe onwaarheden ontstaan, in twee zinnen
 
 </Stagger>
 
@@ -127,10 +127,10 @@ clicks: 1
 
 <!--
 UITLEG stap 1 (0:12 tot 0:15). Eén nieuw idee: een telling wordt een kans, geschreven als "3 van 14". "Mat" kwam drie keer na "de", en "de" had in totaal 14 volgwoorden.
-CONTROLE 1: wisbordjes, tegelijk omhoog, dan klikken.
+CONTROLE 1: iedereen houdt het wisbordje tegelijk omhoog, daarna klik ik.
 Wie A kiest, telt "mat" verkeerd. Wie B kiest, deelt door het aantal zinnen (9). Wie D kiest, deelt door het aantal verschillende woorden (5).
-Minder dan 80% goed: terug naar de vorige slide, een leerling leest de balk van "mat" voor.
-Niet bij deze stap: procenten en breuken rekenen. "3 van 14" is genoeg.
+Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide en leest een leerling de balk van "mat" voor.
+Ik reken in deze stap niet met procenten en breuken. "3 van 14" is genoeg.
 -->
 
 ---
@@ -142,9 +142,9 @@ clicks: 6
 <Volgwoord :corpus="['de kat zit op de mat','de hond zit op de bank','de kat eet de vis','de hond eet het brood','de kat slaapt op de bank','de hond slaapt op de mat','het kind eet het brood','het kind zit op de bank','de kat zit op de mat']" :pad="['de','kat','slaapt','op','de','mat','.']" />
 
 <!--
-VOORDOEN, hardop denken (0:15 tot 0:20). Eerst voorspellen: "Wat kan er nu komen?" Dan klikken. Zeg waarop de klas let: de tabel kijkt alleen naar het laatste woord. Aan het eind verklaart een leerling waarom het model een zin kan bouwen die nergens stond.
+VOORDOEN, hardop denken (0:15 tot 0:20). Eerst laat ik voorspellen: "Wat kan er nu komen?" Dan klik ik. Ik zeg waarop de klas let: het model gebruikt alleen het laatste woord. Aan het eind legt een leerling uit waarom het model een zin kan bouwen die nergens stond.
 Klik 0: "Ik begin met de. Kat komt het vaakst, vier van veertien. Moet ik altijd kat kiezen?"
-Klik 1: "Ik kies kat. Ik kijk alleen nog naar het laatste woord. Na kat: zit twee keer, eet een keer, slaapt een keer. Ik kies slaapt. Niet het vaakste, maar het kan."
+Klik 1: "Ik kies kat. Ik kijk alleen nog naar het laatste woord. Na kat: zit twee keer, eet een keer, slaapt een keer. Ik kies slaapt. Dat is niet het vaakste woord, maar het kan."
 Klik 2: "Slaapt. Daarna altijd op, twee van de twee." Klik 3: "Op. Daarna altijd de, zes van de zes."
 Klik 4: "De. De tabel is weer dezelfde als in het begin. Het model weet niet meer dat hier eerst kat slaapt op stond. Ik kies mat."
 Klik 5: "Mat, en daarna altijd een punt." Klik 6: "Af. Deze zin stond nergens in de tekst. Ik heb hem gebouwd. De kans erop was 3 van 196, ongeveer 1,5 procent."
@@ -167,7 +167,7 @@ de kat zit op de kat zit op de kat zit op …
 </div>
 
 <!--
-CONTROLE 2 (0:20 tot 0:23). Wisbordjes. De uitkomst: na de komt kat (4), na kat komt zit (2), na zit komt op, na op komt de. Dan begint het opnieuw.
+CONTROLE 2 (0:20 tot 0:23). Iedereen antwoordt op het wisbordje. De uitkomst: na de komt kat (4), na kat komt zit (2), na zit komt op, na op komt de. Dan begint het opnieuw.
 Klik 1: het antwoord. Klik 2: de zin, zodat ze de herhaling zien.
 Wie B kiest, denkt dat het model een eind kiest. Wie C of D kiest, denkt dat een model uit zichzelf nieuwe dingen verzint: zonder toeval is de uitkomst steeds dezelfde keten.
 Gevolg voor echte chatbots: ze kiezen niet altijd het vaakste woord. Er zit toeval in, daarom krijg je een andere zin als je dezelfde vraag nog eens stelt.
@@ -193,9 +193,9 @@ def wat_volgt(woorden, woord):
 
 <!--
 UITLEG stap 3 (0:23 tot 0:26). Geen nieuwe Python: een lijst met woorden, een dictionary als teller, een for-lus. Per klik vraag ik: "Welke stap van de tabel is dit?"
-Klik 1: de functie krijgt de lijst van alle woorden en het woord waar het om gaat. Klik 2: loop door de lijst, kijk of dit het woord is. Klik 3: pak het woord erna. Klik 4: tel het in de dictionary. Klik 5: geef de tabel terug.
+Klik 1: de functie krijgt de lijst van alle woorden en het woord waar het om gaat. Klik 2: ik loop door de lijst en kijk of dit het woord is. Klik 3: ik pak het woord erna. Klik 4: ik tel het in de dictionary. Klik 5: ik geef de tabel terug.
 wat_volgt(woorden, "de") geeft {'kat': 4, 'mat': 3, 'hond': 3, 'bank': 3, 'vis': 1}. Dat is de tabel van slide 5.
-Ik loop de code regel voor regel na met "de" en zeg de waarden hardop: de teller is leeg, het eerste "de" wordt gevolgd door "kat", dus kat wordt 1. Wie afhaakt, ziet eerst de tabel van slide 5 terug, en ik maak de teller op het bord stap voor stap na.
+Ik loop de code regel voor regel na met "de" en zeg de waarden hardop: de teller is leeg, het eerste "de" wordt gevolgd door "kat", dus kat wordt 1. Haakt iemand af, dan laat ik eerst de tabel van slide 5 weer zien en maak ik de teller op het bord stap voor stap na.
 Het hele programma met de tekst staat op het werkblad (opdracht 4).
 -->
 
@@ -207,9 +207,9 @@ Het hele programma met de tekst staat op het werkblad (opdracht 4).
 
 <!--
 UITLEG stap 4 (0:26 tot 0:29). Het idee is hetzelfde: voorspel het volgende woord (eigenlijk het volgende token, een stukje tekst) uit wat ervoor staat. Het verschil: de tabel is een neuraal netwerk geworden (I2.3), dat veel woorden tegelijk leest, niet maar één. De knoppen (gewichten en biassen, I2.3) worden getraind, niet geteld.
-Het getal is een orde van grootte uit het GPT-3-artikel (Brown en anderen, 2020). Nieuwere modellen verschillen en hun grootte is vaak niet openbaar. Nakijken: een actueel getal voor je het noemt.
+Het getal is een orde van grootte uit het GPT-3-artikel (Brown en anderen, 2020). Nieuwere modellen verschillen en hun grootte is vaak niet openbaar. Ik controleer een actueel getal voordat ik het noem.
 Het model is getraind op veel tekst: bij GPT-3 ongeveer 300 miljard tokens. De "voorbeelden" van het model zijn dus zinnen van mensen.
-Vraag: "Wat is hier het trainen, en wat is het testen?" Trainen: knoppen zetten op veel tekst (trainingsdata). Testen: het volgende woord voorspellen in tekst die het model nog niet zag (testdata).
+Ik vraag: "Wat is hier het trainen, en wat is het testen?" Trainen: knoppen zetten op veel tekst (trainingsdata). Testen: het volgende woord voorspellen in tekst die het model nog niet zag (testdata).
 -->
 
 ---
@@ -223,10 +223,10 @@ Voorbeeld: "De hoogste berg van Nederland ligt in Zeeland."
 <Keuze :opties="['Het zocht het op in een database', 'Het voorspelt wat past, niet wat waar is', 'Het wil liegen', 'De telling bevat een rekenfout']" :goed="1" />
 
 <!--
-CONTROLE 3 (0:29 tot 0:31). Wisbordjes, tegelijk omhoog. Goed: B.
+CONTROLE 3 (0:29 tot 0:31). Iedereen houdt het wisbordje tegelijk omhoog. Goed: B.
 Wie A kiest, denkt aan een zoekmachine: een taalmodel bouwt de zin, het zoekt hem niet op. Wie C kiest, geeft het model een bedoeling. Wie D kiest, ziet over het hoofd dat de telling klopt: de telling meet wat past, niet wat waar is.
-Minder dan 80% goed: terug naar slide 9. "Waar in de zin controleerde het model of iets waar was?" Nergens.
-Voorbeeld uit de praktijk (2023): advocaten in een Amerikaanse rechtszaak haalden uitspraken aan die een chatbot had verzonnen. Nakijken: de feiten (Mata tegen Avianca). Noem geen namen.
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 9. Ik vraag: "Waar in de zin controleerde het model of iets waar was?" Nergens.
+Voorbeeld uit de praktijk (2023): advocaten in een Amerikaanse rechtszaak haalden uitspraken aan die een chatbot had verzonnen. Ik controleer de feiten van tevoren (Mata tegen Avianca) en noem geen namen.
 -->
 
 ---
@@ -254,18 +254,18 @@ Antwoord: het 2 van 3, de 1 van 3. Vul daarna "slaapt" en "kind" zelf in.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:32 tot 0:37). Ik doe: de tabel van "het" voor (brood 2, kind 2). Wij doen: opdracht 1a, "eet" erbij. Wisbordje: welke woorden volgen op eet en met welke kans?
-Klik: het antwoord. Wie "het 2 van 4" schrijft, telt "de kat eet de vis" of een andere zin mee. Wie voor "het" 1 van 3 schrijft, ziet maar één van twee zinnen.
-Jij doet: opdracht 1b, "slaapt" en "kind", alleen. Minder dan 80% goed: 1b samen doen, zelfstandig werken korter.
+BEGELEIDE INOEFENING en CONTROLE 4 (0:32 tot 0:37). Ik doe: de tabel van "het" voor (brood 2, kind 2). Wij doen: opdracht 1a, "eet" erbij. Op het wisbordje vraag ik: welke woorden volgen op eet en met welke kans?
+Dan klik ik voor het antwoord. Wie "het 2 van 4" schrijft, telt "de kat eet de vis" of een andere zin mee. Wie voor "het" 1 van 3 schrijft, ziet maar één van twee zinnen.
+Jij doet: opdracht 1b, "slaapt" en "kind", alleen. Heeft minder dan 80% het goed, dan doen we 1b samen en wordt het zelfstandig werken korter.
 -->
 
 ---
 
-# Nu jij: werk alleen verder op het werkblad
+# Werk nu zelf verder op het werkblad
 
 - Havo: 2 en 3. Vwo: 2, 3, 5.
-- Alleen; eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Alleen, de eerste twee minuten zonder hulp
+- Vast? Hulpkaart, dan je buur, dan ik
 - Klaar? Opdracht 6. Ik kijk mee.
 
 <Timer :minuten="9" />
@@ -279,7 +279,7 @@ Opdracht 4 vraagt een computer: huiswerk. Vwo: opdracht 5 is huiswerk als de tij
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Wat is de kans op "zit" na "kind"?
 2. Een model kiest steeds het vaakste woord. Wat merk je?
@@ -287,8 +287,8 @@ Opdracht 4 vraagt een computer: huiswerk. Vwo: opdracht 5 is huiswerk als de tij
 4. Wat snap je nog niet helemaal?
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
-Antwoorden: 1 van 2. Dezelfde woorden herhalen zich. Het model voorspelt wat bij zo'n antwoord past, een bron met een echte uitstraling past, het controleert niet of hij bestaat.
+EXIT-TICKET (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
+Antwoorden: 1 van 2. Dezelfde woorden herhalen zich. Het model voorspelt wat bij zo'n antwoord past. Een bron die echt lijkt, past goed, en het model controleert niet of die bron bestaat.
 Na de les noteer ik per antwoord het percentage. Is bij vraag 3 minder dan 80% goed, dan laat ik aan het begin van I2.6 de ophaalvraag op slide 2 langer duren.
 -->
 

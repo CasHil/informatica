@@ -119,7 +119,7 @@ Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 Wat de foute antwoorden betekenen:
 
 - Moment 1, A: de leerling ziet de database als "fysiek" omdat er gegevens in staan; de database is software, de schijf het ding. B of C: de leerling kijkt naar een programma; programma's zijn logisch of toepassing.
-- Moment 2, A: de leerling laat een laag over: een app kent geen chips. C: de leerling haalt de server door de telefoon heen. D: het scherm is invoer en uitvoer, geen doorgever.
+- Moment 2, A: de leerling laat een laag over: een app kent geen chips. C: de leerling haalt de server en de telefoon door elkaar. D: het scherm is invoer en uitvoer, geen doorgever.
 - Moment 3, B, C of D: de leerling zoekt onder de apps, terwijl die nog werken. Terug naar "wat werkt nog wel?".
 - Moment 4, A, B of D: de leerling noemt een onderdeel van de telefoon. Let op wie het toetsenbord of chatvenster kiest.
 

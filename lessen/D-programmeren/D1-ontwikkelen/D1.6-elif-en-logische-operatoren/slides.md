@@ -36,7 +36,7 @@ else:
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.5: if en else, en de grens van een vergelijking.
-Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft een letter en houdt hem op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is B: 12 < 12 is False, dus het blok onder else draait.
 Wie A kiest, leest < als <=. Wie C kiest, denkt dat beide blokken draaien. Wie D kiest, denkt dat het programma stopt bij False.
 Vervolgvraag, mondeling: "Hoeveel wegen heeft dit programma?" Twee. "Vandaag hebben we er meer nodig."
@@ -184,7 +184,7 @@ CONTROLE 1 (0:14 tot 0:16). Wisbordjes, tegelijk omhoog.
 Goed is A. 9 >= 8 is True: het eerste blok draait en de rest van de keten wordt overgeslagen. Dat 9 ook groter is dan 5.5 doet er niet meer toe.
 Wie B kiest, leest de elif als een losse if: de fout van de kaartjes. Terug naar de vorige slide, de munt 8.
 Wie C kiest, zoekt de laatste vraag die klopt in plaats van de eerste. Wie D kiest, denkt dat else altijd draait.
-Minder dan 80% goed: de keten als muntsorteerder op het bord tekenen, met 9 en daarna met 6 als munt.
+Heeft minder dan 80% het goed, dan teken ik de keten als muntsorteerder op het bord, eerst met 9 en daarna met 6 als munt.
 -->
 
 ---
@@ -238,7 +238,7 @@ ONTDEKKEN en UITLEG stap 3, CONTROLE 3 (0:19 tot 0:22). Een nieuwe regel, met tw
 Vier bezoekers, één per rij. Per rij schrijft iedereen ja of nee op het wisbordje, tegelijk omhoog, dan klik ik.
 Na klik 4 vraag ik: "Wanneer is het antwoord ja?" Alleen als allebei ja zijn. Eén nee is genoeg om buiten te blijven.
 Klik 5: nu pas de naam. Het woord "en" uit de regel heet in Python and. Links en rechts van and staat een hele vergelijking.
-Minder dan 80% goed bij rij 2 of 3: de regel nog een keer voorlezen met nadruk op "en".
+Heeft minder dan 80% rij 2 of 3 goed, dan lees ik de regel nog een keer voor, met nadruk op "en".
 -->
 
 ---
@@ -313,7 +313,7 @@ Goed is B: links True, rechts False, en bij or is één True genoeg.
 A is True and False: dat is False. Wie A kiest, kijkt alleen naar de linkerkant.
 C is False and True: False. Wie C kiest, kijkt alleen naar de rechterkant.
 D is False or False: False.
-Minder dan 80% goed: voor A en B op het bord onder elke vergelijking True of False schrijven, en dan de tabellen van slide 10 en 11 erbij pakken.
+Heeft minder dan 80% het goed, dan schrijf ik bij A en B op het bord onder elke vergelijking True of False en pak ik de tabellen van slide 10 en 11 erbij.
 -->
 
 ---
@@ -347,7 +347,7 @@ BEGELEIDE INOEFENING en CONTROLE 6 (0:30 tot 0:35). Op papier. Per vraag schrijf
 1c is een ander programma, met or. Dat staat op het werkblad: alleen, eerst alleen de rij met zaterdag en 19. De andere twee rijen komen bij het zelfstandig werken.
 Dan klikken en op het wisbordje: de uitvoer van 1c bij zaterdag en 19. Goed: gesloten (False or True is True).
 Wie open schrijft, leest or als and. Terug naar de tabel van slide 11.
-Minder dan 80% goed: 1c samen op het bord, daarna pas zelfstandig werken.
+Heeft minder dan 80% het goed, dan doen we 1c samen op het bord. Pas daarna werken ze zelfstandig.
 -->
 
 ---
@@ -362,7 +362,7 @@ Minder dan 80% goed: 1c samen op het bord, daarna pas zelfstandig werken.
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 5 en 6 goed gingen.
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 5 en 6 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4, daarna 8).
 Opdracht 3 is op de computer: het kaartjesprogramma repareren met elif. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Wie bij controle 5 of 6 fout had, werkt eerst met mij aan opdracht 3a. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".

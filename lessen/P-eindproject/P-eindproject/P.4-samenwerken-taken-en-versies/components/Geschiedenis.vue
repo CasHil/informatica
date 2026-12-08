@@ -58,7 +58,7 @@ const zinnen = [
   'Tweede versie vastgelegd. Nu kan ik altijd terug naar deze.',
   'Nieuwe versie vastgelegd. De uitvoer klopt niet meer: 13 in plaats van 10.',
   'Ik klik de laatste versie aan en zie precies wat er veranderde.',
-  'Teruggedraaid. De geschiedenis blijft, er komt een versie bij.',
+  'Teruggedraaid. De geschiedenis blijft bestaan en er komt een versie bij.',
 ]
 function regels(code: string[]) {
   return code.map((r, i) => ({ nr: i + 1, nieuw: markeer.value && r.startsWith('«'), tekst: r.replace(/[«»]/g, '') }))

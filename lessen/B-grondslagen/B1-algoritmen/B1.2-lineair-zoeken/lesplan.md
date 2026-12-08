@@ -54,7 +54,7 @@ Loopt de les uit: eerst vervalt ronde 3 van het kaartspel (scheelt 1 minuut). Da
 
 **Slide 2, 3 minuten.** Eén ophaalvraag uit B1.1: "Draai de kaarten één voor één om tot je de 7 ziet." Is dit een algoritme? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
 
-- Goed antwoord: C (nee, zonder 7 gaat het mis). Een algoritme moet voor elke invoer werken, ook voor een rij zonder 7. Dan zijn de kaarten op en staat er niet wat je doet: er komt geen uitvoer.
+- Goed antwoord: C (nee, zonder 7 gaat het mis). Een algoritme moet voor elke invoer werken, ook voor een rij zonder 7. Dan zijn de kaarten op en staat nergens wat je dan doet, dus er komt geen uitvoer.
 - Wie A kiest, test alleen het gewone geval: er ligt een 7. Vraag: "En als er geen 7 ligt?" Dat is het randgeval uit D2.3.
 - Wie B kiest, vindt omdraaien vaag. Het is precies genoeg: één kaart, de volgende.
 - Wie D kiest, ziet dat het plan alleen de 7 zoekt. Dat klopt, maar het is geen fout: de invoer is hier de rij kaarten. Een plan voor elk doel maken we straks.

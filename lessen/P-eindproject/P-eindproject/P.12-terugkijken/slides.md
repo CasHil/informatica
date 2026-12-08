@@ -30,7 +30,7 @@ Schrijf de letter op je wisbordje.
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit F3.3: belanghebbenden en waarden.
-Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed: B. Wie A of C kiest, noemt één soort belanghebbende: ook wie niets koopt of maakt kan iets winnen of verliezen. Dat is vandaag het punt.
 Vervolgvraag, mondeling: "Noem een belanghebbende bij de slimme deur uit F3.3." (de leerling, de school, de ouders, de leverancier).
 Brug: "Vandaag kijk je terug op jullie product. Niet alleen op wat het kan, maar op wie er beter en wie er slechter van wordt."
@@ -44,7 +44,7 @@ Pauzehap is de bestel-app van de kantine uit F1.3. Schrijf drie mensen op die er
 
 <!--
 ONTDEKKEN (0:03 tot 0:05). Pauzehap kennen ze: een verzonnen bestel-app van een schoolkantine (F1.3). Bestel vooraf, haal om 10:25 af.
-Iedereen schrijft op het wisbordje of papier drie mensen die winnen en één die verliest. Eerst alleen, 1 minuut. Dan met de buurman, 1 minuut.
+Iedereen schrijft op het wisbordje of papier drie mensen die winnen en één die verliest. Eerst alleen, één minuut. Dan met de buur, één minuut.
 Ik zeg nog niet wat ze zoeken en geef geen voorbeelden.
 -->
 
@@ -57,12 +57,12 @@ clicks: 6
 <WintVerliest kies="pauzehap" />
 
 <!--
-ONTDEKKEN (0:05 tot 0:10). Eén klik per persoon. Na elke klik: "Wie had deze?" Handen.
+ONTDEKKEN (0:05 tot 0:10). Eén klik per persoon. Na elke klik vraag ik: "Wie had deze?" Handen.
 Klik 1: de leerling met een telefoon. Bijna iedereen had hem. Klik 2: de kantinemedewerker: allebei. Minder fouten, maar alle bestellingen tegelijk om 10:25.
 Klik 3: de leerling zonder telefoon. Wie had hem? Meestal niemand. Hij gebruikt het product niet, en merkt het toch.
 Klik 4: ouders zien wat hun kind koopt. Klik 5: elke leerling: wat je koopt wordt bewaard. Klik 6: de maker.
 Vragen die helpen: "Wie gebruikt de app niet, en merkt het toch?" "Wat weet de app over jou?"
-De klas let op wie ze zelf niet bedacht had. Een leerling verklaart waarom de verliezer vaak buiten de gebruikers zit. Laat een leerling in eigen woorden zeggen wat opvalt: de verliezers zitten vaak buiten de groep die het product gebruikt.
+De klas let op wie ze zelf niet bedacht had. Een leerling zegt in eigen woorden wat opvalt: de verliezers zitten vaak buiten de groep die het product gebruikt.
 -->
 
 ---
@@ -128,9 +128,9 @@ clicks: 1
 
 <!--
 CONTROLE 1 (0:14 tot 0:15). Wisbordjes, tegelijk omhoog.
-Goed: C. Wie A of D kiest, telt alleen de gebruikers; terug naar de leerling zonder telefoon op slide 4.
-Wie B kiest, denkt dat een tabel over de makers gaat. Vraag: "Wie heeft jullie product nodig, en wie merkt het zonder het te gebruiken?"
-Heeft minder dan 80% het goed, doe dan samen nog een voorbeeld: een deurbel-app. Wie wint? Wie verliest? (de buurman, het filmen van de straat).
+Goed: C. Wie A of D kiest, telt alleen de gebruikers; dan ga ik terug naar de leerling zonder telefoon op slide 4.
+Wie B kiest, denkt dat een tabel over de makers gaat. Ik vraag: "Wie heeft jullie product nodig, en wie merkt het zonder het te gebruiken?"
+Heeft minder dan 80% het goed, dan doen we samen nog een voorbeeld: een deurbel-app. Wie wint? Wie verliest? (de buurman, het filmen van de straat).
 -->
 
 ---
@@ -142,7 +142,7 @@ clicks: 5
 <WintVerliest kies="kluslijst" />
 
 <!--
-VOORDOEN (0:15 tot 0:18). Eén klik per persoon, klik 5 voor de maatregel. Ik denk hardop met de vier vragen. De klas let op wie in de groep ontbrak, en een leerling verklaart waarom opa verliest.
+VOORDOEN (0:15 tot 0:18). Eén klik per persoon, klik 5 voor de maatregel. Ik denk hardop met de vier vragen. De klas let op wie in de groep ontbrak, en een leerling legt uit waarom opa verliest.
 Klik 1: "Ria wint. Eén overzicht van wie wat doet. Dat was het doel."
 Klik 2: "De kinderen. Ze zien wat er van hen verwacht wordt. Maar de lijst is van Ria: ze kiezen niet mee. Dat is allebei."
 Klik 3: "Opa heeft geen computer. Hij is niet de gebruiker, en toch kan hij de lijst niet zien. Hij verliest. Niemand in de groep had hem op de lijst."
@@ -161,10 +161,10 @@ clicks: 1
 
 <!--
 CONTROLE 2 (0:18 tot 0:19). Wisbordjes, tegelijk omhoog.
-Goed: B. Een kleine maatregel die het verlies kleiner maakt. Wie A kiest, kijkt weg van de verliezer: dat noemen we niet doen alsof het probleem er niet is.
-Wie C kiest, legt het probleem bij opa. Terug naar F1.1: een fout van het ontwerp is meestal geen fout van de gebruiker.
-Wie D kiest, vindt dat het product moet stoppen bij elk verlies. Vraag: "Wie verliest dan?" Een klein verlies kun je vaak verkleinen zonder te stoppen.
-Heeft minder dan 80% het goed, geef dan één voorbeeld erbij met een ander product en de vraag "wat doe je eraan?".
+Goed: B. Een kleine maatregel die het verlies kleiner maakt. Wie A kiest, kijkt weg van de verliezer en doet alsof het probleem er niet is.
+Wie C kiest, legt het probleem bij opa. Ik herinner de klas aan F1.1: een fout van het ontwerp is meestal geen fout van de gebruiker.
+Wie D kiest, vindt dat het product moet stoppen bij elk verlies. Ik vraag: "Wie verliest dan?" Een klein verlies kun je vaak verkleinen zonder te stoppen.
+Heeft minder dan 80% het goed, dan geef ik één voorbeeld met een ander product en vraag ik: "Wat doe je eraan?"
 -->
 
 ---
@@ -177,7 +177,7 @@ clicks: 4
 
 <!--
 UITLEG stap 2 (0:19 tot 0:22). Eén nieuw idee: een terugblik heeft een moment. "Ik ga beter plannen" zegt niets; je kunt er niets mee.
-Klik 1: de algemene zin gaat door. "Wat is hier mis mee? Wanneer? Wat gebeurde er?"
+Klik 1: de algemene zin wordt doorgestreept. "Wat is hier mis mee? Wanneer? Wat gebeurde er?"
 Klik 2: een moment, met een les en wat er toen gebeurde. Klik 3: wat het kostte. Klik 4: wat je voortaan doet, met een handeling die je kunt zien (opschrijven en voorlezen).
 Je doet dit drie keer in je terugblik: voor het product, voor het proces en voor de samenwerking.
 Wat er niet bij komt: een schuldige. Je schrijft wat er gebeurde, niet wie het deed.
@@ -194,8 +194,8 @@ clicks: 1
 <!--
 CONTROLE 3 (0:22 tot 0:23). Wisbordjes, tegelijk omhoog.
 Goed: D. Een moment heeft een les en een gebeurtenis, en een handeling voor de volgende keer.
-Wie A, B of C kiest, schrijft een algemene zin: niemand kan zien of het gebeurd is. Vraag: "Wanneer was dat? Wat deed je toen?"
-Heeft minder dan 80% het goed, zet dan nog twee zinnen op het bord: moment of niet? ("De demo ging goed" / "In P.7 liet de gebruiker zelf bedienen en zagen we direct drie haakmomenten".)
+Wie A, B of C kiest, schrijft een algemene zin: niemand kan zien of het gebeurd is. Ik vraag: "Wanneer was dat? Wat deed je toen?"
+Heeft minder dan 80% het goed, dan zet ik nog twee zinnen op het bord: moment of niet? ("De demo ging goed" / "In P.7 liet de gebruiker zelf het programma bedienen en zagen we meteen drie haakmomenten".)
 -->
 
 ---
@@ -218,7 +218,7 @@ Klik 1, gevolgen: de rij is korter, maar wie geen telefoon heeft, wacht langer.
 Klik 2, plichten en rechten: iedereen heeft recht op een maaltijd, ook zonder telefoon.
 Klik 3, deugden: een kantine die zorgt voor wie niets heeft, laat een tweede weg open.
 Havo bekijkt de keuze van twee kanten (wie wint, welke regel). Vwo past de drie lenzen toe op een dilemma uit het eigen product, en kijkt ook naar het eigen handelen (A4): wat doe jij als je dit product verder bouwt? Een dilemma is een keuze tussen twee goede dingen die botsen.
-Voor mijzelf: gevolgenethiek, plichtethiek en deugdethiek; de namen komen niet in de les. Bron: Stanford Encyclopedia of Philosophy, Virtue Ethics.
+Voor mezelf: gevolgenethiek, plichtethiek en deugdethiek; de namen komen niet in de les. Bron: Stanford Encyclopedia of Philosophy, Virtue Ethics.
 -->
 
 ---
@@ -232,7 +232,7 @@ clicks: 1
 <!--
 CONTROLE 4 (0:25 tot 0:26). Wisbordjes, tegelijk omhoog.
 Goed: B. Een recht, onafhankelijk van wat handig is. Wie A kiest, telt wie wint en verliest, dat is de eerste lens. Wie C kiest, denkt aan wat een goed mens doet.
-Heeft minder dan 80% het goed, laat dan slide 13 nog eens zien, bij elke lens één zin voorlezen en laten raden.
+Heeft minder dan 80% het goed, dan laat ik slide 13 nog eens zien, lees ik bij elke lens één zin voor en laat ik de klas raden.
 -->
 
 ---
@@ -270,14 +270,14 @@ Havo: bij je terugblik schrijf je alleen op wat het product voor de gebruiker do
 
 <!--
 PRACTICUM, GROEP (0:28 tot 0:34). Begin pas als controle 1 en 2 goed gingen. Werkblad opdracht 2 en 3. Ik zeg de zes punten, ze gelden ook voor de terugblik: wat (opdracht 2 en 3, daarna 4; vwo ook 5 en 6), hoe (het groepsdeel samen, de terugblik alleen, de eerste twee minuten van de terugblik zonder hulp), hoe lang (de timer), hulp (hulpkaart, groepsgenoot, ik), het werk (de terugblik lever je in, ik kijk hem na met het raamwerk van P.1) en klaar (vwo met opdracht 5 en 6, havo de bekende gebreken in de README nalopen).
-Richttijd: 2 minuten de reactie van de gebruiker (of de testers uit P.10) lezen en samenvatten, 3 minuten de tabel met de vier vragen, 1 minuut één maatregel kiezen.
+Richttijd: twee minuten de reactie van de gebruiker (of de testers uit P.10) lezen en samenvatten, drie minuten de tabel met de vier vragen, één minuut één maatregel kiezen.
 Ik loop langs de groepen: staat er iemand in de tabel die het product niet gebruikt? Staat er wat het product bewaart? Is de maatregel iets wat de groep echt kan doen (en past in een paar minuten)?
-Groepen zonder reactie van de gebruiker: de uitspraken van de testers uit P.10 volstaan, en dat zeggen ze in de terugblik.
+Heeft een groep geen reactie van de gebruiker, dan volstaan de uitspraken van de testers uit P.10, en dat zeggen ze in de terugblik.
 -->
 
 ---
 
-# Nu jij: je eigen terugblik
+# Schrijf nu je eigen terugblik
 
 - Product, proces, samenwerking: elk een moment
 - De ethische vraag van twee kanten
@@ -288,21 +288,21 @@ Groepen zonder reactie van de gebruiker: de uitspraken van de testers uit P.10 v
 
 <!--
 PRACTICUM, INDIVIDUEEL (0:34 tot 0:47). Werkblad opdracht 4 (en voor vwo 5 en 6 voor zover er tijd is). Iedereen schrijft zijn eigen terugblik, ook in een groep. Het logboek mag erbij.
-Richttijd havo: 3 minuten product, 3 proces, 3 samenwerking, 4 ethische vraag. Vwo begint met dezelfde vier delen en schrijft de lenzen (opdracht 5) en de wetenschappelijke context (opdracht 6) deels thuis.
-Ik vraag "Hoe weet je dat dit een moment is en geen algemene zin?". Ik zeg niet wat ze moeten vinden. Kijk bij de rondgang of er een moment staat, en of er een gebeurtenis staat in plaats van een oordeel.
+Richttijd havo: drie minuten voor het product, drie voor het proces, drie voor de samenwerking en vier voor de ethische vraag. Vwo begint met dezelfde vier delen en schrijft de lenzen (opdracht 5) en de wetenschappelijke context (opdracht 6) deels thuis.
+Ik vraag "Hoe weet je dat dit een moment is en geen algemene zin?". Ik zeg niet wat ze moeten vinden. Bij de rondgang kijk ik of er een moment staat, en of er een gebeurtenis staat in plaats van een oordeel.
 Wie niet klaar is, maakt af als huiswerk.
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Wie verliest, en welke maatregel?
 2. Maak van "beter plannen" een moment
 3. Vwo: wat mag je niet zeggen?
 
 <!--
-EXIT-TICKET (0:47 tot 0:50). Na de les noteer ik per antwoord het percentage. Er is geen volgende les: is minder dan 80% goed bij vraag 2, dan schrijf ik bij het nakijken bij elke algemene zin "Wanneer was dat, en wat deed je toen?". Op een briefje, naam erop, inleveren bij de deur samen met de terugblik als die af is.
+EXIT-TICKET (0:47 tot 0:50). Na de les noteer ik per antwoord het percentage. Er is geen volgende les. Hebben minder dan 80% vraag 2 goed, dan schrijf ik bij het nakijken bij elke algemene zin "Wanneer was dat, en wat deed je toen?". Iedereen werkt alleen, op een briefje met naam, en levert het in bij de deur, samen met de terugblik als die af is.
 Vraag 1 (doel 1): iemand die niet gebruikt maar verliest, en een maatregel. Vraag 2 (doel 2): een moment met een gebeurtenis en wat je voortaan doet. Vraag 3 (doel 3, vwo): bijvoorbeeld "niet dat gezinnen eerlijker verdelen" of "niet dat ik alle problemen vond".
 Havo schrijft bij vraag 3 een kant van de ethische vraag die ze eerder niet zagen.
 -->
@@ -316,6 +316,6 @@ layout: end
 Voor iemand die het echt gebruikt
 
 <!--
-AFSLUITING (0:49). Terug naar slide 1 van P.1: ze hadden een gebruiker, een probleem, en twaalf lessen. Nu hebben ze een product, een testrapport, een opleverdossier en een terugblik. Zeg iets over wat ik zag: iets wat een groep deed wat ik niet verwachtte.
+AFSLUITING (0:49). Terug naar slide 1 van P.1: ze hadden een gebruiker, een probleem, en twaalf lessen. Nu hebben ze een product, een testrapport, een opleverdossier en een terugblik. Ik zeg iets over wat ik zag: iets wat een groep deed dat ik niet verwachtte.
 Wat er na de les gebeurt: ik kijk de terugblik na met het raamwerk van P.1 (onderdeel Terugblik), en de beoordeling van groepsgenoten (onderdeel Samenwerken en proces) volgens de afspraak in P.1.
 -->

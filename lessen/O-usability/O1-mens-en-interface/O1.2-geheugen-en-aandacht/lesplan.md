@@ -108,7 +108,7 @@ Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | Welk doel vind je zonder te zoeken? | B (één groot rondje) | voorkennis O1.1 | Spel van O1.1, ronde 5, en opnieuw vragen |
 | 2 | 7 | USBTVDVDGPS: hoeveel brokken voor wie ze kent? | C (4) | 1 | FIETSBOOMKAARTLAMP op het bord (4 woorden) |
-| 3 | 10 | Welk ontwerp vraagt herkennen en geen herinneren? | D (lijst met laatste zoekopdrachten) | 2 | Nog twee voorbeelden uit het menuspel |
+| 3 | 10 | Welk ontwerp vraagt om herkennen, niet om herinneren? | D (lijst met laatste zoekopdrachten) | 2 | Nog twee voorbeelden uit het menuspel |
 | 4 | 13 | Waarom lukt invullen slecht met meldingen? | A (aandacht is beperkt) | 3 | Terug naar slide 11, lijst B |
 | 5 | 15 | Wat moet de gebruiker onthouden en hoe verbeter je dat? (wisbordje, show) | De maat, en een scherm dat de maat zelf toont | 1, 2 en 3 | Nog een stroom op het bord (een bezorgtijd) |
 

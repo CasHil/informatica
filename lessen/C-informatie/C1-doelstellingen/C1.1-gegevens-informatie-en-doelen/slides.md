@@ -44,7 +44,7 @@ Zeg erbij: zo'n toestand is een rij gegevens. Dit zijn drie kassabonnen. Waar zi
 
 ---
 
-# Dit is de weg door domein C
+# Zo is domein C opgebouwd
 
 - Eerst: waarvoor verwerk je gegevens?
 - Dan: welke gegevens zitten in een situatie?
@@ -97,7 +97,7 @@ clicks: 3
 
 - Uitleggen wat informatie is, met voorbeeld
 - Noemen welk doel bij een zin hoort
-- Herkennen: twee doelen, elk met een gegeven
+- Herkennen: twee doelen met elk een gegeven
 
 </Stagger>
 
@@ -186,15 +186,15 @@ clicks: 3
 
 <Ontleed situatie="De thermostaat meet 17 graden. Ingesteld is 20. De verwarming gaat aan." :rijen="[
   { vraag: 'Wat zijn de gegevens?', antwoord: '17 graden en 20 graden' },
-  { vraag: 'Wat gebeurt er met de gegevens?', antwoord: 'Ze worden vergeleken: 17 is lager dan 20' },
-  { vraag: 'Wat wil iemand ermee?', antwoord: 'Besturen: de verwarming aan' },
+  { vraag: 'Wat gebeurt er met de gegevens?', antwoord: 'De thermostaat vergelijkt ze: 17 is lager dan 20' },
+  { vraag: 'Wat wil iemand ermee?', antwoord: 'Besturen: de verwarming gaat aan' },
 ]" />
 
 <!--
 VOORDOEN, hardop denken (0:19 tot 0:22). Eén klik per denkstap. Ik stel dezelfde drie vragen bij elke situatie.
 Klik 1: "Eerst de gegevens. Ik zoek de feiten: 17 graden gemeten, 20 graden ingesteld."
 Klik 2: "Wat gebeurt er mee? De thermostaat zet ze naast elkaar. 17 is lager dan 20."
-Klik 3: "Wat wil iemand ermee? Niemand kijkt: het resultaat zet de verwarming aan. Dus besturen. Is het ook bewaren? Alleen als hij het opslaat. Dat staat er niet, dus nee."
+Klik 3: "Wat wil iemand ermee? Niemand kijkt mee: het resultaat zet de verwarming aan. Dus besturen. Is het ook bewaren? Alleen als hij het opslaat. Dat staat er niet, dus nee."
 Zeg: "Ik kies het doel dat in de zin gebeurt, niet het doel dat ik me erbij kan voorstellen."
 -->
 
@@ -225,7 +225,7 @@ clicks: 4
 <Ontleed situatie="Vier dingen die een muziekapp doet." :rijen="[
   { vraag: 'Je afspeellijst staat er morgen nog.', antwoord: 'Bewaren' },
   { vraag: 'Je zoekt het nummer Zomer.', antwoord: 'Terugvinden' },
-  { vraag: 'Aan het eind van het jaar: jouw top 5.', antwoord: 'Samenvatten' },
+  { vraag: 'Aan het eind van het jaar zie je jouw top 5.', antwoord: 'Samenvatten' },
   { vraag: 'Is de lijst op, dan speelt de app iets nieuws.', antwoord: 'Besturen' },
 ]" />
 
@@ -279,8 +279,8 @@ Goed: c samenvatten, d besturen. Verder als ongeveer 80% het goed heeft. Anders 
 # Nu jij: werk alleen verder
 
 - Havo: 3 en 4. Vwo: 3 en 5.
-- Alleen; eerste twee minuten zonder hulp
-- Hulp: kaart, buur, docent
+- Alleen, de eerste twee minuten zonder hulp
+- Hulp: eerst kaart, dan buur, dan ik
 - Klaar? Opdracht 6. De rest is huiswerk
 
 <Timer :minuten="12" />

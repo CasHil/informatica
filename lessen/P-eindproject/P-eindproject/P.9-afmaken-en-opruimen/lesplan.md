@@ -122,7 +122,7 @@ Drie controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag op slide 
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Een groepslid heeft een leuk idee voor een knop. Wat doe je? | D (opschrijven als idee voor later) | 1 | Slide 7 terug, de eerste twee regels; het verschil tussen een nieuwe functie en een blokkerende fout |
+| 1 | 8 | Je groepsgenoot bedenkt een leuke knop. Wat doe je? | D (opschrijven als idee voor later) | 1 | Slide 7 terug, de eerste twee regels; het verschil tussen een nieuwe functie en een blokkerende fout |
 | 2 | 10 | Na een opruimstap faalt een test. Wat doe je? | A (de laatste stap terugdraaien) | 2 | Slide 9, klik 2 en 3: voor de stap was alles groen, dus de fout zit in de stap |
 | 3 | 13 | Welke zin hoort in de README voor Dewi? | C (typ in de map: python voorraadhulp.py) | 3 | Slide 11 terug; een leerling zegt bij elke optie welke vraag het beantwoordt |
 | Aftekenen | 14, 16 | Mijlpaal P.9a (de bevroren lijst) en P.9b (het product af) | Zie hieronder | 1, 2, 3 | Niet aftekenen; de groep komt later in de les of in P.10 terug |

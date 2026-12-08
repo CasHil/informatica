@@ -75,7 +75,7 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 
 1. Slide 3: één dag aan metingen van een lichtsensor in een kamer, elk uur een getal van 0 (donker) tot 255 (fel). Iedereen schrijft op het wisbordje: onder welk getal moet de nachtlamp aan? Een getal, geen woord. Op mijn teken tegelijk omhoog. Ik schrijf de getallen op het bord.
 2. Slide 4: de schuif is de grens, de gele staafjes zijn de uren waarop de lamp aan zou gaan. Ik zet de schuif op de getallen van de klas, een voor een, en vraag steeds: "Is dit wat jullie wilden?" Bij 20 gaat de lamp laat aan. Bij 100 gaat hij ook om 13 uur aan, midden op de dag, want er trok een wolk voorbij (95). Bij 150 brandt hij al om 8 uur.
-3. De klas zegt: "Er is niet één goed getal; het hangt ervan af wat je wilt." Pas dan slide 5: "Een getal is geen oordeel. Jij kiest de drempel."
+3. De klas zegt: "Er is niet één goed getal; het hangt ervan af wat je wilt." Pas dan slide 5: "Een getal beslist niets. Jij kiest de drempel."
 
 **Demo's.** Op slide 3 voorspelt de klas een grens, op slide 4 de uitkomst bij een grens. De klas let op welke uren geel worden. Een leerling verklaart waarom de lamp bij 100 om 13 uur aan gaat: het getal klopt, de grens maakt het besluit. Op slide 11 voorspelt de klas het procent bij 512, let ze op wat de uitvoer doet bij een andere schuifstand, en verklaart een leerling hoe 512 bij 50 komt.
 

@@ -9,7 +9,7 @@ Het beoordelingsmodel van het hele eindproject staat in de [antwoorden van P.1](
 | Ophaalvraag | 2 | Hoe bewaar je 14 spelers met naam en status? | B: een lijst van dictionaries |
 | Voorspelling | 3 | Wat gebeurt er als je Yara's en Daans functie koppelt? | Foutmelding. Het is geen verkeerd antwoord: `tel_komers` geeft een tekst, `genoeg_spelers` vergelijkt met `>=` en kan een tekst en een getal niet vergelijken |
 | 1 | 8 | Welke kaart kan Daan gebruiken zonder de code? | C: `tel_komers(spelers)` geeft een getal, bijvoorbeeld 2 |
-| 2 | 10 | Na het kiezen van 2 komt er niets. Welke vraag mist? | B: wat gebeurt er nu? |
+| 2 | 10 | Je kiest 2 en er gebeurt niets. Welke vraag ontbreekt? | B: wat gebeurt er nu? |
 | 3 | 12 | De groep voegt een functie toe. Welke laag verandert? | A: de toepassingslaag |
 | 4 | 13 | Een aanroep van de functie van de buren | Een aanroep met een argument van het goede soort en een uitkomst van het goede soort |
 

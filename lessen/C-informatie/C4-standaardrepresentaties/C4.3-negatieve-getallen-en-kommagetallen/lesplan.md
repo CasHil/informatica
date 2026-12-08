@@ -138,7 +138,7 @@ Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 
 **Begeleide inoefening (slide 11, 3 minuten), werkblad opdracht 1.**
 
-- 1a (11111110): ik schrijf de optelling op het bord, de klas zegt voor (ik doe, jullie helpen). Antwoord -2.
+- 1a (11111110): ik schrijf de optelling op het bord, de klas zegt het mee (ik doe, jullie helpen). Antwoord -2.
 - 1b (10110000): in tweetallen (wij doen). Antwoord -80.
 - 1c (-20): alleen (jij doet). Daarna op het wisbordje, klik op de slide voor het antwoord (11101100).
 

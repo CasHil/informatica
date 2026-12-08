@@ -14,7 +14,7 @@ Als invoer niet is wat je dacht
 
 <!--
 Les N1.3. Vorige les: N1.2 (vertrouwelijk, kloppend, beschikbaar). Volgende les: N1.4 (kwetsbaarheden in mensen, titel in curriculum.md).
-Klaarleggen: wisbordjes en stiften, werkblad N1.3 (één per leerling), exit-tickets.
+Ik leg klaar: wisbordjes en stiften, werkblad N1.3 (één per leerling), exit-tickets.
 Alle code in deze les is een klein, verzonnen programma voor op je eigen computer. Er komt niets bij wat je op een echt systeem zou proberen.
 -->
 
@@ -29,10 +29,10 @@ Schrijf de letter op je wisbordje.
 <Keuze :opties="['Een gewoon geval', 'Een randgeval', 'Een ongeldig geval']" :goed="2" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). CONTROLE 1, uit D2.3. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+VOORKENNIS (0:00 tot 0:03). CONTROLE 1, uit D2.3. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed: C. De eis is een aantal van 1 tot en met 10, dus -3 hoort er niet bij. Een randgeval zit op de grens (0, 1, 10, 11).
-Wie B kiest, verwart "raar" met "grens". Vraag: "Is -3 een grens of ver daarbuiten?"
-Minder dan 80% goed: de drie soorten op het bord met een getal erbij (5, 10, -3).
+Wie B kiest, verwart "raar" met "grens". Ik vraag: "Is -3 een grens of ver daarbuiten?"
+Heeft minder dan 80% het goed, dan zet ik de drie soorten op het bord, met een getal erbij (5, 10, -3).
 Eerst een mondelinge traceervraag uit D1.16: bij cijfers = {"Sam": 7.5, "Noor": 8.1} vraag ik "Wat geeft cijfers["Noor"]?" (8.1). Ik wacht drie seconden, kies een leerling met een naamstokje en laat een tweede leerling in eigen woorden zeggen wat er tussen de haken staat. Wie het niet weet, is nog niet klaar voor de code van vandaag: ik loop cijfers["Sam"] dan op het bord na.
 Overgang: "Bij testen zoek jij zelf de ongeldige invoer. Vandaag: wat als iemand anders hem zoekt?"
 -->
@@ -57,7 +57,7 @@ print(saldo)
 <!--
 ONTDEKKEN (0:03 tot 0:07). Werkblad opdracht 0. De kantine-app uit N1.1: een broodje kost 2,50, de functie rekent het bedrag uit en het saldo gaat eraf.
 Opdracht in tweetallen, 3 minuten, op papier: "Wat geeft bestel(...) voor 2, voor 0, voor -3, voor 1000 en voor het woord "2"? Wat gebeurt er dan met het saldo?"
-Eerste vraag aan de klas: "Wat print dit programma?" (5.0.) Ik zeg niets over fouten. Loop rond en kijk wie bij -3 stilvalt.
+Eerste vraag aan de klas: "Wat print dit programma?" (5.0.) Ik zeg niets over fouten. Ik loop rond en kijk wie bij -3 stilvalt.
 Alles op eigen computer, in je eigen programma: er is geen echte kantine.
 -->
 
@@ -71,15 +71,15 @@ clicks: 5
   { code: 'bestel(2)', uit: '5.0', bij: 'zoals bedoeld' },
   { code: 'bestel(0)', uit: '0.0', bij: 'gratis, vreemd' },
   { code: 'bestel(-3)', uit: '-7.5', bij: 'het saldo gaat omhoog' },
-  { code: 'bestel(1000)', uit: '2500.0', bij: 'passend bij de eis? nee' },
+  { code: 'bestel(1000)', uit: '2500.0', bij: 'past niet bij de eis' },
   { code: 'bestel(&quot;2&quot;)', uit: 'fout', bij: 'TypeError: het programma stopt' },
 ]" />
 
 <!--
-ONTDEKKEN (0:07 tot 0:10). Per rij eerst iedereen zeggen wat eruit komt, dan klikken. De klas let op wat het saldo doet; bij -3 verklaart een leerling waarom het omhoog gaat.
+ONTDEKKEN (0:07 tot 0:10). Bij elke rij zegt iedereen eerst wat eruit komt, dan klik ik. De klas let op wat het saldo doet; bij -3 verklaart een leerling waarom het omhoog gaat.
 De klik bij -3 is het moment: "saldo = saldo - bestel(-3)" is 10 - (-7,5) = 17,5. Het programma doet precies wat er staat. De maker had alleen niet bedacht dat iemand -3 zou intypen.
 Bij het woord "2": TypeError: can't multiply sequence by non-int of type 'float'. Het programma stopt: dat raakt de beschikbaarheid (N1.2).
-Vraag: "Wie heeft de fout gemaakt? De gebruiker, of de maker?" Laat ze praten. Sturing: niet "een fout in de code", maar "iets dat de maker niet bedacht".
+Ik vraag: "Wie heeft de fout gemaakt? De gebruiker, of de maker?" Ik laat ze praten en stuur bij: niet "een fout in de code", maar "iets wat de maker niet bedacht".
 -->
 
 ---
@@ -93,7 +93,7 @@ Dat is een zwakke plek: een kwetsbaarheid in software.
 
 <!--
 ONTDEKKEN (0:10 tot 0:11). De ontdekking in één zin, net door een leerling gezegd. Nu de naam, in termen van N1.1: de kwetsbaarheid is dat de functie alles aanneemt. De bedreiging is wat een aanvaller ermee doet (saldo omhoog, het programma stoppen).
-Zeg: "Invoer is alles wat van buiten komt: wat iemand typt, een bestand, een waarde in een formulier, een bericht van een andere computer. Van buiten is nooit te vertrouwen."
+Ik zeg: "Invoer is alles wat van buiten komt: wat iemand typt, een bestand, een waarde in een formulier, een bericht van een andere computer. Van buiten is nooit te vertrouwen."
 -->
 
 ---
@@ -133,8 +133,8 @@ def bestel_veilig(aantal):
 ```
 
 <!--
-UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: een invoercontrole. Lees de code met de klas: eerst het type (D1.3: type()), dan het bereik (D2.3: de eis), pas daarna wordt er gerekend.
-Zeg: "De controle volgt uit de eis. De eis was 1 tot en met 10 broodjes, dus alles daarbuiten wijst de functie af. Dat zijn de ongeldige testgevallen van D2.3, maar nu in de code zelf."
+UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: een invoercontrole. Ik lees de code met de klas: eerst het type (D1.3: type()), dan het bereik (D2.3: de eis), pas daarna wordt er gerekend.
+Ik zeg: "De controle volgt uit de eis. De eis was 1 tot en met 10 broodjes, dus alles daarbuiten wijst de functie af. Dat zijn de ongeldige testgevallen van D2.3, maar nu in de code zelf."
 De functie geeft hier een tekst terug. Wat een echt programma doet met een afgewezen invoer (een melding, opnieuw vragen), laat ik nu weg.
 -->
 
@@ -153,9 +153,9 @@ clicks: 2
 ]" />
 
 <!--
-UITLEG stap 1, vervolg (0:14 tot 0:16). Eerst voorspellen: "Wat doet bestel_veilig met -3?" Dan klik 1 (zonder controle, de schadelijke uitkomsten geel) en klik 2 (met controle).
+UITLEG stap 1, vervolg (0:14 tot 0:16). Eerst laat ik de klas voorspellen: "Wat doet bestel_veilig met -3?" Dan klik ik: klik 1 (zonder controle, de schadelijke uitkomsten geel) en klik 2 (met controle).
 De klas let op de gele cellen; een leerling verklaart waarom 2.5 wordt afgewezen. Het enige geldige geval, 2, blijft 5.0. Dit is dezelfde tabel als op slide 4, nu met controle. Alle andere invoer wordt afgewezen. 2.5 broodjes is geen heel getal.
-Wijs op de gele cellen: hier zat de kwetsbaarheid. Die zijn nu weg.
+Ik wijs op de gele cellen: hier zat de kwetsbaarheid. Die zijn nu weg.
 -->
 
 ---
@@ -169,10 +169,10 @@ Eis: een leeftijd in hele jaren, van 0 tot en met 120. Schrijf de letter op.
 <Keuze :opties="['15', '-4', '120', '0']" :goed="1" />
 
 <!--
-CONTROLE 2 (0:16 tot 0:17), doel 2. Wisbordjes tegelijk omhoog, dan klikken.
+CONTROLE 2 (0:16 tot 0:17), doel 2. De bordjes gaan tegelijk omhoog, dan klik ik.
 Goed: B (-4). De andere drie zijn geldig: 0 en 120 zijn de randen, 15 is gewoon.
 Wie C of D kiest, ziet de rand als fout: terug naar D2.3, randgevallen horen erbij. Wie A kiest, leest "afwijzen" verkeerd.
-Minder dan 80% goed: de eis op het bord en per getal "ja, geldig" of "nee".
+Heeft minder dan 80% het goed, dan schrijf ik de eis op het bord en zeggen we per getal "ja, geldig" of "nee".
 -->
 
 ---
@@ -196,7 +196,7 @@ print(is_beheerder(regel))
 <!--
 UITLEG stap 2 (0:17 tot 0:19). Eén nieuw idee, deel 1: een profielregel bestaat uit een naam en een rol, gescheiden door een puntkomma. De rol is gast, tenzij de tekst "rol=beheerder" in de regel staat.
 Nieuw, maar klein: in werkt ook op tekst (en in het werkblad ook not in). "rol=beheerder" in regel is True als dat stuk ergens in de regel staat (zoals "Finn" in een dictionary in D1.16).
-Voorspel: Sam geeft naam=Sam;rol=gast en False. Dit is een verzonnen mini-systeem; niet echt.
+De klas voorspelt: Sam geeft naam=Sam;rol=gast en False. Dit is een verzonnen mini-systeem; niet echt.
 -->
 
 ---
@@ -212,9 +212,9 @@ clicks: 3
 ]" />
 
 <!--
-UITLEG stap 2, vervolg (0:19 tot 0:21). Eerst voorspellen, dan klikken. De klas let op de puntkomma in de naam; een leerling verklaart hoe de naam een opdracht werd. De derde rij is het moment: de regel wordt naam=Sam;rol=beheerder;rol=gast, en "rol=beheerder" staat erin.
+UITLEG stap 2, vervolg (0:19 tot 0:21). Eerst laat ik de klas voorspellen, dan klik ik. De klas let op de puntkomma in de naam; een leerling verklaart hoe de naam een opdracht werd. De derde rij is het moment: de regel wordt naam=Sam;rol=beheerder;rol=gast, en "rol=beheerder" staat erin.
 De gebruiker typde een naam en schreef er een opdracht in. Het programma kan niet zien wat naam is en wat opdracht is: alles is tekst.
-Zeg: dit werkt zo in kleine vorm. In echte systemen gaat het om andere opmaaktalen (vragen aan een database, webpagina's), maar het idee is hetzelfde: gegevens en opdrachten door elkaar.
+Ik zeg: dit werkt zo in kleine vorm. In echte systemen gaat het om andere opmaaktalen (vragen aan een database, webpagina's), maar het idee is hetzelfde: gegevens en opdrachten door elkaar.
 Ik laat niet zien hoe je dit in een echt systeem zou doen. Dat is geen doel van deze les.
 -->
 
@@ -229,8 +229,8 @@ Dit heet injectie: gegevens die opdrachten worden.
 
 <!--
 UITLEG stap 2, vervolg (0:21 tot 0:22). De naam: injectie. Het is een van de bekendste soorten kwetsbaarheid, omdat het zo veel plekken raakt: waar een programma tekst van buiten in een opdracht stopt.
-Zeg: "Wie databases kiest, ziet dit daar weer terug. Het idee is hier alleen de kern: houd gegevens en opdrachten uit elkaar."
-Verdediging, kort: alleen toegestane tekens toelaten (de volgende wisbordvraag), of de gegevens apart houden van de opdracht.
+Ik zeg: "Wie databases kiest, ziet dit daar weer terug. Het idee is hier alleen de kern: houd gegevens en opdrachten uit elkaar."
+Kort over verdediging: alleen toegestane tekens toelaten (de volgende vraag op het wisbordje), of de gegevens apart houden van de opdracht.
 -->
 
 ---
@@ -244,10 +244,10 @@ De naam mag nooit opdrachten bevatten. Schrijf de letter op.
 <Keuze :opties="['Alleen letters toestaan in de naam', 'Het scherm mooier maken', 'De naam langer maken', 'De naam in hoofdletters zetten']" :goed="0" />
 
 <!--
-CONTROLE 3 (0:22 tot 0:23), doel 3. Wisbordjes tegelijk omhoog, dan klikken.
+CONTROLE 3 (0:22 tot 0:23), doel 3. De bordjes gaan tegelijk omhoog, dan klik ik.
 Goed: A. Als de naam alleen letters mag bevatten, kunnen er geen = en ; in. Een aanvaller kan er dan geen opdracht in verstoppen.
-Wie B kiest, denkt aan het uiterlijk. Wie C kiest: de lengte verandert niets aan de opdracht. Wie D kiest: hoofdletters veranderen rol=beheerder niet in iets anders (is_beheerder zoekt "rol=beheerder" in kleine letters, maar Sam;ROL=beheerder blijft dezelfde soort fout).
-Minder dan 80% goed: nog één keer de derde rij van slide 11, en vraag "Welk teken heeft de opdracht mogelijk gemaakt?"
+Wie B kiest, denkt aan het uiterlijk. Wie C kiest, vergeet dat de lengte niets aan de opdracht verandert. Wie D kiest, vergeet dat hoofdletters rol=beheerder niet in iets anders veranderen (is_beheerder zoekt "rol=beheerder" in kleine letters, maar Sam;ROL=beheerder blijft dezelfde soort fout).
+Heeft minder dan 80% het goed, dan bekijk ik nog één keer de derde rij van slide 11 en vraag ik "Welk teken heeft de opdracht mogelijk gemaakt?"
 -->
 
 ---
@@ -276,7 +276,7 @@ Uitvoer: <b>Update nodig: betaalkoppeling</b>
 <!--
 UITLEG stap 3 (0:23 tot 0:26). Eén nieuw idee: de zwakke plek zit niet alleen in je eigen regels. Elke bibliotheek (D1.21) die je gebruikt is andermans code, en daar kan een bekende kwetsbaarheid in zitten. Zulke bekende zwakke plekken worden openbaar gemeld, met de versie waarin ze zitten en de versie waarin ze zijn opgelost.
 Hier is het een mini-versie: twee dictionaries en een lijst met namen (de lus loopt over de lijst, niet over een dictionary: dat is nog geen havo-stof), namen en versies verzonnen (een derde bibliotheek mag je er zelf bij verzinnen). Plaatjes 2.1 is veilig, want de zwakke versie was 1.9. Betaalkoppeling 1.4 staat in de lijst: update nodig. 
-Zeg: "Je programma is zo sterk als zijn zwakste bibliotheek." Dit is ook de reden dat updates (E2.3) zo belangrijk zijn.
+Ik zeg: "Je programma is zo sterk als zijn zwakste bibliotheek." Dit is ook de reden dat updates (E2.3) zo belangrijk zijn.
 Een echte lijst staat op cve.org; ik laat die hier niet zien (zie Materiaal).
 -->
 
@@ -291,9 +291,9 @@ Schrijf de letter op je wisbordje.
 <Keuze :opties="['Wachten tot iemand er misbruik van maakt', 'Je eigen code opnieuw schrijven', 'De bibliotheek niet meer noemen', 'Updaten naar de versie met de reparatie']" :goed="3" />
 
 <!--
-CONTROLE 4 (0:26 tot 0:27), doel 3. Wisbordjes tegelijk omhoog, dan klikken.
-Goed: D. De reparatie bestaat al. Wie A kiest, wacht tot de schade er is. Wie B kiest, doet veel werk terwijl de reparatie al klaar is. Wie C kiest: weggooien helpt niet, de code draait gewoon verder.
-Minder dan 80% goed: terug naar de dictionary: welke versie staat in bekend_zwak? Dat is de versie die je niet meer wilt.
+CONTROLE 4 (0:26 tot 0:27), doel 3. De bordjes gaan tegelijk omhoog, dan klik ik.
+Goed: D. De reparatie bestaat al. Wie A kiest, wacht tot de schade er is. Wie B kiest, doet veel werk terwijl de reparatie al klaar is. Wie C kiest, denkt dat weggooien helpt, maar de code draait gewoon verder.
+Heeft minder dan 80% het goed, dan ga ik terug naar de dictionary en vraag ik: welke versie staat in bekend_zwak? Dat is de versie die je niet meer wilt.
 -->
 
 ---
@@ -346,16 +346,16 @@ Hou je bordje omhoog: één invoer die dit breekt, en de controle die je toevoeg
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:36), doel 1 en 2. Werkblad opdracht 1. Verzonnen webshop.
 Ik doe: korting(40, 25) is 30.0, werkt. Ik stel mijn drie vragen: invoer komt binnen bij prijs en percentage; de code neemt aan dat het percentage tussen 0 en 100 ligt; als dat niet klopt, wordt de prijs negatief (korting(40, 150) is -20.0) of hoger dan het origineel (korting(40, -50) is 60.0).
-Wij doen: de controle erbij, de klas zegt voor: if percentage < 0 or percentage > 100: return "ongeldig".
+Wij doen: de controle erbij, en de klas zegt wat ik moet schrijven: if percentage < 0 or percentage > 100: return "ongeldig".
 Jij doet: op het wisbordje één andere invoer die ook breekt (de prijs negatief, of een tekst in plaats van een getal) en de controle ervoor (2 minuten).
-Klik: bordjes omhoog, ik loop langs en kies twee goede en één fout.
+Dan klik ik: de bordjes gaan omhoog, ik loop langs en kies twee goede en één fout.
 Goed: een negatieve prijs (korting(-40, 25) geeft -30.0), tekst als prijs (TypeError), percentage 100 met prijs 0 is geen fout. Fout: "een groot getal" zonder te zeggen wat er breekt.
-Minder dan 80% goed: opdracht 1b samen doen voor het zelfstandig werken.
+Heeft minder dan 80% het goed, dan doen we opdracht 1b samen voordat het zelfstandig werken begint.
 -->
 
 ---
 
-# Nu jij: werk alleen verder op het werkblad
+# Werk nu zelf verder op het werkblad
 
 - Havo: opdracht 2 en 3
 - Vwo: opdracht 2, 3 en 5
@@ -380,7 +380,7 @@ Opdracht 4 (Python uitvoeren en uitbreiden) is huiswerk: daar is een computer vo
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Welke invoer breekt `half`, en waarom?
 2. Wat is injectie, in één zin?
@@ -391,7 +391,7 @@ def half(x): return 100 / x
 ```
 
 <!--
-EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:46 tot 0:49). De klas schrijft de antwoorden op een briefje met naam en levert het in bij de deur.
 1: x = 0 geeft een ZeroDivisionError; het programma stopt, dat raakt de beschikbaarheid. Ook goed: een tekst (TypeError). (doel 1) 2: gegevens die door het programma als opdracht worden gelezen, omdat het gegeven en opdracht niet uit elkaar houdt (doel 3). Doel 2 is gecontroleerd bij moment 2 en 5 en zit in opdracht 3 van het werkblad.
 Na de les noteer ik per antwoord het percentage (goed … %, fout … %). Is minder dan 80% goed bij vraag 2, dan begin ik N1.4 met een korte herhaling van injectie op het bord.
 -->
@@ -405,5 +405,5 @@ layout: end
 Volgende les: kwetsbaarheden in mensen
 
 <!--
-AFSLUITING (0:49 tot 0:50). Vooruitblik op N1.4 (titel in curriculum.md: kwetsbaarheden in mensen). Een programma vertrouwt zijn invoer. Mensen vertrouwen ook: dat kennen we uit F4. Zeg dat expliciet: oefenen alleen op je eigen code, nooit op andermans systeem.
+AFSLUITING (0:49 tot 0:50). Vooruitblik op N1.4 (titel in curriculum.md: kwetsbaarheden in mensen). Een programma vertrouwt zijn invoer. Mensen vertrouwen ook: dat kennen we uit F4. Ik zeg dat expliciet: oefenen alleen op je eigen code, nooit op andermans systeem.
 -->

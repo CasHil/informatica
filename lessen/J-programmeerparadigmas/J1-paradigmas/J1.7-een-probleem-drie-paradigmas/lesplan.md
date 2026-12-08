@@ -91,13 +91,13 @@ Vragen die helpen: "Waar is de regel voor de korting?", "Wat is er aan het eind 
 
 Ik loop de code regel voor regel na en zeg de waarden hardop (bij Sam `som`, `prijs`, bij `aantal_voldoende` `aantal`). Haakt een leerling af (kan niet zeggen welke variabele verandert), dan ga ik terug naar de animatie op slide 8 en laat ik de leerling het vakje aanwijzen.
 
-**Slide 12, 7 minuten.** Ik zet `aantal_voldoende` om van lus naar `filter`. De drie tests staan rechts en blijven gelijk. Eén klik per stand.
+**Slide 12, 7 minuten.** Ik zet `aantal_voldoende` om van lus naar `filter`. De drie tests staan rechts en blijven gelijk. Bij elke stand hoort één klik.
 
 | Klik | Wat ik zeg |
 | --- | --- |
 | 0 | "Dit is imperatief. De lus loopt langs de cijfers, de `if` kiest, `aantal` telt op. Eén variabele verandert: `aantal`. Rechts staan drie tests, ze zijn groen. Dat is mijn vangnet." |
 | 1 | "Stap 1: de voorwaarde krijgt een eigen functie, `is_voldoende`. Waarom? Een filter heeft straks een functie nodig die ja of nee zegt. Ik verander niets aan het gedrag, dus de tests blijven groen." |
-| 2 | Eerst vragen: "Nu zet ik de lus om naar `filter`. Wat gebeurt er als ik per ongeluk `>` typ in plaats van `>=`? Welke test wordt rood?" De klas voorspelt. Dan klikken. "De eerste: 5,5 is nu geen voldoende meer. Ik kreeg 1, ik had 2 verwacht. De test van de grens ving het. Daarom schrijf je tests bij een randgeval." |
+| 2 | Eerst vragen: "Nu zet ik de lus om naar `filter`. Wat gebeurt er als ik per ongeluk `>` typ in plaats van `>=`? Welke test wordt rood?" De klas voorspelt. Dan klik ik. "De eerste: 5,5 is nu geen voldoende meer. Ik kreeg 1, ik had 2 verwacht. De test van de grens ving het. Daarom schrijf je tests bij een randgeval." |
 | 3 | "Terug naar `>=`. Groen. Kijk wat er weg is: geen `aantal = 0`, geen `aantal = aantal + 1`, geen lus. `filter` houdt de voldoendes over, `len` telt ze. Nergens verandert een variabele." |
 
 Wat ik hardop benoem: de volgorde. Eerst een stap waar het gedrag niet verandert (de naam geven), dan de omzetting, steeds met de tests erbij. Dat is het herschrijven van D2.5, nu naar een ander paradigma.
@@ -113,7 +113,7 @@ Vier controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag op slide 
 | 3 | 15 | In welke aanpak blijft de lus gelijk bij de nieuwe fles? | D (klasse `Fles` met eigen `te_betalen`) | 3 | Terug naar slide 6: de lus roept `te_betalen()` aan en weet niet welk soort product het is |
 | 4 | 16 | Schrijf de functionele `return`-regel van `lange_namen` | `return list(map(hoofdletters, filter(is_lang, namen)))` | 2 | Opdracht 2b samen, regel voor regel |
 
-**Begeleide inoefening (slide 16, 5 minuten), werkblad opdracht 2.** Ik doe de eerste stap (welke regel is de voorwaarde: `len(naam) > 3`; die krijgt de functie `is_lang`). Wij doen de tweede in tweetallen (welke regel is de bewerking: `naam.upper()`; die krijgt de functie `hoofdletters`). Jij doet de derde: de `return`-regel met `map` en `filter`. Controle 4: iedereen schrijft die regel op het wisbordje.
+**Begeleide inoefening (slide 16, 5 minuten), werkblad opdracht 2.** Ik doe de eerste stap (welke regel is de voorwaarde: `len(naam) > 3`; die krijgt de functie `is_lang`). We doen de tweede in tweetallen (welke regel is de bewerking: `naam.upper()`; die krijgt de functie `hoofdletters`). Jij doet de derde: de `return`-regel met `map` en `filter`. Controle 4: iedereen schrijft die regel op het wisbordje.
 
 Wat de foute antwoorden betekenen:
 

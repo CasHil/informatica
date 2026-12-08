@@ -29,12 +29,12 @@ Schrijf de letter op je wisbordje.
 <Keuze :opties="['Het pakketje gaat naar de server', 'De naam wordt opgezocht bij DNS', 'De pagina verschijnt', 'Een router kiest de weg']" :goed="1" />
 
 <!--
-VOORKENNIS (0:00 tot 0:04). Ophaalvraag uit E1.7. Iedereen schrijft, op mijn teken tegelijk omhoog, daarna klik ik.
+VOORKENNIS (0:00 tot 0:04). Ophaalvraag uit E1.7. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed: B. Eerst een adres, dan pas een pakketje. Wie A of D kiest, slaat de opzoekstap over: een router kan niets met een naam (rollenspel van vorige les).
 Wie C kiest, ziet alleen het eindresultaat.
 Tweede vraag mondeling, uit C4.4: "Een HTTP-bericht is gewone tekst. Hoe bewaart een computer de letter A?" (als een nummer, 65, in een byte). Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
-Was minder dan 80% goed bij vraag 3 van het exit-ticket van E1.7: vraag mondeling "Welk deel van het adres leest een router?" (het begin).
-Koppel door: "Het pakketje is er. Maar wat staat erin? Dat gaan we nu zien."
+Was bij vraag 3 van het exit-ticket van E1.7 minder dan 80% goed, dan vraag ik mondeling: "Welk deel van het adres leest een router?" (het begin).
+Ik koppel door: "Het pakketje is er. Maar wat staat erin? Dat gaan we nu zien."
 -->
 
 ---
@@ -53,15 +53,15 @@ Content-Length: 1256
 ...
 ```
 
-Vereenvoudigd voorbeeld, afgekort. Het echte antwoord heeft meer regels.
+Een vereenvoudigd en ingekort voorbeeld. Het echte antwoord heeft meer regels.
 
 <!--
 ONTDEKKEN (0:04 tot 0:12). Dit is (afgekort) wat example.com terugstuurt als je de site opent. Nog geen woorden als verzoek, client of statuscode.
 Opdracht in tweetallen, 3 minuten: "Schrijf op een briefje het bericht dat de browser stuurde om dit terug te krijgen. Zo kort mogelijk, maar de server moet weten wat je wilt."
-Loop rond en luister: wie schrijft "geef me example.com" en wie noemt een pagina? Kies drie briefjes voor de klas: één kort, één met pagina, één met de computernaam.
+Ik loop rond en luister: wie schrijft "geef me example.com" en wie noemt een pagina? Ik kies drie briefjes voor de klas: één kort, één met pagina, één met de computernaam.
 Vragen die helpen: "Wat moet de server weten?" "Welke van de twee is voldoende?"
-Dit is een vereenvoudigd voorbeeld, uit het hoofd opgeschreven en niet gemeten: het echte antwoord van example.com heeft meer kopregels en andere waarden. Zeg dat hardop.
-Liever live: laat het script uit het werkblad (opdracht 7) in de klas draaien en toon de uitvoer. Deze slide is de terugval.
+Dit is een vereenvoudigd voorbeeld, uit het hoofd opgeschreven en niet gemeten: het echte antwoord van example.com heeft meer kopregels en andere waarden. Dat zeg ik hardop.
+Liever live: ik laat het script uit het werkblad (opdracht 7) in de klas draaien en toon de uitvoer. Deze slide is de terugval.
 -->
 
 ---
@@ -86,11 +86,11 @@ Content-Length: 1256
 
 </v-click>
 
-Vereenvoudigd voorbeeld, afgekort.
+Een vereenvoudigd en ingekort voorbeeld.
 
 <!--
-ONTDEKKEN (nog 0:04 tot 0:12, minuut 7 tot 9). Eerst alleen het verzoek: vergelijk met de briefjes. Wat hadden jullie, wat niet? "GET" betekent: geef mij. "/" is de pagina (de voorpagina). "Host" is de computer.
-Klik 1: zet het begin van het antwoord eronder. Vraag: "Waar staat in het antwoord dat het gelukt is?" De klas wijst: de eerste regel, het getal 200.
+ONTDEKKEN (nog 0:04 tot 0:12, minuut 7 tot 9). Eerst alleen het verzoek. De klas vergelijkt het met de briefjes: wat hadden jullie, wat niet? "GET" betekent: geef mij. "/" is de pagina (de voorpagina). "Host" is de computer.
+Klik 1: het begin van het antwoord komt eronder. Ik vraag: "Waar staat in het antwoord dat het gelukt is?" De klas wijst: de eerste regel, het getal 200.
 Beide zijn gewone tekst. Niemand hoeft het te raden: de browser en de server hebben afgesproken hoe die tekst eruitziet.
 Die afspraak heet HTTP: dat zeg ik pas op de volgende slide.
 Dit verzoek is wat het Python-script uit het werkblad (opdracht 7) stuurt. Het antwoord is een vereenvoudigd voorbeeld, niet gemeten. Een browser stuurt meer regels mee (bijvoorbeeld welke taal je wilt), maar de eerste twee zijn dezelfde.
@@ -137,7 +137,7 @@ clicks: 5
 <HttpGesprek />
 
 <!--
-UITLEG stap 1 (0:13 tot 0:17). Eén nieuw idee: de opbouw van verzoek en antwoord. Bij elke klik één ding aanwijzen.
+UITLEG stap 1 (0:13 tot 0:17). Eén nieuw idee: de opbouw van verzoek en antwoord. Bij elke klik wijs ik één ding aan.
 Klik 1: "De browser stuurt een verzoek." Klik 2: "Drie dingen: GET is de methode, wat wil ik. /over.html is het pad, welke pagina. Host is de computer." Klik 3: "Het antwoord." Klik 4: "De eerste regel, de statusregel. 200 betekent gelukt." Klik 5: "Daaronder wat de server nog meer weet, en na de lege regel de pagina zelf."
 Bewust nog niet: andere methoden dan GET, cookies, wat de rest van de kopregels doet.
 Let op: de pagina /over.html is verzonnen, het voorbeeld van vorige slide was de voorpagina.
@@ -158,27 +158,27 @@ Accept: text/html
 <Keuze :opties="['GET /over.html HTTP/1.1', 'Host: example.com', 'Accept: text/html', 'HTTP/1.1 200 OK']" :goed="0" />
 
 <!--
-CONTROLE 1 (0:17 tot 0:18). Wisbordjes, tegelijk omhoog, dan klikken. Goed: A, het pad staat in de eerste regel.
+CONTROLE 1 (0:17 tot 0:18). De bordjes gaan tegelijk omhoog, daarna klik ik. Goed: A, het pad staat in de eerste regel.
 Wie B kiest, haalt computer en pagina door elkaar: Host zegt welke computer, het pad welke pagina op die computer.
 Wie C kiest, leest Accept als pagina; het zegt alleen welk soort inhoud de browser aankan.
 Wie D kiest, kijkt naar het antwoord in plaats van het verzoek: wie stuurt wat?
-Minder dan 80% goed: slide 7, klik 2 nog eens, en laat een leerling de drie gemarkeerde delen aanwijzen.
+Heeft minder dan 80% het goed, dan speel ik slide 7, klik 2, nog eens af en laat ik een leerling de drie gemarkeerde delen aanwijzen.
 -->
 
 ---
 clicks: 3
 ---
 
-# Een URL vertelt wat de browser moet doen
+# Een URL heeft drie delen
 
 <UrlDelen />
 
 <!--
-UITLEG stap 2 (0:18 tot 0:22). Eén nieuw idee: de drie delen van een URL. Eerst voorspellen: "Wat is wat?" Dan klikken.
-Klik 1: schema. "https" is de afspraak waarmee de browser praat. Dat de s voor versleuteld staat, komt in E2.2; nu is het alleen de afspraak. Ik loop er niet verder op in.
+UITLEG stap 2 (0:18 tot 0:22). Eén nieuw idee: de drie delen van een URL. De klas voorspelt eerst: "Wat is wat?" Daarna klik ik.
+Klik 1: schema. "https" is de afspraak waarmee de browser praat. Dat de s voor versleuteld staat, komt in E2.2; nu is het alleen de afspraak. Daar ga ik nu niet verder op in.
 Klik 2: host, "www.example.nl". Dit is wat de browser bij DNS opzoekt (vorige les).
 Klik 3: pad, "/nieuws/sport.html". Dit staat achter GET in het verzoek.
-Koppel terug: host gaat naar DNS, pad gaat naar de server.
+Ik koppel terug: host gaat naar DNS, pad gaat naar de server.
 Bewust niet: poorten, queryparameters, ankers.
 -->
 
@@ -196,7 +196,7 @@ clicks: 1
 CONTROLE 2 (0:22 tot 0:23). Doel 1. Goed: C, de host.
 Wie B kiest, wil het pad opzoeken: het pad gaat in het verzoek naar de server, DNS kent alleen computernamen.
 Wie A kiest, verwart de afspraak met de computer. Wie D kiest, kijkt naar de bestandsnaam.
-Minder dan 80% goed: slide 9, klik 2 en 3, en vraag bij elk deel: "Wie krijgt dit, DNS of de server?"
+Heeft minder dan 80% het goed, dan speel ik slide 9, klik 2 en 3, nog eens af en vraag ik bij elk deel: "Wie krijgt dit, DNS of de server?"
 -->
 
 ---
@@ -213,7 +213,7 @@ clicks: 4
 ]" />
 
 <!--
-UITLEG stap 3 (0:23 tot 0:26). Eerst voorspellen. Ik zeg een code, de klas zegt wat ze denken dat het betekent, dan klik ik. Let op: het eerste cijfer van elke code. Een leerling verklaart waarom 404 een fout van de vrager is. Bij 404 weten bijna alle leerlingen het al.
+UITLEG stap 3 (0:23 tot 0:26). De klas voorspelt eerst: ik zeg een code, de klas zegt wat ze denkt dat het betekent en daarna klik ik. De klas let op het eerste cijfer van elke code. Een leerling verklaart waarom 404 een fout van de vrager is. Bij 404 weten bijna alle leerlingen het al.
 Eén nieuw idee: de statuscode in de eerste regel van het antwoord zegt of het gelukt is. Alleen de vier codes die ze vaak tegenkomen.
 Bewust niet: 403, 401, 502 en alle andere codes.
 -->
@@ -234,7 +234,7 @@ clicks: 4
 </Stagger>
 
 <!--
-UITLEG stap 3 (0:26 tot 0:27). Het patroon achter de codes. Eén klik per regel. "Bij 4 ligt het aan de vrager: een typfout in het pad. Bij 5 ligt het aan de server: jij kunt niets anders doen dan wachten."
+UITLEG stap 3 (0:26 tot 0:27). Het patroon achter de codes. Bij elke klik komt één regel. "Bij 4 ligt het aan de vrager: een typfout in het pad. Bij 5 ligt het aan de server: jij kunt niets anders doen dan wachten."
 Dit patroon helpt bij een code die ze nog nooit gezien hebben.
 -->
 
@@ -250,7 +250,7 @@ clicks: 1
 CONTROLE 3 (0:27 tot 0:28). Goed: D (404), de server werkt, maar de pagina is er niet.
 Wie C kiest, denkt dat elke fout een serverfout is: 5 betekent dat de server zelf stuk is, 4 dat de vraag niet klopt.
 Wie B kiest, verwart verplaatst en weg. Wie A kiest, leest niet wat de vraag zegt.
-Minder dan 80% goed: slide 12 nog eens, en vraag: "Wie heeft de fout gemaakt, jij of de server?"
+Heeft minder dan 80% het goed, dan doe ik slide 12 nog eens en vraag ik: "Wie heeft de fout gemaakt, jij of de server?"
 -->
 
 ---
@@ -262,11 +262,11 @@ clicks: 4
 <Waterval />
 
 <!--
-VOORDOEN (0:28 tot 0:33). Eén klik per denkstap. Zo ziet het tabblad Netwerk in een browser eruit; laat het zo mogelijk daarna live zien (F12 in de browser, tabblad Netwerk).
+VOORDOEN (0:28 tot 0:33). Bij elke klik hoort één denkstap. Zo ziet het tabblad Netwerk in een browser eruit. Als het kan, laat ik het daarna live zien (F12 in de browser, tabblad Netwerk).
 Klik 0: "Ik typ www.example.nl/nieuws.html. Wat doet de browser?"
 Klik 1: "Eerst DNS: de naam moet een adres worden. Dat is nog geen HTTP." Klik 2: "Nu het verzoek om de HTML. Hij leest die pas als hij binnen is, want daar staat wat er nog meer nodig is."
 Klik 3: "In de HTML staan drie bestanden: een stijlbestand, een logo en een foto. Voor elk stuurt de browser een nieuw verzoek. Die lopen tegelijk." Klik 4: "Pas als alles binnen is, tekent hij de pagina. Eén pagina, vier verzoeken."
-Vanaf klik 3 laat ik de klas voorspellen wat de volgende regel is. Let op: welk verzoek pas begint nadat de HTML binnen is; een leerling verklaart waarom dat niet eerder kon. Ik zeg erbij: de browser weet niet vooraf welke bestanden erbij horen; dat leest hij in de HTML.
+Vanaf klik 3 laat ik de klas voorspellen wat de volgende regel is. De klas let op welk verzoek pas begint nadat de HTML binnen is. Een leerling verklaart waarom dat niet eerder kon. Ik zeg erbij: de browser weet niet vooraf welke bestanden erbij horen; dat leest hij in de HTML.
 -->
 
 ---
@@ -279,9 +279,9 @@ clicks: 1
 
 <!--
 CONTROLE 4 (0:33 tot 0:34). Doel 3. Goed: C (4). Eén voor de HTML, één voor het stijlbestand, twee voor de plaatjes. DNS is geen HTTP-verzoek.
-Wie A kiest, denkt dat één pagina één verzoek is: terug naar slide 14, klik 3.
+Wie A kiest, denkt dat één pagina één verzoek is: dan ga ik terug naar slide 14, klik 3.
 Wie B kiest, vergeet de HTML zelf. Wie D telt de DNS-opzoeking mee.
-Minder dan 80% goed: waterval nog eens, en laat de klas de verzoeken tellen bij elke klik.
+Heeft minder dan 80% het goed, dan speel ik de waterval nog eens af en telt de klas bij elke klik de verzoeken.
 -->
 
 ---
@@ -306,9 +306,9 @@ Content-Type: text/html
 BEGELEIDE INOEFENING en CONTROLE 5 (0:34 tot 0:38). Werkblad opdracht 1.
 Ik doe (1a, op het bord, hardop): een 200-uitwisseling. "Ik zoek de eerste regel van het verzoek: GET, het pad is /nieuws.html. Dan de host: www.example.nl. Het antwoord begint met 200: gelukt."
 Wij doen (1b, in tweetallen, 1,5 minuut): een 301 met een regel Location. Wat betekent 3, en waar gaat de browser nu naartoe?
-Jij doet (1c, alleen, 1,5 minuut): deze 404. Daarna wisbordjes en klikken: goed is B. Pad spoort staat er met een typefout.
+Jij doet (1c, alleen, 1,5 minuut): deze 404. Daarna schrijven ze het op het wisbordje en klik ik: goed is B. Het pad bevat een typefout (spoort).
 Wie A kiest, leest 4xx als serverfout. Wie C kiest, haalt DNS erbij: dan was er geen antwoord gekomen, maar een foutmelding van de browser zelf. Wie D kiest, leest 404 als 301.
-Minder dan 80% goed: 1c klassikaal op het bord.
+Heeft minder dan 80% het goed, dan doen we 1c klassikaal op het bord.
 -->
 
 ---
@@ -318,7 +318,7 @@ Minder dan 80% goed: 1c klassikaal op het bord.
 - Havo: 2, 3, 4
 - Vwo: 2, 3, 5
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Hulpkaart, dan je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -329,7 +329,7 @@ Klaar? Opdracht 3e of 6. Ik kijk mee.
 <Timer :minuten="8" />
 
 <!--
-ZELFSTANDIG WERKEN (0:38 tot 0:46). Alleen starten als controle 4 en 5 goed gingen. Anders eerst 1c klassikaal.
+ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 4 en 5 goed gingen. Zo niet, dan doe ik eerst 1c klassikaal.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 3e of 6).
 Opdracht 2 tot en met 4 kunnen op papier. Opdracht 6 (ontwikkelaarstools) en 7 (Python) hebben een computer nodig: dat is huiswerk of voor wie klaar is.
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 1c. Daarna loop ik rond en vraag ik bij opdracht 2 en 3 "Hoe controleer je dat?" en bij 4 en 5 "Wat is je volgende stap?".
@@ -337,7 +337,7 @@ Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 1c. Daarna lo
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 `https://www.example.nl/nieuws.html`
 
@@ -347,16 +347,16 @@ Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 1c. Daarna lo
 4. Wat snap je nog niet helemaal?
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Antwoorden: 1. Schema https, host www.example.nl, pad /nieuws.html (doel 1). 2. Niet gevonden: de server werkt, maar de pagina bestaat niet; de vraag klopte niet (doel 2). 3. De HTML noemt andere bestanden (plaatjes, stijl); voor elk stuurt de browser een nieuw verzoek (doel 3).
-Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan stel ik aan het begin van E1.9 één extra mondelinge vraag: "Bij een 4xx ligt het aan de vrager en bij een 5xx aan de server. Welke is 404?"
+Na de les noteer ik per antwoord het percentage. Is bij vraag 2 minder dan 80% goed, dan stel ik aan het begin van E1.9 één extra mondelinge vraag: "Bij een 4xx ligt het aan de vrager en bij een 5xx aan de server. Welke is 404?"
 -->
 
 ---
 layout: end
 ---
 
-# Nu pakken we een hele app aan
+# Nu ontleden we een hele app
 
 Volgende les: een app in lagen
 

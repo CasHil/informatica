@@ -14,7 +14,7 @@ Wat doe je met wat je niet kunt voorspellen?
 
 <!--
 Les R1.4. Vorige les: R1.3 Stap voor stap in de tijd. Volgende les: R2.1 Een epidemie simuleren.
-Klaarleggen: een dobbelsteen per leerling of per tweetal (of de dobbelsteenapp op een telefoon; noodoplossing: de rij cijfers op het werkblad), wisbordjes en stiften, werkblad R1.4, exit-tickets.
+Ik leg klaar: een dobbelsteen per leerling of per tweetal (of de dobbelsteenapp op een telefoon; noodoplossing: de rij cijfers op het werkblad), wisbordjes en stiften, werkblad R1.4, exit-tickets.
 Op het bord: een lege tabel met de kolommen 0, 1, 2, 3, 4, 5 minuten.
 -->
 
@@ -29,8 +29,8 @@ Schrijf de letter op je wisbordje.
 <Keuze :opties="['Alleen 1 tot en met 5', 'Alle getallen van 1 tot en met 6', 'Ook 0 en 7', 'Altijd hetzelfde getal']" :goed="1" />
 
 <!--
-VOORKENNIS (0:00 tot 0:02). Ophalen uit D1.9 en D1.21. Iedereen schrijft, op mijn teken tegelijk omhoog, daarna klikken.
-De 6 doet mee: randint neemt beide grenzen mee (anders dan range). Wie A kiest, denkt aan range(1, 6): kort herhalen.
+VOORKENNIS (0:00 tot 0:02). Ophalen uit D1.9 en D1.21. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
+De 6 doet mee: randint rekent beide grenzen mee (anders dan range). Wie A kiest, denkt aan range(1, 6): dan herhaal ik dat kort.
 -->
 
 ---
@@ -59,9 +59,9 @@ clicks: 1
 Rood bij 1 of 2 op de dobbelsteen. Rood is één minuut wachten. Hoeveel minuten wacht Sam?
 
 <!--
-ONTDEKKEN (0:04 tot 0:08). Eerst voorspellen: iedereen schrijft één getal op het wisbordje (minuten wachten). Niet tonen.
-Dan rijdt iedereen één rit: vijf keer gooien, elke keer 1 of 2 is rood. Tel het aantal rode lichten: dat is jouw uitkomst.
-Wie geen dobbelsteen heeft: de rij cijfers op het werkblad, begin bij je eigen nummer. Ik zeg nog niets over gemiddelden.
+ONTDEKKEN (0:04 tot 0:08). Eerst voorspelt iedereen: ze schrijven één getal op het wisbordje (minuten wachten) en laten het nog niet zien.
+Dan rijdt iedereen één rit: vijf keer gooien, waarbij 1 of 2 rood is. De leerlingen tellen de rode lichten: dat is hun uitkomst.
+Wie geen dobbelsteen heeft, gebruikt de rij cijfers op het werkblad en begint bij het eigen nummer. Ik zeg nog niets over gemiddelden.
 Ik vraag: "Wie zat er met zijn voorspelling goed?" Meestal niemand, of toeval.
 -->
 
@@ -69,9 +69,9 @@ Ik vraag: "Wie zat er met zijn voorspelling goed?" Meestal niemand, of toeval.
 clicks: 1
 ---
 
-# Wat is er van de klas te zien?
+# Wat zie je aan de uitkomsten van de klas?
 
-Elke uitkomst op het bord: hoeveel keer 0, 1, 2, 3, 4 en 5 minuten?
+Hoe vaak kwam elke uitkomst voor: 0, 1, 2, 3, 4 of 5 minuten?
 
 <div v-click class="les-bijschrift" style="font-size: 26px; color: var(--c-ink); margin-top: 24px">
 
@@ -80,10 +80,10 @@ Kun je zeggen hoe lang de volgende rit duurt?
 </div>
 
 <!--
-ONTDEKKEN (0:08 tot 0:11). Iedereen steekt zijn uitkomst op, ik turf op het bord (0 tot en met 5 minuten).
+ONTDEKKEN (0:08 tot 0:11). Iedereen houdt zijn uitkomst omhoog en ik turf op het bord (0 tot en met 5 minuten).
 Vraag eerst: "Wat valt je op aan de rij?" Verwacht: 1 en 2 komen vaak voor, 5 bijna nooit, iedereen kreeg iets anders.
-Klik: "Kun je zeggen hoe lang de volgende rit duurt?" Nee. "En hoeveel van de klas komt op 2?" Ongeveer een derde.
-Waarop de klas let: welke uitkomsten vaak voorkomen. Een leerling verklaart waarom iedereen iets anders kreeg.
+Ik klik en vraag: "Kun je zeggen hoe lang de volgende rit duurt?" Nee. "En hoeveel van de klas komt op 2?" Ongeveer een derde.
+De klas let hierop: welke uitkomsten vaak voorkomen. Een leerling verklaart waarom iedereen iets anders kreeg.
 Een rit is niet te voorspellen, de klas als geheel wel een beetje. Hoe zit dat bij nog veel meer ritten? De computer rijdt ze voor ons.
 -->
 
@@ -96,9 +96,9 @@ clicks: 5
 <RitenHistogram />
 
 <!--
-ONTDEKKEN (0:11 tot 0:14). Eerst voorspellen, dan klikken: "Ik laat de computer 1000 ritten rijden. Teken op je wisbordje hoe je denkt dat de balken eruitzien." Daarna pas klikken.
-Klik 1: één rit, één balk van 100%. Klik 2: vijf ritten. Klik 3: 30 ritten, vergelijk met de klas op het bord (die lijkt erop). Klik 4: 200. Klik 5: 1000.
-Vraag bij klik 5: "Wat voor getal staat er nu steeds bij het gemiddelde?" Het gemiddelde blijft rond de 1,7 hangen. De gele driehoek beweegt steeds minder.
+ONTDEKKEN (0:11 tot 0:14). Eerst voorspelt de klas, dan klik ik. Ik zeg: "Ik laat de computer 1000 ritten rijden. Teken op je wisbordje hoe je denkt dat de balken eruitzien." Pas daarna klik ik.
+Bij klik 1: één rit, één balk van 100%. Bij klik 2: vijf ritten. Bij klik 3: 30 ritten, vergelijk met de klas op het bord (die lijkt erop). Bij klik 4: 200. Bij klik 5: 1000.
+Bij klik 5 vraag ik: "Wat voor getal staat er nu steeds bij het gemiddelde?" Het gemiddelde blijft rond de 1,7 hangen. De gele driehoek beweegt steeds minder.
 Eén rit zegt bijna niets, veel ritten zeggen bijna alles. De ritten komen uit echt Python (random.seed(3)): geen toverij, hetzelfde programma dat ze straks zelf draaien.
 -->
 
@@ -110,8 +110,8 @@ build: words
 # Eén rit voorspel je niet. <Marker>Veel ritten</Marker> wel.
 
 <!--
-ONTDEKKEN (0:14). De ontdekking in één zin, nu uit de klas zelf. Naam: dit heet een simulatie met toeval; als de computer het zo veel keer herhaalt, een Monte-Carlosimulatie.
-Het gemiddelde van veel ritten is wat het model "verwacht". Geen statistiek verder: geen spreiding, geen kansverdelingen.
+ONTDEKKEN (0:14). De ontdekking in één zin, nu uit de klas zelf. Dit heet een simulatie met toeval; herhaalt de computer het zo vaak, dan heet het een Monte-Carlosimulatie.
+Het gemiddelde van veel ritten is wat het model "verwacht". Verder doe ik geen statistiek: geen spreiding, geen kansverdelingen.
 -->
 
 ---
@@ -122,16 +122,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Schrijven: de regel voor een kans
-- Uitleggen: waarom herhalen en gemiddelde
-- Uitleggen: wat random.seed doet
+- De regel voor een kans schrijven
+- Uitleggen waarom herhalen en gemiddelde nodig zijn
+- Uitleggen wat random.seed doet
 
 </Stagger>
 
 <!--
 DOELEN (0:14 tot 0:15). De doelen komen na de ontdekking, anders verklappen ze het.
-Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
-Waarom dit ertoe doet: weer, verkeer, ziektes en beurzen hebben toeval in zich. Een model zonder toeval zegt dan iets onwaars, en een model met toeval zonder herhalen zegt bijna niets.
+Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
+Waarom dit ertoe doet: weer, verkeer, ziektes en beurzen bevatten toeval. Een model zonder toeval zegt dan iets onwaars, en een model met toeval zonder herhalen zegt bijna niets.
 -->
 
 ---
@@ -151,7 +151,7 @@ random.random() < 0.25   # in 25% van de gevallen waar
 
 <!--
 UITLEG stap 1 (0:15 tot 0:17). Eén nieuw idee: random.random() geeft een getal van 0 tot 1, alle getallen even waarschijnlijk. Het geel is het stuk onder 0,25: een kwart van de balk, dus een kwart van de gevallen.
-Bewust nog niet: hoe de computer dat getal maakt (komt bij stap 3), en andere functies uit random.
+Dat doe ik bewust nog niet: hoe de computer dat getal maakt (komt bij stap 3), en andere functies uit random.
 Kans 1/3 schrijf je als 1 / 3: Python rekent dat uit, je hoeft het niet af te ronden.
 -->
 
@@ -164,16 +164,16 @@ clicks: 6
 <RitSpoor />
 
 <!--
-VOORDOEN, hardop denken (0:17 tot 0:24). Eén klik per denkstap. Ik loop de code regel voor regel na en zeg de waarden hardop. Haakt iemand af, dan laat ik de balk van slide 9 terugkomen en ga ik een klik terug. Ik zeg elke keer dezelfde drie zinnen: "Welk getal komt er?" "Is het kleiner dan een derde?" "Dus rood of groen?"
+VOORDOEN, hardop denken (0:17 tot 0:24). Eén klik per denkstap. Ik loop de code regel voor regel na en zeg de waarden hardop. Haakt iemand af, dan laat ik de balk van slide 9 weer zien en ga ik een klik terug. Ik zeg elke keer dezelfde drie zinnen: "Welk getal komt er?" "Is het kleiner dan een derde?" "Dus rood of groen?"
 De getallen zijn met random.seed(1) gemaakt: 0,134  0,847  0,764  0,255  0,495.
-Klik 0: "Sam fietst weg. De toestand is wachten, en die is nu nul."
-Klik 1: "Licht 1. De computer trekt 0,134. Is dat kleiner dan een derde, 0,333? Ja. Dus rood: de modelregel telt 1 bij de toestand, wachten wordt 1."
-Klik 2: "Licht 2. 0,847. Veel groter dan een derde. Groen, ik fiets door."
-Klik 3: "Licht 3. 0,764. Groen." Klik 4: "Licht 4. 0,255. Kleiner dan een derde, rood. Wachten wordt 2."
-Klik 5: "Licht 5. 0,495. Groen."
-Klik 6: "Alle lichten gehad. return wachten: de functie geeft 2 terug. Dit was één rit. De volgende rit trekt vijf nieuwe getallen."
-Benoem: KANS_ROOD en LICHTEN zijn instellingen; de aanname is dat elk licht rood is met kans een derde en de lichten elkaar niet beïnvloeden.
-Benoem: de getallen onder een derde liggen in het donkere stuk. Eén derde van de balk, dus eén derde van de lichten is rood.
+Bij klik 0: "Sam fietst weg. De toestand is wachten, en die is nu nul."
+Bij klik 1: "Licht 1. De computer trekt 0,134. Is dat kleiner dan een derde, 0,333? Ja. Dus rood: de modelregel telt 1 bij de toestand, wachten wordt 1."
+Bij klik 2: "Licht 2. 0,847. Veel groter dan een derde. Groen, ik fiets door."
+Bij klik 3: "Licht 3. 0,764. Groen." Bij klik 4: "Licht 4. 0,255. Kleiner dan een derde, rood. Wachten wordt 2."
+Bij klik 5: "Licht 5. 0,495. Groen."
+Bij klik 6: "Alle lichten gehad. return wachten: de functie geeft 2 terug. Dit was één rit. De volgende rit trekt vijf nieuwe getallen."
+Ik benoem: KANS_ROOD en LICHTEN zijn instellingen; de aanname is dat elk licht rood is met kans een derde en de lichten elkaar niet beïnvloeden.
+Ik benoem: de getallen onder een derde liggen in het donkere stuk. Eén derde van de balk, dus eén derde van de lichten is rood.
 -->
 
 ---
@@ -185,16 +185,16 @@ clicks: 1
 <Keuze :opties="['random.random() < 25', 'random.random() > 0.25', 'random.random() == 0.25', 'random.random() < 0.25']" :goed="3" />
 
 <!--
-CONTROLE 1 (0:24 tot 0:25). Doel 1. Wisbordjes, tegelijk omhoog, daarna klikken.
+CONTROLE 1 (0:24 tot 0:25). Doel 1. Alle wisbordjes gaan tegelijk omhoog, daarna klik ik.
 Goed: D. Wie A kiest, gebruikt 25 in plaats van 0,25: random() geeft nooit iets boven 1, dus altijd waar. Wie B kiest, draait het teken om: dat is 75% kans. Wie C kiest, vergeet dat bijna nooit precies 0,25 voorkomt: 0%.
-Minder dan 80% goed: de balk van de vorige slide erbij, en samen B uitleggen: welk stuk van de balk is dat?
+Heeft minder dan 80% het goed, dan haal ik de balk van de vorige slide erbij en leggen we samen B uit: welk stuk van de balk is dat?
 -->
 
 ---
 clicks: 1
 ---
 
-# Schrijf de regel: 7 van de 10 keer waar
+# Schrijf de regel die 7 van de 10 keer waar is
 
 Op je wisbordje. Alleen de regel met `if`.
 
@@ -207,14 +207,14 @@ if random.random() < 0.7:
 </div>
 
 <!--
-CONTROLE 2 (0:25 tot 0:27). Doel 1, nu zelf schrijven. Iedereen schrijft, op mijn teken tegelijk omhoog, daarna klikken.
-Goed: random.random() < 0.7 (of 7 / 10). Fouten: > 0.7 (dat is 30%), 70 in plaats van 0.7, of een dubbele punt vergeten.
+CONTROLE 2 (0:25 tot 0:27). Doel 1, nu zelf schrijven. Iedereen schrijft een regel op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
+Goed: random.random() < 0.7 (of 7 / 10). Veelgemaakte fouten: > 0.7 (dat is 30%), 70 in plaats van 0.7, of een dubbele punt vergeten.
 Wie het goed heeft, schrijft er ook een voor "3 van de 10 keer".
 -->
 
 ---
 
-# Herhaal het model en tel op
+# Herhaal het model en tel de uitkomsten op
 
 ```python
 random.seed(3)
@@ -228,9 +228,9 @@ print(totaal / 1000)
 
 <!--
 UITLEG stap 2 (0:27 tot 0:30). Eén nieuw idee: een model herhalen en het gemiddelde nemen. Het is de totaaltelling uit D1.8, met rit() erin.
-Zeg: "rit() geeft elke keer iets anders. Duizend keer optellen en delen door duizend: het gemiddelde." (random.seed(3) komt nu nog als gegeven regel: dat is stap 3.)
-Klik: de uitvoer. Bij een andere seed komt iets als 1.66 of 1.71 uit, nooit precies 1,667. Vijf lichten, een derde kans op rood: 5 maal een derde is 1,67. Dat is de verwachting van dit model.
-Bewust nog niet: hoe zeker het gemiddelde is (spreiding).
+Ik zeg: "rit() geeft elke keer iets anders. Duizend keer optellen en delen door duizend: het gemiddelde." (random.seed(3) komt nu nog als gegeven regel: dat is stap 3.)
+Ik klik: de uitvoer. Bij een andere seed komt iets als 1.66 of 1.71 uit, nooit precies 1,667. Vijf lichten, een derde kans op rood: 5 maal een derde is 1,67. Dat is de verwachting van dit model.
+Dat doe ik bewust nog niet: hoe zeker het gemiddelde is (spreiding).
 -->
 
 ---
@@ -239,21 +239,21 @@ clicks: 1
 
 # Het gemiddelde van 1000 ritten wordt ongeveer…
 
-Vijf lichten, kans op rood is 1/3.
+Er zijn vijf lichten en de kans op rood is 1/3.
 
 <Keuze :opties="['1,7', '3,3', '5', 'Precies 2']" :goed="0" />
 
 <!--
-CONTROLE 3 (0:30 tot 0:31). Doel 2. Wisbordjes, tegelijk omhoog.
+CONTROLE 3 (0:30 tot 0:31). Doel 2. Alle wisbordjes gaan tegelijk omhoog.
 Goed: A. 5 lichten maal een derde is ongeveer 1,7. Wie B kiest, rekent 10 lichten. Wie C kiest, denkt dat elk licht rood is. Wie D kiest, verwacht een rond getal bij toeval: het gemiddelde zit er dichtbij, maar is bijna nooit precies 2.
-Minder dan 80% goed: terug naar de balk (RitSpoor): een derde van de vijf lichten.
+Heeft minder dan 80% het goed, dan ga ik terug naar de balk (RitSpoor): een derde van de vijf lichten.
 -->
 
 ---
 clicks: 4
 ---
 
-# Draai het twee keer: krijg je hetzelfde?
+# Als je het twee keer draait, krijg je dan hetzelfde?
 
 <Voorspel :rijen="[
   { code: 'start 1, zonder seed', uit: '0 1 3 1' },
@@ -264,39 +264,39 @@ clicks: 4
 
 <!--
 UITLEG stap 3 (0:31 tot 0:34). Eén nieuw idee: random.seed. De getallen zijn voorbeelden van vier ritten; op elke computer komen zonder seed andere uit.
-Zeg per rij: "Voorspel de tweede start." Klik 1 en 2: zonder seed twee verschillende reeksen. Klik 3 en 4: met random.seed(7) boven in het programma twee keer dezelfde reeks.
-"De computer maakt zijn getallen met een formule. Het startgetal heet seed. Zelfde seed, zelfde getallen: toevalachtig, maar herhaalbaar." Wanneer gebruik je het? Bij testen, bij fouten zoeken, en om een resultaat aan een ander te laten zien.
-Bewust nog niet: hoe de formule werkt.
+Per rij zeg ik: "Voorspel de tweede start." Bij klik 1 en 2 zie je zonder seed twee verschillende reeksen. Bij klik 3 en 4 zie je met random.seed(7) boven in het programma twee keer dezelfde reeks.
+"De computer maakt zijn getallen met een formule. Het startgetal heet seed. Dezelfde seed, dezelfde getallen: het lijkt toeval, maar je kunt het herhalen." Wanneer gebruik je het? Bij testen, bij het zoeken naar fouten en om een resultaat aan een ander te laten zien.
+Dat doe ik bewust nog niet: hoe de formule werkt.
 -->
 
 ---
 clicks: 1
 ---
 
-# random.seed(5) staat bovenaan. Je draait twee keer.
+# random.seed(5) staat bovenaan. Je draait het twee keer.
 
 Wat klopt?
 
 <Keuze :opties="['Twee keer andere uitkomsten', 'Alleen de eerste keer toeval', 'Twee keer dezelfde uitkomsten', 'Nu is er geen toeval meer']" :goed="2" />
 
 <!--
-CONTROLE 4 (0:34 tot 0:35). Doel 3. Wisbordjes, tegelijk omhoog.
-Goed: C. Wie A kiest, denkt dat toeval altijd verandert: terug naar de Voorspel-slide. Wie D kiest, verwart herhaalbaar met voorspelbaar: ze zijn nog steeds niet te voorspellen zonder te draaien, alleen herhaalbaar.
-Maak de brug naar het zelfstandig werken: "Straks draait u het programma met verschillende seeds."
+CONTROLE 4 (0:34 tot 0:35). Doel 3. Alle wisbordjes gaan tegelijk omhoog.
+Goed: C. Wie A kiest, denkt dat toeval altijd verandert. Dan ga ik terug naar de Voorspel-slide. Wie D kiest, verwart herhaalbaar met voorspelbaar: de uitkomsten blijven niet te voorspellen zonder te draaien; ze zijn alleen herhaalbaar.
+Ik maak de brug naar het zelfstandig werken: "Straks draai je het programma met verschillende seeds."
 -->
 
 ---
 
-# Nu jij: draai het model zelf
+# Draai nu zelf het model
 
 - Opdracht 1 en 2, alle routes
-- Eerste twee minuten: geen hulp
+- De eerste twee minuten geen hulp
 - Vast? Hulpkaart, dan buur, dan ik
 - Klaar? Havo 3, vwo 4, dan 5
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Opdracht 2 in een tweetal: bestuurder typt, navigator denkt mee.
+Opdracht 2 doe je met z'n tweeën: de bestuurder typt, de navigator denkt mee.
 
 </div>
 
@@ -305,7 +305,7 @@ Opdracht 2 in een tweetal: bestuurder typt, navigator denkt mee.
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 3 en 4 goed gingen; anders doe ik eerst opdracht 1 klassikaal.
 Ik zeg de zes punten: wat (opdracht 1 en 2, daarna de route), hoe (opdracht 1 alleen, opdracht 2 in het tweetal dat ik heb samengesteld, bestuurder en navigator wisselen na drie minuten; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (havo opdracht 3, vwo opdracht 4, daarna opdracht 5).
-Wie bij controle 3 of 4 onder de balk bleef, werkt eerst met mij aan opdracht 1.
+Wie bij controle 3 of 4 onder de 80% bleef, werkt eerst met mij aan opdracht 1.
 De computer starten kost een minuut of twee. Opdracht 1 is op papier en kan meteen. Opdracht 2 heeft Python nodig.
 Opdracht 1 en 2 passen in de tijd (4 plus 6 minuten, met 2 minuten opstarten erbij; de timer staat op 11). Opdracht 3 (havo, 6 minuten) en 4 (vwo, 8 minuten) zijn voor wie klaar is of huiswerk.
 Ik loop eerst langs wie bij controle 1 of 2 twijfelde en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
@@ -313,7 +313,7 @@ Ik loop eerst langs wie bij controle 1 of 2 twijfelde en vraag "Hoe controleer j
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Schrijf de regel voor 20% kans
 2. Eén rit gaf 4 minuten. Is dat het gemiddelde?
@@ -321,9 +321,9 @@ Ik loop eerst langs wie bij controle 1 of 2 twijfelde en vraag "Hoe controleer j
 4. Wat snap je nog niet?
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:46 tot 0:50). Ze schrijven het op een briefje met hun naam en leveren dat bij de deur in.
 Antwoorden: 1 random.random() < 0.2 (doel 1). 2 Nee: één rit is toeval, je moet vaak herhalen en het gemiddelde nemen (doel 2). 3 Om dezelfde getallen te krijgen, zodat je een fout of een resultaat kunt herhalen (doel 3).
-Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan neem ik aan het begin van R2.1 de ophaalvraag over één keer draaien klassikaal en uitgebreider.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan behandel ik aan het begin van R2.1 de ophaalvraag over één keer draaien klassikaal en uitgebreider.
 -->
 
 ---
@@ -335,5 +335,5 @@ layout: end
 Een ziekte die zich met toeval verspreidt
 
 <!--
-AFSLUITING (0:49). Vooruitblik op R2.1: een ziekte verspreidt zich door toevallige ontmoetingen. Zelfde ingrediënten: een kans, een regel voor één dag, veel keer herhalen.
+AFSLUITING (0:49). Vooruitblik op R2.1: een ziekte verspreidt zich door toevallige ontmoetingen. Dezelfde ingrediënten: een kans, een regel voor één dag, veel keer herhalen.
 -->

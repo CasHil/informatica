@@ -33,7 +33,7 @@ print(sam.opnemen(200), sam.saldo)
 
 <!--
 VOORKENNIS (0:00 tot 0:04). Ophalen uit J1.5: de klasse Rekening met storten en opnemen. Hij staat op het bord of op de volgende slide in het werkblad.
-Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Pas daarna klik ik.
 Goed is C: na storten is het saldo 130; opnemen(200) is meer dan 130, dus False en het saldo blijft 130. Wie A kiest, vergeet de controle. Wie B kiest, vergeet de storting. Wie D telt de 200 erbij.
 Vervolgvraag, mondeling: "Wie is self bij sam.opnemen(200)?" De kaart van sam.
 Tweede vraag, mondeling, uit D1.14: "Wat print for x in [2, 5, 7]: print(x + 1)?" (3, 6 en 8). Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
@@ -50,7 +50,7 @@ Welke regels van Rekening verander je?
 
 <!--
 ONTDEKKEN (0:04 tot 0:08). Op het bord of scherm staat de klasse Rekening van J1.5 (init, storten, opnemen), met regelnummers. De bank wil een nieuwe soort: een Betaalrekening mag tot 100 negatief. De opdracht in tweetallen (werkblad Ontdekken a en b): maak een kopie van Rekening, noem hem Betaalrekening, en onderstreep welke regels je moet veranderen.
-Verwacht: bijna iedereen onderstreept alleen de if van opnemen (hoeveel regels is dat?). Dan de volgende vraag: "Nu een Spaarrekening: je mag per keer niet meer dan 50 opnemen." Weer één regel.
+Ik verwacht dat bijna iedereen alleen de if van opnemen onderstreept (hoeveel regels is dat?). Dan de volgende vraag: "Nu een Spaarrekening: je mag per keer niet meer dan 50 opnemen." Weer één regel.
 Ik zeg nog niets over overerving. Vragen die helpen: "Hoeveel regels blijven hetzelfde?" "Wat gebeurt als de bank wil dat storten alleen positieve bedragen toestaat?"
 -->
 
@@ -63,9 +63,9 @@ clicks: 3
 <Kopieen />
 
 <!--
-ONTDEKKEN (0:08 tot 0:11). Eerst voorspellen bij elke klik, de klas zegt wat ze zien.
-Klik 0: drie klassen, elk met init, storten en opnemen. Klik 1: alleen opnemen is anders (geel). Klik 2: de bank verandert storten. Dat moet op drie plekken, en bij één vergeten is de bank niet meer gelijk. Klik 3: wat als de twee nieuwe klassen alleen opschrijven wat anders is, en de rest van Rekening halen?
-Vraag aan de klas: "Wat zou Python moeten kunnen om dat te doen?" Een klasse die zegt: ik ben een Rekening, behalve dat.
+ONTDEKKEN (0:08 tot 0:11). Bij elke klik voorspelt de klas eerst, en daarna zegt ze wat ze ziet.
+Klik 0: drie klassen, elk met init, storten en opnemen. Klik 1: alleen opnemen is anders (geel). Klik 2: de bank verandert storten. Dat moet op drie plekken, en vergeet je er één, dan zijn de rekeningen niet meer gelijk. Klik 3: wat als de twee nieuwe klassen alleen opschrijven wat anders is, en de rest van Rekening overnemen?
+Ik vraag de klas: "Wat zou Python moeten kunnen om dat te doen?" Een klasse die zegt: ik ben een Rekening, behalve dat.
 De klas let op welke regels in de drie klassen gelijk zijn. Een leerling verklaart waarom een verbetering in storten op drie plekken moet.
 -->
 
@@ -131,8 +131,8 @@ class Betaalrekening(Rekening):
 <!--
 UITLEG stap 1 en VOORDOEN, hardop denken (0:13 tot 0:18). Eén nieuw idee: tussen haakjes achter de naam staat de bovenklasse, en een subklasse kan alles wat de bovenklasse kan. Python zoekt een methode eerst in de klasse van het object en gaat daarna omhoog.
 Klik 1: "noor = Betaalrekening(...). Python zoekt __init__. Staat die in Betaalrekening? Nee, die klasse is leeg. Dan omhoog naar Rekening: daar staat hij. Die wordt uitgevoerd, en noor krijgt eigenaar en saldo."
-Klik 2: "noor.storten(10). Zelfde zoekweg: eerst Betaalrekening, daar niet, dan Rekening. Het saldo wordt 30."
-Wijs op wat er niet staat: geen enkele methode in Betaalrekening, en toch werkt het. De haakjes zeggen: erft van Rekening.
+Klik 2: "noor.storten(10). Dezelfde zoekweg: eerst Betaalrekening, daar niet, dan Rekening. Het saldo wordt 30."
+Ik wijs op wat er niet staat: geen enkele methode in Betaalrekening, en toch werkt het. De haakjes zeggen: erft van Rekening.
 -->
 
 ---
@@ -144,10 +144,10 @@ clicks: 1
 <Keuze :opties="['Een AttributeError: de methode ontbreekt', 'Python gebruikt storten van Rekening', 'Python gebruikt storten van Spaarrekening', 'De aanroep wordt overgeslagen']" :goed="1" />
 
 <!--
-CONTROLE 1 (0:18 tot 0:20). Wisbordjes, tegelijk omhoog. Doel 2.
+CONTROLE 1 (0:18 tot 0:20). Wisbordjes gaan tegelijk omhoog. Doel 2.
 Goed is B: Python zoekt eerst in Betaalrekening, vindt hem daar niet, en gaat naar de bovenklasse Rekening.
-Wie A kiest, denkt dat een methode in de subklasse zelf moet staan: terug naar de vorige slide, klik 2. Wie C kiest, haalt de soorten door elkaar: Spaarrekening is een andere subklasse, geen bovenklasse. Wie D kiest, denkt dat een ontbrekende methode stilletjes niets doet.
-Minder dan 80% goed: terug naar de vorige slide, klik 1 en 2, en de zoekweg samen op het bord tekenen.
+Wie A kiest, denkt dat een methode in de subklasse zelf moet staan. Dan ga ik terug naar de vorige slide, klik 2. Wie C kiest, haalt de soorten door elkaar: Spaarrekening is een andere subklasse, geen bovenklasse. Wie D kiest, denkt dat een ontbrekende methode stilletjes niets doet.
+Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, klik 1 en 2, en teken ik de zoekweg samen op het bord.
 -->
 
 ---
@@ -186,7 +186,7 @@ class Betaalrekening(Rekening):
 <!--
 UITLEG stap 2 (0:20 tot 0:24). Eén nieuw idee: overschrijven. Staat een methode met dezelfde naam in de subklasse, dan wint die, want Python zoekt daar eerst. De methode van de bovenklasse blijft bestaan voor de andere soorten.
 Aan de code: regel 3 is het enige verschil met Rekening: het saldo mag tot 100 onder nul. Dat is de regel waar de klas in de ontdekking naar wees.
-Eerst voorspellen: "Sam heeft een gewone Rekening met saldo 20, Noor een Betaalrekening met saldo 20." Klik 1: noor.opnemen(100). Python zoekt in Betaalrekening, vindt het direct. 20 min 100 is -80, niet onder -100, dus True. Klik 2: sam.opnemen(100): Sam is een gewone Rekening, de eigen opnemen van Rekening beslist: 100 is meer dan 20, False. Klik 3: noor.storten(5): Betaalrekening heeft geen storten, dus Rekening: -80 plus 5 is -75.
+Eerst laat ik de klas voorspellen: "Sam heeft een gewone Rekening met saldo 20, Noor een Betaalrekening met saldo 20." Klik 1: noor.opnemen(100). Python zoekt in Betaalrekening, vindt het direct. 20 min 100 is -80, niet onder -100, dus True. Klik 2: sam.opnemen(100): Sam is een gewone Rekening, de eigen opnemen van Rekening beslist: 100 is meer dan 20, False. Klik 3: noor.storten(5): Betaalrekening heeft geen storten, dus Rekening: -80 plus 5 is -75.
 De klas let op de klasse waar de pijl van de zoekweg eindigt. Een leerling verklaart waarom sam.opnemen niet verandert. Ik loop de code regel voor regel na en zeg de waarden hardop.
 Het woord overschrijven: de methode in de subklasse overschrijft die van de bovenklasse, alleen voor objecten van de subklasse.
 -->
@@ -219,10 +219,10 @@ Daan heeft een Spaarrekening met saldo 200.
 <Keuze :opties="opties3" :goed="3" />
 
 <!--
-CONTROLE 2 (0:24 tot 0:26). Wisbordjes, tegelijk omhoog. Doel 2.
+CONTROLE 2 (0:24 tot 0:26). Wisbordjes gaan tegelijk omhoog. Doel 2.
 Goed is D: Python zoekt eerst in Spaarrekening, vindt daar opnemen en voert die uit: 80 is meer dan 50, dus False. Het saldo is 200 en is dus niet het probleem.
 Wie A kiest, laat de bovenklasse winnen: de zoekweg begint onderaan. Wie B kiest, denkt dat een methodenaam maar één keer mag voorkomen. Wie C kiest, rekent met het saldo en ziet de grens van 50 niet.
-Minder dan 80% goed: terug naar de vorige slide, klik 1 en 2 nog eens, nu met de vraag "Welke klasse zoekt Python eerst?"
+Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide en doe ik klik 1 en 2 nog eens, nu met de vraag "Welke klasse zoekt Python eerst?"
 -->
 
 ---
@@ -257,10 +257,10 @@ for r in [sam, noor, daan]:
 
 <!--
 UITLEG stap 3 (0:26 tot 0:30). Eén nieuw idee: polymorfie. Eén aanroep in een lus, en elk object doet wat bij zijn eigen soort hoort.
-Sam heeft een Rekening, Noor een Betaalrekening, Daan een Spaarrekening, alle drie met saldo 80. Eerst voorspellen: "Wat print de lus?" Dan klikken.
+Sam heeft een Rekening, Noor een Betaalrekening, Daan een Spaarrekening, alle drie met saldo 80. Eerst laat ik de klas voorspellen: "Wat print de lus?" Dan klik ik.
 Klik 1: de regel is r.opnemen(120). r is nu sam: Rekening, 120 is meer dan 80: False. Klik 2: r is noor: Betaalrekening, 80 min 120 is -40, niet onder -100: True. Klik 3: r is daan: Spaarrekening, 120 is meer dan 50: False.
-Wijs op de lus: de regel in de lus is bij alle drie dezelfde. De lus hoeft niet te weten welke soort rekening het is. Dat is polymorfie: veel vormen, één aanroep.
-De klas let op de regel in de lus: bij alle drie hetzelfde. Een leerling verklaart waarom de uitkomst toch verschilt. Het alternatief: een if per soort in de lus. Dan moet de lus aangepast worden bij elke nieuwe soort. Dat is waar de vraag van controle 3 over gaat.
+Ik wijs op de lus: de regel in de lus is bij alle drie dezelfde. De lus hoeft niet te weten welke soort rekening het is. Dat is polymorfie: veel vormen, één aanroep.
+De klas let op de regel in de lus: bij alle drie hetzelfde. Een leerling verklaart waarom de uitkomst toch verschilt. Het alternatief is een if per soort in de lus. Dan moet je de lus bij elke nieuwe soort aanpassen. Dat is waar de vraag van controle 3 over gaat.
 -->
 
 ---
@@ -276,11 +276,11 @@ const opties5 = ['Nee, dezelfde aanroep werkt voor elke soort', 'Ja, er komt een
 <Keuze :opties="opties5" :goed="0" />
 
 <!--
-CONTROLE 3 (0:30 tot 0:32). Wisbordjes, tegelijk omhoog. Doel 3.
+CONTROLE 3 (0:30 tot 0:32). Wisbordjes gaan tegelijk omhoog. Doel 3.
 Goed is A: de lus roept r.opnemen(120) aan en elk object kiest zelf zijn methode, ook met een eigen opnemen. De lus blijft zoals hij was; je schrijft alleen de nieuwe klasse.
 Wie B of C kiest, denkt in soorten in de lus: dat is de aanpak die we hier juist vermijden. Wie D kiest, ziet niet dat een eigen opnemen ook gewoon werkt: de zoekweg vindt hem eerst.
 Vervolgvraag: "Wat moet er wel gebeuren?" De nieuwe klasse schrijven en de objecten in de lijst zetten.
-Minder dan 80% goed: terug naar de vorige slide, klik 1 tot en met 3, en de lus op het bord naast de if-versie zetten.
+Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, klik 1 tot en met 3, en zet ik de lus op het bord naast de if-versie.
 -->
 
 ---
@@ -309,9 +309,9 @@ Wat staat er op het scherm? Schrijf het getal op je wisbordje.
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:32 tot 0:38). Werkblad opdracht 1. Een Bonusrekening krijgt bij elke storting 10 procent erbij, naar beneden afgerond op een heel getal (bedrag // 10).
-Ik doe 1a op het bord: de kop. "Een Bonusrekening is een Rekening: class Bonusrekening(Rekening)." Wij doen 1b in tweetallen: wat moet er op de puntjes? self.saldo + bedrag + bedrag // 10. Jij doet 1c: voorspellen. Eerst op het wisbordje, dan klikken: 133 (100 + 30 + 3).
+Ik doe 1a op het bord: de kop. "Een Bonusrekening is een Rekening: class Bonusrekening(Rekening)." We doen 1b in tweetallen: wat moet er op de puntjes? self.saldo + bedrag + bedrag // 10. Jij doet 1c: voorspellen. Eerst op het wisbordje, daarna klik ik: 133 (100 + 30 + 3).
 Wie 130 schrijft, ziet niet dat de eigen storten van de subklasse wint. Wie 100 schrijft, ziet de storting niet. Wie 163 schrijft, telt de 10 procent van 100 in plaats van van 30.
-Minder dan 80% goed: 1b samen afmaken op het bord en het zelfstandig werken inkorten.
+Heeft minder dan 80% het goed, dan maken we 1b samen af op het bord en kort ik het zelfstandig werken in.
 -->
 
 ---
@@ -320,7 +320,7 @@ Minder dan 80% goed: 1b samen afmaken op het bord en het zelfstandig werken inko
 
 - Basis: 2, 3a, 3b. Verdieping: 3c, 5
 - Alleen; eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Hulpkaart, dan je buur, dan ik
 - Ik kijk mee; opdracht 4 is huiswerk
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
@@ -332,7 +332,7 @@ Klaar? Opdracht 7.
 <Timer :minuten="8" />
 
 <!--
-ZELFSTANDIG WERKEN (0:38 tot 0:46). Alleen starten als controle 3 en 4 goed gingen.
+ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 3 en 4 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee, geen cijfer; huiswerk doe je thuis) en klaar (opdracht 7).
 Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 1b. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Bijna alles is op papier: de computer opstarten kost al twee minuten.
 Basisroute: opdracht 2 (4 minuten) en 3a en 3b (4 minuten). Verdiepingsroute: 3c (3 minuten) en 5 op papier (5 minuten). Wat niet af is, wordt huiswerk.
@@ -355,7 +355,7 @@ class Kluisrekening(Rekening):
 4. Wat snap je nog niet?
 
 <!--
-EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:46 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Antwoorden: 1. Niets (storten geeft None, er staat geen return): storten komt uit Rekening, het saldo is 120 (doel 2). 2. False; de opnemen van Kluisrekening, want Python zoekt eerst in de klasse van het object (doel 2). 3. Een lus of functie roept dezelfde methode aan op objecten van verschillende soorten, en elk object doet wat bij zijn soort hoort (doel 3).
 Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik de volgende les met de zoekweg en de vraag "Welke klasse zoekt Python eerst?" Wie Rekening noemt, ziet de zoekweg nog niet; die leerlingen krijgen hun briefje terug met de vraag "Welke klasse zoekt Python eerst?"
 -->

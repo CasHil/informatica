@@ -138,7 +138,7 @@ Wat de foute antwoorden betekenen:
 - Moment 1, antwoord A (Voelt): de leerling haalt het gevoel door het gedrag; sluiten kun je zien, ergernis niet. Antwoord C (Denkt): ziet en denkt door elkaar.
 - Moment 2, antwoord B (stap 3): de leerling kiest het hoogste punt of het middelste. Antwoord A of D: eerste of laatste stap. Het laagste cijfer is het dalpunt.
 - Moment 3, antwoord A (kleur): mooier, maar de oorzaak blijft. Antwoord B (melding na afspraak): werkt aan een stap die goed ging. Antwoord C (lange uitleg): meer lezen terwijl Noor al niet wilde lezen; ook moeilijk meetbaar.
-- Moment 4, cijfer 4 of 5: de leerling haalt het gevoel uit wat Daan doet in plaats van uit wat hij denkt. Een woord als "formulier" is geen gevoel: vraag "en hoe voelt hij dat?".
+- Moment 4, cijfer 4 of 5: de leerling haalt het gevoel uit wat Daan doet in plaats van uit wat hij denkt. Een woord als "formulier" is geen gevoel: dan vraag ik "en hoe voelt hij dat?"
 
 ## Zelfstandig werken
 

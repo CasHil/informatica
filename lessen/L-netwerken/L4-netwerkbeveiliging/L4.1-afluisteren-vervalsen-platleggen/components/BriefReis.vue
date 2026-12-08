@@ -23,9 +23,9 @@ const bankFout = computed(() => stap.value === 2 || stap.value === 3)
 
 const uitleg = computed(() => [
   'Alles gaat goed. Elk tussenstation geeft het briefje door.',
-  'Lezen: de hand schrijft het briefje over. Sam en de bank merken niets.',
-  'Veranderen: de hand schrijft er iets anders op.',
-  'Vervalsen: de hand schrijft een eigen briefje en zet Van: Sam erop.',
+  'Lezen: het slechte tussenstation schrijft het briefje over. Sam en de bank merken niets.',
+  'Veranderen: het slechte tussenstation schrijft er iets anders op.',
+  'Vervalsen: het slechte tussenstation schrijft een eigen briefje en zet Van: Sam erop.',
   'Tegenhouden: het briefje komt nooit aan.',
 ][stap.value])
 const woord = computed(() => ['', 'vertrouwelijkheid', 'integriteit', 'integriteit', 'beschikbaarheid'][stap.value])

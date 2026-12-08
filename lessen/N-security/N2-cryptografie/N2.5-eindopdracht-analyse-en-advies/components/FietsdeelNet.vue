@@ -13,7 +13,7 @@ const { $clicks } = useSlideContext()
 const klik = computed(() => Math.min(7, $clicks.value ?? 0))
 
 const plekken = [
-  { nr: 3, tekst: 'Een nepmail vraagt gebruikers om hun inlog', soort: 'mens', kans: 3, gevolg: 2, x: 20, y: 20 },
+  { nr: 3, tekst: 'Een nepmail vraagt gebruikers om hun inloggegevens', soort: 'mens', kans: 3, gevolg: 2, x: 20, y: 20 },
   { nr: 6, tekst: 'De versleuteling zelf wordt gekraakt', soort: 'techniek', kans: 1, gevolg: 3, x: 265, y: 100 },
   { nr: 2, tekst: 'Een fout in de app laat gebruikers elkaars ritten zien', soort: 'techniek', kans: 2, gevolg: 3, x: 190, y: 105 },
   { nr: 5, tekst: 'Een slot-opdracht wordt afgeluisterd en herhaald', soort: 'techniek', kans: 2, gevolg: 2, x: 55, y: 150 },

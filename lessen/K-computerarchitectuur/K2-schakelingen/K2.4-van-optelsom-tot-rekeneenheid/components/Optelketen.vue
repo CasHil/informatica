@@ -59,7 +59,7 @@ const regel = computed(() => {
   const t = `kolom ${k + 1}: ${bitsA.value[k]} + ${bitsB2.value[k]} + ${c.cin} = ${c.cout}${c.som}, dus som ${c.som} en overdracht ${c.cout}.`
   if (!gedaan.value) return t.charAt(0).toUpperCase() + t.slice(1)
   const rest = c.cout === 1
-    ? (props.aftrekken ? ' De overdracht uit valt weg.' : ' De uitkomst past niet in vier bits: overloop.')
+    ? (props.aftrekken ? ' De overdracht uit de laatste kolom valt weg.' : ' De uitkomst past niet in vier bits: overloop.')
     : ''
   return `Uitkomst ${[...kol.value].reverse().map(x => x.som).join('')} (${uitkomst.value}).${rest}`
 })

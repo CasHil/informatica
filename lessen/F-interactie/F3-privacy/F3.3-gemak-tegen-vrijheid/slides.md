@@ -29,10 +29,10 @@ Uit F3.2. Schrijf de letter op je wisbordje.
 <Keuze :opties="['Toestemming', 'Rectificatie', 'Grondslag', 'Profiel']" :goed="2" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit F3.2. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit F3.2. Iedereen schrijft een letter op en houdt het bordje op mijn teken tegelijk omhoog. Daarna klik ik.
 Goed: C. Wie A kiest, noemt één grondslag: toestemming is er één van, naast een overeenkomst en een wet. Wie B kiest, noemt een recht. Wie D kiest, haalt F3.1 erbij.
-Was vraag 2 van het exit-ticket van F3.2 slecht, dan is dit het extra voorbeeld.
-Daarna: "Een bedrijf mag iets omdat het een reden heeft. Is het dan ook goed?" Twee antwoorden, niet beantwoorden.
+Ging vraag 2 van het exit-ticket van F3.2 slecht, dan is dit het extra voorbeeld.
+Daarna: "Een bedrijf mag iets omdat het een reden heeft. Is het dan ook goed?" Ik laat twee antwoorden komen en geef zelf geen antwoord.
 Tweede vraag mondeling, uit F2.2 (een eerdere unit): "In F2.2 noemde je het sterkste argument van de andere kant. Waarom doe je dat?" Goed: dan laat je zien dat je de andere kant begrijpt, en wordt je eigen keuze sterker. Naamstokje, minstens drie seconden wachten, een tweede leerling herhaalt het in eigen woorden.
 -->
 
@@ -46,7 +46,7 @@ Ik laat vijf stappen zien. Na elke stap schrijf je J of N.
 
 <!--
 ONTDEKKEN (0:03 tot 0:04). Het Lindehof is verzonnen. Werkvorm: bij elke stap schrijf je J (doe ik mee) of N (hier stop ik) op werkblad opdracht 1. Eerst schrijven, dan op mijn teken tegelijk omhoog.
-Niet vooraf zeggen wat het is of wat de wet zegt.
+Ik zeg vooraf niet wat het is of wat de wet zegt.
 -->
 
 ---
@@ -60,10 +60,10 @@ clicks: 4
 <!--
 ONTDEKKEN (0:04 tot 0:11). Bedien deze slide in het venster dat de klas ziet. Werkblad opdracht 1.
 Klik 0 (trede 1, camera): "J of N?" Wisbordje omhoog. Ik tel de N's en zet een staafje op het bord.
-Klik 1 (trede 2, gezichtsherkenning): zelfde. Klik 2 (trede 3, aankomst genoteerd, ouders krijgen een bericht). Klik 3 (trede 4, camera's in de gangen). Klik 4 (trede 5, het systeem leest je gezicht).
-Geen discussie tot alle vijf er zijn. Daarna: "Waar stopte de eerste? Waar de laatste? Dezelfde feiten, andere grens. Hoe kan dat?" Twee of drie antwoorden, zonder oordeel.
-Laat op de kolommen "School wint" en "Jij levert in" letten: wie won wat, wie leverde wat in.
-Achtergrond voor mijzelf: de AI-verordening verbiedt emoties afleiden van mensen op school, behalve om medische of veiligheidsredenen (artikel 5 lid 1 onder f, geldend sinds 2 februari 2025). Zeg het pas na de les als iemand ernaar vraagt. Bron: Verordening (EU) 2024/1689 (AI-verordening), art. 5 lid 1 onder f en art. 113.
+Klik 1 (trede 2, gezichtsherkenning): dezelfde vraag. Klik 2 (trede 3, aankomst genoteerd, ouders krijgen een bericht). Klik 3 (trede 4, camera's in de gangen). Klik 4 (trede 5, het systeem leest je gezicht).
+Er is geen discussie tot alle vijf er zijn. Daarna: "Waar stopte de eerste? Waar de laatste? Dezelfde feiten, andere grens. Hoe kan dat?" Twee of drie antwoorden, zonder oordeel.
+Ik laat de klas letten op de kolommen "School wint" en "Jij levert in": wie wint wat, wie levert wat in.
+Achtergrond voor mijzelf: de AI-verordening verbiedt emoties afleiden van mensen op school, behalve om medische of veiligheidsredenen (artikel 5 lid 1 onder f, geldend sinds 2 februari 2025). Ik zeg het pas na de les als iemand ernaar vraagt. Bron: Verordening (EU) 2024/1689 (AI-verordening), art. 5 lid 1 onder f en art. 113.
 -->
 
 ---
@@ -76,7 +76,7 @@ Veiligheid en gemak tegen privacy en vrijheid.
 
 <!--
 ONTDEKKEN (0:11 tot 0:12). Het woord "dilemma" komt nu. De ontdekking in één zin: bij dezelfde feiten stopt de een eerder dan de ander, en toch heeft niemand slechte bedoelingen. Dat is wat een dilemma is.
-Zeg: "Vandaag leer je er netjes over redeneren. Zo'n keuze maken jullie straks als burger, en misschien als bouwer."
+Ik zeg: "Vandaag leer je er netjes over redeneren. Zo'n keuze maken jullie straks als burger, en misschien als bouwer."
 -->
 
 ---
@@ -123,7 +123,7 @@ clicks: 4
 </style>
 
 <!--
-UITLEG stap 1 (0:13 tot 0:15). Eén nieuw idee: een belanghebbende is iemand die iets wint of inlevert, en achter wat hij wil zit een waarde (iets wat hij belangrijk vindt). Voorspel eerst: "Wie heeft er belang bij de gezichtsdeur?" Drie of vier namen voor de eerste klik.
+UITLEG stap 1 (0:13 tot 0:15). Eén nieuw idee: een belanghebbende is iemand die iets wint of inlevert, en achter wat hij wil zit een waarde (iets wat hij belangrijk vindt). Ik laat eerst voorspellen: "Wie heeft er belang bij de gezichtsdeur?" Drie of vier namen voor de eerste klik.
 Klik 1: de school. Klik 2: de leerling. Klik 3: de ouders. Klik 4: de leverancier.
 Het kan ook anders: de leerling wil misschien ook veiligheid (een slimme deur beschermt ook jou). Een waarde hoort niet vast bij één persoon.
 Wat er niet bij komt: een volledige lijst waarden of belanghebbenden.
@@ -133,17 +133,17 @@ Wat er niet bij komt: een volledige lijst waarden of belanghebbenden.
 clicks: 1
 ---
 
-# Ouders willen een bericht bij te laat. Welke waarde?
+# Ouders willen weten dat je er bent. Welke waarde?
 
 Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Privacy', 'Zorg', 'Winst', 'Vrijheid']" :goed="1" />
 
 <!--
-CONTROLE 1 (0:15 tot 0:17), doel 1. Wisbordjes, tegelijk omhoog.
+CONTROLE 1 (0:15 tot 0:17), doel 1. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: B (zorg, zoals op slide 7). Ouders willen weten dat hun kind veilig is aangekomen.
 Wie A kiest, noemt wat de leerling inlevert, niet wat de ouder wil. Wie C kiest, denkt dat alles om geld draait. Wie D kiest, noemt de waarde van de leerling.
-Minder dan 80% goed: slide 7 opnieuw: bij elke rij "wat wil deze persoon, en waarom?"
+Heeft minder dan 80% het goed, dan laat ik slide 7 nog eens zien en vraag ik bij elke rij: "wat wil deze persoon, en waarom?"
 -->
 
 ---
@@ -173,7 +173,7 @@ Klik 1: "Ik kies de school. Wat wil de school? Veiligheid: geen vreemden binnen.
 Klik 2: "Ik zeg: de gezichtsdeur is goed, want vreemden komen er niet in. De deur kent alleen leerlingen. Dat is een argument: een bewering plus een reden. Zonder 'want' is het een mening."
 Klik 3: "Nu kies ik de leerling. Wat wil de leerling? Privacy: ik wil niet dat mijn gezicht in een bestand staat."
 Klik 4: "Ik zeg: de gezichtsdeur is slecht, want je gezicht is geen wachtwoord. Lekt het bestand, dan kun je je gezicht niet veranderen. Dat is mijn tegenargument."
-Benoem: ik heb nog niet gekozen. Elke belanghebbende heeft een argument. Pas daarna weeg ik. Vanaf klik 3 zegt de klas de drie zinnen zelf.
+Ik zeg erbij: ik heb nog niet gekozen. Elke belanghebbende heeft een argument. Pas daarna weeg ik. Vanaf klik 3 zegt de klas de drie zinnen zelf.
 -->
 
 ---
@@ -187,11 +187,11 @@ Schrijf de letter op je wisbordje.
 <Keuze :opties="['Ik vind het gewoon niks', 'Het is nieuw en dus eng', 'Alle scholen doen het', 'Een gelekt gezicht kun je niet vervangen']" :goed="3" />
 
 <!--
-CONTROLE 2 (0:21 tot 0:22), doel 2. Wisbordjes, tegelijk omhoog.
+CONTROLE 2 (0:21 tot 0:22), doel 2. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: D. Het is een bewering met een reden: het risico blijft.
 Wie A kiest, geeft een mening zonder reden. Wie B kiest, noemt een gevoel ("eng"), geen reden. Wie C kiest, geeft een argument voor, geen tegen (en "iedereen doet het" is zwak).
-Vraag bij A tot C: "Waarom?" Tot er een reden staat.
-Minder dan 80% goed: slide 9, klik 4: bewering plus reden.
+Ik vraag bij A tot C: "Waarom?" en blijf vragen tot er een reden staat.
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 9, klik 4: een bewering plus een reden.
 -->
 
 ---
@@ -213,7 +213,7 @@ UITLEG stap 3 (0:22 tot 0:24). Eén nieuw idee: je kiest niet alleen "ja" of "ne
 Klik 1: nodig voor het doel. "Wil de school alleen weten wie binnen is? Dan is een gezicht misschien te veel."
 Klik 2: minder ingrijpend. Een pasje doet hetzelfde, zonder je gezicht. Dit is het idee achter dataminimalisatie (AVG artikel 5 lid 1 onder c): niet meer gegevens dan nodig. Bron: Verordening (EU) 2016/679 (AVG), art. 5 lid 1 onder c.
 Klik 3: nee kunnen zeggen. Uit F3.2: toestemming moet vrij zijn. Op school is nee zeggen lastig, want je wilt gewoon naar binnen. Dat telt mee.
-Achtergrond, alleen voor mijzelf: gezichtsherkenning om iemand te identificeren is in de AVG een bijzondere categorie, met een verbod en uitzonderingen (AVG artikel 9). Nederland heeft er een eigen regel bij (UAVG artikel 29, met een hoge drempel volgens de AP). Zeg nooit uit mijn hoofd "het mag" of "het mag niet". Bron: Verordening (EU) 2016/679 (AVG), art. 9; Uitvoeringswet AVG (UAVG), art. 29; Autoriteit Persoonsgegevens, Gezichtsherkenning / Biometrie (autoriteitpersoonsgegevens.nl).
+Achtergrond, alleen voor mijzelf: gezichtsherkenning om iemand te identificeren is in de AVG een bijzondere categorie, met een verbod en uitzonderingen (AVG artikel 9). Nederland heeft er een eigen regel bij (UAVG artikel 29, met een hoge drempel volgens de AP). Ik zeg nooit uit mijn hoofd "het mag" of "het mag niet". Bron: Verordening (EU) 2016/679 (AVG), art. 9; Uitvoeringswet AVG (UAVG), art. 29; Autoriteit Persoonsgegevens, Gezichtsherkenning / Biometrie (autoriteitpersoonsgegevens.nl).
 Wat er niet bij komt: een volledige juridische toets.
 -->
 
@@ -221,17 +221,17 @@ Wat er niet bij komt: een volledige juridische toets.
 clicks: 1
 ---
 
-# Een pasje kan ook. Welke vraag stelt dat?
+# Een pasje kan ook. Welke vraag hoort daarbij?
 
 Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Kan het minder ingrijpend?', 'Is het goedkoper?', 'Wie heeft het bedacht?', 'Is het nieuw?']" :goed="0" />
 
 <!--
-CONTROLE 3 (0:24 tot 0:26), doel 2. Wisbordjes, tegelijk omhoog.
+CONTROLE 3 (0:24 tot 0:26), doel 2. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: A. Een pasje bereikt hetzelfde doel met minder gegevens.
 Wie B, C of D kiest, stelt een vraag die niets met de ingreep zelf te maken heeft (prijs, bedenker, nieuw).
-Minder dan 80% goed: slide 11 opnieuw, met het pasje als voorbeeld bij klik 2.
+Heeft minder dan 80% het goed, dan laat ik slide 11 nog eens zien, met het pasje als voorbeeld bij klik 2.
 -->
 
 ---
@@ -253,7 +253,7 @@ UITLEG stap 4 (0:26 tot 0:28). Eén nieuw idee: dezelfde keuze kun je met drie v
 Klik 1: gevolgen. "Tel wat er gebeurt: wie wint, wie verliest, hoeveel." Voorbeeld: de deur bespaart pasjes, maar iedereen laat zijn gezicht achter.
 Klik 2: plichten en rechten. "Er is een regel of recht, ook als het niet handig is." Voorbeeld: je hebt recht op je privéleven; de school heeft een zorgplicht.
 Klik 3: deugden. "Wat zou een eerlijk, zorgzaam, verstandig mens doen?" Voorbeeld: een school die je vertrouwt, filmt je niet in elke gang.
-Voor mijzelf: de drie heten gevolgenethiek, plichtethiek en deugdethiek. Tip: gebruik de termen van de eigen methode. Ik noem de namen niet in de les.
+Voor mijzelf: de drie heten gevolgenethiek, plichtethiek en deugdethiek. Ik gebruik de termen van de eigen methode en noem de namen niet in de les.
 Wat er niet bij komt: de stromingen en hun bedenkers.
 -->
 
@@ -268,10 +268,10 @@ Welke lens is dit? Schrijf de letter op je wisbordje.
 <Keuze :opties="['Gevolgen', 'Plichten en rechten', 'Deugden', 'Geen van de drie']" :goed="1" />
 
 <!--
-CONTROLE 4 (0:28 tot 0:30), doel 3. Wisbordjes, tegelijk omhoog.
+CONTROLE 4 (0:28 tot 0:30), doel 3. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: B. Er wordt een recht genoemd, geen uitkomst of eigenschap.
-Wie A kiest, kijkt naar uitkomsten; die worden hier niet genoemd. Wie C kiest, denkt dat een recht een eigenschap van een mens is. Wie D kiest, begrijpt de zin niet: lees hem voor.
-Minder dan 80% goed: slide 13: bij elke lens één voorbeeldzin voorlezen en de klas laten raden.
+Wie A kiest, kijkt naar uitkomsten; die worden hier niet genoemd. Wie C kiest, denkt dat een recht een eigenschap van een mens is. Wie D kiest, begrijpt de zin niet: ik lees hem voor.
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 13: ik lees bij elke lens één voorbeeldzin voor en de klas raadt welke het is.
 Havo mag hier stoppen met de lenzen; vwo gebruikt ze zo meteen.
 -->
 
@@ -290,10 +290,10 @@ Schrijf één voorwaarde op je wisbordje die het dilemma kleiner maakt.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:36), doel 2. Ik doe 3a voor met de drie zinnen: de belanghebbenden (leerling, ouders, mentor) en hun waarden (vrijheid en privacy; zorg; zorg en overzicht). Wij doen 3b: één argument voor en één tegen, in tweetallen, daarna klassikaal. Jij doet 3c alleen.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:36), doel 2. Ik doe 3a voor met de drie zinnen: de belanghebbenden (leerling, ouders, mentor) en hun waarden (vrijheid en privacy; zorg; zorg en overzicht). Daarna doen we 3b: één argument voor en één tegen, in tweetallen en daarna klassikaal. Iedereen doet 3c alleen.
 Controle 5: de voorwaarde op het wisbordje, dan klikken voor de vraag. Goede antwoorden: "alleen op het schoolterrein", "alleen in schooltijd", "de leerling kan het uitzetten", "gegevens na 24 uur wissen", "alleen met toestemming van de leerling".
-Geen voorwaarde: "het mag niet" of "ouders betalen". Vraag: "Welke van de drie vragen van slide 11 beantwoordt jouw voorwaarde?"
-Minder dan 80% goed: opdracht 3c klassikaal.
+Dit is geen voorwaarde: "het mag niet" of "ouders betalen". Ik vraag: "Welke van de drie vragen van slide 11 beantwoordt jouw voorwaarde?"
+Heeft minder dan 80% het goed, dan doe ik opdracht 3c klassikaal.
 -->
 
 ---
@@ -308,7 +308,7 @@ Minder dan 80% goed: opdracht 3c klassikaal.
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:45). Alleen starten als controle 3 en 5 goed gingen. Anders eerst opdracht 3c klassikaal en korter zelfstandig werken.
+ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 3 en 5 goed gingen. Anders eerst opdracht 3c klassikaal en korter zelfstandig werken.
 Havo: opdracht 2 (3 min), opdracht 4 (5 min). Vwo: 5a en 5b (8 min). Opdracht 5c, 5d en opdracht 6 zijn huiswerk.
 Ik zeg de zes punten: wat (eerst opdracht 3 afmaken, dan de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee en lever niets in; 5c, 5d en 6 zijn huiswerk) en klaar (begin alvast aan opdracht 6).
 Wie bij controle 3 of 5 onder de 80% bleef, werkt eerst met mij aan opdracht 3c. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat je argument een reden heeft?". Bij vwo vraag ik: "Welke lens geeft het andere antwoord?"
@@ -320,7 +320,7 @@ Wie bij controle 3 of 5 onder de 80% bleef, werkt eerst met mij aan opdracht 3c.
 
 1. Twee belanghebbenden, met hun waarde
 2. Eén argument voor, één tegen
-3. Wat kies je? Sterkste tegenargument?
+3. Je keuze, met het sterkste tegenargument
 4. Wat snap je nog niet?
 
 <!--

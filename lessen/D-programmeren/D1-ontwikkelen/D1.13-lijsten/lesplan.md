@@ -201,7 +201,7 @@ Wie bij moment 3 of 4 fout had, werkt de eerste minuten met mij aan opdracht 2 e
 3. Wat print het programma op de slide? `rij = [2, 4]`, `rij.append(6)`, `rij[1] = 5`, `print(rij)`. (doel 3; antwoord: `[2, 5, 6]`)
 4. Wat snap je nog niet?
 
-Na de les noteer ik per antwoord het percentage. Vraag 1: b … %, a … %, anders … %. Vraag 2: 11 … %, 12 … %, anders … %. Vraag 3: `[2, 5, 6]` … %, anders … %. Is minder dan 80% goed bij vraag 1 of 2, dan doe ik bij de ophaalvraag van D1.14 over `len` en de laatste index één extra voorbeeld op het bord voor ik verder ga.
+Na de les noteer ik per antwoord het percentage. Vraag 1: b … %, a … %, anders … %. Vraag 2: 11 … %, 12 … %, anders … %. Vraag 3: `[2, 5, 6]` … %, anders … %. Heeft minder dan 80% vraag 1 of 2 goed, dan doe ik bij de ophaalvraag van D1.14 over `len` en de laatste index één extra voorbeeld op het bord voor ik verder ga.
 
 Slide 17 is de vooruitblik: je kunt nu één element pakken. Hoe tel je ze allemaal op?
 

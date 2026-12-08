@@ -130,7 +130,7 @@ Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 
 **Begeleide inoefening (slide 16, 5 minuten), werkblad opdracht 2.**
 
-- 2a (10110011 naar hex): ik schrijf de groepjes op het bord, de klas zegt voor (ik doe, jullie helpen). Antwoord B3.
+- 2a (10110011 naar hex): ik schrijf de groepjes op het bord, de klas zegt het mee (ik doe, jullie helpen). Antwoord B3.
 - 2b (90 naar hex): in tweetallen (wij doen). Dan moment 4 op het wisbordje, daarna klik 1 voor het antwoord.
 - 2c (het groene deel van #3C7A00): alleen (jij doet). Dan moment 5 op het wisbordje, daarna klik 2.
 

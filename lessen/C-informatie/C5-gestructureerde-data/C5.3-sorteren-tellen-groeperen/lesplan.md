@@ -56,7 +56,7 @@ Loopt de les uit: laat slide 10 (controle 2) vallen en vraag COUNT mondeling; la
 
 - Goed antwoord: A (17 en 24).
 - Wie B kiest, leest alleen de eerste voorwaarde (alle cijfers van leerling 7).
-- Wie C of D kiest, mist één rij: de leerling kijkt de tabel niet helemaal door.
+- Wie C of D kiest, ziet één rij over het hoofd: de leerling kijkt de tabel niet helemaal door.
 
 Tweede vraag, mondeling, een traceervraag uit D1.16 (een eerdere unit): "`d = {"Sam": 2}`. Wat is `"Noor" in d`, en wat doe je om Noor toe te voegen met de waarde 1?" Eerst `False`, dan `d["Noor"] = 1`. Dat heb ik straks nodig bij opdracht 7 (tellen met een dictionary). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Zegt iemand `True`, dan loop ik de dictionary sleutel voor sleutel na en noem ik de waarden hardop.
 

@@ -100,7 +100,7 @@ Vier controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbord
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Spamfilter wordt beter als jij berichten aanwijst: welk proces? | B (leren) | 2 | Slide 7: "meer ervaring geeft ander gedrag" |
+| 1 | 8 | Spamfilter wordt beter als jij berichten aanwijst: welk proces? | B (leren) | 2 | Slide 7: "met meer ervaring gedraagt het zich anders" |
 | 2 | 11 | Navigatie-app vindt route 2 vijf minuten korter: welk proces? | C (redeneren) | 2 | Eén extra voorbeeld op het bord |
 | 3 | 14 | Sensor meet 10 graden te hoog: wat gaat mis? | D (alles erna) | 3 | Slide 13 klik 1 en 3 opnieuw, met 28,5 graden |
 | 4 | 15 | "Het bericht gaat naar de spammap": welk proces? | handelen | 1 en 2 | Opdracht 1, handelen klassikaal |

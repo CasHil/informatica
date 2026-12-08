@@ -107,7 +107,7 @@ Eén uitvoer (jouw tijden verschillen):
 | Ophaalvraag (slide 2) | A, n = 100 | 100 · n = n² |
 | 1 (slide 8) | B, 360 | 6! / 2 |
 | 2 (slide 10) | C, nee, ongeveer 2 dagen | 177 844 s = 2,06 dagen |
-| 3 (slide 13) | D | nakijken is snel, een snelle vindmethode kent niemand |
+| 3 (slide 13) | D | nakijken is snel, maar een snelle methode om te vinden is onbekend |
 | 4 (slide 14) | 60; 2520; 20 160 | opdracht 1 |
 
 ## Exit-ticket

@@ -186,7 +186,7 @@ Feedback tijdens het werk gaat over de aanpak, niet over de persoon of een cijfe
 
 **Slide 18, 4 minuten.** Drie vragen op een briefje, naam erop, inleveren bij de deur:
 
-1. Meting 18, KP 25. Wat vraagt de regelaar? (doel 1, antwoord: 50 procent)
+1. De meting is 18 en KP is 25. Wat vraagt de regelaar? (doel 1, antwoord: 50 procent)
 2. Waarom blijft de kamer onder het doel? (doel 2)
 3. Wat verandert er als KP groter wordt? (doel 3)
 

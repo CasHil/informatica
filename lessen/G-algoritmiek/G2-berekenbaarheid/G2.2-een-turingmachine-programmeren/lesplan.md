@@ -45,7 +45,7 @@ De doelen komen op slide 6, na het spel: de leerlingen hebben het idee van de fa
 | 0:15 | Controle 1 | 8 | Wisbordvraag: een regel opzoeken | Schrijft een letter, steekt op |
 | 0:16 | Voordoen | 9 | Voert 1011 uit, laat de klas de regel aanwijzen | Wijst de regel aan |
 | 0:19 | Controle 2 | 10 | Wisbordvraag: 111 plus 1 | Schrijft een letter, steekt op |
-| 0:20 | Voordoen | 11 | Voert 111 uit: de kop loopt eruit | Wijst de regel aan |
+| 0:20 | Voordoen | 11 | Voert 111 uit: de kop loopt voorbij het getal | Wijst de regel aan |
 | 0:22 | Controle 3 | 12 | Wisbordvraag: welke invoer vindt de ontbrekende regel | Schrijft een letter, steekt op |
 | 0:24 | Begeleide inoefening | 13 | Typt regels in de simulator: even of oneven aantal enen | Dicteert regels, voorspelt |
 | 0:30 | Controle 4 | 14 | Wisbordvraag: band 1001 | Schrijft op wat de machine schrijft, steekt op |

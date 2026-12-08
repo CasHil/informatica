@@ -109,7 +109,7 @@ Vragen die helpen: "Wat doet regel 1 links?", "Wie zorgt er rechts voor dat i ve
 2. "Hoe groot is mijn stap?" (het boogje)
 3. "Waar houd ik op, zonder dat getal mee te nemen?" (het open rondje)
 
-Bij slide 7 zegt de klas elk getal hardop voor ik klik. Bij slide 9 en 10 schrijft iedereen eerst de getallen op het wisbordje. De klas let op de dichte stip en het open rondje. Op slide 9 verklaart een leerling waarom 7 niet meedoet, op slide 10 waarom 10 ontbreekt.
+Bij slide 7 zegt de klas elk getal hardop voordat ik klik. Bij slide 9 en 10 schrijft iedereen eerst de getallen op het wisbordje. De klas let op de dichte stip en het open rondje. Op slide 9 verklaart een leerling waarom 7 niet meedoet, op slide 10 waarom 10 ontbreekt.
 
 | Slide | Wat ik zeg bij de laatste klik |
 | --- | --- |

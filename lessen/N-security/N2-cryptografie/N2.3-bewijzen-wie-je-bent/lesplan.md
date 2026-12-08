@@ -162,12 +162,12 @@ De eerste minuut gaat op aan opstarten (werkblad pakken). Havo: 1 + 2 (3a) + 2 (
 
 1. Eve verandert één teken van een ondertekend bericht. Wat ziet Noor? (doel 1; haar hash is anders dan die in de handtekening, dus ongeldig)
 2. Wat zit er in een certificaat? (doel 2; de naam, het open slot, de handtekening van een partij die je vertrouwt)
-3. Waarom stuurt inloggen met een sleutelpaar geen geheim over de lijn? (doel 3; alleen een handtekening onder een willekeurige uitdaging)
+3. Waarom gaat er bij inloggen met een sleutelpaar geen geheim over de lijn? (doel 3; alleen een handtekening onder een willekeurige uitdaging)
 4. Wat snap je nog niet helemaal?
 
 Na de les noteer ik per antwoord het percentage. Vraag 1: ongeldig, met de reden … %, anders … %. Vraag 2: naam, open slot en handtekening … %, anders … %. Vraag 3: uitdaging en handtekening … %, anders … %. Heeft minder dan 80% vraag 1 goed, dan begin ik de volgende les met één minuut handtekening: één teken verandert, wat ziet Noor? Is vraag 2 of 3 onder de 80%, dan vraag ik het aan het begin van de volgende les nog eens aan een willekeurige leerling.
 
-Slide 18 is de vooruitblik: "Wie draait de maatregelen?" Techniek lost maar een deel op: een organisatie heeft ook afspraken nodig, een back-up die werkt en iets wat je hebt geoefend. Dat is N2.4, die ik zelf heb gebouwd.
+Slide 18 is de vooruitblik: "Wie regelt de maatregelen?" Techniek lost maar een deel op: een organisatie heeft ook afspraken nodig, een back-up die werkt en iets wat je hebt geoefend. Dat is N2.4, die ik zelf heb gebouwd.
 
 ## Differentiatie havo/vwo
 

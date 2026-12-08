@@ -28,7 +28,7 @@ clicks: 1
 
 <!--
 VOORKENNIS (0:00 tot 0:04). CONTROLE 1. Ophalen uit O1.1: één kenmerk valt op, een combinatie niet.
-Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed: B (grootte is één kenmerk). A en D zijn combinaties van kleur en vorm. C: een spiegelbeeld moet je zoeken.
 Wie A of D kiest: terug naar het spel van vorige les. Vraag door: "Wat doet je oog bij een combinatie?" (zoeken, sprong na sprong).
 Tweede vraag, mondeling, uit F1.2: "Regel 6 zegt: laat herkennen, niet onthouden. Wat betekent dat in een formulier?" (kiezen uit wat je ziet, niet typen uit je hoofd). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. De reden komt op slide 9.
@@ -42,11 +42,11 @@ Brug: "Je ogen hebben iets gezien. Wat doet je brein ermee? Dat testen we nu."
 <Onthouden />
 
 <!--
-ONTDEKKEN (0:04 tot 0:11). Bedien deze slide in het venster dat de klas ziet.
+ONTDEKKEN (0:04 tot 0:11). Ik bedien deze slide in het venster dat de klas ziet.
 Opdracht: "Papier klaar, pen neer. Je krijgt zeven seconden. Daarna schrijf je op wat je weet, in de goede volgorde." Eerst Rij 1, dan Rij 2.
 Stap 1: Toon Rij 1. Klas schrijft. Stap 2: Toon Rij 2. Klas schrijft. Dan "Antwoord" bij elke rij: leerlingen tellen hoeveel letters goed op de goede plek staan.
-Hand omhoog: "Wie had er meer goed bij Rij 2 dan bij Rij 1?" Verwacht: bijna iedereen. Beide rijen hebben 11 letters.
-Ik leg niet uit waarom. Vraag: "Hoe heb je Rij 2 onthouden?" Een leerling zegt: "Ik zag USB, TV, DVD." Noteer dat woord op het bord: "stukjes".
+Ik vraag met handen omhoog: "Wie had er meer goed bij Rij 2 dan bij Rij 1?" Ik verwacht dat bijna iedereen zijn hand opsteekt. Beide rijen hebben 11 letters.
+Ik leg niet uit waarom. Ik vraag: "Hoe heb je Rij 2 onthouden?" Een leerling zegt: "Ik zag USB, TV, DVD." Dat woord schrijf ik op het bord: "stukjes".
 Pas bij de volgende slide krijgt het een naam.
 -->
 
@@ -71,7 +71,7 @@ clicks: 3
 <Stagger :at="1">
 
 - Brokken tellen in een rij tekens
-- Bij een ontwerp herkennen of herinneren kiezen
+- Kiezen tussen herkennen en herinneren
 - Uitleggen waarom een melding je taak stoort
 
 </Stagger>
@@ -93,7 +93,7 @@ Meer past er niet, en wat erbij komt, duwt iets eruit.
 <!--
 UITLEG stap 1 (0:13 tot 0:15). Eén nieuw idee: het werkgeheugen, het deel van je geheugen dat je nu gebruikt, houdt maar een paar brokken vast.
 Het getal: ongeveer vier brokken (Cowan, 2001). Oudere bronnen noemen zeven plus of min twee (Miller, 1956). Het verschil komt in opdracht 5 voor vwo.
-Zeg erbij: het is een model. Het geeft een ordegrootte, geen exact getal; het hangt af van wat je onthoudt.
+Ik zeg erbij: het is een model. Het geeft een ordegrootte, geen exact getal; het hangt af van wat je onthoudt.
 Bewust niet: hoe het geheugen werkt (opslag, vergeten), wat langetermijngeheugen is.
 -->
 
@@ -106,10 +106,10 @@ clicks: 1
 <Keuze :opties="['11', '3', '4', '1']" :goed="2" />
 
 <!--
-CONTROLE 2 (0:15 tot 0:17, doel 1). Wisbordjes, dan klikken.
+CONTROLE 2 (0:15 tot 0:17, doel 1). Wisbordjes omhoog, en dan pas klik ik.
 Goed: C (USB, TV, DVD, GPS). Wie A kiest, telt letters in plaats van brokken. Wie B of D kiest, telt te grof: USB en TV zijn twee aparte afkortingen.
 Vraag door: "En iemand die ze niet kent?" Elf brokken, zoals Rij 1.
-Minder dan 80% goed: nog één voorbeeld op het bord (FIETSBOOMKAARTLAMP, 4 woorden) en weer een wisbordvraag.
+Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld op het bord (FIETSBOOMKAARTLAMP, 4 woorden) en stel ik weer een wisbordvraag.
 -->
 
 ---
@@ -119,7 +119,7 @@ Minder dan 80% goed: nog één voorbeeld op het bord (FIETSBOOMKAARTLAMP, 4 woor
 <Herkennen />
 
 <!--
-UITLEG stap 2 (0:17 tot 0:21). Bedien deze slide in het venster dat de klas ziet. Eén opdracht per stap.
+UITLEG stap 2 (0:17 tot 0:21). Ik bedien deze slide in het venster dat de klas ziet. Eén opdracht per stap.
 Stap 1: "Start": negen woorden, acht seconden. Dan "Schrijf op wat je nog weet" (herinneren). Tel in tweetallen: hoeveel had jij?
 Stap 2: "Toon de lijst": achttien woorden, negen erbij gestopt. Kruis aan wat erbij stond (herkennen). Tel opnieuw.
 Stap 3: "Toon antwoord". Hand omhoog: "Wie had er meer bij het aankruisen dan bij het opschrijven?" Verwacht: bijna iedereen.
@@ -143,15 +143,15 @@ Voorbeelden: een menu met woorden (herkennen), een opdrachtregel waar je command
 clicks: 1
 ---
 
-# Welk ontwerp vraagt herkennen en geen herinneren?
+# Welk ontwerp vraagt om herkennen, niet om herinneren?
 
 <Keuze :opties="['Een leeg vak: typ de naam van het menu', 'Een wachtwoordregel die je uit je hoofd moet kennen', 'Een code van het vorige scherm onthouden', 'Een lijst met je laatste zoekopdrachten']" :goed="3" />
 
 <!--
-CONTROLE 3 (0:22 tot 0:23, doel 2). Wisbordjes, dan klikken.
+CONTROLE 3 (0:22 tot 0:23, doel 2). Wisbordjes omhoog, en dan pas klik ik.
 Goed: D. Je ziet de keuzes en kiest. De anderen vragen je iets uit je hoofd te halen: A de naam, B de regel, C de code.
 Wie C kiest, denkt aan de code als iets wat je ziet. Maar het scherm is weg als je typt: je moet het onthouden.
-Minder dan 80% goed: nog één voorbeeld uit het menuspel, dan opnieuw vragen.
+Heeft minder dan 80% het goed, dan geef ik nog één voorbeeld uit het menuspel en stel ik de vraag opnieuw.
 -->
 
 ---
@@ -163,11 +163,11 @@ clicks: 2
 <Rijen />
 
 <!--
-UITLEG stap 3 (0:23 tot 0:26). Bedien deze slide in het venster dat de klas ziet. Eén nieuw idee: aandacht.
+UITLEG stap 3 (0:23 tot 0:26). Ik bedien deze slide in het venster dat de klas ziet. Eén nieuw idee: aandacht.
 Opdracht: "Zeg hardop waar het woord staat, niet wat er staat. Allemaal tegelijk." Eerst Lijst A (klik 1), stop de tijd. Daarna Lijst B (klik 2), stop de tijd.
 Verwacht: Lijst B kost meer tijd en meer fouten. Vraag: "Waarom? Je ogen zien het woord, je brein leest het vanzelf."
 Dit is een variant op het Stroop-effect (Stroop, 1935); het origineel gebruikt kleuren. Hier geen kleuren, zodat iedereen mee kan doen.
-Vergelijk de tijden op het bord. Verschil is meestal enkele seconden; als het verschil klein is, zeg dat eerlijk.
+Vergelijk de tijden op het bord. Het verschil is meestal enkele seconden. Is het klein, dan zeg ik dat eerlijk.
 -->
 
 ---
@@ -191,15 +191,15 @@ Bewust niet: soorten aandacht (verdeeld, selectief).
 clicks: 1
 ---
 
-# Waarom lukt invullen slecht met meldingen?
+# Waarom lukt invullen slecht als er meldingen komen?
 
 <Keuze :opties="['Aandacht is beperkt: een melding trekt hem van de taak', 'Je ogen kunnen niet scherpstellen', 'Het scherm is te klein', 'Je leest alleen wat je eerder las']" :goed="0" />
 
 <!--
-CONTROLE 4 (0:27 tot 0:29, doel 3). Wisbordjes, dan klikken.
+CONTROLE 4 (0:27 tot 0:29, doel 3). Wisbordjes omhoog, en dan pas klik ik.
 Goed: A. B en C gaan over het oog en het scherm, niet over aandacht. D past niet bij meldingen.
 Wie D kiest: terug naar de Rijen-slide, waar lezen vanzelf ging.
-Minder dan 80% goed: één voorbeeld van een melding midden in een taak bespreken en opnieuw vragen.
+Heeft minder dan 80% het goed, dan bespreek ik één voorbeeld van een melding midden in een taak en stel ik de vraag opnieuw.
 -->
 
 ---
@@ -217,7 +217,7 @@ Klik 2: "Ik maak er twee groepen van: 483 en 917. Dat zijn twee brokken. Er pass
 Klik 3: "Ik moet ook weten bij welke winkel en voor welk bedrag. Dat zijn nog twee. Nu is het vol."
 Klik 4: "Er komt een melding binnen. Die neemt een vakje, dus de eerste groep valt eruit. Ik ben de code kwijt."
 Klik 5: "Zo kan het ook: de app vult de code zelf in. Niets onthouden, niets kwijt. Dit is regel 6 in de praktijk: laat herkennen, niet onthouden."
-Zeg erbij: 483 917 is een verzonnen code. Voor klik 2 vraag ik: "Hoeveel vakjes houd ik over?" De klas let op welke vakjes vol raken; bij klik 4 verklaart een leerling (naamstokje) waarom de code eruit valt.
+Ik zeg erbij: 483 917 is een verzonnen code. Vóór klik 2 vraag ik: "Hoeveel vakjes houd ik over?" De klas let op welke vakjes vol raken; bij klik 4 verklaart een leerling (naamstokje) waarom de code eruit valt.
 -->
 
 ---
@@ -230,7 +230,7 @@ Scherm 1: kies een maat (S, M of L). Scherm 2: typ de maat die je koos.
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Eén brok onthouden. Beter: scherm 2 toont de gekozen maat zelf.
+Je moet één brok onthouden. Beter: scherm 2 toont de gekozen maat zelf.
 
 </div>
 
@@ -238,16 +238,16 @@ Eén brok onthouden. Beter: scherm 2 toont de gekozen maat zelf.
 BEGELEIDE INOEFENING en CONTROLE 5 (0:34 tot 0:37, doelen 2 en 3). Wij doen: schrijf op het wisbordje wat de gebruiker moet onthouden en hoe je het ontwerp verbetert. Op mijn teken tegelijk omhoog.
 Ik loop langs en kies twee bordjes. Dan klik: het antwoord.
 Goed: "de maat" (één brok) en een verbetering waarbij het scherm de keuze zelf toont of vooraf invult. Fout: "meer uitleg erbij zetten" (dat verandert niets aan het onthouden).
-Minder dan 80% goed: nog één stroom op het bord, bijvoorbeeld een bezorgtijd.
+Heeft minder dan 80% het goed, dan doe ik nog één stroom op het bord, bijvoorbeeld een bezorgtijd.
 -->
 
 ---
 
-# Nu jij: werk alleen verder op het werkblad
+# Werk nu zelf verder op het werkblad
 
 - Havo: opdracht 1, 2, 3a
 - Vwo: opdracht 1, 2a, 5
-- Alleen. Eerste twee minuten: geen hulp
+- De eerste twee minuten werk je zonder hulp
 - Vast? Hulpkaart, dan buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
@@ -267,7 +267,7 @@ Ik loop eerst langs wie bij de wisbordjes twijfelde. Wie bij controle 2 tot en m
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Hoeveel brokken houdt je werkgeheugen vast?
 2. Noem een ontwerp dat herkennen vraagt en een dat herinneren vraagt

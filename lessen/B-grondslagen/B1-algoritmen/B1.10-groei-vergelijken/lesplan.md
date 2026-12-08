@@ -57,7 +57,7 @@ Loopt de les uit, dan laat ik op slide 4 alleen de rij 2ⁿ voorspellen en klik 
 
 - Goed antwoord: C (kwadratisch). Bij elke verdubbeling van n worden de stappen vier keer zo groot.
 - Wie B kiest, ziet dat het meer wordt, maar deelt niet: 20 / 5 is 4, niet 2. Wie A kiest, ziet "er komt steeds iets bij"; bij binair zoeken komt er steeds één bij, hier steeds meer. Wie D kiest, denkt dat je een formule nodig hebt, maar de verdubbelproef is juist de manier zonder formule.
-- Vervolg, mondeling: "In B1.7 verdubbelden we n. Vandaag doen we iets anders: n + 1." Zeg daar verder niets over.
+- Vervolg, mondeling: "In B1.7 verdubbelden we n. Vandaag doen we iets anders: n + 1." Daar zeg ik verder niets over.
 - Tweede vraag, mondeling, een traceervraag uit D1.8 (opdracht 7). Ik schrijf op het bord: `stappen = 0`, dan `for i in range(5):` met daarin `for j in range(5):` en `stappen = stappen + 1`. "Welke waarde heeft `stappen` aan het eind?" 25. Wie 10 zegt, telt de twee lussen bij elkaar op. Wie 5 zegt, ziet de binnenste lus niet. Dit is n² voor n = 5; ik laat dat nog onbenoemd en heb het straks nodig bij n² stappen.
 
 ## Uitleg in kleine stappen
@@ -72,7 +72,7 @@ Elke stap brengt één nieuw idee. Tussen de stappen doet de leerling steeds iet
 | 3 | 11 | O-notatie als regel: houd de grootste term, laat de factor weg | Nog geen definitie |
 | 4 | 13 | Wat O precies zegt: vaste factor c en grens n₀ | Geen Ω of Θ; geen eigenschappen van O |
 
-**Verbinding:** op slide 7 zeg ik hardop dat exponentieel de spiegel is van logaritmisch uit B1.3: n verdubbelen geeft één stap erbij, en hier geeft één erbij een verdubbeling. Op slide 13 koppel ik de betekenis van O aan K en L uit B1.7 (vorige les in deze unit): bij kleine n kan een O(n²)-algoritme minder stappen doen.
+**Verbinding:** op slide 7 zeg ik hardop dat exponentieel het omgekeerde is van logaritmisch uit B1.3: n verdubbelen geeft één stap erbij, en hier geeft één erbij een verdubbeling. Op slide 13 koppel ik de betekenis van O aan K en L uit B1.7 (vorige les in deze unit): bij kleine n kan een O(n²)-algoritme minder stappen doen.
 
 Bewust niet in deze les: P en NP, Ω en Θ, het oplossen van recurrente betrekkingen en het meten van echte programma's (alleen opdracht 7 doet dat).
 
@@ -145,7 +145,7 @@ Wat past er in acht minuten? Basis: het werkblad klaarleggen (1 minuut), opdrach
 
 Huiswerk basis: opdracht 2c, wat van opdracht 3 niet af is en opdracht 6, ongeveer 15 minuten. Huiswerk verdieping: opdracht 4c, de rest van 5a, 5b en 6, ongeveer 20 minuten. Opdracht 7 is extra en heeft een computer nodig: ongeveer 15 minuten, opstarten meegeteld.
 
-Wie bij controle 3, 4 of 5 onder de balk zat, werkt de eerste minuten met mij aan de makkelijkste opdracht van de route: 2a voor basis, 3a voor verdieping. Daarna gaat die leerling zelfstandig verder. Ik loop eerst langs de leerlingen die bij controle 4 antwoord B of C hadden. Tijdens het rondlopen vraag ik naar de aanpak, niet naar het antwoord: bij opdracht 2 en 3 "Hoe controleer je dat?", bij opdracht 4 en 5 "Wat is je volgende stap?".
+Wie bij controle 3, 4 of 5 onder de 80% zat, werkt de eerste minuten met mij aan de makkelijkste opdracht van de route: 2a voor basis, 3a voor verdieping. Daarna gaat die leerling zelfstandig verder. Ik loop eerst langs de leerlingen die bij controle 4 antwoord B of C hadden. Tijdens het rondlopen vraag ik naar de aanpak, niet naar het antwoord: bij opdracht 2 en 3 "Hoe controleer je dat?", bij opdracht 4 en 5 "Wat is je volgende stap?".
 
 ## Afsluiting (exit-ticket)
 

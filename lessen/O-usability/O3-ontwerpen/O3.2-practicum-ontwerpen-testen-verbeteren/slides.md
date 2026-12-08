@@ -31,7 +31,7 @@ Schrijf de letter op je wisbordje.
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit O3.1: computer spelen.
-Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is B. Wie A kiest, legt uit en bederft de test. Wie C kiest, merkt nooit dat de knop niet te vinden is. Wie D verandert het prototype tijdens de test.
 Vervolgvraag: "Wat is het verschil tussen een tik zonder scherm en een tester die vastloopt?" (zonder scherm: het prototype is onaf; vastlopen: het ontwerp is onduidelijk). Beide zijn waarnemingen.
 Tweede vraag mondeling, uit O2.1 (een eerdere unit): "Waarom laat je een tester hardop denken?" (zodat je hoort wat hij verwacht en waar hij twijfelt). Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
@@ -48,11 +48,11 @@ clicks: 4
 
 <!--
 ONTDEKKEN (0:03 tot 0:06). Studieplek is een verzonnen app: je boekt een plek voor een uur in de mediatheek. Het scherm heeft drie ontwerpkeuzes: A een kleine knop in de hoek, B een menu met negen gelijke links, C een lichtgrijze datum.
-Voor de eerste klik: wisbordje, schrijf A, B of C en één modelwoord waarom (Fitts, Hick, contrast, kleur, geheugen). Ik tel de verdeling op het bord.
+Vóór de eerste klik schrijft de klas A, B of C op het wisbordje, met één modelwoord als reden (Fitts, Hick, contrast, kleur, geheugen). Ik tel de verdeling op het bord.
 Klik 1, 2, 3: de uitslag van een verzonnen test met vier testers, per keuze met de ernst. Na elke klik vraag ik: "Wie had dit verwacht?" Handen omhoog.
 Klik 4: "Wie een verwachting had, kon zien of die klopte. Maar niemand had hem opgeschreven. Dan kan iedereen achteraf zeggen dat hij het wist." Dat is het idee van vandaag: de verwachting staat vóór de test op papier.
 De klas let op wie een verwachting had en of daar een getal bij hoorde. Na klik 4 verklaart een leerling waarom niemand kon zien wie gelijk had.
-Let op: de getallen zijn verzonnen; ik zeg dat. Ze laten niet zien dat Fitts klopt, alleen hoe je een verwachting toetst.
+De getallen zijn verzonnen en dat zeg ik erbij. Ze laten niet zien dat Fitts klopt, alleen hoe je een verwachting toetst.
 -->
 
 ---
@@ -88,9 +88,9 @@ UITLEG en VOORDOEN (0:07 tot 0:10). Eén nieuw idee: een ontwerpkeuze heeft drie
 Klik 0: "Mijn keuze, bij Studieplek: de knop Boek wordt groot en komt onderaan."
 Klik 1: "Het model: Fitts uit O1.3. Groot en dichtbij raak je sneller."
 Klik 2: "Mijn verwachting: minstens twee van twee testers tikken Boek de eerste keer goed. Dat kan een test laten zien of niet. Als een tester ernaast tikt, klopt mijn verwachting niet en weet ik wat ik moet veranderen."
-Klik 3: "Een verwachting als 'Gebruikers vinden het fijn' kan nooit niet kloppen. Zo'n zin helpt niemand."
+Klik 3: "Een verwachting als 'Gebruikers vinden het fijn' kan een test nooit weerleggen. Zo'n zin helpt niemand."
 Verbinding: ik zeg hardop dat het model uit O1.3 de reden van de keuze is en dat de verwachting hoort bij de test die ze daarna doen: van model naar ontwerp naar test.
-Wat niet: nog geen nieuwe modellen; ze gebruiken de modellenkaart van O3.1.
+Wat er niet bij komt: nieuwe modellen. De klas gebruikt de modellenkaart van O3.1.
 -->
 
 ---
@@ -103,8 +103,8 @@ clicks: 1
 
 <!--
 CONTROLE 1 (0:09 tot 0:10; binnen de tijd van het voordoen, dat dus 2 minuten duurt). Doel 1. Wisbordjes, tegelijk omhoog.
-Goed is C: een aantal, een taak, een grens. Wie A, B of D kiest, schrijft een mening of een gevoel op: dat kan een test niet weerleggen. Vraag: "Welk getal kun je tellen?"
-Als het tegenvalt: de drie zinnen op het bord ombouwen tot een telbare verwachting, en dan pas het practicum in.
+Goed is C: een aantal, een taak, een grens. Wie A, B of D kiest, schrijft een mening of een gevoel op: dat kan een test niet weerleggen. Ik vraag: "Welk getal kun je tellen?"
+Valt het tegen, dan bouwen we de drie zinnen op het bord om tot een telbare verwachting en gaat de klas daarna pas het practicum in.
 Vervolgvraag: "Schrijf een verwachting bij: het menu heeft drie links in plaats van negen." Voorbeeld: "Beide testers vinden Boek zonder te zoeken."
 -->
 
@@ -154,7 +154,7 @@ Mijn keuze over AI-hulp bepaal ik vóór deze les (twee keuzes in de antwoorden 
 # Maak versie 1 van je prototype
 
 - Tweetal: taak, schermen, keuzes (blad 1)
-- Eerste twee minuten: geen hulp
+- De eerste twee minuten werk je zonder hulp
 - Vast? Hulpkaart, dan groep, dan ik
 - Klaar? Test jezelf. Ik teken af
 
@@ -166,7 +166,7 @@ Ik zeg de zes punten: wat (blad 1: één taak in één zin zonder aanwijzing, mi
 Papier is de standaard. Wie een klikbaar prototype wil, pakt `klikbaar.html` of `prototype.py` van de map en verandert alleen de teksten; dat kost meer tijd en hoeft niet.
 Havo: 4 schermen, 3 keuzes. Vwo: 5 schermen of meer (met Bezig), 4 keuzes, en de ernst van elke verwachting als hij niet klopt (ramp of niet).
 Controle in de les: ik teken mijlpaal 1 af terwijl de eerste testronde loopt, en kijk per tweetal naar drie dingen: taak, schermen, verwachtingen.
-Wie klaar is voor de tijd, test zijn eigen taak alvast op zichzelf, en schrijft op wat hij verandert.
+Wie vóór de tijd klaar is, test zijn eigen taak alvast op zichzelf, en schrijft op wat hij verandert.
 -->
 
 ---
@@ -180,7 +180,7 @@ clicks: 1
 <!--
 CONTROLE 2 (0:23 tot 0:24). Doel 2. Wisbordjes, tegelijk omhoog.
 Goed is B: wat de tester wil bereiken, niet hoe. Wie A of D kiest, geeft een aanwijzing waar de knop staat: dan test je alleen of hij tikt waar jij zegt. Wie C kiest, geeft de testvraag aan de tester in plaats van een taak.
-Als het tegenvalt: samen de taak van twee tweetallen herschrijven.
+Valt het tegen, dan herschrijven we samen de taak van twee tweetallen.
 Daarna wijs ik de groepen aan. Ik zeg: "Jullie tweetal heeft een halve minuut voor het opzetten: wie is computer, wie notulist, en de afspraak vooraf boven op blad 2 (wanneer is de taak gelukt, wat is een tik zonder scherm). De testers gaan met hun rug naar het prototype zitten."
 -->
 
@@ -197,9 +197,9 @@ Daarna wijs ik de groepen aan. Ik zeg: "Jullie tweetal heeft een halve minuut vo
 
 <!--
 PRACTICUM: TESTEN (0:24 tot 0:34). Mijlpaal 2. Ronde 1 (5 minuten): tweetal A is computer en notulist, tweetal B levert twee testers, een voor een, elk ongeveer twee minuten. De andere tester zit met de rug naar het prototype. Ronde 2 (5 minuten): wisselen.
-Timer: ik start hem twee keer, een per ronde. De taak is één zin zonder aanwijzing. De notulist schrijft waarnemingen op het notulistblad (wat de tester deed en zei, wat hij verwachtte), geen oordelen. Een tik zonder scherm tellen ze als waarneming. Bij het eind van elke ronde tekenen de testers het notulistblad.
-Voor de eerste tester zegt de computer de vaste tekst van O2.1: "Ik test het ontwerp, niet jou. Denk hardop. Je mag stoppen wanneer je wilt." Daarna zwijgt hij.
-Ik loop rond, ik zwijg ook en grijp alleen in als iemand uitlegt of helpt.
+Timer: ik start hem twee keer, een per ronde. De taak is één zin zonder aanwijzing. De notulist schrijft waarnemingen op het notulistblad (wat de tester deed en zei, wat hij verwachtte), geen oordelen. Een tik zonder scherm noteren ze als waarneming. Aan het eind van elke ronde tekenen de testers het notulistblad.
+Tegen de eerste tester zegt de computer eerst de vaste tekst van O2.1: "Ik test het ontwerp, niet jou. Denk hardop. Je mag stoppen wanneer je wilt." Daarna zwijgt hij.
+Ik loop rond, zwijg ook en grijp alleen in als iemand uitlegt of helpt.
 Mijlpaal 1: ik kijk tijdens ronde 1 en 2 mee en teken af.
 -->
 
@@ -214,7 +214,7 @@ clicks: 1
 <!--
 CONTROLE 3 (0:34 tot 0:35). Doel 3. Wisbordjes, tegelijk omhoog.
 Goed is D: ernst keer testers is 3 keer 2 is 6, tegen 1 keer 1. Wie A kiest, kiest wat makkelijk is (dat kan een tweede reden zijn, niet de eerste). Wie B kiest, rekent niet. Wie C kiest, gebruikt "te weinig testers" als reden om niets te doen: met twee testers beweer je niet dat het altijd gebeurt, je zegt wat je zag.
-Als het tegenvalt: O2.3, slide 10 tot en met 13 nog een keer (score en ramp).
+Valt het tegen, dan laat ik O2.3, slide 10 tot en met 13 nog een keer zien (score en ramp).
 -->
 
 ---
@@ -243,7 +243,7 @@ Havo: twee verbeterpunten. Vwo: drie.
 
 <!--
 PRACTICUM: VERBETEREN (0:39 tot 0:46). Mijlpaal 3 en 4. Eerst de verbeterpunten in drie delen (probleem met bewijs, verandering, controle) in 5 minuten, daarna 2 minuten om één verandering in versie 2 te zetten (teken het scherm opnieuw of pas het klikbare prototype aan).
-Mijlpaal 3: ik loop rond, teken af en stel één vraag per leerling: "Waarom staat dit probleem bovenaan?" of "Hoe weet je dat je verbetering werkt?". Ik kan er niet allemaal af voor het eind van de les; wat ik niet haal, doe ik tijdens het schrijven in O3.3. Dat staat in het lesplan van O3.3.
+Mijlpaal 3: ik loop rond, teken af en stel één vraag per leerling: "Waarom staat dit probleem bovenaan?" of "Hoe weet je dat je verbetering werkt?". Ik haal niet alle tweetallen voor het eind van de les; wat ik niet haal, doe ik tijdens het schrijven in O3.3. Dat staat in het lesplan van O3.3.
 Wat niet af is, is huiswerk: het dossier maken ze thuis af, ongeveer 15 tot 20 minuten (zie het lesplan), en ze nemen het mee naar O3.3.
 -->
 

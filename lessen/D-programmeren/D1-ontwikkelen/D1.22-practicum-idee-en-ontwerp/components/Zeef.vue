@@ -27,7 +27,7 @@ const zinnen = [
   'Toevoegen, tonen en tellen: klein, en het doet al iets nuttigs.',
   'Dit maakt het beter, maar het programma werkt ook zonder.',
   'Dit kan niet met wat we kennen. Wegstrepen is ook kiezen.',
-  'Wat je het eerst bouwt, heet de kern. De rest zijn uitbreidingen.',
+  'Wat je als eerste bouwt, heet de kern. De rest zijn uitbreidingen.',
 ]
 
 const { $clicks } = useSlideContext()

@@ -86,11 +86,11 @@ De tijden tellen op tot 50 minuten: 3 + 1 + 2 + 7 + 2 + 2 + 1 + 2 + 5 + 2 + 3 + 
 
 **De namen (slide 6, 2 minuten).** Ik vraag: "Wat stond er op je klad?" Verwacht: een getal om mee te rekenen en een celnummer. Dan geef ik de namen: de **accumulator** (A) is het rekenvakje, de **programmateller** (kort: teller) bevat het nummer van de cel waar de volgende opdracht staat. Beide zijn registers, zoals A en B vorige les. Ik laat de teller en A zien in de machine op de slide.
 
-**De drie stappen (slide 7, 2 minuten).** Ik vraag de klas wat ze deden en laat bij elke klik de naam zien: ophalen (de opdracht uit het geheugen lezen en de teller een verder zetten), decoderen (begrijpen wat er staat en met welke cel), uitvoeren (doen). "En dan begint hij opnieuw."
+**De drie stappen (slide 7, 2 minuten).** Ik vraag de klas wat ze deden en laat bij elke klik de naam zien: ophalen (de opdracht uit het geheugen lezen en de teller één verder zetten), decoderen (begrijpen wat er staat en met welke cel), uitvoeren (doen). "En dan begint hij opnieuw."
 
 ## Voordoen (hardop denken)
 
-**Slide 10, 5 minuten.** Ik voer het programma van het spel door de machine. Eén klik per stap, drie klikken per opdracht. Voor klik 1, 4, 7, 10 en 13 vraag ik: "Welke opdracht haal ik nu op, en waar staat de teller daarna?" De eerste twee opdrachten denk ik volledig hardop; de laatste drie sneller, met de klas die voorspelt.
+**Slide 10, 5 minuten.** Ik voer het programma van het spel door de machine. Elke klik is één stap, dus drie klikken per opdracht. Voor klik 1, 4, 7, 10 en 13 vraag ik: "Welke opdracht haal ik nu op, en waar staat de teller daarna?" De eerste twee opdrachten denk ik volledig hardop; de laatste drie sneller, met de klas die voorspelt.
 
 | Klik | Wat ik zeg |
 | --- | --- |
@@ -105,7 +105,7 @@ De tijden tellen op tot 50 minuten: 3 + 1 + 2 + 7 + 2 + 2 + 1 + 2 + 5 + 2 + 3 + 
 | 10 tot 12 | "Teller 3, cel 3: BEWAAR 11. Teller wordt 4. Nu schrijf ik: cel 11 krijgt de 9. Alleen hier verandert het geheugen." |
 | 13 tot 15 | "Teller 4, cel 4: STOP. Teller wordt 5. De machine houdt op." |
 
-**Demo: voorspellen, waarnemen, verklaren.** De klas voorspelt vóór klik 1, 4, 7, 10 en 13 welke opdracht ik ophaal en waar de teller daarna staat. Ik zeg waar ze op moet letten: de teller en A. Na klik 15 verklaart een leerling, gekozen met een naamstokje, waarom de teller al bij het ophalen een verder gaat; een tweede leerling zegt het in eigen woorden na. Bij de opdrachten van de machine loop ik elke regel na en noem ik de waarden van A en de teller hardop. Haakt een leerling af, dan doe ik die opdracht nog eens in drie stappen, met de klas die de stap noemt.
+**Demo: voorspellen, waarnemen, verklaren.** De klas voorspelt vóór klik 1, 4, 7, 10 en 13 welke opdracht ik ophaal en waar de teller daarna staat. Ik zeg waar ze op moet letten: de teller en A. Na klik 15 verklaart een leerling, gekozen met een naamstokje, waarom de teller al bij het ophalen één verder gaat; een tweede leerling zegt het in eigen woorden na. Bij de opdrachten van de machine loop ik elke regel na en noem ik de waarden van A en de teller hardop. Haakt een leerling af, dan doe ik die opdracht nog eens in drie stappen, met de klas die de stap noemt.
 
 Ik zeg het zelf twee keer hardop: "Ophalen: de teller zegt waar. Decoderen: wat moet ik doen? Uitvoeren: doen." En: opdrachten en getallen staan allebei in het geheugen; de processor weet het verschil omdat de teller naar de opdrachten wijst.
 
@@ -122,7 +122,7 @@ Vier controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbord
 
 Wat de foute antwoorden betekenen:
 
-- Moment 1, A en C: de leerling zet uitvoeren of decoderen voor het ophalen. Vraag: "Wat is er om uit te voeren als je hem nog niet hebt opgehaald?" B: uitvoeren voor decoderen. Vraag: "Wat doe je bij LAAD 8 als je niet weet wat LAAD betekent?"
+- Moment 1, A en C: de leerling zet uitvoeren of decoderen voor het ophalen. Ik vraag: "Wat is er om uit te voeren als je hem nog niet hebt opgehaald?" B: uitvoeren voor decoderen. Vraag: "Wat doe je bij LAAD 8 als je niet weet wat LAAD betekent?"
 - Moment 2, B (2): de teller blijft op de cel van de opdracht staan; de leerling mist dat de teller al bij het ophalen vooruitgaat. C (10): de leerling neemt het adres uit de opdracht als teller; het getal bij de opdracht zegt waar de gegevens staan, niet waar de volgende opdracht staat. D (12): de leerling neemt A; A is een getal om mee te rekenen, de teller een celnummer.
 - Moment 3, A (cel 3): de leerling vergeet de sprong. B (cel 5): de leerling telt één te veel; de +1 komt pas na het ophalen. D (cel 2): de leerling springt naar de plek van de SPRING zelf.
 - Moment 4, B (50): de leerling is niet gesprongen en heeft LAAD 8 uitgevoerd. C (6): de leerling neemt A na de eerste opdracht. D (0): de BEWAAR is niet uitgevoerd.
@@ -160,18 +160,18 @@ Havo: opdracht 3 (5) en 4 (4), één minuut ruimte. Vwo: opdracht 4 (3) en 5 (6)
 
 **Huiswerk:** opdracht 6, ongeveer 15 minuten inclusief het opstarten van de computer en Thonny, voor beide routes. Havo: wat van opdracht 4 niet af is erbij (hoogstens 3 minuten). Vwo: wat van opdracht 5 niet af is erbij (hoogstens 4 minuten). De code gebruikt `while`, `if`, `elif`, lijsten en indexen (D1.5 tot en met D1.14) en één ding dat nog niet is behandeld: een lijst in een lijst (D1.13 laat dat bewust weg). Het werkblad legt het in twee zinnen uit (`geheugen[0][1]`), en de leerlingen hoeven het niet zelf te schrijven.
 
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 3 of 4 onder de balk zat, werkt de eerste minuten met mij aan opdracht 3 (de makkelijkste) en gaat daarna zelfstandig verder. Ik geef opmerkingen over de aanpak, geen cijfer: bij opdracht 3 vraag ik "Wat is je volgende stap?", bij opdracht 4 "Hoe controleer je dat?".
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 3 of 4 onder de 80% zat, werkt de eerste minuten met mij aan opdracht 3 (de makkelijkste) en gaat daarna zelfstandig verder. Ik geef opmerkingen over de aanpak, geen cijfer: bij opdracht 3 vraag ik "Wat is je volgende stap?", bij opdracht 4 "Hoe controleer je dat?".
 
 ## Afsluiting (exit-ticket)
 
 **Slide 16, 4 minuten.** Vier vragen op een briefje, naam erop, inleveren bij de deur:
 
-1. Noem de drie stappen en zeg wat de teller doet. (doel 1; ophalen, decoderen, uitvoeren; de teller wijst naar de volgende opdracht en gaat bij het ophalen een verder)
+1. Noem de drie stappen en zeg wat de teller doet. (doel 1; ophalen, decoderen, uitvoeren; de teller wijst naar de volgende opdracht en gaat bij het ophalen één verder)
 2. Voer uit: cel 0 LAAD 5, cel 1 TEL 5, cel 2 BEWAAR 6, cel 3 STOP, cel 5 bevat 4. Wat komt er in cel 6? (doel 2; 8)
 3. Wat doet SPRING 7 met de teller? (doel 3; de teller wordt 7, de volgende opdracht komt uit cel 7)
 4. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 2 en noteer ik per antwoord het percentage. Vraag 2: 8 … %, 4 … %, 9 … %, anders … %. Vraag 1 en 3: goed … %, fout … %. Wie 4 schrijft, vergeet de TEL; wie 9 schrijft, telt 4 en 5 (het adres als getal). Is minder dan 80% goed bij vraag 2, dan leg ik aan het begin van E1.4 de drie stappen in één minuut opnieuw uit en laat ik de klas één opdracht uitvoeren (zie E1.4, Voorkennis activeren). Slide 17 is de vooruitblik: op een telefoon draaien tientallen programma's tegelijk en ze delen de processor en het geheugen. Wie regelt dat? Dat is de logische laag (E1.4).
+Na de les sorteer ik de briefjes op vraag 2 en noteer ik per antwoord het percentage. Vraag 2: 8 … %, 4 … %, 9 … %, anders … %. Vraag 1 en 3: goed … %, fout … %. Wie 4 schrijft, vergeet de TEL; wie 9 schrijft, telt 4 en 5 (het adres als getal). Is bij vraag 2 minder dan 80% goed, dan leg ik aan het begin van E1.4 de drie stappen in één minuut opnieuw uit en laat ik de klas één opdracht uitvoeren (zie E1.4, Voorkennis activeren). Slide 17 is de vooruitblik: op een telefoon draaien tientallen programma's tegelijk en ze delen de processor en het geheugen. Wie regelt dat? Dat is de logische laag (E1.4).
 
 ## Differentiatie havo/vwo
 

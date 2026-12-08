@@ -51,7 +51,7 @@ const beelden = computed<Beeld[]>(() => {
     }
     klaar.push(k)
     const delen = [`Ik pak ${k} uit de wachtrij.`]
-    if (nieuw.length > 0) delen.push(`Nieuw: ${nieuw.join(' en ')}. Achteraan de wachtrij.`)
+    if (nieuw.length > 0) delen.push(`Nieuw: ${nieuw.join(' en ')}. Die gaan achteraan in de wachtrij.`)
     if (gezien.length > 0) delen.push(`${gezien.join(' en ')} ${gezien.length > 1 ? 'staan' : 'staat'} al bij bezocht.`)
     if (nieuw.length === 0 && gezien.length === 0) delen.push('Geen buren.')
     uit.push({

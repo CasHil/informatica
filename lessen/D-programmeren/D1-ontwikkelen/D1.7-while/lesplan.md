@@ -107,7 +107,7 @@ Het antwoord "Herhaal dit 5 keer" is ook goed gedacht, en het ligt voor de hand:
 2. "Wat zit er nu in het vakje?"
 3. "Is het nog waar?"
 
-Voor klik 5 vraag ik de klas: "Het blok is uit. Naar welke regel ga ik nu?" Iedereen steekt het regelnummer op met de vingers. Veel leerlingen zeggen 5. Dan klik ik: de gemarkeerde regel springt omhoog naar 2. Dat is het hele idee van een lus. De klas let op naar welke regel de gemarkeerde regel springt en wat er dan in het vakje zit. Een leerling verklaart waarom de computer terugspringt.
+Voor klik 5 vraag ik de klas: "Het blok is klaar. Naar welke regel ga ik nu?" Iedereen houdt het regelnummer met de vingers omhoog. Veel leerlingen zeggen 5. Dan klik ik: de gemarkeerde regel springt omhoog naar 2. Dat is het hele idee van een lus. De klas let op naar welke regel de gemarkeerde regel springt en wat er dan in het vakje zit. Een leerling verklaart waarom de computer terugspringt.
 
 | Klik | Regel | Wat ik zeg |
 | --- | --- | --- |
@@ -138,7 +138,7 @@ Ik loop de code regel voor regel na en noem bij elke regel de waarde van `teller
 | --- | --- | --- |
 | 1 | 1 | "Vakje teller, 3 erin." |
 | 2 | 2 | "3 groter dan 0? Waar." |
-| 3 | 3 | "Ik laat 3 zien. Het blok is nu al uit." |
+| 3 | 3 | "Ik laat 3 zien. Het blok is nu al klaar." |
 | 4 | 2 | "Ik ben terug bij de vraag. Wat zit er nu in het vakje? Nog steeds 3. Niemand heeft er iets aan veranderd. Is het nog waar? Ja." |
 | 5 | 3 | "Weer 3." |
 | 6 | 2 | "Terug bij de vraag. Nog steeds 3. Nog steeds waar." |

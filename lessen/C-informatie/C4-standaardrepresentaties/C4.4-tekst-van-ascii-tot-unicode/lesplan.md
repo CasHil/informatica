@@ -121,7 +121,7 @@ Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 
 **Begeleide inoefening (slide 18, 4 minuten), werkblad opdracht 2.**
 
-- 2a (Dag naar nummers en hex): ik schrijf het op het bord, de klas zegt voor (ik doe, jullie helpen). D is 65 + 3 is 68, a is 97, g is 103: hex 44 61 67.
+- 2a (Dag naar nummers en hex): ik schrijf het op het bord, de klas zegt het mee (ik doe, jullie helpen). D is 65 + 3 is 68, a is 97, g is 103: hex 44 61 67.
 - 2b (72 101 121): in tweetallen (wij doen). Het antwoord is Hey.
 - 2c ("5 €"): alleen (jij doet). Daarna op het wisbordje, klik op de slide voor het antwoord.
 

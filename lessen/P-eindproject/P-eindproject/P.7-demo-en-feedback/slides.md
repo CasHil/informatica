@@ -15,7 +15,7 @@ Eindproject, les 7: demo en feedback
 <!--
 VOORAF. Les P.7. Vorige les: bouwronde 2 (P.6). Volgende les: bouwronde 3, feedback verwerken (P.8).
 Klaarleggen: de koppeling van de groepen in paren (en wie in ronde 1 en ronde 2 laat zien), de opdrachtkaart van elke groep (huiswerk van P.6, uit de moet-eisen van P.2; zie het lesplan, Materiaal), werkblad P.7 (één per leerling), wisbordjes en stiften, briefjes voor het exit-ticket, de lijst met wie de echte gebruiker van elke groep is en of die er is.
-Zet de tafels klaar: per paar groepen één computer met het programma van de groep die laat zien, de kijkers erachter of ernaast.
+Ik zet de tafels klaar: per paar groepen één computer met het programma van de groep die laat zien, de kijkers erachter of ernaast.
 Het voorbeeldprogramma in deze les is de voorraadhulp van de kantine (gebruiker: Dewi, de kantinebeheerder). Die is verzonnen.
 -->
 
@@ -29,10 +29,10 @@ clicks: 1
 
 <!--
 VOORKENNIS (0:00 tot 0:02). Ophalen uit D2.6: waar, wat ik merkte, voorstel.
-Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is C: een opmerking gaat over de code of het programma, niet over de maker.
-Wie A, B of D kiest, noemt de delen zelf: nakijken met D2.6 als dat nodig is.
-Tweede vraag mondeling, uit D1.24: "Welke drie delen had een melding van een fout?" (wat ik deed, verwachtte, zag gebeuren). Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
+Wie A, B of D kiest, noemt een van de drie echte delen. Zo nodig kijk ik het na met D2.6.
+Tweede vraag, mondeling, uit D1.24: "Welke drie delen had een melding van een fout?" (wat ik deed, verwachtte, zag gebeuren). Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 Brug: "Vandaag krijg je die opmerkingen van een gebruiker die jullie programma bedient."
 -->
 
@@ -60,12 +60,12 @@ clicks: 6
 <DemoLogboek />
 
 <!--
-ONTDEKKEN (0:03 tot 0:06). De klas let op wat Dewi doet dat de maker niet deed. Een leerling verklaart na klik 6 waarom de maker dit niet zag. Klik 1: de maker bedient. Vier stappen, alles goed: "Dat is wat je op de demo zou zien als ik het programma bedien."
-Voor klik 2 vraag ik: "Dewi gaat dezelfde taak doen. Wie denkt dat het ook zo soepel gaat?"
-Klik 2 tot en met 5: één stap per klik. Vraag bij elke klik: "Wat zou de maker hier gedacht hebben?" De maker zag deze haakmomenten niet, omdat hij de weg kent.
+ONTDEKKEN (0:03 tot 0:06). De klas let op wat Dewi doet dat de maker niet deed. Na klik 6 legt een leerling uit waarom de maker dit niet zag. Klik 1: de maker bedient. Vier stappen, alles goed: "Dat is wat je op de demo zou zien als ik het programma bedien."
+Vóór klik 2 vraag ik: "Dewi gaat dezelfde taak doen. Wie denkt dat het ook zo soepel gaat?"
+Klik 2 tot en met 5: één stap per klik. Ik vraag bij elke klik: "Wat zou de maker hier gedacht hebben?" De maker zag deze haakmomenten niet, omdat hij de weg kent.
 Klik 2: het menu zegt levering, Dewi zoekt gekocht. Klik 3: Melk met hoofdletter, de maker zei "kleine letters". Dat is hulp (zie D1.24: dit kennen we). Klik 4: 3 pakken, het programma stopt. Klik 5: 15 wat?
-Klik 6: vier haakmomenten, één keer hulp. Vergelijk met de getallen van het wisbordje. Wie 3 of meer had, zat goed.
-Vraag een leerling: "Wat gebeurt er als de maker bedient?" Alles gaat goed, want de maker weet wat hij moet typen.
+Klik 6: vier haakmomenten, één keer hulp. Vergelijk met de getallen van het wisbordje. Wie drie of meer had opgeschreven, had het goed.
+Ik vraag een leerling: "Wat gebeurt er als de maker bedient?" Alles gaat goed, want de maker weet wat hij moet typen.
 -->
 
 ---
@@ -76,7 +76,7 @@ layout: statement
 
 <!--
 ONTDEKKEN, de les (0:06). Een leerling zegt eerst in eigen woorden wat er gebeurde.
-Zeg: "Een demo waarin jij bedient, laat zien dat het programma werkt voor jou. Een demo waarin de gebruiker bedient, laat zien of het werkt voor de gebruiker. Vandaag doen we de tweede."
+Ik zeg: "Een demo waarin jij bedient, laat zien dat het programma werkt voor jou. Een demo waarin de gebruiker bedient, laat zien of het werkt voor de gebruiker. Vandaag doen we de tweede."
 -->
 
 ---
@@ -87,15 +87,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Geven: een demo, de gebruiker bedient
+- Geven: een demo waarbij de gebruiker bedient
 - Noteren: een haakmoment in drie delen
-- Kiezen: last tegen werk, met reden
+- Kiezen: last en werk afwegen, met reden
 
 </Stagger>
 
 <!--
 DOELEN (0:06 tot 0:07). Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
-Eerst bij elk doel de hand omhoog: "Wie heeft dit al gedaan in een eerdere les?" (Drie delen: D2.6. Kiezen: nieuw.)
+Bij elk doel gaat eerst de hand omhoog: "Wie heeft dit al gedaan in een eerdere les?" (Drie delen: D2.6. Kiezen: nieuw.)
 Waarom dit ertoe doet: een groep ziet de eigen fouten niet meer. De gebruiker zegt wat je zelf niet ziet. En je hebt maar een paar lessen over: je kunt niet alles doen, dus kiezen is een deel van het werk.
 Koppeling aan de beoordeling: wat vandaag gebeurt, is mijlpaal 7 (de demo en de feedbacklijst met tops en tips), bewijs voor onderdeel 6 (feedback verwerken) en onderdeel 8 (samenwerken). Zie het beoordelingskader bij les P.1.
 -->
@@ -111,7 +111,7 @@ Koppeling aan de beoordeling: wat vandaag gebeurt, is mijlpaal 7 (de demo en de 
 
 <!--
 UITLEG stap 1 (0:07 tot 0:08.30). Eén idee: wie bedient. Wat er niet bij komt: geen uitleg van het programma vooraf, geen presentatietechniek (P.11), geen vragenlijst.
-Hardop: "Je geeft de gebruiker een opdrachtkaart: één taak in één zin, in de woorden van de gebruiker. Niet: Open de bestellijst. Wel: Je wilt weten wat je moet bestellen."
+Ik zeg hardop: "Je geeft de gebruiker een opdrachtkaart: één taak in één zin, in de woorden van de gebruiker. Niet: Open de bestellijst. Wel: Je wilt weten wat je moet bestellen."
 "De gebruiker zegt wat ze denkt: Ik zoek een knop voor gekocht. Dat is goud. Jij zegt niets, behalve: wat verwacht je dat er gebeurt?"
 "Zit de gebruiker meer dan een minuut vast, dan help je. Dat schrijf je op: dat telt als hulp."
 -->
@@ -138,7 +138,7 @@ Klik 1: "Eerst de taak als geheel. Dewi kreeg de melk erin, maar de maker moest 
 Klik 2: "Waar? Niet in de code: ik ben de tester. Waar in het programma. Bij het resultaat, na het invoeren."
 Klik 3: "Wat ik merkte? Wat ik zag en hoorde. Dewi zei: 15 wat? Niet: de uitvoer is onduidelijk. Dat is mijn oordeel, niet wat ik merkte."
 Klik 4: "Voorstel: zet er pakken achter. Een voorstel is een idee. De maker mag nee zeggen."
-Zeg erbij: "En als iets goed gaat, schrijf ik dat ook op, als top. Dewi vond de lijst met producten meteen duidelijk. Dat mag niet verdwijnen als jullie gaan veranderen."
+Ik zeg erbij: "En als iets goed gaat, schrijf ik dat ook op, als top. Dewi vond de lijst met producten meteen duidelijk. Dat mag niet verdwijnen als jullie gaan veranderen."
 -->
 
 ---
@@ -153,7 +153,7 @@ clicks: 1
 CONTROLE 1 (0:10 tot 0:11). Wisbordjes, tegelijk omhoog.
 Goed is B: waar, wat ik merkte en voorstel zijn alle drie aanwezig.
 Wie A kiest: het ligt aan Dewi, en er is geen waar en geen voorstel. Wie C kiest: een oordeel zonder waar of wat je zag. Wie D kiest: een voorstel zonder waar en zonder wat je merkte.
-Minder dan 80% goed: slide 8 terug; een leerling zegt bij elke optie welk deel ontbreekt.
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 8 en zegt een leerling bij elke optie welk deel ontbreekt.
 -->
 
 ---
@@ -169,16 +169,16 @@ CONTROLE 2 (0:11 tot 0:12). Wisbordjes, tegelijk omhoog.
 Goed is D: wachten, vragen wat de gebruiker verwacht, en noteren.
 Wie A, B of C kiest, helpt te vroeg. Dan zie je nooit wat er mis is: de gebruiker slaagt dankzij jou. Pas na een minuut mag je helpen, en je schrijft het op.
 Vervolgvraag: "En als ze na een minuut nog vastzit?" Dan help je en noteer je: gelukt met hulp.
-Minder dan 80% goed: slide 7 terug, regel 3 en 4.
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 7, regel 3 en 4.
 -->
 
 ---
 
 # Twee rondes van acht minuten
 
-- 1 minuut: opdrachtkaart voorlezen
-- 4 minuten: de gebruiker bedient
-- 3 minuten: formulier en gesprek
+- Eén minuut: opdrachtkaart voorlezen
+- Vier minuten: de gebruiker bedient
+- Drie minuten: formulier en gesprek
 - Dan wisselen de groepen
 
 <!--
@@ -197,11 +197,11 @@ Ik loop rond en kijk vooral of de makers zwijgen.
 
 <!--
 DEMORONDE 1 (0:13 tot 0:21). Werkblad deel A, opdracht 1 en 2.
-Om 0:14: "De gebruiker bedient. Makers: zwijgen."
-Om 0:18: "Formulier afmaken. Makers: vraag wat opviel en schrijf het op."
-Veel gezien: makers die toch uitleggen ("dat moet je zo doen"). "Schrijf op dat het nodig was. Dat is een haakmoment."
-Kijkers die de code willen lezen: "Je bent nu gebruiker. De code is straks."
-Is de echte gebruiker er? Laat die vooral hardop denken en vraag hoe vaak ze dit programma zou gebruiken.
+Om 0:14 zeg ik: "De gebruiker bedient. Makers: zwijgen."
+Om 0:18 zeg ik: "Formulier afmaken. Makers: vraag wat opviel en schrijf het op."
+Ik zie vaak makers die toch uitleggen ("dat moet je zo doen"). Dan zeg ik: "Schrijf op dat het nodig was. Dat is een haakmoment."
+Tegen kijkers die de code willen lezen, zeg ik: "Je bent nu gebruiker. De code is straks."
+Is de echte gebruiker er, dan laat ik die vooral hardop denken en vraag ik hoe vaak ze dit programma zou gebruiken.
 -->
 
 ---
@@ -211,9 +211,9 @@ Is de echte gebruiker er? Laat die vooral hardop denken en vraag hoe vaak ze dit
 <Timer :minuten="8" />
 
 <!--
-DEMORONDE 2 (0:21 tot 0:29). Zelfde, omgekeerd. Om 0:21 verwisselen de groepen van plek.
+DEMORONDE 2 (0:21 tot 0:29). Hetzelfde, omgekeerd. Om 0:21 verwisselen de groepen van plek.
 Aan het eind van de ronde, om 0:28: de formulieren teruggeven aan de makers. Elke maker krijgt het ingevulde formulier van de ander in handen.
-Ik tel mee wie de bediener was: een echte gebruiker, of een leerling.
+Ik noteer wie de bediener was: een echte gebruiker, of een leerling.
 -->
 
 ---
@@ -226,11 +226,11 @@ clicks: 6
 
 <!--
 UITLEG stap 3 (0:29 tot 0:31). Eén idee: twee vragen per opmerking. Hoeveel last heeft de gebruiker ervan? Hoeveel werk is het voor ons?
-Voor elke klik: "Waar komt deze? Wijs met je vinger het vak aan." Dan klik ik: de opmerking staat op het bord.
-Hardop bij klik 1: "Melk met hoofdletter: Dewi kon haar taak niet doen zonder hulp, dus veel last. Het werk is één regel (kleine letters, zoals D1.24). Linksboven: doen."
+Vóór elke klik zeg ik: "Waar komt deze? Wijs met je vinger het vak aan." Dan klik ik: de opmerking staat op het bord.
+Bij klik 1 zeg ik hardop: "Melk met hoofdletter: Dewi kon haar taak niet doen zonder hulp, dus veel last. Het werk is één regel (kleine letters, zoals D1.24). Linksboven: doen."
 Klik 4: "Een zoekfunctie: Dewi zou er blij mee zijn, maar het is een uur werk. Rechtsboven: plannen. Is het echt nodig, of kan het kleiner?"
-Klik 5 en 6: weinig last. Menu in kleur is leuk, maar niet nu. Bestellijst mailen: veel werk en weinig last: laten.
-Zeg: "Wat de hoofdtaak blokkeert, gaat altijd eerst, ook als het werk groot is. En 'laten' is een keuze, geen mislukking."
+Klik 5 en 6: weinig last. Menu in kleur is leuk, maar niet nu. Bestellijst mailen: veel werk en weinig last, dus laten.
+Ik zeg: "Wat de hoofdtaak blokkeert, gaat altijd eerst, ook als het werk groot is. En 'laten' is een keuze, geen mislukking."
 Wat er niet bij komt: geen punten of formule, geen planning. Dat is P.8.
 -->
 
@@ -238,7 +238,7 @@ Wat er niet bij komt: geen punten of formule, geen planning. Dat is P.8.
 clicks: 1
 ---
 
-# De knop heet q, Dewi zocht Sluiten. Waar hoort dit?
+# De knop heet q en Dewi zocht Sluiten. Waar hoort dit?
 
 <Keuze :opties="['Doen', 'Plannen', 'Als er tijd is', 'Laten']" :goed="2" />
 
@@ -246,9 +246,9 @@ clicks: 1
 CONTROLE 3 (0:31 tot 0:32). Wisbordjes, tegelijk omhoog.
 De gegevens: Dewi zocht even en vond de knop na een paar seconden, zonder hulp. Het werk is twee minuten (de tekst van de knop veranderen).
 Goed is C: weinig last (ze vond hem toch), weinig werk. Als er tijd is.
-Wie A kiest: ziet de hoeveelheid werk goed, maar overschat de last. Vraag: "Kon Dewi haar taak doen?" Ja.
-Wie B of D kiest, schat het werk te hoog in: de tekst van een knop veranderen is twee minuten. Terug naar slide 14: eerst last, dan werk.
-Minder dan 80% goed: nog twee opmerkingen uit de formulieren van de leerlingen zelf op het bord zetten.
+Wie A kiest, ziet de hoeveelheid werk goed, maar overschat de last. Ik vraag: "Kon Dewi haar taak doen?" Ja.
+Wie B of D kiest, schat het werk te hoog in: de tekst van een knop veranderen is twee minuten. Dan ga ik terug naar slide 14: eerst last, dan werk.
+Heeft minder dan 80% het goed, dan zet ik nog twee opmerkingen uit de formulieren van de leerlingen zelf op het bord.
 -->
 
 ---
@@ -264,31 +264,31 @@ Minder dan 80% goed: nog twee opmerkingen uit de formulieren van de leerlingen z
 
 <!--
 ZELFSTANDIG WERKEN (0:32 tot 0:45). Werkblad deel B en C. De groep werkt samen aan één lijst; elke leerling heeft een eigen formulier van de ander in handen.
-Ik zeg de zes punten: wat (deel B en C), hoe (in de groep, last en werk eerst alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik teken mijlpaal 7 af; wat niet af komt, is huiswerk) en klaar (de gekozen opmerkingen omzetten in taken, zonder te bouwen).
+Ik zeg de zes punten: wat (deel B en C), hoe (in de groep, last en werk eerst alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik teken mijlpaal 7 af; wat niet af is, is huiswerk) en klaar (de gekozen opmerkingen omzetten in taken, zonder te bouwen).
 Wie bij controle 3 fout had, werkt eerst met mij aan stap 1. Ik vraag "Hoe bepaal je dat dit last 3 is?" en "Hoe controleer je dat dit in één les past?".
-Stap 1 (3 min): schrijf alle opmerkingen op de lijst, ook die van de echte gebruiker en die uit de eerdere lessen die nog open staan. Geen dubbele.
-Stap 2 (4 min): last 1, 2 of 3; werk klein, middel of groot. Eerst alleen, dan vergelijken.
-Stap 3 (3 min): kies drie tot vijf. Schrijf bij elke keuze waarom. Kies minstens één opmerking om te laten, met reden.
-Stap 4 (3 min): ik kom langs en teken de mijlpaal af: de lijst is compleet, er is een keuze met reden, en elk lid van de groep kan zeggen welke opmerking het meeste opleverde.
+Stap 1 (drie minuten): schrijf alle opmerkingen op de lijst, ook die van de echte gebruiker en die uit de eerdere lessen die nog open staan. Geen dubbele.
+Stap 2 (vier minuten): last 1, 2 of 3; werk klein, middel of groot. Eerst alleen, dan vergelijken.
+Stap 3 (drie minuten): kies drie tot vijf. Schrijf bij elke keuze waarom. Kies minstens één opmerking om te laten, met reden.
+Stap 4 (drie minuten): ik kom langs en teken de mijlpaal af: de lijst is compleet, er is een keuze met reden, en elk lid van de groep kan zeggen welke opmerking het meeste opleverde.
 Ik loop eerst langs groepen die bij de controle twijfelden.
-Vraag bij elke groep: "Welke opmerking is van de gebruiker, en welke van de klas? Waar verschillen ze?"
+Bij elke groep vraag ik: "Welke opmerking is van de gebruiker, en welke van de klas? Waar verschillen ze?"
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Wat doet de maker? Waarom?
-2. Eén haakmoment in drie delen
+2. Schrijf één haakmoment in drie delen
 3. Welke opmerking pak je eerst? Waarom?
 4. Wat snap je nog niet?
 
 <!--
-EXIT-TICKET (0:45 tot 0:49). Na de les noteer ik per antwoord het percentage. Eerst feedbacklijst bewaren en delen met je groep (vastleggen en delen, zoals bij P.4 en P.5). Dan op een briefje, alleen, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:45 tot 0:49). Na de les noteer ik per antwoord het percentage. Eerst bewaren de leerlingen de feedbacklijst en delen ze die met de groep (vastleggen en delen, zoals bij P.4 en P.5). Dan schrijft iedereen alleen op een briefje met naam en levert het in bij de deur.
 1) De maker zwijgt, laat de gebruiker bedienen, noteert haakmomenten en helpt pas na een minuut. Doel 1.
 2) Waar, wat ik merkte, voorstel. Doel 2.
 3) Een opmerking met veel last en weinig werk; of een die de hoofdtaak blokkeert. Doel 3.
-Huiswerk: de lijst afmaken, de beoordeling van je groepsgenoten invullen (deel E, 5 minuten) en je logboek. Samen havo ongeveer 15 tot 18 minuten, vwo ongeveer 28 minuten, met een korte tekst over wat de echte gebruiker zag dat de klas niet zag.
+Huiswerk: de lijst afmaken, de beoordeling van je groepsgenoten invullen (deel E, vijf minuten) en je logboek. In totaal ongeveer vijftien tot achttien minuten voor havo en ongeveer achtentwintig minuten voor vwo, met een korte tekst over wat de echte gebruiker zag dat de klas niet zag.
 -->
 
 ---

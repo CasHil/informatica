@@ -78,14 +78,14 @@ clicks: 3
   :kaarten="[
     { titel: 'Leerling', vanaf: 1, rijen: [{ k: 'naam', w: 'Noor', id: 'a', nodig: false }] },
     { titel: 'Fiets', vanaf: 1, rijen: [{ k: 'nummer', w: '14', id: 'c' }, { k: 'band', w: 'lek', id: 'e', nodig: false }] },
-    { titel: 'Uitlening', vanaf: 2, rijen: [{ k: 'weg om', w: '8:15', id: 'b' }, { k: 'terug om', w: '16:40', id: 'd' }, { k: 'wie', w: 'Noor', nodig: false }, { k: 'welke fiets', w: '14' }] },
+    { titel: 'Uitlening', vanaf: 2, rijen: [{ k: 'mee om', w: '8:15', id: 'b' }, { k: 'terug om', w: '16:40', id: 'd' }, { k: 'wie', w: 'Noor', nodig: false }, { k: 'welke fiets', w: '14' }] },
   ]"
   :nodigAt="3" doel="Welke fietsen zijn nu uit?" />
 
 <!--
 ONTDEKKEN (0:09 tot 0:11). Eerst vraag ik wat de tweetallen hebben. Daarna klik ik.
 De klas let op: bij welke kaart komen 8:15 en 16:40 terecht, en klopt dat met mijn antwoord? Een leerling verklaart: 8:15 hoort bij het lenen, niet bij Noor of de fiets.
-Klik 1: Noor en de fiets krijgen een kaart. Drie gegevens passen. Twee blijven stippellijn: 8:15 en 16:40.
+Klik 1: Noor en de fiets krijgen een kaart. Drie gegevens passen. Twee houden een stippellijn: 8:15 en 16:40.
 Vraag voor klik 2: "Bij wie hoort 8:15? Bij Noor? Bij de fiets?" Het hoort bij geen van beide. Het hoort bij het lenen zelf.
 Klik 2: er komt een derde kaart: de uitlening. Die heeft zelf gegevens, en wijst naar Noor en naar fiets 14.
 Klik 3: het doel verandert wat je nodig hebt. Voor "Welke fietsen zijn nu uit?" zijn de tijden en het fietsnummer nodig. Het grijze kan blijven liggen.
@@ -121,8 +121,8 @@ clicks: 3
 <!--
 DOELEN (0:12 tot 0:13). De doelen komen na de ontdekking: de leerlingen hebben net zelf drie dingen gevonden.
 Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria voor het exit-ticket.
-Waarom dit ertoe doet: voordat je een programma of database bouwt, moet je weten wat er bijgehouden moet worden. Wie dingen mist, mist later gegevens.
-In de context van een echte situatie (school, bibliotheek, sportclub) werk je met wat daar echt gebeurt, niet met wat handig is voor jouw programma.
+Waarom dit ertoe doet: voordat je een programma of database bouwt, moet je weten wat er bijgehouden moet worden. Wie een ding vergeet, mist later gegevens.
+Bij een echte situatie (school, bibliotheek, sportclub) werk je met wat daar echt gebeurt, niet met wat handig is voor jouw programma.
 Elk doel komt terug in een controle en in het exit-ticket.
 -->
 
@@ -130,7 +130,7 @@ Elk doel komt terug in een controle en in het exit-ticket.
 clicks: 1
 ---
 
-# Zoek eerst: wie of wat komt er voor?
+# Zoek eerst: welke dingen staan er in de tekst?
 
 <SituatieKaarten
   tekst="Daan leent boek 207 uit de schoolbieb op maandag. Hij moet het vrijdag inleveren. De kaft is gescheurd."
@@ -265,7 +265,7 @@ clicks: 2
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:35). Werkblad opdracht 2. Het antwoord staat verborgen tot de klik.
-Ik doe stap 1 voor: "Wie of wat komt voor? Yara, zaal 2, en de reservering."
+Ik doe stap 1 voor: "Welke dingen staan erin? Yara, zaal 2 en de reservering."
 Wij doen stap 2: de klas zegt bij elk gegeven bij welk ding het hoort. Het bedrag? Bij de reservering.
 Jij doet stap 3 alleen: welke gegevens heb je nodig voor het doel "Welke zalen zijn vrijdag om 14:00 bezet?". Wisbordje: schrijf twee gegevens. Tegelijk omhoog.
 Klik 1: de drie kaarten. Klik 2: het doel en de gedimde gegevens. Goed: zaalnummer en "vrijdag 14:00".
@@ -277,8 +277,8 @@ Minder dan 80% goed: eerst opdracht 2c samen, daarna pas zelfstandig.
 # Nu jij: werk alleen verder
 
 - Havo: 3 en 4. Vwo: 3 en 5.
-- Alleen; eerste twee minuten zonder hulp
-- Hulp: kaart, buur, docent
+- Alleen, de eerste twee minuten zonder hulp
+- Hulp: eerst kaart, dan buur, dan ik
 - Klaar? Opdracht 6. De rest is huiswerk
 
 <Timer :minuten="11" />
@@ -296,7 +296,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat niet af 
 
 1. Wat is bij het lenen van een boek de gebeurtenis, en welk gegeven hoort erbij?
 2. Waar hoort "kaft gescheurd" bij: leerling, boek of uitlening?
-3. Doel: weten wie te laat is. Noem één gegeven dat je nodig hebt en dat de tekst niet geeft.
+3. Het doel is weten wie te laat is. Welk gegeven heb je nodig dat niet in de tekst staat?
 
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Doelen 1, 2 en 3.

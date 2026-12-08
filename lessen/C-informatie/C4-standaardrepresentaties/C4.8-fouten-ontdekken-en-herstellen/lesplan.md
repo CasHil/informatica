@@ -10,9 +10,9 @@
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | C4.7 Compressie: kleiner zonder verlies, en met |
 | **Volgende les** | C5.1 Tabellen en hun verbanden |
-| **Voorkennis** | bit, byte en `2 ** n` (C4.1), een letter als nummer in een byte, bijvoorbeeld A is 65 (C4.4), de vraag "wat als er een bit omvalt?" waarmee C4.7 sluit |
+| **Voorkennis** | bit, byte en `2 ** n` (C4.1), een letter als nummer in een byte, bijvoorbeeld A is 65 (C4.4), de vraag "wat als er een bit omklapt?" waarmee C4.7 sluit |
 
-Aanname over de buren: ik neem aan dat C4.4 de ASCII-code laat zien met A is 65, en dat C4.7 eindigt met de vraag "wat als er een bit omvalt?" (zo staat het op de laatste slide van C4.7). Ik neem aan dat C5.1 niets van deze les nodig heeft; ik geef C5.1 geen slot in deze les. Wat de les niet behandelt: de Hamming-code (alleen het idee dat het kan, en de kosten in vwo-opdracht 5), CRC en hashes, controlegetallen met modulo 11 (zoals het oude ISBN-10), en het bankrekening- of burgerservicenummer. Alle nummers in deze les zijn verzonnen, behalve het voorbeeld-ISBN in vwo-opdracht 4c (uit de officiële rekenvoorbeelden, zie Materiaal).
+Aanname over de buren: ik neem aan dat C4.4 de ASCII-code laat zien met A is 65, en dat C4.7 eindigt met de vraag "wat als er een bit omklapt?" (zo staat het op de laatste slide van C4.7). Ik neem aan dat C5.1 niets van deze les nodig heeft; ik geef C5.1 geen slot in deze les. Wat de les niet behandelt: de Hamming-code (alleen het idee dat het kan, en de kosten in vwo-opdracht 5), CRC en hashes, controlegetallen met modulo 11 (zoals het oude ISBN-10), en het bankrekening- of burgerservicenummer. Alle nummers in deze les zijn verzonnen, behalve het voorbeeld-ISBN in vwo-opdracht 4c (uit de officiële rekenvoorbeelden, zie Materiaal).
 
 ## Leerdoelen
 
@@ -54,7 +54,7 @@ Loopt de les uit: laat slide 14 (de voorspelling over de kassa) vervallen en ga 
 
 ## Voorkennis activeren
 
-**Slide 2, 3 minuten.** Eén ophaalvraag: een bit valt om in de letter A (01000001), het tweede bit van rechts. Welke letter wordt het? Iedereen rekent, schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
+**Slide 2, 3 minuten.** Eén ophaalvraag: een bit klapt om in de letter A (01000001), het tweede bit van rechts. Welke letter wordt het? Iedereen rekent, schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
 
 - Goed antwoord: C. 01000011 is 64 + 2 + 1 is 67, en 67 is C.
 - Wie B kiest, telt gewoon 1 bij 65 op en ziet niet dat 66 (01000010) twee bits is die veranderen.
@@ -117,7 +117,7 @@ Zes controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt te
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | Welke bitrij heeft een even aantal enen? (10110010, 01101011, 10011011, 11100011) | A (10110010, vier enen) | 1 | Nog één rij op het bord, 0110100, de klas zegt welk bit erbij moet |
-| 2 | 10 | Twee bits vallen om. Merkt de ontvanger het? | B (nee, het aantal blijft even) | 1 | Slide 8, klik 4 en 5, een leerling kiest welke twee bits kantelen |
+| 2 | 10 | Twee bits klappen om. Merkt de ontvanger het? | B (nee, het aantal blijft even) | 1 | Slide 8, klik 4 en 5, een leerling kiest welke twee bits kantelen |
 | 3 | 12 | Rij 2 en kolom 4 zijn oneven. Welke kaart is fout? | D (rij 2, kolom 4) | 2 | Slide 11 nog een keer, de klas wijst het kruispunt aan |
 | 4 | 13 | Twee kaarten in verschillende rijen en kolommen draaien om. Wat zie je? | C (twee oneven rijen en twee oneven kolommen) | 2 | Twee kaarten omdraaien op slide 4 en de totalen tonen |
 | 5 | 16 | Controlegetal van 200123456789 | D (3) | 3 | Samen de producten uitschrijven, dan de som |

@@ -148,9 +148,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Opschrijven: dictionary van lijsten en matrix
-- Kiezen: vakjes tellen, kleinste opslag nemen
-- Doorlopen: volgorde breedte eerst opschrijven
+- Een graaf opschrijven als dictionary of matrix
+- De opslag kiezen door vakjes te tellen
+- Een graaf breedte eerst doorlopen
 
 </Stagger>
 
@@ -236,7 +236,7 @@ Minder dan 80% goed: tel samen de enen in de rij van Sam, Noor en Daan (2 + 3 + 
 clicks: 3
 ---
 
-# Elke opslag is snel in iets anders
+# Elke opslag is voor iets anders snel
 
 | Vraag | Dictionary van lijsten | Matrix |
 | --- | --- | --- |
@@ -281,9 +281,9 @@ Sam vertelt het door. In elke ronde vertelt iedereen die het weet het aan al zij
 
 <!--
 ONTDEKKEN 2 (0:22 tot 0:25). Eerst voorspellen, dan kijken. De klas schrijft op het wisbordje in welke ronde Tim het hoort, ik tel de antwoorden. Daarna klikken.
-Zeg waarop de klas let: in welke ronde elke persoon het hoort, en wie het eerst hoort.
+Ik zeg waarop de klas moet letten: in welke ronde elke persoon het hoort, en wie het eerst hoort.
 Klik 1 (ronde 1): Noor en Daan. Klik 2: Yara en Mees (Mees hoort het van Noor en van Daan, in dezelfde ronde). Klik 3: Lieke. Klik 4: Tim.
-Goed: ronde 4. Vraag door: "Wie hoort het eerst, de buren of de buren van de buren?" De buren. Het geheim gaat in lagen naar buiten.
+Goed: ronde 4. Vraag door: "Wie hoort het eerst, de buren of de buren van de buren?" De buren. Het geheim verspreidt zich laag na laag.
 Een leerling verklaart wat het getal bij een knoop betekent: het aantal kanten tussen Sam en die persoon.
 Let op: dit is de kortste route in aantal kanten. Met gewichten (B1.9) heb je Dijkstra nodig; hier telt elke kant even zwaar.
 Vraag: "Hoe zou een computer dit bijhouden? Hij kan maar één knoop tegelijk doen." Dat is de volgende slide.
@@ -293,7 +293,7 @@ Vraag: "Hoe zou een computer dit bijhouden? Hij kan maar één knoop tegelijk do
 clicks: 7
 ---
 
-# Een wachtrij bewaart wie nog aan de beurt komt
+# In de wachtrij staat wie nog aan de beurt komt
 
 <GraafSpoor />
 
@@ -302,10 +302,10 @@ VOORDOEN, hardop denken (0:25 tot 0:29). Eén klik per knoop die uit de wachtrij
 Begin (klik 0): "Ik begin bij Sam. Hij gaat in de wachtrij en op de lijst bezocht. Bezocht is mijn geheugen: wie ik al gezien heb."
 Klik 1: "Sam komt eruit. Buren: Noor en Daan. Allebei nieuw, dus achteraan in de rij en op bezocht. Dat zijn de mensen van ronde 1."
 Klik 2: "Noor is de eerste in de rij. Buren: Sam, Yara, Mees. Sam staat al bij bezocht, dus die sla ik over. Yara en Mees zijn nieuw."
-Klik 3: "Daan. Buren: Sam en Mees. Mees heb ik net al gezien, via Noor. Niemand nieuw." Dit is de reden voor bezocht: zonder dat zou Mees twee keer in de rij komen.
+Klik 3: "Daan. Buren: Sam en Mees. Mees heb ik net al gezien, via Noor. Niemand nieuw." Daarom hebben we bezocht nodig: zonder die lijst zou Mees twee keer in de rij komen.
 Klik 4: "Yara. Noor is al geweest, Lieke is nieuw." Klik 5: "Mees. Noor, Daan en Lieke heb ik al." Klik 6: "Lieke. Tim is nieuw." Klik 7: "Tim. Geen nieuwe buren. De wachtrij is leeg, klaar."
-Zeg aan het eind: de volgorde waarin ze uit de rij komen is de volgorde van de rondes. Daarom heet dit breedte eerst: je gaat eerst de breedte in, laag na laag.
-Benoem expliciet: nieuwe buren komen achteraan. Wie het eerst in de rij kwam, gaat het eerst eruit.
+Aan het eind zeg ik: de volgorde waarin ze uit de rij komen, is de volgorde van de rondes. Daarom heet dit breedte eerst: je werkt eerst de hele laag af voordat je een laag verder gaat.
+Ik benoem expliciet dat nieuwe buren achteraan komen. Wie het eerst in de rij kwam, gaat het eerst eruit.
 Vraagt een leerling naar de kosten van pop(0) (B2.2: n stappen): klopt, bij een grote graaf bouw je de wachtrij anders (keten met kop en staart, of deque). Bij zeven knopen merk je het niet.
 -->
 
@@ -315,7 +315,7 @@ clicks: 1
 
 # Na Sam en Noor: wie staat in de wachtrij?
 
-Voorste eerst.
+Noem de voorste als eerste.
 
 <Keuze :opties="['Yara, Mees, Daan', 'Daan, Yara, Mees', 'Noor, Daan, Yara', 'Daan, Mees, Yara']" :goed="1" />
 
@@ -368,7 +368,7 @@ Minder dan 80% goed: nog één keer samen vanaf Tim, regel voor regel, voor het 
 # Nu jij: werk alleen verder op het werkblad
 
 - Opdracht 2, 4a, 4b; vwo ook 3c
-- Alleen; de eerste twee minuten geen hulp
+- De eerste twee minuten werk je alleen
 - Vast? Hulpkaart, dan buur, dan ik
 - Klaar? Opdracht 7
 

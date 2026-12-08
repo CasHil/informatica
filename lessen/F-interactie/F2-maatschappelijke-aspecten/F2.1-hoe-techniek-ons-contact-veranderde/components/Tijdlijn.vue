@@ -39,7 +39,7 @@ const door = [2, 4, 0, 3, 1, 5]
 const rijen = [
   { naam: 'Snelheid', woorden: ['dagen', 'uren', 'seconden'] },
   { naam: 'Bereik', woorden: ['één huis', 'één persoon', 'een groep'] },
-  { naam: 'Blijvendheid', woorden: ['niets', 'bij jullie', 'ook bij bedrijf'] },
+  { naam: 'Blijvendheid', woorden: ['niets', 'bij jullie', 'ook bij een bedrijf'] },
 ]
 
 const { $clicks } = useSlideContext()

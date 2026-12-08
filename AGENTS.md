@@ -91,4 +91,4 @@ Every `lesplan.md` header has a row `| **Gemaakt door** | gebouwd: <model>; nage
 
 ## Agent briefs
 
-`briefs/` holds the briefs used for agent rounds over many lessons: `taal.md` (strict Dutch copy edit, Onze Taal) and `didactiek.md` (bring a lesson in line with the "Didactiekronde" in `lesmodel.md`). `didactiek-groepen.txt` lists the lesson groups of that round, one agent per line.
+`briefs/` holds the briefs used for agent rounds over many lessons: `taal.md` (strict Dutch copy edit, Onze Taal), `natuurlijk-nederlands.md` (checklist and brief for slides that read like natural spoken Dutch, with sources) and `didactiek.md` (bring a lesson in line with the "Didactiekronde" in `lesmodel.md`). `didactiek-groepen.txt` lists the lesson groups of that round, one agent per line.

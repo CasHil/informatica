@@ -15,7 +15,7 @@ Negatieve getallen en kommagetallen
 <!--
 Les C4.3. Vorige les: hexadecimaal (C4.2). Volgende les: tekst, van ASCII tot Unicode (C4.4).
 Klaarleggen: wisbordjes en stiften, werkblad C4.3 (één per leerling), exit-tickets. Computers met Python (bijvoorbeeld Thonny) alleen voor opdracht 7, dat is huiswerk.
-Dit is een volle les met twee delen: negatieve getallen (tot 0:23) en kommagetallen (daarna). Houd de tijd in de gaten: als je achterloopt, zie het lesplan (Lesverloop) voor wat vervalt.
+Dit is een volle les met twee delen: negatieve getallen (tot 0:23) en kommagetallen (daarna). Ik houd de tijd in de gaten. Loop ik achter, dan staat in het lesplan (Lesverloop) wat vervalt.
 -->
 
 ---
@@ -75,9 +75,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Omzetten: bytes met min-teken, beide kanten
-- Uitleggen: waarom kommagetallen niet kloppen
-- Vergelijken: kies de veilige vergelijking
+- Omzetten tussen bytes en negatieve getallen
+- Uitleggen: waarom kommagetallen afwijken
+- Vergelijken: kommagetallen op een veilige manier
 
 </Stagger>
 
@@ -179,7 +179,7 @@ Opdracht 1. Bij 1c schrijf je op je wisbordje.
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 3 (0:20 tot 0:23). Werkblad opdracht 1.
-1a (11111110): ik doe het op het bord, de klas zegt voor: -128 + 64 + 32 + 16 + 8 + 4 + 2 = -2. 1b (10110000): in tweetallen: -128 + 32 + 16 = -80. 1c (-20): alleen, dan wisbordje omhoog, dan klikken: 11101100.
+1a (11111110): ik doe het op het bord, de klas zegt het mee: -128 + 64 + 32 + 16 + 8 + 4 + 2 = -2. 1b (10110000): in tweetallen: -128 + 32 + 16 = -80. 1c (-20): alleen, dan wisbordje omhoog, dan klikken: 11101100.
 Wie 11101011 schrijft, vergeet de 1 erbij te tellen. Wie 10010100 schrijft, zet alleen een min-bit voor 20 (00010100 met 1 vooraan). Wie 00010100 schrijft, vergeet het min-teken.
 Minder dan 80% goed: nog één voorbeeld op het bord, -9 (00001001, 11110110, 11110111), en maak het zelfstandig werken korter: opdracht 1 en 2 alleen.
 -->
@@ -372,9 +372,9 @@ Klaar? Opdracht 8, of 7 thuis. Ik kijk mee.
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:46). Alleen starten als controle 3, 4 en 5 goed gingen.
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 3, 4 en 5 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 8, of 7 thuis).
-Wie bij controle 3, 4 of 5 onder de balk bleef, werkt eerst met mij aan opdracht 2a. Daarna loop ik rond en kijk ik eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Wie bij controle 3, 4 of 5 onder de 80% bleef, werkt eerst met mij aan opdracht 2a. Daarna loop ik rond en kijk ik eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 7 (Python) is huiswerk. Computer opstarten kost te veel van deze elf minuten.
 -->
 

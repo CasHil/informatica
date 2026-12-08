@@ -35,7 +35,7 @@ const namen = [
       <li :class="{ 'is-aan': stap >= 1 }"><b>rood</b> licht</li>
       <li :class="{ 'is-aan': stap >= 2 }"><b>rood + groen</b> = geel</li>
       <li :class="{ 'is-aan': stap >= 3 }"><b>alle drie</b> = wit</li>
-      <li :class="{ 'is-aan': stap >= 4 }"><b>niets</b> = zwart</li>
+      <li :class="{ 'is-aan': stap >= 4 }"><b>geen licht</b> = zwart</li>
     </ul>
   </div>
 </template>

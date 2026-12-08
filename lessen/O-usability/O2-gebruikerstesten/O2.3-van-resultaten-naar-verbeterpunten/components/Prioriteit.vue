@@ -40,7 +40,7 @@ const problemen = [
   { l: 'C', naam: 'Reserveren geeft geen teken', wie: [0, 3], ernst: 2 },
   { l: 'D', naam: 'Kleur is lelijk', wie: [1], ernst: 1 },
   { l: 'E', naam: 'Afzeggen zonder vraag vooraf', wie: [4], ernst: 4 },
-  { l: 'F', naam: 'Tabblad Mijn leningen valt weg', wie: [0, 1, 2, 3, 4], ernst: 1 },
+  { l: 'F', naam: 'Tabblad Mijn leningen valt niet op', wie: [0, 1, 2, 3, 4], ernst: 1 },
 ].map((p) => ({ ...p, score: p.ernst * p.wie.length }))
 
 // Volgorde op score, bij gelijke score gaat de ernst voor (zoals in P.10).

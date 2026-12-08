@@ -60,13 +60,13 @@ Veelgemaakte fouten: bij stap 3 teller 3 invullen onder "na uitvoeren" (de spron
 
 **c.** (T1) 10 + 5 - 3 = 12. Dus `A: 12 teller: 5` en daaronder `12`.
 
-**d.** (I) Zonder `teller = teller + 1` blijft de teller op 0 staan. De machine haalt steeds cel 0 op (LAAD 8) en komt nooit bij STOP. Het programma stopt niet en drukt niets af (stop het met de rode knop). Dit is hetzelfde als een leerling die in het spel vergeet de teller een verder te zetten.
+**d.** (I) Zonder `teller = teller + 1` blijft de teller op 0 staan. De machine haalt steeds cel 0 op (LAAD 8) en komt nooit bij STOP. Het programma stopt niet en drukt niets af (stop het met de rode knop). Dit is hetzelfde als een leerling die in het spel vergeet de teller één verder te zetten.
 
 Python 3.11 of nieuwer is voor dit programma niet nodig; elke Python 3 werkt.
 
 ## Exit-ticket
 
-1. (R) Doel 1. Ophalen, decoderen, uitvoeren. De teller wijst naar de cel met de volgende opdracht en gaat bij het ophalen een verder. Veelgemaakte fouten: de stappen in een andere volgorde, of "de teller telt de uitkomst".
+1. (R) Doel 1. Ophalen, decoderen, uitvoeren. De teller wijst naar de cel met de volgende opdracht en gaat bij het ophalen één verder. Veelgemaakte fouten: de stappen in een andere volgorde, of "de teller telt de uitkomst".
 2. (T1) Doel 2. LAAD 5: A wordt 4; TEL 5: A wordt 8; BEWAAR 6: cel 6 wordt 8. Antwoord: 8. Veelgemaakte fouten: 4 (de TEL vergeten), 9 (4 + 5, het adres als getal).
 3. (T1) Doel 3. De teller wordt 7: de volgende opdracht wordt opgehaald uit cel 7, niet uit de volgende cel. Veelgemaakte fout: "de machine gaat naar de volgende cel" (de sprong vergeten).
 4. Vrij.

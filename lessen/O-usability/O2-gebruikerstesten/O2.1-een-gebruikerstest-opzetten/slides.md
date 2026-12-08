@@ -28,11 +28,11 @@ Zoals in P.10: wat je ziet en hoort, zonder oordeel.
 <Keuze :opties="['Ria vindt de knop onduidelijk', 'Ria wacht tien seconden en tikt op Terug', 'De knop is te klein', 'Ria is niet handig']" :goed="1" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit P.10 (of uit de test van het eindproject). Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit P.10 (of uit de test van het eindproject). Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed: B. Het is te zien en te tellen. A is wat de notulist denkt dat Ria denkt, C is een mening over het product, D is een oordeel over de tester.
-Vervolgvraag, nog zonder antwoord: "Maar wat zei je tegen de tester voor de test begon, en waarom?" Laat het hangen. Vandaag gaat het over alles wat vóór de eerste tik gebeurt.
-Tweede vraag mondeling, uit F3.2 (een eerdere unit): "Een tester van 15 doet mee. Wie moet er dan ook toestemming geven?" Goed: een ouder of verzorger (onder de 16). Naamstokje, minstens drie seconden wachten, een tweede leerling herhaalt het in eigen woorden.
-Brug uit O1.4: regels en getallen zeggen wat een ontwerp zou moeten kunnen; of echte mensen het kunnen, zie je pas als je het ze laat doen. Ging O1.4 exit-ticket vraag 2 slecht: zet nu één contrastvraag op het bord (#888888 op wit, 3,54 : 1: haalt gewone tekst 4,5 : 1? Nee). Dat kost 1 minuut van het zelfstandig werken.
+Vervolgvraag, nog zonder antwoord: "Maar wat zei je tegen de tester voordat de test begon, en waarom?" Ik laat het hangen. Vandaag gaat het over alles wat vóór de eerste tik gebeurt.
+Tweede vraag mondeling, uit F3.2 (een eerdere unit): "Een tester van 15 doet mee. Wie moet er dan ook toestemming geven?" Goed: een ouder of verzorger (onder de 16). Ik gebruik het naamstokje, wacht minstens drie seconden en laat een tweede leerling het in eigen woorden herhalen.
+Brug uit O1.4: regels en getallen zeggen wat een ontwerp zou moeten kunnen; of echte mensen het kunnen, zie je pas als je het ze laat doen. Ging vraag 2 van het exit-ticket van O1.4 slecht, dan zet ik nu één contrastvraag op het bord (#888888 op wit, 3,54 : 1: haalt gewone tekst 4,5 : 1? Nee). Dat kost 1 minuut van het zelfstandig werken.
 -->
 
 ---
@@ -45,8 +45,8 @@ Brug uit O1.4: regels en getallen zeggen wat een ontwerp zou moeten kunnen; of e
 - O2.4: twee versies vergelijken (vwo)
 
 <!--
-OVERZICHT (binnen de eerste drie minuten, een halve minuut). Ik klik niet. De voorstructurering van de unit: wat levert hij op en hoe hangen de lessen samen.
-Zeg: "Aan het eind van deze unit kun je een interface evalueren met een test. Eerst plan je de test, dan kijk je en meet je, dan maak je er verbeterpunten van. Vwo vergelijkt daarna twee versies."
+OVERZICHT (binnen de eerste drie minuten, een halve minuut). Ik klik niet. Dit is de voorstructurering van de unit: wat levert hij op en hoe hangen de lessen samen?
+Ik zeg: "Aan het eind van deze unit kun je een interface evalueren met een test. Eerst plan je de test, dan kijk je en meet je, dan maak je er verbeterpunten van. Vwo vergelijkt daarna twee versies."
 -->
 
 ---
@@ -59,12 +59,12 @@ clicks: 2
 
 <!--
 ONTDEKKEN (0:03 tot 0:09). Dit is de app van een bibliotheek, Leesplein. De zes testers zijn verzonnen.
-Klik 0: laat de app zien. Vertel: een boek houd je vast om het te komen ophalen, dat doe je met de knop Houd vast.
-Klik 1: taak A. Voor de klik: "Hoeveel van de zes slagen?" Wisbordje, omhoog. Uitkomst: 6 van 6.
-Klik 2: taak B, dezelfde app. Voor de klik: opnieuw schrijven. Uitkomst: 2 van 6. Laat de leerlingen zeggen waarom: Noor en Mees tikten op Leen af, Daan zocht bij Mijn boeken.
+Klik 0: ik laat de app zien en vertel: een boek houd je vast om het te komen ophalen, dat doe je met de knop Houd vast.
+Klik 1: taak A. Vóór de klik: "Hoeveel van de zes slagen?" Wisbordje, omhoog. Uitkomst: 6 van 6.
+Klik 2: taak B, dezelfde app. Vóór de klik schrijft de klas opnieuw. Uitkomst: 2 van 6. De leerlingen zeggen waarom: Noor en Mees tikten op Leen af, Daan zocht bij Mijn boeken.
 Vragen die helpen: "Welke taak vertelt je iets over de app?" "Wat stond er in taak A dat de tester hielp?" (de naam van de knop).
 De klas voorspelt, en let op wat taak A bevat dat taak B niet heeft. Na taak B verklaart een leerling het verschil.
-Zeg nog niet "scenario" of "onderzoeksvraag". Eerst zelf laten merken: wat je vraagt, bepaalt wat je vindt.
+Ik zeg nog niet "scenario" of "onderzoeksvraag". Eerst zelf laten merken: wat je vraagt, bepaalt wat je vindt.
 -->
 
 ---
@@ -111,7 +111,7 @@ clicks: 3
 ]" />
 
 <!--
-UITLEG stap 1 (0:11 tot 0:13). Eén nieuw idee: het scenario. Klik per rij en vraag eerst: "Wat staat in taak B dat niet in taak A staat?"
+UITLEG stap 1 (0:11 tot 0:13). Eén nieuw idee: het scenario. Bij elke rij vraag ik eerst: "Wat staat in taak B dat niet in taak A staat?"
 De derde rij is de kern: gebruik niet de woorden van het scherm, anders zeg je waar de knop zit en test je alleen of de tester kan lezen.
 Het scenario in één zin: "Je wilt [doel], want [situatie]. Regel dat."
 Er komt bewust niet bij: meerdere taken, de volgorde van taken en de tijd die ze duren (komt in O2.2).
@@ -126,10 +126,10 @@ clicks: 1
 <Keuze :opties="['Open het menu en kies Mijn boeken.', 'Zoek de pagina Mijn boeken.', 'Je bent je pas kwijt. Zorg dat er een nieuwe komt.', 'Test of de knop Pas aanvragen werkt.']" :goed="2" />
 
 <!--
-CONTROLE 1 (0:13 tot 0:14). Doel 1. Wisbordjes, tegelijk omhoog, dan klikken.
+CONTROLE 1 (0:13 tot 0:14). Doel 1. Wisbordjes, tegelijk omhoog, en dan pas klik ik.
 Goed: C. Een doel in een situatie, zonder woorden van het scherm.
-Wie A kiest: dat is een aanwijzing, een stap voor stap. Wie B kiest: dit noemt de pagina bij naam. Wie D kiest: dit is een vraag aan het product, geen taak voor een mens.
-Minder dan 80% goed: slide 7, derde rij, samen nalopen met taak A van slide 4.
+Wie A kiest: dat is een aanwijzing, een stappenplan. Wie B kiest: dit noemt de pagina bij naam. Wie D kiest: dit is een vraag aan het product, geen taak voor een mens.
+Heeft minder dan 80% het goed, dan lopen we slide 7, derde rij, samen na met taak A van slide 4.
 -->
 
 ---
@@ -141,9 +141,9 @@ clicks: 3
 <VraagTrap />
 
 <!--
-UITLEG stap 2 (0:14 tot 0:17). Eén nieuw idee: de testvraag met criterium. Klik 0: "Is de app goed?" Vraag: "Hoe zie je dat het ja is? Wat is goed?" Er komt geen antwoord, dat is het punt.
+UITLEG stap 2 (0:14 tot 0:17). Eén nieuw idee: de testvraag met criterium. Klik 0: "Is de app goed?" Vraag: "Hoe zie je dat het ja is? Wat is goed?" Er komt geen goed antwoord, en dat is het punt.
 Klik 1: wie en welke taak. Klik 2: wanneer is het gelukt: binnen 2 minuten. Klik 3: hoeveel: 4 van de 5 testers.
-Zeg: "Een vraag die je met een test kunt beantwoorden, heeft een plek waar je 'ja' of 'nee' kunt zetten, vooraf." Dat heet een succescriterium.
+Ik zeg: "Een vraag die je met een test kunt beantwoorden, heeft vooraf een grens waarbij het 'ja' of 'nee' wordt." Dat heet een succescriterium.
 Er komt bewust niet bij: wat je meet en hoe (tijd, fouten, vragenlijst): dat is O2.2.
 -->
 
@@ -160,7 +160,7 @@ CONTROLE 2 (0:17 tot 0:18). Doel 2. Wisbordjes, tegelijk omhoog.
 Goed: A. Wie, welke taak, wanneer gelukt, hoeveel.
 Wie B kiest: smaak is niet te toetsen met een taak. Wie C kiest: dit vraagt een mening van een ander, niet wat een gebruiker doet. Wie D kiest: "alles" en "goed" zijn niet te beantwoorden.
 Vervolgvraag: "Wat zou je veranderen aan A als de doelgroep scholieren was?" (de leeftijd, misschien de tijd).
-Minder dan 80% goed: slide 9 klik 3 laten staan en de vier delen aanwijzen.
+Heeft minder dan 80% het goed, dan laat ik slide 9 klik 3 staan en wijs ik de vier delen aan.
 -->
 
 ---
@@ -174,7 +174,7 @@ clicks: 2
 <!--
 UITLEG stap 3 (0:18 tot 0:21). Eén nieuw idee: de testers moeten bij de doelgroep passen.
 Klik 0: de leden van de bibliotheek. Vraag: "Voor wie is de app?" (60 jaar en ouder). Wie zijn de donkere stippen?
-Klik 1: vijf klasgenoten. Vraag: "Wat leer je van hen?" Ze zijn jong, ze kennen apps, ze weten wat een knop is. Ze slagen vaker dan de echte leden. Plan B uit P.10 mag, maar zeg het dan in het verslag.
+Klik 1: vijf klasgenoten. Vraag: "Wat leer je van hen?" Ze zijn jong, ze kennen apps, ze weten wat een knop is. Ze slagen vaker dan de echte leden. Plan B uit P.10 mag, maar dan noem je dat in het verslag.
 Klik 2: vijf leden uit de doelgroep die de app niet kennen. Waarom vijf? Eén zin: vijf testers vinden ongeveer vier van de vijf problemen (Nielsen en Landauer), en elke tester daarna vindt weinig nieuws. Vwo rekende dit in P.10 al uit; voor havo is dit nieuw. Eén zin over O1.4: bij 60-plussers zijn zien en bewegen vaker een beperking, ook daarom test je met hen.
 De klas voorspelt wat klasgenoten opleveren en let op de donkere stippen (wie slaagt waar). Een leerling verklaart waarom klasgenoten vaker slagen dan de leden.
 Er komt bewust niet bij: een steekproef trekken, statistiek over groepen (vwo, opdracht 3: een zeldzaam probleem).
@@ -191,15 +191,15 @@ clicks: 1
 <!--
 CONTROLE 3 (0:21 tot 0:22). Doel 3. Wisbordjes, tegelijk omhoog.
 Goed: B. De doelgroep, en mensen voor wie de app nieuw is.
-Wie A kiest: de testers komen niet uit de doelgroep. Wie C kiest: een tester die je helpt of kent, geeft je andere uitkomsten, en je zou zwijgen en toch helpen. Wie D kiest: meer is niet altijd beter, en voor twintig tests heb je geen tijd.
-Minder dan 80% goed: slide 11, klik 1 en 2 naast elkaar leggen.
+Wie A kiest: de testers komen niet uit de doelgroep. Wie C kiest: een tester die je kent, geeft je andere uitkomsten, en je helpt hem toch terwijl je zou moeten zwijgen. Wie D kiest: meer is niet altijd beter, en voor twintig tests heb je geen tijd.
+Heeft minder dan 80% het goed, dan leg ik klik 1 en klik 2 van slide 11 naast elkaar.
 -->
 
 ---
 clicks: 4
 ---
 
-# Zeg elke tester hetzelfde
+# Zeg tegen elke tester hetzelfde
 
 <Stagger :at="1">
 
@@ -212,8 +212,8 @@ clicks: 4
 
 <!--
 UITLEG stap 3, vervolg (0:22 tot 0:24). Het draaiboek: de vier zinnen die je elke tester vooraf voorleest, in dezelfde woorden. Dat maakt de test eerlijk en de uitslag vergelijkbaar.
-Dit kennen ze grotendeels uit P.10: laat de leerlingen de inhoud zelf ophalen en leg niets opnieuw uit. Vraag bij elke zin: "Waar kennen we dit van?" Zin 1 en 2: de regels van P.10 (hardop denken, de tester is niet de proefpersoon die faalt). Zin 3 en 4: toestemming en privacy (P.10, F3.2): stoppen mag altijd, alleen een voornaam of nummer.
-Nieuw is alleen: je schrijft het vooraf op en leest het elke tester in dezelfde woorden voor. Dat maakt de uitslag vergelijkbaar. Een tester van onder de 16 vraagt ook toestemming van thuis (P.10); bij een test op school gelden de regels van school (nakijken).
+Dit kennen ze grotendeels uit P.10: ik laat de leerlingen de inhoud zelf ophalen en leg niets opnieuw uit. Bij elke zin vraag ik: "Waar kennen we dit van?" Zin 1 en 2: de regels van P.10 (hardop denken, de tester is niet de proefpersoon die faalt). Zin 3 en 4: toestemming en privacy (P.10, F3.2): stoppen mag altijd, alleen een voornaam of nummer.
+Nieuw is alleen: je schrijft het vooraf op en leest het elke tester in dezelfde woorden voor. Dat maakt de uitslag vergelijkbaar. Een tester onder de 16 heeft ook toestemming van thuis nodig (P.10); bij een test op school gelden de regels van school (nakijken).
 Er komt bewust niet bij: filmen en opnemen, bewaartermijnen.
 -->
 
@@ -226,14 +226,14 @@ clicks: 5
 <TestplanKaart />
 
 <!--
-VOORDOEN, hardop denken (0:24 tot 0:28). Eén klik per vak. Ik vul het plan voor Leesplein in en zeg waarom.
-Voor klik 1: "Ik begin niet bij de taak, maar bij de vraag: wat wil ik weten?"
+VOORDOEN, hardop denken (0:24 tot 0:28). Bij elke klik hoort één vak. Ik vul het plan voor Leesplein in en zeg waarom.
+Vóór klik 1: "Ik begin niet bij de taak, maar bij de vraag: wat wil ik weten?"
 Klik 1: "Ik wil weten of leden van 60 plus zonder hulp binnen 2 minuten een boek laten vasthouden. Gelukt bij 4 van de 5. Dat kan ik straks met ja of nee beantwoorden."
 Klik 2: "Wie testen? De doelgroep: vijf leden van 60 jaar of ouder die de app niet kennen."
 Klik 3: "De taak volgt uit de vraag: je wilt het boek volgende week ophalen, regel dat. Geen woorden van het scherm."
 Klik 4: "Het draaiboek: de vier zinnen van net, voor elke tester hetzelfde."
-Klik 5: "En voor ik iemand uitnodig, een proefronde: eerst één klasgenoot. Klopt de taak? Begrijpt hij de zinnen? Dat scheelt een mislukte test."
-Zeg: de volgorde is van de vraag naar de rest, niet andersom.
+Klik 5: "En voordat ik iemand uitnodig, een proefronde: eerst één klasgenoot. Klopt de taak? Begrijpt hij de zinnen? Dat scheelt een mislukte test."
+Ik zeg: de volgorde gaat van de vraag naar de rest, niet andersom.
 -->
 
 ---
@@ -272,18 +272,18 @@ Voorbeeld: Je gaat morgen vroeg met de trein en wilt dat er om acht uur een fiet
 </div>
 
 <!--
-CONTROLE 5, jij doet (0:30 tot 0:33). Werkblad opdracht 1. Klik 1: alleen schrijven, 2 minuten, dan op mijn teken omhoog. Klik 2: het voorbeeld.
+CONTROLE 5, jij doet (0:30 tot 0:33). Werkblad opdracht 1. Klik 1: de klas schrijft zelfstandig, 2 minuten, en op mijn teken gaan de bordjes omhoog. Klik 2: het voorbeeld.
 Ik loop langs en controleer drie dingen: staat er een doel? Staat er een situatie? Staan er geen woorden als Huur, Reserveer of Menu?
-Veel voorkomende fout: "Huur een fiets via de app." Dat noemt de actie van het scherm. Beter: wat wil je, en waarom nu.
-Alleen verder naar het zelfstandig werken als ongeveer 80% een taak zonder schermwoorden heeft. Anders: twee taken samen verbeteren op het bord.
+Veelvoorkomende fout: "Huur een fiets via de app." Dat noemt een actie van het scherm. Beter: wat wil je, en waarom nu.
+Ik ga pas door naar het zelfstandig werken als ongeveer 80% een taak zonder schermwoorden heeft. Anders verbeteren we twee taken samen op het bord.
 -->
 
 ---
 
-# Nu jij: maak je eigen testplan
+# Maak nu zelf je eigen testplan
 
 - Havo: opdracht 2. Vwo: 2 en 3a
-- Alleen. Eerste twee minuten: geen hulp
+- De eerste twee minuten werk je zonder hulp
 - Vast? Hulpkaart, dan buur, dan ik
 - Klaar? Tweede taak of opdracht 4
 
@@ -299,7 +299,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 3b 
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Maak er een scenario van: "Tik op Mijn boeken en kies Pas aanvragen."
 2. Maak van "Is de app handig?" een testvraag met uitslag.

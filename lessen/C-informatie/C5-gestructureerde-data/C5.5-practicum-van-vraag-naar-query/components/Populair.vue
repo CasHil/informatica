@@ -14,7 +14,7 @@ const k = computed(() => Math.min(3, Math.max(0, $clicks.value ?? 0)))
 const opvattingen = [
   { vraag: 'De meeste kaartjes verkocht', eenheid: 'kaartjes', top: [['Pixelpret', '447'], ['Zilveren Maan', '286'], ['Vuurlijn', '180']] },
   { vraag: 'De meeste opbrengst', eenheid: 'euro', top: [['Zilveren Maan', '4004'], ['Pixelpret', '3352,50'], ['Vuurlijn', '2070']] },
-  { vraag: 'De hoogste gemiddelde sterren', eenheid: 'sterren', top: [['Stofjes', '4,45'], ['Zilveren Maan', '3,99'], ['Nachtbloei', '3,94']] },
+  { vraag: 'Het hoogste gemiddelde aantal sterren', eenheid: 'sterren', top: [['Stofjes', '4,45'], ['Zilveren Maan', '3,99'], ['Nachtbloei', '3,94']] },
 ]
 </script>
 

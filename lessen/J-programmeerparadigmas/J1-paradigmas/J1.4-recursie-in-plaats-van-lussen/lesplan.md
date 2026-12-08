@@ -140,7 +140,7 @@ Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 9 | `som([5, 2])`: hoeveel kaders liggen er op het hoogste punt? | B (3) | 1 | Terug naar slide 8, klik 4 tot en met 6; de kaders voor `som([5, 2])` samen op het bord |
+| 1 | 9 | `som([5, 2])`: hoeveel kaders liggen er tegelijk op de stapel? | B (3) | 1 | Terug naar slide 8, klik 4 tot en met 6; de kaders voor `som([5, 2])` samen op het bord |
 | 2 | 13 | `product([2, 3])` met basisgeval maar stap `product(lijst[0:])`: wat gebeurt er? | A (een RecursionError) | 2 | `som([3, 1])` van slide 12 nog eens op het bord, met de vraag "Wordt de lijst kleiner?" |
 | 3 | 15 | De lus voor een product begint met `totaal = 1`: welk basisgeval hoort erbij? | D (`return 1`) | 3 | Klik 1 van slide 14 nog eens, nu met `product` naast `som` |
 | 4 | 16 | Werkblad 1c: wat geeft `aantal([7, 7, 7])`? | 3 | 1 en 2 (in 1a, 1b) | De tabel van 1c samen afmaken op het bord, zelfstandig werken inkorten |
@@ -202,7 +202,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel 
 3. Een lus voor `dubbel_som` heeft een vakje dat steeds verandert. Welk? En wat verandert er in de recursieve versie? (doel 3; antwoord: `totaal`; in de recursie niets: elk kader krijgt zijn lijst één keer en het antwoord komt terug via `return`)
 4. Wat snap je nog niet?
 
-Na de les noteer ik per antwoord het percentage. Vraag 1: 0 … %, `lijst[0]` of 1 … %, anders … %. Vraag 2: 10 … %, 5 … %, 8 … %, anders … %. Vraag 3: vakje `totaal` en "niets verandert" beide goed … %, alleen `totaal` … %, anders … %. Is minder dan 80% goed bij vraag 1 of 2, dan begin ik de volgende les met één extra recursieve functie om na te spelen op het bord, twee kaders ver. Wie iets anders dan 0 schrijft, ziet het basisgeval nog niet als het antwoord bij de lege lijst. Die leerlingen geef ik hun briefje terug met de vraag om `dubbel_som([])` hardop te beantwoorden en dan `dubbel_som([5])` na te spelen, twee kaders ver. Ik beloof geen tijd in J1.5: die les gaat over een ander idee.
+Na de les noteer ik per antwoord het percentage. Vraag 1: 0 … %, `lijst[0]` of 1 … %, anders … %. Vraag 2: 10 … %, 5 … %, 8 … %, anders … %. Vraag 3: vakje `totaal` en "niets verandert" beide goed … %, alleen `totaal` … %, anders … %. Is minder dan 80% goed bij vraag 1 of 2, dan begin ik de volgende les met één extra recursieve functie om na te spelen op het bord, twee kaders ver. Wie iets anders dan 0 schrijft, ziet het basisgeval nog niet als het antwoord bij de lege lijst. Die leerlingen geef ik hun briefje terug met de vraag om `dubbel_som([])` hardop te beantwoorden en dan `dubbel_som([5])` na te spelen, twee kaders ver. Ik beloof niets over J1.5: die les gaat over een ander idee.
 
 Slide 19 is de vooruitblik: vandaag zat de herhaling in een functie die zichzelf aanroept, zonder dat een vakje veranderde. Volgende les kijken we naar een ander paradigma.
 

@@ -12,9 +12,9 @@ Naam: ............................................  Klas: ..............
 
 | de vraag | lijst van dictionaries | dictionary |
 | --- | --- | --- |
-| Meer gegevens per ding? | zoveel je wilt | één waarde per sleutel |
+| Meerdere gegevens per ding? | zoveel je wilt | één waarde per sleutel |
 | Zoeken op een sleutel? | lus langs alle kaarten | direct |
-| Twee dingen, zelfde sleutel? | geen probleem | de laatste wint |
+| Twee dingen met dezelfde sleutel? | geen probleem | de laatste wint |
 
 ## Opdracht 1: wat staat erin? (havo, huiswerk)
 

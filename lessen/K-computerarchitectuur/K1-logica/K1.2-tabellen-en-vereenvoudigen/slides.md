@@ -8,7 +8,7 @@ layout: cover
 transition: slide-left
 ---
 
-# Zelfde schakeling, kortere formule
+# Dezelfde schakeling, kortere formule
 
 Waarheidstabellen en vereenvoudigen
 
@@ -28,11 +28,11 @@ Schrijf de letter op je wisbordje.
 <Keuze :opties="['A AND B', 'NOT A AND B', 'NOT B', 'A AND NOT B']" :goed="1" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit K1.1: een formule uitrekenen voor gegeven waarden. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit K1.1: een formule uitrekenen voor gegeven waarden. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed: B (NOT A AND B): NOT 0 is 1, 1 AND 1 is 1. De andere drie geven 0.
 Wie D kiest, heeft A en B verwisseld. Wie A kiest, vergeet het NOT. Wie C kiest, rekent NOT B (0) niet uit.
 Mondeling: "Hoeveel rijen heeft een tabel met twee variabelen?" (vier, in de volgorde 00, 01, 10, 11).
-Tweede vraag, mondeling, uit C4.1: "Je telt binair: 010, 011. Wat komt daarna?" Goed: 100. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Wie 020 of 012 zegt, rekent met tientallen: ik tel samen 000 tot 011 hardop.
+Tweede vraag, mondeling, uit C4.1: "Je telt binair: 010, 011. Wat komt daarna?" Goed: 100. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Wie 020 of 012 zegt, rekent met tientallen. Ik tel dan samen hardop van 000 tot 011.
 -->
 
 ---
@@ -45,7 +45,7 @@ build: lines
 Zes formules op het werkblad. Zoek de paren.
 
 <!--
-ONTDEKKEN (0:03 tot 0:04). Slide 4 toont de zes formules. Werkblad opdracht 1: in tweetallen maakt elk tweetal van alle zes de laatste kolom, de één drie, de ander drie. Zeg: "Vergelijk daarna met je buur: welke twee formules hebben dezelfde kolom?"
+ONTDEKKEN (0:03 tot 0:04). Slide 4 toont de zes formules. Werkblad opdracht 1: in tweetallen maakt elk tweetal van alle zes formules de laatste kolom: de één drie, de ander drie. Ik zeg: "Vergelijk daarna met je buur: welke twee formules hebben dezelfde kolom?"
 Ik zeg niets over De Morgan of "gelijk".
 -->
 
@@ -66,9 +66,9 @@ clicks: 6
 
 <!--
 ONTDEKKEN (0:04 tot 0:11). Eerst werken de leerlingen aan opdracht 1 (ongeveer 5 minuten); de tabel blijft dicht tot ze klaar zijn. Daarna klik ik per kolom: de klas controleert haar eigen kolom.
-Na kolom f: "Welke twee kolommen zijn hetzelfde?" Paren: a en d (1 1 1 0), b en f (1 0 0 0), c en e (0 0 1 1).
+Na kolom f vraag ik: "Welke twee kolommen zijn hetzelfde?" Paren: a en d (1 1 1 0), b en f (1 0 0 0), c en e (0 0 1 1).
 De klas let op de laatste kolom van haar eigen formule en op welke twee kolommen gelijk zijn. Vragen die helpen: "Zien de formules er hetzelfde uit?" (nee), "Waarom doen ze toch hetzelfde? Voor elke stand dezelfde uitkomst." Een leerling zegt de regel in eigen woorden: twee formules zijn hetzelfde als de laatste kolom hetzelfde is.
-Loopt het uit: laat de leerlingen alleen a, b, c en d invullen en doe e en f klassikaal.
+Loopt het uit, dan laat ik de leerlingen alleen a, b, c en d invullen en doen we e en f klassikaal.
 -->
 
 ---
@@ -115,8 +115,8 @@ clicks: 1
 CONTROLE 1 (0:12 tot 0:14). Doel 2. Wisbordjes. Ze hebben ze net uitgerekend: a is 1 1 1 0, b is 1 0 0 0.
 Goed: C. Rij 00: 1 en 1. Rij 01: 1 en 0. Rij 10: 1 en 0. Rij 11: 0 en 0.
 Wie A kiest, oordeelt op het uiterlijk. Wie B kiest, kijkt naar de rijen waar ze gelijk zijn in plaats van verschillend. Wie D kiest, kijkt niet verder dan de eerste rij met een verschil.
-Zeg: "Eén rij met een ander antwoord is genoeg: dan zijn ze niet gelijk."
-Minder dan 80% goed: samen de twee kolommen naast elkaar leggen.
+Ik zeg: "Eén rij met een ander antwoord is genoeg: dan zijn ze niet gelijk."
+Heeft minder dan 80% het goed, dan leggen we samen de twee kolommen naast elkaar.
 -->
 
 ---
@@ -133,8 +133,8 @@ clicks: 4
 
 <!--
 UITLEG stap 2 en VOORDOEN (0:14 tot 0:19). Eén nieuw idee: bij drie variabelen zijn er acht rijen.
-Eerst voorspellen: "Bij twee schakelaars waren er vier rijen. Hoeveel bij drie?" Laat ze het zeggen, dan klik 1: de acht rijen. De klas let op de volgorde van de rijen; een leerling verklaart waarom het er acht zijn.
-Hardop: "De rijen tellen binair op: 000, 001, 010, 011, 100, 101, 110, 111. Dat is tellen van 0 tot 7, zoals in C4.1. Elke extra variabele verdubbelt het aantal rijen: 2, 4, 8, dus 2 tot de macht n."
+Eerst laat ik ze voorspellen: "Bij twee schakelaars waren er vier rijen. Hoeveel bij drie?" Ik laat ze het zeggen en klik dan: de acht rijen verschijnen. De klas let op de volgorde van de rijen; een leerling legt uit waarom het er acht zijn.
+Ik zeg hardop: "De rijen tellen binair op: 000, 001, 010, 011, 100, 101, 110, 111. Dat is tellen van 0 tot 7, zoals in C4.1. Elke extra variabele verdubbelt het aantal rijen: 2, 4, 8, dus 2 tot de macht n."
 Klik 2 (A AND B): "Ik begin met het deel binnen de haakjes. Alleen de laatste twee rijen hebben A en B allebei 1."
 Klik 3 (NOT C): "Elke rij waar C 0 is, wordt 1." Klik 4: "Nu de OR van die twee kolommen: 1 0 1 0 1 0 1 1."
 -->
@@ -150,8 +150,8 @@ clicks: 1
 <!--
 CONTROLE 2 (0:19 tot 0:20). Doel 1. Wisbordjes.
 Goed: A (16): elke variabele verdubbelt: 2, 4, 8, 16.
-Wie B kiest, telt er twee bij de vorige op (8 is drie variabelen). Wie C kiest, telt er vier bij op. Wie D kiest, is een stap te ver.
-Minder dan 80% goed: nog eens de rijen van 000 tot 111 laten zien en vragen wat je bij een vierde variabele doet (alle acht rijen nog eens, met die variabele op 1).
+Wie B kiest, telt er twee bij de vorige op (8 is drie variabelen). Wie C kiest, telt er vier bij op. Wie D kiest, verdubbelt één keer te veel.
+Heeft minder dan 80% het goed, dan laat ik nog eens de rijen van 000 tot 111 zien en vraag ik wat je bij een vierde variabele doet (alle acht rijen nog eens, met die variabele op 1).
 -->
 
 ---
@@ -171,10 +171,10 @@ En: `NOT NOT A` is gelijk aan `A`
 </div>
 
 <!--
-UITLEG stap 3 (0:20 tot 0:22). Eén nieuw idee: twee gelijke paren van de ontdekking krijgen een naam. Wijs naar a en d, b en f op de vorige tabel (zonder te klikken: op het bord).
-Hardop: "Het NOT gaat naar binnen, en AND wordt OR, OR wordt AND. De haakjes verdwijnen."
-Klik: dubbele ontkenning. "Twee keer NOT heft zich op. Denk aan doos 3 van vorige les: zet er nog een doos 3 achter en de lamp draait twee keer om, dus hij staat weer als eerst."
-Zeg: "Deze regels hoef je niet te onthouden: je kunt ze altijd met een tabel controleren. Ze staan op de regelkaart."
+UITLEG stap 3 (0:20 tot 0:22). Eén nieuw idee: twee gelijke paren van de ontdekking krijgen een naam. Ik wijs naar a en d en naar b en f op de vorige tabel (zonder te klikken: op het bord).
+Ik zeg hardop: "Het NOT gaat naar binnen, en AND wordt OR, OR wordt AND. De haakjes verdwijnen."
+Bij de klik: dubbele ontkenning. "Twee keer NOT heft zich op. Denk aan doos 3 van vorige les: zet er nog een doos 3 achter en de lamp draait twee keer om, dus hij staat weer zoals hij was."
+Ik zeg: "Deze regels hoef je niet te onthouden: je kunt ze altijd met een tabel controleren. Ze staan op de regelkaart."
 -->
 
 ---
@@ -192,11 +192,11 @@ clicks: 3
 
 <!--
 VOORDOEN (0:22 tot 0:25). Eén klik per denkstap. Ik zeg hardop:
-Klik 0: "Ik wil deze formule korter. Er staat een NOT voor een haakje: dat is De Morgan."
+Klik 0: "Ik wil deze formule korter maken. Er staat een NOT voor een haakje: dat is De Morgan."
 Klik 1: "NOT gaat naar binnen. A AND NOT B wordt NOT A OR NOT NOT B. Let op: de AND wordt een OR, en het NOT bij B komt erbij, niet in de plaats."
 Klik 2: "NOT NOT B heft zich op, dus B. Klaar: NOT A OR B."
 Klik 3: "Klopt het? Ik controleer met een tabel. A AND NOT B is 0 0 1 0, dus NOT daarvan is 1 1 0 1. NOT A OR B is ook 1 1 0 1. Gelijk."
-Zeg: "Elke regel heeft een naam. Wie een stap niet kan benoemen, schrijft hem niet op."
+Ik zeg: "Elke regel heeft een naam. Wie een stap niet kan benoemen, schrijft hem niet op."
 -->
 
 ---
@@ -210,8 +210,8 @@ clicks: 1
 <!--
 CONTROLE 3 (0:25 tot 0:27). Doel 3. Wisbordjes.
 Goed: D. De Morgan: NOT NOT A AND NOT B, dubbele ontkenning: A AND NOT B.
-Wie A kiest, past De Morgan toe maar laat het NOT bij A staan (vergeet het dubbele NOT). Wie B kiest, verandert de AND niet in OR/OR niet in AND. Wie C kiest, draait de verkeerde variabele om.
-Minder dan 80% goed: stap voor stap op het bord, met de regelnamen erbij.
+Wie A kiest, past De Morgan toe maar laat het NOT bij A staan (vergeet het dubbele NOT). Wie B kiest, verandert AND niet in OR (of andersom). Wie C kiest, draait de verkeerde variabele om.
+Heeft minder dan 80% het goed, dan werk ik stap voor stap op het bord, met de regelnamen erbij.
 -->
 
 ---
@@ -228,9 +228,9 @@ clicks: 3
 
 <!--
 UITLEG stap 4 (0:27 tot 0:30). Eén nieuw idee: er zijn meer regels, en elke regel bewijs je met een tabel. Deze heet opname: A AND (A OR B) is gelijk aan A.
-Voorspellen: "Wat denk je: komt er A uit?" Klik 1, 2: de kolommen. Klik 3: kolom A. "Kolom 2 en 3 zijn gelijk: de regel klopt voor alle standen."
-Zeg: "Dit staat op de regelkaart, met nog een paar. Jullie hoeven ze niet te leren; je moet ze kunnen gebruiken en controleren."
-Als de tijd krap is, vervalt deze slide; opdracht 4a vraagt hetzelfde.
+Eerst laat ik de klas voorspellen: "Wat denk je: komt er A uit?" Bij klik 1 en 2 verschijnen de kolommen, bij klik 3 kolom A. "Kolom 2 en 3 zijn gelijk: de regel klopt voor alle standen."
+Ik zeg: "Dit staat op de regelkaart, met nog een paar. Jullie hoeven ze niet te leren; je moet ze kunnen gebruiken en controleren."
+Is de tijd krap, dan sla ik deze slide over; opdracht 4a vraagt hetzelfde.
 -->
 
 ---
@@ -251,32 +251,32 @@ Zet de korte formule op je wisbordje.
 BEGELEIDE INOEFENING (0:30 tot 0:34). Ik doe, wij doen, jij doet.
 Ik doe (1 min): eerste stap op het bord: "NOT voor een haakje, dus De Morgan: NOT A AND NOT NOT B."
 Wij doen (1 min): de klas zegt de volgende stap: NOT NOT B is B. Dus NOT A AND B.
-Jij doet (2 min): controleer het antwoord met een tabel (opdracht 3b), alleen. Klik: dan het wisbordje met de korte formule.
+Jij doet (2 min): je controleert het antwoord alleen met een tabel (opdracht 3b). Dan klik ik en laten ze het wisbordje met de korte formule zien.
 -->
 
 ---
 clicks: 1
 ---
 
-# Welke formule is NOT (A OR NOT B) korter?
+# Wat is NOT (A OR NOT B) korter geschreven?
 
 <Keuze :opties="['A AND NOT B', 'NOT A AND B', 'NOT A OR B', 'A OR NOT B']" :goed="1" />
 
 <!--
 CONTROLE 4 (0:34 tot 0:36). Doel 3. Wisbordjes.
 Goed: B (NOT A AND B). NOT (A OR NOT B) is NOT A AND NOT NOT B, dus NOT A AND B. Tabel: A OR NOT B is 1 0 1 1, daarvan NOT is 0 1 0 0; NOT A AND B is ook 0 1 0 0.
-Wie A kiest, draait de variabelen om. Wie C kiest, wisselt de AND niet om. Wie D kiest, verwijdert het buitenste NOT zonder meer.
-Pas bij ongeveer 80% goed start het zelfstandig werken. Minder: opdracht 3 nog een keer klassikaal met een andere formule, NOT (NOT A AND B).
+Wie A kiest, draait de variabelen om. Wie C kiest, verandert OR niet in AND. Wie D kiest, verwijdert het buitenste NOT zonder meer.
+Het zelfstandig werken begint pas als ongeveer 80% het goed heeft. Is het minder, dan doen we opdracht 3 nog een keer klassikaal met een andere formule, NOT (NOT A AND B).
 -->
 
 ---
 
-# Nu jij: werk alleen verder op het werkblad
+# Werk nu zelf verder op het werkblad
 
 - Havo: 2, 4a en 5a
 - Vwo: 4b, 5a en 5b
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, buur, dan ik
+- Vast? Hulpkaart, dan je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -288,7 +288,7 @@ Klaar? Opdracht 6. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, regelkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6). Wie bij controle 4 onder de balk zat, werkt eerst met mij aan opdracht 3. Onderweg vraag ik: "Hoe controleer je je tabel?"
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, regelkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6). Wie bij controle 4 onder de 80% zat, werkt eerst met mij aan opdracht 3. Onderweg vraag ik: "Hoe controleer je je tabel?"
 Havo: opdracht 2 (4 minuten, acht rijen met drie kolommen), 4a (3 minuten), 5a (3 minuten). Vwo: 4b (5 minuten, acht rijen met vier kolommen), 5a (2 minuten), 5b (3 minuten).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 6 is huiswerk (computer).
 Huiswerk: havo ongeveer 15 minuten (5b en 6), vwo ongeveer 12 minuten (6 en wat nog niet af is).
@@ -296,16 +296,16 @@ Huiswerk: havo ongeveer 15 minuten (5b en 6), vwo ongeveer 12 minuten (6 en wat 
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Hoeveel rijen heeft een tabel met vijf variabelen?
 2. Zijn A OR (A AND B) en A gelijk? Hoe weet je dat?
 3. Schrijf NOT (NOT A AND B) korter.
 
 <!--
-EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:46 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Antwoorden: 1 (doel 1): 32. 2 (doel 2): ja, de tabel geeft voor elke rij dezelfde uitkomst (0 0 1 1). 3 (doel 3): A OR NOT B, via De Morgan en de dubbele ontkenning.
-Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 1 of 3, dan laat ik aan het begin van K2.1 eerst één opgave zien (acht rijen invullen, of een formule met De Morgan omschrijven).
+Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 1 of 3 goed, dan laat ik aan het begin van K2.1 eerst één opgave zien (acht rijen invullen, of een formule met De Morgan omschrijven).
 -->
 
 ---

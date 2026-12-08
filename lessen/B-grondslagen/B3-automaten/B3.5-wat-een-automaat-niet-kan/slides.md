@@ -59,7 +59,7 @@ Tweede vraag, mondeling, uit D1.8: n = 0 en daarna drie keer n = n + 1. Wat is n
 
 Teken hem op papier, met zo min mogelijk toestanden.
 
-Daarna zoek ik een woord dat hij niet kan.
+Daarna zoek ik een woord dat hij niet aankan.
 
 </div>
 </div>
@@ -74,7 +74,7 @@ Wie klaar is, schrijft op bij elke toestand wat die toestand onthoudt.
 clicks: 3
 ---
 
-# Kan jouw automaat aaabbb?
+# Herkent jouw automaat aaabbb?
 
 <Telmachine :k="2" :n="3" />
 
@@ -99,7 +99,7 @@ ONTDEKKEN (0:09 tot 0:12). Dezelfde automaat, nu met een derde a erbij: zeven to
 Eerst voorspelt de klas of aaaabbbb lukt, ik zeg dat ze letten op de vierde a, en een leerling verklaart waarom het weer vastloopt.
 Klik 1 tot 3: drie a's gaan goed. Klik 4: de vierde a heeft geen pijl. Vast.
 Vraag aan de klas, mondeling: "Als ik jullie automaat nog groter laat maken, kan ik dan weer een woord vinden?" Ja, altijd een a meer.
-"Kan er een automaat zijn die voor elk woord werkt?" Laat ze één minuut met hun buur praten. Dan slide 6.
+"Kan er een automaat zijn die voor elk woord werkt?" De klas praat een minuut met de buur. Daarna ga ik naar slide 6.
 -->
 
 ---
@@ -122,9 +122,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen: wat onthoudt hij, in twee zinnen
-- Beredeneren: kies de staart die verraadt
-- Beslissen: ja of nee, met een reden
+- In twee zinnen uitleggen wat hij onthoudt
+- De staart kiezen die het verschil laat zien
+- Beslissen of het kan, met een reden
 
 </Stagger>
 
@@ -172,7 +172,7 @@ clicks: 1
 <Keuze :opties="['Allebei hetzelfde: beide geaccepteerd of beide afgewezen', 'abba hoort erbij, baba niet', 'Dat hangt van de lengte af', 'Dat weet je niet zonder de tekening']" :goed="0" />
 
 <!--
-CONTROLE 1 (0:16 tot 0:17), doel 1. Lees voor: "Een automaat die je niet kent, eindigt na abb en na bab in dezelfde toestand. Nu leest hij na allebei nog een a: abba en baba." Wisbordjes, tegelijk omhoog, dan klikken.
+CONTROLE 1 (0:16 tot 0:17), doel 1. Ik lees voor: "Een automaat die je niet kent, eindigt na abb en na bab in dezelfde toestand. Nu leest hij na allebei nog een a: abba en baba." Wisbordjes, tegelijk omhoog, dan klikken.
 Goed: A. Na abb en bab zit de automaat in dezelfde toestand. Vanaf daar leest hij a en komt in precies dezelfde volgende toestand. Hij heeft geen manier om te weten wat er voor de toestand was.
 Wie B kiest, geeft de automaat geheugen dat hij niet heeft: hij zou een verschil moeten kennen tussen de twee woorden. Wie C kiest, denkt aan geheugen over de lengte: ook dat zit alleen in de toestand. Wie D kiest, heeft de redenering nog niet: die klopt voor elke automaat, ook zonder tekening.
 Minder dan 80% goed: slide 8 nog eens, en een nieuw voorbeeld met de even-a-automaat: na ab en na ba zit hij in q1. Wat gebeurt er met aba en baa? (Beide in q0, beide geaccepteerd.)
@@ -193,7 +193,7 @@ Klik 0: "Ik geef hem alleen de a's: eerst niets, dan a, aa, aaa. Vier voorvoegse
 Klik 1: "Het lege woord eindigt in het begin: q0." Klik 2: "Eén a: q1." Klik 3: "Twee a's: q2. Tot nu toe verschillend."
 Klik 4: "Drie a's. Hij heeft maar drie toestanden en we hebben vier voorvoegsels. Een van de toestanden is dubbel. Hier is dat q1: a en aaa eindigen allebei in q1." (Het kan elk paar zijn; dit is een voorbeeld.)
 Klik 5: "Nu zet ik b's erachter. ab hoort erbij: één a, één b. aaab hoort er niet bij: drie a's, één b. Maar a en aaa staan in dezelfde toestand. De automaat leest dezelfde b vanuit dezelfde toestand: hij kan niet ja zeggen voor ab en nee voor aaab. Dat kan niet kloppen."
-Zeg er nadrukkelijk bij dat de toestanden bij een andere automaat anders kunnen liggen. Het argument blijft hetzelfde. "Met k toestanden heb je k + 1 voorvoegsels; één te veel." De naam: het duivenhokargument (in de wiskunde ook het duivenhokprincipe). Doel 2 wordt in controle 2 en 4 gecontroleerd.
+Ik zeg er nadrukkelijk bij dat de toestanden bij een andere automaat anders kunnen liggen. Het argument blijft hetzelfde. "Met k toestanden heb je k + 1 voorvoegsels; één te veel." De naam: het duivenhokargument (in de wiskunde ook het duivenhokprincipe). Doel 2 wordt in controle 2 en 4 gecontroleerd.
 -->
 
 ---
@@ -285,7 +285,7 @@ def gelijk(woord):
 <!--
 UITLEG stap 3, vervolg (0:29 tot 0:31). Nieuw voor de klas: een tekst keer een getal herhaalt de tekst ("a" * 3 is "aaa"); dat staat onder de code. Eerst voorspellen, dan klikken. Ik loop de code regel voor regel na en noem de waarden hardop. Haakt een leerling af, dan ga ik terug naar aabb en zeg ik bij elke regel de waarde van n en van de twee teksten.
 Hardop denken: "n is de helft van de lengte. Het woord moet precies n a's en dan n b's zijn." 
-Klik 1: aabb: n is 2, "aa" plus "bb" is aabb. True. Klik 2: abab: n is 2, aabb is niet abab. False. Klik 3: duizend a's en duizend b's: n is 1000. True. (Een oneven woord zoals aab geeft ook False: n is 1, "ab" is niet aab. Noem dat als er tijd is.)
+Klik 1: aabb: n is 2, "aa" plus "bb" is aabb. True. Klik 2: abab: n is 2, aabb is niet abab. False. Klik 3: duizend a's en duizend b's: n is 1000. True. (Een oneven woord zoals aab geeft ook False: n is 1, "ab" is niet aab. Dat noem ik als er tijd is.)
 Het vakje n kan elk getal bewaren, ook 1000 of een miljoen. Een automaat heeft alleen zijn toestand. Dat is het verschil tussen een programma en een eindige automaat: een variabele die onbegrensd groeit. (Vraagt iemand naar het eindige geheugen van een echte computer: zie het lesplan.)
 De klas voorspelt de uitkomst, ik zeg dat ze letten op de waarde van n, en een leerling verklaart waarom n kan groeien en een toestand niet.
 Verbinding: de lus met een tabel uit B3.4 naast het programma met een teller: dezelfde taal, twee gereedschappen.
@@ -335,7 +335,7 @@ clicks: 1
 <!--
 CONTROLE 4 (0:34 tot 0:35), doel 2. Schrijf-en-laat-zien: eerst kladpapier, dan de letter op het wisbordje. Stel dat de voorvoegsels (( en ((( in dezelfde toestand eindigen.
 Goed: D, de staart )). Dan is (( met )) erachter goed, maar ((( met )) erachter heeft nog één haakje open: fout. Dezelfde toestand, dezelfde staart, en toch moet het antwoord verschillen. Dat kan niet.
-Wie A kiest, kiest de staart die ((( goed maakt en (( fout: dat verschilt ook, maar de vraag was andersom. Laat de leerling het omgekeerde argument zeggen, dat is even goed.
+Wie A kiest, kiest de staart die ((( goed maakt en (( fout: dat verschilt ook, maar de vraag was andersom. Ik laat de leerling het omgekeerde argument zeggen, dat is even goed.
 Wie B of C kiest, kiest een staart waarmee geen van beide woorden goed is: dan zie je geen verschil.
 Minder dan 80% goed: opdracht 1b klassikaal, per staart de twee woorden schrijven.
 -->
@@ -345,7 +345,7 @@ Minder dan 80% goed: opdracht 1b klassikaal, per staart de twee woorden schrijve
 # Nu jij: werk alleen verder op het werkblad
 
 - Basis 2, 3. Verdieping 2, 4
-- Alleen. Eerste twee minuten: geen hulp
+- De eerste twee minuten werk je alleen
 - Vast? Hulpkaart, dan buur, dan ik
 - Thuis: opdracht 5
 
@@ -358,7 +358,7 @@ Klaar? Opdracht 6.
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 4 goed ging; anders eerst opdracht 1b klassikaal.
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Ik begin pas als controle 4 goed ging. Anders doe ik eerst opdracht 1b klassikaal.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 5 is huiswerk) en klaar (opdracht 6).
 Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 1b. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Geen computer nodig in de les.
 -->
@@ -374,7 +374,7 @@ Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 1b. 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoord 1 (doel 1): alleen zijn toestand; niets over wat er vóór de toestand gelezen is, behalve wat in de toestand zit.
-Antwoord 2 (doel 3): precies 50 a's kan (51 toestanden; er is een grens). Evenveel a's als b's kan niet: het getal heeft geen grens. Controleer dat de leerling "grens" noemt.
+Antwoord 2 (doel 3): precies 50 a's kan (51 toestanden; er is een grens). Evenveel a's als b's kan niet: het getal heeft geen grens. Ik controleer of de leerling "grens" noemt.
 Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan laat ik de volgende les één voorbeeld zien (precies 50 a's kan, evenveel a's als b's niet) en neem ik de verwarring met "te groot" mee naar B4.5.
 -->
 

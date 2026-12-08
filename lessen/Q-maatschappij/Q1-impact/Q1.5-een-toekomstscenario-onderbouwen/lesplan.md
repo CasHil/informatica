@@ -86,10 +86,10 @@ Ik zeg tot klik 4 niets over aannames. Vragen die helpen: "Wat moet er waar zijn
 | Klik | Wat ik zeg |
 | --- | --- |
 | 1 | "Wat weet ik niet? Of de app betrouwbaar blijft of vaak fouten maakt. Dat verandert veel: wie vertrouwt hem dan nog? En wie betaalt: de school voor iedereen of de ouders zelf? Dat verandert wie hem krijgt. Dat zijn mijn twee onzekerheden. Dat het gebruik groeit, weet ik al min of meer, dus dat is geen scenario." |
-| 2 | "Fouten en de school betaalt: overal dezelfde fouten. Winnaar de maker, verliezer wie blind vertrouwt." |
-| 3 | "Betrouwbaar en de school betaalt: een gelijke tutor. Winnaar leerlingen zonder hulp thuis, verliezer de bijlesbureaus." |
-| 4 | "Fouten en ouders betalen: weinig gebruik. Winnaar leraren die zelf uitleggen, verliezer wie er wel op leunde." |
-| 5 | "Betrouwbaar en ouders betalen: een tutor voor wie het kan betalen. Winnaar gezinnen met geld, verliezer gezinnen zonder geld. Dit scenario wil ik onderbouwen." |
+| 2 | "Fouten en de school betaalt: overal dezelfde fouten. De maker wint en wie blind vertrouwt, verliest." |
+| 3 | "Betrouwbaar en de school betaalt: een gelijke tutor. Leerlingen zonder hulp thuis winnen, de bijlesbureaus verliezen." |
+| 4 | "Fouten en ouders betalen: weinig gebruik. Leraren die zelf uitleggen winnen, wie er wel op rekende, verliest." |
+| 5 | "Betrouwbaar en ouders betalen: een tutor voor wie het kan betalen. Gezinnen met geld winnen, gezinnen zonder geld verliezen. Dit scenario wil ik onderbouwen." |
 
 Ik sluit af met: "Een scenario is geen voorspelling. Het is een verhaal dat kan kloppen. Ik wil vier verhalen hebben, geen gok."
 

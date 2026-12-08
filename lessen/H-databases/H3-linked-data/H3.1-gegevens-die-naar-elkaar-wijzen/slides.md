@@ -14,7 +14,7 @@ Linked data
 
 <!--
 Les H3.1 (alleen vwo). Vorige les in het thema: H2.4 (Eindopdracht). Volgende les: H3.2 Bronnen combineren met SPARQL.
-Klaarleggen: wisbordjes en stiften, werkblad H3.1 (één per leerling, blanco ruimte voor opdracht 0), exit-tickets.
+Ik leg klaar: wisbordjes en stiften, werkblad H3.1 (één per leerling, met blanco ruimte voor opdracht 0) en exit-tickets.
 -->
 
 ---
@@ -26,23 +26,23 @@ clicks: 1
 <Keuze :opties="['Alleen de naam telt', 'De leerling_id is voor elke rij anders', 'De klas staat erbij', 'SQL kiest zelf']" :goed="1" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit C5.1: de primaire sleutel. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna klikken.
-Wie A kiest, kent de sleutel niet: terug naar C5.1, de kolom leerling_id. Wie C of D kiest, raadt.
-Vervolgvraag mondeling: "En als twee verschillende scholen allebei een leerling 12 hebben?" Laat het even hangen: daar komen we vandaag op terug.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit C5.1: de primaire sleutel. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
+Wie A kiest, kent de sleutel niet. Dan ga ik terug naar C5.1, de kolom leerling_id. Wie C of D kiest, raadt.
+Vervolgvraag, mondeling: "En als twee verschillende scholen allebei een leerling 12 hebben?" Ik laat het even hangen: daar komen we vandaag op terug.
 Tweede vraag mondeling, uit B2.4: "Wat is in een graaf een knoop en wat is een kant?" Ik wacht minstens drie seconden, kies met een naamstokje en laat een tweede leerling het in eigen woorden herhalen.
 -->
 
 ---
 
-# Na deze unit vraag je meer bronnen tegelijk
+# Na deze unit stel je één vraag aan meer bronnen
 
 - H3.1: feiten als triples, met adres
 - H3.2: bronnen combineren met SPARQL
 
 <!--
-OVERZICHT (0:03 tot 0:04). De voorstructurering van de unit: wat levert hij op en hoe hangen de lessen samen. Ik klik niet; dit duurt één minuut.
-Zeg: "Aan het eind van deze unit stel je met één vraag een vraag aan gegevens uit meer bronnen. Vandaag is de eerste stap: eerst moeten die gegevens op een manier staan waarop een computer ze aan elkaar kan knopen."
-Loop de twee punten langs: vandaag triples en adressen (H3.1), daarna een vraag stellen met SPARQL (H3.2). Ik verklap de ontdekking niet.
+OVERZICHT (0:03 tot 0:04). Ik laat zien wat de unit oplevert en hoe de lessen samenhangen. Ik klik niet, want dit duurt één minuut.
+Ik zeg: "Aan het eind van deze unit stel je met één vraag een vraag aan gegevens uit meer bronnen. Vandaag is de eerste stap: eerst moeten die gegevens zo staan dat een computer ze aan elkaar kan knopen."
+Ik loop de twee punten langs: vandaag triples en adressen (H3.1), daarna een vraag stellen met SPARQL (H3.2). Ik verklap de ontdekking niet.
 -->
 
 ---
@@ -71,9 +71,9 @@ Loop de twee punten langs: vandaag triples en adressen (H3.1), daarna een vraag 
 Puntjes en pijlen. Zie je iets nieuws?
 
 <!--
-ONTDEKKEN (0:04 tot 0:10). Drie minuten tekenen, in tweetallen, op het blanco vak van het werkblad (opdracht 0).
+ONTDEKKEN (0:04 tot 0:10). De klas tekent drie minuten, in tweetallen, op het blanco vak van het werkblad (opdracht 0).
 Ik geef alleen de opdracht: "Teken elk feit als puntjes en een pijl. Zijn er feiten die elkaar raken?" Ik zeg niets over triples.
-Loop rond. Kijk of ze Sam en Utrecht als één punt tekenen (de meesten doen dat) en wie twijfelt of het dezelfde Sam is.
+Ik loop rond en kijk of ze Sam en Utrecht als één punt tekenen (de meesten doen dat) en wie twijfelt of het dezelfde Sam is.
 Vragen die helpen: "Wat weet je nu wat in één lijst niet stond?" "Hoe zeker ben je daarvan?"
 -->
 
@@ -86,12 +86,12 @@ clicks: 1
 <TriplesTekening soort="fout" />
 
 <!--
-ONTDEKKEN (0:10 tot 0:13). Dit is wat de meeste tweetallen tekenden: één Sam, één Utrecht, één Rijnoord. Bij Utrecht klopt dat waarschijnlijk, bij Sam is dat een gok.
-Klik 1: de twee pijlen bij Sam lichten op. Vraag: "Mogen we uit deze tekening afleiden dat de trainer in Utrecht woont?"
-Laat een leerling zeggen: dezelfde naam is geen bewijs. Koppel terug naar de ophaalvraag: de leerling_id maakte de twee Sams in de tabel verschillend.
-De klas let op de twee pijlen bij Sam. Een leerling verklaart waarom dezelfde naam geen bewijs is.
-Dit is de ontdekking: (1) elk feit is een pijl tussen twee dingen, (2) een naam is niet genoeg om twee bronnen aan elkaar te knopen.
-Verder zeg ik nog niets over adressen.
+ONTDEKKEN (0:10 tot 0:13). Dit is wat de meeste tweetallen tekenden: één Sam, één Utrecht, één Rijnoord. Bij Utrecht klopt dat waarschijnlijk, bij Sam is het een gok.
+Klik 1: de twee pijlen bij Sam lichten op. Ik vraag: "Mogen we uit deze tekening afleiden dat de trainer in Utrecht woont?"
+Een leerling zegt: dezelfde naam is geen bewijs. Ik koppel terug naar de ophaalvraag: de leerling_id maakte de twee Sams in de tabel verschillend.
+De klas let op de twee pijlen bij Sam. Een leerling legt uit waarom dezelfde naam geen bewijs is.
+Dit is de ontdekking: (1) elk feit is een pijl tussen twee dingen en (2) een naam is niet genoeg om twee bronnen aan elkaar te knopen.
+Ik zeg nog niets over adressen.
 -->
 
 ---
@@ -102,7 +102,7 @@ build: words
 # Dezelfde naam is niet <Marker>hetzelfde ding</Marker>
 
 <!--
-ONTDEKKEN (0:13). De ontdekking in één zin. Nu krijgt het een naam: linked data. Gegevens uit verschillende bronnen die naar elkaar wijzen, met een eigen adres voor elk ding.
+ONTDEKKEN (0:13). Dit is de ontdekking in één zin. Nu krijgt het een naam: linked data. Gegevens uit verschillende bronnen die naar elkaar wijzen, met een eigen adres voor elk ding.
 -->
 
 ---
@@ -134,12 +134,12 @@ clicks: 4
 <TriplesTekening soort="opbouw" />
 
 <!--
-UITLEG stap 1 en VOORDOEN (0:15 tot 0:20). Eén nieuw idee: de triple. Eén klik per feit. Ik zeg bij elke klik dezelfde drie zinnen: "Wie of wat is het onderwerp?" "Wat is het predicaat, dus wat is het verband?" "Wat is het object?"
+UITLEG stap 1 en VOORDOEN (0:15 tot 0:20). Eén nieuw idee: de triple. Bij elke klik hoort één feit. Ik zeg bij elke klik dezelfde drie zinnen: "Wie of wat is het onderwerp?" "Wat is het predicaat, dus wat is het verband?" "Wat is het object?"
 Klik 1: "Sam woont in Utrecht. Onderwerp: Sam. Predicaat: woont in. Object: Utrecht. Twee knopen en één pijl. Dit is een graaf, zoals in B2.4: knopen en kanten, maar nu staat er een tekst op elke pijl."
-Klik 2: "Noor woont in Houten. Zelfde vorm, andere knopen."
+Klik 2: "Noor woont in Houten. Dezelfde vorm, andere knopen."
 Klik 3: "Sam is trainer van Rijnoord. Sam is weer onderwerp. Sam heeft nu twee pijlen weg."
 Klik 4: "Rijnoord is hier object van klik 3 en onderwerp van dit feit. Een knoop kan beide zijn. Zo hangen de bronnen aan elkaar: bij Utrecht komen twee pijlen aan, uit twee bronnen."
-Bewust nog niet: URI's (volgende stap), de schrijfwijze, en wat linked data in de praktijk is.
+URI's (volgende stap), de schrijfwijze en wat linked data in de praktijk is, komen later.
 Een triple is een feit met drie delen: onderwerp, predicaat, object.
 -->
 
@@ -147,15 +147,15 @@ Een triple is een feit met drie delen: onderwerp, predicaat, object.
 clicks: 1
 ---
 
-# Zoek het predicaat in: leerling12 woontIn utrecht
+# Welk deel is het predicaat? leerling12 woontIn utrecht
 
 <Keuze :opties="['leerling12', 'utrecht', 'woontIn', 'de hele zin']" :goed="2" />
 
 <!--
-CONTROLE 1 (0:20 tot 0:21). Wisbordjes, tegelijk omhoog. Doel 1.
-Wie A of B kiest, noemt onderwerp of object: terug naar slide 8, klik 1, de drie kleuren.
-Wie D kiest, ziet de triple nog als één stuk: laat hem de drie delen aanwijzen in de tekening.
-Minder dan 80% goed: slide 8 klik 1 en 2 nog eens, nu met de klas die de zinnen zegt.
+CONTROLE 1 (0:20 tot 0:21). De klas houdt de wisbordjes tegelijk omhoog. Doel 1.
+Wie A of B kiest, noemt onderwerp of object. Dan ga ik terug naar slide 8, klik 1, de drie kleuren.
+Wie D kiest, ziet de triple nog als één stuk. Ik laat die leerling de drie delen aanwijzen in de tekening.
+Heeft minder dan 80% het goed, dan laat ik slide 8, klik 1 en 2, nog eens zien en zegt de klas de zinnen.
 -->
 
 ---
@@ -168,11 +168,11 @@ clicks: 2
 
 <!--
 UITLEG stap 2 (0:21 tot 0:25). Eén nieuw idee: een ding krijgt een URI, een uniek adres.
-Voor de klik: "Hier staan de namen weer. Wat gaat er mis?" (Sam is twee mensen.) De klas voorspelt en let op de twee Sams; na klik 1 verklaart een leerling waarom twee adressen twee knopen geven.
+Vóór de klik vraag ik: "Hier staan de namen weer. Wat gaat er mis?" (Sam is twee mensen.) De klas voorspelt en let op de twee Sams. Na klik 1 legt een leerling uit waarom twee adressen twee knopen geven.
 Klik 1: "Nu krijgt elk ding een eigen adres. De school noemt zijn leerling leerling12. De club noemt zijn trainer trainer3. Twee adressen, dus twee knopen: de twee Sams vallen uit elkaar. 'Sam' zelf is alleen een tekst. Teksten en getallen heten waarden, ze staan tussen aanhalingstekens en hebben geen eigen adres."
-Zeg: ex: is de afkorting voor het begin van elk adres. Het hele adres is http://example.org/leerling12. Dit adres is verzonnen. Echte URI's lijken er sterk op: een webadres dat een ding aanwijst, ook als er geen pagina achter staat. URI en URL zijn in de praktijk bijna uitwisselbaar; ik zeg 'adres'.
+Ik zeg: ex: is de afkorting voor het begin van elk adres. Het hele adres is http://example.org/leerling12. Dit adres is verzonnen. Echte URI's lijken er sterk op: een webadres dat een ding aanwijst, ook als er geen pagina achter staat. URI en URL zijn in de praktijk bijna uitwisselbaar; ik zeg 'adres'.
 Klik 2: "Utrecht heeft maar één adres, ex:utrecht. Allebei de bronnen gebruiken dat. Daardoor klikken de twee tekeningen op die plek aan elkaar vast. Niemand hoeft ze te plakken."
-Bewust nog niet: hoe je het opschrijft (volgende stap).
+Hoe je het opschrijft, komt in de volgende stap.
 -->
 
 ---
@@ -184,10 +184,10 @@ clicks: 1
 <Keuze :opties="['&quot;Sam&quot;', 'ex:utrecht', 'ex:rijnoord', 'ex:woontIn']" :goed="0" />
 
 <!--
-CONTROLE 2 (0:25 tot 0:26). Wisbordjes. Doel 2.
+CONTROLE 2 (0:25 tot 0:26). De klas gebruikt de wisbordjes. Doel 2.
 Waarde: een tekst of getal, tussen aanhalingstekens, zonder eigen adres. Dat is "Sam".
-Wie D kiest, ziet het predicaat als iets anders dan een ding. Zeg: ook het predicaat heeft een adres. Het is te hergebruiken, zoals een kolomnaam in een tabel.
-Wie B of C kiest, ziet geen verschil tussen tekst en adres: terug naar slide 10, klik 1, de rechthoeken tegenover de afgeronde knopen.
+Wie D kiest, ziet het predicaat als iets anders dan een ding. Ik zeg: ook het predicaat heeft een adres. Je kunt het hergebruiken, zoals een kolomnaam in een tabel.
+Wie B of C kiest, ziet geen verschil tussen tekst en adres. Dan ga ik terug naar slide 10, klik 1, de rechthoeken tegenover de afgeronde knopen.
 -->
 
 ---
@@ -199,11 +199,11 @@ clicks: 1
 <Keuze :opties="['Dezelfde naam gebruiken', 'Hetzelfde adres gebruiken', 'Beide met hoofdletter schrijven', 'De computer laten gokken']" :goed="1" />
 
 <!--
-CONTROLE 3 (0:26 tot 0:27). Wisbordjes. Doel 2.
+CONTROLE 3 (0:26 tot 0:27). De klas gebruikt de wisbordjes. Doel 2.
 Goed: B. Het adres maakt de koppeling, niet de naam.
-Wie A kiest, zit nog bij de eerste tekening van de les: terug naar slide 5 (de twee Sams).
-Wie D kiest: linked data is juist afspreken zodat de computer niet hoeft te gokken. Zeg erbij dat bronnen die toch verschillende adressen gebruiken, een extra feit nodig hebben dat zegt "dit is hetzelfde ding" (werkblad opdracht 5, vwo).
-Minder dan 80% goed: slide 10 klik 2 nog eens, de twee pijlen naar ex:utrecht.
+Wie A kiest, zit nog bij de eerste tekening van de les. Dan ga ik terug naar slide 5 (de twee Sams).
+Wie D kiest: bij linked data spreek je juist af, zodat de computer niet hoeft te gokken. Ik zeg erbij dat bronnen die toch verschillende adressen gebruiken, een extra feit nodig hebben dat zegt "dit is hetzelfde ding" (werkblad opdracht 5, vwo).
+Heeft minder dan 80% het goed, dan laat ik slide 10, klik 2, nog eens zien: de twee pijlen naar ex:utrecht.
 -->
 
 ---
@@ -221,12 +221,12 @@ ex:rijnoord ex:ligtIn ex:utrecht .
 ```
 
 <!--
-UITLEG stap 3 (0:27 tot 0:30). Eén nieuw idee: de schrijfwijze Turtle. Eén triple per regel: onderwerp, predicaat, object, een punt.
+UITLEG stap 3 (0:27 tot 0:30). Eén nieuw idee: de schrijfwijze Turtle. Elke triple staat op één regel: onderwerp, predicaat, object en een punt.
 Klik 1 (regel 1): "Deze regel zegt: ex: is een afkorting voor het begin van het adres. Dat scheelt schrijfwerk."
-Ik loop de regels regel voor regel na en noem hardop welk deel onderwerp, predicaat en object is. Haken leerlingen af, dan teken ik de regel eerst als pijl op het bord.
-Klik 2 (regel 3): "Ik lees van links naar rechts: onderwerp leerling12, predicaat naam, object de waarde Sam. En een punt als sluiting."
+Ik loop de regels één voor één na en noem hardop welk deel onderwerp, predicaat en object is. Haken leerlingen af, dan teken ik de regel eerst als pijl op het bord.
+Klik 2 (regel 3): "Ik lees van links naar rechts: onderwerp leerling12, predicaat naam, object de waarde Sam. En een punt aan het eind."
 Klik 3 (regel 3 tot 5): "Dingen beginnen met ex:. Waarden staan tussen aanhalingstekens. Elke regel is één pijl uit de tekening."
-Bewust niet: de puntkomma als verkorting (staat als verdieping op het werkblad, opdracht 5), ander gegevenstypen dan tekst, of andere schrijfwijzen zoals RDF/XML.
+De puntkomma als verkorting (verdieping op het werkblad, opdracht 5), andere gegevenstypen dan tekst en andere schrijfwijzen zoals RDF/XML komen er bewust niet bij.
 -->
 
 ---
@@ -240,10 +240,10 @@ clicks: 1
 <Keuze :opties="['houten woont in leerling31', 'leerling31 heet houten', 'leerling31 is een soort houten', 'leerling31 woont in houten']" :goed="3" />
 
 <!--
-CONTROLE 4 (0:30 tot 0:31). Wisbordjes. Doel 3.
-Goed: D. Wie A kiest, draait onderwerp en object om: de volgorde is onderwerp, predicaat, object, dus de pijl wijst van links naar rechts.
-Wie B of C kiest, leest het predicaat niet mee: laat hem de tekening van deze regel maken.
-Minder dan 80% goed: nog één regel voor op het bord: ex:rijnoord ex:ligtIn ex:utrecht .
+CONTROLE 4 (0:30 tot 0:31). De klas gebruikt de wisbordjes. Doel 3.
+Goed: D. Wie A kiest, draait onderwerp en object om. De volgorde is onderwerp, predicaat, object, dus de pijl wijst van links naar rechts.
+Wie B of C kiest, leest het predicaat niet mee. Ik laat die leerling de tekening van deze regel maken.
+Heeft minder dan 80% het goed, dan doe ik nog één regel voor op het bord: ex:rijnoord ex:ligtIn ex:utrecht .
 -->
 
 ---
@@ -260,9 +260,9 @@ ex:leerling9 ex:zitInKlas ex:klas4b .
 Werkblad opdracht 1. Ik doe de eerste, jullie de rest.
 
 <!--
-BEGELEIDE INOEFENING (0:31 tot 0:34). Ik doe de eerste regel op het bord (twee knopen, een pijl met naam, de waarde als rechthoek). Hardop: "Onderwerp leerling7, predicaat naam, object een waarde: rechthoek."
-Wij doen: regel 2 en 3 in tweetallen, 1 minuut. Jij doet: regel 4 alleen. Loop rond: kijk of klas4b één keer getekend is met twee pijlen die erop uitkomen.
-Dan slide 16 voor controle 5.
+BEGELEIDE INOEFENING (0:31 tot 0:34). Ik doe de eerste regel op het bord voor (twee knopen, een pijl met naam, de waarde als rechthoek). Hardop: "Onderwerp leerling7, predicaat naam, object een waarde: rechthoek."
+Wij doen: regel 2 en 3 in tweetallen, 1 minuut. Jij doet: regel 4 alleen. Ik loop rond en kijk of klas4b één keer getekend is, met twee pijlen die erop uitkomen.
+Daarna gaan we naar slide 16 voor controle 5.
 -->
 
 ---
@@ -274,12 +274,12 @@ clicks: 1
 <Keuze :opties="['3', '4', '5', '6']" :goed="2" />
 
 <!--
-CONTROLE 5 (0:34 tot 0:35). Wisbordjes. Doel 1 en 3.
+CONTROLE 5 (0:34 tot 0:35). De klas gebruikt de wisbordjes. Doel 1 en 3.
 Goed: C (leerling7, "Daan", klas4b, leerling9, "Yara"). Waarden zijn ook knopen, in een rechthoek.
 Wie 6 antwoordt, tekent klas4b twee keer: hetzelfde adres is één knoop, dat was het punt van de les.
 Wie 3 antwoordt, laat de waarden weg: ze zijn ook een eindpunt van een pijl.
 Wie 4 antwoordt, mist een knoop of een waarde.
-Minder dan 80% goed: opdracht 1 klassikaal afmaken voor het zelfstandig werken begint. Dan nog maar 7 minuten zelfstandig werken: alleen opdracht 3 en 4 (zie lesplan).
+Heeft minder dan 80% het goed, dan maken we opdracht 1 samen af voordat het zelfstandig werken begint. Dan blijft er maar 7 minuten zelfstandig werken over: alleen opdracht 3 en 4 (zie lesplan).
 -->
 
 ---
@@ -288,8 +288,8 @@ Minder dan 80% goed: opdracht 1 klassikaal afmaken voor het zelfstandig werken b
 
 - Basis: opdracht 2, 3, 4
 - Verdieping: opdracht 3, 4, 5
-- Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Eerste twee minuten zonder hulp
+- Vast? Hulpkaart, dan je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -300,23 +300,23 @@ Klaar? Opdracht 6a. Ik kijk mee.
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 4 en 5 goed gingen.
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 4 en 5 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is en opdracht 6 doe je thuis) en klaar (opdracht 6a op papier).
-Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 6 is huiswerk (computer nodig).
+Wie bij controle 4 of 5 een fout antwoord had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 6 is huiswerk (computer nodig).
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Schrijf in Turtle: leerling5 zit in klas4a.
 2. Twee bronnen noemen allebei een stad Zwolle. Hoe weet de computer dat het dezelfde is?
 3. Wat snap je nog niet helemaal?
 
 <!--
-EXIT-TICKET (0:45 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
-Antwoord 1 (doel 1 en 3): ex:leerling5 ex:zitInKlas ex:klas4a . (prefix mag erbij). Antwoord 2 (doel 2): ze gebruiken allebei hetzelfde adres, bijvoorbeeld ex:zwolle.
-Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 1 of 2, dan begin ik H3.2 met een wisbordvraag over Turtle lezen.
+EXIT-TICKET (0:45 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
+Antwoord 1 (doel 1 en 3): ex:leerling5 ex:zitInKlas ex:klas4a . (de prefix mag erbij). Antwoord 2 (doel 2): ze gebruiken allebei hetzelfde adres, bijvoorbeeld ex:zwolle.
+Na de les noteer ik per vraag het percentage goed en fout. Heeft minder dan 80% vraag 1 of 2 goed, dan begin ik H3.2 met een wisbordvraag over Turtle lezen.
 -->
 
 ---

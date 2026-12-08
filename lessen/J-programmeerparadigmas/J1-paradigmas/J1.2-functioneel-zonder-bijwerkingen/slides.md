@@ -36,9 +36,9 @@ print(a)
 <Keuze :opties="['5', '6', 'None', 'Een foutmelding']" :goed="0" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.12. Wisbordjes, tegelijk omhoog, dan klikken.
-Antwoord A: 5. De functie krijgt de waarde, rekent in een eigen vakje en de uitkomst wordt weggegooid.
-Wie B kiest, denkt dat de functie het vakje a verandert. Brug: "Een getal kan buiten niets veranderen. Geldt dat voor alles wat je meegeeft?"
+VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.12. Wisbordjes gaan tegelijk omhoog. Daarna klik ik.
+Antwoord A: 5. De functie krijgt de waarde en rekent in een eigen vakje. De uitkomst wordt weggegooid.
+Wie B kiest, denkt dat de functie het vakje a verandert. Ik leg de brug: "Een getal kan buiten niets veranderen. Geldt dat voor alles wat je meegeeft?"
 Tweede ophaalvraag mondeling, uit B3.1: "Een garagedeur heeft één knop. Wat zijn de twee toestanden en wat is de invoer?" Open en dicht, en drukken op de knop. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Dat dezelfde druk iets anders doet afhankelijk van de toestand, is straks het contrast met een zuivere functie.
 -->
 
@@ -67,8 +67,8 @@ print(punten)
 </div>
 
 <!--
-ONTDEKKEN (0:03 tot 0:06). Iedereen schrijft twee lijsten op het wisbordje: wat print nieuw, wat print punten? Op mijn teken omhoog.
-Verwacht: veel leerlingen schrijven [6, 10] en [3, 5]. Klik dan: beide zijn [6, 10]. Laat de verrassing even staan. "Wie had dit niet verwacht?"
+ONTDEKKEN (0:03 tot 0:06). Iedereen schrijft twee lijsten op het wisbordje: wat print nieuw, wat print punten? Op mijn teken gaan de bordjes omhoog.
+Ik verwacht dat veel leerlingen [6, 10] en [3, 5] schrijven. Dan klik ik: beide zijn [6, 10]. Ik laat de verrassing even staan. "Wie had dit niet verwacht?"
 -->
 
 ---
@@ -101,8 +101,8 @@ const stappenV = [
 <DeelLijst :code="codeV" :stappen="stappenV" :binnen="['lijst']" />
 
 <!--
-ONTDEKKEN (0:06 tot 0:09). Bedien deze slide in het venster dat de klas ziet. Eén klik per stap. Voor elke klik vraag ik: "Wat verandert nu?"
-Zeg bij klik 2: "Bij een getal krijgt de functie de waarde. Bij een lijst krijgt hij de lijst zelf." Geel is een naam die alleen in de functie bestaat.
+ONTDEKKEN (0:06 tot 0:09). Bedien deze slide in het venster dat de klas ziet. Elke klik is één stap. Vóór elke klik vraag ik: "Wat verandert nu?"
+Bij klik 2 zeg ik: "Bij een getal krijgt de functie de waarde. Bij een lijst krijgt hij de lijst zelf." Geel is een naam die alleen in de functie bestaat.
 De klas let op de kaartjes: aan welke rij hangen punten en lijst? Na klik 7 verklaart een leerling waarom ook punten is veranderd.
 -->
 
@@ -130,7 +130,7 @@ nieuw = verdubbel(punten)
 </div>
 
 <!--
-ONTDEKKEN (0:09 tot 0:11). Voorspellen: wat print nieuw en wat print punten? Wisbordjes, dan klikken.
+ONTDEKKEN (0:09 tot 0:11). De klas voorspelt op het wisbordje wat nieuw en punten printen. Daarna klik ik.
 Dit is dezelfde uitkomst voor nieuw, maar punten blijft zoals hij was. De functie maakt zelf een nieuwe rij.
 De klas let op het aantal rijen in het geheugen. Een leerling verklaart waarom punten nu niet verandert.
 -->
@@ -144,7 +144,7 @@ build: words
 
 <!--
 ONTDEKKEN (0:11 tot 0:12). Een leerling zegt in eigen woorden het verschil. Dit is de ontdekking.
-Nog geen woord bijwerking. Dat volgt op slide 8.
+Ik gebruik het woord bijwerking nog niet. Dat volgt op slide 8.
 -->
 
 ---
@@ -196,7 +196,7 @@ clicks: 1
 <Keuze :opties="['<code>def f(x): return x * 2</code>', '<code>def f(l): return l + [1]</code>', '<code>def f(l): l.append(1)</code>', '<code>def f(l): return sorted(l)</code>']" :goed="2" />
 
 <!--
-CONTROLE 1 (0:16 tot 0:17). Wisbordjes, tegelijk omhoog. Antwoord C: append verandert de lijst van de aanroeper.
+CONTROLE 1 (0:16 tot 0:17). Wisbordjes gaan tegelijk omhoog. Antwoord C: append verandert de lijst van de aanroeper.
 B: + maakt een nieuwe rij. D: sorted ook. A: rekent alleen.
 Heeft minder dan 80% het goed, laat dan slide 4 nog eens zien en vraag: wat gebeurt er met de rij van de aanroeper?
 -->
@@ -209,7 +209,7 @@ clicks: 2
 
 <Stagger :at="1">
 
-- Zelfde invoer geeft andere uitkomst
+- Dezelfde invoer geeft een andere uitkomst
 - Er gebeurt iets buiten de uitkomst
 
 </Stagger>
@@ -235,9 +235,9 @@ clicks: 5
 ]" />
 
 <!--
-CONTROLE 2 (0:20 tot 0:23). Eerst alle vijf op het wisbordje: vijf letters achter elkaar (Z N N Z N). Dan per klik één antwoord.
+CONTROLE 2 (0:20 tot 0:23). Eerst alle vijf op het wisbordje: vijf letters achter elkaar (Z N N Z N). Daarna toon ik per klik één antwoord.
 Regel 3: het scherm staat buiten de functie. Regel 5 (random() geeft een willekeurig getal): niets verandert, maar dezelfde aanroep geeft iets anders.
-Heeft minder dan 80% het goed, vraag dan per regel hardop: "Zelfde invoer, zelfde uitkomst? Verandert er iets buiten?"
+Heeft minder dan 80% het goed, vraag dan per regel hardop: "Dezelfde invoer, dezelfde uitkomst? Verandert er iets buiten?"
 -->
 
 ---
@@ -268,7 +268,7 @@ const stappenM = [
 <DeelLijst :code="codeM" :stappen="stappenM" :binnen="['lijst', 'nieuwe']" />
 
 <!--
-UITLEG stap 3 en VOORDOEN (0:23 tot 0:28). Eén klik per denkstap, de zinnen staan in het lesplan. Ik loop de code regel voor regel na en noem de kaartjes en rijen hardop.
+UITLEG stap 3 en VOORDOEN (0:23 tot 0:28). Bij elke klik hoort één denkstap, en de zinnen staan in het lesplan. Ik loop de code regel voor regel na en noem de kaartjes en rijen hardop.
 Klik 2: "Pas op: nu zijn er twee namen aan één rij." Klik 3: "Plus maakt een nieuwe rij, de oude blijft zoals hij was."
 Na klik 6: "Een zuivere functie maakt nieuwe waarden en verandert er geen."
 -->
@@ -302,7 +302,7 @@ build: words
 
 <!--
 FUNCTIONEEL (0:30 tot 0:32). De naam: in het functionele paradigma bouw je programma's met zuivere functies. Je verandert niets, je maakt nieuwe waarden.
-Vergelijk met J1.1: imperatief verandert de toestand stap voor stap. Python mag beide, zoals je net zag.
+Ik vergelijk het met J1.1: imperatief verandert de toestand stap voor stap. Python mag beide, zoals je net zag.
 -->
 
 ---
@@ -327,7 +327,7 @@ def voeg_toe(lijst, naam):
 
 <!--
 CONTROLE 4 en BEGELEIDE INOEFENING (0:32 tot 0:36). Ik doe het voor met met_extra (slide 12); wij doen voeg_toe: de leerlingen zeggen de regel, ik schrijf hem op.
-Daarna schrijft iedereen het op papier en houdt het omhoog. Dan klikken. Een leerling die lijst.append(naam) met return lijst schrijft, heeft nog steeds een bijwerking.
+Daarna schrijft iedereen het op papier en houdt het omhoog. Dan klik ik. Een leerling die lijst.append(naam) met return lijst schrijft, heeft nog steeds een bijwerking.
 Heeft minder dan 80% het goed, doe dan slide 12 nog eens samen met voeg_toe.
 -->
 
@@ -338,7 +338,7 @@ Heeft minder dan 80% het goed, doe dan slide 12 nog eens samen met voeg_toe.
 - Havo: opdracht 1 en 2
 - Vwo: opdracht 2 en 3a
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Hulpkaart, dan je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -364,7 +364,7 @@ Huiswerk: havo opdracht 3, vwo 3b en 4.
 3. Wat snap je nog niet?
 
 <!--
-EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Antwoorden: 1 iets doen buiten de return: een meegegeven lijst veranderen, een globale variabele veranderen, iets tonen of opslaan. 2 nee; def f(l): return l + [1]. 
 Na de les sorteer ik de briefjes op vraag 2 en noteer ik per antwoord het percentage.
 -->

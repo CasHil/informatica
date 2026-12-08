@@ -30,9 +30,9 @@ Schrijf de letter op je wisbordje.
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.16, D1.17 en C2.1: één kaart per ding, een stapel kaarten.
-Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken. Goed: B.
-Wie A kiest: de twee lijsten raken uit de pas zodra er één verschuift (D1.16). Wie C kiest, kan niet met een lus langs alle spelers. Wie D kiest, kan niet rekenen met een tekst.
-Tweede vraag mondeling, uit E1.1: "Welke drie lagen heb je geleerd, van onder naar boven?" Fysiek, logisch, toepassing. Ik wacht minstens drie seconden, kies de leerling met een naamstokje en laat een tweede leerling het in eigen woorden herhalen. Wie het niet weet, heeft slide 11 extra nodig.
+Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik. Goed: B.
+Wie A kiest: de twee lijsten raken uit de pas zodra er één verschuift (D1.16). Bij C kun je niet met een lus langs alle spelers. Bij D kun je niet rekenen met een tekst.
+Tweede vraag, mondeling, uit E1.1: "Welke drie lagen heb je geleerd, van onder naar boven?" Fysiek, logisch, toepassing. Ik wacht minstens drie seconden, kies de leerling met een naamstokje en laat een tweede leerling het in eigen woorden herhalen. Wie het niet weet, heeft slide 11 extra nodig.
 Brug: "Dit is de gegevens-stap van het ontwerp. Er komen er vandaag drie bij."
 -->
 
@@ -40,13 +40,13 @@ Brug: "Dit is de gegevens-stap van het ontwerp. Er komen er vandaag drie bij."
 
 # Yara en Daan bouwen elk één functie
 
-Allebei werken los prima. Wat gebeurt er als je ze koppelt?
+Los werkt elke functie prima. Wat gebeurt er als je ze koppelt?
 
 Schrijf op: werkt, foutmelding of verkeerd antwoord.
 
 <!--
 ONTDEKKEN (0:03 tot 0:04). Noors programma. Yara heeft tel_komers geschreven, Daan genoeg_spelers. Ze hebben elkaars code nog niet gezien.
-Ik laat nog niets zien. Iedereen schrijft werkt, foutmelding of verkeerd antwoord op het wisbordje en steekt op. Ik tel hardop.
+Ik laat nog niets zien. Iedereen schrijft werkt, foutmelding of verkeerd antwoord op het wisbordje en houdt het omhoog. Ik tel hardop.
 Daarna slide 4: eerst voorspellen, dan klikken.
 -->
 
@@ -59,12 +59,12 @@ clicks: 3
 <Passen />
 
 <!--
-ONTDEKKEN (0:04 tot 0:10). Eén klik per stap, voor elke klik laat ik een leerling zeggen wat hij ziet.
-Klik 1: de functies worden gekoppeld. Yara geeft een tekst terug ("2 spelers komen"). Daan verwacht een getal. Vraag: "Wie heeft het fout gedaan?" Niemand: ze hebben het nooit afgesproken.
-Klik 2: de foutmelding. Lees hem samen: een tekst en een getal vergelijken kan niet.
+ONTDEKKEN (0:04 tot 0:10). Eén klik per stap, vóór elke klik laat ik een leerling zeggen wat hij ziet.
+Klik 1: de functies worden gekoppeld. Yara geeft een tekst terug ("2 spelers komen"). Daan verwacht een getal. Ik vraag: "Wie heeft het fout gedaan?" Niemand: ze hebben het nooit afgesproken.
+Klik 2: de foutmelding. We lezen hem samen: een tekst en een getal vergelijken kan niet.
 Klik 3: de kaart die ze vooraf hadden moeten maken: erin een lijst spelers, eruit een getal, met een voorbeeld. Yara past één regel aan.
 Nu heet het een ontwerp: afspreken hoe de delen passen voor je bouwt.
-Waarop de klas let: het woord bij "erin" en "eruit", tekst of getal. Wie verklaart: bij klik 2 een willekeurige leerling waarom de foutmelding komt; een tweede leerling zegt het na in eigen woorden.
+De klas let op het woord bij "erin" en "eruit": tekst of getal. Bij klik 2 legt een willekeurige leerling uit waarom de foutmelding komt, en een tweede leerling zegt het na in eigen woorden.
 Foutmelding: de tekst is hetzelfde in Python 3.11 en nieuwer. Oudere versies tonen dezelfde tekst, maar zonder de pijltjes onder de regel.
 -->
 
@@ -73,7 +73,7 @@ layout: statement
 build: words
 ---
 
-# Voor je bouwt, spreek je af hoe de delen <Marker>passen</Marker>
+# Voordat je bouwt, spreek je af hoe de delen <Marker>passen</Marker>
 
 <!--
 ONTDEKKEN (0:10 tot 0:11). De ontdekking in één zin, net door de klas gezegd. Een ontwerp is geen plaatje voor de docent. Het is wat de bouwers elkaar beloven.
@@ -87,7 +87,7 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Schrijven: functiekaart met erin, eruit, voorbeeld
+- Schrijven: een functiekaart met voorbeeld
 - Schetsen: drie vragen, ook bij fouten
 - Indelen: onderdelen in drie lagen
 
@@ -96,7 +96,7 @@ clicks: 3
 <!--
 DOELEN (0:11 tot 0:12). Bewust na de ontdekking: de klas heeft net zelf gezien waarom een afspraak nodig is.
 Per doel een werkwoord en hoe je het laat zien: een kaart waar de buurgroep een aanroep van kan maken, een schets met de drie vragen beantwoord, en de laag noemen die verandert.
-Waarom dit ertoe doet: drie of vier mensen bouwen straks tegelijk aan één programma. Zonder ontwerp fout je op de plek waar hun werk samenkomt, en die plek zie je pas als alles klaar is.
+Waarom dit ertoe doet: drie of vier mensen bouwen straks tegelijk aan één programma. Zonder ontwerp gaat het mis op de plek waar hun werk samenkomt, en die plek zie je pas als alles klaar is.
 Eén zin over het project: dit is mijlpaal 3, het ontwerp. Het telt voor 10 procent van het cijfer, voor de hele groep.
 -->
 
@@ -118,7 +118,7 @@ clicks: 4
 <!--
 UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: de kaart uit D1.19 krijgt twee dingen erbij. "Eruit" zegt het soort (getal, tekst, lijst, niets). En er staat een voorbeeld met echte waarden bij.
 "Met deze kaart kan Daan zijn functie schrijven zonder Yara's code te lezen. En Yara weet wat ze moet teruggeven."
-Wat er bij een functie die alleen iets laat zien staat: eruit: niets, laat zien (D1.11).
+Bij een functie die alleen iets laat zien, staat: eruit: niets, laat zien (D1.11).
 Daarna meteen CONTROLE 1.
 -->
 
@@ -133,7 +133,7 @@ clicks: 1
 <!--
 CONTROLE 1 (0:14 tot 0:16). Wisbordjes, tegelijk omhoog. Goed: C.
 C heeft de naam, wat erin gaat, het soort uitkomst en een voorbeeld. A en B vertellen wat de functie wil, niet hoe je hem gebruikt. D heeft erin en eruit, maar "het aantal" kan ook "2 spelers" zijn: er staat geen voorbeeld bij.
-Minder dan 80% goed: terug naar slide 4, klik 3, en laat de klas zeggen welk woord het verschil maakte (getal).
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 4, klik 3, en laat ik de klas zeggen welk woord het verschil maakte (getal).
 -->
 
 ---
@@ -195,15 +195,15 @@ Wat niet in de schets hoeft: kleuren, een logo. Dat staat in het ontwerp bij kan
 clicks: 1
 ---
 
-# Na het kiezen van 2 komt er niets. Welke vraag mist?
+# Je kiest 2 en er gebeurt niets. Welke vraag ontbreekt?
 
 <Keuze :opties="['Wat kan ik hier doen?', 'Wat gebeurt er nu?', 'Wat als ik iets fout doe?', 'Geen van de drie']" :goed="1" />
 
 <!--
 CONTROLE 2 (0:19 tot 0:21). Wisbordjes, tegelijk omhoog. Goed: B.
 De gebruiker kiest 2 en ziet geen reactie: hij weet niet of het gelukt is. Dat is "wat gebeurt er nu?".
-Wie A kiest: het menu stond er wel. Wie C kiest: hij deed niets fout. Wie D kiest: terug naar slide 9, klik 2.
-Minder dan 80% goed: nog een voorbeeld: na het invoeren van een naam komt geen bevestiging, welke vraag?
+Wie A kiest: het menu stond er wel. Wie C kiest: hij deed niets fout. Bij D ga ik terug naar slide 9, klik 2.
+Heeft minder dan 80% het goed, dan geef ik nog een voorbeeld: na het invoeren van een naam komt geen bevestiging. Welke vraag ontbreekt dan?
 -->
 
 ---
@@ -215,13 +215,13 @@ clicks: 4
 <Productlagen />
 
 <!--
-UITLEG stap 3 en VOORDOEN (0:21 tot 0:25). Eén nieuw idee: dezelfde drie lagen als in E1.1, nu op ons eigen product. Voor ik klik vraag ik: "Waar staat het bestand spelers.txt?" Ze gokken.
+UITLEG stap 3 en VOORDOEN (0:21 tot 0:25). Eén nieuw idee: dezelfde drie lagen als in E1.1, nu op ons eigen product. Voordat ik klik, vraag ik: "Waar staat het bestand spelers.txt?" Ze gokken.
 Klik 1: "Ons programma zit in de toepassingslaag: het menu, de functies, de lijst met spelers in het geheugen."
 Klik 2: "Eronder het besturingssysteem. Dat weet hoe bestanden werken. Ons programma weet dat niet."
 Klik 3: "De laptop zelf: geheugen, schijf, scherm."
 Klik 4: "Als de functie bewaar_lijst het bestand schrijft, praat ons programma niet met de schijf. Het vraagt het besturingssysteem, met open(). Dat stuurt de schijf aan. Het bestand staat uiteindelijk op de schijf, in de fysieke laag. Elke laag praat alleen met zijn buren."
-Waarop de klas let: gaat elke pijl naar een buurlaag? Wie verklaart: een leerling zegt waar het bestand staat en waarom.
-Wat dit ons helpt: als de gebruiker een andere laptop krijgt, veranderen de onderste lagen en blijft onze code hetzelfde. Als wij een functie toevoegen, verandert alleen de bovenste laag.
+De klas let op de vraag: gaat elke pijl naar een buurlaag? Een leerling zegt waar het bestand staat en waarom.
+Het voordeel: als de gebruiker een andere laptop krijgt, veranderen de onderste lagen en blijft onze code hetzelfde. Als wij een functie toevoegen, verandert alleen de bovenste laag.
 -->
 
 ---
@@ -256,7 +256,7 @@ Wat typ je, en wat komt eruit? Schrijf het op je wisbordje.
 BEGELEIDE INOEFENING en CONTROLE 4 (0:27 tot 0:32). Ik doe: de kaart van tel_komers, slide 7. Wij doen: samen de kaart van genoeg_spelers (erin: een getal en een minimum; eruit: waar of niet waar; voorbeeld: genoeg_spelers(8, 8) geeft True). Jij doet: elke groep schrijft op papier de kaart van één functie uit de eigen eisenlijst met een voorbeeld, en ruilt met de buurgroep.
 De buurgroep schrijft een aanroep op het wisbordje en wat eruit komt, zonder de schrijvers iets te vragen. Daarna kijken de schrijvers: klopt het? Een kaart waaruit niemand een aanroep kan maken, heeft geen goed voorbeeld.
 Alle bordjes tegelijk omhoog: CONTROLE 4. Goed: een aanroep met een argument van het goede soort en een uitkomst van het goede soort, passend bij de kaart.
-Minder dan 80% goed: de kaart van genoeg_spelers samen herschrijven met een voorbeeld.
+Heeft minder dan 80% het goed, dan schrijven we de kaart van genoeg_spelers samen opnieuw, met een voorbeeld.
 -->
 
 ---
@@ -266,7 +266,7 @@ Minder dan 80% goed: de kaart van genoeg_spelers samen herschrijven met een voor
 - Blad 5 tot 9: ieder een deel
 - Eerste twee minuten: geen hulp
 - Vast? Hulpkaart, dan buur, dan ik
-- Klaar? Kaarten voor zou-moeten-eisen
+- Klaar? Maak kaarten voor zou-moeten-eisen
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -277,7 +277,7 @@ Niet af? Huiswerk.
 <Timer :minuten="13" />
 
 <!--
-ZELFSTANDIG WERKEN, in de groep (0:32 tot 0:45). Alleen starten als controle 2 tot en met 4 goed gingen. Werkblad blad 5 tot en met 9 (blad 9 is de controle in de laatste 4 minuten). Elk groepslid kiest een eigen onderdeel; de laatste 4 minuten wissel je en lees je elkaars werk: past mijn kaart bij jouw functie, past jouw schets bij mijn gegevens?
+ZELFSTANDIG WERKEN, in de groep (0:32 tot 0:45). Begin pas als controle 2 tot en met 4 goed gingen. Werkblad blad 5 tot en met 9 (blad 9 is de controle in de laatste vier minuten). Elk groepslid kiest een eigen onderdeel; in de laatste vier minuten wisselen ze en lezen ze elkaars werk: past mijn kaart bij jouw functie, past jouw schets bij mijn gegevens?
 Ik zeg de zes punten: wat (blad 5 tot en met 9, elk een eigen deel), hoe (in de groep, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik lees het ontwerp na de les; wat niet af is, is huiswerk) en klaar (de kaarten van de zou-moeten-eisen).
 Wie bij controle 2, 3 of 4 fout had, werkt eerst met mij aan blad 5. Ik vraag "Hoe controleer je dat de buurgroep deze kaart kan gebruiken?" of "Waar staat het antwoord op de derde vraag?".
 Ik loop langs en kijk: heeft elke moet-eis een functie? Staat er bij elke kaart een voorbeeld? Klopt de eruit-kolom met wat de aanroeper nodig heeft?
@@ -286,14 +286,14 @@ Wat niet af is, is huiswerk. De gegevens en de functiekaarten zijn het belangrij
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
-1. Eén functiekaart van je product, met voorbeeld
+1. Schrijf één functiekaart van je product, met voorbeeld
 2. Wat ziet de gebruiker na een foute invoer?
 3. Welke laag verandert bij een nieuwe laptop?
 
 <!--
-EXIT-TICKET (0:45 tot 0:49). Alleen, op een briefje, naam en groep erop, inleveren bij de deur. Per vraag het doel: vraag 1 doel 1, vraag 2 doel 2, vraag 3 doel 3. Na de les noteer ik per vraag het percentage goed en fout (zie het lesplan). Antwoorden staan in de antwoorden.
+EXIT-TICKET (0:45 tot 0:49). Iedereen werkt alleen, op een briefje met naam en groep, en levert het in bij de deur. Per vraag het doel: vraag 1 doel 1, vraag 2 doel 2, vraag 3 doel 3. Na de les noteer ik per vraag het percentage goed en fout (zie het lesplan). Antwoorden staan in de antwoorden.
 Ik leg de briefjes per groep naast elkaar: schrijven twee leerlingen van één groep een kaart die niet bij elkaar past, dan weet ik welke afspraak nog niet is gemaakt.
 -->
 

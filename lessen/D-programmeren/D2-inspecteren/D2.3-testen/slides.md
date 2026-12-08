@@ -29,9 +29,9 @@ clicks: 1
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit D2.2: de drie soorten fouten.
-Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft een letter en houdt hem op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is C: het programma loopt tot het eind en doet iets anders dan je bedoelde.
-Wie A of B kiest, haalt de soorten door elkaar: die twee geven altijd een melding. Wie D kiest, gelooft een programma dat niet klaagt.
+Wie A of B kiest, haalt de soorten door elkaar: die twee geven altijd een melding. Wie D kiest, gelooft een programma dat geen melding geeft.
 Dit blijft een uitlegvraag over soorten fouten. Daarachter een traceervraag, mondeling, uit D1.5 (een eerdere unit): ik schrijf leeftijd = 12 en if leeftijd < 12: print("kind") met else: print("volwassene") op het bord. "Wat print dit?" Antwoord: volwassene, want 12 is niet kleiner dan 12. Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 Vervolgvraag mondeling: "Hoe kom je er dan achter?" Antwoord dat ik zoek: je moet zelf weten wat eruit hoort te komen. Verwacht tegenover gekregen, de woorden van vorige les.
 Viel vraag 3 van het exit-ticket van D2.2 tegen, dan vraag ik door: "En wat doe je als verwacht en gekregen verschillen?" Naspelen met een kleine invoer, dan inperken met een print.
@@ -51,7 +51,7 @@ De eis: een cijfer van 5,5 of hoger is voldoende, lager is onvoldoende. Onder de
 | `oordeel(9)` | voldoende | voldoende |
 
 <!--
-ONTDEKKEN (0:03 tot 0:05). Een klasgenoot heeft de functie oordeel geschreven. De code zie je niet. Hij heeft drie tests gedaan, en ze kloppen alle drie.
+ONTDEKKEN (0:03 tot 0:05). Een klasgenoot heeft de functie oordeel geschreven. De code zie je niet. Hij heeft drie tests uitgevoerd, en ze kloppen alle drie.
 Op het wisbordje: ja of nee. Is de functie goed? Tegelijk omhoog. Ik turf en zeg niet wat goed is. De meesten schrijven ja.
 "Wie nee schreef: waarom twijfel je?" Ik laat één leerling antwoorden en ga door.
 -->
@@ -136,7 +136,7 @@ CONTROLE 1 (0:14 tot 0:16), doel 1. Wisbordjes, tegelijk omhoog. Daarna klikken.
 Goed is B: bij 20 slaat de uitkomst om.
 Wie A of C kiest, noemt een gewoon geval: een waarde midden in een stuk. Wie D kiest, noemt een ongeldige invoer.
 Vervolgvraag op het wisbordje: "Welke waarde hoort er als paar bij 20?" 19,99 (of 19). Aan elke kant van de grens één.
-Minder dan 80% goed: terug naar slide 4, "Toon de grenzen", en samen bij elke grens het paar aanwijzen.
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 4, "Toon de grenzen", en samen bij elke grens het paar aanwijzen.
 -->
 
 ---
@@ -173,9 +173,9 @@ UITLEG stap 2 en VOORDOEN, hardop denken (0:16 tot 0:23). Eén nieuw idee: de ko
 De functie heet tarief(leeftijd). De code staat er expres niet bij: ik test tegen de eis.
 Eén klik per denkstap, de zinnen staan onder de tabel en in het lesplan. Ik stel mezelf steeds dezelfde drie vragen: "Welke stukken zijn er?" "Waar liggen de grenzen?" "Wat mag niet?"
 Vóór klik 2: "Welke twee leeftijden test ik bij de eerste grens?" De klas zegt het, dan klik ik.
-Vóór klik 5: "Wie durft te zeggen dat alle acht kloppen?" Dan klikken. De klas let op de rij bij 65; een leerling verklaart waarom die test de fout vangt.
+Vóór klik 5: "Wie durft te zeggen dat alle acht kloppen?" Dan klikken. De klas let op de rij bij 65; een leerling verklaart waarom die test de fout vindt.
 Ik loop de tabel regel voor regel na en zeg de waarden hardop. Haakt de klas af, dan ga ik terug naar de vorige klik en laat ik een leerling die rij uit de eis halen.
-Na klik 5: "Had ik verwacht pas ingevuld na het uitvoeren, dan had ik bij 65 volwassene opgeschreven en gedacht: zal wel kloppen."
+Na klik 5: "Had ik de kolom verwacht pas na het uitvoeren ingevuld, dan had ik bij 65 volwassene opgeschreven en gedacht: zal wel kloppen."
 En: "Ik weet nu ook waar ik moet zoeken: bij de vergelijking met 65. De test is stap 1 van vorige les, het naspelen, en de helft van stap 2."
 -->
 
@@ -192,7 +192,7 @@ CONTROLE 2 (0:23 tot 0:25), doel 2. Wisbordjes, tegelijk omhoog. Daarna klikken.
 Goed is D: de eis zegt wat eruit moet komen. De code zegt alleen wat eruit komt.
 Wie B kiest, test het programma met zichzelf: dan klopt elke test, ook met een fout erin. Wie A kiest, doet bijna hetzelfde: wie de code naleest, neemt de fout van de schrijver over.
 Vervolgvraag mondeling: "De test bij 65 klopt niet. Wat kan er dan fout zijn?" De functie, of mijn verwachting. Eerst de eis nog eens lezen.
-Minder dan 80% goed: terug naar de vorige slide, klik 4 en 5 opnieuw.
+Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, klik 4 en 5 opnieuw.
 -->
 
 ---
@@ -264,12 +264,12 @@ CONTROLE 3 (0:29 tot 0:31), doel 3. Wisbordjes, tegelijk omhoog. Daarna klikken.
 Goed is A: helft(8) is 4, de eerste bewering is waar en er gebeurt niets. helft(7) is 3 (// kapt af, D1.4), en 3 is niet 3.5: het programma stopt op regel 5.
 Wie B kiest, denkt dat assert nooit stopt. Wie C kiest, denkt dat assert de uitkomst print: assert print niets. Wie D kiest, denkt dat elke assert stopt, of rekent 8 // 2 verkeerd uit.
 Vervolgvraag mondeling: "Komt Klaar nog op het scherm?" Nee: na een assert die niet klopt, stopt het programma.
-Minder dan 80% goed: terug naar de vorige slide, en de drie asserts daar hardop één voor één uitvoeren.
+Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, en de drie asserts daar hardop één voor één uitvoeren.
 -->
 
 ---
 
-# Samen: vangt jouw tabel de fout?
+# Samen: vindt jouw tabel de fout?
 
 <Grenslijn :start="1" />
 
@@ -279,8 +279,8 @@ De eis is dezelfde als bij het ontdekken. Versie B en C hebben elk een andere fo
 Rij 1 (gewoon) vul ik op het bord in, de klas zegt voor (ik doe). Rij 2 en de twee randgevallen bij 5,5 in tweetallen (wij doen). De rest alleen (jij doet): de randen bij 10 en bij 1. De buitenste waarde van die paren is meteen een ongeldige invoer.
 CONTROLE 4 op het wisbordje: "Schrijf je randgevallen bij de bovenste grens op, elk met wat je verwacht." Goed: 10 met voldoende, en 10,5 (of 11) met ongeldig.
 Wie 9 en 10 schrijft, blijft aan één kant van de grens. Wie bij 10 ongeldig verwacht, leest "boven de 10" als "vanaf 10".
-Dan pas de demo: ik test de waarden die de klas noemt. De klas let op welke rij van de eigen tabel de fout vangt. Versie B: 10 geeft ongeldig. "Wiens tabel had deze gevangen?" Handen. Dan versie C: 0 en 0,5 geven onvoldoende. "En deze?"
-Minder dan 80% goed bij het wisbordje: "Toon de grenzen" en samen bij elke grens het paar aanwijzen voor ik de versies test.
+Dan pas de demo: ik test de waarden die de klas noemt. De klas let op welke rij van de eigen tabel de fout vindt. Versie B: 10 geeft ongeldig. "Welke tabel had deze fout gevonden?" Handen. Dan versie C: 0 en 0,5 geven onvoldoende. "En deze?"
+Heeft minder dan 80% het goed bij het wisbordje, dan zet ik "Toon de grenzen" aan en wijzen we samen bij elke grens het paar aan voordat ik de versies test.
 -->
 
 ---

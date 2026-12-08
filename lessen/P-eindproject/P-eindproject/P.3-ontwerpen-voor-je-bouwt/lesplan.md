@@ -114,7 +114,7 @@ Vier controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag op slide 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Welke kaart kan Daan gebruiken zonder de code? | C (`tel_komers(spelers)` geeft een getal, bijvoorbeeld 2) | 1 | Terug naar slide 4, klik 3: welk woord maakte het verschil? (getal) |
-| 2 | 10 | Na het kiezen van 2 komt er niets. Welke vraag mist? | B (wat gebeurt er nu?) | 2 | Nog een voorbeeld: na het invoeren van een naam komt geen bevestiging. Welke vraag? |
+| 2 | 10 | Je kiest 2 en er gebeurt niets. Welke vraag ontbreekt? | B (wat gebeurt er nu?) | 2 | Nog een voorbeeld: na het invoeren van een naam komt geen bevestiging. Welke vraag? |
 | 3 | 12 | De groep voegt een functie toe. Welke laag verandert? | A (de toepassingslaag) | 3 | Nog één: Noor krijgt een andere laptop met een ander besturingssysteem. Welke lagen? (de onderste twee) |
 | 4 | 13 | Een aanroep van de functie van de buren, met uitkomst (schrijf en toon) | een aanroep met een argument van het goede soort en een uitkomst van het goede soort | 1 | De kaart van `genoeg_spelers` samen herschrijven met een voorbeeld |
 

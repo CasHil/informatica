@@ -77,7 +77,7 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 1 | 5, 6 | Een ontwerpkeuze heeft drie delen: keuze, model, verwachting die een test kan weerleggen | Nieuwe modellen, het volledige dossier |
 | 2 | 7 | De planning: vier mijlpalen en wie ze aftekent | Het beoordelingsmodel (O3.3) |
 
-**Ontdekken (slide 3, 3 minuten).** Studieplek is een verzonnen app: je boekt een plek in de mediatheek. Het scherm heeft drie ontwerpkeuzes: A een kleine knop in de hoek, B een menu met negen gelijke links, C een lichtgrijze datum. Voor de eerste klik: wisbordje, schrijf A, B of C en één modelwoord waarom (Fitts, Hick, contrast, kleur, geheugen). Ik tel de verdeling op het bord. Dan drie klikken: de uitslag van een verzonnen test met vier testers (A: 3 van 4 tikten er eerst naast, ernst 2. B: alle 4 slaagden, maar zochten lang, ernst 1. C: 3 van 4 boekten de verkeerde dag, ernst 3). Na elke klik: "Wie had dit verwacht?" Handen omhoog. De vierde klik zegt: de verwachting stond vooraf niet op papier, dus niemand kon zien wie gelijk had. Ik zeg dat de getallen verzonnen zijn.
+**Ontdekken (slide 3, 3 minuten).** Studieplek is een verzonnen app: je boekt een plek in de mediatheek. Het scherm heeft drie ontwerpkeuzes: A een kleine knop in de hoek, B een menu met negen gelijke links, C een lichtgrijze datum. Vóór de eerste klik schrijft de klas A, B of C op het wisbordje, met één modelwoord als reden (Fitts, Hick, contrast, kleur, geheugen). Ik tel de verdeling op het bord. Dan drie klikken: de uitslag van een verzonnen test met vier testers (A: 3 van 4 tikten er eerst naast, ernst 2. B: alle 4 slaagden, maar zochten lang, ernst 1. C: 3 van 4 boekten de verkeerde dag, ernst 3). Na elke klik: "Wie had dit verwacht?" Handen omhoog. De vierde klik zegt: de verwachting stond vooraf niet op papier, dus niemand kon zien wie gelijk had. Ik zeg dat de getallen verzonnen zijn.
 
 De klas let tijdens de uitslag op wie een verwachting had en of daar een getal bij hoorde. Na klik 4 verklaart een leerling, door mij gekozen met een naamstokje, waarom niemand kon zien wie gelijk had.
 
@@ -110,7 +110,7 @@ Drie controlemomenten, plus de ophaalvraag. Bij elk moment geldt dezelfde regel:
 
 Wat de foute antwoorden betekenen:
 
-- Moment 1, antwoord A (gebruikers vinden het fijn), B (overzichtelijk) of D (mooi): een mening of een gevoel; een test kan dat niet weerleggen. Vraag: "Welk getal kun je tellen?"
+- Moment 1, antwoord A (gebruikers vinden het fijn), B (overzichtelijk) of D (mooi): een mening of een gevoel; een test kan dat niet weerleggen. Ik vraag: "Welk getal kun je tellen?"
 - Moment 2, antwoord A (tik op Boek) of D (zoek de knop in de hoek): een aanwijzing waar de knop zit; je test dan alleen of de tester tikt waar jij zegt. Antwoord C (test of de knop duidelijk is): dat is de testvraag, geen taak voor de tester.
 - Moment 3, antwoord A (de tekst eerst, die is makkelijk): de leerling kiest wat makkelijk is; dat mag een tweede reden zijn, niet de eerste. Antwoord B (beide even belangrijk): rekent niet. Antwoord C (niets, twee testers is te weinig): gebruikt "te weinig" als reden om niets te doen; met twee testers beweer je niet dat het altijd gebeurt, je zegt wat je zag.
 

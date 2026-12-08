@@ -32,10 +32,10 @@ WHERE cijfer < 5.5;
 <Keuze :opties="['3', '5', '24', '4']" :goed="3" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit C5.2: SELECT met WHERE. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit C5.2: SELECT met WHERE. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Daarna klik ik pas.
 Goed: D (4). Wie B (5) kiest, leest < als "kleiner dan of gelijk aan": 5,5 staat er ook in, maar die telt niet mee.
 Wie C (24) kiest, vergeet dat WHERE rijen weghaalt: alle 24 cijfers staan in de tabel.
-Wie A (3) heeft een rij gemist: laat de tabel op het werkblad zien en tel samen (4,5 en 5,0 en 4,0 en 5,0).
+Wie A (3) heeft een rij overgeslagen: laat de tabel op het werkblad zien en tel samen (4,5 en 5,0 en 4,0 en 5,0).
 Tweede vraag mondeling, uit D1.16: "In een dictionary cijfers = {"Daan": 4.5, "Sam": 6.5}, wat geeft cijfers["Daan"]?" (4.5: je zoekt op een sleutel). Wie "Daan" of een foutmelding zegt, zoekt nog niet op sleutel.
 Dan: "Deze vier rijen gebruiken we nu."
 -->
@@ -65,7 +65,7 @@ Verwacht: Daan Wiskunde, Milan Wiskunde, Ravi Engels, Ravi Informatica.
 clicks: 4
 ---
 
-# Zo zocht je: elke rij zoekt zijn partner
+# Zo zocht je: bij elke rij hoort een partner
 
 <JoinSpoor />
 
@@ -112,7 +112,7 @@ Doel 3 laat zich het best zien met één verrassing straks: een leerling die in 
 
 ---
 
-# Zo schrijf je het zoeken op als query
+# Zo zet je het zoeken om in een query
 
 ```sql {all|2|3-4|1|5}{lines:true}
 SELECT leerlingen.voornaam, cijfers.cijfer
@@ -196,7 +196,7 @@ JOIN vakken
 CONTROLE 2 (0:22 tot 0:23). Doel 1 en 2. Wisbordjes, dan klikken.
 Goed: C. Zelfde patroon als bij leerlingen: de verwijzing (vak_id in cijfers) gelijk aan de primaire sleutel (vak_id in vakken).
 Wie B kiest, vergelijkt een cijfer met een nummer. Beide kolommen zijn getallen, maar ze betekenen iets anders: dat vindt de database niet erg, de uitkomst is gewoon fout.
-Wie A of D kiest, mist het idee van de sleutel. Terug naar slide 4, klik 3: "Welk getal in cijfers verwijst naar vakken?"
+Wie A of D kiest, snapt het idee van de sleutel niet. Terug naar slide 4, klik 3: "Welk getal in cijfers verwijst naar vakken?"
 -->
 
 ---
@@ -228,7 +228,7 @@ layout: statement
 build: words
 ---
 
-# Een JOIN houdt alleen rijen <Marker>met een partner</Marker>
+# Na een JOIN blijven alleen rijen <Marker>met een partner</Marker> over
 
 <!--
 UITLEG stap 3 (0:26). Het nieuwe idee in één zin: een rij zonder partner valt weg. Dit heet een inner join; JOIN is hetzelfde als INNER JOIN.
@@ -274,7 +274,7 @@ BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:35). Werkblad opdracht 2.
 2b wij doen: Informatica-cijfers met voornaam, hoogste cijfer bovenaan. De klas zegt de regels voor; ik schrijf.
 2c jij doet: alleen, op papier, 2 minuten. Dan op het wisbordje: hoeveel rijen verwacht je? Dan klikken.
 Goed: B (3). Ravi heeft drie cijfers: Engels 4,0 en twee keer Informatica. Eén resultaatrij per cijfer.
-Wie 2 zegt, telt alleen de onvoldoendes of de vakken. Wie 8 zegt, telt de leerlingen of mist de ON-regel (zie opdracht 3b).
+Wie 2 zegt, telt alleen de onvoldoendes of de vakken. Wie 8 zegt, telt de leerlingen of vergeet de ON-regel (zie opdracht 3b).
 Minder dan 80% goed: 2c samen op het bord opbouwen voor ik de klas loslaat.
 -->
 
@@ -309,7 +309,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 
 1. Maak af: `FROM cijfers JOIN vakken ON ...`
 2. Wat doet de regel na ON?
-3. Zit Fenna, zonder cijfers, in een JOIN?
+3. Staat Fenna, zonder cijfers, in het resultaat van een JOIN?
 4. Wat snap je nog niet helemaal?
 
 <!--

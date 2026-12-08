@@ -11,7 +11,7 @@ import { useSlideContext } from '@slidev/client'
 const vragen = [
   { v: 'Wat wil de site?', a: 'Dat ik nu boek.' },
   { v: 'Wat wil ik?', a: 'Rustig vergelijken.' },
-  { v: 'Duwt het ontwerp tegen mij in?', a: 'Ja: haast.' },
+  { v: 'Werkt het ontwerp mij tegen?', a: 'Ja: haast.' },
 ]
 const { $clicks } = useSlideContext()
 const klik = computed(() => Math.max(0, $clicks.value ?? 0))

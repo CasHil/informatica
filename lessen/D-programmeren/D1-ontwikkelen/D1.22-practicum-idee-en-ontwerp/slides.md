@@ -31,7 +31,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.9 en D1.19.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is B: eerst wat het moet kunnen, zoals bij het raadspel.
 Wie C kiest, noemt de eerste stap van het bouwen (D1.19). Dat is les 2. "Hoe weet je welke functies je aanroept?" Uit het ontwerp.
-Wie A kiest, begint midden in het programma. Wie D kiest, kiest gereedschap voor hij weet wat hij maakt.
+Wie A kiest, begint midden in het programma. Wie D kiest, kiest gereedschap voordat hij weet wat hij maakt.
 Vervolgvraag: "Hoe heette zo'n zin in D1.9, en wanneer was hij goed?" Een eis; goed als je hem kunt testen.
 Ophaalvraag uit een eerdere unit (S.2), mondeling: "In S.2 splitste je een probleem in stukken voordat je een stappenplan schreef. Waarom eerst in stukken?" Elk stuk is klein genoeg om te schrijven en te controleren. Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 Brug: "Bij het raadspel gaf ik je de eisen. Deze keer schrijf je ze zelf."
@@ -47,7 +47,7 @@ clicks: 4
 
 <!--
 ONTDEKKEN (0:03 tot 0:06). CONTROLE 1, zonder norm. Mijn programma: de uitleenlijst. Ik leen spullen uit en weet niet meer aan wie.
-"Ik heb één les om te bouwen. Welke drie wensen bouw ik het eerst, zodat ik daarna al iets heb waar ik wat aan heb?" Eén wisbordje per tweetal, één minuut, drie letters.
+"Ik heb één les om te bouwen. Welke drie wensen bouw ik als eerste, zodat ik daarna al iets heb waar ik wat aan heb?" Eén wisbordje per tweetal, één minuut, drie letters.
 Bordjes omhoog. Eén tweetal licht toe. Dan pas klikken.
 Klik 1: A, B en D. Zonder toevoegen en tonen heb ik niets; met tellen doet het iets wat een papiertje niet kan. Een andere derde keuze mag, als hij klein is.
 Klik 2: C, E en G kunnen later. "Bewaren voelt belangrijk. Toch kan ik zonder bestand al alles testen."
@@ -64,7 +64,7 @@ layout: statement
 De kern is klein en doet al iets nuttigs.
 
 <!--
-ONTDEKKEN, de naam (0:06 tot 0:07). Wat je het eerst bouwt, heet de kern. Wat er daarna bij kan, zijn uitbreidingen.
+ONTDEKKEN, de naam (0:06 tot 0:07). Wat je als eerste bouwt, heet de kern. Wat er daarna bij kan, zijn uitbreidingen.
 De toets voor de kern: kun je het in één les bouwen, en heb je er dan al iets aan?
 De toets voor een uitbreiding: het programma werkt ook zonder.
 -->
@@ -78,7 +78,7 @@ clicks: 3
 <Stagger :at="1">
 
 - Opstellen: schrijf een kern-eis met test
-- Maken: noem een functie met erin, eruit
+- Ontwerpen: beschrijf een functie met erin en eruit
 - Plannen: wat is af na les 2?
 
 </Stagger>
@@ -131,7 +131,7 @@ clicks: 1
 <!--
 CONTROLE 2 (0:15 tot 0:16.30). Wisbordjes, tegelijk omhoog.
 Goed is C: ik zet drie spullen in de lijst en verwacht drie regels met 1, 2 en 3.
-Wie A of B kiest, schrijft een wens. Er is geen invoer met een verwachte uitkomst te bedenken.
+Wie A of B kiest, schrijft een wens. Daar bedenk je geen invoer met een verwachte uitkomst bij.
 Wie D kiest, zegt hoe de code eruitziet. Een eis zegt wat de gebruiker merkt.
 Minder dan 80% goed: bij elke optie samen de vraag "Welke invoer geef ik, en wat moet ik dan zien?"
 -->
@@ -182,7 +182,7 @@ clicks: 1
 <!--
 CONTROLE 4 (0:30 tot 0:32). Pen neer. Wisbordjes, tegelijk omhoog. Dit is stap 3 van het werkblad: de gegevens.
 Goed is B: één ding met een paar eigenschappen is een dictionary, veel van die dingen is een lijst (D1.17).
-Wie A kiest: het kan, maar verschuift één lijst, dan klopt niets meer (D1.16). Wie C kiest: met een tekst kun je niet rekenen. Wie D kiest: dan kun je er niet met een lus langs.
+Wie A kiest: het kan, maar verschuift er één lijst, dan klopt niets meer (D1.16). Wie C kiest: met een tekst kun je niet rekenen. Wie D kiest: dan kun je er niet met een lus langs.
 Minder dan 80% goed: de kaarten van D1.17 op het bord. Eén kaart, een stapel kaarten.
 -->
 

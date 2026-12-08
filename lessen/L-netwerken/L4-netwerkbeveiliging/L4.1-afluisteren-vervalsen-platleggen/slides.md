@@ -22,15 +22,15 @@ Klaarleggen: wisbordjes en stiften, werkblad L4.1 (één per leerling), exit-tic
 clicks: 1
 ---
 
-# Eén server met alles valt om. Welke eigenschap?
+# Eén server met alles valt uit. Welke eigenschap?
 
 <Keuze :opties="['Vertrouwelijkheid', 'Integriteit', 'Beschikbaarheid']" :goed="2" />
 
 <!--
 VOORKENNIS (0:00 tot 0:02). CONTROLE 1. Ophalen uit L3.1 (zwakke schakel) en E2.1 (drie eigenschappen).
-Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
-Wie A kiest, denkt dat niemand erbij kunnen een geheim lek is. Wie B kiest, ziet niets dat veranderd is: er is niets onjuist, het is alleen weg.
-Vervolgvraag: "Zou je ook iets anders kunnen doen dan de server platleggen?" Overgang: "Vandaag kijken we naar wie er onderweg zit."
+Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
+Wie A kiest, denkt dat het een geheim lekt als niemand er nog bij kan. Wie B kiest, ziet niets dat veranderd is: er is niets onjuist, het is alleen weg.
+Vervolgvraag: "Zou je ook iets anders kunnen doen dan de server platleggen?" Ik maak de overgang: "Vandaag kijken we naar wie er onderweg zit."
 Ophaalvraag uit een eerdere unit, mondeling (L1.3): "Een zender krijgt geen bevestiging. Wat doet hij na de time-out?" Hij stuurt het stuk opnieuw. Ik wacht minstens drie seconden, kies een leerling met een naamstokje en laat een tweede leerling het antwoord in eigen woorden herhalen. Wie "niets" of "wachten" zegt, kent de time-out nog niet: ik zeg het antwoord en laat de klas het herhalen. Ik heb dit straks nodig bij tegenhouden.
 -->
 
@@ -49,7 +49,7 @@ clicks: 3
 </Stagger>
 
 <!--
-OVERZICHT (0:02 tot 0:03). Voorstructurering: wat L4 oplevert en hoe de drie lessen samenhangen. Eén klik per punt.
+OVERZICHT (0:02 tot 0:03). Voorstructurering: wat L4 oplevert en hoe de drie lessen samenhangen. Bij elke klik komt één punt.
 "Vandaag kijken we wat een aanvaller kan. Dan wat ertegen helpt, en wat niet. Aan het eind adviseer je zelf een organisatie." Daarna meteen door naar het briefje van Sam.
 -->
 
@@ -63,8 +63,8 @@ build: lines
 Maak 10 euro over aan Noor.
 
 <!--
-ONTDEKKEN (0:03 tot 0:06). Het briefje gaat langs drie tussenstations: de wifi en twee routers, dan de bank (E1.6, E1.7). Teken de route op het bord.
-Tweetallen, twee minuten: "Eén tussenstation is slecht en wil dwarsliggen. Wat kan die hand allemaal met het briefje doen? Schrijf zoveel mogelijkheden als je kunt bedenken."
+ONTDEKKEN (0:03 tot 0:06). Het briefje gaat langs drie tussenstations: de wifi en twee routers, dan de bank (E1.6, E1.7). Ik teken de route op het bord.
+Tweetallen, twee minuten: "Eén tussenstation is kwaadwillend en wil dwarsliggen. Wat kan dat station allemaal met het briefje doen? Schrijf zoveel mogelijkheden op als je kunt bedenken."
 Ik zoek in de antwoorden vier dingen: lezen, veranderen, tegenhouden, een eigen briefje sturen. Ik zeg nog niets. Het gaat om het bedenken, niet om iets uit te voeren.
 -->
 
@@ -72,15 +72,15 @@ Ik zoek in de antwoorden vier dingen: lezen, veranderen, tegenhouden, een eigen 
 clicks: 4
 ---
 
-# Wat kan een slechte hand doen?
+# Wat kan een kwaadwillend tussenstation doen?
 
 <BriefReis />
 
 <!--
-ONTDEKKEN (0:06 tot 0:10). Bedien met klikken, eerst voorspellen. Per klik: "Wie noemde dit?"
-Klik 1: lezen. "Merken Sam of de bank het?" Nee. Klik 2: veranderen. Klik 3: vervalsen, een eigen briefje met Van: Sam. Klik 4: tegenhouden. Zeg erbij: de zender merkt het alleen doordat de bevestiging uitblijft (L1.3); hij stuurt na de time-out opnieuw en wordt weer tegengehouden. Tegenhouden lijkt dus op verlies.
-Voor het afspelen zeg ik waarop de klas let: wat merken Sam en de bank? Na klik 4 verklaart een leerling waarom tegenhouden op verlies lijkt.
-Onderaan verschijnt de eigenschap die geraakt wordt. Vraag eerst "welke eigenschap?" (E2.1) voor je klikt.
+ONTDEKKEN (0:06 tot 0:10). Ik bedien de slide met klikken en de klas voorspelt eerst. Bij elke klik vraag ik: "Wie noemde dit?"
+Klik 1: lezen. "Merken Sam of de bank het?" Nee. Klik 2: veranderen. Klik 3: vervalsen, een eigen briefje met Van: Sam. Klik 4: tegenhouden. Ik zeg erbij dat de zender het alleen merkt doordat de bevestiging uitblijft (L1.3). Hij stuurt na de time-out opnieuw en wordt weer tegengehouden. Tegenhouden lijkt dus op verlies.
+Voordat ik afspeel, zeg ik waarop de klas let: wat merken Sam en de bank? Na klik 4 verklaart een leerling waarom tegenhouden op verlies lijkt.
+Onderaan verschijnt de eigenschap die geraakt wordt. Voordat ik klik, vraag ik eerst "welke eigenschap?" (E2.1).
 Let op: dit is een verhaal over wat een tussenstation kan, geen aanwijzing hoe. Als iemand vraagt hoe dat dan precies gaat: "Dat leren we niet. Wel hoe je het tegenhoudt, volgende les."
 -->
 
@@ -94,7 +94,7 @@ build: words
 <!--
 ONTDEKKEN (0:10 tot 0:11). De ontdekking in één zin, door de klas zelf gevonden. Een pakketje is niet van jou terwijl het onderweg is.
 Een leerling noemt de bijbehorende eigenschap bij elk van de drie (E2.1).
-L1.2 zei: een router leest alleen de koppen verbinding en internet. Zeg: "Dat is een afspraak (L1.1), geen slot. Een slecht station houdt zich er niet aan en kan ook de rest lezen."
+L1.2 zei: een router leest alleen de koppen verbinding en internet. Ik zeg: "Dat is een afspraak (L1.1), geen slot. Een slecht station houdt zich er niet aan en kan ook de rest lezen."
 -->
 
 ---
@@ -113,7 +113,7 @@ clicks: 3
 
 <!--
 DOELEN (0:11 tot 0:12). Na het spel, omdat de klas de drie dingen zelf noemde.
-Per doel een werkwoord en hoe je het laat zien: indelen (controle 2 en opdracht 1), uitleggen in twee zinnen (exit-ticket vraag 2) en uitleggen waarom blokkeren niet altijd helpt (controle 4 en exit-ticket vraag 3).
+Elk doel heeft een werkwoord en zegt hoe je het laat zien: indelen (controle 2 en opdracht 1), uitleggen in twee zinnen (exit-ticket vraag 2) en uitleggen waarom blokkeren niet altijd helpt (controle 4 en exit-ticket vraag 3).
 Waarom dit ertoe doet: een maatregel kiezen kun je pas als je weet wat de aanvaller doet en waar hij zit. Dat is de volgende les.
 -->
 
@@ -151,7 +151,7 @@ Afluisteren is passief. Veranderen, vervalsen en tegenhouden zijn actief.
 UITLEG stap 1 (0:12 tot 0:15). Eén nieuw idee: passief of actief. Een passieve aanvaller laat de pakketjes ongemoeid, dus Sam en de bank zien niets: de pakketjes zijn gewoon aangekomen.
 Daarom is afluisteren zo gemeen: je ontdekt het niet achteraf. Actief laat soms sporen: een bedrag dat niet klopt, een pakketje dat niet aankomt.
 Dit is dieper dan E2.1: daar noemden we afluisteren als bedreiging; hier is het het passieve geval.
-Wat hier nog niet bij komt: waar de aanvaller zit (wifi, router, kabel) en hoe je het tegenhoudt.
+Wat hier nog niet aan bod komt: waar de aanvaller zit (wifi, router, kabel) en hoe je het tegenhoudt.
 -->
 
 ---
@@ -195,8 +195,8 @@ Een van de twee komt van een aanvaller. Van is tekst die de afzender zelf invult
 </style>
 
 <!--
-UITLEG stap 2 (0:16 tot 0:18). Eén nieuw idee: de afzender is een bewering. Eerst voorspellen: "Welke is echt?" Niemand kan dat zien. Dat is het punt.
-Vergelijk met een brief: ik kan op de envelop een andere naam zetten. Niemand onderweg controleert het.
+UITLEG stap 2 (0:16 tot 0:18). Eén nieuw idee: de afzender is een bewering. De klas voorspelt eerst: "Welke is echt?" Niemand kan dat zien. Dat is het punt.
+Ik vergelijk het met een brief: ik kan op de envelop een andere naam zetten. Niemand onderweg controleert het.
 Het Van staat in de kop internet (L1.2) en de afzender zet het zelf. Gevolgen in het echt: een mail die lijkt van de directeur, een nep-site die lijkt op de echte (ook een DNS-antwoord uit L2.2 is een bewering), een nep-wifi met de naam van het café. Het raakt de integriteit: het bericht is niet van wie het zegt.
 Boeken noemen "echtheid van de afzender" soms een vierde eigenschap (authenticiteit). Ik houd het hier bij drie en zeg: "klopt het, ook wat betreft afzender?".
 -->
@@ -210,11 +210,11 @@ clicks: 3
 <Tussenman />
 
 <!--
-UITLEG stap 2 (0:18 tot 0:20), de tussenman. Eén klik per stap; voorspel eerst wat er komt.
-Voor de eerste klik zeg ik waarop de klas let: wie praat met wie? Na klik 3 verklaart een leerling waarom Sam en de bank niets merken.
+UITLEG stap 2 (0:18 tot 0:20), de tussenman. Bij elke klik hoort één stap; de klas voorspelt eerst wat er komt.
+Vóór de eerste klik zeg ik waarop de klas let: wie praat met wie? Na klik 3 verklaart een leerling waarom Sam en de bank niets merken.
 Klik 1: Sam stuurt naar de "bank" maar praat met de tussenman. Klik 2: hij praat ook met de echte bank. Beiden denken dat alles gewoon is. Klik 3: hij kan alles lezen, veranderen of weggooien.
 Naam: man-in-the-middle, in het Nederlands "tussenman". Het is de combinatie van wat de klas zelf bedacht: lezen, veranderen, vervalsen.
-Wat nog niet: hoe de tussenman er komt (niet nodig), en hoe je hem herkent: dat is de volgende les (certificaat).
+Wat hier niet aan bod komt: hoe de tussenman erin komt (niet nodig) en hoe je hem herkent. Dat is de volgende les (certificaat).
 -->
 
 ---
@@ -228,8 +228,8 @@ clicks: 1
 <!--
 CONTROLE 3 (0:20 tot 0:21). Doel 2. Wisbordjes, tegelijk omhoog.
 Goed: D. Zonder afspraken (nog geen versleuteling, geen controle van de afzender) kan hij alles.
-Wie A of B kiest, ziet maar één van de drie. Ga terug naar slide 5.
-Wie C kiest, denkt direct aan versleuteling uit E2.2. Zeg: "Goed idee, dat is volgende les. Maar waar komt die sleutel vandaan? Als hij tussen jullie zit, geeft hij Noor zijn eigen sleutel." Laat dat even hangen.
+Wie A of B kiest, ziet maar één van de drie. Dan ga ik terug naar slide 5.
+Wie C kiest, denkt direct aan versleuteling uit E2.2. Ik zeg: "Goed idee, dat is volgende les. Maar waar komt die sleutel vandaan? Als hij tussen jullie zit, geeft hij Noor zijn eigen sleutel." Ik laat dat even hangen.
 -->
 
 ---
@@ -241,13 +241,13 @@ clicks: 3
 <Overbelasting />
 
 <!--
-UITLEG stap 3 (0:21 tot 0:25). Eén nieuw idee: platleggen met nepverzoeken. Eerst voorspellen.
+UITLEG stap 3 (0:21 tot 0:25). Eén nieuw idee: platleggen met nepverzoeken. De klas voorspelt eerst.
 Ik zeg waarop de klas let: welke stippen vallen weg? Na klik 3 verklaart een leerling waarom blokkeren in klik 2 wel helpt en in klik 3 niet.
 Klik 1: één afzender stuurt er 30 nep bij: er past er maar 10, en de echte klanten verdwijnen tussen de nepverzoeken. "Hoeveel van de zes echte klanten komt er nog door?" Ongeveer twee.
-Voor klik 2: "Wat doe je als beheerder?" Het ene adres blokkeren: klik 2, weer goed. Dit heet denial of service (DoS, "weigering van dienst").
-Voor klik 3: "Wat als de nepverzoeken van 30 verschillende afzenders komen?" Klik 3. Dat heet gedistribueerd (DDoS): vaak komen de verzoeken van besmette apparaten van gewone mensen. Blokkeren per adres helpt niet meer: je blokkeert ook echte klanten en het zijn er te veel.
-Link met L1.4: dit is de volle rij van de router, nu bij een server: wat niet past, valt weg, echte klanten en nepverzoeken door elkaar. Opnieuw sturen (L1.3) helpt niet, het is extra aanbod. Link met L3.1: de zwakke schakel is ook het doelwit.
-Geen details over hoe je zo'n aanval start of welke programma's er bestaan: dat is geen leerstof en in Nederland strafbaar (zie Materiaal).
+Vóór klik 2 vraag ik: "Wat doe je als beheerder?" Het ene adres blokkeren: klik 2, weer goed. Dit heet denial of service (DoS, "weigering van dienst").
+Vóór klik 3 vraag ik: "Wat als de nepverzoeken van 30 verschillende afzenders komen?" Klik 3. Dat heet gedistribueerd (DDoS): vaak komen de verzoeken van besmette apparaten van gewone mensen. Blokkeren per adres helpt niet meer: je blokkeert ook echte klanten en het zijn er te veel.
+Ik koppel dit aan L1.4: dit is de volle rij van de router, nu bij een server: wat niet past, valt weg, echte klanten en nepverzoeken door elkaar. Opnieuw sturen (L1.3) helpt niet, het is extra aanbod. Ik koppel het ook aan L3.1: de zwakke schakel is ook het doelwit.
+Ik geef geen details over hoe je zo'n aanval start of welke programma's er bestaan: dat is geen leerstof en in Nederland strafbaar (zie Materiaal).
 -->
 
 ---
@@ -301,36 +301,36 @@ clicks: 4
 </style>
 
 <!--
-VOORDOEN (0:26 tot 0:30). Denk hardop. Per klik zeg ik letterlijk:
+VOORDOEN (0:26 tot 0:30). Ik denk hardop. Bij elke klik zeg ik letterlijk:
 Klik 1: "Eerst vraag ik: waar zit hij? Mijn pakketje gaat van mijn telefoon naar de wifi van het café. Wie op die wifi kan meekijken, zit dus aan het begin van de route."
 Klik 2: "Wat doet hij? Hij leest alleen. Hij verandert niets en houdt niets tegen."
 Klik 3: "Welke eigenschap? Een vreemde ziet wat hij niet mag zien: vertrouwelijkheid. Er is niets veranderd en alles komt nog aan."
 Klik 4: "Passief of actief? Hij raakt het pakketje niet aan, dus passief. Daarom merk ik het nooit."
-Dan: "Mijn vier vragen: plek, wat doet hij, eigenschap, passief of actief. Die gebruiken jullie nu zelf." Laat de klas bij klik 3 en 4 het antwoord eerst zeggen.
+Dan: "Mijn vier vragen: plek, wat doet hij, eigenschap, passief of actief. Die gebruiken jullie nu zelf." Bij klik 3 en 4 laat ik de klas het antwoord eerst zeggen.
 -->
 
 ---
 clicks: 1
 ---
 
-# Nep-wifi met de naam van het café. Wat raakt het?
+# Nep-wifi met de naam van het café. Welke eigenschap raakt het?
 
 <Keuze :opties="['Alleen beschikbaarheid', 'Alleen vertrouwelijkheid', 'Vertrouwelijkheid en integriteit', 'Niets, wifi is veilig']" :goed="2" />
 
 <!--
 BEGELEIDE INOEFENING (0:30 tot 0:36), CONTROLE 5. Werkblad opdracht 1: ik doe 1a hardop met mijn vier vragen. Wij doen 1b in tweetallen. Jij doet 1c en 1d alleen.
 Deze vraag is 1d. Wisbordjes, tegelijk omhoog. Goed: C. Alles loopt via de aanvaller (tussenman): hij kan lezen en veranderen.
-Wie B kiest, ziet alleen het meelezen. Vraag: "Kan hij ook iets aanpassen?" Wie A kiest, kijkt naar platleggen, niet naar tussenmannen. Wie D vertrouwt de naam: dat is het punt van slide 10.
-Minder dan 80% goed: 1d samen doen met de vier vragen; het zelfstandig werken wordt korter.
+Wie B kiest, ziet alleen het meelezen. Ik vraag dan: "Kan hij ook iets aanpassen?" Wie A kiest, kijkt naar platleggen, niet naar tussenmannen. Wie D vertrouwt de naam: dat is het punt van slide 10.
+Heeft minder dan 80% het goed, dan doen we 1d samen met de vier vragen. Het zelfstandig werken wordt dan korter.
 -->
 
 ---
 
-# Nu jij: werk alleen verder op het werkblad
+# Werk nu zelf verder op het werkblad
 
 - Wat: opdracht 2 en 3a, 3b, 3c
 - Hoe: alleen; eerste twee minuten geen hulp
-- Hulp: hulpkaart, dan buur, dan ik
+- Hulp: hulpkaart, dan je buur, dan ik
 - Klaar? 3d, vwo ook 4, of 5
 
 <Timer :minuten="10" />
@@ -338,15 +338,15 @@ Minder dan 80% goed: 1d samen doen met de vier vragen; het zelfstandig werken wo
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 en 5 goed gingen. Anders doe ik eerst 1d samen met de klas.
 Ik zeg de zes punten: wat (opdracht 2 en 3a tot en met 3c), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer van tien minuten), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (3d, vwo ook 4, of 5 met een computer).
-Ik loop rond en begin bij de leerlingen die bij de wisbordjes twijfelden. Wie onder de balk zat, werkt eerst met mij aan 1d. Ik vraag bij opdracht 2 "Wat is je volgende stap?" en bij 3a tot en met 3c "Hoe controleer je dat?".
+Ik loop rond en begin bij de leerlingen die bij de wisbordjes twijfelden. Wie onder de 80% zat, werkt eerst met mij aan 1d. Ik vraag bij opdracht 2 "Wat is je volgende stap?" en bij 3a tot en met 3c "Hoe controleer je dat?".
 Huiswerk: havo opdracht 3d (3 minuten); vwo opdracht 3d, 3e en 4 (ongeveer 13 minuten). Opdracht 5 is extra en heeft een computer nodig.
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
-1. Drie dingen die een tussenstation kan doen, met eigenschap
+1. Noem drie dingen die een tussenstation kan doen, met de eigenschap
 2. Waarom bewijst "Van: Sam" niets?
 3. Waarom lijkt een drukke dag op een aanval?
 4. Wat snap je nog niet?

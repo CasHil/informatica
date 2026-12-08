@@ -65,7 +65,7 @@ Loopt de les uit: slide 7 vervalt (de vingerstem kan op slide 6 blijven staan), 
 - Wie D kiest, haalt het door elkaar met de bouwcyclus (idee, code, test uit D1.9).
 - Vervolgvraag, mondeling: "Wat was het verbeterpunt voor de klok bij Verlengen?" (de klok kreeg het woord Verleng erbij; de controle was 5 van 5 binnen 20 seconden).
 - Tweede vraag, mondeling, uit O1.3 (een eerdere unit): "Je maakt een knop twee keer zo breed. Raak je hem sneller of langzamer, en welke wet hoort daarbij?" Sneller, de wet van Fitts. Wie dat niet weet, kent de modellenkaart nog niet; dan wijs ik die aan het begin van opdracht 4 aan.
-- Brug: "Een verbeterpunt zegt wat er moet veranderen. Vandaag: hoe laat je zien hoe het eruitziet, voor je het bouwt?"
+- Brug: "Een verbeterpunt zegt wat er moet veranderen. Vandaag: hoe laat je zien hoe het eruitziet, voordat je het bouwt?"
 
 Daarna de overzichtsslide (slide 3, een halve minuut): wat de unit oplevert. Les 1 (vandaag) laat zien hoe je een ontwerp op papier uitprobeert, les 2 is een practicum waarin elk tweetal ontwerpt, test en verbetert, en les 3 is de eindopdracht waarin je uitlegt waarom je keuzes werken.
 
@@ -184,7 +184,7 @@ Ik loop eerst langs de leerlingen die bij controle 3 of 4 twijfelden. Wie bij co
 
 1. Wat kan alleen een prototype? (doel 1; antwoord: ermee tikken, zien wat er na een tik gebeurt)
 2. Je wilt weten of testers de knop Verleng vinden. Welk prototype past, en waarom? (doel 2; antwoord: papier, het is een vraag over plek en betekenis)
-3. Tosti bestellen: kies, betaal, klaar. Wat mist? (doel 3; antwoord: de toestand mislukt)
+3. Tosti bestellen: kies, betaal, klaar. Wat ontbreekt? (doel 3; antwoord: de toestand mislukt)
 4. Wat snap je nog niet?
 
 Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: goed … %, fout … %. Vraag 3: goed (mislukt) … %, fout … %. Noemen meer dan een kwart geen mislukte toestand bij vraag 3, dan loop ik aan het begin van O3.2 de vier toestanden nog eens langs met het voorbeeld Tosti bestellen, voordat de tweetallen hun eigen ontwerp maken. Vooruitblik, laatste minuut: "Volgende les werken jullie in tweetallen aan een eigen ontwerp: schetsen, prototype, een test door een ander tweetal, verbeteren. Wat jullie daar maken, gebruik je in de eindopdracht." (Staat in O3.2 en O3.3.)

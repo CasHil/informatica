@@ -13,8 +13,8 @@ transition: slide-left
 Van verhaal naar model
 
 <!--
-Les H1.1, de eerste les van thema H Databases. Vorige les: geen vaste (keuzethema; de kern eindigt bij C5.4). Volgende les: H1.2 (een ER-diagram tekenen).
-Klaarleggen: wisbordjes en stiften, werkblad H1.1 (één per leerling, dubbelzijdig), potloden, briefjes voor het exit-ticket. De les is op papier: geen computers.
+Les H1.1, de eerste les van thema H Databases. Er is geen vaste vorige les, want dit is een keuzethema en de kern eindigt bij C5.4. De volgende les is H1.2 (een ER-diagram tekenen).
+Ik leg klaar: wisbordjes en stiften, werkblad H1.1 (één per leerling, dubbelzijdig), potloden en briefjes voor het exit-ticket. De les is op papier, dus er zijn geen computers nodig.
 Alle clubs, personen en gegevens zijn verzonnen.
 -->
 
@@ -27,9 +27,9 @@ clicks: 1
 <Keuze :opties="['De primaire sleutel van cijfers', 'Een verwijzing naar de tabel leerlingen', 'Het cijfer van de leerling', 'Een getal zonder betekenis']" :goed="1" />
 
 <!--
-VOORKENNIS (0:00 tot 0:04). Ophalen uit C5.1. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+VOORKENNIS (0:00 tot 0:04). Ophalen uit C5.1. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed: B. Wie A kiest, verwart de sleutel van de tabel zelf (cijfer_id) met de kolom die naar een andere tabel wijst. Wie C kiest, leest de kolomnaam niet. Wie D ziet geen verband met een andere tabel.
-Zeg erna: "In C5 stonden de tabellen er al. Iemand heeft ze eerst moeten bedenken. Vandaag doen we dat werk, en we beginnen bij een verhaal." Verbinding: de verwijzing leerling_id uit C5 begint hier als een verband in een verhaal.
+Daarna zeg ik: "In C5 stonden de tabellen er al. Iemand heeft ze eerst moeten bedenken. Vandaag doen we dat werk, en we beginnen bij een verhaal." Verbinding: de verwijzing leerling_id uit C5 begint hier als een verband in een verhaal.
 Tweede vraag, mondeling, uit C2.1: "Een school bewaart gegevens van leerlingen. Noem één gegeven, en zeg bij welk ding het hoort." Een gegeven zoals het geboortejaar hoort bij het ding leerling. Ik wacht minstens drie seconden, kies een leerling met een naamstokje en laat een tweede leerling het antwoord in eigen woorden herhalen. Wie het gegeven zelf als ding noemt, haalt ding en gegeven nog door elkaar.
 -->
 
@@ -44,7 +44,7 @@ Tweede vraag, mondeling, uit C2.1: "Een school bewaart gegevens van leerlingen. 
 
 <!--
 OVERZICHT (0:03 tot 0:04). Eerste les van de unit, dus eerst de lijn van het geheel.
-Ik zeg: "Aan het eind van deze zes lessen kun je een situatie omzetten in een model en een echte database bouwen. Het model komt eerst, want de tabellen volgen eruit." Vandaag is dat de eerste stap: entiteiten, attributen en verbanden. Ik kondig niets aan dat niet in de lessen van deze unit staat.
+Ik zeg: "Aan het eind van deze zes lessen kun je een situatie omzetten in een model en een echte database bouwen. Het model komt eerst, want de tabellen volgen eruit." Vandaag is dat de eerste stap: entiteiten, attributen en verbanden. Ik kondig alleen aan wat in de lessen van deze unit staat.
 -->
 
 ---
@@ -55,9 +55,9 @@ Lees het verhaal op je werkblad. Schrijf op je wisbordje welke soorten dingen je
 
 <!--
 ONTDEKKEN (0:04 tot 0:07). Twee minuten lezen, dan schrijven op het wisbordje. Dit is de vaardigheid uit C2.1.
-Laat een of twee leerlingen hun lijst voorlezen. Verwacht: lid, team, trainer, toernooi.
-Noemt iemand "inschrijving": "Goed gezien, die komt straks terug." Noemt iemand "dinsdag" of "zaal": "Bewaart de club gegevens van de dag?" (nee, het is een gegeven van het team).
-Zeg nog niets over namen als entiteit of attribuut.
+Ik laat een of twee leerlingen hun lijst voorlezen. Ik verwacht: lid, team, trainer, toernooi.
+Noemt iemand "inschrijving", dan zeg ik: "Goed gezien, die komt straks terug." Noemt iemand "dinsdag" of "zaal", dan vraag ik: "Bewaart de club gegevens van de dag?" (nee, het is een gegeven van het team).
+Ik zeg nog niets over namen als entiteit of attribuut.
 -->
 
 ---
@@ -68,7 +68,7 @@ Opdracht 1a en 1b. Elk lid naar zijn team, elk team naar zijn trainer. Tel de li
 
 <!--
 ONTDEKKEN (0:07 tot 0:10). Werkblad opdracht 1, met potlood. Acht lijnen van lid naar team, drie van team naar trainer.
-Is er tijd, dan 1c (lid naar toernooi); anders ziet de klas die lijnen op de volgende slides.
+Is er tijd, dan doen we 1c (lid naar toernooi). Anders ziet de klas die lijnen op de volgende slides.
 Ik loop rond en zeg niets over "één-op-veel". Vragen die helpen: "Hoeveel lijnen gaan er uit Sam?" "En uit Dames 1?" "Kan een lid in twee teams?"
 -->
 
@@ -92,9 +92,9 @@ const stappen = [
 <Verbindingen :links="{ titel: 'lid', items: leden }" :rechts="{ titel: 'team', items: ['Dames 1', 'Jeugd 16', 'Heren 1'] }" :lijnen="lijnen" :stappen="stappen" />
 
 <!--
-ONTDEKKEN (0:10 tot 0:12). Eerst voorspellen: "Wat gaat het scherm laten zien?" Dan klikken.
-Ik zeg waarop de klas let: het aantal lijnen aan elke kant. Klik 1: alle lijnen, klopt dit met jullie werkblad? Het scherm toont dezelfde lijnen als het werkblad. Klik 2: Sam heeft 1 lijn. Klik 3: Dames 1 heeft 3 lijnen.
-Vraag: "Wat valt je op aan de getallen links, en wat aan de getallen rechts?" Links is steeds één, rechts is soms drie. Een leerling verklaart waarom dat zo is.
+ONTDEKKEN (0:10 tot 0:12). De klas voorspelt eerst: "Wat gaat het scherm laten zien?" Daarna klik ik.
+Ik zeg waarop de klas let: het aantal lijnen aan elke kant. Klik 1: alle lijnen. Ik vraag of dit klopt met het werkblad: het scherm toont dezelfde lijnen. Klik 2: Sam heeft 1 lijn. Klik 3: Dames 1 heeft 3 lijnen.
+Ik vraag: "Wat valt je op aan de getallen links, en wat aan de getallen rechts?" Links is steeds één, rechts is soms drie. Een leerling legt uit waarom dat zo is.
 -->
 
 ---
@@ -119,10 +119,10 @@ const stappen = [
 <Verbindingen :links="{ titel: 'lid', items: leden }" :rechts="{ titel: 'toernooi', items: ['Voorjaarscup', 'Beachtoernooi', 'Herfstcup'] }" :lijnen="lijnen" :stappen="stappen" />
 
 <!--
-ONTDEKKEN (0:12 tot 0:13). Eerst voorspellen: "Wat verandert er ten opzichte van lid en team?"
+ONTDEKKEN (0:12 tot 0:13). De klas voorspelt eerst: "Wat is er anders dan bij lid en team?"
 Klik 1: alle lijnen. Klik 2: Yara, 3 lijnen. Klik 3: de Voorjaarscup, 4 lijnen. Klik 4: Fenna, 0 lijnen.
-Ik zeg waarop de klas let: beide kanten. Klik 5: "Tel aan allebei de kanten: één of veel?" Een leerling verklaart in eigen woorden: bij lid en team was één kant één, hier zijn beide kanten veel.
-Bij tijdnood: slide 7 mag korter, Yara en de Voorjaarscup zijn genoeg.
+Ik zeg waarop de klas let: beide kanten. Klik 5: "Tel aan allebei de kanten: één of veel?" Een leerling legt in eigen woorden uit: bij lid en team was één kant één, hier zijn beide kanten veel.
+Heb ik te weinig tijd, dan houd ik deze slide korter: Yara en de Voorjaarscup zijn genoeg.
 -->
 
 ---
@@ -157,10 +157,10 @@ Per doel staan het werkwoord en hoe je het laat zien op de slide. Controle van d
 ]" :hoogte="110" :zeg="['Sam is een lid. Het soort heet Lid.']" />
 
 <!--
-UITLEG stap 1a (0:14 tot 0:15). Eén nieuw idee: entiteit. Het kader staat voor het soort, Sam is één exemplaar (een kaartje).
+UITLEG stap 1a (0:14 tot 0:15). Eén nieuw idee: entiteit. Het kader staat voor het soort. Sam is één exemplaar (een kaartje).
 "In C2 noemden we dit een ding. Nu zeggen we: een entiteit is een soort ding waar de club gegevens van bewaart."
-Toets: "Heeft het zelf gegevens?" Een trainingsdag heeft er geen, dus geen entiteit.
-Nog niet: attributen, sleutels (H1.2).
+Ik toets het zo: "Heeft het zelf gegevens?" Een trainingsdag heeft er geen, dus dat is geen entiteit.
+Attributen en sleutels komen pas in H1.2.
 -->
 
 ---
@@ -177,9 +177,9 @@ clicks: 2
 ]" :hoogte="170" :zeg="['', 'Elk gegeven in het verhaal is een attribuut van één entiteit.', 'Elk gegeven in het verhaal is een attribuut van één entiteit.']" />
 
 <!--
-UITLEG stap 1b (0:15 tot 0:17). Eén nieuw idee: attribuut. Klik 1: bij Lid. Vraag de klas: "Welk gegeven van een lid staat in het verhaal?" Klik 2: de rest.
+UITLEG stap 1b (0:15 tot 0:17). Eén nieuw idee: attribuut. Klik 1: bij Lid. Ik vraag de klas: "Welk gegeven van een lid staat in het verhaal?" Klik 2: de rest.
 "Sam is geen attribuut van Lid. Sam is één lid, met als naam Sam."
-Nog niet: welk attribuut een sleutel is (H1.2).
+Welk attribuut een sleutel is, komt pas in H1.2.
 -->
 
 ---
@@ -191,10 +191,10 @@ clicks: 1
 <Keuze :opties="['Geboortejaar', 'Trainingsdag', 'Toernooi', 'Woonplaats']" :goed="2" />
 
 <!--
-CONTROLE 1 (0:17 tot 0:18), doel 1. Wisbordjes, tegelijk omhoog.
+CONTROLE 1 (0:17 tot 0:18), doel 1. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: C. De andere drie zijn gegevens van een lid of team.
-Wie A, B of D kiest, noemt een gegeven: "Heeft het zelf gegevens?" Een toernooi heeft naam, datum en plaats.
-Minder dan 80% goed: terug naar de vorige slide, vraag per kader welke gegevens erin staan.
+Wie A, B of D kiest, noemt een gegeven. Ik vraag: "Heeft het zelf gegevens?" Een toernooi heeft naam, datum en plaats.
+Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide en vraag ik per kader welke gegevens erin staan.
 -->
 
 ---
@@ -214,7 +214,7 @@ clicks: 3
 ]" />
 
 <!--
-VOORDOEN (0:18 tot 0:22). Eén klik per denkstap, steeds dezelfde twee vragen.
+VOORDOEN (0:18 tot 0:22). Bij elke klik hoort één denkstap, steeds met dezelfde twee vragen.
 Klik 0: "Ik heb twee entiteiten: lid en team. Ze horen bij elkaar, want een lid speelt in een team. Maar hoeveel? Daar ga ik twee keer naar kijken."
 Klik 1: "Vraag 1, vanaf het lid: bij één lid, hoeveel teams? Ik lees het verhaal terug: elk lid speelt in precies één team. Dus: één."
 Klik 2: "Vraag 2, vanaf het team: bij één team, hoeveel leden? Jeugd 16 heeft Sam, Noor en Ravi. Dat zijn er meer dan één. Dus: veel."
@@ -233,10 +233,10 @@ Een team heeft één trainer. Een trainer mag meerdere teams hebben.
 <Keuze :opties="['Veel-op-veel', 'Één trainer, veel teams', 'Één team, veel trainers', 'Één-op-één']" :goed="1" />
 
 <!--
-CONTROLE 2 (0:22 tot 0:24), doel 2. Wisbordjes. Ik zeg de twee vragen hardop mee: "Bij één team, hoeveel trainers? Bij één trainer, hoeveel teams?"
+CONTROLE 2 (0:22 tot 0:24), doel 2. De klas gebruikt de wisbordjes. Ik zeg de twee vragen hardop mee: "Bij één team, hoeveel trainers? Bij één trainer, hoeveel teams?"
 Goed: B. Joris traint twee teams (Dames 1 en Heren 1).
-Wie C kiest, draait de kanten om: laat opdracht 1b op het werkblad zien: Joris heeft twee lijnen (Dames 1 en Heren 1). Wie A kiest, ziet dat Joris twee teams heeft, maar vergeet dat een team maar één trainer heeft.
-Minder dan 80% goed: slide 12 nog eens, nu met trainer en team.
+Wie C kiest, draait de kanten om. Ik laat opdracht 1b op het werkblad zien: Joris heeft twee lijnen (Dames 1 en Heren 1). Wie A kiest, ziet dat Joris twee teams heeft, maar vergeet dat een team maar één trainer heeft.
+Heeft minder dan 80% het goed, dan laat ik slide 12 nog eens zien, nu met trainer en team.
 -->
 
 ---
@@ -255,7 +255,7 @@ clicks: 2
 ]" />
 
 <!--
-UITLEG stap 3 (0:24 tot 0:26). Eén nieuw idee: veel-op-veel. Terug naar slide 7 als het nodig is.
+UITLEG stap 3 (0:24 tot 0:26). Eén nieuw idee: veel-op-veel. Zo nodig ga ik terug naar slide 7.
 "Bij één lid, hoeveel toernooien? Yara doet er drie, dus veel. Bij één toernooi, hoeveel leden? De Voorjaarscup heeft er vier, dus veel. Beide kanten veel: veel-op-veel."
 Fenna doet nergens aan mee. Nul valt onder "veel" (nul, één of meer): het gaat erom dat het er meer dan één kunnen zijn. Fenna kan zich nog inschrijven.
 Nog niet: hoe je dit in tabellen zet (H1.3).
@@ -272,10 +272,10 @@ Een docent geeft les aan meerdere klassen. Een klas heeft meerdere docenten.
 <Keuze :opties="['Één docent, veel klassen', 'Één klas, veel docenten', 'Één-op-één', 'Veel-op-veel']" :goed="3" />
 
 <!--
-CONTROLE 3 (0:26 tot 0:28), doel 2. Wisbordjes.
+CONTROLE 3 (0:26 tot 0:28), doel 2. De klas gebruikt de wisbordjes.
 Goed: D. Beide kanten veel.
-Wie A of B kiest, kijkt maar één kant op: "En vanaf de andere kant?" Wie C kiest, denkt dat het nooit meer dan één is.
-Minder dan 80% goed: slide 7 erbij, Yara en de Voorjaarscup hebben allebei meer dan één lijn.
+Wie A of B kiest, kijkt maar één kant op. Ik vraag: "En vanaf de andere kant?" Wie C kiest, denkt dat het nooit meer dan één is.
+Heeft minder dan 80% het goed, dan laat ik slide 7 erbij zien: Yara en de Voorjaarscup hebben allebei meer dan één lijn.
 -->
 
 ---
@@ -290,11 +290,11 @@ Een film draait meerdere keren. Een vertoning is van één film.
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:28 tot 0:33), doel 2 en 3. Werkblad opdracht 2.
-Rij a (leerling en klas): ik doe voor, de klas zegt de twee vragen mee. Rij b (leerling en mentor): de klas zegt het antwoord, ik schrijf op.
-Rij c (film en vertoning): eerst alleen op het wisbordje, dan klikken, dan schrijft iedereen de twee zinnen op en een leerling leest ze voor.
-Goed: A. Wie B of C kiest, kijkt niet welke kant "veel" is: een vertoning is van één film, dus de film is de "één".
+Rij a (leerling en klas): ik doe het voor en de klas zegt de twee vragen mee. Rij b (leerling en mentor): de klas zegt het antwoord en ik schrijf het op.
+Rij c (film en vertoning): iedereen schrijft eerst een antwoord op het wisbordje. Daarna klik ik, schrijft iedereen de twee zinnen op en leest een leerling ze voor.
+Goed: A. Wie B of C kiest, let er niet op welke kant "veel" is: een vertoning is van één film, dus de film is de "één".
 Wie D kiest, ziet een vertoning niet als ding: een gebeurtenis is ook een ding (C2.1).
-Minder dan 80% goed: rij c samen op het bord, met de twee vragen.
+Heeft minder dan 80% het goed, dan doen we rij c samen op het bord, met de twee vragen.
 -->
 
 ---
@@ -302,8 +302,8 @@ Minder dan 80% goed: rij c samen op het bord, met de twee vragen.
 # Nu jij: werk alleen verder
 
 - Havo: opdracht 3, 4. Vwo: 3, 5
-- Alleen; eerste twee minuten geen hulp
-- Vast? Hulpkaart, buur, dan ik
+- Werk alleen, eerst twee minuten zonder hulp
+- Vast? Hulpkaart, dan je buur, dan ik
 - Klaar? Opdracht 6
 
 <Timer :minuten="12" />
@@ -312,12 +312,12 @@ Minder dan 80% goed: rij c samen op het bord, met de twee vragen.
 ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 3 en 4 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Opdracht 3 telt 8 minuten (1 lezen, 3 entiteiten en attributen, 4 verbanden), opdracht 4 of 5 daarna 4 minuten. Geen computer nodig.
-Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan rij c van opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 6 is huiswerk.
+Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan rij c van opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 6 is huiswerk.
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Webwinkel: twee entiteiten, twee attributen
 2. Klant en product: welk verband, in twee zinnen?
@@ -326,7 +326,7 @@ Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan rij c van opd
 De vragen staan op je werkblad.
 
 <!--
-EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Vraag 1 toetst doel 1, vraag 2 doel 2 en 3. Antwoord: veel-op-veel. Eén klant koopt veel producten. Eén product wordt door veel klanten gekocht.
 Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan doe ik aan het begin van de volgende les (H1.2) één verband hardop met de klas.
 -->

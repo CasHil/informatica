@@ -28,7 +28,7 @@ clicks: 1
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit B4.2. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed: B. De bladeren zijn terminals; van links naar rechts gelezen vormen ze het woord. Wie C kiest, noemt de wortel (bovenaan). Wie D kiest, ziet de knopen in het midden. Wie A kiest, verwart de boom met de afleiding.
-Vervolgvraag, mondeling: "In B4.1 en B4.2 schreven we regels met een pijl. Hoe kun je dezelfde regels op een andere manier laten zien?" Laat twee leerlingen raden; het antwoord dat ik zoek is tekenen. Dat doen we nu.
+Vervolgvraag, mondeling: "In B4.1 en B4.2 schreven we regels met een pijl. Hoe kun je dezelfde regels op een andere manier laten zien?" Ik laat twee leerlingen raden; het antwoord dat ik zoek is tekenen. Dat doen we nu.
 Tweede ophaalvraag, mondeling, uit domein D: "Wat is een SyntaxError, en wat is het verschil met een NameError?" Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Goed: een SyntaxError is een fout in de vorm van de regel, een NameError komt pas bij het uitvoeren. Ik heb dit straks nodig bij slide 13, waar 007 een SyntaxError geeft.
 Heeft bij de vorige les op het exit-ticket vraag 1 minder dan 80% het goed gedaan, dan geef ik de briefjes terug met het goede antwoord erbij en laat ik de klas de afleiding van 2*3 nog eens op het wisbordje opschrijven, voordat ik de ophaalvraag stel.
 -->
@@ -72,7 +72,7 @@ clicks: 5
 
 <!--
 ONTDEKKEN (0:06 tot 0:09). Eerst voorspellen: "Welk woord krijg je als je de lus twee keer neemt?" (drie cijfers met twee plussen.) Dan klik ik; per klik één stap.
-Kijk mee: de gele plek is waar je nu bent. De cijfers kies ik zelf: "cijfer" staat voor een van tien mogelijkheden.
+Ik zeg erbij dat de gele plek is waar je nu bent. De cijfers kies ik zelf: "cijfer" staat voor een van tien mogelijkheden.
 De klas let op de gele plek en een leerling verklaart waarom het woord langer wordt.
 Vraag aan de klas: "Hoe vaak mag ik door de lus?" Zo vaak als ik wil. "Waar kennen jullie dat van?" Een regel die zichzelf noemt, uit B4.1.
 -->
@@ -97,9 +97,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Maken: een woord, de route aanwijzen
-- Omzetten: diagram naar BNF en terug
-- Beslissen: past dit getal bij de Python-regel?
+- Een woord maken en de route aanwijzen
+- Een diagram omzetten naar BNF en terug
+- Beslissen of een Python-getal klopt
 
 </Stagger>
 
@@ -204,8 +204,8 @@ clicks: 1
 
 <!--
 VOORDOEN (0:20 tot 0:22). Het diagram van de ontdekking, nu als BNF. Ik zeg: "Hier is een lus. In tekst bestaat een lus niet: de regel verwijst naar zichzelf. Een som is een cijfer, of een cijfer, een plus en dan weer een som."
-Klik: de BNF. Wijs: de <som> rechts is de lus, en die mag zo vaak als ik wil. "Als je tussen de twee schrijfwijzen kunt wisselen, snap je beide."
-Vergelijk met de pijl: SOM → CIJFER | CIJFER + SOM. Drie schrijfwijzen voor één taal.
+Klik: de BNF. Ik wijs: de <som> rechts is de lus, en die mag zo vaak als ik wil. "Als je tussen de twee schrijfwijzen kunt wisselen, snap je beide."
+Ik vergelijk met de pijl: SOM → CIJFER | CIJFER + SOM. Drie schrijfwijzen voor één taal.
 Verbinding: dit is dezelfde regel als in B4.1 en op slide 5 getekend (van weergave naar weergave).
 -->
 
@@ -267,8 +267,8 @@ clicks: 3
 
 <!--
 UITLEG stap 2, vervolg (0:26 tot 0:28). Eén klik per stap. Boven: eerst een nonzerodigit (7), dan nul of meer digits (0, 0). Beneden: alleen nullen. "Welke weg neem je voor 007?" Geen: bovenaan moet je met een nonzerodigit beginnen, onderaan mogen alleen nullen staan. Er is geen weg.
-Wijs: de omweg boven digit is de ster (overslaan mag). De lus onder 0 is de plus.
-Voor ik klik voorspelt de klas of er een weg is voor 007. Ze letten op wat boven en onder gebeurt met de nul. Een leerling verklaart waarom er geen weg is.
+Ik wijs: de omweg boven digit is de ster (overslaan mag). De lus onder 0 is de plus.
+Voordat ik klik, voorspelt de klas of er een weg is voor 007. Ze letten op wat boven en onder gebeurt met de nul. Een leerling verklaart waarom er geen weg is.
 Eventueel typ ik 007 en 700 in Python om te laten zien dat de regels en de computer hetzelfde zeggen.
 -->
 
@@ -322,7 +322,7 @@ Minder dan 80% goed: opdracht 1 samen doen, per woord met de vinger op de regels
 
 - Havo: opdracht 3, 4, 5
 - Vwo: opdracht 3, 4, 6
-- Eerste twee minuten: geen hulp
+- De eerste twee minuten werk je alleen
 - Vast? Hulpkaart, dan buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
@@ -334,7 +334,7 @@ Lastig? Begin met 2. Klaar? Opdracht 7.
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:45). Pas starten als controle 4 goed ging; anders eerst opdracht 2 klassikaal.
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Ik begin pas als controle 4 goed ging. Anders doe ik eerst opdracht 2 klassikaal.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
 Wie bij controle 4 fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 7 heeft een computer nodig en is extra of huiswerk.
 -->

@@ -84,9 +84,9 @@ Bewust niet in deze les: de ingebouwde functies `sum()`, `max()` en `min()`. Wie
 
 **Ontdekken (slide 3 tot en met 5, 7 minuten).**
 
-1. Slide 3 (4 minuten). Acht dichte kaarten. Elke klik draait de volgende kaart om en legt de vorige dicht. De regel: op je wisbordje mag steeds maar één getal staan; uitvegen en iets anders opschrijven mag. Aan het eind wil ik het grootste getal zien. De klas let op wat er na elke kaart op haar bordje staat. Ik klik rustig, één kaart per vijf seconden. Na kaart 8 gaan de bordjes omhoog, dan de laatste klik: alle kaarten open, de 12 licht op.
+1. Slide 3 (4 minuten). Acht dichte kaarten. Elke klik draait de volgende kaart om en legt de vorige dicht. De regel: op je wisbordje mag steeds maar één getal staan; uitvegen en iets anders opschrijven mag. Aan het eind wil ik het grootste getal zien. De klas let op wat er na elke kaart op het bordje staat. Ik klik rustig, één kaart per vijf seconden. Na kaart 8 gaan de bordjes omhoog, dan de laatste klik: alle kaarten open, de 12 licht op.
 2. De vraag waar het om gaat: "Wat stond er na de eerste kaart op je bordje? Wanneer heb je het uitgeveegd?" Twee leerlingen verklaren hun aanpak. Ik luister naar "het grootste tot nu toe" en "alleen als de nieuwe hoger is". Wie alle getallen probeerde te onthouden, vraag ik: "Hoeveel getallen had je echt nodig?"
-3. Slide 4 (2 minuten). Tweede ronde, andere vraag: hoeveel kaarten zijn hoger dan 5? Voor ik klik: "Wat schrijf je op je bordje voor de eerste kaart komt?" 0. Na de laatste klik: 4. "Wat stond er nu op je bordje?" Een aantal, geen kaart. "Wat deed je bij elke kaart?" Kijken of hij meetelt, en dan één erbij.
+3. Slide 4 (2 minuten). Tweede ronde, andere vraag: hoeveel kaarten zijn hoger dan 5? Voordat ik klik: "Wat schrijf je op je bordje voordat de eerste kaart komt?" 0. Na de laatste klik: 4. "Wat stond er nu op je bordje?" Een aantal, geen kaart. "Wat deed je bij elke kaart?" Kijken of hij meetelt, en dan één erbij.
 4. Slide 5 (1 minuut). De aanpak van de klas in één zin: één keer langs, met één vakje om te onthouden. Nu pas de naam: door een lijst lopen, en dat doet een `for`-lus.
 
 Ik zeg tot slide 5 niets over lussen of lijsten. Het spel is het programma; de klas is de computer.
@@ -212,7 +212,7 @@ Wie bij moment 4 of 5 fout had, werkt de eerste minuten met mij aan opdracht 2 e
 3. Je wilt elk element verdubbelen. Welke lus, en waarom? (doel 3; antwoord: `for i in range(len(lijst))`, want om een vakje van de lijst te veranderen heb je de index nodig)
 4. Wat snap je nog niet?
 
-Na de les noteer ik per antwoord het percentage. Vraag 1: 20 … %, 22 … %, 3 … %, anders … %. Vraag 2: goed (het grootste tot nu toe, alleen veranderen als het nieuwe groter is) … %, fout … %. Vraag 3: `range(len(lijst))` met reden … %, `for getal in lijst` … %, anders … %. Is minder dan 80% goed bij vraag 1, dan speel ik bij de ophaalvraag van D1.15 (een lus met een `if` over een lijst) het programma regel voor regel na op het bord, met een spoortabel.
+Na de les noteer ik per antwoord het percentage. Vraag 1: 20 … %, 22 … %, 3 … %, anders … %. Vraag 2: goed (het grootste tot nu toe, alleen veranderen als het nieuwe groter is) … %, fout … %. Vraag 3: `range(len(lijst))` met reden … %, `for getal in lijst` … %, anders … %. Heeft minder dan 80% vraag 1 goed, dan speel ik bij de ophaalvraag van D1.15 (een lus met een `if` over een lijst) het programma regel voor regel na op het bord, met een spoortabel.
 
 Slide 19 is de vooruitblik: een woord is ook een rij. Uit hoeveel vakjes bestaat het?
 

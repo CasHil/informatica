@@ -63,7 +63,7 @@ Loopt de les uit: laat slide 16 en controle 4 vervallen en vertel de twee vragen
 **Slide 2, 2 minuten.** Ophaalvraag uit F1.3: hoe schrijf je een bruikbare klacht over een app? Iedereen schrijft een letter en steekt op mijn teken tegelijk op.
 
 - Goed antwoord: A (wat deed ik, wat verwachtte ik, wat gebeurde er).
-- Wie C kiest, haalt de ernst (hoe erg, hoe vaak, te omzeilen) door elkaar met de klacht zelf: de ernst bepaal je daarna. Wie B of D kiest, kent de drie delen niet meer: schrijf ze op het bord en laat een voorbeeld zien.
+- Wie C kiest, haalt de ernst (hoe erg, hoe vaak, te omzeilen) door elkaar met de klacht zelf: de ernst bepaal je daarna. Wie B of D kiest, kent de drie delen niet meer: ik schrijf ze op het bord en laat een voorbeeld zien.
 - Tweede vraag, mondeling, uit UX1.5 (een eerdere unit): "Welke drie delen heeft een ontleding van een ontwerpkeuze?" Keuze, effect, voor wie. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie dit niet weet, kent de ontleding niet goed; ik heb "voor wie" straks nodig bij de ontdekking.
 
 **Slide 3, 1 minuut: het overzicht van de unit.** Voorstructurering voordat de ontdekking begint: wat UX2 oplevert en hoe de lessen samenhangen. Vier punten: vandaag voor wie je ontwerpt, dan de reis van die gebruiker, dan een prototype om aan te tikken, aan het eind bouwen, testen en verantwoorden. Ik zeg: "In UX2 ontwerp je zelf een toepassing. Vandaag: voor wie. Aan het eind bouw je bij, test je en verantwoord je je keuzes."

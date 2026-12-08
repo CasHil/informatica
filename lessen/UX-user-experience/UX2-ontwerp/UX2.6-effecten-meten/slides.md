@@ -29,9 +29,9 @@ Uit O2.4. Welke conclusie klopt? Schrijf de letter op.
 <Keuze :opties="['Bewezen dat B beter is', 'Niet aangetoond dat B beter is', 'A en B zijn gelijk', 'Aangetoond dat B beter is']" :goed="1" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit O2.4. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit O2.4. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed: B. Boven 5% is het niet aangetoond. Wie A of D kiest, leest 0,18 als "zeker genoeg". Wie C kiest, noemt niet aangetoond "gelijk": dat is de bekende fout uit O2.4.
-Ophaalvraag uit een eerdere unit, mondeling (D1.21): "Wat doet random.shuffle(pot) met de lijst pot?" De lijst zelf verandert; er komt geen nieuwe lijst terug. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie dit niet weet, trace ik een korte lijst van drie getallen op het bord.
+Ophaalvraag uit een eerdere les, mondeling (D1.21): "Wat doet random.shuffle(pot) met de lijst pot?" De lijst zelf verandert; er komt geen nieuwe lijst terug. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Weet een leerling dit niet, dan loop ik een korte lijst van drie getallen op het bord stap voor stap na.
 Brug: "In UX1.6 maakten we Fitrun eerlijk. Het eerlijke ontwerp heeft misschien minder abonnees. Hoe weet je wat het ontwerp echt oplevert? Vandaag meten we het."
 -->
 
@@ -59,9 +59,9 @@ clicks: 3
 
 <!--
 ONTDEKKEN (0:05 tot 0:11). Bedien deze slide in het venster dat de klas ziet. Werkblad opdracht 1.
-Klik 1: abonnees na dag 8. Ik vraag: "Welke versie kies je? J voor A, N voor B", iedereen op het bordje, handen tellen. A heeft 124 abonnees, B 82: A wint ruim.
+Klik 1: abonnees na dag 8. Ik vraag: "Welke versie kies je? J voor A, N voor B" Iedereen zet het antwoord op het bordje en ik tel de handen. A heeft 124 abonnees, B 82: A wint ruim.
 Klik 2: het cijfer dat gebruikers na 30 dagen gaven (10 per versie): A 2,9, B 3,8. Opnieuw stemmen. Nu wint B.
-Klik 3: abonnees na dag 60: A 54, B 62. Opnieuw stemmen. De klas twijfelt: "Is dat verschil groot genoeg?" Zeg: "Dat weten we sinds O2.4: dat is een kwestie van toevalskans. Straks."
+Klik 3: abonnees na dag 60: A 54, B 62. Opnieuw stemmen. De klas twijfelt: "Is dat verschil groot genoeg?" Ik zeg: "Dat weten we sinds O2.4: dat is een kwestie van toevalskans. Straks."
 Waarop de klas let: welke versie bij elke maat wint. Ik noteer de stemmen per klik op het bord. Vraag: "Waarom is de winnaar steeds anders?" Antwoord: elke maat laat iets anders zien.
 -->
 
@@ -86,9 +86,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Kiezen: maat bij een effect
-- Concluderen: toevalskans lezen, aangetoond of niet
-- Besluiten: hoofdmaat en tegenmaat, in drie zinnen
+- Een maat bij een effect kiezen
+- Uit de toevalskans concluderen: aangetoond of niet
+- Besluiten met twee maten, in drie zinnen
 
 </Stagger>
 
@@ -106,14 +106,14 @@ clicks: 3
 <Stagger :at="1">
 
 - Denken: hoeveel goed of fout
-- Doen: wat gebruikers doen, geteld
+- Doen: tel wat gebruikers doen
 - Voelen: een cijfer van 1 tot 5
 
 </Stagger>
 
 <!--
 UITLEG stap 1 (0:13 tot 0:14). Eén nieuw idee: de maat hoort bij het effect (UX1.2). Denken: een vraag over wat de gebruiker begrijpt, geteld als goed of fout. Doen: iets wat je kunt zien en tellen (abonnee ja of nee, klikken, tijd). Voelen: de gebruiker geeft een cijfer; je kunt een gevoel niet tellen, wel vragen.
-Zeg erbij: "Een maat is een stand-in. Abonnee na dag 8 is niet 'tevreden klant'. Vraag altijd: wat zegt deze maat niet?"
+Ik zeg erbij: "Een maat is een vervanger voor wat je echt wilt weten. Abonnee na dag 8 is niet 'tevreden klant'. Vraag altijd: wat zegt deze maat niet?"
 Wat er niet bij komt: hoe je een goede vragenlijst schrijft, en hoeveel gebruikers je nodig hebt.
 -->
 
@@ -129,8 +129,8 @@ Welke maat past? Schrijf de letter op.
 
 <!--
 CONTROLE 1 (0:14 tot 0:16), doel 1. Goed: C. Het effect is voelen; een gevoel meet je met een cijfer dat de gebruiker zelf geeft.
-Fout A, B of D: de leerling kiest een gedrag (doen) en leest daar een gevoel uit. Vraag: "Kun je uit een klik zien hoe iemand zich voelt?" Dat zegt alleen wat iemand deed.
-Minder dan 80% goed: slide 7 opnieuw, en voor elke maat: "welk effect meet dit?"
+Fout A, B of D: de leerling kiest een gedrag (doen) en leest daar een gevoel uit. Ik vraag: "Kun je uit een klik zien hoe iemand zich voelt?" Dat zegt alleen wat iemand deed.
+Heeft minder dan 80% het goed, dan doe ik slide 7 opnieuw en vraag ik bij elke maat: "welk effect meet dit?"
 -->
 
 ---
@@ -162,8 +162,8 @@ Schrijf de letter op je wisbordje.
 
 <!--
 CONTROLE 2 (0:17 tot 0:18), doel 2. Goed: A. Elke schudronde laat zien wat toeval doet bij zulke cijfers.
-Fout B of D: de leerling blijft bij O2.4 (nullen en enen). Fout C: de leerling kiest de uitkomst vooraf. Vraag: "Wat verandert er per ronde?"
-Minder dan 80% goed: slide 9 en O2.4 slide 9 naast elkaar.
+Fout B of D: de leerling blijft bij O2.4 (nullen en enen). Fout C: de leerling kiest de uitkomst vooraf. Ik vraag: "Wat verandert er per ronde?"
+Heeft minder dan 80% het goed, dan zet ik slide 9 en O2.4 slide 9 naast elkaar.
 -->
 
 ---
@@ -187,7 +187,7 @@ print(vaker / 1000)
 ```
 
 <!--
-VOORDOEN (0:18 tot 0:22). Eén klik per denkstap. Steeds dezelfde drie zinnen: "Wat is het echte verschil? Wat doet toeval? Hoe vaak is toeval zo groot?"
+VOORDOEN (0:18 tot 0:22). Ik klik per denkstap. Steeds dezelfde drie zinnen: "Wat is het echte verschil? Wat doet toeval? Hoe vaak is toeval zo groot?"
 Klik 0: "De eerste drie regels ken je: import, en nu twee lijsten met cijfers. A en B zijn de cijfers van 10 gebruikers."
 Klik 1: "Wat is het echte verschil? De som van B min de som van A: 9. Dan stop ik alles in één pot, a plus b, en zet de teller op nul."
 Klik 2: "Wat doet toeval? Duizend keer: eerst schudden. De lijst verandert zelf, dus geen pot = ervoor, zoals in O2.4."
@@ -213,14 +213,14 @@ De gemiddelde cijfers: A 2,9 en B 3,8. De test zegt niet hoe groot het verschil 
 
 <!--
 VOORDOEN (0:22 tot 0:23). De uitvoer van een eigen run wijkt iets af: 0.004 tot 0.018 is normaal (1000 rondes). De exacte waarde is 0,0109 (alle 184.756 indelingen nagelopen).
-Zeg de conclusie in de zinnen van O2.4: "Aangetoond dat B hoger scoort. Niet bewezen." Klik: de test zegt dat het niet toeval is, niet dat het veel scheelt.
+Ik zeg de conclusie in de zinnen van O2.4: "Aangetoond dat B hoger scoort. Niet bewezen." Klik: de test zegt dat het niet toeval is, niet dat het veel scheelt.
 -->
 
 ---
 clicks: 4
 ---
 
-# Welke maat telt: snel, hoofd of tegen?
+# Snelle maat, hoofdmaat of tegenmaat?
 
 <Besluit />
 
@@ -246,7 +246,7 @@ Schrijf de letter op je wisbordje.
 <!--
 CONTROLE 3 (0:26 tot 0:27), doel 3. Goed: B. De tegenmaat is er om dit moment te herkennen: een winst op het doel die iets anders stukmaakt.
 Fout A of D: de leerling laat de uitkomst van de snelle maat winnen (dat was A bij Fitrun op dag 8). Fout C: de leerling denkt dat meer rondes de uitslag veranderen; de rondes verkleinen alleen de spreiding.
-Minder dan 80% goed: slide 13 klik 1 en 3 opnieuw, en de zin "wat mag niet slechter worden?"
+Heeft minder dan 80% het goed, dan doe ik slide 13 klik 1 en 3 opnieuw en stel ik de vraag "wat mag niet slechter worden?"
 -->
 
 ---
@@ -274,24 +274,24 @@ Cijfer 1 tot 5 voor "ik voel me uitgerust", na een week. Werkblad opdracht 2.
 BEGELEIDE INOEFENING en CONTROLE 4 (0:27 tot 0:34), doel 2. Werkblad opdracht 2. Dommel is verzonnen.
 Klik 1, ik doe: A is 31, B is 35; verschil 4 punten (gemiddeld 3,1 tegen 3,5). "Is dat veel? Dat weet ik pas na de schudtest."
 Klik 2, wij doen: eerst voorspellen op het bordje: "groter of kleiner dan 5%?" Tweetallen, handen tellen. Dan draai ik schudscores.py met deze getallen op het scherm. De klas let op de uitvoer tegenover 0.05; een leerling verklaart waarom de uitvoer niet precies 0.15 hoeft te zijn. Uitvoer ongeveer 0.15 (exact 0,154; 0.13 tot 0.18 is normaal).
-Klik 3, jij doet: schrijf de conclusie in één zin op je wisbordje en houd het omhoog. Goed: "Niet aangetoond dat B uitgeruster maakt: toeval geeft zo'n verschil in ongeveer 15% van de rondes." Fout: "B is niet beter" of "A en B zijn gelijk" (O2.4), of "15% kans dat B beter is". Fout: "bewezen".
-Controle 4: ongeveer 80% goed? Zo niet, het reservevoorbeeld samen doen: A 3 3 3 4 3 2 3 4 3 3 (31), B 3 3 4 4 3 3 3 3 4 3 (33), toevalskans 0,337, niet aangetoond.
+Klik 3, jij doet: iedereen schrijft de conclusie in één zin op het wisbordje en houdt het omhoog. Goed: "Niet aangetoond dat B uitgeruster maakt: toeval geeft zo'n verschil in ongeveer 15% van de rondes." Fout: "B is niet beter" of "A en B zijn gelijk" (O2.4), of "15% kans dat B beter is". Fout: "bewezen".
+Controle 4: heeft ongeveer 80% het goed? Zo niet, dan doen we het reservevoorbeeld samen: A 3 3 3 4 3 2 3 4 3 3 (31), B 3 3 4 4 3 3 3 3 4 3 (33), toevalskans 0,337, niet aangetoond.
 -->
 
 ---
 
-# Nu jij: werk alleen verder op het werkblad
+# Werk nu zelf verder op het werkblad
 
-- Opdracht 3; basis 4, verdieping 5
-- Alleen; eerste twee minuten zonder hulp
+- Opdracht 3, daarna basis 4 of verdieping 5
+- Alleen, de eerste twee minuten zonder hulp
 - Vast? Hulpkaart, dan buur, dan ik
 - Klaar? Opdracht 6. Ik kijk mee
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:46). Computers nodig. Begin pas als controle 2 en 4 goed gingen. Anders eerst een nieuw voorbeeld klassikaal en inkorten tot 9 minuten.
-Ik zeg de zes punten: wat (opdracht 3 en 4 of 5), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6). Wie onder de balk zat bij controle 2 of 4, werkt eerst met mij aan 3a. Ik vraag tijdens het rondlopen: "Hoe controleer je dat je de versies de goede kant op hebt gezet?"
+ZELFSTANDIG WERKEN (0:34 tot 0:46). Computers nodig. Begin pas als controle 2 en 4 goed gingen. Gingen ze niet goed, dan doen we eerst een nieuw voorbeeld klassikaal en kort ik in tot 9 minuten.
+Ik zeg de zes punten: wat (opdracht 3 en 4 of 5), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6). Wie onder de 80% zat bij controle 2 of 4, werkt eerst met mij aan 3a. Ik vraag tijdens het rondlopen: "Hoe controleer je dat je de versies de goede kant op hebt gezet?"
 Basis: lezen 1 minuut, opstarten 2, 3a 2, 3b 2, 3c 1, opdracht 4 in drie zinnen 4 = 12. Verdieping: lezen 1, opstarten 2, 3a 2, 3b 2, 3c 1, opdracht 5 (redeneren) 4 = 12.
 Het bestand schudscores.py voor cijfers en schudtest.py (O2.4) voor ja/nee-uitkomsten staan klaar. Overtypen kost ongeveer 4 minuten.
 Huiswerk basis: opdracht 5 en 6 (ongeveer 9 minuten). Huiswerk verdieping: opdracht 4 en 6 (ongeveer 8 minuten).
@@ -299,11 +299,11 @@ Huiswerk basis: opdracht 5 en 6 (ongeveer 9 minuten). Huiswerk verdieping: opdra
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
-1. Maat bij "snappen mensen de prijs?"
+1. Welke maat past bij "snappen mensen de prijs?"
 2. Uitvoer 0.31. Wat concludeer je?
-3. Hoofdmaat beter, tegenmaat slechter. Besluit?
+3. Hoofdmaat beter, tegenmaat slechter. Wat besluit je?
 4. Wat snap je nog niet?
 
 <!--

@@ -27,10 +27,10 @@ clicks: 1
 
 <!--
 VOORKENNIS (0:00 tot 0:03). CONTROLE 1. Ophalen uit E2.1: afluisteren raakt de vertrouwelijkheid, in de logische laag.
-Iedereen schrijft een letter, tegelijk omhoog, dan pas klikken.
-Wie A kiest, denkt dat meelezen het bericht blokkeert. Wie B kiest: er is niets veranderd.
-Mondelinge vervolgvraag: "In welke laag zit het meekijken?" (logische laag, de pakketjes onderweg). "Wat kun je eraan doen, zonder de wifi te veranderen?" Laat twee antwoorden komen en zeg: vandaag.
-Ophaalvraag uit een eerdere unit (D1.4): "Wat geeft 29 % 26 in Python?" (3, de rest bij delen). Ik wacht minstens drie seconden, kies de leerling met een naamstokje en laat een tweede leerling het in eigen woorden herhalen. Ik heb dit straks nodig voor het doorlopen na de Z.
+Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
+Wie A kiest, denkt dat meelezen het bericht blokkeert. Wie B kiest, vergeet dat er niets veranderd is.
+Mondelinge vervolgvraag: "In welke laag zit het meekijken?" (logische laag, de pakketjes onderweg). "Wat kun je eraan doen, zonder de wifi te veranderen?" Ik laat twee antwoorden komen en zeg: "Dat doen we vandaag."
+Ophaalvraag uit een eerdere unit (D1.4): "Wat geeft 29 % 26 in Python?" (3, de rest bij delen). Ik wacht minstens drie seconden, kies de leerling met een naamstokje en laat een tweede leerling het in eigen woorden herhalen. Ik heb dit straks nodig als het alfabet na de Z weer bij de A begint.
 -->
 
 ---
@@ -44,7 +44,7 @@ Schuif elke letter 3 plekken op. A wordt D.
 
 <!--
 ONTDEKKEN (0:03 tot 0:06). Werkblad opdracht 0a. Iedereen kiest een woord van hoogstens zes letters (geen echte namen of wachtwoorden), schrijft het versleuteld op een briefje, en ruilt met de buurman of buurvrouw. Die ontsleutelt het.
-De alfabetstrook staat op het werkblad. Laat zien dat het werkt: de buurman leest het weer, omdat hij de regel kent.
+De alfabetstrook staat op het werkblad. Zo zien ze dat het werkt: de buurman leest het weer, omdat hij de regel kent.
 Ik zeg nog niets over sleutels. Twee dingen zijn goed om te horen: "ik moest 3 terug schuiven" en "het lukte omdat ik wist dat het 3 was".
 -->
 
@@ -58,10 +58,10 @@ build: lines
 DL LALU WPGGH IPQ ZHT
 
 <!--
-ONTDEKKEN (0:06 tot 0:10). Werkblad opdracht 0b. Zelfde methode, maar niemand weet hoeveel plekken. De leerlingen zijn de juf.
+ONTDEKKEN (0:06 tot 0:10). Werkblad opdracht 0b. Dezelfde methode, maar niemand weet hoeveel plekken. De leerlingen zijn de juf.
 Tweetallen, 4 minuten, op papier met de alfabetstrook. Ze proberen: 3 terug? Nee. Wie systematisch probeert, vindt de goede.
 Hulp voor wie vastloopt: "Welke letter komt het vaakst voor? Welke letter is in het Nederlands het vaakst?" (L, E). Dan weten ze de verschuiving: E naar L is 7.
-Antwoord: WE ETEN PIZZA BIJ SAM, sleutel 7. Nog niet zeggen.
+Antwoord: WE ETEN PIZZA BIJ SAM, sleutel 7. Dat zeg ik nog niet.
 -->
 
 ---
@@ -71,10 +71,10 @@ Antwoord: WE ETEN PIZZA BIJ SAM, sleutel 7. Nog niet zeggen.
 <CijferSchijf />
 
 <!--
-ONTDEKKEN (0:10 tot 0:12). Bedien in het venster dat de klas ziet. De gele letters komen in het bericht voor.
-Klik "Sleutel plus 1" en laat de klas elke keer zeggen: leesbaar of niet? Bij 7 verschijnt "WE ETEN PIZZA BIJ SAM".
-Dan "Probeer alle 25": alle uitkomsten onder elkaar. Vraag: "Hoe lang duurt dit voor een computer?" (een fractie van een seconde).
-Vraag: "Wat moest de juf weten om het te lezen?" Niet de methode, wel het getal.
+ONTDEKKEN (0:10 tot 0:12). Ik bedien de slide in het venster dat de klas ziet. De gele letters komen in het bericht voor.
+Ik klik op "Sleutel plus 1" en de klas zegt elke keer: leesbaar of niet? Bij 7 verschijnt "WE ETEN PIZZA BIJ SAM".
+Dan "Probeer alle 25": alle uitkomsten onder elkaar. Ik vraag: "Hoe lang duurt dit voor een computer?" (een fractie van een seconde).
+Ik vraag: "Wat moest de juf weten om het te lezen?" Niet de methode, wel het getal.
 -->
 
 ---
@@ -108,7 +108,7 @@ clicks: 3
 
 <!--
 DOELEN (0:13 tot 0:14). Na het raadspel: de klas heeft zelf gevonden dat de sleutel het geheim is.
-Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
+Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: elke keer dat je inlogt of iets koopt, gebeurt dit. Zonder versleuteling is open wifi een briefje dat iedereen kan lezen.
 Vwo: er komt ook een rekenvoorbeeld bij van hoe twee onbekenden een sleutel afspreken, met kleine getallen.
 -->
@@ -122,11 +122,11 @@ clicks: 1
 <Keuze :opties="['FEP', 'XWH', 'CBM', 'EDO']" :goed="0" />
 
 <!--
-CONTROLE 2 (0:14 tot 0:15). Doel 1. Wisbordjes, tegelijk omhoog.
+CONTROLE 2 (0:14 tot 0:15). Doel 1. De bordjes gaan tegelijk omhoog.
 B wordt F, A wordt E, L wordt P. Goed: A (FEP).
 B (XWH) schuift 4 terug in plaats van vooruit: de leerling ontsleutelt in plaats van versleutelt.
 C (CBM) is sleutel 1; D (EDO) is sleutel 3 (de sleutel van net).
-Minder dan 80% goed: nog één woord op het bord, letter voor letter met de alfabetstrook, voor ik verder ga.
+Heeft minder dan 80% het goed, dan doe ik nog één woord op het bord, letter voor letter met de alfabetstrook, voordat ik verderga.
 -->
 
 ---
@@ -145,16 +145,16 @@ clicks: 3
 .vs-ruim :deep(.vs-rij) { grid-template-columns: var(--vs-breed) 36px 220px 1fr; }
 </style>
 
-<div class="les-bijschrift">Aanname: 1 biljoen sleutels per seconde. Hoe lang duurt het om alle te proberen?</div>
+<div class="les-bijschrift">Aanname: 1 biljoen sleutels per seconde. Hoe lang duurt het om ze allemaal te proberen?</div>
 
 <!--
-UITLEG stap 2 (0:15 tot 0:18). Eén nieuw idee: hoe meer mogelijke sleutels, hoe langer proberen duurt. Eerst voorspellen, dan klikken: "Hoe lang duurt het alle sleutels te proberen?" Schrijf je gok op een briefje.
-Reken voor bij 2^56: 7,2 · 10^16 sleutels gedeeld door 10^12 per seconde is ongeveer 72 000 seconden, dat is 20 uur.
+UITLEG stap 2 (0:15 tot 0:18). Eén nieuw idee: hoe meer mogelijke sleutels, hoe langer proberen duurt. De klas voorspelt eerst: "Hoe lang duurt het om alle sleutels te proberen?" Iedereen schrijft de gok op een briefje. Daarna klik ik.
+Ik reken voor bij 2^56: 7,2 · 10^16 sleutels gedeeld door 10^12 per seconde is ongeveer 72 000 seconden, dat is 20 uur.
 2^128 is ongeveer 3,4 · 10^38 sleutels: 3,4 · 10^26 seconden, ongeveer 10^19 jaar. Het heelal is ongeveer 1,4 · 10^10 jaar oud: de duur is ongeveer 800 miljoen keer zo lang.
 Een computer van nu: DES was in 1998 met speciale hardware in minder dan drie dagen te kraken, daarom gebruiken we nu AES. Eén bit erbij verdubbelt het aantal sleutels.
 Bewust nog niet: hoe AES werkt.
 De klas let op hoe de tijd groeit van rij tot rij. Een leerling verklaart waarom 2^128 zo veel langer duurt dan 2^56 (elke bit erbij verdubbelt het aantal sleutels).
-Is er weinig tijd: dit is de slide die ik laat vervallen; het werkblad bevat de rekenopdracht (opdracht 6), die dan voor iedereen huiswerk is.
+Is er weinig tijd, dan laat ik deze slide vervallen. Het werkblad bevat de rekenopdracht (opdracht 6), die dan voor iedereen huiswerk is.
 -->
 
 ---
@@ -169,7 +169,7 @@ Een meeluisteraar hoort alles wat je stuurt.
 <!--
 UITLEG stap 3 (0:18 tot 0:19). Eén nieuw idee: het sleutelprobleem. Eerst één minuut in tweetallen: "Noor en Sam willen een sleutel afspreken. Ze kunnen alleen berichten sturen die iemand kan meelezen. Wat doen ze?"
 Verwachte antwoorden: de sleutel in een bericht (dan leest de meeluisteraar hem ook), nog een sleutel (dan heb je dat probleem weer).
-Zeg: tot nu toe konden Noor en Sam afspreken in de pauze. Jij en een winkel die je nog nooit hebt bezocht kunnen dat niet.
+Ik zeg: tot nu toe konden Noor en Sam afspreken in de pauze. Jij en een winkel die je nog nooit hebt bezocht kunnen dat niet.
 -->
 
 ---
@@ -181,7 +181,7 @@ clicks: 1
 <Keuze :opties="['Noor en Sam, elke dag samen', 'Twee vrienden op dezelfde school', 'Jij en een webshop', 'Niemand, het is opgelost']" :goed="2" />
 
 <!--
-CONTROLE 3 (0:19 tot 0:21). Doel 2. Wisbordjes.
+CONTROLE 3 (0:19 tot 0:21). Doel 2. Iedereen houdt het bordje tegelijk omhoog.
 Goed: C. Bij A en B kun je de sleutel in persoon afspreken. Bij C is dat onmogelijk: je hebt de webshop nog nooit gezien. Dit is het geval bij elke website.
 Wie D kiest, bedoelt: het is opgelost, en dat klopt, maar met een idee dat we nog moeten bekijken. Dat is de volgende slide.
 -->
@@ -195,7 +195,7 @@ clicks: 4
 <Hangslot />
 
 <!--
-VOORDOEN (0:21 tot 0:26). Eén klik per stap, ik denk hardop. Eerst voorspellen: "Hoe kan Noor Sam iets sturen dat alleen Sam open kan maken, zonder dat ze iets geheims afspreken?" Dertig seconden denken.
+VOORDOEN (0:21 tot 0:26). Bij elke klik hoort één stap en ik denk hardop. De klas voorspelt eerst: "Hoe kan Noor Sam iets sturen dat alleen Sam open kan maken, zonder dat ze iets geheims afspreken?" De klas krijgt dertig seconden om na te denken.
 Klik 0: "Sam heeft een slot en een sleutel. De sleutel blijft bij hem, altijd."
 Klik 1: "Sam stuurt het open slot naar Noor. De meeluisteraar ziet het slot ook. Wat kan hij ermee? Niets: een open slot sluit alleen af."
 Klik 2: "Noor stopt haar bericht in een kistje en klikt het slot dicht. Nu kan zelfs Noor het niet meer open krijgen."
@@ -217,7 +217,7 @@ Het slot mag iedereen hebben. De sleutel blijft van jou.
 <!--
 UITLEG stap 4 (0:26 tot 0:27). Eén nieuw idee: de twee namen. De publieke sleutel is het open slot: iedereen mag hem hebben, ook de meeluisteraar. De private sleutel is de sleutel van het slot: blijft bij de eigenaar, wordt nooit gestuurd.
 Het hangslot is een beeld. In het echt zijn het twee getallen die bij elkaar horen: wat de een afsluit, opent alleen de ander.
-Vraag: "Welke van de twee zou je nooit aan een vreemde geven?" (private).
+Ik vraag: "Welke van de twee zou je nooit aan een vreemde geven?" (private).
 -->
 
 ---
@@ -229,12 +229,12 @@ clicks: 1
 <Keuze :opties="['De sleutel van Sam', 'Het open slot', 'Het bericht vóór het kistje', 'Niets']" :goed="1" />
 
 <!--
-CONTROLE 4 (0:27 tot 0:29). Doel 2. Wisbordjes.
+CONTROLE 4 (0:27 tot 0:29). Doel 2. Iedereen houdt het bordje tegelijk omhoog.
 Goed: B. Het open slot, de publieke sleutel, is bedoeld om te delen.
 Wie A kiest, wisselt de twee sleutels om: de private sleutel verlaat Sam nooit.
-Wie C kiest, bedoelt dat versleutelen pas nuttig is als het bericht echt in het kistje zit. Dat klopt, maar dan is het geen veilig stuk.
+Wie C kiest, bedoelt dat versleutelen pas nuttig is als het bericht echt in het kistje zit. Dat klopt, maar het bericht vóór het kistje is niet veilig om te laten zien.
 Wie D kiest, denkt dat een systeem alleen werkt als alles geheim is. Het idee is juist dat het slot openbaar mag zijn.
-Minder dan 80% goed: slide 12 nog een keer van klik 0, en nu laat ik de klas voorzeggen wat de meeluisteraar ziet.
+Heeft minder dan 80% het goed, dan speel ik slide 12 nog een keer af vanaf klik 0. Nu zegt de klas bij elke klik wat de meeluisteraar ziet.
 -->
 
 ---
@@ -248,9 +248,9 @@ clicks: 4
 <!--
 UITLEG stap 5 (0:29 tot 0:32). Eén nieuw idee: HTTPS is HTTP met dit slot erbij. De pakketjes reizen door de logische laag; de meeluisteraar zit daar. Het versleutelen en ontsleutelen gebeurt bij de browser en de server, in de toepassingslaag.
 Klik 0 (voorspellen): "Wat ziet de meeluisteraar bij gewoon HTTP?" Alles, ook het wachtwoord (een verzonnen wachtwoord).
-Klik 1: de server geeft zijn open slot. Klik 2: de browser maakt een sessiesleutel, doet hem in een kistje en stuurt het. Klik 3: de server opent het; beide hebben dezelfde sleutel. Klik 4: alles gaat nu met die ene sleutel versleuteld; de meeluisteraar ziet onleesbare tekens.
+Klik 1: de server geeft zijn open slot. Klik 2: de browser maakt een sessiesleutel, stopt hem in een kistje en stuurt het. Klik 3: de server opent het; beide hebben dezelfde sleutel. Klik 4: alles gaat nu met die ene sleutel versleuteld; de meeluisteraar ziet onleesbare tekens.
 Waarom dan niet het slot voor alles? Een sessiesleutel is veel sneller en dezelfde sleutel voor beide kanten werkt dan prima.
-Vereenvoudiging: bij het stuurtje van de sleutel in een kistje laat ik weg hoe de browser weet dat het slot echt van de winkel is (een certificaat). Moderne HTTPS (TLS 1.3) spreekt de sleutel af zoals op slide 19, met wiskunde in plaats van een kistje. Dat noem ik alleen bij vwo.
+Vereenvoudiging: bij het sturen van de sleutel in een kistje laat ik weg hoe de browser weet dat het slot echt van de winkel is (een certificaat). Moderne HTTPS (TLS 1.3) spreekt de sleutel af zoals op slide 19, met wiskunde in plaats van een kistje. Dat noem ik alleen bij vwo.
 Het slotje in de adresbalk betekent: HTTPS.
 De klas let per klik op wat er op de lijn staat. Een leerling verklaart waarom na klik 4 niets leesbaar is.
 -->
@@ -264,12 +264,12 @@ clicks: 1
 <Keuze :opties="['Je wachtwoord', 'De pagina die je opent', 'De inhoud van de pagina', 'Alleen dat je met een server praat']" :goed="3" />
 
 <!--
-CONTROLE 5 (0:32 tot 0:33). Doel 3. Wisbordjes.
+CONTROLE 5 (0:32 tot 0:33). Doel 3. Iedereen houdt het bordje tegelijk omhoog.
 Goed: D. Dat er pakketjes naar een server gaan, kan niet verborgen worden; de inhoud wel (dus niet het wachtwoord en niet de pagina).
-Wie A of C kiest, denkt dat HTTPS alleen het wachtwoord beschermt, of dat hij inhoud nog ziet.
+Wie A kiest, denkt dat het wachtwoord nog zichtbaar is. Wie C kiest, denkt dat de inhoud nog zichtbaar is.
 Wie B kiest, denkt dat de naam van de pagina zichtbaar is. Meer of minder: dat hangt af van de uitvoering. Hier is "dat je met een server praat" het eerlijke antwoord.
 Daarna vraag ik: "Welke eigenschap beschermt versleuteling?" (vertrouwelijkheid). "In welke laag zit het gevaar dat het tegenhoudt?" (logische laag, afluisteren).
-Minder dan 80% goed: slide 15 klik 4 terug, en klik 0 naast klik 4.
+Heeft minder dan 80% het goed, dan ga ik op slide 15 terug naar klik 4 en zet ik klik 0 naast klik 4.
 -->
 
 ---
@@ -298,9 +298,9 @@ Werkblad opdracht 1. Sleutel 5, 3 en 4.
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 6 (0:33 tot 0:37). Ik doe: "Ontsleutelen is terug schuiven. R min 5 is M, T min 5 is O ... " Antwoord MORGEN. Hardop: "Ik schuif terug, want de sleutel is met vooruit schuiven gemaakt."
-Wij doen: GEHEIM wordt JHKHLP. De klas zegt de letters voor, ik schrijf.
-Jij doet (CONTROLE 6): op het wisbordje de eerste twee woorden. Antwoord: KOM NAAR (DE KANTINE). Tegelijk omhoog.
-Wie het eerste woord fout heeft, schuift de verkeerde kant op of telt een letter mis. Minder dan 80% goed: nog één woord op het bord voor het zelfstandig werken.
+Wij doen: GEHEIM wordt JHKHLP. De klas zegt de letters en ik schrijf ze op.
+Jij doet (CONTROLE 6): de leerlingen schrijven de eerste twee woorden op het wisbordje en houden het tegelijk omhoog. Antwoord: KOM NAAR (DE KANTINE).
+Wie het eerste woord fout heeft, schuift de verkeerde kant op of telt een letter mis. Heeft minder dan 80% het goed, dan doe ik nog één woord op het bord voordat het zelfstandig werken begint.
 -->
 
 ---
@@ -309,7 +309,7 @@ Wie het eerste woord fout heeft, schuift de verkeerde kant op of telt een letter
 
 - Havo: 2 en 3. Vwo: 4a en 4b
 - Alleen. Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, buur, dan ik
+- Vast? Hulpkaart, je buur, dan ik
 - Klaar? Begin aan het huiswerk
 
 <Timer :minuten="8" />
@@ -317,7 +317,7 @@ Wie het eerste woord fout heeft, schuift de verkeerde kant op of telt een letter
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:45). Begin pas als controle 6 goed ging.
 Ik zeg de zes punten: wat (de route; een rekenmachine mag), hoe (alleen, de eerste twee minuten zonder hulp van mij), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 2d of een begin met opdracht 5).
-Wie bij controle 5 of 6 onder de balk bleef, werkt eerst met mij aan opdracht 2a. Daarna vraag ik bij opdracht 2 en 4 "Wat is je volgende stap?" en bij 3 "Hoe controleer je dat?".
+Wie bij controle 5 of 6 onder de 80% bleef, werkt eerst met mij aan opdracht 2a. Daarna vraag ik bij opdracht 2 en 4 "Wat is je volgende stap?" en bij 3 "Hoe controleer je dat?".
 Eerste minuut: opstarten, opdracht opzoeken. Havo: opdracht 2a tot en met 2c (4 minuten) en opdracht 3a tot en met 3c (3 minuten). Vwo: de eerste twee minuten sta ik bij slide 19 voor de uitleg, daarna 4a en 4b (4 minuten); 3a tot en met 3c is voor vwo huiswerk.
 Huiswerk: opdracht 5 (computer, ongeveer 15 minuten) en 3d (ongeveer 3 minuten); vwo ook 3a tot en met 3c (3 minuten) en 4c en 4d (ongeveer 10 minuten). Opdracht 6 (rekenen met sleutelruimte, 10 minuten) is extra; alleen als slide 9 is vervallen is opdracht 6 voor iedereen huiswerk.
 -->
@@ -333,7 +333,7 @@ clicks: 5
 <!--
 VWO (hulpslide bij het zelfstandig werken, 0:37 tot 0:40). Alleen voor de vwo-groep, bij 4a. Havo werkt dan zelf aan opdracht 2.
 Dit is het stuk waarmee echte browsers een sleutel afspreken (Diffie-Hellman), met getallen zo klein dat je het met een rekenmachine kunt narekenen. mod is de rest bij delen (D1.4).
-Klik 0: p en g zijn openbaar. Klik 1: elk kiest een geheim getal. Klik 2: ze rekenen elk een getal uit. Klik 3: die getallen gaan open over de lijn. Klik 4: elk rekent met het getal van de ander en zijn eigen geheim: dezelfde uitkomst 14. Klik 5: de meeluisteraar mist de geheimen.
+Klik 0: p en g zijn openbaar. Klik 1: elk kiest een geheim getal. Klik 2: ze rekenen elk een getal uit. Klik 3: die getallen gaan open over de lijn. Klik 4: elk rekent met het getal van de ander en zijn eigen geheim: dezelfde uitkomst 14. Klik 5: de meeluisteraar kent de geheimen niet.
 Verifieer: 5^3 = 125 en 125 mod 23 = 10. 5^7 = 78 125 en 78 125 mod 23 = 17. 17^3 = 4913 en 4913 mod 23 = 14. 10^7 = 10 000 000 en 10 000 000 mod 23 = 14.
 Klopt, want (5^7)^3 = (5^3)^7 = 5^21.
 Waarom veilig: bij echte getallen heeft p ruim 600 cijfers; de meeluisteraar kan het geheim niet vinden zonder alle mogelijkheden te proberen. Bij p = 23 kan dat wel: opdracht 4c.
@@ -341,7 +341,7 @@ Waarom veilig: bij echte getallen heeft p ruim 600 cijfers; de meeluisteraar kan
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Waarom is een Caesar-code met 25 sleutels niet veilig?
 2. Welke sleutel stuurt Sam wel en welke nooit?
@@ -349,9 +349,9 @@ Waarom veilig: bij echte getallen heeft p ruim 600 cijfers; de meeluisteraar kan
 4. Wat snap je nog niet helemaal?
 
 <!--
-EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Antwoorden: 1 een computer probeert alle 25 in een fractie van een seconde (doel 1). 2 het open slot, de publieke sleutel, wel; de private sleutel nooit (doel 2). 3 onleesbare tekens en dat je met een server praat; versleuteling beschermt de vertrouwelijkheid in de logische laag, waar de pakketjes reizen (doel 3).
-Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 3, dan begin ik E2.3 met één minuut HTTPS en de laag.
+Na de les noteer ik per antwoord het percentage. Is bij vraag 3 minder dan 80% goed, dan begin ik E2.3 met één minuut HTTPS en de laag.
 -->
 
 ---

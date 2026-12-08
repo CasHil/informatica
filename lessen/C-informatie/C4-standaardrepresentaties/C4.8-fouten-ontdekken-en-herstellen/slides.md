@@ -8,7 +8,7 @@ layout: cover
 transition: slide-left
 ---
 
-# Fouten vangen
+# Fouten ontdekken en herstellen
 
 Pariteit en controlegetallen
 
@@ -22,7 +22,7 @@ De les heeft drie ideeën na elkaar: een fout ontdekken met één extra bit, een
 clicks: 1
 ---
 
-# Eén bit in een A valt om. Wat wordt het?
+# Eén bit van een A klapt om. Wat wordt het?
 
 A is 01000001. Het tweede bit van rechts draait om.
 
@@ -30,10 +30,10 @@ A is 01000001. Het tweede bit van rechts draait om.
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit C4.1 en C4.4: A is 65, een byte is acht bits.
-Iedereen rekent, schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op. Daarna klikken.
+Iedereen rekent, schrijft een letter op het wisbordje en houdt op mijn teken tegelijk het bordje omhoog. Daarna klik ik.
 Goed: C. 01000011 is 64 plus 2 plus 1 is 67, en 67 is C. Wie B kiest, telt gewoon 1 bij 65 op (66 is 01000010: dat zijn twee bits die veranderen). Wie D kiest, telt 3 op. Wie A kiest, ziet geen verandering. Draait het laatste bit om, dan wordt het 64, een @.
 Tweede vraag mondeling, uit D1.4: "Wat geeft 7 % 2, en wat zegt dat over het getal?" (1: het getal is oneven). Dat heb ik straks nodig bij even en oneven.
-Vorige les eindigde met de vraag "wat als er een bit omvalt?". Dit is het antwoord op die vraag, stap voor stap.
+Vorige les eindigde met de vraag "wat als er een bit omklapt?". Dit is het antwoord op die vraag, stap voor stap.
 Zeg: één bit onderweg en je krijgt een andere letter, en niemand ziet het. Hoe merk je dat dan? Dat is de les.
 -->
 
@@ -41,9 +41,9 @@ Zeg: één bit onderweg en je krijgt een andere letter, en niemand ziet het. Hoe
 layout: statement
 ---
 
-# Draai één kaart om. Ik vind hem.
+# Draai één kaart om. Ik zeg welke het is.
 
-Ik draai me om. Jij draait.
+Ik draai me om. Jij draait een kaart om.
 
 <!--
 ONTDEKKEN (0:03 tot 0:04). Zeg niets over hoe. Ik draai me echt om (of kijk naar de klas). Een leerling mag straks een kaart omdraaien op de volgende slide, ik zie het scherm niet.
@@ -117,7 +117,7 @@ Doel 1 controleren we op slide 9 en 10. Doel 2 op slide 12 en 13. Doel 3 op slid
 clicks: 5
 ---
 
-# Eén extra bit telt de enen mee
+# Eén extra bit helpt fouten te ontdekken
 
 <Pariteit />
 
@@ -150,13 +150,13 @@ Minder dan 80% goed: nog één rij op het bord, 0110100, en de klas zegt welk bi
 clicks: 1
 ---
 
-# Twee bits vallen om. Merkt de ontvanger het?
+# Twee bits klappen om. Merkt de ontvanger het?
 
 <Keuze :opties="['Ja, altijd', 'Nee, het aantal blijft even', 'Ja, maar hij weet niet waar', 'Alleen bij twee enen']" :goed="1" />
 
 <!--
 CONTROLE 2 (0:17 tot 0:18). Doel 1, de grens. Wisbordjes, tegelijk omhoog. Daarna klikken: B.
-Wie A kiest, denkt dat de som alles ziet. Terug naar slide 8, klik 5. Wie C kiest, verwart dit met één fout (daar weet hij het niet waar). Wie D kiest, ziet het kantelen van twee verschillende bits als het probleem: twee omgekeerde bits maken het aantal enen weer even of het nu 1 naar 0 is of 0 naar 1.
+Wie A kiest, denkt dat de som alles ziet. Terug naar slide 8, klik 5. Wie C kiest, verwart dit met één fout (daar weet hij het niet waar). Wie D kiest, ziet het omklappen van twee verschillende bits als het probleem: twee omgekeerde bits maken het aantal enen weer even of het nu 1 naar 0 is of 0 naar 1.
 Dit is een eerlijke grens: pariteit ziet één fout, geen twee. Een verbetering volgt nu: tel in twee richtingen.
 Minder dan 80% goed: slide 8 klik 4 en 5 nog een keer, nu laat een leerling kiezen welke bits kantelen.
 -->
@@ -268,7 +268,7 @@ Goed: 2005813746921. Getypt: 2005813746291.
 CONTROLE 6 (0:29 tot 0:30). Doel 3, uitleggen wat het vangt. Iedereen rekent of redeneert, wisbordjes, tegelijk omhoog. Daarna klikken: B.
 De eerste twaalf cijfers geven nu controlegetal 7, maar er staat 1. De som is niet meer een veelvoud van 10: het nummer wordt afgekeurd. Het verschil zit in 9 maal 1 plus 2 maal 3 (15) tegen 2 maal 1 plus 9 maal 3 (29).
 Wie A of D kiest, denkt dat alle cijfers hetzelfde zijn dus ook de som. De gewichten 1 en 3 maken juist dat de plek ertoe doet. Wie C kiest, verwart "de scanner" met de som: iedereen kan het uitrekenen.
-Zeg: bijna alle typfouten worden gevangen. Een uitzondering komt in het vwo-werkblad.
+Zeg: bijna alle typfouten worden ontdekt. Een uitzondering komt in het vwo-werkblad.
 Minder dan 80% goed: terug naar slide 15, klik 2.
 -->
 
@@ -342,9 +342,9 @@ Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goe
 layout: end
 ---
 
-# Fouten vangen kost bits
+# Fouten opsporen kost bits
 
-Eén extra bit ontdekt, een rooster van extra bits herstelt
+Met één extra bit ontdek je een fout, met een rooster herstel je hem
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik. Vandaag is het onderweg fout gaan of getypt. Het verband met compressie van vorige les: hoe meer je weghaalt, hoe gevoeliger een fout wordt. En omgekeerd: controlebits kosten ruimte. Elk bit dat je toevoegt om fouten te vangen, kost opslag.

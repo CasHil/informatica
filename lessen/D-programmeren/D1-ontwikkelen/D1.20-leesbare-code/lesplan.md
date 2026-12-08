@@ -162,7 +162,7 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 16, 12 minuten.** Alleen starten als moment 5 goed ging. Anders zet ik drie namen van bordjes op het bord, kiest de klas de beste, en maakt iedereen daarna 1c en 1d voordat de eigen route begint.
+**Slide 16, 12 minuten.** Begin pas als moment 5 goed ging. Anders zet ik drie namen van bordjes op het bord, kiest de klas de beste, en maakt iedereen daarna 1c en 1d voordat de eigen route begint.
 
 De instructie telt mee in de twaalf minuten en staat ook op de slide:
 

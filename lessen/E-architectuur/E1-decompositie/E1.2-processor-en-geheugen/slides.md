@@ -29,7 +29,7 @@ Schrijf de letter op je wisbordje.
 <Keuze :opties="['In de fysieke laag', 'In de logische laag', 'In de toepassingslaag', 'In alle drie']" :goed="0" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit E1.1. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit E1.1. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed: A. Het werkgeheugen is een chip die je kunt aanraken.
 Wie B kiest, rekent het geheugen tot de software, misschien door D1.2 (variabelen in het geheugen). Het geheugen zelf is hardware; het besturingssysteem regelt hoe het gebruikt wordt.
 Mondeling vervolg: "In D1.2 zat x = 5 in het geheugen. Vandaag openen we dat geheugen en kijken we hoe de processor erbij komt."
@@ -46,7 +46,7 @@ layout: statement
 Ik ben het geheugen
 
 <!--
-ONTDEKKEN (0:03 tot 0:04). Regels hardop, niet op de slide:
+ONTDEKKEN (0:03 tot 0:04). Ik zeg de regels hardop, ze staan niet op de slide:
 "Jij mag alleen getallen opvragen bij mij. Ik zeg niet uit mezelf wat er in mijn kluisjes zit. Je hebt twee handen: in elke hand past één getal. Rekenen mag je zelf, in je hoofd of op papier. Schrijf je vragen aan mij op, in volgorde."
 Bewust nog geen woorden als adres, inhoud, lezen of schrijven. De leerlingen verzinnen hun eigen manier om te vragen.
 -->
@@ -77,7 +77,7 @@ Een leerling zegt in eigen woorden wat het geheugen deed en wat de processor dee
 UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: in het geheugen heet het nummer van een vakje het adres, en het getal erin de inhoud. Dit zijn jullie nummers van net.
 Koppel aan eerder werk: in D1.2 gaf Python een vakje een naam (x, score). Het geheugen zelf kent alleen nummers; Python houdt bij welke naam bij welk nummer hoort. Een lijst in D1.13 is hetzelfde idee: de index is het nummer van het vakje.
 Eén vakje bewaart één byte (C4.1): een getal van 0 tot en met 255. Grotere getallen gebruiken meer vakjes naast elkaar. Bewust niet: hoe dat precies gaat.
-Zeg: "Het adres zeg ik tegen het geheugen. De inhoud krijg ik terug."
+Ik zeg: "Het adres zeg ik tegen het geheugen. De inhoud krijg ik terug."
 -->
 
 ---
@@ -97,7 +97,7 @@ clicks: 3
 <!--
 DOELEN (0:14 tot 0:15). De doelen komen bewust na het kluisjesspel.
 Waarom dit ertoe doet: wie weet wat waar staat, snapt waarom een computer langzaam wordt als het werkgeheugen vol is, en waarom je werk kwijt kunt raken.
-Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria voor het exit-ticket.
+Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria voor het exit-ticket.
 Doel 1 komt terug bij controle 3 en in het exit-ticket, doel 2 bij controle 1, 2 en 4, doel 3 bij controle 3 en in het exit-ticket.
 -->
 
@@ -110,12 +110,12 @@ clicks: 1
 <Keuze :opties="['De inhoud', 'Het adres', 'De uitkomst', 'Een register']" :goed="1" />
 
 <!--
-CONTROLE 1 (0:15 tot 0:17). Wisbordjes, tegelijk omhoog. Doel 2.
+CONTROLE 1 (0:15 tot 0:17). De bordjes gaan tegelijk omhoog. Doel 2.
 Goed: B. De 3 zeg je tegen het geheugen: dat is het adres. De 7 krijg je terug: dat is de inhoud.
-Wie A kiest, draait adres en inhoud om: terug naar slide 5, "het nummer eronder is het adres".
+Wie A kiest, draait adres en inhoud om. Dan ga ik terug naar slide 5: "het nummer eronder is het adres".
 Wie C kiest, denkt dat 3 het resultaat is van een berekening. Er wordt niets uitgerekend: het geheugen zoekt het vakje.
 Wie D kiest, vindt een woord dat hij niet kent (register komt op de volgende slide): geen probleem, maar de vraag was wat de 3 is.
-Minder dan 80% goed: nog één voorbeeld op het bord: "LEES 5 geeft 1. Wat is 5, wat is 1?"
+Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld op het bord: "LEES 5 geeft 1. Wat is 5, wat is 1?"
 -->
 
 ---
@@ -127,7 +127,7 @@ clicks: 7
 <Geheugenreis />
 
 <!--
-VOORDOEN (0:17 tot 0:22). Eén klik per denkstap. Voor klik 2 voorspellen: "Wat komt er terug uit vakje 3?" (7, zie het vakje).
+VOORDOEN (0:17 tot 0:22). Bij elke klik hoort één denkstap. Voor klik 2 laat ik de klas voorspellen: "Wat komt er terug uit vakje 3?" (7, zie het vakje).
 Beginstand: "We rekenen 7 + 5 en willen de uitkomst bewaren op adres 6. De processor heeft zelf twee vakjes, A en B. Dat zijn registers: razendsnel, maar er passen er maar een paar."
 Klik 1: "LEES 3. Ik stuur het adres 3 naar het geheugen."
 Klik 2: "Het geheugen stuurt de inhoud terug: 7. Die staat nu in A. Kijk: in vakje 3 staat nog steeds 7. Lezen maakt niets kapot."
@@ -136,7 +136,7 @@ Klik 4: "5 komt terug in B. Het geheugen heeft niets gerekend."
 Klik 5: "A = A + B. Dit doet de processor zelf, in zijn eigen vakjes. Er gaat niets naar het geheugen. 12 in A."
 Klik 6: "SCHRIJF A naar 6. Nu stuur ik twee dingen: het adres en de inhoud."
 Klik 7: "Vakje 6 is overschreven: de oude 9 is weg. Schrijven wist wat er stond. Lezen niet."
-Zeg elke keer dezelfde zin: "Ik zeg een adres. Ik krijg een inhoud." (lezen) en "Ik zeg een adres en een inhoud." (schrijven).
+Ik zeg elke keer dezelfde zin: "Ik zeg een adres. Ik krijg een inhoud." (lezen) en "Ik zeg een adres en een inhoud." (schrijven).
 De klas let op wat er in vakje 3 staat vóór en na het lezen. Na klik 7 verklaart een leerling (naamstokje) waarom lezen niets verandert en schrijven wel. Haakt iemand af, dan doe ik die opdracht nog eens met de kluisjes van slide 4 en noem ik de waarden van A en B hardop.
 -->
 
@@ -151,10 +151,10 @@ clicks: 1
 <!--
 CONTROLE 2 (0:22 tot 0:24). Doel 2.
 Goed: C. Lezen kopieert de inhoud, het vakje blijft zoals het was. Schrijven overschrijft.
-Wie A kiest, denkt dat een getal "wordt meegenomen". Terug naar klik 2: het vakje 3 had na het lezen nog steeds 7.
+Wie A kiest, denkt dat een getal "wordt meegenomen". Dan ga ik terug naar klik 2: vakje 3 had na het lezen nog steeds 7.
 Wie B kiest, verwart lezen met wissen.
 Wie D kiest, verwart adres en inhoud.
-Minder dan 80% goed: klik 1 en 2 van slide 8 nog eens, nu met de vraag "wat staat er nu in vakje 3?" bij elke klik.
+Heeft minder dan 80% het goed, dan speel ik klik 1 en 2 van slide 8 nog eens af. Bij elke klik vraag ik: "Wat staat er nu in vakje 3?"
 -->
 
 ---
@@ -187,7 +187,7 @@ clicks: 1
 <!--
 CONTROLE 3 (0:27 tot 0:29). Doel 1 en doel 3.
 Goed: D. Het werkgeheugen is leeg; de opslag houdt de oude versie.
-Wie A kiest, weet niet dat er twee soorten geheugen zijn. Terug naar slide 10, klik 3.
+Wie A kiest, weet niet dat er twee soorten geheugen zijn. Dan ga ik terug naar slide 10, klik 3.
 Wie B kiest, denkt dat alles weg is. De opslag blijft bewaard zonder stroom.
 Wie C kiest, denkt dat Word zelf verdwijnt. Word staat in de opslag en komt weer in het werkgeheugen bij de volgende start.
 Vervolgvraag mondeling, doel 1: "Welk onderdeel rekende, welk onderdeel bewaarde tijdelijk, welk bewaarde blijvend?" (processor, werkgeheugen, opslag).
@@ -228,10 +228,10 @@ clicks: 1
 <Keuze :opties="['7', '5', '4', '11']" :goed="0" />
 
 <!--
-CONTROLE 4 (0:34 tot 0:35). Doel 2. Wisbordjes, tegelijk omhoog.
+CONTROLE 4 (0:34 tot 0:35). Doel 2. De bordjes gaan tegelijk omhoog.
 Goed: A (7). Eerst A = 11 min 4 = 7, dan SCHRIJF A naar 6.
 Wie B kiest, bedoelt wat er oorspronkelijk stond: de SCHRIJF is vergeten. Wie C kiest, neemt B in plaats van A. Wie D kiest, neemt de uitkomst van de eerste SCHRIJF (op adres 3).
-Minder dan 80% goed: de tabel samen afmaken, regel voor regel, voor zelfstandig werken begint.
+Heeft minder dan 80% het goed, dan maken we de tabel samen af, regel voor regel, voordat het zelfstandig werken begint.
 -->
 
 ---
@@ -252,16 +252,16 @@ Klaar? Opdracht 6. Ik kijk mee.
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 3 en 4 goed gingen.
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 3 en 4 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 6 is huiswerk) en klaar (opdracht 6, a en b op papier).
-Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 4. Ik vraag bij opdracht 3 "Wat is je volgende stap?" en bij opdracht 4 "Hoe controleer je dat?".
+Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 4. Ik vraag bij opdracht 3 "Wat is je volgende stap?" en bij opdracht 4 "Hoe controleer je dat?".
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Havo: opdracht 3 ongeveer 4 minuten, opdracht 4 ongeveer 4 minuten. Vwo: opdracht 4 ongeveer 3, opdracht 5 ongeveer 6 minuten.
 Opdracht 6 is huiswerk en heeft een computer met Python nodig.
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Wat doet de processor? Wat doet het werkgeheugen? Wat doet de opslag?
 2. Voer uit: LEES 2 naar A (adres 2 bevat 8), A = A + A, SCHRIJF A naar 5. Wat staat op 5?
@@ -269,9 +269,9 @@ Opdracht 6 is huiswerk en heeft een computer met Python nodig.
 4. Wat snap je nog niet helemaal?
 
 <!--
-EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Antwoorden: 1 de processor rekent en voert opdrachten uit, het werkgeheugen bewaart tijdelijk wat nu gebruikt wordt, de opslag bewaart blijvend (doel 1). 2 A is 8, daarna 16, dus 16 op adres 5 (doel 2). 3 alles wat je niet had opgeslagen (doel 3).
-Ik sorteer de briefjes na de les op vraag 2 en noteer per antwoord het percentage: wie 8 schrijft, mist de optelling; wie 4 schrijft, verdubbelt het adres in plaats van de inhoud. Is minder dan 80% goed bij vraag 2, dan doe ik aan het begin van E1.3 eerst één extra reeks van drie regels op het bord.
+Ik sorteer de briefjes na de les op vraag 2 en noteer per antwoord het percentage: wie 8 schrijft, vergeet de optelling; wie 4 schrijft, verdubbelt het adres in plaats van de inhoud. Is bij vraag 2 minder dan 80% goed, dan doe ik aan het begin van E1.3 eerst één extra reeks van drie regels op het bord.
 -->
 
 ---

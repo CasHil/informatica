@@ -170,7 +170,7 @@ Wie bij moment 3, 4 of 5 fout had, werkt de eerste minuten met mij aan opdracht 
 1. Waarom zie je maar een klein stuk scherp? (doel 1; antwoord: je scherpe plekje is heel klein, je ogen springen)
 2. Vier grijze knoppen, één moet opvallen. Wat doe je? (doel 2; antwoord: één kenmerk anders maken, kleur of grootte, alleen bij die ene)
 3. Waaraan zie je dat een label bij een veld hoort? (doel 3; antwoord: de afstand tot dat veld is kleiner dan tot het andere veld)
-4. Het oog en opvallen: welk model is welk? (doel: de woorden van thema O op slide 14; antwoord: het oog is een biologisch model, opvallen is een cognitief model)
+4. Welk model is het oog, welk model opvallen? (doel: de woorden van thema O op slide 14; antwoord: het oog is een biologisch model, opvallen is een cognitief model)
 
 Onderaan schrijft de leerling wat hij nog niet helemaal snapt.
 

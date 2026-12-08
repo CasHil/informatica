@@ -148,7 +148,7 @@ Huiswerk: havo ongeveer 20 minuten (opdracht 2c en 5), vwo ongeveer 30 minuten (
 **Slide 18, 4 minuten.** Drie vragen op een briefje, naam erop, inleveren bij de deur:
 
 1. Wat is het verschil tussen een regel en leren? (doel 1)
-2. Wat is de score van een woord dat in 3 spamberichten en in 1 gewoon bericht staat? (doel 2, antwoord: 2)
+2. Wat is de score van een woord dat in drie spamberichten en in één gewoon bericht staat? (doel 2, antwoord: 2)
 3. Waarom geeft een ander lijstje voorbeelden ander gedrag? (doel 1 en 3)
 
 Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: 2 … %, 4 … %, 3 … %, anders … %. Vraag 3: goed … %, fout … %. Is minder dan 80% goed bij vraag 3, dan begin ik I2.2 met de vraag "wat verandert er als de voorbeelden veranderen?".

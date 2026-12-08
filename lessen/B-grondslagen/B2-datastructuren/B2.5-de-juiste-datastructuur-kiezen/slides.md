@@ -22,9 +22,9 @@ Bedien de interactieve slides in het venster dat de klas ziet.
 clicks: 1
 ---
 
-# 10 000 namen: wat kost zoeken, en wat namen[500]?
+# Wat kosten zoeken en namen[500] bij 10 000 namen?
 
-Aantal stappen, in het ergste geval.
+Tel de stappen, in het ergste geval.
 
 <Keuze :opties="['1 en 10&nbsp;000', '10&nbsp;000 en 1', '10&nbsp;000 en 500', '5000 en 1']" :goed="1" />
 
@@ -67,7 +67,7 @@ clicks: 1
 <!--
 ONTDEKKEN (0:07 tot 0:09). Eerst voorspellen. Laat de klas een hand opsteken bij de structuur met de minste stappen. Tel de handen en noteer ze op het bord.
 Daarna klikken: dictionary, 1010 stappen. De lijst 10 000 010 en de keten 10 000 020: bijna tienduizend keer zoveel.
-Zeg waarop de klas let: welke bewerking de meeste stappen kost.
+Ik zeg waarop de klas moet letten: welke bewerking de meeste stappen kost.
 Vraag: "Welke bewerking beslist? Het toevoegen of het zoeken?" Zoeken: 1000 × 10 000 is tien miljoen, toevoegen is 10. Een leerling verklaart waarom de dictionary wint.
 -->
 
@@ -80,10 +80,10 @@ clicks: 1
 <Duel :scenario="1" />
 
 <!--
-ONTDEKKEN (0:09 tot 0:11). Zelfde werkwijze: handen, tellen, dan klikken.
+ONTDEKKEN (0:09 tot 0:11). Dezelfde werkwijze: handen, tellen, dan klikken.
 De lijst wint met 5010 stappen. De dictionary kan het niet: je vraagt nummer 7 van de afspeellijst op, en een dictionary heeft geen index. De keten is bijna 10 000 keer zo traag.
-Dit is dezelfde dictionary die net won. Laat dat even bezinken: de beste structuur van duel 1 valt hier af.
-Zeg waarop de klas let: welke bewerking de dictionary hier niet heeft. Een leerling verklaart waarom de lijst wint.
+Dit is dezelfde dictionary die net won. Ik laat dat even bezinken: de beste structuur van duel 1 valt hier af.
+Ik zeg waarop de klas moet letten: welke bewerking de dictionary hier niet heeft. Een leerling verklaart waarom de lijst wint.
 -->
 
 ---
@@ -95,9 +95,9 @@ clicks: 1
 <Duel :scenario="2" />
 
 <!--
-ONTDEKKEN (0:11 tot 0:14). Zelfde werkwijze. De klus: het overzicht "laatst geopend", het nieuwste bestand komt steeds voorin. Nu wint de keten, met 20 000 stappen, tegen ruim 100 miljoen voor de lijst.
-Zeg waarop de klas let: waar de lijst veel stappen voor nodig heeft. Een leerling verklaart waarom de keten hier wint.
-Een derde winnaar in drie duels. Vraag: "Welke structuur is de beste?" Laat de klas zelf zeggen dat die niet bestaat; het hangt af van wat je het vaakst doet.
+ONTDEKKEN (0:11 tot 0:14). Dezelfde werkwijze. De klus: het overzicht "laatst geopend", het nieuwste bestand komt steeds voorin. Nu wint de keten, met 20 000 stappen, tegen ruim 100 miljoen voor de lijst.
+Ik zeg waarop de klas moet letten: waar de lijst veel stappen voor nodig heeft. Een leerling verklaart waarom de keten hier wint.
+Er is nu een derde winnaar in drie duels. Ik vraag: "Welke structuur is de beste?" De klas zegt zelf dat die niet bestaat; het hangt af van wat je het vaakst doet.
 Zegt een leerling: "Zet het nieuwste dan achteraan met append en lees van achteren naar voren"? Geef die leerling gelijk: zo doet een programmeur het, en dan is de dure bewerking weg. Het duel telt de bewerking voorin invoegen zoals B2.1 die telde. Slim kiezen wat je bewaart en waar je het bewaart, is precies het onderwerp van vandaag.
 -->
 
@@ -106,7 +106,7 @@ layout: statement
 build: words
 ---
 
-# Wat je het vaakst doet, <Marker>beslist</Marker>
+# Wat je het vaakst doet, <Marker>beslist</Marker> de keuze
 
 <!--
 ONTDEKKEN (0:14 tot 0:15). De ontdekking in één zin. Nu krijgt de werkwijze een naam: kiezen op de bewerking die je het vaakst doet.
@@ -120,9 +120,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitrekenen: totaal stappen van een mix
-- Kiezen: eerst de vorm, dan de structuur
-- Onderbouwen: kiezen met tellen of elegantie
+- Het totaal aantal stappen uitrekenen
+- Eerst de vorm bekijken, dan kiezen
+- Je keuze onderbouwen met tellen of elegantie
 
 </Stagger>
 
@@ -144,8 +144,8 @@ clicks: 1
 <!--
 UITLEG stap 1 (0:16 tot 0:19). Eén nieuw idee: de vorm van de gegevens geeft een eerste keuze.
 Vóór de klik: de klas schrijft bij elk plaatje de structuur op (zes woorden op het wisbordje). Alle zes kennen ze al: lijst en dictionary uit D1, stapel en wachtrij uit B2.2, boom uit B2.3, graaf uit B1.9 en B2.4. Dan klik 1: de namen.
-Bij de boom: in B2.3 was de boom een zoekboom, met hoogstens twee kinderen per knoop. Zeg hier uitdrukkelijk: elke hiërarchie is een boom, ook met meer kinderen per knoop. Een map bevat mappen, die weer mappen bevatten.
-Zeg erbij: bij dezelfde vorm kunnen twee structuren passen (een rij dingen in volgorde kan een lijst of een keten zijn). Dan kijk je naar wat je het vaakst doet: dat is stap 2.
+Bij de boom: in B2.3 was de boom een zoekboom, met hoogstens twee kinderen per knoop. Ik zeg hier uitdrukkelijk: elke hiërarchie is een boom, ook met meer kinderen per knoop. Een map bevat mappen, die weer mappen bevatten.
+Ik zeg erbij: bij dezelfde vorm kunnen twee structuren passen (een rij dingen in volgorde kan een lijst of een keten zijn). Dan kijk je naar wat je het vaakst doet: dat is stap 2.
 Een keuze noemen we elegant als hij bij de vorm past: de code is kort en er is weinig kans op fouten. Dat komt terug op slide 13.
 -->
 
@@ -179,7 +179,7 @@ Klik 1: "Voorin invoegen, 1000 keer. Bij de lijst schuift alles op en zet ik de 
 Klik 2: "Opvragen op index, 200 keer. De lijst springt er direct heen: 200 stappen. De keten loopt langs de knopen, hoogstens 10 000: 200 keer 10 000 is 2 000 000."
 Klik 3: "Optellen. Lijst: 10 001 000 plus 200 is 10 001 200. Keten: 2000 plus 2 000 000 is 2 002 000."
 Klik 4: "Wie heeft het minste? De keten, maar het verschil is kleiner: vijf keer zo weinig. Elke structuur wint één bewerking en verliest de andere. De dictionary valt af, want hij kan geen van de twee bewerkingen."
-Zeg erbij: met 2000 keer opvragen in plaats van 200 kost de keten 20 002 000 en wint de lijst. Daarom tel je en gok je niet.
+Ik zeg erbij: met 2000 keer opvragen in plaats van 200 kost de keten 20 002 000 en wint de lijst. Daarom tel je en gok je niet.
 -->
 
 ---
@@ -256,14 +256,14 @@ Minder dan 80% goed: terug naar slide 13: hoeveel stappen scheelt het bij 2 name
 clicks: 3
 ---
 
-# Kies, en zeg welke bewerking het meest voorkomt
+# Kies een structuur en noem wat je het vaakst doet
 
 <div style="display: grid; grid-template-columns: 150px 1fr 1fr; gap: 14px 22px; align-items: baseline; font-size: 24px; margin-top: 12px">
 <strong>Ik doe</strong>
 <span>Webwinkel: 20&nbsp;000 keer per dag zoeken op productnummer</span>
 <span v-click="1"><strong>Dictionary</strong>: zoeken kost 1 stap</span>
 <strong>Wij doen</strong>
-<span>Telefoon: nieuwste venster bovenop, de terugknop sluit het bovenste</span>
+<span>Telefoon: het nieuwste venster ligt bovenop en de terugknop sluit het bovenste</span>
 <span v-click="2"><strong>Stapel</strong>: erop en eraf aan één kant</span>
 <strong>Jij doet</strong>
 <span>Toernooi met 8 teams in vaste volgorde, één keer doorlopen</span>
@@ -284,7 +284,7 @@ Minder dan 80% goed: nog één geval samen doen voor het zelfstandig werken.
 # Nu jij: werk alleen verder op het werkblad
 
 - Opdracht 2a, 2b, 3; vwo ook 5a
-- Alleen; de eerste twee minuten geen hulp
+- De eerste twee minuten werk je alleen
 - Vast? Hulpkaart, dan buur, dan ik
 - Klaar? Opdracht 6
 

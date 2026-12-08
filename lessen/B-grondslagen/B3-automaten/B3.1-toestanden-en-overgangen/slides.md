@@ -125,9 +125,9 @@ clicks: 12
 <!--
 ONTDEKKEN (0:10 tot 0:12). Het woord krijgt een naam: de toestand. Het hek onthoudt alleen zijn toestand.
 Eén klik per invoer van ronde 2. De gele cirkel is de toestand van nu; de strook onderaan is de invoer (bekend uit D1.3: wat er binnenkomt).
-Ik doe de eerste vier klikken langzaam, de rest de klas laten zeggen: "open, open, dicht ..."
+Ik doe de eerste vier klikken langzaam. Bij de rest laat ik de klas zeggen: "open, open, dicht ..."
 Voor elke klik zegt de klas de toestand (voorspellen). Ik zeg waar ze op moet letten: de gele cirkel en de strook met invoer (waarnemen). Na de laatste klik verklaart een leerling waarom de cirkel soms op dezelfde plek blijft (verklaren).
-Zeg bij de laatste klik: "Dicht. Dat stond ook op jullie bordje." Het plaatje leren tekenen doen we volgende les; nu is het alleen een lampje voor de toestand.
+Bij de laatste klik zeg ik: "Dicht. Dat stond ook op jullie bordje." Het plaatje leren tekenen doen we volgende les; nu is het alleen een lampje voor de toestand.
 -->
 
 ---
@@ -138,9 +138,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Noemen: de toestanden en de invoer opschrijven
-- Bepalen: stap voor stap in de tabel
-- Uitleggen: in eigen woorden, twee zinnen
+- De toestanden en de invoer noemen
+- Stap voor stap de toestand bepalen
+- Een toestand in twee zinnen uitleggen
 
 </Stagger>
 
@@ -169,7 +169,7 @@ Eén vakje is één <Marker>overgang</Marker>: bij dicht en munt volgt open.
 
 <!--
 UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: de overgang. Ik lees het vakje voor: "Rij dicht, kolom munt: open."
-Dezelfde vier regels als op slide 4, nu in een tabel. Wijs de kolommen aan: dat is de invoer. Wijs de rijen aan: dat is de toestand.
+Dezelfde vier regels als op slide 4, nu in een tabel. Ik wijs de kolommen aan: dat is de invoer. Ik wijs de rijen aan: dat is de toestand.
 Klik 1: de zin met het woord overgang. Laat daarna een leerling een tweede vakje voorlezen (rij open, kolom duw).
 Wat nog niet komt: een plaatje met pijlen (volgende les).
 -->
@@ -203,7 +203,7 @@ Kort drukken: de volgende stand. Lang drukken: uit.
 
 <!--
 UITLEG stap 2 (0:17 tot 0:18). Een tweede machine, met drie toestanden en twee soorten invoer. De lamp begint uit.
-Vraag: "Wat doet kort drukken bij uit? En bij zacht?" Dezelfde invoer, een andere uitkomst, want de toestand verschilt. Zeg dat nu alvast; ik kom er op de volgende slide op terug.
+Vraag: "Wat doet kort drukken bij uit? En bij zacht?" Dezelfde invoer, een andere uitkomst, want de toestand verschilt. Dat zeg ik nu alvast; ik kom er op de volgende slide op terug.
 -->
 
 ---
@@ -234,7 +234,7 @@ VOORDOEN, hardop denken (0:18 tot 0:22). Eén klik per invoer. Drie zinnen, stee
 Klik 1: "Ik ben uit. Er komt kort. Tabel: rij uit, kolom kort: zacht."
 Klik 2: "Ik ben zacht. Er komt weer kort. Rij zacht, kolom kort: fel. Dezelfde invoer als net, maar nu fel, want ik was ergens anders."
 Klik 3: "Ik ben fel. Er komt lang. Rij fel, kolom lang: uit. Ik ben alles kwijt, en dat is prima: de lamp weet niet meer hoe ver hij was."
-Klik 4 en 5: de klas zegt de toestand voor ik klik (voorspellen). Ik zeg waar ze op let: dezelfde invoer, een andere uitkomst (waarnemen). Daarna verklaart een leerling waarom kort bij zacht iets anders geeft dan kort bij uit.
+Klik 4 en 5: de klas zegt de toestand voordat ik klik (voorspellen). Ik zeg waar ze op let: dezelfde invoer, een andere uitkomst (waarnemen). Daarna verklaart een leerling waarom kort bij zacht iets anders geeft dan kort bij uit.
 Het plaatje is dezelfde tabel in een andere vorm (verbinding met slide 10). Tekenen en lezen doen we volgende les; hier kijken we alleen welke cirkel brandt.
 -->
 
@@ -311,7 +311,7 @@ CONTROLE 3 (0:28 tot 0:30). Doel 2, nu zonder hulp van mij. Werkblad opdracht 1c
 Weg: leeg, leeg, half, half, open, open. Antwoord: open.
 Wie half kiest, stopt na de derde invoer of laat de B in half niets doen. Wie leeg kiest, zet bij elke B terug naar leeg. Wie kapot kiest: elke toestand heeft voor elke invoer een uitkomst.
 Minder dan 80% goed: opdracht 1b van het werkblad nog een keer klassikaal doen, nu met hun woorden, en dan pas verder.
-Ga alleen verder als dit goed gaat.
+Ik ga alleen verder als dit goed gaat.
 -->
 
 ---
@@ -338,7 +338,7 @@ Ga alleen verder als dit goed gaat.
 UITLEG stap 3 (0:30 tot 0:34). Eén nieuw idee: de toestand is het hele geheugen. Bedien dit in het venster dat de klas ziet (de knoppen werken niet met klikken).
 Opdracht aan de klas: "Maak twee heel verschillende rijen die allebei in half eindigen." Voorbeelden: B B A A en A, of B A en A A A (alle vier eindigen ze in half).
 Voer ze achter elkaar in, met Opnieuw ertussen. De klas voorspelt: "Wat gebeurt er als daarna een B komt?" Ik zeg waar ze op let: beide rijen eindigen in half. Beide keren: open. Een leerling verklaart waarom dat zo is.
-Zeg: "De kluis weet niet meer hoe je in half kwam. Dat hoeft ook niet: alles wat telt voor wat er nu komt, zit in de toestand."
+Ik zeg: "De kluis weet niet meer hoe je in half kwam. Dat hoeft ook niet: alles wat telt voor wat er nu komt, zit in de toestand."
 Wat nog niet komt: een vraag waarvoor je meer moet onthouden dan in een kleine toestand past (vwo, B3.5).
 -->
 
@@ -363,7 +363,7 @@ Minder dan 80% goed: kort herhalen en bij het exit-ticket extra letten op vraag 
 # Nu jij: werk zelfstandig verder op het werkblad
 
 - Havo 2, 3, 5. Vwo 3, 4
-- Alleen. Eerste twee minuten: geen hulp
+- De eerste twee minuten werk je alleen
 - Vast? Hulpkaart, dan buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
@@ -375,7 +375,7 @@ Lastig? Begin met 1b. Klaar? Opdracht 6.
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Pas beginnen als controle 3 en 4 goed gingen. Zo niet, eerst opdracht 1b klassikaal.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Ik begin pas als controle 3 en 4 goed gingen. Gaat het niet goed, dan doe ik eerst opdracht 1b klassikaal.
 Ik loop rond en begin bij de leerlingen die bij de wisbordjes twijfelden.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 1b. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".

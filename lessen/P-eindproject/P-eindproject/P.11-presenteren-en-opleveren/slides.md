@@ -30,12 +30,12 @@ Schrijf de letter op je wisbordje.
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.25 en P.10: bekend gebrek.
-Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed: B. Wie C kiest, noemt waar het gebrek vandaan komt. Een tester kan ook een probleem vinden dat je oplost; dan is het geen gebrek meer.
 Wie A kiest, verwart het met een verzwegen fout: die telt tegen je, een opgeschreven gebrek telt voor je (zie P.1).
-Tweede vraag mondeling, uit D1.25: "Je gaf een demo met een voorbereide proef. Waarom schrijf je de invoer vooraf op?" (zodat er op het moment zelf niets misgaat). Ik kies de leerling met een naamstokje en wacht minstens drie seconden.
+Tweede vraag, mondeling, uit D1.25: "Je gaf een demo met een voorbereide proef. Waarom schrijf je de invoer vooraf op?" (zodat er op het moment zelf niets misgaat). Ik kies de leerling met een naamstokje en wacht minstens drie seconden.
 Brug: "Vandaag vertel je wat je gemaakt hebt, aan een gebruiker die niets weet van jouw code. Wat moet die weten?"
-Waren er in de exit-tickets van P.10 veel oordelen? Zet er nu één om in een waarneming op het bord ("de tester snapt het niet" wordt "de tester typt het hele woord toevoegen"). Dat is het bewijs voor deel 3.
+Stonden er in de exit-tickets van P.10 veel oordelen? Dan zet ik er nu één om in een waarneming op het bord ("de tester snapt het niet" wordt "de tester typt het hele woord toevoegen"). Dat is het bewijs voor deel 3.
 -->
 
 ---
@@ -59,10 +59,10 @@ clicks: 7
 <Pitch />
 
 <!--
-ONTDEKKEN (0:04 tot 0:08). Eén klik per zin. Klik 1 tot 3: pitch 1, over de techniek. Pauze, de klas schrijft op wat Ria nog niet weet.
+ONTDEKKEN (0:04 tot 0:08). Eén klik per zin. Klik 1 tot 3: pitch 1, over de techniek. Dan pauzeer ik en schrijft de klas op wat Ria nog niet weet.
 Klik 4 tot 7: pitch 2, over Ria. Bij elke klik gaat in de tabel een vraag op "ja".
-Vraag na klik 3: "Wat weet Ria nu?" (dat het in Python is; ze kan er niets mee). Na klik 7: "Welke pitch zou je als Ria willen horen? Waarom?"
-De klas let erop welke vragen op "ja" gaan; een leerling verklaart waarom pitch 1 er geen beantwoordt. Laat de klas zelf zeggen: de tabel onder de pitch toont vier vragen die elke gebruiker heeft. Pitch 1 beantwoordt er geen.
+Ik vraag na klik 3: "Wat weet Ria nu?" (dat het in Python is; ze kan er niets mee). Na klik 7: "Welke pitch zou je als Ria willen horen? Waarom?"
+De klas let erop welke vragen op "ja" gaan, en een leerling legt uit waarom pitch 1 er geen beantwoordt. Ik laat de klas zelf zeggen dat de tabel onder de pitch vier vragen toont die elke gebruiker heeft, en dat pitch 1 er geen beantwoordt.
 Vragen die helpen: "Wat wil Ria als eerste weten?" "Waar zag je dat het werkt?"
 -->
 
@@ -74,7 +74,7 @@ build: words
 # Begin bij de <Marker>gebruiker</Marker>
 
 <!--
-ONTDEKKEN (0:08 tot 0:09). De ontdekking in één zin, door een leerling te zeggen: een goede pitch beantwoordt de vragen van de gebruiker, niet de vragen van de maker. Nu krijgt het de vorm van vier delen.
+ONTDEKKEN (0:08 tot 0:09). De ontdekking in één zin, die een leerling zegt: een goede pitch beantwoordt de vragen van de gebruiker, niet de vragen van de maker. Nu krijgt het de vorm van vier delen.
 -->
 
 ---
@@ -132,7 +132,7 @@ clicks: 1
 CONTROLE 1 (0:11 tot 0:12). Wisbordjes, tegelijk omhoog.
 Goed: D. Een zin met "testers deden" en een uitkomst is bewijs. Wie B kiest, verwart bewijs met laten zien: laten zien doe je zelf, bewijs komt van anderen.
 Wie A kiest, kijkt naar het begin van de pitch; dat is het probleem van de gebruiker, nog niet wat de test leerde.
-Heeft minder dan 80% het goed, zet dan nog drie zinnen op het bord: welk deel?
+Heeft minder dan 80% het goed, dan zet ik nog drie zinnen op het bord: welk deel?
 -->
 
 ---
@@ -144,7 +144,7 @@ clicks: 6
 <ZegWeg />
 
 <!--
-VOORDOEN (0:12 tot 0:15). Eén klik per feit. Voor elke klik voorspelt de klas: zeggen of weglaten? Ze let erop of het feit Ria helpt beslissen, en een leerling verklaart mijn keuze. Ik denk hardop en vraag steeds hetzelfde: helpt dit Ria beslissen of ze het wil gebruiken?
+VOORDOEN (0:12 tot 0:15). Eén klik per feit. Vóór elke klik voorspelt de klas: zeggen of weglaten? De klas let erop of het feit Ria helpt beslissen, en een leerling legt mijn keuze uit. Ik denk hardop en vraag steeds hetzelfde: helpt dit Ria beslissen of ze het wil gebruiken?
 Klik 1: "84 regels Python. Ria vraagt niet hoe lang het is. Laat ik weg. Als iemand ernaar vraagt, zeg ik het."
 Klik 2: "Drie testers kozen de dag zonder hulp. Dit is het bewijs dat de verbetering werkt. Zeggen."
 Klik 3: "Een lijst met dictionaries. Voor mij handig, voor Ria niets. Weglaten."
@@ -165,8 +165,8 @@ clicks: 1
 <!--
 CONTROLE 2 (0:15 tot 0:16). Wisbordjes, tegelijk omhoog.
 Goed: B. De andere drie gaan over hoe het gebouwd is. Ria besluit op wat het voor haar doet.
-Wie A, C of D kiest, vertelt wat de maker mooi vindt. Vraag: "Wat zou Ria daarmee doen?"
-Heeft minder dan 80% het goed, geef dan nog twee feiten en zeg ik hardop "helpt dit haar beslissen?"
+Wie A, C of D kiest, vertelt wat de maker mooi vindt. Ik vraag: "Wat zou Ria daarmee doen?"
+Heeft minder dan 80% het goed, dan geef ik nog twee feiten en zeg ik hardop: "Helpt dit haar beslissen?"
 -->
 
 ---
@@ -201,7 +201,7 @@ clicks: 6
 </style>
 
 <!--
-UITLEG stap 2 (0:16 tot 0:18). Eén nieuw idee: opleveren is overdragen aan twee lezers. Linkerkant is Ria: ze kent jou niet en bent er niet bij. Rechterkant is de volgende maker, ook de docent die nakijkt.
+UITLEG stap 2 (0:16 tot 0:18). Eén nieuw idee: opleveren is overdragen aan twee lezers. Links staat Ria: ze kent jou niet en jij bent er niet bij. Rechts staat de volgende maker, en ook de docent die nakijkt.
 Klik 1 tot 3: de startregel uit de README van P.9 ("python3 kluslijst.py"), de hoofdtaak met een voorbeeld, en de bekende gebreken uit P.10.
 Klik 4 tot 6: de README van P.9 met een kop erbij voor de volgende maker (de opbouw, hoe je de tests draait), de code met de tests en het testrapport, en de verklaring over eigen werk en hulp (zoals in D1.25).
 Alles staat in de repository van de groep (P.4 maakte hem, P.5 zette het delen op); de README is die uit P.9, bijgewerkt na P.10. Het product dat je presenteert is het product dat je oplevert.
@@ -219,8 +219,8 @@ clicks: 1
 <!--
 CONTROLE 3 (0:18 tot 0:19). Wisbordjes, tegelijk omhoog.
 Goed: C. De code is voor de volgende maker (rechterkant), niet voor Ria. Een telefoonnummer is een vangnet, geen overdracht.
-Wie A kiest, zet de maker en de gebruiker door elkaar: terug naar slide 11.
-Heeft minder dan 80% het goed, loop dan samen de README van Kluslijst door (werkblad opdracht 3, voorbeeld in antwoorden).
+Wie A kiest, zet de maker en de gebruiker door elkaar. Dan ga ik terug naar slide 11.
+Heeft minder dan 80% het goed, dan lopen we samen de README van Kluslijst door (werkblad opdracht 3, voorbeeld in antwoorden).
 -->
 
 ---
@@ -233,8 +233,8 @@ clicks: 4
 
 1. Gebruiker en probleem zijn duidelijk
 2. De proef werkt en laat de taak zien
-3. Bewijs en eerlijkheid over gebreken
-4. Iedereen spreekt en antwoordt op vragen
+3. Er is bewijs, en de gebreken zijn genoemd
+4. Iedereen spreekt en beantwoordt vragen
 
 </Stagger>
 
@@ -257,8 +257,8 @@ clicks: 1
 CONTROLE 4 (0:21 tot 0:22). Wisbordjes, tegelijk omhoog.
 Goed: A. Een top noemt wat je zag en bij welk criterium: "Ik zag dat de proef de taak van Ria precies liet zien (criterium 2)."
 Een tip zegt wat je anders had gedaan, in dezelfde taal: "Zeg de bekende gebreken eerder." Geen oordeel over de mensen.
-Wie B, C of D kiest, schrijft een compliment of een algemene tip. Voor de markt: één voorbeeld voorlezen van een goede top en tip.
-Heeft minder dan 80% het goed, zet dan nog twee voorbeelden op het bord: top of niet?
+Wie B, C of D kiest, schrijft een compliment of een algemene tip. Voor de markt lees ik één voorbeeld voor van een goede top en tip.
+Heeft minder dan 80% het goed, dan zet ik nog twee voorbeelden op het bord: top of niet?
 -->
 
 ---
@@ -274,9 +274,9 @@ Heeft minder dan 80% het goed, zet dan nog twee voorbeelden op het bord: top of 
 
 <!--
 PRACTICUM, VOORBEREIDEN (0:22 tot 0:29). Begin pas als controle 2 en 3 goed gingen. Werkblad opdracht 2 en 3. Ik zeg de zes punten: wat (opdracht 2 en 3), hoe (in de groep, de eerste twee minuten schrijft iedereen zonder hulp), hoe lang (de timer, daarna twee rondes markt), hulp (hulpkaart, groepslid, ik), het werk (oplevering naar de afgesproken plek, ik kijk naar de pitch) en klaar (de pitch oefenen met de klok). Ik vraag "Hoe weet je dat dit Ria helpt beslissen?".
-Richttijd: 3 minuten de vier delen schrijven, 1 minuut de proef kiezen en oefenen, 1 minuut verdelen, 2 minuten het opleverdossier. Wie klaar is oefent de pitch met de klok.
+Richttijd: drie minuten de vier delen schrijven, één minuut de proef kiezen en oefenen, één minuut verdelen, twee minuten het opleverdossier. Wie klaar is oefent de pitch met de klok.
 Ik loop langs de groepen: begint de pitch bij Ria en niet bij de code? Is de proef opgeschreven? Staat er een bekend gebrek?
-Groepen waar het opleverdossier leeg is: de oplevering is de eerste prioriteit; de pitch mag korter.
+Is het opleverdossier van een groep leeg, dan is de oplevering de eerste prioriteit en mag de pitch korter.
 De groepsindeling voor de markt hangt: in elke ronde blijven twee leerlingen (bij een groep van drie: twee), de rest bezoekt.
 -->
 
@@ -287,7 +287,7 @@ De groepsindeling voor de markt hangt: in elke ronde blijven twee leerlingen (bi
 <Timer :minuten="8" />
 
 <!--
-DEMOMARKT RONDE 1 (0:29 tot 0:37). Twee bezoeken van vier minuten: pitch 2 minuten, een vraag 1 minuut, de bezoeker schrijft de feedbackkaart 1 minuut. De blijvers delen de vier delen onder elkaar (elk twee delen).
+DEMOMARKT RONDE 1 (0:29 tot 0:37). Twee bezoeken van vier minuten: pitch twee minuten, een vraag één minuut, de bezoeker schrijft de feedbackkaart één minuut. De blijvers delen de vier delen onder elkaar (elk twee delen).
 Bezoekers gaan in tweetallen naar een tafel van een groep die zij niet kennen; na vier minuten naar de volgende tafel. Geen tafel met meer dan twee bezoekers.
 De echte gebruiker (als die er is) schuift aan bij de tafel van de eigen groep en krijgt een eigen kaart: "Wil je dit blijven gebruiken? Waarom?"
 Ik kijk per groep drie minuten naar een pitch en schrijf op: gebruiker en probleem, proef, bewijs, spreken. Ik zeg zelf niets.
@@ -303,21 +303,21 @@ Ik kijk per groep drie minuten naar een pitch en schrijf op: gebruiker en proble
 DEMOMARKT RONDE 2 (0:37 tot 0:46). Eerst één minuut wisselen: wie bleef, gaat bezoeken, en andersom. Een groep van drie: de leerling die in ronde 1 bezocht, blijft nu, samen met de leerling die het minst sprak.
 Daarna weer twee bezoeken van vier minuten.
 Ik let op: alle groepsleden hebben gesproken (A3). Wie niet sprak, krijgt van mij een vraag bij de tafel.
-Om 0:45: "Laat de laatste feedbackkaart bij de groep achter."
+Om 0:45 zeg ik: "Laat de laatste feedbackkaart bij de groep achter."
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Schrijf de eerste zin van je pitch
 2. Noem twee dingen in je README
 3. Schrijf een top en een tip
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Na de les noteer ik per antwoord het percentage. Op een briefje, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:46 tot 0:50). Na de les noteer ik per antwoord het percentage. Iedereen werkt alleen, op een briefje met naam, en levert het in bij de deur.
 Vraag 1 (doel 1): eerste zin: voor wie en welk probleem, in de woorden van de gebruiker (geen "wij hebben ... gemaakt"). Vraag 2 (doel 2): bijvoorbeeld hoe je het start en wat het niet kan. Vraag 3 (doel 3): een top en een tip over één criterium van een groep die je zag.
-De groepen leveren ook het opleverdossier in op de afgesproken plek (werkblad opdracht 3, eerste regel). Is minder dan 80% goed bij vraag 1, dan begin ik P.12 met één voorbeeld van een eerste zin die bij de gebruiker begint.
+De groepen leveren ook het opleverdossier in op de afgesproken plek (werkblad opdracht 3, eerste regel). Hebben minder dan 80% vraag 1 goed, dan begin ik P.12 met één voorbeeld van een eerste zin die bij de gebruiker begint.
 -->
 
 ---

@@ -147,7 +147,7 @@ Havo: 1 + 6 + 4 + 3 = 14. Vwo: 1 + 5 + 5 + 3 = 14. Wie bij moment 2, 3 of 4 onde
 
 **Slide 17, 4 minuten.** Drie vragen op een briefje, naam erop, inleveren bij de deur:
 
-1. Sportvos opzeggen: loop de drie vragen langs. (doel 1; goed: de app wil dat je blijft, jij wilt weg, ja het ontwerp duwt tegen je in)
+1. Sportvos opzeggen: pas de drie vragen toe. (doel 1; goed: de app wil dat je blijft, jij wilt weg, ja het ontwerp duwt tegen je in)
 2. Elk product toont "3 mensen kijken mee", een verzonnen getal. Welke soort, en welk effect? (doel 2; goed: druk, voelen)
 3. "Sale tot zondag" en de sale stopt echt. Misleidend? Waarom wel of niet? (doel 3; goed: nee, het klopt en nee zeggen is even makkelijk)
 

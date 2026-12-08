@@ -108,8 +108,8 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Omzetten: bits en hex, per groepje
-- Omzetten: hex en decimaal, met berekening
+- Omzetten tussen bits en hex, per groepje
+- Omzetten tussen hex en decimaal, met berekening
 - Lezen: de drie waarden van een kleurcode
 
 </Stagger>
@@ -177,7 +177,7 @@ clicks: 1
 CONTROLE 2 (0:21 tot 0:23). Doel 1: de andere kant op. Wisbordjes, tegelijk omhoog. Daarna klikken: 3 is 0011 en F is 1111, dus 00111111.
 Wie 11110011 kiest, zet de groepjes in de verkeerde volgorde (F eerst). Wie 00011111 kiest, schrijft 3 als 0001: alleen de laagste kaart is open, de kaart van 2 vergeten. Wie 00110001 kiest, leest F als 1.
 Hint: elk teken wordt apart vier bits. 3 is 2 + 1, dus 0011. F is 15, dus alle vier open.
-Minder dan 80% goed: nog één voorbeeld op het bord, A5 naar bits (1010 0101), de klas zegt voor.
+Minder dan 80% goed: nog één voorbeeld op het bord, A5 naar bits (1010 0101), de klas zegt het mee.
 -->
 
 ---
@@ -259,7 +259,7 @@ Opdracht 2. Bij 2b en 2c schrijf je op je wisbordje.
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 en 5 (0:33 tot 0:38). Werkblad opdracht 2.
-2a (10110011 naar hex): ik doe het op het bord, de klas zegt voor: 1011 is 11 is B, 0011 is 3. B3.
+2a (10110011 naar hex): ik doe het op het bord, de klas zegt het mee: 1011 is 11 is B, 0011 is 3. B3.
 2b (90 naar hex, wij doen): in tweetallen, dan CONTROLE 4 op het wisbordje, daarna klik 1: 90 // 16 is 5, 90 % 16 is 10, en 10 is A. Dus 5A. Wie A5 schrijft, zet de tekens in de verkeerde volgorde. Wie 90 schrijft, heeft niets omgezet. Wie 5 10 schrijft, vergeet dat 10 één teken moet worden.
 2c (jij doet): #3C7A00, hoeveel groen? Alleen. CONTROLE 5 op het wisbordje, daarna klik 2: de middelste twee tekens zijn 7A: 7 keer 16 is 112, plus 10 is 122. Wie 3C noemt, kijkt naar het rode deel. Wie 7 noemt, leest alleen het eerste teken van het paar.
 Minder dan 80% goed bij controle 4 of 5: samen nog één voorbeeld op het bord (A0 naar decimaal, en het groene deel van #0C1F40) en het zelfstandig werken beperken tot opdracht 3a, 3b en 4.
@@ -283,9 +283,9 @@ Klaar? Opdracht 7 of 5 op de computer. Ik kijk mee.
 <Timer :minuten="8" />
 
 <!--
-ZELFSTANDIG WERKEN (0:38 tot 0:46). Alleen starten als controle 4 en 5 goed gingen.
+ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 4 en 5 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7, of 5 op de computer).
-Wie bij controle 4 of 5 onder de balk bleef, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en kijk ik eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Wie bij controle 4 of 5 onder de 80% bleef, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en kijk ik eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 5 (Python) is huiswerk. Computer opstarten kost te veel van deze acht minuten.
 -->
 

@@ -29,7 +29,7 @@ Met binair zoeken. Schrijf de letter op je wisbordje.
 <Keuze :opties="['10', '500', '1000', '20']" :goed="0" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit B1.3. Iedereen schrijft, op mijn teken tegelijk omhoog.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit B1.3. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog.
 Goed is A: 1000, 500, 250, 125, 62, 31, 15, 7, 3, 1. Tien stappen.
 Wie B kiest, denkt aan het gemiddelde van lineair zoeken. Wie C kiest, aan lineair zoeken in het ergste geval. Wie D kiest, verwart het met een miljoen.
 Mondeling, uit D1.14, een traceervraag: kleinste = 7, dan voor elk getal in [9, 4, 6]: is het getal kleiner dan kleinste? Dan wordt kleinste dat getal. "Welke waarde heeft kleinste aan het eind?" Vier. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Wie 6 zegt, onthoudt de laatste in plaats van de kleinste.
@@ -100,9 +100,9 @@ UITLEG stap 1 en VOORDOEN, hardop denken (0:13 tot 0:19). Ronde 1 per vergelijki
 Bij elke ronde drie vragen: "Waar begint het ongesorteerde deel?" "Wat is daar de kleinste?" "Met welke plek wissel ik?"
 Klik 1 tot 6: het kaartspel van D1.14, met het wisbordje rechts. "Dat zie ik niet in één keer, dus ik doe wat de computer doet."
 Klik 7: wissel met plek 0. "Plek 0 is klaar: die kaart verhuist nooit meer."
-Vanaf klik 8 zegt de klas de kleinste voor ik klik. Waarop de klas let: de grenslijn en het wisbordje. Na klik 16 verklaart een leerling waarom de laatste kaart vanzelf goed ligt.
+Vanaf klik 8 zegt de klas de kleinste voordat ik klik. Waarop de klas let: de grenslijn en het wisbordje. Na klik 16 verklaart een leerling waarom de laatste kaart vanzelf goed ligt.
 Klik 15: 35 ligt al goed, geen wissel. Klik 16: de laatste kaart ligt vanzelf goed. Zes kaarten, vijf rondes.
-Loopt de les uit: ronde 2 tot 5 sneller, de klas zegt alleen de kleinste.
+Loopt de les uit, dan doe ik ronde 2 tot 5 sneller en zegt de klas alleen de kleinste.
 -->
 
 ---
@@ -120,7 +120,7 @@ CONTROLE 1 (0:19 tot 0:21). Doel 2. Wisbordjes, tegelijk omhoog.
 Goed is C: de kleinste is 1, op plek 3. Wissel met plek 0: de 5 gaat naar plek 3.
 Wie A kiest, schuift alles op in plaats van te wisselen. Dat is een andere manier van sorteren.
 Wie B kiest, ruilt de eerste twee buren. Wie D kiest, sorteert alles in één keer.
-Minder dan 80% goed: terug naar de vorige slide, klik 1 tot en met 7.
+Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, klik 1 tot en met 7.
 -->
 
 ---
@@ -136,7 +136,7 @@ CONTROLE 2 (0:21 tot 0:23). Doel 2. Wisbordjes, tegelijk omhoog.
 Goed is B: na zeven rondes ligt de laatste kaart vanzelf goed.
 Wie A kiest, laat de laatste kaart met zichzelf vergelijken. Wie C kiest, denkt aan halveren uit B1.3.
 Wie D kiest, telt vergelijkingen (7 + 6 + ... + 1). Goed getal, andere vraag.
-Minder dan 80% goed: slide 6, klik 14 tot en met 16.
+Heeft minder dan 80% het goed, dan laat ik slide 6 nog eens zien, klik 14 tot en met 16.
 -->
 
 ---
@@ -156,11 +156,11 @@ Schrijf de rij na ronde 3 op je wisbordje.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 3 (0:23 tot 0:28). Ronde 1 doe ik op het bord, de klas zegt voor: 8 op plek 3, wissel met plek 0: 8 16 33 41 27 12.
+BEGELEIDE INOEFENING en CONTROLE 3 (0:23 tot 0:28). Ronde 1 doe ik op het bord en de klas zegt wat ik moet invullen: 8 op plek 3, wissel met plek 0: 8 16 33 41 27 12.
 Ronde 2 in tweetallen: 12 op plek 5: 8 12 33 41 27 16. Ronde 3 tot en met 5 alleen.
 Klik: de rij na ronde 3. Goed: 8 12 16 41 27 33.
 Een ronde te weinig: 8 12 33 41 27 16. Doorgesorteerd in het hoofd: 8 12 16 27 33 41. Een kaart weg of dubbel: de leerling heeft overschreven in plaats van gewisseld.
-Minder dan 80% goed: opdracht 1 samen afmaken, zelfstandig werken inkorten.
+Heeft minder dan 80% het goed, dan maken we opdracht 1 samen af en kort ik het zelfstandig werken in.
 -->
 
 ---
@@ -232,7 +232,7 @@ CONTROLE 4 (0:32 tot 0:34). Doel 3. Wisbordjes, tegelijk omhoog.
 Goed is D: hulp bewaart de ene kaart, dan gaan ze over en weer.
 Wie A kiest, wijst de lus over de rondes aan. Wie B kiest, het zoeken van de kleinste.
 Wie C kiest, ziet maar één regel. Zonder regel 4 en 6 ben je een kaart kwijt, zoals bij de wisselpuzzel.
-Minder dan 80% goed: de wisselpuzzel van D1.2 op het bord, met twee vakjes en een hulpvakje.
+Heeft minder dan 80% het goed, dan doe ik de wisselpuzzel van D1.2 op het bord, met twee vakjes en een hulpvakje.
 -->
 
 ---
@@ -256,7 +256,7 @@ Een lijst van 1000 getallen. Hoeveel vergelijkingen hoogstens?
 </style>
 
 <!--
-UITLEG stap 3 (0:34 tot 0:37). Eén nieuw idee: sorteren kost meer dan één keer zoeken, en loont pas als je vaak zoekt. Per regel eerst voorspellen, dan klikken.
+UITLEG stap 3 (0:34 tot 0:37). Eén nieuw idee: sorteren kost meer dan één keer zoeken, en loont pas als je vaak zoekt. Bij elke regel voorspelt de klas eerst, daarna klik ik.
 Waarop de klas let: hoe het aantal per regel verandert. Na klik 2 verklaart een leerling waarom ronde 1 al evenveel werk kost als één keer lineair zoeken.
 Klik 1: één keer lineair zoeken in 1000 getallen door elkaar: hoogstens 1000.
 Klik 2: "Wat kost alleen ronde 1 van sorteren door selectie?" 999: de eerste kaart is de kleinste tot nu toe, de andere 999 vergelijk je ermee. "Dat is al net zoveel werk als één keer lineair zoeken. En dan komen er nog 998 rondes." Zoek je één keer: niet sorteren.
@@ -278,7 +278,7 @@ CONTROLE 5 (0:37 tot 0:39). Doel 1. Wisbordjes, tegelijk omhoog.
 Goed is B: één keer sorteren, daarna duizenden keren snel binair zoeken.
 Wie A of C kiest, denkt dat sorteren altijd loont. "Hoeveel werk is ronde 1 alleen al?"
 Wie D kiest: dan moet je steeds opnieuw sorteren, en wint lineair zoeken.
-Minder dan 80% goed: de vorige slide nog een keer: regel 1 en 2 tegenover regel 3 en 4.
+Heeft minder dan 80% het goed, dan laat ik de vorige slide nog een keer zien: regel 1 en 2 tegenover regel 3 en 4.
 -->
 
 ---
@@ -299,9 +299,9 @@ Alleen. Klaar? Opdracht 7. Ik kijk mee.
 <Timer :minuten="7" />
 
 <!--
-ZELFSTANDIG WERKEN (0:39 tot 0:46). Alleen starten als controle 3 en 5 goed gingen.
+ZELFSTANDIG WERKEN (0:39 tot 0:46). Ik begin pas als controle 3 en 5 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 7).
-Wie bij controle 3 of 5 fout had, werkt eerst met mij aan opdracht 1.
+Wie bij controle 3 of 5 een fout had, werkt eerst met mij aan opdracht 1.
 Alles op papier. Huiswerk havo: 2b en 3. Huiswerk vwo: 2b, 4 (computer) en 5.
 Ik loop eerst langs wie twijfelde. Dat zie ik vaak: wisselen met plek 0 in plaats van met het begin van het ongesorteerde deel, en kaarten die verdwijnen. "Tel je kaarten: zijn het er nog zes?"
 -->
@@ -310,7 +310,7 @@ Ik loop eerst langs wie twijfelde. Dat zie ik vaak: wisselen met plek 0 in plaat
 
 # Laat zien wat je meeneemt
 
-1. Sorteer `6 4 1 7 3`. Rij na ronde 1 en 2?
+1. Sorteer `6 4 1 7 3`. Wat is de rij na ronde 1 en 2?
 2. Waarom sorteert een zoekapp zijn lijst één keer?
 3. Wat snap je nog niet helemaal?
 

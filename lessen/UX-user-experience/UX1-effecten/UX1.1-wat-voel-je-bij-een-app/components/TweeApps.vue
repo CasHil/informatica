@@ -27,7 +27,7 @@ const BIJSCHRIFT = [
   'Allebei: gelukt. Drie schermen, twee tikken.',
   'Verschil 1: de aanhef. A praat tegen jou. B noemt de taak.',
   'Verschil 2: kleur en vorm. A is zacht en rond. B is strak en hoekig.',
-  'Verschil 3: de foutmelding. Zelfde boodschap, andere woorden.',
+  'Verschil 3: de foutmelding. Dezelfde boodschap, andere woorden.',
   'Verschil 4: de bevestiging. A viert het. B meldt het.',
 ]
 const bijschrift = computed(() => props.vast !== null ? '' : BIJSCHRIFT[Math.min(stap.value, 6)])

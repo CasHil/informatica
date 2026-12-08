@@ -198,7 +198,7 @@ Wie bij controle 3 of M1 onder de balk zat, werkt de eerste minuten met mij aan 
 **Slide 17, 3 minuten.** Drie vragen op een briefje, naam erop, inleveren bij de deur:
 
 1. Een webwinkel telt geen pogingen bij het inloggen. Wat doe je? (doel 1, antwoord: niet proberen, melden bij de eigenaar, want zonder toestemming binnendringen is computervredebreuk, ook bij een goede bedoeling)
-2. Noem een gat uit je kluis en hoe je het mat. (doel 2, antwoord: bijvoorbeeld onbeperkt pogingen, gemeten met de probe: Noor na 1591 pogingen; of de melding verraadt welke namen bestaan, gemeten met `bestaat`)
+2. Noem een gat uit je kluis en hoe je dat gemeten hebt. (doel 2, antwoord: bijvoorbeeld onbeperkt pogingen, gemeten met de probe: Noor na 1591 pogingen; of de melding verraadt welke namen bestaan, gemeten met `bestaat`)
 3. Noem een nadeel van blokkeren na drie pogingen. (doel 3, antwoord: een aanvaller kan Sam buitensluiten door drie keer iets fout in te vullen; of Sam komt zelf niet binnen na een typefout)
 
 Na de les noteer ik per vraag het percentage: vraag 1 goed … %, fout … % ("even proberen" of "een programma schrijven"); vraag 2 goed … %, fout … % (een gat zonder meting); vraag 3 goed … %, fout … % ("trager" of "niets"). Dit is de laatste les van het thema. Is minder dan 80% goed bij vraag 1, dan bespreek ik de spelregels aan het begin van de eerstvolgende les met de hele klas, en wie iets anders schrijft dan "niet proberen, melden" spreek ik persoonlijk aan.

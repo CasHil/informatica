@@ -174,7 +174,7 @@ Samen is dat 24 minuten werk, plus 2 minuten voor controle 4 en 1 minuut speling
 **Slide 15, 4 minuten.** Vier vragen op een briefje, naam erop, inleveren bij de deur:
 
 1. Welke indeling koos je (client-server, peer-to-peer of cloud), en waarom? (doel 1)
-2. Je zwaarste dreiging met maatregel en grens, in één zin. (doel 2)
+2. Noem je zwaarste dreiging, met maatregel en grens, in één zin. (doel 2)
 3. Wat blijft er over na die maatregel? (doel 3)
 4. Hoeveel minuten denk je thuis nog nodig te hebben, en wat moet je nog doen?
 

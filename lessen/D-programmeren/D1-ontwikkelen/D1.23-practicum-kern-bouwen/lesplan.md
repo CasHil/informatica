@@ -127,7 +127,7 @@ Vier controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag op slide 
 | 1 | 3 | Hoeveel regels moet Finn nalezen, en Yara? | 31 en 6 (of: alles, en alleen `tel_spullen`) | 3 | Niets: de getallen zijn het begin van het idee |
 | 2 | 8 | Welke test is een randgeval voor `gemiddelde(cijfers)`? | C (`gemiddelde([])`) | 2 | Terug naar slide 7, klik 1: "Wat is de gekste lijst die je kunt bedenken?" |
 | 3 | 9 | Na functie vier klopt de uitvoer niet. Waar zoek je? | A (in de vierde functie) | 3 | Slide 3 terug, klik 2 |
-| 4 | 11 | Welke functie maak je het eerst af? | B (een die je los kunt testen) | 2 | D1.19 ophalen: `geef_oordeel` kon je testen zonder de rest |
+| 4 | 11 | Welke functie maak je als eerste af? | B (een die je los kunt testen) | 2 | D1.19 ophalen: `geef_oordeel` kon je testen zonder de rest |
 | Aftekenen | 10 | Mijlpaal 2: het geraamte draait (door een buurtweetal) | Zie hieronder | 1 | Niet aftekenen; eerst laten draaien |
 | Aftekenen | 12 | Mijlpaal 3: de kern werkt (door mij, met een regelvraag) | Zie hieronder | 2, 3 | Niet aftekenen; het tweetal komt terug |
 

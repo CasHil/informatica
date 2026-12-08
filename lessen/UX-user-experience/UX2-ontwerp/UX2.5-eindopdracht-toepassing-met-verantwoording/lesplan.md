@@ -95,7 +95,7 @@ Loopt de les uit: de collegiale check (slide 13) vervalt als eerste, dan slide 8
 - Wie C kiest, ziet het als regel van de docent in plaats van een manier om te leren.
 - Wie D haalt het aantal schermen erbij; dat verandert er niets aan.
 - Vervolgvraag, mondeling: "Wat gebeurt er met een verwachting die niet klopte?" (je leert iets: het ontwerp of je idee moet anders; dat staat in je verantwoording.)
-- Ophaalvraag uit een eerdere unit, mondeling (UX1.2): "Welk soort effect kan een camera filmen: denken, doen of voelen?" Doen (camera-toets). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Antwoordt iemand "voelen" of "denken", dan is de camera-toets nog niet blijven hangen; dat telt bij onderdeel 6, en ik herhaal hem kort bij slide 6, klik 2.
+- Ophaalvraag uit een eerdere les, mondeling (UX1.2): "Welk soort effect kan een camera filmen: denken, doen of voelen?" Doen (camera-toets). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Antwoordt iemand "voelen" of "denken", dan is de camera-toets nog niet blijven hangen; dat telt bij onderdeel 6, en ik herhaal hem kort bij slide 6, klik 2.
 - Brug: "Tijdens deze les teken ik de mijlpalen af die ik nog niet heb gezien."
 - UX2.4 beloofde: noemden meer dan een kwart van de briefjes bij vraag 4 van UX2.4 (wat schrijf je vooraf op?) geen getal, dan loop ik eerst slide 8 van UX2.4 klassikaal door. Die 2 minuten haal ik uit de collegiale check (slide 13), die dan 2 minuten duurt.
 

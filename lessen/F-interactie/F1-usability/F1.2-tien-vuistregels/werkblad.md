@@ -88,7 +88,7 @@ Naar de tien heuristieken van Jakob Nielsen (1994). De Nederlandse namen en voor
 
 | Nr | Regel | Wat het betekent | Voorbeeld van een overtreding |
 | --- | --- | --- | --- |
-| 1 | Laat zien wat er gebeurt | Vertel steeds waar je aan toe bent, binnen een paar seconden | Je tikt op Verzenden en er gebeurt drie seconden niets |
+| 1 | Laat zien wat er gebeurt | Laat binnen een paar seconden zien wat er gebeurt | Je tikt op Verzenden en er gebeurt drie seconden niets |
 | 2 | Spreek de taal van de gebruiker | Gebruik woorden, beelden en gewoontes die de gebruiker kent | Een staaf als handvat bij een duwdeur |
 | 3 | Laat de gebruiker de baas zijn | Wie per ongeluk iets doet, moet eruit kunnen: ongedaan maken, terug, annuleren | Wissen wist alles, zonder terug |
 | 4 | Doe overal hetzelfde | Wat er hetzelfde uitziet, doet hetzelfde | Twee gelijke kruisjes doen iets anders |

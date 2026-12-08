@@ -34,7 +34,7 @@ while i < 3:
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.7: de tellus met start, voorwaarde en stap.
-Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft een letter en houdt hem op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is A. Wie B kiest, kijkt niet naar de start. Wie C kiest, leest < als "tot en met". Wie D kiest, ziet de stap op regel 4 niet.
 Vervolgvraag, mondeling: "Wijs aan: de start, de voorwaarde, de stap." Regel 1, 2 en 4. Die drie heb ik zo nodig.
 Ophaalvraag uit S.2, mondeling, beurt willekeurig: "In S.2 stond bij het vierkant herhaal 4 keer in plaats van een rij losse regels. Hoe vaak werd het blok uitgevoerd?" Vier keer. Dat is straks range(4).
@@ -151,7 +151,7 @@ clicks: 6
 <!--
 UITLEG stap 1 (0:10 tot 0:13). Eén nieuw idee: range(n) levert n getallen, van 0 tot en met n - 1. De stop doet niet mee.
 Het beeld: een dichte stip is een getal dat eruit komt. Het open rondje is de stop.
-Klik 1 tot en met 5: per klik één getal. De klas zegt het getal hardop voor ik klik.
+Klik 1 tot en met 5: per klik één getal. De klas zegt het getal hardop voordat ik klik.
 Klik 6: het volgende getal zou 5 zijn. Dat is de stop, en die doet niet mee.
 "Hoeveel getallen zijn het?" 5. Het getal tussen de haakjes is dus het aantal rondes.
 Waarom bij 0? Computers tellen vanaf 0. Bij lijsten (D1.13) komt dat heel goed uit. Nu alleen: zo is het.
@@ -175,7 +175,7 @@ CONTROLE 2 (0:13 tot 0:15). Wisbordjes, tegelijk omhoog.
 Goed is B. range(4) levert 0, 1, 2, 3: vier getallen, dus vier rondes. In het blok hoef je i niet te gebruiken.
 Wie A kiest, telt 1, 2, 3 en laat de stop weg. Wie C kiest, telt 0 tot en met 4.
 Wie D kiest, denkt dat er niets gebeurt omdat i niet geprint wordt.
-Minder dan 80% goed: terug naar de getallenlijn, tel de dichte stippen.
+Heeft minder dan 80% het goed, dan ga ik terug naar de getallenlijn, tel de dichte stippen.
 -->
 
 ---
@@ -239,7 +239,7 @@ De knoppen min en plus veranderen start, stop en stap. Na elke verandering zijn 
 Hij staat klaar op antwoord A van net: range(2, 8, 2). Klik Alles: 2, 4, 6. Zet de stop op 10: nu doet de 8 mee.
 Als er tijd is: "Welke range levert 4, 8, 12, 16?" Laat een leerling het zeggen, stel het in. (Bijvoorbeeld range(4, 17, 4); met stop 16 valt de 16 af.) De lijn loopt tot 20: kies geen voorbeeld met een stop boven de 20.
 Vwo, als iemand ernaar vraagt: stap -1 met start 10 en stop 0 telt af van 10 naar 1.
-Minder dan 80% goed bij de vorige slide: hier twee extra voorbeelden doen voor ik verder ga.
+Heeft minder dan 80% het goed bij de vorige slide, dan doe ik hier twee extra voorbeelden doen voordat ik verder ga.
 -->
 
 ---
@@ -300,7 +300,7 @@ CONTROLE 4 (0:29 tot 0:31). Wisbordjes, tegelijk omhoog.
 Goed is C: drie rondes, elke ronde 10 erbij. De print staat buiten het blok en komt één keer.
 Wie A kiest, denkt dat totaal elke ronde opnieuw begint. Wie B kiest, telt twee rondes (1 en 2, of 0 en 1).
 Wie D kiest, telt de rondes in plaats van de tientjes.
-Minder dan 80% goed: spoortabel op het bord met de kolommen i en totaal.
+Heeft minder dan 80% het goed, dan maak ik op het bord een spoortabel met de kolommen i en totaal.
 -->
 
 ---
@@ -319,7 +319,7 @@ Wisbordjes, tegelijk omhoog. Goed is B: je weet niet of het wachtwoord bij de ee
 Dit is het programma van D1.7, opdracht 5 (voor havo huiswerk). Eén vraag terug aan wie het maakte: "Waarom stond de regel met input er twee keer in?" Eén keer voor de start, één keer als stap in het blok.
 Wie A kiest, denkt vaak: je telt de pogingen, dus for. Tellen kan ook in een while (D1.7, opdracht 5c). Het gaat erom of je vooraf weet hoe vaak.
 Daarna mondeling, duim omhoog voor for en vuist voor while: "De tafel van 7 printen" (for). "Sparen tot je 100 euro hebt" (while). "Tien sommen vragen" (for).
-Minder dan 80% goed: geen herhaling nu, deze vraag komt terug aan het begin van D1.9.
+Heeft minder dan 80% het goed, dan herhaal ik nu niets: deze vraag komt terug aan het begin van D1.9.
 -->
 
 ---
@@ -350,7 +350,7 @@ BEGELEIDE INOEFENING en CONTROLE 6 (0:33 tot 0:37). Op papier.
 1c is de lus op deze slide: alleen. Dan klikken en op het wisbordje: de regel met for.
 Goed: for i in range(5, 50, 5): De dubbele punt hoort erbij.
 Wie range(5, 45, 5) schrijft, trekt de laatste stap van de stop af. Wie range(5, 50) schrijft, vergeet de stap. Wie range(50, 5, 5) schrijft, draait de volgorde om.
-Minder dan 80% goed: 1c samen op het bord, daarna pas zelfstandig werken.
+Heeft minder dan 80% het goed, dan doen we 1c samen op het bord. Pas daarna werken ze zelfstandig.
 -->
 
 ---
@@ -365,7 +365,7 @@ Minder dan 80% goed: 1c samen op het bord, daarna pas zelfstandig werken.
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:46). Alleen starten als controle 4 en 6 goed gingen.
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 4 en 6 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7 of 8).
 Wie bij controle 4 of 6 fout had, werkt eerst met mij aan opdracht 3a. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Opdracht 2 en 4a zijn op papier. Opdracht 3 en 4b zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.

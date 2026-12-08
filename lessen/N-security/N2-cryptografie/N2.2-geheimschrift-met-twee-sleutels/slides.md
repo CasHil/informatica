@@ -14,7 +14,7 @@ Waarom een sleutelpaar bestaat, en wanneer je het kiest
 
 <!--
 Les N2.2. Vorige les: N2.1 (één sleutel). Volgende les: N2.3 (bewijzen wie je bent).
-Klaarleggen: wisbordjes en stiften, werkblad N2.2 (één per leerling, met de rekenwedstrijdkaarten), exit-tickets.
+Ik leg klaar: wisbordjes en stiften, werkblad N2.2 (één per leerling, met de rekenwedstrijdkaarten), exit-tickets.
 -->
 
 ---
@@ -26,10 +26,10 @@ clicks: 1
 <Keuze :opties="['Het open slot geeft hij alleen aan vrienden', 'Het open slot geeft hij aan iedereen, de sleutel houdt hij', 'De sleutel stuurt hij mee met het bericht', 'Slot en sleutel houdt hij allebei geheim']" :goed="1" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). CONTROLE 1. Ophalen uit E2.2: het hangslot. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+VOORKENNIS (0:00 tot 0:03). CONTROLE 1. Ophalen uit E2.2: het hangslot. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed: B. Het slot is voor iedereen, de sleutel voor Sam.
-Wie A kiest, denkt dat het slot geheim moet blijven: laat zien dat een open slot alleen kan afsluiten (E2.2, slide 12). Wie C kiest, zet de sleutel en het slot op één hoop. Wie D kiest, ziet niet dat een geheim slot niets oplost, want Noor moet het kunnen gebruiken.
-Heeft minder dan 80% het goed, teken dan het hangslot kort op het bord voordat ik verder ga.
+Wie A kiest, denkt dat het slot geheim moet blijven: ik laat zien dat een open slot alleen kan afsluiten (E2.2, slide 12). Wie C kiest, zet de sleutel en het slot op één hoop. Wie D kiest, ziet niet dat een geheim slot niets oplost, want Noor moet het kunnen gebruiken.
+Heeft minder dan 80% het goed, dan teken ik het hangslot kort op het bord voordat ik verderga.
 Tweede ophaalvraag, mondeling, uit B1.3 (een eerdere unit): "Hoeveel vergelijkingen heeft binair zoeken hoogstens bij 1000 getallen?" (10). Ik kies de leerling met een naamstokje en wacht minstens drie seconden. Dat heb ik straks nodig bij de valdeur.
 Overgang: "Vorige les eindigde met de vraag: hoe krijgt de ander de sleutel? Het hangslot uit E2.2 was het antwoord. Een slot en een sleutel per persoon. Waarom is dat zo handig? Dat gaan we uitrekenen."
 -->
@@ -45,7 +45,7 @@ clicks: 1
 Elk tweetal krijgt een eigen gedeelde sleutel. Hoeveel sleutels? Schrijf je gok op.
 
 <!--
-ONTDEKKEN (0:03 tot 0:05). Voorspellen vóór de klik. Een gedeelde sleutel is de ene sleutel van N2.1: wie hem heeft, kan versleutelen en ontsleutelen.
+ONTDEKKEN (0:03 tot 0:05). De klas voorspelt vóór ik klik. Een gedeelde sleutel is de ene sleutel van N2.1: wie hem heeft, kan versleutelen en ontsleutelen.
 Zes namen op het bord: Sam, Noor, Daan, Yara, Lotte, Bram. Elk tweetal heeft een eigen sleutel nodig, anders kan een derde meelezen.
 Iedereen schrijft een gok op het wisbordje. Ik laat een paar gokken zien (meestal 6, 12 of 36). Dan in tweetallen: teken zes punten en alle lijnen tussen de punten. Elke lijn is één sleutel. Tel de lijnen.
 Ik zeg nog niets over een formule.
@@ -60,10 +60,10 @@ clicks: 6
 <SleutelNet />
 
 <!--
-ONTDEKKEN (0:05 tot 0:09). Bedien met de klas mee: eerst voorspellen, dan klikken.
-Klik 0: drie mensen, drie sleutels. Klik 1: vier mensen. Vraag: "Wat denk je, zes of zeven?" Klik: zes.
+ONTDEKKEN (0:05 tot 0:09). Ik bedien de slide samen met de klas: eerst voorspellen, dan klik ik.
+Klik 0: drie mensen, drie sleutels. Klik 1: vier mensen. Ik vraag: "Wat denk je, zes of zeven?" Dan klik ik: zes.
 Klik 2: vijf mensen, tien. Klik 3: zes mensen: "Dit is jullie tekening. Wie had 15?" Klik 4: tien mensen, 45 sleutels.
-Vraag voor klik 5: "Stel dat iedereen één eigen slot met sleutel heeft, en het open slot ligt in een openbaar boek. Hoeveel is dat voor tien mensen?" Klik 5: tien paren, geen lijnen.
+Voordat ik klik 5 laat zien, vraag ik: "Stel dat iedereen één eigen slot met sleutel heeft, en het open slot ligt in een openbaar boek. Hoeveel is dat voor tien mensen?" Klik 5: tien paren, geen lijnen.
 Klik 6: duizend mensen: 499 500 gedeelde sleutels tegen duizend sleutelparen.
 De klas let op het aantal lijnen tegenover het aantal mensen; een leerling verklaart waarom de lijnen veel sneller groeien.
 Daarbij zeg ik hardop: "Elke gedeelde sleutel moest eerst veilig worden afgesproken. 499 500 keer."
@@ -117,7 +117,7 @@ Iedereen heeft n − 1 gesprekspartners. Elk tweetal zit er dan twee keer in.
 ]" :breed="220" />
 
 <!--
-UITLEG stap 1 (0:11 tot 0:14). Eén nieuw idee: het aantal gedeelde sleutels is n × (n − 1) : 2. Eerst voorspellen, dan klikken. Bij elke rij zeg ik de som hardop.
+UITLEG stap 1 (0:11 tot 0:14). Eén nieuw idee: het aantal gedeelde sleutels is n × (n − 1) : 2. Eerst laat ik de klas voorspellen, dan klik ik. Bij elke rij zeg ik de som hardop.
 "Zes mensen. Iedereen heeft vijf gesprekspartners: zes keer vijf is dertig. Maar het tweetal Sam en Noor zit er twee keer in, één keer als Sam naar Noor en één keer als Noor naar Sam. Dus delen door twee: vijftien."
 Bij 30 mensen: 30 × 29 = 870, gedeeld door twee is 435. Bij 1000: 999 000 : 2 = 499 500.
 Het sleutelpaar heeft dit probleem niet: n mensen, n paren.
@@ -133,15 +133,15 @@ clicks: 1
 <Keuze :opties="['100', '200', '4950', '10 000']" :goed="2" />
 
 <!--
-CONTROLE 2 (0:14 tot 0:15). Doel 1. Wisbordjes, tegelijk omhoog.
+CONTROLE 2 (0:14 tot 0:15). Doel 1. De bordjes gaan tegelijk omhoog.
 Goed: C. 100 × 99 = 9900, gedeeld door twee is 4950.
 Wie A kiest, telt de mensen, niet de tweetallen. Wie B kiest, denkt aan een sleutelpaar per persoon (twee sleutels). Wie D kiest, rekent 100 × 100 en vergeet dat je niet met jezelf praat en dat elk tweetal twee keer telt.
-Heeft minder dan 80% het goed, tel dan de rij van 6 mensen nog een keer op het bord, de lijnen tellen.
+Heeft minder dan 80% het goed, dan tel ik de lijnen in de rij van 6 mensen nog een keer op het bord.
 -->
 
 ---
 
-# Wedstrijd: wie is het eerst klaar?
+# Wedstrijd: wie is als eerste klaar?
 
 - Je hebt een lijst: 40 namen, met kluisnummer
 - A zoekt het nummer bij een naam
@@ -151,10 +151,10 @@ Heeft minder dan 80% het goed, tel dan de rij van 6 mensen nog een keer op het b
 
 <!--
 UITLEG stap 2 (0:15 tot 0:18). Doel 2. Eén nieuw idee volgt: heen makkelijk, terug veel werk. De klas ontdekt het eerst zelf, met de lijst op het werkblad (opdracht 3, 40 namen met een kluisnummer, gesorteerd op naam).
-Ronde 1: A zoekt het kluisnummer van Mees (318), B zoekt de naam bij nummer 258 (Yara). Ronde 2, na het wisselen: B zoekt het nummer van Pien (304), A zoekt de naam bij nummer 393 (Wout). Zeg: "Hand opsteken als je klaar bent." Schrijf de tijden niet op, kijk wie eerst is.
-Verwacht: de naam opzoeken gaat snel (halveren, B1.3), het nummer terugzoeken gaat langzaam (alles doorlopen, B1.2). Tel hardop mee hoeveel regels ze doorliepen.
-Vraag: "Waarom is de ene kant makkelijk en de andere moeilijk? Hoe zou je de andere kant ook snel kunnen krijgen?" (Een tweede lijst, op nummer gesorteerd.) Laat dat antwoord nog even staan.
-De klas let op wie het eerst klaar is bij elke kant; een leerling verklaart het verschil na de wedstrijd.
+Ronde 1: A zoekt het kluisnummer van Mees (318), B zoekt de naam bij nummer 258 (Yara). Ronde 2, na het wisselen: B zoekt het nummer van Pien (304), A zoekt de naam bij nummer 393 (Wout). Ik zeg: "Steek je hand op als je klaar bent." Ik schrijf de tijden niet op, maar kijk wie als eerste klaar is.
+Ik verwacht dat de naam opzoeken snel gaat (halveren, B1.3) en het nummer terugzoeken langzaam (alles doorlopen, B1.2). Ik tel hardop mee hoeveel regels ze doorliepen.
+Ik vraag: "Waarom is de ene kant makkelijk en de andere moeilijk? Hoe zou je de andere kant ook snel kunnen krijgen?" (Een tweede lijst, op nummer gesorteerd.) Dat antwoord laat ik nog even staan.
+De klas let op wie bij elke kant als eerste klaar is; een leerling verklaart het verschil na de wedstrijd.
 -->
 
 ---
@@ -166,12 +166,12 @@ clicks: 5
 <Valdeur />
 
 <!--
-UITLEG stap 2 (0:18 tot 0:21). Eén klik per stap. Eerst voorspellen: "Hoeveel stappen hoogstens bij 40 namen? En bij een miljoen?"
+UITLEG stap 2 (0:18 tot 0:21). Eén klik per stap. Eerst laat ik de klas voorspellen: "Hoeveel stappen hoogstens bij 40 namen? En bij een miljoen?"
 Klik 1: "Naam naar nummer: de lijst staat op naam, dus ik halveer. Bij 40 namen hoogstens 6 stappen." (B1.3: 6 = ⌊log₂ 40⌋ + 1.)
 Klik 2: "Nummer naar naam: de lijst staat niet op nummer. Ik moet alles doorlopen, hoogstens 40."
 Klik 3: "Bij een miljoen namen: 20 stappen tegenover een miljoen. Dat verschil groeit steeds sneller."
 Klik 4: "Maar wie ook een tweede lijst heeft, op nummer gesorteerd, zoekt de andere kant ook in 20 stappen. Dat is de valdeur: een geheim waarmee je terug kunt. In dit beeld heeft alleen de eigenaar die lijst."
-Klik 5: "Eerlijk: een echt slot gebruikt geen boek maar een som. Welke som, laat N2.6 zien (alleen vwo). Zegt een leerling dat iedereen die tweede lijst zelf kan maken? Bij 40 namen wel, bij een boek zo groot als een echt slot niet (opdracht 6c, extra). Het idee blijft hetzelfde: heen makkelijk, terug heel moeilijk, behalve met het geheim."
+Klik 5: "Eerlijk gezegd: een echt slot gebruikt geen boek maar een som. Welke som, laat N2.6 zien (alleen vwo). Zegt een leerling dat iedereen die tweede lijst zelf kan maken, dan zeg ik: bij 40 namen wel, bij een boek zo groot als een echt slot niet (opdracht 6c, extra). Het idee blijft hetzelfde: heen makkelijk, terug heel moeilijk, behalve met het geheim."
 De klas let op het aantal stappen aan beide kanten; een leerling verklaart waarom de ene kant makkelijker is.
 Bij 8 miljard namen (mensen op aarde): 33 stappen halveren tegenover 8 miljard doorlopen. Alleen als er tijd is.
 -->
@@ -185,26 +185,26 @@ clicks: 1
 <Keuze :opties="['Heen is makkelijk, terug heel moeilijk, behalve met een geheim', 'Het slot is zo ingewikkeld dat niemand het snapt', 'De meeluisteraar ziet het slot nooit', 'Een openbaar slot is niet veilig']" :goed="0" />
 
 <!--
-CONTROLE 3 (0:21 tot 0:23). Doel 2. Wisbordjes, tegelijk omhoog.
+CONTROLE 3 (0:21 tot 0:23). Doel 2. De bordjes gaan tegelijk omhoog.
 Goed: A. Het slot is zoals de lijst: heen makkelijk, terug zonder het geheim heel veel werk.
-Wie B kiest, denkt dat ingewikkeld veilig is: bij Caesar (E2.2) bleek dat 25 sleutels niet genoeg waren. Veilig komt van het aantal stappen dat je nodig hebt, zoals bij de lijst: een miljoen stappen tegenover twintig. Wie C kiest: de meeluisteraar ziet het slot wel, dat is juist de afspraak. Wie D kiest, mist dat de afspraak niet geheim hoeft te zijn.
-Heeft minder dan 80% het goed, laat dan slide 10 nog eens zien, klik 3 en klik 4 naast elkaar.
+Wie B kiest, denkt dat ingewikkeld veilig is: bij Caesar (E2.2) bleek dat 25 sleutels niet genoeg waren. Veilig komt van het aantal stappen dat je nodig hebt, zoals bij de lijst: een miljoen stappen tegenover twintig. Wie C kiest, vergeet dat de meeluisteraar het slot wel ziet; dat is juist de afspraak. Wie D kiest, ziet niet dat de afspraak niet geheim hoeft te zijn.
+Heeft minder dan 80% het goed, dan laat ik slide 10 nog eens zien, klik 3 en klik 4 naast elkaar.
 -->
 
 ---
 clicks: 3
 ---
 
-# Een sleutelpaar is traag, dus gebruik je het kort
+# Een sleutelpaar is traag, dus gebruik je het zuinig
 
 <Hybride />
 
 <!--
-UITLEG stap 3 (0:23 tot 0:26). Eén nieuw idee: hybride. Eerst voorspellen: "Een bestand van 1000 stukjes. Een sleutelpaar rekent honderd keer zoveel per stukje als een gedeelde sleutel. Wat kies je?"
+UITLEG stap 3 (0:23 tot 0:26). Eén nieuw idee: hybride. Eerst laat ik de klas voorspellen: "Een bestand van 1000 stukjes. Een sleutelpaar rekent honderd keer zoveel per stukje als een gedeelde sleutel. Wat kies je?"
 Klik 1: "Alles met het sleutelpaar: 100 000 eenheden. Veilig, maar traag."
 Klik 2: "Alles met een gedeelde sleutel: 1000. Snel, maar met een vreemde kun je die sleutel niet afspreken."
 Klik 3: "Samen: één stap met het sleutelpaar om een sleutel af te spreken, daarna de gedeelde sleutel voor de rest. 1100. Dit is wat HTTPS deed in E2.2: de sessiesleutel in een kistje."
-Eerlijk zijn: de verhouding 100 is een voorbeeld; in de praktijk is een sleutelpaar ordes van grootte trager (lesplan, Materiaal).
+Ik zeg eerlijk dat de verhouding 100 een voorbeeld is; in de praktijk is een sleutelpaar ordes van grootte trager (lesplan, Materiaal).
 De klas let op de drie totalen (100 000, 1000 en 1100); een leerling verklaart waarom samen het zuinigst is. Verbinding: dit is het kistje van HTTPS uit E2.2, nu met de reden.
 Dat is de naam hybride: een gedeelde sleutel (symmetrisch) voor de gegevens, een sleutelpaar (asymmetrisch) voor het afspreken. Meer namen niet.
 -->
@@ -218,10 +218,10 @@ clicks: 1
 <Keuze :opties="['Alleen een sleutelpaar', 'Alleen een gedeelde sleutel', 'Niets, het is al veilig', 'Eerst een sleutelpaar, dan een gedeelde sleutel']" :goed="3" />
 
 <!--
-CONTROLE 4 (0:26 tot 0:28). Doel 3. Wisbordjes, tegelijk omhoog.
+CONTROLE 4 (0:26 tot 0:28). Doel 3. De bordjes gaan tegelijk omhoog.
 Goed: D, hybride. Je kent de server niet (afspreken kan niet) en het bestand is groot (traag).
 Wie A kiest, let niet op de hoeveelheid. Wie B kiest, vergeet dat je met een vreemde niets kunt afspreken. Wie C kiest, vergeet de meeluisteraar van E2.1.
-Heeft minder dan 80% het goed, laat dan slide 12 zien, klik 1 en klik 2 naast elkaar, en de klas zegt het probleem van elke rij.
+Heeft minder dan 80% het goed, dan laat ik slide 12 zien, klik 1 en klik 2 naast elkaar, en zegt de klas het probleem van elke rij.
 -->
 
 ---
@@ -267,7 +267,7 @@ Klik 1: "Eerst: hoeveel mensen? Vijftig. Een gedeelde sleutel per tweetal is 50 
 Klik 2: "Kennen ze elkaar? Niet allemaal. Dan kun je geen sleutel in de pauze afspreken."
 Klik 3: "Hoeveel gegevens? Korte berichten. Het sleutelpaar is traag, maar voor een kort bericht merk je dat niet."
 Klik 4: "Keuze: een sleutelpaar per buur, dus 50 paren. En de grens, want elke keuze heeft er een: hoe weet ik dat het open slot echt van die buur is? Dat lossen we de volgende les op."
-Zeg erbij: "Aantal mensen, kennen ze elkaar, hoeveel gegevens, en wat is de grens. Die vier vragen gebruiken jullie nu zelf."
+Ik zeg erbij: "Aantal mensen, kennen ze elkaar, hoeveel gegevens, en wat is de grens. Die vier vragen gebruiken jullie nu zelf."
 -->
 
 ---
@@ -286,8 +286,8 @@ Een gedeelde sleutel: één sleutel, in de pauze afgesproken. Een sleutelpaar is
 
 <!--
 BEGELEIDE INOEFENING, wij doen (0:31 tot 0:33). Ik heb de vier vragen net voorgedaan (slide 14). Nu zegt de klas ze mee, ik schrijf.
-Eerst in tweetallen een halve minuut, dan klikken. De klas noemt: twee mensen (één sleutel), ze kennen elkaar (afspreken kan), foto's zijn veel gegevens (snel is fijn). Dus een gedeelde sleutel. Grens: de sleutel moet veilig bewaard worden en niet op een briefje op de map liggen.
-Elke keuze heeft een grens: zeg die hardop.
+Eerst in tweetallen een halve minuut, dan klik ik. De klas noemt: twee mensen (één sleutel), ze kennen elkaar (afspreken kan), foto's zijn veel gegevens (snel is fijn). Dus een gedeelde sleutel. Grens: de sleutel moet veilig bewaard worden en niet op een briefje op de map liggen.
+Elke keuze heeft een grens: ik zeg die hardop.
 -->
 
 ---
@@ -307,13 +307,13 @@ Sleutelparen: 660 in plaats van 217 470 gedeelde sleutels.
 <!--
 BEGELEIDE INOEFENING, jij doet, CONTROLE 5 (0:33 tot 0:36). Schrijf-en-toon: iedereen schrijft keuze en reden met een getal op het wisbordje, op mijn teken tegelijk omhoog. Doel 1 en 3.
 Goed: sleutelpaar (hybride mag, bij grote bestanden), met 660 sleutelparen tegenover 660 × 659 : 2 = 217 470 gedeelde sleutels. Een reden met een getal, of "ze kennen elkaar niet allemaal".
-Wie "gedeelde sleutel" schrijft, zonder het aantal te noemen, rekent het niet uit: samen 660 × 659 doen. Wie alleen "sleutelpaar" schrijft zonder reden, krijgt de vraag "waarom niet gedeeld?".
-Heeft minder dan 80% het goed, doe dan nog een scenario samen, bijvoorbeeld een klas van 30 (435 gedeelde sleutels). Pas daarna gaat de klas zelfstandig werken.
+Wie "gedeelde sleutel" schrijft, zonder het aantal te noemen, rekent het niet uit: dan reken ik samen met de klas 660 × 659 uit. Wie alleen "sleutelpaar" schrijft zonder reden, krijgt de vraag "waarom niet gedeeld?".
+Heeft minder dan 80% het goed, dan doe ik samen met de klas nog een scenario, bijvoorbeeld een klas van 30 (435 gedeelde sleutels). Pas daarna gaat de klas zelfstandig werken.
 -->
 
 ---
 
-# Nu jij: werk alleen verder op het werkblad
+# Werk nu zelf verder op het werkblad
 
 - Havo: 2, 3b, 3c, 4a
 - Vwo: 2a, 2c, 2d, 3b, 3c, 4a
@@ -331,14 +331,14 @@ Lastig? Begin met 2a. Klaar? Opdracht 6.
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 en 5 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis, ook opdracht 5) en klaar (opdracht 6).
-Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2a. Heeft de klas het als geheel niet, doe dan eerst nog een scenario samen en werk korter.
+Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2a. Heeft de klas het als geheel niet begrepen, dan doe ik eerst nog een scenario samen en werkt de klas korter zelfstandig.
 De eerste minuut gaat op aan opstarten (werkblad en rekenmachine pakken). Havo: 2a tot en met 2c (3 minuten), 3b en 3c (3 minuten), 4a (3 minuten). Vwo: 2a en 2c (2 minuten), 2d (2 minuten), 3b en 3c (2 minuten), 4a (3 minuten), alleen situatie i en iii.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Wat is je volgende stap?" of "Hoe controleer je dat?". Geen computer nodig in de les.
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Twintig mensen: hoeveel sleutels, hoeveel paren?
 2. Waarom mag een slot openbaar zijn?
@@ -346,7 +346,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Wat
 4. Wat snap je nog niet?
 
 <!--
-EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:46 tot 0:49). De klas schrijft de antwoorden op een briefje met naam en levert het in bij de deur.
 1. Doel 1: 20 × 19 : 2 = 190 gedeelde sleutels, tegenover 20 sleutelparen.
 2. Doel 2: heen is makkelijk, terug heel moeilijk, behalve met het geheim (de valdeur).
 3. Doel 3: hybride: eerst een sleutelpaar om een sleutel af te spreken, dan een gedeelde sleutel omdat het bestand groot is en de webwinkel een vreemde is.

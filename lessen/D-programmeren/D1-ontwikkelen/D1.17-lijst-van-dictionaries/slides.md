@@ -34,7 +34,7 @@ print(speler["levens"])
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.16: opzoeken met een sleutel, en een waarde veranderen met een toekenning.
-Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is A. Eerst rechts uitrekenen: speler["levens"] is 3, min 1 is 2. Dan bewaren bij de sleutel levens.
 Wie B kiest, denkt dat de dictionary niet verandert. Wie C kiest, rekent alleen de min 1 uit. Wie D kiest, denkt dat je een sleutel niet links en rechts mag gebruiken.
 Vervolgvraag, mondeling: "Wat beschrijft deze dictionary?" Eén speler. De sleutels zijn zijn eigenschappen. Dat gebruik heb ik vandaag nodig.
@@ -162,7 +162,7 @@ Klik 0: iedereen schrijft een voorspelling op het wisbordje. Dit is een voorspel
 Bij elke opzoeking stel ik hardop twee vragen: "Welke kaart?" "Welke sleutel?"
 Klik 1: leerlingen[1] is een hele dictionary. Als ik die zou printen, kreeg ik de hele kaart van Noor.
 Klik 2 en 3: op die ene kaart zoek ik op zoals vorige les.
-Klik 4: de klas zegt de twee antwoorden voor ik klik. Klik 5: Yara.
+Klik 4: de klas zegt de twee antwoorden voordat ik klik. Klik 5: Yara.
 Vraag: "Hoe vraag je het cijfer op de derde kaart op?" leerlingen[2]["cijfer"]. De derde kaart staat op index 2.
 -->
 
@@ -188,7 +188,7 @@ CONTROLE 1 (0:17 tot 0:19). Wisbordjes, tegelijk omhoog. Doel 1.
 Goed is A. Welke kaart? Index 1, de tweede film. Welke sleutel? titel.
 Wie B kiest, telt vanaf 1. Wie C kiest, pakt de goede kaart maar de verkeerde sleutel.
 Wie D kiest, denkt dat twee paar haken achter elkaar niet kan.
-Minder dan 80% goed: terug naar de vorige slide en samen films[2]["jaar"] doen met de twee vragen.
+Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide en doen we samen films[2]["jaar"] met de twee vragen.
 -->
 
 ---
@@ -276,7 +276,7 @@ Goed is A: de lus gaat vier kaarten langs, twee keer is de klas 4A, dus twee kee
 Wie B kiest, telt alle kaarten en ziet de if niet. Wie C kiest, telt de cijfers van 4A op: er staat + 1, niet + leerling["cijfer"].
 Wie D kiest, denkt dat de lus namen print zoals op de vorige slide. De enige print staat buiten de lus.
 Vervolgvraag, mondeling: "Wat moet ik veranderen om de cijfers van 4A op te tellen?" totaal + leerling["cijfer"]. Dat komt terug in opdracht 1c.
-Minder dan 80% goed: spoortabel op het bord met de kolommen leerling["naam"], leerling["klas"] en totaal.
+Heeft minder dan 80% het goed, dan maak ik op het bord een spoortabel met de kolommen leerling["naam"], leerling["klas"] en totaal.
 -->
 
 ---
@@ -343,7 +343,7 @@ Wie C kiest, telt vanaf 1: dat is de derde leerling.
 Wie D kiest, vervangt de hele kaart door het getal 9. De naam en de klas zijn dan weg, en de lus van net loopt daarna vast.
 Deel 2, klik 2: iedereen schrijft de regel op en steekt op. Goed: leerlingen.append(nieuw).
 Wie nieuw.append(leerlingen) schrijft, draait om wie wat krijgt: append is van de lijst. Wie leerlingen[4] = nieuw schrijft, wil een index gebruiken die nog niet bestaat: dat geeft een IndexError, net als in D1.13.
-Minder dan 80% goed: terug naar de vorige slide. Bij deel 1 klik 1 en 2 met de twee vragen, bij deel 2 klik 3 en 4.
+Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide. Bij deel 1 laat ik klik 1 en 2 zien met de twee vragen, bij deel 2 klik 3 en 4.
 -->
 
 ---
@@ -369,12 +369,12 @@ Opdracht 1c: schrijf de uitvoer op je wisbordje.
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:31 tot 0:37). Op papier, met de lijst leerlingen zoals die bovenaan het werkblad staat (vier kaarten, Daan heeft 5.5).
-1a: drie expressies. Ik doe de eerste op het bord met de twee vragen, de klas zegt de andere twee voor (ik doe, jullie helpen). Bij leerlingen[2] zonder tweede haken: dat is de hele kaart.
+1a: drie expressies. Ik doe de eerste op het bord met de twee vragen, en de klas doet de andere twee hardop mee (ik doe, jullie helpen). Bij leerlingen[2] zonder tweede haken: dat is de hele kaart.
 1b: de lus met cijfer >= 7, in tweetallen (wij doen). Uitvoer: Noor 4B en Yara 4B.
 1c is het programma op deze slide: alleen (jij doet). Dit is vraag c van het ontdekken. Dan klikken en op het wisbordje: de uitvoer.
 Goed: 6.75. Het totaal is 27.0, gedeeld door 4 kaarten.
 Wie 27.0 schrijft, vergeet de laatste regel. Wie 9.0 schrijft, deelt door 3: het aantal sleutels in plaats van het aantal kaarten. Wie vier getallen schrijft, denkt dat de print in de lus staat.
-Minder dan 80% goed: 1c samen op het bord met een spoortabel, daarna pas zelfstandig werken.
+Heeft minder dan 80% het goed, dan doen we 1c samen op het bord met een spoortabel. Pas daarna gaat de klas zelfstandig werken.
 -->
 
 ---
@@ -395,9 +395,9 @@ Klaar? Opdracht 7. Ik kijk mee.
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:46). Alleen starten als controle 2 en 4 goed gingen.
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Ik begin pas als controle 2 en 4 goed gingen.
 Opdracht 2 en 5a zijn op papier. Opdracht 3 en 5b zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
-Veel gezien: een komma vergeten tussen twee kaarten, een sleutel anders gespeld dan in de lijst (KeyError), en leerlingen["naam"] in de lus in plaats van leerling["naam"] (TypeError).
+Dit gaat vaak mis: een komma vergeten tussen twee kaarten, een sleutel anders gespeld dan in de lijst (KeyError), en leerlingen["naam"] in de lus in plaats van leerling["naam"] (TypeError).
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
 Wie bij controle 2 of 4 fout had, werkt eerst met mij aan opdracht 2a of 3a. Ik vraag bij het rondlopen "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Huiswerk havo, ongeveer 20 minuten: 3c en 4. Huiswerk vwo, ongeveer 30 minuten: 4, 5c en 6.
@@ -422,7 +422,7 @@ dieren = [
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1) kat. 2) for dier in dieren: met in het blok print(dier["naam"]). 3) dieren[0]["leeftijd"] = 5.
-Na de les noteer ik per antwoord het percentage. Wie dieren["naam"] in de lus schrijft, heeft de lusvariabele nog niet als kaart gezien. Is minder dan 80% goed bij vraag 2, dan let ik bij de ophaalvraag van D1.18 extra op deze leerlingen en loop ik bij het zelfstandig werken als eerste langs hen.
+Na de les noteer ik per antwoord het percentage. Wie dieren["naam"] in de lus schrijft, heeft de lusvariabele nog niet als kaart gezien. Heeft minder dan 80% vraag 2 goed, dan let ik bij de ophaalvraag van D1.18 extra op deze leerlingen en loop ik bij het zelfstandig werken als eerste langs hen.
 -->
 
 ---

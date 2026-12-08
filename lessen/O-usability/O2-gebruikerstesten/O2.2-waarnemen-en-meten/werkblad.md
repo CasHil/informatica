@@ -71,8 +71,8 @@ Antwoord per stelling van 1 (helemaal oneens) tot 5 (helemaal eens). Rekenregel:
 | 6 | Ik vond de app inconsequent | 2 | 4 |
 | 7 | De meeste mensen leren dit snel | 4 | 2 |
 | 8 | Ik vond de app lastig in gebruik | 2 | 4 |
-| 9 | Ik voelde me zeker bij het gebruik | 4 | 2 |
-| 10 | Ik moest veel leren voor ik kon beginnen | 1 | 4 |
+| 9 | Ik voelde me zelfverzekerd bij het gebruik | 4 | 2 |
+| 10 | Ik moest veel leren voordat ik kon beginnen | 1 | 4 |
 
 **a.** Reken de punten per stelling uit en tel op. Vul in.
 

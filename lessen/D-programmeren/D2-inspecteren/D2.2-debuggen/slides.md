@@ -36,7 +36,7 @@ NameError: name 'naan' is not defined. Did you mean: 'naam'?
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.1 en D1.2: een foutmelding lees je in drie stappen: regelnummer, pijltje, laatste regel.
-Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft een letter en houdt hem op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is A: line 3, en de laatste regel zegt dat Python de naam naan niet kent. Python doet zelfs een voorstel.
 Wie B kiest, leest de melding niet en begint bovenaan in zijn programma. Wie C kiest, leest het regelnummer wel en de laatste regel niet. Wie D kiest, denkt dat het programma gewoon doorloopt: een foutmelding betekent dat het gestopt is.
 Brug: "Deze fout wijst Python zelf aan. Vandaag: fouten waarbij Python minder helpt."
@@ -82,10 +82,10 @@ clicks: 3
 </table>
 
 <!--
-ONTDEKKEN (0:07 tot 0:10). Per versie eerst handen: "Wie had dat Som: op het scherm komt?" Dan klikken.
+ONTDEKKEN (0:07 tot 0:10). Per versie eerst handen: "Wie dacht dat Som: op het scherm komt?" Dan klikken.
 Klik 1: de dubbele punt ontbreekt. Python leest eerst het hele programma en begint niet eens. Ook regel 1 en 2 draaien niet. Melding: SyntaxError: expected ':'.
 Klik 2: een typfout in een naam op de laatste regel. Het programma start, print Som: 21 en struikelt dan pas. Melding: NameError.
-Klik 3: geen melding. Het programma loopt tot het eind en zegt met een stalen gezicht 3.0.
+Klik 3: geen melding. Het programma loopt tot het eind en zegt gewoon 3.0.
 De klas let per versie op twee dingen: komt Som: op het scherm, en komt er een melding.
 Vraag d van het werkblad: "Welke van de drie is het gevaarlijkst?" Laat twee leerlingen antwoorden met een reden; een van hen verklaart waarom. Ik zoek: de derde, want niemand waarschuwt je.
 -->
@@ -161,7 +161,7 @@ CONTROLE 1 (0:13 tot 0:15), doel 1. Wisbordjes, tegelijk omhoog. Daarna klikken.
 Goed is B: het programma is gestart (het stelde de vraag) en stopte onderweg, op regel 2. De melding is TypeError: '>=' not supported between instances of 'str' and 'int'. input geeft tekst (D1.3).
 Wie A kiest, denkt dat elke melding een syntaxfout is. Vraag: "Is het programma begonnen?"
 Wie C kiest, ziet dat de programmeur iets vergeten is (int), maar let niet op het moment. Een denkfout geeft geen melding.
-Minder dan 80% goed: terug naar de vorige slide en samen de drie versies van het werkblad een naam geven.
+Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide en samen de drie versies van het werkblad een naam geven.
 -->
 
 ---
@@ -238,7 +238,7 @@ CONTROLE 2 (0:20 tot 0:22), doel 2. Wisbordjes, tegelijk omhoog. Daarna klikken.
 Goed is D: het onderste blok zegt line 4, in prijs_met_korting. Regel 6 is de aanroep die erheen leidde.
 Wie B kiest, leest van boven naar beneden en stopt bij het eerste regelnummer. Wie A kiest, kijkt naar de eerste regel van de melding. Wie C kiest, heeft de melding niet gelezen.
 Vervolgvraag mondeling: "Wat ging er mis, in gewone woorden?" De sleutel Daan staat niet in de dictionary kortingen (D1.16). "En waar zou jij het oplossen?" Dat kan op twee plekken: eerst vragen met in, of Daan toevoegen.
-Minder dan 80% goed: terug naar de vorige slide, klik 1 en 2 opnieuw.
+Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, klik 1 en 2 opnieuw.
 -->
 
 ---
@@ -261,8 +261,8 @@ const s2 = { na: 8, code: '    print(totaal)', verwacht: '14', uit: '14' }
 const fout = { verwacht: '7.0', gekregen: '4.666666666666667' }
 const herstel = { 9: '    return totaal / (len(cijfers) - 1)' }
 const stappenE = [
-  { fase: 0, ...fout, zeg: 'Het laagste cijfer telt niet mee. De 4 valt af: 6 plus 8 is 14, gedeeld door 2 is 7. Ik krijg 4,67. Nu heb ik de fout vast.' },
-  { fase: 1, ...fout, sondes: [s1], zeg: 'Ik zet een print halverwege, na de lus. Vóór ik uitvoer zeg ik wat ik verwacht: laagste 4, totaal 6 + 4 + 8 = 18.' },
+  { fase: 0, ...fout, zeg: 'Het laagste cijfer telt niet mee. De 4 valt af: 6 plus 8 is 14, gedeeld door 2 is 7. Ik krijg 4,67. Nu kan ik de fout steeds opnieuw laten gebeuren.' },
+  { fase: 1, ...fout, sondes: [s1], zeg: 'Ik zet een print halverwege, na de lus. Voordat ik uitvoer, zeg ik wat ik verwacht: laagste 4, totaal 6 + 4 + 8 = 18.' },
   { fase: 1, ...fout, sondes: [s1uit], schoon: 7, zeg: 'Klopt. Alles tot en met regel 7 is goed. De fout zit in regel 8 of 9.' },
   { fase: 1, ...fout, sondes: [s1uit, s2], schoon: 8, zeg: 'Nog een print, na regel 8. Ik verwacht 18 min 4 is 14. Klopt ook. Er is één regel over.' },
   { fase: 2, ...fout, sondes: [s1uit, s2], schoon: 8, verdacht: 9, zeg: 'Mijn vermoeden: 14 wordt gedeeld door 3, want er zijn 3 cijfers. Maar er tellen er maar 2 mee.' },
@@ -282,7 +282,7 @@ Eén klik per denkstap; de zinnen staan onder het beeld en in het lesplan.
 Klik 1, naspelen: de fout opnieuw laten gebeuren met een kleine invoer die ik uit mijn hoofd kan narekenen. (In D1 was naspelen een programma op het bord uitvoeren; hier is het de naam van stap 1.) Zonder verwachte uitkomst weet ik niet eens dat het fout is.
 Ik loop de code regel voor regel na en zeg de waarden hardop. Haakt de klas af, dan ga ik terug naar de vorige klik en laat ik een leerling de verwachte waarde narekenen.
 Vóór klik 3: "Wat komt er uit de print?" De klas zegt het, dan klik ik. Eerst voorspellen, dan kijken. De klas let op welke regels in één keer wegvallen.
-Na klik 3: een leerling verklaart waarom de fout nu in regel 8 of 9 zit. "Hoeveel regels heb ik in één keer weggestreept?" Zeven. Dit is hoger of lager uit het raadspel (D1.9): elke print gooit een stuk weg. Het zoekgebied uit het practicum (D1.23) was negen regels en is nu nog twee.
+Na klik 3: een leerling verklaart waarom de fout nu in regel 8 of 9 zit. "Hoeveel regels heb ik in één keer weggestreept?" Zeven. Dit is hoger of lager uit het raadspel (D1.9): met elke print valt er een stuk af. Het zoekgebied uit het practicum (D1.23) was negen regels en is nu nog twee.
 Klik 5: een vermoeden is een zin met "want". Ik verander nog niets.
 Klik 6: één ding veranderen, niet drie tegelijk. Anders weet ik niet wat hielp.
 Klik 7: na de klik reken ik met de klas een tweede invoer na: [8, 2, 6, 10]. De 2 valt af, 8 + 6 + 10 = 24, gedeeld door 3 is 8.0. Het programma geeft ook 8.0.
@@ -328,7 +328,7 @@ BEGELEIDE INOEFENING en CONTROLE 4 (0:31 tot 0:36), doel 3. Werkblad opdracht 1.
 1b, de eerste print, in tweetallen (wij doen). De tweede en derde print alleen (jij doet).
 Dan klikken: het regelnummer op het wisbordje. Goed is 10: alle drie de prints kloppen, dus alleen de return is over. Hij trekt duurste af in plaats van korting.
 Wie 9 schrijft, wijst de regel aan waar de korting wordt uitgerekend: die print klopte juist (15.0). Wie 7 of 8 schrijft, zoekt op gevoel en heeft de prints niet gebruikt.
-Minder dan 80% goed: de drie prints samen nalopen op het bord, met wegstrepen.
+Heeft minder dan 80% het goed, dan lopen we de drie prints samen na op het bord en strepen we weg wat klopt.
 -->
 
 ---

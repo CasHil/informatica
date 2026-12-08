@@ -29,10 +29,10 @@ clicks: 1
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit M2.5: gewoon geval, randgeval, ongeldig geval; hier een storing.
-Iedereen schrijft een letter op het wisbordje, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft een letter op het wisbordje. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is C: een waarde die niet kan bestaan (0 graden, de kabel zit los).
 Wie A kiest, noemt een verstoring van buiten: dat is gewoon een andere dag, geen storing. Wie B kiest, noemt een andere invoer die toegestaan is. Wie D kiest, noemt een instelling.
-Vraag door: "Wat doet jullie besturing in dat geval?" Jullie weten het: de toestand fout.
+Ik vraag door: "Wat doet jullie besturing in dat geval?" Jullie weten het: de toestand fout.
 Tweede vraag mondeling, uit D1.23: "Een programma werkte net nog en nu niet meer. Waar zoek je de fout?" In wat nieuw is sinds het voor het laatst werkte. Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 Brug: "Vandaag draait jullie besturing een andere dag en een storing. Eerst: wat gebeurt er met een besturing die op de oefendag goed was?"
 -->
@@ -46,12 +46,12 @@ clicks: 3
 <TweeDagen />
 
 <!--
-ONTDEKKEN (0:03 tot 0:09). Bedien deze slide in het venster dat de klas ziet. Eerst voorspellen, dan klikken.
-Klik 0: een slagboom-besturing met sleep(2000). Dag 1 is de oefenronde met drie auto's. Dag 2 een andere dag met vijf auto's. De deadline is 3,5 s. VOORSPEL op het wisbordje: "Haalt hij dag 1? Dag 2?" Twee keer ja of nee. Bordjes omhoog; ik turf.
+ONTDEKKEN (0:03 tot 0:09). Bedien deze slide in het venster dat de klas ziet. De klas voorspelt eerst, dan klik ik.
+Klik 0: een slagboom-besturing met sleep(2000). Dag 1 is de oefenronde met drie auto's. Dag 2 een andere dag met vijf auto's. De deadline is 3,5 s. De klas voorspelt op het wisbordje: "Haalt hij dag 1? Dag 2?" Twee keer ja of nee. Bordjes omhoog; ik turf.
 Klik 1: dag 1: 3,0 s, 2,0 s en 2,5 s: alles binnen de deadline.
-Klik 2: dag 2: de laatste auto wacht 3,9 s. Dezelfde besturing, een andere dag, en de eis valt. Vraag: "Waarom ging het op dag 1 goed?" De auto's kwamen toevallig niet vlak na een blik.
-Klik 3: met sleep(1500) halen beide dagen de deadline. Vraag: "Welke som uit M2.3 vertelt dat dit niet toevallig is?" 3500 min 2000.
-Zeg waarop de klas let: de wachttijd van de laatste auto. Een leerling verklaart waarom dag 1 wel goed ging. Een leerling zegt in eigen woorden wat er anders is aan een besturing die op elke dag werkt. Ik zeg nog niet "robuust".
+Klik 2: dag 2: de laatste auto wacht 3,9 s. Dezelfde besturing, een andere dag, en de eis valt. Ik vraag: "Waarom ging het op dag 1 goed?" De auto's kwamen toevallig niet vlak na een blik.
+Klik 3: met sleep(1500) halen beide dagen de deadline. Ik vraag: "Welke som uit M2.3 vertelt dat dit niet toevallig is?" 3500 min 2000.
+Ik zeg waarop de klas let: de wachttijd van de laatste auto. Een leerling verklaart waarom dag 1 wel goed ging. Een leerling zegt in eigen woorden wat er anders is aan een besturing die op elke dag werkt. Ik zeg nog niet "robuust".
 Verbinding: de som uit M2.3 is dezelfde som die ik op slide 10 gebruik om RONDE te verbeteren.
 De getallen komen uit dezelfde stappen als de Python-simulatie (scenario 0 en 1 van de slagboom).
 -->
@@ -82,8 +82,8 @@ clicks: 3
 
 <!--
 DOELEN (0:09 tot 0:10). De doelen komen na de ontdekking.
-Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria voor de controlemomenten en het exit-ticket.
-Waarom dit ertoe doet: een besturing die op één dag werkt, zegt weinig. Een bedrijf levert een systeem pas op als het ook op de moeilijke dag werkt en als het gebrek in de balans eerlijk staat. En wie uitlegt wat zijn systeem doet met een voorspelling, laat zien dat hij het begrijpt.
+Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria voor de controlemomenten en het exit-ticket.
+Waarom dit ertoe doet: een besturing die op één dag werkt, zegt weinig. Een bedrijf mag een systeem pas opleveren als het ook op de moeilijke dag werkt en het gebrek eerlijk in de balans staat. En wie uitlegt wat zijn systeem doet met een voorspelling, laat zien dat hij het begrijpt.
 -->
 
 ---
@@ -93,7 +93,7 @@ Waarom dit ertoe doet: een besturing die op één dag werkt, zegt weinig. Een be
 <Practicumroute :nu="3" />
 
 <!--
-DE ROUTE (0:10 tot 0:11). Vandaag mijlpaal 5 en 6. Mijlpaal 4 uit M2.5 heeft elk tweetal dat nog niet af is: ik loop langs terwijl jullie de toets draaien en stel jullie een regelvraag.
+DE ROUTE (0:10 tot 0:11). Vandaag mijlpaal 5 en 6. Mijlpaal 4 uit M2.5 staat nog open bij elk tweetal dat niet klaar is: ik loop langs terwijl jullie de toets draaien en stel jullie een regelvraag.
 Mijlpaal 5: de toets is gedaan en verbeterd, de eindbalans is ingevuld. Ik teken af. Mijlpaal 6: ingeleverd en gedemonstreerd: de demoronde in de les, het dossier bij mij.
 -->
 
@@ -138,9 +138,9 @@ clicks: 1
 <Keuze :opties="['Alles opnieuw schrijven', 'De eis en het zoekgebied bepalen', 'Het scenario veranderen', 'De eis lager zetten']" :goed="1" />
 
 <!--
-CONTROLE 1 (0:13 tot 0:14). Wisbordjes, tegelijk omhoog. Goed is B: eerst weten welke eis valt en waar de oorzaak kan zitten (D2.2).
+CONTROLE 1 (0:13 tot 0:14). De klas houdt de wisbordjes tegelijk omhoog. Goed is B: eerst weten welke eis valt en waar de oorzaak kan zitten (D2.2).
 Wie A kiest, gooit weg wat voor een deel werkt. Wie C kiest, past de toets aan in plaats van het systeem. Wie D kiest, past de eis aan zodat het systeem past; dat mag alleen met een reden, en niet om de toets te halen.
-Minder dan 80% goed: samen een voorbeeld doen met de slagboom van slide 3: welke eis valt, welke regel of getal bepaalt dat?
+Heeft minder dan 80% het goed, dan doen we samen een voorbeeld met de slagboom van slide 3: welke eis valt, welke regel of getal bepaalt dat?
 -->
 
 ---
@@ -158,9 +158,9 @@ clicks: 2
 <!--
 VOORDOEN, hardop denken (0:14 tot 0:17). Hetzelfde gebeurt bij elk proces; ik doe het voor met de slagboom van slide 3. Ik lees de code regel voor regel en noem de waarden hardop. Haakt iemand af, dan laat ik een leerling het getal uit de toets aanwijzen. Voor klik 1 voorspelt de klas of S2 beter wordt; ze let op het getal bij S2 en een leerling verklaart waarom één verandering genoeg was.
 Stand 0: "De toets zegt dat S2 faalt: 3900 ms, hoogstens 3500. Welke eis valt? S2. Wat bepaalt de wachttijd? De ronde en de boom. De boom kan ik niet veranderen. Het zoekgebied is dus RONDE."
-Voor klik 1: "Wat zegt de som van M2.3? Deadline min actuator: 3500 min 2000 is 1500. Ik verander één ding: RONDE wordt 1500." Klik: alles goed, S2 is 2400.
+Voor klik 1 zeg ik: "Wat zegt de som van M2.3? Deadline min actuator: 3500 min 2000 is 1500. Ik verander één ding: RONDE wordt 1500." Klik: alles goed, S2 is 2400.
 Klik 2: "Ik schrijf dit op in de eindbalans: wat viel, wat ik veranderde, wat de toets daarna zei. Dat is geen schande: het hoort bij de balans."
-Zeg ook: hoe eerlijk de balans is, bepaalt het niveau van onderdeel 5. Een systeem waarvan een eis nog niet haalbaar is, mag dat melden met de reden.
+Ik zeg ook: hoe eerlijk de balans is, bepaalt het niveau van onderdeel 5. Een systeem waarvan een eis nog niet haalbaar is, mag dat melden met de reden.
 -->
 
 ---
@@ -172,9 +172,9 @@ clicks: 1
 <Keuze :opties="['De code voorlezen', 'Alleen het model uitleggen', 'Een nieuwe functie bouwen', 'Een proef: voorspel, draai, vergelijk']" :goed="3" />
 
 <!--
-CONTROLE 2 (0:17 tot 0:18). Wisbordjes, tegelijk omhoog. Goed is D: je zegt vooraf wat je verwacht, je draait de wereld, je vergelijkt met de toets.
+CONTROLE 2 (0:17 tot 0:18). De klas houdt de wisbordjes tegelijk omhoog. Goed is D: je zegt vooraf wat je verwacht, je draait de wereld, je vergelijkt met de toets.
 Wie A kiest, leest voor wat er staat zonder te laten zien wat het doet. Wie B kiest, slaat de besturing zelf over. Wie C kiest, bouwt in de demo iets nieuws, en dat kan misgaan; de demo laat zien wat er is.
-De proef: kies één verstoring (een andere dag of een storing) en voorspel wat de toets daarna zegt. Zeg het hardop, draai, vergelijk. Klopt het niet, dan is dat ook een mooie demo: vertel waarom.
+De proef: de klas kiest één verstoring (een andere dag of een storing) en voorspelt wat de toets daarna zegt. Dat zeggen ze hardop, daarna draaien ze de wereld en vergelijken ze. Klopt het niet, dan is dat ook een mooie demo: vertel waarom.
 -->
 
 ---
@@ -186,13 +186,13 @@ clicks: 1
 <Keuze :opties="['Het gebrek, met eis, scenario en getal', 'Niets, het is niet af', 'Alleen dat het bijna goed is', 'Dat de toets verkeerd is']" :goed="0" />
 
 <!--
-CONTROLE 3 (0:18 tot 0:19). Wisbordjes, tegelijk omhoog. Goed is A: een eerlijke eindbalans noemt het gebrek precies: welke eis, welk scenario, welk getal, en wat je geprobeerd hebt.
+CONTROLE 3 (0:18 tot 0:19). De klas houdt de wisbordjes tegelijk omhoog. Goed is A: een eerlijke eindbalans noemt het gebrek precies: welke eis, welk scenario, welk getal, en wat je geprobeerd hebt.
 Wie B kiest, laat het weg: dan is de balans niet eerlijk. Wie C kiest, is vaag: "bijna" zegt niets. Wie D kiest, zoekt de fout bij de toets: soms kan dat, maar dan moet je het bewijzen.
 -->
 
 ---
 
-# Nu jij: toets, verbeter en bereid je demo voor
+# Toets, verbeter en bereid nu je demo voor
 
 - Wat: stap 1 tot en met 4
 - Hoe: tweetal, eerste twee minuten zonder hulp
@@ -202,11 +202,11 @@ Wie B kiest, laat het weg: dan is de balans niet eerlijk. Wie C kiest, is vaag: 
 <Timer :minuten="17" />
 
 <!--
-PRACTICUM (0:19 tot 0:36). Alleen starten als controle 1 tot en met 3 goed gingen.
+PRACTICUM (0:19 tot 0:36). Begin pas als controle 1 tot en met 3 goed gingen.
 Ik zeg de zes punten: wat (stap 1 tot en met 4), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buurtweetal, ik), het werk (ik teken mijlpaal 5 af, de rest is huiswerk) en klaar (het logboek, daarna een tweede proef).
 Ik vraag naar de aanpak: "Hoe weet je dat deze verandering de fout verhielp?" en "Hoe controleer je dat dit getal klopt?".
 Ik loop langs. Eerst de tweetallen die mijlpaal 4 nog moeten afronden: regelvraag aan elke leerling. Dan mijlpaal 5 per tweetal: de toets is gedaan, één fout is verbeterd, de eindbalans is ingevuld.
-Tijdbewaking: 0:25 elk tweetal heeft de toets gedraaid; 0:31 de eindbalans is bezig; 0:34 "Bedenk je proef en zeg de voorspelling hardop aan je partner."
+Tijdcontrole: om 0:25 heeft elk tweetal de toets gedraaid; om 0:31 is de eindbalans bezig; om 0:34 zeg ik: "Bedenk je proef en zeg de voorspelling hardop aan je partner."
 -->
 
 ---
@@ -228,7 +228,7 @@ Een goede top: "Jullie proef liet meteen zien dat de boom bij dicht op elkaar vo
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Wat veranderde je als laatste, en waarom?
 2. Waarom bewijst één goede dag niets?
@@ -236,7 +236,7 @@ Een goede top: "Jullie proef liet meteen zien dat de boom bij dicht op elkaar vo
 4. Wat is nog onduidelijk?
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Op een briefje, alleen, naam erop, ook als je in een tweetal werkt. Inleveren bij de deur.
+EXIT-TICKET (0:46 tot 0:50). De klas schrijft de antwoorden alleen op een briefje met naam erop, ook als ze in een tweetal werkt, en levert het in bij de deur.
 Antwoorden. 1: één verandering met de eis die viel en het getal erna (doel 2). 2: omdat de omstandigheden op een andere dag anders kunnen zijn: de eis kan dan toch vallen (doel 1). 3: een voorspelling met wat de toets zei (doel 3).
 Na de les noteer ik per vraag het percentage goed en fout. Er is geen volgende les; ik gebruik het bij het beoordelen van het dossier.
 Wat nog moet: het dossier (de werkbladen M2.4 tot en met M2.6 en het programma) en het reflectieformulier. Het formulier is ongeveer 15 minuten huiswerk. De deadline zeg ik hardop en schrijf ik op het bord.
@@ -251,6 +251,6 @@ layout: end
 Lever je dossier in
 
 <!--
-AFSLUITING (0:49). Dit was de laatste les van keuzethema M. Wat jullie gemaakt hebben: een besturing die een proces bewaakt, een toets die laat zien of hij het doet, en een eerlijke balans. Dat is wat in het eindterm M2 staat.
+AFSLUITING (0:49). Dit was de laatste les van keuzethema M. Wat jullie gemaakt hebben: een besturing die een proces bestuurt, een toets die laat zien of hij het doet, en een eerlijke balans. Dat is wat de eindterm M2 vraagt.
 Inleveren: de werkbladen van M2.4, M2.5 en M2.6, het programma en het reflectieformulier, voor de deadline die ik noem.
 -->

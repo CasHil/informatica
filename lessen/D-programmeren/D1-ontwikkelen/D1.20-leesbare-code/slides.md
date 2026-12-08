@@ -24,7 +24,7 @@ clicks: 1
 
 # De functie heet tel_onvoldoendes. Wat komt eruit?
 
-Erin gaat een lijst met cijfers.
+Je geeft hem een lijst met cijfers.
 
 <Keuze :opties="['Een getal', 'Een lijst', 'True of False', 'Niets, hij print']" :goed="0" />
 
@@ -89,9 +89,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Geven: betere namen opschrijven
+- Namen: betere namen geven
 - Beoordelen: nuttig, overbodig of fout
-- Zetten: de drie delen in volgorde
+- Opbouw: de drie delen ordenen
 
 </Stagger>
 
@@ -268,7 +268,7 @@ Klaar? Opdracht 6. Ik kijk mee.
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:46). Alleen starten als controle 5 goed ging.
+ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 5 goed ging.
 Opdracht 2 is op papier, opdracht 3 op de computer: de leerlingen typen een onleesbaar programma over en geven het tijdens het typen betere namen. De uitvoer moet 21 en 53 blijven.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Ik let op wie een naam op één plek verandert en de NameError niet snapt.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).

@@ -41,13 +41,13 @@ const beelden = computed<Beeld[]>(() => {
   uit.push({ laag: null, hoog: null, midden: null, wegLinks, wegRechts, gevonden: false,
     gedachte: `Ik zoek ${props.doel}. De rij is gesorteerd.` })
   uit.push({ laag, hoog, midden: null, wegLinks, wegRechts, gevonden: false,
-    gedachte: `Het kan overal zitten: laag = ${laag}, hoog = ${hoog}.` })
+    gedachte: `Het getal kan overal staan: laag = ${laag}, hoog = ${hoog}.` })
   while (laag <= hoog) {
     const midden = Math.floor((laag + hoog) / 2)
     const w = l[midden]
     if (w === props.doel) {
       uit.push({ laag, hoog, midden, wegLinks, wegRechts, gevonden: true,
-        gedachte: `Midden = (${laag} + ${hoog}) // 2 = ${midden}. Daar staat ${w}. Gevonden op plek ${midden}.` })
+        gedachte: `Midden = (${laag} + ${hoog}) // 2 = ${midden}. Daar staat ${w}. Gevonden op index ${midden}.` })
       break
     }
     uit.push({ laag, hoog, midden, wegLinks, wegRechts, gevonden: false,
@@ -56,13 +56,13 @@ const beelden = computed<Beeld[]>(() => {
       laag = midden + 1
       wegLinks = laag
       uit.push({ laag, hoog, midden: null, wegLinks, wegRechts, gevonden: false,
-        gedachte: `${w} is kleiner dan ${props.doel}. Alles tot en met plek ${midden} valt af: laag = ${laag}.` })
+        gedachte: `${w} is kleiner dan ${props.doel}. Alles tot en met index ${midden} valt af: laag = ${laag}.` })
     }
     else {
       hoog = midden - 1
       wegRechts = hoog
       uit.push({ laag, hoog, midden: null, wegLinks, wegRechts, gevonden: false,
-        gedachte: `${w} is groter dan ${props.doel}. Alles vanaf plek ${midden} valt af: hoog = ${hoog}.` })
+        gedachte: `${w} is groter dan ${props.doel}. Alles vanaf index ${midden} valt af: hoog = ${hoog}.` })
     }
   }
   if (!uit[uit.length - 1].gevonden) {

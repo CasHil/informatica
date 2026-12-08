@@ -164,7 +164,7 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 14, 10 minuten.** Alleen starten als moment 4 goed ging. Anders bouw ik opdracht 2 klassikaal op mijn scherm, en beginnen de leerlingen daarna aan opdracht 3 of 4.
+**Slide 14, 10 minuten.** Begin pas als moment 4 goed ging. Anders bouw ik opdracht 2 klassikaal op mijn scherm, en beginnen de leerlingen daarna aan opdracht 3 of 4.
 
 De instructie telt mee in de tien minuten en staat ook op de slide:
 

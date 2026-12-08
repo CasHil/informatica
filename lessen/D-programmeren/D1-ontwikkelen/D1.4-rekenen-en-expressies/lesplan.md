@@ -194,7 +194,7 @@ De instructie telt mee in de tien minuten en staat ook op de slide:
 
 Haalbaarheid: opdracht 2 kost drie minuten, opdracht 3 vijf minuten (twee regels aanvullen, typen en vier keer testen). Havo begint daarna aan opdracht 4 en maakt die thuis af. Vwo doet opdracht 3 in vier minuten, opdracht 4 in drie minuten en rekent daarna 5a met de hand. Thuis is dat voor havo ongeveer een kwartier (opdracht 4 afmaken en opdracht 6) en voor vwo ongeveer twintig minuten (5b, 5c en opdracht 6).
 
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij moment 4 of 5 onder de balk zat, werkt de eerste minuten met mij aan opdracht 3 en gaat daarna zelfstandig verder. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?" Ik geef opmerkingen, geen cijfer. Wat ik veel zie: `/` gebruiken waar `//` moet, en `int()` vergeten bij de invoer, waardoor het programma stopt met een TypeError.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij moment 4 of 5 onder de 80% zat, werkt de eerste minuten met mij aan opdracht 3 en gaat daarna zelfstandig verder. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?" Ik geef opmerkingen, geen cijfer. Wat ik veel zie: `/` gebruiken waar `//` moet, en `int()` vergeten bij de invoer, waardoor het programma stopt met een TypeError.
 
 ## Afsluiting (exit-ticket)
 

@@ -34,11 +34,11 @@ print(totaal)
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.8 en D1.14: een totaal dat in een lus groeit.
-Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft een letter en houdt hem op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is A: 0 + 3 + 5 + 2 = 10.
 Wie B kiest, denkt dat totaal elke ronde wordt overschreven. Wie C kiest, plakt de getallen als tekst. Wie D kiest, vergeet dat de lus het vakje verandert.
 Wie hier fout zit, kan nog niet traceren en haakt straks af bij de spoortabel.
-Vervolgvraag mondeling: "Hoe wist je dat zo snel?" Antwoord dat ik zoek: "dit patroon ken ik". Dat herkennen heb ik zo nodig, als valkuil.
+Vervolgvraag mondeling: "Hoe wist je dat zo snel?" Antwoord dat ik zoek: "dit patroon ken ik". Daar kom ik zo op terug, als valkuil.
 Tweede vraag mondeling, uit D1.11 (een eerdere unit): "Een functie print 5 en heeft geen return. Wat zit er in x na x = f()?" Antwoord: None; de 5 komt wel op het scherm. Ik heb dit straks nodig bij "wat komt eruit". Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 -->
 
@@ -86,7 +86,7 @@ Speel nu de computer. Werkblad, opdracht Ontdekken.
 ONTDEKKEN (0:03 tot 0:07). Ronde 1: twintig seconden, één getal op het wisbordje, tegelijk omhoog. Ik turf de antwoorden op het bord en zeg niet wat goed is. De meeste bordjes zeggen 9.
 Dan klikken. Ronde 2: in tweetallen het werkblad, opdracht Ontdekken b: regel voor regel, met de tabel. Drie minuten.
 Daarna opnieuw bordjes omhoog. Nu staat er bij de meesten 10. Ik turf weer, naast de eerste rij.
-Vraag: "Zelfde programma, twee antwoorden. Wat deed je de tweede keer anders?"
+Vraag: "Hetzelfde programma, twee antwoorden. Wat deed je de tweede keer anders?"
 -->
 
 ---
@@ -222,7 +222,7 @@ Goed is C: het programma begint op regel 8. Regel 9 roept start aan, en start ro
 Wie A kiest, leest van boven naar beneden en voert de def-regels uit: terug naar de vorige slide, klik 1.
 Wie B kiest, weet dat def niet print, maar denkt dat functies vóór het hoofdprogramma draaien.
 Wie D kiest, vergeet de aanroep op regel 6: een functie kan een andere functie aanroepen.
-Minder dan 80% goed: ik wijs op deze slide samen met de klas de regels aan in de volgorde 8, 9, 5, 6, 2.
+Heeft minder dan 80% het goed, dan wijs ik op deze slide samen met de klas de regels aan in de volgorde 8, 9, 5, 6, 2.
 -->
 
 ---
@@ -350,7 +350,7 @@ def f(rij):
 CONTROLE 2 (0:25 tot 0:27), doel 2. Iedereen maakt een kleine spoortabel op het wisbordje en omcirkelt de letter. Tegelijk omhoog, daarna klikken.
 Goed is B: v begint op 5. 5 is niet groter dan 5 (twee keer nee), 8 wel: n wordt 1.
 Wie C kiest, leest groter dan als groter of gelijk: de tweede 5 telt niet. Wie D kiest, telt de rondes. Wie A kiest, stopt na de eerste twee rondes of vergelijkt 8 met het verkeerde vakje.
-Minder dan 80% goed: ik vul de tabel voor [5, 5, 8] samen met de klas op het bord in voor ik verder ga.
+Heeft minder dan 80% het goed, dan vul ik de tabel voor [5, 5, 8] samen met de klas op het bord in voordat ik verder ga.
 -->
 
 ---
@@ -391,7 +391,7 @@ Ronde 1 van de tabel vul ik op het bord in, de klas zegt voor (ik doe). Ronde 2 
 Let op het verschil met f: p = x staat buiten de if. p verandert dus elke ronde.
 Dan klikken: het getal op het wisbordje. Goed is 2.
 Wie 0 schrijft, vergelijkt elke x met het eerste getal (3) en ziet niet dat p verandert. Wie 3 of meer schrijft, telt ook de stijgingen of leest < als >.
-Minder dan 80% goed: ronde 4 tot en met 6 samen op het bord. Opdracht 2 wordt dan voor iedereen de eerste opdracht.
+Heeft minder dan 80% het goed, dan doen we ronde 4 tot en met 6 samen op het bord. Opdracht 2 wordt dan voor iedereen de eerste opdracht.
 -->
 
 ---

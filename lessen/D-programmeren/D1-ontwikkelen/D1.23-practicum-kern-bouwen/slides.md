@@ -41,7 +41,7 @@ Brug: "Vandaag doe je dit voor je eigen functiekaarten. Over tien minuten draait
 clicks: 3
 ---
 
-# Dezelfde fout. Wie vindt hem het eerst?
+# Dezelfde fout. Wie vindt hem als eerste?
 
 <Zoekgebied />
 
@@ -109,7 +109,7 @@ De proefgegevens staan in het hoofdprogramma, boven het menu.
 clicks: 4
 ---
 
-# Schrijf de tests op voor je uitvoert
+# Schrijf de tests op voordat je uitvoert
 
 <FunctieTest />
 
@@ -134,7 +134,7 @@ clicks: 1
 CONTROLE 2 (0:14 tot 0:15.30). Wisbordjes, tegelijk omhoog. De functie gemiddelde(cijfers) geeft het gemiddelde van een lijst cijfers.
 Goed is C: de lege lijst zit op de rand van wat kan.
 Wie A, B of D kiest, ziet een randgeval als "een andere invoer". Dat zijn alle drie gewone gevallen.
-Vervolgvraag: "Wat gebeurt er bij gemiddelde([])?" Delen door 0: een ZeroDivisionError. Dat wil je weten voor je gebruiker het ontdekt.
+Vervolgvraag: "Wat gebeurt er bij gemiddelde([])?" Delen door 0: een ZeroDivisionError. Dat wil je weten voordat je gebruiker het ontdekt.
 Minder dan 80% goed: slide 7 terug, klik 1. "Wat is de gekste lijst die je kunt bedenken?"
 -->
 
@@ -149,7 +149,7 @@ clicks: 1
 <!--
 CONTROLE 3 (0:15.30 tot 0:17). Wisbordjes, tegelijk omhoog. Drie functies waren af en getest. De vierde is net getypt.
 Goed is A: dat is het zoekgebied.
-Wie B kiest, zoekt waar hij de fout ziet. Wie C kiest, zoekt waar het programma begint. Wie D kiest, doet wat Finn moest doen.
+Wie B kiest, zoekt waar hij de fout ziet. Wie C kiest, zoekt waar het programma begint. Wie D kiest, doet wat Finn deed.
 Vervolgvraag: "En als het daar niet zit?" Dan in de regel die de vierde functie aanroept.
 Minder dan 80% goed: slide 3 terug, klik 2.
 -->
@@ -178,7 +178,7 @@ Wie meteen een functie helemaal uitschrijft: "Draait je hoofdprogramma al?"
 clicks: 1
 ---
 
-# Welke functie maak je het eerst af?
+# Welke functie maak je als eerste af?
 
 <Keuze :opties="['De moeilijkste', 'Een die je los kunt testen', 'De langste', 'Het maakt niet uit']" :goed="1" />
 

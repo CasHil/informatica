@@ -32,7 +32,7 @@ print(namen[2])
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.13: een element opvragen met zijn index, en de index begint bij 0.
-Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is B. Wie A kiest, telt vanaf 1. Wie C kiest, telt vanaf 0 maar telt één te ver. Wie D kiest, denkt dat index 2 niet bestaat of dat er een naam tussen de haken moet.
 Vervolgvraag, mondeling: "Welke index heeft Yara?" Index 3. "Hoe weet je dat?" Je moet de lijst aflopen en tellen. Dat tellen heb ik zo nodig.
 Tweede vraag, mondeling, uit S.1: "In de puzzel van de wolf, de geit en de kool schreef je een toestand op, zoals BWK | G. Wat staat daar?" De boer, de wolf en de kool links van de rivier, de geit rechts. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Een vaste opschrijfwijze waarin je ziet wat bij wat hoort, heb ik straks nodig bij slide 3.
@@ -51,7 +51,7 @@ ONTDEKKEN (0:03 tot 0:07). Twee lijsten: op dezelfde index staan de naam en het 
 Voor de eerste klik, op het wisbordje: "Welk cijfer heeft Daan? En hoeveel stappen kostte het je om dat te vinden?" Antwoord: 5.5, in twee stappen.
 Klik 1 en 2: de twee stappen. Eerst de index zoeken in namen, dan met die index naar cijfers.
 Klik 3: Noor gaat van school. Iemand haalt haar naam weg en vergeet de andere lijst. De namen schuiven op.
-Voor klik 4, op het wisbordje: "Welk cijfer geeft het programma nu voor Daan?" Zeg waarop de klas let: welk cijfer er staat en of er een foutmelding komt. Dan klikken: 8.0. Dat is het cijfer van Noor. Een leerling verklaart waarom dat gebeurt.
+Voor klik 4, op het wisbordje: "Welk cijfer geeft het programma nu voor Daan?" Ik zeg waarop de klas let: welk cijfer er staat en of er een foutmelding komt. Dan klikken: 8.0. Dat is het cijfer van Noor. Een leerling verklaart waarom dat gebeurt.
 Ik vraag: "Het programma geeft geen foutmelding. Waarom is dat juist erg?" Niemand merkt dat het fout gaat.
 -->
 
@@ -61,7 +61,7 @@ clicks: 1
 
 # Hoe schrijf jij dit op papier op?
 
-Zo dat een naam en zijn cijfer nooit uit elkaar raken. Schrijf het op je wisbordje.
+Schrijf het zo op dat een naam en zijn cijfer nooit uit elkaar raken. Doe dat op je wisbordje.
 
 <div v-click>
 
@@ -106,7 +106,7 @@ clicks: 3
 <Stagger :at="1">
 
 - Schrijven: dictionary maken, uitvoer voorspellen
-- Veranderen: opschrijven hoe hij er daarna uitziet
+- Veranderen: opschrijven hoe het resultaat eruitziet
 - Uitleggen: waarom een KeyError ontstaat
 
 </Stagger>
@@ -140,7 +140,7 @@ UITLEG stap 1 en VOORDOEN, hardop denken (0:12 tot 0:16). Eén nieuw idee: zo sc
 Het beeld: elk paar is een laatje. Op het laatje staat de sleutel, erin zit de waarde.
 Klik 0: de schrijfwijze. Ik wijs aan: accolades, sleutel, dubbele punt, waarde, komma. De sleutel is hier tekst, dus met aanhalingstekens.
 Klik 1 en 2: opzoeken. Bij elke opzoeking twee vragen hardop: "Welke sleutel staat er tussen de haken?" "Wat zit er in dat laatje?"
-Klik 3: de klas zegt de uitkomst voor ik klik.
+Klik 3: de klas zegt de uitkomst voordat ik klik.
 Vergelijk met de lijst: namen[2] zoekt met een index, cijfers["Daan"] zoekt met een sleutel. De haken zijn dezelfde.
 Bewust nog niet: iets veranderen. Dat is de volgende stap.
 -->
@@ -163,7 +163,7 @@ CONTROLE 1 (0:16 tot 0:18). Wisbordjes, tegelijk omhoog. Doel 1.
 Goed is A: de sleutel is thee, de waarde die erbij hoort is 2.0.
 Wie B kiest, denkt dat je de sleutel terugkrijgt. Wie C kiest, pakt de eerste waarde en kijkt niet naar de sleutel.
 Wie D kiest, verwacht een getal tussen de haken, zoals bij een lijst.
-Minder dan 80% goed: terug naar de laatjes, en samen de twee vragen stellen bij prijzen["tosti"].
+Heeft minder dan 80% het goed, dan ga ik terug naar de laatjes en stellen we samen de twee vragen bij prijzen["tosti"].
 -->
 
 ---
@@ -177,7 +177,7 @@ const naTess = [['Sam', '6.5'], ['Noor', '8.0'], ['Daan', '6.0'], ['Yara', '7.0'
 const stappenB = [
   { code: 'cijfers["Daan"] = 6.0', paren: voor, zeg: 'Daan heeft een herkansing gemaakt. Voorspel: wat gebeurt er met de laatjes?' },
   { zoek: 'Daan', zeg: 'Bestaat de sleutel Daan al? Ja.' },
-  { paren: naDaan, nieuw: 'Daan', zeg: 'Dan komt de nieuwe waarde in de plaats van de oude. De 5.5 is weg.' },
+  { paren: naDaan, nieuw: 'Daan', zeg: 'Dan vervangt de nieuwe waarde de oude. De 5.5 is weg.' },
   { code: 'cijfers["Tess"] = 7.5', zoek: 'Tess', zeg: 'Tess is nieuw in de klas. Bestaat de sleutel Tess al? Nee.' },
   { paren: naTess, nieuw: 'Tess', zeg: 'Dan maakt Python een nieuw paar: sleutel Tess, waarde 7.5.' },
   { code: 'print(cijfers["Tess"])', zoek: 'Tess', uit: '7.5', zeg: 'Een sleutel komt maar één keer voor. Toekennen is dus: veranderen of toevoegen.' },
@@ -219,7 +219,7 @@ Wie B kiest, denkt dat een toekenning altijd een paar toevoegt. Een sleutel komt
 Wie C kiest, telt 3 en 2 op: er staat geen plus, de oude waarde verdwijnt.
 Wie D kiest, denkt dat je een sleutel die niet bestaat niet mag toekennen. Dat mag juist wel.
 Let op wat hier anders is dan bij de cijfers: deze dictionary beschrijft één ding, een speler. De sleutels zijn zijn eigenschappen. Ik benoem dat in één zin. Volgende les bouwen we daarop verder.
-Minder dan 80% goed: terug naar de vorige slide, klik 1 tot en met 4 opnieuw.
+Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide en laat ik klik 1 tot en met 4 opnieuw zien.
 -->
 
 ---
@@ -277,7 +277,7 @@ Goed is A: de sleutel Daan zit er niet in, de voorwaarde is False, dus het blok 
 Wie C kiest, ziet niet dat regel 3 wordt overgeslagen: de vraag met in voorkomt de fout juist.
 Wie B kiest, denkt dat een sleutel die er niet is de waarde 0 heeft. Wie D kiest, leest de voorwaarde als een opdracht om Daan te printen.
 Vervolgvraag, mondeling: "Ik haal de if en de else weg en laat alleen regel 3 staan. Wat gebeurt er?" Een KeyError.
-Minder dan 80% goed: het programma regel voor regel naspelen op het bord, met de laatjes erbij.
+Heeft minder dan 80% het goed, dan spelen we het programma regel voor regel na op het bord, met de laatjes erbij.
 -->
 
 ---
@@ -300,12 +300,12 @@ Opdracht 1c: schrijf de uitvoer op je wisbordje.
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:36). Op papier.
-1a: ik teken de laatjes op het bord en vul in, de klas zegt voor (ik doe, jullie helpen). Bij elke regel de vraag: "Bestaat de sleutel al?"
+1a: ik teken de laatjes op het bord en vul in, en de klas zegt wat ik moet opschrijven (ik doe, jullie helpen). Bij elke regel de vraag: "Bestaat de sleutel al?"
 1b: in tweetallen (wij doen). Let op de regel met appel: eerst rechts uitrekenen (12 - 1), dan bewaren.
 1c: alleen (jij doet). Dan klikken en op het wisbordje: de uitvoer.
 Goed: 10 11. peer zit er niet in, dus het blok onder else maakt het paar. appel is 11 sinds opdracht 1b.
 Wie "KeyError" schrijft, denkt dat voorraad["peer"] = 10 een opzoeking is. Wie "10 12" schrijft, vergeet de verandering uit 1b. Wie alleen "10" schrijft, leest de laatste regel als deel van het else-blok.
-Minder dan 80% goed: 1c samen op het bord, daarna pas zelfstandig werken.
+Heeft minder dan 80% het goed, dan doen we 1c samen op het bord. Pas daarna gaat de klas zelfstandig werken.
 -->
 
 ---
@@ -326,9 +326,9 @@ Klaar? Opdracht 7. Ik kijk mee.
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Alleen starten als controle 3 en 4 goed gingen.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Ik begin pas als controle 3 en 4 goed gingen.
 Opdracht 2 en 5a zijn op papier. Opdracht 3 en 5b zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
-Veel gezien: ronde haken in plaats van rechte, de aanhalingstekens om de sleutel vergeten (dan zoekt Python een variabele: NameError), en een hoofdletter die niet klopt.
+Dit gaat vaak mis: ronde haken in plaats van rechte, de aanhalingstekens om de sleutel vergeten (dan zoekt Python een variabele: NameError), en een hoofdletter die niet klopt.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
 Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 2a of 3a. Ik vraag bij het rondlopen "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Huiswerk havo, ongeveer 20 minuten: 3c en 4. Huiswerk vwo, ongeveer 25 minuten: 4, 5c en 6.
@@ -361,7 +361,7 @@ punten["Daan"] = 1
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1) {"Sam": 4, "Noor": 5, "Daan": 1}: Sam is veranderd, Daan is erbij gekomen. 2) Een KeyError, want de sleutel Yara bestaat niet. Voorkomen: eerst vragen met if "Yara" in punten. 3) Een dictionary: je zoekt op de naam van het product, niet met een index.
-Na de les noteer ik per antwoord het percentage. Wie twee keer Sam opschrijft, denkt dat een toekenning altijd een paar toevoegt. Is minder dan 80% goed bij vraag 1, dan teken ik bij de start van D1.17 bij de ophaalvraag de laatjes op het bord.
+Na de les noteer ik per antwoord het percentage. Wie twee keer Sam opschrijft, denkt dat een toekenning altijd een paar toevoegt. Heeft minder dan 80% vraag 1 goed, dan teken ik bij de start van D1.17 bij de ophaalvraag de laatjes op het bord.
 -->
 
 ---

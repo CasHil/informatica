@@ -125,7 +125,7 @@ Er blijven 10 veilige over, en die staan alle 10 op de kaart. Met een kip erbij 
 | --- | --- | --- |
 | 8 | De boer is alleen teruggevaren (vanuit `WK \| BG`) | `BWK \| G` |
 | 9 | Welke toestand is niet veilig? | C, `WG \| BK` |
-| 11 | `K \| BWG`: welke overtocht terug is niet veilig? | A, de boer alleen (er ontstaat `BK \| WG`) |
+| 11 | Bij `K \| BWG`: welke overtocht terug is niet veilig? | A, de boer alleen (er ontstaat `BK \| WG`) |
 | 12 | Hoeveel toestanden heeft jouw kaart? | 10 |
 | 13 | Kan het in minder dan 7 overtochten? | Nee |
 | 14 | Moet de computer de puzzel snappen om de vier stappen te volgen? | Nee |

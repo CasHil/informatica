@@ -117,5 +117,5 @@ print(beoordeel("klik hier voor gratis muziek", scores))
 Op een los briefje:
 
 1. Wat is het verschil tussen een regel en leren?
-2. Wat is de score van een woord dat in 3 spamberichten en in 1 gewoon bericht staat?
+2. Wat is de score van een woord dat in drie spamberichten en in één gewoon bericht staat?
 3. Waarom geeft een ander lijstje voorbeelden ander gedrag?

@@ -215,7 +215,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel 
 3. De prijs per product: lijst of dictionary? (eindtermen B2 en C3, antwoord: een dictionary, want je zoekt op de naam van het product)
 4. Wat snap je nog niet?
 
-Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, twee keer Sam … %, anders … %. Vraag 2: `KeyError` met `in` … %, alleen `KeyError` … %, anders … %. Vraag 3: dictionary … %, lijst … %. Is minder dan 80% goed bij vraag 1, dan teken ik aan het begin van D1.17 bij de ophaalvraag de laatjes op het bord. Dat staat ook in de notities bij de titelslide van D1.17.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, twee keer Sam … %, anders … %. Vraag 2: `KeyError` met `in` … %, alleen `KeyError` … %, anders … %. Vraag 3: dictionary … %, lijst … %. Heeft minder dan 80% vraag 1 goed, dan teken ik aan het begin van D1.17 bij de ophaalvraag de laatjes op het bord. Dat staat ook in de notities bij de titelslide van D1.17.
 
 Slide 16 is de vooruitblik: bij een naam hoort nu één waarde. Wat als je van elke leerling ook de klas wilt weten?
 

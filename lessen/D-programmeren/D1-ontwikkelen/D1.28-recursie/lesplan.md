@@ -119,7 +119,7 @@ Bij code loop ik elke regel na en noem ik de waarden hardop: in welk kader ik be
 
 | Klik | Regel | Wat ik zeg |
 | --- | --- | --- |
-| 1 | 1 | "def: ik onthoud de naam blokjes. Op regel 4 staat die naam zelf. Dat mag: ik voer het blok nu nog niet uit. Als het zover is, ken ik de naam al." |
+| 1 | 1 | "def: ik onthoud de naam blokjes. Op regel 4 staat die naam ook. Dat mag: ik voer het blok nu nog niet uit. Als het zover is, ken ik de naam al." |
 | 2 | 6 | "Een aanroep. Bladwijzer bij regel 6, een kader, en n is 3. Dit is de eerste leerling in de rij." |
 | 3 | 2 | "Is n gelijk aan 1? Nee, n is 3. Ik sla regel 3 over." |
 | 4 | 4 | "n plus blokjes(n - 1). Dat is 3 plus blokjes(2). Weet dit kader het antwoord al? Nee. Het moet het vragen. Bladwijzer bij regel 4, en een nieuw kader bovenop: n is 2. Het kader met n is 3 is niet weg. Het ligt eronder en wacht." |
@@ -205,7 +205,7 @@ Wie welke route neemt: ik wijs de basisroute aan voor wie bij moment 1 of 4 twij
 
 Huiswerk basisroute: 2c, 2d, 3c, 4a en 4b, ongeveer 25 minuten, deels op de computer. Huiswerk verdiepingsroute: 5b afmaken, 4a, 4c, 5c, 5d en 6, ongeveer 45 minuten, op de computer. Wat van de eigen route in de les niet af is, komt erbij.
 
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel zie: bij 2b de uitvoer `3 2 1` (de leerling vergeet dat de `print` pas na de terugkeer komt), bij 3 het basisgeval wel vinden maar niet nagaan of de stap er aankomt, en bij 5b de `return` in de lus zetten. Mijn vaste vraag: "Teken de stapel. Welk kader is als eerste klaar?" Bij opdracht 2: "Welk kader print het eerst?"
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat ik veel zie: bij 2b de uitvoer `3 2 1` (de leerling vergeet dat de `print` pas na de terugkeer komt), bij 3 het basisgeval wel vinden maar niet nagaan of de stap er aankomt, en bij 5b de `return` in de lus zetten. Mijn vaste vraag: "Teken de stapel. Welk kader is als eerste klaar?" Bij opdracht 2: "Welk kader print als eerste?"
 
 ## Afsluiting (exit-ticket)
 

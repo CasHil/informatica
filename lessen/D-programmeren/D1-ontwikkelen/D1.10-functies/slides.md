@@ -33,7 +33,7 @@ print("Doei")
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.8: wat ingesprongen staat, hoort bij de lus. Wat weer tegen de kantlijn staat, niet.
-Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is B: drie keer Hoi, één keer Doei.
 Wie C kiest, denkt dat print("Doei") ook bij de lus hoort: wijs het inspringen aan. Wie A kiest, vergeet de laatste regel.
 Ophaalvraag uit S.2, mondeling, beurt willekeurig: "In S.2 schreef je herhaal 4 keer in plaats van een rij losse regels. Wat won je daarmee?" Korter, en je past het op één plek aan.
@@ -93,7 +93,7 @@ clicks: 3
 
 - Schrijven: een functie definiëren en aanroepen
 - Voorspellen: volgorde en uitvoer van de regels
-- Uitleggen: functie tegenover kopiëren
+- Uitleggen waarom een functie beter is
 
 </Stagger>
 
@@ -172,12 +172,12 @@ const stappenB = [
   { regel: 5, uit: 'Couplet 1', zeg: 'De eerste regel tegen de kantlijn. Gewoon uitvoeren.' },
   { regel: 6, roep: 'refrein()', zeg: 'Een naam met haakjes: een aanroep. Ken ik refrein? Ja. Ik leg een bladwijzer bij regel 6 en spring naar de functie.' },
   { regel: 2, uit: 'La la la', zeg: 'Ik ben nu in de functie. Eerste regel van het blok.' },
-  { regel: 3, uit: 'Wij gaan door', zeg: 'Tweede regel van het blok. Het blok is op.' },
+  { regel: 3, uit: 'Wij gaan door', zeg: 'Tweede regel van het blok. Het blok is klaar.' },
   { regel: 6, terug: true, zeg: 'Klaar met de functie. Terug naar de bladwijzer: regel 6 is nu af.' },
   { regel: 7, uit: 'Couplet 2', zeg: 'Ik ga verder met de regel na de aanroep.' },
   { regel: 8, roep: 'refrein()', zeg: 'Weer een aanroep. Bladwijzer bij regel 8, en springen.' },
   { regel: 2, uit: 'La la la', zeg: 'Dezelfde regels als net, voor de tweede keer.' },
-  { regel: 3, uit: 'Wij gaan door', zeg: 'Het blok is weer op.' },
+  { regel: 3, uit: 'Wij gaan door', zeg: 'Het blok is weer klaar.' },
   { regel: 8, terug: true, zeg: 'Terug naar de bladwijzer, nu bij regel 8. Er komt niets meer: het programma is klaar.' },
 ]
 </script>
@@ -188,9 +188,9 @@ const stappenB = [
 
 <!--
 UITLEG stap 2 en VOORDOEN, hardop denken (0:16 tot 0:21). Eén nieuw idee: de naam met haakjes is een aanroep. Python springt naar het blok, voert het uit en komt terug op de plek waar hij was.
-Ik speel de computer. Eén klik per denkstap, de zinnen staan in het lesplan. Voor klik 3 vraag ik: "Welke regel komt hierna?" Voor klik 6: "Het blok is op. Waar ga ik nu heen?"
+Ik speel de computer. Eén klik per denkstap, de zinnen staan in het lesplan. Voor klik 3 vraag ik: "Welke regel komt hierna?" Voor klik 6: "Het blok is klaar. Waar ga ik nu heen?"
 De gele regel met de pijl is de bladwijzer: daar ga ik verder als de functie klaar is. De klas let op de bladwijzer. Een leerling verklaart waarom ik na het blok weer bij die regel uitkom.
-Vanaf klik 8 zegt de klas de regelnummers voor. Ik zeg steeds dezelfde drie zinnen: "Is dit een aanroep?" "Bladwijzer leggen en springen." "Blok op, terug naar de bladwijzer."
+Vanaf klik 8 noemt de klas de regelnummers voordat ik klik. Ik zeg steeds dezelfde drie zinnen: "Is dit een aanroep?" "Bladwijzer leggen en springen." "Blok klaar, terug naar de bladwijzer."
 Benoem: de haakjes horen erbij. Zonder haakjes gebeurt er niets.
 -->
 
@@ -219,7 +219,7 @@ Goed is B: de volgorde van de aanroepen telt, niet de volgorde van de def-blokke
 Wie A kiest, leest de def-blokken als uitvoer en slaat de aanroepen over.
 Wie C kiest, voert de blokken uit bij het lezen en daarna nog eens bij de aanroepen: terug naar de vorige slide, klik 1.
 Wie D kiest, volgt de volgorde van de def-blokken in plaats van die van de aanroepen.
-Minder dan 80% goed: ik speel dit programma hardop na op het bord, met een bladwijzer.
+Heeft minder dan 80% het goed, dan speel ik dit programma hardop na op het bord, met een bladwijzer.
 -->
 
 ---
@@ -276,11 +276,11 @@ Opdracht 1c: schrijf de uitvoer op je wisbordje.
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:28 tot 0:34). Op papier.
-1a doe ik voor op het bord, de klas zegt voor (ik doe, jullie helpen): 1, 4, 5, 2, 6, 7, 2, 8, 2.
+1a doe ik voor op het bord en de klas zegt wat ik moet opschrijven (ik doe, jullie helpen): 1, 4, 5, 2, 6, 7, 2, 8, 2.
 1b in tweetallen (wij doen): 1, 5, 8, 2, 3, 9, 10, 6.
 1c alleen (jij doet). Dan klikken en op het wisbordje: de uitvoer van 1c. Goed: tak tik tik tak.
 Wie "tik tak tik tik tak" schrijft, voert de def-blokken uit bij het lezen. Wie "tak tik tak" schrijft, vergeet dat de lus de aanroep twee keer doet.
-Minder dan 80% goed: 1c samen op het bord, daarna pas zelfstandig werken.
+Heeft minder dan 80% het goed, dan doen we 1c samen op het bord. Pas daarna gaat de klas zelfstandig werken.
 -->
 
 ---
@@ -288,18 +288,18 @@ Minder dan 80% goed: 1c samen op het bord, daarna pas zelfstandig werken.
 # Nu jij: werk verder op het werkblad
 
 - Havo 2, 3. Vwo 3, 5
-- Alleen; eerste twee minuten geen hulp
+- Alleen, de eerste twee minuten zonder hulp
 - Vast? Hulpkaart, dan buur, dan ik
 - Klaar? Opdracht 7
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:46). Alleen starten als controle 4 goed ging.
+ZELFSTANDIG WERKEN (0:34 tot 0:46). Ik begin pas als controle 4 goed ging.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
 Wie bij controle 4 fout had, werkt eerst met mij aan opdracht 1b. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Opdracht 2 en 3 zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
-Veel gezien: de haakjes vergeten bij de aanroep (er gebeurt dan niets), de dubbele punt vergeten na def, de aanroep per ongeluk ingesprongen zodat hij in het blok van de functie staat.
+Dit gaat vaak mis: de haakjes vergeten bij de aanroep (er gebeurt dan niets), de dubbele punt vergeten na def, de aanroep per ongeluk ingesprongen zodat hij in het blok van de functie staat.
 In deze tijd teken ik ook de programma's uit D1.9 af die nog open staan.
 Opdracht 4 en 6 zijn huiswerk, samen ongeveer 25 minuten.
 -->

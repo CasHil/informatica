@@ -125,7 +125,7 @@ Waarop de klas let: hoe het aantal vergelijkingen per regel verandert. Na klik 2
 | 15 | "Hij ligt al op plek 4. Wisselen met zichzelf hoeft niet. Plek 4 is klaar." |
 | 16 | "Er is nog één kaart over, op plek 5. Die is vanzelf de grootste. Zes kaarten, vijf rondes." |
 
-Vanaf klik 8 zegt de klas de kleinste voor ik klik. Waarop de klas let: de grenslijn en het wisbordje met de kleinste tot nu toe. Na klik 16 verklaart een leerling waarom de laatste kaart vanzelf goed ligt. Twee dingen benoem ik expliciet. Na klik 7: een kaart in het donkere deel verandert nooit meer; elke ronde komt er precies één bij. Bij klik 16: daarom zijn het n − 1 rondes, niet n.
+Vanaf klik 8 zegt de klas de kleinste voordat ik klik. Waarop de klas let: de grenslijn en het wisbordje met de kleinste tot nu toe. Na klik 16 verklaart een leerling waarom de laatste kaart vanzelf goed ligt. Twee dingen benoem ik expliciet. Na klik 7: een kaart in het donkere deel verandert nooit meer; elke ronde komt er precies één bij. Bij klik 16: daarom zijn het n − 1 rondes, niet n.
 
 ## Begeleide inoefening en controle van begrip
 

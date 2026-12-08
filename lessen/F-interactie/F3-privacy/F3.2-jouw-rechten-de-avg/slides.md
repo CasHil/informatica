@@ -29,10 +29,10 @@ Schrijf de letter op je wisbordje.
 <Keuze :opties="['Een profiel', 'Een gebeurtenis', 'Een kaart', 'Een wachtwoord']" :goed="0" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit F3.1. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit F3.1. Iedereen schrijft een letter op en houdt het bordje op mijn teken tegelijk omhoog. Daarna klik ik.
 Goed: A. Wie B kiest, haalt C2.1 erbij (een gebeurtenis is een ding); wie C kiest, bedoelt de verzameling gegevens, niet wat je eruit afleidt.
 Vervolgvraag mondeling: "Wie had van de week een gedachte over wat een bedrijf van jou weet?" Eén of twee antwoorden.
-Zeg erbij: "Vandaag: wat mag jij daar zelf aan doen?"
+Ik zeg erbij: "Vandaag: wat mag jij daar zelf aan doen?"
 Tweede vraag mondeling, uit F2.1 (een eerdere unit): "Bij chatten bewaart een bedrijf een kopie van je bericht. Welke van de drie vragen uit F2.1 is dat: snelheid, bereik of blijvendheid?" Goed: blijvendheid. Naamstokje, minstens drie seconden wachten, een tweede leerling herhaalt het in eigen woorden.
 -->
 
@@ -59,11 +59,11 @@ clicks: 5
 ONTDEKKEN (0:04 tot 0:11). Bedien deze slide in het venster dat de klas ziet. Per situatie: leerlingen schrijven één zin op het werkblad (kolom "wat wil jij eisen?"), dan klik ik.
 Rij 1: "Ik wil kunnen zien wat ze van me hebben." Klik: Inzage, artikel 15.
 Rij 2: "Ik wil het laten verbeteren." Klik: Rectificatie, artikel 16.
-Rij 3: "Ik wil dat het weg is." Klik: Vergetelheid, artikel 17. Zeg erbij dat dit recht grenzen heeft (bewaarplicht).
+Rij 3: "Ik wil dat het weg is." Klik: Vergetelheid, artikel 17. Ik zeg erbij dat dit recht grenzen heeft (bewaarplicht).
 Rij 4: "Ik wil het meenemen." Klik: Dataportabiliteit, artikel 20. Alleen voor gegevens die jij zelf gaf.
 Rij 5: "Ik wil dat ze ophouden." Klik: Bezwaar, artikel 21.
-Waarop de klas let: past het recht dat verschijnt bij wat ze zelf hadden opgeschreven? Na elke klik verklaart een leerling in eigen woorden wat dat recht doet.
-Wie een recht al zelf bedacht heeft, laat ik de naam zeggen voor ik klik. De namen zijn lastig: ze krijgen ze door te raden en daarna te zien, niet door ze te leren.
+De klas let op: past het recht dat verschijnt bij wat ze zelf hadden opgeschreven? Na elke klik legt een leerling in eigen woorden uit wat dat recht doet.
+Wie een recht al zelf bedacht heeft, laat ik de naam zeggen voordat ik klik. De namen zijn lastig: de klas leert ze door te raden en daarna te zien, niet door ze uit het hoofd te leren.
 -->
 
 ---
@@ -110,11 +110,11 @@ Schrijf de letter op je wisbordje.
 <Keuze :opties="['Inzage', 'Rectificatie', 'Vergetelheid', 'Bezwaar']" :goed="1" />
 
 <!--
-CONTROLE 1 (0:12 tot 0:14), doel 1. Wisbordjes, tegelijk omhoog.
+CONTROLE 1 (0:12 tot 0:14), doel 1. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: B. Rectificatie is verbeteren.
 Wie A kiest, wil eerst weten wat er staat: terecht, maar het mailadres weet je al. Wie C kiest, wil de gegevens weg: dat kan, maar het gaat hier om één fout.
 Wie D kiest, verwart verbeteren met stoppen.
-Minder dan 80% goed: slide 4 weer en bij elke rij de wens van de leerlingen noemen.
+Heeft minder dan 80% het goed, dan laat ik slide 4 nog eens zien en noem ik bij elke rij de wens van de leerlingen.
 -->
 
 ---
@@ -140,10 +140,10 @@ Schrijf de letter op je wisbordje.
 <Keuze :opties="['Aantal lege flesjes in de kantine', 'Gemiddelde reistijd van alle leerlingen', 'Telefoonnummer van Noor in de klassenapp', 'Aantal bezoekers van de bieb gisteren']" :goed="2" />
 
 <!--
-CONTROLE 2 (0:16 tot 0:17), doel 2. Wisbordjes, tegelijk omhoog.
+CONTROLE 2 (0:16 tot 0:17), doel 2. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: C. Een telefoonnummer hoort bij een herkenbaar iemand.
-Wie A, B of D kiest, kiest een getal over een groep of een ding: er staat geen persoon achter. Vraag: "Wie is dit?"
-Minder dan 80% goed: werkblad opdracht 2 klassikaal beginnen, drie regels.
+Wie A, B of D kiest, kiest een getal over een groep of een ding: er staat geen persoon achter. Ik vraag: "Wie is dit?"
+Heeft minder dan 80% het goed, dan begin ik werkblad opdracht 2 klassikaal, met drie regels.
 -->
 
 ---
@@ -177,9 +177,9 @@ Schrijf de letter op je wisbordje.
 <Keuze :opties="['Toestemming', 'Een overeenkomst uitvoeren', 'Een wet', 'Geen reden nodig']" :goed="1" />
 
 <!--
-CONTROLE 3 (0:19 tot 0:20), doel 2. Wisbordjes, tegelijk omhoog.
+CONTROLE 3 (0:19 tot 0:20), doel 2. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: B. Je hebt iets besteld; zonder adres kan het niet geleverd worden.
-Wie A kiest, denkt dat alles toestemming is. Dat is de meest gemaakte fout: laat zien dat toestemming alleen nodig is als er geen andere reden is.
+Wie A kiest, denkt dat alles toestemming is. Dat is de meestgemaakte fout: ik laat zien dat toestemming alleen nodig is als er geen andere reden is.
 Wie D kiest, denkt dat een bedrijf gegevens mag gebruiken zonder reden. Terug naar de vorige slide.
 -->
 
@@ -187,7 +187,7 @@ Wie D kiest, denkt dat een bedrijf gegevens mag gebruiken zonder reden. Terug na
 layout: statement
 ---
 
-# Toestemming moet vrij en duidelijk zijn, en terug te nemen
+# Toestemming is vrij, duidelijk en terug te nemen
 
 Onder de 16 geeft een ouder toestemming.
 
@@ -208,9 +208,9 @@ Schrijf de letter op je wisbordje.
 <Keuze :opties="['Een vakje dat al is aangevinkt', 'Doorscrollen op de site', 'Niets doen en niets zeggen', 'Zelf aanvinken, met uitleg waarvoor, en later intrekken']" :goed="3" />
 
 <!--
-CONTROLE 4 (0:22 tot 0:23), doel 2. Wisbordjes, tegelijk omhoog.
+CONTROLE 4 (0:22 tot 0:23), doel 2. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: D. Wie A kiest, ziet niet dat een voorgevinkt vakje geen eigen keuze is. Wie B of C kiest, denkt dat niets zeggen ook een ja is: de wet vraagt een duidelijke handeling.
-Minder dan 80% goed: nog één voorbeeld: "Stel, een app laat je kiezen tussen 'Accepteren' en 'Meer opties'. Is dat even makkelijk als nee zeggen?"
+Heeft minder dan 80% het goed, dan geef ik nog één voorbeeld: "Stel, een app laat je kiezen tussen 'Accepteren' en 'Meer opties'. Is dat even makkelijk als nee zeggen?"
 -->
 
 ---
@@ -246,7 +246,7 @@ De toezichthouder in Nederland. Bij een klacht onderzoekt zij het.
 
 <!--
 UITLEG stap 5 (0:25 tot 0:26). Kort. De AP (autoriteitpersoonsgegevens.nl) houdt toezicht, behandelt klachten en kan boetes opleggen. Je kunt ook naar de rechter. De AP heeft een voorbeeldbrief voor een inzageverzoek (jongeren van 12 tot 16 jaar mogen zelf een inzageverzoek indienen, net als hun wettelijk vertegenwoordiger; onder de 12 via de wettelijk vertegenwoordiger en vanaf 16 volledig zelfstandig). Bron: Autoriteit Persoonsgegevens, Voorbeeldbrief inzage; privacyrechten van kinderen.
-Zeg niet te veel: de boetes (voor de zwaarste overtredingen tot 20 miljoen euro of 4% van de wereldwijde jaaromzet, het hoogste van de twee, art. 83 lid 5 AVG) kunnen genoemd worden voor wie vraagt. Bron: Verordening (EU) 2016/679 (AVG), art. 83 lid 5.
+Ik zeg niet te veel: de boetes (voor de zwaarste overtredingen tot 20 miljoen euro of 4% van de wereldwijde jaaromzet, het hoogste van de twee, art. 83 lid 5 AVG) kunnen genoemd worden voor wie vraagt. Bron: Verordening (EU) 2016/679 (AVG), art. 83 lid 5.
 -->
 
 ---
@@ -259,8 +259,8 @@ clicks: 5
 
 <div v-click="1" class="brief-r"><b>Onderwerp:</b> Verzoek om inzage (artikel 15 AVG)</div>
 <div v-click="2" class="brief-r">Ik ben Noor. Mijn account is noor@example.org.</div>
-<div v-click="3" class="brief-r">Ik wil een kopie van mijn gegevens. En: waarvoor, met wie gedeeld, hoe lang bewaard, waar vandaan?</div>
-<div v-click="4" class="brief-r">Ik mail vanaf mijn account. Alleen bij twijfel stuur ik een ID-kopie, zonder BSN en pasfoto.</div>
+<div v-click="3" class="brief-r">Ik wil een kopie van mijn gegevens. Ik wil ook weten waarvoor u ze gebruikt, met wie u ze deelt, hoe lang u ze bewaart en waar ze vandaan komen.</div>
+<div v-click="4" class="brief-r">Ik mail vanaf mijn account. Twijfelt u, dan stuur ik een kopie van mijn ID, zonder BSN en pasfoto.</div>
 <div v-click="5" class="brief-r">Ik verwacht binnen een maand antwoord. Met vriendelijke groet, Noor</div>
 
 </div>
@@ -277,7 +277,7 @@ Klik 2: "Dan wie ik ben. Ze moeten mijn gegevens kunnen vinden, dus het adres va
 Klik 3: "Nu de kern: wat ik wil. Een kopie, en vier vragen. Ik schrijf ze uit, anders krijg ik alleen een bestand en geen uitleg."
 Klik 4: "Ze mogen controleren of ik echt ben wie ik zeg, maar niet standaard een kopie van mijn ID vragen. Ik mail vanaf mijn account. Pas als er twijfel blijft, stuur ik een kopie en scherm ik BSN en pasfoto af, met doel en datum erop."
 Klik 5: "Tot slot de termijn. Ik noem de maand, zodat ze weten dat ik het weet."
-Benoem: de brief volgt de stappen van slide 14.
+Ik zeg erbij: de brief volgt de stappen van slide 14.
 -->
 
 ---
@@ -291,10 +291,10 @@ Schrijf de letter op je wisbordje.
 <Keuze :opties="['24 uur', 'Een week', 'Een maand', 'Een jaar']" :goed="2" />
 
 <!--
-CONTROLE 5 (0:30 tot 0:31), doel 3. Wisbordjes, tegelijk omhoog.
+CONTROLE 5 (0:30 tot 0:31), doel 3. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: C. Wie B kiest, verwart het met een kort verzoek; wie D kiest, denkt aan de bewaartermijn van gegevens.
-Zeg erbij: bij ingewikkelde of veel verzoeken kan het met twee maanden verlengd worden, het bedrijf moet dat dan wel melden.
-Minder dan 80% goed: slide 14 weer, klik 4.
+Ik zeg erbij: bij ingewikkelde of veel verzoeken kan het met twee maanden verlengd worden, het bedrijf moet dat dan wel melden.
+Heeft minder dan 80% het goed, dan laat ik slide 14 nog eens zien, klik 4.
 -->
 
 ---
@@ -312,10 +312,10 @@ Schrijf op je wisbordje de eerste zin van het onderdeel "Wat wil ik".
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 6 (0:31 tot 0:36), doel 3. Ik doe de aanhef en het onderwerp voor op het bord (Webwinkel Zonnebloem BV is verzonnen). Wij doen "wie ik ben" samen. Jij doet "wat wil ik" alleen.
+BEGELEIDE INOEFENING en CONTROLE 6 (0:31 tot 0:36), doel 3. Ik doe de aanhef en het onderwerp voor op het bord (Webwinkel Zonnebloem BV is verzonnen). Daarna doen we "wie ik ben" samen en schrijft iedereen "wat wil ik" alleen.
 Na het alleen schrijven op het wisbordje: de eerste zin van "wat wil ik". Ik loop langs en kijk of een kopie en minstens twee van de vragen erin staan: waarvoor, met wie gedeeld, hoe lang bewaard, waar vandaan.
-Fout: alleen "wat hebt u van mij?" zonder kopie of vragen: dan krijgt Noor mogelijk een kaal bestand. Fout: geen artikel of onderwerp: dat is minder erg, het bedrijf begrijpt het toch.
-Minder dan 80% goed: opdracht 4b klassikaal doen.
+Een fout is: alleen "wat hebt u van mij?", zonder kopie of vragen. Dan krijgt Noor mogelijk een kaal bestand. Een andere fout is: geen artikel of onderwerp. dat is minder erg, het bedrijf begrijpt het toch.
+Heeft minder dan 80% het goed, dan doe ik opdracht 4b klassikaal.
 -->
 
 ---
@@ -330,7 +330,7 @@ Minder dan 80% goed: opdracht 4b klassikaal doen.
 <Timer :minuten="8" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:44). Alleen starten als controle 5 en 6 goed gingen. Anders eerst opdracht 4b klassikaal en het zelfstandig werken inkorten.
+ZELFSTANDIG WERKEN (0:36 tot 0:44). Begin pas als controle 5 en 6 goed gingen. Anders eerst opdracht 4b klassikaal en het zelfstandig werken inkorten.
 Ik zeg de zes punten: wat (eerst 4c en 4d, dan de route; vwo doet bij opdracht 2 alleen de sterretjes en daarna 5a en 5b), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee en lever niets in; opdracht 6 is huiswerk, computer of telefoon nodig) en klaar (begin alvast aan opdracht 6).
 Wie bij controle 5 of 6 onder de 80% bleef, werkt eerst met mij aan opdracht 4b. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 -->

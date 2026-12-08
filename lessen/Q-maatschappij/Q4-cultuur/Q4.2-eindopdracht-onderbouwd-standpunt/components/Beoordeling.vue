@@ -38,7 +38,7 @@ const niveaus = ['0 ontbreekt', '1 begin', '2 voldoende', '3 sterk']
       </div>
       <div class="bq-cijfer" :class="{ 'is-zicht': klik >= 2 }">
         <b>Cijfer</b>
-        <span>weging x niveau : 3, bij elkaar</span>
+        <span>weging x niveau : 3, bij elkaar opgeteld</span>
         <span>cijfer = 1 + 9 x punten : 100</span>
         <span>overal niveau 2 geeft 7,0</span>
       </div>

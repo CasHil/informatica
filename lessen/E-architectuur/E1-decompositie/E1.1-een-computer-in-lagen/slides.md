@@ -30,27 +30,27 @@ Je typte dit in D1.2. Schrijf de letter op je wisbordje.
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.2: een variabele is een vakje in het geheugen.
-Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken.
+Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Wie A kiest, verwart wat je ziet met wat er bewaard wordt: print toont, het geheugen bewaart.
 Wie D kiest, ziet Python als plek. Python is een programma dat de computer draait; de waarde staat in het geheugen.
 Tweede vraag mondeling, uit C4.1: "Een byte heeft acht bits. Wat is het grootste getal dat erin past?" (255). Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
-Zeg erbij: "Het geheugen is een onderdeel van de computer dat je kunt aanraken. Vandaag kijken we wat er allemaal nog meer in zit."
+Ik zeg erbij: "Het geheugen is een onderdeel van de computer dat je kunt aanraken. Vandaag kijken we wat er allemaal nog meer in zit."
 -->
 
 ---
 layout: default
 ---
 
-# Dit blok bouwt een computer in lagen op
+# In dit blok bouw je een computer in lagen op
 
 - E1.1: de drie lagen
-- E1.2 en E1.3: in de fysieke laag kijken
+- E1.2 en E1.3: de fysieke laag van binnen
 - E1.4 en E1.5: besturingssysteem en vertalen
 - E1.6 tot en met E1.9: netwerk en web
 
 <!--
 OVERZICHT (binnen de drie minuten van het begin, een halve minuut). Dit is de eerste les van unit E1.
-Zeg: "Vandaag leggen we de woorden vast. Daarna kijken we in de onderste laag, dan naar het besturingssysteem en hoe een programma wordt vertaald, en tot slot hoe computers met elkaar praten. Steeds kijken we in lagen."
+Ik zeg: "Vandaag leggen we de woorden vast. Daarna kijken we in de onderste laag, dan naar het besturingssysteem en hoe een programma wordt vertaald, en tot slot hoe computers met elkaar praten. Steeds kijken we per laag."
 -->
 
 ---
@@ -62,7 +62,7 @@ layout: statement
 Onderaan ligt wat niets anders nodig heeft
 
 <!--
-ONTDEKKEN (0:03 tot 0:06). Deel de kaartjes uit, één set per tweetal. Zeg alleen de regel:
+ONTDEKKEN (0:03 tot 0:06). Ik deel de kaartjes uit, één set per tweetal. Ik zeg alleen de regel:
 "Onderaan ligt wat niets anders nodig heeft. Bovenaan ligt wat alles eronder nodig heeft. Je mag rijen maken. Je hebt drie minuten."
 Ik zeg nog niets over lagen, hardware of software. Loop rond en vraag: "Heeft Minecraft Windows nodig, of Windows Minecraft?"
 Vraagt iemand wat een stuurprogramma is: "een klein programma dat weet hoe één onderdeel werkt, bijvoorbeeld de printer". Meer niet.
@@ -97,7 +97,7 @@ Fysieke laag: wat je kunt aanraken. Logische laag: de software die de onderdelen
 Dit zijn de woorden die we de rest van het domein gebruiken. Schrijf ze op.
 Jouw eigen Python-programma uit D1 hoort in de toepassingslaag. Thonny ook.
 Stuurprogramma: een klein programma dat weet hoe één onderdeel bediend wordt (ook wel driver).
-Zeg één zin: "Er bestaan ook andere indelingen in lagen, bijvoorbeeld voor netwerken. Die komen later; deze drie gebruiken we steeds."
+Ik zeg één zin: "Er bestaan ook andere indelingen in lagen, bijvoorbeeld voor netwerken. Die komen later; deze drie gebruiken we steeds."
 Bewust niet: wat een besturingssysteem precies doet (E1.4).
 -->
 
@@ -118,7 +118,7 @@ clicks: 3
 <!--
 DOELEN (0:14 tot 0:15). De doelen komen bewust na de stapel: de leerlingen hebben de lagen net zelf gevonden.
 Waarom dit ertoe doet: bij elk apparaat weet je daarmee waar je moet zoeken als iets niet werkt, en wat je moet vervangen om iets te verbeteren.
-Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria voor het exit-ticket.
+Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria voor het exit-ticket.
 Elk doel komt terug: doel 1 bij de wisbordvraag hierna, doel 2 bij de reis van Opslaan, doel 3 bij de snellere processor, alle drie in het exit-ticket.
 -->
 
@@ -131,11 +131,11 @@ clicks: 1
 <Keuze :opties="['In de fysieke laag', 'In de logische laag', 'In de toepassingslaag', 'In geen enkele laag']" :goed="2" />
 
 <!--
-CONTROLE 1 (0:15 tot 0:17). Wisbordjes, tegelijk omhoog. Doel 1.
+CONTROLE 1 (0:15 tot 0:17). De bordjes gaan tegelijk omhoog. Doel 1.
 Goed: C. De app is een programma waar jij mee werkt.
-Wie A kiest, denkt "de camera" en "de camera-app" is hetzelfde. Laat het verschil zien: de camera is het onderdeel (fysiek), de app is het programma dat de camera gebruikt.
-Wie B kiest, rekent alle software tot de logische laag. Vraag: "Werkt de camera-app direct met de camera, of via iets anders?" Straks zien we dat het via het besturingssysteem gaat.
-Minder dan 80% goed: nog twee voorbeelden op het bord (Spotify, de accu) voor ik verder ga.
+Wie A kiest, denkt "de camera" en "de camera-app" is hetzelfde. Ik laat het verschil zien: de camera is het onderdeel (fysiek), de app is het programma dat de camera gebruikt.
+Wie B kiest, rekent alle software tot de logische laag. Ik vraag: "Werkt de camera-app direct met de camera, of via iets anders?" Straks zien we dat het via het besturingssysteem gaat.
+Heeft minder dan 80% het goed, dan doe ik nog twee voorbeelden op het bord (Spotify, de accu) voordat ik verderga.
 -->
 
 ---
@@ -147,7 +147,7 @@ clicks: 6
 <Lagenreis />
 
 <!--
-VOORDOEN (0:17 tot 0:23). Eén klik per denkstap, met mijn gedachte erbij. Voor klik 2 stel ik de voorspelvraag: "Praat Word nu rechtstreeks met de opslagchip?" Twee leerlingen gokken, dan klik ik.
+VOORDOEN (0:17 tot 0:23). Bij elke klik hoort één denkstap, die ik hardop zeg. Voor klik 2 stel ik de voorspelvraag: "Praat Word nu rechtstreeks met de opslagchip?" Twee leerlingen gokken, dan klik ik.
 Beginstand: "Ik typ een werkstuk. Alles gebeurt in de toepassingslaag: dat is Word."
 Klik 1: "Ik klik op Opslaan. Word weet dat het bestand bewaard moet worden, maar Word weet niet hoe een opslagchip werkt."
 Klik 2: "Dus Word vraagt het aan de laag eronder: het besturingssysteem. Dat is de logische laag. De vraag gaat omlaag."
@@ -155,9 +155,9 @@ Klik 3: "Het besturingssysteem weet hoe deze chip werkt en stuurt hem aan. Nu zi
 Klik 4: "De chip schrijft de bits. Alleen hier verandert er echt iets in een onderdeel dat je kunt aanraken."
 Klik 5: "Het antwoord gaat omhoog: gelukt. Eerst naar de logische laag."
 Klik 6: "Dan naar Word. Word laat zien: opgeslagen. Jij hebt van al die lagen niets gemerkt."
-Zeg steeds: "Elke laag praat alleen met de laag onder zich en de laag boven zich."
+Ik zeg steeds: "Elke laag praat alleen met de laag onder zich en de laag boven zich."
 De klas let op: welke laag geeft de vraag door, en in welke richting gaat de pijl. Na klik 6 verklaart een leerling (naamstokje) waarom Word nooit rechtstreeks met de chip praat; een tweede leerling zegt het in eigen woorden na.
-Verbinding: dit zijn de rijen van de stapel van slide 5, nu als stappen van één actie.
+Dit zijn de rijen van de stapel van slide 5, nu als stappen van één actie.
 -->
 
 ---
@@ -171,10 +171,10 @@ clicks: 1
 <!--
 CONTROLE 2 (0:23 tot 0:25). Doel 2.
 Goed: B. Word vraagt, het besturingssysteem stuurt de chip aan.
-Wie A kiest, slaat de logische laag over. Terug naar de reis: "Waar ging de vraag naartoe na Word?"
+Wie A kiest, slaat de logische laag over. Dan ga ik terug naar de reis: "Waar ging de vraag naartoe na Word?"
 Wie C kiest, bedoelt de persoon. Jij zit boven de toepassingslaag en praat alleen met de app.
 Wie D kiest, verwart het scherm met de chip. Het scherm is een fysiek onderdeel, geen software.
-Minder dan 80% goed: reis nog één keer afspelen, nu met de klas die hardop de laag noemt bij elke klik.
+Heeft minder dan 80% het goed, dan speel ik de reis nog één keer af en noemt de klas bij elke klik hardop de laag.
 -->
 
 ---
@@ -196,7 +196,7 @@ UITLEG stap 3 (0:25 tot 0:27). Eén nieuw idee: je kunt één laag vervangen zon
 Per klik zeg ik: "Wat verandert? Wat moet blijven werken?" Bij het nieuwe spel: alleen de toepassingslaag verandert; de telefoon zelf niet.
 Een vergelijking: je verwisselt je telefoonhoesje. De telefoon merkt het niet. Dat kan alleen omdat het hoesje en de telefoon een duidelijke afspraak hebben over de vorm.
 Zo kan één app op honderden verschillende telefoons draaien: de logische laag verbergt de verschillen. (Vwo-opdracht 5.)
-Bewust niet: wat er misgaat als de nieuwe laag niet past bij de oude (versies, compatibiliteit).
+Bewust niet: wat er misgaat als de nieuwe laag niet aansluit op de oude (versies, compatibiliteit).
 -->
 
 ---
@@ -210,7 +210,7 @@ clicks: 1
 <!--
 CONTROLE 3 (0:27 tot 0:29). Doel 3.
 Goed: A. De processor is een onderdeel dat je kunt aanraken.
-Wie D kiest, denkt dat alles meeverandert. Vraag door: "Moet WhatsApp opnieuw geïnstalleerd worden?" Nee, de app werkt gewoon sneller.
+Wie D kiest, denkt dat alles meeverandert. Ik vraag door: "Moet WhatsApp opnieuw geïnstalleerd worden?" Nee, de app werkt gewoon sneller.
 Wie B kiest, denkt dat het besturingssysteem de snelheid bepaalt. Het besturingssysteem gebruikt de processor, maar de processor zelf is hardware.
 Wie C kiest, bedoelt dat apps sneller worden. Dat klopt voor jou, maar de verandering zit in het onderdeel.
 Mondelinge vervolgvraag: "En als je een nieuwe versie van de camera-app downloadt?" Alleen de toepassingslaag.
@@ -247,7 +247,7 @@ Wij doen nummer 3 en 4: de klas zegt de laag, ik schrijf op het bord. Bij 3: "He
 Jij doet 5 en 6 alleen.
 CONTROLE 4, schrijven en tonen: "Nummer 5, welke laag?" Goed: logische laag. En daarna nummer 3: logische laag. Wie bij 3 fysiek schrijft, ziet "kaartlezer" en "stuurprogramma van de kaartlezer" als hetzelfde.
 Antwoorden: 1 fysiek, 2 toepassing, 3 logisch, 4 fysiek, 5 logisch, 6 fysiek.
-Minder dan 80% goed bij 3 en 5: havo begint opdracht 3 klassikaal (de reis van de foto, stap 1 tot 3); vwo speelt slide 8 nog eens, de klas noemt de laag bij elke klik.
+Hebben leerlingen nummer 3 en 5 voor minder dan 80% goed, dan begint havo opdracht 3 klassikaal (de reis van de foto, stap 1 tot 3). Vwo ziet slide 8 nog eens en de klas noemt bij elke klik de laag.
 -->
 
 ---
@@ -257,7 +257,7 @@ Minder dan 80% goed bij 3 en 5: havo begint opdracht 3 klassikaal (de reis van d
 - Havo: opdracht 3 en 4
 - Vwo: opdracht 4 en 5
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Hulpkaart, dan je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -268,16 +268,16 @@ Klaar? Opdracht 6. Ik kijk mee.
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:45). Alleen starten als controle 3 en 4 goed gingen (ongeveer 80%).
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 3 en 4 goed gingen (ongeveer 80%).
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 6 is huiswerk) en klaar (opdracht 6).
-Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 2. Ik vraag bij opdracht 3 "Wat is je volgende stap?" en bij opdracht 4 "Hoe controleer je dat?".
+Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 2. Ik vraag bij opdracht 3 "Wat is je volgende stap?" en bij opdracht 4 "Hoe controleer je dat?".
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Havo: opdracht 3 kost ongeveer 4 minuten, opdracht 4 ongeveer 5. Vwo: opdracht 4 ongeveer 4, opdracht 5 ongeveer 5.
 Opdracht 6 is huiswerk. Alles is op papier, geen computer nodig.
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Noem een voorbeeld uit elke laag
 2. Welke laag zit tussen Word en chip?
@@ -285,7 +285,7 @@ Opdracht 6 is huiswerk. Alles is op papier, geen computer nodig.
 4. Wat snap je nog niet helemaal?
 
 <!--
-EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Vraag 2 lees ik voor als: "Word slaat een bestand op. Welke laag zit tussen Word en de opslagchip?"
 Antwoorden: 1 bijvoorbeeld processor, Android, WhatsApp (doel 1). 2 de logische laag, het besturingssysteem (doel 2). 3 de fysieke laag (doel 3).
 Ik sorteer de briefjes na de les op vraag 2 en noteer per antwoord het percentage: wie "geen" of "toepassing" zegt, ziet de reis nog niet. Is minder dan 80% goed bij vraag 2, dan speel ik aan het begin van E1.2 de reis in één minuut opnieuw af.

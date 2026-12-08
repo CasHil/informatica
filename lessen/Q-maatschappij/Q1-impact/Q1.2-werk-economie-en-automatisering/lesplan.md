@@ -109,7 +109,7 @@ Vier controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbord
 | --- | --- | --- | --- | --- | --- |
 | 1 | 10 | Hoeveel procent van Noors uren neemt de kassa over? | C (28%) | 1 | Slide 9 opnieuw met een ander getal: 6 uur van 24 is 25% |
 | 2 | 12 | Noor zet 10 uur lang online bestellingen klaar. Welke uitkomst? | A (andere taken) | 2 | Slide 11 opnieuw, nu bij elke rij een zin over Noor |
-| 3 | 15 | "De helft van de banen verdwijnt." Eerste vraag? | D (wat telt als verdwijnen?) | 3 | Slide 14 klik 1 tot en met 3 nog eens: "wat telde hier als in gevaar?" |
+| 3 | 15 | "De helft van de banen verdwijnt." Wat vraag je eerst? | D (wat telt als verdwijnen?) | 3 | Slide 14 klik 1 tot en met 3 nog eens: "wat telde hier als in gevaar?" |
 | 4 | 16 | Bibliotheek: het deel van de uren dat de paal overneemt, als procent op het wisbordje | 22% | 1 en 2 | Opdracht 2a nog een keer klassikaal, zelfstandig werken inkorten |
 
 **Begeleide inoefening (slide 16, 5 minuten), werkblad opdracht 2.** Een bibliotheekmedewerker van 36 uur; de uitleenpaal neemt de uitleen over (van 10 naar 2 uur). Ik doe 2a voor met de drie stappen van slide 9: de overgenomen uren (10 min 2 is 8). Wij doen 2b in tweetallen (1 minuut): welke uitkomst kies je als directeur, en wie verliest? Jij doet 2c: het deel als procent op het wisbordje (controle 4).

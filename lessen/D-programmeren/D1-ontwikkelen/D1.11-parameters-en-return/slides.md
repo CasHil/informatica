@@ -35,11 +35,11 @@ groet()
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.10: definiëren is onthouden, aanroepen is uitvoeren.
-Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is C: twee aanroepen, dus twee keer.
 Wie D kiest, telt de definitie mee als uitvoering. Wie B kiest, denkt dat een functie maar één keer werkt.
 Tweede vraag mondeling, uit S.2: "herhaal 3 keer: vooruit, draai links. Hoeveel opdrachten voert de robot uit?" (zes). Je schrijft een stuk één keer op en laat het vaker uitvoeren; een functie doet dat ook. Wie drie zegt, telt de opdrachten één keer: laat hem de zes uitschrijven.
-Brug: "groet() zegt elke keer precies hetzelfde. Ik wil Sam groeten, en daarna Noor. Moet ik dan twee functies schrijven?" Laat de vraag even hangen. Eerst een spel.
+Brug: "groet() zegt elke keer precies hetzelfde. Ik wil Sam groeten, en daarna Noor. Moet ik dan twee functies schrijven?" Ik laat de vraag even hangen. Eerst een spel.
 -->
 
 ---
@@ -94,8 +94,8 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Schrijven: functie met parameters en return
-- Voorspellen: uitvoer van een som met aanroep
+- Schrijven: een functie met parameters en return
+- Voorspellen: wat een som met aanroep geeft
 - Uitleggen: het verschil tussen print en return
 
 </Stagger>
@@ -160,7 +160,7 @@ CONTROLE 1 (0:14 tot 0:16). Wisbordjes, tegelijk omhoog.
 Goed is C: twee aanroepen, elk met een eigen argument.
 Wie A kiest, leest de parameter als tekst: woord is een vakje, er staan geen aanhalingstekens omheen. Dat is D1.2.
 Wie B kiest, stopt na de eerste aanroep. Wie D kiest, denkt dat de twee argumenten samen in één aanroep gaan.
-Minder dan 80% goed: de vorige slide nog een keer, klik 2 tot en met 4, en een leerling zegt bij elke klik wat er in het vakje zit.
+Heeft minder dan 80% het goed, dan laat ik de vorige slide nog een keer zien, klik 2 tot en met 4. Bij elke klik zegt een leerling wat er in het vakje zit.
 -->
 
 ---
@@ -206,7 +206,7 @@ CONTROLE 2 (0:20 tot 0:22). Wisbordjes, tegelijk omhoog.
 Goed is A: plus_tien(5) wordt eerst 15, daarna staat er print(15 * 2).
 Wie B kiest, plakt x + 10 in de som zonder eerst uit te rekenen: 5 + 10 * 2. De functie geeft één waarde terug, geen stuk som.
 Wie C kiest, vergeet de rest van de regel. Wie D kiest, doet eerst keer twee en geeft 10 aan de functie.
-Minder dan 80% goed: op het bord de regel drie keer onder elkaar schrijven, zoals de machine het deed: print(plus_tien(5) * 2), print(15 * 2), print(30).
+Heeft minder dan 80% het goed, dan schrijf ik op het bord de regel drie keer onder elkaar, zoals de machine het deed: print(plus_tien(5) * 2), print(15 * 2), print(30).
 -->
 
 ---
@@ -319,14 +319,14 @@ En als er in je functie print staat in plaats van return?
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 en 6 (0:30 tot 0:36). Op papier.
-1a doe ik voor op het bord, de klas zegt voor (ik doe, jullie helpen): 7, 13 en 14.
+1a doe ik voor op het bord en de klas zegt wat ik moet opschrijven (ik doe, jullie helpen): 7, 13 en 14.
 1b in tweetallen (wij doen): de functie kwadraat, en de uitkomst 25.
 1c alleen (jij doet): de functie gemiddelde met twee parameters. Dan klikken en op het wisbordje: 7.5.
 Wie 10.5 schrijft, vergeet de haakjes: a + b / 2. Dat is D1.4. Wie None schrijft of twee regels, heeft print in de functie gezet.
 Ik loop bij 1c langs en kijk of er return staat en geen print.
-Minder dan 80% goed: 1c samen op het bord, daarna pas zelfstandig werken.
+Heeft minder dan 80% het goed, dan doen we 1c samen op het bord. Pas daarna gaat de klas zelfstandig werken.
 CONTROLE 6, klik 2, één minuut: de tweede vraag van 1c op het wisbordje. Goed: 7.5 en daaronder None. Dit is doel 3, nu na de uitleg. Wie alleen 7.5 schrijft, denkt dat print en return op hetzelfde neerkomen. Wie twee keer 7.5 schrijft, denkt dat wat geprint is ook terugkomt.
-Minder dan 80% goed: de vorige slide opnieuw vanaf klik 3, en ook vwo maakt eerst opdracht 2c en 2e.
+Heeft minder dan 80% het goed, dan laat ik de vorige slide opnieuw zien vanaf klik 3. Dan maakt ook vwo eerst opdracht 2c en 2e.
 -->
 
 ---
@@ -334,7 +334,7 @@ Minder dan 80% goed: de vorige slide opnieuw vanaf klik 3, en ook vwo maakt eers
 # Nu jij: werk verder op het werkblad
 
 - Havo: opdracht 2, 3. Vwo: 3, 4
-- Alleen; eerste twee minuten zonder hulp
+- Alleen, de eerste twee minuten zonder hulp
 - Vast? Hulpkaart, dan buur, dan ik
 - Klaar? Opdracht 7. Ik kijk mee
 
@@ -345,7 +345,7 @@ ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 5 goed ging.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 7).
 Wie bij controle 5 of 6 fout had, werkt eerst met mij aan opdracht 3a. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 2 is op papier, opdracht 3 en 4 zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
-Veel gezien: print in de functie waar return moet, de functie aanroepen zonder iets met de uitkomst te doen (er komt dan niets op het scherm), en de argumenten in de verkeerde volgorde.
+Dit gaat vaak mis: print in de functie waar return moet, de functie aanroepen zonder iets met de uitkomst te doen (er komt dan niets op het scherm), en de argumenten in de verkeerde volgorde.
 Huiswerk: opdracht 3d en 6 (havo, ongeveer 20 minuten), opdracht 3d, 5 en 6 (vwo, ongeveer 30 minuten).
 -->
 
@@ -361,7 +361,7 @@ Huiswerk: opdracht 3d en 6 (havo, ongeveer 20 minuten), opdracht 3d, 5 en 6 (vwo
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1) def drievoud(x): met daaronder ingesprongen return x * 3. 2) 7. 3) print zet iets op het scherm, return geeft een waarde terug aan het programma, zodat je ermee verder kunt.
-Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 1 of 3, dan geef ik aan het begin van D1.12 extra tijd aan de ophaalvraag.
+Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 1 of 3 goed, dan geef ik aan het begin van D1.12 extra tijd aan de ophaalvraag.
 -->
 
 ---

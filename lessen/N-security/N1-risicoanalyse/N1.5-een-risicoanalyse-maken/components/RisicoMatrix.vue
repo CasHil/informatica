@@ -21,11 +21,11 @@ const props = withDefaults(defineProps<{
 }>(), {
   zorgen: () => [
     { letter: 'A', tekst: 'Penningmeester: één wachtwoord overal', kans: 3, gevolg: 3 },
-    { letter: 'B', tekst: 'Laptop met ledenlijst gestolen uit auto', kans: 2, gevolg: 3 },
+    { letter: 'B', tekst: 'Laptop met ledenlijst uit een auto gestolen', kans: 2, gevolg: 3 },
     { letter: 'C', tekst: 'Geen back-up, pc in natte kelder', kans: 1, gevolg: 3 },
     { letter: 'D', tekst: 'Wedstrijdschema op de site gewijzigd', kans: 2, gevolg: 1 },
     { letter: 'E', tekst: 'Nepbericht vraagt inlog van trainersapp', kans: 3, gevolg: 2 },
-    { letter: 'F', tekst: 'Wifi-wachtwoord al 5 jaar op briefje', kans: 3, gevolg: 1 },
+    { letter: 'F', tekst: 'Wifi-wachtwoord al vijf jaar op een briefje', kans: 3, gevolg: 1 },
   ],
 })
 

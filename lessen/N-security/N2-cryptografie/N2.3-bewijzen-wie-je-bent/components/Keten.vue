@@ -12,7 +12,7 @@ const { $clicks } = useSlideContext()
 const klik = computed(() => Math.min(3, $clicks.value ?? 0))
 
 const zinnen = [
-  'Eve stuurt Noor een open slot met de naam van Sam erbij. Noor kan dat niet zien.',
+  'Eve stuurt Noor een open slot met de naam van Sam erbij. Noor kan niet zien dat het slot niet van Sam is.',
   'Een certificaat is een handtekening van een partij die Noor vertrouwt, onder de naam en het open slot.',
   'Die partij heeft zelf een certificaat. De keten eindigt bij een partij die al in Noors apparaat staat.',
   'Eves certificaat is door Eve zelf ondertekend. Geen vertrouwde partij in de keten: Noor krijgt een waarschuwing.',

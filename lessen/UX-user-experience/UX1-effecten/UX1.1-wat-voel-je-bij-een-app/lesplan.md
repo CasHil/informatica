@@ -91,7 +91,7 @@ De vier ontwerpkeuzes in de twee apps zijn: de aanhef (A: "Hoi Noor! Waar fiets 
 
 ## Voordoen (hardop denken)
 
-**Slide 13, 4 minuten.** Pot is een verzonnen spaarapp. Eén klik per denkstap. Ik zeg elke stap in dezelfde vorm, zodat de leerlingen het patroon horen:
+**Slide 13, 4 minuten.** Pot is een verzonnen spaarapp. Ik klik per denkstap. Ik zeg elke stap in dezelfde vorm, zodat de leerlingen het patroon horen:
 
 | Klik | Wat ik zeg |
 | --- | --- |

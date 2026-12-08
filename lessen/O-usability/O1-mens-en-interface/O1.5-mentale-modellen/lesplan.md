@@ -118,7 +118,7 @@ Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 10 | Welke waarneming ontmaskert het foute model? | C (je meet hoe snel het gaat bij 30 en bij 20) | 1 | Slide 9 klik 0 en 1: per rij vragen "welk model voorspelt dit niet?" |
+| 1 | 10 | Welke waarneming laat zien dat het model fout is? | C (je meet hoe snel het gaat bij 30 en bij 20) | 1 | Slide 9 klik 0 en 1: per rij vragen "welk model voorspelt dit niet?" |
 | 2 | 12 | Vier balkjes, maar geen pagina laadt. Waarom? | A (het balkje meet het signaal naar de router, niet internet) | 2 | Wifi opnieuw in drie dozen op het bord; slide 11 klik 3 |
 | 3 | 15 | Welke aanpassing helpt Sam het meest? | B (laten zien dat het een kopie is en het origineel blijft) | 3 | Slide 14 klik 4, en vragen: "wat staat er nu anders op het scherm?" |
 | 4 | 16 | Daan drukt vijf keer op de liftknop. Wat denkt hij en wat verbetert de knop? | zin met een mentaal model ("vaker drukken is dringender") en een verbetering van wat de knop laat zien | 2 en 3 | Nog een voorbeeld op het bord: de knop van het voetgangerslicht |

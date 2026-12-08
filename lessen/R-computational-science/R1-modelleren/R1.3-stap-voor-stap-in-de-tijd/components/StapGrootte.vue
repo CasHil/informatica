@@ -61,7 +61,7 @@ const stapTekst = computed(() => (n.value ? fmt(dt.value) : '?'))
       </div>
       <p class="sg-kop">Stap: {{ stapTekst }} seconde</p>
       <p class="sg-uitslag">{{ n ? fmt(eind) + ' m' : '? m' }}</p>
-      <p class="les-bijschrift">Gevallen na 1 seconde. Echt: {{ fmt(echt) }} m.</p>
+      <p class="les-bijschrift">Valafstand na 1 seconde. Echt: {{ fmt(echt) }} m.</p>
     </div>
     <svg :viewBox="`0 0 ${B} ${H}`" class="sg-grafiek" role="img" aria-label="Gevallen afstand in de tijd">
       <g v-for="y in [0, 1, 2, 3, 4, 5]" :key="y">

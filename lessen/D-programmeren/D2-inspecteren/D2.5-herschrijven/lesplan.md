@@ -162,7 +162,7 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 14, 9 minuten.** Alleen starten als moment 4 goed ging. Anders schrijf ik regel 7 en 37 samen met de klas op het bord, en daarna begint iedereen aan opdracht 2.
+**Slide 14, 9 minuten.** Begin pas als moment 4 goed ging. Anders schrijf ik regel 7 en 37 samen met de klas op het bord, en daarna begint iedereen aan opdracht 2.
 
 De instructie telt mee in de negen minuten en staat ook op de slide:
 

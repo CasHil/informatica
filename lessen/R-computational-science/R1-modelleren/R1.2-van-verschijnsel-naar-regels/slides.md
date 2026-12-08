@@ -14,7 +14,7 @@ Een kopje thee koelt af
 
 <!--
 Les R1.2. Vorige les: R1.1 Waarom zou je de werkelijkheid nabouwen? Volgende les: R1.3 Stap voor stap in de tijd.
-Klaarleggen: wisbordjes en stiften, werkblad R1.2 (één per leerling), exit-tickets, rekenmachine of telefoon-rekenmachine.
+Ik leg klaar: wisbordjes en stiften, werkblad R1.2 (één per leerling), exit-tickets, rekenmachine of telefoon-rekenmachine.
 -->
 
 ---
@@ -26,7 +26,7 @@ clicks: 1
 <Keuze :opties="['Een kleine kopie van een ding', 'Een nagebouwd stukje werkelijkheid met alleen wat je vraag nodig heeft', 'Een programma dat de waarheid voorspelt', 'Een tabel met metingen']" :goed="1" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit R1.1. Iedereen schrijft een letter op het wisbordje, op mijn teken tegelijk omhoog. Daarna klikken.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit R1.1. Iedereen schrijft een letter op het wisbordje. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is B. Wie A kiest, denkt aan een maquette. Wie C kiest, denkt dat een simulatie de toekomst kent: het model is zo goed als zijn aannames. Wie D kiest, verwart model met metingen: die gebruiken we vandaag juist om het model te maken.
 Vervolgvraag, mondeling: "Wat stond in de vijver bovenaan het programma?" Instellingen. Vandaag vragen we: waar komt de som zelf vandaan?
 Tweede vraag mondeling, uit D1.8, aan een leerling die ik met een naamstokje kies: "Hoe vaak draait een for-lus met range(6)?" (zes keer). Een tweede leerling herhaalt het antwoord. Ik heb dat straks nodig bij de lus met zes stappen.
@@ -45,7 +45,7 @@ De kamer is 20 graden.
 <!--
 ONTDEKKEN (0:03 tot 0:06). Een kopje thee, elke 5 minuten gemeten met een thermometer. De getallen zijn verzonnen maar realistisch.
 Iedereen schrijft een getal op het wisbordje voor 30 minuten en zegt in tweetallen hoe hij eraan komt. Ik tel niet wie gelijk heeft.
-Waarschijnlijke antwoorden: 50 (elke stap 5 graden) of 51 of 52 (de daling wordt kleiner). Vraag: "Waarom niet gewoon steeds 5 eraf?" De dalingen zijn 6, 5, 5, 5, 4: niet gelijk.
+Waarschijnlijke antwoorden: 50 (elke stap 5 graden) of 51 of 52 (de daling wordt kleiner). Ik vraag: "Waarom niet gewoon steeds 5 eraf?" De dalingen zijn 6, 5, 5, 5, 4: niet gelijk.
 Ik zeg nog niets over modellen of regels. Het antwoord op 30 minuten bewaar ik voor slide 12.
 -->
 
@@ -58,12 +58,12 @@ clicks: 4
 <Afkoeling />
 
 <!--
-ONTDEKKEN (0:06 tot 0:11). Eén klik per kolom. Elke klik eerst vragen, dan klikken.
-Klik 1: de daling per stap. 6, 5, 5, 5, 4. Vraag: "Wordt de daling groter of kleiner? Waarom zou dat zijn?" Een warmer kopje geeft meer warmte af.
-Klik 2: het verschil met de kamer, begin van de stap min 20. 60, 54, 49, 44, 39. Vraag: "Welke twee kolommen lijken op elkaar?" Daling en verschil gaan allebei omlaag.
-Klik 3: daling gedeeld door verschil. 0,10, 0,09, 0,10, 0,11, 0,10. Vraag: "Wat valt je op?" Steeds ongeveer 0,1. Metingen zijn afgerond op hele graden, dus 0,09 en 0,11 horen erbij.
-Klik 4: de gele cirkels zijn wat je krijgt als je steeds 10% van het verschil laat afgaan. De punten vallen er bijna op.
-Waarop de klas let: welke twee kolommen op elkaar lijken. Na klik 3 verklaart een leerling waarom het steeds ongeveer 0,1 is.
+ONTDEKKEN (0:06 tot 0:11). Eén klik per kolom. Bij elke klik stel ik eerst een vraag, dan klik ik.
+Bij klik 1: de daling per stap. 6, 5, 5, 5, 4. Ik vraag: "Wordt de daling groter of kleiner? Waarom zou dat zijn?" Een warmer kopje geeft meer warmte af.
+Bij klik 2: het verschil met de kamer, begin van de stap min 20. 60, 54, 49, 44, 39. Ik vraag: "Welke twee kolommen lijken op elkaar?" Daling en verschil gaan allebei omlaag.
+Bij klik 3: daling gedeeld door verschil. 0,10, 0,09, 0,10, 0,11, 0,10. Ik vraag: "Wat valt je op?" Steeds ongeveer 0,1. Metingen zijn afgerond op hele graden, dus 0,09 en 0,11 horen erbij.
+Bij klik 4: de gele cirkels zijn wat je krijgt als je steeds 10% van het verschil laat afgaan. De punten vallen er bijna op.
+De klas let hierop: welke twee kolommen op elkaar lijken. Na klik 3 verklaart een leerling waarom het steeds ongeveer 0,1 is.
 Hint voor wie vastloopt: eerst de daling, dan "waar zou die van afhangen?", dan delen.
 -->
 
@@ -72,7 +72,7 @@ layout: statement
 build: words
 ---
 
-# Per stap daalt de thee <Marker>10%</Marker> van het verschil
+# De temperatuur daalt per stap met <Marker>10%</Marker> van het verschil
 
 <!--
 BEGRIPPEN (0:11 tot 0:12). De ontdekking in één zin, uit de leerlingen zelf. "Niet de temperatuur zelf, maar het verschil met de kamer bepaalt hoeveel het daalt."
@@ -87,16 +87,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Factor berekenen uit daling en verschil
+- De factor uit daling en verschil berekenen
 - Toestand en modelregel noemen
-- Narekenen: temp na één stap
+- De temp na één stap narekenen
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). De doelen komen na de ontdekking: de klas heeft net zelf een regel uit metingen gehaald.
 Waarom dit ertoe doet: elk model in dit thema, van een epidemie tot een weermodel, begint met een regel die iemand uit metingen of uit natuurwetten heeft gehaald.
-Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
+Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Controle: doel 1 bij controle 5, doel 2 bij controle 1, 2 en 4, doel 3 bij controle 3. Alle drie staan ze in het exit-ticket.
 -->
 
@@ -109,10 +109,10 @@ clicks: 1
 <RegelDelen fase="toestand" />
 
 <!--
-UITLEG stap 1 (0:13 tot 0:15). Eén nieuw woord: toestand. Eerst de regel zonder kleur. Vraag: "Welk getal in deze regel verandert na elke stap?" Dan klikken.
+UITLEG stap 1 (0:13 tot 0:15). Eén nieuw woord: toestand. Eerst laat ik de regel zonder kleur zien. Ik vraag: "Welk getal in deze regel verandert na elke stap?" Dan klik ik.
 De temperatuur is de toestand: het getal dat je bijhoudt. In R1.1 was dat het aantal vissen.
-De regel zelf is code: temp = temp - factor * (temp - kamer). Lees hem voor als zin: "De nieuwe temperatuur is de oude temperatuur, min de factor keer het verschil met de kamer."
-Niet erbij: meer dan één toestand tegelijk (dat komt in R1.3).
+De regel zelf is code: temp = temp - factor * (temp - kamer). Ik lees hem voor als zin: "De nieuwe temperatuur is de oude temperatuur, min de factor keer het verschil met de kamer."
+Dat doe ik hier niet: meer dan één toestand tegelijk (dat komt in R1.3).
 -->
 
 ---
@@ -125,8 +125,8 @@ clicks: 2
 
 <!--
 UITLEG stap 2 (0:15 tot 0:17). Eén nieuw woord: modelregel. Let op: het woord "regel" betekent bij code een regel in je programma. Hier bedoel ik de regel van het model; die staat toevallig in één regel code.
-Klik 1: factor en kamer zijn vast: instellingen, bekend uit R1.1. Zeg: "Dit zijn de getallen die je kunt kiezen."
-Klik 2: de hele regel is de modelregel: hoe de toestand in één stap van oud naar nieuw gaat.
+Bij klik 1: factor en kamer zijn vast: instellingen, bekend uit R1.1. Ik zeg: "Dit zijn de getallen die je kunt kiezen."
+Bij klik 2: de hele regel is de modelregel: hoe de toestand in één stap van oud naar nieuw gaat.
 Ik zeg erbij: toestand, instellingen en modelregel samen zijn het model van de thee. Meer heeft dit model niet.
 -->
 
@@ -136,15 +136,15 @@ clicks: 1
 
 # Kopje van 40 graden. Hoeveel daalt het per stap?
 
-Kamer 20 graden, factor 0,1.
+De kamer is 20 graden en de factor is 0,1.
 
 <Keuze :opties="['0,1', '4', '2', '20']" :goed="2" />
 
 <!--
-CONTROLE 1 (0:17 tot 0:19). Doel 2. Wisbordjes, tegelijk omhoog.
+CONTROLE 1 (0:17 tot 0:19). Doel 2. Alle wisbordjes gaan tegelijk omhoog.
 Goed is C: de daling is factor keer het verschil, 0,1 keer (40 min 20) is 2. Het nieuwe getal is dan 38.
 Wie A kiest, geeft alleen de factor. Wie B kiest, rekent 10% van 40: de factor hoort bij het verschil met de kamer, niet bij de temperatuur. Wie D kiest, geeft het verschil zelf.
-Minder dan 80% goed: slide 8, de regel nog een keer als zin, en één voorbeeld op het bord met een kopje van 30 graden (daling 1).
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 8, zeg ik de regel nog een keer als zin en reken ik één voorbeeld op het bord uit met een kopje van 30 graden (daling 1).
 -->
 
 ---
@@ -156,9 +156,9 @@ clicks: 1
 <Keuze :opties="['De factor wordt groter', 'De kamer wordt kouder', 'De modelregel wordt een andere som', 'De begintemperatuur wordt lager']" :goed="0" />
 
 <!--
-CONTROLE 2 (0:19 tot 0:20). Doel 2. Wisbordjes, tegelijk omhoog, daarna klikken.
+CONTROLE 2 (0:19 tot 0:20). Doel 2. Alle wisbordjes gaan tegelijk omhoog, daarna klik ik.
 Goed is A: dezelfde modelregel, een andere instelling. De dunne mok geeft warmte sneller af, dus een grotere factor.
-Wie B kiest, verwart de kamer met de mok. Wie C kiest, past het model aan in plaats van de instelling: R1.1, controle 2. Wie D kiest, past het begin aan, dat verandert de snelheid niet.
+Wie B kiest, verwart de kamer met de mok. Wie C kiest, past het model aan in plaats van de instelling: R1.1, controle 2. Wie D kiest, past het begin aan, maar dat verandert de snelheid niet.
 Daarna op slide 11 zien we het effect.
 -->
 
@@ -169,12 +169,12 @@ Daarna op slide 11 zien we het effect.
 <ModelLijn />
 
 <!--
-UITLEG stap 3 (0:20 tot 0:22). Bedien deze slide in het venster dat de klas ziet. Eerst voorspellen, dan klikken.
-De punten zijn dertien metingen tot 60 minuten, de gele lijn is het model. Begin op 0,1: de lijn gaat vrijwel door alle punten. Na 60 minuten 37 graden, gemeten ook 37.
-Waarop de klas let: of de gele lijn door de punten gaat. Een leerling verklaart waarom de lijn bij 0,2 te snel zakt.
-Klik 0,2: de dunne mok. De lijn zakt veel te snel (24 graden na een uur). Klik 0,05: te langzaam (52 graden).
-Vraag: "Welke factor past?" 0,1. Bij 35 minuten is de meting 48 en het model 49: of dat goed genoeg is, onderzoeken we later in dit thema, niet vandaag.
-Zeg: "De factor kun je dus aflezen uit metingen. Dat deden we net met de kolom daling gedeeld door verschil."
+UITLEG stap 3 (0:20 tot 0:22). Ik bedien deze slide in het venster dat de klas ziet. Eerst voorspelt de klas, dan klik ik.
+De punten zijn dertien metingen tot 60 minuten, de gele lijn is het model. Ik begin op 0,1: de lijn gaat vrijwel door alle punten. Na 60 minuten 37 graden, gemeten ook 37.
+De klas let hierop: of de gele lijn door de punten gaat. Een leerling verklaart waarom de lijn bij 0,2 te snel zakt.
+Ik klik op 0,2: de dunne mok. De lijn zakt veel te snel (24 graden na een uur). Dan klik ik op 0,05: de lijn zakt te langzaam (52 graden).
+Ik vraag: "Welke factor past?" 0,1. Bij 35 minuten is de meting 48 en het model 49: of dat goed genoeg is, onderzoeken we later in dit thema, niet vandaag.
+Ik zeg: "De factor kun je dus aflezen uit metingen. Dat deden we net met de kolom daling gedeeld door verschil."
 -->
 
 ---
@@ -215,11 +215,11 @@ const stappen = [
 </script>
 
 <!--
-UITLEG stap 4 (0:22 tot 0:26). Doel 3. Eén klik per denkstap; ik zeg de zin op de slide hardop. Ik loop de code regel voor regel na en zeg de waarden hardop. Haakt iemand af, dan laat ik de tabel van slide 4 terugkomen en ga ik een klik terug.
-Klik 1 tot 3: de toestand en de twee instellingen, drie vakjes. Klik 4: de lus, stap 1. Klik 5: de modelregel, dezelfde zin als net. Klik 6: de uitvoer, 5 minuten en 74 graden.
-Klik 7: tweede stap, 68,6 in het geheugen. Klik 8: de rest in één keer. Het geheugen toont 51.89: Python bewaart meer cijfers.
-Terug naar slide 3: "Wie had 52 voorspeld?" De meting zegt 52. Het model komt bij elke meting tot en met 30 minuten op dezelfde hele graden uit.
-Bewust niet: de stapgrootte veranderen (R1.3), het afrondverschil van kommagetallen uitleggen (C4.3: 0.1 is niet precies in bits; round() ruimt de uitvoer op).
+UITLEG stap 4 (0:22 tot 0:26). Doel 3. Eén klik per denkstap; ik zeg de zin op de slide hardop. Ik loop de code regel voor regel na en zeg de waarden hardop. Haakt iemand af, dan laat ik de tabel van slide 4 weer zien en ga ik een klik terug.
+Bij klik 1 tot 3: de toestand en de twee instellingen, drie vakjes. Bij klik 4: de lus, stap 1. Bij klik 5: de modelregel, dezelfde zin als net. Bij klik 6: de uitvoer, 5 minuten en 74 graden.
+Bij klik 7: tweede stap, 68,6 in het geheugen. Bij klik 8: de rest in één keer. Het geheugen toont 51.89: Python bewaart meer cijfers.
+Dan ga ik terug naar slide 3 en vraag ik: "Wie had 52 voorspeld?" De meting is 52. Het model komt bij elke meting tot en met 30 minuten op dezelfde hele graden uit.
+Dat doe ik bewust niet: de stapgrootte veranderen (R1.3), het afrondverschil van kommagetallen uitleggen (C4.3: 0.1 is niet precies in bits; round() ruimt de uitvoer op).
 -->
 
 ---
@@ -233,9 +233,9 @@ clicks: 1
 <Keuze :opties="['30', '40', '50', '20']" :goed="1" />
 
 <!--
-CONTROLE 3 (0:26 tot 0:27). Doel 3. Wisbordjes, tegelijk omhoog. Alleen de regel temp = temp - factor * (temp - kamer).
+CONTROLE 3 (0:26 tot 0:27). Doel 3. Alle wisbordjes gaan tegelijk omhoog. Het gaat alleen om de regel temp = temp - factor * (temp - kamer).
 Goed is B: 60 min 0,5 keer 40 is 40. Wie A kiest, deelt 60 door 2: de factor hoort bij het verschil, niet bij de temperatuur. Wie C kiest, trekt 0,5 keer 20 af in plaats van 0,5 keer 40: het verschil is 60 min 20, niet 20. Wie D kiest, geeft de daling (20) in plaats van het nieuwe getal.
-Minder dan 80% goed: de som in drie stappen op het bord: verschil, daling, nieuw getal.
+Heeft minder dan 80% het goed, dan reken ik de som in drie stappen op het bord uit: verschil, daling, nieuw getal.
 -->
 
 ---
@@ -249,11 +249,11 @@ Welke modelregel past?
 <Keuze :opties="['water = water - 0.1', 'water = 0.1 * water', 'water = water - 10', 'water = water - 0.1 * water']" :goed="3" />
 
 <!--
-CONTROLE 4 (0:27 tot 0:29). Doel 2. Wisbordjes, tegelijk omhoog. Nieuw verschijnsel, dezelfde bouw: de daling hangt af van de toestand zelf (er is geen kamer).
+CONTROLE 4 (0:27 tot 0:29). Doel 2. Alle wisbordjes gaan tegelijk omhoog. Nieuw verschijnsel, dezelfde bouw: de daling hangt af van de toestand zelf (er is geen kamer).
 Goed is D: elke minuut gaat 10% van wat erin zit weg. De toestand is het water.
 Wie A kiest, trekt 0,1 liter af: een vaste hoeveelheid, niet 10%. Wie B kiest, houdt alleen 10% over: dan is 90% weg. Wie C kiest, trekt 10 liter af, ook een vaste hoeveelheid.
-Vraag erbij: "Wat is hier de toestand, wat is de instelling?" Het water, en de 0,1.
-Minder dan 80% goed: terug naar slide 8; schrijf de zin "nieuw is oud min 10% van oud" en vul de code in.
+Ik vraag erbij: "Wat is hier de toestand, wat is de instelling?" Het water, en de 0,1.
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 8, schrijf ik de zin "nieuw is oud min 10% van oud" op en vul ik de code in.
 -->
 
 ---
@@ -272,26 +272,26 @@ Begin 70 graden, kamer 20 graden. Gemeten: 70, 60, 52, 46, 41.
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:29 tot 0:34). Doel 1. Werkblad opdracht 1: de tabel invullen.
-Ik doe: stap 1. "70 naar 60: daling 10. Verschil met de kamer vóór de stap: 70 min 20 is 50. 10 gedeeld door 50 is 0,20." Klik 1.
-Wij doen: stap 2 in tweetallen. 60 naar 52: daling 8, verschil 40, dat is 0,20. Klik 2.
-Jij doet: stap 3 alleen. 52 naar 46: daling 6, verschil 32. Getal op het wisbordje, tegelijk omhoog (6 : 32 = 0,1875, afgerond 0,19). Klik 3. Alles tussen 0,18 en 0,20 is goed.
+Ik doe: stap 1. "70 naar 60: daling 10. Verschil met de kamer vóór de stap: 70 min 20 is 50. 10 gedeeld door 50 is 0,20." Dan klik ik (klik 1).
+Wij doen: stap 2 in tweetallen. 60 naar 52: daling 8, verschil 40, dat is 0,20. Bij klik 2.
+Jij doet: stap 3 alleen. 52 naar 46: daling 6, verschil 32. Iedereen zet het getal op het wisbordje en houdt het tegelijk omhoog (6 : 32 = 0,1875, afgerond 0,19). Bij klik 3. Alles tussen 0,18 en 0,20 is goed.
 Conclusie: de factor is ongeveer 0,2.
-Fouten: 0,13 of 0,12 (het verschil na de stap gebruikt: 46 min 20 is 26 is 0,23, of 52 in plaats van 32), 6 (niet gedeeld). Vraag: "Welk verschil: vóór of na de stap?" Vóór.
-Minder dan 80% goed: stap 3 klassikaal met de tabelkolommen van slide 4.
+Veelgemaakte fouten: 0,13 of 0,12 (de leerling gebruikt het verschil na de stap: 46 min 20 is 26, dus 0,23; of 52 in plaats van 32), 6 (niet gedeeld). Ik vraag: "Welk verschil: vóór of na de stap?" Vóór.
+Heeft minder dan 80% het goed, dan doe ik stap 3 klassikaal met de tabelkolommen van slide 4.
 -->
 
 ---
 
-# Nu jij: werk alleen verder op het werkblad
+# Werk nu zelf verder op het werkblad
 
 - Havo: 2a tot 2c, 3a tot 3c
 - Vwo: 2a tot 2d
-- Eerste twee minuten: geen hulp
+- De eerste twee minuten geen hulp
 - Vast? Hulpkaart, dan buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Eerst opdracht 1 afmaken. Klaar? Opdracht 6. Thuis: opdracht 5.
+Maak eerst opdracht 1 af. Klaar? Dan opdracht 6. Thuis maak je opdracht 5.
 
 </div>
 
@@ -300,13 +300,13 @@ Eerst opdracht 1 afmaken. Klaar? Opdracht 6. Thuis: opdracht 5.
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:44). Begin pas als controle 5 voor ongeveer 80% goed ging; anders maak ik eerst opdracht 1 af en doe ik 2a klassikaal.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 5 doe je thuis) en klaar (opdracht 6).
-Wie bij controle 5 onder de balk bleef, werkt eerst met mij aan opdracht 1. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?". Alles in de les kan op papier met een rekenmachine; opdracht 5 (Python) is huiswerk, net als opdracht 3d, en voor vwo 3 en 4.
-Klaar? Opdracht 6.
+Wie bij controle 5 onder de 80% bleef, werkt eerst met mij aan opdracht 1. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?". Alles in de les kan op papier met een rekenmachine; opdracht 5 (Python) is huiswerk, net als opdracht 3d, en voor vwo 3 en 4.
+Wie klaar is, doet opdracht 6.
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Daling 3, verschil 30. Wat is de factor?
 2. Noem de toestand en de modelregel van de thee
@@ -314,7 +314,7 @@ Klaar? Opdracht 6.
 4. Wat snap je nog niet helemaal?
 
 <!--
-EXIT-TICKET (0:44 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:44 tot 0:49). Ze schrijven het op een briefje met hun naam en leveren dat bij de deur in.
 Antwoorden: 1. 3 : 30 = 0,1. 2. Toestand: de temperatuur van de thee. Modelregel: nieuwe temperatuur is oude temperatuur min factor keer verschil met de kamer. 3. 50 min 0,2 keer 30 is 44.
 Doel 1 is vraag 1, doel 2 vraag 2, doel 3 vraag 3. Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 1, dan reken ik aan het begin van R1.3 eerst een factor op het bord voor.
 -->

@@ -102,7 +102,7 @@ Vijf controlemomenten. Elk moment: iedereen antwoordt tegelijk op een wisbordje,
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Ouders willen een bericht als hun kind te laat is. Welke waarde zit erachter? | B (zorg, zoals op slide 7) | 1 | Slide 7 opnieuw: bij elke rij vragen "wat wil deze persoon, en waarom?" |
 | 2 | 10 | Welke zin is een argument tegen de gezichtsdeur? | D (een gelekt gezicht kun je niet vervangen) | 2 | Slide 9, klik 4: bewering plus reden. Vraag bij A tot C: "Waarom?" |
-| 3 | 12 | Een pasje kan ook. Welke vraag stelt dat? | A (kan het minder ingrijpend?) | 2 | Slide 11 opnieuw, met het pasje als voorbeeld |
+| 3 | 12 | Een pasje kan ook. Welke vraag hoort daarbij? | A (kan het minder ingrijpend?) | 2 | Slide 11 opnieuw, met het pasje als voorbeeld |
 | 4 | 14 | "Het mag niet, want je hebt recht op je gezicht." Welke lens? | B (plichten en rechten) | 3 | Slide 13: bij elke lens één voorbeeldzin voorlezen en laten raden |
 | 5 | 15 | Eén voorwaarde voor de locatie-app op het wisbordje | zie hieronder | 2 | Opdracht 3c klassikaal |
 

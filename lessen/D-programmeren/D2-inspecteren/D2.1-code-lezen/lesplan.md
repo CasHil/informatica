@@ -78,7 +78,7 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 
 1. Slide 4, ronde 1. Een programma van acht regels. Twintig seconden, één getal op het wisbordje. Ik turf de antwoorden op het bord en zeg niet wat goed is. De meeste leerlingen schrijven 9: ze herkennen "het grootste zoeken" uit D1.14.
 2. Slide 4, ronde 2 (na de klik). In tweetallen op het werkblad, opdracht Ontdekken b: speel de computer, regel voor regel, met de tabel. Drie minuten. Daarna weer bordjes omhoog; ik turf naast de eerste rij. Nu staat er bij de meesten 10.
-3. Mijn vraag: "Zelfde programma, twee antwoorden. Wat deed je de tweede keer anders?"
+3. Mijn vraag: "Hetzelfde programma, twee antwoorden. Wat deed je de tweede keer anders?"
 4. Slide 5: ik klik de tabel na, de klas zegt elke regel voor voordat ik klik. De klas let op de kolom `t` en op welke tak draait, `if` of `else`. Bij klik 4 (ronde 3) stop ik: "Welke regel draait er nu?" Daar draait de `else`, en daar kwam de 9 vandaan.
 5. Een leerling verklaart in eigen woorden wat er misging. Daarna pas slide 6 met de zin "Lees wat er staat, niet wat je verwacht".
 

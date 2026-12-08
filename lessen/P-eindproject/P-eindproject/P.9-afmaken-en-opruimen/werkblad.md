@@ -120,7 +120,7 @@ Maak het opruimen en de README af en werk de bevroren lijst bij (havo ongeveer 1
 
 ## Voor P.10: testers
 
-Volgende les testen echte gebruikers jullie product. Schrijf op wie komt en wanneer (de echte gebruiker als dat kan):
+In de volgende les testen echte gebruikers jullie product. Schrijf op wie komt en wanneer (de echte gebruiker als dat kan):
 
 | Naam | Wanneer | Bij de doelgroep? |
 | --- | --- | --- |

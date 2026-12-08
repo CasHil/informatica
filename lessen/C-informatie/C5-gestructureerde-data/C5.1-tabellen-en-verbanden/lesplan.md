@@ -82,7 +82,7 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 3. Slide 6 (1 minuut): dezelfde school in drie lijsten. Sam en Wiskunde staan nog maar één keer. Vraag in tweetallen: "Hoe weet je dan welk cijfer bij wie hoort?" Leerlingen komen op het nummer.
 4. Slide 7 (1 minuut): een leerling zegt de ontdekking in eigen woorden: een nummer wijst naar de juiste rij.
 
-**Demo's (slide 5 en 6).** De klas let op de regels die oplichten en op wat daarin steeds hetzelfde is. Op slide 6 voorspelt ze eerst hoe je het cijfer bij de leerling vindt en kijkt dan. Een leerling verklaart waarom een vergeten regel de lijst laat tegenspreken (slide 5) en waarom twee aanpassingen genoeg zijn (slide 6).
+**Demo's (slide 5 en 6).** De klas let op de regels die oplichten en op wat daarin steeds hetzelfde is. Op slide 6 voorspelt ze eerst hoe je het cijfer bij de leerling vindt en kijkt dan. Een leerling verklaart waarom een vergeten regel de lijst onjuist maakt (slide 5) en waarom twee aanpassingen genoeg zijn (slide 6).
 
 **Verbinding:** op slide 9 zet ik de tabel naast de lijst van dictionaries uit D1.17 (van weergave naar weergave: een rij is een dictionary, een kolom is een sleutel), en op slide 11 de primaire sleutel naast de sleutel die voor elk ding anders moet zijn uit C3.2 (de vorige les in dit domein).
 

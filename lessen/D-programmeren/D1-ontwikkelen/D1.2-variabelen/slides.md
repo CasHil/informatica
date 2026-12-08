@@ -32,7 +32,7 @@ print("Hoi", "Sam")
 <Keuze :opties="['Hoi Sam', 'HoiSam', 'Hoi Sam<br>Doei', '&quot;Hoi&quot; &quot;Sam&quot;']" :goed="0" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.1. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.1. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed: A. De komma geeft een spatie, de regel met het hekje wordt overgeslagen.
 B: de spatie van de komma vergeten. C: het hekje vergeten. D: aanhalingstekens meegeprint.
 Vervolgvraag mondeling: "Wat moet ik veranderen als het programma Noor moet groeten?" (de tekst in de code). Dat heb ik straks nodig: een waarde die vast in de code staat.
@@ -63,7 +63,7 @@ Wie A kiest, leest leeftijd als tekst. Dat is logisch na vorige les en komt teru
 clicks: 1
 ---
 
-# En nu? De naam score krijgt twee keer iets
+# En nu? De naam score krijgt twee keer een waarde
 
 ```python
 score = 10
@@ -179,7 +179,7 @@ print(a, b)`
 const stappenB = [
   { regel: 1, vars: { a: 5 }, zeg: 'Vakje a, daar gaat 5 in.' },
   { regel: 2, vars: { b: 5 }, zeg: 'Eerst rechts: wat zit er in a? 5. Dan links: die 5 gaat in een nieuw vakje b.' },
-  { regel: 3, vars: { a: 7 }, zeg: 'In vakje a gaat 7. Vakje b merkt daar niets van.' },
+  { regel: 3, vars: { a: 7 }, zeg: 'In vakje a gaat 7. Vakje b blijft 5.' },
   { regel: 4, uit: '7 5', zeg: 'Ik kijk in a en in b en laat beide waarden zien.' },
 ]
 </script>
@@ -242,7 +242,7 @@ const stappenC = [
 
 <!--
 UITLEG stap 3 en VOORDOEN (0:20 tot 0:23). Eén nieuw idee: = is geen "is gelijk aan" zoals bij wiskunde, maar een opdracht: "wordt".
-Voor klik 2: "Bij wiskunde is dit onzin: een getal is nooit gelijk aan zichzelf plus 1. Is dit dan een fout?" Laat stemmen met de hand.
+Voor klik 2: "Bij wiskunde is dit onzin: een getal is nooit gelijk aan zichzelf plus 1. Is dit dan een fout?" Ik laat de klas stemmen met een hand omhoog.
 Klik 2: "Ik lees het teken = als wordt: punten wordt punten plus 1. Dezelfde volgorde als altijd. Eerst rechts: ik kijk in het vakje punten, daar zit 10. 10 plus 1 is 11. Dan pas links: 11 gaat in het vakje punten. De 10 is weg."
 Klik 3: "print laat 11 zien."
 Vanaf nu zeggen we in de klas hardop "wordt" als we een = zien.
@@ -388,9 +388,9 @@ Opdracht 6 (eigen programma op de computer) is huiswerk voor wie er in de les ni
 <!--
 NABESPREKEN, wisselpuzzel (0:43 tot 0:46). Bedien deze slide in het venster dat de klas ziet. Vwo heeft de puzzel in opdracht 5 gehad, havo ziet hem nu voor het eerst.
 "a moet 8 worden en b moet 3 worden. Ik mag alleen regels gebruiken van de vorm naam = naam. Wat is de eerste regel?"
-De klas zegt bijna altijd a = b. Voor ik klik: "Wat zit er daarna in a? En waar is de 3 dan?" Klikken: de 3 staat in geen enkel vakje meer.
+De klas zegt bijna altijd a = b. Voordat ik klik: "Wat zit er daarna in a? En waar is de 3 dan?" Klikken: de 3 staat in geen enkel vakje meer.
 "Stap terug. Hoe redden we de 3 voordat we hem overschrijven?" Een vwo-leerling mag het zeggen: eerst in een derde vakje bewaren (hulp = a, a = b, b = hulp).
-Voor het afspelen voorspelt de klas wat er na a = b in a en b zit. Ik zeg waar ze op let: waar de 3 blijft. Een leerling verklaart waarom de 3 verdwijnt.
+Voor het afspelen voorspelt de klas wat er na a = b in a en b zit. Ik zeg waarop de klas let: waar de 3 blijft. Een leerling verklaart waarom de 3 verdwijnt.
 Slotzin: "In een vakje past één waarde. Wie iets nieuws in een vakje stopt, is het oude kwijt."
 -->
 

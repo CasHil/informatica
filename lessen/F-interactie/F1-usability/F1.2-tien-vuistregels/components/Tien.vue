@@ -24,19 +24,19 @@ interface Regel { nr: number; naam: string; regel: string; probleem: string; sce
 const alle: Record<string, Regel[]> = {
   deur: [
     { nr: 2, naam: 'Spreek de taal van de gebruiker', regel: 'Gebruik woorden, beelden en gewoontes die de gebruiker kent. Een staaf als handvat zegt: trek.', probleem: 'Het handvat zegt trekken. Het moet duwen.', scene: [{ t: 'deur' }] },
-    { nr: 8, naam: 'Houd het eenvoudig', regel: 'Elk extra bord, knop of regel concurreert met wat belangrijk is. Laat weg wat niet nodig is.', probleem: 'Vier stickers. Je ziet "duwen" niet.', scene: [{ t: 'deur', stickers: ['Camera', 'Rookvrij', 'Open ma tot vr', 'Fietsen niet hier', 'duwen'] }] },
+    { nr: 8, naam: 'Houd het eenvoudig', regel: 'Elk extra bord, knop of regel leidt af van wat belangrijk is. Laat weg wat niet nodig is.', probleem: 'Vier stickers. Je ziet "duwen" niet.', scene: [{ t: 'deur', stickers: ['Camera', 'Rookvrij', 'Open ma tot vr', 'Fietsen niet hier', 'duwen'] }] },
   ],
   formulier: [
-    { nr: 1, naam: 'Laat zien wat er gebeurt', regel: 'Vertel steeds waar je aan toe bent, binnen een paar seconden.', probleem: 'Je tikt op Verzenden. Drie seconden niets.', scene: [{ t: 'knop', x: 'Verzenden' }, { t: 'tekst', x: '(niets verandert)' }] },
+    { nr: 1, naam: 'Laat zien wat er gebeurt', regel: 'Laat binnen een paar seconden zien wat er gebeurt.', probleem: 'Je tikt op Verzenden. Drie seconden niets.', scene: [{ t: 'knop', x: 'Verzenden' }, { t: 'tekst', x: '(niets verandert)' }] },
     { nr: 3, naam: 'Laat de gebruiker de baas zijn', regel: 'Wie per ongeluk iets doet, moet eruit kunnen: ongedaan maken, terug, annuleren.', probleem: 'Wissen wist alles. Terug kan niet.', scene: [{ t: 'veld', l: 'Naam', w: 'Yara' }, { t: 'veld', l: 'Klas', w: '4B' }, { t: 'knop', x: 'Wissen' }] },
     { nr: 5, naam: 'Voorkom fouten', regel: 'Maak een fout onmogelijk, of vraag eerst om bevestiging. Beter dan een melding achteraf.', probleem: 'Elke datum mag. Maar alleen dd/mm/jjjj werkt.', scene: [{ t: 'veld', l: 'Geboortedatum', w: '3 mei 2010' }, { t: 'tekst', x: 'Het formulier laat dit toe' }] },
     { nr: 9, naam: 'Help bij fouten', regel: 'Zeg in gewone taal wat er mis is en wat de gebruiker kan doen.', probleem: '"Fout 17". Wat nu?', scene: [{ t: 'tekst', x: 'Fout 17', groot: true }] },
   ],
   pictogrammen: [
     { nr: 4, naam: 'Doe overal hetzelfde', regel: 'Wat er hetzelfde uitziet, doet hetzelfde. Volg de gewoontes van andere apps.', probleem: 'Twee gelijke kruisjes doen iets anders.', scene: [{ t: 'icoon', id: 'kruisA', n: 'sluit' }, { t: 'icoon', id: 'kruisB', n: 'verwijdert' }] },
-    { nr: 6, naam: 'Laat herkennen, niet onthouden', regel: 'Laat zien wat kan. Vraag niet om te onthouden wat een pictogram deed.', probleem: 'Zes pictogrammen zonder naam. Welke was delen?', scene: [{ t: 'icoon', id: 'delen' }, { t: 'icoon', id: 'prullenbak' }, { t: 'icoon', id: 'kruisA' }, { t: 'icoon', id: 'kruisB' }, { t: 'icoon', id: 'menu' }, { t: 'icoon', id: 'hulp' }] },
-    { nr: 7, naam: 'Wees snel voor experts', regel: 'Beginners nemen de lange weg. Ervaren gebruikers hebben een snelle: sneltoets, snelkoppeling.', probleem: 'Kopie maken: elke keer vier tikken.', scene: [{ t: 'tekst', x: 'menu, Extra, Opties, Kopie maken', groot: true }] },
-    { nr: 10, naam: 'Geef hulp waar het nodig is', regel: 'Liefst heb je geen hulp nodig. Zo wel: kort, doorzoekbaar, bij de taak.', probleem: 'Hulp is een pdf van 212 pagina’s.', scene: [{ t: 'icoon', id: 'hulp' }, { t: 'tekst', x: 'Handleiding.pdf, 212 pagina’s' }] },
+    { nr: 6, naam: 'Laat herkennen, niet onthouden', regel: 'Laat zien wat kan. Laat niemand onthouden wat een pictogram doet.', probleem: 'Zes pictogrammen zonder naam. Welke was delen?', scene: [{ t: 'icoon', id: 'delen' }, { t: 'icoon', id: 'prullenbak' }, { t: 'icoon', id: 'kruisA' }, { t: 'icoon', id: 'kruisB' }, { t: 'icoon', id: 'menu' }, { t: 'icoon', id: 'hulp' }] },
+    { nr: 7, naam: 'Wees snel voor experts', regel: 'Beginners nemen de lange weg. Ervaren gebruikers willen een snelle weg: sneltoets, snelkoppeling.', probleem: 'Kopie maken: elke keer vier tikken.', scene: [{ t: 'tekst', x: 'menu, Extra, Opties, Kopie maken', groot: true }] },
+    { nr: 10, naam: 'Geef hulp waar het nodig is', regel: 'Liefst is hulp niet nodig. Is ze wel nodig, dan kort, doorzoekbaar en bij de taak.', probleem: 'Hulp is een pdf van 212 pagina’s.', scene: [{ t: 'icoon', id: 'hulp' }, { t: 'tekst', x: 'Handleiding.pdf, 212 pagina’s' }] },
   ],
 }
 

@@ -27,10 +27,10 @@ clicks: 1
 <Keuze :opties="['Het probleem', 'Een klasse', 'Een lus', 'Een lijst']" :goed="0" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit J2.1. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit J2.1. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Pas daarna klik ik.
 Goed: A. Een keuze zonder het probleem is een gok: de zin zegt niet waar het probleem om vraagt (J2.1: "Je kiest op grond van het probleem").
 Wie B, C of D kiest, zoekt een stuk code. De vraag gaat over de redenering: ook al staat er een klasse of een lus in, het probleem blijft ontbreken.
-Vervolgvraag: "Wat is er nog meer zwak aan deze zin?" "Sneller": zonder meting, en zonder reden. Ophalen van J2.1: zwak argument.
+Vervolgvraag: "Wat is er nog meer zwak aan deze zin?" "Sneller": zonder meting, en zonder reden. Dat is het zwakke argument uit J2.1.
 Tweede vraag, mondeling, uit D2.3: de functie gemiddelde uit J2.2 krijgt een lege lijst. Wat gebeurt er? Goed: ZeroDivisionError, want len is 0. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Dit is het randgeval dat straks in de tests hoort.
 Was bij het exit-ticket van J2.2 vraag 3 minder dan 80% goed? Dan laat ik hierna een vergelijking met reden uit de antwoorden van J2.2 zien.
 Brugzin: "Vandaag begint jouw eindopdracht. Het gaat vooral om dit: een keuze kunnen verdedigen."
@@ -46,12 +46,12 @@ clicks: 5
 
 <!--
 ONTDEKKEN (0:03 tot 0:11). Eerst kiezen, dan kijken. Klik 0: twee verantwoordingen van hetzelfde programma (metingen van een weerstation).
-Stap 1 (0:03 tot 0:06). De klas leest. Tweetallen: "Welke is beter en waarom?" Eén minuut, schrijf het waarom in vier woorden. Dan handen: Sam of Noor?
+Stap 1 (0:03 tot 0:06). De klas leest. Tweetallen: "Welke is beter en waarom?" Eén minuut, en ze schrijven het waarom in vier woorden op. Dan handen: Sam of Noor?
 Stap 2 (0:06 tot 0:10). Ik vraag: "Wat heeft Noor wat Sam niet heeft?" Leerlingen noemen dingen. Pas daarna de klikken: per klik één rij, de klas voorspelt vooraf ✓ of ✗.
 Rij 1: probleem. Rij 2: twee criteria met reden (Sam noemt "nieuwer en sneller": zwak argument uit J2.1). Rij 3: nadeel. Rij 4: alternatief. Rij 5: bewijs ("ik heb het getest" is een bewering; "zes tests, alle groen" is een bewijs).
 Stap 3 (0:10 tot 0:11). Een leerling vat samen: wat moet jouw verantwoording hebben? Ik schrijf de vijf woorden op het bord. Pas daarna slide 4.
 Beide programma's werken even goed. Het verschil zit alleen in de verantwoording. Dat is de les van deze eindopdracht.
-Zeg waarop de klas let: welke van de vijf dingen staat in de tekst. Een leerling verklaart waarom Noors rij een vinkje krijgt.
+Ik zeg waarop de klas let: welke van de vijf dingen staat in de tekst. Een leerling verklaart waarom Noors rij een vinkje krijgt.
 -->
 
 ---
@@ -83,7 +83,7 @@ clicks: 3
 <!--
 DOELEN (0:11 tot 0:12). De doelen komen na de ontdekking: de klas heeft zelf de vijf dingen gevonden. Per doel een werkwoord en hoe je het laat zien: kiezen (analyseren), uitleggen (begrijpen), opstellen (creëren).
 Waarom dit ertoe doet: je werkt nu thuis aan een groot stuk werk, zonder dat ik naast je zit. Wie een plan en een beoordeling heeft, weet elke avond wat de volgende stap is.
-Koppel: doel 1 hoort bij controle 4 (drie vragen) en het exit-ticket, doel 2 bij controle 1 en 2, doel 3 bij controle 3 en het planblad.
+Ik koppel: doel 1 hoort bij controle 4 (drie vragen) en het exit-ticket, doel 2 bij controle 1 en 2, doel 3 bij controle 3 en het planblad.
 -->
 
 ---
@@ -98,8 +98,8 @@ Koppel: doel 1 hoort bij controle 4 (drie vragen) en het exit-ticket, doel 2 bij
 UITLEG stap 1 (0:12 tot 0:15). Eén nieuw idee: de opdracht heeft drie onderdelen, en één regel.
 Onderdeel 1: de kern van het programma, in het paradigma dat bij je probleem past. Onderdeel 2: één onderdeel (havo: één functie of methode; vwo: de kern) ook in een tweede paradigma, om te vergelijken. Onderdeel 3: een verantwoording van één pagina (havo) of anderhalf (vwo) met de vijf dingen.
 De regel: minstens één van de twee versies is functioneel of objectgeoriënteerd. Een programma dat alleen imperatief is, past niet bij eindterm J1.
-Het kan dat je tot de conclusie komt dat imperatief eigenlijk het best past. Dat mag, mits je het goed verdedigt en je tweede versie functioneel of objectgeoriënteerd is.
-Wijs op het werkblad: het menu met vijf problemen, elk met gegevens en eisen.
+Het kan zijn dat je concludeert dat imperatief eigenlijk het best past. Dat mag, mits je het goed verdedigt en je tweede versie functioneel of objectgeoriënteerd is.
+Ik wijs op het werkblad: het menu met vijf problemen, elk met gegevens en eisen.
 -->
 
 ---
@@ -116,8 +116,8 @@ Wijs op het werkblad: het menu met vijf problemen, elk met gegevens en eisen.
 
 <!--
 UITLEG stap 1 (vervolg). Eigen idee mag, na mijn goedkeuring; het moet op de drie vragen te beantwoorden zijn en gegevens en eisen hebben.
-Op het werkblad staat bij elk probleem de gegevens en een kern van drie of vier eisen. Wie A, B, C, D of E kiest, mag niet het paradigma uit mijn hoofd kiezen: de keuze volgt uit jouw antwoord op de drie vragen.
-Er is geen "juist" probleem bij een paradigma. Bij C en E zijn twee paradigma's verdedigbaar.
+Op het werkblad staat bij elk probleem de gegevens en een kern van drie of vier eisen. Wie A, B, C, D of E kiest, kiest niet het paradigma dat ik in gedachten heb: de keuze volgt uit jouw antwoord op de drie vragen.
+Bij een paradigma hoort niet één "juist" probleem. Bij C en E zijn twee paradigma's verdedigbaar.
 -->
 
 ---
@@ -129,10 +129,10 @@ clicks: 1
 <Keuze :opties="['Alleen een imperatief programma', 'Alleen een verslag zonder code', 'Twee versies van één onderdeel', 'Een klasse én een lus']" :goed="2" />
 
 <!--
-CONTROLE 1 (0:15 tot 0:17). Doel 2. Wisbordjes, tegelijk omhoog.
+CONTROLE 1 (0:15 tot 0:17). Doel 2. Wisbordjes gaan tegelijk omhoog.
 Goed: C. Een kern, een tweede versie van één onderdeel, en een verantwoording; minstens één van de twee versies is niet imperatief.
 Wie A kiest, bouwt geen extra paradigma: dat past niet bij eindterm J1. Wie B kiest, vergeet dat je ook moet bouwen. Wie D kiest, ziet een klasse en een lus als eis; dat kan in een oplossing zitten, maar het is geen eis.
-Minder dan 80% goed: de drie onderdelen op slide 6 nog eens voorlezen en aanwijzen op het werkblad.
+Heeft minder dan 80% het goed, dan lees ik de drie onderdelen op slide 6 nog eens voor en wijs ik ze aan op het werkblad.
 -->
 
 ---
@@ -154,7 +154,7 @@ UITLEG stap 2 (0:17 tot 0:20). Eén nieuw idee: zeven onderdelen, samen 100 punt
 Ik lees de zeven onderdelen op het werkblad in vier groepen. De afweging en de werking tellen het zwaarst (20 elk): er is geen goede verantwoording voor een programma dat niet werkt, en er is geen goed programma zonder dat je kunt zeggen waarom.
 Het cijfer is 1 + 9 × punten : 100. Alles op niveau 2 is een 7,0. Het beoordelingsmodel met de niveaus staat in de antwoorden voor mij en op het werkblad in korte vorm.
 Hoe zwaar het cijfer meetelt voor het schoolexamen, staat in het PTA van de school.
-Het gesprek (5 minuten, met twee regelvragen) hoort bij onderdeel 7: ik vraag je uit te leggen wat je hebt gebouwd. Thuiswerk blijft van jou: help om iets te begrijpen mag, code van een ander overnemen niet.
+Het gesprek (5 minuten, met twee regelvragen) hoort bij onderdeel 7: ik vraag je uit te leggen wat je hebt gebouwd. Thuiswerk blijft van jou: hulp om iets te begrijpen mag, code van een ander overnemen niet.
 -->
 
 ---
@@ -168,8 +168,8 @@ clicks: 1
 <!--
 CONTROLE 2 (0:20 tot 0:22). Doel 2. Wisbordjes.
 Goed: B. Voor niveau 2 van de afweging heb je twee criteria met reden, een echt nadeel en een alternatief nodig. Zonder nadeel blijft het bij niveau 1.
-Wie A kiest, ziet niet dat het nadeel een eis is. Wie C kiest, is te streng: een deel is er wel. Wie D kiest, haalt onderdelen door elkaar: het werkt telt bij onderdeel 3, niet bij de afweging.
-Minder dan 80% goed: onderdeel 2 op het werkblad nog eens lezen, het niveau-2-voorbeeld voorlezen.
+Wie A kiest, ziet niet dat het nadeel een eis is. Wie C kiest, is te streng: een deel is er wel. Wie D kiest, haalt onderdelen door elkaar: dat het programma werkt, telt bij onderdeel 3, niet bij de afweging.
+Heeft minder dan 80% het goed, dan lees ik onderdeel 2 op het werkblad nog eens voor, samen met het niveau-2-voorbeeld.
 -->
 
 ---
@@ -209,13 +209,13 @@ clicks: 5
 </div>
 
 <!--
-VOORDOEN (0:22 tot 0:28). Eén klik per regel. Ik denk hardop; dit is het planblad op het werkblad (zes regels), met een sportclub als voorbeeld, niet in het menu.
+VOORDOEN (0:22 tot 0:28). Bij elke klik hoort één regel. Ik denk hardop; dit is het planblad op het werkblad (zes regels), met een sportclub als voorbeeld, niet in het menu.
 Klik 1: "Eerst het probleem in één zin: een sportclub houdt leden en hun aanwezigheid bij."
 Klik 2: "Dan de drie vragen. Blijven er dingen bestaan die veranderen? Ja: elk lid heeft een aanwezigheid die groeit. Gaan gegevens door een reeks bewerkingen? Nee, niet vooral. Vaste volgorde van stappen? Nee. Eén keer ja."
 Klik 3: "Dus objectgeoriënteerd, en ik zeg erbij waarom: elk lid heeft een toestand."
-Klik 4: "Wat kost het? Meer regels vooraf. En wat is het alternatief? Een lijst van dictionaries; voor tien leden kan dat ook, maar de regels over aanwezigheid verspreiden zich. Ik schrijf beide op, want zonder nadeel heb ik hoogstens niveau 1."
+Klik 4: "Wat kost het? Meer regels vooraf. En wat is het alternatief? Een lijst van dictionaries; voor tien leden kan dat ook, maar de regels over aanwezigheid staan dan verspreid. Ik schrijf beide op, want zonder nadeel heb ik hoogstens niveau 1."
 Klik 5: "Dan de uren. Ik heb drie uur. Eerste uur de kern met tests. Tweede uur de tweede versie. Derde uur de verantwoording en de controle. Ik zet erbij wanneer ik de kern aan jou laat zien: dat is mijlpaal 2."
-Wat er niet bij komt: geen volledige oplossing van het sportclub-probleem.
+Ik geef geen volledige oplossing van het sportclub-probleem.
 -->
 
 ---
@@ -229,8 +229,8 @@ clicks: 1
 <!--
 CONTROLE 3 (0:28 tot 0:30). Doel 3. Wisbordjes.
 Goed: D. Elke fase krijgt een eigen uur, en je test als je bouwt.
-Wie A kiest, plant geen marge: bij een fout is er geen tijd. Wie B kiest, test te laat (D2.5). Wie C kiest, mist de inleverdatum.
-Minder dan 80% goed: nog één keer de plankolom van het voorbeeld, en de uren van het planblad invullen met de klas.
+Wie A kiest, plant geen marge: bij een fout is er geen tijd. Wie B kiest, test te laat (D2.5). Wie C kiest, vergeet de inleverdatum.
+Heeft minder dan 80% het goed, dan doe ik nog één keer de plankolom van het voorbeeld en vullen we de uren van het planblad samen met de klas in.
 Daarna naar het werkblad: het planblad.
 -->
 
@@ -244,10 +244,10 @@ Kies je probleem. Schrijf op:
 2. Je paradigma en één reden
 
 <!--
-BEGELEIDE INOEFENING (0:30 tot 0:37). Werkblad: planblad, regels 1 tot en met 3. Ik doe de eerste (het probleem uit het menu kiezen), wij doen de tweede (de drie vragen, klassikaal bij het gekozen probleem van één leerling), jij doet de rest alleen.
-CONTROLE 4: iedereen schrijft op het wisbordje de letter van het probleem, drie keer ja of nee, en het paradigma. Op mijn teken omhoog. Doel 1. 80% is genoeg; wie een ander paradigma kiest dan ik zou doen, hoeft niet fout te zijn: vraag naar de reden.
-Fout: een leerling die A kiest en "functioneel" noteert zonder reden: vraag "Welke van de drie vragen was ja?"
-Mijlpaal 1: ik loop langs, lees het planblad (probleem, drie vragen, keuze met reden, nadeel, alternatief, uren) en zet een paraaf. Wie J2.2 mijlpaal 3 niet haalde, komt voor mijn paraaf eerst met mij zitten: ik kijk wat hij heeft omgezet.
+BEGELEIDE INOEFENING (0:30 tot 0:37). Werkblad: planblad, regels 1 tot en met 3. Ik doe de eerste (het probleem uit het menu kiezen), we doen de tweede (de drie vragen, klassikaal bij het gekozen probleem van één leerling), jij doet de rest alleen.
+CONTROLE 4: iedereen schrijft op het wisbordje de letter van het probleem, drie keer ja of nee, en het paradigma. Op mijn teken omhoog. Doel 1. 80% is genoeg; wie een ander paradigma kiest dan ik zou kiezen, zit niet per se fout. Dan vraag ik naar de reden.
+Noteert een leerling bij A "functioneel" zonder reden, dan vraag ik: "Welke van de drie vragen was ja?"
+Mijlpaal 1: ik loop langs, lees het planblad (probleem, drie vragen, keuze met reden, nadeel, alternatief, uren) en zet een paraaf. Wie J2.2 mijlpaal 3 niet haalde, komt voordat ik de paraaf zet eerst bij mij zitten: ik kijk wat hij heeft omgezet.
 -->
 
 ---
@@ -256,7 +256,7 @@ Mijlpaal 1: ik loop langs, lees het planblad (probleem, drie vragen, keuze met r
 
 - Gegevens, eerste functie, één test
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, buur, dan ik
+- Vast? Hulpkaart, je buur, dan ik
 - Klaar? Schrijf een tweede test
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
@@ -268,9 +268,9 @@ Wat niet af is, is huiswerk.
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG (0:37 tot 0:46). Begin pas als controle 3 en 4 goed gingen. Anders eerst planblad klassikaal en dit deel inkorten.
+ZELFSTANDIG (0:37 tot 0:46). Begin pas als controle 3 en 4 goed gingen. Gaan die niet goed, dan doe ik eerst het planblad klassikaal en kort ik dit deel in.
 Ik zeg de zes punten: wat (gegevens, eerste functie of klasse, één test), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is, is huiswerk) en klaar (een tweede test).
-Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan het planblad. Ik vraag onderweg: "Hoe controleer je dat je eerste functie klopt?"
+Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan het planblad. Ik vraag onderweg: "Hoe controleer je dat je eerste functie klopt?"
 Reken drie minuten voor opstarten van computer en Python. Daarna: gegevens (de lijst), de eerste functie of klasse, één test. Wat niet af is, is huiswerk.
 Ik loop eerst langs wie bij een controle twijfelde.
 -->
@@ -283,9 +283,9 @@ Ik loop eerst langs wie bij een controle twijfelde.
 2. Welke mijlpaal levert wanneer in?
 
 <!--
-AFSLUITING (0:46 tot 0:50). Briefje, naam erop, bij de deur inleveren. 4 minuten.
+AFSLUITING (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam en leveren het in bij de deur. 4 minuten.
 Vraag 1 (doel 1 en 3): probleem, drie vragen, keuze, uren in drie zinnen. Vraag 2: de data van mijlpaal 2 en 3 (zie de inleverdata op het werkblad).
-Mijlpaal 2: de kern draait en de tests staan, digitaal ingeleverd op de afgesproken datum; ik geef binnen drie werkdagen één opmerking. Mijlpaal 3: alles ingeleverd. Mijlpaal 4: het gesprek (5 minuten) staat gepland door mij; ik zeg wanneer.
+Mijlpaal 2: de kern draait en de tests staan, digitaal ingeleverd op de afgesproken datum; ik geef binnen drie werkdagen één opmerking. Mijlpaal 3: alles ingeleverd. Mijlpaal 4: ik plan het gesprek (5 minuten) en zeg wanneer.
 Laatste woord: je mag hulp vragen om iets te begrijpen; je code en je verantwoording zijn van jou. Mocht je vastlopen: mail me met je test en wat je al hebt geprobeerd, voor de tweede inleverdatum.
 Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 1, dan bespreek ik de plannen apart met die leerlingen, voor mijlpaal 2.
 Dit is de laatste les van thema J. Geen vooruitblik op een volgende les in dit thema.

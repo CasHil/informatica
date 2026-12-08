@@ -70,7 +70,7 @@ Elke stap brengt één nieuw idee. Tussen de stappen doet de leerling iets.
 | --- | --- | --- | --- |
 | 0 | 4, 5, 6 | Er zijn veel plekken waar het mis kan gaan, en wat je wilt bepaalt waar je kijkt (zelf ontdekt) | Nog geen namen |
 | 1 | 8, 9, 10 | Alle plekken samen heten het aanvalsoppervlak; je kunt ze tellen en kleiner maken | Hoe gevaarlijk een plek is |
-| 2 | 11, 12, 13 | Een aanvaller wil een activum, om een reden (motief) | Soorten aanvallers, hackers in het nieuws |
+| 2 | 11, 12, 13 | Een aanvaller wil een activum en heeft een reden (motief) | Soorten aanvallers, hackers in het nieuws |
 | 3 | 14, 15, 16 | Een kwetsbaarheid zit in het systeem, een bedreiging is wat een aanvaller ermee kan doen | Kans en schade (N1.5) |
 
 **Ontdekken (slide 4 tot en met 6, 9 minuten).**
@@ -95,7 +95,7 @@ Ik zeg tot slide 6 niets over aanvallers of namen. Vragen die helpen: "Wie heeft
 
 | Klik | Wat ik zeg |
 | --- | --- |
-| 1 | "Eerst de buit. Wat is hier de moeite waard? De cijfers. Ze moeten kloppen en niet iedereen mag ze lezen. Ze staan in de cijferlijst." |
+| 1 | "Eerst de buit. Wat is hier waardevol? De cijfers. Ze moeten kloppen en niet iedereen mag ze lezen. Ze staan in de cijferlijst." |
 | 2 | "Wie wil dat hebben, en waarom? Een leerling die een hoger cijfer wil. Dat is mijn aanvaller, en zijn motief is een betere uitslag." |
 | 3 | "Waar is de zwakste plek? Niet het portaal zelf. Docenten gebruiken overal hetzelfde wachtwoord. Als dat uitlekt, is dat een kwetsbaarheid, ook al is het portaal prima." |
 | 4 | "Wat kan hij daar doen? Inloggen als docent en een cijfer veranderen. Dat is de bedreiging. Welke eigenschap raakt dat? Integriteit." |

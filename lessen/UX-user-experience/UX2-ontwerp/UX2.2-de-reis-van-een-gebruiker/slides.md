@@ -29,7 +29,7 @@ Uit UX2.1. Schrijf de letter op je wisbordje.
 <Keuze :opties="['Een kort verhaal over wat de persona wil doen', 'Een lijst met functies van de app', 'Een schets van het beginscherm', 'De uitslag van een test']" :goed="0" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit UX2.1. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit UX2.1. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is A. Wie B kiest, haalt het door elkaar met een lijst eisen: een scenario is een verhaal met een doel en een plek. Wie C of D kiest, springt vooruit naar het ontwerp of de test.
 Vervolgvraag, mondeling, uit UX1.2, ook alleen met wisbordje: "Welke drie soorten effect hadden we in UX1.2?" (denken, doen, voelen). Ik wacht minstens drie seconden en kies met een naamstokje. Dat heb ik straks nodig.
 Brug: "Een scenario is een verhaal. Vandaag knippen we dat verhaal in stappen en kijken we waar het misgaat."
@@ -59,7 +59,7 @@ clicks: 2
 <Reis fase="lijnen" />
 
 <!--
-ONTDEKKEN (0:07 tot 0:10). Eerst voorspellen: "Waar liggen de lijnen van de klas het dichtst bij elkaar?" Vingerstem op het bord: stap 1 tot en met 5.
+ONTDEKKEN (0:07 tot 0:10). Eerst voorspellen: "Waar liggen de lijnen van de klas het dichtst bij elkaar?" De klas stemt met een opgestoken vinger op stap 1 tot en met 5.
 Klik 1: vier verzonnen lijnen van leerlingen. Ze verschillen, ook in hoe diep ze zakken. Klik 2: de gele band om stap 3 en de zin: drie van de vier zakken het diepst bij stap 3.
 De klas let op de stap waar de lijnen zakken; een leerling verklaart waarom ze op dezelfde plek zakken.
 Vragen die helpen zonder te verklappen: "Waarom zakken bijna alle lijnen op dezelfde plek?", "Wat staat in dat stukje van het scenario?", "Wat zou Noor liever hebben?"
@@ -86,14 +86,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een scenario in vijf stappen knippen
+- Een scenario in vijf stappen verdelen
 - Het dalpunt en de oorzaak aanwijzen
 - Een ontwerpidee met effect bedenken
 
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). Eén klik per doel.
+DOELEN (0:11 tot 0:12). Ik klik per doel.
 Waarom dit ertoe doet: een ontwerper die niet weet waar de gebruiker zich slecht voelt, verbetert op de gok. De reis laat zien waar je moet beginnen, en wat je ermee wilt bereiken bij het denken, doen of voelen van de gebruiker. Dat is eindterm P1 en P2.
 Doel 1 controleer ik op slide 8, doel 2 op slide 10, doel 3 op slide 12 en in het exit-ticket.
 -->
@@ -107,13 +107,13 @@ clicks: 3
 <Reis fase="rijen" />
 
 <!--
-UITLEG STAP 1 en VOORDOEN (0:12 tot 0:16). Eén nieuw idee: een reis is het scenario in stappen, met per stap drie rijen. De namen "doet, denkt, voelt" volgen uit UX1.2. Eerst voorspellen: "Wat doet Noor bij stap 3?" Dan klikken.
+UITLEG STAP 1 en VOORDOEN (0:12 tot 0:16). Eén nieuw idee: een reis is het scenario in stappen, met per stap drie rijen. De namen "doet, denkt, voelt" volgen uit UX1.2. Eerst voorspellen: "Wat doet Noor bij stap 3?" Dan klik ik.
 Hardop denken:
 Klik 1: "Ik schrijf op wat je kunt zien, zoals een camera: ze vult het formulier in. Niet wat ze vindt."
 Klik 2: "Nu wat ze zegt in haar hoofd, in haar eigen woorden: Waarom een account? Wat is een framenummer? Dat staat hier niet voor niets, daar kijk ik straks naar."
 Klik 3: "En wat voelt ze? Dat kies ik uit wat ik zojuist las: gefrustreerd. Eén woord."
 De klas let op wat een camera ziet; een leerling verklaart waarom "gefrustreerd" niet bij Doet staat.
-Wat niet: nog geen cijfers en geen lijn. Dat komt op slide 9.
+Cijfers en een lijn doe ik nog niet. Dat komt op slide 9.
 -->
 
 ---
@@ -127,7 +127,7 @@ clicks: 1
 <!--
 CONTROLE 1 (0:16 tot 0:17). Doel 1. Wisbordjes, tegelijk omhoog.
 Goed is B: sluiten en zoeken kun je zien. Wie A kiest, schrijft het gevoel in de rij Doet (ze is geïrriteerd, dat is wat ze voelt). Wie C kiest, haalt wat je ziet en wat ze denkt door elkaar. D is geen rij maar een punt op de lijn.
-Als het tegenvalt: zeg de test "Kan een camera het zien?" Doen: ja. Denken en voelen: nee.
+Valt het tegen, dan zeg ik de test "Kan een camera het zien?" Doen: ja. Denken en voelen: nee.
 -->
 
 ---
@@ -145,7 +145,7 @@ Klik 1: "Per stap een cijfer van 1 tot 5 voor het gevoel. Gefrustreerd is 1, opg
 Klik 2: "Het laagste punt is stap 3. Het is geen verrassing: bijna alle lijnen van de klas zakten hier."
 Klik 3: "Waarom? Ik kijk in de rij Denkt van deze stap: waarom een account, wat is een framenummer. Ze snapt niet waarom het formulier dit vraagt. Dat is de oorzaak, niet het formulier zelf."
 De klas let op het laagste cijfer; een leerling verklaart waarom de oorzaak in de rij Denkt staat.
-Wat niet: nog geen oplossing. Eerst de oorzaak.
+Een oplossing bedenk ik nog niet. Eerst de oorzaak.
 -->
 
 ---
@@ -160,9 +160,9 @@ Gevoel per stap: 4, 3, 5, 2, 4.
 
 <!--
 CONTROLE 2 (0:20 tot 0:21). Doel 2. Wisbordjes, tegelijk omhoog.
-Goed is C: stap 4 heeft het laagste cijfer (2). Wie B kiest, kijkt naar het hoogste punt (5) of kiest zomaar de midden; wie A of D kiest, pakt het begin of het eind. Het laagste cijfer is het dalpunt, niet het eerste of het laatste.
+Goed is C: stap 4 heeft het laagste cijfer (2). Wie B kiest, kijkt naar het hoogste punt (5) of kiest zomaar de middelste; wie A of D kiest, pakt het begin of het eind. Het laagste cijfer is het dalpunt, niet het eerste of het laatste.
 Vervolgvraag mondeling: "Waar zoek je de oorzaak?" (in de rij Denkt van stap 4).
-Als het tegenvalt: de cijfers op het bord als lijn tekenen.
+Valt het tegen, dan teken ik de cijfers op het bord als lijn.
 -->
 
 ---
@@ -175,13 +175,13 @@ clicks: 3
 
 <!--
 UITLEG STAP 3 en VOORDOEN (0:21 tot 0:24). Eén nieuw idee: een ontwerpidee heeft een effect (denken, doen of voelen) en een meetteken dat je in een test kunt zien.
-Eerst voorspellen: "Wat zou jij veranderen? Zeg het tegen je buur." Dan klikken.
+Eerst voorspellen: "Wat zou jij veranderen? Zeg het tegen je buur." Dan klik ik.
 Hardop denken:
 Klik 1: "De oorzaak was: ze snapt niet waarom het formulier dit vraagt. Mijn idee: afspraak maken zonder account, en het framenummer niet verplicht. Eén ding, concreet genoeg om te tekenen."
 Klik 2: "Welk effect verwacht ik? Op doen: minder stappen. Op voelen: minder ergernis. Dat zijn twee van de drie soorten uit UX1.2."
 Klik 3: "Hoe zie ik in een test dat het werkt? Tel de tikken tot de bevestiging, en kijk of de tester afhaakt. Zonder meetteken is het alleen een wens."
 De klas let op welke oorzaak het idee aanpakt; een leerling verklaart welk effect het heeft.
-Wat niet: nog niet bouwen. Dat doen we vanaf UX2.3.
+Ik bouw nog niets. Dat doen we vanaf UX2.3.
 -->
 
 ---
@@ -192,12 +192,12 @@ clicks: 1
 
 Dalpunt: Noor weet niet wat een framenummer is.
 
-<Keuze :opties="['Een mooiere kleur voor het formulier', 'Een vrolijke melding na de afspraak', 'Een lange uitleg bovenaan', 'Framenummer niet verplicht, tikken tellen']" :goed="3" />
+<Keuze :opties="['Een mooiere kleur voor het formulier', 'Een vrolijke melding na de afspraak', 'Een lange uitleg bovenaan', 'Framenummer niet verplicht, en tikken tellen']" :goed="3" />
 
 <!--
 CONTROLE 3 (0:24 tot 0:25). Doel 3. Wisbordjes, tegelijk omhoog.
 Goed is D: het pakt de oorzaak aan en heeft een meetteken (aantal tikken). Wie A kiest, ontwerpt mooier maar lost de oorzaak niet op. Wie B kiest, werkt na het dalpunt, bij een stap die goed ging. Wie C kiest, zet meer tekst neer terwijl Noor al niet wilde lezen; dat is moeilijk te meten.
-Als het tegenvalt: slide 11 klik 1 tot en met 3 samen nalopen en bij A, B en C vragen: "Wat zie je in de test als dit werkt?"
+Valt het tegen, dan lopen we slide 11 klik 1 tot en met 3 samen na en vraag ik bij A, B en C: "Wat zie je in de test als dit werkt?"
 -->
 
 ---
@@ -212,10 +212,10 @@ Daan stuurt hockeykleding terug. Werkblad opdracht 1: ik doe stap 1, wij doen st
 BEGELEIDE INOEFENING en CONTROLE 4 (0:25 tot 0:32). Werkblad opdracht 1: vijf stappen van Daan (de scenariozinnen staan op het werkblad). Mijn aandeel eerst, dan loslaten.
 Ik doe (2 minuten): stap 1 op het bord. Hardop: "Doet: bekijkt de broek, hij past niet. Denkt: dit gaat te veel gedoe worden. Voelt: balen. Cijfer 2."
 Wij doen (2 minuten): stap 2. Ik vraag de klas per rij wat erin moet en schrijf op wat ik hoor.
-Jij doet (2 minuten): stap 3 alleen. Dan CONTROLE 4: write-and-show. Iedereen schrijft op het wisbordje alleen het cijfer van stap 3 en één woord voor het gevoel, en steekt op. Goed: cijfer 2 en een woord als gefrustreerd of geërgerd (hij moet zijn bestelnummer zoeken in een mail van drie weken terug).
-Foute antwoorden: een cijfer van 4 of 5 betekent dat de leerling het gevoel haalt uit wat Daan doet (hij vult maar iets in) in plaats van uit wat hij denkt. Een woord als "formulier" is geen gevoel: vraag "en hoe voelt hij dat?".
+Jij doet (2 minuten): stap 3 alleen. Dan CONTROLE 4. Iedereen schrijft op het wisbordje alleen het cijfer van stap 3 en één woord voor het gevoel, en houdt het bordje omhoog. Goed: cijfer 2 en een woord als gefrustreerd of geërgerd (hij moet zijn bestelnummer zoeken in een mail van drie weken terug).
+Foute antwoorden: een cijfer van 4 of 5 betekent dat de leerling het gevoel haalt uit wat Daan doet (hij vult maar iets in) in plaats van uit wat hij denkt. Een woord als "formulier" is geen gevoel: dan vraag ik "en hoe voelt hij dat?"
 Daarna 1 minuut: de klas vult stap 4 en 5 zelf in; het dalpunt bespreek ik klassikaal (stap 5: Daan wacht en weet niet of het gelukt is; zie antwoorden).
-80%-regel: pas door als ongeveer 80% stap 3 goed heeft.
+Ik ga pas door als ongeveer 80% stap 3 goed heeft.
 -->
 
 ---
@@ -223,7 +223,7 @@ Daarna 1 minuut: de klas vult stap 4 en 5 zelf in; het dalpunt bespreek ik klass
 # Maak de reis van jullie eigen persona
 
 - Havo: 2, 3, 4a. Vwo: ook 4b
-- Tweetal; eerste twee minuten zonder hulp
+- Tweetal, de eerste twee minuten zonder hulp
 - Vast? Hulpkaart, dan buur, dan ik
 - Klaar? Opdracht 5
 
@@ -236,7 +236,7 @@ Ik teken mijlpaal 1 af. Wat niet af is, is huiswerk.
 <Timer :minuten="13" />
 
 <!--
-ZELFSTANDIG WERKEN (0:32 tot 0:45). Alleen starten als controle 3 en 4 goed gingen; anders eerst opdracht 1 stap 4 samen en de tijd inkorten tot 10 minuten.
+ZELFSTANDIG WERKEN (0:32 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, dan doen we eerst opdracht 1 stap 4 samen en kort ik de tijd in tot 10 minuten.
 In tweetallen, met de persona en het scenario uit UX2.1 (drie tot vijf zinnen; bij minder dan vijf splitst het tweetal een zin of voegt de afloop toe). Wie ze niet heeft, gebruikt de reservekaart achterop het werkblad (Yara, een proefles bij een klimhal).
 Havo: opdracht 2, 3 en 4a in de les (stappen en tabel 6 minuten, lijn en dalpunt 3, idee 3, met 1 minuut overgang). Vwo: ook 4b, het effect en het meetteken.
 Ik zeg de zes punten: wat (de opdrachten per route), hoe (in een tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik teken mijlpaal 1 af, de rest is huiswerk) en klaar (opdracht 5). Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik langs de leerlingen die twijfelden en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Mijlpaal 1 (reis met dalpunt en ontwerpidee) teken ik af bij wie klaar is; de rest tekent af aan het begin van UX2.3.
@@ -247,9 +247,9 @@ Huiswerk: wat niet af is, plus opdracht 5. Ongeveer 15 minuten.
 
 # Exit-ticket
 
-1. Welke rij: ze klikt Terug
+1. Bij welke rij hoort: ze klikt Terug?
 2. Waar is het dalpunt?
-3. Idee bij dat dalpunt, met meetteken
+3. Bedenk een idee bij dat dalpunt, met meetteken
 4. Wat snap je nog niet?
 
 Gevoel per stap bij vraag 2: 3, 1, 4, 2, 5.
@@ -257,7 +257,7 @@ Gevoel per stap bij vraag 2: 3, 1, 4, 2, 5.
 <!--
 AFSLUITING (0:45 tot 0:49). Briefje met naam, inleveren bij de deur. Vraag 1 toetst doel 1 (Doet; ze klikt Terug is zichtbaar gedrag). Vraag 2 toetst doel 2 (de cijfers zijn 3, 1, 4, 2, 5: het laagste is 1, dus stap 2). Vraag 3 toetst doel 3: een idee dat de oorzaak aanpakt, met een getal of gedrag dat je kunt zien in een test. Vraag 4 is vrij.
 Na de les sorteer ik de briefjes op vraag 3. Noemen meer dan een kwart alleen "mooier maken", dan neem ik in UX2.3 bij de ophaalvraag extra tijd voor antwoord A en D: "Welke oorzaak lost dit op?"
-Bij het uitdelen: "Pak de kaart van Daan erbij als je vastzit."
+Bij het uitdelen zeg ik: "Pak de kaart van Daan erbij als je vastzit."
 -->
 
 ---

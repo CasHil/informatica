@@ -31,7 +31,7 @@ const klaar = computed(() => stap.value >= 8)
 const zeg = computed(() => {
   if (stap.value === 0) return 'Zeven metingen na elkaar. Links kijkt de besturing alleen naar de meting. Rechts volgt hij het diagram.'
   if (!klaar.value) return `Meting ${stap.value}: ${fmt(rijen[stap.value - 1].meting)} graden.`
-  return 'Bij 20,2 en 19,8 staan twee antwoorden. Rechts hangt het af van wat er daarvoor was.'
+  return 'Bij 20,2 en 19,8 geven de twee besturingen een ander antwoord. Rechts hangt het af van wat er daarvoor was.'
 })
 const opvallend = (i: number) => klaar.value && rijen[i].zonder !== rijen[i].met
 </script>

@@ -27,7 +27,7 @@ clicks: 1
 <Keuze :opties="['1 2 3 4 5', '0 1 2 3 4', '0 1 2 3 4 5', 'Alleen 5']" :goed="1" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.8. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.8. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is B: range begint bij 0 en de stop doet niet mee. Vijf getallen, van 0 tot en met 4.
 Wie A kiest, telt vanaf 1. Wie C kiest, laat de stop meedoen. Wie D kiest, ziet range als één getal.
 Tweede vraag mondeling, uit S.2: "Een vakje op het raster van de robot heette bijvoorbeeld C3. Waarom wijst zo'n naam precies één vakje aan?" (een letter en een nummer samen). Wie "gewoon omdat het zo heet" zegt, vraag ik wat er gebeurt als twee vakjes dezelfde naam hadden.
@@ -141,7 +141,7 @@ const stappenI = [
 <!--
 UITLEG stap 1 en VOORDOEN, hardop denken (0:12 tot 0:16). Eén nieuw idee: de index zegt hoeveel vakjes je opschuift vanaf het begin van de lijst. Het eerste element is nul stappen ver, dus index 0.
 Ik speel de computer, één klik per denkstap, de zinnen staan in het lesplan. Bij elke regel met haken dezelfde twee vragen: "Hoeveel stappen opzij?" "Wat zit daar?"
-Voor klik 2: "Welk vakje is cijfers[0]?" Voor klik 3 zegt de klas het antwoord voor. Voor klik 5: "Wat rekent de computer eerst uit?"
+Voor klik 2: "Welk vakje is cijfers[0]?" Voor klik 3 zegt de klas het antwoord hardop. Voor klik 5: "Wat rekent de computer eerst uit?"
 Na klik 5: de indexen onder de vakjes zijn 0 1 2 3 4. Dat is precies range(5) van de ophaalvraag (verbinding met D1.8). De klas let op het aantal stappen; een leerling verklaart waarom cijfers[0] het eerste element is.
 Bewust nog niet: negatieve indexen en stukken uit een lijst.
 -->
@@ -163,7 +163,7 @@ print(dieren[2])
 CONTROLE 1 (0:16 tot 0:18). Wisbordjes, tegelijk omhoog.
 Goed is B: index 2 is twee stappen vanaf het begin. kat is 0, hond is 1, vis is 2. In een lijst mag ook tekst zitten.
 Wie A kiest, telt vanaf 1. Dat is de fout die ik hier wil vangen. Wie C kiest, telt vanaf 1 en schuift daarna nog twee op, of gokt het eind. Wie D kiest, leest de 2 als een aantal: de eerste twee.
-Minder dan 80% goed: vier leerlingen voor de klas als lijst. Ik wijs de eerste aan: "Hoeveel stappen vanaf het begin?" Nul.
+Heeft minder dan 80% het goed, dan zet ik vier leerlingen voor de klas als lijst. Ik wijs de eerste aan: "Hoeveel stappen vanaf het begin?" Nul.
 -->
 
 ---
@@ -185,13 +185,13 @@ const stappenL = [
 ]
 </script>
 
-# Het laatste element staat op len min 1
+# Het laatste element heeft index len min 1
 
 <LijstSpoor :code="codeL" :stappen="stappenL" />
 
 <!--
 UITLEG stap 2 (0:18 tot 0:22). Eén nieuw idee: len geeft het aantal elementen, en omdat de index bij 0 begint, heeft het laatste element index len - 1.
-Voor klik 2: "Wat is de lengte van deze lijst?" Voor klik 3: "En welke index heeft het laatste vakje?" Laat het verschil vallen: 5 vakjes, maar de laatste index is 4.
+Voor klik 2: "Wat is de lengte van deze lijst?" Voor klik 3: "En welke index heeft het laatste vakje?" Ik benadruk het verschil: 5 vakjes, maar de laatste index is 4.
 Voor klik 5 voorspellen, hardop: "De lijst heeft vijf elementen. Wat is cijfers[5]?" Veel leerlingen zeggen 9.
 De klas let op de stippellijn en een leerling verklaart waarom Python stopt.
 Klik 5: het vakje met de stippellijn bestaat niet. IndexError: de index valt buiten de lijst (out of range). Ik lees de melding voor van achter naar voren, zoals in D1.1.
@@ -211,7 +211,7 @@ CONTROLE 2 (0:22 tot 0:24). Wisbordjes, tegelijk omhoog.
 Goed is A: de indexen lopen van 0 tot en met 7. Dat zijn er acht.
 Wie B kiest, neemt de lengte als laatste index: dat is precies de IndexError van net. Wie C kiest, telt er één bij op in plaats van af. Wie D kiest, haalt index en element door elkaar: de index hangt alleen af van de plek.
 Vervolgvraag mondeling: "En wat gebeurt er bij index 8?" IndexError.
-Minder dan 80% goed: terug naar de vorige slide, klik 3 en 4, en samen de indexen onder een lijst van acht op het bord schrijven.
+Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, klik 3 en 4. Samen schrijven we de indexen onder een lijst van acht op het bord.
 -->
 
 ---
@@ -254,7 +254,7 @@ print(scores)
 print(len(scores))`
 const stappenA = [
   { regel: 1, rijen: { scores: [] }, zeg: 'Twee rechte haken met niets ertussen: een lege lijst. De naam is er, vakjes nog niet.' },
-  { regel: 2, rijen: { scores: [12] }, zeg: 'scores punt append: lijst, zet dit er achteraan bij. Er komt een vakje met 12.' },
+  { regel: 2, rijen: { scores: [12] }, zeg: 'scores punt append: zet 12 achteraan de lijst erbij. Er komt een vakje met 12.' },
   { regel: 3, rijen: { scores: [12, 30] }, zeg: 'Nog een keer. Het nieuwe vakje komt weer achteraan, met index 1.' },
   { regel: 4, uit: '[12, 30]', zeg: 'De lijst heeft nu twee elementen.' },
   { regel: 5, uit: '2', zeg: 'len telt mee: de lengte is nu 2.' },
@@ -293,7 +293,7 @@ print(rij)
 CONTROLE 3 (0:29 tot 0:31). Wisbordjes, tegelijk omhoog.
 Goed is A: de 3 komt achteraan, daarna gaat er 10 in vakje 0. De 4 is weg.
 Wie B kiest, denkt dat rij[0] = 10 niets doet of slaat de regel over. Wie C kiest, denkt dat een toekenning een vakje toevoegt in plaats van overschrijft. Wie D kiest, laat append vooraan toevoegen.
-Minder dan 80% goed: de lijst op het bord tekenen en regel voor regel bijwerken, een leerling zegt voor.
+Heeft minder dan 80% het goed, dan teken ik de lijst op het bord en werk ik hem regel voor regel bij. Een leerling zegt wat ik moet opschrijven.
 -->
 
 ---
@@ -312,11 +312,11 @@ Opdracht 1c: schrijf de lijst van de laatste regel op je wisbordje.
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:31 tot 0:37). Op papier.
-1a doe ik voor op het bord, de klas zegt voor (ik doe, jullie helpen): na elke regel teken ik de vakjes opnieuw, met de indexen eronder. Uitvoer 8 en 4.
+1a doe ik voor op het bord en de klas zegt wat ik moet opschrijven (ik doe, jullie helpen): na elke regel teken ik de vakjes opnieuw, met de indexen eronder. Uitvoer 8 en 4.
 1b in tweetallen (wij doen): een lijst met namen. Uitvoer Daan en ['Yara', 'Noor', 'Daan']. Python laat tekst in een lijst zien met enkele aanhalingstekens; dat betekent hetzelfde.
 1c alleen (jij doet). Dan klikken en op het wisbordje: de lijst die geprint wordt. Goed: [6, 2, 3, 3].
 Wie [6, 2, 3, 4] schrijft, telt het nieuwe vakje al mee bij len. Wie [1, 2, 3, 3] schrijft, slaat de toekenning aan rij[0] over. Wie [4, 2, 3, 3] schrijft, pakt bij rij[2] het element met index 1.
-Minder dan 80% goed: 1c samen op het bord, daarna pas zelfstandig werken.
+Heeft minder dan 80% het goed, dan doen we 1c samen op het bord. Pas daarna gaat de klas zelfstandig werken.
 -->
 
 ---
@@ -324,7 +324,7 @@ Minder dan 80% goed: 1c samen op het bord, daarna pas zelfstandig werken.
 # Nu jij: werk verder op het werkblad
 
 - Havo: 2, 3. Vwo: 3, 5
-- Alleen; eerste twee minuten zonder hulp
+- Alleen, de eerste twee minuten zonder hulp
 - Vast? Hulpkaart, dan buur, dan ik
 - Klaar? Opdracht 7. Ik kijk mee
 
@@ -335,7 +335,7 @@ ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 4 goed ging.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 7).
 Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 2. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 2 is op papier, opdracht 3 op de computer, opdracht 5 eerst op papier en dan op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
-Veel gezien bij opdracht 3: de lege lijst in de lus zetten (dan blijft er één element over), en boodschappen[3] voor het laatste element.
+Dit gaat vaak mis bij opdracht 3: de lege lijst in de lus zetten (dan blijft er één element over), en boodschappen[3] voor het laatste element.
 Huiswerk havo, ongeveer 25 minuten: opdracht 4a tot en met 4c en opdracht 6a tot en met 6d. Huiswerk vwo, ongeveer 30 minuten: opdracht 4, 5e en 6.
 Uit D1.12, alleen als de vwo-instructie daar verviel: de vwo-groep komt eerst drie minuten bij het bord voor slide 17 van D1.12 en doet daarna alleen opdracht 3. Het huiswerk voor vwo staat dan in het lesplan.
 -->
@@ -370,7 +370,7 @@ print(rij)
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1) b. De index telt de stappen vanaf het begin, dus "a" heeft index 0. 2) Index 11. Index 12 bestaat niet: IndexError. 3) [2, 5, 6].
-Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 1 of 2, dan doe ik bij de ophaalvraag van D1.14 over len en de laatste index één extra voorbeeld op het bord.
+Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 1 of 2 goed, dan doe ik bij de ophaalvraag van D1.14 over len en de laatste index één extra voorbeeld op het bord.
 -->
 
 ---

@@ -136,7 +136,7 @@ Drie controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag. Bij elk 
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Toestand open, start 500, tijd 2500, deur open: toestand na deze ronde? | C (open) | 1 | Terug naar slide 7, klik 7 en 8, en de ronde op het bord doen |
 | 2 | 10 | Welke test is een randgeval bij een alarm na 3000 ms? | B (precies 3000 ms) | 2 | Per optie vragen: waar zit dit tegenover de grens? |
-| 3 | 12 | De toets zegt fout; je past twee dingen tegelijk aan. Wat is het probleem? | D (je weet niet welke aanpassing hielp) | 3 | Slide 11 nog eens, vragen wat bij klik 2 gemist was |
+| 3 | 12 | De toets zegt fout en je past twee dingen tegelijk aan. Wat is het probleem? | D (je weet niet welke aanpassing hielp) | 3 | Slide 11 nog eens, vragen wat bij klik 2 gemist was |
 
 De goede letters zijn A (ophaalvraag), C, B en D: nooit twee dezelfde na elkaar.
 

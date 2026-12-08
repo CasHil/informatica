@@ -118,6 +118,6 @@ def voorouders(naam):
 
 ## Exit-ticket (slide 18)
 
-1. (T1, doel 1) `ouder(sam, Y), vrouw(Y)` geeft Y = noor en Y = yara. Daan en Mees staan er niet in, want Sam is hun ouder niet. Veelgemaakte fout: alleen Y = noor (het tweede antwoord gemist, de lus stopt na het eerste passende feit).
+1. (T1, doel 1) `ouder(sam, Y), vrouw(Y)` geeft Y = noor en Y = yara. Daan en Mees staan er niet in, want Sam is niet hun ouder. Veelgemaakte fout: alleen Y = noor (het tweede antwoord gemist, de lus stopt na het eerste passende feit).
 2. (T2, doel 2) `ouder(X, Y), ouder(Y, daan)`: X = sam (via Y = noor). Veelgemaakte fout: `ouder(X, Y), ouder(Z, daan)`, waarin de gedeelde variabele ontbreekt; dan is Y niet de schakel.
 3. (R, doel 3) Ik schrijf feiten en regels op, dus wat waar is. De motor zoekt zelf uit welke feiten bij elkaar passen. Veelgemaakte fout: "ik schrijf op hoe de computer zoekt", of "de computer doet alles zelf".

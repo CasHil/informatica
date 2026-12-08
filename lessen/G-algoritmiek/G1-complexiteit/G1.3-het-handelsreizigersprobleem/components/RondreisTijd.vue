@@ -58,7 +58,7 @@ const rijen = computed(() => NS.map((n, i) => {
       <span>{{ r.aantal }}</span>
       <span class="rt-tijd">{{ r.tijd }}</span>
     </div>
-    <p class="rt-leg">Een dag is de grens van haalbaar. Donkere rijen duren langer.</p>
+    <p class="rt-leg">Een dag is de grens van haalbaar. De donkere rijen duren langer dan een dag.</p>
   </div>
 </template>
 

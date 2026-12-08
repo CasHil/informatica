@@ -70,6 +70,6 @@
 
 ## Exit-ticket
 
-1. (R) Doel 1. Hoe verder en kleiner een doel is, hoe langer het duurt het te raken (het gaat om D : W). Veelgemaakt antwoord: alleen "een grote knop is snel".
+1. (R) Doel 1. Hoe verder en kleiner een doel is, hoe langer het duurt om het te raken (het gaat om D : W). Veelgemaakt antwoord: alleen "een grote knop is snel".
 2. (T1) Doel 2. De cursor stopt aan de rand, dus je kunt niet te ver schieten. Veelgemaakt antwoord: "de knop in de hoek is groter".
 3. (T1) Doel 3. Er komt een vast stukje bij (ongeveer 0,15 s met onze voorbeeldwaarden), niet het dubbele. Veelgemaakt antwoord: de keuzetijd verdubbelt.

@@ -51,7 +51,7 @@ Het langste stuk uitleg achter elkaar is slide 6 en 7 samen: 6 minuten, waarin d
 **Slide 2, 3 minuten.** Er is geen eerdere unit; S.1 is de enige les om uit op te halen. Eén ophaalvraag uit S.1: waarom kon een computer de puzzel van de wolf, de geit en de kool oplossen? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
 
 - Goed antwoord: B (hij volgt vaste stappen).
-- Wie A (hij snapt de puzzel) of C (hij raadt slim) kiest, denkt dat een computer inzicht heeft. Een leerling met B noemt de stappen van vorige les: begintoestand opschrijven, elke overtocht proberen, de veilige tekenen, herhalen.
+- Wie A (hij snapt de puzzel) of C (hij gokt slim) kiest, denkt dat een computer inzicht heeft. Een leerling met B noemt de stappen van vorige les: begintoestand opschrijven, elke overtocht proberen, de veilige tekenen, herhalen.
 - Wie D kiest, denkt dat het antwoord erin is gestopt. Vraag: "En bij een puzzel die niemand ooit heeft opgelost?"
 - Brug naar vandaag: "Iemand moet die stappen opschrijven. Vandaag ben jij dat."
 

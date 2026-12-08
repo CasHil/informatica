@@ -80,7 +80,7 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 
 1. Slide 3: een werkend programma van zes regels dat de som en het gemiddelde van drie cijfers print. Op het werkblad staan drie versies waarin telkens één regel is veranderd.
 2. In tweetallen, vier minuten: voorspel per versie drie dingen. Komt `Som:` op het scherm? Komt er een foutmelding? Klopt de uitkomst?
-3. Slide 4: per versie eerst handen ("Wie had dat Som: op het scherm komt?"), dan klikken.
+3. Slide 4: per versie eerst handen ("Wie dacht dat Som: op het scherm komt?"), dan klikken.
 4. Vraag d van het werkblad: "Welke van de drie is het gevaarlijkst?" Twee leerlingen antwoorden met een reden. Daarna pas slide 5.
 
 De klas let op twee dingen per versie: komt `Som:` op het scherm, en komt er een melding. Daarna verklaart een leerling waarom versie 3 het gevaarlijkst is.
@@ -110,15 +110,15 @@ Bij code loop ik de regels één voor één na en noem ik de waarden hardop. Haa
 
 | Klik | Stap | Wat ik zeg |
 | --- | --- | --- |
-| 1 | Naspelen | "Ik maak de fout opnieuw, met een invoer die ik uit mijn hoofd kan narekenen: 6, 4 en 8. Het laagste cijfer telt niet mee. De 4 valt af: 6 plus 8 is 14, gedeeld door 2 is 7. Ik krijg 4,67. Nu heb ik de fout vast." |
-| 2 | Inperken | "Ik zet een print halverwege, na de lus. Vóór ik uitvoer zeg ik wat ik verwacht: laagste 4, totaal 6 + 4 + 8 = 18." |
+| 1 | Naspelen | "Ik maak de fout opnieuw, met een invoer die ik uit mijn hoofd kan narekenen: 6, 4 en 8. Het laagste cijfer telt niet mee. De 4 valt af: 6 plus 8 is 14, gedeeld door 2 is 7. Ik krijg 4,67. Nu kan ik de fout steeds opnieuw laten gebeuren." |
+| 2 | Inperken | "Ik zet een print halverwege, na de lus. Voordat ik uitvoer, zeg ik wat ik verwacht: laagste 4, totaal 6 + 4 + 8 = 18." |
 | 3 | Inperken | "Klopt. Alles tot en met regel 7 is goed. De fout zit in regel 8 of 9. Ik heb in één keer zeven regels weggestreept. Mijn zoekgebied was negen regels, nu nog twee." |
 | 4 | Inperken | "Nog een print, na regel 8. Ik verwacht 18 min 4 is 14. Klopt ook. Er is één regel over." |
 | 5 | Vermoeden | "Mijn vermoeden: 14 wordt gedeeld door 3, want er zijn 3 cijfers. Maar er tellen er maar 2 mee. Ik verander nog niets: eerst de zin met 'want'." |
 | 6 | Herstellen | "Ik verander één ding: delen door één minder. De prints haal ik weg." |
 | 7 | Opnieuw testen | "Dezelfde invoer opnieuw: 7.0. En een tweede invoer om zeker te zijn: 8, 2, 6 en 10. De 2 valt af, 8 + 6 + 10 is 24, gedeeld door 3 is 8. Het programma zegt ook 8.0." |
 
-Vóór klik 3 en vóór klik 4 zegt de klas wat de print laat zien; daarna klik ik. De klas let op welke regels in één keer wegvallen, en een leerling verklaart na klik 3 waarom de fout in regel 8 of 9 zit. Na klik 3 leg ik het verband met hoger of lager uit D1.9: elke print gooit een stuk weg. En met het zoekgebied uit D1.23: in het practicum was het zoekgebied klein omdat je na elke functie testte; bij code die al af is, maak je het zelf klein met prints.
+Vóór klik 3 en vóór klik 4 zegt de klas wat de print laat zien; daarna klik ik. De klas let op welke regels in één keer wegvallen, en een leerling verklaart na klik 3 waarom de fout in regel 8 of 9 zit. Na klik 3 leg ik het verband met hoger of lager uit D1.9: met elke print valt er een stuk af. En met het zoekgebied uit D1.23: in het practicum was het zoekgebied klein omdat je na elke functie testte; bij code die al af is, maak je het zelf klein met prints.
 
 ## Begeleide inoefening en controle van begrip
 

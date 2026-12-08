@@ -15,7 +15,7 @@ const kaarten: Kaart[] = [
   { tekst: 'Meetwaarden filteren, omrekenen en middelen', kolom: 1, waarom: 'Gegevens gaan door een reeks bewerkingen. Er is niets om te onthouden.' },
   { tekst: 'Spel met monsters die elk levens hebben', kolom: 2, waarom: 'Elk monster houdt zijn eigen toestand bij, en er komen soorten bij.' },
   { tekst: 'Script dat drie bestanden stap voor stap kopieert', kolom: 0, waarom: 'Een vaste volgorde van stappen, een korte klus.' },
-  { tekst: 'Webwinkel met klanten en bestellingen', kolom: 2, waarom: 'Een bestelling heeft een status die verandert. Dingen met toestand.', ook: 'imperatief kan ook' },
+  { tekst: 'Webwinkel met klanten en bestellingen', kolom: 2, waarom: 'Een bestelling heeft een status die verandert. Het zijn dingen met een toestand.', ook: 'imperatief kan ook' },
   { tekst: 'Controleren of afspraken elkaar overlappen', kolom: 1, waarom: 'Een berekening op gegevens, zonder toestand om bij te houden.', ook: 'imperatief kan ook' },
   { tekst: 'Raadspel met een lus tot het lukt', kolom: 0, waarom: 'Stappen en een teller. Klein genoeg voor een lus.' },
 ]

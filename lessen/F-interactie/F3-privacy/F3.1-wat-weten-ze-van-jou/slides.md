@@ -29,10 +29,10 @@ Schrijf de letter op je wisbordje.
 <Keuze :opties="['Een persoon', 'Een voorwerp', 'Een gebeurtenis', 'Een gegeven']" :goed="2" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit C2.1: ding, gebeurtenis, gegeven. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna klikken.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit C2.1: ding, gebeurtenis, gegeven. Iedereen schrijft een letter op en houdt het bordje op mijn teken tegelijk omhoog. Daarna klik ik.
 Goed: C. Het inloggen is een gebeurtenis (een ding). 7:52 is een gegeven over die gebeurtenis.
 Wie D kiest, verwart het ding met het feit erover: "bij welk ding hoort 7:52?" Bij het inloggen.
-Zeg erbij: "Elke app maakt zulke gebeurtenissen. Vandaag kijken we wat er gebeurt als je de kaarten bij elkaar legt."
+Ik zeg erbij: "Elke app maakt zulke gebeurtenissen. Vandaag kijken we wat er gebeurt als je de kaarten bij elkaar legt."
 Tweede vraag mondeling, uit F2.2 (een eerdere unit): "Een app is gratis. Waar verdient hij dan aan?" Goed: aan jouw aandacht en aan wat de app over jou weet. Naamstokje, minstens drie seconden wachten, een tweede leerling herhaalt het in eigen woorden.
 -->
 
@@ -46,7 +46,7 @@ Tweede vraag mondeling, uit F2.2 (een eerdere unit): "Een app is gratis. Waar ve
 
 <!--
 OVERZICHT (binnen de eerste drie minuten, een halve minuut). Ik klik niet. De voorstructurering van de unit: wat levert hij op en hoe hangen de lessen samen.
-Zeg: "Aan het eind van deze unit kun je een afweging maken over je eigen gegevens. Eerst zien we wat gegevens samen verraden, dan wat je rechten zijn, dan wat jij zelf kiest."
+Ik zeg: "Aan het eind van deze unit kun je een afweging maken over je eigen gegevens. Eerst zien we wat gegevens samen verraden, dan wat je rechten zijn, dan wat jij zelf kiest."
 -->
 
 ---
@@ -58,9 +58,9 @@ layout: statement
 Dit is Daan, 16. Hij bestaat niet. Zijn gegevens ook niet.
 
 <!--
-ONTDEKKEN (0:03 tot 0:05). Zet de toon: niets hiervan is erg op zichzelf. Daans rooster staat gewoon in de schoolapp.
-Vraag: "Wie ziet jouw rooster? Wie kan het opzoeken?" Twee of drie antwoorden, niet verder.
-Daarna slide 5. Zeg: ik laat steeds één laag gegevens bij komen. Jullie schrijven op: wat weet ik nu over Daan, en hoe privé voelt dit (1 = niet, 5 = heel).
+ONTDEKKEN (0:03 tot 0:05). Ik zet de toon: niets hiervan is erg op zichzelf. Daans rooster staat gewoon in de schoolapp.
+Ik vraag: "Wie ziet jouw rooster? Wie kan het opzoeken?" Twee of drie antwoorden, niet verder.
+Daarna slide 5. Ik zeg: ik laat steeds één laag gegevens bij komen. Jullie schrijven op: wat weet ik nu over Daan, en hoe privé voelt dit (1 = niet, 5 = heel).
 -->
 
 ---
@@ -73,9 +73,9 @@ clicks: 3
 
 <!--
 ONTDEKKEN (0:05 tot 0:12). Bedien deze slide in het venster dat de klas ziet. Werkblad opdracht 1: per laag één zin en een cijfer.
-Klik 0 (alleen het rooster): "Schrijf één zin: wat weet je nu? En geef een cijfer van 1 tot 5: hoe privé is dit?" Wisbordje: het cijfer, tegelijk omhoog. Verwacht vooral 1 en 2.
-Klik 1 (plekken erbij): zelfde vraag. Laat de nachtkolom opvallen: "Waar is Daan elke nacht?" Verwacht cijfers van 2 tot 4.
-Klik 2 (aankopen erbij): zelfde vraag. Verwacht 3 tot 5.
+Klik 0 (alleen het rooster): "Schrijf één zin: wat weet je nu? En geef een cijfer van 1 tot 5: hoe privé is dit?" De klas houdt het cijfer op het wisbordje tegelijk omhoog. Verwacht vooral 1 en 2.
+Klik 1 (plekken erbij): dezelfde vraag. Ik laat de nachtkolom opvallen: "Waar is Daan elke nacht?" Verwacht cijfers van 2 tot 4.
+Klik 2 (aankopen erbij): dezelfde vraag. Verwacht 3 tot 5.
 Klik 3 (afgeleid): ik lees de drie gele regels voor. "Wie van jullie had dit opgeschreven? Staat het ergens in de gegevens?" Nee: het staat nergens, het volgt uit de combinatie.
 Ik zeg nog niets over profielen. Vragen die helpen: "Welke gegevens samen vertellen dit?" "Wat had je zonder de nachtkolom niet geweten?"
 -->
@@ -99,8 +99,8 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Afleiden: ik zie, dus, hoe zeker
-- Benoemen: wie het ziet, welk gevolg
+- Afleiden en zeggen hoe zeker je bent
+- Benoemen: wie het ziet en welk gevolg
 - Uitleggen: waarom een nummer herleidbaar is
 
 </Stagger>
@@ -134,12 +134,12 @@ Geen los gegeven, maar iets afgeleids. Schrijf de letter op.
 <Keuze :opties="['Daan zit in 4 havo', 'Daan is vrijdagavond waarschijnlijk niet thuis', 'Daan koopt zalf', 'Daan heeft woensdag om 12:30 uit']" :goed="1" />
 
 <!--
-CONTROLE 1 (0:15 tot 0:17), doel 1. Wisbordjes, tegelijk omhoog.
+CONTROLE 1 (0:15 tot 0:17), doel 1. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: B. Het staat in geen enkel gegeven, het volgt uit "vrijdagavond ver weg" bij elkaar met de vorige weken.
-Wie A, C of D kiest, wijst een los gegeven aan: het staat letterlijk in een laag. Vraag: "Staat dit ergens letterlijk?"
+Wie A, C of D kiest, wijst een los gegeven aan: het staat letterlijk in een laag. Ik vraag: "Staat dit ergens letterlijk?"
 Wie D kiest, wijst een los gegeven aan: het staat letterlijk in het rooster.
 Woont-in-Oostwijk is wel afgeleid (uit de nachtkolom), maar dat staat hier bewust niet bij de keuzes. Het verschil tussen zeker afleiden en gokken komt bij het voordoen.
-Minder dan 80% goed: terug naar de gele regels op slide 5 (klik 3).
+Heeft minder dan 80% het goed, dan ga ik terug naar de gele regels op slide 5 (klik 3).
 -->
 
 ---
@@ -169,7 +169,7 @@ Klik 1: "Ik zie dat Daan elke nacht op dezelfde plek is, in Oostwijk. Dat past b
 Klik 2: "Hoe zeker ben ik? Vrij zeker. Zeven nachten, dezelfde plek. Ik zou er geld op zetten."
 Klik 3: "Nu donderdag. Ik zie een praktijk en ik zie zalf bij de aankopen. Dat past bij een blessure, en bij iemand die er een behandeling voor krijgt."
 Klik 4: "Hoe zeker ben ik? Eigenlijk gewoon een gok. De zalf kan voor zijn moeder zijn, de praktijk kan alles zijn. Een profiel kan dus ook fout zijn, en toch wordt Daan ernaar behandeld."
-Benoem: dit is de volgorde die ze vanavond zelf gebruiken bij Yara: zien, afleiden, zekerheid.
+Ik zeg erbij: dit is de volgorde die ze vanavond zelf gebruiken bij Yara: zien, afleiden, zekerheid.
 -->
 
 ---
@@ -188,7 +188,7 @@ clicks: 3
 
 <!--
 UITLEG stap 2 (0:22 tot 0:24). Eén nieuw idee: het gevolg hangt af van wie het ziet en wat die wil.
-Klik 1: zelfde profiel, nuttig of vervelend. "Daan krijgt reclame voor pijnstillers. Raakt dat? Vreemd? Beide."
+Klik 1: hetzelfde profiel, nuttig of vervelend. "Daan krijgt reclame voor pijnstillers. Raakt dat? Vreemd? Beide."
 Klik 2: de vrijdagavond-regel. Niet "Daan is een slachtoffer", wel: de kans bestaat.
 Klik 3: een oordeel op basis van een gok (de blessure). In de praktijk is dit streng geregeld; dat komt in F3.2 terug. Ik zeg vandaag niet wat mag en wat niet.
 Wat er nog niet bij komt: wetten, rechten.
@@ -205,11 +205,11 @@ Schrijf de letter op je wisbordje.
 <Keuze :opties="['Daan een concertkaartje sturen', 'Daans cijfers inzien', 'Daans wachtwoord raden', 'Zien wanneer het huis mogelijk leeg is']" :goed="3" />
 
 <!--
-CONTROLE 2 (0:24 tot 0:26), doel 2. Wisbordjes, tegelijk omhoog.
-Goed: D. Het profiel zegt iets over wanneer Daan niet thuis is. Zeg erbij: "mogelijk": we weten niet of er andere mensen thuis zijn.
+CONTROLE 2 (0:24 tot 0:26), doel 2. De klas houdt de wisbordjes tegelijk omhoog.
+Goed: D. Het profiel zegt iets over wanneer Daan niet thuis is. Ik zeg erbij: "mogelijk": we weten niet of er andere mensen thuis zijn.
 Wie A kiest, bedenkt iets onschuldigs: het kan, maar de vraag was wat gevaarlijk kan zijn.
-Wie B of C kiest, haalt andere gegevens erbij die nergens in de lagen staan. Vraag: "Staat dat in de kaart van Daan?"
-Minder dan 80% goed: slide 11 (stappen) nog eens, bij elke klik de vraag "wat kan deze persoon met precies deze regel?"
+Wie B of C kiest, haalt andere gegevens erbij die nergens in de lagen staan. Ik vraag: "Staat dat in de kaart van Daan?"
+Heeft minder dan 80% het goed, dan laat ik slide 11 (stappen) nog eens zien en vraag ik bij elke klik: "wat kan deze persoon met precies deze regel?"
 -->
 
 ---
@@ -220,7 +220,7 @@ layout: statement
 
 <!--
 UITLEG stap 3 (0:26 tot 0:28). Eén nieuw idee: herleidbaar. Een profiel zonder naam, met alleen een nummer, kan toch bij één persoon horen.
-Vraag: "Waar is Daan elke nacht? Hoeveel mensen wonen daar in dat huis?" Het nachtadres wijst meestal één huishouden aan.
+Ik vraag: "Waar is Daan elke nacht? Hoeveel mensen wonen daar in dat huis?" Het nachtadres wijst meestal één huishouden aan.
 Achtergrond voor mijzelf, niet op de slide: een bekend onderzoek (De Montjoye e.a., 2013, Scientific Reports) vond dat vier plaatsen met tijdstip in een dataset van 1,5 miljoen telefoongebruikers bij ongeveer 95% één persoon aanwijzen. Bron: De Montjoye, Hidalgo, Verleysen & Blondel (2013), Unique in the Crowd: The privacy bounds of human mobility, Scientific Reports 3, 1376.
 Wat er nog niet bij komt: het woord "persoonsgegeven" en de wet (F3.2).
 -->
@@ -236,11 +236,11 @@ Het bedrijf heeft geen naam opgeslagen. Schrijf de letter op.
 <Keuze :opties="['Te vinden: de nachtplek is meestal het huisadres', 'Niet te vinden zonder naam', 'Alleen te vinden met een wachtwoord', 'Alleen de politie kan het weten']" :goed="0" />
 
 <!--
-CONTROLE 3 (0:28 tot 0:30), doel 3. Wisbordjes, tegelijk omhoog.
+CONTROLE 3 (0:28 tot 0:30), doel 3. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: A. De nachtplek is bijna altijd het huisadres, en dat wijst naar een persoon of huishouden.
 Wie B kiest, denkt dat "geen naam" hetzelfde is als "anoniem". Terug naar de DataLagen: waar was Daan elke nacht?
 Wie C of D kiest, haalt beveiliging of politie erbij: dat gaat over wie erbij mag, niet over wat er in zit.
-Minder dan 80% goed: nog één voorbeeld op het bord: iemand die elke werkdag 8:00 bij de ene school en 16:00 bij het ene sportveld is.
+Heeft minder dan 80% het goed, dan zet ik nog één voorbeeld op het bord: iemand die elke werkdag 8:00 bij de ene school en 16:00 bij het ene sportveld is.
 -->
 
 ---
@@ -262,11 +262,11 @@ Welke conclusie is het minst zeker? Schrijf op: 1, 2 of 3.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:36), doel 1. Ik doe de eerste regel voor op het bord met de drie zinnen (zien, dus, hoe zeker). Wij doen de tweede in tweetallen. Jij doet de derde alleen.
+BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:36), doel 1. Ik doe de eerste regel voor op het bord met de drie zinnen (zien, dus, hoe zeker). Daarna doen we de tweede in tweetallen en maakt iedereen de derde alleen.
 Verwacht bij 1: elke werkdag op station Noord, dus onderweg naar school of werk, vrij zeker. Bij 2: leert of werkt daar, minder zeker (kan ook een vriendin zijn). Bij 3: iemand in huis eet glutenvrij, een gok; het hoeft Yara zelf niet te zijn. Ook gevoelig: gezondheid.
-Controle 4: na ronde 3, op het wisbordje 1, 2 of 3 (de minst zekere). Daarna klikken voor de vraag. Goed: 3.
-Wie 1 of 2 kiest, noemt iets onzeker omdat hij het niet kan controleren, niet omdat het weinig bewijs heeft: een vaste tijd op een werkdag is juist veel bewijs. Bij 2: een bezoek is niet hetzelfde als wonen of werken, goed gezien; vraag door naar wat er dan wel zeker is.
-Minder dan 80% goed: opdracht 2 nog een keer klassikaal, met de drie zinnen.
+Controle 4: na ronde 3, op het wisbordje 1, 2 of 3 (de minst zekere). Daarna klik ik voor de vraag. Goed: 3.
+Wie 1 of 2 kiest, noemt iets onzeker omdat hij het niet kan controleren, niet omdat het weinig bewijs heeft: een vaste tijd op een werkdag is juist veel bewijs. Bij 2: een bezoek is niet hetzelfde als wonen of werken, goed gezien; ik vraag door naar wat er dan wel zeker is.
+Heeft minder dan 80% het goed, dan doe ik opdracht 2 nog een keer klassikaal, met de drie zinnen.
 -->
 
 ---
@@ -276,12 +276,12 @@ Minder dan 80% goed: opdracht 2 nog een keer klassikaal, met de drie zinnen.
 - Havo: 3 en 5. Vwo: 4 en 5.
 - Alleen; twee minuten zonder hulp
 - Vast? Hulpkaart, dan buur, dan ik
-- Klaar? Havo 4, vwo 5 beginnen
+- Klaar? Havo opdracht 4, vwo opdracht 5
 
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:45). Alleen starten als controle 4 goed ging. Anders eerst opdracht 2 klassikaal en korter zelfstandig werken.
+ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 4 goed ging. Anders eerst opdracht 2 klassikaal en korter zelfstandig werken.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee en lever niets in; opdracht 5 is huiswerk) en klaar (havo opdracht 4, vwo alvast opdracht 5).
 Wie bij controle 3 of 4 onder de 80% bleef, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 -->

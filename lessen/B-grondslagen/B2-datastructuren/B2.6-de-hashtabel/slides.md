@@ -22,7 +22,7 @@ Bedien de interactieve slides in het venster dat de klas ziet.
 clicks: 1
 ---
 
-# Welke bewerking: dictionary 1 stap, lijst 10 000?
+# Bij welke bewerking is een dictionary veel sneller?
 
 <Keuze :opties="['Opvragen op index', 'Voorin invoegen', 'Zoeken op naam', 'Toevoegen, plek maakt niet uit']" :goed="2" />
 
@@ -62,7 +62,7 @@ clicks: 3
 
 <!--
 ONTDEKKEN (0:08 tot 0:11). Drie regels, één per klik. Vóór elke klik: "Wat denk je dat het drukste vakje wordt?"
-Zeg waarop de klas let: hoeveel namen in het drukste vakje zitten.
+Ik zeg waarop de klas moet letten: hoeveel namen in het drukste vakje zitten.
 Klik 1, aantal letters: vakje 4 krijgt vijf namen (Iris, Finn, Roos, Luuk, Daan). Gemiddeld 2,4 vergelijkingen per naam.
 Klik 2, eerste letter: drukste vakje 9 met drie namen (Iris, Sam, Sem). Gemiddeld 1,4.
 Klik 3, som van de lettercodes, laatste cijfer: nergens meer dan twee. Gemiddeld 1,2.
@@ -80,7 +80,7 @@ build: words
 
 <!--
 ONTDEKKEN (0:11 tot 0:12). De ontdekking krijgt een naam. Een vakje heet bij ons een emmer, want er kunnen meer namen in. Twee namen in één emmer is een botsing.
-Dit is wat een dictionary van binnen doet. De naam van de tabel is hashtabel.
+Zo werkt een dictionary van binnen. De naam van de tabel is hashtabel.
 -->
 
 ---
@@ -91,9 +91,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitrekenen: de emmer van een naam
-- Uitleggen: wat een botsing is
-- Verklaren: waarom zoeken meestal 1 stap kost
+- De emmer van een naam uitrekenen
+- Uitleggen wat een botsing is
+- Verklaren waarom zoeken meestal 1 stap kost
 
 </Stagger>
 
@@ -138,7 +138,7 @@ Ik loop de code regel voor regel na en zeg de waarden van letter en totaal hardo
 Verbinding: elke regel van de code is een stap van de regel uit het spel: letters optellen, dan de rest bij delen.
 Ik zeg bij elke ronde: "Welke letter? Wat is de code? Wat is het totaal?"
 Klik 9: "Totaal 293. Rest bij delen door 10: 3. Sem gaat naar emmer 3." Het getal 10 is het aantal emmers; met % komt er altijd een getal van 0 tot en met 9 uit, dus altijd een emmer die bestaat.
-Zeg: dezelfde naam geeft altijd hetzelfde getal. Dat is wat we nodig hebben om hem straks terug te vinden. Sam is 289, dus emmer 9; Sem is 293, dus emmer 3: bijna dezelfde naam, andere emmer.
+Ik zeg: dezelfde naam geeft altijd hetzelfde getal. Dat is wat we nodig hebben om hem straks terug te vinden. Sam is 289, dus emmer 9; Sem is 293, dus emmer 3: bijna dezelfde naam, andere emmer.
 -->
 
 ---
@@ -162,7 +162,7 @@ Minder dan 80% goed: Sem nog één keer, maar nu zonder animatie op het bord; de
 clicks: 5
 ---
 
-# Twee namen in één emmer heet een botsing
+# Twee namen in dezelfde emmer noem je een botsing
 
 <Hashtabel modus="vullen" />
 
@@ -174,7 +174,7 @@ Klik 2: "Sem: 293, emmer 3. Leeg, erin."
 Klik 3: "Roos: 419, emmer 9. Daar zit Sam al. Wat nu? Een emmer is een lijstje: Roos komt erachter. Dit is een botsing, en niemand gaat verloren."
 Klik 4: "Luuk: 417, emmer 7. Daar zit Iris. Weer een botsing: Luuk komt achter Iris."
 Klik 5: "Daan: 372, emmer 2. Leeg."
-Nadruk: een emmer mag meer dan één naam bevatten. Dat is het hele idee, anders zouden we de naam kwijt zijn.
+Ik benadruk dat een emmer meer dan één naam mag bevatten. Dat is het hele idee, anders raken we de naam kwijt.
 -->
 
 ---
@@ -190,7 +190,7 @@ UITLEG stap 2, vervolg (0:22 tot 0:25). Zoeken gaat precies zoals invoegen: reke
 Klik 1: "Luuk. Dezelfde som als net: 417, emmer 7. Daar staan Iris en Luuk. Iris is het niet, Luuk wel: twee vergelijkingen."
 Klik 2: "Nina. De som is 390, rest 0, emmer 0. Daar staat Lieke. Dat is Nina niet. Meer staat er niet: Nina zit er niet in. Eén vergelijking."
 Klik 3: "Jip. Rest 1. Emmer 1 is leeg: Jip zit er niet in, nul vergelijkingen."
-Zeg: we hebben nooit de andere emmers bekeken. Dat is de truc: de hashfunctie vertelt waar je moet kijken.
+Ik zeg: we hebben nooit de andere emmers bekeken. Dat is de truc: de hashfunctie vertelt waar je moet kijken.
 Vraag: "Hoeveel namen had de tabel? Tien. Hoeveel hebben we vergeleken? Twee, één, nul."
 -->
 
@@ -207,7 +207,7 @@ clicks: 1
 <!--
 CONTROLE 2 (0:25 tot 0:26). Doel 2. Wisbordjes, tegelijk omhoog. Roos staat in emmer 9, achter Sam.
 Goed: A. Emmer 9 bevat Sam en Roos. Sam is het niet, Roos wel: 2 vergelijkingen.
-Wie B kiest, ziet de botsing niet (denkt dat het altijd 1 is). Wie C kiest, loopt alle namen langs. Wie D kiest, verwart het emmernummer met het aantal vergelijkingen.
+Wie B kiest, ziet de botsing niet en denkt dat het altijd 1 is. Wie C kiest, loopt alle namen langs. Wie D kiest, verwart het emmernummer met het aantal vergelijkingen.
 Minder dan 80% goed: Roos samen op het bord: eerst rekenen, dan alleen emmer 9 bekijken.
 -->
 
@@ -226,11 +226,11 @@ clicks: 3
 <!--
 UITLEG stap 3 (0:26 tot 0:28). Eén nieuw idee: de snelheid hangt af van hoe goed de namen over de emmers verdeeld zijn.
 In een emmer met k namen zoek je gemiddeld halverwege, dus (k + 1) gedeeld door 2 vergelijkingen: 500,5 bij 1000 namen en 50,5 bij 100.
-Vóór elke klik: "Wat denk je dat er in de laatste kolom komt?" Zeg waarop de klas let: het aantal namen per emmer. Een leerling verklaart waarom rij 3 het snelst is.
+Vóór elke klik: "Wat denk je dat er in de laatste kolom komt?" Ik zeg waarop de klas moet letten: het aantal namen per emmer. Een leerling verklaart waarom rij 3 het snelst is.
 Verbinding: de 1 uit de kostentabel van B2.5 is het gemiddelde aantal namen per emmer.
 Rij 1: de hashfunctie "altijd 0" stuurt alles naar emmer 0. Dan is de tabel een lijst en zoeken kost hoogstens n.
 Rij 2: goede spreiding, maar te weinig emmers.
-Rij 3: gemiddeld één naam per emmer. Zeg eerlijk: ook een goede functie geeft niet precies één naam per emmer. Sommige emmers blijven leeg, in andere zitten er twee of drie. Onze tien namen in tien emmers kwamen op 1,2. Het blijft een klein, vast getal, hoe groot de tabel ook is. Dat noemde B2.5 "1 stap".
+Rij 3: gemiddeld één naam per emmer. Ik zeg eerlijk: ook een goede functie geeft niet precies één naam per emmer. Sommige emmers blijven leeg, in andere zitten er twee of drie. Onze tien namen in tien emmers kwamen op 1,2. Het blijft een klein, vast getal, hoe groot de tabel ook is. Dat noemde B2.5 "1 stap".
 Daarom laat Python de tabel van een dictionary groeien zodra hij ongeveer twee derde vol is. Dan krijgt elke sleutel een nieuwe plek (opdracht 6).
 Python lost botsingen net anders op dan ons lijstje per emmer en gebruikt een andere hashfunctie. Het idee is hetzelfde.
 De 1 in de kostentabel van B2.5 is dus het gewone geval bij een goede functie en een niet te volle tabel. In het ergste geval (alles botst) is het n.
@@ -266,7 +266,7 @@ Bo 2 · Ravi 3 · Kai 4 · Mila 2 (botsing) · Fenna 5 · Lars 3 (botsing)
 </div>
 <div v-click="2" style="margin-top: 16px; font-size: 24px">
 
-Lars zoeken: emmer 3 met Ravi en Lars. **2 vergelijkingen**.
+Lars zoeken: in emmer 3 staan Ravi en Lars. **2 vergelijkingen**.
 
 </div>
 
@@ -285,7 +285,7 @@ Minder dan 80% goed: Lars samen op het bord.
 
 - Basis: opdracht 2, 3
 - Verdieping: opdracht 2, 3c, 3d, 5
-- Alleen; de eerste twee minuten geen hulp
+- De eerste twee minuten werk je alleen
 - Vast? Hulpkaart, dan buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">

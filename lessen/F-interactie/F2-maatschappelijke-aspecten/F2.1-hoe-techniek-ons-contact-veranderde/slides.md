@@ -24,10 +24,10 @@ Klaarleggen: per tweetal één kaartenset (werkblad, deel A, geknipt), wisbordje
 Schrijf het middel op je wisbordje.
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Iedereen schrijft één middel (bellen, appen, sms, niets gezegd ...) en steekt op mijn teken tegelijk op.
+VOORKENNIS (0:00 tot 0:03). Iedereen schrijft één middel (bellen, appen, sms, niets gezegd ...) en houdt het op mijn teken tegelijk omhoog.
 Ik turf op het bord per middel. Verwacht: chat en bellen domineren, brief en telegram komt niet voor.
-Vraag: "Wat deed jouw ouder of grootouder vroeger?" Dat wordt de rode draad: elk middel kwam ergens vandaan.
-Geen goed of fout. Wie niets op heeft, krijgt de beurt bij het turven.
+Ik vraag: "Wat deed jouw ouder of grootouder vroeger?" Dat wordt de rode draad: elk middel kwam ergens vandaan.
+Geen goed of fout. Wie niets heeft opgeschreven, komt toch aan de beurt bij het turven.
 Tweede vraag mondeling, uit E1.6: "Waarom gaat een bericht in genummerde pakketjes met Aan en Van door een netwerk?" (Aan en Van zeggen waarheen en van wie, het nummer laat de ontvanger de volgorde herstellen en zien welk pakketje mist). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Een tweede leerling herhaalt het antwoord in eigen woorden.
 -->
 
@@ -46,15 +46,15 @@ Ik zeg erbij dat ze vandaag eerst zelf kaarten gaan leggen, voordat de vragen ee
 
 ---
 
-# Welk middel kwam het eerst?
+# Welk middel kwam als eerste?
 
 Zes middelen: brief, telegram, telefoon, sms, chat en videobellen.
 
-Leg de zes kaarten met je buurman of buurvrouw op volgorde van opkomst.
+Leg de zes kaarten met je buurman of buurvrouw van oud naar nieuw.
 
 <!--
-ONTDEKKEN ronde 1 (0:03 tot 0:06). Deel de kaartensets uit (werkblad deel A). De kaarten hebben nog geen jaartal.
-Ze gokken: dat mag. Laat ze hun volgorde onderaan het werkblad (opdracht A1) opschrijven voor ik klik.
+ONTDEKKEN ronde 1 (0:03 tot 0:06). Ik deel de kaartensets uit (werkblad deel A). De kaarten hebben nog geen jaartal.
+Ze gokken: dat mag. Ik laat ze hun volgorde onderaan het werkblad (opdracht A1) opschrijven voordat ik klik.
 Ik zeg nog niets over snelheid, bereik of blijvendheid.
 -->
 
@@ -62,31 +62,31 @@ Ik zeg nog niets over snelheid, bereik of blijvendheid.
 clicks: 1
 ---
 
-# Zo kwamen ze na elkaar
+# Dit is de echte volgorde
 
 <Tijdlijn />
 
 <!--
-ONTDEKKEN ronde 1, onthulling (0:06 tot 0:07). Bij klik 0 staan de namen door elkaar. Voor de klik: "Hoeveel kaarten stonden bij jullie op de goede plek?" (handen).
+ONTDEKKEN ronde 1, onthulling (0:06 tot 0:07). Bij klik 0 staan de namen door elkaar. Vóór de klik vraag ik: "Hoeveel kaarten stonden bij jullie op de goede plek?" (handen).
 Klik: de namen schuiven op plek, het jaartal verschijnt.
-Waarop de klas let: de afstanden tussen de jaartallen, en welke kaarten ze verkeerd had. Een leerling verklaart waarom zijn volgorde klopte of niet. Zeg erbij: jaartallen zijn bij benadering. Het gaat om de volgorde en de afstanden: van brief naar telegram duurde het eeuwen, van sms naar videobellen een paar jaar.
+De klas let op: de afstanden tussen de jaartallen, en welke kaarten ze verkeerd had. Een leerling legt uit waarom zijn volgorde klopte of niet. Ik zeg erbij: jaartallen zijn bij benadering. Het gaat om de volgorde en de afstanden: van brief naar telegram duurde het eeuwen, van sms naar videobellen een paar jaar.
 Chat is vanaf de jaren negentig op de computer, videobellen vanaf ongeveer 2003; op de telefoon rond 2010. Zie lesplan, Materiaal.
 -->
 
 ---
 
-# Leg de kaarten nog drie keer
+# Leg de kaarten nog drie keer, nu op drie vragen
 
 | Vraag | 1 | 2 | 3 |
 | --- | --- | --- | --- |
 | Snelheid: hoe lang duurt het? | dagen | uren | seconden |
 | Bereik: wie bereik je? | één huis | één persoon | een groep |
-| Blijvendheid: wat blijft er? | niets | bij jullie | ook bij bedrijf |
+| Blijvendheid: wat blijft er? | niets | bij jullie | ook bij een bedrijf |
 
 <!--
 ONTDEKKEN ronde 2 (0:07 tot 0:13). Per vraag leggen de tweetallen de kaarten in een rij van laag naar hoog (werkblad opdracht A2).
 Kaarten met hetzelfde niveau leggen ze onder elkaar. Ze schrijven per kaart een cijfer 1, 2 of 3 in de tabel.
-Loop rond en luister: "Waarom leg je telefoon hier?" Ik geef geen antwoorden. De tijdlijn onthult ze straks.
+Ik loop rond en luister: "Waarom leg je telefoon hier?" Ik geef geen antwoorden. De tijdlijn onthult ze straks.
 Vragen die helpen: "Wat staat er op de kaart waaruit je dat haalt?" "Wat verandert er als de ander niet thuis is?"
 Na ongeveer 5 minuten: "Zet je vinger op de rij die jou verraste." Dan door naar de doelen.
 -->
@@ -122,8 +122,8 @@ clicks: 1
 
 <!--
 UITLEG stap 1, snelheid (0:14 tot 0:16). Eén nieuw idee: snelheid is hoe lang het duurt voor de ander het heeft.
-Voor de klik: "Hoe zag jullie rij snelheid eruit?" Klik: de rij verschijnt. Brief dagen, telegram uren, daarna alles seconden.
-Zeg hardop: "De balk groeit twee keer en dan blijft hij staan. Sneller dan seconden kan contact niet worden."
+Vóór de klik vraag ik: "Hoe zag jullie rij snelheid eruit?" Klik: de rij verschijnt. Brief dagen, telegram uren, daarna alles seconden.
+Ik zeg hardop: "De balk groeit twee keer en dan blijft hij staan. Sneller dan seconden kan contact niet worden."
 Wat er niet bij komt: waarom de telefoon live is en sms niet. Dat zit in blijvendheid.
 -->
 
@@ -131,16 +131,16 @@ Wat er niet bij komt: waarom de telefoon live is en sms niet. Dat zit in blijven
 clicks: 1
 ---
 
-# Welke stap maakte contact voor het laatst veel sneller?
+# Welke stap maakte contact als laatste veel sneller?
 
 <Keuze :opties="['Brief naar telegram', 'Telegram naar telefoon', 'Telefoon naar sms', 'Sms naar chat']" :goed="1" />
 
 <!--
-CONTROLE 1 (0:16 tot 0:17). Wisbordjes, tegelijk omhoog, dan klikken.
+CONTROLE 1 (0:16 tot 0:17). De klas houdt de wisbordjes tegelijk omhoog. Daarna klik ik.
 Goed: B. Daarna wordt het niet meer merkbaar sneller (seconden).
 Wie A kiest, leest de rij verkeerd: brief naar telegram was ook een sprong, maar niet de laatste.
 Wie C of D kiest, denkt dat nieuwer ook sneller is. Terug naar de balken: alles na de telefoon heeft dezelfde hoogte.
-Minder dan 80% goed: de rij nog een keer samen lezen.
+Heeft minder dan 80% het goed, dan lezen we de rij nog een keer samen.
 -->
 
 ---
@@ -154,7 +154,7 @@ clicks: 1
 <!--
 UITLEG stap 2, bereik (0:17 tot 0:19). Eén nieuw idee: bereik is wie je kunt bereiken, en met hoeveel mensen tegelijk.
 Drie niveaus: een huis (brief, telegram, telefoon: je belde de gang, niet de persoon), een persoon (sms: waar hij ook is), een groep (chat, videobellen).
-Zeg hardop: "Bij de telefoon pakt een ouder op. Bij sms ben jij het zelf. Dat is een groot verschil, ook al is de snelheid gelijk."
+Ik zeg hardop: "Bij de telefoon pakt een ouder op. Bij sms ben jij het zelf. Dat is een groot verschil, ook al is de snelheid gelijk."
 Wat er niet bij komt: wat een groep met de omgang doet. Dat komt bij stap 4.
 -->
 
@@ -167,10 +167,10 @@ clicks: 1
 <Keuze :opties="['Telefoon', 'Sms', 'Chat', 'Telegram']" :goed="2" />
 
 <!--
-CONTROLE 2 (0:19 tot 0:20). Wisbordjes, tegelijk omhoog, dan klikken.
+CONTROLE 2 (0:19 tot 0:20). De klas houdt de wisbordjes tegelijk omhoog. Daarna klik ik.
 Goed: C (op de kaarten). Wie B kiest, verwart "persoon" met "groep": sms is één ontvanger.
 Wie A kiest, denkt aan een conferentiegesprek: terecht, maar dat was geen gewoon gebruik. Op de kaarten is chat de eerste.
-Minder dan 80% goed: de drie niveaus van bereik nog eens noemen, met een voorbeeld per niveau.
+Heeft minder dan 80% het goed, dan noem ik de drie niveaus van bereik nog eens, met een voorbeeld per niveau.
 -->
 
 ---
@@ -184,8 +184,8 @@ clicks: 1
 <!--
 UITLEG stap 3, blijvendheid (0:20 tot 0:22). Eén nieuw idee: blijvendheid is wat er na afloop over is, en bij wie.
 Niveau 1: niets (telefoon, videobellen: live, tenzij iemand opneemt). Niveau 2: bij jullie tweeën (brief, telegram, sms). Niveau 3: ook bij een bedrijf, en doorsturen kan.
-Zeg hardop: "Kijk naar de derde rij. Hij gaat omlaag bij de telefoon, omhoog bij chat, weer omlaag bij videobellen. Vragen: waarom?"
-Antwoord uit de klas ophalen: bellen gebeurt live, schrijven laat altijd iets achter.
+Ik zeg hardop: "Kijk naar de derde rij. Hij gaat omlaag bij de telefoon, omhoog bij chat, weer omlaag bij videobellen. Vragen: waarom?"
+Ik haal het antwoord uit de klas op: bellen gebeurt live, schrijven laat altijd iets achter.
 Wie bewaart het en wat doen ze ermee? Dat hoort bij de lessen over privacy. Hier alleen: bij chat is er een derde partij.
 -->
 
@@ -198,11 +198,11 @@ clicks: 1
 <Keuze :opties="['Telefoon en videobellen', 'Sms en chat', 'Brief en telegram', 'Telefoon en sms']" :goed="0" />
 
 <!--
-CONTROLE 3 (0:22 tot 0:23). Wisbordjes, tegelijk omhoog, dan klikken.
+CONTROLE 3 (0:22 tot 0:23). De klas houdt de wisbordjes tegelijk omhoog. Daarna klik ik.
 Goed: A. Wie B kiest, draait het om: die twee laten juist veel achter.
 Wie D kiest, vergeet dat een sms in je telefoon blijft staan.
 Nuance voor wie ernaar vraagt: ook een gesprek kan worden opgenomen. Dan is het niveau 3. Het niveau hangt af van wat mensen doen, niet alleen van de techniek.
-Minder dan 80% goed: kaarten van telefoon en sms naast elkaar leggen en de laatste regel lezen.
+Heeft minder dan 80% het goed, dan leg ik de kaarten van telefoon en sms naast elkaar en lees ik de laatste regel voor.
 -->
 
 ---
@@ -237,10 +237,10 @@ clicks: 1
 <Keuze :opties="['Door chat zijn mensen minder aardig.', 'Vroeger was contact echter.', 'Bellen is beleefder dan appen.', 'Een groepschat laat dertig mensen tegelijk een bericht lezen.']" :goed="3" />
 
 <!--
-CONTROLE 4 (0:25 tot 0:26). Wisbordjes, tegelijk omhoog, dan klikken.
+CONTROLE 4 (0:25 tot 0:26). De klas houdt de wisbordjes tegelijk omhoog. Daarna klik ik.
 Goed: D. A, B en C zijn meningen of beweringen over mensen: daar kun je over praten, maar de techniek zegt het niet.
-Wie A kiest, ziet geen verschil tussen "kan" en "gebeurt". Vraag: "Hoe zou je dat meten?" (en: zou het bij iedereen gelden?)
-Minder dan 80% goed: nog twee zinnen op het bord laten sorteren in kan of vinden.
+Wie A kiest, ziet geen verschil tussen "kan" en "gebeurt". Ik vraag: "Hoe zou je dat meten?" (en: zou het bij iedereen gelden?)
+Heeft minder dan 80% het goed, dan laat ik nog twee zinnen op het bord sorteren: kan of vinden.
 -->
 
 ---
@@ -267,8 +267,8 @@ Klik 1: "Snelheid. Noor spreekt in, het bericht is binnen seconden bij Sam. Dat 
 Klik 2: "Bereik. Dit gaat naar Sam, één persoon, waar hij ook is. Niveau 2. Stuur ik het naar de groepsapp, dan is het 3."
 Klik 3: "Blijvendheid. Het staat in de app, bij Sam en bij Noor, en bij het bedrijf. Sam kan het morgen nog eens horen. Niveau 3, en anders dan bij de telefoon."
 Klik 4: "Wat is nu nieuw? Het is de stem van de telefoon met de blijvendheid van een brief. Sam hoeft er niet bij te zijn."
-Zeg erbij: ik stel steeds dezelfde drie vragen, in dezelfde volgorde. Dat doen jullie zo ook.
-Verbinding: het spraakbericht is de stem van kaart 3 (telefoon) met de blijvendheid van kaart 1 (brief). Waarop de klas let: welk cijfer anders is dan bij de telefoon. Na klik 3 verklaart een leerling waarom blijvendheid hier 3 is.
+Ik zeg erbij: ik stel steeds dezelfde drie vragen, in dezelfde volgorde. Dat doen jullie zo ook.
+Verbinding: het spraakbericht is de stem van kaart 3 (telefoon) met de blijvendheid van kaart 1 (brief). De klas let op: welk cijfer anders is dan bij de telefoon. Na klik 3 legt een leerling uit waarom blijvendheid hier 3 is.
 -->
 
 ---
@@ -286,12 +286,12 @@ Schrijf drie cijfers op je wisbordje: snelheid, bereik, blijvendheid.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:35). Eerst in tweetallen een minuut overleggen, dan wisbordje.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:35). Eerst overleggen de tweetallen een minuut, daarna schrijven ze de cijfers op het wisbordje.
 Goed: 3, 3, 3 (seconden tot minuten, naar een adres dat bij een persoon hoort, bij een groep kan het ook, bewaard bij jou, de ander en de aanbieder).
 Wie 2 bij snelheid schrijft, denkt aan wachten op antwoord: het bericht is er wel in seconden.
 Wie 1 bij bereik schrijft, denkt aan een adres als een huisadres. Een e-mailadres hoort bij een persoon.
 Klik: de vraag waarom het toch anders voelt. Mogelijke antwoorden: formeler, minder snel een antwoord verwacht, andere gewoontes. Dat is stap 4: gewoontes, niet techniek.
-Haalt minder dan 80% de drie goede cijfers: nog een middel op het bord (voicemail), voordoen met de drie vragen, en wie twijfelt doet B1 samen met mij.
+Heeft minder dan 80% de drie cijfers goed, dan zet ik nog een middel op het bord (voicemail) en doe ik het voor met de drie vragen. Wie twijfelt, doet B1 samen met mij.
 Opmerking: e-mail is al 1971 uitgevonden maar werd pas in de jaren negentig gewoon. Een uitvinding is nog geen gebruik. Dat is historisch perspectief.
 -->
 
@@ -319,7 +319,7 @@ Klaar? Opdracht C op het werkblad.
 # Laat zien wat je meeneemt
 
 1. Waar ging blijvendheid omlaag, en waarom?
-2. Bericht verdwijnt na een uur: drie cijfers
+2. Verdwijnend bericht: geef de drie cijfers
 3. Een nieuwe gewoonte: kan of vinden?
 
 <!--

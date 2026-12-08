@@ -29,7 +29,7 @@ Selection sort (sorteren door selectie). Schrijf de letter op je wisbordje.
 <Keuze :opties="['1 5 3 8 6', '1 3 8 5 6', '3 5 1 6 8', '1 3 5 6 8']" :goed="1" />
 
 <!--
-VOORKENNIS (0:00 tot 0:04). Ophalen uit B1.4. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+VOORKENNIS (0:00 tot 0:04). Ophalen uit B1.4. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is B: het kleinste getal is 1, dat wisselt met de 5 vooraan.
 Wie A kiest, schuift alles op in plaats van te wisselen: "Dat is een andere manier. Daar komen we zo op."
 Wie C kiest, ruilt buren. Wie D kiest, doet alles in één keer.
@@ -76,7 +76,7 @@ clicks: 3
 
 - Uitvoeren: schrijf de rij na elke ronde
 - Tellen: vergelijkingen en wissels noteren
-- Kiezen: noem het algoritme en waarom
+- Kiezen: welk algoritme, en waarom
 
 </Stagger>
 
@@ -97,7 +97,7 @@ clicks: 12
 VOORDOEN, hardop denken (0:12 tot 0:18). Eerst afspreken wat ik tel: "Een vergelijking is twee getallen bekijken en zeggen welke groter is. Een wissel is twee kaarten ruilen van plek."
 Elke ronde dezelfde twee zinnen: "Ik pak de volgende kaart." en "Is de buur links groter?" Ja: wissel. Nee: ligt goed, ronde klaar.
 Klik 5: "Ik hoef de 3 niet meer te bekijken: links van de 5 is alles nog kleiner."
-Vanaf klik 6 zegt de klas "wissel" of "ligt goed" voor ik klik. Waarop de klas let: de buur links van de kaart die zakt. Na klik 12 verklaart een leerling waarom de 3 bij klik 5 niet meer bekeken hoeft te worden.
+Vanaf klik 6 zegt de klas "wissel" of "ligt goed" voordat ik klik. Waarop de klas let: de buur links van de kaart die zakt. Na klik 12 verklaart een leerling waarom de 3 bij klik 5 niet meer bekeken hoeft te worden.
 Klik 12: zeven vergelijkingen, vijf wissels. Selection sort deed op deze rij 10 vergelijkingen en 3 wissels (op het bord). "Is dat altijd zo? Dat zoeken we uit."
 -->
 
@@ -112,12 +112,12 @@ Insertion sort. Schrijf de letter op je wisbordje.
 <Keuze :opties="['3 6 8 2 5 4', '2 3 8 6 5 4', '2 3 6 8 5 4', '2 3 4 5 6 8']" :goed="2" />
 
 <!--
-CONTROLE 1 (0:18 tot 0:20), doel 1. Wisbordjes, tegelijk omhoog. Daarna klikken.
+CONTROLE 1 (0:18 tot 0:20), doel 1. Wisbordjes, tegelijk omhoog. Daarna klik ik.
 Goed is C. Ronde 1: 3 6 8 2 5 4. Ronde 2: de 8 ligt goed. Ronde 3: de 2 zakt helemaal naar voren.
 Wie A kiest, telt de rondes verkeerd: ronde 1 pakt de tweede kaart.
 Wie B kiest, doet selection sort: "Pak je het kleinste, of de volgende?"
 Wie D kiest, sorteert alles in één keer.
-Minder dan 80% goed: ronde 1 tot en met 3 samen doen met kaartjes vooraan in de klas.
+Heeft minder dan 80% het goed, dan doen we ronde 1 tot en met 3 samen met kaartjes vooraan in de klas.
 -->
 
 ---
@@ -129,7 +129,7 @@ clicks: 7
 <Wedstrijd :rij="[1, 2, 3, 4, 5, 6, 7, 8]" />
 
 <!--
-UITLEG stap 2 (0:20 tot 0:24). Eerst voorspellen, handen omhoog: wie is eerder klaar, of doen ze evenveel? Eén klik is één ronde voor allebei.
+UITLEG stap 2 (0:20 tot 0:24). De klas voorspelt eerst met handen omhoog: wie is eerder klaar, of doen ze evenveel? Eén klik is één ronde voor allebei.
 Waarop de klas let: de twee tellers. Na klik 7 verklaart een leerling in eigen woorden waarom selection sort 28 doet.
 Klik 1: "Selection sort weet niet dat de 1 al vooraan staat. Hij moet alle zeven anderen bekijken. Insertion sort pakt de 2, vraagt één keer: is 1 groter? Nee. Klaar."
 Klik 2 tot en met 7: de klas voorspelt de tellers. Eindstand 28 en 0 tegen 7 en 0.
@@ -146,13 +146,13 @@ clicks: 7
 <Wedstrijd :rij="[8, 7, 6, 5, 4, 3, 2, 1]" />
 
 <!--
-UITLEG stap 2 (0:24 tot 0:27). Weer eerst voorspellen. Dit gaat sneller dan de vorige slide.
+UITLEG stap 2 (0:24 tot 0:27). De klas voorspelt weer eerst. Dit gaat sneller dan de vorige slide.
 Waarop de klas let: de twee tellers, vooral het aantal wissels van insertion sort.
 Klik 1: insertion sort laat de 7 helemaal naar voren zakken.
 Klik 4: "Bij selection sort staat na vier rondes alles al goed, maar hij blijft zoeken."
 Eindstand: selection sort 28 en 4, insertion sort 28 en 28.
 Slotzin: "Nu is insertion sort niet sneller. En hij wisselt veel vaker: elke kaart moet langs alle anderen."
-Loopt de les uit: klik 1 tot en met 3, dan zeg ik "en zo gaat het door" en noem ik de eindstand.
+Loopt de les uit, dan doe ik klik 1 tot en met 3, zeg ik "en zo gaat het door" en noem ik de eindstand.
 -->
 
 ---
@@ -167,7 +167,7 @@ clicks: 1
 CONTROLE 2 (0:27 tot 0:29), doel 2. Wisbordjes, tegelijk omhoog.
 Goed is A: 5 + 4 + 3 + 2 + 1 = 15. Selection sort zoekt elke ronde de hele rest af, ook als de rij al klaar is.
 Wie B kiest, geeft het antwoord van insertion sort. Wie C kiest, denkt dat het algoritme ziet dat de rij klaar is. Wie D kiest, rekent 6 × 6.
-Minder dan 80% goed: terug naar slide 8 en 5 + 4 + 3 + 2 + 1 op het bord uitschrijven.
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 8 en schrijf ik 5 + 4 + 3 + 2 + 1 op het bord uit.
 -->
 
 ---
@@ -183,7 +183,7 @@ clicks: 1
 | 5 2 7 1 8 3 6 4 | <span v-click>28 vergelijkingen, 5 wissels</span> | <span v-click="1">18 vergelijkingen, 13 wissels</span> |
 
 <!--
-UITLEG stap 3 (0:29 tot 0:32). Voor ik klik: "Wat doet selection sort op de derde rij?" De klas zegt: 28. Dan klikken.
+UITLEG stap 3 (0:29 tot 0:32). Voordat ik klik, vraag ik: "Wat doet selection sort op de derde rij?" De klas zegt: 28. Dan klik ik.
 Ophalen uit B1.2: "Bij lineair zoeken had je een beste en een ergste geval. Wat was dat?" Dan: "Bij sorteren werkt het net zo. Het beste geval is de rij met het minste werk. Voor insertion sort is dat een gesorteerde rij."
 "Het ergste geval is de rij met het meeste werk. Voor insertion sort is dat een omgekeerde rij."
 "Bij selection sort zijn beste en ergste geval voor vergelijkingen gelijk: altijd 28."
@@ -193,7 +193,7 @@ Ophalen uit B1.2: "Bij lineair zoeken had je een beste en een ergste geval. Wat 
 clicks: 1
 ---
 
-# 1000 gesorteerde namen, één erbij. Wat is het snelst?
+# 1000 gesorteerde namen en één nieuwe. Welk algoritme is het snelst?
 
 De nieuwe naam komt achteraan. Schrijf de letter op je wisbordje.
 
@@ -232,7 +232,7 @@ BEGELEIDE INOEFENING en CONTROLE 4 (0:34 tot 0:39), doel 1 en 2. Ronde 1 doe ik 
 Ronde 2 en 3 in tweetallen, ronde 4 en 5 alleen. Daarna klikken: totaal op het wisbordje.
 Goed: 12 vergelijkingen, 9 wissels.
 Wie 11 heeft, is een vergelijking vergeten waarop het antwoord "nee" was. Ook "nee" is een vergelijking.
-Minder dan 80% goed: ronde 4 en 5 samen op het bord.
+Heeft minder dan 80% het goed, dan doen we ronde 4 en 5 samen op het bord.
 -->
 
 ---
@@ -253,9 +253,9 @@ Alleen. Kaartjes mogen op tafel. Klaar? Opdracht 6.
 <Timer :minuten="8" />
 
 <!--
-ZELFSTANDIG WERKEN (0:39 tot 0:47). Alleen starten als controle 3 en 4 goed gingen.
+ZELFSTANDIG WERKEN (0:39 tot 0:47). Ik begin pas als controle 3 en 4 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 6).
-Wie bij controle 3 of 4 fout had, werkt eerst met mij aan de makkelijkste opdracht van de route.
+Wie bij controle 3 of 4 een fout had, werkt eerst met mij aan de makkelijkste opdracht van de route.
 Ik loop eerst langs wie bij controle 1 of 4 twijfelde.
 Huiswerk havo: opdracht 5 (ongeveer 15 minuten). Vwo: 4d en opdracht 5 (ongeveer 20 minuten). Opdracht 6 is extra.
 -->

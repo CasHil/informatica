@@ -100,7 +100,7 @@ Vier controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbord
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Een mens leest het dossier en mag afwijken: uitsluitend geautomatiseerd? | B (nee, de medewerker kan echt afwijken) | 1 | Terug naar slide 7, lijn 2 en 3: wat kan de mens wel en niet? |
 | 2 | 11 | Welke afwijzing is goed uitgelegd? | D (feiten, zwaarte en bezwaar) | 2 | De vier vragen langs bij A en bij D |
-| 3 | 13 | Wie is verantwoordelijk als het systeem fout zit? | C (de gemeente) | 3 | Vraag: "Wie stuurt de brief?" |
+| 3 | 13 | Wie is verantwoordelijk als het systeem een fout maakt? | C (de gemeente) | 3 | Vraag: "Wie stuurt de brief?" |
 | 4 | 15 | Een mens, redenen, maar niets over bezwaar: wat ontbreekt? | A (hoe je de afwijzing aanvecht) | 3 en 2 | Werkblad opdracht 1a samen doen |
 
 De goede letters zijn A (voorkennis), B, D, C, A: de letters wisselen steeds.

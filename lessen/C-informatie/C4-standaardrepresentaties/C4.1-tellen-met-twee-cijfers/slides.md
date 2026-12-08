@@ -69,7 +69,7 @@ Alleen de spelregel uitleggen: een kaart ligt open of dicht, je telt de stippen 
 - Maak 11 en 6
 - Kan 11 op twee manieren?
 - Wat is het grootste getal?
-- Mist er een getal daaronder?
+- Ontbreekt er een getal daaronder?
 
 <Timer :minuten="4" />
 
@@ -117,8 +117,8 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Binair omzetten: schrijf de optelling op
-- Decimaal omzetten: noteer de rest per kaart
+- Binair naar decimaal: schrijf de optelling op
+- Decimaal naar binair: noteer per kaart
 - Uitrekenen: aantal getallen en grootste getal
 
 </Stagger>
@@ -191,7 +191,7 @@ CONTROLE 2 (0:22 tot 0:25). Doel 2. Wisbordjes, tegelijk omhoog. Daarna klikken:
 Wie 10101 kiest, zet de laatste 1 bij de kaart van 1 in plaats van bij die van 2 (dat is 21). Wie 11010 kiest, zet de 8 open waar de 4 hoort (dat is 26).
 Wie 01101 kiest, schrijft de goede kaarten van rechts naar links op (dat is 13).
 Controle van het antwoord door terug te lezen: 16 + 4 + 2 = 22. Dat doe je altijd: de twee richtingen controleren elkaar.
-Minder dan 80% goed: nog een getal op het bord, 19, regel voor regel, de klas zegt voor.
+Minder dan 80% goed: nog een getal op het bord, 19, regel voor regel, de klas zegt het mee.
 -->
 
 ---
@@ -259,7 +259,7 @@ Opdracht 2 op je werkblad. Bij 37 schrijf je op je wisbordje.
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:31 tot 0:37). Werkblad opdracht 2.
-2a (6): ik doe het op het bord, de klas zegt voor: 4 past, 2 past, 1 niet: 110. 2b (19): in tweetallen, vijf kaarten: 16 past, 8 niet, 4 niet, 2 en 1 wel: 10011. 2c (37): alleen, zes kaarten: 32, 16, 8, 4, 2, 1.
+2a (6): ik doe het op het bord, de klas zegt het mee: 4 past, 2 past, 1 niet: 110. 2b (19): in tweetallen, vijf kaarten: 16 past, 8 niet, 4 niet, 2 en 1 wel: 10011. 2c (37): alleen, zes kaarten: 32, 16, 8, 4, 2, 1.
 Na 2c: wisbordje omhoog. Dan klikken: 100101. Wie 10101 schrijft, laat een 0 weg: dat zijn vijf cijfers voor zes kaarten (en het is 21). Wie 100100 schrijft, laat de laatste 1 vallen terwijl er nog 1 bij moest (dat is 36).
 Wie 37 niet haalt, loopt nu vast bij het zelfstandig werken: samen 2c nog eens uitschrijven, met de rest erbij.
 Minder dan 80% goed: korte extra som op het bord (21) en het zelfstandig werken beperken tot opdracht 3a en 3b.
@@ -283,9 +283,9 @@ Klaar? Opdracht 7, of 5 op de computer. Ik kijk mee.
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:46). Alleen starten als controle 4 goed ging.
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 4 goed ging.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7, of 5 op de computer).
-Wie bij controle 4 onder de balk bleef, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en kijk ik eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Wie bij controle 4 onder de 80% bleef, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en kijk ik eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 5 (Python) is huiswerk. Computer opstarten kost te veel van deze negen minuten.
 -->
 
@@ -295,7 +295,7 @@ Opdracht 5 (Python) is huiswerk. Computer opstarten kost te veel van deze negen 
 
 1. Zet 10110 om naar decimaal
 2. Zet 25 om naar binair
-3. Grootste getal in één byte? Waarom?
+3. Wat is het grootste getal in één byte? Waarom?
 4. Wat snap je nog niet?
 
 <!--

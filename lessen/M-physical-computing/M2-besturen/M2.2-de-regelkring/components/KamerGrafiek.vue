@@ -110,14 +110,14 @@ const strook = computed(() => {
       <template v-if="props.modus === 'ontdek'">
         <p v-if="k === 0">Kamer: 15 graden, doel 20 graden. Twee manieren om te verwarmen.</p>
         <p v-if="k >= 1" class="kg-a-tekst">Vast schema, gewone dag: na een uur <b>{{ eind(A) }}</b></p>
-        <p v-if="k >= 2" class="kg-b-tekst">Zelfde schema, koude dag: na een uur <b>{{ eind(B) }}</b></p>
+        <p v-if="k >= 2" class="kg-b-tekst">Hetzelfde schema, koude dag: na een uur <b>{{ eind(B) }}</b></p>
         <p v-if="k >= 3" class="kg-c-tekst">Meten en bijsturen, koude dag: na een uur <b>{{ eind(C) }}</b></p>
       </template>
       <template v-else>
         <p v-if="k === 0">Meten en aan/uit zetten, een uur lang.</p>
         <p v-if="k >= 1">Na een uur: <b>{{ eind(D) }}</b></p>
         <p v-if="k >= 2">Hoger dan het doel: <b>{{ komma(hoogste.t - DOEL) }}</b> graden te warm.</p>
-        <p v-if="k >= 3">Verwarming aan of uit gezet: <b>{{ schakel.length }}</b> keer.</p>
+        <p v-if="k >= 3">De verwarming is <b>{{ schakel.length }}</b> keer aan of uit gezet.</p>
       </template>
     </div>
   </div>

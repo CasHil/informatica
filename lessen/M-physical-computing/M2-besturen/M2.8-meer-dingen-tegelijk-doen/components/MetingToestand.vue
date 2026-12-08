@@ -13,7 +13,7 @@ const klik = computed(() => Math.min($clicks.value ?? 0, 4))
 const toestand = computed(() => (klik.value === 2 || klik.value === 3 ? 'bezig' : 'rust'))
 const stap = computed(() => ([
   'Toestand rust. Elke ronde kijkt het programma op de klok.',
-  '2000 ms voorbij: geef de sensor opdracht en onthoud het moment.',
+  '2000 ms voorbij: start de meting en onthoud het moment.',
   'Toestand bezig. Het programma kijkt intussen verder naar lamp en knop.',
   '750 ms voorbij: de sensor is klaar.',
   'Lees de meting en ga terug naar rust.',

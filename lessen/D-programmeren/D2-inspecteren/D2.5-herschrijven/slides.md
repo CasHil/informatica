@@ -10,7 +10,7 @@ transition: slide-left
 
 # Herschrijven
 
-Zelfde gedrag, betere code
+Hetzelfde gedrag, betere code
 
 <!--
 VOORAF. Les D2.5. Vorige les: andermans code aanpassen (D2.4). Volgende les: elkaars code beoordelen (D2.6).
@@ -92,10 +92,10 @@ Wie het aantal regels goed had (drie: 5, 26 en 35): "Hoe wist je dat regel 32 er
 layout: statement
 ---
 
-# Wat op drie plekken staat, vergeet je op <Marker>één</Marker> plek
+# Staat iets op drie plekken, dan vergeet je er <Marker>één</Marker>
 
 <!--
-ONTDEKKEN (0:09 tot 0:10). De ontdekking in één zin. De vraag "is dit een kind?" staat drie keer in het programma. Bij elke wens moet je ze alle drie vinden, en geen test helpt je.
+ONTDEKKEN (0:09 tot 0:10). De ontdekking in één zin. De vraag "is dit een kind?" staat drie keer in het programma. Bij elke wens moet je ze alle drie vinden, en geen enkele test waarschuwt je.
 "Als die vraag op één plek stond, wat was de wens dan geweest?" Eén regel. Hoe je daar komt zonder iets stuk te maken, is deze les.
 -->
 
@@ -168,7 +168,7 @@ CONTROLE 1 (0:14 tot 0:16), doel 1. Wisbordjes, tegelijk omhoog. Daarna klikken.
 Goed is C: een andere naam, op elke plek, en het programma doet hetzelfde. Geen test verandert (de tests van tk krijgen de nieuwe naam mee; wat ze controleren blijft gelijk).
 Wie A of D kiest, ziet elke verandering als herschrijven. Vraag: "Moet er een test veranderen?"
 Wie B kiest: het programma doet iets nieuws. Dat is een wens, ook al blijven de oude tests groen.
-Minder dan 80% goed: terug naar de vorige slide, en bij elke optie samen "verandert er een test?"
+Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, en bij elke optie samen "verandert er een test?"
 -->
 
 ---
@@ -236,7 +236,7 @@ Vóór klik 3, 4 en 5 vraag ik: "Groen of rood?" Daarna klik ik. De klas let op 
 Klik 4: in tk zit de leeftijd in de dictionary, dus is_kind(p["leeftijd"]).
 Klik 5: de bon. De vraag staat nu op één plek.
 Klik 6: de wens van slide 3. Eén regel. Het gedrag verandert, dus de tests over 12 veranderen mee (D2.4). De 12 van de grote groep heb ik niet aangeraakt.
-Na klik 6: "Vier stappen, en na elke stap alle tests. Voelt langzaam. Kijk wat er gebeurt als het misgaat."
+Na klik 6: "Vier stappen, en na elke stap alle tests. Dat voelt langzaam. Kijk wat er gebeurt als het misgaat."
 -->
 
 ---
@@ -251,7 +251,7 @@ clicks: 1
 CONTROLE 2 (0:23 tot 0:25), doel 3. Wisbordjes, tegelijk omhoog. Daarna klikken.
 Goed is B: na elke stap alle tests.
 Wie A kiest, wil tempo maken. Gaat het mis, dan weet je niet in welke van de drie regels. Wie C kiest: dan staat de vraag er weer twee keer. Wie D kiest, ziet tests als iets wat in de weg zit: bij herschrijven verander je geen test.
-Minder dan 80% goed: terug naar de vorige slide, klik 3 en 4, met bij elke klik "groen of rood?"
+Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, klik 3 en 4, met bij elke klik "groen of rood?"
 -->
 
 ---
@@ -271,12 +271,12 @@ const tk = (regel) => `3|def is_kind(leeftijd):
 const g = (t) => ({ t, s: 'goed' })
 const standenR = [
   { code: tk('«is_kind(p)»'), tests: [g('de tests van prijs en totaal'), { t: 'tk(familie) == 2', s: 'fout', kreeg: 'TypeError' }, { t: 'tk(twaalf) == 0', s: 'fout', kreeg: 'TypeError' }, g('is_kind(11) en is_kind(12)')], zeg: 'Stap 3, te snel getypt. Rood. Vóór deze stap was alles groen.' },
-  { code: tk('p["leeftijd"] < 12'), tests: [g('de tests van prijs en totaal'), g('tk(familie) == 2'), g('tk(twaalf) == 0'), g('is_kind(11) en is_kind(12)')], zeg: 'Ik repareer niet in iets wat rood is. Ctrl+Z: terug naar groen.' },
+  { code: tk('p["leeftijd"] < 12'), tests: [g('de tests van prijs en totaal'), g('tk(familie) == 2'), g('tk(twaalf) == 0'), g('is_kind(11) en is_kind(12)')], zeg: 'Ik repareer niet in code die rood is. Ctrl+Z: terug naar groen.' },
   { code: tk('«is_kind(p["leeftijd"])»'), tests: [g('de tests van prijs en totaal'), g('tk(familie) == 2'), g('tk(twaalf) == 0'), g('is_kind(11) en is_kind(12)')], zeg: 'Dezelfde stap opnieuw. is_kind wil een leeftijd, geen hele persoon. Groen.' },
 ]
 </script>
 
-# Een test faalt? Draai je laatste stap terug
+# Een test is rood? Draai je laatste stap terug
 
 <Vangnet :standen="standenR" :maat="16" />
 
@@ -294,7 +294,7 @@ Bewust niet: versiebeheer. Terug kan met Ctrl+Z of met de kopie.
 clicks: 1
 ---
 
-# Na je vierde stap faalt een test. Wat eerst?
+# Na je vierde stap is een test rood. Wat eerst?
 
 <Keuze :opties="['Het hele programma sporen', 'De test aanpassen', 'De laatste stap terugdraaien', 'Doorgaan en straks kijken']" :goed="2" />
 
@@ -302,7 +302,7 @@ clicks: 1
 CONTROLE 3 (0:28 tot 0:30), doel 3. Wisbordjes, tegelijk omhoog. Daarna klikken.
 Goed is C: na stap 3 was alles groen, dus de fout zit in stap 4.
 Wie A kiest, vergeet dat het vóór de laatste stap groen was. Wie B kiest: bij herschrijven heeft de test altijd gelijk, het gedrag mocht niet veranderen. Wie D kiest: dan stapelen de fouten op en is het zoekgebied straks alles.
-Minder dan 80% goed: terug naar de vorige slide, klik 1.
+Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, klik 1.
 -->
 
 ---
@@ -349,7 +349,7 @@ BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:36), doel 2 en 3. Werkblad opdrac
 CONTROLE 4 op het wisbordje: regel 37 zoals hij wordt. Goed: elif is_senior(persoon["leeftijd"]):
 Wie is_senior(persoon) schrijft, maakt de fout van de vorige slide. Wie is_senior >= 65 schrijft, ziet de functie als een getal.
 Daarna pas klikken. 1d (de stappen in volgorde, met na elke stap alle tests) maakt wie klaar is; de rest bij het zelfstandig werken.
-Minder dan 80% goed: samen klik 4 van slide 9 nog eens: welk deel van de regel wordt het argument?
+Heeft minder dan 80% het goed, dan doen we klik 4 van slide 9 samen nog eens: welk deel van de regel wordt het argument?
 -->
 
 ---
@@ -364,7 +364,7 @@ Minder dan 80% goed: samen klik 4 van slide 9 nog eens: welk deel van de regel w
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:45). Alleen starten als controle 4 goed ging. Anders schrijf ik regel 7 en 37 samen met de klas op het bord.
+ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 4 goed ging. Anders schrijf ik regel 7 en 37 samen met de klas op het bord.
 Ik zeg de zes punten: wat (opdracht 2, vwo daarna 4a), hoe (alleen, de eerste twee minuten zonder hulp, na elke stap uitvoeren en het logboek invullen), hoe lang (de timer van negen minuten), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; ik zeg erbij wat huiswerk is) en klaar (opdracht 6).
 Schermen omhoog: zwembad2.py staat open. Eerst een kopie, dan alle tests.
 Wie bij controle 4 onder de balk bleef, werkt eerst met mij aan opdracht 2, alleen is_kind.
@@ -408,7 +408,7 @@ EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 1. b is herschrijven: het gedrag blijft gelijk, de tests ook. a verandert de uitkomst: een wens (doel 1).
 2. def huur(dagen, dagprijs): if dagen >= 7: return dagen * dagprijs - 5, anders return dagen * dagprijs. In huur_fiets: return huur(dagen, 8) (doel 2).
 3. Vóór de eerste stap en na elke stap: huur maken, tests; huur_fiets, tests; huur_step, tests (doel 3).
-Ik sorteer de briefjes op vraag 3. Wie alleen "aan het eind" schrijft, spreek ik begin D2.6 kort aan.
+Ik sorteer de briefjes op vraag 3. Wie alleen "aan het eind" schrijft, spreek ik aan het begin van D2.6 kort aan.
 -->
 
 ---

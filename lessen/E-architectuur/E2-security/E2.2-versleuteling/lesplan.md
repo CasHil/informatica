@@ -54,8 +54,8 @@ Het langste stuk uitleg achter elkaar is het hangslot op slide 12: 5 minuten, na
 **Slide 2, 3 minuten (controle 1).** Een vreemde leest mee op open wifi: welke eigenschap? Iedereen schrijft een letter en steekt op mijn teken tegelijk op.
 
 - Goed antwoord: C, vertrouwelijkheid.
-- Wie A kiest, denkt dat meelezen het bericht blokkeert. Wie B kiest: er is niets veranderd.
-- Vervolgvraag, mondeling: "In welke laag zit het meekijken?" (logische laag, de pakketjes onderweg). "Wat kun je eraan doen, zonder de wifi te veranderen?" Laat twee antwoorden komen en zeg: vandaag.
+- Wie A kiest, denkt dat meelezen het bericht blokkeert. Wie B kiest, vergeet dat er niets veranderd is.
+- Vervolgvraag, mondeling: "In welke laag zit het meekijken?" (logische laag, de pakketjes onderweg). "Wat kun je eraan doen, zonder de wifi te veranderen?" Ik laat twee antwoorden komen en zeg: "Dat doen we vandaag."
 - Ophaalvraag uit een eerdere unit (D1.4), mondeling: "Wat geeft `29 % 26` in Python?" Goed: 3, de rest bij delen door 26. Ik wacht minstens drie seconden, kies de leerling met een naamstokje en laat een tweede leerling het antwoord in eigen woorden herhalen. Zegt iemand 1 (het gedeelde aantal keren), dan is `%` nog niet vast: ik laat zien dat 29 min één keer 26 gelijk is aan 3. Ik heb dit straks nodig bij het doorlopen na de Z (`% 26`).
 
 ## Uitleg in kleine stappen
@@ -97,7 +97,7 @@ Vragen die helpen: "Wat moest de juf weten?" (niet de methode, wel het getal), "
 
 De klas voorspelt hoe Noor iets kan sturen dat alleen Sam opent. Ze let erop wat de meeluisteraar bij elke klik ziet. Een leerling verklaart waarom het open slot de meeluisteraar niets oplevert.
 
-**Slide 15, 3 minuten (HTTPS).** Eerst voorspellen bij klik 0: "Wat ziet de meeluisteraar bij gewoon HTTP?" (alles, ook het wachtwoord, hier een verzonnen wachtwoord). Per klik: "De server geeft zijn open slot. De browser verzint een sessiesleutel, doet hem in een kistje en stuurt het. De server opent het. Nu hebben beide dezelfde sleutel en gaat alles versleuteld." Waarom niet het slot voor alles: een sessiesleutel is veel sneller. Het slotje in de adresbalk betekent HTTPS. De klas let per klik op wat er op de lijn staat. Een leerling verklaart waarom na klik 4 niets leesbaar is.
+**Slide 15, 3 minuten (HTTPS).** Eerst voorspellen bij klik 0: "Wat ziet de meeluisteraar bij gewoon HTTP?" (alles, ook het wachtwoord, hier een verzonnen wachtwoord). Per klik: "De server geeft zijn open slot. De browser verzint een sessiesleutel, stopt hem in een kistje en stuurt het. De server opent het. Nu hebben beide dezelfde sleutel en gaat alles versleuteld." Waarom niet het slot voor alles: een sessiesleutel is veel sneller. Het slotje in de adresbalk betekent HTTPS. De klas let per klik op wat er op de lijn staat. Een leerling verklaart waarom na klik 4 niets leesbaar is.
 
 Code komt in de les niet op het scherm: opdracht 5 (Caesar in Python) is huiswerk en gaat van traceren (a en b) naar schrijven (c en d).
 
@@ -126,7 +126,7 @@ Wat de foute antwoorden betekenen:
 **Begeleide inoefening (slide 17, 4 minuten), werkblad opdracht 1.**
 
 - Ik doe: `RTWLJS` ontsleutelen met sleutel 5. Ik zeg: "Ontsleutelen is terug schuiven, want de sleutel is met vooruit schuiven gemaakt. R min 5 is M, T min 5 is O." Antwoord MORGEN.
-- Wij doen: `GEHEIM` versleutelen met sleutel 3. De klas zegt de letters voor, ik schrijf. Antwoord JHKHLP.
+- Wij doen: `GEHEIM` versleutelen met sleutel 3. De klas zegt de letters en ik schrijf ze op. Antwoord JHKHLP.
 - Jij doet (controle 6): op het wisbordje de eerste twee woorden van `OSQ REEV HI OERXMRI` met sleutel 4. Antwoord KOM NAAR (DE KANTINE).
 
 ## Zelfstandig werken
@@ -155,7 +155,7 @@ De instructie telt mee in de acht minuten en staat ook op de slide:
 
 De eerste minuut gaat op aan opstarten (opdracht opzoeken, alfabetstrook pakken). Havo: 1 + 4 + 3 = 8. Vwo: 1 + 2 (ik leg slide 19, `DhSpoor`, uit terwijl havo al zelf met opdracht 2 begint) + 4 (opdracht 4a en 4b) + 1 ruimte = 8.
 
-Wie bij moment 5 of 6 onder de balk bleef, werkt de eerste minuten met mij aan de makkelijkste opdracht, opdracht 2a, en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 en 4 vraag ik "Wat is je volgende stap?", bij opdracht 3 "Hoe controleer je dat?".
+Wie bij moment 5 of 6 onder de 80% bleef, werkt de eerste minuten met mij aan de makkelijkste opdracht, opdracht 2a, en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 en 4 vraag ik "Wat is je volgende stap?", bij opdracht 3 "Hoe controleer je dat?".
 
 **Huiswerk:** opdracht 5 (computer, ongeveer 15 minuten) en 3d (ongeveer 3 minuten) voor beide routes. Vwo erbij: 3a tot en met 3c (3 minuten) en 4c en 4d (ongeveer 10 minuten). Havo totaal ongeveer 18 minuten, vwo ongeveer 31 minuten. Opdracht 6 is extra (10 minuten). Vervalt slide 9 omdat de les uitloopt, dan is opdracht 6 voor iedereen huiswerk en mag opdracht 5 vervallen als hij niet af is.
 

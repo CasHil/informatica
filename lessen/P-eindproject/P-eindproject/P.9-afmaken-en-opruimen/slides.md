@@ -16,7 +16,7 @@ Eindproject, les 9: bouwronde 4
 VOORAF. Les P.9. Vorige les: bouwronde 3 (P.8). Volgende les: testen met echte gebruikers (P.10).
 Klaarleggen: werkblad P.9 (één per leerling), het plan en bouwlogboek van elke groep uit P.8, wisbordjes en stiften, briefjes voor het exit-ticket, mijn lijst voor de regelvragen.
 Elke groep heeft een computer met het product. Het voorbeeld is de voorraadhulp voor Dewi uit P.7 en P.8 (verzonnen).
-Vooraf: de koppeling van de groepen voor de README-test (om 0:42), net als bij de demo's in P.7.
+Vooraf maak ik de koppeling van de groepen voor de README-test (om 0:42), net als bij de demo's in P.7.
 -->
 
 ---
@@ -29,10 +29,10 @@ clicks: 1
 
 <!--
 VOORKENNIS (0:00 tot 0:02). Ophalen uit D2.5: herschrijven verandert de code, niet het gedrag.
-Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is B. De tests bewijzen dat het gedrag gelijk blijft: ze slagen voor en na elke stap.
 Wie A, C of D kiest, noemt wat je juist verandert. Vervolgvraag: "En hoe weet je dat het gedrag gelijk is?" Alle tests, na elke stap.
-Tweede vraag mondeling, uit D1.20: "Noem één van de vijf vragen voor leesbare code." Ik kies de leerling met een naamstokje en wacht minstens drie seconden. Die vragen heb ik straks nodig bij het opruimen.
+Tweede vraag, mondeling, uit D1.20: "Noem één van de vijf vragen voor leesbare code." Ik kies de leerling met een naamstokje en wacht minstens drie seconden. Die vragen heb ik straks nodig bij het opruimen.
 Brug: "Vandaag ruim je je eigen product zo op."
 -->
 
@@ -48,7 +48,7 @@ Schrijf een letter op.
 ONTDEKKEN (0:02 tot 0:03). Ik zeg: het is het einde van bouwronde 4. Jullie leveren je map aan Dewi. Wat ziet ze?
 Slide 4 laat de map van de groep van Noor, Daan en Yara zien. Eerst voorspellen: iedereen schrijft een letter, A tot en met H: welk bestand start de voorraadhulp?
 Bordjes omhoog; ik turf. Dan pas naar de volgende slide.
-De klas let op: wat weet de maker dat Dewi niet weet? Een leerling verklaart straks waarom niemand het kon raden.
+De klas let op: wat weet de maker dat Dewi niet weet? Straks legt een leerling uit waarom niemand het kon raden.
 -->
 
 ---
@@ -60,9 +60,9 @@ clicks: 2
 <Mapkeuze />
 
 <!--
-ONTDEKKEN (0:03 tot 0:05). De bordjes liggen verspreid. Klik 1: het is C, voorraad_nieuw2_def.py. De tests zijn E. "Kon Dewi dat raden?" Nee. Alleen de maker weet het. En de maker weet het over een week ook niet meer.
+ONTDEKKEN (0:03 tot 0:05). De antwoorden op de bordjes lopen uiteen. Klik 1: het is C, voorraad_nieuw2_def.py. De tests zijn E. "Kon Dewi dat raden?" Nee. Alleen de maker weet het. En de maker weet het over een week ook niet meer.
 Klik 2: de opgeruimde map. Drie bestanden. En de eerste regels van de README: typ python voorraadhulp.py. Nu hoeft Dewi niet te raden.
-Vraag een leerling: "Wat is er veranderd, behalve de namen?" Er is uitleg bij gekomen, en wat niet meer hoeft is weg.
+Ik vraag een leerling: "Wat is er veranderd, behalve de namen?" Er is uitleg bij gekomen, en wat niet meer hoeft is weg.
 -->
 
 ---
@@ -107,21 +107,21 @@ Koppeling aan de beoordeling: de opgeruimde code, de README en de bevroren lijst
 <!--
 UITLEG stap 1 (0:06 tot 0:07). Eén idee: bevriezen, dat is afspreken wat er niet meer bij komt. Wat er niet bij komt: geen nieuwe regels over versiebeheer.
 "Bevriezen betekent: het plan is vol. Een nieuw idee schrijf je op als idee voor later. Een fout die de hoofdtaak blokkeert, herstel je wel: dat is geen nieuwe functie, dat is afmaken."
-"Wat in P.8 niet af is en niet kritiek: dat wordt een bekend gebrek. Dat schrijf je in de README, met één zin voor de gebruiker: wat kan ze dan doen?"
+"Wat in P.8 niet af is en de hoofdtaak niet blokkeert, wordt een bekend gebrek. Dat schrijf je in de README, met één zin voor de gebruiker: wat kan ze dan doen?"
 -->
 
 ---
 clicks: 1
 ---
 
-# Een groepslid heeft een leuk idee voor een knop. Wat doe je?
+# Je groepsgenoot bedenkt een leuke knop. Wat doe je?
 
 <Keuze :opties="['Snel bouwen, het is maar even', 'In de README zetten alsof het er al is', 'Aan Dewi beloven', 'Opschrijven als idee voor later']" :goed="3" />
 
 <!--
 CONTROLE 1 (0:07 tot 0:08). Wisbordjes, tegelijk omhoog.
 Goed is D: de functies zijn bevroren, het idee gaat op de lijst voor later.
-Wie A kiest: "even" bestaat niet, elke functie kost testen en uitleg. Wie B kiest: een README die dingen belooft die er niet zijn, is erger dan geen README. Wie C kiest: je belooft iets wat je niet kunt waarmaken.
+Wie A kiest, vergeet dat "even" niet bestaat: elke functie kost testen en uitleg. Wie B kiest: een README die dingen belooft die er niet zijn, is erger dan geen README. Wie C kiest: je belooft iets wat je niet kunt waarmaken.
 Vervolgvraag: "En als de knop nodig is, omdat Dewi anders niet kan?" Dat is een blokkerende fout: herstellen mag. Het gaat om wat de hoofdtaak blokkeert.
 Heeft minder dan 80% het goed, laat dan slide 7 nog eens zien, de eerste twee regels, en geef nog een voorbeeld.
 -->
@@ -130,7 +130,7 @@ Heeft minder dan 80% het goed, laat dan slide 7 nog eens zien, de eerste twee re
 clicks: 4
 ---
 
-# Eén stap, alle tests. Faalt er één? Terug
+# Eén stap, dan alle tests. Faalt er één? Draai terug
 
 <script setup>
 const g = [{ t: 'bestel() == ["melk"]', s: 'goed' }, { t: 'verkoop("cola", 26) meldt cola', s: 'goed' }, { t: 'bestel() == ["melk", "cola"]', s: 'goed' }]
@@ -176,7 +176,7 @@ def bestel():
     for n in voorraad:
         if «is_bijna_op(n)»:
             l.append(n)
-    return l`, tests: rood, zeg: 'Stap 2: alle tests rood. Ik typte > in plaats van <. Laatste stap terug.' },
+    return l`, tests: rood, zeg: 'Stap 2: alle tests rood. Ik typte > in plaats van <. Ik draai de laatste stap terug.' },
   { code: `MINIMUM = 5
 voorraad = {"melk": 4, "cola": 30}
 def is_bijna_op(naam):
@@ -219,7 +219,7 @@ VOORDOEN, hardop denken (0:08 tot 0:11). Eén idee: opruimen is herschrijven (D2
 Twee vragen bij elke klik: "Wat is de kleinste stap?" en "Zijn de tests nog groen?"
 Klik 0: "De waarschuwing staat op twee plekken, met een 5 erin zonder naam. Alle tests slagen. Dat is mijn vangnet. Zonder tests ruim ik niet op."
 Klik 1: "Stap 1: 5 wordt MINIMUM, bovenaan. Alle tests: groen."
-Voor klik 2: "Stap 2: de vraag 'is het bijna op?' wordt een functie. Wie denkt dat het goed gaat?" De klas voorspelt groen of rood en let op de regel die verandert en op de drie tests. Een leerling zegt waarom de laatste stap terug moet. Ik loop de code regel voor regel na en noem de waarden hardop. Klik 2: rood! Ik typte > in plaats van <. "Test faalt. Ik repareer niet in iets wat rood is. Laatste stap terugdraaien."
+Vóór klik 2 zeg ik: "Stap 2: de vraag 'is het bijna op?' wordt een functie. Wie denkt dat het goed gaat?" De klas voorspelt groen of rood en let op de regel die verandert en op de drie tests. Een leerling zegt waarom de laatste stap terug moet. Ik loop de code regel voor regel na en noem de waarden hardop. Klik 2: rood! Ik typte > in plaats van <. "Test faalt. Ik repareer niets bovenop iets wat rood is. Laatste stap terugdraaien."
 Klik 3: de stap opnieuw, nu met <. Groen. De vraag staat op één plek.
 Klik 4: de namen: n wordt naam, a wordt aantal, l wordt lijst. Alle tests nog groen. De tests noemen alleen verkoop en bestel, dus die blijven staan.
 Slotzin: "Kleine stappen zijn niet traag. Grote stappen zijn traag: dan zoek je een fout in alles."
@@ -231,7 +231,7 @@ clicks: 1
 
 # Na een opruimstap faalt een test. Wat doe je?
 
-<Keuze :opties="['De laatste stap terugdraaien', 'De test aanpassen', 'Doorgaan, straks kijk je', 'De test weghalen']" :goed="0" />
+<Keuze :opties="['De laatste stap terugdraaien', 'De test aanpassen', 'Doorgaan en straks kijken', 'De test weghalen']" :goed="0" />
 
 <!--
 CONTROLE 2 (0:11 tot 0:12). Wisbordjes, tegelijk omhoog.
@@ -279,7 +279,7 @@ VOORDOEN, hardop denken (0:13 tot 0:14). Ik loop de vier vragen langs, één per
 "Starten: de exacte regel. Ik kopieer hem uit mijn terminal. Staat hier een fout in, dan start niemand het."
 "De hoofdtaak, in haar woorden: een levering invoeren. Niet: functie levering gebruiken."
 "Wat het niet kan: de zoekfunctie, uit mijn laten-liggen-lijst van P.8. Eén zin, en wat Dewi dan doet: blader met kiezen 1. Zo is het een eerlijk product, geen kapot product."
-Voor de beginzinnen van een README zie het werkblad (deel C).
+De beginzinnen van een README staan op het werkblad (deel C).
 -->
 
 ---
@@ -294,7 +294,7 @@ clicks: 1
 CONTROLE 3 (0:14 tot 0:15). Wisbordjes, tegelijk omhoog.
 Goed is C: de lezer kan het doen.
 Wie A kiest: dat is uitleg van de code, voor een andere README (vwo). Wie B kiest: het gaat over de makers, niet over wat Dewi doet. Wie D kiest: Dewi leest geen code.
-Heeft minder dan 80% het goed, ga dan terug naar slide 11: ik zeg de vier vragen hardop en een leerling zegt bij elke optie welke vraag het beantwoordt.
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 11: ik zeg de vier vragen hardop en een leerling zegt bij elke optie welke vraag het beantwoordt.
 -->
 
 ---
@@ -302,8 +302,8 @@ Heeft minder dan 80% het goed, ga dan terug naar slide 11: ik zeg de vier vragen
 # Staand overleg, dan bevriezen
 
 1. Wat is af? Wat staat nog open?
-2. Vergelijk schatting en werkelijk
-3. Open en niet kritiek: bekend gebrek
+2. Vergelijk schatting en werkelijke tijd
+3. Open en niet blokkerend: bekend gebrek
 4. Hand omhoog: aftekenen
 
 <Timer :minuten="7" />
@@ -313,7 +313,7 @@ ZELFSTANDIG WERKEN (0:15 tot 0:22). Ik zeg de zes punten, ze gelden voor de drie
 Eerst twee minuten staand overleg, zoals in P.5 en P.8: wat is af, wat staat nog open, waar kan ik hulp bij gebruiken?
 Dan werkblad deel A: de schatting van elke taak uit P.8 tegen de werkelijke tijd uit het logboek, en de bevroren lijst: wat is af, wat is open, wat wordt een bekend gebrek.
 Ik teken de bevroren lijst af (mijlpaal P.9a): zie het lesplan. Ik kijk daarbij ook of de eisenlijst en de functiekaarten zijn bijgewerkt (huiswerk van P.8). Voor de vergelijking: kwam de factor 1,5 uit? Meestal blijft er een afwijking over, en dat is een leerpunt voor een volgend project.
-Veel gezien: "nog één kleine functie". "Staat het op de lijst? Dan valt er iets af. Zo niet: idee voor later."
+Ik hoor vaak: "nog één kleine functie". Dan zeg ik: "Staat het op de lijst? Dan valt er iets af. Zo niet: idee voor later."
 -->
 
 ---
@@ -329,12 +329,12 @@ Veel gezien: "nog één kleine functie". "Staat het op de lijst? Dan valt er iet
 
 <!--
 ZELFSTANDIG WERKEN (0:22 tot 0:34). Werkblad deel B. De computers staan aan.
-Eerst: staan de tests op groen? Zo niet, eerst de fout of de test herstellen; de rest van de les loopt anders niet.
+Eerst: staan de tests op groen? Zo niet, eerst de fout of de test herstellen; anders loopt de rest van de les niet.
 Dan opruimen met de vijf vragen van D1.20 op het werkblad: één stap, dan alle tests. Vwo ook: dubbele code naar een functie (D2.5), met tests vooraf.
 Bestanden: één programma, één bestand voor de tests, een map "oud" als je iets wilt bewaren. De rest weg of in oud.
 Ik loop rond en vraag: "Wat was je laatste stap, en wat zeiden de tests?"
-Regelvraag aan wie die nog niet kreeg (P.8 of P.9): een regel van de code van het lid zelf.
-Om 0:30: "Nog vier minuten opruimen. Wat niet lukt, is huiswerk."
+Wie nog geen regelvraag kreeg (P.8 of P.9), krijgt er een over een regel uit de eigen code.
+Om 0:30 zeg ik: "Nog vier minuten opruimen. Wat niet lukt, is huiswerk."
 -->
 
 ---
@@ -350,14 +350,14 @@ Om 0:30: "Nog vier minuten opruimen. Wat niet lukt, is huiswerk."
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Werkblad deel C.
-Tot 0:42 schrijven. Om 0:42: de groepen wisselen. Een lid van een andere groep leest alleen de README en probeert het product te starten en de hoofdtaak te doen. De makers zwijgen en schrijven op wat niet lukt, zoals in P.7. Het product dat getest wordt, is de gedeelde versie (zoals in P.4 afgesproken), niet het bestand op de laptop van de maker: werkt het ook daar?
+Tot 0:42 schrijven de groepen. Om 0:42: de groepen wisselen. Een lid van een andere groep leest alleen de README en probeert het product te starten en de hoofdtaak te doen. De makers zwijgen en schrijven op wat niet lukt, zoals in P.7. Het product dat getest wordt, is de gedeelde versie (zoals in P.4 afgesproken), niet het bestand op de laptop van de maker: werkt het ook daar?
 Om 0:45 moet elke groep een lijst hebben met wat niet lukte, en een besluit: herstellen (in de README of in het product, als het een blokkerende fout is) of een bekend gebrek.
 Ik teken af (mijlpaal P.9b): zie het lesplan.
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Wat mag na het bevriezen nog wel en niet?
 2. Een test faalt na een opruimstap. Wat doe je?
@@ -365,19 +365,19 @@ Ik teken af (mijlpaal P.9b): zie het lesplan.
 4. Wie test jullie in P.10, en wanneer?
 
 <!--
-EXIT-TICKET (0:45 tot 0:49). Na de les noteer ik per vraag het percentage goed en fout. Eerst bewaren en delen (vastleggen en delen zoals in P.4). Dan op een briefje, alleen, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:45 tot 0:49). Na de les noteer ik per vraag het percentage goed en fout. Eerst bewaren en delen de leerlingen hun werk (vastleggen en delen zoals in P.4). Dan schrijft iedereen alleen op een briefje met naam en levert het in bij de deur.
 1) Wel: fouten herstellen (zeker de blokkerende), opruimen, README. Niet: nieuwe functies. Een idee gaat op de lijst voor later. Doel 1.
 2) De laatste stap terugdraaien: de test heeft gelijk, het gedrag mocht niet veranderen. Doel 2.
 3) Wat is het en voor wie, hoe start je het, hoe doe je de hoofdtaak, wat kan het niet. Doel 3.
-4) Namen en een moment: de echte gebruiker, of een klasgenoot. Zie P.10: testers regelen kost een of twee dagen.
-Huiswerk: opruimen en de README af. Havo ongeveer 20 minuten. Vwo ongeveer 30 minuten: ook dubbele code in functies en een stuk voor ontwikkelaars in de README.
+4) Namen en een moment: de echte gebruiker, of een klasgenoot. Testers regelen kost één of twee dagen (zie P.10).
+Huiswerk: opruimen en de README afmaken. Voor havo ongeveer twintig minuten, voor vwo ongeveer dertig minuten: ook dubbele code in functies en een stuk voor ontwikkelaars in de README.
 -->
 
 ---
 layout: end
 ---
 
-# Volgende les testen echte gebruikers
+# Volgende les: testen met echte gebruikers
 
 Zorg dat ze er zijn
 

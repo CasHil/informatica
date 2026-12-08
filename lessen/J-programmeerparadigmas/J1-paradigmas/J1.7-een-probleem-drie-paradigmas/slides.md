@@ -26,7 +26,7 @@ clicks: 1
 <Keuze :opties="['def dubbel(x): return 2 * x', 'def kwadraat(x): return x * x', 'def noteer(x): lijst.append(x)', 'def plus_een(x): return x + 1']" :goed="2" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). CONTROLE 0, ophalen uit J1.2. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+VOORKENNIS (0:00 tot 0:03). CONTROLE 0, ophalen uit J1.2. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Pas daarna klik ik.
 Goed: C. noteer verandert iets buiten de functie: de lijst. De andere drie geven alleen een waarde terug.
 Wie A, B of D kiest, ziet "doet iets" als bijwerking. Een return is geen bijwerking.
 Vervolgvraag mondeling: "Welk van de drie paradigma's uit J1.1 vermijdt bijwerkingen?" Functioneel.
@@ -62,7 +62,7 @@ Schrijf je antwoord op. **18**
 <!--
 ONTDEKKEN (0:03 tot 0:05). Klik 1: de regel. Eerst laat ik de klas rekenen, iedereen schrijft het totaal op het wisbordje.
 Goed: 18 (3 plus 6 plus 1 plus 8). Wie 20 heeft, vergat de korting; wie 19 heeft, gaf maar één product korting.
-Klik 2: het antwoord. Zeg erbij: "Sam, Noor en Daan schrijven hier alle drie een programma voor. Alle drie geven 18."
+Klik 2: het antwoord. Ik zeg erbij: "Sam, Noor en Daan schrijven hier alle drie een programma voor. Alle drie geven 18."
 De mand is een lijst van dictionaries (D1.17).
 -->
 
@@ -85,8 +85,8 @@ def totaal(mand):
 
 <!--
 ONTDEKKEN (0:05 tot 0:06). Eén minuut lezen, niet uitleggen. De klas heeft ook het werkblad met alle drie de programma's.
-Vraag: "Wat doet dit programma, in je eigen woorden?" Een leerling vat het samen.
-Nog niets zeggen over paradigma's.
+Ik vraag: "Wat doet dit programma, in je eigen woorden?" Een leerling vat het samen.
+Ik zeg nog niets over paradigma's.
 -->
 
 ---
@@ -107,7 +107,7 @@ def totaal(mand):
 
 <!--
 ONTDEKKEN (0:06 tot 0:07). Noor schrijft een functie die één product doet en geeft de rest aan map en sum (J1.3).
-Eén minuut lezen. Vraag: "Waar staat hier de lus?" Er is geen lus: map doet dat.
+Eén minuut lezen. Ik vraag: "Waar staat hier de lus?" Er is geen lus: map doet dat.
 -->
 
 ---
@@ -142,10 +142,10 @@ Dat staat op het werkblad. Eén minuut lezen.
 2. Waar staat de regel voor de korting?
 
 <!--
-ONTDEKKEN (0:08 tot 0:10). In tweetallen, 2 minuten, met het werkblad opdracht 1 voor zich. Schrijf per programma twee antwoorden.
-Loop rond. Verwacht: Sam: som en prijs veranderen, regel in de lus. Noor: niets verandert, regel in een eigen functie. Daan: som verandert, de regel zit in het product.
-Wie bij Noor "som" noemt, ziet geen verschil tussen sum() en een eigen variabele: vraag "Wordt er in jouw programma iets veranderd?"
-Noteer op het bord drie keer twee woorden. Daarna de animatie.
+ONTDEKKEN (0:08 tot 0:10). In tweetallen, 2 minuten, met het werkblad opdracht 1 voor zich. De klas schrijft per programma twee antwoorden op.
+Ik loop rond. Ik verwacht: Sam: som en prijs veranderen, regel in de lus. Noor: niets verandert, regel in een eigen functie. Daan: som verandert, de regel zit in het product.
+Wie bij Noor "som" noemt, ziet geen verschil tussen sum() en een eigen variabele. Dan vraag ik: "Wordt er in jouw programma iets veranderd?"
+Ik noteer op het bord drie keer twee woorden. Daarna de animatie.
 -->
 
 ---
@@ -157,12 +157,12 @@ clicks: 4
 <DrieWegen />
 
 <!--
-ONTDEKKEN (0:10 tot 0:12). Bedien in het venster dat de klas ziet. Eerst voorspellen, dan klikken: "Wat zie je bij Sam gebeuren?"
+ONTDEKKEN (0:10 tot 0:12). Bedien in het venster dat de klas ziet. Eerst laat ik de klas voorspellen, dan klik ik: "Wat zie je bij Sam gebeuren?"
 Klik 1, Sam: het vakje som krijgt vier keer een nieuwe waarde: 0, 3, 9, 10, 18. De oude waarden zijn weg. Dat is de toestand uit J1.1: ze verandert bij elke stap.
 Klik 2, Noor: geen vakje krijgt een nieuwe waarde; elke stap maakt een nieuwe lijst. Zonder bijwerking.
 Klik 3, Daan: de regel zit niet in de lus maar bij het product. Elk product weet zijn eigen prijs na korting.
 De klas let op welk vakje een nieuwe waarde krijgt. Een leerling verklaart waarom bij Noor niets verandert.
-Klik 4: de vergelijking. Zeg: "Alle drie geven 18. Wat verschilt, is wat verandert en waar de regel woont. Dat zijn kenmerken van een paradigma."
+Klik 4: de vergelijking. Ik zeg: "Alle drie geven 18. Wat verschilt, is wat verandert en waar de regel woont. Dat zijn kenmerken van een paradigma."
 -->
 
 ---
@@ -181,9 +181,9 @@ clicks: 3
 
 <!--
 DOELEN (0:12 tot 0:13). De doelen komen na de ontdekking: de klas heeft zelf gezien waar de drie programma's verschillen.
-Waarom dit ertoe doet: wie meer dan één manier van denken kent, hoeft niet elk probleem met dezelfde hamer te lijf. Dat is de basis voor J2.1, waar je gaat kiezen.
+Waarom dit ertoe doet: wie meer dan één manier van denken kent, hoeft niet elk probleem met dezelfde hamer aan te pakken. Dat is de basis voor J2.1, waar je gaat kiezen.
 Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij de controlemomenten en het exit-ticket op terug.
-Koppel: doel 1 hoort bij controle 1, doel 2 bij controle 2 en 4, doel 3 bij controle 3. Alle drie komen terug in het exit-ticket.
+Ik koppel: doel 1 hoort bij controle 1, doel 2 bij controle 2 en 4, doel 3 bij controle 3. Alle drie komen terug in het exit-ticket.
 -->
 
 ---
@@ -202,9 +202,9 @@ clicks: 3
 
 <!--
 UITLEG stap 1 (0:13 tot 0:15). Eén nieuw idee: je herkent een paradigma aan wat er verandert en waar de regel woont.
-Per klik wijs ik terug naar de animatie: Sam, Noor, Daan. Benoem dat er geen "zuivere" programma's bestaan: Daans lus is imperatief, binnen een object.
+Per klik wijs ik terug naar de animatie: Sam, Noor, Daan. Ik zeg dat er geen "zuivere" programma's bestaan: Daans lus is imperatief, binnen een object.
 "Overheerst" is dus het woord: waar zit het meeste van het denken? Bij Daan: in het object.
-Havo en vwo hetzelfde. Niets over wanneer je wat kiest: dat is J2.1.
+Havo en vwo krijgen hetzelfde. Ik zeg niets over wanneer je wat kiest: dat is J2.1.
 -->
 
 ---
@@ -225,11 +225,11 @@ class Teller:
 <Keuze :opties="['Objectgeoriënteerd', 'Functioneel', 'Imperatief', 'Geen van de drie']" :goed="0" />
 
 <!--
-CONTROLE 1 (0:15 tot 0:17). Doel 1. Wisbordjes, tegelijk omhoog.
+CONTROLE 1 (0:15 tot 0:17). Doel 1. Wisbordjes gaan tegelijk omhoog.
 Goed: A. Er is een klasse met een attribuut (stand) en een methode (omhoog): gegevens en gedrag samen.
-Wie C kiest, ziet de toewijzing self.stand = self.stand + 1 en de veranderende waarde. Dat klopt: binnen het object staat imperatieve code. Zeg: "Welk woord staat er om de code heen?" Class.
+Wie C kiest, ziet de toewijzing self.stand = self.stand + 1 en de veranderende waarde. Dat klopt: binnen het object staat imperatieve code. Ik vraag: "Welk woord staat er om de code heen?" Class.
 Wie B kiest: een functie die iets buiten zichzelf verandert (self.stand) is juist niet functioneel.
-Minder dan 80% goed: nog één fragment op het bord: een functie met map en sum (functioneel). Laat de klas het kenmerk zoeken.
+Heeft minder dan 80% het goed, dan zet ik nog één fragment op het bord: een functie met map en sum (functioneel). De klas zoekt het kenmerk.
 -->
 
 ---
@@ -254,14 +254,14 @@ const standen = [
 <Vangnet :standen="standen" :nummers="false" :maat="18" kolommen="minmax(0, 1.8fr) minmax(0, 1fr)" />
 
 <!--
-VOORDOEN (0:17 tot 0:24). Eén klik per stand. Drie tests blijven gelijk; de code verandert. Dit is herschrijven uit D2.5, nu naar een ander paradigma.
+VOORDOEN (0:17 tot 0:24). Bij elke stand hoort één klik. Drie tests blijven gelijk; de code verandert. Dit is herschrijven uit D2.5, nu naar een ander paradigma.
 Stand 0: "Dit is imperatief. De lus loopt langs de cijfers, de if kiest, aantal telt op. Eén variabele verandert: aantal."
 Klik 1: "Stap 1: de voorwaarde krijgt een eigen functie. Waarom? In filter heb ik straks een functie nodig die ja of nee zegt. De tests blijven groen: gedrag gelijk."
-Voor klik 2 vraag ik: "Ik zet de lus om naar filter. Wat gaat er mis als ik > typ in plaats van >=?" Eerst voorspellen. Dan klikken.
+Vóór klik 2 vraag ik: "Ik zet de lus om naar filter. Wat gaat er mis als ik > typ in plaats van >=?" De klas voorspelt eerst. Dan klik ik.
 Klik 2: "Rood. 5,5 is nu geen voldoende meer. De test van de grens ving het. Dit is het vangnet."
 Klik 3: "Terug naar >=. Groen. Kijk: nergens verandert een variabele. filter houdt de voldoendes over, len telt ze. De regel voor aantal = aantal + 1 is weg, want len doet het tellen."
 De klas let op de testkolom. Een leerling verklaart waarom de test van de grens rood werd. Ik loop de code regel voor regel na en zeg de waarden hardop.
-Benoem wat er niet bij komt: geen map, geen reduce, geen lambda; alleen filter, len en list.
+Ik benoem wat er niet bij komt: geen map, geen reduce, geen lambda; alleen filter, len en list.
 -->
 
 ---
@@ -280,7 +280,7 @@ return len(list(filter(is_voldoende, cijfers)))
 CONTROLE 2 (0:24 tot 0:26). Doel 2. Wisbordjes.
 Goed: B. filter houdt de voldoendes over, len telt hoeveel er zijn.
 Wie D kiest: filter selecteert, het telt niet. Wie A kiest: sum telt de waarden op (4 plus 5,5 plus 8), niet het aantal. Wie C kiest, haalt map door elkaar met filter: map verandert elk getal, filter houdt er een deel over.
-Minder dan 80% goed: nog één keer klik 3 van de vorige slide en de lijst [8, 5.5] laten zien: len geeft 2, sum geeft 13,5.
+Heeft minder dan 80% het goed, dan doe ik klik 3 van de vorige slide nog één keer en laat ik de lijst [8, 5.5] zien: len geeft 2, sum geeft 13,5.
 -->
 
 ---
@@ -295,7 +295,7 @@ Cola kost 2. Wat past elk programma aan?
 
 <!--
 UITLEG stap 2 (0:26 tot 0:28). Eén nieuw idee: een paradigma verschilt ook in waar een nieuwe eis ingrijpt.
-Tweetallen, 1 minuut: "Waar zou jij ingrijpen in Sam, Noor of Daan?" Schrijf het op het werkblad (opdracht 4). Nog niet beantwoorden.
+Tweetallen, 1 minuut: "Waar zou jij ingrijpen in Sam, Noor of Daan?" De klas schrijft het op het werkblad (opdracht 4). Ik beantwoord het nog niet.
 Gewone kassa-uitkomst met een fles cola van 2 erbij: 3 plus 6 plus 1 plus 8 plus 3 = 21.
 -->
 
@@ -311,8 +311,8 @@ clicks: 1
 CONTROLE 3 (0:28 tot 0:30). Doel 3. Wisbordjes.
 Goed: D. Bij Daan maak je een klasse Fles(Product) met een eigen te_betalen(). De lus roept product.te_betalen() aan en weet niet welk soort product het is: polymorfie uit J1.6. De lus verandert niet.
 Wie A kiest, beschrijft de ingreep in Sam: daar verandert de lus wel (één if erbij). Wie C kiest, bedenkt iets wat niet bestaat.
-Zeg na de klik: Sam: een if in de lus (3 regels). Noor: een if in met_korting. Daan: één nieuwe klasse, de rest blijft.
-Maar: dit maakt Daan niet "beter". Daan heeft meer regels om te beginnen (de klassen). Wanneer wat past: J2.1.
+Na de klik zeg ik: Sam: een if in de lus (3 regels). Noor: een if in met_korting. Daan: één nieuwe klasse, de rest blijft.
+Maar dit maakt Daan niet "beter". Daan heeft meer regels om te beginnen (de klassen). Wanneer wat past: J2.1.
 -->
 
 ---
@@ -332,7 +332,7 @@ def lange_namen(namen):
 
 <!--
 BEGELEIDE INOEFENING (0:30 tot 0:35). Werkblad opdracht 2. Ik doe de eerste stap: "Welke regel is de voorwaarde? len(naam) > 3. Die krijgt een eigen functie."
-Wij doen de tweede (in tweetallen, op papier): welke regel is de bewerking? naam.upper().
+We doen de tweede (in tweetallen, op papier): welke regel is de bewerking? naam.upper().
 Jij doet de derde: schrijf de functionele versie: list(map(hoofdletters, filter(is_lang, namen))).
 CONTROLE 4: na de derde stap schrijft iedereen de regel return ... op het wisbordje en laat hem zien. Ik tel wie het goed heeft; 80% is genoeg.
 Goed: return list(map(hoofdletters, filter(is_lang, namen))). Veelgemaakt: map en filter omgedraaid (eerst upper, dan lengte: werkt, maar het is een andere volgorde; zie antwoorden).
@@ -345,17 +345,17 @@ Op de computer testen kan thuis.
 
 - Havo: opdracht 3a, 4. Vwo: 4, 5
 - Alleen; eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Hulpkaart, dan je buur, dan ik
 - Ik kijk mee. Klaar? Opdracht 6
 
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG (0:35 tot 0:46). Alleen starten als controle 4 voor ongeveer 80% goed ging.
+ZELFSTANDIG (0:35 tot 0:46). Begin pas als ongeveer 80% van de klas controle 4 goed had.
 Havo: opdracht 3 (5 minuten) en opdracht 4 (5 minuten). Vwo: opdracht 4 (5 minuten) en opdracht 5 op papier (5 minuten). Eén minuut om te starten. Uitvoeren op de computer is huiswerk.
 Wat niet af is, is huiswerk: havo ongeveer 15 minuten, vwo ongeveer 20 minuten.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee, geen cijfer; huiswerk doe je thuis) en klaar (opdracht 6).
-Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 2b. Over de aanpak vraag ik: "Hoe controleer je dat?" Loop eerst langs wie bij een controle twijfelde.
+Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 2b. Over de aanpak vraag ik: "Hoe controleer je dat?" Ik loop eerst langs wie bij een controle twijfelde.
 -->
 
 ---
@@ -367,8 +367,8 @@ Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 2b. Over de a
 3. Bij welk programma verandert de lus niet?
 
 <!--
-AFSLUITING (0:46 tot 0:50). Briefje, naam erop, bij de deur inleveren. 4 minuten.
+AFSLUITING (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam en leveren het in bij de deur. 4 minuten.
 Vraag 1 (doel 1): objectgeoriënteerd; gegevens en gedrag samen in het product. Vraag 2 (doel 2): functie met is_even en len(list(filter(...))). Vraag 3 (doel 3): bij Daan met een klasse Fles.
 Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 1, dan laat ik aan het begin van J2.1 eerst één extra programma herkennen.
-Vooruitblik: volgende les kies je zelf welk paradigma bij welk probleem past.
+Vooruitblik: in de volgende les kies je zelf welk paradigma bij welk probleem past.
 -->

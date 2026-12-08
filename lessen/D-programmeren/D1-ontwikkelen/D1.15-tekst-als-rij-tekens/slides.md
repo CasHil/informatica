@@ -38,7 +38,7 @@ print(aantal)
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.14: door een lijst lopen en tellen met een if.
-Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is A: alleen de 3 en de 5 zijn kleiner dan 6. De 6 zelf niet.
 Wie B kiest, telt de 6 mee (kleiner dan of gelijk aan). Wie C kiest, telt de elementen op (3 + 5) in plaats van steeds 1. Wie D kiest, telt alle rondes.
 Bij veel fouten, of na een zwak exit-ticket van D1.14: spoortabel op het bord met de kolommen cijfer, telt mee? en aantal.
@@ -138,7 +138,7 @@ CONTROLE 1 (0:14 tot 0:16). Wisbordjes, tegelijk omhoog.
 Goed is B: vier letters, een spatie en zes letters. De spatie is ook een teken en heeft een eigen vakje, met index 4.
 Wie A kiest, telt alleen de letters. Dat is de fout die ik hier wil vangen. Wie C kiest, telt de woorden. Wie D kiest, telt te ver of rekent de aanhalingstekens half mee: die horen niet bij de tekst.
 Vervolgvraag mondeling: "Wat is naam[4]?" De spatie. "En naam[5]?" De B.
-Minder dan 80% goed: de naam op het bord in vakjes schrijven, met de indexen eronder.
+Heeft minder dan 80% het goed, dan schrijf ik de naam op het bord in vakjes, met de indexen eronder.
 -->
 
 ---
@@ -266,7 +266,7 @@ print(nieuw)
 CONTROLE 2 (0:26 tot 0:28). Wisbordjes, tegelijk omhoog.
 Goed is A: elke ronde komen er twee tekens achter: het teken en een uitroepteken. Na ronde 1 h!, na ronde 2 h!o!, na ronde 3 h!o!i!
 Wie B kiest, plakt het uitroepteken één keer, alsof het na de lus staat. Wie C kiest, denkt dat nieuw elke ronde opnieuw begint: alleen de laatste ronde blijft over. Wie D kiest, vergeet het teken zelf.
-Minder dan 80% goed: spoortabel op het bord met de kolommen teken en nieuw.
+Heeft minder dan 80% het goed, dan maak ik op het bord een spoortabel met de kolommen teken en nieuw.
 -->
 
 ---
@@ -315,7 +315,7 @@ CONTROLE 3 (0:30 tot 0:32). Wisbordjes, tegelijk omhoog.
 Goed is B: regel 2 maakt een nieuwe tekst SAM, maar niemand bewaart of print hem. In naam zit nog steeds Sam.
 Wie A kiest, denkt dat de methode de tekst zelf verandert, zoals append een lijst verandert. Dat is de fout die ik hier wil vangen. Wie C kiest, haalt upper en lower door elkaar en maakt dezelfde fout. Wie D kiest, heeft onthouden dat veranderen niet mag en denkt dat de methode daarom een fout geeft.
 Vervolgvraag mondeling: "Welke regel moet anders om SAM te printen?" naam = naam.upper(), of print(naam.upper()).
-Minder dan 80% goed: terug naar de vorige slide, rij 3. Op het bord twee vakjes tekenen: naam met Sam erin, en los daarnaast de nieuwe tekst SAM die nergens in gaat.
+Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, rij 3. Ik teken op het bord twee vakjes: naam met Sam erin, en los daarnaast de nieuwe tekst SAM die nergens in gaat.
 -->
 
 ---
@@ -334,11 +334,11 @@ Opdracht 1c: schrijf de uitvoer op je wisbordje.
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:32 tot 0:37). Op papier.
-1a doe ik voor op het bord, de klas zegt voor (ik doe, jullie helpen): na elk teken een streepje. Uitvoer l-e-s-
+1a doe ik voor op het bord en de klas zegt wat ik moet opschrijven (ik doe, jullie helpen): na elk teken een streepje. Uitvoer l-e-s-
 1b in tweetallen (wij doen): het teken komt nu vóór wat er al was. Uitvoer door: het woord rood staat achterstevoren.
 1c alleen (jij doet): galgje met het woord appel en de letter p. Dan klikken en op het wisbordje: de uitvoer. Goed: _pp__
 Wie _p___ schrijft, stopt na de eerste treffer. Wie pp schrijft, vergeet de else. Wie appel schrijft, denkt dat de tekst zelf geprint wordt.
-Minder dan 80% goed: 1c samen op het bord, daarna pas zelfstandig werken.
+Heeft minder dan 80% het goed, dan doen we 1c samen op het bord. Pas daarna gaat de klas zelfstandig werken.
 -->
 
 ---
@@ -346,7 +346,7 @@ Minder dan 80% goed: 1c samen op het bord, daarna pas zelfstandig werken.
 # Nu jij: werk verder op het werkblad
 
 - Havo: 2, 3a. Vwo: 3, daarna 4a
-- Alleen; eerste twee minuten zonder hulp
+- Alleen, de eerste twee minuten zonder hulp
 - Vast? Hulpkaart, dan buur, dan ik
 - Klaar? Opdracht 7. Ik kijk mee
 
@@ -357,7 +357,7 @@ ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 4 goed ging.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 7).
 Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 2. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 2 is op papier, opdracht 3 en 4 op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
-Veel gezien: de lege tekst in de lus zetten (dan blijft alleen het laatste teken over), teken == a zonder aanhalingstekens (NameError), proberen een teken te veranderen met naam[3] = "_", en bij 3c zin.lower() op een eigen regel zetten zonder de uitkomst te bewaren.
+Dit gaat vaak mis: de lege tekst in de lus zetten (dan blijft alleen het laatste teken over), teken == a zonder aanhalingstekens (NameError), proberen een teken te veranderen met naam[3] = "_", en bij 3c zin.lower() op een eigen regel zetten zonder de uitkomst te bewaren.
 Huiswerk havo, ongeveer 30 minuten: opdracht 3b, 3c, 4a en 6. Huiswerk vwo, ongeveer 30 minuten: opdracht 4b, 5 en 6, en 4a als die niet af is.
 -->
 

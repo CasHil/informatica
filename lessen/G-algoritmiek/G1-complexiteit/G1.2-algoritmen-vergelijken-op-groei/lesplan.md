@@ -14,7 +14,7 @@
 
 **Aanname over G1.1 en B1.10.** G1.1 is de eerste les van thema G. Ik neem uit G1.1 over: **n** (omvang van de invoer), **complexiteit** (groei van het aantal stappen met n), **groeiklasse**, **polynomiaal** (nᵏ), **exponentieel** (2ⁿ), **haalbaar** (binnen een dag bij 10⁹ stappen per seconde), en het patroon van twee proefjes (n verdubbelen en n + 1). Havo-leerlingen kennen B1.10 niet (alleen vwo): voor hen is **n · log₂ n** en het kruispunt van twee algoritmen nieuw. Vwo-leerlingen kennen uit B1.10 de O-notatie en "een O(n²)-algoritme kan bij kleine n beter zijn dan een O(n)-algoritme" (vaste factor c en grens n₀). Voor hen is slide 13 een herkenning en gaat de vwo-route (opdracht 5) verder met n · log₂ n en met de winst van een snellere computer. De O-notatie komt vandaag niet terug.
 
-**Aanname over G1.3.** G1.3 gaat over het handelsreizigersprobleem. Dit wordt in G1.3 uitgewerkt; ik beloof hier alleen één slotvraag ("Wat staat er boven 2ⁿ?") en dat G1.3 begint met de ophaalvraag over het kruispunt (slide 2 van G1.3), omdat het exit-ticket van vandaag daarop sorteert. Van G1.4 en verder neem ik alleen de titels aan uit curriculum.md.
+**Aanname over G1.3.** G1.3 gaat over het handelsreizigersprobleem. Dit wordt in G1.3 uitgewerkt; ik beloof hier alleen één slotvraag ("Welke groei gaat nog harder dan 2ⁿ?") en dat G1.3 begint met de ophaalvraag over het kruispunt (slide 2 van G1.3), omdat het exit-ticket van vandaag daarop sorteert. Van G1.4 en verder neem ik alleen de titels aan uit curriculum.md.
 
 **Nieuwe begrippen van deze les.** **log₂ n**: hoe vaak je n kunt halveren tot er 1 overblijft. **n · log₂ n**: de groeiklasse van merge sort. **De ladder**: log₂ n, n, n · log₂ n, n², n³, 2ⁿ, van langzaam naar snel groeiend. **Kruispunt**: het n waarbij twee algoritmen evenveel stappen doen.
 
@@ -106,7 +106,7 @@ Vier controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbord
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 9 | Welke rij gaat van langzaam naar snel groeiend? | C (log₂ n, n, n², 2ⁿ) | 1 | Slide 8 terug; per klasse vragen hoeveel cijfers het getal heeft bij n = 1000 |
+| 1 | 9 | Welke rij groeit van langzaam naar snel? | C (log₂ n, n, n², 2ⁿ) | 1 | Slide 8 terug; per klasse vragen hoeveel cijfers het getal heeft bij n = 1000 |
 | 2 | 11 | n³ stappen, 10¹² beschikbaar: grootste n? | B (10 000) | 2 | n³ = 10⁹ geeft 1000; nu 1000 keer zoveel stappen: 10 keer zoveel n |
 | 3 | 14 | 50 · n² en 2000 · n: wanneer gelijk? | D (n = 40) | 3 | Samen n = 10, 40, 100 invullen voor beide |
 | 4 | 15 | Opdracht 1c: 2ⁿ met 10¹² stappen | 39 | 2 | Opdracht 1c nog een keer; zelfstandig werken wordt korter |
@@ -157,7 +157,7 @@ Ik loop eerst langs de leerlingen die bij moment 3 of 4 twijfelden. Wie bij mome
 
 Na de les noteer ik per vraag het percentage. Vraag 1: goed … %, fout … %. Vraag 2: 100 000 … %, 10¹⁰ of 10⁵ zonder n … %, anders … %. Vraag 3: Q … %, P … %. Is minder dan 80% goed bij vraag 3, dan hebben die leerlingen niet naar n gekeken (ze kiezen P omdat 50 kleiner is dan 2000). Ik begin G1.3 dan met de ophaalvraag over het kruispunt op slide 2 van G1.3 en geef daar extra tijd aan.
 
-**Slide 18, 1 minuut.** Vooruitblik: "Wat staat er boven 2ⁿ?" Dat is het begin van G1.3.
+**Slide 18, 1 minuut.** Vooruitblik: "Welke groei gaat nog harder dan 2ⁿ?" Dat is het begin van G1.3.
 
 ## Differentiatie havo/vwo
 

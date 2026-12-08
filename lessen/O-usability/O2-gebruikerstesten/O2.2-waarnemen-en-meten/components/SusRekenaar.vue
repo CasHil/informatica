@@ -22,8 +22,8 @@ const stellingen = [
   'Ik vond de app inconsequent',
   'De meeste mensen leren dit snel',
   'Ik vond de app lastig in gebruik',
-  'Ik voelde me zeker bij het gebruik',
-  'Ik moest veel leren voor ik kon beginnen',
+  'Ik voelde me zelfverzekerd bij het gebruik',
+  'Ik moest veel leren voordat ik kon beginnen',
 ]
 const antwoorden = [4, 2, 5, 1, 4, 3, 3, 3, 4, 2]
 const punten = antwoorden.map((a, i) => (i % 2 === 0 ? a - 1 : 5 - a))

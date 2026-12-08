@@ -25,9 +25,9 @@ Vooraf: kijk bij de exit-tickets van F4.1 (vraag 2) of de klas "stop, controleer
 Schrijf beide op je wisbordje. Eén uit F4.1, één uit E2.
 
 <!--
-VOORKENNIS (0:00 tot 0:04). Iedereen schrijft, op mijn teken tegelijk omhoog.
-Goed uit F4.1: haast, autoriteit, angst, beloning, vertrouwdheid. Goed uit E2 (E2.2 en E2.3): versleuteling, hash met zout, de tweede stap (tweestapsverificatie), updates, firewall, back-up. Toegangsbeheer en logbestanden komen niet uit E2: neem ze aan als bonus, ze komen in de les.
-Vraag aan twee leerlingen: "En hoe hangen die twee samen?" Antwoord: een aanvaller omzeilt de techniek via de mens. Dat is het punt van vandaag, aan de andere kant: wat doet een club eraan?
+VOORKENNIS (0:00 tot 0:04). Iedereen schrijft een letter op en houdt het bordje op mijn teken tegelijk omhoog.
+Goed uit F4.1: haast, autoriteit, angst, beloning, vertrouwdheid. Goed uit E2 (E2.2 en E2.3): versleuteling, hash met zout, de tweede stap (tweestapsverificatie), updates, firewall, back-up. Toegangsbeheer en logbestanden komen niet uit E2: reken ze goed als bonus, ze komen in de les.
+Ik vraag twee leerlingen: "En hoe hangen die twee samen?" Antwoord: een aanvaller omzeilt de techniek via de mens. Dat is het punt van vandaag, aan de andere kant: wat doet een club eraan?
 Wie niets kan noemen uit E2: dat is een signaal voor slide 7, daar komen tweede stap en updates kort terug.
 Naamstokje, minstens drie seconden wachten, een tweede leerling herhaalt het antwoord in eigen woorden.
 -->
@@ -45,7 +45,7 @@ Hoeveel van de acht volgen dit na een half jaar? Schrijf een getal van 0 tot 8.
 <!--
 ONTDEKKEN (0:04 tot 0:07). Ik lees de situatie voor: een schoolclub deelt één account bij een fotoservice, en de voorzitter bedacht drie regels.
 Iedereen schrijft een getal op het wisbordje, tegelijk omhoog. Ik schrijf de getallen op het bord.
-Vraag: "Wat doet iemand die het niet volhoudt?" Neem twee antwoorden op. Nog niets weggeven.
+Ik vraag: "Wat doet iemand die het niet volhoudt?" Ik neem twee antwoorden op en geef nog niets weg.
 -->
 
 ---
@@ -57,9 +57,9 @@ clicks: 5
 <MinsteWeerstand />
 
 <!--
-ONTDEKKEN (0:07 tot 0:11). Eén klik per weg. Voorspellen voor klik 3: "Welke weg nemen de meeste leden na een week?"
+ONTDEKKEN (0:07 tot 0:11). Eén klik per weg. Voor klik 3 laat ik voorspellen: "Welke weg nemen de meeste leden na een week?"
 Klik 1: de weg volgens de regel: zes stappen, en elke maand opnieuw. Klik 2: de omweg met het geeltje: drie stappen.
-Waarop de klas let: het aantal stappen per weg. Stem op het wisbordje: regel of geeltje, voor ik klik. Klik 3: de omweg wint, de regel bestaat nog wel, maar niemand volgt hem. Een leerling verklaart waarom de omweg wint.
+De klas let op het aantal stappen per weg. Ze stemt op het wisbordje: regel of geeltje, voordat ik klik. Klik 3: de omweg wint, de regel bestaat nog wel, maar niemand volgt hem. Een leerling legt uit waarom de omweg wint.
 Klik 4: een wachtwoordmanager (een programma dat wachtwoorden bewaart en invult; jij onthoudt er één): twee stappen. Klik 5: nu is veilig ook het makkelijkst. Dat is de ontdekking: leden zijn niet lui of slecht, mensen nemen de weg met de minste moeite.
 -->
 
@@ -85,7 +85,7 @@ clicks: 3
 
 - Noemen: de techniek bij een afspraak
 - Uitleggen: waarom een zware regel mislukt
-- Schrijven: afspraak die drie vragen haalt
+- Schrijven: een afspraak die drie vragen haalt
 
 </Stagger>
 
@@ -105,11 +105,11 @@ clicks: 2
 <Koppel :stap="1" />
 
 <!--
-UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: een afspraak en een techniek steunen elkaar. Eerst voorspellen: lees links de afspraak en vraag "Welke techniek uit E2.3 hoort hierbij?" Wisbordjes of mondeling. Zeg waarop de klas let: wat de techniek doet en wat de afspraak doet. Na de klik verklaart een leerling wat er misgaat zonder de afspraak (dit geldt ook voor slide 9 en 11). De wachtwoordmanager zag de klas al op slide 4: een programma dat wachtwoorden bewaart en invult, zelf beschermd met één sterk wachtwoord.
+UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: een afspraak en een techniek steunen elkaar. Eerst voorspellen: ik lees links de afspraak voor en vraag "Welke techniek uit E2.3 hoort hierbij?" Dat kan met wisbordjes of mondeling. De klas let op wat de techniek doet en wat de afspraak doet. Na de klik legt een leerling uit wat er misgaat zonder de afspraak (dit geldt ook voor slide 9 en 11). De wachtwoordmanager zag de klas al op slide 4: een programma dat wachtwoorden bewaart en invult, zelf beschermd met één sterk wachtwoord.
 Klik 1: wachtwoordmanager en tweestapsverificatie. De techniek doet de stap; de afspraak zorgt dat iedereen hem aanzet. Zonder afspraak staat hij uit.
 Klik 2: updatebeleid. Een update dicht een bekend gat; de afspraak zorgt dat hij gedaan wordt.
 Koppel aan E2.3: de tweede stap en updates horen bij de toepassingslaag (voor een besturingssysteem: de logische laag), een back-up bij de fysieke laag.
-Nog niet: hoe je zo'n afspraak schrijft. Dat komt bij slide 13.
+Wat er niet bij komt: hoe je zo'n afspraak schrijft. Dat komt bij slide 13.
 -->
 
 ---
@@ -121,10 +121,10 @@ clicks: 1
 <Keuze :opties="['De wachtwoorden worden hashes', 'Eén gestolen wachtwoord is genoeg', 'De site wordt trager', 'De updates stoppen']" :goed="1" />
 
 <!--
-CONTROLE 1 (0:16 tot 0:17). Doel 1. Wisbordjes, tegelijk omhoog.
+CONTROLE 1 (0:16 tot 0:17). Doel 1. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: B. Wie A kiest, haalt twee dingen door elkaar: een hash beschermt de opgeslagen wachtwoorden, niet het inloggen.
 Wie C of D kiest, ziet de verbinding tussen afspraak en techniek niet. Terug naar slide 7, klik 1.
-Minder dan 80% goed: nog één voorbeeld, nu met updates: "wat gebeurt er als niemand updatet?"
+Heeft minder dan 80% het goed, dan geef ik nog één voorbeeld, nu met updates: "wat gebeurt er als niemand updatet?"
 -->
 
 ---
@@ -136,7 +136,7 @@ clicks: 2
 <Koppel :stap="2" />
 
 <!--
-UITLEG stap 2 (0:17 tot 0:20). Eén nieuw idee: je beperkt de schade van één persoon of één fout. Voorspel eerst de techniek. Let op: deze twee technieken (goedkeuringsstap, rollen) komen niet uit E2. Zeg dat, en leg ze kort uit als "wat het systeem doet"; leerlingen hoeven ze niet te onthouden, wel de afspraak.
+UITLEG stap 2 (0:17 tot 0:20). Eén nieuw idee: je beperkt de schade van één persoon of één fout. Ik laat eerst de techniek voorspellen. Deze twee technieken (goedkeuringsstap, rollen) komen niet uit E2. Ik zeg dat en leg ze kort uit als "wat het systeem doet"; leerlingen hoeven ze niet te onthouden, wel de afspraak.
 Klik 1: vierogenprincipe. Het systeem laat een betaling alleen door als een tweede persoon goedkeurt. Koppel aan F4.1: een nepbericht van "de voorzitter" werkt dan niet in je eentje.
 Klik 2: minste rechten. Accounts met rollen: een nieuw lid kan foto's plaatsen, niet het account verwijderen. Als een account gekaapt wordt, is de schade klein.
 -->
@@ -150,10 +150,10 @@ clicks: 1
 <Keuze :opties="['Vierogenprincipe', 'Incidentplan', 'Minste rechten', 'Updatebeleid']" :goed="2" />
 
 <!--
-CONTROLE 2 (0:20 tot 0:21). Doel 1. Wisbordjes.
+CONTROLE 2 (0:20 tot 0:21). Doel 1. De klas gebruikt de wisbordjes.
 Goed: C. Wie A kiest, ziet "meer dan één persoon", maar hier heeft één persoon een recht en de rest niet. Bij vierogen moeten twee mensen tekenen.
 Wie B of D kiest, kent de namen van de afspraken nog niet. Terug naar slide 9 en laat de klas de afspraak in eigen woorden zeggen.
-Minder dan 80% goed: zeg: "Wie heeft welk recht?" als hulp bij het onderscheid met vierogen.
+Heeft minder dan 80% het goed, dan zeg ik: "Wie heeft welk recht?" Dat helpt bij het onderscheid met vierogen.
 -->
 
 ---
@@ -179,9 +179,9 @@ clicks: 1
 <Keuze :opties="['Niets doen, het valt vast mee', 'De naam noemen in de groepsapp', 'Het lid de toegang ontzeggen', 'Bedanken en het incidentplan volgen']" :goed="3" />
 
 <!--
-CONTROLE 3 (0:24 tot 0:25). Doel 1 en 2. Wisbordjes. Vraag: "Wat is de beste reactie van de club?"
+CONTROLE 3 (0:24 tot 0:25). Doel 1 en 2. De klas gebruikt de wisbordjes. Ik vraag: "Wat is de beste reactie van de club?"
 Goed: D. Wie A kiest, maakt het lek groter. Wie B of C kiest, straft de melding: de volgende meldt niet.
-Minder dan 80% goed: terug naar slide 11, klik 1. Vraag: "Wat wil je dat iemand de volgende keer doet?"
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 11, klik 1. Ik vraag: "Wat wil je dat iemand de volgende keer doet?"
 -->
 
 ---
@@ -217,7 +217,7 @@ Wens: "Gebruik sterke wachtwoorden."
 - Concreet: het wachtwoord staat in de manager
 - Makkelijk: de club betaalt de manager
 - Techniek: tweestapsverificatie staat aan
-- Zonder straf: kwijt? Meld het de penningmeester
+- Zonder straf: meld het bij de penningmeester
 
 </v-clicks>
 
@@ -240,10 +240,10 @@ clicks: 1
 <Keuze :opties="['Het clubwachtwoord staat in de manager, nieuwe leden regelen dat op hun eerste avond', 'Iedereen kiest een sterk wachtwoord', 'Elke week een nieuw wachtwoord', 'Het wachtwoord hangt op het prikbord']" :goed="0" />
 
 <!--
-CONTROLE 4 (0:29 tot 0:30). Doel 2 en 3. Wisbordjes, tegelijk omhoog.
+CONTROLE 4 (0:29 tot 0:30). Doel 2 en 3. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: A. Het is concreet (wie, wat, wanneer), makkelijk, gesteund door techniek en dwingt niemand tot een omweg.
 Wie B kiest, kiest een wens zonder wie, wat en wanneer. Wie C kiest, kiest een zware regel die de omweg uitlokt (slide 4). Wie D kiest, heeft het makkelijk gemaakt, maar niet veilig.
-Minder dan 80% goed: neem de vier vragen van slide 13 bij elk antwoord door.
+Heeft minder dan 80% het goed, dan loop ik de vier vragen van slide 13 bij elk antwoord door.
 -->
 
 ---
@@ -255,10 +255,10 @@ Werkblad opdracht 1. Schrijf in tweetallen één afspraak. Toets hem met de vier
 <Timer :minuten="3" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:34). Ik doe het voor bij slide 14. Wij doen het nu: in tweetallen schrijven ze één afspraak over meldingen voor de Fotoclub (wat meld je, aan wie, hoe snel, wat gebeurt er daarna).
+BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:34). Ik doe het voor bij slide 14. Daarna doen we het samen: in tweetallen schrijven ze één afspraak over meldingen voor de Fotoclub (wat meld je, aan wie, hoe snel, wat gebeurt er daarna).
 Na 3 minuten houdt elk tweetal de afspraak omhoog op het wisbordje (CONTROLE 5: schrijf-en-toon). Ik loop de rij langs en kijk: wie, wat, wanneer, zonder straf? Ik lees er twee hardop voor en vraag de klas: "Welke van de vier vragen ontbreekt?"
 Goed: een afspraak als "Wie iets raars ziet (mail, bericht, telefoon), meldt het dezelfde dag bij de voorzitter; de voorzitter zegt dank en straft niet."
-Veelgemaakte fouten: "meld alles" (niet concreet), geen tijd, geen persoon. Minder dan 80% goed: nog één afspraak klassikaal met de vier vragen.
+Veelgemaakte fouten: "meld alles" (niet concreet), geen tijd, geen persoon. Heeft minder dan 80% het goed, dan doe ik nog één afspraak klassikaal, met de vier vragen.
 -->
 
 ---
@@ -273,8 +273,8 @@ Veelgemaakte fouten: "meld alles" (niet concreet), geen tijd, geen persoon. Mind
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:45). Alleen starten als controle 4 en 5 goed gingen.
-Havo: kies vijf van de zes afspraken uit de les, schrijf per afspraak wie, wat en wanneer en noteer de techniek. Ongeveer twee minuten per afspraak, plus een minuut opstarten.
+ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 4 en 5 goed gingen.
+Havo kiest vijf van de zes afspraken uit de les, schrijft per afspraak wie, wat en wanneer en noteert de techniek. Ongeveer twee minuten per afspraak, plus een minuut opstarten.
 Vwo: dezelfde vijf, zonder zinsbouw, en daarna 2b: voor twee afspraken de omweg die mensen zullen kiezen en hoe je de veilige weg makkelijker maakt.
 Ik zeg de zes punten: wat (havo opdracht 2 met zinsbouw, vwo opdracht 2 en 2b), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee en lever niets in; opdracht 3 en 4 zijn huiswerk) en klaar (opdracht 5).
 Wie bij controle 4 of 5 onder de 80% bleef, werkt eerst met mij aan één afspraak van opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat met de vier vragen?".
@@ -284,7 +284,7 @@ Wie bij controle 4 of 5 onder de 80% bleef, werkt eerst met mij aan één afspra
 
 # Laat zien wat je meeneemt
 
-1. Een afspraak, haar techniek, wat misgaat zonder
+1. Noem een afspraak, techniek en risico
 2. Waarom mislukt "elke week nieuw wachtwoord"?
 3. Schrijf één afspraak die drie vragen haalt
 

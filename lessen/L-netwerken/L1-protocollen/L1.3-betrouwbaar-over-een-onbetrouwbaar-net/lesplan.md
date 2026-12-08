@@ -108,7 +108,7 @@ Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 9 | De zender hoort niets over stuk 4. Wat weet hij? | B (stuk 4 of de bevestiging is kwijt, of het duurt nog) | 1 | Slide 8, klik 3 en 4: wat ziet de zender precies? |
+| 1 | 9 | De zender hoort niets over stuk 4. Wat weet hij? | B (stuk 4 of de bevestiging is kwijt, of nog onderweg) | 1 | Slide 8, klik 3 en 4: wat ziet de zender precies? |
 | 2 | 11 | Stuk 5 komt twee keer aan. Wat doet de ontvanger? | C (weggooien en weer bevestigen) | 1 | Slide 10, klik 6 en 7 |
 | 3 | 12 | Acht stukken, stuk 3 en de bevestiging van stuk 6 raken zoek: hoeveel stukken verstuurt de zender? | A (10) | 2 | Slide 10, klik 5: wijs elk stuk aan en tel hardop |
 | 4 | 14 | TCP of UDP bij vier toepassingen | TCP, UDP, TCP, UDP | 3 | Nog één rij op het bord: een foto versturen (TCP) |

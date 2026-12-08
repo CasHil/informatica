@@ -189,7 +189,7 @@ De instructie telt mee in de elf minuten en staat ook op de slide:
 
 Haalbaarheid: opdracht 2 kost drie minuten, opdracht 3 zes minuten (drie regels aanvullen, typen, drie keer testen, één teken aanpassen). Havo begint daarna aan opdracht 4. Vwo doet opdracht 3 in vijf minuten, opdracht 4 in drie minuten en begint aan 5a en 5b.
 
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij moment 4 of 5 onder de balk zat, werkt de eerste minuten met mij aan opdracht 3 en gaat daarna zelfstandig verder. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?" Ik geef opmerkingen, geen cijfer. Wat ik veel zie:
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij moment 4 of 5 onder de 80% zat, werkt de eerste minuten met mij aan opdracht 3 en gaat daarna zelfstandig verder. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?" Ik geef opmerkingen, geen cijfer. Wat ik veel zie:
 
 - de dubbele punt vergeten: Python meldt `SyntaxError: expected ':'`;
 - `=` typen waar `==` moet: Python meldt een SyntaxError en vraagt zelf of je `==` bedoelde;

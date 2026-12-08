@@ -27,7 +27,7 @@ clicks: 1
 <Keuze :opties="['Telefoon', 'Sms', 'Chat', 'Brief']" :goed="2" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit F2.1: blijvendheid, niveau 3 was "ook bij een bedrijf". Iedereen schrijft een letter, op mijn teken tegelijk omhoog, dan klikken.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit F2.1: blijvendheid, niveau 3 was "ook bij een bedrijf". Iedereen schrijft een letter op en houdt het bordje op mijn teken tegelijk omhoog. Daarna klik ik.
 Goed: C (chat). Wie B kiest, denkt aan de sms die op de telefoon blijft: bij jullie, niet bij een bedrijf.
 Brug naar nu: "Bij chat ziet een bedrijf wat er gebeurt. Vandaag: wat doet een bedrijf met wat het ziet?"
 Tweede vraag mondeling, uit C1.1: "Wat is het verschil tussen gegevens en informatie?" (gegevens zijn losse feiten, informatie beantwoordt een vraag). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Een tweede leerling herhaalt het antwoord in eigen woorden. Brug: kijktijd is een gegeven; vandaag zien we wat een app ermee doet.
@@ -39,21 +39,21 @@ clicks: 1
 
 # Hoeveel van je feed past nog bij je keuze?
 
-Je koos muziek en koken. De app leert acht rondes, met één doel: zo lang mogelijk kijken.
+Je koos muziek en koken. De app leert acht rondes lang, met één doel: zo lang mogelijk kijken.
 
 <Keuze :opties="['Bijna alles', 'Ongeveer driekwart', 'Ongeveer de helft', 'Ongeveer een kwart']" :goed="3" />
 
 <!--
-ONTDEKKEN (0:03 tot 0:05). Voorspellen vóór kijken. Wisbordjes, tegelijk omhoog. Ik tel de verdeling, nog zonder te klikken.
+ONTDEKKEN (0:03 tot 0:05). Voorspellen vóór kijken. De klas houdt de wisbordjes tegelijk omhoog. Ik tel de verdeling, nog zonder te klikken.
 Goed: D, ongeveer een kwart (26%). Aan het begin is het een derde: de feed laat alle zes onderwerpen even vaak zien.
-De meeste leerlingen kiezen A of B. Zeg niets. Vraag: "Waarom denk je dat?" Dan klikken en naar de simulatie.
+De meeste leerlingen kiezen A of B. Ik zeg niets. Ik vraag: "Waarom denk je dat?" Dan klikken en naar de simulatie.
 -->
 
 ---
 clicks: 8
 ---
 
-# Acht rondes, het doel is kijktijd
+# Acht rondes, met kijktijd als doel
 
 <Feed doel="tijd" />
 
@@ -61,24 +61,24 @@ clicks: 8
 
 <!--
 ONTDEKKEN (0:05 tot 0:08). Bedien deze slide in het venster dat de klas ziet. Eén klik is één ronde van tien berichten.
-Klik langzaam: bij elke klik vraag ik "Welke balk groeit? Welke krimpt?" en "Wat doet het getal rechtsonder?"
+Ik klik langzaam en vraag bij elke klik "Welke balk groeit? Welke krimpt?" en "Wat doet het getal rechtsonder?"
 Wat zij zien: Ophef groeit van 17% naar 63%. De twee gekozen onderwerpen krimpen van 17% naar 13%. Kijktijd per bericht stijgt van 18 naar 25 seconden. Het deel dat bij hun keuze past zakt van 33% naar 26%.
-Waarop de klas let: de balk Ophef en het deel dat past bij de keuze. Zeg: dit is een speelgoedmodel, geen echte app. De aanname erin: berichten met veel ophef houden iedereen langer vast. Of dat in het echt zo is, is onderzocht en niet overal gevonden (zie Materiaal).
-Vraag: "Wie had dit verwacht?"
+De klas let op: de balk Ophef en het deel dat past bij de keuze. Ik zeg: dit is een speelgoedmodel, geen echte app. De aanname erin: berichten met veel ophef houden iedereen langer vast. Of dat in het echt zo is, is onderzocht en niet overal gevonden (zie Materiaal).
+Ik vraag: "Wie had dit verwacht?"
 -->
 
 ---
 clicks: 8
 ---
 
-# Zelfde feed, ander doel: wat jij koos
+# Dezelfde feed, ander doel: wat jij koos
 
 <Feed doel="interesses" />
 
 <!--
-ONTDEKKEN (0:08 tot 0:11). Zelfde onderwerpen, zelfde jij. Alleen het doel verandert.
-Vraag vóór klikken: "Wat gaat er nu groeien?" Dan klik voor klik. Na acht rondes: 98% past bij je keuze, kijktijd 20 seconden.
-Waarop de klas let: de balk Ophef en het deel dat past bij de keuze, nu bij een ander doel. Een leerling verklaart waarom de twee slides zo verschillen. Laat de klas de twee slides naast elkaar zeggen: bij doel kijktijd 25 seconden en 26% passend; bij doel keuze 20 seconden en 98% passend.
+ONTDEKKEN (0:08 tot 0:11). Dezelfde onderwerpen, dezelfde gebruiker. Alleen het doel verandert.
+Vóór het klikken vraag ik: "Wat gaat er nu groeien?" Dan klik voor klik. Na acht rondes: 98% past bij je keuze, kijktijd 20 seconden.
+De klas let op: de balk Ophef en het deel dat past bij de keuze, nu bij een ander doel. Een leerling legt uit waarom de twee slides zo verschillen. Ik laat de klas de twee slides naast elkaar zetten: bij doel kijktijd 25 seconden en 26% passend; bij doel keuze 20 seconden en 98% passend.
 Optioneel: tik op een onderwerp (bijvoorbeeld Ophef) om het als interesse te kiezen. Dan past na acht rondes bij beide doelen 98 tot 99% bij de keuze; de kijktijd blijft verschillen (44 tegen 28 seconden).
 -->
 
@@ -132,7 +132,7 @@ clicks: 4
 
 <!--
 UITLEG stap 1 (0:13 tot 0:15). Eén nieuw idee: een aanbevelingssysteem is een lus met één doel. Per klik één stap, ik wijs steeds naar de balken in de simulatie die ze net zagen.
-Zeg hardop: "Wat 'scoort' betekent, kiest de maker. Bij de eerste simulatie was het kijktijd. Bij de tweede: past bij de keuze van de gebruiker."
+Ik zeg hardop: "Wat 'scoort' betekent, kiest de maker. Bij de eerste simulatie was het kijktijd. Bij de tweede: past bij de keuze van de gebruiker."
 Verbinding: de lus beschrijft wat de klas op slide 4 en 5 al zag, van het beeld naar de uitleg. Wat er niet bij komt: hoe zo'n systeem technisch leert. Echte systemen gebruiken veel meer gegevens en een ander model. Ons model is een speelgoedversie.
 -->
 
@@ -145,12 +145,12 @@ clicks: 1
 <Keuze :opties="['Het verdwijnt van je telefoon', 'De feed laat er minder van zien', 'De feed laat er meer van zien', 'De app vraagt of je het leuk vond']" :goed="1" />
 
 <!--
-CONTROLE 1 (0:15 tot 0:17). Wisbordjes, tegelijk omhoog, dan klikken.
+CONTROLE 1 (0:15 tot 0:17). De klas houdt de wisbordjes tegelijk omhoog. Daarna klik ik.
 Goed: B. Weinig kijktijd is een lage score, dus minder van hetzelfde.
 Wie C kiest, draait de lus om: kijktijd hoog is meer, kijktijd laag is minder.
 Wie D kiest, denkt dat de app naar jouw mening vraagt. Dat is een ander doel (wat jij koos), niet kijktijd.
 Wie A kiest, denkt dat een bericht wordt gewist. Het bericht blijft bestaan; alleen de feed verandert.
-Minder dan 80% goed: terug naar slide 4 en de lus stap voor stap met het getal ernaast.
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 4 en loop ik de lus stap voor stap door, met het getal erbij.
 -->
 
 ---
@@ -163,7 +163,7 @@ build: words
 <!--
 UITLEG stap 2 (0:17 tot 0:18). Eén nieuw idee: waarom kijktijd het doel is.
 De app is gratis voor jou. Adverteerders betalen voor elke advertentie die jij ziet. Meer tijd in de app is meer advertenties. Dit heet een verdienmodel.
-Zeg erbij: dit is geen geheim en niet "slecht" op zichzelf: kranten en televisie werkten ook zo. Het nieuwe is hoeveel en hoe precies de app kan sturen.
+Ik zeg erbij: dit is geen geheim en niet "slecht" op zichzelf: kranten en televisie werkten ook zo. Het nieuwe is hoeveel en hoe precies de app kan sturen.
 -->
 
 ---
@@ -182,28 +182,28 @@ Verzonnen getallen: elke 30 seconden een advertentie, 0,2 cent per advertentie.
 ]" />
 
 <!--
-VOORDOEN, hardop denken (0:18 tot 0:21). Voor elke klik zegt de klas of schrijft wat eruit komt. Ik reken hardop mee.
+VOORDOEN, hardop denken (0:18 tot 0:21). Voor elke klik zegt of schrijft de klas wat eruit komt. Ik reken hardop mee.
 Klik 1: "Een uur is zestig minuten. Elke halve minuut een advertentie. Zestig gedeeld door een half: 120 advertenties."
 Klik 2: "120 keer 0,2 cent is 24 cent. Dat verdient de app aan jou op een dag, bij een uur kijken."
 Klik 3: "Nu kijk ik tien minuten langer. Tien minuten is twintig advertenties. 20 keer 0,2 is 4 cent. Dat lijkt niets."
 Klik 4: "Maar het zijn er een miljoen. 4 cent keer een miljoen is 40 000 euro, elke dag. Daarom wil een app dat jij blijft."
-Zeg: de getallen zijn verzonnen. Echte bedragen verschillen per app en per land en veranderen; ik noem er geen.
+Ik zeg: de getallen zijn verzonnen. Echte bedragen verschillen per app en per land en veranderen; ik noem er geen.
 -->
 
 ---
 clicks: 1
 ---
 
-# Gebruikers kijken 5 minuten langer. Wat verdient de app extra?
+# Gebruikers kijken vijf minuten langer. Wat verdient de app extra?
 
 <Keuze :opties="['1 cent', '10 cent', '2 cent', '20 cent']" :goed="2" />
 
 <!--
-CONTROLE 2 (0:21 tot 0:23). Wisbordjes, tegelijk omhoog. Zelfde getallen: elke 30 seconden een advertentie, 0,2 cent. Per gebruiker per dag.
+CONTROLE 2 (0:21 tot 0:23). De klas houdt de wisbordjes tegelijk omhoog. Dezelfde getallen: elke 30 seconden een advertentie, 0,2 cent. Per gebruiker per dag.
 Goed: C. 5 minuten is 10 advertenties, 10 keer 0,2 is 2 cent.
 Wie A kiest, rekent 5 advertenties (één per minuut) in plaats van 10. Wie B kiest, rekent 1 cent per advertentie in plaats van 0,2.
 Wie D kiest, rekent 100 advertenties. Terug naar klik 3 en de rij nog eens hardop rekenen.
-Minder dan 80% goed: nog één som op het bord: 3 minuten langer.
+Heeft minder dan 80% het goed, dan maak ik nog één som op het bord: 3 minuten langer.
 -->
 
 ---
@@ -218,7 +218,7 @@ Je ziet vooral wat bij je past en bijna niets anders.
 <!--
 UITLEG stap 3 (0:23 tot 0:25). Eén nieuw idee: filterbubbel is een bewering waar mensen over strijden, geen vaststaand feit.
 Wat de simulatie wel liet zien: de feed kan opschuiven. Wat ze niet liet zien: dat dit bij echte mensen en echte apps gebeurt, en hoeveel.
-Zeg: "Een claim toets je. Wat zou je moeten meten?" Laat twee leerlingen een meting noemen (bijvoorbeeld: hoeveel verschillende onderwerpen iemand ziet, voor en na).
+Ik zeg: "Een claim toets je. Wat zou je moeten meten?" Ik laat twee leerlingen een meting noemen (bijvoorbeeld: hoeveel verschillende onderwerpen iemand ziet, voor en na).
 -->
 
 ---
@@ -245,16 +245,16 @@ clicks: 1
 
 - Veel mensen zien juist gemengd nieuws
 - Een grote proef vond weinig effect
-- Eigen keuzes sturen ook
+- Je eigen keuzes sturen ook mee
 
 </div>
 </div>
 
 <!--
-UITLEG stap 3 (0:25 tot 0:28). Links eerst, dan klikken voor rechts. Ik presenteer beide kanten gelijk en zeg niet welke kant ik kies.
+UITLEG stap 3 (0:25 tot 0:28). Links eerst, dan klikken voor rechts. Ik geef beide kanten evenveel ruimte en zeg niet welke kant ik kies.
 Voor: de bewering komt uit een boek uit 2011. Ons model laat alleen zien dat opschuiven kan, niet dat het gebeurt: dat is het verschil tussen kan en vinden uit F2.1. Een studie uit 2016 vond dat gebruikers van sociale media en zoekmachines in hun nieuws verder uit elkaar liggen, maar zag ook meer contact met andere standpunten. Zie lesplan, Materiaal, met "nakijken".
 Tegen: een onderzoek onder volwassenen vond dat de meeste mensen uit veel bronnen putten (2018); in een grote proef rond de Amerikaanse verkiezingen van 2020 werd bij een deel van de gebruikers de volgorde van de feed veranderd, en na enkele maanden vond men geen meetbare verandering in standpunten (2023). Dat is één context, één land, één periode.
-Zeg: "Geen van deze studies is het laatste woord." Welke vraag blijft? Wie wat ziet is moeilijk te meten, omdat de apps zelf de gegevens hebben.
+Ik zeg: "Geen van deze studies is het laatste woord." Welke vraag blijft? Wie wat ziet is moeilijk te meten, omdat de apps zelf de gegevens hebben.
 -->
 
 ---
@@ -266,11 +266,11 @@ clicks: 1
 <Keuze :opties="['Een feed hoort eerlijk te zijn.', 'Wie veel scrolt, ziet minder verschillende onderwerpen.', 'Filterbubbels zijn gevaarlijk.', 'Een app hoort je niet te sturen.']" :goed="1" />
 
 <!--
-CONTROLE 3 (0:28 tot 0:30). Wisbordjes, tegelijk omhoog, dan klikken.
+CONTROLE 3 (0:28 tot 0:30). De klas houdt de wisbordjes tegelijk omhoog. Daarna klik ik.
 Goed: B. Die zin kun je meten: tel de onderwerpen die mensen zien en vergelijk. Of hij waar is, is dan een andere vraag.
 A, C en D zijn meningen: "hoort", "gevaarlijk". Daar kan een onderzoeker geen getal bij zetten zonder eerst te zeggen wat "eerlijk" of "gevaarlijk" betekent.
-Wie C kiest, ziet een bewering over de wereld. Vraag: "Wat is gevaarlijk? Voor wie? Hoe meet je dat?"
-Minder dan 80% goed: nog twee zinnen op het bord, een te meten en een mening.
+Wie C kiest, ziet een bewering over de wereld. Ik vraag: "Wat is gevaarlijk? Voor wie? Hoe meet je dat?"
+Heeft minder dan 80% het goed, dan zet ik nog twee zinnen op het bord: een die je kunt meten en een mening.
 -->
 
 ---
@@ -282,8 +282,8 @@ clicks: 4
 <Stagger :at="1">
 
 - Wie raakt het, en hoe?
-- Sterkste argument ervoor?
-- Sterkste argument ertegen?
+- Wat is het sterkste argument ervoor?
+- Wat is het sterkste argument ertegen?
 - Wat weet ik nog niet?
 
 </Stagger>
@@ -305,9 +305,9 @@ Er is geen goed antwoord. Zet je standpunt op je wisbordje: ja, ja onder voorwaa
 
 <!--
 CONTROLE 4, A4 standpunt vooraf (0:33 tot 0:35). Iedereen schrijft J, V (ja onder voorwaarden) of N, op mijn teken tegelijk omhoog. Ik tel zonder te oordelen. Ik zeg niet welk standpunt ik heb.
-Vraag één leerling per standpunt: "Wat is je belangrijkste reden?" Dat zijn nog geen argumenten van het werkblad.
-Zeg: aan het eind van de les schrijf je je standpunt opnieuw op. Het mag veranderen of gelijk blijven. Het gaat om je reden.
-Wat de wet nu zegt: artikel 38 van de Europese Digital Services Act eist van de grootste platforms dat ze een feed aanbieden die niet op je profiel is gebaseerd. Noem het als feit, niet als antwoord. Bron: Verordening (EU) 2022/2065 (Digitaledienstenverordening / DSA), art. 38.
+Ik vraag één leerling per standpunt: "Wat is je belangrijkste reden?" Dat zijn nog geen argumenten van het werkblad.
+Ik zeg: aan het eind van de les schrijf je je standpunt opnieuw op. Het mag veranderen of gelijk blijven. Het gaat om je reden.
+Wat de wet nu zegt: artikel 38 van de Europese Digital Services Act eist van de grootste platforms dat ze een feed aanbieden die niet op je profiel is gebaseerd. Ik noem het als feit, niet als antwoord. Bron: Verordening (EU) 2022/2065 (Digitaledienstenverordening / DSA), art. 38.
 -->
 
 ---
@@ -319,10 +319,10 @@ clicks: 1
 <Keuze :opties="['Gebruikers kiezen zelf welke app ze installeren.', 'De app is gratis door de advertenties.', 'Kijktijd laat zien wat mensen leuk vinden.', 'Jongeren kunnen de gevolgen minder goed overzien.']" :goed="3" />
 
 <!--
-CONTROLE 5 (0:35 tot 0:36). Wisbordjes, tegelijk omhoog, dan klikken. Dit controleert of ze een argument bij de goede kant kunnen zetten, niet welk standpunt goed is.
+CONTROLE 5 (0:35 tot 0:36). De klas houdt de wisbordjes tegelijk omhoog. Daarna klik ik. Dit controleert of ze een argument bij de goede kant kunnen zetten, niet welk standpunt goed is.
 Goed: D. A, B en C pleiten voor (de gebruiker kiest zelf, de app is gratis, kijktijd laat zien wat mensen willen). C is zelf ook een betwiste claim: kijktijd laat soms juist zien wat je vasthoudt en niet wat je wilt.
-Wie C kiest, ziet dat het een betwiste bewering is, maar leest haar als kritiek. Vraag: "Wie zegt dit, en wat zou de andere kant antwoorden?"
-Minder dan 80% goed: de werkblad-kaarten V1 en T1 samen sorteren (voor of tegen?) voor ze zelf aan de slag gaan.
+Wie C kiest, ziet dat het een betwiste bewering is, maar leest haar als kritiek. Ik vraag: "Wie zegt dit, en wat zou de andere kant antwoorden?"
+Heeft minder dan 80% het goed, dan sorteren we de werkbladkaarten V1 en T1 samen (voor of tegen?), voordat ze zelf aan de slag gaan.
 -->
 
 ---
@@ -349,21 +349,21 @@ Ik loop rond en vraag bij elk standpunt: "Wat is het sterkste argument van de an
 
 1. Sturen op kijktijd: wat verandert, en waarom?
 2. Is een filterbubbel een feit? Hoe toets je dat?
-3. Mijn standpunt, met argument ervoor en ertegen
+3. Je standpunt, met argumenten voor en tegen
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Vraag 1 (doel 1): de feed laat meer zien van wat het langst vasthoudt (in ons model); de app verdient aan elke advertentie die je ziet.
 Vraag 2 (doel 2): een claim, geen feit; toets met een meting (bijvoorbeeld het aantal verschillende onderwerpen, voor en na) en kijk of onderzoekers dat vinden; het is omstreden.
-Vraag 3 (doel 3): geen goed standpunt, wel een met reden en een argument van de andere kant. Beoordeel alleen de redenering.
-Vraag 3 is ook mijn tweede meting van het standpunt (A4): zelfde of veranderd, het gaat om de reden. Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 2, dan begin ik F3.1 met twee zinnen op het bord, één te meten en één een mening, die de klas sorteert.
+Vraag 3 (doel 3): geen goed standpunt, wel een met reden en een argument van de andere kant. Ik beoordeel alleen de redenering.
+Vraag 3 is ook mijn tweede meting van het standpunt (A4): gelijk of veranderd, het gaat om de reden. Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 2, dan begin ik F3.1 met twee zinnen op het bord, één te meten en één een mening, die de klas sorteert.
 -->
 
 ---
 layout: end
 ---
 
-# Wie stelt het doel in?
+# Wie bepaalt het doel?
 
 Volgende les: privacy
 

@@ -23,7 +23,7 @@ De leerlingen hebben alle werkbladen bij zich en leveren ze aan het eind in.
 clicks: 1
 ---
 
-# Vlak voor het inleveren verander je één regel. En dan?
+# Vlak vóór het inleveren verander je één regel. En dan?
 
 <Keuze :opties="['Meteen inleveren', 'Alleen die regel testen', 'Alle tests opnieuw doen', 'Je partner laten kijken']" :goed="2" />
 
@@ -47,7 +47,7 @@ clicks: 3
 
 <!--
 ONTDEKKEN en VOORDOEN, hardop denken (0:03 tot 0:06). CONTROLE 1, zonder norm. De klas voorspelt wat er moet staan en wat er volgens haar staat, en let op de volgorde afvinken, dan tellen; een leerling verklaart waarom alle tests goed waren. Mijn uitleenlijst na les 3: vijf eisen, bij elke eis de test, alles goed.
-"Voor ik inlever, gebruik ik hem één keer echt. Noor brengt de rekenmachine terug: a, 1. Dan vraag ik hoeveel Noor nog heeft: p, Noor. Schrijf op: wat moet er staan, en wat denk jij dat er staat?" Alleen, één minuut. Bordjes omhoog. Dan pas klikken.
+"Voordat ik inlever, gebruik ik hem één keer echt. Noor brengt de rekenmachine terug: a, 1. Dan vraag ik hoeveel Noor nog heeft: p, Noor. Schrijf op: wat moet er staan, en wat denk jij dat er staat?" Alleen, één minuut. Bordjes omhoog. Dan pas klikken.
 Klik 1: er staat 2. Het moet 1 zijn.
 Voor klik 2: "Alle tests waren goed. Hoe kan dit?" Klik 2: geen test deed afvinken en daarna tellen. Eis K3 is niet gehaald.
 Klik 3, hardop: "Ik heb nog tien minuten. Herstellen is één regel. Maar dan ben ik niet klaar: test 7 erbij, afvinken en dan tellen, en alle zeven opnieuw. Had ik twee minuten, dan schreef ik: bekend gebrek, een afgevinkt spul telt nog mee. Dat kost minder dan een fout die ik verzwijg."
@@ -102,7 +102,7 @@ Wie mijlpaal 4 nog niet heeft: ik kom tijdens het afronden langs.
 clicks: 1
 ---
 
-# Vijf minuten voor inleveren vind je een fout. Wat nu?
+# Vijf minuten vóór het inleveren vind je een fout. Wat nu?
 
 <Keuze :opties="['Snel herstellen en inleveren', 'Opschrijven als bekend gebrek', 'De eis van je lijst halen', 'Niets zeggen']" :goed="1" />
 
@@ -128,7 +128,7 @@ Minder dan 80% goed: slide 3 terug, klik 3.
 <!--
 PRACTICUM, afronden (0:10 tot 0:22). Werkblad stap 1 tot en met 5. Geen nieuwe uitbreidingen.
 Ik zeg de zes punten: wat (stap 1 tot en met 5), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, ander tweetal, ik), het werk (om 0:22 ingeleverd; ik teken af en stel regelvragen) en klaar (de demo oefenen, niets meer veranderen).
-Ik teken mijlpaal 4 af bij wie dat nog moet, met een regelvraag aan elk van de twee. Ook wie op mijn lijst nog een regelvraag mist, bevraag ik nu.
+Ik teken mijlpaal 4 af bij wie dat nog moet, met een regelvraag aan elk van de twee. Ook wie op mijn lijst nog een regelvraag mist, stel ik nu een regelvraag.
 Een eindbalans met overal "goed" zonder test: "Laat me de test van deze eis zien."
 Een lege lijst met bekende gebreken: "Wat gebeurt er als ik hier een letter typ?"
 Om 0:20: "Nog twee minuten. Niets meer veranderen. Inleveren, en je demo voorbereiden."
@@ -194,7 +194,7 @@ Na ronde 1 lees ik één goede tip voor als voorbeeld: een tip zegt wat je zag e
 
 # Kijk terug, alleen en op papier
 
-1. Wat werkt, wat niet? Je bewijs?
+1. Wat werkt, wat niet, en hoe weet je dat?
 2. Leg een functie van je partner uit
 3. Samenwerken: wat spreek je anders af?
 4. Wat doe je volgende keer anders?

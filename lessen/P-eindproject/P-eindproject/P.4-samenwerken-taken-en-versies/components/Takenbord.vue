@@ -34,7 +34,7 @@ const zinnen = [
   'Eerst de moet-eisen, dan de zou-moeten-eisen. Kan-eisen alleen als er tijd over is.',
   'Een eis is te groot voor één persoon. Knip hem in taken, een per functiekaart.',
   'Elke taak heeft één eigenaar en zegt wanneer hij klaar is.',
-  'Het bord is de waarheid. Wie wil weten hoe het staat, kijkt hier.',
+  'Het bord geeft de stand van zaken. Wie wil weten hoe het staat, kijkt hier.',
 ]
 </script>
 

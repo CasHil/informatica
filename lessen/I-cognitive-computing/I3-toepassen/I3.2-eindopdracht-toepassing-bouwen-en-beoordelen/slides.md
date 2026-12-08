@@ -28,7 +28,7 @@ Het model scoort 95% op je trainingsdata en 70% op de testdata van een ander twe
 <Keuze :opties="['Alleen 95%', 'Beide, en wat het verschil zegt', 'Alleen 70%', 'Het gemiddelde']" :goed="1" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit I3.1. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit I3.1. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed: B. Wie A kiest, kiest de mooiste score: 95% zegt alleen dat het model de trainingsdata kent. Wie C kiest, laat de score op de trainingsdata weg, maar het verschil tussen de twee is het bewijs van overfitten (I2.4). Wie D kiest, maakt een getal zonder betekenis.
 Mondelinge ophaalvraag uit I2.6: "Welke drie vragen stel je om te beslissen of een model past?" (kun je de regel opschrijven, zijn er veel goede voorbeelden, wat kost een verkeerde uitkomst). Ik wacht minstens drie seconden en kies de beurt met een naamstokje.
 Brugzin: "Vandaag begint jullie eindopdracht. Het gaat erom te laten zien wat je model kan en wat niet."
@@ -43,7 +43,7 @@ layout: statement
 Twee tweetallen trainden hetzelfde model
 
 <!--
-ONTDEKKEN (0:03 tot 0:04). Op de volgende slide staan twee verslagen. In tweetallen kiezen: welk is beter, en met welke reden? Twee minuten, dan pas klikken.
+ONTDEKKEN (0:03 tot 0:04). Op de volgende slide staan twee verslagen. De klas kiest in tweetallen: welk verslag is beter, en waarom? Twee minuten, daarna pas klik ik.
 Ik zeg niets over beoordelingsonderdelen.
 -->
 
@@ -57,9 +57,9 @@ clicks: 4
 
 <!--
 ONTDEKKEN (0:04 tot 0:09). Eerst twee minuten in tweetallen. Dan vraag ik: "Welk is beter, en waarom?" Daarna klik ik, steeds één rij.
-Vraag bij elke klik eerst: "Wat mist er bij A?" Klik 1: eerlijke test (98% op eigen, 71% op andermans tekeningen). Klik 2: fouten verklaard (de L in het midden). Klik 3: data genoemd. Klik 4: grens benoemd (weet ik niet, een mens kijkt).
-Waarop de klas let: bij welke rij van A iets ontbreekt dat B wel heeft. Na elke klik verklaart een leerling waarom dat onderdeel het verslag betrouwbaarder maakt. Verbinding: de L in het midden is dezelfde soort fout als bij stap 7 van I3.1.
-Zeg: "A klinkt mooier. B is beter, want je kunt B controleren en B zegt wat niet werkt."
+Bij elke klik vraag ik eerst: "Wat mist er bij A?" Klik 1: eerlijke test (98% op eigen, 71% op andermans tekeningen). Klik 2: fouten verklaard (de L in het midden). Klik 3: data genoemd. Klik 4: grens benoemd (weet ik niet, een mens kijkt).
+De klas let op bij welke rij van A iets ontbreekt dat B wel heeft. Na elke klik legt een leerling uit waarom dat onderdeel het verslag betrouwbaarder maakt. De L in het midden is dezelfde soort fout als bij stap 7 van I3.1.
+Ik zeg: "A klinkt mooier. B is beter, want je kunt B controleren en B zegt wat niet werkt."
 -->
 
 ---
@@ -88,8 +88,8 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:10 tot 0:12). Waarom dit ertoe doet: wie alleen "het werkt" zegt, houdt anderen een mooier beeld voor dan klopt. Beoordelen is het deel van het vak waar je het verschil maakt.
-Per doel een werkwoord en hoe je het laat zien. Doel 1 controleer ik bij controle 1 en mijlpaal 1, doel 2 bij controle 2 en het exit-ticket, doel 3 bij het planblad en het exit-ticket.
+DOELEN (0:10 tot 0:12). Waarom dit ertoe doet: wie alleen "het werkt" zegt, geeft anderen een mooier beeld dan de werkelijkheid. Beoordelen is het deel van het vak waar je het verschil maakt.
+Elk doel heeft een werkwoord en zegt hoe je het laat zien. Doel 1 controleer ik bij controle 1 en mijlpaal 1, doel 2 bij controle 2 en het exit-ticket, doel 3 bij het planblad en het exit-ticket.
 -->
 
 ---
@@ -136,9 +136,9 @@ clicks: 1
 <Keuze :opties="['De btw op een bon uitrekenen', 'Beslissen wie een boete krijgt', 'Berichten sorteren op onderwerp', 'Tafels van vermenigvuldiging uitrekenen']" :goed="2" />
 
 <!--
-CONTROLE 1 (0:16 tot 0:18). Wisbordjes, tegelijk omhoog. Goed: C.
-Wie A of D kiest: een regel is te schrijven (btw, tafels). Wie B kiest: grote gevolgen en kans op oneerlijkheid; een mens beslist (I2.6).
-Minder dan 80% goed: terug naar de drie vragen uit I2.6 (kun je de regel opschrijven, zijn er voorbeelden, wat kost een verkeerde uitkomst).
+CONTROLE 1 (0:16 tot 0:18). Iedereen houdt het wisbordje tegelijk omhoog. Goed: C.
+Wie A of D kiest, vergeet dat je de regel kunt opschrijven (btw, tafels). Wie B kiest, vergeet de grote gevolgen en de kans op oneerlijkheid: een mens beslist (I2.6).
+Heeft minder dan 80% het goed, dan ga ik terug naar de drie vragen uit I2.6 (kun je de regel opschrijven, zijn er voorbeelden, wat kost een verkeerde uitkomst).
 -->
 
 ---
@@ -177,7 +177,7 @@ Klik 4: "Als het model niet zeker is, zegt het weet ik niet en kijkt een mens. E
 
 <!--
 UITLEG stap 3 (0:22 tot 0:25). Het beoordelingsmodel staat op het werkblad en in mijn antwoorden: acht onderdelen met vier niveaus, 0 tot en met 3. Niveau 2 is wat ik van iedereen verwacht. Deze vier groepen zijn de samenvatting: 100 punten.
-Zeg: "De helft van de punten gaat niet over of het werkt. Het gaat over wat je weet over wat het niet kan." Hoe zwaar de opdracht meetelt voor het schoolexamen, staat in het PTA.
+Ik zeg: "De helft van de punten gaat niet over of het werkt. Het gaat over wat je weet over wat het niet kan." Hoe zwaar de opdracht meetelt voor het schoolexamen, staat in het PTA.
 Proces en uitleg zijn individueel: ik stel ieder een paar vragen over de eigen code.
 -->
 
@@ -190,9 +190,9 @@ clicks: 1
 <Keuze :opties="['De score per groep apart', 'Niets, een computer is neutraal', 'De totaalscore', 'Het aantal rondes']" :goed="0" />
 
 <!--
-CONTROLE 2 (0:25 tot 0:27). Wisbordjes, tegelijk omhoog. Goed: A.
-Wie B kiest, vergeet dat een model de data van mensen overneemt (I2.6). Wie C kiest: een totaalscore kan een groep verbergen die slecht scoort. Wie D kiest: zegt niets over eerlijkheid.
-Minder dan 80% goed: terug naar slide 4, klik 3 en 4: wie benadeelt het model?
+CONTROLE 2 (0:25 tot 0:27). Iedereen houdt het wisbordje tegelijk omhoog. Goed: A.
+Wie B kiest, vergeet dat een model de data van mensen overneemt (I2.6). Wie C kiest, vergeet dat een totaalscore een groep kan verbergen die slecht scoort. Wie D kiest, kiest iets wat niets zegt over eerlijkheid.
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 4, klik 3 en 4: wie benadeelt het model?
 -->
 
 ---
@@ -207,8 +207,8 @@ Minder dan 80% goed: terug naar slide 4, klik 3 en 4: wie benadeelt het model?
 <Timer :minuten="6" />
 
 <!--
-BEGELEIDE INOEFENING (0:27 tot 0:33). Planblad op het werkblad. Ik loop rond en teken mijlpaal 1 af: (1) de drie vragen, antwoord is model of mens met hulp, geen regels; (2) een plan voor andermans data voor de test; (3) een grens; (4) planning die in de uren past.
-Een tweetal dat nog niet kan kiezen: twee voorbeelden uit het bord (route A en B). Een plan dat niet goed is: zeg wat ontbreekt en kom terug.
+BEGELEIDE INOEFENING (0:27 tot 0:33). Planblad op het werkblad. Ik loop rond en teken mijlpaal 1 af: (1) de drie vragen, met als antwoord model of mens met hulp, geen regels; (2) een plan om andermans data voor de test te krijgen; (3) een grens; (4) een planning die in de uren past.
+Een tweetal dat nog niet kan kiezen, wijs ik op de twee voorbeelden op het bord (route A en B). Is een plan nog niet goed, dan zeg ik wat ontbreekt en kom ik terug.
 -->
 
 ---
@@ -216,27 +216,27 @@ Een tweetal dat nog niet kan kiezen: twee voorbeelden uit het bord (route A en B
 # Begin met je data
 
 - Data maken, route A of B
-- Tweetal; eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
-- Klaar? Train je model; rest thuis
+- Tweetal, de eerste twee minuten zonder hulp
+- Vast? Hulpkaart, dan je buur, dan ik
+- Klaar? Train je model, de rest thuis
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:33 tot 0:44). Begin pas als controle 2 goed ging. Ik zeg de zes punten: wat (data maken, de bestanden uit de map materiaal openen), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, ander tweetal, ik), het werk (ik teken mijlpaal 1 af; wat niet af komt, is thuiswerk) en klaar (train je model). Ik loop eerst langs de tweetallen die twijfelden en teken mijlpaal 1 af.
-Wat niet af komt, is thuiswerk: havo ongeveer 3 uur, vwo ongeveer 4 uur (zie lesplan). Maak bij het planblad meteen een afspraak over de inlevermomenten.
+Wat niet af komt, is thuiswerk: havo ongeveer drie uur, vwo ongeveer vier uur (zie lesplan). Ik maak bij het planblad meteen een afspraak over de inlevermomenten.
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Je plan in drie zinnen: probleem, data en test, grens
 2. Twee dingen in je verslag, buiten de score
 3. Hoeveel uur thuis, en wanneer?
 
 <!--
-EXIT-TICKET (0:44 tot 0:48). Op een briefje, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:44 tot 0:48). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Antwoorden: 1 een plan dat de drie vragen heeft doorlopen, met data van een ander tweetal en een grens. 2 Bijvoorbeeld de verklaarde fouten, de herkomst van de data, wie het model benadeelt, de grens waar een mens kijkt. 3 Een eerlijke schatting met een dag.
 Na de les noteer ik per vraag het percentage goed en fout. Ik lees vraag 1: wie "het model beslist" schrijft bij een probleem met grote gevolgen, spreek ik aan voor het eerste inlevermoment.
 -->
@@ -250,5 +250,5 @@ layout: end
 Zo hoort elk AI-systeem beoordeeld te worden
 
 <!--
-AFSLUITING (0:48 tot 0:50). Verzamel de planbladen. Noem de inlevermomenten en de inleverdatum (de school bepaalt ze). Het thema Cognitive computing sluit hiermee af: er komt geen volgende les in dit thema.
+AFSLUITING (0:48 tot 0:50). Ik verzamel de planbladen. Ik noem de inlevermomenten en de inleverdatum (de school bepaalt ze). Het thema Cognitive computing sluit hiermee af: er komt geen volgende les in dit thema.
 -->

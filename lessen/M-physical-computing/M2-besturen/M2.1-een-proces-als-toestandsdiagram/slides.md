@@ -30,9 +30,9 @@ Een munt opent een dicht hek. Een duw sluit een open hek.
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit B3.1: toestand en overgang. Dit is een traceervraag: de klas rekent het hek stap voor stap door.
-Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Dicht, munt: open. Open, duw: dicht. Dicht, munt: open. Antwoord A.
-Wie D kiest, vergeet dat het hek zijn toestand onthoudt. Vraag: "Wat moet het hek onthouden?" Alleen open of dicht.
+Wie D kiest, vergeet dat het hek zijn toestand onthoudt. Ik vraag dan: "Wat moet het hek onthouden?" Alleen open of dicht.
 Tweede vraag mondeling, uit M1.1: "Wat doet sleep(2000) in een programma?" Ik wacht minstens drie seconden, kies de leerling met een naamstokje en laat een tweede leerling het antwoord herhalen. Antwoord: twee seconden wachten. Wie "twee milliseconden" zegt, kent de eenheid nog niet: ik heb straks twee, vijf en vier seconden in de code nodig.
 Brugzin: "Een draaihek is een machine met een toestand. Vandaag bouwen we er zelf een voor een straat."
 -->
@@ -65,10 +65,10 @@ clicks: 7
 ONTDEKKEN (0:04 tot 0:11). Een voetgangerslicht met één knop. Eén klik is één gebeurtenis. Voor elke klik vraag ik: "Wat gebeurt er? Schrijf op."
 Dit is voorspellen, waarnemen, verklaren. De klas let op twee dingen: wat de lichten doen en of de knop iets verandert. Aan het eind verklaart een leerling in eigen woorden waarom de knop op 11 s niets doet en op 15 s wel.
 Klik 1 (3 s, knop): oranje. Klik 2 (2 s voorbij): auto rood, voetganger groen. Dat gaat zonder gedoe.
-Klik 3 (7 s, knop tijdens oversteken): vooraf voorspellen op het wisbordje. Niets. Vraag: "Waarom niet?"
-Klik 4 (10 s, 5 s voorbij): auto weer groen. Klik 5 (11 s, knop): vooraf voorspellen. Het licht is groen, de knop is ingedrukt, maar er gebeurt niets.
-Klik 6 (14 s, 4 s voorbij): er verandert niets te zien. Zeg dat hardop: "Kijk goed naar de lichten. Ze zijn hetzelfde als op 11 s."
-Klik 7 (15 s, knop): nu wordt het oranje. Vraag: "Het licht stond bij 11 s en bij 15 s hetzelfde. Waarom doet de knop nu iets anders?" Laat twee leerlingen antwoorden. Verwacht: "het systeem weet dat het net was", "er is iets wat je niet ziet".
+Klik 3 (7 s, knop tijdens oversteken): de klas voorspelt vooraf op het wisbordje. Er gebeurt niets. Ik vraag: "Waarom niet?"
+Klik 4 (10 s, 5 s voorbij): auto weer groen. Klik 5 (11 s, knop): de klas voorspelt vooraf. Het licht is groen, de knop is ingedrukt, maar er gebeurt niets.
+Klik 6 (14 s, 4 s voorbij): er verandert niets te zien. Ik zeg dat hardop: "Kijk goed naar de lichten. Ze zijn hetzelfde als op 11 s."
+Klik 7 (15 s, knop): nu wordt het oranje. Ik vraag: "Het licht stond bij 11 s en bij 15 s hetzelfde. Waarom doet de knop nu iets anders?" Twee leerlingen antwoorden. Verwacht: "het systeem weet dat het net was", "er is iets wat je niet ziet".
 Ik zeg nog niets over toestanden. Het woord komt uit de klas of op de volgende slide.
 -->
 
@@ -77,12 +77,12 @@ layout: statement
 build: words
 ---
 
-# Zelfde lichten, ander antwoord: het systeem onthoudt een <Marker>toestand</Marker>
+# Dezelfde lichten, een ander antwoord: het systeem onthoudt een <Marker>toestand</Marker>
 
 <!--
 ONTDEKKEN, de naam (0:11 tot 0:13). Dit kennen ze van B3.1: een toestand is wat een machine onthoudt. Het verschil met het draaihek: je ziet de toestand hier niet altijd aan de buitenkant.
 Op 11 s en 14 s zijn de lichten gelijk, maar de toestand is anders: op 11 s is het systeem aan het herstellen, op 14 s is het klaar voor een nieuwe knop.
-Zeg: "Tot 11 seconden vroeg ik jullie wat het licht deed. Je kunt het alleen voorspellen als je de toestand kent."
+Ik zeg: "Tot 11 seconden vroeg ik jullie wat het licht deed. Je kunt het alleen voorspellen als je de toestand kent."
 -->
 
 ---
@@ -102,7 +102,7 @@ clicks: 3
 <!--
 DOELEN (0:13 tot 0:14). De doelen komen na de ontdekking, zodat de klas het probleem zelf heeft gevoeld.
 Waarom dit ertoe doet: een systeem dat een proces bestuurt, moet weten waar het in het proces zit. Met een diagram bedenk je dat voordat je code schrijft, en je kunt het met een klant of klasgenoot controleren.
-Per doel een werkwoord en hoe je het laat zien: aanwijzen (de tabel van opdracht 1 en 2), voorspellen (controle 2) en omzetten (controle 3 en 4). Bij het exit-ticket kom ik erop terug.
+Elk doel heeft een werkwoord en zegt hoe je het laat zien: aanwijzen (de tabel van opdracht 1 en 2), voorspellen (controle 2) en omzetten (controle 3 en 4). Bij het exit-ticket kom ik erop terug.
 -->
 
 ---
@@ -115,11 +115,11 @@ clicks: 5
 
 <!--
 UITLEG stap 1 (0:14 tot 0:18). Eén nieuw idee: wat waar in het diagram staat. Eén klik per laag, ik vraag steeds eerst wat de klas verwacht.
-Klik 1: de vier toestanden uit de ontdekking. Vraag: "Welke vier heb je gezien?" (groen, oranje, oversteken, herstel.)
+Klik 1: de vier toestanden uit de ontdekking. Ik vraag: "Welke vier heb je gezien?" (groen, oranje, oversteken, herstel.)
 Klik 2: wat het systeem in elke toestand doet, de actie. De lichten horen bij de toestand, niet bij de pijl. "Herstel" heeft dezelfde actie als "groen": dat was het raadsel.
 Klik 3: de pijlen met de gebeurtenis erbij. Een gebeurtenis is iets wat gebeurt: een sensor of knop die iets meldt, of tijd die voorbij is.
 Klik 4: het beginpijltje. Waar begint het systeem?
-Klik 5: wat er niet staat. Een toestand zonder pijl voor de knop: de knop doet niets. Dat is anders dan in B3.4, waar een ontbrekende pijl "afgewezen" was. Zeg dat hardop.
+Klik 5: wat er niet staat. Een toestand zonder pijl voor de knop: de knop doet niets. Dat is anders dan in B3.4, waar een ontbrekende pijl "afgewezen" was. Ik zeg dat hardop.
 Bewust niet erbij: acties op de pijl, meerdere sensoren tegelijk.
 -->
 
@@ -132,11 +132,11 @@ clicks: 1
 <Keuze :opties="['Pijl: actie. Cirkel: gebeurtenis', 'Pijl: gebeurtenis. Cirkel: toestand met acties', 'Pijl: toestand. Cirkel: gebeurtenis', 'Pijl: tijd. Cirkel: knop']" :goed="1" />
 
 <!--
-CONTROLE 1 (0:18 tot 0:19), doel 1. Wisbordjes, tegelijk omhoog.
+CONTROLE 1 (0:18 tot 0:19), doel 1. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: B. Gebeurtenissen staan op de pijlen, toestanden en hun acties in de cirkels.
 Wie A kiest, draait het om: de actie gebeurt zolang het systeem in de toestand is, de gebeurtenis zet het systeem in beweging.
 Wie D kiest, ziet tijd als iets wat in de cirkel hoort: tijd is een gebeurtenis ("na 2 s"), dus een pijl.
-Minder dan 80% goed: slide 7 op klik 3 nog eens, wijs per onderdeel aan.
+Heeft minder dan 80% het goed, dan laat ik slide 7 bij klik 3 nog eens zien en wijs ik per onderdeel aan.
 -->
 
 ---
@@ -148,11 +148,11 @@ clicks: 1
 <Keuze :opties="['Oranje', 'Oversteken', 'Herstel', 'Groen']" :goed="2" />
 
 <!--
-CONTROLE 2 (0:19 tot 0:21), doel 2. Wisbordjes, tegelijk omhoog. Loop de reeks samen op slide 7 na met je vinger.
+CONTROLE 2 (0:19 tot 0:21), doel 2. De klas houdt de wisbordjes tegelijk omhoog. Ik loop de reeks samen met de klas na op slide 7, met mijn vinger.
 Goed: C. Groen, knop: oranje. Knop in oranje: er is geen pijl, dus niets. Na 2 s: oversteken. Na 5 s: herstel.
 Wie A kiest, telt de tweede knop als een nieuwe stap vooruit: er staat geen pijl bij oranje voor de knop, dus blijft het oranje.
 Wie B kiest, vergeet de 5 s. Wie D kiest, springt al terug naar groen (dat kost nog 4 s).
-Minder dan 80% goed: nog één reeks op het bord: knop, 2 s, knop, 5 s, 4 s, knop (antwoord: oranje).
+Heeft minder dan 80% het goed, dan geef ik nog één reeks op het bord: knop, 2 s, knop, 5 s, 4 s, knop (antwoord: oranje).
 -->
 
 ---
@@ -176,10 +176,10 @@ while True:
 
 <!--
 UITLEG stap 2 en VOORDOEN (0:21 tot 0:25). Eén nieuw idee: de toestand is een variabele, elke toestand een tak met `elif`. Dit is de code van de eerste twee cirkels van slide 7. Eén klik per denkstap.
-Klik 1 (regel 1 en 2): "Het systeem onthoudt een toestand. Dat wordt een variabele: toestand, en die begint op groen. De lus blijft eeuwig draaien: een systeem dat een proces bewaakt, stopt niet."
+Klik 1 (regel 1 en 2): "Het systeem onthoudt een toestand. Dat wordt een variabele: toestand, en die begint op groen. De lus blijft eeuwig draaien: een systeem dat een proces bestuurt, stopt niet."
 Klik 2 (regel 3 tot en met 6): "Ben ik in groen? Dan laat ik G zien, dat is de actie van de cirkel. En dan kijk ik naar de pijl: is de knop ingedrukt? Dan verander ik de toestand in oranje. De pijl wordt een if."
 Klik 3 (regel 7 tot en met 10): "Oranje: actie O. De pijl is geen knop maar tijd: 2 seconden wachten, dan naar oversteken. Een pijl met tijd wordt een sleep."
-Zeg erbij: sleep is hier een vereenvoudiging. Tijdens sleep luistert het programma niet naar de knop. Dat is in dit proces precies goed, want de knop doet in oranje niets.
+Ik zeg erbij: sleep is hier een vereenvoudiging. Tijdens sleep luistert het programma niet naar de knop. Dat is in dit proces precies goed, want de knop doet in oranje niets.
 `was_pressed()` geeft True als de knop is ingedrukt sinds de vorige keer dat je het vroeg. Daar komt de volgende slide op terug.
 -->
 
@@ -203,11 +203,11 @@ clicks: 3
 ```
 
 <!--
-VOORDOEN, vervolg (0:25 tot 0:28). Wij doen: de klas zegt voor wat elke regel doet voor ik het zeg.
+VOORDOEN, vervolg (0:25 tot 0:28). Wij doen: de klas zegt wat elke regel doet voordat ik het zeg.
 Klik 1 (regel 11 tot en met 14): oversteken, hetzelfde patroon als oranje: actie V, 5 seconden wachten, dan herstel.
-Klik 2 (regel 15 tot en met 19): herstel. Actie G, 4 seconden wachten. Regel 18 is nieuw: "Als iemand tijdens die 4 seconden op de knop drukt, onthoudt de micro:bit dat. Zonder deze regel zou de knop van seconde 11 in groen meteen oranje maken. Regel 18 gooit die oude druk weg." Zeg: de knop doet in herstel niets, dus de code moet die ook leegmaken.
-Klik 3 (regel 20): kort wachten per ronde, zodat de lus niet voluit draait.
-Laat zien dat de code dezelfde vorm heeft in elke tak: actie, dan pijl (knop of sleep), dan de nieuwe toestand.
+Klik 2 (regel 15 tot en met 19): herstel. Actie G, 4 seconden wachten. Regel 18 is nieuw: "Als iemand tijdens die 4 seconden op de knop drukt, onthoudt de micro:bit dat. Zonder deze regel zou de knop van seconde 11 in groen meteen oranje maken. Regel 18 wist die oude druk." Ik zeg: de knop doet in herstel niets, dus de code moet die druk ook wissen.
+Klik 3 (regel 20): kort wachten per ronde, zodat de lus niet op volle snelheid draait.
+Ik laat zien dat de code dezelfde vorm heeft in elke tak: actie, dan pijl (knop of sleep), dan de nieuwe toestand.
 -->
 
 ---
@@ -221,12 +221,12 @@ Nieuwe toestand: knipperen, tussen oversteken en herstel.
 <Keuze :opties="['Een elif-tak, en na oversteken ga je naar knipperen', 'Alleen een nieuwe elif-tak', 'Een tweede while-lus', 'Niets, dit is alleen tekenwerk']" :goed="0" />
 
 <!--
-CONTROLE 3 (0:28 tot 0:29), doel 3. Wisbordjes, tegelijk omhoog.
+CONTROLE 3 (0:28 tot 0:29), doel 3. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: A. Een nieuwe cirkel is een nieuwe tak, en de pijl van oversteken moet naar de nieuwe toestand wijzen (regel 14) en de nieuwe tak wijst zelf naar herstel.
-Wie B kiest, vergeet dat de oude pijl moet veranderen: dan komt knipperen nooit aan de beurt. Laat dat zien op regel 14.
-Wie C kiest, denkt dat elke toestand zijn eigen lus nodig heeft. Terug naar slide 10: één lus, één variabele.
-Wie D kiest, ziet code als iets wat na het tekenen komt. Maar elke cirkel of pijl heeft een regel.
-Minder dan 80% goed: samen op het bord de nieuwe tak schrijven.
+Wie B kiest, vergeet dat de oude pijl moet veranderen: dan komt knipperen nooit aan de beurt. Ik laat dat zien op regel 14.
+Wie C kiest, denkt dat elke toestand zijn eigen lus nodig heeft. Ik ga dan terug naar slide 10: één lus, één variabele.
+Wie D kiest, ziet code als iets wat na het tekenen komt. Maar bij elke cirkel of pijl hoort een regel.
+Heeft minder dan 80% het goed, dan schrijf ik samen met de klas de nieuwe tak op het bord.
 -->
 
 ---
@@ -247,11 +247,11 @@ clicks: 1
 <Keuze :opties="['Niets, de knop werkt hetzelfde', 'Na herstel wordt het meteen weer oranje', 'Het programma loopt vast', 'De knop werkt nooit meer']" :goed="1" />
 
 <!--
-CONTROLE 4 (0:29 tot 0:30), doel 3. Wisbordjes, tegelijk omhoog.
+CONTROLE 4 (0:29 tot 0:30), doel 3. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: B. Een druk tijdens herstel blijft onthouden en wordt gezien zodra het programma in groen weer naar de knop kijkt.
-Wie A kiest, ziet niet dat was_pressed een geheugen heeft. Laat het logboek in het lesplan zien: zonder regel 18 wordt het al op 14,1 s oranje, in plaats van op 15 s.
+Wie A kiest, ziet niet dat was_pressed een geheugen heeft. Ik laat het logboek in het lesplan zien: zonder regel 18 wordt het al op 14,1 s oranje, in plaats van op 15 s.
 Wie C of D kiest, denkt dat een fout in de code altijd een ramp is. Hier gebeurt precies wat de code zegt, alleen niet wat je bedoelde.
-Minder dan 80% goed: nog één keer klik 2 van de vorige slide, nu met het moment van de druk (11 s) erbij.
+Heeft minder dan 80% het goed, dan doe ik nog één keer klik 2 van de vorige slide, nu met het moment van de druk (11 s) erbij.
 -->
 
 ---
@@ -260,7 +260,7 @@ clicks: 3
 
 # Samen: het trappenhuislicht
 
-De lamp is uit. Knop: de lamp gaat 25 seconden aan. Daarna knippert hij 5 seconden. Dan gaat hij uit. De knop terwijl hij knippert: weer 25 seconden aan.
+De lamp is uit. Na een druk op de knop brandt hij 25 seconden. Daarna knippert hij 5 seconden en gaat hij uit. Drukt iemand tijdens het knipperen op de knop, dan brandt hij weer 25 seconden.
 
 | toestand | actie | gebeurtenis | volgende |
 | --- | --- | --- | --- |
@@ -272,24 +272,24 @@ De lamp is uit. Knop: de lamp gaat 25 seconden aan. Daarna knippert hij 5 second
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:35). Werkblad opdracht 1.
 Ik doe de eerste rij voor: "Begin: de lamp is uit. Daar is een knop. Dan wordt het aan. Toestand uit, actie lamp uit, gebeurtenis knop, volgende aan."
-Wij doen rij 2: de klas zegt wat in de lege vakjes moet, schrijft het op het werkblad. Klik 1 toont het antwoord (25 s, knipperen).
-Jij doet: CONTROLE 5 op het wisbordje, tegelijk omhoog: "Je zit in knipperen en de knop wordt ingedrukt. Naar welke toestand?" Klik 2: aan. Klik 3 toont de laatste rij (5 s, uit).
-Wie "uit" schrijft, denkt dat de knop de lamp uitzet: lees de beschrijving nog eens. Minder dan 80% goed: werkblad opdracht 1 nog eens samen doen.
-Bewust niet erbij: hoe je dit met sleep programmeert. Tijdens een sleep van 25 seconden luistert het programma niet naar de knop. Zeg alleen: "Dit diagram klopt, maar met sleep lukt de code niet. Waarom? Houd die vraag vast."
+Wij doen rij 2: de klas zegt wat in de lege vakjes moet en schrijft het op het werkblad. Klik 1 toont het antwoord (25 s, knipperen).
+Jij doet: bij CONTROLE 5 schrijft iedereen het antwoord op het wisbordje en houdt het tegelijk omhoog: "Je zit in knipperen en de knop wordt ingedrukt. Naar welke toestand?" Klik 2: aan. Klik 3 toont de laatste rij (5 s, uit).
+Wie "uit" schrijft, denkt dat de knop de lamp uitzet. Dan lees ik de beschrijving nog eens voor. Heeft minder dan 80% het goed, dan doe ik werkblad opdracht 1 nog eens samen met de klas.
+Bewust niet erbij: hoe je dit met sleep programmeert. Tijdens een sleep van 25 seconden luistert het programma niet naar de knop. Ik zeg alleen: "Dit diagram klopt, maar met sleep lukt de code niet. Waarom? Onthoud die vraag."
 -->
 
 ---
 
-# Nu jij: werk alleen verder op het werkblad
+# Werk nu zelf verder op het werkblad
 
 - Havo: 2a, 2b, 3a
 - Vwo: 2a tot en met 2d
-- Eerste twee minuten: geen hulp
+- De eerste twee minuten zonder hulp
 - Vast? Hulpkaart, dan buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Ik kijk mee. Klaar? Opdracht 4 met de computer.
+Ik kijk mee. Klaar? Maak opdracht 4 op de computer.
 
 </div>
 
@@ -300,19 +300,19 @@ ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 3 tot en met 5 goed g
 Ik zeg de zes punten: wat (de route: havo 2a, 2b en 3a; vwo 2a tot en met 2d; vond je opdracht 1 lastig, begin daar), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4 met de computer).
 Wie bij controle 3 tot en met 5 fout had, werkt eerst met mij aan opdracht 1. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" en "Wat is je volgende stap?".
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
-Opdracht 2 en 3 kunnen op papier (havo: 2a, 2b en 3a; vwo: 2a tot en met 2d, en 3a is huiswerk). Opdracht 4 en 5 (oversteek.py in de nagebootste micro:bit) zijn huiswerk, of in de les voor wie klaar is en een computer heeft. Computers pas opstarten voor wie klaar is met opdracht 2 en 3.
+Opdracht 2 en 3 kunnen op papier (havo: 2a, 2b en 3a; vwo: 2a tot en met 2d, en 3a is huiswerk). Opdracht 4 en 5 (oversteek.py in de nagebootste micro:bit) zijn huiswerk, of in de les voor wie klaar is en een computer heeft. Leerlingen starten de computer pas op als ze klaar zijn met opdracht 2 en 3.
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Wat is het verschil tussen een toestand en een gebeurtenis?
-2. Een systeem zit in "oversteken". Er komt een knop. Wat gebeurt er?
+2. Het systeem zit in "oversteken" en iemand drukt op de knop. Wat gebeurt er?
 3. Hoe wordt een toestand in code een tak?
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:46 tot 0:50). De klas schrijft de antwoorden op een briefje met naam erop en levert het in bij de deur.
 Antwoorden: 1 Een toestand is wat het systeem onthoudt (met acties), een gebeurtenis is wat het in een andere toestand brengt (knop, sensor, tijd). Doel 1. 2 Niets: er staat geen pijl voor de knop bij oversteken, dus de knop doet niets. Doel 2. 3 Een elif toestand == "naam" met de actie, en daarin een if of sleep per pijl, die de variabele toestand verandert. Doel 3.
 Ik sorteer de briefjes na de les op vraag 3.
 -->

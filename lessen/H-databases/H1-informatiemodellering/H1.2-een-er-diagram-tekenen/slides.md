@@ -14,7 +14,7 @@ Een ER-diagram tekenen
 
 <!--
 Les H1.2. Vorige les: H1.1 (van verhaal naar model). Volgende les: H1.3 (van model naar tabellen).
-Klaarleggen: wisbordjes en stiften, werkblad H1.2 (één per leerling), potloden en liniaal, briefjes voor het exit-ticket. De les is op papier: geen computers.
+Ik leg klaar: wisbordjes en stiften, werkblad H1.2 (één per leerling), potloden en liniaal en briefjes voor het exit-ticket. De les is op papier, dus er zijn geen computers nodig.
 Alle clubs, personen en gegevens zijn verzonnen.
 -->
 
@@ -29,11 +29,11 @@ Een boek heeft één schrijver. Een schrijver schrijft meerdere boeken.
 <Keuze :opties="['Veel-op-veel', 'Één schrijver, veel boeken', 'Één boek, veel schrijvers', 'Één-op-één']" :goed="1" />
 
 <!--
-VOORKENNIS (0:00 tot 0:04). Ophalen uit H1.1: de twee vragen aan allebei de kanten. Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+VOORKENNIS (0:00 tot 0:04). Ophalen uit H1.1: de twee vragen aan allebei de kanten. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed: B. Bij één boek: één schrijver. Bij één schrijver: veel boeken.
-Wie A kiest, kijkt maar naar de kant van de schrijver. Wie C kiest, draait de kanten om: vraag "Bij één boek, hoeveel schrijvers?"
-Bij meer dan 20% fout: nog één verband samen hardop, bijvoorbeeld klas en leerling, voor ik verder ga (zo zei H1.1 dat ik zou doen).
-Zeg erna: "Vorige les kon je een verband zeggen. Vandaag leer je het tekenen, zo dat iedereen jouw tekening hetzelfde leest."
+Wie A kiest, kijkt alleen naar de kant van de schrijver. Wie C kiest, draait de kanten om. Ik vraag dan: "Bij één boek, hoeveel schrijvers?"
+Hebben meer dan 20% het fout, dan doe ik nog één verband samen hardop, bijvoorbeeld klas en leerling, voordat ik verderga (zo zei H1.1 dat ik zou doen).
+Daarna zeg ik: "Vorige les kon je een verband zeggen. Vandaag leer je het tekenen, zo dat iedereen jouw tekening hetzelfde leest."
 Tweede vraag, mondeling, uit C5.1: "Een tabel leerlingen heeft kolommen. Wat is één rij?" Eén leerling, met al zijn gegevens. Ik wacht minstens drie seconden, kies een leerling met een naamstokje en laat een tweede leerling het in eigen woorden herhalen. Wie een rij een kolom noemt, haalt tabel en kaartje nog door elkaar.
 -->
 
@@ -46,8 +46,8 @@ Werkblad opdracht 1. Hoe vind je elk lid altijd precies één keer terug?
 <!--
 ONTDEKKEN (0:04 tot 0:08). Werkblad opdracht 1, alleen of in tweetallen, vier minuten. De tabel met zes leden staat op het werkblad: lid, naam, geboortejaar, woonplaats.
 Opdracht: "Welk gegeven (of welke gegevens samen) wijst bij elk lid precies één rij aan? Probeer er een paar."
-Ik zeg niets over "sleutel". Loop rond. Vragen die helpen: "Welke twee rijen zijn nog gelijk?" "Zou dit ook werken als de club twee jaar later groeit?"
-Leerlingen die al een nummer verzinnen: "Goed. Waarom mag dat?"
+Ik zeg niets over "sleutel". Ik loop rond. Vragen die helpen: "Welke twee rijen zijn nog gelijk?" "Zou dit ook werken als de club twee jaar later groeit?"
+Verzint een leerling al een nummer, dan vraag ik: "Goed. Waarom mag dat?"
 -->
 
 ---
@@ -78,10 +78,10 @@ const stappen = [
 <SleutelTest :kolommen="kolommen" :rijen="rijen" :stappen="stappen" />
 
 <!--
-ONTDEKKEN (0:08 tot 0:12). De kolom lid_id is nog verborgen. Ik zeg waarop de klas let: welke rijen nog gelijk zijn. Eerst voorspellen: "Werkt naam? Werkt naam met geboortejaar? Alle drie?" Dan klikken.
+ONTDEKKEN (0:08 tot 0:12). De kolom lid_id is nog verborgen. Ik zeg waarop de klas let: welke rijen nog gelijk zijn. De klas voorspelt eerst: "Werkt naam? Werkt naam met geboortejaar? Alle drie?" Daarna klik ik.
 Klik 1: naam. Drie Sams. Klik 2: naam en geboortejaar. Rij 1 en 4 zijn nog gelijk. Klik 3: ook woonplaats. Nog steeds gelijk: twee echte leden die alles delen.
 Klik 4: het nummer verschijnt. "Wat is er anders aan dit gegeven?" Een leerling zegt: het is verzonnen, en elk lid krijgt een ander nummer.
-Vraag door: "Wie bedenkt het nummer? Wat gebeurt er als Sam 2 verhuist?" (het nummer verandert niet). Een leerling verklaart waarom het nummer wel werkt.
+Vraag door: "Wie bedenkt het nummer? Wat gebeurt er als Sam 2 verhuist?" (het nummer verandert niet). Een leerling legt uit waarom het nummer wel werkt.
 -->
 
 ---
@@ -94,7 +94,7 @@ build: words
 <!--
 ONTDEKKEN (0:12 tot 0:13). De ontdekking krijgt een naam: de sleutel. In C5.1 heette dit de primaire sleutel: het is hetzelfde idee.
 "Soms is er al zo'n gegeven. Anders verzin je een nummer, zoals lid_id. Hetzelfde nummer komt nooit twee keer voor en verandert nooit."
-Nog niet: hoe de sleutel in een tabel terugkomt (H1.3).
+Hoe de sleutel in een tabel terugkomt, komt pas in H1.3.
 -->
 
 ---
@@ -128,10 +128,10 @@ Een rit heeft een vertrektijd, een bestemming en een spoor.
 <Keuze :opties="['De vertrektijd', 'De bestemming', 'Het spoor', 'Geen van deze: verzin een ritnummer']" :goed="3" />
 
 <!--
-CONTROLE 1 (0:14 tot 0:16), doel 1. Wisbordjes, tegelijk omhoog.
+CONTROLE 1 (0:14 tot 0:16), doel 1. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: D. Twee treinen kunnen om dezelfde tijd vertrekken, naar dezelfde bestemming gaan, of op hetzelfde spoor staan (op verschillende tijden).
-Wie A, B of C kiest, test maar één rij: "Kunnen twee ritten dit gegeven delen?" Wie verder gaat met de combinatie tijd en spoor: dat kan, maar het wordt omslachtig en klopt niet als een spoor wijzigt.
-Minder dan 80% goed: terug naar de tabel met Sam en doe het voor met ritten (drie ritten, twee naar Utrecht).
+Wie A, B of C kiest, test maar één gegeven. Ik vraag: "Kunnen twee ritten dit gegeven delen?" Kiest iemand de combinatie van tijd en spoor, dan kan dat, maar het is omslachtig en het klopt niet meer als een spoor wijzigt.
+Heeft minder dan 80% het goed, dan ga ik terug naar de tabel met Sam en doe ik het voor met ritten (drie ritten, twee naar Utrecht).
 -->
 
 ---
@@ -150,11 +150,11 @@ clicks: 3
 ]" />
 
 <!--
-UITLEG stap 2 (0:16 tot 0:19). Eén nieuw idee: de tekenafspraken voor één kader. Teken mee op het bord, klas tekent mee op het werkblad (opdracht 2, bovenaan).
+UITLEG stap 2 (0:16 tot 0:19). Eén nieuw idee: de tekenafspraken voor één kader. Ik teken op het bord en de klas tekent mee op het werkblad (opdracht 2, bovenaan).
 Klik 1: "Entiteit Lid, een kader. De naam staat in enkelvoud: Lid, niet Leden. Het kader is het soort."
 Klik 2: "De attributen uit het verhaal: naam, geboortejaar. Ze staan onder elkaar."
 Klik 3: "De sleutel onderstreep ik. Ik verzin lid_id, want Sam komt drie keer voor."
-Klik 4: spreek de afspraak uit. Nog niet: de lijn tussen kaders.
+Klik 4: ik spreek de afspraak uit. De lijn tussen kaders komt pas op de volgende slide.
 -->
 
 ---
@@ -175,7 +175,7 @@ clicks: 4
 ]" />
 
 <!--
-VOORDOEN (0:19 tot 0:24). Eén klik per denkstap. Ik teken op het bord, de klas tekent mee (werkblad opdracht 2).
+VOORDOEN (0:19 tot 0:24). Bij elke klik hoort één denkstap. Ik teken op het bord en de klas tekent mee (werkblad opdracht 2).
 Klik 0: "Ik heb twee kaders, Lid en Team, elk met een sleutel. Ze horen bij elkaar. Hoe zeg ik dat op papier?"
 Klik 1: "Ik trek een lijn en schrijf er een werkwoord op, zodat je de lijn kunt lezen: speelt in."
 Klik 2: "Vraag 1: bij één lid, hoeveel teams? Eén. Dat getal zet ik bij het kader waar ik naartoe kijk: bij Team."
@@ -198,10 +198,10 @@ clicks: 1
 <Keuze :opties="['Één klant, veel bestellingen', 'Één bestelling, veel klanten', 'Veel-op-veel', 'Één-op-één']" :goed="0" />
 
 <!--
-CONTROLE 2 (0:24 tot 0:26), doel 3. Wisbordjes. Zeg hardop: "Het getal staat bij het kader waar ik naartoe kijk."
-Goed: A. N staat bij Bestelling: bij één klant veel bestellingen. 1 staat bij Klant: bij één bestelling één klant. Laat een leerling het in twee zinnen zeggen.
+CONTROLE 2 (0:24 tot 0:26), doel 3. De klas gebruikt de wisbordjes. Ik zeg hardop: "Het getal staat bij het kader waar ik naartoe kijk."
+Goed: A. N staat bij Bestelling: bij één klant veel bestellingen. 1 staat bij Klant: bij één bestelling één klant. Een leerling zegt het in twee zinnen.
 Wie B kiest, leest het getal bij het kader waar hij vandaan komt. Wie C ziet alleen de N. Wie D ziet alleen de 1.
-Minder dan 80% goed: slide 9 nog eens, klik 2 en 3, en laat de klas bij elke klik zeggen "bij één ..., hoeveel ...?".
+Heeft minder dan 80% het goed, dan laat ik slide 9 nog eens zien, klik 2 en 3. De klas zegt bij elke klik: "bij één ..., hoeveel ...?".
 -->
 
 ---
@@ -223,11 +223,11 @@ clicks: 5
 ]" />
 
 <!--
-BEGELEIDE INOEFENING, wij doen (0:26 tot 0:30). Werkblad opdracht 2. De klas tekent mee en zegt elke stap, ik klik.
+BEGELEIDE INOEFENING, wij doen (0:26 tot 0:30). Werkblad opdracht 2. De klas tekent mee en zegt elke stap, en ik klik.
 Klik 0: de klas noemt de attributen uit het verhaal van Smash (naam, trainingsdag; naam, diploma). Klik 1: ze verschijnen.
-Vraag bij klik 1: "Welk attribuut is de sleutel?" De klas verzint team_id en trainer_id. Zegt iemand "naam van het team": "Weet je zeker dat twee teams nooit dezelfde naam krijgen?" Klik 2: de sleutels worden onderstreept.
-Klik 2 vraagt om het werkwoord (heeft als trainer, wordt getraind door); het verschijnt bij klik 3. Klik 3 vraagt: waar komt de N? De klas voorspelt, schrijft op het bord en let op het kader waar je naartoe kijkt; een leerling verklaart daarna waarom de N daar staat. Klik 4 laat de twee getallen zien (N bij Team, 1 bij Trainer).
-Klik 5: de klas leest de twee zinnen voor. Controleer: stond bij iedereen de N bij Team?
+Bij klik 1 vraag ik: "Welk attribuut is de sleutel?" De klas verzint team_id en trainer_id. Zegt iemand "naam van het team", dan vraag ik: "Weet je zeker dat twee teams nooit dezelfde naam krijgen?" Klik 2: de sleutels worden onderstreept.
+Bij klik 2 vraag ik om het werkwoord (heeft als trainer, wordt getraind door); het verschijnt bij klik 3. Klik 3 vraagt: waar komt de N? De klas voorspelt dat en let op het kader waar je naartoe kijkt. Daarna legt een leerling uit waarom de N daar staat. Klik 4 laat de twee getallen zien (N bij Team, 1 bij Trainer).
+Klik 5: de klas leest de twee zinnen voor. Ik controleer of bij iedereen de N bij Team stond.
 -->
 
 ---
@@ -246,10 +246,10 @@ Elk lid speelt in één team.
 <Keuze :opties="['De lijn heeft geen naam', 'De naam op de lijn is fout', 'De 1 en de N staan omgewisseld', 'Lid en Team horen niet bij elkaar']" :goed="2" />
 
 <!--
-CONTROLE 3 (0:30 tot 0:32), doel 3. Wisbordjes. De tekening zegt nu: bij één lid veel teams (N bij Team) en bij één team één lid.
+CONTROLE 3 (0:30 tot 0:32), doel 3. De klas gebruikt de wisbordjes. De tekening zegt nu: bij één lid veel teams (N bij Team) en bij één team één lid.
 Goed: C. Het verhaal zegt het omgekeerde: elk lid speelt in één team.
 Wie A of B kiest, kijkt naar de lijn en niet naar de getallen. Wie D kiest, heeft de tekening niet gelezen.
-Minder dan 80% goed: lees de tekening hardop in twee zinnen: "Een lid speelt in veel teams. Dat staat niet in het verhaal."
+Heeft minder dan 80% het goed, dan lees ik de tekening hardop voor in twee zinnen: "Een lid speelt in veel teams. Dat staat niet in het verhaal."
 -->
 
 ---
@@ -263,10 +263,10 @@ Een vertoning is van één film. Het getal staat bij het kader.
 <Keuze :opties="['Film N, Vertoning 1', 'Film 1, Vertoning N', 'Film N, Vertoning N', 'Film 1, Vertoning 1']" :goed="1" />
 
 <!--
-CONTROLE 4 (0:32 tot 0:34), doel 2. Jij doet: eerst alleen op het wisbordje, daarna in werkblad opdracht 2 (onderaan) tekenen.
+CONTROLE 4 (0:32 tot 0:34), doel 2. Jij doet: de klas kiest eerst alleen op het wisbordje en tekent daarna in werkblad opdracht 2 (onderaan).
 Goed: B. Bij één vertoning: één film, dus 1 bij Film. Bij één film: veel vertoningen, dus N bij Vertoning.
 Wie A kiest, zet het getal bij het kader waar hij vandaan komt. Wie C of D ziet maar een van de twee kanten.
-Minder dan 80% goed: opdracht 3 niet starten; eerst slide 9 klik 2 en 3 samen, met film en vertoning.
+Heeft minder dan 80% het goed, dan begin ik nog niet aan opdracht 3. Eerst doen we slide 9, klik 2 en 3, samen met film en vertoning.
 -->
 
 ---
@@ -281,10 +281,10 @@ layout: default
 ]" :verbanden="[{ van: 'lid', naar: 'team', naam: 'speelt in', vanGraad: 'N', naarGraad: '1' }]" :hoogte="60" :zeg="['Een poot betekent veel. Een streepje betekent één.']" />
 
 <!--
-UITLEG (0:34 tot 0:35). Alleen herkennen, niet nieuw tekenen. In boeken en programma's zie je vaak deze kraaienpoot. De poot staat op dezelfde plek als de N, het streepje op dezelfde plek als de 1.
-Vraag aan de klas: "Wat staat hier?" Ze lezen de twee zinnen: een lid speelt in één team, een team heeft veel leden.
-Een boek van school kan een andere notatie gebruiken (nakijken). Het idee blijft: kaders, sleutel, lijn met naam en twee getallen.
-Vwo maakt opdracht 5 met de kraaienpoot. Verbinding: de kraaienpoot is dezelfde lijn in een andere tekening.
+UITLEG (0:34 tot 0:35). De klas leert dit alleen herkennen, niet tekenen. In boeken en programma's zie je vaak deze kraaienpoot. De poot staat op dezelfde plek als de N, het streepje op dezelfde plek als de 1.
+Ik vraag de klas: "Wat staat hier?" Ze lezen de twee zinnen: een lid speelt in één team, een team heeft veel leden.
+Een boek van school kan een andere notatie gebruiken. Ik kijk dat na. Het idee blijft: kaders, sleutel, lijn met naam en twee getallen.
+Vwo maakt opdracht 5 met de kraaienpoot. Verbinding: de kraaienpoot is dezelfde lijn, getekend op een andere manier.
 -->
 
 ---
@@ -292,8 +292,8 @@ Vwo maakt opdracht 5 met de kraaienpoot. Verbinding: de kraaienpoot is dezelfde 
 # Nu jij: werk alleen verder
 
 - Havo: opdracht 3, 4. Vwo: 3, 5
-- Alleen; eerste twee minuten geen hulp
-- Vast? Hulpkaart, buur, dan ik
+- Werk alleen, eerst twee minuten zonder hulp
+- Vast? Hulpkaart, dan je buur, dan ik
 - Klaar? Opdracht 6
 
 <Timer :minuten="10" />
@@ -302,12 +302,12 @@ Vwo maakt opdracht 5 met de kraaienpoot. Verbinding: de kraaienpoot is dezelfde 
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 3 en 4 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, tien minuten), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Opdracht 3 (Leeshoek tekenen) telt 7 minuten, opdracht 4 of 5 daarna 3 minuten. Geen computer nodig: potlood en liniaal. Opdracht 6 is huiswerk.
-Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 2c. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Kijk bij opdracht 3 naar twee dingen: staat er een sleutel in elk kader, en staan de getallen bij het goede kader?
+Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 2c. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Bij opdracht 3 let ik op twee dingen: staat er een sleutel in elk kader, en staan de getallen bij het goede kader?
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Kinderopvang: teken kind en groep met sleutels
 2. Lees je lijn voor in twee zinnen
@@ -316,9 +316,9 @@ Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 2c. 
 De gegevens staan op je werkblad.
 
 <!--
-EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
-Vraag 1 toetst doel 1 en 2: sleutels kind_id en groep_id (of een goed beredeneerde andere), kaders, lijn met naam, 1 bij Groep, N bij Kind. Vraag 2 toetst doel 3: een groep heeft veel kinderen, een kind zit in één groep.
-Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij de plek van de getallen, dan doe ik aan het begin van de volgende les (H1.3) één diagram hardop met de klas.
+EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
+Vraag 1 toetst doel 1 en 2: sleutels kind_id en groep_id (of een goed beredeneerde andere), kaders, lijn met naam, 1 bij Groep en N bij Kind. Vraag 2 toetst doel 3: een groep heeft veel kinderen, een kind zit in één groep.
+Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% de getallen op de goede plek, dan doe ik aan het begin van de volgende les (H1.3) één diagram hardop met de klas.
 -->
 
 ---

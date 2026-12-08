@@ -15,7 +15,7 @@ Ruis en ijken
 <!--
 Les M1.4. Vorige les: actuatoren (M1.3). Volgende les: een proces als toestandsdiagram (M2.1).
 Klaarleggen: wisbordjes en stiften, werkblad M1.4 (één per leerling), exit-tickets.
-Hardware is niet nodig. Heb je micro:bits met een temperatuursensor op pin0, laat dan bij slide 4 en 9 echte metingen zien (zie lesplan, Materiaal).
+Hardware is niet nodig. Zijn er micro:bits met een temperatuursensor op pin0, dan laat ik bij slide 4 en 9 echte metingen zien (zie lesplan, Materiaal).
 -->
 
 ---
@@ -36,11 +36,11 @@ print(totaal / len(metingen))
 
 <!--
 VOORKENNIS (0:00 tot 0:04). Ophalen uit D1.14 (totaal in een lus) en M1.2 (een sensor geeft een getal). Dit is een traceervraag.
-Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed: A (6.0). Delen met / geeft een kommagetal. Wie B (24) kiest, stopt bij het totaal en vergeet te delen. Wie C (4) kiest, deelt wel maar neemt het aantal als uitkomst. Wie D (8) kiest, pakt het grootste getal.
 Wie dit niet kan nalopen, kan de spoortabel van slide 10 niet volgen: bij slide 10 doe ik de eerste twee rondes dan extra langzaam.
 Vraag mondeling, uit D1.8: "Hoe vaak draait for ronde in range(4)?" (vier keer). Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
-Zeg erbij: dit rekenen hebben we zo nodig, op metingen van een sensor.
+Ik zeg erbij: dit rekenen hebben we zo nodig, bij metingen van een sensor.
 -->
 
 ---
@@ -52,8 +52,8 @@ clicks: 1
 <Keuze :opties="['Tien keer precies hetzelfde getal', 'Elke keer een hoger getal', 'Bijna hetzelfde, maar niet steeds precies', 'Tien volkomen willekeurige getallen']" :goed="2" />
 
 <!--
-ONTDEKKEN (0:04 tot 0:06). De temperatuur verandert niet, niemand raakt de sensor aan. Eerst voorspellen, op het wisbordje.
-Daarna klikken en dan pas de volgende slide. Kies je hier A of D, vraag dan: "Wat is volgens jou de reden?"
+ONTDEKKEN (0:04 tot 0:06). De temperatuur verandert niet, niemand raakt de sensor aan. De klas voorspelt eerst, op het wisbordje.
+Daarna klik ik en ga ik pas naar de volgende slide. Kiest een leerling hier A of D, dan vraag ik: "Wat is volgens jou de reden?"
 Dit is een voorspelling: het telt niet als controle van een leerdoel.
 -->
 
@@ -68,8 +68,8 @@ clicks: 6
 <!--
 ONTDEKKEN (0:06 tot 0:11). Eén klik is twee nieuwe metingen. Dit is een echte sensorwaarde (ruw, 0 tot 1023) van een sensor die stil ligt.
 De klas let op hoe de stippen verschillen. Een leerling verklaart waarom de metingen verschillen terwijl de sensor stil ligt.
-Klik 1 tot en met 3: laat de metingen binnenkomen en vraag na klik 3: "Schrijf je beste schatting van de echte waarde op je wisbordje." Wat doe je met zes getallen die verschillen?
-Klik 4 en 5: nog vier metingen. Laat twee leerlingen hun schatting en hun methode zeggen. Verwacht: "het midden", "het gemiddelde", "waar de meeste stippen zijn".
+Bij klik 1 tot en met 3 komen de metingen binnen. Na klik 3 vraag ik: "Schrijf je beste schatting van de echte waarde op je wisbordje. Wat doe je met zes getallen die verschillen?"
+Klik 4 en 5: nog vier metingen. Ik laat twee leerlingen hun schatting en hun methode zeggen. Verwacht: "het midden", "het gemiddelde", "waar de meeste stippen zijn".
 Klik 6: de streep staat op het gemiddelde, 204. Dat is wat jullie net bedacht hebben.
 Ik zeg nog niets over ruis. Vragen die helpen: "Waarom is één meting niet genoeg?" "Welke meting zou je geloven?"
 -->
@@ -84,7 +84,7 @@ build: words
 <!--
 ONTDEKKEN, de naam (0:11 tot 0:12). De ontdekking staat er al: een enkele meting is een gok, veel metingen samen geven een betere schatting.
 Nu krijgt het verschijnsel een naam. Ruis zit in elke sensor: in de sensor zelf, in de spanning, in het omrekenen van spanning naar een getal.
-Zeg: "Het is geen fout in je programma. Het is hoe sensoren zijn."
+Ik zeg: "Het is geen fout in je programma. Het is hoe sensoren zijn."
 -->
 
 ---
@@ -103,7 +103,7 @@ clicks: 3
 
 <!--
 DOELEN (0:12 tot 0:13). De doelen komen na de ontdekking, zodat ze het gemiddelde zelf hebben bedacht.
-Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
+Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria; ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: in M2 laat een regelaar een verwarming of een slagboom beslissen op wat de sensor zegt. Een sensor die 3 graden ruist of 5 graden te hoog meet, laat een systeem de verkeerde kant op sturen.
 -->
 
@@ -117,8 +117,8 @@ clicks: 1
 
 <!--
 UITLEG stap 1 (0:13 tot 0:15). Eén nieuw idee: de spreiding, een getal voor de grootte van de ruis.
-Zelfde tien metingen, nu allemaal zichtbaar. Vraag: "Wat is de grootste? Wat is de kleinste?" (207 en 201.)
-Klik: spreiding is grootste min kleinste, hier 6. Meer ruis betekent meer spreiding.
+Dezelfde tien metingen, nu allemaal zichtbaar. Ik vraag: "Wat is de grootste? Wat is de kleinste?" (207 en 201.)
+Klik: de spreiding is de grootste min de kleinste, hier 6. Meer ruis betekent meer spreiding.
 Bewust niet erbij: standaardafwijking. Spreiding is genoeg om ruis te vergelijken.
 -->
 
@@ -131,11 +131,11 @@ clicks: 1
 <Keuze :opties="['4', '6', '204', '207']" :goed="1" />
 
 <!--
-CONTROLE 1 (0:15 tot 0:16), doel 1. Wisbordjes, tegelijk omhoog.
+CONTROLE 1 (0:15 tot 0:16), doel 1. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: B (6): 207 min 201.
 Wie A (4) kiest, trekt de eerste meting van het grootste af (207 min 203): het kleinste getal staat niet vooraan.
-Wie C (204) kiest, geeft het gemiddelde (204,3) in plaats van de spreiding. Vraag: "Wat meet het gemiddelde? Wat meet de spreiding?"
-Wie D (207) geeft het grootste getal. Minder dan 80% goed: nog een rij op het bord (198, 202, 200, 205), daarna verder.
+Wie C (204) kiest, geeft het gemiddelde (204,3) in plaats van de spreiding. Ik vraag dan: "Wat meet het gemiddelde? Wat meet de spreiding?"
+Wie D (207) geeft het grootste getal. Heeft minder dan 80% het goed, dan geef ik nog een rij op het bord (198, 202, 200, 205) en gaan we daarna verder.
 -->
 
 ---
@@ -148,7 +148,7 @@ clicks: 3
 
 <!--
 UITLEG stap 2 (0:16 tot 0:19). Eén nieuw idee: de ruis wordt kleiner als je gemiddelden neemt van meer metingen.
-Eerst voorspellen, vóór de eerste klik: "Je neemt 12 keer het gemiddelde van 4 metingen. Liggen de stippen verder uit elkaar, even ver of dichter bij elkaar?" Hand omhoog per antwoord.
+Eerst voorspelt de klas, vóór de eerste klik: "Je neemt 12 keer het gemiddelde van 4 metingen. Liggen de stippen verder uit elkaar, even ver of dichter bij elkaar?" Per antwoord gaat een hand omhoog.
 Klik 1: 12 losse metingen, spreiding 10 (de gele streep is de echte waarde, 204).
 Klik 2: 12 gemiddelden van 4 metingen. De stippen liggen dichter bij elkaar, spreiding 4,5.
 Klik 3: gemiddelden van 16. Spreiding 2,4. Vwo: "vier keer zoveel metingen, ongeveer de helft van de ruis". Havo: alleen "meer metingen, minder ruis".
@@ -193,7 +193,7 @@ const stappen = [
 
 <!--
 VOORDOEN (0:19 tot 0:23). Eén klik per denkstap. Dit is de spoortabel uit D1.7, nu met een sensor erin. Ik lees de gedachte voor, met mijn eigen woorden, loop de code regel voor regel na en noem de waarden van totaal hardop. Haakt iemand af, dan ga ik een klik terug.
-Eerste vier metingen van de vorige slide: 204, 207, 202, 205. Zeg bij elke ronde dezelfde zin: "De sensor geeft een ander getal, dus ik meet opnieuw."
+Eerste vier metingen van de vorige slide: 204, 207, 202, 205. Bij elke ronde zeg ik dezelfde zin: "De sensor geeft een ander getal, dus ik meet opnieuw."
 Bij klik 10: "Het totaal gedeeld door het aantal metingen. Dat 4 staat op twee plaatsen: in de lus en bij het delen. Wat als ik 16 wil? Dan moet ik beide veranderen." Dat is wat de functie meet_gemiddeld(aantal) in het werkblad oplost.
 Op een echte micro:bit staat tussen de metingen een sleep(10): de sensor heeft even tijd nodig. Dat zie je in de volgende vraag.
 -->
@@ -216,12 +216,12 @@ gemiddelde = totaal / 16
 <Keuze :opties="['Minder ruis, even snel', 'Even veel ruis, 16 keer trager', 'Geen ruis meer, 16 keer trager', 'Minder ruis, 16 keer trager']" :goed="3" />
 
 <!--
-CONTROLE 2 (0:23 tot 0:24), doel 2. Wisbordjes, tegelijk omhoog.
+CONTROLE 2 (0:23 tot 0:24), doel 2. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: D. 16 metingen met 10 ms ertussen kosten 160 ms, een enkele meting 10 ms. Je betaalt tijd, en je krijgt minder ruis.
-Wie A kiest, ziet de tijd niet: loop de lus na, elke ronde heeft een sleep.
-Wie B kiest, ziet de winst niet: terug naar de slide met de drie rijen.
+Wie A kiest, ziet de tijd niet. Ik loop de lus dan na: elke ronde heeft een sleep.
+Wie B kiest, ziet de winst niet. Ik ga dan terug naar de slide met de drie rijen.
 Wie C kiest, denkt dat middelen de ruis helemaal wegneemt. Het wordt kleiner, niet nul: de spreiding van 16 was nog 2,4.
-Minder dan 80% goed: terug naar de rij met 16 en lees de spreiding en de tijd samen voor.
+Heeft minder dan 80% het goed, dan ga ik terug naar de rij met 16 en lees ik de spreiding en de tijd samen voor.
 -->
 
 ---
@@ -237,7 +237,7 @@ UITLEG stap 3 (0:24 tot 0:28). Eén nieuw idee: ijken. De sensor geeft een ruw g
 Klik 1: ijswater is 0 graden. De sensor geeft gemiddeld 140. (Gemiddeld: denk aan de ruis, we middelen eerst.)
 Klik 2: water van 40 graden, gemeten met een goede thermometer. De sensor geeft 268.
 Klik 3: de rechte lijn door beide punten. Dat is een aanname: de sensor reageert overal even sterk. Vwo komt daarop terug in opdracht 6 (huiswerk).
-Klik 4: de sensor geeft 236. Vraag eerst: "Hoeveel graden? Schrijf op." (30.) Dan klikken.
+Klik 4: de sensor geeft 236. Ik vraag eerst: "Hoeveel graden? Schrijf het op." (30.) Dan klik ik.
 Bewust niet erbij: een formule. Die komt op de volgende slide, uit dezelfde stappen.
 -->
 
@@ -254,8 +254,8 @@ graden = verschil * 40 / 128
 print(graden)`
 const stappen = [
   { regel: 1, vars: { ruw: 236 }, zeg: 'De sensor geeft 236.' },
-  { regel: 2, vars: { verschil: 96 }, zeg: 'Hoeveel hoger is dat dan ijswater? Dat is 140. 236 min 140 is 96.' },
-  { regel: 3, vars: { graden: '30.0' }, zeg: 'Van ijs tot warm water is de sensor 128 omhoog gegaan (268 min 140), en dat is 40 graden. 96 is dus 96 van de 128 van die 40 graden: 96 keer 40 gedeeld door 128.' },
+  { regel: 2, vars: { verschil: 96 }, zeg: 'Hoeveel hoger is dat dan bij ijswater? Daar gaf de sensor 140. 236 min 140 is 96.' },
+  { regel: 3, vars: { graden: '30.0' }, zeg: 'Van ijswater tot water van 40 graden steeg de sensor met 128 (268 min 140). Die 128 horen bij 40 graden. Dus 96 hoort bij 96 keer 40 gedeeld door 128.' },
   { regel: 4, uit: '30.0', zeg: 'Hetzelfde antwoord als op de lijn: 30 graden.' },
 ]
 </script>
@@ -265,8 +265,8 @@ const stappen = [
 <!--
 VOORDOEN (0:28 tot 0:31). Eén klik per denkstap, ik zeg wat de tekst onder de code zegt.
 Drie getallen om te onthouden: 140 (de ruwe waarde bij 0 graden), 128 (hoeveel de ruwe waarde stijgt over het hele bereik, 268 min 140) en 40 (de graden over dat bereik).
-Zeg: "Eerst het begin eraf, dan de verhouding." Dat is het hele idee van ijken.
-Schrijf daarna de functie op het bord: def graden(ruw): return (ruw - 140) * 40 / 128. Dezelfde regels in één functie (D1.11).
+Ik zeg: "Eerst het begin eraf, dan de verhouding." Dat is het hele idee van ijken.
+Daarna schrijf ik de functie op het bord: def graden(ruw): return (ruw - 140) * 40 / 128. Dezelfde regels in één functie (D1.11).
 -->
 
 ---
@@ -280,11 +280,11 @@ clicks: 1
 <Keuze :opties="['10 graden', '32 graden', '54 graden', '40 graden']" :goed="0" />
 
 <!--
-CONTROLE 3 (0:31 tot 0:32), doel 3. Wisbordjes, tegelijk omhoog.
+CONTROLE 3 (0:31 tot 0:32), doel 3. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: A. (172 min 140) is 32, keer 40 gedeeld door 128 is 10.
 Wie B (32 graden) kiest, trekt 140 af maar vergeet de verhouding: ruwe eenheden zijn geen graden.
-Wie C (54) kiest, deelt alleen door 3,2 zonder het begin eraf te halen: terug naar klik 1 van de lijn.
-Wie D (40) kiest, pakt het tweede ijkpunt. Minder dan 80% goed: nog één voorbeeld, ruw 204 (20 graden), samen op het bord.
+Wie C (54) kiest, deelt alleen door 3,2 zonder het begin eraf te halen. Ik ga dan terug naar klik 1 van de lijn.
+Wie D (40) kiest, pakt het tweede ijkpunt. Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld samen met de klas op het bord: ruw 204 (20 graden).
 -->
 
 ---
@@ -293,7 +293,7 @@ clicks: 1
 
 # In ijswater geeft de sensor rustig 150. Wat helpt?
 
-De metingen schommelen nauwelijks, maar ijswater is 0 graden: dat hoort 140 te zijn.
+De metingen schommelen nauwelijks, maar ijswater is 0 graden en daar hoort 140 bij.
 
 <Keuze :opties="['Meer metingen middelen', 'Ijken', 'Een snellere micro:bit', 'Niets, het is gewoon ruis']" :goed="1" />
 
@@ -302,7 +302,7 @@ CONTROLE 4 (0:32 tot 0:33), doelen 2 en 3 samen. Twee soorten fout, twee middele
 Goed: B. De metingen liggen rustig bij elkaar (weinig ruis), maar de hele rij zit te hoog: dat is een afwijking, en daar helpt ijken.
 Wie A kiest, past het middel voor ruis toe op een afwijking: een gemiddelde van tien keer 150 is nog steeds 150.
 Wie D kiest, verwart ruis met afwijking: ruis schommelt, een afwijking blijft staan.
-Zeg expliciet: ruis haal je weg met middelen, een afwijking met ijken. Middelen helpt niet tegen een verkeerd ijkpunt, ijken helpt niet tegen ruis.
+Ik zeg er uitdrukkelijk bij: ruis haal je weg met middelen, een afwijking met ijken. Middelen helpt niet tegen een verkeerd ijkpunt, ijken helpt niet tegen ruis.
 -->
 
 ---
@@ -324,47 +324,47 @@ clicks: 3
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:33 tot 0:38). Werkblad opdracht 1.
 Ik doe 188 op het bord, hardop: "188 min 140 is 48. 48 keer 40 is 1920, gedeeld door 128 is 15."
-Wij doen 220: leerlingen zeggen de stappen voor, ik schrijf. Klik pas als ze het antwoord op het wisbordje hebben.
-Jij doet 252: alleen, wisbordje, tegelijk omhoog. Klik 3 toont 35. Wie dat niet heeft, laat zien welke stap misging.
-Minder dan 80% goed op 252: opdracht 1d samen doen voordat je ze laat werken.
+Wij doen 220: leerlingen zeggen de stappen voor, ik schrijf. Ik klik pas als ze het antwoord op het wisbordje hebben.
+Jij doet 252: iedereen werkt alleen, schrijft het antwoord op het wisbordje en houdt het op mijn teken tegelijk omhoog. Klik 3 toont 35. Wie een ander antwoord heeft, laat zien welke stap misging.
+Heeft minder dan 80% 252 goed, dan doe ik eerst opdracht 1d samen met de klas, voordat ze zelf gaan werken.
 -->
 
 ---
 
-# Nu jij: werk alleen verder op het werkblad
+# Werk nu zelf verder op het werkblad
 
 - Opdracht 2a tot en met c, dan 3
-- Eerste twee minuten: geen hulp
+- De eerste twee minuten zonder hulp
 - Vast? Hulpkaart, dan buur, dan ik
-- Klaar? Opdracht 2d, 2e, dan 4
+- Klaar? Maak 2d, 2e, dan 4
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Alleen werken. Ik kijk mee.
+Werk alleen. Ik kijk mee.
 
 </div>
 
 <Timer :minuten="8" />
 
 <!--
-ZELFSTANDIG WERKEN (0:38 tot 0:46). Alleen starten als controle 4 en 5 goed gingen.
+ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 4 en 5 goed gingen.
 Ik zeg de zes punten: wat (opdracht 2a tot en met c en 3), hoe (alleen; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 4 en 5 of 6 en 7 en wat niet af is doe je thuis) en klaar (opdracht 2d, 2e, daarna 4).
-Wie bij controle 4 of 5 onder de balk zat, werkt eerst met mij aan opdracht 1d.
+Wie bij controle 4 of 5 onder de 80% zat, werkt eerst met mij aan opdracht 1d.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Hoe weet je welk middel past?".
 Opdracht 2a tot en met c (5 minuten) en 3 (3 minuten) kunnen op papier. 2d en 2e zijn voor wie klaar is. Opdracht 4 en 5 (Python met meten.py en ijken.py) zijn huiswerk, of in de les voor wie al klaar is en een computer heeft.
-Computers pas opstarten voor wie klaar is met opdracht 2 en 3: opstarten kost minuten van de 8.
+Ik laat leerlingen de computer pas opstarten als ze klaar zijn met opdracht 2 en 3, want opstarten kost minuten van de 8.
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Een stille sensor geeft 201, 205, 203, 207. Spreiding? Waarom verschillen ze?
-2. 8 metingen met 10 ms ertussen. Hoe lang duurt dat, en wat win je?
+2. Je meet 8 keer, met 10 ms ertussen. Hoe lang duurt dat, en wat win je?
 3. Ruw 204. 0 graden is 140, 40 graden is 268. Hoeveel graden?
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:46 tot 0:50). De klas schrijft de antwoorden op een briefje met naam erop en levert het in bij de deur.
 Antwoorden: 1 Spreiding 6 (207 min 201), want ruis: elke meting wijkt een beetje af (doel 1). 2 Ongeveer 80 ms (8 keer 10), je wint minder ruis (doel 2). 3 (204 min 140) is 64, keer 40 gedeeld door 128 is 20 graden (doel 3).
 Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 3, dan pak ik omrekenen in M2.2 uitgebreider op: die les opent met een ijkopgave. Is het bij vraag 1 of 2 minder dan 80%, dan begin ik de volgende les met één opgave over spreiding en de tijd van 8 metingen.
 -->

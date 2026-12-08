@@ -42,7 +42,7 @@ const tiental = computed(() => som.value + controle.value)
     </div>
     <p class="cg-regel" :class="{ 'is-uit': klik < 3 }">som: <b>{{ som }}</b></p>
     <p class="cg-regel" :class="{ 'is-uit': klik < 4 }">
-      {{ som }} tot {{ tiental }} is <b class="cg-uit">{{ controle }}</b> erbij: dat is het controlegetal
+      {{ som }} + <b class="cg-uit">{{ controle }}</b> = {{ tiental }}: dat is het controlegetal
     </p>
   </div>
 </template>

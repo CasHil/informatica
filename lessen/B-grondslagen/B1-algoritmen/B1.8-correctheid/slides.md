@@ -30,7 +30,7 @@ Schrijf de letter op je wisbordje.
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit D2.3: een randgeval is een paar, aan elke kant van de grens één.
-Iedereen schrijft een letter en steekt het bordje op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft een letter op en steekt het bordje op mijn teken tegelijk omhoog. Pas daarna klik ik.
 Wie C kiest, blijft aan één kant (beide gratis). Wie A of D kiest, noemt twee gewone waarden of twee uitersten.
 Vervolgvraag mondeling: "Waarom test je niet gewoon alle bedragen?" Dat is straks de vraag van de les.
 Tweede vraag mondeling, een traceervraag uit D1.14. Schrijf op het bord: plek = 0, for ander in [3, 1, 3]: if ander < 3: plek = plek + 1. "Welke waarde heeft plek hierna?" (één). Wie drie zegt, leest de if niet. Wie twee zegt, telt de gelijke 3 mee. Dezelfde regels komen op slide 7 terug.
@@ -48,7 +48,7 @@ clicks: 1
 Jij kiest de lijst. Hij sorteert.
 
 <!--
-ONTDEKKEN (0:03 tot 0:04). Zeg niets over hoe het programma werkt. Het is een zwarte doos.
+ONTDEKKEN (0:03 tot 0:04). Ik zeg niets over hoe het programma werkt. Het is een zwarte doos.
 "Ik beloof dat dit elke lijst met hele getallen van klein naar groot sorteert. Jullie mogen lijsten bedenken. Wie ontmaskert het?"
 Regel: jullie zeggen eerst wat eruit moet komen, dan voer ik uit.
 -->
@@ -60,11 +60,11 @@ Regel: jullie zeggen eerst wat eruit moet komen, dan voer ik uit.
 <ZwarteDoos />
 
 <!--
-ONTDEKKEN (0:04 tot 0:09). Bedien deze slide in het venster dat de klas ziet. Typ de lijst die de klas roept.
-Voor elke test: "Wat verwacht je?" Dan pas op Enter. Zet voor elke lijst die klopt een groen streepje op het bord.
+ONTDEKKEN (0:04 tot 0:09). Bedien deze slide in het venster dat de klas ziet. Ik typ de lijst die de klas roept.
+Bij elke test vraag ik: "Wat verwacht je?" Dan pas op Enter. Ik zet bij elke lijst die klopt een groen streepje op het bord.
 De klas let op welke lijsten wel en niet slagen. Bijna iedereen kiest lijsten met allemaal verschillende getallen. Die slagen allemaal. Laat de klas vijf of zes lijsten proberen.
 Stokt het na zes slagende lijsten: "Welk soort lijst hebben we nog niet geprobeerd?" Niet meer verklappen.
-Zodra iemand een dubbel getal noemt (zoals 3 1 3 of 4 4 7), laat je het programma falen. Vraag: "Waarom zaten jullie er eerst niet op?"
+Zodra iemand een dubbel getal noemt (zoals 3 1 3 of 4 4 7), laat ik het programma falen. Vraag: "Waarom zaten jullie er eerst niet op?"
 Een leerling verklaart wat de lijsten die slaagden gemeen hadden. Nog niet uitleggen wat er mis is: dat doen we na de doelen.
 -->
 
@@ -77,12 +77,12 @@ clicks: 3
 <AlleLijsten />
 
 <!--
-ONTDEKKEN (0:09 tot 0:11). Eerst voorspellen: "Hoeveel verschillende lijsten zijn er van 5 getallen, elk van 1 tot 10?" Laat ze gokken. De klas let op hoeveel nullen er per klik bij komen.
+ONTDEKKEN (0:09 tot 0:11). Eerst voorspellen: "Hoeveel verschillende lijsten zijn er van 5 getallen, elk van 1 tot 10?" Ik laat ze gokken. De klas let op hoeveel nullen er per klik bij komen.
 Klik 1: 100 000. Met één test per seconde ben jij 28 uur bezig. Een computer met een miljoen tests per seconde: een tiende seconde.
 Klik 2: 10 getallen: 10 miljard lijsten. Computer: bijna 3 uur. Klik 3: 20 getallen: een 1 met 20 nullen. Computer: 3 miljoen jaar.
 "Eén getal erbij is tien keer zoveel lijsten." Conclusie: alle lijsten testen kan niet. Maar je moet toch zeker weten dat het klopt?
 Een leerling verklaart waarom één getal erbij tien keer zoveel lijsten geeft.
-Vraag: hoe dan? Laat ze twee seconden stil zijn. Dat is het doel van deze les.
+Ik vraag: hoe dan? Ik laat het twee seconden stil zijn. Dat is het doel van deze les.
 -->
 
 ---
@@ -145,7 +145,7 @@ Nieuw: [0] * len(lijst) maakt een lijst met evenveel nullen (zeg het één keer)
 Ik denk hardop, in drie vragen die ik elke keer stel: "Waar gaat dit getal heen?" "Is die plek al bezet?" "Wat gebeurt er dan?"
 Klik 3 en 4: "Eerste getal 3. Hoeveel zijn kleiner? Alleen de 1. Plek 1." Klik 5: de 3 gaat naar plek 1. Klik 6 en 7: de 1 gaat naar plek 0.
 Klik 8 tot 10: "Weer een 3. Weer plek 1. Maar die plek is al bezet. De tweede 3 komt eroverheen." Klik 11: de uitvoer.
-Zeg erbij: bij verschillende getallen heeft elk getal een eigen aantal kleinere getallen, dus een eigen plek. Daarom leek het zo lang te kloppen.
+Ik zeg erbij: bij verschillende getallen heeft elk getal een eigen aantal kleinere getallen, dus een eigen plek. Daarom leek het zo lang te kloppen.
 Dat is ook de les: een tegenvoorbeeld kun je naspelen, zoals in D2.2.
 Verbinding: de uitvoer [1, 3, 0] die de klas net op slide 4 zag, komt nu uit de regels van het programma.
 -->
@@ -163,7 +163,7 @@ Schrijf de letter op je wisbordje.
 <!--
 CONTROLE 1 (0:15 tot 0:16), doel 2. Wisbordjes, tegelijk omhoog.
 Goed is C: je weet alleen iets over de lijsten die je hebt getest.
-Wie A of D kiest, denkt dat veel tests samen een bewijs vormen. Terug naar slide 5: bij 20 getallen test je een druppel in de zee.
+Wie A of D kiest, denkt dat veel tests samen een bewijs vormen. Terug naar slide 5: bij 20 getallen test je maar een heel klein deel.
 Wie B kiest, denkt dat geslaagde tests alle fouten opruimen. Jullie eerste zes lijsten slaagden ook en toch zat er een fout in.
 Vraag er mondeling achteraan: "En als één lijst faalt?" Dan weet je zeker dat het fout is. Dat heet een tegenvoorbeeld.
 Heeft minder dan 80% het goed, laat dan slide 4 nog eens zien, met de lijsten zonder dubbele getallen.
@@ -197,8 +197,8 @@ Wat geeft `plaats_sorteer` terug? Zeg het voordat je klikt.
 UITLEG stap 2 (0:16 tot 0:18). Eén nieuw idee: lijsten hebben vaste randsoorten, zoals getallen in D2.3 een grens hadden. `plaats_sorteer` is de naam van het programma uit de zwarte doos (de code van slide 7, nu als functie).
 Per rij zegt of schrijft de klas de uitvoer, dan klik ik. Vraag: "Welke soort ving de fout?" Dubbele getallen, en allemaal gelijk.
 "Waren jullie eerste zes lijsten ook al van deze soorten?" Nee: allemaal door elkaar en verschillend.
-De lege lijst: wat is de uitkomst volgens de eis? Een lege lijst is al gesorteerd. Zeg dat met zoveel woorden: het is een keuze van de eis.
-Bewust niet: tekst in de lijst, negatieve getallen of lijsten van miljoenen getallen.
+De lege lijst: wat is de uitkomst volgens de eis? Een lege lijst is al gesorteerd. Ik zeg dat met zoveel woorden: het is een keuze van de eis.
+Ik behandel bewust niet: tekst in de lijst, negatieve getallen of lijsten van miljoenen getallen.
 -->
 
 ---
@@ -236,10 +236,10 @@ clicks: 9
 <RondeSpoor />
 
 <!--
-UITLEG stap 3 (0:20 tot 0:24). Eén nieuw idee: een zin die na elke ronde waar blijft. Vóór klik 1: "Dit is selection sort uit B1.4."
-Voorspellen voor elke wissel: "Welke getallen staan er na ronde 2 vooraan?" Laat ze het hardop zeggen, dan klikken. De klas let op welke getallen vooraan staan; een leerling verklaart wat er na elke ronde waar is.
+UITLEG stap 3 (0:20 tot 0:24). Eén nieuw idee: een zin die na elke ronde waar blijft. Vóór klik 1 zeg ik: "Dit is selection sort uit B1.4."
+Voor elke wissel laat ik de klas voorspellen: "Welke getallen staan er na ronde 2 vooraan?" Ik laat ze het hardop zeggen en klik dan. De klas let op welke getallen vooraan staan; een leerling verklaart wat er na elke ronde waar is.
 Twee klikken per ronde: eerst de kleinste van de rest (geel), dan de wissel. Vooraan wordt donkergroen.
-Na klik 2: "Wat is er nu waar?" Laat een leerling het zeggen. Na klik 4 en 6 weer. Richting klik 8: "Wat verandert er in de zin?" Het getal.
+Na klik 2: "Wat is er nu waar?" Een leerling zegt het. Na klik 4 en 6 weer. Richting klik 8: "Wat verandert er in de zin?" Het getal.
 Klik 4: de 2 staat al op plek 1, dus er is niets te wisselen. De zin blijft toch waar.
 Klik 9: er is geen ronde 5, want het laatste getal is vanzelf het grootste. Dan de naam: invariant.
 -->
@@ -379,9 +379,9 @@ Klaar? Opdracht 7a en 7b. Ik kijk mee.
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:45). Pas beginnen als controle 3, 4 en 5 goed gingen. Alles gaat op papier; opdracht 7 voeren de leerlingen thuis op de computer uit.
+ZELFSTANDIG WERKEN (0:34 tot 0:45). Ik begin pas als controle 3, 4 en 5 goed gingen. Alles gaat op papier; opdracht 7 voeren de leerlingen thuis op de computer uit.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7a en 7b op papier).
-Wie bij controle 3, 4 of 5 onder de balk zat, werkt eerst met mij aan opdracht 2a (havo) of 2b (vwo). Ik loop eerst langs de leerlingen die bij controle 3 of 4 een foute letter kozen en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Wie bij controle 3, 4 of 5 onder de 80% zat, werkt eerst met mij aan opdracht 2a (havo) of 2b (vwo). Ik loop eerst langs de leerlingen die bij controle 3 of 4 een foute letter kozen en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Huiswerk havo: opdracht 3b, 4b en 7 (ongeveer 25 minuten). Vwo: opdracht 3a, 4a, 4b, 5c, 6 en 7 (ongeveer 40 minuten); 5d is extra.
 -->
 

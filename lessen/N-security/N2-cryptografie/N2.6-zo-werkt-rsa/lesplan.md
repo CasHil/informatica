@@ -134,7 +134,7 @@ Zes controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt te
 | 2 | 3 | Wat is `37 % 12`? | A (1) | voorkennis | Klok van 12 tekenen |
 | 3 | 8 | Wat is `9 ** 3 % 55`? | B (14) | 2 | Nog één voorbeeld: `6 ** 3 % 55` (51) |
 | 4 | 10 | Welke twee getallen hangen aan het slot? | D (n en e) | 1 en 2 | Terug naar slide 9, n, e en d aanwijzen |
-| 5 | 12 | Wat mist de aanvaller om d te vinden? | A (p en q) | 1 | Slide 5 klik 3: "wat is dit ontbinden?" |
+| 5 | 12 | Wat heeft de aanvaller nog nodig om d te vinden? | A (p en q) | 1 | Slide 5 klik 3: "Wat gebeurt er hier bij het ontbinden?" |
 | 6 | 13 | p = 3, q = 17, e = 3: wat is d? | C (11) | 3 | Opdracht 1b nog eens klassikaal |
 
 Wat de foute antwoorden betekenen:

@@ -27,11 +27,11 @@ clicks: 1
 
 <!--
 VOORKENNIS (0:00 tot 0:04), CONTROLE 1. Ophalen uit UX1.2: de drie soorten effect.
-Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
+Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed: D. De camera ziet het (camera-toets). Wie A kiest, verwart denken met doen; wie B kiest, verwart een gevoel met het gedrag dat erop volgt.
 Tweede vraag, mondeling, uit F2.2: "Een feed werkt als een lus. Wat zijn de drie stappen?" (tonen, meten, meer van wat scoort). Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
 Brug: "Vandaag gaat het om gedrag dat steeds terugkomt. Hoe vaak open jij een app zonder erbij na te denken?"
-Was bij vraag 2 van het exit-ticket van UX1.2 minder dan 80% goed (gevoel stuurt gedrag): doe eerst slide 10 van UX1.2 nog één keer, 2 minuten, en kort het ontdekken in tot 6 minuten.
+Was bij vraag 2 van het exit-ticket van UX1.2 minder dan 80% goed (gevoel stuurt gedrag): dan doe ik eerst slide 10 van UX1.2 nog één keer, 2 minuten, en kort ik het ontdekken in tot 6 minuten.
 -->
 
 ---
@@ -46,8 +46,8 @@ Allebei: in 12 tikken 4 sterren. Schrijf A of B.
 
 <!--
 ONTDEKKEN (0:04 tot 0:06). Voorspellen. Beide apps zijn verzonnen en geven in de eerste 12 tikken evenveel sterren.
-Iedereen schrijft A of B en steekt tegelijk op. Ik tel de verdeling op het bord en zeg niets over het waarom.
-Vraag niet "wat is goed". Vraag: "Waarom die?" bij twee leerlingen, kort.
+Iedereen schrijft A of B op en houdt het bordje tegelijk omhoog. Ik tel de verdeling op het bord en zeg niets over het waarom.
+Ik vraag niet "wat is goed", maar bij twee leerlingen kort: "Waarom die?"
 -->
 
 ---
@@ -59,12 +59,12 @@ clicks: 20
 <Tikken />
 
 <!--
-ONTDEKKEN (0:06 tot 0:12). Eén klik is één tik in beide apps. Klik rustig door tot en met tik 12 (ongeveer een minuut); laat de klas zien welke bolletjes geel worden.
-Voordat ik doorklik, voorspelt de klas de twee getallen. De klas let op de teller onder elke rij; een leerling verklaart het verschil.
-Stop na klik 12: "Vanaf nu geven ze geen ster meer. Maar dat weet jij niet. Wat doe je? Hoeveel tikken zonder ster wacht je in A, hoeveel in B?" Laat de klas een getal op het wisbordje schrijven (twee getallen).
-Klik 13 tot 20: onder elke rij staat hoeveel tikken achter elkaar zonder ster, en wanneer dat langer is dan de langste stilte tot dan. In A weet je het na tik 15: elke derde tik was een ster, nu blijft hij weg. In B pas na tik 17: stiltes van vijf tikken waren al normaal.
-Vraag: "Waarom duurt het in B langer om te weten dat het voorbij is?" Laat de klas het zelf zeggen: de stilte hoort erbij.
-Eerlijk zeggen: dit is een model, geen meting. Mensen verschillen. Maar het laat zien wat onzekerheid doet met de vraag "is het voorbij?"
+ONTDEKKEN (0:06 tot 0:12). Elke klik is één tik in beide apps. Ik klik rustig door tot en met tik 12 (ongeveer een minuut) en laat de klas zien welke bolletjes geel worden.
+Voordat ik doorklik, voorspelt de klas de twee getallen. De klas let op de teller onder elke rij en een leerling verklaart het verschil.
+Stop na klik 12: "Vanaf nu geven ze geen ster meer. Maar dat weet jij niet. Wat doe je? Hoeveel tikken zonder ster wacht je in A, hoeveel in B?" De klas schrijft twee getallen op het wisbordje.
+Bij klik 13 tot 20 staat onder elke rij hoeveel tikken achter elkaar zonder ster zijn gevallen, en wanneer dat langer is dan de langste stilte tot dan. In A weet je het na tik 15: elke derde tik was een ster, nu blijft hij weg. In B pas na tik 17: stiltes van vijf tikken waren al normaal.
+Vraag: "Waarom duurt het in B langer om te weten dat het voorbij is?" De klas zegt het zelf: de stilte hoort erbij.
+Ik zeg eerlijk dat dit een model is, geen meting. Mensen verschillen. Maar het laat zien wat onzekerheid doet met de vraag "is het voorbij?"
 -->
 
 ---
@@ -75,8 +75,8 @@ layout: statement
 
 <!--
 NAAM GEVEN (0:12 tot 0:13). De leerlingen hebben net gezien dat je in B niet weet wanneer het stopt.
-Variabel betekent: het verschilt, het wisselt. Een vaste beloning is voorspelbaar (A). Een variabele beloning is dat niet (B). Laat een leerling het in eigen woorden zeggen.
-Een gokkast werkt zo: soms win je. Dat noem ik als herkenning, niet als oordeel.
+Variabel betekent: het verschilt, het wisselt. Een vaste beloning is voorspelbaar (A). Een variabele beloning is dat niet (B). Een leerling zegt het in eigen woorden.
+Een gokkast werkt zo: soms win je. Ik noem dat als herkenning, niet als oordeel.
 -->
 
 ---
@@ -87,16 +87,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Aanwijzen: de vier delen van een haak
-- Uitleggen waarom variabel moeilijk loslaat
-- Ontwerpen: haak met verwacht effect
+- De vier delen van een haak aanwijzen
+- Uitleggen waarom een variabele beloning vasthoudt
+- Een haak met verwacht effect ontwerpen
 
 </Stagger>
 
 <!--
 DOELEN (0:13 tot 0:14). Bewust na het ontdekken. Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: veel apps zijn gebouwd om gewoontes te maken. Wie het patroon ziet, snapt waarom hij terugkomt, en kan het ook voor een goed doel gebruiken: water drinken, oefenen, bewegen.
-Vandaag niet: of het mag of eerlijk is om gewoontes te bouwen waar de gebruiker niet om vroeg.
+Vandaag bespreek ik niet of het mag of eerlijk is om gewoontes te bouwen waar de gebruiker niet om vroeg.
 -->
 
 ---
@@ -119,10 +119,10 @@ Een haak bouwt een gewoonte: iets wat je herhaalt zonder na te denken.
 
 <!--
 UITLEG stap 1 (0:14 tot 0:18). Eén nieuw idee: de haak als lus van vier delen. Een haak is een ontwerp dat een gewoonte bouwt; een gewoonte is gedrag dat je herhaalt zonder erbij na te denken (de zin staat onder de kop). Drinkie is een verzonnen app die helpt genoeg water te drinken.
-Eén klik per deel. Zeg bij elk deel een vraag: Prikkel: "Wat zet je aan?" Actie: "Wat doe je, kleiner kan niet?" Beloning: "Wat krijg je ervoor?" Investering: "Wat stop je erin, zodat je hem niet zomaar weggooit?"
-Laatste klik: de lijn terug. De investering maakt de volgende prikkel sterker: een reeks van 12 dagen laat je niet los. Verwijs naar de lus uit F2.2: tonen, meten, meer van wat scoort. Dit is dezelfde gedachte, nu vanuit de gebruiker.
+Ik klik per deel en stel bij elk deel een vraag. Prikkel: "Wat zet je aan?" Actie: "Wat doe je, kleiner kan niet?" Beloning: "Wat krijg je ervoor?" Investering: "Wat stop je erin, zodat je hem niet zomaar weggooit?"
+Bij de laatste klik komt de lijn terug. De investering maakt de volgende prikkel sterker: een reeks van 12 dagen laat je niet los. Verwijs naar de lus uit F2.2: tonen, meten, meer van wat scoort. Dit is dezelfde gedachte, nu vanuit de gebruiker.
 Het idee komt uit het boek Hooked van Nir Eyal met Ryan Hoover (2014). De namen in het Nederlands zijn van mij.
-Nog niet erbij: of een haak goed of slecht is.
+Of een haak goed of slecht is, bespreek ik nu nog niet.
 -->
 
 ---
@@ -137,7 +137,7 @@ clicks: 1
 CONTROLE 2 (0:18 tot 0:19). Doel 1. Wisbordjes, tegelijk omhoog.
 Goed: C. Het is wat je krijgt nadat je getikt hebt.
 Wie A kiest, kijkt naar wat er eerst kwam (de melding). Wie B kiest, bedoelt "tikken": dat deed je al. Wie D kiest, ziet dat je er iets in stopt, maar de druppel kost niets: de investering is de reeks die je bewaart.
-Minder dan 80% goed: slide 7 nog eens doorklikken en bij elk deel de vraag stellen.
+Heeft minder dan 80% het goed, dan klik ik slide 7 nog eens door en stel ik bij elk deel de vraag.
 -->
 
 ---
@@ -150,16 +150,16 @@ clicks: 4
 
 - Je weet niet wanneer de ster komt
 - Dus kan het de volgende tik zijn
-- Stoppen voelt als een ster missen
-- Niet bij iedereen even sterk
+- Stoppen voelt alsof je een ster misloopt
+- Het werkt niet bij iedereen even sterk
 
 </Stagger>
 
 <!--
-UITLEG stap 2 (0:19 tot 0:21). Eén nieuw idee: waarom een variabele beloning vasthoudt. Eén klik per regel.
-Klik 1: "Bij A weet je het: na drie tikken. Bij B niet." Klik 2: "Dus is elke tik misschien de goede." Klik 3: "En dan voelt stoppen als net de ster missen." Klik 4: zeg dat dit een verwacht effect is.
+UITLEG stap 2 (0:19 tot 0:21). Eén nieuw idee: waarom een variabele beloning vasthoudt. Ik klik per regel.
+Klik 1: "Bij A weet je het: na drie tikken. Bij B niet." Klik 2: "Dus is elke tik misschien de goede." Klik 3: "En dan voelt stoppen alsof je net de ster misloopt." Bij klik 4 zeg ik dat dit een verwacht effect is.
 Eerlijk zijn: het idee komt uit onderzoek van Ferster en B. F. Skinner (1957), vooral met dieren. Bij mensen is het effect per persoon anders en per situatie. Apps gebruiken het toch vaak. Ik zeg: "Dit kan werken. Of het bij jou werkt, weet je pas als je het meemaakt."
-Let op: dit is een gedragsmatig effect (blijven tikken) dat via een gevoel loopt (spanning, nieuwsgierigheid). Vraag de klas welke soort effecten dat zijn (UX1.2).
+Dit is een gedragsmatig effect (blijven tikken) dat via een gevoel loopt (spanning, nieuwsgierigheid). Ik vraag de klas welke soorten effect dat zijn (UX1.2).
 -->
 
 ---
@@ -173,8 +173,8 @@ clicks: 1
 <!--
 CONTROLE 3 (0:21 tot 0:22). Doel 2. Wisbordjes, tegelijk omhoog.
 Goed: A. B, C en D zijn voorspelbaar: je weet wat en wanneer (ook een overzicht op zondag).
-Wie B, C of D kiest: vraag "Weet je vooraf of je het krijgt?" Bij variabel is het antwoord: nee, soms.
-Minder dan 80% goed: terug naar slide 4, tik 12: A en B geven evenveel sterren, maar alleen in B weet je niet wanneer.
+Kiest iemand B, C of D, dan vraag ik: "Weet je vooraf of je het krijgt?" Bij een variabele beloning is het antwoord: nee, soms.
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 4, tik 12: A en B geven evenveel sterren, maar alleen in B weet je niet wanneer.
 -->
 
 ---
@@ -194,13 +194,13 @@ clicks: 5
 />
 
 <!--
-VOORDOEN, hardop denken (0:22 tot 0:26). Fotoplek is een verzonnen app om foto's te delen. Eén klik per deel. Ik zeg elke keer dezelfde vraag, dan het antwoord.
+VOORDOEN, hardop denken (0:22 tot 0:26). Fotoplek is een verzonnen app om foto's te delen. Ik klik per deel. Ik stel elke keer dezelfde vraag en geef dan het antwoord.
 Klik 1: "Wat zet me aan? Een melding: iemand heeft iets met mijn foto gedaan. Dat is de prikkel."
 Klik 2: "Wat doe ik? Ik open de app. Kleiner kan niet. Dat is de actie, en een gedragsmatig effect."
 Klik 3: "Wat krijg ik? Soms veel likes, soms drie, soms een reactie. Ik weet vooraf niet wat. Variabel dus."
 Klik 4: "Wat stop ik erin? Mijn foto's, mijn vrienden, mijn volgers. Dat kost me tijd en ik laat het niet zomaar achter. Investering."
 Klik 5: "En de lijn terug: omdat ik er veel in heb gestopt, is de volgende melding belangrijker."
-Dan hardop: "Wil Sam dit zelf? Dat weet ik niet. Misschien wil hij juist minder op zijn telefoon. Dat is een andere vraag dan: hoe werkt het. Vandaag doen we alleen het tweede." Ik beantwoord de eerste niet.
+Daarna zeg ik hardop: "Wil Sam dit zelf? Dat weet ik niet. Misschien wil hij juist minder op zijn telefoon. Dat is een andere vraag dan: hoe werkt het. Vandaag doen we alleen het tweede." Ik beantwoord de eerste niet.
 -->
 
 ---
@@ -222,9 +222,9 @@ clicks: 3
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:26 tot 0:30). Wij doen. Looptijd is een verzonnen hardloop-app. Dit is een gewoonte die de gebruiker zelf wil.
-Voor klik 1: de prikkel en de actie staan er al. Iedereen schrijft op het wisbordje een beloning of een investering voor Looptijd en zet erbij welk deel het is. Steek op. Ik kies twee antwoorden en vraag: "Is dit een beloning of een investering?" (Beloning: je krijgt iets nadat je gerend hebt. Investering: je stopt er iets in dat blijft.)
-Klik 1, 2, 3: het voorbeeld. Een leerling verklaart waarom het deel een beloning of een investering is. Eigen ideeën zijn goed als het deel klopt.
-Minder dan 80% heeft het deel goed: nog één voorbeeld op het bord (een leer-app), steeds met de vragen van slide 7.
+Voordat ik klik, staan de prikkel en de actie er al. Iedereen schrijft op het wisbordje een beloning of een investering voor Looptijd en zet erbij welk deel het is. Daarna gaan de bordjes omhoog. Ik kies twee antwoorden en vraag: "Is dit een beloning of een investering?" (Beloning: je krijgt iets nadat je gerend hebt. Investering: je stopt er iets in dat blijft.)
+Klik 1, 2 en 3 geven het voorbeeld. Een leerling verklaart waarom het deel een beloning of een investering is. Eigen ideeën zijn goed als het deel klopt.
+Heeft minder dan 80% het deel goed, dan zet ik nog één voorbeeld op het bord (een leer-app), steeds met de vragen van slide 7.
 -->
 
 ---
@@ -238,23 +238,23 @@ clicks: 1
 <!--
 CONTROLE 5 (0:30 tot 0:31). Doel 3. Wisbordjes, tegelijk omhoog.
 Goed: B. Een investering is iets wat je erin stopt en wat blijft: routes, records, vrienden. A is een prikkel, C en D zijn een beloning.
-Vraag bij elk fout antwoord: "Blijft het hier als jij stopt?"
-Alleen doorgaan naar zelfstandig werken als controle 2 tot en met 5 goed gingen.
+Bij elk fout antwoord vraag ik: "Blijft het hier als jij stopt?"
+Ik laat ze pas zelfstandig werken als controle 2 tot en met 5 goed gingen.
 -->
 
 ---
 
-# Nu jij: werk alleen verder op het werkblad
+# Werk nu zelf verder op het werkblad
 
 - Havo 2 en 3, vwo 3 en 4
-- Alleen; eerste twee minuten geen hulp
+- Alleen, de eerste twee minuten zonder hulp
 - Vast? Hulpkaart, dan buur, dan ik
 - Klaar? Begin aan opdracht 5
 
 <Timer :minuten="14" />
 
 <!--
-ZELFSTANDIG WERKEN (0:31 tot 0:45). Alleen starten als controle 2 tot en met 5 goed gingen.
+ZELFSTANDIG WERKEN (0:31 tot 0:45). Begin pas als controle 2 tot en met 5 goed gingen.
 Havo: opdracht 2 (5 minuten) en 3 (7 minuten). Vwo: opdracht 3 (7 minuten) en 4 (5 minuten). Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 5 doe je thuis, ongeveer 10 minuten) en klaar (opdracht 5 beginnen, havo ook opdracht 4).
 Wie bij controle 2 tot en met 5 fout had, werkt eerst met mij aan opdracht 2. Tijdens het rondlopen vraag ik bij opdracht 2 "Hoe weet je dat dit dat deel is?" en bij opdracht 3 en 4 "Hoe controleer je dat?".
@@ -262,10 +262,10 @@ Wie bij controle 2 tot en met 5 fout had, werkt eerst met mij aan opdracht 2. Ti
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Noem de vier delen van een haak, met een voorbeeld
-2. Waarom blijft een variabele beloning vasthouden?
+2. Waarom houdt een variabele beloning je vast?
 3. Bedenk een haak voor een goede gewoonte. Schrijf je verwacht effect op
 4. Wat snap je nog niet?
 

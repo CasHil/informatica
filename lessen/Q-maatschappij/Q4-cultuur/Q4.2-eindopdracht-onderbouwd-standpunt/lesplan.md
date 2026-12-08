@@ -139,7 +139,7 @@ Er is geen aparte begeleide inoefening: het voordoen en drie wisbordvragen vervu
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Een standpunt met drie argumenten, zonder tegenargument: wat mist? | B (het tegenargument en het weerwoord) | 1 | Slide 6 opnieuw: wat is de vraag van elk deel? Een tegenargument van een medeleerling laten beantwoorden |
+| 1 | 8 | Een standpunt heeft drie argumenten maar geen tegenargument. Wat ontbreekt? | B (het tegenargument en het weerwoord) | 1 | Slide 6 opnieuw: wat is de vraag van elk deel? Een tegenargument van een medeleerling laten beantwoorden |
 | 2 | 9 | Welke zin is een feit dat een lezer kan nakijken? | D (de AVG geldt sinds 25 mei 2018 in de hele EU, met bron) | 2 | Bij elke zin: "Waar kan ik dit nakijken, en uit welk jaar is het?" |
 | 3 | 13 | "Ik ben er zeker van, want iedereen vindt dat." Welk niveau bij onderdeel Conclusie met zekerheid? | B (niveau 1) | 3 | Niveau 1 en niveau 2 van onderdeel 6 samen lezen |
 

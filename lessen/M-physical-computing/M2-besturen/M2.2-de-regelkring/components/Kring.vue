@@ -54,7 +54,7 @@ const k = computed(() => $clicks.value ?? 0)
         <text x="662" y="58" class="kr-naam">verwarming</text>
         <text x="662" y="86" class="kr-sub">actuator: bijsturen</text>
       </g>
-      <text v-if="k >= 5" x="400" y="318" class="kr-terug">Een ronde rond: wat de verwarming doet, meet de sensor weer.</text>
+      <text v-if="k >= 5" x="400" y="318" class="kr-terug">De kring is rond: wat de verwarming doet, meet de sensor weer.</text>
     </svg>
   </div>
 </template>

@@ -151,7 +151,7 @@ Wie bij controle 2 tot en met 5 fout had, werkt de eerste minuten met mij aan op
 **Slide 15, 4 minuten.** Vier regels op een briefje, naam erop, inleveren bij de deur:
 
 1. Noem de vier delen van een haak, met een voorbeeld. (doel 1)
-2. Waarom blijft een variabele beloning vasthouden? (doel 2)
+2. Waarom houdt een variabele beloning je vast? (doel 2)
 3. Bedenk een haak voor een app die je helpt bij een gewoonte die je zelf wilt, en schrijf je verwacht effect op met de soorten effect. (doel 3)
 4. Wat snap je nog niet?
 

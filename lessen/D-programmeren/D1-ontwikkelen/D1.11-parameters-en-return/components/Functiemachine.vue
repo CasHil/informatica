@@ -58,7 +58,7 @@ const beelden = computed<Beeld[]>(() => {
     regels: 1,
     zeg: props.params.length > 1
       ? `${paren.join(', ')}. De volgorde bepaalt wat waar komt.`
-      : `${paren[0]}. Zo heet de waarde binnen de functie.`,
+      : `${paren[0]}. Onder die naam kent de functie de waarde.`,
   })
   if (props.drukt !== undefined)
     uit.push({ fase: 'drukt', reken: 0, regels: 1, zeg: 'print zet iets op het scherm. Dat is voor de mens die kijkt.' })

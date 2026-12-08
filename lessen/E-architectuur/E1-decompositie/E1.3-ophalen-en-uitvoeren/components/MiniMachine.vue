@@ -113,7 +113,7 @@ const kaart = [
     <div v-if="modus === 'spoor'" class="mm-proc">
       <div class="mm-blok" :class="{ 'is-nieuw': nu.nieuw === 'pc' || nu.fase === 'ophalen' }">
         <i>teller</i><span>{{ nu.pc }}</span>
-        <small v-if="namen">de plek van de volgende opdracht</small>
+        <small v-if="namen">de cel van de volgende opdracht</small>
       </div>
       <div class="mm-blok mm-breed" :class="{ 'is-nieuw': nu.nieuw === 'ir' }">
         <i>opdracht</i><span class="mm-ir">{{ nu.ir }}</span>

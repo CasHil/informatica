@@ -58,7 +58,7 @@ function gisteren() {
 
 // onthul-stand
 const probleem = [
-  { s: 0, x: 262, y: 154, regel: 1, tekst: 'Je tikt op Voeg toe en er gebeurt niets te zien. Het getal bij Mand blijft 0.' },
+  { s: 0, x: 262, y: 154, regel: 1, tekst: 'Je tikt op Voeg toe en je ziet niets gebeuren. Het getal bij Mand blijft 0.' },
   { s: 0, x: 120, y: 168, regel: 2, tekst: 'Tosti M-3, Broodje B-12, Sap 25cl C: namen van de keuken, niet van de gebruiker.' },
   { s: 0, x: 264, y: 58, regel: 8, tekst: 'Een reclamebalk boven de producten, met woorden die niemand begrijpt.' },
   { s: 0, x: 70, y: 297, regel: 10, tekst: 'Hulp is een pdf van 64 pagina’s.' },

@@ -35,7 +35,7 @@ Tijden: 3 + 2 + 3 + 3 + 1 + 1 + 2 + 2 + 1 + 3 + 2 + 2 + 3 + 2 + 3 + 2 + 1 + 9 + 
 | 0:00 | Voorkennis activeren | 2 | Ophaalvraag uit F2.1, wisbordjes | Schrijft een letter, steekt op |
 | 0:03 | Ontdekken: voorspellen | 3 | Vraagt hoeveel past bij de keuze, telt de verdeling | Schrijft een letter |
 | 0:05 | Ontdekken: doel kijktijd | 4 | Klikt acht rondes, vraagt wat groeit en krimpt | Kijkt, zegt wat er gebeurt |
-| 0:08 | Ontdekken: doel jouw keuze | 5 | Zelfde feed, ander doel; vergelijkt de twee slides | Voorspelt, vergelijkt |
+| 0:08 | Ontdekken: doel jouw keuze | 5 | Dezelfde feed, ander doel; vergelijkt de twee slides | Voorspelt, vergelijkt |
 | 0:11 | Naam geven | 6 | "Wat je optimaliseert, krijg je" | Zegt de zin mee |
 | 0:12 | Leerdoelen | 7 | Benoemt doelen en waarom | Luistert |
 | 0:13 | Uitleg stap 1 | 8 | De lus in vier stappen | Zegt wat er na stap 4 gebeurt |
@@ -124,7 +124,7 @@ Vijf controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbord
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | De app meet kijktijd. Je kijkt kort naar een bericht. Wat doet de feed? | B (laat er minder van zien) | 1 | Terug naar slide 8 en de lus stap voor stap met een getal erbij |
-| 2 | 12 | Gebruikers kijken 5 minuten langer. Wat verdient de app extra? | C (2 cent) | 1 | Nog één som op het bord: 3 minuten langer (6 advertenties, 1,2 cent) |
+| 2 | 12 | Gebruikers kijken vijf minuten langer. Wat verdient de app extra? | C (2 cent) | 1 | Nog één som op het bord: 3 minuten langer (6 advertenties, 1,2 cent) |
 | 3 | 15 | Welke zin kun je met onderzoek toetsen? | B (wie veel scrolt, ziet minder verschillende onderwerpen) | 2 | Twee zinnen op het bord: één te meten, één mening, de klas sorteert |
 | 4 | 17 | Standpunt: J, V (ja onder voorwaarden) of N | geen goed antwoord; ik tel | 3 | Als iedereen hetzelfde kiest, speel ik de andere kant (zie hieronder) |
 | 5 | 18 | Welk argument pleit tegen optimaliseren op kijktijd? | D (jongeren kunnen de gevolgen minder goed overzien) | 3 | De werkbladkaarten V1 en T1 samen sorteren op voor en tegen |

@@ -13,7 +13,7 @@ const stap = computed(() => Math.min(4, $clicks.value ?? 0))
 const teksten = [
   'Sam maakt een slot en een sleutel. De sleutel blijft bij Sam.',
   'Sam stuurt het open slot naar Noor. De meeluisteraar ziet het ook, en dat is niet erg.',
-  'Noor doet haar bericht in een kistje en klikt het slot dicht.',
+  'Noor stopt haar bericht in een kistje en klikt het slot dicht.',
   'Het kistje reist. De meeluisteraar ziet alleen een kistje op slot.',
   'Sam opent het kistje met zijn sleutel. Alleen hij kan dat.',
 ]

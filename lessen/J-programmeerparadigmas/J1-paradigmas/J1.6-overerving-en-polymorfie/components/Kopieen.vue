@@ -28,7 +28,7 @@ const tekst = computed(() => [
   'Bijna dezelfde code, drie keer.',
   'Alleen opnemen is anders.',
   'Een verbetering in storten: drie plekken aanpassen.',
-  'De subklassen houden alleen wat anders is.',
+  'De subklassen bevatten alleen wat anders is.',
 ][k.value])
 </script>
 

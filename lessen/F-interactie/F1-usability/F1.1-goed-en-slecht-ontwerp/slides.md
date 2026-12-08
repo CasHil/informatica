@@ -28,7 +28,7 @@ Jouw programma gebruikt `int(input())`, zoals in D1.3. Schrijf de letter op je w
 <Keuze :opties="['Het rekent door met 13', 'Het stopt met een foutmelding', 'Het vraagt het opnieuw', 'Het maakt er 0 van']" :goed="1" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.3. Iedereen schrijft, op mijn teken tegelijk omhoog. Daarna pas klikken.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.3. Iedereen schrijft een letter op en houdt het bordje op mijn teken tegelijk omhoog. Pas daarna klik ik.
 Goed is B: int("dertien") geeft een ValueError. Wie A kiest, denkt dat Python woorden voor getallen kent. Wie C kiest, beschrijft wat een goed programma zou doen, niet wat dit programma doet. Wie D kiest, verwart int met een standaardwaarde.
 Vervolgvraag mondeling, nog geen antwoord geven: "Wie heeft hier de fout gemaakt: de gebruiker of de maker van het programma?" Laat een paar mensen kiezen. Brug: "Dat gaan we vandaag uitzoeken, met drie ontwerpen die niet werken."
 Tweede vraag mondeling, uit E2.1: "Welke drie eigenschappen kan een bedreiging aantasten?" (vertrouwelijkheid, integriteit, beschikbaarheid). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Een tweede leerling herhaalt het antwoord in eigen woorden.
@@ -68,10 +68,10 @@ De knop "Docent: de verborgen regel" laat alleen ik zien, pas als de klas er ech
 <Pictogrammen />
 
 <!--
-ONTDEKKEN voorbeeld 2 (0:07 tot 0:10). Eerst voorspellen. De klas ziet zes pictogrammen zonder naam. Schrijf op het wisbordje wat het tweede, derde en vierde doet (één woord per pictogram), steek op.
-Dan tik ik: de prullenbak archiveert, het kruisje in het vierkant sluit zonder op te slaan, het losse kruisje verwijdert voorgoed. Tel met handen op hoeveel leerlingen alle drie goed hadden (de meesten niet). Waarop de klas let: welk pictogram ze verkeerd hadden, en wat dat pictogram hun vertelde. Een leerling verklaart waarom ze dat niet konden weten.
+ONTDEKKEN voorbeeld 2 (0:07 tot 0:10). Eerst voorspellen. De klas ziet zes pictogrammen zonder naam. De klas schrijft op het wisbordje wat het tweede, derde en vierde pictogram doet (één woord per pictogram) en houdt het omhoog.
+Dan tik ik: de prullenbak archiveert, het kruisje in het vierkant sluit zonder op te slaan, het losse kruisje verwijdert voorgoed. Ik laat handen opsteken: wie had alle drie goed? De meesten niet. De klas let op: welk pictogram ze verkeerd hadden, en wat dat pictogram hun vertelde. Een leerling legt uit waarom ze dat niet konden weten.
 Daarna: "Maak een kopie van de notitie." Een leerling doet het via het menu: vier tikken, en de teller loopt mee. Klik op het vraagteken: een pdf van 212 pagina's.
-"Toon namen" laat zien hoe het had gekund. Schrijf op het werkblad bij voorbeeld 2 in eigen woorden wat er misging.
+"Toon namen" laat zien hoe het had gekund. De klas schrijft op het werkblad bij voorbeeld 2 in eigen woorden wat er misging.
 -->
 
 ---
@@ -81,12 +81,12 @@ Daarna: "Maak een kopie van de notitie." Een leerling doet het via het menu: vie
 <Deur />
 
 <!--
-ONTDEKKEN voorbeeld 3 (0:10 tot 0:13). Eerst kiezen: wisbordje met T (trekken) of D (duwen). Steek tegelijk op. Ik tik op "Trek aan de deur": de deur zit dicht. Dan "Duw tegen de deur": hij gaat open.
-Waarop de klas let: de vorm van het handvat en de plek van het bordje. Vraag: "Waarom kozen de meesten van jullie T?" Een leerling verklaart het. Antwoord: het handvat is een staaf, en zo'n staaf nodigt uit om te trekken.
-Vraag: "Waar staat dat je moet duwen?" Het bordje "duwen" is klein, tussen vier stickers.
+ONTDEKKEN voorbeeld 3 (0:10 tot 0:13). Eerst kiezen: de klas schrijft T (trekken) of D (duwen) op het wisbordje en houdt het tegelijk omhoog. Ik tik op "Trek aan de deur": de deur zit dicht. Dan "Duw tegen de deur": hij gaat open.
+De klas let op: de vorm van het handvat en de plek van het bordje. Ik vraag: "Waarom kozen de meesten van jullie T?" Een leerling legt het uit. Antwoord: het handvat is een staaf, en zo'n staaf nodigt uit om te trekken.
+Ik vraag: "Waar staat dat je moet duwen?" Het bordje "duwen" is klein, tussen vier stickers.
 Dan "Betere deur": één plaat met DUWEN erop. Je trekt hier bijna nooit.
-Vraag aan de klas: "Wie had hier de fout gemaakt: de bezoeker of de deur?" Schrijf op het werkblad bij voorbeeld 3 in eigen woorden wat er misging.
-Zeg het woord "uitnodiging" nog niet; dat komt op slide 9.
+Ik vraag de klas: "Wie had hier de fout gemaakt: de bezoeker of de deur?" Daarna schrijft de klas op het werkblad bij voorbeeld 3 in eigen woorden wat er misging.
+Ik zeg het woord "uitnodiging" nog niet; dat komt op slide 9.
 -->
 
 ---
@@ -131,7 +131,7 @@ Het handvat **nodigt uit** om te trekken. Dat is de <Marker>uitnodiging</Marker>
 
 <!--
 UITLEG stap 1 (0:15 tot 0:18). Eén nieuw idee: een gebruikersfout die vaak voorkomt is een ontwerpfout.
-Zeg: "De meeste van jullie trokken. Niet omdat jullie dom zijn, maar omdat de vorm van het handvat zegt: trek. Dat heet in het vak een affordance; in het Nederlands zeg ik uitnodiging: wat de vorm je uitnodigt te doen."
+Ik zeg: "De meeste van jullie trokken. Niet omdat jullie dom zijn, maar omdat de vorm van het handvat zegt: trek. Dat heet in het vak een affordance; in het Nederlands zeg ik uitnodiging: wat de vorm je uitnodigt te doen."
 Verbinding: terug naar slide 2 (van het programma naar de deur, het is dezelfde soort fout): "Wie maakte daar de fout? Het programma zei niet wat het wilde. Dat was een ontwerpkeuze van de maker."
 Wat er bewust niet bij komt: een precieze definitie van affordance of signifier; dat is vak voor het keuzethema Usability.
 Let op het woord "iedereen": als één leerling de deur verkeerd opent, is dat toeval. Als bijna iedereen het doet, is het het ontwerp.
@@ -146,9 +146,9 @@ clicks: 1
 <Keuze :opties="['Ze letten niet op', 'Dat is toeval', 'Het ontwerp geeft het verkeerde signaal', 'Ze moeten het leren']" :goed="2" />
 
 <!--
-CONTROLE 1 (0:18 tot 0:19). Doel 2. Wisbordjes, tegelijk omhoog. Daarna pas klikken.
+CONTROLE 1 (0:18 tot 0:19). Doel 2. De klas houdt de wisbordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is C. Wie A kiest, legt de schuld bij de gebruiker: vraag "Hoe vaak moet het gebeuren voor het toeval is?" Wie B kiest, ziet niet dat het patroon het bewijs is. Wie D kiest, vindt dat de gebruiker zich moet aanpassen: "Wie van jullie heeft geleerd hoe je een nieuwe deur opendoet voor je ertegenaan duwde?"
-Minder dan 80% goed: terug naar slide 6 en laat "Betere deur" zien.
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 6 en laat ik "Betere deur" zien.
 -->
 
 ---
@@ -168,7 +168,7 @@ clicks: 3
 <!--
 UITLEG stap 2 (0:19 tot 0:21). Eén nieuw idee: drie vragen waaronder je elk probleem kunt sorteren.
 Per klik één vraag, steeds met een voorbeeld uit de les. Vraag 1: de deur (trekken of duwen?). Vraag 2: Verzenden en dan drie seconden niets. Vraag 3: Wissen zonder terug.
-Zeg: "Dit zijn mijn drie woorden voor wat jullie net zeiden. Het is een ruwe sortering. In F1.2 krijgt elk probleem een scherpere naam."
+Ik zeg: "Dit zijn mijn drie woorden voor wat jullie net zeiden. Het is een ruwe sortering. In F1.2 krijgt elk probleem een scherpere naam."
 Bewust niet: de tien vuistregels; die komen volgende les.
 -->
 
@@ -197,12 +197,12 @@ clicks: 8
 <Sorteer :van="2" :tot="6" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 2 (0:24 tot 0:28). Doel 3. Per klacht: de klacht verschijnt (eerste klik). Iedereen schrijft 1, 2 of 3 op het wisbordje en steekt tegelijk op. Dan klik ik: de klacht gaat naar zijn kolom.
+BEGELEIDE INOEFENING en CONTROLE 2 (0:24 tot 0:28). Doel 3. Per klacht: de klacht verschijnt (eerste klik). Iedereen schrijft 1, 2 of 3 op het wisbordje en houdt het tegelijk omhoog. Dan klik ik: de klacht gaat naar zijn kolom.
 Klacht 3 (Wissen wist alles): kolom 3. Wie 2 kiest, ziet dat er iets gebeurt, maar de vraag is of je terug kunt.
 Klacht 4 (welk pictogram wat doet): kolom 1. Wie 3 kiest, denkt aan de prullenbak die iets anders doet; dat is klacht 5.
-Klacht 5 (prullenbak archiveert): kolom 2. Je verwacht verwijderen, er gebeurt iets anders. Dit is een grensgeval: bespreek 30 seconden. Een tweede goede lezing is kolom 1, omdat het pictogram niet zegt wat het doet. Laat dat toe als een leerling het uitlegt.
+Klacht 5 (prullenbak archiveert): kolom 2. Je verwacht dat de notitie verdwijnt, maar er gebeurt iets anders. Dit is een grensgeval: bespreek 30 seconden. Een tweede goede lezing is kolom 1, omdat het pictogram niet zegt wat het doet. Ik sta dat toe als een leerling het uitlegt.
 Klacht 6 (een datum typen die niet kan): kolom 3. Het formulier had de fout kunnen voorkomen.
-Minder dan 80% goed bij klacht 3 en 6: nog twee klachten uit het formulier samen sorteren voor ik doorga.
+Heeft minder dan 80% klacht 3 en 6 goed, dan sorteren we nog twee klachten uit het formulier samen, voordat ik doorga.
 -->
 
 ---
@@ -214,9 +214,9 @@ clicks: 1
 <Keuze :opties="['Wat als ik iets fout doe?', 'Wat gebeurt er nu?', 'Wat kan ik hier doen?']" :goed="1" />
 
 <!--
-CONTROLE 3 (0:28 tot 0:29). Doel 3, een nieuwe situatie. Wisbordjes, tegelijk omhoog.
+CONTROLE 3 (0:28 tot 0:29). Doel 3, een nieuwe situatie. De klas houdt de wisbordjes tegelijk omhoog.
 Goed is B: ik deed iets, en ik zie niet wat er gebeurde. Wie A kiest, denkt aan "maar ik weet niet of het gelukt is" als fout; er ging niets mis, er werd alleen niets getoond. Wie C kiest, kijkt naar wat er vóór de actie stond.
-Minder dan 80% goed: nog één voorbeeld: een lift waarvan het knopje niet oplicht na het indrukken.
+Heeft minder dan 80% het goed, dan geef ik nog één voorbeeld: een lift waarvan het knopje niet oplicht na het indrukken.
 -->
 
 ---
@@ -241,9 +241,9 @@ clicks: 1
 <Keuze :opties="['Ik vind dit scherm lelijk en raar', 'Ik tikte op de prullenbak en het ging fout, dit is echt slecht', 'Ik snap het niet, het is te moeilijk voor mij', 'Ik tikte op de prullenbak, verwachtte dat de notitie weg was, maar hij stond in het Archief']" :goed="3" />
 
 <!--
-CONTROLE 4 (0:30 tot 0:31). Doel 1. Wisbordjes, tegelijk omhoog.
+CONTROLE 4 (0:30 tot 0:31). Doel 1. De klas houdt de wisbordjes tegelijk omhoog.
 Goed is D: wat ik deed, verwachtte en kreeg. A is een smaak, B en C zeggen niet wat je deed, verwachtte en kreeg. Wie A, B of C kiest: vraag "Wat zou de ontwerper dan veranderen?"
-Minder dan 80% goed: samen klacht C ombouwen tot een melding in drie delen, voor ze zelfstandig werken.
+Heeft minder dan 80% het goed, dan maken we samen van klacht C een melding in drie delen, voordat ze zelfstandig werken.
 -->
 
 ---

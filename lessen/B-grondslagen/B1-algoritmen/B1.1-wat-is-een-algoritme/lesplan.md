@@ -81,7 +81,7 @@ Bewust niet in deze les: of een algoritme het beste antwoord geeft (correctheid,
 2. Slide 5 (3 minuten). "Schrijf op hoe je dat deed, zodat een kassa het kan. Hoogstens vijf regels." Tweetallen schrijven op kladpapier. Ik zeg niet "voor elk bedrag"; dat moeten ze zelf merken.
 3. Ik ben de kassa (4 minuten). "Er komt een nieuwe klant. Die krijgt 140 cent terug." Ik neem het papier van een tweetal en voer het letterlijk uit op het bord, net zo dom als de robot uit S.2. Wat ik verwacht, en wat ik dan doe:
    - "Geef 50, dan 20, dan 10, dan 5": ik geef 85 cent. "Maar de klant krijgt 140." Dit plan werkt alleen voor 85.
-   - "Pak de grootste munt": ik pak 2 euro. "Nu krijgt de klant te veel." Er mist "die past".
+   - "Pak de grootste munt": ik pak 2 euro. "Nu krijgt de klant te veel." Er staat niet bij dat de munt moet passen.
    - "Pak steeds de grootste munt die past" zonder einde: ik geef 100, 20, 20, en daarna? "Er staat nergens wanneer ik moet ophouden. Ik blijf bij de la staan." Of: ik pak nog steeds munten van 0 cent.
    - Een plan dat werkt (grootste munt die past, tot er niets meer over is): ik voer het uit en geef 100, 20, 20. "Werkt. Zou het voor 35 cent ook werken?" Ja: 20, 10, 5.
    Daarna, als er tijd is, een tweede plan van een ander tweetal.
@@ -136,7 +136,7 @@ Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 | 1 | 9 | Shampoofles: inwrijven, uitspoelen, herhalen. Je doet precies wat er staat. Wat gebeurt er? | C (je houdt nooit op) | 1 | Vraag: "Waar staat wanneer je stopt?" Vergelijk met stap 2 van het wisselgeld |
 | 2 | 11 | Welke munten geeft het algoritme bij 75 cent? | A (50, 20, 5) | 2 | Terug naar slide 10, klik 2 tot en met 4, met de drie vragen |
 | 3 | 12 | Werkblad 1: de uitvoer bij 190 cent | 100, 50, 20, 20 | 2 | De tabel samen afmaken op het bord, zelfstandig werken inkorten |
-| 4 | 13 | Sam schreef: geef 50, dan 20, dan 10, dan 5. Welke eis mist? Schrijf er een bedrag bij waarbij het misgaat | B (werkt niet voor elke invoer), met een bedrag dat niet 85 is | 1 | Voer Sams plan op het bord uit voor 140 |
+| 4 | 13 | Sam schreef: geef 50, dan 20, dan 10, dan 5. Welke eis ontbreekt? Schrijf een bedrag op waarbij het misgaat | B (werkt niet voor elke invoer), met een bedrag dat niet 85 is | 1 | Voer Sams plan op het bord uit voor 140 |
 | 5 | 15 | Welke regel van de functie hoort bij "neem de volgende munt"? | D (regel 10) | 3 | Slide 14 nog een keer, de klas zegt bij elke groep regels de stap |
 
 **Begeleide inoefening (slide 12 en 13, 5 minuten: 3 voor de spoortabel, 2 voor het plan van Sam), werkblad opdracht 1.** Het wisselgeld-algoritme voor 190 cent, in een spoortabel. De la met munten staat op de slide.
@@ -189,7 +189,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Bij opdracht
 
 **Slide 17, 3 minuten.** Drie vragen op een briefje, naam erop, inleveren bij de deur:
 
-1. "Begin bij 50. Trek er steeds 3 af. Stop als je op 0 uitkomt." Is dit een algoritme? Welke eis mist? (doel 1, antwoord: nee, het stopt nooit: 50, 47, ..., 5, 2, −1, en 0 komt nooit)
+1. "Begin bij 50. Trek er steeds 3 af. Stop als je op 0 uitkomt." Is dit een algoritme? Welke eis ontbreekt? (doel 1, antwoord: nee, het stopt nooit: 50, 47, ..., 5, 2, −1, en 0 komt nooit)
 2. Voer het wisselgeld-algoritme uit voor 160 cent. Welke munten geeft het? (doel 2, antwoord: 100, 50, 10)
 3. Wat snap je nog niet helemaal?
 

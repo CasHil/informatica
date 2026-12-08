@@ -34,8 +34,8 @@ def kwadrateer(lijst):
 <Keuze :opties="['[1, 2, 3]', '[1, 4, 9]', '14', 'None']" :goed="1" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit J1.2: een zuivere functie met een nieuwe lijst. Wisbordjes, tegelijk omhoog, dan klikken.
-Antwoord B: [1, 4, 9]. A: denkt dat de lijst terugkomt zoals hij was. C: telt de kwadraten op. D: mist de return.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit J1.2: een zuivere functie met een nieuwe lijst. Wisbordjes gaan tegelijk omhoog. Daarna klik ik.
+Antwoord B: [1, 4, 9]. A: denkt dat de lijst terugkomt zoals hij was. C: telt de kwadraten op. D: vergeet de return.
 Vervolgvraag mondeling: "Verandert deze functie de lijst van de aanroeper?" Nee, zuiver.
 Tweede ophaalvraag mondeling, uit D1.14: "In een lus die getallen optelt: met welke waarde begin je het totaal, en wat gebeurt er als je met 1 begint?" Met 0; anders is het totaal steeds 1 te groot. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Dit heb ik straks nodig bij de beginwaarde van reduce.
 -->
@@ -67,8 +67,8 @@ Eén: alleen de regel met <code>append</code>.
 </div>
 
 <!--
-ONTDEKKEN (0:03 tot 0:06). Vraag: hoeveel van de vier regels in de functie verschillen echt? De functienaam telt niet mee. Wisbordjes, dan klikken.
-Antwoord 1: alleen de regel met append. De rest kopiëren we steeds. Nog niets over doorgeven of map zeggen.
+ONTDEKKEN (0:03 tot 0:06). Ik vraag: hoeveel van de vier regels in de functie verschillen echt? De functienaam telt niet mee. De klas schrijft het op een wisbordje. Daarna klik ik.
+Antwoord 1: alleen de regel met append. De rest kopiëren we steeds. Ik zeg nog niets over doorgeven of map.
 -->
 
 ---
@@ -81,8 +81,8 @@ layout: statement
 
 <!--
 ONTDEKKEN (0:06 tot 0:09). Tweetallen, op papier, 3 minuten. Opdracht: schrijf één functie pas_toe. Wat moet je als extra invoer meegeven?
-Ik loop rond. Veel leerlingen noemen een getal ("keer 2"): vraag "En bij kwadrateren?" Wie zegt "de rekenstap" of "een functie", laat ik het uitleggen.
-Nog niet verklappen. Dit is de ontdekking.
+Ik loop rond. Veel leerlingen noemen een getal ("keer 2"). Dan vraag ik: "En bij kwadrateren?" Wie zegt "de rekenstap" of "een functie", laat ik het uitleggen.
+Ik verklap nog niets. Dit is de ontdekking.
 -->
 
 ---
@@ -103,7 +103,7 @@ print(pas_toe([3, 5], dubbel))   # [6, 10]
 ```
 
 <!--
-ONTDEKKEN (0:09 tot 0:11). Ik laat de klas zien dat bewerking(getal) de variabele regel vervangt. Vraag: "Welk woord staat achter dubbel? Geen haakjes."
+ONTDEKKEN (0:09 tot 0:11). Ik laat de klas zien dat bewerking(getal) de variabele regel vervangt. Ik vraag: "Welk woord staat achter dubbel? Geen haakjes."
 Een leerling vergelijkt dit met wat hij op papier had.
 -->
 
@@ -152,7 +152,7 @@ clicks: 3
 
 <!--
 UITLEG stap 1 (0:13 tot 0:16). Eén idee: zonder haakjes is het de functie zelf, met haakjes is het de uitkomst.
-Eerst voorspellen per rij, dan klikken. De klas let op de haakjes; een leerling verklaart waarom rij 3 een fout geeft. Klik 3: dubbel(3) is 6, en 6 kan niemand aanroepen: 'int' object is not callable.
+Eerst voorspelt de klas per rij, daarna klik ik. De klas let op de haakjes; een leerling verklaart waarom rij 3 een fout geeft. Klik 3: dubbel(3) is 6, en 6 kan niemand aanroepen: 'int' object is not callable.
 -->
 
 ---
@@ -164,9 +164,9 @@ clicks: 1
 <Keuze :opties="['<code>pas_toe(l, dubbel())</code>', '<code>pas_toe(l, dubbel(2))</code>', '<code>pas_toe(l, dubbel)</code>', '<code>pas_toe(l, \'dubbel\')</code>']" :goed="2" />
 
 <!--
-CONTROLE 1 (0:16 tot 0:17). Wisbordjes, tegelijk omhoog, dan klikken. Antwoord C: zonder haakjes.
-A en B: haakjes voeren de functie al uit voor hij wordt doorgegeven. D: tekst is geen functie.
-Heeft minder dan 80% het goed, laat dan slide 8 nog eens zien en benadruk dat haakjes uitvoeren betekent.
+CONTROLE 1 (0:16 tot 0:17). Wisbordjes gaan tegelijk omhoog. Daarna klik ik. Antwoord C: zonder haakjes.
+A en B: haakjes voeren de functie al uit voordat hij wordt doorgegeven. D: tekst is geen functie.
+Heeft minder dan 80% het goed, laat dan slide 8 nog eens zien en benadruk ik dat haakjes de functie uitvoeren.
 -->
 
 ---
@@ -180,7 +180,7 @@ clicks: 4
 Python heeft dit al: `list(map(dubbel, punten))`
 
 <!--
-UITLEG stap 2 en VOORDOEN (0:17 tot 0:21). Eén klik per element, de zinnen staan in het lesplan. Bedien deze slide in het venster dat de klas ziet.
+UITLEG stap 2 en VOORDOEN (0:17 tot 0:21). Bij elk element hoort één klik, en de zinnen staan in het lesplan. Bedien deze slide in het venster dat de klas ziet.
 Ik loop de functie regel voor regel na en zeg de waarden hardop. Na klik 4: "Dit is precies jullie pas_toe. Python heeft het al, onder de naam map." list zet het resultaat om in een gewone lijst: een vast patroon.
 -->
 
@@ -195,7 +195,7 @@ clicks: 5
 `list(filter(even, getallen))`
 
 <!--
-UITLEG stap 2 en VOORDOEN (0:21 tot 0:24). Voorspel bij elk element: komt het erdoor? Dan klikken. De klas let op wat onderaan terechtkomt; een leerling verklaart waarom 7 en 3 afvallen.
+UITLEG stap 2 en VOORDOEN (0:21 tot 0:24). Bij elk element laat ik de klas voorspellen: komt het erdoor? Dan klik ik. De klas let op wat onderaan terechtkomt; een leerling verklaart waarom 7 en 3 afvallen.
 De functie even zegt ja of nee (True of False). Na klik 5: "Er komen minder uit dan er in gingen, in dezelfde volgorde."
 -->
 
@@ -230,8 +230,8 @@ clicks: 4
 Eerst: `from functools import reduce`
 
 <!--
-UITLEG stap 3 en VOORDOEN (0:27 tot 0:31). Eén klik per element. Zinnen in het lesplan. Eerste getal van de functie is steeds de stand tot nu toe.
-Na klik 4: "Er is één waarde over: de stand." Vraag: "Wat gebeurt er met maal en beginwaarde 1?"
+UITLEG stap 3 en VOORDOEN (0:27 tot 0:31). Eén klik per element. Zinnen in het lesplan. Het eerste getal van de functie is steeds de stand tot nu toe.
+Na klik 4: "Er is één waarde over: de stand." Ik vraag: "Wat gebeurt er met maal en beginwaarde 1?"
 -->
 
 ---
@@ -250,7 +250,7 @@ reduce(maal, [1, 2, 3, 4], 1)
 <Keuze :opties="['10', '4', '1', '24']" :goed="3" />
 
 <!--
-CONTROLE 3 (0:31 tot 0:32). Wisbordjes, tegelijk omhoog. Antwoord D: 1, 2, 6, 24.
+CONTROLE 3 (0:31 tot 0:32). Wisbordjes gaan tegelijk omhoog. Antwoord D: 1, 2, 6, 24.
 A: telt op. B: alleen de laatste. C: alleen de beginwaarde. Heeft minder dan 80% het goed, schrijf dan de stand voor stand uit op het bord.
 -->
 
@@ -277,7 +277,7 @@ list(filter(voldoende, cijfers))   # [8, 9, 6]
 
 <!--
 CONTROLE 4 en BEGELEIDE INOEFENING (0:32 tot 0:36). Ik doe eerst list(map(len, namen)) met ["Sam", "Noor", "Yara"] voor: [3, 4, 4]. len is ook een functie die je doorgeeft.
-Wij doen: de regel samen opbouwen. Daarna schrijft iedereen hem op papier en houdt hem omhoog. Dan klikken.
+Daarna bouwen we de regel samen op. Dan schrijft iedereen hem op papier en houdt hem omhoog. Daarna klik ik.
 Heeft minder dan 80% het goed, zet dan de drie bouwstenen op het bord: functie, lijst, list eromheen.
 -->
 
@@ -288,7 +288,7 @@ Heeft minder dan 80% het goed, zet dan de drie bouwstenen op het bord: functie, 
 - Havo: opdracht 1, 2a en 2b
 - Vwo: opdracht 1, 2a, 2b en 2c
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Hulpkaart, dan je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -315,7 +315,7 @@ Huiswerk: havo 2c, 2d en 3; vwo 2d, 4 en 5.
 4. Wat snap je nog niet?
 
 <!--
-EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Antwoorden: 1 dubbel is de functie zelf, dubbel(5) is de uitkomst (10). 2 [2, 4, 6]. 3 list(filter(voldoende, cijfers)).
 Na de les sorteer ik de briefjes op vraag 1 en noteer ik per antwoord het percentage.
 -->

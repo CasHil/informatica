@@ -28,25 +28,25 @@ Schrijf de letter op je wisbordje.
 <Keuze :opties="['In de fysieke laag', 'In de logische laag', 'In de toepassingslaag', 'In geen van de lagen']" :goed="1" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophaalvraag uit E1.1 en E1.4. Iedereen schrijft, op mijn teken tegelijk omhoog, daarna klik ik.
+VOORKENNIS (0:00 tot 0:03). Ophaalvraag uit E1.1 en E1.4. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed: B. Het besturingssysteem beheert de onderdelen en laat apps draaien: de logische laag.
 Wie A kiest, denkt dat alles wat je niet ziet "fysiek" is: fysiek is wat je kunt aanraken. Wie C kiest, haalt apps en besturingssysteem door elkaar: een app doet iets voor jou, het besturingssysteem doet iets voor de apps.
 Vervolgvraag mondeling: "En de browser?" (toepassingslaag).
 Tweede vraag mondeling, uit D1.11: "Een functie roept een andere functie aan. Waar komt het antwoord van de tweede functie terecht?" (bij de functie die haar aanriep, via return). Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
-Was minder dan 80% goed bij vraag 2 van het exit-ticket van E1.8: vraag mondeling "Bij een 4xx ligt het aan de vrager en bij een 5xx aan de server. Welke is 404?" (de vrager).
+Was bij vraag 2 van het exit-ticket van E1.8 minder dan 80% goed, dan vraag ik mondeling: "Bij een 4xx ligt het aan de vrager en bij een 5xx aan de server. Welke is 404?" (de vrager).
 -->
 
 ---
 
 # Zet de reis van één tik in volgorde
 
-Je tikt op Morgen in de rooster-app. Tien kaartjes, twee personen. Leg ze in de volgorde waarin het gebeurt.
+Je tikt op Morgen in de rooster-app. Je werkt in tweetallen met tien kaartjes. Leg ze in de volgorde waarin het gebeurt.
 
 <!--
 ONTDEKKEN (0:03 tot 0:08). Per tweetal één set kaartjes uit kaarten.md, door elkaar, met letters A tot en met J. Ze schrijven de volgorde van letters op een briefje.
 Ik zeg geen woord over lagen. Wie klaar is, vergelijkt met een ander tweetal.
-Loop rond en luister: waar twijfelen ze? Meestal bij wat er met de pakketjes gebeurt en bij de server. Vragen die helpen: "Wat moet er eerst gebeuren?" "Wie weet wat een rooster is?"
-Goede volgorde: F, C, H, A, J, D, B, I, E, G. Niet verklappen: de volgende slide laat het zien.
+Ik loop rond en luister: waar twijfelen ze? Meestal bij wat er met de pakketjes gebeurt en bij de server. Vragen die helpen: "Wat moet er eerst gebeuren?" "Wie weet wat een rooster is?"
+Goede volgorde: F, C, H, A, J, D, B, I, E, G. Ik verklap niets: de volgende slide laat het zien.
 -->
 
 ---
@@ -58,8 +58,8 @@ clicks: 10
 <AppReis />
 
 <!--
-ONTDEKKEN (0:08 tot 0:12). Eén klik per stap; de klas controleert de eigen volgorde: hoeveel kaartjes lagen goed?
-Vraag na klik 3 al: "Wat valt op aan de kleuren? Welke rij komt steeds terug?" Na klik 10: "Wat hebben alle stappen gemeen?"
+ONTDEKKEN (0:08 tot 0:12). Bij elke klik hoort één stap. De klas controleert de eigen volgorde: hoeveel kaartjes lagen goed?
+Na klik 3 vraag ik al: "Wat valt op aan de kleuren? Welke rij komt steeds terug?" Na klik 10: "Wat hebben alle stappen gemeen?"
 Verwacht: de tik gaat eerst omlaag (app, besturingssysteem, wifi-chip), dan over het netwerk, dan op de server weer omhoog en omlaag, en het antwoord gaat dezelfde weg terug. Niets slaat een rij over.
 Opmerking: in een echte app is het verzoek versleuteld (https). Dat is E2.2; nu gaat het om de onderdelen.
 -->
@@ -104,11 +104,11 @@ clicks: 2
 <Ontleedkaart />
 
 <!--
-UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: een onderdeel (component) heeft één taak in één laag. Hardop denken bij de ontleedkaart van de rooster-app.
+UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: een onderdeel (component) heeft één taak in één laag. Ik denk hardop bij de ontleedkaart van de rooster-app.
 Klik 1, telefoon: "Ik begin bij wat de gebruiker ziet: de rooster-app, toepassingslaag, die toont het rooster. Daaronder het besturingssysteem, logische laag: regelt de tik en het netwerk. Onderaan wat je kunt aanraken: het touchscreen en de wifi-chip."
 Klik 2, server: "De server heeft ook drie lagen. Bovenin het server-programma en de database met de roosters, daaronder een besturingssysteem, onderaan een netwerkkaart en een schijf."
 Keuze die ik hardop maak: de database zit in de toepassingslaag, want hij hoort bij de dienst zelf; de schijf waar de gegevens echt staan is fysiek.
-Bewust niet: alle onderdelen (processor, werkgeheugen), die zitten in elk apparaat. Noem ze wel kort.
+Ik laat niet alle onderdelen zien (processor, werkgeheugen), want die zitten in elk apparaat. Ik noem ze wel kort.
 -->
 
 ---
@@ -122,7 +122,7 @@ clicks: 1
 <!--
 CONTROLE 1 (0:16 tot 0:17). Doel 1. Goed: D, de schijf: je kunt hem aanraken.
 Wie A kiest, ziet de database als iets "fysieks" omdat er gegevens in staan: de database is software, de schijf het ding. Wie B of C kiest, kijkt naar een programma: programma's zijn logisch of toepassing.
-Minder dan 80% goed: slide 7, klik 2, en laat de klas bij elk onderdeel zeggen: "kan ik het aanraken?"
+Heeft minder dan 80% het goed, dan speel ik slide 7, klik 2, nog eens af. De klas zegt dan bij elk onderdeel: "Kan ik het aanraken?"
 -->
 
 ---
@@ -134,7 +134,7 @@ clicks: 4
 <Ontleedkaart :begin="2" />
 
 <!--
-UITLEG stap 2 (0:17 tot 0:21). Eén nieuw idee: interactie. Wie praat met wie? Eerst voorspellen: "Praat de rooster-app rechtstreeks met de wifi-chip?" Let op: wie met wie praat. Na klik 2 verklaart een leerling waarom de app de wifi-chip niet zelf bedient.
+UITLEG stap 2 (0:17 tot 0:21). Eén nieuw idee: interactie. Wie praat met wie? De klas voorspelt eerst: "Praat de rooster-app rechtstreeks met de wifi-chip?" De klas let op wie met wie praat. Na klik 2 verklaart een leerling waarom de app de wifi-chip niet zelf bedient.
 Klik 1: "Op de telefoon vraagt elke laag alleen aan de laag eronder. De app vraagt het besturingssysteem, dat vraagt de wifi-chip. Het antwoord gaat omhoog." Klik 2: "Op de server precies zo."
 Klik 3: "Tussen de twee computers reizen de pakketjes als signalen over kabels en radio, via routers. Een router is zelf ook een computer met lagen; die laten we nu weg." Klik 4: "Toch praat elke laag in gedachten met zijn tegenhanger: de app met het server-programma in HTTP (de laag toepassing uit E1.6), het besturingssysteem met het besturingssysteem in IP-pakketjes (de laag internet). Dat zijn de afspraken van E1.7 en E1.8."
 Bewust niet: meer lagen of namen van protocollen.
@@ -150,15 +150,15 @@ clicks: 1
 
 <!--
 CONTROLE 2 (0:21 tot 0:22). Doel 2. Goed: B. De app praat alleen met het besturingssysteem, dat de wifi-chip bedient.
-Wie A kiest, laat een laag over: een app kent geen chips. Wie C kiest, haalt de server door de telefoon heen. Wie D kiest, ziet het scherm als doorgever: het scherm is invoer en uitvoer.
-Minder dan 80% goed: slide 9, klik 1, en teken pijlen op het bord, laag voor laag.
+Wie A kiest, slaat een laag over: een app kent geen chips. Wie C kiest, haalt de server en de telefoon door elkaar. Wie D kiest, ziet het scherm als doorgever: het scherm is invoer en uitvoer.
+Heeft minder dan 80% het goed, dan speel ik slide 9, klik 1, nog eens af en teken ik pijlen op het bord, laag voor laag.
 -->
 
 ---
 clicks: 3
 ---
 
-# Wat werkt nog wel? Daar zit de laag
+# Zoek de laag door te kijken wat nog werkt
 
 <Voorspel :breed="440" :rijen="[
   { code: 'Alleen de app crasht', uit: 'app', bij: 'toepassingslaag: de rest werkt nog' },
@@ -167,9 +167,9 @@ clicks: 3
 ]" />
 
 <!--
-UITLEG stap 3 (0:22 tot 0:25). Eén nieuw idee: bij een storing vraag je wat nog wel werkt. Eerst voorspellen: "Welke laag is het?" per rij, dan klikken. Let op: wat er nog wel werkt. Een leerling verklaart waarom dat de laag aanwijst.
+UITLEG stap 3 (0:22 tot 0:25). Eén nieuw idee: bij een storing vraag je wat nog wel werkt. De klas voorspelt eerst per rij: "Welke laag is het?" Daarna klik ik. De klas let op wat er nog wel werkt. Een leerling verklaart waarom dat de laag aanwijst.
 Rij 1: de andere apps werken, dus het besturingssysteem en de telefoon zijn in orde: het zit in de app. Rij 2: je kunt het aanraken en het is kapot: fysiek. Rij 3: alles deed het, tot de update van het besturingssysteem: logisch.
-Redeneer hardop: "Als alle apps stuk zijn, kijk ik onder de apps. Als één app stuk is, kijk ik in die app."
+Ik redeneer hardop: "Als alle apps stuk zijn, kijk ik onder de apps. Als één app stuk is, kijk ik in die app."
 Bewust niet: storingen op de server of in het netwerk. Dat komt in de controle en op het werkblad.
 -->
 
@@ -184,9 +184,9 @@ De chat-app werkt wel.
 <Keuze :opties="['In de rooster-app of de rooster-server', 'In de wifi-chip', 'In het scherm', 'In het besturingssysteem']" :goed="0" />
 
 <!--
-CONTROLE 3 (0:25 tot 0:26). Doel 3. Goed: A. De chat-app laat zien dat telefoon, wifi en besturingssysteem werken; het probleem zit bij alleen de rooster-app of bij de server van het rooster. Vraag door: "Hoe zie je het verschil?" (een 404 of 500 in het antwoord, E1.8).
-Wie B, C of D kiest, zoekt onder de apps, terwijl die nog werken: terug naar de regel "wat werkt nog wel?".
-Minder dan 80% goed: nog één voorbeeld op het bord: alle apps stuk, wifi-icoon weg.
+CONTROLE 3 (0:25 tot 0:26). Doel 3. Goed: A. De chat-app laat zien dat telefoon, wifi en besturingssysteem werken; het probleem zit bij alleen de rooster-app of bij de server van het rooster. Ik vraag door: "Hoe zie je het verschil?" (een 404 of 500 in het antwoord, E1.8).
+Wie B, C of D kiest, zoekt onder de apps, terwijl die nog werken: dan ga ik terug naar de regel "wat werkt nog wel?".
+Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld op het bord: alle apps stuk, wifi-icoon weg.
 -->
 
 ---
@@ -218,7 +218,7 @@ clicks: 1
 <!--
 CONTROLE 4 (0:33 tot 0:34). Doel 1. Goed: C. Berichten van veel mensen worden bij het bedrijf op de server bewaard.
 Wie A, B of D kiest, noemt een onderdeel van de telefoon. Let op wie het toetsenbord kiest: dat is invoer, dus een onderdeel van de telefoon.
-Minder dan 80% goed: opdracht 1c klassikaal, het server-programma en de database bij naam noemen.
+Heeft minder dan 80% het goed, dan doen we opdracht 1c klassikaal en noem ik het server-programma en de database bij naam.
 -->
 
 ---
@@ -228,7 +228,7 @@ Minder dan 80% goed: opdracht 1c klassikaal, het server-programma en de database
 - Havo: 2, 3, 4
 - Vwo: 2, 3, 5
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Hulpkaart, dan je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -239,26 +239,26 @@ Klaar? Opdracht 3e of 6. Ik kijk mee.
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:46). Alleen starten als controle 3 en 4 goed gingen. Anders eerst 1c klassikaal en de tijd inkorten.
+ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 3 en 4 goed gingen. Zo niet, dan doe ik eerst 1c klassikaal en kort ik de tijd in.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 3e of 6).
-Alles kan op papier; opdracht 6 (thuis) heeft niets nodig.
+Alles kan op papier. Opdracht 6 (thuis) heeft niets nodig.
 Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 1c. Daarna loop ik rond en vraag ik bij opdracht 2 en 3 "Hoe controleer je dat?" en bij 4 en 5 "Wat is je volgende stap?".
-Let op de tijd: stop na 12 minuten, ook als opdracht 4 of 5 niet af is. Wat niet af is, is huiswerk.
+Ik let op de tijd: na 12 minuten stop ik, ook als opdracht 4 of 5 niet af is. Wat niet af is, is huiswerk.
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Wat neem je mee uit deze les?
 
 1. Noem een onderdeel per laag
 2. Door welke lagen gaat een bericht?
-3. Eén app doet niets. Welke laag?
+3. Eén app doet het niet. Welke laag?
 4. Welke les van E1 hielp het meest?
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Antwoorden: 1. Bijvoorbeeld chatvenster (toepassing), besturingssysteem (logisch), wifi-chip (fysiek). (doel 1) 2. Omlaag op de telefoon (toepassing, logisch, fysiek), over het netwerk, omhoog en omlaag op de server, en het bericht gaat verder naar de telefoon van de ander. (doel 2) 3. De toepassingslaag, de app zelf (doel 3). 4. Vrije keuze, met reden: dit is een terugblik op E1 en laat zien welke les nog een extra ronde nodig heeft.
-Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2 of 3, dan pak ik dat aan het begin van E2.1 kort aan met één mondelinge vraag over de lagen.
+Na de les noteer ik per antwoord het percentage. Is bij vraag 2 of 3 minder dan 80% goed, dan besteed ik daar aan het begin van E2.1 kort aandacht aan, met één mondelinge vraag over de lagen.
 -->
 
 ---

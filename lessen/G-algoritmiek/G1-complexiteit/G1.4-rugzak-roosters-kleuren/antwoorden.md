@@ -72,5 +72,5 @@ Veelgemaakte fouten: 2 × 50 = 100 (verdubbelen met optellen verward), of 50² =
 - Moment 1 (slide 8): 4 + 3 + 2 + 1 + 2 = 12 kg, dus antwoord B.
 - Moment 2 (slide 9): 2²⁰ = 1 048 576, ruim een miljoen, antwoord D.
 - Moment 3 (slide 11): alleen kant A-H botst, antwoord C.
-- Moment 4 (slide 14): klussen, wie samenwerkt, tijdvakken: kleuren, antwoord B.
+- Moment 4 (slide 14): klussen met dezelfde medewerker (kant), tijdvakken: kleuren, antwoord B.
 - Moment 5 (slide 16): rugzak, geen, kleuren.
