@@ -5,7 +5,6 @@ addons:
 title: "D1.9 Practicum: lussen en keuzes in één spel"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
-transition: slide-left
 ---
 
 # Raad het getal

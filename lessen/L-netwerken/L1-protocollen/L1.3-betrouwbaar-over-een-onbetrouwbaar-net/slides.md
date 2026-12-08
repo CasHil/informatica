@@ -5,7 +5,6 @@ addons:
 title: "L1.3 Betrouwbaar over een onbetrouwbaar net"
 info: Informatica havo/vwo, keuzethema L Netwerken, subdomein L1 Netwerkcommunicatie.
 layout: cover
-transition: slide-left
 ---
 
 # Betrouwbaar over een onbetrouwbaar net

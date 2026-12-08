@@ -5,7 +5,6 @@ addons:
 title: "B1.2 Lineair zoeken"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B1 Algoritmen.
 layout: cover
-transition: slide-left
 ---
 
 # Eén voor één

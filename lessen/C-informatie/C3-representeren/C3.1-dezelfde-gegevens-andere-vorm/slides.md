@@ -5,7 +5,6 @@ addons:
 title: "C3.1 Dezelfde gegevens, andere vorm"
 info: Informatica havo/vwo, domein C Informatie, subdomein C3 Representeren.
 layout: cover
-transition: slide-left
 ---
 
 # Dezelfde gegevens, andere vorm

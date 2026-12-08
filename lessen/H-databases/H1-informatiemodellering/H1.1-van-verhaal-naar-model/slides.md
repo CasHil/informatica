@@ -5,7 +5,6 @@ addons:
 title: "H1.1 Van verhaal naar model"
 info: Informatica havo/vwo, keuzethema H Databases, subdomein H1 Informatiemodellering.
 layout: cover
-transition: slide-left
 ---
 
 # Eerst het plan, dan de tabellen

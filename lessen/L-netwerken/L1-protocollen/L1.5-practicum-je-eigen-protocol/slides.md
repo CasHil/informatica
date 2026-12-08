@@ -5,7 +5,6 @@ addons:
 title: "L1.5 Practicum: je eigen protocol"
 info: Informatica vwo, keuzethema L Netwerken, subdomein L1 Netwerkcommunicatie.
 layout: cover
-transition: slide-left
 ---
 
 # Je eigen protocol

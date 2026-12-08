@@ -5,7 +5,6 @@ addons:
 title: "B1.6 Verdeel en heers: merge sort"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B1 Algoritmen.
 layout: cover
-transition: slide-left
 ---
 
 # Verdeel en heers

@@ -84,22 +84,3 @@
   color: var(--c-forest);
   border-bottom: 2px solid var(--c-forest);
 }
-
-/* Dia-overgang: zoals de pagina's op cashil.dev schuift de volgende dia van rechts in (terug
-   van links), in 560 ms op dezelfde curve, cubic-bezier(0.32, 0.72, 0, 1). De decks zetten
-   `transition: slide-left`; Slidev keert die bij terugbladeren zelf om. Met "minder beweging"
-   wisselen de dia's direct. */
-:root:root {
-  --slidev-transition-duration: 560ms;
-}
-.slide-left-enter-active,
-.slide-left-leave-active,
-.slide-right-enter-active,
-.slide-right-leave-active {
-  transition-timing-function: cubic-bezier(0.32, 0.72, 0, 1) !important;
-}
-@media (prefers-reduced-motion: reduce) {
-  :root:root {
-    --slidev-transition-duration: 0ms;
-  }
-}

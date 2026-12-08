@@ -5,7 +5,6 @@ addons:
 title: "D2.5 Herschrijven"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D2 Inspecteren en aanpassen.
 layout: cover
-transition: slide-left
 ---
 
 # Herschrijven

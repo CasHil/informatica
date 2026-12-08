@@ -5,7 +5,6 @@ addons:
 title: "J1.1 Meer dan één manier van denken"
 info: Informatica havo/vwo, thema J Programmeerparadigma's, subdomein J1 Alternatief paradigma.
 layout: cover
-transition: slide-left
 ---
 
 # Meer dan één manier

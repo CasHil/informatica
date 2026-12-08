@@ -5,7 +5,6 @@ addons:
 title: "K4.2 Eindopdracht computerarchitectuur"
 info: Informatica havo/vwo, keuzethema K Computerarchitectuur, subdomein K4 Variatie in computerarchitectuur.
 layout: cover
-transition: slide-left
 ---
 
 # Eindopdracht computerarchitectuur

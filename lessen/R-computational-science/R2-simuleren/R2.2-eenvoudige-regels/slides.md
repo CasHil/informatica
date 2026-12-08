@@ -5,7 +5,6 @@ addons:
 title: "R2.2 Eenvoudige regels, ingewikkeld gedrag"
 info: Informatica havo/vwo, keuzethema R Computational science, subdomein R2 Simuleren.
 layout: cover
-transition: slide-left
 ---
 
 # Eenvoudige regels, ingewikkeld gedrag

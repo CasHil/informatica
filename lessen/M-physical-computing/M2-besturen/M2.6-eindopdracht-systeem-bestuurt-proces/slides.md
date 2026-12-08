@@ -5,7 +5,6 @@ addons:
 title: "M2.6 Eindopdracht: een systeem dat een proces bestuurt"
 info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M2 Besturen.
 layout: cover
-transition: slide-left
 ---
 
 # De eindopdracht afronden

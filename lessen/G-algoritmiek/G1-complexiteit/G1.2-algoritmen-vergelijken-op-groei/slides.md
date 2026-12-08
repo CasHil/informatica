@@ -5,7 +5,6 @@ addons:
 title: "G1.2 Algoritmen vergelijken op groei"
 info: Informatica havo/vwo, keuzethema G Algoritmiek, berekenbaarheid en logica, subdomein G1 Complexiteit.
 layout: cover
-transition: slide-left
 ---
 
 # Algoritmen vergelijken op groei

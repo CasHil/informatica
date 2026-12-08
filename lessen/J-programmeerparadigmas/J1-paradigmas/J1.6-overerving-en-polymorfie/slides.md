@@ -5,7 +5,6 @@ addons:
 title: "J1.6 Overerving en polymorfie"
 info: Informatica havo/vwo, keuzethema J Programmeerparadigma's, subdomein J1 Alternatief paradigma.
 layout: cover
-transition: slide-left
 ---
 
 # Eén klasse, meer soorten

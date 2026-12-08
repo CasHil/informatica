@@ -5,7 +5,6 @@ addons:
 title: "E1.6 Hoe komt een bericht aan? Pakketjes en lagen"
 info: Informatica havo/vwo, domein E Architectuur, subdomein E1 Decompositie.
 layout: cover
-transition: slide-left
 ---
 
 # Hoe komt een bericht aan?

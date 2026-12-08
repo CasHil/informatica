@@ -5,7 +5,6 @@ addons:
 title: "M1.4 Meten is niet weten"
 info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M1 Sensoren en actuatoren.
 layout: cover
-transition: slide-left
 ---
 
 # Meten is niet weten

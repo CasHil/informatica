@@ -5,7 +5,6 @@ addons:
 title: "K3.2 Programmeren in machinetaal"
 info: Informatica havo/vwo, keuzethema K Computerarchitectuur, subdomein K3 Machinetaal.
 layout: cover
-transition: slide-left
 ---
 
 # Programmeren in machinetaal

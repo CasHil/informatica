@@ -5,7 +5,6 @@ addons:
 title: "P.9 Bouwronde 4: afmaken en opruimen"
 info: Informatica havo/vwo, eindproject kern.
 layout: cover
-transition: slide-left
 ---
 
 # Afmaken en opruimen

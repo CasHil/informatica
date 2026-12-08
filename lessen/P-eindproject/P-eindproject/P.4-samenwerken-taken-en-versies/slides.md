@@ -5,7 +5,6 @@ addons:
 title: "P.4 Samenwerken: taken, planning en versiebeheer"
 info: Informatica havo/vwo, eindproject P.
 layout: cover
-transition: slide-left
 ---
 
 # Samen bouwen

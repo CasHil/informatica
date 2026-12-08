@@ -5,7 +5,6 @@ addons:
 title: "P.3 Ontwerpen voor je bouwt"
 info: Informatica havo/vwo, eindproject kern, les 3.
 layout: cover
-transition: slide-left
 ---
 
 # Ontwerpen voor je bouwt

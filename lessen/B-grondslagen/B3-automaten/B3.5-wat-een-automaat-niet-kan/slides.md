@@ -5,7 +5,6 @@ addons:
 title: "B3.5 Wat een eindige automaat niet kan"
 info: Informatica vwo, domein B Grondslagen, subdomein B3 Automaten.
 layout: cover
-transition: slide-left
 ---
 
 # Wat kan een automaat niet?

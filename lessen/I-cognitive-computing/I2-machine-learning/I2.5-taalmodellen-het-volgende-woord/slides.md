@@ -5,7 +5,6 @@ addons:
 title: "I2.5 Taalmodellen"
 info: Informatica havo/vwo, domein I Cognitive computing, subdomein I2 Kenmerken.
 layout: cover
-transition: slide-left
 ---
 
 # Het volgende woord

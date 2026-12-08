@@ -5,7 +5,6 @@ addons:
 title: "I3.1 Practicum: een eigen model trainen"
 info: Informatica havo/vwo, domein I Cognitive computing, subdomein I3 Toepassen.
 layout: cover
-transition: slide-left
 ---
 
 # Train je eigen model

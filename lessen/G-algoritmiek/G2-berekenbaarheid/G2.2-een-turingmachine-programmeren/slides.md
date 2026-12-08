@@ -5,7 +5,6 @@ addons:
 title: "G2.2 Een Turingmachine programmeren"
 info: Informatica havo/vwo, keuzethema G Algoritmiek, berekenbaarheid en logica, subdomein G2 Berekenbaarheid.
 layout: cover
-transition: slide-left
 ---
 
 # Een machine programmeren

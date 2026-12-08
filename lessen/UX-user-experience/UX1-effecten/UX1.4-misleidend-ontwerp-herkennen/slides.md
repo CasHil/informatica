@@ -5,7 +5,6 @@ addons:
 title: "UX1.4 Misleidend ontwerp herkennen"
 info: Informatica havo/vwo, keuzethema User experience, subdomein UX1 Effecten.
 layout: cover
-transition: slide-left
 ---
 
 # Wie wint bij dit scherm?

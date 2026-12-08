@@ -5,7 +5,6 @@ addons:
 title: "M1.1 Een computer die voelt en beweegt"
 info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M1 Sensoren en actuatoren.
 layout: cover
-transition: slide-left
 ---
 
 # Een computer die voelt en beweegt

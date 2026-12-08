@@ -5,7 +5,6 @@ addons:
 title: "L4.1 Afluisteren, vervalsen en platleggen"
 info: Informatica havo/vwo, keuzethema L Netwerken, subdomein L4 Netwerksecurity.
 layout: cover
-transition: slide-left
 ---
 
 # Wie zit er onderweg?

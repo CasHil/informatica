@@ -5,7 +5,6 @@ addons:
 title: "F3.3 Gemak tegen vrijheid, een dilemma"
 info: Informatica havo/vwo, domein F Interactie, subdomein F3 Privacy.
 layout: cover
-transition: slide-left
 ---
 
 # Gemak tegen vrijheid

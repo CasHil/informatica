@@ -5,7 +5,6 @@ addons:
 title: "Q2.3 Algoritmen die over mensen beslissen"
 info: Informatica vwo, keuzethema Q Maatschappelijke en individuele invloed van informatica, subdomein Q2 Juridische aspecten.
 layout: cover
-transition: slide-left
 ---
 
 # Het systeem zegt nee

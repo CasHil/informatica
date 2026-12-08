@@ -5,7 +5,6 @@ addons:
 title: "O1.3 Mikken en kiezen"
 info: Informatica havo/vwo, keuzethema O Usability, subdomein O1 Gebruikersinterfaces.
 layout: cover
-transition: slide-left
 ---
 
 # Mikken en kiezen

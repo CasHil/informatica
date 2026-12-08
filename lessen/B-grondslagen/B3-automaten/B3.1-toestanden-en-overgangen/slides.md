@@ -5,7 +5,6 @@ addons:
 title: "B3.1 Toestanden en overgangen"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B3 Automaten.
 layout: cover
-transition: slide-left
 ---
 
 # Wat onthoudt een machine?

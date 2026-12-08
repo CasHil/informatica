@@ -5,7 +5,6 @@ addons:
 title: "B3.2 Eindige automaten tekenen en lezen"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B3 Automaten.
 layout: cover
-transition: slide-left
 ---
 
 # Een machine tekenen

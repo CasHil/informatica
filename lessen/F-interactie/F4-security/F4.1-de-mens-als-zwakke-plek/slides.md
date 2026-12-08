@@ -5,7 +5,6 @@ addons:
 title: "F4.1 De mens als zwakke plek"
 info: Informatica havo/vwo, domein F Interactie, subdomein F4 Security.
 layout: cover
-transition: slide-left
 ---
 
 # De mens als zwakke plek

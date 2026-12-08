@@ -5,7 +5,6 @@ addons:
 title: "Q1.5 Een toekomstscenario onderbouwen"
 info: Informatica vwo, keuzethema Q Maatschappelijke en individuele invloed van informatica, subdomein Q1 Maatschappelijke invloed.
 layout: cover
-transition: slide-left
 ---
 
 # Meer dan één toekomst

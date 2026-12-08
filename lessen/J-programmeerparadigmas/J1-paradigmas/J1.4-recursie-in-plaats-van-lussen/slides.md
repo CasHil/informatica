@@ -5,7 +5,6 @@ addons:
 title: "J1.4 Recursie in plaats van lussen"
 info: Informatica havo/vwo, keuzethema J Programmeerparadigma's, subdomein J1 Alternatief paradigma.
 layout: cover
-transition: slide-left
 ---
 
 # Herhalen zonder lus

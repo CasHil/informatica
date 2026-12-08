@@ -5,7 +5,6 @@ addons:
 title: "R2.7 Rekenfouten die oplopen"
 info: Informatica vwo, keuzethema R Computational science, subdomein R2 Simuleren.
 layout: cover
-transition: slide-left
 ---
 
 # Rekenfouten die oplopen

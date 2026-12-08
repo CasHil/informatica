@@ -5,7 +5,6 @@ addons:
 title: "B2.6 De hashtabel"
 info: Informatica vwo, domein B Grondslagen, subdomein B2 Datastructuren.
 layout: cover
-transition: slide-left
 ---
 
 # Direct op de goede plek

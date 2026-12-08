@@ -5,7 +5,6 @@ addons:
 title: "E1.5 Van broncode naar machinecode"
 info: Informatica havo/vwo, domein E Architectuur, subdomein E1 Decompositie.
 layout: cover
-transition: slide-left
 ---
 
 # Hoe begrijpt de processor Python?

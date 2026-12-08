@@ -5,7 +5,6 @@ addons:
 title: "E1.2 Processor en geheugen"
 info: Informatica havo/vwo, domein E Architectuur, subdomein E1 Decompositie.
 layout: cover
-transition: slide-left
 ---
 
 # Processor en geheugen

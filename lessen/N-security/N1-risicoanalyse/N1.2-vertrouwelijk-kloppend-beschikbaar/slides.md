@@ -5,7 +5,6 @@ addons:
 title: "N1.2 Vertrouwelijk, kloppend, beschikbaar"
 info: Informatica havo/vwo, keuzethema N Security, subdomein N1 Risicoanalyse.
 layout: cover
-transition: slide-left
 ---
 
 # Wat weegt het zwaarst?

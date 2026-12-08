@@ -5,7 +5,6 @@ addons:
 title: "D1.4 Rekenen en expressies"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
-transition: slide-left
 ---
 
 # Rekenen met Python

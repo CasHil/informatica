@@ -5,7 +5,6 @@ addons:
 title: "O3.3 Eindopdracht: een interface met onderbouwing"
 info: Informatica havo/vwo, keuzethema O Usability, subdomein O3 Ontwerp.
 layout: cover
-transition: slide-left
 ---
 
 # Laat zien waarom het werkt

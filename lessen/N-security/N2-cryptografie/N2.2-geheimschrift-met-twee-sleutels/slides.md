@@ -5,7 +5,6 @@ addons:
 title: "N2.2 Geheimschrift met twee sleutels"
 info: Informatica havo/vwo, keuzethema N Security, subdomein N2 Maatregelen.
 layout: cover
-transition: slide-left
 ---
 
 # Twee sleutels

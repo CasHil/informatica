@@ -5,7 +5,6 @@ addons:
 title: "Q3.2 Onderzoek: werkt deze maatregel?"
 info: Informatica havo/vwo, keuzethema Q Maatschappij, subdomein Q3 Privacy.
 layout: cover
-transition: slide-left
 ---
 
 # Werkt het echt?

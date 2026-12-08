@@ -5,7 +5,6 @@ addons:
 title: "UX1.2 Denken, doen en voelen"
 info: Informatica havo/vwo, keuzethema User experience, subdomein UX1 Effecten.
 layout: cover
-transition: slide-left
 ---
 
 # Denken, doen en voelen

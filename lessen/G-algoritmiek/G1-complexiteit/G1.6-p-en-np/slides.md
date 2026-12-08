@@ -5,7 +5,6 @@ addons:
 title: "G1.6 P en NP"
 info: Informatica havo/vwo, keuzethema G Algoritmiek, berekenbaarheid en logica, subdomein G1 Complexiteit.
 layout: cover
-transition: slide-left
 ---
 
 # Controleren of vinden

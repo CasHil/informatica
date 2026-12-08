@@ -5,7 +5,6 @@ addons:
 title: "N2.1 Geheimschrift met één sleutel"
 info: Informatica havo/vwo, keuzethema N Security, subdomein N2 Maatregelen.
 layout: cover
-transition: slide-left
 ---
 
 # Eén sleutel

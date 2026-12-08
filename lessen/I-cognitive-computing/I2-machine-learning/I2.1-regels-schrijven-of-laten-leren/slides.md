@@ -5,7 +5,6 @@ addons:
 title: "I2.1 Regels schrijven of laten leren"
 info: Informatica havo/vwo, keuzethema I Cognitive computing, subdomein I2 Kenmerken.
 layout: cover
-transition: slide-left
 ---
 
 # Regels of leren?

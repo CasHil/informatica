@@ -5,7 +5,6 @@ addons:
 title: "K1.2 Waarheidstabellen en formules vereenvoudigen"
 info: Informatica havo/vwo, keuzethema K Computerarchitectuur, subdomein K1 Booleaanse algebra.
 layout: cover
-transition: slide-left
 ---
 
 # Dezelfde schakeling, kortere formule

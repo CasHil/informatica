@@ -5,7 +5,6 @@ addons:
 title: "C2.1 Welke gegevens zitten er in deze situatie?"
 info: Informatica havo/vwo, domein C Informatie, subdomein C2 Identificeren.
 layout: cover
-transition: slide-left
 ---
 
 # Welke gegevens zitten erin?

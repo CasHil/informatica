@@ -5,7 +5,6 @@ addons:
 title: "O1.1 Hoe je ogen een scherm lezen"
 info: Informatica havo/vwo, keuzethema O Usability, subdomein O1 Gebruikersinterfaces.
 layout: cover
-transition: slide-left
 ---
 
 # Hoe je ogen een scherm lezen

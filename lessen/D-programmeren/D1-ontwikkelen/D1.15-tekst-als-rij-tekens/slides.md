@@ -5,7 +5,6 @@ addons:
 title: "D1.15 Tekst als rij tekens"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
-transition: slide-left
 ---
 
 # Een woord, vakje voor vakje

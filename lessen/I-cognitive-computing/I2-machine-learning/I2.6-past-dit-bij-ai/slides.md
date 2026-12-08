@@ -5,7 +5,6 @@ addons:
 title: "I2.6 Past dit bij AI?"
 info: Informatica havo/vwo, domein I Cognitive computing, subdomein I2 Kenmerken.
 layout: cover
-transition: slide-left
 ---
 
 # Past dit bij AI?

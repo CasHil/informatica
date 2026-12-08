@@ -5,7 +5,6 @@ addons:
 title: "C5.2 Vragen stellen met SELECT en WHERE"
 info: Informatica havo/vwo, domein C Informatie, subdomein C5 Gestructureerde data.
 layout: cover
-transition: slide-left
 ---
 
 # Hoe stel je een tabel een vraag?

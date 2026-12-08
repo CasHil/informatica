@@ -5,7 +5,6 @@ addons:
 title: "D1.27 Objecten laten samenwerken"
 info: Informatica vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
-transition: slide-left
 ---
 
 # Objecten laten samenwerken

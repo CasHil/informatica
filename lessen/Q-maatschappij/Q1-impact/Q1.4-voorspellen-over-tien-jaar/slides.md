@@ -5,7 +5,6 @@ addons:
 title: "Q1.4 Voorspellen: wat doet deze techniek over tien jaar?"
 info: Informatica havo/vwo, keuzethema Q Maatschappelijke en individuele invloed van informatica, subdomein Q1 Maatschappelijke invloed.
 layout: cover
-transition: slide-left
 ---
 
 # Wat doet dit over tien jaar?

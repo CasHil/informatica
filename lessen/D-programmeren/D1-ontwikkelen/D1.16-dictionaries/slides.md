@@ -5,7 +5,6 @@ addons:
 title: "D1.16 Dictionaries: opzoeken op naam"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
-transition: slide-left
 ---
 
 # Opzoeken op naam

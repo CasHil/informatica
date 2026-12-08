@@ -5,7 +5,6 @@ addons:
 title: "B4.3 Syntaxdiagrammen en BNF"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B4 Grammatica's.
 layout: cover
-transition: slide-left
 ---
 
 # Regels als route

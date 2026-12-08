@@ -5,7 +5,6 @@ addons:
 title: "L1.2 Lagen: van kabel tot app"
 info: Informatica havo/vwo, keuzethema L Netwerken, subdomein L1 Netwerkcommunicatie.
 layout: cover
-transition: slide-left
 ---
 
 # Lagen: van kabel tot app

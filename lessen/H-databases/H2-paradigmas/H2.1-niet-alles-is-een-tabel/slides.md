@@ -5,7 +5,6 @@ addons:
 title: "H2.1 Niet alles is een tabel"
 info: Informatica havo/vwo, keuzethema H Databases, subdomein H2 Databaseparadigma's.
 layout: cover
-transition: slide-left
 ---
 
 # Niet alles is een tabel

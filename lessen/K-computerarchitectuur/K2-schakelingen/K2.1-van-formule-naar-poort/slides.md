@@ -5,7 +5,6 @@ addons:
 title: "K2.1 Van formule naar poort"
 info: Informatica havo/vwo, keuzethema K Computerarchitectuur, subdomein K2 Digitale schakelingen.
 layout: cover
-transition: slide-left
 ---
 
 # Van formule naar poort

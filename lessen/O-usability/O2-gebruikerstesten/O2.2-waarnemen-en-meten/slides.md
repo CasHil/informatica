@@ -5,7 +5,6 @@ addons:
 title: "O2.2 Waarnemen en meten"
 info: Informatica havo/vwo, keuzethema O Usability, subdomein O2 Gebruikersonderzoek.
 layout: cover
-transition: slide-left
 ---
 
 # Waarnemen en meten

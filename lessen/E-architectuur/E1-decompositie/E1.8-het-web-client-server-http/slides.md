@@ -5,7 +5,6 @@ addons:
 title: "E1.8 Het web: client, server en HTTP"
 info: Informatica havo/vwo, domein E Architectuur, subdomein E1 Decompositie.
 layout: cover
-transition: slide-left
 ---
 
 # Browser en server

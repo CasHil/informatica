@@ -5,7 +5,6 @@ addons:
 title: "D1.17 Een lijst van dictionaries"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
-transition: slide-left
 ---
 
 # Een bak vol kaarten

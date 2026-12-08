@@ -5,7 +5,6 @@ addons:
 title: "B4.4 Reguliere expressies"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B4 Grammatica's.
 layout: cover
-transition: slide-left
 ---
 
 # Eén regel, veel woorden

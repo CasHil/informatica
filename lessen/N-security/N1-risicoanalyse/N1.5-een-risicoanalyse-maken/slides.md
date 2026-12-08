@@ -5,7 +5,6 @@ addons:
 title: "N1.5 Een risicoanalyse maken"
 info: Informatica havo/vwo, keuzethema N Security, subdomein N1 Risicoanalyse.
 layout: cover
-transition: slide-left
 ---
 
 # Wat eerst?

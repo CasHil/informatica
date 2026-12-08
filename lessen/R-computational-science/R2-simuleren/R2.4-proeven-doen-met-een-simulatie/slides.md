@@ -5,7 +5,6 @@ addons:
 title: "R2.4 Proeven doen met een simulatie"
 info: Informatica havo/vwo, keuzethema R Computational science, subdomein R2 Simuleren.
 layout: cover
-transition: slide-left
 ---
 
 # Proeven doen met een simulatie

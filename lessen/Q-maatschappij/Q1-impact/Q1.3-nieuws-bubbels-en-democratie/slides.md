@@ -5,7 +5,6 @@ addons:
 title: "Q1.3 Nieuws, bubbels en democratie"
 info: Informatica havo/vwo, keuzethema Q Maatschappelijke en individuele invloed, subdomein Q1 Maatschappelijke invloed.
 layout: cover
-transition: slide-left
 ---
 
 # Nieuws en democratie

@@ -5,7 +5,6 @@ addons:
 title: "P.10 Testen met echte gebruikers"
 info: Informatica havo/vwo, eindproject kern (P).
 layout: cover
-transition: slide-left
 ---
 
 # Test met echte gebruikers

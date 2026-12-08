@@ -5,7 +5,6 @@ addons:
 title: "G2.1 Wat is rekenen? De Turingmachine"
 info: Informatica havo/vwo, keuzethema G Algoritmiek, berekenbaarheid en logica, subdomein G2 Berekenbaarheid.
 layout: cover
-transition: slide-left
 ---
 
 # Wat is rekenen?

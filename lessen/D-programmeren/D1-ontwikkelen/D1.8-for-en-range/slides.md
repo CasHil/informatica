@@ -5,7 +5,6 @@ addons:
 title: "D1.8 Herhalen met for en range"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
-transition: slide-left
 ---
 
 # Tellen in één regel

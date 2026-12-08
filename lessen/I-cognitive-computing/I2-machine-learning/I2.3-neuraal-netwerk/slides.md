@@ -5,7 +5,6 @@ addons:
 title: "I2.3 Een neuraal netwerk van binnen"
 info: Informatica havo/vwo, thema I Cognitive computing, subdomein I2 Kenmerken.
 layout: cover
-transition: slide-left
 ---
 
 # Een netwerk van binnen

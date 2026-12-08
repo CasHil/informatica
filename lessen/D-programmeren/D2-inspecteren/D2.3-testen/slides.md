@@ -5,7 +5,6 @@ addons:
 title: "D2.3 Testen"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D2 Inspecteren en aanpassen.
 layout: cover
-transition: slide-left
 ---
 
 # Testen

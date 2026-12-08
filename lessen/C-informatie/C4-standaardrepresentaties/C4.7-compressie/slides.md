@@ -5,7 +5,6 @@ addons:
 title: "C4.7 Compressie"
 info: Informatica havo/vwo, domein C Informatie, subdomein C4 Standaardrepresentaties.
 layout: cover
-transition: slide-left
 ---
 
 # Kleiner maken

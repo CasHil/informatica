@@ -5,7 +5,6 @@ addons:
 title: "B3.3 Automaten die invoer herkennen"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B3 Automaten.
 layout: cover
-transition: slide-left
 ---
 
 # Ja of nee?

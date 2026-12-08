@@ -5,7 +5,6 @@ addons:
 title: "G1.4 Meer moeilijke problemen: rugzak, roosters, kleuren"
 info: Informatica havo/vwo, keuzethema G Algoritmiek, berekenbaarheid en logica, subdomein G1 Complexiteit.
 layout: cover
-transition: slide-left
 ---
 
 # Moeilijke problemen

@@ -5,7 +5,6 @@ addons:
 title: "R1.1 Waarom zou je de werkelijkheid nabouwen?"
 info: Informatica havo/vwo, keuzethema R Computational science, subdomein R1 Modelleren.
 layout: cover
-transition: slide-left
 ---
 
 # Een vijver nabouwen

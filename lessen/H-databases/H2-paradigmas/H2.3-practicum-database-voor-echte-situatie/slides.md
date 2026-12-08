@@ -5,7 +5,6 @@ addons:
 title: "H2.3 Practicum: een database voor een echte situatie"
 info: Informatica havo/vwo, keuzethema H Databases, subdomein H2 Databaseparadigma's.
 layout: cover
-transition: slide-left
 ---
 
 # Een database voor een echte situatie

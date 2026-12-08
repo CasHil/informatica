@@ -5,7 +5,6 @@ addons:
 title: "D1.21 Bibliotheken gebruiken"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
-transition: slide-left
 ---
 
 # Bibliotheken gebruiken

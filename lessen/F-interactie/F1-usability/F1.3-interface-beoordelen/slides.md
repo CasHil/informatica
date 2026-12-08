@@ -5,7 +5,6 @@ addons:
 title: "F1.3 Een interface beoordelen en verbeteren"
 info: Informatica havo/vwo, domein F Interactie, subdomein F1 Usability.
 layout: cover
-transition: slide-left
 ---
 
 # Beoordeel een interface

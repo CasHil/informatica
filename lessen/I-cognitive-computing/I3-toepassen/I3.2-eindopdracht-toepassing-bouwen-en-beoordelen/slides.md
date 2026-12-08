@@ -5,7 +5,6 @@ addons:
 title: "I3.2 Eindopdracht"
 info: Informatica havo/vwo, domein I Cognitive computing, subdomein I3 Toepassen.
 layout: cover
-transition: slide-left
 ---
 
 # Bouw en beoordeel

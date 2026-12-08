@@ -5,7 +5,6 @@ addons:
 title: "K3.3 Sprongen, lussen en het geheugen"
 info: Informatica vwo, keuzethema K Computerarchitectuur, subdomein K3 Machinetaal.
 layout: cover
-transition: slide-left
 ---
 
 # Een lus in machinetaal

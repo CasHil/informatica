@@ -5,7 +5,6 @@ addons:
 title: "H1.2 Een ER-diagram tekenen"
 info: Informatica havo/vwo, keuzethema H Databases, subdomein H1 Informatiemodellering.
 layout: cover
-transition: slide-left
 ---
 
 # Eén tekening die iedereen hetzelfde leest

@@ -5,7 +5,6 @@ addons:
 title: "E1.9 Een app ontleden in lagen"
 info: Informatica havo/vwo, domein E Architectuur, subdomein E1 Decompositie.
 layout: cover
-transition: slide-left
 ---
 
 # Een app ontleden

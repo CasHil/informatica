@@ -5,7 +5,6 @@ addons:
 title: "UX2.4 Practicum: bouwen en bijsturen"
 info: Informatica havo/vwo, keuzethema UX User experience, subdomein UX2 Ontwerp.
 layout: cover
-transition: slide-left
 ---
 
 # Bouwen en bijsturen

@@ -5,7 +5,6 @@ addons:
 title: "B1.9 De kortste route: een algoritme op een graaf"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B1 Algoritmen.
 layout: cover
-transition: slide-left
 ---
 
 # De kortste route

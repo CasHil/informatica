@@ -5,7 +5,6 @@ addons:
 title: "N1.4 Kwetsbaarheden in mensen"
 info: Informatica havo/vwo, keuzethema N Security, subdomein N1 Risicoanalyse.
 layout: cover
-transition: slide-left
 ---
 
 # Eén misser

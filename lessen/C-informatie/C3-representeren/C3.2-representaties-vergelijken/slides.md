@@ -5,7 +5,6 @@ addons:
 title: "C3.2 Representaties vergelijken"
 info: Informatica havo/vwo, domein C Informatie, subdomein C3 Representeren (B2 datastructuren).
 layout: cover
-transition: slide-left
 ---
 
 # Welke vorm kies je?

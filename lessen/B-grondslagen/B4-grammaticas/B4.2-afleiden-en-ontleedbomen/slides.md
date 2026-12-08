@@ -5,7 +5,6 @@ addons:
 title: "B4.2 Afleiden en ontleedbomen"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B4 Grammatica's.
 layout: cover
-transition: slide-left
 ---
 
 # Afleiden en ontleedbomen

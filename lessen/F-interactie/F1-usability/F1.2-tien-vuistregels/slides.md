@@ -5,7 +5,6 @@ addons:
 title: "F1.2 Tien vuistregels voor een interface"
 info: Informatica havo/vwo, domein F Interactie, subdomein F1 Usability.
 layout: cover
-transition: slide-left
 ---
 
 # Tien vuistregels

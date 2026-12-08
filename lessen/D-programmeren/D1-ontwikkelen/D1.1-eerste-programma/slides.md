@@ -5,7 +5,6 @@ addons:
 title: "D1.1 Je eerste programma"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
-transition: slide-left
 ---
 
 # Je eerste programma

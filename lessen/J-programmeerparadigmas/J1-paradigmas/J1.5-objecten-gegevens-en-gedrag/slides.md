@@ -5,7 +5,6 @@ addons:
 title: "J1.5 Objectgeoriënteerd: gegevens en gedrag samen"
 info: Informatica havo/vwo, keuzethema J Programmeerparadigma's, subdomein J1 Alternatief paradigma.
 layout: cover
-transition: slide-left
 ---
 
 # Gegevens en gedrag samen

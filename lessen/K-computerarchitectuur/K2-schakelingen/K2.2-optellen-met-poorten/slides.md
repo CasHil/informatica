@@ -5,7 +5,6 @@ addons:
 title: "K2.2 Optellen met poorten"
 info: Informatica havo/vwo, keuzethema K Computerarchitectuur, subdomein K2 Digitale schakelingen.
 layout: cover
-transition: slide-left
 ---
 
 # Optellen met poorten

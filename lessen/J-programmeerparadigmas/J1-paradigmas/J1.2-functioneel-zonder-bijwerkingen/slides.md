@@ -5,7 +5,6 @@ addons:
 title: "J1.2 Functioneel: functies zonder bijwerkingen"
 info: Informatica havo/vwo, thema J Programmeerparadigma's, subdomein J1 Alternatief paradigma.
 layout: cover
-transition: slide-left
 ---
 
 # Functies zonder bijwerkingen

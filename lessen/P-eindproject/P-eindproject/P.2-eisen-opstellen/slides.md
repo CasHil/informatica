@@ -5,7 +5,6 @@ addons:
 title: "P.2 Eisen opstellen"
 info: Informatica havo/vwo, eindproject kern, les 2.
 layout: cover
-transition: slide-left
 ---
 
 # Eisen opstellen

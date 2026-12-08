@@ -5,7 +5,6 @@ addons:
 title: "B2.4 Grafen"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B2 Datastructuren.
 layout: cover
-transition: slide-left
 ---
 
 # Wie kent wie?

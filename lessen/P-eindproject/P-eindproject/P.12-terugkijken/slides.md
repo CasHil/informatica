@@ -5,7 +5,6 @@ addons:
 title: "P.12 Terugkijken"
 info: Informatica havo/vwo, eindproject kern (P).
 layout: cover
-transition: slide-left
 ---
 
 # Kijk terug op wat je maakte

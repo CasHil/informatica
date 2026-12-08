@@ -5,7 +5,6 @@ addons:
 title: "D1.18 Bestanden lezen en schrijven"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
-transition: slide-left
 ---
 
 # Onthouden na het afsluiten

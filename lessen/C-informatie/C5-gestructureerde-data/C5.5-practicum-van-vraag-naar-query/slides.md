@@ -5,7 +5,6 @@ addons:
 title: "C5.5 Practicum: van vraag naar query"
 info: Informatica havo/vwo, domein C Informatie, subdomein C5 Gestructureerde data.
 layout: cover
-transition: slide-left
 ---
 
 # Van vraag naar query

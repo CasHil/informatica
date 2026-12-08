@@ -10,7 +10,7 @@
   --sans: "Figtree", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   /* Motion, as on cashil.dev: what moves takes 560ms on one curve; colours change in 150ms. */
-  --beweeg: 560ms; --curve: cubic-bezier(0.32, 0.72, 0, 1); --zacht: cubic-bezier(0.4, 0, 0.2, 1);
+  --curve: cubic-bezier(0.32, 0.72, 0, 1); --zacht: cubic-bezier(0.4, 0, 0.2, 1);
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scrollbar-gutter: stable; }
@@ -35,9 +35,9 @@ small { font-size: 16px; }
 .kop, main, .voet { max-width: 1040px; margin: 0 auto; padding-left: 20px; padding-right: 20px; }
 .kop { display: flex; justify-content: space-between; align-items: center; min-height: 72px; }
 .merk { font: 800 24px/1 var(--display); color: var(--indigo); text-decoration: none; }
-.thuis { transition: color 150ms var(--zacht); color: var(--body); }
-.thuis:hover { color: var(--indigo); }
-.thuis { font-weight: 600; font-size: 16px; padding: 10px 18px; border-radius: 999px; background: var(--track); text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
+.thuis { display: inline-flex; align-items: center; min-height: 44px; padding: 10px 18px; border-radius: 999px; background: var(--track); color: var(--body); font-weight: 600; font-size: 16px; text-decoration: none; transition: color 150ms var(--zacht), background-color 150ms var(--zacht), opacity 150ms var(--zacht); }
+.thuis:hover { color: var(--indigo); background: #e9e0c9; }
+.thuis:active { opacity: 0.75; }
 main { padding-bottom: 48px; }
 .voet { border-top: 1px solid var(--rule); padding-top: 20px; padding-bottom: 48px; font-size: 16px; color: var(--muted); }
 .voet a { color: var(--muted); }
@@ -79,14 +79,20 @@ main { padding-bottom: 48px; }
 .lijst .niveau { flex: none; font-size: 15px; color: var(--muted); padding: 2px 10px; border-radius: 999px; background: var(--track); }
 
 /* Lesson pages. */
-.tabs { display: inline-flex; gap: 4px; background: var(--track); border-radius: 999px; padding: 4px; margin: -12px 0 24px; }
-.tabs a, .tabs span { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 20px; border-radius: 999px; text-decoration: none; font-weight: 700; font-size: 16px; color: var(--indigo); }
-.tabs a { color: var(--body); transition: color 150ms var(--zacht); }
+.tabs { position: relative; width: calc(var(--count, 2) * 8.5rem + 8px); max-width: 100%; background: var(--track); border-radius: 999px; padding: 4px; margin: -12px 0 24px; }
+.tabs-rij, .pil-labels { display: grid; grid-template-columns: repeat(var(--count, 2), minmax(0, 1fr)); }
+.tabs a, .pil-labels span { display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 12px; border-radius: 999px; text-decoration: none; font-weight: 700; font-size: 16px; white-space: nowrap; }
+.tabs a { color: var(--body); transition: color 150ms var(--zacht); touch-action: manipulation; }
 .tabs a:hover { color: var(--indigo); }
-/* The pill lies over the label and multiplies: over the track it is exactly sunflower, over the
-   label the text stays indigo. So it can slide on top of the labels without hiding them. */
-.tabs span { position: relative; }
-.pil { position: absolute; inset: 0; border-radius: 999px; background: #fec506; mix-blend-mode: multiply; pointer-events: none; }
+/* As on cashil.dev, the pill is a window one tab wide onto a sunflower copy of the bar. The
+   window slides one way and the copy inside it the other, by the same amount, so the labels
+   stand still and each letter turns indigo exactly where the pill covers it. --at is the tab
+   of this page; the script in site.mjs sets --pos and --move-time when you pick another. */
+.pil { position: absolute; top: 4px; bottom: 4px; left: 4px; width: calc((100% - 8px) / var(--count, 2)); overflow: hidden; isolation: isolate; border-radius: 999px; background: var(--sunflower); pointer-events: none; }
+.pil, .pil-labels { transition: transform var(--move-time, 560ms) var(--curve); will-change: transform; }
+.pil { transform: translate3d(calc(var(--pos, var(--at)) * 100%), 0, 0); }
+.pil-labels { width: calc(var(--count, 2) * 100%); color: var(--indigo); transform: translate3d(calc(var(--pos, var(--at)) * -100% / var(--count, 2)), 0, 0); }
+.deel[hidden] { display: none; }
 .melding { background: var(--track); border-radius: 16px; padding: 12px 16px; font-size: 16px; }
 .nakijken { background: rgb(242 183 5 / 0.5); color: var(--indigo); border-radius: 3px; padding: 0 0.2em; font-weight: 700; font-size: 0.9em; }
 
@@ -129,33 +135,7 @@ main { padding-bottom: 48px; }
   .domeinen .naam { font-size: 19px; }
 }
 
-/* Page slides. The inline script in site.mjs only lets a transition run after a click on a
-   tab or on the lesson before or after, and names it: tab or les, vooruit or terug. The page in
-   <main> slides out one way while the next slides in from the other, clipped to <main> with
-   a gap of twice its padding, so one page is fully gone before the next is fully in, as on
-   cashil.dev. Between tabs the panel and the tab track stay put and only the pill moves.
-   --oud-y keeps the old page where it was on screen, also when it was scrolled. */
-@view-transition { navigation: auto; }
-main { view-transition-name: pagina; }
-html:active-view-transition-type(tab) .paneel { view-transition-name: paneel; }
-html:active-view-transition-type(tab) .tabs { view-transition-name: tabs; }
-html:active-view-transition-type(tab) .pil { view-transition-name: pil; }
-::view-transition-group(*) { animation-duration: var(--beweeg); animation-timing-function: var(--curve); }
-::view-transition-old(root), ::view-transition-new(root) { animation: none; }
-::view-transition-group(pagina) { animation: none; overflow: clip; }
-::view-transition-old(pagina), ::view-transition-new(pagina) { mix-blend-mode: normal; animation-duration: var(--beweeg); animation-timing-function: var(--curve); animation-fill-mode: both; }
-html:active-view-transition-type(vooruit)::view-transition-old(pagina) { animation-name: weg-naar-links; }
-html:active-view-transition-type(vooruit)::view-transition-new(pagina) { animation-name: in-van-rechts; }
-html:active-view-transition-type(terug)::view-transition-old(pagina) { animation-name: weg-naar-rechts; }
-html:active-view-transition-type(terug)::view-transition-new(pagina) { animation-name: in-van-links; }
-::view-transition-old(pil) { display: none; }
-::view-transition-new(pil) { animation: none; mix-blend-mode: multiply; }
-@keyframes weg-naar-links { from { transform: translate(0, var(--oud-y, 0px)); } to { transform: translate(calc(-100% - 40px), var(--oud-y, 0px)); } }
-@keyframes weg-naar-rechts { from { transform: translate(0, var(--oud-y, 0px)); } to { transform: translate(calc(100% + 40px), var(--oud-y, 0px)); } }
-@keyframes in-van-rechts { from { transform: translateX(calc(100% + 40px)); } }
-@keyframes in-van-links { from { transform: translateX(calc(-100% - 40px)); } }
 @media (prefers-reduced-motion: reduce) {
-  @view-transition { navigation: none; }
   *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
 }
 

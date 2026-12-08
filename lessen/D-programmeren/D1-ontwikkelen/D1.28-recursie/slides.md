@@ -5,7 +5,6 @@ addons:
 title: "D1.28 Recursie"
 info: Informatica vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
-transition: slide-left
 ---
 
 # Recursie

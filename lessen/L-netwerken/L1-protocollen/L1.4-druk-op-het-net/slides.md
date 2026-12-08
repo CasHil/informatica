@@ -5,7 +5,6 @@ addons:
 title: "L1.4 Wat gebeurt er als het druk wordt?"
 info: Informatica havo/vwo, keuzethema L Netwerken, subdomein L1 Netwerkcommunicatie.
 layout: cover
-transition: slide-left
 ---
 
 # Het wordt druk

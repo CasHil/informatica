@@ -5,7 +5,6 @@ addons:
 title: "D1.5 Keuzes maken met if en else"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
-transition: slide-left
 ---
 
 # Keuzes maken

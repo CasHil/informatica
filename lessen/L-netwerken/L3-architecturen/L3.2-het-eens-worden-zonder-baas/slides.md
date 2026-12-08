@@ -5,7 +5,6 @@ addons:
 title: "L3.2 Het eens worden zonder baas"
 info: Informatica vwo, keuzethema L Netwerken, subdomein L3 Distributie.
 layout: cover
-transition: slide-left
 ---
 
 # Het eens worden zonder baas

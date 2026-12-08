@@ -5,7 +5,6 @@ addons:
 title: "L2.2 Namen zoeken: DNS"
 info: Informatica havo/vwo, keuzethema L Netwerken, subdomein L2 Internet.
 layout: cover
-transition: slide-left
 ---
 
 # Namen zoeken

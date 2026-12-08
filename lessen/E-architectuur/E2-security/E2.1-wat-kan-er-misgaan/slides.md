@@ -5,7 +5,6 @@ addons:
 title: "E2.1 Wat kan er misgaan? Bedreigingen"
 info: Informatica havo/vwo, domein E Architectuur, subdomein E2 Security.
 layout: cover
-transition: slide-left
 ---
 
 # Wat kan er misgaan?

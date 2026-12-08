@@ -5,7 +5,6 @@ addons:
 title: "C4.8 Fouten ontdekken en herstellen"
 info: Informatica havo/vwo, domein C Informatie, subdomein C4 Standaardrepresentaties.
 layout: cover
-transition: slide-left
 ---
 
 # Fouten ontdekken en herstellen

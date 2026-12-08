@@ -5,7 +5,6 @@ addons:
 title: "G3.1 Logica: eigenschappen in formules"
 info: Informatica vwo, keuzethema G Algoritmiek, berekenbaarheid en logica, subdomein G3 Logica.
 layout: cover
-transition: slide-left
 ---
 
 # Zeg het precies

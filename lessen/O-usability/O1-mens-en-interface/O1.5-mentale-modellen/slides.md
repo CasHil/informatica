@@ -5,7 +5,6 @@ addons:
 title: "O1.5 Mentale modellen"
 info: Informatica vwo, keuzethema O Usability, subdomein O1 Gebruikersinterfaces.
 layout: cover
-transition: slide-left
 ---
 
 # Wat denk jij dat er gebeurt?

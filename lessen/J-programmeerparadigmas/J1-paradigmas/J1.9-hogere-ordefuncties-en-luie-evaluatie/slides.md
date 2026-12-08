@@ -5,7 +5,6 @@ addons:
 title: "J1.9 Hogere-ordefuncties en luie evaluatie"
 info: Informatica vwo, keuzethema J Programmeerparadigma's, subdomein J1 Alternatief paradigma.
 layout: cover
-transition: slide-left
 ---
 
 # Lui rekenen

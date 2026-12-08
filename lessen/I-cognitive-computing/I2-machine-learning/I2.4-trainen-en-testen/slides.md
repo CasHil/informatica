@@ -5,7 +5,6 @@ addons:
 title: "I2.4 Trainen, testen en waarom het misgaat"
 info: Informatica havo/vwo, thema I Cognitive computing, subdomein I2 Kenmerken.
 layout: cover
-transition: slide-left
 ---
 
 # Trainen en testen

@@ -5,7 +5,6 @@ addons:
 title: "B1.7 Efficiëntie: stappen tellen"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B1 Algoritmen.
 layout: cover
-transition: slide-left
 ---
 
 # Hoe groeit het werk?

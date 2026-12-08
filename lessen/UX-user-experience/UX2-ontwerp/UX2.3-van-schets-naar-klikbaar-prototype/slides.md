@@ -5,7 +5,6 @@ addons:
 title: "UX2.3 Van schets naar klikbaar prototype"
 info: Informatica havo/vwo, keuzethema UX User experience, subdomein UX2 Ontwerp.
 layout: cover
-transition: slide-left
 ---
 
 # Van schets naar klikbaar prototype

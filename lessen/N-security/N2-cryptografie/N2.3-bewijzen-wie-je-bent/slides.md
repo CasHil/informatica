@@ -5,7 +5,6 @@ addons:
 title: "N2.3 Bewijzen wie je bent"
 info: Informatica havo/vwo, keuzethema N Security, subdomein N2 Maatregelen.
 layout: cover
-transition: slide-left
 ---
 
 # Wie ben jij?

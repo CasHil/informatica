@@ -5,7 +5,6 @@ addons:
 title: "F4.2 Afspraken en gewoontes als beveiliging"
 info: Informatica havo/vwo, domein F Interactie, subdomein F4 Security.
 layout: cover
-transition: slide-left
 ---
 
 # Afspraken die werken

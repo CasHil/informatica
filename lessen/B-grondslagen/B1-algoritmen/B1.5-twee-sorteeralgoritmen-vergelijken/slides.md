@@ -5,7 +5,6 @@ addons:
 title: "B1.5 Twee sorteeralgoritmen vergelijken"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B1 Algoritmen.
 layout: cover
-transition: slide-left
 ---
 
 # Wie sorteert sneller?

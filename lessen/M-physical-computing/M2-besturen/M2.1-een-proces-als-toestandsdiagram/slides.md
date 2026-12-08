@@ -5,7 +5,6 @@ addons:
 title: "M2.1 Een proces als toestandsdiagram"
 info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M2 Ontwikkeling.
 layout: cover
-transition: slide-left
 ---
 
 # Een proces als toestandsdiagram

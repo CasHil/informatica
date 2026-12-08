@@ -5,7 +5,6 @@ addons:
 title: "UX2.6 Effecten meten"
 info: Informatica vwo, keuzethema User experience, subdomein UX2 Ontwerp.
 layout: cover
-transition: slide-left
 ---
 
 # Wat levert het ontwerp op?

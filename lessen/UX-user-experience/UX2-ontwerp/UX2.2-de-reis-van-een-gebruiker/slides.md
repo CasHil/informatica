@@ -5,7 +5,6 @@ addons:
 title: "UX2.2 De reis van een gebruiker"
 info: Informatica havo/vwo, keuzethema UX User experience, subdomein UX2 Ontwerp.
 layout: cover
-transition: slide-left
 ---
 
 # De reis van een gebruiker

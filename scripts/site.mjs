@@ -223,25 +223,29 @@ const CSS_VERSIE = createHash('sha256').update(readFileSync(join(root, 'scripts'
 const lic = config.licentie
 const licentieZin = `Gedeeld onder <a rel="license" href="${esc(lic.url)}">${esc(lic.naam)}</a>: gebruiken, aanpassen en delen mag, met naamsvermelding${/NC/.test(lic.naam) ? ', niet commercieel' : ''}${/SA/.test(lic.naam) ? ' en onder dezelfde licentie' : ''}.`
 
-// Moving between the tabs of a lesson, or to the lesson before or after it, slides the page
-// sideways and the sunflower pill along, like the pages and the pill on cashil.dev: 560ms on
-// cubic-bezier(0.32, 0.72, 0, 1). It uses cross-document view transitions, so it needs no
-// framework; browsers without them just load the page. Any other navigation, a reload and
-// reduced motion get no animation. The pageswap and pagereveal handlers must be in place
-// before the first render, so this is an inline script in <head>. The CSS is in site.css.
-const SCHUIF = `(()=>{const K='schuif'
-const lees=()=>{try{return JSON.parse(sessionStorage.getItem(K))}catch(_){return null}}
-addEventListener('click',(e)=>{const a=e.target.closest&&e.target.closest('a[data-schuif]')
+// The tab bar of a lesson works like the navigation on cashil.dev: a sunflower pill slides to
+// the tab you pick, 560ms per tab on cubic-bezier(0.32, 0.72, 0, 1) (see .pil in site.css),
+// and the part changes in place, with its own URL and title. Back and forward work too.
+// Nothing moves on first load. With reduced motion the pill jumps.
+const TABS = `(()=>{
+const kies=(nav,deel,url,push)=>{const tabs=[...nav.querySelectorAll('a[data-deel]')];const k=tabs.findIndex((a)=>a.dataset.deel===deel);if(k<0)return false
+const van=nav.dataset.pos!==undefined?+nav.dataset.pos:+nav.style.getPropertyValue('--at')
+nav.style.setProperty('--move-time',Math.round(220+340*Math.min(1,Math.abs(k-van)))+'ms')
+nav.style.setProperty('--pos',k);nav.dataset.pos=k
+tabs.forEach((a,j)=>{if(j===k)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})
+document.querySelectorAll('.deel[data-deel]').forEach((d)=>{d.hidden=d.dataset.deel!==deel})
+document.title=tabs[k].dataset.titel;document.body.className=deel
+if(push)history.pushState({deel},'',url);return true}
+addEventListener('click',(e)=>{const a=e.target.closest&&e.target.closest('.tabs a[data-deel]')
 if(!a||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return
-sessionStorage.setItem(K,JSON.stringify({r:a.dataset.schuif,s:a.dataset.soort,u:a.href,y:document.querySelector('main').getBoundingClientRect().top}))})
-const zet=(t,v)=>{t.types.add(v.r);t.types.add(v.s)}
-addEventListener('pageswap',(e)=>{const t=e.viewTransition;if(!t)return;const v=lees()
-if(!v||!t.types||!e.activation||e.activation.entry.url!==v.u||matchMedia('(prefers-reduced-motion: reduce)').matches){sessionStorage.removeItem(K);t.skipTransition();return}
-zet(t,v)})
-addEventListener('pagereveal',(e)=>{const t=e.viewTransition;if(!t)return;const v=lees();sessionStorage.removeItem(K)
-if(!v||!t.types||v.u!==location.href){t.skipTransition();return}
-zet(t,v);document.documentElement.style.setProperty('--oud-y',(v.y-document.querySelector('main').getBoundingClientRect().top)+'px')
-t.finished.finally(()=>document.documentElement.style.removeProperty('--oud-y'))})})()`
+if(a.getAttribute('aria-current')==='page'){e.preventDefault();return}
+if(kies(a.closest('.tabs'),a.dataset.deel,a.href,true))e.preventDefault()})
+addEventListener('popstate',()=>{const nav=document.querySelector('.tabs');if(!nav)return
+const a=[...nav.querySelectorAll('a[data-deel]')].find((x)=>new URL(x.href).pathname===location.pathname);if(a)kies(nav,a.dataset.deel,a.href,false)})
+})()`
+
+// Casper's portfolio, in Dutch (cashil.dev reads ?lang=nl).
+const PORTFOLIO = 'https://cashil.dev/?lang=nl'
 
 function pagina({ titel, inhoud, klasse = '', beschrijving = '' }) {
   return `<!doctype html>
@@ -252,15 +256,15 @@ function pagina({ titel, inhoud, klasse = '', beschrijving = '' }) {
 <title>${esc(titel)}</title>
 ${beschrijving ? `<meta name="description" content="${esc(beschrijving)}">\n` : ''}<link rel="preload" href="/fonts/bricolage-grotesque-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/site.css?v=${CSS_VERSIE}">
-<script>${SCHUIF}</script>
+<script>${TABS}</script>
 </head>
 <body class="${klasse}">
-<header class="kop"><a class="merk" href="/">Informatica</a><a class="thuis" href="https://cashil.dev">cashil.dev</a></header>
+<header class="kop"><a class="merk" href="/">Informatica</a><a class="thuis" href="${PORTFOLIO}" hreflang="nl">Portfolio</a></header>
 <main>
 ${inhoud}
 </main>
 <footer class="voet">
-<p>Lessen van <a href="https://cashil.dev">Casper Hildebrand</a>. ${licentieZin}</p>
+<p>Lessen van <a href="${PORTFOLIO}" hreflang="nl">Casper Hildebrand</a>. ${licentieZin}</p>
 </footer>
 </body>
 </html>
@@ -302,38 +306,45 @@ function lesPaginas(les) {
   const heeftWerkblad = delen.some(([s]) => s === 'werkblad')
   if (heeftWerkblad) pdfs.push(code)
 
-  for (const [sleutel, label, bestand, sitePad] of delen) {
+  const titelVan = (label) => `${code} ${i.titel}: ${label.toLowerCase()} | ${config.titel}`
+  // Every page of a lesson holds all its parts; the tab bar switches between them in place, so
+  // the pill can slide as on cashil.dev. Without JavaScript the tabs are plain links.
+  const delenHtml = delen.map(([sleutel, , bestand]) => {
     const tekst = readFileSync(join(map, bestand), 'utf8')
     const n = telNakijken(tekst, code)
-    const hier = delen.findIndex(([s]) => s === sleutel)
-    const tabs = delen.map(([s, l, , p], k) => (s === sleutel
-      ? `<span aria-current="page">${l}<i class="pil" aria-hidden="true"></i></span>`
-      : `<a href="${p}" data-schuif="${k < hier ? 'terug' : 'vooruit'}" data-soort="tab">${l}</a>`)).join('')
     const melding = n && config.nakijken === 'markeer'
       ? `<p class="melding">Op deze pagina ${n === 1 ? 'staat één bewering' : `staan ${n} beweringen`} die nog niet met een bron ${n === 1 ? 'is' : 'zijn'} gecontroleerd. Ze zijn <span class="nakijken">gemarkeerd</span>.</p>` : ''
     const bestanden = sleutel === 'lesplan' && extra.length
       ? `<section class="bestanden"><h2>Bestanden bij deze les</h2><ul class="lijst">${extra.map((f) => `<li><a href="/les/${code}/${encodeURI(f)}" download><span class="naam">${esc(f)}</span></a></li>`).join('')}</ul></section>` : ''
-    const buur = (c, pijl) => (c ? `<a href="/les/${c}/" data-schuif="${pijl === '←' ? 'terug' : 'vooruit'}" data-soort="les">${pijl === '←' ? '← ' : ''}<span class="code">${esc(c)}</span> ${esc(info.get(c).titel)}${pijl === '→' ? ' →' : ''}</a>` : '<span></span>')
+    return [sleutel, `${melding}
+<article class="tekst">
+${render(tekst, join(map, bestand), code)}
+</article>
+${bestanden}`]
+  })
+  const buur = (c, pijl) => (c ? `<a href="/les/${c}/">${pijl === '←' ? '← ' : ''}<span class="code">${esc(c)}</span> ${esc(info.get(c).titel)}${pijl === '→' ? ' →' : ''}</a>` : '<span></span>')
+
+  delen.forEach(([sleutel, label, , sitePad], hier) => {
+    const tabs = delen.map(([s, l, , p]) => `<a href="${p}" data-deel="${s}" data-titel="${esc(titelVan(l))}"${s === sleutel ? ' aria-current="page"' : ''}>${l}</a>`).join('')
+    const labels = delen.map(([, l]) => `<span>${l}</span>`).join('')
     const inhoud = `<section class="paneel les">
 <p class="pad"><a href="/domein/${i.domein.slug}/">${esc(i.domein.letter)} ${esc(i.domein.naam)}</a> <span aria-hidden="true">/</span> ${esc(i.unit.code)} ${esc(i.unit.naam)}</p>
 <h1><span class="code">${esc(code)}</span> ${esc(i.titel)}</h1>
 <p class="feiten">${esc(niveauTekst(i.niveau.split(' ')[0]))}, 50 minuten</p>
 <div class="acties"><a class="knop vol" href="/dia/${code}/">Dia's openen</a>${heeftWerkblad ? `<a class="knop rand" href="${werkbladPdf(code)}" download>Werkblad als pdf</a>` : ''}</div>
 </section>
-<nav class="tabs" aria-label="Onderdelen van de les">${tabs}</nav>
-${melding}
-<article class="tekst">
-${render(tekst, join(map, bestand), code)}
-</article>
-${bestanden}
+<nav class="tabs" aria-label="Onderdelen van de les" style="--count:${delen.length};--at:${hier}"><div class="tabs-rij">${tabs}</div><div class="pil" aria-hidden="true"><div class="pil-labels">${labels}</div></div></nav>
+${delenHtml.map(([s, html]) => `<div class="deel" data-deel="${s}"${s === sleutel ? '' : ' hidden'}>
+${html}
+</div>`).join('\n')}
 <nav class="buren">${buur(vorige, '←')}${buur(volgende, '→')}</nav>`
     schrijf(sitePad, pagina({
-      titel: `${code} ${i.titel}: ${label.toLowerCase()} | ${config.titel}`,
+      titel: titelVan(label),
       beschrijving: `${label} bij les ${code} ${i.titel}, informatica ${niveauTekst(i.niveau.split(' ')[0])}.`,
       klasse: sleutel,
       inhoud,
     }))
-  }
+  })
 }
 
 // ---------- home, domains, lesmodel and bronnen ----------

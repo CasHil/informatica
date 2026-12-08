@@ -5,7 +5,6 @@ addons:
 title: "O2.4 Twee versies vergelijken"
 info: Informatica vwo, keuzethema O Usability, subdomein O2 Gebruikersonderzoek.
 layout: cover
-transition: slide-left
 ---
 
 # Is B echt beter?

@@ -5,7 +5,6 @@ addons:
 title: "Q2.1 Van wie is het? Auteursrecht en licenties"
 info: Informatica havo/vwo, keuzethema Q Maatschappelijke en individuele invloed van informatica, subdomein Q2 Juridische aspecten.
 layout: cover
-transition: slide-left
 ---
 
 # Van wie is het?

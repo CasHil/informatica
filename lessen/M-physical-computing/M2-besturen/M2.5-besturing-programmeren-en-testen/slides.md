@@ -5,7 +5,6 @@ addons:
 title: "M2.5 Practicum: de besturing programmeren en testen"
 info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M2 Besturen.
 layout: cover
-transition: slide-left
 ---
 
 # De besturing programmeren

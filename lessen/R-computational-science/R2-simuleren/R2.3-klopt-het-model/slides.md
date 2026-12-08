@@ -5,7 +5,6 @@ addons:
 title: "R2.3 Klopt het model? Vergelijken met metingen"
 info: Informatica havo/vwo, keuzethema R Computational science, subdomein R2 Simuleren.
 layout: cover
-transition: slide-left
 ---
 
 # Klopt het model?

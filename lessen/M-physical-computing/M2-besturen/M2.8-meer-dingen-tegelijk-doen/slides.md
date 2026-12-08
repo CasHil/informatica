@@ -5,7 +5,6 @@ addons:
 title: "M2.8 Meer dingen tegelijk doen"
 info: Informatica vwo, keuzethema M Physical computing, subdomein M2 Ontwikkeling.
 layout: cover
-transition: slide-left
 ---
 
 # Meer dingen tegelijk doen

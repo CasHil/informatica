@@ -5,7 +5,6 @@ addons:
 title: "R1.4 Toeval in een model"
 info: Informatica havo/vwo, keuzethema R Computational science, subdomein R1 Modelleren.
 layout: cover
-transition: slide-left
 ---
 
 # Toeval in een model
