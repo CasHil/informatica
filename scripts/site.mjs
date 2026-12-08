@@ -343,8 +343,10 @@ function domeinRij(d) {
 }
 
 function voorpagina() {
-  // Casper wants the domains alphabetical by letter (8 December 2026), not in teaching order.
-  const groep = (g) => domeinen.filter((d) => d.groep === g).sort((a, b) => a.letter.localeCompare(b.letter, 'nl'))
+  // Casper wants the domains alphabetical by letter (8 December 2026), not in teaching order,
+  // except Start (S), which stays first.
+  const eerst = (d) => (d.letter === 'S' && d.groep === 'kern' ? 0 : 1)
+  const groep = (g) => domeinen.filter((d) => d.groep === g).sort((a, b) => eerst(a) - eerst(b) || a.letter.localeCompare(b.letter, 'nl'))
   const kern = groep('kern')
   const g1 = groep('keuze1')
   const g2 = groep('keuze2')
