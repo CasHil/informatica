@@ -24,7 +24,7 @@ withDefaults(defineProps<{ stappen: Stap[]; nu?: number }>(), { nu: 0 })
 </template>
 
 <style>
-.mp { display: grid; gap: 0; margin-top: 30px; }
+.mp { display: grid; gap: 0; margin-top: 12px; }
 .mp-stap { padding-right: 18px; color: var(--c-moss); }
 .mp-stap.is-nu { color: var(--c-forest); }
 .mp-nr { font-size: 20px; font-weight: 700; }
@@ -33,6 +33,6 @@ withDefaults(defineProps<{ stappen: Stap[]; nu?: number }>(), { nu: 0 })
 .mp-stap.is-geweest .mp-lijn, .mp-stap.is-geweest .mp-punt { background: var(--c-moss); }
 .mp-stap.is-nu .mp-lijn { background: var(--c-forest); }
 .mp-stap.is-nu .mp-punt { background: var(--c-sunflower); box-shadow: 0 0 0 3px var(--c-forest); }
-.mp-titel { font-size: 26px; font-weight: 700; line-height: 1.15; margin-bottom: 8px; }
-.mp-info { font-size: 20px; line-height: 1.3; }
+.mp-titel { font-size: 24px; font-weight: 700; line-height: 1.15; margin-bottom: 6px; }
+.mp-info { font-size: 18px; line-height: 1.3; }
 </style>

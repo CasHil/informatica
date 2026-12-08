@@ -53,6 +53,8 @@ const stap = computed(() =>
   Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), props.stappen.length))
 
 const regels = computed(() => props.code.replace(/\n$/, '').split('\n'))
+/** Langste coderegel: bepaalt (met de breedte van het paneel) hoe groot de code mag zijn. */
+const langste = computed(() => Math.max(1, ...regels.value.map((r) => r.length)))
 const huidig = computed(() => (stap.value ? props.stappen[stap.value - 1] : undefined))
 
 /** Alle variabelen die ooit voorkomen, in volgorde van eerste gebruik: vakjes verspringen niet. */
@@ -113,7 +115,7 @@ function toon(w: string | number | boolean | null | undefined) {
 
 <template>
   <div class="cs" :class="{ 'is-smal': zonderGeheugen }">
-    <div class="cs-code">
+    <div class="cs-code" :style="{ '--n': langste }">
       <div
         v-for="(r, i) in regels"
         :key="i"
@@ -166,10 +168,13 @@ function toon(w: string | number | boolean | null | undefined) {
   gap: 14px 32px;
   margin-top: 2px;
   align-items: start;
+  container-type: inline-size;
 }
+/* Past de langste regel niet op 19px in het paneel, dan wordt de code iets kleiner (minimaal 14px). */
 .cs-code {
+  --paneel: calc((100cqw - 32px) * 0.535);
   font-family: var(--f-mono);
-  font-size: 19px;
+  font-size: min(19px, max(14px, calc((var(--paneel) - 28px) / (0.62 * var(--n) + 2.2))));
   line-height: 1.5;
   background: #EDE5D0;
   border-radius: var(--r-sm);
@@ -259,4 +264,5 @@ function toon(w: string | number | boolean | null | undefined) {
   max-width: none;
 }
 .cs.is-smal { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); }
+.cs.is-smal .cs-code { --paneel: calc((100cqw - 32px) * 0.565); }
 </style>

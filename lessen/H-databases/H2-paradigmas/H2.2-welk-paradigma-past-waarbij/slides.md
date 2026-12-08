@@ -265,12 +265,23 @@ clicks: 4
 
 # Voordoen: de webwinkel
 
-<Voorspel :breed="330" :rijen="[
+<div class="h22-web">
+
+<Voorspel :breed="340" :rijen="[
   { code: 'Dezelfde vakjes?', uit: 'nee', bij: 'maat, schrijver, watt' },
   { code: 'Wat gebeurt vaakst?', uit: 'lezen', bij: 'één productpagina' },
   { code: 'Tegenspraak?', uit: 'mild', bij: 'een verkeerde kleur' },
   { code: 'Kies', uit: 'document', bij: 'eigen vakjes, één ding' },
 ]" />
+
+</div>
+
+<style>
+.h22-web :deep(.vs-rij) { grid-template-columns: var(--vs-breed) 36px 170px 1fr; }
+.h22-web :deep(.vs-code) { font-size: 28px; }
+.h22-web :deep(.vs-uit b) { font-size: 24px; }
+.h22-web :deep(.vs-bij) { font-size: 22px; }
+</style>
 
 <!--
 VOORDOEN (0:25 tot 0:29). Casus: een webwinkel met kleding (maat, kleur), boeken (schrijver) en lampen (watt). Elke productpagina toont alles van één product. Bij elke klik hoort één denkstap, en ik zeg de zinnen hardop.
@@ -287,11 +298,22 @@ clicks: 3
 
 # Welke vorm past het best?
 
-<Voorspel :breed="370" :rijen="[
+<div class="h22-vorm">
+
+<Voorspel :breed="380" :rijen="[
   { code: 'Pad met overstappen', uit: 'graaf', bij: 'lijnen volgen' },
   { code: 'Saldo en overboeking', uit: 'tabel', bij: 'tegenspraak is ernstig' },
   { code: 'Bericht met bijlagen', uit: 'document', bij: 'eigen vakjes' },
 ]" />
+
+</div>
+
+<style>
+.h22-vorm :deep(.vs-rij) { grid-template-columns: var(--vs-breed) 36px 170px 1fr; column-gap: 10px; }
+.h22-vorm :deep(.vs-code) { font-size: 28px; }
+.h22-vorm :deep(.vs-uit b) { font-size: 24px; }
+.h22-vorm :deep(.vs-bij) { font-size: 22px; }
+</style>
 
 <!--
 CONTROLE 4 (0:29 tot 0:31). Bij elke situatie schrijft iedereen T, D of G op het wisbordje en steekt dat omhoog. Daarna klik ik voor het antwoord met de reden.

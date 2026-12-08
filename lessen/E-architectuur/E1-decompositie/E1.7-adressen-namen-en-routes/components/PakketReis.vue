@@ -22,7 +22,7 @@ const knopen: Record<Knoop, { x: number; y: number; w: number; naam: string; sub
   sam: { x: 70, y: 150, w: 120, naam: 'Sam', sub: '192.0.2.10' },
   dns: { x: 70, y: 38, w: 120, naam: 'DNS', sub: 'telefoonboek' },
   r1: { x: 250, y: 150, w: 90, naam: 'R1', sub: '' },
-  r2: { x: 440, y: 78, w: 90, naam: 'R2', sub: '' },
+  r2: { x: 440, y: 78, w: 124, naam: 'R2', sub: '' },
   r4: { x: 440, y: 222, w: 90, naam: 'R4', sub: '' },
   r3: { x: 630, y: 150, w: 90, naam: 'R3', sub: '' },
   srv: { x: 770, y: 150, w: 132, naam: 'example.com', sub: '203.0.113.80' },
@@ -144,8 +144,8 @@ function uit(k: Knoop) { return b.value.kruis && k === 'r2' }
 .pr-sub { font-size: 16px; font-weight: 700; fill: var(--c-moss); }
 .pr-knoop.is-hier + .pr-naam { fill: var(--c-cream); }
 .pr-knoop.is-hier + .pr-naam + .pr-sub { fill: var(--c-sage); }
-.pr-uit { opacity: 0.55; }
-.pr-uit rect { fill: none; stroke: var(--c-moss); stroke-width: 3; stroke-dasharray: 6 5; }
+.pr-uit .pr-sub { font-size: 15px; }
+.pr-uit rect { fill: var(--c-cream); stroke: var(--c-moss); stroke-width: 3; stroke-dasharray: 6 5; }
 .pr-uit .pr-naam { fill: var(--c-moss); }
 .pr-pakket { transition: transform 0.7s cubic-bezier(0.65, 0, 0.35, 1), opacity 0.3s ease; }
 .pr-pakket.is-weg { opacity: 0; }

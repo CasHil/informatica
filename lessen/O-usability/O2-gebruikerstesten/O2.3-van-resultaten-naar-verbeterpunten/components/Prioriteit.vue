@@ -81,8 +81,8 @@ const RIJ = 46
 
 <style>
 .pr { margin-top: 6px; }
-.pr-notities { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 14px; }
-.pr-notitie { display: flex; gap: 10px; align-items: baseline; padding: 6px 10px; border-radius: var(--r-sm); background: #EDE5D0; font-size: 18px; line-height: 1.2; min-height: 44px; }
+.pr-notities { display: grid; grid-template-columns: 1fr 1fr; gap: 5px 14px; }
+.pr-notitie { display: flex; gap: 10px; align-items: baseline; padding: 5px 10px; border-radius: var(--r-sm); background: #EDE5D0; font-size: 18px; line-height: 1.2; min-height: 40px; }
 .pr-notitie b { color: var(--c-forest); min-width: 1.4em; }
 .pr-matrix { position: relative; width: 846px; }
 .pr-kop, .pr-rij { position: absolute; left: 0; right: 0; display: grid; grid-template-columns: 34px 296px repeat(5, 54px) 84px 62px 62px; align-items: center; }

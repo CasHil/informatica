@@ -105,6 +105,6 @@ const bit = (b: boolean) => (b ? '1' : '0')
 .ft th.is-laatste, .ft td.is-laatste { border-right: 3px solid var(--c-forest); }
 .ft tr.is-mark td { background: var(--c-sunflower); color: var(--c-ink); }
 .ft td.ft-uit { transition: background-color 0.3s ease; }
-.ft-legenda { display: flex; flex-wrap: wrap; gap: 6px 26px; font-size: 20px; color: var(--c-ink); margin-bottom: 6px; }
+.ft-legenda { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 18px; color: var(--c-ink); margin-bottom: 6px; }
 .ft-legenda b { color: var(--c-forest); margin-right: 6px; }
 </style>

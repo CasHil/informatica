@@ -195,7 +195,7 @@ De klas zegt waar de 1 komt (links van het getal) voordat ik de volgende slide l
 clicks: 8
 ---
 
-# Dezelfde machine voor 111: de kop loopt voorbij het getal
+# Voor 111 loopt de kop voorbij het getal
 
 <script setup>
 const regels = ['q0 0 0 → q0', 'q0 1 1 → q0', 'q0 _ _ ← q1', 'q1 1 0 ← q1', 'q1 0 1 ← stop', 'q1 _ 1 ← stop']

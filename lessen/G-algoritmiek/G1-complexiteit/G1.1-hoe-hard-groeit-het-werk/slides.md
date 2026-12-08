@@ -55,7 +55,7 @@ layout: statement
 
 # Hoeveel handdrukken? Hoeveel teams?
 
-n spelers. Iedereen schudt iedereen de hand. Een team is een groepje van 0 tot en met n spelers.
+Stel dat er n spelers zijn. Iedereen schudt iedereen de hand. Een team is een groepje van 0 tot en met n spelers.
 
 <!--
 ONTDEKKEN (0:03 tot 0:06). Tweetallen, 3 minuten. Opdracht: "Neem n = 3: Sam, Noor en Daan. Tel de handdrukken. Schrijf alle teams op, ook het lege team en het team met allemaal." Daarna n = 4.

@@ -211,7 +211,7 @@ def bestel():
 ]
 </script>
 
-<Vangnet :standen="standenO" :maat="14" kolommen="minmax(0, 1.4fr) minmax(0, 1fr)" />
+<Vangnet :standen="standenO" :maat="12" kolommen="minmax(0, 1.4fr) minmax(0, 1fr)" />
 
 <!--
 VOORDOEN, hardop denken (0:08 tot 0:11). Eén idee: opruimen is herschrijven (D2.5) en dezelfde vijf vragen (D1.20). Wat er niet bij komt: geen nieuwe soorten opruimen.

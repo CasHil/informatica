@@ -117,9 +117,10 @@ const controle20 = computed(() => props.spoor === 'rugzak' && k.value >= 3)
 
 <style>
 .mv { margin-top: 4px; }
-.slidev-layout table.mv-tabel { margin-top: 0; font-size: 24px; }
-.mv-tabel th { color: var(--c-moss); font-size: 18px; font-weight: 700; }
-.mv-tabel td { padding-top: 3px; padding-bottom: 3px; }
+.slidev-layout table.mv-tabel { margin-top: 0; font-size: 21px; }
+.mv-tabel td, .mv-tabel th { white-space: nowrap; }
+.mv-tabel th { color: var(--c-moss); font-size: 16px; font-weight: 700; }
+.mv-tabel td { padding-top: 2px; padding-bottom: 2px; }
 .mv-gemeten td { color: var(--c-ink); font-weight: 700; }
 .mv-voorspeld td { color: var(--c-moss); }
 .mv-voorspeld td:nth-child(3) { font-weight: 900; color: var(--c-forest); }
@@ -127,7 +128,7 @@ const controle20 = computed(() => props.spoor === 'rugzak' && k.value >= 3)
 .mv-vraag td:nth-child(3) { font-size: 30px; font-weight: 900; color: var(--c-forest); }
 .mv-stap { font-weight: 900; color: var(--c-forest); }
 .mv-doorgestreept { text-decoration: line-through; text-decoration-color: var(--c-moss); }
-.mv-meting { font-weight: 900; color: var(--c-ink); background: var(--c-sunflower); border-radius: 4px; padding: 0 8px; margin-left: 8px; }
+.mv-meting { font-weight: 900; color: var(--c-ink); background: var(--c-sunflower); border-radius: 4px; padding: 0 6px; margin-left: 4px; }
 .mv-tabel tr.is-grens td { box-shadow: inset 0 -3px 0 var(--c-sunflower); }
 .slidev-layout p.mv-zin { font-size: 22px; color: var(--c-ink); margin-top: 4px; }
 </style>

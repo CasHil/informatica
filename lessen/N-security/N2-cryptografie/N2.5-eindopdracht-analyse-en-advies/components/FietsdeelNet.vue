@@ -32,7 +32,7 @@ const klasse = (s: number) => (s >= 6 ? 'hoog' : s >= 3 ? 'midden' : 'laag')
     <div class="fd-plaat">
       <div class="fd-doos" style="left: 0; top: 70px">Telefoon</div>
       <div class="fd-doos" style="left: 150px; top: 150px">Server</div>
-      <div class="fd-doos" style="left: 320px; top: 70px">Beheerportaal</div>
+      <div class="fd-doos" style="left: 308px; top: 70px; width: 132px">Beheerportaal</div>
       <div class="fd-doos" style="left: 150px; top: 230px">Back-up</div>
       <div class="fd-lijn" style="left: 90px; top: 98px; width: 70px; transform: rotate(35deg)" />
       <div class="fd-lijn" style="left: 270px; top: 168px; width: 80px; transform: rotate(-35deg)" />

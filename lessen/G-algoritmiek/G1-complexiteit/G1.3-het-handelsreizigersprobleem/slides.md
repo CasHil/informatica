@@ -11,6 +11,10 @@ layout: cover
 
 Een rondreis langs alle steden
 
+<style>
+.cover h1 { font-size: 58px !important; }
+</style>
+
 <!--
 Les G1.3. Vorige les: G1.2 Algoritmen vergelijken op groei. Volgende les: G1.4 Meer moeilijke problemen: rugzak, roosters, kleuren.
 Klaarleggen: wisbordjes en stiften, werkblad G1.3 (één per leerling, met de afstandentabel), exit-tickets, rekenmachines.

@@ -161,12 +161,16 @@ clicks: 1
 
 # Alle verschillen tellen op tot 0
 
-<div style="display: flex; gap: 20px; align-items: flex-start">
+<div class="i22-vlak" style="display: flex; gap: 20px; align-items: flex-start">
 <LijnPassen :a0="0" :b0="5.875" vast />
 <div style="font-size: 24px; max-width: 360px">Een vlakke lijn. Is dit een goede lijn?</div>
 </div>
 
 <Keuze :opties="['Ja, de som is 0', 'Nee, plus en min heffen elkaar op', 'Ja, hij ligt in het midden', 'Nee, een lijn moet schuin']" :goed="1" />
+
+<style>
+.i22-vlak :deep(.lp-plot) { width: 300px !important; }
+</style>
 
 <!--
 CONTROLE 2 (0:22 tot 0:23). Waarom kwadrateren we? Ik vraag eerst: "Als ik de verschillen gewoon optel, krijg ik hier 0. Is dit een goede lijn?"

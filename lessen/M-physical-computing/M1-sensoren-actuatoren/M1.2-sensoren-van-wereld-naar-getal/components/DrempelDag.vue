@@ -39,10 +39,10 @@ const yVan = (v: number) => hoog - (v / max) * hoog
           :fill="metDrempel && aan[i] ? 'var(--c-sunflower)' : 'var(--c-forest)'"
         />
         <text v-if="i % 3 === 0" :x="i * stap + stap / 2" :y="hoog + 24" text-anchor="middle" class="dd-as">{{ i }}u</text>
-        <text :x="i * stap + stap / 2" :y="yVan(v) - 4" text-anchor="middle" class="dd-getal">{{ v }}</text>
       </g>
       <line v-if="metDrempel" x1="0" :x2="breed" :y1="yVan(drempel)" :y2="yVan(drempel)"
             stroke="var(--c-moss)" stroke-width="3" stroke-dasharray="10 6" />
+      <text v-for="(v, i) in dag" :key="'g' + i" :x="i * stap + stap / 2" :y="yVan(v) - 4" text-anchor="middle" class="dd-getal">{{ v }}</text>
     </svg>
     <div v-if="metDrempel" class="dd-regel">
       <label class="dd-schuif">
@@ -58,7 +58,7 @@ const yVan = (v: number) => hoog - (v / max) * hoog
 .dd { margin-top: 4px; }
 .dd svg { display: block; }
 .dd-as { font-family: var(--f-sans); font-size: 16px; fill: var(--c-moss); font-weight: 700; }
-.dd-getal { font-family: var(--f-sans); font-size: 13px; fill: var(--c-ink); font-weight: 700; }
+.dd-getal { font-family: var(--f-sans); font-size: 13px; fill: var(--c-ink); font-weight: 700; paint-order: stroke; stroke: var(--c-cream); stroke-width: 5px; stroke-linejoin: round; }
 .dd-regel { display: flex; align-items: center; gap: 40px; margin-top: 4px; }
 .dd-schuif { display: flex; align-items: center; gap: 14px; font-size: 22px; }
 .dd-schuif input { width: 300px; accent-color: var(--c-forest); }

@@ -189,12 +189,23 @@ clicks: 4
 
 "Als het regent, neem ik een paraplu mee."
 
+<div class="g31-belofte">
+
 <Voorspel :breed="420" :rijen="[
   { code: 'regen, wel paraplu', uit: 'gehouden', bij: 'precies wat ik beloofde' },
   { code: 'regen, geen paraplu', uit: 'gebroken', bij: 'de enige gebroken belofte' },
   { code: 'droog, wel paraplu', uit: 'gehouden', bij: 'daar beloofde ik niets' },
   { code: 'droog, geen paraplu', uit: 'gehouden', bij: 'daar beloofde ik niets' },
 ]" />
+
+</div>
+
+<style>
+.g31-belofte :deep(.vs-rij) { grid-template-columns: var(--vs-breed) 36px 170px 1fr; }
+.g31-belofte :deep(.vs-uit b) { font-size: 24px; }
+.g31-belofte :deep(.vs-bij) { font-size: 21px; }
+.g31-belofte .vs { gap: 12px; }
+</style>
 
 <!--
 UITLEG stap 2 (0:18 tot 0:21). Eén nieuw idee: als-dan. Per rij schrijft iedereen eerst "gehouden" of "gebroken" op het wisbordje, daarna klik ik.

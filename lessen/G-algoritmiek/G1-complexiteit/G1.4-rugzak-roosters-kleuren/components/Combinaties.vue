@@ -67,8 +67,8 @@ const rijen = computed(() => props.ns.slice(0, aantalRijen.value).map(n => {
 </template>
 
 <style>
-.slidev-layout table.comb { font-size: 26px; margin-top: 10px; }
-.comb td, .comb th { padding-right: 44px; font-variant-numeric: tabular-nums; }
+.slidev-layout table.comb { font-size: 23px; margin-top: 0; }
+.comb td, .comb th { padding: 5px 44px 5px 0; font-variant-numeric: tabular-nums; }
 .comb tr.is-nu td { font-weight: 900; color: var(--c-forest); }
 .comb tr.is-nu td:nth-child(2) { background: var(--c-sunflower); color: var(--c-ink); border-radius: var(--r-sm); padding-left: 8px; }
 </style>

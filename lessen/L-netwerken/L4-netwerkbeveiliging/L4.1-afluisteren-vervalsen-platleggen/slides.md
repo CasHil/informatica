@@ -88,7 +88,7 @@ layout: statement
 build: words
 ---
 
-# Wie onderweg zit, kan <Marker>lezen, veranderen en tegenhouden</Marker>
+# Wie onderweg zit, kan <Marker>lezen</Marker>, <Marker>veranderen</Marker> en <Marker>tegenhouden</Marker>
 
 <!--
 ONTDEKKEN (0:10 tot 0:11). De ontdekking in één zin, door de klas zelf gevonden. Een pakketje is niet van jou terwijl het onderweg is.

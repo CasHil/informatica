@@ -169,6 +169,7 @@ const grootte = computed(() => ({ w: W.value, h: H.value }))
 .is-klik { cursor: pointer; }
 .sk-lamp { fill: var(--c-forest-deep); stroke: var(--c-moss); stroke-width: 3; transition: fill 0.2s ease; }
 .sk-lamp.is-aan { fill: var(--c-sunflower); stroke: var(--c-forest); }
-.sk-lampwaarde { font-size: 22px; font-weight: 700; text-anchor: middle; fill: var(--c-ink); font-family: var(--f-sans); }
+.sk-lampwaarde { font-size: 22px; font-weight: 700; text-anchor: middle; fill: var(--c-sage); font-family: var(--f-sans); }
+.sk-lamp.is-aan + .sk-lampwaarde { fill: var(--c-ink); }
 .sk-zeg { font-size: 24px; color: var(--c-ink); margin-top: 6px; min-height: 36px; }
 </style>

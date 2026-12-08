@@ -89,13 +89,13 @@ const breedteW = computed(() => `${Math.min(100, (nu.value.w / apparaat.value.wa
 .ck-groep .les-knop { font-size: 18px; padding: 5px 12px; }
 .ck-rechts { flex: 1; display: flex; flex-direction: column; gap: 8px; }
 .ck-balk i { font-style: normal; font-size: 18px; color: var(--c-moss); font-weight: 700; display: block; }
-.ck-balk { display: grid; grid-template-columns: 1fr 70px; align-items: center; gap: 0 10px; }
+.ck-balk { display: grid; grid-template-columns: 1fr 110px; align-items: center; gap: 0 10px; }
 .ck-balk i { grid-column: 1 / 3; }
 .ck-baan { height: 26px; background: var(--c-sage); border-radius: var(--r-sm); overflow: hidden; }
 .ck-vul { height: 100%; transition: width 0.4s ease; background: var(--c-forest); }
 .ck-vul.ck-ok { background: var(--c-moss); }
 .ck-vul.ck-heet { background: var(--c-sunflower); }
-.ck-balk b { font-size: 22px; }
+.ck-balk b { font-size: 22px; white-space: nowrap; }
 .slidev-layout p.ck-uitslag { font-size: 22px; margin: 2px 0; }
 .slidev-layout p.ck-uitslag.is-heet { background: var(--c-sunflower); border-radius: var(--r-sm); padding: 2px 8px; }
 .ck-tabel { font-size: 20px !important; margin-top: 4px !important; }

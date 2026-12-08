@@ -306,11 +306,22 @@ clicks: 3
 
 # Welke vorm past het best?
 
-<Voorspel :breed="480" :rijen="[
+<div class="h21-vorm">
+
+<Voorspel :breed="430" :rijen="[
   { code: 'Boeken boven 300 pagina\'s', uit: 'tabel', bij: 'veel gelijke rijen' },
   { code: 'Alles over één boek', uit: 'document', bij: 'alles bij elkaar' },
   { code: 'Wie kent wie via via?', uit: 'graaf', bij: 'lijnen volgen' },
 ]" />
+
+</div>
+
+<style>
+.h21-vorm :deep(.vs-rij) { grid-template-columns: var(--vs-breed) 36px 170px 1fr; }
+.h21-vorm :deep(.vs-code) { font-size: 28px; }
+.h21-vorm :deep(.vs-uit b) { font-size: 24px; }
+.h21-vorm :deep(.vs-bij) { font-size: 22px; }
+</style>
 
 <!--
 CONTROLE 4 (0:32 tot 0:34). Bij elke vraag schrijft iedereen T, D of G op het bordje en steekt dat omhoog. Daarna klik ik voor het antwoord.

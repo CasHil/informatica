@@ -41,7 +41,7 @@ Tweede vraag mondeling, uit B1.2: "Je zoekt met lineair zoeken in 1000 getallen.
 
 Begin en eindig in A. Bezoek elke stad één keer. Je hebt twee minuten.
 
-<Kaart :breedte="540" />
+<Kaart :breedte="460" />
 
 <!--
 ONTDEKKEN (0:03 tot 0:07). Op het werkblad staan de kaart (opdracht 1) en de afstandstabel. Tweetallen of alleen.

@@ -86,8 +86,8 @@ const fmt2 = (x: number) => x.toFixed(2).replace('.', ',')
 .afk-punt { fill: var(--c-forest); }
 .afk-model { fill: none; stroke: var(--c-sunflower); stroke-width: 4; opacity: 0; transition: opacity 0.4s ease; }
 .afk-model.is-aan { opacity: 1; }
-.slidev-layout table.afk-tabel { font-size: 22px; margin-top: 6px; font-variant-numeric: tabular-nums; }
-.afk-tabel th, .afk-tabel td { padding-right: 16px; transition: opacity 0.35s ease; }
+.slidev-layout table.afk-tabel { font-size: 20px; margin-top: 6px; font-variant-numeric: tabular-nums; }
+.afk-tabel th, .afk-tabel td { white-space: nowrap; padding-right: 12px; transition: opacity 0.35s ease; }
 .afk-tabel .is-uit { opacity: 0; }
 .afk-tabel td.is-sleutel { font-weight: 800; color: var(--c-forest); }
 @media (prefers-reduced-motion: reduce) { .afk-model, .afk-tabel th, .afk-tabel td { transition: none; } }

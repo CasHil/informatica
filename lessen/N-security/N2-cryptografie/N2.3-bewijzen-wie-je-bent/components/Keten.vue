@@ -49,8 +49,8 @@ const zinnen = [
 
 <style>
 .kt { display: grid; grid-template-columns: 560px 1fr; gap: 24px; align-items: center; width: 880px; margin-top: 4px; }
-.kt-keten { display: flex; flex-direction: column; gap: 6px; }
-.kt-doos { display: flex; flex-direction: column; padding: 8px 14px; border-radius: var(--r-sm); box-shadow: inset 0 0 0 2px var(--c-sage); transition: opacity 0.4s ease; }
+.kt-keten { display: flex; flex-direction: column; gap: 2px; }
+.kt-doos { display: flex; flex-direction: column; padding: 4px 14px; border-radius: var(--r-sm); box-shadow: inset 0 0 0 2px var(--c-sage); transition: opacity 0.4s ease; }
 .kt-doos.is-uit, .kt-pijl.is-uit { opacity: 0; }
 .kt-doos.is-root { background: var(--c-forest); color: var(--c-cream); box-shadow: none; }
 .kt-doos.is-root .kt-soort { color: var(--c-sage); }
@@ -64,5 +64,5 @@ const zinnen = [
 .kt-uitkomst.is-uit { opacity: 0; }
 .kt-uitkomst.is-goed { background: var(--c-sage); }
 .kt-uitkomst.is-fout { background: var(--c-sunflower); }
-.slidev-layout p.kt-zin { font-size: var(--t-body); min-height: 2.6em; max-width: 848px; margin-top: 8px; }
+.slidev-layout p.kt-zin { font-size: 20px; line-height: 1.3; min-height: 2.6em; max-width: 848px; margin-top: 4px; }
 </style>

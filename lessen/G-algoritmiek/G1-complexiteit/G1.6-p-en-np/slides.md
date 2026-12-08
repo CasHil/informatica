@@ -20,7 +20,7 @@ Klaarleggen: wisbordjes en stiften, werkblad G1.6, exit-tickets, papier voor de 
 clicks: 1
 ---
 
-# Een algoritme doet 2^n stappen. Hoeveel bij n = 30?
+# Een algoritme doet 2ⁿ stappen. Hoeveel bij n = 30?
 
 Schrijf de letter op je wisbordje.
 
@@ -80,7 +80,7 @@ ONTDEKKEN (0:08 tot 0:10). Links staat wat controleren kost: elk getal één kee
 De klas let op het getal in de kolom alles proberen, tegenover controleren; een leerling verklaart waarom dat zo veel groter is.
 Ik vraag eerst: "Elk getal zit er wel of niet in. Hoeveel groepen zijn er bij 12 getallen?" Ze rekenen met wat ze net deden (2^30).
 Klik 1: 4096. Klik 2: 20 getallen geven ruim een miljoen. Klik 3: 30 getallen, ruim een miljard.
-Ik zeg: "Controleren groeit met n. Alles proberen groeit met 2^n." Eén voorstel nakijken is dus altijd klein werk.
+Ik zeg: "Controleren groeit met n. Alles proberen groeit met 2ⁿ." Eén voorstel nakijken is dus altijd klein werk.
 Ik bedien de klikken zelf; het beeld hangt af van het kliknummer.
 -->
 

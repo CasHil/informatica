@@ -191,7 +191,7 @@ toon_percentages(spelers)`,
 
 # Eerst het geraamte, dan één functie echt maken
 
-<Vangnet :standen="standen" :maat="15" kolommen="minmax(0, 2.3fr) minmax(0, 1fr)" />
+<Vangnet :standen="standen" :maat="14" kolommen="minmax(0, 2.3fr) minmax(0, 1fr)" />
 
 <!--
 UITLEG stap 1 en VOORDOEN (0:07 tot 0:11). Vóór elke klik voorspelt de klas wat er verandert. Ze letten op welke test groen wordt en wat het scherm laat zien. Bij klik 3 legt een leerling uit waarom de kern pas nu klaar is. Ik loop de code regel voor regel na en zeg de waarden hardop.

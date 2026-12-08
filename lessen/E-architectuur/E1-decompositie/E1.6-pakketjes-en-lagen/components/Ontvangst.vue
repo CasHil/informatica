@@ -46,11 +46,11 @@ const inSlot = (n: number) => (n === 3 ? stap.value >= 4 : stap.value >= 1)
 <style>
 .ov { margin-top: 14px; }
 .ov-rij { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 16px; min-height: 58px; flex-wrap: nowrap; }
-.ov-kop { width: 120px; font-size: 20px; font-weight: 900; color: var(--c-moss); }
+.ov-kop { width: 136px; flex-shrink: 0; font-size: 19px; font-weight: 900; color: var(--c-moss); }
 .ov-stuk { font-size: 20px; background: var(--c-sage); padding: 6px 12px; border-radius: var(--r-sm); transition: opacity 0.3s ease; }
 .ov-stuk.is-weg { opacity: 0.35; }
 .ov-stuk b, .ov-slot b { margin-right: 6px; }
-.ov-slot { font-size: 19px; width: 170px; min-height: 54px; padding: 6px 12px; border: 3px dashed var(--c-sage); border-radius: var(--r-sm); box-sizing: border-box; }
+.ov-slot { font-size: 19px; width: 166px; min-height: 54px; padding: 6px 12px; border: 3px dashed var(--c-sage); border-radius: var(--r-sm); box-sizing: border-box; }
 .ov-slot.is-vol { background: var(--c-sage); border-style: solid; border-color: var(--c-sage); }
 .ov-slot.is-gat { background: var(--c-sunflower); border: 3px solid var(--c-sunflower); }
 .slidev-layout .ov-tekst { font-size: 26px; font-weight: 700; margin: 6px 0; }

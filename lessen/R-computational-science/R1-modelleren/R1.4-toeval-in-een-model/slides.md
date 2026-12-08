@@ -255,10 +255,10 @@ clicks: 4
 # Als je het twee keer draait, krijg je dan hetzelfde?
 
 <Voorspel :rijen="[
-  { code: 'start 1, zonder seed', uit: '0 1 3 1' },
-  { code: 'start 2, zonder seed', uit: '2 1 2 2' },
-  { code: 'start 1, seed(7)', uit: '3 2 3 1' },
-  { code: 'start 2, seed(7)', uit: '3 2 3 1' },
+  { code: 'rit 1, zonder seed', uit: '0 1 3 1' },
+  { code: 'rit 2, zonder seed', uit: '2 1 2 2' },
+  { code: 'rit 1, seed(7)', uit: '3 2 3 1' },
+  { code: 'rit 2, seed(7)', uit: '3 2 3 1' },
 ]" :breed="360" />
 
 <!--

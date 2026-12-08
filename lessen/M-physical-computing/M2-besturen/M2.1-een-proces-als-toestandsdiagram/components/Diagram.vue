@@ -39,7 +39,7 @@ const R = 74
         <path d="M 650 152 Q 600 240 466 250" marker-end="url(#dg-pijl)" />
         <text x="612" y="228" class="dg-etiket">na 5 s</text>
         <path d="M 314 250 Q 150 250 126 166" marker-end="url(#dg-pijl)" />
-        <text x="205" y="228" class="dg-etiket">na 4 s</text>
+        <text x="210" y="284" class="dg-etiket">na 4 s</text>
       </g>
       <g v-if="k >= 4" class="dg-pijlen">
         <line x1="22" y1="34" x2="62" y2="58" marker-end="url(#dg-pijl)" />

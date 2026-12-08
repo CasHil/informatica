@@ -202,7 +202,7 @@ Minder dan 80% goed: slide 8 terug en de vraag hardop: "Waar staat de klas van S
 clicks: 8
 ---
 
-# Een lus zet de kaarten om in een dictionary
+# Een lus zet kaarten om in een dictionary
 
 <script setup>
 const code = `cijfers = {}
