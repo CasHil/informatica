@@ -9,12 +9,15 @@
   --display: "Bricolage Grotesque", "Figtree", system-ui, sans-serif;
   --sans: "Figtree", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  /* Motion, as on cashil.dev: what moves takes 560ms on one curve; colours change in 150ms. */
+  --beweeg: 560ms; --curve: cubic-bezier(0.32, 0.72, 0, 1); --zacht: cubic-bezier(0.4, 0, 0.2, 1);
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scrollbar-gutter: stable; }
 body { margin: 0; background: var(--cream); color: var(--body); font: 400 18px/1.6 var(--sans); }
 a { color: var(--indigo); text-decoration-color: var(--sunflower); text-decoration-thickness: 2px; text-underline-offset: 3px; }
-a:hover { text-decoration-thickness: 3px; }
+a { transition: color 150ms var(--zacht), text-decoration-color 150ms var(--zacht); }
+a:hover { text-decoration-color: var(--indigo); }
 strong, b, th { font-weight: 700; color: var(--indigo); }
 h1, h2, h3, h4 { font-family: var(--display); font-weight: 800; color: var(--indigo); line-height: 1.1; letter-spacing: -0.01em; }
 h1 { font-size: 36px; margin: 0; }
@@ -32,6 +35,8 @@ small { font-size: 16px; }
 .kop, main, .voet { max-width: 1040px; margin: 0 auto; padding-left: 20px; padding-right: 20px; }
 .kop { display: flex; justify-content: space-between; align-items: center; min-height: 72px; }
 .merk { font: 800 24px/1 var(--display); color: var(--indigo); text-decoration: none; }
+.thuis { transition: color 150ms var(--zacht); color: var(--body); }
+.thuis:hover { color: var(--indigo); }
 .thuis { font-weight: 600; font-size: 16px; padding: 10px 18px; border-radius: 999px; background: var(--track); text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
 main { padding-bottom: 48px; }
 .voet { border-top: 1px solid var(--rule); padding-top: 20px; padding-bottom: 48px; font-size: 16px; color: var(--muted); }
@@ -52,7 +57,10 @@ main { padding-bottom: 48px; }
 .knop { display: inline-flex; align-items: center; min-height: 48px; padding: 12px 24px; border-radius: 999px; font-weight: 700; font-size: 17px; text-decoration: none; }
 .paneel .knop.vol, .knop.vol { background: var(--sunflower); color: var(--indigo); }
 .knop.rand { border: 1px solid rgb(251 247 236 / 0.45); color: var(--cream); }
-.knop:hover { filter: brightness(1.06); }
+.knop { transition: opacity 150ms var(--zacht), background-color 150ms var(--zacht); }
+.knop:active { opacity: 0.75; }
+.paneel .knop.vol:hover, .knop.vol:hover { opacity: 0.9; }
+.knop.rand:hover { background: rgb(251 247 236 / 0.1); }
 
 .blok { margin-bottom: 48px; }
 .onder { margin: 0 0 16px; color: var(--muted); }
@@ -73,7 +81,12 @@ main { padding-bottom: 48px; }
 /* Lesson pages. */
 .tabs { display: inline-flex; gap: 4px; background: var(--track); border-radius: 999px; padding: 4px; margin: -12px 0 24px; }
 .tabs a, .tabs span { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 20px; border-radius: 999px; text-decoration: none; font-weight: 700; font-size: 16px; color: var(--indigo); }
-.tabs span { background: var(--sunflower); }
+.tabs a { color: var(--body); transition: color 150ms var(--zacht); }
+.tabs a:hover { color: var(--indigo); }
+/* The pill lies over the label and multiplies: over the track it is exactly sunflower, over the
+   label the text stays indigo. So it can slide on top of the labels without hiding them. */
+.tabs span { position: relative; }
+.pil { position: absolute; inset: 0; border-radius: 999px; background: #fec506; mix-blend-mode: multiply; pointer-events: none; }
 .melding { background: var(--track); border-radius: 16px; padding: 12px 16px; font-size: 16px; }
 .nakijken { background: rgb(242 183 5 / 0.5); color: var(--indigo); border-radius: 3px; padding: 0 0.2em; font-weight: 700; font-size: 0.9em; }
 
@@ -114,6 +127,36 @@ main { padding-bottom: 48px; }
   .lijst .code { width: 3.6em; }
   .letter { width: 44px; height: 44px; }
   .domeinen .naam { font-size: 19px; }
+}
+
+/* Page slides. The inline script in site.mjs only lets a transition run after a click on a
+   tab or on the lesson before or after, and names it: tab or les, vooruit or terug. The page in
+   <main> slides out one way while the next slides in from the other, clipped to <main> with
+   a gap of twice its padding, so one page is fully gone before the next is fully in, as on
+   cashil.dev. Between tabs the panel and the tab track stay put and only the pill moves.
+   --oud-y keeps the old page where it was on screen, also when it was scrolled. */
+@view-transition { navigation: auto; }
+main { view-transition-name: pagina; }
+html:active-view-transition-type(tab) .paneel { view-transition-name: paneel; }
+html:active-view-transition-type(tab) .tabs { view-transition-name: tabs; }
+html:active-view-transition-type(tab) .pil { view-transition-name: pil; }
+::view-transition-group(*) { animation-duration: var(--beweeg); animation-timing-function: var(--curve); }
+::view-transition-old(root), ::view-transition-new(root) { animation: none; }
+::view-transition-group(pagina) { animation: none; overflow: clip; }
+::view-transition-old(pagina), ::view-transition-new(pagina) { mix-blend-mode: normal; animation-duration: var(--beweeg); animation-timing-function: var(--curve); animation-fill-mode: both; }
+html:active-view-transition-type(vooruit)::view-transition-old(pagina) { animation-name: weg-naar-links; }
+html:active-view-transition-type(vooruit)::view-transition-new(pagina) { animation-name: in-van-rechts; }
+html:active-view-transition-type(terug)::view-transition-old(pagina) { animation-name: weg-naar-rechts; }
+html:active-view-transition-type(terug)::view-transition-new(pagina) { animation-name: in-van-links; }
+::view-transition-old(pil) { display: none; }
+::view-transition-new(pil) { animation: none; mix-blend-mode: multiply; }
+@keyframes weg-naar-links { from { transform: translate(0, var(--oud-y, 0px)); } to { transform: translate(calc(-100% - 40px), var(--oud-y, 0px)); } }
+@keyframes weg-naar-rechts { from { transform: translate(0, var(--oud-y, 0px)); } to { transform: translate(calc(100% + 40px), var(--oud-y, 0px)); } }
+@keyframes in-van-rechts { from { transform: translateX(calc(100% + 40px)); } }
+@keyframes in-van-links { from { transform: translateX(calc(-100% - 40px)); } }
+@media (prefers-reduced-motion: reduce) {
+  @view-transition { navigation: none; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
 }
 
 /* A worksheet prints as a clean A4 page: no site header, panel, tabs or footer. */

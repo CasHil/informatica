@@ -223,6 +223,26 @@ const CSS_VERSIE = createHash('sha256').update(readFileSync(join(root, 'scripts'
 const lic = config.licentie
 const licentieZin = `Gedeeld onder <a rel="license" href="${esc(lic.url)}">${esc(lic.naam)}</a>: gebruiken, aanpassen en delen mag, met naamsvermelding${/NC/.test(lic.naam) ? ', niet commercieel' : ''}${/SA/.test(lic.naam) ? ' en onder dezelfde licentie' : ''}.`
 
+// Moving between the tabs of a lesson, or to the lesson before or after it, slides the page
+// sideways and the sunflower pill along, like the pages and the pill on cashil.dev: 560ms on
+// cubic-bezier(0.32, 0.72, 0, 1). It uses cross-document view transitions, so it needs no
+// framework; browsers without them just load the page. Any other navigation, a reload and
+// reduced motion get no animation. The pageswap and pagereveal handlers must be in place
+// before the first render, so this is an inline script in <head>. The CSS is in site.css.
+const SCHUIF = `(()=>{const K='schuif'
+const lees=()=>{try{return JSON.parse(sessionStorage.getItem(K))}catch(_){return null}}
+addEventListener('click',(e)=>{const a=e.target.closest&&e.target.closest('a[data-schuif]')
+if(!a||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return
+sessionStorage.setItem(K,JSON.stringify({r:a.dataset.schuif,s:a.dataset.soort,u:a.href,y:document.querySelector('main').getBoundingClientRect().top}))})
+const zet=(t,v)=>{t.types.add(v.r);t.types.add(v.s)}
+addEventListener('pageswap',(e)=>{const t=e.viewTransition;if(!t)return;const v=lees()
+if(!v||!t.types||!e.activation||e.activation.entry.url!==v.u||matchMedia('(prefers-reduced-motion: reduce)').matches){sessionStorage.removeItem(K);t.skipTransition();return}
+zet(t,v)})
+addEventListener('pagereveal',(e)=>{const t=e.viewTransition;if(!t)return;const v=lees();sessionStorage.removeItem(K)
+if(!v||!t.types||v.u!==location.href){t.skipTransition();return}
+zet(t,v);document.documentElement.style.setProperty('--oud-y',(v.y-document.querySelector('main').getBoundingClientRect().top)+'px')
+t.finished.finally(()=>document.documentElement.style.removeProperty('--oud-y'))})})()`
+
 function pagina({ titel, inhoud, klasse = '', beschrijving = '' }) {
   return `<!doctype html>
 <html lang="nl">
@@ -232,6 +252,7 @@ function pagina({ titel, inhoud, klasse = '', beschrijving = '' }) {
 <title>${esc(titel)}</title>
 ${beschrijving ? `<meta name="description" content="${esc(beschrijving)}">\n` : ''}<link rel="preload" href="/fonts/bricolage-grotesque-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/site.css?v=${CSS_VERSIE}">
+<script>${SCHUIF}</script>
 </head>
 <body class="${klasse}">
 <header class="kop"><a class="merk" href="/">Informatica</a><a class="thuis" href="https://cashil.dev">cashil.dev</a></header>
@@ -284,13 +305,15 @@ function lesPaginas(les) {
   for (const [sleutel, label, bestand, sitePad] of delen) {
     const tekst = readFileSync(join(map, bestand), 'utf8')
     const n = telNakijken(tekst, code)
-    const tabs = delen.map(([s, l, , p]) => (s === sleutel
-      ? `<span aria-current="page">${l}</span>` : `<a href="${p}">${l}</a>`)).join('')
+    const hier = delen.findIndex(([s]) => s === sleutel)
+    const tabs = delen.map(([s, l, , p], k) => (s === sleutel
+      ? `<span aria-current="page">${l}<i class="pil" aria-hidden="true"></i></span>`
+      : `<a href="${p}" data-schuif="${k < hier ? 'terug' : 'vooruit'}" data-soort="tab">${l}</a>`)).join('')
     const melding = n && config.nakijken === 'markeer'
       ? `<p class="melding">Op deze pagina ${n === 1 ? 'staat één bewering' : `staan ${n} beweringen`} die nog niet met een bron ${n === 1 ? 'is' : 'zijn'} gecontroleerd. Ze zijn <span class="nakijken">gemarkeerd</span>.</p>` : ''
     const bestanden = sleutel === 'lesplan' && extra.length
       ? `<section class="bestanden"><h2>Bestanden bij deze les</h2><ul class="lijst">${extra.map((f) => `<li><a href="/les/${code}/${encodeURI(f)}" download><span class="naam">${esc(f)}</span></a></li>`).join('')}</ul></section>` : ''
-    const buur = (c, pijl) => (c ? `<a href="/les/${c}/">${pijl === '←' ? '← ' : ''}<span class="code">${esc(c)}</span> ${esc(info.get(c).titel)}${pijl === '→' ? ' →' : ''}</a>` : '<span></span>')
+    const buur = (c, pijl) => (c ? `<a href="/les/${c}/" data-schuif="${pijl === '←' ? 'terug' : 'vooruit'}" data-soort="les">${pijl === '←' ? '← ' : ''}<span class="code">${esc(c)}</span> ${esc(info.get(c).titel)}${pijl === '→' ? ' →' : ''}</a>` : '<span></span>')
     const inhoud = `<section class="paneel les">
 <p class="pad"><a href="/domein/${i.domein.slug}/">${esc(i.domein.letter)} ${esc(i.domein.naam)}</a> <span aria-hidden="true">/</span> ${esc(i.unit.code)} ${esc(i.unit.naam)}</p>
 <h1><span class="code">${esc(code)}</span> ${esc(i.titel)}</h1>
