@@ -34,7 +34,9 @@ Veelgemaakte fout: "Er tekent iemand, dus nee." Het gaat erom of die mens kan af
 
 Goed als: wie besliste (mens of systeem), de drie feiten, 65 punten met de grens 50 en de bezwaarroute met termijn staan erin. Veelgemaakte fout: de score noemen zonder grens, of een bezwaarroute zonder termijn.
 
-## Opdracht 3 (nakijken: formuleringen uit de bronnen)
+## Opdracht 3
+
+Bron: Autoriteit Persoonsgegevens (17 juli 2020), De verwerking van de nationaliteit van aanvragers van kinderopvangtoeslag; Parlementaire ondervragingscommissie Kinderopvangtoeslag (17 december 2020), Ongekend onrecht, Kamerstuk 35 510, nr. 2.
 
 **a.** (T2) "Welke feiten telden mee?" en "Hoe zwaar?". Ouders kregen vaak geen duidelijke reden, dus die twee bleven onbeantwoord. Ook goed: "Wat kan ik doen?", als de leerling beredeneert dat zonder reden bezwaar maken lastig is.
 

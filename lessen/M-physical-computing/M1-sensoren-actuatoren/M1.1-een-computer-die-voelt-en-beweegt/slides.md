@@ -176,7 +176,7 @@ clicks: 3
 <!--
 UITLEG stap 2 (0:17 tot 0:20). Eén nieuw idee: dit kleine bord is de microcontroller, met sensoren en actuatoren erop.
 Eerst de klas laten voorspellen: welke sensoren zitten erop? De klas let op wat er per klik verschijnt en bij welke groep het hoort. Een leerling verklaart waarom de knop een sensor is. Klik 1: sensoren (knoppen, temperatuur, licht, bewegen en kompas). Klik 2: actuatoren (25 lampjes, luidspreker). Klik 3: de pinnen.
-Licht meet de micro:bit met de lampjes zelf. nakijken: zie lesplan, Materiaal.
+Licht meet de micro:bit met de lampjes zelf. Bron: BBC micro:bit MicroPython docs, Display (display.read_light_level).
 Bij v1 geen luidspreker, geen microfoon en geen aanraakgevoelig logo: dat staat bij v2.
 De pinnen zijn bedoeld voor wat je zelf aansluit. Daar komt M1.3 op terug.
 Wat er bewust niet bij komt: hoe je ze programmeert, behalve de knop en de lampjes.
@@ -192,7 +192,7 @@ clicks: 1
 
 <!--
 CONTROLE 3 (0:20 tot 0:22). Doel 2.
-Goed: B. De ventilator is een actuator die je zelf aansluit op de pinnen. Een pin kan een motor niet direct voeden: daar hoort een driverbordje tussen (nakijken: zie lesplan, Materiaal).
+Goed: B. De ventilator is een actuator die je zelf aansluit op de pinnen. Een pin kan een motor niet direct voeden: daar hoort een driverbordje tussen. Bron: micro:bit developer documentation, Edge connector and pinout.
 Wie A kiest, denkt dat de micro:bit zelf een motor heeft. Alleen de lampjes en de luidspreker zitten erop.
 Wie C kiest, verwart invoer met uitvoer: een knop voelt, een ventilator beweegt.
 Wie D kiest, mist dat een computer alleen doet wat het programma zegt.

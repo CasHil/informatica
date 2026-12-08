@@ -117,7 +117,7 @@ Voor elke klik: iedereen schrijft op het wisbordje "ja" of "nee" op de vraag "ui
 Lijn 1: zonder mens, dus ja. Lijn 2: een medewerker die in 3 seconden akkoord klikt, geen dossier ziet en niet kan afwijken, stempelt alleen: ook ja. Lijn 3: een mens die het dossier leest en mag afwijken beslist echt mee: nee.
 Betekenisvol meebeslissen: de mens heeft de bevoegdheid om af te wijken, de informatie en de tijd. Zeg: "Als een mens in de praktijk altijd het systeem volgt, telt hij niet."
 Klik 4: AVG artikel 22, het recht om niet alleen aan een systeem te worden onderworpen als het besluit grote gevolgen heeft (rechtsgevolg of anderszins aanmerkelijk). Uitzonderingen (nodig voor een overeenkomst, toegestaan bij wet, uitdrukkelijke toestemming) komen alleen voor het vwo-werkblad terug; zeg ze hardop, zet ze niet op de slide.
-Verdieping (werkblad 1d): ook een score die een mens vrijwel altijd volgt, kan zelf een besluit zijn. Zeg de term "in beslissende mate" hier één keer (Hof van Justitie EU, 7 december 2023, zaak C-634/21; nakijken: de formulering).
+Verdieping (werkblad 1d): ook een score die een mens vrijwel altijd volgt, kan zelf een besluit zijn. Zeg de term "in beslissende mate" hier één keer, als samenvatting: het arrest zegt dat een derde "een beslissende rol speelt" (punt 50) en dat het besluit "hoofdzakelijk" van de score afhangt (punt 73). Bron: HvJ EU, 7 december 2023, zaak C-634/21 (SCHUFA Holding).
 Bewust niet: wanneer een gevolg "aanmerkelijk" is (de rechter en de toezichthouder beslissen dat per geval), en de verschillen tussen overheid en bedrijf.
 -->
 
@@ -218,7 +218,7 @@ UITLEG stap 3 (0:24 tot 0:27). Eén nieuw idee: er is een weg terug, en de organ
 Eerst de zin onder de kop. Verbinding met Q2.2: daar ging het erom wie de schade betaalt (aansprakelijk); hier gaat het erom wie de burger kan aanspreken en wie uitleg en herstel geeft. "Het algoritme" kun je niet aanspreken of aansprakelijk stellen; de gemeente of het bedrijf dat het inzet wel (in de AVG: de verwerkingsverantwoordelijke). Dat een leverancier de software maakte, haalt de verantwoordelijkheid van de gemeente tegenover de burger niet weg.
 Klik 1: inzage ken je van F3.2 (artikel 15). Klik 2: let op het woord bezwaar. In F3.2 was dat het recht om bezwaar te maken tegen het gebruik van je gegevens (AVG artikel 21); hier is het bezwaar tegen een besluit van een overheid. Dat kan in de regel binnen zes weken (Algemene wet bestuursrecht, artikel 6:7). Klik 3: beroep bij de rechtbank. Klik 4: in Nederland is dat de Autoriteit Persoonsgegevens (F3.2).
 AVG artikel 22 lid 3: ook als een systeem wel mag beslissen, moeten er waarborgen zijn: een mens die kan ingrijpen, de kans om je standpunt te geven en de kans om het besluit aan te vechten. Zeg dat hardop, bij klik 2.
-nakijken: de artikelnummers en de termijn (zie lesplan, Materiaal).
+Let op: lid 3 geldt volgens de wettekst voor de uitzonderingen onder lid 2 a (overeenkomst) en c (toestemming); bij b (bij wet toegestaan) moet die wet zelf passende maatregelen bevatten. Bron: Verordening (EU) 2016/679 (AVG), art. 15, 21 en 22; Algemene wet bestuursrecht, art. 6:7.
 -->
 
 ---
@@ -256,7 +256,7 @@ clicks: 4
 <div class="les-bijschrift">Na elk feit: wat ontbrak? A een mens, B uitleg of C herstel. Bronnen staan in het lesplan; geen personen genoemd.</div>
 
 <!--
-WIJ DOEN (0:28 tot 0:32). Gedocumenteerd, geen verzonnen casus. In I2.6 kwam dit geval al kort voorbij (slide 12 daar: een kenmerk dat een groep verraadt); nu kijken we wat er na het besluit had moeten zijn. Bronnen (zie lesplan, Materiaal; nakijken: de formuleringen): Autoriteit Persoonsgegevens, onderzoek naar het gebruik van nationaliteit door de Belastingdienst/Toeslagen, 2020 (onrechtmatig en discriminerend); Parlementaire ondervragingscommissie Kinderopvangtoeslag, "Ongekend onrecht", december 2020.
+WIJ DOEN (0:28 tot 0:32). Gedocumenteerd, geen verzonnen casus. In I2.6 kwam dit geval al kort voorbij (slide 12 daar: een kenmerk dat een groep verraadt); nu kijken we wat er na het besluit had moeten zijn. Bronnen (zie lesplan, Materiaal): Autoriteit Persoonsgegevens, onderzoek naar het gebruik van nationaliteit door de Belastingdienst/Toeslagen, 2020 (onrechtmatig en discriminerend); Parlementaire ondervragingscommissie Kinderopvangtoeslag, "Ongekend onrecht", december 2020. Bron: Autoriteit Persoonsgegevens (17 juli 2020), De verwerking van de nationaliteit van aanvragers van kinderopvangtoeslag; Parlementaire ondervragingscommissie (17 december 2020), Ongekend onrecht, Kamerstuk 35 510, nr. 2.
 Eén klik per feit. Na elk feit vraag ik de klas, op het wisbordje: "Welke waarborg ontbrak: A een mens die echt meekijkt, B uitleg, C herstel?"
 Feit 1: nationaliteit als kenmerk: dat is geen waarborg maar de oorsprong van het probleem; de AP oordeelde dat dit niet mocht. Koppel aan I2.6: een kenmerk dat een groep verraadt.
 Feit 2: grote bedragen terugbetalen: C, herstel. Wie ten onrechte getroffen wordt, moet het snel kunnen herstellen.

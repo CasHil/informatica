@@ -133,7 +133,7 @@ Klik 3: "licht < DREMPEL: is het getal kleiner dan mijn grens? Dat is het beslui
 Klik 4: "Ja: het lampje (hartje) aan. Nee: display leeg."
 Klik 5: "sleep(200): vijf keer per seconde kijken is genoeg."
 Wat er niet bij komt: ruis, een lamp die flikkert rond de grens (M1.4).
-nakijken: of het display tegelijk als lamp en als lichtsensor werkt; zie lesplan Materiaal. Bij flikkeren: laat de leerlingen `print(licht)` gebruiken in plaats van het hartje.
+Het display werkt tegelijk als lamp en als lichtsensor, maar kan dan flikkeren. Bron: Lancaster University micro:bit runtime docs, MicroBitDisplay. Bij flikkeren: laat de leerlingen `print(licht)` gebruiken in plaats van het hartje.
 -->
 
 ---
@@ -180,7 +180,7 @@ Klik 1: een knop is ingedrukt of niet. Klik 2: read_digital() geeft 0 of 1, hetz
 Klik 1 tot 4 laten elke keer de uitkomst en het woord ernaast zien.
 Zeg: "Digitaal: twee waarden. Analoog: een heel bereik. De computer zet een spanning om in een getal; hoe fijner de stappen, hoe nauwkeuriger."
 Wat er niet bij komt: hoe die omzetting werkt (alleen voor vwo, opdracht 6). En ruis, dat komt in M1.4.
-nakijken: bereik van read_light_level() (0 tot 255) en read_analog() (0 tot 1023); zie lesplan Materiaal.
+Bereik van read_light_level(): 0 tot 255; van read_analog(): 0 tot 1023. Bron: BBC micro:bit MicroPython docs, Input/Output Pins & Display.
 -->
 
 ---
@@ -289,7 +289,7 @@ Schrijf op je wisbordje wat jouw sensor in het donker geeft.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:36). Ik doe: ik laat zien hoe ik print(licht) toevoeg en de uitvoer open (micro:bit: seriële console in de editor, nakijken: zie lesplan Materiaal; simulatie: gewoon in de uitvoer).
+BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:36). Ik doe: ik laat zien hoe ik print(licht) toevoeg en de uitvoer open (micro:bit: seriële console in de editor; simulatie: gewoon in de uitvoer). Bron: Micro:bit Educational Foundation, Python Editor user guide.
 Wij doen: één tweetal laat zijn getal zien met en zonder hand.
 Jij doet: iedereen meet en schrijft op het wisbordje: het getal met de hand erop. Op mijn teken omhoog. In de simulatie geeft sim.wereld.licht steeds hetzelfde: dan schrijft iedereen het getal op dat in de uitvoer staat.
 Goed: een getal dicht bij 0 (in de simulatie: het getal dat de uitvoer geeft). Wie een getal boven de 150 heeft, houdt de hand niet voor de lampjes of de sensor werkt niet. Daarna kiezen ze een drempel en lopen we langs hun keuze.

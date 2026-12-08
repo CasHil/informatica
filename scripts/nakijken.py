@@ -15,6 +15,10 @@ import pathlib
 import re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+# "Let op bij het nakijken:" (marking work) and a quoted "nakijken:" are not notes; same rule as site.mjs.
+# In Q4.2 students learn to write "nakijken:" themselves: its notes are the exercise, not claims.
+OEFENING = {"Q4.2"}
+NOTE = re.compile(r"(?<!het )(?<![\"'“‘])\bnakijken:")
 
 
 def notes(domein=None):
@@ -22,10 +26,12 @@ def notes(domein=None):
         if "node_modules" in f.parts or f.name.startswith("."):
             continue
         code = f.parent.name.split("-")[0]
+        if code in OEFENING:
+            continue
         if domein and not re.match(rf"{re.escape(domein)}[\d.]", code):
             continue
         for i, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
-            if re.search(r"\bnakijken:", line):
+            if NOTE.search(line):
                 yield {"id": f"{code}/{f.name}:{i}", "code": code, "file": f.relative_to(ROOT).as_posix(), "line": i, "text": line.strip()}
 
 

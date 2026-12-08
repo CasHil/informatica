@@ -78,7 +78,7 @@ Aantal runs dat niet op gang kwam: **2** (seed 3 en 7). Een leerling met andere 
 
 **d.** (T2) Veel runs draaien en daarvan het gemiddelde nemen (en kijken hoeveel runs niet op gang komen). Dat is het idee uit R1.4.
 
-Bron voor R₀: nakijken: definitie bij RIVM of een biologieboek (basisreproductiegetal: het gemiddelde aantal nieuwe besmettingen door één besmette persoon in een bevolking waarin iedereen vatbaar is). De formule hierboven is een benadering voor dit model.
+R₀ (basisreproductiegetal) is het gemiddelde aantal nieuwe besmettingen door één besmette persoon in een bevolking waarin iedereen vatbaar is. De formule hierboven is een benadering voor dit model. Bron: H. Heesterbeek, "Het modelleren van besmettelijke ziekten in gestructureerde populaties", Infectieziekten-Bulletin 4(2), RIVM, 1993.
 
 ## Opdracht 5
 

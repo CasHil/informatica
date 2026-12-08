@@ -86,7 +86,7 @@ Eigen handelen (A4): "Als ik Kluslijst verder bouw, zet ik de ranglijst alleen a
 | Wat mag je zeggen | De taken lukten zonder hulp; de problemen die we vonden zijn echt; de verbeteringen hebben dat opgelost bij deze testers |
 | Wat mag je niet zeggen | Niet dat gezinnen eerlijker verdelen: daarvoor heb je weken, meer gezinnen en een vergelijking met gezinnen zonder lijst nodig. Ook niet dat we alle problemen vonden: drie testers vinden gemiddeld ongeveer twee van de drie |
 
-De formule uit P.10: 1 − 0,69ⁿ, bij n = 3 is dat 0,67. Het getal 0,31 is een gemiddelde uit onderzoek (Nielsen en Landauer, 1993), een schatting; nakijken: de exacte waarde en de bron. Een onderzoeker zou erbij doen: meer testers, testers die de doelgroep zijn, een langere periode, en een meting vooraf en achteraf.
+De formule uit P.10: 1 − 0,69ⁿ, bij n = 3 is dat 0,67. Het getal 0,31 is een gemiddelde uit onderzoek (Nielsen en Landauer, 1993), een schatting. Een onderzoeker zou erbij doen: meer testers, testers die de doelgroep zijn, een langere periode, en een meting vooraf en achteraf. Bron: J. Nielsen, Why You Only Need to Test with 5 Users (NN/g); Nielsen en Landauer, INTERCHI'93, pp. 206-213.
 
 Een leerling die zegt "mijn test bewijst dat het werkt", krijgt de vraag: "Voor wie, hoe lang, en hoe weet je dat?" Het is goed als de leerling het verschil ziet tussen "de taken lukten" (wat de test liet zien) en "gezinnen verdelen eerlijker" (wat het product zou moeten doen).
 

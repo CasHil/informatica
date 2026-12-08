@@ -76,7 +76,7 @@ Sinds 25 mei 2018 in de hele EU.
 
 <!--
 ONTDEKKEN (0:11). De ontdekking in één zin: jullie wensen stonden al in de wet. De AVG is de Algemene verordening gegevensbescherming (Engels: GDPR). De Autoriteit Persoonsgegevens houdt in Nederland toezicht.
-nakijken: de datum 25 mei 2018 (toepassing van Verordening (EU) 2016/679).
+De AVG (Verordening (EU) 2016/679) geldt sinds 25 mei 2018 in de hele EU. Bron: Verordening (EU) 2016/679 (AVG), art. 99 lid 2.
 -->
 
 ---
@@ -189,12 +189,11 @@ layout: statement
 
 # Toestemming moet vrij en duidelijk zijn, en terug te nemen
 
-Onder de 16 geeft bij online diensten een ouder toestemming.
+Onder de 16 geeft een ouder toestemming.
 
 <!--
 UITLEG stap 3 (0:20 tot 0:22). Eén nieuw idee: wat toestemming waard is. Vrij: je mag weigeren zonder dat je iets verliest wat er niet mee te maken heeft. Duidelijk: je weet waarvoor, en je zet zelf een vinkje. Terug te nemen: intrekken moet even makkelijk zijn als geven.
-Leeftijd: de AVG zegt 16 jaar, maar lidstaten mogen verlagen tot 13. Nederland houdt 16 aan. Dat geldt alleen voor diensten die rechtstreeks aan kinderen worden aangeboden en alleen als toestemming de reden is. Veel van jullie zijn 15 of 16: zeg erbij dat het gaat om wie toestemming mag geven voor het gebruik van gegevens, niet om of je een app mag gebruiken.
-nakijken: de leeftijd 16 in Nederland (Uitvoeringswet AVG, artikel 5) en de reikwijdte van "diensten van de informatiemaatschappij" (AVG artikel 8). Controleer ook of jouw school de AP-uitleg over kinderen gebruikt.
+Leeftijd: AVG artikel 8 stelt de grens op 16 jaar (door lidstaten te verlagen tot 13) voor online diensten die rechtstreeks aan kinderen worden aangeboden, als toestemming de grondslag is. Nederland houdt 16 aan, en in Nederland geldt die grens niet alleen online: UAVG artikel 5 lid 1 breidt de eis van toestemming door een ouder of wettelijk vertegenwoordiger onder de 16 uit naar alle andere situaties waarin toestemming de grondslag is. Sinds 1 september 2026 mogen jongeren vanaf 12 jaar toestemming wel zelf intrekken. Veel van jullie zijn 15 of 16: zeg erbij dat het gaat om wie toestemming mag geven voor het gebruik van gegevens, niet om of je een app mag gebruiken. Bron: Uitvoeringswet AVG (UAVG), art. 5; Verordening (EU) 2016/679 (AVG), art. 8 lid 1.
 Wat er niet bij komt: wanneer een kind zelf inzage mag vragen. nakijken.
 -->
 
@@ -233,7 +232,7 @@ clicks: 4
 UITLEG stap 4 (0:23 tot 0:25). Eén nieuw idee: de vorm van het verzoek.
 Klik 1: een privacyverklaring op de site vertelt waar je moet zijn (vaak een e-mail van de privacyfunctionaris of een formulier).
 Klik 2: wat je vraagt volgt uit artikel 15: een kopie, waarvoor ze het gebruiken, met wie ze het delen, hoe lang ze het bewaren, waar het vandaan komt.
-Klik 3: ze mogen vragen wie je bent, zodat niet iemand anders jouw gegevens opvraagt. Een kopie van je identiteitsbewijs kan; BSN en pasfoto kun je afschermen. nakijken: dat de AP dit adviseert.
+Klik 3: ze mogen controleren of jij echt bent wie je zegt, zodat niet iemand anders jouw gegevens opvraagt. Een organisatie mag niet standaard om een kopie van je identiteitsbewijs vragen, maar moet eerst op een minder ingrijpende manier controleren (bijvoorbeeld via je account of e-mailadres). Pas als er redelijke twijfel blijft en een kopie echt nodig is, adviseert de AP om BSN en pasfoto af te schermen en doel en datum erop te zetten (bijvoorbeeld via de KopieID-app). Bron: Autoriteit Persoonsgegevens, Kopie van uw ID-bewijs: wat kunt u doen?
 Klik 4: een maand na ontvangst, en bij een ingewikkeld verzoek of veel verzoeken mag het bedrijf verlengen met nog twee maanden, als het dat binnen die eerste maand meldt (artikel 12 lid 3). De eerste kopie is gratis (artikel 15 lid 3). nakijken.
 -->
 
@@ -246,8 +245,8 @@ layout: statement
 De toezichthouder in Nederland. Bij een klacht onderzoekt zij het.
 
 <!--
-UITLEG stap 5 (0:25 tot 0:26). Kort. De AP (autoriteitpersoonsgegevens.nl) houdt toezicht, behandelt klachten en kan boetes opleggen. Je kunt ook naar de rechter. De AP heeft een voorbeeldbrief voor een inzageverzoek. nakijken: dat die brief er nog staat en wat de AP over kinderen zegt.
-Zeg niet te veel: de boetes (voor de zwaarste overtredingen tot 20 miljoen euro of 4% van de wereldwijde jaaromzet, het hoogste van de twee) kunnen genoemd worden voor wie vraagt. nakijken: bedragen, artikel 83.
+UITLEG stap 5 (0:25 tot 0:26). Kort. De AP (autoriteitpersoonsgegevens.nl) houdt toezicht, behandelt klachten en kan boetes opleggen. Je kunt ook naar de rechter. De AP heeft een voorbeeldbrief voor een inzageverzoek (jongeren van 12 tot 16 jaar mogen zelf een inzageverzoek indienen, net als hun wettelijk vertegenwoordiger; onder de 12 via de wettelijk vertegenwoordiger en vanaf 16 volledig zelfstandig). Bron: Autoriteit Persoonsgegevens, Voorbeeldbrief inzage; privacyrechten van kinderen.
+Zeg niet te veel: de boetes (voor de zwaarste overtredingen tot 20 miljoen euro of 4% van de wereldwijde jaaromzet, het hoogste van de twee, art. 83 lid 5 AVG) kunnen genoemd worden voor wie vraagt. Bron: Verordening (EU) 2016/679 (AVG), art. 83 lid 5.
 -->
 
 ---
@@ -261,7 +260,7 @@ clicks: 5
 <div v-click="1" class="brief-r"><b>Onderwerp:</b> Verzoek om inzage (artikel 15 AVG)</div>
 <div v-click="2" class="brief-r">Ik ben Noor. Mijn account is noor@example.org.</div>
 <div v-click="3" class="brief-r">Ik wil een kopie van mijn gegevens. En: waarvoor, met wie gedeeld, hoe lang bewaard, waar vandaan?</div>
-<div v-click="4" class="brief-r">Ik stuur een kopie van mijn identiteitsbewijs mee, BSN en pasfoto zijn afgeschermd.</div>
+<div v-click="4" class="brief-r">Ik mail vanaf mijn account. Alleen bij twijfel stuur ik een ID-kopie, zonder BSN en pasfoto.</div>
 <div v-click="5" class="brief-r">Ik verwacht binnen een maand antwoord. Met vriendelijke groet, Noor</div>
 
 </div>
@@ -276,7 +275,7 @@ VOORDOEN, hardop denken (0:26 tot 0:30). Eén klik per onderdeel. Het bedrijf is
 Klik 1: "Eerst zeg ik wat dit is. In het onderwerp staat 'inzage' en het artikel, dan weet de lezer meteen bij welke afdeling het hoort."
 Klik 2: "Dan wie ik ben. Ze moeten mijn gegevens kunnen vinden, dus het adres van mijn account."
 Klik 3: "Nu de kern: wat ik wil. Een kopie, en vier vragen. Ik schrijf ze uit, anders krijg ik alleen een bestand en geen uitleg."
-Klik 4: "Ze mogen vragen of ik echt ben wie ik zeg. Ik stuur een kopie van mijn identiteitsbewijs en schaaf er het BSN en de pasfoto af, die hebben ze niet nodig."
+Klik 4: "Ze mogen controleren of ik echt ben wie ik zeg, maar niet standaard een kopie van mijn ID vragen. Ik mail vanaf mijn account. Pas als er twijfel blijft, stuur ik een kopie en scherm ik BSN en pasfoto af, met doel en datum erop."
 Klik 5: "Tot slot de termijn. Ik noem de maand, zodat ze weten dat ik het weet."
 Benoem: de brief volgt de stappen van slide 14.
 -->

@@ -122,7 +122,7 @@ Klik 1: "write_digital(1): pin1 aan. Digitaal, net als de knop in M1.2: twee waa
 Klik 2: "sleep(2000): twee seconden wachten. De pin blijft intussen aan: een pin onthoudt zijn stand tot je hem verandert."
 Klik 3: "write_digital(0): pin1 uit."
 Zeg: "Denk aan het display in M1.1: een lampje blijft aan tot het programma iets anders zegt."
-Veiligheid: een pin geeft weinig stroom. Een motor of een grote lamp hoort via een driverbordje of een transistor (nakijken: zie lesplan Materiaal). Sluit nooit zelf iets aan zonder dat de docent het heeft gezien.
+Veiligheid: een pin geeft weinig stroom. Een motor of een grote lamp hoort via een driverbordje of een transistor. Sluit nooit zelf iets aan zonder dat de docent het heeft gezien. Bron: micro:bit developer documentation, Edge connector and pinout.
 Wat er niet bij komt: hoe het ledje of de zoemer werkt, en weerstanden.
 -->
 

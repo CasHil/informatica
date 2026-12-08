@@ -75,7 +75,7 @@ Klik 1: "Noor is geboren in 2011." Vier rijen blijven over. Vraag: "Is dit genoe
 Klik 2: "Noor woont in postcode 7412." Twee rijen. "Nog niet."
 Klik 3: "Noor is een meisje." Eén rij. Gele rij: astma. "Wie had dit over Noor verteld? Staat haar naam erin?" Het zijn drie gegevens, geen van drie is geheim.
 Terug naar de voorspelling: hoeveel klopten? Vraag: "Welk gegeven hielp het meest? Welk het minst?" (het geboortejaar haalt de meeste rijen weg, geslacht de laatste.)
-Achtergrond voor mijzelf: in de VS bleek 87% van de mensen uniek te zijn op postcode, geslacht en geboortedatum (Sweeney, 2000). nakijken: later onderzoek vond een lager percentage, rond 63%. Zeg het pas na de les als iemand ernaar vraagt.
+Achtergrond voor mijzelf: in de VS bleek 87% van de mensen uniek te zijn op postcode, geslacht en geboortedatum (Sweeney, 2000). Later onderzoek vond een lager percentage, rond 63%. Bron: Sweeney (2000), Simple Demographics Often Identify People Uniquely, CMU Data Privacy Working Paper 3; Golle (2006), WPES '06. Zeg het pas na de les als iemand ernaar vraagt.
 -->
 
 ---
@@ -150,7 +150,7 @@ clicks: 3
 
 <!--
 UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: je herkent de soort aan wie of wat het uitvoert. Voorspel eerst: "Bij klik 1 staat bij 'wie voert het uit' ..." laat een leerling aanvullen.
-Klik 1: technisch. De maatregel zit in het systeem; niemand hoeft er iets voor te onthouden. Klik 2: juridisch. Een regel verplicht een organisatie, met toezicht en een boete. Uit de AVG: de club moet een datalek in de regel binnen 72 uur na ontdekking melden bij de Autoriteit Persoonsgegevens (artikel 33). Dit is nieuw voor wie alleen F3 had; wie Q2.2 had, kent het uit opdracht 2c. nakijken: artikel 33 en de uitzondering als een lek geen risico geeft. De boete laat ik hier een woord blijven; bedragen alleen als een leerling ernaar vraagt (zie klik 2 van slide 14). Klik 3: sociaal. Het hangt af van wat mensen kiezen of afspreken.
+Klik 1: technisch. De maatregel zit in het systeem; niemand hoeft er iets voor te onthouden. Klik 2: juridisch. Een regel verplicht een organisatie, met toezicht en een boete. Uit de AVG: de club moet een datalek in de regel binnen 72 uur na ontdekking melden bij de Autoriteit Persoonsgegevens (artikel 33). Dit is nieuw voor wie alleen F3 had; wie Q2.2 had, kent het uit opdracht 2c. Uitzondering: geen melding als het lek waarschijnlijk geen risico geeft. Bron: Verordening (EU) 2016/679 (AVG), art. 33 lid 1; Autoriteit Persoonsgegevens. De boete laat ik hier een woord blijven; bedragen alleen als een leerling ernaar vraagt (zie klik 2 van slide 14). Klik 3: sociaal. Het hangt af van wat mensen kiezen of afspreken.
 Wat er niet bij komt: de volledige lijst van wetten, en maatregelen die twee soorten mengen (een afspraak die door techniek wordt afgedwongen: zeg "dat is een mengvorm" en ga door).
 Let op de term: in de eindterm staat "technische, juridische en sociale maatregelen"; ik gebruik die woorden naast "techniek, wet en gedrag".
 -->
@@ -278,7 +278,7 @@ clicks: 3
 
 <!--
 UITLEG stap 3, deel 2 (0:29 tot 0:31). Eén nieuw idee: bij elke maatregel vraag je twee dingen: wat houdt hij tegen, en wat laat hij open (het gat).
-Klik 1: techniek, zie de vorige slide. Klik 2: wet. De AVG zegt dat een club niet meer mag bewaren dan nodig (artikel 5), en goed moet beveiligen (artikel 32). De regel verandert de lijst zelf niet. Hij werkt als de club zich eraan houdt en iemand controleert: de Autoriteit Persoonsgegevens kan boetes opleggen (artikel 83; voor de zwaarste overtredingen tot 20 miljoen euro of 4% van de wereldwijde jaaromzet, voor overtredingen van bijvoorbeeld artikel 32 en 33 tot 10 miljoen euro of 2%). nakijken: artikel 5, 32, 33 en 83 en de bedragen per artikel. Noem de bedragen alleen als een leerling ernaar vraagt.
+Klik 1: techniek, zie de vorige slide. Klik 2: wet. De AVG zegt dat een club niet meer mag bewaren dan nodig (artikel 5), en goed moet beveiligen (artikel 32). De regel verandert de lijst zelf niet. Hij werkt als de club zich eraan houdt en iemand controleert: de Autoriteit Persoonsgegevens kan boetes opleggen (artikel 83; voor de zwaarste overtredingen tot 20 miljoen euro of 4% van de wereldwijde jaaromzet, voor overtredingen van bijvoorbeeld artikel 32 en 33 tot 10 miljoen euro of 2%). Bron: Verordening (EU) 2016/679 (AVG), art. 5, 32, 33 en 83. Noem de bedragen alleen als een leerling ernaar vraagt.
 Klik 3: gedrag. Als jij minder deelt, ben jij veiliger. Maar anderen over jou kunnen nog steeds delen, en wat de rest van de club doet, bepaal je niet.
 Zeg erbij: "Dit is geen reden om een maatregel weg te gooien. Het is de reden om er meer dan één te hebben." Dat is wat Q3.2 verder onderzoekt: werkt een maatregel, en hoe weet je dat?
 -->

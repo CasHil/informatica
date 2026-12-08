@@ -160,7 +160,7 @@ De 3 uur havo en 4 uur vwo zijn schattingen op basis van de ervaring met J2.2, w
 | 1 Plan | Het planblad is volledig: probleem, drie vragen, keuze met reden, nadeel, alternatief, welk onderdeel in een tweede paradigma, uren | In de les, 0:30 tot 0:37 |
 | 2 Kern en tests | De kern draait en de tests staan. Digitaal ingeleverd; ik geef binnen drie werkdagen één opmerking | Voorstel: zeven dagen na de startles (de school bepaalt de datum) |
 | 3 Inleveren | Programma, tests, het onderdeel in een tweede paradigma en de verantwoording, volgens de checklist | Voorstel: veertien dagen na de startles (de school bepaalt de datum) |
-| 4 Gesprek | Vijf minuten met twee regelvragen, waarvan één over de tweede versie. De school plant dit; ik kijk wanneer er lestijd of een mentoruur voor is | Na inleveren (nakijken: wanneer en waar) |
+| 4 Gesprek | Vijf minuten met twee regelvragen, waarvan één over de tweede versie. De school plant dit; ik kijk wanneer er lestijd of een mentoruur voor is | Na inleveren (let op: wanneer en waar) |
 
 De inleverdata en het moment van het gesprek zijn keuzes van de school; ik zet ze op het werkblad en zeg ze bij het exit-ticket. Ik beloof geen lesuur dat ik niet heb.
 

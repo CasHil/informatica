@@ -221,7 +221,7 @@ layout: statement
 <!--
 UITLEG stap 3 (0:26 tot 0:28). Eén nieuw idee: herleidbaar. Een profiel zonder naam, met alleen een nummer, kan toch bij één persoon horen.
 Vraag: "Waar is Daan elke nacht? Hoeveel mensen wonen daar in dat huis?" Het nachtadres wijst meestal één huishouden aan.
-Achtergrond voor mijzelf, niet op de slide: een bekend onderzoek (De Montjoye e.a., 2013, Scientific Reports) vond dat vier plaatsen met tijdstip in een dataset van 1,5 miljoen telefoongebruikers bij ongeveer 95% één persoon aanwijzen. nakijken: het exacte percentage en de titel van het artikel.
+Achtergrond voor mijzelf, niet op de slide: een bekend onderzoek (De Montjoye e.a., 2013, Scientific Reports) vond dat vier plaatsen met tijdstip in een dataset van 1,5 miljoen telefoongebruikers bij ongeveer 95% één persoon aanwijzen. Bron: De Montjoye, Hidalgo, Verleysen & Blondel (2013), Unique in the Crowd: The privacy bounds of human mobility, Scientific Reports 3, 1376.
 Wat er nog niet bij komt: het woord "persoonsgegeven" en de wet (F3.2).
 -->
 

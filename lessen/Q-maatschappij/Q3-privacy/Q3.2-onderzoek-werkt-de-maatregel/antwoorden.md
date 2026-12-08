@@ -1,6 +1,6 @@
 # Antwoorden Q3.2: Onderzoek: werkt deze maatregel?
 
-Bronnen: AVG (Verordening (EU) 2016/679) art. 25 en 33, autoriteitpersoonsgegevens.nl, Johnson en Goldstein (2003). nakijken: de verwijzingen en de cijfers van de datalekmeldingen zijn uit het geheugen opgeschreven, ik kon de bronnen niet openen. Het leerwerk hangt er niet van af.
+Bronnen: AVG (Verordening (EU) 2016/679) art. 25 en 33, autoriteitpersoonsgegevens.nl, Johnson en Goldstein (2003). Geraadpleegd 2026-12-07: eur-lex.europa.eu/eli/reg/2016/679/oj, Johnson en Goldstein, Science 302(5649), pp. 1338–1339, en de Rapportages datalekken van de Autoriteit Persoonsgegevens.
 
 Alle getallen in deze antwoorden zijn met python3 berekend (schudtest met een vaste reeks).
 
@@ -46,7 +46,7 @@ Een conclusie als "de tweede stap werkt" is te sterk. Goed is een formulering al
 
 **a.** (I) Bij 12 tegen 12 komt een verschil van 25 procentpunten bij willekeurig verdelen in ongeveer 40% van de beurten voor (2000 van 5000 keer; python3: 0,402 bij 5000 keer). Bij 120 tegen 120 komt het in 0 of 1 van 5000 keer voor (python3: ongeveer 1 op 10.000). Het verschil is hetzelfde, maar met meer kaartjes is toeval veel minder waarschijnlijk. Meer kaartjes betekent sterker bewijs. (Voor mijzelf: het verschil tussen de verdeling van een klein en een groot aantal wordt smaller.)
 
-**b.** (I) Het aantal meldingen meet hoeveel lekken er worden gemeld, niet hoeveel er zijn. De meldplicht maakt dat organisaties lekken die ze vroeger verzwegen nu melden. Een stijging van het aantal meldingen kan dus komen doordat de wet werkt (meer lekken zichtbaar), niet doordat er meer lekken zijn. De politicus meet iets naast het doel van de wet. Om te weten of Nederland onveiliger werd, heb je een meting nodig die niet van de meldplicht afhangt, bijvoorbeeld hoeveel mensen schade hebben door een lek. nakijken: de meldplicht datalekken geldt in Nederland sinds 1 januari 2016; het aantal meldingen steeg daarna sterk (autoriteitpersoonsgegevens.nl).
+**b.** (I) Het aantal meldingen meet hoeveel lekken er worden gemeld, niet hoeveel er zijn. De meldplicht maakt dat organisaties lekken die ze vroeger verzwegen nu melden. Een stijging van het aantal meldingen kan dus komen doordat de wet werkt (meer lekken zichtbaar), niet doordat er meer lekken zijn. De politicus meet iets naast het doel van de wet. Om te weten of Nederland onveiliger werd, heb je een meting nodig die niet van de meldplicht afhangt, bijvoorbeeld hoeveel mensen schade hebben door een lek. De meldplicht datalekken geldt in Nederland sinds 1 januari 2016; het aantal meldingen steeg daarna sterk (autoriteitpersoonsgegevens.nl). Bron: Autoriteit Persoonsgegevens, Rapportages datalekken (2016–2019).
 
 ## Opdracht 6 (huiswerk)
 

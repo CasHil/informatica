@@ -119,7 +119,7 @@ Zo vind je meer. Dit heet een <Marker>heuristische evaluatie</Marker>.
 UITLEG stap 1 (0:14 tot 0:15). Eén nieuw idee: de werkwijze. Elke beoordelaar loopt de interface alleen door met de tien vuistregels, schrijft elk probleem op in drie delen (wat deed ik, wat verwachtte ik, wat gebeurde er) en noemt de regel. Pas daarna leg je de lijsten samen.
 Verbinding: de klacht in drie delen uit F1.1 en de tien regels uit F1.2 komen hier samen in één beoordeling.
 Zeg: "Een heuristiek is wat jullie vorige les vuistregel noemden. Een evaluatie is een beoordeling. Dus: een beoordeling met vuistregels. Jullie deden net precies dat, zonder de naam."
-Waarom alleen eerst: anders zeggen anderen wat jij vindt en vind je minder. Nielsen en Landauer rekenden uit dat een enkele beoordelaar maar een deel van de problemen vindt en dat enkele beoordelaars samen het meeste vinden. nakijken: de getallen staan niet op de slides; zie Materiaal.
+Waarom alleen eerst: anders zeggen anderen wat jij vindt en vind je minder. Nielsen en Landauer rekenden uit dat een enkele beoordelaar maar een deel van de problemen vindt en dat enkele beoordelaars samen het meeste vinden. De getallen staan niet op de slides; zie Materiaal. Bron: Jakob Nielsen & Thomas K. Landauer (1993), A mathematical model of the finding of usability problems, Proceedings of INTERACT '93 and CHI '93.
 Bewust niet: formele rapporten, het aantal beoordelaars uitrekenen.
 -->
 

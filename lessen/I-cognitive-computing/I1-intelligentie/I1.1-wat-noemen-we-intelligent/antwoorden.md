@@ -50,7 +50,7 @@ Let op bij systeem 3: een lijstje dat een mens schreef zijn vaste regels, en een
 
 1. (R) Doel 1. Wat doet het systeem bij een situatie die niemand specifiek voorzag? (Komt het daar goed uit, dan is het gedrag intelligent.) Veelgemaakte fouten: "het is snel" of "het geeft antwoord".
 2. (T1) Doel 2. Bijvoorbeeld een lift of verkeerslicht (programma) en een stemassistent of foto-app (AI). Veelgemaakte fouten: een robot als voorbeeld van AI, of een rekenmachine als AI omdat hij snel is.
-3. (R) Doel 3. AI die waarneemt, leert en redeneert en die samenwerkt met een mens, die de eindbeslissing houdt. Veelgemaakte fouten: "een snellere computer" of "een computer die alles zelf beslist".
+3. (R) Doel 3. Een AI-systeem dat waarneemt, leert van data en redeneert, en anders werkt dan een programma met vaste regels. Veelgemaakte fouten: "een snellere computer" of "een programma met veel regels".
 
 ## Veelgemaakte fouten
 

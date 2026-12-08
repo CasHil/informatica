@@ -188,9 +188,9 @@ Slide 18: het scherm onthoudt, de gebruiker kiest. Vooruitblik op O1.3, Fitts en
 - Wisbordjes en stiften (controlemomenten bij alle doelen), papier of schrift per leerling (het geheugenspel, doel 1), briefjes voor het exit-ticket, een stopwatch of de klok van de klas (de rijen met tijdmeting, doel 3). Het menuspel op slide 8 dient doel 2.
 - Slide 3, 8 en 11 zijn interactief of hangen van een klok af; bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Alle codes en pagina's zijn verzonnen.
-- Bronnen (nakijken: ik heb de teksten niet voor me gehad; de cijfers zijn afgerond):
+- Bronnen (de cijfers zijn afgerond; geraadpleegd 2026-12-08):
   - Miller, "The magical number seven, plus or minus two", Psychological Review, 1956.
   - Cowan, "The magical number 4 in short-term memory", Behavioral and Brain Sciences, 2001.
-  - Stroop, "Studies of interference in serial verbal reactions", Journal of Experimental Psychology, 1935. Het ruimtelijke Stroop-effect (Simon-effect, 1969) is de variant zonder kleuren; nakijken.
+  - Stroop, "Studies of interference in serial verbal reactions", Journal of Experimental Psychology, 1935. Het ruimtelijke Stroop-effect is de variant zonder kleuren: de prikkel zelf heeft een ruimtelijke betekenis (zoals LINKS of RECHTS in deze les). Dat is iets anders dan het Simon-effect (1969), waarbij een niet-ruimtelijke prikkel op een irrelevante plek verschijnt (bron: Lu en Proctor (1995), The influence of irrelevant location information on performance: A review of the Simon and spatial Stroop effects, Psychonomic Bulletin & Review 2(2), 174–207, https://doi.org/10.3758/BF03210959, geraadpleegd 2026-12-08).
   - Baddeley en Hitch, werkgeheugenmodel, 1974 (alleen vwo, opdracht 5).
 - Onderdelen in `components/`: `Onthouden.vue` (geheugenspel), `Herkennen.vue` (menuspel), `Rijen.vue` (woorden en plek, met stopwatch), `Werkgeheugen.vue` (vier vakjes, per klik).

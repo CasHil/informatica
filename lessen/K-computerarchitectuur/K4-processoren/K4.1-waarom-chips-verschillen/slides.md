@@ -208,7 +208,7 @@ clicks: 4
 <!--
 UITLEG stap 2b (0:20 tot 0:22). Eén nieuw idee: waarom stopte de klok? Voor de eerste klik: "Een kern op 2 GHz in plaats van 1 GHz. Hoeveel meer energie? Schrijf een getal." Dan klikken. Waarop de klas let: de lengte van de balken. Een leerling verklaart waarom dubbele klok geen dubbele energie geeft.
 Dit is het model uit de ontdekking: vermogen = 0,25 × kernen × klok tot de derde macht. Dubbele klok geeft acht keer zoveel (2 × 2 × 2), want een snellere chip heeft ook meer spanning nodig. Dat is een vereenvoudiging; de echte formule heeft meer termen, maar de richting klopt.
-Alle energie wordt warmte, en een chip kan maar een beperkte hoeveelheid warmte kwijt. Rond 2005 hadden pc-chips ongeveer 3 tot 4 GHz bereikt; sindsdien is de kloksnelheid nauwelijks gestegen (nakijken: zie Materiaal). Je krijgt nog steeds meer transistors, maar je mag ze niet allemaal harder laten werken.
+Alle energie wordt warmte, en een chip kan maar een beperkte hoeveelheid warmte kwijt. Rond 2005 zaten pc-chips op ongeveer 3,5 GHz; daarna steeg de klok veel langzamer (basisklok nog rond 3 à 4 GHz, turbo in 2024 tot 6,2 GHz). Je krijgt nog steeds meer transistors, maar je mag ze niet allemaal harder laten werken. Bron: H. Sutter, "The Free Lunch Is Over", Dr. Dobb's Journal 30(3), maart 2005; Intel, specificaties Core i9-14900KS.
 -->
 
 ---

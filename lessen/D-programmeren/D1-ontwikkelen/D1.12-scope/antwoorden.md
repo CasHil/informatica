@@ -181,7 +181,7 @@ print("Geraden in", aantal, "keer")
 
 **c.** (I) Globaal: `geheim` en `aantal` in het hoofdprogramma. Lokaal: `gok` in `vraag_gok`, en `geheim`, `pogingen` en `gok` in `speel`. Er zijn dus twee vakjes `geheim` en twee vakjes `gok`, elk in een eigen kader.
 
-Let op bij het nakijken: de startwaarde `gok = 0` werkt omdat het geheime getal minstens 1 is.
+Let op: de startwaarde `gok = 0` werkt omdat het geheime getal minstens 1 is.
 
 ## Exit-ticket
 

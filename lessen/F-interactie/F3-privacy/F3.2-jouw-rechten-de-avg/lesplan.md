@@ -93,7 +93,7 @@ Ik zeg tot slide 5 niets over de AVG. Vragen die helpen: "Wat wil je dat het bed
 | 1 | "Eerst zeg ik wat dit is. In het onderwerp staan 'inzage' en het artikel, dan weet de lezer meteen bij welke afdeling het hoort." |
 | 2 | "Dan wie ik ben. Ze moeten mijn gegevens kunnen vinden, dus het adres van mijn account." |
 | 3 | "Nu de kern: een kopie en vier vragen. Ik schrijf ze uit, anders krijg ik alleen een bestand en geen uitleg." |
-| 4 | "Ze mogen vragen of ik echt ben wie ik zeg. Ik stuur een kopie van mijn identiteitsbewijs en schaaf het BSN en de pasfoto weg. Die hebben ze niet nodig." |
+| 4 | "Ze mogen controleren of ik echt ben wie ik zeg, maar niet standaard een kopie van mijn ID vragen. Ik mail vanaf mijn account. Pas als er twijfel blijft, stuur ik een kopie en scherm ik BSN en pasfoto af, met doel en datum erop." |
 | 5 | "Tot slot de termijn. Ik noem de maand, zodat ze weten dat ik het weet." |
 
 Ik benoem dat de brief de vier stappen van slide 14 volgt.

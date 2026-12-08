@@ -239,31 +239,30 @@ clicks: 1
 class: cols-2-slide
 ---
 
-# Cognitive computing: AI die met jou meedenkt
+# Cognitive computing: systemen die leren van data
 
 <div class="cols-2">
 <div>
 
 **Het systeem**
 
-Neemt waar, leert en redeneert, ook bij rommelige invoer zoals taal en beeld.
+Neemt waar, leert van data en redeneert, ook bij taal en beeld.
 
 </div>
 <div v-click>
 
-**De mens**
+**Anders dan vaste regels**
 
-Houdt de eindbeslissing. Een arts krijgt advies, geen bevel.
+Geen vooraf geschreven regel voor elk geval, maar omgaan met onzekerheid.
 
 </div>
 </div>
 
 <!--
-UITLEG stap 3 (0:28 tot 0:30). Eén nieuw idee: cognitive computing als naam voor AI die menselijke denkprocessen nabootst en samenwerkt met een mens.
+UITLEG stap 3 (0:28 tot 0:30). Eén nieuw idee: cognitive computing als naam van dit thema voor AI-systemen die waarnemen, leren van data en redeneren, en anders werken dan programma's met vaste regels.
 Waarnemen, leren en redeneren werk ik hier nog niet uit: dat is de volgende les. Zeg dat: "Volgende week ontleden we die drie."
 Voorbeeld dat de klas kent: een systeem dat röntgenfoto's bekijkt en de arts een lijst met kansen geeft.
-Verschil met AI in het algemeen: cognitive computing benadrukt de samenwerking met de mens en het omgaan met onzekerheid. In de praktijk loopt het door elkaar; dat mag ik eerlijk zeggen.
-nakijken: omschrijving van cognitive computing tegen de tekst van het examenprogramma (examenblad.nl) of de module op ieni.github.io/inf2019.
+Het examenprogramma definieert cognitive computing niet: I1 vraagt de processen voor intelligent gedrag en I2 de kenmerken en het verschil met traditionele digitale artefacten. In de praktijk lopen "cognitive computing" en "AI" door elkaar; dat zeg ik er eerlijk bij. Bron: Examenprogramma informatica havo/vwo (vanaf 2019), examenblad.nl; keuzethemas.nl/keuzemodule/cognitive-computing.
 -->
 
 ---
@@ -272,7 +271,7 @@ clicks: 1
 
 # Welke omschrijving past bij cognitive computing?
 
-<Keuze :opties="['Een snelle computer', 'Een programma dat alleen rekent', 'Een rekenmachine met geheugen', 'Een systeem dat waarneemt, leert en een mens adviseert']" :goed="3" />
+<Keuze :opties="['Een snelle computer', 'Een programma dat alleen rekent', 'Een rekenmachine met geheugen', 'Een systeem dat waarneemt, leert van data en redeneert']" :goed="3" />
 
 <!--
 CONTROLE 3 (0:30 tot 0:32). Doel 3. Wisbordjes. Antwoord: D.
@@ -336,7 +335,7 @@ Alles is op papier te doen. Opdracht 5 (computer) is huiswerk of extra. Havo: op
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
-Antwoorden: 1 Wat doet het bij een situatie die niemand voorzag? 2 Bijvoorbeeld een lift en een foto-app die honden vindt. 3 AI die waarneemt, leert en redeneert en met een mens samenwerkt.
+Antwoorden: 1 Wat doet het bij een situatie die niemand voorzag? 2 Bijvoorbeeld een lift en een foto-app die honden vindt. 3 Een AI-systeem dat waarneemt, leert van data en redeneert, in plaats van alleen vaste regels te volgen.
 Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 1, dan stel ik aan het begin van I1.2 de ophaalvraag over de test nog een keer.
 -->
 

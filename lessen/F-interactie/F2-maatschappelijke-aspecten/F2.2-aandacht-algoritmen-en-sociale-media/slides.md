@@ -307,7 +307,7 @@ Er is geen goed antwoord. Zet je standpunt op je wisbordje: ja, ja onder voorwaa
 CONTROLE 4, A4 standpunt vooraf (0:33 tot 0:35). Iedereen schrijft J, V (ja onder voorwaarden) of N, op mijn teken tegelijk omhoog. Ik tel zonder te oordelen. Ik zeg niet welk standpunt ik heb.
 Vraag één leerling per standpunt: "Wat is je belangrijkste reden?" Dat zijn nog geen argumenten van het werkblad.
 Zeg: aan het eind van de les schrijf je je standpunt opnieuw op. Het mag veranderen of gelijk blijven. Het gaat om je reden.
-Wat de wet nu zegt: de Europese Digital Services Act eist van de grootste platforms dat ze een feed aanbieden die niet op je profiel is gebaseerd (nakijken: artikel 38). Noem het als feit, niet als antwoord.
+Wat de wet nu zegt: artikel 38 van de Europese Digital Services Act eist van de grootste platforms dat ze een feed aanbieden die niet op je profiel is gebaseerd. Noem het als feit, niet als antwoord. Bron: Verordening (EU) 2022/2065 (Digitaledienstenverordening / DSA), art. 38.
 -->
 
 ---

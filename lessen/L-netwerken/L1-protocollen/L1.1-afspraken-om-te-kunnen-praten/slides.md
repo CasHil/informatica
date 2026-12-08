@@ -337,7 +337,7 @@ build: words
 # Een protocol dat iedereen mag lezen, is een <Marker>standaard</Marker>
 
 <!--
-UITLEG stap 4 (0:32). Eén zin uitleg: zo'n beschrijving is openbaar, bijvoorbeeld in een document van de IETF (Internet Engineering Task Force), een RFC (Request for Comments) genoemd. HTTP, SMTP en IP hebben allemaal zo'n document (HTTP: RFC 9110, SMTP: RFC 5321; nakijken: nummers).
+UITLEG stap 4 (0:32). Eén zin uitleg: zo'n beschrijving is openbaar, bijvoorbeeld in een document van de IETF (Internet Engineering Task Force), een RFC (Request for Comments) genoemd. HTTP, SMTP en IP hebben allemaal zo'n document (HTTP: RFC 9110, SMTP: RFC 5321). Bron: R. Fielding, M. Nottingham & J. Reschke (2022), HTTP Semantics, RFC 9110; J. Klensin (2008), Simple Mail Transfer Protocol, RFC 5321 (rfc-editor.org).
 Daarom kan jouw browser praten met elke webserver op aarde, ook die van een fabrikant die je niet kent: hij hoeft alleen de beschrijving te volgen.
 -->
 

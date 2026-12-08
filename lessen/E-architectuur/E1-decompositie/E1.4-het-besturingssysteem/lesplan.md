@@ -211,7 +211,7 @@ Slide 19 is de vooruitblik: de processor begrijpt alleen machinecode, jouw Pytho
 | Tekst (T) | Zet T in vakje 4, daarna 5, daarna 6 | Zet T in mijn 1e, 2e en 3e vakje |
 | Beheerder | niet aanwezig | (1) Geef om de beurt één stap vrij: Muziek, Chat, Spel, Tekst. (2) Wijs elk programma eigen vakjes aan: Muziek 1 tot 3, Chat 4 tot 6, Spel 7 tot 9, Tekst 10 tot 12. (3) Schrijft iemand in een vakje dat niet van hem is? Stop dat programma. |
 
-- Feitelijke bronnen voor docent: de duur van één beurt ("enkele tot tientallen milliseconden") is een ordegrootte die per besturingssysteem verschilt; ik noem alleen "enkele milliseconden" en "honderden keren per seconde" als ruwe schatting. nakijken: zoek zo nodig de actuele waarde voor Linux of Windows op voordat je een precies getal noemt.
+- Feitelijke bronnen voor docent: de duur van één beurt ("enkele tot tientallen milliseconden") is een ordegrootte die per besturingssysteem verschilt (bron: Linux Kernel Documentation, EEVDF Scheduler (docs.kernel.org); Microsoft Learn, Scheduling (learn.microsoft.com), https://docs.kernel.org/scheduler/sched-eevdf.html, geraadpleegd 2026-12-08). Ik noem alleen "enkele milliseconden" en "honderden keren per seconde" als ruwe schatting.
 - Taakbeheer voor opdracht 4: Windows `Ctrl+Shift+Esc`, macOS Activiteitenweergave (in Spotlight), Chromebook `Zoeken+Esc`. Op schoolcomputers kan dit geblokkeerd zijn: dan doen leerlingen het thuis, of de docent laat het één keer zien.
 - Voor opdracht 6: Python 3 (elke versie vanaf 3.8). Er staan geen foutmeldingen in deze les, dus verschillen tussen Python-versies spelen niet.
 - Slide 9, 11 en 12 zijn click-driven (`<Beurten>`, `<Vakken>`, `<Keten>`): klik in het venster dat de klas ziet; terug en springen werkt.

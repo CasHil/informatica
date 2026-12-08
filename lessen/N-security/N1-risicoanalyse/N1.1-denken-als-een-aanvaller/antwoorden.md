@@ -14,7 +14,7 @@
 | 2 | wie er thuis is (de gewoontes) | een inbreker, geld | de app deelt beelden zonder versleuteling op open wifi | de inbreker ziet wanneer het huis leeg is |
 | 3 | de werking van de deurbel (hij moet bellen) | een pestkop, plezier | de wifi heeft een zwak wachtwoord | de deurbel gaat uit of gaat steeds af |
 
-Let op bij het nakijken: de kwetsbaarheid is een zwakke plek ("de app deelt beelden zonder versleuteling"), niet wat er daarna gebeurt ("iemand ziet ze"). Dat laatste is de bedreiging.
+Let op: de kwetsbaarheid is een zwakke plek ("de app deelt beelden zonder versleuteling"), niet wat er daarna gebeurt ("iemand ziet ze"). Dat laatste is de bedreiging.
 
 **b.** (T1) De thermostaat: de eerste zin is een **activum** (de gegevens over wanneer niemand thuis is); de tweede een **aanvaller** met een motief (wil weten wanneer het huis leeg is); de derde een **kwetsbaarheid** (geen versleuteling); de vierde een **bedreiging** (iemand ziet mee wanneer je weg bent).
 

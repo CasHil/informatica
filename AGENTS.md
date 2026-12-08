@@ -27,7 +27,7 @@ A complete, ready-to-teach Dutch computer science (informatica) curriculum for h
 | `scripts/check_lessen.py` | Structure check; a step in the "Checks" CI job |
 | `scripts/site.mjs`, `site-dia.mjs`, `site.css`, `site.json` | The public site (informatica.cashil.dev): domain and lesson pages, worksheet PDFs and all decks in `dist/site/` |
 | `scripts/publiceer.mjs` | Build the site from main and deploy it to Cloudflare Pages |
-| `scripts/nakijken.py`, `feitencheck/` | List the `nakijken:` notes; the fact-check brief and its reports (`rapport-<domein>.jsonl`) |
+| `scripts/nakijken.py`, `feitencheck/` | List the `nakijken:` notes; the fact-check brief (`BRIEF.md`), its reports (`rapport-<domein>.jsonl`) and how to apply them (`TOEPASSEN.md`) |
 
 Decks use Casper's brand theme from `../slidev-brand/theme` (colours, font, layouts `cover`, `default`, `statement`, `divider`, `end`, components `Marker`, `Stagger`, `Stat`). Read `../slidev-brand/DESIGN.md`. Lesson decks differ from talk decks in three ways, on purpose:
 

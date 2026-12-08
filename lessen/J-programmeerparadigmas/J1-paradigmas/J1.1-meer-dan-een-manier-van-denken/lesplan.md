@@ -185,7 +185,7 @@ Slide 18 is de vooruitblik: in de volgende les kijken we naar een paradigma waar
 | `x = min(l)` is imperatief want er staat `=` | Moment 3, regel 3 | Steeds vragen: "Wie bedenkt de stappen?" | De toekenning bewaart alleen het antwoord. De grens is een glijdende schaal, geen scherpe lijn | Hypothese |
 | Declaratief is altijd beter (korter) | Opdracht 4 | Slide 13: de grens is een glijdende schaal | Opdracht 4b: je kunt niet ingrijpen in de stappen; soms wil je dat wel | Hypothese |
 
-Over de indeling: leerboeken verdelen de paradigma's niet allemaal hetzelfde. Ik volg de gangbare tweedeling: imperatief (met objectgeoriënteerd daarbovenop) tegenover declaratief (functioneel en logisch). nakijken: of het examenprogramma of de schoolmethode een andere indeling hanteert.
+Over de indeling: leerboeken verdelen de paradigma's niet allemaal hetzelfde. Ik volg de gangbare tweedeling: imperatief (met objectgeoriënteerd daarbovenop) tegenover declaratief (functioneel en logisch) (bron: Examenprogramma informatica havo/vwo (examenblad.nl), subdomein J; H.C. Cunningham, Exploring Languages with Interpreters and Functional Programming, h. 2, https://examenblad.nl/2021/vwo/documenten/examenprogramma-informatica-havo-vwo, geraadpleegd 2026-12-08).
 
 ## Materiaal
 

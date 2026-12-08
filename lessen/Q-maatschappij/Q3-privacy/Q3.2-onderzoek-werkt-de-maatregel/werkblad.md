@@ -80,7 +80,7 @@ Het verschil is hetzelfde. Waarom is het bewijs niet hetzelfde? ................
 
 **b. (thuis)** Nederland kreeg in 2016 een meldplicht voor datalekken. Daarna steeg het aantal gemelde datalekken sterk. Een politicus zegt: "Door de wet is Nederland onveiliger geworden." Wat meet het aantal meldingen? Wat meet het niet? Wat is er mis met de conclusie van de politicus? ........................................................
 
-nakijken: de cijfers per jaar staan op autoriteitpersoonsgegevens.nl; zoek ze op als je ze wilt gebruiken.
+De cijfers per jaar staan op autoriteitpersoonsgegevens.nl; zoek ze op als je ze wilt gebruiken (bron: Autoriteit Persoonsgegevens, Rapportages datalekken).
 
 ## Opdracht 6 (huiswerk, ongeveer 15 minuten, met Python)
 

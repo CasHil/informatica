@@ -54,13 +54,13 @@ Veelgemaakte fout: 500 bij a. De leerling denkt dat elke fout een serverfout is.
 
 ## Opdracht 6
 
-(T1) Met een echte browser verschilt het. Voor example.com verwacht je: eerste verzoek statuscode 200, en meestal weinig verzoeken (bij de voorpagina vaak één of twee). Kopregels zoals Content-Type of Content-Length staan erbij. Controleer zelf wat de leerling opschrijft; er is geen vast antwoord. (nakijken: bij de proef in de klas kan de site zijn aangepast.)
+(T1) Met een echte browser verschilt het. Voor example.com verwacht je: eerste verzoek statuscode 200, en meestal weinig verzoeken (bij de voorpagina vaak één of twee). Kopregels zoals Content-Type of Content-Length staan erbij. Controleer zelf wat de leerling opschrijft; er is geen vast antwoord. (Let op: bij de proef in de klas kan de site zijn aangepast.)
 
 ## Opdracht 7
 
 **a.** (T1) Verwacht: 200 OK, een kopregel Content-Type met text/html en het begin van een HTML-pagina met de titel "Example Domain". Het programma is gecontroleerd tegen een lokale server: het verzoek dat Python stuurt is `GET / HTTP/1.1`, `Host: example.com` en `Accept-Encoding: identity`. Dat is hetzelfde als op slide 4.
 
-**b.** (T2) Verwacht: 404 (niet gevonden). (nakijken: bij example.com kan dit veranderen, bijvoorbeeld in een 3xx of een eigen foutpagina.) Waar het om gaat: een pad dat niet bestaat geeft 4xx, geen 5xx.
+**b.** (T2) Verwacht: 404 (niet gevonden). (Let op: bij example.com kan dit veranderen, bijvoorbeeld in een 3xx of een eigen foutpagina.) Waar het om gaat: een pad dat niet bestaat geeft 4xx, geen 5xx.
 
 ## Exit-ticket
 

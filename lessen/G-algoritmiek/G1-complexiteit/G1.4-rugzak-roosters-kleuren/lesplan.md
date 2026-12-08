@@ -125,7 +125,7 @@ Vijf controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbord
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Past tent, eten, waterfles, regenjas, boek in 10 kg? | B (nee, 12 kg) | 1 | De som voorwerp voor voorwerp samen nalopen |
 | 2 | 9 | Twintig voorwerpen: hoeveel rugzakken? | D (ongeveer een miljoen) | 2 | Slide 5, drie klikken: elk voorwerp verdubbelt |
-| 3 | 11 | Klopt deze kleuring? | C (één botsing, A en H) | 1 | Per kant nakijken: 12 kanten, 12 stappen |
+| 3 | 11 | Klopt deze kleuring? | C (één botsing, A en H) | 1 | Per kant nakijken (12 kanten, 12 stappen) |
 | 4 | 14 | Een bedrijf plant 15 klussen in 4 tijdvakken. Welk probleem? | B (kleuren) | 3 | Slide 13: wat zijn de knopen, wat zijn de kanten? |
 | 5 | 16 | R, K of G bij drie situaties | R, G, K | 3 | Werkblad opdracht 2a samen doen |
 

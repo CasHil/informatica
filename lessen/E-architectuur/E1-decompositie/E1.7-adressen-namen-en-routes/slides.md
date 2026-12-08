@@ -147,7 +147,7 @@ UITLEG stap 2 (0:19 tot 0:21). Eén nieuw idee: een langer adres lost het tekort
 Dit is een IPv6-adres: acht groepen van vier hexadecimale tekens (zoals bij C4.2), nullen mag je weglaten met twee dubbele punten. Het voorbeeld hoort bij een voorbeeldreeks, net als de IPv4-voorbeelden.
 128 bits tegen 32 bits: 2^96 keer zoveel adressen, dus voor het aantal apparaten is er nooit meer een tekort. Ik noem dat getal niet, het gaat om het idee.
 Wat ik bewust niet doe: IPv6 uitleggen of laten omrekenen. Havo: het idee. Vwo: opdracht 5 van het werkblad rekent het na.
-Feit om te noemen: in 2011 deelde de wereldwijde beheerder (IANA) de laatste IPv4-blokken uit (nakijken: bron IANA, zie lesplan).
+Feit om te noemen: in 2011 deelde de wereldwijde beheerder (IANA) de laatste IPv4-blokken uit. Bron: NRO (3 februari 2011), Free Pool of IPv4 Address Space Depleted (nro.net).
 -->
 
 ---

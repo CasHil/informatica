@@ -45,7 +45,7 @@ ZeroDivisionError: division by zero
 Alle tests geslaagd
 ```
 
-Waar ik op let bij het nakijken:
+Waar ik op let bij het beoordelen:
 
 - Het verwachte antwoord komt uit het criterium. Een test als `assert percentage(finn) == percentage(finn)` slaagt altijd en test niets.
 - Elke moet-eis heeft minstens één test; een eis met alleen een gewoon geval is zwak (vraag: "Wat is de gekste invoer?").

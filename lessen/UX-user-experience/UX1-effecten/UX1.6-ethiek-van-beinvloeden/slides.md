@@ -268,7 +268,7 @@ Dommel Slot staat standaard aan. Om 23:00 sluit het je telefoon tot 6:00. Uitzet
 <!--
 UITLEG stap 4 (0:34 tot 0:36). Eén nieuw idee: ook een goedbedoeld ontwerp kan de toets op "mijn doel" lastig maken, want iemand anders heeft bepaald wat goed voor jou is. Dit heet in het vak paternalisme (noem het één keer; geen toetsstof).
 Eerst vragen: "Wat vind je hiervan?" Twee of drie meningen, niet beantwoorden. Het slot is zichtbaar bij het installeren en uitzetten kan met één tik, dus toets 1 en 3 slagen ongeveer. Toets 2 is lastig.
-Wat er niet bij komt: de wet over standaardinstellingen (nakijken: AVG, privacy by default, alleen voor gegevens; niet voor gedrag).
+Wat er niet bij komt: de wet over standaardinstellingen (AVG, privacy by default in artikel 25 lid 2, geldt alleen voor persoonsgegevens en niet voor gedrag). Bron: EDPB, Richtsnoeren 4/2019 over artikel 25 AVG (v2.0, NL).
 -->
 
 ---

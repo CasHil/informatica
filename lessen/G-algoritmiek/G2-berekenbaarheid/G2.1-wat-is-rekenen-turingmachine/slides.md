@@ -262,7 +262,7 @@ clicks: 4
 <!--
 UITLEG stap 4 (0:27 tot 0:30). Eén nieuw idee: dezelfde berekening kun je op verschillende niveaus beschrijven. Klik per niveau; vraag eerst: "Wat moet de uitvoerder hier al kunnen?"
 Klik 1: Python. "print(3 + 2). Eén opdracht. De uitvoerder kent getallen en optellen." Klik 2: machinetaal uit E1.3 (cel 7 bevat 3, cel 8 bevat 2): "LAAD 7, TEL 8, BEWAAR 9, STOP: vier opdrachten, de processor kent het geheugen en optellen." Klik 3: Turingmachine: "acht stappen en kent alleen lezen, schrijven en één vakje opschuiven." Klik 4: "Alle drie geven 5. Hoe lager het niveau, hoe meer stappen, en hoe minder de uitvoerder hoeft te begrijpen."
-Voor de vwo-leerlingen één zin extra, de stelling van Church en Turing: iedere berekening die je met een algoritme kunt beschrijven, kan ook zo'n machine uitvoeren. Dat is een stelling die niemand heeft bewezen, maar waar in bijna negentig jaar geen tegenvoorbeeld voor is gevonden. Over twee lessen (G2.3): wat zo'n machine niet kan.
+Voor de vwo-leerlingen één zin extra, de stelling van Church en Turing: iedere berekening die je met een algoritme kunt beschrijven, kan ook zo'n machine uitvoeren. Dat is een these die niemand heeft bewezen, maar waar in ruim negentig jaar geen tegenvoorbeeld voor is gevonden. Over twee lessen (G2.3): wat zo'n machine niet kan. Bron: B.J. Copeland, The Church-Turing Thesis, Stanford Encyclopedia of Philosophy.
 Verbind met E1.5: een Python-programma wordt uiteindelijk machinecode, en machinecode bestaat uit kleine stappen.
 -->
 

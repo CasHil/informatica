@@ -196,8 +196,8 @@ Slide 18 is de afsluiting: drie modellen van de gebruiker (oog, geheugen en aand
 - [Tikbladen](tikbladen.svg): vier borden op A4 liggend, printen op 100% (geen "passend maken"), één per tweetal. Zonder printer: tekenen met een liniaal (afmetingen op het werkblad). Dit blad is nodig voor de ontdekking en dient doel 1.
 - Wisbordjes en stiften (controlemomenten bij alle doelen), pennen en een klok of stopwatch (de tikproef, doel 1), briefjes voor het exit-ticket, rekenmachines.
 - Slide 4, 7 en 9 zijn interactief en hangen niet aan het kliknummer; bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
-- Bronnen (nakijken: cijfers en formules heb ik niet naast de bronteksten gelegd):
-  - Fitts, "The information capacity of the human motor system in controlling the amplitude of movement", Journal of Experimental Psychology, 1954. De vorm ID = log2(D/W + 1) is de variant van MacKenzie (1992), nakijken.
+- Bronnen (geraadpleegd 2026-12-08):
+  - Fitts, "The information capacity of the human motor system in controlling the amplitude of movement", Journal of Experimental Psychology, 1954. De vorm ID = log2(D/W + 1) is de variant van MacKenzie: hij stelde haar al voor in 1989 en maakte haar in 1992 bekend in HCI (bron: MacKenzie (1989), A note on the information-theoretic basis for Fitts' law, Journal of Motor Behavior 21(3), 323–330, https://doi.org/10.1080/00222895.1989.10735486; MacKenzie (1992), Human–Computer Interaction 7(1), 91–139, geraadpleegd 2026-12-08).
   - Hick, "On the rate of gain of information", Quarterly Journal of Experimental Psychology, 1952; Hyman, "Stimulus information as a determinant of reaction time", Journal of Experimental Psychology, 1953.
   - Voorbeeldwaarden a = 0,1 s en b = 0,12 s per bit (Fitts) en a = 0,2 s en b = 0,15 s (Hick) zijn bedacht ter illustratie, geen metingen.
 - Onderdelen in `components/`: `Bladen.vue` (de vier borden op schaal), `Tikdata.vue` (klasgegevens met balken), `Fitts.vue` (schuifjes en rand), `Hick.vue` (balken per klik), `Beslis.vue` (twee ontwerpen, per klik).

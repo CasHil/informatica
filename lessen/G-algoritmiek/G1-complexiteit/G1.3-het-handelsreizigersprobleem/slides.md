@@ -216,7 +216,7 @@ layout: statement
 <!--
 UITLEG stap 2 (0:27 tot 0:29). De naam: het handelsreizigersprobleem is een klassiek moeilijk probleem. "Klassiek" omdat het al meer dan zestig jaar bekend is; "moeilijk" omdat niemand een methode kent die voor elke invoer snel (polynomiaal) is.
 Eerlijk en precies: er bestaan slimmere methodes dan alles proberen. Een methode met ongeveer n² · 2ⁿ stappen werkt voor 30 steden in een kwartier. Maar 2ⁿ is nog steeds exponentieel: bij 60 steden duurt het ruim honderdduizend jaar. Wat niemand weet, is of er een snelle methode bestaat. Bewezen dat het niet kan is het ook niet. Dat is een open vraag.
-Voor bepaalde invoeren zijn heel grote rondreizen wel opgelost, met slimme methodes en veel rekentijd (nakijken: de bron staat bij Materiaal). Dat zegt niets over alle invoeren.
+Voor bepaalde invoeren zijn heel grote rondreizen wel opgelost, met slimme methodes en veel rekentijd. Dat zegt niets over alle invoeren. Bron: Applegate, Bixby, Chvátal, Cook, Espinoza, Goycoolea, Helsgaun: pla85900 (University of Waterloo, TSP-pagina).
 Vwo: de naam voor "nakijken is snel" en "vinden is moeilijk" komt in G1.6 (alleen vwo). Havo hoeft de naam niet te kennen.
 Misconceptie: "moeilijk" betekent niet "onmogelijk" en ook niet "een snellere computer lost het wel op".
 -->

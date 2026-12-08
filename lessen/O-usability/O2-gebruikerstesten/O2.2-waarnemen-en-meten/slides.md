@@ -156,7 +156,7 @@ clicks: 4
 UITLEG stap 2 (0:15 tot 0:18). Eén nieuw idee: de vier metingen. Een klik per rij; eerst de klas laten zeggen wat de volgende rij is.
 De klas voorspelt de volgende rij en let op: doet hij het, of zegt hij het? Een leerling verklaart per rij waarom het gedrag of een mening is.
 Eerste drie: wat de tester doet (gedrag). Vierde: wat de tester vindt (mening), met een vaste vraag omgezet in een getal.
-Naam voor het vak: effectiviteit, efficiëntie en tevredenheid, uit de norm ISO 9241-11 (nakijken: jaar). Ik noem het één keer en gebruik verder de woorden op de slide.
+Naam voor het vak: effectiviteit, efficiëntie en tevredenheid, uit de norm ISO 9241-11 (uitgave 2018). Bron: ISO 9241-11:2018, herziening van ISO 9241-11:1998. Ik noem het één keer en gebruik verder de woorden op de slide.
 Rapporteer bij vijf testers "4 van de 5" en niet "80 procent": bij vijf testers is één tester al 20 procent.
 Er komt bewust niet bij: gemiddelde en spreiding (vwo op het werkblad), vragenlijsten behalve SUS.
 Gedrag tegenover mening: bij de eerste drie metingen kijk je naar wat de tester doet, bij tevredenheid naar wat hij zegt. Vraag bij elke rij: "Doet hij het, of zegt hij het?"
@@ -191,7 +191,7 @@ UITLEG stap 3 (0:19 tot 0:23). Eén nieuw idee: tien stellingen, antwoord 1 (hel
 Eerst voorspellen: "Wat denk je dat deze tester van de app vindt?" Dan klikken. De klas let op de cursieve stellingen: die draaien om. Na klik 2 verklaart een leerling waarom.
 Klik 1: oneven stellingen (positief): punten = antwoord min 1. Klik 2: even stellingen (negatief, cursief): punten = 5 min antwoord. Waarom omdraaien? Een tester die overal 5 invult, krijgt dan geen hoge score. Dat trekt "ja zeggen" tegen.
 Klik 3: tel de punten bij elkaar: 29. Klik 4: maal 2,5, zodat het bereik 0 tot 100 is: 72,5.
-Vergelijk: een score rond 68 geldt in de literatuur als gemiddeld (nakijken: Sauro). Eén tester zegt weinig; rapporteer het gemiddelde van de testers.
+Vergelijk: een score rond 68 geldt in de literatuur als gemiddeld. Bron: Jeff Sauro, Measuring Usability with the System Usability Scale (SUS), measuringu.com/sus, geraadpleegd 2026-12-08. Eén tester zegt weinig; rapporteer het gemiddelde van de testers.
 Er komt bewust niet bij: waarom 2,5; de spreiding.
 -->
 

@@ -252,7 +252,7 @@ Hoe kan dat? Wat telt als "in gevaar"?
 <!--
 UITLEG stap 3 (0:21 tot 0:23). Eén nieuw idee: een percentage "banen in gevaar" hangt af van hoe je telt. Voorspel eerst: "Twee onderzoeken naar hetzelfde. Is één fout?"
 Klik 1: een onderzoek uit 2013 kwam op ongeveer 47% van de banen (Verenigde Staten) met een hoge kans om te worden geautomatiseerd. Klik 2: een onderzoek uit 2016 van de OECD kwam op ongeveer 9% (gemiddeld over 21 landen). Klik 3: de vraag. Eén van de verschillen: het eerste keek naar hele beroepen, het tweede naar de taken binnen banen van echte werknemers. Dat is precies wat we net zagen bij Noor.
-nakijken: de exacte percentages, jaartallen, landen en de bronnen (Frey en Osborne; Arntz, Gregory en Zierahn voor de OECD) in Materiaal van het lesplan. Zeg "ongeveer". Zet geen onderzoeker neer als fout: de twee onderzoeken beantwoorden iets verschillends.
+Zeg "ongeveer". Bron: Arntz, Gregory en Zierahn (2016), OECD Working Paper 189; Frey en Osborne (2013, gepubliceerd 2017), Technological Forecasting and Social Change 114. Zet geen onderzoeker neer als fout: de twee onderzoeken beantwoorden iets verschillends.
 Wat er niet bij komt: wie er gelijk heeft.
 -->
 

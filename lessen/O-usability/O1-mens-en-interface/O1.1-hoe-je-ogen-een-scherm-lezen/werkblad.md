@@ -21,7 +21,7 @@ Valt het doel direct op (één kenmerk is anders), of moet je zoeken (een combin
 
 ## Opdracht 2: de duim
 
-Steek je duim uit op armlengte, met één oog dicht. De breedte van je duimnagel is ongeveer **2 graden**. Alleen binnen die 2 graden zie je scherp.
+Steek je duim uit op armlengte, met één oog dicht. De breedte van je duim is ongeveer **2 graden**. Alleen binnen die 2 graden zie je scherp.
 
 **a.** Op 60 cm afstand is 2 graden ongeveer 2 cm breed. Een computerscherm is 52 cm breed. Hoeveel keer past je scherpe plekje naast elkaar in de breedte van het scherm? Rond af op een heel getal.
 

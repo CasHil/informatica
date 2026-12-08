@@ -34,7 +34,7 @@ Gezocht: het grootste n waarvoor het aantal stappen hoogstens het genoemde aanta
 | --- | --- | --- | --- | --- | --- | --- |
 | aantal stappen | | | | | | |
 
-Bij 2ⁿ past het getal niet op je rekenmachine. Schrijf op hoe groot het ongeveer is (aantal cijfers) en of het groter is dan het aantal atomen in het heelal, ongeveer 10⁸⁰.
+Bij 2ⁿ past het getal niet op je rekenmachine. Schrijf op hoe groot het ongeveer is (aantal cijfers) en of het groter is dan het geschatte aantal atomen in het waarneembare heelal, ongeveer 10⁸⁰.
 
 ## Opdracht 3: snellere computers (havo)
 

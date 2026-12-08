@@ -63,7 +63,7 @@ Klik 0 (trede 1, camera): "J of N?" Wisbordje omhoog. Ik tel de N's en zet een s
 Klik 1 (trede 2, gezichtsherkenning): zelfde. Klik 2 (trede 3, aankomst genoteerd, ouders krijgen een bericht). Klik 3 (trede 4, camera's in de gangen). Klik 4 (trede 5, het systeem leest je gezicht).
 Geen discussie tot alle vijf er zijn. Daarna: "Waar stopte de eerste? Waar de laatste? Dezelfde feiten, andere grens. Hoe kan dat?" Twee of drie antwoorden, zonder oordeel.
 Laat op de kolommen "School wint" en "Jij levert in" letten: wie won wat, wie leverde wat in.
-Achtergrond voor mijzelf: de AI-verordening verbiedt emoties afleiden van mensen op school, behalve om medische of veiligheidsredenen. nakijken: artikel 5 lid 1 onder f, geldend sinds 2 februari 2025. Zeg het pas na de les als iemand ernaar vraagt.
+Achtergrond voor mijzelf: de AI-verordening verbiedt emoties afleiden van mensen op school, behalve om medische of veiligheidsredenen (artikel 5 lid 1 onder f, geldend sinds 2 februari 2025). Zeg het pas na de les als iemand ernaar vraagt. Bron: Verordening (EU) 2024/1689 (AI-verordening), art. 5 lid 1 onder f en art. 113.
 -->
 
 ---
@@ -211,9 +211,9 @@ clicks: 3
 <!--
 UITLEG stap 3 (0:22 tot 0:24). Eén nieuw idee: je kiest niet alleen "ja" of "nee": je kunt voorwaarden stellen.
 Klik 1: nodig voor het doel. "Wil de school alleen weten wie binnen is? Dan is een gezicht misschien te veel."
-Klik 2: minder ingrijpend. Een pasje doet hetzelfde, zonder je gezicht. Dit is het idee achter dataminimalisatie (nakijken: AVG artikel 5 lid 1 onder c): niet meer gegevens dan nodig.
+Klik 2: minder ingrijpend. Een pasje doet hetzelfde, zonder je gezicht. Dit is het idee achter dataminimalisatie (AVG artikel 5 lid 1 onder c): niet meer gegevens dan nodig. Bron: Verordening (EU) 2016/679 (AVG), art. 5 lid 1 onder c.
 Klik 3: nee kunnen zeggen. Uit F3.2: toestemming moet vrij zijn. Op school is nee zeggen lastig, want je wilt gewoon naar binnen. Dat telt mee.
-Achtergrond, alleen voor mijzelf: gezichtsherkenning om iemand te identificeren is in de AVG een bijzondere categorie, met een verbod en uitzonderingen. Nederland heeft er een eigen regel bij. nakijken: AVG artikel 9 en UAVG artikel 29, en wat de AP erover schrijft op autoriteitpersoonsgegevens.nl. Zeg nooit uit mijn hoofd "het mag" of "het mag niet".
+Achtergrond, alleen voor mijzelf: gezichtsherkenning om iemand te identificeren is in de AVG een bijzondere categorie, met een verbod en uitzonderingen (AVG artikel 9). Nederland heeft er een eigen regel bij (UAVG artikel 29, met een hoge drempel volgens de AP). Zeg nooit uit mijn hoofd "het mag" of "het mag niet". Bron: Verordening (EU) 2016/679 (AVG), art. 9; Uitvoeringswet AVG (UAVG), art. 29; Autoriteit Persoonsgegevens, Gezichtsherkenning / Biometrie (autoriteitpersoonsgegevens.nl).
 Wat er niet bij komt: een volledige juridische toets.
 -->
 
@@ -253,7 +253,7 @@ UITLEG stap 4 (0:26 tot 0:28). Eén nieuw idee: dezelfde keuze kun je met drie v
 Klik 1: gevolgen. "Tel wat er gebeurt: wie wint, wie verliest, hoeveel." Voorbeeld: de deur bespaart pasjes, maar iedereen laat zijn gezicht achter.
 Klik 2: plichten en rechten. "Er is een regel of recht, ook als het niet handig is." Voorbeeld: je hebt recht op je privéleven; de school heeft een zorgplicht.
 Klik 3: deugden. "Wat zou een eerlijk, zorgzaam, verstandig mens doen?" Voorbeeld: een school die je vertrouwt, filmt je niet in elke gang.
-Voor mijzelf: de drie heten gevolgenethiek, plichtethiek en deugdethiek. nakijken: gebruik de termen van de eigen methode. Ik noem de namen niet in de les.
+Voor mijzelf: de drie heten gevolgenethiek, plichtethiek en deugdethiek. Tip: gebruik de termen van de eigen methode. Ik noem de namen niet in de les.
 Wat er niet bij komt: de stromingen en hun bedenkers.
 -->
 

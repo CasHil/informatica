@@ -27,7 +27,7 @@ Dit is uitleg van hoofdregels, geen juridisch advies.
 | --- | --- | --- | --- | --- |
 | a (T1) | de maker van de afbeelding | nee, niet gevraagd | geen | mag niet (vindbaar in een zoekmachine is niet vrij) |
 | b (T1) | de fotograaf | ja, in CC BY-SA | niet nodig | mag, met vermelding; een aangepaste versie onder CC BY-SA |
-| c (T1) | de schrijver van het boek | niet gevraagd | geen: een citaat moet kort zijn ("in redelijke mate"), tien pagina's is veel | mag niet zonder toestemming |
+| c (T1) | de schrijver van het boek | niet gevraagd | geen: een citaat moet kort zijn (aantal en omvang door het doel gerechtvaardigd), tien pagina's is veel | mag niet zonder toestemming |
 | d (T1) | de schrijver | niet gevraagd | alleen de scan voor jezelf valt onder een kopie voor eigen gebruik | de scan voor jezelf mag; naar de klas mailen mag niet |
 | e (T2) | de maker van de bibliotheek | ja, in de MIT-licentie | niet nodig | mag, ook voor geld, als je de licentietekst en de vermelding van de maker meelevert |
 | f (T2) | in dienstverband meestal het bureau (werkgever, artikel 7 Auteurswet), tenzij anders afgesproken | n.v.t. | n.v.t. | het logo is van het bureau, tenzij het contract anders zegt |
@@ -38,7 +38,7 @@ Veelgemaakte fouten:
 - Bij c: "mag met bron". Een citaat moet kort zijn en in verband met je eigen betoog staan.
 - Bij d: de hele situatie als "mag" of als "mag niet" beoordelen; er zijn twee handelingen.
 
-nakijken: bij c en d de precieze regel (artikel 15a en 16b) en bij d of een schoolboek onder een andere regeling voor onderwijs valt.
+Bij c eist artikel 15a Auteurswet dat het citaat naar de regels van het maatschappelijk verkeer redelijkerwijs geoorloofd is en dat aantal en omvang van het geciteerde door het doel zijn gerechtvaardigd. Bij d staat artikel 16b lid 2 voor een boek alleen een klein gedeelte toe voor eigen oefening, studie of gebruik, niet om door te geven; de onderwijsexceptie (artikel 16) geldt alleen voor onderwijsinstellingen, niet voor een leerling die scans rondmailt. Bron: Auteurswet, artikel 15a, 16 en 16b.
 
 ## Opdracht 3
 
@@ -56,7 +56,7 @@ nakijken: bij c en d de precieze regel (artikel 15a en 16b) en bij d of een scho
 
 **c.** (T1) De tekst van de licentie en de melding van de maker (copyrightregel) in alle kopieën van het programma.
 
-nakijken: de MIT-voorwaarde ("de copyrightmelding en deze toestemmingstekst moeten in alle kopieën of grote delen staan") op opensource.org/license/mit.
+De MIT-voorwaarde ("de copyrightmelding en deze toestemmingstekst moeten in alle kopieën of grote delen staan") Bron: Open Source Initiative, The MIT License (opensource.org/license/mit).
 
 ## Opdracht 5
 

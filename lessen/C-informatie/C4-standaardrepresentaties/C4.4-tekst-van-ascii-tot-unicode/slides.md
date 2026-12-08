@@ -304,7 +304,7 @@ clicks: 3
 UITLEG toepassing (0:31 tot 0:34). Geen nieuw idee, een verklaring voor iets wat ze al deden. Een bestand bevat alleen bytes, geen letters. De schrijver kiest een encoding, de lezer moet dezelfde kiezen.
 In het bestand staat gasten.txt met de gast Zoë: 5A 6F C3 AB. Voorspel eerst: "Wat leest een lezer met een andere afspraak?" Ik zeg waarop de klas let: de bytes blijven gelijk. Een leerling verklaart waarom ZoÃ« verschijnt.
 Klik 1: dezelfde afspraak (UTF-8): Zoë. Klik 2: een westerse tabel (Latin-1) leest C3 en AB als twee losse tekens: Ã en «. Dat geeft ZoÃ«. Klik 3: ASCII kent geen byte boven 127: UnicodeDecodeError.
-Daarom zet je in open altijd encoding="utf-8" erbij: dan is de afspraak niet afhankelijk van de computer. Op sommige computers (vooral Windows) kiest Python zonder dit argument een andere, westerse tabel.
+Daarom zet je in open altijd encoding="utf-8" erbij: dan is de afspraak niet afhankelijk van de computer. Tot en met Python 3.14 kiest Python zonder dit argument op Windows de systeemcodering (zoals cp1252); vanaf Python 3.15 is UTF-8 standaard. Bron: PEP 686 — Make UTF-8 mode default (peps.python.org).
 -->
 
 ---

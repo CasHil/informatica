@@ -34,7 +34,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit E1.7. Iedereen schrijft, op mijn teken t
 Goed: D. Zonder adres kan er geen pakketje met een Aan worden gemaakt, dus de browser meldt dat de server niet gevonden is.
 Wie A kiest, denkt dat een router namen kan oplossen: dat deed R1 in het rollenspel van E1.7 niet. Wie B kiest, vergeet dat Aan een adres moet zijn. Wie C kiest, denkt dat een computer adressen verzint: wie het netwerk beheert, geeft de adressen uit (L2.1).
 Tweede vraag, mondeling, uit L1.4: "Wat gebeurt er met een pakketje als de rij van een router vol is?" (het valt weg). Ik wacht minstens drie seconden en kies een leerling met een naamstokje; een tweede leerling zegt het in eigen woorden. Wie "het wacht langer" zegt, denkt aan een rij die nooit vol raakt: herhaal dat er een vast aantal plekken is. Dat heb ik straks nodig bij de loketten.
-Koppel door: "Er zijn ruim driehonderd miljoen domeinnamen. Wie heeft het boek met al die namen?" (nakijken: het aantal wisselt per jaar; zie Materiaal.)
+Koppel door: "Er zijn ruim vierhonderd miljoen domeinnamen. Wie heeft het boek met al die namen?" (411,6 miljoen aan het eind van Q3 2026; het aantal wisselt per kwartaal; zie Materiaal.) Bron: Verisign, The Domain Name Industry Brief (DNIB), Q3 2026 (dnib.com).
 Minder dan 80% goed: één minuut terug naar het telefoonboek van E1.7.
 -->
 

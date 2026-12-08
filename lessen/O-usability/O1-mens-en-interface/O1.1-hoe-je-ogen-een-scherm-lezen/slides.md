@@ -121,11 +121,11 @@ layout: statement
 
 # Hoe groot is jouw scherpe plekje?
 
-Steek je duim uit op armlengte. De breedte van je duimnagel is ongeveer twee graden.
+Steek je duim uit op armlengte. De breedte van je duim is ongeveer twee graden.
 
 <!--
 UITLEG stap 2 (0:17 tot 0:19). Eén nieuw idee: je ziet maar in een heel klein gebied scherp. Dat noemen we de fovea (het kuiltje in het netvlies, het vlies achterin je oog met lichtgevoelige cellen; één woord, mag je opschrijven).
-Doe het voor: duim uit, één oog dicht. Alleen wat achter je nagel past, zie je echt scherp. De rest is wazig, ook al lijkt het niet zo.
+Doe het voor: duim uit, één oog dicht. Alleen wat achter je duim past, zie je echt scherp. De rest is wazig, ook al lijkt het niet zo.
 "Waarom merk je dat niet?" Omdat je ogen steeds springen en je brein de plaatjes plakt tot één beeld.
 Bewust niet: kegeltjes en staafjes. Dat is biologie die hier niet nodig is.
 -->

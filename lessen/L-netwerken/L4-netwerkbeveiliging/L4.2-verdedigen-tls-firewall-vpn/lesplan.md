@@ -189,5 +189,5 @@ Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %
 - Computers met Python voor opdracht 5 (doel 1, mag huiswerk zijn).
 - Slide 7, 9 en 11 gebruiken de eigen onderdelen `FirewallSpoor` (doel 1), `SlotBeeld` (doel 2) en `Tunnel` (doel 3). Het beeld hangt alleen aan het kliknummer, dus vooruit, terug en springen geven hetzelfde.
 - De adressen zijn verzonnen: 203.0.113.x, 198.51.100.x en 192.0.2.x zijn de bereiken die in RFC 5737 voor voorbeelden zijn gereserveerd, 10.0.0.x is een intern bereik. De poorten 22, 80, 443 en 3389 zijn de gangbare nummers (IANA).
-- Bronnen voor de docent: RFC 8446 (TLS 1.3, 2018) voor TLS; NIST SP 800-77 (richtlijn voor VPN, 2005, nakijken: actuele versie) voor het begrip VPN. nakijken: de leerlingtekst blijft op hoofdlijnen.
+- Bronnen voor de docent: RFC 8446 (TLS 1.3, augustus 2018) voor TLS; NIST SP 800-77 Rev. 1 (Guide to IPsec VPNs, juni 2020, vervanger van de uitgave uit 2005) voor het begrip VPN (bron: E. Rescorla (2018), The Transport Layer Security (TLS) Protocol Version 1.3, RFC 8446 (rfc-editor.org); E. Barker e.a. (2020), Guide to IPsec VPNs, NIST SP 800-77 Rev. 1 (csrc.nist.gov), https://csrc.nist.gov/pubs/sp/800/77/r1/final, geraadpleegd 2026-12-08). Let op: de leerlingtekst blijft op hoofdlijnen.
 - Deze les toont geen foutmelding. Opdracht 5 draait op elke Python 3.

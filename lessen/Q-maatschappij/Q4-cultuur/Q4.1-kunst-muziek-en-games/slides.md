@@ -91,7 +91,7 @@ Een nummer dat gezien wordt, wordt gekozen.
 
 <!--
 ONTDEKKEN, de naam (0:11 tot 0:12). De klas heeft het zelf gezien: bij gelijke nummers kiest een winnaar zich los zodra mensen elkaars keuzes zien, en elke wereld heeft een andere winnaar. Dat is de ontdekking.
-Een zin voor mijzelf: dit is het idee van het MusicLab-experiment van Salganik, Dodds en Watts (Science, 2006): ruim 14.000 deelnemers, 48 onbekende nummers, meerdere gescheiden werelden; in de werelden waar je zag wat anderen downloadden, was de ongelijkheid groter en was het minder voorspelbaar welk nummer won. nakijken: tijdschrift, jaar en getallen. In de echte wereld speelt kwaliteit ook mee; dit is een model, geen meting.
+Een zin voor mijzelf: dit is het idee van het MusicLab-experiment van Salganik, Dodds en Watts (Science, 2006): ruim 14.000 deelnemers, 48 onbekende nummers, meerdere gescheiden werelden; in de werelden waar je zag wat anderen downloadden, was de ongelijkheid groter en was het minder voorspelbaar welk nummer won. Bron: Salganik, Dodds en Watts (2006), Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market, Science 311(5762), pp. 854–856. In de echte wereld speelt kwaliteit ook mee; dit is een model, geen meting.
 Zeg: "Dat is een model: het bewijst niet dat het zo gaat, het laat zien wat er kan gebeuren. Dat weet je sinds Q3.2: een voorbeeld of model laat zien wat kan gebeuren, het meet niet hoe het echt gaat."
 -->
 
@@ -220,7 +220,7 @@ UITLEG stap 3 en VOORDOEN (0:25 tot 0:29). Eén nieuw idee: bij een effect op cu
 Klik 1: "Wat komt erbij? Bijna alle muziek, altijd, in één app."
 Klik 2: "Wat verdwijnt? Iets wat je koopt en bezit: de plaat of de cd. Dat is een verandering, geen oordeel: sommigen missen het, anderen niet."
 Klik 3: "Voor wie? Luisteraars krijgen veel meer keus. Makers van nieuwe muziek moeten opvallen in een lijst, en daar werkt populair-wordt-populairder tegen hen. Zie je dat het derde antwoord verschilt per groep? Daarom is het geen 'goed' of 'slecht', het is een afweging."
-Achtergrond voor mijzelf: wat artiesten per beluisterd nummer verdienen verschilt per dienst en per afspraak. nakijken: noem geen bedragen. Wat er niet bij komt: een oordeel of een totaalbalans; die schrijft de leerling zelf in Q4.2.
+Achtergrond voor mijzelf: wat artiesten per beluisterd nummer verdienen verschilt per dienst en per afspraak. Noem geen bedragen. Bron: Spotify, Loud & Clear. Wat er niet bij komt: een oordeel of een totaalbalans; die schrijft de leerling zelf in Q4.2.
 -->
 
 ---
@@ -264,7 +264,7 @@ Een beeldgenerator maakt in seconden een beeld. Drie vragen, drie klikken.
 BEGELEIDE INOEFENING en CONTROLE 4 (0:31 tot 0:36), doel 3. Werkblad opdracht 2. Ik doe, wij doen, jij doet.
 Klik 1, ik doe: "Wat komt erbij? Iedereen kan in seconden een beeld maken, ook wie niet kan tekenen." Klik 2, wij doen: "Wat verdwijnt?" Een tweetal zegt het: opdrachten voor wie beelden tekent (dat is een verwachting, geen feit: zeg dat); het idee dat een beeld handwerk is; de tijd die het maken kost. Klik 3, jij doet: "Voor wie?" Wisbordje, tegelijk omhoog.
 Goede antwoorden: wie niet kan tekenen (wint), kleine makers van een spel (winnen), illustratoren (kunnen werk verliezen), mensen die een stijl hebben (wiens werk gebruikt kan zijn). Geen antwoord: "iedereen" (dat is geen groep). Vraag: "Voor wie niet?"
-Achtergrond voor mijzelf: er zijn rechtszaken en discussies over beeldgeneratoren en auteursrecht (Q2.1 gaat over auteursrecht en licenties). nakijken: noem geen uitspraken uit mijn hoofd; zeg dat de rechter hier nog over beslist.
+Achtergrond voor mijzelf: er zijn rechtszaken en discussies over beeldgeneratoren en auteursrecht (Q2.1 gaat over auteursrecht en licenties). Zeg dat de rechter hier nog over beslist. Bron: Andersen v. Stability AI Ltd. (N.D. Cal., 12 augustus 2024); Getty Images v. Stability AI [2025] EWHC 2863 (Ch) (4 november 2025).
 Heeft minder dan 80% het goed, doe dan opdracht 2c klassikaal en kort het zelfstandig werken in. Bij "iedereen": "Wie wint? Wie verliest?"
 -->
 
@@ -295,7 +295,7 @@ Havo: drie invalshoeken. Vwo: vier.
 <!--
 ZELFSTANDIG WERKEN, deel 1 (0:37 tot 0:38). De zes stellingen staan ook op het werkblad (opdracht 3). Ik leg uit dat elke stelling meerdere invalshoeken heeft: maatschappij (wie wint en verliest en de keten met "dus", wat gebeurt er over tien jaar, Q1), recht (wat mag, is er toestemming, wie betaalt schade, Q2), privacy (welk gegeven, welke maatregel, wat is het gat, Q3) en cultuur (wat komt erbij, wat verdwijnt, voor wie, Q4). De kolom "past bij" is een tip, geen voorschrift.
 De stelling is een keuze: je neemt een standpunt in (voor of tegen), en je mag van mening veranderen als je ontdekt dat het bewijs anders wijst. Havo: drie invalshoeken, vwo: vier.
-Loot boxes (stelling d): in Nederland en België is hier discussie en soms wetgeving over. nakijken: de stand van zaken per land en de regels als een leerling dit kiest; zoek het op bij rijksoverheid.nl en laat de leerling bronnen met jaar noteren.
+Loot boxes (stelling d): in Nederland en België is hier discussie en soms wetgeving over. Kies een leerling dit, laat hem de stand van zaken per land opzoeken bij rijksoverheid.nl en bronnen met jaar noteren. Bron: Afdeling bestuursrechtspraak Raad van State, 9 maart 2022, ECLI:NL:RVS:2022:690; Belgische Kansspelcommissie (april 2018).
 -->
 
 ---

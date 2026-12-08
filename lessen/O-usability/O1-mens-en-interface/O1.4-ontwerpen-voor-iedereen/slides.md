@@ -175,7 +175,7 @@ clicks: 4
 UITLEG stap 3 (0:19 tot 0:21). Eén nieuw idee: een beperking is niet alleen van een groep mensen, maar ook van een moment.
 Eerst voorspellen: "Wie van jullie heeft in de afgelopen week één van de vier rechterkolommen meegemaakt?" Handen. De klas let op de kolom "Nu even"; een leerling (naamstokje) verklaart waarom dit ook voor jou geldt.
 Een klik per rij. Zeg de vier groepen hardop: zien, horen, bewegen, denken. Bij denken: je werkgeheugen is klein (O1.2), bij haast is het nog kleiner.
-Bron voor de indeling (altijd, tijdelijk, situatie): Microsoft Inclusive Design Toolkit, 2016 (nakijken: pagina en jaartal).
+Bron voor de indeling (altijd, tijdelijk, situatie): Microsoft Inclusive Design Toolkit, 2016. Bron: Microsoft Design (2016), Inclusive 101 Guidebook, Persona Spectrum, p. 42, https://inclusive.microsoft.design/, geraadpleegd 2026-12-08. Let op: in dat schema staan alleen aanraken, zien, horen en spreken; "denken" voegde Microsoft later toe.
 Er komt bewust niet bij: namen van aandoeningen of wat je wel of niet mag zeggen over mensen; houd het bij wat het ontwerp kan doen.
 -->
 
@@ -195,7 +195,7 @@ clicks: 4
 <!--
 UITLEG stap 3, vervolg (0:21 tot 0:23). Een klik per rij. Eerst de rij voorspellen: "Wat zou jij hier doen?" Dan klikken.
 Zien: het tekstalternatief wordt voorgelezen door een schermlezer. Bewegen: knoppen van minstens 24 bij 24 CSS-pixels staan in WCAG 2.2 (criterium 2.5.8); denk aan de wet van Fitts uit O1.3: groter is makkelijker te raken. Let op: in O1.3 mat je in mm, hier staat het in CSS-pixels (een pixel op het scherm, ongeveer een kwart mm); de knop van 24 px is dus klein, ruwweg 6 mm. Denken: vuistregel 6 uit F1.2.
-Zeg: dit zijn voorbeelden, geen volledige lijst. De hele lijst is WCAG, tientallen criteria in versie 2.2 (nakijken: het precieze aantal).
+Zeg: dit zijn voorbeelden, geen volledige lijst. De hele lijst is WCAG, 86 criteria in versie 2.2, waarvan 55 op niveau A en AA. Bron: W3C, Web Content Accessibility Guidelines (WCAG) 2.2, https://www.w3.org/TR/WCAG22/, geraadpleegd 2026-12-08.
 Vraag: "Welke van deze vier helpt jou ook weleens?" Laat drie leerlingen antwoorden.
 -->
 

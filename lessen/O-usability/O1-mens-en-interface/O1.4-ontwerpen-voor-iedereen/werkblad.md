@@ -123,7 +123,7 @@ def haalt_aa(tekst, achtergrond, groot=False):
 
 Lees dit fragment.
 
-> Overheidsorganisaties in Nederland moeten hun websites en mobiele apps toegankelijk maken. Dat staat in het Tijdelijk besluit digitale toegankelijkheid overheid (Staatsblad 2018, 141). Het besluit verwijst naar een Europese norm, EN 301 549, die voor het web op de WCAG leunt. Nieuwe websites vanaf 23 september 2018 moesten voor 23 september 2019 voldoen, bestaande websites voor 23 september 2020 en mobiele apps voor 23 juni 2021.
+> Overheidsorganisaties in Nederland moeten hun websites en mobiele apps toegankelijk maken. Dat staat in het Besluit digitale toegankelijkheid overheid (eerst het Tijdelijk besluit, Staatsblad 2018, 141). Het besluit verwijst naar een Europese norm, EN 301 549, die voor het web op de WCAG leunt. Nieuwe websites vanaf 23 september 2018 moesten voor 23 september 2019 voldoen, bestaande websites voor 23 september 2020 en mobiele apps voor 23 juni 2021.
 
 **a.** Voor wie geldt dit besluit? Voor jouw favoriete webwinkel ook?
 

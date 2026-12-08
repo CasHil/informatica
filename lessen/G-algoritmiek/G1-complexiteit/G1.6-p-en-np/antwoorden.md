@@ -69,7 +69,7 @@ Voorstel 1 klopt.
 
 **c.** (T2) Ongeveer 10⁵⁰ pogingen in het ergste geval; controleren is één vermenigvuldiging van twee getallen van 100 cijfers (polynomiaal in het aantal cijfers).
 
-**d.** (I) Zeker: een voorstel (twee getallen) is snel te controleren, dus het probleem (als ja-nee-vraag "heeft n een deler tussen 1 en k?") zit in NP. Niet zeker: of het in P zit; er zijn betere methoden dan delers proberen, maar voor zover bekend geen polynomiale. (nakijken: stand van onderzoek.) Een goed antwoord noemt dat dit onbekend is.
+**d.** (I) Zeker: een voorstel (twee getallen) is snel te controleren, dus het probleem (als ja-nee-vraag "heeft n een deler tussen 1 en k?") zit in NP. Niet zeker: of het in P zit; er zijn betere methoden dan delers proberen, maar voor zover bekend geen polynomiale. Een goed antwoord noemt dat dit onbekend is. Bron: W. Gasarch, Very few problems are in NP intersect coNP but not known to be in P (Computational Complexity blog, 2024).
 
 ## Exit-ticket
 

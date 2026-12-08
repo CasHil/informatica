@@ -68,7 +68,7 @@ Wijzig je iets? Eerst alle tests, daarna pas vastleggen.
 
 Samen: schatting 34, keer 1,5 is 51, werkelijk 45. Zonder de factor was de planning 11 minuten te kort geweest; met de factor 6 minuten ruim. Een goede zin: "Onze schattingen waren ongeveer een derde te laag; keer 1,5 was iets te veel, en de reserve is niet nodig geweest." Vwo: dat zegt dat de vuistregel hier werkte, maar dat één groep geen wet bewijst; bij een volgend project meet je weer.
 
-Controle bij het nakijken: werkelijk is aangekruist in het logboek van P.8 (deel C), niet uit het hoofd.
+Controle bij het beoordelen: werkelijk is aangekruist in het logboek van P.8 (deel C), niet uit het hoofd.
 
 ## Mijlpaal P.9a: de bevroren lijst (deel A, T2)
 

@@ -1,6 +1,6 @@
 # Antwoorden Q4.2: Eindopdracht: een onderbouwd standpunt
 
-Bronnen: de AVG is Verordening (EU) 2016/679, van toepassing sinds 25 mei 2018 (nakijken: ik kon de bron niet openen; zie ook F3.2). De rest van het voorbeeld hieronder (het Berkenlaan College, de enquête van 2025, alle getallen) is verzonnen om het schrijven te oefenen en bewijst niets over gamen.
+Bronnen: de AVG is Verordening (EU) 2016/679, van toepassing sinds 25 mei 2018 (bron: Verordening (EU) 2016/679, art. 99 lid 2; zie ook F3.2). De rest van het voorbeeld hieronder (het Berkenlaan College, de enquête van 2025, alle getallen) is verzonnen om het schrijven te oefenen en bewijst niets over gamen.
 
 ## Antwoorden bij de wisbordvragen
 

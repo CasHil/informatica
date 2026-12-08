@@ -104,7 +104,7 @@ Per doel staan het werkwoord en het criterium op de slide. Het derde model is ee
 UITLEG stap 1 (0:14 tot 0:17). Bedien deze slide in het venster dat de klas ziet. Eén nieuw idee: de moeilijkheid hangt af van afstand gedeeld door breedte.
 Voorspel eerst: "Als ik de breedte verdubbel, wat gebeurt er met de tijd?" Dan het schuifje. De klas let op het getal D : W; een leerling verklaart waarom de moeilijkheid verandert.
 Havo: kijk naar D : W. Een groter getal is een moeilijker doel. Dat is genoeg om te vergelijken.
-Vwo: de moeilijkheid ID = log2(D/W + 1) heeft de eenheid bit (nakijken: bron hieronder). De voorbeeldtijd gebruikt a = 0,1 s en b = 0,12 s per bit; echte waarden hangen van het apparaat af.
+Vwo: de moeilijkheid ID = log2(D/W + 1) heeft de eenheid bit (bron: MacKenzie (1992), Human–Computer Interaction 7(1), 91–139, https://doi.org/10.1207/s15327051hci0701_3, geraadpleegd 2026-12-08). De voorbeeldtijd gebruikt a = 0,1 s en b = 0,12 s per bit; echte waarden hangen van het apparaat af.
 De tikproef: bord 1 heeft D : W = 2, bord 2 = 12, bord 3 = 6 en bord 4 = 36. Vergelijk met de klas: de volgorde klopt ongeveer.
 Bewust niet: de varianten van de formule en het meten van b.
 -->

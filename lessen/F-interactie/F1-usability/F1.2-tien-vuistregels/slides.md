@@ -57,7 +57,7 @@ layout: statement
 Daaruit haalde hij tien groepen: vuistregels
 
 <!--
-ONTDEKKEN afsluiten (0:09 tot 0:11). De ontdekking krijgt een naam. Jakob Nielsen, een onderzoeker naar bruikbaarheid, zocht in 1994 bij 249 echte problemen uit onderzoek naar interfaces welke regels de meeste problemen verklaarden. Hij deed dat met een statistische methode, niet met de hand zoals jullie. Zijn tien vuistregels, ook heuristieken genoemd, zijn het resultaat. nakijken: bron en getal staan in het lesplan onder Materiaal.
+ONTDEKKEN afsluiten (0:09 tot 0:11). De ontdekking krijgt een naam. Jakob Nielsen, een onderzoeker naar bruikbaarheid, zocht in 1994 bij 249 echte problemen uit onderzoek naar interfaces welke regels de meeste problemen verklaarden. Hij deed dat met een statistische methode, niet met de hand zoals jullie. Zijn tien vuistregels, ook heuristieken genoemd, zijn het resultaat. Bron: Jakob Nielsen (1994), Enhancing the explanatory power of usability heuristics, Proceedings of ACM CHI '94, pp. 152–158.
 Zeg: "Jullie groepjes zijn niet fout. Er zijn meerdere goede manieren om te groeperen. Zijn tien is een goede, omdat er zoveel onderzoek achter zit."
 Bron en jaar staan in het lesplan onder Materiaal.
 -->

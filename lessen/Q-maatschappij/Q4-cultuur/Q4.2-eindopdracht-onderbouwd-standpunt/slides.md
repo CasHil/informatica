@@ -170,7 +170,7 @@ Schrijf de letter op je wisbordje.
 CONTROLE 2 (0:16 tot 0:17), doel 2. Wisbordjes, tegelijk omhoog.
 Goed is D: er staat een datum en een bron. Wie A kiest, verwijst naar "iedereen". Wie B kiest, noemt "onderzoek" zonder welk, wanneer of waar. Wie C kiest, geeft een mening.
 Heeft minder dan 80% het goed, stel dan bij elke zin de vraag: "Waar kan ik dit nakijken, en uit welk jaar is het?" Een feit zonder bron of jaar is nog geen feit voor de eindopdracht.
-nakijken: de AVG is van toepassing sinds 25 mei 2018 (Verordening (EU) 2016/679). Ik kan het niet openen vanuit mijn sessie, maar het is uit F3.2.
+De AVG is van toepassing sinds 25 mei 2018 (Verordening (EU) 2016/679). Bron: Verordening (EU) 2016/679 (AVG), art. 99; het staat ook in F3.2.
 -->
 
 ---

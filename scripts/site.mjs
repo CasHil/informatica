@@ -129,16 +129,20 @@ const telNiveau = (rijen, letter) => rijen.filter((r) => r.niveau.split(' ')[0].
 
 // ---------- `nakijken:` notes ----------
 
-const NAKIJKEN = /\*\*nakijken:\*\*|\bnakijken:/g
-function nakijkenHtml(md) {
-  if (config.nakijken !== 'markeer') return md
+// A note is "nakijken:" as a label. "Let op bij het nakijken:" (marking student work) and a
+// quoted "nakijken:" (lessons that teach students to mark doubt) are not notes.
+const NAKIJKEN = /\*\*nakijken:\*\*|(?<!het |["'“‘])\bnakijken:/g
+// In Q4.2 students learn to write "nakijken:" themselves: those are the exercise, not claims.
+const OEFENING = new Set(['Q4.2'])
+function nakijkenHtml(md, code) {
+  if (config.nakijken !== 'markeer' || OEFENING.has(code)) return md
   return md.replace(NAKIJKEN, '<span class="nakijken">nog niet gecontroleerd:</span>')
 }
-function nakijkenNotities(md) {
-  if (config.nakijken !== 'markeer') return md
+function nakijkenNotities(md, code) {
+  if (config.nakijken !== 'markeer' || OEFENING.has(code)) return md
   return md.replace(NAKIJKEN, 'NOG NIET GECONTROLEERD:')
 }
-const telNakijken = (md) => (md.match(NAKIJKEN) || []).length
+const telNakijken = (md, code) => (OEFENING.has(code) ? 0 : (md.match(NAKIJKEN) || []).length)
 
 // ---------- Markdown to HTML, with links rewritten to site paths ----------
 
@@ -211,7 +215,7 @@ function siteLink(href, env) {
 
 // Casper's own `[open: ...]` markers are notes to himself, not for readers.
 const zonderOpen = (tekst) => tekst.replace(/\s*\*\*\[open:[^\]]*\]\*\*/g, '').replace(/\s*\[open:[^\]]*\]/g, '')
-const render = (tekst, bestand) => md.render(nakijkenHtml(zonderOpen(tekst)), { bestand, stapel: [] })
+const render = (tekst, bestand, code) => md.render(nakijkenHtml(zonderOpen(tekst), code), { bestand, stapel: [] })
 
 // ---------- page shell ----------
 
@@ -279,7 +283,7 @@ function lesPaginas(les) {
 
   for (const [sleutel, label, bestand, sitePad] of delen) {
     const tekst = readFileSync(join(map, bestand), 'utf8')
-    const n = telNakijken(tekst)
+    const n = telNakijken(tekst, code)
     const tabs = delen.map(([s, l, , p]) => (s === sleutel
       ? `<span aria-current="page">${l}</span>` : `<a href="${p}">${l}</a>`)).join('')
     const melding = n && config.nakijken === 'markeer'
@@ -296,7 +300,7 @@ function lesPaginas(les) {
 <nav class="tabs" aria-label="Onderdelen van de les">${tabs}</nav>
 ${melding}
 <article class="tekst">
-${render(tekst, join(map, bestand))}
+${render(tekst, join(map, bestand), code)}
 </article>
 ${bestanden}
 <nav class="buren">${buur(vorige, '←')}${buur(volgende, '→')}</nav>`
@@ -417,7 +421,7 @@ const diaHash = (les) => hashMap(les.map, createHash('sha256').update(gedeeld)).
 
 function bouwDia(les) {
   const tijdelijk = join(les.map, '.site-slides.md')
-  writeFileSync(tijdelijk, nakijkenNotities(readFileSync(join(les.map, 'slides.md'), 'utf8')))
+  writeFileSync(tijdelijk, nakijkenNotities(readFileSync(join(les.map, 'slides.md'), 'utf8'), les.code))
   const doel = join(uit, 'dia', les.code)
   rmSync(doel, { recursive: true, force: true })
   return new Promise((klaar) => {

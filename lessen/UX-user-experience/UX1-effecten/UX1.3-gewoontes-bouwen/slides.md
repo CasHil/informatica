@@ -121,7 +121,7 @@ Een haak bouwt een gewoonte: iets wat je herhaalt zonder na te denken.
 UITLEG stap 1 (0:14 tot 0:18). Eén nieuw idee: de haak als lus van vier delen. Een haak is een ontwerp dat een gewoonte bouwt; een gewoonte is gedrag dat je herhaalt zonder erbij na te denken (de zin staat onder de kop). Drinkie is een verzonnen app die helpt genoeg water te drinken.
 Eén klik per deel. Zeg bij elk deel een vraag: Prikkel: "Wat zet je aan?" Actie: "Wat doe je, kleiner kan niet?" Beloning: "Wat krijg je ervoor?" Investering: "Wat stop je erin, zodat je hem niet zomaar weggooit?"
 Laatste klik: de lijn terug. De investering maakt de volgende prikkel sterker: een reeks van 12 dagen laat je niet los. Verwijs naar de lus uit F2.2: tonen, meten, meer van wat scoort. Dit is dezelfde gedachte, nu vanuit de gebruiker.
-Het idee komt uit het boek Hooked van Nir Eyal (2014). De namen in het Nederlands zijn van mij.
+Het idee komt uit het boek Hooked van Nir Eyal met Ryan Hoover (2014). De namen in het Nederlands zijn van mij.
 Nog niet erbij: of een haak goed of slecht is.
 -->
 
@@ -158,7 +158,7 @@ clicks: 4
 <!--
 UITLEG stap 2 (0:19 tot 0:21). Eén nieuw idee: waarom een variabele beloning vasthoudt. Eén klik per regel.
 Klik 1: "Bij A weet je het: na drie tikken. Bij B niet." Klik 2: "Dus is elke tik misschien de goede." Klik 3: "En dan voelt stoppen als net de ster missen." Klik 4: zeg dat dit een verwacht effect is.
-Eerlijk zijn: het idee komt uit onderzoek van B. F. Skinner in de jaren vijftig, vooral met dieren. Bij mensen is het effect per persoon anders en per situatie. Apps gebruiken het toch vaak. Ik zeg: "Dit kan werken. Of het bij jou werkt, weet je pas als je het meemaakt."
+Eerlijk zijn: het idee komt uit onderzoek van Ferster en B. F. Skinner (1957), vooral met dieren. Bij mensen is het effect per persoon anders en per situatie. Apps gebruiken het toch vaak. Ik zeg: "Dit kan werken. Of het bij jou werkt, weet je pas als je het meemaakt."
 Let op: dit is een gedragsmatig effect (blijven tikken) dat via een gevoel loopt (spanning, nieuwsgierigheid). Vraag de klas welke soort effecten dat zijn (UX1.2).
 -->
 

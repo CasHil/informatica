@@ -56,7 +56,7 @@ def procent_naar_waarde(procent):
     return round(procent * 1023 / 100)
 ```
 
-Veelgemaakte fout: `procent * 10` (dat geeft 1000 bij 100 procent) of `procent / 100 * 1023` zonder `round`: dan komt er een kommagetal terug en `write_analog` wil een heel getal (nakijken: wat de echte micro:bit doet met een kommagetal).
+Veelgemaakte fout: `procent * 10` (dat geeft 1000 bij 100 procent) of `procent / 100 * 1023` zonder `round`: dan komt er een kommagetal terug. Een echte micro:bit accepteert ook een kommagetal tussen 0 en 1023 bij `write_analog`, dus een foutmelding komt er niet; `round` houdt de waarde wel een mooi geheel getal. Bron: BBC micro:bit MicroPython docs, Input/Output Pins (write_analog).
 
 ## Opdracht 4
 

@@ -32,7 +32,7 @@ Rekenafspraak: 10⁹ stappen per seconde.
 | --- | --- | --- | --- | --- | --- | --- |
 | aantal stappen | 10 | 1024 | 10 240 | 1 048 576 | 1 073 741 824 | ongeveer 1,8 · 10³⁰⁸ (309 cijfers) |
 
-2¹⁰²⁴ is veel groter dan 10⁸⁰, het aantal atomen in het heelal (een gebruikelijke schatting; nakijken: een bron voor de schatting staat niet in de les). Een goed antwoord noemt dat het niet meer bruikbaar is.
+2¹⁰²⁴ is veel groter dan het geschatte aantal atomen in het waarneembare heelal: schattingen lopen van ongeveer 10⁷⁸ tot 10⁸², met 10⁸⁰ als gangbare middenwaarde. Een goed antwoord noemt dat het niet meer bruikbaar is. Bron: Universe Today, How Many Atoms Are There in the Universe? (vergelijk Live Science/Space.com: ongeveer 10⁸², 'a rough guess').
 
 ## Opdracht 3 (havo)
 

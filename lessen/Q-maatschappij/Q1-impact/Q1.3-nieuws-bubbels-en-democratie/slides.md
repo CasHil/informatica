@@ -47,7 +47,7 @@ Tweede vraag, mondeling, uit F3.3: "Wat is een belanghebbende?" Iemand die iets 
 <!--
 ONTDEKKEN (0:03 tot 0:05). Iedereen schrijft een letter, steekt tegelijk op. Ik turf op het bord en laat de klas het zien. Dit zijn de cijfers van jullie klas, niet van het land.
 Vraag: "Wie bepaalt wat jij te zien krijgt, in elk van de vier?" Antwoorden: een redactie (B, C), een feed (A), een persoon (D). Ik zeg nog niets over de gevolgen.
-Vergelijken met landelijke cijfers mag, maar noem alleen getallen die je hebt opgezocht: de jaarlijkse Digital News Report van het Reuters Institute heeft een pagina over Nederland. nakijken: bron en jaar voor je een getal noemt.
+Vergelijken met landelijke cijfers mag, maar noem alleen getallen die je hebt opgezocht: de jaarlijkse Digital News Report van het Reuters Institute heeft een pagina over Nederland. Bron: Reuters Institute for the Study of Journalism, Digital News Report 2026 – Netherlands.
 -->
 
 ---
@@ -91,7 +91,7 @@ Klik 0: één geel punt, het bericht. Klik 1 en 2: het bericht groeit (5 en 13 m
 Ik zeg waarop de klas let: welk getal het snelst groeit en wie beide berichten ziet. Na klik 8 verklaart een leerling waarom de correctie achterblijft, en een tweede leerling zegt dat in eigen woorden na.
 Vragen per klik: "Welk getal groeit snelst?" "Wie ziet nu beide? Wie zag het bericht eerst?" Een donker punt met gele rand zag eerst het bericht en daarna de correctie.
 Gemiddeld zagen de 28 mensen die beide zagen de correctie ongeveer 3 rondes na het bericht. In het model.
-Zeg: dit is een speelgoedmodel. Het laat zien wat er kan gebeuren, niet wat in een echte groep gebeurt (kan en vinden uit F2.1). Of in het echt gelogen berichten verder reizen dan correcties, is onderzocht: één bekende studie (2018) vond van wel. nakijken: zie Materiaal.
+Zeg: dit is een speelgoedmodel. Het laat zien wat er kan gebeuren, niet wat in een echte groep gebeurt (kan en vinden uit F2.1). Of in het echt onjuist nieuws verder reist dan juist nieuws, is onderzocht: één bekende studie (2018) vond van wel, op Twitter in 2006–2017. Bron: Vosoughi, Roy en Aral, The spread of true and false news online, Science 359(6380), 2018.
 -->
 
 ---
@@ -271,7 +271,7 @@ clicks: 3
 <!--
 UITLEG stap 3 (0:25 tot 0:28). Eén nieuw idee: tegen nepnieuws kun je maatregelen nemen, en elke maatregel heeft zelf winnaars en verliezers, net als de techniek (Q1.1). Voorspel eerst: "Wat zou een platform kunnen doen?" Twee of drie antwoorden voor de eerste klik.
 Klik 1: een label. Wint de lezer; verliest wie ten onrechte een label krijgt. Klik 2: verwijderen. Wint wie niet misleid wordt; verliest wie een echt bericht kwijtraakt: dit raakt de vrijheid van meningsuiting. Klik 3: mediawijsheid. Wint de leerling; kost lestijd. Dit is een dilemma zoals in F3.3: veiligheid en vrijheid botsen.
-Voor mijzelf: de Europese verordening digitale diensten (DSA) vraagt van zeer grote platforms dat ze risico's voor onder meer democratische processen beoordelen en beperken. nakijken: Verordening (EU) 2022/2065, artikel 34 en 35, en wat de Autoriteit Consument en Markt als toezichthouder schrijft. Ik zeg niet uit mijn hoofd wat wel of niet mag.
+Voor mijzelf: de Europese verordening digitale diensten (DSA) vraagt van zeer grote platforms dat ze risico's voor onder meer democratische processen beoordelen en beperken. De Autoriteit Consument en Markt is de toezichthouder. Bron: Verordening (EU) 2022/2065 (DSA), artikel 34 en 35. Ik zeg niet uit mijn hoofd wat wel of niet mag.
 Wat er niet bij komt: een volledige juridische toets en wat de rechter ervan vindt (dat is Q2).
 -->
 

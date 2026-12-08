@@ -77,7 +77,7 @@ build: words
 Als je het met opzet doet.
 
 <!--
-UITLEG stap 1 (0:12). Het woord krijgt een naam. Het staat in artikel 138ab van het Wetboek van Strafrecht: wie opzettelijk en wederrechtelijk (dus zonder toestemming) binnendringt in een geautomatiseerd werk, begaat computervredebreuk. Bron: Wetboek van Strafrecht, wetten.overheid.nl; de tekst van lid 1 is bevestigd via de pagina van het OM (om.nl). Let op: het artikel noemt ook hoe je binnendringt (een beveiliging doorbreken, een technische ingreep, een valse sleutel); de les zegt dat vereenvoudigd. nakijken: de actuele tekst en straffen per lid; bij een vraag "geldt een open laptop?" zeg je: dat hangt van de omstandigheden af.
+UITLEG stap 1 (0:12). Het woord krijgt een naam. Het staat in artikel 138ab van het Wetboek van Strafrecht: wie opzettelijk en wederrechtelijk (dus zonder toestemming) binnendringt in een geautomatiseerd werk, begaat computervredebreuk. Bron: Wetboek van Strafrecht, wetten.overheid.nl; de tekst van lid 1 is bevestigd via de pagina van het OM (om.nl). Let op: het artikel noemt ook hoe je binnendringt (een beveiliging doorbreken, een technische ingreep, een valse sleutel); de les zegt dat vereenvoudigd. Bij een vraag "geldt een open laptop?" zeg je: dat hangt van de omstandigheden af.
 Twee woorden zijn kernwoorden: opzettelijk (het is bedoeld, niet per ongeluk) en wederrechtelijk (zonder toestemming). Goede bedoelingen (versie 3) veranderen de toestemming niet.
 Wat er niet bij komt: de aanvallen zelf (die staan in N1 en L4) en de hoogte van de straf.
 -->
@@ -116,7 +116,7 @@ clicks: 1
 <!--
 CONTROLE 1 (0:13 tot 0:16). Doel 1. Wisbordjes, tegelijk omhoog.
 Goed: C. Versie 2 laat zien: zonder schade, zonder kopiëren, maar zonder toestemming binnengedrongen. Dat is al genoeg.
-Wie A kiest: denkt dat schade nodig is. Schade is voor versie 4 iets extra's (gegevens wissen is een eigen feit, artikel 350a; nakijken: de wettekst) en voor betalen.
+Wie A kiest: denkt dat schade nodig is. Schade is voor versie 4 iets extra's (gegevens wissen is een eigen feit, artikel 350a) en voor betalen. Bron: Wetboek van Strafrecht, art. 350a.
 Wie B kiest: boos worden zegt niets over de wet. Een slachtoffer hoeft zich niet eens bewust te zijn.
 Wie D kiest: kopiëren maakt het ernstiger, niet strafbaar.
 Minder dan 80% goed: versie 2 en 3 opnieuw laten zien (slide 4, klik 5).
@@ -133,7 +133,7 @@ Ook zonder opzet.
 
 <!--
 UITLEG stap 2 (0:16 tot 0:17). Eén nieuw idee: aansprakelijkheid. Strafrecht gaat over straf door de staat en vraagt opzet voor computervredebreuk. Aansprakelijkheid gaat over schade vergoeden aan de ander, en kan ook zonder opzet.
-Deze woorden zijn nieuw: aansprakelijk (je moet de schade betalen). Wet: Burgerlijk Wetboek boek 6, artikel 162 (onrechtmatige daad) en artikel 74 (een afspraak niet nakomen). nakijken: tekst op wetten.overheid.nl.
+Deze woorden zijn nieuw: aansprakelijk (je moet de schade betalen). Wet: Burgerlijk Wetboek boek 6, artikel 162 (onrechtmatige daad) en artikel 74 (een afspraak niet nakomen). Bron: Burgerlijk Wetboek Boek 6, art. 162 en 74.
 Het strafrecht en dit zijn twee sporen: iets kan allebei zijn, alleen het een of alleen het ander.
 -->
 
@@ -194,7 +194,7 @@ build: lines
 <!--
 UITLEG stap 3 (0:24 tot 0:25). Eén nieuw idee: wie per toeval een gat in andermans systeem vindt, heeft een goede manier om het te melden. Dat heet in de beveiligingswereld coordinated vulnerability disclosure (CVD), in gewoon Nederlands: een zwakke plek verantwoord melden.
 Zeg duidelijk: ik leer jullie niet om zelf te zoeken naar gaten in systemen van anderen. Zonder toestemming is dat versie 3 van slide 4. Het gaat om wat je doet als je per toeval iets ziet.
-Bron: Nationaal Cyber Security Centrum (ncsc.nl), leidraad Coordinated Vulnerability Disclosure; Openbaar Ministerie (om.nl, pagina Hack Right). nakijken: de actuele tekst van de richtlijnen.
+Bron: Nationaal Cyber Security Centrum (ncsc.nl), leidraad Coordinated Vulnerability Disclosure; Openbaar Ministerie (om.nl, OM-beleidsbrief ethisch hacken, 14 december 2020). Bron: NCSC, Leidraad Coordinated Vulnerability Disclosure; OM-beleidsbrief ethisch hacken.
 -->
 
 ---
@@ -216,7 +216,7 @@ Klik 1: hoe verder je kijkt, hoe meer je zonder toestemming doet: dat heet propo
 Klik 2: kopiëren of wijzigen maakt van een toevallige vondst een schending.
 Klik 3: meld het bij de eigenaar, liefst via een meldpagina of het NCSC. Zo kunnen zij het oplossen. Subsidiariteit: gebruik de weg die het minst ingrijpend is.
 Klik 4: eerst oplossen, daarna eventueel vertellen. Zo help je anderen niet bij misbruik.
-Zeg: het OM kijkt bij zulke meldingen naar de bedoeling en de manier. Er is geen garantie. nakijken: de beoordeling van het OM en de actuele richtlijnen.
+Zeg: het OM kijkt bij zulke meldingen naar de bedoeling en de manier. Er is geen garantie. Bron: Openbaar Ministerie, OM-beleidsbrief ethisch hacken (CVD), 2020.
 -->
 
 ---

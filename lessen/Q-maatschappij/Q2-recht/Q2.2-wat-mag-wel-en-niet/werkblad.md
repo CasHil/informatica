@@ -54,7 +54,7 @@ Moet Noor betalen? Schrijf je conclusie in twee zinnen.
 
 Sam is 15 en doet versie 4 van de ontdekking: hij raadt het wachtwoord van Daan en wist zijn huiswerk.
 
-Gegevens (kijk goed na of dit nog zo is op rijksoverheid.nl): het jeugdstrafrecht geldt vanaf 12 jaar; vanaf 14 jaar ben je zelf aansprakelijk voor schade; bij 14 en 15 jaar kunnen ouders ook aansprakelijk zijn als ze hun toezicht tekort deden; vanaf 16 jaar alleen jijzelf.
+Gegevens (kijk goed na of dit nog zo is op rijksoverheid.nl): het jeugdstrafrecht geldt vanaf 12 jaar; vanaf 14 jaar ben je zelf aansprakelijk voor schade; bij 14 en 15 jaar zijn ouders ook aansprakelijk, tenzij hun niet te verwijten valt dat ze het gedrag niet hebben belet; vanaf 16 jaar alleen jijzelf.
 
 **a.** Wat kan er voor Sam in het strafrecht gebeuren, en wie moet de schade betalen?
 

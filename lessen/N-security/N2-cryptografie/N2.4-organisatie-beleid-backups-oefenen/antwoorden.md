@@ -10,7 +10,7 @@ Alle getallen zijn nagerekend met Python 3 (`%` over de klok, de bedragen van op
 - C: mensen erbij die verstand hebben van de situatie en de beslissingen nemen.
 - D: herstellen op een schone computer, uit een back-up die niet is meeversleuteld (offline).
 - E: wachtwoorden wijzigen, vanaf een schone computer, anders ziet de aanvaller het nieuwe wachtwoord.
-- F: informeren. Bij persoonsgegevens kan melden bij de toezichthouder binnen 72 uur verplicht zijn (AVG; nakijken: ap.nl).
+- F: informeren. Bij persoonsgegevens kan melden bij de toezichthouder binnen 72 uur verplicht zijn (AVG). Bron: Verordening (EU) 2016/679 (AVG), art. 33; Autoriteit Persoonsgegevens (autoriteitpersoonsgegevens.nl/themas/beveiliging/datalekken).
 - B nooit: er is geen garantie dat de bestanden terugkomen, het geld gaat naar de aanvaller en de aanvaller komt vaak terug.
 
 Een andere logische volgorde van C en D is bespreekbaar zolang A eerst komt en B ontbreekt; wie D voor A zet, herstelt op een besmet netwerk.

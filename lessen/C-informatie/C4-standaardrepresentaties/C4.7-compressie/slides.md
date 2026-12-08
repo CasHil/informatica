@@ -289,7 +289,7 @@ layout: stats
 <!--
 UITLEG stap 3 (0:32 tot 0:34). Dezelfde gedachte bij geluid, zonder nieuw begrip. Uit C4.6: 44 100 samples per seconde, 16 bits per sample, 2 kanalen: 44 100 maal 16 maal 2 is 1 411 200 bits per seconde, dus ongeveer 1411 kbit per seconde. Laat de klas het uitrekenen als ze het nog weten.
 Een mp3 van 128 kbit per seconde is 1411,2 gedeeld door 128, ongeveer 11 keer kleiner. Een liedje van drie minuten: ongeveer 31,8 MB op een cd tegen 2,9 MB als mp3.
-Wat weggaat: geluiden die je oor toch niet hoort, zoals een zacht geluid vlak na een hard geluid, en hele hoge tonen. Dat is afronden, maar dan op wat je hoort. (nakijken: het exacte werk van de codec valt buiten de les.)
+Wat weggaat: geluiden die je oor toch niet hoort, zoals een zacht geluid vlak na een hard geluid, en hele hoge tonen. Dat is afronden, maar dan op wat je hoort. Het exacte werk van de codec valt buiten de les. Bron: Fraunhofer IIS, The mp3 History (iis.fraunhofer.de).
 Verlies bij geluid is hetzelfde als bij het plaatje: weg is weg. Speel je de mp3 af, dan krijg je niet je opname terug.
 Terugkoppeling naar C4.6: daar eindigde de les met de vraag hoe een liedje van 40 MB als 4 of 5 MB op je telefoon past. Dit is het antwoord.
 -->

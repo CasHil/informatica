@@ -15,7 +15,7 @@ Dit is uitleg van hoofdregels, geen juridisch advies. Beoordeel op de redenering
 - Versie 1: niet binnengedrongen (alleen meekijken). Geen computervredebreuk. Wel onaardig; privacy is een ander onderwerp (F3).
 - Versie 2: binnengedrongen zonder toestemming. Strafbaar (opzettelijk, wederrechtelijk).
 - Versie 3: binnengedrongen zonder toestemming, geen schade, maar de goede bedoeling haalt de toestemming niet weg. Het blijft binnendringen. In de praktijk kijken het Openbaar Ministerie en de rechter naar de omstandigheden, maar een garantie is er niet.
-- Versie 4: binnengedrongen en gegevens gewist. Strafbaar (binnendringen en gegevens wissen, dat is een eigen feit, artikel 350a; nakijken: de wettekst) en de schade moet vergoed worden.
+- Versie 4: binnengedrongen en gegevens gewist. Strafbaar (binnendringen en gegevens wissen, dat is een eigen feit, artikel 350a) en de schade moet vergoed worden. Bron: Wetboek van Strafrecht, art. 350a.
 
 ## Opdracht 1
 
@@ -27,9 +27,9 @@ Dit is uitleg van hoofdregels, geen juridisch advies. Beoordeel op de redenering
 
 | | Uitkomst | Reden |
 | --- | --- | --- |
-| a (T1) | strafbaar | Binnengedrongen zonder toestemming met een afgekeken wachtwoord. Betalen alleen bij schade. (nakijken: de precieze uitleg van "valse sleutel") |
+| a (T1) | strafbaar | Binnengedrongen zonder toestemming met een afgekeken wachtwoord. Betalen alleen bij schade. (Bron: Wetboek van Strafrecht, art. 138ab lid 1 onder c; Hoge Raad 30 november 2021, ECLI:NL:HR:2021:1691) |
 | b (T1) | allebei | Binnendringen zonder toestemming, gegevens veranderen (artikel 350a) en schade of in elk geval een ongeldige uitslag |
-| c (T1) | betalen | Geen opzet, dus niet strafbaar. Er is een fout, schade en verband: Yara kan aansprakelijk zijn. Bovendien moet een datalek in de regel gemeld worden bij de Autoriteit Persoonsgegevens (AVG artikel 33, binnen 72 uur; nakijken: de uitzonderingen op autoriteitpersoonsgegevens.nl). Dit staat niet in F3.2: de docent noemt het in één zin, en Q3.1 komt erop terug |
+| c (T1) | betalen | Geen opzet, dus niet strafbaar. Er is een fout, schade en verband: Yara kan aansprakelijk zijn. Bovendien moet een datalek in de regel gemeld worden bij de Autoriteit Persoonsgegevens (AVG artikel 33, binnen 72 uur; bron: Verordening (EU) 2016/679, art. 33, en autoriteitpersoonsgegevens.nl). Dit staat niet in F3.2: de docent noemt het in één zin, en Q3.1 komt erop terug |
 | d (T2) | geen van beide | Er is toestemming, dus niet wederrechtelijk. Zonder opzet tot schade ook geen betalen |
 | e (T2) | allebei | Een nepbericht om wachtwoorden te verzamelen is strafbaar (onder meer oplichting, artikel 326; nakijken) en de schade moet vergoed worden |
 | f (T2) | geen van beide | Gemeld, niets gekopieerd of veranderd. Het blijft grijs als ze meer deed dan nodig |
@@ -55,9 +55,9 @@ Veelgemaakte fouten:
 
 ## Opdracht 4
 
-**a.** (T2) Strafrecht: vanaf 12 jaar kan je vervolgd worden; vaak volgt een jeugdsanctie of Halt (nakijken: actuele regels). Schade: Sam is 15, dus hij is zelf aansprakelijk; zijn ouders kunnen ook aansprakelijk zijn als ze hun toezicht tekort deden (nakijken: artikel 6:169 BW).
+**a.** (T2) Strafrecht: vanaf 12 jaar kan je vervolgd worden; vaak volgt een jeugdsanctie of Halt; sinds 1 juli 2024 valt ook computervredebreuk onder Halt, met toestemming van de officier van justitie en bij bekentenis. Schade: Sam is 15, dus hij is zelf aansprakelijk (artikel 6:164 BW) en zijn ouders ook, tenzij hun niet te verwijten valt dat ze het gedrag van Sam niet hebben belet (artikel 6:169 lid 2 BW). Bron: Burgerlijk Wetboek Boek 6, art. 164 en 169; Wetboek van Strafvordering, art. 486; Besluit aanwijzing Halt-feiten 2024 (Stb. 2024, 173).
 
-**b.** (T2) Bij 17 jaar: het jeugdstrafrecht is de hoofdregel tot 18 jaar (bij 16 en 17 kan de rechter in zware zaken het volwassenenstrafrecht toepassen; nakijken: artikel 77b Sr). Voor schade: vanaf 16 alleen jijzelf. Ouders niet meer.
+**b.** (T2) Bij 17 jaar: het jeugdstrafrecht is de hoofdregel tot 18 jaar (bij 16 en 17 kan de rechter het volwassenenstrafrecht toepassen, op grond van de ernst van het feit, de persoonlijkheid van de dader of de omstandigheden; artikel 77b Sr). Voor schade: vanaf 16 alleen jijzelf. Ouders niet meer. Bron: Wetboek van Strafrecht, art. 77b; Burgerlijk Wetboek Boek 6, art. 169.
 
 ## Opdracht 5
 

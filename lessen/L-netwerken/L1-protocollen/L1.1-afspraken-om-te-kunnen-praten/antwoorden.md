@@ -112,7 +112,7 @@ Veelgemaakte fouten: het bericht aan de lijst toevoegen vóór de controle, waar
 
 **b.** (T1) Een getal van drie cijfers (`220`, `250`, `354`, `221`) gevolgd door een korte tekst. Het getal is voor de computer, de tekst is voor mensen.
 
-**c.** (T2) De server weigert. In SMTP is dat een foutcode over de volgorde (503, nakijken: RFC 5321). Het is een fout in de volgorde, want het bericht zelf heeft een goed formaat.
+**c.** (T2) De server weigert. In SMTP is dat een foutcode over de volgorde (503). Het is een fout in de volgorde, want het bericht zelf heeft een goed formaat. Bron: J. Klensin (2008), Simple Mail Transfer Protocol, RFC 5321 (sectie 4.2.2).
 
 **d.** (I) Allebei volgen ze dezelfde openbare standaard (RFC 5321). Het merk of het bedrijf doet er niet toe.
 

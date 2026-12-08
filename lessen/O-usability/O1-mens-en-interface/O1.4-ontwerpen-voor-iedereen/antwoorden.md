@@ -110,9 +110,9 @@ Veelgemaakte fout: `kleur[1:3]` vergeten, zodat `int("#7", 16)` een fout geeft (
 
 ## Opdracht 5
 
-**a.** (T1) Voor overheidsorganisaties (gemeenten, ministeries en andere overheidsinstellingen), niet voor een gewone webwinkel. nakijken: of scholen eronder vallen, dat hangt van het soort instelling af.
+**a.** (T1) Voor overheidsorganisaties (gemeenten, ministeries en andere overheidsinstellingen), niet voor een gewone webwinkel. Scholen vallen in beginsel niet onder dit besluit, behalve voor essentiële online administratieve functies (zoals digitaal aanmelden); voor onderwijs geldt daarnaast wel de Wgbh/cz. Bron: Besluit digitale toegankelijkheid overheid (BWBR0040936) en Digitoegankelijk.nl.
 
-**b.** (T1) De Europese richtlijn toegankelijkheidseisen voor producten en diensten, Richtlijn (EU) 2019/882 (in het Engels European Accessibility Act). nakijken: de Nederlandse uitvoering en de naam daarvan; de leerling noteert wat hij op rijksoverheid.nl of digitoegankelijk.nl las.
+**b.** (T1) De Europese richtlijn toegankelijkheidsvoorschriften voor producten en diensten, Richtlijn (EU) 2019/882 (in het Engels European Accessibility Act). In Nederland is die omgezet in de Implementatiewet toegankelijkheidsvoorschriften producten en diensten (Staatsblad 2024, 87; in werking sinds 28 juni 2025). De leerling noteert wat hij op rijksoverheid.nl of digitoegankelijk.nl las. Bron: Implementatiewet toegankelijkheidsvoorschriften producten en diensten (Stb. 2024, 87) en Richtlijn (EU) 2019/882.
 
 **c.** (I) Een getal is te controleren. "Goed leesbaar" is een mening; met 4,5 : 1 kan iedereen hetzelfde vaststellen.
 

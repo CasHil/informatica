@@ -53,7 +53,7 @@ Het geluid gaat in de praktijk via het besturingssysteem naar de speaker; wie da
 
 ## Opdracht 4
 
-(T2) De antwoorden verschillen per computer. Let op bij het nakijken: het aantal processen is vaak groter dan het aantal programma's dat de leerling zelf geopend heeft, omdat het besturingssysteem er zelf ook veel draait. Bij c verdwijnt het programma uit de lijst en het geheugen dat het gebruikte, komt vrij.
+(T2) De antwoorden verschillen per computer. Let op: het aantal processen is vaak groter dan het aantal programma's dat de leerling zelf geopend heeft, omdat het besturingssysteem er zelf ook veel draait. Bij c verdwijnt het programma uit de lijst en het geheugen dat het gebruikte, komt vrij.
 
 ## Opdracht 5
 

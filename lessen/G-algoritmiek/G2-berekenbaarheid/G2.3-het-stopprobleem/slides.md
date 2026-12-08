@@ -89,7 +89,7 @@ clicks: 1
 
 <!--
 ONTDEKKEN (0:10 tot 0:11). Voorspelling, geen controle van begrip. Wisbordjes.
-Goed: D. Dit programma heet het 3n+1-probleem (of het Collatz-vermoeden). Computers hebben het nagekeken voor een enorme hoeveelheid getallen (ruim 10 tot de macht 20; nakijken: bron in het lesplan), en elk getal kwam bij 1 uit. Maar bewezen is het niet, en niemand heeft een getal gevonden dat niet stopt.
+Goed: D. Dit programma heet het 3n+1-probleem (of het Collatz-vermoeden). Computers hebben het nagekeken voor een enorme hoeveelheid getallen (ruim 10 tot de macht 20), en elk getal kwam bij 1 uit. Maar bewezen is het niet, en niemand heeft een getal gevonden dat niet stopt. Bron: D. Barina, Improved verification limit for the convergence of the Collatz conjecture, J. Supercomputing 81, 810 (2025).
 Wie A kiest, kent de uitkomst van de computertests en denkt dat dat een bewijs is. Wie B kiest, verzint een tegenvoorbeeld dat er niet is. Wie C kiest, denkt dat de computer het antwoord bepaalt.
 Ik zeg: "Stel dat je een getal had waarop het programma na een uur nog bezig is. Wat weet je dan?" Laat de vraag hangen. Het antwoord komt bij controle 1.
 -->

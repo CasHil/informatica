@@ -207,14 +207,14 @@ Slide 19 is de vooruitblik: een knop geeft ja of nee, maar een lichtsensor geeft
 
 ### De opstelling: micro:bit met MicroPython
 
-Eén micro:bit met een USB-kabel per tweetal. Voor deze les is v1 genoeg. Voor de luidspreker, de microfoon en het aanraakgevoelige logo is v2 nodig (nakijken: welk type de school heeft; de lessen M1.2 en M1.3 gebruiken geen v2-onderdelen als vast onderdeel).
+Eén micro:bit met een USB-kabel per tweetal. Voor deze les is v1 genoeg. Voor de luidspreker, de microfoon en het aanraakgevoelige logo is v2 nodig (bron: Micro:bit Educational Foundation, Hardware features overview, https://microbit.org/get-started/features/overview/, geraadpleegd 2026-12-07). Kijk welk type de school heeft; de lessen M1.2 en M1.3 gebruiken geen v2-onderdelen als vast onderdeel.
 
-- Editor in de browser: python.microbit.org (nakijken: verbinden en overzetten werkt met WebUSB in Chrome of Edge; in andere browsers download je een `.hex`-bestand en sleep je dat naar het station `MICROBIT`).
-- Alternatieven: Mu of Thonny (nakijken: of Thonny het type micro:bit van de school direct ondersteunt en wat de school al geïnstalleerd heeft).
+- Editor in de browser: python.microbit.org (verbinden en overzetten werkt met WebUSB in Chrome of Edge; in andere browsers download je een `.hex`-bestand en sleep je dat naar het station `MICROBIT`) (bron: Micro:bit Educational Foundation, Python Editor user guide, https://microbit.org/get-started/user-guide/python-editor/, geraadpleegd 2026-12-07).
+- Alternatieven: Mu of Thonny (Thonny ondersteunt de micro:bit v1 en v2 direct; kijk wat de school al geïnstalleerd heeft) (bron: Thonny Wiki, MicroPython (BBC micro:bit), https://github.com/thonny/thonny/wiki/MicroPython, geraadpleegd 2026-12-07).
 - Het programma start met `from microbit import *`. Voor een programma dat in een lus loopt, hoort `while True:`. Zeg bij slide 13 in één zin dat `from ... import *` betekent "neem alle namen uit de micro:bit-bibliotheek mee" (D1.21 kende alleen `import bibliotheek`).
-- Een pin kan weinig stroom leveren (nakijken: de maximale stroom per pin en voor het hele bord). Een motor of een groot lampje sluit je nooit direct op een pin aan: daar hoort een driverbordje of transistor tussen (M1.3).
-- Licht meet de micro:bit met de lampjes zelf, niet met een aparte sensor (`display.read_light_level()`, waarde 0 tot 255; nakijken). De temperatuur komt van de chip (`temperature()`, graden Celsius; nakijken: nauwkeurigheid, de chip wordt ook warm van het programma zelf).
-- Facts die ik niet kon controleren staan hier met "nakijken:". Controleer ze voor je de eerste keer met de klas werkt: een kwartier met een echte micro:bit.
+- Een pin kan weinig stroom leveren (een pin levert standaard 0,5 mA en maximaal 5 mA in high-drive-modus). Een motor of een groot lampje sluit je nooit direct op een pin aan: daar hoort een driverbordje of transistor tussen (M1.3) (bron: micro:bit developer documentation, Power supply & Edge connector, https://tech.microbit.org/hardware/power-supply/, geraadpleegd 2026-12-07).
+- Licht meet de micro:bit met de lampjes zelf, niet met een aparte sensor (`display.read_light_level()`, waarde 0 tot 255). De temperatuur komt van de chip (`temperature()`, graden Celsius; niet erg nauwkeurig, want de chip wordt ook warm van het programma zelf) (bron: BBC micro:bit MicroPython docs (display & microbit API) en tech.microbit.org/hardware/, https://microbit-micropython.readthedocs.io/en/v2-docs/display.html, geraadpleegd 2026-12-07).
+- Controleer het type micro:bit en de editor voor je de eerste keer met de klas werkt: een kwartier met een echte micro:bit.
 
 ### De simulatie: afspraken voor de hele thema (M1.1 tot en met M2.8)
 

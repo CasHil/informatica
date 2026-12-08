@@ -196,5 +196,5 @@ Slide 18 is de vooruitblik: wat als niet de school maar iemand anders je gegeven
   - dat de UAVG biometrische gegevens voor identificatie alleen toestaat als dat nodig is voor authenticatie of beveiliging (UAVG art. 29, uit eigen kennis) en wat de AP over gezichtsherkenning op scholen schrijft;
   - dat de AI-verordening het afleiden van emoties van mensen op school verbiedt, behalve om medische of veiligheidsredenen (artikel 5 lid 1 onder f), sinds 2 februari 2025;
   - dat dataminimalisatie (AVG art. 5 lid 1 onder c) de basis is voor de vraag "kan het minder ingrijpend?".
-- De drie ethische lenzen zijn standaard begrippen uit de ethiek (gevolgen, plichten en rechten, deugden). De namen van de stromingen (gevolgenethiek of utilisme, plichtethiek, deugdethiek) staan alleen in de sprekersnotities. nakijken: gebruik de termen van je eigen methode als die afwijken.
+- De drie ethische lenzen zijn standaard begrippen uit de ethiek (gevolgen, plichten en rechten, deugden). De namen van de stromingen (gevolgenethiek of utilisme, plichtethiek, deugdethiek) staan alleen in de sprekersnotities. Tip: gebruik de termen van je eigen methode als die afwijken.
 - Alle gegevens, scholen en personen in de les zijn verzonnen. Er staat geen echt incident in.

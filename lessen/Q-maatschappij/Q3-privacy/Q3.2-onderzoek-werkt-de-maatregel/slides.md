@@ -61,7 +61,7 @@ Heb ik geen kaartjes, dan deel ik de klas in twee helften (links en rechts van h
 ONTDEKKEN (0:07 tot 0:12). Bedien deze slide in het venster dat de klas ziet. Ik typ de getallen van de klas in (A: aantal D van aantal kaartjes, B: dito). De balken en het verschil verschijnen.
 Eerst terug naar de voorspellingen. Daarna: "Bewijst dit dat de standaard iets doet? Hoeveel van jullie vinden van wel? Wie zegt: misschien toeval?"
 Vragen die helpen: "Stel dat we dit morgen met een andere klas doen: krijgen we dan hetzelfde?" "Wat als het één leerling anders was geweest?"
-Achtergrond voor mijzelf: standaardinstellingen sturen gedrag sterk (bijvoorbeeld bij orgaandonatie: Johnson en Goldstein, Science, 2003). nakijken: tijdschrift, jaar en cijfers. De AVG vraagt "gegevensbescherming door standaardinstellingen" (artikel 25 lid 2). nakijken: artikelnummer. Zeg dit pas nadat de klas het verschil gezien heeft.
+Achtergrond voor mijzelf: standaardinstellingen sturen gedrag sterk (bijvoorbeeld bij orgaandonatie: Johnson en Goldstein, Science, 2003). De AVG vraagt "gegevensbescherming door standaardinstellingen" (artikel 25 lid 2). Bron: Johnson en Goldstein (2003), Do Defaults Save Lives?, Science 302(5649), pp. 1338–1339; Verordening (EU) 2016/679 (AVG), art. 25 lid 2. Zeg dit pas nadat de klas het verschil gezien heeft.
 Waar let de klas op: of A en B veel van elkaar verschillen. Een leerling verklaart straks waarom een verschil in een kleine klas toeval kan zijn.
 Ik zeg nog niet "schudden". Stel alleen de vraag: kan dit toeval zijn? Antwoord komt op slide 8.
 -->
@@ -146,7 +146,7 @@ Knop "Schud 1 keer": de vakjes veranderen (gevuld is D). "Dit verschil was ... I
 Knop "10 keer", dan "100 keer". Het staafdiagram laat zien hoe vaak welk verschil voorkomt. De gele balken zijn "even groot of groter dan ons verschil".
 "Kijk: in [aantal] van de [totaal] keer was een willekeurig verdeeld verschil net zo groot als dat van ons. Is dat vaak of zelden?" Dan de conclusie, eerst door de klas: alleen "zelden" betekent: dit verschil komt waarschijnlijk niet door toeval.
 Wat de getallen betekenen: ik noem geen p-waarde. De klas ziet gewoon "hoe vaak". Heeft de klas O2.4 gehad, dan zeg ik: "Dit is de schudtest van O2.4: het deel van de rondes met een even groot verschil is de toevalskans." Anders gebruik ik dat woord niet.
-Achtergrond voor mijzelf: dit is een permutatietest. nakijken: de naam.
+Achtergrond voor mijzelf: dit is een permutatietest. Bron: SciPy-documentatie, scipy.stats.permutation_test.
 Met de voorbeeldgetallen (12 van 14 tegen 5 van 14) is het verschil 50 procentpunten; in mijn controle was het in ongeveer 2% van de schudbeurten zo groot (python3, 20.000 keer). Met jullie eigen getallen kan dat heel anders zijn: dat is het punt.
 -->
 

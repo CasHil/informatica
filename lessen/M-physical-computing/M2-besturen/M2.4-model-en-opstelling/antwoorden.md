@@ -31,7 +31,7 @@ Acties: in `aan` pin1 op 1, in `uit` en `fout` pin1 op 0.
 
 **De ronde.** (T1) Deadline 5000 ms (de verwarming moet binnen 5 s uit na een sensorfout), actuator 0 ms: de ronde mag hoogstens 5000 ms zijn. Een kortere ronde (bijvoorbeeld 1000 ms) levert een betere regeling: kies in M2.5.
 
-**Aansluiting.** (T1) pin0: de temperatuursensor (in de simulatie vast). pin1: de verwarming (een LED op pin1 laat zien dat hij aan staat; een echte verwarming schakel je met een relais of transistor, nakijken: schema en maximale stroom van een pin).
+**Aansluiting.** (T1) pin0: de temperatuursensor (in de simulatie vast). pin1: de verwarming (een LED op pin1 laat zien dat hij aan staat; een echte verwarming schakel je met een relais of transistor, want een pin levert hooguit 5 mA). Bron: micro:bit developer documentation, Edge connector and pinout.
 
 **Ijken** (T2) (uitvoer van `opstelling_test.py`, `PROCES = "kamer"`):
 

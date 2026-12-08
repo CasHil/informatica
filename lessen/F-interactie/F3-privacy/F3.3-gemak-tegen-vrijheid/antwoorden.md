@@ -1,6 +1,6 @@
 # Antwoorden F3.3: Gemak tegen vrijheid, een dilemma
 
-Bronnen: AVG (Verordening (EU) 2016/679), UAVG, AI-verordening (Verordening (EU) 2024/1689), autoriteitpersoonsgegevens.nl. nakijken: de wettelijke verwijzingen zijn uit het geheugen opgeschreven, ik kon de bronnen niet openen. Het leerwerk (opdracht 1 tot en met 6) hangt er niet van af.
+Bron: Verordening (EU) 2016/679 (AVG); UAVG; Verordening (EU) 2024/1689 (AI-verordening), art. 5 lid 1 onder f; autoriteitpersoonsgegevens.nl. Het leerwerk (opdracht 1 tot en met 6) hangt er niet van af.
 
 ## Opdracht 1
 
@@ -59,7 +59,7 @@ Andere goede uitkomsten tellen mee als ze een reden noemen. Een leerling kan bij
 
 **c.** (I) Wat de wet toestaat is niet hetzelfde als wat goed is. Voorbeeld met de gevolgen-lens: "Een wet kan iets toestaan wat tot veel schade leidt." Met de deugden-lens: "Een eerlijke school doet meer dan het minimum." Met plichten en rechten: "De wet kan een recht inperken dat je toch zou moeten beschermen."
 
-**d.** (I) Voorbeelden van vragen: Wie heeft hier nadeel van? Zou ik het goed vinden als dit bij mij gebeurde? Is er een regel of wet die dit verbiedt (nakijken: de AI-verordening verbiedt emoties afleiden op school, behalve om medische of veiligheidsredenen, art. 5 lid 1 onder f)? Wat doe je als de antwoorden niet bevallen: uitleggen waarom je het niet wilt, een alternatief voorstellen, of het niet bouwen. Het gaat om het eigen handelen: een leerling die "dat is mijn baan niet" schrijft, mist het punt van A4.
+**d.** (I) Voorbeelden van vragen: Wie heeft hier nadeel van? Zou ik het goed vinden als dit bij mij gebeurde? Is er een regel of wet die dit verbiedt (de AI-verordening verbiedt emoties afleiden op school, behalve om medische of veiligheidsredenen, art. 5 lid 1 onder f)? Wat doe je als de antwoorden niet bevallen: uitleggen waarom je het niet wilt, een alternatief voorstellen, of het niet bouwen. Het gaat om het eigen handelen: een leerling die "dat is mijn baan niet" schrijft, mist het punt van A4. Bron: Verordening (EU) 2024/1689 (AI-verordening), art. 5 lid 1 onder f.
 
 ## Opdracht 6
 

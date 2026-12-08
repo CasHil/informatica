@@ -83,7 +83,7 @@ Uitvoer: 8.5, 9.0, 7.5, 8.5 (elk op een regel). Noor is index 1, `cijfers` is de
 
 | situatie | vorm | waarom |
 | --- | --- | --- |
-| a (T1) | CSV | de klaslijst is plat (een rij per leerling) en een spreadsheet opent CSV direct |
+| a (T1) | CSV | de klaslijst is plat (een rij per leerling) en een spreadsheet leest CSV in rijen en kolommen (direct als het scheidingsteken past bij de regio-instelling, anders via importeren) |
 | b (T2) | JSON | de lijst cijfers zit in de leerling; JSON heeft lijsten en getallen, en een app leest het direct in |
 | c (T2) | CSV | alle metingen hebben dezelfde kolommen, en de namen van de kolommen staan maar één keer: dat scheelt veel bytes bij 100.000 rijen |
 | d (T2) | XML | een officieel afgesproken indeling voor documenten (zoals bij RSS-feeds); dit is de typische keuze voor XML |
@@ -114,7 +114,7 @@ Uitvoer: 8.38 (33,5 gedeeld door 4 is 8,375, afgerond 8.38). Een leerling die op
 
 **5a.** (T2) Sam 4 en Noor 4. Fenna 0: `<cijfers>` is bij haar leeg, dus `len` is 0. Volledige uitvoer: Sam 4, Noor 4, Daan 4, Yara 2, Milan 4, Lotte 3, Ravi 3, Fenna 0. `.find("voornaam")` geeft het eerste kindelement met die tag, `.text` de tekst eruit (altijd tekst).
 
-**5b.** (I) Zonder `delimiter` ziet `DictReader` één lange kolomnaam, `'leerling_id;voornaam;klas;woonplaats'`, en `rij["voornaam"]` geeft een `KeyError: 'voornaam'`. Oplossing: `csv.DictReader(bestand, delimiter=";")`. Een CSV-bestand is dus niet overal hetzelfde: een bestand zegt niet welk scheidingsteken het gebruikt. (nakijken: dit geldt voor de Nederlandse regio-instellingen van gangbare spreadsheetprogramma's; bij andere instellingen kan het een komma zijn.)
+**5b.** (I) Zonder `delimiter` ziet `DictReader` één lange kolomnaam, `'leerling_id;voornaam;klas;woonplaats'`, en `rij["voornaam"]` geeft een `KeyError: 'voornaam'`. Oplossing: `csv.DictReader(bestand, delimiter=";")`. Een CSV-bestand is dus niet overal hetzelfde: een bestand zegt niet welk scheidingsteken het gebruikt. Dit geldt voor de Nederlandse regio-instellingen van gangbare spreadsheetprogramma's; bij andere instellingen kan het een komma zijn. Bron: Python 3-documentatie, csv — CSV File Reading and Writing (docs.python.org); RFC 4180 (rfc-editor.org); Microsoft Support (support.microsoft.com).
 
 **5c.** (T2)
 

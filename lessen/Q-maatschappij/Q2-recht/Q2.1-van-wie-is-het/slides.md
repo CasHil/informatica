@@ -131,7 +131,7 @@ build: lines
 # Het recht duurt 70 jaar na het overlijden van de maker
 
 <!--
-UITLEG stap 1 vervolg (0:12 tot 0:13). Eén feit: hoe lang. Daarna is een werk vrij te gebruiken. Bron: Auteurswet 1912, artikel 37 (nakijken: de actuele tekst staat op wetten.overheid.nl). Voor een bedrijf als maker telt het aantal jaren vanaf de eerste openbaarmaking (artikel 38; nakijken).
+UITLEG stap 1 vervolg (0:12 tot 0:13). Eén feit: hoe lang. Daarna is een werk vrij te gebruiken. Bron: Auteurswet, artikel 37 (wetten.overheid.nl). Voor een openbare instelling, vereniging, stichting of vennootschap als maker telt het aantal jaren vanaf 1 januari van het jaar na de eerste openbaarmaking (artikel 38 lid 1 en 2), tenzij de maker als persoon is aangeduid.
 Kernzin: je hoeft niets te doen om het recht te krijgen en het duurt langer dan jullie leven. Zonder toestemming of uitzondering mag een ander het niet kopiëren of online zetten.
 -->
 
@@ -161,7 +161,7 @@ build: lines
 
 <!--
 UITLEG stap 2 (0:15 tot 0:16). Eén nieuw idee: de licentie. De maker hoeft niet zelf te antwoorden op elke vraag. Hij zet toestemming vooraf in een standaardtekst.
-Creative Commons (CC) is een organisatie die zulke standaardlicenties heeft gemaakt. Bron: creativecommons.org, licenties versie 4.0 (nakijken: huidige versie).
+Creative Commons (CC) is een organisatie die zulke standaardlicenties heeft gemaakt. Bron: Creative Commons, About CC Licenses, creativecommons.org, versie 4.0.
 Zonder licentie geldt: alle rechten voorbehouden. Ook bij een programma op een site, zonder LICENSE-bestand: je mag het niet zomaar gebruiken.
 -->
 
@@ -227,7 +227,7 @@ Om te oefenen of te studeren. Niet doorgeven.
 
 <!--
 UITLEG stap 3 (0:23 tot 0:25). Eén nieuw idee: er zijn uitzonderingen. Beide zijn beperkt.
-Citeren: Auteurswet artikel 15a. Voorwaarden: het werk is al openbaar, je citeert in redelijke mate, in verband met je eigen betoog, met naam van de maker en de bron. Een link is geen vermelding. Niet om je werk mooier te maken (vuistregel van de UU-uitleg, nakijken of dit in de wet staat). Nakijken: precieze tekst.
+Citeren: Auteurswet artikel 15a. Voorwaarden: het werk is al openbaar, je citeert niet meer dan het doel rechtvaardigt (redelijkerwijs geoorloofd), in verband met je eigen betoog, met naam van de maker en de bron. Een link is geen vermelding. Niet om je werk mooier te maken (vuistregel van de UU-uitleg, nakijken of dit in de wet staat). Nakijken: precieze tekst.
 Kopie voor eigen gebruik: artikel 16b. Een kopie voor jezelf, zonder winstoogmerk, om te oefenen of te studeren. Doorgeven of online zetten mag niet. Bij software en digitale databanken geldt dit niet. Nakijken: de bron moet legaal zijn (Hof van Justitie 2014, ACI Adam); controleer de actuele regels.
 Zeg: "Meer uitzonderingen bestaan, bijvoorbeeld voor onderwijs en parodie. Die bespreken we niet." Dat zijn bewust weggelaten dingen.
 -->

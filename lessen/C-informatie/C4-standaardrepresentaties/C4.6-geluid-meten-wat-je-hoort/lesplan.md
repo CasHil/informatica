@@ -210,7 +210,7 @@ Na de les noteer ik per vraag het percentage: goed … %, fout … %. Bij vraag 
 - Slide 4, 9, 11 en 13 hangen aan het kliknummer en geven hetzelfde beeld bij vooruit, terug en direct naar de slide springen. De onderdelen staan in `components/`: `Bemonster` en `Bitdiepte` (dienen doel 1), `Geluidgrootte` (dient doel 2) en `Alias` (dient doel 3).
 - Er staat geen foutmelding in deze les; er is dus niets wat op oudere versies van Python anders is.
 - Feiten die kunnen veranderen, met bron en jaar:
-  - Een cd gebruikt 44 100 Hz, 16 bits en twee kanalen (de standaard die Philips en Sony begin jaren tachtig vastlegden, "Red Book"); nakijken: het jaartal en de naam van de standaard, in de les noem ik alleen de getallen.
+  - Een cd gebruikt 44 100 Hz, 16 bits en twee kanalen: de standaard die Philips en Sony in 1980 vastlegden ("Red Book") (bron: IEC 60908:1999 (Audio recording – Compact disc digital audio system); Philips & Sony Red Book (1980), https://webstore.iec.ch/, geraadpleegd 2026-12-08). In de les noem ik alleen de getallen.
   - Mensen horen tot ongeveer 20 000 Hz; dat is een grens voor jonge, gezonde oren en wordt met de leeftijd lager. Nakijken: bron, bijvoorbeeld een natuurkundeboek of een nationale gezondheidsinstantie.
   - Een gewone telefoonverbinding meet 8 000 keer per seconde met 8 bits; de goed doorgegeven tonen liggen ruwweg tussen 300 en 3 400 Hz. Nakijken: de exacte getallen verschillen per standaard (smalband, breedband).
   - 1 MB is 1 000 000 bytes (SI), dezelfde afspraak als in C4.5; sommige programma's rekenen met 1024.

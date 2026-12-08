@@ -46,7 +46,7 @@ Begin en eindig in A. Elke stad één keer. Twee minuten.
 
 <!--
 ONTDEKKEN (0:03 tot 0:07). Op het werkblad staan de kaart (opdracht 1) en de afstandstabel. Tweetallen of alleen.
-Ze schrijven de route als letters op (bijvoorbeeld ACGEBFIHD) en tellen de afstanden uit de tabel op. Dat is nakijken: negen getallen optellen.
+Ze schrijven de route als letters op (bijvoorbeeld ACGEBFIHD) en tellen de afstanden uit de tabel op. Dat is nakijken (negen getallen optellen).
 Geen woord over een aanpak. Ik loop rond en kijk welke regel ze volgen: "steeds de dichtstbijzijnde", "geen kruisende lijnen", "eerst links, dan rechts".
 Na twee minuten rekenen: ieder schrijft de lengte op het wisbordje en steekt op. Ik schrijf de laagste en de hoogste op het bord. Afrondverschillen van 0,1 tot 0,2 zijn normaal.
 -->

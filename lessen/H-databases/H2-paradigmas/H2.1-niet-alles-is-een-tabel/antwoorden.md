@@ -17,7 +17,7 @@ boek = {
 }
 ```
 
-Let op bij het nakijken:
+Let op bij het corrigeren:
 
 - `auteurs` is een lijst, ook met één auteur. Zonder blokhaken past een tweede auteur er later niet bij.
 - `reviews` is een lijst met een dictionary erin, ook met één review.

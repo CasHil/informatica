@@ -230,7 +230,7 @@ clicks: 5
 <Controlegetal />
 
 <!--
-UITLEG stap 3 en VOORDOEN, hardop denken (0:24 tot 0:27). Eén idee: het controlegetal van een EAN-13. Een EAN-13 is de streepjescode op producten, ook een ISBN-13 van een boek werkt zo (nakijken: GS1, bron onderaan het lesplan). Dit nummer is verzonnen.
+UITLEG stap 3 en VOORDOEN, hardop denken (0:24 tot 0:27). Eén idee: het controlegetal van een EAN-13. Een EAN-13 is de streepjescode op producten; ook een ISBN-13 van een boek werkt zo. Dit nummer is verzonnen. Bron: GS1, How to calculate a check digit manually (GTIN-13); International ISBN Agency, What is an ISBN? (isbn-international.org).
 Klik 0: "Dit zijn de eerste twaalf cijfers." Klik 1: "Ik zet er wisselend 1 en 3 onder: het eerste cijfer maal 1, het tweede maal 3, enzovoort." Klik 2: "Ik vermenigvuldig elk cijfer met zijn gewicht." Klik 3: "Ik tel alles op: 89." Klik 4: "Het volgende tiental is 90. Het verschil is 1: dat is het controlegetal." Klik 5: "Dat cijfer zet ik erachter. Dit is een nummer van dertien cijfers."
 Waarop de klas let: het getal dat bij de som tot het volgende tiental hoort. Een leerling verklaart waarom de scanner met dertien cijfers een veelvoud van 10 verwacht.
 De scanner doet dezelfde som met de dertien cijfers: de uitkomst moet een veelvoud van 10 zijn. Zo niet, dan is er iets misgegaan.

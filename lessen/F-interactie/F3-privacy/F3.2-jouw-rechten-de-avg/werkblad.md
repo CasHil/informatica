@@ -89,4 +89,4 @@ Noor vraagt Zonnebloem ook om haar gegevens te wissen (recht op vergetelheid). Z
 
 Kies een app of site die je gebruikt. Zoek de privacyverklaring. Zoek drie dingen: **wie** is verantwoordelijk, **welke redenen** (grondslagen) noemt de dienst, en **hoe** vraag je inzage? Schrijf het in je schrift. Schrijf er ook bij of je het verhaal duidelijk vond.
 
-Samenvatting toestemming (voor wie de slide miste): toestemming moet vrij zijn, duidelijk (je zet zelf het vinkje, en je weet waarvoor), en terug te nemen. Onder de 16 geeft bij online diensten een ouder toestemming, als toestemming de reden is.
+Samenvatting toestemming (voor wie de slide miste): toestemming moet vrij zijn, duidelijk (je zet zelf het vinkje, en je weet waarvoor), en terug te nemen. In Nederland geeft onder de 16 een ouder toestemming als toestemming de reden is (vanaf 12 jaar mag je toestemming wel zelf intrekken).

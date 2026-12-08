@@ -1,6 +1,6 @@
 # Antwoorden Q3.1: Privacy beschermen: techniek, wet en gedrag
 
-Bronnen: AVG (Verordening (EU) 2016/679) art. 5, 25, 32, 33 en 83, autoriteitpersoonsgegevens.nl, Sweeney (2000, 2002). nakijken: de wettelijke verwijzingen zijn uit het geheugen opgeschreven, ik kon de bronnen niet openen. Het leerwerk (opdracht 1 tot en met 5) hangt er niet van af.
+Bronnen: AVG (Verordening (EU) 2016/679) art. 5, 25, 32, 33 en 83, autoriteitpersoonsgegevens.nl, Sweeney (2000, 2002). Geraadpleegd 2026-12-07: eur-lex.europa.eu/eli/reg/2016/679/oj, Sweeney (2000) en Sweeney (2002), doi:10.1142/S0218488502001648.
 
 Alle tabellen zijn met python3 nagerekend (tellen van groepen met een dictionary).
 

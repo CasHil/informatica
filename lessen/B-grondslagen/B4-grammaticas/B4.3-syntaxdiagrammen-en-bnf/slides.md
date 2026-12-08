@@ -240,7 +240,7 @@ digit        ::= "0"..."9"
 `*` is nul of meer keer, `+` is één of meer keer.
 
 <!--
-UITLEG stap 2 (0:24 tot 0:26). Eén nieuw idee: de ster en de plus in BNF. "Dit is een vereenvoudigde versie van wat in het handboek van Python staat (bij integer literals; de echte regel staat ook underscores toe, zoals 1_000). Python schrijft de namen zonder punthaken, maar het is dezelfde BNF."
+UITLEG stap 2 (0:24 tot 0:26). Eén nieuw idee: de ster en de plus in BNF. "Dit is een vereenvoudigde versie van wat in het handboek van Python staat (bij integer literals; de echte regel staat ook underscores toe, zoals 1_000, schrijft `:` in plaats van `::=` en zet de nullen in een aparte regel). Bron: Python Language Reference, 2.6.1. Integer literals (docs.python.org). Python schrijft de namen zonder punthaken, maar het is dezelfde BNF."
 Eerst lezen: "Een decinteger is een nonzerodigit, gevolgd door nul of meer digits. Of een of meer nullen." Dat is het Python-getal uit B4.1. Wie kan nu zeggen waarom 007 een SyntaxError geeft? Het begint niet met een nonzerodigit en bestaat niet alleen uit nullen.
 De ster is een lus met een omweg erboven: je mag hem overslaan. De plus is een lus zonder omweg. Dat zien ze op de volgende slide.
 -->

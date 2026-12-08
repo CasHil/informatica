@@ -195,4 +195,4 @@ Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %
 - Geen computer nodig.
 - De kaartjes op slide 5 en 9 zijn een hulpmiddel voor doel 1 en doel 2 (`Gevallen.vue`). Ze zijn kliksgestuurd en dus terug te klikken; bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Alle gevallen zijn verzonnen; namen zijn neutrale voornamen. Er zijn geen echte bedrijven, personen of gegevens gebruikt.
-- Begrippen: "BIV" (beschikbaarheid, integriteit, vertrouwelijkheid) is de Nederlandse volgorde; in het Engels heet hetzelfde de CIA-triade. Bron voor de drie eigenschappen: gangbare standaard in informatiebeveiliging (bijvoorbeeld ISO/IEC 27000); nakijken: of de school een eigen begrippenlijst gebruikt.
+- Begrippen: "BIV" (beschikbaarheid, integriteit, vertrouwelijkheid) is de Nederlandse volgorde; in het Engels heet hetzelfde de CIA-triade. De drie eigenschappen staan in informatiebeveiligingsstandaarden zoals ISO/IEC 27000 (bron: ISO/IEC 27000:2018 (iso.org); NCSC (ncsc.nl), https://www.iso.org/standard/73906.html, geraadpleegd 2026-12-08).

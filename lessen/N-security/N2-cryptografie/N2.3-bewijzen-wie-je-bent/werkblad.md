@@ -56,7 +56,7 @@ print(stempel(geheim, "Betaal Noor 50 euro"))
 
 **c.** (schrijven) Eve kent het geheim niet. Noor kent het wel. Maak met `stempel` een geldig stempel voor `"Betaal Noor 500 euro"`. Wat zegt dit over wie een stempel kan maken?
 
-**d. (vwo)** (uitleggen) In de praktijk gebruikt men `hmac` in plaats van `hash(geheim + bericht)`. Voeg toe: `import hmac` en `hmac.new(geheim.encode(), bericht.encode(), "sha256").hexdigest()[:8]`. Geeft dat hetzelfde stempel als `stempel`? Zoek op waarom `hmac` beter is (nakijken: lengteuitbreiding).
+**d. (vwo)** (uitleggen) In de praktijk gebruikt men `hmac` in plaats van `hash(geheim + bericht)`. Voeg toe: `import hmac` en `hmac.new(geheim.encode(), bericht.encode(), "sha256").hexdigest()[:8]`. Geeft dat hetzelfde stempel als `stempel`? Zoek op waarom `hmac` beter is.
 
 ## Opdracht 3: een handtekening nakijken
 

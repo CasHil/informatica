@@ -55,8 +55,8 @@ SPELREGELS (0:03 tot 0:05). Dit zijn de regels van de les. Ik lees ze voor en ze
 Alleen je eigen programma: het programma dat je zo zelf schrijft, op je eigen computer. Nooit school of echte sites: ook niet "even kijken", ook niet "ik meld het daarna".
 Elders een zwakke plek gezien? Melden bij de eigenaar, bij een docent of bij de ICT-beheerder. Niet proberen of het echt zo is.
 Geen netwerk, geen echte pins: het programma maakt geen verbinding; alle namen en pins zijn verzonnen.
-De wet: artikel 138ab van het Wetboek van Strafrecht, computervredebreuk (nakijken: de actuele tekst staat op wetten.overheid.nl). Ik noem geen strafmaat; het gaat erom dat "zonder toestemming" voldoende is.
-Twee regels erbij: een probe roept alleen je eigen `inloggen` aan (niet het programma van je buur), en twijfel je, dan stop je en vraag je het. Iets proberen op een systeem van een ander "om te helpen" is niet toegestaan. Organisaties die dat willen, zeggen op hun eigen website onder welke regels je mag melden (coördineerde kwetsbaarheidsmelding; nakijken: ncsc.nl).
+De wet: artikel 138ab van het Wetboek van Strafrecht, computervredebreuk. Ik noem geen strafmaat; het gaat erom dat "zonder toestemming" voldoende is. Bron: Wetboek van Strafrecht, art. 138ab lid 1 (wetten.overheid.nl).
+Twee regels erbij: een probe roept alleen je eigen `inloggen` aan (niet het programma van je buur), en twijfel je, dan stop je en vraag je het. Iets proberen op een systeem van een ander "om te helpen" is niet toegestaan. Organisaties die dat willen, zeggen op hun eigen website onder welke regels je mag melden (Coordinated Vulnerability Disclosure, in het Nederlands gecoördineerde kwetsbaarheidsmelding). Bron: Nationaal Cyber Security Centrum (NCSC), CVD-beleid (ncsc.nl/onderwerpen/cvd-beleid).
 Als een leerling zegt: "dan probeer ik het bij school": "Dat is niet de opdracht, en zonder toestemming strafbaar. Wel kun je melden dat je een zwakke plek denkt te zien."
 -->
 

@@ -286,7 +286,7 @@ Minder dan 80% goed: nog één voorbeeld op het bord met Fenna (geen cijfers): <
 UITLEG stap 4 (0:24 tot 0:26). Eén nieuw idee: je kiest een vorm op grond van drie dingen: heb je dingen in dingen, hoe groot mag het bestand zijn, wie leest het (mens, spreadsheet of programma).
 Grootte: dezelfde acht leerlingen, de bestanden staan in de map. CSV is klein omdat de kolomnamen één keer staan. XML is groot omdat elke waarde een begin- en eindtag heeft (zie klik 2 van het raadsel).
 Typen: CSV en XML bewaren alles als tekst; JSON kent getallen, tekst, lijsten en ja/nee. Daarom geeft json.load meteen 8.5 en csv geen getal.
-Past bij: CSV opent een spreadsheet direct; JSON stuurt een app en een server naar elkaar; XML staat in documenten en standaarden (bijvoorbeeld SVG-plaatjes en RSS-feeds, nakijken: voorbeelden). Dit is een vuistregel, geen wet: veel programma's lezen meerdere vormen.
+Past bij: een spreadsheet leest CSV in rijen en kolommen (bij Nederlandse Excel-instellingen direct bij een puntkomma; een komma-CSV via Gegevens > Uit tekst/CSV); JSON stuurt een app en een server naar elkaar; XML staat in documenten en standaarden, bijvoorbeeld SVG-plaatjes en RSS-feeds. Dit is een vuistregel, geen wet: veel programma's lezen meerdere vormen. Bron: W3C, Scalable Vector Graphics (SVG) 2 (w3.org); RSS Advisory Board, RSS 2.0 Specification (rssboard.org).
 Bewust niet: databases tegenover bestanden vergelijken (de klas weet het uit C5.1: een database koppelt tabellen met sleutels); andere vormen zoals YAML.
 -->
 
@@ -302,9 +302,9 @@ Welke vorm kies je?
 
 <!--
 CONTROLE 4 (0:26 tot 0:27). Doel 3. Wisbordjes, dan klikken.
-Goed: A (CSV). Een klaslijst is plat: één rij per leerling. Een spreadsheet opent CSV direct.
+Goed: A (CSV). Een klaslijst is plat: één rij per leerling. Een spreadsheet leest CSV in rijen en kolommen (bij Nederlandse Excel-instellingen direct bij een puntkomma; een komma-CSV via Gegevens > Uit tekst/CSV).
 Wie B of C kiest, kiest voor dingen in dingen, terwijl de klaslijst plat is. Vraag: "Staat er een lijst in een leerling?"
-Wie D kiest, denkt dat een spreadsheet alleen eigen bestanden opent. Laat zien dat een .csv met dubbelklik opent.
+Wie D kiest, denkt dat een spreadsheet alleen eigen bestanden opent. Laat zien hoe een .csv in een spreadsheet opent (bij een puntkomma-CSV direct, bij een komma-CSV in Nederlandse Excel via Gegevens > Uit tekst/CSV).
 Vervolgvraag, mondeling: "En als elke leerling een lijst cijfers had?" Dan past JSON beter (of CSV met Sam herhaald, zoals in C5.1 met aparte tabellen).
 Minder dan 80% goed: slide 4, klik 3 nog eens, en de tabel van de vorige slide.
 -->

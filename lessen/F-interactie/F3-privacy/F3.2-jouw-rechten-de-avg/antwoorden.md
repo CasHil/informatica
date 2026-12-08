@@ -1,6 +1,6 @@
 # Antwoorden F3.2: Jouw rechten, de AVG
 
-Bronnen: AVG (Verordening (EU) 2016/679) en autoriteitpersoonsgegevens.nl. nakijken: de artikelnummers en termijnen hieronder zijn uit het geheugen opgeschreven, ik kon de bronnen niet openen.
+Bron: Verordening (EU) 2016/679 (AVG), art. 9, 12, 15–17, 20–21, 77 en 79; AWR art. 52 lid 4; autoriteitpersoonsgegevens.nl.
 
 ## Opdracht 1
 
@@ -34,7 +34,7 @@ Toelichting: een groepsgemiddelde of een aantal zegt niets over één herkenbaar
 (T1) | situatie | reden |
 | --- | --- |
 | Pakket naar je adres | een overeenkomst uitvoeren |
-| Facturen zeven jaar bewaren | een wet (nakijken: zeven jaar is de fiscale bewaartermijn) |
+| Facturen zeven jaar bewaren | een wet (zeven jaar is de fiscale bewaartermijn). Bron: Algemene wet inzake rijksbelastingen (AWR), art. 52 lid 4. |
 | Meldingen na zelf aanvinken | toestemming |
 
 ## Opdracht 4
@@ -43,13 +43,13 @@ Toelichting: een groepsgemiddelde of een aantal zegt niets over één herkenbaar
 
 **b.** (T2) Bijvoorbeeld: "Ik wil een kopie van alle persoonsgegevens die u van mij hebt. Ik wil ook weten waarvoor u ze gebruikt, met wie u ze deelt, hoe lang u ze bewaart en waar ze vandaan komen." De kopie en minstens drie van de vier vragen: waarvoor, met wie gedeeld, hoe lang bewaard, waar vandaan. Mag ook noemen: of er geautomatiseerd wordt besloten (art. 15 lid 1 sub h), maar dat komt niet op de slide.
 
-**c.** (T1) Een kopie van haar identiteitsbewijs, met BSN en pasfoto afgeschermd (nakijken: AP-advies). Termijn: binnen een maand (art. 12 lid 3).
+**c.** (T1) Eerst op een minder ingrijpende manier, bijvoorbeeld door te mailen vanaf haar account (`noor@example.org`); een organisatie mag niet standaard om een kopie van een identiteitsbewijs vragen. Pas als er redelijke twijfel over haar identiteit blijft en een kopie echt nodig is, stuurt Noor een kopie met BSN en pasfoto afgeschermd en met doel en datum erop (bijvoorbeeld via de KopieID-app). Termijn: binnen één maand (art. 12 lid 3 AVG). Bron: Autoriteit Persoonsgegevens, Kopie van uw ID-bewijs: wat kunt u doen?; AVG art. 12 lid 3.
 
-**d.** (T2) Een herinnering sturen en daarna een klacht indienen bij de Autoriteit Persoonsgegevens. Noor kan ook naar de rechter. Het bedrijf mag de termijn alleen verlengen met hooguit twee maanden (dus tot drie maanden) als het dat binnen de eerste maand meldt, met een reden. Zonder zo'n bericht is de maand verstreken en kan Noor de klacht indienen. Heeft het bedrijf wel verlengd, dan moet ze nog wachten. nakijken: art. 12 lid 3, art. 77 en 79.
+**d.** (T2) Een herinnering sturen en daarna een klacht indienen bij de Autoriteit Persoonsgegevens (art. 77 AVG). Noor kan ook naar de rechter (art. 79 AVG). Het bedrijf mag de termijn alleen verlengen met hooguit twee maanden (dus tot drie maanden) als het dat binnen de eerste maand meldt, met een reden (art. 12 lid 3 AVG). Zonder zo'n bericht is de maand verstreken en kan Noor de klacht indienen. Heeft het bedrijf wel verlengd, dan moet ze nog wachten. Bron: Verordening (EU) 2016/679 (AVG), art. 12 lid 3, art. 77 en art. 79.
 
 ## Opdracht 5 (vwo)
 
-**a.** (I) Redelijk. Het recht op vergetelheid heeft grenzen: als het bedrijf een andere grondslag heeft voor een gegeven, zoals een wet die bewaren eist, hoeft het niet te wissen (art. 17 lid 3). De factuur mag dus blijven, de nieuwsbrief en het klantprofiel hebben die grondslag niet meer als Noor zich afmeldt. nakijken: de zeven jaar (fiscale bewaarplicht) en de uitzonderingen in art. 17 lid 3.
+**a.** (I) Redelijk. Het recht op vergetelheid heeft grenzen: voor de factuur geldt de fiscale bewaarplicht van zeven jaar (art. 52 lid 4 AWR), en bij een wettelijke verplichting geldt het recht op gegevenswissing niet (art. 17 lid 3 onder b AVG; dat lid noemt vijf specifieke uitzonderingen, niet elke andere grondslag). Voor de nieuwsbrief en het klantprofiel vervalt de grondslag zodra Noor haar toestemming intrekt en er geen andere rechtsgrond bestaat (art. 17 lid 1 onder b AVG), dus die moet het bedrijf wel wissen. Bron: Verordening (EU) 2016/679 (AVG), art. 17 lid 1 onder b en lid 3 onder b; AWR art. 52 lid 4.
 
 **b.** (T2) Wel: nieuwsbrief en klantprofiel (reclame) wissen. Niet: de factuur zolang de wet bewaren eist.
 
@@ -70,5 +70,5 @@ Toelichting: een groepsgemiddelde of een aantal zegt niets over één herkenbaar
 
 - "Alles mag alleen met toestemming": toestemming is één van meerdere redenen.
 - "Een recht is absoluut": vergetelheid en portabiliteit hebben voorwaarden.
-- "De AVG geldt alleen voor grote bedrijven": ze geldt voor elke organisatie, ook een sportclub of school. nakijken: uitzondering voor zuiver persoonlijk gebruik.
+- "De AVG geldt alleen voor grote bedrijven": ze geldt voor elke organisatie, ook een sportclub of school, met een uitzondering voor zuiver persoonlijk of huishoudelijk gebruik. Bron: Verordening (EU) 2016/679 (AVG), art. 2 lid 1 en lid 2 onder c.
 - Inzage en wissen verwisselen: inzage kijkt, wissen haalt weg.

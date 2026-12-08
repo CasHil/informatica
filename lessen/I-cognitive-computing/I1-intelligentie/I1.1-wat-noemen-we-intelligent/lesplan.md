@@ -67,7 +67,7 @@ Mondelinge ophaalvraag uit een eerdere unit (B1.1): "Wat is een algoritme?" Goed
 | 0 | 4 tot 7 | Je ontdekt dat je intelligent gedrag test met iets nieuws (zelf ontdekt) | Nog geen namen |
 | 1 | 9 | De test: wat doet het systeem bij een situatie die niemand uitschreef? | Nog niets over hoe het werkt |
 | 2 | 11 | Programma met vaste regels tegenover kunstmatige intelligentie (AI) | Nog geen leren van voorbeelden (I2.1) |
-| 3 | 14 | Cognitive computing: AI die menselijke denkprocessen nabootst en met een mens samenwerkt | Waarnemen, leren, redeneren komen in I1.2 uitgewerkt |
+| 3 | 14 | Cognitive computing: AI-systemen die waarnemen, leren van data en redeneren, anders dan vaste regels | Waarnemen, leren, redeneren komen in I1.2 uitgewerkt |
 
 **Ontdekken (slide 4 tot en met 7, 10 minuten).**
 
@@ -166,7 +166,7 @@ Slide 19 is de vooruitblik: we ontleden het gedrag van zo'n systeem in vier proc
 | Gedrag dat bij iets nieuws goed uitpakt | intelligent gedrag | Goed omgaan met een situatie die niemand specifiek uitschreef | Het schaakprogramma in een nieuwe stand | Een lift die een knop volgt |
 | Een lijstje dat een mens schreef | programma met vaste regels | Een mens schreef een regel voor elk geval; iets nieuws gaat mis | `groet` en P | Een foto-app die nieuwe honden vindt |
 | Systeem met intelligent gedrag | kunstmatige intelligentie (AI) | Een systeem dat ook bij iets nieuws gedrag laat zien dat wij bij mensen intelligent noemen | Een stemassistent | Een verkeerslicht |
-| AI die met een mens meedenkt | cognitive computing | AI die menselijke denkprocessen nabootst en met een mens samenwerkt | Een systeem dat de arts een lijst met kansen geeft | Een rekenmachine |
+| AI-systeem dat denkprocessen nabootst | cognitive computing | AI-systeem dat waarneemt, leert van data en redeneert, anders dan vaste regels | Een systeem dat de arts een lijst met kansen geeft | Een rekenmachine |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
@@ -183,8 +183,8 @@ Slide 19 is de vooruitblik: we ontleden het gedrag van zo'n systeem in vier proc
 - Wisbordjes en stiften, briefjes voor het exit-ticket. Doel: controle van begrip bij alle controlemomenten (doel 1 tot en met 3). Een computer is alleen nodig voor opdracht 5 (huiswerk); die dient doel 2, omdat de leerling zelf ziet dat een programma met vaste regels bij iets nieuws vastloopt.
 - Het gesprek met P en Q (slide 4 en 5) dient doel 1: de leerling ontdekt zelf dat je intelligent gedrag test met iets nieuws.
 - Gesprek op slide 4 en 5 is verzonnen; het programma P op slide 6 is uitgevoerd met Python 3 en geeft precies de getoonde antwoorden. Het is een eenvoudige versie van ELIZA (1966), een bekend gespreksprogramma met sleutelwoorden.
-- Feit: in 1997 versloeg een schaakcomputer de wereldkampioen (werkblad opdracht 4). nakijken: jaartal en formulering indien je het aan de klas voorleest.
-- nakijken: de omschrijving van cognitive computing (slide 14) tegen de tekst van het examenprogramma, examenblad.nl, examenjaar 2026, en de voorbeeldmodule op ieni.github.io/inf2019. Ik kon de eindtermtekst niet zelf inzien.
+- Feit bij werkblad opdracht 4: in 1997 versloeg schaakcomputer Deep Blue wereldkampioen Garri Kasparov in een match van zes partijen (bron: IBM History: Deep Blue, https://ibm.com/history/deep-blue, geraadpleegd 2026-12-08).
+- Omschrijving van cognitive computing (slide 14): het examenprogramma definieert het begrip niet; I1 vraagt de processen voor intelligent gedrag en I2 de kenmerken en het verschil met traditionele digitale artefacten. De keuzemodule legt de nadruk op leren van data (bron: Examenprogramma informatica havo/vwo (vanaf 2019), examenblad.nl; keuzethemas.nl/keuzemodule/cognitive-computing, https://examenblad.nl/2021/vwo/documenten/examenprogramma-informatica-havo-vwo, geraadpleegd 2026-12-08).
 - Aanname over I1.2: die les werkt de vier processen waarnemen, leren, redeneren en handelen uit. Aanname over I2.1: die les behandelt "regels schrijven of laten leren"; I1.1 noemt leren van voorbeelden alleen bij naam. Aanname over I2.6: kritiek op AI komt later; hier blijft het bij de test.
 - Er staan geen foutmeldingen in de les; versieverschillen tussen Python 3.11 en ouder spelen niet.
 - Opdracht 5 gebruikt `startswith`, `strip` en `zin[7:]`, die in D1.15 niet zijn behandeld. Het werkblad legt ze in één regel uit; bij de slide (6) zeg je alleen wat de regels doen.

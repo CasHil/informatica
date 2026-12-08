@@ -218,7 +218,7 @@ Klik 1, gevolgen: de rij is korter, maar wie geen telefoon heeft, wacht langer.
 Klik 2, plichten en rechten: iedereen heeft recht op een maaltijd, ook zonder telefoon.
 Klik 3, deugden: een kantine die zorgt voor wie niets heeft, laat een tweede weg open.
 Havo bekijkt de keuze van twee kanten (wie wint, welke regel). Vwo past de drie lenzen toe op een dilemma uit het eigen product, en kijkt ook naar het eigen handelen (A4): wat doe jij als je dit product verder bouwt? Een dilemma is een keuze tussen twee goede dingen die botsen.
-Voor mijzelf: gevolgenethiek, plichtethiek en deugdethiek; de namen komen niet in de les. nakijken: de termen van de eigen methode.
+Voor mijzelf: gevolgenethiek, plichtethiek en deugdethiek; de namen komen niet in de les. Bron: Stanford Encyclopedia of Philosophy, Virtue Ethics.
 -->
 
 ---

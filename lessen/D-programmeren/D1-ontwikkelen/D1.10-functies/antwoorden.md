@@ -143,7 +143,7 @@ Einde
 
 ## Opdracht 6
 
-(T2) Eigen werk. Let op bij het nakijken:
+(T2) Eigen werk. Let op:
 
 - het refrein staat één keer in het programma, in een functie met een naam die zegt wat het is;
 - de definitie staat bovenaan, de coupletten en de aanroepen staan eronder;

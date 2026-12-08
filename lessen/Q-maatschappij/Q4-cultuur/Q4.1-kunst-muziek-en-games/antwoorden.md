@@ -1,6 +1,6 @@
 # Antwoorden Q4.1: Kunst, muziek en games in een digitale wereld
 
-Bronnen: Salganik, Dodds en Watts, Science (2006); AVG art. 25 lid 2; rijksoverheid.nl. nakijken: tijdschrift, jaar en cijfers; ik kon de bronnen niet openen. Het leerwerk hangt er niet van af.
+Bronnen: Salganik, Dodds en Watts, Science (2006); AVG art. 25 lid 2; rijksoverheid.nl. Salganik, Dodds en Watts: Science 311(5762), pp. 854–856, https://doi.org/10.1126/science.1121066; AVG: Verordening (EU) 2016/679 art. 25 lid 2 en 99; geraadpleegd 2026-12-07.
 
 ## Opdracht 1
 
@@ -42,7 +42,7 @@ for zicht in (False, True):
 | --- | --- |
 | wie niet kan tekenen; kleine makers; wie snel een idee wil laten zien | beroepsillustratoren (minder opdrachten); makers wier werk gebruikt is om de generator te trainen |
 
-Een goed antwoord noemt een groep, geen "iedereen" of "mensen". Het is een afweging: wie wint of verliest hangt af van hoe de generator wordt gebruikt en wat de rechter beslist (Q2.1 gaat over auteursrecht). nakijken: de stand van zaken in rechtszaken.
+Een goed antwoord noemt een groep, geen "iedereen" of "mensen". Het is een afweging: wie wint of verliest hangt af van hoe de generator wordt gebruikt en wat de rechter beslist (Q2.1 gaat over auteursrecht). Bron: Andersen v. Stability AI Ltd. (N.D. Cal., 12 augustus 2024); Getty Images v. Stability AI [2025] EWHC 2863 (Ch) (4 november 2025).
 
 ## Opdracht 3: mijlpaal 1, checklist voor het aftekenen
 
@@ -72,11 +72,11 @@ Voorbeeld van een afgetekende mijlpaal 1 (stelling f):
 
 ## Opdracht 4: feiten zoeken (mijlpaal 2)
 
-(T2) Geen vast antwoord. Controle aan het begin van Q4.2: bij elk feit staat een bron met een naam (niet "internet") en een jaar, en het is iets wat je kunt nakijken. Een feit met een cijfer zonder jaar of zonder bron is nog geen feit voor de eindopdracht. Voorbeelden van goede feiten (nakijken: ik kon ze niet nazoeken):
+(T2) Geen vast antwoord. Controle aan het begin van Q4.2: bij elk feit staat een bron met een naam (niet "internet") en een jaar, en het is iets wat je kunt nakijken. Een feit met een cijfer zonder jaar of zonder bron is nog geen feit voor de eindopdracht. Voorbeelden van goede feiten:
 
-- AVG artikel 25 lid 2: standaardinstellingen moeten zo zijn dat alleen de nodige gegevens worden verwerkt (stelling b; bron: Verordening (EU) 2016/679, in werking sinds 2018).
-- Salganik, Dodds en Watts (Science, 2006): in een experiment met onbekende nummers werd de ongelijkheid groter en de uitkomst onvoorspelbaarder als deelnemers zagen wat anderen kozen (stelling a, f).
-- De Kansspelautoriteit en de Raad van State hebben zich over loot boxes uitgesproken, en België heeft ze als kansspel aangemerkt (stelling d). nakijken: de uitspraken, de jaartallen en de stand van zaken per land op rijksoverheid.nl. Noem ze pas in je werk als je ze hebt nagekeken.
+- AVG artikel 25 lid 2: standaardinstellingen moeten zo zijn dat alleen de nodige gegevens worden verwerkt (stelling b; bron: Verordening (EU) 2016/679, art. 25 lid 2 en 99; van toepassing sinds 25 mei 2018, in werking getreden op 24 mei 2016).
+- Salganik, Dodds en Watts (Science, 2006): in een experiment met onbekende nummers werd de ongelijkheid groter en de uitkomst onvoorspelbaarder als deelnemers zagen wat anderen kozen (stelling a, f; bron: Salganik, Dodds en Watts, Science 311(5762), 2006).
+- De Kansspelautoriteit en de Raad van State hebben zich over loot boxes uitgesproken, en België heeft ze als kansspel aangemerkt (stelling d). Bron: Afdeling bestuursrechtspraak Raad van State, 9 maart 2022, ECLI:NL:RVS:2022:690; Belgische Kansspelcommissie (april 2018); rijksoverheid.nl. Noem ze pas in je werk met bron en jaar.
 
 Wat telt als feit of mening: "Een nummer krijgt per stream weinig" is een bewering die een bron en een jaar nodig heeft; "streaming is oneerlijk" is een mening. Een leerling die een mening in de kolom "feit" zet, krijgt de vraag: "Wie kan dat nakijken, en waar?"
 

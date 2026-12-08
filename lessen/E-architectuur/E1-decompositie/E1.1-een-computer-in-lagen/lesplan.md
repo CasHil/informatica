@@ -4,7 +4,7 @@
 | --- | --- |
 | **Code** | E1.1 |
 | **Domein** | E Architectuur, subdomein E1 Decompositie |
-| **Eindtermen** | E1 (structuur en werking van digitale artefacten uitleggen met de lagen fysiek, logisch en toepassing, hun componenten en de interactie daartussen) |
+| **Eindtermen** | E1 (structuur en werking van digitale artefacten uitleggen met de niveaulagen fysiek, logisch en toepassingen, hun componenten en de interactie daartussen) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
@@ -209,5 +209,5 @@ Slide 16 is de vooruitblik: we hebben in de fysieke laag een blokje "processor" 
 - Per tweetal een set van twaalf kaartjes, uit de bijlage van het werkblad geknipt. Doel: de lagen zelf ontdekken (doel 1). Vooraf te knippen; reken op vijf minuten voorbereiding.
 - Wisbordjes en stiften, briefjes voor het exit-ticket. De wisbordjes dienen de controlemomenten bij doel 1, 2 en 3.
 - Geen computer nodig. Geen foutmeldingen in de les, dus geen verschil tussen Python-versies.
-- Bron voor de drie lagen: de eindterm E1 in het examenprogramma informatica havo/vwo (examenblad.nl, examenjaar 2026), zoals weergegeven in `curriculum.md`. **nakijken:** de letterlijke omschrijving van elke laag in het examenprogramma of in de SLO-handreiking; ik kon de pdf niet letterlijk lezen. De omschrijvingen in deze les zijn mijn uitwerking: fysiek is wat je kunt aanraken, logisch is software die de onderdelen aanstuurt, toepassing is wat de gebruiker zelf gebruikt.
+- Bron voor de drie lagen: subdomein E1 (Decompositie) in het examenprogramma informatica havo/vwo (examenblad.nl, examenjaar 2026) noemt letterlijk de niveaulagen "fysiek, logisch en toepassingen", zonder definities in de eindterm zelf. De SLO-handreiking werkt ze uit als fysieke laag (hardware en fysieke verbindingen), logische laag (besturingssysteem, programmeertalen/compilers, DBMS en netwerkprotocollen) en toepassingenlaag (toepassingsprogramma's, databases en webdiensten die diensten leveren aan de gebruiker of een ander systeem) (bron: SLO, Handreiking schoolexamen informatica havo/vwo (Subdomein E1: Decompositie), https://www.slo.nl/handreikingen/havo-vwo/handreiking-se-info-hv/, geraadpleegd 2026-12-08). In deze les gebruik ik korte omschrijvingen: fysiek (wat je kunt aanraken), logisch (software die de onderdelen aanstuurt) en toepassing (wat de gebruiker zelf gebruikt).
 - Slide 5 en slide 9 hangen aan het kliknummer, dus terugklikken en direct springen werken.

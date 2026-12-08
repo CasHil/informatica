@@ -189,5 +189,5 @@ Slide 16 is de vooruitblik: "Waarom blijf je terugkomen?" Ik zeg in één zin da
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket. Geen computer nodig.
 - Slide 5 (negen reacties), 6, 8, 10 en 12 hangen alleen af van het kliknummer; vooruit, terug en springen werkt.
-- De indeling cognitief, gedragsmatig en affectief volgt de gangbare indeling in de psychologie (denken, gedrag, gevoel) en de eindterm van het thema. nakijken: de exacte woorden van de eindterm op examenblad.nl voor het schoolexamen.
+- De indeling cognitief, gedragsmatig en affectief volgt de gangbare indeling in de psychologie (denken, gedrag, gevoel) en de eindterm van het thema (subdomein P1 Analyse, eindterm 57: "de verwachte cognitieve, gedragsmatige en affectieve veranderingen of ervaringen"; bron: Staatscourant 2016, 52085: examenprogramma informatica havo/vwo, domein P (keuzethema User Experience), https://zoek.officielebekendmakingen.nl/stcrt-2016-52085.pdf, geraadpleegd 2026-12-08).
 - Taaltik en Woordje en alle reacties zijn verzonnen. Geen echte merken. Taaltik dient de ontdekking en het voordoen (doel 1 en 2), Woordje de begeleide inoefening (doel 1 en 2); de wisbordjes dienen de controlemomenten.

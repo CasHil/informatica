@@ -61,7 +61,7 @@ De voorspelling met het slechtste geval is steeds 100 ms te hoog: het slechtste 
 ## Opdracht 6
 
 1. (T1) Voorspelling: de knop wordt van 2100 tot 2400 ingedrukt. De blikken zijn op 1000, 2000 en 3000. Geen enkele valt in de drukperiode. **0 keer.**
-2. (T2) Met `was_pressed` meldt het programma **1 keer**: op 3000 ms weet de micro:bit nog dat de knop sinds de vorige keer is ingedrukt (nakijken: dat de echte micro:bit hetzelfde doet, zie de documentatie van `was_pressed`).
+2. (T2) Met `was_pressed` meldt het programma **1 keer**: op 3000 ms weet de micro:bit nog dat de knop sinds de vorige keer is ingedrukt. Op de echte micro:bit werkt `was_pressed` hetzelfde. Bron: BBC micro:bit MicroPython docs, Buttons (Button.was_pressed).
 3. (I) `is_pressed` voor een toestand die lang duurt (de knop wordt vastgehouden, de auto blijft staan). `was_pressed` voor een korte gebeurtenis die je niet wilt missen (een druk, een tik).
 
 ## Het exit-ticket

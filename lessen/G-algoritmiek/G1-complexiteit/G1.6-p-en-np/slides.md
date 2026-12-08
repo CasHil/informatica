@@ -261,7 +261,7 @@ Dat is de vraag P = NP. Niemand weet het antwoord.
 
 <!--
 UITLEG stap 3 (0:30 tot 0:33). Eén nieuw idee: een open vraag.
-Zeg: "Dat is een van de bekendste open vragen van de informatica. In 2000 zette het Clay Mathematics Institute hem op een lijst van zeven problemen, met een miljoen dollar voor wie hem oplost." (nakijken: claymath.org.)
+Zeg: "Dat is een van de bekendste open vragen van de informatica. In 2000 zette het Clay Mathematics Institute hem op een lijst van zeven problemen, met een miljoen dollar voor wie hem oplost." Bron: Clay Mathematics Institute, Millennium Problems.
 "De meeste onderzoekers denken dat P niet gelijk is aan NP. Bewezen is het niet. Als ze wel gelijk waren, bestaat er een snelle methode voor handelsreiziger, rooster en kleuren."
 Weglaten: NP-volledig, en hoe je het bewijst.
 -->

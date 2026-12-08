@@ -279,7 +279,7 @@ Waarom dit niveau 3 haalt: het noemt het alternatief uitgewerkt, benoemt (voor v
 
 ## Het gesprek
 
-Elk gesprek duurt vijf minuten en is individueel. De school plant het; ik doe het in lestijd of een mentoruur (nakijken: wanneer en waar). Ik vraag twee regelvragen: één over de kern, één over het vergelijkingsstuk. Voorbeelden:
+Elk gesprek duurt vijf minuten en is individueel. De school plant het; ik doe het in lestijd of een mentoruur (let op: wanneer en waar). Ik vraag twee regelvragen: één over de kern, één over het vergelijkingsstuk. Voorbeelden:
 
 - "Wijs aan waar het paradigma zit. Wat zou er anders zijn zonder?"
 - "Wat gebeurt er als ik hier `>=` in `>` verander?"

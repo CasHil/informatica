@@ -91,7 +91,7 @@ Klik 2: de echte lijn bij instelling 20: 4 graden per uur, na 2 uur 20 graden.
 Klik 3: de echte lijn bij instelling 30. Dezelfde lijn tot 20 graden. "Wie dacht dat dit sneller ging?" De goede letter van slide 4 is D.
 De klas let op waar de lijnen bij 20 en 30 samenvallen; een leerling (naamstokje) verklaart waarom de ketel bij 30 niet sneller gaat.
 Klik 4: de cirkel: na 2 uur zijn ze gelijk. Daarna blijft de ketel bij 30 doorgaan en wordt de kamer te heet.
-Ik zeg hardop: "Moderne ketels en slimme thermostaten kunnen het anders doen. Deze gewone aan-uit-thermostaat niet." nakijken: dit voor het type thermostaat van de school of van thuis.
+Ik zeg hardop: "Moderne ketels en slimme thermostaten kunnen het anders doen. Deze gewone aan-uit-thermostaat niet." Let op: controleer dit voor het type thermostaat van de school of van thuis. Bron: Milieu Centraal, Klokthermostaat en radiatorkranen, geraadpleegd 2026-12-08.
 -->
 
 ---
@@ -228,7 +228,7 @@ clicks: 4
 
 <!--
 VOORDOEN, hardop denken (0:25 tot 0:29). Eén klik per denkstap. Ik gebruik de drie dozen van de vorige stap.
-Klik 0: "Eerst het ontwerpmodel: hoe werkt het echt? Slepen binnen één schijf verplaatst, naar een andere schijf kopieert. Dat geldt voor de gewone bestandsbeheerders van Windows en macOS." nakijken: de tekst die verschijnt tijdens het slepen verschilt per systeem.
+Klik 0: "Eerst het ontwerpmodel: hoe werkt het echt? Slepen binnen één schijf verplaatst, naar een andere schijf kopieert. Dat geldt voor de gewone bestandsbeheerders van Windows en macOS." De tekst die verschijnt tijdens het slepen verschilt per systeem. Bron: Apple Support (Drag and drop items on Mac) en Microsoft Support (File Explorer in Windows), geraadpleegd 2026-12-08.
 Klik 1: "Nu de interface: wat ziet Sam? Het icoon beweegt mee. Hoe klein is het woord Kopiëren? Heel klein."
 Klik 2: "Het mentale model van Sam: slepen is verplaatsen. Waar komt dat vandaan? Van een map naar een andere map verplaatst slepen wel. Dus zijn model klopt bijna altijd."
 Klik 3: "De botsing: Sam slepen naar de stick, het bestand staat nog op de laptop. Sam denkt: het is mislukt, of: ik heb twee exemplaren, dus wat nu?"
@@ -269,7 +269,7 @@ Daan denkt: vaker drukken is dringender. De lift telt een druk als één oproep.
 CONTROLE 4 (0:30 tot 0:33). Schrijf en laat zien, op het wisbordje. Dit is jij doet. Eerst schrijven, dan pas klikken.
 Goed: een mentaal model in één zin ("meer drukken is dringender of sneller", als een gaspedaal), en een verbetering die de interface verandert (de knop licht op na de eerste druk; of een bericht "de lift is onderweg").
 Fout: "Daan moet beter weten" (geen verbetering), "een grotere knop" (verandert niets aan het model).
-Ik lees twee zinnen voor zonder naam. Bij de meeste liften telt een extra druk niet mee: nakijken: voor de lift van de school.
+Ik lees twee zinnen voor zonder naam. Bij de meeste liften telt een extra druk niet mee; controleer het voor de lift van de school. Bron: KONE, Top 6 elevator myths debunked, https://www.kone.com/en/stories/top-6-elevator-myths-debunked.aspx, geraadpleegd 2026-12-08.
 Minder dan 80% goed: nog een voorbeeld op het bord (de knop van het voetgangerslicht) voor het zelfstandig werken.
 -->
 

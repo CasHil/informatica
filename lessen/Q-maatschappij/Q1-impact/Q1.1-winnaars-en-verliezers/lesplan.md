@@ -186,5 +186,5 @@ Slide 19 is de vooruitblik: wat doet een machine met een baan?
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
 - Wisbordjes, briefjes voor het exit-ticket, bord voor het turven.
 - Alle getallen in het model zijn verzonnen en nagerekend (zie antwoorden).
-- **Echte achtergrond (alleen als de klas ernaar vraagt, niet als feit presenteren):** dat navigatie-apps verkeer door woonwijken sturen is door gemeenten en in het nieuws beschreven, in Nederland en daarbuiten. nakijken: een recent bericht of gemeentelijk stuk (zoek op "sluipverkeer navigatie-app gemeente") voor je een plaats of een jaar noemt. Ik heb de bronnen vanuit mijn sessie niet kunnen openen.
+- **Echte achtergrond (alleen als de klas ernaar vraagt, niet als feit presenteren):** dat navigatie-apps verkeer door woonwijken sturen is door gemeenten en in het nieuws beschreven, in Nederland en daarbuiten. (bron: Rijkswaterstaat, Factsheet Beïnvloeden navigatiesystemen bij wegwerkzaamheden, https://www.rijkswaterstaat.nl/zakelijk/openbaar-bestuur/toolbox-slim-reizen/factsheets/beinvloeden-navigatiesystemen-bij-wegwerkzaamheden, geraadpleegd 2026-12-07). Noem een plaats of een jaar pas als je een recent bericht of gemeentelijk stuk hebt.
 - **Python of Slidev:** niet van toepassing, de les heeft geen code.

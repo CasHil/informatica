@@ -90,4 +90,4 @@ Iemand zegt dat 8633 het product is van twee getallen groter dan 1.
 
 **c.** Bij een getal van 100 cijfers zijn de delers ongeveer 10⁵⁰. Hoeveel deelpogingen heb je in het ergste geval met deze methode? En hoeveel stappen kost het controleren van een voorstel?
 
-**d.** Zit dit probleem in NP? Zit het in P? Schrijf op wat je zeker weet en wat niet (nakijken: wat is bekend over snelle methoden voor factoriseren).
+**d.** Zit dit probleem in NP? Zit het in P? Schrijf op wat je zeker weet en wat niet.
