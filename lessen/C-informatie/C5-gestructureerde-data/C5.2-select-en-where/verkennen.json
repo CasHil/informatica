@@ -16,9 +16,18 @@
     ],
     "intro": "Een database bewaart gegevens in tabellen. Om er gegevens uit te halen, schrijf je een zoekopdracht in SQL. Die begint met twee onderdelen: **FROM** zegt uit welke tabel je gegevens haalt, **SELECT** zegt welke kolommen je wilt zien. Hier zie je de tabel leerlingen met een zoekopdracht van twee regels eronder. Klik op **Volgende**: bij elke stap licht een regel op en zie je wat die regel in de tabel kiest.",
     "opdrachten": [
-      { "vraag": "Klik één keer. Wat doet `FROM leerlingen`?", "antwoord": "Het kiest de tabel waaruit de gegevens komen. Alle rijen doen mee." },
-      { "vraag": "Klik nog een keer. Welke kolommen kiest `SELECT voornaam, klas`?", "antwoord": "De kolommen voornaam en klas. De andere kolommen worden grijs." },
-      { "vraag": "Klik nog een keer: `SELECT *`. Wat betekent de ster?", "antwoord": "Alle kolommen. Je ziet dan alle vier de kolommen van de tabel." }
+      {
+        "vraag": "Klik één keer. Wat doet `FROM leerlingen`?",
+        "antwoord": "Het kiest de tabel waaruit de gegevens komen. Alle rijen doen mee."
+      },
+      {
+        "vraag": "Klik nog een keer. Welke kolommen kiest `SELECT voornaam, klas`?",
+        "antwoord": "De kolommen voornaam en klas. De andere kolommen worden grijs."
+      },
+      {
+        "vraag": "Klik nog een keer: `SELECT *`. Wat betekent de ster?",
+        "antwoord": "Alle kolommen. Je ziet dan alle vier de kolommen van de tabel."
+      }
     ],
     "kern": "FROM zegt uit welke tabel je gegevens haalt en SELECT zegt welke kolommen je wilt zien."
   },
@@ -35,10 +44,22 @@
     ],
     "intro": "Met **SELECT** kies je kolommen en met **FROM** een tabel, maar je krijgt dan nog alle rijen. Met **WHERE** voeg je een voorwaarde toe, zodat alleen de rijen overblijven die ervoor kloppen. Je ziet de tabel leerlingen. Klik op **Volgende**: de database controleert elke rij, houdt de rijen over die aan de voorwaarde voldoen en laat het resultaat zien.",
     "opdrachten": [
-      { "vraag": "Klik twee keer. Welke rijen blijven over bij `WHERE woonplaats = 'Zeist'`?", "antwoord": "De rijen van Sam, Milan en Fenna: zij wonen in Zeist." },
-      { "vraag": "Klik naar het einde. Hoeveel rijen en kolommen heeft het resultaat?", "antwoord": "3 rijen en 2 kolommen: voornaam en klas." },
-      { "vraag": "WHERE kijkt naar woonplaats. Staat woonplaats in het resultaat?", "antwoord": "Nee. Je mag in WHERE een kolom gebruiken die je niet met SELECT laat zien." },
-      { "vraag": "Waarom staat 'Zeist' tussen enkele aanhalingstekens?", "antwoord": "Het is tekst. Tekst zet je tussen enkele aanhalingstekens, getallen niet." }
+      {
+        "vraag": "Klik twee keer. Welke rijen blijven over bij `WHERE woonplaats = 'Zeist'`?",
+        "antwoord": "De rijen van Sam, Milan en Fenna: zij wonen in Zeist."
+      },
+      {
+        "vraag": "Klik naar het einde. Hoeveel rijen en kolommen heeft het resultaat?",
+        "antwoord": "3 rijen en 2 kolommen: voornaam en klas."
+      },
+      {
+        "vraag": "WHERE kijkt naar woonplaats. Staat woonplaats in het resultaat?",
+        "antwoord": "Nee. Je mag in WHERE een kolom gebruiken die je niet met SELECT laat zien."
+      },
+      {
+        "vraag": "Waarom staat 'Zeist' tussen enkele aanhalingstekens?",
+        "antwoord": "Het is tekst. Tekst zet je tussen enkele aanhalingstekens, getallen niet."
+      }
     ],
     "kern": "WHERE kiest de rijen: alleen de rijen waarvoor de voorwaarde klopt blijven over. SELECT kiest daarna welke kolommen je ziet."
   },
@@ -59,10 +80,22 @@
     ],
     "intro": "In een voorwaarde kun je een kolom ook met een getal vergelijken, bijvoorbeeld alle cijfers onder de 5,5. Je ziet de tabel cijfers (drie van de vijf kolommen, verdeeld over drie blokken). De gele rijen voldoen aan de voorwaarde die onder de tabel staat. Klik op **Volgende** om een andere voorwaarde te zien.",
     "opdrachten": [
-      { "vraag": "Bij `WHERE cijfer < 5.5`: hoeveel rijen en welke cijfer_id's lichten op?", "antwoord": "4 rijen: cijfer_id 7, 12, 17 en 24, met de cijfers 4.5, 5.0, 4.0 en 5.0." },
-      { "vraag": "Klik naar `WHERE cijfer >= 8`. Hoeveel rijen zijn dat?", "antwoord": "8 rijen. Het gaat om 8 of hoger, dus een 8.0 telt mee." },
-      { "vraag": "Klik naar `WHERE vak_id <> 1`. Wat betekent `<>`, en hoeveel rijen blijven over?", "antwoord": "Het betekent: is niet gelijk aan. 14 rijen: alle rijen die niet bij vak 1 horen." },
-      { "vraag": "Waarom staat 5.5 zonder en 'Zeist' met aanhalingstekens?", "antwoord": "Een getal heeft geen aanhalingstekens, tekst wel. En een decimaalteken is een punt, geen komma." }
+      {
+        "vraag": "Bij `WHERE cijfer < 5.5`: hoeveel rijen en welke cijfer_id's lichten op?",
+        "antwoord": "4 rijen: cijfer_id 7, 12, 17 en 24, met de cijfers 4.5, 5.0, 4.0 en 5.0."
+      },
+      {
+        "vraag": "Klik naar `WHERE cijfer >= 8`. Hoeveel rijen zijn dat?",
+        "antwoord": "8 rijen. Het gaat om 8 of hoger, dus een 8.0 telt mee."
+      },
+      {
+        "vraag": "Klik naar `WHERE vak_id <> 1`. Wat betekent `<>`, en hoeveel rijen blijven over?",
+        "antwoord": "Het betekent: is niet gelijk aan. 14 rijen: alle rijen die niet bij vak 1 horen."
+      },
+      {
+        "vraag": "Waarom staat 5.5 zonder en 'Zeist' met aanhalingstekens?",
+        "antwoord": "Een getal heeft geen aanhalingstekens, tekst wel. En een decimaalteken is een punt, geen komma."
+      }
     ],
     "kern": "In een voorwaarde vergelijk je een kolom met een waarde: `=`, `<`, `<=`, `>`, `>=` of `<>`. Tekst zet je tussen enkele aanhalingstekens en getallen niet."
   },
@@ -79,9 +112,18 @@
     ],
     "intro": "Soms heb je meer dan één eis: de leerlingen uit Zeist die ook in 4H zitten. Met **AND** zet je twee voorwaarden achter elkaar. Een rij blijft alleen over als beide kloppen. Je ziet de tabel leerlingen en de zoekopdracht eronder. Klik op **Volgende**: eerst één voorwaarde, dan **AND** met een tweede.",
     "opdrachten": [
-      { "vraag": "Klik één keer. Wie wonen er in Zeist?", "antwoord": "Sam, Milan en Fenna." },
-      { "vraag": "Klik naar het einde. Welke voornamen blijven over met `AND klas = '4H'`? Wie valt af, en waarom?", "antwoord": "Sam en Milan. Fenna valt af: zij zit in 4V, en AND eist dat allebei de voorwaarden kloppen." },
-      { "vraag": "Wat gebeurt er met het aantal rijen als je een voorwaarde met AND toevoegt?", "antwoord": "Het wordt kleiner of blijft gelijk, nooit groter. Elke rij moet aan meer eisen voldoen." }
+      {
+        "vraag": "Klik één keer. Wie wonen er in Zeist?",
+        "antwoord": "Sam, Milan en Fenna."
+      },
+      {
+        "vraag": "Klik naar het einde. Welke voornamen blijven over met `AND klas = '4H'`? Wie valt af, en waarom?",
+        "antwoord": "Sam en Milan. Fenna valt af: zij zit in 4V, en AND eist dat allebei de voorwaarden kloppen."
+      },
+      {
+        "vraag": "Wat gebeurt er met het aantal rijen als je een voorwaarde met AND toevoegt?",
+        "antwoord": "Het wordt kleiner of blijft gelijk, nooit groter. Elke rij moet aan meer eisen voldoen."
+      }
     ],
     "kern": "Met AND moet een rij aan beide voorwaarden voldoen. Hoe meer voorwaarden je met AND toevoegt, hoe minder rijen overblijven."
   },
@@ -102,11 +144,483 @@
     ],
     "intro": "Een vraag in gewone woorden omzetten in een zoekopdracht gaat niet in de volgorde waarin je de opdracht schrijft. Je denkt eerst na over de tabel, dan over de rijen en als laatste over de kolommen. De vraag hier: geef het nummer en het cijfer van alle cijfers voor Informatica (vak_id 3) die 8 of hoger zijn. Je ziet de tabel cijfers. Klik op **Volgende** om de zoekopdracht stap voor stap te bouwen.",
     "opdrachten": [
-      { "vraag": "Klik twee keer. Hoeveel rijen blijven over bij `WHERE vak_id = 3`?", "antwoord": "8 rijen: alle cijfers voor Informatica." },
-      { "vraag": "Klik nog een keer. Hoeveel rijen blijven over na `AND cijfer >= 8`?", "antwoord": "3 rijen: cijfer_id 3 (8.0), 11 (9.5) en 23 (8.5)." },
-      { "vraag": "In welke volgorde bedenk je de zoekopdracht, en in welke volgorde schrijf je hem?", "antwoord": "Je denkt: eerst FROM (welke tabel), dan WHERE (welke rijen), dan SELECT (welke kolommen). Je schrijft SELECT als eerste." },
-      { "vraag": "Waarom staat er `vak_id = 3` en niet het woord Informatica?", "antwoord": "In cijfers staat alleen het nummer. De naam staat in de tabel vakken." }
+      {
+        "vraag": "Klik twee keer. Hoeveel rijen blijven over bij `WHERE vak_id = 3`?",
+        "antwoord": "8 rijen: alle cijfers voor Informatica."
+      },
+      {
+        "vraag": "Klik nog een keer. Hoeveel rijen blijven over na `AND cijfer >= 8`?",
+        "antwoord": "3 rijen: cijfer_id 3 (8.0), 11 (9.5) en 23 (8.5)."
+      },
+      {
+        "vraag": "In welke volgorde bedenk je de zoekopdracht, en in welke volgorde schrijf je hem?",
+        "antwoord": "Je denkt: eerst FROM (welke tabel), dan WHERE (welke rijen), dan SELECT (welke kolommen). Je schrijft SELECT als eerste."
+      },
+      {
+        "vraag": "Waarom staat er `vak_id = 3` en niet het woord Informatica?",
+        "antwoord": "In cijfers staat alleen het nummer. De naam staat in de tabel vakken."
+      }
     ],
     "kern": "Denk bij een vraag eerst aan de tabel (FROM), dan aan de rijen (WHERE) en dan aan de kolommen (SELECT). Schrijf het daarna op in de vaste volgorde SELECT, FROM, WHERE."
+  },
+  {
+    "component": "TabelSpoor",
+    "dia": 11,
+    "slug": "or",
+    "titel": "OR",
+    "begrippen": [
+      {
+        "term": "SQL",
+        "uitleg": "De taal waarin je een database iets vraagt. `SELECT` zegt welke kolommen, `FROM` uit welke tabel, `WHERE` welke rijen."
+      },
+      {
+        "term": "Voorwaarde",
+        "uitleg": "De regel achter WHERE. Een rij doet alleen mee als de voorwaarde voor die rij klopt, bijvoorbeeld `klas = '4H'`. Tekst staat tussen enkele aanhalingstekens."
+      }
+    ],
+    "intro": "Met WHERE kies je rijen met een voorwaarde. Heb je er twee, dan bepaal je met **AND** en **OR** hoe ze samenwerken: bij AND moet een rij aan beide voorwaarden voldoen, bij OR is één genoeg. Je ziet de tabel leerlingen met een zoekopdracht eronder. De rijen die meedoen lichten op. Klik op **Volgende**: eerst zie je elke voorwaarde apart, daarna samen met AND en met OR.",
+    "props": {
+      "stappen": [
+        {
+          "sql": [
+            "SELECT voornaam",
+            "FROM leerlingen",
+            "WHERE klas = '4H'"
+          ],
+          "regel": [
+            2
+          ],
+          "rij": [
+            0,
+            2,
+            4,
+            6
+          ],
+          "kol": [
+            "voornaam"
+          ],
+          "zeg": "Eerst alleen de eerste voorwaarde: klas 4H. Dat zijn 4 leerlingen: Sam, Daan, Milan en Ravi."
+        },
+        {
+          "sql": [
+            "SELECT voornaam",
+            "FROM leerlingen",
+            "WHERE woonplaats = 'Zeist'"
+          ],
+          "regel": [
+            2
+          ],
+          "rij": [
+            0,
+            4,
+            7
+          ],
+          "kol": [
+            "voornaam"
+          ],
+          "zeg": "Nu alleen de tweede voorwaarde: woonplaats Zeist. Dat zijn 3 leerlingen: Sam, Milan en Fenna."
+        },
+        {
+          "sql": [
+            "SELECT voornaam",
+            "FROM leerlingen",
+            "WHERE klas = '4H'",
+            "  AND woonplaats = 'Zeist'"
+          ],
+          "regel": [
+            2,
+            3
+          ],
+          "rij": [
+            0,
+            4
+          ],
+          "kol": [
+            "voornaam"
+          ],
+          "uit": {
+            "kolommen": [
+              "voornaam"
+            ],
+            "rijen": [
+              [
+                "Sam"
+              ],
+              [
+                "Milan"
+              ]
+            ]
+          },
+          "zeg": "AND: beide voorwaarden moeten kloppen. Er blijven 2 leerlingen over: Sam en Milan. Alleen wie in beide groepen zit."
+        },
+        {
+          "sql": [
+            "SELECT voornaam",
+            "FROM leerlingen",
+            "WHERE klas = '4H'",
+            "  OR woonplaats = 'Zeist'"
+          ],
+          "regel": [
+            2,
+            3
+          ],
+          "rij": [
+            0,
+            2,
+            4,
+            6,
+            7
+          ],
+          "kol": [
+            "voornaam"
+          ],
+          "uit": {
+            "kolommen": [
+              "voornaam"
+            ],
+            "rijen": [
+              [
+                "Sam"
+              ],
+              [
+                "Daan"
+              ],
+              [
+                "Milan"
+              ],
+              [
+                "Ravi"
+              ],
+              [
+                "Fenna"
+              ]
+            ]
+          },
+          "zeg": "OR: één voorwaarde is genoeg. Er lichten 5 leerlingen op: Sam, Daan, Milan, Ravi en Fenna. Sam en Milan zitten in beide groepen en tellen één keer mee."
+        }
+      ]
+    },
+    "stappen": 3,
+    "opdrachten": [
+      {
+        "vraag": "Voorspel: hoeveel leerlingen krijg je als je AND door OR vervangt? Klik daarna.",
+        "antwoord": "Met AND 2 leerlingen (Sam en Milan), met OR 5 (Sam, Daan, Milan, Ravi en Fenna)."
+      },
+      {
+        "vraag": "Daan woont in Utrecht en zit in 4H. Waarom staat hij wel in het OR-resultaat en niet in het AND-resultaat?",
+        "antwoord": "Hij voldoet aan één voorwaarde (klas 4H) en niet aan de andere (Zeist). OR heeft genoeg aan één voorwaarde, AND eist beide."
+      },
+      {
+        "vraag": "Er zijn 4 leerlingen in 4H en 3 in Zeist. Waarom geeft OR dan 5 en niet 7?",
+        "antwoord": "Sam en Milan zitten in beide groepen en komen toch maar één keer in het resultaat: 4 + 3 − 2 = 5."
+      },
+      {
+        "vraag": "Welke van de twee geeft altijd minder of evenveel rijen als één voorwaarde alleen: AND of OR?",
+        "antwoord": "AND. Er komt een eis bij, dus er blijven hooguit evenveel rijen over. OR laat juist meer rijen toe."
+      }
+    ],
+    "kern": "AND eist dat alle voorwaarden kloppen, OR vraagt dat er minstens één klopt. AND geeft dus minder rijen, OR meer."
+  },
+  {
+    "component": "TabelSpoor",
+    "dia": 11,
+    "slug": "not",
+    "titel": "NOT",
+    "begrippen": [
+      {
+        "term": "SQL",
+        "uitleg": "De taal waarin je een database iets vraagt. `SELECT` zegt welke kolommen, `FROM` uit welke tabel, `WHERE` welke rijen."
+      },
+      {
+        "term": "Voorwaarde",
+        "uitleg": "De regel achter WHERE. Een rij doet alleen mee als de voorwaarde voor die rij klopt, bijvoorbeeld `klas = '4H'`. Tekst staat tussen enkele aanhalingstekens."
+      }
+    ],
+    "intro": "Soms weet je makkelijker wat je niet wilt dan wat je wel wilt. Met **NOT** zet je voor een voorwaarde dat hij omgekeerd moet gelden: je kiest dan de rijen waarvoor de voorwaarde niet klopt. Je ziet de tabel leerlingen met een zoekopdracht eronder. Klik op **Volgende** en vergelijk welke rijen oplichten zonder en met NOT.",
+    "props": {
+      "stappen": [
+        {
+          "sql": [
+            "SELECT voornaam",
+            "FROM leerlingen",
+            "WHERE klas = '4H'"
+          ],
+          "regel": [
+            2
+          ],
+          "rij": [
+            0,
+            2,
+            4,
+            6
+          ],
+          "kol": [
+            "voornaam"
+          ],
+          "zeg": "Eerst zonder NOT: de leerlingen uit klas 4H. Dat zijn er 4: Sam, Daan, Milan en Ravi."
+        },
+        {
+          "sql": [
+            "SELECT voornaam",
+            "FROM leerlingen",
+            "WHERE NOT klas = '4H'"
+          ],
+          "regel": [
+            2
+          ],
+          "rij": [
+            1,
+            3,
+            5,
+            7
+          ],
+          "kol": [
+            "voornaam"
+          ],
+          "uit": {
+            "kolommen": [
+              "voornaam"
+            ],
+            "rijen": [
+              [
+                "Noor"
+              ],
+              [
+                "Yara"
+              ],
+              [
+                "Lotte"
+              ],
+              [
+                "Fenna"
+              ]
+            ]
+          },
+          "zeg": "NOT draait de voorwaarde om. Nu licht op wie níét in 4H zit: Noor, Yara, Lotte en Fenna. Samen met de vorige stap is dat iedereen, zonder overlap."
+        },
+        {
+          "sql": [
+            "SELECT voornaam",
+            "FROM leerlingen",
+            "WHERE NOT (klas = '4H'",
+            "  AND woonplaats = 'Zeist')"
+          ],
+          "regel": [
+            2,
+            3
+          ],
+          "rij": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7
+          ],
+          "kol": [
+            "voornaam"
+          ],
+          "uit": {
+            "kolommen": [
+              "voornaam"
+            ],
+            "rijen": [
+              [
+                "Noor"
+              ],
+              [
+                "Daan"
+              ],
+              [
+                "Yara"
+              ],
+              [
+                "Lotte"
+              ],
+              [
+                "Ravi"
+              ],
+              [
+                "Fenna"
+              ]
+            ]
+          },
+          "zeg": "NOT werkt ook op een heel stukje voorwaarde tussen haakjes. Eerst klopt (klas 4H en Zeist) voor Sam en Milan, en NOT draait dat om: het zijn nu de overige 6 leerlingen die oplichten."
+        }
+      ]
+    },
+    "stappen": 2,
+    "opdrachten": [
+      {
+        "vraag": "Voorspel: welke leerlingen kiest `WHERE NOT klas = '4H'`? Klik daarna.",
+        "antwoord": "Noor, Yara, Lotte en Fenna: de leerlingen die niet in 4H zitten."
+      },
+      {
+        "vraag": "Hoeveel leerlingen geven `klas = '4H'` en `NOT klas = '4H'` samen?",
+        "antwoord": "4 + 4 = 8: alle leerlingen. Elke leerling zit in precies één van de twee groepen."
+      },
+      {
+        "vraag": "In de laatste stap draait NOT een AND om. Waarom staat Sam er niet bij, en Daan wel?",
+        "antwoord": "Sam zit in 4H én woont in Zeist, dus de voorwaarde klopt voor hem en NOT draait dat om: hij valt af. Daan zit wel in 4H maar woont niet in Zeist, dus de hele voorwaarde klopt niet voor hem en NOT laat hem door."
+      }
+    ],
+    "kern": "NOT keert een voorwaarde om: de rijen waarvoor hij klopt, vallen af, en de andere rijen doen mee."
+  },
+  {
+    "component": "TabelSpoor",
+    "dia": 11,
+    "slug": "like",
+    "titel": "LIKE",
+    "begrippen": [
+      {
+        "term": "SQL",
+        "uitleg": "De taal waarin je een database iets vraagt. `SELECT` zegt welke kolommen, `FROM` uit welke tabel, `WHERE` welke rijen."
+      },
+      {
+        "term": "Voorwaarde",
+        "uitleg": "De regel achter WHERE. Een rij doet alleen mee als de voorwaarde voor die rij klopt, bijvoorbeeld `klas = '4H'`. Tekst staat tussen enkele aanhalingstekens."
+      },
+      {
+        "term": "Patroon",
+        "uitleg": "Een stukje tekst met een joker erin, bijvoorbeeld `'M%'`. Het teken `%` staat voor elke tekst, ook voor niets. Zo vind je woorden waarvan je maar een deel kent."
+      }
+    ],
+    "intro": "Met `=` zoek je een exacte waarde. Weet je maar een deel van een woord, dan gebruik je **LIKE** met een patroon. Het teken `%` is een joker: het staat voor elke tekst, van niets tot heel veel letters. Je ziet de tabel leerlingen met de voornamen. Klik op **Volgende**: bij elke stap staat er een ander patroon en lichten de namen op die erbij passen.",
+    "props": {
+      "stappen": [
+        {
+          "sql": [
+            "SELECT voornaam",
+            "FROM leerlingen"
+          ],
+          "zeg": "De acht voornamen in de tabel. Straks kiest LIKE een deel ervan op hoe het woord eruitziet, zonder dat je de hele naam kent."
+        },
+        {
+          "sql": [
+            "SELECT voornaam",
+            "FROM leerlingen",
+            "WHERE voornaam LIKE 'M%'"
+          ],
+          "regel": [
+            2
+          ],
+          "rij": [
+            4
+          ],
+          "kol": [
+            "voornaam"
+          ],
+          "uit": {
+            "kolommen": [
+              "voornaam"
+            ],
+            "rijen": [
+              [
+                "Milan"
+              ]
+            ]
+          },
+          "zeg": "'M%' betekent: begint met een M, daarna mag er alles volgen (het teken % staat voor elke tekst, ook voor niets). Alleen Milan past."
+        },
+        {
+          "sql": [
+            "SELECT voornaam",
+            "FROM leerlingen",
+            "WHERE voornaam LIKE '%a'"
+          ],
+          "regel": [
+            2
+          ],
+          "rij": [
+            3,
+            7
+          ],
+          "kol": [
+            "voornaam"
+          ],
+          "uit": {
+            "kolommen": [
+              "voornaam"
+            ],
+            "rijen": [
+              [
+                "Yara"
+              ],
+              [
+                "Fenna"
+              ]
+            ]
+          },
+          "zeg": "'%a' betekent: eindigt op een a, ervoor mag alles staan. Dat zijn er 2: Yara en Fenna."
+        },
+        {
+          "sql": [
+            "SELECT voornaam",
+            "FROM leerlingen",
+            "WHERE voornaam LIKE '%a%'"
+          ],
+          "regel": [
+            2
+          ],
+          "rij": [
+            0,
+            2,
+            3,
+            4,
+            6,
+            7
+          ],
+          "kol": [
+            "voornaam"
+          ],
+          "uit": {
+            "kolommen": [
+              "voornaam"
+            ],
+            "rijen": [
+              [
+                "Sam"
+              ],
+              [
+                "Daan"
+              ],
+              [
+                "Yara"
+              ],
+              [
+                "Milan"
+              ],
+              [
+                "Ravi"
+              ],
+              [
+                "Fenna"
+              ]
+            ]
+          },
+          "zeg": "'%a%' betekent: bevat ergens een a. Dat zijn er 6: Sam, Daan, Yara, Milan, Ravi en Fenna. LIKE let in SQLite niet op hoofdletters."
+        }
+      ]
+    },
+    "stappen": 3,
+    "opdrachten": [
+      {
+        "vraag": "Voorspel: welke namen passen bij `'%a'`? Klik daarna.",
+        "antwoord": "Yara en Fenna: de namen die op een a eindigen."
+      },
+      {
+        "vraag": "Waarom heeft `'%a%'` meer namen dan `'%a'`?",
+        "antwoord": "`'%a%'` vraagt alleen dat er ergens een a in staat, ook midden in de naam: dat zijn Sam, Daan, Yara, Milan, Ravi en Fenna (6 namen). `'%a'` vraagt dat de a de laatste letter is."
+      },
+      {
+        "vraag": "Welk patroon vindt alle namen die met een L beginnen?",
+        "antwoord": "`'L%'`. Dat past alleen bij Lotte."
+      },
+      {
+        "vraag": "Waarom past Noor niet bij `'%a%'`?",
+        "antwoord": "Er staat geen a in Noor. De joker mag voor en na de a elke tekst zijn, maar de a zelf moet er wel in staan."
+      }
+    ],
+    "kern": "LIKE zoekt een patroon in tekst. De joker % staat voor elke tekst, dus `'M%'` begint met M, `'%a'` eindigt op a en `'%a%'` bevat een a."
   }
 ]

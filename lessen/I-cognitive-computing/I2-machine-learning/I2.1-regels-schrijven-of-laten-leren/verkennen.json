@@ -125,5 +125,41 @@
       }
     ],
     "kern": "Een programma beoordeelt een bericht door de scores van zijn woorden op te tellen. Met meer voorbeelden worden de scores beter en maakt het minder fouten."
+  },
+  {
+    "component": "BoomBeslis",
+    "slug": "beslisboom",
+    "titel": "Beslisboom",
+    "stappen": 5,
+    "intro": "Een beslisboom is een rij vragen waarop je met ja of nee antwoordt, tot je bij een antwoord uitkomt. De computer krijgt die vragen niet van een mens: hij zoekt ze zelf uit voorbeelden. Links zie je het logboek van tien dagen: wat voor weer het was en of Sam toen naar het strand ging. Rechts groeit de boom. Klik op **Volgende** en lees onder de boom wat er gebeurt.",
+    "begrippen": [
+      {
+        "term": "Blad",
+        "uitleg": "Het eind van een pad in de boom: daar staat het antwoord en wordt niet meer gevraagd."
+      },
+      {
+        "term": "Splitsen",
+        "uitleg": "Een groep voorbeelden in tweeën delen met een ja-nee-vraag. Een goede vraag zorgt dat in elke groep zoveel mogelijk dezelfde uitkomst zit."
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Voorspel eerst: welke vraag stelt de computer als eerste, en waarom? Klik daarna op **Volgende**.",
+        "antwoord": "**Schijnt de zon?** Die vraag splitst de tien dagen in vijf dagen waarop Sam nooit naar het strand ging (dag 4, 5, 8, 9 en 10) en vijf dagen waarop hij 3 keer ging en 2 keer niet. **Is het warm?** geeft twee groepen waarvan er één 3 keer strand en 3 keer thuis bevat: dat scheidt minder goed."
+      },
+      {
+        "vraag": "De boom stelt nergens de vraag **Waait het?**. Waarom niet?",
+        "antwoord": "Die vraag splitst niets af. Bij de vijf zonnige dagen is Sam bij wind 1 keer gegaan en 1 keer thuisgebleven (dag 2 en 7), zonder wind 2 keer gegaan en 1 keer thuisgebleven (dag 1, 3 en 6). Beide groepen blijven gemengd, dus de vraag helpt niet."
+      },
+      {
+        "vraag": "Ga naar het eind. Wat voorspelt de boom voor de nieuwe dag, en op welke dagen uit het logboek is dat antwoord gebaseerd?",
+        "antwoord": "Thuisblijven. Het blad „Thuisblijven” na zon en niet warm bevat dag 6 en 7, en op beide dagen bleef Sam thuis."
+      },
+      {
+        "vraag": "Wat voorspelt de boom voor een dag zonder zon, maar wel warm?",
+        "antwoord": "Thuisblijven. Zonder zon eindigt elk pad in het blad met dag 4, 5, 8, 9 en 10. Daar ging Sam nooit naar het strand, en de boom vraagt dan niets meer."
+      }
+    ],
+    "kern": "Een beslisboom is een rij ja-nee-vragen die de computer zelf uit voorbeelden haalt: telkens de vraag die de voorbeelden het schoonst splitst. Een nieuw voorbeeld volgt de vragen tot een blad en krijgt het antwoord dat daar bij de meeste voorbeelden hoorde."
   }
 ]

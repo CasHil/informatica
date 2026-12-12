@@ -204,5 +204,124 @@
       }
     ],
     "kern": "Een waarde veranderen doe je met kaart en sleutel: `lijst[index][sleutel] = waarde`. Een nieuwe kaart voeg je toe met `append`."
+  },
+  {
+    "component": "CodeSpoor",
+    "slug": "door-een-dictionary-lopen",
+    "titel": "Door een dictionary lopen",
+    "stappen": 13,
+    "props": {
+      "code": "voorraad = {\"ei\": 6, \"ui\": 3, \"kip\": 9}\nfor product in voorraad:\n    print(product, voorraad[product])\nfor product, aantal in voorraad.items():\n    print(product, aantal)",
+      "stappen": [
+        {
+          "regel": 1,
+          "vars": {
+            "voorraad": "{\"ei\": 6, \"ui\": 3, \"kip\": 9}"
+          },
+          "zeg": "Een dictionary met drie paren: een sleutel (de naam van het product) en een waarde (het aantal)."
+        },
+        {
+          "regel": 2,
+          "vars": {
+            "product": "\"ei\""
+          },
+          "zeg": "De lus pakt de volgende sleutel: ei. Bij for product in voorraad krijg je alleen de sleutels, niet de waarden."
+        },
+        {
+          "regel": 3,
+          "uit": "ei 6",
+          "zeg": "Wil je ook de waarde, dan zoek je die op met voorraad[product]: dat is 6."
+        },
+        {
+          "regel": 2,
+          "vars": {
+            "product": "\"ui\""
+          },
+          "zeg": "De lus pakt de volgende sleutel: ui. Bij for product in voorraad krijg je alleen de sleutels, niet de waarden."
+        },
+        {
+          "regel": 3,
+          "uit": "ui 3",
+          "zeg": "Wil je ook de waarde, dan zoek je die op met voorraad[product]: dat is 3."
+        },
+        {
+          "regel": 2,
+          "vars": {
+            "product": "\"kip\""
+          },
+          "zeg": "De lus pakt de volgende sleutel: kip. Bij for product in voorraad krijg je alleen de sleutels, niet de waarden."
+        },
+        {
+          "regel": 3,
+          "uit": "kip 9",
+          "zeg": "Wil je ook de waarde, dan zoek je die op met voorraad[product]: dat is 9."
+        },
+        {
+          "regel": 4,
+          "vars": {
+            "product": "\"ei\"",
+            "aantal": 6
+          },
+          "zeg": ".items() geeft elke ronde een paar: de sleutel en de waarde samen. product wordt \"ei\" en aantal wordt 6."
+        },
+        {
+          "regel": 5,
+          "uit": "ei 6",
+          "zeg": "Nu heb je allebei in een variabele, zonder voorraad[product]: ei 6."
+        },
+        {
+          "regel": 4,
+          "vars": {
+            "product": "\"ui\"",
+            "aantal": 3
+          },
+          "zeg": ".items() geeft elke ronde een paar: de sleutel en de waarde samen. product wordt \"ui\" en aantal wordt 3."
+        },
+        {
+          "regel": 5,
+          "uit": "ui 3",
+          "zeg": "Nu heb je allebei in een variabele, zonder voorraad[product]: ui 3."
+        },
+        {
+          "regel": 4,
+          "vars": {
+            "product": "\"kip\"",
+            "aantal": 9
+          },
+          "zeg": ".items() geeft elke ronde een paar: de sleutel en de waarde samen. product wordt \"kip\" en aantal wordt 9."
+        },
+        {
+          "regel": 5,
+          "uit": "kip 9",
+          "zeg": "Nu heb je allebei in een variabele, zonder voorraad[product]: kip 9."
+        }
+      ]
+    },
+    "intro": "Een dictionary bewaart gegevens als paren: een sleutel (het label) en een waarde (wat erbij hoort). Met een `for`-lus ga je ze allemaal langs. Hier staat de voorraad van een winkel, en je ziet twee manieren: de lus over alleen de sleutels, en de lus over sleutel en waarde samen. Links staat de code, rechts het geheugen en de uitvoer. Klik op **Volgende** en let op wat er in `product` en `aantal` komt.",
+    "begrippen": [
+      {
+        "term": "Sleutel en waarde",
+        "uitleg": "In een dictionary hoort bij elke sleutel één waarde. Hier is \"ei\" de sleutel en 6 de waarde. Met de sleutel zoek je de waarde op."
+      },
+      {
+        "term": ".items()",
+        "uitleg": "Geeft alle paren van een dictionary: bij elke ronde van de lus de sleutel en de waarde samen."
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Wat is `product` in de eerste ronde van `for product in voorraad`, en is dat de sleutel of de waarde?",
+        "antwoord": "\"ei\": de sleutel. Over een dictionary lopen geeft alleen de sleutels."
+      },
+      {
+        "vraag": "Hoe kom je in die eerste lus aan het aantal?",
+        "antwoord": "Met `voorraad[product]`: je zoekt de waarde op bij de sleutel. Voor \"ei\" is dat 6."
+      },
+      {
+        "vraag": "Wat is het voordeel van `.items()` boven `voorraad[product]`?",
+        "antwoord": "Je krijgt sleutel en waarde tegelijk, in twee variabelen (`product` en `aantal`), en hoeft niets op te zoeken. De uitvoer is hetzelfde."
+      }
+    ],
+    "kern": "`for sleutel in d` loopt over de sleutels; de waarde zoek je zelf op met `d[sleutel]`. `for sleutel, waarde in d.items()` geeft in elke ronde allebei."
   }
 ]

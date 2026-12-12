@@ -37,5 +37,52 @@
       }
     ],
     "kern": "Een systeem kan beslissen op kenmerken die voor jou onzichtbaar zijn. Daarom heb je recht op uitleg over wat er meetelde en hoe zwaar."
+  },
+  {
+    "component": "Besluitlijn",
+    "dia": 7,
+    "slug": "uitsluitend-geautomatiseerd-besluit",
+    "titel": "Uitsluitend geautomatiseerd besluit",
+    "intro": "Organisaties gebruiken systemen die over mensen meebeslissen, bijvoorbeeld over een lening of een uitkering. Een systeem berekent een score, en daarna volgt een besluit. Soms zit er een mens tussen, soms niet. Maar telt een mens ook echt mee? Je ziet drie besluitlijnen van aanvraag tot besluit. Beslis eerst zelf bij elke lijn of het besluit uitsluitend geautomatiseerd is, en klik dan op **Volgende**.",
+    "begrippen": [
+      {
+        "term": "Score",
+        "uitleg": "Een getal dat het systeem uitrekent over een aanvraag. Op grond van de score volgt een besluit."
+      },
+      {
+        "term": "Uitsluitend geautomatiseerd",
+        "uitleg": "Een besluit dat alleen door een systeem is genomen, zonder dat een mens er echt over meebeslist."
+      },
+      {
+        "term": "AVG",
+        "uitleg": "De Europese privacywet (Algemene verordening gegevensbescherming)."
+      }
+    ],
+    "onderschriften": [
+      "Drie besluitlijnen. In elke lijn rekent een systeem een score uit en volgt een besluit. In lijn 2 en 3 zit een medewerker ertussen. Voorspel per lijn of het besluit uitsluitend geautomatiseerd is.",
+      "Lijn 1: er is geen mens. Het systeem beslist alleen, dus het is uitsluitend geautomatiseerd.",
+      "Lijn 2: een medewerker klikt in 3 seconden op akkoord, zonder het dossier te lezen. Een stempel is geen beslissing, dus ook hier is het uitsluitend geautomatiseerd.",
+      "Lijn 3: een medewerker leest het dossier en mag afwijken. Een mens beslist echt mee, dus het is niet uitsluitend geautomatiseerd.",
+      "De regel in de AVG (artikel 22): heeft een besluit grote gevolgen voor je, dan heb je het recht dat niet alleen een systeem beslist."
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Waarom telt de medewerker in lijn 2 niet mee?",
+        "antwoord": "Hij klikt in 3 seconden op akkoord, ziet geen dossier en kan niet afwijken. Hij stempelt alleen en beslist niet."
+      },
+      {
+        "vraag": "Wat moet een medewerker kunnen om echt mee te beslissen?",
+        "antwoord": "Hij moet het dossier kunnen lezen, er genoeg tijd voor hebben en mogen afwijken van de score."
+      },
+      {
+        "vraag": "Een medewerker volgt de score in de praktijk altijd. Telt hij dan mee?",
+        "antwoord": "Nee. Als een mens in de praktijk altijd het systeem volgt, beslist het systeem in feite alleen."
+      },
+      {
+        "vraag": "Waarom is het van belang of een besluit uitsluitend geautomatiseerd is?",
+        "antwoord": "Bij grote gevolgen heb je het recht dat niet alleen een systeem beslist. Is het besluit uitsluitend geautomatiseerd, dan geldt die regel."
+      }
+    ],
+    "kern": "Een mens tussen het systeem en het besluit maakt het besluit nog niet menselijk. Hij moet echt kunnen afwijken en het dossier kennen."
   }
 ]

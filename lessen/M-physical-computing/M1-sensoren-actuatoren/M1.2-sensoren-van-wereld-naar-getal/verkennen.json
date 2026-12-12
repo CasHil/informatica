@@ -70,5 +70,45 @@
       }
     ],
     "kern": "Een sensor geeft een getal in zijn eigen bereik. Met één rekensom maak je er iets van dat jij begrijpt: hier het bereik 0 tot 1023 omgerekend naar 0 tot 100 procent."
+  },
+  {
+    "component": "AnaloogNaarDigitaal",
+    "slug": "van-signaal-naar-getal",
+    "titel": "Van signaal naar getal",
+    "stappen": 5,
+    "intro": "Een sensor geeft een spanning die vloeiend verandert, bijvoorbeeld tussen 0 en 5 volt. Een computer kan alleen hele getallen opslaan, dus hij moet die spanning omzetten in een getal. Dat doet hij door op vaste momenten te meten en elke meting af te ronden op een van 1024 niveaus (0 tot en met 1023). Klik op **Volgende** om het signaal, de metingen, de afronding en het resultaat te zien. Met de knoppen bovenaan kies je ook een grove omzetter met maar 8 niveaus, waar je de afronding goed ziet.",
+    "begrippen": [
+      {
+        "term": "Spanning",
+        "uitleg": "Hoe hard de elektriciteit duwt, gemeten in volt. Veel sensoren geven hun meting als spanning door."
+      },
+      {
+        "term": "Bit",
+        "uitleg": "Een 0 of een 1. Met 10 bits kun je 1024 verschillende getallen maken, dus 0 tot en met 1023."
+      },
+      {
+        "term": "Millivolt",
+        "uitleg": "Een duizendste volt. 1000 mV is 1 V."
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Voorspel eerst: hoe groot is het verschil in volt tussen twee niveaus naast elkaar bij 1024 niveaus over 5 volt? Ga dan naar de stap met de uitvergroting.",
+        "antwoord": "5 volt gedeeld over 1023 stapjes: 4,9 mV. Een spanning die daartussen valt, wordt naar het dichtstbijzijnde niveau afgerond."
+      },
+      {
+        "vraag": "Kies de omzetter met 3 bits en ga naar de stap met de afronding. Hoeveel niveaus zijn er, en hoe groot is een stapje nu?",
+        "antwoord": "8 niveaus (0 tot en met 7), stapjes van 714 mV. De rode punten staan duidelijk op een trap, ver van de echte lijn."
+      },
+      {
+        "vraag": "Vergelijk 3 bits en 10 bits. Wat gebeurt er met het getal voor een spanning als je bits toevoegt, en wat kost dat?",
+        "antwoord": "De stapjes worden kleiner, dus de afronding wordt nauwkeuriger. Een grotere omzetter kost meer, en ook met veel bits blijft er een rest die verloren gaat."
+      },
+      {
+        "vraag": "Wat ziet het programma niet van het signaal in de tijd tussen twee metingen?",
+        "antwoord": "Alles: wat de spanning daar doet, blijft onzichtbaar. Meet je te zelden, dan kan een snelle piek er dwars doorheen glippen."
+      }
+    ],
+    "kern": "Een computer kan een vloeiende spanning alleen in hele getallen bewaren: hij meet op vaste momenten en rondt elke meting af op het dichtstbijzijnde niveau. Daarbij gaat altijd een klein stukje verloren."
   }
 ]

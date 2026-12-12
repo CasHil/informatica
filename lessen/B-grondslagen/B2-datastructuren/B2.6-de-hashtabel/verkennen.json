@@ -142,5 +142,49 @@
       }
     ],
     "kern": "Zoeken in een hashtabel is eerst rekenen en dan één emmer bekijken. Zolang de emmers klein blijven, kost dat maar een paar stappen, hoeveel namen er ook in de tabel zitten."
+  },
+  {
+    "component": "VulGraad",
+    "slug": "vulgraad-van-een-hashtabel",
+    "titel": "Vulgraad van een hashtabel",
+    "stappen": 4,
+    "intro": "In een hashtabel stuurt een rekenregel (de hashfunctie) elke naam naar een emmer. Hoe meer emmers je hebt, hoe minder namen er samen in één emmer komen en hoe sneller je zoekt. Maar meer emmers kosten ook meer geheugen. Dat evenwicht heet de vulgraad: het aantal namen gedeeld door het aantal emmers. Je ziet dezelfde tien namen in een tabel met 5, 10 en 20 emmers. Ga met **Volgende** door de drie tabellen en kijk naar de rode emmers.",
+    "begrippen": [
+      {
+        "term": "Hashfunctie",
+        "uitleg": "Een rekenregel die van een naam een emmernummer maakt. Hier: tel de codes van de letters op en deel door het aantal emmers; de rest is het nummer."
+      },
+      {
+        "term": "Emmer",
+        "uitleg": "Een vakje in de tabel waar een of meer namen in komen."
+      },
+      {
+        "term": "Botsing",
+        "uitleg": "Twee namen die in dezelfde emmer komen. Bij het zoeken moet je dan door de namen in die emmer lopen."
+      },
+      {
+        "term": "Vulgraad",
+        "uitleg": "Het aantal namen gedeeld door het aantal emmers. Bij 10 namen in 5 emmers is dat 2."
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Voorspel: bij welk aantal emmers zijn er de minste botsingen? Controleer het.",
+        "antwoord": "Bij 20 emmers: 0 botsingen. Bij 10 emmers zijn het er 2 en bij 5 emmers 5."
+      },
+      {
+        "vraag": "Hoeveel emmers blijven leeg bij 5, 10 en 20 emmers? Waarom is meer emmers dan toch niet altijd beter?",
+        "antwoord": "Bij 5 emmers 0 leeg, bij 10 emmers 2 leeg en bij 20 emmers 10 leeg. Elke emmer neemt geheugen in, ook als er niets in zit. Je ruilt dus geheugen in voor snelheid."
+      },
+      {
+        "vraag": "Hoeveel vergelijkingen kost een zoektocht gemiddeld bij 5, 10 en 20 emmers?",
+        "antwoord": "Gemiddeld 1,7 bij 5 emmers, 1,2 bij 10 emmers en 1,0 bij 20 emmers. Bij 1,0 vind je elke naam met één vergelijking."
+      },
+      {
+        "vraag": "Bij 5 emmers is de vulgraad 2. Zelfs als de namen perfect verdeeld zijn, hoeveel vergelijkingen kost een zoektocht dan gemiddeld minstens?",
+        "antwoord": "1,5: elke emmer heeft dan twee namen, en je hebt dan 1 of 2 vergelijkingen nodig (gemiddeld 1,5). Hier is het 1,7 omdat de namen niet perfect verdeeld zijn."
+      }
+    ],
+    "kern": "Hoe voller een hashtabel (hoe hoger de vulgraad), hoe meer botsingen en hoe meer vergelijkingen per zoektocht. Meer emmers is sneller, maar kost geheugen."
   }
 ]

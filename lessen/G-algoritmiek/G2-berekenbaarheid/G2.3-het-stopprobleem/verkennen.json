@@ -92,5 +92,45 @@
       "Ja en nee geven allebei een tegenspraak en een derde antwoord is er niet. De fout zit niet in `dwars`, maar in de aanname dat `stopt` bestaat."
     ],
     "stappen": 7
+  },
+  {
+    "component": "TuringLus",
+    "slug": "stopt-hij-wel",
+    "titel": "Stoppen of eindeloos doorgaan",
+    "stappen": 12,
+    "intro": "Een Turingmachine is een eenvoudig denkbeeldig rekenmachientje: hij leest een lint met symbolen, kijkt in een tabel met regels wat hij moet doen, schrijft iets, gaat een vakje opzij en neemt een nieuwe toestand aan. Dezelfde machine kan bij de ene invoer netjes stoppen en bij een andere eeuwig doorgaan. Hier krijgt één machine met vier regels twee invoeren, A en B. Klik op **Volgende** en volg beide linten stap voor stap.",
+    "begrippen": [
+      {
+        "term": "Lint",
+        "uitleg": "De rij vakjes waarop de machine leest en schrijft. In elk vakje staat een symbool, bijvoorbeeld 1, 0 of leeg."
+      },
+      {
+        "term": "Toestand",
+        "uitleg": "Wat de machine onthoudt van wat hij net deed. De regels kijken zowel naar het symbool als naar de toestand."
+      },
+      {
+        "term": "Stopt",
+        "uitleg": "De machine komt in de toestand stop en doet niets meer. Dat heet ook wel dat het programma ophoudt."
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Voorspel eerst: stopt machine A, en na hoeveel stappen? Kijk welke regel hij telkens gebruikt.",
+        "antwoord": "Ja, na 4 stappen. Drie keer een 1 (naar rechts), dan een leeg vakje: stop."
+      },
+      {
+        "vraag": "Waarom stopt machine B niet? Welke twee regels blijven elkaar afwisselen?",
+        "antwoord": "Op de 0 gaat de machine terug naar links (toestand terug). Op de 1 daar gaat hij naar rechts en staat weer op de 0. Die twee regels herhalen eindeloos."
+      },
+      {
+        "vraag": "Na 12 stappen is machine B nog bezig. Kun je daaraan zien dat hij nooit meer stopt?",
+        "antwoord": "Niet zeker uit alleen kijken: misschien stopt hij bij stap 13. Hier zie je het wel omdat dezelfde situatie steeds terugkomt, maar dat patroon vinden lukt niet voor elk programma."
+      },
+      {
+        "vraag": "Zou een programma kunnen bestaan dat van elke machine en invoer vooraf zegt of hij stopt?",
+        "antwoord": "Nee: dat bewijst het stopprobleem. Voor deze kleine machine lukt het wel, maar niet in het algemeen."
+      }
+    ],
+    "kern": "Dezelfde machine kan bij de ene invoer stoppen en bij de andere eeuwig doorgaan. Alleen een machine uitvoeren vertelt je niet altijd of hij stopt."
   }
 ]

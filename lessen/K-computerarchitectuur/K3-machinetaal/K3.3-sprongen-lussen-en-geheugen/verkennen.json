@@ -230,5 +230,45 @@
         "uitleg": "De donkere cellen (0 tot en met 8) zijn het programma, de lichte cellen 12 tot en met 15 zijn gegevens. Ze zitten in hetzelfde geheugen: de machine ziet geen verschil tussen een instructie en een gegeven."
       }
     ]
+  },
+  {
+    "component": "Machine",
+    "dia": 12,
+    "slug": "programma-en-gegevens-in-een-geheugen",
+    "titel": "Programma en gegevens in één geheugen",
+    "intro": "In een computer staan het programma en de gegevens in hetzelfde geheugen. Het geheugen bestaat uit cellen met elk een nummer, het adres, en in elke cel staat een getal. Ook een instructie is een getal: de eerste cijfers zeggen wat de machine doet en de laatste twee zeggen met welke cel. Hier zie je het geheugen van een kleine oefenmachine met 20 cellen, met een programma dat 4 keer 2 uitrekent. De kleuren (zie de legenda) laten zien wat de programmeur in welke cel heeft gezet. Er is hier niets om op te klikken: kijk goed en doe de opdrachten.",
+    "begrippen": [
+      {
+        "term": "Instructie als getal",
+        "uitleg": "Een instructie is opgeslagen als één getal: de opdracht keer 100 plus het celnummer. 113 betekent LAAD 13: haal het getal uit cel 13."
+      },
+      {
+        "term": "Programma, gegevens, vrij",
+        "uitleg": "De kleuren van de cellen. **Programma**: cellen met instructies. **Gegevens**: cellen waarin het programma getallen bewaart. **Vrij**: cellen waar nog niets in staat (een 0)."
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Welke cellen bevatten het programma, en hoeveel instructies zijn dat?",
+        "antwoord": "Cel 0 tot en met 8: negen instructies, waarvan de laatste STOP is."
+      },
+      {
+        "vraag": "Welke cellen bevatten de gegevens, en welke getallen staan erin?",
+        "antwoord": "Cel 12 tot en met 15: uitkomst 0, aantal 2, een 1 en getal 4."
+      },
+      {
+        "vraag": "Cel 0 toont 113. Wat betekent dat?",
+        "antwoord": "LAAD 13: de machine haalt het getal uit cel 13 (het aantal) in de rekenplek A."
+      },
+      {
+        "vraag": "De machine kan een getal uit een gegevenscel ook als instructie lezen. Waarom is dat mogelijk?",
+        "antwoord": "Elke cel bevat gewoon een getal. De machine heeft geen apart soort cel voor instructies en voor gegevens. De programmeur bepaalt waar wat staat."
+      },
+      {
+        "vraag": "In cel 8 staat STOP en in de vrije cellen een 0. Wat valt je op?",
+        "antwoord": "STOP is het getal 0, net als een lege cel. Komt de machine per ongeluk in een vrije cel, dan stopt hij."
+      }
+    ],
+    "kern": "Programma en gegevens zijn allebei getallen in hetzelfde geheugen. Waar wat staat, bepaalt de programmeur."
   }
 ]

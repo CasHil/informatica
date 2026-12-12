@@ -91,5 +91,65 @@
       { "vraag": "Je gaat van 4 naar 5 bits. Hoeveel getallen komen erbij?", "antwoord": "16: van 16 naar 32 getallen. Elke extra bit geeft er net zoveel bij als je al had." }
     ],
     "kern": "Met n bits kun je 2 tot de macht n getallen maken, van 0 tot en met 2ⁿ − 1. Elke extra bit verdubbelt dat aantal."
+  },
+  {
+    "component": "BinairOptellen",
+    "slug": "binair-optellen",
+    "titel": "Binair optellen",
+    "stappen": 9,
+    "props": {
+      "a": 45,
+      "b": 27
+    },
+    "instellingen": {
+      "a": {
+        "label": "Eerste getal",
+        "uitleg": "Kies een getal van 0 tot en met 255.",
+        "min": 0,
+        "max": 255,
+        "stap": 1
+      },
+      "b": {
+        "label": "Tweede getal",
+        "uitleg": "Kies een getal van 0 tot en met 255.",
+        "min": 0,
+        "max": 255,
+        "stap": 1
+      }
+    },
+    "intro": "Binair optellen werkt precies zoals optellen met pen en papier, maar met maar twee cijfers: 0 en 1. Je telt kolom voor kolom op, van rechts naar links. Komt er 2 of meer uit, dan schrijf je het laatste cijfer op en gaat een 1 als overdracht naar de kolom links. Hier staan twee getallen als byte, dus acht bits. Klik op **Volgende** om een kolom af te maken. Onder het getal zie je steeds wat er gebeurt. Verander daarna de getallen bij **Probeer zelf**.",
+    "begrippen": [
+      {
+        "term": "Bit en byte",
+        "uitleg": "Een bit is een 0 of een 1. Acht bits samen heten een byte. Daarin past een getal van 0 tot en met 255."
+      },
+      {
+        "term": "Binair",
+        "uitleg": "Getallen schrijven met alleen nullen en enen. Van rechts naar links staan de plekken voor 1, 2, 4, 8, 16, 32, 64 en 128."
+      },
+      {
+        "term": "Overdracht",
+        "uitleg": "Wat je naar de volgende kolom meeneemt als een kolom te vol raakt. Net als bij 7 + 5 = 12: je schrijft 2 op en onthoudt 1."
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Voorspel bij 45 + 27 in hoeveel kolommen er een overdracht naar links gaat. Klik daarna alle stappen door.",
+        "antwoord": "In zes kolommen: de eerste zes kolommen van rechts geven allemaal een som van 2 of 3. In de twee linkse kolommen is er geen overdracht. Het antwoord is `01001000`, dat is 72."
+      },
+      {
+        "vraag": "Zet bij **Probeer zelf** het eerste getal op 255 en het tweede op 1. Wat gebeurt er in elke kolom, en wat is het antwoord?",
+        "antwoord": "In elke kolom is de som 2 of 3, dus er gaat steeds een 1 door naar links. Het antwoord is `00000000`, dus 0. Het echte antwoord 256 past niet in acht bits: de 1 die links uit de byte valt is de overloop."
+      },
+      {
+        "vraag": "Zet het eerste getal op 200 en het tweede op 100. Welk getal krijg je en waarom?",
+        "antwoord": "44. De echte som is 300, maar een byte houdt maar tot 255 vast. De 1 voor de 256 valt weg, en 300 − 256 = 44."
+      },
+      {
+        "vraag": "Hoe zie je van tevoren of twee getallen overloop geven bij een byte?",
+        "antwoord": "Als hun som groter is dan 255. Dan komt er na de linkse kolom nog een overdracht over, en daar is geen plek voor."
+      }
+    ],
+    "kern": "Binair optellen gaat kolom voor kolom met een overdracht naar links. Past het antwoord niet meer in de acht bits van een byte, dan valt de laatste 1 weg (overloop) en klopt de uitkomst niet meer."
   }
 ]

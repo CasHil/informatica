@@ -217,5 +217,45 @@
       }
     ],
     "kern": "Bij grote n wordt de grootste term zo veel groter dan de rest dat de rest er niet meer toe doet. Over blijft de grootste term, zonder zijn vaste factor."
+  },
+  {
+    "component": "GroeiKlassen",
+    "slug": "groeiklassen-en-constanten",
+    "titel": "Groeiklassen en constanten",
+    "stappen": 7,
+    "intro": "Hoe sneller het aantal stappen van een algoritme groeit als de invoer groter wordt, hoe trager het algoritme bij grote invoer. Informatici delen die groei in klassen in met de notatie O(…), met n voor de grootte van de invoer. In de grafiek verschijnen de klassen een voor een. Daarna zie je waarom een vast getal ervoor, zoals de 3 in 3n², niet meetelt. Ga met **Volgende** door de stappen.",
+    "begrippen": [
+      {
+        "term": "n",
+        "uitleg": "De grootte van de invoer, bijvoorbeeld het aantal getallen in een lijst die je wilt sorteren."
+      },
+      {
+        "term": "O(…)",
+        "uitleg": "Spreek uit als 'orde'. Het geeft in één term aan hoe snel het aantal stappen groeit als n groter wordt, zonder vaste getallen."
+      },
+      {
+        "term": "Logaritme",
+        "uitleg": "Hoe vaak je n kunt halveren voor je bij 1 komt. Voor 1024 is dat 10 keer, want 1024 → 512 → ... → 1."
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Voorspel: een algoritme van O(n²) heeft bij n = 10 precies 100 stappen nodig. Hoeveel bij n = 20? En voor O(2ⁿ) bij n = 10 en n = 20?",
+        "antwoord": "Bij O(n²): 400 stappen, vier keer zoveel, omdat n² verviervoudigt als n verdubbelt. Bij O(2ⁿ): 1.024 stappen bij n = 10 en 1.048.576 bij n = 20. Elke stap erbij verdubbelt het werk."
+      },
+      {
+        "vraag": "Welke klasse hoort bij binair zoeken en welke bij lineair zoeken? Hoeveel stappen hebben ze ongeveer bij n = 1000?",
+        "antwoord": "Binair zoeken is O(log n): ongeveer 10 stappen, want 1000 kun je ongeveer 10 keer halveren. Lineair zoeken is O(n): tot 1000 stappen."
+      },
+      {
+        "vraag": "Reken na: wat is 3n² + 50n bij n = 100, en wat is het gedeeld door n²?",
+        "antwoord": "3 · 100² + 50 · 100 = 30.000 + 5.000 = 35.000. Gedeeld door n² (10.000) is dat 3,5. Bij n = 1000 is het 3.050.000 : 1.000.000 = 3,05."
+      },
+      {
+        "vraag": "Waarom schrijven we O(n²) in plaats van O(3n² + 50n)?",
+        "antwoord": "Bij grote n telt alleen de grootste term mee en de verhouding met n² wordt bijna 3, een vast getal. Zo'n vast getal hangt af van de computer en van hoe je de stappen telt, maar de groei blijft kwadratisch. Daarom laat je het weg."
+      }
+    ],
+    "kern": "O(…) vat samen hoe snel het werk groeit als de invoer groter wordt: constant, log n, n, n² of 2ⁿ. Vaste getallen en kleine termen vallen weg, want bij grote n gaat het alleen om de groeisnelheid."
   }
 ]

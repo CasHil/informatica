@@ -55,5 +55,45 @@
       }
     ],
     "kern": "Een taalmodel kiest het volgende woord uit een telling van wat er in de tekst op het laatste woord volgde. Zo komen er soepele zinnen uit, ook als ze niet waar zijn."
+  },
+  {
+    "component": "TokensTemperatuur",
+    "slug": "tokens-en-temperatuur",
+    "titel": "Tokens en temperatuur",
+    "stappen": 3,
+    "intro": "Een taalmodel is een programma dat bij een stuk tekst uitrekent welk stukje er waarschijnlijk op volgt. Dat doet het in drie stappen: de tekst in stukjes knippen, die stukjes in getallen veranderen, en voor elk mogelijk volgend woord een kans uitrekenen. Klik op **Volgende** om de drie stappen te zien. Bij de laatste stap kun je met de schuif **Temperatuur** bepalen hoe gewaagd het model kiest en met **Trek een woord** laten kiezen.",
+    "begrippen": [
+      {
+        "term": "Token",
+        "uitleg": "Een stukje tekst waar het model mee werkt: een heel woord, een deel van een woord of een leesteken. Een lang of zeldzaam woord wordt in meer tokens geknipt."
+      },
+      {
+        "term": "Temperatuur",
+        "uitleg": "Een instelling die bepaalt hoe voorzichtig het model kiest. Bij een lage temperatuur kiest het vrijwel altijd het meest waarschijnlijke woord, bij een hoge temperatuur worden de kansen gelijker."
+      },
+      {
+        "term": "Kans",
+        "uitleg": "Hoe groot de kans is dat dit woord als volgende wordt gekozen. Alle kansen samen zijn 100%."
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Hoeveel tokens zijn „De kat zit op de” en „kattenbak”? En welk nummer krijgt het eerste token?",
+        "antwoord": "„De kat zit op de” zijn 5 tokens, „kattenbak” zijn 3 tokens („ kat”, „ten”, „bak”). Het eerste token, „De”, krijgt in dit voorbeeld nummer 1000."
+      },
+      {
+        "vraag": "Zet de temperatuur op 0,2. Welke kans heeft „mat” en welke „bank”?",
+        "antwoord": "„mat” krijgt 98% en „bank” 1,8%. Bij zo’n lage temperatuur wint het meest waarschijnlijke woord bijna altijd."
+      },
+      {
+        "vraag": "Trek tien keer een woord bij temperatuur 0,2 en daarna tien keer bij 2,0. Hoeveel verschillende woorden krijg je ongeveer?",
+        "antwoord": "Bij 0,2 vrijwel altijd één: „mat”. Bij 2,0 zijn de kansen veel gelijker (mat 35%, bank 23%, bal 16%, vloer 13%, maan 8%, auto 5%), dus je krijgt gemiddeld ongeveer vier verschillende woorden."
+      },
+      {
+        "vraag": "Wanneer wil je een lage temperatuur, en wanneer een hoge?",
+        "antwoord": "Laag als je een betrouwbaar, voorspelbaar antwoord wilt, bijvoorbeeld een feit of een stuk code. Hoog als je variatie en verrassing wilt, bijvoorbeeld bij een gedicht of een verhaal. Een hoge temperatuur maakt het model ook slordiger."
+      }
+    ],
+    "kern": "Een taalmodel knipt tekst in tokens, rekent met hun nummers en geeft elk mogelijk volgend token een kans. De temperatuur bepaalt of het bijna altijd het meest waarschijnlijke kiest of juist meer variatie toelaat."
   }
 ]

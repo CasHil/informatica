@@ -1,1 +1,51 @@
-[]
+[
+  {
+    "component": "Planbalk",
+    "dia": 4,
+    "stappen": 9,
+    "slug": "plannen-met-schattingen",
+    "titel": "Plannen met schattingen",
+    "intro": "Een plan is een lijst met taken, ieder met een schatting van het aantal minuten. Legt het team de taken achter elkaar, dan zie je meteen wat past. Een team van drie leerlingen heeft elk twintig minuten om te bouwen: samen 60 bouwminuten. Dat is de capaciteit en je ziet die als een streep. Je ziet zeven taken voor een klein programma. Klik op **Volgende** en let op waar de balk de streep passeert. Aan het eind leer je waarom je de schattingen beter verhoogt.",
+    "begrippen": [
+      {
+        "term": "Capaciteit",
+        "uitleg": "Hoeveel werk je team in de beschikbare tijd kan doen. Hier 3 personen keer 20 minuten is 60 bouwminuten."
+      },
+      {
+        "term": "Schatting",
+        "uitleg": "Je inschatting van hoeveel minuten een taak kost. Schattingen vallen vaak tegen: het werk blijkt meestal groter dan je dacht."
+      }
+    ],
+    "onderschriften": [
+      "Een lege tijdlijn van 0 tot 120 bouwminuten. De streep op 60 is wat het team kan bouwen: 3 personen keer 20 minuten. Per klik komt er een taak achter de vorige.",
+      "‘Hoofdletters negeren’, geschat op 10 minuten. De balk loopt van 0 tot 10.",
+      "‘Fout bij aantal afvangen’, 10 minuten. Een taak begint waar de vorige eindigt, dus van 10 tot 20.",
+      "‘Menu: gekocht erbij’, 6 minuten, van 20 tot 26.",
+      "‘Eenheid tonen’, 8 minuten, van 26 tot 34. De eerste vier taken kosten samen 34 minuten, dus er zijn nog 26 minuten over.",
+      "‘Zoekfunctie’, 40 minuten. De balk loopt van 34 tot 74 en gaat over de streep: dit past niet meer.",
+      "‘Menu in kleur’, 4 minuten, van 74 tot 78. Het staat helemaal achter de streep, dus ook dit past niet.",
+      "‘Bestellijst mailen’, 60 minuten, van 78 tot 138. Dat is zelfs voorbij het einde van de tijdlijn.",
+      "Schattingen vallen tegen, dus elke schatting gaat keer 1,5. De eerste vier taken worden 15, 15, 9 en 12 minuten, samen 51. Ze passen nog onder de streep.",
+      "Wat voorbij de streep valt, valt af. De eerste vier taken blijven en er blijft 9 minuten reserve over (60 − 51)."
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Hoeveel minuten kosten de eerste vier taken samen, en hoeveel na de keer 1,5?",
+        "antwoord": "Eerst 10 + 10 + 6 + 8 = 34 minuten, daarna 51 minuten (34 keer 1,5). Er blijft dus 9 minuten reserve over in plaats van 26."
+      },
+      {
+        "vraag": "Waarom begint de zoekfunctie op 34 en niet op 0?",
+        "antwoord": "Omdat de taken achter elkaar komen. De zoekfunctie begint waar ‘Eenheid tonen’ eindigt, op 34."
+      },
+      {
+        "vraag": "Het team kreeg 20 minuten extra, dus een capaciteit van 80. Past de zoekfunctie dan, voor en na keer 1,5?",
+        "antwoord": "Voor keer 1,5 wel: de zoekfunctie eindigt op 74, onder de 80. Na keer 1,5 niet: hij eindigt op 111."
+      },
+      {
+        "vraag": "Waarom is het goed om je schattingen te verhogen en een reserve over te houden?",
+        "antwoord": "Taken duren vaak langer dan je denkt. Met reserve loopt je plan niet vast als één taak tegenvalt. Alleen taken die ook na de verhoging passen, beloof je."
+      }
+    ],
+    "kern": "Leg je taken achter elkaar op een tijdlijn en vergelijk het totaal met je capaciteit. Reken met schattingen die je met de helft verhoogt, want ze vallen meestal tegen."
+  }
+]

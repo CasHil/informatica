@@ -152,5 +152,92 @@
       }
     ],
     "kern": "De router kiest, van alle regels die passen, de regel met de langste lengte. De standaardroute (/0) past op alles en is dus altijd de laatste keus."
+  },
+  {
+    "component": "Netmasker",
+    "slug": "netwerkadres-en-netmasker",
+    "titel": "Netwerkadres en netmasker",
+    "intro": "Een IP-adres bestaat uit een **netwerkdeel** (het netwerk waarin een apparaat zit) en een **apparaatdeel** (welk apparaat in dat netwerk). Een computer haalt die twee uit elkaar met een **netmasker**: een rij van 32 bits die begint met enen (het netwerkdeel) en eindigt met nullen. Legt hij het adres en het masker bit voor bit over elkaar met EN, dan blijft alleen het netwerkdeel over: het **netwerkadres**. Hier zie je dat voor twee adressen, A en B. Verschuif het schuifje van het masker, typ eigen adressen of kies een voorbeeld, en kijk of A en B hetzelfde netwerkadres krijgen.",
+    "begrippen": [
+      {
+        "term": "Bit",
+        "uitleg": "Eén nul of één. Een getal van 0 tot en met 255 past precies in 8 bits."
+      },
+      {
+        "term": "EN (AND)",
+        "uitleg": "Een rekenregel voor twee bits: de uitkomst is alleen 1 als allebei de bits 1 zijn, anders 0. Met een masker houd je dus de bits over waar het masker een 1 heeft en maak je de rest 0."
+      },
+      {
+        "term": "Maskerlengte /n",
+        "uitleg": "Het aantal enen aan het begin van het masker, bijvoorbeeld /24. Dat is hetzelfde getal als de lengte van het netwerkdeel."
+      },
+      {
+        "term": "Router",
+        "uitleg": "Een apparaat dat pakketjes doorstuurt naar het volgende apparaat, dichter bij het doel. Adressen in hetzelfde netwerk bereiken elkaar zonder router."
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Bij /24 staan 192.168.5.20 en 192.168.5.200. Wat is het masker in getallen, wat zijn de netwerkadressen en zitten ze in hetzelfde netwerk?",
+        "antwoord": "Het masker is 255.255.255.0. Beide adressen geven netwerkadres 192.168.5.0, dus ze zitten in hetzelfde netwerk."
+      },
+      {
+        "vraag": "Zet het schuifje op /25 voor dezelfde twee adressen. Wat verandert er, en waarom?",
+        "antwoord": "Het masker wordt 255.255.255.128. Adres A (…20) geeft netwerkadres 192.168.5.0, adres B (…200) geeft 192.168.5.128: de 25e bit is bij A een 0 en bij B een 1. Ze zitten nu in verschillende netwerken."
+      },
+      {
+        "vraag": "Kies \"Alleen het masker verandert\" (192.168.4.20 en 192.168.5.20). Wat gebeurt er bij /23 en wat bij /24?",
+        "antwoord": "Bij /23 geven beide 192.168.4.0, dus hetzelfde netwerk. Bij /24 geven ze 192.168.4.0 en 192.168.5.0, dus verschillende netwerken. Het derde getal verschilt maar in de laatste bit (4 is 100, 5 is 101), en bij /23 telt die bit niet mee."
+      },
+      {
+        "vraag": "Hoeveel adressen passen er in een netwerk met /24, met /23 en met /25?",
+        "antwoord": "/24: 2^8 = 256 adressen. /23: 2^9 = 512. /25: 2^7 = 128. Elke 1 minder in het masker verdubbelt het aantal adressen."
+      }
+    ],
+    "kern": "Het netmasker bepaalt welk deel van een adres het netwerk is: een adres EN het masker geeft het netwerkadres. Hebben twee adressen hetzelfde netwerkadres, dan zitten ze in hetzelfde netwerk."
+  },
+  {
+    "component": "NatTabel",
+    "slug": "nat",
+    "titel": "NAT, één adres voor het hele huis",
+    "intro": "Thuis hebben je telefoon, laptop en tv elk een eigen adres dat met 192.168 begint. Zulke adressen zijn alleen voor binnen het huis: miljoenen huizen gebruiken dezelfde. Naar buiten heeft het hele huis maar één openbaar adres, dat van de router. **NAT** (netwerkadresvertaling) is de truc waarmee de router toch weet voor welk apparaat een antwoord is: hij schrijft de afzender van elke vraag om en onthoudt dat in een tabel. Klik op **Volgende** en volg de vragen naar buiten en de antwoorden terug.",
+    "begrippen": [
+      {
+        "term": "Thuisadres (privé-adres)",
+        "uitleg": "Een adres dat begint met 192.168 (of 10, of 172.16 tot 172.31). Iedereen mag ze binnen zijn eigen netwerk gebruiken, dus op het internet zijn ze niet uniek en worden ze niet doorgestuurd."
+      },
+      {
+        "term": "Openbaar adres",
+        "uitleg": "Het adres waaronder je netwerk op het internet bekend is. Dat is er één per aansluiting, en het hoort bij je router."
+      },
+      {
+        "term": "Poort",
+        "uitleg": "Een nummer achter een adres, bijvoorbeeld :443. Een adres wijst een apparaat aan, de poort een gesprek of programma op dat apparaat."
+      },
+      {
+        "term": "Router",
+        "uitleg": "Het apparaat dat je thuisnetwerk met het internet verbindt en pakketjes doorstuurt."
+      }
+    ],
+    "stappen": 10,
+    "opdrachten": [
+      {
+        "vraag": "Telefoon en laptop vragen allebei iets aan dezelfde server. Welk afzenderadres ziet de server, en waarin verschillen de twee vragen?",
+        "antwoord": "Allebei 203.0.113.7. Ze verschillen alleen in de poort: 40001 voor de telefoon en 40002 voor de laptop."
+      },
+      {
+        "vraag": "Een antwoord komt aan bij 203.0.113.7, poort 40003. Voor welk apparaat is het?",
+        "antwoord": "Voor de tv. De tabel zegt bij 40003: Tv, thuisadres 192.168.1.22 poort 53000. De router zet dat als bestemming en stuurt het door."
+      },
+      {
+        "vraag": "Wat gebeurt er met een pakketje van buiten voor poort 40009, en waarom?",
+        "antwoord": "De router vindt poort 40009 niet in zijn tabel, want niemand binnen heeft erom gevraagd, en gooit het pakketje weg."
+      },
+      {
+        "vraag": "Waarom kan niemand van buiten zomaar de laptop bereiken, terwijl de laptop wel zelf websites kan openen?",
+        "antwoord": "Een regel in de tabel ontstaat alleen als een apparaat binnen zelf een vraag naar buiten stuurt. Van buiten komt dus alleen binnen wat een antwoord is op een vraag van binnen."
+      }
+    ],
+    "kern": "Met NAT delen alle apparaten in huis één openbaar adres. De router houdt in een tabel bij welke openbare poort bij welk apparaat hoort, en zet bij een antwoord het thuisadres terug."
   }
 ]

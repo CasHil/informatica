@@ -62,5 +62,53 @@
       }
     ],
     "kern": "De zender weet niet waarom een bevestiging uitblijft. Daarom stuurt hij soms iets dubbel, en de ontvanger moet dubbele stukken kunnen weggooien."
+  },
+  {
+    "component": "Handdruk",
+    "slug": "tcp-handdruk-en-time-out",
+    "titel": "TCP-handdruk en time-out",
+    "intro": "Voordat twee computers gegevens sturen, controleren ze met een korte **handdruk** van drie berichten of de ander er is en luistert. Daarna gaan de gegevens in stukjes over de lijn, en elk stukje moet worden bevestigd. Komt een bevestiging niet, dan stuurt de zender het stukje na een wachttijd opnieuw. Zo werkt het protocol TCP. Links staat de client (jouw computer), rechts de server, en de tijd loopt naar beneden. Klik op **Volgende**: onder het plaatje staat bij elke stap wat er gebeurt.",
+    "begrippen": [
+      {
+        "term": "Client en server",
+        "uitleg": "De client is de computer die iets vraagt, zoals jouw laptop. De server is de computer die antwoordt, zoals die van een website."
+      },
+      {
+        "term": "Protocol",
+        "uitleg": "Afspraken over hoe computers met elkaar praten: welk bericht wanneer, en wat het betekent."
+      },
+      {
+        "term": "Volgnummer",
+        "uitleg": "Het nummer van het eerste teken in een stuk. Aan dat nummer weet de ontvanger waar het stuk in het geheel hoort, ook als stukken in een andere volgorde aankomen."
+      },
+      {
+        "term": "ACK",
+        "uitleg": "Een bevestiging (van het Engelse acknowledge). Er staat in welk teken de ontvanger nu verwacht: alles daarvoor is dus binnen."
+      },
+      {
+        "term": "Time-out",
+        "uitleg": "De tijd die de zender wacht op een bevestiging. Is die voorbij, dan neemt hij aan dat het stuk kwijt is."
+      }
+    ],
+    "stappen": 9,
+    "opdrachten": [
+      {
+        "vraag": "Hoeveel berichten gaan er over de lijn voor de handdruk, en hoeveel in totaal tot alles is aangekomen? Tel het verloren stuk mee.",
+        "antwoord": "De handdruk zijn 3 berichten (SYN, SYN-ACK, ACK). Daarna: stuk 1, bevestiging, stuk 2 (verloren), stuk 2 opnieuw, bevestiging: 5 berichten. In totaal 8, waarvan er 1 niet aankwam."
+      },
+      {
+        "vraag": "De server stuurt na het eerste stuk \"ik wacht op 1004\". Waarom 1004 en niet 1001 of 1003?",
+        "antwoord": "Het eerste stuk, HAL, begint bij volgnummer 1001 en is 3 tekens lang: 1001, 1002 en 1003. Het eerstvolgende teken is dus 1004."
+      },
+      {
+        "vraag": "Stel dat niet stuk 2 verloren gaat, maar de bevestiging van stuk 1. Wat ziet de client, en wat doet hij?",
+        "antwoord": "Hij ziet alleen dat er geen bevestiging komt, precies als bij een verloren stuk. Na de time-out stuurt hij stuk 1 opnieuw. De server heeft het al, ziet aan het volgnummer 1001 dat het een herhaling is, en bevestigt nog eens."
+      },
+      {
+        "vraag": "Waarom heeft de client een time-out nodig? Waarom stuurt hij niet meteen opnieuw?",
+        "antwoord": "Een bevestiging kan ook gewoon wat later komen. Stuurt de client meteen opnieuw, dan krijgt de server steeds stukken dubbel en wordt het net onnodig druk."
+      }
+    ],
+    "kern": "Voor de gegevens komt een handdruk van drie berichten, zodat beide kanten weten dat de ander er is. Elk stuk wordt bevestigd, en wat na een time-out niet is bevestigd, wordt opnieuw gestuurd."
   }
 ]

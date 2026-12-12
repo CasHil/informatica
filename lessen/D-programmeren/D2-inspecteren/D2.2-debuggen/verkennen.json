@@ -70,5 +70,45 @@
       }
     ],
     "kern": "Een denkfout zoek je niet door te staren. Je speelt hem na, perkt in met een print halverwege, doet een vermoeden, herstelt één ding en test opnieuw. Elke print halveert het stuk waar de fout nog kan zitten."
+  },
+  {
+    "component": "SoortenFouten",
+    "slug": "drie-soorten-fouten",
+    "titel": "Drie soorten fouten",
+    "stappen": 4,
+    "intro": "Een programma kan op drie manieren misgaan, en je merkt ze op een ander moment. Een syntaxfout merk je voordat het programma start, een runtimefout tijdens het uitvoeren, en een logische fout pas als je naar het resultaat kijkt. Bovenaan staat de weg van code naar resultaat, daaronder de drie voorbeelden. Klik op **Volgende** en kijk telkens waar de fout opvalt en wie hem vindt.",
+    "begrippen": [
+      {
+        "term": "Syntax",
+        "uitleg": "De schrijfregels van Python: haakjes die sluiten, aanhalingstekens, dubbele punten. Houd je je er niet aan, dan snapt Python je code niet."
+      },
+      {
+        "term": "Foutmelding",
+        "uitleg": "Een bericht van Python dat zegt wat er misging en op welke regel."
+      },
+      {
+        "term": "Uitvoeren (run)",
+        "uitleg": "Het programma laten draaien: Python voert de regels één voor één uit."
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Welke soort fout merk je al voordat de eerste regel draait, en hoe weet je dat?",
+        "antwoord": "Een syntaxfout. Er verschijnt niets op het scherm behalve de foutmelding, want Python weigert het hele programma te starten."
+      },
+      {
+        "vraag": "Bij de runtimefout verschijnt eerst \"Hallo\" en daarna pas de foutmelding. Wat zegt dat over wanneer Python de fout vindt?",
+        "antwoord": "Python vindt hem tijdens het uitvoeren: de eerste regel ging goed, bij de tweede regel gaat het mis. Bij een syntaxfout verschijnt niets omdat Python de code vooraf leest."
+      },
+      {
+        "vraag": "Bij de logische fout laat het programma 10.0 zien. Hoe merk je dat dat niet klopt, zonder foutmelding?",
+        "antwoord": "Door zelf na te rekenen: het gemiddelde van 6 en 8 is (6 + 8) / 2 = 7.0. De haakjes ontbreken, dus Python rekent eerst 8 / 2 en telt daar 6 bij op."
+      },
+      {
+        "vraag": "Welke van de drie fouten is het moeilijkst te vinden, en waarom?",
+        "antwoord": "De logische fout: er komt geen foutmelding. Het programma lijkt gewoon te werken, en alleen wie het antwoord controleert, ziet dat het niet klopt."
+      }
+    ],
+    "kern": "Een syntaxfout merk je voor de run, een runtimefout tijdens de run met een foutmelding, en een logische fout alleen aan een verkeerd resultaat zonder melding."
   }
 ]

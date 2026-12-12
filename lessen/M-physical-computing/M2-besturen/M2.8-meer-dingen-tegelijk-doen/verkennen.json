@@ -126,5 +126,56 @@
       }
     ],
     "kern": "Een trage taak maak je met een toestand: start hem, ga door met andere dingen, en kom terug als de tijd voorbij is. Zo wacht je nergens op."
+  },
+  {
+    "component": "PollingInterrupt",
+    "slug": "polling-en-interrupt",
+    "titel": "Polling en interrupt",
+    "stappen": 4,
+    "intro": "Een programma moet merken wanneer iemand op een knop drukt. Er zijn twee manieren. Bij **polling** kijkt het programma steeds even of de knop is ingedrukt. Bij een **interrupt** meldt de hardware de druk zelf, op het moment dat hij gebeurt. Hier zie je drie drukken op een knop en wat elke manier ermee doet. Klik op **Volgende** en vergelijk de rijen. Met de instelling kies je hoe vaak het programma kijkt.",
+    "begrippen": [
+      {
+        "term": "Polling",
+        "uitleg": "Het programma kijkt telkens zelf of er iets is gebeurd, bijvoorbeeld of de knop is ingedrukt. Wat tussen twee keer kijken valt, ziet het niet."
+      },
+      {
+        "term": "Interrupt",
+        "uitleg": "Een onderbreking: de hardware merkt iets op, stopt het programma even en laat meteen een bijbehorende functie draaien. Daarna gaat het programma verder waar het was."
+      },
+      {
+        "term": "Milliseconde (ms)",
+        "uitleg": "Een duizendste seconde."
+      }
+    ],
+    "instellingen": {
+      "pauze": {
+        "label": "Seconden tussen twee keer kijken",
+        "uitleg": "Hoe vaak het programma bij polling naar de knop kijkt.",
+        "opties": [
+          1,
+          0.5,
+          0.25
+        ]
+      }
+    },
+    "opdrachten": [
+      {
+        "vraag": "Ga naar het resultaat van polling met 1 seconde tussen het kijken. Welke drukken mist het programma, en waarom?",
+        "antwoord": "Druk 1 (1,3 tot 1,5 s) en druk 3 (4,2 tot 4,3 s). Het programma keek om 1,0 s en 2,0 s, dus voor en na druk 1, en de knop was al los toen het weer keek. Druk 2 zag het pas om 3,0 s, 400 ms na het indrukken."
+      },
+      {
+        "vraag": "Kies 0,25 seconde tussen het kijken. Mist het programma nog drukken?",
+        "antwoord": "Nee, bij 0,25 s ziet het alle drie, maar nog steeds te laat: druk 1 na 200 ms, druk 2 na 150 ms, druk 3 na 50 ms. Vaker kijken helpt, maar het programma kost meer werk en een snellere druk kan nog steeds gemist worden."
+      },
+      {
+        "vraag": "Wanneer reageert een interrupt op druk 3, en wat is daar anders dan bij polling?",
+        "antwoord": "Meteen, op 4,2 s. Bij polling met 1 s tussenpoos was de druk al voorbij voordat het programma keek en reageerde het helemaal niet."
+      },
+      {
+        "vraag": "Waarom gebruik je voor een noodstopknop liever een interrupt dan polling?",
+        "antwoord": "Een noodstop mag nooit gemist worden of lang op zich laten wachten. Een interrupt reageert op het moment van de druk, ook als het programma net bezig is met iets anders."
+      }
+    ],
+    "kern": "Bij polling kijkt het programma zelf en mist het wat tussen twee keer kijken valt. Een interrupt onderbreekt het programma op het moment zelf, dus er gaat niets verloren."
   }
 ]

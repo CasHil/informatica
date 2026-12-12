@@ -208,5 +208,45 @@
       }
     ],
     "kern": "Breedte eerst doorloop je een graaf met een wachtrij en een lijst bezocht. Je pakt steeds de voorste knoop en zet zijn nieuwe buren achteraan, zodat je eerst dichtbij en dan verder weg komt."
+  },
+  {
+    "component": "BezochtLijst",
+    "slug": "bezochte-knopen-onthouden",
+    "titel": "Bezochte knopen onthouden",
+    "stappen": 8,
+    "intro": "Bij breedte-eerst doorlopen van een graaf zet je de buren van een knoop in een wachtrij en haal je de eerste uit de rij weer op. Maar elke vriendschap werkt twee kanten op, dus een buur heeft jou ook als buur. Daarom houdt het algoritme een bezocht-lijst bij van de knopen waar het al is geweest. Links zie je wat er zonder die lijst gebeurt, rechts met lijst. Ga met **Volgende** en let op de wachtrij.",
+    "begrippen": [
+      {
+        "term": "Graaf",
+        "uitleg": "Knopen (hier: personen) met kanten ertussen (hier: vriendschappen)."
+      },
+      {
+        "term": "Buren",
+        "uitleg": "De knopen waarmee een knoop direct is verbonden."
+      },
+      {
+        "term": "Wachtrij",
+        "uitleg": "Een rij waarin je achteraan toevoegt en vooraan weghaalt: wie het eerst komt, is het eerst aan de beurt."
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Kijk links: hoe lang is de wachtrij na 4 stappen, en welke knoop staat er het vaakst in?",
+        "antwoord": "Na 4 stappen staan er 6 namen in de rij: Daan, Sam, Noor, Yara, Noor, Daan. Noor en Daan staan er twee keer in, terwijl ze maar één keer bekeken hoeven te worden."
+      },
+      {
+        "vraag": "Waarom is de wachtrij rechts na 4 stappen leeg?",
+        "antwoord": "Elke knoop komt maar één keer in de rij en gaat er maar één keer uit. Er zijn 4 knopen, dus na 4 stappen is alles bekeken en is de rij leeg."
+      },
+      {
+        "vraag": "Haal in je hoofd de vriendschap tussen Noor en Daan weg, zodat er geen kring meer is. Stopt de linker doorloop dan wel?",
+        "antwoord": "Nee. Sam noemt Noor als buur, en Noor noemt Sam weer als buur, dus ze blijven elkaar de wachtrij in sturen. Zonder bezocht-lijst gaat dat altijd mis, ook zonder kring."
+      },
+      {
+        "vraag": "Wat is het gevaar van de linker manier in een echt netwerk met miljoenen mensen?",
+        "antwoord": "Het programma stopt nooit en de wachtrij wordt steeds langer, tot het geheugen vol is. Daarom controleer je altijd of een knoop al bezocht is."
+      }
+    ],
+    "kern": "Een graaf heeft kringen en kanten die twee kanten op werken. Zonder bezocht-lijst komt een doorloop steeds terug bij dezelfde knopen en stopt hij nooit."
   }
 ]

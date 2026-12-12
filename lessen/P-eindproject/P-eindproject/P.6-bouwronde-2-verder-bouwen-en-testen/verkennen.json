@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "component": "Eistest",
+    "dia": 4,
+    "slug": "acceptatiecriteria-en-tests",
+    "titel": "Acceptatiecriteria en tests",
+    "intro": "Hoe weet je dat een eis af is? Schrijf bij elke eis op wanneer hij goed werkt, met een concreet voorbeeld. Dat heet een acceptatiecriterium. Bij elk criterium hoort een test: een regel code die automatisch controleert of het klopt. Hier hoort bij de eis ‘het percentage aanwezige trainingen van een speler tonen’ een tabel met vier criteria. Klik op **Volgende** en kijk welke criteria al een test hebben en wat de tests uitrekenen.",
+    "begrippen": [
+      {
+        "term": "Acceptatiecriterium",
+        "uitleg": "Een voorbeeld waarmee je kunt controleren of een eis goed werkt, zoals: Mila met 8 van 10 trainingen toont 80%."
+      },
+      {
+        "term": "Test",
+        "uitleg": "Een regel code die een functie aanroept en controleert of de uitkomst klopt. `percentage(mila) == 80` is waar als Mila 80% krijgt. Een test is groen als de uitkomst klopt en rood als dat niet zo is."
+      },
+      {
+        "term": "ZeroDivisionError",
+        "uitleg": "De fout die Python geeft als je door nul deelt. Finn heeft nog geen trainingen gehad, dus het programma deelt door nul."
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Welke criteria hebben aan het begin al een test?",
+        "antwoord": "Het eerste en het tweede: Mila met 8 van 10 en Joep met 5 van 10. Voor Finn en Tess is er nog geen test."
+      },
+      {
+        "vraag": "Waarom is het goed dat Finn een eigen criterium heeft?",
+        "antwoord": "Finn heeft nog geen trainingen gehad. Zo'n bijzonder geval vergeet je snel. Het criterium dwingt je te bedenken wat het programma dan moet tonen."
+      },
+      {
+        "vraag": "Wat zie je bij de laatste stap, en wat betekent dat voor het programma?",
+        "antwoord": "Eén test is rood: de test voor Finn geeft een ZeroDivisionError. Het programma deelt door nul als er geen trainingen zijn en moet dat eerst afvangen."
+      },
+      {
+        "vraag": "Waarom is een rode test goed nieuws?",
+        "antwoord": "De fout is gevonden voordat een gebruiker hem tegenkwam. Zonder test voor Finn had niemand het geweten."
+      }
+    ],
+    "kern": "Schrijf bij elke eis voorbeelden op waaraan je ziet dat hij goed werkt, en maak daar tests van. Een rode test laat een fout zien voordat een gebruiker hem vindt."
+  }
+]

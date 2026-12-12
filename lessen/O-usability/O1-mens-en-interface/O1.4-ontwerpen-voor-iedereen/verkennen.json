@@ -155,5 +155,48 @@
       }
     ],
     "kern": "Controleer een scherm met drie vragen: wat als de kleur wegvalt, is de tekst donker genoeg (4,5 : 1) en is alles groot genoeg om te raken (24 pixels)."
+  },
+  {
+    "component": "Onthul",
+    "dia": 10,
+    "slug": "tijdelijke-en-situationele-beperkingen",
+    "titel": "Tijdelijke en situationele beperkingen",
+    "intro": "Iemand die een scherm of knop niet goed kan gebruiken, heeft niet altijd een blijvende beperking. Soms is het tijdelijk, en soms hangt het van de situatie af. Daarom hebben veel meer mensen baat bij een toegankelijk ontwerp dan je zou denken. De tabel hoort bij vier manieren waarop je een app gebruikt: zien, horen, bewegen en denken. Klik op **Volgende** om een rij tevoorschijn te halen en lees van links naar rechts: altijd, een tijdje, nu even.",
+    "begrippen": [
+      {
+        "term": "Beperking",
+        "uitleg": "Iets waardoor je een app of scherm moeilijker kunt gebruiken, zoals slecht zien of horen."
+      },
+      {
+        "term": "Toegankelijk",
+        "uitleg": "Een ontwerp is toegankelijk als zoveel mogelijk mensen het kunnen gebruiken, ook mensen met een beperking."
+      }
+    ],
+    "onderschriften": [
+      "Een tabel met vier rijen: zien, horen, bewegen en denken. In de kolommen staat hoe lang de beperking duurt: altijd, een tijdje of nu even.",
+      "Zien: iemand die blind is (altijd), iemand met oogdruppels (een tijdje) en iemand met zon op zijn scherm (nu even). Alle drie zien het scherm slecht.",
+      "Horen: iemand die doof is, iemand met een oorontsteking en iemand in een lawaaiige trein. Ondertitels helpen alle drie.",
+      "Bewegen: iemand met een verlamde arm, iemand met een arm in gips en iemand met een kind op haar arm. Alle drie gebruiken één hand.",
+      "Denken: iemand met dyslexie, iemand die weinig geslapen heeft en iemand die haast of stress heeft. Alle drie kunnen moeilijk veel tegelijk onthouden of lezen."
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Welke kolom herken je het meest uit je eigen week? Geef een voorbeeld.",
+        "antwoord": "De kolom Nu even. Bijvoorbeeld zon op je scherm, een lawaaiige trein, een kind op je arm of haast. Iedereen heeft dat weleens."
+      },
+      {
+        "vraag": "Welke ondersteuning voor horen helpt in alle drie de kolommen?",
+        "antwoord": "Ondertitels. Iemand die doof is leest mee, iemand met een oorontsteking ook, en in een lawaaiige trein hoor je niets en lees je ook mee."
+      },
+      {
+        "vraag": "Bedenk bij bewegen een ontwerp dat in alle drie de situaties helpt.",
+        "antwoord": "Grote knoppen die je met één hand kunt tikken. Dan lukt het ook als je een arm in gips hebt of een kind vasthoudt."
+      },
+      {
+        "vraag": "Waarom is een aanpassing voor een kleine groep vaak ook handig voor anderen?",
+        "antwoord": "Omdat iedereen weleens in zo'n situatie zit. Een aanpassing voor een blijvende beperking helpt dan ook mensen die er even last van hebben."
+      }
+    ],
+    "kern": "Een beperking kan blijvend, tijdelijk of alleen even zijn. Daarom helpt een ontwerp dat rekening houdt met de een, vaak ook alle anderen."
   }
 ]

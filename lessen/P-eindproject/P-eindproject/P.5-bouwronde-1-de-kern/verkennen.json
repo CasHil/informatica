@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "component": "DunneLijn",
+    "dia": 4,
+    "slug": "dunne-lijn-of-laag-voor-laag",
+    "titel": "Dunne lijn of laag voor laag",
+    "intro": "Een programma bestaat uit lagen: wat de gebruiker ziet, wat het programma uitrekent en waar de gegevens staan. Je kunt het bouwen laag voor laag, of eis voor eis door alle lagen heen. Die tweede manier heet een dunne lijn. Noor wil een programma dat bijhoudt wie er naar de training komt. Er zijn drie eisen en drie lagen, samen negen vakjes, en het team bouwt er per ronde drie. Klik op **Volgende** en kijk bij beide plannen wanneer Noor iets kan proberen.",
+    "begrippen": [
+      {
+        "term": "Laag",
+        "uitleg": "Een deel van het programma met één taak. **Scherm**: wat de gebruiker ziet en typt. **Logica**: het rekenwerk. **Gegevens**: waar de informatie wordt bewaard."
+      },
+      {
+        "term": "Dunne lijn",
+        "uitleg": "Eén eis die je meteen door alle lagen bouwt, zodat hij van het scherm tot de gegevens werkt. Zo kan een gebruiker er al iets mee."
+      },
+      {
+        "term": "Eisen M1, M2, M3",
+        "uitleg": "M1 is het percentage aanwezigheid van een speler tonen, M2 is de aanwezigheid van een training invoeren en M3 is een speler toevoegen."
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Voorspel: kan Noor na ronde 1 iets proberen bij plan A? En bij plan B? Controleer met **Volgende**.",
+        "antwoord": "Bij plan A niet: alleen de gegevens zijn klaar en er is geen scherm. Bij plan B wel: M1 werkt dan door alle lagen en Noor ziet het percentage van Mila."
+      },
+      {
+        "vraag": "In welke ronde kan Noor bij plan A voor het eerst reageren, en bij plan B?",
+        "antwoord": "Bij plan A in ronde 3, bij plan B al in ronde 1."
+      },
+      {
+        "vraag": "Wat gebeurt er bij plan A als na ronde 2 blijkt dat de gegevens anders moeten?",
+        "antwoord": "De laag Gegevens is al klaar en de laag Logica is al gebouwd, dus je moet beide aanpassen. Je merkt de fout pas laat, omdat nog niemand het programma kon proberen."
+      },
+      {
+        "vraag": "Wat is het voordeel van plan B, en wat kost het?",
+        "antwoord": "Er is al na één ronde iets wat werkt en waar je feedback op kunt krijgen. Het kost dat je in elke ronde in alle drie de lagen werkt."
+      }
+    ],
+    "kern": "Bouw liever een dunne lijn, een eis door alle lagen heen, dan laag voor laag. Dan werkt er al in de eerste ronde iets waar een gebruiker op kan reageren."
+  }
+]

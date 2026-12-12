@@ -68,5 +68,47 @@
       }
     ],
     "kern": "Eén rit voorspel je niet, veel ritten wel. Het gemiddelde en de verdeling van veel ritten zijn stabiel."
+  },
+  {
+    "component": "ZaadToeval",
+    "slug": "het-zaad-van-toeval",
+    "titel": "Het zaad van toeval",
+    "stappen": 4,
+    "intro": "Een computer kan niet echt dobbelen. Hij rekent getallen uit die willekeurig lijken, vanaf één startgetal: het **zaad** (in het Engels seed). Zelf een zaad kiezen heeft een groot voordeel: dan kun je dezelfde simulatie precies herhalen. Hier trekt elke rit vijf getallen voor vijf stoplichten, en een getal onder 1/3 is een rood licht. Klik op **Volgende** om drie ritten te zien: de eerste twee met hetzelfde zaad, de derde met een ander.",
+    "begrippen": [
+      {
+        "term": "Zaad (seed)",
+        "uitleg": "Het startgetal van een generator voor willekeurige getallen. Hetzelfde zaad geeft altijd dezelfde reeks getallen."
+      },
+      {
+        "term": "Simulatie",
+        "uitleg": "Een programma dat nabootst wat er in het echt zou kunnen gebeuren, zoals een rit langs stoplichten."
+      }
+    ],
+    "instellingen": {
+      "zaden": {
+        "label": "Zaden van rit 1, 2 en 3",
+        "uitleg": "Drie getallen. Probeer twee dezelfde of drie verschillende."
+      }
+    },
+    "opdrachten": [
+      {
+        "vraag": "Voorspel eerst: geeft rit 2 (zaad 7) dezelfde getallen als rit 1? Klik daarna door.",
+        "antwoord": "Ja: 0,012  0,062  0,977  0,699  0,521. Dus dezelfde rode lichten en dezelfde 2 minuten wachten: het zaad is hetzelfde."
+      },
+      {
+        "vraag": "Rit 3 heeft zaad 12. Hoeveel minuten wacht de eerste rit, en hoeveel de derde?",
+        "antwoord": "Rit 1 wacht 2 minuten (twee getallen onder 1/3), rit 3 wacht 3 minuten. Een ander zaad geeft een andere reeks."
+      },
+      {
+        "vraag": "Verander de derde waarde van de zaden in 7. Wat zie je?",
+        "antwoord": "Rit 3 is nu precies gelijk aan rit 1 en 2. Alleen het zaad bepaalt de getallen."
+      },
+      {
+        "vraag": "Waarom is het handig om zelf een zaad te kiezen als je een simulatie bouwt?",
+        "antwoord": "Dan krijg je bij elke keer draaien dezelfde uitkomst. Je kunt een fout dus terugvinden, en een ander kan je resultaat precies nakijken."
+      }
+    ],
+    "kern": "Een computer maakt willekeurige getallen uit een zaad. Zelfde zaad, dezelfde getallen; ander zaad, andere getallen."
   }
 ]

@@ -147,5 +147,45 @@
       "Zesde klacht: je kunt een datum typen die niet kan.",
       "Vraag 3, wat als ik iets fout doe: het formulier voorkomt de fout niet, dus je kunt iets typen wat niet klopt. Elke klacht staat nu in een kolom, twee per kolom."
     ]
+  },
+  {
+    "component": "Toegankelijkheid",
+    "slug": "toegankelijkheid",
+    "titel": "Toegankelijkheid",
+    "stappen": 0,
+    "intro": "Een ontwerp is toegankelijk als iedereen het kan gebruiken, ook mensen die kleuren anders zien, weinig contrast kunnen lezen of geen muis gebruiken. Hier zie je een klein treinscherm in een slecht en een goed ontwerp. Kies bij **Zo kijk je** hoe iemand naar het scherm kijkt, en wissel tussen **Slecht** en **Goed**. Bij **Alleen toetsenbord** druk je met de knop op Tab.",
+    "begrippen": [
+      {
+        "term": "Kleurenblind",
+        "uitleg": "Een andere manier van kleuren zien, waarbij sommige kleuren moeilijk uit elkaar te houden zijn. Bij roodblind en groenblind lijken rood en groen op elkaar. Ongeveer 1 op de 12 mannen en 1 op de 200 vrouwen heeft een vorm ervan. Het scherm gebruikt vaste kleurmatrices, een benadering van hoe het eruitziet."
+      },
+      {
+        "term": "Contrastverhouding",
+        "uitleg": "Hoe sterk tekst afsteekt tegen de achtergrond, van 1 : 1 (geen verschil) tot 21 : 1 (zwart op wit). Voor gewone tekst vragen de richtlijnen minstens 4,5 : 1."
+      },
+      {
+        "term": "Tab en focus",
+        "uitleg": "Met de Tab-toets springt het toetsenbord naar het volgende onderdeel dat je kunt bedienen. Dat onderdeel heet dan „in focus” en hoort een duidelijke rand te hebben."
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Kies **Slecht** en kijk als groenblind. Hoe zien het rode en groene bolletje eruit, en kun je zien welke trein vertraagd is?",
+        "antwoord": "Het groen wordt #897a48 en het rood #685926: twee bruingele tinten. Het verschil tussen de kleuren (de afstand tussen de RGB-waarden) is van 207 gegaan naar 58. Wie alleen op de kleur let, ziet bijna niet welke trein vertraagd is."
+      },
+      {
+        "vraag": "Kies nu **Goed** en kijk weer als groenblind. Wat is er veranderd en waarom helpt het?",
+        "antwoord": "Bij elke trein staat nu ook een woord en een symbool (✓ Op tijd, ▲ 12 minuten vertraagd). De informatie zit niet meer alleen in de kleur, dus het scherm werkt ook voor wie rood en groen niet uit elkaar houdt."
+      },
+      {
+        "vraag": "Kijk met **Weinig contrast** naar beide ontwerpen. Wat gebeurt er met het kleine lettertje?",
+        "antwoord": "Bij Slecht zakt de contrastverhouding van 2,0 : 1 naar 1,4 : 1: het lettertje verdwijnt bijna, en het was al te zwak (minimum 4,5 : 1). Bij Goed gaat het van 8,9 : 1 naar 2,6 : 1: je kunt het nog lezen, maar het valt onder de grens. Begin dus met veel contrast."
+      },
+      {
+        "vraag": "Kies **Alleen toetsenbord** en druk bij beide ontwerpen een paar keer op Tab. Wat is het probleem bij Slecht?",
+        "antwoord": "Er zijn maar 3 van de 4 onderdelen bereikbaar: „Annuleer” is niet met het toetsenbord te bedienen. En er staat geen rand om het onderdeel waar je bent, dus je weet niet waar je zit. Bij Goed kom je langs alle 4 en zie je steeds waar je bent."
+      }
+    ],
+    "kern": "Een toegankelijk ontwerp vertrouwt nooit op één zintuig of één manier van bedienen: kleur krijgt een woord of symbool, tekst krijgt genoeg contrast, en alles werkt met het toetsenbord en laat zien waar je bent."
   }
 ]

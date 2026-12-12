@@ -1,1 +1,132 @@
-[]
+[
+  {
+    "component": "Testrun",
+    "dia": 4,
+    "slug": "hardop-denken-bij-een-gebruikerstest",
+    "titel": "Hardop denken bij een gebruikerstest",
+    "intro": "Een maker ziet zijn eigen fouten niet meer, want hij weet hoe het programma werkt. Daarom laat je een echte gebruiker het programma proberen en vraag je haar hardop te zeggen wat ze denkt. De maker kijkt en zwijgt. Daan maakte met Yara het programma Kluslijst voor een gezin. Hij gebruikte het zelf tien keer en vindt het duidelijk. Nu probeert Ria, een moeder uit de doelgroep, het uit. Links zie je haar scherm, rechts wat ze zegt. Klik op **Volgende** en tel hoe vaak Ria vastloopt.",
+    "begrippen": [
+      {
+        "term": "Hardop denken",
+        "uitleg": "De tester zegt wat ze doet, zoekt en denkt, ook als dat onhandig klinkt. Zo hoor je waar het misgaat."
+      },
+      {
+        "term": "Doelgroep",
+        "uitleg": "De mensen voor wie het programma is gemaakt. Een test met iemand uit de doelgroep zegt meer dan een test met iemand die het programma al kent."
+      }
+    ],
+    "onderschriften": [
+      "Ria gaat Kluslijst testen. Daan, de maker, zit ernaast en zegt niets. Links staat haar scherm, rechts wat ze zegt.",
+      "Taak 1: de klus ‘was ophangen’ op donderdag zetten. Ria leest het menu en zoekt ‘toevoegen’.",
+      "Ze typt het hele woord. Het programma wil alleen de letter `t` en zegt ‘Onbekende keuze’. Dit is het eerste moment waarop ze vastloopt.",
+      "Het programma vraagt een dag als getal van 1 tot 7. Ria weet niet of maandag of zondag 1 is. Moment 2.",
+      "Ze kiest 4. In de lijst staat ook een 4 en geen dagnaam, dus ze moet hopen dat het donderdag is. Moment 3.",
+      "Taak 2: de klus afvinken. Het programma vraagt een nummer. Ria denkt dat dat de naam van de klus is.",
+      "Ze typt de naam en het programma crasht met een foutmelding. Ria denkt dat zij iets kapotmaakte. Moment 4.",
+      "Daan start het programma opnieuw en de lijst is leeg: de klus is niet bewaard. Moment 5.",
+      "Daan vraagt of ze het duidelijk vond.",
+      "Ria is beleefd en zegt dat het prima ging. Wat ze zegt, klopt niet met wat ze deed. Let dus op wat de tester doet.",
+      "De vijf momenten waarop Ria vastliep, op een rij. Daan verwachtte er nul."
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Voorspel voor de eerste stap hoeveel keer Ria gaat vastlopen. Klik daarna door en tel.",
+        "antwoord": "Vijf keer: de letter in plaats van het woord, de dag als getal, de dag die als getal in de lijst staat, de crash bij het nummer en de lijst die weg is."
+      },
+      {
+        "vraag": "Wat vond Ria zelf van het programma, en wat zagen we?",
+        "antwoord": "Ze zei dat het prima ging, maar ze liep vijf keer vast. Een tester zegt vaak beleefd dat het goed was. Kijk daarom vooral naar wat ze doet."
+      },
+      {
+        "vraag": "Waarom moet Daan zwijgen en niet uitleggen?",
+        "antwoord": "Wil hij uitleggen, dan hoor je niet meer waar Ria zelf vastloopt. Een echte gebruiker heeft ook geen maker naast zich die alles uitlegt."
+      },
+      {
+        "vraag": "Welk moment is volgens jou het ergst, en waarom?",
+        "antwoord": "Bijvoorbeeld het laatste: als de lijst na afsluiten leeg is, ben je al het werk kwijt. Dat is erger dan een onduidelijke tekst."
+      }
+    ],
+    "kern": "Laat iemand uit de doelgroep het programma proberen en hardop denken, terwijl de maker zwijgt. Zo vind je problemen die de maker zelf niet meer ziet."
+  },
+  {
+    "component": "Notitie",
+    "dia": 9,
+    "slug": "van-notitie-naar-probleem",
+    "titel": "Van notitie naar probleem",
+    "intro": "Tijdens een gebruikerstest schrijft de notulist op wat hij ziet en hoort. Dat is een waarneming en nog geen probleem. Om er iets mee te kunnen, werk je de waarneming uit tot een probleem met vaste delen. Hier zie je één notitie van een test van Kluslijst, een programma voor klussen per dag. Klik op **Volgende** en zie hoe elke vraag een stuk van het probleem opbouwt.",
+    "begrippen": [
+      {
+        "term": "Waarneming",
+        "uitleg": "Wat je zag of hoorde, zonder oordeel. ‘Ria aarzelt tien seconden’ is een waarneming, ‘Ria is niet handig’ een oordeel."
+      },
+      {
+        "term": "Vuistregel",
+        "uitleg": "Een algemene regel voor een goed ontwerp. Regel 2 is: spreek de taal van de gebruiker, dus gebruik geen getal als de gebruiker een dagnaam verwacht."
+      },
+      {
+        "term": "Ernst",
+        "uitleg": "Een cijfer van 1 tot 4 voor hoe erg een probleem is, waarbij 4 het ergst is. Je bepaalt het met drie vragen: hoe vaak komt het voor, hoe erg is het, en kan de gebruiker het omzeilen?"
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Welke drie delen heeft het probleem, voordat de vuistregel erbij komt?",
+        "antwoord": "Wat deed de gebruiker, wat verwachtte ze en wat gebeurde er. Hier: ze wachtte tien seconden en typte 4, ze verwachtte een dag in woorden, en het programma vroeg een getal zonder te zeggen welke dag 1 is."
+      },
+      {
+        "vraag": "Waarom staat ‘Ria is niet handig’ er niet?",
+        "antwoord": "Dat is een oordeel over Ria. Het probleem zit in het programma en niet in de gebruiker."
+      },
+      {
+        "vraag": "Waarom krijgt het probleem ernst 2 en geen 4?",
+        "antwoord": "Het komt elke keer voor dat iemand een klus toevoegt, maar het veroorzaakt weinig schade en je kunt het niet goed controleren. Het programma stopt er niet door."
+      },
+      {
+        "vraag": "Wat is een goede verbetering, en waarom?",
+        "antwoord": "Vraag naar ma, di, wo, do, vr, za of zo en toon de naam in de lijst. De gebruiker hoeft dan niet te raden welke dag 1 is."
+      }
+    ],
+    "kern": "Een notitie is een waarneming. Je maakt er een probleem van door op te schrijven wat de gebruiker deed, verwachtte en zag gebeuren, en door een vuistregel en een ernst erbij te zetten."
+  },
+  {
+    "component": "Sorteer",
+    "dia": 15,
+    "slug": "problemen-kiezen-binnen-de-tijd",
+    "titel": "Problemen kiezen binnen de tijd",
+    "intro": "Na een gebruikerstest heb je meer problemen dan tijd. Dan kies je: eerst de ergste, en daarna wat nog in de beschikbare tijd past. Wat je niet oplost, schrijf je op als bekend gebrek, zodat het niet vergeten wordt. Je ziet vijf problemen uit een test met drie testers. Elk probleem heeft een ernst van 1 tot 4 en een aantal minuten om het te herstellen. De groep heeft 25 minuten. Klik op **Volgende** en kijk hoe de volgorde en de keuze ontstaan.",
+    "begrippen": [
+      {
+        "term": "Ernst",
+        "uitleg": "Een cijfer van 1 tot 4 voor hoe erg een probleem is. 4 is het ergst."
+      },
+      {
+        "term": "Bekend gebrek",
+        "uitleg": "Een fout die je niet meer oplost maar wel opschrijft, zodat gebruikers en makers ervan weten."
+      }
+    ],
+    "onderschriften": [
+      "Vijf problemen in de volgorde waarin ze zijn gevonden. Per probleem: hoeveel van de drie testers het zagen, de ernst en de minuten om het te herstellen. De groep heeft 25 minuten.",
+      "Gesorteerd: eerst op ernst, bij gelijke ernst op het aantal testers. E (ernst 3, drie testers) staat bovenaan, dan D (ernst 3, één tester). D staat boven B, ook al zag maar één tester D: één tester kan veel verliezen.",
+      "Van boven af opgeteld: E kost 15 minuten, D 5 en B 5, samen 25. Die drie lost de groep op. A en C passen niet meer en komen als bekend gebrek op de lijst."
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Probleem X: drie testers, ernst 1. Probleem Y: één tester, ernst 3. Welk los je eerst op?",
+        "antwoord": "Y. Een ernstig probleem gaat voor, ook als maar één tester het zag. Het aantal testers telt pas bij gelijke ernst."
+      },
+      {
+        "vraag": "Waarom staat E boven D, terwijl beide ernst 3 hebben?",
+        "antwoord": "Bij gelijke ernst telt het aantal testers. E zagen drie testers en D één, dus E staat eerst."
+      },
+      {
+        "vraag": "De groep heeft maar 15 minuten in plaats van 25. Welke problemen lost ze op?",
+        "antwoord": "Alleen E, want dat kost 15 minuten. D, B, A en C worden bekende gebreken."
+      },
+      {
+        "vraag": "Wat gebeurt er met een probleem dat niet past, en waarom schrijf je het op?",
+        "antwoord": "Het komt als bekend gebrek op de lijst. Dan weten gebruikers en de volgende maker ervan en gaat het niet verloren."
+      }
+    ],
+    "kern": "Los eerst de ernstigste problemen op en kijk dan wat er in de tijd past. De rest schrijf je op als bekend gebrek."
+  }
+]

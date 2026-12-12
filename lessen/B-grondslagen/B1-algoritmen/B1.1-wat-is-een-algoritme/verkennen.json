@@ -6,19 +6,89 @@
     "titel": "Wisselgeld als algoritme",
     "intro": "Een algoritme is een stappenplan dat zo precies is dat je het kunt uitvoeren zonder na te denken. Het werkt voor elke invoer en het stopt altijd. Een kassa die wisselgeld teruggeeft is een goed voorbeeld. Links staat het stappenplan, rechts zie je hoeveel er nog terug moet, de munten in de la en de munten die al gegeven zijn. De gekleurde regel is de stap die nu wordt uitgevoerd. Ga met **Volgende** door het plan en lees onder de la wat er gebeurt.",
     "begrippen": [
-      { "term": "Algoritme", "uitleg": "Een stappenplan met precieze stappen, dat voor elke invoer werkt en altijd stopt. Een computer kan het uitvoeren zonder het te snappen." },
-      { "term": "Invoer en uitvoer", "uitleg": "De invoer is wat het stappenplan krijgt, hier het bedrag dat terug moet. De uitvoer is wat eruit komt, hier de munten die je geeft." }
+      {
+        "term": "Algoritme",
+        "uitleg": "Een stappenplan met precieze stappen, dat voor elke invoer werkt en altijd stopt. Een computer kan het uitvoeren zonder het te snappen."
+      },
+      {
+        "term": "Invoer en uitvoer",
+        "uitleg": "De invoer is wat het stappenplan krijgt, hier het bedrag dat terug moet. De uitvoer is wat eruit komt, hier de munten die je geeft."
+      }
     ],
     "stappenMax": 13,
     "instellingen": {
-      "bedrag": { "label": "Het bedrag dat terug moet (in cent)", "uitleg": "Vul een getal tussen 1 en 295 in. Een veelvoud van 5 loopt mooi uit.", "min": 1, "max": 295, "stap": 1 }
+      "bedrag": {
+        "label": "Het bedrag dat terug moet (in cent)",
+        "uitleg": "Vul een getal tussen 1 en 295 in. Een veelvoud van 5 loopt mooi uit.",
+        "min": 1,
+        "max": 295,
+        "stap": 1
+      }
     },
     "opdrachten": [
-      { "vraag": "Loop het voorbeeld van 140 cent door. Welke munten krijg je, en welke munten worden bekeken maar niet gegeven?", "antwoord": "Je krijgt 1 euro, 20 cent en nog eens 20 cent. De munten van 2 euro, 50 cent en een tweede keer 1 euro worden bekeken maar passen niet. Het kost 8 stappen." },
-      { "vraag": "Voorspel eerst met welke munten je **85** cent terugkrijgt. Zet het bedrag daarna op 85 en klik het na.", "antwoord": "50, 20, 10 en 5 cent: vier munten. Het plan kijkt steeds opnieuw naar dezelfde munt zolang die past, en gaat pas naar de volgende munt als hij niet meer past." },
-      { "vraag": "Zet het bedrag op **200**. Hoeveel stappen kost het, en waarom zo weinig?", "antwoord": "Maar 3 stappen. De eerste munt, 2 euro, past meteen en daarna hoeft er niets meer terug. Het plan stopt dus zodra het bedrag 0 is." },
-      { "vraag": "Zet het bedrag op **7**. Wat gebeurt er aan het eind?", "antwoord": "Er wordt één munt van 5 cent gegeven en daarna staat er dat er nog 2 terug moet, maar dat er geen munt meer over is. Het plan stopt wel, maar het geeft niet het goede bedrag terug. Met alleen munten van 5 cent en meer kan 7 cent niet." }
+      {
+        "vraag": "Loop het voorbeeld van 140 cent door. Welke munten krijg je, en welke munten worden bekeken maar niet gegeven?",
+        "antwoord": "Je krijgt 1 euro, 20 cent en nog eens 20 cent. De munten van 2 euro, 50 cent en een tweede keer 1 euro worden bekeken maar passen niet. Het kost 8 stappen."
+      },
+      {
+        "vraag": "Voorspel eerst met welke munten je **85** cent terugkrijgt. Zet het bedrag daarna op 85 en klik het na.",
+        "antwoord": "50, 20, 10 en 5 cent: vier munten. Het plan kijkt steeds opnieuw naar dezelfde munt zolang die past, en gaat pas naar de volgende munt als hij niet meer past."
+      },
+      {
+        "vraag": "Zet het bedrag op **200**. Hoeveel stappen kost het, en waarom zo weinig?",
+        "antwoord": "Maar 3 stappen. De eerste munt, 2 euro, past meteen en daarna hoeft er niets meer terug. Het plan stopt dus zodra het bedrag 0 is."
+      },
+      {
+        "vraag": "Zet het bedrag op **7**. Wat gebeurt er aan het eind?",
+        "antwoord": "Er wordt één munt van 5 cent gegeven en daarna staat er dat er nog 2 terug moet, maar dat er geen munt meer over is. Het plan stopt wel, maar het geeft niet het goede bedrag terug. Met alleen munten van 5 cent en meer kan 7 cent niet."
+      }
     ],
     "kern": "Een algoritme is een stappenplan met precieze stappen dat voor elk bedrag werkt en altijd stopt. Je kunt het uitvoeren zonder na te denken: kijk naar de munt in je hand, geef hem als hij past, en ga anders naar de volgende."
+  },
+  {
+    "component": "GulzigFalen",
+    "slug": "gulzige-algoritmen",
+    "titel": "Gulzige algoritmen",
+    "intro": "Een gulzig algoritme maakt bij elke stap de keuze die op dat moment het beste lijkt, zonder vooruit te kijken. Dat werkt vaak snel en goed, maar niet altijd. Een kassa die wisselgeld teruggeeft, is een voorbeeld: pak steeds de grootste munt die nog past. Links zie je de gulzige kassa aan het werk, rechts verschijnt daarna de beste oplossing. Ga met **Volgende** door de stappen en tel de munten.",
+    "begrippen": [
+      {
+        "term": "Gulzig algoritme",
+        "uitleg": "Een stappenplan dat steeds de keuze doet die nu het meeste oplevert en daar nooit meer op terugkomt."
+      },
+      {
+        "term": "Beste oplossing",
+        "uitleg": "Hier: het wisselgeld met zo min mogelijk munten. Je vindt het door alle mogelijkheden te vergelijken."
+      }
+    ],
+    "stappen": 5,
+    "stappenMax": 7,
+    "instellingen": {
+      "bedrag": {
+        "label": "Het bedrag dat terug moet",
+        "uitleg": "Kies een bedrag van 1 tot en met 15. De munten blijven 1, 3 en 4.",
+        "min": 1,
+        "max": 15,
+        "stap": 1
+      }
+    },
+    "opdrachten": [
+      {
+        "vraag": "Het bedrag is 6. Voorspel eerst wat gulzig geeft en wat de beste oplossing is. Klik het daarna na.",
+        "antwoord": "Gulzig pakt eerst 4, dan 1 en nog een 1: drie munten. De beste oplossing is 3 + 3: twee munten. Gulzig pakte de 4 omdat dat nu het meeste lijkt op te leveren, maar daarna bleef er 2 over en dat past alleen met twee munten van 1."
+      },
+      {
+        "vraag": "Zet het bedrag op 8. Doet gulzig het hier ook verkeerd?",
+        "antwoord": "Nee. Gulzig geeft 4 + 4 en dat zijn twee munten, evenveel als de beste oplossing. Een gulzig algoritme kan dus wel eens goed gaan, maar je weet niet vooraf wanneer."
+      },
+      {
+        "vraag": "Probeer alle bedragen van 1 tot en met 15. Bij welke gaat gulzig fout?",
+        "antwoord": "Bij 6, 10 en 14. Bij 6, 10 en 14 geeft gulzig 3, 4 en 5 munten, terwijl 2, 3 en 4 genoeg zijn (3 + 3, 4 + 3 + 3 en 4 + 4 + 3 + 3)."
+      },
+      {
+        "vraag": "Waarom helpt het niet om het algoritme nóg slimmer te maken met dezelfde regel (pak de grootste munt)?",
+        "antwoord": "De regel kijkt alleen naar wat er nu het best uitkomt en niet naar wat het later kost. Om zeker de beste oplossing te vinden, moet je ook de keuzes vergelijken die er nu minder goed uitzien."
+      }
+    ],
+    "kern": "Een gulzig algoritme kiest steeds wat nu het beste lijkt. Dat is snel, maar het geeft niet altijd de beste oplossing."
   }
 ]

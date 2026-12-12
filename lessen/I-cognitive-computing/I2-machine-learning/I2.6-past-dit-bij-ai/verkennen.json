@@ -39,5 +39,41 @@
       }
     ],
     "kern": "Een model leert van besluiten uit het verleden, ook als daar een vooroordeel in zat. Kijk dus altijd naar welke kolommen in de gegevens echt een verschil maken."
+  },
+  {
+    "component": "Keuzerij",
+    "dia": 4,
+    "slug": "regels-voorbeelden-of-een-mens",
+    "titel": "Regels, voorbeelden of een mens",
+    "intro": "Een probleem kun je op drie manieren laten oplossen. Met **regels**: je schrijft de formule of stappen op en de computer volgt ze. Met **voorbeelden**: de computer leert van veel voorbeelden, dat heet machine learning. Of een **mens** beslist, bijvoorbeeld als een fout grote gevolgen heeft. Je ziet zes problemen. Kies bij elk probleem eerst zelf wat past en klik dan op **Volgende** om het antwoord en de reden te zien.",
+    "begrippen": [
+      {
+        "term": "Machine learning",
+        "uitleg": "Een computer die zelf leert van veel voorbeelden, in plaats van dat iemand de regels opschrijft."
+      },
+      {
+        "term": "Regel",
+        "uitleg": "Een vaste stap of formule die je kunt opschrijven, zoals btw uitrekenen: bedrag keer het percentage."
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Waarom kies je bij ‘Het geld van een betaling overmaken’ voor regels en niet voor voorbeelden?",
+        "antwoord": "Een fout mag niet. Regels geven altijd dezelfde uitkomst. Van voorbeelden leren geeft soms een fout."
+      },
+      {
+        "vraag": "Waarom is ‘Spam uit je mail halen’ iets voor voorbeelden?",
+        "antwoord": "Je kunt niet precies opschrijven wat spam is, maar er zijn veel voorbeelden. Een foutje, zoals een mailtje dat per ongeluk in de spam komt, is niet erg."
+      },
+      {
+        "vraag": "Waarom beslist bij ‘Kiezen wie een studieplek krijgt’ een mens?",
+        "antwoord": "Een verkeerde keuze heeft grote gevolgen voor mensen. Dan wil je dat iemand de keuze maakt en kan uitleggen."
+      },
+      {
+        "vraag": "Welke twee vragen helpen je kiezen?",
+        "antwoord": "Kun je de regel opschrijven? En wat kost een fout? Is de regel bekend, dan kies je regels. Is er geen regel maar zijn er voorbeelden en is een fout niet erg, dan voorbeelden. Zijn de gevolgen groot, dan een mens."
+      }
+    ],
+    "kern": "Kies regels als je de regel kunt opschrijven, voorbeelden als dat niet kan en een fout niet erg is, en laat een mens beslissen als de gevolgen groot zijn."
   }
 ]

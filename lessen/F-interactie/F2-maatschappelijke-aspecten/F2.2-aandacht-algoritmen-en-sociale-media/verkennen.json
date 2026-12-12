@@ -42,5 +42,41 @@
         "uitleg": "Hoe lang je naar een bericht kijkt voordat je verder scrolt, in seconden."
       }
     ]
+  },
+  {
+    "component": "Filterbubbel",
+    "slug": "filterbubbel",
+    "titel": "Filterbubbel",
+    "stappen": 4,
+    "intro": "Een sociaal medium kiest welke berichten jij ziet, en doet dat op wat je eerder aanklikte. Daardoor zie je steeds meer van hetzelfde en steeds minder van de rest: een filterbubbel. Hier zie je de feed van een kijker in vier rondes: acht berichten uit zes onderwerpen. De kijker klikt alleen op games en één muziekbericht (de omrande berichten). Klik op **Volgende** en kijk wat er met de variatie gebeurt.",
+    "begrippen": [
+      {
+        "term": "Algoritme van een feed",
+        "uitleg": "Een stel rekenregels dat kiest welke berichten je ziet en in welke volgorde. Hier telt het elke klik als punten voor dat onderwerp en geeft het plekken naar verhouding van de punten."
+      },
+      {
+        "term": "Filterbubbel",
+        "uitleg": "De kring van onderwerpen en meningen die je te zien krijgt omdat het algoritme steeds meer geeft van wat je al aanklikte."
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Hoeveel verschillende onderwerpen zie je in ronde 0, en hoeveel in ronde 4?",
+        "antwoord": "In ronde 0 zijn het alle 6 onderwerpen, in ronde 4 nog maar 2: 6 gamesberichten en 2 muziekberichten."
+      },
+      {
+        "vraag": "De kijker koos nooit om minder voetbal, koken, nieuws of dieren te zien. Waarom verdwijnen ze toch?",
+        "antwoord": "Het algoritme geeft plekken naar punten. Wat niemand aanklikt, krijgt geen punten, dus zijn plek gaat naar wat wel geklikt wordt. Na ronde 3 heeft games 22 punten en voetbal nog 1. De kijker hoeft niets te weigeren: niet klikken is genoeg."
+      },
+      {
+        "vraag": "Wie bepaalt hier hoeveel gamesberichten er in de feed staan: de kijker of het algoritme?",
+        "antwoord": "Het algoritme. De kijker kiest alleen welke berichten hij aanklikt, het algoritme maakt daar steeds meer plekken van. Dat verschil tussen jouw keuze en wat het systeem ervan maakt is waarom een filterbubbel moeilijk te merken is."
+      },
+      {
+        "vraag": "Wat zou de kijker moeten doen om uit de bubbel te komen?",
+        "antwoord": "Bewust op andere onderwerpen klikken, of er zelf naar zoeken. Eén klik helpt weinig: een nieuw onderwerp krijgt maar 1,5 punt per klik, terwijl games er na drie rondes al 22 heeft."
+      }
+    ],
+    "kern": "Een algoritme dat geeft wat je aanklikt, laat de variatie zonder dat jij het kiest steeds kleiner worden. Je ziet niet wat je mist, daarom merk je een filterbubbel zelf zo moeilijk."
   }
 ]

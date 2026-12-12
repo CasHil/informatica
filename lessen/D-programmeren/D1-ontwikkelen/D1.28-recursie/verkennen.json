@@ -96,5 +96,58 @@
       }
     ],
     "kern": "Elke aanroep van een functie krijgt een eigen kader met eigen vakjes, ook als de functie zichzelf aanroept. De kaders liggen op elkaar en verdwijnen van boven naar beneden, waarbij elk kader zijn antwoord doorgeeft aan het kader eronder."
+  },
+  {
+    "component": "OneindigeRecursie",
+    "slug": "oneindige-recursie",
+    "titel": "Oneindige recursie",
+    "stappen": 8,
+    "props": {
+      "basisgeval": "nee"
+    },
+    "intro": "Een functie die zichzelf aanroept, heet recursief. Elke aanroep krijgt een eigen kader met eigen variabelen, en de kaders stapelen zich op. Zonder een makkelijk geval dat de keten stopt, komt er nooit een einde aan. Links staat de code, rechts de stapel van kaders. Klik op **Volgende** en kijk wat er gebeurt als de stapel steeds hoger wordt. Zet daarna bij 'Probeer zelf' een makkelijk geval in de functie.",
+    "begrippen": [
+      {
+        "term": "Kader",
+        "uitleg": "Het tijdelijke geheugen van één aanroep van een functie, met zijn eigen variabelen. Het verdwijnt als die aanroep klaar is."
+      },
+      {
+        "term": "Stapel",
+        "uitleg": "De kaders van alle aanroepen die nog niet klaar zijn, op elkaar gelegd. De nieuwste ligt bovenaan."
+      },
+      {
+        "term": "Makkelijk geval",
+        "uitleg": "De situatie waarin de functie zichzelf niet meer aanroept en meteen klaar is, zoals `n == 0` bij het aftellen."
+      }
+    ],
+    "instellingen": {
+      "basisgeval": {
+        "label": "Staat er een makkelijk geval in?",
+        "uitleg": "Bij ja stopt de functie zodra n gelijk is aan 0.",
+        "opties": [
+          "nee",
+          "ja"
+        ]
+      }
+    },
+    "opdrachten": [
+      {
+        "vraag": "Voorspel wat er gebeurt als `aftellen(3)` nooit stopt. Ga dan naar de laatste stap.",
+        "antwoord": "Python stopt het programma met een RecursionError. Er zijn dan ongeveer 1000 kaders opgestapeld en de getallen zijn allang negatief."
+      },
+      {
+        "vraag": "Hoeveel kaders liggen er na stap 4, en wat is `n` in het bovenste kader?",
+        "antwoord": "Vier kaders, met n is 3, 2, 1 en 0. Bovenaan ligt n is 0. Zonder makkelijk geval gaat de keten daarna gewoon door naar -1."
+      },
+      {
+        "vraag": "Zet 'Staat er een makkelijk geval in?' op ja. Bij welk kader stopt de keten, en wat gebeurt er daarna?",
+        "antwoord": "Bij n is 0: dan is `n == 0` waar en volgt `return`, zonder nieuwe aanroep. Daarna verdwijnen de kaders van boven naar beneden en is de stapel leeg. De uitvoer is 3, 2 en 1."
+      },
+      {
+        "vraag": "Waarom stopt Python het programma bij een RecursionError, in plaats van door te gaan?",
+        "antwoord": "Elk kader kost geheugen. Een recursie die nooit stopt zou het geheugen vol maken, dus Python zet een grens van standaard 1000 kaders."
+      }
+    ],
+    "kern": "Een recursieve functie heeft een makkelijk geval nodig waarin hij zichzelf niet meer aanroept. Zonder dat groeit de stapel van kaders tot Python stopt met een RecursionError."
   }
 ]

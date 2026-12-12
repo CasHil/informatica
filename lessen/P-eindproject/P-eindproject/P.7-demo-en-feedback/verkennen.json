@@ -1,1 +1,47 @@
-[]
+[
+  {
+    "component": "Prioriteer",
+    "dia": 14,
+    "slug": "opmerkingen-prioriteren",
+    "titel": "Opmerkingen prioriteren",
+    "intro": "Na een demo heb je meer opmerkingen dan tijd. Je kiest welke je als eerste oplost met twee vragen: hoeveel last heeft de gebruiker ervan, en hoeveel werk is het om het te herstellen? Dewi (verzonnen) heeft een klein programma uitgeprobeerd waarmee je producten bijhoudt. Zij gaf zes opmerkingen. Je ziet een bord met vier vakken, en per klik komt er één opmerking op te staan. Voorspel eerst in welk vak hij komt.",
+    "begrippen": [
+      {
+        "term": "Last",
+        "uitleg": "Hoe erg de gebruiker de opmerking vindt. Veel last betekent bijvoorbeeld dat ze haar taak niet kon doen zonder hulp."
+      },
+      {
+        "term": "Werk",
+        "uitleg": "Hoeveel tijd het kost om het te herstellen. Een tekst veranderen is weinig werk. Een zoekfunctie bouwen is veel werk."
+      }
+    ],
+    "onderschriften": [
+      "Een leeg bord. Omhoog staat de last voor Dewi, naar rechts het werk voor het team. Zo ontstaan vier vakken: **Doen**, **Plannen**, **Als er tijd is** en **Laten**.",
+      "‘Melk met hoofdletter is onbekend’: Dewi kon haar taak niet doen zonder hulp, dus veel last. Het herstel is klein. Dit hoort bij **Doen**.",
+      "‘3 pakken laat het programma stoppen’: ook veel last, want het programma stopt, en weinig werk. **Doen**.",
+      "‘Menu zegt levering, niet gekocht’: het verwart haar en het herstel is bijna niets, want je past een tekst aan. Ook **Doen**.",
+      "‘Zoekfunctie voor 80 producten’: Dewi zou er blij mee zijn, maar het kost veel werk. Dit komt in **Plannen**. Vraag je af of het echt nodig is, of dat het kleiner kan.",
+      "‘Menu in kleur’: weinig last en weinig werk. Leuk, maar niet nu. **Als er tijd is**.",
+      "‘Bestellijst automatisch mailen’: weinig last en veel werk. Dit **laat** je liggen. Laten is een keuze en geen mislukking."
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Welke twee opmerkingen laat je het eerst oplossen, en waarom?",
+        "antwoord": "‘Melk met hoofdletter is onbekend’ en ‘3 pakken laat het programma stoppen’. Beide geven veel last voor Dewi en vragen weinig werk."
+      },
+      {
+        "vraag": "Een opmerking geeft veel last maar vraagt veel werk. Moet je hem dan laten liggen?",
+        "antwoord": "Nee. Hij komt in Plannen, dus je doet hem later of je maakt hem kleiner. Wat de hoofdtaak van de gebruiker blokkeert, pak je altijd aan, ook als het veel werk is."
+      },
+      {
+        "vraag": "Een knop heet q en Dewi zocht even, maar vond hem zonder hulp. Het veranderen van de tekst kost twee minuten. In welk vak hoort dit?",
+        "antwoord": "Als er tijd is. Er is weinig last, want ze vond de knop, en weinig werk."
+      },
+      {
+        "vraag": "Wat is het verschil tussen Laten en Als er tijd is?",
+        "antwoord": "Bij Als er tijd is kost het weinig werk, dus je doet het zodra er ruimte is. Bij Laten kost het veel werk en levert het weinig op, dus je kiest er bewust voor om het niet te doen."
+      }
+    ],
+    "kern": "Zet elke opmerking op twee vragen: hoeveel last heeft de gebruiker ervan en hoeveel werk is het? Veel last en weinig werk doe je meteen, weinig last en veel werk laat je liggen."
+  }
+]

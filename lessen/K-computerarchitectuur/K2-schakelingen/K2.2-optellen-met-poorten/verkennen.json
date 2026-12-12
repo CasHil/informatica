@@ -263,5 +263,41 @@
         "uitleg": "Een dikke, donkere draad voert een 1. Een dunne, lichtgroene draad voert een 0. Een poort die een 1 uitgeeft kleurt donker."
       }
     ]
+  },
+  {
+    "component": "XorPoort",
+    "slug": "xor-poort",
+    "titel": "De XOR-poort",
+    "stappen": 7,
+    "intro": "XOR is een poort die 1 geeft als twee bits verschillen. Hij lijkt op OR, maar geeft bij 1 en 1 niet een 1 maar een 0. Bovenaan staan de tabellen van OR en XOR naast elkaar. Daaronder zie je dat je XOR ook kunt bouwen met drie soorten poorten: OR, AND en NOT. Klik op **Volgende** om eerst het verschil te zien en daarna de vier standen door de schakeling te laten lopen.",
+    "begrippen": [
+      {
+        "term": "Poort",
+        "uitleg": "Een klein onderdeel van een chip dat uit twee bits een nieuwe bit maakt. AND geeft 1 als beide bits 1 zijn, OR geeft 1 als minstens één bit 1 is, en NOT draait een bit om."
+      },
+      {
+        "term": "Waarheidstabel",
+        "uitleg": "Een tabel met voor elke stand van de ingangen de uitkomst van een poort."
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "In welke rij verschillen OR en XOR? Wat zijn A en B daar?",
+        "antwoord": "In de laatste rij, bij A = 1 en B = 1. OR geeft 1, XOR geeft 0. In de andere drie rijen zijn ze gelijk."
+      },
+      {
+        "vraag": "Klik tot de schakeling 0 + 1 doorrekent. Wat geven de OR en de AND?",
+        "antwoord": "De OR geeft 1 en de AND geeft 0. De NOT maakt van die 0 een 1, dus de laatste AND krijgt twee keer een 1 en geeft 1."
+      },
+      {
+        "vraag": "Bij A = 1 en B = 1 geeft de OR een 1. Waarom is de uitkomst toch 0?",
+        "antwoord": "De eerste AND geeft ook 1 en de NOT daarachter maakt er 0 van. De laatste AND krijgt dan 1 en 0, en geeft 0."
+      },
+      {
+        "vraag": "Wat doet XOR als je twee dezelfde bits invoert?",
+        "antwoord": "Altijd 0: bij 0 en 0 en bij 1 en 1. XOR geeft alleen een 1 als de bits verschillen."
+      }
+    ],
+    "kern": "XOR geeft 1 als de twee bits verschillen. Je kunt hem bouwen als (A OR B) AND NOT (A AND B): minstens één 1, maar niet allebei."
   }
 ]

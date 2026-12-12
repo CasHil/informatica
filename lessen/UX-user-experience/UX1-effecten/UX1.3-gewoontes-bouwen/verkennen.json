@@ -129,5 +129,55 @@
       }
     ],
     "kern": "Een variabele beloning en een investering die je niet wilt kwijtraken maken een haak sterk. Dat kan nuttig zijn, maar ook moeilijk om te stoppen."
+  },
+  {
+    "component": "Haak",
+    "dia": 12,
+    "slug": "de-haak-van-een-hardloop-app",
+    "titel": "De haak van een hardloop-app",
+    "intro": "Veel apps willen dat je ze steeds weer gebruikt. Ze bouwen daarvoor een haak: een lus van vier delen die een gewoonte vormt. Looptijd (verzonnen) is een app voor hardlopers. Dit is een gewoonte die de gebruiker zelf wil. De eerste twee delen staan er al. Raad eerst wat er bij een beloning en een investering hoort, en klik dan op **Volgende**.",
+    "begrippen": [
+      {
+        "term": "Prikkel",
+        "uitleg": "Wat je aanzet om iets te doen, zoals een melding."
+      },
+      {
+        "term": "Actie",
+        "uitleg": "Wat je dan doet. Hoe kleiner en makkelijker, hoe sneller je het doet."
+      },
+      {
+        "term": "Beloning",
+        "uitleg": "Wat je terugkrijgt voor je actie en wat het prettig maakt."
+      },
+      {
+        "term": "Investering",
+        "uitleg": "Iets wat je in de app stopt of bewaart, zoals je records. Dat maakt weggaan moeilijker."
+      }
+    ],
+    "onderschriften": [
+      "De eerste twee delen staan er al. **Prikkel**: op je gewone looptijd komt een melding. **Actie**: je trekt je schoenen aan en start. Wat is de beloning, en wat is de investering?",
+      "**Beloning**: je krijgt een kaart met je route en soms een verrassende badge. Het geeft je iets terug voor het rennen.",
+      "**Investering**: je bewaart al je routes en records. Hoe langer je loopt, hoe meer je hebt opgebouwd.",
+      "De lus sluit: je records zijn van jou, dus hier loop je weer. De investering maakt de volgende prikkel sterker."
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Welk deel van de haak is de kaart met je route en de badge?",
+        "antwoord": "De beloning. Je krijgt het nadat je gerend hebt, en het is voor een deel verrassend."
+      },
+      {
+        "vraag": "Wat is het verschil tussen een beloning en een investering?",
+        "antwoord": "Een beloning krijg je en gebruik je. Een investering stop je erin en blijft in de app, zoals je records."
+      },
+      {
+        "vraag": "Waarom helpt de investering om de gewoonte vast te houden?",
+        "antwoord": "Je records zijn van jou en staan in de app. Weggaan betekent dat je ze kwijt bent, dus je loopt hier weer."
+      },
+      {
+        "vraag": "Verzin een tweede beloning of investering voor Looptijd.",
+        "antwoord": "Bijvoorbeeld een beloning: een taartdiagram van je week. Of een investering: een lijst van je favoriete routes."
+      }
+    ],
+    "kern": "Een haak bestaat uit prikkel, actie, beloning en investering. Bij een gewoonte die je zelf wilt, bewaar je je voortgang en loop je daarom weer."
   }
 ]

@@ -34,5 +34,47 @@
       }
     ],
     "kern": "Een sterke onderbouwing heeft een model, een test en een aanpassing. Elke laag kan de lezer nakijken, een mening niet."
+  },
+  {
+    "component": "Onderbouwing",
+    "dia": 6,
+    "slug": "onderbouwing-in-vier-delen",
+    "titel": "Onderbouwing in vier delen",
+    "intro": "Als je een ontwerpkeuze uitlegt, moet de lezer kunnen nakijken waarom hij goed is. Een korte onderbouwing heeft vier delen: de keuze, het model in je eigen woorden, de verwachting met de uitslag van de test, en wat dat betekent voor je ontwerp. Het voorbeeld is een app om een studieplek te reserveren. Klik op **Volgende** en lees steeds één deel erbij.",
+    "begrippen": [
+      {
+        "term": "Model",
+        "uitleg": "Een regel uit de theorie waarmee je voorspelt hoe mensen een ontwerp gebruiken, zoals de wet van Fitts: een groter doel raak je sneller."
+      },
+      {
+        "term": "Tester",
+        "uitleg": "Iemand die het ontwerp uitprobeert, zodat jij ziet of je verwachting klopt."
+      }
+    ],
+    "onderschriften": [
+      "Deel 1, de keuze: bij ‘Kies’ en ‘Boek deze plek’ zijn de knoppen breed, over het hele scherm.",
+      "Deel 2, het model in eigen woorden: volgens Fitts kost mikken minder tijd bij een groter doel. Een brede knop raak je dus makkelijk.",
+      "Deel 3, verwachting en uitslag: de maker verwachtte dat 2 van 2 testers bij elk scherm meteen de goede knop tikten. Dat klopte niet: bij scherm 1 tikten beiden eerst op de regel ‘10 uur’.",
+      "Deel 4, wat het betekent: het model klopte voor de knoppen, want bij scherm 2 tikten beiden meteen op ‘Boek’. De fout zat in scherm 1, waar de hele regel op een knop leek. In versie 2 is alleen ‘Kies’ nog een knop."
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Welk deel van de onderbouwing is het belangrijkst, en waarom?",
+        "antwoord": "Het laatste, wat het betekent. Daar leg je uit wat de uitslag je vertelt en wat je daarom verandert."
+      },
+      {
+        "vraag": "De verwachting klopte niet. Is de onderbouwing dan mislukt?",
+        "antwoord": "Nee. Je schrijft gewoon op wat er gebeurde. Hier bleek het model goed voor de knoppen en zat de fout in scherm 1."
+      },
+      {
+        "vraag": "Waarom schrijf je het model in je eigen woorden?",
+        "antwoord": "Kun je het model niet in eigen woorden zeggen, dan snap je het nog niet. De lezer ziet dan ook niet waarom het bij deze keuze past."
+      },
+      {
+        "vraag": "Hoeveel testers tikten bij scherm 2 meteen op Boek, en wat zegt dat over de brede knoppen?",
+        "antwoord": "Beide testers (2 van 2). De brede knoppen werkten dus, zoals Fitts voorspelt."
+      }
+    ],
+    "kern": "Een onderbouwing zegt wat je koos, welk model daarbij past, wat de test liet zien en wat je daarom verandert. Ook als je verwachting niet klopte."
   }
 ]

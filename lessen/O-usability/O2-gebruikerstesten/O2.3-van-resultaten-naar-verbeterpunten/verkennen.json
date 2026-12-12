@@ -43,5 +43,47 @@
       }
     ],
     "kern": "Je kiest welk probleem je eerst aanpakt met een score: ernst maal het aantal testers dat het tegenkwam. Een ramp (ernst 4) pak je altijd aan, ook als het maar één tester overkwam."
+  },
+  {
+    "component": "Verbeterpunt",
+    "dia": 13,
+    "slug": "een-bruikbaar-verbeterpunt",
+    "titel": "Een bruikbaar verbeterpunt",
+    "intro": "Na een gebruikerstest schrijf je op wat er beter moet. Een zin als ‘maak de knop duidelijker’ helpt niemand, want je weet niet voor wie, wat er verandert en of het gelukt is. Een bruikbaar verbeterpunt heeft drie delen: het probleem met bewijs, de verandering en een controle. Het voorbeeld hoort bij een app waarin je iets reserveert. Klik op **Volgende** en bouw het verbeterpunt deel voor deel.",
+    "begrippen": [
+      {
+        "term": "Tester",
+        "uitleg": "Iemand die het ontwerp uitprobeert terwijl jij toekijkt. In dit voorbeeld waren er vijf."
+      },
+      {
+        "term": "Verbeterpunt",
+        "uitleg": "Een voorstel om het ontwerp beter te maken, gebaseerd op wat je in de test zag."
+      }
+    ],
+    "onderschriften": [
+      "Het vage verbeterpunt: ‘Maak de reserveerknop duidelijker.’ Je weet niet voor wie het is, wat er verandert en of het straks beter is.",
+      "Deel 1, probleem en bewijs: 4 van 5 testers zochten lang naar Reserveer en Daan gaf op. Dat zijn aantallen, geen mening.",
+      "Deel 2, de verandering: Reserveer komt vast onder in beeld, ook bij scrollen. Dat kun je tekenen.",
+      "Deel 3, de controle: bij de volgende test vinden 5 van 5 testers de knop bij taak 1 binnen 10 seconden. Zo kun je laten zien dat het beter is."
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Wat is er mis met ‘Maak de reserveerknop duidelijker.’?",
+        "antwoord": "Het zegt niet voor wie, wat er verandert en hoe je weet dat het gelukt is. Een team kan er niets mee."
+      },
+      {
+        "vraag": "Waarom staat het bewijs in aantallen?",
+        "antwoord": "Met 4 van 5 testers weet je hoe vaak het misging. ‘Het is lastig’ is een mening waar je het over oneens kunt zijn."
+      },
+      {
+        "vraag": "Waarom is deel 3 nodig, de controle?",
+        "antwoord": "Zonder controle weet je niet of de verandering werkt. Met 5 van 5 binnen 10 seconden kun je dat na de volgende test laten zien."
+      },
+      {
+        "vraag": "Schrijf een verbeterpunt voor een menu dat 3 van 4 testers niet vonden.",
+        "antwoord": "Bijvoorbeeld: 3 van 4 testers vonden het menu niet. Het menu krijgt een label, Menu. Volgende test: 4 van 4 vinden het binnen 10 seconden."
+      }
+    ],
+    "kern": "Een goed verbeterpunt zegt wat er misging (met aantallen), wat je verandert en hoe je bij de volgende test ziet dat het is gelukt."
   }
 ]

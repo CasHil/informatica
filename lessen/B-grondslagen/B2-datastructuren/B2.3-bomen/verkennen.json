@@ -251,5 +251,53 @@
       }
     ],
     "kern": "Een zoekboom in balans is snel bij zoeken en invoegen. Een scheve boom is dat niet, dus het hangt af van de volgorde waarin je de getallen invoegt."
+  },
+  {
+    "component": "BoomLoop",
+    "slug": "boom-in-volgorde-doorlopen",
+    "titel": "Een boom in volgorde doorlopen",
+    "stappen": 15,
+    "stappenMax": 17,
+    "intro": "In een zoekboom staat links van elke knoop alles wat kleiner is en rechts alles wat groter is. Dat levert een handige truc op: als je de boom doorloopt met de regel 'eerst alles links, dan de knoop zelf, dan alles rechts', krijg je alle getallen op volgorde van klein naar groot. Je ziet een boom met acht getallen. De rode pijl is de wijzer, bezochte knopen kleuren groen en onderaan staat de lijst die ontstaat. Ga met **Volgende** door de boom.",
+    "begrippen": [
+      {
+        "term": "Zoekboom",
+        "uitleg": "Een boom waarin elke knoop een getal heeft. Alles in het linkerdeel is kleiner en alles in het rechterdeel is groter dan dat getal."
+      },
+      {
+        "term": "Wortel",
+        "uitleg": "De knoop bovenaan, waar je begint."
+      },
+      {
+        "term": "Bezoeken",
+        "uitleg": "Hier: een knoop opschrijven in de uitvoerlijst op het moment dat het zijn beurt is."
+      }
+    ],
+    "instellingen": {
+      "invoeg": {
+        "label": "De getallen, in de volgorde waarin ze in de boom komen",
+        "uitleg": "Hoogstens 9 getallen, gescheiden door komma's. De eerste wordt de wortel.",
+        "max": 9
+      }
+    },
+    "opdrachten": [
+      {
+        "vraag": "Kijk alleen naar de boom (stap 0) en voorspel de lijst die er onderaan komt. Controleer het daarna.",
+        "antwoord": "10, 20, 30, 40, 45, 50, 60, 70: alle getallen van klein naar groot."
+      },
+      {
+        "vraag": "Waar in de boom zit het kleinste getal, en waar het grootste? Hoe zie je dat aan de volgorde van de wijzer?",
+        "antwoord": "Het kleinste (10) zit helemaal links onderaan en wordt als eerste opgeschreven. Het grootste (70) zit helemaal rechts en komt als laatste."
+      },
+      {
+        "vraag": "Wat zou je krijgen als je de regel omdraait: eerst rechts, dan de knoop, dan links?",
+        "antwoord": "De lijst van groot naar klein: 70, 60, 50, 45, 40, 30, 20, 10."
+      },
+      {
+        "vraag": "Verander de getallen en de volgorde waarin ze erin komen, bijvoorbeeld 5, 4, 3, 2, 1. Is de lijst nog steeds gesorteerd?",
+        "antwoord": "Ja, altijd. De boom wordt dan een rij naar links, maar de regel 'links, dan de knoop, dan rechts' geeft nog steeds 1, 2, 3, 4, 5. De vorm van de boom verandert niets aan de volgorde."
+      }
+    ],
+    "kern": "Door een zoekboom te doorlopen met 'eerst links, dan de knoop, dan rechts' krijg je alle getallen gesorteerd. De boom heeft dus de volgorde al in zich."
   }
 ]

@@ -71,5 +71,41 @@
       }
     ],
     "kern": "Door kleine afrondfouten bij optellen kan een vergelijking als `t < 1.0` net niet kloppen. Een lus met een tijd die je optelt kan zo een stap extra draaien."
+  },
+  {
+    "component": "TienBinair",
+    "slug": "waarom-0-1-niet-past",
+    "titel": "Waarom 0,1 niet past",
+    "stappen": 11,
+    "intro": "Een computer rekent binair, met breuken van een half, een kwart, een achtste en zo verder. Het getal 0,1 is daarmee niet precies te schrijven, net zoals je 1/3 niet precies als decimaal kommagetal kunt schrijven. Je ziet hier hoe je 0,1 binair omzet, waar de computer de cijfers afkapt en wat dat doet met een som. Klik op **Volgende** voor de volgende stap.",
+    "begrippen": [
+      {
+        "term": "Binaire breuk",
+        "uitleg": "Een kommagetal in binair. De cijfers achter de komma staan voor een half, een kwart, een achtste, een zestiende, enzovoort."
+      },
+      {
+        "term": "Afronden",
+        "uitleg": "Een getal dat niet past vervangen door het dichtstbijzijnde getal dat wel past."
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Welke vier cijfers blijven zich herhalen in 0,1 in binair?",
+        "antwoord": "0011. Na het eerste cijfer 0 komt `0011` steeds opnieuw: 0,0 0011 0011 0011..."
+      },
+      {
+        "vraag": "Kun je 0,5 en 0,25 wel precies binair opslaan? Waarom?",
+        "antwoord": "Ja, want 0,5 is een half en 0,25 een kwart. Dat zijn precies de plekken achter de komma. Met 0,1 lukt dat niet: het is geen optelling van een paar van die plekken."
+      },
+      {
+        "vraag": "Is de opgeslagen waarde van 0,1 iets groter of iets kleiner dan 0,1? Hoe zie je dat?",
+        "antwoord": "Iets groter: 0,1000000000000000055511151. Het laatste afgekapte stuk begon met een 1, dus de computer rondt omhoog af."
+      },
+      {
+        "vraag": "Waarom is 0,1 + 0,2 niet gelijk aan 0,3?",
+        "antwoord": "Zowel 0,1 als 0,2 is een beetje afgerond opgeslagen en die kleine afwijkingen tellen mee in de som. Er komt 0,30000000000000004 uit, en dat is niet hetzelfde als de opgeslagen 0,3."
+      }
+    ],
+    "kern": "Een computer slaat kommagetallen binair op, en een getal als 0,1 heeft in binair eindeloos veel cijfers. Hij kapt af, dus rekenen met zulke getallen geeft kleine afwijkingen."
   }
 ]

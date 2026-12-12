@@ -36,5 +36,55 @@
       }
     ],
     "kern": "Een goede verantwoording houdt stand als je drie keer waarom vraagt. Het antwoord heeft drie schakels: effect, gebruiker en bewijs."
+  },
+  {
+    "component": "Verantwoording",
+    "dia": 6,
+    "slug": "een-ontwerpkeuze-verantwoorden",
+    "titel": "Een ontwerpkeuze verantwoorden",
+    "intro": "Een ontwerper moet kunnen uitleggen waarom een keuze goed is. Een verantwoording doet dat in vier delen: de keuze, voor wie en waar hij telt, welk effect je verwacht, en het bewijs uit een test. Noor is een verzonnen gebruiker van een app waarmee je een afspraak maakt. Het voorbeeld gaat over één scherm van die app. Klik op **Volgende** en lees steeds één deel erbij.",
+    "begrippen": [
+      {
+        "term": "Persona",
+        "uitleg": "Een verzonnen gebruiker met een naam en eigenschappen, die voor een groep echte gebruikers staat."
+      },
+      {
+        "term": "Reis en dalpunt",
+        "uitleg": "De reis is alle stappen die een gebruiker doorloopt. Het dalpunt is de stap waar ze zich het slechtst voelt."
+      },
+      {
+        "term": "Gevoelscijfer",
+        "uitleg": "Een cijfer van 1 tot 5 dat een gebruiker geeft aan hoe ze zich voelt. 1 is slecht."
+      },
+      {
+        "term": "Effect: doen en voelen",
+        "uitleg": "Wat een ontwerp met een gebruiker doet. **Doen**: wat ze tikt of kiest. **Voelen**: hoe ze zich erbij voelt, zoals ergernis."
+      }
+    ],
+    "onderschriften": [
+      "Deel 1, de keuze: ‘Andere tijd kiezen’ is een klein tekstlinkje en geen knop. Zo concreet dat je het kunt tekenen.",
+      "Deel 2, voor wie en waar: Noor haast zich op het scherm waar ze haar gegevens invult. Dat is haar dalpunt, met gevoelscijfer 1. Ze wil maar één ding: bevestigen.",
+      "Deel 3, het effect: de keuze moet bij doen zorgen voor minder tikken per ongeluk en bij voelen voor minder ergernis. De verwachting is 3 tikken.",
+      "Deel 4, bewijs en betekenis: versie 1 kostte 6 tikken en versie 2 4. De verwachting van 3 klopte niet, want de tik op de titel bleef. Het eerste probleem is weg. De titel is de volgende wijziging."
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Waarom staat Noors gevoelscijfer in de verantwoording?",
+        "antwoord": "Het laat zien waarom dit scherm ertoe doet: hier voelt ze zich het slechtst. Dat is de reden om hier iets te verbeteren."
+      },
+      {
+        "vraag": "De verwachting was 3 tikken en de test gaf 4. Is de verantwoording dan mislukt?",
+        "antwoord": "Nee. Je schrijft op wat er gebeurde en wat dat betekent. Het aantal tikken ging van 6 naar 4, dus de keuze hielp, maar niet genoeg."
+      },
+      {
+        "vraag": "Wat betekent ‘de verwachting klopte niet: de tik op de titel bleef’?",
+        "antwoord": "Er was nog een tweede oorzaak voor extra tikken. De maker pakt die als volgende aan."
+      },
+      {
+        "vraag": "Waarom is één tester niet genoeg om te zeggen dat de keuze klopt?",
+        "antwoord": "Eén tester kan toevallig anders handelen dan de meeste mensen. Met meer testers zie je wat vaker voorkomt."
+      }
+    ],
+    "kern": "Een goede verantwoording noemt de keuze, voor wie en waar hij telt, het verwachte effect en het bewijs uit een test, en zegt wat dat bewijs betekent."
   }
 ]

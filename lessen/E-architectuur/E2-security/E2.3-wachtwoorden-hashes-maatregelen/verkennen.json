@@ -108,5 +108,83 @@
       "Elke maatregel staat op zijn laag. De tweede stap en de updates werken in de toepassingslaag, de firewall in de logische laag (het netwerk) en de back-up in de fysieke laag (de hardware).",
       "Bij elke maatregel staat nu waartegen hij helpt: de tweede stap tegen een geraden of gelekt wachtwoord, updates tegen misbruik van een fout in een programma, de firewall tegen ongewenste pakketjes en een back-up tegen verlies, brand of een virus."
     ]
+  },
+  {
+    "component": "Lawine",
+    "slug": "het-lawine-effect-van-een-hash",
+    "titel": "Het lawine-effect van een hash",
+    "intro": "Een **hash** is een vaste vingerafdruk van een tekst: dezelfde tekst geeft altijd dezelfde hash, maar uit de hash kun je de tekst niet terugrekenen. Een goede hash heeft ook het **lawine-effect**: verander je één teken, dan verandert ongeveer de helft van de hash, zodat er niets herkenbaars over is. Hier rekent het onderdeel de hash SHA-256 voor twee teksten uit en kleurt het wat verschilt. Typ zelf andere teksten of kies een voorbeeld.",
+    "begrippen": [
+      {
+        "term": "SHA-256",
+        "uitleg": "Een veelgebruikte hash. Hij maakt van elke tekst 256 bits, in dit onderdeel opgeschreven als 64 hex-tekens."
+      },
+      {
+        "term": "Bit",
+        "uitleg": "Eén nul of één. De hash bestaat uit 256 bits: het raster toont ze allemaal."
+      },
+      {
+        "term": "Hex-teken",
+        "uitleg": "Een cijfer of letter van 0 tot 9 en a tot f. Eén hex-teken schrijft 4 bits op, dus 64 hex-tekens zijn 256 bits."
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Kies \"Eén letter anders\" (wachtwoord1 en wachtwoord2). Hoeveel bits en hoeveel hex-tekens verschillen?",
+        "antwoord": "131 van de 256 bits (ongeveer 51 procent) en 62 van de 64 hex-tekens, terwijl de teksten maar in één teken verschillen."
+      },
+      {
+        "vraag": "Kies \"Alleen een hoofdletter\" en \"Eén teken erbij\". Hoe groot is het verschil nu, vergeleken met de eerste?",
+        "antwoord": "Ook ongeveer de helft: 135 bits bij de hoofdletter en 123 bij het uitroepteken. Het maakt niet uit hoe klein de verandering is."
+      },
+      {
+        "vraag": "Kies \"Precies hetzelfde\". Wat zie je, en waarom is dat nodig om een wachtwoord te kunnen controleren?",
+        "antwoord": "Nul verschillen: dezelfde tekst geeft altijd dezelfde hash. Een website bewaart alleen de hash en vergelijkt die met de hash van wat je intypt."
+      },
+      {
+        "vraag": "Waarom is het een probleem als een hash bij bijna-gelijke teksten ook bijna gelijk zou zijn?",
+        "antwoord": "Dan zou je uit een hash kunnen afleiden dat het wachtwoord lijkt op een ander wachtwoord, en kun je gericht gokken. Door het lawine-effect geeft een hash niets prijs."
+      }
+    ],
+    "kern": "Een kleine verandering in de tekst verandert ongeveer de helft van de bits in de hash. Dezelfde tekst geeft altijd dezelfde hash, maar de hash verraadt niets over de tekst."
+  },
+  {
+    "component": "Gokken",
+    "slug": "wachtwoordsterkte",
+    "titel": "Wachtwoordsterkte",
+    "intro": "Een aanvaller kan een wachtwoord raden door alles te proberen: **brute force**. Het aantal mogelijkheden is het aantal soorten tekens, zoveel keer met zichzelf vermenigvuldigd als het wachtwoord lang is. Hoe lang dat duurt hangt af van hoeveel pogingen per seconde de aanvaller kan doen. Stel hieronder de lengte, de tekens en de snelheid in, en kijk wanneer een wachtwoord van zwak naar sterk gaat.",
+    "begrippen": [
+      {
+        "term": "Brute force",
+        "uitleg": "Een aanval waarbij je alle mogelijke wachtwoorden één voor één probeert, tot het goede erbij zit."
+      },
+      {
+        "term": "Hash",
+        "uitleg": "Een website bewaart meestal niet je wachtwoord maar een soort vingerafdruk ervan, de hash. Wie die hashes steelt, kan thuis zelf wachtwoorden hashen en vergelijken, zonder dat een website het tegenhoudt."
+      },
+      {
+        "term": "Snelle en trage hash",
+        "uitleg": "Sommige hashes zijn zo gemaakt dat ze veel rekentijd kosten, zoals bcrypt. Dat remt een aanvaller af. Een snelle hash zoals SHA-256 is goed voor andere dingen, maar slecht voor wachtwoorden."
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Laat de standaardinstelling staan: 8 kleine letters en een snelle hash. Hoeveel mogelijkheden zijn er en hoe lang duurt alles proberen?",
+        "antwoord": "26 tot de macht 8, dus ongeveer 2,1 × 10¹¹ (208 827 064 576) mogelijkheden. Bij 10 miljard pogingen per seconde duurt alles proberen 21 seconden."
+      },
+      {
+        "vraag": "Kies \"Ook leestekens\" bij lengte 8. Wat verandert er?",
+        "antwoord": "94 tot de macht 8 is ongeveer 6,1 × 10¹⁵ mogelijkheden: 7 dagen in plaats van 21 seconden. Meer soorten tekens helpt, maar een week is nog niet veilig."
+      },
+      {
+        "vraag": "Ga terug naar 8 kleine letters en maak het wachtwoord 1 teken langer, en dan 12 en 16 tekens. Hoe lang duurt het?",
+        "antwoord": "Elk teken extra maakt het aantal 26 keer zo groot. 9 tekens: 9 minuten. 12 tekens: 110 dagen. 16 tekens: ongeveer 138.000 jaar. Lengte werkt harder dan een andere soort tekens."
+      },
+      {
+        "vraag": "Kies bij 8 kleine letters \"Inloggen op een website\". Waarom is hetzelfde wachtwoord daar veel veiliger dan bij een gestolen database?",
+        "antwoord": "Een website laat maar ongeveer 10 pogingen per seconde toe: 662 jaar. Met een gestolen database probeert de aanvaller op zijn eigen computer zo snel hij kan: 21 seconden. Dat is dus ook waarom websites hashes goed moeten beschermen."
+      }
+    ],
+    "kern": "Met elk teken extra wordt het aantal mogelijkheden zoveel keer zo groot als er soorten tekens zijn. Lengte maakt een wachtwoord het sterkst, en hoe snel er geprobeerd kan worden, bepaalt wat sterk genoeg is."
   }
 ]

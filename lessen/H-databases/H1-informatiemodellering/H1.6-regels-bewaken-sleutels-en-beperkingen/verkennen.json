@@ -5,9 +5,18 @@
     "slug": "rijen-toevoegen-zonder-regels",
     "titel": "Rijen toevoegen zonder regels",
     "begrippen": [
-      { "term": "Primaire sleutel", "uitleg": "Een kolom waarin elke waarde maar één keer voorkomt, zodat elke rij te vinden is. De database dwingt dat zelf af." },
-      { "term": "NULL", "uitleg": "Een lege waarde: er is niets ingevuld." },
-      { "term": "Constraint", "uitleg": "Een regel van de database. Overtreedt een rij de regel, dan weigert de database de rij en geeft hij een foutmelding met het woord constraint." }
+      {
+        "term": "Primaire sleutel",
+        "uitleg": "Een kolom waarin elke waarde maar één keer voorkomt, zodat elke rij te vinden is. De database dwingt dat zelf af."
+      },
+      {
+        "term": "NULL",
+        "uitleg": "Een lege waarde: er is niets ingevuld."
+      },
+      {
+        "term": "Constraint",
+        "uitleg": "Een regel van de database. Overtreedt een rij de regel, dan weigert de database de rij en geeft hij een foutmelding met het woord constraint."
+      }
     ],
     "intro": "Een database houdt zich alleen aan regels die je erin zet. Hier probeer je vijf rijen toe te voegen aan de database van een schoolbieb met de tabellen leden (nummer, naam en klas), klassen, boeken en uitleningen. Behalve de sleutels staan er geen regels in. Voorspel bij elke opdracht of het lukt of dat je een fout krijgt. Klik op **Volgende**: onder elke opdracht staat of de database hem uitvoerde.",
     "onderschriften": [
@@ -19,10 +28,22 @@
       "Een nieuw boek, Het Vierde Raam. Dit lukt, en terecht. Van de vijf opdrachten is er één geweigerd, en drie die lukten, hadden eigenlijk niet gemogen."
     ],
     "opdrachten": [
-      { "vraag": "Voorspel eerst: lid 3 bestaat al en je voegt weer een lid met lid_id 3 toe. Gaat dat goed? Klik daarna.", "antwoord": "Nee: UNIQUE constraint failed. Een primaire sleutel moet uniek zijn, en dat dwingt de database zelf af." },
-      { "vraag": "Je voegt een lid zonder naam (NULL) toe. Lukt dat?", "antwoord": "Ja, het gaat goed. Een lid zonder naam is een probleem, maar de database heeft er geen regel voor." },
-      { "vraag": "Een uitlening van lid 9 en een lid in klas 5X: wat zegt de database, en wat is er mis?", "antwoord": "Beide gaan goed. De database controleert niet of een verwijzing naar iets bestaat. Zo ontstaan rijen die naar niets wijzen." },
-      { "vraag": "Hoeveel van de vijf opdrachten worden geweigerd, en welke lukken terwijl ze fout zijn?", "antwoord": "Eén wordt geweigerd (het dubbele lid_id). Drie lukken ten onrechte: het lid zonder naam, de uitlening van lid 9 en het lid in klas 5X. Alleen het nieuwe boek is terecht goed." }
+      {
+        "vraag": "Voorspel eerst: lid 3 bestaat al en je voegt weer een lid met lid_id 3 toe. Gaat dat goed? Klik daarna.",
+        "antwoord": "Nee: UNIQUE constraint failed. Een primaire sleutel moet uniek zijn, en dat dwingt de database zelf af."
+      },
+      {
+        "vraag": "Je voegt een lid zonder naam (NULL) toe. Lukt dat?",
+        "antwoord": "Ja, het gaat goed. Een lid zonder naam is een probleem, maar de database heeft er geen regel voor."
+      },
+      {
+        "vraag": "Een uitlening van lid 9 en een lid in klas 5X: wat zegt de database, en wat is er mis?",
+        "antwoord": "Beide gaan goed. De database controleert niet of een verwijzing naar iets bestaat. Zo ontstaan rijen die naar niets wijzen."
+      },
+      {
+        "vraag": "Hoeveel van de vijf opdrachten worden geweigerd, en welke lukken terwijl ze fout zijn?",
+        "antwoord": "Eén wordt geweigerd (het dubbele lid_id). Drie lukken ten onrechte: het lid zonder naam, de uitlening van lid 9 en het lid in klas 5X. Alleen het nieuwe boek is terecht goed."
+      }
     ],
     "kern": "De database weigert alleen wat tegen een regel ingaat. Zonder regels voor lege waarden en verwijzingen komen er rijen in die niet kloppen."
   },
@@ -32,8 +53,14 @@
     "slug": "not-null",
     "titel": "NOT NULL",
     "begrippen": [
-      { "term": "NULL", "uitleg": "Een lege waarde: er is niets ingevuld." },
-      { "term": "Constraint", "uitleg": "Een regel van de database. Overtreedt een rij de regel, dan weigert de database de rij en geeft hij een foutmelding met het woord constraint." }
+      {
+        "term": "NULL",
+        "uitleg": "Een lege waarde: er is niets ingevuld."
+      },
+      {
+        "term": "Constraint",
+        "uitleg": "Een regel van de database. Overtreedt een rij de regel, dan weigert de database de rij en geeft hij een foutmelding met het woord constraint."
+      }
     ],
     "intro": "Sommige kolommen moeten altijd een waarde hebben: een lid zonder naam heeft geen zin. Met NOT NULL achter een kolom zegt de database dat de kolom niet leeg mag zijn. Links zie je de SQL-opdrachten, rechts de tabel. Klik op **Volgende** en kijk wat er gebeurt als je een lid zonder naam toevoegt.",
     "onderschriften": [
@@ -43,9 +70,18 @@
       "Nu voeg je Sam toe, met een naam. Dat lukt, en de tabel heeft één rij."
     ],
     "opdrachten": [
-      { "vraag": "Welk woord staat er achter de kolom naam, dat de kolom verplicht maakt?", "antwoord": "NOT NULL. Dat betekent: deze kolom mag niet leeg zijn." },
-      { "vraag": "Voorspel eerst: wat zegt de database als je een lid toevoegt met NULL als naam? Klik daarna.", "antwoord": "NOT NULL constraint failed: leden.naam. De rij wordt geweigerd, en de tabel blijft leeg." },
-      { "vraag": "Op de kolom klas staat geen NOT NULL. Zou een lid zonder klas dan lukken?", "antwoord": "Ja. Alleen kolommen met NOT NULL mogen niet leeg zijn. Een lege klas is dan toegestaan." }
+      {
+        "vraag": "Welk woord staat er achter de kolom naam, dat de kolom verplicht maakt?",
+        "antwoord": "NOT NULL. Dat betekent: deze kolom mag niet leeg zijn."
+      },
+      {
+        "vraag": "Voorspel eerst: wat zegt de database als je een lid toevoegt met NULL als naam? Klik daarna.",
+        "antwoord": "NOT NULL constraint failed: leden.naam. De rij wordt geweigerd, en de tabel blijft leeg."
+      },
+      {
+        "vraag": "Op de kolom klas staat geen NOT NULL. Zou een lid zonder klas dan lukken?",
+        "antwoord": "Ja. Alleen kolommen met NOT NULL mogen niet leeg zijn. Een lege klas is dan toegestaan."
+      }
     ],
     "kern": "NOT NULL achter een kolom zegt dat de kolom altijd een waarde moet hebben. Een rij zonder die waarde weigert de database."
   },
@@ -55,8 +91,14 @@
     "slug": "references",
     "titel": "REFERENCES",
     "begrippen": [
-      { "term": "Verwijzing", "uitleg": "Een kolom met het nummer of de naam van een rij in een andere tabel. Hier wijst klas in leden naar klassen." },
-      { "term": "FOREIGN KEY", "uitleg": "Het Engelse woord voor zo'n verwijzing. Bij een foutmelding met FOREIGN KEY wees een rij naar iets dat niet bestaat." }
+      {
+        "term": "Verwijzing",
+        "uitleg": "Een kolom met het nummer of de naam van een rij in een andere tabel. Hier wijst klas in leden naar klassen."
+      },
+      {
+        "term": "FOREIGN KEY",
+        "uitleg": "Het Engelse woord voor zo'n verwijzing. Bij een foutmelding met FOREIGN KEY wees een rij naar iets dat niet bestaat."
+      }
     ],
     "intro": "Een lid hoort bij een klas, en die klas moet bestaan. Met REFERENCES laat je de database die verwijzing zelf bewaken. Links zie je de SQL-opdrachten, rechts de tabellen: klassen bestaat al, leden wordt nieuw. Klik op **Volgende** en kijk wat er gebeurt als een lid naar een klas verwijst die niet bestaat.",
     "onderschriften": [
@@ -66,9 +108,18 @@
       "Nu Sam in klas 4H. Die klas staat wel in klassen, dus het lukt. De tabel leden heeft één rij."
     ],
     "opdrachten": [
-      { "vraag": "Wat staat er achter de kolom klas in CREATE TABLE leden, en wat betekent het?", "antwoord": "REFERENCES klassen(klas). Elke waarde in klas moet in de kolom klas van de tabel klassen staan." },
-      { "vraag": "Voorspel eerst: je voegt een lid toe in klas 5X. Wat gebeurt er? Klik daarna.", "antwoord": "FOREIGN KEY constraint failed. De rij wordt geweigerd en de tabel leden blijft leeg." },
-      { "vraag": "Daarna voeg je Sam toe in klas 4H. Lukt dat, en waarom?", "antwoord": "Ja, want 4H staat in klassen. Er staat nu één rij in leden." }
+      {
+        "vraag": "Wat staat er achter de kolom klas in CREATE TABLE leden, en wat betekent het?",
+        "antwoord": "REFERENCES klassen(klas). Elke waarde in klas moet in de kolom klas van de tabel klassen staan."
+      },
+      {
+        "vraag": "Voorspel eerst: je voegt een lid toe in klas 5X. Wat gebeurt er? Klik daarna.",
+        "antwoord": "FOREIGN KEY constraint failed. De rij wordt geweigerd en de tabel leden blijft leeg."
+      },
+      {
+        "vraag": "Daarna voeg je Sam toe in klas 4H. Lukt dat, en waarom?",
+        "antwoord": "Ja, want 4H staat in klassen. Er staat nu één rij in leden."
+      }
     ],
     "kern": "Met REFERENCES zegt je dat een verwijzing moet kloppen. De database weigert een rij die naar iets wijst dat niet bestaat."
   },
@@ -78,8 +129,14 @@
     "slug": "volgorde-bij-verwijzingen",
     "titel": "Volgorde bij verwijzingen",
     "begrippen": [
-      { "term": "Verwijzing", "uitleg": "Een kolom met het nummer of de naam van een rij in een andere tabel. Hier wijst klas in leden naar klassen." },
-      { "term": "DELETE", "uitleg": "De SQL-opdracht waarmee je rijen uit een tabel verwijdert." }
+      {
+        "term": "Verwijzing",
+        "uitleg": "Een kolom met het nummer of de naam van een rij in een andere tabel. Hier wijst klas in leden naar klassen."
+      },
+      {
+        "term": "DELETE",
+        "uitleg": "De SQL-opdracht waarmee je rijen uit een tabel verwijdert."
+      }
     ],
     "intro": "Als een tabel naar een andere tabel verwijst, maakt dat uit voor de volgorde waarin je dingen doet. Je ziet twee lege tabellen: klassen en leden, waarbij de kolom klas van een lid moet verwijzen naar een bestaande klas. Klik op **Volgende** en bekijk wat wel en niet lukt.",
     "onderschriften": [
@@ -90,9 +147,18 @@
       "Je probeert klas 4H te verwijderen, terwijl Sam er nog in zit. De database weigert: FOREIGN KEY constraint failed. Anders wees Sam naar een klas die niet meer bestaat."
     ],
     "opdrachten": [
-      { "vraag": "De tabel klassen is leeg. Je voegt lid Sam toe in klas 4H. Gaat dat goed?", "antwoord": "Nee. FOREIGN KEY constraint failed: klas 4H bestaat nog niet." },
-      { "vraag": "Wat moet je dus eerst doen? Klik door.", "antwoord": "Eerst de klas toevoegen (4H, Jansen). Daarna lukt het lid wel." },
-      { "vraag": "Je verwijdert daarna klas 4H terwijl Sam er nog in zit. Wat zegt de database, en wat moet je eerst doen om de klas wel te verwijderen?", "antwoord": "FOREIGN KEY constraint failed. Je kunt een klas niet wissen zolang een rij ernaar wijst. Je moet eerst het lid verwijderen of in een andere klas zetten." }
+      {
+        "vraag": "De tabel klassen is leeg. Je voegt lid Sam toe in klas 4H. Gaat dat goed?",
+        "antwoord": "Nee. FOREIGN KEY constraint failed: klas 4H bestaat nog niet."
+      },
+      {
+        "vraag": "Wat moet je dus eerst doen? Klik door.",
+        "antwoord": "Eerst de klas toevoegen (4H, Jansen). Daarna lukt het lid wel."
+      },
+      {
+        "vraag": "Je verwijdert daarna klas 4H terwijl Sam er nog in zit. Wat zegt de database, en wat moet je eerst doen om de klas wel te verwijderen?",
+        "antwoord": "FOREIGN KEY constraint failed. Je kunt een klas niet wissen zolang een rij ernaar wijst. Je moet eerst het lid verwijderen of in een andere klas zetten."
+      }
     ],
     "kern": "Een verwijzing moet altijd naar een bestaande rij wijzen. Je voegt dus eerst de rij toe waarnaar je verwijst, en verwijdert die pas als niets er nog naar wijst."
   },
@@ -102,8 +168,14 @@
     "slug": "alle-regels-samen",
     "titel": "Alle regels samen",
     "begrippen": [
-      { "term": "Primaire sleutel", "uitleg": "Een kolom waarin elke waarde maar één keer voorkomt, zodat elke rij te vinden is." },
-      { "term": "Constraint", "uitleg": "Een regel van de database. Overtreedt een rij de regel, dan weigert de database de rij en geeft hij een foutmelding met het woord constraint." }
+      {
+        "term": "Primaire sleutel",
+        "uitleg": "Een kolom waarin elke waarde maar één keer voorkomt, zodat elke rij te vinden is."
+      },
+      {
+        "term": "Constraint",
+        "uitleg": "Een regel van de database. Overtreedt een rij de regel, dan weigert de database de rij en geeft hij een foutmelding met het woord constraint."
+      }
     ],
     "intro": "Een goede tabel heeft meerdere regels tegelijk: een sleutel, kolommen die niet leeg mogen zijn en verwijzingen die moeten kloppen. Je ziet de tabel leden met al die regels, naast de tabel klassen. Klik op **Volgende** en kijk welke opdrachten lukken en welke de database weigert.",
     "onderschriften": [
@@ -114,10 +186,125 @@
       "Noor in klas 5X. Die klas bestaat niet, dus de database weigert: FOREIGN KEY constraint failed. In leden staat alleen Sam."
     ],
     "opdrachten": [
-      { "vraag": "Welke regels heeft de kolom klas in CREATE TABLE leden?", "antwoord": "NOT NULL en REFERENCES klassen(klas): een klas is verplicht, en moet bestaan." },
-      { "vraag": "Voorspel eerst: lukt een lid zonder naam? En een lid in klas 5X? Klik daarna door.", "antwoord": "Geen van beide. Zonder naam: NOT NULL constraint failed. In klas 5X: FOREIGN KEY constraint failed." },
-      { "vraag": "Wat staat er in de tabel leden na alle opdrachten, en wat zegt dat?", "antwoord": "Alleen Sam in 4H. De twee foute rijen zijn geweigerd: de database bewaakt de regels zelf." }
+      {
+        "vraag": "Welke regels heeft de kolom klas in CREATE TABLE leden?",
+        "antwoord": "NOT NULL en REFERENCES klassen(klas): een klas is verplicht, en moet bestaan."
+      },
+      {
+        "vraag": "Voorspel eerst: lukt een lid zonder naam? En een lid in klas 5X? Klik daarna door.",
+        "antwoord": "Geen van beide. Zonder naam: NOT NULL constraint failed. In klas 5X: FOREIGN KEY constraint failed."
+      },
+      {
+        "vraag": "Wat staat er in de tabel leden na alle opdrachten, en wat zegt dat?",
+        "antwoord": "Alleen Sam in 4H. De twee foute rijen zijn geweigerd: de database bewaakt de regels zelf."
+      }
     ],
     "kern": "Met een sleutel, NOT NULL en REFERENCES bewaakt de database zelf of rijen kloppen. Je hoeft er zelf niet meer op te letten."
+  },
+  {
+    "component": "SleutelLink",
+    "slug": "primaire-en-vreemde-sleutel",
+    "titel": "Primaire en vreemde sleutel",
+    "begrippen": [
+      {
+        "term": "Tabel",
+        "uitleg": "Gegevens in rijen en kolommen. Elke rij is één ding, hier één lid of één uitlening."
+      },
+      {
+        "term": "Uniek",
+        "uitleg": "Er is er maar één van. Een kolom is uniek als er geen twee dezelfde waarden in staan."
+      }
+    ],
+    "intro": "Een database bewaart gegevens in tabellen die naar elkaar verwijzen. Daarvoor heeft elke tabel een kolom met een nummer dat elke rij uniek maakt, en een andere tabel gebruikt dat nummer om naar die rij te wijzen. Je ziet twee tabellen van een bibliotheek: leden en uitleningen. Klik op **Volgende** om te zien welke kolom welke rol heeft en waar de lijnen heen gaan.",
+    "stappen": 5,
+    "opdrachten": [
+      {
+        "vraag": "Welke kolom is de primaire sleutel van leden, en waarom mogen twee leden niet hetzelfde nummer hebben?",
+        "antwoord": "lid_id. Het nummer moet precies één lid aanwijzen. Hadden twee leden hetzelfde nummer, dan zou een uitlening niet meer weten naar wie hij wijst."
+      },
+      {
+        "vraag": "Welk lid hoort bij uitlening 3, en hoe zie je dat?",
+        "antwoord": "Noor. Uitlening 3 heeft lid_id 2, en lid 2 in leden is Noor."
+      },
+      {
+        "vraag": "Hoeveel uitleningen heeft Noor, en wat zegt dat over de vreemde sleutel?",
+        "antwoord": "2 (uitlening 1 en 3). Een vreemde sleutel hoeft niet uniek te zijn: meerdere rijen mogen naar dezelfde rij wijzen. De primaire sleutel in leden moet dat wel zijn."
+      },
+      {
+        "vraag": "Wat is er mis met uitlening 4, en wat zou de database daarmee moeten doen?",
+        "antwoord": "De uitlening heeft lid_id 9, maar er is geen lid 9. De verwijzing komt nergens uit. De database kan zo'n rij weigeren als je de vreemde sleutel hebt ingesteld."
+      }
+    ],
+    "kern": "Een primaire sleutel wijst elke rij van zijn eigen tabel precies één keer aan. Een vreemde sleutel is een kolom in een andere tabel die zo'n nummer bewaart om naar die rij te verwijzen."
+  },
+  {
+    "component": "WijzigSpoor",
+    "slug": "update-en-delete",
+    "titel": "UPDATE en DELETE",
+    "begrippen": [
+      {
+        "term": "Vreemde sleutel",
+        "uitleg": "Een kolom met het nummer van een rij in een andere tabel. Hier wijst lid_id in uitleningen naar het lid in leden. De database let erop dat zo'n verwijzing blijft kloppen."
+      }
+    ],
+    "intro": "Gegevens veranderen: een lid krijgt een andere naam, een uitlening wordt teruggebracht, een lid stopt. **UPDATE** verandert waarden in rijen die er al zijn en **DELETE** gooit rijen weg. Met **WHERE** bepaal je welke rijen het raakt. Je ziet twee tabellen en bij elke stap één opdracht. Klik op **Volgende** en let op wat de database doet als je een lid wegdoet waar nog een uitlening naar wijst.",
+    "stappen": 5,
+    "opdrachten": [
+      {
+        "vraag": "Wat gebeurt er met de namen als je de UPDATE uitvoert zonder `WHERE lid_id = 2`?",
+        "antwoord": "Dan raakt de UPDATE alle rijen: elk lid heet Noortje. WHERE is wat de opdracht beperkt tot één rij."
+      },
+      {
+        "vraag": "Voorspel bij stap 3: wordt `DELETE FROM leden WHERE lid_id = 2` uitgevoerd? Klik daarna.",
+        "antwoord": "Nee. De database weigert met FOREIGN KEY constraint failed, omdat uitlening 1 en 3 nog naar lid 2 wijzen."
+      },
+      {
+        "vraag": "Waarom lukt dezelfde opdracht in de laatste stap wel?",
+        "antwoord": "Uitlening 1 en 3 zijn dan al weg, dus er wijst niets meer naar lid 2. Een rij weggooien mag alleen als niets meer naar die rij verwijst."
+      },
+      {
+        "vraag": "In welke volgorde gooi je rijen weg als de ene tabel naar de andere verwijst?",
+        "antwoord": "Eerst de rijen die wijzen (uitleningen), dan de rij waar naar gewezen wordt (het lid)."
+      }
+    ],
+    "kern": "UPDATE verandert en DELETE verwijdert alleen de rijen die bij WHERE passen. De database weigert een DELETE van een rij waar nog een andere rij naar wijst."
+  },
+  {
+    "component": "Transactie",
+    "slug": "transactie",
+    "titel": "Transactie",
+    "begrippen": [
+      {
+        "term": "Saldo",
+        "uitleg": "Het bedrag dat er op een rekening staat."
+      }
+    ],
+    "intro": "Bij een bankoverboeking gebeuren twee dingen: het geld gaat bij de een af en bij de ander bij. Gebeurt er maar één, dan is er geld verdwenen of bijgekomen. Een **transactie** zet zulke opdrachten bij elkaar, zodat ze samen slagen of samen niet slagen: alles of niets. Je ziet de saldi van Sam en Noor. Klik op **Volgende** en kijk wat er gebeurt als de tweede opdracht mislukt. Met 'Probeer zelf' laat je hem juist lukken.",
+    "stappen": 4,
+    "instellingen": {
+      "mislukt": {
+        "label": "Laat de tweede stap mislukken",
+        "uitleg": "Aan: het erbij zetten bij Noor mislukt door een storing. Uit: het lukt."
+      }
+    },
+    "opdrachten": [
+      {
+        "vraag": "Hoeveel geld is er samen na stap 2, als de tweede opdracht nog moet komen? Wat is het probleem?",
+        "antwoord": "€120 in plaats van €150. Er is €30 van Sam af maar het staat nog bij niemand."
+      },
+      {
+        "vraag": "De tweede opdracht mislukt. Wat doet ROLLBACK met de eerste?",
+        "antwoord": "Hij maakt die ongedaan: Sam heeft weer €100 en Noor €50, samen €150. Het is alsof er niets is gebeurd."
+      },
+      {
+        "vraag": "Zet de instelling uit zodat de tweede opdracht lukt. Wat staat er na COMMIT?",
+        "antwoord": "Sam €70 en Noor €80, samen €150. Beide opdrachten zijn gelukt en blijven."
+      },
+      {
+        "vraag": "Waarom wil je nooit alleen de eerste opdracht laten staan?",
+        "antwoord": "Dan is er €30 verdwenen: Sam is het kwijt en Noor heeft het niet gekregen. De twee opdrachten horen bij elkaar."
+      }
+    ],
+    "kern": "Een transactie zet opdrachten bij elkaar die samen slagen (COMMIT) of samen worden teruggedraaid (ROLLBACK). Er gebeurt alles of niets."
   }
 ]

@@ -113,5 +113,31 @@
       }
     ],
     "kern": "Elke verdubbeling van het aantal opties kost een vast stukje tijd extra. De keuzetijd groeit dus langzaam, maar opties kosten altijd tijd."
+  },
+  {
+    "component": "Tikdata",
+    "dia": 4,
+    "slug": "tikproef-breedte-en-afstand",
+    "titel": "Breedte en afstand van een doel",
+    "intro": "Hoe snel je een knop raakt, hangt af van hoe groot hij is en hoe ver hij weg staat. Bij een tikproef tik je tien seconden lang om en om met een pen op twee vlakken en tel je de tikken in de vlakken. Er zijn vier borden: bord 1 heeft brede vlakken (30 mm) dicht bij elkaar (60 mm tussen de middens), bord 2 smalle vlakken (5 mm) dichtbij, bord 3 brede vlakken ver uit elkaar (180 mm) en bord 4 smalle vlakken ver uit elkaar. Je ziet hier de uitslagen als balken. Klik op **Voorbeeld** voor verzonnen uitslagen, of vul bij elk bord zelf het gemiddelde in.",
+    "opdrachten": [
+      {
+        "vraag": "Klik op **Voorbeeld**. Welk bord geeft de meeste tikken en welk de minste?",
+        "antwoord": "Bord 1 (breed, dichtbij) geeft de meeste tikken, 38. Bord 4 (smal, ver) geeft de minste, 16."
+      },
+      {
+        "vraag": "Wat kost het meer tikken in het voorbeeld: de vlakken smaller maken of verder weg zetten? Vergelijk met bord 1.",
+        "antwoord": "Smaller maken: van 38 naar 22 tikken, dus 16 minder. Verder weg zetten kost 10 tikken (38 naar 28)."
+      },
+      {
+        "vraag": "Wat gebeurt er met de tikken als je allebei doet, smal en ver?",
+        "antwoord": "Je zakt naar 16 tikken. Dat is minder dan wanneer je alleen smaller maakt of alleen verder weg zet, want beide maken het raken moeilijker."
+      },
+      {
+        "vraag": "Vul zelf waarden in die laten zien dat breedte niets uitmaakt. Welk patroon moet je dan invullen?",
+        "antwoord": "Bord 1 en 2 krijgen hetzelfde getal, en bord 3 en 4 ook. Dan telt alleen de afstand. In echte metingen zie je dat niet."
+      }
+    ],
+    "kern": "Een klein doel dat ver weg staat, raak je langzamer dan een groot doel dichtbij. Meten laat zien dat zowel de breedte als de afstand uitmaken."
   }
 ]

@@ -122,5 +122,49 @@
       }
     ],
     "kern": "Bij De Morgan gaat een NOT voor een haakje naar binnen en wisselen AND en OR van plaats. Twee keer NOT heft elkaar op."
+  },
+  {
+    "component": "Gelijkwaardig",
+    "slug": "tautologie-en-contradictie",
+    "titel": "Tautologie en contradictie",
+    "stappen": 5,
+    "intro": "Met een waarheidstabel kun je zeker weten of twee formules hetzelfde doen: reken ze voor elke stand van de ingangen uit en vergelijk de kolommen. Zijn die rij voor rij gelijk, dan zijn de formules **gelijkwaardig**. Met dezelfde tabel zie je ook formules die altijd 1 of altijd 0 geven. Kies bovenaan een voorbeeld en klik op **Volgende** om de rijen een voor een in te vullen.",
+    "begrippen": [
+      {
+        "term": "Waarheidstabel",
+        "uitleg": "Een tabel met op elke rij één mogelijke stand van de ingangen en de uitkomst die daarbij hoort. Met twee ingangen zijn er vier rijen."
+      },
+      {
+        "term": "AND, OR en NOT",
+        "uitleg": "AND betekent 'en': 1 alleen als beide bits 1 zijn. OR betekent 'of': 1 als minstens één bit 1 is. NOT draait een bit om: 0 wordt 1 en 1 wordt 0."
+      },
+      {
+        "term": "Tautologie",
+        "uitleg": "Een formule die voor elke stand van de ingangen 1 geeft. Hij is altijd waar."
+      },
+      {
+        "term": "Contradictie",
+        "uitleg": "Een formule die voor elke stand van de ingangen 0 geeft. Hij is nooit waar."
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Kies **Twee formules vergelijken**. Zijn de twee kolommen op elke rij gelijk? Wat zegt dat over de formules?",
+        "antwoord": "Ja: in beide kolommen staat 1, 1, 1, 0. De formules `NOT (A AND B)` en `(NOT A) OR (NOT B)` zijn gelijkwaardig. Dat is de wet van De Morgan."
+      },
+      {
+        "vraag": "Kies **Altijd 1**. Wat komt er in de kolom en hoe heet zo'n formule?",
+        "antwoord": "In beide rijen een 1: als A = 0 is NOT A gelijk aan 1, als A = 1 is A zelf 1. Zo'n formule heet een tautologie."
+      },
+      {
+        "vraag": "Kies **Altijd 0**. Waarom kan `A AND (NOT A)` nooit 1 zijn?",
+        "antwoord": "Voor een 1 moeten A en NOT A allebei 1 zijn, maar NOT A is altijd het tegenovergestelde van A. Dus de uitkomst is altijd 0: een contradictie."
+      },
+      {
+        "vraag": "Wat is de uitkomst van `(A OR (NOT A)) AND (A AND (NOT A))`, wat A ook is?",
+        "antwoord": "Altijd 0. Het linkerdeel is een tautologie (altijd 1) en het rechterdeel een contradictie (altijd 0), en 1 AND 0 is 0."
+      }
+    ],
+    "kern": "Twee formules zijn gelijkwaardig als hun kolommen in de waarheidstabel op elke rij gelijk zijn. Een formule die altijd 1 geeft is een tautologie, een formule die altijd 0 geeft een contradictie."
   }
 ]

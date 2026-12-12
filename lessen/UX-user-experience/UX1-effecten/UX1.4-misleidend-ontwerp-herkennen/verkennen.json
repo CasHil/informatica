@@ -95,5 +95,45 @@
       }
     ],
     "kern": "Misleidend ontwerp werkt door moeite (doen), druk (voelen) of iets verstoppen (denken). Het is dezelfde indeling als denken, doen en voelen."
+  },
+  {
+    "component": "Afrekenscherm",
+    "slug": "trucs-bij-het-afrekenen",
+    "titel": "Trucs bij het afrekenen",
+    "stappen": 0,
+    "intro": "Sommige afrekenschermen zijn zo gemaakt dat je meer betaalt of meer weggeeft dan je wilde. Zulke trucs heten misleidend ontwerp (dark patterns). Hier zie je één afrekenscherm voor een concertkaartje met drie trucs. Zet ze met de vakjes bovenaan aan of uit en zie wat er verandert. Onder het scherm staat wat je echt betaalt. Het vakje voor de verzekering werkt zelf ook.",
+    "begrippen": [
+      {
+        "term": "Vooraf aangevinkt",
+        "uitleg": "Een keuze die al is aangezet voordat jij iets doet. Veel mensen lezen het niet en laten het staan."
+      },
+      {
+        "term": "Confirmshaming",
+        "uitleg": "Een weigerknop met een tekst die je een slecht gevoel geeft, bijvoorbeeld „Nee, ik betaal liever te veel”. Zo voelt nee zeggen dom of zelfzuchtig."
+      },
+      {
+        "term": "Verborgen kosten",
+        "uitleg": "Kosten die pas laat of heel klein getoond worden, zodat de prijs eerst lager lijkt dan hij is."
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Laat alle drie de trucs aan en vink niets aan of uit. Wat betaal je, en welk bedrag lijkt het scherm te vragen?",
+        "antwoord": "Je betaalt € 53,00: € 39,00 voor het kaartje, € 6,50 servicekosten en € 7,50 voor de verzekering die al was aangevinkt. Bovenaan staat alleen € 39,00."
+      },
+      {
+        "vraag": "Haal het vinkje bij de verzekering weg. Wat betaal je nu?",
+        "antwoord": "€ 45,50. Met één klik bespaar je € 7,50, maar alleen als je het merkt."
+      },
+      {
+        "vraag": "Zet alle trucs uit. Wat valt je op aan het scherm?",
+        "antwoord": "De verzekering staat uit, „Nee, bedankt” is een net zo duidelijke knop als „Ja, graag”, en alle regels staan met het totaal in beeld. Je betaalt € 45,50 en weet dat vooraf."
+      },
+      {
+        "vraag": "Zet alleen **Confirmshaming** aan. Kost het je direct geld?",
+        "antwoord": "Nee, het bedrag verandert niet. De truc werkt op je gevoel: wie zich beschaamd voelt, kiest eerder „Ja”. Misleiding hoeft dus niet over geld te gaan."
+      }
+    ],
+    "kern": "Misleidende trucs spelen in op wat mensen niet lezen of niet willen voelen. Een eerlijk scherm laat alle kosten zien, zet niets vooraf aan en maakt ja en nee even duidelijk."
   }
 ]

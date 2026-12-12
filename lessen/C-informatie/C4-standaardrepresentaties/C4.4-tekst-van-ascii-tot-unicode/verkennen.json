@@ -145,5 +145,41 @@
       { "vraag": "Waarom schrijf je bij het openen van een bestand `encoding=\"utf-8\"`?", "antwoord": "Zodat de lezer dezelfde afspraak gebruikt als de schrijver. Anders krijg je rommel of een foutmelding." }
     ],
     "kern": "Een bestand bevat alleen bytes. Je leest het goed als je dezelfde afspraak (encoding) gebruikt als degene die het schreef."
+  },
+  {
+    "component": "AsciiTabel",
+    "slug": "ascii-tabel",
+    "titel": "De ASCII-tabel",
+    "stappen": 0,
+    "intro": "Een computer slaat letters op als getallen. In de ASCII-tabel heeft elk van de 128 tekens een eigen nummer, bijvoorbeeld 65 voor de A. Dat nummer staat in de computer als zeven bits. In Python vraag je het nummer van een teken op met `ord` en het teken bij een nummer met `chr`. Klik op een teken in het raster om te zien wat het nummer, de bits en de Python-opdrachten zijn. Met **Volgende** en **Vorige** loop je door de tabel.",
+    "begrippen": [
+      {
+        "term": "Bit",
+        "uitleg": "Een 0 of een 1. Met zeven bits maak je 128 verschillende codes: de nummers 0 tot en met 127."
+      },
+      {
+        "term": "Stuurcode",
+        "uitleg": "Een teken dat je niet ziet maar dat iets doet, zoals een nieuwe regel (nummer 10) of een tab (nummer 9). Ze staan grijs in de tabel."
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Wat is het nummer van de A? Kies daarna de a. Wat valt je op?",
+        "antwoord": "A is 65 en a is 97. Het verschil is 32: bij elke letter is de kleine letter 32 hoger dan de hoofdletter."
+      },
+      {
+        "vraag": "Wat is het nummer van het cijfer 0? Is dat ook het getal 0?",
+        "antwoord": "Het teken 0 heeft nummer 48. Het is dus iets anders dan het getal 0: het is een teken met een eigen code. Het cijfer 5 heeft nummer 53."
+      },
+      {
+        "vraag": "Wat geeft `chr(100)`? Zoek het eerst uit met het raster en reken daarna na.",
+        "antwoord": "De letter d. Het nummer 100 staat bij de kleine d, want a is 97, b 98, c 99 en d 100."
+      },
+      {
+        "vraag": "Zoek de spatie in de tabel. Is het een teken met een nummer?",
+        "antwoord": "Ja, nummer 32. Elke spatie in een tekst is dus ook een nummer in het geheugen."
+      }
+    ],
+    "kern": "In ASCII heeft elk teken een nummer van 0 tot en met 127, opgeslagen in zeven bits. `ord` geeft het nummer van een teken, en `chr` geeft het teken bij een nummer."
   }
 ]

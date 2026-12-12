@@ -174,5 +174,41 @@
       }
     ],
     "kern": "Je kunt de uitkomst van een schakeling voor elke stand van de schakelaars volgen door de draden af te lopen, van links naar rechts."
+  },
+  {
+    "component": "Poortenboek",
+    "slug": "poorten-en-waarheidstabellen",
+    "titel": "Poorten en hun tabellen",
+    "stappen": 4,
+    "intro": "Een computerchip rekent met poorten: kleine schakelingen die uit een of twee bits een nieuwe bit maken. Elke poort heeft een eigen tekening, zodat je in een schema meteen ziet wat hij doet. Onder de tekening staat zijn waarheidstabel: voor elke stand van de ingangen de uitkomst. Klik op **Volgende** om de vier poorten een voor een te zien.",
+    "begrippen": [
+      {
+        "term": "Bit",
+        "uitleg": "Een 0 of een 1, zoals een schakelaar die uit of aan staat."
+      },
+      {
+        "term": "Ingang en uitgang",
+        "uitleg": "De draden links van een poort zijn de ingangen: daar komen bits binnen. De draad rechts is de uitgang: daar komt het resultaat uit."
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "In welke rijen geeft AND een 1, en in welke rijen OR?",
+        "antwoord": "AND alleen bij 1 en 1: één rij. OR in drie rijen: 0 en 1, 1 en 0, en 1 en 1."
+      },
+      {
+        "vraag": "Wat is het verschil tussen de kolom van AND en die van NAND?",
+        "antwoord": "Elke uitkomst is omgedraaid. AND geeft 0, 0, 0, 1 en NAND geeft 1, 1, 1, 0. De poort NAND is een AND met een NOT erachter."
+      },
+      {
+        "vraag": "Hoe herken je de NOT-poort aan zijn tekening en zijn tabel?",
+        "antwoord": "Hij heeft maar één ingang en een rondje aan de uitgang. De tabel heeft maar twee rijen: 0 wordt 1 en 1 wordt 0."
+      },
+      {
+        "vraag": "Je stopt twee keer een NOT achter elkaar. Wat komt er uit als er een 1 in gaat?",
+        "antwoord": "Weer een 1: de eerste NOT maakt er 0 van, de tweede maakt er weer 1 van."
+      }
+    ],
+    "kern": "Elke poort heeft een eigen tekening en een eigen waarheidstabel. AND geeft 1 als beide ingangen 1 zijn, OR als minstens één, NOT draait om, en een rondje aan de uitgang betekent omdraaien."
   }
 ]

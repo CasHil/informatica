@@ -108,5 +108,90 @@
       }
     ],
     "kern": "Trainen is stapjes bijstellen: probeer iets nieuws, houd het alleen als de fout kleiner wordt. Dat werkt ook als er miljoenen knoppen zijn."
+  },
+  {
+    "component": "VerwarringsTabel",
+    "slug": "verwarringsmatrix",
+    "titel": "Verwarringsmatrix",
+    "stappen": 12,
+    "intro": "Hoe goed is een model dat ja of nee zegt? Een percentage goed vertelt niet alles, want je kunt op twee manieren fout zitten. Een spamfilter krijgt hier twaalf mails die hij nog nooit zag. Wij weten bij elke mail of het echt spam is. Klik op **Volgende**: elke mail komt in een van de vier vakjes van de tabel, en onder de tabel zie je de score.",
+    "begrippen": [
+      {
+        "term": "Spam",
+        "uitleg": "Ongewenste mail, zoals reclame of oplichting."
+      },
+      {
+        "term": "Vals alarm",
+        "uitleg": "Het model zegt „spam”, maar de mail was in werkelijkheid gewoon goed. Je mist dan een mail die je wilde lezen."
+      },
+      {
+        "term": "Gemiste spam",
+        "uitleg": "Het model zegt „geen spam”, maar het was spam. De mail komt gewoon in je inbox."
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Voorspel eerst hoeveel van de vier spammails het filter mist en hoeveel valse alarmen er komen. Klik daarna naar het eind.",
+        "antwoord": "Het filter mist 2 van de 4 spammails (mail 5 en 11) en geeft 1 vals alarm (mail 6)."
+      },
+      {
+        "vraag": "Het filter heeft 9 van de 12 goed, dus 75%. Een filter dat nooit iets als spam aanmerkt, heeft er 8 van de 12 goed. Hoeveel procent is dat, en wat zegt dat over 75%?",
+        "antwoord": "8 van 12 is 67%. Een filter dat niets doet, scoort dus al bijna even hoog, omdat de meeste mails geen spam zijn. Een percentage goed zegt weinig als de ene soort veel vaker voorkomt."
+      },
+      {
+        "vraag": "Welk vakje geeft de grootste ergernis voor de gebruiker: vals alarm of gemiste spam? Leg uit.",
+        "antwoord": "Dat hangt af van de mail. Bij een filter voor reclame is een gemiste spammail irritant, maar een vals alarm kan een belangrijke mail kosten. Bij een filter voor gevaarlijke mails is missen erger. Daarom kijk je naar beide vakjes en niet naar één percentage."
+      }
+    ],
+    "kern": "De verwarringsmatrix telt vier uitkomsten: goed herkend, goed afgewezen, vals alarm en gemist. Het percentage goed verbergt welke fout het model maakt, dus kijk naar de vakjes."
+  },
+  {
+    "component": "TrainTestSplit",
+    "slug": "trainen-en-testen",
+    "titel": "Trainen en testen",
+    "stappen": 0,
+    "intro": "Een model leert van voorbeelden, maar je wilt weten hoe het gaat met voorbeelden die het nog nooit zag. Daarom houd je een deel van je gegevens apart als test. Hier staan veertig leerlingen: uren geoefend en het cijfer dat ze haalden. Een lijn leert van een deel van hen (volle stippen) en wordt getest op de rest (open stippen). Schuif met de balk hoeveel leerlingen voor het trainen zijn en kijk naar de twee foutcijfers.",
+    "begrippen": [
+      {
+        "term": "Trainingsdata",
+        "uitleg": "De voorbeelden waar het model van leert."
+      },
+      {
+        "term": "Testdata",
+        "uitleg": "Voorbeelden die je apart houdt. Het model ziet ze nooit tijdens het leren, zodat je eerlijk kunt meten hoe goed het is op iets nieuws."
+      },
+      {
+        "term": "Fout",
+        "uitleg": "Hoe ver de lijn gemiddeld naast de echte cijfers zit (het verschil, in het kwadraat, gemiddeld over de leerlingen). Kleiner is beter."
+      }
+    ],
+    "instellingen": {
+      "graad": {
+        "label": "Hoe buigzaam is de lijn?",
+        "uitleg": "1 is een rechte lijn, hogere getallen geven een lijn met meer bochten. Standaard 6.",
+        "min": 1,
+        "max": 8,
+        "stap": 1
+      }
+    },
+    "opdrachten": [
+      {
+        "vraag": "Zet de schuif op 10% en kijk naar beide fouten. Zet hem daarna op 90%. Wat gebeurt er met de fout op de trainingsdata en op de testdata?",
+        "antwoord": "Bij 10% (4 leerlingen) leert de lijn bijna perfect: de fout op de trainingsdata is 0,00 en op de testdata 1,53. Bij 90% (36 leerlingen) is de fout op de trainingsdata 0,76 en op de testdata 1,30. Met meer voorbeelden past de lijn minder precies op de training, maar beter op nieuwe leerlingen."
+      },
+      {
+        "vraag": "Zet de schuif op 50% en probeer bij **Probeer zelf** graad 1, 2 en 6. Welke lijn is het best op de testdata?",
+        "antwoord": "Graad 2 is het beste op de test: 1,08. Graad 1 (rechte lijn) geeft 1,29 op de training en 1,96 op de test: te simpel, beide fouten zijn groot. Graad 6 geeft 0,37 en 2,11: heel mooi op de training, slechter op de test dan graad 2."
+      },
+      {
+        "vraag": "Waarom is de fout op de trainingsdata meestal kleiner dan op de testdata?",
+        "antwoord": "De lijn is gemaakt om precies op de trainingsvoorbeelden te passen, ook op het toeval dat erin zit. De testleerlingen hebben ander toeval, dus daar past de lijn minder goed."
+      },
+      {
+        "vraag": "Zet graad op 2 en de schuif op 90%. De fout op de testdata (0,25) is nu kleiner dan op de trainingsdata (0,83). Hoe kan dat?",
+        "antwoord": "Er blijven maar 4 leerlingen over om te testen, en die liggen toevallig dicht bij de lijn. Een test op zo weinig voorbeelden is onbetrouwbaar. Houd daarom genoeg voorbeelden over voor de test."
+      }
+    ],
+    "kern": "Test een model altijd op voorbeelden die het nooit zag, want op zijn trainingsdata scoort het te mooi. Je hebt genoeg voorbeelden nodig voor beide delen: te weinig om van te leren, of te weinig om op te testen, geeft een slecht beeld."
   }
 ]

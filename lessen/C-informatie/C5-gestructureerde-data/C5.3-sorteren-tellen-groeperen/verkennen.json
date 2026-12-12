@@ -130,5 +130,41 @@
       }
     ],
     "kern": "Een zoekopdracht kiest eerst de rijen (WHERE), maakt dan groepen (GROUP BY) en zet het resultaat ten slotte in volgorde (ORDER BY)."
+  },
+  {
+    "component": "GroepRekenen",
+    "slug": "avg-min-max",
+    "titel": "AVG, MIN en MAX",
+    "begrippen": [
+      {
+        "term": "GROUP BY",
+        "uitleg": "Deelt de rijen van een tabel in groepen: rijen met dezelfde waarde in een kolom komen samen. Hier is dat het vak waar een cijfer bij hoort."
+      },
+      {
+        "term": "Rekenfunctie",
+        "uitleg": "Een functie die een hele groep waarden samenvouwt tot één getal, zoals het aantal (`COUNT`), het gemiddelde (`AVG`), het kleinste (`MIN`) of het grootste (`MAX`)."
+      }
+    ],
+    "intro": "Een tabel met cijfers heeft veel rijen, maar vaak wil je per vak één getal: hoeveel cijfers, wat is het gemiddelde, wat is de hoogste score. Daarvoor deel je de cijfers met **GROUP BY** in groepen en laat je een rekenfunctie elke groep samenvouwen tot één getal. Je ziet de 24 cijfers verdeeld over drie vakken. Klik op **Volgende** en kijk wat COUNT, AVG, MIN en MAX met dezelfde groepen doen.",
+    "stappen": 4,
+    "opdrachten": [
+      {
+        "vraag": "Voorspel: welk vak heeft het hoogste gemiddelde? Klik naar AVG om het te controleren.",
+        "antwoord": "Informatica, met gemiddeld 7,3. Wiskunde heeft 6,8 en Engels 6,6."
+      },
+      {
+        "vraag": "Waarom is MIN bij Engels 4,0, terwijl het gemiddelde 6,6 is?",
+        "antwoord": "MIN kijkt alleen naar het laagste cijfer van de groep. Het gemiddelde telt alle 6 cijfers van Engels mee."
+      },
+      {
+        "vraag": "Hoeveel cijfers heeft elk vak, en hoeveel zijn dat samen?",
+        "antwoord": "Wiskunde 10, Engels 6 en Informatica 8: samen 24, evenveel als de tabel rijen heeft."
+      },
+      {
+        "vraag": "Bij MAX zie je 9,0 bij twee vakken. Wat krijgt de uitkomst als twee cijfers in een groep dezelfde hoogste waarde hebben?",
+        "antwoord": "Nog steeds één getal. MAX geeft de hoogste waarde, niet het aantal keren dat hij voorkomt."
+      }
+    ],
+    "kern": "GROUP BY maakt groepen en een rekenfunctie als COUNT, AVG, MIN of MAX vouwt elke groep samen tot één getal."
   }
 ]

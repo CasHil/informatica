@@ -244,5 +244,98 @@
         "uitleg": "Een opdracht die bij een waarde hoort en die je met een punt aanroept, zoals `naam.upper()`. Een tekstmethode geeft een nieuwe tekst terug."
       }
     ]
+  },
+  {
+    "component": "TekstOnveranderlijk",
+    "slug": "tekst-is-onveranderlijk",
+    "titel": "Teksten zijn onveranderlijk",
+    "stappen": 4,
+    "intro": "Een tekst in Python is een rij tekens, elk met een nummer. Je kunt een teken lezen, maar niet op zijn plek door een ander vervangen. Wil je een andere tekst, dan bouw je een nieuwe. Links staat de code, rechts de tekens in vakjes. Klik op **Volgende** en kijk wat er gebeurt als je het eerste teken probeert te veranderen.",
+    "begrippen": [
+      {
+        "term": "Index",
+        "uitleg": "Het nummer van een teken in een tekst. Python telt vanaf 0, dus het eerste teken heeft nummer 0."
+      },
+      {
+        "term": "woord[1:]",
+        "uitleg": "Alle tekens vanaf nummer 1 tot het einde. Van \"kat\" is dat \"at\"."
+      },
+      {
+        "term": "TypeError",
+        "uitleg": "Een foutmelding van Python als je iets doet wat dit type waarde niet kan, zoals een teken in een tekst vervangen."
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Voorspel wat `print(woord, nieuw)` laat zien. Ga dan naar de laatste stap.",
+        "antwoord": "kat bat. De tekst `woord` is niet veranderd; `nieuw` is een aparte tekst."
+      },
+      {
+        "vraag": "Waarom is `woord` aan het eind nog steeds \"kat\", ook al staat er \"bat\" naast?",
+        "antwoord": "Een tekst verandert nooit. `\"b\" + woord[1:]` maakt een nieuwe tekst van een los teken en een stuk van de oude."
+      },
+      {
+        "vraag": "Hoe maak je van \"kat\" de tekst \"kap\"?",
+        "antwoord": "Neem het begin en voeg het nieuwe teken toe: `nieuw = woord[:2] + \"p\"`. Dat is \"ka\" + \"p\"."
+      }
+    ],
+    "kern": "Je kunt geen teken in een tekst vervangen: dat geeft een TypeError. Bouw in plaats daarvan een nieuwe tekst van stukken van de oude."
+  },
+  {
+    "component": "TekstSnijden",
+    "slug": "een-stuk-uit-een-tekst",
+    "titel": "Een stuk uit een tekst",
+    "stappen": 3,
+    "props": {
+      "woord": "zonnebloem",
+      "start": 1,
+      "stop": 4
+    },
+    "intro": "Met `woord[start:stop]` haal je een stuk uit een tekst. Denk aan streepjes tussen de vakjes met tekens, die je kunt zien als de plekken waar je knipt. Het stuk begint bij het streepje `start` en eindigt bij het streepje `stop`. Klik op **Volgende** en volg eerst het start-streepje, dan het stop-streepje. Verander daarna bij 'Probeer zelf' de getallen.",
+    "begrippen": [
+      {
+        "term": "Index",
+        "uitleg": "Het nummer van een plek in een tekst. Python telt vanaf 0, dus het eerste teken staat bij 0."
+      },
+      {
+        "term": "Slice",
+        "uitleg": "Een stuk van een tekst, gemaakt met `woord[start:stop]`. Het resultaat is weer een tekst."
+      }
+    ],
+    "instellingen": {
+      "start": {
+        "label": "start",
+        "uitleg": "Het streepje waar het stuk begint (0 tot en met 10).",
+        "min": 0,
+        "max": 10,
+        "stap": 1
+      },
+      "stop": {
+        "label": "stop",
+        "uitleg": "Het streepje waar het stuk eindigt (0 tot en met 10).",
+        "min": 0,
+        "max": 10,
+        "stap": 1
+      }
+    },
+    "opdrachten": [
+      {
+        "vraag": "Voorspel wat `woord[1:4]` geeft bij \"zonnebloem\". Ga naar de laatste stap.",
+        "antwoord": "\"onn\": de tekens op nummer 1, 2 en 3. Het teken op nummer 4 (de e) hoort er niet meer bij."
+      },
+      {
+        "vraag": "Hoeveel tekens heeft het stuk, en hoe reken je dat uit?",
+        "antwoord": "Stop min start: 4 - 1 = 3 tekens."
+      },
+      {
+        "vraag": "Hoe haal je \"bloem\" uit \"zonnebloem\"?",
+        "antwoord": "Zet start op 5 en stop op 10: `woord[5:10]`. De b staat op nummer 5 en de m op nummer 9."
+      },
+      {
+        "vraag": "Zet start en stop allebei op 4. Wat krijg je, en wat als start groter is dan stop?",
+        "antwoord": "Een lege tekst \"\", en geen foutmelding. Hetzelfde gebeurt als start groter is dan stop: er valt niets tussen de streepjes."
+      }
+    ],
+    "kern": "`woord[start:stop]` geeft de tekens vanaf nummer start tot (maar niet met) nummer stop. Het stuk heeft stop min start tekens."
   }
 ]

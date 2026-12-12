@@ -64,5 +64,41 @@
       }
     ],
     "kern": "In elke stap reken je met de waarden van het begin van de stap: eerst de plaats, daarna de snelheid."
+  },
+  {
+    "component": "TijdstapFout",
+    "slug": "fout-en-tijdstap",
+    "titel": "Fout en tijdstap",
+    "stappen": 4,
+    "intro": "Een computer rekent een beweging niet in één keer uit, maar in kleine stukjes tijd: **tijdstappen**. Hoe kleiner de stap, hoe nauwkeuriger het antwoord, maar hoe meer rekenwerk. Hier valt een bal 2 seconden. De gele lijn is het exacte antwoord, 19,6 meter. Klik op **Volgende**: de computer rekent de val achter elkaar met een tijdstap van 1, 0,1 en 0,01 seconde, en rechts staat hoe ver hij ernaast zit.",
+    "begrippen": [
+      {
+        "term": "Tijdstap",
+        "uitleg": "Een klein stukje tijd waarin de computer één keer rekent. In zo'n stap neemt hij de snelheid als constant."
+      },
+      {
+        "term": "Fout",
+        "uitleg": "Het verschil tussen het antwoord van de computer en het exacte antwoord."
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Voorspel eerst: wat gebeurt er met de fout als je de tijdstap tien keer kleiner maakt? Kijk bij de stap met het overzicht.",
+        "antwoord": "De fout wordt ongeveer tien keer kleiner: 9,8 m bij 1 s, 0,98 m bij 0,1 s en 0,098 m bij 0,01 s."
+      },
+      {
+        "vraag": "Hoeveel berekeningen doet de computer bij elke tijdstap, en wat zegt dat over de prijs van nauwkeurigheid?",
+        "antwoord": "2, 20 en 200 berekeningen. Tien keer zo nauwkeurig kost tien keer zoveel rekenwerk."
+      },
+      {
+        "vraag": "Is het antwoord van de computer te hoog of te laag? Kijk naar de lijnen en leg uit waarom.",
+        "antwoord": "Te laag: de lijn blijft onder de gele. In elke stap gebruikt de computer de snelheid van het begin van de stap, en die is te klein omdat de bal nog versnelt."
+      },
+      {
+        "vraag": "Bij welke tijdstap zit de computer binnen 1 meter van het goede antwoord, en bij welke binnen 10 centimeter?",
+        "antwoord": "Binnen 1 meter bij 0,1 s (fout 0,98 m), binnen 10 centimeter bij 0,01 s (fout 0,098 m)."
+      }
+    ],
+    "kern": "Een kleinere tijdstap geeft een kleinere fout, hier ongeveer evenredig, maar kost meer rekenwerk. Je kiest een stap die nauwkeurig genoeg is zonder dat de computer er eindeloos over doet."
   }
 ]

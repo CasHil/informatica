@@ -6,13 +6,28 @@
     "titel": "Invoer met input",
     "intro": "Met `input()` vraagt je programma de gebruiker iets te typen en bewaart het antwoord in een variabele. Wat je terugkrijgt is altijd tekst, ook als de gebruiker cijfers typt. Links staat het programma, rechts het geheugen en de uitvoer. Klik op **Volgende**: dan voert de computer één regel uit. Kijk goed naar wat er in het vakje `leeftijd` komt te staan, vooral naar de aanhalingstekens.",
     "begrippen": [
-      { "term": "Variabele", "uitleg": "Een vakje in het geheugen met een naam erop, waarin je één waarde bewaart." },
-      { "term": "Tekst", "uitleg": "In Python staat tekst tussen aanhalingstekens, zoals `\"15\"`. Dat is iets anders dan het getal `15`, ook al lijkt het erop." }
+      {
+        "term": "Variabele",
+        "uitleg": "Een vakje in het geheugen met een naam erop, waarin je één waarde bewaart."
+      },
+      {
+        "term": "Tekst",
+        "uitleg": "In Python staat tekst tussen aanhalingstekens, zoals `\"15\"`. Dat is iets anders dan het getal `15`, ook al lijkt het erop."
+      }
     ],
     "opdrachten": [
-      { "vraag": "Wat zit er in het vakje `leeftijd` na regel 1? Waaraan zie je dat?", "antwoord": "De tekst `\"15\"`, met aanhalingstekens. `input()` geeft altijd tekst terug, ook als je cijfers typt." },
-      { "vraag": "Voorspel wat `dubbel` wordt voordat je klikt. Klopt het?", "antwoord": "`\"1515\"`. Een plus tussen twee teksten plakt ze aan elkaar. Het programma telt niet op." },
-      { "vraag": "Wat staat er op het scherm na regel 3?", "antwoord": "`Dubbel: 1515` en niet 30." }
+      {
+        "vraag": "Wat zit er in het vakje `leeftijd` na regel 1? Waaraan zie je dat?",
+        "antwoord": "De tekst `\"15\"`, met aanhalingstekens. `input()` geeft altijd tekst terug, ook als je cijfers typt."
+      },
+      {
+        "vraag": "Voorspel wat `dubbel` wordt voordat je klikt. Klopt het?",
+        "antwoord": "`\"1515\"`. Een plus tussen twee teksten plakt ze aan elkaar. Het programma telt niet op."
+      },
+      {
+        "vraag": "Wat staat er op het scherm na regel 3?",
+        "antwoord": "`Dubbel: 1515` en niet 30."
+      }
     ],
     "kern": "`input()` geeft altijd tekst. Een `+` tussen twee teksten plakt ze aan elkaar, ook als er cijfers in staan."
   },
@@ -23,14 +38,32 @@
     "titel": "Datatypes in Python",
     "intro": "Elke waarde in Python heeft een type: het soort waarde dat het is, bijvoorbeeld tekst of een getal. Met `type()` vraag je dat aan Python. Links staan drie regels, rechts de uitvoer. Klik op **Volgende**: dan voert de computer één regel uit en zie je wat Python antwoordt. Voorspel het antwoord eerst.",
     "begrippen": [
-      { "term": "str", "uitleg": "Een tekst, zoals `\"15\"`. Het staat altijd tussen aanhalingstekens. De naam komt van het Engelse *string*." },
-      { "term": "int", "uitleg": "Een geheel getal, zoals `15`, zonder aanhalingstekens en zonder punt." },
-      { "term": "float", "uitleg": "Een getal met cijfers achter de komma, zoals `1.5`. Python gebruikt een punt in plaats van een komma." }
+      {
+        "term": "str",
+        "uitleg": "Een tekst, zoals `\"15\"`. Het staat altijd tussen aanhalingstekens. De naam komt van het Engelse *string*."
+      },
+      {
+        "term": "int",
+        "uitleg": "Een geheel getal, zoals `15`, zonder aanhalingstekens en zonder punt."
+      },
+      {
+        "term": "float",
+        "uitleg": "Een getal met cijfers achter de komma, zoals `1.5`. Python gebruikt een punt in plaats van een komma."
+      }
     ],
     "opdrachten": [
-      { "vraag": "Er staat `\"15\"` en `15`. Dat lijkt hetzelfde. Wat antwoordt Python bij allebei?", "antwoord": "`\"15\"` is `str` (tekst), `15` is `int` (een heel getal). Aanhalingstekens maken het een tekst." },
-      { "vraag": "Wat is het verschil tussen `15` en `1.5` voor Python?", "antwoord": "`15` is een `int`, `1.5` een `float`: een getal met een punt, een kommagetal." },
-      { "vraag": "Aan welk teken zie je in de code meteen of iets tekst is?", "antwoord": "Aan de aanhalingstekens. Staan ze eromheen, dan is het een `str`." }
+      {
+        "vraag": "Er staat `\"15\"` en `15`. Dat lijkt hetzelfde. Wat antwoordt Python bij allebei?",
+        "antwoord": "`\"15\"` is `str` (tekst), `15` is `int` (een heel getal). Aanhalingstekens maken het een tekst."
+      },
+      {
+        "vraag": "Wat is het verschil tussen `15` en `1.5` voor Python?",
+        "antwoord": "`15` is een `int`, `1.5` een `float`: een getal met een punt, een kommagetal."
+      },
+      {
+        "vraag": "Aan welk teken zie je in de code meteen of iets tekst is?",
+        "antwoord": "Aan de aanhalingstekens. Staan ze eromheen, dan is het een `str`."
+      }
     ],
     "kern": "Elke waarde heeft een type: `str` voor tekst, `int` voor een heel getal en `float` voor een kommagetal. Met `type()` vraag je het op."
   },
@@ -40,8 +73,14 @@
     "titel": "Plus bij tekst en getallen",
     "intro": "Het plusteken doet niet altijd hetzelfde. Wat het doet, hangt af van het type van de waarden ernaast: een getal of een tekst. Hier staan drie sommen met een plus. Onder elke waarde staat het type, en rechts van de pijl staat eerst een vraagteken. Klik op **Volgende** om de uitkomst te zien en de volgende som erbij te halen. Voorspel steeds eerst wat er uitkomt.",
     "begrippen": [
-      { "term": "Type", "uitleg": "Het soort waarde. `int` is een heel getal, `str` is een tekst (met aanhalingstekens)." },
-      { "term": "TypeError", "uitleg": "De foutmelding van Python als je iets doet met waarden waarvan het type dat niet toestaat." }
+      {
+        "term": "Type",
+        "uitleg": "Het soort waarde. `int` is een heel getal, `str` is een tekst (met aanhalingstekens)."
+      },
+      {
+        "term": "TypeError",
+        "uitleg": "De foutmelding van Python als je iets doet met waarden waarvan het type dat niet toestaat."
+      }
     ],
     "onderschriften": [
       "De eerste som: `5 + 3`, twee getallen (`int`). Wat komt eruit?",
@@ -52,9 +91,18 @@
       "Dat kan niet. Python weet niet of hij moet plakken of optellen en geeft een `TypeError`."
     ],
     "opdrachten": [
-      { "vraag": "Voorspel de uitkomst van `5 + 3` met twee getallen. Klik daarna.", "antwoord": "`8`: bij twee getallen (`int`) telt de plus op." },
-      { "vraag": "Nu `\"5\" + \"3\"`, met aanhalingstekens. Wat komt eruit?", "antwoord": "`\"53\"`: bij twee teksten plakt de plus ze aan elkaar. Het resultaat is weer een tekst." },
-      { "vraag": "Wat gebeurt er bij `\"5\" + 3`, een tekst en een getal?", "antwoord": "Een `TypeError`. Python weet niet of hij moet plakken of optellen en zegt dat het niet kan." }
+      {
+        "vraag": "Voorspel de uitkomst van `5 + 3` met twee getallen. Klik daarna.",
+        "antwoord": "`8`: bij twee getallen (`int`) telt de plus op."
+      },
+      {
+        "vraag": "Nu `\"5\" + \"3\"`, met aanhalingstekens. Wat komt eruit?",
+        "antwoord": "`\"53\"`: bij twee teksten plakt de plus ze aan elkaar. Het resultaat is weer een tekst."
+      },
+      {
+        "vraag": "Wat gebeurt er bij `\"5\" + 3`, een tekst en een getal?",
+        "antwoord": "Een `TypeError`. Python weet niet of hij moet plakken of optellen en zegt dat het niet kan."
+      }
     ],
     "kern": "Wat `+` doet, hangt af van het type. Twee getallen worden opgeteld, twee teksten aan elkaar geplakt, en een tekst met een getal mag niet."
   },
@@ -65,14 +113,96 @@
     "titel": "Tekst omzetten met int",
     "intro": "Wat `input()` teruggeeft is tekst, dus je kunt er niet mee rekenen. Met `int()` zet je zo'n tekst om in een echt getal. Links staat het programma, rechts het geheugen en de uitvoer. Klik op **Volgende**: dan voert de computer één regel uit. Let op het verschil tussen de vakjes `tekst` en `leeftijd`.",
     "begrippen": [
-      { "term": "Tekst en getal", "uitleg": "`\"15\"` met aanhalingstekens is een tekst, `15` zonder is een getal. Rekenen kan alleen met het getal." },
-      { "term": "Variabele", "uitleg": "Een vakje in het geheugen met een naam erop, waarin je één waarde bewaart." }
+      {
+        "term": "Tekst en getal",
+        "uitleg": "`\"15\"` met aanhalingstekens is een tekst, `15` zonder is een getal. Rekenen kan alleen met het getal."
+      },
+      {
+        "term": "Variabele",
+        "uitleg": "Een vakje in het geheugen met een naam erop, waarin je één waarde bewaart."
+      }
     ],
     "opdrachten": [
-      { "vraag": "Wat doet regel 2, `leeftijd = int(tekst)`? Kijk naar de twee vakjes in het geheugen.", "antwoord": "`int()` maakt van de tekst `\"15\"` het getal `15`. Het vakje `tekst` blijft `\"15\"`, het nieuwe vakje `leeftijd` bevat 15." },
-      { "vraag": "Wat zou regel 3 doen als `leeftijd` nog tekst was gebleven?", "antwoord": "`\"15\" + 1` is een tekst plus een getal, dus een `TypeError`. Door de omzetting kan de plus nu optellen." },
-      { "vraag": "Wat staat er op het scherm?", "antwoord": "`Volgend jaar: 16`." }
+      {
+        "vraag": "Wat doet regel 2, `leeftijd = int(tekst)`? Kijk naar de twee vakjes in het geheugen.",
+        "antwoord": "`int()` maakt van de tekst `\"15\"` het getal `15`. Het vakje `tekst` blijft `\"15\"`, het nieuwe vakje `leeftijd` bevat 15."
+      },
+      {
+        "vraag": "Wat zou regel 3 doen als `leeftijd` nog tekst was gebleven?",
+        "antwoord": "`\"15\" + 1` is een tekst plus een getal, dus een `TypeError`. Door de omzetting kan de plus nu optellen."
+      },
+      {
+        "vraag": "Wat staat er op het scherm?",
+        "antwoord": "`Volgend jaar: 16`."
+      }
     ],
     "kern": "Wil je met een invoer rekenen, zet hem dan met `int()` om naar een getal. Daarna werkt de plus als optellen."
+  },
+  {
+    "component": "Omzetten",
+    "slug": "int-float-en-str",
+    "titel": "Int, float en str",
+    "stappen": 2,
+    "props": {
+      "waarde": "\"42\"",
+      "functie": "int"
+    },
+    "intro": "Elke waarde in Python heeft een type: tekst (str), geheel getal (int) of kommagetal (float). Wat je met `input()` binnenkrijgt, is altijd tekst, ook als je cijfers typt. Met `int()`, `float()` en `str()` zet je een waarde om naar een ander type, maar dat lukt alleen als de waarde erbij past. Klik op **Volgende** en kijk wat Python met de waarde doet. Probeer daarna andere waarden en functies.",
+    "begrippen": [
+      {
+        "term": "Tekst en getal",
+        "uitleg": "`\"42\"` met aanhalingstekens is een tekst, `42` zonder is een getal. Rekenen kan alleen met een getal."
+      },
+      {
+        "term": "ValueError",
+        "uitleg": "Een foutmelding van Python als de waarde het goede type heeft, maar de verkeerde inhoud, zoals \"abc\" bij `int()`. Het programma stopt."
+      }
+    ],
+    "instellingen": {
+      "waarde": {
+        "label": "Waarde",
+        "uitleg": "Met aanhalingstekens is het een tekst, zonder is het een getal.",
+        "opties": [
+          "\"42\"",
+          "\"3.7\"",
+          "\"abc\"",
+          "\"\"",
+          "42",
+          "3.7"
+        ]
+      },
+      "functie": {
+        "label": "Omzetten met",
+        "uitleg": "De functie die de waarde omzet.",
+        "opties": [
+          "int",
+          "float",
+          "str"
+        ]
+      }
+    },
+    "opdrachten": [
+      {
+        "vraag": "Voorspel wat `int(\"42\")` geeft. Ga dan naar de laatste stap.",
+        "antwoord": "Het gehele getal 42. De tekst staat vol cijfers, dus dat past; nu kun je ermee rekenen."
+      },
+      {
+        "vraag": "Kies de waarde \"abc\" met int. Wat gebeurt er?",
+        "antwoord": "Een ValueError: invalid literal for int() with base 10: 'abc'. Er is geen getal van te maken, dus het programma stopt."
+      },
+      {
+        "vraag": "Kies de tekst \"3.7\" en zet hem om met int, daarna met float. Wat is het verschil?",
+        "antwoord": "Met int krijg je een ValueError: int() snapt een tekst met een punt niet. Met float lukt het wel: het kommagetal 3.7."
+      },
+      {
+        "vraag": "Kies het kommagetal 3.7 (zonder aanhalingstekens) en zet het om met int. Wat komt eruit?",
+        "antwoord": "3. Het stuk achter de komma wordt weggelaten, er wordt niet afgerond."
+      },
+      {
+        "vraag": "Kies 42 met str. Wat is het resultaat, en wat kun je er nu niet meer mee?",
+        "antwoord": "De tekst \"42\". Rekenen werkt er niet meer mee: een plus tussen twee teksten plakt ze aan elkaar."
+      }
+    ],
+    "kern": "`int()`, `float()` en `str()` zetten een waarde om naar een ander type. Het lukt alleen als de inhoud past: `int(\"abc\")` geeft een ValueError."
   }
 ]

@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "component": "Schrapproef",
+    "dia": 4,
+    "slug": "eisen-prioriteren",
+    "titel": "Eisen prioriteren",
+    "intro": "Een eis is iets wat een programma moet kunnen. Je kunt nooit alles bouwen, dus je moet kiezen welke eisen echt nodig zijn. Een handige test is schrappen: haal een eis weg en kijk of het probleem dan nog is opgelost. Noor traint een voetbalteam en wil een Python-programma waarmee ze ziet wie er naar de training komt en of er genoeg spelers zijn. Je ziet negen wensen van Noor. Klik op **Volgende** om steeds één wens te schrappen en te zien wat dat met haar probleem doet.",
+    "begrippen": [
+      {
+        "term": "Probleem van Noor",
+        "uitleg": "De reacties van spelers komen de hele middag binnen. Noor telt zelf wie er komt en of het er genoeg zijn. Dat kost haar tijd en ze vergeet er soms iemand bij."
+      },
+      {
+        "term": "Moet, zou moeten, kan, nu niet",
+        "uitleg": "Vier soorten eisen. **Moet**: zonder deze eis is het probleem niet opgelost. **Zou moeten**: het probleem is opgelost, maar lastiger. **Kan**: je merkt het amper. **Nu niet**: het lost een ander probleem op, of het programma kan het niet."
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Voorspel voor de wens ‘Tonen wie komt en hoeveel’: is Noors probleem nog opgelost zonder deze wens? Klik daarna door tot je de reden ziet.",
+        "antwoord": "Nee. Zonder deze wens weet Noor nog niet wie er komt. Het is een **moet**-eis."
+      },
+      {
+        "vraag": "Waarom is ‘De lijst bewaren in een bestand’ een moet-eis, terwijl bewaren bij sommige programma's een extra is?",
+        "antwoord": "De reacties komen de hele middag binnen. Sluit Noor het programma, dan is alles weg. Voor haar probleem is bewaren dus nodig. Of een eis een moet is, hangt af van het probleem."
+      },
+      {
+        "vraag": "Tel na de laatste stap hoeveel wensen er in elke soort zitten.",
+        "antwoord": "Vier moet-eisen (bewaren, tonen wie komt en hoeveel, aanmeldingen invoeren, melden of er genoeg spelers zijn), één zou-moeten (tonen wie nog niet reageerde), twee kan (rooster, kleuren en logo) en twee nu-niet (doelpunten, herinnering naar ouders). Samen negen."
+      },
+      {
+        "vraag": "Noor wil toch een herinnering naar ouders sturen. Waarom staat die op ‘nu niet’ en niet op ‘zou moeten’?",
+        "antwoord": "Een tekstprogramma kan geen berichten sturen. De eis lost dus een ander probleem op en past niet bij wat het programma kan."
+      }
+    ],
+    "kern": "Schrap in gedachten elke eis en kijk of het probleem dan nog is opgelost. Zo blijkt wat echt moet, wat lastiger wordt, wat je amper merkt en wat niet bij dit programma hoort."
+  }
+]

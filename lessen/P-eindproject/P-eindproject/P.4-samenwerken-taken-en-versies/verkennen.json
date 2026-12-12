@@ -65,5 +65,45 @@
       }
     ],
     "kern": "Met versiebeheer leg je elke werkende versie vast met een boodschap. Gaat er iets mis, dan zie je wat er veranderde en draai je terug zonder iets kwijt te raken."
+  },
+  {
+    "component": "Takenbord",
+    "dia": 14,
+    "slug": "eisen-verdelen-in-taken",
+    "titel": "Eisen verdelen in taken",
+    "intro": "Een lijst met eisen is nog geen plan, want niemand weet wie wat doet en wanneer. Een team maakt er daarom een takenbord van: elke eis wordt in kleine taken geknipt, elke taak krijgt één eigenaar en een afspraak over wanneer hij klaar is. Je ziet de eisen voor een programma dat bijhoudt hoeveel procent van de trainingen een speler aanwezig is. Het team bestaat uit Yara, Lotte, Sam en Daan. Klik op **Volgende** en volg hoe de lijst een bord wordt.",
+    "begrippen": [
+      {
+        "term": "Moet, zou moeten, kan",
+        "uitleg": "De belangrijkheid van een eis. Een **moet**-eis is nodig om het probleem op te lossen, een **zou-moeten**-eis maakt het beter en een **kan**-eis doe je alleen als er tijd over is."
+      },
+      {
+        "term": "Ronde",
+        "uitleg": "Een stuk bouwtijd waarin het team een paar eisen af wil krijgen. Ronde 1 is de eerste."
+      },
+      {
+        "term": "Klaar als",
+        "uitleg": "Een afspraak waaraan je kunt zien dat een taak af is, zonder dat je de eigenaar hoeft te vragen. Bijvoorbeeld: 8 van 10 trainingen geeft 80."
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Welke eisen komen in ronde 1, en waarom?",
+        "antwoord": "Alleen M1, het percentage aanwezig tonen. Het is een moet-eis en het is wat de gebruiker het meest wil. De andere moet-eisen volgen in ronde 2."
+      },
+      {
+        "vraag": "Waarom heeft elke taak één eigenaar en niet 'iedereen'?",
+        "antwoord": "Als iedereen een taak heeft, denkt iedereen dat een ander het doet en blijft het liggen. Bij één eigenaar weet je wie je moet vragen."
+      },
+      {
+        "vraag": "Kijk naar het laatste bord. Wie is klaar, wie is bezig en wie moet nog beginnen?",
+        "antwoord": "Yara is klaar (proefspelers in de lijst), Lotte is bezig (percentage van een speler) en Sam en Daan staan nog in Te doen."
+      },
+      {
+        "vraag": "Wat is een goede 'klaar als' voor een taak, en wat is een slechte?",
+        "antwoord": "Goed: 8 van 10 trainingen geeft 80, want dat kun je zonder de eigenaar controleren. Slecht: 'werkt goed', want daar kun je het over oneens zijn."
+      }
+    ],
+    "kern": "Knip een eis in kleine taken en geef elke taak één eigenaar met een 'klaar als' dat je kunt controleren. Het bord laat dan zien hoe het ervoor staat."
   }
 ]

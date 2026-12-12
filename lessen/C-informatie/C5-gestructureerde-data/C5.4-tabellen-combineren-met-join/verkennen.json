@@ -23,11 +23,63 @@
       "Cijfer 24 heeft weer leerling_id 7, dus Ravi wordt opnieuw gezocht, nu met vak_id 3 (Informatica). Resultaatrij 4: Ravi, Informatica, 5,0. Het resultaat heeft evenveel rijen als cijfers."
     ],
     "opdrachten": [
-      { "vraag": "Klik één keer. Welke rij pak je uit cijfers, en welke partners worden geel?", "antwoord": "Cijfer 7 met leerling_id 3 en vak_id 1. De partners zijn Daan in leerlingen en Wiskunde in vakken. De eerste rij van het resultaat is Daan, Wiskunde, 4,5." },
-      { "vraag": "Klik door tot het einde. Hoeveel rijen heeft het resultaat, en welke zijn het?", "antwoord": "4 rijen: Daan, Wiskunde, 4,5. Milan, Wiskunde, 5,0. Ravi, Engels, 4,0. Ravi, Informatica, 5,0." },
-      { "vraag": "Ravi komt twee keer voor in het resultaat. Waarom?", "antwoord": "Ravi heeft twee onvoldoendes in cijfers (cijfer 17 en 24). Voor elke rij uit cijfers zoek je opnieuw de partner, dus Ravi wordt twee keer geel." },
-      { "vraag": "Welk getal in cijfers zorgt ervoor dat je de juiste partner vindt?", "antwoord": "leerling_id en vak_id: het nummer dat in de andere tabel de primaire sleutel is." }
+      {
+        "vraag": "Klik één keer. Welke rij pak je uit cijfers, en welke partners worden geel?",
+        "antwoord": "Cijfer 7 met leerling_id 3 en vak_id 1. De partners zijn Daan in leerlingen en Wiskunde in vakken. De eerste rij van het resultaat is Daan, Wiskunde, 4,5."
+      },
+      {
+        "vraag": "Klik door tot het einde. Hoeveel rijen heeft het resultaat, en welke zijn het?",
+        "antwoord": "4 rijen: Daan, Wiskunde, 4,5. Milan, Wiskunde, 5,0. Ravi, Engels, 4,0. Ravi, Informatica, 5,0."
+      },
+      {
+        "vraag": "Ravi komt twee keer voor in het resultaat. Waarom?",
+        "antwoord": "Ravi heeft twee onvoldoendes in cijfers (cijfer 17 en 24). Voor elke rij uit cijfers zoek je opnieuw de partner, dus Ravi wordt twee keer geel."
+      },
+      {
+        "vraag": "Welk getal in cijfers zorgt ervoor dat je de juiste partner vindt?",
+        "antwoord": "leerling_id en vak_id: het nummer dat in de andere tabel de primaire sleutel is."
+      }
     ],
     "kern": "Bij een JOIN zoek je bij elke rij van de ene tabel de rij met dezelfde sleutel in de andere tabel, en zet je ze samen in één resultaatrij."
+  },
+  {
+    "component": "JoinVerlies",
+    "slug": "rijen-zonder-partner",
+    "titel": "Rijen die een JOIN weggooit",
+    "begrippen": [
+      {
+        "term": "JOIN",
+        "uitleg": "Koppelt twee tabellen aan elkaar: bij elke rij zoek je in de andere tabel de rij met hetzelfde nummer en zet je ze samen in één rij van het resultaat."
+      },
+      {
+        "term": "Partner",
+        "uitleg": "De rij in de andere tabel met hetzelfde nummer. In cijfers staat bij elk cijfer een leerling_id: de leerling met dat nummer is de partner."
+      },
+      {
+        "term": "LEFT JOIN",
+        "uitleg": "Een JOIN die alle rijen van de linkertabel houdt, ook als er geen partner is. De ontbrekende kolommen blijven dan leeg (`NULL`)."
+      }
+    ],
+    "intro": "Een gewone JOIN (ook wel inner join) houdt alleen rijen die in beide tabellen een partner hebben. Wie niets heeft om aan te koppelen, verdwijnt stilletjes uit het resultaat. Je ziet de tabellen leerlingen en vakken, met achter elke naam hoeveel cijfers er in de tabel cijfers naar verwijzen. Klik op **Volgende** en let op wie wegvalt.",
+    "stappen": 3,
+    "opdrachten": [
+      {
+        "vraag": "Voorspel: hoeveel rijen heeft het resultaat van leerlingen JOIN cijfers, en hoeveel verschillende leerlingen komen erin voor?",
+        "antwoord": "24 rijen, één per cijfer. Er komen 7 verschillende leerlingen in voor, want Fenna heeft geen cijfers."
+      },
+      {
+        "vraag": "Waarom valt Biologie weg, terwijl er geen enkel cijfer verdwijnt?",
+        "antwoord": "Alle 24 cijfers hebben een vak, dus ze houden hun partner. Biologie heeft zelf geen cijfers, en een JOIN begint bij de rijen met een partner. Daardoor ontbreekt alleen Biologie."
+      },
+      {
+        "vraag": "Je wilt een lijst van alle leerlingen met hun aantal cijfers, ook de leerling met 0. Welke JOIN heb je nodig?",
+        "antwoord": "Een LEFT JOIN. Die houdt alle leerlingen, ook Fenna, en laat de kolommen van cijfers bij haar leeg."
+      },
+      {
+        "vraag": "Hoeveel rijen geeft leerlingen LEFT JOIN cijfers?",
+        "antwoord": "25: de 24 cijfers en één extra rij voor Fenna."
+      }
+    ],
+    "kern": "Een JOIN houdt alleen rijen die in de andere tabel een partner hebben. Rijen zonder partner verdwijnen, tenzij je een LEFT JOIN gebruikt."
   }
 ]

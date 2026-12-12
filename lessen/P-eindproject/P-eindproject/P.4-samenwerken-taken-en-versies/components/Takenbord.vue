@@ -30,9 +30,9 @@ const taken = [
 const kolommen = ['Te doen', 'Bezig', 'Klaar']
 const bord = computed(() => stap.value >= 2)
 const zinnen = [
-  'Dit zijn de eisen uit P.2. Een lijst is nog geen plan: wie doet wat, en wanneer?',
+  'Dit zijn de eisen van het programma. Een lijst is nog geen plan: wie doet wat, en wanneer?',
   'Eerst de moet-eisen, dan de zou-moeten-eisen. Kan-eisen alleen als er tijd over is.',
-  'Een eis is te groot voor één persoon. Knip hem in taken, een per functiekaart.',
+  'Een eis is te groot voor één persoon. Knip hem in kleine taken: een per onderdeel van de code, plus een voor de test.',
   'Elke taak heeft één eigenaar en zegt wanneer hij klaar is.',
   'Het bord geeft de stand van zaken. Wie wil weten hoe het staat, kijkt hier.',
 ]

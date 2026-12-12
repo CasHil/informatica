@@ -126,5 +126,45 @@
         "uitleg": "Een opslagonderdeel zonder bewegende delen, dat al je bestanden en programma's bewaart."
       }
     ]
+  },
+  {
+    "component": "GeheugenTrap",
+    "slug": "de-geheugentrap",
+    "titel": "De geheugentrap",
+    "stappen": 7,
+    "intro": "Een computer heeft niet één soort geheugen maar vijf, en ze verschillen sterk in grootte en snelheid. Hoe sneller een geheugen is, hoe duurder het is en hoe minder erin past. Hier staan ze als een trap: bovenaan het snelste en kleinste, onderaan het grootste en traagste. Klik op **Volgende** om elke tree te bekijken. Aan het eind zie je wat die tijden betekenen als je ze opschaalt naar seconden.",
+    "begrippen": [
+      {
+        "term": "Toegangstijd",
+        "uitleg": "Hoe lang het duurt voordat de processor een gevraagd getal uit het geheugen terug heeft."
+      },
+      {
+        "term": "Nanoseconde",
+        "uitleg": "Een miljardste seconde. In één nanoseconde komt licht ongeveer 30 centimeter ver."
+      },
+      {
+        "term": "Processor",
+        "uitleg": "Het onderdeel van de computer dat de opdrachten uitvoert en rekent."
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Voorspel eerst: hoeveel keer zo traag is een toegang tot het werkgeheugen vergeleken met een register? Kijk daarna bij de tree van het werkgeheugen.",
+        "antwoord": "100 keer zo traag: 100 ns tegenover 1 ns. Als een registertoegang 1 seconde duurt, duurt het werkgeheugen 100 seconden, dus bijna 2 minuten."
+      },
+      {
+        "vraag": "Ga naar de laatste stap. Hoe lang zou een toegang via het netwerk duren als een registertoegang 1 seconde duurt?",
+        "antwoord": "Ongeveer 7,6 maanden (20 miljoen seconden). De tijden lijken in nanoseconden klein, maar het verschil is enorm."
+      },
+      {
+        "vraag": "Waarom zet een computer niet gewoon al zijn geheugen in snelle registers?",
+        "antwoord": "Snel geheugen is duur en neemt veel plek in beslag, dus er past maar weinig van. Daarom is er een trap: een klein stukje snel geheugen voor wat nu nodig is, en veel traag geheugen om alles te bewaren."
+      },
+      {
+        "vraag": "Een programma moet duizend keer hetzelfde getal uit het werkgeheugen halen. Waarom is het slim dat de cache dat getal onthoudt?",
+        "antwoord": "Het getal is dan na de eerste keer in de cache (4 ns in plaats van 100 ns) en de processor hoeft niet 999 keer op het werkgeheugen te wachten."
+      }
+    ],
+    "kern": "Hoe dichter bij de processor, hoe sneller en kleiner het geheugen. Een computer gebruikt een trap van vijf soorten geheugen, omdat snel geheugen duur is en klein blijft."
   }
 ]
