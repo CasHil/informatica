@@ -1,0 +1,44 @@
+[
+  {
+    "component": "Vertaal",
+    "dia": 7,
+    "slug": "van-dictionary-naar-klasse",
+    "titel": "Hetzelfde programma als klasse",
+    "intro": "Links staat het programma met een dictionary en losse functies, rechts hetzelfde programma als klasse. Per stap lichten links en rechts de regels op die bij elkaar horen. Onder de code staat een zin. Voorspel eerst welke regels rechts oplichten en klik dan op **Volgende**.",
+    "opdrachten": [
+      { "vraag": "Ga naar stap 1. Links licht `def maak_speler(naam):` op. Welke regels rechts horen erbij, en wat is er extra?", "antwoord": "`class Speler:` en `def __init__(self, naam):`. De maker heet in een klasse `__init__`, en er komt een extra parameter bij: `self`." },
+      { "vraag": "Ga naar stap 2. Links een dictionary met sleutels en een `return`. Wat staat er rechts, en wat is er verdwenen?", "antwoord": "`self.naam = naam` en `self.levens = 3`: attributen op het object, met `self`, een punt en de naam. De `return` is weg: Python geeft het nieuwe object zelf terug." },
+      { "vraag": "Ga naar stap 3. Wat is er met de parameter `speler` van de functie `raak` gebeurd?", "antwoord": "Hij heet nu `self`, en de functie staat in de klasse. In `self.levens = self.levens - 1` staat dezelfde berekening als links." },
+      { "vraag": "Ga naar stap 4. Hoe maak je een speler, en hoe roep je `raak` aan?", "antwoord": "Maken: de naam van de klasse met haakjes, `Speler(\"Noor\")`. Aanroepen: eerst de speler, dan een punt: `noor.raak()` in plaats van `raak(noor)`." }
+    ],
+    "kern": "Een klasse is hetzelfde programma in een andere vorm: de maker en de functies staan onder één naam. De mal heet een klasse, wat je ermee maakt een object."
+  },
+  {
+    "component": "ObjectSpoor",
+    "dia": 8,
+    "slug": "een-object-maken",
+    "titel": "Een lege kaart, en __init__ vult hem",
+    "intro": "Links staat de klasse `Speler` en een programma dat twee spelers maakt. Rechts zie je elk object als een kaart met zijn attributen. Aan een kaart hangen naamkaartjes, en tijdens een methode hangt er een geel kaartje `self`. Ga met **Volgende** door de stappen.",
+    "opdrachten": [
+      { "vraag": "Ga naar stap 1 en dan naar stap 2. Wat zie je na `class Speler:`, en wat na `noor = Speler(\"Noor\")` op de regel zelf?", "antwoord": "Na de klasse is er nog geen speler: Python onthoudt alleen de mal. Pas bij `Speler(\"Noor\")` komt er een nieuwe, lege kaart." },
+      { "vraag": "Ga naar stap 3. Aan welke kaart hangt `self`? Je gaf één waarde mee en `__init__` heeft twee parameters. Hoe kan dat?", "antwoord": "Aan de nieuwe, lege kaart. Voor `self` zorgt Python zelf, daarom geef je alleen de waarde voor `naam` mee." },
+      { "vraag": "Ga naar stap 6. Wat verdwijnt er, en wat blijft?", "antwoord": "`self` en `naam` verdwijnen, de kaart blijft en krijgt het naamkaartje `noor`." },
+      { "vraag": "Ga naar stap 7. Voorspel: wat komt er bij als `daan = Speler(\"Daan\")` draait? Heeft Daan ook 3 levens?", "antwoord": "Een tweede kaart, met een eigen naam (`Daan`) en eigen levens (3). Dezelfde mal geeft elke speler zijn eigen kaart." }
+    ],
+    "kern": "Bij het maken van een object maakt Python een lege kaart, en `__init__` vult hem via `self`. Elke speler die je maakt, krijgt zijn eigen kaart met eigen waarden."
+  },
+  {
+    "component": "ObjectSpoor",
+    "dia": 10,
+    "slug": "self-is-het-object-voor-de-punt",
+    "titel": "Het object voor de punt wordt self",
+    "intro": "Twee spelers, Noor en Daan, en één methode: `raak`. Rechts zie je de twee kaarten. Let op het gele kaartje `self`: bij welke kaart hangt het als `raak` draait? Ga met **Volgende** door de stappen.",
+    "opdrachten": [
+      { "vraag": "Ga naar stap 4, `noor.raak()`. Aan welke kaart hangt `self`, en waarom?", "antwoord": "Aan de kaart van Noor. Voor de punt staat `noor`: het object voor de punt wordt `self`." },
+      { "vraag": "Ga naar stap 5. Welke kaart verandert, en wat is er met de kaart van Daan gebeurd?", "antwoord": "Alleen de kaart van Noor: haar levens gaan van 3 naar 2. Daan blijft op 3." },
+      { "vraag": "Ga naar stap 7. Wat komt er op het scherm? Wat zou er staan als er `daan.raak()` had gestaan?", "antwoord": "`2 3`. Bij `daan.raak()` was `self` de kaart van Daan geweest, en had er `3 2` gestaan." },
+      { "vraag": "Ga naar stap 6. Wat gebeurt er met het kaartje `self` als de methode klaar is?", "antwoord": "Het verdwijnt. De kaart zelf houdt zijn nieuwe waarde." }
+    ],
+    "kern": "Bij een aanroep als `noor.raak()` wordt het object voor de punt `self` in de methode. Daarom werkt dezelfde methode voor elke speler, en verandert alleen die ene kaart."
+  }
+]

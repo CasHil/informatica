@@ -1,0 +1,44 @@
+[
+  {
+    "component": "Vangnet",
+    "dia": 4,
+    "slug": "alle-tests-slagen-is-het-klaar",
+    "titel": "Twee pogingen, en alle tests slagen",
+    "intro": "De grens voor kinderen gaat van 12 naar 13 jaar. In het programma staat die 12 op vier plekken. Noor en Daan passen het allebei aan. Rechts staan de tests. Voorspel steeds eerst: blijven alle tests goed, en klopt het programma dan? Ga met **Volgende** door de stappen.",
+    "opdrachten": [
+      { "vraag": "Ga naar stap 1: Noor verandert regel 5 en 35. Alle tests slagen. Is het klaar?", "antwoord": "Nee. In stap 2 zie je waarom: Ben van 12 staat op de bon als kind, maar het aantal kinderen is 0." },
+      { "vraag": "Ga naar stap 2. Welke regel vergat Noor, en waarom zag geen test dat?", "antwoord": "Regel 26, in `tk`. De enige test van `tk` gebruikt de familie, en daar zit niemand van 12 in. Een randtest (`tk(twaalf) == 1`) had het gevonden." },
+      { "vraag": "Ga naar stap 3: Daan verandert alle vier de twaalven. Alle tests slagen. Klopt het nu?", "antwoord": "Nee. De 12 op regel 32 gaat over groepen, niet over kinderen. Een groep van 13 krijgt nu geen melding meer." },
+      { "vraag": "Hoeveel regels horen er bij de wens, en hoe wist je dat regel 32 er niet bij hoort?", "antwoord": "Drie: 5, 26 en 35. Regel 32 gaat over de grootte van een groep, niet over de vraag of iemand een kind is." }
+    ],
+    "kern": "Staat dezelfde vraag op meer plekken in je programma, dan vergeet je er bij een wens één, en niet elke test waarschuwt je. Groene tests bewijzen alleen wat ze testen."
+  },
+  {
+    "component": "Vangnet",
+    "dia": 9,
+    "slug": "dubbele-code-stap-voor-stap-herschrijven",
+    "titel": "Eén stap, alle tests, dan de volgende",
+    "intro": "De vraag 'is dit een kind?' staat op drie plekken in het programma. Je haalt hem weg in kleine stappen, en na elke stap voer je alle tests uit. Rechts staan de tests. Voorspel steeds: groen of rood? Ga met **Volgende** door de stappen.",
+    "opdrachten": [
+      { "vraag": "Ga naar stap 1. Waarom komt er eerst een test bij voordat er iets verandert?", "antwoord": "`tk` was nog niet getest bij 12. Eerst zet je een vangnet neer (`tk(twaalf) == 0`), dan pas verander je de code." },
+      { "vraag": "Ga naar stap 2 tot en met 5. In welke volgorde vervang je de drie plekken, en wat zijn de tests na elke stap?", "antwoord": "Eerst de functie `is_kind` (nog niemand roept hem aan), dan `prijs`, dan `tk`, dan de bon. Na elke stap zijn alle tests groen." },
+      { "vraag": "Ga naar stap 6. Is de nieuwe wens (kindergrens 13) herschrijven?", "antwoord": "Nee: het gedrag verandert, dus de tests over 12 veranderen mee. Het is wel één regel geworden, want de vraag staat nu op één plek." },
+      { "vraag": "Hoe veel regels moest je voor de wens aanpassen vóór het herschrijven, en hoeveel erna?", "antwoord": "Eerst drie (regel 5, 26 en 35), erna één: de grens in `is_kind`." }
+    ],
+    "kern": "Herschrijven verandert de code, niet het gedrag. Je doet het in kleine stappen en voert na elke stap alle tests uit: ze zijn je bewijs."
+  },
+  {
+    "component": "Vangnet",
+    "dia": 11,
+    "slug": "een-test-is-rood-draai-terug",
+    "titel": "Een test is rood? Draai je laatste stap terug",
+    "intro": "Je zit midden in het herschrijven en voert na elke stap alle tests uit. Deze keer gaat het mis. Rechts staan de tests. Ga met **Volgende** door de stappen.",
+    "opdrachten": [
+      { "vraag": "Ga naar stap 0. Welke tests zijn rood, wat is de melding, en wat was er vóór deze stap?", "antwoord": "`tk(familie) == 2` en `tk(twaalf) == 0`: allebei een `TypeError`. Vóór deze stap was alles groen, dus de fout zit in de regel die je net veranderde." },
+      { "vraag": "Waarom geeft `is_kind(p)` een `TypeError`?", "antwoord": "`p` is een hele persoon (een dictionary), en `is_kind` wil een leeftijd. De vergelijking `leeftijd < 12` werkt niet met een dictionary." },
+      { "vraag": "Ga naar stap 1. Waarom draai je terug in plaats van de rode regel te repareren?", "antwoord": "Je weet dan weer zeker dat alles werkt, en je staat weer op groen. Repareren in code die rood is, kost meer tijd." },
+      { "vraag": "Ga naar stap 2. Hoe doe je dezelfde stap opnieuw, en hoe zijn de tests nu?", "antwoord": "Met `is_kind(p[\"leeftijd\"])`: de leeftijd uit de persoon. Alle tests zijn groen." }
+    ],
+    "kern": "Is na een stap een test rood, draai die stap dan terug. Daarvoor was alles groen, dus de fout zit in die ene stap. Kleine stappen zijn niet traag: grote stappen zijn traag."
+  }
+]

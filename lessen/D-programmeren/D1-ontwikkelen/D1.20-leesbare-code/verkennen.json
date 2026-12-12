@@ -1,0 +1,17 @@
+[
+  {
+    "component": "Opknappen",
+    "dia": 7,
+    "slug": "programma-opknappen",
+    "titel": "Een programma opknappen, stap voor stap",
+    "intro": "Links staat een programma. Het rekent iets uit, maar je kunt moeilijk zien wat. Met **Volgende** knap je het in vijf stappen op: wat er in een stap verandert, is geel. Rechts staat steeds wat die stap doet. Onderaan zie je dat de uitvoer hetzelfde blijft: invoer 12 geeft altijd 135.0.",
+    "stappen": 5,
+    "opdrachten": [
+      { "vraag": "Kijk eerst alleen naar de code in stap 0. Schrijf in één zin op waar je dit programma voor gebruikt. Klik pas daarna door naar stap 5.", "antwoord": "Het is een kassa voor kaartjes: aantal keer 12,50, en vanaf 10 kaartjes gaat er 15 euro groepskorting af. In stap 0 moet je dat raden, in stap 5 lees je het." },
+      { "vraag": "De korting gaat van 15 naar 20 euro. Welke regel verander je in stap 0, en welke in stap 5?", "antwoord": "In stap 0 is het regel 4 (`c = c - 15`), en je moet eerst uitzoeken dat 15 de korting is. In stap 5 is het regel 3 (`GROEPSKORTING = 15`): een getal met een naam." },
+      { "vraag": "Ga door stap 1 tot en met 3. Verandert er iets aan wat het programma doet? Hoe zie je dat?", "antwoord": "Nee. Onderaan staat bij elke stap `135.0`, dezelfde uitvoer als in stap 0. Opknappen verandert hoe de code eruitziet, niet wat hij doet." },
+      { "vraag": "Kijk bij stap 4 naar de twee commentaarregels. Waarom staat er geen commentaar bij `totaal = aantal * prijs`?", "antwoord": "Die regel zegt zelf al wat hij doet. Commentaar is er voor wat de code niet zegt: wat een functie doet, en waarom iets zo moet (hier: één korting per groep, niet per kaartje)." }
+    ],
+    "kern": "Goede namen en constanten laten de code zelf zeggen wat hij doet, en commentaar zegt wat de code niet zegt. Een vaste opbouw (constanten, functies, hoofdprogramma) maakt het makkelijk om iets terug te vinden."
+  }
+]

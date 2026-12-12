@@ -1,0 +1,16 @@
+[
+  {
+    "component": "Eindbalans",
+    "dia": 3,
+    "slug": "alle-tests-goed-is-het-af",
+    "titel": "Alle tests zijn goed. Is het programma af?",
+    "intro": "Links staan de eisen van de uitleenlijst, met bij elke eis het bewijs (een test) en de stand. Rechts zie je het programma één keer echt gebruiken. Ga met **Volgende** door de stappen.",
+    "opdrachten": [
+      { "vraag": "Kijk bij stap 0 naar de tabel. Hoeveel eisen zijn gehaald volgens de tests?", "antwoord": "Alle vijf: elke eis heeft een test die goed is." },
+      { "vraag": "Ga naar stap 1. Noor brengt de rekenmachine terug en je vraagt hoeveel spullen ze nog van je heeft. Wat zegt het scherm, en wat moet er staan?", "antwoord": "Het scherm zegt 2, maar het moet 1 zijn: Noor heeft er nog maar één van mij." },
+      { "vraag": "Ga naar stap 2. Eis K3 is niet gehaald, terwijl test 2 en 3 goed zijn. Hoe kan dat?", "antwoord": "Geen enkele test deed eerst afvinken en daarna tellen. De tests keken naar tellen en naar afvinken, maar nooit naar allebei achter elkaar." },
+      { "vraag": "Ga naar stap 3. Wat gebeurt er met het bewijs bij K3, en wat doe je als je geen tijd meer hebt?", "antwoord": "Er komt een extra test bij (test 7), en alle tests worden opnieuw gedaan. Heb je geen tijd, dan meld je het als bekend gebrek." }
+    ],
+    "kern": "Goede tests betekenen niet dat het programma af is: je bewijs is zo goed als je tests. Gebruik het programma daarom ook één keer echt, en leg bij elke eis vast hoe je weet dat hij gehaald is."
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "component": "SpoorTabel",
+    "dia": 5,
+    "slug": "waar-komt-die-10-vandaan",
+    "titel": "Waar komt die 10 vandaan?",
+    "intro": "Links staat een programma, rechts een spoortabel: per ronde van de lus een rij. De tabel bewaart elke ronde, zodat je achteraf het patroon kunt lezen. Ga met **Volgende** door de stappen en kijk naar de kolom `t`.",
+    "opdrachten": [
+      { "vraag": "Kijk naar de code en voorspel wat er op het scherm komt. Ga dan naar de laatste stap.", "antwoord": "10. Veel mensen zeggen 9, het grootste getal. Maar 10 staat niet eens in de lijst." },
+      { "vraag": "In welke rondes draait de `else`? Hoe zie je dat in de tabel?", "antwoord": "In ronde 3 (`g` is 2) en ronde 5 (`g` is 5). In de kolom `g > t?` staat daar 'nee', en `t` wordt dan 1 groter in plaats van de waarde van `g`." },
+      { "vraag": "Hoe wordt `t` 8 in ronde 3?", "antwoord": "`t` was 7, en 2 is niet groter dan 7. Dan draait de `else`: `t = t + 1`, dus 8." },
+      { "vraag": "Waarom ging het mis bij wie 9 had?", "antwoord": "Die herkende een patroon dat hij kende ('het grootste getal zoeken') en las de `else` niet. Sporen dwingt je elke regel te lezen." }
+    ],
+    "kern": "Wie een programma op het oog leest, ziet vaak wat hij verwacht. Met een spoortabel voer je het regel voor regel uit, en zie je wat er echt gebeurt."
+  },
+  {
+    "component": "SpoorTabel",
+    "dia": 10,
+    "slug": "spoor-van-een-onbekende-functie",
+    "titel": "Een onbekende functie sporen",
+    "intro": "Een functie `f` die je niet kent, aangeroepen met een lijst van vijf getallen. Rechts staat een spoortabel met de kolommen die je nodig hebt: de variabelen die veranderen en de vraag van de `if`. Voorspel steeds eerst wat er in de rij komt, en klik dan op **Volgende**.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst wat het programma print. Ga dan naar de laatste stap.", "antwoord": "2." },
+      { "vraag": "Ga naar stap 5 (ronde 3). Waarom staat er `nee` in de kolom `x > v?`? De lijst begon toch met 4?", "antwoord": "`v` is intussen 7, en 2 is niet groter dan 7. Je vergelijkt met de waarde van nu, niet met die van het begin." },
+      { "vraag": "In welke rondes wordt `n` groter, en wat is er dan met `v`?", "antwoord": "In ronde 2 (`x` is 7) en ronde 4 (`x` is 9). Dan wordt `n` 1 groter en krijgt `v` de waarde van `x`." },
+      { "vraag": "Wat telt `n` eigenlijk?", "antwoord": "Hoe vaak er een getal komt dat groter is dan alle getallen daarvoor. Hier twee keer: 7 en 9." }
+    ],
+    "kern": "Bij onbekende code kies je zelf de kolommen: elke variabele die verandert krijgt een kolom, en de vraag van de `if` ook. Door elke ronde in te vullen zie je wat de code doet."
+  }
+]

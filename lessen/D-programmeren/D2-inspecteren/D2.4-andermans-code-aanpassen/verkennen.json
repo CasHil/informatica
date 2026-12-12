@@ -1,0 +1,44 @@
+[
+  {
+    "component": "Vangnet",
+    "dia": 4,
+    "slug": "waar-zet-je-de-nieuwe-regels",
+    "titel": "Dezelfde twee regels, drie plekken",
+    "intro": "Een kassa-functie `prijs`. Het zwembad wil dat kinderen onder de 4 gratis zijn: dat zijn twee nieuwe regels. Rechts staan vijf tests, drie van de oude kassa en twee voor de nieuwe wens. Met **Volgende** zet je de twee regels op plek A, B en C en zie je welke tests mislukken.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst welke tests mislukken als je de regels op plek A zet (bovenaan). Ga dan naar stap 1.", "antwoord": "De twee nieuwe tests: een kind van 3 betaalt 4 euro. De regel voor gratis zet `bedrag` op 0, maar de regel erna (`leeftijd < 12`) maakt er weer 4 van." },
+      { "vraag": "Ga naar stap 2, plek B. Welke test mislukt, en wat krijg je?", "antwoord": "`prijs(3, True) == 0`: je krijgt -1. Het kind is gratis, maar met een pas gaat er daarna nog 1 euro af: het zwembad betaalt de peuter." },
+      { "vraag": "Ga naar stap 3, plek C. Wat is er anders?", "antwoord": "Alle vijf de tests zijn goed. De regel voor gratis komt als laatste, en wint van de regels ervoor." },
+      { "vraag": "Stel dat je alleen de test zonder pas had gedaan (`prijs(3, False) == 0`). Welke plek had er dan goed uitgezien?", "antwoord": "Plek B én plek C. Zonder de test met een pas had je de fout van plek B niet gezien." }
+    ],
+    "kern": "Dezelfde regels doen op een andere plek iets anders. De plek kun je niet kiezen zonder te weten wat de regels eromheen met de waarde doen, en tests laten zien of je gelijk hebt."
+  },
+  {
+    "component": "Plattegrond",
+    "dia": 9,
+    "slug": "waar-bouw-je-de-wens",
+    "titel": "Waar bouw je de wens in?",
+    "intro": "In een onbekend programma van 46 regels moet je een wens bouwen: vanaf 5 personen 3 euro korting op het totaal. Boven staat de plattegrond: per functie wat erin gaat, wat eruit komt en wie hij aanroept. Daaronder zie je de code waar je op inzoomt. Ga met **Volgende** door de stappen.",
+    "opdrachten": [
+      { "vraag": "Ga naar stap 1. De tekst `Totaal` staat in `bon`. Is de wens daar te bouwen?", "antwoord": "Nee. `bon` print alleen wat `totaal` teruggeeft, hij rekent niet. De tekst zoeken vindt de plek waar je het resultaat ziet, niet de plek waar het gemaakt wordt." },
+      { "vraag": "Ga naar stap 2 en 3. Welke functie maakt het totaal, en wat is `som` na elke persoon in de lus?", "antwoord": "`totaal`. Voor de familie wordt `som` 5, dan 9, dan 9 (Noor 5, Daan 4, Yara 0). Regel 17 geeft 9 terug, en dat klopt met de bon." },
+      { "vraag": "Ga naar stap 4. Waar komen de twee nieuwe regels, en waarom niet in de lus?", "antwoord": "Na de lus, vóór de `return`. De korting gaat over de hele groep. In de lus zou de korting per persoon eraf gaan." },
+      { "vraag": "Een pas geeft 2 euro korting. In welke functie bouw je dat, en waarom niet in `totaal`?", "antwoord": "In `prijs`: die maakt het bedrag van één persoon, en daar gaat de pas eraf. `totaal` telt alleen op." }
+    ],
+    "kern": "In andermans code zoek je de plek vanaf de wens: welke functie gaat hierover? Volg de aanroepen, en spoor dan alleen die ene functie."
+  },
+  {
+    "component": "Vangnet",
+    "dia": 13,
+    "slug": "senioren-betalen-5-euro",
+    "titel": "Senioren betalen 5 euro: waar zet je het?",
+    "intro": "Een nieuwe wens voor de kassa: wie 65 jaar of ouder is, betaalt 5 euro, en een pas geeft nog steeds 1 euro korting. Rechts staan de tests: de vijf van Sam en vier nieuwe. Je ziet twee plekken voor de nieuwe regels. Ga met **Volgende** door de stappen.",
+    "opdrachten": [
+      { "vraag": "Ga naar stap 1: de regels onderaan, net als bij de regels voor gratis. Welke test mislukt, en wat krijg je?", "antwoord": "`prijs(70, True) == 4`: je krijgt 5. De regel voor senioren zet `bedrag` op 5 nadat de pas er al 1 euro af had gehaald, dus de korting is weg." },
+      { "vraag": "Ga naar stap 2. Waar staan de regels nu, en wat is het resultaat?", "antwoord": "Na regel 6, vóór de pas. Alle tests zijn goed, ook die van Sam: een senior met pas betaalt 5 - 1 = 4." },
+      { "vraag": "Bij de regel voor gratis was onderaan goed, nu niet. Waarom niet?", "antwoord": "De regel voor gratis moest de pas overschrijven: een peuter krijgt nooit geld toe. De regel voor senioren moet juist vóór de pas komen, want de pas hoort er nog van af te gaan." },
+      { "vraag": "Zou je dit gezien hebben zonder de test `prijs(70, True) == 4`?", "antwoord": "Nee: de andere tests zijn bij beide plekken goed. Daarom neem je de tweede zin van de wens ook mee in je tests." }
+    ],
+    "kern": "Eerst de tests, dan één kleine verandering, en dan alle tests opnieuw. Een test die kijkt naar het randgeval van je wens vangt de fout die je zelf niet ziet."
+  }
+]
