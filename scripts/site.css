@@ -172,13 +172,38 @@ main { padding-bottom: 48px; }
 .vis-kern p { margin: 0; }
 .vis-bron { font-size: 16px; color: var(--muted); }
 .vis-index h3 { font-size: 20px; margin: 28px 0 8px; }
-.vis-index h3 a { text-decoration: none; }
-.vis-index h3 .code { color: var(--muted); margin-right: 0.3em; }
 @media print { .verkenner { display: none; } }
 .paneel strong, .paneel b { color: var(--sunflower); }
 
-/* /vis/ index: jump to a domain. */
-.vis-sprong { display: flex; flex-wrap: wrap; gap: 8px; margin: 28px 0 36px; }
-.vis-sprong a { display: inline-flex; gap: 6px; align-items: baseline; padding: 6px 14px; border-radius: 999px; background: var(--track); color: var(--indigo); text-decoration: none; font-size: 15px; transition: background-color 150ms; }
-.vis-sprong a:hover, .vis-sprong a:focus-visible { background: var(--sunflower); }
-.vis-3d .code { opacity: 0.6; font-size: 0.85em; margin-left: 6px; }
+/* /vis/ index: search, then each domain folds open. */
+.vis-zoek { margin: 28px 0 40px; display: flex; flex-direction: column; gap: 6px; }
+.vis-zoek label { font-weight: 700; color: var(--indigo); }
+.vis-zoek input { font: 400 18px/1.3 var(--sans); padding: 12px 16px; min-height: 48px; border: 1px solid var(--rule); border-radius: 14px; background: var(--wit); color: var(--body); max-width: 560px; }
+.vis-zoek input:focus-visible { outline: 3px solid var(--sunflower); outline-offset: 2px; }
+.vis-zoek p { margin: 4px 0 0; color: var(--muted); }
+.vis-domein { border-bottom: 1px solid var(--rule); }
+.vis-domein:first-of-type { border-top: 1px solid var(--rule); }
+.vis-domein > summary { display: flex; align-items: center; gap: 16px; padding: 12px 4px; cursor: pointer; list-style: none; min-height: 56px; }
+.vis-domein > summary::-webkit-details-marker { display: none; }
+.vis-domein > summary::after { content: '+'; margin-left: auto; font: 700 24px/1 var(--display); color: var(--indigo); transition: transform 220ms var(--curve); }
+.vis-domein[open] > summary::after { transform: rotate(45deg); }
+.vis-domein > summary .naam { font: 800 22px/1.15 var(--display); color: var(--indigo); }
+.vis-domein > summary small { display: block; margin-top: 4px; font: 400 16px/1.3 var(--sans); color: var(--muted); }
+.vis-domein > summary:hover .naam { text-decoration: underline; text-decoration-color: var(--sunflower); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.vis-domein > summary:focus-visible { outline: 3px solid var(--sunflower); outline-offset: 2px; border-radius: 12px; }
+.vis-les { padding: 0 0 12px 68px; }
+.vis-les h4 { margin: 12px 0 6px; font: 700 17px/1.3 var(--sans); }
+.vis-les h4 a { color: var(--muted); text-decoration: none; }
+.vis-les h4 .code { color: var(--indigo); margin-right: 6px; }
+.vis-les .lijst a { min-height: 48px; padding: 10px 4px; }
+.vis-3d .code, .vis-les .lijst .code { width: auto; opacity: 0.6; font-size: 0.85em; margin-left: 6px; }
+@media (max-width: 640px) { .vis-les { padding-left: 0; } }
+@media (prefers-reduced-motion: reduce) { .vis-domein > summary::after { transition: none; } }
+
+/* Vis page: the terms you need, before you start. */
+.vis-begrippen { margin: 0 0 28px; max-width: 780px; padding: 20px 24px; border-radius: 24px; background: var(--track); }
+.vis-begrippen h2 { margin: 0 0 10px; font-size: 22px; }
+.vis-begrippen dl { margin: 0; display: grid; gap: 10px; }
+.vis-begrippen dt { display: inline; font-weight: 700; color: var(--indigo); }
+.vis-begrippen dt::after { content: ': '; }
+.vis-begrippen dd { display: inline; margin: 0; }

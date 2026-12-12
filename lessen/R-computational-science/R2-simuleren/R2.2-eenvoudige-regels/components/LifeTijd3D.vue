@@ -8,10 +8,15 @@
  * Klikken (zet `clicks: 3` op de slide): knipperlicht, zweefvliegtuig, blok, R-pentomino.
  * Daarna kun je zelf cellen aan- en uitzetten in het kleine rooster en de stapel opnieuw laten groeien.
  */
-import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
+import { computed, onBeforeUnmount, onMounted, ref, watch, inject, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 import * as THREE from 'three'
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js'
+// Speed of the explorer on /vis/ pages (always 1 in the deck); `klok()` is time in ms at that speed.
+const tempo = inject<Ref<number>>(Symbol.for('vis-snelheid'), ref(1))
+let klokTijd = 0
+let klokVorige = performance.now()
+const klok = () => { const nu = performance.now(); klokTijd += (nu - klokVorige) * tempo.value; klokVorige = nu; return klokTijd }
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
 const { $clicks } = useSlideContext()
@@ -56,8 +61,8 @@ const generaties = computed(() => {
   return gs
 })
 const zichtbaar = ref(0) // number of layers shown (grows over time)
-let groeiStart = performance.now()
-watch(generaties, () => { groeiStart = performance.now(); zichtbaar.value = 1 }, { immediate: true })
+let groeiStart = klok()
+watch(generaties, () => { groeiStart = klok(); zichtbaar.value = 1 }, { immediate: true })
 const bovenste = computed(() => generaties.value[Math.max(0, Math.min(G, zichtbaar.value) - 1)])
 const levend = computed(() => bovenste.value.size)
 const tekst = computed(() => eigen.value ? 'Jouw patroon. Klik op hokjes om cellen aan of uit te zetten; de stapel groeit opnieuw.' : PATRONEN[stap.value].tekst)
@@ -75,7 +80,7 @@ function kies(e: Event) {
   eigen.value = true
   start.value = new Set(PATRONEN[i].cellen.map(([r, k]) => r * N + k))
 }
-const opnieuw = () => { groeiStart = performance.now(); zichtbaar.value = 1 }
+const opnieuw = () => { groeiStart = klok(); zichtbaar.value = 1 }
 
 const BREED = 520
 const HOOG = 400
@@ -163,7 +168,7 @@ onMounted(() => {
     frame = requestAnimationFrame(loop)
     if (!inBeeld) return
     controls!.update()
-    const doel = stil ? G : Math.min(G, 1 + Math.floor((performance.now() - groeiStart) / 220))
+    const doel = stil ? G : Math.min(G, 1 + Math.floor((klok() - groeiStart) / 220))
     if (doel !== zichtbaar.value) zichtbaar.value = doel
     if (doel !== getekend || bron !== generaties.value) {
       bouw(doel)

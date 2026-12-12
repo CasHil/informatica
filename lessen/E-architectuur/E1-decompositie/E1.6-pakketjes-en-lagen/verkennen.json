@@ -75,54 +75,51 @@
     "kern": "De ontvanger legt de stukken op nummer, ziet welk stuk ontbreekt en vraagt dat opnieuw. Pas als alles er is, leest hij het bericht."
   },
   {
-    "component": "Inpakken",
-    "slug": "elke-laag-een-klus",
-    "titel": "Vier lagen, elk met één klus",
-    "intro": "Links staan de vier lagen van het netwerk. Rechts zie je het bericht van Sam steeds verder ingepakt, als dozen in dozen. Elke klik op **Volgende** voegt één laag toe.",
-    "opdrachten": [
+    "component": "LagenReis",
+    "slug": "het-lagenmodel",
+    "stappen": 13,
+    "titel": "Het lagenmodel",
+    "begrippen": [
       {
-        "vraag": "Welke laag maakt het bericht, en welke laag knipt het in stukken?",
-        "antwoord": "De toepassing (je chat-app) maakt het bericht. De transportlaag knipt het in genummerde stukken, en vraagt een ontbrekend stuk opnieuw."
+        "term": "Pakketje",
+        "uitleg": "Een klein stukje van een bericht dat over het internet reist. Grote berichten worden in veel pakketjes geknipt."
       },
       {
-        "vraag": "Welke laag zet Aan en Van erop, en wat staat er in dit voorbeeld?",
-        "antwoord": "De internetlaag: Aan Yara, Van Sam. Deze laag kiest ook de weg."
+        "term": "Kop",
+        "uitleg": "Een stukje extra informatie dat vóór het bericht wordt gezet, zoals een adres op een envelop."
       },
       {
-        "vraag": "In welke volgorde worden de dozen om elkaar gedaan, en wat zit er dus helemaal buiten?",
-        "antwoord": "Van binnen naar buiten: toepassing, transport, internet, verbinding. De verbindingslaag zit buiten: die brengt het pakketje naar de volgende buur."
+        "term": "Router",
+        "uitleg": "Een apparaat onderweg dat pakketjes doorstuurt naar het volgende apparaat, dichter bij het doel."
       },
       {
-        "vraag": "Welke laag vraagt een ontbrekend stuk opnieuw, en welke laag brengt het pakketje naar de volgende buur?",
-        "antwoord": "De transportlaag vraagt een ontbrekend stuk opnieuw. De verbindingslaag brengt het pakketje over wifi of kabel naar de volgende buur."
+        "term": "Server",
+        "uitleg": "Een computer die op vragen wacht en antwoorden terugstuurt, bijvoorbeeld de computer met de website van school."
       }
     ],
-    "kern": "Elke laag van het netwerk doet één klus en pakt het bericht van de laag erboven in: toepassing, transport, internet, verbinding. Bij de ontvanger gaat de verpakking er in omgekeerde volgorde weer af."
-  },
-  {
-    "component": "Inpakken3D",
-    "slug": "inpakken-in-3d",
-    "stappen": 4,
-    "titel": "Doosjes in doosjes: de vier lagen in 3D",
-    "intro": "Het bericht 'om zeven uur' gaat op reis. Elke laag stopt het in een eigen doos met een eigen etiket. Ga met **Volgende** door de vier lagen. Sleep om de dozen te draaien en klik op **Uit elkaar** om ze naast elkaar te zien.",
+    "intro": "Als je een website opent, gaat je vraag niet in één keer naar de server. Het werk is verdeeld over **vier lagen**, en elke laag heeft één klus. Bij de verzender zet elke laag een eigen **kop** voor het bericht, bij de ontvanger haalt elke laag zijn eigen kop er weer af. Klik op **Volgende** en volg één pakketje van de laptop van Sam, via een router, naar de server van school. Het rode kader laat zien welke laag nu aan het werk is.",
     "opdrachten": [
       {
-        "vraag": "Welke laag maakt de buitenste doos, en welk etiket staat erop?",
-        "antwoord": "De verbindingslaag. Op het etiket staat waar het pakketje nu heen moet: naar de volgende buur."
+        "vraag": "Kijk bij stap 1 tot 4. In welke volgorde komen de koppen erbij, en welke kop zit aan de buitenkant?",
+        "antwoord": "Eerst het bericht (Toepassing), dan de kop van Transport, dan Internet en als laatste Verbinding. De kop van Verbinding zit dus aan de buitenkant, net als de buitenste envelop."
       },
       {
-        "vraag": "Welke laag schrijft Aan en Van op de doos?",
-        "antwoord": "De internetlaag: Aan: Yara, Van: Sam."
+        "vraag": "Voorspel eerst: welke koppen leest de router? Klik daarna door tot stap 8.",
+        "antwoord": "Alleen Verbinding en Internet. De router heeft geen lagen Transport en Toepassing, dus de poort en het bericht zelf bekijkt hij niet."
       },
       {
-        "vraag": "Klik op **Uit elkaar**. Bij de ontvanger gaan de dozen weer open. In welke volgorde?",
-        "antwoord": "Van buiten naar binnen: eerst Verbinding, dan Internet, dan Transport. Als laatste ligt het bericht van de Toepassing er weer."
+        "vraag": "Welke kop is bij stap 8 anders dan bij stap 4, en waarom alleen die?",
+        "antwoord": "Alleen de kop van Verbinding: eerst wifi naar de router, nu de kabel naar de server. Elke stap tussen twee apparaten krijgt een eigen verbindingskop. Het adres van de server blijft de hele reis hetzelfde."
       },
       {
-        "vraag": "Een router onderweg kijkt alleen naar Aan en Van. Hoeveel dozen moet hij daarvoor openmaken?",
-        "antwoord": "Eén: de doos van de verbindingslaag. Daarna ziet hij het etiket van de internetlaag. Het bericht zelf hoeft hij niet te zien."
+        "vraag": "In welke volgorde gaan de koppen er bij de server af? Waarom is dat precies andersom?",
+        "antwoord": "Verbinding, Internet, Transport, en dan leest Toepassing het bericht. Wat er als laatste op ging, zit aan de buitenkant en gaat er dus als eerste af."
+      },
+      {
+        "vraag": "Sam pakt een kabel in plaats van wifi. Welke laag moet daarvoor iets anders doen, en welke lagen merken er niets van?",
+        "antwoord": "Alleen de laag Verbinding. Transport, Internet en Toepassing werken precies hetzelfde. Dat is het voordeel van lagen: je kunt er één vervangen zonder de rest te veranderen."
       }
     ],
-    "kern": "Elke laag pakt het bericht in met haar eigen etiket en kijkt alleen naar dat etiket. De ontvanger pakt in omgekeerde volgorde uit."
+    "kern": "Elke laag heeft één klus en een eigen kop. Bij de verzender gaan de koppen er van boven naar beneden op, bij de ontvanger van onder naar boven af, en elke laag leest alleen zijn eigen kop. Een router kijkt alleen naar de onderste twee lagen."
   }
 ]

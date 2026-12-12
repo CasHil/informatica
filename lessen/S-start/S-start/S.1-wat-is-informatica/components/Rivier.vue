@@ -6,7 +6,9 @@
  * onderdeel of er iets wordt opgegeten. De teller telt de overtochten.
  * Hangt niet aan het kliknummer: bedien de slide in het venster dat de klas ziet.
  */
-import { computed, onBeforeUnmount, ref } from 'vue'
+import { computed, onBeforeUnmount, ref, inject, type Ref } from 'vue'
+// Speed of the explorer on /vis/ pages (always 1 in the deck).
+const snelheid = inject<Ref<number>>(Symbol.for('vis-snelheid'), ref(1))
 
 type Ding = 'wolf' | 'geit' | 'kool'
 interface Stand { links: Ding[]; boerLinks: boolean }
@@ -57,7 +59,7 @@ function vaarOver() {
   timer = setTimeout(() => {
     inBoot.value = null
     vaart.value = false
-  }, 900)
+  }, 900 / snelheid.value)
 }
 function stapTerug() {
   clearTimeout(timer)

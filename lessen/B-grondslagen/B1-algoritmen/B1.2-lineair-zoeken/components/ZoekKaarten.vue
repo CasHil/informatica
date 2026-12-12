@@ -10,7 +10,9 @@
  * Knoppen: Ronde 1, 2, 3 (alles weer dicht), Van voor naar achter (speelt lineair zoeken af),
  * Alles open.
  */
-import { computed, onBeforeUnmount, ref } from 'vue'
+import { computed, onBeforeUnmount, ref, inject, type Ref } from 'vue'
+// Speed of the explorer on /vis/ pages (always 1 in the deck).
+const snelheid = inject<Ref<number>>(Symbol.for('vis-snelheid'), ref(1))
 
 const rondes = [
   { rij: [42, 17, 85, 6, 73, 29, 91, 50, 12, 64, 38, 58, 3, 77, 21, 96], doel: 58 },
@@ -43,7 +45,7 @@ function draai(i: number) {
 function vanVoor() {
   kies(ronde.value)
   for (let i = 0; i < rij.value.length; i++) {
-    timers.push(setTimeout(() => draai(i), 300 * (i + 1)))
+    timers.push(setTimeout(() => draai(i), 300 * (i + 1) / snelheid.value))
     if (rij.value[i] === doel.value) break
   }
 }

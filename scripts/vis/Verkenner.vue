@@ -2,7 +2,8 @@
 /**
  * The explorer around one lesson visualisation: the component on a slide-sized stage that
  * scales to the page, step controls when the visualisation moves in steps (the slide's
- * clicks), and the settings a student may change ("Probeer zelf").
+ * clicks), a caption per step, a speed control, and the settings a student may change
+ * ("Probeer zelf").
  */
 import { computed, nextTick, onBeforeUnmount, onMounted, provide, reactive, ref, watch, type Component } from 'vue'
 import { KLIK } from './slidev-client'
@@ -13,12 +14,26 @@ const props = defineProps<{
   attrs?: (clicks: number) => Record<string, unknown>
   /** Class of the <div> the slide wraps the component in (lesson styles hang on it). */
   klasse?: string
-  data: { id: string; stappen?: number; stappenMax?: number; instellingen?: Record<string, Instelling> }
+  data: { id: string; stappen?: number; stappenMax?: number; instellingen?: Record<string, Instelling>; onderschriften?: string[] }
 }>()
 
 const BREED = 960
 const klik = ref(0)
 provide(KLIK, klik)
+
+// ---------- speed ----------
+// One factor for everything that moves: CSS transitions and animations on the stage (through the
+// Web Animations API), "Speel af", and components that keep time themselves (useSnelheid).
+const SNELHEDEN = [0.25, 0.5, 1, 2]
+const snelheid = ref(1)
+provide(Symbol.for('vis-snelheid'), snelheid)
+const tekstSnelheid = (s: number) => (s === 0.25 ? '¼×' : s === 0.5 ? '½×' : `${s}×`)
+function zetTempo(el: Element | null | undefined) {
+  for (const a of (el as any)?.getAnimations?.({ subtree: true }) ?? []) a.playbackRate = snelheid.value
+}
+function opAnimatie(e: Event) {
+  for (const a of (e.target as any)?.getAnimations?.() ?? []) a.playbackRate = snelheid.value
+}
 
 // ---------- settings ----------
 const basis = (k: number) => (props.attrs ? props.attrs(k) : {})
@@ -74,6 +89,8 @@ function terug() {
   klik.value = 0
 }
 const compProps = computed(() => ({ ...basis(klik.value), ...eigen }))
+// What happens at this step, in words (only for the example; your own settings may differ).
+const onderschrift = computed(() => (veranderd.value ? '' : props.data.onderschriften?.[klik.value] ?? ''))
 
 // ---------- steps ----------
 const stappen = computed(() => (veranderd.value ? (props.data.stappenMax ?? props.data.stappen ?? 0) : (props.data.stappen ?? 0)))
@@ -84,8 +101,12 @@ function speel() {
   if (speelt.value) return stop()
   if (klik.value >= stappen.value) klik.value = 0
   speelt.value = true
-  timer = setInterval(() => { if (klik.value >= stappen.value) stop(); else klik.value += 1 }, 1800)
+  timer = setInterval(() => { if (klik.value >= stappen.value) stop(); else klik.value += 1 }, 1800 / snelheid.value)
 }
+watch(snelheid, () => {
+  zetTempo(dia.value)
+  if (speelt.value) { clearInterval(timer); speelt.value = false; speel() }
+})
 function stop() { speelt.value = false; clearInterval(timer) }
 function toets(e: KeyboardEvent) {
   const doel = e.target as HTMLElement
@@ -134,13 +155,20 @@ const kanVol = typeof document !== 'undefined' && !!document.documentElement.req
   <div class="vk" :class="{ 'vk-vol': vol }">
     <div ref="podium" class="vk-podium" :class="{ 'vk-schuift': smal }">
       <div class="vk-maat" :style="{ width: `${BREED * schaal}px`, height: `${hoogte * schaal}px` }">
-        <div ref="dia" class="vk-dia slidev-layout" :style="{ transform: `scale(${schaal})` }">
+        <div ref="dia" class="vk-dia slidev-layout" :style="{ transform: `scale(${schaal})` }" @transitionrun.capture="opAnimatie" @animationstart.capture="opAnimatie">
           <div v-if="klasse" :class="klasse"><component :is="comp" v-bind="compProps" :key="sleutel" /></div>
           <component :is="comp" v-else v-bind="compProps" :key="sleutel" />
         </div>
       </div>
     </div>
-    <div v-if="kanVol" class="vk-balk"><button type="button" class="vk-scherm" @click="volledig">{{ vol ? 'Sluit volledig scherm' : 'Volledig scherm' }}</button></div>
+    <p v-if="onderschrift" class="vk-onderschrift" aria-live="polite" v-html="onderschrift" />
+    <div class="vk-balk">
+      <div class="vk-tempo" role="group" aria-label="Snelheid van de animatie">
+        <span>Snelheid</span>
+        <button v-for="s in SNELHEDEN" :key="s" type="button" :aria-pressed="snelheid === s" :class="{ 'is-aan': snelheid === s }" @click="snelheid = s">{{ tekstSnelheid(s) }}</button>
+      </div>
+      <button v-if="kanVol" type="button" class="vk-scherm" @click="volledig">{{ vol ? 'Sluit volledig scherm' : 'Volledig scherm' }}</button>
+    </div>
     <p v-if="smal" class="vk-draai">Schuif opzij om alles te zien, of draai je telefoon voor een groter beeld.</p>
 
     <div v-if="stappen" class="vk-stappen" role="group" aria-label="Stappen">

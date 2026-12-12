@@ -26,8 +26,10 @@
  * Andere opties: `begin` (begintoestand, standaard q0), `kop` (startplek op de band, vanaf 0),
  * `venster` (aantal vakjes in beeld, standaard 13), `at` (klik waarop stap 1 gebeurt).
  */
-import { computed, onBeforeUnmount, ref, watch } from 'vue'
+import { computed, onBeforeUnmount, ref, watch, inject, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
+// Speed of the explorer on /vis/ pages (always 1 in the deck).
+const snelheid = inject<Ref<number>>(Symbol.for('vis-snelheid'), ref(1))
 
 interface Regel { t: string; lees: string; schrijf: string; ga: 1 | -1; naar: string }
 interface Beeld {
@@ -171,7 +173,7 @@ function wissel() {
   if (speelt.value) { stopSpelen(); return }
   if (stapZelf.value >= beelden.value.length - 1) stapZelf.value = 0
   speelt.value = true
-  timer = setInterval(vooruit, 500)
+  timer = setInterval(vooruit, 500 / snelheid.value)
 }
 watch([actieveRegels, actieveBand, actieveBegin], opnieuw)
 onBeforeUnmount(stopSpelen)

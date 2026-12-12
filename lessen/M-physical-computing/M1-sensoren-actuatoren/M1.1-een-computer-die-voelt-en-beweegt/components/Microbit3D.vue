@@ -7,9 +7,14 @@
  * "Kantel zelf": sleep het bord scheef en lees af wat de bewegingssensor meet, net als
  * accelerometer.get_x(), get_y() en get_z() in Python (in milli-g; plat op tafel is z = -1024).
  */
-import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
+import { computed, onBeforeUnmount, onMounted, ref, inject, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 import * as THREE from 'three'
+// Speed of the explorer on /vis/ pages (always 1 in the deck); `klok()` is time in ms at that speed.
+const tempo = inject<Ref<number>>(Symbol.for('vis-snelheid'), ref(1))
+let klokTijd = 0
+let klokVorige = performance.now()
+const klok = () => { const nu = performance.now(); klokTijd += (nu - klokVorige) * tempo.value; klokVorige = nu; return klokTijd }
 
 const { $clicks } = useSlideContext()
 const s = computed(() => Math.min(3, Math.max(0, $clicks.value ?? 0)))
@@ -198,11 +203,11 @@ onMounted(() => {
   const g = new THREE.Vector3()
   const v = new THREE.Vector3()
   const n = new THREE.Vector3()
-  const start = performance.now()
+  const start = klok()
   const loop = () => {
     frame = requestAnimationFrame(loop)
     if (!zichtbaar) return
-    const t = (performance.now() - start) / 1000
+    const t = (klok() - start) / 1000
     // Story mode: face front, or turn to the back when the highlighted parts sit there.
     const groep = groepNu.value
     const achter = !kantel.value && groep !== null && ONDERDELEN.some((o) => o.groep === groep && o.achter)

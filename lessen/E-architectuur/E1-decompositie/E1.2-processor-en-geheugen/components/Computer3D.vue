@@ -9,10 +9,15 @@
  * 3 Je typt: processor en werkgeheugen praten over de bus. 4 De stroom valt uit: het
  * werkgeheugen is leeg, de opslag niet. Het beeld hangt alleen af van het kliknummer.
  */
-import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
+import { computed, onBeforeUnmount, onMounted, ref, watch, inject, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 import * as THREE from 'three'
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js'
+// Speed of the explorer on /vis/ pages (always 1 in the deck); `klok()` is time in ms at that speed.
+const tempo = inject<Ref<number>>(Symbol.for('vis-snelheid'), ref(1))
+let klokTijd = 0
+let klokVorige = performance.now()
+const klok = () => { const nu = performance.now(); klokTijd += (nu - klokVorige) * tempo.value; klokVorige = nu; return klokTijd }
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
 const { $clicks } = useSlideContext()
@@ -329,12 +334,12 @@ onMounted(() => {
   opruimen.push(stop)
 
   // ---------- loop ----------
-  const begin = performance.now()
+  const begin = klok()
   const v = new THREE.Vector3()
   const loop = () => {
     frame = requestAnimationFrame(loop)
     if (!zichtbaar) return
-    const t = (performance.now() - begin) / 1000
+    const t = (klok() - begin) / 1000
     controls!.update()
     gloed += (doelGloed - gloed) * (stil ? 1 : 0.06)
     chipsRam.forEach((m, i) => { m.emissiveIntensity = i < Math.round(gloed) ? 0.55 : 0 })

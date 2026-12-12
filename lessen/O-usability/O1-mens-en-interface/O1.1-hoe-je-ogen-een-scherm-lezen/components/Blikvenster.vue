@@ -4,8 +4,10 @@
  * cirkel is scherp, de rest is wazig. "Speel blik af" laat zien hoe een blik echt
  * beweegt: een paar sprongen, steeds even stil. Teacher-operated.
  */
-import { onBeforeUnmount, ref } from 'vue'
+import { onBeforeUnmount, ref, inject, type Ref } from 'vue'
 import Webwinkel from './Webwinkel.vue'
+// Speed of the explorer on /vis/ pages (always 1 in the deck).
+const snelheid = inject<Ref<number>>(Symbol.for('vis-snelheid'), ref(1))
 
 const x = ref(520)
 const y = ref(240)
@@ -41,7 +43,7 @@ function speel() {
     }
   }
   stap()
-  id = setInterval(stap, 600)
+  id = setInterval(stap, 600 / snelheid.value)
 }
 onBeforeUnmount(() => clearInterval(id))
 </script>

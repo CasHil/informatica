@@ -655,7 +655,8 @@ async function visPaginas() {
     const i = info.get(v.code)
     const vorige = visAlle[k - 1]
     const volgende = visAlle[k + 1]
-    const data = { id: v.id, stappen: v.stappen, stappenMax: v.stappenMax, instellingen: v.instellingen }
+    const data = { id: v.id, stappen: v.stappen, stappenMax: v.stappenMax, instellingen: v.instellingen, onderschriften: v.onderschriften?.map((t) => regel(t, v)) }
+    const begrippen = (v.begrippen ?? []).map((b) => `<div><dt>${regel(b.term, v)}</dt><dd>${regel(b.uitleg, v)}</dd></div>`).join('')
     const opdrachten = (v.opdrachten ?? []).map((o) => `<li><div class="vraag">${regel(o.vraag, v)}</div>${o.antwoord ? `<details><summary>Wat zie je?</summary><div>${regel(o.antwoord, v)}</div></details>` : ''}</li>`).join('')
     const buur = (w, pijl) => (w ? `<a href="${visPad(w)}">${pijl === '←' ? '← ' : ''}${esc(w.titel)}${pijl === '→' ? ' →' : ''}</a>` : '<span></span>')
     const inhoud = `<section class="paneel vis-kop">
@@ -663,6 +664,7 @@ async function visPaginas() {
 <h1>${esc(v.titel)}</h1>
 ${v.intro ? `<div class="lead">${blok(v.intro, v)}</div>` : ''}
 </section>
+${begrippen ? `<section class="vis-begrippen" aria-labelledby="begrippen-kop"><h2 id="begrippen-kop">Wat je moet weten</h2><dl>${begrippen}</dl></section>` : ''}
 <div id="verkenner" class="verkenner"><noscript><p class="melding">Voor deze visualisatie heb je JavaScript nodig.</p></noscript></div>
 <script type="application/json" id="vis-data">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>
 ${opdrachten ? `<section class="blok vis-opdrachten"><h2>Probeer dit</h2><ol>${opdrachten}</ol></section>` : ''}
@@ -679,15 +681,46 @@ ${v.kern ? `<section class="blok vis-kern"><h2>Waar het om gaat</h2>${blok(v.ker
   })
 
   const drieD = visAlle.filter((v) => /3D$/.test(v.component))
-  const groepen = domeinen.map((d) => ({ d, lessen: d.rijen.map((r) => r.code).filter((c) => info.get(c).domein === d && (visPerLes.get(c) ?? []).length) })).filter((g) => g.lessen.length)
+  // Same order as the home page (Casper, 8 December 2026): Start first, then alphabetical by letter
+  // within the core programme and each group of electives. Each domain folds open.
+  const eerst = (d) => (d.letter === 'S' && d.groep === 'kern' ? 0 : 1)
+  const metVis = (d) => d.rijen.map((r) => r.code).filter((c) => info.get(c).domein === d && (visPerLes.get(c) ?? []).length)
+  const groep = (g) => domeinen.filter((d) => d.groep === g && metVis(d).length).sort((a, b) => eerst(a) - eerst(b) || a.letter.localeCompare(b.letter, 'nl'))
+  const item = (v, metCode) => `<li data-zoek="${esc(`${v.titel} ${v.code} ${info.get(v.code).titel}`.toLowerCase())}"><a href="${visPad(v)}"><span class="naam">${esc(v.titel)}${metCode ? ` <span class="code">${esc(v.code)}</span>` : ''}</span><span class="pijl" aria-hidden="true">→</span></a></li>`
+  const domeinBlok = (d) => {
+    const cs = metVis(d)
+    const n = cs.reduce((t, c) => t + visPerLes.get(c).length, 0)
+    return `<details class="vis-domein" id="domein-${d.slug}"><summary><span class="letter">${esc(d.letter)}</span><span class="naam">${esc(d.naam)}<small>${n} ${n === 1 ? 'visualisatie' : 'visualisaties'}</small></span></summary>${cs.map((c) => `<div class="vis-les"><h4><a href="/les/${c}/"><span class="code">${esc(c)}</span> ${esc(info.get(c).titel)}</a></h4><ul class="lijst">${visPerLes.get(c).map((v) => item(v, false)).join('')}</ul></div>`).join('')}</details>`
+  }
+  const ZOEK = `(() => {
+  const veld = document.getElementById('vis-zoek'); if (!veld) return
+  const domeinen = [...document.querySelectorAll('.vis-domein')]
+  const geen = document.getElementById('vis-geen')
+  const open = new Map(domeinen.map((d) => [d, d.open]))
+  veld.addEventListener('input', () => {
+    const q = veld.value.trim().toLowerCase()
+    let totaal = 0
+    for (const d of domeinen) {
+      let n = 0
+      for (const li of d.querySelectorAll('li[data-zoek]')) { const ja = !q || li.dataset.zoek.includes(q); li.hidden = !ja; if (ja) n++ }
+      for (const les of d.querySelectorAll('.vis-les')) les.hidden = !!q && !les.querySelector('li:not([hidden])')
+      d.hidden = !!q && n === 0
+      d.open = q ? n > 0 : open.get(d)
+      totaal += n
+    }
+    geen.hidden = !q || totaal > 0
+  })
+})()`
   const inhoud = `<section class="paneel">
 <p class="pad"><a href="/">Alle lessen</a></p>
 <h1>Zelf proberen</h1>
-<p class="lead">${visAlle.length} interactieve visualisaties uit de lessen. Speel ermee, verander de invoer en kijk wat er gebeurt. Bij elke visualisatie staan opdrachten die je op weg helpen.</p>
+<p class="lead">${visAlle.length} interactieve visualisaties. Elke visualisatie legt zichzelf uit, dus je hebt de les er niet voor nodig.</p>
 </section>
-<nav class="vis-sprong" aria-label="Spring naar een domein">${groepen.map(({ d }) => `<a href="#domein-${d.slug}"><b>${esc(d.letter)}</b> ${esc(d.naam)}</a>`).join('')}</nav>
-${drieD.length ? `<section class="blok vis-3d" id="in-3d"><h2>In 3D</h2><p>Draai, zoom en klik: deze visualisaties laten iets zien wat plat niet lukt.</p><ul class="lijst">${drieD.map((v) => `<li><a href="${visPad(v)}"><span class="naam">${esc(v.titel)} <span class="code">${esc(v.code)}</span></span><span class="pijl" aria-hidden="true">→</span></a></li>`).join('')}</ul></section>` : ''}
-${groepen.map(({ d, lessen: cs }) => `<section class="blok" id="domein-${d.slug}"><h2>${esc(d.letter)} ${esc(d.naam)}</h2>${cs.map((c) => `<h3 id="les-${c}"><a href="/les/${c}/"><span class="code">${esc(c)}</span> ${esc(info.get(c).titel)}</a></h3><ul class="lijst">${visPerLes.get(c).map((v) => `<li><a href="${visPad(v)}"><span class="naam">${esc(v.titel)}</span><span class="pijl" aria-hidden="true">→</span></a></li>`).join('')}</ul>`).join('')}</section>`).join('\n')}`
+<div class="vis-zoek"><label for="vis-zoek">Zoek een onderwerp</label><input id="vis-zoek" type="search" placeholder="bijvoorbeeld binair zoeken, pixels of firewall" autocomplete="off"><p id="vis-geen" hidden>Niets gevonden. Probeer een ander woord.</p></div>
+${drieD.length ? `<section class="blok vis-3d" id="in-3d"><h2>In 3D</h2><p class="onder">Draai, zoom en klik: deze visualisaties laten iets zien wat plat niet lukt.</p><ul class="lijst">${drieD.map((v) => item(v, true)).join('')}</ul></section>` : ''}
+<section class="blok"><h2>Kernprogramma</h2>${groep('kern').map(domeinBlok).join('')}</section>
+<section class="blok"><h2>Keuzethema's</h2><h3>Groep 1</h3>${groep('keuze1').map(domeinBlok).join('')}<h3>Groep 2</h3>${groep('keuze2').map(domeinBlok).join('')}</section>
+<script>${ZOEK}</script>`
   schrijf('/vis/', pagina({ titel: `Zelf proberen | ${config.titel}`, beschrijving: `${visAlle.length} interactieve visualisaties uit de lessen informatica voor havo en vwo.`, klasse: 'vis-index', inhoud }))
 }
 

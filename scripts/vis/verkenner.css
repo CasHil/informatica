@@ -22,10 +22,17 @@
 .vk-knop:active:not(:disabled) { opacity: 0.75; }
 .vk-knop:disabled { opacity: 0.4; cursor: default; }
 .vk-knop:focus-visible, .vk-scherm:focus-visible, .vk-veld input:focus-visible, .vk-veld select:focus-visible { outline: 3px solid #f2b705; outline-offset: 2px; }
-.vk-balk { display: flex; justify-content: flex-end; margin-top: 8px; }
+.vk-balk { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.vk-tempo { display: flex; align-items: center; gap: 4px; font: 400 14px/1 "Figtree", system-ui, sans-serif; color: #5f5d84; }
+.vk-tempo span { margin-right: 4px; }
+.vk-tempo button { font: 700 14px/1 "Figtree", system-ui, sans-serif; min-width: 44px; min-height: 36px; padding: 8px 10px; border: 0; border-radius: 999px; background: #f3eddd; color: #383664; cursor: pointer; transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1); }
+.vk-tempo button.is-aan { background: #1f1d52; color: #fbf7ec; }
+.vk-tempo button:focus-visible { outline: 3px solid #f2b705; outline-offset: 2px; }
+.vk-onderschrift { margin: 12px 0 0; padding: 14px 18px; border-radius: 16px; background: #fff; box-shadow: 0 0 0 1px #e6dec9; font: 400 18px/1.45 "Figtree", system-ui, sans-serif; color: #383664; }
+.vk-onderschrift code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.92em; }
 .vk-scherm { min-height: 36px; padding: 8px 14px; font-size: 14px; }
 .vk-vol .vk-balk { margin-top: 12px; }
-@media (max-width: 640px) { .vk-balk { display: none; } }
+@media (max-width: 640px) { .vk-scherm { display: none; } }
 
 .vk-zelf { margin-top: 28px; padding: 20px 24px 24px; border-radius: 24px; background: #f3eddd; }
 .vk-zelf h2 { margin: 0 0 4px; font-size: 24px; }

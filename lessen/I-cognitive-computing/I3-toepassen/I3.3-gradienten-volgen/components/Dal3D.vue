@@ -11,10 +11,12 @@
  *  3  stapgrootte 0,005: de bol springt over het dal heen en komt steeds hoger
  * Daarna kun je zelf de bol neerzetten (klik op het landschap), de stapgrootte kiezen en laten rollen.
  */
-import { computed, onBeforeUnmount, onMounted, reactive, ref, watch } from 'vue'
+import { computed, onBeforeUnmount, onMounted, reactive, ref, watch, inject, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 import * as THREE from 'three'
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js'
+// Speed of the explorer on /vis/ pages (always 1 in the deck).
+const tempo = inject<Ref<number>>(Symbol.for('vis-snelheid'), ref(1))
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
 const { $clicks } = useSlideContext()
@@ -263,7 +265,7 @@ onMounted(() => {
     const p = route.value
     if (p !== getekend) zetSpoor(p)
     const eind = p.length - 1
-    if (plekNu.value < eind) plekNu.value = stil ? eind : Math.min(eind, plekNu.value + snelheid)
+    if (plekNu.value < eind) plekNu.value = stil ? eind : Math.min(eind, plekNu.value + snelheid * tempo.value)
     // Smooth the ball between two steps.
     const i = Math.min(Math.floor(plekNu.value), eind)
     const j = Math.min(i + 1, eind)

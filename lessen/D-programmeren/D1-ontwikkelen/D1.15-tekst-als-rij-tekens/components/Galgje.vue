@@ -10,7 +10,9 @@
  *
  * "Nieuw woord" gaat naar het volgende woord van de lijst (na het laatste weer het eerste).
  */
-import { computed, onBeforeUnmount, ref } from 'vue'
+import { computed, onBeforeUnmount, ref, inject, type Ref } from 'vue'
+// Speed of the explorer on /vis/ pages (always 1 in the deck).
+const snelheid = inject<Ref<number>>(Symbol.for('vis-snelheid'), ref(1))
 
 const props = withDefaults(defineProps<{
   woorden?: string[]
@@ -65,7 +67,7 @@ function stap() {
   }
   wijzer.value++
   bekeken.value++
-  klok = setTimeout(stap, 450)
+  klok = setTimeout(stap, 450 / snelheid.value)
 }
 
 function raad(l: string) {
@@ -77,7 +79,7 @@ function raad(l: string) {
   }
   bezig.value = l
   wijzer.value = -1
-  klok = setTimeout(stap, 250)
+  klok = setTimeout(stap, 250 / snelheid.value)
 }
 
 function nieuw() {

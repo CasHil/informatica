@@ -4,7 +4,9 @@
  * De klas zegt welk vakje open moet; de teller laat zien hoeveel er nodig waren.
  * Met de knoppen kan de docent lineair en binair zoeken laten afspelen.
  */
-import { computed, onBeforeUnmount, ref } from 'vue'
+import { computed, onBeforeUnmount, ref, inject, type Ref } from 'vue'
+// Speed of the explorer on /vis/ pages (always 1 in the deck).
+const snelheid = inject<Ref<number>>(Symbol.for('vis-snelheid'), ref(1))
 
 const props = withDefaults(defineProps<{ aantal?: number }>(), { aantal: 31 })
 
@@ -48,7 +50,7 @@ function speel(volgorde: number[]) {
     timers.push(setTimeout(() => {
       openVak(i)
       if (n === volgorde.length - 1) bezig.value = false
-    }, 350 * (n + 1)))
+    }, 350 * (n + 1) / snelheid.value))
   })
 }
 function lineair() {

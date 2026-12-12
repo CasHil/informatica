@@ -167,7 +167,9 @@ def check_lesson(folder: Path, curriculum: str, problems: list):
 
 SLUG_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 VERKENNEN_VELDEN = {"component", "dia", "slug", "titel", "intro", "props", "stappen", "stappenMax",
-                    "instellingen", "opdrachten", "kern"}
+                    "instellingen", "opdrachten", "kern", "begrippen", "onderschriften"}
+# Titles name the topic, nothing more (Casper, 12 December 2026): short, no question, no subtitle.
+TITEL_MAX = 40
 
 
 def check_verkennen(folder: Path, bad):
@@ -203,6 +205,15 @@ def check_verkennen(folder: Path, bad):
         for veld in ("titel", "intro"):
             if not isinstance(v.get(veld), str) or not v[veld].strip():
                 bad(f"verkennen.json: item {i} mist '{veld}'")
+        titel = v.get("titel") or ""
+        if len(titel) > TITEL_MAX or any(t in titel for t in "?:!"):
+            bad(f"verkennen.json: item {i}: titel '{titel}' is geen kort onderwerp (hoogstens {TITEL_MAX} tekens, geen ? : !)")
+        begrippen = v.get("begrippen", [])
+        if not isinstance(begrippen, list) or not all(isinstance(b, dict) and b.keys() == {"term", "uitleg"} and all(isinstance(x, str) and x.strip() for x in b.values()) for b in begrippen):
+            bad(f"verkennen.json: item {i}: begrippen moet een lijst van {{term, uitleg}} zijn")
+        onder = v.get("onderschriften", [])
+        if not isinstance(onder, list) or not all(isinstance(t, str) and t.strip() for t in onder):
+            bad(f"verkennen.json: item {i}: onderschriften moet een lijst van teksten zijn")
         opdrachten = v.get("opdrachten")
         if not isinstance(opdrachten, list) or not opdrachten or not all(isinstance(o, dict) and o.get("vraag") for o in opdrachten):
             bad(f"verkennen.json: item {i} mist opdrachten met een 'vraag'")

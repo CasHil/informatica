@@ -19,6 +19,9 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const require = createRequire(join(root, 'package.json'))
 const losArg = process.argv.indexOf('--los')
 const los = losArg > 0 ? process.argv[losArg + 1] : null
+// --kiek 3,7: also screenshot those steps (as <code>_<slug>_s3.png).
+const kiekArg = process.argv.indexOf('--kiek')
+const kiek = kiekArg > 0 ? process.argv[kiekArg + 1].split(',').map(Number) : []
 const codes = (process.argv[2] ?? '').split(',').map((s) => s.trim()).filter(Boolean)
 if (!codes.length) { console.error('gebruik: node scripts/vis-test.mjs B1.3,D1.5'); process.exit(2) }
 
@@ -31,7 +34,8 @@ for (const c of codes) {
   if (!les) { console.error(`onbekende les ${c}`); process.exit(2) }
   if (los) {
     const [naam, stappen = '0'] = los.split(':')
-    paginas.push({ code: c, slug: naam.toLowerCase(), titel: naam, id: `${c}/${naam}`, bron: join(les.map, 'components', `${naam}.vue`), attrs: {}, stappen: Number(stappen) })
+    const eigen = join(les.map, 'components', `${naam}.vue`)
+    paginas.push({ code: c, slug: naam.toLowerCase(), titel: naam, id: `${c}/${naam}`, bron: existsSync(eigen) ? eigen : join(root, 'addon', 'components', `${naam}.vue`), attrs: {}, stappen: Number(stappen), map: les.map })
     continue
   }
   try { paginas.push(...visVan(les, join(root, 'addon', 'components')).paginas) } catch (e) { console.error(String(e.message)); process.exit(1) }
@@ -45,7 +49,8 @@ const shots = join(root, 'dist', 'vis-test', 'shots')
 mkdirSync(shots, { recursive: true })
 const bundel = await bouwVis(paginas, join(site, 'vis'), join(run, 'bron'))
 for (const v of paginas) {
-  const data = { id: v.id, stappen: v.stappen, stappenMax: v.stappenMax, instellingen: v.instellingen }
+  const esc = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/`([^`]+)`/g, '<code>$1</code>')
+  const data = { id: v.id, stappen: v.stappen, stappenMax: v.stappenMax, instellingen: v.instellingen, onderschriften: v.onderschriften?.map(esc) }
   const p = join(site, 'vis', v.code, v.slug)
   mkdirSync(p, { recursive: true })
   writeFileSync(join(p, 'index.html'), `<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">${bundel.css.map((c) => `<link rel="stylesheet" href="${c}">`).join('')}<script type="module" src="${bundel.js}"></script><style>body{margin:0;padding:24px;background:#fbf7ec;font-family:system-ui}main{max-width:1000px;margin:0 auto}</style></head><body><main><h1>${v.titel}</h1><div id="verkenner"></div><script type="application/json" id="vis-data">${JSON.stringify(data).replace(/</g, '\\u003c')}</script></main></body></html>`)
@@ -71,6 +76,7 @@ for (const v of paginas) {
   pg.on('pageerror', (e) => fouten.push(`pageerror: ${e.message.slice(0, 300)}`))
   const naam = `${v.code}_${v.slug}`
   const opmerkingen = []
+  if (v.onderschriften && v.onderschriften.length !== (v.stappen ?? 0) + 1) opmerkingen.push(`onderschriften: ${v.onderschriften.length} teksten, maar er zijn ${(v.stappen ?? 0) + 1} stappen (stap 0 telt mee)`)
   try {
     await pg.goto(`http://localhost:${port}/vis/${v.code}/${v.slug}/`, { waitUntil: 'networkidle' })
     await pg.waitForTimeout(400)
@@ -80,7 +86,10 @@ for (const v of paginas) {
     if (begin.brede) opmerkingen.push('iets steekt rechts buiten de dia (breder dan 960px)')
     await pg.screenshot({ path: join(shots, `${naam}_0.png`), fullPage: true })
     if (v.stappen) {
-      for (let i = 0; i < v.stappen; i++) await pg.keyboard.press('ArrowRight')
+      for (let i = 1; i <= v.stappen; i++) {
+        await pg.keyboard.press('ArrowRight')
+        if (kiek.includes(i)) { await pg.waitForTimeout(400); await pg.screenshot({ path: join(shots, `${naam}_s${i}.png`), fullPage: true }) }
+      }
       await pg.waitForTimeout(500)
       const eind = await meet()
       if (!eind.h || (eind.tekst < 2 && !eind.svg)) opmerkingen.push(`leeg beeld bij stap ${v.stappen}`)

@@ -13,10 +13,15 @@
  *  3  het vlak x1 + x2 − 2·h − 0,5 = 0 scheidt alle vier goed
  * Met de schuifjes zet je zelf de gewichten en de bias; de tabel telt hoeveel er goed zijn.
  */
-import { computed, onBeforeUnmount, onMounted, reactive, ref, watch } from 'vue'
+import { computed, onBeforeUnmount, onMounted, reactive, ref, watch, inject, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 import * as THREE from 'three'
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js'
+// Speed of the explorer on /vis/ pages (always 1 in the deck); `klok()` is time in ms at that speed.
+const tempo = inject<Ref<number>>(Symbol.for('vis-snelheid'), ref(1))
+let klokTijd = 0
+let klokVorige = performance.now()
+const klok = () => { const nu = performance.now(); klokTijd += (nu - klokVorige) * tempo.value; klokVorige = nu; return klokTijd }
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
 const { $clicks } = useSlideContext()
@@ -159,8 +164,8 @@ onMounted(() => {
   const q = new THREE.Quaternion()
   const z = new THREE.Vector3(0, 0, 1)
   const v = new THREE.Vector3()
-  let t0 = performance.now()
-  watch(stap, () => { t0 = performance.now() })
+  let t0 = klok()
+  watch(stap, () => { t0 = klok() })
 
   const loop = () => {
     frame = requestAnimationFrame(loop)
@@ -168,7 +173,7 @@ onMounted(() => {
     controls!.update()
     // Step 1: the straight separation turns between four tries.
     if (!eigen.value && stap.value === 1 && !stil) {
-      const t = (performance.now() - t0) / 1600
+      const t = (klok() - t0) / 1600
       const i = Math.floor(t) % LIJNEN.length
       const f = Math.min(1, (t % 1) * 2.2)
       const a = LIJNEN[i]

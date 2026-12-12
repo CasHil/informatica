@@ -8,7 +8,9 @@
  *
  * <Pwm />
  */
-import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
+import { computed, onBeforeUnmount, onMounted, ref, inject, type Ref } from 'vue'
+// Speed of the explorer on /vis/ pages (always 1 in the deck).
+const snelheid = inject<Ref<number>>(Symbol.for('vis-snelheid'), ref(1))
 
 const props = withDefaults(defineProps<{ start?: number }>(), { start: 50 })
 
@@ -18,7 +20,7 @@ const fase = ref(0)           // 0 tot 1 binnen één periode (alleen in vertraa
 let id: ReturnType<typeof setInterval> | undefined
 
 onMounted(() => {
-  id = setInterval(() => { fase.value = (fase.value + 0.05 / 1.6) % 1 }, 50)
+  id = setInterval(() => { fase.value = (fase.value + (0.05 / 1.6) * snelheid.value) % 1 }, 50)
 })
 onBeforeUnmount(() => clearInterval(id))
 

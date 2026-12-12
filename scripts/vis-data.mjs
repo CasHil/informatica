@@ -8,8 +8,14 @@
 //     "dia": 7,                          // optional: slide number (1-based) whose props/clicks to use;
 //                                        //   default: the first slide that uses the component
 //     "slug": "binair-zoeken-stap-voor-stap",
-//     "titel": "Binair zoeken, stap voor stap",
-//     "intro": "Markdown: what the student sees and why it matters (2 to 4 sentences).",
+//     "titel": "Binair zoeken",          // the topic only: at most 40 characters, no ? : !
+//     "intro": "Markdown: the idea from scratch, what the student sees, what to do first.",
+//     "begrippen": [                     // optional: terms the page needs, explained from zero
+//       { "term": "Gesorteerd", "uitleg": "Markdown: op volgorde van klein naar groot." }
+//     ],
+//     "onderschriften": [                // optional: what happens at each step, shown under the
+//       "Markdown for step 0", "step 1"  //   picture; exactly stappen + 1 entries (step 0 included)
+//     ],
 //     "props": { "doel": 37 },           // optional: props instead of (or on top of) the slide's
 //     "stappen": 8,                      // optional: number of steps; default: the slide's clicks
 //     "instellingen": {                  // optional: props the student may change, with a label
