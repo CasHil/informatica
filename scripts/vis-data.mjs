@@ -111,15 +111,18 @@ export function gebruik(les, addonNamen) {
     const script = scripts.join('\n')
     const tekst = dia.tekst.replace(/<!--[\s\S]*?-->/g, '').replace(/<script[\s\S]*?<\/script>/g, '')
     const kop = (tekst.match(/^#\s+(.+)$/m) || [])[1]?.trim() ?? ''
+    // Components the slide imports itself (for example from another lesson's components/).
+    const geimporteerd = new Map([...script.matchAll(/import\s+(\w+)\s+from\s+['"]([^'"]+\.vue)['"]/g)].map((m) => [m[1], join(les.map, m[2])]))
     for (const m of tekst.matchAll(/<([A-Z][A-Za-z0-9]*)\b((?:[^>"']|"[^"]*"|'[^']*')*?)\/?>/g)) {
       const naam = m[1]
       if (NIET_VISUEEL.has(naam)) continue
       const bijLes = eigen.has(naam)
-      if (!bijLes && !addonNamen.has(naam)) continue
+      const elders = geimporteerd.get(naam)
+      if (!bijLes && !elders && !addonNamen.has(naam)) continue
       const attrs = leesAttributen(m[2])
       uit.push({
         component: naam,
-        bron: bijLes ? join(les.map, 'components', `${naam}.vue`) : null,
+        bron: bijLes ? join(les.map, 'components', `${naam}.vue`) : elders ?? null,
         dia: dia.nummer,
         kop,
         klikken: dia.frontmatter.clicks ? Number(dia.frontmatter.clicks) : null,

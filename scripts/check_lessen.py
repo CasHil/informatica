@@ -191,7 +191,10 @@ def check_verkennen(folder: Path, bad):
         for veld in v.keys() - VERKENNEN_VELDEN:
             bad(f"verkennen.json: item {i} heeft een onbekend veld '{veld}'")
         naam = v.get("component", "")
-        if not ((folder / "components" / f"{naam}.vue").is_file() or (addon / f"{naam}.vue").is_file()):
+        # A slide may also import a component from elsewhere: import Naam from '../X/components/Naam.vue'.
+        dia = folder / "slides.md"
+        imp = re.search(r"import\s+" + re.escape(naam) + r"\s+from\s+['\"]([^'\"]+\.vue)['\"]", dia.read_text(encoding="utf-8")) if naam and dia.is_file() else None
+        if not ((folder / "components" / f"{naam}.vue").is_file() or (addon / f"{naam}.vue").is_file() or (imp and (folder / imp.group(1)).resolve().is_file())):
             bad(f"verkennen.json: item {i}: component '{naam}' bestaat niet")
         slug = v.get("slug", "")
         if not SLUG_RE.match(slug) or slug in slugs:
