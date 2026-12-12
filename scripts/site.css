@@ -156,3 +156,23 @@ main { padding-bottom: 48px; }
   tr, img { break-inside: avoid; }
   a { text-decoration: none; }
 }
+
+/* Visualisation pages (/vis/). The explorer itself is styled in scripts/vis/verkenner.css. */
+.vis-kop .lead p { margin: 0; }
+.vis-kop .lead { max-width: 40em; }
+.verkenner { margin: -8px 0 48px; min-height: 200px; }
+.vis-opdrachten ol { margin: 0; padding-left: 1.4em; max-width: 780px; }
+.vis-opdrachten li { margin: 0 0 18px; padding-left: 4px; }
+.vis-opdrachten li::marker { color: var(--indigo); font-weight: 800; }
+.vis-opdrachten details { margin-top: 6px; }
+.vis-opdrachten summary { cursor: pointer; color: var(--indigo); font-weight: 700; font-size: 16px; min-height: 32px; display: inline-flex; align-items: center; }
+.vis-opdrachten details > div { margin-top: 6px; padding: 10px 14px; border-left: 3px solid var(--sunflower); background: var(--track); border-radius: 0 12px 12px 0; }
+.vis-kern { max-width: 780px; padding: 20px 24px; border-radius: 24px; border: 2px solid var(--sunflower); }
+.vis-kern h2 { font-size: 24px; margin: 0 0 8px; }
+.vis-kern p { margin: 0; }
+.vis-bron { font-size: 16px; color: var(--muted); }
+.vis-index h3 { font-size: 20px; margin: 28px 0 8px; }
+.vis-index h3 a { text-decoration: none; }
+.vis-index h3 .code { color: var(--muted); margin-right: 0.3em; }
+@media print { .verkenner { display: none; } }
+.paneel strong, .paneel b { color: var(--sunflower); }

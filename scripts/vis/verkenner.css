@@ -1,0 +1,45 @@
+/* The explorer on /vis/ pages. The page around it uses site.css (cashil.dev style); the stage
+   inside uses the deck theme, with the free Nunito instead of Museo Sans Rounded. */
+:root { --f-sans: 'Nunito', system-ui, sans-serif; }
+
+.vk { position: relative; }
+.vk-podium { position: relative; width: 100%; overflow: hidden; overscroll-behavior-x: contain; border-radius: 24px; background: var(--c-cream); box-shadow: 0 0 0 1px #e6dec9; }
+.vk-dia.slidev-layout { position: absolute; top: 0; left: 0; width: 960px; height: auto; min-height: 120px; padding: 28px 40px 32px; transform-origin: top left; box-sizing: border-box; }
+.vk-vol { background: var(--c-cream); padding: 24px; display: flex; flex-direction: column; justify-content: center; }
+.vk-vol .vk-podium { max-width: min(100%, calc((100vh - 160px) * 16 / 9)); margin: 0 auto; }
+
+.vk-stappen { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; margin-top: 16px; }
+.vk-schuif { flex: 1 1 220px; display: flex; flex-direction: column; gap: 2px; min-width: 180px; }
+.vk-schuif input[type=range] { width: 100%; accent-color: #1f1d52; }
+.vk-teller { font-size: 15px; color: #5f5d84; font-variant-numeric: tabular-nums; }
+.vk-hint { margin: 6px 0 0; font-size: 14px; color: #5f5d84; }
+@media (hover: none) { .vk-hint { display: none; } }
+
+.vk-knop, .vk-scherm { font: 700 16px/1 "Figtree", system-ui, sans-serif; min-height: 44px; padding: 10px 18px; border-radius: 999px; border: 0; cursor: pointer; background: #1f1d52; color: #fbf7ec; transition: opacity 150ms cubic-bezier(0.4, 0, 0.2, 1), background-color 150ms cubic-bezier(0.4, 0, 0.2, 1); }
+.vk-knop.vk-vol-knop { background: #f2b705; color: #1f1d52; }
+.vk-knop.vk-licht, .vk-scherm { background: #f3eddd; color: #383664; }
+.vk-knop:hover:not(:disabled), .vk-scherm:hover { opacity: 0.88; }
+.vk-knop:active:not(:disabled) { opacity: 0.75; }
+.vk-knop:disabled { opacity: 0.4; cursor: default; }
+.vk-knop:focus-visible, .vk-scherm:focus-visible, .vk-veld input:focus-visible, .vk-veld select:focus-visible { outline: 3px solid #f2b705; outline-offset: 2px; }
+.vk-scherm { position: absolute; top: 10px; right: 10px; min-height: 36px; padding: 8px 14px; font-size: 14px; opacity: 0.9; }
+@media (max-width: 640px) { .vk-scherm { display: none; } }
+
+.vk-zelf { margin-top: 28px; padding: 20px 24px 24px; border-radius: 24px; background: #f3eddd; }
+.vk-zelf h2 { margin: 0 0 4px; font-size: 24px; }
+.vk-onder { margin: 0 0 14px; color: #5f5d84; }
+.vk-velden { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px 20px; margin-bottom: 14px; }
+.vk-veld { display: flex; flex-direction: column; gap: 4px; }
+.vk-veld label { font-weight: 700; color: #1f1d52; }
+.vk-veld input[type=text], .vk-veld input[type=number], .vk-veld select { font: 400 17px/1.3 "Figtree", system-ui, sans-serif; padding: 10px 12px; min-height: 44px; border: 1px solid #e6dec9; border-radius: 12px; background: #fff; color: #383664; box-sizing: border-box; width: 100%; }
+.vk-veld input[type=checkbox] { width: 24px; height: 24px; accent-color: #1f1d52; }
+.vk-veld small { color: #5f5d84; font-size: 14px; min-height: 1em; }
+.vk-veld input[aria-invalid=true] { border-color: #b3261e; }
+.vk-veld input[aria-invalid=true] + small { color: #b3261e; }
+.vk-fout { padding: 20px; border-radius: 16px; background: #f3eddd; }
+
+@media (prefers-reduced-motion: reduce) { .vk-knop, .vk-scherm { transition: none; } }
+
+.vk-maat { position: relative; }
+.vk-podium.vk-schuift { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.vk-draai { margin: 8px 0 0; font-size: 14px; color: #5f5d84; }

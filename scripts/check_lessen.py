@@ -14,9 +14,12 @@ A lesson is a folder that contains slides.md. For each lesson it checks:
      lesplan header (A1, B1, G2, ...) appears in curriculum.md;
   4. slides.md points at the theme and addon with paths that exist, every slide has
      speaker notes, and a slide that uses <Keuze> sets `clicks:`;
-  5. relative Markdown links in the lesson's .md files point at existing files.
+  5. relative Markdown links in the lesson's .md files point at existing files;
+  6. verkennen.json (optional; the /vis/ pages of the site) is a list of entries with a
+     component that exists, a unique slug, a titel, an intro and opdrachten.
 """
 
+import json
 import re
 import sys
 from pathlib import Path
@@ -146,6 +149,8 @@ def check_lesson(folder: Path, curriculum: str, problems: list):
             if "<Keuze" in body and not re.search(r"^clicks:\s*\d+", front, re.M):
                 bad(f"slides.md: slide {n} gebruikt <Keuze> zonder 'clicks:'")
 
+    check_verkennen(folder, bad)
+
     for md in folder.glob("*.md"):
         in_fence = False
         for lineno, line in enumerate(md.read_text(encoding="utf-8").splitlines(), 1):
@@ -158,6 +163,49 @@ def check_lesson(folder: Path, curriculum: str, problems: list):
                     continue
                 if not (md.parent / target.split("#")[0]).exists():
                     bad(f"{md.name}:{lineno}: link naar '{target}' bestaat niet")
+
+
+SLUG_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
+VERKENNEN_VELDEN = {"component", "dia", "slug", "titel", "intro", "props", "stappen", "stappenMax",
+                    "instellingen", "opdrachten", "kern"}
+
+
+def check_verkennen(folder: Path, bad):
+    path = folder / "verkennen.json"
+    if not path.is_file():
+        return
+    try:
+        lijst = json.loads(path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as e:
+        bad(f"verkennen.json: geen geldige JSON ({e})")
+        return
+    if not isinstance(lijst, list):
+        bad("verkennen.json: moet een lijst zijn")
+        return
+    addon = ROOT / "addon" / "components"
+    slugs = set()
+    for i, v in enumerate(lijst, 1):
+        if not isinstance(v, dict):
+            bad(f"verkennen.json: item {i} is geen object")
+            continue
+        for veld in v.keys() - VERKENNEN_VELDEN:
+            bad(f"verkennen.json: item {i} heeft een onbekend veld '{veld}'")
+        naam = v.get("component", "")
+        if not ((folder / "components" / f"{naam}.vue").is_file() or (addon / f"{naam}.vue").is_file()):
+            bad(f"verkennen.json: item {i}: component '{naam}' bestaat niet")
+        slug = v.get("slug", "")
+        if not SLUG_RE.match(slug) or slug in slugs:
+            bad(f"verkennen.json: item {i}: slug '{slug}' ontbreekt, is ongeldig of dubbel")
+        slugs.add(slug)
+        for veld in ("titel", "intro"):
+            if not isinstance(v.get(veld), str) or not v[veld].strip():
+                bad(f"verkennen.json: item {i} mist '{veld}'")
+        opdrachten = v.get("opdrachten")
+        if not isinstance(opdrachten, list) or not opdrachten or not all(isinstance(o, dict) and o.get("vraag") for o in opdrachten):
+            bad(f"verkennen.json: item {i} mist opdrachten met een 'vraag'")
+        for k in v.get("instellingen", {}) or {}:
+            if not re.match(r"^[A-Za-z_]\w*$", k):
+                bad(f"verkennen.json: item {i}: instelling '{k}' is geen propnaam")
 
 
 def main():

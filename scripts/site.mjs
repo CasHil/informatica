@@ -19,6 +19,8 @@ import { createRequire } from 'node:module'
 import { cpus } from 'node:os'
 import { basename, dirname, extname, join, posix, relative, resolve, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { visVan } from './vis-data.mjs'
+import { bouwVis } from './vis-bouw.mjs'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const require = createRequire(join(root, 'package.json'))
@@ -124,6 +126,10 @@ for (const d of domeinen) {
 const zonderDomein = lessen.filter((l) => !info.has(l.code)).map((l) => l.code)
 if (zonderDomein.length) console.warn(`lessen die niet in curriculum.md staan (niet op de site): ${zonderDomein.join(', ')}`)
 const opSite = lessen.filter((l) => info.has(l.code))
+// Visualisations with their own page (/vis/<code>/<slug>/), from each lesson's verkennen.json.
+const visPerLes = new Map(opSite.map((l) => [l.code, visVan(l, join(root, 'addon', 'components')).paginas]))
+const visAlle = volgorde.flatMap((c) => visPerLes.get(c) ?? [])
+const visPad = (v) => `/vis/${v.code}/${v.slug}/`
 const niveauTekst = (n) => ({ hv: 'havo en vwo', h: 'havo', v: 'vwo' })[n] ?? n
 const telNiveau = (rijen, letter) => rijen.filter((r) => r.niveau.split(' ')[0].includes(letter)).length
 
@@ -247,7 +253,7 @@ const a=[...nav.querySelectorAll('a[data-deel]')].find((x)=>new URL(x.href).path
 // Casper's portfolio, in Dutch (cashil.dev reads ?lang=nl).
 const PORTFOLIO = 'https://cashil.dev/?lang=nl'
 
-function pagina({ titel, inhoud, klasse = '', beschrijving = '' }) {
+function pagina({ titel, inhoud, klasse = '', beschrijving = '', kopExtra = '' }) {
   return `<!doctype html>
 <html lang="nl">
 <head>
@@ -257,7 +263,7 @@ function pagina({ titel, inhoud, klasse = '', beschrijving = '' }) {
 ${beschrijving ? `<meta name="description" content="${esc(beschrijving)}">\n` : ''}<link rel="preload" href="/fonts/bricolage-grotesque-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/site.css?v=${CSS_VERSIE}">
 <script>${TABS}</script>
-</head>
+${kopExtra}</head>
 <body class="${klasse}">
 <header class="kop"><a class="merk" href="/">Informatica</a><a class="thuis" href="${PORTFOLIO}" hreflang="nl">Portfolio</a></header>
 <main>
@@ -301,9 +307,10 @@ function lesPaginas(les) {
     ['werkblad', 'Werkblad', 'werkblad.md', `/les/${code}/werkblad/`],
     ...(config.antwoorden ? [['antwoorden', 'Antwoorden', 'antwoorden.md', `/les/${code}/antwoorden/`]] : []),
   ].filter(([, , bestand]) => existsSync(join(map, bestand)))
-  const extra = readdirSync(map).filter((n) => statSync(join(map, n)).isFile() && !/\.(md|vue)$/.test(n) && !n.startsWith('.'))
+  const extra = readdirSync(map).filter((n) => statSync(join(map, n)).isFile() && !/\.(md|vue)$/.test(n) && n !== 'verkennen.json' && !n.startsWith('.'))
   for (const n of extra) kopieer.set(`/les/${code}/${n}`, join(map, n))
   const heeftWerkblad = delen.some(([s]) => s === 'werkblad')
+  const vis = visPerLes.get(code) ?? []
   if (heeftWerkblad) pdfs.push(code)
 
   const titelVan = (label) => `${code} ${i.titel}: ${label.toLowerCase()} | ${config.titel}`
@@ -331,12 +338,13 @@ ${bestanden}`]
 <p class="pad"><a href="/domein/${i.domein.slug}/">${esc(i.domein.letter)} ${esc(i.domein.naam)}</a> <span aria-hidden="true">/</span> ${esc(i.unit.code)} ${esc(i.unit.naam)}</p>
 <h1><span class="code">${esc(code)}</span> ${esc(i.titel)}</h1>
 <p class="feiten">${esc(niveauTekst(i.niveau.split(' ')[0]))}, 50 minuten</p>
-<div class="acties"><a class="knop vol" href="/dia/${code}/">Dia's openen</a>${heeftWerkblad ? `<a class="knop rand" href="${werkbladPdf(code)}" download>Werkblad als pdf</a>` : ''}</div>
+<div class="acties"><a class="knop vol" href="/dia/${code}/">Dia's openen</a>${vis.length ? `<a class="knop rand" href="#zelf-proberen">Zelf proberen</a>` : ''}${heeftWerkblad ? `<a class="knop rand" href="${werkbladPdf(code)}" download>Werkblad als pdf</a>` : ''}</div>
 </section>
 <nav class="tabs" aria-label="Onderdelen van de les" style="--count:${delen.length};--at:${hier}"><div class="tabs-rij">${tabs}</div><div class="pil" aria-hidden="true"><div class="pil-labels">${labels}</div></div></nav>
 ${delenHtml.map(([s, html]) => `<div class="deel" data-deel="${s}"${s === sleutel ? '' : ' hidden'}>
 ${html}
 </div>`).join('\n')}
+${vis.length ? `<section id="zelf-proberen" class="blok vis-blok"><h2>Zelf proberen</h2><p class="onder">De visualisaties uit deze les, om zelf mee te spelen.</p><ul class="lijst">${vis.map((v) => `<li><a href="${visPad(v)}"><span class="naam">${esc(v.titel)}</span><span class="pijl" aria-hidden="true">→</span></a></li>`).join('')}</ul></section>` : ''}
 <nav class="buren">${buur(vorige, '←')}${buur(volgende, '→')}</nav>`
     schrijf(sitePad, pagina({
       titel: titelVan(label),
@@ -364,7 +372,7 @@ function voorpagina() {
   const inhoud = `<section class="paneel held">
 <h1>Informatica voor havo en vwo</h1>
 <p class="lead">${volgorde.length} lessen voor het hele examenprogramma, met per les een interactief deck, een lesplan en een werkblad.</p>
-<div class="acties"><a class="knop vol" href="#domeinen">Naar de lessen</a><a class="knop rand" href="/lesmodel/">Zo werken de lessen</a></div>
+<div class="acties"><a class="knop vol" href="#domeinen">Naar de lessen</a>${visAlle.length ? `<a class="knop rand" href="/vis/">Zelf proberen</a>` : ''}<a class="knop rand" href="/lesmodel/">Zo werken de lessen</a></div>
 </section>
 <section id="domeinen" class="blok">
 <h2>Kernprogramma</h2>
@@ -436,7 +444,7 @@ function stijl() {
   writeFileSync(join(uit, 'site.css'), `${faces.join('\n')}\n${readFileSync(join(root, 'scripts', 'site.css'), 'utf8')}`)
   writeFileSync(join(uit, '_headers'), `/dia/*/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n/fonts/*\n  Cache-Control: public, max-age=31536000, immutable\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n`)
   writeFileSync(join(uit, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${config.domein}/sitemap.xml\n`)
-  const urls = ['/', '/lesmodel/', '/bronnen/', ...domeinen.map((d) => `/domein/${d.slug}/`), ...volgorde.flatMap((c) => [`/les/${c}/`, `/les/${c}/werkblad/`])]
+  const urls = ['/', '/lesmodel/', '/bronnen/', ...domeinen.map((d) => `/domein/${d.slug}/`), ...volgorde.flatMap((c) => [`/les/${c}/`, `/les/${c}/werkblad/`]), ...(visAlle.length ? ['/vis/', ...visAlle.map(visPad)] : [])]
   writeFileSync(join(uit, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${config.domein}${u}</loc></url>`).join('\n')}\n</urlset>\n`)
 }
 
@@ -605,6 +613,81 @@ async function maakPdfs() {
   for (const code of pdfs) copyFileSync(join(map, `${code}.pdf`), join(uit, ...werkbladPdf(code).split('/').filter(Boolean)))
 }
 
+// ---------- visualisations ----------
+
+// Each visualisation gets a page with the explorer (scripts/vis/) and its student text. The
+// JavaScript is cached in dist/vis-uit and only rebuilt when a component, the explorer or the
+// list of pages changed.
+async function visPaginas() {
+  const h = createHash('sha256').update(String(DIA_VERSIE))
+  hashMap(join(root, 'scripts', 'vis'), h)
+  h.update(readFileSync(join(root, 'scripts', 'vis-bouw.mjs')))
+  hashMap(addon, h)
+  hashMap(theme, h)
+  for (const v of visAlle) h.update(v.id).update(JSON.stringify(v.attrs)).update(readFileSync(v.bron))
+  for (const v of visAlle) for (const n of readdirSync(dirname(v.bron))) if (/\.(ts|js|json|vue)$/.test(n)) h.update(readFileSync(join(dirname(v.bron), n)))
+  const hash = h.digest('hex')
+  const cacheMap = join(root, 'dist', 'vis-uit')
+  const meta = join(root, 'dist', 'vis-uit.json')
+  let bundel = existsSync(meta) ? JSON.parse(readFileSync(meta, 'utf8')) : null
+  if (opnieuw || !bundel || bundel.hash !== hash || !existsSync(cacheMap)) {
+    const start = Date.now()
+    console.log(`visualisaties: ${visAlle.length} bouwen`)
+    bundel = { hash, ...(await bouwVis(visAlle, cacheMap)) }
+    writeFileSync(meta, JSON.stringify(bundel))
+    console.log(`visualisaties: klaar in ${Math.round((Date.now() - start) / 1000)} s`)
+  }
+  const kopieerMap = (van, naar) => {
+    mkdirSync(naar, { recursive: true })
+    for (const n of readdirSync(van)) {
+      const p = join(van, n)
+      if (statSync(p).isDirectory()) kopieerMap(p, join(naar, n))
+      else copyFileSync(p, join(naar, n))
+    }
+  }
+  kopieerMap(cacheMap, join(uit, 'vis'))
+  const kopExtra = `${bundel.css.map((c) => `<link rel="stylesheet" href="${c}">`).join('\n')}\n<script type="module" src="${bundel.js}"></script>\n`
+  const mdVan = (v) => ({ bestand: join(perCode.get(v.code).map, 'verkennen.json'), stapel: [] })
+  const blok = (t, v) => md.render(zonderOpen(t ?? ''), mdVan(v))
+  const regel = (t, v) => md.renderInline(zonderOpen(t ?? ''), mdVan(v))
+
+  visAlle.forEach((v, k) => {
+    const i = info.get(v.code)
+    const vorige = visAlle[k - 1]
+    const volgende = visAlle[k + 1]
+    const data = { id: v.id, stappen: v.stappen, stappenMax: v.stappenMax, instellingen: v.instellingen }
+    const opdrachten = (v.opdrachten ?? []).map((o) => `<li><div class="vraag">${regel(o.vraag, v)}</div>${o.antwoord ? `<details><summary>Wat zie je?</summary><div>${regel(o.antwoord, v)}</div></details>` : ''}</li>`).join('')
+    const buur = (w, pijl) => (w ? `<a href="${visPad(w)}">${pijl === '←' ? '← ' : ''}${esc(w.titel)}${pijl === '→' ? ' →' : ''}</a>` : '<span></span>')
+    const inhoud = `<section class="paneel vis-kop">
+<p class="pad"><a href="/vis/">Zelf proberen</a> <span aria-hidden="true">/</span> <a href="/les/${v.code}/">${esc(v.code)} ${esc(i.titel)}</a></p>
+<h1>${esc(v.titel)}</h1>
+${v.intro ? `<div class="lead">${blok(v.intro, v)}</div>` : ''}
+</section>
+<div id="verkenner" class="verkenner"><noscript><p class="melding">Voor deze visualisatie heb je JavaScript nodig.</p></noscript></div>
+<script type="application/json" id="vis-data">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>
+${opdrachten ? `<section class="blok vis-opdrachten"><h2>Probeer dit</h2><ol>${opdrachten}</ol></section>` : ''}
+${v.kern ? `<section class="blok vis-kern"><h2>Waar het om gaat</h2>${blok(v.kern, v)}</section>` : ''}
+<p class="vis-bron">Uit les <a href="/les/${v.code}/">${esc(v.code)} ${esc(i.titel)}</a>. <a href="/dia/${v.code}/${v.dia ? `#/${v.dia}` : ''}">Bekijk in de dia's</a>.</p>
+<nav class="buren">${buur(vorige, '←')}${buur(volgende, '→')}</nav>`
+    schrijf(visPad(v), pagina({
+      titel: `${v.titel} | ${config.titel}`,
+      beschrijving: `Interactieve visualisatie bij les ${v.code} ${i.titel}, informatica ${niveauTekst(i.niveau.split(' ')[0])}.`,
+      klasse: 'vis',
+      inhoud,
+      kopExtra,
+    }))
+  })
+
+  const groepen = domeinen.map((d) => ({ d, lessen: d.rijen.map((r) => r.code).filter((c) => info.get(c).domein === d && (visPerLes.get(c) ?? []).length) })).filter((g) => g.lessen.length)
+  const inhoud = `<section class="paneel">
+<p class="pad"><a href="/">Alle lessen</a></p>
+<h1>Zelf proberen</h1>
+<p class="lead">${visAlle.length} interactieve visualisaties uit de lessen. Speel ermee, verander de invoer en kijk wat er gebeurt. Bij elke visualisatie staan opdrachten die je op weg helpen.</p>
+</section>
+${groepen.map(({ d, lessen: cs }) => `<section class="blok" id="domein-${d.slug}"><h2>${esc(d.letter)} ${esc(d.naam)}</h2>${cs.map((c) => `<h3 id="les-${c}"><a href="/les/${c}/"><span class="code">${esc(c)}</span> ${esc(info.get(c).titel)}</a></h3><ul class="lijst">${visPerLes.get(c).map((v) => `<li><a href="${visPad(v)}"><span class="naam">${esc(v.titel)}</span><span class="pijl" aria-hidden="true">→</span></a></li>`).join('')}</ul>`).join('')}</section>`).join('\n')}`
+  schrijf('/vis/', pagina({ titel: `Zelf proberen | ${config.titel}`, beschrijving: `${visAlle.length} interactieve visualisaties uit de lessen informatica voor havo en vwo.`, klasse: 'vis-index', inhoud }))
+}
+
 // ---------- checks ----------
 
 // Every internal href and src in the generated pages must point at a file in dist/site.
@@ -641,6 +724,7 @@ if (!alleen && existsSync(join(uit, 'dia'))) {
 stijl()
 voorpagina()
 for (const les of opSite) lesPaginas(les)
+if (visAlle.length) await visPaginas()
 for (const [sitePad, bron] of kopieer) {
   const doel = join(uit, ...sitePad.split('/').filter(Boolean))
   mkdirSync(dirname(doel), { recursive: true })
